@@ -1,8 +1,76 @@
+### 罗冰花园增建涵管 分流雨水缓解水患
+
+*2026-12-23 10:28｜Jeeridyne*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-53.jpg&q=75"></div>
+
+（美里23日讯）为改善住宅区排水情况，降低水患风险，美里罗冰花园阳光路1B巷正展开高密度聚乙烯（HDPE）排水涵管及分流排水沟建设工程，作为缓解当地水患的短期措施。
+
+史纳汀区候任议员拿督斯里李景胜指出，有关工程是针对当地今年初发生的水患问题而落实，旨在减轻现有排水系统负担。
+
+他说，每逢豪雨，现有排水系统难以负荷大量雨水，导致水流集中在同一条排水沟，再汇入牛场村路旁主要排水沟。
+
+因此，当局通过增建分流排水沟，将部分雨水引往其他排水渠道，以减轻住宅区排水压力，降低水患风险。
+
+“我们建设这条分流排水沟，是为了避免雨水全部集中流入住宅区。部分雨水将通过露天土沟直接排往大路方向，从而减少流入住宅区道路的水量，这也是现阶段采取的临时措施。”
+
+李景胜今日巡视罗冰花园有关工程后，接受媒体访问时，如是指出。
+
+同时，当局也将加快清理牛场村路沿线的主要排水沟，确保水流顺畅，进一步提升排水效率。
+
+“我们也要求公共工程局清理这一带道路沿线的大型排水沟。这项工作相当重要，因为当地雨水最终都会汇入路旁主要排水沟，而牛场村路也是这一带泛婆大道的一部分。”
+
+至于长期治水方案，李景胜透露，美里水利灌溉局已规划一项排水系统建设工程，范围涵盖东姑花园至牛场村一带，包括罗冰花园。
+
+他说，有关工程目前已获批准，招标预计于2027年1月截止，并计划于同年6月左右动工，以进一步完善当地排水系统，降低住宅区发生水患风险。
+
+
+---
+### 【甲州议会】莫哈末拉威玛末宣誓就任议长
+
+*2026-12-23 10:06｜Siaw Yan*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2Fmelaka8233-768x538-1.jpeg&q=75"></div>
+
+（马六甲23日讯）马六甲第16届第1季第1次特别州议会会议今日在爱极乐马六甲州议会大厦召开，前丹绒比达拉区州议员拿督莫哈末拉威玛末宣誓就任州议会新任议长。
+
+马六甲首席部长拿督斯里阿都拉勿夫在会议上，提名现年73岁的莫哈末拉威玛末出任议长。
+
+这项提名随后获得马六甲乡村发展、科学、工艺、革新及数码通讯事务行政议员拿督阿克马的支持，且没有其他人选获提名。
+
+在今早举行的投票环节中，共有24名州议员投票支持，另有4人弃权。
+
+莫哈末拉威玛末在当选议长后致词时表示，这项委任不仅是对他个人的肯定，更是一项重大责任，需要他秉持敬业精神、智慧、坚定立场及诚信履行职责。
+
+莫哈末拉威玛末接替拿督依布拉欣杜伦出任州议会议长。依布拉欣自2021年12月起担任马六甲第15届州议会议长，直至今年9月23日州议会解散。
+
+身为退休教师的莫哈末拉威玛末，曾在第13届及第14届全国大选中赢得丹绒比达拉州议席，连续两届担任该区州议员。
+
+
+---
+### 清晨骑车外出酿悲剧 六旬老翁倒毙沟渠
+
+*2026-12-23 10:02｜Siaw Yan*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-23-at-10.58.41-AM.jpeg&q=75"></div>
+
+（民都鲁23日讯）民都鲁今早发生一起致命意外，一名67岁老翁清晨骑脚车外出时，疑不慎跌入沟渠，不幸身亡。
+
+民众发现老翁时，他已陷入昏迷。当消拯员赶抵现场将他救起时，发现他已没有生命迹象。
+
+砂拉越消防及拯救局行动中心发文告指出，当局于今早8时13分接获紧急求助电话，随即调派民都鲁消拯局10名消拯员赶往现场展开救援行动。
+
+消拯员将老翁从沟渠内救出后，交由卫生部医护人员进行检查，随后证实他已不幸身亡。
+
+此次救援行动共出动一辆消防车及一辆紧急医疗救援车，并于上午9时09分结束。
+
+
+---
 ### 卡立诺丁证实获邀任副揆 惟促安华先与扎希商讨
 
 *2026-12-23 09:02｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-23T160326.084.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-23T160326.084.jpg&q=75"></div>
 
 （吉隆坡23日讯）国防部长拿督斯里莫哈末卡立诺丁证实，首相拿督斯里安华曾多次致电他，表达有意委任他为副首相。
 
@@ -24,7 +92,7 @@
 
 *2026-12-23 08:53｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-61.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-61.jpg&q=75"></div>
 
 （吉隆坡23日讯）国防部长拿督斯里莫哈末卡立诺丁证实，将于明日（24日）正式辞去国防部长职务，以遵循所属政党退出团结政府的决定。
 
@@ -48,91 +116,11 @@
 
 
 ---
-### 哥打圣淘沙2民生工程竣工 40万令吉提升社区基设
-
-*2026-12-23 08:47｜更新：2026-12-23 08:56｜Siaw Yan*
-
-（古晋23日讯）哥打圣淘沙区候任议员叶耀星今日联同巴达旺市议会官员，实地巡视两项已竣工的乡区转型计划工程，并见证工程移交仪式。
-
-这两项工程共耗资40万令吉，旨在改善哥打圣淘沙选区的基础设施、提升公共设施，并满足当地居民的实际需求。
-
-巡视期间，叶耀星听取巴达旺市议会官员汇报工程完成情况，并实地检查相关设施，确保工程符合原定目标。
-
-其中，实打干第3巷排水系统提升工程有助于改善当地排水设施及水流状况，降低豪雨期间发生积水的风险。
-
-与此同时，哥打圣淘沙政府诊疗所第二阶段停车场工程竣工后，将为病患、访客及医护人员提供更多停车位，让前往诊疗所求医的民众更加便利。
-
-叶耀星感谢巴达旺市议会及相关官员的配合与努力，确保两项工程顺利完成。
-
-他强调，基础设施发展必须为民众的日常生活带来实质改善，获批的工程不应仅停留在宣布或纸上规划阶段，而应持续跟进直至竣工，并进行实地检查。
-
-“每一项竣工的工程，无论规模大小，都能为社区带来改变。无论是改善排水设施，还是提升公共医疗设施，都是能够直接惠及民众的实际举措。”
-
-叶耀星重申，他将继续与相关政府机构及工程执行单位紧密合作，监督工程落实进度，满足当地居民的基础设施需求，确保发展成果持续惠及哥打圣淘沙选区民众。
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-4.28.41-PM.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>哥打圣淘沙政府诊疗所第二阶段停车场建设工程已竣工。</em></p>
-
-
----
-### 砂政府24日起暂停电子付款 系统升级加强网络安全
-
-*2026-12-23 08:37｜Siaw Yan*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Screenshot-2026-12-23-163554.jpg?w=800&ssl=1&quality=75"></div>
-
-（古晋23日讯）砂政府将从12月24日起，暂时停止政府部门及相关机构的电子付款服务，直至零星通知，以进行系统升级及加强网络安全措施，确保民众的个人资料及交易安全。
-
-砂公共服务数字化单位今日发文告指出，随着国家安全理事会宣布将我国网络安全威胁级别从“中等”提升至“警戒”，砂政府采取上述防范措施。
-
-受影响的服务包括砂服务（Service Sarawak）平台及其他政府机构的电子付款系统，涵盖政府门户网站、 手机应用程式、自助服务亭及相关服务柜台。
-
-不过，当局强调，其他不涉及电子付款的政府服务将不受影响，继续照常运作。
-
-民众可根据付款项目及服务地点，前往砂服务中心或提供相关设施的政府机构柜台，以现金或支票方式缴费。
-
-当局也建议民众浏览砂服务官方网站，或联系相关政府机构，查询替代付款方式及各项服务的最新安排。
-
-至于电子付款服务的恢复时间，砂政府将通过官方渠道、砂服务平台及相关政府机构，适时公布最新消息。
-
-砂政府感谢民众在系统升级期间给予的耐心、体谅与配合，并强调将继续致力于提供高效、安全及可靠的公共服务，以保障人民的利益与福祉。
-
-
----
-### 古晋爱心书协会27日办捐血活动 携手献血挽救生命
-
-*2026-12-23 08:19｜更新：2026-12-23 08:22｜Siaw Yan*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-1.20.52-PM.jpeg?w=800&ssl=1&quality=75"></div>
-
-（古晋23日讯）古晋爱心书协会将于本月27日（星期日），上午9时至下午2时，在古晋富丽华购物商场底层举办第22场捐血活动，呼吁各界善心人士踊跃参与。
-
-此次活动旨在响应砂中央医院血库的号召，协助缓解血液库存不足的问题，为急需输血的病患提供援助。
-
-该协会感谢砂中央医院血库及马来西亚红新月会古晋区会对活动的支持，同时感谢古晋富丽华购物商场提供活动场地。
-
-根据红十字会输血服务中心的资料，捐赠的血液经过病毒及细菌检测后，可分离成不同的血液成分，用于治疗不同疾病。因此，每捐赠一袋全血，就有机会帮助3名或以上的病患。
-
-主办方指出，年满18岁、体重达45公斤的健康人士，可接受捐血资格评估；17岁者则需由父母或监护人陪同。实际捐血资格须以医护人员的评估为准。
-
-有意捐血的民众，受促在捐血前确保至少有5小时的充足睡眠、当天已享用早餐，并在捐血前8小时内避免饮用含酒精饮品。
-
-为感谢民众的善举，首100名成功捐血者将获赠一份感恩礼包，内含环保袋、礼券、洗脸乳、鸡蛋、米香、薯饼、鳕鱼香丝、麦片、牛奶及奶茶。
-
-主办方当天也将为参与捐血的民众提供面包及巧克力饮品。此外，Lai Lee Beauty & Slimming Centre Sdn Bhd也将为民众提供眼部保养及咨询服务。
-
-古晋爱心书协会创办人兼主席吕晗韵感谢各赞助商的慷慨支持，让这项公益活动得以顺利展开。
-
-该协会呼吁符合捐血资格的民众踊跃参与，以实际行动传递爱心，为有需要的病患献上一份生命的希望。
-
-此次活动的赞助商包括Laundry Lounge、Supreme Consolidated Resources Sdn Bhd、中街老店、Harrisons Sarawak Sdn Bhd、Everrise Departmental Store Sdn Bhd、Nutrigold、Dahfa、Eyesight Optic、台湾小粥、QL Eggs、Munchy’s、Lai Lee Beauty & Slimming Centre Sdn Bhd、Asprime Sdn Bhd、Assuccess Sdn Bhd及Wecare Bakery。
-
-
----
 ### Polis Johor gerakkan 2,269 anggota sempena Krismas, Tahun Baharu
 
 *2026-12-22 12:27｜TVS*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-22-at-20.02.04.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-22-at-20.02.04.jpeg&q=75"></div>
 
 JOHOR BAHRU, 22 Dis: Seramai 2,269 pegawai dan anggota Polis Diraja Malaysia (PDRM) Kontinjen Johor digerakkan menerusi operasi khas selama 10 hari bermula esok hingga 1 Januari 2027 bagi memastikan keselamatan dan ketenteraman awam sepanjang sambutan Krismas serta Ambang Tahun Baharu.
 
@@ -160,7 +148,7 @@ Dalam pada itu, beliau menasihatkan orang ramai yang merancang pulang bercuti su
 
 *2026-12-22 13:08｜TVS*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-22T195212.800.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-22T195212.800.jpg&q=75"></div>
 
 SEBUYAU, 22 Dis: Pasukan Hazmat Jabatan Bomba dan Penyelamat Malaysia (JBPM) mengesahkan kehadiran gas mudah terbakar, berkemungkinan besar gas metana, di sebuah tapak kerja penggerudian bagi siasatan geoteknikal (Geotechnical Site Investigation – GIS) di Sebuyau, hari ini.
 
@@ -186,37 +174,11 @@ Operasi berkenaan turut melibatkan empat anggota Polis Diraja Malaysia (PDRM) da
 
 
 ---
-### MyGDX perkukuh perkongsian data kerajaan, mudahkan urusan rakyat
-
-*2026-12-22 09:54｜TVS*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261222-KL-TVS-MYGDX-01.jpg?w=800&ssl=1&quality=75"></div>
-
-PUTRAJAYA, 22 Dis: Platform Perkongsian Data Sektor Awam (MyGDX) yang dibangunkan Kementerian Digital menerusi Jabatan Digital Negara (JDN) akan memperkukuh perkongsian data antara kementerian dan agensi kerajaan bagi memudahkan urusan rakyat.
-
-Timbalan Menteri Digital, Datuk Wilson Ugak Kumbong berkata, platform berkenaan membolehkan data dikongsi secara bersepadu sekali gus mengurangkan keperluan rakyat mengemukakan maklumat sama berulang kali ketika berurusan dengan agensi kerajaan.
-
-“Kita mahu memudahkan urusan rakyat, khususnya penduduk luar bandar dan di, supaya mereka tidak perlu mendaftar dengan setiap agensi kerajaan, sebaliknya hanya melalui satu platform sahaja.
-
-“Penyelarasan perkongsian data penting dalam satu platform di bawah MyGDX,” katanya pada Majlis Perasmian Seminar Perkongsian Data Nasional 2026 dan Pelancaran Penjenamaan Semula MyGDX, di sini, hari ini.
-
-Hadir sama, Ketua Setiausaha Kementerian Digital, Datuk Fabian Bigar dan Ketua Pengarah Jabatan Digital Negara, Noorjan Mohd Mustapha.
-
-Mengulas lanjut, Wilson berkata MyGDX berperanan sebagai platform pertukaran data yang menghubungkan agensi pembekal dan pengguna data menerusi mekanisme perkongsian yang selamat serta teratur.
-
-Beliau berkata perkongsian data yang lebih bersepadu penting dalam menyokong agenda transformasi digital negara, khususnya penggunaan kecerdasan buatan (AI) dan pembangunan bandar pintar.
-
-Menurutnya, penggunaan teknologi AI memerlukan data yang berkualiti, tepat, terkini dan boleh dipercayai bagi membolehkan kerajaan menghasilkan keputusan serta perkhidmatan awam yang lebih cekap dan responsif.
-
-Sehubungan itu, kata beliau perkongsian data antara agensi kerajaan perlu diperkukuh bagi memastikan teknologi berkenaan dapat dimanfaatkan secara berkesan, termasuk dalam pembangunan perkhidmatan digital generasi baharu. – TVS
-
-
----
 ### Lima termasuk Undang Luak Johol dan Tunku Besar Tampin didapati bersalah hina mahkamah
 
 *2026-12-22 11:03｜Bernama*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/BER1572815_NS19_15122026_MAHKAMAH_UNDANG-mpr.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FBER1572815_NS19_15122026_MAHKAMAH_UNDANG-mpr.jpg&q=75"></div>
 
 SEREMBAN, 22 Dis: Mahkamah Tinggi di sini hari ini memutuskan bahawa lima individu termasuk Undang Luak Johol Datuk Muhammed Abdullah dan Tunku Besar Tampin Tunku Syed Razman Tunku Syed Idrus Al-Qadri menghina mahkamah kerana melanggar perintah injunksi ad interim yang dikeluarkan pada 5 Jun lepas.
 
@@ -234,7 +196,7 @@ Ketika menjatuhkan hukuman, Roz Mawar Rozain memutuskan untuk tidak mengenakan h
 
 *2026-12-22 14:17｜Bernama*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/07/PIXX-20260703-AFP-WORLDCUP-SPAIN-AUSTRIA-01.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F07%2FPIXX-20260703-AFP-WORLDCUP-SPAIN-AUSTRIA-01.jpg&q=75"></div>
 
 KUALA LUMPUR, 22 Dis: Malaysia memanfaatkan kekuatan diplomasi MADANI bukan sahaja di pentas persidangan antarabangsa dan meja rundingan malah turut memperluas kerjasama dalam usaha mengangkat martabat sukan.
 
@@ -256,11 +218,113 @@ Tahun depan, Malaysia kembali menggalas tanggungjawab selaku tuan rumah Sukan SE
 
 
 ---
+### Suami isteri maut motosikal rempuh belakang lori di BKE
+
+*2026-12-22 14:47｜Bernama*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F08%2Flogo_polis_1633594109-e1684308094497-2-1.jpg&q=75"></div>
+
+BUKIT MERTAJAM, 22 Dis: Sepasang suami isteri yang dalam perjalanan ke tempat kerja maut selepas motosikal yang dinaiki mereka merempuh bahagian belakang sebuah lori di Kilometer 6.9 Lebuhraya Butterworth-Kulim (BKE) menghala ke Seberang Jaya, hari ini.
+
+Ketua Polis Daerah Seberang Perai Tengah ACP Nik Aminuddin Raja Abdullah berkata kemalangan yang berlaku kira-kira 7.51 pagi itu membabitkan seorang lelaki dan isterinya yang masing-masing berusia 35 tahun.
+
+“Siasatan awal mendapati motosikal itu dalam perjalanan dari Kubang Semang menuju ke Seberang Jaya sebelum melanggar bahagian belakang sebuah lori yang sedang bergerak di hadapannya.
+
+“Hasil siasatan juga mendapati motosikal tersebut tidak menggunakan laluan motosikal yang disediakan di lebuh raya tersebut,” katanya dalam kenyataan malam ini.
+
+Beliau berkata kedua-dua mangsa mengalami kecederaan parah dan disahkan meninggal dunia di tempat kejadian, manakala pemandu lori berusia 56 tahun tidak mengalami sebarang kecederaan.
+
+Kes disiasat mengikut Seksyen 41(1) Akta Pengangkutan Jalan 1987.
+
+Nik Aminuddin turut menasihatkan pengguna jalan raya supaya sentiasa mematuhi peraturan lalu lintas, menggunakan laluan yang ditetapkan serta mengutamakan keselamatan diri dan pengguna jalan raya lain bagi mengelakkan kejadian yang tidak diingini. -TVS
+
+
+---
+### 哥打圣淘沙2民生工程竣工 40万令吉提升社区基设
+
+*2026-12-23 08:47｜更新：2026-12-23 08:56｜Siaw Yan*
+
+（古晋23日讯）哥打圣淘沙区候任议员叶耀星今日联同巴达旺市议会官员，实地巡视两项已竣工的乡区转型计划工程，并见证工程移交仪式。
+
+这两项工程共耗资40万令吉，旨在改善哥打圣淘沙选区的基础设施、提升公共设施，并满足当地居民的实际需求。
+
+巡视期间，叶耀星听取巴达旺市议会官员汇报工程完成情况，并实地检查相关设施，确保工程符合原定目标。
+
+其中，实打干第3巷排水系统提升工程有助于改善当地排水设施及水流状况，降低豪雨期间发生积水的风险。
+
+与此同时，哥打圣淘沙政府诊疗所第二阶段停车场工程竣工后，将为病患、访客及医护人员提供更多停车位，让前往诊疗所求医的民众更加便利。
+
+叶耀星感谢巴达旺市议会及相关官员的配合与努力，确保两项工程顺利完成。
+
+他强调，基础设施发展必须为民众的日常生活带来实质改善，获批的工程不应仅停留在宣布或纸上规划阶段，而应持续跟进直至竣工，并进行实地检查。
+
+“每一项竣工的工程，无论规模大小，都能为社区带来改变。无论是改善排水设施，还是提升公共医疗设施，都是能够直接惠及民众的实际举措。”
+
+叶耀星重申，他将继续与相关政府机构及工程执行单位紧密合作，监督工程落实进度，满足当地居民的基础设施需求，确保发展成果持续惠及哥打圣淘沙选区民众。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-23-at-4.28.41-PM.jpeg&q=75"></div><p align="center"><em>哥打圣淘沙政府诊疗所第二阶段停车场建设工程已竣工。</em></p>
+
+
+---
+### 砂政府24日起暂停电子付款 系统升级加强网络安全
+
+*2026-12-23 08:37｜更新：2026-12-23 10:13｜Siaw Yan*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-23-163554.jpg&q=75"></div>
+
+（古晋23日讯）砂政府将从12月24日起，暂时停止政府部门及相关机构的电子付款服务，以进行系统升级及加强网络安全措施，确保民众的个人资料及交易安全。
+
+砂公共服务数字化单位今日发文告指出，随着国家安全理事会宣布将我国网络安全威胁级别从“中等”提升至“警戒”，砂政府采取上述防范措施。
+
+受影响的服务包括砂服务（Service Sarawak）平台及其他政府机构的电子付款系统，涵盖政府门户网站、 手机应用程式、自助服务亭及相关服务柜台。
+
+不过，当局强调，其他不涉及电子付款的政府服务将不受影响，继续照常运作。
+
+民众可根据付款项目及服务地点，前往砂服务中心或提供相关设施的政府机构柜台，以现金或支票方式缴费。
+
+当局也建议民众浏览砂服务官方网站，或联系相关政府机构，查询替代付款方式及各项服务的最新安排。
+
+至于电子付款服务的恢复时间，砂政府将通过官方渠道、砂服务平台及相关政府机构，适时公布最新消息。
+
+砂政府感谢民众在系统升级期间给予的耐心、体谅与配合，并强调将继续致力于提供高效、安全及可靠的公共服务，以保障人民的利益与福祉。
+
+
+---
+### 古晋爱心书协会27日办捐血活动 携手献血挽救生命
+
+*2026-12-23 08:19｜更新：2026-12-23 08:22｜Siaw Yan*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-23-at-1.20.52-PM.jpeg&q=75"></div>
+
+（古晋23日讯）古晋爱心书协会将于本月27日（星期日），上午9时至下午2时，在古晋富丽华购物商场底层举办第22场捐血活动，呼吁各界善心人士踊跃参与。
+
+此次活动旨在响应砂中央医院血库的号召，协助缓解血液库存不足的问题，为急需输血的病患提供援助。
+
+该协会感谢砂中央医院血库及马来西亚红新月会古晋区会对活动的支持，同时感谢古晋富丽华购物商场提供活动场地。
+
+根据红十字会输血服务中心的资料，捐赠的血液经过病毒及细菌检测后，可分离成不同的血液成分，用于治疗不同疾病。因此，每捐赠一袋全血，就有机会帮助3名或以上的病患。
+
+主办方指出，年满18岁、体重达45公斤的健康人士，可接受捐血资格评估；17岁者则需由父母或监护人陪同。实际捐血资格须以医护人员的评估为准。
+
+有意捐血的民众，受促在捐血前确保至少有5小时的充足睡眠、当天已享用早餐，并在捐血前8小时内避免饮用含酒精饮品。
+
+为感谢民众的善举，首100名成功捐血者将获赠一份感恩礼包，内含环保袋、礼券、洗脸乳、鸡蛋、米香、薯饼、鳕鱼香丝、麦片、牛奶及奶茶。
+
+主办方当天也将为参与捐血的民众提供面包及巧克力饮品。此外，Lai Lee Beauty & Slimming Centre Sdn Bhd也将为民众提供眼部保养及咨询服务。
+
+古晋爱心书协会创办人兼主席吕晗韵感谢各赞助商的慷慨支持，让这项公益活动得以顺利展开。
+
+该协会呼吁符合捐血资格的民众踊跃参与，以实际行动传递爱心，为有需要的病患献上一份生命的希望。
+
+此次活动的赞助商包括Laundry Lounge、Supreme Consolidated Resources Sdn Bhd、中街老店、Harrisons Sarawak Sdn Bhd、Everrise Departmental Store Sdn Bhd、Nutrigold、Dahfa、Eyesight Optic、台湾小粥、QL Eggs、Munchy’s、Lai Lee Beauty & Slimming Centre Sdn Bhd、Asprime Sdn Bhd、Assuccess Sdn Bhd及Wecare Bakery。
+
+
+---
 ### 圣诞顶价统制今开跑 砂8种商品顶价下调
 
 *2026-12-23 07:30｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261223-KUCHING-TVS-KPDN-KRISMAS-01.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261223-KUCHING-TVS-KPDN-KRISMAS-01.jpg&q=75"></div>
 
 （古晋23日讯）配合圣诞佳节来临，国内贸易及生活成本部今日起落实2026年圣诞佳节顶价统制计划（SHMMP），砂共有14种商品被列为价格统制品，其中8种商品顶价较去年有所下调，1种商品则维持原价。
 
@@ -322,7 +386,7 @@ WhatsApp：019-848 8000 电邮：e-aduan@kpdn.gov.my 投诉热线：1-800-886-80
 
 （吉隆坡23日讯）中国鼓励马来西亚提高榴梿产量及扩大出口，以满足中国消费者日益增长的需求。今年首9个月，中国从马来西亚进口的鲜果榴梿增长330%。
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/02/rian.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F02%2Frian.jpg&q=75"></div>
 
 （吉隆坡23日讯）中国鼓励大马提高榴梿产量及扩大出口，以满足中国消费者日益增长的需求。今年首9个月，中国从大马进口的鲜果榴梿增长330%。
 
@@ -338,11 +402,33 @@ WhatsApp：019-848 8000 电邮：e-aduan@kpdn.gov.my 投诉热线：1-800-886-80
 
 
 ---
+### Angka korban di Gaza hampiri 75,000, sembilan lagi rakyat Palestin maut
+
+*2026-12-22 12:52｜Bernama*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F10%2FPIXX-20261031-GAZA-AFP-PALESTINE-01.jpg&q=75"></div>
+
+ISTANBUL, 22 Dis: Sembilan lagi rakyat Palestin terkorban dan 32 yang lain cedera di Semenanjung Gaza dalam tempoh 24 jam lepas, menjadikan angka korban akibat genosid Israel meningkat kepada 74,956 orang, menurut Kementerian Kesihatan Gaza pada Selasa, lapor Anadolu Ajansi (AA).
+
+Dalam laporan statistik hariannya, kementerian itu memaklumkan bahawa sembilan mayat dan 32 individu yang cedera dibawa ke hospital di seluruh Semenanjung Gaza dalam tempoh 24 jam lepas.
+
+Menurut kementerian itu, jumlah keseluruhan rakyat Palestin yang cedera sejak genosid bermula pada Oktober 2023 meningkat kepada 176,709 orang.
+
+Kementerian itu memaklumkan bahawa jumlah rakyat Palestin yang terkorban sejak gencatan senjata berkuat kuasa pada 11 Okt 2025 meningkat kepada 1,817 orang, manakala 6,561 lagi cedera.
+
+Sebanyak 860 mayat turut ditemukan di bawah runtuhan sejak gencatan senjata berkuat kuasa, menurut kementerian itu.
+
+Peperangan Israel memusnahkan 90 peratus infrastruktur Gaza, dengan Pertubuhan Bangsa-Bangsa Bersatu (PBB) menganggarkan kos pembinaan semula sebanyak US$71.4 bilion.
+
+Meskipun gencatan senjata berkuat kuasa, Israel terus menyekat kemasukan makanan, ubat-ubatan, bekalan perubatan, bahan binaan tempat perlindungan dan rumah pasang siap dalam kuantiti yang mencukupi ke Gaza, dengan kira-kira 2.4 juta rakyat Palestin, termasuk 2.15 juta yang kehilangan tempat tinggal, hidup dalam keadaan amat daif. -TVS
+
+
+---
 ### 古晋再传投资诈骗案 退休教师被骗近62万
 
 *2026-12-23 04:20｜更新：2026-12-23 04:27｜Mui Chin Tay*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2024/02/PIXX-20240210-ENVATO-SCAM-PHISHING.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2024%2F02%2FPIXX-20240210-ENVATO-SCAM-PHISHING.jpg&q=75"></div>
 
 （古晋23日讯）古晋再传投资诈骗案！一名62岁退休女教师误信网上虚假股票投资计划，先后14次转账，最终被骗走61万9040令吉。
 
@@ -362,7 +448,7 @@ WhatsApp：019-848 8000 电邮：e-aduan@kpdn.gov.my 投诉热线：1-800-886-80
 
 *2026-12-23 04:16｜更新：2026-12-23 04:27｜Mui Chin Tay*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Screenshot-2026-12-23-121529.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-23-121529.jpg&q=75"></div>
 
 （古晋23日讯）针对社交媒体流传呼吁民众捐款，以支持乐松山国家公园及乌鲁双溪蒙央红毛猩猩保育工作的帖文，砂森林企业机构（SFC）澄清，该机构并未参与有关筹款活动。
 
@@ -386,7 +472,7 @@ SFC也强调，任何筹款活动即使提及砂红毛猩猩保育工作或相�
 
 *2026-12-23 04:11｜更新：2026-12-23 04:27｜Mui Chin Tay*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-50.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-50.jpg&q=75"></div>
 
 （布城23日讯）尽管国阵宣布撤回对团结政府的支持，首相拿督斯里安华保证，政府行政运作将一切如常，确保各部门事务顺利进行。
 
@@ -408,7 +494,7 @@ SFC也强调，任何筹款活动即使提及砂红毛猩猩保育工作或相�
 
 *2026-12-23 04:03｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261222-AIRBORNEO-JUH-SG.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261222-AIRBORNEO-JUH-SG.jpg&q=75"></div>
 
 （古晋23日讯）从古晋飞往新加坡，仅需1小时35分钟！为进一步推动两地旅游业发展，婆罗洲航空（AirBorneo）携手新加坡旅游局（STB），正式推出“JUH SG! CLOSER. MORE FUN.”旅游推广活动，让砂民众更便捷地探索狮城。
 
@@ -463,73 +549,3 @@ SFC也强调，任何筹款活动即使提及砂红毛猩猩保育工作或相�
 他指出，到了北宋初年，翁乾度六子先后在三次科举考试中考取进士，创下「三科六进士」的佳绩，六兄弟同朝为官、声名显赫，因而有「六桂联辉」之美誉。
 
 方文祥强调，此次会员大会除了处理会务，也肩负组织交接与传承的重要意义，希望会员秉持团结、包容及互相尊重的精神，共同选出有责任感及热忱的理事团队。
-
-
----
-### 实旦宾逾8万防洪工程  助缓解闪电水患
-
-*2026-12-22 09:30｜更新：2026-12-22 09:36｜Bong Yi Sien*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-22-172904.jpg&q=75"></div>
-
-（古晋22日讯） 耗资8796万令吉的实旦宾徙置区防洪计划首阶段工程，预计将有助于缓解当地长期面对的闪电水患问题，改善居民的生活环境。
-
-哥打圣淘沙区候任议员叶耀星指出，持续监督工程进展至关重要，以确保排水及基础设施工程顺利进行，并符合既定的质量与安全标准。
-
-他日前巡视有关工程后，通过社交媒体发文表示，工程目前按照既定施工时间表进行，同时也尽可能减少施工期间对交通及附近居民造成的不便。
-
-叶耀星指出，目前受到关注的工程项目包括提升道路旁的沟渠，以及清理排水出口，以确保各项工程按照原定计划落实。
-
-他说，将继续跟进工程进度，确保排水及基础设施改善工程落实到位，切实改善当地居民的生活环境。
-
-他强调，有关防洪工程旨在缓解实旦宾徙置区长期面对的闪电水患风险，进一步提升当地居民的生活素质。
-
-
----
-### 石隆门溪流戏水酿悲剧 大学生遇溺身亡
-
-*2026-12-22 09:23｜更新：2026-12-22 09:37｜Bong Yi Sien*
-
-（石隆门22日讯）石隆门溪流戏水酿悲剧 大学生遇溺4名大学生今日结伴到石隆门一处度假村游玩，不料其中一人游向溪流中央时不慎遇溺，最终不幸身亡。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-22T150942.159.jpg&q=75"></div>
-
-（石隆门22日讯）4名大学生今日结伴到石隆门一处度假村游玩，不料其中一人游向溪流中央时不慎遇溺，最终不幸身亡。
-
-根据消拯局行动中心消息，石隆门消拯局于今早10时许接获投报后，立即派员赶往位于甘榜比朱雷的一处度假村展开救援，警方及民防部队也到场协助。
-
-据了解，4名大学生均来自玛拉工艺大学砂分校，当时结伴到该度假村游玩。
-
-根据现场目击者提供的消息，死者当时与一名朋友游向溪流中央，期间不慎溺水，其友人则成功游回岸边，并向附近民众求助。
-
-搜救人员抵达现场后，与度假村工作人员展开搜救，并以死者最后沉入水中的地点为重点搜索范围。
-
-随后，度假村救生员在水底发现死者，并将其打捞上岸。
-
-卫生部医护人员抵达现场后，证实死者已经身亡，遗体随后交由警方处理。
-
-
----
-### 假ASNB投资广告行骗 男学生痛失4000令吉
-
-*2026-12-22 09:18｜更新：2026-12-22 09:37｜Bong Yi Sien*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2025%2F04%2FPIXX-20250404-ENVATO-SCAM.jpg&q=75"></div>
-
-（石隆门22日讯） 一名18岁男学生误信通讯应用程式Telegram上的虚假国家信托基金（ASNB）投资广告，结果被骗走4000令吉。
-
-石隆门警区主任莫哈末海迪警监发文告指出，警方于12月20日接获这起网络投资诈骗案的投报。
-
-他说，根据投报，受害者于本月19日通过Telegram看到一则名为“ASNB Investment Malaysia”的投资广告，随后点击广告链接，并加入相关投资群组。
-
-他指出，受害者受到高额回酬的承诺吸引，对方声称只需投资500令吉，就能获得高达1万5000令吉的利润。
-
-受害者随后联系一名相信能够协助处理投资事宜的陌生人，并根据对方指示进行转账。
-
-莫哈末海迪说，受害者当天分两次将总额4000令吉转入一个银行户头，作为初始投资及开通VIP账户的费用，以便日后提取投资回酬。
-
-然而，受害者完成付款后，对方再次要求支付额外7000令吉。受害者察觉可能受骗后，决定不再付款，最终损失4000令吉。
-
-对此，莫哈末海迪提醒民众，切勿轻信声称能够在短时间内带来高额回酬的投资计划，尤其是通过社交媒体发布的投资广告。
-
-此案目前援引刑事法典第420条文（欺骗）展开调查。

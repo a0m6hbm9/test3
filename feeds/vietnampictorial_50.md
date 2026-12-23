@@ -334,19 +334,19 @@
 
 陪同王沪宁访问越南的有：中国全国政协副主席兼秘书长王东峰，中共中央对外联络部部长刘海星，中共中央委员、外交部党委书记齐玉等。 王沪宁，1955年10月生于山东省莱州市，汉族，1984年4月加入中国共产党，是第十六届、十七届中央委员，第十七届中央书记处书记（2007—2012），第十八届中央政治局委员（2012年起）并兼任中央全面深化改革委员会办公室主任（2014—2022）。 2017—2022年，担任第十九届中央政治局常委、中央书记处书记。自2022年10月起，是第二十届中央政治局常委，自2023年3月起成为中国人民政治协商会议全国委员会主席。（完）
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/223-7-34-9.png?w=800&ssl=1&quality=1"></div><p align="center"><em>中央书记处常务书记陈锦秀：精简政治体系编制约5%—10% 不在各单位间平均分配</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F223-7-34-9.png&q=75"></div><p align="center"><em>中央书记处常务书记陈锦秀：精简政治体系编制约5%—10% 不在各单位间平均分配</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/323-7-34-10.png?w=800&ssl=1&quality=1"></div><p align="center"><em>越南国会主席陈青敏会见丹麦驻越南大使莉娜·甘德勒瑟·汉森</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F323-7-34-10.png&q=75"></div><p align="center"><em>越南国会主席陈青敏会见丹麦驻越南大使莉娜·甘德勒瑟·汉森</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/123-7-34-7.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越共中央总书记、国家主席苏林：忠诚、精干、先锋是军队青年锻炼的方针</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F123-7-34-7.png&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林：忠诚、精干、先锋是军队青年锻炼的方针</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/523-7-34-13.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南通讯社与中国广东省加强宣传推广2027年APEC的合作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F523-7-34-13.png&q=75"></div><p align="center"><em>越南通讯社与中国广东省加强宣传推广2027年APEC的合作</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/623-7-34-15.png?w=800&ssl=1&quality=1"></div><p align="center"><em>广宁市加速消除下龙湾10处景点信号盲区 2027年力争全覆盖</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F623-7-34-15.png&q=75"></div><p align="center"><em>广宁市加速消除下龙湾10处景点信号盲区 2027年力争全覆盖</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南批准《至2035年国家水资源战略和2075年展望》</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F723-7-34-16.png&q=75"></div><p align="center"><em>越南批准《至2035年国家水资源战略和2075年展望》</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F423-7-34-12.png&q=75"></div><p align="center"><em>越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -390,33 +390,33 @@
 
 仪式上，越共中央总书记、国家主席苏林向公安部调查警察机关办公厅颁授了胡志明勋章和“人民武装力量英雄”称号，表彰该单位在革命事业、维护政治安全和社会治安秩序、建设和保卫祖国方面作出的重大贡献和取得的突出成就。（完）
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/223-7-34-9.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F223-7-34-9.png&q=75"></div>
 
 中央书记处常务书记陈锦秀：精简政治体系编制约5%—10% 不在各单位间平均分配
 
 12月22日下午，越共中央政治局委员、中央书记处常务书记陈锦秀与中央工作岗位设置和编制管理指导委员会举行工作会谈。
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/323-7-34-10.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F323-7-34-10.png&q=75"></div>
 
 越南国会主席陈青敏会见丹麦驻越南大使莉娜·甘德勒瑟·汉森
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/123-7-34-7.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F123-7-34-7.png&q=75"></div>
 
 越共中央总书记、国家主席苏林：忠诚、精干、先锋是军队青年锻炼的方针
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/523-7-34-13.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F523-7-34-13.png&q=75"></div>
 
 越南通讯社与中国广东省加强宣传推广2027年APEC的合作
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/623-7-34-15.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F623-7-34-15.png&q=75"></div>
 
 广宁市加速消除下龙湾10处景点信号盲区 2027年力争全覆盖
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F723-7-34-16.png&q=75"></div>
 
 越南批准《至2035年国家水资源战略和2075年展望》
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F423-7-34-12.png&q=75"></div>
 
 越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍
 
@@ -458,19 +458,19 @@
 
 越共中央总书记、国家主席苏林以及党和国家领导同志向各分会场直接参加过抗法战争的武装力量和人民代表赠送鲜花和礼品。 “胜利信念”电视直播晚会不仅弘扬了1946年12月19日《全民抗战号召书》的思想价值，以及全民、全面、长期抗战和主要依靠自身力量的抗战路线，还着眼于激发爱国情怀和民族自豪感，进一步坚定人民对党的领导的信心，发挥全民大团结和“民心阵势”的力量，为全民胜利落实越共第十四次全国代表大会决议注入动力。（完）
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/223-7-34-9.png?w=800&ssl=1&quality=1"></div><p align="center"><em>中央书记处常务书记陈锦秀：精简政治体系编制约5%—10% 不在各单位间平均分配</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F223-7-34-9.png&q=75"></div><p align="center"><em>中央书记处常务书记陈锦秀：精简政治体系编制约5%—10% 不在各单位间平均分配</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/323-7-34-10.png?w=800&ssl=1&quality=1"></div><p align="center"><em>越南国会主席陈青敏会见丹麦驻越南大使莉娜·甘德勒瑟·汉森</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F323-7-34-10.png&q=75"></div><p align="center"><em>越南国会主席陈青敏会见丹麦驻越南大使莉娜·甘德勒瑟·汉森</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/123-7-34-7.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越共中央总书记、国家主席苏林：忠诚、精干、先锋是军队青年锻炼的方针</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F123-7-34-7.png&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林：忠诚、精干、先锋是军队青年锻炼的方针</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/523-7-34-13.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南通讯社与中国广东省加强宣传推广2027年APEC的合作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F523-7-34-13.png&q=75"></div><p align="center"><em>越南通讯社与中国广东省加强宣传推广2027年APEC的合作</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/623-7-34-15.png?w=800&ssl=1&quality=1"></div><p align="center"><em>广宁市加速消除下龙湾10处景点信号盲区 2027年力争全覆盖</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F623-7-34-15.png&q=75"></div><p align="center"><em>广宁市加速消除下龙湾10处景点信号盲区 2027年力争全覆盖</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南批准《至2035年国家水资源战略和2075年展望》</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F723-7-34-16.png&q=75"></div><p align="center"><em>越南批准《至2035年国家水资源战略和2075年展望》</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F423-7-34-12.png&q=75"></div><p align="center"><em>越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -508,19 +508,19 @@
 
 必须重视建设全民国防体系、人民安全体系和全民国防阵势，建设革命化、正规化、精锐化、现代化的人民军队和人民公安力量。 越共中央总书记、国家主席苏林指出，必须坚定意志和决心，推动国家快速、可持续发展，牢牢把握民族的未来。党和国家始终重视对教育、科技的投入，为越南人民掌握关键技术创造条件，使越南企业能够自主设计、制造产品，并将产品推向世界市场。 越共中央总书记、国家主席苏林要求，必须赢得民心，发挥全民族大团结的力量。每个党委、每个国家机关、每名干部和党员，特别是主要负责人，都必须了解人民在担忧什么、期盼什么，哪些有利于人民的事情尚未落实，哪些给人民造成不便和损失的问题尚未纠正。属于哪个层级、哪个个人职责范围内的事情，就必须彻底解决。向人民作出的承诺，就必须兑现。 加强党的建设和整顿，坚决开展反腐败、反浪费、反不正之风斗争，保护那些敢想敢干、为共同利益勇于担当的干部，同样是为了维护人民对党的信任。只有党保持纯洁、坚强有力，与人民保持血肉联系，才能凝聚全民族的力量。 越共中央总书记、国家主席苏林强调，秉持全国抗战日的意志和精神，我们决心维护独立与自由，维护和平，建设和发展强盛国家，让越南国土上的每一个家庭都能安宁、富足、幸福。 在纪念典礼上，河内国家大学外语大学学生杨燕如代表青年一代发言，表达了对伟大的胡志明主席、光荣的党、各位英雄烈士、越南英雄母亲、伤病军人以及为民族独立自由作出贡献和牺牲的全国同胞的无限感恩之情。（完）
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/223-7-34-9.png?w=800&ssl=1&quality=1"></div><p align="center"><em>中央书记处常务书记陈锦秀：精简政治体系编制约5%—10% 不在各单位间平均分配</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F223-7-34-9.png&q=75"></div><p align="center"><em>中央书记处常务书记陈锦秀：精简政治体系编制约5%—10% 不在各单位间平均分配</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/323-7-34-10.png?w=800&ssl=1&quality=1"></div><p align="center"><em>越南国会主席陈青敏会见丹麦驻越南大使莉娜·甘德勒瑟·汉森</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F323-7-34-10.png&q=75"></div><p align="center"><em>越南国会主席陈青敏会见丹麦驻越南大使莉娜·甘德勒瑟·汉森</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/123-7-34-7.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越共中央总书记、国家主席苏林：忠诚、精干、先锋是军队青年锻炼的方针</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F123-7-34-7.png&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林：忠诚、精干、先锋是军队青年锻炼的方针</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/523-7-34-13.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南通讯社与中国广东省加强宣传推广2027年APEC的合作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F523-7-34-13.png&q=75"></div><p align="center"><em>越南通讯社与中国广东省加强宣传推广2027年APEC的合作</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/623-7-34-15.png?w=800&ssl=1&quality=1"></div><p align="center"><em>广宁市加速消除下龙湾10处景点信号盲区 2027年力争全覆盖</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F623-7-34-15.png&q=75"></div><p align="center"><em>广宁市加速消除下龙湾10处景点信号盲区 2027年力争全覆盖</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南批准《至2035年国家水资源战略和2075年展望》</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F723-7-34-16.png&q=75"></div><p align="center"><em>越南批准《至2035年国家水资源战略和2075年展望》</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F423-7-34-12.png&q=75"></div><p align="center"><em>越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -694,23 +694,23 @@
 
 会上，与会代表听取了关于健全指导委员会的决定。该委员会由17名成员组成，陈锦秀同志担任主任；中央组织部部长阮维玉担任常务副主任。会议通过了工作条例，并听取了关于2027—2031年阶段工作岗位设置和编制完善工作成果的报告。 陈锦秀同志在会议总结时要求指导委员会成员和中央组织部严格落实政治局的各项结论，以及2026年12月初苏林总书记、国家主席在全国视频会议总结讲话中提出的五项要求。该会议主题为完善政治体系工作岗位设置体系，将其与干部队伍建设和编制管理相结合。 五项要求重点包括：在机构调整后重新组织工作，明确各工作岗位的责任；以工作要求为依据选拔、安排、考核和培养干部；解决职责分工、分级和分权方面存在的问题；根据发展要求和服务人民的实际任务，合理分配2027—2031年阶段的编制；强化负责人对数据质量和人员配置方案的责任。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbajfD7TmANvUD_YnNfRv-WXgpQ15M3PdOFhv6axo3YAp_CuE1gm_d4cZuSIvVXgJdqLsTSNyukMjlAVgGFQ7KgnKcd8EC7nRiJ_vgGcIemTzXX5pesXfYueID3FgVkzNAkOi6pcjH22lYLVaDdpmc_vI/vnanet_potal-phien-hop-ban-chi-dao-trung-uong-ve-vi-tri-viec-lam-va-quan-ly-bien-che-9239112.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>vnanet_potal-phien-hop-ban-chi-dao-trung-uong-ve-vi-tri-viec-lam-va-quan-ly-bien-che-9239112.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbajfD7TmANvUD_YnNfRv-WXgpQ15M3PdOFhv6axo3YAp_CuE1gm_d4cZuSIvVXgJdqLsTSNyukMjlAVgGFQ7KgnKcd8EC7nRiJ_vgGcIemTzXX5pesXfYueID3FgVkzNAkOi6pcjH22lYLVaDdpmc_vI%2Fvnanet_potal-phien-hop-ban-chi-dao-trung-uong-ve-vi-tri-viec-lam-va-quan-ly-bien-che-9239112.jpg.avif&q=75"></div><p align="center"><em>vnanet_potal-phien-hop-ban-chi-dao-trung-uong-ve-vi-tri-viec-lam-va-quan-ly-bien-che-9239112.jpg</em></p>
 
 中央书记处常务书记陈锦秀发表总结讲话。图自越通社
 
 陈锦秀同志强调，各级党委书记和机关负责人必须直接领导、指导相关工作，并对其管理范围内的数据质量、工作岗位目录和编制方案负责。对于进度滞后或未达到要求的情况，必须查明原因，明确责任人并确定整改期限。 关于下一阶段的任务，陈锦秀同志要求加快完善工作岗位数据库和2027—2031年阶段编制方案，解决体制机制方面的障碍，继续精简组织机构，特别是事业单位。中央和地方各机关必须按照计划完善相关文件体系，确保各项工作顺畅落实到乡级。 陈锦秀同志表示，要继续精简政治体系内约5%—10%的编制。精简编制不能在各单位之间平均分配，而应在人员富余的单位实施，以便将人力资源留给真正需要的地方。申请增加编制的单位必须说明其重新安排工作和人员队伍的情况。 会上，中央书记处常务书记分配了各项任务，并要求指导委员会成员努力在2027年第一季度完成各项任务。（完）
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/323-7-34-10.png?w=800&ssl=1&quality=1"></div><p align="center"><em>越南国会主席陈青敏会见丹麦驻越南大使莉娜·甘德勒瑟·汉森</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F323-7-34-10.png&q=75"></div><p align="center"><em>越南国会主席陈青敏会见丹麦驻越南大使莉娜·甘德勒瑟·汉森</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/123-7-34-7.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越共中央总书记、国家主席苏林：忠诚、精干、先锋是军队青年锻炼的方针</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F123-7-34-7.png&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林：忠诚、精干、先锋是军队青年锻炼的方针</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/523-7-34-13.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南通讯社与中国广东省加强宣传推广2027年APEC的合作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F523-7-34-13.png&q=75"></div><p align="center"><em>越南通讯社与中国广东省加强宣传推广2027年APEC的合作</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/623-7-34-15.png?w=800&ssl=1&quality=1"></div><p align="center"><em>广宁市加速消除下龙湾10处景点信号盲区 2027年力争全覆盖</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F623-7-34-15.png&q=75"></div><p align="center"><em>广宁市加速消除下龙湾10处景点信号盲区 2027年力争全覆盖</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南批准《至2035年国家水资源战略和2075年展望》</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F723-7-34-16.png&q=75"></div><p align="center"><em>越南批准《至2035年国家水资源战略和2075年展望》</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F423-7-34-12.png&q=75"></div><p align="center"><em>越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F622-16-53-4.png&q=75"></div><p align="center"><em>中国全国政协主席王沪宁离开河内 结束访越行程</em></p>
 
@@ -752,29 +752,29 @@
 
 国会主席陈青敏赞同莉娜·甘德勒瑟·汉森大使的各项建议，重申越南国会将与丹麦议会密切配合，进一步深化议会合作，充分发挥立法和监督职能，为两国政府间各项承诺与协议的高效落地创造有利条件。（完）
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/223-7-34-9.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F223-7-34-9.png&q=75"></div>
 
 中央书记处常务书记陈锦秀：精简政治体系编制约5%—10% 不在各单位间平均分配
 
 12月22日下午，越共中央政治局委员、中央书记处常务书记陈锦秀与中央工作岗位设置和编制管理指导委员会举行工作会谈。
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/123-7-34-7.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F123-7-34-7.png&q=75"></div>
 
 越共中央总书记、国家主席苏林：忠诚、精干、先锋是军队青年锻炼的方针
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/523-7-34-13.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F523-7-34-13.png&q=75"></div>
 
 越南通讯社与中国广东省加强宣传推广2027年APEC的合作
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/623-7-34-15.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F623-7-34-15.png&q=75"></div>
 
 广宁市加速消除下龙湾10处景点信号盲区 2027年力争全覆盖
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F723-7-34-16.png&q=75"></div>
 
 越南批准《至2035年国家水资源战略和2075年展望》
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F423-7-34-12.png&q=75"></div>
 
 越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍
 
@@ -814,23 +814,23 @@
 
 会上的报告显示，全军青年在训练、战备、正规化建设，维护边境、海洋和岛屿主权，劳动生产以及执行国际任务等方面发挥了先锋作用。 紧扣2026年“决心研究，生产先进、现代化武器装备”主题，全军青年提出了2万多项创新设想。2025年和2026年两年间，军队青年创新奖共吸引12个领域的1716项科研成果参评，其中874项获奖。 2025年和2026年，数十万名干部、团员和青年参与帮助群众克服自然灾害造成的影响，筹集超过1550亿越盾，帮助群众克服困难；组织义诊、健康咨询，并为超过27.5万人次免费发放药品。 截至2026年12月17日，全军各单位青年参与搜寻、归集烈士遗骸，共归集5817具，完成率达83.1%。 会上，来自海军部队、边防部队和军队工业与电信集团的军队青年代表分享了自身锻炼和奋斗的成果，并表示决心出色完成各项任务。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbajfD7TmANvUD_YnNfRv-WXgn95vlFEx9uZrms4UvDdiduwT6JwMA0_AwgKIa3PlMzbH0_ixaupCuWhHaevOECRRkspKcHHsHWUL5dl3sR9C0f16V__xD2liIBOtvF_yPK2OrrVmUoJ4MGssOJh8JF7FB4nYBe2VcmYbb0AVqsVrw/vnanet_potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-mat-thanh-nien-quan-doi-tieu-bieu-nam-2026-9239425.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>vnanet_potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-mat-thanh-nien-quan-doi-tieu-bieu-nam-2026-9239425.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbajfD7TmANvUD_YnNfRv-WXgn95vlFEx9uZrms4UvDdiduwT6JwMA0_AwgKIa3PlMzbH0_ixaupCuWhHaevOECRRkspKcHHsHWUL5dl3sR9C0f16V__xD2liIBOtvF_yPK2OrrVmUoJ4MGssOJh8JF7FB4nYBe2VcmYbb0AVqsVrw%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-mat-thanh-nien-quan-doi-tieu-bieu-nam-2026-9239425.jpg.avif&q=75"></div><p align="center"><em>vnanet_potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-mat-thanh-nien-quan-doi-tieu-bieu-nam-2026-9239425.jpg</em></p>
 
 越共中央总书记、国家主席、中央军委书记苏林与军队优秀青年代表合影。图自越通社
 
 越共中央总书记、国家主席苏林在会上发表讲话时强调，建设现代化军队，首先必须拥有现代化的军。武器可以采购，技术可以转让，但智慧、胆识和战斗意志的锤炼，没有人能够代替。 苏林总书记、国家主席要求军队青年以“忠诚、精干、先锋”为锻炼方针。其中，要忠于祖国、忠于党、忠于人民；不断学习，提高专业水平，掌握现代化武器装备和技术；主动承担新任务、艰巨任务，敢于思考、敢于行动、敢于为共同利益承担责任。 对于各级党委、指挥机关和职能部门，苏林总书记、国家主席建议及早发现、吸引和培养人才；根据任务要求改革教育、培训和训练工作；大胆向年轻人交付新任务、艰巨任务，并做到人尽其才、适时重用。 苏林总书记、国家主席指出，要切实关心部队的住房、收入、学习和研究条件以及物质和精神生活，尤其是工作在偏远地区、边境和海岛地区的年轻干部；进一步关心女军人和少数民族青年。同时，要协调做好职业指导、职业培训工作，为完成兵役的青年提供就业支持。 苏林总书记、国家主席建议中央军委和国防部将关心、培养青年一代视为一项长期战略任务，保护那些敢于为共同利益思考、行动的人。（完）
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/223-7-34-9.png?w=800&ssl=1&quality=1"></div><p align="center"><em>中央书记处常务书记陈锦秀：精简政治体系编制约5%—10% 不在各单位间平均分配</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F223-7-34-9.png&q=75"></div><p align="center"><em>中央书记处常务书记陈锦秀：精简政治体系编制约5%—10% 不在各单位间平均分配</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/323-7-34-10.png?w=800&ssl=1&quality=1"></div><p align="center"><em>越南国会主席陈青敏会见丹麦驻越南大使莉娜·甘德勒瑟·汉森</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F323-7-34-10.png&q=75"></div><p align="center"><em>越南国会主席陈青敏会见丹麦驻越南大使莉娜·甘德勒瑟·汉森</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/523-7-34-13.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南通讯社与中国广东省加强宣传推广2027年APEC的合作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F523-7-34-13.png&q=75"></div><p align="center"><em>越南通讯社与中国广东省加强宣传推广2027年APEC的合作</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/623-7-34-15.png?w=800&ssl=1&quality=1"></div><p align="center"><em>广宁市加速消除下龙湾10处景点信号盲区 2027年力争全覆盖</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F623-7-34-15.png&q=75"></div><p align="center"><em>广宁市加速消除下龙湾10处景点信号盲区 2027年力争全覆盖</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南批准《至2035年国家水资源战略和2075年展望》</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F723-7-34-16.png&q=75"></div><p align="center"><em>越南批准《至2035年国家水资源战略和2075年展望》</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F423-7-34-12.png&q=75"></div><p align="center"><em>越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F622-16-53-4.png&q=75"></div><p align="center"><em>中国全国政协主席王沪宁离开河内 结束访越行程</em></p>
 
@@ -862,29 +862,29 @@
 
 在赴中国出席2026年APEC领导人会议周并开展双边活动期间，越共中央总书记、国家主席苏林会见中共中央政治局委员、广东省委书记黄坤明，建议双方继续有效发挥广东省与越南各部委和地方之间的合作机制。越通社社长武越庄表示，此次工作会谈是落实越共中央总书记、国家主席苏林指示的一项举措；此次越通社与广东省委宣传部的工作会谈，以及越通社与南方传媒集团建立合作关系，将有助于加强宣传推广两国的发展潜力和优势。 特别是在广东省深圳市刚刚成功举办2026年APEC领导人非正式会议周、越南将担任2027年APEC东道主的背景下，越通社社长武越庄高度评价建立“从深圳到富国”APEC媒体传播合作计划框架的建议。这不仅是两个APEC举办地之间的旅程，也是落实各成员经济体共同承诺的旅程。 会谈中，双方就今后的媒体合作方向和内容进行了交流，重点围绕分享APEC信息组织工作经验、加强对越南举办的2027年APEC相关活动及各举办地的宣传推广等方面展开。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbajfD7TmANvUD_YnNfRv-WXgwZO6DMrD70DNfT6RHbQEPL84FOkzSl5arNDCi6At82armmIQ1fRExi-sxrUlLJ-5W_t1C1t8ajOw8K3GsmUG6cQoKcPJEd2lkKBikOkrx7tvGt8eny-KLmUBqyXQvBRGfXBPUc5G3T5R-GZy427qp/vnanet_potal-thong-tan-xa-viet-nam-lam-viec-voi-ban-tuyen-truyen-tinh-uy-quang-dong-trung-quoc-9239539.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>vnanet_potal-thong-tan-xa-viet-nam-lam-viec-voi-ban-tuyen-truyen-tinh-uy-quang-dong-trung-quoc-9239539.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbajfD7TmANvUD_YnNfRv-WXgwZO6DMrD70DNfT6RHbQEPL84FOkzSl5arNDCi6At82armmIQ1fRExi-sxrUlLJ-5W_t1C1t8ajOw8K3GsmUG6cQoKcPJEd2lkKBikOkrx7tvGt8eny-KLmUBqyXQvBRGfXBPUc5G3T5R-GZy427qp%2Fvnanet_potal-thong-tan-xa-viet-nam-lam-viec-voi-ban-tuyen-truyen-tinh-uy-quang-dong-trung-quoc-9239539.jpg.avif&q=75"></div><p align="center"><em>vnanet_potal-thong-tan-xa-viet-nam-lam-viec-voi-ban-tuyen-truyen-tinh-uy-quang-dong-trung-quoc-9239539.jpg</em></p>
 
 越通社编辑秘书与对外关系部代表和南方国际传播中心代表签署合作协议。图自越通社
 
 值此机会，越通社领导、广东省委宣传部和南方传媒集团代表共同举行“APEC：从广东到富国”联合宣传计划启动仪式。越通社编辑秘书与对外关系部代表和南方国际传播中心代表签署了合作协议。 在越南宣传推广广东文化和旅游 同日下午，2026年广东文化旅游推广活动在河内中国文化中心举行。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbajfD7TmANvUD_YnNfRv-WXiRgbU_yIVL7ZiJSja4HZ-BUPkNxL-WpMKG2-imgGktHjswqsIP_LEp82kUO0APDQUSDqSf9HjZ75vd0ZdB7mjTVAiBO1TqADKoo1SgT8mrr6FwXBnJYLgzc2pvtOMH7yc/vnanet_potal-chuong-trinh-quang-ba-van-hoa-va-du-lich-quang-dong-tai-viet-nam-9239216.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>vnanet_potal-chuong-trinh-quang-ba-van-hoa-va-du-lich-quang-dong-tai-viet-nam-9239216.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbajfD7TmANvUD_YnNfRv-WXiRgbU_yIVL7ZiJSja4HZ-BUPkNxL-WpMKG2-imgGktHjswqsIP_LEp82kUO0APDQUSDqSf9HjZ75vd0ZdB7mjTVAiBO1TqADKoo1SgT8mrr6FwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-chuong-trinh-quang-ba-van-hoa-va-du-lich-quang-dong-tai-viet-nam-9239216.jpg.avif&q=75"></div><p align="center"><em>vnanet_potal-chuong-trinh-quang-ba-van-hoa-va-du-lich-quang-dong-tai-viet-nam-9239216.jpg</em></p>
 
 双方企业在2026年广东文化旅游推广活动框架内签署合作协议。图自越通社
 
 活动上，广东省通过文艺节目和岭南文化体验活动，介绍了当地独特的历史、文化、自然风光和饮食特色。活动亮点包括咏春拳武术表演与古筝、琵琶演奏相结合，以及广东剪纸艺术展示、佛山木版年画印制、潮州工夫茶品鉴和香云纱织造技艺体验等活动。 越南文化、体育与旅游部副部长谢光东在活动上发表讲话，高度评价在河内举办广东文化旅游推广活动，通过介绍非物质文化遗产、推广旅游产品、展示传统艺术以及促进两国旅游企业对接等活动，宣传推广广东文化和旅游。此次活动不仅有助于越南公众进一步了解广东独特的文化价值和旅游潜力，也为双方管理机构、企业以及文化旅游组织交流、寻找合作机会创造了切实契机。 中国驻越南大使何炜认为，越南在自然风光、文化遗产和饮食方面拥有诸多优势。与此同时，广东是中国对外开放政策的重要门户。大使希望，此次活动能够进一步推动广东与越南文化和旅游合作向纵深发展，取得务实成果；同时鼓励两国旅游企业加强对接、拓展合作、提升服务质量。从而让更多越南游客有机会前往广东，进一步了解中国，也让更多广东游客到越南体验当地的自然风光、文化和风土人情。（完）
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/223-7-34-9.png?w=800&ssl=1&quality=1"></div><p align="center"><em>中央书记处常务书记陈锦秀：精简政治体系编制约5%—10% 不在各单位间平均分配</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F223-7-34-9.png&q=75"></div><p align="center"><em>中央书记处常务书记陈锦秀：精简政治体系编制约5%—10% 不在各单位间平均分配</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/323-7-34-10.png?w=800&ssl=1&quality=1"></div><p align="center"><em>越南国会主席陈青敏会见丹麦驻越南大使莉娜·甘德勒瑟·汉森</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F323-7-34-10.png&q=75"></div><p align="center"><em>越南国会主席陈青敏会见丹麦驻越南大使莉娜·甘德勒瑟·汉森</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/123-7-34-7.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越共中央总书记、国家主席苏林：忠诚、精干、先锋是军队青年锻炼的方针</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F123-7-34-7.png&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林：忠诚、精干、先锋是军队青年锻炼的方针</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/623-7-34-15.png?w=800&ssl=1&quality=1"></div><p align="center"><em>广宁市加速消除下龙湾10处景点信号盲区 2027年力争全覆盖</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F623-7-34-15.png&q=75"></div><p align="center"><em>广宁市加速消除下龙湾10处景点信号盲区 2027年力争全覆盖</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南批准《至2035年国家水资源战略和2075年展望》</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F723-7-34-16.png&q=75"></div><p align="center"><em>越南批准《至2035年国家水资源战略和2075年展望》</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F423-7-34-12.png&q=75"></div><p align="center"><em>越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F622-16-53-4.png&q=75"></div><p align="center"><em>中国全国政协主席王沪宁离开河内 结束访越行程</em></p>
 
@@ -928,29 +928,29 @@ Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027
 
 消除移动信号“盲区”不仅有助于提升旅游品质，还将为通过GPS监控船只、发布气象预警以及开展海上搜救工作提供有力支撑。（完）
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/223-7-34-9.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F223-7-34-9.png&q=75"></div>
 
 中央书记处常务书记陈锦秀：精简政治体系编制约5%—10% 不在各单位间平均分配
 
 12月22日下午，越共中央政治局委员、中央书记处常务书记陈锦秀与中央工作岗位设置和编制管理指导委员会举行工作会谈。
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/323-7-34-10.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F323-7-34-10.png&q=75"></div>
 
 越南国会主席陈青敏会见丹麦驻越南大使莉娜·甘德勒瑟·汉森
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/123-7-34-7.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F123-7-34-7.png&q=75"></div>
 
 越共中央总书记、国家主席苏林：忠诚、精干、先锋是军队青年锻炼的方针
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/523-7-34-13.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F523-7-34-13.png&q=75"></div>
 
 越南通讯社与中国广东省加强宣传推广2027年APEC的合作
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F723-7-34-16.png&q=75"></div>
 
 越南批准《至2035年国家水资源战略和2075年展望》
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F423-7-34-12.png&q=75"></div>
 
 越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍
 
@@ -1002,29 +1002,29 @@ Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027
 
 展望2075年，越南力争建成先进、现代、高效的水资源治理体系，全面运用数字孪生技术开展水资源调配，完善从水源到用水主体的统一管理法律体系，使国家水资源安全指数跻身全球水资源安全保障水平较高的国家行列。（完）
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/223-7-34-9.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F223-7-34-9.png&q=75"></div>
 
 中央书记处常务书记陈锦秀：精简政治体系编制约5%—10% 不在各单位间平均分配
 
 12月22日下午，越共中央政治局委员、中央书记处常务书记陈锦秀与中央工作岗位设置和编制管理指导委员会举行工作会谈。
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/323-7-34-10.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F323-7-34-10.png&q=75"></div>
 
 越南国会主席陈青敏会见丹麦驻越南大使莉娜·甘德勒瑟·汉森
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/123-7-34-7.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F123-7-34-7.png&q=75"></div>
 
 越共中央总书记、国家主席苏林：忠诚、精干、先锋是军队青年锻炼的方针
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/523-7-34-13.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F523-7-34-13.png&q=75"></div>
 
 越南通讯社与中国广东省加强宣传推广2027年APEC的合作
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/623-7-34-15.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F623-7-34-15.png&q=75"></div>
 
 广宁市加速消除下龙湾10处景点信号盲区 2027年力争全覆盖
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F423-7-34-12.png&q=75"></div>
 
 越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍
 
@@ -1064,23 +1064,23 @@ Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027
 
 为严明纪律规矩作出突出贡献 据会议报告显示，2026年，监察部门朝着突出重点、聚焦关键的方向创新工作方式，集中力量排查易滋生腐败、浪费和消极现象的领域。单次监察平均时长缩短约80%，从平均492天降至100天以内。通过加强督促落实监察结论，共追回资金并以其他方式处理涉款合计6.613万亿越盾。共有340359人申报财产和收入，其中5519人接受核查。政府监察总署还参谋制定并推动越共中央政治局颁布关于创新监察工作的第32-NQ/TW号决议；完成监察部门约98%档案文件的数字化工作，并将数字数据平台投入试运行。 2027年，监察部门将集中力量贯彻落实第32-NQ/TW号决议，清理积压的监察结论，提高违法资产追缴率；从基层及时化解申诉控告，减少复杂、久拖不决及越级上访案件的发生；同时继续完善体制机制，推进《监察法（修正案）》立法工作；大力推进数字化转型，完善国家申诉控告数据库，并切实提升监察干部队伍整体素质。 黎明兴总理在会上发表讲话时对监察部门在严明纪律、查处违纪违法、纾困解难、释放资源活力、维护民众合法权益及巩固社会信心方面作出的贡献给予表扬。他强调，监察工作必须紧扣党在各个阶段的方针主张和国家发展要求，对阻碍发展、引发群众不满的问题优先开展监察；选准重点并一抓到底，只有彻底纠正违规行为、追回资产并处理违规人员，监察工作才真正取得成效。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/bm_Gc5-34oNJAjY-Fe6D2-bogAWWXlsndjwitK6yAZ-hhtpI7kt911UYDkeH9hxzckO_6gTs7nD1GSMEDBZ5y0Urs22oVNtu9o0BFsheLq9kONhv-0-vYmPQqM2KFWMJbeqAYYZJ0HYD0VxKpFhMb5UVQ-8l5EvH1mIXgKIsuHafXBPUc5G3T5R-GZy427qp/vnanet_potal-thu-tuong-le-minh-hung-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-nganh-thanh-tra-9239369.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>vnanet_potal-thu-tuong-le-minh-hung-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-nganh-thanh-tra-9239369.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fbm_Gc5-34oNJAjY-Fe6D2-bogAWWXlsndjwitK6yAZ-hhtpI7kt911UYDkeH9hxzckO_6gTs7nD1GSMEDBZ5y0Urs22oVNtu9o0BFsheLq9kONhv-0-vYmPQqM2KFWMJbeqAYYZJ0HYD0VxKpFhMb5UVQ-8l5EvH1mIXgKIsuHafXBPUc5G3T5R-GZy427qp%2Fvnanet_potal-thu-tuong-le-minh-hung-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-nganh-thanh-tra-9239369.jpg.avif&q=75"></div><p align="center"><em>vnanet_potal-thu-tuong-le-minh-hung-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-nganh-thanh-tra-9239369.jpg</em></p>
 
 黎明兴总理同与会代表合影。图自越通社
 
 黎明兴总理表示，中央和政治局确定，2027年是加速推进、实现突破、积蓄势头、营造态势、凝聚力量，以实现整个任期发展目标的一年。因此，当前迫切需要高效动员并利用一切资源，彻底厉行节约，同时严明纪律规矩，确保投资与营商环境透明公平，其中监察部门发挥着至关重要的作用。 不仅要查处违规违纪，更要主动预防和预警风险 黎明兴总理强调，要实现快速发展，机构必须清正、干部必须廉洁、公务活动必须严明纪律。他指出，监察工作不仅在于发现并处理违规行为，更要注重未雨绸缪、从基层开展预防、预警和风险管控；特别是要识别法律制度中的不足与空白并提出完善建议，助力打通堵点瓶颈、释放发展资源，从而妥善处理好严格管控与促进发展之间的关系。 本着这一精神，黎明兴总理要求政府监察总署党委、监察部门以及各地方在贯彻落实第32-NQ/TW号决议和第118-KL/TW号结论时必须明确责任、进度与成效。关于落实《监察法》修订主张，他要求必须与司法部、政府办公厅及有关机关密切配合，抓紧起草完善，确保按期将法律草案提请政府审议，预计时间在2027年第一季度。 黎明兴总理同时要求组织架构必须精简、统一、专业、畅通，契合两级地方政府体制并紧贴基层实际。监察项目的选定与实施需以数据分析和风险评估为依据，聚焦民众和企业关切的问题；避免面面俱到、重复检查和职能交叉，绝不给守法单位增添负担。监察结论须做到客观、准确、及时、可行；处理建议须明确具体执行机关、责任人及完成时限。 黎明兴总理还指出，要进一步加强党的建设和整顿工作；严明纪律、强化权力制约、严肃查处公务违法行为，努力打造一支廉洁、有担当、专业、现代化的监察队伍。监察干部需不断提升专业素养，秉持公正之心，坚决督促落实各项监察建议。纪律必须通过行动来彰显，责任必须用实效来证明。（完）
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/223-7-34-9.png?w=800&ssl=1&quality=1"></div><p align="center"><em>中央书记处常务书记陈锦秀：精简政治体系编制约5%—10% 不在各单位间平均分配</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F223-7-34-9.png&q=75"></div><p align="center"><em>中央书记处常务书记陈锦秀：精简政治体系编制约5%—10% 不在各单位间平均分配</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/323-7-34-10.png?w=800&ssl=1&quality=1"></div><p align="center"><em>越南国会主席陈青敏会见丹麦驻越南大使莉娜·甘德勒瑟·汉森</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F323-7-34-10.png&q=75"></div><p align="center"><em>越南国会主席陈青敏会见丹麦驻越南大使莉娜·甘德勒瑟·汉森</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/123-7-34-7.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越共中央总书记、国家主席苏林：忠诚、精干、先锋是军队青年锻炼的方针</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F123-7-34-7.png&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林：忠诚、精干、先锋是军队青年锻炼的方针</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/523-7-34-13.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南通讯社与中国广东省加强宣传推广2027年APEC的合作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F523-7-34-13.png&q=75"></div><p align="center"><em>越南通讯社与中国广东省加强宣传推广2027年APEC的合作</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/623-7-34-15.png?w=800&ssl=1&quality=1"></div><p align="center"><em>广宁市加速消除下龙湾10处景点信号盲区 2027年力争全覆盖</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F623-7-34-15.png&q=75"></div><p align="center"><em>广宁市加速消除下龙湾10处景点信号盲区 2027年力争全覆盖</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南批准《至2035年国家水资源战略和2075年展望》</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F723-7-34-16.png&q=75"></div><p align="center"><em>越南批准《至2035年国家水资源战略和2075年展望》</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F622-16-53-4.png&q=75"></div><p align="center"><em>中国全国政协主席王沪宁离开河内 结束访越行程</em></p>
 
@@ -1128,33 +1128,33 @@ Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027
 
 21日晚，中共中央政治局常委、全国政协主席王沪宁和中国共产党代表团、中国驻越南大使何炜出席了《山水同鸣》中越友好音乐会。越南领导代表一同参加。（完）
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/223-7-34-9.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F223-7-34-9.png&q=75"></div>
 
 中央书记处常务书记陈锦秀：精简政治体系编制约5%—10% 不在各单位间平均分配
 
 12月22日下午，越共中央政治局委员、中央书记处常务书记陈锦秀与中央工作岗位设置和编制管理指导委员会举行工作会谈。
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/323-7-34-10.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F323-7-34-10.png&q=75"></div>
 
 越南国会主席陈青敏会见丹麦驻越南大使莉娜·甘德勒瑟·汉森
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/123-7-34-7.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F123-7-34-7.png&q=75"></div>
 
 越共中央总书记、国家主席苏林：忠诚、精干、先锋是军队青年锻炼的方针
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/523-7-34-13.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F523-7-34-13.png&q=75"></div>
 
 越南通讯社与中国广东省加强宣传推广2027年APEC的合作
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/623-7-34-15.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F623-7-34-15.png&q=75"></div>
 
 广宁市加速消除下龙湾10处景点信号盲区 2027年力争全覆盖
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F723-7-34-16.png&q=75"></div>
 
 越南批准《至2035年国家水资源战略和2075年展望》
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F423-7-34-12.png&q=75"></div>
 
 越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍
 
@@ -1216,33 +1216,33 @@ Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027
 
 115年前，年轻的阮必成从马赛港开启了寻求救国之路；今天，这段历史依然被人们铭记，对胡志明主席的敬爱也在一代代人中延续。郑德海大使希望，马赛继续成为珍藏这段历史和越法友谊的重要见证，让1911年的故事激励后代坚定走向未来，以开放的姿态拥抱世界。(完)
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/223-7-34-9.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F223-7-34-9.png&q=75"></div>
 
 中央书记处常务书记陈锦秀：精简政治体系编制约5%—10% 不在各单位间平均分配
 
 12月22日下午，越共中央政治局委员、中央书记处常务书记陈锦秀与中央工作岗位设置和编制管理指导委员会举行工作会谈。
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/323-7-34-10.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F323-7-34-10.png&q=75"></div>
 
 越南国会主席陈青敏会见丹麦驻越南大使莉娜·甘德勒瑟·汉森
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/123-7-34-7.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F123-7-34-7.png&q=75"></div>
 
 越共中央总书记、国家主席苏林：忠诚、精干、先锋是军队青年锻炼的方针
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/523-7-34-13.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F523-7-34-13.png&q=75"></div>
 
 越南通讯社与中国广东省加强宣传推广2027年APEC的合作
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/623-7-34-15.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F623-7-34-15.png&q=75"></div>
 
 广宁市加速消除下龙湾10处景点信号盲区 2027年力争全覆盖
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F723-7-34-16.png&q=75"></div>
 
 越南批准《至2035年国家水资源战略和2075年展望》
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F423-7-34-12.png&q=75"></div>
 
 越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍
 
@@ -1282,19 +1282,19 @@ Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027
 
 她建议，中小微企业尽早建立规范的财务管理制度，充分利用免费会计软件和数字平台，加强税务规划和现金流管理。对于考虑转型的个体工商户，则应结合自身经营规模和成本结构审慎决策，确保真正将政策红利转化为发展动力。(完)
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/223-7-34-9.png?w=800&ssl=1&quality=1"></div><p align="center"><em>中央书记处常务书记陈锦秀：精简政治体系编制约5%—10% 不在各单位间平均分配</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F223-7-34-9.png&q=75"></div><p align="center"><em>中央书记处常务书记陈锦秀：精简政治体系编制约5%—10% 不在各单位间平均分配</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/323-7-34-10.png?w=800&ssl=1&quality=1"></div><p align="center"><em>越南国会主席陈青敏会见丹麦驻越南大使莉娜·甘德勒瑟·汉森</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F323-7-34-10.png&q=75"></div><p align="center"><em>越南国会主席陈青敏会见丹麦驻越南大使莉娜·甘德勒瑟·汉森</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/123-7-34-7.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越共中央总书记、国家主席苏林：忠诚、精干、先锋是军队青年锻炼的方针</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F123-7-34-7.png&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林：忠诚、精干、先锋是军队青年锻炼的方针</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/523-7-34-13.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南通讯社与中国广东省加强宣传推广2027年APEC的合作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F523-7-34-13.png&q=75"></div><p align="center"><em>越南通讯社与中国广东省加强宣传推广2027年APEC的合作</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/623-7-34-15.png?w=800&ssl=1&quality=1"></div><p align="center"><em>广宁市加速消除下龙湾10处景点信号盲区 2027年力争全覆盖</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F623-7-34-15.png&q=75"></div><p align="center"><em>广宁市加速消除下龙湾10处景点信号盲区 2027年力争全覆盖</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南批准《至2035年国家水资源战略和2075年展望》</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F723-7-34-16.png&q=75"></div><p align="center"><em>越南批准《至2035年国家水资源战略和2075年展望》</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F423-7-34-12.png&q=75"></div><p align="center"><em>越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -1328,19 +1328,19 @@ Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027
 
 从供应进度看，2027年上半年可供出口的商品大米预计为516.2万吨，占全年供应量的近63%，其中2月和3月合计超过400万吨。下半年供应量预计超过300万吨，主要集中在8月和9月。 农业与环境部指出，上述数据仅反映2027年稻谷收获产量扣除国内需求后的商品大米供应能力，尚未计入上年结转库存和进口量，并非实际出口量预测。相关数据将根据生产进度、天气、水资源状况及市场需求变化持续更新。 为保障粮食安全和出口稳定，该部将加强生产监测，合理安排种植季节和品种结构，推动稻米生产、收购、加工和销售全产业链合作，提高商品大米质量。同时，加强数字化应用，建立统一的生产和供应数据库，完善中央与地方之间的数据共享机制。 农业与环境部还建议工贸部加强与地方及相关企业的协调，规范稻米收购活动，公开收购网点和价格信息，促进生产者、合作社、加工企业和出口商之间的合作。两部将进一步完善大米进出口经营规定及相关技术标准，推动生产合作、产品包销和品牌建设，为相关措施于2028年1月1日起实施做好准备。（完）
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/223-7-34-9.png?w=800&ssl=1&quality=1"></div><p align="center"><em>中央书记处常务书记陈锦秀：精简政治体系编制约5%—10% 不在各单位间平均分配</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F223-7-34-9.png&q=75"></div><p align="center"><em>中央书记处常务书记陈锦秀：精简政治体系编制约5%—10% 不在各单位间平均分配</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/323-7-34-10.png?w=800&ssl=1&quality=1"></div><p align="center"><em>越南国会主席陈青敏会见丹麦驻越南大使莉娜·甘德勒瑟·汉森</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F323-7-34-10.png&q=75"></div><p align="center"><em>越南国会主席陈青敏会见丹麦驻越南大使莉娜·甘德勒瑟·汉森</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/123-7-34-7.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越共中央总书记、国家主席苏林：忠诚、精干、先锋是军队青年锻炼的方针</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F123-7-34-7.png&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林：忠诚、精干、先锋是军队青年锻炼的方针</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/523-7-34-13.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南通讯社与中国广东省加强宣传推广2027年APEC的合作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F523-7-34-13.png&q=75"></div><p align="center"><em>越南通讯社与中国广东省加强宣传推广2027年APEC的合作</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/623-7-34-15.png?w=800&ssl=1&quality=1"></div><p align="center"><em>广宁市加速消除下龙湾10处景点信号盲区 2027年力争全覆盖</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F623-7-34-15.png&q=75"></div><p align="center"><em>广宁市加速消除下龙湾10处景点信号盲区 2027年力争全覆盖</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南批准《至2035年国家水资源战略和2075年展望》</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F723-7-34-16.png&q=75"></div><p align="center"><em>越南批准《至2035年国家水资源战略和2075年展望》</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F423-7-34-12.png&q=75"></div><p align="center"><em>越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -1372,25 +1372,25 @@ Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027
 
 黎明兴指出，当前世界形势复杂多变，对越南实现国家战略目标产生迅速而直接的影响。科学技术、人工智能、半导体、生物技术和量子技术的快速发展，正在深刻改变生产方式、商业模式和全球经济结构。 他强调，2027年是落实越共十四大决议以及国会、政府经济社会发展决议的“加速突破之年”。科学技术行业必须在组织实施方面实现实质性突破，重点创造具体价值和产品，提高劳动生产率、经济内生能力和竞争力。 完善体制机制，破解科研资金障碍 黎明兴要求科学与技术部特别重视党建工作，把党建工作与行业政治任务紧密结合，加强党的全面领导，提高党组织的领导能力和战斗力，保持内部团结，严明纪律规矩，强化表率责任。 在完善体制机制方面，要继续提高政策组织实施效率，推动机制和政策落地。除推进法律文件制定工作外，要在全面梳理法律规范体系后，尽快提出修改、补充属于科学与技术部职权范围内的相关文件。 他要求科学与技术部会同公安部、财政部，大胆提出突破性、具体的解决方案，破解科学技术领域财政机制方面的障碍。黎明兴建议大胆开展试点，下放权限，向各部委和地方直接分配预算，由其自主决定资金使用，并接受部分可控风险，以产出成果、应用成效和实际贡献作为评价标准。 推动企业参与科研全过程，加快成果商业化
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/O5BReVH7NCsaZPGDEgQwp2ELXA5L1WKDHp-9izRhHwt3HMUUgbiHxSV_H3bXTEnCTMg4wzgxwornUWCJqol0AvtitPAykkFN60hd04y4rbxKL70JcEN7mR5Mlzdx0NJmXD2ruD36Sb5pxYitr-1HOILKwkmOmxnatuwYa7Bd0YWaAftRr_aAKkSTqFurj-Gb/vnanet-potal-thu-tuong-le-minh-hung-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-cua-bo-khoa-hoc-va-cong-nghe-9238178.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>vnanet-potal-thu-tuong-le-minh-hung-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-cua-bo-khoa-hoc-va-cong-nghe-9238178.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FO5BReVH7NCsaZPGDEgQwp2ELXA5L1WKDHp-9izRhHwt3HMUUgbiHxSV_H3bXTEnCTMg4wzgxwornUWCJqol0AvtitPAykkFN60hd04y4rbxKL70JcEN7mR5Mlzdx0NJmXD2ruD36Sb5pxYitr-1HOILKwkmOmxnatuwYa7Bd0YWaAftRr_aAKkSTqFurj-Gb%2Fvnanet-potal-thu-tuong-le-minh-hung-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-cua-bo-khoa-hoc-va-cong-nghe-9238178.jpg.avif&q=75"></div><p align="center"><em>vnanet-potal-thu-tuong-le-minh-hung-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-cua-bo-khoa-hoc-va-cong-nghe-9238178.jpg</em></p>
 
 黎明兴总理发表讲话 图自越通社
 
 黎明兴总理要求，2027年已经交给各部委、行业和部分地方的核心技术及战略产品必须形成具体成果，能够应用于各部委和地方的管理工作，服务有关行业和领域，特别是医疗卫生、农业与环境、工贸、建设、国防和安全等重点领域。 科学与技术部要继续发挥桥梁作用，加强部委、地方、研究院所、高校和企业之间的联系，取得具体成果，为国家经济增长作出实际贡献。 对于企业提出率先试验和应用科技产品、成为新技术产品首批用户的建议，黎明兴表示赞同。他要求科学与技术部公开各部委、行业和地方的技术研究与应用需求，同时明确需要调动的国家预算和社会资源，邀请科学家、研究院所、高校和企业共同参与解决。 黎明兴指出，除2027年战略性和经常性任务外，政府还确定了四个优先领域。科学与技术部应尽早调查评估越南企业的技术自主能力和科技应用准备程度，并与各部委协调提出相关任务和解决方案，支持企业技术革新、提升竞争力，为可持续增长作出贡献。 他还要求具体部署相关任务，促进企业从确定技术需求、委托科研、开展试验到生产和市场开发全过程参与；加强政府采购，推动科研成果商业化，完善以应用价值和商业化能力为依据的成果验收标准；推动科学技术和创新发展基金协同运行，促使风险投资基金投入运营，提高创新中心和科技交易平台的运行效率，加强知识产权保护，并研究提出新的机制和措施，调动社会资源发展科学技术。 黎明兴要求加快科学技术、创新和数字化转型资金的分配与拨付，提高资金使用效率；继续大力推进数字化转型，完善各部委和地方基础设施，确保互联互通、协调统一，更好服务国家治理、行政管理以及人民和企业，特别是加强国家级和行业数据库建设。 同时，科学与技术部要重视高素质人才培养，吸引和重用人才，加强科技外交，并与有关部委协调落实人才吸引和使用政策，吸引国内外知识分子、科学家和专家，为科研创新创造有利环境，使科研人员能够安心开展研究、创新和贡献。 黎明兴要求科学与技术部认真研究中央检查委员会关于落实第57号决议的监督报告。报告指出，落实过程中存在六大瓶颈和五项需要防范、管控的风险。该部应据此主动向政府和中央第57号决议指导委员会提出建议，从2027年初制定相关任务和解决方案，集中力量彻底解决瓶颈，有效管控落实过程中的风险。 黎明兴指出，党、国家、国会和政府始终高度重视科学技术事业，为行业履行肩负的使命创造了前所未有的有利条件。当前迫切需要把体制机制和资源转化为产品，把知识和技术转化为具体经济社会价值，把政治决心转化为推动经济增长、改善人民生活的实际成果。 黎明兴相信，凭借团结传统、创新精神、智慧、胆识和奋发向上的愿望，科学技术全行业和科学与技术部将圆满完成2027年各项目标任务，为建设富强、文明、繁荣、幸福的国家作出贡献。（完）
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/223-7-34-9.png?w=800&ssl=1&quality=1"></div><p align="center"><em>中央书记处常务书记陈锦秀：精简政治体系编制约5%—10% 不在各单位间平均分配</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F223-7-34-9.png&q=75"></div><p align="center"><em>中央书记处常务书记陈锦秀：精简政治体系编制约5%—10% 不在各单位间平均分配</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/323-7-34-10.png?w=800&ssl=1&quality=1"></div><p align="center"><em>越南国会主席陈青敏会见丹麦驻越南大使莉娜·甘德勒瑟·汉森</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F323-7-34-10.png&q=75"></div><p align="center"><em>越南国会主席陈青敏会见丹麦驻越南大使莉娜·甘德勒瑟·汉森</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/123-7-34-7.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越共中央总书记、国家主席苏林：忠诚、精干、先锋是军队青年锻炼的方针</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F123-7-34-7.png&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林：忠诚、精干、先锋是军队青年锻炼的方针</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/523-7-34-13.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南通讯社与中国广东省加强宣传推广2027年APEC的合作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F523-7-34-13.png&q=75"></div><p align="center"><em>越南通讯社与中国广东省加强宣传推广2027年APEC的合作</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/623-7-34-15.png?w=800&ssl=1&quality=1"></div><p align="center"><em>广宁市加速消除下龙湾10处景点信号盲区 2027年力争全覆盖</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F623-7-34-15.png&q=75"></div><p align="center"><em>广宁市加速消除下龙湾10处景点信号盲区 2027年力争全覆盖</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南批准《至2035年国家水资源战略和2075年展望》</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F723-7-34-16.png&q=75"></div><p align="center"><em>越南批准《至2035年国家水资源战略和2075年展望》</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F423-7-34-12.png&q=75"></div><p align="center"><em>越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -1444,33 +1444,33 @@ Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027
 
 对于出境前检测结果未呈阴性的人员：从入境口岸到居住地的过程中，尽可能减少沿途停车；避免与周围的人密切接触。
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/223-7-34-9.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F223-7-34-9.png&q=75"></div>
 
 中央书记处常务书记陈锦秀：精简政治体系编制约5%—10% 不在各单位间平均分配
 
 12月22日下午，越共中央政治局委员、中央书记处常务书记陈锦秀与中央工作岗位设置和编制管理指导委员会举行工作会谈。
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/323-7-34-10.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F323-7-34-10.png&q=75"></div>
 
 越南国会主席陈青敏会见丹麦驻越南大使莉娜·甘德勒瑟·汉森
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/123-7-34-7.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F123-7-34-7.png&q=75"></div>
 
 越共中央总书记、国家主席苏林：忠诚、精干、先锋是军队青年锻炼的方针
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/523-7-34-13.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F523-7-34-13.png&q=75"></div>
 
 越南通讯社与中国广东省加强宣传推广2027年APEC的合作
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/623-7-34-15.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F623-7-34-15.png&q=75"></div>
 
 广宁市加速消除下龙湾10处景点信号盲区 2027年力争全覆盖
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F723-7-34-16.png&q=75"></div>
 
 越南批准《至2035年国家水资源战略和2075年展望》
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F423-7-34-12.png&q=75"></div>
 
 越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍
 
@@ -1846,7 +1846,7 @@ Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027
 
 《山水同鸣》中越友好音乐会21日晚在河内还剑湖剧院举行。越共中央书记处书记、越南祖国阵线中央委员会主席裴氏明怀，国会常务副主席杜文战，公安部长梁三光大将，外交部长黎怀忠，中共中央政治局常委、全国政协主席王沪宁，中国驻越南大使何炜等越中双方领导代表参加活动。
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/23/123-8-49-13.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F23%2F123-8-49-13.png&q=75"></div>
 
 《山水同鸣》中越友好音乐会在河内还剑湖剧院举行。图自越通社
 
@@ -1866,7 +1866,7 @@ Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027
 
 今年联欢会汇聚了来自林同、广义、嘉莱、得乐、庆和、顺化等省市的艺人、演员代表团，以及全国多个代表团。通过日常服饰、节庆服饰、婚俗服饰展演，“土锦之路”艺术展，织造技艺展示和民间文化文艺交流等活动，公众将有机会更深入地感受越南各民族文化的丰富多彩与独特魅力。
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/23/223-8-49-22.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F23%2F223-8-49-22.png&q=70"></div>
 
 色丁族与莫浓族色彩独特、别具韵味的锦缎。图自越通社
 
@@ -1888,21 +1888,21 @@ Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027
 
 12月20日，在林同省大叻市春香坊，数千名学生、教师和游客参加“千花之爱——伴你上学”活动，以1000辆鲜花自行车游行迎接2026年第十一届大叻花卉节。
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/21/221-7-50-34.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F21%2F221-7-50-34.png&q=75"></div>
 
 花车游行活动以“大叻——花色与音乐的交响”为主题。学生们从大叻高等专科学校出发，绕春香湖、大叻花园游行，在山城街头形成绚丽的“移动花园”形象，传递保护环境、绿色交通以及在学习和成长旅程中与年轻一代并行的信息。 林同省人民委员会副主席丁文俊表示，大叻花卉节是典型文化、旅游活动，致敬花农和种花业，宣传林同自然和人民之美，并肯定大叻千花城市、联合国教科文组织音乐领域创意城市品牌。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/xX4FBcBlAcyvhgPS0_UDaYpVu58_NXek6Ff_bDJZICi0NSX91iuIvIyC0HXqZQfs/vnanet_dl1.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>vnanet_dl1.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FxX4FBcBlAcyvhgPS0_UDaYpVu58_NXek6Ff_bDJZICi0NSX91iuIvIyC0HXqZQfs%2Fvnanet_dl1.jpg.avif&q=75"></div><p align="center"><em>vnanet_dl1.jpg</em></p>
 
 2026年大叻花卉节：千辆鲜花自行车游行创越南纪录。图自越通社
 
 为使“千花之爱——伴你上学”信息继续以切实行动传播，丁文俊建议各机关、单位、企业继续与省同行发展文化、保护环境和做好民生保障工作；响应“人人种花、家家种花、种绿树”运动；关心支持困难学生，不让任何孩子辍学。 丁文俊呼吁每个民众和游客通过维护景观、保护环境、优先步行、骑自行车和友好交通工具，成为大叻“绿色大使”，为传播大叻—林同温和、优雅、好客的人文形象作出贡献。 值此机会，组委会向学生们赠送1000辆自行车。越南纪录组织向林同省人民委员会颁发“越南最多鲜花装饰自行车参加游行队伍”纪录认证。（完）
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/223-8-49-22.png?w=800&ssl=1&quality=1"></div><p align="center"><em>越南各民族服饰与土锦绚丽多彩</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F223-8-49-22.png&q=75"></div><p align="center"><em>越南各民族服饰与土锦绚丽多彩</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F320-10-12-16.png&q=75"></div><p align="center"><em>从文化资源到越南IP：文学宝库蕴藏巨大潜力</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/19/119-9-59-29.png?w=800&ssl=1&quality=1"></div><p align="center"><em>大力推广大叻千花之城亲善好客、富有特色的形象</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F119-9-59-29.png&q=75"></div><p align="center"><em>大力推广大叻千花之城亲善好客、富有特色的形象</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F516-7-54-15.png&q=75"></div><p align="center"><em>《至2035年、展望2045年文化外交战略》获批</em></p>
 
@@ -1928,7 +1928,7 @@ Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027
 
 胡志明市文化大学校务委员会主席郑登科指出，一部作品唯有满足三大条件才能真正成长为文化IP。一是具备跨越时间限制与代际受众的持久内容价值。二是拥有强大的创意延展空间，其人物形象、艺术世界观、故事情节或文化符号足够丰富，足以衍生出多部作品及多种艺术门类。三是像管理文化资产那样进行专业化运营，拥有系统的投资开发、知识产权保护、品牌培育及市场对接战略。
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/20/320-10-12-16.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F20%2F320-10-12-16.png&q=75"></div>
 
 郑登科评价称，诸如《蟋蟀外传：草丛下的故事》之类的艺术探索释放了积极信号。该项目的价值不仅局限于单部舞台剧本身，更在于它将越南文学作品视为培育国家级文化IP的核心资源来加以开发。若能获得系统化、规范化投资，这类项目有望为构建文化产业链开辟新路径，助力在文化产业发展与数字化转型背景下打造越南文化品牌。
 
@@ -1936,11 +1936,11 @@ Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027
 
 导演云程同样指出了当前面临的三大瓶颈，即缺乏着眼长远且注重生态联动的IP开发思维；市场缺乏具有突破性的纯正越南原创模式，仍偏爱引进国外成熟模式；缺乏具备战略眼光且愿意耐心陪伴成长的投资者。在他看来，打造文化IP是一场马拉松式的长跑，需要真正笃信越南文化软实力的投资者，而非仅仅追逐眼前短期营收的资本。（完）
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/223-8-49-22.png?w=800&ssl=1&quality=1"></div><p align="center"><em>越南各民族服饰与土锦绚丽多彩</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F223-8-49-22.png&q=75"></div><p align="center"><em>越南各民族服饰与土锦绚丽多彩</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/21/221-7-50-34.png?w=800&ssl=1&quality=1"></div><p align="center"><em>2026年大叻花卉节：千辆鲜花自行车游行创越南纪录</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F21%2F221-7-50-34.png&q=75"></div><p align="center"><em>2026年大叻花卉节：千辆鲜花自行车游行创越南纪录</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/19/119-9-59-29.png?w=800&ssl=1&quality=1"></div><p align="center"><em>大力推广大叻千花之城亲善好客、富有特色的形象</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F119-9-59-29.png&q=75"></div><p align="center"><em>大力推广大叻千花之城亲善好客、富有特色的形象</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F516-7-54-15.png&q=75"></div><p align="center"><em>《至2035年、展望2045年文化外交战略》获批</em></p>
 
@@ -2096,7 +2096,7 @@ Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027
 
 在不断完善政策体系的同时，还需注重开展线上经营技能培训，普及法律、税务、支付及消费者权益保护等相关知识。广大消费者也应逐步养成选择来源清晰商品、核实卖家信息并在信誉良好的正规平台上进行交易的消费习惯。（完）
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/317-22-55-0.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F317-22-55-0.png&q=75"></div>
 
 2026年经济与2027年展望：越南汽车市场电动化车型渐成主流
 
@@ -2164,15 +2164,15 @@ Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027
 
 老街省文化、体育与旅游厅领导代表在闭幕式上表示，本届赛事留下的不仅是成绩、奖牌和名次，更是越南老街与中国红河两地运动员、体育代表团及人民之间结下的深厚情谊与互助精神。赛事有助于促进老街省与红河州在体育、文化和旅游领域的交流，进一步深化双方友好合作，为建设和平、友好、稳定与发展的边境地区作出积极贡献。 本届国际自行车赛于12月18日至20日在老街省举行，为期三天。该赛事创办于2017年，今年是第七届。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/oLEkzPrlN42noGehH_8OVAQ1fyir6C69zqU6UlupzuGirQVSyNYFcp-d7Xv6iR1lJOZmQ0O10bfzmkzCZ_tEvIKaXk4XxuyPp13Y6DON-Zv_O3FlFFVvvqg79-rvNvtfi6U09JthB8g-GIQ6J0Sa_mUCamOTyUBrdzVEPhk_eGGPicOjOW6ENKo0UzV0ZMDAVK744Mi1mRWEasfFQYcR8lyynohtu2wBg5NgkP0A9EI/vnanet_potal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-1.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>vnanet_potal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-1.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoLEkzPrlN42noGehH_8OVAQ1fyir6C69zqU6UlupzuGirQVSyNYFcp-d7Xv6iR1lJOZmQ0O10bfzmkzCZ_tEvIKaXk4XxuyPp13Y6DON-Zv_O3FlFFVvvqg79-rvNvtfi6U09JthB8g-GIQ6J0Sa_mUCamOTyUBrdzVEPhk_eGGPicOjOW6ENKo0UzV0ZMDAVK744Mi1mRWEasfFQYcR8lyynohtu2wBg5NgkP0A9EI%2Fvnanet_potal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-1.jpg.avif&q=75"></div><p align="center"><em>vnanet_potal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-1.jpg</em></p>
 
 颁奖典礼。图自越通社
 
 本届赛事吸引了来自两国的近600名运动员参赛，其中包括254名越南运动员和339名中国运动员，共设两个竞赛项目。其中，山地越野自行车赛在老街坊和甘塘坊举行，设男、女个人赛及越中友谊团体赛，赛程25公里；公路自行车赛设男、女个人赛及越中友谊团体赛，总赛程80公里，其中越南老街赛段45公里，中国河口赛段35公里。 闭幕式上，组委会向在山地赛和公路赛中取得优异成绩的运动员及代表团颁发了10套个人奖项和5套友谊团体奖项。（完）
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/323-8-49-29.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南通讯社与中国广东省加强宣传推广2027年APEC的合作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F323-8-49-29.png&q=75"></div><p align="center"><em>越南通讯社与中国广东省加强宣传推广2027年APEC的合作</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/20/220-10-12-8.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越中智慧城市合作的潜力</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F220-10-12-8.png&q=75"></div><p align="center"><em>越中智慧城市合作的潜力</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F316-7-54-13.jpg&q=75"></div><p align="center"><em>2027 APEC 越南年 ：在华越南青年知识分子愿为会议成功举办贡献力量</em></p>
 
@@ -2198,11 +2198,11 @@ Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027
 
 一是共同开发人工智能应用场景和智慧治理方案，围绕智能运营中心、交通信号优化、城市安全预警系统和数字政府等领域开展试点项目。重点是帮助越南建立自身的城市数字能力，以本地数据、本地语言和本地特有的治理流程为基础。二是共同建设绿色韧性城市解决方案。双方可在智慧水务、城市防洪排涝、城市生命线监测、公共交通以及应急指挥系统等领域开展合作。三是建设中越跨境智慧物流和智慧口岸示范区。中国广西、云南两省区与越南北部地区可推动电子单证、货物追踪、智能查验、通关规划和跨境支付等应用。智慧口岸建设不仅有助于促进贸易便利化，也将为两国产业链和供应链合作提供更加稳定、透明和高效的基础设施支撑。四是构建涵盖技术研发、本地集成、实际场景应用和人才培养等方面的合作生态。双方高校、科研机构、企业和政府部门可共同开展人工智能、数据治理、网络安全、城市规划和智能制造等领域的人才培训。刘宝成强调，中越智慧城市合作需要将数据主权、网络安全、隐私保护和遵守当地法律法规置于重要位置。技术标准应确保开放兼容，避免形成排他性依赖或对不可替代技术的依赖。刘宝成表示，在上述原则的指引下，中越智慧城市合作有望进一步深化拓展：从单纯采购设备转向共同建设能力，从单个项目转向推动全产业协同，从城市间合作延伸至区域互联互通。（完）
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/20/220-10-12-8.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F20%2F220-10-12-8.png&q=75"></div>
 
 中国对外经济贸易大学（UIBE）国际经济伦理研究中心主任刘宝成。图自越通社
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/323-8-49-29.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F323-8-49-29.png&q=75"></div>
 
 越南通讯社与中国广东省加强宣传推广2027年APEC的合作
 
@@ -2248,7 +2248,7 @@ Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027
 
 首先，为合作重点领域贡献专业智慧。越南提出的三大优先事项包括提高经济生产率、促进区域贸易与投资以及增强经济韧性、改善人民生活质量。数字经济、人工智能（AI）、电子商务和供应链等领域，正是许多海外越南青年知识分子关注和研究的方向。他们的研究成果以及在所在国积累的实践经验，特别是中国主办2026年APEC会议的有关经验，可为越南有关部门提供有益参考。
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/16/316-7-54-13.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F16%2F316-7-54-13.jpg&q=75"></div>
 
 越南在华青年知识分子网络（VYSC）主席阮光辉 图自越通社
 
@@ -2262,7 +2262,7 @@ Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027
 
 阮光辉相信，尽管身在海外，越南青年知识分子依然能够发挥所长，以实际行动为2027 APEC “越南年”成功举办贡献力量。(完)
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/323-8-49-29.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F323-8-49-29.png&q=75"></div>
 
 越南通讯社与中国广东省加强宣传推广2027年APEC的合作
 
@@ -2272,7 +2272,7 @@ Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027
 
 越南老街—中国红河国际自行车赛：深化双方友谊与合作
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/20/220-10-12-8.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越中智慧城市合作的潜力</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F20%2F220-10-12-8.png&q=75"></div><p align="center"><em>越中智慧城市合作的潜力</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F13%2F813-22-25-20.png&q=75"></div><p align="center"><em>越南留华青年知识分子网络正式成立</em></p>
 
@@ -2304,53 +2304,53 @@ Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027
 
 面对危急病情，他决定返回越南，前往白梅医院求治。
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/10/28/328-11-27-42.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F10%2F28%2F328-11-27-42.jpg&q=75"></div>
 
 吴嘉庆医学博士在显示纵隔肿瘤CT影像的屏幕旁详细介绍患者病情。本报记者 功达 摄
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/10/28/128-11-26-3.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F10%2F28%2F128-11-26-3.jpg&q=75"></div>
 
 白梅医院胸外血管外科医生在术前与患者及家属进行交流手术方案。本报记者 功达 摄
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/10/28/228-11-28-51.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F10%2F28%2F228-11-28-51.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/10/28/428-11-28-55.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F10%2F28%2F428-11-28-55.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/10/28/528-11-32-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F10%2F28%2F528-11-32-1.jpg&q=75"></div>
 
 手术团队在白梅医院胸外血管外科开始实施手术。本报记者 功达 摄
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/10/28/628-11-32-7.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F10%2F28%2F628-11-32-7.jpg&q=75"></div>
 
 手术团队由10余人组成；麻醉复苏团队全程值守，确保患者手术安全。本报记者 功达 摄
 
 医生决定采取扩大切口开胸术，以充分暴露手术视野，并严格识别和保护高危解剖结构。在手术团队与麻醉复苏团队的密切配合下，患者呼吸与循环功能保持稳定，经过数小时的努力，手术最终顺利完成。重达2.5公斤的肿瘤被完整摘除，术后未出现并发症。
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/10/28/828-11-34-7.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F10%2F28%2F828-11-34-7.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/10/28/728-11-33-59.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F10%2F28%2F728-11-33-59.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/10/28/928-11-34-13.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F10%2F28%2F928-11-34-13.jpg&q=75"></div>
 
 手术团队确保患者手术安全。本报记者 功达 摄
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/10/28/1028-11-37-51.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F10%2F28%2F1028-11-37-51.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/10/28/1128-11-37-59.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F10%2F28%2F1128-11-37-59.jpg&q=75"></div>
 
 2.5公斤的肿瘤被完整摘除，术后未出现并发症。本报记者 功达 摄
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/10/28/1828-11-42-30.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F10%2F28%2F1828-11-42-30.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/10/28/2028-11-42-37.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F10%2F28%2F2028-11-42-37.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/10/28/2128-11-43-35.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F10%2F28%2F2128-11-43-35.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/10/28/1228-11-39-15.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F10%2F28%2F1228-11-39-15.jpg&q=75"></div>
 
 白梅医院胸外血管外科主任吴嘉庆医学博士在术后查房，查看患者恢复情况。本报记者 功达 摄
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/10/28/1328-11-39-19.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F10%2F28%2F1328-11-39-19.jpg&q=75"></div>
 
 白梅医院胸外血管外科医生在术后，了解患者的恢复情况并给予鼓励。本报记者 功达 摄
 
@@ -2384,19 +2384,19 @@ Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027
 
 明天（2026年10月7日），中央委员会将按照议程继续召开会议。（完）
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/223-7-34-9.png?w=800&ssl=1&quality=1"></div><p align="center"><em>中央书记处常务书记陈锦秀：精简政治体系编制约5%—10% 不在各单位间平均分配</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F223-7-34-9.png&q=75"></div><p align="center"><em>中央书记处常务书记陈锦秀：精简政治体系编制约5%—10% 不在各单位间平均分配</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/323-7-34-10.png?w=800&ssl=1&quality=1"></div><p align="center"><em>越南国会主席陈青敏会见丹麦驻越南大使莉娜·甘德勒瑟·汉森</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F323-7-34-10.png&q=75"></div><p align="center"><em>越南国会主席陈青敏会见丹麦驻越南大使莉娜·甘德勒瑟·汉森</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/123-7-34-7.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越共中央总书记、国家主席苏林：忠诚、精干、先锋是军队青年锻炼的方针</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F123-7-34-7.png&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林：忠诚、精干、先锋是军队青年锻炼的方针</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/523-7-34-13.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南通讯社与中国广东省加强宣传推广2027年APEC的合作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F523-7-34-13.png&q=75"></div><p align="center"><em>越南通讯社与中国广东省加强宣传推广2027年APEC的合作</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/623-7-34-15.png?w=800&ssl=1&quality=1"></div><p align="center"><em>广宁市加速消除下龙湾10处景点信号盲区 2027年力争全覆盖</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F623-7-34-15.png&q=75"></div><p align="center"><em>广宁市加速消除下龙湾10处景点信号盲区 2027年力争全覆盖</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南批准《至2035年国家水资源战略和2075年展望》</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F723-7-34-16.png&q=75"></div><p align="center"><em>越南批准《至2035年国家水资源战略和2075年展望》</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F423-7-34-12.png&q=75"></div><p align="center"><em>越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2022%2F04%2F15%2Fvna-potal-cang-noi-bai-don-chuyen-bay-quoc-te-trong-ngay-mo-cua-don-khach-du-lich-quoc-te-5999947-1-15-22-13-44.jpg&q=75"></div><p align="center"><em>越南入境人员防疫规定</em></p>
 
@@ -2426,33 +2426,33 @@ Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F17%2F717-22-43-51.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/223-7-34-9.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F223-7-34-9.png&q=75"></div>
 
 中央书记处常务书记陈锦秀：精简政治体系编制约5%—10% 不在各单位间平均分配
 
 12月22日下午，越共中央政治局委员、中央书记处常务书记陈锦秀与中央工作岗位设置和编制管理指导委员会举行工作会谈。
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/323-7-34-10.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F323-7-34-10.png&q=75"></div>
 
 越南国会主席陈青敏会见丹麦驻越南大使莉娜·甘德勒瑟·汉森
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/123-7-34-7.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F123-7-34-7.png&q=75"></div>
 
 越共中央总书记、国家主席苏林：忠诚、精干、先锋是军队青年锻炼的方针
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/523-7-34-13.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F523-7-34-13.png&q=75"></div>
 
 越南通讯社与中国广东省加强宣传推广2027年APEC的合作
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/623-7-34-15.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F623-7-34-15.png&q=75"></div>
 
 广宁市加速消除下龙湾10处景点信号盲区 2027年力争全覆盖
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F723-7-34-16.png&q=75"></div>
 
 越南批准《至2035年国家水资源战略和2075年展望》
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F423-7-34-12.png&q=75"></div>
 
 越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍
 
@@ -2506,33 +2506,33 @@ Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027
 
 文章强调，越南在多边论坛特别是APEC框架内组织筹办、积极参与和提出倡议是老挝推进区域一体化进程和拓展对外关系的宝贵经验教训。（完）
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/223-7-34-9.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F223-7-34-9.png&q=75"></div>
 
 中央书记处常务书记陈锦秀：精简政治体系编制约5%—10% 不在各单位间平均分配
 
 12月22日下午，越共中央政治局委员、中央书记处常务书记陈锦秀与中央工作岗位设置和编制管理指导委员会举行工作会谈。
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/323-7-34-10.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F323-7-34-10.png&q=75"></div>
 
 越南国会主席陈青敏会见丹麦驻越南大使莉娜·甘德勒瑟·汉森
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/123-7-34-7.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F123-7-34-7.png&q=75"></div>
 
 越共中央总书记、国家主席苏林：忠诚、精干、先锋是军队青年锻炼的方针
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/523-7-34-13.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F523-7-34-13.png&q=75"></div>
 
 越南通讯社与中国广东省加强宣传推广2027年APEC的合作
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/623-7-34-15.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F623-7-34-15.png&q=75"></div>
 
 广宁市加速消除下龙湾10处景点信号盲区 2027年力争全覆盖
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F723-7-34-16.png&q=75"></div>
 
 越南批准《至2035年国家水资源战略和2075年展望》
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F423-7-34-12.png&q=75"></div>
 
 越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍
 
@@ -2578,33 +2578,33 @@ Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027
 
 论坛还围绕完善政策和数字基础设施、发展战略技术、应用人工智能、保障能源安全及推动电子商务绿色可持续发展等议题展开讨论，提出支持中小企业和地方特色产品拓展数字市场、破解数字化转型瓶颈等建议。（完）
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/223-7-34-9.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F223-7-34-9.png&q=75"></div>
 
 中央书记处常务书记陈锦秀：精简政治体系编制约5%—10% 不在各单位间平均分配
 
 12月22日下午，越共中央政治局委员、中央书记处常务书记陈锦秀与中央工作岗位设置和编制管理指导委员会举行工作会谈。
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/323-7-34-10.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F323-7-34-10.png&q=75"></div>
 
 越南国会主席陈青敏会见丹麦驻越南大使莉娜·甘德勒瑟·汉森
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/123-7-34-7.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F123-7-34-7.png&q=75"></div>
 
 越共中央总书记、国家主席苏林：忠诚、精干、先锋是军队青年锻炼的方针
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/523-7-34-13.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F523-7-34-13.png&q=75"></div>
 
 越南通讯社与中国广东省加强宣传推广2027年APEC的合作
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/623-7-34-15.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F623-7-34-15.png&q=75"></div>
 
 广宁市加速消除下龙湾10处景点信号盲区 2027年力争全覆盖
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/723-7-34-16.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F723-7-34-16.png&q=75"></div>
 
 越南批准《至2035年国家水资源战略和2075年展望》
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/23/423-7-34-12.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F23%2F423-7-34-12.png&q=75"></div>
 
 越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍
 
@@ -2640,13 +2640,13 @@ Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027
 
 越南数字经济继续保持积极增长势头，人工智能（AI）应用在日常生活和商业活动中的日益普及，正成为推动经济增长的重要动力。据谷歌（Google）、淡马锡（Temasek）和贝恩公司（Bain & Company）联合发布的《2026东南亚电子经济》报告（e-Conomy SEA 2026），预计2026年越南数字经济商品交易总额（GMV）将达490亿美元，同比增长20%，使越南跻身东南亚数字经济增长最快的国家行列，与马来西亚并列。
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/15/115-23-28-28.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F15%2F115-23-28-28.jpg&q=75"></div>
 
 电子商务、在线旅游、在线媒体、网约车和外卖服务等四大核心领域均保持两位数增长。
 
 对越南数字经济做出评估时，美国Teradata集团亚太及日本地区副总裁乔希·阿博特（Josh Abbott）认为，越南市场的发展速度“令人惊叹”。增长不仅体现在高科技制造业，还扩展至银行业、其他经济领域以及公共部门。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CFC6k9u4sUWlUS47M5adfxlj_xyubXb809b7XMWCqzB-FJt_M0PxrWfBD7vEvdlGy2a_vXapHLa0A4rfYMAsB1UKARGKTARmYFzZPKhy-BeA0TylJ0m32oLqxmNEq761f3JuijzbPg2T_haRUZrFUXw62M3HGlSozd4jCY9nLGoZSmPSAkYuxploQ8i5u5va_Oh6AxFZnC4ccmvE8uFFMg/vnanet_potal-vietnam-post-day-manh-ung-dung-cong-nghe-hien-dai-theo-nghi-quyet-57-nang-tam-logistics-va-thuc-day-kinh-te-so-8650941.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>vnanet_potal-vietnam-post-day-manh-ung-dung-cong-nghe-hien-dai-theo-nghi-quyet-57-nang-tam-logistics-va-thuc-day-kinh-te-so-8650941.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCFC6k9u4sUWlUS47M5adfxlj_xyubXb809b7XMWCqzB-FJt_M0PxrWfBD7vEvdlGy2a_vXapHLa0A4rfYMAsB1UKARGKTARmYFzZPKhy-BeA0TylJ0m32oLqxmNEq761f3JuijzbPg2T_haRUZrFUXw62M3HGlSozd4jCY9nLGoZSmPSAkYuxploQ8i5u5va_Oh6AxFZnC4ccmvE8uFFMg%2Fvnanet_potal-vietnam-post-day-manh-ung-dung-cong-nghe-hien-dai-theo-nghi-quyet-57-nang-tam-logistics-va-thuc-day-kinh-te-so-8650941.jpg.avif&q=75"></div><p align="center"><em>vnanet_potal-vietnam-post-day-manh-ung-dung-cong-nghe-hien-dai-theo-nghi-quyet-57-nang-tam-logistics-va-thuc-day-kinh-te-so-8650941.jpg</em></p>
 
 越南邮政总公司（Vietnam Post）加快邮政行业数字化转型，主动将科技应用于生产经营活动。图自越通社
 
@@ -2658,19 +2658,19 @@ Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027
 
 除数据保护要求外，关键基础设施运营机构还可能需要满足特定条件，以确保在云服务提供商发生故障时能够维持运营。这要求企业具备独立运行系统的能力，其中，本地基础设施可能发挥重要作用。（完）
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/14/214-22-21-6.png?w=800&ssl=1&quality=1"></div><p align="center"><em>2026年越南国际防务展：俄罗斯愿在东南亚授权生产无人机</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F14%2F214-22-21-6.png&q=75"></div><p align="center"><em>2026年越南国际防务展：俄罗斯愿在东南亚授权生产无人机</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/06/26-9-2-45.png?w=800&ssl=1&quality=1"></div><p align="center"><em>战略技术为九龙江三角洲发展注入动力</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F06%2F26-9-2-45.png&q=75"></div><p align="center"><em>战略技术为九龙江三角洲发展注入动力</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/03/133-23-55-14.png?w=800&ssl=1&quality=1"></div><p align="center"><em>越南应用机器人技术推动工业发展</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F03%2F133-23-55-14.png&q=75"></div><p align="center"><em>越南应用机器人技术推动工业发展</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/02/32-0-9-39.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南迈向数字基础设施自主化</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F02%2F32-0-9-39.png&q=75"></div><p align="center"><em>越南迈向数字基础设施自主化</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/19/119-14-33-19.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>越共中央总书记、国家主席苏林出席APEC第三十三次领导人会议</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F19%2F119-14-33-19.jpg&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林出席APEC第三十三次领导人会议</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/15/1315-8-1-24.png?w=800&ssl=1&quality=1"></div><p align="center"><em>河内：将知识转化为首都发展动力</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F15%2F1315-8-1-24.png&q=75"></div><p align="center"><em>河内：将知识转化为首都发展动力</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/11/111-21-56-6.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>越南跻身数字竞争力和人工智能领域全球前50大经济体行列</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F11%2F111-21-56-6.jpg&q=75"></div><p align="center"><em>越南跻身数字竞争力和人工智能领域全球前50大经济体行列</em></p>
 
 標籤：越南数字经济发展“令人惊叹”
 
@@ -2684,28 +2684,28 @@ Viettel广宁分公司负责基础设施工作的副经理邓英俊表示，2027
 
 越南政府副总理胡国勇出席仪式并发表指导性讲话。
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/11/111-21-56-6.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F11%2F111-21-56-6.jpg&q=75"></div>
 
 越南科学技术部科学技术战略学院副院长陈明新表示，在首次正式参加《2026年世界数字竞争力及人工智能排名》评估中，越南在70个经济体中排名第37位，得分78.09分，跻身全球前50大经济体之列。在东南亚地区，在接受评估的6个经济体（新加坡、马来西亚、泰国、越南、印度尼西亚和菲律宾）中，越南排名第3。这一积极成果体现了越南在落实越共中央政治局关于推进科技、创新和国家数字化转型突破发展的第57-NQ/TW号决议过程中取得的进展，尤其是在推进数字基础设施建设发展、数字化转型、技术成果转化以及治理方式转变等方面所作出的努力。 除综合排名外，越南在各分项指标中也取得了值得关注的成绩，其中，人工智能应用排名第13位，数字与人工智能治理排名第15位，效能排名第21位。这些成果表明，与其他参评经济体相比，越南在数字技术、人工智能应用和数字治理方面具有一定优势。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CFC6k9u4sUWlUS47M5adf8-mJs8xl986tqYwOzrqiD8kIbsCL8sunD1PCa1m-t2C/vnanet_dpm-dung.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>vnanet_dpm-dung.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCFC6k9u4sUWlUS47M5adf8-mJs8xl986tqYwOzrqiD8kIbsCL8sunD1PCa1m-t2C%2Fvnanet_dpm-dung.jpg.avif&q=75"></div><p align="center"><em>vnanet_dpm-dung.jpg</em></p>
 
 越南政府副总理胡国勇出席仪式。图自越通社
 
 IMD世界竞争力中心主任阿图罗·布里斯(Arturo Bris)教授指出，该排名涵盖从世界各地区收集的数据和信息。据评价，与其他参评经济体相比，越南在数字技术、人工智能应用和数字治理方面具有一定优势。 越南政府副总理胡国勇在仪式上发表指导性讲话时强调，科技与创新已成为经济增长的关键动力；数字化转型正在改变治理、生产和服务提供方式；人工智能正为生产力、知识和创新能力的发展开辟新的空间。数字竞争力和人工智能能力是衡量各经济体把握机遇、适应变化和打造发展优势能力的重要参考依据。对越南而言，这既是重大发展机遇，也是亟待采取行动的紧迫要求。 胡国勇指出，充分认识这一发展趋势，越共中央政治局第57-NQ/TW号决议已将科技、创新和数字化转型确定为首要突破重点，提出到2030年越南数字竞争力和电子政府发展指数进入东南亚前三名、全球前50名，在人工智能研究与发展方面进入东南亚前三名的目标。这些目标要求越南坚持推进革新事业，切实提升自身能力和国家在全球价值链中的地位等。（完）
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/14/214-22-21-6.png?w=800&ssl=1&quality=1"></div><p align="center"><em>2026年越南国际防务展：俄罗斯愿在东南亚授权生产无人机</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F14%2F214-22-21-6.png&q=75"></div><p align="center"><em>2026年越南国际防务展：俄罗斯愿在东南亚授权生产无人机</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/06/26-9-2-45.png?w=800&ssl=1&quality=1"></div><p align="center"><em>战略技术为九龙江三角洲发展注入动力</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F06%2F26-9-2-45.png&q=75"></div><p align="center"><em>战略技术为九龙江三角洲发展注入动力</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/03/133-23-55-14.png?w=800&ssl=1&quality=1"></div><p align="center"><em>越南应用机器人技术推动工业发展</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F03%2F133-23-55-14.png&q=75"></div><p align="center"><em>越南应用机器人技术推动工业发展</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/02/32-0-9-39.png?w=800&ssl=1&quality=75"></div><p align="center"><em>越南迈向数字基础设施自主化</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F02%2F32-0-9-39.png&q=75"></div><p align="center"><em>越南迈向数字基础设施自主化</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/19/119-14-33-19.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>越共中央总书记、国家主席苏林出席APEC第三十三次领导人会议</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F19%2F119-14-33-19.jpg&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林出席APEC第三十三次领导人会议</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/15/115-23-28-28.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>越南数字经济发展令人惊叹</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F15%2F115-23-28-28.jpg&q=75"></div><p align="center"><em>越南数字经济发展令人惊叹</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/15/1315-8-1-24.png?w=800&ssl=1&quality=1"></div><p align="center"><em>河内：将知识转化为首都发展动力</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F15%2F1315-8-1-24.png&q=75"></div><p align="center"><em>河内：将知识转化为首都发展动力</em></p>
 
 標籤：越南跻身数字竞争力和人工智能领域全球前50大经济体行列

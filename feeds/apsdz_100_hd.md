@@ -52,31 +52,33 @@
 
 
 ---
-### 阿尔及利亚接收六名在马里遭绑架的中国公民引发国际媒体广泛关注
+### 阿尔及利亚将获释的6名中国公民移交给中国有关部门
 
-*2026-12-22*
+*2026-12-23*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fddfb56f45b20d2dee43c2a810e1d4d57.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F6021d53a3371cc3152ac53774de8712e.webp&q=75"></div>
 
-阿尔及利亚接收六名在马里遭绑架的中国公民引发国际媒体广泛关注
+阿尔及利亚将获释的6名中国公民移交给中国有关部门
 
-2026年十二月22日 周二 15:45
+2026年十二月23日 周三 10:56
 
-阿尔及尔——人民国民军（ANP）总参谋部安全部门接收六名中国公民一事在国际媒体间引发强烈反响。这六名中国公民此前在马里北部遭隶属于“伊斯兰国”（EI）的恐怖组织绑架逾一年。国际舆论普遍肯定了阿尔及利亚的行动效能及其在萨赫勒地区的稳定作用。
+阿尔及尔——今天（周三），阿尔及利亚在外交部总部，将此前由人民国民军解救的6名中国公民移交给中华人民共和国驻阿尔及利亚大使馆有关部门。
 
 
 ---
-### 总理主持召开跨部门部长级会议，讨论癌症治疗药物的供应保障问题
+### 阿尔及利尔省政府总部接待中国广东省管理学院代表团
 
-*2026-12-22*
+*2026-12-23*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F04f61c3b9a907c5daea01be3589e4736.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fd76a81ac59438cf1b9080a350b2b9e14.webp&q=75"></div>
 
-总理主持召开跨部门部长级会议，讨论癌症治疗药物的供应保障问题
+中国广东管理学院代表团在阿尔及尔政府总部受到接待
 
-2026年十二月22日 周二 12:06
+阿尔及利尔省政府总部接待中国广东省管理学院代表团
 
-阿尔及尔——根据共和国总统阿卜杜勒马吉德·特本先生的重要指示，总理西菲·格里卜（Sifi Ghrieb）先生主持召开了一次跨部门部长级会议，专门讨论抗癌药物的供应保障问题。会议重点审议了通过采取必要的行政和监管措施，立即建立“绿色通道”，以加快相关药品进口的事宜。总理府周二发布的一份公报对此作出了说明。
+2026年十二月23日 周三 11:24
+
+阿尔及尔——据阿尔及尔省政府部门周三发布的一份声明，来自中华人民共和国广东省管理学院的代表团在阿尔及尔省政府总部受到接待。此次访问旨在加强两国在人才培训和专业能力培养领域的合作。
 
 
 ---
@@ -258,6 +260,8 @@
 
 *2026-12-23*
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fc02181ca3ed5c7caeca93693f86c76c9.webp&q=75"></div>
+
 拉布先生会见联合国驻阿尔及利亚常驻协调员
 
 2026年十二月23日 周三 10:33
@@ -270,7 +274,7 @@
 
 *2026-12-22*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/f3d07303e80d6b2d9ab9341adc44ad99.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Ff3d07303e80d6b2d9ab9341adc44ad99.webp&q=75"></div>
 
 布费德什会见美国驻阿尔及利亚大使馆临时代办
 
@@ -284,7 +288,7 @@
 
 *2026-12-22*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/003cb47779216e9edf0e6954c22e3fef.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F003cb47779216e9edf0e6954c22e3fef.webp&q=75"></div>
 
 埃米尔·阿卜杜勒-卡迪尔：文明对话的桥梁与和平共处的典范
 
@@ -308,6 +312,20 @@
 
 
 ---
+### 阿尔及利亚接收六名在马里遭绑架的中国公民引发国际媒体广泛关注
+
+*2026-12-22*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fddfb56f45b20d2dee43c2a810e1d4d57.webp&q=75"></div>
+
+阿尔及利亚接收六名在马里遭绑架的中国公民引发国际媒体广泛关注
+
+2026年十二月22日 周二 15:45
+
+阿尔及尔——人民国民军（ANP）总参谋部安全部门接收六名中国公民一事在国际媒体间引发强烈反响。这六名中国公民此前在马里北部遭隶属于“伊斯兰国”（EI）的恐怖组织绑架逾一年。国际舆论普遍肯定了阿尔及利亚的行动效能及其在萨赫勒地区的稳定作用。
+
+
+---
 ### 首届阿卜杜勒卡迪尔埃米尔国际研讨会正式开幕
 
 *2026-12-22*
@@ -319,6 +337,20 @@
 2026年十二月22日 周二 13:24
 
 阿尔及尔——首届阿卜杜勒卡迪尔埃米尔（Émir Abdelkader）国际研讨会于周二在阿尔及尔正式开幕。该研讨会旨在搭建一个交流科学、法律和思想观点及经验的平台，多名政府成员出席了开幕活动。
+
+
+---
+### 总理主持召开跨部门部长级会议，讨论癌症治疗药物的供应保障问题
+
+*2026-12-22*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F04f61c3b9a907c5daea01be3589e4736.webp&q=75"></div>
+
+总理主持召开跨部门部长级会议，讨论癌症治疗药物的供应保障问题
+
+2026年十二月22日 周二 12:06
+
+阿尔及尔——根据共和国总统阿卜杜勒马吉德·特本先生的重要指示，总理西菲·格里卜（Sifi Ghrieb）先生主持召开了一次跨部门部长级会议，专门讨论抗癌药物的供应保障问题。会议重点审议了通过采取必要的行政和监管措施，立即建立“绿色通道”，以加快相关药品进口的事宜。总理府周二发布的一份公报对此作出了说明。
 
 
 ---
@@ -336,25 +368,11 @@
 
 
 ---
-### 共和国总统在部长会议上作出的各项决定，体现了国家持续推进改革与发展进程的努力
-
-*2026-12-22*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fb58378f61694be9a7b5d0c016f5d5c77.webp&q=75"></div>
-
-共和国总统在部长会议上作出的各项决定，体现了国家持续推进改革与发展进程的努力
-
-2026年十二月22日 周二 09:29
-
-阿尔及尔——国民人民议会议长哈利达·布费德什女士（Khalida Boufedeche）于周一主持召开了议会办公厅会议。会议对共和国总统阿卜杜勒马吉德·特本先生在最近一次部长会议上作出的各项决定表示赞赏。这些决定体现了国家继续推进改革与发展进程，以及积极回应公民关切的努力。上述内容来自议会下院发布的一份公报。
-
-
----
 ### 布维拉：蒂克日达雪景吸引越来越多游客
 
 *2026-12-22*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/3f5fedc0c48c3ee57e778a01e14570c8.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F3f5fedc0c48c3ee57e778a01e14570c8.webp&q=75"></div>
 
 2026年十二月22日 周二 20:02
 
@@ -366,7 +384,7 @@
 
 *2026-12-22*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/9a2ac2b00d409d1d334e0addfcb7faea.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F9a2ac2b00d409d1d334e0addfcb7faea.webp&q=75"></div>
 
 2026年十二月22日 周二 19:18
 
@@ -374,67 +392,11 @@
 
 
 ---
-### 布泽格扎强调采取综合视角以强化水安全并应对气候挑战的重要性
-
-*2026-12-22*
-
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/6a76d97c11e6d7e6afbaf2abd2ffd72c.webp?w=1200&ssl=1&quality=75"></div>
-
-布泽格扎强调采取综合视角以强化水安全并应对气候挑战的重要性
-
-2026年十二月22日 周二 19:08
-
-阿尔及尔——水利部长卢内斯·布泽格扎周二表示，该部门在水资源管理方面正采取全面且前瞻性的国家视角，其核心在于多元化供水来源、盘活现有设施、增强蓄水与调水能力、加快项目推进以及合理化用水，从而强化国家水安全。
-
-
----
-### 库伊德里主持药用胶囊生产工业单位落成典礼
-
-*2026-12-22*
-
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/77228a50c1e35e9d6c337f031de84794.webp?w=1200&ssl=1&quality=75"></div>
-
-库伊德里主持药用胶囊生产工业单位落成典礼
-
-2026年十二月22日 周二 18:56
-
-西迪贝勒阿巴斯——制药工业部长瓦西姆·库伊德里周二在西迪贝勒阿巴斯省主持了专门生产空心硬质药用胶囊工业单位的落成典礼。
-
-
----
-### 发布2026年度工作总结并签署多项行业协议
-
-*2026-12-22*
-
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/02135365b891578a114b5c1b88302a9c.webp?w=1200&ssl=1&quality=75"></div>
-
-发布2026年度工作总结并签署多项行业协议
-
-2026年十二月22日 周二 18:42
-
-阿尔及尔——阿尔及利亚航空公司集团机构会议于周二在阿尔及尔开幕。此次会议旨在发布该集团2026年度业务活动总结，并同步签署多项行业协议。
-
-
----
-### 专家与协会高度评价共和国总统保护国民经济的决心
-
-*2026-12-22*
-
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/ed16466030f50e5bdbeadaa7f980e41c.webp?w=1200&ssl=1&quality=75"></div>
-
-专家与协会高度评价共和国总统保护国民经济的决心
-
-2026年十二月22日 周二 18:31
-
-泰贝萨——经济专家和消费者保护协会周二对共和国总统阿卜杜勒-马吉德·特本高度重视打击跨境走私表示赞赏，认为这体现了国家遏制这一现象、保护国民经济的决心。
-
-
----
 ### 共和国总统主持召开部长会议.
 
 *2026-12-20*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/80d49e08c4edc314f58649932100a0c6.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2F80d49e08c4edc314f58649932100a0c6.webp&q=75"></div>
 
 2026年十二月20日 周日 17:56
 
@@ -458,7 +420,7 @@
 
 *2026-12-20*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/5842100fb1810dc1c7076d804d800105.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2F5842100fb1810dc1c7076d804d800105.webp&q=75"></div>
 
 共和国总统会见美国负责近东事务的助理国务卿
 
@@ -482,7 +444,7 @@
 
 *2026-12-18*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/a1fa3b3fe6a98492ab9f596bce7d7472.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2Fa1fa3b3fe6a98492ab9f596bce7d7472.webp&q=75"></div>
 
 共和国总统为第34届阿尔及利亚生产商品博览会举行开幕仪式
 
@@ -506,7 +468,7 @@
 
 *2026-12-17*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/80ed51428b236becddc6c2c2895709fc.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2F80ed51428b236becddc6c2c2895709fc.webp&q=75"></div>
 
 2026年十二月17日 周四 11:53
 
@@ -530,7 +492,7 @@
 
 *2026-12-07*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/e4c2436781c06b7fdd1b25ec62f6d4cf.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2Fe4c2436781c06b7fdd1b25ec62f6d4cf.webp&q=75"></div>
 
 2026年十二月20日 周日 17:56
 
@@ -550,7 +512,7 @@
 
 *2026-12-04*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/617d2f4e77f86f8fd1c3a4cb4ce41c05.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2F617d2f4e77f86f8fd1c3a4cb4ce41c05.webp&q=75"></div>
 
 联合国教科文组织以阿尔及利亚的名义，将泽利杰马赛克艺术列入人类非物质文化遗产代表作名录
 

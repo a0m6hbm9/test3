@@ -4,7 +4,7 @@
 
 紐時：伊朗無人機內藏輝達晶片 疑透過中國、東南亞轉運
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305782/conversions/IGtGwsg0WDkNIeNNxIlGkOFPlZZm8eZhJhQEAvqR-cover_lg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>伊朗製無人機（圖／AP）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305782%2Fconversions%2FIGtGwsg0WDkNIeNNxIlGkOFPlZZm8eZhJhQEAvqR-cover_lg.webp&q=75"></div><p align="center"><em>伊朗製無人機（圖／AP）</em></p>
 
 《紐時》報導，美國情報機構近日在檢查伊朗製無人機時，發現機內裝有輝達晶片，據美國官員指出，該批晶片可能是透過中國及東南亞的中間商轉運取得。輝達方面對此回應，反對任何敵對軍事力量使用其產品，並支持打擊濫用的相關行動。
 
@@ -24,7 +24,7 @@ AMD則透過聲明表示，致力於保護美國國家安全，並強烈譴責�
 
 檢方發動宜蘭信大水泥案第4波搜索 林姿妙準議員兒遭聲押
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305778/conversions/0upEx9K4PD2qn7Dv5tW3jskZvGYqBXMwnkOrtNv7-cover_lg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>宜蘭檢方偵辦信大水泥弊案，剛當選議員的縣長林姿妙長子林宜弘等3人遭聲請羈押禁見。（圖／林宜弘臉書）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305778%2Fconversions%2F0upEx9K4PD2qn7Dv5tW3jskZvGYqBXMwnkOrtNv7-cover_lg.webp&q=75"></div><p align="center"><em>宜蘭檢方偵辦信大水泥弊案，剛當選議員的縣長林姿妙長子林宜弘等3人遭聲請羈押禁見。（圖／林宜弘臉書）</em></p>
 
 宜蘭地檢署偵辦信大水泥交易弊案，22日兵分13路發動搜索，並約談宜蘭縣長林姿妙母子等13人。檢方訊後認定，剛當選宜蘭縣議員的林姿妙長子林宜弘，以及次子林佑澤、前立委楊吉雄等3人，涉犯《貪污治罪條例》等罪之罪嫌重大，於今（23）日向法院聲請羈押禁見。至於林姿妙則因身體不適送醫，檢方將擇期再訊問。
 
@@ -44,7 +44,7 @@ AMD則透過聲明表示，致力於保護美國國家安全，並強烈譴責�
 
 食藥署公布事後避孕藥試辦規劃 藥局指示藥不需現場服藥
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305776/conversions/6NSeUpDAdaFdGIRg2Z8vFfyqA9IvwOfoOorv1UgG-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305776%2Fconversions%2F6NSeUpDAdaFdGIRg2Z8vFfyqA9IvwOfoOorv1UgG-cover_lg.webp&q=75"></div>
 
 ?xml encoding="utf-8" ?
 
@@ -54,7 +54,7 @@ AMD則透過聲明表示，致力於保護美國國家安全，並強烈譴責�
 
 其中藥師指示藥部分，食藥署規劃透過指定試辦藥局提供服務，提供對象為年滿16歲者，至藥局取得時不需醫師處方箋，也不需在藥局現場服藥，但仍須經藥師評估及給予用藥指導，必要時得轉介至醫療院所。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305777/conversions/01MAGYAZEDCYB710Z7Q6NKMHJ6-webp.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>（圖／食藥署提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305777%2Fconversions%2F01MAGYAZEDCYB710Z7Q6NKMHJ6-webp.webp&q=75"></div><p align="center"><em>（圖／食藥署提供）</em></p>
 
 食藥署說明，會以QR Code作為輔助工具，由民眾事先填寫用藥評估所需資訊，減少現場口述敏感資訊及重複詢問、降低心理負擔，也有助於藥師進行專業評估、提供用藥衛教；不過食藥署強調，以QR Code事先填寫資訊，並非取得藥品的必要條件。
 
@@ -62,7 +62,7 @@ AMD則透過聲明表示，致力於保護美國國家安全，並強烈譴責�
 
 衛福部長石崇良日前受訪時曾表示，雙軌模式預計於明（2027）年第1季起進行試辦。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305005/GAcYUHbSIDVLujqGxwf489OX5R8t4z3C62c4crR4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305005%2FGAcYUHbSIDVLujqGxwf489OX5R8t4z3C62c4crR4.jpg&q=75"></div>
 
 事後避孕藥擬採雙軌制 明年Q1試辦藥師指示用藥 ｜ 公視新聞 PNN
 
@@ -76,7 +76,7 @@ AMD則透過聲明表示，致力於保護美國國家安全，並強烈譴責�
 
 SpaceX星艦昨（22）日清晨進行第16次試飛，並成功回收下節助推器，上節的星艦太空船本體則在歷經22小時飛行後，於今（23）日凌晨成功回收，創下人類史上首度完整回收上下節火箭紀錄。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305746/conversions/mIwQCdxow0RmxF4vqXzg1BTsKORJIBNBcgPwLIsz-cover_lg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>（圖／X@SpaceX）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305746%2Fconversions%2FmIwQCdxow0RmxF4vqXzg1BTsKORJIBNBcgPwLIsz-cover_lg.webp&q=75"></div><p align="center"><em>（圖／X@SpaceX）</em></p>
 
 SpaceX 星艦（Starship）台灣時間昨日清晨5時 升空進行 第16次試飛，據《 衛報 》報導，在經過22小時飛行、繞地球14圈後，火箭上節的星艦太空船本體（upper-stage orbiter）回到地球大氣層，最終在23日凌晨3時許落入發射架機械手臂，加上發射後即回收的下節火箭，達成人類史上首度完整回收上下節火箭紀錄。
 
@@ -90,7 +90,7 @@ SpaceX過去已三度成功回收火箭下節助推器，今（2026）年11月15
 
 SpaceX表示，NASA期盼能在未來幾年內，透過星艦幫助建造太空人的月球基地，馬斯克也期盼有一天能將人類送上火星。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/275157/conversions/cover-big.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>NASA宣布建半永久「月球基地」 盼成為前進火星研究據點 ｜ 公視新聞 PNN</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F275157%2Fconversions%2Fcover-big.webp&q=75"></div><p align="center"><em>NASA宣布建半永久「月球基地」 盼成為前進火星研究據點 ｜ 公視新聞 PNN</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
 
@@ -102,7 +102,7 @@ SpaceX表示，NASA期盼能在未來幾年內，透過星艦幫助建造太空�
 
 氣象署今（23）日表示，本週五將迎來入冬首波強烈冷氣團，週六至週日清晨為冷空氣影響最明顯時段，各地低溫可能下探10℃，下週一起冷空氣減弱，氣溫才會逐步回升；至於高山地區則因受水氣移入影響，不排除會有降雪產生。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305735/conversions/j0AstNVUtB9HTmTiwVzAJJJnzpqEdQxCaYk5fiXO-cover_lg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年耶誕節將迎來首波強烈冷氣團或寒流，各地低溫可能下探10℃，高山可能會降雪。（圖／資料照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305735%2Fconversions%2Fj0AstNVUtB9HTmTiwVzAJJJnzpqEdQxCaYk5fiXO-cover_lg.webp&q=75"></div><p align="center"><em>2026年耶誕節將迎來首波強烈冷氣團或寒流，各地低溫可能下探10℃，高山可能會降雪。（圖／資料照）</em></p>
 
 氣象署今日表示，23、24日各地白天高溫約24至26 ℃ ，夜間及清晨低溫16至20 ℃ 。週五起受強烈冷氣團南下影響，週六至週日清晨為冷空氣影響最明顯時段，中部以北、宜花、南部地區及金門、馬祖等地，低溫均下探10 ℃ ，2千公尺以上高山地區則可能會出現降雪情形。
 
@@ -310,7 +310,7 @@ The Wealth Alliance總裁暨董事總經理艾瑞克．迪頓（Eric Diton）表
 
 日本京成電鐵押上線列車出軌 疏散130乘客、造成5人受傷
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305743/conversions/ZI7w32x8Gle18DwpvSqW1iE1Snfz8tbbLf1T3LRu-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305743%2Fconversions%2FZI7w32x8Gle18DwpvSqW1iE1Snfz8tbbLf1T3LRu-cover_lg.webp&q=75"></div>
 
 在台灣時間7時40分左右，日本東京的京成電鐵押上線發生普通列車脫軌事件，目前造成約5人受傷。
 

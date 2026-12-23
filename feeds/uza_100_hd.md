@@ -68,13 +68,37 @@
 
 
 ---
+### SpaceX 计划建造大型移动式发电站
+
+*2026-12-23 15:00｜Sherzod Isayev*
+
+想象一下：你家附近将有一座大型发电站投入运行，但你事先并不知情。得克萨斯州正在审议的项目正是引发了这样的担忧。根据计划，由129台燃气轮机组成的发电站可以迁移到该州任何地区。该综合体可为87.5万户家庭供电。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F10%2F20%2F14%2F26%2Feb6fQHADx8jcoorJkLaF3uuwTiLNKsb2_low.png&q=75"></div>
+
+马斯克希望到2027年让美国每个孩子都拥有一份SpaceX的股份
+
+
+---
+### 美国一栋历史建筑的交易演变成争端
+
+*2026-12-23 14:55｜Sherzod Isayev*
+
+在美国，拥有百年以上历史的红十字会总部命运成为争论焦点。将白宫附近由三栋建筑组成的综合体出售给唐纳德·特朗普图书馆基金会的计划，对组织领导层来说是一个意外的新情况。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F07%2F24%2F17%2F07%2FRkj4mlKaYZLWNGIbtdkiDdFBrriooB5n_low.webp&q=75"></div>
+
+美国一项新法案可能禁止销售梅赛德斯-奔驰汽车
+
+
+---
 ### 阿根廷法院指控马拉多纳医疗团队成员犯有杀人罪
 
 *2026-12-23 14:40｜Sherzod Isayev*
 
 阿根廷法院认定该国传奇人物迭戈·马拉多纳医疗团队中的6名公民与2020年球员死亡事件有关，并判处莱奥波尔多·卢克医生十年监禁。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2021/06/05/04/39/pAaNM5AJtV8qmATRXyptbyQVcPQ8VByp_low.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2021%2F06%2F05%2F04%2F39%2FpAaNM5AJtV8qmATRXyptbyQVcPQ8VByp_low.jpg&q=75"></div>
 
 阿塞拜疆将两名记者在纳戈尔诺 - 卡拉巴赫的死亡归咎于亚美尼亚
 
@@ -86,7 +110,7 @@
 
 朝鲜不打算放弃核武器。相反，国家领导人金正恩表示正在采取额外措施进一步扩大现有储备。也就是说，平壤并未考虑停止核计划。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/files/2026/12/12/d653d5b62b432e4c3f845a1139f2bb99_low.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>朝鲜是否将美国和韩国视为核打击目标？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F12%2Fd653d5b62b432e4c3f845a1139f2bb99_low.webp&q=75"></div><p align="center"><em>朝鲜是否将美国和韩国视为核打击目标？</em></p>
 
 
 ---
@@ -96,7 +120,7 @@
 
 伊朗战争和法国债券抛售引发的通胀恐慌，使欧元区经济前景受到质疑。就这样，欧元兑美元正经历十多年来最大的年度跌幅。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/09/29/18/44/3S92wVqFEAWjxW7Z51Pnb8GhaqDFgpC2_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>德国和其他五个国家赞成削减欧盟预算</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F29%2F18%2F44%2F3S92wVqFEAWjxW7Z51Pnb8GhaqDFgpC2_low.jpg&q=75"></div><p align="center"><em>德国和其他五个国家赞成削减欧盟预算</em></p>
 
 
 ---
@@ -106,7 +130,7 @@
 
 今天12月22日，网球“澳大利亚公开赛—2027”锦标赛组织委员会公布了参赛网球选手名单。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/01/23/11/41/in4gql8kAFjitZsjJ00YebUCzLzRPmhX_low.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F01%2F23%2F11%2F41%2Fin4gql8kAFjitZsjJ00YebUCzLzRPmhX_low.jpg&q=75"></div>
 
 “2026年澳大利亚网球公开赛”：卡米拉·拉希莫娃将面临强劲对手
 
@@ -235,30 +259,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F18%2F16%2F56%2FlYopmVH7ydrVkEb4nubiWcjAudKFqYRS_low.jpg&q=75"></div>
 
 我国企业家正在了解中国先进农业产业综合体的运营情况
-
-
----
-### 巴西一名小偷在偷走记者手机后，将自己的逃跑过程在电视上直播
-
-*2026-12-21 13:25｜Sherzod Isayev*
-
-一名骑摩托车的小偷在巴西“SBT”电视台记者布鲁娜·卡瓦良于里约热内卢直播期间抢走了她的手机，随后继续直播自己的逃跑过程。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F10%2F12%2F14%2F16%2FD5MsW4gejQ1fNpkGrtmj1RJsE7Y4adtI_low.png&q=75"></div>
-
-巴西总统选举：候选人正在为第二轮投票做准备
-
-
----
-### 俄乌战争中失踪人数已达31.5万人
-
-*2026-12-21 12:15｜Sherzod Isayev*
-
-据红十字国际委员会主席米里亚娜·斯波利亚里奇-埃格称，截至11月底，乌克兰战争中登记失踪人数为31.5万人。据报道，这一数字已超过自第二次世界大战以来记录的数字。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F01%2F17%2F12%2F48%2Fz0yxq1MXCVLuHwAc3C2SbcSWwRpiZx79_low.jpg&q=75"></div>
-
-联合国：2025年乌克兰需要33.2亿美元人道主义援助
 
 
 ---
@@ -392,13 +392,13 @@
 
 
 ---
-### 中国再次发生地震：62人死亡
+### 哈萨克斯坦和美国研究美国小型模块化反应堆
 
-*2026-12-16 21:15｜Sherzod Isayev*
+*2026-12-16 23:00｜Sherzod Isayev*
 
-中国西北部发生5.8级地震，造成至少62人死亡，147名公民受伤。数千座房屋被毁或严重受损。
+哈萨克斯坦原子能机构主席阿尔马萨达姆·萨特卡利耶夫与美国副国务卿克里斯托弗·兰道签署了关于小型模块化反应堆（SMR）技术的谅解备忘录。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F14%2Fe4460340dd583b05c99d740d416cd992_low.webp&q=75"></div><p align="center"><em>中国地震造成至少61人死亡</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F07%2F01%2F10%2F43%2FRop1GcCsu2P6wi1W4GGJNSEphKAIme34_low.webp&q=75"></div><p align="center"><em>美国和塔吉克斯坦在重要矿产领域开展合作</em></p>
 
 
 ---

@@ -20,7 +20,7 @@
 
 *2026-12-23 10:58*
 
-<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/22/k1Vsd95wRo68VvqcEIp9nUIh0hpx3Dahe7RCx0UH.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>迈阿密宣言的实施将为加强欧亚经济联盟和独联体内的贸易和经济联系创造新机遇：帕什尼扬</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F22%2Fk1Vsd95wRo68VvqcEIp9nUIh0hpx3Dahe7RCx0UH.webp&q=75"></div><p align="center"><em>迈阿密宣言的实施将为加强欧亚经济联盟和独联体内的贸易和经济联系创造新机遇：帕什尼扬</em></p>
 
 亚美尼亚总理尼科尔.帕什尼扬在最高欧亚经济理事会扩大会议上的讲话中，谈到了12月15日在迈阿密G20峰会期间签署的宣言。
 
@@ -40,7 +40,7 @@
 
 俄罗斯、白俄罗斯、哈萨克斯坦和吉尔吉斯斯坦期待亚美尼亚在2027年12月1日前就欧亚经济联盟成员国身份举行全民公投
 
-<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/22/rLrybTUzPdDGufJuWTyfpAtHV1xdk95gPjiU69aq.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F22%2FrLrybTUzPdDGufJuWTyfpAtHV1xdk95gPjiU69aq.webp&q=75"></div>
 
 俄罗斯、白俄罗斯、哈萨克斯坦和吉尔吉斯斯坦总统在圣彼得堡欧亚经济联盟峰会成果后通过的联合声明中表示，希望亚美尼亚在2027年12月1日前就继续留在欧亚经济联盟举行全民公投。据亚美尼亚通讯社报道，这一内容在克里姆林宫官方网站上的文件中发布的。
 
@@ -56,7 +56,7 @@
 
 *2026-12-22 20:25*
 
-<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/22/4hL3UqucqskDL8U6O9shVuFWifn1FkT4ibmbyhlC.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>卢卡申科向亚美尼亚人道歉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F22%2F4hL3UqucqskDL8U6O9shVuFWifn1FkT4ibmbyhlC.webp&q=75"></div><p align="center"><em>卢卡申科向亚美尼亚人道歉</em></p>
 
 白俄罗斯总统亚历山大.卢卡申科在最高欧亚经济理事会扩大会议上发表讲话时向亚美尼亚人道歉。
 

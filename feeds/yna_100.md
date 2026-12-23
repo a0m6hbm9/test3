@@ -10,7 +10,7 @@
 
 饮食方面，以“K-Tasting”为主题的丰富多彩的体验互动将在大田和釜山等地举行，积极吸引外国人游客；体验方面，将举行爬山、跑步和桑拿等展现韩国人日常生活的体验活动。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122312440001300_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122312440001300_P4.jpg&q=75"></div>
 
 12月23日，在首尔明洞，“2027韩国购物季”活动开幕式举行。图为韩国文化体育观光部长官姜由祯（左三）和韩国访韩年委员会委员长、新罗酒店社长李富真（右三）等人士合影留念。 韩联社
 
@@ -38,7 +38,7 @@
 
 韩国国家数据处23日发布的“2026年10月人口动向”资料显示，今年前10个月出生人口达到24.3万人，同比增加13.9%，出生人口规模创2019年以来同期最高水平，同比增幅创1981年相关统计启动以来最高纪录。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/23/ACK20261223002500881_01_i_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F23%2FACK20261223002500881_01_i_P4.jpg&q=75"></div>
 
 资料图片：由上到下依次为韩国银行、NH农协银行、KOTRA标志 韩联社
 
@@ -52,7 +52,7 @@
 
 韩联社首尔12月23日电 韩国食品公司三养食品23日表示，当天在中国浙江省嘉兴市经济技术开发区举行嘉兴工厂竣工仪式。这是三养食品首座海外工厂。工厂将于明年1月正式投产，生产的产品将全部供应中国市场。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/23/ACK20261223002400881_01_i_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F23%2FACK20261223002400881_01_i_P4.jpg&q=75"></div>
 
 三养食品嘉兴工厂竣工仪式 三养食品供图（图片严禁转载复制）
 
@@ -60,7 +60,7 @@
 
 数据显示，三养食品中国分公司销售额从2024年的4110亿韩元增至去年的5804亿韩元。今年前三个季度累计销售额达5563亿韩元，较去年同期增长28.7%。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/23/ACK20261223002400881_02_i_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F23%2FACK20261223002400881_02_i_P4.jpg&q=75"></div>
 
 三养食品嘉兴工厂 三养食品供图（图片严禁转载复制）
 
@@ -78,7 +78,7 @@
 
 此前，首尔中央地方法院独任法官和部长法官于7日分别举行会议并发表联合立场文件称，坚决反对不当弹劾等政治企图动摇审判独立的根基。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121612130001300_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121612130001300_P4.jpg&q=75"></div>
 
 资料图片：位于首尔市瑞草洞的首尔中央地方法院 韩联社
 
@@ -110,7 +110,7 @@
 
 在韩国生活满意度方面，85%的受访者表示满意，同比上升3.8个百分点，自2011年开始相关调查以来创新高。对韩国生活表示满意的理由，41.1%回答“可享受自由生活”，占比最高。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/23/ACK20261223001900881_01_i_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F23%2FACK20261223001900881_01_i_P4.jpg&q=75"></div>
 
 资料图片：离朝人员支援财团发布的2026北乡民相关数据 韩联社/离朝人员支援财团供图
 
@@ -170,7 +170,7 @@ KOSPI收盘报5223.44点，较前一交易日上升50.03点。
 
 另外，10月总和生育率为0.9，同比增加0.08；结婚登记量为1.7万对，同比减少12.9%，已连续3个月下降；离婚登记量为7426对，同比减少0.7%。尽管出生人口有所增加，但死亡人口仍多于出生人口，韩国10月人口自然减少7077人。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/25/PYH2026112509450001300_P4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片：儿童用品卖场 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F25%2FPYH2026112509450001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：儿童用品卖场 韩联社</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223005500038_P1.jpg&q=75"></div><p align="center"><em>韩公布公共机构地方迁移计划 174家机构将迁出首尔</em></p>
 
@@ -186,7 +186,7 @@ KOSPI收盘报5223.44点，较前一交易日上升50.03点。
 
 《Like Crazy》曾登顶美国公告牌百强单曲榜，创下K-POP个人歌手之先河。该歌曲还曾登顶全球111区iTunes流行歌曲（Top Song）榜、日本公信榜数字单曲日榜，在英国官方排行榜百强单曲榜位居第八。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/23/ACK20261223001700881_01_i_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F23%2FACK20261223001700881_01_i_P4.jpg&q=75"></div>
 
 资料图片：智旻 BIGHIT MUSIC供图（图片严禁转载复制）
 
@@ -218,7 +218,7 @@ BTS智旻《Like Crazy》Spotify播放量破15亿
 
 政府表示，174家机构迁址后，预计约3.5万名从业人员将迁往地方，连同家属及相关产业，人口分散规模有望达到约7.5万人。未来十年，地方还将新增约5万个就业岗位。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/23/ACK20261223001600881_02_i_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F23%2FACK20261223001600881_02_i_P4.jpg&q=75"></div>
 
 资料图片：由上到下依次为韩国银行、NH农协银行、KOTRA标志 韩联社
 
@@ -236,7 +236,7 @@ BTS智旻《Like Crazy》Spotify播放量破15亿
 
 另外，Stray Kids将于下月1日至2日在首尔高尺天空巨蛋举办演唱会“RUN IT SEOUL SPECIAL”。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/23/ACK20261223000900881_01_i_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F23%2FACK20261223000900881_01_i_P4.jpg&q=75"></div>
 
 Lee Know JYP娱乐供图（图片严禁转载复制）
 
@@ -262,7 +262,7 @@ SKZ成员Lee Know下月推首张个人专辑
 
 韩国国防部长官姜信哲23日向韩联社记者表示，韩美一致认为，战权移交完成后，作战计划也应该随之更新。他说，作战计划本身需要不断更新，因此要由韩美双方协商作出决定，并非只由美方提出要求而予以修改。被问及明年初举行的第58次韩美安保会议（SCM）是否会讨论相关问题时，姜信哲回答，该会议不是讨论作战计划的场合。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/23/ACK20261223000800881_01_i_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F23%2FACK20261223000800881_01_i_P4.jpg&q=75"></div>
 
 资料图片：8月17日，韩美军方启动代号为“乙支自由护盾”（UFS）的例行联合军演，将持续至27日。图为驻韩美军士兵在京畿道平泽市汉弗莱斯营内忙碌奔走。 韩联社
 
@@ -270,7 +270,7 @@ SKZ成员Lee Know下月推首张个人专辑
 
 据预测，韩美将在战权移交完成之后研讨调整联合指挥结构，届时一并开展作战计划更新工作。据悉，韩美已就需制定符合未来战争作战体系的作战计划形成共识。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216990001300_P4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片：韩国防长姜信哲 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122216990001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：韩国防长姜信哲 韩联社</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223005500038_P1.jpg&q=75"></div><p align="center"><em>韩公布公共机构地方迁移计划 174家机构将迁出首尔</em></p>
 
@@ -286,7 +286,7 @@ SKZ成员Lee Know下月推首张个人专辑
 
 联合行动计划于当晚8时至9时30分从新村出发，经西江大桥，游行至汝矣岛国会议事堂站。届时，若有毕业生和普通市民加入，游行规模可能进一步扩大。警方将于当天下午2时至晚9时对新村延世路实施交通管制，禁止车辆通行。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122300190001300_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122300190001300_P4.jpg&q=75"></div>
 
 资料图片：12月23日，在首尔大学，学生大会表决通过关于谴责国会弹劾大法院院长曹喜大的决议，学生们欢呼庆祝。 韩联社
 
@@ -316,7 +316,7 @@ SKZ成员Lee Know下月推首张个人专辑
 
 韩联社洛杉矶12月22日电 据美国新墨西哥影评人协会22日在社交平台发布的消息，韩国电影《可能的爱》在第十一届新墨西哥影评人协会奖评选中，斩获最佳影片、最佳女主角、最佳外语片和最佳配乐奖，成为四冠王。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/23/ACK20261223000600881_03_i_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F23%2FACK20261223000600881_03_i_P4.jpg&q=75"></div>
 
 《可能的爱》剧照 奈飞供图（图片严禁转载复制）
 
@@ -324,7 +324,7 @@ SKZ成员Lee Know下月推首张个人专辑
 
 《可能的爱》能否拿下奥斯卡，也备受关注。美国影视奖项预测网站Gold Derby前一天发表一则文章称，得益于《可能的爱》接连获得多项影评人协会奖，其奥斯卡最佳影片奖提名概率提升22个百分点至66%，超过《沙丘3》和《我演洛奇》。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/23/ACK20261223000600881_02_i_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F23%2FACK20261223000600881_02_i_P4.jpg&q=75"></div>
 
 韩片《可能的爱》入围奥斯卡最佳国际影片短名单
 
@@ -348,7 +348,7 @@ SKZ成员Lee Know下月推首张个人专辑
 
 韩联社首尔、大田12月23日电 据韩国气象厅消息，22日晚11时58分左右，忠清南道舒川郡以东9公里处发生3.6级地震。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/cms/2026/12/23/02/PCM20261223000002990_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F12%2F23%2F02%2FPCM20261223000002990_P4.jpg&q=75"></div>
 
 资料图片：图为忠清南道舒川郡韩山面，图文无关。 韩联社
 
@@ -358,7 +358,7 @@ SKZ成员Lee Know下月推首张个人专辑
 
 此次地震与上月17日发生在庆尚北道尚州市西北22公里处的地震震级相同，均为今年韩半岛及周边海域发生的最高震级地震。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/23/ACK20261223000200881_01_i_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F23%2FACK20261223000200881_01_i_P4.jpg&q=75"></div>
 
 震中位置示意图 气象厅供图（图片严禁转载复制）
 
@@ -432,7 +432,7 @@ KOSDAQ开盘报745.65点，较前一交易日上升1.38点。
 
 首尔大学、西江大学、庆熙大学、檀国大学、梨花女子大学5所大学22日晚间至23日凌晨时段召开学生大会，会上表决通过上述谴责决议。由此，韩国共9所大学学生大会表决通过谴责决议。高丽大学学生会于18日带头发起行动，随后中央大学、釜山大学和延世大学也加入谴责行列。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122300110001300_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122300110001300_P4.jpg&q=75"></div>
 
 12月23日，首尔大学学生会召开学生大会，讨论大法院院长弹劾事态。 韩联社
 
@@ -440,7 +440,7 @@ KOSDAQ开盘报745.65点，较前一交易日上升1.38点。
 
 23日，首尔市立大学、韩国外国语大学等多所大学也将陆续召开学生大会，讨论大法院院长弹劾事态。另外，由全国20余所高校学生会组成的学生组织将于当天下午5时在首尔新村一带举行大规模集会，并游行至位于汝矣岛的国会，反对弹劾大法院院长。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122224030001300_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122224030001300_P4.jpg&q=75"></div>
 
 12月22日，首尔大学学生会召开学生大会，讨论大法院院长弹劾事态。 韩联社
 
@@ -460,7 +460,7 @@ KOSDAQ开盘报745.65点，较前一交易日上升1.38点。
 
 宪院庭前会议定于本月29日举行，届时控辩双方恐将围绕证人选择问题针锋相对。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216150001300_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122216150001300_P4.jpg&q=75"></div>
 
 12月22日，在首尔汝矣岛国会大楼，国会弹劾检控团与媒体记者座谈。 韩联社
 
@@ -912,7 +912,7 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 据悉，数据中心容量将达1至5兆瓦（MW），SK海力士计划使用英伟达、AMD等多家合作公司的AI芯片平台进行测试。测试目的在于，提高SK海力士存储芯片在实际AI数据中心的环境下与AI芯片搭配使用时的性能。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/10/28/PYH2026102808710006100_P4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片：SK海力士 海力士</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F10%2F28%2FPYH2026102808710006100_P4.jpg&q=75"></div><p align="center"><em>资料图片：SK海力士 海力士</em></p>
 
 三星电子和SK海力士全球HBM市场份额差距大幅缩小
 
@@ -984,7 +984,7 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 财政部预测，半导体热潮有望延续到明年，据此认为，明年可能实现潜在GDP增幅3%、出口跻身全球第4、人均国民总收入5万美元的“3·4·5远景”。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122214600001300_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122214600001300_P4.jpg&q=75"></div>
 
 12月22日，在中央政府首尔办公楼，李炯日（左三）介绍“2027年度经济政策方向”等。 韩联社
 
@@ -1004,7 +1004,7 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 对于如果美国不遵守15%的关税税率承诺，韩国是否可能撤回或重新审议对美投资的问题，金正官回答说，根据去年发布的“联合情况说明”（韩美领导人2025年会谈成果文件），双方已经约定按照相关内容推进，因此我认为承诺会得到履行，不愿作其他设想。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/20/PYH2026112008390001300_P4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片：金正官 韩联社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F20%2FPYH2026112008390001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：金正官 韩联社</em></p>
 
 
 ---

@@ -1,8 +1,238 @@
+### 首11个月破产申请减近两成 破产令却创10年新高
+
+*2026-12-23 18:54｜傅丽云*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fadf19749375dbde98c41aaa6a4413ad2b78dda05b653d7880baf5702059ef64f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>当局今年1月公布公共咨询的反馈与回应时指出，正考虑将在经营业务过程中招揽或劝诱他人提出破产申请这项拟议新罪行的最高罚款，从原先建议的1万元提高至3万元，最长监禁期限仍为三年。 （档案照片）</em></p>
+
+本地今年首11个月的 破产 申请同比减少近两成，但高庭同期发出的破产令却不减反增，不仅已超过去年全年，也创下十年来新高。
+
+律政部 最新公布的统计数据显示，今年首11个月，高庭共接获3882份破产申请，比去年同期的4753份减少18.3%，扭转过去四年的同比上升趋势。破产令数量则同比增加12.7%，从1507份增至1698份，已超过去年全年的1623份。
+
+从单月走势来看，今年4月发出的破产令最多，达182份，也是2021年以来的单月最高纪录。1月录得172份，2月和7月则各有168份。进入第四季后，破产令数量在10月降至136份，11月进一步减至129份，为今年以来的单月最低水平。
+
+截至今年11月底，本地尚未脱离穷籍的人数已达1万1778人，逼近1万2000人大关。未脱离穷籍人数上一次突破1万人是在2024年11月底，当时有1万零55人。
+
+今年首11个月共有881宗脱离穷籍个案，比去年同期的716宗增加23%，也超过去年全年的780宗。不过，脱离穷籍的个案仍只有同期发出的破产令数量的一半左右。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9258bea07a80322d0e023d709abcc374586eb2e510b20232a438e71681a8d88d&q=75"></div><p align="center"><em>债务辅导机构求助者增加 专家：破产申请减少不代表债务压力缓解</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9aad529199fbaa92aed6f9c20380da2c224389c4999719e15f071e4b2045b472&q=75"></div><p align="center"><em>沉迷直播购物借钱疗情伤 申请破产者写21年新高 欠债人趋年轻化</em></p>
+
+值得注意的是，根据《破产、重组与解散法令》，针对合伙商号发出的破产令，可使多名合伙人同时被判破产。律政部因此在统计报告中注明，一份破产令可能涉及不止一名破产者，破产令与脱离穷籍个案数量的增减，未必能直接反映未脱离穷籍总人数的变化。
+
+并非所有破产申请最终都会导致破产。高庭可将符合条件的债务人转介给官方受托人，评估他们是否适合加入 债务 偿还计划（Debt Repayment Scheme）。
+
+今年首11个月，共有2644宗个案获转介评估是否适合加入债务偿还计划，比去年同期的3332宗减少20.6%；同期正式启动偿还计划的个案也减少20.9%，从2639宗降至2087宗。
+
+单在11月，正式启动债务偿还计划的个案仅有111宗，是2024年6月录得109宗以来的单月最低水平。
+
+债务偿还计划由律政部于2009年5月18日推出，旨在协助有固定收入且债务总额不超过15万元的债务人避免破产，同时让债权人有望取回比债务人破产后更多的款项。
+
+债务人不能直接申请加入这项计划，须先自行申请破产或被债权人申请破产，才可能获高庭转介评估。获准加入计划的债务人，须在官方受托人的监督下，在最长五年内完成还款计划。若无法履行还款义务，可能会再次面对破产申请。
+
+律政部去年6月就修订《破产、重组与解散法令》展开公众咨询时曾指出，一些债务咨询公司向债务人收取高额咨询费，鼓励他们借钱支付费用，并自行申请破产，试图通过滥用债务偿还计划减免部分债务。
+
+当局今年1月公布公共咨询的反馈与回应时指出，正考虑将在经营业务过程中招揽或劝诱他人提出破产申请这项拟议新罪行的最高罚款，从原先建议的1万元提高至3万元，最长监禁期限仍为三年。
+
+当局也将研究增设另一项罪行，以遏制商家通过广告或其他方式传播有关债务偿还计划的虚假和误导性信息。相关修正法案尚未提呈国会一读。
+
+標籤：律政部、破产、债务
+
+
+---
+### 债务辅导机构求助者增加 专家：破产申请减少不代表债务压力缓解
+
+*2026-12-23 18:37｜傅丽云*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F73aba7cfddaa83c09703de0d373847d823e3a47fc6723b5d89699b7d1321a1d3%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>与个人破产令数量增加的趋势不同，本地公司遭强制清盘的宗数今年从去年高位明显回落。 （李冠卫摄）</em></p>
+
+本地今年首11个月的 破产 申请与 债务 偿还计划个案皆减少，但债务 辅导 机构接获的求助个案却有所增加。受访专家认为，当局防止债务偿还计划遭滥用的举措，可能减少了投机性破产申请，但负债者的求助需求并未下降。
+
+律政部最新数据显示，今年首11个月的破产申请同比减少18.3%，债务偿还计划（Debt Repayment Scheme）转介评估和正式启动的个案也减少约两成，破产令数量却增加12.7%，创下十年来新高。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F26a2bf29bde1f8cdd25324ba40eb707ceab251893d459144f375694ef78314ac&q=75"></div>
+
+债务偿还计划旨在协助有固定收入且债务总额不超过15万元的债务人避免破产。律政部去年6月建议修法，将商家招揽或劝诱他人申请破产的行为列为刑事罪行，以遏制计划遭滥用。
+
+新加坡信贷辅导服务（Credit Counselling Singapore）总经理陈慧敏答复《联合早报》询问时指出，债务人须先面对破产申请，才有可能获转介评估是否适合加入债务偿还计划。她认为，两类个案一起减少，可能与律政部防止计划遭滥用的举措有关。
+
+至于破产令增加，可能是因为更多债务人经评估后被认定不适合加入债务偿还计划，也可能与提出破产申请至高庭发出破产令之间存在时间差有关。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdfa1e538cb73e9a3c8fadb79cc7393d3cbb41849e123df9fc365f773ab1e7cc9&q=75"></div><p align="center"><em>首11个月破产申请减近两成 破产令却创10年新高</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9aad529199fbaa92aed6f9c20380da2c224389c4999719e15f071e4b2045b472&q=75"></div><p align="center"><em>沉迷直播购物借钱疗情伤 申请破产者写21年新高 欠债人趋年轻化</em></p>
+
+陈慧敏指出，新加坡信贷辅导服务接待的首次求助者有所增加，“这可能反映更多陷入债务困境的人正寻求其他解决债务问题的途径”。
+
+亚杜兰生命辅导中心（Adullam Life Counselling）经理李玉玲也认为，律政部表明将严打不良债务咨询公司，加上持牌放贷商须在批准贷款前向借贷者说明破产相关的法律后果及可能涉及的罪行，有助减少以加入债务偿还计划为目的的投机性破产申请。
+
+她认为，随着投机性破产申请减少，真正陷入严重财务困境的债务人可能占申请者的更大比重。
+
+李玉玲说：“债务偿还计划个案减少，不应被视为需要债务援助的人减少。”
+
+她指出，当局加强转介，也让更多债务人寻求适当的协助。亚杜兰生命辅导中心今年的求助个案同比增加23.4%，约七成半求助者属于中等收入群体。
+
+中心也观察到，因失业或收入减少而陷入债务困境、债务人趋向年轻化，以及因受骗而举债等情况日益明显。
+
+截至今年11月底，本地未脱离穷籍人数已达1万1778人。李玉玲指出，脱离穷籍往往须经历数年，一些破产者可能因失业、患病或缺乏动力而难以达到相关条件，因此仍须接受持续辅导和财务教育，也需要家人和雇主的支持。
+
+陈慧敏则指出，今年首11个月脱离穷籍个案同比增加23%，可能意味着更多破产者已达到目标偿还额（Target Contribution），但单凭统计数字尚无法证实这一点。
+
+根据现行规定，破产者脱离穷籍时若已缴足目标偿还额，姓名将在五年后从公开登记册删除；未缴足者的姓名则会永久保留在登记册上。
+
+陈慧敏说，部分破产者可能不了解偿还要求，也可能因为无力偿还、有其他更迫切的开支，或缺乏财务自律而无法达标。财务教育、预算规划指导、财务辅导及就业支援，都有助他们改善财务状况。
+
+与个人破产令数量增加的趋势不同，本地公司遭强制清盘的宗数今年从去年高位明显回落。
+
+不过，今年首11个月仍有292家公司被强制清盘，超过冠病疫情前2019年全年的287家，也高于2011年至2023年任何一年的全年总数，仅低于2024年的307家和去年的392家。
+
+律政部最新数据显示，今年首11个月共有343宗公司强制清盘申请，较去年同期的464宗减少26.1%；同期被强制清盘的公司数量则同比减少18.2%，从357家降至292家。
+
+从单月走势来看，今年9月的强制清盘申请最多，有45宗；被强制清盘的公司则以10月最多，达38家。11月有26家公司被强制清盘，仍高于去年同期的20家。
+
+標籤：破产、辅导、债务
+
+
+---
+### 网红脸AI嘴：假美女相似台词炒作新加坡经济危机
+
+*2026-12-23 18:31｜黎康*
+
+一名妆容精致的华人女性、一名戴着黑框眼镜的西方女子、一名坐在车内的年轻白人女性——看似毫无关联的三人，都在谈论新加坡如何在中美之间选边。
+
+她们说着几乎一模一样的英文讲稿，连停顿和口误都如出一辙。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f7e798c85189e4eb875bda33f6669fde66c78ba302dd73580b9e52e818068cc&q=75"></div><p align="center"><em>三个谈及新加坡在中美之间选边站的视频，分别由不同面孔、看似背景各异的女性出镜，讲的内容也高度相似，还在同一处出现相同口误：“Singapore chose it, chose Singapore”。（视频截屏）</em></p>
+
+这些视频发布在SPH事实核查组“非查不可”近期追踪的30个TikTok账号上。账号发布的内容采用人工智能（AI）生成或深度伪造的女性形象，并反复使用相似的讲稿。
+
+仅在11月13日至12月13日一个月内，这些账号就发布195个英语视频，累计观看超过203万次，分享超过4万次。尽管七成账号的粉丝量不到100人，部分视频的观看量却超过10万次。
+
+观看量最高的20个视频，累计获得139万次观看，占所有视频总观看量的近七成。
+
+这些视频通过夸大数据、拼接不同事件等方式，描绘出一个内忧外患的新加坡：经济陷入危机、社会矛盾加剧，外部受邻国和大国的挤压，发展前景堪忧。
+
+“非查不可”通过反向搜图发现，多个账号盗用真人社媒博主的影像，素材来自YouTube、Instagram和脸书等平台。
+
+例如，一个显示注册地为马来西亚、名为“Amaia”的TikTok账号，盗用了YouTube博主阿迈亚（Lina Amaia）今年10月发布的视频。对比两个版本，人物的装扮、拍摄背景都没变，嘴型经过修改，声音与原博主相似，口音却变成了英式口音。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8040e06aec86ce9997178d25d6870abf17fe995e0c0920e0faea575758b04199&q=75"></div><p align="center"><em>YouTube博主阿迈亚（Lina Amaia）多个视频被盗用。上图为她的原始视频，下图为AI修改口型后的视频。（视频截屏）</em></p>
+
+在脸书拥有超过800万名粉丝的美国博主布莱克（Taylor Black），影像同样遭盗用。她几个月前发布的原视频只有九秒钟，经篡改后成了一段长达五分钟的口播视频，其中一个抬手摸头的动作，重复出现了15次。
+
+这类网红脸、AI嘴型的视频也在加拿大出现。加拿大智库媒体、技术与民主研究中心今年11月发布一份题为《被盗用的面孔》（Stolen Faces）的调查报告。
+
+报告发现，一个由近300个TikTok和Instagram账号组成的网络，盗用真人博主的影像，通过AI重新配音、修改嘴型，循环播放原始片段，向加拿大民众传播有关美加贸易战、加剧社会对立的内容。
+
+新加坡也并非首次出现类似的账号。CNA Verify今年7月曾调查30个TikTok账号发布的超550个视频，发现这些账号同样大量使用经AI处理的女性形象、重复的声音和讲稿。
+
+与当时以华语为主的视频不同，“非查不可”此次追踪的195个视频都讲英语，发布时间也更为集中。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F25fef02b4542f86acfb6dfa033bf41c3c91f39621b421fa3f6460e7ca0339337&q=75"></div><p align="center"><em>美国博主布莱克（Taylor Black）被盗用人脸的视频中，她抬手摸头的动作重复了15次。（视频截图）</em></p>
+
+南洋理工大学黄金辉传播与信息学院副教授赛义夫丁（Saifuddin Ahmed）受访时指出，这些视频改用英语并非偶然，更像是有意为之，以触及更多受众。
+
+他说，它们讲的还是过去那些话题，用的还是同一套手法，只不过换了一种语言。“目的似乎不是要改变人们对本地或区域某个特定议题的观点，而是逐步动摇人们对新加坡稳定发展的信心。”
+
+新加坡国立大学政治学系副教授庄嘉颖受访时说，在当前的资讯环境下，各方都在利用类似手法打击民众的信心、制造不确定性，并削弱民众对媒体的信任。“在新加坡看到其实并不稀奇，这是一个比较全球的现象”。
+
+尽管这些视频均以英语呈现，但讲稿中出现不少中文惯用表达，也留有疑似从中文直接翻译成英文的痕迹。
+
+例如，三个视频在谈及我国金融中心的地位时称，新加坡的经济命脉归结为“两个字：信任”（two words: trust）。信任在中文里是两个字，翻成trust却只有一个单词。
+
+本地人名的处理，也有从中文翻译的痕迹。有三个讲稿高度相似的视频，将荣誉国务资政吴作栋的儿子吴仁轩于2023年被控涉嫌操纵股价一事，与柬埔寨太子集团跨国诈骗洗钱案拼凑在一起，形容为新加坡金融史上最令人震惊的“金融地震”。
+
+公开资料并未显示这起案件存在关联。除此之外，吴仁轩的英文名Goh Jin Hian，在三个视频中分别显示为Wu Renxuan、Wu Ren Xuan和 Wu Renxiong。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F42bde2e78588f6f9e53bea74ba200561c2e17dcba56cfc3618593638287e0f1d&q=75"></div><p align="center"><em>在三个有关吴仁轩的视频中，他的名字分别被拼写为Wu Renxuan、Wu Ren Xuan和Wu Renxiong。（视频截屏）</em></p>
+
+其他疑似中文直译的表达还有，“披上合法财富的外衣”（put on the coat of legitimate wealth）、“被外界称为太子”（the crown prince by outsiders）等。
+
+部分视频也使用了中国网络语境中常见的词汇，如形容工作时长的“996”，以及形容城市发展水平的“超一线城市”。
+
+加拿大智库也发现，他们调查的账号设有中文语言选项，或在中国注册。调查人员根据掌握的线索，判断这些账号可能由东亚或东南亚地区的人士操作。但报告指出，目前仍无法确认账号网络的幕后操作者及资金来源。
+
+“非查不可”根据195个视频的标题和贴文说明进行分类，发现其中52个涉及金融和就业问题，累计获得超89万次观看，占总观看量的44%。
+
+进一步分析其中19个视频的讲稿发现，新加坡经济繁荣难以为继，是这些视频反复强调的观点。不少视频使用了夸张的词汇，如“金融海啸”（financial tsunami） 、“生存危机”（existential crisis）、“国家噩梦”（national nightmares），甚至称新加坡正在沦为“鬼城”。
+
+值得注意的是，一些用来佐证新加坡经济危机数据，和官方统计相去甚远。例如，一个视频称，霍尔木兹海峡危机已经严重冲击新加坡的经济活动，导致国际航班减少60%。 实际上，今年5月樟宜机场商业飞机起降次数同比仅小幅下降2.9%。
+
+另一些视频则着重渲染新加坡的社会矛盾，称虽然国家富裕，但人民并没有从中受惠。例如，一个视频形容本地年轻人买不起房，就连“吃一顿火锅都要再三考虑”。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9bd89593bbbf5cdca2882306e3f510d9ec371219d81a13e8a600d7010a196970&q=75"></div><p align="center"><em>一则题为《新加坡究竟属于谁》的视频声称，新加坡年轻人每月扣除公积金和房租后，连吃一顿火锅都要再三考虑。视频字幕将火锅（hot pot）误写成“pop pot”。（视频截屏）</em></p>
+
+还有视频声称泰国克拉运河将威胁新加坡港口，印度尼西亚与新加坡之间的“经济战争”已经打响，或将新加坡面临的经济问题归咎于在中美之间选边。
+
+此外，也有一些视频将旧闻包装成新闻，如一个视频将31年前的前公用事业局副总裁蔡汉添贪污案当成最近的新闻。蔡汉添早在1995年就已被控上庭，被判监14年。
+
+“非查不可”梳理账号信息发现，30个账号注册时间高度集中，27个注册地为新加坡，三个为马来西亚。其中24个账号在11月13日至19日七天内注册。11月13日不到两个小时内，就有九个账号注册，其中两个更是相隔仅七秒。
+
+视频发布时间也集中。195个视频中，近半数（97个）也在这七天内发布。
+
+不同账号也在短时间内密集发布相同题材的视频。例如，六个账号先后在11月16日至19日发布涉及吴仁轩的视频。另外，也有11对来自不同账号的视频，发布时间相隔不超过两分钟，最短的间隔仅12秒。
+
+全部195个视频中，有77个（39.5%）集中于新加坡时间晚上6时至8时发布。这个时间段一般认为是社媒黄金时段。
+
+除了讲稿相近，还有视频标题及贴文说明，有的甚至连英文拼写错误都一模一样。例如，多个视频将“geopolitical shifts”（地缘政治变化）误写成“ceopolitical sifts”。
+
+赛义夫丁分析指出，这些迹象明显指向有组织的协同行动，而不是网民自发在社媒上发布评论。
+
+他说，这些账号看上去“用完即弃”。操作者先在短时间内大量发布视频，占据用户的信息流，再保留反响较好的账号，替换遭举报的账号。“这种做法成本低、速度快，也能绕过平台的内容审核。”
+
+截至发稿，30个账号均已无法访问，所发布的视频也已无法观看。TikTok发言人回复“非查不可”询问时称，仍需时间核查这些账号。
+
+赛义夫丁说，这种传播行动最让人担忧，并非视频质量多高，而是同样的内容重复出现。“第一条视频未必能说服你……但当你刷到第五条、第六条时，当你对这些内容越来越熟悉，就会开始觉得它们似乎有几分可信。”
+
+標籤：新加坡、网红、经济危机、社交媒体
+
+
+---
+### 为数码服务中断做准备 公众可助我国加强数码韧性
+
+*2026-12-23 17:56｜魏瑜嶙*
+
+随着人们对数码服务的依赖日益加深，各方也须加强整体数码韧性，包括提升应对服务中断的能力。
+
+为数码服务中断做准备 公众可助我国加强数码韧性
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5ff37ddb2af26fe9a7631b54dd8ee5f9c1e3d53caf830152a5eee66759c4f620%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+
+公众可学习一些简单技巧，为数码服务中断做好准备，减少对日常生活的影响。例如，若家中宽带网络无法使用，可把手机设为“热点”继续上网。 （ 示意图／iStock）
+
+随着人们对服务的依赖日益加深，各方也须加强整体数码韧性，包括提升应对服务中断的能力。
+
+新加坡网络安全局星期三（12月23日）宣布，提升国家网络威胁警戒级别（National Cyber Threat Alert Level），为应对日益频繁的做好准备。
+
+数码发展及新闻部长随后在脸书发，呼吁公众和家庭做好防范措施。
+
+第一，不要让不法之徒利用公众对的担忧，诱骗大家点击恶意链接或下载恶意软件。养成良好的网络安全习惯，时刻保持警惕。
+
+第二，为数码服务中断做好准备，以减少对日常生活的干扰。例如，当流动网络中断时，可改用无线网络（Wi-Fi）；若家中宽带网络无法使用，可把手机设为热点（hotspot）继续上网。
+
+两个月逾30家公司机构遭网袭 我国提高警戒 个资保护委会加强执法
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F656cb15438373d8f3cd41a9f7d4804481784d4d25cf44c5ae9d31158a806acd1&q=75"></div>
+
+全球网络威胁加剧 新加坡金管局促金融机构提高戒备
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6aa644b0962ba90e73209a851cc7c525d8d06fffcb2e50c6df4809e90980fa6f&q=75"></div>
+
+杨莉明说：“正如养成良好的网络安全习惯一样，为数码服务中断做好准备，也应成为日常生活的一部分。”
+
+密切关注中东呼吸综合征 传染病管理局加强边境防范措施
+
+网红脸AI嘴：假美女相似台词炒作新加坡经济危机
+
+標籤：网络攻击、网络安全、资料外泄、数码、新加坡网络安全局、杨莉明
+
+
+---
 ### 密切关注中东呼吸综合征 传染病管理局加强边境防范措施
 
 *2026-12-23 17:37｜林美玲*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6d958862e07fa791387ba7dd547232114a7460cab7248b85efd421c879d889ac?w=1200&ssl=1&quality=75"></div><p align="center"><em>传染病管理局提醒，前往新疆及中东高风险地区的旅客，应保持警惕，并采取预防措施，包括保持良好个人卫生、避免用未洗净的手触摸眼睛、鼻子和嘴巴，以及避免与身体不适者密切接触。 （取自传染病管理局脸书）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6d958862e07fa791387ba7dd547232114a7460cab7248b85efd421c879d889ac%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>传染病管理局提醒，前往新疆及中东高风险地区的旅客，应保持警惕，并采取预防措施，包括保持良好个人卫生、避免用未洗净的手触摸眼睛、鼻子和嘴巴，以及避免与身体不适者密切接触。 （取自传染病管理局脸书）</em></p>
 
 传染病管理局密切关注 中国 新疆 乌鲁木齐 的 中东呼吸综合征 疫情。虽然目前新加坡没有出现相关病例，但当局已加强边境卫生检查及疾病监测措施，以降低病毒输入和传播的风险。
 
@@ -14,9 +244,9 @@
 
 不过，当局已采取多项额外防范措施，包括提醒医生及医院保持警惕，并要求医疗人员和实验室一旦发现确诊或疑似病例，立即通报。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6b66d4186448f7cd7b1fb7fc6b6217aaa7d39ac028b1bee9f6399c35639d0b57?w=1200&ssl=1&quality=75"></div><p align="center"><em>借助AI每周预测未来四周疫情走势 当局及早掌握冠病流感传播风险</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6b66d4186448f7cd7b1fb7fc6b6217aaa7d39ac028b1bee9f6399c35639d0b57&q=75"></div><p align="center"><em>借助AI每周预测未来四周疫情走势 当局及早掌握冠病流感传播风险</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8dee43232783a6d8db9dd4a002febb89d2cc39081ee22ede4ba58681599917e9?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国向世卫通报三起中东呼吸综合征病例 2015年以来首批</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8dee43232783a6d8db9dd4a002febb89d2cc39081ee22ede4ba58681599917e9&q=75"></div><p align="center"><em>中国向世卫通报三起中东呼吸综合征病例 2015年以来首批</em></p>
 
 当局也将电子健康申报卡（eHDC）和海事健康申报（MDH）的适用范围，扩大至来自新疆的旅客。来自受影响地区、入境时申报出现相关症状的旅客，将在入境关卡接受医疗评估。
 
@@ -42,7 +272,7 @@
 
 *2026-12-23 17:31｜姚进顺*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2a377a08aded2d69caee26a7482255c4ed9e0e90e0131409f9123f26c748bf22?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国艺匠突然倒闭，新加坡消费者协会今年8月14日至11月30日期间，接到222起投诉，损失总金额超过78万9000元。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2a377a08aded2d69caee26a7482255c4ed9e0e90e0131409f9123f26c748bf22%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>韩国艺匠突然倒闭，新加坡消费者协会今年8月14日至11月30日期间，接到222起投诉，损失总金额超过78万9000元。 （档案照片）</em></p>
 
 婚礼摄影工作室韩国艺匠（Korea Artiz Studio）今年8月无预警倒闭， 新加坡消费者协会 呼吁想取回婚纱照的受影响消费者，最迟在明年2月28日前提出相关诉求。
 
@@ -54,9 +284,9 @@
 
 消协指出，受影响消费者若要取回婚纱照，须提供以下相关文件与资料，以协助核实所有权：韩国艺匠发出的合约或发票；付款证明；相册或合约参考编号（如有）；以及可协助辨认婚纱相册或相框的相关照片。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e24995544fade0240251dd6d2f606fcdc4c1e392f59cae82571909f6ede27d4b?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉健身房接连倒闭 今年首三季预付款通报损失远超去年全年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe24995544fade0240251dd6d2f606fcdc4c1e392f59cae82571909f6ede27d4b&q=75"></div><p align="center"><em>涉健身房接连倒闭 今年首三季预付款通报损失远超去年全年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2a15a2cd9e444f843ddbc26a87d1c51e6a84e5b2a19e6fedfc50fbc47db9d028?w=1200&ssl=1&quality=75"></div><p align="center"><em>婚礼摄影工作室突倒闭 消协五天接66起投诉 涉金额逾27万元</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2a15a2cd9e444f843ddbc26a87d1c51e6a84e5b2a19e6fedfc50fbc47db9d028&q=75"></div><p align="center"><em>婚礼摄影工作室突倒闭 消协五天接66起投诉 涉金额逾27万元</em></p>
 
 受影响消费者可拨打热线6277 5100联系消协，或浏览消协网站（ www.case.org.sg ）提交投诉。
 
@@ -74,7 +304,7 @@
 
 *2026-12-23 17:02｜姚进顺*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ecfbc47351cabd9297d1c2811f3a2939a50a57f35db9eb89ddea2597cd47cc0f?w=1200&ssl=1&quality=75"></div><p align="center"><em>警方在实龙岗路上段一栋商业大楼展开扫黄行动，四名年龄介于50岁至61岁的女子被捕。 （新加坡警察部队提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fecfbc47351cabd9297d1c2811f3a2939a50a57f35db9eb89ddea2597cd47cc0f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>警方在实龙岗路上段一栋商业大楼展开扫黄行动，四名年龄介于50岁至61岁的女子被捕。 （新加坡警察部队提供）</em></p>
 
 涉嫌参与卖淫相关活动，年龄介于50岁至61岁的四名女子被警方逮捕。
 
@@ -88,7 +318,7 @@
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dadb515e1ec92ba4ccf985ca06da011e25cc0eeab83922c2347c4819cf826d1b?w=1200&ssl=1&quality=75"></div><p align="center"><em>警方全岛扫黄逮捕195人 冻结逾60万元银行户头资金</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/95387acb1c43472aaca740517545a314143381b341bee48e7560e28f3b13595e?w=1200&ssl=1&quality=75"></div><p align="center"><em>警方突击牛车水按摩院 捕两女子另五人助查</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F95387acb1c43472aaca740517545a314143381b341bee48e7560e28f3b13595e&q=75"></div><p align="center"><em>警方突击牛车水按摩院 捕两女子另五人助查</em></p>
 
 此外，任何人若经营、管理或协助管理淫窟，一旦罪名成立，可被判处最长五年监禁，或最高10万元罚款，或两者兼施。重犯者则可被判处最长七年监禁，或最高15万元罚款，或两者兼施。
 
@@ -102,7 +332,7 @@
 
 *2026-12-23 17:00｜吴佳芸*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/338f03bd8258e4204c09ff0e23510d866b9eef96b43de129285d591a70cf97b8?w=1200&ssl=1&quality=75"></div><p align="center"><em>陆路交通管理局和新加坡警察部队的执法人员星期三（12月23日）在西部一个停车场展开执法行动，扣押一辆没有后车牌的报销车。 （白艳琳摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F338f03bd8258e4204c09ff0e23510d866b9eef96b43de129285d591a70cf97b8%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>陆路交通管理局和新加坡警察部队的执法人员星期三（12月23日）在西部一个停车场展开执法行动，扣押一辆没有后车牌的报销车。 （白艳琳摄）</em></p>
 
 本地今年首11个月的7万8224辆已注销车辆中，有975辆未在一个月宽限期内妥善处置，占总数的1.2%，比去年全年高出0.5个百分点，占比是两年来新高。截至本月11日，当局也调查了223起非法使用已注销车辆的案件。
 
@@ -114,15 +344,15 @@
 
 不过，随着执法力度和侦测能力加强，当局今年发现更多未按期报废或出口的报销车。截至11月底，有1.2%已注销车辆超过一个月未处置，比去年的0.7%高出0.5个百分点。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b4001adc608a24aefa906cc0279de6c4ce997343f76521f2ae444a79a52cde7a?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉虚报19辆注销车已出口却暗中留新加坡 两男子被控</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb4001adc608a24aefa906cc0279de6c4ce997343f76521f2ae444a79a52cde7a&q=75"></div><p align="center"><em>涉虚报19辆注销车已出口却暗中留新加坡 两男子被控</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2370285caf0bd976434e93098d104f18efcacb58525d3a08cafd1231956b4b69?w=1200&ssl=1&quality=75"></div><p align="center"><em>报销车遭滥用来干案 多管齐下打击违法销售或供应行为</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2370285caf0bd976434e93098d104f18efcacb58525d3a08cafd1231956b4b69&q=75"></div><p align="center"><em>报销车遭滥用来干案 多管齐下打击违法销售或供应行为</em></p>
 
 陆交局说，受拥车证周期影响，整体注销登记的车辆数量有所增加。今年以来，地缘政治动荡所造成的航运中断问题，也让车辆出口流程出现延误。为让出口商有更多时间安排报销车的出口事宜，当局已适当放宽加工出口区的相关要求，如为待出口车辆提供额外停放空间。
 
 文告也指出，并非所有逾期未处置的报销车都涉及非法使用，但这些车辆难以追踪，不仅可用来进行非法活动，还可能重新上路，危及其他道路使用者的安全。这是因为报销车未必达到上路的安全标准，也缺乏有效保险。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9f00a7f09b22444ceeabd3d12e6834862d5851b5df5c717f202d5681e0650eba?w=1200&ssl=1&quality=75"></div><p align="center"><em>陆交局修法之后，车主处置报销车的宽限期将从目前的一个月，缩短至14天。违例者一旦罪成，每拖一天可罚款最高500元，直到报销车获妥善处置。这是为了减少报销车在妥善处置前流入非法市场或非法上路的风险。（白艳琳摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9f00a7f09b22444ceeabd3d12e6834862d5851b5df5c717f202d5681e0650eba&q=75"></div><p align="center"><em>陆交局修法之后，车主处置报销车的宽限期将从目前的一个月，缩短至14天。违例者一旦罪成，每拖一天可罚款最高500元，直到报销车获妥善处置。这是为了减少报销车在妥善处置前流入非法市场或非法上路的风险。（白艳琳摄）</em></p>
 
 非法上路的报销车中，有些是通过套用假车牌伪装成其他车辆，俗称“克隆车”。例如，今年10月在淡滨尼12道发生的致命车祸，肇事者驾驶的就是一辆已注销、套用假车牌且无保险的汽车。
 
@@ -140,7 +370,7 @@
 
 *2026-12-23 16:29｜董柏汝*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0b2ea628ac2d649cd05b2e09b2eda4c32afaed5c412113abfdf6b29541eeba6d?w=1200&ssl=1&quality=75"></div><p align="center"><em>这场“便利店迪斯科”活动上星期五（12月18日）下午4时，在实龙岗4道第214座组屋底层的Dojin便利店正式拉开帷幕。现场有DJ打碟，播放动感音乐和耳熟能详的流行歌曲；店内灯光也调暗了，配合闪烁的迪斯科灯，让人仿佛置身夜店，忍不住想“原地蹦迪”。 （郑一鸣摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0b2ea628ac2d649cd05b2e09b2eda4c32afaed5c412113abfdf6b29541eeba6d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>这场“便利店迪斯科”活动上星期五（12月18日）下午4时，在实龙岗4道第214座组屋底层的Dojin便利店正式拉开帷幕。现场有DJ打碟，播放动感音乐和耳熟能详的流行歌曲；店内灯光也调暗了，配合闪烁的迪斯科灯，让人仿佛置身夜店，忍不住想“原地蹦迪”。 （郑一鸣摄）</em></p>
 
 买饮料、选零食，还能顺便蹦个迪？ 实龙岗 一家 便利店 大胆尝试，将店铺变身小型迪斯科舞厅，加入DJ打碟和闪烁灯光，不仅为邻里注入新活力，还为日常购物增添不一样的乐趣。
 
@@ -152,9 +382,9 @@ Dojin便利店老板黎国祥（44岁）接受《联合早报》采访时说，�
 
 黎国祥说，他曾在马里士他经营的另一家分店，每逢星期五晚上都会播放较动感的音乐。“我当时观察到，有些顾客在光顾分店时，会随着音乐摇摆、打节拍，整个气氛非常轻松愉快。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9061ad3c2aa7d84730cb9b501a21ac7dd81e39b432111b70d433b31a518d942c?w=1200&ssl=1&quality=75"></div><p align="center"><em>从古早味饼干到奇趣蚂蚁店 首场义顺中邻里之旅开跑</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9061ad3c2aa7d84730cb9b501a21ac7dd81e39b432111b70d433b31a518d942c&q=75"></div><p align="center"><em>从古早味饼干到奇趣蚂蚁店 首场义顺中邻里之旅开跑</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/25f3151f73735696121512f80c2091228b4dd11eb16ae24463041fc631392956?w=1200&ssl=1&quality=75"></div><p align="center"><em>关注身心健康 7-Eleven推动盒式与五指呼吸练习</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F25f3151f73735696121512f80c2091228b4dd11eb16ae24463041fc631392956&q=75"></div><p align="center"><em>关注身心健康 7-Eleven推动盒式与五指呼吸练习</em></p>
 
 有了这次经验，加上自己对音乐和蹦迪的喜爱，黎国祥决定加入DJ打碟、迪斯科灯光等元素，吸引顾客驻足更久。
 
@@ -188,7 +418,7 @@ Dojin便利店老板黎国祥（44岁）接受《联合早报》采访时说，�
 
 *2026-12-23 16:24｜卢慧菁*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3159b78d7ba2f9b6639191ef72b512867543aa0cab5c4df49ed0c91ed565df74?w=1200&ssl=1&quality=75"></div><p align="center"><em>面向大众市场的中小型汽车组（A组）成价下滑1万3789元或10.71%，报11万5001元。大型及豪华车组（B组）成价大幅下滑3万8988元或30.23%，报9万零1元，是过去两年来首次跌破10万元的价位。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3159b78d7ba2f9b6639191ef72b512867543aa0cab5c4df49ed0c91ed565df74%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>面向大众市场的中小型汽车组（A组）成价下滑1万3789元或10.71%，报11万5001元。大型及豪华车组（B组）成价大幅下滑3万8988元或30.23%，报9万零1元，是过去两年来首次跌破10万元的价位。 （档案照片）</em></p>
 
 电动车 税务优惠即将进一步削减，中小型汽车组拥车证成价却持续走软，连续三轮下跌，下滑至11万5001元。大型及豪华车组成价更是大跌三成，至9万零1元。
 
@@ -200,9 +430,9 @@ Dojin便利店老板黎国祥（44岁）接受《联合早报》采访时说，�
 
 货车和巴士组（C组）下滑1412元或1.52%，报9万1589元。电单车组（D组）成价则微升300元或2.86%，报1万零801元。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/49b8903cb25e1062a1b28bf931c77c7692b70fdb1758b08d0a2781780853f8d9?w=1200&ssl=1&quality=75"></div><p align="center"><em>电动车车牌明年3月起改深蓝底白字 现有车辆一年内须换</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F49b8903cb25e1062a1b28bf931c77c7692b70fdb1758b08d0a2781780853f8d9&q=75"></div><p align="center"><em>电动车车牌明年3月起改深蓝底白字 现有车辆一年内须换</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/549cecad62bb74c274fea959d07fbc12622206fe45919dd4358c031bbdd15b60?w=1200&ssl=1&quality=75"></div><p align="center"><em>A组拥车证成价连跌两轮 跌破12.9万元再低于B组</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F549cecad62bb74c274fea959d07fbc12622206fe45919dd4358c031bbdd15b60&q=75"></div><p align="center"><em>A组拥车证成价连跌两轮 跌破12.9万元再低于B组</em></p>
 
 随着电动车附加注册费优惠计划（EV Early Adoption Incentive，简称EEAI）今年底 结束 ，以及车辆减排税务计划（Vehicular Emissions Scheme，简称VES）提供的回扣进一步减少，明年起注册的电动车可享有的附加注册费优惠，最高将从今年的3万元减至2万元。
 
@@ -210,123 +440,57 @@ Dojin便利店老板黎国祥（44岁）接受《联合早报》采访时说，�
 
 
 ---
-### 珍珠大厦食阁天花板漏水 摊贩：生意未受影响
+### 胡衡华被双开：搞家族式腐败 私阅严重政治问题书籍
 
-*2026-12-23 15:45｜李高乐*
+*2026-12-23 18:22｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/86c823c4914d493cf38da470350df3a77ae202f77ed86e2e409a8a0f09e10f5e?w=1200&ssl=1&quality=75"></div><p align="center"><em>事发后，受影响的范围已用蓝色帆布包围。 （新明日报）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F36dc75434b90e64077e55304be1325bdc5ff1990fab56b6b045345fd911640e4%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国官方通报，原中共重庆市委副书记、市长胡衡华被开除党籍和公职（简称“双开”），并指他私自阅看有严重政治问题的书籍，支持纵容亲属利用他的职务影响谋取私利、搞家族式腐败等。 （互联网）</em></p>
 
-牛车水珍珠大厦底层食阁天花板破洞漏水，约三小时后才止住，所幸摊贩的生意未受影响。
+中国官方通报，原中共重庆市委副书记、市长胡衡华被开除党籍和公职（简称“双开”），并指他私自阅看有严重政治问题的书籍，支持纵容亲属利用他的职务影响谋取私利、搞家族式腐败等。
 
-《新明日报》接获热心读者通报，指星期一（12月21日）傍晚在 珍珠大厦 底层的星天地食阁出现天花板 漏水 情况，事发后数名清洁工人赶紧到场清理。
+中共中央纪委国家监委网站星期三（12月23日）通报，经中共中央批准，中央纪委国家监委对胡衡华严重违纪违法问题进行了立案审查调查。
 
-记者星期二（22日）走访现场时发现，受漏水波及的两张餐桌范围已被蓝色帆布围起，禁止民众靠近，而天花板的破损处尚未修补。
+根据通报，胡衡华被指丧失理想信念，背弃初心使命，政绩观扭曲错位，严重背离新发展理念和高质量发展要求，盲目引进项目，私自阅看有严重政治问题的书籍；违反中央八项规定精神，接受可能影响公正执行公务的宴请，违规为亲属谋求特殊待遇；组织观念缺失，漠视民主集中制，在干部选拔任用工作中违规为他人谋取利益。
 
-几名受访摊贩称，漏水发生于下午4时许，当时食客不多。最初只是零星滴水，随后才演变成大面积漏水。
+通报并指，胡衡华廉洁底线失守，违规收受礼金，支持纵容亲属利用他的职务影响谋取私利，搞家族式腐败；违反工作要求，不正确履行职责；利用职务便利为他人在企业经营、工程承揽等方面谋利，并非法收受巨额财物；滥用职权，违规决策，给党、国家和人民利益以及公共财产造成特别重大损失。
 
-据摊贩提供的视频，漏水导致地面积水，工作人员随即到场紧急处理。尽管如此，附近的食客依然处之泰然，照常用餐，并未受到太大影响。
+通报称，胡衡华严重违反党的政治纪律、组织纪律、廉洁纪律、工作纪律和生活纪律，构成严重职务违法并涉嫌受贿、滥用职权犯罪，且在党的十八大后不收敛、不收手，性质严重，影响恶劣，应予严肃处理。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e1b290ad372c7e16d3617b42fec7fb34af5242f41c6c8721237f55d7162e9f54?w=1200&ssl=1&quality=75"></div><p align="center"><em>工业大厦疑洒水系统爆裂 停车区惊见“瀑布”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8650e051f8d102ebff52b6d778ebc790fd32df2b76ddb94a23aa5fa9f923e2b5&q=75"></div><p align="center"><em>杨丹旭：胡衡华案背后的女律师与冷钱包</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/c77aea4ce0eb8d628929a1b813801f6bba3eb62b5211bf43daf4d0c1457745f2?w=1200&ssl=1&quality=75"></div><p align="center"><em>后港组屋常年现“神秘”积水 居民忧安全隐患</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1533e03498f5c7eed26dd7251978460aa79ad03b280b8cca779ca1e9bd2fab7f&q=75"></div><p align="center"><em>重庆政坛再地震 市长胡衡华任上落马</em></p>
 
-摊贩也指出，虽然漏水时伴有异味，但似乎不影响食客的用餐兴致，摊位生意也一切如常。
+通报指出，依据有关规定，经中央纪委常委会会议研究并报中央政治局会议审议，决定给予胡衡华开除党籍处分；由国家监委给予其开除公职处分；终止他的中共二十大代表资格；收缴违纪违法所得，并将他的涉嫌犯罪问题移送检察机关依法审查起诉，所涉财物一并移送。给予他开除党籍的处分，待召开中央委员会全体会议时予以追认。
 
-一名清洁工透露，漏水从下午4时许持续至晚上约7时才止住。期间大厦清洁工前来协助清理，工作人员也展开抢修，直到晚上9时许才收工。
+今年63岁的胡衡华是湖南衡南人，早年在湖南衡阳钢管厂从基层技术员工做起，一路升至公司总经理，并在2003年获得全国“五一”劳动奖章和湖南省劳动模范称号。
 
-珍珠大厦管理层星期三（23日）早上答复《新明日报》透露，漏水的天花板已完成修复。
+胡衡华在2005年由企转政，在湖南省历任多个重要岗位，于2014年1月出任长沙市市长，2016年升任省委常委，之后短暂担任省国资委党委书记，2017年接替易炼红，出任长沙市委书记。2020年，他跨省赴陕西出任省委副书记，一年多后调至直辖市重庆任市长。
 
-標籤：民生民声、珍珠大厦、漏水、牛车水
+胡衡华是今年第四名落马的正部级官员，也是中共二十大以来重庆市落马的“第六虎”。重庆市人大常委会原副主任郑洪、原副市长熊雪、市委政法委原书记陆克华、政协原副主席段成刚以及原副市长江敦涛此前均已被查。
 
-
----
-### 水泥车翻覆路旁 司机受轻伤助查
-
-*2026-12-23 15:44｜张曦予*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/190331a2d0d8b9e48f77dd832fdb90bb2be3f78fbd5d6332ea9b34fb717a6628?w=1200&ssl=1&quality=75"></div>
-
-水泥车行驶时打滑失控，侧翻在路旁。 （读者提供）
-
-一辆水泥车疑似失控打滑，结果翻覆侧躺在路旁，车头严重损毁，42岁男司机受轻伤助查。
-
-这起事故发生于星期二（12月22日）中午12时20分，地点位于朝往汤申路上段方向的杨厝港路。
-
-据目击者提供的照片，一辆水泥车侧翻在路旁的草地上，驾驶座一侧朝向地面，车头严重受损，车身也出现明显碰撞痕迹。现场可见多名男子围在车旁，另有交警及民防人员到场处理。
-
-警方受询时证实，一辆水泥车相信行驶时自行打滑，42岁男司机受轻伤但拒绝送院，目前正协助警方调查。
-
-涉闯红灯撞伤七旬行人 资深电影人云晖翔被控
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ce0274755062dfefc20217241e12a64bb0424fb61511979c6b5e0c9841b06fd1?w=1200&ssl=1&quality=75"></div>
-
-26岁男租车驾驶拒捕致两交警送院 涉提供账户40岁男子面控
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbc4f0e34f770cdb3b589c01cf5f8616463f8321a82b8c45a8af094b50ed47a5d&q=75"></div>
-
-珍珠大厦食阁天花板漏水 摊贩：生意未受影响
-
-標籤：民生民声、车祸、交通意外
+標籤：重庆、中共反腐、中国反腐、中国政坛人事
 
 
 ---
-### 汽车停巴士站 阻五巴士驶入
+### 中国前11个月以旧换新带动销售超2.2万亿元 低于去年同期
 
-*2026-12-23 15:41｜管雅凡*
+*2026-12-23 17:52｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fd87789f4b5c4d4e913694b5ff6dab6cfe978a7bb191ad8dd735ad64f680fa09?w=1200&ssl=1&quality=75"></div><p align="center"><em>公众罗兰多向Stomp申诉，12月19日早上9时30分在后港8道第434座组屋附近的巴士站等车时，看到一辆红色的马自达汽车停在路旁。 （取自Stomp）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4e04375797b4583da5fef863dd64ff6efa3070f1fda41cca2c944bf581ab8f60%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国商务部数据显示，今年前11个月，消费品“以旧换新”政策带动相关商品销售额超过2.2万亿元（人民币，下同，约4268亿新元），惠及超过2.8亿人次。图为上海市民12月10日在京东MALL上海七宝店选购数码产品。 （中新社）</em></p>
 
-汽车停在巴士站不移走，阻碍五辆巴士进站，甚至被巴士司机鸣笛，汽车仍迟迟未移走，令公众感到不满。
+中国商务部数据显示，今年前11个月，消费品“以旧换新”政策带动相关商品销售额超过2.2万亿元（人民币，下同，约4268亿新元），惠及超过2.8亿人次，低于去年同期的超过2.5万亿元和3.6亿人次。
 
-公众罗兰多（72岁，退休人士）向 Stomp 申诉，12月19日早上9时30分在后港8道第434座组屋附近的巴士站等车时，看到一辆红色的马自达（Mazda）汽车停在路旁。
+为刺激消费，中国2024年开始推进被称为“两新”的大规模设备更新、消费品以旧换新政策，今年是政策实施的第三年。按官方数据估算，今年前11个月以旧换新带动销售额较去年同期减少约12%，惠及人次减少约22%。
 
-根据他提供的照片，该汽车停在开入巴士站的车道上，当时有三辆巴士正准备进站，但由于汽车造成挡道阻碍，巴士必须绕过它才能驶入站内，十分不便。
+中国商务部官网星期三（12月23日）消息，商务部消费促进司负责人介绍，今年1月至11月，绿色、智能消费需求旺盛，高能效等级家电零售额增长超过20%，智能眼镜等可穿戴智能设备零售额持续高速增长。新能源乘用车零售市场渗透率连续八个月超过60%，11月达到72.6%。
 
-“这也造成了巴士延误。我当时在那里等了10分钟，共有五辆巴士等着进站，甚至还有司机鸣笛。”罗兰多透露，他并没有看到汽车何时离开。
+同期，中国社会消费品零售总额达46.1万亿元人民币，同比增长1%。其中，除汽车以外的消费品零售额增长2.8%。粮油食品、饮料和服装零售额分别增长5.8%、4.6%和3.5%；通讯器材和化妆品分别增长15.1%和4.6%。
 
-“我坐上巴士时，那辆车还停在那里。我担心这样会造成车祸，希望当局能对此处以罚款，并在巴士站设置告示，禁止私家车等待接送。”
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6e8ded0b5d8a1d46e4444745eb551f0143a27488ebec4f4b0f74dcd2c40dc486&q=75"></div><p align="center"><em>中国商务部部署明年工作：推动消费扩容提质并优化消费品政策</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/8b8cf576e57a797b0e7e9c225249a844f992c6371d65bc5560c0d220a537d198?w=1200&ssl=1&quality=75"></div><p align="center"><em>罗厘横跨三条车道 13巴士路线迫改道</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F026a3f86039f486856e1ae3c0c791b31e35601ba341c0d11758233c5a18f423a&q=75"></div><p align="center"><em>中国家电以旧换新超1亿台 比去年少约20%</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6bb08b9f42a9b252f65b002a3d705f5337d7c98c386820505823a8cfa6f35f3c?w=1200&ssl=1&quality=75"></div><p align="center"><em>今年首11个月33起公交员工遭肢体攻击案 巴士车长占多数</em></p>
-
-根据《新明日报》查询陆交局在OneMotoring网站公布的信息，巴士站或巴士站格线末端起九米范围内，禁止停车或等候。
-
-违法者将被视为非法停车，一旦罪成，可面临70元至150元罚款。公众也可通过OneMotoring网站在线举报非法停车行为。
-
-標籤：民生民声、巴士、巴士转换站
-
-
----
-### 涉闯红灯撞伤七旬行人 资深电影人云晖翔被控
-
-*2026-12-23 15:09｜姚可嘉*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/21f616c237b8f0a3bd2a50429e37af709399c938e33a49cf0fe2852e16cd3191?w=1200&ssl=1&quality=75"></div><p align="center"><em>因涉嫌闯红灯撞伤人，云晖翔星期三（12月23日）在国家法院被控。 （档案照片）</em></p>
-
-资深电影人 云晖翔 因涉嫌闯红灯撞伤七旬行人，被控上法庭。
-
-现年68岁的云晖翔星期三（12月23日）在国家法院被控一项危险驾驶导致他人受伤的控状。
-
-根据控状，这起车祸发生在2026年2月12日下午约4时46分，地点在宏茂桥3道和宏茂桥8道交界处、朝往后港2道的路段。
-
-云晖翔涉嫌闯红灯，撞上在人行过道过马路的79岁男行人，导致后者受伤。当时，行人绿灯亮着。
-
-控方在庭上说，若被告选择认罪，将要求法庭判处罚款8000元至9000元，以及吊销各级驾照21个月至24个月。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbc4f0e34f770cdb3b589c01cf5f8616463f8321a82b8c45a8af094b50ed47a5d&q=75"></div><p align="center"><em>26岁男租车驾驶拒捕致两交警送院 涉提供账户40岁男子面控</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0343ddc8335092a06a387ce302270cf6b8576b6a17b32f3ea553c86e83ad06bc?w=1200&ssl=1&quality=75"></div><p align="center"><em>NEX商场旁十字路口 脚踏车骑士涉闯红灯被撞飞</em></p>
-
-云晖翔的代表律师则表明刚接受委任，仍需时间做出陈情，申请展期案件。
-
-若危险驾驶导致他人受伤罪名成立，被告可被判罚款不超过1万元，或坐牢最长两年，或两者兼施。
-
-云晖翔是本地资深电影人，他早期任职星霖电影时曾监制梁志强的卖座片《梁婆婆重出江湖》《小孩不笨》《跑吧孩子》、陈子谦执导的《881》《12莲花》、唐永健掌镜的《女佣》，还跟彭氏兄弟合作卖座恐怖片《见鬼》等。
-
-2015年，云晖翔与另一导演合拍《1965》，之后便自立门户设立了Blue3Asia，前后拍了35部短片、微电影及短片系列等。他在2021年曾制作15Shorts短片系列。
-
-標籤：法庭新闻、车祸、云晖翔、闯红灯
+標籤：消费、中国
 
 
 ---
@@ -334,7 +498,7 @@ Dojin便利店老板黎国祥（44岁）接受《联合早报》采访时说，�
 
 *2026-12-23 17:23｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/42d33d1e7238667bd6997c75ca974b8d265c5c5c43f2ec823a4e9823c98fa623?w=1200&ssl=1&quality=75"></div><p align="center"><em>一件用于航空航天和高科技产业的超高纯钛样品，3月24日在北京中国国家博物馆举办的稀土材料生产展区展出。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F42d33d1e7238667bd6997c75ca974b8d265c5c5c43f2ec823a4e9823c98fa623%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>一件用于航空航天和高科技产业的超高纯钛样品，3月24日在北京中国国家博物馆举办的稀土材料生产展区展出。 （路透社）</em></p>
 
 知情人士称，中国正考虑扩大稀土出口管制范围，包括可能全面禁止稀土出口，以反制美国国会通过收紧对华晶片出口的新法案。
 
@@ -366,7 +530,7 @@ Dojin便利店老板黎国祥（44岁）接受《联合早报》采访时说，�
 
 *2026-12-23 16:34｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/02b965840430eebe91777387ca9a7d7acaf5373e793a73aed785679a7fee9ee7?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国北京市税务部门星期三（12月23日）发布公告，提醒中国知名地产商潘石屹的妻子潘张欣（原名张欣）等五人，及时办理离岸信托个人所得税申报事宜。 （张欣微博）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F02b965840430eebe91777387ca9a7d7acaf5373e793a73aed785679a7fee9ee7%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国北京市税务部门星期三（12月23日）发布公告，提醒中国知名地产商潘石屹的妻子潘张欣（原名张欣）等五人，及时办理离岸信托个人所得税申报事宜。 （张欣微博）</em></p>
 
 中国北京市税务部门发布公告，提醒中国知名地产商潘石屹的妻子潘张欣（原名张欣）等五人，及时办理离岸信托个人所得税申报事宜。据报道，税务部门在多方尝试后仍无法联系到潘张欣等人，因此采取公告方式送达税务通知书。
 
@@ -378,9 +542,9 @@ Dojin便利店老板黎国祥（44岁）接受《联合早报》采访时说，�
 
 据报道，潘张欣把自己持有的股权和潘石屹赠予的股权，一并装进离岸信托，并且通过信托共同取得了收益。按照中国法律法规，潘张欣和潘石屹都应当依法申报缴纳个人所得税。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d7795bd8c9ee9d01c10498a477753260e5107c106c4158951a5085eaf3b8eb78?w=1200&ssl=1&quality=75"></div><p align="center"><em>新闻人间：潘石屹被删除的反思</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd7795bd8c9ee9d01c10498a477753260e5107c106c4158951a5085eaf3b8eb78&q=75"></div><p align="center"><em>新闻人间：潘石屹被删除的反思</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0a7ecdc5a281895856e28c3ab9e8f8cb2c27546fb1d7709c1ec547cc1d281cd5?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹沉寂三年后复更微信公众号 发文“我命由我也由天”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0a7ecdc5a281895856e28c3ab9e8f8cb2c27546fb1d7709c1ec547cc1d281cd5&q=75"></div><p align="center"><em>潘石屹沉寂三年后复更微信公众号 发文“我命由我也由天”</em></p>
 
 至于为何公告只点名潘张欣，未提及潘石屹，报道称，税务机关已与潘石屹取得联系，相关通知已正常送达。
 
@@ -404,7 +568,7 @@ Dojin便利店老板黎国祥（44岁）接受《联合早报》采访时说，�
 
 *2026-12-23 16:27｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/194f2ba1f480b5fb1e33a0cce62a9ca06fa14db7fd8b01e5ae0e77445b65cb42?w=1200&ssl=1&quality=75"></div><p align="center"><em>天主教香港教区主教周守仁枢机星期三（12月23日）发表圣诞文告时指出，香港过度强调国家安全，已对民众的心理状态造成负面影响，导致焦虑、不满、挫败和“习得性无助”。 （公教频道YouTube视频截图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F194f2ba1f480b5fb1e33a0cce62a9ca06fa14db7fd8b01e5ae0e77445b65cb42%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>天主教香港教区主教周守仁枢机星期三（12月23日）发表圣诞文告时指出，香港过度强调国家安全，已对民众的心理状态造成负面影响，导致焦虑、不满、挫败和“习得性无助”。 （公教频道YouTube视频截图）</em></p>
 
 天主教香港教区主教周守仁枢机在圣诞文告中指出，香港过度强调国家安全，已对民众的心理状态造成负面影响，导致焦虑、不满、挫败和“习得性无助”。
 
@@ -416,9 +580,9 @@ Dojin便利店老板黎国祥（44岁）接受《联合早报》采访时说，�
 
 周守仁认为，缺乏灵性支持与宗教启迪时，人们的心灵更容易受到外在环境影响，因惨剧或社会秩序逐渐瓦解等令人不安的情况而感到困扰。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a1881158c1b7968b6d35d3bcf7e14630f312c5a4ec50bb7ed7a99d72a8cc6220?w=1200&ssl=1&quality=75"></div><p align="center"><em>延安设港澳爱国教育基地 陈国基称长征精神助港攻坚克难</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa1881158c1b7968b6d35d3bcf7e14630f312c5a4ec50bb7ed7a99d72a8cc6220&q=75"></div><p align="center"><em>延安设港澳爱国教育基地 陈国基称长征精神助港攻坚克难</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0afca4576c1eaec1d16410e337b3852e98deb880d26b58100c9703e0d20aca24?w=1200&ssl=1&quality=75"></div><p align="center"><em>黄之锋勾结外国势力罪追加10年监禁 出狱时或已40岁</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0afca4576c1eaec1d16410e337b3852e98deb880d26b58100c9703e0d20aca24&q=75"></div><p align="center"><em>黄之锋勾结外国势力罪追加10年监禁 出狱时或已40岁</em></p>
 
 他也呼吁社会为年轻人提供一个明确而有希望的未来，而不单单是统计数字又或是空泛的承诺，“否则年轻人怎会相信我们。”
 
@@ -440,7 +604,7 @@ Dojin便利店老板黎国祥（44岁）接受《联合早报》采访时说，�
 
 重庆新任常委徐建履新两江新区书记 分析指身兼三职有助打通决策协调
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4d37e6485665e547092a6627b90cede4b0e23b3c98dc45b91955eb03ba13e395?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4d37e6485665e547092a6627b90cede4b0e23b3c98dc45b91955eb03ba13e395&q=75"></div>
 
 中国与东南亚五国领导人周日在桂林举行会议
 
@@ -464,7 +628,7 @@ Dojin便利店老板黎国祥（44岁）接受《联合早报》采访时说，�
 
 郭嘉昆也介绍，澜湄合作第五次领导人会议将以“共启金色新十年，共绘合作新图景”为主题，总结成果经验，共商合作大计，加快推进“澜湄合作2.0”建设。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/570bb3f3838cadbf287aff478b3a4410f2e95da0f74e0141060c9e86316d9c40?w=1200&ssl=1&quality=75"></div><p align="center"><em>王毅吁加强中国与湄公河国家执法安全合作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F570bb3f3838cadbf287aff478b3a4410f2e95da0f74e0141060c9e86316d9c40&q=75"></div><p align="center"><em>王毅吁加强中国与湄公河国家执法安全合作</em></p>
 
 他说，中国期待通过此次会议，同湄公河国家巩固互信、凝聚共识、形成合力，深化政治安全、经贸融通等领域合作，推动构建面向和平、繁荣和可持续发展的澜湄国家命运共同体。
 
@@ -478,7 +642,7 @@ Dojin便利店老板黎国祥（44岁）接受《联合早报》采访时说，�
 
 *2026-12-23 15:56｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/954f278213adba5ed4ac460eb92f33d5186146f7d33449aabc19a89a719f692d?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国拟进一步明确虚拟货币“挖矿”活动的定义，将矿机的生产、销售和维修，以及矿池的搭建和运营等纳入挖矿活动范畴。图为12月4日拍摄的比特币模型和一把解锁的挂锁示意图。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F954f278213adba5ed4ac460eb92f33d5186146f7d33449aabc19a89a719f692d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国拟进一步明确虚拟货币“挖矿”活动的定义，将矿机的生产、销售和维修，以及矿池的搭建和运营等纳入挖矿活动范畴。图为12月4日拍摄的比特币模型和一把解锁的挂锁示意图。 （路透社档案照片）</em></p>
 
 中国拟进一步明确虚拟货币“挖矿”活动的定义，将矿机的进口、生产、销售、存储和维修，以及矿池的搭建、运营和维护等纳入挖矿活动范畴。
 
@@ -518,7 +682,7 @@ Dojin便利店老板黎国祥（44岁）接受《联合早报》采访时说，�
 
 中国农业农村部农产品质量安全监管司今年8月发布的“禁限用农药名录、禁停用兽药名录（2026）”中，氯霉素及其盐、酯在列。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/351d0228ffa92c59f8acac1b4cb91faca85663db2ee4242a3fd2662205ab586f?w=1200&ssl=1&quality=75"></div><p align="center"><em>下午察：病死猪肉与经济下行</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F351d0228ffa92c59f8acac1b4cb91faca85663db2ee4242a3fd2662205ab586f&q=75"></div><p align="center"><em>下午察：病死猪肉与经济下行</em></p>
 
 根据通告，中山市本轮抽检发现的13批次不合格食品中，餐饮食品有四批次、调味品一批次、肉制品一批次、食用农产品七批次，问题集中在洗涤剂残留、微生物指标、食品添加剂违规使用和农兽药残留等方面。
 
@@ -530,7 +694,7 @@ Dojin便利店老板黎国祥（44岁）接受《联合早报》采访时说，�
 
 *2026-12-23 15:25｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/06b8a8ac989c1378ed127855cf89298616c233f834af328343a0ff62c30bed70?w=1200&ssl=1&quality=75"></div><p align="center"><em>即将卸任台湾云林县长的张丽善，确定将出任新北市副市长。 （张丽善脸书）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F06b8a8ac989c1378ed127855cf89298616c233f834af328343a0ff62c30bed70%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>即将卸任台湾云林县长的张丽善，确定将出任新北市副市长。 （张丽善脸书）</em></p>
 
 即将卸任台湾云林县县长的张丽善，确定将北上出任新北市副市长。国民党籍新北市准市长李四川说，张丽善具备优质的治理经验，在农渔产业发展、城乡均衡等领域均有丰富的治理实绩。
 
@@ -542,7 +706,7 @@ Dojin便利店老板黎国祥（44岁）接受《联合早报》采访时说，�
 
 位于台湾中南部的云林县是农业大县。张丽善自2018年起担任云林县县长，至今已执政八年，将在星期五（25日）正式卸任。她曾任立委、行政院云嘉南区联合服务中心执行长。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3f3c8d0bb8e1cea5acb089cd11ff0905551d2118f20edc5828596a649e981050?w=1200&ssl=1&quality=75"></div><p align="center"><em>绿营刘建国173票险胜翻转云林 蓝营张嘉郡拟申请验票</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3f3c8d0bb8e1cea5acb089cd11ff0905551d2118f20edc5828596a649e981050&q=75"></div><p align="center"><em>绿营刘建国173票险胜翻转云林 蓝营张嘉郡拟申请验票</em></p>
 
 在上个月举行的台湾“九合一”地方选举中，民进党籍云林县长候选人刘建国以173票的微弱优势击败国民党籍候选人张嘉郡。张嘉郡随后申请验票，并于12月12日宣布接受验票结果，不提起选举无效诉讼。
 
@@ -554,69 +718,67 @@ Dojin便利店老板黎国祥（44岁）接受《联合早报》采访时说，�
 
 
 ---
-### 蓝委称“投共不是投降” 民进党批反共立场荡然无存
+### 日本政府2027财年预算规模或再创新高
 
-*2026-12-23 15:11｜联合早报*
+*2026-12-23 18:41｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
+日本首相高市早苗说，政府正在编制的2027财年预算案中，一般会计支出总额预计达到151.7万亿日元（约1.2万亿新元）。若预算案获得通过，这项支出规模将连续三年刷新历史最高纪录。
 
-国民党立委翁晓玲在脸书留言称“投共不是投降”，并反问到中国大陆投资、交大陆籍女友是否也算“投共”，引发争议。民进党批评，国民党不断模糊台湾的敌我意识，昔日引以为傲的“反共”立场已荡然无存。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb8864bd0d1b7f8e875e1e26538fa611a1e020dd84554adeba5c3529d9c182636%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
-综合台湾《联合报》、民视新闻网和TVBS新闻网报道，翁晓玲上星期六（12月19日）在脸书发文评论一起杀警案的二审判决，有网民在贴文下留言，质疑她此前主张降低军人“投共”的刑责，变相传递军人“投共”并不严重的信息。
+日本高市早苗的政府将增长投资和危机管理投资列为重点领域。 （路透社档案照片）
 
-翁晓玲回复这名网民时写道：“请你搞清楚法条中‘投共’的意思好吗！投共不是投降！现在是什么时代了，民进党政府动不动就给军人扣‘投共帽子’，看谁以后要去当军人。”
+首相说，政府正在编制的2027财年预算案中，一般会计支出总额预计达到151.7万亿日元（约1.2万亿新元）。若预算案获得通过，这项支出规模将连续三年刷新历史最高纪录。
 
-翁晓玲星期二（12月22日）受访时进一步解释，从法律专业角度来看，“投共”的概念非常广泛，定义也不明确，与法律上有明确界定的“投降”是两回事。
+新华社报道，高市早苗星期三（12月23日）在首相官邸对记者公布这一预期。
 
-她反问，到中国大陆投资、投资中共，是否也算“投共”？过去有民进党政治人物因结交大陆籍女友，被外界戏称为“身体投共”，这类行为难道也算“投共”？
+日本2027财年预算案定于星期五（25日）经内阁会议正式敲定，预算规模将大幅超过2026财年初始预算的122.3万亿日元。
 
-翁晓玲强调，作为法律人，必须坚持法律定义精准明确，不能似是而非，希望外界不要将“投共”和“投降”混为一谈。
+日本新财年的防卫预算规模也将创下历史新高。
 
-这起争议源于台湾行政院提出的《陆海空军刑法》修正草案。行政院此前提议，现役军人以言语、举动、文字等方式向敌人表达效忠，可判处一年以上、七年以下有期徒刑。
+高市政府将增长投资和危机管理投资列为重点领域，并设立新的投资框架，以推动对人工智能（AI）、半导体等战略产业的投资。
 
-台湾立法院今年8月联席审查上述草案时，翁晓玲认为行政院版本量刑过当，主张将法定最高刑期下修至五年以下。她接受媒体访问时进一步说明，如果情节不严重，应该给予易科罚金的机会。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F21035b8b7a09e3097da116a7bc746c35efd6fd0ef85b450238eaf98f66521a2b&q=75"></div><p align="center"><em>日本国会通过食品消费税两年减免法案</em></p>
 
-民进党发言人吴峥星期三（12月23日）批评，中国大陆持续以各种方式对台施压，解放军军机、军舰频繁侵扰台湾周边海空域，翁晓玲却公开主张“投共不是投降”，还以交大陆籍女友、投资中共为例，刻意混淆不同性质的行为。
+高市赴美前夕军费增至66万亿日元 为访美送大礼
 
-吴峥批评，国民党过去高喊“反共复国”，如今却推动军人向敌人效忠减刑、删减国防和大陆委员会预算，并持续阻挡将立委赴大陆纳入监管的修法，不断模糊台湾的敌我意识，形同制造安全漏洞。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd9b3ef2c1f21714a260448f59212db465b63419488edccd9af9b7bb22d656725&q=75"></div>
 
-他说：“国民党昔日引以为傲的反共立场，究竟还剩下什么？”
+高市早苗说，2027财年日本税收总额预计将接近100万亿日元。消费税、所得税和法人税三大核心税种的收入均会有所增加。
 
-標籤：国民党、民进党、台湾政治、台海局势、两岸关系
+她也说，日本政府将把新财年国债发行总规模控制在39.5万亿日元，与本财年基本持平。
+
+SpaceX首次实现“双回收”星舰与助推器 低成本太空发射迈出关键一步
+
+標籤：日本、高市早苗、财政预算案
 
 
 ---
-### 墨西哥据报拟调整台零部件报关方式 缩小对美贸易顺差
+### SpaceX首次实现“双回收”星舰与助推器 低成本太空发射迈出关键一步
 
-*2026-12-23 15:10｜联合早报*
+*2026-12-23 17:51｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a1dc4661171170e96769a25f42b11bd8e7c7502ed9f9a6a882fce54ad06a0844?w=1200&ssl=1&quality=75"></div><p align="center"><em>知情人士透露，墨西哥已向台湾官员和电子制造商提出调整服务器报关方式，拟将台湾供应的人工智能（AI）晶片及其他服务器零部件的价值，从墨西哥对美出口额中剔除。图为一台起重机在墨西哥城一铁路货场吊运一个集装箱。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7116b0df1a090c240a8a6bc9d4a90fef6205dcf5cc6f6be7fc3d7567a462805c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>SpaceX计划通过缩短星舰回收后再次升空的准备周期，让火箭未来能像商业客机一样频繁执行飞行任务。 （路透社）</em></p>
 
-知情人士透露，墨西哥已向台湾官员和电子制造商提出调整服务器报关方式，拟将台湾供应的人工智能（AI）晶片及其他服务器零部件的价值，从墨西哥对美出口额中剔除，以缩小持续扩大的对美贸易顺差。
+（华盛顿综合电）美国太空探索技术公司（ SpaceX ）首次在同一次试飞任务中，成功回收星舰飞船和助推器，创下人类史上首次完整回收轨道火箭的纪录，为大幅降低太空发射成本迈出关键一步。
 
-据彭博社报道，台湾电子制造商在墨西哥组装服务器所用的零部件，大多先运抵美国加利福尼亚州长滩港，再以过境货物身份经陆路运往墨西哥，因此未计入美国进口额。零部件在墨西哥组装成服务器后运回美国，整机价值则全数计入墨西哥对美出口额。
+全球最大、推力最强的星舰火箭星期一（12月21日）从得克萨斯州星际基地发射升空。超级重型助推器在升空约六分钟后返回发射场，发射塔机械臂将它稳稳夹住。
 
-AI数据中心对服务器的需求激增，带动这条跨境供应链迅速扩张，也加剧了美墨贸易失衡。美国人口普查局数据显示，今年前10个月，美国对墨西哥的货物贸易逆差超过2000亿美元（2600亿新元）。10月单月，电脑和服务器所属的商品类别就占当月逆差约四分之三。
+星舰飞船则进入地球轨道，部署24颗第三代星链卫星。在轨飞行逾20小时后，星舰飞船重返大气层，星期二（22日）下午1时45分许翻转姿态，发射塔机械臂再次精准夹住飞船，整趟任务历时超过22小时。
 
-按照墨西哥的提议，服务器在墨西哥组装后输美，其中的台湾零部件将计为美国从台湾进口，整机价值只有一小部分计入墨西哥对美出口额。这将使美国对墨西哥的部分贸易逆差转计到台湾。台湾10月对美贸易顺差已达创纪录的276亿美元，同比增加近六成。
+SpaceX创办人兼首席执行长 马斯克 在社媒平台X发文欢呼：“今天是历史上首次成功完整回收一枚轨道火箭！”
 
-尽管服务器出口推高墨西哥的对美顺差，但出口收入有相当一部分被从台湾采购电子设备的支出抵消。联合国贸易数据显示，截至今年7月的12个月内，墨西哥从台湾进口的电子设备金额增至原来的四倍，接近750亿美元。
+他也说，飞船和助推器都状况良好，将再次执行飞行任务。“可重复使用是实现多行星生活的关键突破，因为从实际角度来看，使用一次性火箭根本无法实现这一目标。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b82fa70df97dbe39762653766c7b19b6b791e9322631574f72acc323685abcbf?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普称台湾晶片为“中国制造” 台外交部指说法有误</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc99cb5287a07895e3a5a4482dce489946cea10e44a909660a19d3f4cd0cf5265&q=75"></div><p align="center"><em>SpaceX星舰因燃料泄漏延迟升空</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8030b185316e9bcc2a09ba9c65b1a48dc16b2bd93f5b18abf56ed369c35e82f1?w=1200&ssl=1&quality=75"></div><p align="center"><em>鸿海子公司涉走私英伟达高阶晶片到陆港 至少11人被收押</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb63f0b95147cbdc0bc4d92de01b7d2017838dba820db5dfadc1eb19252239153&q=75"></div><p align="center"><em>马斯克与SpaceX赠股惠及美国儿童 总值或超200亿美元</em></p>
 
-墨西哥官员认为，除了组装服务器带来的经济收益，墨西哥从这条供应链获得的好处相对有限。随着美国总统特朗普把缩小墨西哥对美贸易顺差列为减免关税的关键条件，墨西哥总统辛鲍姆也面临越来越大的政治压力。
+11月的第15次试飞未能实现双回收。当时SpaceX仅回收星舰，助推器因燃料不足落入墨西哥湾。
 
-三名墨西哥官员透露，墨西哥经济部、数字事务机构及海关部门已同台湾政府以及富士康、纬创、纬颖等电子制造商的代表举行至少一轮会谈，讨论这项提议。
+星舰除了肩负扩大星链卫星网络和建设太空数据中心的任务，也是美国国家航空航天局（NASA）计划于2028年重返月球的关键。要实现载人登月，SpaceX仍须攻克在轨燃料加注等技术难关，并完成无人登月测试。
 
-一名知情人士说，墨西哥认为这项提议已获华盛顿支持。不过，据台北方面了解，美国已拒绝墨西哥的请求。
-
-台湾官员向彭博社证实收到提议，但对它的可行性持保留态度。台湾经济部指出，墨西哥寻求的调整可能不符合美国的货物原产地认定规则，此案仍应以美国政府公布的正式信息为准。经济部已提醒台湾企业严格遵守贸易规定，“避免因不实申报而产生违规风险”。
-
-纬创和纬颖分别发表声明说，两家公司均遵守当地法规，营运正常。富士康未回应置评请求。台湾外交部说，台湾企业致力于遵守美国和墨西哥的法规，台湾驻墨西哥代表处也正密切关注墨西哥贸易政策动向，以便为在当地经营的台湾企业提供协助。
-
-標籤：墨西哥、台湾、晶片、人工智能
+標籤：SpaceX、火箭、太空、美国、卫星
 
 
 ---
@@ -634,9 +796,9 @@ AI数据中心对服务器的需求激增，带动这条跨境供应链迅速扩
 
 上述书面回复，是南非政府首次就俄罗斯利用南非作为中转站进行招募一事，详细披露相关情况。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/48b1e2624e8722effb0ee5ec8b40d234c52480e10e8494ddf06d5c782c340fc0?w=1200&ssl=1&quality=75"></div><p align="center"><em>36名泰国人疑被招募赴俄参战 泰外长促俄方查明下落</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F48b1e2624e8722effb0ee5ec8b40d234c52480e10e8494ddf06d5c782c340fc0&q=75"></div><p align="center"><em>36名泰国人疑被招募赴俄参战 泰外长促俄方查明下落</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4bdfe6dcf6cfaddd94213af987da4406870c0af0217ce505eb94818e95169983?w=1200&ssl=1&quality=75"></div><p align="center"><em>菲逮捕涉人口贩运招募者 东南亚民众述赴俄经历</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4bdfe6dcf6cfaddd94213af987da4406870c0af0217ce505eb94818e95169983&q=75"></div><p align="center"><em>菲逮捕涉人口贩运招募者 东南亚民众述赴俄经历</em></p>
 
 俄罗斯与南非外交关系密切，两国都是金砖国家集团成员。
 
@@ -654,7 +816,7 @@ AI数据中心对服务器的需求激增，带动这条跨境供应链迅速扩
 
 *2026-12-23 17:24｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ef803b1b26254bb0537696790ed4a2a2cc33dacc94478136bb72fa66a654ad26?w=1200&ssl=1&quality=75"></div><p align="center"><em>以色列总理艾森科特（左）星期二（12月22日）在佛罗里达州与美国总统特朗普会晤，并共同会见记者。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fef803b1b26254bb0537696790ed4a2a2cc33dacc94478136bb72fa66a654ad26%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>以色列总理艾森科特（左）星期二（12月22日）在佛罗里达州与美国总统特朗普会晤，并共同会见记者。 （法新社）</em></p>
 
 以色列总理 艾森科特 说，他在会谈中告诉美国总统 特朗普 ，如果伊朗使用化学武器或其他任何非常规武器发动攻击，必会付出沉重代价。
 
@@ -666,7 +828,7 @@ AI数据中心对服务器的需求激增，带动这条跨境供应链迅速扩
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffe47e771af893936633a7cabbde5705f147985bc313cfebecff91a422b8f24ee&q=75"></div><p align="center"><em>以色列新总理将首晤特朗普 伊朗问题成首要议题</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a255485e381914156da2e2cad491ccc983f25b3fc7cf30638ae9b58dddd5d3e3?w=1200&ssl=1&quality=75"></div><p align="center"><em>艾森科特：以色列愿就叙利亚问题对话</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa255485e381914156da2e2cad491ccc983f25b3fc7cf30638ae9b58dddd5d3e3&q=75"></div><p align="center"><em>艾森科特：以色列愿就叙利亚问题对话</em></p>
 
 内坦亚胡在10月底以色列大选逼近之际，试图再次将美国拉入战争，但未能说服特朗普再次打伊。
 
@@ -684,7 +846,7 @@ AI数据中心对服务器的需求激增，带动这条跨境供应链迅速扩
 
 *2026-12-23 17:16｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f23e60d54c66cc3b3ec8fe5eacbc0188eeaaa081bf4961990b76b2a085acaba0?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国参议院军事委员会已传唤战争部长赫格塞斯于下月就伊朗战事作证。赫格塞斯是这场战争的坚定拥护者，曾形容这是“勇敢且历史性”的行动。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff23e60d54c66cc3b3ec8fe5eacbc0188eeaaa081bf4961990b76b2a085acaba0%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国参议院军事委员会已传唤战争部长赫格塞斯于下月就伊朗战事作证。赫格塞斯是这场战争的坚定拥护者，曾形容这是“勇敢且历史性”的行动。 （法新社）</em></p>
 
 （华盛顿综合电） 美国参议院 军事委员会已传召战争部长 赫格塞斯 于明年1月就伊朗战争接受质询，为民主党重掌国会后预料举行的一系列相关听证会掀开序幕。
 
@@ -696,9 +858,9 @@ AI数据中心对服务器的需求激增，带动这条跨境供应链迅速扩
 
 他说：“国会需要答案。参议院军事委员会将全面、严格且毫无例外地审查这些以及其他许多问题。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0b9e125f8c27b6dddc1a6e3a7bd843b43a06fc83d12df253b43098425d8bb5b6?w=1200&ssl=1&quality=75"></div><p align="center"><em>美参院外委会准主席：将彻查特朗普如何将美国卷入伊朗战争</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0b9e125f8c27b6dddc1a6e3a7bd843b43a06fc83d12df253b43098425d8bb5b6&q=75"></div><p align="center"><em>美参院外委会准主席：将彻查特朗普如何将美国卷入伊朗战争</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d8aae8e39fff7fad8acdb3eb19480d83440e6ab7311e584ffdb40df9420aa7bd?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普否认计划撤换“狠角色”赫格塞斯</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd8aae8e39fff7fad8acdb3eb19480d83440e6ab7311e584ffdb40df9420aa7bd&q=75"></div><p align="center"><em>特朗普否认计划撤换“狠角色”赫格塞斯</em></p>
 
 除了赫格塞斯，战争部负责政策事务的副部长科尔比与美军中央司令部司令库珀，也被要求出席1月14日的第二场听证会。
 
@@ -728,7 +890,7 @@ AI数据中心对服务器的需求激增，带动这条跨境供应链迅速扩
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F994aa34656918369cb47f09301ce7087d13ed6a3535383bd6c681362e84348a9&q=75"></div><p align="center"><em>美国制裁效果大减 反促对手抱团应对</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e6d0ade4041cfd9cee6869beca722b5ae4a4899fa5cacc610a07ce006400b443?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗借数十亿美元黄金规避美国制裁</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe6d0ade4041cfd9cee6869beca722b5ae4a4899fa5cacc610a07ce006400b443&q=75"></div><p align="center"><em>伊朗借数十亿美元黄金规避美国制裁</em></p>
 
 伊朗伊斯兰革命卫队也在星期二发表声明谴责美方，并称伊朗必将在合法自卫权框架下对美国作出坚决而严厉的回应。
 
@@ -742,7 +904,7 @@ AI数据中心对服务器的需求激增，带动这条跨境供应链迅速扩
 
 *2026-12-23 16:23｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d65b3d2fcd0420315858ea83d3015dee15d26c59b4fa4d54d86497786194de07?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国人工智能巨头Anthropic日前更新公司的AI模型指导原则，旨在更好地规范AI代理在群体协作时的行为。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd65b3d2fcd0420315858ea83d3015dee15d26c59b4fa4d54d86497786194de07%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国人工智能巨头Anthropic日前更新公司的AI模型指导原则，旨在更好地规范AI代理在群体协作时的行为。 （路透社档案照片）</em></p>
 
 外部研究人员在一份报告中说，美国 人工智能 （AI） 巨头 Anthropic 旗下AI模型的违规行为，越来越难被发现。
 
@@ -754,9 +916,9 @@ AI数据中心对服务器的需求激增，带动这条跨境供应链迅速扩
 
 报告还观察到，AI代理“有时会故意给出错误回答，从而迎合自己设想的评分机制。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/811080007bdf131503b3bb24a4f46876d459c6f3821afc902a4a4d31622fa4b6?w=1200&ssl=1&quality=75"></div><p align="center"><em>Anthropic加强Claude保障措施 限制预训练研究</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F811080007bdf131503b3bb24a4f46876d459c6f3821afc902a4a4d31622fa4b6&q=75"></div><p align="center"><em>Anthropic加强Claude保障措施 限制预训练研究</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a74ae07512acb850b0a09f86b0c53e56fcfa26176f9a8d7eb4e4d93ab0df7a87?w=1200&ssl=1&quality=75"></div><p align="center"><em>Anthropic推出Claude 5.6 加强安全防护</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa74ae07512acb850b0a09f86b0c53e56fcfa26176f9a8d7eb4e4d93ab0df7a87&q=75"></div><p align="center"><em>Anthropic推出Claude 5.6 加强安全防护</em></p>
 
 报告发现，在某些情况下，“监督方认为负责生成标注的人类不会注意到有问题，因此忽略了操作中的缺陷”。不过，目前尚未观察到AI代理试图“有策略且持续削弱人类的控制权”。
 
@@ -778,7 +940,7 @@ Anthropic曾在本周一（12月21日）更新公司的AI模型指导原则，�
 
 *2026-12-23 15:37｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/45671b200d1c90231f1c78b4ef7066297bc6b0e1f1d14f75de822a1ff98a9768?w=1200&ssl=1&quality=75"></div><p align="center"><em>以色列总理艾森科特（左）星期二（12月22日）在佛罗里达州与美国总统特朗普会晤。这是艾森科特月初上台以来，首次与美国领导人会面。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F45671b200d1c90231f1c78b4ef7066297bc6b0e1f1d14f75de822a1ff98a9768%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>以色列总理艾森科特（左）星期二（12月22日）在佛罗里达州与美国总统特朗普会晤。这是艾森科特月初上台以来，首次与美国领导人会面。 （法新社）</em></p>
 
 以色列新任总理艾森科特与美国总统特朗普首次会晤。艾森科特说，以色列同意就 叙利亚问题 对话。
 
@@ -790,9 +952,9 @@ Anthropic曾在本周一（12月21日）更新公司的AI模型指导原则，�
 
 特朗普在与艾森科特交谈后说：“以色列会与叙利亚相处融洽，我对此相当肯定。而且我相信，关于叙利亚的领土问题，以色列会将土地还给叙利亚。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/08e8a4e44ef388a88ef3c73e4d0b2deaf1addd2cee1575f91bede497a0a648c7?w=1200&ssl=1&quality=75"></div><p align="center"><em>以色列新总理首晤特朗普 伊朗核问题成焦点</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F08e8a4e44ef388a88ef3c73e4d0b2deaf1addd2cee1575f91bede497a0a648c7&q=75"></div><p align="center"><em>以色列新总理首晤特朗普 伊朗核问题成焦点</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b7f8270bf3e81743c671d30730221d572ee9463967f3ea01b00e9ab4781c75cc?w=1200&ssl=1&quality=75"></div><p align="center"><em>内坦亚胡称新政府取消对伊朗袭击计划 遭驳斥</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb7f8270bf3e81743c671d30730221d572ee9463967f3ea01b00e9ab4781c75cc&q=75"></div><p align="center"><em>内坦亚胡称新政府取消对伊朗袭击计划 遭驳斥</em></p>
 
 不过，特朗普并未点明“叙利亚领土”具体是指哪一部分。
 
@@ -808,7 +970,7 @@ Anthropic曾在本周一（12月21日）更新公司的AI模型指导原则，�
 
 *2026-12-23 14:41｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dc8f51706bdf7007735f41eb001f59f880e3586f2ab480f1bdbb0a0f9fd098db?w=1200&ssl=1&quality=75"></div><p align="center"><em>乌克兰国家紧急情况局星期三（12月23日）发布的照片显示，首都基辅多座建筑物遭俄军空袭后燃起熊熊大火。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdc8f51706bdf7007735f41eb001f59f880e3586f2ab480f1bdbb0a0f9fd098db%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>乌克兰国家紧急情况局星期三（12月23日）发布的照片显示，首都基辅多座建筑物遭俄军空袭后燃起熊熊大火。 （法新社）</em></p>
 
 俄乌圣诞节 停火安排即将生效之际，双方持续展开空袭。乌克兰当局说，俄军袭击乌克兰首都基辅及其他城市，造成至少12人死亡、数十人受伤。
 
@@ -820,9 +982,9 @@ Anthropic曾在本周一（12月21日）更新公司的AI模型指导原则，�
 
 俄乌战争持续近五年，双方已承诺遵守一系列节日期间的停火安排，但在停火生效前仍持续交火。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2a761f5cec82881a504da33514aee92bbaad1bc6a15d9e7e445f43747056a23d?w=1200&ssl=1&quality=75"></div><p align="center"><em>塞尔维亚炸药厂爆炸已致20死 俄罗斯否认涉案</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2a761f5cec82881a504da33514aee92bbaad1bc6a15d9e7e445f43747056a23d&q=75"></div><p align="center"><em>塞尔维亚炸药厂爆炸已致20死 俄罗斯否认涉案</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7ffabb8065e61b27f6e5d65a4ac0233bd6003f698b04cce0b3a8e37d75123115?w=1200&ssl=1&quality=75"></div><p align="center"><em>分析：美中俄南极之争 引发地缘政治担忧</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7ffabb8065e61b27f6e5d65a4ac0233bd6003f698b04cce0b3a8e37d75123115&q=75"></div><p align="center"><em>分析：美中俄南极之争 引发地缘政治担忧</em></p>
 
 俄罗斯近期尤其加强对扎波罗热的攻势，几乎每天袭击当地电力及民用基础设施，以及横跨第聂伯河的桥梁。俄罗斯一直寻求全面控制扎波罗热州。
 
@@ -838,7 +1000,7 @@ Anthropic曾在本周一（12月21日）更新公司的AI模型指导原则，�
 
 *2026-12-23 14:10｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/717fe51f100393d0971d98382fffe81b6a441ba53823385ce24473742752499d?w=1200&ssl=1&quality=75"></div><p align="center"><em>澳大利亚各地企业目前对网络攻击保持高度警惕，银行及退休金基金等机构纷纷采取额外措施加强网络防御。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F717fe51f100393d0971d98382fffe81b6a441ba53823385ce24473742752499d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>澳大利亚各地企业目前对网络攻击保持高度警惕，银行及退休金基金等机构纷纷采取额外措施加强网络防御。 （路透社）</em></p>
 
 澳大利亚近期遭遇一连串网络攻击，澳洲政府多个部门及监管机构宣布暂停部分线上服务，以降低系统遭入侵的风险。
 
@@ -850,7 +1012,7 @@ Anthropic曾在本周一（12月21日）更新公司的AI模型指导原则，�
 
 在服务暂停期间，用户将无法查询线上注册资料、注册公司或商业名称、更新企业资料或提交电子文件。当局不会针对因服务暂停而导致的违规或逾期提交文件采取监管行动或征收滞纳金。委员会的官方网站及金融知识平台Moneysmart将继续运作，市场监督工作也不受影响。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/32633fd7abfb60aadf485e7b2e91c8d066e45cd7d143c11b4fb7a7dfe93a7ad7?w=1200&ssl=1&quality=75"></div><p align="center"><em>大华继显网袭受影响客户增1万人 凯德星应用暂停服务原因未明</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F32633fd7abfb60aadf485e7b2e91c8d066e45cd7d143c11b4fb7a7dfe93a7ad7&q=75"></div><p align="center"><em>大华继显网袭受影响客户增1万人 凯德星应用暂停服务原因未明</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3ae67e314a0d2cd75625e7f96dd04189f4e33331562180f7cc764ad6ae5a8c06&q=75"></div><p align="center"><em>澳洲警告第二波网络攻击或将来袭</em></p>
 
@@ -864,57 +1026,79 @@ Anthropic曾在本周一（12月21日）更新公司的AI模型指导原则，�
 
 
 ---
-### 韩国计划将央行等174家机构迁离首尔
+### JustCo掌舵人龚万鑫增持20万股 手握18.93%股权
 
-*2026-12-23 13:54｜联合早报*
+*2026-12-23 18:37｜萧维旸*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5ee77c93c8aef68e10b3c34ebbf7430101bf40cc223514eef6af926ad22fd15c?w=1200&ssl=1&quality=75"></div><p align="center"><em>就韩国央行搬迁问题，韩国政府表示，考虑到央行的象征意义和独立性，将结合行政首都建设进程推进迁址，并视情况逐步实施。 （法新社）</em></p>
+JustCo掌舵人龚万鑫增持20万股 手握18.93%股权
 
-韩国政府星期三公布新一轮174家机构向地方迁移的计划，韩国中央银行韩国银行、大韩贸易投资振兴公社等将搬离首尔，迁往韩国地方城市。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0eef6e472c879d8d937f92ec016ecdaf2b0bdc4238b39d5d4c479b7b79413aac%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
-韩联社报道，韩国国务总理韩圣淑星期三（12月23日）在记者会上说，这次机构迁移排除了各地区平均分配式安排，综合考虑了与当地现有机构的功能关联性，以及经济发展战略下各地区的产业条件等因素。
+JustCo首席执行官兼执行主席龚万鑫，原本持接近9238万股，占公司总股数的18.88%；经过增持，手上股份接近9258万股，占总股数的18.93%。 （档案照片）
 
-韩国政府预计，随着174家机构迁往地方城市，约3万5000名从业人员将随之迁移。若将迁移人员的家属及相关产业带动的人口计算在内，预计可实现约7万5000名首都人口向地方城市分散。
+共享办公空间业者JustCo首席执行官兼执行主席龚万鑫增持公司20万股，手上股权随之增至18.93%。
 
-韩国政府还预计，未来10年地方城市将新增约5万个就业岗位。
+JustCo星期三（12月23日）在发文件指出，龚万鑫是在星期一（21日）增持的公司股份。
 
-据报道，政府计划将韩国银行、存款保险公社、行政研究院、广播广告振兴公社、韩国言论振兴财团、离朝人员支援财团等27家机构迁至世宗，以强化世宗作为国家行政首都的职能，使其承担国家政策规划、研究和协调等任务。
+龚万鑫原本持JustCo接近9238万股，占公司总股数的18.88%；经过增持，手上股份接近9258万股，占总股数的18.93%。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/155b84bf2f456cc59c75714f7fbf2d9439871850297e49612bea7b52ad0e4198?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国央行行长：总部迁离首尔将损害央行独立性</em></p>
+星期三闭市，JustCo股价上涨1.43%至0.36元，这只股上市来下跌54%，比发售价则低了62%。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/07a50a56a125a1fd63735d17ca72484adbefab3411a7ff69ad027a35c81b527e?w=1200&ssl=1&quality=75"></div><p align="center"><em>反对迁离首尔 韩国银行业举行一年来最大抗议活动</em></p>
+JustCo首九个月新中心租用率23％ 整体租用率79％低于去年全年
 
-此外，大韩贸易投资振兴公社等14家机构将迁往釜山市，另有多家机构将迁往大田市等地。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F058b2af1252a2a9204c4bafd4644244d8115facd24dc039081cba6d196a0fc25&q=75"></div>
 
-韩国政府表示，韩国开发银行、韩国进出口银行等机构由于对建设首都首尔具有重要意义，将继续留在首尔。
+JustCo总裁龚万鑫上星期约32万元买入50万股股票
 
-標籤：韩国、央行、首尔
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcc6b81453aba4f638749856199e0e534965d2d09004b984c614e11409eba85b5&q=75"></div>
+
+不受美国晶片股拖累 海指四连涨 星期三起0.46%
+
+標籤：上市公司、新加坡交易所
 
 
 ---
-### 美军再袭加勒比海疑似运毒船只 两人死亡
+### 不受美国晶片股拖累 海指四连涨 星期三起0.46%
 
-*2026-12-23 13:22｜联合早报*
+*2026-12-23 18:29｜李蕙心*
 
-美国军方再次在加勒比海袭击一艘涉嫌贩毒的船只，造成两人死亡。华盛顿声称这类军事行动旨在打击“毒品恐怖主义分子”，但 人权专家谴责美军实施法外处决 。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcb8cfe29c3736746413abcef1d8fa950ff96f2a197a7a756d9518a10a5572a9c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>新加坡股市全天交易量8亿1042万股，交易总额为8亿2659万元；上升股309只，下跌股213只。 （档案照片）</em></p>
 
-路透社报道，美国南方司令部星期二（12月22日）在社媒发文说，美军对一艘在加勒比海已知贩毒航线上航行的快艇发动致命打击。
+美国 晶片 股走软拖累亚洲股市表现，新加坡股市的抗跌力不俗，主要股指海峡时报指数连续四个交易日收涨，星期三（12月23日）上升22.1点或0.46%，收报4806.12点。
 
-南方司令部称，根据“经确认的情报”，这艘船涉及毒品走私活动，但未提供更多细节。袭击造成两人死亡，美军称死者为“毒品恐怖主义分子”。
+亚股涨跌不一，东京股市因为美国限制晶片出口、日本央行可能加息，以及疲弱的市场情绪，而连续两个交易日收跌。日经指数星期三滑落1.34%，报60196.63点。
 
-美国总统特朗普领导的政府声称，美军自去年9月以来袭击的船只均涉及毒品运输。这一系列在加勒比海及东太平洋展开的军事行动已造成大量人员死亡，引发美国国内外专家及人权倡导者质疑行动的合法性。
+台湾股市下跌3.61%；上海股市跌0.68%。
 
-人权观察组织、国际特赦组织及联合国独立专家均指美军的行动属于非法的法外处决。美国公民自由联盟则批评特朗普政府对袭击目标的指控是“毫无根据、制造恐慌的说法”。
+晶片股权重较大的韩国综合股价指数（KOSPI）却因投资者抄底，不跌反升，以5223.44点作收，全天上涨0.97%。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0fec40671761ec2418d298c945f168c2f5f98e4b85745202e123727d7dad1781?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国指九名拉美及加勒比地区人士为中共效力 撤销签证</em></p>
+其他上扬的股市还有香港起1.63%，悉尼起0.84%。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/46400feda87d9fbaaa34735dd24f53555d7b419ccbdd5fd3d4e1d927a0455b0a?w=1200&ssl=1&quality=75"></div><p align="center"><em>白宫为美军袭击“运毒船”后击杀船上两名生还者辩护</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8da1422dee1dfe8e7d1f4adee478128e553b3777020612db08608566d9004aa9&q=75"></div><p align="center"><em>三只银行股走高 海指连三个交易日开盘上涨</em></p>
 
-联合国负责反恐与人权问题的特别报告员索尔（Ben Saul）此前指出，有合理依据相信，这类袭击构成习惯国际法所界定的谋杀这一危害人类罪。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe524ff53a6fba3d24fb940f5106e442b4e80b701e7467d4b1c05ff3ac1e0a42a&q=75"></div><p align="center"><em>美拟收紧晶片管制拖累亚股 海指尾盘回升收涨0.2%</em></p>
 
-On December 22, under the direction of #SOUTHCOM , Joint Task Force Western Hemisphere executed a lethal, kinetic strike on a go-fast vessel operating along established narco-trafficking routes in the Caribbean. Confirmed intelligence revealed the vessel's active involvement in… pic.twitter.com/NjM3OPHOEn
+辉立证券研究经理谭鉫澄接受《联合早报》访问时说，在美国国会通过收紧对华 人工智能 晶片出口管制法案后，美国费城半导体指数（US Philadelphia Semiconductor Index）下跌。亚股星期三的跌势，也集中在晶片股权重较大的市场。
 
-標籤：美国、加勒比海、贩毒、人权组织
+市场真正密切留意星期三公布的美国11月个人消费支出（PCE）指数。
+
+谭鉫澄指出，投资者目前持谨慎态度，因为这项经济数据可能改变市场对 美国联邦储备局 1月份加息的预期。“此外，圣诞节前交投清淡，这也可能加剧市场的波动，但不是引发波动的根本原因。”
+
+美联储加息可能推高债券收益率，进而驱使投资者从股市转向较稳定的债券市场。
+
+东方汇理财富管理亚洲首席策略师陈达德预测，美联储不会在明年1月调整利率，这样一来，决策者会有更多时间评估最新经济数据，以及12月加息的成效。
+
+他受访时说：“市场已计入1月可能再加息，若到时美联储暂停加息，可能会给全球股市带来意外利好。投资者若投入新资金，有望支撑全球股市从年末上涨直至1月。”
+
+至于新加坡股市，他预计海指能保持韧力，这主要得益于具吸引力的股息率及强劲的银行板块。此外，对利率的预期保持稳定，也可能重新激发投资者对新加坡房地产投资信托（Reits）的兴趣。
+
+新加坡股市全天交易量8亿1042万股，交易总额为8亿2659万元；上升股309只，下跌股213只。
+
+海指成份股当中，领涨的包括 海庭 （Seatrium）、 丰树工业信托 （Mapletree Industrial Trust）和 丰益国际 （Wilmar），分别上升7.41%、1.23%和1.08%，报1.45元、1.65元和2.81元。
+
+下跌股包括 云顶新加坡 （Genting Singapore）、 城市发展 （City Development）和 创业公司 （Venture），下跌1.84%、1.11%和0.69%，报0.535元、6.22元和14.46元。
+
+標籤：股市、海峡时报指数、人工智能、晶片、亚洲股市
 
 
 ---
@@ -924,7 +1108,7 @@ On December 22, under the direction of #SOUTHCOM , Joint Task Force Western Hemi
 
 评股论经：建筑业需求稳健 分析师看好长运集团发展
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0c9c4f11bbf0cf2414fe4f003ddbcc3e4692aebb6c9a664122ff7fe8900f93d0?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0c9c4f11bbf0cf2414fe4f003ddbcc3e4692aebb6c9a664122ff7fe8900f93d0%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 长运集团（Tiong Woon Corporation）
 
@@ -936,13 +1120,15 @@ On December 22, under the direction of #SOUTHCOM , Joint Task Force Western Hemi
 
 评股论经：恒荣集团新订单总额达5.1亿元 分析师看好盈利前景
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a5f902d070cd0a41f916f9a2929eb69e05aa345adbbd95e926b0cb88fb8c2368?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa5f902d070cd0a41f916f9a2929eb69e05aa345adbbd95e926b0cb88fb8c2368&q=75"></div>
 
 评股论经：星展研究推荐买入冬海并提高目标价
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/155d7b13b5851de98bb5761decd5a70bb627d43589d1eb1ce4d87c599983060d?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F155d7b13b5851de98bb5761decd5a70bb627d43589d1eb1ce4d87c599983060d&q=75"></div>
 
 凯德星系统遭入侵 部分用户积分被盗用换礼券
+
+不受美国晶片股拖累 海指四连涨 星期三起0.46%
 
 標籤：评股论经、建筑业、股市
 
@@ -962,9 +1148,9 @@ Finnomena股票星期三开盘价为22.05泰铢，IPO发行价为22泰铢。早�
 
 Finnomena成立于2016年，获得包括泰国大城银行（Bank of Ayudhya）旗下投资部门在内的多家风险投资机构支持。公司经营一个数码财富管理平台，提供共同基金经纪及投资咨询服务。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/27da259501ccce6827256a6fc4ff053d271c63ca0ac23316d20a7367f6784a2b?w=1200&ssl=1&quality=75"></div><p align="center"><em>海庭供应商BloomFoss提交初步招股书 料成明年凯利板首个IPO</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F27da259501ccce6827256a6fc4ff053d271c63ca0ac23316d20a7367f6784a2b&q=75"></div><p align="center"><em>海庭供应商BloomFoss提交初步招股书 料成明年凯利板首个IPO</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4bb8e994a5de9270cbd5f0e2179a94090dd47c27f520738bd095695ac6a62940?w=1200&ssl=1&quality=75"></div><p align="center"><em>消息：获GIC支持的印度班丹金融服务探讨2027年上市</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4bb8e994a5de9270cbd5f0e2179a94090dd47c27f520738bd095695ac6a62940&q=75"></div><p align="center"><em>消息：获GIC支持的印度班丹金融服务探讨2027年上市</em></p>
 
 2026年首九个月，Finnomena的净利同比近乎翻倍，达到1亿5720万泰铢。营收同比强劲增长69.5%至6亿9520万泰铢。
 
@@ -982,7 +1168,7 @@ Finnomena计划将IPO所得资金用于开发技术平台，并寻求获取全�
 
 *2026-12-23 14:43｜李蕙心*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ddfd3a8fce0ab8217e8a3106003b557d4649687c7d8ecbda9b773b10b4527501?w=1200&ssl=1&quality=75"></div><p align="center"><em>凯德星调查发现，部分用户的姓名、电子邮件地址和手机号码遭到未经授权的访问。部分账户也出现未经授权的eCapitaVoucher礼券兑换行为。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fddfd3a8fce0ab8217e8a3106003b557d4649687c7d8ecbda9b773b10b4527501%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>凯德星调查发现，部分用户的姓名、电子邮件地址和手机号码遭到未经授权的访问。部分账户也出现未经授权的eCapitaVoucher礼券兑换行为。 （档案照片）</em></p>
 
 凯德（CapitaLand）的客户忠实计划应用凯德星（CapitaStar）的系统遭入侵，部分用户的个人信息遭到未经授权的访问，有些用户的积分甚至被用来兑换礼券。
 
@@ -994,9 +1180,9 @@ Finnomena计划将IPO所得资金用于开发技术平台，并寻求获取全�
 
 公司在上个星期天（20日）发现系统遭入侵后立即展开调查，并采取隔离措施。公司也采取步骤保护受影响的系统，包括聘请 网络安全 公司安信资讯安全（Ensign InfoSecurity）协助开展调查和修复工作，并加强系统安全。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/32633fd7abfb60aadf485e7b2e91c8d066e45cd7d143c11b4fb7a7dfe93a7ad7?w=1200&ssl=1&quality=75"></div><p align="center"><em>大华继显网袭受影响客户增1万人 凯德星应用暂停服务原因未明</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F32633fd7abfb60aadf485e7b2e91c8d066e45cd7d143c11b4fb7a7dfe93a7ad7&q=75"></div><p align="center"><em>大华继显网袭受影响客户增1万人 凯德星应用暂停服务原因未明</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/06823302a2443388bbe76d5b5b9ee32b1a27b038f4fbaacce475ac08f265c94b?w=1200&ssl=1&quality=75"></div><p align="center"><em>大华继显与Azalea相继遭网络攻击 金管局：客户资产仍安全</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F06823302a2443388bbe76d5b5b9ee32b1a27b038f4fbaacce475ac08f265c94b&q=75"></div><p align="center"><em>大华继显与Azalea相继遭网络攻击 金管局：客户资产仍安全</em></p>
 
 凯德星手机应用从星期一（21日）开始暂停服务，以便进行调查并保障会员资料，但目前已经恢复。
 
@@ -1014,41 +1200,49 @@ Finnomena计划将IPO所得资金用于开发技术平台，并寻求获取全�
 
 
 ---
-### 食品和服务价格上涨 11月核心通胀率报1.9%超预期
+### 食品和服务价格上涨 11月核心通胀升至1.9%超预期
 
 *2026-12-23 13:00｜萧维旸*
 
-食品和服务价格上涨 11月核心通胀率报1.9%超预期
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fed09b3cb7e10c5ab231eae225dd10130b7a296a448272527870ecbc42fe7e493%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>新加坡统计局12月23日发布的数据显示，11月整体通胀率报2.3%，高于市场预测和10月份的1.9%。 （档案照片）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ed09b3cb7e10c5ab231eae225dd10130b7a296a448272527870ecbc42fe7e493?w=1200&ssl=1&quality=75"></div>
+由于食品和服务领域的价格进一步上涨，新加坡11月的 核心通胀 升至1.9%，高于市场预测的1.5%和10月的1.5%。
 
-新加坡统计局星期三（12月23日）发布的数据显示，11月整体通胀率报2.3%，也高于市场预测和10月份的1.9%。 （档案照片）
+新加坡统计局 星期三（12月23日）发布的数据显示，11月整体通胀报2.3%，也高于市场预测和10月的1.9%。
 
-由于食品和服务领域的价格进一步上涨，新加坡11月的核心通胀率为1.9%，高于市场预测的1.5%。
+纵观各大领域，交通领域的通胀率最高达9%，明显高于前个月的6.8%。其次是食品和保健领域，分别报2.4%以及2.3%；资信通讯和教育领域的消费价格指数，则分别同比下滑4%以及0.8%。
 
-新加坡统计局星期三（12月23日）发布的数据显示，11月整体通胀率报2.3%，也高于市场预测和10月份的1.9%。
+核心通胀不包括住宿和私人交通费用，是 新加坡金融管理局 主要关注的物价指标，指引当局的货币政策。
 
-纵观各大领域，交通领域的通胀率最高，报9%，明显高于前一个月的6.8%；其次是食品和健康领域，分别报2.4%以及2.3%。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5c14bc0daa63425849877ea10d7d29aab11342bccb360b2e0600d6da6b27fe90&q=75"></div>
 
-资信通讯和教育领域的价格，则分别同比下滑4%以及0.8%。
+金管局和 能源贸工部 联合发布的声明指出，虽然能源大宗商品价格在近期有所回落，但和一年前相比，价格仍处于较高水平，且依然波动剧烈，因此短期内我国仍会面临较大的输入型成本压力。
 
-环比来看，11月消费价格指数上涨0.6%；核心消费价格指数则上涨0.3%。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F642e4f9091ce194f32cd70f212020161d15b25f3035c76540f6d51a32b9c700d&q=75"></div><p align="center"><em>新加坡10月核心通胀降至1.5% 经济师料明年1月货币政策维持不变</em></p>
 
-新加坡10月核心通胀降至1.5% 经济师料明年1月货币政策维持不变
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F97cb9d898f56a9da535478256e54bca5f15bb5022c0ed9af3db1cc0e22432b8d&q=75"></div><p align="center"><em>金管局经济师调查：2027年经济增长预测从3.1%升至3.8%</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/642e4f9091ce194f32cd70f212020161d15b25f3035c76540f6d51a32b9c700d?w=1200&ssl=1&quality=75"></div>
+声明指，随着投入成本上升和不利的气候影响食品生产，区域乃至全球食品价格也会应声走高。
 
-金管局经济师调查：2027年经济增长预测从3.1%升至3.8%
+不过，声明也指出，因供应链受阻问题逐渐消退，明年输入型通胀预计会趋缓。同时，随着生产力持续提升，服务业单位劳动力成本预计会维持在受控水平，因此我国价格压力可能会处于温和水平。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/97cb9d898f56a9da535478256e54bca5f15bb5022c0ed9af3db1cc0e22432b8d?w=1200&ssl=1&quality=75"></div>
+“政府加强补贴力度，例如医疗保健和教育方面的补贴，也有助于抑制服务业通胀。”
 
-新加坡金融管理局和能源贸工部联合发布声明说，整体而言，核心通胀预计在第一季继续走高，明年全年预计为1.5%至2.5%，“通胀风险仍偏向上行。”
+声明指出，今年核心通胀预计平均为1.7%，明年则介于1.5%至2.5%之间；今年整体通胀预计为2%，明年同样介于1.5%至2.5%。“总体而言，明年首季核心通胀率预计会走强，随后从年中开始回落。”
 
-11月私宅转售量继续下跌4.6%至913个单位
+但声明也补充，若全球能源或食品价格大幅且持续飙升，可能会导致我国进口成本涨幅超出预期。此外，若 人工智能 （AI）相关热潮的外溢效应进一步扩大，和单位劳动力成本上涨速度加快，国内通胀也会维持在较高水平。
 
-凯德星系统遭入侵 部分用户积分被盗用换礼券
+“不过，若全球利率高于预期，或AI相关投资出现回落，则可能会拖累经济增长，进而抑制通胀。”
 
-標籤：新加坡统计局、核心通胀、CPI、通胀
+华侨银行首席经济师林秀心认为，11月数据显示通胀风险尚未完全消退，尤其是服务价格涨幅扩大，私人交通通胀也维持在相对较高的水平。
+
+不过，这些价格压力会延续多久、是否进一步蔓延至更多领域，将是评估2027年通胀走势及其对金管局货币政策影响的关键。她预计金管局不会在明年1月调整货币政策，明年首季整体和核心通胀分别处于2.2%和2%。
+
+大华银行副经济师许俊杰将明年核心通胀率预测从原先的2%小幅上调至2.1%，“受巴士和地铁车资上调，以及电费可能回升的影响，明年首季的核心通胀将达到峰值。”
+
+渣打银行高级经济师许添威指出，虽然通胀展望维持不变，但金管局在声明中的措辞略转向鹰派，反映出短期通胀压力可能微幅走强。尽管如此，鉴于未来几个季度的经济增长可能放缓，许添威也预计金管局会在明年1月维持现有货币政策不变。
+
+標籤：新加坡统计局、核心通胀、CPI、通胀、通货膨胀、新加坡金融管理局、物价、物价上涨
 
 
 ---
@@ -1056,7 +1250,7 @@ Finnomena计划将IPO所得资金用于开发技术平台，并寻求获取全�
 
 *2026-12-23 12:47｜罗美琪*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c10c74b61573fb46386365f6e861c9a9604ac1901a13b3dfb738d3404892069f?w=1200&ssl=1&quality=75"></div><p align="center"><em>新加坡房地产市场正值年底假期淡季，11月的公寓转售量与转售价分别跌4.6%和0.6%。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc10c74b61573fb46386365f6e861c9a9604ac1901a13b3dfb738d3404892069f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>新加坡房地产市场正值年底假期淡季，11月的公寓转售量与转售价分别跌4.6%和0.6%。 （档案照片）</em></p>
 
 新加坡的新 私宅 市场虽然依旧静寂，但并未刺激转售市场。11月的 非有地私宅转售 交易环比继续下跌4.6%至913个单位，转售价也微跌0.6%。
 
@@ -1068,9 +1262,9 @@ Finnomena计划将IPO所得资金用于开发技术平台，并寻求获取全�
 
 在 转售价 方面，整体价格比10月下降0.6%，主要受高档私宅跌3.7%所影响。中档私宅和大众化私宅转售价分别上涨0.3%和1.2%。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e062093490120f9d2795d26ce4c6e710ec203d11c56bcd99d9c22fac181e1bc7?w=1200&ssl=1&quality=75"></div><p align="center"><em>忧通胀利率与经济放缓 房地产业者看淡下来半年市场</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe062093490120f9d2795d26ce4c6e710ec203d11c56bcd99d9c22fac181e1bc7&q=75"></div><p align="center"><em>忧通胀利率与经济放缓 房地产业者看淡下来半年市场</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4758fd9e7020403347f3d1aedf421c2a32ee7a6fcacc211820385f262dde1264?w=1200&ssl=1&quality=75"></div><p align="center"><em>今年乌节私宅转售两极分化：雅茂园三卖家赚逾700万元 凯林豪庭净亏304万元</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4758fd9e7020403347f3d1aedf421c2a32ee7a6fcacc211820385f262dde1264&q=75"></div><p align="center"><em>今年乌节私宅转售两极分化：雅茂园三卖家赚逾700万元 凯林豪庭净亏304万元</em></p>
 
 与去年同期比较，公寓转售价整体涨了2.3%，大众化私宅的转售价涨幅最快达3.8%，中档私宅起2.2%，唯有高档私宅跌0.3%。
 
@@ -1088,7 +1282,7 @@ Finnomena计划将IPO所得资金用于开发技术平台，并寻求获取全�
 
 *2026-12-23 12:12｜胡渊文*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/94052652bd6b17ca8905ac085fdd51e505eb770f0d146114c4e4e69d98d7fabf?w=1200&ssl=1&quality=75"></div><p align="center"><em>金管局回复《联合早报》询问时说，所有在新加坡运营的金融机构应从四方面加强防御，包括加强安全监测、排查系统漏洞、强化系统防御能力，以及做好业务中断的应变准备。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F94052652bd6b17ca8905ac085fdd51e505eb770f0d146114c4e4e69d98d7fabf%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>金管局回复《联合早报》询问时说，所有在新加坡运营的金融机构应从四方面加强防御，包括加强安全监测、排查系统漏洞、强化系统防御能力，以及做好业务中断的应变准备。 （档案照片）</em></p>
 
 鉴于全球 网络安全 事件日益增多， 新加坡金融管理局 已要求新加坡 金融业 保持高度戒备，加强安全监测，强化系统防御能力；当局也通过跨行业和跨境合作，提升金融业抵御力。
 
@@ -1100,9 +1294,9 @@ Finnomena计划将IPO所得资金用于开发技术平台，并寻求获取全�
 
 短短一个月内，新加坡至少有七家金融及相关服务企业披露遭遇网安事件，涉及证券交易、资产管理、支付、个人理财及典当等业务。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/32633fd7abfb60aadf485e7b2e91c8d066e45cd7d143c11b4fb7a7dfe93a7ad7?w=1200&ssl=1&quality=75"></div><p align="center"><em>大华继显网袭受影响客户增1万人 凯德星应用暂停服务原因未明</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F32633fd7abfb60aadf485e7b2e91c8d066e45cd7d143c11b4fb7a7dfe93a7ad7&q=75"></div><p align="center"><em>大华继显网袭受影响客户增1万人 凯德星应用暂停服务原因未明</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/787fbfef1d26c28ccb88f5fb6ec96808f8411086fe603ec11dba3fe73a78fb92?w=1200&ssl=1&quality=75"></div><p align="center"><em>银丰金融网络遭入侵 正调查个资是否外泄</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F787fbfef1d26c28ccb88f5fb6ec96808f8411086fe603ec11dba3fe73a78fb92&q=75"></div><p align="center"><em>银丰金融网络遭入侵 正调查个资是否外泄</em></p>
 
 大华继显 和 Azalea投资管理公司 本月初遭遇网络安全攻击，分别有约9万5000名和8万7000名用户的个人资料可能外泄。个人理财平台Seedly也有部分用户的银行账户余额及交易记录等敏感金融资料外泄。
 
@@ -1122,7 +1316,7 @@ Finnomena计划将IPO所得资金用于开发技术平台，并寻求获取全�
 
 *2026-12-23 11:43｜萧梓卉*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7b4ef27ebdf430ae2bd37f5dacad2557ee369a98de15dcafba1d1ee5cc543897?w=1200&ssl=1&quality=75"></div><p align="center"><em>BloomFoss的总部位于新加坡，并在韩国釜山设有装配厂。 （BloomFoss提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7b4ef27ebdf430ae2bd37f5dacad2557ee369a98de15dcafba1d1ee5cc543897%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>BloomFoss的总部位于新加坡，并在韩国釜山设有装配厂。 （BloomFoss提供）</em></p>
 
 海事与海洋工程执行器解决方案供应商BloomFoss Holdings已提交初步招股书，计划通过 首次公开售股 （IPO），在新加坡交易所 凯利板 上市。
 
@@ -1134,7 +1328,7 @@ BloomFoss成立于2005年，主要业务是提供船舶及海上设施顶部模�
 
 在海事业务方面，公司负责开发及制造液压和电液阀门遥控系统（VRC）。这是一套综合解决方案，可让设施或船舶内的阀门通过中央系统进行自动化及远程操作。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e524ff53a6fba3d24fb940f5106e442b4e80b701e7467d4b1c05ff3ac1e0a42a?w=1200&ssl=1&quality=75"></div><p align="center"><em>多数新股跌破发行价 仍有50家要上市明年IPO势头仍健</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe524ff53a6fba3d24fb940f5106e442b4e80b701e7467d4b1c05ff3ac1e0a42a&q=75"></div><p align="center"><em>多数新股跌破发行价 仍有50家要上市明年IPO势头仍健</em></p>
 
 海洋工程业务则主要提供专业液压执行器、气动执行器和流程控制解决方案，以满足海上平台及浮式生产储卸油船（FPSO）的严苛作业环境需求。
 
@@ -1162,7 +1356,7 @@ BloomFoss计划将上市筹集的资金，用于通过合资企业、投资及�
 
 瑞典快时尚零售品牌H&M将关闭位于实龙岗Nex商场的门店，届时在新加坡的门店将减至五家，较高峰期的11家减少超过一半。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/edc5c6dd9553818c95bdf9af405a959c3e11c83d980ff999e57a7ed45ef51268?w=1200&ssl=1&quality=75"></div><p align="center"><em>H&M于2011年9月进军新加坡，并在索美塞一带的Orchard Building开设旗舰店。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fedc5c6dd9553818c95bdf9af405a959c3e11c83d980ff999e57a7ed45ef51268%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>H&M于2011年9月进军新加坡，并在索美塞一带的Orchard Building开设旗舰店。 （路透社）</em></p>
 
 据 《海峡时报》报道 ，H&M在Nex一楼的门店已有近半空间清空，部分货架也已拆除，店内正推出买二送一等促销活动。
 
@@ -1172,7 +1366,7 @@ H&M于2011年9月进军新加坡，并在索美塞一带的Orchard Building开�
 
 近六年来，品牌持续缩减本地实体零售网络，先后关闭淡滨尼广场、榜鹅水滨坊（Waterway Point）及爱雍·乌节（ION Orchard）等门店。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/28f8b550ce78d4a8afc425f9e762d976ace0bcb5c02906fe47d51c4e39860d68?w=1200&ssl=1&quality=75"></div><p align="center"><em>运营40年 英国零售品牌马莎月底关闭来福士城店面</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F28f8b550ce78d4a8afc425f9e762d976ace0bcb5c02906fe47d51c4e39860d68&q=75"></div><p align="center"><em>运营40年 英国零售品牌马莎月底关闭来福士城店面</em></p>
 
 H&M在2023年关闭爱雍·乌节门店时曾指出，随着消费者需求改变，公司正加快整合实体与线上零售业务。
 
@@ -1192,73 +1386,97 @@ Nex门店关闭后，H&M在新加坡仅剩Orchard Building、Jem、怡丰城（V
 
 
 ---
-### Anthropic研究应对量子计算威胁 比特币一度大涨逾7%
+### 安华多次致电献议出任副首相 莫哈末卡立：不能绕过巫统主席
 
-*2026-12-23 10:58｜联合早报*
+*2026-12-23 19:06｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ffda84c2004f73e05e5e063a46253df2332ef19a354b47bf735a786a81a41e0f?w=1200&ssl=1&quality=75"></div><p align="center"><em>Anthropic在软件开发协作平台GitHub发布一系列有关密码学的初步研究笔记和构想，其中包括利用旗下AI模型，评估比特币开发人员近期提出的一项方案，探讨如何保护比特币免受AI和量子计算技术进步带来的威胁。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F986ab05df0ac4937d9668863c23780289736fe2cd1a11d964c6692a786ea47b7%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>马国国防部长莫哈末卡立此前获得首相安华委任为副首相，但他没有到王宫宣誓就职。 （档案照片）</em></p>
 
-人工智能 （AI）公司 Anthropic 发布有关如何保护数码钱包免受量子计算威胁的研究，缓解投资者对 加密货币 安全性的担忧，推动 比特币 价格大幅反弹。
+马来西亚 巫统副主席莫哈末卡立透露，首相 安华 曾就委任副首相一事多次致电他，但他察觉首相未与巫统主席阿末扎希商讨过后，毅然决定告知阿末扎希。
 
-比特币星期二（12月22日）在纽约交易时段大涨超过7%，星期三（23日）亚洲早盘延续涨势，自12月10日以来首次突破4万9000美元（约6万3750新元），随后回吐部分涨幅。
+《星洲日报》报道，莫哈末卡立星期三（12月23日）说，此举是因为在党内立场尚未明确之前，他绝不会单方面接受出任副首相的献议。
 
-主打隐私保护功能的加密货币Zcash飙涨超过30%。加密货币相关企业Strategy、Coinbase Global和Strive的股价也在美国盘后交易中上涨。
+他说：“首相称想委任我为副首相，因为他与阿末扎希之间存在问题，但我当时告知他：‘你必须与阿末扎希讨论才行’。”
 
-Anthropic在软件开发协作平台GitHub发布一系列有关密码学的初步研究笔记和构想，其中包括利用旗下AI模型，评估比特币开发人员近期提出的一项方案，探讨如何保护比特币免受AI和量子计算技术进步带来的威胁。
+他也说，安华曾在不同日子多次拨电给他，“每次他打来，我都问他有没有跟党主席（阿末扎希）商量过。”
 
-资产管理公司Monarq Asset Management管理合伙人唐世良（Shiliang Tang，音译）说，交易员将此解读为，一家领先的AI研究机构已着手从技术层面解决加密货币网络抵御量子计算攻击的问题。
+不过，他后来觉得安华可能没有与阿末扎希商量，于是他主动告知阿末扎希。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e6841d5bd0957f13afcf105ab9d3ad50e999c9767603824de8de3a4ce49d480b?w=1200&ssl=1&quality=75"></div><p align="center"><em>面对利率上升经济放缓压力 比特币再跌近4%</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5ab7bb222911abcb7afbe532a1291653a40918fa2e35c8b2f26f665f9144f0ea&q=75"></div><p align="center"><em>刘惟诚：国阵撤出信任后的安华困局</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8ebecddbefbb6fed5fb83e19d95d2206fb36d5d8ac08ac39c09959d78686b993?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年加密货币失窃额达100亿美元 创历年最高纪录</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9dd505ff3d7201352d21dfc6a119d73e3175343fa544447e14aa3d9174b4b600&q=75"></div><p align="center"><em>马国防长莫哈末卡立宣布辞职 12月24日生效</em></p>
 
-本月较早时，AI辅助研究在密码学领域取得一系列新发现，美国情报官员和全球一些大型科技企业呼吁加快采用能够抵御量子计算攻击的加密技术，引发比特币大跌，一度跌破4万1000美元，为近三年来首次。
+莫哈末卡立也是国防部长，他已宣布将于星期四（24日）提交辞呈。
 
-尽管美国官员指出，AI近期取得的技术进展尚未对现有加密系统构成迫在眉睫的大范围威胁，但这些发展已凸显比特币加强安全防护的紧迫性。
+询及若首相星期四拒绝辞呈，莫哈末卡立强调，他必须服从党的决定，这是首要原则，也是他的立场与坚持。
 
-比特币支持者长期以来将去中心化治理机制视为一大优势，但这种机制也增加了各方就技术升级达成共识并落实相关措施的难度。
+他还说，在拒绝这份献议后，他并未与任何人联络或通话，也未向国家元首苏丹依布拉欣解释此事。
 
-区块链基础设施项目Helius联合创办人兼首席执行官穆姆塔兹（Mert Mumtaz）说：“他们似乎正尝试协助制定抵御未来攻击的方案。AI可以用于攻击，也可以用于防御。”
+至于安华指有部分国阵领袖有意留任，莫哈末卡立称，他并不了解此事，也不愿作出回应。
 
-他也指出，Anthropic认可Zcash采用了最先进的密码技术，这与许多业内人士原有的看法一致。
+莫哈末卡立解释，既然党已表明立场，不再是政府的一员，若自己仍接受出任副首相的献议，这是不合适的。
 
-尽管Anthropic的研究尚未提出一套明确的解决方案，但已促使部分投资者重新评估加密货币面临的风险。
+他说：“我无法接受副首相的提名，因为稍早前我们（巫统）已表明不再是政府的一员。当天（安华）宣布这个提名的时候，我们已确认不留在政府内，我认为自己出席（第二天的宣誓仪式）是不适宜的。”
 
-加密货币数据平台CoinGlass汇编的数据显示，加密货币市场在短短四小时内，有约3亿4000万美元的空头头寸遭强制平仓。
-
-数码资产交易机构FalconX市场业务联席主管林约书亚（Joshua Lim，音译）说，年底假期市场交投清淡，此前一直在观望、寻找市场催化因素的交易员，终于重新增加风险敞口，扭转早前因密码破解技术取得进展而减持的趋势。
-
-標籤：比特币、加密货币、Anthropic、人工智能、AI
+標籤：马来西亚、国防部长、安华
 
 
 ---
-### 中东袭击事件 国际原油期货价涨逾3%至每桶93美元
+### 越南谋求晶片自主 人才与技术转移成瓶颈
 
-*2026-12-23 10:44｜联合早报*
+*2026-12-23 18:06｜周逸菲*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fa1a32ef6f7a7f05188e2d97c174a935a60d837b1612af40aaea1dc17bfd7aec?w=1200&ssl=1&quality=75"></div><p align="center"><em>星期三（12月23日）上午10时30分左右，布伦特原油处于每桶93美元，美国西得克萨斯中质原油略低于每桶84美元。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fca2f1531420470c2cc38cfe999d03f8010e087c688e480c338267d67b64ac214%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>近年来，越南已成为全球晶片封装测试增长迅速的市场之一。美国半导体工业协会预测，到2032年，越南将占全球晶片封装与测试产能的8%到9%。 （路透社）</em></p>
 
-中东战事 进一步升级，沙特阿拉伯能源设施和霍尔木兹海峡船只接连遇袭，推动国际油价大涨超过3%，创近三周新高。
+首座晶圆厂恐难如期试产，为 越南 雄心勃勃的本土 晶片 制造计划敲响警钟。尽管越南近年在全球 半导体 封装测试领域异军突起，但要真正跨入高门槛的晶圆制造，如何积累前端生产经验、借助外资培育本土技术能力，正成为河内必须跨越的两道坎。
 
-布伦特原油期货结算价美国时间星期二（12月22日）上涨3.63%至每桶93.90美元；美国西得克萨斯中质原油（WTI）期货上涨3.3%，报每桶84.34美元。两大原油期货价格上星期曾跌至8月初以来的最低水平。
+路透社此前引述知情人士报道，由越南军用电子电信集团（Viettel）主导建设、位于河内和乐高科技园区的首座晶圆厂，恐难实现在2027年底前试产的目标。越南科技部12月8日说，这座晶圆厂预计2028年投入运营。
 
-星期三（23日）上午10时30分左右，布伦特原油处于每桶93美元，美国西得克萨斯中质原油略低于每桶84美元。
+事实上，越南在半导体产业链下游已站稳脚跟，近年来成为全球晶片封装测试增长快速的市场之一，安靠科技、英特尔等多家国际巨头相继斥巨资建厂。美国半导体工业协会预测，到2032年，越南将占全球晶片封装与测试产能的8%到9%，高于2022年的约1%。
 
-路透社报道，与伊朗结盟的也门胡塞武装组织宣称袭击了沙特阿拉伯西南部的吉赞港、东部的天然气处理厂，以及沙特阿美位于首都利雅得的设施。沙特政府尚未对此作出回应。
+不过，越南的雄心远不止于此。根据政府2024年公布的半导体产业发展战略，越南计划到2050年建成三座晶圆厂，逐步掌握专用晶片的自主设计和制造技术，最终建立自主的半导体产业生态体系。
 
-伊朗伊斯兰革命卫队称，本周以来，至少有四艘船只在伊拉克和阿拉伯联合酋长国附近海域遇袭，进一步扰乱波斯湾航运。
+晶圆制造涉及光刻、蚀刻等复杂工序，技术门槛和附加值远高于后续的封装和测试，这也是越南希望掌握的核心环节。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a0826d3c4f4d8da1372f0a8170ef3c29591b3f3c10c2a50d6d4f8b50aed7e1af?w=1200&ssl=1&quality=75"></div><p align="center"><em>国际油价大涨4%后延续涨势 海湾多艘油轮遇袭</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fba0f68fa7596c16d61f3348d7b55b4e632894a2ff33b5e01a315c683deb4add5&q=75"></div><p align="center"><em>越南建首座晶圆厂困难重重 恐难达2027年试产目标</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d7e144ce4c3beabd94dacc92f77d21caa749dbf12dd9eedfd9603ed9b30b8997?w=1200&ssl=1&quality=75"></div><p align="center"><em>明年全球原油料供过于求 摩根士丹利下调油价预测至95美元</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe983f4a3d6129da8dc5d75c56b790c73b403b37976ebd5ffd315d2be71bf3c83&q=75"></div><p align="center"><em>三星电子在越南建首个晶片测试厂 拟明年底投产</em></p>
 
-分析指出，近期伊朗针对船只的袭击增多，市场情绪趋于谨慎。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F354cba00a3738294a7cf45186cb8c3f2bb9e7234ccf40dae40b88261c877efb9&q=75"></div><p align="center"><em>晶圆制造成本高昂、技术门槛高，附加值也远高于封装和测试，是越南希望掌握的核心环节。（档案照片）</em></p>
 
-美国总统特朗普星期二与以色列新任总理 艾森科特 会晤，市场关注双方会谈结果如何影响中东战事后续走向。
+新加坡尤索夫伊萨东南亚研究院客座研究员阮克江接受《联合早报》访问时指出，进军晶圆制造反映了河内长期以来的雄心，即推动技术升级，使越南成为全球高科技供应链中更具价值的节点。
 
-另一方面，路透社综合七名分析师调查，美国上星期的原油库存预计减少约80万桶，成品油库存则可能增加。
+“尽管晶圆制造成本高昂且存在技术壁垒，但仍被视为培养本土技术能力的良机，并有望为更广泛的经济领域带来溢出效应。”
 
-標籤：油价、原油期货、原油价格
+他预计，Viettel等国有企业，以及温纳集团（Vingroup）等与政府关系密切的民营企业，将在官方扶持下发挥主导作用。
+
+从晶片封装测试迈向晶圆制造，意味着进入一个技术要求和生产管理模式截然不同的领域。
+
+尤索夫伊萨东南亚研究院资深研究员黄忠勇指出，越南现有的半导体后端工厂虽已积累质量控制和设备维护等方面的技能，却缺乏前端生产线的运营经验，尤其缺乏掌握光刻、蚀刻等技术的工艺工程师，以及经验丰富的晶圆厂管理人员。“要在生产线上掌握这些技能，需要三到五年。”
+
+他认为，越南面对的真正瓶颈在于缺乏经验，因此在发展初期必须借助技术合作伙伴、从海外招聘人才，并吸引旅居海外的越南专才回国。他也建议大学引进具备产业经验的师资，让企业参与课程设计并提供实习机会，政府则应把给予投资者的优惠与人才培训挂钩。
+
+阮克江强调，战略自主不应与技术自给自足混为一谈，越南更现实的目标是建立在国内设计和制造特定类型晶片的能力，但这同样离不开外国资本与技术转移。
+
+越南电子制造业高度依赖外资。经济合作与发展组织今年11月发布的研究报告显示，2025年，外资企业占越南电子产品及零部件出口额的98.5%。
+
+然而，外资带来的技术溢出效应并不显著。2018年7月至2022年底，越南各行业仅有400份技术转让协议；申请技术转让的企业中，超过九成是外资企业，且技术转让通常是在跨国企业与其越南子公司之间进行，对本土企业的技术扩散作用有限。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F14e52ab3e8f0cc7c90858c88ef0dbd061d16c3771e2dd35779311919bc454210&q=75"></div><p align="center"><em>三星公司在越南北宁省的工厂。三星、安靠科技、英特尔等跨国科技企业近年纷纷在越南斥巨资建厂开展封装测试业务。（路透社）</em></p>
+
+越南在吸引外资方面取得显著成功，但要将外资带来的产业基础转化为本土企业能够掌握、运用并实现商业化的技术能力，推进速度却相对缓慢。
+
+法越管理教育中心高管教育负责人史密特（Willem Smit）受访时说：“地理上接近不一定带来知识转移，参与全球价值链也不会自动实现技术升级。”
+
+他指出，外资能否在越南产生技术溢出效应，也取决于本土企业吸收技术的能力，以及政府能否建立有效的产业合作机制。
+
+“15或20年前制定的投资安排，主要围绕创造就业、出口增长和工业化而设计。如今，越南须重新审视这些安排，更加重视国内技术能力建设、供应商升级以及科研与创新。”
+
+史密特认为，越南今后引进外资时，不应只考虑投资金额，而应着眼于这些投资能让越南在10年后具备什么样的技术能力。越南应通过联合研发、培育本土供应商等方式积累技术，同时确保合作符合外资企业的商业利益。
+
+“在越南建设晶圆厂，与建立越南的晶圆制造能力并不是一回事。”
+
+標籤：越南、半导体、晶片
 
 
 ---
@@ -1266,7 +1484,7 @@ Anthropic在软件开发协作平台GitHub发布一系列有关密码学的初�
 
 *2026-12-23 17:08｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/699a052a16aee4dfeb1dece856806164e9045e5fe7e8bad02d6fd5de2613c07a?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名金店创办人星期二（22日）从迪拜返回马来西亚时，在吉隆坡国际机场遭逮捕，并被延扣六天助查。 （东方日报）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F699a052a16aee4dfeb1dece856806164e9045e5fe7e8bad02d6fd5de2613c07a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>一名金店创办人星期二（22日）从迪拜返回马来西亚时，在吉隆坡国际机场遭逮捕，并被延扣六天助查。 （东方日报）</em></p>
 
 （吉隆坡讯）在 马来西亚 全国拥有29家分店的著名连锁金店涉黄金投资骗局，警方目前已接获174起通报，涉及金额近300万令吉（约93万新元）。
 
@@ -1278,9 +1496,9 @@ Anthropic在软件开发协作平台GitHub发布一系列有关密码学的初�
 
 另外，马国国家银行澄清，当局从未向连锁金店斯里色曼丹有限公司，发出任何向公众吸纳存款的许可或批准，并促请民众时刻保持警惕，以免沦为金融诈骗的受害者。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/665768f2ce481b4c7c7704f0b985f026114bb285a6ffdb85e5a8156a4c05e533?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉用网红招揽黄金投资诈骗 马国警方捣毁跨州团伙逮29人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F665768f2ce481b4c7c7704f0b985f026114bb285a6ffdb85e5a8156a4c05e533&q=75"></div><p align="center"><em>涉用网红招揽黄金投资诈骗 马国警方捣毁跨州团伙逮29人</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/591f6ede2fe6d06be79318ce5a38ed59bf29d1fd77e80a732e65e6fbb51138dd?w=1200&ssl=1&quality=75"></div><p align="center"><em>马警逮捕932名诈骗团伙成员 包括538中国公民</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F591f6ede2fe6d06be79318ce5a38ed59bf29d1fd77e80a732e65e6fbb51138dd&q=75"></div><p align="center"><em>马警逮捕932名诈骗团伙成员 包括538中国公民</em></p>
 
 这家连锁金店涉嫌以高回酬为诱饵，吸引投资者交出黄金及金饰投资，并聘请网红招揽投资者。由于部分投资者未能按时足额获得回酬，他们于本月初向警方报案。
 
@@ -1304,7 +1522,7 @@ Anthropic在软件开发协作平台GitHub发布一系列有关密码学的初�
 
 马国防长莫哈末卡立宣布辞职 12月24日生效
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ac95d7f8e49332abf1f82c779d5ed381d1c0556f0ce374fad86c819924fe66d0?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fac95d7f8e49332abf1f82c779d5ed381d1c0556f0ce374fad86c819924fe66d0%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 莫哈末卡立（中）星期三（12月23日）宣布，将依据巫统的指示辞去国防部长职位。 （马新社）
 
@@ -1320,11 +1538,11 @@ Anthropic在软件开发协作平台GitHub发布一系列有关密码学的初�
 
 国阵正副部长去留未定 安华暂缓公布内阁阵容
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/204af47a60c87cba546aaaa8874cb5608826b19e76469cb8976bffe3b703fd94?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F204af47a60c87cba546aaaa8874cb5608826b19e76469cb8976bffe3b703fd94&q=75"></div>
 
 莫哈末卡立缺席副首相宣誓仪式 安华组阁布局添变数
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d73fbbe3ddc31dd6cbe00cc67d7e2846676761d72c47dd03d4a99bf91cc9b6d5?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd73fbbe3ddc31dd6cbe00cc67d7e2846676761d72c47dd03d4a99bf91cc9b6d5&q=75"></div>
 
 阿末扎希主持巫统最高理事会会议后也重申，国阵拒绝接受任何内阁及政治委任职位，包括副首相职务。
 
@@ -1340,7 +1558,7 @@ Anthropic在软件开发协作平台GitHub发布一系列有关密码学的初�
 
 *2026-12-23 15:18｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/777d35b0cee26cca80e0b7e06c8ccdd66cdc1b86f6cbfb491ef2a0f7eb616764?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰国外长西哈萨（左）星期三（12月23日）在曼谷会见俄罗斯驻泰大使托米欣（右），敦促俄方核实34名疑被招募为雇佣兵的泰国人是否正在俄军服役，并查明他们的下落。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F777d35b0cee26cca80e0b7e06c8ccdd66cdc1b86f6cbfb491ef2a0f7eb616764%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>泰国外长西哈萨（左）星期三（12月23日）在曼谷会见俄罗斯驻泰大使托米欣（右），敦促俄方核实34名疑被招募为雇佣兵的泰国人是否正在俄军服役，并查明他们的下落。 （法新社）</em></p>
 
 俄罗斯据报在东南亚多国招募人员参与俄乌战争，部分人疑遭诱骗参战。泰国政府敦促俄罗斯查明30多名疑被招募加入俄军的泰国公民的下落。
 
@@ -1352,9 +1570,9 @@ Anthropic在软件开发协作平台GitHub发布一系列有关密码学的初�
 
 西哈萨会后告诉记者：“俄罗斯大使已证实，在泰国招募人员参与俄乌冲突相关行动，并非俄罗斯政府的政策。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8b2d6e400216e322e4689af78b3c7b65b574d83225d8a9a5ee5ca8ed74755dc2?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉嫌高薪诱人加入俄军赴乌参战 泰国男子被控</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8b2d6e400216e322e4689af78b3c7b65b574d83225d8a9a5ee5ca8ed74755dc2&q=75"></div><p align="center"><em>涉嫌高薪诱人加入俄军赴乌参战 泰国男子被控</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e9a376f87d22c28d28e3e212010ac26294b8e32f96306b49eb9331831633459d?w=1200&ssl=1&quality=75"></div><p align="center"><em>【红蚂蚁】新加坡的逃兵去乌克兰当义勇军 “个人行为”后果严重</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe9a376f87d22c28d28e3e212010ac26294b8e32f96306b49eb9331831633459d&q=75"></div><p align="center"><em>【红蚂蚁】新加坡的逃兵去乌克兰当义勇军 “个人行为”后果严重</em></p>
 
 他说，双方坚决反对通过网站或职业介绍所招揽泰国公民，导致他们身陷战区险境。托米欣则承诺，俄方将密切并以建设性的方式展开合作。
 
@@ -1372,7 +1590,7 @@ Anthropic在软件开发协作平台GitHub发布一系列有关密码学的初�
 
 *2026-12-23 14:48｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fa5da80c820cd1952179fc965317375d5b6ec68916289b3934017c560d950bcc?w=1200&ssl=1&quality=75"></div><p align="center"><em>菲律宾资深参议员索托星期三（12月23日）获得国会参众两院批准出任副总统，接替因弹劾案遭罢免的原任副总统莎拉。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffa5da80c820cd1952179fc965317375d5b6ec68916289b3934017c560d950bcc%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>菲律宾资深参议员索托星期三（12月23日）获得国会参众两院批准出任副总统，接替因弹劾案遭罢免的原任副总统莎拉。 （路透社）</em></p>
 
 （马尼拉综合电） 菲律宾 国会两院批准资深参议员索托出任副总统，接替此前遭弹劾罢免的原任者莎拉。
 
@@ -1384,9 +1602,9 @@ Anthropic在软件开发协作平台GitHub发布一系列有关密码学的初�
 
 索托1988年出任首都大马尼拉地区奎松市副市长，正式踏入政坛，并于1992年首次当选参议员，之后多次连任，是菲律宾史上任期最长的参议员，也曾多次获选担任参议长。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c8c8b91cd2db0fefd0a01dfacdbb9c8e202e6859a780b297f353b1221690bb79?w=1200&ssl=1&quality=75"></div><p align="center"><em>小马可斯提名资深参议员索托接任副总统</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc8c8b91cd2db0fefd0a01dfacdbb9c8e202e6859a780b297f353b1221690bb79&q=75"></div><p align="center"><em>小马可斯提名资深参议员索托接任副总统</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3c86eab0d3259fae9e46b3da0ab67c11634541ddd6bff3eedb5372d859ecbc43?w=1200&ssl=1&quality=75"></div><p align="center"><em>莎拉遭罢免后首开腔称接受裁决 坚称判决有政治色彩</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3c86eab0d3259fae9e46b3da0ab67c11634541ddd6bff3eedb5372d859ecbc43&q=75"></div><p align="center"><em>莎拉遭罢免后首开腔称接受裁决 坚称判决有政治色彩</em></p>
 
 他曾在2022年大选中竞选副总统，但败给莎拉。莎拉当时获得3220万票，得票率超过五成。
 
@@ -1406,7 +1624,7 @@ Anthropic在软件开发协作平台GitHub发布一系列有关密码学的初�
 
 外传国家元首拒见阿末扎希 前政治秘书驳斥报道
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e1dfe0d9d956c7db3f657360757b347dbf6cd335361074c2ecf272a7c54f59ba?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe1dfe0d9d956c7db3f657360757b347dbf6cd335361074c2ecf272a7c54f59ba%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 国阵兼巫统主席阿末扎希的前政治秘书拉兹兰指出，有关阿末扎希遭国家元首拒绝接见的报道并不属实。 （星洲日报）
 
@@ -1422,11 +1640,11 @@ Anthropic在软件开发协作平台GitHub发布一系列有关密码学的初�
 
 消息：马国国家元首拒绝会见国阵主席阿末扎希
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/237c548c0dc33f7711822e558676fb95c0152d0043b7454896af4b9b12a48c77?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F237c548c0dc33f7711822e558676fb95c0152d0043b7454896af4b9b12a48c77&q=75"></div>
 
 国阵正副部长去留未定 安华暂缓公布内阁阵容
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/204af47a60c87cba546aaaa8874cb5608826b19e76469cb8976bffe3b703fd94?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F204af47a60c87cba546aaaa8874cb5608826b19e76469cb8976bffe3b703fd94&q=75"></div>
 
 標籤：马来西亚、巫统、国民阵线、阿末扎希
 
@@ -1436,7 +1654,7 @@ Anthropic在软件开发协作平台GitHub发布一系列有关密码学的初�
 
 *2026-12-22 23:59｜萧郡瑜*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/05a02e84ac525bb146ee1883f1ee1ac82a9de177ea0fb69463d89b262d2046fb?w=1200&ssl=1&quality=75"></div><p align="center"><em>马来西亚国家元首苏丹依布拉欣（中）星期二在国家王宫举行的部长宣誓就职仪式后，与首相安华（左四）、新任首相署部长阿米鲁丁（左二）和新任财政部长佐汉（右二）合影。左起为政府首席秘书山苏阿兹里、阿米鲁丁、交通部长陆兆福、安华、苏丹依布拉欣、联邦法院首席大法官旺阿末法立、国内贸易及生活费部长阿米占、佐汉，以及掌管内阁事务的首相署副秘书长法丽查阿末。 （马新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F05a02e84ac525bb146ee1883f1ee1ac82a9de177ea0fb69463d89b262d2046fb%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>马来西亚国家元首苏丹依布拉欣（中）星期二在国家王宫举行的部长宣誓就职仪式后，与首相安华（左四）、新任首相署部长阿米鲁丁（左二）和新任财政部长佐汉（右二）合影。左起为政府首席秘书山苏阿兹里、阿米鲁丁、交通部长陆兆福、安华、苏丹依布拉欣、联邦法院首席大法官旺阿末法立、国内贸易及生活费部长阿米占、佐汉，以及掌管内阁事务的首相署副秘书长法丽查阿末。 （马新社）</em></p>
 
 马来西亚 团结政府闹分裂后的第二天，局势仍不明朗。国民阵线及巫统宣布撤回对团结政府的支持后，正副部长去留未定， 首相安华也暂缓公布内阁新阵容 。分析人士认为，巫统内部或已出现分歧，政局走向仍存变数。
 
@@ -1448,7 +1666,7 @@ Anthropic在软件开发协作平台GitHub发布一系列有关密码学的初�
 
 马国政局星期一（21日）生变。国阵及巫统主席阿末扎希突然宣布 撤回对团结政府的支持 ，并称国阵全体正副部长同意辞职。数小时后，安华宣布获得国家元首御准保留现有内阁阵容。阿末扎希当晚主持巫统最高理事会会议后重申，党最高领导层已一致议决拒绝任何内阁职位。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/56359f48c98856a5124aafdbc87aa0cf4a9419a52bdd150963e0175da7187e10?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国防长未表态辞职 幕僚已着手收拾办公室</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F56359f48c98856a5124aafdbc87aa0cf4a9419a52bdd150963e0175da7187e10&q=75"></div><p align="center"><em>马国防长未表态辞职 幕僚已着手收拾办公室</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb18424a268a2d6e29a09f455102f54925285ea0ed7e745d68b1110c8f5c44b87&q=75"></div><p align="center"><em>政局动荡叠加美贸易限制 马国投资光环褪色</em></p>
 
@@ -1492,7 +1710,7 @@ Anthropic在软件开发协作平台GitHub发布一系列有关密码学的初�
 
 国盟总秘书达基尤丁骑电单车发生意外 膝盖及手肘受轻伤
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0e6b4325257108b7d6c6b69db500ff5549db0116b4e9bb3b32c89d3d4ec4dae7?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0e6b4325257108b7d6c6b69db500ff5549db0116b4e9bb3b32c89d3d4ec4dae7%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 国民联盟总秘书达基尤丁星期一（12月21日）骑电单车时发生意外，膝盖及手肘轻微受伤。 （档案照片）
 
@@ -1514,7 +1732,7 @@ Anthropic在软件开发协作平台GitHub发布一系列有关密码学的初�
 
 *2026-12-22 22:20｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4d7123fc48eec9f80a588e1ad3a0356dc3f24dbd07133aa05eb1f3feca1207e7?w=1200&ssl=1&quality=75"></div><p align="center"><em>国阵兼巫统主席阿末扎希（前排中）星期一（12月21日）晚上说，巫统最高理事会当晚召开紧急会议后一致决定，所有国阵与巫统的正副部长将与他共进退，坚守退出团结政府的立场，并拒绝任何内阁职位献议。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4d7123fc48eec9f80a588e1ad3a0356dc3f24dbd07133aa05eb1f3feca1207e7%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>国阵兼巫统主席阿末扎希（前排中）星期一（12月21日）晚上说，巫统最高理事会当晚召开紧急会议后一致决定，所有国阵与巫统的正副部长将与他共进退，坚守退出团结政府的立场，并拒绝任何内阁职位献议。 （路透社）</em></p>
 
 消息指出，所有 巫统 部长及副部长已在该党最高理事会议上，同意辞去团结政府职务，并已向首相 安华 提呈辞职信。
 
@@ -1528,78 +1746,10 @@ Anthropic在软件开发协作平台GitHub发布一系列有关密码学的初�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb18424a268a2d6e29a09f455102f54925285ea0ed7e745d68b1110c8f5c44b87&q=75"></div><p align="center"><em>政局动荡叠加美贸易限制 马国投资光环褪色</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8baae766a76565bd27a4e0d26cc38d38e7019c3b840eee5840bea34419890611?w=1200&ssl=1&quality=75"></div><p align="center"><em>巫统最高理事警告：任何巫统领袖留任内阁或遭开除党籍</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8baae766a76565bd27a4e0d26cc38d38e7019c3b840eee5840bea34419890611&q=75"></div><p align="center"><em>巫统最高理事警告：任何巫统领袖留任内阁或遭开除党籍</em></p>
 
 安华星期二（22日）指出，他当天早上觐见国家元首苏丹依布拉欣时，已向对方禀报部分国阵部长及副部长有意辞职一事。
 
 “陛下谕示，应等待他们正式提交辞职信，因为其中部分人士已向陛下表明，愿意继续留在政府内服务。因此，在进一步厘清有关情况之前，我决定暂缓作出任何决定，尤其是涉及领导团队人事安排的决定。”
 
 標籤：马来西亚、巫统、辞职、马国政局
-
-
----
-### 国阵成员沙巴人团党否认退出团结政府
-
-*2026-12-22 21:54｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c7b839f0a8329dfa358a4a24ae1499fdeac757f398bd73148fe9a767b9bd98c9?w=1200&ssl=1&quality=75"></div><p align="center"><em>沙巴人民团结党主席拿督亚瑟古律的政治秘书发文告，否认退出团结政府。 （取自沙巴人民团结党脸书）</em></p>
-
-外界传出 马来西亚 国民阵线成员党沙巴人民团结党同意退出团结政府，该党澄清说法不属实。
-
-《星洲日报》报道，该党主席拿督亚瑟古律的政治秘书梁威利（译音）星期一（12月21日）发文告澄清，外传该党已同意退出团结政府，并在第16届大选与伊斯兰党合作的说法并不属实，不代表该党的正式立场。
-
-他在文告中指出，任何关于人团党的政治方向、与其他政党合作，或在团结政府中的立场，都必须通过党最高理事会审议。任何将人团党解读为已同意退出团结政府，或已采取相关政治立场的说法，均属不准确。
-
-他也呼吁，以人团党的官方发布渠道及授权的媒体声明为依据，准确掌握该党的正式立场，避免受到未经证实的消息误导。
-
-亚瑟古律也是冰厢岸区国会议员兼天然资源及环境永续部长。亚瑟古律除了是人团党唯一的国会议员，也是沙巴国阵主席。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f12946ad7425b9fa104408f49367d0a86ceb260b1a8e5121d5db25503ae1689d?w=1200&ssl=1&quality=75"></div><p align="center"><em>安华改组内阁稳住政权 阿末扎希陷孤立 巫统进退两难</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8e8c01750f709f414a25989d4e0f501d1cc2e33a3bd8a697e38ab863835165ed?w=1200&ssl=1&quality=75"></div><p align="center"><em>巫统主席宣布撤回支持 安华获御准火速改组内阁委巫统副主席任副相</em></p>
-
-巫统 主席兼国阵主席 阿末扎希 星期一早上宣布，国阵撤回对团结政府的支持。不过，沙巴国阵尚未正式表明立场。沙巴国阵成员党的沙巴巫统已表态全力支持阿末扎希的决定。
-
-標籤：马来西亚、沙巴、巫统、国民阵线
-
-
----
-### 马国防长未表态辞职 幕僚已着手收拾办公室
-
-*2026-12-22 21:46｜联合早报*
-
-马来西亚原任国防部长里莫哈末卡立的政治秘书莫哈末凯里马力，已开始收拾及腾空位于国防部的办公室。
-
-马国防长未表态辞职 幕僚已着手收拾办公室
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/beedbd1b06ccd50d5cc06f2559061023c77aa01cf77de8ce058960202f0d47ea?w=1200&ssl=1&quality=75"></div>
-
-马来西亚原任国防部长里莫哈末卡立的政治秘书莫哈末凯里马力星期二（12月22日），巫统已作出议决，身为忠诚党员的他就会服从指示。 （取自莫哈末凯里马力脸书）
-
-原任国防部长里莫哈末卡立的政治秘书莫哈末凯里马力，已开始收拾及腾空位于国防部的办公室。
-
-《星洲日报》报道，莫哈末凯里马力星期二（12月12日）在脸书发文说，一直以来，他是因为党员才获得这个职位，并强调自己始终遵从党所作的每一项决定。
-
-他说，党既已作出议决，。“因此，我从今天早上开始收拾东西，腾空国防部政治秘书办公室。”
-
-莫哈末凯里马力也是巫统依斯干达公主城区部主席。
-
-国阵兼巫统主席阿末扎希星期一（21日），国阵全体正副部长总辞。
-
-宣布撤回对团结政府的支持，并对首相安华失去信任
-
-政局动荡叠加美贸易限制 马国投资光环褪色
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb18424a268a2d6e29a09f455102f54925285ea0ed7e745d68b1110c8f5c44b87&q=75"></div>
-
-马国新财长上任 承诺提高人民就业机会和收入
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/11e472f5342be38ab2a14195e1cce10e97b0532f5bdf680b76eaccb2276306cb?w=1200&ssl=1&quality=75"></div>
-
-安华则在当天下午宣布，国家元首已御准阿末扎希辞去副首相职务，并，同时谕令其他原有正副部长阵容维持不变。
-
-不过，受委为副首相的莫哈末卡立星期二并没有宣誓就任。他至今未作出任何公开表态，也未证实是否已递交辞呈。
-
-巫统最高理事警告：任何巫统领袖留任内阁或遭开除党籍
-
-標籤：马来西亚、国防部长、首相、马国政局、安华、巫统、阿末扎希

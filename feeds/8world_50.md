@@ -1,3 +1,119 @@
+### 实龙岗路商业大楼 四名中年妇涉嫌从事色情活动被捕
+
+*2026-12-23 18:40｜8world*
+
+警方在实龙岗路一带的商业大楼展开扫黄行动，逮捕四名涉嫌从事色情活动的中年女子。四名落网女子的年龄介于50岁至61岁，她们是在实龙岗路上段（Upper Serangoon Road）一座商业大厦落网。警方今天（23日）发文告说，宏茂桥警署的警员本月19日至22日到这座大厦展开执法行动，主要针对色情活动及按摩院相关违法行为。四名妇女因涉嫌触犯《妇女宪章》被捕，警方也在调查她们是否违反《按摩院法令》。警方：将严厉对付纵容租户违法的业主警方提醒业主对出租的场所负责，除了保持警惕，也应主动查核租户的经营活动。警方强调，将继续严厉打击色情活动。业主若明知租户利用有关场所从事色情活动或无照提供按摩服务，却仍加以纵容，警方也将采取严厉的执法行动。根据《妇女宪章》，任何人若在知情的情况下，完全或部分依靠他人卖淫所得维生，一旦罪成，可被判监禁最长七年及罚款最高10万元。重犯可被判监禁最长十年及罚款最高15万元。任何人经营、管理或协助管理色情交易场所，一旦罪成，可被判监禁最长五年、罚款最高10万元，或两者兼施。重犯可被判监禁最长七年、罚款最高15万元，或两者兼施。
+
+摘要：警方本月19日至22日在实龙岗路上段一座商业大厦展开扫黄行动，逮捕四名年龄介于50岁至61岁的女子。
+
+四名女子因涉嫌触犯《妇女宪章》被捕，警方也在调查她们是否违反《按摩院法令》。
+
+警方呼吁业主主动查核租户的经营活动，并强调将严厉对付纵容租户从事卖淫活动或无照提供按摩服务的业主。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Ffour_women_arrested.png%3Fitok%3D6XKrT9rN&q=75"></div>
+
+警方在实龙岗路一带的商业大楼展开扫黄行动，逮捕四名涉嫌从事色情活动的中年女子。（图：新加坡警察部队）
+
+警方在实龙岗路一带的商业大楼展开扫黄行动，逮捕四名涉嫌从事色情活动的中年女子。
+
+四名落网女子的年龄介于50岁至61岁，她们是在实龙岗路上段（Upper Serangoon Road）一座商业大厦落网。
+
+警方今天（23日）发文告说，宏茂桥警署的警员本月19日至22日到这座大厦展开执法行动，主要针对色情活动及按摩院相关违法行为。
+
+四名妇女因涉嫌触犯《妇女宪章》被捕，警方也在调查她们是否违反《按摩院法令》。
+
+警方提醒业主对出租的场所负责，除了保持警惕，也应主动查核租户的经营活动。
+
+警方强调，将继续严厉打击色情活动。业主若明知租户利用有关场所从事色情活动或无照提供按摩服务，却仍加以纵容，警方也将采取严厉的执法行动。
+
+根据《妇女宪章》，任何人若在知情的情况下，完全或部分依靠他人卖淫所得维生，一旦罪成，可被判监禁最长七年及罚款最高10万元。重犯可被判监禁最长十年及罚款最高15万元。
+
+任何人经营、管理或协助管理色情交易场所，一旦罪成，可被判监禁最长五年、罚款最高10万元，或两者兼施。重犯可被判监禁最长七年、罚款最高15万元，或两者兼施。
+
+標籤：实龙岗路上段、upper serangoon road、扫黄、卖淫活动、按摩院、妇女宪章、SPF
+
+
+---
+### 厄尔尼诺现象引发严重旱情 印尼白米产量或大幅下滑
+
+*2026-12-23 18:33｜8world*
+
+摘要：厄尔尼诺引发严重旱情，可能导致印尼白米产量大幅下滑，并推高明年进口压力。
+
+官方预计今年11月至明年1月白米产量年比减25%至372万吨；明年1月料锐减近五成至89万吨。
+
+供应紧张可能使米价维持近历史高位，加剧食品通胀和民众生活负担。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fscreenshot_2026-12-23_183330.png%3Fitok%3DiQlQWkd5&q=75"></div><p align="center"><em>示意图。（图：法新社）</em></p>
+
+厄尔尼诺现象引发的严重旱情，可能导致印度尼西亚的白米产量大幅下滑。分析人士指出，印尼明年可能面临越来越大的白米进口压力，国内米价也可能持续处于接近历史最高纪录的水平。
+
+《路透社》报道，印尼官方数据显示，今年11月到明年1月的白米产量预计同比减少25%，到372万吨。其中，明年1月的产量预计锐减近五成，到89万吨。
+
+分析人士指出，持续干旱和间歇性暴雨等恶劣天气，可能导致明年4月收割的稻米进一步减产。
+
+印尼是全球第四大白米消费国，每年必须生产至少3280万吨白米，才能避免进口。分析人士预计，政府可能在明年8月或9月决定是否进口大米，届时全年大部分产量将已明朗。
+
+印尼气象部门预计，全国61%的地区将比往年更迟进入雨季，雨季持续时间也将缩短。旱情也推高了农业成本，农民必须增设水井，以确保农作物获得足够水源。
+
+为应对厄尔尼诺现象带来的影响，印尼政府今年已加大国内白米采购力度。不过，截至本月中旬，印尼国家粮食物流管理局的白米库存已从今年7月的525万吨，下降到410万吨。
+
+白米供应紧张可能导致米价居高不下，加剧食品通胀，并加重民众的生活负担。
+
+標籤：印度尼西亚、Indonesia、白米、rice、El Niño、厄尔尼诺
+
+
+---
+### 卡立诺丁：安华曾多次致电 建议委任他为副首相
+
+*2026-12-23 18:10｜8world*
+
+摘要：马国防长卡立诺丁称，首相安华多次致电建议委任他为副首相。
+
+卡立诺丁说，他要求安华先同巫统主席阿末扎希商讨，后因怀疑未沟通而主动告知阿末扎希。
+
+巫统认为卡立诺丁出任副首相不合适；他将服从党决定，24日向安华递交辞呈。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_172820.png%3Fitok%3DjgUCT8TD&q=75"></div>
+
+原任国防部长卡立诺丁出任副首相。（图：马新社）
+
+据报道，马来西亚国防部长兼巫统副主席卡立诺丁透露，首相安华曾多次致电他，建议委任他为副首相，他也有将此事告知国民阵线兼巫统主席阿末扎希。
+
+《星洲网》报道，卡立诺丁指出，安华曾在通话时，提到他和末扎希之间存在问题，他当时要求安华先和阿末扎希商讨此事。
+
+不过，安华多次打电话给他后，卡立诺丁怀疑首相并没有同阿末扎希商量，因此决定主动告诉阿末扎希。
+
+他也指出，巫统已经表明立场，如果他出任副首相，是不合适的。他会服从政党的决定，在明天（24日）向安华递交辞呈。
+
+马国国防部今天（23日）为他举办欢送仪式。他在仪式结束后召开新闻发布会，说明获邀出任副首相，以及党决定退出团结政府的缘由。
+
+卡立诺丁：安华曾多次致电 建议委任他为副首相
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fkhalid.jpg%3Fitok%3Dpggnipf2&q=75"></div><p align="center"><em>马来西亚国防部长卡立诺丁宣布辞职</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_razlan_rafii.jpeg%3Fitok%3Djw1OkjBE&q=75"></div><p align="center"><em>传阿末扎希求见元首遭拒 前政治秘书否认</em></p>
+
+消息：所有巫统正副部长均同意辞职 辞职信已呈交安华
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_223937.png%3Fitok%3D2PQHQ_6p&q=75"></div>
+
+標籤：马国国阵退出团结政府、马来西亚、malaysia、卡立诺丁、Khaled Nordin
+
+
+---
 ### 旋风袭砂拉越民都鲁 轿车被吹翻工厂屋顶受损
 
 *2026-12-23 17:40｜8world*
@@ -12,7 +128,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_174218.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fscreenshot_2026-12-23_174218.png%3Fitok%3D979T05lt&q=75"></div>
 
 马来西亚砂拉越民都鲁（Bintulu）今天（23日）中午突遭旋风袭击。（图：东方日报）
 
@@ -50,7 +166,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_rts_jeffrey_lai.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_rts_jeffrey_lai.jpg%3Fitok%3DU64bRJmn&q=75"></div>
 
 赖君杰表示，新柔地铁通勤费每月近1000令吉，或削弱新山置业吸引力。（图：CNA、星洲网）
 
@@ -90,7 +206,7 @@
 
 *2026-12-23 16:03｜蔡可涵*
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/logcakes1_0.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Flogcakes1_0.jpeg%3Fitok%3D2usJbzah&q=75"></div>
 
 勿洛邻里蛋糕店Choc a Bloc今年的树桐蛋糕仍以经典巧克力口味最受欢迎，业者预计销量将同比增加一到两成。
 
@@ -104,7 +220,7 @@
 
 他也观察到，近年来消费者越来越注重健康，就连一些年轻顾客也希望减少糖分的摄取。店里今年推出的无糖树桐蛋糕反应不错，明年考虑推出更多这类产品。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/logcakes.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Flogcakes.jpeg%3Fitok%3DvGQapLGy&q=75"></div>
 
 连锁烘焙业者Edith Patisserie今年的小型圣诞蛋糕销量同比增加约76%，树桐蛋糕销量则下滑约两成。
 
@@ -140,7 +256,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/whatsapp_image_2026-12-23_at_4.24.57_pm.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fwhatsapp_image_2026-12-23_at_4.24.57_pm.jpeg%3Fitok%3D9IOj2jx-&q=75"></div>
 
 当局在执法行动中发现已注销车辆，将车子扣押。（图：张慧仙）
 
@@ -160,7 +276,7 @@
 
 媒体今早（23日）也受邀随当局到西部展开执法行动。据观察，至少有两辆车被发现挂着假车牌，另有两辆车在当局确认已注销后，被扣押带走。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/whatsapp_image_2026-12-23_at_4.24.57_pm_1.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fwhatsapp_image_2026-12-23_at_4.24.57_pm_1.jpeg%3Fitok%3D17srB4AX&q=75"></div>
 
 当局检查车子内部，确认车子是否已注销。（图：张慧仙）
 
@@ -174,7 +290,7 @@
 
 另外，明知或罔顾注销车辆会被非法持有或在公路上使用，却仍出售或供应这类车辆的人，可被判罚款最高2万元，或监禁最长两年，或两者兼施。重犯者面对的最高刑罚将加倍。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/whatsapp_image_2026-12-23_at_4.24.58_pm.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>被查扣的已注销车辆。（图：张慧仙）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fwhatsapp_image_2026-12-23_at_4.24.58_pm.jpeg%3Fitok%3DUZ65Jflp&q=75"></div><p align="center"><em>被查扣的已注销车辆。（图：张慧仙）</em></p>
 
 陆交局将在明年底前落实“授权出口商计划”（Authorised Exporter Scheme），进一步收紧注销车辆的出口管制，防止车辆被滥用。
 
@@ -202,7 +318,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/04/26/istock-1305586058.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F04%2F26%2Fistock-1305586058.jpg%3Fitok%3DKil3FZtK&q=75"></div>
 
 非官方预估数据显示，本地私人公寓转售量连续两个月下跌，上个月创十个月新低。公寓转售价也在连涨两个月后回跌0.6%。（示意图：iStock）
 
@@ -246,7 +362,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_163016.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fscreenshot_2026-12-23_163016.png%3Fitok%3DYB7opL2t&q=75"></div>
 
 中国一名女子不顾员工劝阻，将宠物狗带入火锅店，还让狗坐在椅子上，引发食品卫生争议。（图：星岛头条）
 
@@ -286,7 +402,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/istock-924131924.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fistock-924131924.jpg%3Fitok%3D95Fk1BTy&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 中国广东省中山市对当地食品及餐饮具进行抽检，发现13批次样品不合格，其中一款广式腊肠被检出含有禁用抗生素氯霉素。
 
@@ -302,11 +418,9 @@
 
 
 ---
-### 12月次轮拥车证成价四跌一升 大型及豪华车组猛挫逾三成
+### 12月次轮拥车证成交价 大型车组猛挫写逾13年最大跌幅
 
 *2026-12-23 16:12｜8world*
-
-12月第二轮拥车证投标结果出炉，除了摩托车组的成交价上涨，其他组别都下滑，当中大型及豪华车组跌幅最大。中小型车组（A组）成交价下跌1万3789元，报11万5001元。大型及豪华车组（B组）成交价下跌3万8988元，报9万零1元。货车和巴士组（C组）成交价也减少1412元，报9万1589元。唯一上涨的摩托车组（D组）微涨300元，报1万零801元。公开组（E组）下跌1万1847元，报11万7042元。
 
 摘要：12月第二轮拥车证成价四跌一升，只有摩托车组成价上涨。
 
@@ -318,13 +432,13 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/03/2026-02-03_16h14_25.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F03%2F2026-02-03_16h14_25.png%3Fitok%3DQuPXhiJ3&q=75"></div>
 
 新加坡交通。（图：CNA/Lan Yu）
 
-12月第二轮投标结果出炉，除了摩托车组的成交价上涨，其他组别都下滑，当中大型及豪华车组跌幅最大。中小型车组（A组）成交价下跌1万3789元，报11万5001元。大型及豪华车组（B组）成交价下跌3万8988元，报9万零1元。货车和巴士组（C组）成交价也减少1412元，报9万1589元。唯一上涨的摩托车组（D组）微涨300元，报1万零801元。公开组（E组）下跌1万1847元，报11万7042元。
+12月第二轮 拥车证 投标结果出炉，除了摩托车组的成交价上涨，其他组别都下滑，当中大型及豪华车组的成交价猛挫逾三成，创超过13年来最大单轮跌幅。 根据今天（23日）公布的投标结果，中小型车组（A组）成交价下跌1万3789元，报11万5001元。 大型及豪华车组（B组）成交价下跌3万8988元，报9万零1元，跌幅达30.23%，创2013年3月以来最大单轮跌幅，成价也跌至近三年来的最低水平。 中小型车组成价比大型及豪华车组高出2万5000元，是2010年以来最大反向差距。 货车和巴士组（C组）成交价也减少1412元，报9万1589元。 唯一上涨的摩托车组（D组）微涨300元，报1万零801元。 公开组（E组）下跌1万1847元，报11万7042元。 大型及豪华车组成价也低于货车和巴士组，是2018年7月以来首次出现的情况。 陆路交通管理局表示，多数组别的拥车证成价下滑，相信同佳节期间购车需求减少有关。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/sg_coe_vertical_table_chart_1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>12月第二轮拥车证公开投标成价。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fsg_coe_vertical_table_chart_1.png%3Fitok%3DqraqwrWR&q=75"></div><p align="center"><em>12月第二轮拥车证公开投标成价。</em></p>
 
 標籤：COE、拥车证、拥车证投标价
 
@@ -404,82 +518,6 @@
 
 
 ---
-### 玻利维亚暴雨成灾 至少六人死亡 35名矿工受困
-
-*2026-12-23 15:48｜8world*
-
-摘要：厄尔尼诺引发玻利维亚暴雨成灾，造成至少6人死亡、60多人失踪。
-
-拉巴斯以北马皮里镇一座金矿被河水灌入，35名矿工受困地下。
-
-矿工已爬到通风井高处待援；救援人员需专门机械设备展开营救。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fscreenshot_2026-12-23_154740.png%3Fitok%3DRvoZK0xU&q=75"></div>
-
-玻利维亚马皮里镇暴雨成灾，35名矿工受困。（图：美联社）
-
-受厄尔尼诺现象影响，导致玻利维亚暴雨成灾，造成至少六人死亡，60多人失踪，另外35名矿工受困。
-
-《法新社》报道，受困矿工所在的金矿位于距离玻利维亚行政首都拉巴斯以北约320公里的马皮里镇。
-
-当地民防部门表示，救援人员正争分夺秒，设法营救受困矿工。
-
-军方表示，事发时，矿工正在一座只有一个出入口的地下矿井作业，附近河流的河水涌入矿井，导致矿工受困。
-
-矿工已沿着通风井爬到矿井内的最高处，等待水位下降。救援人员需要专门的机械设备才能展开营救行动。
-
-当局指出，厄尔尼诺现象尚未达到顶峰，但已在拉丁美洲多个地区引发极端天气，导致一些地区旱情加剧，另一些地区则发生致命洪灾。
-
-標籤：厄尔尼诺、El Nino、玻利维亚、Bolivia
-
-
----
-### 老板用AI写电邮派工作 员工抱怨：感觉被AI骚扰
-
-*2026-12-23 15:39｜8world*
-
-摘要：越来越多管理人员用AI写报告、发信息、追踪进度，但员工反映因此收到更多冗长指示、工作量增加。
-
-法国调查显示，55%管理人员每周至少使用一次AI工具处理报告、数据分析和同事沟通。
-
-专家提醒，AI可协助生产和组织工作，但团队沟通不应只为省时间而交给AI，管理仍须以人为本。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261204_ls_ai-tools-chatgpt.jpg%3Fitok%3DeOPgcEOp&q=75"></div><p align="center"><em>示意图。（图：Pexels）</em></p>
-
-从撰写电邮、制作报告，到利用人工智能（AI）代理追踪工作进度，越来越多管理人员将AI融入日常管理。不过，老板利用AI节省时间的同时，却可能给员工带来更多工作和冗长的信息，甚至有员工直言，感觉自己正被老板的AI“骚扰”。
-
-法新社报道，法国一项调查显示，55%的管理人员每星期至少使用一次人工智能工具，处理撰写报告、分析数据和向同事发送信息等工作。
-
-一名曾在瑞士一家媒体担任社交媒体经理的女子表示，过去发现自己经常重复向员工传达相同信息，却没有达到效果，于是开始尝试利用生成式AI给予团队反馈，结果令她相当满意。
-
-此外，大型科技企业高层也开始利用AI协助管理。Google首席执行官皮查伊（Sundar Pichai）利用AI代理追踪工作进度；Meta首席执行官扎克伯格据报尝试打造AI分身与员工互动；瑞典金融科技公司Klarna首席执行官西米亚特科夫斯基（Sebastian Siemiatkowski）则曾以AI虚拟分身发布季度业绩。
-
-不过，并非所有员工都欢迎老板利用AI管理团队。
-
-一名时尚初创公司的客户经理说，老板几乎所有工作成果都经过AI处理，就连发给员工的信息也不例外。同事之间甚至开玩笑称：“我们的老板就是ChatGPT。”
-
-她称老板利用AI生成过于复杂的Excel文件和晦涩难懂的简报，导致员工还得花时间修改和精简。
-
-另一名在阿姆斯特丹科技初创公司工作的员工也表示，自从老板大量使用AI代理后，她不断收到由AI草拟的工作指示，工作量随之增加，让她感觉自己像是被“骚扰”。
-
-法国国家数字科学与技术研究所（INRIA）社会学家弗格森（Yann Ferguson）指出，AI正改变管理人员的工作方式，尤其是负责管理大型团队的中层主管。
-
-不过，AI生成的电邮可能过于冗长、缺乏人情味，甚至未能准确反映实际情况。他认为，人与人之间的沟通是管理工作的重要部分，不应单纯为了节省时间而交给AI。
-
-法国国立工艺学院管理与人力资源转型观察站主任德茹（Cécile Dejoux）则认为，管理人员可利用AI处理生产和组织工作，但在与团队互动时，必须以人为本。
-
-標籤：职场、老板、boss、人工智能、Artificial Intelligence
-
-
----
 ### 两小时内连破四起走私案 逾640条和2900多包漏税烟被起获
 
 *2026-12-23 14:28｜8world*
@@ -494,13 +532,13 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/ica_4_cars_with_smuggled_cigarettes.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fica_4_cars_with_smuggled_cigarettes.png%3Fitok%3D91QYn4dj&q=75"></div>
 
 移民与关卡局人员在引擎盖下和车内外多个经改装的暗格中发现大量漏税烟。（图：Facebook/ICA)
 
 移民与关卡局人员在兀兰关卡短短两个小时内，连破四起利用汽车走私漏税香烟的案件，共起获640多条及2900多包漏税香烟，四名马来西亚籍男女被捕。 移民与关卡局今天（23日）在Facebook发文说，四辆马来西亚注册汽车是在这个月14日早上5点到7点多之间，在兀兰关卡遭到截查。 当天清晨5点左右，关卡人员对一辆汽车展开进一步检查时，发现引擎盖下藏着40多条和600多包漏税烟。一名30岁的马来西亚籍男子被捕。 差不多同个时候，关卡人员又在另一辆车的引擎盖下，发现了100多条及400多包漏税香烟。一名21岁的马来西亚籍女子因此被捕。 约20分钟后，关卡人员对另一辆汽车进行深入检查时，发现车内多个经过改装的暗格藏有300多条及1000多包漏税烟，并逮捕一名34岁的马来西亚籍男子。 到了早上7点15分左右，关卡人员在收到综合目标中心（Integrated Targeting Centre）的情报后，再截查一辆汽车，结果又在车内多个经过改装的暗格中发现了200多条及900多包漏税香烟，逮捕一名46岁的马来西亚籍男子。 四名涉案男女及相关证物已移交新加坡关税局，以作进一步调查。 移民与关卡局强调，维护我国边境安全是当局的首要任务，当局将继续进行安全检查，侦查和遏制走私活动。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/ica_4_cars_with_smuggled_cigarettes_2.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fica_4_cars_with_smuggled_cigarettes_2.png%3Fitok%3DEjVrie2K&q=75"></div>
 
 標籤：移民与关卡局、ica、漏税烟、走私 smuggle
 
@@ -520,7 +558,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/07/21/computer_crime.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F07%2F21%2Fcomputer_crime.jpg%3Fitok%3D15rWDBu6&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 数码发展及新闻部长杨莉明表示，随着全球的网络安全威胁不断增加，政府将制定更多实用指南，协助企业、个人和家庭应对不同类型的数码服务中断。 杨莉明在社交媒体平台Facebook发文说，我国已调高全国网络威胁的警戒级别。不过，这并不意味着我们的基本服务即将中断，但也不能排除这种情况发生的可能性。 杨莉明指出，随着人们越来越依赖数码服务，无论服务中断是由网络攻击、技术故障还是紧急修补安全漏洞所引起，公众都应该做好应对准备。 杨莉明表示，人们可以从两方面做准备，第一是保护自己免受诈骗。诈骗分子可能利用外泄的个人资料来行骗，他们也可能诱骗人们点击有害链接或下载有害软件，因此保持高度警惕至关重要。 第二是将应对数码服务中断变成一种生活习惯。她举例说，如果手机网络服务中断，公众可以改用无线网络；如果家中的宽带网络服务中断，则可通过手机热点上网。这些都是个人和家庭能采取的措施，以减少数码服务中断对日常生活的影响。 政府接下来也将提供更多这类资讯协助公众。
 
@@ -542,7 +580,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/07/08/istock-1090870004.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F07%2F08%2Fistock-1090870004.jpg%3Fitok%3D1AQMn-EK&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 近期本地网络安全事故激增，不少涉及个人资料外泄。个人资料保护委员会（Personal Data Protection Commission，简称PDPC）将加大执法力度，对未能妥善保护个人资料的机构采取行动。如果机构无法充分保护所持有的个人资料，就应该将存有个人资料的数据库下线，或减少所持有的个人资料。 委员会今天（23日）发表文告说，当局正同新加坡网络安全局和其他政府机构密切合作，提升各机构的基本网络安全防护水平。委员会指出，公众的信任是我国推动数码发展的重要基石，各机构有责任妥善保护公众提供给机构的个人资料。 根据《个人资料保护法令》，机构只能基于适当目的收集个人资料，并采取合理的安全防护措施，包括及时修补系统漏洞和通过多重身份验证机制加强账户安全。机构也不得继续保留不再需要的个人资料。如果发生可能对个人造成重大损害的资料外泄事故，机构必须通知受影响人士。 此外，机构在聘用第三方服务供应商时，也必须进行尽职调查，了解供应商是否也委托其他供应商提供服务，并采取措施确保资料传输过程的安全。 委员会指出，当局严肃看待机构违反《个人资料保护法令》的行为。当局一直通过发布指导建议、同机构沟通和提供相关资源，协助机构加强个人资料保护措施。 委员会专员黄慧雯也在职场社交平台LinkedIn发文说，对于没有采取合理安全防护措施的机构，尤其是那些忽视已知风险和现有指导建议的机构，当局准备采取更严厉的执法行动。
 
@@ -598,7 +636,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/istock-2244001331.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F13%2Fistock-2244001331.jpg%3Fitok%3Dy8FSHwXK&q=75"></div>
 
 我国11月整体通胀率升至2.3%。（图：iStock）
 
@@ -626,7 +664,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/01/24/istock-1483323773.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F01%2F24%2Fistock-1483323773.jpg%3Fitok%3DmRa--UYz&q=75"></div>
 
 一些慈善机构表示筹款活动因生活成本上涨等因素面临更大挑战。（图：iStock）
 
@@ -635,44 +673,6 @@
 为了吸引更多人捐款，慈善机构也推出更有创意的筹款活动。例如，公众在新加坡红十字会的“Small Acts, Big Hearts”活动中捐赠120元，就可获赠一台限量版史努比迷你数码相机。 红十字会每年也会在购物中心设置圣诞礼物包装摊位，包装服务收费从两元起，公众也可自行决定捐赠更多款项。 彩虹中心则向捐赠者赠送印有残障学生艺术作品的限量版红包袋，并每年与剧团Wild Rice合作举办节庆舞台剧，邀请支持者和中心的家庭成员观赏。 此外，彩虹中心也希望将一次性的义工服务转化为长期参与。例如，通过“Good Life Befrienders”计划，鼓励义工在一年内至少参与10次活动，与一名残障青年建立友谊。 救世军也已在全年各个季度安排不同活动和交流环节，不再只把筹款和义工招募重点放在年底节庆期间。
 
 標籤：慈善组织、筹款活动、救世军、fund raising、charity
-
-
----
-### 我国资政第及淡马锡店屋 荣获亚太文化遗产保护奖
-
-*2026-12-23 12:51｜8world*
-
-摘要：我国资政第和淡马锡店屋获联合国教科文组织2026年度亚太地区文化遗产保护奖。
-
-资政第获杰出奖；这座19世纪80年代建筑是我国唯一保存至今的昔日四大潮州豪宅。
-
-淡马锡店屋获优异奖；项目保留四座百年建筑特色，并重新向公众开放作社企和社区交流平台。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_house_of_tan_yeok_nee_and_temasek_shophouse.jpg?w=800&ssl=1&quality=75"></div>
-
-坐落在槟榔路的资政第（图左）和位于乌节路的淡马锡店屋（图右）。（图：House of Tan Yeok Nee、CNA/Lan Yu）
-
-我国拥有超过140年历史的资政第（House of Tan Yeok Nee），以及由四座百年建筑改造而成的淡马锡店屋（Temasek Shophouse），荣获联合国教科文组织2026年度亚太地区文化遗产保护奖。
-
-联合国教科文组织昨天（22日）公布获奖名单，我国的资政第荣获杰出奖（Award of Distinction）；淡马锡店屋则获得优异奖（Award of Merit）。
-
-坐落在槟榔路的资政第，由潮州富商陈旭年于19世纪80年代兴建，是我国昔日四大潮州豪宅中唯一保存至今的建筑，1974年被列为国家古迹。评审团肯定修复团队对传统建筑装饰的精心修复，以及在传承建筑工艺方面所作出的贡献。
-
-位于乌节路的淡马锡店屋由四座百年建筑改造而成，经过扩建和修复后，于去年9月29日重新向公众开放，为社会企业和社区团体提供交流与合作的平台。
-
-评审团肯定有关项目以深入的历史研究为基础，保留四座建筑各自独特的建筑特色，并通过景观设计让建筑重新与史丹福水道连接，为慈善领域投资文化遗产保护树立良好典范。
-
-今年共有来自亚太地区13个国家的89个项目参选，七名国际评审根据对遗产场所的理解、修复技术成就，以及可持续性和影响力三大标准进行评选，最终选出十个获奖项目，分别来自新加坡、澳大利亚、中国、印度和伊朗。
-
-今年的最高荣誉卓越奖（Award of Excellence），由澳大利亚悉尼阿尔弗雷德街33号建筑保护项目夺得，该项目也获得可持续发展特别表彰。
-
-亚太地区文化遗产保护奖自2000年设立以来，旨在表彰个人、社区和机构在修复、保护及活化文化遗产方面所作出的贡献，并鼓励私人领域与公共部门携手保护文化遗产。
-
-標籤：新加坡、Singapore、联合国教科文组织、UNESCO、亚太地区文化遗产保护奖、资政第、House of Tan Yeok Nee、淡马锡店屋、Temasek Shophouse
 
 
 ---
@@ -690,7 +690,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/2026-12-23t062553z_2_lynxmpembm0du_rtroptp_4_philippines-politics.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-23t062553z_2_lynxmpembm0du_rtroptp_4_philippines-politics.jpg%3Fitok%3DEKDahuDI&q=75"></div>
 
 2026年12月21日，菲律宾总统小马可斯提名参议员维森特·索托填补前副总统莎拉·杜特尔特遭弹劾后留下的副总统空缺。（图：路透社）
 
@@ -722,7 +722,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_144346.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fscreenshot_2026-12-23_144346.png%3Fitok%3DD9rx8SGn&q=75"></div>
 
 快艇突然回头冲向香蕉船，酿一死二伤。（图：网络）
 
@@ -854,6 +854,14 @@
 
 安华之前曾表示，部分国阵正副部长已向国家元首苏丹依布拉欣表明愿意继续留在政府服务。消息人士不排除这些正副部长是在巫统最高理事会会议召开前作出上述表态。
 
+“如果他们是在最高理事会议召开之前作出的表态，那我就不清楚了。”
+
+BN Withdraws Support For Unity Government
+
+卡立诺丁：安华曾多次致电 建议委任他为副首相
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_172820.png%3Fitok%3DexJISGCG&q=75"></div>
+
 標籤：马国国阵退出团结政府、UMNO、巫统、resignation、辞职
 
 
@@ -892,119 +900,79 @@
 
 
 ---
-### 马国网媒：国家元首拒见国阵主席阿末扎希
+### 玻利维亚暴雨成灾 至少六人死亡 35名矿工受困
 
-*2026-12-22 21:18｜8world*
+*2026-12-23 15:48｜8world*
 
-摘要：消息人士称，马来西亚国家元首苏丹依布拉欣22日拒绝会见国阵兼巫统主席阿末扎希。
+摘要：厄尔尼诺引发玻利维亚暴雨成灾，造成至少6人死亡、60多人失踪。
 
-阿末扎希21日宣布撤回对团结政府支持，称首相安华未协商就计划撤换其副首相职务。
+拉巴斯以北马皮里镇一座金矿被河水灌入，35名矿工受困地下。
 
-安华说元首已同意阿末扎希辞职，并任命卡立诺丁接任；巫统随后决定退出联合政府。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_212146.png%3Fitok%3D1Sawjdm1&q=75"></div>
-
-马来西亚国家元首苏丹依布拉欣。（图：Facebook/Sultan Ibrahim Sultan Iskandar）
-
-消息人士透露，马来西亚国家元首苏丹依布拉欣拒绝国阵兼巫统主席阿末扎希的觐见请求。
-
-网媒“自由今日大马”（Free Malaysia Today）引述消息人士报道，国家元首苏丹依布拉欣今天（22日）早上拒绝会见阿末扎希，理由是阿末扎希违背了苏丹维护政治稳定和政府连续性的号召。
-
-根据消息人士的说法，国家元首今早拒绝了阿末扎希的会面请求，他原本希望向陛下解释当前的情况。
-
-阿末扎希昨天（21日）早上宣布撤回对团结政府的支持，并指责首相安华计划在未与党内领导层协商的情况下，撤换他的副首相职务。
-
-安华同天晚些时候指出，国家元首已同意阿末扎希辞去副首相职务，并任命巫统副主席卡立诺丁接任，同时保留包括国阵成员在内的部长和副部长。
-
-安华也指出，苏丹依布拉欣重申维护政治稳定和政府连续性的必要，并将人民的利益和福祉放在首位。
-
-可是，阿末扎希当晚宣布，巫统最高理事会一致同意退出联合政府，并拒绝所有内阁任命的决定。
-
-標籤：马国国阵退出团结政府
-
-
----
-### 元首已御准副首相更替 马政府：若巫统再质疑 形同忤逆君王
-
-*2026-12-22 19:29｜8world*
-
-摘要：马国通讯部长法米批评巫统在国家元首御准副首相更替后仍质疑任命，形同不尊重君王决定。
-
-内阁调整包括由莫哈末卡立诺丁取代阿末扎希出任副首相；安华指示现任部长继续履职。
-
-安华向国家元首汇报获126名国会议员支持；国阵撤回30席支持后，团结政府仍保有简单多数。
+矿工已爬到通风井高处待援；救援人员需专门机械设备展开营救。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F14%2Fscreenshot_2025-09-14_220931.jpg%3Fitok%3D6QRnF5Cl&q=75"></div><p align="center"><em>马来西亚通讯部长法米。（图：东方日报）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fscreenshot_2026-12-23_154740.png%3Fitok%3DRvoZK0xU&q=75"></div>
 
-马来西亚通讯部长兼团结政府发言人法米抨击巫统主席阿末扎希及党内领袖，在国家元首苏丹依布拉欣已御准副首相人事更替后，仍对有关任命提出质疑，认为此举形同不尊重君王的决定。《中国报》报道，法米今天（22日）出席雪兰莪媒体公司主办的论坛后受访，针对巫统及副主席莫哈末卡立诺丁拒绝接受副首相任命一事作出回应。他还以阿末扎希“吃了太多辣椒“揶揄对方反应过于激烈，并强调，既然国家元首已经御准有关安排，就不应继续质疑。针对外界指内阁改组是为了分化巫统，法米反问，既然人事调整已获得国家元首批准，巫统究竟想传达什么讯息。他指出，其中一项重要调整，就是由莫哈末卡立诺丁取代阿末扎希出任副首相。另一方面，法米透露，首相安华已指示现任部长继续履行职责，包括转任乡村及区域发展部长的赛夫丁。安华目前也兼任内政部长，并已针对内政部负责的事务，包括刑事罪案问题，作出多项指示。法米也说，安华已向国家元首汇报，在218名国会议员中获得126人支持，有关情况也已获得御准。阿末扎希日前宣布，国阵决定撤回对团结政府的支持，并表示对安华失去信心，同时要求所有国阵部长及副部长辞职。尽管国阵撤回旗下30名国会议员的支持，团结政府目前仍掌握126个国会议席，比取得简单多数所需的112席多出14席。
+玻利维亚马皮里镇暴雨成灾，35名矿工受困。（图：美联社）
 
-BN Withdraws Support For Unity Government
+受厄尔尼诺现象影响，导致玻利维亚暴雨成灾，造成至少六人死亡，60多人失踪，另外35名矿工受困。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fkhalid.jpg%3Fitok%3Dpggnipf2&q=75"></div><p align="center"><em>马来西亚国防部长卡立诺丁宣布辞职</em></p>
+《法新社》报道，受困矿工所在的金矿位于距离玻利维亚行政首都拉巴斯以北约320公里的马皮里镇。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_razlan_rafii.jpeg%3Fitok%3Djw1OkjBE&q=75"></div><p align="center"><em>传阿末扎希求见元首遭拒 前政治秘书否认</em></p>
+当地民防部门表示，救援人员正争分夺秒，设法营救受困矿工。
 
-消息：所有巫统正副部长均同意辞职 辞职信已呈交安华
+军方表示，事发时，矿工正在一座只有一个出入口的地下矿井作业，附近河流的河水涌入矿井，导致矿工受困。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_223937.png%3Fitok%3D2PQHQ_6p&q=75"></div>
+矿工已沿着通风井爬到矿井内的最高处，等待水位下降。救援人员需要专门的机械设备才能展开营救行动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_212146.png%3Fitok%3DcCKcjkEt&q=75"></div><p align="center"><em>马国网媒：国家元首拒见国阵主席阿末扎希</em></p>
+当局指出，厄尔尼诺现象尚未达到顶峰，但已在拉丁美洲多个地区引发极端天气，导致一些地区旱情加剧，另一些地区则发生致命洪灾。
 
-標籤：马国国阵退出团结政府、Fahmi Fadzil、法米、安华、Anwar
+標籤：厄尔尼诺、El Nino、玻利维亚、Bolivia
 
 
 ---
-### 巫统理事警告执意留任内阁者或被开除党籍 传阿末扎希扬言处分违令党员
+### 老板用AI写电邮派工作 员工抱怨：感觉被AI骚扰
 
-*2026-12-22 18:31｜8world*
+*2026-12-23 15:39｜8world*
 
-摘要：巫统最高理事洛曼警告，若巫统领袖继续留在安华内阁，将被开除党籍或交纪律委员会处理。
+摘要：越来越多管理人员用AI写报告、发信息、追踪进度，但员工反映因此收到更多冗长指示、工作量增加。
 
-巫统已决定撤回对政府支持；洛曼称党的决定必须遵守。
+法国调查显示，55%管理人员每周至少使用一次AI工具处理报告、数据分析和同事沟通。
 
-消息称阿末扎希早前在最高理事会议上也警告不服从者或被开除，卡立诺丁因此缺席22日新内阁宣誓。
+专家提醒，AI可协助生产和组织工作，但团队沟通不应只为省时间而交给AI，管理仍须以人为本。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F03%2Fimage.png%3Fitok%3D5V6KJY6s&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261204_ls_ai-tools-chatgpt.jpg%3Fitok%3DeOPgcEOp&q=75"></div><p align="center"><em>示意图。（图：Pexels）</em></p>
 
-消息人士表示阿末扎希疑似威胁开除不服从党员。（图：马新社）
+从撰写电邮、制作报告，到利用人工智能（AI）代理追踪工作进度，越来越多管理人员将AI融入日常管理。不过，老板利用AI节省时间的同时，却可能给员工带来更多工作和冗长的信息，甚至有员工直言，感觉自己正被老板的AI“骚扰”。
 
-马来西亚巫统最高理事洛曼警告，任何还想继续留在内阁的巫统领袖，都将面临开除党籍或被移交给党纪律委员会处理。这与早前有关巫统主席阿末扎希警告将开除不服从指示的党员的消息相呼应。
+法新社报道，法国一项调查显示，55%的管理人员每星期至少使用一次人工智能工具，处理撰写报告、分析数据和向同事发送信息等工作。
 
-《星洲日报》报道，洛曼今天（22日）指出，他相信在巫统决定撤回对政府的支持后，不会有任何党领袖继续在首相安华领导的政府中担任官职。
+一名曾在瑞士一家媒体担任社交媒体经理的女子表示，过去发现自己经常重复向员工传达相同信息，却没有达到效果，于是开始尝试利用生成式AI给予团队反馈，结果令她相当满意。
 
-他说，“如果他们想继续在安华的政府中当官，巫统将开除他们或将他们交由巫统纪律委员会处理。” 理由是，巫统是一个拥有党章的政党，党所作出的决定必须得到遵守。
+此外，大型科技企业高层也开始利用AI协助管理。Google首席执行官皮查伊（Sundar Pichai）利用AI代理追踪工作进度；Meta首席执行官扎克伯格据报尝试打造AI分身与员工互动；瑞典金融科技公司Klarna首席执行官西米亚特科夫斯基（Sebastian Siemiatkowski）则曾以AI虚拟分身发布季度业绩。
 
-这是巫统方面首个具名回应，但国阵兼巫统主席阿末扎希尚未亲自回应。
+不过，并非所有员工都欢迎老板利用AI管理团队。
 
-在这之前消息人士称，巫统主席阿末扎希在最高理事会议上警告不愿遵从党决定的党员可能被开除，导致原受委副首相的卡立诺丁缺席新内阁宣誓仪式。
+一名时尚初创公司的客户经理说，老板几乎所有工作成果都经过AI处理，就连发给员工的信息也不例外。同事之间甚至开玩笑称：“我们的老板就是ChatGPT。”
 
-根据中国报，网媒《The Scoop》引述消息人士称，巫统主席阿末扎希在昨天（21日）晚上的最高理事会议上，疑似威胁开除不愿退出团结政府或同意接受相关职务委任的党员党籍。
+她称老板利用AI生成过于复杂的Excel文件和晦涩难懂的简报，导致员工还得花时间修改和精简。
 
-卡立诺丁出席最高理事会议后，曾亲自觐见国家元首苏丹依布拉欣，解释自己无法出席宣誓仪式的原因。
+另一名在阿姆斯特丹科技初创公司工作的员工也表示，自从老板大量使用AI代理后，她不断收到由AI草拟的工作指示，工作量随之增加，让她感觉自己像是被“骚扰”。
 
-卡立诺丁缺席今天（22日）上午举行的新内阁部长宣誓仪式后，外界一度猜测他是否涉及对国家元首不敬的问题。不过，消息人士称，他已在前一晚出席最高理事会议后，曾亲自觐见国家元首，解释自己无法出席宣誓仪式的原因。
+法国国家数字科学与技术研究所（INRIA）社会学家弗格森（Yann Ferguson）指出，AI正改变管理人员的工作方式，尤其是负责管理大型团队的中层主管。
 
-消息人士也指出，卡立诺丁与苏丹依布拉欣相识多年，两人中学时期便是同学，而卡立诺丁过去也曾担任柔佛州务大臣，因此选择亲自向陛下解释。
+不过，AI生成的电邮可能过于冗长、缺乏人情味，甚至未能准确反映实际情况。他认为，人与人之间的沟通是管理工作的重要部分，不应单纯为了节省时间而交给AI。
 
-他也向陛下说明，若接受副首相职务，可能面对的政治后果。
+法国国立工艺学院管理与人力资源转型观察站主任德茹（Cécile Dejoux）则认为，管理人员可利用AI处理生产和组织工作，但在与团队互动时，必须以人为本。
 
-另一方面，一名不愿具名的巫统高级领袖强调，党员必须以政党利益为先，并遵从党主席的决定。
-
-他说，党员过去曾遵从阿末扎希参与组建团结政府的决定，如今也应按照主席的指示行事。
-
-標籤：马国国阵退出团结政府、阿末扎希、卡立诺丁
+標籤：职场、老板、boss、人工智能、Artificial Intelligence
 
 
 ---
@@ -1022,7 +990,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/afp_e39c7t4.jpg?w=800&ssl=1&quality=20"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fafp_e39c7t4.jpg%3Fitok%3Dsgdn8DPJ&q=15"></div>
 
 一辆巴士被泥石流冲走。（图：秘鲁内政部/ 法新社）
 
@@ -1050,7 +1018,7 @@ BN Withdraws Support For Unity Government
 
 *2026-12-23 15:19｜8world*
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_3.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fimage_3.png%3Fitok%3DCPLvXhAM&q=75"></div>
 
 马来西亚巫统（UMNO）霹雳州联委会据透露决定遵从党最高理事会指示，寻求解散霹雳州议会，重新举行选举争取人民委托。（图：星洲网）
 
@@ -1330,7 +1298,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_2.png?w=800&ssl=1&quality=75"></div><p align="center"><em>王先生的家。（图：红星新闻）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fimage_2.png%3Fitok%3DMYt1LXZQ&q=75"></div><p align="center"><em>王先生的家。（图：红星新闻）</em></p>
 
 中国湖南省一名70多岁独居老人，不幸在家中去世，遗体多日未处理产生的尸水渗漏至楼下住户家中，导致该住户家人受惊吓，家具也受损。
 
@@ -1380,11 +1348,13 @@ BN Withdraws Support For Unity Government
 
 香港壹传媒创办人黎智英传出入院治疗的消息后，美国呼吁香港当局基于人道理由，准许他假释。
 
-美国国务院发言人表示，黎智英和他的家人已经承受足够的痛苦，敦促当局基于人道理由让他假释。
+对此，中国外交部表示，反对外部势力借黎智英案抹黑炒作。
 
 《法新社》引述消息人士的话说，黎智英被送入香港玛丽医院。香港《星岛日报》则引述匿名消息人士报道，一名囚犯因肝脏发炎入院，目前情况稳定，但报道没有确认这名囚犯是否就是黎智英。
 
-香港惩教署则以保护个人隐私为由，拒绝透露黎智英的下落和健康状况。当局表示，所有惩教设施都有医护人员全天候驻守，必要时会安排囚犯到公立医院接受治疗。
+美国国务院发言人表示，黎智英和他的家人已经承受足够的痛苦，敦促当局基于人道理由让他假释。
+
+《新城广播》报道，中国外交部发言人郭嘉昆在例行记者会上，没有证实黎智英住院，但指出，香港特区政府对所有在囚人员一视同仁，严格按照法律规定，确保羁押环境安全、人道和健康，并提供适当和及时的医疗照顾。
 
 79岁的黎智英今年2月因涉及勾结外国势力和发布煽动刊物，被判坐牢20年，是香港国安法实施以来最重的刑罚。
 
@@ -1474,7 +1444,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/photo-2026-12-20-07-25-39.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>柔佛榴梿果园。（图：韩新根）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fphoto-2026-12-20-07-25-39.jpg%3Fitok%3DdujcC2hu&q=70"></div><p align="center"><em>柔佛榴梿果园。（图：韩新根）</em></p>
 
 中国今年头九个月从马来西亚进口的新鲜榴梿数量激增3.3倍，但仍供不应求。中国新任驻马大使姚文呼吁马国增产，并扩大对华出口，以满足需求。
 
@@ -1697,3 +1667,29 @@ BN Withdraws Support For Unity Government
 消息公布后，之前已受晶片出口管制法案打击的英伟达股价一度大幅下挫，随后收复部分失地，闭市时下跌4.6%。
 
 標籤：黄仁勋、Jensen Huang、英伟达、NVIDIA、S&P Global、标普全球、信用评级
+
+
+---
+### 美股结束四连涨 华尔街三大股指全面下滑
+
+*2026-12-23 06:44｜8world*
+
+美国华尔街股市在连涨四天后下滑。道琼斯工商指数下跌19点，报4万9781点；标准与普尔500指数跌31点，报7318点；反映科技股走势的纳斯达克指数下滑271点，报2万4746点。交易员说，美国众议院通过晶片出口管制法案，令市场重燃对人工智能相关贸易的担忧，导致半导体类股承压，导致股市下滑。
+
+摘要：美国华尔街股市连涨4天后回落。
+
+道琼斯指数跌19点，标普500指数跌31点，纳斯达克指数跌271点。
+
+交易员说，美国众议院通过晶片出口管制法案，重燃AI相关贸易担忧，半导体股承压。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F06%2F14%2F063_1401745675.jpg%3Fitok%3DTqxIYBje&q=75"></div><p align="center"><em>示意图。（图：法新社）</em></p>
+
+道琼斯工商指数下跌19点，报4万9781点；标准与普尔500指数跌31点，报7318点；反映科技股走势的纳斯达克指数下滑271点，报2万4746点。
+
+交易员说，美国众议院通过晶片出口管制法案，令市场重燃对人工智能相关贸易的担忧，导致半导体类股承压，导致股市下滑。
+
+標籤：华尔街股市、道琼斯工商指数、标准与普尔500指数、纳斯达克指数、美国

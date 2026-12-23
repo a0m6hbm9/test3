@@ -1,3 +1,27 @@
+### https://youtu.be/tGG5XU5qd9c?si=22UQC89fOcMDMVjP
+
+*2026-12-23 10:59｜Cofacts 真的假的（社群查核資料）*
+
+https://youtu.be/tGG5XU5qd9c?si=22UQC89fOcMDMVjP
+
+
+---
+### https://www.facebook.com/share/r/1FyNdFC7De/
+
+*2026-12-23 10:54｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/1FyNdFC7De/
+
+
+---
+### https://www.facebook.com/share/v/1CgLpiJVg4/
+
+*2026-12-23 10:10｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/v/1CgLpiJVg4/
+
+
+---
 ### https://www.facebook.com/share/r/1CpagXA3vP/
 
 *2026-12-23 09:09｜Cofacts 真的假的（社群查核資料）*
@@ -911,97 +935,3 @@ https://allnewsspotter.com/ak-twzh-1b2c0d32512c4a4199fd6f946c289b73-950da584?cam
 *2026-12-23 00:05｜Cofacts 真的假的（社群查核資料）*
 
 https://www.youtube.com/shorts/ta21JyRswaE?is=mmERY1DOdxYAGBg-
-
-
----
-### https://www.facebook.com/share/r/1AKLEjrDw9/?mibextid=wwXIfr
-
-*2026-12-23 00:05｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/1AKLEjrDw9/?mibextid=wwXIfr
-
-
----
-### sodapowder2810小時
-
-*2026-12-22 23:44｜Cofacts 真的假的（社群查核資料）*
-
-sodapowder2810小時
-
-追蹤
-
-台灣女性一生中面臨的荒謬法律
-
-獨身
-
-·16歲性自主但事後避孕藥需滿18歲才可由本人購買,
-
-且需在藥師面前服用
-
-·未婚不能結紮
-
-·凍卵需要婚後由異性伴侶同意才能使用(單身、同性
-
-無法)
-
-·精子銀行的精子是20-50歲,隨機盲配
-
-已婚(異性戀婚)
-
-·墮胎需伴侶同意,若沒有取得同意會犯墮胎罪
-
-·結紮需伴侶同意
-
-·但男性結紮後復通「不需」伴侶同意
-
-·媳婦不能繼承公婆的遺產,但如果同住的話有撫養責
-
-任
-
-·生產事故救濟金:產婦死亡最高 400 萬元
-
-13K
-
-434
-
-趨勢話題 衛福部研議事後避孕藥雙軌制·2千則貼文>
-
-
----
-### 各位同學大家好！
-
-*2026-12-22 23:44｜Cofacts 真的假的（社群查核資料）*
-
-各位同學大家好！
-
-本人蘇麗華
-
-昨日遭逢詐騙
-
-視訊11個小時
-
-因此
-
-臉型、聲紋
-
-已經被複製了
-
-詐騙集團不知道
-
-會利用AI
-
-編出什麼樣的劇情行騙
-
-從今爾後
-
-凡是本人的私訊
-
-全是請君入甕的詐騙
-
-特此
-
-聲明
-
-告知
-
-謝謝大家！

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.ipcf.org.tw/</id>
   <title>原視新聞網 TITV News（財團法人原住民族文化事業基金會）</title>
-  <updated>2026-12-23T04:41:00+00:00</updated>
+  <updated>2026-12-23T11:02:00+00:00</updated>
   <author>
     <name>原視新聞網 TITV News（財團法人原住民族文化事業基金會）</name>
   </author>
@@ -10,6 +10,36 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.ipcf.org.tw.ico</icon>
   <subtitle>原視新聞網 TITV News（財團法人原住民族文化事業基金會） 自動轉載 ─ 授權：版權屬原住民族文化事業基金會（財團法人原住民族文化事業基金會）及公眾</subtitle>
+  <entry>
+    <id>https://news.ipcf.org.tw/218354</id>
+    <title>傳領排除私有地未修法 原民會預算遭凍5百萬</title>
+    <updated>2026-12-23T11:02:00+00:00</updated>
+    <author>
+      <name>黃聖逸/數位編輯</name>
+    </author>
+    <content type="html"><![CDATA[<p>立法院12/23審查原民會預算，針對土地相關業務，遭到立法委員凍結500萬元。主要是因為前陣子司法判決，認定傳統領域不包含私有地的相關辦法違法不適用，不過原民會遲遲沒有做出修法或是相應行動。立委呼籲原民會提出相關進度報告，才能將這500萬元解凍。
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftitv-images.tellustek.com%2F2026%2F12%2F%E5%82%B3%E9%A0%98%E6%8E%92%E9%99%A4%E7%A7%81%E6%9C%89%E5%9C%B0%E6%9C%AA%E4%BF%AE%E6%B3%95-%E5%8E%9F%E6%B0%91%E6%9C%83%E9%A0%90%E7%AE%97%E9%81%AD%E5%87%8D5%E7%99%BE%E8%90%AC.jpg&q=75"/>
+</p>
+<p>無黨籍立法委員 Ciwas Ali（高金素梅）：「最高行政法院已經指出，把傳統領域限於公有土地違法，它是還有私人土地的，所以我還是要講，難道我們每一次族人，碰到每一次的開發案，都要打一場官司嗎？」
+</p>
+<p>《原住民族土地或部落範圍土地劃設辦法》是否修正？受到關注。原民立委以司法判決，要求原民會持續透過法律保障原民土地權益，也為此凍結原民會土地相關預算500萬元，盼原民會加速進展。
+</p>
+<p>國民黨立法委員 Sra Kacaw（鄭天財）：「法律都授權給你們了，不要把這個責任推給，我講推喔，不要推給行政院，這是原民會的權責，這是原基法授權原民會的權責。」
+</p>
+<p>原民會主委 Ljaucu Zingrur（曾智勇）VS. 無黨籍立法委員 Ciwas Ali（高金素梅）：「委員是不是三個月內，我們提出書面報告好不好？書面報告，還有進度當然就是包括進度，我們等很久了。」
+</p>
+<p>氣氛尷尬，因為大家真的想知道進度卡在哪？最終原民會將在三個月內，提供土海法、劃設辦法等進度報告。此外關於原保地興建住宅部分，因為國土計畫法後延而受到衝擊。立委伍麗華也盼，原民會做出具體執行承諾。
+</p>
+<p>民進黨立法委員 Saidhai Tahovecahe（伍麗華）：「我就是希望原民會一定要做到，第一個簡化申請程序跟應備文件，第二個要提供專業技術輔導，跟研議相關費用的補助，第三個建立跨機關單一服務窗口，減少族人往返奔波，第四個會同農業部內政部，檢討特農地區原保地的住宅興建限制。」
+</p>
+<p>即使前陣子有新竹縣府針對地方專案執行，但全國原保地申請建地成功案，伍麗華指出二十多年來，平均一年僅七件。因此也納入凍結案中，盼原民會持續協助族人。
+</p>]]></content>
+    <link href="https://news.ipcf.org.tw/218354"/>
+    <summary>立法院12/23審查原民會預算，針對土地相關業務，遭到立法委員凍結500萬元。主要是因為前陣子司法判決，認定傳統領域不包含私有地的相關辦法違法不適用，不過原民會遲遲沒有做出修法或是相應行動。立委呼籲原民會提出相關進度報告，才能將這500萬元解凍。</summary>
+    <category term="立法院"/>
+    <published>2026-12-23T11:02:00+00:00</published>
+  </entry>
   <entry>
     <id>https://news.ipcf.org.tw/218141</id>
     <title>撒奇萊雅青年尋根 紀錄片台北放映談收穫</title>
@@ -49,13 +79,13 @@
   <entry>
     <id>https://news.ipcf.org.tw/218267</id>
     <title>JHBL國乙預賽 大溪國中擊敗陽明挺進8強</title>
-    <updated>2026-12-23T09:22:33.474507+00:00</updated>
+    <updated>2026-12-23T11:12:41.243211+00:00</updated>
     <author>
       <name>王景涵/數位編輯</name>
     </author>
     <content type="html"><![CDATA[<p>115學年度國中籃球乙級聯賽桃園市預賽火熱開打！以泰雅族小將為主力的大溪國中野猴籃球隊，展現強大進攻火力，終場以71比32大勝楊明國中，順利挺進八強賽事。
 </p>
-<p align="center"><img loading="lazy" src="https://i0.wp.com/titv-images.tellustek.com/2026/12/JHBL國乙預賽-大溪國中擊敗陽明挺進8強.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftitv-images.tellustek.com%2F2026%2F12%2FJHBL%E5%9C%8B%E4%B9%99%E9%A0%90%E8%B3%BD-%E5%A4%A7%E6%BA%AA%E5%9C%8B%E4%B8%AD%E6%93%8A%E6%95%97%E9%99%BD%E6%98%8E%E6%8C%BA%E9%80%B28%E5%BC%B7.jpg&q=75"/>
 </p>
 <p>開賽積極進攻，大溪國中迅速掌握比賽節奏，第一節就取得14比6領先，並且每節持續擴大比分，最終以71比32擊敗楊明國中。115學年度國民中學籃球乙級聯賽持續進行，大溪國中拿下這一勝後，也順利晉級桃園市預賽八強。
 </p>
@@ -3004,35 +3034,5 @@
     <category term="交通"/>
     <category term="原鄉"/>
     <published>2026-12-15T11:08:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://news.ipcf.org.tw/217515</id>
-    <title>刑事局推防詐微電影 常見騙術搬上大銀幕</title>
-    <updated>2026-12-23T06:58:23.156899+00:00</updated>
-    <author>
-      <name>黃聖逸/數位編輯</name>
-    </author>
-    <content type="html"><![CDATA[<p>內政部警政署刑事局12/11推出了三部防詐微電影，改編自常見的詐騙手法，邀請演員鄭人碩、于子育領銜主演，希望透過戲劇情境讓民眾提高警覺、守住荷包。
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FXzEySJv6lJo%2Fhqdefault.jpg&q=75"/>
-</p>
-<p>刑事局12/11舉辦全新防詐騙影展首映會，打破過去政令宣導形式，將假交友投資、假檢警與二次詐騙手法，分別改編為愛情、諜報與科幻駭客題材短片。
-</p>
-<p>內政部警政署刑事局長 邱紹洲：「用這樣子的一個，經典的電影當做背景，非常地吸睛，等於一開始的時候，你就會被它吸引住，那才有下面的宣導可言。」
-</p>
-<p>其中愛情題材短片描繪詐騙集團利用陪伴需求設下感情與投資陷阱，由鄭人碩、于子育共同演出，兩位演員也親臨首映現場，分享詮釋角色時的觀察與防詐提醒。
-</p>
-<p>刑事局防詐騙推廣大使 于子育：「希望藉由我們這麼唯美，這麼有感覺的這個詐騙的宣導，讓更多人醒過來，不要被這個所迷惑了。」
-</p>
-<p>除了感情陷阱，另外兩部短片也分別還原假檢警製造恐懼施壓，以及受害者急於追回損失卻落入二次詐騙的套路，提醒民眾遇到可疑狀況務必冷靜查證。
-</p>
-<p>內政部長 劉世芳：「兩年來我們收到的，1720萬通的這樣子的，詐騙電話的報案，所以各位可以想像我們，其實是布下了很多的天羅地網，希望能夠把台灣風行的，詐騙的犯罪希望能夠消弭於無形。」
-</p>
-<p>透過影視敘事拆解話術，盼讓防詐觀念更貼近日常，減少民眾落入圈套的風險，同時提醒民眾，遇到疑慮莫急莫荒，立即撥打165反詐騙專線查證。
-</p>]]></content>
-    <link href="https://news.ipcf.org.tw/217515"/>
-    <summary>內政部警政署刑事局12/11推出了三部防詐微電影，改編自常見的詐騙手法，邀請演員鄭人碩、于子育領銜主演，希望透過戲劇情境讓民眾提高警覺、守住荷包。</summary>
-    <category term="社會"/>
-    <published>2026-12-15T11:06:00+00:00</published>
   </entry>
 </feed>

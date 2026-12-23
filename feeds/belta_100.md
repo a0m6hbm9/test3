@@ -1,48 +1,486 @@
-### 共和国院专家委员会审议反腐败法案
+### 正畸医生详解：牙套与隐形矫治器该如何选择
 
-*2026-12-23 12:43*
+*2026-12-23 14:00｜更新：2026-12-23 14:00*
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1798019178_50506_big.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 10</em></p>
+Wednesday, 23 December 2026
 
-白通社明斯克12月23日电 白通社报道。共和国院专家委员会审议了“关于修改反腐败问题相关法律的法律”草案。
+正畸医生详解：牙套与隐形矫治器该如何选择
 
-该法案旨在确保对公职人员财产状况的有效监督，打击其非法致富。拟对“反腐败法”和“关于白俄罗斯国民会议众议院议员、共和国院议员地位的法律”进行修改。
+雷任科夫：如果我们把所有孩子都当作自己的孩子，他们一切都会顺利
 
-共和国院主席娜塔莉亚·科恰诺娃在专家委员会会议上表示：“今天我们必须审议一个非常重要的问题。白俄罗斯总统亚历山大·卢卡申科责成再次详细研究这一问题，进行审议并汇报。”
+“公开言论需要承担责任”：什韦德谈名誉和尊严司法保护的意义
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/NPET3713_result.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 11</em></p>
+最高法院介绍全白俄罗斯人民大会选举的新法官
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/NPET3120_result.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 12</em></p>
+卢卡申科签署与“白俄罗斯妇女年”相关的赦免法
 
-专家委员会将根据审议结果拟定有关修改和补充反腐败立法的建议。
+白俄罗斯选手列基什获得俄罗斯击剑重剑杯铜牌
 
-正如总检察长德米特里·戈拉10月7日在众议院和共和国院联席会议上所指出的，目前正在众议院倡议下修改收入和财产申报规则。正在研究取消年度申报的问题。取而代之的是，授权国家机关将对国家公职人员的财产状况进行监测。
+莫吉廖夫女居民谈全白俄罗斯人民大会直播：安全与秩序让生活更有吸引力
 
-订阅我们：
+波兰恢复经与白俄罗斯边境“库兹尼察-别洛斯托茨卡亚”口岸通行卡车和客车
+
+俄白联盟国家最高国务委员会会议计划于1月26日举行
+
+拉奇科夫：白俄罗斯议员支持古巴人民自主选择发展道路
+
+文化部：哪些国家和城市的剧目来白俄罗斯演出，白俄罗斯剧团又去哪里巡演
+
+尼日利亚首家公司获准参与白俄罗斯通用商品交易所交易
+
+科恰诺娃：议会间委员会会议强调与全体古巴人民的政治团结
+
+“世界在求合作，我们却陷在冲突里“卢卡申科谈为何尽快实现和平很重要
+
+雷任科夫：扩大伙伴关系将加强欧亚经济联盟在国际舞台上的作用
+
+圣彼得堡欧亚经济联盟峰会通过16项决定及四国关于亚美尼亚的声明
+
+谢尔盖延科谈与古巴议员合作：重要的是将政治信任转化为具体成果
+
+卢卡申科：不能没有欧洲参与就讨论欧洲安全
+
+卢卡申科谈帕希尼扬在圣彼得堡峰会上的意外指责：“我们从未与亚美尼亚交战”
+
+卢卡申科谈欧亚经济联盟领导人关于亚美尼亚公投期限的决定
+
+卢卡申科表示，如果不考虑白俄罗斯的利益，就无法保障俄罗斯的安全
+
+卢卡申科谈尽快缔结乌克兰和平的条件： “问题全在乌克兰总统”
+
+卢卡申科确认白俄罗斯愿继续协助俄罗斯与乌克兰交换战俘
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798022919_50509_big.jpg&q=75"></div>
+
+白通社明斯克12月23日电 白通社报道，牙套和隐形矫治器哪个更好？正畸医生、教授、医学博士尤利娅·杰尼索娃在白通社《主题·健康》项目中解释了两者的区别，以及为何在复杂病例中选择金属牙套。
+
+问：正畸学发展迅速。现在有哪些矫正方式？
+
+答：近10年来，我们的手段丰富了很多，包括数字方法、隐形矫治器系统、能在短时间内取得良好效果的牙套、微种植钉。托槽板仍适用于特定类别患者。人工智能开始辅助诊断和治疗规划。
+
+当然，还有正畸后治疗中的细胞技术。这是我们的白俄罗斯研发成果。从脂肪组织中提取患者干细胞，一个月后经过处理、分化为将修复骨骼和牙龈的细胞。进行手术干预，将药物植入内部，一段时间后我们获得周围组织状态的长期改善。
+
+问：今天有哪些类型的牙套系统，除了美观和价格外还有什么区别？
+
+答：移动牙齿的黄金标准是金属牙套和自锁牙套。它们能最有效地利用每位具体患者每颗具体牙齿的牙套系统全部参数。
+
+如果患者有美观需求，可以考虑陶瓷牙套、蓝宝石牙套。但在最复杂病例中，我们仍引导患者安装金属牙套，因为美观牙套可能无法完成任务。
+
+还有舌侧牙套，安装在牙齿内表面。相应地，它们看不见，但可能影响说话，给患者带来不适。同时矫正时间更长，舌侧牙套价格相当高。
+
+如果病例不复杂，现在我们转向隐形矫治器。该系统效果也不错。
+
+问：隐形矫治器不是牙套的完全替代品，不是100%的替代方案？
+
+答：隐形矫治器目前还达不到牙套系统的效果，尤其是需要改变咬合、有复杂颌面问题时。这里当然最好使用牙套系统。为什么？因为戴牙套时我们可以在三维空间改变牙根位置，可以比隐形矫治器更大程度地扩弓。最重要的是，牙套正畸治疗效果更高质量，因为隐形矫治器是覆盖咬合面的牙套，因此存在误差。
+
+答：这个问题当然很尖锐，因为24小时中需要戴20至22小时。同时口腔卫生受影响，不像戴牙套那样每天两次，而是需要持续注意。此外，由于牙套厚度，说话会略有失真。
+
+问：不管谁怎么说，隐形矫治器还是看得见？
+
+答：是的，看得出来。但我不认为现在需要隐瞒你想变健康这件事。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798020429_50508_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798018051_50505_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798019178_50506_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798016088_50504_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798010562_50501_medium.jpg&q=1"></div>
+
+noindex /noindex /noindex
+
+卢卡申科指出世界对欧亚经济联盟的兴趣在增长
+
+卢卡申科在欧亚经济联盟峰会上以外交方式回应帕希尼扬的指责
+
+卢卡申科：经济稳定发展与民众生活舒适度很大程度上取决于能源工作者
+
+普京：欧亚经济联盟已成为多极世界中具备自主能力的独立中心
+
+卢卡申科落实全白俄罗斯人民大会人事决定，免除奥莉加·丘普里斯和七名法官原职务
+
+已设立“白俄罗斯民警110周年”纪念奖章
+
+太空与法律普及：普京提议在独联体把 2027 年同时定为 “开放太空时代 70 周年年”
+
+"我们的总统"一书英文版推介会在布达佩斯举行
+
+总统咨文是行动指南：白俄罗斯代表院审议2027年上半年工作计划
+
+涅韦罗夫斯基：强力部门必须准备好捍卫白俄罗斯主权和边界
+
+波兰将恢复通过白波边境“库兹尼察-比亚沃斯托茨卡”检查站放行货车和大巴
 
 
 ---
-### 最高法院介绍全白俄罗斯人民大会选举的新法官
+### 雷任科夫：如果我们把所有孩子都当作自己的孩子，他们一切都会顺利
 
-*2026-12-23 12:14*
+*2026-12-23 13:29*
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1798016088_50504_big.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 8</em></p>
+Wednesday, 23 December 2026
 
-白通社明斯克12月23日电 白通社报道。全白俄罗斯人民大会选举的法官在白俄罗斯最高法院亮相。
+雷任科夫：如果我们把所有孩子都当作自己的孩子，他们一切都会顺利
 
-根据全白俄罗斯人民大会2026年12月18日决定，当选最高法院法官的有：戈梅利州经济法院法官塔季扬娜·巴特拉科娃、明斯克州法院法官叶莲娜·古里耶娃、莫吉廖夫州法院法官维奥莱塔·扎克热夫斯卡娅、布列斯特州法院法官薇拉·马尔金娜、布列斯特市列宁区法院院长拉丽萨·纳扎连科、明斯克市法院法官娜塔莉亚·佩金娜、明斯克州法院法官维亚切斯拉夫·图列伊科。
+“公开言论需要承担责任”：什韦德谈名誉和尊严司法保护的意义
 
-最高法院院长安德烈·什韦德指出，在最高法院工作责任重大，并祝愿法官们取得成功。
+最高法院介绍全白俄罗斯人民大会选举的新法官
 
-订阅我们：
+卢卡申科签署与“白俄罗斯妇女年”相关的赦免法
+
+白俄罗斯选手列基什获得俄罗斯击剑重剑杯铜牌
+
+莫吉廖夫女居民谈全白俄罗斯人民大会直播：安全与秩序让生活更有吸引力
+
+波兰恢复经与白俄罗斯边境“库兹尼察-别洛斯托茨卡亚”口岸通行卡车和客车
+
+俄白联盟国家最高国务委员会会议计划于1月26日举行
+
+拉奇科夫：白俄罗斯议员支持古巴人民自主选择发展道路
+
+文化部：哪些国家和城市的剧目来白俄罗斯演出，白俄罗斯剧团又去哪里巡演
+
+尼日利亚首家公司获准参与白俄罗斯通用商品交易所交易
+
+科恰诺娃：议会间委员会会议强调与全体古巴人民的政治团结
+
+“世界在求合作，我们却陷在冲突里“卢卡申科谈为何尽快实现和平很重要
+
+雷任科夫：扩大伙伴关系将加强欧亚经济联盟在国际舞台上的作用
+
+圣彼得堡欧亚经济联盟峰会通过16项决定及四国关于亚美尼亚的声明
+
+谢尔盖延科谈与古巴议员合作：重要的是将政治信任转化为具体成果
+
+卢卡申科：不能没有欧洲参与就讨论欧洲安全
+
+卢卡申科谈帕希尼扬在圣彼得堡峰会上的意外指责：“我们从未与亚美尼亚交战”
+
+卢卡申科谈欧亚经济联盟领导人关于亚美尼亚公投期限的决定
+
+卢卡申科表示，如果不考虑白俄罗斯的利益，就无法保障俄罗斯的安全
+
+卢卡申科谈尽快缔结乌克兰和平的条件： “问题全在乌克兰总统”
+
+卢卡申科确认白俄罗斯愿继续协助俄罗斯与乌克兰交换战俘
+
+卢卡申科指出世界对欧亚经济联盟的兴趣在增长
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798020429_50508_big.jpg&q=75"></div>
+
+白通社明斯克12月23日电 白通社报道。白俄罗斯外交部长马克西姆·雷任科夫与妻子娜塔莉亚·雷任科娃在“我们的孩子”行动框架内，向明斯克莫斯科区社会教育中心的孩子们祝贺即将到来的节日。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMGUK3562_result-1.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMGUK2757_result-1.jpg&q=75"></div>
+
+该中心于2007年开设，一年后外交部开始对该机构进行帮扶。目前中心住着20名因各种原因陷入困境的儿童。之后其中一些孩子会回家，另一些则会被安置到替代家庭中抚养。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMGUK3698_result-1.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FMGUK2336_result-1.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798018051_50505_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798019178_50506_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798016088_50504_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798010562_50501_medium.jpg&q=1"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798005260_50495_medium.jpg&q=75"></div>
+
+noindex /noindex /noindex
+
+卢卡申科在欧亚经济联盟峰会上以外交方式回应帕希尼扬的指责
+
+卢卡申科：经济稳定发展与民众生活舒适度很大程度上取决于能源工作者
+
+普京：欧亚经济联盟已成为多极世界中具备自主能力的独立中心
+
+卢卡申科落实全白俄罗斯人民大会人事决定，免除奥莉加·丘普里斯和七名法官原职务
+
+已设立“白俄罗斯民警110周年”纪念奖章
+
+太空与法律普及：普京提议在独联体把 2027 年同时定为 “开放太空时代 70 周年年”
+
+"我们的总统"一书英文版推介会在布达佩斯举行
+
+总统咨文是行动指南：白俄罗斯代表院审议2027年上半年工作计划
+
+涅韦罗夫斯基：强力部门必须准备好捍卫白俄罗斯主权和边界
+
+波兰将恢复通过白波边境“库兹尼察-比亚沃斯托茨卡”检查站放行货车和大巴
+
+
+---
+### 政府批准2027年农业生产者补贴标准
+
+*2026-12-23 13:16*
+
+Wednesday, 23 December 2026
+
+“公开言论需要承担责任”：什韦德谈名誉和尊严司法保护的意义
+
+最高法院介绍全白俄罗斯人民大会选举的新法官
+
+卢卡申科签署与“白俄罗斯妇女年”相关的赦免法
+
+白俄罗斯选手列基什获得俄罗斯击剑重剑杯铜牌
+
+莫吉廖夫女居民谈全白俄罗斯人民大会直播：安全与秩序让生活更有吸引力
+
+波兰恢复经与白俄罗斯边境“库兹尼察-别洛斯托茨卡亚”口岸通行卡车和客车
+
+俄白联盟国家最高国务委员会会议计划于1月26日举行
+
+拉奇科夫：白俄罗斯议员支持古巴人民自主选择发展道路
+
+文化部：哪些国家和城市的剧目来白俄罗斯演出，白俄罗斯剧团又去哪里巡演
+
+尼日利亚首家公司获准参与白俄罗斯通用商品交易所交易
+
+科恰诺娃：议会间委员会会议强调与全体古巴人民的政治团结
+
+“世界在求合作，我们却陷在冲突里“卢卡申科谈为何尽快实现和平很重要
+
+雷任科夫：扩大伙伴关系将加强欧亚经济联盟在国际舞台上的作用
+
+圣彼得堡欧亚经济联盟峰会通过16项决定及四国关于亚美尼亚的声明
+
+谢尔盖延科谈与古巴议员合作：重要的是将政治信任转化为具体成果
+
+卢卡申科：不能没有欧洲参与就讨论欧洲安全
+
+卢卡申科谈帕希尼扬在圣彼得堡峰会上的意外指责：“我们从未与亚美尼亚交战”
+
+卢卡申科谈欧亚经济联盟领导人关于亚美尼亚公投期限的决定
+
+卢卡申科表示，如果不考虑白俄罗斯的利益，就无法保障俄罗斯的安全
+
+卢卡申科谈尽快缔结乌克兰和平的条件： “问题全在乌克兰总统”
+
+卢卡申科确认白俄罗斯愿继续协助俄罗斯与乌克兰交换战俘
+
+卢卡申科指出世界对欧亚经济联盟的兴趣在增长
+
+国际击剑联合会因不允许白俄罗斯人和俄罗斯人参赛而将一系列赛事移出欧盟
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1798019935_50507_big.jpg&q=75"></div>
+
+白通社明斯克12月23日电 白通社从政府新闻处获悉。白俄罗斯总理亚历山大·图尔钦签署了部长会议"关于对已销售和（或）送交加工（处理）的农产品单位给予补贴形式的支付"的决议。
+
+2026年，补贴支付给以下产品种类：牛奶（所有等级）、肉用牛和肉奶用幼牛、绵羊及其羊毛、黍、大麦、荞麦以及长纤维亚麻原茎。
+
+决议规定，2027年将对被评为“超级”“优等”“特级”和“优秀”等级的奶用和肉用幼牛实行差别化补贴，以鼓励高效肉牛养殖；同时取消对一级品牛奶的补贴支付，以鼓励高质量产品的生产。其余产品种类的支付清单和标准保持不变。
+
+为补偿在农业生产不利地区从事农产品生产的法人的较高成本，规定可按提高1%至10%的标准支付补贴，相关地区清单由2025年1月14日第19号部长会议决议批准。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1798015586_50502_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1798010421_50500_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797944276_50474_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797944914_50476_medium.jpg&q=75"></div>
+
+中国到2028年将制定至少100项人形机器人标准
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797933778_50468_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797872558_50458_medium.jpg&q=75"></div>
+
+白俄罗斯将为首批沙特旅游运营商安排考察线路
+
+noindex /noindex /noindex
+
+卢卡申科在欧亚经济联盟峰会上以外交方式回应帕希尼扬的指责
+
+卢卡申科：经济稳定发展与民众生活舒适度很大程度上取决于能源工作者
+
+普京：欧亚经济联盟已成为多极世界中具备自主能力的独立中心
+
+卢卡申科落实全白俄罗斯人民大会人事决定，免除奥莉加·丘普里斯和七名法官原职务
+
+已设立“白俄罗斯民警110周年”纪念奖章
+
+太空与法律普及：普京提议在独联体把 2027 年同时定为 “开放太空时代 70 周年年”
+
+"我们的总统"一书英文版推介会在布达佩斯举行
+
+总统咨文是行动指南：白俄罗斯代表院审议2027年上半年工作计划
+
+涅韦罗夫斯基：强力部门必须准备好捍卫白俄罗斯主权和边界
+
+波兰将恢复通过白波边境“库兹尼察-比亚沃斯托茨卡”检查站放行货车和大巴
+
+
+---
+### “公开言论需要承担责任”：什韦德谈名誉和尊严司法保护的意义
+
+*2026-12-23 12:56*
+
+Wednesday, 23 December 2026
+
+“公开言论需要承担责任”：什韦德谈名誉和尊严司法保护的意义
+
+最高法院介绍全白俄罗斯人民大会选举的新法官
+
+卢卡申科签署与“白俄罗斯妇女年”相关的赦免法
+
+白俄罗斯选手列基什获得俄罗斯击剑重剑杯铜牌
+
+莫吉廖夫女居民谈全白俄罗斯人民大会直播：安全与秩序让生活更有吸引力
+
+波兰恢复经与白俄罗斯边境“库兹尼察-别洛斯托茨卡亚”口岸通行卡车和客车
+
+俄白联盟国家最高国务委员会会议计划于1月26日举行
+
+拉奇科夫：白俄罗斯议员支持古巴人民自主选择发展道路
+
+文化部：哪些国家和城市的剧目来白俄罗斯演出，白俄罗斯剧团又去哪里巡演
+
+尼日利亚首家公司获准参与白俄罗斯通用商品交易所交易
+
+科恰诺娃：议会间委员会会议强调与全体古巴人民的政治团结
+
+“世界在求合作，我们却陷在冲突里“卢卡申科谈为何尽快实现和平很重要
+
+雷任科夫：扩大伙伴关系将加强欧亚经济联盟在国际舞台上的作用
+
+圣彼得堡欧亚经济联盟峰会通过16项决定及四国关于亚美尼亚的声明
+
+谢尔盖延科谈与古巴议员合作：重要的是将政治信任转化为具体成果
+
+卢卡申科：不能没有欧洲参与就讨论欧洲安全
+
+卢卡申科谈帕希尼扬在圣彼得堡峰会上的意外指责：“我们从未与亚美尼亚交战”
+
+卢卡申科谈欧亚经济联盟领导人关于亚美尼亚公投期限的决定
+
+卢卡申科表示，如果不考虑白俄罗斯的利益，就无法保障俄罗斯的安全
+
+卢卡申科谈尽快缔结乌克兰和平的条件： “问题全在乌克兰总统”
+
+卢卡申科确认白俄罗斯愿继续协助俄罗斯与乌克兰交换战俘
+
+卢卡申科指出世界对欧亚经济联盟的兴趣在增长
+
+国际击剑联合会因不允许白俄罗斯人和俄罗斯人参赛而将一系列赛事移出欧盟
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798018051_50505_big.jpg&q=75"></div>
+
+白通社明斯克12月23日电 白通社报道。关于保护名誉、尊严和商业信誉的民事案件司法判决不仅具有恢复功能，还具有重要的预防功能。最高法院院长安德烈·什韦德在最高法院全体会议会议上作出上述表示。
+
+安德烈·什韦德指出：“涉及保护名誉、尊严和商业信誉的案件历来是最复杂、最敏感的案件之一。法院需要找到微妙的平衡：保护个人良好名声和经济主体的商业信誉，同时最大限度地不侵犯言论和意见自由权。这些案件的高度冲突性使局势更加复杂。它们往往因权利滥用而产生，即在互联网上以意见为幌子故意散布谎言，以诋毁他人、在集体中制造紧张或损害竞争对手。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FANSN1302_1.JPG&q=75"></div>
+
+最高法院院长还指出，此类案件司法判决的质量直接关系到公民的法律保障水平以及对司法系统的整体信任。他强调：“关于保护名誉、尊严和商业信誉案件的司法判决不仅具有恢复功能，还具有最重要的预防功能，在社会中形成对公开言论负责任态度的文化。”
+
+今天在明斯克举行最高法院全体会议，专门讨论法院审理保护名誉、尊严和商业信誉民事案件的实践。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FANSK1431_1.JPG&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FANSN1331_1.JPG&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FANSK1585_1.JPG&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FANSK1338_1-1.JPG&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FANSK1347_1.JPG&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798019178_50506_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798016088_50504_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798010562_50501_medium.jpg&q=1"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798005260_50495_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798006353_50496_medium.jpg&q=75"></div>
+
+noindex /noindex /noindex
+
+卢卡申科在欧亚经济联盟峰会上以外交方式回应帕希尼扬的指责
+
+卢卡申科：经济稳定发展与民众生活舒适度很大程度上取决于能源工作者
+
+普京：欧亚经济联盟已成为多极世界中具备自主能力的独立中心
+
+卢卡申科落实全白俄罗斯人民大会人事决定，免除奥莉加·丘普里斯和七名法官原职务
+
+已设立“白俄罗斯民警110周年”纪念奖章
+
+太空与法律普及：普京提议在独联体把 2027 年同时定为 “开放太空时代 70 周年年”
+
+"我们的总统"一书英文版推介会在布达佩斯举行
+
+总统咨文是行动指南：白俄罗斯代表院审议2027年上半年工作计划
+
+涅韦罗夫斯基：强力部门必须准备好捍卫白俄罗斯主权和边界
+
+波兰将恢复通过白波边境“库兹尼察-比亚沃斯托茨卡”检查站放行货车和大巴
 
 
 ---
 ### 卢卡申科签署与“白俄罗斯妇女年”相关的赦免法
 
-*2026-12-23 11:51*
+*2026-12-23 11:51｜更新：2026-12-23 12:31*
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1798016129_50503_big.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 8</em></p>
+Wednesday, 23 December 2026
+
+最高法院介绍全白俄罗斯人民大会选举的新法官
+
+卢卡申科签署与“白俄罗斯妇女年”相关的赦免法
+
+白俄罗斯选手列基什获得俄罗斯击剑重剑杯铜牌
+
+莫吉廖夫女居民谈全白俄罗斯人民大会直播：安全与秩序让生活更有吸引力
+
+波兰恢复经与白俄罗斯边境“库兹尼察-别洛斯托茨卡亚”口岸通行卡车和客车
+
+俄白联盟国家最高国务委员会会议计划于1月26日举行
+
+拉奇科夫：白俄罗斯议员支持古巴人民自主选择发展道路
+
+文化部：哪些国家和城市的剧目来白俄罗斯演出，白俄罗斯剧团又去哪里巡演
+
+尼日利亚首家公司获准参与白俄罗斯通用商品交易所交易
+
+科恰诺娃：议会间委员会会议强调与全体古巴人民的政治团结
+
+“世界在求合作，我们却陷在冲突里“卢卡申科谈为何尽快实现和平很重要
+
+雷任科夫：扩大伙伴关系将加强欧亚经济联盟在国际舞台上的作用
+
+圣彼得堡欧亚经济联盟峰会通过16项决定及四国关于亚美尼亚的声明
+
+谢尔盖延科谈与古巴议员合作：重要的是将政治信任转化为具体成果
+
+卢卡申科：不能没有欧洲参与就讨论欧洲安全
+
+卢卡申科谈帕希尼扬在圣彼得堡峰会上的意外指责：“我们从未与亚美尼亚交战”
+
+卢卡申科谈欧亚经济联盟领导人关于亚美尼亚公投期限的决定
+
+卢卡申科表示，如果不考虑白俄罗斯的利益，就无法保障俄罗斯的安全
+
+卢卡申科谈尽快缔结乌克兰和平的条件： “问题全在乌克兰总统”
+
+卢卡申科确认白俄罗斯愿继续协助俄罗斯与乌克兰交换战俘
+
+卢卡申科指出世界对欧亚经济联盟的兴趣在增长
+
+国际击剑联合会因不允许白俄罗斯人和俄罗斯人参赛而将一系列赛事移出欧盟
+
+卢卡申科在欧亚经济联盟峰会上以外交方式回应帕希尼扬的指责
+
+麻烦下一站停一下！心理学家解读社交焦虑、羞耻感与恐惧
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1798016129_50503_big.jpg&q=75"></div>
 
 白通社明斯克12月23日电 白通社从白俄罗斯领导人新闻处获悉。白俄罗斯总统亚历山大·卢卡申科签署了《关于与“白俄罗斯妇女年”相关的赦免法》。
 
@@ -52,27 +490,39 @@
 
 在新年节日来临之际，该法将给许多妇女和年轻人机会，更快回到亲人身边，翻开生活新的一页。
 
-订阅我们：
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797964390_50493_medium.jpg&q=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797961445_50487_medium.jpg&q=75"></div>
 
----
-### 白俄罗斯将扩大商品和服务非现金支付方式
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797960352_50486_medium.jpg&q=75"></div>
 
-*2026-12-23 11:46*
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797957591_50485_medium.jpg&q=1"></div>
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1798015586_50502_big.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797956465_50484_medium.jpg&q=75"></div>
 
-白通社明斯克12月23日电 白通社从政府新闻处获悉。白俄罗斯将扩大商品和服务非现金支付方式。总理亚历山大·图尔钦签署了相应决议。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797954108_50482_medium.jpg&q=75"></div>
 
-决议规定，经济主体在销售商品（服务）时必须使用国家“KROK”非现金即时支付服务。面积650平方米及以上的商业设施自2027年2月1日起执行，面积200至650平方米的商业设施自2027年7月1日起执行，其他经济主体自2028年2月1日起执行。
+noindex /noindex /noindex
 
-还规定可以使用安装了税务机关监控设备的自动售货机，通过API将自动售货机销售标识商品的信息传输至收银设备监控系统。
+卢卡申科：经济稳定发展与民众生活舒适度很大程度上取决于能源工作者
 
-此外，还规定宗教组织可以不使用收银机销售宗教用途珠宝首饰。
+普京：欧亚经济联盟已成为多极世界中具备自主能力的独立中心
 
-新闻处指出：“通过该决议旨在简化商品销售机制，包括需使用识别手段标识的商品，并扩大已售商品和所提供服务的非现金支付方式。”
+卢卡申科落实全白俄罗斯人民大会人事决定，免除奥莉加·丘普里斯和七名法官原职务
 
-订阅我们：
+已设立“白俄罗斯民警110周年”纪念奖章
+
+太空与法律普及：普京提议在独联体把 2027 年同时定为 “开放太空时代 70 周年年”
+
+"我们的总统"一书英文版推介会在布达佩斯举行
+
+总统咨文是行动指南：白俄罗斯代表院审议2027年上半年工作计划
+
+涅韦罗夫斯基：强力部门必须准备好捍卫白俄罗斯主权和边界
+
+波兰将恢复通过白波边境“库兹尼察-比亚沃斯托茨卡”检查站放行货车和大巴
+
+总统冰球队赢得共和国冰球联盟新赛季第二场比赛
 
 
 ---
@@ -80,13 +530,95 @@
 
 *2026-12-23 11:12*
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1798010562_50501_big.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 8</em></p>
+Wednesday, 23 December 2026
+
+白俄罗斯选手列基什获得俄罗斯击剑重剑杯铜牌
+
+莫吉廖夫女居民谈全白俄罗斯人民大会直播：安全与秩序让生活更有吸引力
+
+波兰恢复经与白俄罗斯边境“库兹尼察-别洛斯托茨卡亚”口岸通行卡车和客车
+
+俄白联盟国家最高国务委员会会议计划于1月26日举行
+
+拉奇科夫：白俄罗斯议员支持古巴人民自主选择发展道路
+
+文化部：哪些国家和城市的剧目来白俄罗斯演出，白俄罗斯剧团又去哪里巡演
+
+尼日利亚首家公司获准参与白俄罗斯通用商品交易所交易
+
+科恰诺娃：议会间委员会会议强调与全体古巴人民的政治团结
+
+“世界在求合作，我们却陷在冲突里“卢卡申科谈为何尽快实现和平很重要
+
+雷任科夫：扩大伙伴关系将加强欧亚经济联盟在国际舞台上的作用
+
+圣彼得堡欧亚经济联盟峰会通过16项决定及四国关于亚美尼亚的声明
+
+谢尔盖延科谈与古巴议员合作：重要的是将政治信任转化为具体成果
+
+卢卡申科：不能没有欧洲参与就讨论欧洲安全
+
+卢卡申科谈帕希尼扬在圣彼得堡峰会上的意外指责：“我们从未与亚美尼亚交战”
+
+卢卡申科谈欧亚经济联盟领导人关于亚美尼亚公投期限的决定
+
+卢卡申科表示，如果不考虑白俄罗斯的利益，就无法保障俄罗斯的安全
+
+卢卡申科谈尽快缔结乌克兰和平的条件： “问题全在乌克兰总统”
+
+卢卡申科确认白俄罗斯愿继续协助俄罗斯与乌克兰交换战俘
+
+卢卡申科指出世界对欧亚经济联盟的兴趣在增长
+
+国际击剑联合会因不允许白俄罗斯人和俄罗斯人参赛而将一系列赛事移出欧盟
+
+卢卡申科在欧亚经济联盟峰会上以外交方式回应帕希尼扬的指责
+
+麻烦下一站停一下！心理学家解读社交焦虑、羞耻感与恐惧
+
+中国到2028年将制定至少100项人形机器人标准
+
+托卡耶夫：各国共同努力增强了欧亚经济联盟潜力，提高了其需求度
+
+普京：欧亚经济联盟已成为多极世界中具备自主能力的独立中心
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798010562_50501_big.jpg&q=1"></div>
 
 白通社明斯克12月23日电 白通社从白俄罗斯击剑联合会新闻处获悉。白俄罗斯重剑选手阿列克谢·列基什在莫斯科举行的俄罗斯杯中获奖。
 
 共有来自俄罗斯、白俄罗斯、乌兹别克斯坦和吉尔吉斯斯坦的216名运动员参加重剑比赛。小组赛阶段，列基什六战五胜，淘汰赛中先后战胜基洛夫、莫斯科、新西伯利亚和莫斯科州的代表。半决赛中，阿列克谢负于莫斯科选手叶戈尔·洛马加，获得铜牌。
 
-订阅我们：
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798005260_50495_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798006353_50496_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797944521_50475_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797944114_50473_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797948052_50477_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797950202_50478_small.jpg&q=75"></div>
+
+noindex /noindex /noindex
+
+卢卡申科：经济稳定发展与民众生活舒适度很大程度上取决于能源工作者
+
+卢卡申科落实全白俄罗斯人民大会人事决定，免除奥莉加·丘普里斯和七名法官原职务
+
+已设立“白俄罗斯民警110周年”纪念奖章
+
+太空与法律普及：普京提议在独联体把 2027 年同时定为 “开放太空时代 70 周年年”
+
+"我们的总统"一书英文版推介会在布达佩斯举行
+
+总统咨文是行动指南：白俄罗斯代表院审议2027年上半年工作计划
+
+涅韦罗夫斯基：强力部门必须准备好捍卫白俄罗斯主权和边界
+
+波兰将恢复通过白波边境“库兹尼察-比亚沃斯托茨卡”检查站放行货车和大巴
+
+总统冰球队赢得共和国冰球联盟新赛季第二场比赛
 
 
 ---
@@ -94,7 +626,59 @@
 
 *2026-12-23 10:54*
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1798010421_50500_big.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 8</em></p>
+Wednesday, 23 December 2026
+
+莫吉廖夫女居民谈全白俄罗斯人民大会直播：安全与秩序让生活更有吸引力
+
+波兰恢复经与白俄罗斯边境“库兹尼察-别洛斯托茨卡亚”口岸通行卡车和客车
+
+俄白联盟国家最高国务委员会会议计划于1月26日举行
+
+拉奇科夫：白俄罗斯议员支持古巴人民自主选择发展道路
+
+文化部：哪些国家和城市的剧目来白俄罗斯演出，白俄罗斯剧团又去哪里巡演
+
+尼日利亚首家公司获准参与白俄罗斯通用商品交易所交易
+
+科恰诺娃：议会间委员会会议强调与全体古巴人民的政治团结
+
+“世界在求合作，我们却陷在冲突里“卢卡申科谈为何尽快实现和平很重要
+
+雷任科夫：扩大伙伴关系将加强欧亚经济联盟在国际舞台上的作用
+
+圣彼得堡欧亚经济联盟峰会通过16项决定及四国关于亚美尼亚的声明
+
+谢尔盖延科谈与古巴议员合作：重要的是将政治信任转化为具体成果
+
+卢卡申科：不能没有欧洲参与就讨论欧洲安全
+
+卢卡申科谈帕希尼扬在圣彼得堡峰会上的意外指责：“我们从未与亚美尼亚交战”
+
+卢卡申科谈欧亚经济联盟领导人关于亚美尼亚公投期限的决定
+
+卢卡申科表示，如果不考虑白俄罗斯的利益，就无法保障俄罗斯的安全
+
+卢卡申科谈尽快缔结乌克兰和平的条件： “问题全在乌克兰总统”
+
+卢卡申科确认白俄罗斯愿继续协助俄罗斯与乌克兰交换战俘
+
+卢卡申科指出世界对欧亚经济联盟的兴趣在增长
+
+国际击剑联合会因不允许白俄罗斯人和俄罗斯人参赛而将一系列赛事移出欧盟
+
+卢卡申科在欧亚经济联盟峰会上以外交方式回应帕希尼扬的指责
+
+麻烦下一站停一下！心理学家解读社交焦虑、羞耻感与恐惧
+
+中国到2028年将制定至少100项人形机器人标准
+
+托卡耶夫：各国共同努力增强了欧亚经济联盟潜力，提高了其需求度
+
+普京：欧亚经济联盟已成为多极世界中具备自主能力的独立中心
+
+卢卡申科抵达圣彼得堡出席欧亚经济联盟峰会
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1798010421_50500_big.jpg&q=1"></div>
 
 白通社明斯克12月23日电 白通社从政府新闻处获悉。白俄罗斯总理亚历山大·图尔钦正在与俄罗斯储蓄银行股份公司代表举行会晤。
 
@@ -104,15 +688,99 @@
 
 伙伴关系的优先任务包括：整合和优化双方努力、有效利用共同资源、开拓新市场和获取先进技术。
 
-订阅我们：
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797944276_50474_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797944914_50476_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797933778_50468_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797872558_50458_medium.jpg&q=75"></div>
+
+白俄罗斯将为首批沙特旅游运营商安排考察线路
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797856746_50449_medium.jpg&q=75"></div>
+
+斯诺普科夫与零售企业商讨供需保障：聚焦鱼类、鸡蛋供应与价格走势
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797846461_50438_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797950202_50478_small.jpg&q=75"></div>
+
+noindex /noindex /noindex
+
+卢卡申科：经济稳定发展与民众生活舒适度很大程度上取决于能源工作者
+
+卢卡申科落实全白俄罗斯人民大会人事决定，免除奥莉加·丘普里斯和七名法官原职务
+
+已设立“白俄罗斯民警110周年”纪念奖章
+
+太空与法律普及：普京提议在独联体把 2027 年同时定为 “开放太空时代 70 周年年”
+
+"我们的总统"一书英文版推介会在布达佩斯举行
+
+总统咨文是行动指南：白俄罗斯代表院审议2027年上半年工作计划
+
+涅韦罗夫斯基：强力部门必须准备好捍卫白俄罗斯主权和边界
+
+波兰将恢复通过白波边境“库兹尼察-比亚沃斯托茨卡”检查站放行货车和大巴
+
+总统冰球队赢得共和国冰球联盟新赛季第二场比赛
 
 
 ---
 ### 白俄罗斯与中国将建立安全事务磋商机制
 
-*2026-12-23 10:41*
+*2026-12-23 10:41｜更新：2026-12-23 13:28*
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1798010062_50499_big.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 8</em></p>
+Wednesday, 23 December 2026
+
+“公开言论需要承担责任”：什韦德谈名誉和尊严司法保护的意义
+
+最高法院介绍全白俄罗斯人民大会选举的新法官
+
+卢卡申科签署与“白俄罗斯妇女年”相关的赦免法
+
+白俄罗斯选手列基什获得俄罗斯击剑重剑杯铜牌
+
+莫吉廖夫女居民谈全白俄罗斯人民大会直播：安全与秩序让生活更有吸引力
+
+波兰恢复经与白俄罗斯边境“库兹尼察-别洛斯托茨卡亚”口岸通行卡车和客车
+
+俄白联盟国家最高国务委员会会议计划于1月26日举行
+
+拉奇科夫：白俄罗斯议员支持古巴人民自主选择发展道路
+
+文化部：哪些国家和城市的剧目来白俄罗斯演出，白俄罗斯剧团又去哪里巡演
+
+尼日利亚首家公司获准参与白俄罗斯通用商品交易所交易
+
+科恰诺娃：议会间委员会会议强调与全体古巴人民的政治团结
+
+“世界在求合作，我们却陷在冲突里“卢卡申科谈为何尽快实现和平很重要
+
+雷任科夫：扩大伙伴关系将加强欧亚经济联盟在国际舞台上的作用
+
+圣彼得堡欧亚经济联盟峰会通过16项决定及四国关于亚美尼亚的声明
+
+谢尔盖延科谈与古巴议员合作：重要的是将政治信任转化为具体成果
+
+卢卡申科：不能没有欧洲参与就讨论欧洲安全
+
+卢卡申科谈帕希尼扬在圣彼得堡峰会上的意外指责：“我们从未与亚美尼亚交战”
+
+卢卡申科谈欧亚经济联盟领导人关于亚美尼亚公投期限的决定
+
+卢卡申科表示，如果不考虑白俄罗斯的利益，就无法保障俄罗斯的安全
+
+卢卡申科谈尽快缔结乌克兰和平的条件： “问题全在乌克兰总统”
+
+卢卡申科确认白俄罗斯愿继续协助俄罗斯与乌克兰交换战俘
+
+卢卡申科指出世界对欧亚经济联盟的兴趣在增长
+
+国际击剑联合会因不允许白俄罗斯人和俄罗斯人参赛而将一系列赛事移出欧盟
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1798010062_50499_big.jpg&q=1"></div>
 
 白通社明斯克12月23日电 白通社从白俄罗斯安全会议国务秘书处获悉。12月23日，在白俄罗斯共和国安全会议国务秘书亚历山大·沃尔福维奇和中共中央政治局委员、中央政法委员会书记陈文清主持下，白中安全领域磋商在中国举行。
 
@@ -124,7 +792,39 @@
 
 磋商成果是双方签署了《关于建立中白安全事务磋商机制合作谅解备忘录》。这种互动形式首次实施，体现了白俄罗斯与中国已达到的全天候全面战略伙伴关系的高水平。
 
-订阅我们：
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1798008638_50497_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1798000589_50494_medium.png&q=1"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797959920_50490_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797959745_50489_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797960270_50492_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797960048_50491_medium.jpg&q=1"></div>
+
+noindex /noindex /noindex
+
+卢卡申科在欧亚经济联盟峰会上以外交方式回应帕希尼扬的指责
+
+卢卡申科：经济稳定发展与民众生活舒适度很大程度上取决于能源工作者
+
+普京：欧亚经济联盟已成为多极世界中具备自主能力的独立中心
+
+卢卡申科落实全白俄罗斯人民大会人事决定，免除奥莉加·丘普里斯和七名法官原职务
+
+已设立“白俄罗斯民警110周年”纪念奖章
+
+太空与法律普及：普京提议在独联体把 2027 年同时定为 “开放太空时代 70 周年年”
+
+"我们的总统"一书英文版推介会在布达佩斯举行
+
+总统咨文是行动指南：白俄罗斯代表院审议2027年上半年工作计划
+
+涅韦罗夫斯基：强力部门必须准备好捍卫白俄罗斯主权和边界
+
+波兰将恢复通过白波边境“库兹尼察-比亚沃斯托茨卡”检查站放行货车和大巴
 
 
 ---
@@ -132,7 +832,61 @@
 
 *2026-12-23 10:28*
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1798009205_50498_big.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 8</em></p>
+Wednesday, 23 December 2026
+
+莫吉廖夫女居民谈全白俄罗斯人民大会直播：安全与秩序让生活更有吸引力
+
+波兰恢复经与白俄罗斯边境“库兹尼察-别洛斯托茨卡亚”口岸通行卡车和客车
+
+俄白联盟国家最高国务委员会会议计划于1月26日举行
+
+拉奇科夫：白俄罗斯议员支持古巴人民自主选择发展道路
+
+文化部：哪些国家和城市的剧目来白俄罗斯演出，白俄罗斯剧团又去哪里巡演
+
+尼日利亚首家公司获准参与白俄罗斯通用商品交易所交易
+
+科恰诺娃：议会间委员会会议强调与全体古巴人民的政治团结
+
+“世界在求合作，我们却陷在冲突里“卢卡申科谈为何尽快实现和平很重要
+
+雷任科夫：扩大伙伴关系将加强欧亚经济联盟在国际舞台上的作用
+
+圣彼得堡欧亚经济联盟峰会通过16项决定及四国关于亚美尼亚的声明
+
+谢尔盖延科谈与古巴议员合作：重要的是将政治信任转化为具体成果
+
+卢卡申科：不能没有欧洲参与就讨论欧洲安全
+
+卢卡申科谈帕希尼扬在圣彼得堡峰会上的意外指责：“我们从未与亚美尼亚交战”
+
+卢卡申科谈欧亚经济联盟领导人关于亚美尼亚公投期限的决定
+
+卢卡申科表示，如果不考虑白俄罗斯的利益，就无法保障俄罗斯的安全
+
+卢卡申科谈尽快缔结乌克兰和平的条件： “问题全在乌克兰总统”
+
+卢卡申科确认白俄罗斯愿继续协助俄罗斯与乌克兰交换战俘
+
+卢卡申科指出世界对欧亚经济联盟的兴趣在增长
+
+国际击剑联合会因不允许白俄罗斯人和俄罗斯人参赛而将一系列赛事移出欧盟
+
+卢卡申科在欧亚经济联盟峰会上以外交方式回应帕希尼扬的指责
+
+麻烦下一站停一下！心理学家解读社交焦虑、羞耻感与恐惧
+
+中国到2028年将制定至少100项人形机器人标准
+
+托卡耶夫：各国共同努力增强了欧亚经济联盟潜力，提高了其需求度
+
+普京：欧亚经济联盟已成为多极世界中具备自主能力的独立中心
+
+卢卡申科抵达圣彼得堡出席欧亚经济联盟峰会
+
+科瓦利丘克：需要为学生构建从体育课到大型竞技体育的清晰路径
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798009205_50498_big.jpg&q=1"></div>
 
 白通社莫吉廖夫12月23日电 白通社报道。在全白俄罗斯人民大会直播后，莫吉廖夫州居民反响强烈的关键议题包括优先保障公民安全、通过发展租赁住房支持青年以及增强出口潜力。“巴布什金娜·克林卡”开放式股份公司主管思想工作和社会事务副总经理叶莲娜·舒梅科向白通社记者表达了这一看法。
 
@@ -150,31 +904,99 @@
 
 据叶莲娜·舒梅科介绍，与俄罗斯的战略伙伴关系同保持自身主权的结合，正是国家元首所说的平衡，而在“巴布什金娜·克林卡”，这一论断每天都在实践中得到落实。
 
-订阅我们：
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798005260_50495_medium.jpg&q=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798006353_50496_medium.jpg&q=75"></div>
 
----
-### 波兰恢复经与白俄罗斯边境“库兹尼察-别洛斯托茨卡亚”口岸通行卡车和客车
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797944521_50475_medium.jpg&q=75"></div>
 
-*2026-12-23 10:10*
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797944114_50473_medium.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1798005260_50495_big.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797948052_50477_medium.jpg&q=75"></div>
 
-白通社明斯克12月23日电 白通社从白俄罗斯国家边防委员会获悉。波兰允许客车和货车经“库兹尼察-别洛斯托茨卡亚”口岸（白俄罗斯一侧为“布鲁兹吉”）通行。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797938397_50469_medium.jpg&q=75"></div>
 
-据国家边防委员会新闻秘书安东·贝奇科夫斯基说，白俄罗斯边防人员已准备好恢复“布鲁兹吉”口岸的客车和货车通行。恢复重型卡车和客车通行的所有问题已与波方讨论。通行于明斯克时间2时恢复。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797950202_50478_small.jpg&q=75"></div>
 
-这位新闻秘书强调：“为使周末前增加的交通流量不影响跨越国境人员的办理，边防勤务班组已加强，并与交通和通信部就国际客运巴士运行时刻表进行信息快速交换。人们的舒适和安全仍是白俄罗斯边防机关的首要任务。”
+noindex /noindex /noindex
 
-订阅我们：
+卢卡申科：经济稳定发展与民众生活舒适度很大程度上取决于能源工作者
+
+卢卡申科落实全白俄罗斯人民大会人事决定，免除奥莉加·丘普里斯和七名法官原职务
+
+已设立“白俄罗斯民警110周年”纪念奖章
+
+太空与法律普及：普京提议在独联体把 2027 年同时定为 “开放太空时代 70 周年年”
+
+"我们的总统"一书英文版推介会在布达佩斯举行
+
+总统咨文是行动指南：白俄罗斯代表院审议2027年上半年工作计划
+
+涅韦罗夫斯基：强力部门必须准备好捍卫白俄罗斯主权和边界
+
+波兰将恢复通过白波边境“库兹尼察-比亚沃斯托茨卡”检查站放行货车和大巴
+
+总统冰球队赢得共和国冰球联盟新赛季第二场比赛
+
+卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
 
 
 ---
 ### 俄白联盟国家最高国务委员会会议计划于1月26日举行
 
-*2026-12-23 09:48*
+*2026-12-23 09:48｜更新：2026-12-23 09:50*
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1798008638_50497_big.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 8</em></p>
+Wednesday, 23 December 2026
+
+卢卡申科签署与“白俄罗斯妇女年”相关的赦免法
+
+白俄罗斯选手列基什获得俄罗斯击剑重剑杯铜牌
+
+莫吉廖夫女居民谈全白俄罗斯人民大会直播：安全与秩序让生活更有吸引力
+
+波兰恢复经与白俄罗斯边境“库兹尼察-别洛斯托茨卡亚”口岸通行卡车和客车
+
+俄白联盟国家最高国务委员会会议计划于1月26日举行
+
+拉奇科夫：白俄罗斯议员支持古巴人民自主选择发展道路
+
+文化部：哪些国家和城市的剧目来白俄罗斯演出，白俄罗斯剧团又去哪里巡演
+
+尼日利亚首家公司获准参与白俄罗斯通用商品交易所交易
+
+科恰诺娃：议会间委员会会议强调与全体古巴人民的政治团结
+
+“世界在求合作，我们却陷在冲突里“卢卡申科谈为何尽快实现和平很重要
+
+雷任科夫：扩大伙伴关系将加强欧亚经济联盟在国际舞台上的作用
+
+圣彼得堡欧亚经济联盟峰会通过16项决定及四国关于亚美尼亚的声明
+
+谢尔盖延科谈与古巴议员合作：重要的是将政治信任转化为具体成果
+
+卢卡申科：不能没有欧洲参与就讨论欧洲安全
+
+卢卡申科谈帕希尼扬在圣彼得堡峰会上的意外指责：“我们从未与亚美尼亚交战”
+
+卢卡申科谈欧亚经济联盟领导人关于亚美尼亚公投期限的决定
+
+卢卡申科表示，如果不考虑白俄罗斯的利益，就无法保障俄罗斯的安全
+
+卢卡申科谈尽快缔结乌克兰和平的条件： “问题全在乌克兰总统”
+
+卢卡申科确认白俄罗斯愿继续协助俄罗斯与乌克兰交换战俘
+
+卢卡申科指出世界对欧亚经济联盟的兴趣在增长
+
+国际击剑联合会因不允许白俄罗斯人和俄罗斯人参赛而将一系列赛事移出欧盟
+
+卢卡申科在欧亚经济联盟峰会上以外交方式回应帕希尼扬的指责
+
+麻烦下一站停一下！心理学家解读社交焦虑、羞耻感与恐惧
+
+中国到2028年将制定至少100项人形机器人标准
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1798008638_50497_big.jpg&q=75"></div>
 
 白通社莫斯科12月22日电 白通社报道。俄白联盟国家最高国务委员会会议计划于1月26日举行。这一信息来自俄白联盟国家常务委员会在其网站公布的消息。
 
@@ -182,61 +1004,175 @@
 
 此外，会议还讨论了定于2027年第一季度举行的俄白联盟国家部长会议高级别小组会议的筹备工作。
 
-订阅我们：
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1798010062_50499_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1798000589_50494_medium.png&q=1"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797959920_50490_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797959745_50489_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797960270_50492_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797960048_50491_medium.jpg&q=1"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797950202_50478_small.jpg&q=75"></div>
+
+noindex /noindex /noindex
+
+卢卡申科：经济稳定发展与民众生活舒适度很大程度上取决于能源工作者
+
+普京：欧亚经济联盟已成为多极世界中具备自主能力的独立中心
+
+卢卡申科落实全白俄罗斯人民大会人事决定，免除奥莉加·丘普里斯和七名法官原职务
+
+已设立“白俄罗斯民警110周年”纪念奖章
+
+太空与法律普及：普京提议在独联体把 2027 年同时定为 “开放太空时代 70 周年年”
+
+"我们的总统"一书英文版推介会在布达佩斯举行
+
+总统咨文是行动指南：白俄罗斯代表院审议2027年上半年工作计划
+
+涅韦罗夫斯基：强力部门必须准备好捍卫白俄罗斯主权和边界
+
+波兰将恢复通过白波边境“库兹尼察-比亚沃斯托茨卡”检查站放行货车和大巴
+
+总统冰球队赢得共和国冰球联盟新赛季第二场比赛
 
 
 ---
 ### 白通社迎来108周年
 
-*2026-12-23 09:25*
+*2026-12-23 09:25｜更新：2026-12-23 13:56*
+
+Wednesday, 23 December 2026
+
+雷任科夫：如果我们把所有孩子都当作自己的孩子，他们一切都会顺利
+
+“公开言论需要承担责任”：什韦德谈名誉和尊严司法保护的意义
+
+最高法院介绍全白俄罗斯人民大会选举的新法官
+
+卢卡申科签署与“白俄罗斯妇女年”相关的赦免法
+
+白俄罗斯选手列基什获得俄罗斯击剑重剑杯铜牌
+
+莫吉廖夫女居民谈全白俄罗斯人民大会直播：安全与秩序让生活更有吸引力
+
+波兰恢复经与白俄罗斯边境“库兹尼察-别洛斯托茨卡亚”口岸通行卡车和客车
+
+俄白联盟国家最高国务委员会会议计划于1月26日举行
+
+拉奇科夫：白俄罗斯议员支持古巴人民自主选择发展道路
+
+文化部：哪些国家和城市的剧目来白俄罗斯演出，白俄罗斯剧团又去哪里巡演
+
+尼日利亚首家公司获准参与白俄罗斯通用商品交易所交易
+
+科恰诺娃：议会间委员会会议强调与全体古巴人民的政治团结
+
+“世界在求合作，我们却陷在冲突里“卢卡申科谈为何尽快实现和平很重要
+
+雷任科夫：扩大伙伴关系将加强欧亚经济联盟在国际舞台上的作用
+
+圣彼得堡欧亚经济联盟峰会通过16项决定及四国关于亚美尼亚的声明
+
+谢尔盖延科谈与古巴议员合作：重要的是将政治信任转化为具体成果
+
+卢卡申科：不能没有欧洲参与就讨论欧洲安全
+
+卢卡申科谈帕希尼扬在圣彼得堡峰会上的意外指责：“我们从未与亚美尼亚交战”
+
+卢卡申科谈欧亚经济联盟领导人关于亚美尼亚公投期限的决定
+
+卢卡申科表示，如果不考虑白俄罗斯的利益，就无法保障俄罗斯的安全
+
+卢卡申科谈尽快缔结乌克兰和平的条件： “问题全在乌克兰总统”
+
+卢卡申科确认白俄罗斯愿继续协助俄罗斯与乌克兰交换战俘
+
+卢卡申科指出世界对欧亚经济联盟的兴趣在增长
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798006353_50496_big.jpg&q=75"></div>
 
 白通社明斯克12月23日电 白通社报道。今天是白俄罗斯通讯社成立108周年。
 
 该社的历史始于1918年12月23日，当时俄罗斯通讯社白俄罗斯分社在明斯克设立，隶属全俄中央执行委员会。此后数十年间，该社多次更名，直到1931年3月7日获得现名，即白俄罗斯通讯社（白通社）。
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/Screenshot_1_result-1-1-1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FScreenshot_1_result-1-1-1.jpg&q=75"></div>
 
 直到1991年，白通社的全部活动都由莫斯科管理。塔斯社出租电传机，白通社接收塔斯社新闻，并向塔斯社发送关于共和国生活的信息，这些信息也摆上苏联领导人的案头。
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/Screenshot_4_result-1_result.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 2</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FScreenshot_4_result-1_result.jpg&q=75"></div>
 
 今天，白通社和塔斯社是平等伙伴。白通社与30多家外国通讯社和网络媒体签署了合作协议，其中包括独联体国家最大的通讯社、中国新华社、土耳其阿纳多卢通讯社、拉丁美洲的拉丁美洲通讯社等。白通社关于白俄罗斯最重要事件的报道通过独联体国家国家通讯社协会渠道以及与外國通讯社签署的伙伴协议在线传输。
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/000022_1766071059_754935_big.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 3</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F000022_1766071059_754935_big.jpg&q=75"></div>
 
 白通社的关键方向始终是迅速传播关于国家生活的可靠信息。如果说三四十年前白通社的新闻稿对普通读者不可及，只服务于报纸、电视和广播，那么如今信息已面向国内外广大受众。数百万人可以直接在belta.by门户网站获取信息，该网站有七个语言版本（新闻以白俄罗斯语、俄语、英语、德语、西班牙语、中文和波兰语发布），还可通过社交媒体和Telegram频道获取。
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/000049_1778868311_46831_big.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 4</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F000049_1778868311_46831_big.jpg&q=75"></div>
 
 白通社在许多指标上领先白俄罗斯媒体空间。2024年，白通社与白俄罗斯主要媒体联合推出了多媒体门户VIDEOBEL.BY，汇集白俄罗斯主要媒体的所有主要社会政治节目："白俄罗斯1"、ONT、STV、白通社、"和平"电视台、"今日白俄罗斯报"和"第一信息"电视台。
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/NPET4239_1_result.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 5</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FNPET4239_1_result.jpg&q=75"></div>
 
 白通社拥有白俄罗斯最大的摄影记者网络和最丰富的新闻纪录片档案之一。照片档案有4.7万张底片，包含数十万张电子照片。图片新闻每年补充数万张照片。
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/photo_2024-12-23_11-10-59.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fphoto_2024-12-23_11-10-59.jpg&q=75"></div>
 
 白通社拥有现代新闻中心、视频工作室、互联网项目和网站开发部、自己的出版中心、周报"7天"、白俄罗斯共和国总统办公厅信息公报"向量"、月刊"白俄罗斯思想"、季刊"白俄罗斯经济"。
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/NPET4402_1_result.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FNPET4402_1_result.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/Screenshot_8_result_result.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FScreenshot_8_result_result.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/Kozich-zajtseva_result_result.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 9</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FKozich-zajtseva_result_result.jpg&q=75"></div>
 
 该社制作主题广告牌，在白俄罗斯和国外组织摄影展。今年民族团结日期间，体育宫举办了主题互动展览"一个国家，一个命运"。摄影展"折叠成三角形的命运"在俄罗斯多个城市展出。
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/255073-04_result.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F255073-04_result.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/TMAT4394_result.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FTMAT4394_result.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/TMAT7887_result.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FTMAT7887_result.jpg&q=75"></div>
 
 自2009年起，该社负责维护白俄罗斯共和国官方网站belarus.by。该网站为抵制从未到过白俄罗斯的人制造的虚假信息和刻板印象作出贡献。平台以多种语言运行。
 
 多年来，白通社一直是关于白俄罗斯、关于白俄罗斯总统和政府活动、关于白俄罗斯土地上发生的一切的百分之百经过验证的信息来源。该社与时俱进，忠于其主要原则，即迅速和可靠。
 
-订阅我们：
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798020429_50508_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798018051_50505_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798019178_50506_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798016088_50504_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798010562_50501_medium.jpg&q=1"></div>
+
+noindex /noindex /noindex
+
+卢卡申科在欧亚经济联盟峰会上以外交方式回应帕希尼扬的指责
+
+卢卡申科：经济稳定发展与民众生活舒适度很大程度上取决于能源工作者
+
+普京：欧亚经济联盟已成为多极世界中具备自主能力的独立中心
+
+卢卡申科落实全白俄罗斯人民大会人事决定，免除奥莉加·丘普里斯和七名法官原职务
+
+已设立“白俄罗斯民警110周年”纪念奖章
+
+太空与法律普及：普京提议在独联体把 2027 年同时定为 “开放太空时代 70 周年年”
+
+"我们的总统"一书英文版推介会在布达佩斯举行
+
+总统咨文是行动指南：白俄罗斯代表院审议2027年上半年工作计划
+
+涅韦罗夫斯基：强力部门必须准备好捍卫白俄罗斯主权和边界
+
+波兰将恢复通过白波边境“库兹尼察-比亚沃斯托茨卡”检查站放行货车和大巴
 
 
 ---
@@ -244,7 +1180,59 @@
 
 *2026-12-23 09:00*
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1798000589_50494_big.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 8</em></p>
+Wednesday, 23 December 2026
+
+最高法院介绍全白俄罗斯人民大会选举的新法官
+
+卢卡申科签署与“白俄罗斯妇女年”相关的赦免法
+
+白俄罗斯选手列基什获得俄罗斯击剑重剑杯铜牌
+
+莫吉廖夫女居民谈全白俄罗斯人民大会直播：安全与秩序让生活更有吸引力
+
+波兰恢复经与白俄罗斯边境“库兹尼察-别洛斯托茨卡亚”口岸通行卡车和客车
+
+俄白联盟国家最高国务委员会会议计划于1月26日举行
+
+拉奇科夫：白俄罗斯议员支持古巴人民自主选择发展道路
+
+文化部：哪些国家和城市的剧目来白俄罗斯演出，白俄罗斯剧团又去哪里巡演
+
+尼日利亚首家公司获准参与白俄罗斯通用商品交易所交易
+
+科恰诺娃：议会间委员会会议强调与全体古巴人民的政治团结
+
+“世界在求合作，我们却陷在冲突里“卢卡申科谈为何尽快实现和平很重要
+
+雷任科夫：扩大伙伴关系将加强欧亚经济联盟在国际舞台上的作用
+
+圣彼得堡欧亚经济联盟峰会通过16项决定及四国关于亚美尼亚的声明
+
+谢尔盖延科谈与古巴议员合作：重要的是将政治信任转化为具体成果
+
+卢卡申科：不能没有欧洲参与就讨论欧洲安全
+
+卢卡申科谈帕希尼扬在圣彼得堡峰会上的意外指责：“我们从未与亚美尼亚交战”
+
+卢卡申科谈欧亚经济联盟领导人关于亚美尼亚公投期限的决定
+
+卢卡申科表示，如果不考虑白俄罗斯的利益，就无法保障俄罗斯的安全
+
+卢卡申科谈尽快缔结乌克兰和平的条件： “问题全在乌克兰总统”
+
+卢卡申科确认白俄罗斯愿继续协助俄罗斯与乌克兰交换战俘
+
+卢卡申科指出世界对欧亚经济联盟的兴趣在增长
+
+国际击剑联合会因不允许白俄罗斯人和俄罗斯人参赛而将一系列赛事移出欧盟
+
+卢卡申科在欧亚经济联盟峰会上以外交方式回应帕希尼扬的指责
+
+麻烦下一站停一下！心理学家解读社交焦虑、羞耻感与恐惧
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1798000589_50494_big.png&q=75"></div>
+
+这位议员指出古巴周边局势非常复杂，并指出目前并非所有商品交换业务和投资合作都可能进行。尽管如此，白俄罗斯经济主体和银行正在寻找继续合作的一定渠道。
 
 白通社明斯克12月23日电 白通社报道。白俄罗斯议员支持古巴人民自主选择发展道路的正义行动。众议院国际事务常设委员会主席谢尔盖·拉奇科夫在评论白俄罗斯国民会议与古巴全国人民政权代表大会合作议会间委员会通过相应声明时向记者作出上述表示。
 
@@ -260,151 +1248,39 @@
 
 谢尔盖·拉奇科夫表示："两国政府间经贸合作委员会也在运作，去年举行了会议，宣布了两国合作与发展的主要领域和契合点。"
 
-这位议员指出古巴周边局势非常复杂，并指出目前并非所有商品交换业务和投资合作都可能进行。尽管如此，白俄罗斯经济主体和银行正在寻找继续合作的一定渠道。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1798010062_50499_medium.jpg&q=75"></div>
 
-订阅我们：
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1798008638_50497_medium.jpg&q=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797959920_50490_medium.jpg&q=75"></div>
 
----
-### 文化部：哪些国家和城市的剧目来白俄罗斯演出，白俄罗斯剧团又去哪里巡演
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797959745_50489_medium.jpg&q=75"></div>
 
-*2026-12-22 22:00*
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797960270_50492_medium.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797944521_50475_big.jpg&q=75"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797960048_50491_medium.jpg&q=1"></div>
 
-白通社明斯克12月22日电 白通社报道，文化部国家特殊文化活动与专业艺术总局专业艺术管理局顾问叶夫根尼娅·博格达诺维奇在白通社《国家有话说》项目中介绍了哪些国家和城市的剧目来白俄罗斯演出，白俄罗斯剧团又去哪里巡演。
+noindex /noindex /noindex
 
-她强调，白俄罗斯剧团的创作合作地域非常有趣。叶夫根尼娅·博格达诺维奇说：“今年我们的主要客人来自俄罗斯、中国、乌兹别克斯坦、阿塞拜疆、亚美尼亚、保加利亚、吉尔吉斯斯坦。这些演出不仅在艺术节展演框架内进行。外国客人定期来我们这里巡演。我们的创作团体也在俄罗斯、中国、越南、泰国、土耳其、阿联酋的剧场舞台上演出。今年新增了突尼斯、埃及和巴基斯坦。我看到我们伙伴关系扩大的非常积极趋势，包括在国家战略方向上的合作。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FAKS_2768_result.jpg&q=75"></div><p align="center"><em>Image 11</em></p>
-
-谈到国内巡演，叶夫根尼娅·博格达诺维奇指出，剧院之间友好相处，交流创作和行政管理经验。她补充说：“非常活跃的创作生活不仅发生在剧院之间的交流中。三年来文化部实施‘文化地图’项目，帮助在全国所有地区展示面向儿童和青少年的最佳舞台作品。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fvns%2FAKS_3995_result.jpg&q=75"></div><p align="center"><em>Image 12</em></p>
-
-以扬卡·库帕拉命名的国家模范剧院总经理亚历山大·舍斯塔科夫介绍，这一规划使剧院能够走访最偏远的地区。他指出，在支持下，剧院举办了约10场外出活动，包括在“文化地图”项目期间。巡演在多个州举行，包括布列斯特州、维捷布斯克州、戈梅利州和格罗德诺州。他最后说：“但最重要的是，这不仅是剧场舞台，还有文化宫。这确实能够展示戏剧艺术。”
-
-订阅我们：
-
-
----
-### 尼日利亚首家公司获准参与白俄罗斯通用商品交易所交易
-
-*2026-12-22 21:29*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1797944276_50474_big.jpg&q=75"></div><p align="center"><em>Image 8</em></p>
-
-白通社明斯克12月22日电 白通社从白俄罗斯通用商品交易所新闻处获悉，尼日利亚首家公司获准参与白俄罗斯通用商品交易所交易。这家总部位于尼日利亚首都阿布贾的贸易生产企业专门从事农作物生产、加工和出口，并进口食品在国内市场销售。
-
-这家尼日利亚贸易商计划在白俄罗斯通用商品交易所购买奶制品。新闻处介绍：“尼日利亚成为该交易所第七个非洲国家。此前埃及、肯尼亚、科特迪瓦、塞内加尔、埃塞俄比亚和南非的居民已获得参与交易所交易的权利。尼日利亚企业对白俄罗斯交易所平台的兴趣与该国高度依赖进口奶制品供应有关，首先是奶粉和奶油，而白俄罗斯是世界最大奶制品出口国之一。所有白俄罗斯乳品加工企业都参与白俄罗斯通用商品交易所交易，这将使尼日利亚进口商能够直接从生产商购买所需产品。”
-
-据白俄罗斯通用商品交易所数据，2026年1至11月出口交易所交易中销售了21.9万吨奶粉和干奶油，销量比2025年同期增长151%。目前白俄罗斯通用商品交易所有来自85个国家的10036家非居民公司注册。年初以来，交易所平台外国用户池新增1005家公司。
-
-“白俄罗斯通用商品交易所”开放式股份公司成立于2004年，首次交易于2005年6月举行。白俄罗斯通用商品交易所是东欧最大商品交易所之一，主要职能是协助白俄罗斯企业出口产品，帮助外国公司进入白俄罗斯市场。交易所销售金属、木材、农产品以及种类繁多的工业和消费品。
-
-订阅我们：
-
-
----
-### 科恰诺娃：议会间委员会会议强调与全体古巴人民的政治团结
-
-*2026-12-22 21:02*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797959920_50490_big.jpg&q=75"></div><p align="center"><em>Image 10</em></p>
-
-白通社明斯克12月22日电 白通社记者报道，共和国院主席娜塔莉亚·科恰诺娃在通过视频会议形式举行的议会间委员会第一次会议上指出，白俄罗斯国民会议与古巴共和国全国人民政权代表大会议会间合作委员会会议强调白俄罗斯议员与古巴议会代表及全体古巴人民的政治团结。
-
-娜塔莉亚·科恰诺娃说：“今天白俄罗斯与古巴议会间委员会会议具有特殊象征意义，它强调白俄罗斯议员与古巴议会代表及全体古巴人民在捍卫本国主权和领土完整决心上的政治团结。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FANSN0982_result.jpg&q=75"></div><p align="center"><em>Image 11</em></p>
-
-共和国院议长提请注意，白俄罗斯议员多次通过声明，要求取消美国对古巴实施的贸易和经济封锁，并补充说白俄罗斯在联合国始终支持有关这一问题的决议。今天批准了议会间委员会联合声明文本，其中再次确认对古巴的坚定支持。
-
-共和国院主席指出，古巴仍是白俄罗斯在拉丁美洲重要的经贸伙伴，白方有意继续共同工作。去年两国贸易额约为1400万美元。
-
-这位议长指出，在复杂条件下必须利用2014年政府间相互供应协议机制增加双边贸易额。何况向古巴扩大奶粉、黄油、肉罐头和其他食品以及药品、拖拉机设备和备件供应有前景。
-
-娜塔莉亚·科恰诺娃继续说，白俄罗斯与古巴在人文领域（教育、文化、体育、旅游）的合作仍属双边议程优先事项。她通报说，目前正在研究安排古巴儿童到白俄罗斯进行紧急手术的问题。白方确认愿在这方面提供必要支持。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2FANSK0159_result.jpg&q=75"></div><p align="center"><em>Image 12</em></p>
-
-这位议长指出：“白俄罗斯和古巴是忠实朋友。明年两国将庆祝建交35周年，白俄罗斯与古巴合作在所有方向富有成效地发展。”
-
-共和国院主席指出，两国政治关系处于高水平，形成这种信任的高层对话和长期战略伙伴关系的基础作用属于两国领导人，正是他们为全面对话定下基调。
-
-娜塔莉亚·科恰诺娃说：“白俄罗斯和古巴在国际议程大多数问题上观点完全一致，包括必须建立更加公正和诚实的多极世界。两国在国际组织中积极互动、相互支持。白俄罗斯和古巴是始终坚定捍卫本国国家利益、反对外来干涉内政的国家。”
-
-双方支持白俄罗斯与古巴在议会层面保持高水平接触。白俄罗斯和古巴议会层面建立了若干议会间互动机制，包括议会间委员会和工作组。
-
-两国有发达的关系条约法律基础，每年以新的合作协议充实。已签署一系列合作文件，包括两国工会和政党渠道的文件。
-
-订阅我们：
+卢卡申科：经济稳定发展与民众生活舒适度很大程度上取决于能源工作者
 
 普京：欧亚经济联盟已成为多极世界中具备自主能力的独立中心
 
+卢卡申科落实全白俄罗斯人民大会人事决定，免除奥莉加·丘普里斯和七名法官原职务
 
----
-### “世界在求合作，我们却陷在冲突里“卢卡申科谈为何尽快实现和平很重要
+已设立“白俄罗斯民警110周年”纪念奖章
 
-*2026-12-22 20:44*
+太空与法律普及：普京提议在独联体把 2027 年同时定为 “开放太空时代 70 周年年”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797964390_50493_big.jpg&q=75"></div><p align="center"><em>Image 8</em></p>
+"我们的总统"一书英文版推介会在布达佩斯举行
 
-白通社圣彼得堡12月22日电 白通社记者报道，白俄罗斯总统亚历山大·卢卡申科在圣彼得堡与记者交流时谈到，为何现在尽快实现乌克兰冲突和平解决特别重要。
+总统咨文是行动指南：白俄罗斯代表院审议2027年上半年工作计划
 
-总统说：“对我来说与乌克兰相关的最主要、最大的问题是……最令我担忧的最大问题是：我在亚洲、穆斯林世界、非洲与许多国家元首交谈过，我和他们关系良好，他们非常想与我们合作。俄罗斯首先和白俄罗斯今天前所未有地有需求。他们不想要那里那些伟大的及其他国家（白通社注：指西方大国）在波斯湾冲突之后。他们想与我们，即苏联的继承者、法定继承者建立关系。他们记得这一点，尽管新一代已经掌权。他们想要这个。而我们却在这里陷入这场冲突。这是新趋势，它令我担忧，我相信也令俄罗斯总统担忧。我们必须给这些发展中国家机会。”
+涅韦罗夫斯基：强力部门必须准备好捍卫白俄罗斯主权和边界
 
-回应记者“欧洲在使绊子”的评论时，亚历山大·卢卡申科说：“这是竞争。我不想在这里夸大。这是竞争。而有时，正如我们白俄罗斯人所说，‘瞎胡闹’，某种不理智的企图。何必给我们使绊子？何况也不会得逞。”
+波兰将恢复通过白波边境“库兹尼察-比亚沃斯托茨卡”检查站放行货车和大巴
 
-总统提醒自己的论点：如果连俄罗斯这样的大型核大国的外汇储备都被冻结了，那其他国家更不用说。国外看到了并明白这一点。
-
-亚历山大·卢卡申科将当前国际混乱和无序与以下情况联系起来：“首先对世界局势负有责任的霸主，没有像应当的那样、按他们所说的民主正常方法履行自己的义务。因此就诉诸（其他方法，白通社注）：打击这个，打击那个。而我们就这样默默承受一切。某个国家领导人的全家被杀（白通社注：指伊朗事件），这正常吗？这不正常。”
-
-订阅我们：
-
-
----
-### 雷任科夫：扩大伙伴关系将加强欧亚经济联盟在国际舞台上的作用
-
-*2026-12-22 20:40*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797959745_50489_big.jpg&q=75"></div><p align="center"><em>Image 8</em></p>
-
-白通社圣彼得堡12月22日电 白通社记者报道，白俄罗斯外交部长马克西姆·雷任科夫在圣彼得堡欧亚经济联盟峰会期间向记者表示，白俄罗斯完全支持欧亚经济联盟国际定位方面的工作。
-
-马克西姆·雷任科夫指出，许多白俄罗斯伙伴与欧亚经济联盟发展合作，包括越南、印度尼西亚、印度、阿联酋等国家。一体化联合体形式的互动也对双边关系产生积极影响。
-
-白俄罗斯外长强调：“同意某些优惠或某些条件时，我们明白，把这些国家拉近我们的组织将为在这些国家贸易、实施重要联合倡议提供额外机会。因此我们完全支持本组织国际定位方面的工作。”
-
-据报道，12月22日在圣彼得堡最高欧亚经济理事会会议上，缅甸和尼加拉瓜获得欧亚经济联盟观察员国地位。
-
-马克西姆·雷任科夫补充说：“欧亚经济联盟国家与这些国家的贸易额在增长，联合项目在增加，未来也有积累。当然，我们通过这种伙伴关系的棱镜来审视加强本组织作用。”
-
-订阅我们：
-
-普京：欧亚经济联盟已成为多极世界中具备自主能力的独立中心
-
-
----
-### 白俄罗斯与中国讨论安全领域合作前景
-
-*2026-12-22 20:24*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797960270_50492_big.jpg&q=75"></div><p align="center"><em>Image 9</em></p>
-
-白通社明斯克12月22日电 白通社从安全会议国务秘书处获悉，白俄罗斯安全会议国务秘书亚历山大·沃尔福维奇在对中国访问期间，12月22日会见了中共中央政治局委员、中央政法委员会书记陈文清。
-
-亚历山大·沃尔福维奇强调：“白俄罗斯高度重视与中国合作。我们战略关系的牢固基础是在国家最高层奠定的。我们对当代世界格局看法一致。我们主张在国际法准则基础上保障普遍和不可分割的安全。国家元首亚历山大·卢卡申科12月17日向白俄罗斯人民发表咨文时特别指出了与中国合作的特殊作用。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fvns%2Fimage_2026-12-22_19-07-09.png&q=75"></div><p align="center"><em>Image 10</em></p>
-
-安全会议国务秘书在与记者交谈时指出，会谈讨论了国际和地区安全现实问题、双边协作现状和务实发展前景、两国相关部门联合工作。特别关注反恐和反极端主义、网络犯罪经验交流、人工智能技术调节和使用问题。
-
-双方表示有意发展白俄罗斯与中国全天候全面战略协作，并确定了两国安全领域协作前景方向。
-
-订阅我们：
-
-普京：欧亚经济联盟已成为多极世界中具备自主能力的独立中心
+总统冰球队赢得共和国冰球联盟新赛季第二场比赛
 
 
 ---
@@ -427,305 +1303,3 @@
 订阅我们：
 
 普京：欧亚经济联盟已成为多极世界中具备自主能力的独立中心
-
-
----
-### 谢尔盖延科谈与古巴议员合作：重要的是将政治信任转化为具体成果
-
-*2026-12-22 20:12*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797959580_50488_big.jpg&q=75"></div><p align="center"><em>Image 11</em></p>
-
-白通社明斯克12月22日电 白通社记者报道，众议院议长伊戈尔·谢尔盖延科在通过视频会议形式举行的议会间委员会第一次会议上指出，将高水平政治信任转化为具体成果，是白俄罗斯国民会议与古巴全国人民政权代表大会议会间合作委员会的任务。
-
-伊戈尔·谢尔盖延科说：“白俄罗斯共和国与古巴共和国议会间委员会第一次会议的举行，是多年富有成效对话和落实合作协议的必然结果，该协议为新形式互动奠定了牢固基础。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fhockey%2FANSN0840_result.jpg&q=75"></div><p align="center"><em>Image 12</em></p>
-
-据他所说，议会间委员会的任务在于将高水平政治信任转化为具体成果，成为议会监督国家间协议执行的有效工具。
-
-据众议院议长说，明斯克和哈瓦那由不可动摇的战略伙伴关系纽带相连。古巴对白俄罗斯来说是拉丁美洲和加勒比地区的关键可靠盟友。
-
-伊戈尔·谢尔盖延科强调，两国领导人亚历山大·卢卡申科和米格尔·马里奥·迪亚斯-卡内尔·贝尔穆德斯的友谊在双边关系中发挥重要作用。他指出，白俄罗斯国家元首多次强调：“白俄罗斯准备为古巴做一切可能的事，做局势允许的一切。”这位议长说：“这些话不是外交辞令，而是我们合作的原则。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FANSN0982_result.jpg&q=75"></div><p align="center"><em>Image 13</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FANSK0381_result.jpg&q=75"></div><p align="center"><em>Image 14</em></p>
-
-伊戈尔·谢尔盖延科指出，他去年受总统委托代表白俄罗斯出席越南独立80周年庆祝活动，其间与古巴总统简短会晤，给他留下最温暖的印象。他说：“我再次确信白俄罗斯与古巴关系前景的严肃性。”
-
-据众议院议长说，两国在世界政治关键问题上表现出完全一致。在欧亚经济联盟、金砖国家、各国议会联盟、拉美议会、不结盟运动等多边联合体框架内的互动意义重大，那里发出捍卫公正多极世界秩序的声音。
-
-政府间经贸合作委员会的工作也期待取得应有成效，白俄罗斯议员已参与其工作。国民会议两院青年委员会与古巴全国人民政权代表大会青年事务委员会建立密切联系受到积极评价。
-
-谈到议会间委员会工作，伊戈尔·谢尔盖延科指出必须确定联合活动的明确方向。议员可以作出贡献的绝对优先方向包括：激活经贸和投资合作、促进贸易额增长和产品供应多元化、消除壁垒并为企业创造最有利条件。优先方向包括机械制造、农业、产业协作、技术互动。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FANSK0159_result.jpg&q=75"></div><p align="center"><em>Image 15</em></p>
-
-伊戈尔·谢尔盖延科指出，科学、教育、文化、旅游、青年政策领域有严肃积累，这是加强两国人民友谊的基础。
-
-议会间委员会第一次会议总结了议会间友好小组工作成果，讨论了为发展双边关系扩大可能性。
-
-众议院议长表示相信，议会间委员会将成为有效、常设的机制。每项通过的决定都应带来益处，在不同项目中得到落实。
-
-订阅我们：
-
-普京：欧亚经济联盟已成为多极世界中具备自主能力的独立中心
-
-
----
-### 卢卡申科：不能没有欧洲参与就讨论欧洲安全
-
-*2026-12-22 19:45*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797961445_50487_big.jpg&q=75"></div><p align="center"><em>Image 9</em></p>
-
-白通社圣彼得堡12月22日电 白通社记者报道，白俄罗斯总统亚历山大·卢卡申科在圣彼得堡回答记者提问时，就欧洲是否应参加乌克兰冲突调解谈判表态。
-
-国家元首说：“要看讨论什么。普京总统完全正确：要讨论欧洲安全问题，就必须知道欧洲人想要什么。如果欧洲人谈欧洲安全，那么当然，没有欧洲怎么讨论这个安全？”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F4801-2_result-1.jpg&q=75"></div><p align="center"><em>Image 10</em></p>
-
-亚历山大·卢卡申科同时呼吁：“不要低估欧洲。这是高技术国家。因此需要与它们交谈和协商，我们有能力做到。所以我不排除近期能达成协议。我们无处可退。我们必须达成协议。”白俄罗斯领导人强调：“何况正如我常说的，战争在我们头脑中实际上已经结束。因此我们应从这里出发并朝这个方向走。既然说了‘A’，就应说‘B’，一步步走向实现和平。要进入我们小伙子们在那里（白通社注：在前线）所处的状态。”
-
-订阅我们：
-
-
----
-### 卢卡申科谈欧亚经济联盟领导人关于亚美尼亚公投期限的决定
-
-*2026-12-22 19:24*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797957591_50485_big.jpg&q=75"></div><p align="center"><em>Image 9</em></p>
-
-白通社圣彼得堡12月22日电 白通社记者报道，白俄罗斯总统亚历山大·卢卡申科在圣彼得堡回答记者提问时，介绍了最高欧亚经济理事会小范围会议如何讨论亚美尼亚问题。亚美尼亚需要决定是留在欧亚经济联盟还是选择融入欧盟的道路。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fvns%2F4801-2_result.jpg&q=75"></div><p align="center"><em>Image 10</em></p>
-
-国家元首回顾说，亚美尼亚通过了关于启动加入欧盟进程的法律。亚历山大·卢卡申科说：“我们（白通社注：在欧亚经济联盟中）从那一刻起本应暂停（白通社注：亚美尼亚）参与欧亚经济联盟。但我们谨慎地、在同俄罗斯的提议下表示：你们想就此举行公投，我们支持你们，举行吧。帕希尼扬请求把这一活动安排在（白通社注：2027年）12月1日前。我们又退让了，说：好吧，亚美尼亚人民的利益宝贵得多；你们想在12月1日前与亚美尼亚人民一起决定是加入欧盟还是留在欧亚经济联盟，那就决定吧，我们等着。这是（白通社注：会议）扩大范围上未谈到的决定，但在小范围会议上我们应尼科尔·帕希尼扬的请求通过了这样的决定。”
-
-峰会成果表明，白俄罗斯、哈萨克斯坦、吉尔吉斯斯坦和俄罗斯总统通过了联合声明。国家元首们注意到亚美尼亚总理关于2027年就亚美尼亚继续留在欧亚经济联盟举行全国公投的声明。文件说：“我们赞同亚美尼亚共和国总理尼科尔·帕希尼扬关于在亚美尼亚共和国举行上述公投必要性的立场，并期待公投在2027年12月1日前举行。”
-
-订阅我们：
-
-
----
-### 卢卡申科谈尽快缔结乌克兰和平的条件：“问题全在乌克兰总统”
-
-*2026-12-22 18:37*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797954108_50482_big.jpg&q=75"></div><p align="center"><em>Image 9</em></p>
-
-白通社圣彼得堡12月22日电 白通社记者报道，白俄罗斯总统亚历山大·卢卡申科在回答记者提问时表示，如果乌克兰总统弗拉基米尔·泽连斯基朝着和平方向迈出步骤，那么和平最早可在明年第一季度缔结。
-
-记者问国家元首关于普遍认为和平不可能早于春天实现的看法。白俄罗斯领导人说：“目前我和弗拉基米尔·弗拉基米罗维奇没有讨论这个问题，尽管昨天和今天在一般圈子里尽可能触及了这个问题。一个条件：如果弗拉基米尔·亚历山德罗维奇·泽连斯基朝着和平方向迈出步骤，那么我们可以在明年第一季度缔结和平，不必等到春天。问题全在乌克兰总统。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2F4801-2_result.jpg&q=75"></div><p align="center"><em>Image 10</em></p>
-
-总统指出：“战争在头脑中已经结束（白通社注：战争）。但如果它在头脑中结束了，那么请相信，现实也不远了（白通社注：指现实中结束战争）。”他说：“我不想在这里预言这会在何时发生等等，我们会看到的。阻碍是一个人的立场，即弗拉基米尔·泽连斯基。现在必须坐到谈判桌前，确定我们今后如何行动。我认为俄罗斯总统有能力采取这些步骤。”
-
-亚历山大·卢卡申科同时表示，也许现在不应说乌克兰总统不合法：“战争在进行。对乌克兰来说这是战争。战争条件下举行什么选举？为什么我们谈这个，俄罗斯也在谈，我们这里也在谈？因为我们试图推动弗拉基米尔·泽连斯基进行这些谈判。我们的各种推动和动作没有结果。所以我们才谈到合法性。”
-
-白俄罗斯总统指出，这不会有什么结果，“在这种压力下泽连斯基不会下台”。他最后说：“也许应该对特朗普、普京、对我、对其他人谈这个。但问题不在这里。所有想要和平的人都应尝试与他正常交谈。首先是欧洲人。”
-
-订阅我们：
-
-
----
-### 卢卡申科确认白俄罗斯愿继续协助俄罗斯与乌克兰交换战俘
-
-*2026-12-22 18:36*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797955116_50483_big.jpg&q=75"></div><p align="center"><em>Image 8</em></p>
-
-白通社圣彼得堡12月22日电 白通社记者报道，白俄罗斯总统亚历山大·卢卡申科确认白俄罗斯愿继续协助俄罗斯与乌克兰交换战俘。他在圣彼得堡回答记者关于如果新年前发生新的交换白俄罗斯是否会提供帮助时作出上述表示。
-
-总统说：“我认为这个问题纯属反问。如果举行这样的交换、达成交换协议，白俄罗斯不会拖后腿。我们一定会在最高水平上做好一切。我甚至敢说，我们会做得比任何人都好。”
-
-回答关于美国总统特使最近访问白俄罗斯的问题时，亚历山大·卢卡申科说：“他们不是飞到我们这里。不是飞给我，也不是飞给白俄罗斯人。他们是飞到俄罗斯人、白俄罗斯人和乌克兰人那里。飞到戈梅利（白通社注：那里进行了大规模战俘交换）。他们事先请我提供帮助和支持，以便降落、接待、安置和开展工作。我们全做了。他们感谢我们，并说他们在任何其他国家都没有在这里感到这么舒适。”
-
-亚历山大·卢卡申科还提醒说，唐纳德·特朗普的女婿贾里德·库什纳的祖先曾生活在白俄罗斯。
-
-订阅我们：
-
-
----
-### 卢卡申科指出世界对欧亚经济联盟的兴趣在增长
-
-*2026-12-22 18:00*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797952635_50480_big.jpg&q=75"></div><p align="center"><em>Image 16</em></p>
-
-白通社圣彼得堡12月22日电 白通社记者报道，白俄罗斯总统亚历山大·卢卡申科在圣彼得堡最高欧亚经济理事会扩大范围会议上表示，欧亚经济联盟继续是国际经济关系的积极主体，对其兴趣在增长。
-
-国家元首简要总结了欧亚经济联盟国际合作的年度成果。具体而言，过去一年与蒙古的临时贸易协定和与阿拉伯联合酋长国的经济伙伴关系协定生效。与印度尼西亚的自由贸易协定批准工作即将完成。
-
-白俄罗斯领导人说：“今天我们启动与巴基斯坦的谈判。津巴布韦、约旦、突尼斯即将跟进。与印度的进程活跃起来。坦率地说，谈判对手不简单，但对我们来说是最重要的伙伴。重要的是尽快完成与新德里的工作，同时捍卫我们的利益。这些利益对欧亚经济联盟自由贸易协定的所有参与方来说简单而普遍，即确保进入新的有前景市场，同时保持对敏感国家行业的平衡保护水平。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FST1_3491_result-1.jpg&q=75"></div><p align="center"><em>Image 17</em></p>
-
-总统指出，欧亚经济联盟观察员制度在加强联盟国际威望方面发挥重要作用。本次峰会成果是，缅甸和尼加拉瓜加入这类国家行列。
-
-白俄罗斯国家元首感谢俄罗斯总统弗拉基米尔·普京在好客的俄罗斯北方首都保持新年前总结一体化工作的良好传统。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FST1_1764_result.jpg&q=75"></div><p align="center"><em>Image 18</em></p>
-
-总统指出，今年以一系列对联盟意义重大的倡议为标志，这些倡议为欧亚经济联盟注入额外动力，扩大了一体化合作前景。
-
-国家元首指出：“我们许多方向看到积极态势。前9个月欧亚经济联盟GDP增长1.3%，与第三国商品贸易增长超过14%，相互贸易增长11.5%。通胀和失业率处于控制之下。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fhockey%2FST1_4048_result.jpg&q=75"></div><p align="center"><em>Image 19</em></p>
-
-哈萨克斯坦之后，吉尔吉斯斯坦接任欧亚经济联盟机构主席国。亚历山大·卢卡申科强调：“我相信这将成为联盟发展的重要阶段。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FST1_1783_result.jpg&q=75"></div><p align="center"><em>Image 20</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FST1_1776_result.jpg&q=75"></div><p align="center"><em>Image 21</em></p>
-
-新年前夕，他祝愿峰会参与者和各国公民幸福、健康、安康，祝愿欧亚经济联盟进步繁荣。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FGOR_1189_result.jpg&q=75"></div><p align="center"><em>Image 22</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FGOR_8467_result.jpg&q=75"></div><p align="center"><em>Image 23</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FGOR_3686_result-1.jpg&q=75"></div><p align="center"><em>Image 24</em></p>
-
-订阅我们：
-
-
----
-### 国际击剑联合会因不允许白俄罗斯人和俄罗斯人参赛而将一系列赛事移出欧盟
-
-*2026-12-22 17:30*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1797944114_50473_big.jpg&q=75"></div><p align="center"><em>Image 8</em></p>
-
-白通社明斯克12月22日电 白通社援引国际击剑联合会新闻处消息报道，国际击剑联合会将原计划在欧盟境内举行的赛事移至其他国家。
-
-这一决定与欧盟对白俄罗斯和俄罗斯运动员的制裁有关，制裁禁止他们在欧盟境内以国家标志参赛。国际击剑联合会指出，在赛事组织国联合会无法提供对所有承办方具有约束力的保证后，批准了新的赛事地点。
-
-该联合会声明中说：“国际击剑联合会迅速为即将举行的比赛找到了新的组织者，同时保留了原定日期，以便所有运动员能按计划日程继续赛季。国际击剑联合会的优先事项是为所有队伍创造平等条件，并尽量减少对其备战计划的负面影响。运动员利益始终是关注中心。”
-
-结果，花剑世界杯分站赛（2027年1月）从法国移至格鲁吉亚；重剑世界杯分站赛（2月）从德国移至巴西；佩剑世界杯分站赛（2月）从意大利移至格鲁吉亚；花剑大奖赛分站赛（2月）从意大利移至埃及；佩剑世界杯分站赛（3月）从匈牙利和保加利亚移至中国。
-
-订阅我们：
-
-
----
-### 迪拜成立白俄罗斯商业理事会
-
-*2026-12-21 19:54*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797883728_50462_big.jpg&q=75"></div><p align="center"><em>Image 8</em></p>
-
-白通社明斯克 12 月 21 日电 白通社从外交部新闻处报道。白俄罗斯商业理事会在迪拜商会主持下成立。
-
-理事会的主要任务是把在阿联酋的白俄罗斯工商界联合起来，推动本国商品和服务进入阿联酋市场，为白俄罗斯经济吸引投资，落实联合经贸和投资项目。
-
-理事会的优先工作包括：为白俄罗斯企业进入阿联酋市场提供实际帮助、寻找合作伙伴，以及组织商务考察和行业活动。
-
-在迪拜商会平台上开展工作，可以让理事会扩大同在该地区设点的行业组织和外国国家商业理事会的往来，包括借此把白俄罗斯产品推向第三国市场。
-
-订阅我们：
-
-
----
-### 涅韦罗夫斯基：强力部门必须准备好捍卫白俄罗斯主权和边界
-
-*2026-12-21 15:00*
-
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1797850464_50445_big.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 8</em></p>
-
-白通社明斯克12月21日电 白通社报道。白俄罗斯强力部门必须准备好保障国家主权和边界不受侵犯。安全会议第一副国务秘书、第七届全白俄罗斯人民大会参与者亚历山大·涅韦罗夫斯基向白通社记者作出上述表示。
-
-他表示："我们必须努力使国家不失去主权。基于全白俄罗斯人民大会上提出的我国防御能力原则，我们应当向前看并保卫自己的国家。"
-
-亚历山大·涅韦罗夫斯基提醒说，总统宣布明年将继续对国家安全保障体系的强力部门进行检查。据这位全白俄罗斯人民大会参与者介绍，这对于保持战备状态和使军人集中精力执行保卫国家的任务十分必要。他强调："今天我国边界及周边局势相当复杂，因此必须更加重视战斗训练。"
-
-订阅我们：
-
-
----
-### 卢卡申科：经济稳定发展与民众生活舒适度很大程度上取决于能源工作者
-
-*2026-12-22 09:00*
-
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1797920140_50463_big.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 8</em></p>
-
-白通社明斯克 12 月 22 日电 白通社从白俄罗斯领导人新闻处报道。白俄罗斯总统亚历山大・卢卡申科向能源行业从业者及行业老战士送上能源工作者日的祝贺。
-
-国家元首指出，能源工作者高效协同的工作，在很大程度上决定着白俄罗斯经济的稳定发展与民众生活舒适度。
-
-贺词中写道：“即将过去的一年，是提升国家能源潜力进程中又一个扎实的台阶。白俄罗斯核电站自投运以来，发电量已突破 700 亿千瓦时。多处大型能源设施改造工程竣工，电网与热力管网更新工作持续推进。越来越多家庭得以使用电力供暖、为电动汽车充电。这些成果，是白俄罗斯能源工作者专业素养、责任担当与奉献精神的结晶。”
-
-总统专门向行业老战士致以谢意，感谢他们多年的建设付出、传承优良传统，并培养出合格的后继人才。
-
-亚历山大・卢卡申科相信，能源工作者今后仍将顺利完成各项既定任务，不断为亲爱的白俄罗斯增添新成就。总统祝愿能源工作者及其亲友身体健康、幸福美满、家庭和睦，头顶永享和平。
-
-订阅我们：
-
-
----
-### 卢卡申科落实全白俄罗斯人民大会人事决定，免除奥莉加·丘普里斯和七名法官原职务
-
-*2026-12-21 13:35*
-
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1797849467_50443_big.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 8</em></p>
-
-白通社明斯克12月21日电 白通社从白俄罗斯领导人新闻处获悉。白俄罗斯总统亚历山大·卢卡申科12月21日签署命令，落实第七届全白俄罗斯人民大会第三次会议关于宪法法院和最高法院组成的人事决定。
-
-奥莉加·丘普里斯因转任选举产生的公职，被免去白俄罗斯共和国总统办公厅副主任职务。全白俄罗斯人民大会决定选举她为白俄罗斯宪法法院法官。
-
-同样，七名在全白俄罗斯人民大会会议上当选进入最高法院的法官被免去原职务。他们是：塔季扬娜·巴特拉科娃、叶连娜·古里耶娃、维奥莱塔·扎克热夫斯卡娅、薇拉·马尔金娜、拉里萨·纳扎连科、娜塔莉亚·佩金娜和维亚切斯拉夫·图列伊科。
-
-订阅我们：
-
-
----
-### 已设立“白俄罗斯民警110周年”纪念奖章
-
-*2026-12-21 14:01*
-
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1797852918_50446_big.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 8</em></p>
-
-白通社明斯克12月21日电 白通社从白俄罗斯国家元首新闻处获悉。白俄罗斯总统亚历山大·卢卡申科12月21日签署第448号命令，设立“白俄罗斯民警110周年”纪念奖章。
-
-文件批准了纪念奖章条例、奖章说明及其证书样本。
-
-奖章正面为内务部徽章彩色图案，周围是国家旗帜纹饰、“1917”和“2027”数字，以及“服务法律、人民、祖国！”字样。
-
-“白俄罗斯民警110周年”纪念奖章将授予内务机关工作人员和文职人员、军人（义务兵除外）以及内务部内卫部队文职人员，以表彰其公务活动中的突出成绩。
-
-奖章还将授予内务机关和内卫部队老兵、白俄罗斯和其他国家机关官员，以及在打击犯罪、维护法律秩序和保障公共安全领域发展完善工作中作出重大贡献的其他人员。
-
-订阅我们：
-
-
----
-### 太空与法律普及：普京提议在独联体把 2027 年同时定为 “开放太空时代 70 周年年”
-
-*2026-12-21 21:25*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797883485_50461_big.jpg&q=75"></div><p align="center"><em>Image 10</em></p>
-
-白通社明斯克 12 月 21 日电 白通社报道。俄罗斯总统弗拉基米尔・普京在圣彼得堡独联体国家领导人非正式会晤上提议，在独联体把 2027 年定为 “开放太空时代 70 周年年”。
-
-谈到独联体各国在各方向的合作，这位俄罗斯领导人说：“还有一个高技术领域，我们各国保持着紧密协作，就是太空探索。这方面我们也积累了扎实的共同成果、经验和传统。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F6126_result.jpg&q=75"></div><p align="center"><em>Image 11</em></p>
-
-俄罗斯总统提醒说，2027 年是第一颗人造地球卫星上天 70 周年。人类历史的太空时代正是从那时开始的。弗拉基米尔・普京说：“之后苏联实现了首次载人航天飞行、首次太空行走，建起了第一座轨道站。这些成绩离不开所有加盟共和国的贡献。即将到来的周年是个好由头，不光回顾我们各国在太空的了不起的共同成就，还要把力量聚起来，活跃合作。所以，如果同事们支持，可以在独联体范围内宣布 2027 年为‘开放太空时代 70 周年年’。这是我们的共同功劳。”
-
-俄罗斯总统提议责成独联体执行委员会尽快就此准备议定书决定。他说：“我们的办公厅、外交部、对口部门和机构，则制定并落实相应活动的计划。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F0912%2FST1_6672_result-1.jpg&q=75"></div><p align="center"><em>Image 12</em></p>
-
-弗拉基米尔・普京还说：“我认为，这一步除了别的意义，也能自然地融入独联体范围内正在开展的普及共同历史、守护历史记忆的工作。”
-
-值得一提的是此前已决定宣布 2027 年为独联体 “法律普及年”。独联体国家元首理事会 2024 年 10 月 8 日在莫斯科会议上作出了相应决定。在独联体设立 “法律普及年” 的倡议最初由白俄罗斯方面提出。筹办和举办该年的活动计划，在 12 月 11 日莫斯科举行的独联体政府首脑理事会会议上批准，白俄罗斯总理亚历山大・图尔钦出席。
-
-可见，2027 年在独联体很可能会以两个主题为标志。这种做法在独联体有过先例。比如 2008 年是交通年和文学阅读年，2010 年是科学与创新年和 1941—1945 年伟大卫国战争老战士年。2011 年和 2012 年同样各有两个主题。
-
-自 2013 年起，独联体国家元首理事会改为每年选一个主题。唯一一次双重命名的例外是 2025 年：伟大卫国战争胜利 80 周年年 —— 反纳粹斗争中的和平与团结年。
-
-订阅我们：

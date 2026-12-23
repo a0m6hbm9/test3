@@ -1,3 +1,37 @@
+### 辞职部长可进办公室收拾物品·首相署：须遵守安全管控程序
+
+*2026-12-23 18:18｜BERNAMA*
+
+辞职部长可进办公室收拾物品·首相署：须遵守安全管控程序
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F267bfcc1919a8bdaeade3974a1bafe815e7c5ae2d564a&q=75"></div>
+
+（布城23日马新社讯）首相署指出，辞职的正副部长获准进入各自办公室，收拾及取回个人物品，但必须遵守政府所制定的安全管控程序。
+
+首相署发文告说，有关许可是根据《政府政权更迭及行政成员更替期间资产、文件及人员管控指南》作出。
+
+“这项指南由政府首席安全官办公室（CGSO）发布，根据1972年官方机密法令及安全指令（2017年修订版）的相关条款制定。
+
+“因此，此事必须与各自部门的行政单位协调，并严格按照既定的安全管控程序执行。”
+
+文告指出，这项举措旨在确保政府利益始终得到保障，尤其是官方文件、政府资产及机密信息的安全，同时兼顾前行政成员取回个人物品的安排。
+
+“政府始终致力确保每一项行政成员更替程序有序、透明且审慎地进行，并严格遵循现行的政府安全条例与程序。”
+
+昨日有消息声称，已辞职的正副部长尚未获得进入各自办公室整理个人物品的权限。
+
+RelatedNews Recommended
+
+反贪会与半岛森林局加强合作 · 遏制森林资源管理纰漏和贪污
+
+甲首长：与联邦政府关系良好 · 政治分歧不应影响履行职责
+
+PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”，树立移动交易新标杆
+
+標籤：辞职部长可进办公室收拾物品·首相署：须遵守安全管控程序、news malaysia
+
+
+---
 ### 卡立诺丁明日提呈辞职信·辞去防长职及拒副揆献议
 
 *2026-12-23 17:11｜BERNAMA*
@@ -38,10 +72,6 @@
 
 他指出，这项采购将完善LCS的舰对舰作战能力，同时满足此前提出的相关能力需求。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9232ad0aa050599e63478286e569c5336b2b8652cafb6-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F03e560642ccc11ea55187c6cb05131456b2b76ea50a0e-medium&q=75"></div>
-
 標籤：卡立诺丁明日提呈辞职信·辞去防长职及拒副揆献议、news malaysia
 
 
@@ -75,8 +105,6 @@ redBus首席商务官克里斯南拉马斯瓦米指出，过往出行趋势显�
 “为鼓励早鸟订票，redBus于2027年农历新年期间推出促销码 HUAT88，巴士、渡轮及活动门票最高可享 70% 折扣。
 
 “2027年农历新年巴士车票现已透过 redBus 手机应用程式（iOS 及 Android）与官网 www.redbus.sg 放预订。”
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9232ad0aa050599e63478286e569c5336b2b8652cafb6-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：新马农历年巴士需求看涨 · 2月4及5日料迎返乡高峰、news malaysia
 
@@ -118,37 +146,7 @@ redBus首席商务官克里斯南拉马斯瓦米指出，过往出行趋势显�
 
 此外，警方也冻结位于巴生谷以外的3块土地和一栋独立式洋房，总估值达65万令吉。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9232ad0aa050599e63478286e569c5336b2b8652cafb6-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：黄金投资案：警方鉴定数组织疑受雇助运作、news malaysia
-
-
----
-### 东铁学校假期及新年增16班次·EOSB：额外提供6800个座位
-
-*2026-12-23 15:25｜BERNAMA*
-
-东铁学校假期及新年增16班次·EOSB：额
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4b95590f4508c9db8e696f1b95c11e7c6b2b41eda511a&q=75"></div>
-
-（吉隆坡23日马新社讯）东海岸铁路（ECRL）营运私人有限公司（EOSB）将增开16个班次，提供6800个座位，以满足学校假期及2027年新年期间增加的出行需求。
-
-EOSB发文告指出，这些增开服务将于12月24日，以及12月28日至31日运行。
-
-“有关列车服务涵盖哥打峇鲁至苏丹阿末沙城（KotaSAS），以及哥打峇鲁至鹅唛的路线。”
-
-12月24日将增开2趟列车，分别是K21列车（哥打峇鲁至苏丹阿末沙城）及K22列车（苏丹阿末沙城至哥打峇鲁）；12月28日则增开3趟列车，包括上述两趟列车，以及M312列车（鹅唛至哥打峇鲁）。
-
-此外，12月29日和30日每天增开趟列车，包括K21及K22列车，以及M311列车（哥打峇鲁至鹅唛）和M312列车；12月31日则增开3趟列车，包括K21及K22列车，以及M311列车。
-
-“所有增开列车服务的车票将于今日中午12时起开售，公众可通过东铁官网www.ecrl.com.my，以及各东铁车站的售票柜台购票。”
-
-当局建议民众提早规划行程及购票，以确保假期期间出行顺畅。
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9232ad0aa050599e63478286e569c5336b2b8652cafb6-medium?w=1200&ssl=1&quality=75"></div>
-
-標籤：东铁学校假期及新年增16班次·EOSB：额外提供6800个座位、news malaysia
 
 
 ---
@@ -188,8 +186,6 @@ EOSB发文告指出，这些增开服务将于12月24日，以及12月28日至31
 
 此前，这两名警员的代表律师卡马希山说，随着苏海利于10月21日在刑事法典第323条文（蓄意伤人）之下被控，他们入禀民事诉讼。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9232ad0aa050599e63478286e569c5336b2b8652cafb6-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：苏海利民事诉讼案：地庭2月12日审裁两项申请、news malaysia
 
 
@@ -226,8 +222,6 @@ EOSB发文告指出，这些增开服务将于12月24日，以及12月28日至31
 
 苏海利代表律师包括拿督罗沙阿兹敏、拿督雅谷莫哈末、拿督峇吉星博士、拿督阿克伯丁、拿督阿末再迪、莫哈末尤诺斯、莫哈末拉菲克及冯吉祥。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9232ad0aa050599e63478286e569c5336b2b8652cafb6-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：苏海利涉伤警案1月21日过堂 · 法庭同日裁决索取文件申请、news malaysia
 
 
@@ -257,8 +251,6 @@ EOSB发文告指出，这些增开服务将于12月24日，以及12月28日至31
 另外，阿都拉勿夫提名国盟国家宏愿党望万州议员莫哈末亚兹出任副议长，并获得掌管宗教、企业家发展、合作社及生活成本事务行政议员拿督莱士雅欣附议，同样获得24名州议员支持及4人弃权。
 
 在第16届甲州选举中选的28名州议员今天宣誓就职，其中21人来自国阵，希盟和国盟各4人及3人。
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9232ad0aa050599e63478286e569c5336b2b8652cafb6-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：甲州议会：末拉威获选出任议长、news malaysia
 
@@ -290,9 +282,33 @@ EOSB发文告指出，这些增开服务将于12月24日，以及12月28日至31
 
 此外，警方也冻结位于巴生谷以外的3块土地和一栋独立式洋房，总估值达65万令吉。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9232ad0aa050599e63478286e569c5336b2b8652cafb6-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：黄金投资案：警获174投报、损失总额约三百万、news malaysia
+
+
+---
+### 东铁学校假期及新年增16班次·EOSB：额外提供6800个座位
+
+*2026-12-23 18:20｜BERNAMA*
+
+东铁学校假期及新年增16班次·EOSB：额
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4b95590f4508c9db8e696f1b95c11e7c6b2b41eda511a&q=75"></div>
+
+（吉隆坡23日马新社讯）东海岸铁路（ECRL）营运私人有限公司（EOSB）将增开16个班次，提供6800个座位，以满足学校假期及2027年新年期间增加的出行需求。
+
+EOSB发文告指出，这些增开服务将于12月24日，以及12月28日至31日运行。
+
+“有关列车服务涵盖哥打峇鲁至苏丹阿末沙城（KotaSAS），以及哥打峇鲁至鹅唛的路线。”
+
+12月24日将增开2趟列车，分别是K21列车（哥打峇鲁至苏丹阿末沙城）及K22列车（苏丹阿末沙城至哥打峇鲁）；12月28日则增开3趟列车，包括上述两趟列车，以及M312列车（鹅唛至哥打峇鲁）。
+
+此外，12月29日和30日每天增开趟列车，包括K21及K22列车，以及M311列车（哥打峇鲁至鹅唛）和M312列车；12月31日则增开3趟列车，包括K21及K22列车，以及M311列车。
+
+“所有增开列车服务的车票将于今日中午12时起开售，公众可通过东铁官网www.ecrl.com.my，以及各东铁车站的售票柜台购票。”
+
+当局建议民众提早规划行程及购票，以确保假期期间出行顺畅。
+
+標籤：东铁学校假期及新年增16班次·EOSB：额外提供6800个座位、news malaysia
 
 
 ---
@@ -326,47 +342,35 @@ MyCC首席执行员拿督哈芝依斯干达指出，企业承认违法责任，�
 
 他补充，承认违法责任也进一步印证MyCC的调查结果，有关结果是经过全面调查得出的，并有强而有力及令人信服的证据支持。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9232ad0aa050599e63478286e569c5336b2b8652cafb6-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：居銮监狱采购涉及围标·6企业遭MyCC开罚136万、news malaysia
 
 
 ---
-### 法米促媒体理事会防范AI滥用 · TikTok检讨记者直播收入待遇
+### 反贪会与半岛森林局加强合作 · 遏制森林资源管理纰漏和贪污
 
-*2026-12-22 18:18｜BERNAMA*
+*2026-12-23 18:39｜BERNAMA*
 
-法米促媒体理事会防范AI滥用 · TikTok
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/aa1ae3877972baaa923e7cfe9ff404d26b2ba4d736744?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6&q=75"></div>
+（布城23日马新社讯）反贪污委员会和大马半岛森林局（JPSM）在情报及执法方面加强战略合作，以遏制国家森林资源管理中的纰漏和贪污现象。
 
-（吉隆坡22日马新社讯）马来西亚媒体理事会（MMM）受促更积极地与社交媒体公司展开讨论，并向媒体从业员获取反馈以鉴定措施，保护他们免受新闻业中人工智能（AI）相关风险及滥用行为的影响。
+反贪会主席拿督斯里阿都哈林说，森林管理、执照发放和税收皆是存在贪污风险的领域，因此，这项合作至关重要。
 
-通讯部长拿督斯里法米说，此举至关重要，以确保媒体从业员了解AI技术发展带来的挑战，并在善用这科技之际不会面对安全风险及滥用的问题。
+他指出，反贪会也通过课程、研讨会及专题论坛分享专业知识，包括通过反贪污学院（MACA）分享法律方面的专业知识。
 
-他指出，个人数据安全是目前主要令人担忧的问题之一，因为最新的AI模型能分析视频录像，即使没有录音也能揭露敏感信息，例如手机密码和个人谈话。
+他说：“反贪会准备在权限范围内，针对监视、情报及法律方面提供咨询与指导。”
 
-他说：“据我们了解，目前已有更先进的前沿模型，相关公司持什么态度？这些模型会带来什么影响，尤其是对媒体？
+他今天配合大马半岛森林局代表团造访反贪会总部，发文告这么说。
 
-“有鉴于此，我已促请马来西亚媒体理事会继续与社交媒体公司展开讨论，同时征询媒体的看法和反馈，了解他们所面对的挑战，或对如何善用AI提出建议。”
+根据文告，双方也讨论继续派驻反贪会官员至大马半岛森林局一事，以加强治理管控，并堵住发生贪污空间和机会。
 
-他今天出席题为“媒体还在呼吸吗？影响力、信任与未来”雪州媒体鸡尾酒论坛后，对记者这么说。
+另一方面，大马半岛森林局总监拿督莫哈末拉迪朱说，这项合作对于应对运作方面的挑战至关重要，包括配额交易、外界人士干预，以及沿海地区和红树林的保护问题。
 
-另外，法米说，随着AI技术应用不断进步，尤其是日益具备自动把录音内容转换为文字的功能，这也引发对新闻工作未来的思考，包括日后一些编采工作是否仍然适宜及有必要。
+“本局也计划整融合人工智能（AI）技术，以提升国家未来在森林监管及执法方面的能力。”
 
-有鉴于此，他说，媒体业必须探讨AI技术使用与滥用之间的界限，再鉴定应对AI发展的最佳方式。
+文告提到，相关综合合作是战略举措，以加强堵住发生贪污的空间和机会，尤其是在收益管理及维护国家森林资源永续方面。
 
-另一方面，法米指出，TikTok将把主流媒体从业员与社交媒体网红创造收入机会不平等的问题，提呈该平台最高管理层重新检讨。
-
-他提到，来自主流媒体机构的记者不获准通过TikTok直播创造收入，有别于网红可在进行直播时收取礼物及打赏。
-
-他认为，这种情况有欠公平，因为双方报道同一场活动，而记者受过训练、具备经验，并拥有新闻职业道德。
-
-他也说，他希望与TikTok进行深入讨论能为媒体从业员带来正面进展，尤其是在确保主流媒体与网红在该平台享有更公平的机会方面。
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9232ad0aa050599e63478286e569c5336b2b8652cafb6-medium?w=1200&ssl=1&quality=75"></div>
-
-標籤：法米促媒体理事会防范AI滥用 · TikTok检讨记者直播收入待遇、news malaysia
+標籤：反贪会与半岛森林局加强合作 · 遏制森林资源管理纰漏和贪污、news malaysia
 
 
 ---
@@ -376,7 +380,7 @@ MyCC首席执行员拿督哈芝依斯干达指出，企业承认违法责任，�
 
 甲首长：与联邦政府关系良好 · 政治分歧不应影响履行职责
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9232ad0aa050599e63478286e569c5336b2b8652cafb6?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F9232ad0aa050599e63478286e569c5336b2b8652cafb6&q=75"></div>
 
 （马六甲23日马新社讯）尽管巫统和国阵表明立场不再支持团结政府，但马六甲州政府和联邦政府将继续维持良好关系。
 
@@ -392,13 +396,11 @@ MyCC首席执行员拿督哈芝依斯干达指出，企业承认违法责任，�
 
 RelatedNews Recommended
 
+反贪会与半岛森林局加强合作 · 遏制森林资源管理纰漏和贪污
+
+辞职部长可进办公室收拾物品·首相署：须遵守安全管控程序
+
 PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”，树立移动交易新标杆
-
-卡立诺丁明日提呈辞职信·辞去防长职及拒副揆献议
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F03e560642ccc11ea55187c6cb05131456b2b76ea50a0e-medium&q=75"></div>
-
-苏海利民事诉讼案：地庭2月12日审裁两项申请
 
 標籤：甲首长：与联邦政府关系良好 · 政治分歧不应影响履行职责、news malaysia
 
@@ -408,7 +410,7 @@ PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”，树立移�
 
 *2026-12-23 14:44｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9fbb70d95789b0c54e9fb699e65cd69d6b2b6dbd71734?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F9fbb70d95789b0c54e9fb699e65cd69d6b2b6dbd71734&q=75"></div>
 
 （布城23日马新社讯）大马反贪污委员会将把资源与专业集中在高贪污风险领域，尤其是涉及公共利益的领域，作为该机构明年的战略重点。
 
@@ -424,43 +426,7 @@ PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”，树立移�
 
 他补充，必须关注关键领域的后备官员培养，以确保反贪会专业能力得以传承与延续。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9232ad0aa050599e63478286e569c5336b2b8652cafb6-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：反贪会明年锁定高贪污风险领域·阿都哈林：提升调查与执法能力、news malaysia
-
-
----
-### 槟城接获179宗汽油质量投诉·内贸部：仅1样本含水量超标
-
-*2026-12-23 13:10｜BERNAMA*
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/6113c9c8044cc6857769787507b587776249621d365b2?w=1200&ssl=1&quality=75"></div>
-
-（乔治市23日马新社讯）尽管接获多宗汽油质量投诉，槟城国内贸易及生活成本部采集的135份RON95汽油样本中，只有一份样本的含水量略微超出允许水平。
-
-国内贸易及生活成本部槟州主任杰根指出，分析结果显示，其余134份样本的含水量均低于0.05%的允许水平。
-
-“我们总共收到179宗关于汽油质量问题的投诉，涉及4个品牌及37家油站。
-
-“针对两个品牌，共开设76份调查档案，至于另外两个品牌，由于投诉内容被证实与此事无关，因此没有开档调查或采集样本。”
-
-他今日在槟州2026年圣诞节价格统制计划（SHMMP）推介礼后，在记者会上这么说。
-
-杰根提到，所采集的汽油样本不仅来自投诉者送往维修厂的车辆，也取自油站、燃油储存库及其他地点。
-
-他说，有关样本的分析结果已提呈至布城内贸部总部，以展开进一步调查及采取后续行动。
-
-对于投诉进展，他说，自11月以来，该部未接获任何有关此事的新投诉。
-
-不过，他指出，少数投诉者疑似试图趁机将车辆原有的损坏问题归咎于汽油质量问题，但在被要求提供证据后，便撤回投诉。
-
-此前，槟州内贸部接获163宗涉及RON95汽油质量问题的投诉，涉及两个油站品牌。
-
-有关课题于今年10月初开始受到关注，当时社交媒体流传有关RON95汽油中混有水分的指控，并将此问题与一些车主在槟城数家油站添油后出现车辆故障联系起来。
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9232ad0aa050599e63478286e569c5336b2b8652cafb6-medium?w=1200&ssl=1&quality=75"></div>
-
-標籤：槟城接获179宗汽油质量投诉·内贸部：仅1样本含水量超标、news malaysia
 
 
 ---
@@ -489,8 +455,6 @@ PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”，树立移�
 同时，视频也展现我国与邻国的友好关系，包括黑木山至沙道的新道路通车仪式、第27届马汶年度领袖磋商会、第13届马新领导人非正式峰会，以及我国在国际层面致力于维护和平及人道精神的坚定立场，包括与缅甸总统敏昂莱展开的外交举措。
 
 安华说，马来西亚作为一个拥有主权、独立、坚持原则及具尊严的国家，将不断充满信心地阔步前行，并持续扮演积极角色，为世界塑造一个更公正和更具人道精神的未来。
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9232ad0aa050599e63478286e569c5336b2b8652cafb6-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：安华回顾2026年外交成果 · 大马在国际舞台发挥作用、news malaysia
 
@@ -531,8 +495,6 @@ PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”，树立移�
 本案主控官为沙巴州检控主任娜兹雅、副检察司沙里尔艾扎及莫哈末沙里尔，所有被告皆无律师代表。
 
 较早前，所有被告在抵达法庭范围及庭讯期间，均受到警方的严密控制。
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9232ad0aa050599e63478286e569c5336b2b8652cafb6-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：7菲籍男子被控持械非法入境·待传通译员认罪与否明揭晓、news malaysia
 
@@ -582,8 +544,6 @@ PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”，树立移�
 
 苏尤迪说，涉案警员已被安置在特别拘留所等待纪律程序；两个集团的嫌犯则根据印尼毒品法令，面对包括死刑或终身监禁在内的刑罚，另外也可能被控洗黑钱罪名。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9232ad0aa050599e63478286e569c5336b2b8652cafb6-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：印尼警方捣毁两大贩毒集团 · 大马男涉向东爪哇供应冰毒、news malaysia
 
 
@@ -608,13 +568,11 @@ PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”，树立移�
 
 RelatedNews Recommended
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9232ad0aa050599e63478286e569c5336b2b8652cafb6-medium?w=1200&ssl=1&quality=75"></div>
+反贪会与半岛森林局加强合作 · 遏制森林资源管理纰漏和贪污
+
+辞职部长可进办公室收拾物品·首相署：须遵守安全管控程序
 
 甲首长：与联邦政府关系良好 · 政治分歧不应影响履行职责
-
-PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”，树立移动交易新标杆
-
-卡立诺丁明日提呈辞职信·辞去防长职及拒副揆献议
 
 標籤：旺罗斯迪辞去MPUPK特别顾问职、news malaysia
 
@@ -670,8 +628,6 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 “凭借25年的特百惠业务经验，以及连续13年创下大马最高销售额的纪录，我有信心，这项新商业模式将为各方创造更多机会。”
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9232ad0aa050599e63478286e569c5336b2b8652cafb6-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：特百惠委任唯一经销商续留大马市场、news malaysia
 
 
@@ -707,10 +663,6 @@ PU Prime 成立于 2015 年，是全球领先的金融科技公司，也是值�
 SOURCE: Pacific Union Seychelles Limited
 
 DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article.
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9232ad0aa050599e63478286e569c5336b2b8652cafb6-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F03e560642ccc11ea55187c6cb05131456b2b76ea50a0e-medium&q=75"></div>
 
 標籤：PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”、树立移动交易新标杆、news malaysia
 
@@ -750,9 +702,39 @@ YYForce Inc. (NASDAQ: YFOR) 是一家 AI 赋能的劳动力解决方案与综合
 
 SOURCE: YYForce Inc.
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9232ad0aa050599e63478286e569c5336b2b8652cafb6-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：全面加速集团 AI 转型、news malaysia
+
+
+---
+### 槟城接获179宗汽油质量投诉·内贸部：仅1样本含水量超标
+
+*2026-12-23 13:10｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6113c9c8044cc6857769787507b587776249621d365b2&q=75"></div>
+
+（乔治市23日马新社讯）尽管接获多宗汽油质量投诉，槟城国内贸易及生活成本部采集的135份RON95汽油样本中，只有一份样本的含水量略微超出允许水平。
+
+国内贸易及生活成本部槟州主任杰根指出，分析结果显示，其余134份样本的含水量均低于0.05%的允许水平。
+
+“我们总共收到179宗关于汽油质量问题的投诉，涉及4个品牌及37家油站。
+
+“针对两个品牌，共开设76份调查档案，至于另外两个品牌，由于投诉内容被证实与此事无关，因此没有开档调查或采集样本。”
+
+他今日在槟州2026年圣诞节价格统制计划（SHMMP）推介礼后，在记者会上这么说。
+
+杰根提到，所采集的汽油样本不仅来自投诉者送往维修厂的车辆，也取自油站、燃油储存库及其他地点。
+
+他说，有关样本的分析结果已提呈至布城内贸部总部，以展开进一步调查及采取后续行动。
+
+对于投诉进展，他说，自11月以来，该部未接获任何有关此事的新投诉。
+
+不过，他指出，少数投诉者疑似试图趁机将车辆原有的损坏问题归咎于汽油质量问题，但在被要求提供证据后，便撤回投诉。
+
+此前，槟州内贸部接获163宗涉及RON95汽油质量问题的投诉，涉及两个油站品牌。
+
+有关课题于今年10月初开始受到关注，当时社交媒体流传有关RON95汽油中混有水分的指控，并将此问题与一些车主在槟城数家油站添油后出现车辆故障联系起来。
+
+標籤：槟城接获179宗汽油质量投诉·内贸部：仅1样本含水量超标、news malaysia
 
 
 ---
@@ -762,7 +744,7 @@ SOURCE: YYForce Inc.
 
 逾213亿令吉多缴税款已退还 · 允商家
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ad45d2e20a1416518da817e713455bf1671099ccbef20?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fad45d2e20a1416518da817e713455bf1671099ccbef20&q=75"></div>
 
 （吉隆坡21日马新社讯）国会上议院今日通过2026年税务征收、管理及执法措施法案，法案重点包括规定自明年1月1日起，境外电子商务平台须向内陆税收局注册，并开具电子发票（e-Invois）。
 
@@ -796,8 +778,6 @@ SOURCE: YYForce Inc.
 
 他说，有关法案的修正本质上属于行政与执法层面的调整，并非推介新税或提高税率。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9232ad0aa050599e63478286e569c5336b2b8652cafb6-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：逾213亿令吉多缴税款已退还 · 允商家更新电子发票资料免罚、news malaysia
 
 
@@ -808,7 +788,7 @@ SOURCE: YYForce Inc.
 
 石油收入占比降至15% · 财政逐步摆脱
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/b6929ff9a104545b5db4318e625bf6bd67d111a265e9b?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb6929ff9a104545b5db4318e625bf6bd67d111a265e9b&q=75"></div>
 
 （吉隆坡21日马新社讯）财政部副部长刘镇东指出，联邦政府2026年的石油相关收入总额预计将从去年的580亿令吉，降至540亿令吉。
 
@@ -842,8 +822,6 @@ SOURCE: YYForce Inc.
 
 政府也将加强债务管理，以及对负债和财政风险的监督，以提升国家财政韧性。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9232ad0aa050599e63478286e569c5336b2b8652cafb6-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：石油收入占比降至15% · 财政逐步摆脱油价牵动、news malaysia
 
 
@@ -852,7 +830,7 @@ SOURCE: YYForce Inc.
 
 *2026-12-20 14:00｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/c34fe7a05a525c276c625fa7619b4f0f6a80114d56ad2?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc34fe7a05a525c276c625fa7619b4f0f6a80114d56ad2&q=75"></div>
 
 （吉隆坡20日马新社讯）企业发展及合作社部今年推行多项举措，以强化中小微型企业生态系统，包括扩大融资渠道、提升企业家能力，以及开拓国内外市场商机。
 
@@ -896,8 +874,6 @@ SOURCE: YYForce Inc.
 
 其他重点包括本地成分要求，确保更多中小微企业参与大型计划；简化中小微企业融资、放宽融资条件和提供更多元化的融资选项，以及增强本地经济韧性，提高国内生产能力并减少对外国企业的依赖。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9232ad0aa050599e63478286e569c5336b2b8652cafb6-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：强化中小微企业生态系统·企合部扩大融资市场准入、news malaysia
 
 
@@ -908,7 +884,7 @@ SOURCE: YYForce Inc.
 
 推槟城港口私人5G试点计划 · 张念群
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991&q=75"></div>
 
 （北海18日马新社讯）槟城港口通过推行专属频谱的私人5G网络，将网络可用率提升至99.95%，为未来迈向基于人工智能（AI）和自主运行技术的智能港口营运做好准备。
 
@@ -932,8 +908,6 @@ SOURCE: YYForce Inc.
 
 “在槟城，DNB已设立447个5G基站，人口密集区覆盖率达91.9%；U Mobile则已完成411个基站的升级，覆盖率达99.6%。”
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9232ad0aa050599e63478286e569c5336b2b8652cafb6-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：推槟城港口私人5G试点计划 · 张念群冀扩大工业领域应用【视频】、news malaysia
 
 
@@ -944,7 +918,7 @@ SOURCE: YYForce Inc.
 
 安华：年拨10亿仍不足应付债务 · 联
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/21edde5231f35db2a111cfd253b88854649baaf0c92ce?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F21edde5231f35db2a111cfd253b88854649baaf0c92ce&q=75"></div>
 
 （莎阿南17日马新社讯）联邦土地发展局2025至2030年发展方向战略计划特别委员会（HTF30特委会）的完整报告，预计于明年初提呈内阁，内容涵盖研究成果和改善建议。
 
@@ -964,8 +938,6 @@ SOURCE: YYForce Inc.
 
 不过，他说，若有需要进一步关注的具体诉求，可在今日的大会上提出，以便带到明日的公共服务局委员会会议上讨论。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9232ad0aa050599e63478286e569c5336b2b8652cafb6-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：安华：年拨10亿仍不足应付债务 · 联土局完整报告料明年初呈内阁、news malaysia
 
 
@@ -976,7 +948,7 @@ SOURCE: YYForce Inc.
 
 MIMOS研发转为市场导向 · 科技创新须
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236&q=75"></div>
 
 （吉隆坡17日马新社讯）大马微电子系统有限公司（MIMOS）正进行战略转型，从以科技为中心的研究与开发（R&D）模式，转向以市场为导向的模式，确保其创新成果能解决工业界及公众面对的实际问题。
 
@@ -1010,8 +982,6 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 “研究的成功不能单凭专利、原型或已完成项目的数量来衡量。真正的成功在于科技获得实际应用，为人民生活带来正面改变、提升工业竞争力，以及建设国家能力。”
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9232ad0aa050599e63478286e569c5336b2b8652cafb6-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：MIMOS研发转为市场导向 · 科技创新须解决实际问题、news malaysia
 
 
@@ -1022,7 +992,7 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 税收局：停用纸本CP55表格·明年7月起M
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e2748acefd84951674bac42796e7fe045e7c3ef749e1b?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe2748acefd84951674bac42796e7fe045e7c3ef749e1b&q=75"></div>
 
 （布城15日马新社讯）从2027年7月1日起，委任税务代理、授予及撤销其权限，必须通过MyTax网站线上办理，同时停止使用纸本CP55表格。
 
@@ -1044,8 +1014,6 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 它指出，期限届满后仍有意委任税务代理的纳税人，须按照规定的程序，通过MyTax网站重新办理委任。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9232ad0aa050599e63478286e569c5336b2b8652cafb6-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：税收局：停用纸本CP55表格·明年7月起MyTax委税务代理、news malaysia
 
 
@@ -1056,7 +1024,7 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/67f45e1e9f6221edabbf6fc49f62a5096b1fa794642b4?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F67f45e1e9f6221edabbf6fc49f62a5096b1fa794642b4&q=75"></div>
 
 （吉隆坡14日马新社讯）首相拿督斯里安华悼念享年88岁的加拿大前总理保罗马丁，缅怀这名坚守原则的政治家，以及在自己身陷囹圄期间一直给予支持的挚友。
 
@@ -1070,13 +1038,11 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 RelatedNews Recommended
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9232ad0aa050599e63478286e569c5336b2b8652cafb6-medium?w=1200&ssl=1&quality=75"></div>
+反贪会与半岛森林局加强合作 · 遏制森林资源管理纰漏和贪污
+
+辞职部长可进办公室收拾物品·首相署：须遵守安全管控程序
 
 甲首长：与联邦政府关系良好 · 政治分歧不应影响履行职责
-
-PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”，树立移动交易新标杆
-
-卡立诺丁明日提呈辞职信·辞去防长职及拒副揆献议
 
 標籤：加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献、news malaysia
 
@@ -1088,7 +1054,7 @@ PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”，树立移�
 
 用户反映Meta旗下平台故障·Whatsapp面子书IG受影响
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4f12369e444e0c33b14c923623e28b315ea143b30066c?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4f12369e444e0c33b14c923623e28b315ea143b30066c&q=75"></div>
 
 （伊斯坦堡14日马新社讯）社交媒体巨擘Meta疑出现服务中断，部分用户反映难以登入各自的账号。
 
@@ -1098,13 +1064,11 @@ PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”，树立移�
 
 RelatedNews Recommended
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9232ad0aa050599e63478286e569c5336b2b8652cafb6-medium?w=1200&ssl=1&quality=75"></div>
+反贪会与半岛森林局加强合作 · 遏制森林资源管理纰漏和贪污
+
+辞职部长可进办公室收拾物品·首相署：须遵守安全管控程序
 
 甲首长：与联邦政府关系良好 · 政治分歧不应影响履行职责
-
-PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”，树立移动交易新标杆
-
-卡立诺丁明日提呈辞职信·辞去防长职及拒副揆献议
 
 標籤：用户反映Meta旗下平台故障·Whatsapp面子书IG受影响、news malaysia
 
@@ -1114,7 +1078,7 @@ PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”，树立移�
 
 *2026-12-12 12:13｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3&q=75"></div>
 
 （雪邦12日马新社讯）塔吉克斯坦总统拉赫蒙结束对马来西亚为期3天的正式访问，今日乘专机离马。
 
@@ -1136,8 +1100,6 @@ PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”，树立移�
 
 这是拉赫蒙第3次访马，他于2003年来马展开工作访问，并于2014年进行国事访问。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9232ad0aa050599e63478286e569c5336b2b8652cafb6-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：拉赫蒙结束访问离马、news malaysia
 
 
@@ -1146,7 +1108,7 @@ PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”，树立移�
 
 *2026-12-11 18:07｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750&q=75"></div>
 
 （布城11日马新社讯）马来西亚同意支持塔吉克斯坦的提议，以参与开发该国自由经济区内的工业园及贸易物流枢纽，并在杜尚别设立贸易商行，从而加强双边经济合作。
 
@@ -1178,8 +1140,6 @@ PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”，树立移�
 
 此外，安华赞赏拉赫蒙的领导能力和丰富经验，带领塔吉克迈向和平与经济发展，并促进贸易和投资，并向在场的拉赫蒙保证，大马将继续加强与该国的友好关系与合作。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9232ad0aa050599e63478286e569c5336b2b8652cafb6-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：安华：大马支持塔吉克提议·参与工业园及贸易物流枢纽、news malaysia
 
 
@@ -1188,7 +1148,7 @@ PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”，树立移�
 
 *2026-12-12 09:14｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/27f7537133035338c831683bb0f420276b1b805098f92?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F27f7537133035338c831683bb0f420276b1b805098f92&q=75"></div>
 
 （布城11日马新社讯）马来西亚与塔吉克斯坦秉持坚定且有原则的共同立场，谴责以色列每日在加沙和巴勒斯坦的暴行。
 
@@ -1206,8 +1166,6 @@ PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”，树立移�
 
 “让我们把握这个难得的机会，拉赫蒙总统在前苏联、中亚地区乃至塔吉克斯坦都拥有卓越的资历和丰富的经验。我们应借此机会分享他的经验，携手为穆斯林世界和国际社会做出贡献。”
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9232ad0aa050599e63478286e569c5336b2b8652cafb6-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：马塔加强穆斯林世界合作 · 安华：齐推动阿富汗和平【视频】、news malaysia
 
 
@@ -1216,7 +1174,7 @@ PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”，树立移�
 
 *2026-12-11 12:47｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/bc1df181d6000309e7ea15a0cc5878fc6b1b7dd9309c0?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fbc1df181d6000309e7ea15a0cc5878fc6b1b7dd9309c0&q=75"></div>
 
 （布城11日马新社讯）首相拿督斯里安华应塔吉克斯坦总统拉赫蒙邀请，计划于明年初报聘塔吉克斯坦，这将是马来西亚首相首次出访该国。
 
@@ -1243,8 +1201,6 @@ PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”，树立移�
 另一方面，安华在首相官邸设官方午宴款待拉赫蒙。
 
 出席者包括外交部长拿督斯里莫哈末哈山、投资、贸易及工业部长拿督斯里佐哈里阿都干尼，以及经济部长阿克玛纳斯鲁拉。
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9232ad0aa050599e63478286e569c5336b2b8652cafb6-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：安华应拉赫蒙邀请明年出访 · 成大马首位首相官访塔吉克、news malaysia
 
@@ -1302,8 +1258,6 @@ Parabilis Medicines (Nasdaq: PBLS) 是一家临床阶段生物制药公司，致
 
 SOURCE: Parabilis Medicines, Inc.
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9232ad0aa050599e63478286e569c5336b2b8652cafb6-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：news malaysia
 
 
@@ -1326,8 +1280,6 @@ YYForce (NASDAQ：YFOR) 在新加坡推出 AI 无
 
 FacadeVision AI 的推出，正值新加坡对自动化建筑维护和清洁能源运维的结构性需求不断增长之际：
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9232ad0aa050599e63478286e569c5336b2b8652cafb6-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：news malaysia
 
 
@@ -1348,13 +1300,11 @@ Multiverse Computing
 
 RelatedNews Recommended
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9232ad0aa050599e63478286e569c5336b2b8652cafb6-medium?w=1200&ssl=1&quality=75"></div>
+反贪会与半岛森林局加强合作 · 遏制森林资源管理纰漏和贪污
+
+辞职部长可进办公室收拾物品·首相署：须遵守安全管控程序
 
 甲首长：与联邦政府关系良好 · 政治分歧不应影响履行职责
-
-PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”，树立移动交易新标杆
-
-卡立诺丁明日提呈辞职信·辞去防长职及拒副揆献议
 
 標籤：Xoople 与 Multiverse Computing 宣布建立战略合作、推进 AI 驱动的地球智能、news malaysia
 
@@ -1396,8 +1346,6 @@ SOURCE: GTC Global Trade Capital Co. Limited
 
 DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article.
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9232ad0aa050599e63478286e569c5336b2b8652cafb6-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：表彰年度成就、news malaysia
 
 
@@ -1415,8 +1363,6 @@ AWING 深耕越南十年后战略焕新，推出
 面对这一变化，AWING 正在突破位置定向广告的业务范畴，利用真实世界数据和消费者行为洞察拓展业务。AWING 的全新定位“Real-World Intelligence for Business Growth”（以真实世界智能，推动业务增长），体现了公司将数据、技术与线下场所网络相结合，帮助各品牌优化营销活动、提升业务表现的发展方向。
 
 AWING 的生态体系由四大商业解决方案构成：
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9232ad0aa050599e63478286e569c5336b2b8652cafb6-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：AWING 深耕越南十年后战略焕新、推出六大解决方案生态体系、驱动业务增长、news malaysia
 
@@ -1449,8 +1395,6 @@ Henley & Partners 拉丁美洲董事总经理 Michel Soler 提到，布宜诺斯
 sarah.nicklin@henleyglobal.com
 
 SOURCE: HENLEY & PARTNERS GROUP HOLDINGS LTD
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9232ad0aa050599e63478286e569c5336b2b8652cafb6-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：国际关注度大幅攀升、昭示阿根廷新机遇、news malaysia
 
@@ -1651,7 +1595,5 @@ PropertyGuru 亚洲不动产奖及活动董事总经理 Jules Kay 表示：“�
 PropertyGuru 标志性人物奖 GuocoLand 集团首席执行官 Cheng Hsing Yao（获奖）
 
 注： PropertyGuru 亚洲不动产奖标志仅限本文发布使用。
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9232ad0aa050599e63478286e569c5336b2b8652cafb6-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：第 21 届 PropertyGuru 亚洲不动产奖总决赛、树立了横跨 13 个多元且富有弹性的市场的卓越地产标准、news malaysia

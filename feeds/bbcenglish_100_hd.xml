@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-23T09:23:59+00:00</updated>
+  <updated>2026-12-23T11:09:01+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -23,12 +23,22 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqgkk722013zo</id>
     <title>Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire</title>
-    <updated>2026-12-23T09:23:59+00:00</updated>
-    <content type="html"><![CDATA[<p>Those killed include a mother and two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.
+    <updated>2026-12-23T10:15:38+00:00</updated>
+    <content type="html"><![CDATA[<p>Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cqgkk722013zo"/>
-    <summary>Those killed include a mother and two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.</summary>
-    <published>2026-12-23T09:23:59+00:00</published>
+    <summary>Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.</summary>
+    <published>2026-12-23T10:15:38+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqy00g67lxndo</id>
+    <title>Joanne Young praised for 'remarkable' volunteering during court case</title>
+    <updated>2026-12-23T09:28:19+00:00</updated>
+    <content type="html"><![CDATA[<p>Wiltshire Search and Rescue says it "could not be prouder" of her strength, courage and determination.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqy00g67lxndo"/>
+    <summary>Wiltshire Search and Rescue says it "could not be prouder" of her strength, courage and determination.</summary>
+    <published>2026-12-23T09:28:19+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cq1kk74exxmdo</id>
@@ -41,24 +51,14 @@
     <published>2026-12-23T00:36:26+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqrkkd74gl1yo</id>
-    <title>Man's trial gives rare glimpse into Andrew Mountbatten-Windsor's world</title>
-    <updated>2026-12-22T21:55:49+00:00</updated>
-    <content type="html"><![CDATA[<p>Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicted for threatening him.
+    <id>https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o</id>
+    <title>Pet owners given more information on vet costs as reforms kick in</title>
+    <updated>2026-12-23T10:39:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqrkkd74gl1yo"/>
-    <summary>Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicted for threatening him.</summary>
-    <published>2026-12-22T21:55:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o</id>
-    <title>No immediate plan for further military action in Iran, says Trump after Eisenkot meeting</title>
-    <updated>2026-12-23T06:15:28+00:00</updated>
-    <content type="html"><![CDATA[<p>In his first meeting with the US president, the new Israeli prime minister described Trump as the "best friend of Israel".
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o"/>
-    <summary>In his first meeting with the US president, the new Israeli prime minister described Trump as the "best friend of Israel".</summary>
-    <published>2026-12-23T06:15:28+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o"/>
+    <summary>Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans</summary>
+    <published>2026-12-23T10:39:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c8r4gyq79eygo</id>
@@ -71,6 +71,26 @@
     <published>2026-12-23T06:00:05+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqrkkd74gl1yo</id>
+    <title>Man's trial gives rare glimpse into Andrew Mountbatten-Windsor's world</title>
+    <updated>2026-12-22T21:55:49+00:00</updated>
+    <content type="html"><![CDATA[<p>Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicted for threatening him.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqrkkd74gl1yo"/>
+    <summary>Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicted for threatening him.</summary>
+    <published>2026-12-22T21:55:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo</id>
+    <title>UK renews calls for release of Jimmy Lai following reports he is in hospital</title>
+    <updated>2026-12-23T08:04:26+00:00</updated>
+    <content type="html"><![CDATA[<p>Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo"/>
+    <summary>Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.</summary>
+    <published>2026-12-23T08:04:26+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c9m228z88rgdo</id>
     <title>Girl, 12, finds 700,000-year-old mammoth tooth</title>
     <updated>2026-12-23T05:57:57+00:00</updated>
@@ -81,34 +101,54 @@
     <published>2026-12-23T05:57:57+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo</id>
-    <title>UK renews calls for release of Jimmy Lai following reports of hospitalisation</title>
-    <updated>2026-12-23T08:04:26+00:00</updated>
-    <content type="html"><![CDATA[<p>Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.
+    <id>https://www.bbc.co.uk/news/articles/cq1j6j01yn0po</id>
+    <title>Trump's latest plans to revamp Washington could hinge on special New Year's Eve meeting</title>
+    <updated>2026-12-23T06:08:17+00:00</updated>
+    <content type="html"><![CDATA[<p>With Republicans losing control of Congress in January, Trump is hoping that a key end of year meeting will secure his construction ambitions.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo"/>
-    <summary>Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.</summary>
-    <published>2026-12-23T08:04:26+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cq1j6j01yn0po"/>
+    <summary>With Republicans losing control of Congress in January, Trump is hoping that a key end of year meeting will secure his construction ambitions.</summary>
+    <published>2026-12-23T06:08:17+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo</id>
-    <title>Trump confirms deal to sell historic property near White House to his library foundation</title>
-    <updated>2026-12-23T01:08:35+00:00</updated>
-    <content type="html"><![CDATA[<p>Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.
+    <id>https://www.bbc.co.uk/news/articles/cq4gg04z20xyo</id>
+    <title>Cole Palmer's mansion burgled during Chelsea match</title>
+    <updated>2026-12-23T10:14:32+00:00</updated>
+    <content type="html"><![CDATA[<p>Police say an item of jewellery and a watch were reported stolen from a property in Cobham, Surrey.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo"/>
-    <summary>Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.</summary>
-    <published>2026-12-23T01:08:35+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cq4gg04z20xyo"/>
+    <summary>Police say an item of jewellery and a watch were reported stolen from a property in Cobham, Surrey.</summary>
+    <published>2026-12-23T10:14:32+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o</id>
-    <title>Serbia's student movement finally agrees choice for PM two months after ousting Vučić</title>
-    <updated>2026-12-23T08:03:46+00:00</updated>
-    <content type="html"><![CDATA[<p>As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.
+    <id>https://www.bbc.co.uk/news/articles/cle0xl2xxx7o</id>
+    <title>The Man With No Name who became a giant of American cinema</title>
+    <updated>2026-12-23T02:27:39+00:00</updated>
+    <content type="html"><![CDATA[<p>Eastwood led the revival of the western genre and proved himself just as successful behind the camera.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o"/>
-    <summary>As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.</summary>
-    <published>2026-12-23T08:03:46+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cle0xl2xxx7o"/>
+    <summary>Eastwood led the revival of the western genre and proved himself just as successful behind the camera.</summary>
+    <published>2026-12-23T02:27:39+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmeww1742pv7o</id>
+    <title>'He was Hollywood': Showbiz mourns Clint Eastwood</title>
+    <updated>2026-12-23T04:51:32+00:00</updated>
+    <content type="html"><![CDATA[<p>Peers remember Eastwood's prolific career spanning seven decades – and his friendship behind the scenes.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmeww1742pv7o"/>
+    <summary>Peers remember Eastwood's prolific career spanning seven decades – and his friendship behind the scenes.</summary>
+    <published>2026-12-23T04:51:32+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cly2nxk1dxgo</id>
+    <title>In pictures: Legendary actor and director's life on screen and off</title>
+    <updated>2026-12-23T02:35:21+00:00</updated>
+    <content type="html"><![CDATA[<p>See images from his most famous films and a life that took him from the Oscars to the White House.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cly2nxk1dxgo"/>
+    <summary>See images from his most famous films and a life that took him from the Oscars to the White House.</summary>
+    <published>2026-12-23T02:35:21+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo</id>
@@ -121,36 +161,6 @@
     <published>2026-12-23T00:10:34+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cle0xl2xxx7o</id>
-    <title>Clint Eastwood: The Man With No Name who became a giant of American cinema</title>
-    <updated>2026-12-23T02:27:39+00:00</updated>
-    <content type="html"><![CDATA[<p>Eastwood led the revival of the western genre and proved himself just as successful behind the camera.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cle0xl2xxx7o"/>
-    <summary>Eastwood led the revival of the western genre and proved himself just as successful behind the camera.</summary>
-    <published>2026-12-23T02:27:39+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmeww1742pv7o</id>
-    <title>'He was Hollywood': Showbiz mourns Clint Eastwood after his death at 96</title>
-    <updated>2026-12-23T04:51:32+00:00</updated>
-    <content type="html"><![CDATA[<p>Peers remember Eastwood's prolific career spanning seven decades – and his friendship behind the scenes.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmeww1742pv7o"/>
-    <summary>Peers remember Eastwood's prolific career spanning seven decades – and his friendship behind the scenes.</summary>
-    <published>2026-12-23T04:51:32+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cly2nxk1dxgo</id>
-    <title>In pictures: Clint Eastwood's life on screen and off</title>
-    <updated>2026-12-23T02:35:21+00:00</updated>
-    <content type="html"><![CDATA[<p>See images from his most famous films and a life that took him from the Oscars to the White House.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cly2nxk1dxgo"/>
-    <summary>See images from his most famous films and a life that took him from the Oscars to the White House.</summary>
-    <published>2026-12-23T02:35:21+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c61wr217njx2o</id>
     <title>How to enjoy playing family games at Christmas (no arguments necessary)</title>
     <updated>2026-12-23T00:44:43+00:00</updated>
@@ -161,14 +171,14 @@
     <published>2026-12-23T00:44:43+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cq1j6j01yn0po</id>
-    <title>Trump's latest plans to revamp Washington could hinge on special New Year's Eve meeting</title>
-    <updated>2026-12-23T06:08:17+00:00</updated>
-    <content type="html"><![CDATA[<p>With Republicans losing control of Congress in January, Trump is hoping that a key end of year meeting will secure his construction ambitions.
+    <id>https://www.bbc.co.uk/news/articles/cm200p74pq3eo</id>
+    <title>Why new US chip controls will be all but impossible to enforce</title>
+    <updated>2026-12-23T09:57:01+00:00</updated>
+    <content type="html"><![CDATA[<p>Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cq1j6j01yn0po"/>
-    <summary>With Republicans losing control of Congress in January, Trump is hoping that a key end of year meeting will secure his construction ambitions.</summary>
-    <published>2026-12-23T06:08:17+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cm200p74pq3eo"/>
+    <summary>Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.</summary>
+    <published>2026-12-23T09:57:01+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqrkg3pj5157o</id>
@@ -189,16 +199,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cw7727lxj6v6o"/>
     <summary>As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.</summary>
     <published>2026-12-23T00:24:28+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/crd66qx9q6w3o</id>
-    <title>The Papers: 'Is any woman safe?' and 'Solstice lights up Stonehenge'</title>
-    <updated>2026-12-23T06:49:31+00:00</updated>
-    <content type="html"><![CDATA[<p>Many papers still focus on Joanne Young's case, while others reflect on Winter Solstice celebrations.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/crd66qx9q6w3o"/>
-    <summary>Many papers still focus on Joanne Young's case, while others reflect on Winter Solstice celebrations.</summary>
-    <published>2026-12-23T06:49:31+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6vggln8l99do</id>
@@ -222,7 +222,7 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c935ry5zke5o</id>
-    <title>Coffee, cake and 'terrified' cats: Former Kitty Cafe staff speak out</title>
+    <title>Cats at Kitty Cafe kept in 'heartbreaking' conditions, former staff say</title>
     <updated>2026-12-23T04:11:17+00:00</updated>
     <content type="html"><![CDATA[<p>Former staff from a chain of cat cafes have accused the business of mistreating the animals.
 </p>]]></content>
@@ -231,18 +231,28 @@
     <published>2026-12-23T04:11:17+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cvp88ex08gl5o</id>
-    <title>Woman charged with murder after death of 60-year-old</title>
-    <updated>2026-12-23T09:19:58+00:00</updated>
-    <content type="html"><![CDATA[<p>Police were called to The Esplanade, Penmaenmawr, where a woman was taken to hospital but later died.
+    <id>https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o</id>
+    <title>No immediate plan for further military action in Iran, says Trump after Eisenkot meeting</title>
+    <updated>2026-12-23T10:59:03+00:00</updated>
+    <content type="html"><![CDATA[<p>In his first meeting with the US president, the new Israeli prime minister described Trump as the "best friend of Israel".
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cvp88ex08gl5o"/>
-    <summary>Police were called to The Esplanade, Penmaenmawr, where a woman was taken to hospital but later died.</summary>
-    <published>2026-12-23T09:19:58+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o"/>
+    <summary>In his first meeting with the US president, the new Israeli prime minister described Trump as the "best friend of Israel".</summary>
+    <published>2026-12-23T10:59:03+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o</id>
+    <title>Serbia's student movement finally agrees choice for PM two months after ousting Vučić</title>
+    <updated>2026-12-23T08:03:46+00:00</updated>
+    <content type="html"><![CDATA[<p>As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o"/>
+    <summary>As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.</summary>
+    <published>2026-12-23T08:03:46+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cx622r8r0mqqo</id>
-    <title>India-Bangladesh tensions simmer as Hasina signals bid to return</title>
+    <title>Deposed PM Sheikh Hasina signals bid to return to Bangladesh</title>
     <updated>2026-12-23T01:18:57+00:00</updated>
     <content type="html"><![CDATA[<p>The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.
 </p>]]></content>
@@ -271,44 +281,24 @@
     <published>2026-12-22T17:14:37+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqm22902kn23o</id>
+    <title>Kenya declares itself free of Ebola after 42 days with no new cases</title>
+    <updated>2026-12-23T11:09:01+00:00</updated>
+    <content type="html"><![CDATA[<p>Kenya has had a total of nine cases and two deaths, all linked to the first infection.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqm22902kn23o"/>
+    <summary>Kenya has had a total of nine cases and two deaths, all linked to the first infection.</summary>
+    <published>2026-12-23T11:09:01+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/weather/articles/ck300l8rm0reo</id>
     <title>Exceptionally mild weather could break Christmas temperature records</title>
-    <updated>2026-12-23T01:32:25+00:00</updated>
+    <updated>2026-12-23T10:18:11+00:00</updated>
     <content type="html"><![CDATA[<p>Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/weather/articles/ck300l8rm0reo"/>
     <summary>Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.</summary>
-    <published>2026-12-23T01:32:25+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo</id>
-    <title>Festive 1p supermarket veg sale causes farmer fury</title>
-    <updated>2026-12-22T15:02:11+00:00</updated>
-    <content type="html"><![CDATA[<p>Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo"/>
-    <summary>Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.</summary>
-    <published>2026-12-22T15:02:11+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmzx9907n96vo</id>
-    <title>How a London insult sparked a Christmas tradition</title>
-    <updated>2026-12-22T07:14:47+00:00</updated>
-    <content type="html"><![CDATA[<p>From angels to peacocks, the story of Regent Street's Christmas lights over seven decades.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmzx9907n96vo"/>
-    <summary>From angels to peacocks, the story of Regent Street's Christmas lights over seven decades.</summary>
-    <published>2026-12-22T07:14:47+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6n839e57d0no</id>
-    <title>When are roads busiest and have I missed the last post? Your essential guide to Christmas</title>
-    <updated>2026-12-19T15:32:24+00:00</updated>
-    <content type="html"><![CDATA[<p>From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6n839e57d0no"/>
-    <summary>From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.</summary>
-    <published>2026-12-19T15:32:24+00:00</published>
+    <published>2026-12-23T10:18:11+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo</id>
@@ -323,12 +313,12 @@
   <entry>
     <id>https://www.bbc.co.uk/iplayer/episode/m0035zls</id>
     <title>RAYE performs her Mercury Prize-winning album with a live orchestra</title>
-    <updated>2026-12-23T00:52:49+00:00</updated>
+    <updated>2026-12-23T00:52:55+00:00</updated>
     <content type="html"><![CDATA[<p>RAYE live at the Royal Albert Hall with the Heritage Orchestra and Flames Collective choir
 </p>]]></content>
     <link href="https://www.bbc.co.uk/iplayer/episode/m0035zls"/>
     <summary>RAYE live at the Royal Albert Hall with the Heritage Orchestra and Flames Collective choir</summary>
-    <published>2026-12-23T00:52:49+00:00</published>
+    <published>2026-12-23T00:52:55+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/iplayer/episode/m0033hjn</id>
@@ -342,12 +332,12 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o</id>
-    <title>England retain Pope for final South Africa Tests</title>
+    <title>Root and Robinson top ICC Test rankings</title>
     <updated>2026-12-23T08:45:50+00:00</updated>
-    <content type="html"><![CDATA[<p>England retain Ollie Pope in their squad for the final two Tests in South Africa, a day after he was due to travel home with the Lions.
+    <content type="html"><![CDATA[<p>Joe Root and Ollie Robinson rise to the top of the Test batting and bowling rankings, respectively, marking the first time England have players atop both standings in red-ball cricket for 67 years.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o"/>
-    <summary>England retain Ollie Pope in their squad for the final two Tests in South Africa, a day after he was due to travel home with the Lions.</summary>
+    <summary>Joe Root and Ollie Robinson rise to the top of the Test batting and bowling rankings, respectively, marking the first time England have players atop both standings in red-ball cricket for 67 years.</summary>
     <published>2026-12-23T08:45:50+00:00</published>
   </entry>
   <entry>
@@ -361,26 +351,6 @@
     <published>2026-12-23T06:57:24+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo</id>
-    <title>Anderson celebrates birthday with win over Smith</title>
-    <updated>2026-12-22T22:59:36+00:00</updated>
-    <content type="html"><![CDATA[<p>Gary Anderson celebrates his 56th birthday in style as he thrashes Michael Smith in a battle of two former PDC World Championship winners at Alexandra Palace.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo"/>
-    <summary>Gary Anderson celebrates his 56th birthday in style as he thrashes Michael Smith in a battle of two former PDC World Championship winners at Alexandra Palace.</summary>
-    <published>2026-12-22T22:59:36+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo</id>
-    <title>Ipswich close to appointing England assistant Barry</title>
-    <updated>2026-12-22T20:19:51+00:00</updated>
-    <content type="html"><![CDATA[<p>Ipswich Town are moving closer to appointing England assistant manager Anthony Barry as head coach.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo"/>
-    <summary>Ipswich Town are moving closer to appointing England assistant manager Anthony Barry as head coach.</summary>
-    <published>2026-12-22T20:19:51+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/boxing/articles/cm3rgg9y72dwo</id>
     <title>A broken jaw and a thriving business - why is Paul still fighting?</title>
     <updated>2026-12-23T07:28:17+00:00</updated>
@@ -391,13 +361,13 @@
     <published>2026-12-23T07:28:17+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo</id>
-    <title>Kerr to rejoin Chelsea - just six months after leaving</title>
-    <updated>2026-12-22T19:28:20+00:00</updated>
-    <content type="html"><![CDATA[<p>Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club.
+    <id>https://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo</id>
+    <title>Anderson celebrates birthday with win over Smith</title>
+    <updated>2026-12-22T22:59:36+00:00</updated>
+    <content type="html"><![CDATA[<p>Gary Anderson celebrates his 56th birthday in style as he thrashes Michael Smith in a battle of two former PDC World Championship winners at Alexandra Palace.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo"/>
-    <summary>Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club.</summary>
-    <published>2026-12-22T19:28:20+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo"/>
+    <summary>Gary Anderson celebrates his 56th birthday in style as he thrashes Michael Smith in a battle of two former PDC World Championship winners at Alexandra Palace.</summary>
+    <published>2026-12-22T22:59:36+00:00</published>
   </entry>
 </feed>

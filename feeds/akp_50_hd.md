@@ -16,8 +16,6 @@
 
 ——文/柬埔寨国家通讯社（AKP）特约记者 宋姝君
 
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/VdRE6gx8DRP9OhupJPLv33qBiUII10czRvaZdBzs.jpg?w=1200&ssl=1&quality=75"></div>
-
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -46,8 +44,6 @@
 
 中文编译：英淑萍 (IM SOPHEAP)
 
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/VdRE6gx8DRP9OhupJPLv33qBiUII10czRvaZdBzs.jpg?w=1200&ssl=1&quality=75"></div>
-
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -72,8 +68,6 @@
 
 中文编译：英淑萍 (IM SOPHEAP)
 
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/VdRE6gx8DRP9OhupJPLv33qBiUII10czRvaZdBzs.jpg?w=1200&ssl=1&quality=75"></div>
-
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -97,8 +91,6 @@
 关于柬埔寨与泰国边境问题，昆索达丽亲王阁下感谢中国为柬泰双方达成停火协议所作出的斡旋努力。该协议于2025年12月通过《抚仙共识》达成，结束了武装冲突，并恢复了边境地区的和平。 王沪宁阁下重申，中国将继续发挥斡旋作用，帮助柬埔寨和泰国通过和平方式解决分歧，推动边境地区恢复正常秩序。
 
 中文编译：英淑萍 (IM SOPHEAP)
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/VdRE6gx8DRP9OhupJPLv33qBiUII10czRvaZdBzs.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -125,8 +117,6 @@
 她补充说，柬埔寨政府将继续主张通过对话和双边机制，以和平方式解决边界争端，并遵循国际法及联合边界委员会（JBC）的职权范围。
 
 中文编译 : 英淑萍 （ Im Sopheap ）
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/VdRE6gx8DRP9OhupJPLv33qBiUII10czRvaZdBzs.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -170,8 +160,6 @@
 
 中文编译 : 英淑萍 （ Im Sopheap ）
 
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/VdRE6gx8DRP9OhupJPLv33qBiUII10czRvaZdBzs.jpg?w=1200&ssl=1&quality=75"></div>
-
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -199,8 +187,6 @@
 该发言人表示，柬埔寨的目标是尽快改善当前局势，恢复正常秩序、和平与持久稳定。
 
 中文编译 : 英淑萍 （ Im Sopheap ）
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/VdRE6gx8DRP9OhupJPLv33qBiUII10czRvaZdBzs.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -230,8 +216,6 @@
 
 ——文/柬埔寨国家通讯社（AKP）特约记者 宋姝君
 
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/VdRE6gx8DRP9OhupJPLv33qBiUII10czRvaZdBzs.jpg?w=1200&ssl=1&quality=75"></div>
-
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -256,8 +240,6 @@
 
 中文编译: 英淑萍（Im Sopheap）
 
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/VdRE6gx8DRP9OhupJPLv33qBiUII10czRvaZdBzs.jpg?w=1200&ssl=1&quality=75"></div>
-
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -279,8 +261,6 @@
 声明最后补充说，柬埔寨始终致力于通过对话、相互尊重、国际法以及既定的双边机制，以和平方式解决争端。
 
 中文编译: 英淑萍（Im Sopheap）
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/VdRE6gx8DRP9OhupJPLv33qBiUII10czRvaZdBzs.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -306,8 +286,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F12%2F3.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/VdRE6gx8DRP9OhupJPLv33qBiUII10czRvaZdBzs.jpg?w=1200&ssl=1&quality=75"></div>
-
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -321,8 +299,6 @@ Single Featured Post
 汪文斌大使向2108户流离失所家庭提供援助物资
 
 中国驻柬埔寨大使汪文斌于4月12日前往卜迭棉芷省与奥多棉芷省临时安置点，慰问当地流离失所民众，并向共计2108户家庭提供人道主义援助物资。其中，卜迭棉芷省共计1700户，奥多棉芷省408户。
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/VdRE6gx8DRP9OhupJPLv33qBiUII10czRvaZdBzs.jpg?w=1200&ssl=1&quality=75"></div>
 
 柬埔寨与中国承诺深化全面战略合作伙伴关系
 
@@ -357,8 +333,6 @@ Single Featured Post
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_27.jpg&q=75"></div>
 
 柬埔寨首相于年4月1日上午在和平大厦会见亚洲基础设施投资银行（AIIB）行长兼董事会主席邹加怡，双方进行了礼节性拜会并就相关工作交换意见。
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/VdRE6gx8DRP9OhupJPLv33qBiUII10czRvaZdBzs.jpg?w=1200&ssl=1&quality=75"></div>
 
 柬埔寨与中国承诺深化全面战略合作伙伴关系
 
@@ -400,8 +374,6 @@ Single Featured Post
 
 驻柬埔寨的各国大使及多个国际组织代表于3月27日前往菩萨省威荣县特摩达乡，实地视察泰军侵犯柬埔寨主权的行为。该视察活动由柬埔寨副首相兼外交与国际合作部部长巴速坤率团出席。
 
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/VdRE6gx8DRP9OhupJPLv33qBiUII10czRvaZdBzs.jpg?w=1200&ssl=1&quality=75"></div>
-
 柬埔寨与中国承诺深化全面战略合作伙伴关系
 
 洪森亲王与王沪宁阁下对柬中经贸合作持续增长表示欢迎
@@ -421,8 +393,6 @@ Single Featured Post
 Single Featured Post
 
 柬埔寨第一夫人碧占莫妮前往磅清扬省，向为保卫国家领土而牺牲的烈士家属移交新居。此次移交的新居是由洪玛奈首相与碧占莫妮夫人共同捐赠，同时移交的物资包括慰问金、生活用品和食品等物资。
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/VdRE6gx8DRP9OhupJPLv33qBiUII10czRvaZdBzs.jpg?w=1200&ssl=1&quality=75"></div>
 
 柬埔寨与中国承诺深化全面战略合作伙伴关系
 
@@ -458,8 +428,6 @@ Single Featured Post
 
 图片：Hun Yuthkun & Kok Ky
 
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/VdRE6gx8DRP9OhupJPLv33qBiUII10czRvaZdBzs.jpg?w=1200&ssl=1&quality=75"></div>
-
 柬埔寨与中国承诺深化全面战略合作伙伴关系
 
 洪森亲王与王沪宁阁下对柬中经贸合作持续增长表示欢迎
@@ -491,8 +459,6 @@ Single Featured Post
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_15.jpg&q=75"></div>
 
 今日上午，柬埔寨首相洪玛奈在金边和平大厦会见新任联合国驻柬埔寨协调员瓦当卡·安瓦尔（Vladanka Andreeva）女士，双方进行了礼节性拜会并就相关工作交换意见。
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/VdRE6gx8DRP9OhupJPLv33qBiUII10czRvaZdBzs.jpg?w=1200&ssl=1&quality=75"></div>
 
 柬埔寨与中国承诺深化全面战略合作伙伴关系
 
@@ -529,8 +495,6 @@ Single Featured Post
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_7.jpg&q=75"></div>
 
 2月19日上午（美国时间），柬埔寨首相洪玛奈在美国华盛顿出席美国和平研究所（USIP）举行的“和平委员会”（Board of Peace）会议。该委员会由美国总统特朗普倡议设立。
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/VdRE6gx8DRP9OhupJPLv33qBiUII10czRvaZdBzs.jpg?w=1200&ssl=1&quality=75"></div>
 
 柬埔寨与中国承诺深化全面战略合作伙伴关系
 
@@ -569,8 +533,6 @@ Single Featured Post
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv3.jpg&q=75"></div>
 
 2月18日上午，柬埔寨外交与国际合作部代理部长Eat Sophea，以及国务部长兼打击网络诈骗委员会秘书长Chhay Sinarith，在金边外交与国际合作部共同主持召开专题通报会，向各国驻柬使节介绍柬埔寨政府近期开展打击网络犯罪行动的有关情况。
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/VdRE6gx8DRP9OhupJPLv33qBiUII10czRvaZdBzs.jpg?w=1200&ssl=1&quality=75"></div>
 
 柬埔寨与中国承诺深化全面战略合作伙伴关系
 

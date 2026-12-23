@@ -1,4 +1,4 @@
-### Beached whale in Port Augusta dies, prompting shark warning
+### Dead beached whale likely to be rare species
 
 *2026-12-23 08:58｜Matthew Ward Agius*
 

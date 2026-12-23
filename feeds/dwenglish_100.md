@@ -1,3 +1,13 @@
+### Lebanon: Hezbollah supporters block roads, light fires
+
+*2026-12-23 10:02*
+
+Anti-government protests continued in Beirut as Hezbollah loyalists blocked roads and burned tires. A Hezbollah supporter was killed on Sunday during protests against a clampdown on the militia.
+
+標籤：News
+
+
+---
 ### Germany: AfD hires ex-criminal in state Justice Ministry — reports
 
 *2026-12-23 08:45*
@@ -185,16 +195,6 @@ Six members of Maradona's medical team were convicted over the star's death. The
 Power moves on the Horn of Africa threaten to rattle the entire region. The lay of the land looks much like a complex game of chess, with the Sudan war seemingly drawing its neighbor Ethiopia into a wider conflict.
 
 標籤：World
-
-
----
-### UN Security Council taps first interim secretary-general in 65 years
-
-*2026-12-22 16:16*
-
-The United Nations Security Council has recommended Guyanese official Catherine Pollard as its first interim leader in more than 60 years. She would become the first woman to lead the world body, even if briefly.
-
-標籤：News
 
 
 ---
