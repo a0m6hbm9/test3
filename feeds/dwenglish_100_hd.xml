@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-23T15:46:00+00:00</updated>
+  <updated>2026-12-23T17:27:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/spain-to-boycott-eurovision-for-second-year-in-a-row/a-80288942?maca=en-rss-en-all-1573-rdf</id>
+    <title>Spain to boycott Eurovision for second year in a row</title>
+    <updated>2026-12-23T17:27:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Spain's public broadcaster announced it would not participate in the Eurovision Song Contest in 2027. The head of the broadcaster previously said such a move would be in protest over Israel's participation.
+</p>]]></content>
+    <link href="https://www.dw.com/en/spain-to-boycott-eurovision-for-second-year-in-a-row/a-80288942?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Spain's public broadcaster announced it would not participate in the Eurovision Song Contest in 2027. The head of the broadcaster previously said such a move would be in protest over Israel's participation.</summary>
+    <category term="News"/>
+    <published>2026-12-23T17:27:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/myanmar-military-announces-christmas-ceasefire/a-80288164?maca=en-rss-en-all-1573-rdf</id>
     <title>Myanmar military announces Christmas ceasefire</title>
@@ -845,17 +856,6 @@
     <summary>The number of homeless people continues to rise in Germany’s two biggest cities, Hamburg and Berlin. Migrants from within the EU are disproportionately represented among the people forced to sleep on Germany's streets.</summary>
     <category term="Germany"/>
     <published>2026-12-12T14:56:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334?maca=en-rss-en-all-1573-rdf</id>
-    <title>Catalan separatist Puigdemont lands in Spain as power shifts in Madrid</title>
-    <updated>2026-12-12T09:13:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Former Catalan leader Carles Puigdemont has returned to Spain after nearly a decade in exile. Hours after landing, he is already seeking to revive Catalonia's independence movement.
-</p>]]></content>
-    <link href="https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Former Catalan leader Carles Puigdemont has returned to Spain after nearly a decade in exile. Hours after landing, he is already seeking to revive Catalonia's independence movement.</summary>
-    <category term="News"/>
-    <published>2026-12-12T09:13:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/fifa-women-s-world-cup-draw-usa-face-sweden-rematch/a-80205098?maca=en-rss-en-all-1573-rdf</id>

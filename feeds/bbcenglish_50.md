@@ -32,7 +32,7 @@ Presenter Michael Parkinson asked Clint Eastwood about his introverted personali
 ---
 ### Medals stolen from ex armed forces minister
 
-*2026-12-23 16:57*
+*2026-12-23 17:41*
 
 Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE were taken.
 
@@ -254,11 +254,11 @@ RAYE live at the Royal Albert Hall with the Heritage Orchestra and Flames Collec
 
 
 ---
-### Robinson ranked world's best bowler - two years after nearly retiring
+### Who is in Ballon d'Or contention at halfway point?
 
-*2026-12-23 08:45*
+*2026-12-23 17:45*
 
-Seam bowler was dropped by England in 2024, lost his central contract and considered a dramatic career change.
+We are only halfway through the season but some are wondering who might be in the running for the 2027 Ballon d'Or. BBC Sport looks at the contenders.
 
 
 ---
@@ -270,6 +270,14 @@ Scotland's Alan Soutar wins a gruelling five-set match against Australia's Raymo
 
 
 ---
+### Doumbe charges Paul at chaotic weigh-in
+
+*2026-12-23 17:53*
+
+Cedric Doumbe charges Jake Paul during a heated weigh-in before their cruiserweight fight in Dubai.
+
+
+---
 ### Arsenal must 'minimise risk' to Saka - Arteta
 
 *2026-12-23 15:59*
@@ -278,19 +286,11 @@ Mikel Arteta says Arsenal have to "minimise every risk" as Bukayo Saka gets clos
 
 
 ---
-### A broken jaw and a thriving business - why is Paul still fighting?
+### Robinson ranked world's best bowler - two years after nearly retiring
 
-*2026-12-23 07:28*
+*2026-12-23 08:45*
 
-Jake Paul - who fights on Christmas Eve - has become one of boxing's biggest draws, but how much of his appeal remains after defeat by Anthony Joshua?
-
-
----
-### Why are players complaining of an Ally Pally draught?
-
-*2026-12-23 14:04*
-
-Republic of Ireland's William O'Connor was among the players to complain following draughts they have experienced while playing in the 2027 World Darts Championship.
+Seam bowler was dropped by England in 2024, lost his central contract and considered a dramatic career change.
 
 
 ---

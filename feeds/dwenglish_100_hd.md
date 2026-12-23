@@ -1,3 +1,13 @@
+### Spain to boycott Eurovision for second year in a row
+
+*2026-12-23 17:27*
+
+Spain's public broadcaster announced it would not participate in the Eurovision Song Contest in 2027. The head of the broadcaster previously said such a move would be in protest over Israel's participation.
+
+標籤：News
+
+
+---
 ### Myanmar military announces Christmas ceasefire
 
 *2026-12-23 15:46*
@@ -755,16 +765,6 @@ Migrants and refugees have long been targets of the far-right Alternative for Ge
 The number of homeless people continues to rise in Germany’s two biggest cities, Hamburg and Berlin. Migrants from within the EU are disproportionately represented among the people forced to sleep on Germany's streets.
 
 標籤：Germany
-
-
----
-### Catalan separatist Puigdemont lands in Spain as power shifts in Madrid
-
-*2026-12-12 09:13*
-
-Former Catalan leader Carles Puigdemont has returned to Spain after nearly a decade in exile. Hours after landing, he is already seeking to revive Catalonia's independence movement.
-
-標籤：News
 
 
 ---

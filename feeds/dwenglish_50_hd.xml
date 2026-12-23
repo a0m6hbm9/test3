@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-23T15:46:00+00:00</updated>
+  <updated>2026-12-23T17:27:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/spain-to-boycott-eurovision-for-second-year-in-a-row/a-80288942?maca=en-rss-en-all-1573-rdf</id>
+    <title>Spain to boycott Eurovision for second year in a row</title>
+    <updated>2026-12-23T17:27:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Spain's public broadcaster announced it would not participate in the Eurovision Song Contest in 2027. The head of the broadcaster previously said such a move would be in protest over Israel's participation.
+</p>]]></content>
+    <link href="https://www.dw.com/en/spain-to-boycott-eurovision-for-second-year-in-a-row/a-80288942?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Spain's public broadcaster announced it would not participate in the Eurovision Song Contest in 2027. The head of the broadcaster previously said such a move would be in protest over Israel's participation.</summary>
+    <category term="News"/>
+    <published>2026-12-23T17:27:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/myanmar-military-announces-christmas-ceasefire/a-80288164?maca=en-rss-en-all-1573-rdf</id>
     <title>Myanmar military announces Christmas ceasefire</title>
@@ -548,16 +559,5 @@
     <summary>A virus that circulates in European cattle has infected humans for the first time, killing one person in France in October. Antibodies have since been found in five blood donors in Germany.</summary>
     <category term="Science"/>
     <published>2026-12-16T17:42:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/cricket-why-ipl-players-are-being-poached-by-pakistan/a-80239545?maca=en-rss-en-all-1573-rdf</id>
-    <title>Cricket: Why IPL players are being poached by Pakistan</title>
-    <updated>2026-12-16T14:03:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Since its inception, the Indian Premier League (IPL) has been the preferred destination for the world's best T20 cricketers. But now the rival Pakistan Super League is luring top foreign talent away from India.
-</p>]]></content>
-    <link href="https://www.dw.com/en/cricket-why-ipl-players-are-being-poached-by-pakistan/a-80239545?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Since its inception, the Indian Premier League (IPL) has been the preferred destination for the world's best T20 cricketers. But now the rival Pakistan Super League is luring top foreign talent away from India.</summary>
-    <category term="Sports"/>
-    <published>2026-12-16T14:03:00+00:00</published>
   </entry>
 </feed>

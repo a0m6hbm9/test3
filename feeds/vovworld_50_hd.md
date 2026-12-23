@@ -314,25 +314,31 @@
 
 
 ---
-### 美国收紧芯片出口管制，欧盟考虑所有选项
+### 西宁省第11区人民法院通知书
 
-*2026-12-23 07:23*
+*2026-12-23 09:16*
 
-星期三, 23/12/2026, 14:23
+星期三, 23/12/2026, 16:16
 
-[VOVWORLD] - 美国国会通过收紧人工智能（AI）芯片出口管制的法案后，欧盟（EU）12月22日宣布正在考虑保护欧盟利益的必要措施。
+[VOVWORLD] - 西宁省第11区人民法院通知书
 
-欧盟委员会（EC）发言人奥洛夫·吉尔（Olof Gill）在例行记者会上表示，欧盟当前优先选项是与成员国协调并与美方保持沟通。他强调，欧盟考虑所有选项，同时表示，欧盟将继续与美国政府、国会，包括新议员交流，并在必要时派代表赴美，不过具体时间尚未确定。
+越南社会主义共和国西宁省第11区人民法院通知LAI BEN SHENG先生（1976年出生；居住地：中国福建省三明永安；公民身份证号码：359001197607106538）：
 
-此前一天，欧盟委员会和欧洲理事会发表声明，对美国此举表示遗憾，同时强调，长臂管辖的出口管制措施不是亲密伙伴之间的适当做法。声明表示，欧盟和美国是贸易和安全领域的坚强伙伴，共同追求保障经济安全和防止技术泄露风险的目标。
+2025年12月10日，西宁省第11区人民法院就原告阮金蓝（Nguyễn Kim Lam）女士（1988年出生；地址：西宁省新和乡3村）提起的离婚纠纷案开庭进行了初审。
 
-标签:VOV / VOVWORLD / 美国 / 收紧 / 芯片 / 出口 / 管制 / 欧盟 / 考虑 / 选项
+根据2026年12月10日第282/2026/HNGĐ-ST号判决书，法院裁决如下：依据《民事诉讼法》第153条第3款、第228条、第238条、第469条、第474条、第477条及第479条第3款之规定；依据《婚姻家庭法》第56条及国会常务委员会于2016年12月30日颁布的第326/2016/UBTVQH14号决议之规定。
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-12/21.12-ams-8.jpg"></div><p align="center"><em>Image 30: 美国通过限制对华出口AI芯片的法案</em></p>
+1. 采纳阮金蓝女士起诉要求与LAI BEN SHENG先生离婚的诉讼请求。
 
-<div align="center"><img src="https://i0.wp.com/vovworld.vn/sites/default/files/2026-12/01.12-ams_16.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 31: 欧盟反对美国关于向中国出口芯片制造设备的法案</em></p>
+* 关于婚姻关系：准予阮金蓝女士与LAI BEN SHENG先生离婚。 * 关于共同子女：双方无共同子女，故不予处理。 * 关于共同财产与共同债务：当事人未要求法院处理。
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/2026-05/5.5-fm_chieu-4-intel_chuyen_giao__0.jpg"></div><p align="center"><em>Image 32: 英特尔向越南交付芯片制造设备</em></p>
+1. 关于其他诉讼费用：阮金蓝女士须承担以下费用：
+
+* 境外司法协助费用20万越南盾，从其依据西宁省民事判决执行局于2026年2月27日开具的第0003627号收据预缴的20万越南盾费用及规费中抵扣（已缴清）。 * 阮金蓝女士须承担越南之声广播电台对外部的登报费用275万越南盾（已缴清）。 * 阮金蓝女士须依法承担为送达本判决书而产生的翻译费用及越南之声广播电台对外部的登报费用。
+
+1. 阮金蓝女士须承担一审民事案件受理费30万越南盾，从其依据西宁省民事判决执行局于2026年2月6日开具的第0002880号收据预缴的30万越南盾预缴案件受理费中抵扣（已缴清）。 2. 关于上诉权：阮金蓝女士有权自收到本判决书之日或本判决书依据《民事诉讼法》规定进行张贴公告之日起15日内，向西宁省人民法院提起上诉。LAI BEN SHENG先生有权自收到本判决书之日或本判决书依据《民事诉讼法》规定进行张贴公告之日起一个月内，向越南胡志明市高级人民法院提起上诉。
+
+标签:VOV / VOVWORLD / 西宁省 / 第11区 / 人民 / 法院 / 通知书
 
 在线收听 VOV5
 
@@ -436,26 +442,6 @@
 
 
 ---
-### G20峰会通过《多拉尔宣言》，强调合作促进全球经济增长
-
-*2026-12-16 05:20*
-
-星期三, 16/12/2026, 12:20
-
-[VOVWORLD] - 据本台驻美国记者报道，12月15日在美国佛罗里达州迈阿密市举行的二十国集团（G20）峰会通过了《多拉尔宣言》。该宣言强调了促进经济增长、确保能源安全、创新和贸易方面的优先事项。
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_16.12_fms_10_anh_1_0.jpg"></div><p align="center"><em>Image 31</em></p>
-
-二十国集团成员国领导人出席12月15日会议。
-
-在《多拉尔宣言》中，二十国集团成员领导人赞扬美国担任轮值主席国期间，各方在实现论坛核心目标方面所采取的措施。鉴于能源和农产品贸易长期受阻，二十国集团强调要确保霍尔木兹海峡、曼德海峡和黑海的航行自由和安全，同时强调解决当前战争和冲突的重要性。
-
-对于创新领域，二十国集团强调了人工智能和新兴技术在提高生产力、增强竞争力以及推动长期增长方面的潜力。强调要致力于促进技术安全可靠应用、加强知识产权保护、投资人力资源开发和扩大技术获取渠道。
-
-标签:VOV / VOVWORLD / G20 / 峰会 / 通过 / 多拉尔 / 宣言 / 合作 / 促进 / 全球 / 经济 / 增长
-
-
----
 ### 越美共同推动可持续互利贸易
 
 *2026-12-15 07:58*
@@ -501,6 +487,26 @@
 对越南来说，《越南—美国对等、公平与平衡贸易协定》（ART）谈判成果不仅为合作开辟了机遇，也要求越南在国际经济一体化中发挥更加积极主动的作用。越南不会被动地适应全球贸易的变化，而是积极参与对话、谈判，提出解决方案，并在利益协调的基础上寻求共同立场。同时，越南将继续完善自身体制，提升企业竞争力，拓展市场和合作伙伴，从而有效利用与美国的合作机遇，增强经济的自主性和韧性。
 
 《越南—美国对等、公平与平衡贸易协定》（ART）谈判的结束为深化越美全面战略伙伴关系提供了更多机遇，同时也彰显了越南积极融入国际的方针：将对话转化为共识，将承诺转化为机遇，将国际合作转化为推动国家和人民发展的动力。（完）
+
+
+---
+### G20峰会通过《多拉尔宣言》，强调合作促进全球经济增长
+
+*2026-12-16 05:20*
+
+星期三, 16/12/2026, 12:20
+
+[VOVWORLD] - 据本台驻美国记者报道，12月15日在美国佛罗里达州迈阿密市举行的二十国集团（G20）峰会通过了《多拉尔宣言》。该宣言强调了促进经济增长、确保能源安全、创新和贸易方面的优先事项。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/bq_16.12_fms_10_anh_1_0.jpg"></div><p align="center"><em>Image 31</em></p>
+
+二十国集团成员国领导人出席12月15日会议。
+
+在《多拉尔宣言》中，二十国集团成员领导人赞扬美国担任轮值主席国期间，各方在实现论坛核心目标方面所采取的措施。鉴于能源和农产品贸易长期受阻，二十国集团强调要确保霍尔木兹海峡、曼德海峡和黑海的航行自由和安全，同时强调解决当前战争和冲突的重要性。
+
+对于创新领域，二十国集团强调了人工智能和新兴技术在提高生产力、增强竞争力以及推动长期增长方面的潜力。强调要致力于促进技术安全可靠应用、加强知识产权保护、投资人力资源开发和扩大技术获取渠道。
+
+标签:VOV / VOVWORLD / G20 / 峰会 / 通过 / 多拉尔 / 宣言 / 合作 / 促进 / 全球 / 经济 / 增长
 
 
 ---
@@ -608,23 +614,23 @@ Thứ năm, 17/12/2026, 18:23
 
 
 ---
-### 岘港港投资4.87亿美元建设莲沼港
+### 黎氏莲公园再发现九具阵亡士兵遗骸
 
-*2026-12-19 09:38*
+*2026-12-15 09:35*
 
-星期六, 19/12/2026, 16:38
+星期二, 15/12/2026, 16:35
 
-[VOVWORLD] - 12月15日，在到2050年岘港市总体规划、到2075年展望发布会暨2026年投资促进会议上，岘港市人民委员会批准了岘港港股份公司投资12.8万亿越盾（约合4.87亿美元）建设莲沼普通货物、散货和集装箱港口项目的投资政策。
+[VOVWORLD] - 胡志明市司令部下属的烈士遗骸搜寻归集队（K74队）12月14日宣布，在黎氏莲公园又发现了九具烈士遗骸。
 
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large_watermark/public/2026-12/19.12-btbd-3.jpg"></div><p align="center"><em>Image 31</em></p>
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-12/15.12_fms_7_0.jpg"></div><p align="center"><em>Image 31: 截至目前，共在黎氏莲公园发现了1247具烈士遗骸</em></p>
 
-岘港港总经理陈黎俊（左四）在黎明兴总理的见证下，接受了批准莲沼综合、散货和集装箱港口建设项目投资的决定
+截至目前，共在黎氏莲公园发现了1247具烈士遗骸
 
-岘港港股份公司总经理陈黎俊表示，莲沼港的建设投资不仅扩大港口基础设施规模，提升货物装卸和清关能力，还有助于完善物流网络，加强多式联运，并拓展国内外市场的贸易机遇。
+截至目前，在6月23日至12月14日的两个搜寻阶段中，共在黎氏莲公园发现了1247具烈士遗骸。仅在10月15日至12月14日的第二阶段，搜寻队就发现了516具烈士遗骸。目前，胡志明市正在筹备为在黎氏莲公园第二阶段发现和归集的烈士遗骸举行追悼会和安葬仪式。
 
-该项目占地约67公顷，总投资12.8万亿越盾，设计年吞吐能力约为1700万至1900万吨，涵盖散货、集装箱等多种货物。项目位于海云坊（莲沼码头区），预计将于2028年开工建设，2038年投入运营。
+同日，在第五军区党委第四次会议上，第五军区政治委员梁廷钟少将表示，在“500昼夜行动”中，第五军区已完成5.73万多座烈士墓的挖掘和取样工作。明年，第五军区将努力超额完成“500昼夜行动”的目标，确保部队和人民能够安全、节约、高度战备地迎接2027丁未年。
 
-标签:VOV / VOVWORLD / 岘港 / 投资 / 4.87亿 / 美元 / 建设 / 莲沼港
+标签:VOV / VOVWORLD / 黎氏莲 / 公园 / 发现 / 九具 / 烈士 / 遗骸
 
 在线收听 VOV5
 
@@ -876,30 +882,6 @@ Thứ năm, 10/12/2026, 20:50
 
 
 ---
-### 中国女副教授和她的越南河粉店
-
-*2026-12-09 02:22*
-
-星期三, 09/12/2026, 09:22
-
-碧顺
-
-[VOVWORLD] - 如果有机会在云南省昆明市中心著名的旅游景点翠湖附近漫步，你可能会不经意间看到路边一家小小的越南河粉店。店面设计独具特色，每到晚高峰总是客流爆满。这家越南牛肉河粉店的主人，不是越南人，而是一位曾在新加坡获得博士学位的中国副教授韦庚男。在接受越南之声驻中国记者碧顺采访时，她表示开这家店完全是出于对越南这道国民级美食的热爱和向往。
-
-标签:VOV / VOVWORLD / 中国 / 女副教授 / 越南 / 河粉 / 韦庚男
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fbq-ngay_vh_1.jpg&q=75"></div><p align="center"><em>Image 30: 越南文化日——文化活在当代</em></p>
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_default/public/world/Uploaded/xuandan/2025_12_01/1411-anhphongo_DQQJ.png"></div><p align="center"><em>Image 31: 岩石高原上的玉米河粉</em></p>
-
-<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/front_large_watermark/public/2026-11/Gi%C3%A1o%20s%C6%B0%20Tri%E1%BB%87u%20V%E1%BB%87%20Hoa%20tr%E1%BA%A3%20l%E1%BB%9Di%20ph%E1%BB%8Fng%20v%E1%BA%A5n%20c%E1%BB%A7a%20ph%C3%B3ng%20vi%C3%AAn%20VOV%20t%E1%BA%A1i%20Trung%20Qu%E1%BB%91c.jpg"></div><p align="center"><em>Image 32: 中国专家：各方对2027 APEC 越南年寄予厚望</em></p>
-
-在线收听 VOV5
-
-1. 西宁省第11区人民法院通知书 2. 将“数字平民学务”提升为新时代发展越南人能力的任务 3. 美国收紧芯片出口管制，欧盟考虑所有选项 4. 温暖故乡情，紧密越捷谊 5. 新闻界唤起发展渴望，同全国携手实现两位数增长目标 6. APEC 2027：专家高度评价越南的增长动力和2027 APEC年的东道主作用 7. 传播“幸福越南”价值 8. 拓展越南和中国广东文化和旅游交流桥梁 9. 美国向越南移交两个疑似葬有越南烈士遗骸的集体墓的信息 10. 陈青敏会见丹麦驻越大使汉森、白俄罗斯驻越大使巴拉维库
-
-
----
 ### VOV5荣获第十二届全国对外新闻奖广播类别一等奖
 
 *2026-12-04 02:17*
@@ -942,7 +924,7 @@ VOV5、黎辉
 
 越共中央委员会委员、中央宣教部副部长、越南之声广播电台台长杜进士，外交部副部长黎氏秋姮，越南之声广播电台副台长吴明贤，对外部（VOV5）主任傅锦华与对外部获奖作者合影。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fbq-thong_tin_doi_ngoai_7.png&q=75"></div><p align="center"><em>Image 43</em></p>
+<div align="center"><img src="https://i0.wp.com/vovworld.vn/sites/default/files/2026-12/bq-thong_tin_doi_ngoai_7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 43</em></p>
 
 对外部领导和广播类别一等奖及倡议类别鼓励奖获奖作者合影。
 
@@ -1028,7 +1010,7 @@ VOV5、何芳
 
 [VOVWORLD] - “与鼓行画对话”展览于11月14日至28日在南香亭（河内市鼓行街75号）举行，为民间艺术与当代创意相遇开创一个空间。通过多种材质、形式的新表现，昔日升龙的传统画派以更亲切、更生动的方式，走近公众尤其是年轻一代。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fbq-dinh_nam_huong_1.jpg&q=75"></div><p align="center"><em>Image 1</em></p>
+<div align="center"><img src="https://i0.wp.com/vovworld.vn/sites/default/files/2026-11/bq-dinh_nam_huong_1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 1</em></p>
 
 在河内古街空间，南香亭成为传统艺术与当代创意的握手之地。“与鼓行画对话”展览是由艺术家阮世山开发的“街亭故事”项目的一项活动。该项目是2026年河内创意设计节“街道行业故事”系列活动的亮点。
 
@@ -1100,11 +1082,11 @@ VOV5、志芳
 
 标签:VOV / VOVWORLD / 谅山 / 感受 / 侬潘斯岭 / 传统 / 服饰 / 精华 / 少数民族
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fvan_mieu_3.jpg&q=75"></div><p align="center"><em>Image 32: 文庙—国子监950年：继承越南民族好学传统</em></p>
+<div align="center"><img src="https://i0.wp.com/vovworld.vn/sites/default/files/2026-11/van_mieu_3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 32: 文庙—国子监950年：继承越南民族好学传统</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fmua_vang_13_0.jpg&q=75"></div><p align="center"><em>Image 33: 嘉莱省诸登亚火山进入金色花季</em></p>
+<div align="center"><img src="https://i0.wp.com/vovworld.vn/sites/default/files/2026-11/mua_vang_13_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 33: 嘉莱省诸登亚火山进入金色花季</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-10%2Fbang_lang_3.jpg&q=75"></div><p align="center"><em>Image 34: 紫薇盛放，为嘉莱沿海山坡披上新装</em></p>
+<div align="center"><img src="https://i0.wp.com/vovworld.vn/sites/default/files/2026-10/bang_lang_3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 34: 紫薇盛放，为嘉莱沿海山坡披上新装</em></p>
 
 在线收听 VOV5
 
@@ -1130,7 +1112,7 @@ VOV5、丽芝
 
 1070年，李圣宗皇帝下旨建造文庙。六年后的1076年，李仁宗皇帝时期，国子监建成，成为首个正规教育中心，在越南历史中具有特殊地位。图片来源：文庙—国子监遗迹区。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fvan_mieu_3.jpg&q=75"></div><p align="center"><em>Image 3: 历经多个世纪，文庙—国子监仍保存着与越南科举历史相关的建筑遗迹。遗迹群体中较为突出的是奎文阁，建于1805年，如今已成为首都河内的文化象征之一。图片来源：文庙—国子监遗迹区。</em></p>
+<div align="center"><img src="https://i0.wp.com/vovworld.vn/sites/default/files/2026-11/van_mieu_3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 3: 历经多个世纪，文庙—国子监仍保存着与越南科举历史相关的建筑遗迹。遗迹群体中较为突出的是奎文阁，建于1805年，如今已成为首都河内的文化象征之一。图片来源：文庙—国子监遗迹区。</em></p>
 
 历经多个世纪，文庙—国子监仍保存着与越南科举历史相关的建筑遗迹。遗迹群体中较为突出的是奎文阁，建于1805年，如今已成为首都河内的文化象征之一。图片来源：文庙—国子监遗迹区。
 
@@ -1176,13 +1158,79 @@ VOV5、丽芝
 ---
 ### 嘉莱省诸登亚火山进入金色花季
 
-*2026-11-07*
+*2026-11-07 15:37*
+
+星期六, 07/11/2026, 22:37
+
+VTCNEWS
 
 [VOVWORLD] - 肿柄菊绽放在诸登亚（Chư Đăng Ya）火山山坡上，嘉莱族少女在花边温柔微笑，为嘉莱绚丽的花季增添色彩。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261110154008im_%2Fhttps%3A%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-11%2Fmua_vang_13_0.jpg&q=75"></div>
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/mua_vang_1.jpg"></div><p align="center"><em>Image 32: 11月，野肿柄菊沿着山坡、顺着红土路并在苍茫山林的绿色之间绽放时，嘉莱省诸登亚火山又披上了金灿灿的新装。</em></p>
 
-標籤：VOV、VOVWORLD、诸登亚、进入、金色、花季、嘉莱、少女、展现、风情
+11月，野肿柄菊沿着山坡、顺着红土路并在苍茫山林的绿色之间绽放时，嘉莱省诸登亚火山又披上了金灿灿的新装。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/mua_vang_2.jpg"></div><p align="center"><em>Image 33: 从山脚到高坡，一片片肿柄菊绵延开来，金黄的花竞相向阳光伸展，纤薄的花瓣在风中轻颤，在棕红色土地和湛蓝天空之间勾画出一幅绚丽的美景。</em></p>
+
+从山脚到高坡，一片片肿柄菊绵延开来，金黄的花竞相向阳光伸展，纤薄的花瓣在风中轻颤，在棕红色土地和湛蓝天空之间勾画出一幅绚丽的美景。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/mua_vang_3.jpg"></div><p align="center"><em>Image 34: 有些地方，肿柄菊密密生长，结成绵延的金色花毯；另一些地方，肿柄菊则羞涩地傍着小路、田边或藏在树冠下。其顽强生命力使整个火山地区仿佛在雨后苏醒。</em></p>
+
+有些地方，肿柄菊密密生长，结成绵延的金色花毯；另一些地方，肿柄菊则羞涩地傍着小路、田边或藏在树冠下。其顽强生命力使整个火山地区仿佛在雨后苏醒。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/mua_vang_4_0.jpg"></div><p align="center"><em>Image 35: 不仅肿柄菊的金色，嘉莱族少女灿烂而友善的笑容也是成千上万游客在节庆之际前来嘉莱高原相聚的原因之一。</em></p>
+
+不仅肿柄菊的金色，嘉莱族少女灿烂而友善的笑容也是成千上万游客在节庆之际前来嘉莱高原相聚的原因之一。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/mua_vang_5_0.jpg"></div><p align="center"><em>Image 36: 嘉莱族传统服饰与黄绿花草完美融合。</em></p>
+
+嘉莱族传统服饰与黄绿花草完美融合。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/mua_vang_6_0.jpg"></div><p align="center"><em>Image 37: 衬着花色的是少女清澈的眼眸和羞涩的笑容。</em></p>
+
+衬着花色的是少女清澈的眼眸和羞涩的笑容。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/mua_vang_7_0.jpg"></div><p align="center"><em>Image 38: 少女们健康、质朴、充满生命力的美点亮了西原整片天地。</em></p>
+
+少女们健康、质朴、充满生命力的美点亮了西原整片天地。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/mua_vang_8_0.jpg"></div><p align="center"><em>Image 39: 除观赏肿柄菊外，此时来到伊亚·格里村（Ia Gri），游客还可参加锣钲节系列活动。诸登亚火山肿柄菊文化周于10月30日在村里正式开幕。</em></p>
+
+除观赏肿柄菊外，此时来到伊亚·格里村（Ia Gri），游客还可参加锣钲节系列活动。诸登亚火山肿柄菊文化周于10月30日在村里正式开幕。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/mua_vang_9_0.jpg"></div><p align="center"><em>Image 40: 游客沉浸在嘉莱族同胞的文化空间：一个富有西原地区特色的空间。</em></p>
+
+游客沉浸在嘉莱族同胞的文化空间：一个富有西原地区特色的空间。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/mua_vang_10_0.jpg"></div><p align="center"><em>Image 41: 锣钲声声，回荡在诸登亚山间；健壮的小伙欢快的舞步；身着传统服饰的少女柔美的舞姿……留住了游客。</em></p>
+
+锣钲声声，回荡在诸登亚山间；健壮的小伙欢快的舞步；身着传统服饰的少女柔美的舞姿……留住了游客。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/mua_vang_11_0.jpg"></div><p align="center"><em>Image 42: 嘉莱族社区各项仪式在庄重、恭敬的氛围中举行，完整再现数代人一直守护的文化之美和精神生活。</em></p>
+
+嘉莱族社区各项仪式在庄重、恭敬的氛围中举行，完整再现数代人一直守护的文化之美和精神生活。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/mua_vang_12_0.jpg"></div><p align="center"><em>Image 43: 今年文化周的亮点是伊亚·格里村的公房落成典礼。</em></p>
+
+今年文化周的亮点是伊亚·格里村的公房落成典礼。
+
+<div align="center"><img src="https://i0.wp.com/vovworld.vn/sites/default/files/2026-11/mua_vang_13_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 44: 伊亚·格里村村长英·皮诶（Anh Pyưi）表示，为了举办一个圆满的诸登亚火山肿柄菊文化周，地方干部挨家挨户走访慰问，动员居民不要采花，以保持景观供游客观赏。</em></p>
+
+伊亚·格里村村长英·皮诶（Anh Pyưi）表示，为了举办一个圆满的诸登亚火山肿柄菊文化周，地方干部挨家挨户走访慰问，动员居民不要采花，以保持景观供游客观赏。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/mua_vang_14_0.jpg"></div><p align="center"><em>Image 45: 海湖乡人民委员会主席郑文桑表示，当地人民为拥有海湖、诸登亚火山、茶丘、百年松林和传统手工艺村等许多独特的旅游景点而感到自豪。这次举办的系列活动是推广旅游的桥梁，也是交流、携手保护民族文化和诸登亚火山自然之美的机会。</em></p>
+
+海湖乡人民委员会主席郑文桑表示，当地人民为拥有海湖、诸登亚火山、茶丘、百年松林和传统手工艺村等许多独特的旅游景点而感到自豪。这次举办的系列活动是推广旅游的桥梁，也是交流、携手保护民族文化和诸登亚火山自然之美的机会。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/mua_vang_15_0.jpg"></div><p align="center"><em>Image 46: 诸登亚山被视为地区“屋顶”，是世代庇护、养育嘉莱族村寨的母亲山。嘉莱族人的质朴、好客，保护自然的意识加上传统习俗、节庆活动，让花季的魅力和文明之风年年得到彰显。</em></p>
+
+诸登亚山被视为地区“屋顶”，是世代庇护、养育嘉莱族村寨的母亲山。嘉莱族人的质朴、好客，保护自然的意识加上传统习俗、节庆活动，让花季的魅力和文明之风年年得到彰显。
+
+标签:VOV / VOVWORLD / 诸登亚 / 进入 / 金色 / 花季 / 嘉莱 / 少女 / 展现 / 风情
+
+在线收听 VOV5
+
+1. 2026/12/23 2. 完善体制与执法中央指导委员会第二次会议召开 3. 越南——外国投资的理想目的地 4. 黎明兴将赴华出席澜沧江—湄公河合作第五次领导人会议 5. 黎明兴就提升政府调控能力进行专题交流 6. 芹苴市第3区人民法院通知书 7. 西宁省第11区人民法院通知书 8. 将“数字平民学务”提升为新时代发展越南人能力的任务 9. 美国收紧芯片出口管制，欧盟考虑所有选项 10. 温暖故乡情，紧密越捷谊
 
 
 ---
@@ -1255,6 +1303,44 @@ VOV Sonata - FM89不仅播出交响乐和古典作品，还为爵士和具有艺
 VOV Sonata - FM89旨在服务熟悉严肃音乐的听众和新公众。长期目标是使精英音乐价值更加贴近日常生活。
 
 标签:VOV / VOVWORLD / VOV Sonata / FM89 / 拓展 / 质量 / 音乐 / 欣赏 / 空间
+
+
+---
+### 从双边关系到共同创造愿景
+
+*2026-11-12 15:59*
+
+Thứ năm, 12/11/2026, 22:59
+
+[VOVWORLD] - 越共中央总书记、国家主席苏林刚刚圆满结束对日本的正式访问。访问成果标志着两国关系进入新阶段：成为同行伙伴，共同创造，互利共赢，致力于高质量增长、战略自主和自强。此访是落实越共十四大对外路线的重要举措，有助于汇聚国家综合力量，为越南在新发展阶段实现快速、可持续发展奠定基础。
+
+<div align="center"><img src="https://i0.wp.com/vovworld.vn/sites/default/files/2026-11/12.11-tsct_am-anh_2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 32</em></p>
+
+在越南和日本均步入新发展阶段、国际和地区形势快速复杂演变的背景下，苏林总书记、国家主席此次对日本的正式访问取得了许多重要成果。
+
+确立越日关系新的合作方向
+
+苏林总书记、国家主席此次对日本的正式访问，延续了2026年初以来对各战略伙伴和重要伙伴的一系列高层对外活动。访问不仅巩固了政治互信，还确立了新的合作思路：从传统伙伴关系转向以“同行、共同创造”为支柱的合作。
+
+访问期间，双方签署了一系列重大协议，包括11份部级文件、60份企业间协议，并确定了聚焦科技、创新、数字化转型、半导体、绿色能源和高质量教育培训等核心领域的优先合作方向，为越南工业化、现代化直接创造资源。这正是越南当前合作愿景的不同之处：越南不仅寻求更多投资，还着眼于吸收知识、技术、管理经验和研究能力。重要的是，合作要产生实质性的转移，帮助越南企业提升能力，逐步参与更高附加值的环节。
+
+外交部长黎怀忠评价说：“双方高度一致，并在关于越日关系未来愿景的联合声明中明确体现出来。这些协议非常重要，突出表明双边关系转入了新阶段：成为伙伴，同行，共同创造。目标是实现快速、高质量和可持续的增长。实际上，所签署的协议也为越南新发展阶段直接创造了资源，尤其是在我们关心的领域。
+
+<div align="center"><img src="https://vovworld.vn/sites/default/files/styles/large/public/2026-11/12.11-tsct_am-anh_3.jpeg"></div><p align="center"><em>Image 33</em></p>
+
+具体落实独立自主的对外路线
+
+越南共产党第十四次全国代表大会确定并提升了对外工作的先锋作用，明确其为重要且经常性的任务，有效服务发展和保卫祖国的目标。
+
+苏林总书记、国家主席此次访问日本，被视为落实党的十四大对外路线的重要举措，有助于为国家发展和增强国家实力创造资源和动力，对越南和伙伴双方都具有切实成效。越南驻日本大使范光校表示，此次访问的成果正如人们所期待的那样：
+
+“此次访问贯穿始终的信息是共同定位，确立更高水平的合作框架；在每一个战略领域都以长远眼光开辟发展空间；共同创造价值，让人民享受这些成果。”范光校大使表示。
+
+从地区角度看，越南最高领导人此次访问的意义超出了双边关系框架。从会见日本天皇和皇后、与高市早苗首相会谈，到在日本国会发表演讲，苏林总书记、国家主席在日本的一系列高层外交活动，传递了关于越南发展方向的更广泛信息：越南有决心扩大对外空间，使合作关系多样化，接触新技术和知识资源，同时提升自身在地区和国际事务中的作用。
+
+苏林总书记、国家主席此次对日本的正式访问，不仅是双边关系的新里程碑，也证明了越南坚定追求的方向：主动扩大伙伴关系，争取国际资源，巩固战略自主，提升发展能力。越南不仅希望参与地区变局，还日益朝着更主动塑造合作议程和经济未来的角色迈进，这符合世界发展趋势。
+
+标签:VOV / VOVWORLD / 双边 / 关系 / 共同 / 创造 / 愿景 / 苏林 / 日本
 
 
 ---
@@ -1568,7 +1654,7 @@ Thứ năm, 10/09/2026, 14:57
 
 [VOVWORLD] - 广宁省近期启动了一系列总投资达数万亿越盾的工业园区和产业集群基础设施项目。值得注意的是，这些项目不仅投资额巨大，更着眼于构建一个全新的产业生态系统——绿色高科技产业，以此作为推动广宁省迈向新发展阶段的驱动力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvovworld.vn%2Fsites%2Fdefault%2Ffiles%2F2026-12%2Fqn1.jpg&q=75"></div><p align="center"><em>Image 33: 广宁省正在加快工业园区和产业集群基础设施的建设，以满足新的发展需求</em></p>
+<div align="center"><img src="https://i0.wp.com/vovworld.vn/sites/default/files/2026-12/qn1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 33: 广宁省正在加快工业园区和产业集群基础设施的建设，以满足新的发展需求</em></p>
 
 广宁省正在加快工业园区和产业集群基础设施的建设，以满足新的发展需求
 

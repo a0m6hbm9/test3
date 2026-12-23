@@ -1,3 +1,13 @@
+### Spain to boycott Eurovision for second year in a row
+
+*2026-12-23 17:27*
+
+Spain's public broadcaster announced it would not participate in the Eurovision Song Contest in 2027. The head of the broadcaster previously said such a move would be in protest over Israel's participation.
+
+標籤：News
+
+
+---
 ### Myanmar military announces Christmas ceasefire
 
 *2026-12-23 15:46*
@@ -485,13 +495,3 @@ So far, many employed Ukrainians have been able to obtain military deferments, b
 A virus that circulates in European cattle has infected humans for the first time, killing one person in France in October. Antibodies have since been found in five blood donors in Germany.
 
 標籤：Science
-
-
----
-### Cricket: Why IPL players are being poached by Pakistan
-
-*2026-12-16 14:03*
-
-Since its inception, the Indian Premier League (IPL) has been the preferred destination for the world's best T20 cricketers. But now the rival Pakistan Super League is luring top foreign talent away from India.
-
-標籤：Sports

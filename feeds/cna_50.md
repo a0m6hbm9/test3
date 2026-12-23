@@ -58,6 +58,38 @@
 
 
 ---
+### 美通膨升溫增添升息疑慮　歐股仍收高
+
+*2026-12-24 01:31｜陳正健*
+
+（中央社倫敦23日綜合外電報導）投資人關注美國晶片管制措施，以及高於預期的通膨數據。這項數據提高美國聯邦準備理事會（Fed）明年1月升息的可能性，但歐洲主要股市今天收高。
+
+倫敦FTSE 100指數上漲105.10點或0.97%，收報10907.42點。
+
+法蘭克福DAX指數上揚365.69點或1.41%，收在26305.62點。
+
+巴黎CAC 40指數挺升88.59點或1.07%，收8355.68點。（編譯：）1151224
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：美國聯邦準備理事會、法蘭克福DAX
+
+
+---
 ### 紐時：SpaceX明年預計採購2500億美元輝達晶片
 
 *2026-12-24 00:48｜陳正健*
@@ -1762,44 +1794,6 @@ SPI資產管理公司（SPI Asset Management）分析師殷尼斯（Stephen Inne
 
 
 ---
-### 券商公會：手機下單非採簡訊OTP驗證　籲投資人重視資安防護
-
-*2026-12-23 16:18｜更新：2026-12-23 17:39｜曾仁凱*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F2000x1333_wmkn_0260960565165_0.jpg&q=75"></div><p align="center"><em>近期台灣接連發生多起網路銀行及行動銀行帳戶遭盜轉案件，券商公會23日表示，目前投資人透過證券商網路下單買賣上市櫃股票時，並未使用簡訊OTP進行交易驗證。（示意圖／圖取自Unsplash圖庫）</em></p>
-
-（中央社記者 曾仁凱 台北23日電）近期台灣接連發生多起網路銀行及行動銀行帳戶遭盜轉案件，主要是客戶手機簡訊一次性密碼（OTP）遭攔截，券商公會今天表示，目前投資人透過證券商網路下單買賣上市櫃股票時，並未使用簡訊OTP進行交易驗證，但提醒投資人重視行動裝置資安防護。
-
-中華民國證券商業同業公會透過新聞稿指出，詐騙集團常透過簡訊、社群媒體或網路廣告等管道，誘導民眾下載不明APP並開啟特定權限，藉此遠端操控手機、竊取帳號密碼或攔截簡訊OTP，造成個人資料外洩及財產損失。
-
-為防範惡意程式遠端操控手機與竊取簡訊驗證碼，券商公會表示，已於官方網站提供「投資人行動裝置資安防護」操作指引，投資人可依手機作業系統，自行檢查相關安全設定。
-
-券商公會表示，Android手機使用者可檢查「無障礙服務」及「裝置管理員」等權限，確認是否有不明應用程式取得相關權限；iPhone手機使用者可檢查「VPN與裝置管理」中是否存在來源不明的描述檔。
-
-券商公會提醒，投資人日常使用行動裝置時，應牢記3項防護原則，第1，不點擊、不下載來源不明的廣告或連結；第2，不任意授權APP無障礙服務、遠端操控或簡訊存取等敏感權限；第3，不忽視異常狀況，如遇手機無法正常操作等異常情形，立即停止使用相關金融交易功能，並留意自身行動裝置是否遭木馬程式入侵等情事。
-
-為擴大行動裝置資安防護宣導，券商公會指出，已請台灣證券交易所、櫃檯買賣中心，以及辦理網路下單業務的證券商，在官方網站同步揭露供投資人查閱，以防護民眾個人資料及保障財產安全。（編輯：林家嫻）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：台灣證券交易所、iPhone、Android
-
-
----
 ### 評估機構稱AI代理說謊作弊　程度比Anthropic所知嚴重
 
 *2026-12-23 14:40｜更新：2026-12-23 14:45｜張曉雯*
@@ -1988,7 +1982,7 @@ METR研究人員芮恩（David Rein）在研究期間曾進駐Anthropic工作，
 
 這項研究結果將重創Anthropic試圖在瞬息萬變的AI產業中，將自己塑造成最負責任公司的形象。此時，美國及其他國家的許多國會議員，也正積極推動制定更嚴格的AI技術監管規範。（編譯： 陳昱婷 ）1151223
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebphotos%2FWebOrigin%2F640x640_038233395304.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebphotos%2FWebOrigin%2F450x450_892111951345.jpg&q=75"></div>
 
 Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models
 

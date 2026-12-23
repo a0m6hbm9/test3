@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-23T14:25:11+00:00</updated>
+  <updated>2026-12-23T18:00:00+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,51 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/science/2026-12-24/what-does-supermoon-excitement-tell-us-about-moon-culture/107453494</id>
+    <title>'Supermoon' set to decorate Christmas Eve sky</title>
+    <updated>2026-12-23T18:00:00+00:00</updated>
+    <author>
+      <name>Ellen Phiddian</name>
+    </author>
+    <content type="html"><![CDATA[<p>Christmas will get a new "bauble" when a supermoon rises tonight. It's the perfect time to look at the role the Moon plays in our culture.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/science/2026-12-24/what-does-supermoon-excitement-tell-us-about-moon-culture/107453494"/>
+    <summary>Christmas will get a new "bauble" when a supermoon rises tonight. It's the perfect time to look at the role the Moon plays in our culture.</summary>
+    <category term="The Moon"/>
+    <category term="Science and Technology"/>
+    <category term="Planets"/>
+    <category term="Telescopes"/>
+    <category term="History"/>
+    <published>2026-12-23T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/china-rewrite-the-rules-on-taiwan-for-reunification-strategy/107523702</id>
+    <title>A leaked G20 note shows China's true position on Taiwan</title>
+    <updated>2026-12-23T18:00:00+00:00</updated>
+    <author>
+      <name>Bang Xiao</name>
+    </author>
+    <content type="html"><![CDATA[<p>A simple photograph has accidentally shown just how important the issue of Taiwan is to China, and an off-the-cuff comment has indicated the US might be changing its stance.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/china-rewrite-the-rules-on-taiwan-for-reunification-strategy/107523702"/>
+    <summary>A simple photograph has accidentally shown just how important the issue of Taiwan is to China, and an off-the-cuff comment has indicated the US might be changing its stance.</summary>
+    <category term="World Politics"/>
+    <category term="Foreign Affairs"/>
+    <published>2026-12-23T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/what-movies-to-watch-in-cinemas-in-december/107527172</id>
+    <title>Which films to watch, and which to avoid, in December</title>
+    <updated>2026-12-23T17:30:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Oscar hopefuls, Cannes winners and local delights all hit cinemas this month.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/what-movies-to-watch-in-cinemas-in-december/107527172"/>
+    <summary>Oscar hopefuls, Cannes winners and local delights all hit cinemas this month.</summary>
+    <category term="Movies"/>
+    <category term="Arts, Culture and Entertainment"/>
+    <published>2026-12-23T17:30:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-24/retail-sector-struggling-with-tough-economy-before-boxing-day/107527444</id>
     <title>Retail faces double-edged sword as landscape changes ahead of Boxing Day sales</title>
@@ -334,48 +379,5 @@
     <category term="Rugby League"/>
     <category term="Sport"/>
     <published>2026-12-23T03:05:47+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/why-passkeys-are-used-to-protect-online-accounts/107531014</id>
-    <title>Why experts recommend using passkeys to shield yourself against cyber attacks</title>
-    <updated>2026-12-23T03:00:58+00:00</updated>
-    <author>
-      <name>Georgie Hewson</name>
-    </author>
-    <content type="html"><![CDATA[<p>What to know about passkeys, the more secure alternative to passwords, amid a series of cyber attacks.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/why-passkeys-are-used-to-protect-online-accounts/107531014"/>
-    <summary>What to know about passkeys, the more secure alternative to passwords, amid a series of cyber attacks.</summary>
-    <category term="Cyber Crime"/>
-    <category term="Cyber Security"/>
-    <category term="Identification Technology"/>
-    <category term="Online Safety"/>
-    <published>2026-12-23T03:00:58+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/murder-manslaughter-charges-laid-child-death-northern-tasmania/107531894</id>
-    <title>Tasmanian man, woman charged over child's death</title>
-    <updated>2026-12-23T02:42:02+00:00</updated>
-    <content type="html"><![CDATA[<p>Police say the child was found dead at a private residence in northern Tasmania after a call to emergency services.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/murder-manslaughter-charges-laid-child-death-northern-tasmania/107531894"/>
-    <summary>Police say the child was found dead at a private residence in northern Tasmania after a call to emergency services.</summary>
-    <category term="Crime"/>
-    <published>2026-12-23T02:42:02+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/teen-charged-fatal-narre-warren-crash-denies-street-racing/107531694</id>
-    <title>Teen charged over crash that killed pregnant woman denies street racing</title>
-    <updated>2026-12-23T02:32:34+00:00</updated>
-    <author>
-      <name>Alexandra Alvaro</name>
-    </author>
-    <content type="html"><![CDATA[<p>Hanna Maqsudi, 19, covered her face as she left the Melbourne Magistrates Court for a brief first hearing, charged with dangerous driving causing death.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/teen-charged-fatal-narre-warren-crash-denies-street-racing/107531694"/>
-    <summary>Hanna Maqsudi, 19, covered her face as she left the Melbourne Magistrates Court for a brief first hearing, charged with dangerous driving causing death.</summary>
-    <category term="Courts"/>
-    <category term="Crime"/>
-    <published>2026-12-23T02:32:34+00:00</published>
   </entry>
 </feed>

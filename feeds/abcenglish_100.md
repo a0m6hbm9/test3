@@ -1,3 +1,33 @@
+### 'Supermoon' set to decorate Christmas Eve sky
+
+*2026-12-23 18:00｜Ellen Phiddian*
+
+Christmas will get a new "bauble" when a supermoon rises tonight. It's the perfect time to look at the role the Moon plays in our culture.
+
+標籤：The Moon、Science and Technology、Planets、Telescopes、History
+
+
+---
+### A leaked G20 note shows China's true position on Taiwan
+
+*2026-12-23 18:00｜Bang Xiao*
+
+A simple photograph has accidentally shown just how important the issue of Taiwan is to China, and an off-the-cuff comment has indicated the US might be changing its stance.
+
+標籤：World Politics、Foreign Affairs
+
+
+---
+### Which films to watch, and which to avoid, in December
+
+*2026-12-23 17:30*
+
+Oscar hopefuls, Cannes winners and local delights all hit cinemas this month.
+
+標籤：Movies、Arts, Culture and Entertainment
+
+
+---
 ### Retail faces double-edged sword as landscape changes ahead of Boxing Day sales
 
 *2026-12-23 14:25｜Adelaide Miller*
@@ -215,33 +245,3 @@ Molly Picklum reflects on her legacy after downing two giants of surfing to clai
 Queensland State of Origin forward Tom Gilbert has ended his time with the Dolphins effective immediately, returning to the North Queensland Cowboys.
 
 標籤：NRL、Rugby League、Sport
-
-
----
-### Why experts recommend using passkeys to shield yourself against cyber attacks
-
-*2026-12-23 03:00｜Georgie Hewson*
-
-What to know about passkeys, the more secure alternative to passwords, amid a series of cyber attacks.
-
-標籤：Cyber Crime、Cyber Security、Identification Technology、Online Safety
-
-
----
-### Tasmanian man, woman charged over child's death
-
-*2026-12-23 02:42*
-
-Police say the child was found dead at a private residence in northern Tasmania after a call to emergency services.
-
-標籤：Crime
-
-
----
-### Teen charged over crash that killed pregnant woman denies street racing
-
-*2026-12-23 02:32｜Alexandra Alvaro*
-
-Hanna Maqsudi, 19, covered her face as she left the Melbourne Magistrates Court for a brief first hearing, charged with dangerous driving causing death.
-
-標籤：Courts、Crime

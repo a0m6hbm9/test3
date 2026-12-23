@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-23T17:24:29+00:00</updated>
+  <updated>2026-12-23T17:53:47+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -53,12 +53,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cv5yy3y80l40o</id>
     <title>Medals stolen from ex armed forces minister</title>
-    <updated>2026-12-23T16:57:04+00:00</updated>
+    <updated>2026-12-23T17:41:21+00:00</updated>
     <content type="html"><![CDATA[<p>Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE were taken.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cv5yy3y80l40o"/>
     <summary>Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE were taken.</summary>
-    <published>2026-12-23T16:57:04+00:00</published>
+    <published>2026-12-23T17:41:21+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c9gkk7lg03e4o</id>
@@ -331,14 +331,14 @@
     <published>2026-12-21T22:01:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o</id>
-    <title>Robinson ranked world's best bowler - two years after nearly retiring</title>
-    <updated>2026-12-23T08:45:50+00:00</updated>
-    <content type="html"><![CDATA[<p>Seam bowler was dropped by England in 2024, lost his central contract and considered a dramatic career change.
+    <id>https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro</id>
+    <title>Who is in Ballon d'Or contention at halfway point?</title>
+    <updated>2026-12-23T17:45:27+00:00</updated>
+    <content type="html"><![CDATA[<p>We are only halfway through the season but some are wondering who might be in the running for the 2027 Ballon d'Or. BBC Sport looks at the contenders.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o"/>
-    <summary>Seam bowler was dropped by England in 2024, lost his central contract and considered a dramatic career change.</summary>
-    <published>2026-12-23T08:45:50+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro"/>
+    <summary>We are only halfway through the season but some are wondering who might be in the running for the 2027 Ballon d'Or. BBC Sport looks at the contenders.</summary>
+    <published>2026-12-23T17:45:27+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/darts/articles/c6wyyevvn0weo</id>
@@ -351,6 +351,16 @@
     <published>2026-12-23T17:24:29+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/boxing/articles/c8933y353ygxo</id>
+    <title>Doumbe charges Paul at chaotic weigh-in</title>
+    <updated>2026-12-23T17:53:47+00:00</updated>
+    <content type="html"><![CDATA[<p>Cedric Doumbe charges Jake Paul during a heated weigh-in before their cruiserweight fight in Dubai.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/boxing/articles/c8933y353ygxo"/>
+    <summary>Cedric Doumbe charges Jake Paul during a heated weigh-in before their cruiserweight fight in Dubai.</summary>
+    <published>2026-12-23T17:53:47+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o</id>
     <title>Arsenal must 'minimise risk' to Saka - Arteta</title>
     <updated>2026-12-23T15:59:43+00:00</updated>
@@ -361,24 +371,14 @@
     <published>2026-12-23T15:59:43+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/boxing/articles/cm3rgg9y72dwo</id>
-    <title>A broken jaw and a thriving business - why is Paul still fighting?</title>
-    <updated>2026-12-23T07:28:17+00:00</updated>
-    <content type="html"><![CDATA[<p>Jake Paul - who fights on Christmas Eve - has become one of boxing's biggest draws, but how much of his appeal remains after defeat by Anthony Joshua?
+    <id>https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o</id>
+    <title>Robinson ranked world's best bowler - two years after nearly retiring</title>
+    <updated>2026-12-23T08:45:50+00:00</updated>
+    <content type="html"><![CDATA[<p>Seam bowler was dropped by England in 2024, lost his central contract and considered a dramatic career change.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/boxing/articles/cm3rgg9y72dwo"/>
-    <summary>Jake Paul - who fights on Christmas Eve - has become one of boxing's biggest draws, but how much of his appeal remains after defeat by Anthony Joshua?</summary>
-    <published>2026-12-23T07:28:17+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/darts/articles/c8g44q77q4p5o</id>
-    <title>Why are players complaining of an Ally Pally draught?</title>
-    <updated>2026-12-23T14:04:10+00:00</updated>
-    <content type="html"><![CDATA[<p>Republic of Ireland's William O'Connor was among the players to complain following draughts they have experienced while playing in the 2027 World Darts Championship.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/darts/articles/c8g44q77q4p5o"/>
-    <summary>Republic of Ireland's William O'Connor was among the players to complain following draughts they have experienced while playing in the 2027 World Darts Championship.</summary>
-    <published>2026-12-23T14:04:10+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o"/>
+    <summary>Seam bowler was dropped by England in 2024, lost his central contract and considered a dramatic career change.</summary>
+    <published>2026-12-23T08:45:50+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/cycling/articles/cwj335jrg6zko</id>
