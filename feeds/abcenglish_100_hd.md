@@ -1,3 +1,53 @@
+### What Victoria can learn from sewerage privatisation in the UK
+
+*2026-12-23 20:53｜Alex Sinnott*
+
+Victoria's new government is set to privatise Melbourne's sewerage network to pay down debt. Opponents say the UK provides a cautionary tale.
+
+標籤：State and Territory Government、State and Territory Parliament、Recycling and Waste Management
+
+
+---
+### Live: ASX set to rise after strong results on Wall Street
+
+*2026-12-23 20:42｜Adelaide Miller*
+
+The Aussie share market is set to open higher in morning trading following strong results on Wall Street. Follow the day's events and insights from our business reporters on the ABC News live markets blog.
+
+標籤：Stock Market、Financial Markets、Currency、Company News、Business, Economics and Finance、Economic Trends and Indicators、Cryptocurrency
+
+
+---
+### Ronaldo penalty helps Postecoglou win another trophy
+
+*2026-12-23 20:42*
+
+Australian manager Ange Postecoglou wins his first trophy in Saudi Arabia as Al Nassr claims the Saudi Super Cup.
+
+標籤：Soccer、Sport
+
+
+---
+### As food security concerns spike in East Arnhem, local farms look to fill gaps
+
+*2026-12-23 20:36｜Tilda Colling*
+
+As the looming closure of East Arnhem Land's main supermarket raises food security fears in the region, some residents are starting local farms to help plug supply-chain gaps.
+
+標籤：Rural and Remote Communities、Local Food Systems、Supermarkets、Cost of Living、Indigenous Australians
+
+
+---
+### Steve Smith signs deal worth reported $1.1m in Pakistan Super League
+
+*2026-12-23 20:26*
+
+Pakistan Super League franchise Multan Sultans have announced the retention of Australian batter Steve Smith, making him their third direct signing ahead of the 2027 season.
+
+標籤：Cricket、Sport
+
+
+---
 ### Aussie who stunned former darts champ knocked out of world titles
 
 *2026-12-23 20:03*
@@ -38,7 +88,7 @@ Israeli restrictions on essential supplies entering Gaza are preventing thousand
 
 
 ---
-### Breaking: Police search for five people off Tasmania's east coast
+### Adults, children missing in 'treacherous' waters off Tasmania's east coast
 
 *2026-12-23 19:46*
 
@@ -64,11 +114,11 @@ While the temperatures in the capital are cool at the moment, authorities are wa
 
 The bodies of two lovers were discovered in Brisbane on Christmas Eve in 1926. A century on, the killer has never been found.
 
-標籤：Homicide、Law, Crime and Justice
+標籤：Homicide、Law, Crime and Justice、History
 
 
 ---
-### Wet and windy Christmas for Sydney as Perth turns up the heat
+### Sydney faces its coldest Christmas Day in years as Perth enjoys sunshine
 
 *2026-12-23 19:36｜Jason Dasey*
 
@@ -88,7 +138,7 @@ The weather bureau says a system coming in from the west will flush out all the 
 
 
 ---
-### Praise for firefighters who saved Victorian home as three others destroyed
+### Victorian firefighters saved home and took washing off line
 
 *2026-12-23 19:24｜Anna McGuinness, Kate Ashton, and Sacha Payne*
 
@@ -132,7 +182,7 @@ Australians may be cutting back this Christmas, but seafood remains a festive fa
 
 *2026-12-23 18:57｜Miriah Davis*
 
-Sashi is one of 20 residents moving into a $8.5 million social housing complex managed by Homes NSW and built specifically for seniors.
+Sashi is one of 20 residents moving into an $8.5 million social housing complex managed by Homes NSW and built specifically for seniors.
 
 標籤：Social Housing
 
@@ -148,13 +198,13 @@ In July, Tasmania's Health Department was given the power to shut down stores th
 
 
 ---
-### These maps show Putin may be wrong about Russia winning Ukraine war
+### Ukraine changed its war tactics and battlefield data shows it's working
 
 *2026-12-23 18:42｜Luke Cooper*
 
 On the eve of a US-brokered festive ceasefire, new frontline data has revealed Russian forces are being pushed back from territorial advances made since 2022 in the nation's war against Ukraine.
 
-標籤：Unrest, Conflict and War
+標籤：War、Unrest, Conflict and War
 
 
 ---
@@ -195,53 +245,3 @@ Applying for a rental property means providing a host of personal information, w
 From Silent Night to We Wish You a Merry Christmas, how well do you know the lyrics and stories behind these festive favourites? Take our quiz and find out.
 
 標籤：Classical Music、Choral Music、Christmas
-
-
----
-### 'Supermoon' set to decorate Christmas Eve sky
-
-*2026-12-23 18:00｜Ellen Phiddian*
-
-Christmas will get a new "bauble" when a supermoon rises tonight. It's the perfect time to look at the role the Moon plays in our culture.
-
-標籤：The Moon、Science and Technology、Planets、Telescopes、History
-
-
----
-### A leaked G20 note shows China's true position on Taiwan
-
-*2026-12-23 18:00｜Bang Xiao*
-
-A simple photograph has accidentally shown just how important the issue of Taiwan is to China, and an off-the-cuff comment has indicated the US might be changing its stance.
-
-標籤：World Politics、Foreign Affairs
-
-
----
-### Which films to watch, and which to avoid, in December
-
-*2026-12-23 17:30*
-
-Oscar hopefuls, Cannes winners and local delights all hit cinemas this month.
-
-標籤：Movies、Arts, Culture and Entertainment
-
-
----
-### Retail faces double-edged sword as landscape changes ahead of Boxing Day sales
-
-*2026-12-23 14:25｜Adelaide Miller*
-
-Retailers are bringing Boxing Day sales forward as the changing economic landscape sees businesses fighting to be noticed.
-
-標籤：Retail Industry、Economic Trends and Indicators、Cost of Living、Inflation
-
-
----
-### Russia pounds Ukraine and hits Red Cross building ahead of Christmas truce
-
-*2026-12-23 14:09*
-
-Russian forces use heavy missiles and drones on Kyiv, with at least 19 dead in the strikes across the country.
-
-標籤：Unrest, Conflict and War、World Politics、Territorial Disputes

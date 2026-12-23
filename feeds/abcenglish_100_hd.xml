@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-23T20:03:13+00:00</updated>
+  <updated>2026-12-23T20:53:07+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,84 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/how-the-uk-privatised-its-water-and-sewerage/107480722</id>
+    <title>What Victoria can learn from sewerage privatisation in the UK</title>
+    <updated>2026-12-23T20:53:07+00:00</updated>
+    <author>
+      <name>Alex Sinnott</name>
+    </author>
+    <content type="html"><![CDATA[<p>Victoria's new government is set to privatise Melbourne's sewerage network to pay down debt. Opponents say the UK provides a cautionary tale.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/how-the-uk-privatised-its-water-and-sewerage/107480722"/>
+    <summary>Victoria's new government is set to privatise Melbourne's sewerage network to pay down debt. Opponents say the UK provides a cautionary tale.</summary>
+    <category term="State and Territory Government"/>
+    <category term="State and Territory Parliament"/>
+    <category term="Recycling and Waste Management"/>
+    <published>2026-12-23T20:53:07+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058</id>
+    <title>Live: ASX set to rise after strong results on Wall Street</title>
+    <updated>2026-12-23T20:42:37+00:00</updated>
+    <author>
+      <name>Adelaide Miller</name>
+    </author>
+    <content type="html"><![CDATA[<p>The Aussie share market is set to open higher in morning trading following strong results on Wall Street. Follow the day's events and insights from our business reporters on the ABC News live markets blog.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058"/>
+    <summary>The Aussie share market is set to open higher in morning trading following strong results on Wall Street. Follow the day's events and insights from our business reporters on the ABC News live markets blog.</summary>
+    <category term="Stock Market"/>
+    <category term="Financial Markets"/>
+    <category term="Currency"/>
+    <category term="Company News"/>
+    <category term="Business, Economics and Finance"/>
+    <category term="Economic Trends and Indicators"/>
+    <category term="Cryptocurrency"/>
+    <published>2026-12-23T20:42:37+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/cristiano-ronaldo-scores-in-saudi-super-cup/107534076</id>
+    <title>Ronaldo penalty helps Postecoglou win another trophy</title>
+    <updated>2026-12-23T20:42:08+00:00</updated>
+    <content type="html"><![CDATA[<p>Australian manager Ange Postecoglou wins his first trophy in Saudi Arabia as Al Nassr claims the Saudi Super Cup.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/cristiano-ronaldo-scores-in-saudi-super-cup/107534076"/>
+    <summary>Australian manager Ange Postecoglou wins his first trophy in Saudi Arabia as Al Nassr claims the Saudi Super Cup.</summary>
+    <category term="Soccer"/>
+    <category term="Sport"/>
+    <published>2026-12-23T20:42:08+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/nhulunbuy-east-arnhem-woolworths-exit-food-supply-gap-farms/107478858</id>
+    <title>As food security concerns spike in East Arnhem, local farms look to fill gaps</title>
+    <updated>2026-12-23T20:36:04+00:00</updated>
+    <author>
+      <name>Tilda Colling</name>
+    </author>
+    <content type="html"><![CDATA[<p>As the looming closure of East Arnhem Land's main supermarket raises food security fears in the region, some residents are starting local farms to help plug supply-chain gaps.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/nhulunbuy-east-arnhem-woolworths-exit-food-supply-gap-farms/107478858"/>
+    <summary>As the looming closure of East Arnhem Land's main supermarket raises food security fears in the region, some residents are starting local farms to help plug supply-chain gaps.</summary>
+    <category term="Rural and Remote Communities"/>
+    <category term="Local Food Systems"/>
+    <category term="Supermarkets"/>
+    <category term="Cost of Living"/>
+    <category term="Indigenous Australians"/>
+    <published>2026-12-23T20:36:04+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/steve-smith-multan-sultans-pakistan-super-league/107534042</id>
+    <title>Steve Smith signs deal worth reported $1.1m in Pakistan Super League</title>
+    <updated>2026-12-23T20:26:10+00:00</updated>
+    <content type="html"><![CDATA[<p>Pakistan Super League franchise Multan Sultans have announced the retention of Australian batter Steve Smith, making him their third direct signing ahead of the 2027 season.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/steve-smith-multan-sultans-pakistan-super-league/107534042"/>
+    <summary>Pakistan Super League franchise Multan Sultans have announced the retention of Australian batter Steve Smith, making him their third direct signing ahead of the 2027 season.</summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-23T20:26:10+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-24/raymond-smith-knocked-out-of-pdc-world-darts-championship/107534012</id>
     <title>Aussie who stunned former darts champ knocked out of world titles</title>
@@ -69,7 +147,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-24/search-for-overdue-boat-off-tasmania-east-coast/107533156</id>
-    <title>Breaking: Police search for five people off Tasmania's east coast</title>
+    <title>Adults, children missing in 'treacherous' waters off Tasmania's east coast</title>
     <updated>2026-12-23T19:46:35+00:00</updated>
     <content type="html"><![CDATA[<p>A major air and sea search is underway for five people, including three children, off Tasmania's east coast after their boat did not return yesterday.
 </p>]]></content>
@@ -107,11 +185,12 @@
     <summary>The bodies of two lovers were discovered in Brisbane on Christmas Eve in 1926. A century on, the killer has never been found.</summary>
     <category term="Homicide"/>
     <category term="Law, Crime and Justice"/>
+    <category term="History"/>
     <published>2026-12-23T19:39:18+00:00</published>
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-24/christmas-day-weather-sydney-melbourne-brisbane-perth-mixed/107532052</id>
-    <title>Wet and windy Christmas for Sydney as Perth turns up the heat</title>
+    <title>Sydney faces its coldest Christmas Day in years as Perth enjoys sunshine</title>
     <updated>2026-12-23T19:36:34+00:00</updated>
     <author>
       <name>Jason Dasey</name>
@@ -138,7 +217,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-24/victoria-dereel-bushfire-south-ballarat-home-saved/107532402</id>
-    <title>Praise for firefighters who saved Victorian home as three others destroyed</title>
+    <title>Victorian firefighters saved home and took washing off line</title>
     <updated>2026-12-23T19:24:02+00:00</updated>
     <author>
       <name>Anna McGuinness, Kate Ashton, and Sacha Payne</name>
@@ -201,10 +280,10 @@
     <author>
       <name>Miriah Davis</name>
     </author>
-    <content type="html"><![CDATA[<p>Sashi is one of 20 residents moving into a $8.5 million social housing complex managed by Homes NSW and built specifically for seniors.
+    <content type="html"><![CDATA[<p>Sashi is one of 20 residents moving into an $8.5 million social housing complex managed by Homes NSW and built specifically for seniors.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-24/nsw-social-housing-complex-opens-to-tenants-for-christmas/107529096"/>
-    <summary>Sashi is one of 20 residents moving into a $8.5 million social housing complex managed by Homes NSW and built specifically for seniors.</summary>
+    <summary>Sashi is one of 20 residents moving into an $8.5 million social housing complex managed by Homes NSW and built specifically for seniors.</summary>
     <category term="Social Housing"/>
     <published>2026-12-23T18:57:52+00:00</published>
   </entry>
@@ -223,7 +302,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-24/russia-ukraine-war-maps-show-putins-advances-going-backwards/107429058</id>
-    <title>These maps show Putin may be wrong about Russia winning Ukraine war</title>
+    <title>Ukraine changed its war tactics and battlefield data shows it's working</title>
     <updated>2026-12-23T18:42:37+00:00</updated>
     <author>
       <name>Luke Cooper</name>
@@ -232,6 +311,7 @@
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-24/russia-ukraine-war-maps-show-putins-advances-going-backwards/107429058"/>
     <summary>On the eve of a US-brokered festive ceasefire, new frontline data has revealed Russian forces are being pushed back from territorial advances made since 2022 in the nation's war against Ukraine.</summary>
+    <category term="War"/>
     <category term="Unrest, Conflict and War"/>
     <published>2026-12-23T18:42:37+00:00</published>
   </entry>
@@ -294,80 +374,5 @@
     <category term="Choral Music"/>
     <category term="Christmas"/>
     <published>2026-12-23T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/science/2026-12-24/what-does-supermoon-excitement-tell-us-about-moon-culture/107453494</id>
-    <title>'Supermoon' set to decorate Christmas Eve sky</title>
-    <updated>2026-12-23T18:00:00+00:00</updated>
-    <author>
-      <name>Ellen Phiddian</name>
-    </author>
-    <content type="html"><![CDATA[<p>Christmas will get a new "bauble" when a supermoon rises tonight. It's the perfect time to look at the role the Moon plays in our culture.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/science/2026-12-24/what-does-supermoon-excitement-tell-us-about-moon-culture/107453494"/>
-    <summary>Christmas will get a new "bauble" when a supermoon rises tonight. It's the perfect time to look at the role the Moon plays in our culture.</summary>
-    <category term="The Moon"/>
-    <category term="Science and Technology"/>
-    <category term="Planets"/>
-    <category term="Telescopes"/>
-    <category term="History"/>
-    <published>2026-12-23T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/china-rewrite-the-rules-on-taiwan-for-reunification-strategy/107523702</id>
-    <title>A leaked G20 note shows China's true position on Taiwan</title>
-    <updated>2026-12-23T18:00:00+00:00</updated>
-    <author>
-      <name>Bang Xiao</name>
-    </author>
-    <content type="html"><![CDATA[<p>A simple photograph has accidentally shown just how important the issue of Taiwan is to China, and an off-the-cuff comment has indicated the US might be changing its stance.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/china-rewrite-the-rules-on-taiwan-for-reunification-strategy/107523702"/>
-    <summary>A simple photograph has accidentally shown just how important the issue of Taiwan is to China, and an off-the-cuff comment has indicated the US might be changing its stance.</summary>
-    <category term="World Politics"/>
-    <category term="Foreign Affairs"/>
-    <published>2026-12-23T18:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/what-movies-to-watch-in-cinemas-in-december/107527172</id>
-    <title>Which films to watch, and which to avoid, in December</title>
-    <updated>2026-12-23T17:30:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Oscar hopefuls, Cannes winners and local delights all hit cinemas this month.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/what-movies-to-watch-in-cinemas-in-december/107527172"/>
-    <summary>Oscar hopefuls, Cannes winners and local delights all hit cinemas this month.</summary>
-    <category term="Movies"/>
-    <category term="Arts, Culture and Entertainment"/>
-    <published>2026-12-23T17:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/retail-sector-struggling-with-tough-economy-before-boxing-day/107527444</id>
-    <title>Retail faces double-edged sword as landscape changes ahead of Boxing Day sales</title>
-    <updated>2026-12-23T14:25:11+00:00</updated>
-    <author>
-      <name>Adelaide Miller</name>
-    </author>
-    <content type="html"><![CDATA[<p>Retailers are bringing Boxing Day sales forward as the changing economic landscape sees businesses fighting to be noticed.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/retail-sector-struggling-with-tough-economy-before-boxing-day/107527444"/>
-    <summary>Retailers are bringing Boxing Day sales forward as the changing economic landscape sees businesses fighting to be noticed.</summary>
-    <category term="Retail Industry"/>
-    <category term="Economic Trends and Indicators"/>
-    <category term="Cost of Living"/>
-    <category term="Inflation"/>
-    <published>2026-12-23T14:25:11+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/ukraine-russia-ceasefire-strikes/107533644</id>
-    <title>Russia pounds Ukraine and hits Red Cross building ahead of Christmas truce</title>
-    <updated>2026-12-23T14:09:49+00:00</updated>
-    <content type="html"><![CDATA[<p>Russian forces use heavy missiles and drones on Kyiv, with at least 19 dead in the strikes across the country.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/ukraine-russia-ceasefire-strikes/107533644"/>
-    <summary>Russian forces use heavy missiles and drones on Kyiv, with at least 19 dead in the strikes across the country.</summary>
-    <category term="Unrest, Conflict and War"/>
-    <category term="World Politics"/>
-    <category term="Territorial Disputes"/>
-    <published>2026-12-23T14:09:49+00:00</published>
   </entry>
 </feed>

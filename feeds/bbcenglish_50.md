@@ -6,7 +6,7 @@ Those killed include a mother and her two daughters in Zaporizhzhia, as a sustai
 
 
 ---
-### Deadly Russian strike on Kyiv damages residential buildings and a school
+### Deadly strike on Kyiv damages homes and school ahead of ceasefire
 
 *2026-12-23 14:08*
 
@@ -30,7 +30,7 @@ Presenter Michael Parkinson asked Clint Eastwood about his introverted personali
 
 
 ---
-### Charity offers £50k for ex-minister's stolen medals
+### Lord offers £50k for ex-minister's stolen medals
 
 *2026-12-23 20:04*
 
@@ -72,7 +72,7 @@ Calls for a rethink of the Reform UK leader's security increased after the killi
 ---
 ### BBC appeals to UN against Iran after being called 'military target'
 
-*2026-12-23 19:38*
+*2026-12-23 20:17*
 
 The broadcaster says journalists working for its Persian service and their families face escalating threats.
 
@@ -294,11 +294,11 @@ Scotland's Alan Soutar wins a gruelling five-set match against Australia's Raymo
 
 
 ---
-### Robinson ranked world's best bowler - two years after nearly retiring
+### Only eight to go... Ronaldo nears historic landmark with cup final goal
 
-*2026-12-23 08:45*
+*2026-12-23 19:20*
 
-Seam bowler was dropped by England in 2024, lost his central contract and considered a dramatic career change.
+Cristiano Ronaldo scores his 992nd goal to close in on 1,000 competitive goals as Al-Nassr beat Al-Ahli 3–1 in the final of the Saudi Super Cup.
 
 
 ---
@@ -307,3 +307,11 @@ Seam bowler was dropped by England in 2024, lost his central contract and consid
 *2026-12-23 12:07*
 
 A momentous ‘super grand depart’ will bring the Tour de France back to the UK this summer – but can the yellow jersey inspire a wave of love for the bike? And the new and upcoming homegrown talent?
+
+
+---
+### Why are players complaining of an Ally Pally draught?
+
+*2026-12-23 14:04*
+
+Republic of Ireland's William O'Connor was among the players to complain following draughts they have experienced while playing in the 2027 World Darts Championship.

@@ -810,7 +810,7 @@ GRS续挺团结政府至任期届满 马希迪：确保政治稳定
 
 巴生沙巴都旧路轿车与罗里迎面相撞，轿车司机当场死亡，妻子与1岁幼儿送院后相继不治，一家三口命丧公路。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fb9cd3d360068bf9ee02e3b3747270779.jpg&q=75"></div><p align="center"><em>巴生沙巴都旧路致命车祸 一家三口先后丧命</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fb9cd3d360068bf9ee02e3b3747270779.jpg&q=70"></div><p align="center"><em>巴生沙巴都旧路致命车祸 一家三口先后丧命</em></p>
 
 （莎阿南23日讯）巴生北区沙巴都旧路（Jalan Shahpadu Lama）昨午发生轿车与油槽罗里迎面相撞的严重惨剧，造成轿车司机一家三口先后伤重不治，包括一名仅1岁的幼儿。
 
@@ -1256,7 +1256,7 @@ redBus首席商务官克里斯南拉马斯瓦米指出，过往出行趋势显�
 
 明年首季座位增加39%至157万 KTMB：部分长途ETS不再直达
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F01%2F14ad9c10ad577eeda190626fad06f2bf.jpg&q=60"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F01%2F14ad9c10ad577eeda190626fad06f2bf.jpg&q=65"></div>
 
 KTM及ETS受路轨问题影响 部分列车延误逾1小时
 
@@ -2130,7 +2130,7 @@ KTM及ETS受路轨问题影响 部分列车延误逾1小时
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fcf9cdfe959502f18b4b701f7ab0102b2.jpg&q=55"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fca8f95b4fdb68b7d79777c9d662675aa.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/ca8f95b4fdb68b7d79777c9d662675aa.png?w=800&ssl=1&quality=75"></div>
 
 （莎阿南10日讯） 巴生港口成功跻身全球十大最繁忙港口，但业界提醒，真正的挑战才刚开始；政府必须在人才、基建与规划三方面同步发力，才能稳住领先地位。
 

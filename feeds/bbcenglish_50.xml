@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-23T20:04:41+00:00</updated>
+  <updated>2026-12-23T20:17:22+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -22,7 +22,7 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/cwlyylmzlme2o</id>
-    <title>Deadly Russian strike on Kyiv damages residential buildings and a school</title>
+    <title>Deadly strike on Kyiv damages homes and school ahead of ceasefire</title>
     <updated>2026-12-23T14:08:12+00:00</updated>
     <content type="html"><![CDATA[<p>The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.
 </p>]]></content>
@@ -52,7 +52,7 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cv5yy3y80l40o</id>
-    <title>Charity offers £50k for ex-minister's stolen medals</title>
+    <title>Lord offers £50k for ex-minister's stolen medals</title>
     <updated>2026-12-23T20:04:41+00:00</updated>
     <content type="html"><![CDATA[<p>Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE were taken.
 </p>]]></content>
@@ -103,12 +103,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm5yy3yleev6o</id>
     <title>BBC appeals to UN against Iran after being called 'military target'</title>
-    <updated>2026-12-23T19:38:54+00:00</updated>
+    <updated>2026-12-23T20:17:22+00:00</updated>
     <content type="html"><![CDATA[<p>The broadcaster says journalists working for its Persian service and their families face escalating threats.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cm5yy3yleev6o"/>
     <summary>The broadcaster says journalists working for its Persian service and their families face escalating threats.</summary>
-    <published>2026-12-23T19:38:54+00:00</published>
+    <published>2026-12-23T20:17:22+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/crd66qdx25e7o</id>
@@ -381,14 +381,14 @@
     <published>2026-12-23T17:24:29+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o</id>
-    <title>Robinson ranked world's best bowler - two years after nearly retiring</title>
-    <updated>2026-12-23T08:45:50+00:00</updated>
-    <content type="html"><![CDATA[<p>Seam bowler was dropped by England in 2024, lost his central contract and considered a dramatic career change.
+    <id>https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o</id>
+    <title>Only eight to go... Ronaldo nears historic landmark with cup final goal</title>
+    <updated>2026-12-23T19:20:34+00:00</updated>
+    <content type="html"><![CDATA[<p>Cristiano Ronaldo scores his 992nd goal to close in on 1,000 competitive goals as Al-Nassr beat Al-Ahli 3–1 in the final of the Saudi Super Cup.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o"/>
-    <summary>Seam bowler was dropped by England in 2024, lost his central contract and considered a dramatic career change.</summary>
-    <published>2026-12-23T08:45:50+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o"/>
+    <summary>Cristiano Ronaldo scores his 992nd goal to close in on 1,000 competitive goals as Al-Nassr beat Al-Ahli 3–1 in the final of the Saudi Super Cup.</summary>
+    <published>2026-12-23T19:20:34+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/cycling/articles/cwj335jrg6zko</id>
@@ -399,5 +399,15 @@
     <link href="https://www.bbc.co.uk/sport/cycling/articles/cwj335jrg6zko"/>
     <summary>A momentous ‘super grand depart’ will bring the Tour de France back to the UK this summer – but can the yellow jersey inspire a wave of love for the bike? And the new and upcoming homegrown talent?</summary>
     <published>2026-12-23T12:07:40+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/darts/articles/c8g44q77q4p5o</id>
+    <title>Why are players complaining of an Ally Pally draught?</title>
+    <updated>2026-12-23T14:04:10+00:00</updated>
+    <content type="html"><![CDATA[<p>Republic of Ireland's William O'Connor was among the players to complain following draughts they have experienced while playing in the 2027 World Darts Championship.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/darts/articles/c8g44q77q4p5o"/>
+    <summary>Republic of Ireland's William O'Connor was among the players to complain following draughts they have experienced while playing in the 2027 World Darts Championship.</summary>
+    <published>2026-12-23T14:04:10+00:00</published>
   </entry>
 </feed>

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-23T19:18:00+00:00</updated>
+  <updated>2026-12-23T20:33:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/el-nino-fueled-mudslides-kill-dozens-in-peru/a-80289829?maca=en-rss-en-all-1573-rdf</id>
+    <title>El Nino fueled mudslides kill dozens in Peru</title>
+    <updated>2026-12-23T20:33:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Authorities in Peru say at least 54 people have been killed in mudslides that began Monday. The weather forecast offers little hope of relief as El Niño patterns turbocharge rains in the area.
+</p>]]></content>
+    <link href="https://www.dw.com/en/el-nino-fueled-mudslides-kill-dozens-in-peru/a-80289829?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Authorities in Peru say at least 54 people have been killed in mudslides that began Monday. The weather forecast offers little hope of relief as El Niño patterns turbocharge rains in the area.</summary>
+    <category term="News"/>
+    <published>2026-12-23T20:33:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/afd-remigration-plans-in-saxony-anhalt-how-far-can-they-go/a-80287642?maca=en-rss-en-all-1573-rdf</id>
     <title>AfD remigration plans in Saxony-Anhalt: How far can they go?</title>
@@ -218,17 +229,6 @@
     <summary>US President Donald Trump played down the likelihood of fresh attacks against Iran after holding his first meeting with new Israeli Prime Minister Gadi Eisenkot. The two also discussed Gaza and Syria.</summary>
     <category term="News"/>
     <published>2026-12-22T22:22:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/spacex-achieves-historic-milestone-in-bid-for-fully-reusable-rockets/a-80282430?maca=en-rss-en-all-1573-rdf</id>
-    <title>SpaceX achieves historic milestone in bid for fully reusable rockets</title>
-    <updated>2026-12-22T21:25:00+00:00</updated>
-    <content type="html"><![CDATA[<p>SpaceX has successfully recovered both stages of its Starship rocket from a single mission for the first time, marking a major step toward reducing spaceflight costs.
-</p>]]></content>
-    <link href="https://www.dw.com/en/spacex-achieves-historic-milestone-in-bid-for-fully-reusable-rockets/a-80282430?maca=en-rss-en-all-1573-rdf"/>
-    <summary>SpaceX has successfully recovered both stages of its Starship rocket from a single mission for the first time, marking a major step toward reducing spaceflight costs.</summary>
-    <category term="News"/>
-    <published>2026-12-22T21:25:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/christmas-comes-early-for-spain-s-el-gordo-lottery-winners/a-80281974?maca=en-rss-en-all-1573-rdf</id>

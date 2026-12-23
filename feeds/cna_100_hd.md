@@ -58,6 +58,52 @@
 
 
 ---
+### 特斯拉首交私人Cybercab　仍待監管機關合規調查
+
+*2026-12-24 04:35｜屈享平*
+
+（中央社舊金山23日綜合外電報導）特斯拉執行長馬斯克今天宣布，已向外部私人買家交付首輛無人駕駛計程車Cybercab；儘管美國監管機關正調查Cybercab是否合規，特斯拉仍力推無人駕駛爭取轉型。
+
+路透社報導，特斯拉（Tesla）執行長馬斯克（Elon Musk）今天表示，儘管美國當局針對Cybercab是否符合聯邦安全標準進行調查，特斯拉已向外部客戶交付首輛Cybercab。
+
+這次交車象徵特斯拉首度將專用無人計程車（robotaxi）售予私人客戶。特斯拉尋求將自駕技術轉化為主要營收來源之際，此舉象徵客戶來源再也不僅是自家營運的無人駕駛計程車隊。
+
+馬斯克在社群平台X發文寫道：「首輛Cybercab交付外部客戶。」他並轉發奧斯汀（Austin）特斯拉車主俱樂部會長霍姆（Matt Holm）影片，畫面顯示金色的Cybercab行駛在住宅區街道上。
+
+Cybercab是一款無方向盤、無踏板的雙座電動車，2024年亮相後，今年9月在德州奧斯汀展開商業營運。
+
+特斯拉進軍無人駕駛產業，但缺乏傳統操控裝置車輛的安全面臨監管審查。美國國家公路交通安全管理局（NHTSA）9月展開調查，希望釐清特斯拉在缺乏方向盤、煞車踏板與後視鏡的情況下，自行決定Cybercab符合聯邦車輛安全標準的依據。
+
+管理局正檢視特斯拉認證的技術依據，包括部分聯邦安全標準是否適用於無人駕駛車輛。
+
+這項調查涵蓋約1000輛車，但不代表特斯拉違反聯邦安全法規。
+
+馬斯克長期將無人駕駛視為特斯拉未來核心，以無人計程車與人工智慧（AI）為公司轉型，跳脫傳統電動車產業。
+
+特斯拉向特定買家開出2萬9990美元（約新台幣99萬1500元）的售價，自駕功能另需每月299美元（約新台幣9800元）訂閱費。
+
+這批Cybercab僅限於在核准特斯拉無人計程車營運的區域內行駛，私人車主的使用範圍也相對受限。（編譯： 屈享平 ）1151224
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：Cybercab、奧斯汀、人工智慧、馬斯克、特斯拉、美國國家公路交通安全管理局
+
+
+---
 ### 俄軍耶誕停火前發動攻擊　紅十字會基輔總部陷火海
 
 *2026-12-24 04:01｜陳正健*
@@ -273,40 +319,6 @@ SpaceX旗下AI部門近期更名為SpaceX Super Intelligence，簡稱SpaceXSI，
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：人工智慧、晶片、輝達、馬斯克、紐約時報、太空探索科技公司
-
-
----
-### 川普悼銀幕牛仔克林伊斯威特　盛讚為保守派思想發聲
-
-*2026-12-24 00:46｜屈享平*
-
-（中央社西棕櫚灘23日綜合外電報導）美國總統川普今天發文悼念已故影星克林伊斯威特（Clint Eastwood），盛讚他作風獨樹一幟，勇於在好萊塢為保守派思想發聲。
-
-法新社報導，好萊塢長青巨星，同時也是奧斯卡名導的克林伊斯威特以96歲高齡辭世後，川普今天盛讚這位演員兼導演「棒透了」，尤其推崇他的保守政治立場。
-
-川普在自家「真實社群」（Truth Social）平台發文表示：「克林伊斯威特棒透了！『黃昏三鏢客』（The Good, the Bad, and the Ugly）是我畢生最愛電影之一。他有著獨一無二的風格，在所有人當中最酷！」
-
-川普補充說：「我從許多不同面向觀察克林伊斯威特，包括政治層面，在好萊塢，他是少數有勇氣站出來大談保守派思想的人物之一。」
-
-以政治口號「讓美國再次偉大」（Make America Great Again）行銷自己的川普表示：「他是獨一無二的典範，許多人會跟隨。最重要的是，克林伊斯威特熱愛美國，希望看到美國再次偉大，而他如願以償了！」（編譯： 屈享平 ）1151224
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：真實社群、奧斯卡、克林伊斯威特、好萊塢、川普
 
 
 ---
@@ -828,44 +840,6 @@ ASML是全球唯一供應極紫外光（EUV）微影設備的廠商，這類設�
 
 
 ---
-### 美國11月PCE年增率3.8%高於預期　為聯準會添升息壓力
-
-*2026-12-23 22:14｜更新：2026-12-23 22:34｜楊昭彥*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F2000x1333_wmky_64082299684308_202305040001000000.jpg&q=75"></div><p align="center"><em>圖為聯準會總部外觀。（中央社檔案照片）</em></p>
-
-（中央社華盛頓23日綜合外電報導）今天公布的美國個人消費支出（PCE）物價指數顯示，11月物價上漲壓力仍居高不下，令人不安。PCE是美國聯邦準備理事會（Fed）偏好的通膨指標。
-
-美聯社報導，商務部今天公布，11月PCE物價指數較去年同期上漲3.8%，高於聯準會2%的目標，但較10月的3.9%年增率略為回落。
-
-財經媒體CNBC報導，11月數據高於道瓊（Dow Jones）調查預估的3.7%。
-
-由於汽油價格大幅下跌，11月物價較10月僅上漲0.1%。若扣除波動較大的食品與能源項目，核心PCE較10月上升0.2%，較2025年11月則上升3.4%。
-
-聯準會不滿抑制通膨的進展，本月稍早宣布今年第2度調升基準利率，並暗示明年將持續升息。
-
-聯準會透過調升基準利率對抗物價上漲，而隨著時間推移，這可能推升汽車貸款、房貸及信用卡借款成本。聯準會則希望藉由抑制借貸與消費，為經濟與通膨降溫。（編譯： 楊昭彥 ）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：聯邦準備理事會、商務部
-
-
----
 ### 台青冰雪季活動北京登場　聚焦「首來族」
 
 *2026-12-23 20:23｜更新：2026-12-23 20:36｜張淑伶*
@@ -1024,7 +998,7 @@ ASML是全球唯一供應極紫外光（EUV）微影設備的廠商，這類設�
 
 *2026-12-23 19:35｜更新：2026-12-23 19:53｜廖文綺*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1701x1276_wmky_002522506313_0.jpg&q=75"></div><p align="center"><em>近日網路流傳影片稱，持退伍軍人證去中國景區旅遊可以享有優待票。陸委會23日對此表示，此為中共常用統戰手法，2024年至今已有9名退休軍警赴陸遭留置盤查，提醒民眾赴陸旅遊前評估風險。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1701x1276_wmky_002522506313_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>近日網路流傳影片稱，持退伍軍人證去中國景區旅遊可以享有優待票。陸委會23日對此表示，此為中共常用統戰手法，2024年至今已有9名退休軍警赴陸遭留置盤查，提醒民眾赴陸旅遊前評估風險。（中央社檔案照片）</em></p>
 
 （中央社記者 廖文綺 台北23日電）近日網路流傳影片稱，持退伍軍人證去中國景區旅遊可以享有優待票。陸委會今天對此表示，此為中共常用統戰手法，且2024年至今已有9名退休軍警赴陸遭留置盤查，提醒民眾赴陸旅遊前評估風險。
 
@@ -1206,7 +1180,7 @@ ASML是全球唯一供應極紫外光（EUV）微影設備的廠商，這類設�
 
 *2026-12-23 21:25｜更新：2026-12-23 22:01｜蘇思云*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1220x900_wmky_0_C20261223000203.jpg&q=75"></div><p align="center"><em>金融科技產業聯盟23日舉行「台灣金融大語言模型─保險」專案啟動記者會。圖為金管會主委彭金隆（右4）、數發部長林宜敬（左4）、台灣金融服務業聯合總會秘書長林衍茂（右2）、國泰金總經理李長庚（左3）、壽險公會副理事長林昭廷（左2）與產險公會理事長陳萬祥（左1）。中央社記者蘇思云攝 115年12月23日</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261223/1220x900_wmky_0_C20261223000203.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金融科技產業聯盟23日舉行「台灣金融大語言模型─保險」專案啟動記者會。圖為金管會主委彭金隆（右4）、數發部長林宜敬（左4）、台灣金融服務業聯合總會秘書長林衍茂（右2）、國泰金總經理李長庚（左3）、壽險公會副理事長林昭廷（左2）與產險公會理事長陳萬祥（左1）。中央社記者蘇思云攝 115年12月23日</em></p>
 
 （中央社記者 蘇思云 台北23日點）金融科技產業聯盟今天宣布啟動台灣保險大語言模型專案，34家保險業者響應。作為召集單位的國泰人壽表示，模型核心應用能力包含保險知識理解與保險風險推演，希望減少評議案件、提升服務品質，拚明年第4季初版模型出爐。
 
@@ -2010,7 +1984,7 @@ METR研究人員芮恩（David Rein）在研究期間曾進駐Anthropic工作，
 
 這項研究結果將重創Anthropic試圖在瞬息萬變的AI產業中，將自己塑造成最負責任公司的形象。此時，美國及其他國家的許多國會議員，也正積極推動制定更嚴格的AI技術監管規範。（編譯： 陳昱婷 ）1151223
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebphotos%2FWebOrigin%2F640x640_929038111730.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebphotos%2FWebOrigin%2F650x650_309631672192.jpg&q=75"></div>
 
 Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models
 
@@ -3937,3 +3911,37 @@ OpenAI今天表示，GPT-Ada已通過公司完整的安全、資安和對齊（�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：運動精英獎、名古屋亞運、傅兆玄、孫念祖
+
+
+---
+### 台版「藍調」創佳績　柴智屏喊可發展台灣在地故事
+
+*2026-12-23 18:55｜更新：2026-12-23 19:51｜洪素津*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1350x900_wmkn_0_C20261223000181.jpg&q=75"></div><p align="center"><em>製作人柴智屏（圖）23日擔任嘉基醫院「百工百業挺八福」響應大使，邀大眾一起以行動支持長照。（米神國際提供）中央社記者洪素津傳真 115年12月23日</em></p>
+
+（中央社記者 洪素津 台北23日電）改編同名韓劇的「我們的藍調時光」創佳績，出品人柴智屏表示，目前沒有第2季的規劃，因為成本太高，但或許可以發展花蓮、高雄、台北的藍調故事。
+
+「我們的藍調時光」劇中涉及長照、家庭與和解等人生課題，柴智屏今天擔任嘉義基督教醫院「百工百業挺八福」響應大使，邀大眾一起以行動支持長照。
+
+談及「我們的藍調時光」一度衝上串流平台第1名，柴智屏坦言，目前沒有打算拍第2季，因為原始授權故事也講得差不多了，「如果要做的話，我們可能可以自己去挖掘很多市井小民的一些小故事，像是花蓮的藍調時光、高雄的藍調時光、台北的藍調時光。」
+
+台版「我們的藍調時光」刪除「美蘭」一角，柴智屏分享，曾問藝人大S（徐熙媛）是否願意客串這個角色，也表示會將時間壓縮至一集多。當時大S回覆覺得時間有點長，且正在處理官司，加上身體狀況不太好，因此作罷。不過大S有說，「如果是一個客串的角色的話，我怎麼樣我都會去挺妳的。」未料之後卻因病過世。（編輯：張雅淨）1151223
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：我們的藍調時光、嘉義基督教醫院、柴智屏、高雄、徐熙媛、花蓮

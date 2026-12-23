@@ -1,3 +1,95 @@
+### 【分析】加拿大安全專家建議：如何應對可能的網絡攻擊？
+
+*2026-12-23 19:52*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fanonymous-attack-computer-center-concept-confidential-cyber-digi.jpg&q=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
+
+面對可能的網絡攻擊，我們應該怎么做？ 照片：getty images/istockphoto / Urupong
+
+照片：getty images/istockphoto / Urupong
+
+上周二，加拿大聯邦政府發布了 “為數碼顛覆做好準備”警告 ，當中，定義了什么是數碼/網絡攻擊和顛覆，以及列出個人為突發事件做好準備的清單。
+
+本周，加拿大存款保險公司（CDIC）一則帖文引起網民恐慌。最終需要該公司總裁出面澄清，如果金融機構成為網絡攻擊目標，CDIC將保護市民的存款。
+
+同時，全球不同的機構，包括電訊、網絡科技公司、銀行、甚至聯邦政府、超市、大學等傳出 被駭客入侵，造成信息泄露的新聞 。
+
+渥太華卡爾頓大學外交關系與國家安全專家、副教授史蒂芬妮.卡爾文（Stephanie Carvin）接受加廣采訪時分析說，其實，十月份以來，我們就看到了大量的網絡攻擊，甚至因此出現了一個詞叫 黑色十月 （Black October）。這是因為出現了一批新的人工智能（AI）工具，它們能夠利用許多已知的攻擊手段，但執行起來速度極快，而且極難阻止。所以，我們現在看到的很多網絡攻擊在技術上未必有多么創新，但它們能夠利用系統漏洞，以前所未有的 速度與激情 向網站發起猛攻，令人們開始擔心，掌控著我們大量關鍵基礎設施的運營技術可能會變得比過去更加脆弱。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F1x1%2Fstephanie-carvin.JPG&q=75"></div><p align="center"><em>woman</em></p>
+
+2025年2月，渥太華卡爾頓大學外交關系與國家安全專家、副教授史蒂芬妮.卡爾文（Stephanie Carvin）接受CBC新聞專訪。 照片：Radio-Canada / CBC News
+
+2025年2月，渥太華卡爾頓大學外交關系與國家安全專家、副教授史蒂芬妮.卡爾文（Stephanie Carvin）接受CBC新聞專訪。
+
+照片：Radio-Canada / CBC News
+
+她表示，基本措施包括高強度密碼和開啟雙重身份驗證、謹慎點擊鏈接、只訪問受信任的網站等。此外，在遇到銀行賬號異動，需要立即主動與銀行取得直接聯系。
+
+前加拿大安全情報局（CSIS）亞太地區主任米歇爾·朱諾-勝谷（Michel Juneau-Katsuya） 同樣認為，保持良好的網絡安全意識和常識操作，確實能保護個人信息不被泄露。
+
+他對加廣中文表示，人們需要意識到，平日對于網絡，電腦，社交媒體的依賴程度過高，日常生活電子化，這也能讓我們變得極其脆弱。
+
+他認為，政府在這個時刻發出警告，是已經意識到了如今各種威脅行為正很大程度上通過人工智能進行，試圖擾亂我們的正常生活。
+
+他的最基本建議，不要完全依賴電腦和手機，把重要銀行信息，密碼，電話號碼記在一個小本子上。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F1x1%2Fmichel-juneau-katsuya-44866.jpg&q=75"></div><p align="center"><em>Michel Juneau-Katsuya</em></p>
+
+加拿大安全情報局（CSIS）前亞太地區主任米歇爾·朱諾-勝谷接受加拿大廣播公司（Radio-Canada）的采訪。 照片：Radio-Canada / Radio-Canada / Olivier Lalande
+
+加拿大安全情報局（CSIS）前亞太地區主任米歇爾·朱諾-勝谷接受加拿大廣播公司（Radio-Canada）的采訪。
+
+照片：Radio-Canada / Radio-Canada / Olivier Lalande
+
+日常生活用品應急準備 聯邦政府對普通民眾提及要儲備日常應急物資，比如，足夠大約三天（72小時）的食物、水，拿出一部分現金、一份處方藥清單，還有手電筒、收音機等。
+
+卡爾文提醒大家，其實，政府提出的這份清單和物資是已經存在十幾年的常規建議。
+
+聯邦政府的GetPrepared.ca 這個網站一直都在，只是這些常規建議被放到AI攻擊警告的背景下，聽起來就顯得比以往更加嚴峻、更加可怕了。
+
+她介紹說，現在在渥太華，經常聽到一個概念，叫做 社會韌性 （societal resilience）。也就是說，我們需要向瑞典和芬蘭這樣的國家學習，因為他們長期以來都感受到來自俄羅斯的壓力，所以他們培養出了一些能力，比如關鍵的應對技能，再比如應對虛假信息（disinformation）的能力—— 現在網上有很多恐慌情緒，平息這種恐慌很重要。
+
+卡爾文特別強調，社會韌性的反應之一就是，不要讓自己的日常情緒陷入焦慮擔憂，正值假日，大家該怎么享受假期，就怎么享受，和家人團聚、旅行和美食等。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ffederal-agency-cybersecurity-sensors-canada-north.png&q=75"></div><p align="center"><em>A building is shown behind its reflection in the water.</em></p>
+
+圖為位于渥太華的加拿大通信安全局（CSEC）辦公大樓。 照片：La Presse canadienne / Sean Kilpatrick
+
+圖為位于渥太華的加拿大通信安全局（CSEC）辦公大樓。
+
+照片：La Presse canadienne / Sean Kilpatrick
+
+保護關鍵基礎設施 除了加拿大，還有多個國家近期發布了針對網絡攻擊的預警或公眾應急準備建議。
+
+卡爾文認為，從制度層面看，社會也和我們平時過日子相似，我們不會天天想著明天就要發生大災難。而且，很少有機構會專門為此做預案，因為這既花錢、又困難、還耗時。
+
+我們的公共機構需要建立在更堅實的應急準備和韌性基礎之上，AI確實制造了新的威脅，但它在反擊新威脅方面也同樣至關重要。這有點像一場 貓鼠游戲 ，還是要看我們如何利用。
+
+她表示，完全理解大家的擔憂，但需要強調的是，AI其實并沒有發明出什么全新的攻擊手段，它只是加快了攻擊的速度。
+
+朱諾-勝谷表示，加拿大政府目前意識到了保護基礎設施的重要性，之前，從國家層面上對網絡安全的重視程度不夠，政府也忽視了對普通民眾的普及教育，我們有很多需要迎頭趕上。
+
+他介紹說，政府關注的關鍵基礎設施包含 7 到 11 個垂直領域的重要系統，這些系統的運轉維系著這個國家的正常運作。比如食品系統、金融系統、通信系統、能源系統等。想象一下，如果在二月份——甚至就在今天，電力系統遭到網絡攻擊而癱瘓，導致人們無法給房屋供暖，后果就是災難性的。
+
+他說，現在，從國家到黑客集團都意識到了AI的力量。俄國總統普京就曾經表示， 誰能主導人工智能，誰就能統治世界。 所以，那些所謂的傳統侵略者或傳統反派都明白，人工智能現在是一個改變游戲規則的關鍵角色。
+
+他還稱，從軍事角度來看，關鍵基礎設施絕對是極其重要的。而且，在某種程度上，你甚至不一定需要處于戰爭狀態—— 你可以在一個國家內部制造足夠大的混亂，基本上牽制住他們所有的精力，讓他們忙著保護關鍵基礎設施；而當他們忙于應付這些時，就沒法和你競爭了，這就給了你戰略優勢。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fgary-anandasangaree-nathalie-provost.JPG&q=75"></div><p align="center"><em>Gary Anandasangaree s'exprime derrière un lutrin devant des micros tandis que Nathalie Provost se tient à ses côtés.</em></p>
+
+公共安全部長阿南達桑加里（Gary Anandasangaree） 照片：La Presse canadienne / Adrian Wyld
+
+公共安全部長阿南達桑加里（Gary Anandasangaree）
+
+照片：La Presse canadienne / Adrian Wyld
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fguerre-ukraine-frappe-drone.jpg&q=75"></div><p align="center"><em>烏克蘭基輔（Kyiv）遭俄軍空襲后的受損車輛和一棟居民樓。</em></p>
+
+魁省有關當局呼吁市民采取措施防止呼吸道病毒傳播，并善用其他醫療資源，如非必要，避免到急診室。
+
+
+---
 ### 俄羅斯無人機擊中加拿大駐基輔外交人員住所
 
 *2026-12-23 17:12*
@@ -162,7 +254,7 @@ Agence France-Presse, adaptation en chinois par Donna Chan.
 
 根據2021年人口普查，基督教是加拿大最普遍的宗教信仰，占總人口的53.3%，但基督教徒報告因宗教受歧視的比例較低（2.3%）。
 
-有關消息由香港報章《明報》援引兩名消息人士率先披露，但并未透露其健康問題。有網上消息流傳黎懷疑肝臟發炎，目前情況穩定。
+魁省有關當局呼吁市民采取措施防止呼吸道病毒傳播，并善用其他醫療資源，如非必要，避免到急診室。
 
 
 ---
@@ -278,6 +370,8 @@ Ahmed Kouaou et Espaces autochtones de Radio-Canada, avec les informations de la
 
 *2026-12-22 17:13*
 
+魁省有關當局呼吁市民采取措施防止呼吸道病毒傳播，并善用其他醫療資源，如非必要，避免到急診室。
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2Ftransit%2F16x9%2Fsalle-dattente-de-lurgence-de-lhopital-charles-lemoyne-la-salle-etait-tres-achalandee-ce-matin-sur-la-photo-urgence-attente-811-8-1-1-priorite-triage-patients-patient-photo-prise-a-lhopital-char-31187.jpg&q=75"></div><p align="center"><em>急診室。</em></p>
 
 魁北克省和艾伯塔省的新冠肺炎和流感病例正在上升，令急診室面臨壓力。 照片：Radio-Canada / Ivanoh Demers
@@ -371,100 +465,6 @@ La Presse canadienne, adaptation en chinois par Donna Chan. Nicholas Frew de CBC
 香港特區政府早前向法院 申請充公其超過1.2億港元（約合1822萬加元） 的資產 ，法院目前尚未作出裁決。
 
 Agence France-presse, adaptation en chinois par Donna Chan.
-
-
----
-### 卡尼蟬聯加拿大年度新聞人物
-
-*2026-12-21 22:33*
-
-有媒體主編表示："不管你喜不喜歡，卡尼重新確立了加拿大的定位，并對美國的關稅威脅做出了適度的回應。"
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fprime-minister-mark-carney-disembarks-in-miami.png&q=75"></div><p align="center"><em>總理卡尼離開飛機。</em></p>
-
-總理卡尼第二度獲加拿大通訊社評為“年度新聞人物”。 照片：(Adrian Wyld/The Canadian Press)
-
-總理卡尼第二度獲加拿大通訊社評為“年度新聞人物”。
-
-照片：(Adrian Wyld/The Canadian Press)
-
-總理卡尼連續第二年被加拿大通訊社評為“年度新聞人物”。
-
-加拿大通訊社每年都會向全國主要新聞機構的主編和新聞總監發放問卷，詢問他們認為誰是當年新聞界最具影響力的人物。
-
-今年初，卡尼在瑞士達沃斯（Davos）世界經濟論壇（World Econimic Forum）上 發表的演講 令全球外交官員注目。加拿大在世界秩序演變中，突然擁有更大話語權。
-
-新聞網站 La Presse 新聞總監桑特爾（David Santerre）指出： 歷任加拿大總理有否擁有過如此大影響力、獲得如此歡迎、展現出如此強領導力，并在海外引發如此多的討論？只要一問，這次調查的答案就已呼之欲出！
-
-在一月份的演講中，卡尼呼吁中等強國團結起來，應對由大國挑起的現有世界秩序破裂。這些大國正將貿易作為針對小國的經濟杠桿。
-
-FM 103.3電臺的特特羅（Éric Tétreault）說道： 作為一名國家元首，他在國際上的影響力堪稱典范。
-
-面對美國總統特朗普這位貿易動蕩始作俑者提出的諸多要求，卡尼也拒絕屈服。
-
-雙邊貿易談判時斷時續，拖延了全年。在不必應對白宮時，卡尼奔走到世界各地尋求新的協議，以實現加拿大出口多元化，減少對美國依賴，并拉近與歐盟的關系。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmark-carney-ursula-von-der-leyen.JPG&q=75"></div><p align="center"><em>總理馬克卡尼與歐盟委員會主席馮德萊恩（Ursula von der Leyen）。</em></p>
-
-總理馬克卡尼與歐盟委員會主席馮德萊恩（Ursula von der Leyen）在加拿大-歐盟峰會上發言。 照片：The Canadian Press / Christopher Katsarov
-
-總理馬克卡尼與歐盟委員會主席馮德萊恩（Ursula von der Leyen）在加拿大-歐盟峰會上發言。
-
-照片：The Canadian Press / Christopher Katsarov
-
-法語媒體 Le Devoir 主編邁爾斯（Brian Myles）表示： 不管你喜不喜歡，卡尼重新確立了加拿大的定位，并對美國的關稅威脅做出了適度的回應。他是加拿大、魁北克乃至世界其他地區最受矚目的政治人物。
-
-九月向歐洲議會發表的演講中，卡尼呼吁加強與歐洲大陸的聯系，并表示 支持加拿大成為歐盟的第一個關聯成員國 。
-
-在國內方面，卡尼推動通過加快重大基礎設施項目建設的 Ｃ-39法案 ，在多倫多 舉辦了首屆投資峰會 ，并 發布了側重于促進企業投資和提高稅收競爭力的聯邦預算 。
-
-博勵治（Pierre Poilievre）領導的保守黨稱總理頻繁出訪海外，并未給身陷困境的加拿大人帶來切實成果，并認為自由黨本應能夠迅速達成協議，以結束特朗普的關稅。
-
-在左翼陣營，卡尼因廢除環保政策和 支持新建輸油管道 而面臨壓力。新民主黨甚至稱他是 披著自由黨外衣的保守黨人 。
-
-政治光譜的兩端都對卡尼政府發起攻擊，既批評其應對生活成本危機不力，也批評其在議會倉促通過法案。
-
-雖然如此，卡尼還是使出令人意外的策略，吸引多名議員倒戈加入自由黨，成功組建多數政府，還在之后幾場補選中獲勝，鞏固了眾議院的地位。
-
-他入選了《時代》（Time）雜志評選的 全球百大最具影響力人物 排行榜。
-
-歐洲央行行長拉加德（Christine Lagarde）在《時代》的報道中稱他為 金融界的喬治·克魯尼（George Clooney） ，贊揚他是首位將幾十年來我們所熟知的多邊主義破裂點概念化的人。
-
-政治雜志 Politico 將卡尼列入 塑造歐洲政治的28位最具影響力人物 之一。該雜志稱他為 榮譽歐洲人 ，指卡尼正樹立自己作為他所謂的 中等強國 捍衛者的聲譽。
-
-但國際媒體亦非一面倒吹捧。《新聞周刊》（Newsweek）就將他列為全球 50大氣候異端 榜的第二名，僅次于蓋茨（Bill Gates），比第三名的特朗普更 名列前茅 。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-tele%2F16x9%2Fmark-carney-danielle-smith-pipeline-alberta.JPG&q=75"></div><p align="center"><em>艾伯塔省省長戴思敏（Danielle Smith）與總理卡尼簽署。</em></p>
-
-艾伯塔省省長戴思敏（Danielle Smith）與總理卡尼簽署建設輸油管道的諒解備忘錄。 照片：La Presse canadienne / Jeff McIntosh
-
-艾伯塔省省長戴思敏（Danielle Smith）與總理卡尼簽署建設輸油管道的諒解備忘錄。
-
-照片：La Presse canadienne / Jeff McIntosh
-
-該雜志指出，這位長期倡導為應對氣候變化提供資金的卡尼，取消了加拿大的消費碳稅，并與艾伯塔省簽署協議，推動在西海岸建設一條新的輸油管道。
-
-今年秋天，卡尼還被媒體視為諾貝爾和平獎的潛在候選人。一度在一家博彩網站上短暫成為熱門人選，該網站估計他的獲獎幾率為14%。
-
-特別提名：樂隊 Angine de Poitrine
-
-除了衛冕的卡尼外，魁北克當紅樂隊 Angine de Poitrine亦脫穎而出，獲特別提名。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fangine-de-poitrine-vancouver-89772.jpg&q=75"></div><p align="center"><em>魁北克樂隊Angine de Poitrine。</em></p>
-
-出度僅兩年，魁北克樂隊Angine de Poitrine已成為全球音樂界焦點，在澳洲、亞洲、南美洲等地舉行演唱會。 照片：Radio-Canada / Geneviève Lasalle
-
-出度僅兩年，魁北克樂隊Angine de Poitrine已成為全球音樂界焦點，在澳洲、亞洲、南美洲等地舉行演唱會。
-
-照片：Radio-Canada / Geneviève Lasalle
-
-電臺 CKRO Radio-Péninsule新聞總監迪蓋（Yvon Duguay）表示： 這支橫空出世的波點二人組憑借其服裝以及非凡的音樂，讓所有人都印象深刻。沒人知道未來等待他們的是什么，但對2026年來說，這無疑是屬于他們的一年。
-
-時事雜志 L'actualité 主編格勒尼埃（Éric Grenier）補充道： 他們在六個月內在世界各地的知名度已超越卡尼。而且他們不會引發語言爭端！
-
-其他被提及的人物，包括由魁北克媒體成員提及的新任魁省省長圣皮埃爾-普拉蒙東（Paul St-Pierre Plamondon）。英語媒體提及的人物，包括太空員漢森（Jeremy Hansen），曼尼托巴省省長基紐（Wab Kinew）和艾伯塔省省長戴思敏（Danielle Smith）等。
-
-La Presse canadienne, adaptation en chinois par Donna Chan.
 
 
 ---
@@ -2302,6 +2302,16 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 俄羅斯自2022年2月入侵烏克蘭，烏克蘭總統澤連斯基有辦法讓普京走近談判桌嗎？
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fguerre-ukraine-frappe-drone.jpg&q=75"></div><p align="center"><em>俄羅斯向烏克蘭發動襲擊，圖為基輔市內受損情況。</em></p>
+
+俄羅斯向烏克蘭發動襲擊，損壞了一棟加拿大政府工作人員居住的大樓，幸所有人員安全。圖為基輔市內受損情況。 照片：afp via getty images / SERHII DILIN
+
+俄羅斯向烏克蘭發動襲擊，損壞了一棟加拿大政府工作人員居住的大樓，幸所有人員安全。圖為基輔市內受損情況。
+
+照片：afp via getty images / SERHII DILIN
+
+周二俄羅斯對烏克蘭基輔（Kyiv）發動的無人機襲擊，損壞了一棟加拿大政府工作人員住所所在的大樓。外交部長阿南德（Anita Anand）證實，所有人員目前 安然無恙 。
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fukraine-frappes-russes-85525.jpg&q=75"></div>
 
 2026年10月12日，消防員在烏克蘭哈爾科夫（Kharkiv）一棟因俄羅斯無人機襲擊而受損的住宅樓進行救援。 照片：Getty Images / SERGEY BOBOK
@@ -3702,43 +3712,97 @@ Philip Drost de CBC News, adaptation en chinois par Donna Chan.
 
 
 ---
-### 紐約街頭槍殺醫療保險高層，被告被判監35年
+### 卡尼蟬聯加拿大年度新聞人物
 
-*2026-12-18 23:11*
+*2026-12-21 22:33*
 
-判刑前曼吉奧內發言，表示自己是在一種“扭曲的邏輯”的驅使下，殺死聯合健康保險首席執行官湯普森（Brian Thompson）。他稱，行為反映了他當時在遭受嚴重慢性背痛折磨下，對醫療系統的憤怒。
+有媒體主編表示："不管你喜不喜歡，卡尼重新確立了加拿大的定位，并對美國的關稅威脅做出了適度的回應。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fluigi-mangione-43324.jpg&q=75"></div><p align="center"><em>曼吉奧內（Luigi Mangione）出庭。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fprime-minister-mark-carney-disembarks-in-miami.png&q=75"></div><p align="center"><em>總理卡尼離開飛機。</em></p>
 
-曼吉奧內（Luigi Mangione）因2024年在紐約槍殺美國最大醫療保險公司的行政總裁，被判監35年。 照片：Associated Press / Seth Wenig
+總理卡尼第二度獲加拿大通訊社評為“年度新聞人物”。 照片：(Adrian Wyld/The Canadian Press)
 
-曼吉奧內（Luigi Mangione）因2024年在紐約槍殺美國最大醫療保險公司的行政總裁，被判監35年。
+總理卡尼第二度獲加拿大通訊社評為“年度新聞人物”。
 
-照片：Associated Press / Seth Wenig
+照片：(Adrian Wyld/The Canadian Press)
 
-因2024年12月在紐約曼哈頓街上把美國最大醫療保險公司的行政總裁槍殺，被告曼吉奧內（Luigi Mangione）今日被判監35年。
+總理卡尼連續第二年被加拿大通訊社評為“年度新聞人物”。
 
-聯邦法官加內特（Margaret Garnett）判刑時表示： 一個文明社會無法容忍——更不用說為之歡呼——一個人因為自己的工作或信仰而被陌生人槍殺。
+加拿大通訊社每年都會向全國主要新聞機構的主編和新聞總監發放問卷，詢問他們認為誰是當年新聞界最具影響力的人物。
 
-判刑前曼吉奧內發言，表示自己是在一種 扭曲的邏輯 的驅使下，殺死聯合健康保險（UnitedHealthCare）首席執行官湯普森（Brian Thompson）。他稱，行為反映了他當時在遭受嚴重慢性背痛折磨下，對醫療系統的憤怒。
+今年初，卡尼在瑞士達沃斯（Davos）世界經濟論壇（World Econimic Forum）上 發表的演講 令全球外交官員注目。加拿大在世界秩序演變中，突然擁有更大話語權。
 
-他在向受害者家屬道歉前說道： 認為我是英雄、而湯普森是惡棍的想法完全是錯誤的。
+新聞網站 La Presse 新聞總監桑特爾（David Santerre）指出： 歷任加拿大總理有否擁有過如此大影響力、獲得如此歡迎、展現出如此強領導力，并在海外引發如此多的討論？只要一問，這次調查的答案就已呼之欲出！
 
-死者遺孀亦向法庭陳情，含淚說道： 兇手殺死的不是一個象征。他殺死的是布萊恩。
+在一月份的演講中，卡尼呼吁中等強國團結起來，應對由大國挑起的現有世界秩序破裂。這些大國正將貿易作為針對小國的經濟杠桿。
 
-死者的兄弟馬克·湯普森（Mark Thompson）則表示： 兇手不是一個有缺陷的醫療系統的受害者。這是一起意識形態謀殺，是一個自戀、被寵壞的小子所為，他不知道該如何面對人生路上遇到的那一點點挫折。
+FM 103.3電臺的特特羅（Éric Tétreault）說道： 作為一名國家元首，他在國際上的影響力堪稱典范。
 
-50歲的湯普森案發時時正站在紐約中城希爾頓酒店（New York Hilton Midtown）入口前，被戴著面具、手持裝有消音器手槍的曼吉奧內從背后向他連開三槍。曼吉奧內隨后徒步逃離現場。警方數天后 在賓夕法尼亞州一家麥當勞餐廳將他拘捕 。
+面對美國總統特朗普這位貿易動蕩始作俑者提出的諸多要求，卡尼也拒絕屈服。
 
-曼吉奧內稱案發前不久開始受慢性背痛的困擾，并對美國醫療系統產生了強烈的敵意。
+雙邊貿易談判時斷時續，拖延了全年。在不必應對白宮時，卡尼奔走到世界各地尋求新的協議，以實現加拿大出口多元化，減少對美國依賴，并拉近與歐盟的關系。
 
-他決定除掉聯合健康保險的首席執行官，以此報復那些在他看來靠犧牲病人利益而攫取巨額利潤的美國大型醫療保險公司。他隨后對導致他人死亡的跟蹤騷擾指控表示認罪。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmark-carney-ursula-von-der-leyen.JPG&q=75"></div><p align="center"><em>總理馬克卡尼與歐盟委員會主席馮德萊恩（Ursula von der Leyen）。</em></p>
 
-意外的是，其行為 贏得不少人支持 ，許多同樣對美國私人醫療保險的不公感到憤怒的美國人對此表示同情。
+總理馬克卡尼與歐盟委員會主席馮德萊恩（Ursula von der Leyen）在加拿大-歐盟峰會上發言。 照片：The Canadian Press / Christopher Katsarov
 
-曼吉奧內的司法訴訟尚未結束。明年二月，他還必須在紐約州法院出庭面臨分開起訴的謀殺罪指控。他仍然可能面臨終身監禁的命運。
+總理馬克卡尼與歐盟委員會主席馮德萊恩（Ursula von der Leyen）在加拿大-歐盟峰會上發言。
 
-Radio-Canada, avec les informations de l'Agence France-Presse, de Reuters, du New York Times et de CNN. Adaptation en chinois par Donna Chan.
+照片：The Canadian Press / Christopher Katsarov
+
+法語媒體 Le Devoir 主編邁爾斯（Brian Myles）表示： 不管你喜不喜歡，卡尼重新確立了加拿大的定位，并對美國的關稅威脅做出了適度的回應。他是加拿大、魁北克乃至世界其他地區最受矚目的政治人物。
+
+九月向歐洲議會發表的演講中，卡尼呼吁加強與歐洲大陸的聯系，并表示 支持加拿大成為歐盟的第一個關聯成員國 。
+
+在國內方面，卡尼推動通過加快重大基礎設施項目建設的 Ｃ-39法案 ，在多倫多 舉辦了首屆投資峰會 ，并 發布了側重于促進企業投資和提高稅收競爭力的聯邦預算 。
+
+博勵治（Pierre Poilievre）領導的保守黨稱總理頻繁出訪海外，并未給身陷困境的加拿大人帶來切實成果，并認為自由黨本應能夠迅速達成協議，以結束特朗普的關稅。
+
+在左翼陣營，卡尼因廢除環保政策和 支持新建輸油管道 而面臨壓力。新民主黨甚至稱他是 披著自由黨外衣的保守黨人 。
+
+政治光譜的兩端都對卡尼政府發起攻擊，既批評其應對生活成本危機不力，也批評其在議會倉促通過法案。
+
+雖然如此，卡尼還是使出令人意外的策略，吸引多名議員倒戈加入自由黨，成功組建多數政府，還在之后幾場補選中獲勝，鞏固了眾議院的地位。
+
+他入選了《時代》（Time）雜志評選的 全球百大最具影響力人物 排行榜。
+
+歐洲央行行長拉加德（Christine Lagarde）在《時代》的報道中稱他為 金融界的喬治·克魯尼（George Clooney） ，贊揚他是首位將幾十年來我們所熟知的多邊主義破裂點概念化的人。
+
+政治雜志 Politico 將卡尼列入 塑造歐洲政治的28位最具影響力人物 之一。該雜志稱他為 榮譽歐洲人 ，指卡尼正樹立自己作為他所謂的 中等強國 捍衛者的聲譽。
+
+但國際媒體亦非一面倒吹捧。《新聞周刊》（Newsweek）就將他列為全球 50大氣候異端 榜的第二名，僅次于蓋茨（Bill Gates），比第三名的特朗普更 名列前茅 。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-tele%2F16x9%2Fmark-carney-danielle-smith-pipeline-alberta.JPG&q=75"></div><p align="center"><em>艾伯塔省省長戴思敏（Danielle Smith）與總理卡尼簽署。</em></p>
+
+艾伯塔省省長戴思敏（Danielle Smith）與總理卡尼簽署建設輸油管道的諒解備忘錄。 照片：La Presse canadienne / Jeff McIntosh
+
+艾伯塔省省長戴思敏（Danielle Smith）與總理卡尼簽署建設輸油管道的諒解備忘錄。
+
+照片：La Presse canadienne / Jeff McIntosh
+
+該雜志指出，這位長期倡導為應對氣候變化提供資金的卡尼，取消了加拿大的消費碳稅，并與艾伯塔省簽署協議，推動在西海岸建設一條新的輸油管道。
+
+今年秋天，卡尼還被媒體視為諾貝爾和平獎的潛在候選人。一度在一家博彩網站上短暫成為熱門人選，該網站估計他的獲獎幾率為14%。
+
+特別提名：樂隊 Angine de Poitrine
+
+除了衛冕的卡尼外，魁北克當紅樂隊 Angine de Poitrine亦脫穎而出，獲特別提名。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fangine-de-poitrine-vancouver-89772.jpg&q=75"></div><p align="center"><em>魁北克樂隊Angine de Poitrine。</em></p>
+
+出度僅兩年，魁北克樂隊Angine de Poitrine已成為全球音樂界焦點，在澳洲、亞洲、南美洲等地舉行演唱會。 照片：Radio-Canada / Geneviève Lasalle
+
+出度僅兩年，魁北克樂隊Angine de Poitrine已成為全球音樂界焦點，在澳洲、亞洲、南美洲等地舉行演唱會。
+
+照片：Radio-Canada / Geneviève Lasalle
+
+電臺 CKRO Radio-Péninsule新聞總監迪蓋（Yvon Duguay）表示： 這支橫空出世的波點二人組憑借其服裝以及非凡的音樂，讓所有人都印象深刻。沒人知道未來等待他們的是什么，但對2026年來說，這無疑是屬于他們的一年。
+
+時事雜志 L'actualité 主編格勒尼埃（Éric Grenier）補充道： 他們在六個月內在世界各地的知名度已超越卡尼。而且他們不會引發語言爭端！
+
+其他被提及的人物，包括由魁北克媒體成員提及的新任魁省省長圣皮埃爾-普拉蒙東（Paul St-Pierre Plamondon）。英語媒體提及的人物，包括太空員漢森（Jeremy Hansen），曼尼托巴省省長基紐（Wab Kinew）和艾伯塔省省長戴思敏（Danielle Smith）等。
+
+La Presse canadienne, adaptation en chinois par Donna Chan.
 
 
 ---
@@ -4842,6 +4906,46 @@ Agence France-Presse et The Associated Press, adaptation en chinois par Donna Ch
 
 
 ---
+### 紐約街頭槍殺醫療保險高層，被告被判監35年
+
+*2026-12-18 23:11*
+
+判刑前曼吉奧內發言，表示自己是在一種“扭曲的邏輯”的驅使下，殺死聯合健康保險首席執行官湯普森（Brian Thompson）。他稱，行為反映了他當時在遭受嚴重慢性背痛折磨下，對醫療系統的憤怒。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fluigi-mangione-43324.jpg&q=75"></div><p align="center"><em>曼吉奧內（Luigi Mangione）出庭。</em></p>
+
+曼吉奧內（Luigi Mangione）因2024年在紐約槍殺美國最大醫療保險公司的行政總裁，被判監35年。 照片：Associated Press / Seth Wenig
+
+曼吉奧內（Luigi Mangione）因2024年在紐約槍殺美國最大醫療保險公司的行政總裁，被判監35年。
+
+照片：Associated Press / Seth Wenig
+
+因2024年12月在紐約曼哈頓街上把美國最大醫療保險公司的行政總裁槍殺，被告曼吉奧內（Luigi Mangione）今日被判監35年。
+
+聯邦法官加內特（Margaret Garnett）判刑時表示： 一個文明社會無法容忍——更不用說為之歡呼——一個人因為自己的工作或信仰而被陌生人槍殺。
+
+判刑前曼吉奧內發言，表示自己是在一種 扭曲的邏輯 的驅使下，殺死聯合健康保險（UnitedHealthCare）首席執行官湯普森（Brian Thompson）。他稱，行為反映了他當時在遭受嚴重慢性背痛折磨下，對醫療系統的憤怒。
+
+他在向受害者家屬道歉前說道： 認為我是英雄、而湯普森是惡棍的想法完全是錯誤的。
+
+死者遺孀亦向法庭陳情，含淚說道： 兇手殺死的不是一個象征。他殺死的是布萊恩。
+
+死者的兄弟馬克·湯普森（Mark Thompson）則表示： 兇手不是一個有缺陷的醫療系統的受害者。這是一起意識形態謀殺，是一個自戀、被寵壞的小子所為，他不知道該如何面對人生路上遇到的那一點點挫折。
+
+50歲的湯普森案發時時正站在紐約中城希爾頓酒店（New York Hilton Midtown）入口前，被戴著面具、手持裝有消音器手槍的曼吉奧內從背后向他連開三槍。曼吉奧內隨后徒步逃離現場。警方數天后 在賓夕法尼亞州一家麥當勞餐廳將他拘捕 。
+
+曼吉奧內稱案發前不久開始受慢性背痛的困擾，并對美國醫療系統產生了強烈的敵意。
+
+他決定除掉聯合健康保險的首席執行官，以此報復那些在他看來靠犧牲病人利益而攫取巨額利潤的美國大型醫療保險公司。他隨后對導致他人死亡的跟蹤騷擾指控表示認罪。
+
+意外的是，其行為 贏得不少人支持 ，許多同樣對美國私人醫療保險的不公感到憤怒的美國人對此表示同情。
+
+曼吉奧內的司法訴訟尚未結束。明年二月，他還必須在紐約州法院出庭面臨分開起訴的謀殺罪指控。他仍然可能面臨終身監禁的命運。
+
+Radio-Canada, avec les informations de l'Agence France-Presse, de Reuters, du New York Times et de CNN. Adaptation en chinois par Donna Chan.
+
+
+---
 ### 英偉達芯片流入中國，美國商務部長被斥失職，參議員：是無能，還是腐敗？
 
 *2026-12-17 21:21*
@@ -4858,7 +4962,7 @@ Agence France-Presse et The Associated Press, adaptation en chinois par Donna Ch
 
 黃樂曾任高層的新加坡云計算公司Megaspeed ，被指將英偉達（Nvidia，亦稱輝達）人工智能芯片走私至中國。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/alice-huang-jensen-megaspeed-nvidia.png?w=800&ssl=1&quality=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）首席執行官黃仁勛與黃樂。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Falice-huang-jensen-megaspeed-nvidia.png&q=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）首席執行官黃仁勛與黃樂。</em></p>
 
 英偉達（亦稱輝達，Nvidia）首席執行官黃仁勛與被指是中國間諜的黃樂發展婚外情，加上黃樂曾任高層的公司涉將英偉達的人工智能芯片走私到中國，令事件上升至美國國家安全問題。 照片：Reuters / CTI
 
@@ -4921,60 +5025,6 @@ Agence France-Presse et The Associated Press, adaptation en chinois par Donna Ch
 她說： 理性的人可能會問，這怎么可能發生？是無能，還是腐敗？
 
 Sarah Petz, Jeff Lagerquist et Mark Gollom de CBC News. Adaptation en chinois par Donna Chan.
-
-
----
-### 卡尼具爭議的重大項目法案獲參議院通過
-
-*2026-12-16 20:56*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fmark-carney-54410.JPG&q=75"></div><p align="center"><em>總理卡尼。</em></p>
-
-總理卡尼表示，C-39號法案是其政府所提出影響力最深遠的經濟立法。 照片：Reuters / Florence Lo
-
-總理卡尼表示，C-39號法案是其政府所提出影響力最深遠的經濟立法。
-
-照片：Reuters / Florence Lo
-
-以加快推動重大項目推進速度為目標的C-39號法案，周三在參議院獲得通過，預計將在年底前正式生效。
-
-參議院以58票贊成、21票反對、4票棄權的表決結果，未經修正便通過了這具爭議性的法案。法案目前只待御準即可生效。
-
-卡尼：其政府所提出影響力最深遠的經濟立法
-
-名為《建設強大加拿大法案》（Building Canada Strong Act）的C-39號法案，旨在加快所謂 具有國家利益的項目 的開工建設，讓工程在咨詢原住民、環保法規及工會罷工權等要求上 走快線 。
-
-在卡尼看來，法案有助政府解決加拿大的一大頑疾——即聯邦政府在工程建設決策上的拖延低效。
-
-C-39號法案自然引來原住民社區、環保組織和工會的強烈抵制。
-
-上周，數千人在渥太華舉行示威譴責法案，當時恰逢第一民族大會（Assemblée des Premières Nations）舉行特別年會。原住民社區代表甚至暫停了會議議程，加入抗議人群。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fbill-c-39.png&q=75"></div><p align="center"><em>人們舉行反對通過C-39號法案的抗議。</em></p>
-
-上周，國會山舉行反對通過C-39號法案的抗議。 照片：(Justin Tang/The Canadian Press)
-
-上周，國會山舉行反對通過C-39號法案的抗議。
-
-照片：(Justin Tang/The Canadian Press)
-
-原住民領袖痛批，監管松綁將使政府得以在部分基礎設施項目中繞開 必須征詢原住民社區意見 的法定義務。
-
-環保人士則認為，大幅壓縮的審批時限將導致項目無法滿足現行環保法規的要求。由于環境影響評估與聯邦審批步驟將同步進行，且所謂 具國家利益項目 被設定為期一年的審批期限，環境部甚至可能在環境評估結果出爐之前，就批準項目開展前期施工。
-
-C-39號法案還修訂了《加拿大勞工法》，以限制勞資糾紛。如果政府認為罷工或停工損害國家利益，便 有權強行終止這些行動 。
-
-工會方面對此大表憤怒，但卡尼認為，當前與華盛頓之間的關稅戰，使這項龐大的法案成為必然之舉。
-
-自秋季會期伊始提出，自由黨通過安排馬拉松式委員會會議以及限制辯論時間，推動該法案在眾議院快速過關。
-
-反對黨國會議員表示，C-39法案在國會的審議時間如此倉促，顯示出對民主程序缺乏尊重。
-
-據稱法案在自由黨內部亦 引發了分歧 ，但在眾議院表決時，沒有任何自由黨議員投下反對票。
-
-參議院委員會于周五和周一對法案進行了逐條審議，盡管部分參議員極力主張重新引入五年日落條款（即使法案有效期限定為五年，期滿后須重新提交議會表決），但委員會最終仍未經修正通過了該法案。
-
-Patrick MacIntyre de Radio-Canada, the Canadian Press, adaptation en chinois par Donna Chan.
 
 
 ---
