@@ -526,7 +526,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -742,11 +742,11 @@
 
 促进创新教育 建设人力资源服务可持续发展
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75"></div>
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -1212,9 +1212,9 @@ VietPhoenixAir（越凤凰航空）日前正式开通连接越南河内、胡志
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -1260,9 +1260,9 @@ VietPhoenixAir（越凤凰航空）日前正式开通连接越南河内、胡志
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -1462,11 +1462,11 @@ VietPhoenixAir（越凤凰航空）日前正式开通连接越南河内、胡志
 
 促进创新教育 建设人力资源服务可持续发展
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75"></div>
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -2474,9 +2474,9 @@ VietPhoenixAir（越凤凰航空）日前正式开通连接越南河内、胡志
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75"></div><p align="center"><em>促进创新教育 建设人力资源服务可持续发展</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75"></div><p align="center"><em>越南国家主席梁强会见中共中央军委副主席张又侠</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -2532,11 +2532,11 @@ VietPhoenixAir（越凤凰航空）日前正式开通连接越南河内、胡志
 
 促进创新教育 建设人力资源服务可持续发展
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75"></div>
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -2610,11 +2610,11 @@ VietPhoenixAir（越凤凰航空）日前正式开通连接越南河内、胡志
 
 促进创新教育 建设人力资源服务可持续发展
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75"></div>
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -2814,11 +2814,11 @@ VietPhoenixAir（越凤凰航空）日前正式开通连接越南河内、胡志
 
 促进创新教育 建设人力资源服务可持续发展
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75"></div>
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -2868,7 +2868,7 @@ VietPhoenixAir（越凤凰航空）日前正式开通连接越南河内、胡志
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F19%2F119-14-33-19.jpg&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林出席APEC第三十三次领导人会议</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F15%2F1315-8-1-24.png&q=75"></div><p align="center"><em>河内：将知识转化为首都发展动力</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/15/1315-8-1-24.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>河内：将知识转化为首都发展动力</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F11%2F111-21-56-6.jpg&q=75"></div><p align="center"><em>越南跻身数字竞争力和人工智能领域全球前50大经济体行列</em></p>
 
@@ -2966,11 +2966,11 @@ IMD世界竞争力中心主任阿图罗·布里斯(Arturo Bris)教授指出，�
 
 促进创新教育 建设人力资源服务可持续发展
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75"></div>
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -3120,11 +3120,11 @@ TTU–VWAI代表向515国家指导委员会代表团移交了与烈士埋葬地�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2FImages%2Fno-zh-cn.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75"></div>
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -3190,11 +3190,11 @@ TTU–VWAI代表向515国家指导委员会代表团移交了与烈士埋葬地�
 
 促进创新教育 建设人力资源服务可持续发展
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75"></div>
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -3266,9 +3266,9 @@ TTU–VWAI代表向515国家指导委员会代表团移交了与烈士埋葬地�
 
 促进创新教育 建设人力资源服务可持续发展
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -3324,11 +3324,11 @@ TTU–VWAI代表向515国家指导委员会代表团移交了与烈士埋葬地�
 
 促进创新教育 建设人力资源服务可持续发展
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2024/10/25/1-25-23-11-9.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2024%2F10%2F25%2F1-25-23-11-9.png&q=75"></div>
 
 越南国家主席梁强会见中共中央军委副主席张又侠
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2025/08/19/5q8a376719-14-58-0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2025%2F08%2F19%2F5q8a376719-14-58-0.jpg&q=75"></div><p align="center"><em>河内市张灯结彩庆祝八月革命和九·二国庆</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fvietnam.vnanet.vn%2Fchinese%2Fimages%2F27.jpg&q=75"></div>
 
@@ -3376,7 +3376,7 @@ Rosoboronexport公司代表强调，俄方提议立足于本国国防工业的�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F15%2F1315-8-1-24.png&q=75"></div><p align="center"><em>河内：将知识转化为首都发展动力</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/11/111-21-56-6.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F11%2F111-21-56-6.jpg&q=75"></div>
 
 越南跻身数字竞争力和人工智能领域全球前50大经济体行列
 
@@ -3426,9 +3426,9 @@ CT Group Hi-Tech董事长陈金忠认为，该地区经济发展仍较分散，�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F15%2F115-23-28-28.jpg&q=75"></div><p align="center"><em>越南数字经济发展令人惊叹</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F15%2F1315-8-1-24.png&q=75"></div><p align="center"><em>河内：将知识转化为首都发展动力</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/15/1315-8-1-24.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>河内：将知识转化为首都发展动力</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/11/111-21-56-6.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南跻身数字竞争力和人工智能领域全球前50大经济体行列</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F11%2F111-21-56-6.jpg&q=75"></div><p align="center"><em>越南跻身数字竞争力和人工智能领域全球前50大经济体行列</em></p>
 
 標籤：战略技术为九龙江三角洲发展注入动力
 
@@ -3478,9 +3478,9 @@ CT Group Hi-Tech董事长陈金忠认为，该地区经济发展仍较分散，�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F15%2F115-23-28-28.jpg&q=75"></div><p align="center"><em>越南数字经济发展令人惊叹</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F15%2F1315-8-1-24.png&q=75"></div><p align="center"><em>河内：将知识转化为首都发展动力</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/15/1315-8-1-24.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>河内：将知识转化为首都发展动力</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/11/111-21-56-6.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F11%2F111-21-56-6.jpg&q=75"></div>
 
 越南跻身数字竞争力和人工智能领域全球前50大经济体行列
 
@@ -3814,7 +3814,7 @@ AMM-59会议：越南深化与巴拿马、卢森堡、荷兰及卡塔尔之间�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F15%2F115-23-28-28.jpg&q=75"></div><p align="center"><em>越南数字经济发展令人惊叹</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F15%2F1315-8-1-24.png&q=75"></div><p align="center"><em>河内：将知识转化为首都发展动力</em></p>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/15/1315-8-1-24.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>河内：将知识转化为首都发展动力</em></p>
 
 標籤：永远无愧“胡伯伯部队”
 

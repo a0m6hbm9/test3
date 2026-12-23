@@ -1,10 +1,90 @@
+### 澳洲南部林火威脅未除 昆州聖誕或有熱帶氣旋
+
+*2026-12-23 10:34*
+
+澳洲南部經歷連日極端高溫後，隨著一股冷空氣抵達，維州及塔州的林火情況有望緩和。另外，昆州預料在聖誕節前出現今年首個熱帶氣旋。
+
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/56/00/7e5b515d431090e38c2639463f61/20261220138996097611-original.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>A large, bright white-and-orange sun hangs low above a dark, silhouetted treeline and open field against a saturated orange sky.</em></p>
+
+維州連日經歷了極端高溫，氣溫高達攝氏 41 度。 Source: AAP / Ye Myo Khant / SOPA Images / Sipa USA
+
+Published 23 December 2026 10:34 am
+
+Updated 2 min ago, 10:48 am
+
+維州連日經歷了極端高溫後，緊急服務部門希望，巴拉瑞特 (Ballarat) 以南的林火已度過最嚴峻階段。
+
+當局早前呼籲受影響地區居民撤離，但林火警報已於昨晚下調至「留意及採取行動」(Watch and Act) 級別。目前，維州多地正受到大雨影響。
+
+維州鄉郊消防局局長庫克 (Garry Cook) 接受澳洲廣播公司 (ABC) 訪問時表示，林火尚未撲熄，亦未完全受控，但消防人員希望在未來數天內控制火勢。
+
+他說：「我們仍有大量工作要做，包括處理火場的善後工作。此外，維州最東北部及吉普斯蘭 (Gippsland) 東部今日仍然非常炎熱及乾燥，直至冷空氣抵達這些地區之前，當地仍未脫離險境。」
+
+另一方面，塔州消防部門今早證實，朗塞斯頓 (Launceston) 東部郊區的林火已導致部分建築物被焚毀。
+
+塔州消防局事故指揮官理查森 (Steven Richardson) 表示，當地情況已稍為緩和，預料今日稍後時間將有降雨。
+
+過去兩天，一股熱空氣令南澳、維州及塔州受到極端高溫影響，酷熱天氣於星期二下午達到頂峰，三個州份首府的氣溫均接近攝氏 40 度。
+
+隨著冷空氣抵達，澳洲東南部星期三的氣溫預料最多下跌攝氏 20 度，並伴隨清涼的風、雷暴及降雨，但南部各州仍有零星草原林火持續燃燒。
+
+位於巴斯海峽 (Bass Strait) 的塔州弗林德斯島 (Flinders Island)，林火已持續數星期，火勢一度受控，但星期二的極端天氣令火勢再度蔓延，並突破防火控制線。
+
+朗塞斯頓東北部的林火警報亦已於昨晚下調至「留意及採取行動」級別，當局表示，Underwood、Russells Plains Road、Rocherlea、Ravenswood、Waverley 及 Drivers Run 等地區的居民已可安全回家。
+
+與此同時，今年風季首個熱帶低氣壓可能於本星期威脅昆州遠北地區，而連日受雨水影響的昆州東南部，今日亦將迎來更多大雨。
+
+一道冷鋒及低壓槽正向東移經昆州南部，預料將帶來強烈雷暴。
+
+另一方面，一個熱帶低氣壓將於卡奔塔利亞灣 (Gulf of Carpentaria) 形成，並預料於星期四登陸。
+
+氣象局表示，該熱帶低氣壓在聖誕節晚上有 25% 的機會發展成熱帶氣旋，屆時可能被命名為「奧雲」(Owen)。
+
+根據氣象局的預測，編號為 04U 的熱帶低氣壓將於今日向東移近約克角半島 (Cape York Peninsula)，並於星期四在韋帕 (Weipa) 登陸。
+
+由今日至星期四，昆州遠北地區由科瓦尼亞馬 (Kowanyama) 至約克角一帶，累積雨量可能達 50 至 100 毫米，個別地區的雨量可能更高。
+
+氣象局氣象學家豪伊 (Jonathan Howe) 表示，這將是昆州遠北地區踏入雨季以來首輪較大規模的降雨，當地正進入熱帶天氣活動較為頻繁的時期。
+
+該熱帶低氣壓有 35% 機會在拆禮物日 (Boxing Day) 於珊瑚海發展成熱帶氣旋，其後可能向南移動。
+
+氣象局表示，該熱帶低氣壓下星期可能移向湯斯維爾 (Townsville) 及麥凱 (Mackay) 沿岸地區，但目前不同氣象預測模型仍存在較大分歧，移動路徑尚未確定。
+
+過去 24 小時，昆州東南部部分地區錄得超過 100 毫米雨量，包括陽光海岸。
+
+隨著冷鋒及低壓槽在昆州西南部形成，降雨將進一步加劇，馬拉諾阿 (Maranoa) 及瓦雷戈 (Warrego) 地區可能出現冰雹，風速可達每小時 30 公里。
+
+該冷鋒及低壓槽將於星期三至星期四清晨迅速移向昆州東南部，並帶來強烈雷暴。
+
+目前，馬魯奇河 (Maroochy River) 及努沙河 (Noosa River) 已發出輕微水浸警告，瑪麗河 (Mary River) 亦已發出輕微水浸警告。
+
+不過，氣象局預料昆州東南部及部分沿岸地區的天氣，將於聖誕節前逐步好轉。
+
+豪伊表示，布里斯本及黃金海岸的天氣預測正朝改善方向發展，昆州南部在聖誕節當日預料天氣乾燥。
+
+他說：「預料當日天氣相當不錯，應該不會影響大家的節日安排，只有麥凱以北地區可能出現零星驟雨及雷暴。」
+
+不過，預料聖誕節過後，昆州各地的驟雨及雷暴將再度增多。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+Share this with family and friends
+
+瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
+
+SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
+
+---
 ### 反對黨宣布改組影子內閣 三人協助網絡安全
 
 *2026-12-22 18:32｜Jack Revell*
 
 兩黨聯盟前排議員進行聖誕節改組，提拔關鍵人物，以關注人工智能和網絡安全。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fd2%2Fc2%2F4b52c90144f6b5b035fc2ec4e8d0%2Ff0fba955-1f68-4770-a5ef-f03b0bffc27d.jpg&q=75"></div><p align="center"><em>Angus Taylor, standing in a hallway and speaking.</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/d2/c2/4b52c90144f6b5b035fc2ec4e8d0/f0fba955-1f68-4770-a5ef-f03b0bffc27d.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Angus Taylor, standing in a hallway and speaking.</em></p>
 
 反對黨領袖泰勒宣布改組影子內閣名單。 Source: AAP / Mick Tsikas
 
@@ -40,17 +120,17 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 澳洲主要零售商已公布 2026 年聖誕節及新年期間營業時間。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F2a%2Fd8%2F800490fd458b8aa4de2ce039b07b%2F20231224001881622757-original.jpg&q=75"></div><p align="center"><em>CHRISTMAS SHOPPING RUSH</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/2a/d8/800490fd458b8aa4de2ce039b07b/20231224001881622757-original.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>CHRISTMAS SHOPPING RUSH</em></p>
 
 2026 年聖誕節及新年假期，主要零售商營業時間。 Credit: AAPIMAGE
 
 Published 22 December 2026 1:18 pm
 
-Updated 17 hrs ago, 5:03 pm
+Updated 18 hrs ago, 5:03 pm
 
 部份零售商及購物中心在聖誕節前，延長營業時間，甚至營業至午夜或通宵；亦有商戶縮短營業時間，提早關門。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F08%2F13%2F55a05a6c40d7bebace1b633694cc%2F20230120001754572442-originalwoolworths.jpg&q=75"></div><p align="center"><em>WOOLWORTHS STOCK</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/08/13/55a05a6c40d7bebace1b633694cc/20230120001754572442-originalwoolworths.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>WOOLWORTHS STOCK</em></p>
 
 Woolworths 部份分店聖誕節前，延長營業時間。 Source: AAP / GLENN CAMPBELL
 
@@ -58,7 +138,7 @@ Woolworths 官方網站在網絡攻擊事件後，仍未能恢復運作。以下
 
 昆州、新州、維州、澳洲首都領地、塔州、西澳及北領地
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F62%2F9d%2Faf76f4e041309d93fff282ea9585%2Fcoles-faces-the-accc-in-court-aap.jpg&q=75"></div><p align="center"><em>COLES SUPERMARKET STOCK</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/62/9d/af76f4e041309d93fff282ea9585/coles-faces-the-accc-in-court-aap.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>COLES SUPERMARKET STOCK</em></p>
 
 Coles 部份分店可能調整營業時間。 Source: AAP / JOEL CARRETT/AAPIMAGE
 
@@ -66,7 +146,7 @@ Coles 部份分店可能調整營業時間。 Source: AAP / JOEL CARRETT/AAPIMAG
 
 昆州、新州、維州、首都領地、塔州、西澳及北領地
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdrupal%2Fyourlanguage%2Fpublic%2Fbe966810-b6bc-4efc-bc71-516a2fd764fc_1618443704.jpeg&q=75"></div><p align="center"><em>An Aldi supermarket sign</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/be966810-b6bc-4efc-bc71-516a2fd764fc_1618443704.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>An Aldi supermarket sign</em></p>
 
 聖誕及新年期間，Aldi 營業時間因地區而異。 Source: AAP
 
@@ -74,7 +154,7 @@ Aldi 在聖誕及新年期間，營業時間因地區而異，消費者應預先
 
 北領地、塔州及首都領地沒有 Aldi 分店。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdrupal%2Fyourlanguage%2Fpublic%2Fhanif_rahimi_iga_-4.jpg&q=75"></div><p align="center"><em>Hanif Rahimi</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/hanif_rahimi_iga_-4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Hanif Rahimi</em></p>
 
 IGA 全澳洲各分店營業時間不同。 Source: Supplied / Supplied/Hanif Rahimi
 
@@ -84,29 +164,29 @@ IGA 屬於獨立經營的家庭式雜貨店，全澳洲各分店營業時間有�
 
 不少分店在聖誕節 (12 月 25 日) 營業，但縮短營業時間。其他分店休息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdrupal%2Fyourlanguage%2Fpublic%2F3209827b-577b-4e2c-869e-74e8a9e23f3a_1571807650.jpeg&q=75"></div><p align="center"><em>A shoppers leaves a Kmart store in Sydney on Thursday, Oct. 22, 2015. Wesfarmers total sales for the quarter were up 11.6 per cent to $2.5 billion compared to the same period last year. (AAP Image/Paul Miller) NO ARCHIVING</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/3209827b-577b-4e2c-869e-74e8a9e23f3a_1571807650.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>A shoppers leaves a Kmart store in Sydney on Thursday, Oct. 22, 2015. Wesfarmers total sales for the quarter were up 11.6 per cent to $2.5 billion compared to the same period last year. (AAP Image/Paul Miller) NO ARCHIVING</em></p>
 
 Kmart 聖誕節及新年假期營業時間。 Source: AAP
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdrupal%2Fnews%2Fpublic%2Ftarget.jpg&q=75"></div><p align="center"><em>Target will be restructured</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/news/public/target.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Target will be restructured</em></p>
 
 Target 分店營業時間各有不同。 Source: AAP
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdrupal%2Fyourlanguage%2Fpublic%2Fbigw.jpg&q=75"></div><p align="center"><em>General view of a BIG W department store in Brisbane</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/bigw.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>General view of a BIG W department store in Brisbane</em></p>
 
 消費者可暫時透過 Big W 臨時資訊網站，查詢分店營業時間。 Source: AAP / AAP Image/Dave Hunt
 
 Big W 官方網站 同樣在網絡攻擊事件中受影響，至今仍未恢復運作。消費者可暫時透過臨時資訊網站，查詢分店營業時間。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdrupal%2Fyourlanguage%2Fpublic%2Fmyer_0.jpg&q=75"></div><p align="center"><em>Retail is one of slow growth sector</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/myer_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Retail is one of slow growth sector</em></p>
 
 Myer 假期調整分店營業時間。 Source: AAP
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdrupal%2Fyourlanguage%2Fpublic%2F21763235-648a-4ec0-8e90-37caeb8b7ba8_1513143053.jpeg&q=75"></div><p align="center"><em>Westfield Corporation has agreed to a takeover by European property company Unibail-Rodamco in a deal that values the shopping centre giant at $32.7 billion.</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/21763235-648a-4ec0-8e90-37caeb8b7ba8_1513143053.jpeg?w=800&ssl=1&quality=70"></div><p align="center"><em>Westfield Corporation has agreed to a takeover by European property company Unibail-Rodamco in a deal that values the shopping centre giant at $32.7 billion.</em></p>
 
 Westfield 分店於聖誕節全部休息。 Source: AAP
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdrupal%2Fyourlanguage%2Fpublic%2Fnsw_campbelltown_bunnings_has_a_covid_infected_case.jpg&q=75"></div><p align="center"><em>Bunnings store</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/nsw_campbelltown_bunnings_has_a_covid_infected_case.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Bunnings store</em></p>
 
 Bunnings 全澳洲各分店營業時間有所不同。 Source: AAP
 
@@ -128,7 +208,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 *2026-12-22 10:35｜Mikele Syron*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fa8%2F6c%2F7bff793c405da369fa23b0abf656%2Fgettyimages-2153792576.jpg&q=75"></div><p align="center"><em>A man on a wooden stepladder and a woman standing beside him smile as they hang a colorful paper chain across a room decorated with a Christmas tree and holiday garlands</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/a8/6c/7bff793c405da369fa23b0abf656/gettyimages-2153792576.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>A man on a wooden stepladder and a woman standing beside him smile as they hang a colorful paper chain across a room decorated with a Christmas tree and holiday garlands</em></p>
 
 急症室醫生提醒澳洲民眾，掛聖誕裝飾亦存在安全風險。 Source: Getty / SolStock
 
@@ -224,7 +304,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 涉嫌非法培訓中國軍方機師的澳洲籍前美軍飛行教官杜根 (Daniel Duggan)，經歷長達四年引渡法律攻防後，由澳洲正式引渡赴美，就軍備管制及洗錢等多項聯邦刑事控罪受審。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F40%2F59%2Ff6ed5ab140a9bd60832cfea3430b%2F20240524182662914100-original.jpg&q=75"></div><p align="center"><em>People carrying a banner reading Free Dan Duggan</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/40/59/f6ed5ab140a9bd60832cfea3430b/20240524182662914100-original.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>People carrying a banner reading Free Dan Duggan</em></p>
 
 杜根 (Daniel Duggan) 妻子表示，丈夫已有法律團隊協助辯護，家人希望美國法院盡快批准他返回澳洲。 Source: AAP / Bianca De Marchi
 
@@ -261,76 +341,6 @@ Share this with family and friends
 瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
 
 SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-
----
-### 聖誕假期現金供應或受干擾 專家籲民眾預留現金
-
-*2026-12-21 16:02｜Mikele Syron*
-
-澳洲近日多間企業受網絡攻擊事件，導致服務中斷，加上現金運送公司醞釀罷工，專家建議民眾預留一定數量實體現金。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F48%2F96%2F1aaef1244ab889aa5424fecfec27%2Fgettyimages-827446462.jpg&q=75"></div><p align="center"><em>A stack of Australian one-dollar coins sits on an assortment of Australian banknotes.</em></p>
-
-聖誕假期現金供應或受干擾，專家籲民眾預留現金。 Source: Getty / Bloomberg
-
-Published 21 December 2026 4:02 pm
-
-Updated 2 days ago, 5:27 pm
-
-聖誕節向來是現金需求高峰期，今年實體現金供應可能受干擾。
-
-近期多間澳洲大型企業接連遭受網絡攻擊，引起外界關注。澳洲國民銀行 (NAB) 上星期受到網絡攻擊影響，一度無法使用網上及手機銀行服務。銀行表示，沒有證據顯示客戶戶口或個人資料遭入侵。
-
-此外，負責現金運送服務公司 Armaguard，數百名員工計劃在聖誕節前兩天，即周三罷工 24 小時，令外界對現金供應可能受阻的憂慮加劇。
-
-代表 Armaguard 員工的運輸工人工會 (Transport Workers' Union, TWU) 表示，公司負責運送全澳約九成現金。工會指出，如果公司能夠由今天起，實施原定於今年 7 月生效、但一直延遲的加薪安排，罷工不會進行。
-
-蒙納殊大學 (Monash University) 網絡安全學教授菲爾 (Nigel Phair) 接受 SBS 新聞訪問時表示，必須區分兩種情況：存款真正遺失，以及暫時無法提取或使用存款。
-
-菲爾以 NAB 受網絡攻擊為例，即使銀行服務受干擾，不代表客戶存款受影響。
-
-不過他表示，澳洲民眾日漸依賴電子銀行服務，電子支付服務中斷逐漸成為新常態，即使短暫的服務故障，也可能對消費者及商戶造成重大影響。
-
-澳洲儲備銀行今年 4 月公布研究顯示，2025 年消費者支付調查中，四份之三受訪者表示平日會隨身攜帶現金，而有攜帶現金人士，持有金額中位數約為 65 元。
-
-另外約五份之二受訪者表示，在其他地方存放現金，通常作緊急用途。
-
-財務顧問公司 Rask Advice 理財顧問米切爾 (Gemma Mitchell) 表示，即使沒有近期的網絡攻擊事件，澳洲民眾一直都有預留現金。她指出，天災、停電及科技故障，可能影響民眾購買日常必需品的能力。
-
-米切爾指，自己會預留足夠應付一星期食品、汽油及藥物開支的現金。估計對大部份澳洲家庭而言，金額約為 200 至 500 元。
-
-但她提醒，這樣除了會失去原本可以透過儲蓄戶口賺取的利息，將大量現金存放家中，亦涉及財務及保安風險，如家中可能遭爆竊、發生火災等。
-
-投資者常用的分散風險原則，亦適用於日常銀行服務。可以包括在兩間不同金融機構開設戶口，或夫婦分別使用不同銀行。
-
-科學、科技及數碼經濟助理部長查爾頓 (Andrew Charlton) 接受七號台節目訪問時表示，隨著越來越多企業及政府部門成為黑客攻擊目標，澳洲銀行已具備足夠能力，應對日益複雜的網絡安全威脅。
-
-澳洲審慎監管局 (APRA) 多年來一直與銀行合作，加強網絡安全防禦能力。呼籲澳洲民眾採取簡單措施保障網絡安全，包括使用高強度密碼、定期安裝軟件更新，以及啟用多重身份驗證。
-
-查爾頓向民眾保證，目前澳洲經濟體系內流通的現金超過 1,100 億元，供應充足。
-
-他表示政府已採取措施，確保澳洲人能夠繼續取得及使用實體貨幣，包括規定大部份超級市場及油站必須接受現金付款。
-
-政府亦已建立法律框架，支持現金分發；並取得主要銀行承諾，維持偏遠地區銀行服務；並擴大澳洲郵政 (Australia Post) 銀行服務。
-
-如果銀行倒閉，澳洲民眾可透過聯邦政府財務索賠計劃 (Financial Claims Scheme, FCS)，獲得一定程度的存款保障。
-
-財務索賠計劃發言人向 SBS 新聞表示，計劃於 2008 年全球金融危機期間成立，保障每名用戶在每間獲授權接受存款的金融機構 (Authorised Deposit-taking Institution, ADI）合資格存款，最高金額為 25 萬元。
-
-受保障機構，包括在澳洲註冊銀行、信用合作社 (Credit Unions) 及房屋互助社。一旦財務索賠計劃啟動，目標是在七日內向存戶退還存款。
-
-單純發生網絡攻擊或銀行服務暫時中斷，不會觸發計劃啟動。這項計劃目的，是在金融機構倒閉時保障用戶。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
 
 ---
@@ -451,6 +461,76 @@ Share this with family and friends
 瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
 
 SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SB 中文。
+
+
+---
+### 聖誕假期現金供應或受干擾 專家籲民眾預留現金
+
+*2026-12-21 16:02｜Mikele Syron*
+
+澳洲近日多間企業受網絡攻擊事件，導致服務中斷，加上現金運送公司醞釀罷工，專家建議民眾預留一定數量實體現金。
+
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/48/96/1aaef1244ab889aa5424fecfec27/gettyimages-827446462.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>A stack of Australian one-dollar coins sits on an assortment of Australian banknotes.</em></p>
+
+聖誕假期現金供應或受干擾，專家籲民眾預留現金。 Source: Getty / Bloomberg
+
+Published 21 December 2026 4:02 pm
+
+Updated 2 days ago, 5:27 pm
+
+聖誕節向來是現金需求高峰期，今年實體現金供應可能受干擾。
+
+近期多間澳洲大型企業接連遭受網絡攻擊，引起外界關注。澳洲國民銀行 (NAB) 上星期受到網絡攻擊影響，一度無法使用網上及手機銀行服務。銀行表示，沒有證據顯示客戶戶口或個人資料遭入侵。
+
+此外，負責現金運送服務公司 Armaguard，數百名員工計劃在聖誕節前兩天，即周三罷工 24 小時，令外界對現金供應可能受阻的憂慮加劇。
+
+代表 Armaguard 員工的運輸工人工會 (Transport Workers' Union, TWU) 表示，公司負責運送全澳約九成現金。工會指出，如果公司能夠由今天起，實施原定於今年 7 月生效、但一直延遲的加薪安排，罷工不會進行。
+
+蒙納殊大學 (Monash University) 網絡安全學教授菲爾 (Nigel Phair) 接受 SBS 新聞訪問時表示，必須區分兩種情況：存款真正遺失，以及暫時無法提取或使用存款。
+
+菲爾以 NAB 受網絡攻擊為例，即使銀行服務受干擾，不代表客戶存款受影響。
+
+不過他表示，澳洲民眾日漸依賴電子銀行服務，電子支付服務中斷逐漸成為新常態，即使短暫的服務故障，也可能對消費者及商戶造成重大影響。
+
+澳洲儲備銀行今年 4 月公布研究顯示，2025 年消費者支付調查中，四份之三受訪者表示平日會隨身攜帶現金，而有攜帶現金人士，持有金額中位數約為 65 元。
+
+另外約五份之二受訪者表示，在其他地方存放現金，通常作緊急用途。
+
+財務顧問公司 Rask Advice 理財顧問米切爾 (Gemma Mitchell) 表示，即使沒有近期的網絡攻擊事件，澳洲民眾一直都有預留現金。她指出，天災、停電及科技故障，可能影響民眾購買日常必需品的能力。
+
+米切爾指，自己會預留足夠應付一星期食品、汽油及藥物開支的現金。估計對大部份澳洲家庭而言，金額約為 200 至 500 元。
+
+但她提醒，這樣除了會失去原本可以透過儲蓄戶口賺取的利息，將大量現金存放家中，亦涉及財務及保安風險，如家中可能遭爆竊、發生火災等。
+
+投資者常用的分散風險原則，亦適用於日常銀行服務。可以包括在兩間不同金融機構開設戶口，或夫婦分別使用不同銀行。
+
+科學、科技及數碼經濟助理部長查爾頓 (Andrew Charlton) 接受七號台節目訪問時表示，隨著越來越多企業及政府部門成為黑客攻擊目標，澳洲銀行已具備足夠能力，應對日益複雜的網絡安全威脅。
+
+澳洲審慎監管局 (APRA) 多年來一直與銀行合作，加強網絡安全防禦能力。呼籲澳洲民眾採取簡單措施保障網絡安全，包括使用高強度密碼、定期安裝軟件更新，以及啟用多重身份驗證。
+
+查爾頓向民眾保證，目前澳洲經濟體系內流通的現金超過 1,100 億元，供應充足。
+
+他表示政府已採取措施，確保澳洲人能夠繼續取得及使用實體貨幣，包括規定大部份超級市場及油站必須接受現金付款。
+
+政府亦已建立法律框架，支持現金分發；並取得主要銀行承諾，維持偏遠地區銀行服務；並擴大澳洲郵政 (Australia Post) 銀行服務。
+
+如果銀行倒閉，澳洲民眾可透過聯邦政府財務索賠計劃 (Financial Claims Scheme, FCS)，獲得一定程度的存款保障。
+
+財務索賠計劃發言人向 SBS 新聞表示，計劃於 2008 年全球金融危機期間成立，保障每名用戶在每間獲授權接受存款的金融機構 (Authorised Deposit-taking Institution, ADI）合資格存款，最高金額為 25 萬元。
+
+受保障機構，包括在澳洲註冊銀行、信用合作社 (Credit Unions) 及房屋互助社。一旦財務索賠計劃啟動，目標是在七日內向存戶退還存款。
+
+單純發生網絡攻擊或銀行服務暫時中斷，不會觸發計劃啟動。這項計劃目的，是在金融機構倒閉時保障用戶。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+Share this with family and friends
+
+瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
+
+SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
 
 ---
@@ -620,7 +700,7 @@ SBS新闻回顾了过去一年影响澳大利亚政治格局的重大事件。 S
 
 Published 23 December 2026 9:06 am
 
-Updated 49 min ago, 9:13 am
+Updated 2 hrs ago, 9:13 am
 
 2026年，澳大利亚联邦政坛经历了悲剧冲击、一国党（One Nation）崛起，以及围绕移民、生活成本和住房问题展开的熟悉争论。
 
@@ -783,58 +863,6 @@ Updated 49 min ago, 9:13 am
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 Share this with family and friends
-
-
----
-### 「蜘蛛俠」男童失蹤12年 死因調查相信已死亡
-
-*2026-12-21 15:57｜Josie Harvey*
-
-失蹤男童威廉泰瑞爾 (William Tyrrell) 相信已死亡，無人在案件中被控。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fnews%2Fpublic%2Fwilliam_tyrrell.jpg&q=75"></div><p align="center"><em>A young boy in a spiderman suit plays on the floor</em></p>
-
-此案對社區產生深遠影響，男童「蜘蛛俠」形像在澳洲廣為人知。 Source: AAP
-
-Published 21 December 2026 3:57 pm
-
-事發 2014 年 9 月 12 日，當時 3 歲男童身穿蜘蛛俠服裝，在新州中北岸 Kendall 祖母住所失蹤。新州警方多年來就事件展開大規模調查，涉及數百名曾被列為調查對象，但至今無人被刑事起訴。
-
-死因研訊自 2019 年 3 月起進行，因新冠疫情延誤。調查結果原定於 2021 年公布，由於警方調查一種新的說法，即男童是在家中意外從陽台墮下身亡，而寄養母親將遺體匿藏。這位法律規定不得公開身份的寄養母親，一直否認，未有被起訴。
-
-失蹤案發生 12 年多後，主持調查的新州副死因官格雷厄姆 (Harriet Grahame) 今日 (12 月 21 日) 發表報告，相信男童已死亡。
-
-她表示沒有任何證據，可以得知男童失蹤時候發生的事情。「這讓我感到非常沮喪和遺憾，我知道參與此案的其他人也有同樣感受。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fdrupal%2Fnews%2Fpublic%2Fimages%2F1%2F7%2F17Apr_WilliamTyrrell_800x600.jpg&q=75"></div><p align="center"><em>William Tyrrell sitting in a wicker-back chair with chrome frame and smiling for the camera</em></p>
-
-沒有任何證據可以得知男童失蹤時發生的事。 Credit: NSW Police
-
-格雷厄姆表示，調查主要集中在三個問題：「他失蹤情況是怎樣？失蹤能否由最親近人士或其他任何已知人士解釋？目前發現哪些證據可以解釋他的遭遇？」
-
-她說她作出「開放式調查結果」，意味著沒有足夠證據確定威廉的死因。但根據「可能性權衡」認定他的失蹤與人為因素有關。「換言之，我不接受他只是走失的說法。」
-
-她感謝男童親生家庭和寄養家庭，參與這場「艱難」的調查程序。「12 年過去，我知道兩個家庭都會感到失望，因漫長調查無法提供他們想要的答案。」
-
-她承認此案對社區產生深遠影響，男童「蜘蛛俠」形像在澳洲廣為人知。「他的失蹤至今仍是一個謎。許多從未見過他的人對此感到不安和震驚。」
-
-儘管進行廣泛的調查，當局仍無法確定男童的死亡地點、死因或死亡情況，也無法把失蹤與數名相關人士聯繫起來。
-
-男童姐姐 Lindsay (化名) 是最後一個見過他的人，她事發時只有 4 歲。事發當天下午和之後正式落口供時，她告訴警方，弟弟失蹤前，他們一直在屋外門廊畫畫，期間弟弟突然大叫要找爸爸回家，於是兩人一起開始找爸爸。
-
-她在 2022 年 11 歲時，再向死因官作供，內容基本一致。
-
-男童失蹤後及在 2018 年，當局進行兩次大規模搜索，但都無功而還。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
 
 ---
@@ -1374,13 +1402,65 @@ Share this with family and friends
 
 
 ---
+### 「蜘蛛俠」男童失蹤12年 死因調查相信已死亡
+
+*2026-12-21 15:57｜Josie Harvey*
+
+失蹤男童威廉泰瑞爾 (William Tyrrell) 相信已死亡，無人在案件中被控。
+
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/drupal/news/public/william_tyrrell.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>A young boy in a spiderman suit plays on the floor</em></p>
+
+此案對社區產生深遠影響，男童「蜘蛛俠」形像在澳洲廣為人知。 Source: AAP
+
+Published 21 December 2026 3:57 pm
+
+事發 2014 年 9 月 12 日，當時 3 歲男童身穿蜘蛛俠服裝，在新州中北岸 Kendall 祖母住所失蹤。新州警方多年來就事件展開大規模調查，涉及數百名曾被列為調查對象，但至今無人被刑事起訴。
+
+死因研訊自 2019 年 3 月起進行，因新冠疫情延誤。調查結果原定於 2021 年公布，由於警方調查一種新的說法，即男童是在家中意外從陽台墮下身亡，而寄養母親將遺體匿藏。這位法律規定不得公開身份的寄養母親，一直否認，未有被起訴。
+
+失蹤案發生 12 年多後，主持調查的新州副死因官格雷厄姆 (Harriet Grahame) 今日 (12 月 21 日) 發表報告，相信男童已死亡。
+
+她表示沒有任何證據，可以得知男童失蹤時候發生的事情。「這讓我感到非常沮喪和遺憾，我知道參與此案的其他人也有同樣感受。」
+
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/news/public/images/1/7/17Apr_WilliamTyrrell_800x600.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>William Tyrrell sitting in a wicker-back chair with chrome frame and smiling for the camera</em></p>
+
+沒有任何證據可以得知男童失蹤時發生的事。 Credit: NSW Police
+
+格雷厄姆表示，調查主要集中在三個問題：「他失蹤情況是怎樣？失蹤能否由最親近人士或其他任何已知人士解釋？目前發現哪些證據可以解釋他的遭遇？」
+
+她說她作出「開放式調查結果」，意味著沒有足夠證據確定威廉的死因。但根據「可能性權衡」認定他的失蹤與人為因素有關。「換言之，我不接受他只是走失的說法。」
+
+她感謝男童親生家庭和寄養家庭，參與這場「艱難」的調查程序。「12 年過去，我知道兩個家庭都會感到失望，因漫長調查無法提供他們想要的答案。」
+
+她承認此案對社區產生深遠影響，男童「蜘蛛俠」形像在澳洲廣為人知。「他的失蹤至今仍是一個謎。許多從未見過他的人對此感到不安和震驚。」
+
+儘管進行廣泛的調查，當局仍無法確定男童的死亡地點、死因或死亡情況，也無法把失蹤與數名相關人士聯繫起來。
+
+男童姐姐 Lindsay (化名) 是最後一個見過他的人，她事發時只有 4 歲。事發當天下午和之後正式落口供時，她告訴警方，弟弟失蹤前，他們一直在屋外門廊畫畫，期間弟弟突然大叫要找爸爸回家，於是兩人一起開始找爸爸。
+
+她在 2022 年 11 歲時，再向死因官作供，內容基本一致。
+
+男童失蹤後及在 2018 年，當局進行兩次大規模搜索，但都無功而還。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+Share this with family and friends
+
+瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
+
+SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
+
+---
 ### 【全球網絡安全危機】澳洲再有大型企業中招 多國政府及企業受波及
 
 *2026-12-13 13:03*
 
 澳洲網絡攻擊潮持續，百貨公司 David Jones 及維珍澳洲航空成為最新受影響企業。全球多個機構接連遭黑客入侵，部份國家公共服務亦受影響。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F6a%2Fc4%2F2af66cee45d29eeee4f9252a0dc5%2Fgettyimages-509285998.jpg&q=75"></div><p align="center"><em>A Virgin Australia and Qantas jet on the tarmac at an airport.</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/6a/c4/2af66cee45d29eeee4f9252a0dc5/gettyimages-509285998.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>A Virgin Australia and Qantas jet on the tarmac at an airport.</em></p>
 
 全球網絡攻擊事件接連發生，科技及安全問題預料將成為二十國集團 (G20) 峰會的焦點。 Source: Getty / Brendon Thorne
 
@@ -1456,7 +1536,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 總理艾巴尼斯今天 (12 月 12 日) 前往美國參加二十國集團峰會，預計網絡安全將成為此行與其他各國領袖討論的重點之一。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fbd%2F8b%2Ff1276e5c47638127b2f2a8d43956%2F20260918125156876100-original.jpg&q=75"></div><p align="center"><em>Emirates Gisec Global</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/bd/8b/f1276e5c47638127b2f2a8d43956/20260918125156876100-original.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Emirates Gisec Global</em></p>
 
 艾巴尼斯將會在美國首次與 OpenAI 行政總裁阿爾特曼 (Sam Altman) 進行會晤。 Source: AP / Fatima Shbair/AP Photo/Fatima Shbair
 
@@ -1512,7 +1592,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 美國司法部指控一名中國籍人士，涉嫌透過多間空殼公司，協助將受出口管制的 Nvidia 人工智能晶片非法運往中國，再次引起外界關注中國取得美國高端人工智能 AI 晶片的途徑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F00%2Fbc%2F7f9546044753b45f502e32d1764e%2F20261109168639324952-original.jpg&q=75"></div><p align="center"><em>The top of a building with a logo for Nvidia</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/00/bc/7f9546044753b45f502e32d1764e/20261109168639324952-original.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>The top of a building with a logo for Nvidia</em></p>
 
 全球主要晶片設計商 Nvidia，是美國在全球人工智能競賽中維持領先地位的重要企業。 Source: AAP / Ritchie B Tongo
 
@@ -1562,7 +1642,7 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 巴基斯坦精銳部隊救出逾 1,000 名工人，一名澳洲人質與另外七人在襲擊中遇害。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fb7%2F85%2F1651f15245a79019e444f2fa99fa%2Freko-diq-041222.jpg&q=75"></div><p align="center"><em>A view of the Pakistan desert where the Reko Diq mine is situated.</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/b7/85/1651f15245a79019e444f2fa99fa/reko-diq-041222.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>A view of the Pakistan desert where the Reko Diq mine is situated.</em></p>
 
 俾路支叛亂分子伏擊巴里克礦場的外籍工人後，澳洲官員正尋求了解事件詳情。 Credit: Barrick Mining Corporation
 
@@ -1640,7 +1720,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 美國傳奇投資者、「股神」巴菲特 (Warren Buffett) 逝世，終年 96 歲。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F25%2Fa4%2F6712c1a24c149e6f860c6dc12cce%2F20261202189026617984-original.jpg&q=75"></div><p align="center"><em>Warren Buffett wearing a black suit and red tie, clasping hands together in front of the US flag.</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/25/a4/6712c1a24c149e6f860c6dc12cce/20261202189026617984-original.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Warren Buffett wearing a black suit and red tie, clasping hands together in front of the US flag.</em></p>
 
 美國投資大師巴菲特 (Warren Buffett) 被譽為股神。 Source: AP / Andrew Harnik
 
@@ -1680,7 +1760,7 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 財長查默斯承認，澳洲經濟正處於嚴峻時刻，可能在好轉前，進一步轉差。澳洲家庭未來一段時間將面對更大經濟壓力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F04%2Fa4%2Fbfa41cb64239a13a8f56f623f6cb%2Fgfx-251126-economic-pain-lead-image.png&q=75"></div><p align="center"><em>A composite image showing Treasurer Jim Chalmers amongst bills, groceries, and rising graphs.</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/04/a4/bfa41cb64239a13a8f56f623f6cb/gfx-251126-economic-pain-lead-image.png?w=800&ssl=1&quality=75"></div><p align="center"><em>A composite image showing Treasurer Jim Chalmers amongst bills, groceries, and rising graphs.</em></p>
 
 財長查默斯 (Jim Chalmers) 警告，全球及本地多項因素影響下，踏入 2027 年，全澳失業率和通脹率仍會維持高企，經濟增長則會放緩。 Source: AAP, Getty / AdobeStock / agrus / Rawf8 / Ioana / creativestock / Mick Tsikas / NurPhoto
 
@@ -1776,7 +1856,7 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 聯邦政府於日前公布年中經濟及財政展望 (MYEFO) 報告，財政部文件確認政府早前預測，淨海外移民人數將由 2025-26 年度的 29 萬人，降至本財政年度的 24.5 萬人，而在 2027-28 年度移民人數會穩定在 22.5 萬人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Ffb%2F10%2Fb7b284e348ad9ea09e74eb19a2d7%2F38f8bf64-142d-4fae-ac42-9ebd0c673a25.jpg&q=75"></div><p align="center"><em>Anthony Albanese slightly blurred as he speaks in front of a police logo. Immigration minister Tony Burke is in focus behind him.</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/fb/10/b7b284e348ad9ea09e74eb19a2d7/38f8bf64-142d-4fae-ac42-9ebd0c673a25.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Anthony Albanese slightly blurred as he speaks in front of a police logo. Immigration minister Tony Burke is in focus behind him.</em></p>
 
 《年中經濟與財政展望》(MYEFO) 報告估計，本年度實施上調的簽證申請費用，將於五年內為政府額外帶來 53 億元的收益。 Source: AAP / Hilary Wardhaugh
 
@@ -1846,7 +1926,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 中方公布對 49 個國家延長赴華免簽政策至 2028 年 12 月 31 日。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fd4%2Fbe%2Fdb393d4c4c5d81165200fce1d1fb%2F20250708177896157966-original.jpg&q=75"></div><p align="center"><em>China Visa Free</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/d4/be/db393d4c4c5d81165200fce1d1fb/20250708177896157966-original.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>China Visa Free</em></p>
 
 澳洲人自 2024 年中開始可免簽入境中國。 Source: AP / Andy Wong/AP/AAP Image
 
@@ -1880,7 +1960,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 本地旅行社 Flight Centre 表示，正對與第三方訂房供應商的網絡事故作出調查。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fd7%2F70%2F1d13f03c47aab66cb30017e3f839%2F20250826113526941460-original.jpg&q=75"></div><p align="center"><em>People walk past the glass-fronted entrance of a Flight Centre travel agency, with illuminated signage and holiday advertisements visible inside the store.</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/d7/70/1d13f03c47aab66cb30017e3f839/20250826113526941460-original.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>People walk past the glass-fronted entrance of a Flight Centre travel agency, with illuminated signage and holiday advertisements visible inside the store.</em></p>
 
 Flight Centre 是本地其中一間旅行社巨頭。 Source: AAP / Con Chronis
 
@@ -1920,7 +2000,7 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 內政部長博克 (Tony Bouke) 在業界施壓下，宣布背包客申請工作假期簽證新措施，表示自己一直願意就有關政策進行協商。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F34%2F12%2Fb643d48b4a8dad2c9dca9136c2b7%2Fburke-presser.jpg&q=75"></div><p align="center"><em>Tony Burke, wearing a grey suit, blue tie and white shirt, speaking outside a grey building. There is an Australian flag in the background.</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/34/12/b643d48b4a8dad2c9dca9136c2b7/burke-presser.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Tony Burke, wearing a grey suit, blue tie and white shirt, speaking outside a grey building. There is an Australian flag in the background.</em></p>
 
 內政部長博克同意就原先收緊工作假期簽證作出讓步。 Source: AAP / Hilary Wardhaugh
 
@@ -1966,7 +2046,7 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 Advance Diversity Services 將舉辦新移民資訊講座。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fyourlanguage%2Fpublic%2Fpodcast_images%2Faged_pension.jpg&q=75"></div><p align="center"><em>Aged Pension</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/drupal/yourlanguage/public/podcast_images/aged_pension.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Aged Pension</em></p>
 
 講座將介紹申領養老金的手續、等待期、收入和資產測試、養老金金額是多少等。 Source: AAP
 
@@ -1992,7 +2072,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 *2026-11-04 17:00*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F78%2F58%2Fea8451144c07b9329785ffd91d8b%2Fwhatsapp-image-2026-10-10-at-9-59-07-pm.jpeg&q=75"></div><p align="center"><em>WhatsApp Image 2026-10-10 at 9.59.07 PM.jpeg</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/78/58/ea8451144c07b9329785ffd91d8b/whatsapp-image-2026-10-10-at-9-59-07-pm.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>WhatsApp Image 2026-10-10 at 9.59.07 PM.jpeg</em></p>
 
 刹境端毫 - 周曉瑩書法藝術展將於 11 月 14 日至 23 日在雪梨中華文化中心展出。 Credit: Celine Zhou
 
@@ -2002,7 +2082,7 @@ Published 4 November 2026 5:00 pm
 
 開幕日期： 11 月 14 日星期六上午 11 時 展覽地址： 雪梨中華文化中心 Chatswood Chinese Culture Centre GF Tower B, 799 Pacific Hwy Chatswood（Corner of Victoria Ave & Katherine St Chatswood） 展覽時間： 11 月 14 日星期六至 11 月 23 日星期一 10 AM - 1 PM; 1:30-4PM (星期日休息)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F5f%2F62%2F682f54e647f09eccb7ff4d8b50d2%2F%25E6%259B%25B8%25E6%25B3%2595-2026-11-04-16-22-19.jpg&q=75"></div><p align="center"><em>書法 2026-11-04_16-22-19.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/5f/62/682f54e647f09eccb7ff4d8b50d2/%E6%9B%B8%E6%B3%95-2026-11-04-16-22-19.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>書法 2026-11-04_16-22-19.jpg</em></p>
 
 Credit: Celine Zhou
 
@@ -2012,7 +2092,7 @@ Credit: Celine Zhou
 
 今次書法展是她過去十餘年習書讀法的心得總結：「書法不僅是一門藝術，更是一種修持之道。是一種憑藉書法爲載體的安心之道」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fbe%2F94%2F2f7be4d94f87b19fdc8addf927f5%2F%25E4%25BD%259C%25E8%2580%2585-2026-11-04-16-20-09.jpg&q=75"></div><p align="center"><em>作者 2026-11-04_16-20-09.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/be/94/2f7be4d94f87b19fdc8addf927f5/%E4%BD%9C%E8%80%85-2026-11-04-16-20-09.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>作者 2026-11-04_16-20-09.jpg</em></p>
 
 Credit: Celine Zhou
 
@@ -2036,7 +2116,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Get the latest Australian news and information in 65 languages
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fed%2Fec%2Fc336addd4d5f8357d46de9fe9213%2Fwhatsapp-image-2026-10-12-at-7-34-09-pm.jpeg&q=75"></div><p align="center"><em>WhatsApp Image 2026-10-12 at 7.34.09 PM.jpeg</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/ed/ec/c336addd4d5f8357d46de9fe9213/whatsapp-image-2026-10-12-at-7-34-09-pm.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>WhatsApp Image 2026-10-12 at 7.34.09 PM.jpeg</em></p>
 
 維省新生會每年會舉辦一次【防患於未然 . 慢性疾病資訊日】活動。 Credit: Chinese Cancer and Chronic Illness Society of Victoria (CCCIS)
 
@@ -2050,7 +2130,7 @@ Presented by Aaron Wan
 
 參與者可以在本年的活動認識常見的慢性疾病，聆聽專業講者分享，費用全免。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F44%2F65%2Fd7756e7240a192a960d51cc0bd6d%2Ffinal-cccis-2026-chronic-illnesses-awareness-day-poster.jpg&q=75"></div><p align="center"><em>final CCCIS 2026 Chronic Illnesses Awareness Day Poster.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/44/65/d7756e7240a192a960d51cc0bd6d/final-cccis-2026-chronic-illnesses-awareness-day-poster.jpg?w=800&ssl=1&quality=55"></div><p align="center"><em>final CCCIS 2026 Chronic Illnesses Awareness Day Poster.jpg</em></p>
 
 【防患於未然 慢性疾病資訊日 2026】海報。 Credit: Chinese Cancer and Chronic Illness Society of Victoria (CCCIS)
 
@@ -2060,7 +2140,7 @@ Presented by Aaron Wan
 
 講者包括: Dr. (Larry) Hin Lai 黎獻醫生 — 胃癌知多啲 Dr. (William) Ka Wah Lee李家驊醫生 — 常見的甲狀腺問題
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F15%2F97%2F250f8f7644339f2cffea6c6d03d8%2Fwhatsapp-image-2026-10-12-at-7-40-40-pm.jpeg&q=75"></div><p align="center"><em>WhatsApp Image 2026-10-12 at 7.40.40 PM.jpeg</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/15/97/250f8f7644339f2cffea6c6d03d8/whatsapp-image-2026-10-12-at-7-40-40-pm.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>WhatsApp Image 2026-10-12 at 7.40.40 PM.jpeg</em></p>
 
 【防患於未然 . 慢性疾病資訊日】獲不少市民捧場。 Credit: Chinese Cancer and Chronic Illness Society of Victoria (CCCIS)
 
@@ -2088,7 +2168,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 新州當局向一名美容師發出公開警告，禁止提供任何美容治療及操作，指顧客或有感染愛滋病毒、乙型肝炎及丙型肝炎的風險。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fyourlanguage%2Fpublic%2Fpodcast_images%2Fcosmetic_surgery_cosmetic_surgery_._can_be_risky_business_aap.jpg&q=75"></div><p align="center"><em>Cosmetic surgery</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/drupal/yourlanguage/public/podcast_images/cosmetic_surgery_cosmetic_surgery_._can_be_risky_business_aap.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Cosmetic surgery</em></p>
 
 當局就一名美容師無牌執業發出公開警告。 Source: AAP
 
@@ -2144,7 +2224,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 更生會 (CanRevive) 將舉辦多項活動，支援華裔癌症患者及家人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fyourlanguage%2Fpublic%2Fpodcast_images%2Fcancer_1_0.jpg&q=75"></div><p align="center"><em>Cancer death</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/drupal/yourlanguage/public/podcast_images/cancer_1_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Cancer death</em></p>
 
 更生會舉行「面對癌症」資訊講座。 Credit: Tech Explorist
 
@@ -2158,7 +2238,7 @@ Nelune 綜合癌症中心不但提供講座場地，更安排該中心內的多�
 
 以上活動費用全免，並備有茶點招待; 現場提供普通話/廣東話傳譯服務。參加者必須預先報名及登記，報名及查詢：
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fbd%2Fda%2F37b817c8489e9b2874eec30fce28%2Fc-20261007-living-with-cancer-nelune-2026-poster.png&q=35"></div><p align="center"><em>C-20261007 Living with Cancer Nelune 2026 poster.png</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/bd/da/37b817c8489e9b2874eec30fce28/c-20261007-living-with-cancer-nelune-2026-poster.png?w=800&ssl=1&quality=30"></div><p align="center"><em>C-20261007 Living with Cancer Nelune 2026 poster.png</em></p>
 
 更生會雪梨總會將於10月6日（星期二） 舉辦「肺癌支援小組——同行不孤單：春日綠道同行」，邀請肺癌患者、照顧者及家人走出戶外，一起享受悉尼春日的陽光與自然景色。
 
@@ -2170,7 +2250,7 @@ Nelune 綜合癌症中心不但提供講座場地，更安排該中心內的多�
 
 活動最後將安排野餐聚會，讓大家享受春日悠閒時光。野餐後，參加者可以選擇乘坐輕軌返回中央火車站，或由組員陪同繼續沿綠道步行，按自己的體力及需要參與。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F06%2Feb%2F33cf6eb94dc8a276945bdbebe92d%2Fc-20261006-lung-support-group-outing-06-oct.png&q=40"></div><p align="center"><em>C-20261006 Lung Support Group Outing 06 Oct.png</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/06/eb/33cf6eb94dc8a276945bdbebe92d/c-20261006-lung-support-group-outing-06-oct.png?w=800&ssl=1&quality=35"></div><p align="center"><em>C-20261006 Lung Support Group Outing 06 Oct.png</em></p>
 
 更生會誠意邀請肺癌患者、照顧者及家人參加，一起走出戶外，呼吸新鮮空氣，在春日陽光下放鬆身心。有時候，康復之路不一定是一個人走；有人同行、有人聆聽、有人分享，每一步都可以多一份支持與希望。
 
@@ -2180,7 +2260,7 @@ Nelune 綜合癌症中心不但提供講座場地，更安排該中心內的多�
 
 活動歡迎確診癌症兩年內的患者、照顧者及家人參加，費用全免。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2F86%2F52%2F6d8ce0f34f6ea7ce28736ec651f9%2Fsouthern-sydney-living-with-cancer-program-2026.jpg&q=30"></div><p align="center"><em>Southern Sydney - Living with Cancer Program 2026.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/86/52/6d8ce0f34f6ea7ce28736ec651f9/southern-sydney-living-with-cancer-program-2026.jpg?w=800&ssl=1&quality=30"></div><p align="center"><em>Southern Sydney - Living with Cancer Program 2026.jpg</em></p>
 
 參加者必須預先報名，名額有限，額滿即止。如欲了解更多活動詳情，歡迎聯絡更生會南雪梨服務中心。
 
@@ -2204,7 +2284,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 雪梨南區將舉辦移民資訊日，多個政府部門和社區服務機構參與。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fb1%2F11%2F37740a4141ccb64ad75dc7a808b1%2Ftc-podcast-thumbnail-sbs-logo-1.png&q=75"></div><p align="center"><em>TC Podcast thumbnail sbs logo (1).png</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/b1/11/37740a4141ccb64ad75dc7a808b1/tc-podcast-thumbnail-sbs-logo-1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>TC Podcast thumbnail sbs logo (1).png</em></p>
 
 2026 移民資訊日將於 10 月 7 日在 Rockdale 舉行。 Credit: Bayside Council
 
@@ -2234,7 +2314,7 @@ SBS 中文堅守 《SBS 行為守則》及《SBS 編採指引》 ，以繁體中
 
 Advance Diversity Services 舉辦入籍須知專題講座，協助新移民了解如何申請成為澳洲公民。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fyourlanguage%2Fpublic%2Fpodcast_images%2Faustralian_citizenship_0.jpg&q=75"></div><p align="center"><em>Australian citizenship</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/drupal/yourlanguage/public/podcast_images/australian_citizenship_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Australian citizenship</em></p>
 
 雪梨南區 Advance Diversity Service 舉辦免費「入籍須知」講座。 Source: AAP
 
@@ -2274,7 +2354,7 @@ SBS 中文堅守 《SBS 行為守則》及《SBS 編採指引》 ，以繁體中
 
 2026年天恩繽紛同樂日邀請雪梨華人一同品嚐美食、享受音樂、參與精彩活動，並結識更多新朋友。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fa5%2Fd4%2F80d32cdc43cb99fd438bee381ee3%2Fimage001.jpg&q=35"></div><p align="center"><em>image001.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/a5/d4/80d32cdc43cb99fd438bee381ee3/image001.jpg?w=800&ssl=1&quality=30"></div><p align="center"><em>image001.jpg</em></p>
 
 Published 1 September 2026 12:36 pm
 
@@ -2282,7 +2362,7 @@ Published 1 September 2026 12:36 pm
 
 🍢 美食雲集 ｜特色小吃攤位齊聚一堂，各式美味讓您大飽口福！ 🎈 兒童活動 ｜有趣的兒童活動，讓小朋友盡情放電，大人也能輕鬆投入歡樂時光。 🎶 音樂表演 ｜精彩音樂演出輪番登場，在輕鬆愉快的氛圍中與大家同樂。 🚐 神秘車輛限時打卡 ｜神秘車輛登場，記得帶上手機，限時打卡。 🤝 社區服務攤位 ｜了解各類社區資源及實用資訊，包括：新州消防廳、華人服務社、康恩關懷中心、NDIS服務。 ☕ 新朋友專享免費咖啡 ｜首次到訪天恩華人長老會的朋友，可免費獲贈香濃咖啡一杯！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fassets.sbs.com.au%2Fa5%2Fd4%2F80d32cdc43cb99fd438bee381ee3%2Fimage001.jpg&q=40"></div>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/a5/d4/80d32cdc43cb99fd438bee381ee3/image001.jpg?w=800&ssl=1&quality=30"></div>
 
 📅 日期： 2026年9月5日（星期六） ⏰時間 ：上午10點半至下午2點半 📍 地點： 天恩華人長老會 GracePoint Chinese Presbyterian Church 🏠 地址： 36–40 James Street, Lidcombe, NSW 🚆 交通： 從 Lidcombe 火車站（Railway Street 出口）步行約 10 分鐘即可到達
 
@@ -2306,7 +2386,7 @@ SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中
 
 《夏日特别系列之日常时刻》是我们推出的学英语夏季系列节目，包含一系列轻松有趣、引人入胜的内容，帮助您在这个假期享受用英语交流的乐趣。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fb6%2F86%2F5c40e8204796b7f5db2e651ccdf0%2Fgettyimages-1331541560.jpg&q=75"></div><p align="center"><em>Chasing a good time</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/b6/86/5c40e8204796b7f5db2e651ccdf0/gettyimages-1331541560.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Chasing a good time</em></p>
 
 Two pretty women laughing while walking down the beach with a watermelon slices in their hands Credit: mihailomilovanovic/Getty Images
 

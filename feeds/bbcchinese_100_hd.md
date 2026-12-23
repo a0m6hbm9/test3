@@ -148,6 +148,8 @@ BBC事實查核（BBC Verify）分析英國海事貿易行動辦公室（UK Mari
 
 風險情報公司「軌道風險情報」（Orbital Risk Intelligence）行政總裁馬丁·凱利（Martin Kelly）表示，這個港口已成為船對船轉運的重要「樞紐」。油輪在美軍護送下通過霍爾木茲海峽後，會在這裏將原油轉運至其他船隻出口。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F700d%2Flive%2Fb11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>OpenAI 標誌在藍色背景上</em></p>
+
 這些「穿梭」船隻沿着靠近阿曼海岸的航線通過海峽。伊朗則堅持船隻應採取另一條更靠近伊朗海岸的航線。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2c28%2Flive%2F97c969c0-fe0f-11f1-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>衛星圖片顯示，12月13日，數十艘船隻分散在阿拉伯聯合酋長國（阿聯酋）富查伊拉對開的阿曼灣海域。多艘船隻以白色圓圈標示，其中一組由三艘船隻組成的船隊在局部放大圖中顯示，以說明船對船轉運的情況。圖片左側可見富查伊拉的海岸線及港口設施，另有一幅小型附圖顯示富查伊拉位於霍爾木茲海峽附近、與伊朗隔海相望的位置。資料來源：哥白尼哨兵2號衛星（Copernicus Sentinel-2）</em></p>
@@ -309,6 +311,8 @@ Kpler 原油分析主管霍馬雲·法拉克沙希（Homayoun Falakshahi）表�
 住在溫徹斯特（Winchester）附近的米切爾補充說：「有太多聚會是別人期望你出席的，而這些場合可能真的令人卻步。」
 
 與此同時，我們的日常作息往往被打亂，也容易受到誘惑，比平時吃得更多、喝得更多、花得更多。那麼，我們可以怎樣應對？
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F700d%2Flive%2Fb11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>OpenAI 標誌在藍色背景上</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ptk56q.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 觀看：聖誕節期間感到社交焦慮？你並不孤單（英文影片）</em></p>
 
@@ -840,6 +844,8 @@ MERS與新冠病毒病（COVID-19）和「嚴重急性呼吸綜合症」（SARS�
 
 至於80多歲的女患者則是在11月17日因發燒、咳嗽等症狀住院，她目前情況已有好轉，但仍然留醫。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F700d%2Flive%2Fb11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>OpenAI 標誌在藍色背景上</em></p>
+
 另一名70多歲的女患者11月19日因發燒和咳嗽症狀住院，27日病情惡化，12月2日因多重器官衰竭不治去世。檢測顯示其病毒與2025年12月從哈薩克駱駝中發現的 MERS 病毒序列具有99.87%的遺傳相似性。
 
 世衛通報指出，三名患者均有基礎慢性疾病，其中兩名女患者由同一家醫院收治，但處於不同樓層。世衛與烏魯木齊市的通報均未提及三名患者具體由哪家醫院收治，但說明了各病例密切接觸者的監測情況。
@@ -1195,6 +1201,8 @@ Nvidia（輝達／英偉達）行政總裁捲入醜聞，競爭對手晶片製�
 Nvidia 的芯片運算能力極為強大，但耗電量也極高。這些芯片對訓練大型語言模型至關重要，而這些模型使 Gemini、Claude 或 ChatGPT 等生成式人工智能得以運作。
 
 利用這些人工智能處理商業、科學問題，甚至規劃旅行行程，稱為「推論」（inference）。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F700d%2Flive%2Fb11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>OpenAI 標誌在藍色背景上</em></p>
 
 這也包括「代理式人工智能」（agentic AI），它能處理更複雜的任務，例如客戶支援或財務分析。
 

@@ -1,3 +1,85 @@
+### Trump says Red Cross HQ to be sold to his foundation
+
+*2026-12-23 07:43*
+
+added by RTHK
+
+Trump says Red Cross HQ to be sold to his foundation
+
+2026-12-23 HKT 07:43
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882535_1_20261223074344.jpg?w=1200&ssl=1&quality=75"></div>
+
+Democrats have vowed to probe the proposed sale, calling it "blatant corrupt self-dealing". Photo: Reuters
+
+US President Donald Trump announced on Tuesday that his administration had agreed to sell the historic Washington headquarters of the American Red Cross for US$25 million to the non-profit foundation he has set up to build a post-presidential library, a fraction of its assessed value. In a proposal that appeared to have little precedent, Trump said he intended to make the property a "badly needed" extension of the nearby White House complex. The American Red Cross said it was not consulted and was urgently seeking a meeting with the Trump administration, while Democratic lawmakers, who are set to control both chambers of Congress in January, asserted a sale would be illegal under federal law and would likely face legal challenges in court. Congress granted the non-profit humanitarian organisation a permanent headquarters in 1913 at the site across the street from the White House, saying it would serve as a national monument to the women who nursed wounded soldiers in the US Civil War. The US$25 million sale agreement was first confirmed on Monday by the General Services Administration, which manages federal property, and covers an entire city block near the White House that includes the imposing Red Cross headquarters, fronted with white marble and Corinthian columns, a classical architectural style long favoured by Trump. The sale price is less than a quarter of the property's assessed value, according to property tax records. "The Red Cross Building needs a lot of work, and is very expensive for the GSA to operate, especially since there is ZERO rental income produced," Trump, who found fame as a New York real-estate developer before becoming president, said in a statement on social media. "In that sense, it is considered a very big burden on our Government and American Taxpayers." Trump later told the Wall Street Journal in an interview that he planned to use the building as an office-conference space and that he intended to donate it back to the federal government when he left office in 2029. He said he would meet Red Cross leaders on Saturday to discuss the plan. The Donald J Trump Presidential Library Foundation is a non-profit organisation registered last year in Florida and is led by Trump's son Eric Trump. The foundation did not respond to a phone call or email seeking comment. GSA spokesperson Michael Tammero said in a statement that the agency had received an "unsolicited offer" and had entered into a purchase and sale agreement for the building. The Washington Post, which first reported the deal on Monday, said the sale was due to close in 90 days. "This is illegal and outrageous," Democratic Senator Chuck Schumer, who will become Senate majority leader in January, said in a statement promising an investigation. "This is blatantly corrupt self-dealing in plain sight." The District of Columbia assesses the property at US$111.8 million for 2027, property tax records show, with the land valued at US$78.5 million and the buildings at US$33.3 million, although such assessments are often lower than a property's actual value if sold on the market. The Trump White House has faced consistent allegations of self-dealing, accusations the administration has denied but which have nonetheless hurt the president's approval ratings and drawn criticism from Democrats and Republicans alike. The Trump family, for instance, has invested in cryptocurrency assets, while the administration has largely dismantled the enforcement infrastructure overseeing that industry. During the G20 summit in South Florida last week, delegations paid for lodging in Trump's own properties. Cliff Holtz, president and CEO of the American Red Cross, called the news "terribly disappointing as we've not yet been able to have conversations with anyone in the GSA or White House about it, nor were we consulted about how this would impact our mission." In his statement, he said the Red Cross saw "no legal basis through which the buildings can be sold by the GSA." Tammero, the GSA spokesperson, said in his statement that the sale agreement "retained the pre-existing 1913 statute that preserves the facility as the permanent headquarters of the American Red Cross, and leaves in force all historic protections associated with this property." In the 1913 law, Congress financed the construction of the main building at the Red Cross complex, saying the site should serve as the "permanent headquarters" of the relief organisation. Its federal charter says the US government "shall retain ownership" of the complex. George Washington University law professor Jessica Tillipman said a sale by GSA would conflict with these provisions and she expected any deal to face legal challenges. "There is thin legal justification for the authority to dispose of the property, without competition, at a value that is a fraction of what it is valued to be worth, with the president's own foundation, involving his own family members," Tillipman said. (Reuters)
+
+Edited by Cecil Wong
+
+
+---
+### At least 23 dead in Peru mudslide linked to El Nino
+
+*2026-12-23 07:34*
+
+added by RTHK
+
+At least 23 dead in Peru mudslide linked to El Nino
+
+2026-12-23 HKT 07:34
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882533_1_20261223073431.jpg?w=1200&ssl=1&quality=75"></div>
+
+A police officer inspects an interprovincial bus swept away by a mudslide in San Gaban, Peru. Photo: handout via AFP
+
+At least 23 people have died in a mudslide that swept away several vehicles on a road through the Peruvian Andes, the second such disaster in the country in five days, the government said on Tuesday. The most recent mudslide occurred in the town of San Gaban in the Puno region on Monday night, following heavy rains that authorities have linked to the El Nino ocean warming phenomenon. Local media broadcast footage of crushed, overturned vehicles lying in a riverbed filled with rocks and mud, while injured people, covered in mud, received care at a nearby health centre. "23 people have lost their lives," said Marco Vinelli, head of the National Commission for El Nino Risk Management, during a press conference, adding that rescuers were searching for survivors. Five of the dead are children, Transport Minister Angello Tangherlini said, adding that 120 people were injured. Tangherlini told state-run TV Peru that the mudslide was "huge" and that heavy rain falling in San Gaban, in the foothills of the Andes, was hindering rescue efforts. The disaster comes five days after a landslide buried dozens of homes on a hillside in the central city of Huancavelica, killing 25 people. Authorities did not specifically link that landslide to El Nino. In the most recent incident, a torrent of rocks and debris engulfed several vehicles travelling on a highway and swept them into a river, the government said. According to local media, more than 200 metres of the highway connecting Peru and Brazil collapsed. Traffic on the road was suspended, the transport ministry confirmed. According to the National Institute of Civil Defense, two buses carrying dozens of passengers were among the vehicles hit by the landslide. Antonio Escobar, mayor of San Gaban, where the disaster occurred, told the Andina news agency that some survivors escaped by smashing the bus windows. Others were swept away by the river's current. Parts of Peru are experiencing the usual rainy season, which runs from November to April. But others, including the arid northern coast, have been battered by the most intense El Nino on record, which has caused deadly floods. The National Service of Meteorology and Hydrology has issued an alert for moderate to heavy rainfall in the central and southern highlands until Wednesday. In neighbouring Bolivia, 35 miners were trapped in a gold mine north of La Paz following deadly flash floods also linked to El Nino. Deputy Minister of Civil Defense Roberto Rivero said that emergency workers were racing to "save the lives of these 35 trapped miners" in Mapiri, about 300 kilometres from La Paz, Bolivia's political capital. Rivero added that six people had died in towns across the region as a result of the floods. (AFP)
+
+Edited by Cecil Wong
+
+
+---
+### Japan could become target over military buildup: DPRK
+
+*2026-12-23 07:22*
+
+The Democratic People's Republic of Korea has slammed Tokyo's new security strategy as a "reckless"...
+
+added by RTHK
+
+Japan could become target over military buildup: DPRK
+
+2026-12-23 HKT 07:22
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882532_1_20261223072222.jpg?w=1200&ssl=1&quality=75"></div>
+
+The DPRK warned that Japan could become a target if it persists in escalating military tensions in the region. File photo: KCNA via AFP
+
+The Democratic People's Republic of Korea has slammed Tokyo's new security strategy as a "reckless" military buildup and warned that it could make Japan a target, the country's state news agency reported on Wednesday. "As regards Japan's reckless military moves, the DPRK has already warned that it can not but inevitably set the areas, where long-range attack weapons... are deployed, as important targets of the strategic weapon systems of the DPRK," a Foreign Ministry spokesperson was quoted as saying by the KCNA news agency. The statement continued: "If Japan, a war criminal state, persists in realising anachronistic daydream and escalating military tension in the region, failing to understand the objective reality and changed situation, it will be an inevitable result that the whole archipelago would be set as a target of the DPRK." The statement comes days after Japan announced it was overhauling its national security strategy and had approved sharp increases to the defence budget due to a "strong sense of crisis". The plan aims to boost Japan's ability to fight in a prolonged conflict at a time of growing frictions in the region. Tokyo also pledged to consider acquiring nuclear-powered submarines, with a decision expected by March 2028. Japan has been beefing up defence spending and security cooperation in Asia in response to frostier ties with Beijing, as well as other countries such as the DPRK and Russia. It has also been deploying missile launchers to outer islands and easing rules on weapons exports, as Tokyo gradually sheds its traditional pacifist stance that limited the use of force purely for self-defence within its territory. Addressing Japan's new security strategy the spokesperson said: "Japan's dangerous attempt for reinvasion was clearly revealed again at a time when the impudent moves of the neo-militarist forces to turn Japan into a major military giant are causing great concern in the region." (AFP)
+
+Edited by Cecil Wong
+
+
+---
+### SpaceX's Starship lands in first 'double-catch'
+
+*2026-12-23 07:09*
+
+added by RTHK
+
+SpaceX's Starship lands in first 'double-catch'
+
+2026-12-23 HKT 07:09
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882520_1_20261223045806.jpg?w=1200&ssl=1&quality=75"></div>
+
+The enormous Starship rocket's upper stage descends towards the launch tower. Photo: AFP
+
+SpaceX completed the first full recovery of an orbital rocket on Tuesday with the landing of its Starship spacecraft in Texas a day after the rocket's booster made an identical touchdown, a breakthrough in Elon Musk's drive to cut the cost of space launches with fully reusable spacecraft. The 17-story-tall Starship orbiter plunged through Earth's atmosphere at the end of a 22-hour orbital voyage, sailed over the South Texas Gulf Coast, flipped itself upright in midair and descended under engine power until it was caught by the launch tower's giant robotic arms. Both parts of Starship – the core upper-stage orbiter and the Super Heavy booster that propels it into space – have executed similar "catch" landings in previous test flights independently, but never before sequentially in a single mission. The latest feat advances SpaceX's goal to dramatically cut the cost of launching satellites with a rocket designed to be fully reusable, bolstering the company's dominance in a launch industry where expendable and partially reusable rockets have long been the norm. "Both ship and booster are in good shape and will be reflown," a jubilant Musk said on X after the landing. "Reusability is the fundamental breakthrough needed to make life multiplanetary, as it is, for practical purposes, impossible to do so with expendable rockets." Starship already ranks as the world's most powerful rocket. Its latest test flight was a gauge of its durability and agility, as Musk envisions re-flying Starships as frequently as commercial airplanes. SpaceX managed to catch-land the Starship orbiter for the first time in November – at the end of Starship's 15th test flight – and did so with the Super Heavy on three previous occasions, the last time in March 2025. Musk sees Starship as crucial to SpaceX's broader goals to expand its Starlink satellite constellation and eventually deploy a vast network of AI data-processing satellites called Starmind. Nasa is also hoping the rocket can land astronauts on the moon by 2028. The rocket's 21-story-tall Super Heavy booster returned to its launch tower six minutes after a blastoff on Monday that had sent the 17-story-tall orbiter into space. As Starship cruised on through orbit, SpaceX ground crews worked overnight to move the Super Heavy booster off the launchpad to make way for Starship's return. Musk has described a fully reusable spacecraft from booster to capsule as the "Holy Grail of rocketry," a cost-cutting objective similarly applied to SpaceX's workhorse Falcon 9. That rocket's first stage is reusable but its second stage is discarded in the ocean after each mission. Starship's 16th test flight since beginning in 2023 was the third to also deploy a batch of operational Starlink satellites to orbit. That makes the mission both a revenue-generating endeavour for SpaceX's internet connectivity business and the latest high-stakes test for a spacecraft still under development. Musk has said he expects to achieve a pace of weekly Starship launches by the first half of 2027. SpaceX is expected to begin flying the vehicle from a new Florida launchpad as early as February. Nasa has helped fund Starship's development with roughly US$3.2 billion since selecting the rocketship in 2021 to serve as a lunar lander for its astronauts under the multibillion-dollar Artemis moon program. SpaceX has put at least US$15 billion of its own funds into the rocket's development. Nasa's goal to fly astronauts to the moon on Starship in 2028 could be delayed, analysts and industry engineers say. Starship must first demonstrate a novel process of transferring super-cooled propellant between two Starships in space and conduct uncrewed lunar landings before flying humans. Amazon founder Jeff Bezos' space venture Blue Origin, whose New Glenn rocket will rival SpaceX's launch business, is also developing a moon lander for Nasa. Its Blue Moon lander is poised to join Starship and another spacecraft, Nasa's Orion capsule, in Earth orbit next year for the Artemis III mission, a docking dress rehearsal before Nasa's planned moon landings begin with Artemis IV. (Reuters)
+
+Edited by Cecil Wong
+
+
+---
 ### Maradona doctors get jail terms of up to 10 years
 
 *2026-12-23 06:55*
@@ -889,85 +971,5 @@ Man arrested over jewellery shop knife robbery
 Police say the man was armed with a knife and took a gold chain before being subdued. File photo: RTHK
 
 A man has been arrested on suspicion of involvement in the robbery of a jewellery shop in Sham Shui Po in which a knife was used on Monday afternoon. Police were called at 2.27pm after a man in his sixties entered Kai Wui Jewellery at 71 Tai Po Road on the ground floor of Hip Fook Building. According to police, the man was armed with a knife and took a gold chain before being subdued by officers. Two employees were hurt – a man in the hand and a woman in the knee.
-
-Edited by Tony Sabine
-
-
----
-### 'Most complaints on private elderly homes over fees'
-
-*2026-12-21 16:19*
-
-added by RTHK
-
-'Most complaints on private elderly homes over fees'
-
-2026-12-21 HKT 16:19
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882325_1_20261221161958.jpg&q=75"></div>
-
-The Consumer Council recommends that private Residential Care Homes for the Elderly update their information regularly so consumers can make informed decisions. Photo: RTHK.
-
-Clement Chan speaks to Bobo Ho
-
-The Consumer Council on Monday said that most complaints regarding private Residential Care Homes for the Elderly, or RCHEs, are about fees or charges. It said the most common of these disputes concern withdrawal fees, followed by miscellaneous fees, monthly fees and pre-admission deposits. With an ageing population, there is an increasing need of RCHEs in Hong Kong, with around 69,000 elderly living in these care homes, representing four percent of the total population aged 65 or above. Seventy-five percent of Hong Kong's RCHEs are privately run and fees for accommodation vary widely, ranging from HK$8,000 to more HK$80,000 per month. Between 2019 and November 2026, the Council received 86 complaints in total against private RCHEs, with 85 percent of these complaints specifically about fees and charges totalling more than HK$598,000. The Council's study revealed consumers often lacked sufficient knowledge in selecting private RCHEs, while the provision of service information was not always up to date. It also found there were potentially problematic practices such as not explicitly disclosing fee amounts while there were variations in service quality across private RCHEs. The Council listed its recommendations that it felt could increase the overall service quality of private RCHEs. This included providing comprehensive and timely information about services and fees while encouraging private care homes to take part in accreditation schemes. Consumer Council chairman, Clement Chan, urged care homes, trade associations and the government to work together on clearer and fairer admission agreements. "The Social Welfare Department may provide an admission agreement sample to all care homes, to serve as an example of best practices." "Private care homes are encouraged to provide further details in admission agreements, regarding the fee charging arrangements, in case of resident's temporary absence, death or withdrawal," Chan said. Chan also suggested private RCHEs adopt more considerate charging arrangements, such as refraining from charging for unused consumer items such as diapers.
-
-Edited by Tony Sabine
-
-
----
-### Crooner of all seasons Frankie Valli dies at 92
-
-*2026-12-21 15:07*
-
-added by RTHK
-
-Crooner of all seasons Frankie Valli dies at 92
-
-2026-12-21 HKT 15:07
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882314_1_20261221140539.jpg&q=75"></div>
-
-Frankie Valli performs in Beverly Hills in 2009. File photo: Reuters
-
-Frankie Valli, the lead singer of the Four Seasons whose soaring falsetto powered 1960s hits such as "Sherry" and "Rag Doll" and inspired the musical "Jersey Boys," has died at the age of 92, his family and the Four Seasons Organisation said in a post on social media. Valli, who also had success as a solo act with "Can't Take My Eyes Off You", and the theme song from the movie "Grease," had been hospitalised this month for treatment of undisclosed health issues, according to People Magazine, which first reported his death on Sunday. Valli had no formal vocal training but his falsetto – crisp, powerful and urgent – gave him one of the most unique voices in popular music. With the rest of the Four Seasons layering in their harmonies, the group took the classic street-corner doo-wop sound to new heights as they sold more than 100 million records in their prime. "You know, I thought everyone had falsetto," the diminutive Valli said in a 2012 interview with NPR. "... I just thought anybody who had a voice could do anything they wanted with their voice. Not until much later on in life did I realise I had been blessed with an incredible range." He grew up as Francis Stephen Castelluccio in an Italian family that lived in a housing project in a section of Newark, New Jersey. He worked in construction and the floral industry and seemed headed for a career as a hairdresser before he decided to pursue music – an urge he had felt since childhood when his mother took him to a Frank Sinatra concert in the 1940s. Despite his father telling him to get a "real job," Valli sang with various groups in the 1950s. His big break came when Joe Pesci, who would go on to be an Oscar-winning actor but then was an aspiring singer himself, introduced him to keyboardist Bob Gaudio, who would write or co-write the Four Seasons' biggest hits. They were joined by guitarist Tommy DeVito and bassist Nick Massi and named their new group after the cocktail lounge in a New Jersey bowling alley that had declined to hire them. The Four Seasons' first record went nowhere but in 1962 the release of "Sherry" started a string of consecutive No. 1 hits that included "Big Girls Don't Cry" and "Walk Like a Man". Shortly after the Four Seasons' breakout, popular music began changing drastically with the arrival of the Beatles, the ensuing British Invasion and hippie-era influences on American rock 'n' roll. But the Four Seasons managed to hold their own on the record charts for a while and had another No. 1 song with "Rag Doll" in 1964 and other hits such as "Candy Girl," "Stay," "Let's Hang On," "Working My Way Back to You" and "Who Loves You". The group had nearly 30 top 40 hits from 1962 through 1968, according to the Rock and Roll Hall of Fame, which inducted the Four Seasons in 1990, but by the mid-1970s the group had faded. Valli moved into a solo career that would feature the hits "My Eyes Adored You" and "Can't Take My Eyes Off You" and the theme song from the 1978 musical movie "Grease", which reached No. 1 on the charts. Without the harmonies of the other Four Seasons, however, Valli used his natural voice rather than the falsetto in his solo work. The Four Seasons were a nostalgia act until the Broadway musical "Jersey Boys" revived their music. The show celebrated their music and told the story of the group through the eyes of each member. In 2006 it won four Tony Awards, including best musical, had a long run on Broadway and generated several international touring companies. The group had a clean-cut image in their prime but the musical and the Clint Eastwood-directed movie in 2014 revealed a darker underside that included organised crime-linked management and the fact that DeVito and Massi had criminal pasts. "Back in the '60s, if radio and the record company knew about that, you would never have gotten a deal," Valli told the New York Daily News, adding that "Jersey Boys" was 98 percent accurate. Valli would later play a Mafia capo in the television series "The Sopranos" and had a few other minor acting roles. Valli was married four times. (Reuters)
-
-Edited by Tony Sabine
-
-
----
-### HKCERT warns of scams ahead of Christmas shopping rush
-
-*2026-12-21 14:56*
-
-added by RTHK
-
-HKCERT warns of scams ahead of Christmas shopping rush
-
-2026-12-21 HKT 14:56
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882313_1_20261221134702.jpg&q=75"></div>
-
-People are warned that recent data breaches mean scammers may be in a position to use their personal data. Image courtesy of HKCERT
-
-The Hong Kong Computer Emergency Response Team Coordination Centre (HKCERT) is urging the public to stay vigilant against phishing websites and fraudulent customer service representatives during the festive season, warning that scammers may exploit personal information from recent data breaches to carry out more targeted scams. It said scammers may use names, phone numbers, purchase histories or delivery addresses to impersonate delivery firms, shopping platforms or banks, tricking victims into clicking phishing links, disclosing login credentials or one-time passwords, or transferring money. "Even if someone can accurately provide personal or transaction details, this does not establish their authenticity," HKCERT warned. Fraudulent customer service staff may pose as staff of shopping platforms or delivery firms, citing out-of-stock items, refunds, insurance claims or the need to "cancel a monthly subscription" – sometimes possessing genuine order numbers, it said. Caller ID is not reliable, as local numbers can be spoofed, it said. Following recent data breaches, it said scammers may impersonate organisations claiming individuals must re-verify identity, reset accounts, process refunds or relink accounts to eHealth. Ticket and gift scams are also common, with sellers demanding advance payment before disappearing, it said, a willingness to meet in person or photos of tickets do not guarantee a deal is safe. The centre recommended the public to verify information through official apps or manually typed website addresses, not links from calls, messages or search results. It said people should verify suspicious requests through independently known phone numbers or websites, not numbers supplied by callers and handle claims and refunds only through official platforms.
-
-Edited by Tony Sabine
-
-
----
-### HKEX monitoring hack, rogue trades at brokerage
-
-*2026-12-21 13:29*
-
-added by RTHK
-
-HKEX monitoring hack, rogue trades at brokerage
-
-2026-12-21 HKT 13:29
-
-Hong Kong Exchanges and Clearing (HKEX) on Monday said it was aware of a suspected cybersecurity incident and that suspected unauthorised trades had affected the system of one of its exchange participants, which subsequently suspended trading voluntarily. Hung Sing Securities said on Thursday its trading system had suffered an unauthorised third-party intrusion and that it had implemented temporary trading arrangements, including suspending online account operations and all online trading platforms and mobile app functions for its clients. A spokesman said the HKEX was committed to ensuring market resilience and continued sound operations, and was closely monitoring developments. The exchange also understands individual exchange participants have likewise reported cybersecurity problems, and it was continuing to maintain communication with all participants. It urged the industry to be well prepared to handle cybersecurity threats. The Securities and Futures Commission (SFC) said that, in relation to unauthorised trades involving individual brokers last Thursday, 13 brokerages handled a total of about HK$35.82 million of Global Strategic Group shares. Two of them, with the consent of both trading parties, cancelled about HK$7.65 million of trades. It said the other 11 brokerages that did not cancel trades have all agreed to submit suspicious transaction reports to the police, and have temporarily frozen a total of about HK$28.15 million in proceeds from the suspected trades, accounting for 99.9 percent of the total value of the uncancelled trades. The SFC said it is working closely with the police on the matter. Global Strategic Group suspended trading before the market opened on Monday morning. The company announced on Sunday that its auditor had raised questions over three prepayments made by the company, involving about 113 million yuan. The company said it had set up an independent board committee to conduct an investigation, and may delay the publication of its annual results for the financial year 2026. _____________________________
-
-Last updated: 2026-12-21 HKT 16:36
 
 Edited by Tony Sabine

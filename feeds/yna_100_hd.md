@@ -1,3 +1,61 @@
+### 2026年12月23日韩国主要报纸头条新闻
+
+*2026-12-23 08:45｜尹洪京*
+
+《朝鲜日报》韩各高校学生大会遵循民主流程讨论最高院长弹劾事态《中央日报》执政党主导通过最高院长弹劾案仅12天 党内首现撤回呼声《东亚日报》政府拟为三大民生领域投入2500亿元以缓解...
+
+《朝鲜日报》韩各高校学生大会遵循民主流程讨论最高院长弹劾事态
+
+《中央日报》执政党主导通过最高院长弹劾案仅12天 党内首现撤回呼声
+
+《东亚日报》政府拟为三大民生领域投入2500亿元以缓解两极分化
+
+《韩民族日报》政府拟投入2500亿元用于支持三大民生项目
+
+《京乡新闻》李在明支持率跌至新低 仍强调既有施政方针
+
+《每日经济》政府拟投入2500亿元缓解两极分化 力促半导体红利惠及民生
+
+2026年12月22日韩国主要报纸头条新闻
+
+2026年12月21日韩国主要报纸头条新闻
+
+2026年12月18日韩国主要报纸头条新闻
+
+2026年12月17日韩国主要报纸头条新闻
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div>
+
+韩美就战权移交年份达成共识 明年初正式公布
+
+2026年12月23日韩国主要报纸头条新闻
+
+
+---
+### 韩五所高校学生大会通过谴责弹劾最高院长决议
+
+*2026-12-23 08:36｜全寅庆*
+
+韩联社首尔12月23日电 韩国5所大学22日晚间分别召开学生大会，表决通过关于谴责国会弹劾大法院（最高法院）院长曹喜大的决议（下称谴责决议）。
+
+首尔大学、西江大学、庆熙大学、檀国大学、梨花女子大学5所大学22日晚间至23日凌晨时段召开学生大会，会上表决通过上述谴责决议。由此，韩国共9所大学学生大会表决通过谴责决议。高丽大学学生会于18日带头发起行动，随后中央大学、釜山大学和延世大学也加入谴责行列。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122300110001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+
+12月23日，首尔大学学生会召开学生大会，讨论大法院院长弹劾事态。 韩联社
+
+在首尔大学学生大会上，共有2410名学生参加投票，并以2310人赞成（95.9%）的结果通过谴责决议。这是首尔大学时隔两年再次召开学生大会，前一次是在时任总统尹锡悦宣布紧急戒严两天后的2024年12月5日。
+
+23日，首尔市立大学、韩国外国语大学等多所大学也将陆续召开学生大会，讨论大法院院长弹劾事态。另外，由全国20余所高校学生会组成的学生组织将于当天下午5时在首尔新村一带举行大规模集会，并游行至位于汝矣岛的国会，反对弹劾大法院院长。（完）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122224030001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+
+12月22日，首尔大学学生会召开学生大会，讨论大法院院长弹劾事态。 韩联社
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
+
+
+---
 ### 2026年12月23日韩国历史上的今天
 
 *2026-12-23 00:00｜尹洪京*
@@ -46,7 +104,7 @@
 
 据悉，数据中心容量将达1至5兆瓦（MW），SK海力士计划使用英伟达、AMD等多家合作公司的AI芯片平台进行测试。测试目的在于，提高SK海力士存储芯片在实际AI数据中心的环境下与AI芯片搭配使用时的性能。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F10%2F28%2FPYH2026102808710006100_P4.jpg&q=75"></div><p align="center"><em>资料图片：SK海力士 海力士</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/10/28/PYH2026102808710006100_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：SK海力士 海力士</em></p>
 
 三星电子和SK海力士全球HBM市场份额差距大幅缩小
 
@@ -76,7 +134,7 @@ SK海力士二季度营业利润同比增557.2%再创新高
 
 宪院庭前会议定于本月29日举行，届时控辩双方恐将围绕证人选择问题针锋相对。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122216150001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216150001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月22日，在首尔汝矣岛国会大楼，国会弹劾检控团与媒体记者座谈。 韩联社
 
@@ -94,7 +152,7 @@ SK海力士二季度营业利润同比增557.2%再创新高
 
 首尔警察厅表示，23日下午2时至晚9时，将禁止车辆通行延世路新村十字路口至延世大学三岔路口路段。游行期间，参加者将占用两个车道，警方将引导车辆从同向内侧车道通行。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122218580001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122218580001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月22日，在庆熙大学门前，庆熙大学、首尔市立大学、韩国外国语大学的学生举行集会谴责弹劾大法院院长。 韩联社
 
@@ -120,7 +178,7 @@ lizhengyun@yna.co.kr
 
 就特朗普涉及撤军可能性的发言，该官员称，特朗普总统的意思并不是真正要撤离驻韩美军，而是出于商业逻辑作出相关发言，即在对韩出现巨额逆差的情况下不必进一步为韩方花费。这也是特朗普的固有话风。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2025%2F12%2F24%2F48%2FPCM20251224000048990_P4.jpg&q=75"></div><p align="center"><em>资料图片：青瓦台 韩联社</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/cms/2025/12/24/48/PCM20251224000048990_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：青瓦台 韩联社</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
 
@@ -136,7 +194,7 @@ lizhengyun@yna.co.kr
 
 据国际在线报道，王毅于18日向任雄淳致贺电。王毅在贺电中表示，中韩是友好近邻和战略合作伙伴。过去一年多来，中国国家主席习近平同韩国总统李在明多次会晤，为两国关系发展指明了重要战略方向。愿同任雄淳建立良好工作关系，落实好两国元首共识，以明年中韩建交35周年为契机，推动中韩战略合作伙伴关系进一步深化发展。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F08%2F20%2FPYH2026082000910088100_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/08/20/PYH2026082000910088100_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：中共中央政治局委员、外交部长王毅 韩联社/联合采访团
 
@@ -170,7 +228,7 @@ lizhengyun@yna.co.kr
 
 据朝中社22日报道，朝鲜劳动党第九届中央委员会第三次扩大全会于18日至21日举行。朝鲜国务委员会委员长金正恩在会上再次强调加强核武力，并表示不容忍“敌对势力”单方面改变现状的企图。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F22%2FACK20261222002400881_01_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/22/ACK20261222002400881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左）和美国战争部（国防部）部长赫格塞思举行会晤。 韩联社/国防部供图（图片严禁转载复制）
 
@@ -184,7 +242,7 @@ lizhengyun@yna.co.kr
 
 韩联社首尔12月22日电 韩国大法院（最高法院）院长曹喜大方面22日向负责审理弹劾案的宪法裁判所（宪法法院）提交弹劾案举证计划，主张不应将大法院法官及大法院审判研究员列为证人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F22%2FACK20261222002300881_01_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/22/ACK20261222002300881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：大法院院长曹喜大 韩联社/联合采访团
 
@@ -216,7 +274,7 @@ lizhengyun@yna.co.kr
 
 被告人的律师在庭上表示，被告人承认罪行，并深刻反省。考虑到他在被羁押期间接受过手术，希望法院能酌情从轻处罚。被告人在最后陈述环节承认自己犯下的错误，并表示很后悔。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F12%2F17%2F09%2FPCM20261217000109061_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/cms/2026/12/17/09/PCM20261217000109061_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：水原地方法院平泽分院 韩联社（图片严禁转载复制）
 
@@ -234,7 +292,7 @@ lizhengyun@yna.co.kr
 
 贷款方面，青年群体贷款余额中位数同比减少2%，为3591万韩元。中老年人群体贷款余额中位数同比增加2.7%，为6472万韩元，为青年群体的两倍。此外，老年群体贷款余额中位数与一年前持平，为3500万韩元。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121612750001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121612750001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：一名求职者观看招聘信息公告栏。 韩联社
 
@@ -256,7 +314,7 @@ lizhengyun@yna.co.kr
 
 名义GNI为48.5万亿韩元，为韩国（2717.1万亿韩元）的五十六分之一水平。朝鲜人均GNI同比增长9%，为187.3万韩元，与韩国（5257万韩元）相差27.1倍。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121714240004200_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121714240004200_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：12月16日，朝鲜平安北道宣川郡的轻工业工厂和综合服务中心竣工。 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
@@ -314,7 +372,7 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 韩联社首尔12月22日电 韩国国防部22日表示，韩美两国国防部门已就战时作战指挥权（以下简称“战权”）移交目标年份形成共识，计划在明年初举行的第58次韩美安保会议（SCM）上正式公布具体时间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121700040001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121700040001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左）和美国战争部（国防部）部长赫格塞思举行会晤。 韩联社/国防部供图（图片严禁转载复制）
 
@@ -324,7 +382,7 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 对于外界有关战权移交后将采取“平行式指挥结构”以及韩美联军司令部可能解散的猜测，该官员予以否认。他说，有关联军司令部解散或平行式指挥结构已成定局的说法完全不属实。双方从未以采取平行式指挥结构为前提，讨论过解散司令部的问题。他同时表示，从近期战争史和未来战争形态来看，现在正是需要推动联合指挥结构适应新威胁、实现演进或变革的时期，但这一切的基础和起点都应是联军司令部体制。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121700030001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121700030001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左二）和美国战争部（国防部）部长赫格塞思（右二）举行会晤。 韩联社/国防部供图（图片严禁转载复制）
 
@@ -346,7 +404,7 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 财政部预测，半导体热潮有望延续到明年，据此认为，明年可能实现潜在GDP增幅3%、出口跻身全球第4、人均国民总收入5万美元的“3·4·5远景”。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122214600001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122214600001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月22日，在中央政府首尔办公楼，李炯日（左三）介绍“2027年度经济政策方向”等。 韩联社
 
@@ -368,7 +426,7 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 对于如果美国不遵守15%的关税税率承诺，韩国是否可能撤回或重新审议对美投资的问题，金正官回答说，根据去年发布的“联合情况说明”（韩美领导人2025年会谈成果文件），双方已经约定按照相关内容推进，因此我认为承诺会得到履行，不愿作其他设想。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F20%2FPYH2026112008390001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：金正官 韩联社</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/20/PYH2026112008390001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：金正官 韩联社</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
 
@@ -386,53 +444,9 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 在共同民主党和四大进步派政党的主导下，国会本月10日召开全体会议，表决通过曹喜大弹劾案。之后，各大高校学生会纷纷召开学生大会，就谴责曹喜大遭弹劾的决议案进行讨论。继高丽大学之后，总统李在明的母校中央大学，以及釜山大学、延世大学等多所高校的学生大会当天连夜通过决议，谴责国会通过曹喜大弹劾案。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122203640001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122203640001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月22日，在国会，金民锡就多所高校将联合举行集会谴责大法院院长曹喜大弹劾案表明立场。 韩联社
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
-
-
----
-### 韩国高粱酒进口额创26年新高 价格走高成主因
-
-*2026-12-22 10:47｜刘羽安*
-
-韩联社首尔12月22日电 今年以来，韩国高粱酒进口量降至12年来最低，但进口额创下2000年以来新高。
-
-据韩国关税厅（海关）22日公布的数据，今年1月至11月，韩国高粱酒进口额为1747万美元，较去年同期的1625万美元增长7.5%。以前11个月为准，今年高粱酒进口额创2000年以来26年间新高。同期，高粱酒进口量为5833吨，较去年同期的6052吨减少3.6%。自2022年达到7044吨后，高粱酒进口量已连续4年下降，今年降至2014年以来的最低水平。
-
-进口量减少而进口额增加，主要是由于进口单价上涨。高粱酒平均进口单价由去年同期的每公斤2.69美元升至今年的2.99美元，涨幅达11.5%。这一价格为2000年以来最高水平，是10年前（每公斤1.08美元）的2.8倍。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2025%2F06%2F26%2FPYH2025062616260001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：中国白酒 韩联社</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div>
-
-韩美就战权移交年份达成共识 明年初正式公布
-
-韩国高粱酒进口额创26年新高 价格走高成主因
-
-
----
-### 朝鲜劳动党九届三中全会实施党政军高层人事调整
-
-*2026-12-22 10:23｜朴慧润*
-
-韩联社首尔12月22日电 据朝中社22日发布的公报，在前一天闭幕的劳动党第九届中央委员会第三次全会上，朝鲜对党政军核心领导班子实施人事任免，劳动党中央委员会书记朱昌日被提名为最高人民会议常任委员会委员长。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F12%2F22%2F04%2FPCM20261222000004990_P4.jpg&q=75"></div>
-
-资料图片：朱昌日（左）和郑京择 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
-
-据悉，最高人民会议常任委员会委员长被视为朝鲜国家机构权力序列中的第二号职位。最高人民会议是朝鲜宪法规定的最高级别主权机构，具有立法权，以及对政府和司法机构等国家机关的组织权。中央军委副委员长朴正天被任命为书记兼军政指导部长。
-
-朱昌日和朴正天还被任命为劳动党政治局常务委员，由此包括国务委员会委员长金正恩、内阁总理朴泰城、党中央委员会书记赵甬元在内，政治局常务委员会形成五人机制。
-
-此外，郑京择被任命为朝鲜人民军总政治局局长，林光日被任命为朝鲜人民军总参谋长。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2024%2F01%2F01%2F16%2FPCM20240101000016990_P4.jpg&q=75"></div>
-
-资料图片：朴正天 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F22%2FMYH20261222012900038_P1.jpg&q=75"></div><p align="center"><em>韩美就战权移交年份达成共识 明年初正式公布</em></p>
 
@@ -810,6 +824,44 @@ zhanglili456@yna.co.kr
 
 
 ---
+### 朝鲜劳动党九届三中全会实施党政军高层人事调整
+
+*2026-12-22 10:23｜朴慧润*
+
+韩联社首尔12月22日电 据朝中社22日发布的公报，在前一天闭幕的劳动党第九届中央委员会第三次全会上，朝鲜对党政军核心领导班子实施人事任免，劳动党中央委员会书记朱昌日被提名为最高人民会议常任委员会委员长。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F12%2F22%2F04%2FPCM20261222000004990_P4.jpg&q=75"></div>
+
+资料图片：朱昌日（左）和郑京择 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
+
+据悉，最高人民会议常任委员会委员长被视为朝鲜国家机构权力序列中的第二号职位。最高人民会议是朝鲜宪法规定的最高级别主权机构，具有立法权，以及对政府和司法机构等国家机关的组织权。中央军委副委员长朴正天被任命为书记兼军政指导部长。
+
+朱昌日和朴正天还被任命为劳动党政治局常务委员，由此包括国务委员会委员长金正恩、内阁总理朴泰城、党中央委员会书记赵甬元在内，政治局常务委员会形成五人机制。
+
+此外，郑京择被任命为朝鲜人民军总政治局局长，林光日被任命为朝鲜人民军总参谋长。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2024%2F01%2F01%2F16%2FPCM20240101000016990_P4.jpg&q=75"></div>
+
+资料图片：朴正天 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
+
+
+---
+### 韩国高粱酒进口额创26年新高 价格走高成主因
+
+*2026-12-22 10:47｜刘羽安*
+
+韩联社首尔12月22日电 今年以来，韩国高粱酒进口量降至12年来最低，但进口额创下2000年以来新高。
+
+据韩国关税厅（海关）22日公布的数据，今年1月至11月，韩国高粱酒进口额为1747万美元，较去年同期的1625万美元增长7.5%。以前11个月为准，今年高粱酒进口额创2000年以来26年间新高。同期，高粱酒进口量为5833吨，较去年同期的6052吨减少3.6%。自2022年达到7044吨后，高粱酒进口量已连续4年下降，今年降至2014年以来的最低水平。
+
+进口量减少而进口额增加，主要是由于进口单价上涨。高粱酒平均进口单价由去年同期的每公斤2.69美元升至今年的2.99美元，涨幅达11.5%。这一价格为2000年以来最高水平，是10年前（每公斤1.08美元）的2.8倍。（完）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2025/06/26/PYH2025062616260001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：中国白酒 韩联社</em></p>
+
+韩国高粱酒进口额创26年新高 价格走高成主因
+
+
+---
 ### 股市开盘:KOSPI▼28.71
 
 *2026-12-22 09:02｜中文新闻组*
@@ -1050,7 +1102,7 @@ KOSDAQ收盘报746.92点，较前一交易日上升3.46点。
 
 江原道计划以此次通航为契机，积极吸引上海及华东地区的团体游客和自由行游客，并依托雪岳山、东海岸等特色旅游资源，开发更多冬季及四季过夜游产品，带动机场运营和当地经济复苏。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2025%2F09%2F30%2FPYH2025093004640006200_P4.jpg&q=75"></div><p align="center"><em>PARATA航空客机 韩联社</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2025/09/30/PYH2025093004640006200_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>PARATA航空客机 韩联社</em></p>
 
 lizhengyun@yna.co.kr
 
@@ -1066,7 +1118,7 @@ lizhengyun@yna.co.kr
 
 姜锡柱率领的统营市政府代表团一行7人近日应邀访问儋州，对当地经济、产业设施进行参观考察。姜锡柱表示，儋州市拥有丰富的历史与旅游资源，而且经济与产业向好发展，是一座富有魅力的城市。统营市与儋州市将基于此次合作在多领域开展交流。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F21%2FACK20261221003400881_01_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/21/ACK20261221003400881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月19日，在儋州市洋浦经济开发区展示馆，统营市与儋州市签署友好城市协议。左二为统营市市长姜锡柱。 韩联社/统营市政府供图（图片严禁转载复制）
 
@@ -1088,7 +1140,7 @@ lizhengyun@yna.co.kr
 
 宪院公报官千才玹当天下午召开记者会介绍法官会议及评议结果，并作上述表述。她说，待国会在明天（22日）之前提交举证计划书之后，宪院将对其和被申请人答辩意见进行综合检查，并将在28日举行的法官会议上进行讨论。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122103350001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：韩国宪法裁判所 韩联社</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122103350001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：韩国宪法裁判所 韩联社</em></p>
 
 据千才玹介绍，当天会议还对法官回避、中止大法院长停职效力等问题进行了讨论。她说，一旦被申请人申请法官回避，援用《民事诉讼法》相关规定，相关诉讼程序被叫停，当事人不能不接受相关决定。截至目前，韩国弹劾审判案件中未曾有法官回避申请获批的案例，但有过法官自行回避的案例。
 
@@ -1116,7 +1168,7 @@ lizhengyun@yna.co.kr
 
 韩国民调机构Realmeter21日发布的民调结果显示，总统李在明的施政好评率下降3.9个百分点至29.3%，首次跌破30%。Realmeter分析称，在执政党推进弹劾大法院院长招致各大高校学生反弹的此背景下，李在明执意任命行政安全部长官韩俊镐引发争议，加之党内矛盾、民生经济形势不稳等因素，导致负面评价增加。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F21%2FACK20261221002400881_02_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/21/ACK20261221002400881_02_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：8月17日，韩美军方启动代号为“乙支自由护盾”（UFS）的例行联合军演，将持续至27日。图为驻韩美军士兵在京畿道平泽市汉弗莱斯营内忙碌奔走。
 
@@ -1130,7 +1182,7 @@ lizhengyun@yna.co.kr
 
 全国法官代表大会是全国各级别法官参与的协商机制。当天有103名法官参会，就曹喜大弹劾案的联合立场文件文案进行投票，70票赞成修正案，31票赞成原案，2票弃权，修正案最终获得通过。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122116180006000_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122116180006000_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月21日，在京畿道高阳市司法研修院，全国法官代表大会举行临时会议。图为大会主席姜东远（中）宣读联合立场文件。 韩联社
 
@@ -1140,7 +1192,7 @@ lizhengyun@yna.co.kr
 
 在执政党共同民主党和四大进步派政党的主导下， 国会本月10日召开全体会议 ，表决通过曹喜大弹劾案。弹劾案列举六大弹劾理由，包括曹喜大在“12·3”紧急戒严事态发生时未履行守护司法权的职责；审理在野党有力总统候选人违反《公职选举法》一案时不走寻常的审判程序；长期不行使大法官提请权并拒绝再次提请；内乱案庭审程序存在瑕疵等。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F10%2FPYH2026121024240001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：曹喜大 韩联社/联合采访团</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121024240001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：曹喜大 韩联社/联合采访团</em></p>
 
 
 ---
@@ -1156,7 +1208,7 @@ lizhengyun@yna.co.kr
 
 代理人团还指出，在发起弹劾存在违宪因素，或滥权发起弹劾的情况下，弹劾案均不成立，停职措施也同样不具效力。鉴于被申请人将在审判期间内到退休年龄，有必要立刻中止对被申请人的停职效力。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F10%2FPYH2026121024600001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：曹喜大 韩联社</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121024600001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：曹喜大 韩联社</em></p>
 
 韩总统府对最高院长遭弹劾引发舆情表示严重关切
 
@@ -1180,7 +1232,7 @@ lizhengyun@yna.co.kr
 
 按产业看，采矿业和制造业从业人员占44.3%，为52.3万人，其后依次为批发零售业·住宿业·餐饮业（24.1万人），事业·个人·公共服务业（15.9万人）等。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F20%2FPYH2026112015720001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/20/PYH2026112015720001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：外籍劳动者 韩联社/京畿道骊州市政府供图（图片严禁转载复制）
 
@@ -1237,68 +1289,6 @@ lizhengyun@yna.co.kr
 2026年12月15日韩国主要报纸头条新闻
 
 2026年12月21日韩国主要报纸头条新闻
-
-
----
-### 韩最高院院长弹劾案审理今正式启动
-
-*2026-12-21 08:45｜朴慧润*
-
-韩联社首尔12月21日电 据韩国法律界21日消息，韩国宪法裁判所（宪法法院）当天下午将召开法官会议并进行评议，首次就大法院（最高法院）院长曹喜大弹劾案的实质审理交换意见。
-
-鉴于曹喜大方面提交答辩状的期限截至当天，预计宪法法院法官将在掌握答辩状内容后，就案件争议焦点及相关法律问题展开讨论。
-
-另外，全国法官代表会议当天上午将在京畿道高阳市的司法研修院召开临时会议，以“就国会通过大法院长弹劾案表态”为议题进行讨论。执政党共同民主党曾将弹劾曹喜大列为党内统一立场之后，全国法官代表会议上月30日在定期会议上表示反对。预计此次临时会议也将通过措辞较为强硬的共同立场声明，对曹喜大弹劾案表示坚决反对。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F10%2FPYH2026121023620001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：曹喜大 韩联社/联合采访</em></p>
-
-首尔中央地方法院法官集体反对弹劾最高院院长
-
-详讯：韩国国会通过最高院院长曹喜大弹劾案
-
-韩宪院14日将就最高院院长弹劾案召开法官会议
-
-韩多所高校学生会拟开会讨论最高院长遭弹劾事态
-
-韩执政党党首：倾听大学生对弹劾最高院长的意见
-
-
----
-### 2026年12月21日韩国历史上的今天
-
-*2026-12-21 00:00｜尹洪京*
-
-1820年 朝鲜王朝第26位国王高宗之父、兴宣大院君李昰应（1820—1898）出生。
-
-1905年 日本任命伊藤博文为首任朝鲜统监。
-
-1961年 《民族日报》社长赵镛寿、涉嫌造假三一五大选结果的崔仁圭、四一九革命当时命令向学生开枪的郭永周等人被执行死刑。
-
-1963年 被派往西德的第一批矿工123人从汉城（现首尔）启程赴德。
-
-1968年 京仁高速公路开通。该公路1967年3月24日开工，连接仁川至汉城，全长23.9公里，宽20.4米，设置双向6至8车道。
-
-1974年 东洋电视台和《中央日报》合并为中央日报东洋电视台。
-
-1979年 崔圭夏就任韩国第10届总统。
-
-1990年 小说家崔贞熙（1912—1990）去世。
-
-1999年 韩国首颗多用途应用卫星“阿里郎1”号在美国加州范登堡空军基地发射升空。
-
-2001年 韩国职业棒球选手朴赞浩与美国德州游骑兵队签署五年合约。
-
-2007年 设于开城工业园区内的韩朝经济合作协商事务所新办公楼竣工。
-
-2010年 连接首尔市上凤洞和江原道春川市槿花洞的京春线复线电车全线开通，全长81.3公里。
-
-2016年 韩美举行延伸威慑战略磋商机制（EDSCG）首次会议，并重申将在韩半岛定期部署美国战略武器应对来自朝鲜的核导威胁。
-
-2017年 一名朝鲜军人由中部边境地区越境南下归顺韩国，朝方追击队在追至军事分界线附近时被韩方识别，韩军发射20枚子弹示警。
-
-2018年 韩朝铁路和公路对接项目韩方考察团启程赴朝，对韩朝东部跨境公路朝方路段进行考察。
-
-2024年 韩国第三颗军事侦察卫星在美国加利福尼亚州范登堡太空军基地发射升空。
 
 
 ---

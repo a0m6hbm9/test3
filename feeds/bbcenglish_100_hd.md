@@ -14,27 +14,35 @@ President Zelensky claims a ballistic missile developed in the country hit a Rus
 
 
 ---
-### Man's trial gives rare glimpse into Andrew Mountbatten-Windsor's world
+### Trump confirms deal to sell historic building near White House to his library foundation
 
-*2026-12-22 21:55*
+*2026-12-22 23:41*
 
-Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicted for threatening him.
-
-
----
-### SpaceX makes historic double catch of Starship rocket
-
-*2026-12-22 20:13*
-
-The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.
+Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.
 
 
 ---
-### Pair jailed for stealing cars worth £2.6m to ship to UAE
+### Inside Trump's $25m deal to buy American Red Cross building
 
-*2026-12-22 17:41*
+*2026-12-22 23:17*
 
-Youcef Zourdani and Bilal Owaid cherry-picked cars - mostly new Land Rovers, Toyotas and Lexus - in supermarket car parks and on London roads.
+The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving.
+
+
+---
+### Teenager found with fatal stab wounds after crash
+
+*2026-12-22 17:14*
+
+Police were called to reports of a crash and found a 17-year-old with stab wounds.
+
+
+---
+### New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda
+
+*2026-12-22 22:17*
+
+Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.
 
 
 ---
@@ -46,11 +54,11 @@ Farmers are angry store vegetable bags are being sold for 1p while they struggle
 
 
 ---
-### Six members of Maradona's medical team guilty of contributing to his death
+### Man's trial gives rare glimpse into Andrew Mountbatten-Windsor's world
 
-*2026-12-22 17:58*
+*2026-12-22 21:55*
 
-Maradona died while recovering at home from brain surgery to remove a blood clot.
+Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicted for threatening him.
 
 
 ---
@@ -62,6 +70,14 @@ Powerful winter storms are hitting much of the US this week, bringing heavy rain
 
 
 ---
+### Pair jailed for stealing cars worth £2.6m to ship to UAE
+
+*2026-12-22 17:41*
+
+Youcef Zourdani and Bilal Owaid cherry-picked cars - mostly new Land Rovers, Toyotas and Lexus - in supermarket car parks and on London roads.
+
+
+---
 ### PM 'wrong' to focus on Lords but not set out defence funding, says Badenoch
 
 *2026-12-22 20:27*
@@ -70,27 +86,11 @@ She says the PM's plan proposes abolishing the Lords but does not explain how de
 
 
 ---
-### Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire
+### SpaceX makes historic double catch of Starship rocket
 
-*2026-12-22 21:32*
+*2026-12-22 20:13*
 
-The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.
-
-
----
-### Trump confirms deal to sell historic building near White House to his library foundation
-
-*2026-12-22 21:08*
-
-Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.
-
-
----
-### Avengers: Doomsday post-credits scene added to all screenings after outcry
-
-*2026-12-22 12:51*
-
-Many viewers were angered that the scene was only shown on screens branded as Disney's premium format.
+The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.
 
 
 ---
@@ -182,6 +182,30 @@ Former GB swimmer Amber Keegan tells BBC Sport why the Christmas period can be a
 
 
 ---
+### Rapper 50 Cent pardoned of drug-related crimes he committed at 19
+
+*2026-12-22 22:37*
+
+The Grammy Award winner, 51, says the non-violent offences still posed "very real barriers" in his life and career.
+
+
+---
+### Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire
+
+*2026-12-22 21:32*
+
+The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.
+
+
+---
+### Avengers: Doomsday post-credits scene added to all screenings after outcry
+
+*2026-12-22 12:51*
+
+Many viewers were angered that the scene was only shown on screens branded as Disney's premium format.
+
+
+---
 ### PM says smartphones for young children like giving them cigarettes
 
 *2026-12-22 11:33*
@@ -190,19 +214,11 @@ Andy Burnham says new guidance will help parents who are facing pressure to buy 
 
 
 ---
-### New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda
+### Six members of Maradona's medical team guilty of contributing to his death
 
-*2026-12-22 22:17*
+*2026-12-22 17:58*
 
-Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.
-
-
----
-### HMRC denies 'covering up' hack stealing 8.5 million people's data
-
-*2026-12-22 10:12*
-
-Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.
+Maradona died while recovering at home from brain surgery to remove a blood clot.
 
 
 ---
@@ -214,27 +230,11 @@ Callum Oakes' family say they are overjoyed he has made it back to County Durham
 
 
 ---
-### Bodycam shows parents pleading with boy, 14, to talk about murdering teenager
-
-*2026-12-22 06:15*
-
-The boy will be sentenced next year after being found guilty of Lilly Jones' murder.
-
-
----
 ### Source of Mers virus cases in China remains unexplained
 
 *2026-12-22 18:28*
 
 No link between the people infected has been identified, leading scientists to say the outbreak needs to be managed carefully.
-
-
----
-### Major Xbox outage resolved after gamers were unable to log in and play games
-
-*2026-12-22 17:21*
-
-Xbox said it was investigating and "working to get things back to normal as soon as possible".
 
 
 ---

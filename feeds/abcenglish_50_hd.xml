@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-22T23:00:00+00:00</updated>
+  <updated>2026-12-22T23:30:46+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,88 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/bruce-lehrmann-discontinues-federal-court-case-against-the-nacc/107530452</id>
+    <title>Bruce Lehrmann discontinues Federal Court case against the NACC</title>
+    <updated>2026-12-22T23:30:46+00:00</updated>
+    <author>
+      <name>Jade Stanham</name>
+    </author>
+    <content type="html"><![CDATA[<p>Former Liberal staffer Bruce Lehrmann has discontinued his fight to be reimbursed for legal fees by the National Anti-Corruption Commission.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/bruce-lehrmann-discontinues-federal-court-case-against-the-nacc/107530452"/>
+    <summary>Former Liberal staffer Bruce Lehrmann has discontinued his fight to be reimbursed for legal fees by the National Anti-Corruption Commission.</summary>
+    <category term="Law, Crime and Justice"/>
+    <category term="Courts"/>
+    <published>2026-12-22T23:30:46+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/alexander-the-great-aristotle-ancient-greek-mosaic-discovery/107530780</id>
+    <title>Archaeologists uncover mosaic at site where Aristotle taught Alexander the Great</title>
+    <updated>2026-12-22T23:30:05+00:00</updated>
+    <content type="html"><![CDATA[<p>Archaeologists uncover a 2,400-year-old mosaic described as the largest and one of the most beautiful artworks from the period.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/alexander-the-great-aristotle-ancient-greek-mosaic-discovery/107530780"/>
+    <summary>Archaeologists uncover a 2,400-year-old mosaic described as the largest and one of the most beautiful artworks from the period.</summary>
+    <category term="Archaeology"/>
+    <category term="Ancient History"/>
+    <published>2026-12-22T23:30:05+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/meet-the-givers-who-love-helping-others/107526816</id>
+    <title>Meet the 'givers' who share how helping others helps them</title>
+    <updated>2026-12-22T23:30:00+00:00</updated>
+    <author>
+      <name>Fiona Blackwood</name>
+    </author>
+    <content type="html"><![CDATA[<p>Whether it's helping to chop firewood, caring for wildlife, or volunteering with a food relief charity, the benefits of helping others are wide-reaching.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/meet-the-givers-who-love-helping-others/107526816"/>
+    <summary>Whether it's helping to chop firewood, caring for wildlife, or volunteering with a food relief charity, the benefits of helping others are wide-reaching.</summary>
+    <category term="Volunteering"/>
+    <category term="Human Interest"/>
+    <category term="Charities"/>
+    <published>2026-12-22T23:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/jess-wilson-battle-to-pass-laws-before-christmas/107531018</id>
+    <title>Jess Wilson's government faces battle to pass laws before Christmas</title>
+    <updated>2026-12-22T23:29:45+00:00</updated>
+    <content type="html"><![CDATA[<p>The Victorian Coalition has promised to make people feel safer in their homes and help families and businesses with the cost of living as it introduced six bills into state parliament on Monday night.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/jess-wilson-battle-to-pass-laws-before-christmas/107531018"/>
+    <summary>The Victorian Coalition has promised to make people feel safer in their homes and help families and businesses with the cost of living as it introduced six bills into state parliament on Monday night.</summary>
+    <category term="State and Territory Parliament"/>
+    <category term="Liberals"/>
+    <published>2026-12-22T23:29:45+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/queensland-reclaims-mango-crown-producing-more-fruit-than-nt/107529068</id>
+    <title>Queensland reclaims mango crown from NT for first time in decade</title>
+    <updated>2026-12-22T23:15:02+00:00</updated>
+    <author>
+      <name>Matt Brann</name>
+    </author>
+    <content type="html"><![CDATA[<p>The Northern Territory has long been Australia's largest producer of mangoes. But this year, it has lost the crown to the state with the Big Mango.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/queensland-reclaims-mango-crown-producing-more-fruit-than-nt/107529068"/>
+    <summary>The Northern Territory has long been Australia's largest producer of mangoes. But this year, it has lost the crown to the state with the Big Mango.</summary>
+    <category term="Fruit Growing"/>
+    <category term="Fruit Trees"/>
+    <category term="Trade"/>
+    <published>2026-12-22T23:15:02+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/first-ukrainian-ballistic-missile-used-to-strike-russian-target/107530634</id>
+    <title>Zelenskyy claims first Ukrainian-made missile used to strike Russia</title>
+    <updated>2026-12-22T23:06:54+00:00</updated>
+    <content type="html"><![CDATA[<p>It marks a significant milestone in Ukraine's wartime efforts to build up its military capabilities.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/first-ukrainian-ballistic-missile-used-to-strike-russian-target/107530634"/>
+    <summary>It marks a significant milestone in Ukraine's wartime efforts to build up its military capabilities.</summary>
+    <category term="Unrest, Conflict and War"/>
+    <published>2026-12-22T23:06:54+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-23/four-winds-community-orchestra-reconvenes/107480264</id>
     <title>The 'beauty comes out' as an all-abilities orchestra debuts new work</title>
@@ -121,15 +203,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-23/detection-dogs-to-help-slow-spread-of-shot-hole-borer/107497610</id>
-    <title>Man's best friend to detect tree-killing pest in world-first</title>
+    <title>Dallas the detection dog targets tree-killing pest in world first</title>
     <updated>2026-12-22T21:28:04+00:00</updated>
     <author>
       <name>Lauren Smith</name>
     </author>
-    <content type="html"><![CDATA[<p>As experts try to find new ways of containing the shot-hole borer beetle, man's best friend has been called up to slow the spread of the tree-killing pest in a world-first approach.
+    <content type="html"><![CDATA[<p>As experts try to find new ways of containing the shot-hole borer, man's best friend has been called up to slow the spread of the tiny invasive beetle.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-23/detection-dogs-to-help-slow-spread-of-shot-hole-borer/107497610"/>
-    <summary>As experts try to find new ways of containing the shot-hole borer beetle, man's best friend has been called up to slow the spread of the tree-killing pest in a world-first approach.</summary>
+    <summary>As experts try to find new ways of containing the shot-hole borer, man's best friend has been called up to slow the spread of the tiny invasive beetle.</summary>
     <category term="Pests, Diseases and Control Methods"/>
     <category term="Pests - Horticulture"/>
     <category term="Trees"/>
@@ -216,15 +298,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044</id>
-    <title>Live: Wall Street retreats on Nvidia credit downgrade</title>
+    <title>Live: ASX jumps despite Wall Street retreat, oil price surges</title>
     <updated>2026-12-22T20:36:05+00:00</updated>
     <author>
       <name>Stephen Letts</name>
     </author>
-    <content type="html"><![CDATA[<p>Wall Street's recent rally has ended, weighed down by renewed tech worries and a jump in oil prices. Follow the day's events and insights from our business reporters on the ABC News live markets blog.
+    <content type="html"><![CDATA[<p>The ASX has opened strongly despite Wall Street's rally ending, weighed down by renewed tech worries and a jump in oil prices. Follow the day's events and insights from our business reporters on the ABC News live markets blog.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044"/>
-    <summary>Wall Street's recent rally has ended, weighed down by renewed tech worries and a jump in oil prices. Follow the day's events and insights from our business reporters on the ABC News live markets blog.</summary>
+    <summary>The ASX has opened strongly despite Wall Street's rally ending, weighed down by renewed tech worries and a jump in oil prices. Follow the day's events and insights from our business reporters on the ABC News live markets blog.</summary>
     <category term="Business, Economics and Finance"/>
     <category term="Stock Market"/>
     <category term="Financial Markets"/>
@@ -288,89 +370,5 @@
     <category term="Royalty"/>
     <category term="History"/>
     <published>2026-12-22T20:01:05+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/victoria-bushfire-dereel-emergency/107530092</id>
-    <title>Threat downgraded for fires near Ballarat</title>
-    <updated>2026-12-22T19:49:08+00:00</updated>
-    <content type="html"><![CDATA[<p>People had been urged to evacuate an area south of Ballarat yesterday, but the fires have been downgraded to Watch and Act level as rain arrives.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/victoria-bushfire-dereel-emergency/107530092"/>
-    <summary>People had been urged to evacuate an area south of Ballarat yesterday, but the fires have been downgraded to Watch and Act level as rain arrives.</summary>
-    <category term="Bushfires"/>
-    <published>2026-12-22T19:49:08+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/sam-kerr-signs-new-deal-with-chelsea/107530436</id>
-    <title>Sam Kerr returns 'home' with new Chelsea deal six months after leaving</title>
-    <updated>2026-12-22T19:43:05+00:00</updated>
-    <content type="html"><![CDATA[<p>Sam Kerr is to make a sensational return to Chelsea just six months after she left, declaring that rejoining the club where she's still idolised feels like coming "home".
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/sam-kerr-signs-new-deal-with-chelsea/107530436"/>
-    <summary>Sam Kerr is to make a sensational return to Chelsea just six months after she left, declaring that rejoining the club where she's still idolised feels like coming "home".</summary>
-    <category term="Soccer"/>
-    <category term="Sport"/>
-    <category term="Matildas"/>
-    <published>2026-12-22T19:43:05+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/kidney-exchange-program-live-donations-from-strangers/107517896</id>
-    <title>Mother donates kidney to stranger to help secure one for her son</title>
-    <updated>2026-12-22T19:37:13+00:00</updated>
-    <author>
-      <name>Janelle Miles</name>
-    </author>
-    <content type="html"><![CDATA[<p>In a mass kidney swap on the same day earlier this year, four live donors gave kidneys to four strangers, including a three-year-old boy, who had spent about a third of his life on dialysis.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/kidney-exchange-program-live-donations-from-strangers/107517896"/>
-    <summary>In a mass kidney swap on the same day earlier this year, four live donors gave kidneys to four strangers, including a three-year-old boy, who had spent about a third of his life on dialysis.</summary>
-    <category term="Liver and Kidneys"/>
-    <category term="Medical Procedures"/>
-    <published>2026-12-22T19:37:13+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/couple-on-pension-call-for-changes-to-homestart-scheme/107521170</id>
-    <title>Pensioners say they 'don't stand a chance' to get ahead of mortgage</title>
-    <updated>2026-12-22T19:31:26+00:00</updated>
-    <author>
-      <name>Kathryn Bermingham</name>
-    </author>
-    <content type="html"><![CDATA[<p>A pensioner couple who bought a home through the SA government's HomeStart program are calling for changes to the scheme, which they say has locked them into paying above-market interest rates.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/couple-on-pension-call-for-changes-to-homestart-scheme/107521170"/>
-    <summary>A pensioner couple who bought a home through the SA government's HomeStart program are calling for changes to the scheme, which they say has locked them into paying above-market interest rates.</summary>
-    <category term="Mortgages"/>
-    <category term="Cost of Living"/>
-    <category term="Financial Services"/>
-    <category term="State and Territory Government"/>
-    <published>2026-12-22T19:31:26+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/jake-fraser-mcgurk-hits-fastest-bbl-century/107530418</id>
-    <title>Fastest BBL century hit as Renegades beat Sixers in high-scoring SCG clash</title>
-    <updated>2026-12-22T19:29:22+00:00</updated>
-    <content type="html"><![CDATA[<p>Jake Fraser-McGurk has blasted his way into the BBL record books by scoring the fastest century in the competition's history as the Melbourne Renegades claimed a 25-run win over the Sydney Sixers.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/jake-fraser-mcgurk-hits-fastest-bbl-century/107530418"/>
-    <summary>Jake Fraser-McGurk has blasted his way into the BBL record books by scoring the fastest century in the competition's history as the Melbourne Renegades claimed a 25-run win over the Sydney Sixers.</summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-22T19:29:22+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/nsw-christmas-rush-for-small-businesses-amid-woolworths-hack/107524100</id>
-    <title>Christmas 'rat race' for markets, fishers and butchers after Woolworths hack</title>
-    <updated>2026-12-22T19:23:59+00:00</updated>
-    <author>
-      <name>Miriah Davis, Lauren Bohane, Kim Honan, Juno Robertson, and Declan Bowring</name>
-    </author>
-    <content type="html"><![CDATA[<p>With December 25 just days away, shoppers are turning to independent traders to save Christmas lunch.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/nsw-christmas-rush-for-small-businesses-amid-woolworths-hack/107524100"/>
-    <summary>With December 25 just days away, shoppers are turning to independent traders to save Christmas lunch.</summary>
-    <category term="Retail Industry"/>
-    <category term="Christmas"/>
-    <category term="Online Shopping"/>
-    <published>2026-12-22T19:23:59+00:00</published>
   </entry>
 </feed>

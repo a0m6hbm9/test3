@@ -1,3 +1,63 @@
+### Bruce Lehrmann discontinues Federal Court case against the NACC
+
+*2026-12-22 23:30｜Jade Stanham*
+
+Former Liberal staffer Bruce Lehrmann has discontinued his fight to be reimbursed for legal fees by the National Anti-Corruption Commission.
+
+標籤：Law, Crime and Justice、Courts
+
+
+---
+### Archaeologists uncover mosaic at site where Aristotle taught Alexander the Great
+
+*2026-12-22 23:30*
+
+Archaeologists uncover a 2,400-year-old mosaic described as the largest and one of the most beautiful artworks from the period.
+
+標籤：Archaeology、Ancient History
+
+
+---
+### Meet the 'givers' who share how helping others helps them
+
+*2026-12-22 23:30｜Fiona Blackwood*
+
+Whether it's helping to chop firewood, caring for wildlife, or volunteering with a food relief charity, the benefits of helping others are wide-reaching.
+
+標籤：Volunteering、Human Interest、Charities
+
+
+---
+### Jess Wilson's government faces battle to pass laws before Christmas
+
+*2026-12-22 23:29*
+
+The Victorian Coalition has promised to make people feel safer in their homes and help families and businesses with the cost of living as it introduced six bills into state parliament on Monday night.
+
+標籤：State and Territory Parliament、Liberals
+
+
+---
+### Queensland reclaims mango crown from NT for first time in decade
+
+*2026-12-22 23:15｜Matt Brann*
+
+The Northern Territory has long been Australia's largest producer of mangoes. But this year, it has lost the crown to the state with the Big Mango.
+
+標籤：Fruit Growing、Fruit Trees、Trade
+
+
+---
+### Zelenskyy claims first Ukrainian-made missile used to strike Russia
+
+*2026-12-22 23:06*
+
+It marks a significant milestone in Ukraine's wartime efforts to build up its military capabilities.
+
+標籤：Unrest, Conflict and War
+
+
+---
 ### The 'beauty comes out' as an all-abilities orchestra debuts new work
 
 *2026-12-22 23:00｜Vanessa Milton*
@@ -78,11 +138,11 @@ Spain's Supreme Court upholds a sexual assault conviction against former Spanish
 
 
 ---
-### Man's best friend to detect tree-killing pest in world-first
+### Dallas the detection dog targets tree-killing pest in world first
 
 *2026-12-22 21:28｜Lauren Smith*
 
-As experts try to find new ways of containing the shot-hole borer beetle, man's best friend has been called up to slow the spread of the tree-killing pest in a world-first approach.
+As experts try to find new ways of containing the shot-hole borer, man's best friend has been called up to slow the spread of the tiny invasive beetle.
 
 標籤：Pests, Diseases and Control Methods、Pests - Horticulture、Trees
 
@@ -138,11 +198,11 @@ A men's support group in Kakadu National Park is helping tackle issues like dome
 
 
 ---
-### Live: Wall Street retreats on Nvidia credit downgrade
+### Live: ASX jumps despite Wall Street retreat, oil price surges
 
 *2026-12-22 20:36｜Stephen Letts*
 
-Wall Street's recent rally has ended, weighed down by renewed tech worries and a jump in oil prices. Follow the day's events and insights from our business reporters on the ABC News live markets blog.
+The ASX has opened strongly despite Wall Street's rally ending, weighed down by renewed tech worries and a jump in oil prices. Follow the day's events and insights from our business reporters on the ABC News live markets blog.
 
 標籤：Business, Economics and Finance、Stock Market、Financial Markets、Currency、Cryptocurrency、Economy、Company News
 
@@ -185,63 +245,3 @@ Akira Santillan, once seen as one of the big young hopes of Australian tennis, h
 Once the summer home for 16 NSW governors, Hillview Estate at Sutton Forest is set for a royal makeover courtesy of The King's Foundation Australia.
 
 標籤：Monument and Heritage Site、Royalty、History
-
-
----
-### Threat downgraded for fires near Ballarat
-
-*2026-12-22 19:49*
-
-People had been urged to evacuate an area south of Ballarat yesterday, but the fires have been downgraded to Watch and Act level as rain arrives.
-
-標籤：Bushfires
-
-
----
-### Sam Kerr returns 'home' with new Chelsea deal six months after leaving
-
-*2026-12-22 19:43*
-
-Sam Kerr is to make a sensational return to Chelsea just six months after she left, declaring that rejoining the club where she's still idolised feels like coming "home".
-
-標籤：Soccer、Sport、Matildas
-
-
----
-### Mother donates kidney to stranger to help secure one for her son
-
-*2026-12-22 19:37｜Janelle Miles*
-
-In a mass kidney swap on the same day earlier this year, four live donors gave kidneys to four strangers, including a three-year-old boy, who had spent about a third of his life on dialysis.
-
-標籤：Liver and Kidneys、Medical Procedures
-
-
----
-### Pensioners say they 'don't stand a chance' to get ahead of mortgage
-
-*2026-12-22 19:31｜Kathryn Bermingham*
-
-A pensioner couple who bought a home through the SA government's HomeStart program are calling for changes to the scheme, which they say has locked them into paying above-market interest rates.
-
-標籤：Mortgages、Cost of Living、Financial Services、State and Territory Government
-
-
----
-### Fastest BBL century hit as Renegades beat Sixers in high-scoring SCG clash
-
-*2026-12-22 19:29*
-
-Jake Fraser-McGurk has blasted his way into the BBL record books by scoring the fastest century in the competition's history as the Melbourne Renegades claimed a 25-run win over the Sydney Sixers.
-
-標籤：Cricket、Sport
-
-
----
-### Christmas 'rat race' for markets, fishers and butchers after Woolworths hack
-
-*2026-12-22 19:23｜Miriah Davis, Lauren Bohane, Kim Honan, Juno Robertson, and Declan Bowring*
-
-With December 25 just days away, shoppers are turning to independent traders to save Christmas lunch.
-
-標籤：Retail Industry、Christmas、Online Shopping

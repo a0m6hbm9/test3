@@ -1,3 +1,85 @@
+### Trump says Red Cross HQ to be sold to his foundation
+
+*2026-12-23 07:43*
+
+added by RTHK
+
+Trump says Red Cross HQ to be sold to his foundation
+
+2026-12-23 HKT 07:43
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882535_1_20261223074344.jpg?w=1200&ssl=1&quality=75"></div>
+
+Democrats have vowed to probe the proposed sale, calling it "blatant corrupt self-dealing". Photo: Reuters
+
+US President Donald Trump announced on Tuesday that his administration had agreed to sell the historic Washington headquarters of the American Red Cross for US$25 million to the non-profit foundation he has set up to build a post-presidential library, a fraction of its assessed value. In a proposal that appeared to have little precedent, Trump said he intended to make the property a "badly needed" extension of the nearby White House complex. The American Red Cross said it was not consulted and was urgently seeking a meeting with the Trump administration, while Democratic lawmakers, who are set to control both chambers of Congress in January, asserted a sale would be illegal under federal law and would likely face legal challenges in court. Congress granted the non-profit humanitarian organisation a permanent headquarters in 1913 at the site across the street from the White House, saying it would serve as a national monument to the women who nursed wounded soldiers in the US Civil War. The US$25 million sale agreement was first confirmed on Monday by the General Services Administration, which manages federal property, and covers an entire city block near the White House that includes the imposing Red Cross headquarters, fronted with white marble and Corinthian columns, a classical architectural style long favoured by Trump. The sale price is less than a quarter of the property's assessed value, according to property tax records. "The Red Cross Building needs a lot of work, and is very expensive for the GSA to operate, especially since there is ZERO rental income produced," Trump, who found fame as a New York real-estate developer before becoming president, said in a statement on social media. "In that sense, it is considered a very big burden on our Government and American Taxpayers." Trump later told the Wall Street Journal in an interview that he planned to use the building as an office-conference space and that he intended to donate it back to the federal government when he left office in 2029. He said he would meet Red Cross leaders on Saturday to discuss the plan. The Donald J Trump Presidential Library Foundation is a non-profit organisation registered last year in Florida and is led by Trump's son Eric Trump. The foundation did not respond to a phone call or email seeking comment. GSA spokesperson Michael Tammero said in a statement that the agency had received an "unsolicited offer" and had entered into a purchase and sale agreement for the building. The Washington Post, which first reported the deal on Monday, said the sale was due to close in 90 days. "This is illegal and outrageous," Democratic Senator Chuck Schumer, who will become Senate majority leader in January, said in a statement promising an investigation. "This is blatantly corrupt self-dealing in plain sight." The District of Columbia assesses the property at US$111.8 million for 2027, property tax records show, with the land valued at US$78.5 million and the buildings at US$33.3 million, although such assessments are often lower than a property's actual value if sold on the market. The Trump White House has faced consistent allegations of self-dealing, accusations the administration has denied but which have nonetheless hurt the president's approval ratings and drawn criticism from Democrats and Republicans alike. The Trump family, for instance, has invested in cryptocurrency assets, while the administration has largely dismantled the enforcement infrastructure overseeing that industry. During the G20 summit in South Florida last week, delegations paid for lodging in Trump's own properties. Cliff Holtz, president and CEO of the American Red Cross, called the news "terribly disappointing as we've not yet been able to have conversations with anyone in the GSA or White House about it, nor were we consulted about how this would impact our mission." In his statement, he said the Red Cross saw "no legal basis through which the buildings can be sold by the GSA." Tammero, the GSA spokesperson, said in his statement that the sale agreement "retained the pre-existing 1913 statute that preserves the facility as the permanent headquarters of the American Red Cross, and leaves in force all historic protections associated with this property." In the 1913 law, Congress financed the construction of the main building at the Red Cross complex, saying the site should serve as the "permanent headquarters" of the relief organisation. Its federal charter says the US government "shall retain ownership" of the complex. George Washington University law professor Jessica Tillipman said a sale by GSA would conflict with these provisions and she expected any deal to face legal challenges. "There is thin legal justification for the authority to dispose of the property, without competition, at a value that is a fraction of what it is valued to be worth, with the president's own foundation, involving his own family members," Tillipman said. (Reuters)
+
+Edited by Cecil Wong
+
+
+---
+### At least 23 dead in Peru mudslide linked to El Nino
+
+*2026-12-23 07:34*
+
+added by RTHK
+
+At least 23 dead in Peru mudslide linked to El Nino
+
+2026-12-23 HKT 07:34
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882533_1_20261223073431.jpg?w=1200&ssl=1&quality=75"></div>
+
+A police officer inspects an interprovincial bus swept away by a mudslide in San Gaban, Peru. Photo: handout via AFP
+
+At least 23 people have died in a mudslide that swept away several vehicles on a road through the Peruvian Andes, the second such disaster in the country in five days, the government said on Tuesday. The most recent mudslide occurred in the town of San Gaban in the Puno region on Monday night, following heavy rains that authorities have linked to the El Nino ocean warming phenomenon. Local media broadcast footage of crushed, overturned vehicles lying in a riverbed filled with rocks and mud, while injured people, covered in mud, received care at a nearby health centre. "23 people have lost their lives," said Marco Vinelli, head of the National Commission for El Nino Risk Management, during a press conference, adding that rescuers were searching for survivors. Five of the dead are children, Transport Minister Angello Tangherlini said, adding that 120 people were injured. Tangherlini told state-run TV Peru that the mudslide was "huge" and that heavy rain falling in San Gaban, in the foothills of the Andes, was hindering rescue efforts. The disaster comes five days after a landslide buried dozens of homes on a hillside in the central city of Huancavelica, killing 25 people. Authorities did not specifically link that landslide to El Nino. In the most recent incident, a torrent of rocks and debris engulfed several vehicles travelling on a highway and swept them into a river, the government said. According to local media, more than 200 metres of the highway connecting Peru and Brazil collapsed. Traffic on the road was suspended, the transport ministry confirmed. According to the National Institute of Civil Defense, two buses carrying dozens of passengers were among the vehicles hit by the landslide. Antonio Escobar, mayor of San Gaban, where the disaster occurred, told the Andina news agency that some survivors escaped by smashing the bus windows. Others were swept away by the river's current. Parts of Peru are experiencing the usual rainy season, which runs from November to April. But others, including the arid northern coast, have been battered by the most intense El Nino on record, which has caused deadly floods. The National Service of Meteorology and Hydrology has issued an alert for moderate to heavy rainfall in the central and southern highlands until Wednesday. In neighbouring Bolivia, 35 miners were trapped in a gold mine north of La Paz following deadly flash floods also linked to El Nino. Deputy Minister of Civil Defense Roberto Rivero said that emergency workers were racing to "save the lives of these 35 trapped miners" in Mapiri, about 300 kilometres from La Paz, Bolivia's political capital. Rivero added that six people had died in towns across the region as a result of the floods. (AFP)
+
+Edited by Cecil Wong
+
+
+---
+### Japan could become target over military buildup: DPRK
+
+*2026-12-23 07:22*
+
+The Democratic People's Republic of Korea has slammed Tokyo's new security strategy as a "reckless"...
+
+added by RTHK
+
+Japan could become target over military buildup: DPRK
+
+2026-12-23 HKT 07:22
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882532_1_20261223072222.jpg?w=1200&ssl=1&quality=75"></div>
+
+The DPRK warned that Japan could become a target if it persists in escalating military tensions in the region. File photo: KCNA via AFP
+
+The Democratic People's Republic of Korea has slammed Tokyo's new security strategy as a "reckless" military buildup and warned that it could make Japan a target, the country's state news agency reported on Wednesday. "As regards Japan's reckless military moves, the DPRK has already warned that it can not but inevitably set the areas, where long-range attack weapons... are deployed, as important targets of the strategic weapon systems of the DPRK," a Foreign Ministry spokesperson was quoted as saying by the KCNA news agency. The statement continued: "If Japan, a war criminal state, persists in realising anachronistic daydream and escalating military tension in the region, failing to understand the objective reality and changed situation, it will be an inevitable result that the whole archipelago would be set as a target of the DPRK." The statement comes days after Japan announced it was overhauling its national security strategy and had approved sharp increases to the defence budget due to a "strong sense of crisis". The plan aims to boost Japan's ability to fight in a prolonged conflict at a time of growing frictions in the region. Tokyo also pledged to consider acquiring nuclear-powered submarines, with a decision expected by March 2028. Japan has been beefing up defence spending and security cooperation in Asia in response to frostier ties with Beijing, as well as other countries such as the DPRK and Russia. It has also been deploying missile launchers to outer islands and easing rules on weapons exports, as Tokyo gradually sheds its traditional pacifist stance that limited the use of force purely for self-defence within its territory. Addressing Japan's new security strategy the spokesperson said: "Japan's dangerous attempt for reinvasion was clearly revealed again at a time when the impudent moves of the neo-militarist forces to turn Japan into a major military giant are causing great concern in the region." (AFP)
+
+Edited by Cecil Wong
+
+
+---
+### SpaceX's Starship lands in first 'double-catch'
+
+*2026-12-23 07:09*
+
+added by RTHK
+
+SpaceX's Starship lands in first 'double-catch'
+
+2026-12-23 HKT 07:09
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882520_1_20261223045806.jpg?w=1200&ssl=1&quality=75"></div>
+
+The enormous Starship rocket's upper stage descends towards the launch tower. Photo: AFP
+
+SpaceX completed the first full recovery of an orbital rocket on Tuesday with the landing of its Starship spacecraft in Texas a day after the rocket's booster made an identical touchdown, a breakthrough in Elon Musk's drive to cut the cost of space launches with fully reusable spacecraft. The 17-story-tall Starship orbiter plunged through Earth's atmosphere at the end of a 22-hour orbital voyage, sailed over the South Texas Gulf Coast, flipped itself upright in midair and descended under engine power until it was caught by the launch tower's giant robotic arms. Both parts of Starship – the core upper-stage orbiter and the Super Heavy booster that propels it into space – have executed similar "catch" landings in previous test flights independently, but never before sequentially in a single mission. The latest feat advances SpaceX's goal to dramatically cut the cost of launching satellites with a rocket designed to be fully reusable, bolstering the company's dominance in a launch industry where expendable and partially reusable rockets have long been the norm. "Both ship and booster are in good shape and will be reflown," a jubilant Musk said on X after the landing. "Reusability is the fundamental breakthrough needed to make life multiplanetary, as it is, for practical purposes, impossible to do so with expendable rockets." Starship already ranks as the world's most powerful rocket. Its latest test flight was a gauge of its durability and agility, as Musk envisions re-flying Starships as frequently as commercial airplanes. SpaceX managed to catch-land the Starship orbiter for the first time in November – at the end of Starship's 15th test flight – and did so with the Super Heavy on three previous occasions, the last time in March 2025. Musk sees Starship as crucial to SpaceX's broader goals to expand its Starlink satellite constellation and eventually deploy a vast network of AI data-processing satellites called Starmind. Nasa is also hoping the rocket can land astronauts on the moon by 2028. The rocket's 21-story-tall Super Heavy booster returned to its launch tower six minutes after a blastoff on Monday that had sent the 17-story-tall orbiter into space. As Starship cruised on through orbit, SpaceX ground crews worked overnight to move the Super Heavy booster off the launchpad to make way for Starship's return. Musk has described a fully reusable spacecraft from booster to capsule as the "Holy Grail of rocketry," a cost-cutting objective similarly applied to SpaceX's workhorse Falcon 9. That rocket's first stage is reusable but its second stage is discarded in the ocean after each mission. Starship's 16th test flight since beginning in 2023 was the third to also deploy a batch of operational Starlink satellites to orbit. That makes the mission both a revenue-generating endeavour for SpaceX's internet connectivity business and the latest high-stakes test for a spacecraft still under development. Musk has said he expects to achieve a pace of weekly Starship launches by the first half of 2027. SpaceX is expected to begin flying the vehicle from a new Florida launchpad as early as February. Nasa has helped fund Starship's development with roughly US$3.2 billion since selecting the rocketship in 2021 to serve as a lunar lander for its astronauts under the multibillion-dollar Artemis moon program. SpaceX has put at least US$15 billion of its own funds into the rocket's development. Nasa's goal to fly astronauts to the moon on Starship in 2028 could be delayed, analysts and industry engineers say. Starship must first demonstrate a novel process of transferring super-cooled propellant between two Starships in space and conduct uncrewed lunar landings before flying humans. Amazon founder Jeff Bezos' space venture Blue Origin, whose New Glenn rocket will rival SpaceX's launch business, is also developing a moon lander for Nasa. Its Blue Moon lander is poised to join Starship and another spacecraft, Nasa's Orion capsule, in Earth orbit next year for the Artemis III mission, a docking dress rehearsal before Nasa's planned moon landings begin with Artemis IV. (Reuters)
+
+Edited by Cecil Wong
+
+
+---
 ### Maradona doctors get jail terms of up to 10 years
 
 *2026-12-23 06:55*
@@ -1883,83 +1965,5 @@ Man arrested over Yau Ma Tei stabbing
 Police believe the injured man and the suspect had a dispute over noise. File photo: RTHK
 
 A 62-year-old man has been arrested on suspicion of wounding after allegedly stabbing his flatmate in the early hours of Saturday. Police said they received a report about the incident at around 1 am. Preliminary investigations indicate the two men shared a flat on Pitt Street in Yau Ma Tei and got into a dispute over noise. Officers said a 46-year-old man suffered leg injuries after allegedly being attacked with a 33-centimetre fruit knife. Both the injured man and the suspect were taken to Kwong Wah Hospital.
-
-Edited by Robert Kemp
-
-
----
-### Hundreds turn out in New York for Jacky Liang funeral
-
-*2026-12-19 09:07*
-
-added by RTHK
-
-Hundreds turn out in New York for Jacky Liang funeral
-
-2026-12-19 HKT 09:07
-
-Hundreds of mourners, including New York City Mayor Zohran Mamdani and New York Governor Kathy Hochul, gathered on Friday for the funeral of Jacky Liang, a Chinese immigrant who was fatally beaten by teenagers on a subway platform in an attack that has prompted protests across the city. Video footage showed the teenagers brutally beating Liang and leaving him unconscious at a Brooklyn subway station on November 25, the night before Thanksgiving. His killing has prompted calls for greater protection against discrimination, improved public safety and tougher juvenile justice laws. Inside a funeral home in southwest Brooklyn, Liang’s body lay in an open coffin surrounded by dozens of wreaths. Mourners bowed before the casket as they entered. "As we pursue justice for Jacky, let us strive, too, to build a city that honours his extraordinary life," Mamdani said in public remarks. "Let us take the devotion that defined his time here and extend it to every one of our neighbours." Hochul said she was committed to making the subways safer by expanding the National Guard's presence, providing state funding for police overtime and installing cameras on every train. "We will not tolerate this because an attack on one is an attack on all," Hochul said. "It's that simple." A 17-year-old charged with Liang's murder pleaded not guilty on Monday to second-degree murder and manslaughter charges. He is being tried as an adult. The two other teenagers charged in the attack, aged 13 and 15, are being tried in family court because of their ages. New York City Council members and officials from the district attorney’s office prosecuting the teenage suspects attended Friday's funeral, sitting in a room adjacent to where Liang's body lay. Liang's cousin, Jimmy Wu, wept as he paid tribute to Liang in Cantonese. After the coffin was loaded into a hearse, Wu followed it on foot, accompanied by Liang's 11-year-old son. Outside the funeral home, mourners held a small rally, chanting “Justice for all” and unfurling banners, including one that read: “No violence, no mercy for killers.” (Reuters)
-
-Edited by Robert Kemp
-
-
----
-### Luigi Mangione sentenced to 35 years in jail
-
-*2026-12-19 08:20*
-
-added by RTHK
-
-Luigi Mangione sentenced to 35 years in jail
-
-2026-12-19 HKT 08:20
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882117_1_20261219082042.jpg&q=75"></div>
-
-A courtroom sketch depicts Luigi Mangione, the suspect in the murder of UnitedHealth Group executive Brian Thompson, at his sentencing hearing on Friday. Photo: Reuters
-
-Luigi Mangione was jailed for 35 years on Friday on federal stalking charges related to his deadly shooting of a US health insurance executive in New York in what prosecutors called a "targeted assassination." The 28-year-old, who is separately charged with murder in state court, pleaded guilty in August to two stalking counts leading to the death of UnitedHealthcare CEO Brian Thompson in 2024. In a brazen shooting that shook the United States, some Americans sympathized with Mangione as a symbol of anger over the country's for-profit health care system. But others, including President Donald Trump, called for a heavy punishment. Judge Margaret Garnett sentenced Mangione to 425 months imprisonment. Ahead of sentencing, Mangione rejected public praise of him as a "hero" and penned a letter of apology to Thompson's family in a bid to get a reduced 25-year jail sentence. "I am sorry for the terrible thing that I have done to the Thompson family," Mangione wrote. He had previously denied any role in the killing. Demonstrators gathered outside the court ahead of sentencing brandishing placards reading "they deny we die" and "fear is their business model." Surveillance footage captured the shooting on December 4, 2024, showing a masked gunman emerge from the shadows of a Manhattan street and fire at the suited executive. Five days later, police arrested Mangione at a McDonald's restaurant in Pennsylvania after a staff member recognized his distinctive thick eyebrows from images shared by authorities. Police found a 3D-printed gun in his backpack, apparently the weapon he used in the shooting. Federal prosecutors had initially sought the death penalty against Mangione. Mangione's defense had argued that a severe back injury he suffered in a surfing accident fueled his anger at the US health care industry. Since his arrest, supporters united by the rallying cry "Free Luigi" have raised more than US$1.6 million in an online legal fund for his defense. People Over Profit, a health care advocacy group, organized a rally outside the court on Friday and displayed images of people killed or harmed due to apparent insurance denials. Mangione is also due to stand trial for murder in New York state court in February, where he faces a possible life sentence. Defendants in the United States can be tried at both the state and federal level for the same crime although charges tend to differ, as they do in Mangione's case. (AFP)
-
-Edited by Robert Kemp
-
-
----
-### US stock markets leap on hopes of higher profits
-
-*2026-12-19 08:15*
-
-added by RTHK
-
-US stock markets leap on hopes of higher profits
-
-2026-12-19 HKT 08:15
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882116_1_20261219081512.jpg&q=75"></div>
-
-Wall Street ended higher, as investors decided that corporate profit prospects were better than expected. File photo: Reuters
-
-US stocks rallied on Friday and added to their leap from the day before as companies keep delivering fatter profits than analysts expected. The S&P 500 rose 104.73 points, or 1.5 percent, to 7,301.33. The Dow Jones Industrial Average climbed 600.84, or 1.2 percent, to 49,574.63, and the Nasdaq composite gained 468.00 points, or 1.9 percent to 24,888.18. Strong profit reports from Oracle, Jabil and other companies helped steady Wall Street following two straight losing weeks. Nvidia’s stock rose 2.5 percent, a day after soaring 11.8 percent to its best day since Jensen Huang made his surprise return as CEO last month. Nike fell 6.6 percent after reporting weaker profit and revenue for the latest quarter than analysts expected. In the bond market, Treasury yields held relatively steady following their jump from the prior day. The 10-year Treasury yield edged down to 4.98 percent from 4.99 percent late on Thursday. (AP)
-
-Edited by Robert Kemp
-
-
----
-### Cuban economy comes under pressure
-
-*2026-12-19 05:36*
-
-Cuba's GDP is set to shrink by 12 percent this year, the government said on Friday amid an escalating US pressure c...
-
-added by RTHK
-
-Cuban economy comes under pressure
-
-2026-12-19 HKT 05:36
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882106_1_20261219053642.jpg&q=75"></div>
-
-Cuba has come under sustained economic pressures from US President Donald Trump's administration. File photo: Reuters
-
-Cuba's GDP is set to shrink by 12 percent this year, the government said on Friday amid an escalating US pressure campaign which has brought the economy to the brink of collapse. The United States began ramping up pressure on Cuba in January after overthrowing the president of nearby Venezuela. Washington cut off Cuba's fuel imports from Venezuela, its main supplier, and threatened tariffs on any countries that stepped in to fill the breach, claiming that Cuba posed an "extraordinary threat" to US national security. US President Donald Trump followed up by sanctioning most dealings with the Cuban state as part of his bid to bring down the six-decade-old communist regime. The fall in GDP forecast by Cuba this year exceeds that recorded during the Covid-19 pandemic, when the economy contracted by 10.9 percent. Annual inflation is expected to reach over 34 percent.
 
 Edited by Robert Kemp

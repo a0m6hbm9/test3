@@ -2268,7 +2268,7 @@ ABC已向中国商务部和中国驻澳大利亚大使馆寻求回应。
 
 伊朗允许“友好国家”通行霍尔木兹海峡的背后不只是一项运输安排，更是一种全球贸易与地缘政治的微妙平衡。而中国正处于这一空间的中心。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fc132013c28d0f1f5e6ba2ce50d9a4293&q=75"></div><p align="center"><em>A man standing in the front of some apartment building</em></p>
+<div align="center"><img src="https://i0.wp.com/live-production.wcms.abc-cdn.net.au/c132013c28d0f1f5e6ba2ce50d9a4293?w=800&ssl=1&quality=75"></div><p align="center"><em>A man standing in the front of some apartment building</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive-production.wcms.abc-cdn.net.au%2Fe622d2d3eae4b73d31c4ae663d178217&q=75"></div><p align="center"><em>一位穿西装的中老年男子。</em></p>
 
