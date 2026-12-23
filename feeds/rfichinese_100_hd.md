@@ -1694,7 +1694,7 @@ The logo of Chinese company Moonshot AI is displayed alongside its Kimi app on a
 
 美国国会对北京采取强硬路线，共和党和民主党一致通过限制向中国出口芯片的法案，接下来有何影响？成为周二12月22日法国主流日报头版关注焦点。《费加罗报》报道指出，在英伟达丑闻之后，该法案获得通过，意味着国会反对白宫所希望的与中国和解的政策。与此同时《回声报》分析也表示，美国国会再也不能容忍对华贸易的宽松政策。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7e24d96a-fcc4-11f1-9f06-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-20T192116Z-771284473-RC2VPOAV0XTO-RTRMADP-3-USA-EXPORTS-CONGRESS.jpg&q=75"></div><p align="center"><em>图为英伟达(NVIDIA)标志、一块计算机主板以及一张股价下跌的图表。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/7e24d96a-fcc4-11f1-9f06-216aed18483f/w:1024/p:16x9/2026-12-20T192116Z-771284473-RC2VPOAV0XTO-RTRMADP-3-USA-EXPORTS-CONGRESS.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>图为英伟达(NVIDIA)标志、一块计算机主板以及一张股价下跌的图表。</em></p>
 
 图为英伟达(NVIDIA)标志、一块计算机主板以及一张股价下跌的图表。 REUTERS - Dado Ruvic
 
@@ -2132,7 +2132,7 @@ Le C919, avion de fabrication chinoise, effectue son premier service passager r�
 
 发表时间： 20/12/2026 - 23:27 更改时间： 20/12/2026 - 23:30
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7e24d96a-fcc4-11f1-9f06-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-20T192116Z-771284473-RC2VPOAV0XTO-RTRMADP-3-USA-EXPORTS-CONGRESS.jpg&q=75"></div><p align="center"><em>图为英伟达(NVIDIA)标志、一块计算机主板以及一张股价下跌的图表。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/7e24d96a-fcc4-11f1-9f06-216aed18483f/w:1024/p:16x9/2026-12-20T192116Z-771284473-RC2VPOAV0XTO-RTRMADP-3-USA-EXPORTS-CONGRESS.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>图为英伟达(NVIDIA)标志、一块计算机主板以及一张股价下跌的图表。</em></p>
 
 图为英伟达(NVIDIA)标志、一块计算机主板以及一张股价下跌的图表。 REUTERS - Dado Ruvic
 

@@ -880,13 +880,35 @@ SOURCE: YYForce Inc.
 ---
 ### 推槟城港口私人5G试点计划 · 张念群冀扩大工业领域应用【视频】
 
-*2026-12-19 09:08*
+*2026-12-19 09:08｜BERNAMA*
 
-|
+推槟城港口私人5G试点计划 · 张念群
 
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: BERNAMA</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 3: BERNAMA</em></p>
+（北海18日马新社讯）槟城港口通过推行专属频谱的私人5G网络，将网络可用率提升至99.95%，为未来迈向基于人工智能（AI）和自主运行技术的智能港口营运做好准备。
+
+通讯部副部长张念群指出，该计划的落实不仅将网络可用率从99.5%提升至99.95%，也将数据传输延迟从40毫秒缩短至15毫秒。
+
+她说，网络性能的提升已达到未来支持AI和自主运行技术驱动的智能港口营运所需的最低要求。
+
+“我希望通过槟城港口的这项试点项目，能够看到一个配备5G网络，并为未来应用AI和自主运行技术做好准备的智能港口。”
+
+她今日视察槟城港口后对记者说，这个专属频谱的私人5G网络覆盖约2.5平方公里的范围，涉及5个基站和9台5G无线电设备。
+
+张念群说，推行上述网络也有助于解决互联网覆盖盲区的问题，并降低数据传输延迟，以满足港口营运需求。
+
+她指出，该网络的所有运作均在港口现场进行，所收集的数据也在槟城港口范围储存和处理，无需传输至港口以外的地方。
+
+她说，下一步是确保5G技术在工业领域获得更广泛的应用，充分发挥潜力，以提高生产力和营运效率。
+
+她希望槟城港口成为马来西亚首个采用私人5G网络的港口，但并非最后一个，从而推动这项技术在工业领域的应用。
+
+此外，张念群指出，国家数码公司（DNB）所建设的5G网络，目前在全国拥有7468个基站，人口密集区覆盖率达82.4%；至于由U Mobile开发的第二5G网络，已有8049个基站完成升级，以支持5G服务，人口密集区覆盖率达90.5%。
+
+“在槟城，DNB已设立447个5G基站，人口密集区覆盖率达91.9%；U Mobile则已完成411个基站的升级，覆盖率达99.6%。”
+
+標籤：推槟城港口私人5G试点计划 · 张念群冀扩大工业领域应用【视频】、news malaysia
 
 
 ---
@@ -998,19 +1020,11 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 ---
 ### 加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献
 
-*2026-12-14 16:23*
+*2026-12-14 16:23｜BERNAMA*
 
-|
+加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献
 
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: BERNAMA</em></p>
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 3: BERNAMA</em></p>
-
-国际
-
-14/12/2026 04:23 PM
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F67f45e1e9f6221edabbf6fc49f62a5096b1fa794642b4&q=75"></div><p align="center"><em>Image 4</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F67f45e1e9f6221edabbf6fc49f62a5096b1fa794642b4&q=75"></div>
 
 （吉隆坡14日马新社讯）首相拿督斯里安华悼念享年88岁的加拿大前总理保罗马丁，缅怀这名坚守原则的政治家，以及在自己身陷囹圄期间一直给予支持的挚友。
 
@@ -1022,24 +1036,6 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 安华肯定马丁在创立二十国集团（G20）的过程中起到关键作用，也是为全球最贫困国家争取债务减免的坚定倡导者。
 
-KEYWORDS
-
-
----
-### 用户反映Meta旗下平台故障·Whatsapp面子书IG受影响
-
-*2026-12-14 16:24｜BERNAMA*
-
-用户反映Meta旗下平台故障·Whatsapp面子书IG受影响
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4f12369e444e0c33b14c923623e28b315ea143b30066c&q=75"></div>
-
-（伊斯坦堡14日马新社讯）社交媒体巨擘Meta疑出现服务中断，部分用户反映难以登入各自的账号。
-
-据阿纳多卢通讯社报道，Meta旗下拥有多个全球最广泛使用的社媒和即时通讯平台，包括面子书、Instagram、Messenger和WhatsApp。
-
-尽管这次服务中断的规模和受影响的平台尚不明确，但实时监测网络服务故障的网站Downdetector已录得用户通报数量激增。
-
 RelatedNews Recommended
 
 反贪会与半岛森林局加强合作 · 遏制森林资源管理纰漏和贪污
@@ -1048,7 +1044,33 @@ RelatedNews Recommended
 
 甲首长：与联邦政府关系良好 · 政治分歧不应影响履行职责
 
-標籤：用户反映Meta旗下平台故障·Whatsapp面子书IG受影响、news malaysia
+標籤：加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献、news malaysia
+
+
+---
+### 用户反映Meta旗下平台故障·Whatsapp面子书IG受影响
+
+*2026-12-14 16:24*
+
+|
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: BERNAMA</em></p>
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 3: BERNAMA</em></p>
+
+国际
+
+14/12/2026 04:24 PM
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4f12369e444e0c33b14c923623e28b315ea143b30066c&q=75"></div><p align="center"><em>Image 4</em></p>
+
+（伊斯坦堡14日马新社讯）社交媒体巨擘Meta疑出现服务中断，部分用户反映难以登入各自的账号。
+
+据阿纳多卢通讯社报道，Meta旗下拥有多个全球最广泛使用的社媒和即时通讯平台，包括面子书、Instagram、Messenger和WhatsApp。
+
+尽管这次服务中断的规模和受影响的平台尚不明确，但实时监测网络服务故障的网站Downdetector已录得用户通报数量激增。
+
+KEYWORDS
 
 
 ---
@@ -1124,19 +1146,9 @@ RelatedNews Recommended
 ---
 ### 马塔加强穆斯林世界合作 · 安华：齐推动阿富汗和平【视频】
 
-*2026-12-12 09:14*
+*2026-12-12 09:14｜BERNAMA*
 
-|
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: BERNAMA</em></p>
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 3: BERNAMA</em></p>
-
-国际
-
-12/12/2026 09:14 AM
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F27f7537133035338c831683bb0f420276b1b805098f92&q=75"></div><p align="center"><em>Image 4</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F27f7537133035338c831683bb0f420276b1b805098f92&q=75"></div>
 
 （布城11日马新社讯）马来西亚与塔吉克斯坦秉持坚定且有原则的共同立场，谴责以色列每日在加沙和巴勒斯坦的暴行。
 
@@ -1154,7 +1166,7 @@ RelatedNews Recommended
 
 “让我们把握这个难得的机会，拉赫蒙总统在前苏联、中亚地区乃至塔吉克斯坦都拥有卓越的资历和丰富的经验。我们应借此机会分享他的经验，携手为穆斯林世界和国际社会做出贡献。”
 
-KEYWORDS
+標籤：马塔加强穆斯林世界合作 · 安华：齐推动阿富汗和平【视频】、news malaysia
 
 
 ---
@@ -1274,25 +1286,27 @@ FacadeVision AI 的推出，正值新加坡对自动化建筑维护和清洁能�
 ---
 ### Xoople 与 Multiverse Computing 宣布建立战略合作，推进 AI 驱动的地球智能
 
-*2026-12-18 18:03*
+*2026-12-18 18:03｜BERNAMA*
 
-|
+Xoople 与 Multiverse Computing 宣布建立战略合作，推进 AI 驱动的地球智能
 
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: BERNAMA</em></p>
+致力于构建下一代地球数据基础设施 Earth’s System of Record™ 的 ，与欧洲领先的人工智能科技公司 今日宣布建立战略合作，以加速开发 AI 驱动的地球智能解决方案。
 
-<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 3: BERNAMA</em></p>
+马德里, Dec 18 (Bernama) --
 
-商讯
-
-18/12/2026 06:03 PM
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/img_825x516_23.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 4</em></p>
-
-马德里, Dec 18 (Bernama) -- 致力于构建下一代地球数据基础设施 Earth’s System of Record™ 的 Xoople ，与欧洲领先的人工智能科技公司 Multiverse Computing 今日宣布建立战略合作，以加速开发 AI 驱动的地球智能解决方案。
+Multiverse Computing
 
 此次合作将 Xoople 在提供结构化、持续更新的地球数据方面的能力，与 Multiverse Computing 在高效 AI、模型压缩及先进优化算法方面的专长相结合。双方旨在共同赋能全球企业及政府机构，从地球数据中提取更大价值，理解物理世界的变化，并做出更明智的运营与战略决策。
 
-KEYWORDS
+RelatedNews Recommended
+
+反贪会与半岛森林局加强合作 · 遏制森林资源管理纰漏和贪污
+
+辞职部长可进办公室收拾物品·首相署：须遵守安全管控程序
+
+甲首长：与联邦政府关系良好 · 政治分歧不应影响履行职责
+
+標籤：Xoople 与 Multiverse Computing 宣布建立战略合作、推进 AI 驱动的地球智能、news malaysia
 
 
 ---
@@ -1388,7 +1402,9 @@ SOURCE: HENLEY & PARTNERS GROUP HOLDINGS LTD
 ---
 ### 第 21 届 PropertyGuru 亚洲不动产奖总决赛，树立了横跨 13 个多元且富有弹性的市场的卓越地产标准
 
-*2026-12-16 15:54*
+*2026-12-16 15:54｜BERNAMA*
+
+第 21 届 PropertyGuru 亚洲不动产奖总决
 
 2026 年 PROPERTYGURU 亚洲不动产奖系列落幕，GUOCOLAND 荣获最佳开发商（亚洲），CHENG HSING YAO 获颁 PROPERTYGURU 标志性人物奖
 
@@ -1416,10 +1432,6 @@ PropertyGuru 亚洲不动产奖及活动董事总经理 Jules Kay 表示：“�
 
 如需了解更多信息，请发送邮件至 awards@propertyguru.com 或访问官方网站： AsiaPropertyAwards.com 。
 
-完整获奖名单
-
-开发商奖项
-
 最佳开发商（亚洲） GuocoLand — 新加坡（获奖） Cebu Landmasters, Inc. — 菲律宾 Home Lands Skyline (Private) Limited — 斯里兰卡 Mitsubishi Estate Co., Ltd. — 日本 Sansiri Public Company Limited — 泰国 Sinar Mas Land — 印度尼西亚 Timber Land Group — 马来西亚 TPP — 中东
 
 最佳豪宅开发商（亚洲） Proud Real Estate — 泰国（获奖） Landco Pacific Corporation — 菲律宾 Sterling Global — 澳大利亚
@@ -1445,8 +1457,6 @@ PropertyGuru 亚洲不动产奖及活动董事总经理 Jules Kay 表示：“�
 最佳精品开发商（亚洲） Landco Pacific Corporation — 菲律宾（获奖）
 
 最佳精品住宅/有地住宅开发商（亚洲） Jean Yip Developments — 新加坡（获奖）
-
-开发项目奖项
 
 最佳地标开发项目（亚洲） 重庆来福士 / Raffles City Chongqing （开发商 凯德发展（中国）/ CapitaLand Development (China)）— 中国大陆（获奖） The Landmark Nagoya Sakae（开发商：Mitsubishi Estate Co., Ltd.） — 日本
 
@@ -1544,8 +1554,6 @@ PropertyGuru 亚洲不动产奖及活动董事总经理 Jules Kay 表示：“�
 
 最佳入门级住宅开发项目（亚洲） PHirst Park Homes Gen San（开发商：PHirst Park Homes Inc.）— 菲律宾（获奖）
 
-设计奖项
-
 最佳地标设计（亚洲） Hongqiao Qianwan Incity MEGA / 虹桥前湾印象城 MEGA（开发商：Lead8）— 中国大陆（获奖） Central Yards（开发商：Henderson Land Development Company Limited）— 中国香港和澳门 The 13 Palace — 中国香港和澳门
 
 最佳城镇总体规划设计（亚洲） Arena Larkin（开发商：JLand Group）— 马来西亚（获奖） EcoXuan Lai Thieu（开发商：Setia Lai Thieu）— 越南 Reignwood Park（开发商：Reignwood Group）— 泰国
@@ -1584,28 +1592,8 @@ PropertyGuru 亚洲不动产奖及活动董事总经理 Jules Kay 表示：“�
 
 最佳销售展厅建筑设计（亚洲） Central Park Boulevard, Port City Colombo（开发商：Home Lands Port City (Private) Limited）— 斯里兰卡（获奖）
 
-个人奖项
-
 PropertyGuru 标志性人物奖 GuocoLand 集团首席执行官 Cheng Hsing Yao（获奖）
 
 注： PropertyGuru 亚洲不动产奖标志仅限本文发布使用。
 
-PROPERTYGURU 联系方式：
-
-关于 PROPERTYGURU 亚洲不动产奖： PropertyGuru 亚洲不动产奖创立于 2005 年，是该地区最具含金量、最负盛名的房地产奖项计划。亚洲不动产奖被公认为亚洲房地产行业的终极卓越标志。凭借由行业专家和可信监理机构组成的独立评审团，该奖项在公信力、道德标准、公平性和透明度方面享有无可比拟的声誉。
-
-2026 年，该奖项系列面向该地区主要房地产市场开放。盛大的颁奖晚宴将邀请行业领袖和主流媒体出席，并通过直播触达房地产经纪人和消费者。每个亚洲市场均设有涵盖绿色及可持续发展等各类别的奖项，表彰各市场的卓越成就。各本地奖项计划最终将汇聚于 2026 年 12 月 PropertyGuru 活动周期间、PropertyGuru 亚洲房地产峰会之后举行的 PropertyGuru 亚洲不动产奖总决赛。
-
-如需了解更多信息，请访问 AsiaPropertyAwards.com 。
-
-关于 PROPERTYGURU GROUP： PropertyGuru Group 是东南亚领先的1房地产科技公司，也是超过 3,000 万购房者每月2寻找理想家园的首选平台。PropertyGuru 为购房者提供超过 200 万条房源信息3、深度洞察和解决方案，助力其做出明智的购房决策。
-
-集团于 2007 年在新加坡成立，一直致力于为东南亚的购房者和卖家打造透明高效的房地产之旅。在过去 19 年中，PropertyGuru 已发展成为一家高增长房地产科技公司，拥有涵盖新加坡、马来西亚、越南、泰国等市场的领先房地产交易平台和屡获殊荣的移动应用，以及该地区规模最大、最受推崇的行业表彰平台——PropertyGuru 亚洲不动产 奖 、活动及出版物。
-
-如需了解更多关于 PropertyGuru 的信息，请访问 PropertyGuru.com.sg 和 PropertyGuruGroup.com ，或关注我们的社交媒体页面： Facebook 、 Instagram 、 Twitter 、 YouTube 和 LinkedIn 。
-
-1 基于 SimilarWeb 2025 年 1 月至 2025 年 12 月的数据。 2 基于 Google Analytics 2025 年 1 月至 2025 年 12 月的数据。 3 基于 2025 年 1 月至 2025 年 12 月的数据。
-
-SOURCE: PROPERTYGURU PTE. LTD.
-
---BERNAMA
+標籤：第 21 届 PropertyGuru 亚洲不动产奖总决赛、树立了横跨 13 个多元且富有弹性的市场的卓越地产标准、news malaysia

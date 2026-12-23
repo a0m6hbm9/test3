@@ -2,7 +2,7 @@
 
 *2026-12-23 21:24*
 
-A much-awaited Christmas ceasefire has gone into effect in Ukraine. The hours leading up to the break were anything but peaceful, however, with Russia pummeling the capital Kyiv.
+A much-awaited Christmas ceasefire has gone into effect in Ukraine. The hours leading up to the break were anything but peaceful, however, with Russia pummeling the capital, Kyiv.
 
 標籤：News
 

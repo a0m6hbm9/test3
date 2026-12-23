@@ -1,10 +1,48 @@
+### 【易誤解】網傳影片：臺灣沐浴乳甲醛標準是歐盟100倍？混淆總量上限與警語門檻
+
+*2026-12-24 04:00｜MyGoPen事實查證網站*
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1798016809155.webp?w=1200&ssl=1&quality=75"></div>
+
+編按：《客新聞》與《MyGoPen》合作反詐騙，將提供「事實查核」、「詐騙破解」等相關新聞訊息，本篇文章由《MyGoPen》提供，若疑似遭到詐騙，仍有疑問可撥打「165」反詐騙專線。
+
+（1）臺灣、歐盟皆管制個別防腐劑用量，但臺灣另訂游離甲醛總上限 1000 ppm，歐盟未設總量上限、改靠安全評估把關，故消基會稱「我國限量標準較歐盟低」。
+
+（2）傳言將上述游離甲醛總限量 1000 ppm，與歐盟「加註警語」的門檻 10 ppm 混為一談。
+
+<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh-fNpTZN4bKgC4L35wAYzeLQ810jNZzy1uBeVGmsvkRr6E-ph6vBQUeXQPHYNjshF_PxQXWrun1Uo3vTmbv6k6oj1BQ-Y9-Q8OsJ6Us0JObfLJVqEoP4puoBcldRstZPE3EzDEvutqAg_7PJV-B7_y9LavNFW7hcsM8cCvjynCKwP-WnHz7MsH3ZWrPq8/s1600/social-cover-1798016809155.png?w=1200&ssl=1&quality=75"></div>
+
+洗澡恐接觸一級致癌物？13款洗沐品驗出甲醛，你家那瓶中了嗎？ #洗沐品 #甲醛 #歐盟 #消基會
+
+<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgi2RIU5aXVd9nuA_G5LqRqOg6u_Z05YFq3CPLt2LCTU54DJVZjVXxRKN81j2-aFcBaRXmAzI-u7rB9J2XVaOjMOBaPzkEzlb7QWXuzLjM1BWSXQqzaZdAHxWlm_qjiwm7uFaWSfytmLLPT33G8rM5wNqM6X0E4dqh4Sc-_GdFd2-cIfTYCAbQh8OeDFQM/s1600/image%20%281%29-stamped.png?w=1200&ssl=1&quality=75"></div>
+
+傳言提到「食藥署規定，總釋出游離甲醛不得超過 1000 ppm，因此他們全數都能過關」、「不過對比歐盟在 2022 年從 500 ppm 大幅下修到 10 ppm，兩者相差甚遠」。由於傳言提到「消基會抽樣 19 件商品，有 13 件檢出游離甲醛」，MyGoPen 查詢消基會官網，消基會確實於 12 月 3 日 發布新聞 ，重點包括：
+
+（1）新聞稿標題為「2026 化粧品類防腐劑 （甲醛釋放類型防腐劑風險探討）調查測試 呼籲政府參考歐英標準增訂『釋放甲醛』警語標示 並加嚴嬰幼兒商品之游離甲醛限量或禁用規範」。 （2）測試 19 件樣品甲醛含量、13 件檢出，其中 1 件檢出 10 ppm，含量介於 11 到 20 ppm 之間有 3 件，含量介於 160 到 290 ppm 之間有 6 件。 （3） 含量介於 300 到 380 ppm 之間有 3 件，為「娜奧美咖啡因胺基酸清爽洗髮精」、「貝恩嬰兒沐浴精」及「屈臣氏玫瑰紫蘭花清香潔手液」。13 件甲醛檢出量均低於「化粧品防腐劑成分名稱及使用限制表」限制規定量 1000 ppm，符合規定。 （4）雖然我國「限量標準」較歐盟限量低，但歐盟於 2022 年將「警語門檻」由 500 ppm，大幅下修至 10 ppm，警語內容為「releases formaldehyde（釋放甲醛）」，自 2024 年 7 月 31 日起新品須符合新規，2026 年 7 月 31 日後舊品全面退出歐盟市場。 （5）游離甲醛已被國際癌症研究機構列為一級致癌物，本次測試中有 1 件嬰幼兒沐浴精檢出游離甲醛超過 300 ppm，雖然符合規定，但消基會仍建議主管機關參考歐盟的規範，研議強制相關商品應標示「釋放甲醛」等相關警語，特別是針對兒童及嬰幼兒的清潔保養用品要有更嚴格的規範。
+
+也就是說， 消基會原始新聞稿中明確說明臺灣的限量標準是 1000 ppm、抽驗的產品都符合法規 。這也是為什麼傳言影片中的官員公開說：我國管理原則與歐盟一致。
+
+傳言提到「歐盟在 2022 年從 500 ppm 大幅下修到 10 ppm，兩者相差甚遠」，但消基會新聞稿又提到「雖然我國限量標準較歐盟限量低」，針對這個不太一致的地方，MyGoPen 查詢發現，歐盟是針對准用的各種「甲醛釋放型防腐劑」、也就是防腐劑化合物本身 訂定個別標準 ，例如：
+
+DMDM hydantoin 上限為 0.6%（6000 ppm，附錄五第 33 項） Imidazolidinyl urea 上限為 0.6%（6000 ppm，第 27 項） Diazolidinyl urea 上限為 0.5%（5000 ppm，第 46 項） Bronopol 上限為 0.1%（1000 ppm，第 21 項）
+
+這些針對防腐劑化合物本身的規定，臺灣食藥署也都相同，但實際上產品水解後能釋放出來的游離甲醛遠低於這些標準，所以臺灣多訂了一條「總釋出之游離甲醛量不得超過 1000 ppm」的總量天花板，而歐盟現行法規則未另外訂定游離甲醛總上限、而是用上市前的安全評估機制來把關，這也是為何消基會新聞稿說「我國限量標準較歐盟限量低」的原因。
+
+此外，從消基會新聞稿標題也能知道，整件事情的重點是「警語標示」，但傳言影片將 1000 ppm 和 10 ppm 二件事混為一談，傳言不同片段的前後說法對不起來，一下子官員說「我國管理原則與歐盟一致」，一下子記者又說「不過對比歐盟在 2022 年從 500 ppm 大幅下修到 10 ppm，兩者相差甚遠」，民眾聽完一頭霧水，搞不清楚到底是臺灣算合法、還是超標歐盟 100 倍， 傳言跳躍敘述、局部呈現，為部分錯誤的誤導資訊 。
+
+總結而言，傳言影片將「臺灣限量標準 1000 ppm」和「歐盟加註警語的標準 10 ppm」混為一談，傳言為部分正確、部分錯誤的資訊。
+
+歐盟 Annex V：准用防腐劑清單 EUR-Lex 歐盟 2022/1181 號規則：甲醛警語標示 消基會：2026 化粧品類防腐劑調查測試
+
+
+---
 ### ​​​​​​​秘魯連日豪雨釀災　5天內第2起土石流奪31命
 
 *2026-12-23 17:05｜鍾瑾瑜*
 
 秘魯連日豪雨釀災 5天內第2起土石流奪31命 【鍾瑾瑜／桃園楊梅四縣腔】秘魯政府今天表示，安地斯山區一條公路發生土石流，沖走多輛車輛，至少造成31人喪生。這是秘魯5天內發生的第2起重大土石流災害。當局表示，當地連日豪雨與聖嬰現象有關。 秘魯媒體播出的畫面顯示，多輛被壓毀、翻覆的車輛散落在布滿岩石與泥沙的河床上，滿身泥濘...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-ecaef1a7743f88918cd0935176cc23b3-scaled.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-ecaef1a7743f88918cd0935176cc23b3-scaled.webp?w=1200&ssl=1&quality=75"></div>
 
 【鍾瑾瑜／桃園楊梅四縣腔】秘魯政府今天表示，安地斯山區一條公路發生土石流，沖走多輛車輛，至少造成31人喪生。這是秘魯5天內發生的第2起重大土石流災害。當局表示，當地連日豪雨與聖嬰現象有關。
 
@@ -48,7 +86,7 @@
 
 *2026-12-23 16:06｜簡琬真*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-20-1.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-20-1.webp?w=1200&ssl=1&quality=75"></div>
 
 【簡琬真／新北報導】全民都有機會拿到客家幣了！ 客家委員會 今（23）天宣布擴大 客家幣 2.0發放對象至一般民眾，只要到官方「 哈客網路學院 」語言學習專區取得認證時數，累計滿20小時可獲500元、滿30小時可獲1000元客家幣，自明年1月1日起至6月30日止分兩階段實施，限量20萬份，領完為止。
 
@@ -56,7 +94,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-28-1-8.webp&q=75"></div><p align="center"><em>17萬份客家幣領取資格一次看 最高5000元、12月中陸續發放</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-dad01899-2.webp&q=75"></div><p align="center"><em>客委會主委古秀妃23日舉行客家幣2.0擴大發放對象記者會，談及將發放對象擴及至一般民眾，條件則是到官方「哈客網路學院」學客語累積學習時數。簡琬真攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-dad01899-2.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客委會主委古秀妃23日舉行客家幣2.0擴大發放對象記者會，談及將發放對象擴及至一般民眾，條件則是到官方「哈客網路學院」學客語累積學習時數。簡琬真攝</em></p>
 
 古秀妃今天在客家幣2.0擴大發放對象記者會上表示，哈客網路學院網站設有許多語言專區，大家可以透過做測驗問卷、複習等時數累績，滿20小時有500元客家幣、30小時1000元客家幣，以身分證字號判別學習對象。
 
@@ -66,19 +104,19 @@
 
 古秀妃提醒，大家會以臉書（Facebook）、Google、LINE帳號等管道申請哈客網會員學習，務必選一個時數最高的帳號，不能把3個帳號加起來計算時數；另外，若是有2.0已領過客家幣的人，也可以上哈客網繼續學客語，領用身分資格互不排擠、可疊加拿幣。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-20.webp&q=75"></div><p align="center"><em>客委會客家幣2.0擴大新制一次看懂。客委會提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-20.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客委會客家幣2.0擴大新制一次看懂。客委會提供</em></p>
 
 客家幣2.0以「建構講客生活圈、尋轉使用客語習慣」為核心，原規劃發放對象有3類型，包括通過客語認證、客語家庭成員、國小／國中／高中修讀客語課程及參與客家藝文競賽之師生。
 
 古秀妃說，客家幣2.0推出以後，收到很多鄉親建議，認為也應開放全民，因此再加碼提供全民可領取的管道，由擁有18萬會員、不分年齡學習客語的網路平台「哈客網路學院」作為擴大對象領取客家幣的管道。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-dad01898.webp&q=75"></div><p align="center"><em>古秀妃表示，哈客網路學院網站設有許多語言專區，大家可以透過做測驗問卷、複習等時數累績。簡琬真攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-dad01898.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>古秀妃表示，哈客網路學院網站設有許多語言專區，大家可以透過做測驗問卷、複習等時數累績。簡琬真攝</em></p>
 
 古秀妃說，本次新增客家幣政策預算是2億元，不包含原先的3類對象，假使學客語的每個人都是以最高千元來計算，總共只有20萬份，鼓勵大家越早學越好，接續再去考客語認證，若通過又能拿到客家幣的獎勵。
 
 此外，客家幣2.0第一階段原3類對象自12月中起陸續發放，古秀妃說明，目前還沒收到的人不用擔心，因為資安問題，最晚會在1月15日前一定會讓大家收到。客委會會以E-mail傳送客家幣，民眾要當心客家幣的詐騙訊息，務必認明客委會唯一的官方專屬電子信箱「 [email protected] 」，並記得查看收件匣及垃圾郵件匣，不是官方的內容就不要點開。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-dad01928-2.webp&q=75"></div><p align="center"><em>古秀妃提醒，民眾當心客家幣的詐騙訊息，要認明官方唯一的電子郵件。簡琬真攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-dad01928-2.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>古秀妃提醒，民眾當心客家幣的詐騙訊息，要認明官方唯一的電子郵件。簡琬真攝</em></p>
 
 客委會指出，擴大全民參與客家幣方案，經統計認證時數及審核資格後，由客家幣服務小組以電子郵件寄送專屬加密QR Code給民眾，有意參與 哈客網路學院 認證時數獎勵活動的民眾，請至「會員資料」頁面，確認姓名、身分證字號及電子郵件信箱等個人資料均已填寫完整且正確，並勾選同意授權使用個人資料等事項，以利後續客家幣發放作業。
 
@@ -94,7 +132,7 @@
 
 高中完全免試入學135校參與 116年1/15公告簡章 【黃盛源／新竹關西四縣腔】教育部今天表示，鼓勵國中畢業生就近入學的「完全免試入學」管道，116學年度共有135所學校參與，較去年的131校略增，「完全免試入學」不採計國中教育會考成績，學生直接向學校登記，報名人數未達招生人數，就全數錄取；如果超過招生人數，則參考各...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-a76dbd58ec877f95480dd842916ac28b.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-a76dbd58ec877f95480dd842916ac28b.webp?w=1200&ssl=1&quality=75"></div>
 
 【黃盛源／新竹關西四縣腔】教育部今天表示，鼓勵國中畢業生就近入學的「完全免試入學」管道，116學年度共有135所學校參與，較去年的131校略增，「完全免試入學」不採計國中教育會考成績，學生直接向學校登記，報名人數未達招生人數，就全數錄取；如果超過招生人數，則參考各就學區免試入學作業要點，透過適當的超額比序錄取。比序後如果同分，以增額錄取核定招生名額5%為原則。簡章預計於民國116年1月15日公告。（中央社）
 
@@ -206,9 +244,9 @@
 
 【生活中心／綜合報導】 桃竹苗 地區二期稻作後的農田，即將在12月底至1月迎來盛開的金黃 花海 ，農糧署北區分署免費提供油菜、向日葵等 綠肥 種子，在 新屋 、 楊梅 、 新豐 、 湖口 、 苑裡 、 通霄 、 後龍 等約4000公頃休耕田栽種，除增加土壤有機質、蜜蜂冬季優質蜜源，也美化農村帶動觀光，創造多贏效益。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-2026-35ai-1.webp&q=75"></div><p align="center"><em>桃園草莓季開跑！35家草莓農場地圖AI即時看果況</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-2026-35ai-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>桃園草莓季開跑！35家草莓農場地圖AI即時看果況</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-2026-1-0.webp&q=75"></div><p align="center"><em>記錄人物故事與產業變遷 新竹縣《細說峨眉》等3本新書亮相</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-2026-1-0.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>記錄人物故事與產業變遷 新竹縣《細說峨眉》等3本新書亮相</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-file-1797996938.webp&q=75"></div><p align="center"><em>農業部農糧署鼓勵農民善用冬季農田休耕期間栽培綠肥作物，目前北部桃竹苗地區種植的向日葵陸續形成金黃色花海，成為冬季農田美景。農糧署提供</em></p>
 
@@ -306,7 +344,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-2026-1-0.webp&q=75"></div><p align="center"><em>記錄人物故事與產業變遷 新竹縣《細說峨眉》等3本新書亮相</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-1-1.webp&q=75"></div><p align="center"><em>彭莉惠／新族群性之後：從「被認同」到「被選擇」 回應蕭新煌教授</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-1-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>彭莉惠／新族群性之後：從「被認同」到「被選擇」 回應蕭新煌教授</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-2-4-0.webp&q=75"></div><p align="center"><em>北埔鄉立圖書館4樓設置客家書籍典藏專區，讓民眾透過閱讀認識客家文化與在地歷史。客委會提供</em></p>
 
@@ -334,15 +372,15 @@
 
 *2026-12-23 10:38｜洪藝晅*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-file-1797993495.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-file-1797993495.webp?w=1200&ssl=1&quality=75"></div>
 
 【生活中心／綜合報導】聖誕節（行憲紀念日）及元旦連假都是3天連假，交通部表示，預期將有大量返鄉、旅遊及跨年人潮，其中 高鐵預計自由座在尖峰時段，等候時間可能長達1小時以上。 交通部呼籲，台鐵及國道客運仍有6至7成的餘位，旅客可多加利用。
 
 今年聖誕節（行憲紀念日）連假為12月25日至12月27日；明年元旦連假為1月1日至1月3日。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-18-file-1797587076.webp&q=75"></div><p align="center"><em>跨年北捷42小時不打烊！南京三民、小巨蛋散場進站免費</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-18-file-1797587076.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>跨年北捷42小時不打烊！南京三民、小巨蛋散場進站免費</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-dsc08814.webp&q=75"></div><p align="center"><em>聖誕節（行憲紀念日）及元旦連假都是3天連假，交通部表示，預期將有大量返鄉、旅遊及跨年人潮。圖為高鐵雲林站自由座排隊人潮。李台源攝（資料照）</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-dsc08814.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>聖誕節（行憲紀念日）及元旦連假都是3天連假，交通部表示，預期將有大量返鄉、旅遊及跨年人潮。圖為高鐵雲林站自由座排隊人潮。李台源攝（資料照）</em></p>
 
 交通部公共運輸及監理司長胡廸琦表示，台鐵於行憲紀念日連假加開117列次，目前整體餘位尚有6成；元旦連假加開143列次，整體餘位尚有7成；2次連假，國道5號客運每日開行逾1550班次，西部國道客運每日開行逾5300班次，整體餘位尚有7成。
 
@@ -358,7 +396,7 @@
 
 *2026-12-23 09:55｜李台源*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-ai-2.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-ai-2.webp?w=1200&ssl=1&quality=75"></div>
 
 國立聯合大學客家研究學院院長、文化創意與數位行銷學系特聘教授
 
@@ -366,9 +404,9 @@
 
 一所位在苗栗的大學，靠客語AI站上全國AI獎項的舞台。獎項肯定的是方向，不只是技術：客家人的問題，應該由客家人自己訓練的AI來回答。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F06%2F2026-06-05-20261-1.webp&q=75"></div><p align="center"><em>張陳基專欄／語料、模型、服務三方向開放 讓客語AI走向「可被使用」</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/06/2026-06-05-20261-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>張陳基專欄／語料、模型、服務三方向開放 讓客語AI走向「可被使用」</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-24-20-1.webp&q=75"></div><p align="center"><em>科技賦能客家文化！聯大客院慶20週年 辦研討會聚焦AI客語復振</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/11/2026-11-24-20-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>科技賦能客家文化！聯大客院慶20週年 辦研討會聚焦AI客語復振</em></p>
 
 今天的人遇到問題，先問AI。AI的回答看似中立，其實背後是訓練它的語料與知識。當客家人問一個客語詞彙怎麼寫、一個祭祀習俗的由來、一首山歌的典故，外部模型能給的，多半是簡體中文語料與梅縣腔知識拼湊出的答案。即使教育部臺灣客語辭典已經進了外部模型的訓練資料，查得到詞，不等於懂臺灣客語：四縣、海陸、大埔、饒平、詔安、南四縣六腔的差異，客庄的族譜、祭祀與地方文史脈絡，仍然不在它的理解裡。回答得越流暢，稀釋得越徹底，久而久之，客家就會被別人定義成「客家味的華語」。解釋權不在自己手上，文化的主體性就守不住。
 
@@ -394,7 +432,7 @@
 
 客家，跈等社會、時代向前行。 客新聞「論壇」公開徵稿，廣邀關心客家公共事務个社會大眾投稿。 無論係返鄉實踐个後生、第一線教育／文化工作者，或是熱愛藝文與客庄風土的觀察家，歡迎用文字寫下現場故事與獨到建言、觀點。 今分日開始，歡迎提筆共下來關心客家公共事務！ ｜投稿請寄｜news@hakkanews.tw 信件主旨：...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-2026-1.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-2026-1.webp?w=1200&ssl=1&quality=75"></div>
 
 客新聞「論壇」公開徵稿，廣邀關心客家公共事務个社會大眾投稿。
 
@@ -414,7 +452,7 @@
 
 近日，蕭新煌教授回顧他三十年的客家研究三部曲，提出「新族群性」觀點。他說：「語言減少了，語言不太會講，客家習慣也少了，但是客家認同依舊成長。」蕭老師談的是客家已經走到哪裡，我想接著談的，是客家接下來可以往哪裡走......
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-1-1.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-1-1.webp?w=1200&ssl=1&quality=75"></div>
 
 淡江大學教育與未來設計學系助理教授、世界台灣客家聯合會理事長、客家委員會委員
 
@@ -422,7 +460,7 @@
 
 蕭老師的根據，是客委會從2004年以來的歷次客家人口及語言基礎調查。住在客庄、家裡講客語的人，認同一直最高，「這個是傳統客家認同的延續」。讓他覺得奇妙的是另一群人：「不住在客庄也不講客家話的，不講客語的客家人，他的認同也逐年上升。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796984924.webp&q=75"></div><p align="center"><em>客語漸失、客家仍在！蕭新煌修正鍾老名言：台灣政策讓認同逆勢成長</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-file-1796984924.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客語漸失、客家仍在！蕭新煌修正鍾老名言：台灣政策讓認同逆勢成長</em></p>
 
 這個發現，其實對不少人是一種鬆綁。父母搬到都市、或是跨族群通婚，讓許多年輕人從小沒有機會學客語，長久背著「不會講就不算客家人」的壓力。新族群性告訴他們，認同的門是開放的。今年在巴西參加2026海外台灣客家懇親大會，我也遇見不會說客家話、卻始終保有客家認同的鄉親。海外鄉親這份認同令人感動，但台灣擁有更好的條件，也許能讓這份認同走得更遠。
 
@@ -434,7 +472,7 @@
 
 近日不少客家先進對蕭新煌教授的新族群性觀點提出不同看法，擔心少了客家語，客家認同終究會變空，甚至憂慮客家最終將走向式微與消亡。我認為兩種看法都有道理，也有其互補。我也和這些先進一樣在意語言：設計客家的終點，仍是客語在生活中被說出口。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-len00613.webp&q=75"></div><p align="center"><em>蕭新煌日前在屏東科技大學的學術研討會中，回顧他三十年的客家研究三部曲，提出「新族群性」觀點。莊勝鴻攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-len00613.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>蕭新煌日前在屏東科技大學的學術研討會中，回顧他三十年的客家研究三部曲，提出「新族群性」觀點。莊勝鴻攝</em></p>
 
 從未來學來看，蕭老師描繪的是一條趨勢線，趨勢卻不等於必然。客語會說比例從2016年的46.8%降到2021年的38.3%，客家認同卻往上走，兩條線正在拉開。客家若只有認同在日常生活裡始終用不上，社會學者甘斯（Herbert Gans）所說的「象徵性族群認同」就會出現，「我是客家人」慢慢變成「我的祖先是客家人」。
 
@@ -446,7 +484,7 @@
 
 我在今年10月〈從五大洲回到台北〉一文提過，設計客家可以著重三個方向：走進日常、走出同溫層、以強姿態出場。走進日常，是讓客家出現在交通、校園、社群媒體和手機裡，不只出現在節慶與客家館舍中，例如主要多鐵共構的車站呈現客語標示或主視覺。走出同溫層，是讓客家走出客庄與社團，接住那些不會說客語、卻願意認同客家的人，甚至是還沒認同客家的客家人，或其他族群的人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-29-2.webp&q=75"></div><p align="center"><em>彭莉惠／從五大洲回到台北：十幾秒的祝福串起世界客家</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/10/2026-10-29-2.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>彭莉惠／從五大洲回到台北：十幾秒的祝福串起世界客家</em></p>
 
 新族群性所描述的這一群人，正是同溫層之外最有潛力的對象。以強姿態出場，是讓客家在悲情與懷舊之外，也帶著文化自信的身影出現；《茶金》用客語拍出精緻的時代劇，是很好的例子。文化不能只靠前人留下的資產，要有人繼續用客語創作。三個方向是目標，四個斷點是檢驗：前者說明客家可以往哪裡去，後者檢查路上在哪裡斷了。要把斷點接起來，可以照一個順序來做。
 
@@ -464,17 +502,17 @@
 
 *2026-12-22 15:06｜蔡依璇*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-2026-35ai-1.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-2026-35ai-1.webp?w=1200&ssl=1&quality=75"></div>
 
 【客庄中心／綜合報導】冬天迎接草莓季，除了苗栗大湖，桃園也有不少草莓農場值得走訪！桃園市政府農業局與桃園市草莓推廣協會推出「 桃園市草莓農場地圖 」，集結全市35家草莓農場，並結合AI智慧導覽，民眾出發前就能查看果園即時畫面、草莓成熟程度及人潮資訊；此外桃園草莓農場多採溫室栽培不擔心風吹雨淋，成為冬季親子出遊的新選擇。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-ab2e3add-9af6-4fa0-bf7b-02709c936d9c.webp&q=75"></div><p align="center"><em>桃園草莓農場多採溫室栽培，讓民眾不受天候影響，也能享受親手採摘草莓的樂趣。圖取自桃園好農網站</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-ab2e3add-9af6-4fa0-bf7b-02709c936d9c.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>桃園草莓農場多採溫室栽培，讓民眾不受天候影響，也能享受親手採摘草莓的樂趣。圖取自桃園好農網站</em></p>
 
 「桃園市草莓農場地圖」收錄的35家農場分布於桃園各行政區，其中以中壢區11家最多，新屋、大溪區各有6家，觀音區3家，楊梅、平鎮及八德區各2家，大園、蘆竹及龍潭區則各有1家；農場型態分為觀光採果型、生產型及體驗型，分別提供親手採果、認識在地草莓產業及多元農場體驗等不同選擇，民眾可依出遊需求安排行程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-17-1-3.webp&q=75"></div><p align="center"><em>大湖草莓季甜蜜登場 推果凍、米香新品搶攻冬季觀光商機</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-17-1-3.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>大湖草莓季甜蜜登場 推果凍、米香新品搶攻冬季觀光商機</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-936173156-1642586410483647-7504234969844070608-n.webp&q=75"></div><p align="center"><em>桃園農業局與桃園市草莓推廣協會推出「桃園市草莓農場地圖」，集結全市35家草莓農場，便民眾規劃冬季採果行程。圖取自桃園好農臉書</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-936173156-1642586410483647-7504234969844070608-n.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>桃園農業局與桃園市草莓推廣協會推出「桃園市草莓農場地圖」，集結全市35家草莓農場，便民眾規劃冬季採果行程。圖取自桃園好農臉書</em></p>
 
 地圖整合桃園市各區草莓農場資料，包括農場分布、特色介紹、營業時間、參考費用、草莓品種、停車資訊、付款方式及聯絡電話等，並串接Google導航，方便民眾查詢農場資訊及規劃交通路線。
 
@@ -492,37 +530,37 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 *2026-12-22 14:47｜更新：2026-12-22 16:50｜張鈺昀*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-file-1797922046.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-file-1797922046.webp?w=1200&ssl=1&quality=75"></div>
 
 【張鈺昀 / 苗栗報導】位在苗栗明德水庫旁逾60年歷史的「南昌製茶廠」，近年由第二代茶廠繼承人陳美玉返鄉接手，在外地經營服飾店近20年的她，因不捨家中酸柑茶手藝失傳，決定回來接棒並創立「養茶三味」，她透過木槌撞茶與手作體驗，將繁瑣的酸柑茶九蒸九曬轉化為適合大眾參與的課程，讓遊客能親手參與製作與敲碎茶磚，認識客家酸柑茶。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-2026-1-1.webp&q=75"></div><p align="center"><em>沒有虎頭柑也能體驗！苗栗「養茶三味」改用檸檬做酸柑茶</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-2026-1-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>沒有虎頭柑也能體驗！苗栗「養茶三味」改用檸檬做酸柑茶</em></p>
 
 現年60歲的陳美玉回憶，早期苗栗明德茶區是全台前兩大的產區，南昌製茶廠由父親與同輩的兄弟們共同經營，每逢採茶製茶旺季甚至會外聘台南玉井的婦女們駐廠採茶製茶近一個月，村裡的小孩也都會來茶廠打工幫忙。
 
 長大後她離鄉經營服飾店近20年，但因不捨家中酸柑茶手藝失傳，加上在網路上看到酸柑茶食療價值的報導，便決定回鄉接手並創立「養茶三味」，「媽媽對茶的專注與熱情是我學不來的。」陳美玉說，母親對茶的堅持代表傳統茶農的精神，過去她常聽不進去母親的叮嚀，如今回想起來，這些經驗反而幫助她轉型推廣客家茶文化。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-1000013971-scaled-2.webp&q=75"></div><p align="center"><em>陳美玉為店內顧客泡茶。張鈺昀攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-1000013971-scaled-2.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>陳美玉為店內顧客泡茶。張鈺昀攝</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-33241-scaled-1.webp&q=75"></div><p align="center"><em>陳美玉女士分享自身故事與返鄉接手茶葉工作的想法。李禹璇攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-33241-scaled-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>陳美玉女士分享自身故事與返鄉接手茶葉工作的想法。李禹璇攝</em></p>
 
 返鄉接手後，陳美玉以手作體驗來推廣自家茶品，她強調：「要親手製作體驗，才能產生感覺跟連結。」她希望讓酸柑茶融入日常飲茶生活，讓大人與小孩都能輕鬆參與，但要把質地堅硬的酸柑茶磚推廣給大眾並不容易，過去敲茶磚（撞茶）被視為繁重的粗活，「一開始我根本不敢讓客人敲，這太累了。」陳美玉笑著說，沒想到隨著茶磚碎裂、茶香散開，遊客不僅能近距離感受酸柑茶的氣味，也覺得撞茶很紓壓，於是她便在店內設置了木柱體驗區，讓遊客親身體驗撞茶過程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-1000013769-scaled-1.webp&q=75"></div><p align="center"><em>撞茶木柱體驗區，遊客撞茶時會感覺紓壓。張鈺昀攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-1000013769-scaled-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>撞茶木柱體驗區，遊客撞茶時會感覺紓壓。張鈺昀攝</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-1000013820-scaled-1.webp&q=75"></div><p align="center"><em>酸檸茶製作之裁出頂蓋。張鈺昀攝</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-1000013909-scaled-1.webp&q=75"></div><p align="center"><em>現場民眾撞茶體驗畫面。張鈺昀攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-1000013909-scaled-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>現場民眾撞茶體驗畫面。張鈺昀攝</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-1000013787-scaled-1.webp&q=75"></div><p align="center"><em>養茶三味手作體驗空間，可讓遊客手作體驗。張鈺昀攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-1000013787-scaled-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>養茶三味手作體驗空間，可讓遊客手作體驗。張鈺昀攝</em></p>
 
 除了撞茶，陳美玉也設計了四季皆宜的手作體驗，客家酸柑茶源自先民不捨過年祭拜的虎頭柑浪費，便將果肉掏空結合茶葉與草藥加工保存。陳美玉說，九蒸九曬本質上是「蒸很久、曬很久」，並不是剛好蒸曬各九次，而是須反覆蒸、壓、曬、烘，這些工序至少須歷三個月才能完成。
 
 陳美玉說，考量虎頭柑僅在冬季產出，為了讓遊客一年四季都能參與手作體驗，她也用檸檬研發「酸檸茶DIY」，引導參與者經歷開蓋、掏肉、收汁揉茶、填茶壓實等完整工法。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-1000013893-scaled-1.webp&q=75"></div><p align="center"><em>現場民眾體驗製作的酸檸茶。許嘉妤攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-1000013893-scaled-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>現場民眾體驗製作的酸檸茶。許嘉妤攝</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-1000013798-scaled-1.webp&q=75"></div><p align="center"><em>不同品種、大小之檸檬製成的酸檸茶磚成品。張鈺昀攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-1000013798-scaled-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>不同品種、大小之檸檬製成的酸檸茶磚成品。張鈺昀攝</em></p>
 
 「認識客家可以從一杯茶開始。」看著許多走進茶藝館、親手填茶撞茶的遊客，陳美玉認為，推廣傳統文化最大的挑戰在於「知曉的人太少」，只要提供親手接觸的機會，就容易讓民眾產生興趣。
 
@@ -538,19 +576,19 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 文／楊國鑫 長年深耕台灣客家研究，專注客家歌謠與客家議題，現任教於新竹縣內思高工 《家在九芎林》的作者徐仁修大師，捎來一張芎林樵坪做戲的照片，頓時將我帶回童年。我彷彿是那個站在戲棚下的小孩，看著各庄頭大大小小的人們，陸續往廣福宮廟坪聚集。一張老照片，喚醒的不只是做戲的場景，更是整個庄頭共同的生活記憶。 楊國鑫／《家在九...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-2026-1-0.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-2026-1-0.webp?w=1200&ssl=1&quality=75"></div>
 
 長年深耕台灣客家研究，專注客家歌謠與客家議題，現任教於新竹縣內思高工
 
 《家在九芎林》的作者 徐仁修 大師，捎來一張 芎林 樵坪做戲的照片，頓時將我帶回童年。我彷彿是那個站在戲棚下的小孩，看著各庄頭大大小小的人們，陸續往廣福宮廟坪聚集。一張老照片，喚醒的不只是做戲的場景，更是整個庄頭共同的生活記憶。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-2026-1.webp&q=75"></div><p align="center"><em>楊國鑫／《家在九芎林》：徐仁修筆下的童年與故鄉</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-2026-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>楊國鑫／《家在九芎林》：徐仁修筆下的童年與故鄉</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-2026-1.webp&q=75"></div><p align="center"><em>楊國鑫／竹塹城東的人，怎麼這麼愛打來打去</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-2026-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>楊國鑫／竹塹城東的人，怎麼這麼愛打來打去</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-1973.webp&q=75"></div><p align="center"><em>芎林樵坪做戲。1973，芎林廣福宮。徐仁修攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-1973.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>芎林樵坪做戲。1973，芎林廣福宮。徐仁修攝</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-19842026.webp&q=75"></div><p align="center"><em>徐仁修著《家在九芎林》，皇冠雜誌1984年出版的版本。2026，楊國鑫翻拍</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-19842026.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>徐仁修著《家在九芎林》，皇冠雜誌1984年出版的版本。2026，楊國鑫翻拍</em></p>
 
 做戲，其實是酬神戲。這張樵坪做戲的照片，戲棚正對著廣福宮，演的是給神明與庄民看的戲。有人是去看戲，有人卻是去看仙楂仔；對當年的孩子而言，戲棚下的熱鬧，可不只有舞台上的戲。
 
@@ -562,7 +600,7 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 如今褲袋有錢，卻再也買不到那種自己丟、自己烤的魷魚。那份滋味，早已成為童年獨有的記憶。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-1998.webp&q=75"></div><p align="center"><em>陳永淘的〈大戲〉這首歌，描寫街上做戲時，孩子想盡辦法偷跑去看戲的情景。1998，新北市淡水捷運站。楊國鑫攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-1998.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>陳永淘的〈大戲〉這首歌，描寫街上做戲時，孩子想盡辦法偷跑去看戲的情景。1998，新北市淡水捷運站。楊國鑫攝</em></p>
 
 陳永淘的〈大戲〉，描寫街上做戲時，孩子想盡辦法偷跑去看戲的情景。大人不讓小孩去看戲，因為還有一大堆農事要做；孩子卻趁大人不注意，從雞栖（gaiˋ ziˇ）偷偷爬出去，在河壩洗掉一身雞屎，再摸黑趕往戲棚。
 
@@ -572,7 +610,7 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 照片裡，樵坪做戲的觀眾，許多都戴著笠嫲；若連做幾天戲，田園恐怕真要荒蕪了！阿淘真有本事，連那麼小的雞栖洞，都能讓孩子爬出去看戲。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-1990.webp&q=75"></div><p align="center"><em>新竹縣長范振宗(左)講做戲中演皇帝的故事，鄭榮興校長(右)很會做戲。1990，新竹縣政府大禮堂。楊國鑫攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-1990.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新竹縣長范振宗(左)講做戲中演皇帝的故事，鄭榮興校長(右)很會做戲。1990，新竹縣政府大禮堂。楊國鑫攝</em></p>
 
 戲棚上的皇帝，看起來威風八面，其實也有說不出的無奈。我記得，很久以前新竹有一位競選連任的縣長候選人，在政見發表會上說，別以為縣太爺權力很大，有時候就像戲棚上的皇帝。
 
@@ -587,44 +625,6 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 我常想，他的人生還真是圓滿。看完一場戲，帶著滿足的心情回家，在路途中安然離世。戲棚下，有人看戲，有人做生意，有人追逐童年的快樂，也有人在戲棚頂演著人生。
 
 標籤：做戲、家在九芎林、廣福宮、徐仁修、新竹縣、楊國鑫、樵坪、芎林、芎林鄉
-
-
----
-### 【易誤解】網傳影片：臺灣沐浴乳甲醛標準是歐盟100倍？混淆總量上限與警語門檻
-
-*2026-12-24 04:00｜MyGoPen事實查證網站*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1798016809155.webp&q=75"></div>
-
-編按：《客新聞》與《MyGoPen》合作反詐騙，將提供「事實查核」、「詐騙破解」等相關新聞訊息，本篇文章由《MyGoPen》提供，若疑似遭到詐騙，仍有疑問可撥打「165」反詐騙專線。
-
-（1）臺灣、歐盟皆管制個別防腐劑用量，但臺灣另訂游離甲醛總上限 1000 ppm，歐盟未設總量上限、改靠安全評估把關，故消基會稱「我國限量標準較歐盟低」。
-
-（2）傳言將上述游離甲醛總限量 1000 ppm，與歐盟「加註警語」的門檻 10 ppm 混為一談。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEh-fNpTZN4bKgC4L35wAYzeLQ810jNZzy1uBeVGmsvkRr6E-ph6vBQUeXQPHYNjshF_PxQXWrun1Uo3vTmbv6k6oj1BQ-Y9-Q8OsJ6Us0JObfLJVqEoP4puoBcldRstZPE3EzDEvutqAg_7PJV-B7_y9LavNFW7hcsM8cCvjynCKwP-WnHz7MsH3ZWrPq8%2Fs1600%2Fsocial-cover-1798016809155.png&q=75"></div>
-
-洗澡恐接觸一級致癌物？13款洗沐品驗出甲醛，你家那瓶中了嗎？ #洗沐品 #甲醛 #歐盟 #消基會
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgi2RIU5aXVd9nuA_G5LqRqOg6u_Z05YFq3CPLt2LCTU54DJVZjVXxRKN81j2-aFcBaRXmAzI-u7rB9J2XVaOjMOBaPzkEzlb7QWXuzLjM1BWSXQqzaZdAHxWlm_qjiwm7uFaWSfytmLLPT33G8rM5wNqM6X0E4dqh4Sc-_GdFd2-cIfTYCAbQh8OeDFQM%2Fs1600%2Fimage%2B%281%29-stamped.png&q=75"></div>
-
-傳言提到「食藥署規定，總釋出游離甲醛不得超過 1000 ppm，因此他們全數都能過關」、「不過對比歐盟在 2022 年從 500 ppm 大幅下修到 10 ppm，兩者相差甚遠」。由於傳言提到「消基會抽樣 19 件商品，有 13 件檢出游離甲醛」，MyGoPen 查詢消基會官網，消基會確實於 12 月 3 日 發布新聞 ，重點包括：
-
-（1）新聞稿標題為「2026 化粧品類防腐劑 （甲醛釋放類型防腐劑風險探討）調查測試 呼籲政府參考歐英標準增訂『釋放甲醛』警語標示 並加嚴嬰幼兒商品之游離甲醛限量或禁用規範」。 （2）測試 19 件樣品甲醛含量、13 件檢出，其中 1 件檢出 10 ppm，含量介於 11 到 20 ppm 之間有 3 件，含量介於 160 到 290 ppm 之間有 6 件。 （3） 含量介於 300 到 380 ppm 之間有 3 件，為「娜奧美咖啡因胺基酸清爽洗髮精」、「貝恩嬰兒沐浴精」及「屈臣氏玫瑰紫蘭花清香潔手液」。13 件甲醛檢出量均低於「化粧品防腐劑成分名稱及使用限制表」限制規定量 1000 ppm，符合規定。 （4）雖然我國「限量標準」較歐盟限量低，但歐盟於 2022 年將「警語門檻」由 500 ppm，大幅下修至 10 ppm，警語內容為「releases formaldehyde（釋放甲醛）」，自 2024 年 7 月 31 日起新品須符合新規，2026 年 7 月 31 日後舊品全面退出歐盟市場。 （5）游離甲醛已被國際癌症研究機構列為一級致癌物，本次測試中有 1 件嬰幼兒沐浴精檢出游離甲醛超過 300 ppm，雖然符合規定，但消基會仍建議主管機關參考歐盟的規範，研議強制相關商品應標示「釋放甲醛」等相關警語，特別是針對兒童及嬰幼兒的清潔保養用品要有更嚴格的規範。
-
-也就是說， 消基會原始新聞稿中明確說明臺灣的限量標準是 1000 ppm、抽驗的產品都符合法規 。這也是為什麼傳言影片中的官員公開說：我國管理原則與歐盟一致。
-
-傳言提到「歐盟在 2022 年從 500 ppm 大幅下修到 10 ppm，兩者相差甚遠」，但消基會新聞稿又提到「雖然我國限量標準較歐盟限量低」，針對這個不太一致的地方，MyGoPen 查詢發現，歐盟是針對准用的各種「甲醛釋放型防腐劑」、也就是防腐劑化合物本身 訂定個別標準 ，例如：
-
-DMDM hydantoin 上限為 0.6%（6000 ppm，附錄五第 33 項） Imidazolidinyl urea 上限為 0.6%（6000 ppm，第 27 項） Diazolidinyl urea 上限為 0.5%（5000 ppm，第 46 項） Bronopol 上限為 0.1%（1000 ppm，第 21 項）
-
-這些針對防腐劑化合物本身的規定，臺灣食藥署也都相同，但實際上產品水解後能釋放出來的游離甲醛遠低於這些標準，所以臺灣多訂了一條「總釋出之游離甲醛量不得超過 1000 ppm」的總量天花板，而歐盟現行法規則未另外訂定游離甲醛總上限、而是用上市前的安全評估機制來把關，這也是為何消基會新聞稿說「我國限量標準較歐盟限量低」的原因。
-
-此外，從消基會新聞稿標題也能知道，整件事情的重點是「警語標示」，但傳言影片將 1000 ppm 和 10 ppm 二件事混為一談，傳言不同片段的前後說法對不起來，一下子官員說「我國管理原則與歐盟一致」，一下子記者又說「不過對比歐盟在 2022 年從 500 ppm 大幅下修到 10 ppm，兩者相差甚遠」，民眾聽完一頭霧水，搞不清楚到底是臺灣算合法、還是超標歐盟 100 倍， 傳言跳躍敘述、局部呈現，為部分錯誤的誤導資訊 。
-
-總結而言，傳言影片將「臺灣限量標準 1000 ppm」和「歐盟加註警語的標準 10 ppm」混為一談，傳言為部分正確、部分錯誤的資訊。
-
-歐盟 Annex V：准用防腐劑清單 EUR-Lex 歐盟 2022/1181 號規則：甲醛警語標示 消基會：2026 化粧品類防腐劑調查測試
 
 
 ---
@@ -796,7 +796,7 @@ Facebook 短片以「移工補助33萬」為題，轉載中天新聞畫面；新
 
 【生活中心／桃園報導】 桃園市 兒童美術館 推出年度主題展「巴魯巴的謎題」，邀集11位國內外藝術家參與，以藝術觀念、幾何圖形、物件雕塑、錄像、大自然的聲響與故事為靈感，發想六道謎題展區，展期自23日起至2027年5月23日，邀請大小朋友入館參觀，透過觀察、體會的過程，創造屬於自己的「巴魯巴」作品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-2026-35ai-1.webp&q=75"></div><p align="center"><em>桃園草莓季開跑！35家草莓農場地圖AI即時看果況</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-2026-35ai-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>桃園草莓季開跑！35家草莓農場地圖AI即時看果況</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-28-253.webp&q=75"></div><p align="center"><em>開館2年突破53萬人次 桃園兒童美術館獲4.5顆星</em></p>
 
@@ -866,7 +866,7 @@ Facebook 短片以「移工補助33萬」為題，轉載中天新聞畫面；新
 
 【生活中心／綜合報導】把握冬至好天氣！氣象專家吳德榮表示，今（22）天白天起至週四（24日）回溫，北舒適、南微熱，各地早晚偏涼微冷，不過到了耶誕節（25日起）將變天，連假北部、東半部轉有雨，預估為首波強烈大陸冷氣團等級，有機會再創入冬新低溫紀錄。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-17-1-3.webp&q=75"></div><p align="center"><em>大湖草莓季甜蜜登場 推果凍、米香新品搶攻冬季觀光商機</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-17-1-3.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>大湖草莓季甜蜜登場 推果凍、米香新品搶攻冬季觀光商機</em></p>
 
 中央大學大氣科學系兼任副教授吳德榮在氣象應用推廣基金會的「洩天機教室」專欄表示，最新（21日20時）歐洲（ECMWF）模式模擬顯示，今（22）天白天起至週四（24日）冷空氣漸減弱，氣溫逐日漸升，各地晴朗穩定，東半部偶有局部零星降雨的機率，明起中南部晨間易起霧。
 
@@ -1182,7 +1182,7 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 *2026-12-23 10:16｜廖文琪*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-2026-1-0.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-2026-1-0.webp?w=1200&ssl=1&quality=75"></div>
 
 【生活中心／新竹報導】記錄下新竹文史研究與人物訪談的三本新書《細說 峨眉 歷史人物故事》、《薪火竹光－新竹縣百年人物訪談錄III》及《從田園到 晶圓 ：竹縣與竹科的共生和變遷》正式亮相，三本書透過訪談、田調與資料蒐集，記錄下新竹縣從農田到半導體產業變遷的在地人物生命記憶。
 
@@ -1292,34 +1292,6 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 
 ---
-### 台東培育托育生力軍　祭出最高6000元考照、就業雙重獎勵
-
-*2026-12-21 18:02｜廖文琪*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-file-1797839828-e1797840196602.webp&q=75"></div>
-
-【生活中心／綜合報導】 台東縣 政府近日舉辦「托育人員職前訓練市區B班」結業典禮，26名學員順利完成126小時專業課程及實務訓練，並推出考照及就業雙重獎勵措施，學員結訓後2年內取得托育人員技術士證照，可獲得3000元獎勵金，實際投入托育職場服務，再加碼3000元就業獎勵金，實質鼓勵學員取得專業證照、進一步投入 托育 服務，為地方注入新力量。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-file-1797830127.webp&q=75"></div><p align="center"><em>跨越濁水溪的文化守護！龍潭三坑永福宮迎回「一甲子門神」</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-17-1-3.webp&q=75"></div><p align="center"><em>大湖草莓季甜蜜登場 推果凍、米香新品搶攻冬季觀光商機</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-file-1797839829-e1797840175433.webp&q=75"></div><p align="center"><em>台東縣政府委託台東大學辦理「115年度托育人員職前訓練市區B班」，為在地培育托育服務的人才。台東縣政府提供</em></p>
-
-台東縣府表示，訓練自8月29日起，共有30名學員參訓，歷經126小時的專業課程及實務操作訓練後有26名順利結訓，並透過考照輔導及就業獎勵措施，協助學員將專業技能轉化為就業力，為台東在地托育服務注入新力量。
-
-饒慶鈴縣長表示，近年積極打造「敢生、願養、樂育」育兒支持網絡，從婚後孕前健康檢查補助、新生兒罕見疾病篩檢、提高生育補助，到免費到宅育兒指導服務、布建社區公共托育家園及公私協力托嬰中心等；完善的托育服務除充足的服務據點外，仰賴專業人才的投入，透過職業培訓創造托育就業機會，並讓家長安心就業、孩子獲得優質照顧。
-
-社會處長陳淑蘭指出，本次訓練兼顧專業理論與實務操作，課程涵蓋嬰幼兒照護技術、健康照護、托育環境與安全、活動設計、親職教育及社會資源運用等專業知能，今年委託台東專科學校辦理市區A班，28名結訓學員中，有23名報名參加證照考試，其中21名順利取得托育人員技術士證照，考取率高達91.3%，展現職業訓練的具體成效，也期勉本次結訓學員延續亮眼成果，順利取得證照，開啟職涯新篇章。
-
-社會處進一步說明，為降低學員從結訓到就業的門檻，除由承訓單位協助學員報名托育人員技術士證照考試外，亦推出考照及就業雙重獎勵措施，凡參加今年度托育人員職前訓練者，於結訓後2年內取得托育人員技術士證照，可獲得3000元考照獎勵金；於結訓後2年內實際投入托育職場服務，再加碼核發3000元就業獎勵金，符合兩項獎勵資格者最高可獲6000元，鼓勵學員從取得專業證照進一步邁向就業。
-
-縣府將持續透過「專業培訓、輔導考照、就業獎勵」三大支持措施，培育更多在地專業人才，讓職業訓練與地方就業需求緊密接軌，在促進民眾就業的同時，充實托育服務量能，為臺東家庭打造更完善、更安心的育兒支持環境。
-
-標籤：人才培訓、公共托育、台東縣、就業、托育、托育人員技術士證照、托育人才、托育服務、獎勵金、考照
-
-
----
 ### 山邊媽祖12/12淡水老街遶境開放鑽轎腳　交通管制一次看
 
 *2026-12-10 18:04｜蔡依璇*
@@ -1339,6 +1311,34 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 警方提醒，信眾排隊鑽轎腳時務必依序前進，切勿推擠或跨越管制線，以免與一般逛街遊客發生碰撞；用路人則應盡量避開遶境路線及管制路段，車輛可停放周邊停車場後再步行進入，並以搭乘大眾運輸工具為主，節省時間。
 
 標籤：交通管制、大台北懷古贊境之旅、媽祖、山邊媽、山邊媽祖、徒步遶境、新北、淡水交通管制、淡水繞境、淡水老街
+
+
+---
+### 台東培育托育生力軍　祭出最高6000元考照、就業雙重獎勵
+
+*2026-12-21 18:02｜廖文琪*
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-file-1797839828-e1797840196602.webp?w=1200&ssl=1&quality=75"></div>
+
+【生活中心／綜合報導】 台東縣 政府近日舉辦「托育人員職前訓練市區B班」結業典禮，26名學員順利完成126小時專業課程及實務訓練，並推出考照及就業雙重獎勵措施，學員結訓後2年內取得托育人員技術士證照，可獲得3000元獎勵金，實際投入托育職場服務，再加碼3000元就業獎勵金，實質鼓勵學員取得專業證照、進一步投入 托育 服務，為地方注入新力量。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-file-1797830127.webp&q=75"></div><p align="center"><em>跨越濁水溪的文化守護！龍潭三坑永福宮迎回「一甲子門神」</em></p>
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-17-1-3.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>大湖草莓季甜蜜登場 推果凍、米香新品搶攻冬季觀光商機</em></p>
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-file-1797839829-e1797840175433.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>台東縣政府委託台東大學辦理「115年度托育人員職前訓練市區B班」，為在地培育托育服務的人才。台東縣政府提供</em></p>
+
+台東縣府表示，訓練自8月29日起，共有30名學員參訓，歷經126小時的專業課程及實務操作訓練後有26名順利結訓，並透過考照輔導及就業獎勵措施，協助學員將專業技能轉化為就業力，為台東在地托育服務注入新力量。
+
+饒慶鈴縣長表示，近年積極打造「敢生、願養、樂育」育兒支持網絡，從婚後孕前健康檢查補助、新生兒罕見疾病篩檢、提高生育補助，到免費到宅育兒指導服務、布建社區公共托育家園及公私協力托嬰中心等；完善的托育服務除充足的服務據點外，仰賴專業人才的投入，透過職業培訓創造托育就業機會，並讓家長安心就業、孩子獲得優質照顧。
+
+社會處長陳淑蘭指出，本次訓練兼顧專業理論與實務操作，課程涵蓋嬰幼兒照護技術、健康照護、托育環境與安全、活動設計、親職教育及社會資源運用等專業知能，今年委託台東專科學校辦理市區A班，28名結訓學員中，有23名報名參加證照考試，其中21名順利取得托育人員技術士證照，考取率高達91.3%，展現職業訓練的具體成效，也期勉本次結訓學員延續亮眼成果，順利取得證照，開啟職涯新篇章。
+
+社會處進一步說明，為降低學員從結訓到就業的門檻，除由承訓單位協助學員報名托育人員技術士證照考試外，亦推出考照及就業雙重獎勵措施，凡參加今年度托育人員職前訓練者，於結訓後2年內取得托育人員技術士證照，可獲得3000元考照獎勵金；於結訓後2年內實際投入托育職場服務，再加碼核發3000元就業獎勵金，符合兩項獎勵資格者最高可獲6000元，鼓勵學員從取得專業證照進一步邁向就業。
+
+縣府將持續透過「專業培訓、輔導考照、就業獎勵」三大支持措施，培育更多在地專業人才，讓職業訓練與地方就業需求緊密接軌，在促進民眾就業的同時，充實托育服務量能，為臺東家庭打造更完善、更安心的育兒支持環境。
+
+標籤：人才培訓、公共托育、台東縣、就業、托育、托育人員技術士證照、托育人才、托育服務、獎勵金、考照
 
 
 ---
@@ -1500,7 +1500,7 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 *2026-12-11 18:47｜莊勝鴻*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796984924.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-file-1796984924.webp?w=1200&ssl=1&quality=75"></div>
 
 【莊勝鴻／屏東報導】總統府資政、中央研究院社會學研究所特聘研究員蕭新煌今天發表專題演講時指出，許多人憂心客語消失、客家就會消失，但他經過30年的研究，發現雖然客語逐年流失，但客家認同卻逐年上升，主因就是客委會的客家政策促成、誘發並持續了客家認同；蕭新煌表示，客家文學大老鍾肇政生前說「客家話沒了，客家人就沒了」，他認為要做一些修正：「客語慢慢消失了，但客家還是存在。」
 
@@ -1514,7 +1514,7 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 根據客委會自2004年起歷年的「客家人口及語言基礎調查」，住在客庄、家中仍講客語的民眾，客家認同度一直最高；但蕭新煌說，最奇妙的是「不住在客庄也不講客家話的、不講客語的客家人，他的客家認同也逐年上升。」他對此現象回顧過往的研究，發現政府的客家政策影響很大。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-len00613.webp&q=75"></div><p align="center"><em>蕭新煌表示，20年前他對政府舉辦客家慶典的作法並不重視，也無法評估對客家復振是否有幫助。莊勝鴻攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-len00613.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>蕭新煌表示，20年前他對政府舉辦客家慶典的作法並不重視，也無法評估對客家復振是否有幫助。莊勝鴻攝</em></p>
 
 蕭新煌表示，2008年他與其他學者評估客家運動20年成效時，對於台北、新北等地舉辦的義民節等節慶，並沒有意識到這類的慶典活動對客家有什麼影響；但再經過了10年、也就是30年的長期觀察，他的看法有了轉變，他說：「20年前我不太重視這個慶典，但現在我非常重視這個慶典。」他說，由政府主辦或支持地方舉辦的活動，能夠「讓慶典來提醒我們是客家人」，在語言慢慢消失時，認同還能繼續成長，「就是靠這些公共政策」，且「這一點，東南亞沒有，全世界沒有，台灣只有。」
 
@@ -1570,6 +1570,28 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 
 ---
+### 中選會公布　8席立委補選明年3月13日投票
+
+*2026-12-18 17:13｜更新：2026-12-18 17:42｜李台源*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-18-313-1.webp&q=75"></div>
+
+【李台源／綜合報導】九合一大選後共有8席區域 立委 因當選縣市長而須補選， 中央選舉委員會 今天會議討論通過，第11屆立法委員缺額補選投票日期，定於明年年3月13日（星期六）舉行投票。
+
+中選會表示，依115年地方公職人員選舉選舉結果，立委何欣純當選台中市長、立委陳亭妃當選台南市長、立委賴瑞隆當選高雄市長、立委陳素月當選彰化縣縣長、立委劉建國當選雲林縣縣長、立委蔡易餘當選嘉義縣縣長、立委陳玉珍當選金門縣縣長、立委王美惠當選嘉義市市長。各該當選人於今年12月25日宣誓就職，立委補選依法應於明年3月24日前完成補選投票。
+
+中選會表示，補選投票日期在17日邀集考選部、教育部、經濟部、內政部民政司、內政部戶政司、內政部資訊服務司、內政部警政署、台中市、台南市、高雄市、彰化縣、雲林縣、嘉義縣、金門縣、嘉義市選舉委員會召開協調會議會商，投票日期擬訂於明年3月6日或3月13日，並提請中選會委員會議審議決定。
+
+中選會表示，考量法定補選完成投票期限等各項因素，今日委員會議討論通過缺額補選投票日期定為2027年3月13日，投票起止時間為上午8時至下午4時。
+
+中選會也公布重要選務工作日程：今年12月29日發布選舉公告；12月31日公告候選人登記日期及必備事項；2027年1月4日至1月8日受理候選人登記申請；1月8日政黨推薦之候選人政黨撤回其推薦截止；1月26日前審定候選人名單，並通知抽籤；2月3日候選人抽籤決定號次；2月21日選舉人名冊編造完成。
+
+3月2日公告候選人名單；3月3日至3月12日舉辦公辦政見發表會；3月9日前公告選舉人人數；3月13日投票、開票；3月19日前審定當選人名單；3月19日公告當選人名單；3月24日前發給當選證書；4月18日前通知候選人領取補貼之競選費用。
+
+標籤：中央選舉委員會、中選會、何欣純、內政部戶政司、內政部民政司、內政部警政署、內政部資訊服務司、劉建國、台中、台中市
+
+
+---
 ### 520新內閣／古秀妃投身客家逾30年　豐富實務歷練成出線關鍵
 
 *2024-04-19 11:56｜更新：2024-04-19 11:56｜要聞中心*
@@ -1601,33 +1623,3 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 「語言」是重要政策 客委會準主委古秀妃：語言若存續，文化就存續
 
 標籤：古秀妃、客家委員會
-
-
----
-### 雲林縣長今驗票！查驗35萬張選票　160名警力戒備、估一週出爐
-
-*2026-12-07 14:07｜洪藝晅*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-35-160-0.webp&q=75"></div>
-
-【生活中心／綜合報導】雲林地方法院今（7）天派出13組人力，展開雲林縣長選舉重新計票，總共638個票匭、逾35萬張選票，藍綠陣營也紛紛派出驗票小組輪班，確保過程公平公正公開，雲林縣警察局也派出逾160名警力戒備，以維護現場秩序；驗票須在法定20日期限內完成，最終雲林縣長「花落誰家」，預估結果出爐需一週的時間。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-754b9a9b4186bf8553f68de5e646de63m.webp&q=75"></div><p align="center"><em>雲林地方法院7日派出13組人力，展開雲林縣長選舉重新計票，總共638個票匭、逾35萬張選票，藍綠陣營也派出驗票小組輪班，確保過程公平公正公開，逐張確認選票；雲林縣警察局為維護現場秩序，派出警力戒備。中央社</em></p>
-
-根據中央選舉委員會統計，雲林縣長候選人得票數分別為，吳炳輝（無黨）3103票、張嘉郡（國民黨）17萬8184票、劉建國（民進黨）17萬8357票、林佳瑜（無黨）2829票；張嘉郡以173票之差，敗給當選人劉建國，張嘉郡隨後依法向法院提出驗票聲請，主張全面重新驗票。
-
-雲林地方法院工作人員和藍綠陣營驗票小組成員今天早上依序進入雲林縣選委會，經身分查驗後，展開驗票作業。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-03-1-3.webp&q=75"></div><p align="center"><em>雲林縣長候選人得票數張嘉郡（國民黨）17萬8184票、劉建國（民進黨）17萬8357票；張嘉郡以173票之差，敗給當選人劉建國，張嘉郡隨後依法向法院提出驗票聲請驗票。范修語攝</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-24-913243609-29527406226863055-2881958744001621836-n.webp&q=75"></div><p align="center"><em>雲林縣長候選人得票數張嘉郡（國民黨）17萬8184票、劉建國（民進黨）17萬8357票；張嘉郡以173票之差，敗給當選人劉建國，張嘉郡隨後依法向法院提出驗票聲請驗票。資料照，翻攝自張嘉郡臉書</em></p>
-
-雲林地方法院庭長兼發言人王子榮說，法院從今天起針對雲林縣長選舉啟動行政驗票作業，逾35萬張選票需逐一清點，因此規劃調配13組人力，由13名法官主責，各搭配2名法院人員協助，加上藍綠雙方可各派13名代表，每桌共5人核對。
-
-王子榮表示，驗票時程分為上、下午兩時段密集進行，整體作業將依選罷法規定，在20日法定期限內完成，預估作業時間至少需耗時一週，要求雙方理性平和、遵守法官裁示，並嚴禁使用手機側錄，且逐張確認選票。
-
-民進黨中央組織部主任劉厚承指出，由15名律師、30名熟悉選務的人員及5名黨部人員組成驗票小組，劉建國本人則全力專注於縣政規劃與發展，並期盼驗票迅速、公正、公開落幕，讓雲林縣大步向前。
-
-張嘉郡陣營驗票小組由20名律師、30名有經驗的非現職選務人員、服務處人員組成，張嘉郡委任律師朱啓人強調，張嘉郡提出行政驗票是法律賦予候選人正當權利，除了釐清最終正確投票結果外，更重要的是對支持張嘉郡的17萬多名選民負責，將全力配合法院，確保每張選票均獲正確計算。
-
-標籤：中央選舉委員會、劉建國、吳炳輝、張嘉郡、得票、票匭、藍綠、警力、選票、選舉

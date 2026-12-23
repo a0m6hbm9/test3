@@ -2282,6 +2282,26 @@ MIA „Rossiya Segodnya“
 
 
 ---
+### 联合国大会已任命波拉德自1月1日起担任代理秘书长
+
+*2026-12-24 06:12｜俄罗斯卫星通讯社*
+
+俄罗斯卫星通讯社联合国12月24日电 卫星通讯社记者12月23日报道称，联合国大会根据安理会的建议，任命凯瑟琳·波拉德自1月1日起担任联合国代理秘书长。
+
+12月21日，联合国安理会成员国批准了波拉德出任联合国临时负责人一职的提名。当时，新任的遴选进程陷入僵局。现任联合国秘书长古特雷斯的任期将于12月31日结束。
+
+联合国大会第81届会议主席哈利勒·拉赫曼宣布：“凯瑟琳·波拉德被任命为联合国代理秘书长，任期自2027年1月1日至2027年2月28日。”
+
+由此，波拉德成为首位担任这一职务的女性。她的任命以鼓掌方式通过，未进行正式投票。
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/16/1074759978_0:319:960:703_1920x0_80_0_0_2b789f652e225b896857eba2208299f7.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>凯瑟琳·波拉德 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+
+联合国安理会建议任命凯瑟琳·波拉德为临时秘书长
+
+標籤：国际、联合国、秘书长
+
+
+---
 ### 英国海上贸易行动办公室表示一艘油轮在伊拉克巴士拉市以南海域遇袭
 
 *2026-12-24 04:30｜俄罗斯卫星通讯社*
@@ -2294,7 +2314,7 @@ MIA „Rossiya Segodnya“
 
 英国海上贸易行动办公室进一步表示，事件发生于世界协调时间12月23日10时48分。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102929/69/1029296977_0:119:1100:559_1920x0_80_0_0_575e4e8160020937f3fe3d1533ae7922.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>波斯湾 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102929%2F69%2F1029296977_0%3A119%3A1100%3A559_1920x0_80_0_0_575e4e8160020937f3fe3d1533ae7922.jpg&q=75"></div><p align="center"><em>波斯湾 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 標籤：国际、伊朗、油轮
 
@@ -2432,7 +2452,7 @@ MIA „Rossiya Segodnya“
 
 © AP Photo / Aaron Favila
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0b%2F10%2F1068406877_0%3A0%3A3072%3A1728_1920x0_80_0_0_2a74de9621220d4e3164baf3f0855db3.jpg&q=75"></div><p align="center"><em>俄外交部：美国军事技术计划对战略稳定产生负面影响 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0b%2F10%2F1068406877_0%3A0%3A3072%3A1728_1920x0_80_0_0_7c842a7382d24bd46babd22e8dd0e415.jpg.webp&q=75"></div><p align="center"><em>俄外交部：美国军事技术计划对战略稳定产生负面影响 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月23日电 俄罗斯副外长里亚布科夫表示，美国及其盟友的军事技术计划，其中包括“金穹”计划，对战略稳定产生负面影响。
 
@@ -2440,7 +2460,7 @@ MIA „Rossiya Segodnya“
 
 里亚布科夫说：“我现在就不打算一一列举所有对战略稳定产生负面影响的因素，我只举一个例子，大概是最具代表性的，那就是的‘金穹’计划。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F14%2F1074268252_0%3A103%3A1024%3A513_1920x0_80_0_0_51ad9feed4a573f88a9415a961ed57ec.jpg&q=75"></div><p align="center"><em>俄中美三国元首会晤 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F14%2F1074268252_0%3A103%3A1024%3A513_1920x0_80_0_0_8af13680ee0099b7e5b92d161c8c705b.jpg.webp&q=75"></div><p align="center"><em>俄中美三国元首会晤 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 前美国国防部长助手：中俄美领导人会晤有助于解决诸多问题，令人鼓舞
 
@@ -2462,7 +2482,7 @@ MIA „Rossiya Segodnya“
 
 里亚布科夫强调：“如果不考虑的欧洲盟友的潜力，尤其是在他们朝着‘延伸威慑’的方向推动其学说的情况下，我方甚至不会考虑任何进程。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F0a%2F1069705858_0%3A438%3A3192%3A1714_1920x0_80_0_0_0dbb83fb57b0ea0a659ea5c4f93f9e8b.jpg&q=75"></div><p align="center"><em>俄副外长：核军控对话近期不会重启 - 俄罗斯卫星通讯社, 1920, 20.11.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F0a%2F1069705858_0%3A438%3A3192%3A1714_1920x0_80_0_0_c5520610837b7038e1d37461ae8b736a.jpg.webp&q=75"></div><p align="center"><em>俄副外长：核军控对话近期不会重启 - 俄罗斯卫星通讯社, 1920, 20.11.2026</em></p>
 
 標籤：核武器、核技术、军事、国际、军控
 
@@ -2565,43 +2585,3 @@ MIA „Rossiya Segodnya“
 北约前秘书长斯托尔滕贝格谈北极对北约的重要性
 
 標籤：北极、北极地区、北约、军事、国际
-
-
----
-### 俄外交部：俄将全力恢复北极理事会全面运作
-
-*2026-12-23 17:50｜俄罗斯卫星通讯社*
-
-LiveInternet counter /LiveInternet
-
-俄外交部：俄将全力恢复北极理事会全面运作
-
-俄罗斯卫星通讯社莫斯科12月23日电 俄罗斯外交部欧洲事务司司长马斯连尼科夫表示，俄罗斯将全力以赴恢复北极理事会的全面运作。 2026年12月23日, 俄罗斯卫星通讯社
-
-2026-12-23T17:50+0800
-
-马斯连尼科夫在“今日俄罗斯”国际通讯社多媒体新闻中心发表讲话时说：“北极理事会实际上是北极地区唯一保留下来的独特多边合作机制，汇聚了八个北极国家、六个观察员国和二十五个观察员组织，以及六个原住民联合组织。”
-
-feedback.cn@sputniknews.com
-
-MIA „Rossiya Segodnya“
-
-俄罗斯, 北极, 北极理事会, 国际, 国际关系, 国际合作
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F02%2F07%2F1056909971_0%3A35%3A765%3A465_1920x0_80_0_0_d2c9e6a676a67e8064d6c50414a25b93.jpg&q=75"></div><p align="center"><em>俄外交部：俄将全力恢复北极理事会全面运作 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
-
-俄罗斯卫星通讯社莫斯科12月23日电 俄罗斯外交部欧洲事务司司长马斯连尼科夫表示，俄罗斯将全力以赴恢复北极理事会的全面运作。
-
-马斯连尼科夫在“今日俄罗斯”国际通讯社多媒体新闻中心发表讲话时说：“北极理事会实际上是北极地区唯一保留下来的独特多边合作机制，汇聚了八个、六个观察员国和二十五个观察员组织，以及六个原住民联合组织。”
-
-他指出：“我们当然会继续努力恢复其全面运作，包括在政治层面。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101586%2F32%2F1015863252_0%3A134%3A1005%3A536_1920x0_80_0_0_eb7cca4fba148cb23439381cdd9375ed.jpg&q=75"></div><p align="center"><em>俄政府报告：北极航运激增，北方海路2026年货运量突破4320万吨 - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
-
-俄政府报告：北极航运激增，北方海路2026年货运量突破4320万吨
-
-© 2026 Sputnik (卫星社) 所有权利均受保护 18+
-
-京公网安备11010502053235号
-
-標籤：俄罗斯、北极、北极理事会、国际、国际关系、国际合作

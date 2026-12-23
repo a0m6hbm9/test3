@@ -58,6 +58,46 @@
 
 
 ---
+### 輝達帶動晶片股走揚　美股收紅費半漲逾1.7%
+
+*2026-12-24 05:39｜陳正健*
+
+輝達帶動晶片股走揚 美股收紅費半漲逾1.7%
+
+（中央社紐約23日綜合外電報導）輝達（Nvidia）帶動晶片股走揚，美股主要股價指數今天收紅，但最新通膨數據強化市場對美國聯邦準備理事會（Fed）明年將進一步緊縮貨幣政策的預期，使得市場交易走勢震盪。
+
+道瓊工業指數上揚325.23點或0.65%，收報50106.46點。
+
+標普500指數揚升60.37點或0.82%，收在7378.44點。
+
+那斯達克指數上漲282.98點或1.14%，收25028.96點。
+
+費城半導體指數上揚168.63點或1.75%，收9831.27點。（編譯：）1151224
+
+投資人評估最新通膨數據 美國股市開盤走勢分歧
+
+美股夜盤複委託服務第2波 元大證、國泰證上線
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：標普500指數、費城半導體指數、那斯達克指數、美國聯邦準備理事會、輝達、道瓊工業指數
+
+
+---
 ### 川普暗示短期不再打擊伊朗　國際油價下跌
 
 *2026-12-24 05:24｜陳正健*
@@ -282,42 +322,6 @@ Neuralink在官網表示，「盲視」透過攝影機擷取影像，並藉著�
 
 
 ---
-### 美議員警告：美若對古巴動武　恐給中國犯台理由
-
-*2026-12-24 01:59｜陳正健*
-
-（中央社華盛頓23日綜合外電報導）美國民主黨籍德州聯邦眾議員葛林（Al Green）昨天表示，美國若對古巴採取軍事行動，可能給中國入侵台灣的理由。
-
-華盛頓時報（The Washington Times）報導，葛林在記者會上指出，美國若在距離佛州約90英里（約145公里）的古巴採取軍事干預，可能讓中國有理由入侵台灣。
-
-他提及，正如台灣對中國並未構成立即威脅，古巴也未對美國帶來迫切危險。
-
-葛林說：「各位朋友，我們不希望中國入侵距離該國100英里（約161公里）的台灣。我們也不能入侵距離美國90英里的古巴。因為如果我們這麼做，就等於給了（中國國家主席）習近平入侵台灣的理由。」
-
-他敦促川普總統，不要給中國「進軍台灣的許可證」。他表示：「台灣一直是我們的朋友，也是盟友。古巴也可以成為朋友和盟友。我們必須給古巴一個機會，也給和平一個機會。」
-
-葛林發表上述言論之際，川普政府正加強對古巴施加經濟與外交壓力。（編譯： 陳正健 ）1151224
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：葛林、美國、古巴、習近平、台灣、川普、中國
-
-
----
 ### 年節將至　鄭麗君：明年1月擴大聯合稽查大型百貨及美食街
 
 *2026-12-23 22:46｜更新：2026-12-23 23:02｜賴于榛*
@@ -355,6 +359,42 @@ Neuralink在官網表示，「盲視」透過攝影機擷取影像，並藉著�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：鄭麗君、行動電源、行政院消費者保護會、行政院、消保處
+
+
+---
+### 美議員警告：美若對古巴動武　恐給中國犯台理由
+
+*2026-12-24 01:59｜陳正健*
+
+（中央社華盛頓23日綜合外電報導）美國民主黨籍德州聯邦眾議員葛林（Al Green）昨天表示，美國若對古巴採取軍事行動，可能給中國入侵台灣的理由。
+
+華盛頓時報（The Washington Times）報導，葛林在記者會上指出，美國若在距離佛州約90英里（約145公里）的古巴採取軍事干預，可能讓中國有理由入侵台灣。
+
+他提及，正如台灣對中國並未構成立即威脅，古巴也未對美國帶來迫切危險。
+
+葛林說：「各位朋友，我們不希望中國入侵距離該國100英里（約161公里）的台灣。我們也不能入侵距離美國90英里的古巴。因為如果我們這麼做，就等於給了（中國國家主席）習近平入侵台灣的理由。」
+
+他敦促川普總統，不要給中國「進軍台灣的許可證」。他表示：「台灣一直是我們的朋友，也是盟友。古巴也可以成為朋友和盟友。我們必須給古巴一個機會，也給和平一個機會。」
+
+葛林發表上述言論之際，川普政府正加強對古巴施加經濟與外交壓力。（編譯： 陳正健 ）1151224
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：葛林、美國、古巴、習近平、台灣、川普、中國
 
 
 ---
@@ -786,7 +826,7 @@ ASML是全球唯一供應極紫外光（EUV）微影設備的廠商，這類設�
 
 *2026-12-23 22:22｜更新：2026-12-23 22:27｜陳鎧妤*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20260717/2000x1333_wmkn_316626741395_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>日本政府宣布，將於明年1月22日及23日在沖繩縣部分地區及先島群島舉行大規模居民撤離演練。日媒報導說，此次演練是以「台灣有事」為前提。（圖取自Unsplash圖庫）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20260717%2F2000x1333_wmkn_316626741395_0.jpg&q=75"></div><p align="center"><em>日本政府宣布，將於明年1月22日及23日在沖繩縣部分地區及先島群島舉行大規模居民撤離演練。日媒報導說，此次演練是以「台灣有事」為前提。（圖取自Unsplash圖庫）</em></p>
 
 （中央社台北23日電）日本政府今天宣布，將於明年1月22日及23日在沖繩縣部分地區及先島群島舉行大規模居民撤離演練。演練是假設「某國與日本關係惡化」，判斷「該國對沖繩縣部分地區持續發動武力攻擊的可能性升高」，並認定已進入「武力攻擊預測事態」。日媒報導說，此次演練是以「台灣有事」為前提。
 
@@ -804,7 +844,7 @@ ASML是全球唯一供應極紫外光（EUV）微影設備的廠商，這類設�
 
 2025年，日本政府首度公布因應「台灣有事」等情況的計畫，包括在約6天內撤離沖繩、先島群島約12萬名居民及觀光客，安排前往九州及山口縣共32個市町安置。（編輯： 陳鎧妤 /楊昇儒）1151223
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261223/2000x1500_wmkn_52286405520396_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>（圖取自日本防災廳網頁bousai.go.jp/index.html）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F2000x1500_wmkn_52286405520396_0.jpg&q=75"></div><p align="center"><em>（圖取自日本防災廳網頁bousai.go.jp/index.html）</em></p>
 
 ---
 
@@ -1532,6 +1572,8 @@ ASML是全球唯一供應極紫外光（EUV）微影設備的廠商，這類設�
 
 那斯達克指數開盤小挫24.2點或0.10%，報24721.83點。（編譯：）1151223
 
+輝達帶動晶片股走揚 美股收紅費半漲逾1.7%
+
 美股夜盤複委託服務第2波 元大證、國泰證上線
 
 市場憂美中重啟晶片戰 美股收黑費半重挫逾4%
@@ -1740,38 +1782,6 @@ SPI資產管理公司（SPI Asset Management）分析師殷尼斯（Stephen Inne
 
 
 ---
-### 光寶科通過買回1萬張庫藏股　將轉讓員工
-
-*2026-12-23 16:49｜曾仁凱*
-
-（中央社記者 曾仁凱 台北23日電）光寶科今天公告，董事會決議實施庫藏股，預計從12月24日至2027年2月23日，於每股價格新台幣148元至255元區間內，自集中市場買回自家公司股票1萬張。
-
-光寶科表示，這次買回庫藏股，主要目的為轉讓股份予員工，藉此激勵員工及提升向心力。
-
-2025年4月美國宣布對等關稅造成全球股災，光寶科去年4月至6月間也曾實施庫藏股，原本預計買回13萬張，結果實際買回2萬4219張，執行率僅約19%。光寶科說明，基於維護股東權益及兼顧市場機制，視股價變化及成交量狀況採分批買回，因此未執行完畢。
-
-面對近期AI市場利空頻傳，光寶科股價從9月初盤中高點328元，回檔近4成，今天終場股價下跌10元或4.74%，收在201元，險守200元大關。（編輯：林家嫻）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：庫藏股、光寶科
-
-
----
 ### 評估機構稱AI代理說謊作弊　程度比Anthropic所知嚴重
 
 *2026-12-23 14:40｜更新：2026-12-23 14:45｜張曉雯*
@@ -1960,7 +1970,7 @@ METR研究人員芮恩（David Rein）在研究期間曾進駐Anthropic工作，
 
 這項研究結果將重創Anthropic試圖在瞬息萬變的AI產業中，將自己塑造成最負責任公司的形象。此時，美國及其他國家的許多國會議員，也正積極推動制定更嚴格的AI技術監管規範。（編譯： 陳昱婷 ）1151223
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebphotos%2FWebOrigin%2F600x600_06007850266.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebphotos%2FWebOrigin%2F650x650_309631672192.jpg&q=55"></div>
 
 Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models
 

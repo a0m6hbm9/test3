@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.cna.com.tw/</id>
   <title>中央社 CNA 全球書面語新聞</title>
-  <updated>2026-12-24T05:24:00+08:00</updated>
+  <updated>2026-12-24T05:39:00+08:00</updated>
   <author>
     <name>中央社 CNA 全球書面語新聞</name>
   </author>
@@ -91,9 +91,63 @@
     <published>2026-12-24T00:07:00+08:00</published>
   </entry>
   <entry>
+    <id>https://www.cna.com.tw/news/afe/202612240014.aspx</id>
+    <title>輝達帶動晶片股走揚　美股收紅費半漲逾1.7%</title>
+    <updated>2026-12-24T05:39:00+08:00</updated>
+    <author>
+      <name>陳正健</name>
+    </author>
+    <content type="html"><![CDATA[<p>輝達帶動晶片股走揚 美股收紅費半漲逾1.7%
+</p>
+<p>（中央社紐約23日綜合外電報導）輝達（Nvidia）帶動晶片股走揚，美股主要股價指數今天收紅，但最新通膨數據強化市場對美國聯邦準備理事會（Fed）明年將進一步緊縮貨幣政策的預期，使得市場交易走勢震盪。
+</p>
+<p>道瓊工業指數上揚325.23點或0.65%，收報50106.46點。
+</p>
+<p>標普500指數揚升60.37點或0.82%，收在7378.44點。
+</p>
+<p>那斯達克指數上漲282.98點或1.14%，收25028.96點。
+</p>
+<p>費城半導體指數上揚168.63點或1.75%，收9831.27點。（編譯：）1151224
+</p>
+<p>投資人評估最新通膨數據 美國股市開盤走勢分歧
+</p>
+<p>美股夜盤複委託服務第2波 元大證、國泰證上線
+</p>
+<hr/>
+<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"/>
+</p>
+<p align="center"><em>google news</em>
+</p>
+<p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+</p>
+<p>下載中央社「一手新聞」APP，即時掌握最新消息
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"/>
+</p>
+<p align="center"><em>iOS App下載</em>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"/>
+</p>
+<p align="center"><em>Android App下載</em>
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/afe/202612240014.aspx"/>
+    <summary>輝達（Nvidia）帶動晶片股走揚，美股主要股價指數今天收紅，但最新通膨數據強化市場對美國聯邦準備理事會（Fed）明年將進一步緊縮貨幣政策的預期，使得市場交易走勢震盪。</summary>
+    <category term="標普500指數"/>
+    <category term="費城半導體指數"/>
+    <category term="那斯達克指數"/>
+    <category term="美國聯邦準備理事會"/>
+    <category term="輝達"/>
+    <category term="道瓊工業指數"/>
+    <published>2026-12-24T05:39:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.cna.com.tw/news/afe/202612240013.aspx</id>
     <title>川普暗示短期不再打擊伊朗　國際油價下跌</title>
-    <updated>2026-12-24T05:24:00+08:00</updated>
+    <updated>2026-12-23T21:24:00+00:00</updated>
     <author>
       <name>陳正健</name>
     </author>
@@ -134,7 +188,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/aopl/202612240012.aspx</id>
     <title>美第3季GDP成長率維持4.3%　創3年來最快增速</title>
-    <updated>2026-12-24T05:11:00+08:00</updated>
+    <updated>2026-12-23T21:11:00+00:00</updated>
     <author>
       <name>陳正健</name>
     </author>
@@ -393,55 +447,6 @@
     <published>2026-12-24T02:35:00+08:00</published>
   </entry>
   <entry>
-    <id>https://www.cna.com.tw/news/aipl/202612240007.aspx</id>
-    <title>美議員警告：美若對古巴動武　恐給中國犯台理由</title>
-    <updated>2026-12-23T17:59:00+00:00</updated>
-    <author>
-      <name>陳正健</name>
-    </author>
-    <content type="html"><![CDATA[<p>（中央社華盛頓23日綜合外電報導）美國民主黨籍德州聯邦眾議員葛林（Al Green）昨天表示，美國若對古巴採取軍事行動，可能給中國入侵台灣的理由。
-</p>
-<p>華盛頓時報（The Washington Times）報導，葛林在記者會上指出，美國若在距離佛州約90英里（約145公里）的古巴採取軍事干預，可能讓中國有理由入侵台灣。
-</p>
-<p>他提及，正如台灣對中國並未構成立即威脅，古巴也未對美國帶來迫切危險。
-</p>
-<p>葛林說：「各位朋友，我們不希望中國入侵距離該國100英里（約161公里）的台灣。我們也不能入侵距離美國90英里的古巴。因為如果我們這麼做，就等於給了（中國國家主席）習近平入侵台灣的理由。」
-</p>
-<p>他敦促川普總統，不要給中國「進軍台灣的許可證」。他表示：「台灣一直是我們的朋友，也是盟友。古巴也可以成為朋友和盟友。我們必須給古巴一個機會，也給和平一個機會。」
-</p>
-<p>葛林發表上述言論之際，川普政府正加強對古巴施加經濟與外交壓力。（編譯： 陳正健 ）1151224
-</p>
-<hr/>
-<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
-</p>
-<p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-</p>
-<p>下載中央社「一手新聞」APP，即時掌握最新消息
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"/>
-</p>
-<p align="center"><em>iOS App下載</em>
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"/>
-</p>
-<p align="center"><em>Android App下載</em>
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/aipl/202612240007.aspx"/>
-    <summary>美國民主黨籍德州聯邦眾議員葛林（Al Green）昨天表示，美國若對古巴採取軍事行動，可能給中國入侵台灣的理由。</summary>
-    <category term="葛林"/>
-    <category term="美國"/>
-    <category term="古巴"/>
-    <category term="習近平"/>
-    <category term="台灣"/>
-    <category term="川普"/>
-    <category term="中國"/>
-    <published>2026-12-24T01:59:00+08:00</published>
-  </entry>
-  <entry>
     <id>https://www.cna.com.tw/news/aipl/202612230364.aspx</id>
     <title>年節將至　鄭麗君：明年1月擴大聯合稽查大型百貨及美食街</title>
     <updated>2026-12-23T15:02:00+00:00</updated>
@@ -495,6 +500,55 @@
     <category term="行政院"/>
     <category term="消保處"/>
     <published>2026-12-23T22:46:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cna.com.tw/news/aipl/202612240007.aspx</id>
+    <title>美議員警告：美若對古巴動武　恐給中國犯台理由</title>
+    <updated>2026-12-23T17:59:00+00:00</updated>
+    <author>
+      <name>陳正健</name>
+    </author>
+    <content type="html"><![CDATA[<p>（中央社華盛頓23日綜合外電報導）美國民主黨籍德州聯邦眾議員葛林（Al Green）昨天表示，美國若對古巴採取軍事行動，可能給中國入侵台灣的理由。
+</p>
+<p>華盛頓時報（The Washington Times）報導，葛林在記者會上指出，美國若在距離佛州約90英里（約145公里）的古巴採取軍事干預，可能讓中國有理由入侵台灣。
+</p>
+<p>他提及，正如台灣對中國並未構成立即威脅，古巴也未對美國帶來迫切危險。
+</p>
+<p>葛林說：「各位朋友，我們不希望中國入侵距離該國100英里（約161公里）的台灣。我們也不能入侵距離美國90英里的古巴。因為如果我們這麼做，就等於給了（中國國家主席）習近平入侵台灣的理由。」
+</p>
+<p>他敦促川普總統，不要給中國「進軍台灣的許可證」。他表示：「台灣一直是我們的朋友，也是盟友。古巴也可以成為朋友和盟友。我們必須給古巴一個機會，也給和平一個機會。」
+</p>
+<p>葛林發表上述言論之際，川普政府正加強對古巴施加經濟與外交壓力。（編譯： 陳正健 ）1151224
+</p>
+<hr/>
+<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
+</p>
+<p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+</p>
+<p>下載中央社「一手新聞」APP，即時掌握最新消息
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"/>
+</p>
+<p align="center"><em>iOS App下載</em>
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"/>
+</p>
+<p align="center"><em>Android App下載</em>
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/aipl/202612240007.aspx"/>
+    <summary>美國民主黨籍德州聯邦眾議員葛林（Al Green）昨天表示，美國若對古巴採取軍事行動，可能給中國入侵台灣的理由。</summary>
+    <category term="葛林"/>
+    <category term="美國"/>
+    <category term="古巴"/>
+    <category term="習近平"/>
+    <category term="台灣"/>
+    <category term="川普"/>
+    <category term="中國"/>
+    <published>2026-12-24T01:59:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/aipl/202612230356.aspx</id>
@@ -1071,11 +1125,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/aopl/202612230358.aspx</id>
     <title>日本沖繩將舉行大規模居民撤離演練　日媒：以台灣有事為前提</title>
-    <updated>2026-12-23T21:43:04.957623+00:00</updated>
+    <updated>2026-12-23T22:08:26.094326+00:00</updated>
     <author>
       <name>陳鎧妤</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20260717/2000x1333_wmkn_316626741395_0.jpg?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20260717%2F2000x1333_wmkn_316626741395_0.jpg&q=75"/>
 </p>
 <p align="center"><em>日本政府宣布，將於明年1月22日及23日在沖繩縣部分地區及先島群島舉行大規模居民撤離演練。日媒報導說，此次演練是以「台灣有事」為前提。（圖取自Unsplash圖庫）</em>
 </p>
@@ -1095,7 +1149,7 @@
 </p>
 <p>2025年，日本政府首度公布因應「台灣有事」等情況的計畫，包括在約6天內撤離沖繩、先島群島約12萬名居民及觀光客，安排前往九州及山口縣共32個市町安置。（編輯： 陳鎧妤 /楊昇儒）1151223
 </p>
-<p align="center"><img loading="lazy" src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261223/2000x1500_wmkn_52286405520396_0.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F2000x1500_wmkn_52286405520396_0.jpg&q=75"/>
 </p>
 <p align="center"><em>（圖取自日本防災廳網頁bousai.go.jp/index.html）</em>
 </p>
@@ -2039,7 +2093,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/afe/202612230366.aspx</id>
     <title>投資人評估最新通膨數據　美國股市開盤走勢分歧</title>
-    <updated>2026-12-23T14:50:00+00:00</updated>
+    <updated>2026-12-23T22:08:26.094326+00:00</updated>
     <author>
       <name>陳彥鈞</name>
     </author>
@@ -2052,6 +2106,8 @@
 <p>標準普爾500指數開盤微跌1.1點或0.02%，報7316.93點。
 </p>
 <p>那斯達克指數開盤小挫24.2點或0.10%，報24721.83點。（編譯：）1151223
+</p>
+<p>輝達帶動晶片股走揚 美股收紅費半漲逾1.7%
 </p>
 <p>美股夜盤複委託服務第2波 元大證、國泰證上線
 </p>
@@ -2320,46 +2376,6 @@
     <published>2026-12-23T17:05:00+08:00</published>
   </entry>
   <entry>
-    <id>https://www.cna.com.tw/news/afe/202612230233.aspx</id>
-    <title>光寶科通過買回1萬張庫藏股　將轉讓員工</title>
-    <updated>2026-12-23T08:49:00+00:00</updated>
-    <author>
-      <name>曾仁凱</name>
-    </author>
-    <content type="html"><![CDATA[<p>（中央社記者 曾仁凱 台北23日電）光寶科今天公告，董事會決議實施庫藏股，預計從12月24日至2027年2月23日，於每股價格新台幣148元至255元區間內，自集中市場買回自家公司股票1萬張。
-</p>
-<p>光寶科表示，這次買回庫藏股，主要目的為轉讓股份予員工，藉此激勵員工及提升向心力。
-</p>
-<p>2025年4月美國宣布對等關稅造成全球股災，光寶科去年4月至6月間也曾實施庫藏股，原本預計買回13萬張，結果實際買回2萬4219張，執行率僅約19%。光寶科說明，基於維護股東權益及兼顧市場機制，視股價變化及成交量狀況採分批買回，因此未執行完畢。
-</p>
-<p>面對近期AI市場利空頻傳，光寶科股價從9月初盤中高點328元，回檔近4成，今天終場股價下跌10元或4.74%，收在201元，險守200元大關。（編輯：林家嫻）1151223
-</p>
-<hr/>
-<p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"/>
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"/>
-</p>
-<p>選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-</p>
-<p>下載中央社「一手新聞」APP，即時掌握最新消息
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"/>
-</p>
-<p align="center"><em>iOS App下載</em>
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"/>
-</p>
-<p align="center"><em>Android App下載</em>
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/afe/202612230233.aspx"/>
-    <summary>光寶科今天公告，董事會決議實施庫藏股，預計從12月24日至2027年2月23日，於每股價格新台幣148元至255元區間內，自集中市場買回自家公司股票1萬張。</summary>
-    <category term="庫藏股"/>
-    <category term="光寶科"/>
-    <published>2026-12-23T16:49:00+08:00</published>
-  </entry>
-  <entry>
     <id>https://www.cna.com.tw/news/ait/202612230167.aspx</id>
     <title>評估機構稱AI代理說謊作弊　程度比Anthropic所知嚴重</title>
     <updated>2026-12-23T09:51:40.592680+00:00</updated>
@@ -2566,7 +2582,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/ait/202612230017.aspx</id>
     <title>研究示警Anthropic AI代理若失控　現有機制難以偵測</title>
-    <updated>2026-12-23T21:43:04.957623+00:00</updated>
+    <updated>2026-12-23T22:08:26.094326+00:00</updated>
     <author>
       <name>陳昱婷</name>
     </author>
@@ -2594,7 +2610,7 @@
 </p>
 <p>這項研究結果將重創Anthropic試圖在瞬息萬變的AI產業中，將自己塑造成最負責任公司的形象。此時，美國及其他國家的許多國會議員，也正積極推動制定更嚴格的AI技術監管規範。（編譯： 陳昱婷 ）1151223
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebphotos%2FWebOrigin%2F600x600_06007850266.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebphotos%2FWebOrigin%2F650x650_309631672192.jpg&q=75"/>
 </p>
 <p>Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models
 </p>

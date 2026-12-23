@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-23T21:36:11+00:00</updated>
+  <updated>2026-12-23T22:00:44+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,38 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/vietnam-lobster-growth-australian-fishers-investigating/107529638</id>
+    <title>Australia's new lobster rival in China is growing fast</title>
+    <updated>2026-12-23T22:00:44+00:00</updated>
+    <author>
+      <name>Joanna Prendergast</name>
+    </author>
+    <content type="html"><![CDATA[<p>Within two years Vietnam has become the largest supplier of lobster into China, pushing down prices of some Australian grades.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/vietnam-lobster-growth-australian-fishers-investigating/107529638"/>
+    <summary>Within two years Vietnam has become the largest supplier of lobster into China, pushing down prices of some Australian grades.</summary>
+    <category term="Fishing and Aquaculture Industry"/>
+    <category term="Trade"/>
+    <category term="Commodities Markets"/>
+    <category term="Local Food Systems"/>
+    <published>2026-12-23T22:00:44+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/vietjet-plans-to-launch-australian-airline/107532178</id>
+    <title>Vietnamese airline to launch Australian domestic carrier in 2027</title>
+    <updated>2026-12-23T21:39:30+00:00</updated>
+    <author>
+      <name>Liana Walker and Sarah Richards</name>
+    </author>
+    <content type="html"><![CDATA[<p>A Vietnamese airline has officially announced plans to operate as an Australian domestic carrier, a move set to put pressure on Qantas and Virgin.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/vietjet-plans-to-launch-australian-airline/107532178"/>
+    <summary>A Vietnamese airline has officially announced plans to operate as an Australian domestic carrier, a move set to put pressure on Qantas and Virgin.</summary>
+    <category term="Air Transport Industry"/>
+    <category term="Company News"/>
+    <published>2026-12-23T21:39:30+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-24/riverland-man-jailed-for-drunk-run-over-woman-twice/107526730</id>
     <title>Man jailed for running over elderly woman twice while drunk</title>
@@ -344,32 +376,5 @@
     <category term="War"/>
     <category term="Unrest, Conflict and War"/>
     <published>2026-12-23T18:42:37+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/children-held-on-remand-in-youth-detention-over-christmas/107502272</id>
-    <title>As youth detention surges, hundreds spending Christmas behind bars</title>
-    <updated>2026-12-23T18:41:10+00:00</updated>
-    <author>
-      <name>Dana Morse and Kirstie Wellauer</name>
-    </author>
-    <content type="html"><![CDATA[<p>As numbers of young people behind bars — the majority unsentenced — soar across Australia, many face a difficult holiday season separated from loved ones.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/children-held-on-remand-in-youth-detention-over-christmas/107502272"/>
-    <summary>As numbers of young people behind bars — the majority unsentenced — soar across Australia, many face a difficult holiday season separated from loved ones.</summary>
-    <category term="Justice System"/>
-    <category term="Young People"/>
-    <category term="Indigenous Australians"/>
-    <published>2026-12-23T18:41:10+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/flinders-island-fire-escape-containment-summer/107532318</id>
-    <title>The bushfire that refuses to be extinguished just came back to life</title>
-    <updated>2026-12-23T18:36:28+00:00</updated>
-    <content type="html"><![CDATA[<p>Despite declaring the Flinders Island fire "under control" last week, the island's organic soils mean it will be some time before the danger has fully passed, as shown by Tuesday's intense fire escape.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/flinders-island-fire-escape-containment-summer/107532318"/>
-    <summary>Despite declaring the Flinders Island fire "under control" last week, the island's organic soils mean it will be some time before the danger has fully passed, as shown by Tuesday's intense fire escape.</summary>
-    <category term="Bushfires"/>
-    <published>2026-12-23T18:36:28+00:00</published>
   </entry>
 </feed>

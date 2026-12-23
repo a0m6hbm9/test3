@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-23T21:27:09+00:00</updated>
+  <updated>2026-12-23T22:00:01+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -13,12 +13,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c9m228j70d4go</id>
     <title>Two-day Christmas ceasefire between Ukraine and Russia begins</title>
-    <updated>2026-12-23T21:27:09+00:00</updated>
+    <updated>2026-12-23T21:51:27+00:00</updated>
     <content type="html"><![CDATA[<p>Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c9m228j70d4go"/>
     <summary>Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.</summary>
-    <published>2026-12-23T21:27:09+00:00</published>
+    <published>2026-12-23T21:51:27+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/cwlyylmzlme2o</id>
@@ -61,6 +61,16 @@
     <published>2026-12-23T20:04:41+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c3x22ller1dno</id>
+    <title>Inside King's choice to deliver 'personal' Christmas message from Highgrove</title>
+    <updated>2026-12-23T22:00:01+00:00</updated>
+    <content type="html"><![CDATA[<p>The contents of the King's message is being kept under wraps, but the Hawkstone Farmers Choir are set to appear.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c3x22ller1dno"/>
+    <summary>The contents of the King's message is being kept under wraps, but the Hawkstone Farmers Choir are set to appear.</summary>
+    <published>2026-12-23T22:00:01+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c9gkk7lg03e4o</id>
     <title>Man jailed after abuse victim signalled stranger</title>
     <updated>2026-12-23T16:06:58+00:00</updated>
@@ -79,16 +89,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cw200m0pekdro"/>
     <summary>Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.</summary>
     <published>2026-12-23T16:54:36+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cq1kk74exxmdo</id>
-    <title>An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?</title>
-    <updated>2026-12-23T00:36:26+00:00</updated>
-    <content type="html"><![CDATA[<p>The emergence of one of Brazil's uncontacted tribes has raised questions over  national policy
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cq1kk74exxmdo"/>
-    <summary>The emergence of one of Brazil's uncontacted tribes has raised questions over  national policy</summary>
-    <published>2026-12-23T00:36:26+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo</id>
@@ -171,6 +171,16 @@
     <published>2026-12-23T09:18:38+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cq1kk74exxmdo</id>
+    <title>An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?</title>
+    <updated>2026-12-23T00:36:26+00:00</updated>
+    <content type="html"><![CDATA[<p>The emergence of one of Brazil's uncontacted tribes has raised questions over  national policy
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cq1kk74exxmdo"/>
+    <summary>The emergence of one of Brazil's uncontacted tribes has raised questions over  national policy</summary>
+    <published>2026-12-23T00:36:26+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c61wr217njx2o</id>
     <title>How to enjoy playing family games at Christmas (no arguments necessary)</title>
     <updated>2026-12-23T00:44:43+00:00</updated>
@@ -209,16 +219,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cm200p74pq3eo"/>
     <summary>Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.</summary>
     <published>2026-12-23T09:57:01+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cw7727lxj6v6o</id>
-    <title>Surrogacy ban in Georgia leaves couples racing to save their embryos</title>
-    <updated>2026-12-23T00:24:28+00:00</updated>
-    <content type="html"><![CDATA[<p>As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw7727lxj6v6o"/>
-    <summary>As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.</summary>
-    <published>2026-12-23T00:24:28+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqrkg3pj5157o</id>
@@ -341,6 +341,36 @@
     <published>2026-12-21T22:01:00+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/darts/articles/c6wyyevvn0weo</id>
+    <title>Van Gerwen through but seeds tumble at Ally Pally</title>
+    <updated>2026-12-23T21:57:25+00:00</updated>
+    <content type="html"><![CDATA[<p>Three-time winner Michael van Gerwen produces a clinical display to beat Keane Barry and move into the PDC World Championship third round.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/darts/articles/c6wyyevvn0weo"/>
+    <summary>Three-time winner Michael van Gerwen produces a clinical display to beat Keane Barry and move into the PDC World Championship third round.</summary>
+    <published>2026-12-23T21:57:25+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o</id>
+    <title>West Brom 'great escape' hero Hoult dies aged 54</title>
+    <updated>2026-12-23T21:14:42+00:00</updated>
+    <content type="html"><![CDATA[<p>West Bromwich Albion confirm that former goalkeeper Russell Hoult - who starred in their 'great escape' season - has died at the age of 54.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o"/>
+    <summary>West Bromwich Albion confirm that former goalkeeper Russell Hoult - who starred in their 'great escape' season - has died at the age of 54.</summary>
+    <published>2026-12-23T21:14:42+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/golf/articles/c5n442ze87xdo</id>
+    <title>Woods to use career money exemption to play on 2027 Tour</title>
+    <updated>2026-12-23T21:25:13+00:00</updated>
+    <content type="html"><![CDATA[<p>Tiger Woods choses to activate his top-25 career money list exemption to compete on the 2027 PGA Tour before the deadline on Wednesday.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/golf/articles/c5n442ze87xdo"/>
+    <summary>Tiger Woods choses to activate his top-25 career money list exemption to compete on the 2027 PGA Tour before the deadline on Wednesday.</summary>
+    <published>2026-12-23T21:25:13+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro</id>
     <title>Who is in Ballon d'Or contention at halfway point?</title>
     <updated>2026-12-23T17:45:27+00:00</updated>
@@ -361,26 +391,6 @@
     <published>2026-12-23T17:53:47+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o</id>
-    <title>Arsenal must 'minimise risk' to Saka - Arteta</title>
-    <updated>2026-12-23T15:59:43+00:00</updated>
-    <content type="html"><![CDATA[<p>Mikel Arteta says Arsenal have to "minimise every risk" as Bukayo Saka gets closer to a return to first team action.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o"/>
-    <summary>Mikel Arteta says Arsenal have to "minimise every risk" as Bukayo Saka gets closer to a return to first team action.</summary>
-    <published>2026-12-23T15:59:43+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/darts/articles/c6wyyevvn0weo</id>
-    <title><![CDATA[Firefighter & guide-dog raiser Soutar battles through]]></title>
-    <updated>2026-12-23T17:24:29+00:00</updated>
-    <content type="html"><![CDATA[<p>Scotland's Alan Soutar wins a gruelling five-set match against Australia's Raymond Smith to reach the PDC World Championship third round.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/darts/articles/c6wyyevvn0weo"/>
-    <summary>Scotland's Alan Soutar wins a gruelling five-set match against Australia's Raymond Smith to reach the PDC World Championship third round.</summary>
-    <published>2026-12-23T17:24:29+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o</id>
     <title>Only eight to go... Ronaldo nears historic landmark with cup final goal</title>
     <updated>2026-12-23T19:20:34+00:00</updated>
@@ -391,23 +401,13 @@
     <published>2026-12-23T19:20:34+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/golf/articles/c5n442ze87xdo</id>
-    <title>Woods to use career money exemption to play on 2027 Tour</title>
-    <updated>2026-12-23T21:25:13+00:00</updated>
-    <content type="html"><![CDATA[<p>Tiger Woods choses to activate his top-25 career money list exemption to compete on the 2027 PGA Tour before the deadline on Wednesday.
+    <id>https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o</id>
+    <title>Arsenal must 'minimise risk' to Saka - Arteta</title>
+    <updated>2026-12-23T15:59:43+00:00</updated>
+    <content type="html"><![CDATA[<p>Mikel Arteta says Arsenal have to "minimise every risk" as Bukayo Saka gets closer to a return to first team action.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/golf/articles/c5n442ze87xdo"/>
-    <summary>Tiger Woods choses to activate his top-25 career money list exemption to compete on the 2027 PGA Tour before the deadline on Wednesday.</summary>
-    <published>2026-12-23T21:25:13+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/darts/articles/c8g44q77q4p5o</id>
-    <title>Why are players complaining of an Ally Pally draught?</title>
-    <updated>2026-12-23T14:04:10+00:00</updated>
-    <content type="html"><![CDATA[<p>Republic of Ireland's William O'Connor was among the players to complain following draughts they have experienced while playing in the 2027 World Darts Championship.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/darts/articles/c8g44q77q4p5o"/>
-    <summary>Republic of Ireland's William O'Connor was among the players to complain following draughts they have experienced while playing in the 2027 World Darts Championship.</summary>
-    <published>2026-12-23T14:04:10+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o"/>
+    <summary>Mikel Arteta says Arsenal have to "minimise every risk" as Bukayo Saka gets closer to a return to first team action.</summary>
+    <published>2026-12-23T15:59:43+00:00</published>
   </entry>
 </feed>

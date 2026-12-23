@@ -1,140 +1,56 @@
 ### 平安夜前夕　裝甲車進駐銅鑼灣　市民報佳音
 
-*2026-12-23 22:57*
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png"></div><p align="center"><em>Image 9</em></p>
-
-專業傳承 在地記錄
-
-Search
-
-* 影像 * 2026-12-23 * 10:57 pm * 集誌社記者
-
-分享：
+*2026-12-23 22:57｜更新：2026-12-23 22:58｜集誌社記者*
 
 平安夜前夕，銅鑼灣崇光百貨門外，今晚（23日）有市民報佳音，送上祝福。也有人以聖誕裝扮，在街頭起舞。大時大節，狗狗也以聖誕裝行街。平均成本逾八萬元一條，在崇光門外的反恐防撞柱，經已完工。警方反恐特勤隊，及劍齒虎裝甲車，也在八時許一度進駐軒尼詩道。
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_Xmas_CWB-01-1024x683.jpeg"></div><p align="center"><em>Image 11</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_Xmas_CWB-27-1024x683.jpeg"></div><p align="center"><em>Image 12</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_Xmas_CWB-15-1024x683.jpeg"></div><p align="center"><em>Image 13</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_Xmas_CWB-07-1024x683.jpeg"></div><p align="center"><em>Image 14</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_Xmas_CWB-19-1024x683.jpeg"></div><p align="center"><em>Image 15</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_Xmas_CWB-22-1024x683.jpeg"></div><p align="center"><em>Image 16</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_Xmas_CWB-21-1024x683.jpeg"></div><p align="center"><em>Image 17</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 18</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/RRR-500x263.jpg"></div><p align="center"><em>Image 19</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-19-1-e1798025295776-500x263.jpeg?v=1798025301"></div><p align="center"><em>Image 20</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-09-09-at-15.50.24-e1798024478261-500x263.jpeg"></div><p align="center"><em>Image 21</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-07-1-e1798014206535-500x263.jpeg?v=1798014211"></div><p align="center"><em>Image 22</em></p>
-
-* 圖輯
-
-Prev Previous 資料外洩｜外洩「無止境」 勞力士影響逾 15 萬人 民政署「人為錯誤」洩 1800 人電郵
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg"></div><p align="center"><em>Image 23</em></p>
-
-一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
-
-* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
-
-
----
-### 資料外洩｜外洩「無止境」　勞力士影響逾 15 萬人　民政署「人為錯誤」洩 1800 人電郵
-
-*2026-12-23 21:19*
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png"></div><p align="center"><em>Image 4</em></p>
-
-專業傳承 在地記錄
-
-Search
-
-* 聚焦一周 * 2026-12-23 * 9:19 pm * 集誌社記者
-
-分享：
-
-香港人個人資料似是「無止境」外洩，由十月漏料漏到臨近聖誕，最新是勞力士香港通報個人資料私隱專員公署，可能有逾 15.7 萬人的個人資料外洩，包括財務資料。民政署也因「人為錯誤」，在招聘過程中，或外洩了 1800 人的電郵地址。
-
-勞力士香港資料外洩事故通報
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/R1-819x1024.jpg"></div><p align="center"><em>Image 6</em></p>
-
-這陣子，香港人為擔心資料外洩，「曾付出幾多心跳」？到底自己的資料有否被出賣，恐怕「連自己亦都分析不了」。當你「多買一隻錶」，「秒速捉得緊了」，個人資料卻可能「偷偷鬆了」，往日後的每一分秒，或要小心提防「精準騙案」。個人資料私隱專員公署表示，本月 16 日，接獲勞力士香港的資料外洩事故通報，指一名身分不明人士，未經授權，存取託管多個應用程式的 Microsoft Azure 雲端資料。
-
-財務、僱傭資料或外洩
-
-公署指出，初初步資料顯示，可能有約157,050名人士受影響。他們的個人資料，可能包括姓名、香港身份證、護照號碼、相片、出生日期、地址、電郵、電話、財務資料、僱傭資料、社交媒體帳戶資料、性別及國籍等。
-
-民政署通報「人為錯誤」漏電郵
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/09/DSC09648-1024x683.jpeg"></div><p align="center"><em>Image 7</em></p>
-
-政府擬立法對洩漏資料機構罰款，對象包括政府部門，言猶在耳，即有部門洩漏資料。私隱專員公署表示，昨日（22日）接獲民政署通報，因為「人為錯誤」，約 1800名人士的電郵地址可能受影響。
-
-民政署已通知受影響人士，也有採取預防措施，包括減少在「招聘群」發電郵的收件人數目，實施雙人覆核機制，提醒員工妥善處理個人資料。有市民昨在網上透露，民政事務總署發送的招聘確認電郵，顯示了其他收件人的電郵。
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_Xmas_CWB-01-1-e1798037882405-500x263.jpeg?v=1798037888"></div><p align="center"><em>Image 9</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-19-1-e1798025295776-500x263.jpeg?v=1798025301"></div><p align="center"><em>Image 10</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-09-09-at-15.50.24-e1798024478261-500x263.jpeg"></div><p align="center"><em>Image 11</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-07-1-e1798014206535-500x263.jpeg?v=1798014211"></div><p align="center"><em>Image 12</em></p>
-
-* 個人資料外洩
-
-Prev Previous 奪命工傷｜船工疑遭船東自製鐵勾擊中亡 資深船長質疑涉事鐵勾是否合法
-
-Next 平安夜前夕 裝甲車進駐銅鑼灣 市民報佳音 Next
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg"></div><p align="center"><em>Image 13</em></p>
-
-一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
-
-* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223155558im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=1200&quality=75"></div>
+
+標籤：圖輯
+
+
+---
+### 資料外洩｜外洩「無止境」　勞力士影響逾 15 萬人　民政署「人為錯誤」洩 1800 人電郵
+
+*2026-12-23 21:19｜更新：2026-12-23 23:06｜集誌社記者*
+
+香港人個人資料似是「無止境」外洩，由十月漏料漏到臨近聖誕，最新是勞力士香港通報個人資料私隱專員公署，可能有逾 15.7 萬人的個人資料外洩，包括財務資料。民政署也因「人為錯誤」，在招聘過程中，或外洩了 1800 人的電郵地址。
+
+這陣子，香港人為擔心資料外洩，「曾付出幾多心跳」？到底自己的資料有否被出賣，恐怕「連自己亦都分析不了」。當你「多買一隻錶」，「秒速捉得緊了」，個人資料卻可能「偷偷鬆了」，往日後的每一分秒，或要小心提防「精準騙案」。個人資料私隱專員公署表示，本月 16 日，接獲勞力士香港的資料外洩事故通報，指一名身分不明人士，未經授權，存取託管多個應用程式的 Microsoft Azure 雲端資料。
+
+公署指出，初初步資料顯示，可能有約157,050名人士受影響。他們的個人資料，可能包括姓名、香港身份證、護照號碼、相片、出生日期、地址、電郵、電話、財務資料、僱傭資料、社交媒體帳戶資料、性別及國籍等。
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223192421im_/https:/thecollectivehk.com/wp-content/uploads/2026/09/DSC09648.jpeg?w=1200&quality=75"></div>
+
+政府擬立法對洩漏資料機構罰款，對象包括政府部門，言猶在耳，即有部門洩漏資料。私隱專員公署表示，昨日（22日）接獲民政署通報，因為「人為錯誤」，約 1800名人士的電郵地址可能受影響。
+
+民政署已通知受影響人士，也有採取預防措施，包括減少在「招聘群」發電郵的收件人數目，實施雙人覆核機制，提醒員工妥善處理個人資料。有市民昨在網上透露，民政事務總署發送的招聘確認電郵，顯示了其他收件人的電郵。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223192421im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=1200&quality=75"></div>
+
+標籤：個人資料外洩
 
 
 ---
 ### 奪命工傷｜船工疑遭船東自製鐵勾擊中亡　資深船長質疑涉事鐵勾是否合法
 
-*2026-12-23 19:27*
+*2026-12-23 19:27｜更新：2026-12-23 19:58｜集誌社記者*
 
 上月有船工疑遭船東自製、帶鐵勾的纜繩擊中身亡，船工朋友、資深拖船船長布先生聯同船工家屬（23 日）在工業傷亡權益會陪同下今見記者。布先生強調自己從未見過用涉事鐵勾進行工作，懷疑涉事船的船長操作不當，又質疑該船長未盡責通知船員退到安全區域。
 
 布先生有 33 年在拖船工作的經驗，他表示從未見過會使用涉事款式的鐵勾，更不會用於勾起鋼纜。他表示，通常會用拖船船尾的拖勾，勾起躉船船錨鋼纜，向前駛拖行，同時由躉船配合收起船錨。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-23-1024x683.jpeg"></div><p align="center"><em>Image 1</em></p>
-
-質疑使用涉事鐵勾是否合法
-
 另一個方法是用纜索，將有合格證書的勾，繫在拖船正前方，用該勾勾起鋼纜，拖船向後駛拖行，布先生質疑，使用涉事鐵勾是否合法，「嗰個過程都唔應該係用嗰種，佢哋公司唔應該畀人用嗰種。」
 
-繫於左前舷 質疑涉事船長操作不當
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-19-1024x683.jpeg"></div><p align="center"><em>Image 2</em></p>
-
 船工長子郭先生早前引述船東，指涉事鐵勾事發時繫於左前舷，布先生指他從未試過將帶勾纜繩繫於這個位置，「一係（繫於）船頭正中間嘅位，唔係側邊嗰啲位，個力學都唔同啦！」他和郭先生都懷疑，涉事船長將鐵勾繫於左前舷之餘，更操作不當，向拖駛拖行，才導致纜繩索回彈發生意外。
-
-感憤怒 「根本唔可以接受」
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-22-1024x683.jpeg"></div><p align="center"><em>Image 3</em></p>
 
 布先生又強調，船長有責任在拖錨時通知船員避向纜繩的相反方向，例如繫於船頭，則要求船員到船尾躲避，然後才啟動船隻，「問題上船長有冇做咗呢樣嘢呢？未做你自己私下開車（船），就係一個適當嘅問題嚟。」
 
@@ -142,9 +58,15 @@ Next 平安夜前夕 裝甲車進駐銅鑼灣 市民報佳音 Next
 
 工權會總幹事蕭倩文再促請海事處作公平公正調查，還完事件真相。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-15-1024x683.jpeg"></div><p align="center"><em>Image 4</em></p>
+相關報道： 奪命工傷｜最少 101宗因工死亡過半猝死 八宗意外涉政府工程 工權會：工程外判不等於責任外判 奪命工傷｜船工疑遭船東自製工具擊碎頭骨亡 遺屬要求海事處查真相 工權會批事件匪而所思
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 5</em></p>
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223192422im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=1200&quality=75"></div>
+
+標籤：奪命工傷
 
 
 ---
@@ -230,103 +152,43 @@ Next 平安夜前夕 裝甲車進駐銅鑼灣 市民報佳音 Next
 ---
 ### 奪命工傷｜最少 101宗因工死亡過半猝死　八宗意外涉政府工程　工權會：工程外判不等於責任外判
 
-*2026-12-23 16:07*
+*2026-12-23 16:07｜更新：2026-12-23 20:34｜集誌社記者*
 
-臨近年尾，工業傷亡權益會（工權會）今（23 日）公布自行統計的因工死亡數字，指今年有 100 人在工作中離世，過半人是猝死。今年夏天天氣炎熱，有宗猝死個案，懷疑與暑熱有關，工權會促政府將熱疾病納入職業病。
-
-工權會指，最多死亡個案的行業續是建築業，有 43 宗，其中有 12 宗涉及工務工程，包括在啟德醫院、屯門簡約公屋、沙田 T4 號主幹路等地盤。工權會強調，工程外判，不等於責任外判。
-
-工權會召開記者會後，今日下午，再多一宗奪命工傷個案，在將軍澳百勝角路一個地盤，一名男工人被困在重型機器昏迷，當場證實死亡，令致命工傷數字增至 101 宗。
-
-另外，工權會統計修例後違反職安法例的平均罰款，由 8.2 萬元升至 21.2 萬元，但執行上見到仍有問題，亦希望可以公開意外調查報告。
-
-過半猝死 40 至 60 歲屬高危
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-05-1024x683.jpeg"></div><p align="center"><em>Image 1</em></p>
+臨近年尾，工業傷亡權益會（工權會）今（23 日）公布自行統計的因工死亡數字，指今年有 100 人在工作中離世，過半人是猝死。今年夏天天氣炎熱，有宗猝死個案，懷疑與暑熱有關，工權會促政府將熱疾病納入職業病。 工權會指，最多死亡個案的行業續是建築業，有 43 宗，其中有 12 宗涉及工務工程，包括在啟德醫院、屯門簡約公屋、沙田 T4 號主幹路等地盤。工權會強調，工程外判，不等於責任外判。 工權會召開記者會後，今日下午，再多一宗奪命工傷個案，在將軍澳百勝角路一個地盤，一名男工人被困在重型機器昏迷，當場證實死亡，令致命工傷數字增至 101 宗。 另外，工權會統計修例後違反職安法例的平均罰款，由 8.2 萬元升至 21.2 萬元，但執行上見到仍有問題，亦希望可以公開意外調查報告。
 
 工權會根據傳媒報道、求助個案等自行統計，今年截止昨日（22 日）有 100 人工作期間死亡，其中超過一半、有 54 宗為猝死。與過往集中高齡人士不同，今年在職猝死個案中，60 歲以上有 17 人、50-59 歲有 15 人、40-49 歲有 13 人、40 歲以下亦有 8 人，另有一人未知年齡，反映不同年齡層均有風險、40-60 歲存在較大風險，工權會建議僱主為高風險工友做身體檢查。
 
 猝死個案主要集中於建築，但亦有保安及物業管理業、物流倉庫、公共運輸、清潔等，普遍工時較長的行業，部分個案在晚上甚或凌晨工作期間猝死，翌日才被發現。
 
-兩宗猝死疑與暑熱相關
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/01/0N5A1327-1024x768.jpeg"></div><p align="center"><em>Image 2</em></p>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223192421im_/https:/thecollectivehk.com/wp-content/uploads/2026/01/0N5A1327.jpeg?w=1200&quality=75"></div>
 
 今年夏天特別炎熱，天文台曾錄得 36.9 度破紀錄高溫，工權會亦接獲兩宗懷疑與暑熱相關的猝死個案。其中一宗是 7 月 4 日發生在愛秩序灣公廁，一名 58 歲清潔工工作期間暈倒，送院搶救之後不治。工權會指當日筲箕灣氣溫介乎 25.8 至 30.5 度，而事主當時進行滅蟲工作，身穿侷促的裝備。
 
-建議將熱疾病納入職業病範圍
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/09/0N5A4161-1024x1024.jpeg"></div><p align="center"><em>Image 3</em></p>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223192421im_/https:/thecollectivehk.com/wp-content/uploads/2026/09/0N5A4161.jpeg?w=1200&quality=75"></div>
 
 另一宗是 7 月 14 日發生在東涌一個公營房屋地盤，62 歲地盤工工作期間暈倒送院不治，工權會指，黃色工作暑熱警告，在當日大部份時間生效。工權會幹事劉家樂指，家屬實際工傷索償會有困難，現時判斷是否工傷有「單一因果關係」要求，「究竟個工友嘅工傷甚至死亡，係咪必然由嗰個熱壓力引起呢，而要排除佢個人（身體）因素去計算」，建議將熱疾病納入職業病範圍，或者降低整體補償門檻。
 
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223192421im_/https:/thecollectivehk.com/wp-content/uploads/2026/09/0N5A0250.jpeg?w=1200&quality=75"></div>
+
 另外高處墮下死亡個案今年錄得 15 宗，較去年增加五宗，有四宗是事主從兩米以下高度墮下身亡，工權會建議加強安全教育及巡查，確保僱主提供正確梯台、工作平台使用。
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/09/0N5A0250-1024x683.jpeg"></div><p align="center"><em>Image 4</em></p>
-
-建築業續最危險 八宗意外涉政府工程項目
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/DJI_0016-1024x576.jpeg"></div><p align="center"><em>Image 5</em></p>
 
 建築業仍然是最危險行業，今年發生 43 宗致命個案佔整體四成，撇除猝死個案有 26 宗意外死亡，11 宗涉及裝修及維修工程。工權會總幹事蕭倩文建議，長遠應就設計安全等立法，使不同持分者均有責任，在事前已做好安全計劃，使工程安全進行，亦建議將安全意識教育納入學校課程。
 
 工權會留意到，政府工程項目發生四宗猝死及八宗意外死亡個案。總幹事蕭倩文指情況令人擔憂，認為工務工程標準上應更嚴謹，「我哋重申外判工程不等於外判責任，就算嗰單工程畀咗承建商都好，佢哋都仍然有一個好重要嘅規管、監督、同承建商保持良好溝通、巡查監管角色。」她又指，公務工程資源較充足，理應投放更多資源在安全上。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/08433B32-AF0B-4672-A7C0-7E67723DD19A-2-1-1024x683.jpeg"></div><p align="center"><em>Image 6</em></p>
-
-加強違反職安健罰則未減意外
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-07-1024x683.jpeg"></div><p align="center"><em>Image 7</em></p>
-
 政府 2023 年修例加強違反職安健法例罰則，提升至最高罰款 1000 萬元及監禁兩年，或經簡易程序檢控，僱主及僱員一般責任罰款分別為 300 萬元及 15 萬元。工權會統計，平均每名持責者罰款金額由修例前的 82,826 元升至 212,207 元，但指出雖罰款有較大曾增幅，但意外未有減少，反映不能單靠罰款減少意外。
 
 其中有紀錄以來判罰最多的個案，是今年裁決的科學園男工觸電死亡案，四間被起訴承建商及分判商被罰 41.7 萬元至 90.8 萬元，但死者直接僱主「美明工程」起未被起訴。蕭倩文認為，事件反映法例有漏洞，亦指非單一事件，有其他個案因為已錄口供的證人不願上庭而撤控，她希望勞工處和律政司善用修定法例檢控。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-09-1024x683.jpeg"></div><p align="center"><em>Image 8</em></p>
-
 蕭倩文又指 10 月有 34 歲工友，在東涌居屋裕豐苑地盤墮下身亡，房屋署最初表示懷疑工友未將安全帶繫在穩固點，會方與家屬追問下才確認他是連同工作平台墮下。她指事故反映工作流程出現問題，官方調查報告透明度會直接影響業檢討，望政府在意外早期能公布簡單的意外原因重點訊息，並在審訊後公開整份報告。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/0N5A9884-1024x683.jpeg"></div><p align="center"><em>Image 9</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 10</em></p>
-
-
 ---
-### 聖誕文告2026｜周守仁樞機指過度強調國安造成不滿　未能平衡　人會失內心平安
 
-*2026-12-23 14:57*
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-天主教香港教區主教周守仁樞機發表 2026 年聖誕文告，提及國家安全，指當過度強調國家安全，已對人們心理帶來負面影響，造成了焦慮、不滿、挫敗。「當未能妥善處理「安全」與「和平」之間最穩妥的平衡點時，人便會失去內心的平安。」
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223192421im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=1200&quality=75"></div>
 
-全球局勢變幻不定 許多人感焦慮
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2025/04/20250422-YIK_7736-1024x683.jpeg"></div><p align="center"><em>Image 1</em></p>
-
-周守仁樞機表示，香港跟許多國家和地區一樣，正準備慶祝聖誕節。他表示，在天主眼中，每一個人都同樣寶貴。他提及，當今全球局勢變幻不定，充滿張力，未來難以預測，也令人難以樂觀；面對種種沉重的生活壓力，許多人感困擾、焦慮。
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2025/04/20250422-YIK_7647-1024x719.jpeg"></div><p align="center"><em>Image 2</em></p>
-
-指過度強調國全 未能平衡會失內心平安
-
-他特別提及國家安全，指這無疑是一項嚴肅要求。但在香港這類人口稠密城市，「當過度強調國家安全，已對人們心理狀態帶來負面影響，造成焦慮、不滿、挫敗以及「習得性無助」（learned helplessness）。當未能妥善處理「安全」與「和平」之間最穩妥的平衡點時，人便會失去內心的平安。」他說，促進社會和諧關鍵，「與其說是外在的安全，不如說是人內心的平和，以及在他們重視的各種關係中得見和平」。
-
-指人工智能的興起凸顯了「結果論」
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2025/04/20250422-YIK_7634-2-e1745294601915-1024x538.jpeg"></div><p align="center"><em>Image 3</em></p>
-
-除了國家安全，他在聖誕文告中，也提及人工智能，指人工智能的興起凸顯了「結果論」的價值觀——單憑結果便足以凌駕任何的手段。
-
-他指人工智能缺乏意識，無法擁有經驗，沒有軀體；只能依據「來自別人經驗的數據」，進行演算法推算。他指，體驗式學習是人性化的，遠比演算法式的「學習」重要。「人工智能又怎能取代人類的學習呢？」
-
-關心年輕人犯罪率及自殺率上升
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09844-1024x683.jpeg"></div><p align="center"><em>Image 4</em></p>
-
-周守仁樞機也關心年輕人，他在聖誕文告表示，注意到某些地區和國家，青少年犯罪率及自殺率上升。「為甚麼多了年輕人訴諸暴力與犯法？抑鬱與無助是背後的成因之一。」他指要正視一個誤導印象，認為「脆弱」在社會中沒有位置。他指這種印象，傷害了年輕人及許多人。
-
-他指隨著人工智能變得愈來愈強大，人的脆弱便會被進一步放大，變得更加不被接納。他表示，天主子選擇擁抱人性的軟弱，在脆弱當中，韌力與智慧有所成長。「一個無法接納人性軟弱的社會，只能夠活在虛假與謊言之中。」
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS02666-1024x683.jpeg"></div><p align="center"><em>Image 5</em></p>
+標籤：奪命工傷、工業傷亡權益會
 
 
 ---
@@ -418,57 +280,41 @@ Promoter 朝八晚六開工，下班時有機管局職員到非禁區範圍，�
 ---
 ### 戶戶送工傷｜撞凹頭骨外賣員提僱員補償訴訟　戶戶送申剔除　法官拒絕：應在審訊探討
 
-*2026-12-23 09:00*
+*2026-12-23 09:00｜更新：2026-12-23 09:30｜集誌社記者*
 
 2022 年底，前戶戶送外賣員駱思俊（阿俊）騎著電動滑板車取外賣途中撞上燈柱，右邊頭部重傷，頭骨被撞凹，其後入稟區域法院提出僱員補償訴訟。戶戶送早前申請剔除案件，法官羅麗萍周二（22 日）頒下判詞拒絕申請，認為僱傭關係爭議應在審訊中處理。戶戶送須支付外賣員一方就剔除案件申請的訟費。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/20261027-YIK_3427-1024x782.jpeg"></div><p align="center"><em>Image 1</em></p>
-
-_戶戶送外賣員駱思俊（中）及太太（右），今年十月到區域法院，出席戶戶送申請剔除案件的訴訟。（資料圖片）_
-
-外賣員清晰陳述受僱期間工傷事實
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223192421im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/20261027-YIK_3427.jpeg?w=1200&quality=75"></div><p align="center"><em>戶戶送外賣員駱思俊（中）及太太（右），今年十月到區域法院，出席戶戶送申請剔除案件的訴訟。（資料圖片）</em></p>
 
 法官判詞中指，申請人駱思俊的訴狀所提出的僱員補償請求，足夠且清晰地陳述是基於「受僱於戶戶送期間，因工作發生意外而受人身傷害」的事實，並就受顧性質列出四頁具體細節。
 
-內容足以支持合理訴訟理由
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/20261027-YIK_3462-1024x761.jpeg"></div><p align="center"><em>Image 2</em></p>
-
 內容明顯足以支持一項合理訴訟理由（reasonable cause of action），且至少具備勝訴之可能性。官拒納答辯方戶戶送指《供應商協議》本身足以否定僱傭關係存在，不認同申請人簽署協議即足以否定其主張有合理訴訟理由，即僱傭關係。
-
-不認同戶戶送指提出訴訟構成無理纏訟
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2025/04/482223807_10160970555473342_939610570970273161_n-1024x657.jpeg"></div><p align="center"><em>Image 3</em></p>
 
 法官亦不認同戶戶送一方主張申請人提出訴訟構成醜聞、瑣碎無理或無理纏訟，指兩者是否存在僱傭關係，實在沒有簡單答案，外賣員一方提出，在時間壓力下工作、受戶戶送所訂規則的約束、受戶戶送嚴密監控工作等重大爭議，視乎具體事實而定，應在審訊中檢視證據和充分探討。
 
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223192421im_/https:/thecollectivehk.com/wp-content/uploads/2025/01/DVS07564.jpeg?w=1200&quality=75"></div>
+
 對於戶戶送一方引用另一戶戶送外賣員 Gurung 一案及英國戶戶送外賣員的案例，法官認為兩案只聚焦總體合約（umbrella contract）。官續指，Gurung 案並未充分考慮或者分別外賣員遇到意外時正在履行的外賣合約或僱傭工作，抑或可能會引致臨時性僱傭（casual employment）的特定外賣合約。官因此不跟從 Gurung 案的裁決。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2025/01/DVS07564-1024x683.jpeg"></div><p align="center"><em>Image 4</em></p>
-
-「意外保」等同減輕《僱員條例》補償責任
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2025/01/DVS07408-1024x683.jpeg"></div><p align="center"><em>Image 5</em></p>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223192421im_/https:/thecollectivehk.com/wp-content/uploads/2025/01/DVS07408.jpeg?w=1200&quality=75"></div>
 
 戶戶送一方指，申請人曾以非僱員身份提出「團體個人意外保險」賠償，申請獲賠 90,433.82 元，再提出訴訟構成濫用法院程序（abuse of the process of the court）。法官認為，戶戶送未成功舉證本案顯而易見地（plain and obvious）不存在僱傭關係。官認同外賣員一方提出，假如戶戶送是僱主，該「團體個人意外保險」等同減輕或減免戶戶送根據《僱員補償條例》應負擔的補償責任，是無效且為條例所禁止。
-
-戶戶送須付外賣員一方訟費
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2025/01/DVS04887-1024x683.jpeg"></div><p align="center"><em>Image 6</em></p>
 
 官拒絕申請，戶戶送須支付外賣員一方就剔除案件申請的訟費。
 
 申請人駱思俊在 2024 年提出僱員補償訴訟，指 Deliveroo Hong Kong Limited 是他的僱主，而他在 2022 年 12 月 29 日傍晚騎著電動滑板車並作為送遞員工作，期間遇上意外，因此頭部受傷。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/20261027-YIK_3415-1024x820.jpeg"></div><p align="center"><em>Image 7</em></p>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223192421im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/20261027-YIK_3415.jpeg?w=1200&quality=75"></div><p align="center"><em>戶戶送代表律師較早前出席法庭聆訊。（資料圖片）</em></p>
 
-_戶戶送代表律師較早前出席法庭聆訊。（資料圖片）_
+相關報道： 戶戶送工傷｜撞凹頭骨外賣員提僱員補償訴訟 戶戶送指車手非僱員申剔除 官六個月內裁決是否剔除 戶戶送工傷｜撞凹頭骨 記憶變差 資方視自僱 外送員爭賠償碰壁
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223192421im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=1200&quality=75"></div>
+
+標籤：戶戶送工傷
 
 
 ---

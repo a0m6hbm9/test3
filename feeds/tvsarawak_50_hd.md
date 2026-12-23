@@ -178,11 +178,37 @@ Beliau berkata, mangsa hanya menyedari dirinya ditipu selepas gagal mengeluarkan
 
 
 ---
+### 哥打圣淘沙2民生工程竣工 40万令吉提升社区基设
+
+*2026-12-23 08:47｜更新：2026-12-23 08:56｜Siaw Yan*
+
+（古晋23日讯）哥打圣淘沙区候任议员叶耀星今日联同巴达旺市议会官员，实地巡视两项已竣工的乡区转型计划工程，并见证工程移交仪式。
+
+这两项工程共耗资40万令吉，旨在改善哥打圣淘沙选区的基础设施、提升公共设施，并满足当地居民的实际需求。
+
+巡视期间，叶耀星听取巴达旺市议会官员汇报工程完成情况，并实地检查相关设施，确保工程符合原定目标。
+
+其中，实打干第3巷排水系统提升工程有助于改善当地排水设施及水流状况，降低豪雨期间发生积水的风险。
+
+与此同时，哥打圣淘沙政府诊疗所第二阶段停车场工程竣工后，将为病患、访客及医护人员提供更多停车位，让前往诊疗所求医的民众更加便利。
+
+叶耀星感谢巴达旺市议会及相关官员的配合与努力，确保两项工程顺利完成。
+
+他强调，基础设施发展必须为民众的日常生活带来实质改善，获批的工程不应仅停留在宣布或纸上规划阶段，而应持续跟进直至竣工，并进行实地检查。
+
+“每一项竣工的工程，无论规模大小，都能为社区带来改变。无论是改善排水设施，还是提升公共医疗设施，都是能够直接惠及民众的实际举措。”
+
+叶耀星重申，他将继续与相关政府机构及工程执行单位紧密合作，监督工程落实进度，满足当地居民的基础设施需求，确保发展成果持续惠及哥打圣淘沙选区民众。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-23-at-4.28.41-PM.jpeg&q=75"></div><p align="center"><em>哥打圣淘沙政府诊疗所第二阶段停车场建设工程已竣工。</em></p>
+
+
+---
 ### Hanifah sumbang 200 bakul makanan bernilai RM60,000 kepada asnaf
 
 *2026-12-23 00:52｜TVS*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-23-at-8.33.17-AM.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-8.33.17-AM.jpeg?w=1200&ssl=1&quality=75"></div>
 
 MUKAH, 23 Dis: Seramai 200 keluarga golongan asnaf di kawasan Parlimen Mukah menerima sumbangan bakul makanan bernilai keseluruhan RM60,000 menerusi inisiatif kebajikan Ahli Parlimen Mukah, Dato Hanifah Hajar Taib.
 
@@ -199,26 +225,6 @@ Penglibatan pemimpin masyarakat setempat turut membantu memastikan penyampaian s
 Sumbangan tersebut mencerminkan keprihatinan berterusan Hanifah terhadap kebajikan masyarakat, khususnya golongan asnaf yang memerlukan bantuan dalam menghadapi kos sara hidup.
 
 Usaha seumpama itu diharap dapat membantu meringankan tanggungan keluarga penerima, selain mengeratkan kerjasama antara agensi, NGO dan kepimpinan masyarakat dalam melaksanakan program kebajikan di kawasan Parlimen Mukah.-TVS
-
-
----
-### 古晋再传投资诈骗案 退休教师被骗近62万
-
-*2026-12-23 04:20｜更新：2026-12-23 04:27｜Mui Chin Tay*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2024%2F02%2FPIXX-20240210-ENVATO-SCAM-PHISHING.jpg&q=75"></div>
-
-（古晋23日讯）古晋再传投资诈骗案！一名62岁退休女教师误信网上虚假股票投资计划，先后14次转账，最终被骗走61万9040令吉。
-
-古晋警区主任艾力申助理总监指出，受害者于今年9月18日晚上约9时05分，接获一个陌生号码发来的WhatsApp讯息，对方邀请她通过SANDS应用程式，参与一项名为JINSHA INTERNATIONAL的投资计划。
-
-受害者与对方接洽后信以为真，并同意分批转账投资。
-
-从今年11月27日至12月19日期间，受害者先后14次将款项转入6个不同的银行账户，累计金额达61万9040令吉。
-
-直到受害者无法提取投资本金及对方承诺的回酬，甚至被要求额外缴付费用时，才惊觉落入诈骗陷阱。
-
-警方目前援引刑事法典第420条文（欺骗）调查此案。
 
 
 ---
@@ -269,32 +275,6 @@ Usaha seumpama itu diharap dapat membantu meringankan tanggungan keluarga peneri
 安华指出，国家元首苏丹依布拉欣陛下谕令，须等待有关人士正式提交辞职信，因为其中部分人士已向陛下表明，愿意继续留在团结政府服务。
 
 巫统主席拿督斯里阿末扎希于周一宣布，巫统及国阵因对安华失去信心，决定撤回对团结政府的支持。
-
-
----
-### 哥打圣淘沙2民生工程竣工 40万令吉提升社区基设
-
-*2026-12-23 08:47｜更新：2026-12-23 08:56｜Siaw Yan*
-
-（古晋23日讯）哥打圣淘沙区候任议员叶耀星今日联同巴达旺市议会官员，实地巡视两项已竣工的乡区转型计划工程，并见证工程移交仪式。
-
-这两项工程共耗资40万令吉，旨在改善哥打圣淘沙选区的基础设施、提升公共设施，并满足当地居民的实际需求。
-
-巡视期间，叶耀星听取巴达旺市议会官员汇报工程完成情况，并实地检查相关设施，确保工程符合原定目标。
-
-其中，实打干第3巷排水系统提升工程有助于改善当地排水设施及水流状况，降低豪雨期间发生积水的风险。
-
-与此同时，哥打圣淘沙政府诊疗所第二阶段停车场工程竣工后，将为病患、访客及医护人员提供更多停车位，让前往诊疗所求医的民众更加便利。
-
-叶耀星感谢巴达旺市议会及相关官员的配合与努力，确保两项工程顺利完成。
-
-他强调，基础设施发展必须为民众的日常生活带来实质改善，获批的工程不应仅停留在宣布或纸上规划阶段，而应持续跟进直至竣工，并进行实地检查。
-
-“每一项竣工的工程，无论规模大小，都能为社区带来改变。无论是改善排水设施，还是提升公共医疗设施，都是能够直接惠及民众的实际举措。”
-
-叶耀星重申，他将继续与相关政府机构及工程执行单位紧密合作，监督工程落实进度，满足当地居民的基础设施需求，确保发展成果持续惠及哥打圣淘沙选区民众。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-23-at-4.28.41-PM.jpeg&q=75"></div><p align="center"><em>哥打圣淘沙政府诊疗所第二阶段停车场建设工程已竣工。</em></p>
 
 
 ---
@@ -385,6 +365,26 @@ Usaha seumpama itu diharap dapat membantu meringankan tanggungan keluarga peneri
 WhatsApp：019-848 8000 电邮：e-aduan@kpdn.gov.my 投诉热线：1-800-886-800 手机应用程式：Ez ADU KPDN
 
 当局希望通过商家、消费者及执法单位共同配合，确保圣诞佳节期间商品供应充足、价格合理，并切实保障消费者权益。
+
+
+---
+### 古晋再传投资诈骗案 退休教师被骗近62万
+
+*2026-12-23 04:20｜更新：2026-12-23 04:27｜Mui Chin Tay*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2024%2F02%2FPIXX-20240210-ENVATO-SCAM-PHISHING.jpg&q=75"></div>
+
+（古晋23日讯）古晋再传投资诈骗案！一名62岁退休女教师误信网上虚假股票投资计划，先后14次转账，最终被骗走61万9040令吉。
+
+古晋警区主任艾力申助理总监指出，受害者于今年9月18日晚上约9时05分，接获一个陌生号码发来的WhatsApp讯息，对方邀请她通过SANDS应用程式，参与一项名为JINSHA INTERNATIONAL的投资计划。
+
+受害者与对方接洽后信以为真，并同意分批转账投资。
+
+从今年11月27日至12月19日期间，受害者先后14次将款项转入6个不同的银行账户，累计金额达61万9040令吉。
+
+直到受害者无法提取投资本金及对方承诺的回酬，甚至被要求额外缴付费用时，才惊觉落入诈骗陷阱。
+
+警方目前援引刑事法典第420条文（欺骗）调查此案。
 
 
 ---

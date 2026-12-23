@@ -1,3 +1,23 @@
+### Australia's new lobster rival in China is growing fast
+
+*2026-12-23 22:00｜Joanna Prendergast*
+
+Within two years Vietnam has become the largest supplier of lobster into China, pushing down prices of some Australian grades.
+
+標籤：Fishing and Aquaculture Industry、Trade、Commodities Markets、Local Food Systems
+
+
+---
+### Vietnamese airline to launch Australian domestic carrier in 2027
+
+*2026-12-23 21:39｜Liana Walker and Sarah Richards*
+
+A Vietnamese airline has officially announced plans to operate as an Australian domestic carrier, a move set to put pressure on Qantas and Virgin.
+
+標籤：Air Transport Industry、Company News
+
+
+---
 ### Man jailed for running over elderly woman twice while drunk
 
 *2026-12-23 21:36｜Jackson Byrne*
@@ -225,23 +245,3 @@ In July, Tasmania's Health Department was given the power to shut down stores th
 On the eve of a US-brokered festive ceasefire, new frontline data has revealed Russian forces are being pushed back from territorial advances made since 2022 in the nation's war against Ukraine.
 
 標籤：War、Unrest, Conflict and War
-
-
----
-### As youth detention surges, hundreds spending Christmas behind bars
-
-*2026-12-23 18:41｜Dana Morse and Kirstie Wellauer*
-
-As numbers of young people behind bars — the majority unsentenced — soar across Australia, many face a difficult holiday season separated from loved ones.
-
-標籤：Justice System、Young People、Indigenous Australians
-
-
----
-### The bushfire that refuses to be extinguished just came back to life
-
-*2026-12-23 18:36*
-
-Despite declaring the Flinders Island fire "under control" last week, the island's organic soils mean it will be some time before the danger has fully passed, as shown by Tuesday's intense fire escape.
-
-標籤：Bushfires

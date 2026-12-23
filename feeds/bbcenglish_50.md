@@ -1,6 +1,6 @@
 ### Two-day Christmas ceasefire between Ukraine and Russia begins
 
-*2026-12-23 21:27*
+*2026-12-23 21:51*
 
 Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.
 
@@ -38,6 +38,14 @@ Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE wer
 
 
 ---
+### Inside King's choice to deliver 'personal' Christmas message from Highgrove
+
+*2026-12-23 22:00*
+
+The contents of the King's message is being kept under wraps, but the Hawkstone Farmers Choir are set to appear.
+
+
+---
 ### Man jailed after abuse victim signalled stranger
 
 *2026-12-23 16:06*
@@ -51,14 +59,6 @@ Georgiev controlled the woman's life, even telling her how much shampoo to use, 
 *2026-12-23 16:54*
 
 Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.
-
-
----
-### An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?
-
-*2026-12-23 00:36*
-
-The emergence of one of Brazil's uncontacted tribes has raised questions over national policy
 
 
 ---
@@ -126,6 +126,14 @@ December's Cold Moon will be the closest full Moon to Earth in 2026, appearing l
 
 
 ---
+### An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?
+
+*2026-12-23 00:36*
+
+The emergence of one of Brazil's uncontacted tribes has raised questions over national policy
+
+
+---
 ### How to enjoy playing family games at Christmas (no arguments necessary)
 
 *2026-12-23 00:44*
@@ -155,14 +163,6 @@ Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicte
 *2026-12-23 09:57*
 
 Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.
-
-
----
-### Surrogacy ban in Georgia leaves couples racing to save their embryos
-
-*2026-12-23 00:24*
-
-As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.
 
 
 ---
@@ -262,6 +262,30 @@ RAYE live at the Royal Albert Hall with the Heritage Orchestra and Flames Collec
 
 
 ---
+### Van Gerwen through but seeds tumble at Ally Pally
+
+*2026-12-23 21:57*
+
+Three-time winner Michael van Gerwen produces a clinical display to beat Keane Barry and move into the PDC World Championship third round.
+
+
+---
+### West Brom 'great escape' hero Hoult dies aged 54
+
+*2026-12-23 21:14*
+
+West Bromwich Albion confirm that former goalkeeper Russell Hoult - who starred in their 'great escape' season - has died at the age of 54.
+
+
+---
+### Woods to use career money exemption to play on 2027 Tour
+
+*2026-12-23 21:25*
+
+Tiger Woods choses to activate his top-25 career money list exemption to compete on the 2027 PGA Tour before the deadline on Wednesday.
+
+
+---
 ### Who is in Ballon d'Or contention at halfway point?
 
 *2026-12-23 17:45*
@@ -278,22 +302,6 @@ Cedric Doumbe charges Jake Paul during a heated weigh-in before their cruiserwei
 
 
 ---
-### Arsenal must 'minimise risk' to Saka - Arteta
-
-*2026-12-23 15:59*
-
-Mikel Arteta says Arsenal have to "minimise every risk" as Bukayo Saka gets closer to a return to first team action.
-
-
----
-### Firefighter & guide-dog raiser Soutar battles through
-
-*2026-12-23 17:24*
-
-Scotland's Alan Soutar wins a gruelling five-set match against Australia's Raymond Smith to reach the PDC World Championship third round.
-
-
----
 ### Only eight to go... Ronaldo nears historic landmark with cup final goal
 
 *2026-12-23 19:20*
@@ -302,16 +310,8 @@ Cristiano Ronaldo scores his 992nd goal to close in on 1,000 competitive goals a
 
 
 ---
-### Woods to use career money exemption to play on 2027 Tour
+### Arsenal must 'minimise risk' to Saka - Arteta
 
-*2026-12-23 21:25*
+*2026-12-23 15:59*
 
-Tiger Woods choses to activate his top-25 career money list exemption to compete on the 2027 PGA Tour before the deadline on Wednesday.
-
-
----
-### Why are players complaining of an Ally Pally draught?
-
-*2026-12-23 14:04*
-
-Republic of Ireland's William O'Connor was among the players to complain following draughts they have experienced while playing in the 2027 World Darts Championship.
+Mikel Arteta says Arsenal have to "minimise every risk" as Bukayo Saka gets closer to a return to first team action.

@@ -1114,7 +1114,7 @@ Prime美国房地产投资信托 超7亿元贷款延长两个月到期
 
 金味2026财年净利跌12%至2920万元 建议派发终期股息1分
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F41a740f113dfb679848504ae76d11449e4acc8691c962947cca9d9c0b1ddc877&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/41a740f113dfb679848504ae76d11449e4acc8691c962947cca9d9c0b1ddc877?w=800&ssl=1&quality=75"></div>
 
 放贷业者GoFund提交初步招股书 准备在凯利板上市
 
