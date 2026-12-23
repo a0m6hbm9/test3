@@ -46,6 +46,126 @@
 
 
 ---
+### 【專訪】中國女足名將退役後來港讀碩士 課餘踢丙組深水埗
+
+*2026-12-22 08:39｜獨媒報導*
+
+<div align="center"><img src="https://www.inmediahk.net/files/column_images/20261222nmbvvfghfvgfvgh.png"></div>
+
+【獨媒報導】前國足女子球員任桂辛今年9月來港，入讀由浸大運動及健康科學系與中國國家體育總局體育基金管理中心合作開辦的社會科學碩士（運動管理）課程，在課餘則為丙組聯賽球隊的深水埗踢波。任桂辛接受《獨媒》專訪，認為必須熱愛才有能力做好一件事，並寄語有興趣踢足球的女孩子，要相信足球既能夠帶來快樂，亦可以減壓、鍛鍊身體：「我覺得這不僅僅是一個運動，足球這兩個字，可能更多的是教會你怎麼做人。」
+
+該碩士課程是香港首個專為國家精英運動員設立，希望協助運動員退役後轉型投身運動管理及國際體育事務。30名退役運動員來自不同項目。訪問當日，任桂辛剛剛上畢三個小時課堂，她謙卑有禮，不住地向記者打招呼。現年38歲的任桂辛，曾代表中國女子足球代表隊出戰世界盃、亞洲盃及亞運會，上陣110次射入15球。隊友都叫任桂辛做「阿豆」，那是因為小時候皮膚便較黑，像薯仔（土豆）一般。
+
+在2020年正式退役後，任桂辛成為內蒙古科技大學的體育老師及教練。她在江蘇大學被「特招」收生，在唸本科的時候已是職業足球員，每年要到不同地方比賽，沒能真正體驗校園生活。
+
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55676250461_20b6643566_b.jpg?w=800&ssl=1&quality=75"></div>
+
+畢業後返內地 嘆香港生活開支大
+
+隨著年紀增長，任桂辛發現大學時光有點缺失，便決定來港讀研究院。她自言多年來只是踢足球，個人文化水平較低，希望重返校園提升學歷，抱著「試一下」的態度來到香港。「我是有工作的，我在內蒙古的大學是老師。」任桂辛表明在唸完碩士後便會回到內地，沒有留港的打算，因為香港的生活開支太大，「對我來說有點大負擔」。
+
+在2007年，任桂辛首次來港，那時候其效力的球會長春大眾卓越的老闆，請球員去迪士尼樂園遊玩。19年後，任桂辛再來香港已是碩士生，她認為「都OK啦」：「係另一種體驗，之前一直在職業隊的管理模式，別人為你安排好，你按計劃進行。來香港讀書，可以自己安排。」
+
+然而，任桂辛初時不太適應，因為香港的消費太高：「其他都OK，住和個人打理事情都可以，主要是開支比較大，對我來說肯定是衝擊。」
+
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55676420189_8c21b558c3_b.jpg?w=800&ssl=1&quality=75"></div>
+
+曾獲仁足社、傑志招手 邊讀書邊踢足球
+
+在讀書方面，任桂辛指唸本科的時候實戰為主，現時要修讀較多理論，理解起來有少許困難，自己在課堂外下更多苦功以融會貫通。至於住宿，任桂辛自行付錢入住位於啟德的青年宿舍啟航1331。她平日會自己煮飯，又會到浸大飯堂吃飯。
+
+為何加入丙組的深水埗？任桂辛向《獨媒》透露曾獲仁足社、傑志招手，更跟隨後者參加了一課訓練：「我覺得我來這地方，是上學為主。我已退役6年了吧，隨著年齡增長，甲組的節奏及強度對我來說，會很累吧。」她表示，現時踢波只是課餘後保持運動的活動，踢丙組反而更隨心所欲。
+
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55664754382_0981656fbc_b.jpg?w=800&ssl=1&quality=75"></div>
+
+任桂辛在朋友的介紹下，加盟了由王建邦任負責人的深水埗女足，邊讀書邊踢足球。她笑言踢完深水埗的比賽很累，需要兩日才能恢復過來。踢了數場比賽，任桂辛有感香港的女子足球氛圍不俗，認為一眾球員均熱愛足球，因為會在周末晚上空餘時間踢足球一點也不容易：「他們都很年輕，都00後，在他們身上能看到很陽光的一面，一到球場上來也想學習，挺好的。」
+
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55665921344_a853546942_b.jpg?w=800&ssl=1&quality=75"></div>
+
+來港充電學好英文 想有更大能力
+
+在香港生活，無可避免要學習廣東話，任桂辛聽得明一點點粵語。在健身、跑步及踢波外，任桂辛更報名一對一英語課程，及使用手機應用程式學習英文：「想有更大的能力，因為接觸最先進的東西都是英文。」她不諱言上堂、健身及訓練很累，但認為學習語言跟踢足球一樣，「堅持最重要」。
+
+對於來香港讀書，任桂辛認為更多的是「充電」，在內地工作除了要上堂，更要帶隊訓練，連學英文的時間也沒有，學生身份的時候則相對充實：「就不管說是我回去能有什麼樣的收穫，但至少我出來了，感受了不同的事情。說不定在某一個瞬間會對我有很大的幫助。」
+
+任桂辛對比賽的人造草球場有點微言，因為膝蓋曾經受傷做手術，仿真草太硬令其關節承受力太差。被問到對香港女子足球的體會，她認為女性的魅力更多時候在於意志，「足球是個一長期持續做的事」，希望能從中感受到快樂。
+
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55664754242_7165b28518_b.jpg?w=800&ssl=1&quality=75"></div>
+
+11歲被送秦皇島足球學校 為國效力夢想成真
+
+記者追問首次體驗到該份喜悅的時候，任桂辛記得是小時候，自言性格比較像男孩，不願待在屋內，整天都在外面與鄰居小朋友玩，包括踢波。
+
+那是1999年，中國足球發生了一件大事，現任中國足協副主席孫雯當時領軍的黃金一代，在女子世界盃奪得亞軍。父親同年將年僅11歲的任桂辛送到秦皇島中國足球學校。
+
+任桂辛沒曾想過自己能到多遠，小時候曾被問到有什麼夢想，脫口而出的話就是要進國家隊。不過，她隨即尷尬苦笑說，後來在懂事的時候，便明白有那麼艱難，甚或曾經的遙不可及。
+
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55664755237_2da5689ec4_b.jpg?w=800&ssl=1&quality=75"></div>
+
+曾自我懷疑 不忘首次入選國家隊的興奮
+
+在旅途上，自然少不了曾想過放棄，任桂辛堅持下來是因為喜歡，更重要的是家人支持：「我媽和我爸，就是我想幹什麼，他們是一定會讓我幹的。到中間有一段時間想放棄，其實他們都是非常支持我的。」
+
+職業足球員看似表面風光，任桂辛表示背後曾有很迷惘的時間，因為重複做一件事本來就非常枯燥，然後又做了長時間，在每日循環的時候，自然覺得沒有意思：「就問天天在這為什麼呀？又很累，然後又沒有什麼成果。」
+
+努力換來回報，任桂辛沒有忘記首次獲選入國家隊的興奮，在獲悉喜訊後便第一時間跟父母說。那是2012年4月的事，她還記得此前已被足協索取資料，當時估計大概有機會入選，顆心直至名單出爐才定下來：「我始終認為這個事不是真的，你知道嗎，我這個人可能對自己不是很自信。」
+
+其實不是妄自菲薄，任桂辛坦言自己從來不被看好，先是亞洲球員速度、爆發力都不及歐美球員，然後身形比同齡球員要顯得矮小。她進一步提到，那年頭科技還沒那麼發達，不少教練都是肉眼統計繼而點兵，「看見什麼就是什麼」，近年才全面透過測試及數據說話。
+
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55665750506_1670bdcd79_b.jpg?w=800&ssl=1&quality=75"></div>
+
+七年國足生涯 世界盃不敵美國印象深刻
+
+七年國足生涯，在2018年重慶四國賽去到尾聲。任桂辛最印象深刻的是2015年世界盃，「鏗鏘玫瑰」八強以0：1不敵美國出局，她今天仍耿耿於懷，因為深信球隊能贏波。
+
+她解釋，國足在踢世界盃前三年，常常到美國踢熱身賽，對手的踢法可算是知己知彼，差距沒有外界想像中大：「換一種說法就是，如果沒有那些年跟美國隊去交手的話，那場球可能也不一定是0：1，說不定是0：3、0：4。」
+
+除此之外，任桂辛指世界盃賽期較長，新冠疫情前每場比賽只能換3名球員，加上亞洲球員體質不及對方：「所以說從頭打到尾，那一次第五場球的時候，整個主力陣容都是在一個疲勞的階段。對，那個時候你最後就是靠意志。」
+
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55665920594_046111519c_b.jpg?w=800&ssl=1&quality=75"></div>
+
+任桂辛：必須熱愛才有能力做好一件事
+
+記者不禁追問，亞洲女子足球如何才能追趕歐美。任桂辛想了想說，最重要還是回到自身，必須熱愛才有能力做好一件事：「首先你得有能力去完成，至於完成什麼樣，咱們在之後再總結、討論。對吧，但是現在很多時候都是，自己都不知道到底喜不喜歡。」
+
+任桂辛補充說足球是團體項目，球員、教練及職員必須齊心團結，並用上內地用語「格局」作解釋：「心胸和包容很重要，比方說大家在一塊踢球，你總是覺得她不傳球給我，又總是覺得她沒有我踢得好。那這樣的話，這球怎麼能踢得好？」就是這份心胸，令任桂辛走得更遠。她慚愧地說，記者假若在十年前訪問自己，肯定說不出同一番說話。
+
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55666156905_d0aa3b5691_b.jpg?w=800&ssl=1&quality=75"></div>
+
+因傷缺陣里約奧運成遺憾 難忘錐心之痛
+
+國內近年流行一句話叫「不燒心」，任桂辛指自己在堅持以外，可說就是簡單和可以吃苦。她認為，在認真做事的時候，想得太多也不是好事：「我覺得能讓我走到現在，其實真的就是心無雜念。」
+
+有難忘自然有遺憾，任桂辛對因傷缺席2016年里約熱內盧奧運，她用了近十年時間才沒那麼耿耿於懷。那時在入選國足名單後，任桂辛在隊內訓練時拉傷大腿後群肌肉，最終無緣奧運：「然後你知道當時醫生給我鑑定，他說我至少得六周，嗯，剛好完了。」
+
+她還記得當時的心情何等難受，在床上整夜無眠，翌日體重更明顯下降：「你哪怕說我在沒宣布名單之前受傷，或是到了里約才受傷也行吧，至少我踏進那個地方。」
+
+在受傷之後，任桂辛跟母親回到她的足球起點，吃媽媽煮的飯，好好休息了十天：「中國隊有比賽，但我不敢看。」她倒去了看中國女排在奧運的比賽，後來轉到國家體育總局位於北京的設施作恢復時，剛好遇上女排奪金後凱旋歸來，成為了苦中一點慰藉。
+
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55664754377_3d0257528e_b.jpg?w=800&ssl=1&quality=75"></div>
+
+使用社交媒體適可而止 不追星、不追球隊
+
+近年不少足球員都愛使用社交媒體，甚至高調拍片，任桂辛對使用社交媒體則是適可而止，有隊友向她曾轉發訊息，她竟在一個月後才看到，對於抖音、小紅書，也只在有事的時候看一下。她放鬆的方法是在外面曬太陽、喝茶，及弄咖啡豆：「我跟自己總結的是，我是一個很無趣的人。」
+
+作為足球教練，自然會追看足球直播或轉播比賽，任桂辛表示不追星，也不追任何球隊，即使睇波，亦只會單季追蹤看一支球隊的比賽，了解來龍去脈，例如2023/24年球季贏得德甲冠軍的利華古遜，而較為欣賞的球員是同為較小身形的史尼達、摩迪。
+
+任桂辛多年來都穿上23號球衣：「說實話，就是沒有原因。其實人家給你多少號，你就穿多少號。」不過，箇中有一個巧合，她說名字筆劃總數是23，感覺幸運便一直穿下去。
+
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55666156940_10f6898047_b.jpg?w=800&ssl=1&quality=75"></div>
+
+顯紮實基本功 輕鬆一入球一助攻
+
+在11月下旬，深水埗在丙組聯賽第四場賽事迎戰青嵐。任桂辛以進攻中場身份正選落場，甫開賽不久已交出直線，助攻隊友廖子琳先開紀錄。「阿豆」之後控制比賽節奏，不時透過紮實基本功過人、分波，並不時提場隊友企位與壓迫，她之後亦在禁區內把握對手一次解圍不遠，狂抽射入成2：0。
+
+在上半場尾段「阿豆」在一次碰撞中需出場治理，半場休息時主教練蘇來強前來關心，「阿豆」爽快回答「可以」，蘇來強亦笑言「不能不行呀」，「阿豆」最終踢足全場，協助球隊穩住勝局。
+
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55665860093_30791e7f86_b.jpg?w=800&ssl=1&quality=75"></div>
+
+在明年畢業後，任桂辛將會回到內蒙，她有一個目標，希望成為「國字號」球隊教練。她寄語有興趣踢足球的女孩子，要相信足球既能夠帶來快樂，亦可以減壓、鍛鍊身體：「我覺得這不僅僅是一個運動，足球這兩個字，可能更多的是教會你怎麼做人。」
+
+
+---
 ### 何俊仁8.18流水式集會罪成 再被吊銷律師執業資格12個月
 
 *2026-12-22 04:00｜獨媒報導*
@@ -82,35 +202,35 @@
 
 （獨媒報導）坐落九龍城及樂富之間的「格仔山」（Checkerboard Hill），見證舊啟德機場歷史。該山名為九龍仔山，海拔高度約98米。斜坡上的紅白格源於1955年，當時舊啟德機場擴建跑道，山丘位於「13/31跑道」途經之處，當時「13跑道」的降落航道，須飛越「格仔山」並右轉47度對準跑道。當局將部分山邊削平並髹上紅白格，作為機師重要的目視導航標誌。啟德機場於1998年停用後，紅白格一度被灰色油漆及松樹遮蓋，直至2021年7月才重新髹上紅白格。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713829262_b1be609f62_b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55713829262_b1be609f62_b.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713829557_b6e3c29fde_b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55713829557_b6e3c29fde_b.jpg?w=800&ssl=1&quality=75"></div>
 
 該處能飽覽九龍甚至港島景色，吸引不少市民登上山頂平台，觀賞日落及夜景。不過「格仔山」上的平台，近月已變成「道德經碣石園」，引起熱議，認為道教與啟德機場的歷史不符。 地政總署網站顯示 ，該地面積1,030平方米，以短期租約形式批出予「省善真堂社會服務有限公司」，每月租金為8,170元，用作宗教用途，生效日期2025年3月3日，為期五年，期滿後可再續租。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55714810926_c04b8bf2ac_b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55714810926_c04b8bf2ac_b.jpg?w=800&ssl=1&quality=75"></div>
 
 地政總署回覆《獨媒》查詢指，該地屬空置政府土地，載列於「可供短期使用的空置政府用地」名單上，供合資格非政府機構或社會企業申請作社區、機構或非牟利用途。在處理租約申請時，已按程序徵詢相關政策局及政府部門意見，並於2023年透過九龍城民政事務處進行地區諮詢，涵蓋地盤面積、擬議用途及批租年期等租約基本資料，期間並無收到反對意見。此外項目亦獲民青局支持，用途主要為「道德經碑林以弘揚道教文化」，承租機構可按租約條款及法例，自行擬訂及安排場地設計、布局及開放時間等運作細節。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720162206_311cb57fdc_b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55720162206_311cb57fdc_b.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720574935_77a72d2045_b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55720574935_77a72d2045_b.jpg?w=800&ssl=1&quality=75"></div>
 
 美國白麻石打造碣石
 
 《獨媒》記者12月中到訪碣石園，入口處設有一塊方形石碑，碑上刻有「道德經碣石園緣起與設計說明」，指《道德經》對非道教背景的社會大眾較為陌生，故省善真堂創建碣石園，以弘揚《道德經》的真義與智慧，讓不同宗教及信仰人士有機會接近經典。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720304393_e4c29586f3_b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55720304393_e4c29586f3_b.jpg?w=800&ssl=1&quality=75"></div>
 
 園內豎立九塊碣石，簡介指碣石選用美國白麻石打造，高達1.4米，長度介乎3至5米之間，單件重量3至5噸，在運輸與安裝條件限制下，碣石須先分割3至5件構件，運抵現場後再組裝，石上摹刻著名書法家趙孟頫手書《道德經》，排佈如展開經卷。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55715007874_7e74c6bfaa_b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55715007874_7e74c6bfaa_b.jpg?w=800&ssl=1&quality=75"></div>
 
 碣石園設有12個閉路電視，連同照明裝置皆使用太陽能發電短燈柱頂貼上「道德經知多少」的二維碼，遊客掃描後可問答遊戲，有機會獲獎。範圍內原有的巨石，園方稱按租約規定須禁止市民攀爬，故安裝兩幅人工智能鐫刻圖景的圍欄阻隔，包括老子出函谷關之「紫氣東來」，以及聖賢交往之「孔子問道」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720303783_f703803b1e_b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55720303783_f703803b1e_b.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720303803_ab878c5d3c_b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55720303803_ab878c5d3c_b.jpg?w=800&ssl=1&quality=75"></div>
 
 市民讚地方乾淨安全 惟碣石形狀設計不佳
 
@@ -118,19 +238,19 @@
 
 不過他坦言碑石設計「核突」，笑著反問記者「你覺得咁嘅形狀、有字嘅石碑似咩？」又稱如果碣石改為雲形狀會更美觀。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720368109_f1874f8b17_b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55720368109_f1874f8b17_b.jpg?w=800&ssl=1&quality=75"></div>
 
 年輕時的郭先生亦常到「格仔山」，憶述當時山頂為一片草地，「我哋成日夏天暑假嚟，四圍成座山玩，捉嗰啲蜻蜓、蟬、草蜢咁樣，兜好大個圈，下邊模範村咁咪走嚟走去，有山又有水」，山邊有一個「識轉雷達」，並指向白田邨。他稱飛機會從該方向駛入，經過「格仔山」再轉彎修正降落，距離之近，恍似伸手便能觸摸飛機，當年吸引不少市民上山「睇飛機」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720161881_4665d42512_b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55720161881_4665d42512_b.jpg?w=800&ssl=1&quality=75"></div>
 
 說著當年回憶，郭先生感嘆見證九龍仔變遷，笑言「講真我鍾意細個嗰時（格仔山）多啲」，但認為年代各有不同，舊事舊物無可避免消失。
 
 中五生梁同學趁學校假期，慕名前來「格仔山」觀光。他指園內環境尚算舒適，「我就唔係好清楚點解（格仔山）同道德經有關，不過幾有趣嘅，突然間有個碑刻咗啲字。」「唔係話以前係飛機場，就一定永遠都要同飛機相關嘅。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55719194777_36a9b944b3_b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55719194777_36a9b944b3_b.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720367699_13e902e262_b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55720367699_13e902e262_b.jpg?w=800&ssl=1&quality=75"></div>
 
 省善真堂指目的為宣揚道教
 
@@ -156,7 +276,7 @@
 
 鄧飛（資料圖片）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F53832545809_5ba62512b6_b.jpg&q=75"></div><p align="center"><em>鄧飛</em></p>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/53832545809_5ba62512b6_b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>鄧飛</em></p>
 
 被問到內地考場要求考生進場前要除下眼鏡作檢查，鄧飛就稱「暫時未去到咁樣嘅一步」，指考評局監考人員現時假若有懷疑，有權檢查考生眼鏡。
 
@@ -192,7 +312,7 @@
 
 Eric 表示，如果想了解他，與其跟他聊天一小時，還不如看他演出一小時。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720301284_9b11d3e8be_c.jpg&q=75"></div><p align="center"><em>DSCF7698</em></p>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55720301284_9b11d3e8be_c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>DSCF7698</em></p>
 
 Eric 喜愛爵士樂可即興表達。他解釋，音樂很多時候都講求「彈得啱」，但在爵士樂裏，同一首歌由不同人、甚至只是抱不同心情去彈，都可以不一樣。只要樂手之間有共同認知便可以在基礎上合奏，一起自由創作：「嗰種即興嘅感覺好符合我個人個性格，即係比較 free 少少，比較唔需要畀啲嘢框住咗。」
 
@@ -208,7 +328,7 @@ Eric 認為一個地方的聲音與城市特質息息相關。在香港成長、
 
 他坦言偏好荷蘭及北京爵士樂較含蓄的風格，亦與國內樂手在音樂上溝通得很好，但身處異地時，卻總是感到格格不入。除了語言不同，他亦不習慣內地「飲啤酒食烤串」的交際應酬。雖然音樂上的交流令他很滿足，卻難有交心好友。他直言就算能「一落機場就即刻轉到（講普通話）」，跟着說「牛逼」，但感覺像逢場作戲：「你始終你都係戲子⋯⋯唔係 from your heart 囉」。唯有回到香港用廣東話溝通才最舒服：「我攞支咪講嘢可以搞吓 gag ，喺大陸我點搞 gag 呀？普通話都講得唔係話⋯⋯（好地道）」更直言：「我擁抱香港粗口，擁抱香港嘢，擁抱香港文化，擁抱香港女仔！」隨即又笑着改口：「即係擁抱成個地方嘅 community 呀！」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720508940_b14fa315c3_c.jpg&q=75"></div><p align="center"><em>DSCF7750</em></p>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55720508940_b14fa315c3_c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>DSCF7750</em></p>
 
 重編經典廣東歌 望拉近與觀眾距離
 
@@ -222,7 +342,7 @@ Eric 認為同行在普及入門層面已做得很好，但要真正培養出一
 
 即使 Eric 自覺暫未被香港的主流聽眾理解，仍決定要在香港發展，望以自身經歷，為香港帶來新的聲音：「我依家嘅睇法就係我擁抱呢一種獨特，亦都希望帶住呢種獨特去⋯⋯我唔話改變啦，起碼可以影響到更加多香港人對 jazz guitar 嘅睇法。」長遠，他亦希望可慢慢擴闊大家對結他的想像，讓大家知道結他不一定只有像「Guitar Hero」一樣的炫技演出，或只附屬於樂隊的伴奏，而是可以像鋼琴一樣，能自己撐起整場演出的獨奏樂器。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55719128767_d7cc8e30be_c.jpg&q=75"></div><p align="center"><em>DSCF7773</em></p>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55719128767_d7cc8e30be_c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>DSCF7773</em></p>
 
 《莊軒偉爵士結他獨奏》 場次：1月17日 4:00pm 地點：香港藝穗會奶庫 票價：$250 購票： https://www.art-mate.net/doc/102628
 
@@ -230,9 +350,9 @@ Eric 認為同行在普及入門層面已做得很好，但要真正培養出一
 
 記者：Iris Wong
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720508975_59b9884e3f_c.jpg&q=75"></div><p align="center"><em>DSCF7730</em></p>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55720508975_59b9884e3f_c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>DSCF7730</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55719129122_a3648f6ed4_c.jpg&q=75"></div><p align="center"><em>DSCF7693</em></p>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55719129122_a3648f6ed4_c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>DSCF7693</em></p>
 
 
 ---
@@ -306,7 +426,7 @@ AfD 成功佔領 Saxony-Anhalt 邦只是啟動禁制程序的觸發點，自2013
 
 《秒跳熟女》演出形式多樣，除戲劇外，還有舞蹈、觀眾互動及獨白等，內容涵蓋多個少女長大成人後要面對的人生課題，如生育、家庭、愛情、友情、夢想、生死及容貌焦慮等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713194536_ab7b8da3cc_b.jpg&q=75"></div><p align="center"><em>DSCF8069</em></p>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55713194536_ab7b8da3cc_b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>DSCF8069</em></p>
 
 ICU病房外延續與故友約定 合力籌備演出
 
@@ -322,29 +442,29 @@ ICU病房外延續與故友約定 合力籌備演出
 
 阿妹長大後，發現沒有甚麼比所愛的人可以健康的陪在身邊更重要。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713194636_a4bd14495c_b.jpg&q=75"></div><p align="center"><em>DSCF7945</em></p>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55713194636_a4bd14495c_b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>DSCF7945</em></p>
 
 長大沒有清單 拒被「中女」定義
 
 劇名《秒跳熟女》意思是由少女一秒跳轉成為熟女的瞬間。但至於是哪一秒才變得成熟，三人認為沒有一條明確界線，而是可能由很多個驚覺「啊，我大個咗」的瞬間累積而成。Fannie是她們當中最擁抱女性身份的人。她把女性描述得像藝術品一樣，又指女人是世界上最美麗的生物，富有層次和質感，不同年齡的女性均有其獨特之美。在她的描述中，30多歲的女性未完全褪去少女特質，同時添上少許大人的成熟，格外珍貴美麗。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713194606_babd6db075_b.jpg&q=75"></div><p align="center"><em>DSCF7956</em></p>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55713194606_babd6db075_b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>DSCF7956</em></p>
 
 Fannie指出社會對男女存在雙重標準：「男人老係冇嘢，女人老少少、多條紋都畀人放大。」她坦言雖會受社會氛圍影響，但最重要是聽從自己內心：「我仍然都可以在意我自己條紋，但我在意我條紋係因為我自己本人在意啫，我自己想靚，但唔係因為你覺得我需要搞條紋。」
 
 Fannie認為最重要是聽從自己內心：「我在意我條紋係因為我自己本人在意啫，我自己想靚，但唔係因為你覺得我需要搞條紋。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713606440_cd9b279410_b.jpg&q=75"></div><p align="center"><em>DSCF7797</em></p>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55713606440_cd9b279410_b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>DSCF7797</em></p>
 
 身處其中，三人都不願以中女定義自己，Buber表示自己甚至講不出「我是女人」，更認同自己是一個「大人、成年人」。長大對她來說並不是完成項目清單，而是不知不覺由一個狀態變成另一個狀態。Buber自言童年是「唔係好叻、蠢蠢哋、匿埋喺後邊自己同自己玩」的小孩，在長洲長大，每次出市區去陌生地方總會蕩失路，更曾因此錯過試鏡而「喊足兩個鐘」。
 
 後來她開始不再蕩失路，就算獨遊外地走錯路也不會再哭，甚至懂得享受行錯路的風景時，她就知道自己不再是「細路女」，正慢慢變成大人。現在，她是兒童戲劇導師，工作需要接觸很多不同性格的小朋友，令她想起小時候不被看見、無助的自己。課後，她會花很多時間與家長溝通，希望每個小朋友都能夠被看見、被欣賞。Buber享受現時的工作，希望能成為自己「細個需要嘅嗰個大人」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713395034_ce84b74c14_b.jpg&q=75"></div><p align="center"><em>DSCF8023</em></p>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55713395034_ce84b74c14_b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>DSCF8023</em></p>
 
 Buber記得小時候「蠢蠢哋、匿埋」的自己，因此希望能幫助小朋友都被看見，成為自己「細個需要嘅嗰個大人」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713194691_c0bd2fe5d4_b.jpg&q=75"></div><p align="center"><em>DSCF7839</em></p>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55713194691_c0bd2fe5d4_b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>DSCF7839</em></p>
 
 寄語同路人 勇敢為自己作選擇
 
@@ -354,7 +474,7 @@ Buber記得小時候「蠢蠢哋、匿埋」的自己，因此希望能幫助小
 
 她們希望透過這個作品可以陪伴那些正感到迷失的人，並向年紀相若的女性傳遞「You are not alone」的訊息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713194551_3a3d82ea00_b.jpg&q=75"></div><p align="center"><em>DSCF8057</em></p>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55713194551_3a3d82ea00_b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>DSCF8057</em></p>
 
 小Mag曾在劇目宣傳文案裡寫下「離卦」、「九運」，還按四人的生肖留下「赤馬紅羊金猴，中女必紅」的祝福。對於未來會否真的大紅大紫，三人並無很大執着，只盼隨着當下的節奏，繼續走自己的路。Buber指出，相比過去女性常處於被動位置，隨着社會開放、資訊流通，現代女性除了結婚生子外，還能看到更多可能，不再被困於社會對自己的期望之中，她鼓勵大家勇敢為自己作選擇：「除咗所謂最傳統結婚生仔嗰條路，我可唔可以揀我去working holiday、我去旅居、我去環遊世界，定係我要再讀多個 master，我去唔知邊度做啲咩？」她相信，只要「敢揀、敢做」，未來便充滿可能。
 
@@ -362,15 +482,15 @@ Buber記得小時候「蠢蠢哋、匿埋」的自己，因此希望能幫助小
 
 場地支援：香港演藝人協會 記者：Iris Wong
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713860697_528c7fc292_c.jpg&q=75"></div><p align="center"><em>20261202_175154_PLhxoJFq12_p</em></p>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55713860697_528c7fc292_c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>20261202_175154_PLhxoJFq12_p</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55712212552_3facb087d4_b.jpg&q=75"></div><p align="center"><em>DSCF7813</em></p>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55712212552_3facb087d4_b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>DSCF7813</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713395089_68066eac37_b.jpg&q=75"></div><p align="center"><em>DSCF7843</em></p>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55713395089_68066eac37_b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>DSCF7843</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713322498_7800b03bd3_b.jpg&q=75"></div><p align="center"><em>DSCF8051</em></p>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55713322498_7800b03bd3_b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>DSCF8051</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713394954_c3184d9ab7_b.jpg&q=75"></div><p align="center"><em>DSCF8066</em></p>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55713394954_c3184d9ab7_b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>DSCF8066</em></p>
 
 
 ---
@@ -390,7 +510,7 @@ Buber記得小時候「蠢蠢哋、匿埋」的自己，因此希望能幫助小
 
 另外，霍震霆亦曾出任中國香港足球總會會長達26年，在2023年卸任，現為足總名譽會長。在霍震霆卸任後，原任主席貝鈞奇接任足總會長一職，原任副主席兼霍震霆的二子霍啟山則出任主席。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713994558_5bb11d9e53_b.jpg&q=75"></div><p align="center"><em>005</em></p>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55713994558_5bb11d9e53_b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>005</em></p>
 
 王敏超、邱達根等任副會長 黃寶基成義務秘書長
 
@@ -398,7 +518,7 @@ Buber記得小時候「蠢蠢哋、匿埋」的自己，因此希望能幫助小
 
 在卸任會長後，霍震霆改任港協暨奧委會永遠名譽會長。港協暨奧委會形容，霍震霆自1998年起擔任港協暨奧委會會長，多年來積極推動香港體育發展及維護中國香港在國際體壇的參賽地位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713870956_099383f80e_b.jpg&q=75"></div><p align="center"><em>001</em></p>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55713870956_099383f80e_b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>001</em></p>
 
 霍啟剛：加強體育界與其他界別跨界合作
 
@@ -406,7 +526,7 @@ Buber記得小時候「蠢蠢哋、匿埋」的自己，因此希望能幫助小
 
 在新聞稿中，港協暨奧委會稱根據《組織章程細則》，委員選舉以投票方式進行，所有正式個人會員和正式屬會會員均擁有表決權。港協暨奧委會董事會亦為選舉委員成立選舉委員會，負責監督提名及選舉過程。港協暨奧委會感謝選舉委員會提供專業意見，並感謝所有會員及候選人的積極支持和合作，令是次選舉得以在公平、公正及公開的情況下順利進行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55714283260_d14ea4d783_b.jpg&q=75"></div><p align="center"><em>006</em></p>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55714283260_d14ea4d783_b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>006</em></p>
 
 
 ---
@@ -430,9 +550,9 @@ Buber記得小時候「蠢蠢哋、匿埋」的自己，因此希望能幫助小
 
 紅十字會提供圖片
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713644310_01f9e6d721_z.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55713644310_01f9e6d721_z.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713360598_2bbd5090e5_z.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55713360598_2bbd5090e5_z.jpg?w=800&ssl=1&quality=75"></div>
 
 望向子女道歉：我想同佢哋講，當年我錯咗
 
@@ -440,7 +560,7 @@ Buber記得小時候「蠢蠢哋、匿埋」的自己，因此希望能幫助小
 
 李明耀坦言，知道兒子十分孝順，女兒小時候則由他親手照顧。但他作為父親不懂管教兩人，因此想對子女兩人道歉，「我想同佢哋講，當年我錯咗。」對於尋親，他感到十分矛盾，唯獨希望子女能夠好好生活：「我唔想影響佢哋嘅生活……希望佢哋過到美好嘅生活。」若果可以重遇，他最希望可以與子女慶祝生日，「其實我從來冇同佢哋做過生日。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55712250477_4ec1112379_z.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55712250477_4ec1112379_z.jpg?w=800&ssl=1&quality=75"></div>
 
 兒時被交託同鄉 失散逾半世紀終重逢
 
@@ -448,7 +568,7 @@ Buber記得小時候「蠢蠢哋、匿埋」的自己，因此希望能幫助小
 
 韓鳳華（中）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55712060057_1fe5396efe_z.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55712060057_1fe5396efe_z.jpg?w=800&ssl=1&quality=75"></div>
 
 韓鳳華之後輾轉被轉交至他人照顧，並被送到東蓮覺苑的佛學班，後來一直升讀中學和大學，畢業後在中學任教，之後結婚和組織家庭。她在小學六年級時，已從收養人手上的字條得知親生父母名字，但她形容小時候的自己「懵懵懂懂」，長大後亦自覺生活幸福，因此並沒有特意尋親的意願。
 
@@ -456,7 +576,7 @@ Buber記得小時候「蠢蠢哋、匿埋」的自己，因此希望能幫助小
 
 韓女士一家舊照
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713360608_e7d61d2997_b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55713360608_e7d61d2997_b.jpg?w=800&ssl=1&quality=75"></div>
 
 幸與家人重聚 了結母親心願
 
@@ -466,13 +586,13 @@ Buber記得小時候「蠢蠢哋、匿埋」的自己，因此希望能幫助小
 
 韓鳳華十分慶幸可以與母親和兄弟姊妹重聚，並陪同母親走完最後一段路。一家人每逢生日和節日都會一同慶祝，即使母親在疫情期間感染離世，但傳統一直延續。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713360613_c83ea7f26b_b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55713360613_c83ea7f26b_b.jpg?w=800&ssl=1&quality=75"></div>
 
 尋人大使：曾受助尋親 盼回饋他人
 
 另外，3位尋人大使亦分享成為義工的原因和故事。其中尋人大使 Eve 亦曾透過紅十字會的尋人服務，成功尋到失散逾半世紀的姊姊。她表示，當年一家重聚時，亦有資深義工陪伴，因此亦希望自己能幫助其他家庭，「如果我有能力去幫返其他嘅家庭，我覺得係好有意思」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713454290_51ff4f8b06_b.jpg&q=75"></div><p align="center"><em>三位尋人大使</em></p>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55713454290_51ff4f8b06_b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>三位尋人大使</em></p>
 
 她又分享，印象最深刻的一次是協助一人尋找父母，卻發現二人已離世，但團隊最後也憑死亡證替他尋回其他兄弟姊妹，亦很有意思。讓她深刻體會到尋人服務的「精神」，即使被尋者已去世，亦能盡量協助他們尋回其他家人。
 
@@ -585,29 +705,3 @@ Buber記得小時候「蠢蠢哋、匿埋」的自己，因此希望能幫助小
 對於被指「一人午餐」，麥美娟指網上流傳的兩張模擬其用餐的AI生成圖像，仿真度極高、幾可亂真。
 
 麥美娟表示，網民倘若看過這些圖片，便誤以為相中人是她本人，便要提高警覺，並提醒網絡上不乏虛構捏造的資訊，有圖未必等於有真相。她指看似惟妙惟肖的圖像，有可能是精心炮製的假象，甚至是一場騙局。
-
-
----
-### 陳文宜及社聯倡非現金捐贈扣稅、檢討35％扣稅上限
-
-*2026-12-17 04:01｜獨媒報導*
-
-<div align="center"><img src="https://www.inmediahk.net/files/column_images/20261217_1147-01.jpg"></div>
-
-（獨媒報導）人口老化、社福開支日增，加上政府財赤，社福界有何出路？立法會社福界議員、 社聯行政總裁 陳文宜，與社聯昨日（12月16日）公布《慈善公益與影響力投資政策意向調查》研究報告，指現金捐贈仍是社會融資最普遍的模式。他們倡政府將非現金捐贈納入《稅務條例》第88條下認可慈善機構的稅務扣除範圍，鼓勵民間更多資源至社福界。除此之外，他們亦倡將專才義工服務納入扣稅範圍、容許捐贈額跨年結轉至未來數個課稅年度，以及檢討並逐步提高目前35%的扣稅上限等，陳文宜計劃明年在立法會提出議員議案討論。
-
-陳文宜
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55711474693_ef564bb29c_b.jpg&q=75"></div>
-
-調查於今年7月至11月進行，包括收回125份有效問卷（57%為受惠方、43%為資助方）、四場聚焦小組及四次深入訪談，共接觸逾170名來自慈善機構、社企、企業、基金會、家族辦公室及影響力投資平台的持份者。
-
-調查提到，資助方及受惠方均期望透過政策措施，推動多元社會融資模式，該模式包括現金捐贈、非現金捐贈、過橋貸款、擔保／信貸增級、按效果付費／社會債券、影響力優先投資、收入分成融資及影響力投資等。逾半受訪者支持納入非現金捐贈為扣稅範圍、為社會投資及社會企業推出稅務優惠等。調查又顯示，若政府推出更多政策措施，資助方預期增加投入的比例則由29.6%升至48%，受惠方中亦有64.4%對整體營運的信心將有所或大幅提升。
-
-對於新措施對政府財政的影響，社聯業務總監譚穎茜表示，所有建議均以公共財政可承擔為前提，而政府應將稅務優惠視為一項投資，透過槓桿效應釋放倍計的社會資源。雖然政府稅收或會減少，但有望吸引更多投資者投入社會項目，補足相關資源。
-
-譚穎茜
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55711474688_69d209a2d0_b.jpg&q=75"></div>
-
-至於如何說服商界投資社福項目亦可帶來回報？譚穎茜坦言，並非所有社福項目均適合採取有關建議，但銀髮經濟、SEN評估、「平安三寶」（「平安紙」、持久授權書及預設醫療指示）及退休資金配置等均具發展潛力，可透過相關項目創造收益，再將利潤用以支援弱勢社群。她認為社福界亦須轉變思維，以更多元化的方式創造收入，並透過市場力量促進資源配對。

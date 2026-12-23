@@ -52,7 +52,7 @@ The countdown to Ebola-free status began when the last patient was discharged fr
 
 *2026-12-23 06:21*
 
-At least two people were killed in Kyiv, and Russian attacks on the southern Ukrainian city of Zaporizhzhia killed seven people and wounded nine others. Russia confirmed carrying out a "massive strike."
+At least two people were killed in Kyiv, and Russian attacks on the southern Ukrainian city of Zaporizhzhia killed seven people and wounded nine others. Russia confirmed it carried out a "massive strike."
 
 標籤：News
 

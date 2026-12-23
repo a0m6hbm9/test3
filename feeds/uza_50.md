@@ -68,6 +68,28 @@
 
 
 ---
+### 阿根廷法院指控马拉多纳医疗团队成员犯有杀人罪
+
+*2026-12-23 14:40｜Sherzod Isayev*
+
+阿根廷法院认定该国传奇人物迭戈·马拉多纳医疗团队中的6名公民与2020年球员死亡事件有关，并判处莱奥波尔多·卢克医生十年监禁。
+
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2021/06/05/04/39/pAaNM5AJtV8qmATRXyptbyQVcPQ8VByp_low.jpg?w=800&ssl=1&quality=75"></div>
+
+阿塞拜疆将两名记者在纳戈尔诺 - 卡拉巴赫的死亡归咎于亚美尼亚
+
+
+---
+### 金正恩加强核储备
+
+*2026-12-23 14:35｜Sherzod Isayev*
+
+朝鲜不打算放弃核武器。相反，国家领导人金正恩表示正在采取额外措施进一步扩大现有储备。也就是说，平壤并未考虑停止核计划。
+
+<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/files/2026/12/12/d653d5b62b432e4c3f845a1139f2bb99_low.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>朝鲜是否将美国和韩国视为核打击目标？</em></p>
+
+
+---
 ### 金融时报: 欧元可能创下十年来的最大跌幅
 
 *2026-12-23 12:58｜Sherzod Isayev*
@@ -96,7 +118,7 @@
 
 正在备战足球世界杯和亚洲杯的乌兹别克斯坦U-20国家队已启程前往日出之国，参加在日本举行的“IBARAKI Next Generation Cup”国际友谊赛。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/files/2026/12/16/e6b3a4a87f4674efbd19f239865629d7_low.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F16%2Fe6b3a4a87f4674efbd19f239865629d7_low.webp&q=75"></div>
 
 乌兹别克斯坦青年队将通过对阵日本的比赛备战亚洲杯
 
@@ -108,7 +130,7 @@
 
 击败菲鲁兹贾的贾沃希尔·辛达罗夫将在“Speed Chess”锦标赛半决赛中与白俄罗斯选手拉扎维克较量。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/11/23/10/02/crAqUTu6LM9X8x5Mdlh4nvpMoNvlxmUd_low.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F23%2F10%2F02%2FcrAqUTu6LM9X8x5Mdlh4nvpMoNvlxmUd_low.jpg&q=75"></div>
 
 贾沃希尔·辛多罗夫：我渴望从争夺世界棋王的较量中享受乐趣
 
@@ -120,7 +142,7 @@
 
 在铁尔梅兹，“五项倡议奥林匹克”体育比赛在组织和机构之间的苏尔汉河州阶段正激烈进行。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/06/09/15/18/2xWVWOjRzOjNqSCWP5YmeGBdoMj1EbCF_low.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F06%2F09%2F15%2F18%2F2xWVWOjRzOjNqSCWP5YmeGBdoMj1EbCF_low.jpg&q=75"></div>
 
 来自撒马尔罕的排球运动员——“新乌兹别克斯坦学生奥林匹克运动会”的获胜者
 
@@ -132,7 +154,7 @@
 
 泰国官员12月21日宣布解救了240人，并开始揭露一个涉嫌从事人口贩卖的网络。起因是两名孟加拉国公民游到甲米府一个村庄，报告称被囚禁了数周。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2025/11/29/17/13/elGqxVf7JZHL6h4JRA9wZywyX841Gfdw_low.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>泰国洪灾受灾人数达145人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F11%2F29%2F17%2F13%2FelGqxVf7JZHL6h4JRA9wZywyX841Gfdw_low.jpg&q=75"></div><p align="center"><em>泰国洪灾受灾人数达145人</em></p>
 
 
 ---
@@ -142,7 +164,7 @@
 
 印度煤矿爆炸后失踪矿工中陷入绝望的家属12月21日因对因洪水而中断的搜寻工作表示不满，冲破封锁救援地点的障碍物，并与警方发生冲突。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/files/2026/12/08/f5a234dad893d12bbb07f1462c50bb93_low.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F08%2Ff5a234dad893d12bbb07f1462c50bb93_low.png&q=75"></div>
 
 巴基斯坦指责印度情报部门对俾路支省金矿和铜矿的袭击负责。
 
@@ -154,7 +176,7 @@
 
 华沙曾于2012年关闭了其在叙利亚首都的外交代表机构。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2022/03/17/07/34/0NJC0BF8W0mnPIWXnr8zDTwOW3c9kWXQ_low.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2022%2F03%2F17%2F07%2F34%2F0NJC0BF8W0mnPIWXnr8zDTwOW3c9kWXQ_low.jpg&q=75"></div>
 
 波兰总统府国务部长：乌兹别克斯坦是支持中亚经济伙伴关系的国家
 
@@ -166,7 +188,7 @@
 
 里什坦陶艺学校是费尔干纳谷地最古老、最著名的釉陶传统，以其鲜艳的绿松石蓝色、“伊什科尔”釉和当地红陶土制成的器物而著称。我国如此丰富的文化遗产、民族手工艺传统和独特的旅游方向也正吸引着外国大众媒体的关注。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2025/01/09/14/11/nZUD5FvfoilXMGXuZa20qxgOMceKhe5b_low.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F01%2F09%2F14%2F11%2FnZUD5FvfoilXMGXuZa20qxgOMceKhe5b_low.jpg&q=75"></div>
 
 外国出版物发表有关乌兹别克斯坦旅游潜力的文章
 
@@ -178,7 +200,7 @@
 
 在马哈拉青年中，作为“五项倡议奥林匹克”框架内举办的排球“内务部长杯”比赛在2026年也以广泛覆盖面引人注目。比赛在全国所有地区组织，汇聚了数千支马哈拉队伍。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/files/2026/12/12/4645f3162995d089b13ac232e6287f1b_low.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>职业排球联赛有助于发现高水平运动员</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F12%2F4645f3162995d089b13ac232e6287f1b_low.jpg&q=75"></div><p align="center"><em>职业排球联赛有助于发现高水平运动员</em></p>
 
 
 ---
@@ -188,7 +210,7 @@
 
 “印度航空”公司已向警方投诉其部分员工，指控他们盗窃对飞行安全至关重要的飞机备件，并出售给外部经销商，包括中东和亚太地区的买家。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2025/07/15/09/01/wQxRbRSWK722NKcFyECvJpEuLKuVexDA_low.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>印度航空坠机事件：飞机是否耗尽燃料？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F07%2F15%2F09%2F01%2FwQxRbRSWK722NKcFyECvJpEuLKuVexDA_low.jpg&q=75"></div><p align="center"><em>印度航空坠机事件：飞机是否耗尽燃料？</em></p>
 
 
 ---
@@ -198,7 +220,7 @@
 
 正如我们此前报道的，我国首都举行了乌兹别克斯坦工会联合会杯水球国际锦标赛。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/files/2026/12/21/351d063a5e1512e849bf3d57321a8102_low.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F21%2F351d063a5e1512e849bf3d57321a8102_low.jpg&q=75"></div>
 
 “Uzbekistan Aquatics 1”队成为国际锦标赛冠军
 
@@ -210,7 +232,7 @@
 
 由农业部长易卜拉欣·阿卜杜拉赫莫诺夫率领的代表团访华，为农业合作开启了新篇章。畜牧业、种子繁育和投资方面的重要协议将有助于提升乌兹别克斯坦的出口潜力。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/11/18/16/56/lYopmVH7ydrVkEb4nubiWcjAudKFqYRS_low.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F18%2F16%2F56%2FlYopmVH7ydrVkEb4nubiWcjAudKFqYRS_low.jpg&q=75"></div>
 
 我国企业家正在了解中国先进农业产业综合体的运营情况
 
@@ -222,7 +244,7 @@
 
 一名骑摩托车的小偷在巴西“SBT”电视台记者布鲁娜·卡瓦良于里约热内卢直播期间抢走了她的手机，随后继续直播自己的逃跑过程。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/10/12/14/16/D5MsW4gejQ1fNpkGrtmj1RJsE7Y4adtI_low.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F10%2F12%2F14%2F16%2FD5MsW4gejQ1fNpkGrtmj1RJsE7Y4adtI_low.png&q=75"></div>
 
 巴西总统选举：候选人正在为第二轮投票做准备
 
@@ -234,33 +256,9 @@
 
 据红十字国际委员会主席米里亚娜·斯波利亚里奇-埃格称，截至11月底，乌克兰战争中登记失踪人数为31.5万人。据报道，这一数字已超过自第二次世界大战以来记录的数字。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2025/01/17/12/48/z0yxq1MXCVLuHwAc3C2SbcSWwRpiZx79_low.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F01%2F17%2F12%2F48%2Fz0yxq1MXCVLuHwAc3C2SbcSWwRpiZx79_low.jpg&q=75"></div>
 
 联合国：2025年乌克兰需要33.2亿美元人道主义援助
-
-
----
-### “Uzbekistan Aquatics 1”队成为国际锦标赛冠军
-
-*2026-12-21 09:20｜Sherzod Isayev*
-
-在塔什干市举行的乌兹别克斯坦工会联合会杯水球国际比赛已结束。在为期四天的比赛中，由乌兹别克斯坦、哈萨克斯坦、俄罗斯、白俄罗斯代表组成的七支队伍争夺了头奖。
-
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/03/31/10/31/ce2SEyLoHcNQFu8Z4d0Z2DY4j55ZBIkT_low.jpg?w=800&ssl=1&quality=75"></div>
-
-我们的年轻游泳运动员在世界锦标赛上获得了4枚奖牌
-
-
----
-### 特朗普表示，已允许亚马逊和微软签署白宫协议
-
-*2026-12-20 22:45｜Sherzod Isayev*
-
-9月在白宫举行的峰会上，OpenAI、Anthropic、Nvidia、SpaceX、Meta和Google的负责人签署了该协议，讨论消除技术风险的途径。
-
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/02/18/13/03/xgUZVMZimW10nsB5FgddqjwKBr0OA72O_low.jpg?w=800&ssl=1&quality=75"></div>
-
-特朗普称他正在与习近平就向台湾出售武器进行谈判
 
 
 ---

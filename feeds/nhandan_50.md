@@ -36,13 +36,13 @@
 
 郑德海大使在纪念活动上致辞时，回顾了115年前的历史里程碑。当年，从西贡龙屋港出发并在海上漂泊多天之后，在“拉图什-特雷维尔海军上将”号船上担任厨师的青年阮必成踏上马赛码头，怀揣着将民族从奴役枷锁中解放出来的强烈渴望与理想。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zD-5A-KXuoFTp6EHc5BbaG-3JJN3pHlrsHR1aXEVxEsp/261223a02.png.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>261223a02.png</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zD-5A-KXuoFTp6EHc5BbaG-3JJN3pHlrsHR1aXEVxEsp/261223a02.png.avif"></div><p align="center"><em>261223a02.png</em></p>
 
 越南驻法国大使郑德海在纪念活动上发言。（忠兴 摄）
 
 郑德海大使强调，115年后，起源于那位爱国青年足迹的双方关系已发展成为越法全面战略伙伴关系，并转化为物流、海洋经济、航空、高科技、人力培训、医疗、文化和旅游等领域的务实项目。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zD-5A-KXuoFTp6EHc5BbaG_Ze7OryaKyEaAiYL5TDitx/261223a03.png.avif"></div><p align="center"><em>261223a03.png</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zD-5A-KXuoFTp6EHc5BbaG_Ze7OryaKyEaAiYL5TDitx/261223a03.png.avif?w=800&ssl=1&quality=1"></div><p align="center"><em>261223a03.png</em></p>
 
 《马赛报》社长莱奥·皮尔盖特在纪念活动上发言。（忠兴 摄）
 
@@ -60,7 +60,7 @@
 
 12月23日，越共中央政治局委员、政府副总理、国防部长潘文江大将在河内会见了柬埔寨内政部国务秘书森里·迪（Somrith Di）。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo0qWo9YJnPSd6cRBYPUlPYGHkO3i02eaoDnB-9VyY4dbg/01-3086.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo0qWo9YJnPSd6cRBYPUlPYGHkO3i02eaoDnB-9VyY4dbg/01-3086.jpg.webp"></div>
 
 会见中，潘文江大将和森里·迪大将对越柬双边关系全面发展，特别是在政治、外交、国防安全、经济、贸易、投资、文化、教育培训和民间交流等领域取得的积极进展表示高兴。其中，国防与安全合作继续成为双边关系的重要支柱之一。
 
@@ -134,7 +134,7 @@
 
 越南驻奥地利大使武黎泰黄12月22日会见奥地利前总理、网络安全和人工智能（AI）解决方案企业Dream集团创始主席塞巴斯蒂安·库尔茨，就加强两国合作，特别是科技和创新领域合作交换意见，为庆祝越奥建交55周年（1972-2027年）作准备。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULhmleKWhocq1MK9wpIcaOTcjufusa0h7kcXytDeuHQkrB5LJFkpodzTqoh0cCHqwxQCaIkrQmFPFzqIgN7o1uOuI9QnTi2B5um49rOBKUGBR5Dt4tNnmqA5wfvVcmOHW4/ao-mong-muon-hop-tac-khoa-hoc-cong-nghe-va-doi-moi-sang-tao-voi-viet-nam.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULhmleKWhocq1MK9wpIcaOTcjufusa0h7kcXytDeuHQkrB5LJFkpodzTqoh0cCHqwxQCaIkrQmFPFzqIgN7o1uOuI9QnTi2B5um49rOBKUGBR5Dt4tNnmqA5wfvVcmOHW4/ao-mong-muon-hop-tac-khoa-hoc-cong-nghe-va-doi-moi-sang-tao-voi-viet-nam.jpg.webp"></div>
 
 据越通社驻欧洲记者报道，武黎泰黄大使表示，2027年是越奥关系发展的重要节点。双方将借此回顾建交55年来的合作成果，并进一步推动双边关系迈上新台阶，特别是深化科技创新合作。
 
@@ -158,7 +158,7 @@
 
 越共中央政治局委员、中央书记处书记、中央宣教部部长郑文决，越共中央委员、《人民报》社总编辑、中央宣教部副部长、越南新闻工作者协会主席黎国明，中央各部委、行业和地方领导以及代表新闻工作者队伍的540名正式代表一同出席。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p03pAJgu5aru3Trm3uz6QZg/02-3581.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>02-3581.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p03pAJgu5aru3Trm3uz6QZg/02-3581.jpg.avif"></div><p align="center"><em>02-3581.jpg</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p2s6Z2ouq2RmsFnC0G15AEI/03-8195.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>03-8195.jpg</em></p>
 
@@ -176,7 +176,7 @@
 
 与会代表向国旗敬礼。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1iLEy4GlVb8OHTg4DXFG3y/08-9825.jpg.avif"></div><p align="center"><em>08-9825.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1iLEy4GlVb8OHTg4DXFG3y/08-9825.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>08-9825.jpg</em></p>
 
 与会代表向国旗敬礼。
 
@@ -188,7 +188,7 @@
 
 越共中央委员、《人民报》社总编辑、中央宣教部副部长、越南新闻工作者协会主席黎国明致开幕辞。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrHb0_n52xFJlBU7PtqBZcBBcq6Pv3esbPzkxLvT8dBWs/11.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>11.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrHb0_n52xFJlBU7PtqBZcBBcq6Pv3esbPzkxLvT8dBWs/11.jpg.avif"></div><p align="center"><em>11.jpg</em></p>
 
 《人民报》社代表出席大会。
 
@@ -224,7 +224,7 @@
 
 在庄严肃穆的气氛中，在胡志明主席灵前，各位代表对这位深受爱戴的民族领袖、越南革命新闻业的创始人——他老人家的巨大功劳表示无限感激之情。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1hd1LK2UN6OalP0WdfKXe3/06.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>06.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1hd1LK2UN6OalP0WdfKXe3/06.jpg.avif"></div><p align="center"><em>06.jpg</em></p>
 
 越南新闻工作者协会代表团入陵瞻仰胡志明主席遗容。
 
@@ -232,7 +232,7 @@
 
 越南新闻工作者协会代表团入陵瞻仰胡志明主席遗容。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1gRW6XxgZLU7evsopCpqMK/08.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>08.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1gRW6XxgZLU7evsopCpqMK/08.jpg.avif"></div><p align="center"><em>08.jpg</em></p>
 
 越南新闻工作者协会代表团入陵瞻仰胡志明主席遗容。
 
@@ -1138,11 +1138,11 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 <div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zPCNRq5pEuq9XdVU7kAE1_Y8J-EiPuD2kk4_qeYTS7rkw/a3-bnd-9118.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>越共中央总书记、国家主席苏林和各位代表。</em></p>
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zOS1nOT0mGOXd7TvR2WnvUp8J-EiPuD2kk4_qeYTS7rkw/a4-bnd-4033.jpg.avif"></div><p align="center"><em>越共中央总书记、国家主席苏林和各位代表出席活动。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zOS1nOT0mGOXd7TvR2WnvUp8J-EiPuD2kk4_qeYTS7rkw/a4-bnd-4033.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>越共中央总书记、国家主席苏林和各位代表出席活动。</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zNjcRPrYtst90w7ykB2AqMb8J-EiPuD2kk4_qeYTS7rkw/a5-bnd-7249.jpg.avif?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zOex8hayXYmaYaOndOOyVvp8J-EiPuD2kk4_qeYTS7rkw/a6-bnd-5519.jpg.avif"></div><p align="center"><em>2026年军队优秀青年代表发表讲话。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zOex8hayXYmaYaOndOOyVvp8J-EiPuD2kk4_qeYTS7rkw/a6-bnd-5519.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年军队优秀青年代表发表讲话。</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zM3H5kASBQ1iBhYMLuUO-_Y8J-EiPuD2kk4_qeYTS7rkw/a6-bnd-3598.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>苏林总书记、国家主席发表讲话。</em></p>
 
@@ -1152,7 +1152,7 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 苏林总书记、国家主席向军队青年赠送胡志明主席塑像。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zMU5wWM_BrLwEw-Yp7_SA4F/a8-bnd.jpg.avif"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/8EcGT0VXnZ4hkl7kvyGSdyK5ifXJi5eCcmZRm8kl1zMU5wWM_BrLwEw-Yp7_SA4F/a8-bnd.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 越共中央政治局委员、政府副总理、国防部长潘文江大将发表讲话。
 

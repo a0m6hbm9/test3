@@ -186,60 +186,6 @@ Operasi berkenaan turut melibatkan empat anggota Polis Diraja Malaysia (PDRM) da
 
 
 ---
-### Isu perparitan Kampung Bintawa diberi perhatian
-
-*2026-12-22 09:38｜更新：2026-12-22 11:14｜Mahathir Haroun*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-22T191341.541.jpg&q=75"></div>
-
-KUCHING, 22 Dis: Keadaan sistem perparitan di Kampung Bintawa terus diberi perhatian bagi memastikan kemudahan saliran di kawasan itu berfungsi dengan baik, sekali gus mengurangkan risiko masalah berkaitan aliran air.
-
-Sehubungan itu, Timbalan Menteri di Jabatan Premier Sarawak (Penyelaras Projek untuk Agensi Pembangunan Wilayah, Dewan Bandaraya Kuching Utara dan Hal Ehwal Islam), Datuk Dr Abdul Rahman Junaidi mengadakan tinjauan lapangan bersama Jabatan Pengairan dan Saliran (DID), pagi tadi.
-
-Tinjauan berkenaan bertujuan melihat sendiri keadaan sistem perparitan di kawasan itu selain meneliti sebarang permasalahan yang memerlukan perhatian dan tindakan lanjut daripada pihak berkaitan.
-
-Dr Abdul Rahman yang juga Ahli Dewan Undangan Negeri (ADUN) Pantai Damai berkata, tinjauan turun padang itu penting bagi memastikan isu dibangkitkan penduduk dapat dikenal pasti dan diberi perhatian sewajarnya.
-
-Menurutnya, kerjasama dengan DID amat penting dalam meneliti keadaan infrastruktur saliran sedia ada dan mengenal pasti langkah bersesuaian bagi menangani sebarang kekangan dihadapi.
-
-“Melalui tinjauan ini, kita berharap sebarang permasalahan berkaitan sistem perparitan di Kampung Bintawa dapat dikenal pasti dan seterusnya diambil tindakan oleh pihak berkaitan,” katanya.
-
-Beliau turut berharap segala urusan susulan berjalan lancar dengan kerjasama semua pihak bagi memastikan penyelesaian yang bersesuaian dapat dilaksanakan.
-
-“Semoga urusan seterusnya dipermudahkan dan sebarang permasalahan dapat diatasi demi keselesaan serta kesejahteraan penduduk setempat,” ujarnya.
-
-Usaha pemantauan secara berterusan itu penting bagi memastikan kemudahan infrastruktur asas di kawasan Pantai Damai sentiasa diberi perhatian khususnya yang berkait rapat dengan kesejahteraan dan kehidupan harian masyarakat.-TVS
-
-
----
-### 南砂六桂堂选出新届理事会 创会会长方文祥续掌会务
-
-*2026-12-22 09:39｜更新：2026-12-22 09:51｜Siaw Yan*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261222-REBAO-TVS-01.jpg&q=75"></div>
-
-（古晋22日讯） 南砂六桂堂宗亲会日前在石角德莎威拉博爱关怀中心召开会员大会，创会会长方文祥太平局绅获会员一致推选为新届理事会会长，拿督龚财兴则出任署理会长。
-
-方文祥致词时表示，该会早前向社团注册局申请注册，现已获得批准，理事会也从原本的7人扩大至15人，并在会员大会上选出新届理事。
-
-他说，自担任创会会长以来，一直致力于团结南砂六桂宗亲，加强彼此联系，并传承六桂堂的历史文化，推动宗亲组织持续发展。
-
-他期望新届理事能够秉持六桂宗亲团结互助的精神，凝聚力量，携手推动会务，为南砂六桂堂开创更美好的未来。
-
-方文祥指出，该会成立的主要宗旨，是联系南砂各地，包括古晋、三马拉汉、西连及斯里阿曼的六桂宗亲，扩大宗亲组织阵容，促进联谊与交流。
-
-他也介绍，六桂文化源远流长，六桂是洪、江、翁、方、龚、汪六姓的总称，各姓氏均有其祖系源流，在中国历史上留下重要印记。
-
-他分享，根据六桂堂的历史传承，五代十国时期，翁乾度公（898年至951年）曾任闽国补阙郎中，与林氏结为夫妇，育有六子。
-
-后来，闽国灭亡，翁乾度为避战乱，携家眷归隐莆田，并让六名儿子依次改姓洪、江、翁、方、龚及汪。
-
-他指出，到了北宋初年，翁乾度六子先后在三次科举考试中考取进士，创下「三科六进士」的佳绩，六兄弟同朝为官、声名显赫，因而有「六桂联辉」之美誉。
-
-方文祥强调，此次会员大会除了处理会务，也肩负组织交接与传承的重要意义，希望会员秉持团结、包容及互相尊重的精神，共同选出有责任感及热忱的理事团队。
-
-
----
 ### MyGDX perkukuh perkongsian data kerajaan, mudahkan urusan rakyat
 
 *2026-12-22 09:54｜TVS*
@@ -263,6 +209,50 @@ Beliau berkata perkongsian data yang lebih bersepadu penting dalam menyokong age
 Menurutnya, penggunaan teknologi AI memerlukan data yang berkualiti, tepat, terkini dan boleh dipercayai bagi membolehkan kerajaan menghasilkan keputusan serta perkhidmatan awam yang lebih cekap dan responsif.
 
 Sehubungan itu, kata beliau perkongsian data antara agensi kerajaan perlu diperkukuh bagi memastikan teknologi berkenaan dapat dimanfaatkan secara berkesan, termasuk dalam pembangunan perkhidmatan digital generasi baharu. – TVS
+
+
+---
+### Lima termasuk Undang Luak Johol dan Tunku Besar Tampin didapati bersalah hina mahkamah
+
+*2026-12-22 11:03｜Bernama*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/BER1572815_NS19_15122026_MAHKAMAH_UNDANG-mpr.jpg?w=1200&ssl=1&quality=75"></div>
+
+SEREMBAN, 22 Dis: Mahkamah Tinggi di sini hari ini memutuskan bahawa lima individu termasuk Undang Luak Johol Datuk Muhammed Abdullah dan Tunku Besar Tampin Tunku Syed Razman Tunku Syed Idrus Al-Qadri menghina mahkamah kerana melanggar perintah injunksi ad interim yang dikeluarkan pada 5 Jun lepas.
+
+Hakim Roz Mawar Rozain membuat keputusan itu dalam prosiding komital bagi kes menghina mahkamah yang turut membabitkan bekas Undang Luak Sungei Ujong Mubarak Thahak@Dohak, bekas Undang Luak Jelebu Maarof Mat Rashad dan Abdul Rahim Yasin, yang tidak pernah dilantik secara sah sebagai Undang Luak Rembau.
+
+Bagaimanapun, mahkamah menolak permohonan komital terhadap bekas Shahbandar Sungei Ujong Badarudin Abdul Khalid dan memerintahkan pemohon, iaitu Dewan Keadilan dan Undang (DKU) serta setiausahanya, Raja Norazli Raja Nordin membayar RM25,000 sebagai kos kepada beliau, tertakluk kepada taksiran pendaftar.
+
+Ketika menjatuhkan hukuman, Roz Mawar Rozain memutuskan untuk tidak mengenakan hukuman penjara ke atas kelima-lima individu atas alasan kepentingan keadilan lebih terpelihara dengan mengarahkan mereka untuk mengambil langkah sewajarnya bagi membetulkan keadaan, menarik balik surat yang bertentangan dengan perintah injunksi dan memohon maaf secara terbuka.
+
+“Permohonan maaf yang dikemukakan oleh kelima-lima individu diterima manakala aku janji mereka untuk mematuhi perintah injunksi ad interim mengikut terma seperti yang diperjelas oleh mahkamah ini direkodkan,” katanya. -TVS
+
+
+---
+### Diplomasi MADANI Angkat martabat sukan, perkukuh hubungan serantau - PM
+
+*2026-12-22 14:17｜Bernama*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/07/PIXX-20260703-AFP-WORLDCUP-SPAIN-AUSTRIA-01.jpg?w=1200&ssl=1&quality=75"></div>
+
+KUALA LUMPUR, 22 Dis: Malaysia memanfaatkan kekuatan diplomasi MADANI bukan sahaja di pentas persidangan antarabangsa dan meja rundingan malah turut memperluas kerjasama dalam usaha mengangkat martabat sukan.
+
+Perdana Menteri Datuk Seri Anwar Ibrahim berkata usaha itu termasuk menjalin kerjasama dengan Persekutuan Bolasepak Antarabangsa (FIFA) yang membawa kepada penganjuran julung kali Piala ASEAN FIFA tahun ini tatkala Malaysia mempengerusikan ASEAN tahun lepas.
+
+Beliau berkata kerajaan juga telah mengusahakan supaya rakyat Malaysia dapat menikmati siaran Piala Dunia FIFA 2026 secara percuma.
+
+“Bola sepak ini sukan rakyat. Dalam gegak gempita sorakan di stadium mahupun di kedai mamak, kita dapat melihat betapa hebatnya kuasa sukan dalam merapatkan hubungan merentas batas kaum, agama dan sempadan negara.
+
+“Insya-Allah, kita akan terus menyemarakkan semangat perpaduan dari gelanggang sukan ke kehidupan seharian agar semangat ini menjadi kekuatan kita untuk menenggelamkan hasutan kebencian dan perkauman yang cuba memecah-belahkan rakyat,” katanya menerusi hantaran di Facebook.
+
+Turut dikongsikan video berdurasi dua minit 13 saat yang memaparkan pertemuan Perdana Menteri dengan Presiden FIFA Gianni Infantino bagi membincangkan usaha memperkukuh ekosistem bola sepak Malaysia dan ASEAN di sela-sela Sidang Kemuncak ASEAN ke-47 di Kuala Lumpur tahun lepas.
+
+Video itu turut memaparkan majlis pemeteraian Memorandum Persefahaman (MoU) pembangunan bola sepak ASEAN-FIFA oleh Gianni dan Setiausaha Agung ASEAN Dr Kao Kim Hourn, dengan disaksikan Anwar selaku Pengerusi ASEAN 2025.
+
+Majlis itu turut menyaksikan pengumuman kejohanan baharu Piala ASEAN FIFA yang disertai kesemua 11 negara anggota ASEAN.
+
+Tahun depan, Malaysia kembali menggalas tanggungjawab selaku tuan rumah Sukan SEA ke-34 dan Sukan Para ASEAN ke-14 sekali gus menandakan edisi ketujuh negara menganjurkan temasya sukan serantau berkenaan. -TVS
 
 
 ---
@@ -448,11 +438,39 @@ SFC也强调，任何筹款活动即使提及砂红毛猩猩保育工作或相�
 
 
 ---
+### 南砂六桂堂选出新届理事会 创会会长方文祥续掌会务
+
+*2026-12-22 09:39｜更新：2026-12-22 09:51｜Siaw Yan*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261222-REBAO-TVS-01.jpg&q=75"></div>
+
+（古晋22日讯） 南砂六桂堂宗亲会日前在石角德莎威拉博爱关怀中心召开会员大会，创会会长方文祥太平局绅获会员一致推选为新届理事会会长，拿督龚财兴则出任署理会长。
+
+方文祥致词时表示，该会早前向社团注册局申请注册，现已获得批准，理事会也从原本的7人扩大至15人，并在会员大会上选出新届理事。
+
+他说，自担任创会会长以来，一直致力于团结南砂六桂宗亲，加强彼此联系，并传承六桂堂的历史文化，推动宗亲组织持续发展。
+
+他期望新届理事能够秉持六桂宗亲团结互助的精神，凝聚力量，携手推动会务，为南砂六桂堂开创更美好的未来。
+
+方文祥指出，该会成立的主要宗旨，是联系南砂各地，包括古晋、三马拉汉、西连及斯里阿曼的六桂宗亲，扩大宗亲组织阵容，促进联谊与交流。
+
+他也介绍，六桂文化源远流长，六桂是洪、江、翁、方、龚、汪六姓的总称，各姓氏均有其祖系源流，在中国历史上留下重要印记。
+
+他分享，根据六桂堂的历史传承，五代十国时期，翁乾度公（898年至951年）曾任闽国补阙郎中，与林氏结为夫妇，育有六子。
+
+后来，闽国灭亡，翁乾度为避战乱，携家眷归隐莆田，并让六名儿子依次改姓洪、江、翁、方、龚及汪。
+
+他指出，到了北宋初年，翁乾度六子先后在三次科举考试中考取进士，创下「三科六进士」的佳绩，六兄弟同朝为官、声名显赫，因而有「六桂联辉」之美誉。
+
+方文祥强调，此次会员大会除了处理会务，也肩负组织交接与传承的重要意义，希望会员秉持团结、包容及互相尊重的精神，共同选出有责任感及热忱的理事团队。
+
+
+---
 ### 实旦宾逾8万防洪工程  助缓解闪电水患
 
 *2026-12-22 09:30｜更新：2026-12-22 09:36｜Bong Yi Sien*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Screenshot-2026-12-22-172904.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-22-172904.jpg&q=75"></div>
 
 （古晋22日讯） 耗资8796万令吉的实旦宾徙置区防洪计划首阶段工程，预计将有助于缓解当地长期面对的闪电水患问题，改善居民的生活环境。
 
@@ -474,7 +492,7 @@ SFC也强调，任何筹款活动即使提及砂红毛猩猩保育工作或相�
 
 （石隆门22日讯）石隆门溪流戏水酿悲剧 大学生遇溺4名大学生今日结伴到石隆门一处度假村游玩，不料其中一人游向溪流中央时不慎遇溺，最终不幸身亡。
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-22T150942.159.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-22T150942.159.jpg&q=75"></div>
 
 （石隆门22日讯）4名大学生今日结伴到石隆门一处度假村游玩，不料其中一人游向溪流中央时不慎遇溺，最终不幸身亡。
 
@@ -496,7 +514,7 @@ SFC也强调，任何筹款活动即使提及砂红毛猩猩保育工作或相�
 
 *2026-12-22 09:18｜更新：2026-12-22 09:37｜Bong Yi Sien*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2025/04/PIXX-20250404-ENVATO-SCAM.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2025%2F04%2FPIXX-20250404-ENVATO-SCAM.jpg&q=75"></div>
 
 （石隆门22日讯） 一名18岁男学生误信通讯应用程式Telegram上的虚假国家信托基金（ASNB）投资广告，结果被骗走4000令吉。
 

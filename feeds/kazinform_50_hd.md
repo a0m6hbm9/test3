@@ -498,7 +498,7 @@
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -1418,7 +1418,7 @@ Photo credit: The Kazakh Ministry of Foreign Affairs
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -1942,7 +1942,7 @@ HelloSafe发布的繁荣指数并非单纯以经济总量或人均收入衡量�
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -1976,7 +1976,7 @@ HelloSafe发布的繁荣指数并非单纯以经济总量或人均收入衡量�
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -2130,6 +2130,44 @@ HelloSafe发布的繁荣指数并非单纯以经济总量或人均收入衡量�
 
 
 ---
+### 哈萨克斯坦立法推出“黄金签证”：哪些人可以申请？
+
+*2026-12-23 14:15*
+
+中文
+
+* 分析
+
+14:15, 23 12月 2026
+
+（哈萨克国际通讯社讯）哈萨克斯坦库鲁尔泰（议会）已通过相关立法修正案，计划正式推出“黄金签证”，以吸引外国投资者、企业家及高素质专业人才。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-23/8d7745b2-41f7-4918-9a2f-c959caf9fdbb.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 6: «Алтын визу» введут в Казахстане: кто сможет ее получить</em></p>
+
+Фото: Kazinform/ИИ
+
+根据修正案，以下四类外籍人士有权申请“黄金签证”：
+
+* 投资者及商业移民；
+
+* 高素质专业人才；
+
+* 受聘于国有及准国有部门的董事会成员和高级管理人员；
+
+* 拥有国际级或国家级杰出成就的人士。
+
+针对上述不同类别，有关部门将分别制定具体的审核标准，重点考量申请人的投资与经商活动、为哈萨克斯坦公民创造就业岗位的情况、专业资质、工作经验以及是否具备独特技能。
+
+获颁“黄金签证”的人士及其家属，可在哈萨克斯坦合法工作，不受现行外籍劳工配额限制，用人单位也无需为此专门申请聘用外籍劳工许可证。
+
+与此同时，国家层面仍保留严格的监管机制。法律明确了拒签和吊销签证的法定情形，包括不符合既定标准、所申报的活动存在虚假成分以及违反哈萨克斯坦法律法规等。
+
+达娜 努尔巴克提 编译
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+
+
+---
 ### 电网负荷持续攀升 吉尔吉斯斯坦呼吁居民错峰用电
 
 *2026-12-23 12:59*
@@ -2158,7 +2196,7 @@ HelloSafe发布的繁荣指数并非单纯以经济总量或人均收入衡量�
 
 木合塔尔 木拉提 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -2537,39 +2575,3 @@ Festivus节日 Festivus节日是作家Dan O'Keefe在1996年最先发明并首次
 2020年 哈萨克斯坦首个阿尔法拉比中心在日本筑波大学设立。
 
 2021年 哈萨克斯坦运动员贾尼别克·阿利穆汗吾勒 成为第二位进入WBC冠军组织前15名排名的中量级拳击手。
-
-
----
-### 研究：全球生育率首次跌破人口更替水平
-
-*2026-08-31 08:33｜达娜 努尔巴克提*
-
-（哈萨克国际通讯社讯）一项最新研究显示，2026年全球生育率可能在有记录以来首次跌破维持人口自然更替所需的水平。
-
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261010040844im_/https:/img.inform.kz/kazinform-photobank/media/2026-08-30/8257b06a-bbff-47c5-98c8-267278f5589f.webp?w=1200&quality=75"></div><p align="center"><em>研究：全球生育率首次跌破人口更替水平</em></p>
-
-Фото: Kazinform
-
-这一结论来自美国西北大学和宾夕法尼亚大学研究人员开展的《未知领域：世界萎缩的经济学》（Terra Incognita: The Economics of a Shrinking World）研究。
-
-研究指出，截至2026年，全球生育率可能已经低于维持人口代际更替所需的水平。据研究人员所知，即使在此前的战争和疫情时期，也未曾出现过类似情况。
-
-在人口学中，衡量生育水平通常使用总和生育率，即假设当前各年龄段生育率保持不变，一名女性一生平均生育的子女数量。
-
-在发达国家，维持人口长期稳定所需的更替水平通常约为每名女性生育2.1个孩子。不过研究人员估计，从全球范围来看，由于婴儿死亡率以及新生儿性别比例等因素，更替水平约为2.2。
-
-研究人员指出，生育率下降已不再局限于高收入国家，中低收入国家的生育水平也明显下降，且这一趋势同样出现在收入和受教育程度较低的女性群体中。
-
-研究团队分析了1950年至2023年236个国家和地区的数据。结果显示，全球生育水平于1978年前后达到峰值，此后总体持续下降。目前，236个国家和地区中有219个生育率呈下降趋势，尚未出现明显放缓迹象。
-
-研究认为，住房成本、女性就业状况、避孕手段普及以及社会观念变化等传统因素，已不足以完全解释当前生育率下降趋势。研究人员认为，现代社会对于家庭规模和生活方式的观念变化也是重要原因之一。
-
-研究预测，如果当前人口趋势持续，全球人口可能在2056年前后达到约90亿人的峰值，此后逐步减少。
-
-这一预测与联合国此前预测存在明显差异。联合国预计，全球人口将在21世纪80年代中期达到约103亿人的峰值。
-
-研究人员指出，生育率持续下降可能对全球经济产生深远影响，包括加快人口老龄化、减少劳动力供给，并加重社会保障和养老体系压力。人口减少因此可能成为未来重要的经济和社会议题。
-
-研究以日本为例指出，1991年至2023年，日本国内生产总值年均增速仅约0.79%。
-
-与此同时，人口增长放缓也可能带来一定积极影响，包括减轻基础设施、住房和环境压力，并使部分发展中国家能够将更多资源投入教育领域。

@@ -1,8 +1,280 @@
+### 远离基辅　乌克兰家庭寻得安全感
+
+*2026-12-23 07:20｜更新：2026-12-23 07:40｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92587338.jpg%3Fver%3Df6ad735d&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社基辅23日电） 俄罗斯加强以无人机和飞弹攻击乌克兰首都基辅，潘琴科－韦普希纳（Svitlana Panchenko-Vepshyna）一家收拾行李，离开基辅郊区的住家，搬到数百公里外、靠近罗马尼亚边界且相对安全的西部城市车尼夫契（Chernivtsi），准备在当地过耶诞假期。
+
+俄乌双方同意在耶诞节、新年和明年1月的东正教耶诞节短暂停火，但她说，这不足以说服她返家，她对莫斯科当局的任何承诺都没什么信心。
+
+她在新家接受法新社访问时说：「我不会让家人冒险。」
+
+她说：「我们都看得到，和魔多（Mordor）达成的协议值多少。」她把莫斯科比作「魔戒」（The Lord of the Rings）中的邪恶国度，这是乌克兰人常用的说法。
+
+国际移民组织（IOM）秘书长波普（Amy Pope）12月中旬告诉法新社，俄罗斯对基辅的轰炸日益猛烈，已引发新一波居民逃离首都潮。
+
+基辅市当局提供给法新社的数据显示，今年已有248人在基辅遇袭身亡；俄罗斯2022年入侵以来，基辅累计593人丧生。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### 纽西兰市长威胁记者　承诺活动上不再饮酒
+
+*2026-12-23 07:20｜更新：2026-12-23 07:41｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92587366.jpg%3Fver%3D225ca4ec&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社威灵顿23日电） 纽西兰最大城市奥克兰性情多变的市长，先前扬言杀害一名询问他与中国关系的记者，如今承诺不再于公开活动上饮酒，并将接受愤怒管理谘商。
+
+奥克兰市长布朗（Wayne Brown）上周在一场耶诞活动上，对记者弗菲尔（Anna Fifield）飙出一连串脏话，引发谴责。
+
+弗菲尔随后表示，愿意和他聊聊他在中国的那段时间，布朗回说「来我办公室」，并称会在那里「杀了」她。他事后为这番言论道歉。
+
+奥克兰市议会今天召开紧急会议讨论这起风波，布朗在会前再度为失控言行道歉。
+
+80岁的布朗在给市议员的讯息中写道：「我体认到我的行为会影响他人，我必须做出改变。」
+
+他说不会辞职，但誓言努力自我改进，并将请假到明年2月。
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+
+---
+### 孟加拉前部长遭判死刑　仍订机票返国
+
+*2026-12-23 07:20｜更新：2026-12-23 07:41｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92587380.jpg%3Fver%3Dbfd4aeba&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社新德里23日电） 孟加拉前总理哈希纳下台后，遭缺席判处死刑的前内政部长已订好27日从印度返国的机票，引发孟加拉恐再陷政治动荡的忧虑。
+
+法新社看到并查证的机票显示，前内政部长阿萨杜泽曼汗（Asaduzzaman Khan Kamal）和前国会议员伊斯兰（Md Saiful Islam）已订购印度廉价航空公司靛蓝航空（IndiGo）的机票，将从加尔各答飞往达卡。
+
+在他们计划返国之前，流亡印度的哈希纳（Sheikh Hasina）已承诺要在12月25日至27日间返国，尽管她自己也面临死刑。
+
+印度媒体报导，哈希纳所属的人民联盟党（Awami League）约100名成员，包括前部长和前国会议员，正准备在同一期间前往孟加拉。
+
+哈希纳可能返国，已使孟加拉政治紧张局势升高。警方和人权团体表示，自11月以来，敌对政治派系间的冲突已造成至少26人丧生。
+
+79岁的哈希纳2024年8月在示威者冲入她的官邸时，搭乘直升机逃往印度，结束15年的统治。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### 马拉度纳医疗团队6人有罪　最重判刑10年
+
+*2026-12-23 07:05｜更新：2026-12-23 07:41｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92587352.jpg%3Fver%3Dd9acb8fb&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社布宜诺斯艾利斯22日电） 阿根廷足球传奇巨星马拉度纳（Diego Maradona）2020年逝世，法院今天判决他的医疗团队须为他的死负刑事责任，其中。私人医师卢克（Leopoldo Luque）判刑10年最重。
+
+精神科医师科萨霍夫（Agustina Cosachov）遭判9年徒刑，居家照护协调员佛里尼（Nancy Forlini）判刑8年，心理学家狄亚士（Carlos Diaz）判4年。护理师阿尔米隆（Ricardo Almiron）和贝洛尼（Mariano Perroni）各判3年。
+
+马拉度纳的女儿达玛（Dalma Maradona）告诉媒体，这些判决让父亲得以「安息」，也让家人「试着放下至今为他寻求正义的沉重负担，继续生活」。她的妹妹贾妮娜（Gianinna Maradona）说自己「心情五味杂陈，因为无论如何，他都不可能回来了」。
+
+马拉度纳2020年11月25日在布宜诺斯艾利斯郊区住处因心脏衰竭去世，享寿60岁，当时他正处于脑部手术后的休养期。
+
+马拉度纳曾带领阿根廷国家队夺得1986年世界杯冠军，被奉为民族英雄。他的死讯震惊全国，举国哀悼。尽管他多年饱受古柯硷与酒精成瘾问题所扰，健康状况也不佳，他的死因及照护责任仍受到外界关注。
+
+检方主张，马拉度纳健康状况持续恶化，医疗团队却未能提供适当照护，因此求处4年至12年徒刑。私人医师卢克（Leopoldo Luque）被视为马拉度纳治疗过程中的核心人物，检方对他求处的刑期最重。
+
+所有被告都否认有不法行为，他们的律师主张，马拉度纳之死并非医疗疏失所致。6名被告都表示将提出上诉。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### 圣婴现象带来豪雨　玻利维亚洪灾酿35矿工受困
+
+*2026-12-23 06:50｜更新：2026-12-23 07:11｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92587203.jpg%3Fver%3D1494a8fa&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社拉巴斯22日电） 玻利维亚政府今天表示，受与圣婴现象有关的致命暴洪影响，首都拉巴斯（La Paz）以北一座金矿共有35名矿工受困。
+
+玻利维亚民防部副部长李维罗（Roberto Rivero）表示，救援人员正全力抢救受困矿工的性命。事发地点位于马皮里镇（Mapiri），距玻利维亚政治首都拉巴斯约320公里。
+
+李维罗还说，洪水已造成该地区各城镇共6人死亡。
+
+军方紧急应变部队指挥官罗培兹（Raul Lopez）表示，洪水恐造成多达60人失踪。当局正进一步查证初步调查结果，并持续接获失踪人口通报。
+
+罗培兹表示，矿工当时在一座只有单一出入口的地下矿场作业，河水倒灌淹没了矿井。
+
+他说，矿工「已沿着通风井爬到矿坑内的地势最高处」，目前正等待「水位下降」。
+
+他表示：「我们需要专业机具才能进行救援。」
+
+李维罗表示，这波豪雨是由「圣婴现象开始发展」所致，目前圣婴现象的强度尚未达到高峰。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### 英男对前王子安德鲁做出威胁行为　遭法院定罪
+
+*2026-12-23 06:50｜更新：2026-12-23 07:10｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92587175.jpg%3Fver%3D202662c2&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社伦敦22日电） 英国一名男子头戴巴拉克拉瓦头套追逐前王子安德鲁，今天遭法院认定威胁行为罪名成立。这名丑闻缠身的王室成员曾为此案出庭作证。
+
+伦敦西敏区治安法庭裁定，被告詹金逊（Alex Jenkinson）以威胁行为使他人恐惧遭受暴力，两项罪名成立。
+
+法官高德斯普林（Paul Goldspring）听取一天半的证词后，将39岁的詹金逊定罪，并警告说，他正「考虑」在明年2月24日下次开庭时，判他「即刻入监服刑」。
+
+针对本案核心的5月6日事件，高德斯普林表示：「你当时可能做出什么事，我对此深感忧虑。」他并下令在量刑前，对詹金逊进行精神鉴定。
+
+在此之前，英国国王查尔斯三世（King Charles III）的弟弟安德鲁（Andrew Mountbatten-Windsor）昨天透过视讯作证，这是英国王室成员极为罕见地在英国法庭露面。
+
+安德鲁描述，詹金逊在他位于英格兰东部的住处附近，先后徒步和开车追赶他的座车，看来构成「带有敌意的威胁」。安德鲁的住处位于英王的山均汉姆堡（Sandringham Estate）庄园内。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### 雪梨「孤儿耶诞派对」垃圾成堆　当局吁群众今年别在海滩狂欢
+
+*2026-12-23 06:50｜更新：2026-12-23 07:10｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92587189.jpg%3Fver%3Df180dcdb&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社雪梨23日电） 澳洲雪梨海滩每年都会举办「孤儿耶诞派对」，然而这类大型聚会现场留下堆积如山的垃圾与碎玻璃，带来严重环境负担与安全隐患，当局呼吁群众今年别再到海边狂欢。
+
+「孤儿耶诞派对」（Orphans’ Christmas）指的是在耶诞节期间无法返乡与家人团聚的海外游客、留学生、外派工作者或背包客，聚在一起共度佳节的传统活动。
+
+多年来，来自世界各地的游客每逢耶诞节都会涌向雪梨周边的金色沙滩，但过去几年混乱失序的情况，促使地方当局采取行动。
+
+邦代海滩（Bondi Beach）长期以来一直是背包客的主要聚集地，随着当地警方严格取缔饮酒行为并禁止携带玻璃容器，庆祝耶诞节的人潮逐渐转往规模较小的邻近海湾。
+
+负责管理布朗特海滩（Bronte Beach）的韦佛利市议会（Waverley Council）发言人告诉记者，2024年有1.5万人涌入当地，工作人员事后得通宵清理，市议会今年「呼吁群众远离此地，另寻他处狂欢」。
+
+韦佛利市议会在竖起的警示牌上写着，这里「不是今年耶诞节举办派对的地方」。
+
+位于新南威尔斯州的库吉海滩（Coogee Beach）去年首当其冲，成为垃圾问题最严重的地方，当地市议会指出，去年狂欢过后现场留下「20公吨垃圾，沿岸地区更成了露天厕所」。
+
+兰德威克市议会（Randwick Council）呼吁背包客今年「别来库吉海滩」。
+
+兰德威克市议会说，前来的人应该「把酒留在家里、使用公共厕所，并将垃圾丢进垃圾桶或自行带走」。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### 川普基金会购红十字会总部　拟扩白宫惹议
+
+*2026-12-23 06:35｜更新：2026-12-23 07:11｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92587217.jpg%3Fver%3D0c933630&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社华盛顿22日电） 美国总统川普今天表示，政府将把美国红十字会总部出售给他自己的总统图书馆基金会，作为白宫扩建空间。批评人士痛斥这笔交易涉及贪腐，并誓言反对。
+
+川普表示，购入这栋位于华盛顿的建筑，将为目前在白宫狭窄西厢办公的幕僚提供额外空间，并宣称此举是为了美国纳税人的利益。
+
+但「华盛顿邮报」（The Washington Post）报导，美国政府将以2500万美元把这栋建筑出售给该基金会，售价仅为估值的四分之一。
+
+川普在自家社群平台「真实社群」（Truth Social）发文表示：「川普图书馆暨博物馆刚签署合约，将购入紧邻白宫的红十字会大楼。」
+
+「这项收购的主要目的，是将这栋大楼纳入毗邻的白宫建筑群与设施，因为白宫，尤其是西厢，空间极为狭小，迫切需要大幅增加空间。」
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+
+---
+### 秘鲁连日豪雨　5天内第2起土石流酿31死逾百伤
+
+*2026-12-23 06:05｜更新：2026-12-23 06:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92587085.jpg%3Fver%3D47f1c5a5&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社利马22日电） 秘鲁政府今天表示，安地斯山区一条公路发生土石流，冲走多辆车辆，至少造成31人丧生。这是秘鲁5天内发生的第2起重大土石流灾害。
+
+普诺地区圣加万镇（San Gaban）昨晚发生土石流，造成超过100人受伤；当局表示，当地连日豪雨与圣婴现象（El Nino）有关。圣加万镇位于安地斯（Andes）山麓。
+
+圣婴现象会使热带太平洋海水温度升高，导致全球部分地区面临严重干旱，其他地区则饱受剧烈洪患所苦。
+
+秘鲁媒体播出的画面显示，多辆被压毁、翻覆的车辆散落在布满岩石与泥沙的河床上，满身泥泞的伤者则在附近的卫生中心接受治疗。
+
+圣加万镇长艾士可瓦（Antonio Escobar）在现场对记者说，目前已寻获31具遗体，死者包括「6名儿童与25名成人」。
+
+秘鲁交通部长坦格里尼（Angello Tangherlini）告诉国营秘鲁电视台（TV Peru），这起土石流「规模巨大」，豪雨也阻碍了救援工作。
+
+这起灾难发生前5天，秘鲁中部城市宛卡瓦利（Huancavelica）一处山坡土石崩落，数十栋房屋遭掩埋，造成25人死亡。
+
+秘鲁政府表示，在最新一起事件中，大量土石与残骸形成的洪流吞噬行驶于公路的车辆，并将它们冲进河中。
+
+地方媒体报导，这条连接秘鲁与巴西的公路有超过200公尺路段坍塌。交通部证实，该路段已暂停通行。
+
+秘鲁全国民防组织（National Institute of Civil Defense）表示，遭土石流波及的车辆中，包括两辆载有数十名乘客的巴士。
+
+艾士可瓦稍早告诉媒体，部分幸存者砸破巴士车窗逃生，另有一些人被河水冲走。
+
+秘鲁部分地区正值雨季，然而包括干燥北部沿海地带等其他地区则饱受有纪录以来最强烈的圣婴现象冲击，进而引发致命洪灾。
+
+秘鲁气象当局已发布警报，提醒中南部高地地区还会持续降雨。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
+### 纽时：伊朗无人机内惊见辉达晶片　美管制漏洞浮上台面
+
+*2026-12-23 05:50｜更新：2026-12-23 06:06｜SWI swissinfo.ch*
+
+纽时：伊朗无人机内惊见辉达晶片 美管制漏洞浮上台面
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92586956.jpg%3Fver%3D64001596&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社纽约23日电） 「纽约时报」今天报导，美国情报单位检视遭拦截的伊朗无人机时，发现内部装有辉达（Nvidia）制造的晶片。
+
+纽时指出，过去6个月，这些伊朗制无人机有些在攻击行动中遭摧毁，有些则因未爆炸，得以回收部分完好的机体，美国情报机构8月检查后，发现里头装有辉达晶片。
+
+美方与盟国追查发现，这些晶片今年透过东南亚和中国大陆的中间商网络流入伊朗，包括辉达分别在2022年和2025年推出的Jetson Orin和Jetson Thor晶片。
+
+媒体先前报导，即使面临美国禁运，俄罗斯和中国军方仍取得了美国制晶片，凸显晶片走私问题日益严峻。
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+
+---
+### 韩国宣布迁出首尔计画　央行等174个机构将搬迁
+
+*2026-12-23 05:05｜更新：2026-12-23 05:35｜SWI swissinfo.ch*
+
+韩国宣布迁出首尔计画 央行等174个机构将搬迁
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92586914.jpg%3Fver%3D2b855927&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社首尔23日电） 韩国今天公布计画，将包括中央银行在内的174个机构迁出首尔，以缩小区域发展差距，尽管韩国银行（央行）强烈反对，政府仍决定推动这项计画。
+
+韩国长期面临区域发展失衡问题，5100万人口中，约有一半集中在首都圈，以寻求工作及教育机会。
+
+韩国银行在政府公布计画前，已表达反对立场。
+
+韩国银行总裁申铉松（Shin Hyun-song）上周表示：「政府迁移总部的计画，将损害国际社会对韩国中央银行体制的信心，并对韩国的对外信用造成不利影响。」
+
+这项计画涉及174个机构，将分别迁往全国各地城市，包括世宗市及沿海城市釜山。
+
+在 Google 上优先显示 Swissinfo
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。
+
+
+---
 ### 乌克兰人习惯空袭警报　战火下仍努力维持日常生活
 
 *2026-12-23 04:05｜更新：2026-12-23 04:30｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92586868.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92586868.jpg%3Fver%3D387f70bc&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社基辅22日电） 当空袭警报响彻基辅，示警俄罗斯无人机即将来袭时，瓦西柳克（Roman Vasyliuk）仍在农夫市集的摊位上整理猪肉切块，头顶仅有一顶单薄的黄蓝双色帐篷遮蔽。
 
@@ -44,7 +316,7 @@
 
 日本东京电车脱轨5伤 乘客沿铁轨徒步撤离
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92586810.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92586810.jpg%3Fver%3D3d346fbd&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社东京23日电） 日本一班列车今天上午在位于东京的京成曳舟站附近脱轨。事故车的营运商京成电铁表示，目前传出5人受伤。京成电铁将进一步调查列车出轨原因等详细情况。
 
@@ -66,7 +338,7 @@
 
 *2026-12-23 01:50｜更新：2026-12-23 02:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92586645.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92586645.jpg%3Fver%3Dfc94b285&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社佛州棕榈滩22日电） 美国总统川普今天首度会晤以色列新任总理艾森科特，会后表示对伊朗「没有迫切计画」，淡化美以对伊朗发动新一波攻势的可能性，似乎暂时否决以色列前总理尼坦雅胡力推的新攻势。
 
@@ -96,7 +368,7 @@
 
 *2026-12-23 00:35｜更新：2026-12-23 01:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92586573.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92586573.jpg%3Fver%3D80545f2f&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社首尔23日电） 北韩官媒今天报导，平壤当局抨击日本新版安全保障战略是「鲁莽」的军事扩张，并警告日本可能因此成为攻击目标。
 
@@ -120,7 +392,7 @@
 
 *2026-12-22 22:20｜更新：2026-12-22 22:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92586362.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92586362.jpg%3Fver%3D2063f5a4&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿22日电） 即将出任美国联邦参议院军事委员会主席的民主党籍参议员利德（Jack Reed）今天宣布，委员会已传唤美国国防部长赫格塞斯出席1月12日举行的听证会，就伊朗战争议题作证。
 
@@ -138,7 +410,7 @@
 
 *2026-12-22 22:20｜更新：2026-12-22 22:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92586376.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92586376.jpg%3Fver%3Df9dc515e&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社德州22日电） 美国太空探索科技公司（SpaceX）继昨天在德州发射塔回收「星舰」（Starship）火箭下节助推器后，今天成功回收上节太空船，朝完全可重复使用的轨道火箭迈进一大步。
 
@@ -162,7 +434,7 @@ SpaceX直播画面显示，这艘庞大的星舰火箭缓缓下降，稳稳停�
 
 *2026-12-22 15:50｜更新：2026-12-22 16:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92585214.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92585214.jpg%3Fver%3Dee904d32&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社佛州棕榈滩22日电） 以色列新任总理艾森科特今天展开短暂访美行程，希望挽回日益下滑的支持度，并与美国总统川普建立友谊。川普与备受争议的以色列前总理尼坦雅胡关系密切。
 
@@ -186,7 +458,7 @@ SpaceX直播画面显示，这艘庞大的星舰火箭缓缓下降，稳稳停�
 
 *2026-12-22 15:05｜更新：2026-12-22 15:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92585070.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92585070.jpg%3Fver%3D69f332cb&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社贝尔格勒22日电） 塞尔维亚首都贝尔格勒附近一座炸药工厂日前发生爆炸，内政部长今天表示，死亡人数增加到至少20人。纽时报导，美方情报指俄罗斯军事情报局是幕后主使者，遭俄方驳斥。
 
@@ -1187,285 +1459,5 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 戴克辛与昭华利曾先后担任对方所领导政府的副总理。戴克辛领导的政党分别于2001年及2005年赢得选举，取得压倒性胜利。
 
 泰国政局2008年陷入危机之际，昭华利曾短暂重返政府出任副总理，但在警方与反政府示威者于曼谷发生致命冲突后辞职。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 乌克兰再袭克里米亚大桥　耶诞停火前交通中断
-
-*2026-12-21 07:05｜更新：2026-12-21 07:35｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92576143.jpg%3Fver%3D24e93c3c&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社基辅21日电） 连接遭俄罗斯并吞的克里米亚（Crimea）与俄国、具有象徵意义的克里米亚大桥，今天暂停通行。乌克兰前一天才发动攻击，当时正值交战双方耶诞节停火前夕。
-
-俄罗斯派驻克里米亚半岛的行政首长阿克瑟诺夫（Sergei Aksyonov）表示，乌克兰在最新一波攻势中，发射逾200架无人机及飞弹，攻击这座已受损的大桥。俄罗斯于2014年并吞克里米亚半岛。
-
-阿克瑟诺夫在俄国政府支持的社群平台Max发文说：「敌人再次攻击克里米亚大桥。目前桥梁已暂停通行。」
-
-经营克里米亚客运列车的俄罗斯铁路业者Grand Service Express表示：「克里米亚大桥将持续暂停通行，直到专业人员完成全面检查并修复桥梁结构为止。」
-
-这座全长19公里的大桥于2018年由俄罗斯总统普丁（Vladimir Putin）主持通车。乌克兰也曾于18日攻击大桥，导致铁路交通中断数小时。
-
-自乌克兰11月发动攻击、造成公路桥主桥崩塌后，汽车与卡车便被迫停止通行，目前仅有火车使用这座大桥。
-
-乌克兰军方证实，最新一波攻势是「乌克兰无人机的大规模攻击」，并表示「目标」是让大桥「沉入黑海（Black Sea）海底」。
-
-乌军宣称击中「桥拱、一座桥墩及一处结构接合处」，并造成铁轨受损。
-
-普丁谴责乌方攻击他所称的「纯民用」基础设施，并誓言发动「痛苦得多」的攻击作为报复。 19日的卫星影像显示，俄罗斯已展开修复作业，但公路桥段仍断成两截。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 消息人士：马克宏将赴黎巴嫩访视法国维和官兵
-
-*2026-12-21 07:05｜更新：2026-12-21 07:36｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92576171.jpg%3Fver%3Df382ab13&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社巴黎21日电） 消息人士告诉法新社，法国总统马克宏（Emmanuel Macron）今天将访视驻黎巴嫩的法国维和官兵。值此之际，伊朗扶植的政军组织「真主党」与决心解除其武装的黎巴嫩当局，双方敌对情势正持续升高。
-
-消息人士表示，马克宏将出席军事操演，并与驻黎巴嫩的法国官兵共进耶诞晚餐。目前约有700名法国官兵在当地参与联合国维和部队任务。
-
-马克宏此行适逢维和任务的关键时刻，任务授权即将届满，法国也正推动以色列部队撤出维和部队执勤的黎巴嫩南部地区。
-
-此此访问同时适逢黎巴嫩当局与真主党（Hezbollah）关系紧张之际。真主党支持者在首都贝鲁特（Beirut）举行大规模示威，反对政府试图解除的真主党武装。
-
-真主党领袖卡西姆（Naim Qassem）昨天向估计约20万名群众表示，这场抗议「没有界线」。黎巴嫩军方表示，有人向离开贝鲁特示威现场的真主党支持者开枪，造成1人死亡。
-
-黎巴嫩政府与以色列6月在美国支持下达成架构协议，要求解除真主党武装，以色列部队则须逐步撤离，将控制地区交还黎巴嫩军方。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 前FBI探员：AI遭用于驱动骇客工具　助长网路犯罪
-
-*2026-12-21 07:05｜更新：2026-12-21 07:35｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92576157.jpg%3Fver%3D354cedf5&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社华盛顿21日电） 美国资安专家示警，一些鲜为人知的人工智慧（AI）驱动工具，原先用于协助网路安全人员测试与防护自身系统，如今遭骇客用来大幅提升针对全球各类机构的网路攻击。
-
-前美国联邦调查局（FBI）特别探员、资安公司Arctic Wolf资安长玛瑞（Adam Marre）告诉法新社，透过这些工具，「攻击者能够评估更多目标、自动化更多决策，并以比过去更快的速度采取行动。」
-
-企业与政府机构指出，近日一连串重大网路攻击事件背后，都有AI驱动的骇客工具身影，受害对象包括英国退休金管理部门、澳洲连锁超市巨头Woolworths，以及美国一家大型大学入学测验机构。
-
-这类新型工具包括ARTEX、PentAGI和CyberStrikeAI，以及资安机构近几周辨识出的数款所谓「代理式自主攻击框架」（AOFs）。
-
-这些工具提供一套架构，使AI能够大幅加快「转动数位门锁和尝试入侵的过程」。它们本身并非AI模型，而是利用既有的AI来操控传统骇客软体。
-
-使用者不必再花费数小时输入复杂的程式码和等待系统回应，而是获得一个控制面板，上面配有图表追踪各项已下达骇客任务的进度。在系统底层，AI会处理所有繁琐步程序，执行攻击的速度远超人类所能及。
-
-玛瑞表示：「这种框架不需要人类手动检视输出结果和规划下一步，就能够持续评估它取得的资讯并调整攻击手法。」
-
-他认为这与新的网攻方式无关，强调「自动化提升了现有攻击行动的速度与触及范围」。
-
-Arctic Wolf表示，这些工具目前主要用于加快资深骇客的工作流程，但「它们持续发展的态势显示，AI可能进一步降低执行恶意网路活动所需的技术门槛」。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 荷莫兹海峡2船遭不明物击中起火　尚无人员伤亡
-
-*2026-12-21 06:20｜更新：2026-12-21 06:36｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92575984.jpg%3Fver%3D77a97be0&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社杜拜20日电） 英国海事贸易行动办公室（UKMTO）今天表示，有两艘船只在荷莫兹海峡（Strait of Hormuz）遭「不明」物体击中而起火。
-
-自2月28日美国与以色列联手对伊朗发动大规模空袭后，伊朗一直试图透过攻击未依德黑兰核准航线航行的船只，掌控对波斯湾能源运输至关重要的荷莫兹海峡。
-
-英国海事贸易行动办公室在社群平台X发文表示，该机构今天「接获发生于荷莫兹海峡的事件通报」。
-
-英国海事贸易行动办公室指出：「一艘油轮船长通报船头遭不明物体击中，引发火灾，目前火势已经扑灭。」此外，目前暂未接获「人员伤亡或环境影响」通报。
-
-英国海事贸易行动办公室稍早在另一篇贴文中指出，「一艘散装货船船长通报，船只右舷后方遭不明物体击中，并因此起火」。
-
-英国海事贸易行动办公室敦促其他行经当地的船只提高警觉，谨慎通行。这个机构负责向商船发布警报，并在必要时协助与军事单位协调。
-
-中东战争爆发前，全球约1/5石油与天然气经荷莫兹海峡运输。
-
-美国已对伊朗港口实施海上封锁，试图从经济上扼制伊朗。
-
-战争持续超过9个月后，交战各方的谈判目前陷入僵局。（编译：刘文瑜）
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 法谴责西岸屯垦区大肆扩张 吁以新政府自黎巴嫩撤军
-
-*2026-12-21 06:20｜更新：2026-12-21 06:36｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92576012.jpg%3Fver%3D1e528d17&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社耶路撒冷20日电） 法国外交部长巴霍（Jean-Noel Barrot）今天呼吁以色列新政府自黎巴嫩南部撤军，同时严厉谴责约旦河西岸屯垦区持续扩张。
-
-巴霍今天访问耶路撒冷，敦促以色列新政府自黎巴嫩南部撤军，同时谴责约旦河西岸（West Bank）以色列屯垦区「无止境的扩张」。
-
-巴霍与以色列外长拉皮德（Yair Lapid）同台发表谈话，不过拉皮德表示，他认为法国去年承认巴勒斯坦国是一项「错误」。
-
-消息人士透露，巴霍走访以色列，时值法国总统马克宏（Emmanuel Macron）计画前往黎巴嫩，慰问参与联合国维和任务官兵的前一天。
-
-由总理艾森科特（Gadi Eisenkot）领导的以色列新政府，自本月上任以来，一直试图重建对外关系。
-
-以法关系在以色列前总理尼坦雅胡（Benjamin Netanyahu）任内急剧恶化，双方除其他争端外，尼坦雅胡还指控巴黎承认巴勒斯坦国，助长反犹太主义。
-
-巴霍抵以色列前曾表示，法国已准备好与新政府合作，期盼彼此方向能有「彻底转变」。
-
-巴霍在今天记者会表示，尼坦雅胡政府作出「与以色列安全严重背道而驰的抉择」。
-
-巴霍也将以色列屯民在西岸发动的攻击，形容为「恐怖行径」。
-
-巴霍同时表示，「我们谴责无止境的扩大屯垦区，以及极端屯民对西岸巴勒斯坦平民所犯下的恐怖行径。」
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 菲律宾总统提名参议员索托出任副总统　国会预计23日批准
-
-*2026-12-21 06:20｜更新：2026-12-21 06:36｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92575970.jpg%3Fver%3Dd6f77ebb&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社马尼拉21日电） 菲律宾总统小马可仕（Ferdinand Marcos Jr.）今天提名参议员索托（Vicente Sotto）出任副总统。前副总统萨拉．杜特蒂（Sara Duterte）日前经参议院弹劾审判定罪后遭免职。
-
-国会领袖对这项提名表示欢迎。索托曾5度当选参议员，也曾是喜剧演员及电视节目主持人。议员普遍预料将于23日批准这项任命。
-
-小马可仕在总统府发布的影片中表示，他已选择索托作为副总统提名人选，仍须经国会参众两院批准。他指出，索托长期在地方政府及参议院任职，也曾担任参议院议长，对政府运作有深入了解。
-
-现年78岁的索托若获参众两院分别表决过半数支持，即可接任副总统，完成萨拉．杜特蒂剩余的6年任期。
-
-众院领导层及参院媒体联络官均表示，预计23日举行批准提名的表决。
-
-众院副议长奥蒂嘉（Paolo Ortega）在小马可仕宣布提名后的记者会上表示，他相信索托将获得压倒性支持。
-
-索托是菲律宾史上任职最久的参议员，1988年以马尼拉奎松市（Quezon City）副市长身分踏入政坛，1992年首次当选参议员，并于1992年至2004年及2025年至2026年两度出任参院议长。
-
-2022年大选中，索托败给萨拉．杜特蒂。当时菲律宾总统与副总统分开选举，萨拉与小马可仕以团结联盟搭档姿态胜选。
-
-然而，两人的政治联盟未能长久维持，萨拉于2024年辞去教育部长职务。她两度遭到弹劾，第二次弹劾案进入参议院审判，最终被判有罪。
-
-索托是投票支持将萨拉定罪的15名参议员之一。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 马来西亚国民阵线撤回支持　安华政府国会优势缩水
-
-*2026-12-21 06:20｜更新：2026-12-21 06:36｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92575998.jpg%3Fver%3Db8b8ab1d&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社吉隆坡21日电） 马来西亚重要政治联盟「国民阵线」（Barisan Nasional）今天宣布撤回对首相安华（Anwar Ibrahim）领导团结政府的支持，使执政联盟在国会仅剩微弱多数优势。
-
-由巫统（UMNO）领导的国民阵线在声明中表示，他们已对安华的领导失去信心，不再支持团结政府。
-
-国民阵线指控安华违反2022年组建团结政府时达成的协议，当时马来西亚大选后国会陷入悬峙，没有任何政党或联盟取得过半席次。
-
-国民阵线还说：「在联盟主席与UMNO党主席同意下，所有来自国民阵线的部长与副部长均已决定辞去职务。」
-
-国民阵线撤回支持后，政府在国会的多数优势将缩小。分析人士指出，这项决定可能对安华形成压力。
-
-马来西亚政治专家魏尔希（Bridget Welsh）说，「我们还需观察事态如何发展」，但她认为，目前尚未演变成全面「危机」。
-
-安华所属联盟在2022年大选中取得最多席次，但未达单独过半门槛，因此与昔日政治对手国民阵线结盟，才能顺利组阁掌权。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 中国向世卫通报2015年以来首批MERS病例　含1死
-
-*2026-12-21 06:05｜更新：2026-12-21 06:35｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92575956.jpg%3Fver%3Ddd351920&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社日内瓦20日电） 世界卫生组织（WHO）今天表示，中国已向WHO通报3例中东呼吸症候群冠状病毒（MERS-CoV）确诊感染病例，其中包括1例死亡。
-
-世卫指出，这些病例是在中国西北部的新疆维吾尔自治区首府乌鲁木齐确诊，也是中国自2015年以来再度通报 MERS病例。
-
-根据世卫声明，中国国家疾病预防控制局于12月18日向世卫组织通报这3例经实验室确诊的病例。声明还说「3名个案年龄皆超过50岁，且均有潜在慢性疾病」。
-
-世卫指出，MERS-CoV 一种可能引发严重呼吸道疾病的冠状病毒，主要是由单峰骆驼传染给人类；而乌鲁木齐当地则有双峰骆驼栖息。
-
-中方表示，3名感染者均未报告曾接触过MERS病例、骆驼或相关制品。世卫组织也指出，个案在出现症状前的14天内均未离开过乌鲁木齐，且病例之间尚未发现直接的流行病学关联，「目前的感染源仍不明」。
-
-根据乌鲁木齐市疾病预防控制中心12月18日发布的通报，死亡个案为一名79岁女性；另外两例分别为一名54岁男性及一名83岁女性，目前均已住院。
-
-通报还说，乌鲁木齐自11月30日起即已展开「全面风险评估、加强监测与评估，并进行流行病学调查」，此后并未再发现新病例。
-
-2012至2015年间，MERS疫情曾造成全球数百人死亡，主要集中在沙乌地阿拉伯。从2012年至2026年底，全球向世卫组织通报的累计病例数为2649例，其中967例死亡。
-
-在1月份的最新风险评估，世卫组织将MERS-CoV的全球风险列为「中度」。世卫表示，已要求中方提供更多关于骆驼进行MERS-CoV检测的资讯。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 法国2青少年涉谋攻击极左派政党　遭控恐怖主义罪
-
-*2026-12-21 05:35｜更新：2026-12-21 06:05｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92575864.jpg%3Fver%3D12f52b69&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社巴黎20日电） 法国司法消息人士今天表示，法国检察官指控两名青少年犯下恐怖主义罪名，他们涉嫌策划攻击包括极左翼政党不屈法国（France Unbowed）总部在内的目标。
-
-消息人士指出，这两人分别为17岁与18岁，目前均已遭羁押，并因涉嫌隶属于一个密谋攻击多个目标的「犯罪恐怖分子」团体而接受调查。
-
-这名不愿具名的消息人士告诉法新社，两名遭羁押的男性均否认这些指控。
-
-消息人士指出，这项攻击计画的可能目标之一，是位于巴黎的不屈法国总部。不屈法国是极左派总统候选人梅兰雄（Jean-Luc Melenchon）所属政党。消息人士补充表示，此外还有其他目标。
-
-目前多数民调显示，资深激进派人物梅兰雄在角逐法国下任总统的选战中排名第2，但民调也显示，在第2轮决选中他很可能败给极右派的雷朋（Marine Le Pen）。
-
-梅兰雄在社群平台X上发文指出，这只是针对不屈法国的最新一起谋杀阴谋。
-
-他指责CNews与BFM电视台「接连数小时散播仇恨」，也将矛头指向极右派政党国民联盟（National Rally）及马克宏派国会议员。
-
-他警告，针对不屈法国的这般谩骂不会有好下场，并补充说：「你最后不禁会怀疑，这是否正是他们的目的。」
-
-法国内政部长努涅斯（Laurent Nunez）接受法国国际广播电台（France Inter）访问时表示，犯嫌的动机看似前后矛盾，但都信奉一种暴力虚无主义。
-
-他说：「他们可能会锁定亲极右派的媒体组织、不屈法国的人物，或横跨各光谱的政治人物。」
-
-他说，他们「比较属于所谓的『暴力虚无主义』运动－这群年轻人在社群媒体上自我封闭，往往没有任何实体接触，随后便决定采取暴力行动，而且通常拥护各种不同的诉求」。
-
-他说：「他们认同贴近极右派的论述，但也可能同样轻易接受极端组织伊斯兰国的思想。」他补充说：「这或许看似矛盾，但情况基本上就是如此。」
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 乌前线札波罗热重现耶诞树　架网守护节庆
-
-*2026-12-21 05:20｜更新：2026-12-21 05:35｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92575765.jpg%3Fver%3D9d1dbdd4&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社札波罗热20日电） 乌克兰南部前线城市札波罗热（Zaporizhzhia）市中心竖立高约20公尺的耶诞树，为2022年俄罗斯全面入侵以来头一遭。当地官员替耶诞树罩上巨大的反无人机防护网，让居民在战火中仍能感受节庆气氛。
-
-55岁居民迪布罗瓦－迈因赫伦（Alla Dibrova-Mainkheren）前往广场欣赏耶诞树时，头顶突然传来俄军无人机逼近的声响，随后不远处传出爆炸巨响，她却几乎面不改色地说：「这就是我们的现实。」
-
-这座距离前线仅数十公里的工业城市，日夜遭俄军无人机、炮弹及航空炸弹袭击；本月稍早两辆公车遭攻击，单日造成25人死亡。
-
-市中心这棵耶诞树上方的防护网，是在12月稍早一场俄军攻击后架设。
-
-监视器画面显示，当时一架无人机坠落，砸向在树前拿着乌克兰国旗拍照的民众，造成包括2名儿童在内的5人受伤。如今，缠绕着红白色闪亮饰带的金属杆，撑起这道薄薄的白色鱼网状防护网。
-
-41岁公民运动人士伏多索夫（Yuriy Vdovtsov）说：「我们能有一棵耶诞树，是再合适不过的事。」
-
-他说：「遗憾的是，现在没办法像战前那样，在树旁共度时光，但它是个象徵，能提振我们的精神、带来欢乐，也让大家更紧密地团结在一起。」
-
-接下来几周，耶诞节、新年及东正教耶诞节期间的3次短暂休战，应能让当地居民稍稍喘息。但外交斡旋陷入停滞，俄罗斯总统普丁（Vladimir Putin）也矢言不惜代价加快入侵步伐，几乎没有人预期炮火能在短期内彻底停歇。
-
-至于过节庆祝或新年计画，札波罗热一名32岁艺术家也没有想得太远，他只说：「万岁，我们撑到2027年了。反正我从来不会规划两周以后的事。」
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多

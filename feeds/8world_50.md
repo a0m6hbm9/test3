@@ -1,3 +1,91 @@
+### 旋风袭砂拉越民都鲁 轿车被吹翻工厂屋顶受损
+
+*2026-12-23 17:40｜8world*
+
+摘要：马来西亚砂拉越民都鲁23日中午遭旋风袭击，多辆轿车被吹翻损毁。
+
+附近工厂屋顶、支架和围篱等设施受损，现场一片凌乱。
+
+涉事车辆数量、财物损失和是否有人受伤仍待确认；吉隆坡国际机场周边同日也出现疑似龙卷风现象。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_174218.png?w=800&ssl=1&quality=75"></div>
+
+马来西亚砂拉越民都鲁（Bintulu）今天（23日）中午突遭旋风袭击。（图：东方日报）
+
+马来西亚砂拉越民都鲁（Bintulu）今天（23日）中午突遭旋风袭击，猛烈风势导致多辆轿车被吹翻及损毁，附近工厂部分结构也被掀起及吹毁，现场一片凌乱。
+
+马国《东方日报》报道，民都鲁在中午时分当地突然刮起强烈旋风，风势相当猛烈，现场车辆首当其冲，部分轿车遭强风吹至翻覆，车身及车顶出现损坏，其他车辆也受到不同程度的波及。
+
+除了轿车受损，附近工厂的部分结构也遭殃，屋顶及支架疑因强风吹袭而被掀起，部分构件倾斜、脱落，现场设施受到破坏，足见当时风势之猛烈。
+
+此外，现场围篱也受到波及，部分支柱倒下，围网倾斜，连停放在附近的摩哆车也受到影响。
+
+目前，涉及车辆的确切数量、财物损失程度，以及是否有人在事件中受伤，仍有待进一步确认。
+
+在这同时，雪邦吉隆坡国际机场（KLIA）周边今日出现类似龙卷风的现象，相关画面和影片在社交媒体上疯传，引起网民的关注。
+
+据网民@hariharanzzz_发布在Threads平台上的照片，可见厚厚的云层中出现疑似龙卷风的现象，空气涡旋呈漏斗状，自云底延伸至地面。
+
+网民@azrinaem也分享了同样的现象画面，并且在帖文中表示，希望这场龙卷风不要著陆。
+
+標籤：马来西亚、Malaysia、砂拉越、Sarawak
+
+
+---
+### 新柔地铁票价高于预期 商会：越堤族落户新山热潮或减缓
+
+*2026-12-23 16:05｜周依琳*
+
+摘要：新柔地铁票价高于预期，越堤族每月通勤费估计近1000令吉。
+
+赖君杰认为，高票价可能削弱在新山置业、落户并往返新加坡工作的吸引力。
+
+他盼客流增加后票价可下调，并看好新柔地铁带动新山旅游、零售和夜间经济。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_rts_jeffrey_lai.jpg?w=800&ssl=1&quality=75"></div>
+
+赖君杰表示，新柔地铁通勤费每月近1000令吉，或削弱新山置业吸引力。（图：CNA、星洲网）
+
+新柔地铁票价高于预期，每天往返新马两地工作的越堤族，估计每月车资将近1000令吉（约311新元）。马来西亚中华总商会副总会长赖君杰认为，这可能降低越堤族在新山置业的意愿，进而减缓落户新山的热潮。
+
+也是新山中华总商会会长的赖君杰接受《8视界新闻网》访问时说，此前坊间普遍预期新柔地铁单程票价介于5至7新元。最终公布的票价比预期来得高，从新加坡前往新山的单程车资为9新元，从新山前到新加坡单程车资则是9令吉。
+
+他指出，以现有汇率计算，每天往返两地的车资接近40令吉，若每月工作24天，单是乘搭柔新捷运的费用就将近1000令吉，对打工一族而言仍是一笔不小的负担。
+
+赖君杰说，不少在新加坡工作的人原本看好柔新捷运带来的便利，希望通过在新山置业、每天往返新加坡工作，节省在新加坡租房的开销，但如今公布的票价与他们的预期存在一定落差。
+
+他认为，这可能导致民众落户新山的热度有所减缓，实际情况仍须等到柔新捷运投入运作后才能进一步观察。
+
+不过，赖君杰也理解新马两国政府及营运方在制定票价时，须兼顾系统建设、人力及营运成本。他期盼新柔地铁投入运作后，随着客流量增加，票价能有下调的空间。
+
+谈及理想的每月通勤费用，他说：“我们希望是在500令吉，可能是一半的价钱。”
+
+他认为，降低票价不仅能吸引更多民众使用新柔地铁，也能促进两地人员往来，进一步带动消费。
+
+尽管现有票价可能削弱跨境通勤的吸引力，赖君杰仍看好新柔地铁为新山旅游业、零售业、餐饮业及夜间经济带来的商机。
+
+他指出，相较于每天往返两地的越堤族，短期旅客对票价的接受程度较高。新加坡民众可趁周末到新山度假一两天，享受美食、购物及住宿，商家应把握这些新商机。
+
+至于新加坡邻里商家担心顾客流失到新山，赖君杰认为，两地各有优势，跨境消费并非单向流动。
+
+他以新加坡环球影城、动物园及乌节路圣诞灯饰为例，指出这些景点同样能吸引柔佛民众到新加坡旅游和消费。
+
+他说，新柔地铁也为消费者提供巴士和私家车以外的另一种跨境交通选择，让民众有机会避开交通堵塞。
+
+“有了这个便利，我们只能说一定是利多于弊的。对双边的经济也好，对双边的发展也好，肯定是利多于弊的。”
+
+標籤：新柔地铁、RTS Link、马来西亚、Malaysia、新加坡、Singapore、赖君杰、Jeffrey Lai、票价、Ticket prices
+
+
+---
 ### 聚会规模缩小 圣诞蛋糕掀“小巧风”
 
 *2026-12-23 16:03｜蔡可涵*
@@ -33,8 +121,6 @@
 面对激烈的市场竞争，罗如億只把巧克力蛋糕的售价每公斤调高三到五元，涨幅仍不足以抵消增加的成本。至于为圣诞节推出的树桐蛋糕，则维持去年的售价。
 
 “消费者对价格较为敏感，如果商品涨价，就可能减少购买，所以我们宁可薄利多销，也要留住顾客。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F1797957919-image.jpg%3Fitok%3Dul-2llwe&q=75"></div><p align="center"><em>20261223_east_coast_depot</em></p>
 
 標籤：Christmas、logcakes、树桐蛋糕、圣诞蛋糕
 
@@ -258,7 +344,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/khalid.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>卡立诺丁。（图：星报）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fkhalid.jpg%3Fitok%3DSgzwLXbB&q=75"></div><p align="center"><em>卡立诺丁。（图：星报）</em></p>
 
 马来西亚国防部长卡立诺丁宣布，今天（23日）是他最后一天上班，明天（24日）正式卸下职务。
 
@@ -273,8 +359,6 @@
 安华同天下午宣布，。不过，，拒绝接受新委任。
 
 国家元首已御准阿末扎希辞职，并委任卡立诺丁接任
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F1797957919-image.jpg%3Fitok%3Dul-2llwe&q=75"></div><p align="center"><em>20261223_east_coast_depot</em></p>
 
 標籤：马来西亚、Malaysia、卡立诺丁、Khaled Nordin、马国国阵退出团结政府
 
@@ -294,7 +378,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/mers.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fmers.jpg%3Fitok%3D3kEjCs05&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 中国新疆乌鲁木齐出现中东呼吸综合征（MERS）死亡病例，我国传染病管理局强调本地至今未接获相关病例通报，但当局将加强防疫措施，把入境旅客健康申报范围扩大至来自新疆的旅客。
 
@@ -396,74 +480,6 @@
 
 
 ---
-### 秘鲁山区发生泥石流 至少31人死亡
-
-*2026-12-23 15:31｜8world*
-
-摘要：秘鲁南部普诺地区21日晚发生泥石流，至少31人死亡、逾100人受伤。
-
-受灾车辆包括两辆载有数十名乘客的巴士，部分乘客逃生，另一些人被河水冲走。
-
-秘鲁5天内发生第二起泥石流；气象部门预警中南部高原强降雨将持续至23日。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fafp_e39c7t4.jpg%3Fitok%3Dsgdn8DPJ&q=15"></div>
-
-一辆巴士被泥石流冲走。（图：秘鲁内政部/ 法新社）
-
-受强降雨影响，秘鲁山区发生泥石流，造成至少31人死亡，超过100人受伤。这是秘鲁五天内发生的第二起泥石流。
-
-《法新社》报道，泥石流发生在星期一（21日）)晚上，地点是南部的普诺地区的一个小镇。
-
-当地镇长表示，搜救人员已经找到31具遗体，包括六名儿童和25名成年人。
-
-秘鲁国家民防机构指出，被泥石流波及的车辆包括两辆载有数十名乘客的巴士。部分乘客砸破车窗逃生，另一些人则被湍急的河水冲走。
-
-当地媒体报道，连接秘鲁和巴西的公路有超过200米的路段坍塌。
-
-秘鲁中部城市万卡韦利卡上个星期也发生山体滑坡，数十栋房屋被掩埋，造成25人死亡。
-
-秘鲁部分地区目前正值雨季，北部沿海等地区则受到厄尔尼诺现象冲击，发生致命洪灾。
-
-秘鲁气象部门已发布预警，预计中部和南部高原地区将持续出现中到大雨，直到星期三（23日）。
-
-標籤：秘鲁、Peru、泥石流、avalanche
-
-
----
-### 巫统霹雳州联委会传寻求解散州议会 州政局走向引关注
-
-*2026-12-23 15:19｜8world*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fimage_3.png%3Fitok%3DCPLvXhAM&q=75"></div>
-
-马来西亚巫统（UMNO）霹雳州联委会据透露决定遵从党最高理事会指示，寻求解散霹雳州议会，重新举行选举争取人民委托。（图：星洲网）
-
-马来西亚巫统（UMNO）霹雳州联委会据透露决定遵从党最高理事会指示，寻求解散霹雳州议会，重新举行选举争取人民委托。有关传言引发当地团结政府可能出现变化的关注。
-
-马国《星洲日报》报道，据消息透露，霹雳州务大臣兼巫统霹雳州联委会主席沙拉尼·穆罕默德（Saarani Mohamad）昨晚召开会议，一致决定遵从巫统最高理事会的指示，寻求解散州议会。
-
-消息指出，巫统主席阿末扎希（Ahmad Zahid Hamidi）召开的最高理事会会议，决定维持退出联邦团结政府，以及要求国阵（Barisan Nasional）正副部长集体辞职的立场，同时推动霹雳州选举。
-
-据悉，沙拉尼已要求觐见霹雳州苏丹纳兹林沙。
-
-此前，政坛不断传出霹雳州议会可能解散、提前举行州选举的消息。不过，沙拉尼此前表示，霹雳州不会单独提前举行州选举，而是会等到联邦政府宣布解散国会后，才在隔天解散州议会，以确保全国大选与州选举同步举行。
-
-与此同时，伊斯兰党霹雳州主席拿督依德里斯阿末（Idris Ahmad）已率团拜访沙拉尼，引发外界揣测国阵与国盟（Perikatan Nasional）是否可能展开合作。
-
-另一方面，沙拉尼昨天（22日）傍晚在Facebook发文表示，他主持了霹雳州房地产局会议，来自公正党、负责霹雳州房屋及地方政府事务的行政议员拿督黄诗情也有出席。
-
-有关会议显示，霹雳州政府的日常行政工作仍在进行。
-
-目前，霹雳州议会是否会正式解散，仍有待进一步消息。
-
-標籤：巫统、UMNO、马来西亚、Malaysia、霹雳州、Perak
-
-
----
 ### 两小时内连破四起走私案 逾640条和2900多包漏税烟被起获
 
 *2026-12-23 14:28｜8world*
@@ -507,8 +523,6 @@
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2023/07/21/computer_crime.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 数码发展及新闻部长杨莉明表示，随着全球的网络安全威胁不断增加，政府将制定更多实用指南，协助企业、个人和家庭应对不同类型的数码服务中断。 杨莉明在社交媒体平台Facebook发文说，我国已调高全国网络威胁的警戒级别。不过，这并不意味着我们的基本服务即将中断，但也不能排除这种情况发生的可能性。 杨莉明指出，随着人们越来越依赖数码服务，无论服务中断是由网络攻击、技术故障还是紧急修补安全漏洞所引起，公众都应该做好应对准备。 杨莉明表示，人们可以从两方面做准备，第一是保护自己免受诈骗。诈骗分子可能利用外泄的个人资料来行骗，他们也可能诱骗人们点击有害链接或下载有害软件，因此保持高度警惕至关重要。 第二是将应对数码服务中断变成一种生活习惯。她举例说，如果手机网络服务中断，公众可以改用无线网络；如果家中的宽带网络服务中断，则可通过手机热点上网。这些都是个人和家庭能采取的措施，以减少数码服务中断对日常生活的影响。 政府接下来也将提供更多这类资讯协助公众。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F1797957919-image.jpg%3Fitok%3Dul-2llwe&q=75"></div><p align="center"><em>20261223_east_coast_depot</em></p>
 
 標籤：数码发展及新闻部长杨莉明、网络安全
 
@@ -657,8 +671,6 @@
 今年的最高荣誉卓越奖（Award of Excellence），由澳大利亚悉尼阿尔弗雷德街33号建筑保护项目夺得，该项目也获得可持续发展特别表彰。
 
 亚太地区文化遗产保护奖自2000年设立以来，旨在表彰个人、社区和机构在修复、保护及活化文化遗产方面所作出的贡献，并鼓励私人领域与公共部门携手保护文化遗产。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F1797957919-image.jpg%3Fitok%3Dul-2llwe&q=75"></div><p align="center"><em>20261223_east_coast_depot</em></p>
 
 標籤：新加坡、Singapore、联合国教科文组织、UNESCO、亚太地区文化遗产保护奖、资政第、House of Tan Yeok Nee、淡马锡店屋、Temasek Shophouse
 
@@ -876,8 +888,6 @@
 
 一些受招募者和家属早前告诉《法新社》，他们实际获得的报酬远低于当初承诺的金额。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F1797957919-image.jpg%3Fitok%3Dul-2llwe&q=75"></div><p align="center"><em>20261223_east_coast_depot</em></p>
-
 標籤：参战、高薪、俄乌战争、失联
 
 
@@ -998,35 +1008,71 @@ BN Withdraws Support For Unity Government
 
 
 ---
-### 马国19岁少女赴台失联 台湾检方证实涉诈骗被收押禁见
+### 秘鲁山区发生泥石流 至少31人死亡
 
-*2026-12-22 19:31｜8world*
+*2026-12-23 15:31｜8world*
 
-摘要：马来西亚19岁女子黄鑫汇在台湾失联后，台中地检署证实她涉嫌诈骗等罪嫌，16日被收押禁见。
+摘要：秘鲁南部普诺地区21日晚发生泥石流，至少31人死亡、逾100人受伤。
 
-检方称，第六警分局15日拘提黄鑫汇到案；检方讯后认定罪嫌重大，声押禁见获准。
+受灾车辆包括两辆载有数十名乘客的巴士，部分乘客逃生，另一些人被河水冲走。
 
-家属称她本月6日离家后辗转告知人在台湾，并称受骗、护照不在身；16日起完全失联。
+秘鲁5天内发生第二起泥石流；气象部门预警中南部高原强降雨将持续至23日。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_193425.png%3Fitok%3DOtihDqS6&q=75"></div><p align="center"><em>黄鑫汇。（图：TVBS）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/afp_e39c7t4.jpg?w=800&ssl=1&quality=20"></div>
 
-马来西亚19岁女子黄鑫汇被家属通报在台湾失联 ，台中地检署证实她因涉嫌诈骗等罪嫌已于16日被收押禁见。
+一辆巴士被泥石流冲走。（图：秘鲁内政部/ 法新社）
 
-台湾媒体《ETtoday新闻云》报道，台中地检署表示，此案由第六警分局报请检方指挥，15日拘提黄鑫汇到案。检方16日讯后，认定黄鑫汇涉嫌诈骗等罪嫌重大，向法院声押禁见并获准。
+受强降雨影响，秘鲁山区发生泥石流，造成至少31人死亡，超过100人受伤。这是秘鲁五天内发生的第二起泥石流。
 
-黄鑫汇的父亲黄进华表示，女儿本月6日随一名男子离家，称要赴吉隆坡受训，后来又称无法使用WhatsApp，只能通过Instagram联系。黄进华发现异常后，表示要前往吉隆坡接女儿，女儿才坦承其实人在台湾。
+《法新社》报道，泥石流发生在星期一（21日）)晚上，地点是南部的普诺地区的一个小镇。
 
-黄进华说，女儿表示是在网上找到台湾的工作，抵达后才发现受骗，设法脱身后因没有护照，需申办临时护照。原本双方约定17日前返马，期间仅通过一两次简短视频电话，其余多以文字联系，但自16日起便完全失联。
+当地镇长表示，搜救人员已经找到31具遗体，包括六名儿童和25名成年人。
 
-家属透露，曾接获不明人士来电，指控黄鑫汇在台湾偷走8万令吉（约2万5000新元）后离开，并要求赔偿。由于无法与女儿联系，家属无法查证相关指控的真伪。
+秘鲁国家民防机构指出，被泥石流波及的车辆包括两辆载有数十名乘客的巴士。部分乘客砸破车窗逃生，另一些人则被湍急的河水冲走。
 
-家属已请警方协助查询黄鑫汇的出境纪录，待确认是否已离境后，不排除亲赴台湾报案寻女儿，如今却得知黄鑫汇已遭收押。
+当地媒体报道，连接秘鲁和巴西的公路有超过200米的路段坍塌。
 
-標籤：失联、missing person、马国女子
+秘鲁中部城市万卡韦利卡上个星期也发生山体滑坡，数十栋房屋被掩埋，造成25人死亡。
+
+秘鲁部分地区目前正值雨季，北部沿海等地区则受到厄尔尼诺现象冲击，发生致命洪灾。
+
+秘鲁气象部门已发布预警，预计中部和南部高原地区将持续出现中到大雨，直到星期三（23日）。
+
+標籤：秘鲁、Peru、泥石流、avalanche
+
+
+---
+### 巫统霹雳州联委会传寻求解散州议会 州政局走向引关注
+
+*2026-12-23 15:19｜8world*
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_3.png?w=800&ssl=1&quality=75"></div>
+
+马来西亚巫统（UMNO）霹雳州联委会据透露决定遵从党最高理事会指示，寻求解散霹雳州议会，重新举行选举争取人民委托。（图：星洲网）
+
+马来西亚巫统（UMNO）霹雳州联委会据透露决定遵从党最高理事会指示，寻求解散霹雳州议会，重新举行选举争取人民委托。有关传言引发当地团结政府可能出现变化的关注。
+
+马国《星洲日报》报道，据消息透露，霹雳州务大臣兼巫统霹雳州联委会主席沙拉尼·穆罕默德（Saarani Mohamad）昨晚召开会议，一致决定遵从巫统最高理事会的指示，寻求解散州议会。
+
+消息指出，巫统主席阿末扎希（Ahmad Zahid Hamidi）召开的最高理事会会议，决定维持退出联邦团结政府，以及要求国阵（Barisan Nasional）正副部长集体辞职的立场，同时推动霹雳州选举。
+
+据悉，沙拉尼已要求觐见霹雳州苏丹纳兹林沙。
+
+此前，政坛不断传出霹雳州议会可能解散、提前举行州选举的消息。不过，沙拉尼此前表示，霹雳州不会单独提前举行州选举，而是会等到联邦政府宣布解散国会后，才在隔天解散州议会，以确保全国大选与州选举同步举行。
+
+与此同时，伊斯兰党霹雳州主席拿督依德里斯阿末（Idris Ahmad）已率团拜访沙拉尼，引发外界揣测国阵与国盟（Perikatan Nasional）是否可能展开合作。
+
+另一方面，沙拉尼昨天（22日）傍晚在Facebook发文表示，他主持了霹雳州房地产局会议，来自公正党、负责霹雳州房屋及地方政府事务的行政议员拿督黄诗情也有出席。
+
+有关会议显示，霹雳州政府的日常行政工作仍在进行。
+
+目前，霹雳州议会是否会正式解散，仍有待进一步消息。
+
+標籤：巫统、UMNO、马来西亚、Malaysia、霹雳州、Perak
 
 
 ---
@@ -1044,7 +1090,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/2026-12-23t021943z_2_lynxmpembm04g_rtroptp_4_tesla-lawsuit-autopilot.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-23t021943z_2_lynxmpembm04g_rtroptp_4_tesla-lawsuit-autopilot.jpg%3Fitok%3DeaDahk0O&q=75"></div>
 
 2026年1月28日，一辆搭载FSD 14.2.2.3版辅助驾驶软件的特斯拉Model 3，在美国加利福尼亚州达纳角市的高速公路上行驶。（图：路透社）
 
@@ -1194,7 +1240,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/13/ea777d6e-7e43-4bd2-acca-da60004a82c4.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F13%2Fea777d6e-7e43-4bd2-acca-da60004a82c4.png%3Fitok%3DhC4PrBdu&q=75"></div>
 
 美国国会吁对中国实施更严格AI晶片出口限制。（图：法新社）
 
@@ -1284,7 +1330,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fimage_2.png%3Fitok%3DMYt1LXZQ&q=75"></div><p align="center"><em>王先生的家。（图：红星新闻）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_2.png?w=800&ssl=1&quality=75"></div><p align="center"><em>王先生的家。（图：红星新闻）</em></p>
 
 中国湖南省一名70多岁独居老人，不幸在家中去世，遗体多日未处理产生的尸水渗漏至楼下住户家中，导致该住户家人受惊吓，家具也受损。
 
@@ -1328,7 +1374,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/26/93ee2d3f173f8cc9e702a4cd22eaccd1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F26%2F93ee2d3f173f8cc9e702a4cd22eaccd1.jpg%3Fitok%3DjTo1ZFNS&q=75"></div>
 
 香港壹传媒创始人黎智英。（图：香港商业电台）
 
@@ -1360,7 +1406,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/istock-2208277878.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>99朵玫瑰示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fistock-2208277878.jpg%3Fitok%3DMHDLIiBa&q=75"></div><p align="center"><em>99朵玫瑰示意图。（图：iStock）</em></p>
 
 中国吉林长春一名男子，花275元人民币（约53新币）订购99朵玫瑰花求婚，事后却嫌价格太贵，要求退货并全额退款。
 
@@ -1377,8 +1423,6 @@ BN Withdraws Support For Unity Government
 事件引发网民热议讨论，不少人认为，花束既然已经用于求婚，就不应该再要求退款。
 
 根据《中华人民共和国消费者权益保护法》，鲜花等容易腐坏的商品，一般不适用于七日无理由退货规定。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F1797957919-image.jpg%3Fitok%3Dul-2llwe&q=75"></div><p align="center"><em>20261223_east_coast_depot</em></p>
 
 標籤：中国、China、长春、玫瑰
 
@@ -1398,7 +1442,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/06/11/istock-2153478836.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F06%2F11%2Fistock-2153478836.jpg%3Fitok%3DAL4AccUv&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 中国展开专项行动，严厉打击人工智能（AI)滥用乱象，包括利用人工智能冒充真人、假扮贫困人士博取同情，以及编造悲惨经历短视频吸引流量等行为，至今已删除逾30万条短视频，并处罚超过6万4000个账号。
 
@@ -1430,7 +1474,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fphoto-2026-12-20-07-25-39.jpg%3Fitok%3DdujcC2hu&q=70"></div><p align="center"><em>柔佛榴梿果园。（图：韩新根）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/photo-2026-12-20-07-25-39.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>柔佛榴梿果园。（图：韩新根）</em></p>
 
 中国今年头九个月从马来西亚进口的新鲜榴梿数量激增3.3倍，但仍供不应求。中国新任驻马大使姚文呼吁马国增产，并扩大对华出口，以满足需求。
 
@@ -1653,29 +1697,3 @@ BN Withdraws Support For Unity Government
 消息公布后，之前已受晶片出口管制法案打击的英伟达股价一度大幅下挫，随后收复部分失地，闭市时下跌4.6%。
 
 標籤：黄仁勋、Jensen Huang、英伟达、NVIDIA、S&P Global、标普全球、信用评级
-
-
----
-### 美股结束四连涨 华尔街三大股指全面下滑
-
-*2026-12-23 06:44｜8world*
-
-美国华尔街股市在连涨四天后下滑。道琼斯工商指数下跌19点，报4万9781点；标准与普尔500指数跌31点，报7318点；反映科技股走势的纳斯达克指数下滑271点，报2万4746点。交易员说，美国众议院通过晶片出口管制法案，令市场重燃对人工智能相关贸易的担忧，导致半导体类股承压，导致股市下滑。
-
-摘要：美国华尔街股市连涨4天后回落。
-
-道琼斯指数跌19点，标普500指数跌31点，纳斯达克指数跌271点。
-
-交易员说，美国众议院通过晶片出口管制法案，重燃AI相关贸易担忧，半导体股承压。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F06%2F14%2F063_1401745675.jpg%3Fitok%3DTqxIYBje&q=75"></div><p align="center"><em>示意图。（图：法新社）</em></p>
-
-道琼斯工商指数下跌19点，报4万9781点；标准与普尔500指数跌31点，报7318点；反映科技股走势的纳斯达克指数下滑271点，报2万4746点。
-
-交易员说，美国众议院通过晶片出口管制法案，令市场重燃对人工智能相关贸易的担忧，导致半导体类股承压，导致股市下滑。
-
-標籤：华尔街股市、道琼斯工商指数、标准与普尔500指数、纳斯达克指数、美国

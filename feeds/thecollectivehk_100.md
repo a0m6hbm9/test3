@@ -266,13 +266,51 @@ _被濕布包裹著的自然濕球溫度計。（天文台圖片）_
 
 
 ---
-### Robot Challenge Screen
+### 吳靄儀 818 集會罪成　專業失當投訴不成立　大律師公會司法覆核求訓誡
 
-*2026-08-10 13:37*
+*2026-08-10 21:10*
 
-Checking the site connection security
+已退休的大律師吳靄儀，在 8.18 流水式集會案涉參與未經批准集結罪成， 判監 9 個月、緩刑兩年 ，被大律師公會投訴專業失當，大律師紀律審裁組今年 6 月以大比數裁定投訴不成立。大律師公會執委會上周五（7 日）提司法覆核，要求法庭推翻判決、宣告投訴成立，並下令審裁組向吳發信訓誡、或發還由其他人組成的審裁組重新考慮。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcaptcha.mysitearea.com%2Floader.svg&q=75"></div><p align="center"><em>Image 1: CDN icon</em></p>
+大律師公會指，審裁組指吳靄儀的行為不應受道德譴責亦並非可恥，是與原審裁決抵觸、對刑事法庭的附帶攻擊，又強調吳的行為向公眾發放錯誤訊息，在政治動盪時期，大律師也可接受公然漠視法律的行為，為港人樹立壞榜樣。《集誌社》就事件向吳靄儀查詢，她以短訊回覆指 「不予置評」（no comments） 。
+
+_2021 年，吳靄儀被裁在 8.18 流水式集會案，參與未經批准集結罪成。（資料相片）_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20210416margaret1-1024x683.jpeg"></div><p align="center"><em>Image 1</em></p>
+
+專業失當投訴不成立
+
+申請人為大律師公會執行委員會，擬答辯人為由資深大律師郭莎樂、大律師趙芷筠及施麗珊組成的大律師紀律審裁組，利害關係方為吳靄儀。
+
+根據入稟狀，吳靄儀自 1988 年成為大律師，執業至 2025 年 12 月 31 日，在 8.18 流水式集會案被裁明知而參與未經批准集結罪成，判監 9 個月、緩刑兩年。大律師公會指吳的行為可能損害大律師聲譽，或削弱公眾對大律師專業的信心，違反《行為守則》，但大律師紀律審裁組今年 6 月 8 日，以大比數裁定該投訴不成立。
+
+申請方：審裁組裁決與原審抵觸
+
+入稟狀指，審裁組裁定投訴不成立，是根本上出錯，大律師公會為履行監管職責及促進公眾信心提出司法覆核。申請方引原審法官指，眾被告蓄意藐視法律、以「疏散人群」的虛假藉口繞過禁令，有預謀挑戰警方權威、法律及秩序，在動盪時期刻意違法及挑戰公共秩序，認為涉案罪行嚴重及不可接受，尤其當行為是由被公眾期望尊重和維護法治的大律師所干犯。
+
+申請方續指，審裁組錯誤自我引導及誤解法律原則，未有集中考慮吳有否違反大律師公會的《行為守則》，而是抽象考慮有否「專業失當」；而審裁組裁定吳的犯罪行為不應受道德譴責亦並非可恥，是與原審裁決相抵觸、對刑事法庭裁決不被允許的「附帶攻擊」（collateral attack）。
+
+申請方又認為，審裁組錯誤考慮吳靄儀的政治動機，指法庭一向嚴謹應用法律、亦必須將政治排除在司法程序之外，審裁組考慮其政治動機並以此合理化其行為，已超越法律分析恰當允許的範圍。而即使按審裁組邏輯，吳靄儀相信她在做正確的事，但根據案例，對法律知情而刻意的挑戰、即使背後有值得讚揚的理由，仍會損害律師專業聲譽及構成專業失當，何況吳靄儀是選擇不依循合法途徑、按自己意願行使公義（take the law into her own hands）以推動其政治動機，令香港社會嚴重分裂。
+
+_8.18 流水式集會案中，梁國雄、黎智英、李卓人、吳靄儀、何俊仁、李柱銘及何秀蘭七人在原審，被裁定「組織未經批准集結」及「明知而參與未經批准集結」兩罪成，判囚 8 至 18 個月，其中李柱銘、吳靄儀、何俊仁獲判緩刑； 「組織未經批准集結罪」定罪其後上訴得直 。_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20210416_2-1024x683.jpeg"></div><p align="center"><em>Image 2</em></p>
+
+申請方：吳靄儀公然違法樹立壞榜樣
+
+對於審裁組指，吳靄儀的罪行與其大律師身分欠足夠關聯。申請方同認為錯誤，引原審提到案中有 3 名被告受過法律訓練、是非常有經驗的律師，無疑對《公安條例》熟悉。申請方指當中必然包括吳靄儀，而當 3 名律師被公眾目睹持橫額帶領非法遊行，向公眾發放的訊息，就是即使經驗豐富的律師，亦不認為蓄意及明知違法有任何問題，此舉會損害香港法治，監管大律師的機構亦絕不能容忍。
+
+申請方又指，審裁組似乎暗示，因吳靄儀將大部分時間投入立法會，因此其行為與其大律師專業無關。但申請方指，投訴重點並非吳靄儀將多少時間投入大律師執業，而正正因為吳是知名政治人物、公眾皆知道她具有大律師資格，因此她錯誤而不可接受、凌駕法律的行為，會向公眾發放完全錯誤的訊息，尤其在動盪及政治情緒高漲的時期，就是只要主觀上不認同法律內容，並相信在做正確的事，即使是經驗豐富的大律師及曾經的法律界議員，也可接受公然漠視法律的行為，認為這無疑為港人、尤其是支持吳政見的人樹立壞榜樣。
+
+_吳靄儀、何俊仁、李柱銘等七人就參與未經批准集會罪成上訴至終審法院，爭議檢控、定罪損害集會自由， 在 2024 年被駁回 。（資料相片）_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/HLK02029-1024x538.jpeg"></div><p align="center"><em>Image 3</em></p>
+
+要求法庭推翻判決、下令訓誡
+
+大律師公會最後指，理解吳靄儀自 2025 年底已退休，但強調糾正根本的法律錯誤對公眾利益仍然重要，以維護公眾對大律師專業的信心。公會要求法庭推翻審裁組判決，宣告針對吳靄儀的投訴成立，並下令審裁組向吳靄儀發信訓誡，或下令將投訴交由不同人士組成的審裁組重新考慮。而即使司法覆核勝訴，申請方亦不會申請訟費。
+
+翻查資料，所有大律師均受《行為守則》規管，而若大律師公會執委會因收到申訴或其他原因，而認為應對某大律師的行為操守進行研訊，便須呈交「大律師紀律審裁團」的審裁組召集人。審裁團為獨立運作，成員皆由終審法院首席法官委任，大律師公會執委會的成員沒資格獲委任或留任為審裁團成員。在投訴轉介後，審裁組召集人會從審裁團委任一名資深大律師、一名大律師及一名非法律專業人士進行研訊。若裁為專業失當，審裁組有權頒佈紀律處分，包括譴責、罰款、暫時吊銷或正式取消執業資格。
 
 
 ---
@@ -862,6 +900,74 @@ Next 史上最熱｜林超英一日兩轟勞工處 水深火熱 只發黃警 裝
 
 
 ---
+### 媒體聯乘｜大城誌｜翁金驊不被控　前桂華山籃球隊長剖白被體罰經歷　質疑權力冇王管
+
+*2026-08-09 00:28｜更新：2026-08-09 20:16｜集誌社記者*
+
+籃球教練翁金驊在校園當眾掌摑學生風波，警方稱 未有足夠證據檢控 ；曾聘用他執教的中華基督教會桂華山中學，回覆查詢指 「對結果無任何看法」 。 曾被翁金驊體罰的前桂華山中學籃球隊隊長陳學宇，整個中學歲月都經歷翁金驊的執教，目睹過翁金驊拍打隊友、自己也被拍腰腳踢至哭。他引述對方不斷灌輸：「打你是因為在意你，我不打你的話，代表你不重要」、「小朋友要懂得感恩」等說法。他形容翁金驊專制，不曾聆聽球員聲音，也不讓球員接觸外面的球隊和教練。對一個懵懂青春少年來說，根本不知甚麼是對是錯。 今年 24 歲的他，正攻讀運動教練學位，他心中理想的運動教育，應以球員為中心，也應重視球員和教練之間的關係。但回想昔日經歷卻未有做到，因為教練一望過來、一走近就會令他害怕，未有好好享受運動，而他相信籃球本應幫助人成長，而不是讓人傷痕累累地離開。他認為：「從來都沒有一個好制度監管教練的權力，老師有學校監管，但球隊那些導師是沒有的。打罵只是一個很廉價的訓練方法，打完你會害怕、你會聽話，但我們是否只注重短期成效？」 影像紀錄 大城誌
+
+陳學宇是前桂華山中學籃球隊隊長，公開剖白五年球隊生涯期間，多次被體罰以至奚落經歷。
+
+自幼坐不住、難專心、不喜歡讀書，打籃球卻成為陳學宇的「靈丹妙藥」，找到人生揮灑汗水的位置。由小學四年級開始，他初嘗籃球的滋味，一發不可收拾，幾乎每天放學都要打籃球。他在 2016 年升讀桂華山中學，隨即加入學校籃球隊，2021 年更成為籃球隊隊長。中學的校隊時光，都在前港隊代表翁金驊的教鞭下成長，後來更一度成為對方的籃球助教。讀書成績未必很叻，但就在球場上找到自己發光的時刻，然而一路走來，不止汗水，還有淚水。
+
+翁金驊在漢華中學球場當眾掌摑學生的片段曝光後，令陳學宇想起昔日也曾目睹類似經歷。他記得 2016 年，是他人生第一次參加學界比賽，當時有位隊友「犯錯」，做出未必最有利比賽的決定，翁金驊要求暫停，大力拍打該名隊友，責問他「醒未」，球場上方是觀眾席，很多人探頭往下望過來，可想而知，那一拍打是很大聲的。比賽完結後，翁金驊再把球員一行人帶到體育館外，向每名球員掌摑一巴掌。「其實幾消沉的，一來比賽輸了，二來又要被人打，當時所有球員都沒有出聲。」
+
+另一個經歷是，陳學宇由乙組升上甲組時，翁金驊希望他轉為控球後衛的角色，要求他學會坐低身體，於是不停用手拍他的背部，後來再用腳踢他的背部，但他不適應，也很生氣自己做不到，有次哭著扔球說：「我真的不懂得做」，他形容可能是他第一次被教練打到哭。還有一次在體育館比賽，他遇上一位經常會扯手耍賴的球員，那刻他很生氣，揈了一下手踭，但沒有打中對方，翁金驊叫停，著所有球員前來，就在眾人面前掌摑他一巴掌，他也霎時耳鳴起來。
+
+<div align="center"><img src="http://web.archive.org/web/20260908135949im_/https://thecollectivehk.com/wp-content/uploads/2026/08/P1028377-1024x683.jpeg"></div>
+
+警方上月底指未有足夠證據檢控翁金驊，曾聘用翁多年的桂華人中學表示對結果無任何看法。
+
+「你問我被人打有甚麼感受？其實是沒有太大感受，因為我們已經被人打到很麻木。你不會覺得是一件很突然或很驚訝的事，因為已經習以為常。」陳學宇形容，翁金驊經常會灌輸一種觀念：「打你是因為在意你，我不打你的話，代表你不重要，經常都會說，如果我今天不打你，你就可以死開了；小朋友你要懂得感恩……」年復年，教練不斷重複說，學生就不停聽著這些話。
+
+「我覺得自己都已經被洗腦了，因為那時太喜歡打球了，我在籃球隊最後一年，也曾在學校禮堂多謝過他，以球員的身份來說，我覺得他幫了我很多，但跳出這個體系，我覺得他除了幫我進步球技之外，其他方面卻沒有讓我進步，甚至傷害了我的心理健康，因為我之後打籃球會很害怕犯錯，害怕受到懲罰，害怕被人打，我整個中學都是這樣度過。犯錯之後，第一個反應不是反思，而是看一看教練的情況，因為你真的很怕得到懲罰。你根本不似打籃球，只像是教練玩遊戲一樣，他會控制所有，我們沒有獨立思考。」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260908135949im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F08%2FIMG_2048.jpeg&q=75"></div>
+
+中學畢業後，陳學宇修讀運動教練文憑，目前在蘇格蘭進修相關學位課程，經歷令他反思運動教育的意義。（受訪者提供相片）
+
+陳學宇覺得，每名入到籃球隊的同學都真的很喜歡打球，很想球技有進步，拿到精英賽的入場資格，因而沒有將球場上的種種經歷跟其他人說，無意間卻默許了教練的做法，家長和老師也未必知情。另一原因是，他指翁金驊不會讓球員參加其他球隊的訓練或比賽，不讓球員接觸或跟隨其他教練，限制學生接收外面的資訊，大家也不會知道其他教練的教法。種種因素下，令學生被教練體罰和奚落的問題，積存多年未能得到正視。
+
+對陳學宇來說，青少年的發展階段應該接觸不同的訓練內容：「每天都是自己人打自己人有甚麼進步？我覺得一個球員應該要去不同平台試，看看外面的教練是怎樣。但翁金驊就很怕球員接觸其他教練，不想讓人比較，因為一旦你接收到比他好的事物，那就代表他的權威和地位會受影響。」
+
+按他觀察，最容易被打的同學，大多都是籃球技術較為遜色，會被教練批評為很蠢，又或是較固執的人，會被視為不聽話。他有一位隊友相對固執，經常不服氣，被教練打肚、腳踢時，仍不屈不動。有一次練球，翁金驊要求對方，無論如何都要前來，飛也要飛來，那位同學就在群組中說：「對不起，我無可能給你一對翅膀。」對方後來再沒有練球，退出群組，也退出籃球隊，加入球隊就只有短短一年時光。
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260908135949im_/https://thecollectivehk.com/wp-content/uploads/2026/08/P1028296.00_03_18_23.Still001-1024x576.jpeg?w=800&quality=75"></div>
+
+五年校隊生涯，陳學宇說球技雖然有所進步，但心理健度受到損害，之後打籃球害怕犯錯被罰。
+
+陳學宇中學畢業後，升讀香港專業教育學院的運動教練學高級文憑，目前在蘇格蘭進修運動發展與教練的學士學位課程。一直以來，他的經歷都令他以為教練擁有絕對權力，主導一切，但來到外國，學習當一名運動教練，卻推翻了他固有的認知。因為曾經效力國家隊的當地教練告訴他，教練應要放下自我，要以滿足球員的需求、服務球員為主。
+
+事件令他反思：「從來都沒有一個很好的制度去管理教練的權力、制衡教練的權力，老師有學校監管，但球隊那些是沒有的。打罵，其實是一個很廉價的訓練方法，打完你會害怕、你會聽話，但是否只注重短期的效果？學做教練的過程告訴我們，不是的，我們要注重對青少年的長期發展、全面發展，不是在乎那刻有多厲害，還有之後的心理健康、能否預防受傷，要去到下一個層次。」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20260908135949im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F08%2FIMG_2020.jpeg&q=75"></div>
+
+陳學宇說，「籃球本應幫助人成長，而不是讓人傷痕累累地離開。」（受訪者提供相片）
+
+做過球員，也教過班，他認為一個理想的運動教育，應以球員為中心，要滿足球員的需求及長期發展，也應重視球員及教練的關係。但回想那段成長的經歷，他卻覺得以往的教練沒有實踐這份精神，也不曾聆聽球員的聲音。「每一刻就是思考怎樣逃避犯錯，教練一望著你就害怕，教練一走過你就很害怕，每一刻都是害怕的。」
+
+這兩年在蘇格蘭讀書，他看見當地教練會設計很多遊戲，讓球員在訓練時更容易地接受，享受得更多，因為當地教練告訴他：「作為一個運動員，享受是第一位，即是做任何運動，或者做任何事情，只要不享受，每一刻都是捱著、都是頂著、都很辛苦的，其實這並不符合長期發展。」對他來說：「籃球本應幫助人成長，而不是讓人傷痕累累地離開。」
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260908135949im_/https://thecollectivehk.com/wp-content/uploads/2026/08/P1028370-1024x683.jpeg?w=800&quality=75"></div>
+
+陳學宇質疑球隊教練掌握相當大的權力，但目前制度下，猶如無人監督。
+
+今年六月初，網上流傳的片段揭發，籃球教練翁金驊曾在漢華中學當眾掌摑學生，廿秒內至少連環摑八次。翁金驊其後在社交媒體發帖文向被摑學生道歉，指無論學生犯了任何規則或過失，亦不應以此方式責罰，又表示會「深刻反省，絕不會蹈覆轍」。警方其後以涉嫌普通襲擊拘捕翁金驊，他的道歉帖文亦消失。記者就陳學宇的經歷透過社交媒體向翁查詢，暫未獲回覆。
+
+直至七月底警方稱未有足夠證據對任何人作檢控。曾聘用翁金驊多年的桂華山中學回覆指，對結果無看法，校方會繼續按校本需要及根據教育局指引，招聘合適人士擔任導師或教練。前立法會議員江玉歡質疑，為何立法會內的教育、社福等業界代表，竟然沒有人站出來，為學生及運動員說幾句公道話？
+
+<div align="center"><img src="http://web.archive.org/web/20260908135949im_/https://thecollectivehk.com/wp-content/uploads/2026/07/IMG_8613-2-1024x1024.jpg"></div><p align="center"><em>翁金驊涉嫌體罰漢華中學學生的片段曝光後，他一度在社交媒體公開向片段中學生致歉。（網上片段截圖）</em></p>
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260908135949im_/https:/thecollectivehk.com/wp-content/uploads/2023/08/Payme.png?w=800&quality=75"></div>
+
+標籤：翁金驊、陳學宇、體罰
+
+
+---
 ### 影像紀錄｜大城誌｜翁金驊不被控　前桂華山籃球隊長剖白被體罰經歷　質疑權力冇王管
 
 *2026-08-09 00:30*
@@ -1384,45 +1490,13 @@ Next Save Lily 事件｜父母為男嬰 Danny 申人身保護令 料九月底裁
 
 
 ---
-### 宏福苑聽證會｜專家報告展示　殉職消防員何偉豪「黃金戰衣」受嚴重火損
+### Robot Challenge Screen
 
-*2026-08-07 01:30*
+*2026-08-06 17:33*
 
-宏福苑火災後政府及獨立委員會各自委聘專家調查，當局周四晚（6日）上載兩份專家報告。消防員何偉豪在火災中殉職，政府成立的跨部門調查專組報告展示多張何當日身穿的衣物及裝備相片，指何可能曾長時間接觸高溫或燃燒中的物件，導致其俗稱「黃金戰衣」的防護衣、防火頭套及頭盔均遭受嚴重火損。
+Checking the site connection security
 
-身上有大面積燒傷 報告指，驗屍報告顯示何偉豪身上有大面積燒傷、氣道及肺部發現煙灰沉積物，顯示何偉豪生前曾有一段時間，在未有配戴呼吸器的情況下，暴露於火焰及濃煙中。
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/IMG_9246-904x1024.jpeg"></div><p align="center"><em>Image 1</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/IMG_9247-887x1024.jpeg"></div><p align="center"><em>Image 2</em></p>
-
-「黃金戰衣」燒焦
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/IMG_9240-1024x683.jpeg"></div><p align="center"><em>Image 3</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/IMG_9243-2-678x1024.jpeg"></div><p align="center"><em>Image 4</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/IMG_9236-2-684x1024.jpeg"></div><p align="center"><em>Image 5</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/IMG_9239-2-680x1024.jpeg"></div><p align="center"><em>Image 6</em></p>
-
-報告指出，在宏泰閣 31 樓的窗邊、大堂，分別發現何的左手手套及手鎚、呼吸器、斧頭、氣體探測器。他的消防靴，在宏泰閣地下被發現，從相片所見，靴身有融掉的跡象。此外，從報告的相片可見，何偉豪的「黃金戰衣」，左手的手臂位置嚴重損毀，防火褲的左邊褲腳受損，有燒焦的㾗跡。翻查資料，「黃金戰衣」能抵禦攝氏1093度火燃燒 8 秒。
-
-168 名死者 女性長者佔 42%
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/IMG_9248-826x1024.jpeg"></div><p align="center"><em>Image 7</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/IMG_9233-1024x593.jpeg"></div><p align="center"><em>Image 8</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/IMG_9234-1024x593.jpeg"></div><p align="center"><em>Image 9</em></p>
-
-此外，報告也詳細列出 168 名死者的年齡、性別的分佈，168 名死者當中，近 68% （114人）是 64 歲以上，當中 71 人是女性、43 人是男性。六名死者年齡在 14 歲以下，全部是女性，15 至 24 歲的死者有兩人，全是女性。79 名傷者當中，25 人是吸入性損傷、22 人呼吸困難、3 人燒傷、2人熱衰竭等。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcaptcha.mysitearea.com%2Floader.svg&q=75"></div><p align="center"><em>Image 1: CDN icon</em></p>
 
 
 ---
@@ -1502,29 +1576,39 @@ _被指滲水的新雨裝究竟由哪些機構生產或製造？食環署及研�
 
 
 ---
-### 翁金驊體罰｜警不起訴後　執教中學：無任何看法　繼續按校本需要聘合適人士
+### 蘋果停刊｜審查逾五年　財政司指示終止調查
 
-*2026-08-06 14:14｜集誌社記者*
+*2026-08-05 21:58｜更新：2026-08-06 09:08｜集誌社記者*
 
-香港籃球總會副會長、前港隊代表翁金驊，六月初被指在其執教的漢華中學強迫學生自摑，涉「普通襲擊」被捕。警方上月底表示，經深入調查後，未有足夠證據對任何人作檢控。昨（5日）由翁執教的中華基督教會桂華山中學回覆查詢指對結果無任何看法；就翁的教職，校方指會繼續按校本需要及根據教育局要求、指引，招聘合適人士擔任導師或教練。 至於另外一間由翁金驊執教，既為其母校的漢華中學暫未回覆。
+2021年 6 月，警方國安處拘捕五名前《蘋果》高層，凍結三間蘋果相關公司財產，之後《蘋果》停刊；同年 7 月，財政司司長陳茂波引用《公司條例》，委任資深會計師陳錦榮為審查員，調查壹傳媒的事務。審查逾五年， 當局今公布 已無需要繼續調查壹傳媒，已指示審查員終止調查。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260806181331im_/https:/thecollectivehk.com/wp-content/uploads/2026/07/IMG_8610-2.jpg?w=800&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260806063753im_/https:/thecollectivehk.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-23-at-13.38.10-5.jpeg?w=800&quality=75"></div>
 
-翁金驊被捕後獲批保釋候查，事發逾月後，警方上月 30 日回覆表示，經深入調查後，未有足夠證據對任何人作檢控。《集誌社》曾向兩間翁所任教的學校，漢華中學和中華基督教會桂華山中學查詢其職務狀況。昨（5日）中華基督教會桂華山中學回覆查詢指，對結果無任何看法；就其教職，校方指會繼續按校本需要及根據教育局要求、指引，招聘合適人士擔任導師或教練。
+當局在 2021 年委任審查員調查壹傳媒事務，審查逾五年，今公布終止調查。（資料相片）
 
-今年 6 月 1 日，有網民於 threads 發布一段影片，翁金驊於漢華中學學校操場，當眾執起學生手腕「自摑」，起初五巴較細力，但隨後即大力掌摑三巴，該學生其後再摑自己一巴；旁邊有 20 名學生、兩名助教目擊體罰過程。影片曝光一周後，翁金驊於 6 月 8 日被警方以涉嫌「普通襲擊」拘捕，獲准保釋候查。
+當局在 2021 年引用條例調查壹傳媒，是自 1999 年以來，財政司司再次引用條例委任審查員，調查本港企業。調查事項包括壹傳媒事務曾否不公平地損害成員利益、意圖欺詐公司債權人；高層有否按其個人利益處理公司事務，而招致公眾股東損失；管治是否健康等等。 陳錦榮原須在六個月內向財政司司長提交調查報告，但其任期之後一直被延長。
 
-影片引起關注，由翁執教的漢華中學和中華基督教會桂華山中學亦回覆傳媒指，已暫停其職務，翁金驊母校漢華中學另確認，有關影片為 2023 至 2024 學年，而非今年發生。
+事隔五年多，政府今日宣布，財政司司長根據《公司條例》第 845 條，指示審查員終止調查壹傳媒的事務，審查員任期已於 7 月 27 日屆滿。政府發言人指，財政司司長留意到壹傳媒已於 2021 年 12 月 15 日被法院頒令清盤、正在進行中，公司上市地位已被取消，壹傳媒前高層已被裁定危害國安罪名成立處以監禁，以及三間公司已從公司登記冊被剔除。財政司司長認為已沒有需要繼續對壹傳媒的事務進行調查，因此指示審查員終止有關調查。
 
-翁亦在個人 Facebook 一度發文稱「對於影片中的學生，我深表歉意。無論學生犯了任何規則或過失，或基於任何情況，本人都不應以此方式責罰同學，明白事件為他帶來不適或傷害，本人謹此衷心致歉。」其後翁將有關帖文下架，並禁止其他用戶在其個人 Facebook 以及他創辦的籃球學校 「Shooter Basketball Club」留言，至今亦未見有任何更新。
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260806063753im_/https:/thecollectivehk.com/wp-content/uploads/2026/06/DJI_20260620164652_0370_D_2.jpeg?w=800&quality=75"></div>
 
-翁金驊除為香港籃球名宿，亦身兼公職。其中包括中西區分區委員會（堅尼地城及石塘咀）委員，以及西環區關愛隊。翻查資料，事件發生至今，翁目前仍為上述兩個組織成員。
+當局指考慮到壹傳媒已正清盤、上市地位已被取消，前高層被裁定危害國安罪名成立處以監禁，以及三間公司已從公司登記冊被剔除，認為已沒有要需要繼續調查壹傳媒事務。
+
+陳茂波表示香港公司普遍恪守良好的公司管治標準，「壹傳媒的管治及財政問題，以及其高層管理人員利用公司進行不法行為純屬個別事件」，當局會確保香港持續奉行良好企業文化及公司管治標準，維持高質素、公平及有效的市場，致力維護香港國際金融和商業中心地位。
+
+《蘋果日報》在五年前的 6 月 23 日宣布在翌日發刊最後一份報章後停運。停刊五年後，創辦人黎智英及一眾《蘋果》高層「串謀勾結外國勢力」等罪成，黎被重判 20 年、前總編輯羅偉光、前執行總編輯林文宗、前英文版執行總編輯馮偉光被判囚 10 年；前主筆楊清奇被判囚 7 年 3 個月；前副社長陳沛敏被判囚 7 年；前社長張劍虹被判囚 6 年 9 個月。
+
+今年 3 月 24 日，港府命令列《蘋果日報》 3 間公司為「受禁組織」；又於 4 月申請充公黎智英逾 1.27 億元「罪行相關財產」，包括他名下銀行戶口及相關公司資產、其助手 Mark Simon 及兒子持有的公司股權，以及就欺詐案和勾結外國勢力案各付的 500 萬元保釋金、及欺詐案獲准退還的 200 萬元罰款。
+
+相關報道： 蘋果停刊五年｜壹傳媒大樓外 「沉冤待雪」墓碑被清走 工人架起金屬支架疑似築圍網 蘋果停刊五年｜香港新聞自由有何變化？ 排名倒退 記者遭滋擾恐嚇查稅 外媒遭國安公署約談
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260806181331im_/https:/thecollectivehk.com/wp-content/uploads/2023/08/Payme.png?w=800&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260806063753im_/https:/thecollectivehk.com/wp-content/uploads/2023/08/Payme.png?w=800&quality=75"></div>
+
+標籤：終止審查、蘋果停刊
 
 
 ---
@@ -1652,111 +1736,91 @@ Next Fun Coffee 騙局｜四招利誘墮騙局 苦主：老總話益我哋、賺
 
 
 ---
-### 聲援旺旺｜尖沙咀現「尊重生命」廣告　科大民主牆、拳館貼「拒虐動物、別讓悲劇重演」
+### Robot Challenge Screen
 
-*2026-08-04 16:14*
+*2026-08-05 07:57*
 
-廣東省揭陽市未成年男童虐殺流浪狗「旺旺」案，掀起關注動保聲音。事隔近一個月，香港民間繼續有自發聲援事件的聲音。銅鑼灣一家拳館早前掛橫額後，有警察三度上門，後被管理處要求移除；拳館近日在室內掛上新的橫額，負責人表示「如果呢件咁殘忍嘅事咁隨便就完結咗，恐怕同樣嘅事好快會再發生」，希望在有限空間資源下，推動同提倡生命教育。
+Checking the site connection security
 
-在尖沙咀近加拿芬道的戶外廣告屏幕，日前起播放動物剪影、「每個生命都是值得尊重和善待的」、「Every life deserves respect and kindness」內容。香港科技大學的民主牆，亦獲准張貼出有關「旺旺事件」的英文海報，海報大字寫上「拒絕虐待動物」，解釋旺旺事件始末和重點，提到被虐殺的旺旺不應成為「又一個被遺忘的名字」。
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DVS01111-1024x683.jpeg"></div><p align="center"><em>Image 1</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DVS01196-1024x683.jpeg"></div><p align="center"><em>Image 2</em></p>
-
-至於銅鑼灣一家拳館，上月底在單位外牆張貼聲援內地揭陽旺旺事件橫額， 其後有警方三度上門後 ，被管理處要求移除橫額。拳館負責人梁伯瑜後來收起橫額裁剪，重新張貼在拳館內向街外展示；拳館日前再在室內換上四幅新的橫額，部分內容與早前橫額相似，分別寫有「請關注廣東揭陽旺旺事件，別再讓悲劇重演」、「無法反抗 不代表可以被傷害」、「可以不愛 但不要傷害」、「沉默 不代表没有痛苦」、「未成年 不代表虐待可以被輕輕帶過」、「別讓生命 淪為發洩及取樂的玩具」。
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DVS00866-1024x683.jpeg"></div><p align="center"><em>Image 3</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DVS00891-1024x683.jpeg"></div><p align="center"><em>Image 4</em></p>
-
-梁伯瑜表示，作為熱愛動物的人，「呢件事發生真係好介懷同埋好難忘記到」，而懸掛橫額出發點是希望大眾尊重生命，強調並非要求所有人如他一樣喜歡，但至少不要傷害。他又說，「如果呢件咁殘忍嘅事咁隨便就完結咗，恐怕同樣嘅事好快會再發生，所以想喺有限嘅空間資源情況下，推動同提倡生命教育，希望可以感染到其他人，所以呢張 banner我會一直掛住。」
-
-另外兩幅新的橫額則展示旺旺的圖像，另外寫有，「她不是流浪狗，她是媽媽。她叫旺旺」，「為了保護孩子，她勇敢地站在最前面，卻換來了最殘忍的結局」、「旺旺，謝謝你用愛守護孩子，願你在另一個世界不再受傷」。
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DVS00984-1024x683.jpeg"></div><p align="center"><em>Image 5</em></p>
-
-本地動保組織 Suppaw 早前眾籌擬買下電車作全車廣告，之後獲電車公司告知旺旺圖像未能通過審核；Suppaw 其後宣布改以客貨車，將旺旺故事帶到更多人眼前，但在原定「旺旺遊車河」首日，組織指因「突發技術故障需要延後」。
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DVS00947-1024x683.jpeg"></div><p align="center"><em>Image 6</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DVS00952-1024x683.jpeg"></div><p align="center"><em>Image 7</em></p>
-
-相關報道： 揭陽虐殺旺旺案｜拳館外牆掛橫額聲援 警三度上門後管理處要求拆除 負責人：製新橫額會修飾字眼
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcaptcha.mysitearea.com%2Floader.svg&q=75"></div><p align="center"><em>Image 1: CDN icon</em></p>
 
 
 ---
 ### 華富邨重建｜58 年銀都冰室結業後　招牌已拆　街坊懷念「心靈避風港」
 
-*2026-08-05 12:13｜更新：2026-08-05 12:17｜集誌社記者*
+*2026-08-05 12:13*
 
-華富邨預計 2031 年前清空，不少邨內老店近年陸續結業。其中華安樓及華樂樓最先將於明年七月底前清空，華安樓受影響的 23 個商戶，只餘約三分一仍在經營，有多少會遷到新屋邨屬未知之數。而座落華光樓 58 年的銀都冰室，上月底亦悄然宣布光榮結業，招牌昨日（4日）拆走。 有相熟顧客坦言不捨，指與老闆及員工已成朋友，但「做人嘅嘢係有聚有散㗎喇，咁我哋都算好啦，聚咗咁多年」。有邨民得知銀都結業，心情難受、晚上失眠，不捨這裏的 comfort food，懷念這個在自己情緒不穩時，能感到安全、安穩的地方。
+華富邨預計 2031 年前清空，不少邨內老店近年陸續結業。其中華安樓及華樂樓最先將於明年七月底前清空，華安樓受影響的 23 個商戶，只餘約三分一仍在經營，有多少會遷到新屋邨屬未知之數。而座落華光樓 58 年的銀都冰室，上月底亦悄然宣布光榮結業，招牌昨日（4日）拆走。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260805181336im_/https:/thecollectivehk.com/wp-content/uploads/2026/08/20260804SilverCafe-01.jpeg?w=800&quality=75"></div>
+有相熟顧客坦言不捨，指與老闆及員工已成朋友，但「做人嘅嘢係有聚有散㗎喇，咁我哋都算好啦，聚咗咁多年」。有邨民得知銀都結業，心情難受、晚上失眠，不捨這裏的 comfort food，懷念這個在自己情緒不穩時，能感到安全、安穩的地方。
 
-擁有 58 年歷史的銀都冰室，日前於店舖張貼「光榮結業」告示。店舖近日陸續執拾、清空，門口的招牌及雲石板已遭拆除。
+_擁有 58 年歷史的銀都冰室，日前於店舖張貼「光榮結業」告示。店舖近日陸續執拾、清空，門口的招牌及雲石板已遭拆除。_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260804SilverCafe-01-1024x683.jpeg"></div><p align="center"><em>Image 1</em></p>
 
 擁有 58 年歷史的銀都冰室，日前於店舖張貼「光榮結業」告示，指 58 年風雨同路，感激多年厚愛，對未能提早道別，萬分抱歉，萬般不捨。店舖近日陸續執拾、清空，門口的招牌及雲石板已遭拆除。連日來，不少熟客及街坊經過店舖，與老闆娘及一眾員工寒喧道別、合照留念。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260805181336im_/https:/thecollectivehk.com/wp-content/uploads/2026/08/20260803SilverCafe-05.jpeg?w=800&quality=75"></div>
+_不少熟客及街坊經過店舖，與老闆娘及一眾員工寒喧道別。_
 
-不少熟客及街坊經過店舖，與老闆娘及一眾員工寒喧道別。
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260803SilverCafe-05-1024x683.jpeg"></div><p align="center"><em>Image 2</em></p>
+
+八旬初代居民：係朋友、唔係人客
 
 現年 80 歲的馮婆婆，甫看見老闆即熱情地打招呼、談笑。馮婆婆自華富邨落成便入伙，一住便是近 60 年。看着銀都冰室由第一代的阮氏夫婦，傳到第二代的女兒打理，如今光榮結業，「我梗係唔捨得啦，我落嚟鬼咁開心哈哈哈，幾十年睇住佢大、睇住佢讀書、睇住佢結婚。」
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260805181336im_/https:/thecollectivehk.com/wp-content/uploads/2026/08/20260803SilverCafe-01.jpeg?w=800&quality=75"></div>
+見伙記較忙 會幫忙執拾
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260803SilverCafe-01-1024x683.jpeg"></div><p align="center"><em>Image 3</em></p>
 
 以往偶爾光顧，至近年退休後，幾乎每天早上都來「開餐」，與一眾伙記和老闆變得熟絡，每朝看看報紙雜誌、用用手機，傾吓偈，笑一輪就走，「食到大家好似好朋友咁，入去又嘻嘻哈哈，總之係 friend 嗰隻，唔係人客嗰隻」。有時見伙記較忙，她用餐完畢後就主動幫忙執拾碗碟、抹抹枱，「咁有人嚟咪有枱坐囉」；員工用膳時，她也不介意同坐，對方知她不挑食，還慷慨贈她員工的伙食和淨餸。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260805181336im_/https:/thecollectivehk.com/wp-content/uploads/2026/08/20260804SilverCafe-07.jpeg?w=800&quality=75"></div>
+「做人嘅嘢係有聚有散」
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260804SilverCafe-07-1024x683.jpeg"></div><p align="center"><em>Image 4</em></p>
 
 面對離別，馮婆婆說最不捨是這份友情，但她也明白，老闆有休息的一天，重建也是無法停止的巨輪，「自己畀自己唔好咁傷心，做人嘅嘢係有聚有散㗎喇，咁我哋都算好啦，聚咗咁多年」。
 
 馮婆婆的單位向海，她坦言喜歡這個家，「如果唔好我又唔住咁耐啦，我搬入嚟住到佢拆啦」，「不過我個人睇得好化嘅，既然係咁，唔通你𨂽地？人哋個政策要咁做吖嘛，啲樓係唔係好穩陣吖嘛」。馮婆婆的單位預計 2030 年後才遷出，她笑言自己年紀這麼大，「到時先算啦⋯（回遷屋邨）起極都係咁，你起好我都唔知睇唔睇到」。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260805181336im_/https:/thecollectivehk.com/wp-content/uploads/2026/08/000023950032.jpeg?w=800&quality=75"></div>
+_26 歲的阿程自出生起已居於華富邨，他自言很喜歡茶餐廳和冰室。阿程說，茶餐廳有很多他的「comfort food」。（受訪者阿程提供）_
 
-26 歲的阿程自出生起已居於華富邨，他自言很喜歡茶餐廳和冰室。阿程說，茶餐廳有很多他的「comfort food」。（受訪者阿程提供）
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/000023950032-722x1024.jpeg"></div><p align="center"><em>Image 5</em></p>
+
+華富邨長大青年：失去了一個習慣
 
 26 歲的阿程自出生起已居於華富邨，他自言很喜歡茶餐廳和冰室，不時光顧邨內的華富冰室和銀都冰室。8 月 1 日凌晨得知銀都結業，他心情難受、晚上亦失眠，坦言失去了一個令自己安穩的地方。這裡滿載阿程的回憶，像是十多年前開始，他不時與一個巴士司機朋友在此吃飯，但對方現已離世；去年他也帶過日本朋友到店，朋友驚嘆這種老店竟有不同年齡層的人光顧，亦大讚店內的紅豆冰，可惜未能再訪，銀都已結業。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260805181336im_/https:/thecollectivehk.com/wp-content/uploads/2026/08/aviphot200-pearlii-1187_48Bit_g2p0011.jpeg?w=800&quality=75"></div>
+_ （受訪者阿程提供） _
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260805181336im_/https:/thecollectivehk.com/wp-content/uploads/2026/08/IMG_4713-2.jpeg?w=800&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260805181336im_/https:/thecollectivehk.com/wp-content/uploads/2026/08/IMG_4714-2.jpeg?w=800&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260805181336im_/https:/thecollectivehk.com/wp-content/uploads/2026/08/IMG_4721-2.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/aviphot200-pearlii-1187_48Bit_g2p0011-1024x682.jpeg"></div><p align="center"><em>Image 6</em></p>
 
 阿程說，茶餐廳有很多他的「comfort food」，像是多士、奶茶，而冰室內，由進店後選座位、到侍應遞上茶水、他再選餐，通通都是他情緒不穩時，讓他感到安全、安穩的地方，「佢哋可以用某一種方式令到你覺得被 take care」。他尤喜歡坐在銀都冰室窗邊，不被催趕，望着對面華富商場的平台和藍天，「咁樣望住呢個情景已經好幸福」。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260805181336im_/https:/thecollectivehk.com/wp-content/uploads/2026/08/20260803SilverCafe-20.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/IMG_4713-2-1024x768.jpeg"></div><p align="center"><em>Image 7</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/IMG_4714-2-1024x768.jpeg"></div><p align="center"><em>Image 8</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/IMG_4721-2-1024x576.jpeg"></div><p align="center"><em>Image 9</em></p>
 
 失去銀都冰室，阿程說是失去了一種習慣、一個最後基地，「當佢哋（傳統冰室）逐一消失嘅時候，我仲可以去邊度？⋯我真係唔知我可以去邊」。隨華富重建，老店陸續離場是可預見的事，阿程形容是一種很無奈的接受，「唔通我真係話唔捨得呢個地方就會唔拆咩？唔會㗎嘛」。但他覺得，人是自由的，既然不想忘記，「你有你嘅方法，你可以選擇記住佢。」
 
-至於第一期重建分兩部分，第 1a 期的華安樓及華樂樓，住戶今個月揀樓，料 10 至 11 月開始入伙華景街單位，明年 7 月底前全部要遷走。第 1b 期的華昌、華泰、華建樓，接收屋邨華樂徑及華富北邨則預計分別 2028 及 2030 年入伙，目標 2031 年 3 月清空。
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260803SilverCafe-20-1024x683.jpeg"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260805181336im_/https:/thecollectivehk.com/wp-content/uploads/2026/08/20260804SilverCafe-23.jpeg?w=800&quality=75"></div>
+華安樓商戶僅約三分一仍經營
+
+至於第一期重建分兩部分，第 1a 期的華安樓及華樂樓，住戶今個月揀樓，料 10 至 11 月開始入伙華景街單位，明年 7 月底前全部要遷走。第 1b 期的華昌、華泰、華建樓，接收屋邨華樂徑及華富北邨則預計分別 2028 及 2030 年入伙，目標 2031 年 3 月清空。
 
 作為首批受影響樓宇，華安樓的地舖大部分已落閘結業，只餘約三分一仍在經營，包括「麗華髮廊」、「華昌士多」、「金冠零食」、「百達洗衣」、「鑑記車仔麵」，均是有多年歷史的老店，料暫繼續經營至須遷出為止。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260805181336im_/https:/thecollectivehk.com/wp-content/uploads/2026/08/20260804SilverCafe-27.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260804SilverCafe-23-1024x683.jpeg"></div><p align="center"><em>Image 11</em></p>
 
 至於會否遷到新的接收屋邨繼續經營，部分店舖稱仍在考慮。金冠零食員工表示，如房署能安排舖位，應希望繼續經營；華昌士多的七旬老闆陳先生，則憂日後要遷入商場，租金昂貴、人流減少，生意難做，料有逾 40 年歷史的士多隨華安樓拆卸結束，「退休，唔做喇」。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260805181336im_/https:/thecollectivehk.com/wp-content/uploads/2026/08/20260804SilverCafe-28.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260804SilverCafe-27-1024x683.jpeg"></div><p align="center"><em>Image 12</em></p>
 
----
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260804SilverCafe-28-1024x683.jpeg"></div><p align="center"><em>Image 13</em></p>
 
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260805181336im_/https:/thecollectivehk.com/wp-content/uploads/2023/08/Payme.png?w=800&quality=75"></div>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png"></div><p align="center"><em>Image 14</em></p>
 
 
 ---
@@ -1836,13 +1900,13 @@ Search
 
 此外，值得留意是，酒樓的二樓有大螢幕，不過，酒樓一樓的電視螢幕，約 70 吋，，就明顯相對較細。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/20261027-YIK_3455-1-e1793105055762-500x263.jpeg?v=1793105064"></div><p align="center"><em>Image 3</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-07-1-e1798014206535-500x263.jpeg?v=1798014211"></div><p align="center"><em>Image 3</em></p>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261212WorkPlaceBullying-1-1-e1797951441115-500x263.jpeg?v=1797951447"></div><p align="center"><em>Image 4</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20250422-YIK_7736-e1798009555195-500x263.jpeg?v=1798009566"></div><p align="center"><em>Image 4</em></p>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/47cover-500x263.png"></div><p align="center"><em>Image 5</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/COVER-1-500x263.jpeg"></div><p align="center"><em>Image 5</em></p>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261222-YIK_0370-e1797921141711-500x263.jpeg"></div><p align="center"><em>Image 6</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/20261027-YIK_3455-1-e1793105055762-500x263.jpeg?v=1793105064"></div><p align="center"><em>Image 6</em></p>
 
 Prev Previous 酷熱天氣｜酷熱天氣警告生效 天文台：評估傍晚至周二早上或發一號戒備信號
 
@@ -1880,17 +1944,25 @@ Search
 
 721 元朗襲擊事件七年，下午三、四時起，港鐵元朗站、地下通道有多名疑似便衣警員駐守。多名市民到元朗站、以不同形式紀念 721，有男士穿著「香港」「未完・待續」黑衣、「Uncovering the Truth」黑色上衣，有市民袋上白色滿天星紀念當日傷者；市民趙女士批評警員，指「冇 2019 嘅 721，就唔會有今日」，又展示七年前兩名軍裝警在出口掉頭走的相片；23 條被捕者之一李盈姿，攜同西瓜和懷疑是當日施襲者相片到場被截查，被搜出「搜乜撚嘢」文件夾；女長毛雷玉蓮則在身上貼上皺紋膠紙，指「721 嘅重傷令我依家立即重傷」。多人被警方截查後放行。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/20261027-YIK_3455-1-e1793105055762-500x263.jpeg?v=1793105064"></div><p align="center"><em>Image 5</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-07-1-e1798014206535-500x263.jpeg?v=1798014211"></div><p align="center"><em>Image 5</em></p>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261212WorkPlaceBullying-1-1-e1797951441115-500x263.jpeg?v=1797951447"></div><p align="center"><em>Image 6</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20250422-YIK_7736-e1798009555195-500x263.jpeg?v=1798009566"></div><p align="center"><em>Image 6</em></p>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/47cover-500x263.png"></div><p align="center"><em>Image 7</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/COVER-1-500x263.jpeg"></div><p align="center"><em>Image 7</em></p>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261222-YIK_0370-e1797921141711-500x263.jpeg"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/20261027-YIK_3455-1-e1793105055762-500x263.jpeg?v=1793105064"></div><p align="center"><em>Image 8</em></p>
 
 Prev Previous 47人案｜11 名被告申上訴至終審法院許可 上訴庭 8.10 頒決定
 
 Next 華富邨重建｜58 年銀都冰室結業後 招牌已拆 街坊懷念「心靈避風港」 Next
+
+深入瞭解
+
+香港旅遊指南
+
+香港新聞訂閱
+
+台灣選舉分析
 
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg"></div><p align="center"><em>Image 9</em></p>
 
@@ -2520,25 +2592,17 @@ ARR 晚上發聲明及致歉，指基於安全考量， CHIIKAWA ARTIVERSE 的�
 
 ARR 指為保障持票人權益，將提供特別退款安排，持票人可選擇全額退款取消參觀，或選擇退回體驗價值 130 元、獲進入拍照區並坐上木馬拍照，亦可獲木馬紀念卡，作為額外補償。根據網上售票平台，活動原設三類門票，其中 550 元套票包括價值 130 元的「木馬座席券」、參觀展覽的一般門票、紀念卡等；其餘 420 元的套票及一般門票，只包括觀賞旋轉木馬。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/20261027-YIK_3455-1-e1793105055762-500x263.jpeg?v=1793105064"></div><p align="center"><em>Image 7</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-07-1-e1798014206535-500x263.jpeg?v=1798014211"></div><p align="center"><em>Image 7</em></p>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261212WorkPlaceBullying-1-1-e1797951441115-500x263.jpeg?v=1797951447"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20250422-YIK_7736-e1798009555195-500x263.jpeg?v=1798009566"></div><p align="center"><em>Image 8</em></p>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/47cover-500x263.png"></div><p align="center"><em>Image 9</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/COVER-1-500x263.jpeg"></div><p align="center"><em>Image 9</em></p>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261222-YIK_0370-e1797921141711-500x263.jpeg"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/20261027-YIK_3455-1-e1793105055762-500x263.jpeg?v=1793105064"></div><p align="center"><em>Image 10</em></p>
 
 Prev Previous 林榮基告別禮｜「書枱不屈膝」 家屬代領總統褒揚令 骨灰葬台灣北海岸 「像在香港一樣看海」
 
 Next 彩虹邨重建｜漫畫世界 最後分店結業 笑對起跌 清貨答謝 「任何嘢都會有終結一日」Next
-
-深入瞭解
-
-香港旅遊指南
-
-香港新聞訂閱
-
-台灣選舉分析
 
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg"></div><p align="center"><em>Image 11</em></p>
 
@@ -2551,6 +2615,102 @@ Next 彩虹邨重建｜漫畫世界 最後分店結業 笑對起跌 清貨答謝
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png"></div><p align="center"><em>Image 6</em></p>
+
+
+---
+### 彩虹邨重建｜漫畫世界　最後分店結業　笑對起跌　清貨答謝　「任何嘢都會有終結一日」
+
+*2026-08-01 00:41*
+
+逾 60 年歷史的彩虹邨，最快 2028 年開始第一期清拆，邨內小店的命運也進入倒數。其中開業超過 30 年、在彩虹邨金碧樓屹立 19 年的「漫畫世界」，今日（31 日）結業，老闆將繼續執拾至 8 月底租約期滿。店內逾七萬多本漫畫和小說，不少已找到新的歸宿，書櫃亦將轉贈有心人。要與多年客人、街坊好友道別，張生張太坦言有不捨，但也平常心面對，笑言已經歷過漫畫行業的最高與最低，「任何嘢都係會有終結嘅一日」。
+
+_張生張太說自重建公布後，已陸續清貨，見進度差不多，數個月前決定 7 月 31 日結業。_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/20260731ChoiHungComicsStore-39-1024x683.jpeg"></div><p align="center"><em>Image 1</em></p>
+
+已消化情緒
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/20260731ChoiHungComicsStore-22-1024x683.jpeg"></div><p align="center"><em>Image 2</em></p>
+
+自「漫畫世界」結業消息一出，連日來不少人慕名而來尋寶、懷緬。最後一天，店內書櫃大部分已清空，部分書本貼上「$10本 買4送1」、「任揀 $100 套」等字眼，部分則已預留給會員。有家長特意帶同子女來懷緬、亦有人拖篋來掃貨。
+
+張生張太說自重建公布後，已陸續清貨，見進度差不多，數個月前決定 7 月 31 日結業。店舖連日清貨減價，7 月初消息在網上傳開後，吸引不少市民光顧，一度擠得狹窄的走道水泄不通。
+
+贈書予熟客：等佢睇耐啲
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/20260731ChoiHungComicsStore-49-1024x683.jpeg"></div><p align="center"><em>Image 3</em></p>
+
+笑言自 2007 年落戶彩虹邨時已屢傳要重建，至經營 19 年後結束，張生說已消化了情緒，「冇乜特別唔捨得，已經諗咗好耐」。張太指不少熟客感可惜，抱怨「你咁早就走」，但她說隨租書讀者大減、出版社結業致出書量跌，實在難以經營下去，「我哋堅持多兩年都係盞蝕」，只能提早離場。
+
+最後階段，店內多套熱門的初版漫畫早被帶走，餘下的書本也半賣半送給熟客，張生張太說是僅餘可為客人做的事：「佢同我租咗幾十年書，冇得再去其他地方，呢啲係我可以為佢哋做嘅最後一樣嘢」，望如「儲糧」般，讓客人「可以睇多少少時間」。送不完的，只好送去廢紙回收。
+
+_店面接近 700 呎，有多個高至天花的書櫃，張太說，現已很難有這麼大的空間讓漫畫店藏書，「唔淨係至 hit 嘅漫畫，其他嗰啲唔 hit 但好睇嘅我哋都有」。_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/20260731ChoiHungComicsStore-42-1024x683.jpeg"></div><p align="center"><em>Image 4</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/G-20260731ChoiHungComicsStore-04-1024x683.jpeg"></div><p align="center"><em>Image 5</em></p>
+
+_漫畫世界書架間通道及書架上，張生張太特意放置不少紙箱，讓貓咪藏匿。_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/I-20260731ChoiHungComicsStore-50-1024x683.jpeg"></div><p align="center"><em>Image 6</em></p>
+
+_張太怕養在店裡貓咪鑽進牆身的孔洞爬走，用舊書填滿孔洞。_
+
+「任何嘢都有終結一日」
+
+自 1992 年創業，曾開設約 10 間分店，最高峰同時有六、七間，多年以來全年無休，早上入貨、12 點至 8 點看舖，至現時最後一間分店也告一段落，「漫畫世界」也完美落幕。回望 30 多年在租書界打拼，張生笑了笑：「我經歷過佢最高同最低嘅時期囉，佢最高峰 90 年代嗰個時代我又經歷過，而家最兜踎嘅時候我哋都經歷過⋯高高低低我哋已經慣咗。」
+
+夫婦說，對於結業抱平常心、順其自然，「成日問有冇唔捨得，唔捨得有，但我哋都可以好快適應。做人就係咁㗎啦，任何嘢都係會有終結嘅一日，我哋要知道呢啲。」
+
+「熄燈」後 有限度營業至 8.31租約完結
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/20260731ChoiHungComicsStore-28-1024x683.jpeg"></div><p align="center"><em>Image 7</em></p>
+
+今日「熄燈」後，書店將有限度營業至 8 月 31 日租約完結，張生張太會繼續執拾、處理客人留書，亦會陸續將書櫃轉贈有心人。店舖結束後，兩人打算好好休息，也不會再涉足這行，「老喇，仲搞？」，張太笑說。至於有何打算，張生笑言：「處理好晒先至諗，到時大把時間諗。」
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/20260731ChoiHungComicsStore-34-683x1024.jpeg"></div><p align="center"><em>Image 8</em></p>
+
+_店內大部分書櫃由黃大仙店搬到彩虹邨，少部分書櫃及地上的路軌則由張先生親手製造，現時書櫃已找到新主人。_
+
+父親帶女兒到場懷緬
+
+梁先生今帶同女兒到店，在書架前拍照，又買下整套年輕時未追看完的《足球戰將》。兒時曾租漫畫，他望帶女兒「緬懷吓細個嘅時光」，嘆這種老店買少見少，日後只能以相片回憶。來自比利時、現於香港工作的 Isaac，則特意以一身《海賊王》主角路飛的裝扮到場，與張生張太拍照留念。他以行李箱帶走多本漫畫，指近日從社交媒體得悉店舖結業，不想剩下的書變廢紙。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/Q-20260731ChoiHungComicsStore-58-1024x683.jpeg"></div><p align="center"><em>Image 9</em></p>
+
+_來自比利時、現於香港工作的 Isaac，則特意以一身《海賊王》主角路飛的裝扮到場，與張生張太拍照留念。_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/20260731ChoiHungComicsStore-18-1024x683.jpeg"></div><p align="center"><em>Image 10</em></p>
+
+_梁先生今帶同女兒到店，購買一整套《足球戰將》，笑言要留給囡囡做嫁妝。_
+
+90 後嘆漫畫出租店買少見少
+
+居於元朗的 90 後 JT，去年開始成為「漫畫世界」會員，他說自小已隨家人租書，媽媽租小說、哥哥租漫畫，像是《龍珠》、《犬夜叉》等，特別喜歡揭實體書、追看下一期的感覺，「用電話睇冇 feel」，亦喜歡漫畫店的環境，「喺度望吓都好開心」。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/20260731ChoiHungComicsStore-35-1024x683.jpeg"></div><p align="center"><em>Image 11</em></p>
+
+_JT，去年開始成為「漫畫世界」會員，他說自小已隨家人租書，媽媽租小說、哥哥租漫畫，像是《龍珠》、《犬夜叉》等。_
+
+以往元朗有兩間老牌租漫畫店，近年已相繼結業、轉型，他嘆即使香港有其他漫畫店，大多也只賣不租、書種亦較少，現時只能「死死氣上網睇」。JT 今年 7 月初於網上分享「漫畫世界」結業清貨消息，意外獲廣傳，雖有感港人往往在結業時才關注，但也慶幸「可以畀鍾意啲書嘅人攞走」。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/20260731ChoiHungComicsStore-47-1024x683.jpeg"></div><p align="center"><em>Image 12</em></p>
+
+_居於啟德的王先生，過去一年多是店舖常客，兩個月前已預留全套六部《JoJo 的奇妙冒險》及《浪客行》漫畫等。_
+
+同為 90 後、居於啟德的王先生，過去一年多是店舖常客，兩個月前已預留全套六部《JoJo 的奇妙冒險》及《浪客行》漫畫等，今來領取。對於這類實體小店買少見少，他認為對漫畫行業很可惜，指這裡不止是賣書租書的地方，亦可容街坊打躉、翻看沒被包起的舊漫畫，盼能重設這類店舖；又嘆實體漫畫的手感及全圖的呈現，是網上版所不能取代。
+
+現年 30 多歲的阿希，兒時放學後愛與同學到「漫畫世界」當年順利邨的分店，又會輪流看同一本漫畫，養成繪畫的興趣。數年前他開始繪畫彩虹邨及香港不同小店的風景，將手稿贈予老闆，並印製明信片在店內寄賣。繪畫時收集街坊故事、感受當中的人情味，他坦言對彩虹邨重建感不捨，盼能留下更多風景。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/20260731ChoiHungComicsStore-19-1024x683.jpeg"></div><p align="center"><em>Image 13</em></p>
+
+_阿希數年前畫下「漫畫世界」的店面，並加入自己喜歡的角色，在店內寄賣。_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/A-20260731ChoiHungComicsStore-59-1024x683.jpeg"></div><p align="center"><em>Image 14</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/T-20260731ChoiHungComicsStore-66-1024x683.jpeg"></div><p align="center"><em>Image 15</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png"></div><p align="center"><em>Image 16</em></p>
 
 
 ---
@@ -3040,63 +3200,13 @@ _有工友反映食環署下令，下雨天要著整齊新雨裝工作，違者�
 
 
 ---
-### 消防年檢造假｜滅火筒爆炸傷人　揭承辦商冇檢查交假證書呃消防處　一人被捕
+### Robot Challenge Screen
 
-*2026-07-31 16:52*
+*2026-07-31 08:52*
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png"></div><p align="center"><em>Image 2</em></p>
+Checking the site connection security
 
-專業傳承 在地記錄
-
-Search
-
-* 聚焦一周 * 2026-07-31 * 4:52 pm * 集誌社記者
-
-分享：
-
-去年九月，大嶼山一間食肆內，一個滅火筒突然爆炸，傷及一名女子。爆開的滅火筒充滿鏽蝕，但在七個月前，才剛通過了年檢。消防處調查下，方發覺原來部門收到的消防裝置及設備證書是假的。負責的消防裝置承辦商，懷疑根本沒到過現場檢查。警方前日（29日）以製造虛假文書罪，拘捕一名 62 歲男子。
-
-九公升水劑滅火筒爆開
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/03/DVS09084-1024x683.jpeg"></div><p align="center"><em>Image 4</em></p>
-
-消防處及警方今日（31日） 就一個註冊消防裝置承辦商，涉及製造虛假文書罪見記者。
-
-消防處署理助理消防區長（消防工程合規）蔡列邦表示，在2025 年 9 月 7 日，消防處接報，在大嶼山一間食肆內，有一支九公升水劑滅火筒爆開，一名女士受傷。
-
-七個月前過年檢 樽身有鏽蝕
-
-消防調查發現，滅火筒樽身上有鏽蝕情況，在 2025 年 2 月，曾有註冊消防裝置承辦商，聲稱曾為該滅火筒年檢，及向食肆負責人及消防處，發出消防裝置及設備證書，聲稱滅火筒乎合消防處要求，狀況良好。消防調查後，發現該承辦商，懷疑未有到場進行檢查，有意圖發出虛假證書，事件轉介警方調查。
-
-警深水埗拘一男子
-
-深水埗警區督察呂澤鈞指，承辦商涉嫌提供偽造記錄，涉事者沒實際到食肆檢查。警方鎖定一名 62 歲本地男子，他是涉事的註冊消防裝置承辦商，警方周三（29日），在深水埗將他拘捕。他涉嫌干犯製造虛假文書罪。
-
-蔡列邦表示，會將個案交消防裝置承辦商紀律委員會跟進，委員會有權作出暫時停牌，或永久除牌。他表示，約有 30 萬張證書，有作實地巡查，或紙上審查，過往用紙本提查，七月開始，已要求用電子提交。
-
-消防指過往有對承辦商採取法律行動
-
-被問及有人受傷才發現有假證書，在抽查系統，日後會否要求提交相片等證明？消防表示，不排除日後要他們提交更多證明。他又指，一直有就承辦商發出的證書進行檢查，過往一年有對發出虛假證書的承辦商採取法律行動，或送上紀律委員會罰處及作出紀律行動。
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/20261027-YIK_3455-1-e1793105055762-500x263.jpeg?v=1793105064"></div><p align="center"><em>Image 5</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261212WorkPlaceBullying-1-1-e1797951441115-500x263.jpeg?v=1797951447"></div><p align="center"><em>Image 6</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/47cover-500x263.png"></div><p align="center"><em>Image 7</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261222-YIK_0370-e1797921141711-500x263.jpeg"></div><p align="center"><em>Image 8</em></p>
-
-* 消防處
-
-Prev Previous 去年整體自殺率六年新低 兒童青少年自殺率惡化 錄十年新高
-
-Next Save Lily 事件｜指社署照顧後 男嬰 Danny 未能常飲母乳、患濕疹未能搽橄欖油 父母入稟申人身保護令 Next
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg"></div><p align="center"><em>Image 9</em></p>
-
-一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
-
-* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcaptcha.mysitearea.com%2Floader.svg&q=75"></div><p align="center"><em>Image 1: CDN icon</em></p>
 
 
 ---
@@ -3504,11 +3614,15 @@ _留下書舍仍然停業，有市民特意到來拍照留念。_
 ---
 ### 災害風險地圖｜14.7％ 地區屬極高災害風險地區　集中元朗、北區
 
-*2026-07-30 20:44｜更新：2026-07-30 20:49｜集誌社記者*
+*2026-07-30 20:44*
 
-因應氣候變化和災害風險上升，香港紅十字會今（30 日）發表「香港災害風險與應對能力地圖 2026」研究，評估香港各區面對颱風、酷熱天氣及火災的風險。報告顯示全港逾半地區同時面臨兩至三類災害的高風險，14.7% 地區存在極高災害風險，主要集中在元朗及北區。另外，新界部分地區「熱日」明顯，全港有 76％ 地區都面對酷熱風險；火災風險亦高度集中在人口稠密、低收入家庭比例高的油尖旺區。 紅十字會建議各界參考風險地圖作未來規劃，更早掌握各地區的災害風險，將防災備災項目納入發展藍圖。
+因應氣候變化和災害風險上升，香港紅十字會今（30 日）發表「香港災害風險與應對能力地圖 2026」研究，評估香港各區面對颱風、酷熱天氣及火災的風險。報告顯示全港逾半地區同時面臨兩至三類災害的高風險，14.7% 地區存在極高災害風險，主要集中在元朗及北區。另外，新界部分地區「熱日」明顯，全港有 76％ 地區都面對酷熱風險；火災風險亦高度集中在人口稠密、低收入家庭比例高的油尖旺區。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260730181319im_/https:/thecollectivehk.com/wp-content/uploads/2026/07/20260730-YIK_0120.jpeg?w=800&quality=75"></div><p align="center"><em>香港紅十字會今（30 日）公布「香港災害風險與應對能力地圖 2026」研究，望有助地區未來發展規劃。</em></p>
+紅十字會建議各界參考風險地圖作未來規劃，更早掌握各地區的災害風險，將防災備災項目納入發展藍圖。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/20260730-YIK_0120-1024x743.jpeg"></div><p align="center"><em>Image 1</em></p>
+
+_香港紅十字會今（30 日）公布「香港災害風險與應對能力地圖 2026」研究，望有助地區未來發展規劃。_
 
 14.7％ 地區屬極高災害風險地區集中元朗、北區
 
@@ -3516,7 +3630,9 @@ _留下書舍仍然停業，有市民特意到來拍照留念。_
 
 調查發現，全港有逾半（52.6 %）地區同時面臨兩至三類災害的高風險威脅。全港有 14.7 ％ 地區屬極高災害風險，主要位於元朗及北區部分地區。其中，元朗區的流浮山、新田、十八鄉在「整體風險最高地區」佔據頭五名；在颱風災害方面，大埔的林村風險最高、大澳屬次，其餘較高風險同包括流浮山、新田、十八鄉；元朗的新田亦在酷熱風險排第二。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260730181319im_/https:/thecollectivehk.com/wp-content/uploads/2026/07/20260730-YIK_0147.jpeg?w=800&quality=75"></div><p align="center"><em>調查顯示，全港有 14.7 ％ 地區屬極高災害風險，主要位於元朗及北區部分地區。</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/20260730-YIK_0147-1024x683.jpeg"></div><p align="center"><em>Image 2</em></p>
+
+_調查顯示，全港有 14.7 ％ 地區屬極高災害風險，主要位於元朗及北區部分地區。_
 
 油尖旺火災風險最高 僅三成人曾參與防火演習
 
@@ -3524,9 +3640,9 @@ _留下書舍仍然停業，有市民特意到來拍照留念。_
 
 紅十字會機構策劃及人道外交主管余凱詩表示，演習參與率偏低是潛在風險因素，或提升地區出現火災的可能性，建議先提升個別地區居民的演習參與率。機構會提供家居改善工程、舉辦防災培訓工作坊，協助居民建立互助小組推動連結和支援，以應對地區面對火災的風險。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260730181319im_/https:/thecollectivehk.com/wp-content/uploads/2026/07/20260730-YIK_0158.jpeg?w=800&quality=75"></div>
+_報告指火災風險高度集中、風險最高的五個地區全位於油尖旺，涉及人口稠密、低收入家庭比例高等。_
 
-報告指火災風險高度集中、風險最高的五個地區全位於油尖旺，涉及人口稠密、低收入家庭比例高等。
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/20260730-YIK_0158-1024x748.jpeg"></div><p align="center"><em>Image 3</em></p>
 
 颱風襲港頻密 北區、元朗庇護中心距離較遠
 
@@ -3536,23 +3652,25 @@ _留下書舍仍然停業，有市民特意到來拍照留念。_
 
 余凱詩指嚴重酷熱天氣主要集中在新界北部，九龍及香港島部份較密集地區同有極高風險，機構會提供降溫物資、推廣防暑資訊、在高風險地區善用社區空間，設置臨時休息站讓市民「唞暑」。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260730181319im_/https:/thecollectivehk.com/wp-content/uploads/2026/07/20260730-YIK_0230.jpeg?w=800&quality=75"></div><p align="center"><em>調查會考慮受災害影響人士的應對能力，在酷熱天氣、火災災害中，較高風險地區的人均自動體外心臟去顫器（AED）數量偏低。</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/20260730-YIK_0230-1024x736.jpeg"></div><p align="center"><em>Image 4</em></p>
+
+_調查會考慮受災害影響人士的應對能力，在酷熱天氣、火災災害中，較高風險地區的人均自動體外心臟去顫器（AED）數量偏低。_
+
+紅十字會建議加強新界北部風險管理
 
 佘凱詩指部份地區成為高風險地區存在「天然因素」，但同時亦有硬件、軟件原因，希望政府能善用數據及資料「對症下藥」，滿足市民的真正需要。紅十字會行政總裁林傳芃指，認識災害「只是第一步」，要因應不同地區的不同問題作應對，她期望風險地圖有助各界在規劃新社區初期，更早掌握地區災害風險，將防災備災項目納入發展藍圖內。
 
 紅十字會提出四大建議，包括加強新界北部風險管理意識及防災規劃；因應熱日及熱夜分布，強化分區防暑策略；增加高火險地區火災演練，提升市民參與率；改善颱風臨時庇護中心覆蓋範圍、配套以及設備。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260730181319im_/https:/thecollectivehk.com/wp-content/uploads/2026/07/20260730-YIK_0128.jpeg?w=800&quality=75"></div><p align="center"><em>策劃及人道外交主管余凱詩（左一）指希望政府善用數據「對症下藥」，行政總裁林傳芃（中）期望調查有助各界在規劃新社區初期，更早掌握地區災害風險，將防災備災項目納入發展藍圖內。</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/20260730-YIK_0128-1024x683.jpeg"></div><p align="center"><em>Image 5</em></p>
 
-相關報道： 打風｜回顧 80 年數據 近十年發警告信號 224 次 強風增多 暑熱工作｜樂施會研究揭地區暑熱壓力超全港性工作暑熱警告三倍 有外判工友被禁用冷氣背心或草帽
+_策劃及人道外交主管余凱詩（左一）指希望政府善用數據「對症下藥」，行政總裁林傳芃（中）期望調查有助各界在規劃新社區初期，更早掌握地區災害風險，將防災備災項目納入發展藍圖內。_
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260730181319im_/https:/thecollectivehk.com/wp-content/uploads/2023/08/Payme.png?w=800&quality=75"></div>
-
-標籤：災害風險地圖、香港紅十字會
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png"></div><p align="center"><em>Image 6</em></p>
 
 
 ---
@@ -3818,35 +3936,43 @@ _留下書舍仍然停業，有市民特意到來拍照留念。_
 ---
 ### 慈悲教育｜接觸大自然　學習同理心　小學請求校方收留流浪貓
 
-*2026-07-28 08:00｜更新：2026-07-28 20:40｜集誌社記者*
+*2026-07-28 08:00*
 
-慈悲教育為學生提供學習同理心的機會，聖文德天主教小學校長李國釗分享，曾有接觸慈悲教育的學生們在暑假回校參加活動時，無意中發現有流浪貓在學校角落躲藏，學生們發現後主動請求學校，希望能在校院建設流浪貓的居所，展現出慈悲教育的成效。 於 2020 年由陳廷驊基金會開創，生活書院作為策略夥伴的「慈悲為本生命教育計劃」，至今已於本地 15 間小學推行，為小一至小三學生設計接觸大自然等，以慈悲為核心價值的學習課程和活動，並將「自然、食農、社區、公民」四大主題融入其中，從而培育孩子對其他生命的關注和了解。計劃把實踐成果轉化為互動展覽，並發佈兩本全新原創繪本，《這個遊戲不簡單》及《樹上有隻珍珠龍》，呈現孩子如何在日常生活中思考人與人、人與自然的關係。
+慈悲教育為學生提供學習同理心的機會，聖文德天主教小學校長李國釗分享，曾有接觸慈悲教育的學生們在暑假回校參加活動時，無意中發現有流浪貓在學校角落躲藏，學生們發現後主動請求學校，希望能在校院建設流浪貓的居所，展現出慈悲教育的成效。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260728181258im_/https://thecollectivehk.com/wp-content/uploads/2026/07/20260725-YIK_0101-1024x661.jpeg?w=800&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260728181258im_/https://thecollectivehk.com/wp-content/uploads/2026/07/20260725-YIK_0233-1024x581.jpeg?w=800&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260728181258im_/https://thecollectivehk.com/wp-content/uploads/2026/07/20260725-YIK_0218-1024x671.jpeg?w=800&quality=75"></div>
+於 2020 年由陳廷驊基金會開創，生活書院作為策略夥伴的「慈悲為本生命教育計劃」，至今已於本地 15 間小學推行，為小一至小三學生設計接觸大自然等，以慈悲為核心價值的學習課程和活動，並將「自然、食農、社區、公民」四大主題融入其中，從而培育孩子對其他生命的關注和了解。計劃把實踐成果轉化為互動展覽，並發佈兩本全新原創繪本，《這個遊戲不簡單》及《樹上有隻珍珠龍》，呈現孩子如何在日常生活中思考人與人、人與自然的關係。
 
 計劃邀請不同畫家，創作取材自計劃課堂的真實故事繪本，從而增加人們對於慈悲為本「自然、食農、社區、公民」的了解及意義。由繪本藝術家 Joanne 負責繪畫的《這個遊戲不簡單》講述一群不同個性的小朋友在遊玩期間追求公平的故事。Joanne表示繪本的創作理念是「一模一樣同公平唔係同一樣嘢」，希望能夠透過不同角色的特點，以及他們對規則的想法，帶出現實世界中人與人之間相處的問題，同時希望能透過繪本帶出即使每個人的能力以及個性不同，但「其實個個一樣都咁貴重」每個人雖然不同但都非常重要。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260728181258im_/https://thecollectivehk.com/wp-content/uploads/2026/07/20260725-YIK_0075-1024x664.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/20260725-YIK_0101-1024x661.jpeg"></div><p align="center"><em>Image 1</em></p>
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260728181258im_/https://thecollectivehk.com/wp-content/uploads/2026/07/20260725-YIK_0112-1024x760.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/20260725-YIK_0233-1024x581.jpeg"></div><p align="center"><em>Image 2</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/20260725-YIK_0218-1024x671.jpeg"></div><p align="center"><em>Image 3</em></p>
 
 另一本繪本《樹上有隻珍珠龍》講述一位男孩在看見樹上的「斑鳩」後產生興趣，逐漸從不在意大自然到熱愛並開始探索其中的故事。負責繪畫的繪本藝術家張韻珊表示小朋友接觸大自然能夠「開啟嗰個好奇，開啟一個感官嘅體驗」感受以及思考大自然有趣的地方，張韻珊認為每個人都需要「願意俾時間由自己安靜喺自然界裏面」，並分享曾有一位SEN學生在沒有服用藥物時面對大自然河流的感覺與一般小朋友一樣，因此「相信大自然係能夠包容我哋每個好動嘅特徵」希望人們能夠更加深入了解以及接觸大自然。
 
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/20260725-YIK_0075-1024x664.jpeg"></div><p align="center"><em>Image 4</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/20260725-YIK_0112-1024x760.jpeg"></div><p align="center"><em>Image 5</em></p>
+
 生活書院行政總監嚴惠英指，慈悲教育不只是獨立額外的科目，而是「學科、教育一齊結合」從知識層面，到思考及認知層面都包括其中，計劃重視學生對於外面的世界、慈悲以及其他人的連結，希望學生能夠作出「善良溫柔嘅選擇」，並且從小培養對於世界「有一個溫柔嘅視覺」。嚴惠英亦表示，計劃希望大家能夠多「動心同埋動腦」透過思考從而得到改變，在課堂中也鼓勵學生多思考，從中找到真正的自己並了解自己更多。
 
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/20260725-YIK_0119-1024x728.jpeg"></div><p align="center"><em>Image 6</em></p>
+
 慈悲教育計劃至今已於 15 間學校推行，聖文德天主教小學校長李國釗指，計劃透過「體驗式嘅學習」令學生從中學習價值觀。李國釗認為「慈悲呢個詞語其實係無分宗教、無分界別、無分地域」，以同理心出發從而對周圍的事物產生關係以及連結，學會善待不同的人和事。李國釗又指，計劃能改善學生的情緒，從而提升學習的成效，因此並不會減少學習的時間影響學生成績，同時慈悲教育追求的「唔係話淨係所講嘅喺個分數上面」，從而令老師改變課堂的教學模式，並逐漸改變學校的文化。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/20260725-YIK_0018-1024x683.jpeg"></div><p align="center"><em>Image 7</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/20260725-YIK_0003-1024x683.jpeg"></div><p align="center"><em>Image 8</em></p>
+
+20260725 慈悲為本生命教育計劃
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260728181258im_/https:/thecollectivehk.com/wp-content/uploads/2023/08/Payme.png?w=800&quality=75"></div>
-
-標籤：教育
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png"></div><p align="center"><em>Image 9</em></p>
 
 
 ---
@@ -5020,23 +5146,15 @@ Search
 
 胡志偉在 47 人案被判囚 4 年 5 個月，他在 6 月 30 日判滿獲釋。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/20261027-YIK_3455-1-e1793105055762-500x263.jpeg?v=1793105064"></div><p align="center"><em>Image 9</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-07-1-e1798014206535-500x263.jpeg?v=1798014211"></div><p align="center"><em>Image 9</em></p>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261212WorkPlaceBullying-1-1-e1797951441115-500x263.jpeg?v=1797951447"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20250422-YIK_7736-e1798009555195-500x263.jpeg?v=1798009566"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/47cover-500x263.png"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/COVER-1-500x263.jpeg"></div><p align="center"><em>Image 11</em></p>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261222-YIK_0370-e1797921141711-500x263.jpeg"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/20261027-YIK_3455-1-e1793105055762-500x263.jpeg?v=1793105064"></div><p align="center"><em>Image 12</em></p>
 
 Prev Previous 國安法｜物流商台公司拒運「違法書」到港 陸委會：自3月台灣訂書每次被海關抽查
-
-深入瞭解
-
-香港旅遊指南
-
-香港新聞訂閱
-
-台灣選舉分析
 
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg"></div><p align="center"><em>Image 13</em></p>
 
@@ -5190,39 +5308,45 @@ _有常到書展的大學生指，今屆書展「多咗唔係好關書嘅嘢」�
 ---
 ### 棚架天眼｜多幢維修樓　行人路上棚架裝天眼　影住途人無告示　私隱署：須告知目的　律師：防罪或可豁免
 
-*2026-07-22 07:00｜更新：2026-07-22 12:23｜集誌社記者*
+*2026-07-22 07:00*
 
-走在舊區街頭，不難看見總有幾幢大廈被綠色的棚網包圍，但你又有沒有留意，有些大廈現時會在延伸到行人路的棚架上裝設閉路電視（CCTV）？《集誌社》走訪長沙灣及深水埗街頭，發現至少 11 幢正進行大廈維修工程的樓宇，在棚架上裝設閉路電視面向街道，只有一幢有明確告示，其餘除了大廈門口原有告示之外，均未按個人資料私隱專員公署指引，在受監察範圍內再設告示。 有大廈法團主席和工程公司員工都表示，裝設原因是保安理由。至於被問及未按私隱署指引設告示，他們都對此有所質疑，「好多店舖都有閉路電視影咗出街嘅，咁嗰啲有冇貼告示㗎？好似都冇㗎喎。」 個人資料私隱專員公署指不評論個案，提醒業主或承辦商在棚架裝設閉路電視時，須採取所有切實可行步驟，告知資料當事人收集資料目的等。律師則指，未設告示做法有機會違反《私隱條例》，但條例亦訂明為防止或偵測罪行，特定情況下可獲豁免。
+走在舊區街頭，不難看見總有幾幢大廈被綠色的棚網包圍，但你又有沒有留意，有些大廈現時會在延伸到行人路的棚架上裝設閉路電視（CCTV）？《集誌社》走訪長沙灣及深水埗街頭，發現至少 11 幢正進行大廈維修工程的樓宇，在棚架上裝設閉路電視面向街道，只有一幢有明確告示，其餘除了大廈門口原有告示之外，均未按個人資料私隱專員公署指引，在受監察範圍內再設告示。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260906092145im_/https:/thecollectivehk.com/wp-content/uploads/2026/07/DVS06096.jpeg?w=800&quality=75"></div>
+有大廈法團主席和工程公司員工都表示，裝設原因是保安理由。至於被問及未按私隱署指引設告示，他們都對此有所質疑，「好多店舖都有閉路電視影咗出街嘅，咁嗰啲有冇貼告示㗎？好似都冇㗎喎。」
 
-大維修的棚架增加單位被爆竊的風險，有承建商在搭到行人路上的棚架，加裝 CCTV，鏡頭影住途人。
+個人資料私隱專員公署指不評論個案，提醒業主或承辦商在棚架裝設閉路電視時，須採取所有切實可行步驟，告知資料當事人收集資料目的等。律師則指，未設告示做法有機會違反《私隱條例》，但條例亦訂明為防止或偵測罪行，特定情況下可獲豁免。
+
+_大維修的棚架增加單位被爆竊的風險，有承建商在搭到行人路上的棚架，加裝 CCTV，鏡頭影住途人。_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/DVS06096-1024x683.jpeg"></div><p align="center"><em>Image 1</em></p>
 
 深水埗、長沙灣最少 11 大廈棚架裝CCTV 部分影行人路
 
 深水埗和長沙灣街頭有不少舊樓，搭棚大廈維修不時可見。《集誌社》近日觀察，發現該一帶有至少 11 幢正進行大廈維修工程的樓宇，在棚架上裝設閉路電視，由只有一個鏡頭到最多 6 個鏡頭不等。有部分鏡頭只拍攝到大廈出入口附近，亦有部分拍攝後巷情況，不過亦有不少鏡頭面向行人路，拍攝到途經的行人。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260906092145im_/https:/thecollectivehk.com/wp-content/uploads/2026/07/DVS06423.jpeg?w=800&quality=75"></div>
+_行人路上的棚架，加裝CCTV，途人均成被攝錯的對象。_
 
-行人路上的棚架，加裝CCTV，途人均成被攝錯的對象。
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/DVS06423-1024x683.jpeg"></div><p align="center"><em>Image 2</em></p>
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260906092145im_/https:/thecollectivehk.com/wp-content/uploads/2026/07/DVS06576.jpeg?w=800&quality=75"></div>
+_部分大廈在門口的地方，張貼有閉路電視鏡頭監察的告示。_
 
-部分大廈在門口的地方，張貼有閉路電視鏡頭監察的告示。
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/DVS06576-1024x683.jpeg"></div><p align="center"><em>Image 3</em></p>
 
 法團主席：架設棚架後發生爆竊 安全起見加裝
 
 為何要棚架上裝設閉路電視呢？有在長沙灣道一廈進行工程的工人指，原因是要「防盜」，「驚人擒上去偷嘢呀嘛」。另一幢在元州街、同樣棚架有裝設閉路電視的大廈，樓梯間貼出告示，指維修工程開始後，已有兩單住戶單位爆竊案件。大廈業主立案法團主席溫先生表示，大廈架設棚架後不久便發生爆竊，「建築公司就覺得安全起見，就加咗啲閉路電視囉。」
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260906092145im_/https:/thecollectivehk.com/wp-content/uploads/2026/07/DVS06181.jpeg?w=800&quality=75"></div>
+_棚架延伸到行人路上，維修工程，變相在行人路上加裝了 CCTV。_
 
-棚架延伸到行人路上，維修工程，變相在行人路上加裝了 CCTV。
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/DVS06181-1024x683.jpeg"></div><p align="center"><em>Image 4</em></p>
+
+CCTV 成功捉賊偷避雷帶
 
 黃竹街的一幢大廈也有在棚架有裝設閉路電視，工程承辦商昇基工程職員胡先生更透露，裝設以後已經「捉到賊」，「有賊人去偷竊避雷帶嗰啲去賣，因為有 CCTV，所以就見到個賊喺上面。」他指為保障大樓維修的保安，裝設閉路電視拍攝棚架位置屬慣常做法，「確保如果有陌生人或者咩擒上棚架嘅時候，第一時間畀保安知道，就去捉。」
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260906092145im_/https:/thecollectivehk.com/wp-content/uploads/2026/07/DVS06613.jpeg?w=800&quality=75"></div>
+_黃竹街的一幢大廈也有在棚架有裝設閉路電視，工程承辦商昇基工程職員胡先生更透露，裝設以後已經「捉到賊」。_
 
-黃竹街的一幢大廈也有在棚架有裝設閉路電視，工程承辦商昇基工程職員胡先生更透露，裝設以後已經「捉到賊」。
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/DVS06613-1024x683.jpeg"></div><p align="center"><em>Image 5</em></p>
 
 大部分未按私隱署指引設告示 僅一廈設告示
 
@@ -5230,31 +5354,33 @@ _有常到書展的大學生指，今屆書展「多咗唔係好關書嘅嘢」�
 
 而長沙灣青山道的一幢大廈是唯一有在受監察範圍放置明顯的告示，包括在棚架上、鏡頭附近的位置，部分更按《指引》列明資料使用者的資料，包括閉路電視由天域（集團）建築有限公司管理，並附上電話供人查詢個人資料處理。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260906092145im_/https:/thecollectivehk.com/wp-content/uploads/2026/07/DVS06143.jpeg?w=800&quality=75"></div>
+_記者視察 11 間有在行人路範圍裝 CCTV 的大廈，只有一間在鏡頭的當眼位置設示警示。_
 
-記者視察 11 間有在行人路範圍裝 CCTV 的大廈，只有一間在鏡頭的當眼位置設示警示。
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/DVS06143-1024x683.jpeg"></div><p align="center"><em>Image 6</em></p>
 
 該公司的周先生回覆查詢指，裝閉路電視是擔心有人會爬上棚架，用於防止閑雜人等爆竊，令警方有更多資料調查，「其實係想俾啲小偷知道知難而退，揀都揀啲容易啲㗎啦，唔好揀呢度。」他指裝設前曾與大廈法團、顧問、地鋪的金舖溝通，金舖方面有裝設閉路電視經驗，獲金舖提醒須設置告示告知公眾有閉路電視，顧問亦有同樣建議，「驚有人誤會我哋係私人用途呀嘛」。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260906092145im_/https:/thecollectivehk.com/wp-content/uploads/2026/07/DVS06117.jpeg?w=800&quality=75"></div>
+途人多不介意被拍 「喺街無乜私隱啦」
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/DVS06117-1024x683.jpeg"></div><p align="center"><em>Image 7</em></p>
 
 途人行過路過，都有機會被閉路電視拍下，大部分途人都未有留意到有閉路電視，但大都表示不介意，但亦有人認為設告示的做法較佳。李先生直言「喺街無乜私隱啦」，他不擔心閉路電視會帶來私隱問題，「好正常啫，好多舖頭都有」。他認為有告示也是好事，但沒有的話，「咁佢又唔係擺得耐，都冇問題嘅，佢又唔入話擺幾年㗎嘛，呢啲一完就拆走㗎啦。」
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260906092145im_/https:/thecollectivehk.com/wp-content/uploads/2026/07/DVS06532.jpeg?w=800&quality=75"></div>
+_走在街上，可有留意到，自己已活在CCTV 鏡頭之下？_
 
-走在街上，可有留意到，自己已活在CCTV 鏡頭之下？
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/DVS06532-1024x683.jpeg"></div><p align="center"><em>Image 8</em></p>
 
 一位不願透露姓名的長者亦表示：「越影越多㗎啦依家，邊有私隱㗎，係咪先？」對於鏡頭的存在，他指不犯法便不介意，「你犯法就梗係會驚，梗係唔好啦！」但他其後補充，有些人亦會單純不希望被知道行蹤。經常行經長沙灣道的街坊陳女士，亦未留意到其中一幢大廈的棚架有閉路電視，但亦表示不介意，「冇問題嘅，安全呀嘛。」她又指：「最低限度有賊捉住我，都睇到呀嘛。」行經的梁小姐亦表示不介意：「我喺度一分鐘，畀佢影到一分鐘咋嘛！」
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260906092145im_/https:/thecollectivehk.com/wp-content/uploads/2026/07/DVS06354.jpeg?w=800&quality=75"></div>
-
 有途人指有告示更好 「唔鍾意可以兜路行」
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/DVS06354-1024x683.jpeg"></div><p align="center"><em>Image 9</em></p>
 
 吳先生則有不同看法，「佢影佢閘口嗰啲位其實就已經 OK，其實就唔需要影晒成條街嗰啲位」，但他補充自己非附近街坊、很少路過，相對沒太介意。他認同有告示會更好，「起碼你知道原來有個 cam 喺度，我有機會（被）影到，起碼真係唔鍾意被人影住嘅，佢會可以兜路行。」
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260906092145im_/https:/thecollectivehk.com/wp-content/uploads/2026/07/DVS06968.jpeg?w=800&quality=75"></div>
+_大維修期間，有建築商加設 CCTV，為了防盜。_
 
-大維修期間，有建築商加設 CCTV，為了防盜。
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/DVS06968-1024x683.jpeg"></div><p align="center"><em>Image 10</em></p>
 
 有法團主席、承辦商質疑 店舖設閉路電視亦無告示
 
@@ -5262,31 +5388,35 @@ _有常到書展的大學生指，今屆書展「多咗唔係好關書嘅嘢」�
 
 胡先生同樣對是否要設置告示表示質疑，「周圍嘅 CCTV 都係咁樣去影，譬如鋪頭嗰啲都係咁樣去影㗎喎，人哋都冇話要張貼（告示）。即係任我行入去啲鋪頭，都係咁影，警察都係透過咁捉賊㗎喎？」他強調公眾地方可錄影，「我唔 perfer 佢喺嗰度做啲乜嘢㗎嘛，但我哋確保返自己㗎咋嘛。」他又指，若接獲要求亦可張貼告示，「我哋冇所謂㗎，都係確保返法團、確保返服務使用者㗎咋咋嘛。」
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260906092145im_/https:/thecollectivehk.com/wp-content/uploads/2026/07/DVS07217.jpeg?w=800&quality=75"></div>
+私隱署提醒須告知目的 當事人可要求查閲
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/DVS07217-1024x683.jpeg"></div><p align="center"><em>Image 11</em></p>
 
 私隱專員公署回覆《集誌社》查詢，不評論個別個案。公署提醒大廈業主或工程承辦商，若在棚架上裝設閉路電視系統，備有攝錄功能可拍攝並儲存他人的影像或錄像，以用作識別有關人士的身分，或用以編纂某個別人士的資料，便有機會屬收集「個人資料」，必須遵從《個人資料(私隱)條例》及當中六項保障資料原則的規定。
 
 公署續指，其中包括必須是為了直接與其職能或活動有關的合法目的而收集個人資料，須以合法及公平的方法收集，及必須採取所有切實可行的步驟，在收集資料時或之前告知資料當事人所收集的資料將會用於甚麼目的、資料可能會轉移予甚麼類別的人士，以及資料當事人可要求查閲和改正自己的資料的權利及途徑等。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260906092145im_/https:/thecollectivehk.com/wp-content/uploads/2026/07/DVS06697.jpeg?w=800&quality=75"></div>
+_CCTV 的鏡頭，對住大維修有棚架的地方，以作防盜之用。_
 
-CCTV 的鏡頭，對住大維修有棚架的地方，以作防盜之用。
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/DVS06697-1024x683.jpeg"></div><p align="center"><em>Image 12</em></p>
 
 未啟用錄影不屬收集「個人資料」 不適用私隱條例
 
 公署又提醒業主或承辦商，除非得到資料當事人的自願及明確的同意，否則個人資料的使用、披露和轉移相關資料，只限於收集時述明的目的或直接相關的目的。至於若閉路電視未有啟用錄影功能，公署指安裝該系統不涉及收集「個人資料」，《私隱條例》的相關規定並不適用。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260906092145im_/https:/thecollectivehk.com/wp-content/uploads/2026/07/DVS06671.jpeg?w=800&quality=75"></div>
+_維修的大廈在行人路上裝 CCTV，有市民認為沒大不了，也有人認為應在當眼位張貼警示。_
 
-維修的大廈在行人路上裝 CCTV，有市民認為沒大不了，也有人認為應在當眼位張貼警示。
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/DVS06671-1024x683.jpeg"></div><p align="center"><em>Image 13</em></p>
+
+律師：如損害偵測罪行可獲豁免告示
 
 律師陳柏豪向《集誌社》表示，《私隱條例》規定收集個人資料方式應通知被收集資料者，例如貼出告示告知此處有閉路電視在收集容貌，未貼告示有機會違反條例的保障資料原則。但他亦指出，在防止或偵測罪行的情況下，若會損害偵測罪行這個目的，條例列明可獲豁免，「因為我哋貼咗呢啲告示，就有機會令到嗰啲想犯法嘅人知道，我唔應該喺度犯法，應該喺另一個地方犯法，咁就可能就破壞了偵測罪行呢個目的。」他認為在某些情況下，安裝閉路電視而未有告示，不一定會違反條例的保障資料原則。
 
 陳柏豪指，如私隱署就此向大廈管理處發出執行通知，要求限期內修正違反保障資料原則的情況，若大廈未有遵從則屬犯罪，可以罰款及判監。至於告示張貼位置，他表示在大廈門口張貼已經足夠，但要清晰列明不止大廈門口、大堂有閉路電視，而是全幢大廈，例如棚架上會有閉路電視，會較大機會符合法例要求。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260906092145im_/https:/thecollectivehk.com/wp-content/uploads/2026/07/DVS06225.jpeg?w=800&quality=75"></div>
+_有大廈在門口的位置，張貼有 CCTV 的警告。_
 
-有大廈在門口的位置，張貼有 CCTV 的警告。
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/DVS06225-1024x683.jpeg"></div><p align="center"><em>Image 14</em></p>
 
 律師提醒應避免拍攝到住戶 高清影街無告示或違例
 
@@ -5294,37 +5424,37 @@ CCTV 的鏡頭，對住大維修有棚架的地方，以作防盜之用。
 
 至於拍攝街道，陳指公眾地方非私人空間，可以合理地預計，人們未必對自己的個人私隱有很高的期望，但如果畫面非常高清亦需要注意，「如果好高清，即係條街啲人行過，原來佢嘅面容都被某個地方嘅閉路電視收集緊，與此同時又冇相關嘅告示畀到佢，咁嘅情況下就可能會違反呢個條例底下，收集資料嘅原則。」
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260906092145im_/https:/thecollectivehk.com/wp-content/uploads/2026/07/DVS07127.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/DVS07127-1024x683.jpeg"></div><p align="center"><em>Image 15</em></p>
 
-集誌社檔案｜棚架閉路電視熱門品牌 曾被指參與針對穆斯林鎮壓 公司否認 記者觀察到這些棚架上的閉路電視中，「浙江大華技術股份有限公司」的產品是熱門品牌，11 廈中有至少 8 廈的棚架採用。翻查資料，該公司 2019 年曾被美國商務部列入實體清單，原因是「參與了針對維吾爾族、哈薩克族和其他穆斯林少數民族成員的鎮壓、大規模任意拘留和高科技監控運動，並涉嫌侵犯和踐踏人權。」公司接受人民日報社旗下《證券時報》訪問表示強烈抗議，認為決定沒有事實依據，但未有提及具體是什麼指控沒有事實依據。
+集誌社檔案｜棚架閉路電視熱門品牌 曾被指參與針對穆斯林鎮壓 公司否認
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260906092145im_/https:/thecollectivehk.com/wp-content/uploads/2026/07/DVS06771.jpeg?w=800&quality=75"></div>
+記者觀察到這些棚架上的閉路電視中，「浙江大華技術股份有限公司」的產品是熱門品牌，11 廈中有至少 8 廈的棚架採用。翻查資料，該公司 2019 年曾被美國商務部列入實體清單，原因是「參與了針對維吾爾族、哈薩克族和其他穆斯林少數民族成員的鎮壓、大規模任意拘留和高科技監控運動，並涉嫌侵犯和踐踏人權。」公司接受人民日報社旗下《證券時報》訪問表示強烈抗議，認為決定沒有事實依據，但未有提及具體是什麼指控沒有事實依據。
 
-棚架上的閉路電視中，「浙江大華技術股份有限公司」的產品是熱門品牌，11 廈中有至少 8 廈的棚架採用。該公司 2019 年曾被美國商務部列入實體清單。
+_棚架上的閉路電視中，「浙江大華技術股份有限公司」的產品是熱門品牌，11 廈中有至少 8 廈的棚架採用。該公司 2019 年曾被美國商務部列入實體清單。_
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260906092145im_/https:/thecollectivehk.com/wp-content/uploads/2026/07/DSC_9420.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/DVS06771-1024x683.jpeg"></div><p align="center"><em>Image 16</em></p>
 
-有車房也在街上裝了 CCTV，目的是為防警察抄牌。
+_有車房也在街上裝了 CCTV，目的是為防警察抄牌。_
 
-集誌社檔案｜車房閉路電視「睇抄牌」 律師指或構成妨礙司法公正 記者亦留意到，深水埗有一座大廈棚架上多達 8 個閉路電視鏡頭，不過細心一看，有三個鏡頭的電線是連接大廈地下的一間車房。拒絕透露姓名的車房職員承認那些鏡頭是屬於他們的，是用作「睇抄牌」。至於為何將鏡頭裝在棚架上，他指：「你叫我裝返入面都睇唔到啦，抄牌。」車房亦未設置告示寫明設有閉路電視，他回應道：「我仲咩要寫呀？我又唔係影人。」 陳柏豪律師指，如果設置閉路電視目的是看看警方有否調查，從而規避一些刑事罪行，有機會構成妨礙司法公正。至於車房亦未設置告示，他認為設置告示告知設有閉路電視收集容貌及說明目的會更好，「任何人嘅面容被收集，呢啲都係個人資料，如果佢係足夠清晰認到呢啲係咩樣，收集資料嘅人，即係安裝閉路電視嘅人，係有責任告知一啲將會被收集資料嘅人。」
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/DSC_9420-1024x684.jpeg"></div><p align="center"><em>Image 17</em></p>
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260906092145im_/https:/thecollectivehk.com/wp-content/uploads/2026/07/0N5A0920-2.jpeg?w=800&quality=75"></div>
+集誌社檔案｜車房閉路電視「睇抄牌」 律師指或構成妨礙司法公正 記者亦留意到，深水埗有一座大廈棚架上多達 8 個閉路電視鏡頭，不過細心一看，有三個鏡頭的電線是連接大廈地下的一間車房。拒絕透露姓名的車房職員承認那些鏡頭是屬於他們的，是用作「睇抄牌」。至於為何將鏡頭裝在棚架上，他指：「你叫我裝返入面都睇唔到啦，抄牌。」車房亦未設置告示寫明設有閉路電視，他回應道：「我仲咩要寫呀？我又唔係影人。」
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260906092145im_/https:/thecollectivehk.com/wp-content/uploads/2026/07/cctv1.png?w=800&quality=50"></div>
+陳柏豪律師指，如果設置閉路電視目的是看看警方有否調查，從而規避一些刑事罪行，有機會構成妨礙司法公正。至於車房亦未設置告示，他認為設置告示告知設有閉路電視收集容貌及說明目的會更好，「任何人嘅面容被收集，呢啲都係個人資料，如果佢係足夠清晰認到呢啲係咩樣，收集資料嘅人，即係安裝閉路電視嘅人，係有責任告知一啲將會被收集資料嘅人。」
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260906092145im_/https:/thecollectivehk.com/wp-content/uploads/2026/07/cctv-2.jpg?w=800&quality=35"></div>
+_CCTV 對正途人路經的位置。_
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260906092145im_/https://thecollectivehk.com/wp-content/uploads/2026/07/cctv-3-819x1024.jpg?w=800&quality=70"></div>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/0N5A0920-2-1024x683.jpeg"></div><p align="center"><em>Image 18</em></p>
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260906092145im_/https:/thecollectivehk.com/wp-content/uploads/2026/07/cctv4.png?w=800&quality=60"></div>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/cctv1-819x1024.png"></div><p align="center"><em>Image 19</em></p>
 
----
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/cctv-2-819x1024.jpg"></div><p align="center"><em>Image 20</em></p>
 
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/cctv-3-819x1024.jpg"></div><p align="center"><em>Image 21</em></p>
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260906092145im_/https:/thecollectivehk.com/wp-content/uploads/2023/08/Payme.png?w=800&quality=75"></div>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/cctv4-819x1024.png"></div><p align="center"><em>Image 22</em></p>
 
-標籤：天眼
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png"></div><p align="center"><em>Image 23</em></p>
 
 
 ---

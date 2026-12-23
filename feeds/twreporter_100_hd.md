@@ -1210,7 +1210,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 《報導者》實際取得校事會議調查報告，訪談多位被調查老師與調查委員，發現新版法案仍未處理「校事會議調查委員專業度不足」以及「校長與主管機關不願扛責」兩大制度問題。三年內三度修法，還預告10月底有配套出爐，是否真能減少校園內親師衝突？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240105211944-6632ee3c55f1ca307740fead079e5bcd-w400.jpg&q=75"></div><p align="center"><em>【新北國三生殺人案】深入教育與司法現場，看「管」與「教」權利拔河</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20240105211944-6632ee3c55f1ca307740fead079e5bcd-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>【新北國三生殺人案】深入教育與司法現場，看「管」與「教」權利拔河</em></p>
 
 30年來，台灣校園走向開放，重視兒少主體權，對遊走法律邊緣的少年採「行政輔導先行，司法為後盾」處遇模式。立意雖好，配套卻尚未確實跟上。新北國中生殺人案，逼社會再次面對司法、教學和家庭功能的震盪和不足之處。
 
@@ -4008,7 +4008,7 @@ SoundOn｜ https://bit.ly/39XGpdy
 
 2025年是帶著感謝的一年。感謝讀者的支持與受訪者的信任，讓我們能堅守獨立精神走過10年。這一年，我們的多項報導在社會發揮關鍵影響力，在10歲之際，我們也舉辦一系列活動和讀者分享這項里程碑。這份影響力報告，記錄了我們與無數讀者、支持夥伴共同成就的旅程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20200212172443-e31445bfccae7dd3bfec5cd3aebeec06-w400.jpg&q=75"></div><p align="center"><em>五個方法掌握報導者</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20200212172443-e31445bfccae7dd3bfec5cd3aebeec06-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>五個方法掌握報導者</em></p>
 
 想知道《報導者》今天發布了什麼報導嗎？總是因各式演算法而漏接《報導者》的最新消息嗎？別擔心，我們整理支持方案、Web App與Podcast等訂閱方法，讓你成為第一時間掌握《報導者》的人！
 

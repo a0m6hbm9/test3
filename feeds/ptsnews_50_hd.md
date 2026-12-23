@@ -1,3 +1,43 @@
+### 紐時：伊朗無人機內藏輝達晶片 疑透過中國、東南亞轉運
+
+*2026-12-23 16:56｜更新：2026-12-23 17:01｜吳仲安*
+
+紐時：伊朗無人機內藏輝達晶片 疑透過中國、東南亞轉運
+
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305782/conversions/IGtGwsg0WDkNIeNNxIlGkOFPlZZm8eZhJhQEAvqR-cover_lg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗製無人機（圖／AP）</em></p>
+
+《紐時》報導，美國情報機構近日在檢查伊朗製無人機時，發現機內裝有輝達晶片，據美國官員指出，該批晶片可能是透過中國及東南亞的中間商轉運取得。輝達方面對此回應，反對任何敵對軍事力量使用其產品，並支持打擊濫用的相關行動。
+
+《》報導，美國情報機構近日在攻擊駐中東美軍的伊朗製無人機中，發現內部裝有輝達晶片。由於美國早在1995年就已禁止向伊朗出售晶片，美官員表示，這些晶片可能是來自於東南亞及中國中間商，而伊朗獲得的輝達晶片為Jetson Orin及Jetson Thor系列，可應用於AI機器人平台等功能。
+
+報導指出，根據調查結果，這種走私晶片現象已十分普遍，當晶片進入中國後，後續便可能流向伊朗等貿易限制較為嚴格的國家。美國官員另提及，俄羅斯與中國同樣也以東南亞和其他地區作為轉運據點，獲取超微（AMD）生產的晶片。
+
+輝達發言人里佐（John Rizzo）對此回應，反對任何敵對軍事力量使用輝達產品，且也支持打擊濫用的行動。
+
+AMD則透過聲明表示，致力於保護美國國家安全，並強烈譴責未經授權使用其技術的行為，強調任何向伊朗運送AMD產品的行為都違反公司政策。美國情報單位拒絕發表評論；伊朗外交部則未回應相關內容。
+
+
+---
+### 檢方發動宜蘭信大水泥案第4波搜索 林姿妙準議員兒遭聲押
+
+*2026-12-23 16:45｜更新：2026-12-23 16:45｜謝承恩*
+
+檢方發動宜蘭信大水泥案第4波搜索 林姿妙準議員兒遭聲押
+
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305778/conversions/0upEx9K4PD2qn7Dv5tW3jskZvGYqBXMwnkOrtNv7-cover_lg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>宜蘭檢方偵辦信大水泥弊案，剛當選議員的縣長林姿妙長子林宜弘等3人遭聲請羈押禁見。（圖／林宜弘臉書）</em></p>
+
+宜蘭地檢署偵辦信大水泥交易弊案，22日兵分13路發動搜索，並約談宜蘭縣長林姿妙母子等13人。檢方訊後認定，剛當選宜蘭縣議員的林姿妙長子林宜弘，以及次子林佑澤、前立委楊吉雄等3人，涉犯《貪污治罪條例》等罪之罪嫌重大，於今（23）日向法院聲請羈押禁見。至於林姿妙則因身體不適送醫，檢方將擇期再訊問。
+
+宜蘭地檢署偵辦信大水泥交易弊案，22日兵分13路發動第4波搜索行動，並傳喚宜蘭縣長林姿妙等13名人到案說明。
+
+檢方經漏夜訊問後，23日宣布，同列為被告的前立委楊吉雄、林姿妙長子林宜弘及次子林佑澤等3人，因涉犯《貪污治罪條例》不違背職務受賄罪，以及違反《洗錢防制法》之罪嫌重大，有羈押之原因及必要，已諭令向法院聲請羈押禁見，預計今日下午召開羈押庭。
+
+此外，公昌工礦公司前、現任董事長陳正平與陳禹耕父子，則涉犯《貪污治罪條例》不違背職務行賄罪，以及《刑法》背信、行使業務登載不實文書、《洗錢防制法》等罪，檢方諭令均以100萬元交保；宜蘭縣長林姿妙則因身體不適送醫，檢方將擇期再訊問。
+
+而在遭聲押的3人中，林宜弘於本次九合一選舉中以無黨籍身分當選宜蘭縣議員，若遭法院裁定羈押，將無法於25日順利宣誓就職。
+
+
+---
 ### 食藥署公布事後避孕藥試辦規劃 藥局指示藥不需現場服藥
 
 *2026-12-23 15:52｜更新：2026-12-23 15:55｜吳仲安*
@@ -482,7 +522,7 @@ AI運算需求持續成長，對於先進晶片的封裝檢測要求也越來越
 
 新北泰山家具廠大火無人傷亡 消防籲鄰近民眾關閉門窗
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305729/conversions/TJh9BHsOP1HyekjH2PI8B4Unegel15tIk2HC6SE0-cover_lg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>（圖／警消提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305729%2Fconversions%2FTJh9BHsOP1HyekjH2PI8B4Unegel15tIk2HC6SE0-cover_lg.webp&q=75"></div><p align="center"><em>（圖／警消提供）</em></p>
 
 ?xml encoding="utf-8" ?
 
@@ -490,7 +530,7 @@ AI運算需求持續成長，對於先進晶片的封裝檢測要求也越來越
 
 新北市泰山區一處家具行今日清晨4時36分發生火警，2層樓鐵皮建築物全面燃燒，並延燒周邊免洗餐具包裝工廠等4棟建築，消防人員於上午6時54分控制火勢，初估燃燒面積約6000平方公尺，所幸無人傷亡。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305730/conversions/01MAGCPA089SBF3HJPWEF5SY6B-webp.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305730%2Fconversions%2F01MAGCPA089SBF3HJPWEF5SY6B-webp.webp&q=75"></div>
 
 新北市消防局長陳崇岳表示，因家具行縱深長，共派遣109車、280人，並出動雲梯車以高空射水灌救。由於該家具行所在地緊鄰加油站，現場第一時間已將閥門關閉，確保安全。
 
@@ -560,7 +600,7 @@ AI運算需求持續成長，對於先進晶片的封裝檢測要求也越來越
 
 日本商業界最近派出代表團前往中國，希望可以放寬關鍵原料的出口限制，恢復兩國先前的經貿往來。不過，高市早苗去（2025）年「台灣有事」發言的陰影仍在，中方表示，如果要恢復合作，就必須有良好的政治基礎。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305721/conversions/I5oUG6xjafCd2G64I9UR9uBcoqe3iBQUV2OMtlQO-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305721%2Fconversions%2FI5oUG6xjafCd2G64I9UR9uBcoqe3iBQUV2OMtlQO-cover_lg.webp&q=75"></div>
 
 包含80名商界領袖的日本關西經濟訪問團，最近前往北京，並在21日下午會見國務院副總理何立峰。
 
@@ -644,7 +684,7 @@ NHK記者寺田麻美報導，「中國目前內需疲軟，經濟有減速跡�
 
 南極企鵝為了生存，開始搬家。海冰不斷消融，有些皇帝企鵝跋涉數十公里，另覓育雛地點，頰帶企鵝的處境更不樂觀，族群數量銳減，而在澳洲塔斯馬尼亞，原生動物也面臨生存危機，威脅牠們的竟是四處遊蕩的貓。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305717/conversions/nfwPBWnY9Jj3nxFN0SCMAwy3yMbjBwawUkpnqf2f-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305717%2Fconversions%2FnfwPBWnY9Jj3nxFN0SCMAwy3yMbjBwawUkpnqf2f-cover_lg.webp&q=75"></div>
 
 毛茸茸的皇帝企鵝幼鳥依偎在成鳥身旁，得等到長出防水羽毛才能下海覓食，腳下的冰層就是牠們的育嬰室，但今（2026）年受聖嬰現象影響，南極部分地區海冰面積再創新低，有些皇帝企鵝乾脆舉家搬遷。
 
@@ -686,7 +726,7 @@ NHK記者寺田麻美報導，「中國目前內需疲軟，經濟有減速跡�
 
 國民黨呼籲最高法院正視犯罪惡性，並要求政府全面檢討外役監遴選與脫逃通報機制；民進黨團則表示尊重司法獨立，但也認為司法判決應接受社會公評，支持檢方依法提起第三審上訴。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305534/conversions/BI82gEnqaGh9gnROiCJgbnwZvPp8tVC16hdNXfbm-og_jpg.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>林信吾殺警案二審改判無期 事件始末與判決理由一次看 ｜ 公視新聞 PNN</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305534%2Fconversions%2FBI82gEnqaGh9gnROiCJgbnwZvPp8tVC16hdNXfbm-og_jpg.jpg&q=75"></div><p align="center"><em>林信吾殺警案二審改判無期 事件始末與判決理由一次看 ｜ 公視新聞 PNN</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
 
@@ -748,7 +788,7 @@ OpenAI最新的航海家計畫，首先推出的功能強大的模型GPT-Ada，�
 
 歲末年終不少人計畫出國旅遊，不過需留意中東呼吸症候群冠狀病毒感染症（MERS），因為世界衛生組織WHO日前公布中國新疆有3例MERS確定病例，其中1例死亡，而這也是中國自2015年以來首度報告MERS病例，我國疾管署除了發布旅遊疫情警示，強化邊境檢疫，22日更發布醫界通函，要求醫療院所提高警覺，防範院內感染。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305420/40PNtRipAdMeLYo3SL77Cxv5UQIawQWyks4EzVry.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國新疆3人確診MERS 其中1人死亡 ｜ 公視新聞 PNN</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305420%2F40PNtRipAdMeLYo3SL77Cxv5UQIawQWyks4EzVry.jpg&q=75"></div><p align="center"><em>中國新疆3人確診MERS 其中1人死亡 ｜ 公視新聞 PNN</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
 
@@ -796,7 +836,7 @@ OpenAI最新的航海家計畫，首先推出的功能強大的模型GPT-Ada，�
 
 在缺乏腹地的台中雪稜山屋周邊，罹難者遺體只能透過吊掛後送，65歲趙姓男子隨登山團攀登中央尖山，途中因失溫請求救援，不幸在21日失去呼吸心跳，22日上午遺體才運出。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305647/conversions/82eEbuG3KYxCjZXeijbUkzoMV632eMuDSXdwQ15o-og_jpg.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>六旬男攀中央尖山失溫罹難 直升機吊掛遺體下山 ｜ 公視新聞 PNN</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305647%2Fconversions%2F82eEbuG3KYxCjZXeijbUkzoMV632eMuDSXdwQ15o-og_jpg.jpg&q=75"></div><p align="center"><em>六旬男攀中央尖山失溫罹難 直升機吊掛遺體下山 ｜ 公視新聞 PNN</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
 
@@ -862,7 +902,7 @@ VOLVO國際富豪汽車發出聲明表示，高度重視交通部公布之事故
 
 衛福部表示，後續將研議相關子法及配套措施，並加強醫事人員教育訓練，落實病人醫療自主及善終權益。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305653/conversions/NScnlefvK0pRO3g1MW4y6oPqsBR9Ip7BkpNp7qpL-og_jpg.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>《病人自主權利法》修正案三讀 預立醫療決定家屬不得代撤 ｜ 公視新聞 PNN</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305653%2Fconversions%2FNScnlefvK0pRO3g1MW4y6oPqsBR9Ip7BkpNp7qpL-og_jpg.jpg&q=75"></div><p align="center"><em>《病人自主權利法》修正案三讀 預立醫療決定家屬不得代撤 ｜ 公視新聞 PNN</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
 
@@ -932,7 +972,7 @@ VOLVO國際富豪汽車發出聲明表示，高度重視交通部公布之事故
 
 聲援民眾高舉「為喬安討回公道」的標語，49歲的喬安在家人陪同下走進法院。這起被各界廣泛拿來與法國「吉賽兒畢立可案」集體迷姦案，相提並論的案件21日宣判。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/213735/conversions/cover-big.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>法國夫坦承下藥迷暈妻 使其失去意識遭人性侵 ｜ 公視新聞 PNN</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F213735%2Fconversions%2Fcover-big.webp&q=75"></div><p align="center"><em>法國夫坦承下藥迷暈妻 使其失去意識遭人性侵 ｜ 公視新聞 PNN</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
 
@@ -1052,7 +1092,7 @@ VOLVO國際富豪汽車發出聲明表示，高度重視交通部公布之事故
 
 黃敏惠等人搶先試乘，林鐵睽違42年、繼阿里山號之後，打造的新一代主力列車森里號，將於明年元旦投入營運，它的加入預計將能再帶動一波林鐵運量。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305089/GovgQXkNqWkNdgedNttpzqN6jqbO0ysZKe6w4RLu.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>阿里山林鐵「森里號」1/1上路 每日增開往返各1班次列車 ｜ 公視新聞 PNN</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305089%2FGovgQXkNqWkNdgedNttpzqN6jqbO0ysZKe6w4RLu.jpg&q=75"></div><p align="center"><em>阿里山林鐵「森里號」1/1上路 每日增開往返各1班次列車 ｜ 公視新聞 PNN</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
 
@@ -1082,7 +1122,7 @@ VOLVO國際富豪汽車發出聲明表示，高度重視交通部公布之事故
 
 立法院今（22）日三讀通過《病人自主權利法》部分條文修正案，修法重點包括明定關係人不得妨礙醫療機構執行病人預立之醫療決定，也不得代為撤回或變更；擴大預立醫療照護諮商服務提供者；開放以電子文件形式簽署預立醫療決定，以及增列「最低意識狀態」為適用預立醫療之臨床條件。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305653/conversions/NScnlefvK0pRO3g1MW4y6oPqsBR9Ip7BkpNp7qpL-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305653%2Fconversions%2FNScnlefvK0pRO3g1MW4y6oPqsBR9Ip7BkpNp7qpL-cover_lg.webp&q=75"></div>
 
 《病人自主權利法》部分條文修正案於8月朝野協商取得共識後，今日在立院正式三讀通過，修正內容涵蓋8條預立醫療決定之相關條文。
 
@@ -1115,35 +1155,3 @@ Dưới sức ép lớn từ chính phủ, tập đoàn NVIDIA buộc phải là
 ==Tổng thống Mỹ Donald Trump (16/12/2026)== Họ nói Jensen Huang sẽ không bao giờ làm việc cho Trung Quốc. Nếu các ông đối xử quá đáng với ông ấy ông ấy cũng có quyền đi làm việc cho Trung Quốc, đúng không nào?
 
 Trong bài bình luận ngày 19/12, Bloomberg lật lại một tiền lệ đáng suy ngẫm từ thập niên 1950, khi kỹ sư hàng không vũ trụ hàng đầu của Mỹ - ông Tiền Học Sâm, từng bị quản thúc và trục xuất giữa làn sóng "Nỗi sợ Đỏ", để rồi sau khi hồi hương lại đặt nền móng trở thành "cha đẻ của ngành tên lửa Trung Quốc". Đặt song song với bối cảnh hiện tại, hãng tin này cảnh báo việc gia tăng hạn chế công nghệ chip và xuất khẩu sang Trung Quốc có thể khiến Mỹ phải đối mặt với các biện pháp trả đũa từ Bắc Kinh.
-
-
----
-### Trung Quốc chừa sẵn đất nhà ga cho Kim Môn tại sân bay Tường An
-
-*2026-12-22 19:27｜Tố Nga*
-
-Sân bay Tường An, Hạ Môn Trung Quốc dự kiến sẽ đi vào hoạt động từ tháng 1 năm sau, với khoảng cách đến đảo Kim Môn của Đài Loan chỉ khoảng 3 km tại điểm gần nhất. Do vùng trời khai thác chồng lấn, dự án làm dấy lên lo ngại về an toàn hàng không. Đáng chú ý, Trung Quốc còn tuyên bố dành sẵn quỹ đất xây nhà ga riêng cho Kim Môn, trong khi cầu Kim Hạ cũng chừa sẵn điểm kết nối sang đảo này. Quan chức quốc phòng Đài Loan nghi ngờ, cây cầu có thể là một phần trong kế hoạch của Trung Quốc nhằm chiếm đóng Kim Môn.
-
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305669/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
-
-Ngày 21/12, Sở Tuần tra biển tổ chức lễ tiếp nhận tàu tuần tra đa năng thế hệ mới. Bên cạnh công tác chống buôn lậu, bài toán nặng nề nhất của lực lượng vẫn là ngăn chặn tàu hải cảnh Trung Quốc áp sát và quấy nhiễu, trong đó điểm nóng nhất là Kim Môn, nơi chỉ cách Hạ Môn (Trung Quốc) khoảng 2 km. Nỗi lo càng bị khoét sâu khi Sân bay Tường An tại Hạ Môn sắp vận hành từ 21/1 năm sau, cộng thêm chi tiết công trình cầu Kim Hạ của phía Trung Quốc đã chừa sẵn điểm đấu nối vượt biển sang Kim Môn. Những hạ tầng này khiến giới chức an ninh quốc gia đặt dấu hỏi lớn về nguy cơ dọn đường cho mục tiêu quân sự tại Kim Môn.
-
-==Tổng thư ký Ngô Chiêu Tiếp // Ủy ban An ninh Quốc gia Đài Loan== Do nằm rất gần Kim Môn nên chúng ta bắt buộc phải đảm bảo an toàn hàng hải và hàng không cho Kim Môn. Nội dung này đã được thông qua đàm phán nhằm bảo đảm an toàn lưu thông của chúng ta.
-
-Giới chuyên gia quân sự nhận định cả Sân bay Tường An lẫn cầu Kim Hạ đều có thể tác động nhất định tới an ninh quốc gia. Tuy nhiên, xét về chiến lược, mối lo lớn hơn là khả năng quân đội Trung Quốc dùng thiết bị bay không người lái, thậm chí mở đợt đổ bộ đường biển để quấy nhiễu và tấn công Kim Môn.
-
-==Ông Trần Quốc Minh // Chủ nhiệm phóng viên Tạp chí Phòng vệ Toàn cầu== Nói thẳng ra, để tấn công Kim Môn không cần đến quá nhiều căn cứ tiền phương như vậy. Kim Môn từ lâu đã nằm trong tầm hỏa lực của các loại thiết bị bay không người lái cỡ nhỏ của Trung Quốc. Trung Quốc chỉ cần ngắt nguồn cung cấp nước từ phía Hạ Môn là xong.
-
-Theo phân tích của chuyên gia, Sân bay Tường An nằm trong phạm vi hỏa lực pháo binh của quân đội Đài Loan tại Kim Môn; nếu quân đội Trung Quốc khai thác sân bay này làm bàn đạp tấn công, thì chiến đấu cơ của họ sẽ có thể bị phá hủy. Trong kịch bản bộ binh Trung Quốc tìm cách vượt cầu Kim Hạ để xâm nhập, phía Đài Loan cũng có thể đánh sập công trình này nhằm cắt đứt đường tiến công. Dù vậy, các chuyên gia nhấn mạnh chính phủ vẫn phải xây dựng nhiều lớp phòng thủ để chủ động trước mọi biến số bất ngờ.
-
-
----
-### "Đổ mồ hôi nhận quà": Hơn 50.000 người trúng thưởng
-
-*2026-12-22 19:27｜Liên Hương*
-
-Nhằm khuyến khích người dân rèn luyện sức khỏe, Bộ Thể thao Đài Loan đã triển khai chương trình "Đổ mồ hôi nhận quà" từ ngày 1/9. Hôm nay, chương trình đã bốc thăm chọn ra hơn 51.000 người may mắn nhận phiếu thể thao trị giá 500 Đài tệ, trong số hơn 560.000 người đạt chứng nhận Vàng. Sang năm sau, chương trình sẽ được tích hợp với cơ chế phiếu thể thao, triển khai theo bốn mùa với các nhiệm vụ vận động tương ứng.
-
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305668/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
-
-Vận động viên cầu lông từng giành huy chương vàng Olympic, đã trực tiếp tham gia bốc thăm, chọn ra 51.147 người may mắn, với tỷ lệ trúng thưởng khoảng 9%. Người trúng thưởng có thể nhận phiếu trên trang web Dòngzī từ ngày 18/1 năm sau. Từ năm 2027, chương trình sẽ được tích hợp vào cơ chế phiếu thể thao và triển khai theo bốn mùa trong năm. Người dân hoàn thành nhiệm vụ luyện tập thể chất hằng tuần và vượt qua khâu xét duyệt sẽ được nhận phiếu thể thao trị giá 50 Đài tệ, với 2 triệu suất mỗi mùa. Trong khi đó, tổng số tiền phiếu thể thao được sử dụng trong năm nay đã đạt khoảng 112 triệu Đài tệ. Người dân cần sử dụng hết số phiếu còn lại trước khi kết thúc năm.

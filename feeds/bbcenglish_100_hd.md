@@ -8,9 +8,9 @@ After starting out as 6'4" Californian cowboy, Clint Eastwood took on a variety 
 ---
 ### Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire
 
-*2026-12-23 07:21*
+*2026-12-23 09:23*
 
-In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.
+Those killed include a mother and two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.
 
 
 ---
@@ -174,19 +174,11 @@ Former staff from a chain of cat cafes have accused the business of mistreating 
 
 
 ---
-### Rapper 50 Cent pardoned of drug-related crimes he committed at 19
+### Woman charged with murder after death of 60-year-old
 
-*2026-12-22 22:37*
+*2026-12-23 09:19*
 
-The Grammy Award winner, 51, says the non-violent offences still posed "very real barriers" in his life and career.
-
-
----
-### Teenager found with fatal stab wounds after crash
-
-*2026-12-22 17:14*
-
-Police were called to reports of a crash and found a 17-year-old with stab wounds.
+Police were called to The Esplanade, Penmaenmawr, where a woman was taken to hospital but later died.
 
 
 ---
@@ -203,6 +195,14 @@ The ex-prime minister, who went into exile after a brutal crackdown on anti-gove
 *2026-12-23 03:45*
 
 Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.
+
+
+---
+### Teenager found with fatal stab wounds after crash
+
+*2026-12-22 17:14*
+
+Police were called to reports of a crash and found a 17-year-old with stab wounds.
 
 
 ---
@@ -243,6 +243,22 @@ From roads and supermarkets to GPs and dentists, here's all you need to know abo
 *2025-04-30 14:04*
 
 Top stories, breaking news, live reporting, and follow news topics that match your interests
+
+
+---
+### RAYE performs her Mercury Prize-winning album with a live orchestra
+
+*2026-12-23 00:52*
+
+RAYE live at the Royal Albert Hall with the Heritage Orchestra and Flames Collective choir
+
+
+---
+### Famous fans celebrate 50 years of Aardman's animation magic
+
+*2026-12-21 22:01*
+
+50 years of making a scene. Celebrating the creativity, characters and craft of Aardman
 
 
 ---

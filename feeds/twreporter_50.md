@@ -796,11 +796,11 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 有些人抱怨台灣拍戲沒有好題材，但這些人卻找到了「台灣大學醫學院綠島分院」在荒島開出一朵花的故事。不過，從歷史劇變複合醫療劇怎麼拍？如何面對「加害者洗白」的自我質疑？甚至在上映前迎來立委以此劇為由凍刪預算的壓力⋯⋯
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20170225130308-971530a2141f49e095b8c9570c1116ad-mobile.png?w=800&ssl=1&quality=60"></div><p align="center"><em>政治創傷主圖2</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20170225130308-971530a2141f49e095b8c9570c1116ad-mobile.png?w=800&ssl=1&quality=65"></div><p align="center"><em>政治創傷主圖2</em></p>
 
 二二八事件、白色恐怖的歷史，是一個時代的集體創傷，數十年的時光都難以撫平傷痕。受難者與家屬得承擔那些未被處理的政治創傷，而整個社會也失去同情的能力。
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20170224174625-06b684789543041e2fd8638a1a82cfec-mobile.png?w=800&ssl=1&quality=60"></div><p align="center"><em>尋找政治隱傷者──父親影子下的女兒們</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20170224174625-06b684789543041e2fd8638a1a82cfec-mobile.png?w=800&ssl=1&quality=65"></div><p align="center"><em>尋找政治隱傷者──父親影子下的女兒們</em></p>
 
 在父親「被消失」以及「回來後」不順遂的歲月中，永遠是母親撐起家的重擔，與母親之間的拉扯，橫亙在女兒們最重要的成長階段。
 
@@ -842,7 +842,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 教育現場中的課堂衝突，是許多親師共同面臨的棘手難題。不少特教老師為了更理解行為問題背後的需求，選擇進修成為情支教師，跨校服務嚴重個案。他們如何與親師及孩子合作，重新找到方向？過程中遇到哪些考驗？
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261217202226-922236a062f291ea6261d26895b5c84a-mobile.png?w=800&ssl=1&quality=70"></div><p align="center"><em>日前，一場「預防與化解校園衝突」的研習中，與會講者分享：「出問題的孩子通常是環境裡最弱的孩子，他的行為是在發聲與求救。」當遇上這樣的高難度個案，便需要孩子周遭大人跨專業合作。（攝影／陳曉威；設計／黃禹禛）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261217202226-922236a062f291ea6261d26895b5c84a-mobile.png?w=800&ssl=1&quality=75"></div><p align="center"><em>日前，一場「預防與化解校園衝突」的研習中，與會講者分享：「出問題的孩子通常是環境裡最弱的孩子，他的行為是在發聲與求救。」當遇上這樣的高難度個案，便需要孩子周遭大人跨專業合作。（攝影／陳曉威；設計／黃禹禛）</em></p>
 
 近年來，教育現場挑戰日益加劇，其中尤以 課堂衝突 ，是許多親師共同面臨的棘手難題。無論普通生或特教生，都可能出現情緒行為問題，除了第一時間的危機處理，如何理解行為背後的需求、避免衝突一再發生，也同樣重要。不少特教老師為了更理解行為問題背後的需求，選擇進修成為「情緒及行為問題專業支援種子教師」（情支教師），跨校服務嚴重個案──透過密集訪視、觀察，陪伴學校與家庭調整環境及互動方式，讓孩子逐步建立情緒調節能力，更好地融入群體。
 
@@ -1306,7 +1306,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 當「特教生入班」已成常態，「融合教育」更需系統性的配套，建立教師支持與合理調整機制，讓教育工作者有能力、有資源回應學生的特殊需求。這不只是特教老師的責任，更是政府、學校與家長、特教孩子都要共同面對的問題。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240105211944-6632ee3c55f1ca307740fead079e5bcd-w400.jpg&q=75"></div><p align="center"><em>【新北國三生殺人案】深入教育與司法現場，看「管」與「教」權利拔河</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20240105211944-6632ee3c55f1ca307740fead079e5bcd-w400.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>【新北國三生殺人案】深入教育與司法現場，看「管」與「教」權利拔河</em></p>
 
 30年來，台灣校園走向開放，重視兒少主體權，對遊走法律邊緣的少年採「行政輔導先行，司法為後盾」處遇模式。立意雖好，配套卻尚未確實跟上。新北國中生殺人案，逼社會再次面對司法、教學和家庭功能的震盪和不足之處。
 
@@ -3608,7 +3608,7 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 陽明交大土木工程學系副教授趙韋安解釋，當米克拉颱風可能帶來大雨讓堰塞湖溢流時間提前，應變團隊在極短時間內能做的只有撤離；但颱風帶來的預期雨量不如預期，溢流時間往後延，就有時間派出特遣隊，尋找更靠近堰塞湖的地點以及通訊良好的地方，後續才能在較近的位置使用無人機空中勘察並快速回傳影像，更精確掌握堰塞湖狀況，「有多少應變時間，規劃能做多少事。」
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20260722202445-c3907c9b2bdd39ddc90597c58e81f37b-mobile.png?w=800&ssl=1&quality=45"></div>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20260722202445-c3907c9b2bdd39ddc90597c58e81f37b-mobile.png?w=800&ssl=1&quality=55"></div>
 
 不過，6月25日的實際降雨量不如預期，堰塞湖的水位持續維持在3成左右，且中央氣象署預報雨量又下修，6月26日下午4點花蓮分署解除黃色警戒，預估不會在48小時內溢流，花蓮縣政府的災害應變中心降為常態開設，預警性疏散的居民也得以返家。
 
@@ -3812,7 +3812,7 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 《報導者》根據警政署開放資料，盤點發生在全台119個圓環的4,696筆不重複傷亡事故數據，並依照圓環的大小、車道配置、常發生的事故類型分析，整理出台灣大車流量圓環設計的三大潛在安全問題。
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20251223213014-ea8a43ce6f6c0a33690e68ddb802f93e-w400.png?w=800&ssl=1&quality=70"></div><p align="center"><em>2025圓環體檢_設計_新</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20251223213014-ea8a43ce6f6c0a33690e68ddb802f93e-w400.png?w=800&ssl=1&quality=75"></div><p align="center"><em>2025圓環體檢_設計_新</em></p>
 
 翻開台灣圓環改造年表，從2022年台南歸仁圓環以來，全台共有11個新設置、或舊圓環大幅度更新標誌標線、或從正交改為圓環⋯⋯本文分析這些變革的成效，也作為其他路口改造的參考。
 
@@ -3988,7 +3988,7 @@ SoundOn｜ https://bit.ly/39XGpdy
 
 《報導者》能持續不受任何政治與廣告干預走到現在，仰賴所有捐款者的支持。我們深知自己還有許多不足之處，期待所有讀者、捐款者給予鞭策指教。希望每一筆捐款匯聚成持續改變的力量，與我們一起走更長遠的路。
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20210208145233-fcf73a95c56d6ec43939c0408bbaf27c-mobile.JPG?w=800&ssl=1&quality=55"></div><p align="center"><em>2020影響力報告內頁圖</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20210208145233-fcf73a95c56d6ec43939c0408bbaf27c-mobile.JPG?w=800&ssl=1&quality=60"></div><p align="center"><em>2020影響力報告內頁圖</em></p>
 
 創立4年、獲得超過40座國內外專業新聞獎項之後，《報導者》第一份影響力報告出爐，完整呈現《報導者》走過的路。
 
@@ -4008,7 +4008,7 @@ SoundOn｜ https://bit.ly/39XGpdy
 
 2025年是帶著感謝的一年。感謝讀者的支持與受訪者的信任，讓我們能堅守獨立精神走過10年。這一年，我們的多項報導在社會發揮關鍵影響力，在10歲之際，我們也舉辦一系列活動和讀者分享這項里程碑。這份影響力報告，記錄了我們與無數讀者、支持夥伴共同成就的旅程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20200212172443-e31445bfccae7dd3bfec5cd3aebeec06-w400.jpg&q=75"></div><p align="center"><em>五個方法掌握報導者</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20200212172443-e31445bfccae7dd3bfec5cd3aebeec06-w400.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>五個方法掌握報導者</em></p>
 
 想知道《報導者》今天發布了什麼報導嗎？總是因各式演算法而漏接《報導者》的最新消息嗎？別擔心，我們整理支持方案、Web App與Podcast等訂閱方法，讓你成為第一時間掌握《報導者》的人！
 

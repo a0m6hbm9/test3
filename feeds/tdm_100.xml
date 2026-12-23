@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.tdm.com.mo/zh-hant/news</id>
   <title>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</title>
-  <updated>2026-12-23T17:16:00+00:00</updated>
+  <updated>2026-12-23T17:36:00+00:00</updated>
   <author>
     <name>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</name>
   </author>
@@ -35,6 +35,22 @@
     <published>2026-12-23T09:42:00+00:00</published>
   </entry>
   <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1275993</id>
+    <title>債券通“南向通”正式輻射澳門市場</title>
+    <updated>2026-12-23T17:16:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8b9bac9cdba992002ae78fda3aac4333.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p>(澳門電台消息) 債券通“南向通”今日(23日)起正式輻射澳門債券市場，內地合資格機構投資者可透過相關渠道，以及港澳兩地中央證券託管系統聯網機制，直接參與澳門債券市場。相關宣介會今日在上海舉行。
+</p>
+<p>金融管理局表示，澳門是香港以外首個境外巿場，被債券通“南向通＂基礎設施模式輻射覆蓋，相關安排有助進一步拓寬澳門債券市場投資者基礎、提升二級市場活躍度的同時，為內地資金境外資產配置提供新選擇。當局將以此為新起點，進一步發揮中國與葡語國家“精準聯繫人”的橋樑作用，豐富債券產品供給、完善金融基礎設施等，鞏固“中葡金融服務平台”功能。 (何霆軒  雷翠雲)
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1275993"/>
+    <published>2026-12-23T17:16:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1275852</id>
     <title>網安法修訂研擴受監管行業</title>
     <updated>2026-12-23T11:45:00+00:00</updated>
@@ -51,30 +67,6 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1275852"/>
     <published>2026-12-23T11:45:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1275825</id>
-    <title>A區4公屋停車場設逾2600泊位</title>
-    <updated>2026-12-23T10:19:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e3d808aedeee987f3d5c784b4c5bc634.jpg?w=800&ssl=1&quality=60"/>
-</p>
-<p align="center"><img loading="lazy" src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/fa3353f979d54af10546578b19234f73.jpg?w=800&ssl=1&quality=75"/>
-</p>
-<p align="center"><img loading="lazy" src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/fdd208d702fd89ab7928c5a774702f9f.jpg?w=800&ssl=1&quality=75"/>
-</p>
-<p align="center"><img loading="lazy" src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/31f96038ddb5ba942f863cb258fcb104.jpg?w=800&ssl=1&quality=75"/>
-</p>
-<p>(澳門電台消息) 新城 A區經屋東榮大廈、東達大廈，以及社屋東安樓、東康樓的公共停車場合共提供 2,666個泊車位，按半小時收費，並採用日間及夜間封頂收費模式。
-</p>
-<p>行政長官批示核准 4幢大廈的停車場規章，自公布翌日起生效。其中東榮大廈提供 645個車位，分別 316個私家車及 329個電單車位，停車場出入口位於濠江大馬路。東達大廈車位 1,317個，分別私家車位 627個，電單車位 690個，停車場出入口在東城第一街。東安樓泊位共 434個，東康樓泊位 270個，私家車和電單車位各佔一半，停車場出入口均設於鏡海大馬路。
-</p>
-<p>收費方面，私家車日間每半小時 3元、夜間 1.5元；電單車日間 1元、夜間 0.5元，最多可連續停泊8天。私家車日間封頂收費 48元、夜間 24元；電單車日間封頂 12元、夜間 6元。 (何嘉敏  梁舒婷)
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1275825"/>
-    <published>2026-12-23T10:19:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1275795</id>
@@ -250,20 +242,118 @@
     <published>2026-12-21T15:46:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1275993</id>
-    <title>債券通“南向通”正式輻射澳門市場</title>
-    <updated>2026-12-23T17:16:00+00:00</updated>
+    <id>https://www.tdm.com.mo/zh-hant/news/1276011</id>
+    <title>筷子基近聖瑪大肋納學校路段下週一起臨時封閉</title>
+    <updated>2026-12-23T17:36:00+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8b9bac9cdba992002ae78fda3aac4333.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f9776a42b62a535147ddd287537a661a.jpg?w=800&ssl=1&quality=75"/>
 </p>
-<p>(澳門電台消息) 債券通“南向通”今日(23日)起正式輻射澳門債券市場，內地合資格機構投資者可透過相關渠道，以及港澳兩地中央證券託管系統聯網機制，直接參與澳門債券市場。相關宣介會今日在上海舉行。
+<p align="center"><img loading="lazy" src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/79d55d49da6e8aec95aa9c7b02ee4ed8.jpg?w=800&ssl=1&quality=75"/>
 </p>
-<p>金融管理局表示，澳門是香港以外首個境外巿場，被債券通“南向通＂基礎設施模式輻射覆蓋，相關安排有助進一步拓寬澳門債券市場投資者基礎、提升二級市場活躍度的同時，為內地資金境外資產配置提供新選擇。當局將以此為新起點，進一步發揮中國與葡語國家“精準聯繫人”的橋樑作用，豐富債券產品供給、完善金融基礎設施等，鞏固“中葡金融服務平台”功能。 (何霆軒  雷翠雲)
+<p>(澳門電台消息) 筷子基近聖瑪大肋納學校的一段沙梨頭南街，下週一(28日)上午 10時至下週四(31日)下午 5時臨時封閉交通，配合路面瀝青重鋪工程。屆時相關路段將改為無出口道路，前往沙梨頭南街方向需繞道行駛。
+</p>
+<p>巴士方面，1A及 32路線將臨時不停靠“俾若翰街/綠楊花園”站，乘客可使用“船澳街”及“沙梨頭南街/蘭花前地”站。 (陳彩新  雷翠雲)
 </p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1275993"/>
-    <published>2026-12-23T17:16:00+00:00</published>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1276011"/>
+    <published>2026-12-23T17:36:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1276008</id>
+    <title>至下午5時39.8萬人次出入境</title>
+    <updated>2026-12-23T17:31:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a970c716285d46ded1773a90a6d6e263.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p>(澳門電台消息) 治安警公布，今日(23日)截至下午 5時，各口岸共錄得 39.8萬人次出入境，當中入境 23.8萬人次，出境 15.9萬人次。
+</p>
+<p>期內有 9.4萬人次旅客入境，主要行經關閘口岸、港珠澳大橋口岸；出境旅客則有 5.5萬人次。 (陳彩新  雷翠雲)
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1276008"/>
+    <published>2026-12-23T17:31:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1276005</id>
+    <title>拉斯維加斯獲批准成立球隊加入NBA</title>
+    <updated>2026-12-23T17:30:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p>
+  <p>NBA官方宣布，批准拉斯維加斯成立新球隊，聯盟將會擴軍至31隊角逐，預計2029年開始實行。
+  </p>
+  <p>NBA在官方網站發布消息，聯盟理事會投票一致通過擴軍方案，批准拉斯維加斯成立新球隊，預計2029至2030球季亮相，由一間著名跨國零售企業的家族成員取得經營權，擔任班主。NBA總裁亞當施華表示拉斯維加斯是全球最具活力的體育與娛樂市場之一，非常高興能夠將NBA帶到這座城市。聯盟對上一次擴軍已要追溯到2004至2005球季，當時夏洛特山貓加入NBA，其後改名為夏洛特黃蜂，即自2004年起NBA一直維持30支球隊角逐，隨著拉斯維加斯組軍加入，聯盟將會擴充至31隊。
+  </p>
+  <p>美國西部城市拉斯維加斯號稱“世界娛樂之都”，過往曾為NBA承辦多項比賽，包括夏季聯賽、明星賽及NBA盃決賽等，據報道，除了拉斯維加斯外，另一個西岸城市西雅圖亦有機會組建球隊重返NBA,目前仍在協商中。
+  </p>
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1276005"/>
+    <published>2026-12-23T17:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1276002</id>
+    <title>黎家盈:“天宮課堂”港澳專場印象深刻</title>
+    <updated>2026-12-23T17:29:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p>
+  <p>神舟二十三號航天員張志遠、黎家盈，以及神舟二十四號巴基斯坦航天員齊尚‧阿里，上月底返回地球後首次公開露面。黎家盈表示，在軌駐留期間最令她印象深刻的，是主講“天宮課堂”港澳專場。
+  </p>
+  <p><br />
+神舟二十三號航天員黎家盈：“讓我印象最深刻的是作為太空教師，主講“天宮課堂”港澳專場，以自己的親身經歷，去點亮更多青少年的航天夢。可以代表香港參加國家任務，這是全體香港市民的光榮，感恩祖國、感恩（香港）特區政府、感恩隊友，感謝所有支持和關心我的人。”
+  </p>
+  <p><br />
+至於作為首位進駐到中國空間站的外國航天員，巴基斯坦籍的阿里表示，衷心感謝中巴兩國人民，對本次聯合飛行任務的關注。
+  </p>
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1276002"/>
+    <published>2026-12-23T17:29:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1275963</id>
+    <title>賓錫抵達澳洲珀斯備戰聯合盃網球團體賽</title>
+    <updated>2026-12-23T17:14:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p>
+  <p>瑞士名將賓錫抵達澳洲珀斯，準備參加明年1月展開的聯合盃網球團體賽。
+  </p>
+  <p>世界排名20位的賓錫 今年十月因右腳受傷，提前結束賽季，不過經過休養後，表示已經完全康復，準備好帶領瑞士衝擊隊史首個聯合盃，上周末在印度舉行世界網球聯賽，賓錫亦有參加，目前已經抵達澳洲全力備戰聯合盃。
+  </p>
+  <p>瑞士網球員賓錫：“那只是在最後一站比賽時出現的一點小傷。並不是什麼嚴重的問題。我在家休養得很好。也很享受在家的時光。現在我已經準備好重新出發了。”
+  </p>
+  <p>瑞士上屆在決賽不敵波蘭。屈居亞軍，而隨著三個大滿貫得主華連卡退役，賓錫今次將要肩負起更大的領軍任務，她坦言團隊氣氛確實會有所不同。
+  </p>
+  <p>瑞士網球員賓錫：“確實會有一點不一樣，沒有華連卡，我們大家一定都會很想念他，但希望瑞士隊內，依然能保持很好的氛圍，努力打出精彩的網球。”
+  </p>
+  <p>新一季聯合盃將於2027年元旦日開鑼，繼續有18隊角逐，分為珀斯與悉尼兩個賽區，進行單循環分組賽，六個小組首名及各城市成績最佳次名，出線八強，身處E組的瑞士首戰將硬撼波蘭。<br />
+  </p>
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1275963"/>
+    <published>2026-12-23T17:14:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1275990</id>
+    <title>1男1女涉醉駕移送法辦</title>
+    <updated>2026-12-23T17:12:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3221581ea233b87e7cfe2ac37116031a.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p>(澳門電台消息) 治安警分別揭發 1男 1女駕駛者涉嫌醉酒駕駛，已將 2人移交檢察院偵辦。
+</p>
+<p>案情顯示，治安警上週五(18日)於南灣區查車截查 1輛電單車，發現 30歲的男駕駛者滿身酒氣，經酒精呼氣測試，每公升血液酒精含量 1.39克，屬醉駛，有人承認事發前消遣時曾飲酒。治安警稱，嫌疑人只有私家車牌而沒有電單車牌，亦被檢控。
+</p>
+<p>治安警上週六凌晨於處理羅理基博士大馬路交通事故中，揭發 30多歲的女駕駛者涉嫌醉駕，經酒精呼氣測試，每公升血液酒精含量 2.49克。她供稱曾於卡拉 OK消遣時飲酒，事故亦導致花槽和石壆明顯毀損，警方已對她作出檢控。(陳依琳  郭錦冰  林智文)
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1275990"/>
+    <published>2026-12-23T17:12:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1275984</id>
@@ -380,7 +470,7 @@
 </p>
 <p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8edecb4bfadd1b5227060f726da8ecd7.jpg&q=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8d7f03ff6cefdbc1f16f380778809254.jpg?w=800&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8d7f03ff6cefdbc1f16f380778809254.jpg&q=35"/>
 </p>
 <p>(澳門電台消息) 公共建設局表示，鑑於本月(12月)曾罕見發出紅色暴雨警告信號，面對極端天氣常態化挑戰，已常態化實施全年暴雨應急渠務工作，確保在突發強降雨下能迅速派員應對疏導積水。
 </p>
@@ -882,15 +972,39 @@
     <published>2026-12-23T10:46:00+00:00</published>
   </entry>
   <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1275825</id>
+    <title>A區4公屋停車場設逾2600泊位</title>
+    <updated>2026-12-23T10:19:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e3d808aedeee987f3d5c784b4c5bc634.jpg?w=800&ssl=1&quality=60"/>
+</p>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/fa3353f979d54af10546578b19234f73.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/fdd208d702fd89ab7928c5a774702f9f.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/31f96038ddb5ba942f863cb258fcb104.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p>(澳門電台消息) 新城 A區經屋東榮大廈、東達大廈，以及社屋東安樓、東康樓的公共停車場合共提供 2,666個泊車位，按半小時收費，並採用日間及夜間封頂收費模式。
+</p>
+<p>行政長官批示核准 4幢大廈的停車場規章，自公布翌日起生效。其中東榮大廈提供 645個車位，分別 316個私家車及 329個電單車位，停車場出入口位於濠江大馬路。東達大廈車位 1,317個，分別私家車位 627個，電單車位 690個，停車場出入口在東城第一街。東安樓泊位共 434個，東康樓泊位 270個，私家車和電單車位各佔一半，停車場出入口均設於鏡海大馬路。
+</p>
+<p>收費方面，私家車日間每半小時 3元、夜間 1.5元；電單車日間 1元、夜間 0.5元，最多可連續停泊8天。私家車日間封頂收費 48元、夜間 24元；電單車日間封頂 12元、夜間 6元。 (何嘉敏  梁舒婷)
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1275825"/>
+    <published>2026-12-23T10:19:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1275822</id>
     <title>平安夜8條巴士路線延長服務時間</title>
     <updated>2026-12-23T10:09:00+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F05f4b4eed3170d8b636ab0d046f47d80.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/05f4b4eed3170d8b636ab0d046f47d80.jpg?w=800&ssl=1&quality=75"/>
 </p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb3f9a0305de05189c2277ffeedc67e77.jpg&q=75"/>
+<p align="center"><img loading="lazy" src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b3f9a0305de05189c2277ffeedc67e77.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 交通事務局表示，因應聖誕假期市民出行需求增加，提前協調兩巴加強服務，週四(24日)平安夜 8條日間路線的尾班車開出時間將延長至凌晨 1時。
 </p>
@@ -926,11 +1040,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1275807</id>
     <title>日本東京有列車出軌5人傷</title>
-    <updated>2026-12-23T09:41:00+00:00</updated>
+    <updated>2026-12-23T09:52:22.971431+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/fb24331eac57a76865e25837f07ff00f.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ffb24331eac57a76865e25837f07ff00f.jpg&q=75"/>
 </p>
 <p>(澳門電台消息) 日本東京有列車出軌，造成 5人受傷，押上線全線列車服務暫停。
 </p>
@@ -942,11 +1056,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1275813</id>
     <title>網攻因AI應用趨自動化 本澳日均受網攻逾萬次</title>
-    <updated>2026-12-23T09:37:00+00:00</updated>
+    <updated>2026-12-23T09:52:22.971431+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/456d9b497b953b850807f6785f2f2e7e.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F456d9b497b953b850807f6785f2f2e7e.jpg&q=75"/>
 </p>
 <p>(澳門電台消息) 本台時事節目《澳門講場》探討網絡安全。
 </p>
@@ -962,11 +1076,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1275804</id>
     <title>美稱歐俄達新安全框架再考慮烏戰後保障</title>
-    <updated>2026-12-23T09:21:56.063715+00:00</updated>
+    <updated>2026-12-23T09:52:22.971431+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/dd09556995d2dfaefd85d935347cbb1f.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fdd09556995d2dfaefd85d935347cbb1f.jpg&q=75"/>
 </p>
 <p>(澳門電台消息) 負責俄烏談判的美國代表、總統特朗普女婿庫什納表示，只有歐洲與俄羅斯就新的歐洲安全框架達成共識後，美國才會考慮為烏克蘭提供戰後安全保障。
 </p>
@@ -996,11 +1110,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1275798</id>
     <title>SpaceX首度完整回收星艦飛船與助推器</title>
-    <updated>2026-12-23T09:21:56.063715+00:00</updated>
+    <updated>2026-12-23T09:52:22.971431+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0e6718f1f4de16b972fc27631d0f142e.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0e6718f1f4de16b972fc27631d0f142e.jpg&q=75"/>
 </p>
 <p>(澳門電台消息) 美國太空探索技術公司 SpaceX的重型運載火箭“星艦”完成第 16次試飛，首次在同一任務中成功回收飛船和助推器。
 </p>
@@ -1014,11 +1128,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1275792</id>
     <title>美烏總統通話 推進新一輪俄烏換俘</title>
-    <updated>2026-12-23T09:21:56.063715+00:00</updated>
+    <updated>2026-12-23T09:52:22.971431+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/61304c9b06b659195ba6d624464b0375.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F61304c9b06b659195ba6d624464b0375.jpg&q=75"/>
 </p>
 <p>(澳門電台消息) 烏克蘭總統澤連斯基表示，已與美國總統特朗普通電話，雙方討論俄烏繼續交換戰俘、假期停火，以及美國對烏克蘭提供防空支援等議題。
 </p>
@@ -1032,11 +1146,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1275791</id>
     <title>冬至逾58.7萬人次出入境</title>
-    <updated>2026-12-23T09:21:56.063715+00:00</updated>
+    <updated>2026-12-23T09:52:22.971431+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/fcfec2c6b017102a879cff094fb10677.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ffcfec2c6b017102a879cff094fb10677.jpg&q=75"/>
 </p>
 <p>(澳門電台消息) 治安警公布，冬至 (22日) 全日，本澳各口岸共錄得逾 58.7萬人次出入境，當中 30.1萬人次入境，28.5萬人次出境，主要經關閘口岸、青茂口岸和橫琴口岸通關。
 </p>
@@ -1799,144 +1913,5 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1275627"/>
     <published>2026-12-22T13:32:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1275528</id>
-    <title>中國—中亞外長會晤福建泉州舉行</title>
-    <updated>2026-12-22T13:31:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p>
-  <p>中國—中亞外長第七次會晤在福建泉州舉行，外長王毅表示，要以“中國—中亞精神”為引領，攜手開創中國—中亞命運共同體更加美好的明天。
-  </p>
-  <p><br />
-中國—中亞外長第七次會晤周一在福建泉州召開，中共中央政治局委員、外長王毅主持會晤，哈薩克、烏茲別克、吉爾吉斯、塔吉克及土庫曼外長與會，會晤亦為明年舉行的第三屆中國—中亞峰會作全面政治準備，並就全方位推進中國—中亞合作進行深入溝通，形成廣泛共識。
-  </p>
-  <p>王毅表示，明年將迎來中國與中亞國家建交35周年，適逢中國—中亞命運共同體提出5周年，要以“中國—中亞精神”為引領，攜手開創中國—中亞命運共同體更加美好的明天。他提出要堅守團結初心，深化務實合作、拉緊人文紐帶、共護和平安寧，並加強國際協作。
-  </p>
-  <p>與會中亞國家外長充分肯定中國—中亞機制，為促進地區和平與發展發揮的重要作用，表示中亞國家堅定恪守一個中國原則，願同中方鞏固戰略互信，堅定相互支持，加強共建“一帶一路”倡議對接，深化貿易、投資等領域合作，合作打擊“三股勢力”和跨國犯罪。會議發表了聯合聲明，會後王毅聯同與會中亞國家外長共同見記者，總結成果與共識。<br />
-  </p>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1275528"/>
-    <published>2026-12-22T13:31:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1275570</id>
-    <title>聯合國安理會推薦波拉德為代理秘書長</title>
-    <updated>2026-12-22T13:31:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p>
-  <p>聯合國安理會通過決議，建議聯合國大會任命副秘書長波拉德為代理秘書長，為期兩個月。中方指將全力支持波拉德，又指期待與聯合國加強合作。
-  </p>
-  <p><br />
-聯合國安理會當地周一在閉門會議上通過決議，決議建議聯合國大會任命副秘書長波拉德為代理秘書長，任期由明年1月1日至2月28日，為期兩個月。決議也明確指出，代理秘書長不會被考慮為下一任秘書長人選，因此在波拉德擔任代理秘書長期間，安理會將繼續推進秘書長遴選工作。有報道指，這次是自1961年以來首次未能及時選出新任秘書長。
-  </p>
-  <p>中國常駐聯合國代表傅聰受訪時表示，波拉德有長時間在聯合國工作的經驗，中方將全力支持她作為代理秘書長的工作，同時中方也期待與聯合國進一步加強合作。
-  </p>
-  <p>現年66歲的波拉德來自南美洲國家圭亞那，1989年加入聯合國，2019年起擔任聯合國主管管理戰略政策和合規事務的副秘書長至今。
-  </p>
-  <p>現任聯合國秘書長古特雷斯任期在本月31日結束，根據《聯合國憲章》，聯合國秘書長由安理會推薦，聯合國大會任命。遴選程序上年11月已正式啟動，但截至目前，安理會舉行11輪意向性投票中，仍然未有候選人達推薦門檻。
-  </p>
-  <p>據了解，目前有七位候選人角逐聯合國秘書長一職，其中呼聲最高的是哥斯達黎加前副總統、現任聯合國貿易和發展會議秘書長麗貝卡‧格林斯潘，但她在第六輪及最近三輪投票中，獲安理會五個常任理事國中兩張“不鼓勵”票，因此未能勝出。分析指，投“不鼓勵”票的可能是美國和俄羅斯。
-  </p>
-  <p>根據規定，要擔任聯合國秘書長，候選人需要獲得15個成員國中至少九張“鼓勵”票，且不能獲得五個常任理事國中任何一張“不鼓勵”票。
-  </p>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1275570"/>
-    <published>2026-12-22T13:31:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1275591</id>
-    <title>【冬大過年】不少居民精心備菜過冬</title>
-    <updated>2026-12-22T13:31:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p>
-  <p>今日是冬至，不少居民一早到街市買菜，為家人準備冬至飯。有居民表示，傳統“冬大過年”，會準備好一點的餸菜；有街市檔主稱，生意額較平日稍有增加。
-  </p>
-  <p>冬至日一早，有不少人來到街市買菜，有部分海鮮攤位看來很忙碌。
-  </p>
-  <p>居民：“沒有特別計劃買什麼，有什麼適合的，盡量過好節日，不會特別計較，始終都是節日。”
-  </p>
-  <p>居民：“今年物價較貴。（哪些較貴？）魚、蝦較以往貴。（物價增加，會不會節約一點？）計過數才買。”
-  </p>
-  <p>有海鮮檔主稱，生意額較平日稍有上升。
-  </p>
-  <p>海鮮檔主：“我自己覺得好一點，較平時相比，今日客人主要買蝦，以及一些大魚過節日。”
-  </p>
-  <p>亦有市民選擇出外用餐，不過有酒樓負責人反映，今年冬至適逢連假，不少市民選擇外遊或北上消費，整體訂座情況較去年減少。
-  </p>
-  <p>酒樓經理周小姐：“去年應該是滿座，同時桌子都大一點，吃的菜也豐富一點，價單會好一點。（今年）有些留位都是小桌，很多都是家庭簡單吃飯，自己單點些小菜，價單就更便宜，最主要是澳門經濟整體環境的氣氛影響。”
-  </p>
-  <p>她又指，今年食材來貨價，特別是海味的價格上升了不少，但都因應市況，菜單會以較優惠的價格定價。
-  </p>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1275591"/>
-    <published>2026-12-22T13:31:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1275606</id>
-    <title>馬天尼斯出任美國隊主教練</title>
-    <updated>2026-12-22T13:30:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p>
-  <p>西班牙籍的馬天尼斯相隔約五個月再度執起帥印，正式出任美國足球隊主教練。
-  </p>
-  <p>現年53歲西班牙籍的馬天尼斯曾執教過愛華頓、比利時和葡萄牙國家隊等。其中自2023年率領葡萄牙國家隊，曾於2025年贏得歐洲國家聯賽冠軍，但在今年的美加墨世界盃十六強止步後，馬天尼斯於今年七月辭任，相隔約五個月，正式公布將擔任美國國家隊主教練。美國在美加墨世界盃同樣十六強止步後，主帥普捷天奴離任轉投曼聯。馬天尼斯加盟美國隊，合約至2030年世界盃結束，這亦是任期內的最大目標，馬天尼斯希望從青訓開始建立贏球心態，各梯隊在不同賽事都力爭取勝，為一線隊作好準備。
-  </p>
-  <p>美國足球隊教練馬天尼斯：“我有一種感覺當我們走進國家訓練中心時，一切都已經準備就緒，可以打造一個真正的高水準競技環境，這應該從青年隊建立贏球的心態開始，沒有什麼比贏球更能讓球員做好準備，現在一切都已就位，我們可以像一個整體般合作，在17歲以下、20歲以下隊，由奧運賽事和各賽事中努力取得成績，並將這些成果輸送到一線隊。”
-  </p>
-  <p>馬天尼斯上任後首個挑戰是明年三月的中北美洲及加勒比海國家聯賽四強迎戰墨西哥。
-  </p>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1275606"/>
-    <published>2026-12-22T13:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1275609</id>
-    <title>沙特聯：艾利雅德 0-4 希拉爾</title>
-    <updated>2026-12-22T13:30:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p>
-  <p>沙特阿拉伯職業足球聯賽，希拉爾作客4比0，擊敗艾利雅德，繼續排在積分榜首位。
-  </p>
-  <p>白衫作客的希拉爾，賽前與艾納斯同分，面對尾四的艾利雅德，力爭勝仗，鞏固榜首之位，卡恩奴頭鎚破門，26分鐘，助客隊先開紀錄，希拉爾陣中，擁有多位前英超兵，攻守均衡，完上半場前再找到機會，馬田利尼窄位射成2比0，熟悉英超的球迷，相信對這位巴西國腳不陌生，之前效力阿仙奴，上半場補時階段，艾利雅德再失守，魯賓利維斯勁射，門將擋出不遠，森馬維爾助攻屈堅斯頂入，這位英格蘭射手，攻入今季在聯賽個人第十一球，目前排在射手榜第四位，艾利雅德門將米蘭保贊，今場已落力撲救，化解了對手八次的攻門，否則可能失球數字更多，換邊後迪奧靴南迪斯，為球隊錦上添花，最終希拉爾作客大勝4比0，有三分優勢，繼續排積分榜首位。
-  </p>
-  <p>至於黃衫主場的伊蒂哈德與艾沙比，上演一場精彩對攻大戰，開賽4分鐘，布朗希爾門前建功，艾沙比先拔頭籌，落後的伊蒂哈德馬上還以顏色，貝維恩勁射扳平1比1，伊蒂哈德賽前積分榜排第五，拋開低一位的艾沙比有九分，艾特利突破入禁區被對手侵犯，艾沙比獲得十二碼，由卡拉斯高操刀，29分鐘客隊再度領先，兩隊防守都有不少問題，相隔只是3分鐘，恩尼斯里無人看管，輕鬆撞入2比2，完上半場前，艾沙比的角球攻勢，羅渣馬天尼斯搶點得手，再次落後的伊蒂哈德，在換邊後力追，直至完場前兩分鐘，靠艾舒希利的頭鎚，頂成3比3，但形同虛設的防線，要承受後果，完場前1分鐘，卡拉斯高把握門將出迎，乖巧笠入空門，伊蒂哈德最後能搶回一分，靠佐治伊倫堅拿，最終兩隊賽成4比4。<br />
-  </p>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1275609"/>
-    <published>2026-12-22T13:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1275615</id>
-    <title>美西部暴風雪 西雅圖一天降雪量迫全年</title>
-    <updated>2026-12-22T13:30:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p>
-  <p>美國西部地區持續受冬季風暴影響，西雅圖一日降雪量直迫全年總和，當地陸空交通大受影響。分析指，“動態冷卻效應”是造成這次惡劣天氣的主因。
-  </p>
-  <p><br />
-在冬季風暴持續吹襲下，美國西雅圖當地周一陸空交通大受影響，有汽車失控發生交通意外，多條道路亦因積雪覆蓋需要封閉。
-  </p>
-  <p>西雅圖塔科馬國際機場亦陷入癱瘓，在積雪及結冰雙重夾擊下，機場周日宣布需要關閉全部三條跑道。根據航班追蹤網站顯示，當天有逾500班航班取消，200多班航班延誤。跑道雖在翌日重新開放，但航班仍未完全恢復，當天仍有大批旅客滯留機場。當地氣象部門指，西雅圖部分地區積雪已達到13厘米，幾乎是西雅圖全年的降雪量。
-  </p>
-  <p>隨著風暴持續東移，氣象部門預計周二及周三，美國中西部部分地區將出現強降雪和大風天氣，南部部分地區更可能遭遇強雷暴和龍捲風。
-  </p>
-  <p>外電指，西雅圖這次風暴完全屬意料之外。氣象部門早前普遍預估周日不會出現明顯降雪，直至周六晚才緊急更新預報，提示有降雪風險，但最終實際的降雪強度和範圍亦超出當局預判。報道引述氣象分析指，“動態冷卻效應”是造成這次惡劣天氣的主因。“動態冷卻效應”是指強烈風暴透過劇烈上升氣流與強降水吸熱，“製造”出快速降溫，使大雨在短時間內突轉暴雪的現象，最終出現了這場史無前例的“雨轉雪“災難，讓整個城市措手不及。<br />
-  </p>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1275615"/>
-    <published>2026-12-22T13:30:00+00:00</published>
   </entry>
 </feed>

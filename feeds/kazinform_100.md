@@ -1296,7 +1296,7 @@ Astana Hub入驻企业的IT服务出口额由2020年的3400万美元增至2025�
 
 木合塔尔 哈力木拉 编译
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/a39d226e-4ede-4ddd-8666-75d8f7071021.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 8: 木合塔尔 哈力木拉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 8: 木合塔尔 哈力木拉</em></p>
 
 
 ---
@@ -2127,6 +2127,44 @@ HelloSafe发布的繁荣指数并非单纯以经济总量或人均收入衡量�
 > - “多向”政策的潜力，不仅取决于在与各权力中心维持关系方面的技巧，还取决于在这些权力中心之间培育共同经济利益的能力。这绝非仅仅关乎观点或表态，而是事关真正的稳定。-她说。
 
 据她评估，哈萨克斯坦所涉及的此类共同利益越多，其国际重要性就越显著，进入新市场及与其他国家开展合作的机遇也就越广阔。
+
+
+---
+### 哈萨克斯坦立法推出“黄金签证”：哪些人可以申请？
+
+*2026-12-23 14:15*
+
+中文
+
+* 分析
+
+14:15, 23 12月 2026
+
+（哈萨克国际通讯社讯）哈萨克斯坦库鲁尔泰（议会）已通过相关立法修正案，计划正式推出“黄金签证”，以吸引外国投资者、企业家及高素质专业人才。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-23/8d7745b2-41f7-4918-9a2f-c959caf9fdbb.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: «Алтын визу» введут в Казахстане: кто сможет ее получить</em></p>
+
+Фото: Kazinform/ИИ
+
+根据修正案，以下四类外籍人士有权申请“黄金签证”：
+
+* 投资者及商业移民；
+
+* 高素质专业人才；
+
+* 受聘于国有及准国有部门的董事会成员和高级管理人员；
+
+* 拥有国际级或国家级杰出成就的人士。
+
+针对上述不同类别，有关部门将分别制定具体的审核标准，重点考量申请人的投资与经商活动、为哈萨克斯坦公民创造就业岗位的情况、专业资质、工作经验以及是否具备独特技能。
+
+获颁“黄金签证”的人士及其家属，可在哈萨克斯坦合法工作，不受现行外籍劳工配额限制，用人单位也无需为此专门申请聘用外籍劳工许可证。
+
+与此同时，国家层面仍保留严格的监管机制。法律明确了拒签和吊销签证的法定情形，包括不符合既定标准、所申报的活动存在虚假成分以及违反哈萨克斯坦法律法规等。
+
+达娜 努尔巴克提 编译
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
 
 
 ---
@@ -3240,17 +3278,11 @@ Legacy multi-author rendering via news.Authors removed
 ---
 ### 托卡耶夫总统会见塔吉克斯坦总统拉赫蒙
 
-*2026-07-29 21:38*
-
-中文
-
-* 分析
-
-21:38, 29 7月 2026
+*2026-07-29 21:38｜更新：2026-07-30 08:35｜达娜 努尔巴克提*
 
 （哈萨克国际通讯社讯）哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫会见塔吉克斯坦总统埃莫马利·拉赫蒙。
 
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-29/e627e974-fef3-4790-8692-2b9799d386d3.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: Глава государства провел в Астане встречу с Президентом Таджикистана.</em></p>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261007145123im_/https:/img.inform.kz/kazinform-photobank/media/2026-07-29/e627e974-fef3-4790-8692-2b9799d386d3.webp?w=800&quality=75"></div><p align="center"><em>Глава государства провел в Астане встречу с Президентом Таджикистана.</em></p>
 
 Фото: Акорда
 
@@ -3264,21 +3296,13 @@ Legacy multi-author rendering via news.Authors removed
 
 双方还就地区和国际议程中的热点问题交换意见，并讨论了未来在多边框架下共同参与活动的日程安排。
 
-达娜 努尔巴克提 编译
-
-<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+Legacy multi-author rendering via news.Authors removed
 
 
 ---
 ### 七大政党竞逐库鲁尔泰选举：聚焦经济、民生与改革，各自提出施政蓝图
 
-*2026-07-28 11:13｜更新：2026-07-28 11:20｜木合塔尔 木拉提*
-
-（哈萨克国际通讯社讯）随着8月23日哈萨克斯坦库鲁尔泰选举竞选活动全面展开，参选的七个政党陆续公布竞选纲领，勾勒出未来数年的施政愿景。尽管各党普遍将经济增长、社会保障、医疗卫生和国家治理列为重点议题，但在发展理念、政策重点和改革路径上各具特色，反映出不同政治力量对国家未来发展的不同思考。
-
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261007125931im_/https:/img.inform.kz/kazinform-photobank/media/2026-07-28/e23f6b13-8891-4524-b35f-2b243cb7de85.webp?w=800&quality=75"></div><p align="center"><em>құрылтай сайлау 2026</em></p>
-
-Фото: Kazinform
+*2026-07-28 11:13*
 
 “公正党”（Adilet）公布了面向2031年的竞选纲领，提出七大战略目标和十项重点任务，强调以可量化的发展成果取代政治口号。
 
@@ -3351,6 +3375,30 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 目前，哈萨克斯坦七个政党均已正式启动库鲁尔泰选举竞选活动，争夺代表机构145个席位。
 
 根据中央选举委员会公布的时间表，本届库鲁尔泰选举竞选活动已于7月23日18时01分正式开始，并将持续至投票日前夕。届时，各政党将围绕各自施政理念展开全面竞选，争取选民支持。
+
+
+---
+### 国家元首将赴鄂木斯克出席第二十二届哈俄地区间合作论坛
+
+*2026-07-25 09:07*
+
+中文
+
+* 分析
+
+09:07, 25 7月 2026
+
+（哈萨克国际通讯社讯）据哈萨克斯坦总统府新闻局消息，应俄罗斯总统弗拉基米尔·普京邀请，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫将于7月25日赴俄罗斯鄂木斯克市，出席第二十二届哈萨克斯坦—俄罗斯地区间合作论坛。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-25/088544bb-a49f-4515-ac07-9e48daf0f9e0.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: Ақорда</em></p>
+
+Фото: Kazinform
+
+据悉，论坛期间，两国元首还将举行会晤。
+
+木合塔尔 木拉提 编译
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
 
 
 ---
@@ -3598,11 +3646,17 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 ---
 ### 国家元首向比利时国王菲利普致国庆贺电
 
-*2026-07-21 10:45｜达娜 努尔巴克提*
+*2026-07-21 10:45*
+
+中文
+
+* 分析
+
+10:45, 21 7月 2026
 
 （哈萨克国际通讯社讯）哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫7月21日就比利时国庆日向比利时国王菲利普致贺电。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261010023638im_/https:/img.inform.kz/kazinform-photobank/media/2026-07-21/02ba2be5-c135-4cec-bb3c-243f6d51108f.webp?w=800&quality=75"></div><p align="center"><em>Қасым-Жомарт Тоқаев Король Филиппке құттықтау жеделхатын жолдады</em></p>
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-07-21/02ba2be5-c135-4cec-bb3c-243f6d51108f.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: Қасым-Жомарт Тоқаев Король Филиппке құттықтау жеделхатын жолдады</em></p>
 
 Фото: Ақорда
 
@@ -3612,4 +3666,6 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 托卡耶夫祝愿菲利普国王各项事业取得成功，并祝友好的比利时人民繁荣昌盛、幸福安康。
 
-Legacy multi-author rendering via news.Authors removed
+达娜 努尔巴克提 编译
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>

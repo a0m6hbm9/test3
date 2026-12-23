@@ -254,11 +254,23 @@
 
 
 ---
+### 拉布先生会见联合国驻阿尔及利亚常驻协调员
+
+*2026-12-23*
+
+拉布先生会见联合国驻阿尔及利亚常驻协调员
+
+2026年十二月23日 周三 10:33
+
+阿尔及尔——财政部长穆罕默德·拉明·拉布（Mohammed Lamine Lebbou）于周二会见了联合国驻阿尔及利亚常驻协调员、萨维娜·阿马萨里大使（Savina Ammassari）。双方就将加强阿尔及利亚与联合国之间合作的前景进行了讨论，同时回顾了国家经济财政政策的主要方向。
+
+
+---
 ### 布费德什会见美国驻阿尔及利亚大使馆临时代办
 
 *2026-12-22*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Ff3d07303e80d6b2d9ab9341adc44ad99.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/f3d07303e80d6b2d9ab9341adc44ad99.webp?w=1200&ssl=1&quality=75"></div>
 
 布费德什会见美国驻阿尔及利亚大使馆临时代办
 
@@ -272,7 +284,7 @@
 
 *2026-12-22*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F003cb47779216e9edf0e6954c22e3fef.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/003cb47779216e9edf0e6954c22e3fef.webp?w=1200&ssl=1&quality=75"></div>
 
 埃米尔·阿卜杜勒-卡迪尔：文明对话的桥梁与和平共处的典范
 
@@ -286,7 +298,7 @@
 
 *2026-12-22*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/de4ef76a8e33fd3a7c922145eefe47e7.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fde4ef76a8e33fd3a7c922145eefe47e7.webp&q=75"></div>
 
 国民议会：阿尔及利亚－埃及议会友好小组成立
 
@@ -300,7 +312,7 @@
 
 *2026-12-22*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/a968132ec0d2afd958afc32a35b3b175.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fa968132ec0d2afd958afc32a35b3b175.webp&q=75"></div>
 
 首届阿卜杜勒卡迪尔埃米尔国际研讨会正式开幕
 
@@ -335,20 +347,6 @@
 2026年十二月22日 周二 09:29
 
 阿尔及尔——国民人民议会议长哈利达·布费德什女士（Khalida Boufedeche）于周一主持召开了议会办公厅会议。会议对共和国总统阿卜杜勒马吉德·特本先生在最近一次部长会议上作出的各项决定表示赞赏。这些决定体现了国家继续推进改革与发展进程，以及积极回应公民关切的努力。上述内容来自议会下院发布的一份公报。
-
-
----
-### 便利进出国家领土的措施延长至2027年底
-
-*2026-12-21*
-
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/bca678d67c9ba8b656dc2fdcac22e5ba.webp?w=1200&ssl=1&quality=75"></div>
-
-便利进出国家领土的措施延长至2027年底
-
-2026年十二月21日 周一 19:40
-
-阿尔及尔——外交部周一发布新闻稿宣布，遵照共和国总统阿卜杜勒马吉德·特本先生的最高指示，现行便利措施将延长至2027年12月31日，允许定居海外且持有有效外国护照的海外侨民免签进出国家领土。
 
 
 ---
