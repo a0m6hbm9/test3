@@ -1,3 +1,45 @@
+### 涉当钱骡收现金珠宝 23岁马国女子押回现场重组案情
+
+*2026-12-23 10:56｜姚进顺*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/426242802c18f04216b2bb0e73ccebf2db324ec9d176fb1fb1d869b54046b551?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉嫌在冒充政府官员诈骗案中充当钱骡，23岁马国女子星期三（12月23日）早上被警方押回三巴旺一座组屋旁的游乐场，协助重组案情。 （邬福梁摄）</em></p>
+
+涉嫌在冒充政府官员诈骗案中充当钱骡，向女年长者收取总值1万5000元现金和珠宝，一名23岁马来西亚籍女子星期三（12月23日）早上被警方押回三巴旺组屋一游乐场，协助重组案情。
+
+涉案的是努拉因（Nurain Binti Otoh Baharim）。她已在上星期六（19日）被控上法庭。
+
+根据控状，努拉因被指在12月15日，与身份不明者串谋，向居住在新加坡的受害人收取一批价值约6000元的珠宝及9000元现金。她当时有理由相信这些身份不明者正在进行犯罪活动，但还是与对方串谋干案。
+
+据了解，这些赃款来自一名陷入诈骗案的女年长者，骗子当时冒充政府官员，并 假借电器零售商Harvey Norman员工的名义行骗 。事后，这名年长者在骗子的指示下，于三巴旺通道第479座组屋旁的游乐场，将财物交给努拉因，以“协助调查”。
+
+星期三早上9时56分，努拉因由一组警员押到三巴旺通道第479座组屋，协助警方重组案情和厘清细节。她身穿白色上衣、深蓝色短裤和透明人字拖，双手及双脚均被黑色束带束缚。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7d6172eadecea1c6de6c94185214d24093cb0de0f9a390e3fa3eb0a207c47aa5?w=1200&ssl=1&quality=75"></div><p align="center"><em>239人涉欺诈或当钱骡被查 涉骗款约330万元</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2daaa231b3e24c968911769f96cd3bb0426dee14ac338bb340e906bb2ccff2eb?w=1200&ssl=1&quality=75"></div><p align="center"><em>今年至今逾千起假冒政府官员骗局 聘钱骡收财物涉款至少8000万元</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/17095110ea3327bf074e5b453d494017637cf0d47fddff01d2b3d5f28065ca54?w=1200&ssl=1&quality=75"></div><p align="center"><em>努拉因（白衣者）已在上星期六被控上法庭，案件将于星期四（24日）过堂。（邬福梁摄）</em></p>
+
+下车后，努拉因被警员押到组屋旁的游乐场，协助警方还原案发当天收取财物的经过。警员随后带她走到游乐场的一个长凳旁，反复确认交物地点。
+
+努拉因全程十分配合，面对警员问话时都有问必答，但她一直刻意低头，几乎没有与在场记者对视。逗留约五分钟后，努拉因被押上一辆汽车离开现场。
+
+努拉因目前面对一项协助他人保留犯罪所得的罪名，案件将于星期四（24日）过堂。
+
+若罪名成立，违例者可被判处最高50万元罚款、最长10年监禁，或两者兼施。若符合相关法律条件，也可被判处最多12下鞭刑。不过，女性或50岁及以上男性，或后来发现身体状况不适合受刑的50岁以下男子，则可以豁免鞭刑。
+
+警方早前接受媒体访问时透露，今年1月至10月， 至少有920起假冒政府官员骗局涉及将财物交给钱骡 ，较去年同期增加21%；涉及款项至少7200万元，同比增加18%。
+
+早前报道，我国警方持续注意到，协助诈骗团伙到新加坡向受害者收取现金和贵重物品的马来西亚人有上升的趋势。
+
+去年有超过40名马来西亚籍男女，因入境充当诈骗案的钱骡而在本地落网被控；今年不到半年， 这一数字就已突破30人 ，他们多数涉及冒充政府官员诈骗案。
+
+此外，今年首11个月， 至少有100名马来西亚籍男女 ，因涉嫌到我国充当诈骗团伙的钱骡而被警方逮捕。
+
+標籤：新加坡警察部队、诈骗、钱骡、三巴旺、民生民声
+
+
+---
 ### 媒体中心如战场 联合国气候大会上的新加坡身影
 
 *2026-12-23 08:57｜魏瑜嶙*
@@ -16,7 +58,7 @@
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c30cde49fef86ad312bdd6ee9d41111fa55e96ce6d6eff77385f34a5cb6ce696?w=1200&ssl=1&quality=75"></div><p align="center"><em>从小斑秃不自弃 医科女生盼研发新疗法</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F41aaaeceae13ef6d1018fc91dd23943bd69b94f6b05df3a198de060df5ecf2da&q=75"></div><p align="center"><em>狮城糕点师在阿曼烤出家乡味 班兰戚风蛋糕迎总统代表团</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/41aaaeceae13ef6d1018fc91dd23943bd69b94f6b05df3a198de060df5ecf2da?w=1200&ssl=1&quality=75"></div><p align="center"><em>狮城糕点师在阿曼烤出家乡味 班兰戚风蛋糕迎总统代表团</em></p>
 
 她接受《联合早报》访问时说，2019年，时任总理李显龙在国庆群众大会上强调气候变化攸关国家存亡后，她明显感受到公众和企业对气候课题的关注度有所提高。
 
@@ -136,9 +178,9 @@ SMRT汤东线列车工程维修副经理蒂雅娜（25岁）说，SMRT团队在�
 
 欧鸿辉说：“我当时不得不辞职，因为她们都有健康问题，三不五时就得去医院。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6130309e76ec94fda49aa1e66f0c112ba442a87f749dae03fab57fd2af74cadc?w=1200&ssl=1&quality=75"></div><p align="center"><em>一身红袍汗流浃背 退休男街头送欢乐</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6130309e76ec94fda49aa1e66f0c112ba442a87f749dae03fab57fd2af74cadc&q=75"></div><p align="center"><em>一身红袍汗流浃背 退休男街头送欢乐</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/44d9588c0e454e922542a454bed8497617cab44467411e4d28d868db3c4994ad?w=1200&ssl=1&quality=75"></div><p align="center"><em>义顺东为逾100名低收入家庭儿童送礼 传递佳节温情</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F44d9588c0e454e922542a454bed8497617cab44467411e4d28d868db3c4994ad&q=75"></div><p align="center"><em>义顺东为逾100名低收入家庭儿童送礼 传递佳节温情</em></p>
 
 他于2022年辞去工作，全职照顾家人，目前母子俩依靠政府和社区援助维持生计。
 
@@ -358,48 +400,6 @@ MyRepublic建议用户警惕提及此次事件的钓鱼邮件、电话或短信�
 
 
 ---
-### 从小斑秃不自弃 医科女生盼研发新疗法
-
-*2026-12-22 18:26｜陆佳丽*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0999069ee4873dd7a1aa183afe9b5351ce8c829d9da10c45720e7c8b0592852e?w=1200&ssl=1&quality=75"></div><p align="center"><em>郑诗琪（右）坦然接受自己的外貌，勇于追梦，除了积极向学，还热爱舞蹈，参加过很多舞蹈比赛和慈善演出。 （义安理工学院摄影团提供）</em></p>
-
-20岁芳华正盛， 新加坡国立大学医学院 的大一学生郑诗琪却已面对斑秃问题13年了。难得的是，她一路走来没有自暴自弃，自怨自艾，而是以乐观豁达的态度，拥抱充实人生。
-
-郑诗琪7岁开始掉发，外婆给她扎辫子时先察觉不妥。“当时外婆发现我的两条辫子一高一低，后来枕头上开始出现一撮一撮的头发。家人带我去求医，才知道我患上斑秃。”
-
-斑秃（alopecia areata）俗称“鬼剃头”，是由免疫系统错误攻击毛囊引起的自身免疫性脱发疾病，常见于头皮，也可能累及眉毛、睫毛、胡须或体毛。
-
-为了让头发长出来，郑诗琪尝试过各种外用和口服药物，也接受过免疫抑制治疗。然而，治疗的副作用让她经常生病，严重时甚至无法上学。到了16岁、中四会考那一年，她决定不再接受治疗。
-
-“为了长头发而让自己一直生病，不值得。”
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/41aaaeceae13ef6d1018fc91dd23943bd69b94f6b05df3a198de060df5ecf2da?w=1200&ssl=1&quality=75"></div><p align="center"><em>狮城糕点师在阿曼烤出家乡味 班兰戚风蛋糕迎总统代表团</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c372efdab6f08939c136bb158abacb94c847ed48b9103096d06df23eede4d8ff?w=1200&ssl=1&quality=75"></div><p align="center"><em>故事不止于纸笔 她跨出文学框架追逐电影梦</em></p>
-
-这些年来，郑诗琪完全接受了自己的与众不同。如今，她已几乎全无头发，只有后脑勺那一小撮，最后干脆把它也剃了。曾有长辈出于关心，问她是否在接受化疗。她唯有坦然解释。
-
-郑诗琪不仅积极向学，还热爱舞蹈。就读 义安理工学院 生物与化学科技系时，是校园团体DanceSport的主席。由于课业成绩好，课外活动表现优异，她获国大颁发奖学金修读医科。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d210662577f10aff445b2ce05e1b49fef217949fb77c6969aafee96c27d3fcc1?w=1200&ssl=1&quality=75"></div><p align="center"><em>郑诗琪（左）患有斑秃，头发几乎完全脱落，只有后脑勺那一小撮，她最后决定把这一撮也剃掉。（受访者提供）</em></p>
-
-理工学院学生能考进国大医学院的不多，因此郑诗琪非常珍惜这个机会。进入国大后，她继续参加校内的舞蹈课外活动。
-
-郑诗琪的母亲也患有与免疫系统相关的疾病——银屑病（psoriasis）和银屑病关节炎（psoriatic arthritis），这些和斑秃都属于皮肤科问题。因此，郑诗琪特别关注皮肤科，曾到国家皮肤中心实习，接触皮肤癌相关工作和病理研究，了解临床医学以外的研究领域。她有个愿望，就是未来有机会为治疗斑秃等皮肤问题研发新疗法。
-
-郑诗琪表示，多年来的求医经历，让她具备病人的视角，明白医生除了治病，更应设身处地了解病人的处境和需求。
-
-这也促使她这些年积极帮助有困难的人。她在16岁时就到专为孕妇提供住宿的Safe Place当义工，为怀孕而无法继续上学的少女补习数学和科学。
-
-“我的成长经历让我学会不轻易评断别人，也明白有人愿意陪伴和理解是很重要的。我走过的路不平坦，但不让疾病给自己定义，反而从中学会换位思考。”
-
-郑诗琪希望有朝一日，成为一个能倾听病人心声、理解病人需求的好医生。
-
-標籤：理工学院、义安理工学院、杜克—新加坡国立大学医学院、皮肤病、街访街坊
-
-
----
 ### 京东宣布向追觅注资：追觅困境牵涉上万员工生计
 
 *2026-12-23 10:29｜联合早报*
@@ -408,7 +408,7 @@ MyRepublic建议用户警惕提及此次事件的钓鱼邮件、电话或短信�
 
 中国电商巨头京东集团宣布，向中国清洁家电龙头企业追觅科技注资，帮助企业缓解当前困境。京东称，追觅当前的困境已不是一家企业之困，而是牵涉上万名员工的就业及其家庭的生计。
 
-京东星期二（12月22日）发布声明称，决定向追觅科技注资，“帮助这家企业尽可能走出眼下的困境，恢复经营的连续性”。
+京东星期二（12月22日）发布声明称，决定向追觅科技注资，“帮助这家企业尽可能走出眼下的困境，恢复经营的连续性”。京东未在声明中披露具体注资金额。
 
 京东在声明中列出六点，称作为中国最大的品牌电商平台，京东20多年来始终与中国品牌一路同行。京东称，品牌兴，京东与有荣焉；品牌遇困，京东也不忍袖手旁观，不愿看到一家本可有所作为的中国品牌，走到危难的地步。
 
@@ -427,6 +427,10 @@ MyRepublic建议用户警惕提及此次事件的钓鱼邮件、电话或短信�
 京东称，这与京东的全球化布局高度契合。京东将依托在海外仓、跨境履约、本地化服务和供应链数码化方面打造的供应链体系，帮助追觅尽可能保住经营连续性和团队稳定，尽力不让阶段性的资金压力演变成最坏的结局。
 
 据第一财经报道，追觅创始人兼首席执行官俞浩星期二发微信朋友圈称，感谢京东创始人刘强东和京东在追觅最困难的时候给予的信任和支持。
+
+追觅成立于2017年，近年来积极拓展海外市场。追觅扫地机器人事业部总裁孟佳在京东宣布注资前接受路透社采访时说：“我们希望进军全球每一个国家，并在每个国家的市场占有率都做到第一。”
+
+孟佳6月受访时也说，追觅计划今年在海外开设至少3500家门店，将海外门店网络扩大逾五成。
 
 曾高调宣布进军汽车等多个领域的追觅，近期陷入经营困境，被曝拖欠多家供应商货款，员工人数也大幅减少。
 
@@ -732,6 +736,40 @@ MiniMax也将一款软件开源，让模型能将运行所需的大量信息储�
 
 
 ---
+### 美国限数千名索马里难民明年2月中离境
+
+*2026-12-23 11:05｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6c2f5263d95811d6e2fe7c65a1c48aab703707d0c15fdaee370767798bbbfa57?w=1200&ssl=1&quality=75"></div><p align="center"><em>8月10日，流离失所的索马里民众聚集在拜多阿（Baidoa）一处难民营内由无国界医生组织设立的医疗中心。 （路透社）</em></p>
+
+美国特朗普政府宣布，数千名获准以难民身份进入美国的索马里移民，须在明年2月中旬前自愿离境，否则将被驱逐出境。三个权益组织已提出诉讼，指这项措施违反宪法，要求法院阻止政府落实。
+
+白宫上周说，新措施涉及2021年以来以难民身份进入美国但尚未取得永久居留权（即持有“绿卡”者）的4400多名索马里人。
+
+路透社报道，美国国土安全部长马林星期二（12月22日）在社媒发文说，拥有难民身份的索马里公民须在明年2月15日前自行离境，可领取3000美元（约3900新元）及免费回国机票，否则将立即被驱逐出境。
+
+美国国务卿鲁比奥上星期五（18日）援引《移民与国籍法》赋予的权力，认定未持有绿卡的索马里难民给美国带来“严重的外交政策后果”，因此可被立即驱逐出境。
+
+白宫也指索马里国内局势混乱，导致美国无法对入境的索马里公民进行适当的安全审查。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ea2c6555aad3178e095666555db8243919dd3b9f6780e07b75f8f7116705c568?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普收紧移民政策 美国人口今年或首次下滑</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/37907d756e67c5bec25337fb2f3cf95491a97c500831a28f356b2d88fd7af1a1?w=1200&ssl=1&quality=75"></div><p align="center"><em>遭错误遣返 萨尔瓦多移民离美前往西班牙</em></p>
+
+移民权益组织“非洲裔社区团结”等三个权益组织星期二向波士顿联邦法院提起诉讼，指鲁比奥的指令侵犯索马里难民获得正当法律程序及平等法律保护的权利。
+
+原告指出，若法院不介入，这些难民恐遭逮捕，并被遣返回他们当初为逃避迫害而离开的危险环境。
+
+美国总统特朗普在第二个任期内多次猛烈抨击索马里移民，指责他们涉及明尼苏达州的社会福利及儿童托育计划欺诈案。明尼苏达州约有7万6000名索马里移民。
+
+人权组织谴责政府的驱逐措施，强调这些难民入境美国前已接受极为严格的安全审查。
+
+移民权益倡导者也指出，尽管联邦法律规定难民在美国居住满一年后须申请绿卡，但特朗普政府已严重拖慢相关申请的审批进度。
+
+標籤：美国、难民、索马里、移民
+
+
+---
 ### 美国法院裁定联邦调查局违规使用情报监控计划
 
 *2026-12-23 10:41｜联合早报*
@@ -944,7 +982,7 @@ MiniMax也将一款软件开源，让模型能将运行所需的大量信息储�
 
 黄仁勋坦言，英伟达过去缺乏一套应对突发情况的临时领导机制。他指出，公司的应对机制经受了压力测试，仍有改善空间。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2ec9646b131a8618bbb0bb9be95f1a15ef4fe4b322fe5e39e3282b1f07655bc2?w=1200&ssl=1&quality=75"></div><p align="center"><em>黄仁勋认错力稳军心 股东促降低董事罢免门槛</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2ec9646b131a8618bbb0bb9be95f1a15ef4fe4b322fe5e39e3282b1f07655bc2&q=75"></div><p align="center"><em>黄仁勋认错力稳军心 股东促降低董事罢免门槛</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/236c9e4b8ea2c3eb436928f2a9cc1ad2fcbb53590d341471c0486b2c742cc314?w=1200&ssl=1&quality=75"></div><p align="center"><em>据报黄仁勋不断游说美政府 反对收紧对华晶片出口管制</em></p>
 
@@ -1034,37 +1072,43 @@ MiniMax也将一款软件开源，让模型能将运行所需的大量信息储�
 
 
 ---
-### 泽连斯基与特朗普通话 称乌克兰将获得新弹药
+### Anthropic研究应对量子计算威胁 比特币一度大涨逾7%
 
-*2026-12-23 00:05｜联合早报*
+*2026-12-23 10:58｜联合早报*
 
-乌克兰总统泽连斯基与美国总统特朗普通话后说，乌克兰预计很快将收到新一批急需的防空弹药。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ffda84c2004f73e05e5e063a46253df2332ef19a354b47bf735a786a81a41e0f?w=1200&ssl=1&quality=75"></div><p align="center"><em>Anthropic在软件开发协作平台GitHub发布一系列有关密码学的初步研究笔记和构想，其中包括利用旗下AI模型，评估比特币开发人员近期提出的一项方案，探讨如何保护比特币免受AI和量子计算技术进步带来的威胁。 （路透社）</em></p>
 
-泽连斯基与特朗普通话 称乌克兰将获得新弹药
+人工智能 （AI）公司 Anthropic 发布有关如何保护数码钱包免受量子计算威胁的研究，缓解投资者对 加密货币 安全性的担忧，推动 比特币 价格大幅反弹。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/46977f95718d41bf9414657dcfaacaddb9116ca06a037183b7c7768fca462c3f?w=1200&ssl=1&quality=75"></div>
+比特币星期二（12月22日）在纽约交易时段大涨超过7%，星期三（23日）亚洲早盘延续涨势，自12月10日以来首次突破4万9000美元（约6万3750新元），随后回吐部分涨幅。
 
-泽连斯基说，美国为乌克兰提供的新一批拦截导弹预计很快会抵达。 （法新社）
+主打隐私保护功能的加密货币Zcash飙涨超过30%。加密货币相关企业Strategy、Coinbase Global和Strive的股价也在美国盘后交易中上涨。
 
-乌克兰总统与美国总统通话后说，乌克兰预计很快将收到新一批急需的防空弹药。
+Anthropic在软件开发协作平台GitHub发布一系列有关密码学的初步研究笔记和构想，其中包括利用旗下AI模型，评估比特币开发人员近期提出的一项方案，探讨如何保护比特币免受AI和量子计算技术进步带来的威胁。
 
-法新社报道，泽连斯基在即时通信平台Telegram发文说：“我对美方在防空问题上作出的决定表示感谢……拦截导弹的供应又有新进展，这批导弹应该很快就会运抵。”
+资产管理公司Monarq Asset Management管理合伙人唐世良（Shiliang Tang，音译）说，交易员将此解读为，一家领先的AI研究机构已着手从技术层面解决加密货币网络抵御量子计算攻击的问题。
 
-在谈到即将达成的暂时停火协议时，泽连斯基说：“确保停火非常重要。我感谢美国总统和所有美国人民坚定不移的支持。”
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e6841d5bd0957f13afcf105ab9d3ad50e999c9767603824de8de3a4ce49d480b?w=1200&ssl=1&quality=75"></div><p align="center"><em>面对利率上升经济放缓压力 比特币再跌近4%</em></p>
 
-他还说，乌克兰预计在即将与俄罗斯进行的新一轮战俘交换中，将有700名乌克兰战俘获释。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8ebecddbefbb6fed5fb83e19d95d2206fb36d5d8ac08ac39c09959d78686b993?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年加密货币失窃额达100亿美元 创历年最高纪录</em></p>
 
-在美国推动下，俄乌两国上周完成了以来规模最大的一次战俘交换。
+本月较早时，AI辅助研究在密码学领域取得一系列新发现，美国情报官员和全球一些大型科技企业呼吁加快采用能够抵御量子计算攻击的加密技术，引发比特币大跌，一度跌破4万1000美元，为近三年来首次。
 
-乌军公布菲律宾志愿兵受训照片 参军人数未明
+尽管美国官员指出，AI近期取得的技术进展尚未对现有加密系统构成迫在眉睫的大范围威胁，但这些发展已凸显比特币加强安全防护的紧迫性。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F526408737608bbd028d3876bee1879c3075d786b41e2dafa46da74d655416b8e&q=75"></div>
+比特币支持者长期以来将去中心化治理机制视为一大优势，但这种机制也增加了各方就技术升级达成共识并落实相关措施的难度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F994aa34656918369cb47f09301ce7087d13ed6a3535383bd6c681362e84348a9&q=75"></div><p align="center"><em>美国制裁效果大减 反促对手抱团应对</em></p>
+区块链基础设施项目Helius联合创办人兼首席执行官穆姆塔兹（Mert Mumtaz）说：“他们似乎正尝试协助制定抵御未来攻击的方案。AI可以用于攻击，也可以用于防御。”
 
-以色列新总理首晤特朗普 伊朗核问题成焦点
+他也指出，Anthropic认可Zcash采用了最先进的密码技术，这与许多业内人士原有的看法一致。
 
-標籤：泽连斯基、乌克兰、特朗普、俄乌战争、俄罗斯、俄乌冲突、美国
+尽管Anthropic的研究尚未提出一套明确的解决方案，但已促使部分投资者重新评估加密货币面临的风险。
+
+加密货币数据平台CoinGlass汇编的数据显示，加密货币市场在短短四小时内，有约3亿4000万美元的空头头寸遭强制平仓。
+
+数码资产交易机构FalconX市场业务联席主管林约书亚（Joshua Lim，音译）说，年底假期市场交投清淡，此前一直在观望、寻找市场催化因素的交易员，终于重新增加风险敞口，扭转早前因密码破解技术取得进展而减持的趋势。
+
+標籤：比特币、加密货币、Anthropic、人工智能、AI
 
 
 ---
@@ -1369,42 +1413,6 @@ APT在新加坡经营综合能源基础设施平台，拥有超过430万立方�
 泰国“咖啡王”陈保焜家族向雀巢公司索赔千亿泰铢案败诉
 
 標籤：厄尔尼诺现象、东南亚、通货膨胀、米、棕油、粮食、咖啡、糖
-
-
----
-### 战争与贸易政策交织 2026年农产品市场市场现五大变局
-
-*2026-12-22 22:02｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/35966e1284ca61de99cbac83f5b0905ad3d865f026a57948b918d726a799a614?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年首10个月，巴西向中国以外的目的地出口了创纪录的3200万吨大豆，同比增长47%。与此同时，在2025年贸易中断之后，美国出口商恢复对中国销售大豆。 （路透社）</em></p>
-
-2026年，全球谷物和油籽的收成规模仅反映了 农业 供应状况的一部分。战争、贸易紧张局势以及不断扩大的生物燃料强制掺混要求，共同影响了这些物资的供应情况。与此同时，美国谷物市场还经历了创纪录的投机押注潮起潮落。
-
-路透社星期二（12月22日）发表了Zaner Ag Hedge公司首席市场分析师凯伦·布劳恩（Karen Braun）的文章，阐述2026年农产品市场的五个变化。
-
-文章说，美国农业部（USDA）7月时曾预测，尽管2026／27年度全球 玉米 和 小麦 产量均将达到历史高位，但产量仍会低于消费量。然而，此后这两种谷物的前景已出现分化。
-
-美国农业部目前预计，全球玉米产量将出现33年来最大的短缺。同时，预计小麦产量仅能勉强满足消费需求。 俄乌战争 已严重阻碍了黑海地区的粮食运输。预计到2026／27年末，这两个国家的小麦库存量将达到创纪录的2940万吨。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/15efbfdc00059736b90083c8111dde11c79cac459f9affb58b186696c6aa358e?w=1200&ssl=1&quality=75"></div><p align="center"><em>美稻米期货涨至18年最高 分析：东南亚大米受恶劣天气影响风险更高</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/68b353d59c4b56aacfc01797533c34fb0a0b95f0c60f867dac207a12a990468e?w=1200&ssl=1&quality=75"></div><p align="center"><em>全球饥饿危机恶化 联合国警告五国面临最严峻威胁</em></p>
-
-巴西是全球最大的大豆出口国，这个主导地位与中国有很大的关系。不过，根据官方贸易数据，2026年首10个月，巴西向中国以外的目的地出口了创纪录的3200万吨大豆，同比增长47%。与此同时，在2025年贸易中断之后，美国出口商恢复对中国销售大豆。
-
-出于对能源安全的考量，全球两大 棕油 生产国印度尼西亚和马来西亚，在2026年加快了生物柴油产业的扩张。印尼将生物柴油掺混比率提升至50%，而马来西亚则于6月开始逐步推行15%的掺混比率。在国内需求增长的同时，受厄尔尼诺现象引发的干旱影响，印尼2026／27年棕油产量预计有所下降。
-
-美国农业部预计，在2026／27年全球植物油出口总量中，棕油的占比将不足一半。这是自1999/00年以来的最低水平，较2010年代初超过60%的占比已显著下滑。
-
-在1月份，基金经理在美国七大谷物和油籽市场上的持仓状况为适度的净空头。而到了5月初，即15周之后，合计净多头头寸已超过90万份期货及期权合约。然而，仅七周过后，这一看涨头寸便几乎消失殆尽。
-
-随后，随着市场对美国农作物状况产生担忧，基金在12周内迅速建立起创纪录的净多头头寸，至9月中旬达到103万份合约。但仅八周之后，这些头寸又几乎被全部抛售。
-
-这种剧烈的行情反转提醒人们：即便市场乐观情绪达到历史高位，也未必能预示谷物市场涨势具有持久的生命力。
-
-2026年首九个月，美国农户所获经通胀调整后的玉米价格处于2003年以来同期最低水平。尽管销售量的增加可能在一定程度上提升了玉米销售收入，但对于整个美国农业经济而言，政府支持的作用正变得愈发重要。据预测，2026年政府直接补贴将占农业净收入的30%，这一比率为2020年以来的最高值，而去年的比率为17%。
-
-標籤：农产品、玉米、小麦、俄乌战争、大豆、棕油、粮食
 
 
 ---
@@ -2142,6 +2150,48 @@ The International Fencing Federation (FIE) has moved quickly to secure new hosts
 
 
 ---
+### 从小斑秃不自弃 医科女生盼研发新疗法
+
+*2026-12-22 18:26｜陆佳丽*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0999069ee4873dd7a1aa183afe9b5351ce8c829d9da10c45720e7c8b0592852e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>郑诗琪（右）坦然接受自己的外貌，勇于追梦，除了积极向学，还热爱舞蹈，参加过很多舞蹈比赛和慈善演出。 （义安理工学院摄影团提供）</em></p>
+
+20岁芳华正盛， 新加坡国立大学医学院 的大一学生郑诗琪却已面对斑秃问题13年了。难得的是，她一路走来没有自暴自弃，自怨自艾，而是以乐观豁达的态度，拥抱充实人生。
+
+郑诗琪7岁开始掉发，外婆给她扎辫子时先察觉不妥。“当时外婆发现我的两条辫子一高一低，后来枕头上开始出现一撮一撮的头发。家人带我去求医，才知道我患上斑秃。”
+
+斑秃（alopecia areata）俗称“鬼剃头”，是由免疫系统错误攻击毛囊引起的自身免疫性脱发疾病，常见于头皮，也可能累及眉毛、睫毛、胡须或体毛。
+
+为了让头发长出来，郑诗琪尝试过各种外用和口服药物，也接受过免疫抑制治疗。然而，治疗的副作用让她经常生病，严重时甚至无法上学。到了16岁、中四会考那一年，她决定不再接受治疗。
+
+“为了长头发而让自己一直生病，不值得。”
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/41aaaeceae13ef6d1018fc91dd23943bd69b94f6b05df3a198de060df5ecf2da?w=1200&ssl=1&quality=75"></div><p align="center"><em>狮城糕点师在阿曼烤出家乡味 班兰戚风蛋糕迎总统代表团</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc372efdab6f08939c136bb158abacb94c847ed48b9103096d06df23eede4d8ff&q=75"></div><p align="center"><em>故事不止于纸笔 她跨出文学框架追逐电影梦</em></p>
+
+这些年来，郑诗琪完全接受了自己的与众不同。如今，她已几乎全无头发，只有后脑勺那一小撮，最后干脆把它也剃了。曾有长辈出于关心，问她是否在接受化疗。她唯有坦然解释。
+
+郑诗琪不仅积极向学，还热爱舞蹈。就读 义安理工学院 生物与化学科技系时，是校园团体DanceSport的主席。由于课业成绩好，课外活动表现优异，她获国大颁发奖学金修读医科。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd210662577f10aff445b2ce05e1b49fef217949fb77c6969aafee96c27d3fcc1&q=75"></div><p align="center"><em>郑诗琪（左）患有斑秃，头发几乎完全脱落，只有后脑勺那一小撮，她最后决定把这一撮也剃掉。（受访者提供）</em></p>
+
+理工学院学生能考进国大医学院的不多，因此郑诗琪非常珍惜这个机会。进入国大后，她继续参加校内的舞蹈课外活动。
+
+郑诗琪的母亲也患有与免疫系统相关的疾病——银屑病（psoriasis）和银屑病关节炎（psoriatic arthritis），这些和斑秃都属于皮肤科问题。因此，郑诗琪特别关注皮肤科，曾到国家皮肤中心实习，接触皮肤癌相关工作和病理研究，了解临床医学以外的研究领域。她有个愿望，就是未来有机会为治疗斑秃等皮肤问题研发新疗法。
+
+郑诗琪表示，多年来的求医经历，让她具备病人的视角，明白医生除了治病，更应设身处地了解病人的处境和需求。
+
+这也促使她这些年积极帮助有困难的人。她在16岁时就到专为孕妇提供住宿的Safe Place当义工，为怀孕而无法继续上学的少女补习数学和科学。
+
+“我的成长经历让我学会不轻易评断别人，也明白有人愿意陪伴和理解是很重要的。我走过的路不平坦，但不让疾病给自己定义，反而从中学会换位思考。”
+
+郑诗琪希望有朝一日，成为一个能倾听病人心声、理解病人需求的好医生。
+
+標籤：理工学院、义安理工学院、杜克—新加坡国立大学医学院、皮肤病、街访街坊
+
+
+---
 ### 逾500条漏税烟藏车内图走私入境 50岁马国男子被捕
 
 *2026-12-22 18:25｜黄俊贤*
@@ -2184,7 +2234,7 @@ The International Fencing Federation (FIE) has moved quickly to secure new hosts
 
 *2026-12-22 18:20｜姚进顺*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F97c74f8a3834d185019a3377baa8ef65c486ece88054f5a322db73ea9f400c58%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>赖威敏曾于2008年至2011年出任新加坡野生动物保育集团（现为万态保育集团）总裁。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/97c74f8a3834d185019a3377baa8ef65c486ece88054f5a322db73ea9f400c58?w=1200&ssl=1&quality=75"></div><p align="center"><em>赖威敏曾于2008年至2011年出任新加坡野生动物保育集团（现为万态保育集团）总裁。 （档案照片）</em></p>
 
 横跨商界、保育界与艺术圈的赖威敏（Fanny Lai），星期天（12月20日）上午安详离世，得年69岁。
 
@@ -2196,11 +2246,11 @@ The International Fencing Federation (FIE) has moved quickly to secure new hosts
 
 通晓双语的赖威敏早年从广告文案起步，后出任新加坡麦当劳市场总监。董姿彦（45岁）说，姨妈最具代表性的企划之一，是当年风靡全岛的吉蒂猫营销活动。该活动至今仍是麦当劳营销史上的经典案例。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd06dea6c082ace3a8139a8e3d3c5c137325458851e56eac9c0910a7f08190d8a&q=75"></div><p align="center"><em>“来世还想做她的儿子” 107岁人瑞陈亚礼离世</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d06dea6c082ace3a8139a8e3d3c5c137325458851e56eac9c0910a7f08190d8a?w=1200&ssl=1&quality=75"></div><p align="center"><em>“来世还想做她的儿子” 107岁人瑞陈亚礼离世</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F839534ac9a92a80473b875239772b2017b8e0b7a982034db3c737a92eaf78387&q=75"></div><p align="center"><em>情深姐妹相继入院 隔六小时同赴黄泉</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/839534ac9a92a80473b875239772b2017b8e0b7a982034db3c737a92eaf78387?w=1200&ssl=1&quality=75"></div><p align="center"><em>情深姐妹相继入院 隔六小时同赴黄泉</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7cdebddb542bbba62b097ef1a6883b39ba5f2af119dfc0cb03f3b44733a8c984&q=75"></div><p align="center"><em>麦当劳2000年推出吉蒂猫毛绒玩偶促销活动，全岛各地店面出现抢购人龙。（档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7cdebddb542bbba62b097ef1a6883b39ba5f2af119dfc0cb03f3b44733a8c984?w=1200&ssl=1&quality=75"></div><p align="center"><em>麦当劳2000年推出吉蒂猫毛绒玩偶促销活动，全岛各地店面出现抢购人龙。（档案照片）</em></p>
 
 2008年，赖威敏出任新加坡野生动物保育集团（现为万态保育集团）总裁。欧盛指出，当时动物园连年亏损，她大刀阔斧改革，拉高客流量、转亏为盈，并将自然保育教育列为核心，吸引大批学生入园参观。
 
@@ -2210,21 +2260,21 @@ The International Fencing Federation (FIE) has moved quickly to secure new hosts
 
 曾与赖威敏共事的新加坡动物园前动物学主管比斯瓦吉（Biswajit Guha，58岁）忆述，赖威敏刚任职时虽受质疑，但她亲自到园内14个分区当义工，了解动物与饲养员日常，赢得敬重。她也常说“没有资金的保育只是空谈”，坚持从营运预算拨款支持新加坡及东南亚保育，同时也确保所有员工获得公平合理的薪酬与回报，是“一位卓越的可持续发展远见者”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fca8ae0a33904265e416eb8acb7f745b5817e8ecd61b687627619c302720182e8&q=75"></div><p align="center"><em>赖威敏决定将第一本漫画书用来记录童年回忆，并于2013年自掏腰包印刷名为《樟宜村姑妮妮》漫画书。书中的妮妮就是她本人。（档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ca8ae0a33904265e416eb8acb7f745b5817e8ecd61b687627619c302720182e8?w=1200&ssl=1&quality=75"></div><p align="center"><em>赖威敏决定将第一本漫画书用来记录童年回忆，并于2013年自掏腰包印刷名为《樟宜村姑妮妮》漫画书。书中的妮妮就是她本人。（档案照片）</em></p>
 
 赖威敏不仅是商界人士，还是一位作家与漫画家。梁凯杰说，母亲自幼喜爱画画，因外婆反对未能修读美术，直到退休才重拾这一爱好。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F40c332da555e28dfecfcc3080d1d80c9faecdf33f5ca02914030254f4bb802e4&q=75"></div><p align="center"><em>热爱艺术与创作的赖威敏，生前曾亲手将自己的路虎车喷漆改造成独一无二的专属作品。（受访者提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/40c332da555e28dfecfcc3080d1d80c9faecdf33f5ca02914030254f4bb802e4?w=1200&ssl=1&quality=75"></div><p align="center"><em>热爱艺术与创作的赖威敏，生前曾亲手将自己的路虎车喷漆改造成独一无二的专属作品。（受访者提供）</em></p>
 
 赖威敏后来一手包办文字与插图，出版以童年回忆和本地饮食文化等为题材的绘本作品。她也持续为保育筹款，近年与丈夫合著《亚洲最伟大野生动物保护区》。家人说，即便病情后来恶化、无法言语，赖威敏仍坚持制作陶艺，未曾停下艺术创作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f7b25efd6f6ed924f31ddae49a0e40dfe138f3031ad610502964ffd948d788b&q=75"></div><p align="center"><em>赖威敏生前出版多部绘本与书籍，其中包括与丈夫欧盛合著的《亚洲最伟大野生动物保护区》（左下角）。（郑一鸣摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6f7b25efd6f6ed924f31ddae49a0e40dfe138f3031ad610502964ffd948d788b?w=1200&ssl=1&quality=75"></div><p align="center"><em>赖威敏生前出版多部绘本与书籍，其中包括与丈夫欧盛合著的《亚洲最伟大野生动物保护区》（左下角）。（郑一鸣摄）</em></p>
 
 对晚辈而言，赖威敏是重要榜样。在董姿彦眼里，她是“家里的第一个明星”，不仅事业有成，更全力支持家人。2017年，董姿彦登上北京“鸟巢”参赛时，赖威敏亲临力挺；她演舞台剧时，赖威敏也总带全家捧场。
 
 这份深情也化作报章上一则别致的讣告。董姿彦笑言，讣告由她设计，插图取自姨妈的绘本。她说：“姨妈讲究审美，一般讣告的设计不符合她的风格。”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F300307c33a8fca87adfdab88073eab8fe617bea2a7360621130d00be1c99e613&q=75"></div><p align="center"><em>侄女董姿彦取材自赖威敏生前绘本中的手绘插图，为阿姨设计了这份别致的讣告，也写上：“如今她的灵魂自由自在地翱翔于万里星空。”（取自《联合早报》）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/300307c33a8fca87adfdab88073eab8fe617bea2a7360621130d00be1c99e613?w=1200&ssl=1&quality=75"></div><p align="center"><em>外甥女董姿彦取材自赖威敏生前绘本中的手绘插图，为阿姨设计了这份别致的讣告，也写上：“如今她的灵魂自由自在地翱翔于万里星空。”（取自《联合早报》）</em></p>
 
 赖威敏停柩于34号直落古楼罗弄J（34 Lorong J Telok Kurau），定于平安夜（12月24日）上午10时25分出殡，于万礼火化场第1厅火化。
 
@@ -2236,7 +2286,7 @@ The International Fencing Federation (FIE) has moved quickly to secure new hosts
 
 *2026-12-22 18:19｜王辉雯*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa28c8b903c4ec3e8fd6c2605819d24c7b61b4a9fcb7b51b491126658b7e291ba%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>新加坡保时捷体验中心明年4月试运营，在全长约两公里的主道上体验高达每小时200公里的极速快感，由教练驾驶的“副驾驶”体验价格从300元起，如想亲身驾驶经典911型号保时捷，收费则从450元起。 （保时捷提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a28c8b903c4ec3e8fd6c2605819d24c7b61b4a9fcb7b51b491126658b7e291ba?w=1200&ssl=1&quality=75"></div><p align="center"><em>新加坡保时捷体验中心明年4月试运营，在全长约两公里的主道上体验高达每小时200公里的极速快感，由教练驾驶的“副驾驶”体验价格从300元起，如想亲身驾驶经典911型号保时捷，收费则从450元起。 （保时捷提供）</em></p>
 
 毗邻 樟宜机场 的新加坡 保时捷 体验中心将在明年4月迎来试运营。到时候，本地的保时捷车迷就能亲身驾驶或担任副驾驶，在全长约两公里的主道上体验高达每小时200公里的极速快感，收费从300元起。
 
@@ -2248,9 +2298,9 @@ The International Fencing Federation (FIE) has moved quickly to secure new hosts
 
 保时捷体验中心的赛道全长约两公里，共设有18个弯道，并具备多种路线组合。赛道亮点之一是一个倾斜弯道，驾驶者过弯时可体验高达1.4G的横向加速度。在主道上，参与者可将车速推高至每小时200公里。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc9f12467f60b44bbaf6121374d457496b56d098454faf0b7e75c02e236c52ff0&q=75"></div><p align="center"><em>印度塔塔拟4.7亿元收购保时捷子公司 双方展开五年AI合作</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c9f12467f60b44bbaf6121374d457496b56d098454faf0b7e75c02e236c52ff0?w=1200&ssl=1&quality=75"></div><p align="center"><em>印度塔塔拟4.7亿元收购保时捷子公司 双方展开五年AI合作</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6ed9de93c694d63ddad3460f8f52cd06ce959ee1bc8c9937b772c086bf24fa9a&q=75"></div><p align="center"><em>保时捷CEO：不会不计代价追求中国市场过去销量</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6ed9de93c694d63ddad3460f8f52cd06ce959ee1bc8c9937b772c086bf24fa9a?w=1200&ssl=1&quality=75"></div><p align="center"><em>保时捷CEO：不会不计代价追求中国市场过去销量</em></p>
 
 根据网上资料，由教练驾驶的“副驾驶”体验价格从300元起，如想亲身驾驶经典911型号保时捷，收费则从450元起。
 
@@ -2262,7 +2312,7 @@ The International Fencing Federation (FIE) has moved quickly to secure new hosts
 
 试运营期间，赛道将提供42辆保时捷车款供参与者挑选，阵容涵盖性能强悍的纯电跑车Taycan Turbo GT，以及专为赛道而设计的911 GT3等“赛道利器”。为安全起见，所有驾驶体验均由保时捷认证教练从旁指导。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fca6649d38383d2cf65bb319c44513fc8dba0b1a911e137d4167d73bcc362d912&q=75"></div><p align="center"><em>保时捷体验中心的赛道全长约两公里，共设有18个弯道，并具备多种路线组合。赛道亮点之一是一个倾斜弯道，驾驶者过弯时可体验高达1.4G的横向加速度。在主道上，参与者可将车速推高至每小时200公里。（保时捷提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ca6649d38383d2cf65bb319c44513fc8dba0b1a911e137d4167d73bcc362d912?w=1200&ssl=1&quality=75"></div><p align="center"><em>保时捷体验中心的赛道全长约两公里，共设有18个弯道，并具备多种路线组合。赛道亮点之一是一个倾斜弯道，驾驶者过弯时可体验高达1.4G的横向加速度。在主道上，参与者可将车速推高至每小时200公里。（保时捷提供）</em></p>
 
 除了让顾客能在赛道奔驰，保时捷体验中心也特别打造适合全家大小的设施，包括名车展示区、咖啡馆、餐厅、儿童游乐区，以及专为会展及奖励旅游打造的商务中心。
 
@@ -2274,7 +2324,7 @@ The International Fencing Federation (FIE) has moved quickly to secure new hosts
 
 *2026-12-22 17:59｜黄佩玲*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6c162df17266294e3fbf8ff17b8026e38365af35fdaf438db45ea7751f9231bd%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>本案起诉人是从事珠宝制造业务的Adamas Technologies，答辩人则是生产实验室培育钻石的Richz Holdings。国家法院法官星期二（12月22日）发表书面裁决，驳回双方的起诉与反诉。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6c162df17266294e3fbf8ff17b8026e38365af35fdaf438db45ea7751f9231bd?w=1200&ssl=1&quality=75"></div><p align="center"><em>本案起诉人是从事珠宝制造业务的Adamas Technologies，答辩人则是生产实验室培育钻石的Richz Holdings。国家法院法官星期二（12月22日）发表书面裁决，驳回双方的起诉与反诉。 （档案照片）</em></p>
 
 两家公司因一笔2万元款项闹上法庭，辩方利用生成式 人工智能 工具，处理模糊照片并在结案陈词阶段呈堂，结果被法官批评做法不当，并提醒辩方不应以此方式来弥补证据上的不足。
 
@@ -2286,9 +2336,9 @@ The International Fencing Federation (FIE) has moved quickly to secure new hosts
 
 不过，答辩人否认借钱，反指起诉人于同年8月向答辩人购买15颗总值超过6万1000美元（约7万9000新元）的实验室培育钻石，2万元是起诉人的部分付款，因此答辩人也提出反诉，追讨剩余款项。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc76ff2914a5ad93fbbdbfb5ea7f2df58512431f8d6139d1983e6c11bc9e9ba7f&q=75"></div><p align="center"><em>用人工智能生成蓄水池有鳄鱼照片 缅甸男子认罪</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c76ff2914a5ad93fbbdbfb5ea7f2df58512431f8d6139d1983e6c11bc9e9ba7f?w=1200&ssl=1&quality=75"></div><p align="center"><em>用人工智能生成蓄水池有鳄鱼照片 缅甸男子认罪</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F283161c016f85bafc81f09bba17873d757b844bb03940ca4e7fcad59683d82cb&q=75"></div><p align="center"><em>【真假之外】AI造图只为好玩？律师：小心别惹官司</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/283161c016f85bafc81f09bba17873d757b844bb03940ca4e7fcad59683d82cb?w=1200&ssl=1&quality=75"></div><p align="center"><em>【真假之外】AI造图只为好玩？律师：小心别惹官司</em></p>
 
 为证明起诉人曾向答辩人购买并已收到钻石，辩方提呈一张WhatsApp聊天记录截图，显示起诉人公司一名前董事曾发照片给答辩人，图中可见15个贴有白色标签的包装，但标签上的文字模糊不清。
 
@@ -2310,7 +2360,7 @@ The International Fencing Federation (FIE) has moved quickly to secure new hosts
 
 *2026-12-22 17:54｜姚可嘉*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F201d53ffc0f8eebcbbd389a0959427d0aa2bfc52ce21a03d87f0eba71d4fb868%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>被告穆赫森和妻子玛丽亚姆因偷窃星期二（12月22日）分别被判坐牢两个月又四周和两个月又两周。 （档案照片／示意图）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/201d53ffc0f8eebcbbd389a0959427d0aa2bfc52ce21a03d87f0eba71d4fb868?w=1200&ssl=1&quality=75"></div><p align="center"><em>被告穆赫森和妻子玛丽亚姆因偷窃星期二（12月22日）分别被判坐牢两个月又四周和两个月又两周。 （档案照片／示意图）</em></p>
 
 一对加拿大籍夫妻来新旅游期间，以想换取崭新钞票为由，向钱币兑换商要求查看纸币，妻子负责聊天分散注意力，丈夫则趁店员不备抽走几张。丈夫一天内用类似手法在三处偷走约1万元。
 
@@ -2322,9 +2372,9 @@ The International Fencing Federation (FIE) has moved quickly to secure new hosts
 
 店员听后打算再去更换钞票，却被穆赫森叫住，要求查看他手中的纸币。玛丽亚姆这时继续与店员交谈分散注意力，穆赫森则在查看钞票时趁机偷走14张，并藏入自己的裤袋。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F0c8d67618fda5d79cb268d2a8b1213730bb6ee4d7969c9b8abc2c5d74262a123&q=75"></div><p align="center"><em>偷摊位数千元还阿窿 马国头手逃出境后自首认罪</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/0c8d67618fda5d79cb268d2a8b1213730bb6ee4d7969c9b8abc2c5d74262a123?w=1200&ssl=1&quality=75"></div><p align="center"><em>偷摊位数千元还阿窿 马国头手逃出境后自首认罪</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F22317459cedd1025eef6328a926dddab802fe78a175b00b7637713efebece9ff&q=75"></div><p align="center"><em>入境当天连闯两私宅？涉破门行窃中国男将被追加控状</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/22317459cedd1025eef6328a926dddab802fe78a175b00b7637713efebece9ff?w=1200&ssl=1&quality=75"></div><p align="center"><em>入境当天连闯两私宅？涉破门行窃中国男将被追加控状</em></p>
 
 店员当时并未察觉，拿回钞票后按两人要求到另一家店取钞票。店员用点钞机清点才发现少了7000欧元（约9917新元），赶回现场时两人已经离开。
 
@@ -2346,7 +2396,7 @@ The International Fencing Federation (FIE) has moved quickly to secure new hosts
 
 *2026-12-22 17:41｜李庚洧*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f8e5f32dbee0cfb445677005ff7ae51b3f53177541da8aaca466475588bc1d5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>运营新柔地铁的新马联营公司RTS Operations星期二宣布了新柔地铁的单程票价。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6f8e5f32dbee0cfb445677005ff7ae51b3f53177541da8aaca466475588bc1d5?w=1200&ssl=1&quality=75"></div><p align="center"><em>运营新柔地铁的新马联营公司RTS Operations星期二宣布了新柔地铁的单程票价。 （档案照片）</em></p>
 
 即将在明年2月开通的 新柔地铁 ，单程车资从新加坡出发为9新元，从新山出发为9令吉。
 
@@ -2358,9 +2408,9 @@ The International Fencing Federation (FIE) has moved quickly to secure new hosts
 
 为方便乘客，兀兰北站的自动售票机接受新元纸币和硬币，新山武吉查卡站（Bukit Chagar）的自动售票机则接受令吉纸币和硬币。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe440dfbd8a6b15f555d28035f586c1bb65e0119f8f4c9042bc3ef01970a429e2&q=75"></div><p align="center"><em>陆交局邀公众参与新柔地铁体验行</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e440dfbd8a6b15f555d28035f586c1bb65e0119f8f4c9042bc3ef01970a429e2?w=1200&ssl=1&quality=75"></div><p align="center"><em>陆交局邀公众参与新柔地铁体验行</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F42a981f46fcd051f71f238cfc60f480780e222dd008ec29c7f030a195175840c&q=75"></div><p align="center"><em>新柔地铁通车后 从新山站出发须接受类似机场通关安检</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/42a981f46fcd051f71f238cfc60f480780e222dd008ec29c7f030a195175840c?w=1200&ssl=1&quality=75"></div><p align="center"><em>新柔地铁通车后 从新山站出发须接受类似机场通关安检</em></p>
 
 根据RTSO网站，新柔地铁的运营时间为每天清晨6时至午夜12时；在高峰时段，列车约每四分钟一趟，非高峰时段则约每六分钟一趟。
 
@@ -2639,44 +2689,6 @@ BTS演唱会掀人潮嘉龙威餐饮一位难求 歌迷热情不减席地用餐�
 男子专注寻鸟 猴子“顺手牵羊”电池疑被当饼干拿走
 
 標籤：民生民声、女佣、BTS（防弹少年团）、演唱会
-
-
----
-### 男子专注寻鸟 猴子“顺手牵羊”电池疑被当饼干拿走
-
-*2026-12-22 15:23｜何家炜*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/607ad1aa4402bb398e0f58f69fb12fb4d418b84380c3a39b1b2a175fb0b6470d?w=1200&ssl=1&quality=75"></div><p align="center"><em>现场照片显示，男子的脚踏车横倒在公园连道上，置物篮里的背包敞开，数件物品散落一地，但“嫌犯”已经逃之夭夭。 （受访者提供）</em></p>
-
-男子骑行到公园连道寻觅候鸟，下车走没多远，一只 猴子 竟趁他不注意，爬上距离仅10米远的脚踏车，翻开背包大肆搜寻食物，还疑似把相机电池当成饼干，抓了就跑。
-
-这起趣事发生在上个星期六（12月19日）上午11时30分左右，地点是罗弄哈鲁士（Lorong Halus）红桥与 科尼岛 （Coney Island）东门堤坝之间的公园连道。
-
-观鸟爱好者黄姓男子（62岁，退休人士）接受《联合早报》访问时说，每年8月至隔年4月是候鸟迁徙季节，他每周会到公园连道一两次，寻找和拍摄候鸟。
-
-据黄先生描述，事发时附近有三四只猴子。由于猴子平时见到他在脚踏车旁时都不会轻易靠近，他便未多加留意，岂料一转眼，猴子就已站在脚踏车座上翻找东西。
-
-“我把包收在脚踏车后方的折叠式置物篮里。当我发现猴子时，它已经掀开用魔术贴固定的包盖，把里面的东西一件件掏出来找食物，但包里根本没有吃的。”
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/96ca49e26ada84a08316d184e68a143e394951366c6f7deb5b2f532e27e30099?w=1200&ssl=1&quality=75"></div><p align="center"><em>公园局三年来为逾300长尾猕猴绝育</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bc8b50c082c0f54afbbdfc2d3810c24ac2d50f532213151e2f2c74d8162b745b?w=1200&ssl=1&quality=75"></div><p align="center"><em>猴群月月“打卡”波东巴西组屋区 抢水果水瓶 居民见怪不怪</em></p>
-
-黄先生见状立即上前驱赶，猴子慌忙跳开，不仅弄倒脚踏车，还顺手抓走一个装有相机电池的盒子。他打趣说，猴子可能是把电池当成饼干了。
-
-他随后追了上去，猴子途中丢下电池盒，他拾回电池后便停止追赶。所幸除了脚踏车倒地，没有物品遗失或严重损坏。
-
-根据事发后拍摄的现场照，黑色脚踏车横倒在公园连道上，置物篮里的背包敞开，数件物品散落一地，一只猴子就站在不远处的绿色栏杆上。
-
-这其实已不是黄先生第一次被猴子“顺手牵羊”。早前在科尼岛西门观鸟时，他就曾遇上一群约30只猴子，其中一只从他的脚踏车上拿走金属水壶，最后在被追赶时才丢下水壶。
-
-接连两次遭猴子翻找物品，他说，自己向来不会在包里放食物，也不会携带塑料袋，今后即使附近只有一两只猴子，也得提高警惕，哪怕离开脚踏车仅五米远也不行。
-
-黄先生说，猴子或许是肚子饿，才会四处寻找食物，他没打算向有关当局通报此事。
-
-“我相信人与猴子可以共存，就让大自然顺其自然吧。”
-
-標籤：民生民声、野生动物、猴子、科尼岛
 
 
 ---
@@ -3114,6 +3126,40 @@ BTS演唱会掀人潮嘉龙威餐饮一位难求 歌迷热情不减席地用餐�
 
 
 ---
+### 泽连斯基与特朗普通话 称乌克兰将获得新弹药
+
+*2026-12-23 00:05｜联合早报*
+
+乌克兰总统泽连斯基与美国总统特朗普通话后说，乌克兰预计很快将收到新一批急需的防空弹药。
+
+泽连斯基与特朗普通话 称乌克兰将获得新弹药
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F46977f95718d41bf9414657dcfaacaddb9116ca06a037183b7c7768fca462c3f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+
+泽连斯基说，美国为乌克兰提供的新一批拦截导弹预计很快会抵达。 （法新社）
+
+乌克兰总统与美国总统通话后说，乌克兰预计很快将收到新一批急需的防空弹药。
+
+法新社报道，泽连斯基在即时通信平台Telegram发文说：“我对美方在防空问题上作出的决定表示感谢……拦截导弹的供应又有新进展，这批导弹应该很快就会运抵。”
+
+在谈到即将达成的暂时停火协议时，泽连斯基说：“确保停火非常重要。我感谢美国总统和所有美国人民坚定不移的支持。”
+
+他还说，乌克兰预计在即将与俄罗斯进行的新一轮战俘交换中，将有700名乌克兰战俘获释。
+
+在美国推动下，俄乌两国上周完成了以来规模最大的一次战俘交换。
+
+乌军公布菲律宾志愿兵受训照片 参军人数未明
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F526408737608bbd028d3876bee1879c3075d786b41e2dafa46da74d655416b8e&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F994aa34656918369cb47f09301ce7087d13ed6a3535383bd6c681362e84348a9&q=75"></div><p align="center"><em>美国制裁效果大减 反促对手抱团应对</em></p>
+
+以色列新总理首晤特朗普 伊朗核问题成焦点
+
+標籤：泽连斯基、乌克兰、特朗普、俄乌战争、俄罗斯、俄乌冲突、美国
+
+
+---
 ### 西班牙极右翼呼声党支持费霍任首相
 
 *2026-12-22 22:27｜联合早报*
@@ -3350,7 +3396,7 @@ Fire Point说，FP-7的射程为250公里，公司目前正在研发体积更大
 
 Overhaul情报与应对部门主管拉蒙指出，越来越多涉及案件的是有充足资源、众多人手，且与全球黑市网络挂钩的有组织犯罪集团。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2ec9646b131a8618bbb0bb9be95f1a15ef4fe4b322fe5e39e3282b1f07655bc2?w=1200&ssl=1&quality=75"></div><p align="center"><em>黄仁勋认错力稳军心 股东促降低董事罢免门槛</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2ec9646b131a8618bbb0bb9be95f1a15ef4fe4b322fe5e39e3282b1f07655bc2&q=75"></div><p align="center"><em>黄仁勋认错力稳军心 股东促降低董事罢免门槛</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff1ba0c7b1a271f30318c9f95b5d19c98668a3fa1ea4bcc29e6038947e23e9755&q=75"></div><p align="center"><em>美媒：英伟达疑借合规变通 向涉华算力客户供货</em></p>
 
@@ -3434,7 +3480,7 @@ Overhaul估计，美国人工智能（AI）供应链约六至七成的失窃货�
 
 *2026-12-22 19:34｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ece69ccce8a4b82edcc0602aae402f7cf0ed1bdddb42f2605b91b7f0fa398052?w=1200&ssl=1&quality=75"></div><p align="center"><em>澳大利亚总理阿尔巴尼斯（右）周二在悉尼召开会议，与联邦政府与各州官员开会探讨近期发生的连串网络攻击事件后，与澳洲信号局局长布莱德肖（左）召开记者会。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fece69ccce8a4b82edcc0602aae402f7cf0ed1bdddb42f2605b91b7f0fa398052%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>澳大利亚总理阿尔巴尼斯（右）周二在悉尼召开会议，与联邦政府与各州官员开会探讨近期发生的连串网络攻击事件后，与澳洲信号局局长布莱德肖（左）召开记者会。 （路透社）</em></p>
 
 （悉尼／法兰克福综合电） 澳大利亚 政府表明，近期针对当地企业和政府机构的一系列 网络攻击 ，是资源雄厚的海外犯罪集团干下的，并非国家行为体所为；总理阿尔巴尼斯承诺尽力保护消费者和企业，并确保供应链在年底佳节期间持续运转。
 
@@ -3446,9 +3492,9 @@ Overhaul估计，美国人工智能（AI）供应链约六至七成的失窃货�
 
 她指这些犯罪分子都是“伺机而动”，有证据显示他们的动机是“获取可用于榨取财务收益的敏感信息”。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/db5d10d6afb60cd609cd1ffa0d3d2731b4e3dd271e40536311d51bf26fcad93d?w=1200&ssl=1&quality=75"></div><p align="center"><em>佳节交易与网袭均激增 暴露菲银行技术短板</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdb5d10d6afb60cd609cd1ffa0d3d2731b4e3dd271e40536311d51bf26fcad93d&q=75"></div><p align="center"><em>佳节交易与网袭均激增 暴露菲银行技术短板</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3ae67e314a0d2cd75625e7f96dd04189f4e33331562180f7cc764ad6ae5a8c06?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国今年逾6300起网络攻击 武装部队维持最高戒备</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3ae67e314a0d2cd75625e7f96dd04189f4e33331562180f7cc764ad6ae5a8c06&q=75"></div><p align="center"><em>马国今年逾6300起网络攻击 武装部队维持最高戒备</em></p>
 
 因此，阿尔巴尼斯星期二再次提醒澳洲民众预防黑客利用被窃取的信息发动新一波诈骗潮。他也敦促民众勿因一些超市缺货而恐慌抢购，政府正竭尽所能维持供应链在年关逼近期间稳定运作。
 
@@ -3459,33 +3505,3 @@ Overhaul估计，美国人工智能（AI）供应链约六至七成的失窃货�
 托米宁指出，欧洲的网络安全责任目前由欧洲金融监管当局、各国网安机构甚至军方分散承担，她呼吁欧盟成立一个机构，专门应对网络威胁。
 
 標籤：网络攻击、人工智能、黑客、澳大利亚、澳洲、欧洲
-
-
----
-### 暴风雪来袭 西雅图陷入瘫痪
-
-*2026-12-22 19:30｜联合早报*
-
-美国华盛顿州最大城市西雅图星期天（12月20日）遭受突如其来的冬季风暴侵袭，导致交通陷入瘫痪，数百趟航班被迫取消。在圣诞节出游高峰期间，美国其他地区也可能出现类似情况。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/aafa1d1a53a4f12405550da228e631e4c548c90de3d57fb7d61a73dc80e4766a?w=1200&ssl=1&quality=75"></div>
-
-华盛顿州最大城市西雅图星期天（12月20日）遭受突如其来的冬季风暴侵袭，导致交通陷入瘫痪，数百趟航班被迫取消。在圣诞节出游高峰期间，美国其他地区也可能出现类似情况。
-
-气象预测专家原本预计，西雅图大部分地区的降雨可能会转为降雪，但不会形成积雪。然而，星期天西雅图实际降雪量却达到约13厘米，逼近通常为约15厘米的全年降雪量。
-
-受积雪和结冰影响，西雅图-塔科马国际机场的三条跑道星期天一度全部关闭，截至星期一（21日）仍有不少旅客滞留机场。因风雪而倒下的树木也破坏了供电设施，到星期一下午仍有超过35万户家庭和企业无电可用。
-
-根据气象预报，星期三（23日）在美国东南部地区可能出现更多风暴并引发洪水。（法新社）
-
-风暴袭墨美边境 蒂华纳洪涝严重逾200人疏散
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d68f6ac13c38fee809b6e9be1407bd48c26944df5b046cedc5b4e9a3cbdf2992?w=1200&ssl=1&quality=75"></div>
-
-美国感恩节客流激增 恶劣天气难阻逾8000万人出行
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/10af1249d32ad3ed753982628b4b63518d3867dfdd8e0ed11057cf66d7a3fb84?w=1200&ssl=1&quality=75"></div>
-
-澳洲政府：近期网络攻击黑手为犯罪集团 非国家行为体
-
-標籤：美国、风暴、华盛顿

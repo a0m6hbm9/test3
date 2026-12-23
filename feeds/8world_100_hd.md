@@ -1,3 +1,35 @@
+### 中国对马国榴梿需求旺盛 驻马大使呼吁扩大出口
+
+*2026-12-23 10:52｜8world*
+
+摘要：中国今年头9个月从马来西亚进口的新鲜榴梿激增3.3倍，但仍供不应求。
+
+中国驻马来西亚大使姚文呼吁马国增产，并扩大对华出口以满足需求。
+
+姚文看好中马经济合作潜力，并希望东海岸铁路未来连接中国铁路网络，便利马国产品进入中国。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/photo-2026-12-20-07-25-39.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>柔佛榴梿果园。（图：韩新根）</em></p>
+
+中国今年头九个月从马来西亚进口的新鲜榴梿数量激增3.3倍，但仍供不应求。中国新任驻马大使姚文呼吁马国增产，并扩大对华出口，以满足需求。
+
+《星报》报道，姚文昨天（22日）在吉隆坡一家酒店举行的欢迎交流会上，发出这项呼吁。
+
+姚文也说，自10月底抵达吉隆坡履职以来，已品尝了四、五个品种的榴梿，而马国还有数百种榴梿等待他去品尝。
+
+此外，姚文表示，对中、马两国进一步深化经济合作的潜力充满信心，并指出，中国能够为马国产品提供庞大的市场。
+
+他希望中、马合作的东海岸铁路未来能够成为连接中国无缝铁路网络的一部分，让马国产品更容易进入中国市场。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
+
+標籤：榴梿、durian
+
+
+---
 ### 日本东京发生列车脱轨 传四人受伤全线停运
 
 *2026-12-23 10:31｜8world*
@@ -12,7 +44,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fcover_image.png%3Fitok%3D55nvGKzZ&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/cover_image.png?w=1200&ssl=1&quality=75"></div>
 
 日本东京一列电铁列车，今早（23日）发生脱轨事故，其中两节车厢脱离轨道。（图：X/@Edityla3）
 
@@ -22,19 +54,7 @@
 
 \#列车乘客沿铁轨步行疏散 现场也可见消防人员赶抵了解情况，乘客则通过梯子离开车厢，并沿着铁轨步行疏散。 京成电铁证实，列车的第三节及第四节车厢脱轨，目前事故原因不明。 京成电铁也表示，接获四人受伤的消息，正在进一步核实。警方则正调查事故详情，包括是否有人受伤，并协助乘客疏散至安全地点。 报道说，受事故影响，京成电铁押上线全线暂停运行，目前尚未确定恢复通车时间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F09%2Fwhatsapp_image_2026-11-09_at_10.22.04_pm.jpeg%3Fitok%3DVSU2gie_&q=75"></div><p align="center"><em>多数公众认为新柔地铁票价偏高 专家：定价在预料之中</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t221916z_1_lynxmpembl1pt_rtroptp_4_usa-trump.jpg%3Fitok%3Db0sLvvI0&q=75"></div><p align="center"><em>特朗普首次会晤以色列新总理艾森科特 军事援助成焦点</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F02%2F10%2Fistock-1063104680.jpg%3Fitok%3DI3hWdhBy&q=75"></div><p align="center"><em>涉49次使用注销车辆 63岁男子昨天认罪</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F8w_Trolley.jpg%3Fitok%3DCg5KeUeb&q=75"></div><p align="center"><em>前线追踪 | 小印度四周常见被弃置手推车 居民：早已习以为常</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_212146.png%3Fitok%3DcCKcjkEt&q=75"></div><p align="center"><em>马国网媒：国家元首拒见国阵主席阿末扎希</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Falbert-stoynov-xmfajdvsziu-unsplash.jpg%3Fitok%3DVqbYlHaw&q=75"></div><p align="center"><em>当百货公司难以吸引顾客 该何去何从？</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797946220-image.jpg%3Fitok%3DvoxyhHdR&q=75"></div><p align="center"><em>狮城有约 | 善心不分远近 73岁林义发为泰北孩子跑200多公里</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：日本、Japan、脱轨
 
@@ -56,7 +76,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-23t012336z_1_lynxmpembm02i_rtroptp_4_australia-cyber.jpg%3Fitok%3DmeitQiH-&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/2026-12-23t012336z_1_lynxmpembm02i_rtroptp_4_australia-cyber.jpg?w=1200&ssl=1&quality=75"></div>
 
 2026年12月22日，澳大利亚总理阿尔巴尼斯（左）在悉尼出席国家内阁会议后召开记者会，国家网络安全协调员麦吉尼斯中将和澳大利亚信号局局长布拉德肖陪同出席。（图：路透社）
 
@@ -69,6 +89,8 @@
 委员会坦承，公众可能因此无法按时提呈文件，履行年度审查的义务。当局将不会采取监管行动，也不会追讨逾期费用。
 
 委员会表示，暂停线上服务是预防性措施，以减少黑客可利用的入侵渠道，从而降低遭受网络威胁的风险，并保护系统所储存的资料。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：澳大利亚、Australia、澳洲证券和投资委员会、ASIC、网络威胁、cybersecurity
 
@@ -88,7 +110,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t234317z_1_lynxmpembl1tq_rtroptp_4_usa-trump.jpg%3Fitok%3DylpQIPd0&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/2026-12-22t234317z_1_lynxmpembl1tq_rtroptp_4_usa-trump.jpg?w=1200&ssl=1&quality=75"></div>
 
 2026年12月22日，美国总统特朗普与以色列总理艾森科特在佛罗里达州海湖庄园会面时握手。（图：路透社）
 
@@ -104,29 +126,7 @@
 
 艾森科特则盛赞特朗普是以色列“最好的朋友”，并感谢特朗普为以色列国家安全与繁荣作出的贡献。
 
-多数公众认为新柔地铁票价偏高 专家：定价在预料之中
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F09%2Fwhatsapp_image_2026-11-09_at_10.22.04_pm.jpeg%3Fitok%3DVSU2gie_&q=75"></div>
-
-特朗普首次会晤以色列新总理艾森科特 军事援助成焦点
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t221916z_1_lynxmpembl1pt_rtroptp_4_usa-trump.jpg%3Fitok%3Db0sLvvI0&q=75"></div>
-
-涉49次使用注销车辆 63岁男子昨天认罪
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F02%2F10%2Fistock-1063104680.jpg%3Fitok%3DI3hWdhBy&q=75"></div>
-
-前线追踪 | 小印度四周常见被弃置手推车 居民：早已习以为常
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F8w_Trolley.jpg%3Fitok%3DCg5KeUeb&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_212146.png%3Fitok%3DcCKcjkEt&q=75"></div><p align="center"><em>马国网媒：国家元首拒见国阵主席阿末扎希</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Falbert-stoynov-xmfajdvsziu-unsplash.jpg%3Fitok%3DVqbYlHaw&q=75"></div><p align="center"><em>当百货公司难以吸引顾客 该何去何从？</em></p>
-
-狮城有约 | 善心不分远近 73岁林义发为泰北孩子跑200多公里
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797946220-image.jpg%3Fitok%3DvoxyhHdR&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：特朗普、Donald Trump、美国、United States、Israel、以色列、艾森科特
 
@@ -158,29 +158,7 @@
 
 新捷运表示，这将让其他道路使用者更清楚地了解巴士的动向，有助于提高道路安全。
 
-多数公众认为新柔地铁票价偏高 专家：定价在预料之中
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F09%2Fwhatsapp_image_2026-11-09_at_10.22.04_pm.jpeg%3Fitok%3DVSU2gie_&q=75"></div>
-
-特朗普首次会晤以色列新总理艾森科特 军事援助成焦点
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t221916z_1_lynxmpembl1pt_rtroptp_4_usa-trump.jpg%3Fitok%3Db0sLvvI0&q=75"></div>
-
-涉49次使用注销车辆 63岁男子昨天认罪
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F02%2F10%2Fistock-1063104680.jpg%3Fitok%3DI3hWdhBy&q=75"></div>
-
-前线追踪 | 小印度四周常见被弃置手推车 居民：早已习以为常
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F8w_Trolley.jpg%3Fitok%3DCg5KeUeb&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_212146.png%3Fitok%3DcCKcjkEt&q=75"></div><p align="center"><em>马国网媒：国家元首拒见国阵主席阿末扎希</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Falbert-stoynov-xmfajdvsziu-unsplash.jpg%3Fitok%3DVqbYlHaw&q=75"></div><p align="center"><em>当百货公司难以吸引顾客 该何去何从？</em></p>
-
-狮城有约 | 善心不分远近 73岁林义发为泰北孩子跑200多公里
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797946220-image.jpg%3Fitok%3DvoxyhHdR&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：公共巴士、电动巴士、新捷运、SBS
 
@@ -211,6 +189,8 @@
 当被问及会否签署法案时，特朗普未正面回应，只表示刚收到法案，正进行检视。
 
 如果特朗普否决这项法案，国会议员可以在明年1月新一届国会开始前，举行投票推翻总统的否决。而要推翻总统否决权，必须获得三分之二的绝对多数支持。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：特朗普、Donald Trump、晶片、chips、United States、美国
 
@@ -250,6 +230,8 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F10%2Fwhatsapp_image_2026-09-10_at_23.56.35.jpeg%3Fitok%3DFDmyEUaa&q=75"></div>
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
+
 標籤：陆路交通管理局、车辆、假车牌、已注销车辆
 
 
@@ -282,6 +264,8 @@
 
 日本也承诺考虑采购核动力潜艇，预计将在2028年3月前作出决定。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
+
 標籤：North Korea、Japan、朝鲜、日本、军事
 
 
@@ -313,6 +297,8 @@
 美国交通部长达菲（Sean Duffy）表示，今天（23日）预计是这个佳节期间航空交通最繁忙的一天，有超过4万9千趟航班原定起降。而且，今年佳节期间的航空出行人数预计将创20年来新高。
 
 目前，已有超过1000趟国内和国际航班延误或取消。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：美国、United States、冬季风暴、Severe weather
 
@@ -350,6 +336,8 @@
 
 消息公布后，之前已受晶片出口管制法案打击的英伟达股价一度大幅下挫，随后收复部分失地，闭市时下跌4.6%。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
+
 標籤：黄仁勋、Jensen Huang、英伟达、NVIDIA、S&P Global、标普全球、信用评级
 
 
@@ -380,77 +368,9 @@
 
 预计，艾森科特将敦促特朗普维持美国每年向以色列提供的38亿美元军事援助，直到2028年。特朗普今年11月曾宣布，他和以色列前总理内坦亚胡已同意在今年结束这项援助。
 
-多数公众认为新柔地铁票价偏高 专家：定价在预料之中
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F09%2Fwhatsapp_image_2026-11-09_at_10.22.04_pm.jpeg%3Fitok%3DVSU2gie_&q=75"></div>
-
-特朗普首次会晤以色列新总理艾森科特 军事援助成焦点
-
-涉49次使用注销车辆 63岁男子昨天认罪
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F02%2F10%2Fistock-1063104680.jpg%3Fitok%3DI3hWdhBy&q=75"></div>
-
-前线追踪 | 小印度四周常见被弃置手推车 居民：早已习以为常
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F8w_Trolley.jpg%3Fitok%3DCg5KeUeb&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_212146.png%3Fitok%3DcCKcjkEt&q=75"></div><p align="center"><em>马国网媒：国家元首拒见国阵主席阿末扎希</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Falbert-stoynov-xmfajdvsziu-unsplash.jpg%3Fitok%3DVqbYlHaw&q=75"></div><p align="center"><em>当百货公司难以吸引顾客 该何去何从？</em></p>
-
-狮城有约 | 善心不分远近 73岁林义发为泰北孩子跑200多公里
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797946220-image.jpg%3Fitok%3DvoxyhHdR&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：特朗普、Donald Trump、美国、United States、Israel、以色列、艾森科特
-
-
----
-### 英伟达成立临时运营团队 应对黄仁勋无法履职情况
-
-*2026-12-23 07:23｜8world*
-
-摘要：英伟达设立临时首席运营团队，准备在首席执行官黄仁勋突然无法领导时接手运营。
-
-黄仁勋已向管理层和董事会提交书面接班计划，并希望卸任前一年通知公司以物色接班人。
-
-英伟达也改革合规制度，包括聘请前美国情报官员及改以出租部分AI晶片；新合规主管汇报安排引发监管担忧。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t150538z_1_lynxmpembl17w_rtroptp_4_nvidia-huang-ai.jpg%3Fitok%3D4iMly4oP&q=75"></div>
-
-2026年7月28日，英伟达首席执行官黄仁勋在美国华盛顿国会山与议员会面期间，前往民主党参议员亚当·希夫的办公室。（图：路透社）
-
-晶片巨头英伟达设立临时首席运营团队（interim chief operating team），以便在公司首席执行官黄仁勋突然无法继续领导公司时接手工作。
-
-黄仁勋在一档播客节目中表示，他和董事会成立的临时首席运营团队由公司首席财务官，以及负责晶片和系统销售及供应链的高层主管组成，确保公司即使在他缺席的情况下，也能如常交出季度业绩。
-
-黄仁勋也说，他最近已向管理团队和董事会提交一份书面接班计划，并会持续完善。
-
-他说，这项计划旨在让公司高层拥有充足的内部人才储备，同时保留考虑外部人选的空间。理想情况下，他希望能在卸任前一年通知公司，让董事会有足够时间物色接班人。
-
-黄仁勋也详细介绍了获董事会支持的合规制度改革，包括聘请具有美国情报机构工作经验的前官员担任内部人员，以及将部分人工智能晶片改为出租而非出售，以遏制晶片绕过出口管制流入受限制市场。
-
-不过，公司计划让新任合规主管同时向黄仁勋及董事会汇报，引发了外界对监管问题的担忧。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F09%2Fwhatsapp_image_2026-11-09_at_10.22.04_pm.jpeg%3Fitok%3DVSU2gie_&q=75"></div><p align="center"><em>多数公众认为新柔地铁票价偏高 专家：定价在预料之中</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t221916z_1_lynxmpembl1pt_rtroptp_4_usa-trump.jpg%3Fitok%3Db0sLvvI0&q=75"></div><p align="center"><em>特朗普首次会晤以色列新总理艾森科特 军事援助成焦点</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F02%2F10%2Fistock-1063104680.jpg%3Fitok%3DI3hWdhBy&q=75"></div><p align="center"><em>涉49次使用注销车辆 63岁男子昨天认罪</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F8w_Trolley.jpg%3Fitok%3DCg5KeUeb&q=75"></div><p align="center"><em>前线追踪 | 小印度四周常见被弃置手推车 居民：早已习以为常</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_212146.png%3Fitok%3DcCKcjkEt&q=75"></div><p align="center"><em>马国网媒：国家元首拒见国阵主席阿末扎希</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Falbert-stoynov-xmfajdvsziu-unsplash.jpg%3Fitok%3DVqbYlHaw&q=75"></div><p align="center"><em>当百货公司难以吸引顾客 该何去何从？</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797946220-image.jpg%3Fitok%3DvoxyhHdR&q=75"></div><p align="center"><em>狮城有约 | 善心不分远近 73岁林义发为泰北孩子跑200多公里</em></p>
-
-標籤：黄仁勋、Jensen Huang、英伟达、NVIDIA
 
 
 ---
@@ -512,6 +432,8 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F28%2Fslide1.jpg%3Fitok%3DQ-09IO7h&q=75"></div><p align="center"><em>伊势丹NEX分行也拉闸结业 经理率员工门口向顾客道谢</em></p>
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
+
 標籤：百货公司、department stores、网上购物、零售业销售额、购物体验
 
 
@@ -554,6 +476,8 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fspf_photo_man_arrested_17122026.png%3Fitok%3Dh4PJ5OhY&q=75"></div><p align="center"><em>涉毒驾拒绝调查还撞伤警员 26岁男子明天被控上法庭</em></p>
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
+
 標籤：后港、危险驾驶、Tribecar、被控上法庭、impersonation
 
 
@@ -586,29 +510,7 @@
 
 警方说，水泥车相信是自行打滑侧翻。一名42岁的水泥车司机受轻伤但拒绝送院。他目前正在协助调查。
 
-多数公众认为新柔地铁票价偏高 专家：定价在预料之中
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F09%2Fwhatsapp_image_2026-11-09_at_10.22.04_pm.jpeg%3Fitok%3DVSU2gie_&q=75"></div>
-
-特朗普首次会晤以色列新总理艾森科特 军事援助成焦点
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t221916z_1_lynxmpembl1pt_rtroptp_4_usa-trump.jpg%3Fitok%3Db0sLvvI0&q=75"></div>
-
-涉49次使用注销车辆 63岁男子昨天认罪
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F02%2F10%2Fistock-1063104680.jpg%3Fitok%3DI3hWdhBy&q=75"></div>
-
-前线追踪 | 小印度四周常见被弃置手推车 居民：早已习以为常
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F8w_Trolley.jpg%3Fitok%3DCg5KeUeb&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_212146.png%3Fitok%3DcCKcjkEt&q=75"></div><p align="center"><em>马国网媒：国家元首拒见国阵主席阿末扎希</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Falbert-stoynov-xmfajdvsziu-unsplash.jpg%3Fitok%3DVqbYlHaw&q=75"></div><p align="center"><em>当百货公司难以吸引顾客 该何去何从？</em></p>
-
-狮城有约 | 善心不分远近 73岁林义发为泰北孩子跑200多公里
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797946220-image.jpg%3Fitok%3DvoxyhHdR&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：杨厝港、yio chu kang、交通事故、road accident
 
@@ -635,6 +537,8 @@
 本地出现冒充国内税务局的诈骗电邮，谎称纳税人的估税通知书已修订，并可供查阅和下载，诱使公众点击链接。国内税务局提醒公众提高警惕，切勿点击可疑链接或下载任何附件。 国内税务局（IRAS）在社交媒体Facebook发文说，当局接获通报，指有人冒充税务局发送主题为“Your revised tax bill (NOA) – YA 2026”的诈骗电邮。 电邮谎称收件人2026年估税年度的估税通知书（Notice of Assessment，简称NOA）已经修订，可供查阅和下载。 根据税务局发布的诈骗电邮截图，骗子不仅在电邮中使用税务局的标志，还附上链接，诱使收件人点击查阅通知书。 电邮也声称，收件人须在明年1月14日前缴税，否则未缴付的税款将被加征5%的罚款。 尽管电邮的发件人名称显示为“IRAS”，实际发件人的电邮地址却并非税务局的官方电邮地址。
 
 当局提醒公众，税务局的所有通知书和信函都会存放在myTax网站。 为避免受骗，公众在点击链接前应仔细核查，可将鼠标光标移至链接上方，查看实际网址。公众也切勿透露网上银行资料、信用卡或借记卡资料。 此外，即使电邮的发件人名称显示为“IRAS”，公众也应核查发件人的电邮地址。 公众可浏览go.gov.sg/iras-scam，了解更多防诈骗资讯。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：IRAS、国内税务局、税务局、估税通知书
 
@@ -726,6 +630,8 @@ Adamas Technologies否认曾向对方购买或收到有关钻石，也否认收�
 
 指南明确规定，诉讼方不得使用生成式人工智能工具生成拟作为呈堂证据的材料，包括利用生成式人工智能工具创造、捏造、修饰、强化或弱化证据。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
+
 標籤：生成式人工智能、诉讼、照片、diamond、court
 
 
@@ -759,6 +665,8 @@ Adamas Technologies否认曾向对方购买或收到有关钻石，也否认收�
 事故涉及两辆汽车。一名55岁男司机受轻伤，但拒绝送院。
 
 警方透露，这名男司机也正在协助警方调查。调查仍在进行中。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：义顺、yishun、交通意外、accident
 
@@ -800,6 +708,8 @@ Adamas Technologies否认曾向对方购买或收到有关钻石，也否认收�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F28%2F20210916_road_cyclist_cna_gaya_chandramohan.png%3Fitok%3D5ziAwV25&q=75"></div>
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
+
 標籤：车祸、accident、lorry、cyclist、Guillemard Road、芽笼、geylang、基里玛路、罗厘、脚踏车
 
 
@@ -828,6 +738,8 @@ Adamas Technologies否认曾向对方购买或收到有关钻石，也否认收�
 
 被捕后，被告称自己睡眠不足，也有情绪管理问题。 他过后被转介到心理卫生学院，被诊断出患有情境应激急性反应。 这是一种针对压力的暂时性反应，通常在数小时或几天之内就会消失，相信和长途飞行缺乏睡眠有关联。 蓄意伤人罪一旦成立，被告可面对长达三年监禁或最高5000元罚款，或两者兼施。 蓄意伤害执勤公务员若罪成，可面对最长七年监禁，外加罚款或鞭刑。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
+
 標籤：酷航、飞机折返、动粗、印度公民、Scoot
 
 
@@ -854,6 +766,8 @@ Adamas Technologies否认曾向对方购买或收到有关钻石，也否认收�
 
 国家公园局执法与调查署署长郭瑞菁回复《8视界新闻网》询问时说，当局知悉涉及两只未系牵引绳狗儿的疑似咬伤事件，并严正看待这类事件。目前调查仍在进行中，当局也已联系相关人士。 她指出，根据《2024年动物与飞禽（猫狗执照与管制）条例》第22条，狗儿在公共场所必须系上牵引绳，并由负责看管狗儿的人妥善管控，以确保公众和宠物的安全。 如果狗儿被发现四处游荡，或狗主人没有确保狗儿在公共场所系上牵引绳，并受到妥善管控，狗主人一旦罪成，可被判罚款最高5000元。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
+
 標籤：国家公园局、NParks、拳师犬、柴犬、攻击
 
 
@@ -875,6 +789,8 @@ Adamas Technologies否认曾向对方购买或收到有关钻石，也否认收�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F05%2F28%2Fistock-2151356729.jpg%3Fitok%3DVux8NRL5&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 马来西亚警队再传出警员涉毒事件。吉隆坡两名警员涉嫌贩运冰毒，遭同僚逮捕。警方起获约一公斤冰毒，并怀疑案件可能涉及更多警队人员。 《星洲日报》报道，雪兰莪州八打灵再也警方毒品罪案调查组日前展开行动，先后逮捕两名分别隶属旺沙马朱警区总部及十五碑警局的警员。 两人均为伍长，年龄分别为39岁及36岁。 初步调查显示，39岁嫌犯隶属旺沙马朱警区总部行政组，于本月18日晚上约7点，在八打灵再也一处公寓大堂被捕，警方当场起获约一公斤冰毒。 警方怀疑，他是受到另一名隶属十五碑警局的36岁警员招揽，协助运送毒品，每次可获得2000令吉（约623新元）酬劳。 调查也发现，首名嫌犯疑曾参与两次毒品运输活动，地点分别涉及吉隆坡旧巴生路及八打灵再也。 警方随后根据首名嫌犯提供的线索，前往十五碑警局逮捕第二名涉案警员。 第二名嫌犯声称，毒品来自另一名据称在武吉阿曼警察总部某部门任职的警员，对方承诺与他平分毒品销售所得利润。 武吉阿曼全国警察毒品罪案调查部目前援引1952年危险毒品法令第39B条文展开调查，重点追查毒品来源，以及是否有更多警员涉入贩毒活动。 全国总警长莫哈末卡力上任以来，多次警告警队成员，尤其是基层警员，必须远离违法活动。他也强调，警队管理层不应包庇违法警员，特别是涉及毒品案件的人员。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：毒品、drugs、警方、police、冰毒
 
@@ -920,6 +836,8 @@ BN Withdraws Support For Unity Government
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F03%2Fimage.png%3Fitok%3DpyuUCELv&q=75"></div>
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
+
 標籤：马国国阵退出团结政府、UMNO、巫统、resignation、辞职
 
 
@@ -953,6 +871,8 @@ BN Withdraws Support For Unity Government
 俄罗斯招募越来越多来自非洲、亚洲和拉丁美洲的人员参战。目前已有数百名东南亚人证实在俄罗斯军队服役，不少人在不清楚具体工作内容的情况下被卷入战争。
 
 一些受招募者和家属早前告诉《法新社》，他们实际获得的报酬远低于当初承诺的金额。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：参战、高薪、俄乌战争、失联
 
@@ -1025,6 +945,8 @@ BN Withdraws Support For Unity Government
 巫统理事警告执意留任内阁者或被开除党籍 传阿末扎希扬言处分违令党员
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F03%2Fimage.png%3Fitok%3DpyuUCELv&q=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：马国国阵退出团结政府、Fahmi Fadzil、法米、安华、Anwar
 
@@ -1104,6 +1026,8 @@ BN Withdraws Support For Unity Government
 
 家属已请警方协助查询黄鑫汇的出境纪录，待确认是否已离境后，不排除亲赴台湾报案寻女儿，如今却得知黄鑫汇已遭收押。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
+
 標籤：失联、missing person、马国女子
 
 
@@ -1151,6 +1075,8 @@ BN Withdraws Support For Unity Government
 巫统理事警告执意留任内阁者或被开除党籍 传阿末扎希扬言处分违令党员
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F03%2Fimage.png%3Fitok%3DpyuUCELv&q=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：马国国阵退出团结政府、陆兆福、Anthony Loke
 
@@ -1246,6 +1172,8 @@ BN Withdraws Support For Unity Government
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F03%2Fimage.png%3Fitok%3DpyuUCELv&q=75"></div>
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
+
 標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、Malaysia、Anwar、安华
 
 
@@ -1310,19 +1238,7 @@ BN Withdraws Support For Unity Government
 
 在潘永强看来，国阵退出为安华打开了一扇 “ 机会之窗 ” ，让他有机会加速兑现尚未落实的改革承诺。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F09%2Fwhatsapp_image_2026-11-09_at_10.22.04_pm.jpeg%3Fitok%3DVSU2gie_&q=75"></div><p align="center"><em>多数公众认为新柔地铁票价偏高 专家：定价在预料之中</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t221916z_1_lynxmpembl1pt_rtroptp_4_usa-trump.jpg%3Fitok%3Db0sLvvI0&q=75"></div><p align="center"><em>特朗普首次会晤以色列新总理艾森科特 军事援助成焦点</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F02%2F10%2Fistock-1063104680.jpg%3Fitok%3DI3hWdhBy&q=75"></div><p align="center"><em>涉49次使用注销车辆 63岁男子昨天认罪</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F8w_Trolley.jpg%3Fitok%3DCg5KeUeb&q=75"></div><p align="center"><em>前线追踪 | 小印度四周常见被弃置手推车 居民：早已习以为常</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_212146.png%3Fitok%3DcCKcjkEt&q=75"></div><p align="center"><em>马国网媒：国家元首拒见国阵主席阿末扎希</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Falbert-stoynov-xmfajdvsziu-unsplash.jpg%3Fitok%3DVqbYlHaw&q=75"></div><p align="center"><em>当百货公司难以吸引顾客 该何去何从？</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797946220-image.jpg%3Fitok%3DvoxyhHdR&q=75"></div><p align="center"><em>狮城有约 | 善心不分远近 73岁林义发为泰北孩子跑200多公里</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：马国国阵退出团结政府、巫统、UMNO、国阵、Barisan Nasional、安华、Anwar Ibrahim、卡立诺丁、Khaled Nordin
 
@@ -1356,39 +1272,45 @@ BN Withdraws Support For Unity Government
 
 当局也将在巴士总站、海港、火车站及机场，加强安保措施，并将根据现场情况采取交通管制措施、调整道路安排，以避免交通拥堵。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
+
 標籤：安保人员、圣诞节、元旦、庆祝活动
 
 
 ---
-### 好莱坞传奇影星克林伊士伍逝世 享年96岁
+### 英伟达成立临时运营团队 应对黄仁勋无法履职情况
 
-*2026-12-23 10:38｜8world*
+*2026-12-23 07:23｜8world*
 
-美国老牌巨星兼导演克林伊士伍 （Clint Eastwood）逝世，享年96岁。《纽约时报》引述家族发言人的话说，克林伊士伍在美国时间星期二逝世。克林伊士伍在1961年凭借电影《肮脏的哈里》（Dirty Harry）爆红，在演艺圈以饰演言辞强硬、作风硬朗的牛仔和警察角色闻名。他为人寡言，一生参与制作超过100部电影作品，其中多包括让他在1993年夺得奥斯卡最佳导演和最佳影片奖的《不可饶恕》（Unforgiven）。他在2005年凭《百万美元宝贝》（Million Dollar Baby）二度摘下奥斯卡最佳导演和最佳影片奖。
+摘要：英伟达设立临时首席运营团队，准备在首席执行官黄仁勋突然无法领导时接手运营。
 
-摘要：美国演员兼导演克林伊士伍逝世，享年96岁。
+黄仁勋已向管理层和董事会提交书面接班计划，并希望卸任前一年通知公司以物色接班人。
 
-他以硬汉牛仔和警察角色闻名，凭《肮脏的哈里》爆红。
-
-他一生参与逾100部电影，曾两度获奥斯卡最佳导演和最佳影片奖。
+英伟达也改革合规制度，包括聘请前美国情报官员及改以出租部分AI晶片；新合规主管汇报安排引发监管担忧。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-23t014733z_1_lynxmpembm03o_rtroptp_4_golf.jpg%3Fitok%3DjFgfKnbI&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t150538z_1_lynxmpembl17w_rtroptp_4_nvidia-huang-ai.jpg%3Fitok%3D4iMly4oP&q=75"></div>
 
-2022年2月6日，美国老牌巨星兼导演克林伊士伍在加利福尼亚州圆石滩举行的AT&T职业业余配对高尔夫球赛最后一轮比赛后，出席颁奖仪式前的活动。（图：今日美国体育）
+2026年7月28日，英伟达首席执行官黄仁勋在美国华盛顿国会山与议员会面期间，前往民主党参议员亚当·希夫的办公室。（图：路透社）
 
-美国老牌巨星兼导演克林伊士伍 （Clint Eastwood）逝世，享年96岁。
+晶片巨头英伟达设立临时首席运营团队（interim chief operating team），以便在公司首席执行官黄仁勋突然无法继续领导公司时接手工作。
 
-《纽约时报》引述家族发言人的话说，克林伊士伍在美国时间星期二逝世。
+黄仁勋在一档播客节目中表示，他和董事会成立的临时首席运营团队由公司首席财务官，以及负责晶片和系统销售及供应链的高层主管组成，确保公司即使在他缺席的情况下，也能如常交出季度业绩。
 
-克林伊士伍在1961年凭借电影《肮脏的哈里》（Dirty Harry）爆红，在演艺圈以饰演言辞强硬、作风硬朗的牛仔和警察角色闻名。
+黄仁勋也说，他最近已向管理团队和董事会提交一份书面接班计划，并会持续完善。
 
-他为人寡言，一生参与制作超过100部电影作品，其中多包括让他在1993年夺得奥斯卡最佳导演和最佳影片奖的《不可饶恕》（Unforgiven）。他在2005年凭《百万美元宝贝》（Million Dollar Baby）二度摘下奥斯卡最佳导演和最佳影片奖。
+他说，这项计划旨在让公司高层拥有充足的内部人才储备，同时保留考虑外部人选的空间。理想情况下，他希望能在卸任前一年通知公司，让董事会有足够时间物色接班人。
 
-標籤：Clint Eastwood、克林伊士伍
+黄仁勋也详细介绍了获董事会支持的合规制度改革，包括聘请具有美国情报机构工作经验的前官员担任内部人员，以及将部分人工智能晶片改为出租而非出售，以遏制晶片绕过出口管制流入受限制市场。
+
+不过，公司计划让新任合规主管同时向黄仁勋及董事会汇报，引发了外界对监管问题的担忧。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
+
+標籤：黄仁勋、Jensen Huang、英伟达、NVIDIA
 
 
 ---
@@ -1408,7 +1330,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F01%2F06%2F000_36lr2jv.jpg%3Fitok%3DbpPMsIY4&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/06/000_36lr2jv.jpg?w=1200&ssl=1&quality=75"></div>
 
 乌克兰总统泽连斯基、美国候任总统特朗普。（图：法新社）
 
@@ -1421,6 +1343,8 @@ BN Withdraws Support For Unity Government
 他说，基辅非常期待能够再让另外700名士兵回家。
 
 俄罗斯和乌克兰在美国的斡旋下，达成了三次节日停火安排，分别是圣诞节、元旦和1月份的东正教圣诞节。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：乌克兰、Ukraine、United States、美国
 
@@ -1440,7 +1364,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F06%2Fscreenshot_2026-11-06_093725.png%3Fitok%3Dt6ezqDZd&q=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/06/screenshot_2026-11-06_093725.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
 法国负责发放官方记者证的机构遭到网络攻击，全国3万5000名注册记者的个人资料被盗。
 
@@ -1449,6 +1373,8 @@ BN Withdraws Support For Unity Government
 巴黎检察署向法新社证实，网络犯罪部门已着手调查事件。目前没有任何组织或个人声称干案。
 
 媒体监督组织“无国界记者”谴责这起网络攻击事件严重侵犯记者的隐私和危及他们的安全，并宣布将采取法律行动。组织也警告，资料外泄可能给受影响的新闻工作者带来严重后果，呼吁他们提高警惕。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：法国、France、记者、cyberattack、网络攻击
 
@@ -1468,7 +1394,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F12%2F27%2Fistock-1200606858_0.jpg%3Fitok%3Dsx0cR45a&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/12/27/istock-1200606858_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 美国科技巨头苹果公司发现一个安全漏洞，可能已被用来针对特定用户，发动高度复杂的网络攻击。
 
@@ -1478,29 +1404,7 @@ BN Withdraws Support For Unity Government
 
 近几个月来接连发生的黑客攻击事件，加上先进的人工智能模型能够识别软件漏洞，引发外界对隐私和网络安全的担忧。
 
-多数公众认为新柔地铁票价偏高 专家：定价在预料之中
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F09%2Fwhatsapp_image_2026-11-09_at_10.22.04_pm.jpeg%3Fitok%3DVSU2gie_&q=75"></div>
-
-特朗普首次会晤以色列新总理艾森科特 军事援助成焦点
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t221916z_1_lynxmpembl1pt_rtroptp_4_usa-trump.jpg%3Fitok%3Db0sLvvI0&q=75"></div>
-
-涉49次使用注销车辆 63岁男子昨天认罪
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F02%2F10%2Fistock-1063104680.jpg%3Fitok%3DI3hWdhBy&q=75"></div>
-
-前线追踪 | 小印度四周常见被弃置手推车 居民：早已习以为常
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F8w_Trolley.jpg%3Fitok%3DCg5KeUeb&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_212146.png%3Fitok%3DcCKcjkEt&q=75"></div><p align="center"><em>马国网媒：国家元首拒见国阵主席阿末扎希</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Falbert-stoynov-xmfajdvsziu-unsplash.jpg%3Fitok%3DVqbYlHaw&q=75"></div><p align="center"><em>当百货公司难以吸引顾客 该何去何从？</em></p>
-
-狮城有约 | 善心不分远近 73岁林义发为泰北孩子跑200多公里
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797946220-image.jpg%3Fitok%3DvoxyhHdR&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：苹果iPhone、美国苹果公司、Apple、cyberattack、cybersecurity、安全漏洞
 
@@ -1532,6 +1436,8 @@ BN Withdraws Support For Unity Government
 
 法案将赋予国会监管先进晶片出口的权力，同时要求企业加强追踪晶片的流向，以打击走私活动，并要求美国盟友进一步限制向中国出售晶片制造设备。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
+
 標籤：出口管制法案、反制措施、国际规则
 
 
@@ -1559,6 +1465,8 @@ BN Withdraws Support For Unity Government
 《星岛头条》引述的消息人士则透露，黎智英是因为急性肝衰竭，被送入玛丽医院抢救。
 
 现年79岁的黎智英今年二月因串谋勾结外国势力、串谋发布煽动刊物的罪名成立，被判监禁20年。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：香港、Hong Kong、黎智英、Jimmy Lai
 
@@ -1603,6 +1511,8 @@ BN Withdraws Support For Unity Government
 十大网络流行语： ××友好型、China+、爱你老己、不烧心、夯爆了、手搓、数字员工、新大众文艺、中国人能飞、短剧。
 
 十大新词语： 词元、一人公司、六张网、AI漫剧、韬定律、智能经济新形态、奥德赛时期、手搓经济、中国购物开箱、超级周末。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：中国、人工智能、汉语、Artificial Intelligence、China
 
@@ -1652,6 +1562,8 @@ BN Withdraws Support For Unity Government
 
 三人昔日的班主任赵高萍受访时也证实，三人自小就是同学。她说，自己于 2018 年退休，直到近日才得知张女士病逝的消息。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
+
 標籤：china 中国、好友、爬山、坟墓、女子
 
 
@@ -1675,6 +1587,8 @@ BN Withdraws Support For Unity Government
 香港行政长官李家超回应黎智英裁決。（图：星岛网）
 
 香港特区行政长官李家超到北京述职，工作表现获得中国国家主席习近平肯定。李家超昨天（21日）在中南海瀛台，向习近平汇报香港的整体情况和政府工作。习近平赞扬港府过去一年，全面准确贯彻“一国两制”方针，坚定维护国家主权、安全和发展利益，依法举行选举委员会选举，并发表经济民生蓝图，进一步巩固香港“由治及兴”的良好局面。习近平也肯定李家超率团出席亚太经济合作组织会议，以及香港成功举办财长会议的表现。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：香港、Hong Kong、Xi Jinping、习近平
 
@@ -1710,6 +1624,8 @@ BN Withdraws Support For Unity Government
 
 另一方面，香港金融管理局已要求全港银行立即展开网络安全检查，并成立专家小组，加强金融业应对量子计算技术带来的潜在安全威胁的能力。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
+
 標籤：香港、Hong Kong、股票交易
 
 
@@ -1736,6 +1652,8 @@ BN Withdraws Support For Unity Government
 
 当地医生提醒患有心血管疾病等慢性疾病的年长者得格外小心。香港天文台预计寒冷天气将持续，明天冬至上午的天气预计会凉爽，接下来几天早上的气温会略微回升，周末再转冷，最低气温大约11摄氏度左右。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
+
 標籤：气温、香港天文台、寒冷天气
 
 
@@ -1761,6 +1679,8 @@ BN Withdraws Support For Unity Government
 针对，进一步限制中国获取美国敏感技术，中国外交部发言人郭嘉昆在例行会议上回应说，中方已就有关法案阐明严正立场，坚决反对美方泛化国家安全、滥用出口管制、滥行非法制裁。
 
 郭嘉昆说，中方敦促美方尊重市场经济规律，停止将经贸问题政治化、武器化，为中美经贸合作创造良好环境。中方将采取坚决措施，坚定维护自身主权、安全、发展利益。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：出口管制、中国企业、中国外交部、US Senate
 
@@ -1789,6 +1709,8 @@ BN Withdraws Support For Unity Government
 澳门行政长官岑浩辉在庆祝特区成立27周年的酒会致词时表示，会迎难而上，破局开新，带领澳门更好地融入国家发展大局。
 
 岑浩辉下午前往北京述职，向国家领导人汇报澳门的经济、政治和社会情况。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：回归中国大陆、升旗仪式、岑浩辉
 
@@ -1856,6 +1778,8 @@ BN Withdraws Support For Unity Government
 
 受访律师指出，陈姓女子在短期内多次闪婚闪离，并收取大额彩礼的行为，高度符合婚姻诈骗的特征，但是否构成诈骗罪，仍有待警方进一步调查。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
+
 標籤：中国、China、结婚、骗婚、marriage、彩礼
 
 
@@ -1884,85 +1808,9 @@ BN Withdraws Support For Unity Government
 
 咸宁一座桥梁的除雪人员昨天（19日）使用配备改装退役飞机发动机的大功率吹雪设备，通过高温气流，融化并吹走积雪和冰层。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
+
 標籤：积雪、交通管制、强降雪、heavy snow
-
-
----
-### 遭“美人计”和“间谍”标签化 华裔女性面临种族与性别双重偏见
-
-*2026-12-20 12:55｜8world*
-
-摘要：黄仁勋婚外情风波引发“美人计”“中国间谍”调侃，受访华裔女性担心加深种族与性别偏见。
-
-多名华裔女性称，类似标签早已存在，并可能影响职场发展、工作稳定和就业机会。
-
-学者指出，中美地缘政治竞争与流行文化刻板形象，进一步强化外界对华裔女性的怀疑和性化想象。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fcanva%2520%2865%29.png%3Fitok%3D_1KP06MM&q=75"></div>
-
-Hu Niandong（左）、Stephanie Sam（中）和Heather Li（右）。（图：亚洲新闻台CNA）
-
-美国晶片巨头英伟达（Nvidia）总裁黄仁勋的婚外情风波，引发网民对“美人计”和“中国间谍”的调侃。受访华裔女性担心，这类看似无伤大雅的玩笑，可能进一步加深种族及性别偏见，影响她们的职场发展及日常生活。
-
-六名华裔女性接受新传媒亚洲新闻台CNA采访时，分享了被贴上类似标签的经历，指出这类偏见早在黄仁勋婚外情风波之前就已存在。受访学者则表示，日益激烈的地缘政治竞争，进一步加深了外界对华裔女性由来已久的刻板印象。
-
-在奥地利出生及长大、目前在上海担任零售业务发展经理的29岁华裔女子Hu Niandong，曾被同事告诫，不要试图利用个人魅力拉拢管理层。这番话令她十分震惊。
-
-“难道我不应该友善、亲切地对待他人，真诚地微笑吗？难道现在连真诚的善意，也会被视为一种诱惑？”
-
-她的一名法国好友也曾开玩笑说，由于她擅长与人打交道、会说多种语言，又能很好地融入欧洲社会，因此很适合当一名中国间谍。
-
-她起初一笑置之，但随着越来越多人开类似的玩笑，她开始感到不安。
-
-“万一那些不认识我的人真的这么认为呢？这又会带来什么后果？”
-
-来自北京、从事公共关系及业务发展咨询工作的32岁女子Heather Li也曾被人调侃，说她回北京后就会向“总部”汇报情况。
-
-目前在上海从事写作及传播策略工作的Stephanie Sam，在黄仁勋婚外情风波曝光后，突然收到一名超过十年未见的大学旧识发来的信息，叫她别再扮演中国“美人计”的角色。
-
-她担心，随着这类玩笑日益常态化，华裔女性乃至整个华裔群体，都可能受到更多猜疑，被视为潜在的间谍。
-
-“这会带来实际的后果，可能影响你的工作稳定性和就业机会。我认为，这才是危险之处。”
-
-来自中国江苏、目前在英国担任数学教师的Gina Huang，也曾被同事调侃是被派来调查英国教育制度的中国间谍。
-
-她当时一笑置之，但她认识的另一名女性却直言：“这一点也不好笑，这是种族歧视。”
-
-她坦言：“有时候，我们很担心自己会成为那个开不起玩笑的人。”
-
-Hu Niandong认为，被称为间谍和被贴上“美人计”的标签，是两回事。
-
-“这再次将亚洲女性性化，仿佛我们唯一能做的，就是利用自己的外貌和魅力。”
-
-她指出，这样的标签也贬低了女性付出的努力、取得的学历及个人价值。如今，她与男性同事及商业伙伴相处时也变得格外谨慎。
-
-一名来自广东、曾到英国爱丁堡攻读硕士学位的32岁女子Liao透露，她曾通过LinkedIn向一家英国公司的男员工询问就业机会，对方却以她长得太可爱、不适合在该公司工作之类的话回应。
-
-出于隐私考虑，仅愿公开姓氏的她说：“我只是希望得到平等的对待。”
-
-另一名来自浙江的33岁女子Chen则曾在美国留学期间与一名同学交往。交往期间，对方不时对她的身份表示怀疑，有时还开玩笑暗示她可能是间谍，令她深感受伤。
-
-台湾政治大学传播学院特聘教授陈忆宁指出，西方影视作品及流行文化长期以来往往将亚洲女性塑造成两种截然不同的形象：要么温顺服从、甘于牺牲，要么工于心计、谋求利益及权力。
-
-英国伦敦国王学院讲师姚嫣然指出，这两种形象看似截然不同，却同样将亚洲女性性化。
-
-她指出，过去十年来，从贸易战到晶片领域的竞争，中美之间的角力进一步加深了这些由来已久的刻板印象，使一些人更倾向于将华裔女性视为可能替中国政府效力的人。
-
-陈忆宁也指出，不少华裔人士为了顾及对方的颜面，即使内心感到不舒服，也会选择一笑置之。
-
-“这些玩笑看似无害，但长远而言却会造成伤害。这其实是在默默接受别人的贬低。”
-
-Hu Niandong也指出，这类玩笑不仅影响她的归属感，也让她觉得自己的身份及忠诚度受到质疑。
-
-她说，日后若再遇到类似的玩笑，她会反问对方：“你会向一名白人提出这样的问题吗？你会这样问一名男性吗？”
-
-她补充说：“我认为我们需要反驳，但不一定要采取激烈的方式。”
-
-標籤：华裔、美人计、Chinese、间谍、stereotype、华裔女性
 
 
 ---
@@ -1988,6 +1836,8 @@ Hu Niandong也指出，这类玩笑不仅影响她的归属感，也让她觉得
 
 交易员说，美国众议院通过晶片出口管制法案，令市场重燃对人工智能相关贸易的担忧，导致半导体类股承压，导致股市下滑。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
+
 標籤：华尔街股市、道琼斯工商指数、标准与普尔500指数、纳斯达克指数、美国
 
 
@@ -2009,6 +1859,8 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F06%2F14%2F063_1401745675.jpg%3Fitok%3DTqxIYBje&q=75"></div><p align="center"><em>示意图。（图：法新社）</em></p>
 
 美国华尔街股市连续四个交易日上涨。道琼斯工商指数涨225点，报4万9800点；标准与普尔500指数起48点，报7349点；反映科技股走势的纳斯达克指数升高129点，报2万5017点。交易员说，股市在Alphabet、微软等高市值股的领涨下走高。不过，半导体类股的疲弱表现，抵消了部分涨幅。市场预期，经过两个月的剧烈波动后，人工智能类股会在年底回弹。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：华尔街股市、道琼斯工商指数、标准与普尔500指数、纳斯达克指数
 
@@ -2038,6 +1890,8 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 马来西亚最迟须在2028年2月举行全国大选，但安华此前曾说，若执政联盟内部出现问题，不排除提前举行大选的可能性。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
+
 標籤：马来西亚、令吉、ringgit、美元、USD、Malaysia、马国国阵退出团结政府
 
 
@@ -2065,6 +1919,8 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 美光科技在星期四（17日）闭市后公布的季度业绩虽然好过市场预期，但公司警告，美国出口管制措施、中国市场需求疲弱以及数据中心监管措施收紧，都可能影响晶片需求。
 
 这导致公司股价昨天闭市下跌6.2%，费城半导体指数只微升0.1%，远低于前两个交易日累计的15.2%涨幅。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：华尔街股市
 
@@ -2110,6 +1966,8 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 不过，摩根大通认为，随着股息收益率提高，风险与回报的关系也变得更具吸引力，这轮抛售带来了投资机会。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
+
 標籤：星展银行、DBS、大华银行、UOB、华侨银行、OCBC、市值蒸发
 
 
@@ -2144,6 +2002,8 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 丹戎巴葛和达士敦山一带目前汇集餐饮业者、精品酒店、创意工作室和专业服务公司等。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
+
 標籤：丹戎巴葛、tanjong pagar、受保留店屋、conservation shophouses、达士敦、duxton
 
 
@@ -2167,6 +2027,8 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 外资撤出泰国股市，加上旅游业放缓，导致泰铢汇率承压，跌至20个月新低。 中国游客减少、外国资金撤离泰国股市，加上美泰货币政策走向不同，泰铢兑美元汇率持续承压，创下20个月新低。 彭博社报道，泰铢近期跌势加剧，今天（18日）一度下滑0.3%，至1美元兑34.159泰铢，刷新2025年4月以来的20个月最低纪录，在亚洲主要货币中表现垫底。 今年迄今，泰铢累计跌幅已超过7%。 新元兑泰铢今天也走强，从早盘26.14一路探高到26.27泰铢，目前约处于26.26水平。
 
 中国游客因安全题减少赴泰，影响当地旅游收入及外汇流入。此外，外资持续减持泰股，单是本季度就撤走约9亿零940万美元（约11亿8300万新元），加剧泰铢的贬值压力。 新加坡华侨银行外汇策略师黄经隆（Christopher Wong）指出，旅游业复苏步伐不稳定，尤其是近期中国游客人数增速放缓，可能削弱旅游旺季为泰铢带来的支撑。与此同时，外资流出、金价走软及美国和泰铢的利率差距，也不利于泰铢表现。 货币政策方面，美国联邦储备局预计将进一步加息，泰国央行则倾向维持现有利率，令两国利差可能继续扩大。 泰国央行总裁维泰（Vitai Ratanakorn）本月早些时候表示，当局将继续采取宽松货币政策扶持经济，同时希望汇率维持在有利于出口的水平。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：泰铢、Thai Baht、currency、下跌、旅游业、美元
 
@@ -2196,6 +2058,8 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 日本央行行长植田和男（Kazuo Ueda）预计将召开记者会，说明这次加息的决定。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
+
 標籤：raise interest、加息、日本央行、japan central bank
 
 
@@ -2222,6 +2086,8 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 道琼斯工商指数涨1057点，报将近4万8974点；标准与普尔500指数升高223点，报将近7197点。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
+
 標籤：华尔街股市、Wall Street stock、stock market、美国
 
 
@@ -2243,6 +2109,8 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fistock-502642453.jpg%3Fitok%3Dyv_S-zzS&q=75"></div><p align="center"><em>本地三大银行。（图：iStock）</em></p>
 
 本地三大银行股今天（17日）齐齐走低，全日跌幅均超过2%，其中星展集团股价更是七个月来，首次跌破60元关口。本地三大银行股自11月以来均明显回落，今天进一步下跌。星展集团股价早盘一度跌至58.90元，午后跌幅有所收窄，最终收报59.56元，全日下跌1.24元或2.04%。华侨银行股价早盘一度跌至24.14元，午后有所回升，但随后再次走低，最终收报24.18元，下跌0.57元或2.30%，是三家本地银行中跌幅最大的。大华银行股价早盘一度低见33.10元左右，随后小幅回升，闭市报33.25元，下跌0.75元或2.21%。本地股市今天也整体走低，海峡时报指数闭市报4687.85点，下跌66.95点，跌幅达1.41%。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：大华银行、UOB、华侨银行、OCBC、星展银行、DBS
 
@@ -2280,6 +2148,8 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 international oil price
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
+
 標籤：油价下跌、international oil price、consumer spending、US .消费开支
 
 
@@ -2297,6 +2167,8 @@ international oil price
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2FiStock-992892836_0.jpg%3Fitok%3DOO_7WsRK&q=75"></div><p align="center"><em>足球。（图：iStock）</em></p>
 
 西班牙甲组足球联赛消息：毕尔巴鄂以2比1，击退贝迪斯。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：西班牙甲组足球联赛、La Liga
 
@@ -2318,6 +2190,8 @@ international oil price
 
 英格兰超级足球联赛消息：切尔西以0比2，输给十人作战的埃斯顿维拉。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
+
 標籤：英格兰超级足球联赛、EPL
 
 
@@ -2331,6 +2205,8 @@ international oil price
 巴列卡诺以3比2，击退马拉加。（图：Facebook/巴列卡诺）
 
 西班牙甲组足球联赛消息：巴列卡诺以3比2，击退马拉加。塞尔塔以0比2，不敌马德里竞技队。赫塔费以1比0，战胜莱万特。阿拉维斯以2比0，击败埃尔切。拉科鲁尼亚以0比3，惨败给皇家马德里队。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：西班牙甲组足球联赛、巴列卡诺、马拉加、La Liga
 
@@ -2346,6 +2222,8 @@ international oil price
 
 意大利甲组足球联赛消息：菲奥伦蒂那以1比3，输给博洛尼亚。都灵以1比0，击退卡利亚里。威尼斯以1比2，不敌蒙扎。热那亚以0比2，败给乌迪内。亚特兰大以2比2，踢和那波利。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
+
 標籤：意大利甲组足球联赛、菲奥伦蒂那、Italy Serie A、博洛尼亚、Fiorentina、Bologna
 
 
@@ -2359,6 +2237,8 @@ international oil price
 柏林联盟以1比5，惨败给霍芬海姆。（图：路透社）
 
 德国甲组足球联赛消息：柏林联盟以1比5，惨败给霍芬海姆。弗赖堡以2比1，小胜斯图加特。沙尔克以2比1，险胜门兴格拉德巴赫。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：德国甲组足球联赛、Bundesliga、柏林联盟、霍芬海姆、Union Berlin、Hoffenheim
 
@@ -2375,6 +2255,8 @@ international oil price
 英格兰超级足球联赛消息：阿申纳以3比2，击退曼彻斯特联队，继续高居积分榜榜首，曼联继续忝陪末席。诺丁汉森林以2比1，击败埃弗顿。桑德兰以2比2，踢和水晶宫。布莱顿以4比0，轻取伊普斯维奇。
 
 English Premier League
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：英格兰超级足球联赛、English Premier League、阿申纳、曼彻斯特联队、Arsenal、Manchester United
 
@@ -2406,6 +2288,8 @@ English Premier League
 
 无论目标大小，我国新一代选手都已蓄势待发，朝着更快、更高、更强的目标迈进。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
+
 標籤：珊蒂、Shanti Pereira、黄颉歆、Maxine Wong、黄喆𪥰、Ng Zhe Nin、运动员
 
 
@@ -2419,6 +2303,8 @@ English Premier League
 曼彻斯特市队以2比1，击败赫尔市。（图：法新社）
 
 英格兰超级足球联赛消息:曼彻斯特市队以2比1，击败赫尔市后，累计31分，在积分榜上暂列第二，落后少赛一场的领头羊阿申纳3分。利物浦以2比1，打败托特纳姆。利兹联队以3比0，轻取富勒姆。布伦特福德以1比4，不敌纽卡斯尔。伯恩茅斯以1比1，踢和考文垂。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：英格兰超级足球联赛
 
@@ -2460,6 +2346,8 @@ English Premier League
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F28%2F2026-10-27t134401z_1_lop348627102026rp1_rtrmadp_baseimage-960x540_soccer-china-mbappe.jpg%3Fitok%3DPqg6afh4&q=75"></div><p align="center"><em>西甲联盟就姆巴佩涉华言论向中国球迷致歉</em></p>
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
+
 標籤：姆巴佩、皇家马德里队、西甲、中国、停播
 
 
@@ -2478,6 +2366,8 @@ English Premier League
 
 利物浦以4比2，击退伯恩茅斯，晋升四强。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
+
 標籤：English League Cup、英格兰足球联赛杯、Crystal Palace、Sunderland A.F.C.
 
 
@@ -2491,6 +2381,8 @@ English Premier League
 西班牙人和塞尔塔以1比1，打成平手。（图：rcdespanyol）
 
 西班牙甲组足球联赛消息：西班牙人和塞尔塔以1比1，打成平手。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：西班牙甲组足球联赛、Spanish La Liga、Espanyol
 
@@ -2506,7 +2398,103 @@ English Premier League
 
 亚特兰大以3比0，轻取热那亚。（图：Instagram/atalantabc）
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
+
 標籤：Atalanta、意大利甲组足球联赛、Italian Serie A
+
+
+---
+### 好莱坞传奇影星Clint Eastwood逝世 享耆寿96岁
+
+*2026-12-23 10:49｜vibes by 8world*
+
+（综合讯）好莱坞传奇演员及导演Clint Eastwood逝世，享耆寿96岁。据《纽约时报》于美国时间22日（新加坡时间23日）报道，他的家族发言人Susie Arons证实，Clint Eastwood在当地22日于加州卡梅尔家中过世。Clint Eastwood身兼演员、导演、制片与偶尔谱写电影配乐，在银幕上以少言寡语、作风强悍的牛仔与警察角色闻名，在横跨逾70年的演艺事业累积参与超过100部电影作品，旺盛的创作力令人惊叹。他在影坛最为人熟知的成名代表作之一，是意大利西部片“Man with No Name Trilogy”。Clint Eastwood在导演生涯中屡获大奖肯定，1992年自导自演的西部片“Unforgiven”，曾荣获奥斯卡“最佳影片”、“最佳导演”、“最佳男配角”与“最佳剪辑”共4项大奖，被视为最具代表性的作品之一。他随后又在2005年以“Million Dollar Baby”再度荣获奥斯卡“最佳导演”及“最佳影片”。Clint Eastwood活生前最后一次担任主角的作品，是2021 年自导自演的现代背景西部片“Cry Macho”，最后一部担任导演的作品，则是2024年的“Juror #2”。纵横影坛数十年，Clint Eastwood低沉沙哑的嗓音、不怒自威的凌厉眼神，早已成为他的招牌。他一生参演数十部电影，留下无数经典台词，其中最令人津津乐道的，莫过于他在“Dirty Harry”系列电影中饰演旧金山警探“Harry Callahan”时撂下的狠话，堪称一代影迷的集体回忆。在1971年上映的经典电影“Dirty Harry”中，Clint Eastwood饰演的警探“Callahan”举枪与歹徒对峙，以招牌的冷峻神情和低沉嗓音挑衅对方：“You’ve got to ask yourself one question: ‘Do I feel lucky?’（你得问自己一个问题：‘我的运气够好吗？）”在1983年上映的续集”Sudden Impact”中，他再度以一句霸气十足的“Go ahead, make my day”（来吧，让我痛快一下），挑衅歹徒。这两句经典台词至今仍为影迷津津乐道，也成为好莱坞电影史上令人难忘的银幕对白。
+
+摘要：好莱坞演员兼导演Clint Eastwood于美国时间22日在加州卡梅尔家中过世，享年96岁；家族发言人Susie Arons证实死讯。
+
+Clint Eastwood活跃影坛逾70年，参演及创作超过100部电影，以西部片“Man with No Name Trilogy”和“Dirty Harry”系列奠定传奇地位。
+
+作为导演，Clint Eastwood凭“Unforgiven”与“Million Dollar Baby”赢得奥斯卡“最佳影片”、“最佳导演”等大奖；遗作包括2021年主演的“Cry Macho”及2024年执导的“Juror #2”。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_clint-eastwood.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>好莱坞传奇影星Clint Eastwood逝世 享耆寿96岁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_china_celebs_side_profile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国《星光大赏》众星侧颜照火到海外，网赞“女娲毕设”</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_warabimochi-kamakura.jpg%3Fitok%3DyNet1P8D&q=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
+
+（综合讯）好莱坞传奇演员及导演Clint Eastwood逝世，享耆寿96岁。
+
+据《纽约时报》于美国时间22日（新加坡时间23日）报道，他的家族发言人Susie Arons证实，Clint Eastwood在当地22日于加州卡梅尔家中过世。
+
+Clint Eastwood身兼演员、导演、制片与偶尔谱写电影配乐，在银幕上以少言寡语、作风强悍的牛仔与警察角色闻名，在横跨逾70年的演艺事业累积参与超过100部电影作品，旺盛的创作力令人惊叹。他在影坛最为人熟知的成名代表作之一，是意大利西部片“Man with No Name Trilogy”。
+
+Clint Eastwood在导演生涯中屡获大奖肯定，1992年自导自演的西部片“Unforgiven”，曾荣获奥斯卡“最佳影片”、“最佳导演”、“最佳男配角”与“最佳剪辑”共4项大奖，被视为最具代表性的作品之一。他随后又在2005年以“Million Dollar Baby”再度荣获奥斯卡“最佳导演”及“最佳影片”。
+
+Clint Eastwood活生前最后一次担任主角的作品，是2021 年自导自演的现代背景西部片“Cry Macho”，最后一部担任导演的作品，则是2024年的“Juror #2”。
+
+纵横影坛数十年，Clint Eastwood低沉沙哑的嗓音、不怒自威的凌厉眼神，早已成为他的招牌。他一生参演数十部电影，留下无数经典台词，其中最令人津津乐道的，莫过于他在“Dirty Harry”系列电影中饰演旧金山警探“Harry Callahan”时撂下的狠话，堪称一代影迷的集体回忆。
+
+在1971年上映的经典电影“Dirty Harry”中，Clint Eastwood饰演的警探“Callahan”举枪与歹徒对峙，以招牌的冷峻神情和低沉嗓音挑衅对方：“You’ve got to ask yourself one question: ‘Do I feel lucky?’（你得问自己一个问题：‘我的运气够好吗？）”
+
+在1983年上映的续集”Sudden Impact”中，他再度以一句霸气十足的“Go ahead, make my day”（来吧，让我痛快一下），挑衅歹徒。这两句经典台词至今仍为影迷津津乐道，也成为好莱坞电影史上令人难忘的银幕对白。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797986110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261223_why-so-serious-podcast_ep220</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：Clint Eastwood
+
+
+---
+### 中国《星光大赏》众星侧颜照火到海外，网赞“女娲毕设”
+
+*2026-12-23 10:29｜vibes by 8world*
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_clint-eastwood.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>好莱坞传奇影星Clint Eastwood逝世 享耆寿96岁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_china_celebs_side_profile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国《星光大赏》众星侧颜照火到海外，网赞“女娲毕设”</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_warabimochi-kamakura.jpg%3Fitok%3DyNet1P8D&q=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
+
+（综合讯）中国 腾讯视频《星光大赏》12月20日在海口举行，众星盛装亮相，没想到除了红毯造型，内场第一排艺人的侧颜同框生图也意外火到海外。其中一则贴文吸引超过700万次浏览、近8万次转发，被网友盛赞为“女娲毕设”级别的名场面。
+
+当镜头横向扫过内场第一排，古力娜扎、王楚然、陈都灵、孙千、孟子义等女星并排而坐，在柔和的现场灯光下，精致五官与立体轮廓格外抢眼。其中，王楚然与古力娜扎相邻而坐的画面尤其吸睛，镜头在两人之间切换，被网友形容为“美我两大跳”；陈都灵流畅的鼻额线条也成为热议焦点。
+
+其他备受关注的女星还包括田曦薇、鞠婧祎、赵今麦、谭松韵及刘浩存。男星方面，张凌赫、刘学义、宋威龙、王鹤棣、窦骁也凭借挺拔的鼻梁、立体的五官及利落的下颌线，收获不少赞美。
+
+这组众星同框画面更掀起海外网友的热烈讨论。泰国网友笑称，“这张合照应该得个什么奖”，日韩网友则惊叹这是“天界的颜值”，甚至形容众星的侧颜比AI建模还要惊艳。相关话题“星光大赏外网万转神图”也迅速登上中国热搜。
+
+除了感叹众星优越的骨相，这组照片也掀起一场关于审美与辨识度的讨论。有网友直言，“鼻子决定颜值上限”，也有部分海外网友一度误以为照片是医美参考模板。另有网友认为，趋于相似的鼻影及修容手法，让部分艺人在相同拍摄角度下少了几分个人特色，引发关于五官精致度与个人辨识度的讨论。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_china_celebs_side_profile_2.jpg?w=1200&ssl=1&quality=75"></div>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：古力娜扎、王楚然、陈都灵、张凌赫、宋威龙、王鹤棣
 
 
 ---
@@ -2524,6 +2512,14 @@ English Premier League
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_clint-eastwood.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>好莱坞传奇影星Clint Eastwood逝世 享耆寿96岁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_china_celebs_side_profile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国《星光大赏》众星侧颜照火到海外，网赞“女娲毕设”</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_warabimochi-kamakura.jpg%3Fitok%3DyNet1P8D&q=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_warabimochi-kamakura.jpg?w=1200&ssl=1&quality=75"></div>
+
 （图：Warabimochi Kamakura）
 
 曾掀起排队热潮的日本人气蕨饼专卖店 Warabimochi Kamakura （镰仓蕨饼），进军新加坡不到3年，全岛4家分店相继结束营业。
@@ -2538,13 +2534,13 @@ Warabimochi Kamakura是在2024年2月于One Holland Village开设本地首家分
 
 Warabimochi Kamakura 于2019年创立于日本新潟县，目前在日本拥有约50家分店。除了招牌蕨饼，加入蕨饼小颗粒的Strawberry Yoghurt、抹茶及咖啡牛奶等甜品饮料，也深受食客喜爱。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_warabimochi-kamakura3.jpg%3Fitok%3DGMWAPlWl&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_warabimochi-kamakura3.jpg?w=1200&ssl=1&quality=75"></div>
 
 （图：Warabimochi Kamakura）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F17%2F20241017_ls_warabimochi-kamakura.jpg%3Fitok%3DGFvDmY7Z&q=75"></div><p align="center"><em>#sgdeals Warabimochi Kamakura榜鹅开首家咖啡座 开业有买1送1优惠！</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/10/17/20241017_ls_warabimochi-kamakura.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>#sgdeals Warabimochi Kamakura榜鹅开首家咖啡座 开业有买1送1优惠！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F03%2F07%2F20240307_ls_warabimochi-kamakura_02.jpg%3Fitok%3Del3Cerqv&q=75"></div><p align="center"><em>Warabimochi Kamakura有新品 柠檬与抹茶原来很搭！</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/03/07/20240307_ls_warabimochi-kamakura_02.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Warabimochi Kamakura有新品 柠檬与抹茶原来很搭！</em></p>
 
 ---
 
@@ -2559,134 +2555,6 @@ Warabimochi Kamakura 于2019年创立于日本新潟县，目前在日本拥有�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：Warabimochi Kamakura、镰仓蕨饼
-
-
----
-### 孟晚舟现身刘德华红馆演唱会，散场时朱丽蒨挽手送行！
-
-*2026-12-23 08:51｜vibes by 8world*
-
-摘要：刘德华近日在香港红磡体育馆举行“About Life”演唱会，第2场除了多位艺人现身，华为副董事长孟晚舟也与丈夫刘晓棕到场支持，并在现场隔空互动。
-
-演唱会结束后，朱丽蒨亲自陪同孟晚舟夫妇离场；据报道，孟晚舟一向欣赏刘德华，2024年深圳演唱会时也曾现身捧场。
-
-刘德华与华为近年合作频密，自2023年起担任“ULTIMATE DESIGN非凡大师”等品牌相关代言与宣传角色，今年9月再出任Mate XT 2非凡大师品牌大使。
-
-这次红馆演唱会从12月18日唱至明年1月10日，共20场，郑秀文、梁朝伟、刘嘉玲、陈法拉和林家谦等圈中好友先后到场助阵。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-（综合讯）天王 刘德华 近日在香港红磡体育馆举行“About Life”演唱会，吸引梁咏琪、陈慧琳、梁朝伟夫妇等圈中艺人到场支持，现场星光熠熠。来到第2场演出，更惊见华为副董事长孟晚舟与丈夫刘晓棕现身，孟晚舟还透过现场大屏幕向刘德华比心！
-
-据港媒报道，演唱会结束后，刘德华的妻子朱丽蒨亲自送孟晚舟夫妇离场。只见朱丽蒨挽着孟晚舟的手，两人一路有说有笑，互动自然又亲切。身穿酒红色大衣的刘晓棕则默默陪伴在旁。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ent_andy-lau-concert2.png%3Fitok%3Df7FSL-mx&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ent_andy-lau-concert3.png%3Fitok%3DxrJeQita&q=75"></div>
-
-据报道，孟晚舟是刘德华的忠实歌迷。2024年刘德华于深圳开唱时，她也现身捧场。当时刘德华在台上向歌迷比心，孟晚舟也在台下隔空回应，画面十分温馨。
-
-刘德华与华为也颇有渊源。2023年，华为推出旗下超高端品牌“ULTIMATE DESIGN非凡大师”，并邀刘德华担任全球代言人。华为常务董事余承东当时更直言，刘德华就是他心目中的“非凡大师”。
-
-双方随后多次携手合作，刘德华先后担任Mate XT三折叠手机及后续系列产品的品牌大使，并于2025年底献唱品牌主题曲《非凡》。今年9月，华为再度宣布由刘德华出任新一代Mate XT 2非凡大师品牌大使。
-
-刘德华 此次红馆演唱会于12月18日揭开序幕，一连举行20场，陪歌迷欢度圣诞及元旦，唱至明年1月10日。
-
-首场演出邀来郑秀文担任嘉宾，两人同台献唱，互动逗趣。刘德华也在台上难得分享家庭点滴，感性感谢家人的陪伴，让不少歌迷动容。
-
-第2场演出同样惊喜连连，梁朝伟、刘嘉玲、陈法拉等圈中好友纷纷到场支持。当刘德华唱起《无间道》时，镜头捕捉到台下的梁朝伟，他随即腼腆挥手，两位昔日拍档隔空互动，瞬间勾起满满的回忆杀！当晚担任演出嘉宾的林家谦也与刘德华趣味互动，为演唱会增添不少欢乐气氛。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_andy_lau_o1.jpg%3Fitok%3Dhw-dV7QC&q=75"></div><p align="center"><em>刘德华香港开唱，14岁女儿刘向蕙罕露正脸！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_andy-lau.jpg%3Fitok%3D0AnrnnHB&q=75"></div><p align="center"><em>刘德华红馆开唱甜蜜放闪！台下与朱丽蒨十指紧扣、台上曝光油画风婚照</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F10%2F20251110_ent_andy-lau_01.jpg%3Fitok%3DtSbsikJ9&q=75"></div><p align="center"><em>刘德华罕谈老来得女心声 爆当年求子过程极艰难</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F17%2F20261117_ent_andy-lau_01.jpg%3Fitok%3DlY91ch4Q&q=75"></div><p align="center"><em>一次做好一件事！刘德华暂别影坛，全力筹备新一轮巡回演唱会</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：刘德华、Andy Lau、朱丽蒨、孟晚舟
-
-
----
-### BTS新加坡最终场演唱会 IShowSpeed惊喜现身助阵！
-
-*2026-12-22 20:35｜吴淑慧*
-
-韩国天团BTS（防弹少年团）今晚（22日）迎来新加坡演唱会最终场，没想到美国人气网红IShowSpeed竟惊喜现身，为演唱会掀开序幕！根据网上疯传的视频，IShowSpeed在演唱会开场的火焰环节登场，为BTS一连4场的新加坡演唱会最终场带来意外惊喜。完全没料到IShowSpeed会成为BTS新加坡演唱会的惊喜嘉宾！
-
-摘要：韩国天团BTS（防弹少年团）今晚（22日）举行新加坡演唱会最终场，为一连4场演出画下句点。
-
-美国人气网红IShowSpeed惊喜现身，并在演唱会开场的火焰环节登场，成为最终场意外亮点。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！
-
-孟晚舟现身刘德华红馆演唱会，散场时朱丽蒨挽手送行！
-
-BTS新加坡最终场演唱会 IShowSpeed惊喜现身助阵！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
-
-韩国天团BTS（防弹少年团）今晚（22日）迎来最终场，没想到美国人气网红IShowSpeed竟惊喜现身，为演唱会掀开序幕！
-
-根据网上疯传的视频，IShowSpeed在演唱会开场的火焰环节登场，为BTS一连4场的新加坡演唱会最终场带来意外惊喜。
-
-完全没料到IShowSpeed会成为BTS新加坡演唱会的惊喜嘉宾！
-
-View this post on Instagram
-
-BTS狮城行踪全记录：V到Exploria、J-Hope、V、Jungkook逛金沙、新加坡环球影城
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ent_bts-2.jpg%3Fitok%3DLf44EWl9&q=75"></div>
-
-BTS“ARIRANG”新加坡站：不负盛名，不负热爱
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F1000107330.jpg%3Fitok%3DAxEh0KNk&q=75"></div><p align="center"><em>1000107330</em></p>
-
-ARMY超羡慕她！BTS开唱V走到身旁，The Kallang 工作人员忆“梦幻瞬间”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_bts_v_01.jpg%3Fitok%3DyuicYxuj&q=75"></div>
-
-林慧玲暖心送惊喜，安排帮佣母女团聚、一起看BTS演唱会！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_rebecca_lim_bts_02.jpg%3Fitok%3DMHFrHQ7Z&q=75"></div>
-
-【JB吃喝玩乐】新山Sutera Mall圣诞+跨年活动 出动100架无人机灯光秀
-
-准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！
-
-圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：BTS、BTS热浪
 
 
 ---
@@ -2705,6 +2573,12 @@ Cloudfields位于Tan Boon Liat Building，营业时间为10am - 10pm；农历新
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_clint-eastwood.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>好莱坞传奇影星Clint Eastwood逝世 享耆寿96岁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_china_celebs_side_profile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国《星光大赏》众星侧颜照火到海外，网赞“女娲毕设”</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_warabimochi-kamakura.jpg%3Fitok%3DyNet1P8D&q=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
@@ -2763,6 +2637,12 @@ BTS此趟狮城行除了开唱，也走访多处热门地点，行程横跨餐�
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_clint-eastwood.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>好莱坞传奇影星Clint Eastwood逝世 享耆寿96岁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_china_celebs_side_profile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国《星光大赏》众星侧颜照火到海外，网赞“女娲毕设”</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_warabimochi-kamakura.jpg%3Fitok%3DyNet1P8D&q=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
@@ -2824,6 +2704,12 @@ TWG Tea同步推荐1.2ℓ宜兴紫砂茶壶，售价$188，并推出传统杏仁
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_clint-eastwood.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>好莱坞传奇影星Clint Eastwood逝世 享耆寿96岁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_china_celebs_side_profile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国《星光大赏》众星侧颜照火到海外，网赞“女娲毕设”</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_warabimochi-kamakura.jpg%3Fitok%3DyNet1P8D&q=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_twg-5.jpg%3Fitok%3DUpaI2Q6a&q=75"></div><p align="center"><em>（图：商家提供）</em></p>
@@ -2874,40 +2760,6 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 
 ---
-### 中国《星光大赏》众星侧颜照火到海外，网赞“女娲毕设”
-
-*2026-12-23 10:29｜vibes by 8world*
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_china_celebs_side_profile.jpg?w=1200&ssl=1&quality=75"></div>
-
-（综合讯）中国 腾讯视频《星光大赏》12月20日在海口举行，众星盛装亮相，没想到除了红毯造型，内场第一排艺人的侧颜同框生图也意外火到海外。其中一则贴文吸引超过700万次浏览、近8万次转发，被网友盛赞为“女娲毕设”级别的名场面。
-
-当镜头横向扫过内场第一排，古力娜扎、王楚然、陈都灵、孙千、孟子义等女星并排而坐，在柔和的现场灯光下，精致五官与立体轮廓格外抢眼。其中，王楚然与古力娜扎相邻而坐的画面尤其吸睛，镜头在两人之间切换，被网友形容为“美我两大跳”；陈都灵流畅的鼻额线条也成为热议焦点。
-
-其他备受关注的女星还包括田曦薇、鞠婧祎、赵今麦、谭松韵及刘浩存。男星方面，张凌赫、刘学义、宋威龙、王鹤棣、窦骁也凭借挺拔的鼻梁、立体的五官及利落的下颌线，收获不少赞美。
-
-这组众星同框画面更掀起海外网友的热烈讨论。泰国网友笑称，“这张合照应该得个什么奖”，日韩网友则惊叹这是“天界的颜值”，甚至形容众星的侧颜比AI建模还要惊艳。相关话题“星光大赏外网万转神图”也迅速登上中国热搜。
-
-除了感叹众星优越的骨相，这组照片也掀起一场关于审美与辨识度的讨论。有网友直言，“鼻子决定颜值上限”，也有部分海外网友一度误以为照片是医美参考模板。另有网友认为，趋于相似的鼻影及修容手法，让部分艺人在相同拍摄角度下少了几分个人特色，引发关于五官精致度与个人辨识度的讨论。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_china_celebs_side_profile_2.jpg?w=1200&ssl=1&quality=75"></div>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：古力娜扎、王楚然、陈都灵、张凌赫、宋威龙、王鹤棣
-
-
----
 ### 半年前才温馨同框，台湾歌仔戏大师叶青宣布与狄莺划清界线！师徒闹翻原因曝光
 
 *2026-12-23 10:23｜vibes by 8world*
@@ -2924,7 +2776,13 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ent_ye-qing.png%3Fitok%3Dw9yM7f_m&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_clint-eastwood.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>好莱坞传奇影星Clint Eastwood逝世 享耆寿96岁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_china_celebs_side_profile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国《星光大赏》众星侧颜照火到海外，网赞“女娲毕设”</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_warabimochi-kamakura.jpg%3Fitok%3DyNet1P8D&q=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_ye-qing.png?w=1200&ssl=1&quality=75"></div>
 
 （综合讯）台湾电视歌仔戏黄金年代的经典师徒档叶青、狄莺惊传闹翻！
 
@@ -2946,9 +2804,9 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 她直言：“人总不能走回头路，她要赚钱，我不阻挡，但我必须切割。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F05%2F20260505_ent_e-news_cameron-ye-qing_01_0.png%3Fitok%3D9-iQAHNH&q=75"></div><p align="center"><em>叶青坐轮椅上台领奖，狄莺全程暖心陪伴</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/05/05/20260505_ent_e-news_cameron-ye-qing_01_0.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>叶青坐轮椅上台领奖，狄莺全程暖心陪伴</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F20%2F20260520_ent_e-news_sun-peng-and-di-ying.png%3Fitok%3D2XmHbhCU&q=75"></div><p align="center"><em>网爆夫妻分房、不沟通！孙鹏泪崩护狄莺</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/05/20/20260520_ent_e-news_sun-peng-and-di-ying.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>网爆夫妻分房、不沟通！孙鹏泪崩护狄莺</em></p>
 
 ---
 
@@ -2980,7 +2838,13 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ent_michelle-saram.jpg%3Fitok%3DvljbM0W2&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_clint-eastwood.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>好莱坞传奇影星Clint Eastwood逝世 享耆寿96岁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_china_celebs_side_profile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国《星光大赏》众星侧颜照火到海外，网赞“女娲毕设”</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_warabimochi-kamakura.jpg%3Fitok%3DyNet1P8D&q=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_michelle-saram.jpg?w=1200&ssl=1&quality=75"></div>
 
 （综合讯）淡出荧幕多年的本地艺人 郑雪儿 （Michelle Saram），2025年在电影版《 寻秦记 》以原班人马身份友情客串出演“赵倩公主”，再度走入大众视野。她不仅惊喜现身宣传活动，还难得与“项少龙”古天乐同框，勾起不少剧迷的集体回忆。12月12日迎来52岁生日的她，更为自己解锁新身份，正式进驻中国社媒平台小红书。
 
@@ -2988,7 +2852,7 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 视频随后播出一连串经典荧幕画面，从 郭富城 《爱的呼唤》MV、电影《爆裂刑警》，到电视剧《创世纪II之天地有情》、《寻秦记》及《流星花园2》等，瞬间唤醒观众的青春记忆！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ent_michelle-saram2.jpg%3Fitok%3D8vXGLvL4&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_michelle-saram2.jpg?w=1200&ssl=1&quality=75"></div>
 
 郑雪儿也预告：“这一次很开心来到这里和大家分享我的生活。对我来说，好的状态是值得长期投资的，我也想把保持好状态的秘诀分享给你们，未来希望你们能持续关注我，和我一起养出好状态。”
 
@@ -3001,6 +2865,8 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 郑雪儿随后转战台湾演艺圈，曾在偶像剧《流星花园2》中饰演“叶莎”，成为道明寺（言承旭饰）与杉菜（大S饰）之间的第三者。不过，她却选择在事业如日中天之际步入婚姻，在嫁给GHM酒店集团大股东Zecha的儿子Ajai Zecha后，逐渐淡出演艺圈。
 
 近年来，郑雪儿偶尔也会“出山”过戏瘾，先后参演香港电影《杀破狼·贪狼》、邵氏剧集《飞虎之潜行极战》以及本地英语电影“Sunday”和电视剧 《青春小鸟》 ，不时为观众送上惊喜。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797986110-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261223_why-so-serious-podcast_ep220</em></p>
 
 ---
 
@@ -3018,6 +2884,150 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 
 ---
+### 孟晚舟现身刘德华红馆演唱会，散场时朱丽蒨挽手送行！
+
+*2026-12-23 08:51｜vibes by 8world*
+
+摘要：刘德华近日在香港红磡体育馆举行“About Life”演唱会，第2场除了多位艺人现身，华为副董事长孟晚舟也与丈夫刘晓棕到场支持，并在现场隔空互动。
+
+演唱会结束后，朱丽蒨亲自陪同孟晚舟夫妇离场；据报道，孟晚舟一向欣赏刘德华，2024年深圳演唱会时也曾现身捧场。
+
+刘德华与华为近年合作频密，自2023年起担任“ULTIMATE DESIGN非凡大师”等品牌相关代言与宣传角色，今年9月再出任Mate XT 2非凡大师品牌大使。
+
+这次红馆演唱会从12月18日唱至明年1月10日，共20场，郑秀文、梁朝伟、刘嘉玲、陈法拉和林家谦等圈中好友先后到场助阵。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_clint-eastwood.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>好莱坞传奇影星Clint Eastwood逝世 享耆寿96岁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_china_celebs_side_profile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国《星光大赏》众星侧颜照火到海外，网赞“女娲毕设”</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_warabimochi-kamakura.jpg%3Fitok%3DyNet1P8D&q=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_andy-lau-concert.png?w=1200&ssl=1&quality=75"></div>
+
+（综合讯）天王 刘德华 近日在香港红磡体育馆举行“About Life”演唱会，吸引梁咏琪、陈慧琳、梁朝伟夫妇等圈中艺人到场支持，现场星光熠熠。来到第2场演出，更惊见华为副董事长孟晚舟与丈夫刘晓棕现身，孟晚舟还透过现场大屏幕向刘德华比心！
+
+据港媒报道，演唱会结束后，刘德华的妻子朱丽蒨亲自送孟晚舟夫妇离场。只见朱丽蒨挽着孟晚舟的手，两人一路有说有笑，互动自然又亲切。身穿酒红色大衣的刘晓棕则默默陪伴在旁。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_andy-lau-concert2.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_andy-lau-concert3.png?w=1200&ssl=1&quality=75"></div>
+
+据报道，孟晚舟是刘德华的忠实歌迷。2024年刘德华于深圳开唱时，她也现身捧场。当时刘德华在台上向歌迷比心，孟晚舟也在台下隔空回应，画面十分温馨。
+
+刘德华与华为也颇有渊源。2023年，华为推出旗下超高端品牌“ULTIMATE DESIGN非凡大师”，并邀刘德华担任全球代言人。华为常务董事余承东当时更直言，刘德华就是他心目中的“非凡大师”。
+
+双方随后多次携手合作，刘德华先后担任Mate XT三折叠手机及后续系列产品的品牌大使，并于2025年底献唱品牌主题曲《非凡》。今年9月，华为再度宣布由刘德华出任新一代Mate XT 2非凡大师品牌大使。
+
+刘德华 此次红馆演唱会于12月18日揭开序幕，一连举行20场，陪歌迷欢度圣诞及元旦，唱至明年1月10日。
+
+首场演出邀来郑秀文担任嘉宾，两人同台献唱，互动逗趣。刘德华也在台上难得分享家庭点滴，感性感谢家人的陪伴，让不少歌迷动容。
+
+第2场演出同样惊喜连连，梁朝伟、刘嘉玲、陈法拉等圈中好友纷纷到场支持。当刘德华唱起《无间道》时，镜头捕捉到台下的梁朝伟，他随即腼腆挥手，两位昔日拍档隔空互动，瞬间勾起满满的回忆杀！当晚担任演出嘉宾的林家谦也与刘德华趣味互动，为演唱会增添不少欢乐气氛。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/20261220_ent_andy_lau_o1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>刘德华香港开唱，14岁女儿刘向蕙罕露正脸！</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/20261219_ent_andy-lau.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>刘德华红馆开唱甜蜜放闪！台下与朱丽蒨十指紧扣、台上曝光油画风婚照</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/11/10/20251110_ent_andy-lau_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>刘德华罕谈老来得女心声 爆当年求子过程极艰难</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/17/20261117_ent_andy-lau_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一次做好一件事！刘德华暂别影坛，全力筹备新一轮巡回演唱会</em></p>
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：刘德华、Andy Lau、朱丽蒨、孟晚舟
+
+
+---
+### BTS新加坡最终场演唱会 IShowSpeed惊喜现身助阵！
+
+*2026-12-22 20:35｜吴淑慧*
+
+韩国天团BTS（防弹少年团）今晚（22日）迎来新加坡演唱会最终场，没想到美国人气网红IShowSpeed竟惊喜现身，为演唱会掀开序幕！根据网上疯传的视频，IShowSpeed在演唱会开场的火焰环节登场，为BTS一连4场的新加坡演唱会最终场带来意外惊喜。完全没料到IShowSpeed会成为BTS新加坡演唱会的惊喜嘉宾！
+
+摘要：韩国天团BTS（防弹少年团）今晚（22日）举行新加坡演唱会最终场，为一连4场演出画下句点。
+
+美国人气网红IShowSpeed惊喜现身，并在演唱会开场的火焰环节登场，成为最终场意外亮点。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+好莱坞传奇影星Clint Eastwood逝世 享耆寿96岁
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_clint-eastwood.jpg?w=1200&ssl=1&quality=75"></div>
+
+中国《星光大赏》众星侧颜照火到海外，网赞“女娲毕设”
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_china_celebs_side_profile.jpg?w=1200&ssl=1&quality=75"></div>
+
+曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_warabimochi-kamakura.jpg%3Fitok%3DyNet1P8D&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ent_bts-3.jpg%3Fitok%3D3djiD2q9&q=75"></div>
+
+韩国天团BTS（防弹少年团）今晚（22日）迎来最终场，没想到美国人气网红IShowSpeed竟惊喜现身，为演唱会掀开序幕！
+
+根据网上疯传的视频，IShowSpeed在演唱会开场的火焰环节登场，为BTS一连4场的新加坡演唱会最终场带来意外惊喜。
+
+完全没料到IShowSpeed会成为BTS新加坡演唱会的惊喜嘉宾！
+
+View this post on Instagram
+
+BTS狮城行踪全记录：V到Exploria、J-Hope、V、Jungkook逛金沙、新加坡环球影城
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ent_bts-2.jpg%3Fitok%3DLf44EWl9&q=75"></div>
+
+BTS“ARIRANG”新加坡站：不负盛名，不负热爱
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F1000107330.jpg%3Fitok%3DAxEh0KNk&q=75"></div><p align="center"><em>1000107330</em></p>
+
+ARMY超羡慕她！BTS开唱V走到身旁，The Kallang 工作人员忆“梦幻瞬间”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_bts_v_01.jpg%3Fitok%3DyuicYxuj&q=75"></div>
+
+林慧玲暖心送惊喜，安排帮佣母女团聚、一起看BTS演唱会！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_rebecca_lim_bts_02.jpg%3Fitok%3DMHFrHQ7Z&q=75"></div>
+
+【JB吃喝玩乐】新山Sutera Mall圣诞+跨年活动 出动100架无人机灯光秀
+
+准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！
+
+圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：BTS、BTS热浪
+
+
+---
 ### 郑各评母亲突然离世 郑凯介悲痛悼念：这一生能当您的孙子很幸运
 
 *2026-12-22 19:32｜吴淑慧*
@@ -3031,6 +3041,12 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_clint-eastwood.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>好莱坞传奇影星Clint Eastwood逝世 享耆寿96岁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_china_celebs_side_profile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国《星光大赏》众星侧颜照火到海外，网赞“女娲毕设”</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_warabimochi-kamakura.jpg%3Fitok%3DyNet1P8D&q=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
@@ -3093,6 +3109,12 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_clint-eastwood.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>好莱坞传奇影星Clint Eastwood逝世 享耆寿96岁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_china_celebs_side_profile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国《星光大赏》众星侧颜照火到海外，网赞“女娲毕设”</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_warabimochi-kamakura.jpg%3Fitok%3DyNet1P8D&q=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
 
@@ -3192,112 +3214,6 @@ LUMU Café 地址：391 Orchard Road, Takashimaya Shopping Centre #03-09 & #03-1
 
 
 ---
-### 小贩美食毗邻餐厅料理！Tanglin Mall新食阁一次满足不同味蕾
-
-*2026-12-22 17:52｜潘雪忆*
-
-摘要：The Food Place by Food Republic进驻Tanglin Mall，以约370个座位结合餐厅与小贩摊位，打造一站式多元餐饮空间。
-
-场内引进Bronzo Pasta Bar、Myung Ga by Lucky Vicky、袁记云饺、赫牛铁板烧和土司工坊（Toast Box），多家推出Tanglin Mall限定菜色。
-
-小贩区目前有立兴潮州鱼圆面、Bali Bali Indonesian BBQ by Java Kitchen、王师傅拉面小笼包和Fitra海南鸡饭率先营业，另有2个摊位随后加入。
-
-配合开业，12月19日至31日食客可参与寻找神秘圣诞卡活动，赢取餐饮礼券、免费美食或JEN Singapore Tanglin by Shangri-La住宿体验。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_se.jpg%3Fitok%3Du3n5W7Js&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_01.jpg%3Fitok%3DC08UYDJK&q=75"></div><p align="center"><em>（图：商家提供）</em></p>
-
-Food Republic属下The Food Place继Raffles City之后，近日进驻Tanglin Mall，将传统小贩摊位和餐厅搬进同一个空间。想吃现做手工意大利面、韩式炸鸡、铁板烧，或来一份鱼圆面或鸡饭？这里全都吃得到！
-
-这个结合餐厅和小贩摊位的一站式美食天堂设有约370个座位，从邻近的新加坡植物园汲取设计灵感，以垂挂的蕨类植物、绿意盎然的盆栽，搭配木质及金属工业风元素，营造出轻松写意的用餐氛围。
-
-1. Bronzo Pasta Bar 由3名年轻烹饪学校同窗携手创办的Bronzo Pasta Bar，最初从居家式意面料理包生意起步，如今首次进驻Food Republic属下食阁。
-
-店家的意大利面以传统青铜模具新鲜制作，其中宽带面配慢炖牛颊肉酱（Pappardelle Beef Cheek Ragu）还加入味噌，为意式料理增添亚洲风味。另一款Amatriciana则搭配烤至微焦的芝士，增添烟熏香气。
-
-喜欢简单经典款的食客，也可尝尝这里独家限定的Aglio Olio。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_beef_cheek_ragu.jpg%3Fitok%3DTsEVu9gQ&q=75"></div>
-
-2. Myung Ga by Lucky Vicky 这个人气韩式餐厅，除了有韩式冷面和外酥内嫩的韩式炸鸡，店家还特地呈献3款独家限定料理，包括紫苏油腌三文鱼荞麦面、韩式糖醋肉（Tangsuyuk）和更浓郁酱香、甜度较低的韩式干炸酱面（Gan Jajang）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_jjam-ja_tangsukyuk_set.jpg%3Fitok%3DyJWqhMNi&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_gan_jjajang_set.jpg%3Fitok%3DHoLOMqh2&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_myung_ga_fried_chicken.jpg%3Fitok%3DnuGVNKYE&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_salmon_buckwheat_noodles_with_perilla_oil.jpg%3Fitok%3DGrYHGiSN&q=75"></div>
-
-3. 袁记云饺（Yuen Kee Dumpling） 来自中国广州的人气云饺品牌，在全球拥有超过5000家门店，主打每天手工制作的广式云吞和饺子。
-
-想一餐吃得满足，不妨锁定这里的招牌鲜虾蟹籽猪肉云吞面套餐（Shrimp & Tobiko Pork Wanton Noodle Set Meal），饱满的馅料搭配有嚼劲的云吞皮，一口尽享不同口感。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_shrimp_tobiko_pork_wanton_noodle_set_meal.jpg%3Fitok%3DKxbtQ5VR&q=75"></div>
-
-4. 赫牛铁板烧（Heniu Teppanyaki） 坐在铁板烧吧台前，近距离欣赏厨师现点现煎牛肉、鸡肉及海鲜，搭配牛油、鲜切蒜片，搭配熬煮5小时的招牌黑胡椒酱。
-
-除了招牌铁板香煎鸡腿排，这里也能尝到独家供应的牛油铁板龙虾套餐，以及厚切牛扒搭配半只龙虾的海陆双拼套餐（Surf & Turf Set）。
-
-5. 土司工坊（Toast Box） 这里既是食阁的饮料据点，也设有专属座位区，无论是搭配其他摊位的美食，还是坐下来享用咖椰土司和饮品，都随你喜欢。
-
-除了各类熟悉的饮料，你也能尝尝只限这里和ION食阁的限定招牌咖啡或红茶冰沙、Supremo南洋咖啡以及水果冰沙。
-
-餐厅料理固然吸引人，但熟悉的小贩美食同样有看头，更有几款在其他分店吃不到的独家限定美食！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_li_xin_s_fishball_noodle_drysoup.jpg%3Fitok%3DC5EvL96m&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_five_treasure_noodle_drysoup.jpg%3Fitok%3DB3cpB8et&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_li_xin_s_signature_noodle_drysoup.jpg%3Fitok%3DeM-aYTlv&q=75"></div>
-
-1. 立兴潮州鱼圆面（LiXin Teochew Fishball Noodle） 从2022年至2026年连续获得米其林必比登推荐的立兴潮州鱼圆面，沿用始于1968年的家传食谱，每天两次以100%黄尾鱼肉手工制作鱼圆。
-
-喜欢干捞面食的食客，可搭配自制辣椒酱和香脆猪油渣，更想喝一碗热腾腾汤面的话，也可品尝清甜汤头以及鱼圆的鲜甜滋味。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_bali_bali_signature_grilled_chicken_set.jpg%3Fitok%3DwzUokE3b&q=75"></div><p align="center"><em>（图：商家提供)</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_tumpeng_set_4_pax.jpg%3Fitok%3DflwECJH7&q=75"></div>
-
-2. Bali Bali Indonesian BBQ by Java Kitchen 传承4代的家族食谱，采用从印尼进口的姜黄、姜及石栗等香料，自制印尼香料酱（Bumbu），搭配现烤肉类及传统巴东风味酱汁。
-
-除了招牌烤鸡腿饭，还有这里独家限定的龙目岛风味烤鸡（Ayam Bakar Taliwang）及印尼锥形饭套餐（Tumpeng Set）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_master_wang_xiao_long_bao.jpg%3Fitok%3DB5lbxott&q=75"></div><p align="center"><em>（摄影：潘雪忆）</em></p>
-
-3. 王师傅拉面小笼包（Master Wang La Mian Xiao Long Bao） 创立于2009年的王师傅拉面小笼包，主打上海式小笼包及手工拉面。除了招牌小笼包和炸酱面，新店还推出独家限定的佛跳墙面及龙虾面，让平日熟悉的一碗面食也能走奢华路线！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_hainanese_chicken_rice_set_meal_steamedroasted.jpg%3Fitok%3DqTrp0-JR&q=75"></div>
-
-4. Fitra海南鸡饭（Fitra Hainanese Chicken Rice） 自1998年经营至今，这个Halal认证海南鸡饭摊位，供应白斩鸡和烧鸡饭，还有招牌三宝饭（Three Treasure Rice），满足想一次吃遍本地经典美食的食客。
-
-目前以上4个摊位已率先营业，另外2个摊位则将在日后进驻。
-
-配合新开业，12月19日至31日，能在食阁内找到神秘圣诞卡的食客，就有机会赢取餐饮礼券、免费美食或大奖JEN Singapore Tanglin by Shangri-La的住宿体验（Staycation）！
-
-地址： 163 Tanglin Rd, B1-119 to 128 Tanglin Mall, Singapore 247933 营业时间：10am-10pm 详情浏览 foodrepublic.com.sg
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：food republic、The Food Place、Tanglin Mall、食阁、小贩美食
-
-
----
 ### 麦当劳福气汉堡回归！伯爵薰衣草甜点、McDonaldland盲盒、福字门贴……哪天开卖看这里！
 
 *2026-12-21 15:44｜吴淑慧*
@@ -3313,6 +3229,12 @@ Food Republic属下The Food Place继Raffles City之后，近日进驻Tanglin Mal
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_clint-eastwood.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>好莱坞传奇影星Clint Eastwood逝世 享耆寿96岁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_china_celebs_side_profile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国《星光大赏》众星侧颜照火到海外，网赞“女娲毕设”</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_warabimochi-kamakura.jpg%3Fitok%3DyNet1P8D&q=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
@@ -3402,6 +3324,12 @@ Food Republic属下The Food Place继Raffles City之后，近日进驻Tanglin Mal
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_clint-eastwood.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>好莱坞传奇影星Clint Eastwood逝世 享耆寿96岁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_china_celebs_side_profile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国《星光大赏》众星侧颜照火到海外，网赞“女娲毕设”</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_warabimochi-kamakura.jpg%3Fitok%3DyNet1P8D&q=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_cam.jpg%3Fitok%3Dgf-3M9Ar&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ent_david_eunghao_taypinghui_rurusama.jpg%3Fitok%3DoP6P9ktL&q=75"></div><p align="center"><em>（摄影：李俊磊）</em></p>
@@ -3479,6 +3407,12 @@ Viu 与金刚媒体携手打造 30 集华语短剧《遗产》（The Inheritance
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_clint-eastwood.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>好莱坞传奇影星Clint Eastwood逝世 享耆寿96岁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_china_celebs_side_profile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国《星光大赏》众星侧颜照火到海外，网赞“女娲毕设”</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_warabimochi-kamakura.jpg%3Fitok%3DyNet1P8D&q=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -3586,6 +3520,12 @@ Viu 与金刚媒体携手打造 30 集华语短剧《遗产》（The Inheritance
 
 我的哥哥是海王微短剧《我的哥哥是海王》由赵崇喆、萧歆霓、杨言及吕佳颖主演。剧情讲述大学建筑系风云人物何冠霆（赵崇喆饰），人称“桌球王子”，身边暧昧对象无数，却坚持“只约会，不恋爱”，唯独对妹妹何冠馨（萧歆霓饰）疼爱有加。冠馨考入哥哥所在的大学后，因冠霆的情债遭混混围堵，幸得建筑系另一位系草刘康盛（杨言饰）出手相救，两人逐渐萌生情愫。然而，冠霆发现康盛的前女友竟是与自己暧昧中的郑依依（吕佳颖饰），怀疑康盛接近妹妹是为了报复自己。冠馨不顾哥哥反对，坚持追求爱情；康盛却在报复过程中动了真情，而依依既想得到冠霆的承诺，又不甘心康盛移情别恋，4人因此陷入错综复杂的情感纠葛。现已在Mediacorp Microdrama TikTok上线；12月24日，星期四，mewatch及Mediacorp Drama YouTube上线。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_clint-eastwood.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>好莱坞传奇影星Clint Eastwood逝世 享耆寿96岁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_china_celebs_side_profile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国《星光大赏》众星侧颜照火到海外，网赞“女娲毕设”</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_warabimochi-kamakura.jpg%3Fitok%3DyNet1P8D&q=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261217_ent_tvhighlights_01.jpg%3Fitok%3DOuSVLA6_&q=75"></div>
 
 微短剧《我的哥哥是海王》由赵崇喆、萧歆霓、杨言及吕佳颖主演。剧情讲述大学建筑系风云人物何冠霆（赵崇喆饰），人称“桌球王子”，身边暧昧对象无数，却坚持“只约会，不恋爱”，唯独对妹妹何冠馨（萧歆霓饰）疼爱有加。
@@ -3658,6 +3598,12 @@ SEVENTEEN成员文俊辉在节目中把6张投票卡全投给《吞吞吐吐爱�
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_clint-eastwood.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>好莱坞传奇影星Clint Eastwood逝世 享耆寿96岁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_china_celebs_side_profile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国《星光大赏》众星侧颜照火到海外，网赞“女娲毕设”</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_warabimochi-kamakura.jpg%3Fitok%3DyNet1P8D&q=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ent_seventeen-jun-backs-a-spore-msia-track-on-variety-1.jpg%3Fitok%3DDTLewEnF&q=75"></div>
 
 （综合讯）一首由新马音乐人共同创作的原创歌曲《吞吞吐吐爱》，日前入选中国实境秀节目《音乐缘计划》第3季，并在节目中获得韩国人气男团SEVENTEEN成员文俊辉的青睐。加盟嘉宾文俊辉随后更将手中的6张投票卡全数投给这首歌，并在节目中以独具个人风格的舞台演绎，赋予作品全新的生命。新马原创音乐登上中国综艺，还拿到韩团成员的满票，这一步走得不容易。
@@ -3705,6 +3651,12 @@ A post shared by 江苏卫视官方频道 (@jstv_official)
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_clint-eastwood.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>好莱坞传奇影星Clint Eastwood逝世 享耆寿96岁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_china_celebs_side_profile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国《星光大赏》众星侧颜照火到海外，网赞“女娲毕设”</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_warabimochi-kamakura.jpg%3Fitok%3DyNet1P8D&q=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
@@ -3806,6 +3758,12 @@ BTS在聊天环节加入Singlish拉近距离，并在演唱“IDOL”时绕场�
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_clint-eastwood.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>好莱坞传奇影星Clint Eastwood逝世 享耆寿96岁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_china_celebs_side_profile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国《星光大赏》众星侧颜照火到海外，网赞“女娲毕设”</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_warabimochi-kamakura.jpg%3Fitok%3DyNet1P8D&q=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jt.jpg%3Fitok%3Dl5UKt6rn&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F1000107330.jpg%3Fitok%3DctAZ-34X&q=75"></div><p align="center"><em>1000107330</em></p>
@@ -3854,6 +3812,118 @@ BTS的知名度，早已不限于K-pop圈。
 
 
 ---
+### 小贩美食毗邻餐厅料理！Tanglin Mall新食阁一次满足不同味蕾
+
+*2026-12-22 17:52｜潘雪忆*
+
+摘要：The Food Place by Food Republic进驻Tanglin Mall，以约370个座位结合餐厅与小贩摊位，打造一站式多元餐饮空间。
+
+场内引进Bronzo Pasta Bar、Myung Ga by Lucky Vicky、袁记云饺、赫牛铁板烧和土司工坊（Toast Box），多家推出Tanglin Mall限定菜色。
+
+小贩区目前有立兴潮州鱼圆面、Bali Bali Indonesian BBQ by Java Kitchen、王师傅拉面小笼包和Fitra海南鸡饭率先营业，另有2个摊位随后加入。
+
+配合开业，12月19日至31日食客可参与寻找神秘圣诞卡活动，赢取餐饮礼券、免费美食或JEN Singapore Tanglin by Shangri-La住宿体验。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_clint-eastwood.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>好莱坞传奇影星Clint Eastwood逝世 享耆寿96岁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_china_celebs_side_profile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国《星光大赏》众星侧颜照火到海外，网赞“女娲毕设”</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_warabimochi-kamakura.jpg%3Fitok%3DyNet1P8D&q=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_se.jpg%3Fitok%3Du3n5W7Js&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_01.jpg%3Fitok%3DC08UYDJK&q=75"></div><p align="center"><em>（图：商家提供）</em></p>
+
+Food Republic属下The Food Place继Raffles City之后，近日进驻Tanglin Mall，将传统小贩摊位和餐厅搬进同一个空间。想吃现做手工意大利面、韩式炸鸡、铁板烧，或来一份鱼圆面或鸡饭？这里全都吃得到！
+
+这个结合餐厅和小贩摊位的一站式美食天堂设有约370个座位，从邻近的新加坡植物园汲取设计灵感，以垂挂的蕨类植物、绿意盎然的盆栽，搭配木质及金属工业风元素，营造出轻松写意的用餐氛围。
+
+1. Bronzo Pasta Bar 由3名年轻烹饪学校同窗携手创办的Bronzo Pasta Bar，最初从居家式意面料理包生意起步，如今首次进驻Food Republic属下食阁。
+
+店家的意大利面以传统青铜模具新鲜制作，其中宽带面配慢炖牛颊肉酱（Pappardelle Beef Cheek Ragu）还加入味噌，为意式料理增添亚洲风味。另一款Amatriciana则搭配烤至微焦的芝士，增添烟熏香气。
+
+喜欢简单经典款的食客，也可尝尝这里独家限定的Aglio Olio。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_beef_cheek_ragu.jpg%3Fitok%3DTsEVu9gQ&q=75"></div>
+
+2. Myung Ga by Lucky Vicky 这个人气韩式餐厅，除了有韩式冷面和外酥内嫩的韩式炸鸡，店家还特地呈献3款独家限定料理，包括紫苏油腌三文鱼荞麦面、韩式糖醋肉（Tangsuyuk）和更浓郁酱香、甜度较低的韩式干炸酱面（Gan Jajang）。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_jjam-ja_tangsukyuk_set.jpg%3Fitok%3DyJWqhMNi&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_gan_jjajang_set.jpg%3Fitok%3DHoLOMqh2&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_myung_ga_fried_chicken.jpg%3Fitok%3DnuGVNKYE&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_salmon_buckwheat_noodles_with_perilla_oil.jpg%3Fitok%3DGrYHGiSN&q=75"></div>
+
+3. 袁记云饺（Yuen Kee Dumpling） 来自中国广州的人气云饺品牌，在全球拥有超过5000家门店，主打每天手工制作的广式云吞和饺子。
+
+想一餐吃得满足，不妨锁定这里的招牌鲜虾蟹籽猪肉云吞面套餐（Shrimp & Tobiko Pork Wanton Noodle Set Meal），饱满的馅料搭配有嚼劲的云吞皮，一口尽享不同口感。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_shrimp_tobiko_pork_wanton_noodle_set_meal.jpg%3Fitok%3DKxbtQ5VR&q=75"></div>
+
+4. 赫牛铁板烧（Heniu Teppanyaki） 坐在铁板烧吧台前，近距离欣赏厨师现点现煎牛肉、鸡肉及海鲜，搭配牛油、鲜切蒜片，搭配熬煮5小时的招牌黑胡椒酱。
+
+除了招牌铁板香煎鸡腿排，这里也能尝到独家供应的牛油铁板龙虾套餐，以及厚切牛扒搭配半只龙虾的海陆双拼套餐（Surf & Turf Set）。
+
+5. 土司工坊（Toast Box） 这里既是食阁的饮料据点，也设有专属座位区，无论是搭配其他摊位的美食，还是坐下来享用咖椰土司和饮品，都随你喜欢。
+
+除了各类熟悉的饮料，你也能尝尝只限这里和ION食阁的限定招牌咖啡或红茶冰沙、Supremo南洋咖啡以及水果冰沙。
+
+餐厅料理固然吸引人，但熟悉的小贩美食同样有看头，更有几款在其他分店吃不到的独家限定美食！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_li_xin_s_fishball_noodle_drysoup.jpg%3Fitok%3DC5EvL96m&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_five_treasure_noodle_drysoup.jpg%3Fitok%3DB3cpB8et&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_li_xin_s_signature_noodle_drysoup.jpg%3Fitok%3DeM-aYTlv&q=75"></div>
+
+1. 立兴潮州鱼圆面（LiXin Teochew Fishball Noodle） 从2022年至2026年连续获得米其林必比登推荐的立兴潮州鱼圆面，沿用始于1968年的家传食谱，每天两次以100%黄尾鱼肉手工制作鱼圆。
+
+喜欢干捞面食的食客，可搭配自制辣椒酱和香脆猪油渣，更想喝一碗热腾腾汤面的话，也可品尝清甜汤头以及鱼圆的鲜甜滋味。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_bali_bali_signature_grilled_chicken_set.jpg%3Fitok%3DwzUokE3b&q=75"></div><p align="center"><em>（图：商家提供)</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_tumpeng_set_4_pax.jpg%3Fitok%3DflwECJH7&q=75"></div>
+
+2. Bali Bali Indonesian BBQ by Java Kitchen 传承4代的家族食谱，采用从印尼进口的姜黄、姜及石栗等香料，自制印尼香料酱（Bumbu），搭配现烤肉类及传统巴东风味酱汁。
+
+除了招牌烤鸡腿饭，还有这里独家限定的龙目岛风味烤鸡（Ayam Bakar Taliwang）及印尼锥形饭套餐（Tumpeng Set）。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_master_wang_xiao_long_bao.jpg%3Fitok%3DB5lbxott&q=75"></div><p align="center"><em>（摄影：潘雪忆）</em></p>
+
+3. 王师傅拉面小笼包（Master Wang La Mian Xiao Long Bao） 创立于2009年的王师傅拉面小笼包，主打上海式小笼包及手工拉面。除了招牌小笼包和炸酱面，新店还推出独家限定的佛跳墙面及龙虾面，让平日熟悉的一碗面食也能走奢华路线！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_the_food_place_tanglin_mall_hainanese_chicken_rice_set_meal_steamedroasted.jpg%3Fitok%3DqTrp0-JR&q=75"></div>
+
+4. Fitra海南鸡饭（Fitra Hainanese Chicken Rice） 自1998年经营至今，这个Halal认证海南鸡饭摊位，供应白斩鸡和烧鸡饭，还有招牌三宝饭（Three Treasure Rice），满足想一次吃遍本地经典美食的食客。
+
+目前以上4个摊位已率先营业，另外2个摊位则将在日后进驻。
+
+配合新开业，12月19日至31日，能在食阁内找到神秘圣诞卡的食客，就有机会赢取餐饮礼券、免费美食或大奖JEN Singapore Tanglin by Shangri-La的住宿体验（Staycation）！
+
+地址： 163 Tanglin Rd, B1-119 to 128 Tanglin Mall, Singapore 247933 营业时间：10am-10pm 详情浏览 foodrepublic.com.sg
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：food republic、The Food Place、Tanglin Mall、食阁、小贩美食
+
+
+---
 ### 除了鲍鱼面，阿南总店还藏着一桌私房菜！
 
 *2026-12-22 16:17｜高明*
@@ -3869,6 +3939,12 @@ BTS的知名度，早已不限于K-pop圈。
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_clint-eastwood.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>好莱坞传奇影星Clint Eastwood逝世 享耆寿96岁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_china_celebs_side_profile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国《星光大赏》众星侧颜照火到海外，网赞“女娲毕设”</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_warabimochi-kamakura.jpg%3Fitok%3DyNet1P8D&q=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -3980,6 +4056,12 @@ BTS的知名度，早已不限于K-pop圈。
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_clint-eastwood.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>好莱坞传奇影星Clint Eastwood逝世 享耆寿96岁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_china_celebs_side_profile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国《星光大赏》众星侧颜照火到海外，网赞“女娲毕设”</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_warabimochi-kamakura.jpg%3Fitok%3DyNet1P8D&q=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_lifetips_quiz-are-you-a-creature-of-habit-or-an-adventurous-eater.jpeg%3Fitok%3DtubeLxVw&q=75"></div>
@@ -4044,6 +4126,12 @@ BTS的知名度，早已不限于K-pop圈。
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_clint-eastwood.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>好莱坞传奇影星Clint Eastwood逝世 享耆寿96岁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_china_celebs_side_profile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国《星光大赏》众星侧颜照火到海外，网赞“女娲毕设”</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_warabimochi-kamakura.jpg%3Fitok%3DyNet1P8D&q=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_marks-and-spencer_01.jpg%3Fitok%3DJeMLziuq&q=75"></div>
 
 （综合讯）英国零售品牌Marks & Spencer（M&S）位于莱佛士城购物中心（Raffles City）的分店将于12月31日结束营业，为长达40年的经营历程画下句点。
@@ -4091,6 +4179,12 @@ Marks & Spencer近年也陆续调整本地零售版图，旗下位于Parkway Par
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_clint-eastwood.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>好莱坞传奇影星Clint Eastwood逝世 享耆寿96岁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_china_celebs_side_profile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国《星光大赏》众星侧颜照火到海外，网赞“女娲毕设”</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_warabimochi-kamakura.jpg%3Fitok%3DyNet1P8D&q=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -4164,15 +4258,21 @@ RTS每天6am至12am运行，单程约5分钟，无需提前订票或划位，可
 
 ---
 
+好莱坞传奇影星Clint Eastwood逝世 享耆寿96岁
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_clint-eastwood.jpg?w=1200&ssl=1&quality=75"></div>
+
+中国《星光大赏》众星侧颜照火到海外，网赞“女娲毕设”
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_china_celebs_side_profile.jpg?w=1200&ssl=1&quality=75"></div>
+
 曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！
 
-孟晚舟现身刘德华红馆演唱会，散场时朱丽蒨挽手送行！
-
-BTS新加坡最终场演唱会 IShowSpeed惊喜现身助阵！
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_warabimochi-kamakura.jpg%3Fitok%3DyNet1P8D&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_rts-link-1.jpg%3Fitok%3DOfYbd12f&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_rts-link-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 新柔地铁（RTS Link）票价正式公布！从新加坡兀兰北站（Woodlands North）到新山武吉查卡站（Bukit Chagar），单程票价为新币$9；从新山到新加坡则为RM9（约新币$2.79）。
 
@@ -4218,15 +4318,21 @@ RTS每天从6am运行至12am，往返武吉查卡站和兀兰北站，车程约5
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_clint-eastwood.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>好莱坞传奇影星Clint Eastwood逝世 享耆寿96岁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_china_celebs_side_profile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国《星光大赏》众星侧颜照火到海外，网赞“女娲毕设”</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_warabimochi-kamakura.jpg%3Fitok%3DyNet1P8D&q=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jt.jpg%3Fitok%3Dl5UKt6rn&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_year-end-countdown_01.jpg%3Fitok%3D1BR2IO2L&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_year-end-countdown_01.jpg?w=1200&ssl=1&quality=75"></div>
 
 El Chido高空泳池跨年派对（NOCHE DE FIESTA）。（图：Brand Cellar、El Chido）
 
 2026年即将画下句点，想好到哪里倒数迎接2027年了吗？今年本地跨年倒数活动精彩纷呈， vibes为你理出本地跨年活动及餐饮体验，约上亲朋好友，一起迎接崭新的一年！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_year-end-countdown_02.jpg%3Fitok%3Dr8DvurcZ&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_year-end-countdown_02.jpg?w=1200&ssl=1&quality=75"></div>
 
 地点： 圣淘沙西乐索海滩（Siloso Beach） 时间： 12月31日，4pm起 门票： 免费
 
@@ -4234,7 +4340,7 @@ El Chido高空泳池跨年派对（NOCHE DE FIESTA）。（图：Brand Cellar、
 
 详情： mediacorp.sg/letscelebrate
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_year-end-countdown_03.jpg%3Fitok%3D5OK25IO2&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_year-end-countdown_03.jpg?w=1200&ssl=1&quality=75"></div>
 
 地点： 滨海湾 时间： 12月31日，烟花表演从10.30pm开始 门票： 免费
 
@@ -4242,7 +4348,7 @@ El Chido高空泳池跨年派对（NOCHE DE FIESTA）。（图：Brand Cellar、
 
 详情： marinabaycountdown.gov.sg
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_year-end-countdown_04.png%3Fitok%3DfSKf_BTg&q=75"></div><p align="center"><em>（图：The Kallang）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_year-end-countdown_04.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：The Kallang）</em></p>
 
 地点： The Kallang，Stadium Roar 时间： 12月31日 门票： $28 / $38（未含行政费）
 
@@ -4250,7 +4356,7 @@ El Chido高空泳池跨年派对（NOCHE DE FIESTA）。（图：Brand Cellar、
 
 详情： thekallang.com.sg
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_year-end-countdown_05.jpeg%3Fitok%3DQ_s5LD-G&q=75"></div><p align="center"><em>（图：Sentosa）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_year-end-countdown_05.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：Sentosa）</em></p>
 
 地点： 圣淘沙巴拉湾海滩（Palawan Beach） 时间： 12月31日，5pm起 门票： 免费
 
@@ -4258,7 +4364,7 @@ El Chido高空泳池跨年派对（NOCHE DE FIESTA）。（图：Brand Cellar、
 
 详情： sentosa.com.sg/countdown
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_year-end-countdown_06.png%3Fitok%3DxVnDhbkU&q=75"></div><p align="center"><em>（图：PACX Nights）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_year-end-countdown_06.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：PACX Nights）</em></p>
 
 地点： Bayfront Event Space 时间： 12月23日至30日，5pm-11pm；12月31日，4pm-1am 门票： 免费
 
@@ -4266,7 +4372,7 @@ El Chido高空泳池跨年派对（NOCHE DE FIESTA）。（图：Brand Cellar、
 
 详情： pacxnightssg.com
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_year-end-countdown_07.jpg%3Fitok%3DdacLtx4r&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_year-end-countdown_07.jpg?w=1200&ssl=1&quality=75"></div>
 
 地点： 滨海艺术中心DBS Foundation Outdoor Theatre 时间： 12月31日 门票： 免费
 
@@ -4274,19 +4380,19 @@ El Chido高空泳池跨年派对（NOCHE DE FIESTA）。（图：Brand Cellar、
 
 详情： esplanade.com/cometogether
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_year-end-countdown_08.jpg%3Fitok%3DC0rLu_Mz&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_year-end-countdown_08.jpg?w=1200&ssl=1&quality=75"></div>
 
 地点： The Fullerton Hotel Singapore 时间： 12月26日至31日，每晚8.30pm-10.30pm 门票： 免费
 
 酒店的外墙将化身大型艺术画布，展出10名残障艺术家的原创作品。这些作品经过数码化及动画处理，以绚丽的灯光投影呈现，传递希望、归属感、社区凝聚力及对未来的憧憬，为跨年庆祝活动增添艺术气息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_year-end-countdown_09.jpg%3Fitok%3D8CNuY5o_&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_year-end-countdown_09.jpg?w=1200&ssl=1&quality=75"></div>
 
 地点： Sentosa Sensoryscape，Glow Garden 时间： 12月31日，7pm-11pm 门票： 免费
 
 圣淘沙Sensoryscape将在跨年夜带来三场现场表演。公众可漫步于梦幻灯光装置之间，欣赏精彩演出及沉浸式感官体验，再前往海滩观看午夜烟花。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_year-end-countdown_10.jpeg%3Fitok%3DHC4P3BTw&q=75"></div><p align="center"><em>（图：Neon Pigeon）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_year-end-countdown_10.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：Neon Pigeon）</em></p>
 
 地点： 36 Carpenter Street 时间： 12月31日，7pm-4am 门票： 全场通行证每人$138+
 
@@ -4296,7 +4402,7 @@ El Chido高空泳池跨年派对（NOCHE DE FIESTA）。（图：Brand Cellar、
 
 详情： neonpigeonsg.com
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_year-end-countdown_11.jpg%3Fitok%3DO1aA81Je&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_year-end-countdown_11.jpg?w=1200&ssl=1&quality=75"></div>
 
 （图：Brand Cellar、El Chido）
 
@@ -4304,7 +4410,7 @@ El Chido高空泳池跨年派对（NOCHE DE FIESTA）。（图：Brand Cellar、
 
 El Chido将举办充满拉丁风情的高空泳池跨年派对，由DJ带来动感十足的拉丁音乐，陪伴宾客一路狂欢。现场提供单点美食及饮料，宾客可在屋顶直接欣赏滨海湾午夜烟花。门票包含一杯迎宾饮料，双人座位配套收费$388++起。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_year-end-countdown_12.png%3Fitok%3DFo7tf5zP&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_year-end-countdown_12.png?w=1200&ssl=1&quality=75"></div>
 
 （图：Brand Cellar、Kee's）
 
@@ -4312,7 +4418,7 @@ El Chido将举办充满拉丁风情的高空泳池跨年派对，由DJ带来动�
 
 坐落于上世纪30年代汇款行旧址的Kee’s餐厅，将推出四道式现代亚洲风味跨年晚餐，菜色包括阿根廷鲜虾、北海道带子、黑安格斯西冷牛排及巧克力好立克甜品。预订第2轮晚餐的宾客可额外付费参加屋顶倒数派对，在无限畅饮起泡酒、金酒及威士忌的同时，欣赏滨海湾烟花美景。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_year-end-countdown_13.jpg%3Fitok%3D1NZnznEs&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_year-end-countdown_13.jpg?w=1200&ssl=1&quality=75"></div>
 
 （图：Brand Cellar、SOHAUS）
 
@@ -4322,7 +4428,7 @@ El Chido将举办充满拉丁风情的高空泳池跨年派对，由DJ带来动�
 
 预定网址： https://www.tablecheck.com/en/sohaus/reserve/experiences
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_year-end-countdown_14.png%3Fitok%3D188cICDF&q=75"></div><p align="center"><em>（图：LAVO）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_year-end-countdown_14.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：LAVO）</em></p>
 
 地点： 滨海湾金沙，LAVO Coastal Italian Restaurant & Rooftop Bar 时间： 12月31日
 
@@ -4330,13 +4436,13 @@ El Chido将举办充满拉丁风情的高空泳池跨年派对，由DJ带来动�
 
 详情： https://www.marinabaysands.com/restaurants/lavo
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_year-end-countdown_15.jpg%3Fitok%3Dc_rTQWJz&q=75"></div><p align="center"><em>（图：Spago）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_year-end-countdown_15.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：Spago）</em></p>
 
 地点： 滨海湾金沙，Spago Bar & Lounge 时间： 12月31日，8pm-1am 门票： 每人$325++
 
 Spago今年携手知名牛排餐厅CUT推出特别版跨年烧烤派对，由两家餐厅共同呈献现场烧烤美食。宾客可享用无限供应的美食及饮料，在DJ音乐的陪伴下，从高空欣赏午夜烟花，以美食与美景迎接新年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_year-end-countdown_16.jpeg%3Fitok%3DV31Hij4t&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_year-end-countdown_16.jpeg?w=1200&ssl=1&quality=75"></div>
 
 （图：Brand Cellar、Tomatillo）
 
@@ -4344,7 +4450,7 @@ Spago今年携手知名牛排餐厅CUT推出特别版跨年烧烤派对，由两
 
 Tomatillo将推出墨西哥主题跨年自助晚餐，提供塔可饼、墨西哥风味猪肉披萨、猪肋排、三奶蛋糕及西班牙油条等美食。活动的一大亮点是跨年吃葡萄的传统习俗，宾客可在滨海湾午夜烟花的映衬下，吃下象征来年12个月的12颗葡萄，并许下12个新年愿望。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_year-end-countdown_17.png%3Fitok%3Djl9_Htd8&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_year-end-countdown_17.png?w=1200&ssl=1&quality=75"></div>
 
 （图：MARQUEE Singapore）
 
@@ -4352,7 +4458,7 @@ Tomatillo将推出墨西哥主题跨年自助晚餐，提供塔可饼、墨西�
 
 英国知名DJ Jonas Blue将坐镇MARQUEE Singapore跨年夜，带来充满活力的电子舞曲及House音乐。派对爱好者可期待“Fast Car”、“Perfect Strangers”、“Mama”及“Rise”等耳熟能详的热门歌曲，在音乐与舞蹈中告别2026年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_year-end-countdown_18.jpg%3Fitok%3D3W-1nXBa&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_year-end-countdown_18.jpg?w=1200&ssl=1&quality=75"></div>
 
 （图：Bread Street Kitchen）
 
@@ -4360,7 +4466,7 @@ Tomatillo将推出墨西哥主题跨年自助晚餐，提供塔可饼、墨西�
 
 餐厅将在跨年夜化身站立式派对空间，提供迷你威灵顿牛肉、鱼子酱、甜品及无限畅饮酒水，还有特调鸡尾酒专区。现场DJ将带领宾客一起倒数，并在午夜举杯迎接2027年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_year-end-countdown_19.png%3Fitok%3D1B2Nf9YM&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_year-end-countdown_19.png?w=1200&ssl=1&quality=75"></div>
 
 （图：Brand Cellar、Lime Bar）
 
@@ -4368,7 +4474,7 @@ Tomatillo将推出墨西哥主题跨年自助晚餐，提供塔可饼、墨西�
 
 Lime Bar将在绿意盎然的酒店环境中举办烧烤跨年派对，提供现烤安格斯西冷牛肉、新西兰羊腿肉、虎虾及五花肉等串烧，搭配日式酱油、韩式辣酱及四川麻辣酱等不同风味的酱料。宾客也可选择无限畅饮配套，在DJ音乐的陪伴下迎接新年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_year-end-countdown_20.jpg%3Fitok%3DmINM3tjl&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_year-end-countdown_20.jpg?w=1200&ssl=1&quality=75"></div>
 
 （图：Coastes Singapore FB）
 
@@ -4376,7 +4482,7 @@ Lime Bar将在绿意盎然的酒店环境中举办烧烤跨年派对，提供现
 
 在海风吹拂下享用烧烤大餐，欣赏Syltra & Friends带来的现场音乐演出，还有火焰表演、人像漫画绘制及DJ助兴。宾客也可在海滩欣赏圣淘沙午夜烟花，尽情感受热带海岛的跨年气氛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_year-end-countdown_21.png%3Fitok%3DIt1Ks6AZ&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_year-end-countdown_21.png?w=1200&ssl=1&quality=75"></div>
 
 （图：Ola Beach Club 官网）
 
@@ -4384,7 +4490,7 @@ Lime Bar将在绿意盎然的酒店环境中举办烧烤跨年派对，提供现
 
 喜欢怀旧金曲的公众，可到Ola Beach Club参加复古主题海滩派对，现场DJ将播放上世纪90年代及2000年代的热门歌曲，还有脸部彩绘、爆米花、棉花糖及拍照区等活动。活动须购票，每名付费成人可携带一名12岁及以下儿童免费入场。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_year-end-countdown_22.jpg%3Fitok%3DAEsQL83b&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_year-end-countdown_22.jpg?w=1200&ssl=1&quality=75"></div>
 
 （图：The Palawan @ Sentosa 官网）
 
@@ -4392,19 +4498,19 @@ Lime Bar将在绿意盎然的酒店环境中举办烧烤跨年派对，提供现
 
 想体验不一样的跨年方式，可到+Twelve参加泡沫派对，在DJ音乐及漫天泡沫中尽情起舞。宾客还可使用无边际泳池及池中酒吧，并在午夜欣赏烟花表演。活动仅限18岁及以上人士参加。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_year-end-countdown_23.png%3Fitok%3DqKPvIGwt&q=75"></div><p align="center"><em>（图：WOOBAR 官网）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_year-end-countdown_23.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：WOOBAR 官网）</em></p>
 
 地点： W Singapore – Sentosa Cove，WOOBAR 时间： 12月31日，10pm-2am 门票： 预售$50++，现场购票$80++，包含两杯饮料
 
 以黑色及古铜色为主题的跨年派对，将由Bobswarleyman、RPDM、Sivanesh及Taz Angullia等DJ轮番上阵。现场还设有幸运抽奖活动，奖品包括酒店住宿及餐饮体验等。当天在酒店the kitchen table或SKIRT餐厅用餐的宾客可免费入场。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_year-end-countdown_24.jpg%3Fitok%3D7iMP9e9n&q=75"></div><p align="center"><em>（图：Boaters Bar 官网）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_year-end-countdown_24.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：Boaters Bar 官网）</em></p>
 
 地点： ONE°15 Marina Sentosa Cove Singapore，Boaters Bar 时间： 12月31日，9pm-12am 门票： 免费入场，派对饮品配套$288++起
 
 喜欢游艇码头风情的公众，可约上三五好友，在海滨享用美食拼盘及饮品，伴随现场DJ音乐一起举杯倒数，在悠闲的海滨氛围中迎接2027年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_LS_YEAR-END-COUNTDOWN_25_0.jpg%3Fitok%3Dw2sThTtx&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_LS_YEAR-END-COUNTDOWN_25_0.jpg?w=1200&ssl=1&quality=75"></div>
 
 （图：Mandai Rainforest Resort by Banyan Tree）
 
@@ -4414,7 +4520,7 @@ Lime Bar将在绿意盎然的酒店环境中举办烧烤跨年派对，提供现
 
 详情： https://www.banyantree.com/singapore/mandai-rainforest-resort-by-banyan-tree/experiences/welcoming-the-new-year
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_year-end-countdown_26.jpg%3Fitok%3D4hF5T43H&q=75"></div><p align="center"><em>（图：Saint Pierre）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_year-end-countdown_26.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：Saint Pierre）</em></p>
 
 地点： One Fullerton，Saint Pierre（1 Fullerton Road，#02-02B） 时间： 12月31日 收费： 靠窗座位每人$788++，非靠窗座位每人$688++，佐餐葡萄酒配套另加$498++
 
@@ -4422,7 +4528,7 @@ Lime Bar将在绿意盎然的酒店环境中举办烧烤跨年派对，提供现
 
 订位： saintpierre.com.sg/reservations
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_year-end-countdown_27.jpg%3Fitok%3DjDK2b2kG&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_year-end-countdown_27.jpg?w=1200&ssl=1&quality=75"></div>
 
 （图：Brand Cellar、MOGĀ）
 
@@ -4430,7 +4536,7 @@ Lime Bar将在绿意盎然的酒店环境中举办烧烤跨年派对，提供现
 
 生蚝爱好者不容错过！MOGĀ将在跨年夜推出日式自助盛宴，让宾客无限量享用新鲜生蚝，还有和牛西冷牛肉、金枪鱼、三文鱼及油甘鱼刺身等美食。现场也将安排音乐演出、节庆打卡区及气球降落倒数活动，符合条件的每桌宾客还可在11.30pm获赠一瓶普罗塞克起泡酒。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_year-end-countdown_28.jpg%3Fitok%3Do4uBmcDg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_year-end-countdown_28.jpg?w=1200&ssl=1&quality=75"></div>
 
 （图：Brand Cellar、Madison's）
 
@@ -4438,13 +4544,13 @@ Lime Bar将在绿意盎然的酒店环境中举办烧烤跨年派对，提供现
 
 Madison’s推出四道式跨年晚宴，菜色包括炙烤山羊奶酪、法式海鲜汤、慢炖安格斯牛颊肉、油封鸡腿配松露土豆泥及黑松露野菌意大利烩饭等，最后以融入本地风味的班兰卡仕达椰肉泡芙作为甜品。套餐也包含一杯普罗塞克起泡酒。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_year-end-countdown_29.jpg%3Fitok%3DCXtgyGEg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_year-end-countdown_29.jpg?w=1200&ssl=1&quality=75"></div>
 
 地点： Mandai Rainforest Resort by Banyan Tree，Forage 时间： 12月31日，6pm-9.30pm，最迟入座时间为7.30pm 收费： 每人$298++
 
 想远离城市喧嚣的公众，可选择在绿意盎然的雨林环境中享用七道式跨年晚餐。菜单包括鲜虾、帝王鲑鱼、鸭肉及和牛西冷等食材，配上现场原声音乐演出，在宁静的自然环境中为2026年画下句点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_year-end-countdown_30.jpg%3Fitok%3DF1Jjry0r&q=75"></div><p align="center"><em>（图：WAKUDA）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_year-end-countdown_30.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：WAKUDA）</em></p>
 
 地点： 滨海湾金沙各餐厅 时间： 12月31日
 
@@ -4452,7 +4558,7 @@ Madison’s推出四道式跨年晚宴，菜色包括炙烤山羊奶酪、法式
 
 详情： marinabaysands.com/christmasdining
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_year-end-countdown_31.png%3Fitok%3DvZ5NiDZg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_year-end-countdown_31.png?w=1200&ssl=1&quality=75"></div>
 
 （图：Amara Sanctuary Sentosa 官网）
 
@@ -4460,7 +4566,7 @@ Madison’s推出四道式跨年晚宴，菜色包括炙烤山羊奶酪、法式
 
 圣淘沙多家酒店及餐厅将推出跨年美食体验，包括Raffles Sentosa Singapore旗下Empire Grill每人$248++起的五道式晚餐、Amara Sanctuary Sentosa旗下Sanctuary Tearoom每名成人$108++的自助晚餐，以及W Singapore – Sentosa Cove旗下the kitchen table每人$178++起的自助晚餐。Shangri-La Rasa Sentosa旗下Silver Shell Cafe也将推出亲子跨年自助餐，公众还可选择每人$128++的Cable Car SkyDining三道式套餐，在缆车上欣赏城市及港湾景色。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_year-end-countdown_32.jpg%3Fitok%3DKOvP9IXr&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/16/20261216_ls_year-end-countdown_32.jpg?w=1200&ssl=1&quality=75"></div>
 
 地点： 自家住所 时间： 12月31日（须于12月21日6pm前预订，并至少提前7个工作日下单） 收费： 十道式套餐$1200++，供4至6人享用
 
@@ -4504,31 +4610,37 @@ Madison’s推出四道式跨年晚宴，菜色包括炙烤山羊奶酪、法式
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_sutera01.jpg%3Fitok%3DFJ_-0h1j&q=75"></div><p align="center"><em>Icy Pixies玩雪乐园门票从RM29.90（约S$9.30）起（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_clint-eastwood.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>好莱坞传奇影星Clint Eastwood逝世 享耆寿96岁</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_sutera04.jpg%3Fitok%3DYLDG3v91&q=75"></div><p align="center"><em>体验雪地活动，小朋友最喜欢铲雪（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_china_celebs_side_profile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国《星光大赏》众星侧颜照火到海外，网赞“女娲毕设”</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_sutera03.jpg%3Fitok%3DTs1BSFwD&q=75"></div><p align="center"><em>室内滑雪橇（图：李宛纹）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_warabimochi-kamakura.jpg%3Fitok%3DyNet1P8D&q=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_sutera05.jpg%3Fitok%3Dm5aGgYhD&q=75"></div><p align="center"><em>飘雪体验（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/20261220_ls_sutera01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Icy Pixies玩雪乐园门票从RM29.90（约S$9.30）起（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_sutera06.jpg%3Fitok%3D3ZOipCG8&q=75"></div><p align="center"><em>极光打卡区（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/20261220_ls_sutera04.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>体验雪地活动，小朋友最喜欢铲雪（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_sutera08.jpg%3Fitok%3DwX11Gmw7&q=75"></div><p align="center"><em>儿童漂移赛车（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/20261220_ls_sutera03.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>室内滑雪橇（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_sutera07.jpg%3Fitok%3D-U3swNo-&q=75"></div><p align="center"><em>气球屋（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/20261220_ls_sutera05.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>飘雪体验（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_sutera09.jpg%3Fitok%3D-H41oaC-&q=75"></div><p align="center"><em>玩游戏集章可以拿小礼物（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/20261220_ls_sutera06.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>极光打卡区（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_sutera10.jpg%3Fitok%3DamSuP9RV&q=75"></div><p align="center"><em>室内圣诞市集有超过40个摊位（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/20261220_ls_sutera08.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>儿童漂移赛车（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_sutera12.jpg%3Fitok%3DUXKEr2un&q=75"></div><p align="center"><em>这里可以找到很多圣诞装饰和礼品（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/20261220_ls_sutera07.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>气球屋（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_sutera11.jpg%3Fitok%3DGSA99Leu&q=75"></div><p align="center"><em>来这里逛逛买礼物、寻找特色美食（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/20261220_ls_sutera09.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>玩游戏集章可以拿小礼物（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_sutera13.jpg%3Fitok%3DDy_mls5v&q=75"></div><p align="center"><em>最近常在市集看到火山石烤肠（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/20261220_ls_sutera10.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>室内圣诞市集有超过40个摊位（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_sutera14.jpg%3Fitok%3DO8vJdWGf&q=75"></div><p align="center"><em>消费满RM188可以参加抽奖，一楼询问柜台也提供礼物免费包装服务（图：李宛纹）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/20261220_ls_sutera12.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>这里可以找到很多圣诞装饰和礼品（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/20261220_ls_sutera11.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>来这里逛逛买礼物、寻找特色美食（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/20261220_ls_sutera13.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>最近常在市集看到火山石烤肠（图：李宛纹）</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/20261220_ls_sutera14.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>消费满RM188可以参加抽奖，一楼询问柜台也提供礼物免费包装服务（图：李宛纹）</em></p>
 
 新山Sutera Mall从圣诞一路热闹到跨年，先有玩雪乐园、圣诞市集和各种表演，到了12月31日还有大型跨年派对、无人机灯光秀和烟火倒数！如果还没安排好年尾倒数要去哪里，不妨把这里列入行程！
 
@@ -4536,17 +4648,17 @@ Madison’s推出四道式跨年晚宴，菜色包括炙烤山羊奶酪、法式
 
 另外还有室内圣诞市集，超过40个摊位，可以逛圣诞小物、买礼物、寻找特色美食。周末有圣诞颂歌、舞蹈、魔术表演、圣诞老人见面会等节目。购物也有福利，消费满RM188可以参加抽奖，有机会赢取按摩椅和电子产品等礼品，还提供免费礼物包装。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_sutera18.jpg%3Fitok%3DvBncVUqu&q=75"></div><p align="center"><em>除了大型跨年烟火秀，今年首次加入100架无人机灯光秀（图：Sutera Mall提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/20261220_ls_sutera18.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>除了大型跨年烟火秀，今年首次加入100架无人机灯光秀（图：Sutera Mall提供）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_sutera16.jpg%3Fitok%3DxThqn_m2&q=75"></div><p align="center"><em>到时现场还有Live Band、DJ、舞蹈及各类表演（图：Sutera Mall提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/20261220_ls_sutera16.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>到时现场还有Live Band、DJ、舞蹈及各类表演（图：Sutera Mall提供）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_sutera17.jpg%3Fitok%3DOLp9wHQd&q=75"></div><p align="center"><em>近几年Sutera Mall举办的倒数活动人潮不少（图：Sutera Mall提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/20261220_ls_sutera17.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>近几年Sutera Mall举办的倒数活动人潮不少（图：Sutera Mall提供）</em></p>
 
 圣诞过后还有更精彩的！今年Sutera Mall 将举办大型音乐节主题跨年派对，陪大家一起倒数迎接2027年！压轴嘉宾请来马来西亚人气歌手DIOR大颖，还有EMI萧洳晶、KOPI林国伟等歌手轮番登台。主持阵容也很有看头，由新加坡搞笑达人暴牙菇 Jaspers和新山美食博主 Say Say陈晰晰联手主持。现场还有Live Band、DJ、舞蹈团队、街舞及各类精彩表演，节目相当丰富。
 
 今年最特别的是首次加入100架无人机灯光秀，用灯光和创意图案点亮夜空，最后还有大型跨年烟火秀！想象一下跟大家一起倒数，在烟火中迎接2027年，气氛肯定很热闹！
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_sutera20.jpg%3Fitok%3DIm4ktCMi&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/20261220_ls_sutera20.jpg?w=1200&ssl=1&quality=75"></div>
 
 这里是新山最大型的倒数市集（图：Sutera Mall提供）
 
@@ -4583,6 +4695,12 @@ Madison’s推出四道式跨年晚宴，菜色包括炙烤山羊奶酪、法式
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_clint-eastwood.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>好莱坞传奇影星Clint Eastwood逝世 享耆寿96岁</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_china_celebs_side_profile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国《星光大赏》众星侧颜照火到海外，网赞“女娲毕设”</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_warabimochi-kamakura.jpg%3Fitok%3DyNet1P8D&q=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
@@ -4643,79 +4761,3 @@ Madison’s推出四道式跨年晚宴，菜色包括炙烤山羊奶酪、法式
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：艾薇、Ivy Lee
-
-
----
-### 13岁踏入Cosplay世界！Akairi从害怕被嘲笑到勇敢做自己
-
-*2026-12-09 12:15｜陈秋如*
-
-摘要：本地cosplayer Akairi拥有超过15年经验，这次以亲手制作的初音未来造型受访。她因喜爱角色背后的音乐与创作文化，持续投入cosplay。
-
-Akairi 13岁开始接触cosplay，初期曾担心被路人嘲笑、偷拍，家人也有顾虑；但随着经验累积，她逐渐建立自信，也获得家人理解与支持。
-
-Akairi曾向民众俱乐部的阿姨学习缝纫，挑战自制服装与道具，并乐在其中。她也指出网购普及后，更多人更容易入门cosplay。
-
-Akairi鼓励想尝试的人“Just do it”，可先从喜欢的角色和基础装扮开始，重点是勇敢跨出第一步，享受兴趣带来的快乐。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jt.jpg%3Fitok%3Dl5UKt6rn&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_akairi_01.jpg%3Fitok%3DsDsk4NF0&q=75"></div>
-
-Cosplay – 角色扮演，是动漫或游戏迷将对角色的热爱化为现实的一种方式。他们的出现总引来好奇的眼光：试想在平日沉闷的环境中，突然出现一位跨次元、从2D世界走入3D世界的角色，是不是相当惊喜呢？而在这兴趣背后，是一群默默为爱发电的人。即将于本周亮相Game On, Dreamers!（G.O.D）的本地cosplayer Akairi向vibes分享，自己如何从cosplay找到自信。
-
-顶着一头重约1.2kg的绿色双马尾假发，穿上亲手缝制的兔子服装，拥有超过15年cosplay经验的Akairi，为这次访问化身为自己最喜欢的角色初音未来（Hatsune Miku）。
-
-初音未来是Crypton以Yamaha的VOCALOID语音合成引擎为基础，所开发的虚拟歌手。她能代替真人歌手演唱，协助音乐人在创作时将自行编写的旋律和歌词转化为歌声。苍绿色的双马尾是她最具辨识度的标志。
-
-Akairi喜欢初音未来，不仅因为她的音乐，更因为世界各地有无数音乐人和画家为她创作歌曲、画作及服装。这份来自不同创作者的热爱深深打动了Akairi。
-
-Akairi从13岁开始接触日本动漫，她在好友的介绍和陪伴下踏入cosplay的世界，第一次扮演的是日本动漫《家庭教师 HITMAN REBORN!》中的一名男性角色。为了还原角色复杂的棕色发型，她用上了大量定型喷雾和发胶。虽然觉得过程十分有趣，但第一次装扮成动漫角色出门时，她的心情却难免忐忑。
-
-Akairi坦言一开始会担心路人嘲笑自己，甚至偷拍照片放上网，引来他人的议论。另外，家人起初对她的兴趣也有所顾虑，认为年纪尚轻的她应该将更多心思放在学业上。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_akairi_02.jpg%3Fitok%3DPFdNtvWm&q=75"></div>
-
-不过随着cosplay经验的累积，她逐渐学会不过于在意别人的看法，“我又没有做什么错事或者违法的事情……如果他们想讲，就让他们讲吧”。家人的态度也随着时间推移逐渐改变。她透露之前飞往沙特阿拉伯参加比赛，自己为了准备比赛道具把家里弄得乱七八糟，但家人也愿意包容，以自己的方式默默支持她追求兴趣。
-
-对Akairi而言，cosplay不仅是穿上喜欢的角色服装，更是一个发挥创意、挑战自己的过程。她回忆起到民众俱乐部向年长的阿姨们学习缝纫的过程，原本教她制作裙子、裤子和普通衬衫的阿姨们，在看到她想制作的动漫角色服装时，也不禁对那些特别的设计感到新奇。
-
-她曾亲手制作一件缀满大型花朵的蓬蓬裙，其中约一半的花朵都是她用纸张或布料制作的。由于裙子的底部采用铁丝搭建结构，加上服装造型特别，她甚至需要两个人协助才能穿上。尽管制作过程充满挑战，她却乐在其中。
-
-拥有超过15年cosplay经验的Akairi，也见证了这个兴趣圈子的变化。她指出以前电商仍未普及，许多cosplayer需要自己制作服装，或请裁缝代劳，再自行修改钮扣、领子等细节。但如今无论是假发、服装还是道具，都能轻易在网上买到，让更多有兴趣的人能够踏入这个世界。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F09%2F20261209_ent_akairi_03.jpg%3Fitok%3DwDIZb7Ze&q=75"></div>
-
-在动漫展上，她经常看到其他cosplayer用心装扮自己喜欢的角色，并与志同道合的人交流，分享对动漫、游戏和角色的喜爱。对于越来越多人加入这个行列，她乐见其成。
-
-对于那些想尝试Cosplay，却因为害羞或缺乏自信而迟迟不敢行动的人，Akairi给出的建议很简单：Just do it。
-
-她认为最重要的是勇敢踏出第一步，接下来的事情便会慢慢变得自然。初学者不必一开始就挑战复杂的服装制作，可以先选一个自己喜欢的角色，购买假发和服装，再逐步尝试。当真正穿上喜欢的角色服装时，或许就能体会到其中的乐趣。
-
-从担心被人嘲笑，到如今能够穿着亲手制作的服装出国参赛，Akairi在这些年为cosplay种下一颗颗名为“热爱”的种子，已绽放成绚丽的花朵，让她收获了勇敢做自己的底气。
-
-或许兴趣本该如此：不为迎合他人的眼光，只为忠于自己内心。
-
-日期： 12月11日至13日（Fri-Sun） 时间： 10am – 10pm 地点： 滨海湾金沙会展中心B2 Hall D, E, F 票价： 日间票（10am – 5pm）$35起、夜间票（6pm – 10pm）$20起、全天票$53起、3日通行证$150 官网： www.gameondreamers.com
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F26%2F20261126_ent_patricia-lim2.jpeg%3Fitok%3DsGPFbHjy&q=75"></div><p align="center"><em>Cosplay不是年轻人专利！65岁彩妆师披战甲耍长剑：感觉更年轻有活力</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F19%2F20261019_ls_game-on-dreamers.jpg%3Fitok%3DvCzbOk8y&q=75"></div><p align="center"><em>电竞、Cosplay、电音派对一次玩！新加坡首办“Game On, Dreamers!”游戏盛会</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：Game On、Dreamers!、G.O.D、Akairi

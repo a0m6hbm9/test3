@@ -1,3 +1,33 @@
+### 中国对马国榴梿需求旺盛 驻马大使呼吁扩大出口
+
+*2026-12-23 10:52｜8world*
+
+摘要：中国今年头9个月从马来西亚进口的新鲜榴梿激增3.3倍，但仍供不应求。
+
+中国驻马来西亚大使姚文呼吁马国增产，并扩大对华出口以满足需求。
+
+姚文看好中马经济合作潜力，并希望东海岸铁路未来连接中国铁路网络，便利马国产品进入中国。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/photo-2026-12-20-07-25-39.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>柔佛榴梿果园。（图：韩新根）</em></p>
+
+中国今年头九个月从马来西亚进口的新鲜榴梿数量激增3.3倍，但仍供不应求。中国新任驻马大使姚文呼吁马国增产，并扩大对华出口，以满足需求。
+
+《星报》报道，姚文昨天（22日）在吉隆坡一家酒店举行的欢迎交流会上，发出这项呼吁。
+
+姚文也说，自10月底抵达吉隆坡履职以来，已品尝了四、五个品种的榴梿，而马国还有数百种榴梿等待他去品尝。
+
+此外，姚文表示，对中、马两国进一步深化经济合作的潜力充满信心，并指出，中国能够为马国产品提供庞大的市场。
+
+他希望中、马合作的东海岸铁路未来能够成为连接中国无缝铁路网络的一部分，让马国产品更容易进入中国市场。
+
+標籤：榴梿、durian
+
+
+---
 ### 日本东京发生列车脱轨 传四人受伤全线停运
 
 *2026-12-23 10:31｜8world*
@@ -12,7 +42,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fcover_image.png%3Fitok%3D55nvGKzZ&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/cover_image.png?w=800&ssl=1&quality=75"></div>
 
 日本东京一列电铁列车，今早（23日）发生脱轨事故，其中两节车厢脱离轨道。（图：X/@Edityla3）
 
@@ -21,20 +51,6 @@
 据日本广播协会（NHK）报道，这起事故发生在当地时间上午约8点40分，地点位于京成电铁（Keisei Electric Railway）押上线的押上站与京成曳舟站之间（Oshiage Station and Keisei Hikifune Station, Oshiage Line），涉及一列下行普通列车。 据大都会警察局（Metropolitan Police Department）表示，当局于上午约8点40分，接获目击者拨打110报警，指一列京成电铁押上线列车，在墨田区京岛一丁目（Kyōjima 1-chome, Sumida Ward)附近，发出异常声响后停下。 NHK直升机于上午9点10分过后拍摄的画面显示，一列红色列车停在铁轨上，其中一节车厢明显向侧边偏移，车轮已脱离轨道。
 
 \#列车乘客沿铁轨步行疏散 现场也可见消防人员赶抵了解情况，乘客则通过梯子离开车厢，并沿着铁轨步行疏散。 京成电铁证实，列车的第三节及第四节车厢脱轨，目前事故原因不明。 京成电铁也表示，接获四人受伤的消息，正在进一步核实。警方则正调查事故详情，包括是否有人受伤，并协助乘客疏散至安全地点。 报道说，受事故影响，京成电铁押上线全线暂停运行，目前尚未确定恢复通车时间。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F09%2Fwhatsapp_image_2026-11-09_at_10.22.04_pm.jpeg%3Fitok%3DVSU2gie_&q=75"></div><p align="center"><em>多数公众认为新柔地铁票价偏高 专家：定价在预料之中</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t221916z_1_lynxmpembl1pt_rtroptp_4_usa-trump.jpg%3Fitok%3Db0sLvvI0&q=75"></div><p align="center"><em>特朗普首次会晤以色列新总理艾森科特 军事援助成焦点</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F02%2F10%2Fistock-1063104680.jpg%3Fitok%3DI3hWdhBy&q=75"></div><p align="center"><em>涉49次使用注销车辆 63岁男子昨天认罪</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F8w_Trolley.jpg%3Fitok%3DCg5KeUeb&q=75"></div><p align="center"><em>前线追踪 | 小印度四周常见被弃置手推车 居民：早已习以为常</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_212146.png%3Fitok%3DcCKcjkEt&q=75"></div><p align="center"><em>马国网媒：国家元首拒见国阵主席阿末扎希</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Falbert-stoynov-xmfajdvsziu-unsplash.jpg%3Fitok%3DVqbYlHaw&q=75"></div><p align="center"><em>当百货公司难以吸引顾客 该何去何从？</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797946220-image.jpg%3Fitok%3DvoxyhHdR&q=75"></div><p align="center"><em>狮城有约 | 善心不分远近 73岁林义发为泰北孩子跑200多公里</em></p>
 
 標籤：日本、Japan、脱轨
 
@@ -56,7 +72,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-23t012336z_1_lynxmpembm02i_rtroptp_4_australia-cyber.jpg%3Fitok%3DmeitQiH-&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/2026-12-23t012336z_1_lynxmpembm02i_rtroptp_4_australia-cyber.jpg?w=800&ssl=1&quality=75"></div>
 
 2026年12月22日，澳大利亚总理阿尔巴尼斯（左）在悉尼出席国家内阁会议后召开记者会，国家网络安全协调员麦吉尼斯中将和澳大利亚信号局局长布拉德肖陪同出席。（图：路透社）
 
@@ -88,7 +104,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t234317z_1_lynxmpembl1tq_rtroptp_4_usa-trump.jpg%3Fitok%3DylpQIPd0&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/2026-12-22t234317z_1_lynxmpembl1tq_rtroptp_4_usa-trump.jpg?w=800&ssl=1&quality=75"></div>
 
 2026年12月22日，美国总统特朗普与以色列总理艾森科特在佛罗里达州海湖庄园会面时握手。（图：路透社）
 
@@ -103,30 +119,6 @@
 另外，特朗普认为，由以色列前总理内坦亚胡号召的反新政府示威将逐渐平息。
 
 艾森科特则盛赞特朗普是以色列“最好的朋友”，并感谢特朗普为以色列国家安全与繁荣作出的贡献。
-
-多数公众认为新柔地铁票价偏高 专家：定价在预料之中
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F09%2Fwhatsapp_image_2026-11-09_at_10.22.04_pm.jpeg%3Fitok%3DVSU2gie_&q=75"></div>
-
-特朗普首次会晤以色列新总理艾森科特 军事援助成焦点
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t221916z_1_lynxmpembl1pt_rtroptp_4_usa-trump.jpg%3Fitok%3Db0sLvvI0&q=75"></div>
-
-涉49次使用注销车辆 63岁男子昨天认罪
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F02%2F10%2Fistock-1063104680.jpg%3Fitok%3DI3hWdhBy&q=75"></div>
-
-前线追踪 | 小印度四周常见被弃置手推车 居民：早已习以为常
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F8w_Trolley.jpg%3Fitok%3DCg5KeUeb&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_212146.png%3Fitok%3DcCKcjkEt&q=75"></div><p align="center"><em>马国网媒：国家元首拒见国阵主席阿末扎希</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Falbert-stoynov-xmfajdvsziu-unsplash.jpg%3Fitok%3DVqbYlHaw&q=75"></div><p align="center"><em>当百货公司难以吸引顾客 该何去何从？</em></p>
-
-狮城有约 | 善心不分远近 73岁林义发为泰北孩子跑200多公里
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797946220-image.jpg%3Fitok%3DvoxyhHdR&q=75"></div>
 
 標籤：特朗普、Donald Trump、美国、United States、Israel、以色列、艾森科特
 
@@ -157,30 +149,6 @@
 贴文附上的照片也显示，新巴士车尾配有电子显示屏。除了显示巴士路线号码，电子显示屏也可显示巴士倒退、轮椅斜坡板使用中等提示。
 
 新捷运表示，这将让其他道路使用者更清楚地了解巴士的动向，有助于提高道路安全。
-
-多数公众认为新柔地铁票价偏高 专家：定价在预料之中
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F09%2Fwhatsapp_image_2026-11-09_at_10.22.04_pm.jpeg%3Fitok%3DVSU2gie_&q=75"></div>
-
-特朗普首次会晤以色列新总理艾森科特 军事援助成焦点
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t221916z_1_lynxmpembl1pt_rtroptp_4_usa-trump.jpg%3Fitok%3Db0sLvvI0&q=75"></div>
-
-涉49次使用注销车辆 63岁男子昨天认罪
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F02%2F10%2Fistock-1063104680.jpg%3Fitok%3DI3hWdhBy&q=75"></div>
-
-前线追踪 | 小印度四周常见被弃置手推车 居民：早已习以为常
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F8w_Trolley.jpg%3Fitok%3DCg5KeUeb&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_212146.png%3Fitok%3DcCKcjkEt&q=75"></div><p align="center"><em>马国网媒：国家元首拒见国阵主席阿末扎希</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Falbert-stoynov-xmfajdvsziu-unsplash.jpg%3Fitok%3DVqbYlHaw&q=75"></div><p align="center"><em>当百货公司难以吸引顾客 该何去何从？</em></p>
-
-狮城有约 | 善心不分远近 73岁林义发为泰北孩子跑200多公里
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797946220-image.jpg%3Fitok%3DvoxyhHdR&q=75"></div>
 
 標籤：公共巴士、电动巴士、新捷运、SBS
 
@@ -380,77 +348,7 @@
 
 预计，艾森科特将敦促特朗普维持美国每年向以色列提供的38亿美元军事援助，直到2028年。特朗普今年11月曾宣布，他和以色列前总理内坦亚胡已同意在今年结束这项援助。
 
-多数公众认为新柔地铁票价偏高 专家：定价在预料之中
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F09%2Fwhatsapp_image_2026-11-09_at_10.22.04_pm.jpeg%3Fitok%3DVSU2gie_&q=75"></div>
-
-特朗普首次会晤以色列新总理艾森科特 军事援助成焦点
-
-涉49次使用注销车辆 63岁男子昨天认罪
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F02%2F10%2Fistock-1063104680.jpg%3Fitok%3DI3hWdhBy&q=75"></div>
-
-前线追踪 | 小印度四周常见被弃置手推车 居民：早已习以为常
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F8w_Trolley.jpg%3Fitok%3DCg5KeUeb&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_212146.png%3Fitok%3DcCKcjkEt&q=75"></div><p align="center"><em>马国网媒：国家元首拒见国阵主席阿末扎希</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Falbert-stoynov-xmfajdvsziu-unsplash.jpg%3Fitok%3DVqbYlHaw&q=75"></div><p align="center"><em>当百货公司难以吸引顾客 该何去何从？</em></p>
-
-狮城有约 | 善心不分远近 73岁林义发为泰北孩子跑200多公里
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797946220-image.jpg%3Fitok%3DvoxyhHdR&q=75"></div>
-
 標籤：特朗普、Donald Trump、美国、United States、Israel、以色列、艾森科特
-
-
----
-### 英伟达成立临时运营团队 应对黄仁勋无法履职情况
-
-*2026-12-23 07:23｜8world*
-
-摘要：英伟达设立临时首席运营团队，准备在首席执行官黄仁勋突然无法领导时接手运营。
-
-黄仁勋已向管理层和董事会提交书面接班计划，并希望卸任前一年通知公司以物色接班人。
-
-英伟达也改革合规制度，包括聘请前美国情报官员及改以出租部分AI晶片；新合规主管汇报安排引发监管担忧。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t150538z_1_lynxmpembl17w_rtroptp_4_nvidia-huang-ai.jpg%3Fitok%3D4iMly4oP&q=75"></div>
-
-2026年7月28日，英伟达首席执行官黄仁勋在美国华盛顿国会山与议员会面期间，前往民主党参议员亚当·希夫的办公室。（图：路透社）
-
-晶片巨头英伟达设立临时首席运营团队（interim chief operating team），以便在公司首席执行官黄仁勋突然无法继续领导公司时接手工作。
-
-黄仁勋在一档播客节目中表示，他和董事会成立的临时首席运营团队由公司首席财务官，以及负责晶片和系统销售及供应链的高层主管组成，确保公司即使在他缺席的情况下，也能如常交出季度业绩。
-
-黄仁勋也说，他最近已向管理团队和董事会提交一份书面接班计划，并会持续完善。
-
-他说，这项计划旨在让公司高层拥有充足的内部人才储备，同时保留考虑外部人选的空间。理想情况下，他希望能在卸任前一年通知公司，让董事会有足够时间物色接班人。
-
-黄仁勋也详细介绍了获董事会支持的合规制度改革，包括聘请具有美国情报机构工作经验的前官员担任内部人员，以及将部分人工智能晶片改为出租而非出售，以遏制晶片绕过出口管制流入受限制市场。
-
-不过，公司计划让新任合规主管同时向黄仁勋及董事会汇报，引发了外界对监管问题的担忧。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F09%2Fwhatsapp_image_2026-11-09_at_10.22.04_pm.jpeg%3Fitok%3DVSU2gie_&q=75"></div><p align="center"><em>多数公众认为新柔地铁票价偏高 专家：定价在预料之中</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t221916z_1_lynxmpembl1pt_rtroptp_4_usa-trump.jpg%3Fitok%3Db0sLvvI0&q=75"></div><p align="center"><em>特朗普首次会晤以色列新总理艾森科特 军事援助成焦点</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F02%2F10%2Fistock-1063104680.jpg%3Fitok%3DI3hWdhBy&q=75"></div><p align="center"><em>涉49次使用注销车辆 63岁男子昨天认罪</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F8w_Trolley.jpg%3Fitok%3DCg5KeUeb&q=75"></div><p align="center"><em>前线追踪 | 小印度四周常见被弃置手推车 居民：早已习以为常</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_212146.png%3Fitok%3DcCKcjkEt&q=75"></div><p align="center"><em>马国网媒：国家元首拒见国阵主席阿末扎希</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Falbert-stoynov-xmfajdvsziu-unsplash.jpg%3Fitok%3DVqbYlHaw&q=75"></div><p align="center"><em>当百货公司难以吸引顾客 该何去何从？</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797946220-image.jpg%3Fitok%3DvoxyhHdR&q=75"></div><p align="center"><em>狮城有约 | 善心不分远近 73岁林义发为泰北孩子跑200多公里</em></p>
-
-標籤：黄仁勋、Jensen Huang、英伟达、NVIDIA
 
 
 ---
@@ -585,30 +483,6 @@
 警方和民防部队答复《8视界新闻网》询问时表示，今天（22日）中午约12点20分接到通报，指杨厝港路发生一起涉及水泥车的交通事故。
 
 警方说，水泥车相信是自行打滑侧翻。一名42岁的水泥车司机受轻伤但拒绝送院。他目前正在协助调查。
-
-多数公众认为新柔地铁票价偏高 专家：定价在预料之中
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F09%2Fwhatsapp_image_2026-11-09_at_10.22.04_pm.jpeg%3Fitok%3DVSU2gie_&q=75"></div>
-
-特朗普首次会晤以色列新总理艾森科特 军事援助成焦点
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t221916z_1_lynxmpembl1pt_rtroptp_4_usa-trump.jpg%3Fitok%3Db0sLvvI0&q=75"></div>
-
-涉49次使用注销车辆 63岁男子昨天认罪
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F02%2F10%2Fistock-1063104680.jpg%3Fitok%3DI3hWdhBy&q=75"></div>
-
-前线追踪 | 小印度四周常见被弃置手推车 居民：早已习以为常
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F8w_Trolley.jpg%3Fitok%3DCg5KeUeb&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_212146.png%3Fitok%3DcCKcjkEt&q=75"></div><p align="center"><em>马国网媒：国家元首拒见国阵主席阿末扎希</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Falbert-stoynov-xmfajdvsziu-unsplash.jpg%3Fitok%3DVqbYlHaw&q=75"></div><p align="center"><em>当百货公司难以吸引顾客 该何去何从？</em></p>
-
-狮城有约 | 善心不分远近 73岁林义发为泰北孩子跑200多公里
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797946220-image.jpg%3Fitok%3DvoxyhHdR&q=75"></div>
 
 標籤：杨厝港、yio chu kang、交通事故、road accident
 
@@ -1310,20 +1184,6 @@ BN Withdraws Support For Unity Government
 
 在潘永强看来，国阵退出为安华打开了一扇 “ 机会之窗 ” ，让他有机会加速兑现尚未落实的改革承诺。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F09%2Fwhatsapp_image_2026-11-09_at_10.22.04_pm.jpeg%3Fitok%3DVSU2gie_&q=75"></div><p align="center"><em>多数公众认为新柔地铁票价偏高 专家：定价在预料之中</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t221916z_1_lynxmpembl1pt_rtroptp_4_usa-trump.jpg%3Fitok%3Db0sLvvI0&q=75"></div><p align="center"><em>特朗普首次会晤以色列新总理艾森科特 军事援助成焦点</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F02%2F10%2Fistock-1063104680.jpg%3Fitok%3DI3hWdhBy&q=75"></div><p align="center"><em>涉49次使用注销车辆 63岁男子昨天认罪</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F8w_Trolley.jpg%3Fitok%3DCg5KeUeb&q=75"></div><p align="center"><em>前线追踪 | 小印度四周常见被弃置手推车 居民：早已习以为常</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_212146.png%3Fitok%3DcCKcjkEt&q=75"></div><p align="center"><em>马国网媒：国家元首拒见国阵主席阿末扎希</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Falbert-stoynov-xmfajdvsziu-unsplash.jpg%3Fitok%3DVqbYlHaw&q=75"></div><p align="center"><em>当百货公司难以吸引顾客 该何去何从？</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797946220-image.jpg%3Fitok%3DvoxyhHdR&q=75"></div><p align="center"><em>狮城有约 | 善心不分远近 73岁林义发为泰北孩子跑200多公里</em></p>
-
 標籤：马国国阵退出团结政府、巫统、UMNO、国阵、Barisan Nasional、安华、Anwar Ibrahim、卡立诺丁、Khaled Nordin
 
 
@@ -1360,35 +1220,37 @@ BN Withdraws Support For Unity Government
 
 
 ---
-### 好莱坞传奇影星克林伊士伍逝世 享年96岁
+### 英伟达成立临时运营团队 应对黄仁勋无法履职情况
 
-*2026-12-23 10:38｜8world*
+*2026-12-23 07:23｜8world*
 
-美国老牌巨星兼导演克林伊士伍 （Clint Eastwood）逝世，享年96岁。《纽约时报》引述家族发言人的话说，克林伊士伍在美国时间星期二逝世。克林伊士伍在1961年凭借电影《肮脏的哈里》（Dirty Harry）爆红，在演艺圈以饰演言辞强硬、作风硬朗的牛仔和警察角色闻名。他为人寡言，一生参与制作超过100部电影作品，其中多包括让他在1993年夺得奥斯卡最佳导演和最佳影片奖的《不可饶恕》（Unforgiven）。他在2005年凭《百万美元宝贝》（Million Dollar Baby）二度摘下奥斯卡最佳导演和最佳影片奖。
+摘要：英伟达设立临时首席运营团队，准备在首席执行官黄仁勋突然无法领导时接手运营。
 
-摘要：美国演员兼导演克林伊士伍逝世，享年96岁。
+黄仁勋已向管理层和董事会提交书面接班计划，并希望卸任前一年通知公司以物色接班人。
 
-他以硬汉牛仔和警察角色闻名，凭《肮脏的哈里》爆红。
-
-他一生参与逾100部电影，曾两度获奥斯卡最佳导演和最佳影片奖。
+英伟达也改革合规制度，包括聘请前美国情报官员及改以出租部分AI晶片；新合规主管汇报安排引发监管担忧。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-23t014733z_1_lynxmpembm03o_rtroptp_4_golf.jpg%3Fitok%3DjFgfKnbI&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t150538z_1_lynxmpembl17w_rtroptp_4_nvidia-huang-ai.jpg%3Fitok%3D4iMly4oP&q=75"></div>
 
-2022年2月6日，美国老牌巨星兼导演克林伊士伍在加利福尼亚州圆石滩举行的AT&T职业业余配对高尔夫球赛最后一轮比赛后，出席颁奖仪式前的活动。（图：今日美国体育）
+2026年7月28日，英伟达首席执行官黄仁勋在美国华盛顿国会山与议员会面期间，前往民主党参议员亚当·希夫的办公室。（图：路透社）
 
-美国老牌巨星兼导演克林伊士伍 （Clint Eastwood）逝世，享年96岁。
+晶片巨头英伟达设立临时首席运营团队（interim chief operating team），以便在公司首席执行官黄仁勋突然无法继续领导公司时接手工作。
 
-《纽约时报》引述家族发言人的话说，克林伊士伍在美国时间星期二逝世。
+黄仁勋在一档播客节目中表示，他和董事会成立的临时首席运营团队由公司首席财务官，以及负责晶片和系统销售及供应链的高层主管组成，确保公司即使在他缺席的情况下，也能如常交出季度业绩。
 
-克林伊士伍在1961年凭借电影《肮脏的哈里》（Dirty Harry）爆红，在演艺圈以饰演言辞强硬、作风硬朗的牛仔和警察角色闻名。
+黄仁勋也说，他最近已向管理团队和董事会提交一份书面接班计划，并会持续完善。
 
-他为人寡言，一生参与制作超过100部电影作品，其中多包括让他在1993年夺得奥斯卡最佳导演和最佳影片奖的《不可饶恕》（Unforgiven）。他在2005年凭《百万美元宝贝》（Million Dollar Baby）二度摘下奥斯卡最佳导演和最佳影片奖。
+他说，这项计划旨在让公司高层拥有充足的内部人才储备，同时保留考虑外部人选的空间。理想情况下，他希望能在卸任前一年通知公司，让董事会有足够时间物色接班人。
 
-標籤：Clint Eastwood、克林伊士伍
+黄仁勋也详细介绍了获董事会支持的合规制度改革，包括聘请具有美国情报机构工作经验的前官员担任内部人员，以及将部分人工智能晶片改为出租而非出售，以遏制晶片绕过出口管制流入受限制市场。
+
+不过，公司计划让新任合规主管同时向黄仁勋及董事会汇报，引发了外界对监管问题的担忧。
+
+標籤：黄仁勋、Jensen Huang、英伟达、NVIDIA
 
 
 ---
@@ -1408,7 +1270,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F01%2F06%2F000_36lr2jv.jpg%3Fitok%3DbpPMsIY4&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/01/06/000_36lr2jv.jpg?w=800&ssl=1&quality=75"></div>
 
 乌克兰总统泽连斯基、美国候任总统特朗普。（图：法新社）
 
@@ -1440,7 +1302,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F06%2Fscreenshot_2026-11-06_093725.png%3Fitok%3Dt6ezqDZd&q=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/06/screenshot_2026-11-06_093725.png?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
 法国负责发放官方记者证的机构遭到网络攻击，全国3万5000名注册记者的个人资料被盗。
 
@@ -1468,7 +1330,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F12%2F27%2Fistock-1200606858_0.jpg%3Fitok%3Dsx0cR45a&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/12/27/istock-1200606858_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 美国科技巨头苹果公司发现一个安全漏洞，可能已被用来针对特定用户，发动高度复杂的网络攻击。
 
@@ -1477,30 +1339,6 @@ BN Withdraws Support For Unity Government
 苹果公司没有立即回应路透社有关攻击者和攻击目标身份的询问。
 
 近几个月来接连发生的黑客攻击事件，加上先进的人工智能模型能够识别软件漏洞，引发外界对隐私和网络安全的担忧。
-
-多数公众认为新柔地铁票价偏高 专家：定价在预料之中
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F09%2Fwhatsapp_image_2026-11-09_at_10.22.04_pm.jpeg%3Fitok%3DVSU2gie_&q=75"></div>
-
-特朗普首次会晤以色列新总理艾森科特 军事援助成焦点
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t221916z_1_lynxmpembl1pt_rtroptp_4_usa-trump.jpg%3Fitok%3Db0sLvvI0&q=75"></div>
-
-涉49次使用注销车辆 63岁男子昨天认罪
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F02%2F10%2Fistock-1063104680.jpg%3Fitok%3DI3hWdhBy&q=75"></div>
-
-前线追踪 | 小印度四周常见被弃置手推车 居民：早已习以为常
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F8w_Trolley.jpg%3Fitok%3DCg5KeUeb&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_212146.png%3Fitok%3DcCKcjkEt&q=75"></div><p align="center"><em>马国网媒：国家元首拒见国阵主席阿末扎希</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Falbert-stoynov-xmfajdvsziu-unsplash.jpg%3Fitok%3DVqbYlHaw&q=75"></div><p align="center"><em>当百货公司难以吸引顾客 该何去何从？</em></p>
-
-狮城有约 | 善心不分远近 73岁林义发为泰北孩子跑200多公里
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F1797946220-image.jpg%3Fitok%3DvoxyhHdR&q=75"></div>
 
 標籤：苹果iPhone、美国苹果公司、Apple、cyberattack、cybersecurity、安全漏洞
 
@@ -1888,84 +1726,6 @@ BN Withdraws Support For Unity Government
 
 
 ---
-### 遭“美人计”和“间谍”标签化 华裔女性面临种族与性别双重偏见
-
-*2026-12-20 12:55｜8world*
-
-摘要：黄仁勋婚外情风波引发“美人计”“中国间谍”调侃，受访华裔女性担心加深种族与性别偏见。
-
-多名华裔女性称，类似标签早已存在，并可能影响职场发展、工作稳定和就业机会。
-
-学者指出，中美地缘政治竞争与流行文化刻板形象，进一步强化外界对华裔女性的怀疑和性化想象。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fcanva%2520%2865%29.png%3Fitok%3D_1KP06MM&q=75"></div>
-
-Hu Niandong（左）、Stephanie Sam（中）和Heather Li（右）。（图：亚洲新闻台CNA）
-
-美国晶片巨头英伟达（Nvidia）总裁黄仁勋的婚外情风波，引发网民对“美人计”和“中国间谍”的调侃。受访华裔女性担心，这类看似无伤大雅的玩笑，可能进一步加深种族及性别偏见，影响她们的职场发展及日常生活。
-
-六名华裔女性接受新传媒亚洲新闻台CNA采访时，分享了被贴上类似标签的经历，指出这类偏见早在黄仁勋婚外情风波之前就已存在。受访学者则表示，日益激烈的地缘政治竞争，进一步加深了外界对华裔女性由来已久的刻板印象。
-
-在奥地利出生及长大、目前在上海担任零售业务发展经理的29岁华裔女子Hu Niandong，曾被同事告诫，不要试图利用个人魅力拉拢管理层。这番话令她十分震惊。
-
-“难道我不应该友善、亲切地对待他人，真诚地微笑吗？难道现在连真诚的善意，也会被视为一种诱惑？”
-
-她的一名法国好友也曾开玩笑说，由于她擅长与人打交道、会说多种语言，又能很好地融入欧洲社会，因此很适合当一名中国间谍。
-
-她起初一笑置之，但随着越来越多人开类似的玩笑，她开始感到不安。
-
-“万一那些不认识我的人真的这么认为呢？这又会带来什么后果？”
-
-来自北京、从事公共关系及业务发展咨询工作的32岁女子Heather Li也曾被人调侃，说她回北京后就会向“总部”汇报情况。
-
-目前在上海从事写作及传播策略工作的Stephanie Sam，在黄仁勋婚外情风波曝光后，突然收到一名超过十年未见的大学旧识发来的信息，叫她别再扮演中国“美人计”的角色。
-
-她担心，随着这类玩笑日益常态化，华裔女性乃至整个华裔群体，都可能受到更多猜疑，被视为潜在的间谍。
-
-“这会带来实际的后果，可能影响你的工作稳定性和就业机会。我认为，这才是危险之处。”
-
-来自中国江苏、目前在英国担任数学教师的Gina Huang，也曾被同事调侃是被派来调查英国教育制度的中国间谍。
-
-她当时一笑置之，但她认识的另一名女性却直言：“这一点也不好笑，这是种族歧视。”
-
-她坦言：“有时候，我们很担心自己会成为那个开不起玩笑的人。”
-
-Hu Niandong认为，被称为间谍和被贴上“美人计”的标签，是两回事。
-
-“这再次将亚洲女性性化，仿佛我们唯一能做的，就是利用自己的外貌和魅力。”
-
-她指出，这样的标签也贬低了女性付出的努力、取得的学历及个人价值。如今，她与男性同事及商业伙伴相处时也变得格外谨慎。
-
-一名来自广东、曾到英国爱丁堡攻读硕士学位的32岁女子Liao透露，她曾通过LinkedIn向一家英国公司的男员工询问就业机会，对方却以她长得太可爱、不适合在该公司工作之类的话回应。
-
-出于隐私考虑，仅愿公开姓氏的她说：“我只是希望得到平等的对待。”
-
-另一名来自浙江的33岁女子Chen则曾在美国留学期间与一名同学交往。交往期间，对方不时对她的身份表示怀疑，有时还开玩笑暗示她可能是间谍，令她深感受伤。
-
-台湾政治大学传播学院特聘教授陈忆宁指出，西方影视作品及流行文化长期以来往往将亚洲女性塑造成两种截然不同的形象：要么温顺服从、甘于牺牲，要么工于心计、谋求利益及权力。
-
-英国伦敦国王学院讲师姚嫣然指出，这两种形象看似截然不同，却同样将亚洲女性性化。
-
-她指出，过去十年来，从贸易战到晶片领域的竞争，中美之间的角力进一步加深了这些由来已久的刻板印象，使一些人更倾向于将华裔女性视为可能替中国政府效力的人。
-
-陈忆宁也指出，不少华裔人士为了顾及对方的颜面，即使内心感到不舒服，也会选择一笑置之。
-
-“这些玩笑看似无害，但长远而言却会造成伤害。这其实是在默默接受别人的贬低。”
-
-Hu Niandong也指出，这类玩笑不仅影响她的归属感，也让她觉得自己的身份及忠诚度受到质疑。
-
-她说，日后若再遇到类似的玩笑，她会反问对方：“你会向一名白人提出这样的问题吗？你会这样问一名男性吗？”
-
-她补充说：“我认为我们需要反驳，但不一定要采取激烈的方式。”
-
-標籤：华裔、美人计、Chinese、间谍、stereotype、华裔女性
-
-
----
 ### 美股结束四连涨 华尔街三大股指全面下滑
 
 *2026-12-23 06:44｜8world*
@@ -1989,3 +1749,25 @@ Hu Niandong也指出，这类玩笑不仅影响她的归属感，也让她觉得
 交易员说，美国众议院通过晶片出口管制法案，令市场重燃对人工智能相关贸易的担忧，导致半导体类股承压，导致股市下滑。
 
 標籤：华尔街股市、道琼斯工商指数、标准与普尔500指数、纳斯达克指数、美国
+
+
+---
+### 美股连续四个交易日上涨 大型科技股领涨
+
+*2026-12-22 06:47｜8world*
+
+摘要：美国华尔街股市连续4个交易日上涨。
+
+道指涨225点，报4万9800点；标普500指数涨48点，纳指涨129点。
+
+Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F06%2F14%2F063_1401745675.jpg%3Fitok%3DTqxIYBje&q=75"></div><p align="center"><em>示意图。（图：法新社）</em></p>
+
+美国华尔街股市连续四个交易日上涨。道琼斯工商指数涨225点，报4万9800点；标准与普尔500指数起48点，报7349点；反映科技股走势的纳斯达克指数升高129点，报2万5017点。交易员说，股市在Alphabet、微软等高市值股的领涨下走高。不过，半导体类股的疲弱表现，抵消了部分涨幅。市场预期，经过两个月的剧烈波动后，人工智能类股会在年底回弹。
+
+標籤：华尔街股市、道琼斯工商指数、标准与普尔500指数、纳斯达克指数

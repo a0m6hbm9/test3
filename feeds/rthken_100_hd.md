@@ -1,3 +1,45 @@
+### Yemen's Houthis say at least 19 killed in Saudi strike
+
+*2026-12-23 11:11*
+
+Yemen's Houthi rebels said on Tuesday that a strike killed at least 19 people and wounded dozens at an impoverished...
+
+added by RTHK
+
+Yemen's Houthis say at least 19 killed in Saudi strike
+
+2026-12-23 HKT 11:11
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882514_1_20261223024515.jpg?w=1200&ssl=1&quality=75"></div>
+
+Young Yemenis wait outside a hospital where some of the dead and wounded were taken. Photo: Reuters
+
+Yemen's Houthi rebels said on Tuesday that a strike killed at least 19 people and wounded dozens at an impoverished minority group's encampment outside Sanaa, blaming Saudi Arabia for the attack and announcing three retaliatory strikes on the kingdom. The Houthis and Riyadh, which supports Yemen's internationally recognised government, have been exchanging near-daily strikes since a four-year truce in Yemen's civil war collapsed in July. "The strike resulted in the deaths of 19 civilians, including 12 children, three women, and an elderly woman," Houthi health ministry spokesman Anees Alasbahi said, adding that 35 people were wounded. Members of the minority group of black Yemenis known as "Muhamasheen" – literally the "Marginalised" – live in dismal conditions in densely populated slums. The site of the alleged attack is a shanty town in the desert where the community lives in makeshift houses of tin, mud and concrete, some of them crumbling and with broken roofs. The Houthis' Almasirah television said dead and injured people were pouring into hospitals in the capital. In response Houthi military spokesperson Yahya Sarea said the group had carried out "three targeted military operations" inside Saudi Arabia. The first "targeted the Uthmaniyah gas facility" in Saudi Arabia's Eastern Province, he said, adding that "the strike was precise and direct... causing a major fire." The second "targeted the Aramco company in Riyadh," while the third "targeted the port of Jizan. The strike... caused significant damage to port facilities," he added. The broadcaster also shared footage of what appeared to be lifeless bodies, many of them children, covered in blood inside a hospital room. It also showed bodies wrapped in blankets and white sheets transported in the back of a truck. The Muhamasheen are among the poorest people in one of the world's most impoverished countries, which has been blighted by more than a decade of war. Black Yemenis have long struggled to survive, confined as they are to low-paying jobs like street sweeping or collecting garbage. Almasirah also reported that another strike in Sanaa killed one person. A journalist shared footage from the city of a building with a blackened impact hole. Since the truce fell apart in July, the Houthis have seized Yemen's entire Red Sea coast and encircled the city of Taiz, causing a humanitarian crisis. They have also launched near-daily strikes on Saudi Arabia, targeting tankers, energy facilities, airports and even Riyadh's landmark skyscrapers. In response, the Saudi-led coalition has launched air strikes on areas under Houthi control with the group reporting near-daily deadly attacks. The Houthis took control of Sanaa in 2014 and captured swathes of the country, prompting a Saudi-led coalition to intervene in 2015 in support of the internationally recognised government. (AFP)
+
+Edited by Tony Sabine
+
+
+---
+### Hang Seng shrugs off Wall Street tech slump
+
+*2026-12-23 11:08*
+
+added by RTHK
+
+Hang Seng shrugs off Wall Street tech slump
+
+2026-12-23 HKT 11:08
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882562_1_20261223110839.jpg?w=1200&ssl=1&quality=75"></div>
+
+The HSI opened almost one percent higher despite overnight losses on Wall Street. File photo: RTHK
+
+Local shares opened higher despite American lawmakers approving tighter restrictions on chip exports to China, a move which saw tech stocks take a beating on Wall Street overnight as investors fret about new trade tensions between Washington and Beijing. The Hang Seng Index gained 192 points, or 0.86 percent, to open at 22,422 on Wednesday. On the mainland, however, stocks opened lower, with the benchmark Shanghai Composite Index down 0.29 percent while the Shenzhen Component Index opened 0.12 percent lower. In Japan, equities fell for a second straight session in morning trade on Wednesday as an overnight rout in US semiconductor stocks weighed on the domestic sector. The benchmark Nikkei 225 fell 0.89 percent to 60,472. The broader Topix slipped 0.57 percent to 3,899. Although far off its record close of 72,366 reached in June, the Nikkei gauge is still on course for a 20 percent surge in 2026, driven largely by tech shares. (Agencies)
+
+Edited by Tony Sabine
+
+
+---
 ### Hollywood icon Clint Eastwood dies at 96
 
 *2026-12-23 10:33*
@@ -8,7 +50,7 @@ Hollywood icon Clint Eastwood dies at 96
 
 2026-12-23 HKT 10:33
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882555_2_20261223103152.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882555_2_20261223103152.jpg?w=1200&ssl=1&quality=75"></div>
 
 Clint Eastwood, whose career spanned more than 70 years, died at his ranch in Carmel, California. File photo: Reuters
 
@@ -28,7 +70,7 @@ Trump ponders veto on bill to curb chip exports
 
 2026-12-23 HKT 10:02
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882551_1_20261223094333.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882551_1_20261223094333.jpg?w=1200&ssl=1&quality=75"></div>
 
 China and the European Union both hit out at the proposed US curbs on chip exports. File photo: Reuters
 
@@ -48,7 +90,7 @@ No new Iran plan, Trump says after meeting Eisenkot
 
 2026-12-23 HKT 08:15
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882540_1_20261223081545.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882540_1_20261223081545.jpg?w=1200&ssl=1&quality=75"></div>
 
 Donald Trump met with Gadi Eisenkot for the first time at his Mar-a-Lago resort. Photo: Reuters
 
@@ -68,7 +110,7 @@ US airports brace for major holiday storm
 
 2026-12-23 HKT 07:52
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882517_3_20261223075616.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882517_3_20261223075616.jpg?w=1200&ssl=1&quality=75"></div>
 
 US weather forecasters are predicting major storms across large parts of the country for the second time in a month. Photo: AFP
 
@@ -88,7 +130,7 @@ Spanish Supreme Court confirms conviction of Rubiales
 
 2026-12-23 HKT 07:48
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882530_1_20261223071558.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882530_1_20261223071558.jpg?w=1200&ssl=1&quality=75"></div>
 
 Rubiales stepped down from his position after global outcry and was fined 10,800 euros in the initial court case. File photo: Reuters
 
@@ -108,7 +150,7 @@ NBA approves Las Vegas expansion franchise
 
 2026-12-23 HKT 07:45
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882529_1_20261223070942.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882529_1_20261223070942.jpg?w=1200&ssl=1&quality=75"></div>
 
 NBA commissioner Adam Silver praised the Lauries' ties to Las Vegas and their commitment to building a basketball-specific arena. File photo: Reuters
 
@@ -128,7 +170,7 @@ Trump says Red Cross HQ to be sold to his foundation
 
 2026-12-23 HKT 07:43
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882535_1_20261223074344.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882535_1_20261223074344.jpg?w=1200&ssl=1&quality=75"></div>
 
 Democrats have vowed to probe the proposed sale, calling it "blatant corrupt self-dealing". Photo: Reuters
 
@@ -148,7 +190,7 @@ At least 23 dead in Peru mudslide linked to El Nino
 
 2026-12-23 HKT 07:34
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882533_1_20261223073431.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882533_1_20261223073431.jpg?w=1200&ssl=1&quality=75"></div>
 
 A police officer inspects an interprovincial bus swept away by a mudslide in San Gaban, Peru. Photo: handout via AFP
 
@@ -170,7 +212,7 @@ Japan could become target over military buildup: DPRK
 
 2026-12-23 HKT 07:22
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882532_1_20261223072222.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882532_1_20261223072222.jpg?w=1200&ssl=1&quality=75"></div>
 
 The DPRK warned that Japan could become a target if it persists in escalating military tensions in the region. File photo: KCNA via AFP
 
@@ -190,7 +232,7 @@ SpaceX's Starship lands in first 'double-catch'
 
 2026-12-23 HKT 07:09
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882520_1_20261223045806.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882520_1_20261223045806.jpg?w=1200&ssl=1&quality=75"></div>
 
 The enormous Starship rocket's upper stage descends towards the launch tower. Photo: AFP
 
@@ -1937,45 +1979,5 @@ Anthropic moves to rein in AI advances
 Anthropic is limiting Claude's AI research capabilities to tackle the spread of 'compute multipliers'. File photo: Reuters
 
 Anthropic is expanding safeguards on the use of Claude for AI research and will block pretraining research in its next Opus model for large language models, a move aimed at preventing rapid, hard-to-control advances in AI. Under the new policy announced on Friday, Claude will refuse requests related to pretraining, the first stage of building large language models. The blocked areas include training data, tokenisers, model architectures, optimisers and scaling at all model sizes. Anthropic said it will also change how it trains its publicly released models so that they improve more slowly at this kind of work. The company aims to keep new models from moving far beyond the capabilities of Claude Opus 5.5 in this area. Anthropic is limiting Claude's AI research capabilities to tackle the issue of "compute multipliers", which are algorithmic improvements that let developers train a model with less computing power. It believes that chips are produced in a small number of specialised factories and it is relatively easy to control their dissemination, but compute multipliers are ideas that can spread through published papers, leaked material, shared code, or by researchers changing jobs. They cannot be recalled once they are public. The company also warned that AI is getting better at finding these shortcuts, so work that once took experts more than a year could soon take a model only a few hours. Anthropic said it would not block all AI research and claimed that coding and machine-learning work on models other than LLMs, including financial models, recommendation systems, or fraud prevention tools are not targeted. Anthropic has also delayed its next major pretraining run by at least six weeks and is testing a 14-day wait before using any new advanced model to help build its successors, a step aimed at recursive self-improvement. (Reuters)
-
-Edited by Edmond Fong
-
-
----
-### Gradual resumption of eClass services days after hack
-
-*2026-12-19 16:33*
-
-added by RTHK
-
-Gradual resumption of eClass services days after hack
-
-2026-12-19 HKT 16:33
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882131_1_20261219104158.jpg&q=75"></div>
-
-eClass says it has filed a report with the police. Image courtesy of eClass website
-
-Online school platform eClass said services had gradually resumed since 9am on Friday in the wake of a cyberattack that exposed data from about 50 schools. The platform said restoration times will vary among schools as it is working with third-party specialists to conduct security checks and ensure systems are stable and safe before fully reopening them. The gradual resumption came days after eClass informed schools on Monday that its system had come under a malicious cyberattack and that it had suspended all services to protect school systems and data. The company added that it had filed a report with the police over the incident.
-
-Edited by Edmond Fong
-
-
----
-### Cost, war, AI curbs top plans for Dems in new Congress
-
-*2026-12-19 16:27*
-
-added by RTHK
-
-Cost, war, AI curbs top plans for Dems in new Congress
-
-2026-12-19 HKT 16:27
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882126_1_20261219101729.jpg&q=75"></div>
-
-Chuck Schumer lays out the legislative priorities 16 days ahead of Democrats taking control of both the House of Representatives and Senate. Photo: Reuters
-
-Top US senator Chuck Schumer has vowed Democrats will work to cut costs for average Americans, curb the widely unpopular Iran war and put limits on AI, as he laid out the party's priorities for the new Congress. "In 16 days, folks, this Congress stops working for Donald Trump and starts working for the American people," he told a news conference alongside other Senate Democrats on Friday. "We'll open the Congress with simple, impactful bills that can pass both chambers quickly, to show Americans we can deliver and deliver fast," he said. "If it takes more than a sentence to explain what the bill does for a working family, it's not ready." Key goals include lowering costs, reining in corruption, restraining the war against Iran, working to demilitarise US Immigration and Customs Enforcement and putting guardrails on AI, which "must be our highest priority". Trump has staunchly defended the Iran war as necessary to keep Tehran from acquiring a nuclear bomb and has opposed restrictions on AI, setting up a showdown with Democrats over those and other issues. Democrats won sweeping majorities in both chambers of Congress in midterm elections last month in a stinging rebuke to Trump's Republican Party. Both Trump and Vice President JD Vance have blamed the election losses on the unpopularity of the war against Iran, which the United States and Israel launched in late February and which sharply increased prices in the US, especially of fuel. (AFP)
 
 Edited by Edmond Fong

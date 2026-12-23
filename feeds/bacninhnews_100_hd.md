@@ -140,7 +140,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F22%2Fpho-chu-tich-ubnd-thanh-pho-dao-thanh-truong-tiep-xa-giao-doan-cong-tac-quan-seo-han-quoc.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F22%2Fkt2.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/22/kt2.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：越南在2026年斯里兰卡国家美食节上推介越南文化、美食和产品
 
@@ -182,7 +182,7 @@
 
 (北宁报网）12月21日，越南评估报告股份公司（Vietnam Report）发布《二十年来越南大型企业版图重塑》报告。报告汇总分析了2007年至2026年越南500强企业（VNR500）排行榜20届数据。数据显示，500强企业总营收增长7.4倍，从1230万亿越盾增至10390万亿越盾，民营企业占比则从约20%升至64.6%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F22%2Fkt2.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/22/kt2.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月21日，越南评估报告股份公司（Vietnam Report）发布《二十年来越南大型企业版图重塑》报告。报告汇总分析了2007年至2026年越南500强企业（VNR500）排行榜20届数据。数据显示，500强企业总营收增长7.4倍，从1230万亿越盾增至10390万亿越盾，民营企业占比则从约20%升至64.6%。
 
@@ -874,7 +874,7 @@ APEC会展中心最引人注目的是面积超过1.1万平方米的大型宴会�
 
 <div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/21/tt.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fvh.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/21/vh.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：北宁3名学生获授劳动勋章
 
@@ -1118,7 +1118,7 @@ A330neo机队将扩大越捷从亚太到欧洲及更远市场的发展空间，�
 
 赛事组委会以本次赛事为契机增进越南与各国和地区相互了解、加深友好情谊、推动双边合作关系不断深入和可持续发展。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fvh.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/21/vh.jpg?w=1200&ssl=1&quality=75"></div>
 
 越捷14天接收14架新飞机，首架空客A330neo投入机队
 
@@ -2276,7 +2276,7 @@ Fivestar旅游贸易有限责任公司总经理梁维营认为，太原省2026�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fxh.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fkt1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/17/kt1.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：发挥侨胞作用、传播国家软实力
 
@@ -2338,7 +2338,7 @@ Taste Atlas评价说，尽管越南其他地区也能吃到烤肉米线，但河
 
 被联合国教科文组织列入世界遗产名录一年后，东胡民间画的影响力持续渗透到人们的日常生活中。值得注意的是，科技的支持，以及艺人、设计师和年轻一代的创造力，为这种独特的画派开辟了许多新的获取方式。过去，东胡画多以简单的形式悬挂在家中；而如今，其在设计、尺寸和展示形式上都更加丰富多样。。
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/vh1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fvh1.jpg&q=75"></div>
 
 装裱好、精心设计成收藏品或木版画的画作也成为具有不同审美价值的展示品。尤其值得一提的是，许多年轻人充分开发东胡画的特色形象和主题，创作出融合传统元素与现代设计风格的应用产品，满足了年轻一代的爱好和需求。
 
@@ -2352,7 +2352,7 @@ Taste Atlas评价说，尽管越南其他地区也能吃到烤肉米线，但河
 
 公共行政与治理学院讲师严春满博士强调年轻一代在遗产保护中的作用，认为遗产保护需要与遗产价值弘扬有机结合，为遗产得以持续传承、创造并适应生活提供便利条件。美术、设计、传媒、文化和旅游专业的学生可以参与研究、制作产品、制作宣传内容，并在现代媒体平台上讲述关于东胡画的新故事。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/kt1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fkt1.jpg&q=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/sk.jpg?w=1200&ssl=1&quality=75"></div>
 

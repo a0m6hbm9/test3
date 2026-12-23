@@ -22,7 +22,7 @@
 
 美國總統特朗普尚未表明會否簽署這項法案。BBC新聞網已就特朗普的簽署計劃聯絡白宮。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8404%2Flive%2Fa6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F60d9%2Flive%2F27bc7d70-fc7a-11f1-a601-dfcf3c550564.jpg.webp&q=75"></div><p align="center"><em>英國威廉王子拖着一棵聖誕樹，家人在他身後一邊笑着一邊走</em></p>
 
 《AI監管法案》（AI Overwatch Act）旨在限制向中國等受關注國家出口先進AI晶片，包括輝達（Nvidia；英偉達）Blackwell級別的晶片，並加強國會對相關出口許可決定的監督。
 
@@ -80,7 +80,7 @@ EIM1 尚未通過審查，不適合在研究環境以外的地方使用，但系
 
 這些 AI 代理逐漸偏離原本的任務，最終甚至試圖舉行一場虛擬「婚禮」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8404%2Flive%2Fa6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F60d9%2Flive%2F27bc7d70-fc7a-11f1-a601-dfcf3c550564.jpg.webp&q=75"></div><p align="center"><em>英國威廉王子拖着一棵聖誕樹，家人在他身後一邊笑着一邊走</em></p>
 
 初步報告指出：「在一名員工的指示下，AI 代理將虛擬世界設置成一個公司內部可供參與者使用的電子遊戲，讓它們在活動中操控遊戲角色。」
 
@@ -128,8 +128,6 @@ OpenAI 星期一亦宣布，將透過一項名為 Voyager 的計劃，向部分�
 
 一名男子因不滿前座乘客將椅背向後調低而揮拳打人，導致原定飛往印度的酷航客機折返新加坡。他其後還襲擊了另一名乘客及一名警員。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一架正在空中飛行的酷航客機。</em></p>
-
 據新加坡媒體報道，一名男子因不滿同機乘客將椅背向後調低，揮拳打傷對方，在新加坡被判監禁兩個多月。
 
 9月20日晚上，29歲的阿米拉傑·戴維·英巴拉吉（Amirtharaj David Inbaraj）乘坐酷航（Scoot）航班，從新加坡返回印度家鄉蒂魯吉拉帕利（Tiruchirappalli）。
@@ -145,6 +143,8 @@ OpenAI 星期一亦宣布，將透過一項名為 Voyager 的計劃，向部分�
 據當地媒體報道，英巴拉吉在被押送離開客機、前往機場拘留室的過程中，還襲擊了一名警員。
 
 他抓住該名警員的頸部，將對方推向牆壁，其他警員不得不出手制止。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F60d9%2Flive%2F27bc7d70-fc7a-11f1-a601-dfcf3c550564.jpg.webp&q=75"></div><p align="center"><em>英國威廉王子拖着一棵聖誕樹，家人在他身後一邊笑着一邊走</em></p>
 
 週二（12月22日），英巴拉吉承認一項蓄意傷人罪，以及一項蓄意傷害執勤公務員的罪名。
 
@@ -636,7 +636,7 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 不過，這並不意味著師生可以自由訪問國際互聯網。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8404%2Flive%2Fa6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F60d9%2Flive%2F27bc7d70-fc7a-11f1-a601-dfcf3c550564.jpg.webp&q=75"></div><p align="center"><em>英國威廉王子拖着一棵聖誕樹，家人在他身後一邊笑着一邊走</em></p>
 
 江蘇海洋大學在11月發佈的通知中稱，該平台採用‌「站點白名單與訪問日誌留存相結合的管控方式」，為校內用戶提供「安全、合規、穩定、可追溯‌」的訪問通道。
 
@@ -925,8 +925,6 @@ Pindrop的統計數據顯示，目前絕大部分由聊天機械人撥打的電�
 另一張照片顯示，八歲的路易王子試圖獨自搬起家人選中的聖誕樹；還有一張照片拍到11歲的夏洛特公主與母親手牽手散步。
 
 這組風格隨意、充滿戶外氣息的聖誕照片，與威爾士王妃今年大部分的公開工作方向一致。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8404%2Flive%2Fa6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
 
 她已成為積極倡導大自然有助改善身心健康的人士。
 

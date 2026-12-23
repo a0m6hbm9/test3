@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-23T02:42:02+00:00</updated>
+  <updated>2026-12-23T03:10:30+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -11,8 +11,50 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/surfing-picklum-indisputable-after-latest-world-title/107531918</id>
+    <title>Picklum says spot at surfing's pinnacle 'indisputable' after latest title</title>
+    <updated>2026-12-23T03:10:30+00:00</updated>
+    <content type="html"><![CDATA[<p>Molly Picklum reflects on her legacy after downing two giants of surfing to claim her latest world championship.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/surfing-picklum-indisputable-after-latest-world-title/107531918"/>
+    <summary>Molly Picklum reflects on her legacy after downing two giants of surfing to claim her latest world championship.</summary>
+    <category term="Surfing"/>
+    <category term="Sport"/>
+    <published>2026-12-23T03:10:30+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/tom-gilbert-cowboys-deal-dolphins-release/107531920</id>
+    <title>Queensland Origin forward signs with Cowboys after release from Dolphins</title>
+    <updated>2026-12-23T03:05:47+00:00</updated>
+    <author>
+      <name>Michael Doyle</name>
+    </author>
+    <content type="html"><![CDATA[<p>Queensland State of Origin forward Tom Gilbert has ended his time with the Dolphins effective immediately, returning to the North Queensland Cowboys.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/tom-gilbert-cowboys-deal-dolphins-release/107531920"/>
+    <summary>Queensland State of Origin forward Tom Gilbert has ended his time with the Dolphins effective immediately, returning to the North Queensland Cowboys.</summary>
+    <category term="NRL"/>
+    <category term="Rugby League"/>
+    <category term="Sport"/>
+    <published>2026-12-23T03:05:47+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/why-passkeys-are-used-to-protect-online-accounts/107531014</id>
+    <title>What to know about passkeys and why they're recommended for cyber safety</title>
+    <updated>2026-12-23T03:00:58+00:00</updated>
+    <author>
+      <name>Georgie Hewson</name>
+    </author>
+    <content type="html"><![CDATA[<p>What to know about passkeys, the more secure alternative to passwords, amid a series of cyber attacks.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/why-passkeys-are-used-to-protect-online-accounts/107531014"/>
+    <summary>What to know about passkeys, the more secure alternative to passwords, amid a series of cyber attacks.</summary>
+    <category term="Cyber Crime"/>
+    <published>2026-12-23T03:00:58+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-23/murder-manslaughter-charges-laid-child-death-northern-tasmania/107531894</id>
-    <title>Breaking: Tasmanian man, woman charged over death of child</title>
+    <title>Tasmanian man, woman charged over child's death</title>
     <updated>2026-12-23T02:42:02+00:00</updated>
     <content type="html"><![CDATA[<p>Police say the child was found dead at a private residence in northern Tasmania after a call to emergency services.
 </p>]]></content>
@@ -72,7 +114,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-23/cyber-attacks-chinese-developed-online-tool-artex/107528438</id>
-    <title>Why criminals use a Chinese-developed online tool to 'supercharge' cyber attacks</title>
+    <title>Cyber attacks have put Chinese-developed ARTEX in the spotlight</title>
     <updated>2026-12-23T02:14:12+00:00</updated>
     <author>
       <name>Jason Fang</name>
@@ -331,47 +373,5 @@
     <category term="State and Territory Parliament"/>
     <category term="Liberals"/>
     <published>2026-12-22T23:29:45+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/queensland-reclaims-mango-crown-producing-more-fruit-than-nt/107529068</id>
-    <title>Queensland reclaims mango crown from NT for first time in decade</title>
-    <updated>2026-12-22T23:15:02+00:00</updated>
-    <author>
-      <name>Matt Brann</name>
-    </author>
-    <content type="html"><![CDATA[<p>The Northern Territory has long been Australia's largest producer of mangoes. But this year, it has lost the crown to the state with the Big Mango.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/queensland-reclaims-mango-crown-producing-more-fruit-than-nt/107529068"/>
-    <summary>The Northern Territory has long been Australia's largest producer of mangoes. But this year, it has lost the crown to the state with the Big Mango.</summary>
-    <category term="Fruit Growing"/>
-    <category term="Fruit Trees"/>
-    <category term="Trade"/>
-    <published>2026-12-22T23:15:02+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/first-ukrainian-ballistic-missile-used-to-strike-russian-target/107530634</id>
-    <title>Zelenskyy claims first Ukrainian-made missile used to strike Russia</title>
-    <updated>2026-12-22T23:06:54+00:00</updated>
-    <content type="html"><![CDATA[<p>It marks a significant milestone in Ukraine's wartime efforts to build up its military capabilities.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/first-ukrainian-ballistic-missile-used-to-strike-russian-target/107530634"/>
-    <summary>It marks a significant milestone in Ukraine's wartime efforts to build up its military capabilities.</summary>
-    <category term="Unrest, Conflict and War"/>
-    <published>2026-12-22T23:06:54+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/four-winds-community-orchestra-reconvenes/107480264</id>
-    <title>The 'beauty comes out' as an all-abilities orchestra debuts new work</title>
-    <updated>2026-12-22T23:00:00+00:00</updated>
-    <author>
-      <name>Vanessa Milton</name>
-    </author>
-    <content type="html"><![CDATA[<p>The kids, adults, learners and seasoned performers of the Four Winds orchestra come together again to debut a composition written just for them.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/four-winds-community-orchestra-reconvenes/107480264"/>
-    <summary>The kids, adults, learners and seasoned performers of the Four Winds orchestra come together again to debut a composition written just for them.</summary>
-    <category term="Orchestral Music"/>
-    <category term="Community Organisations"/>
-    <published>2026-12-22T23:00:00+00:00</published>
   </entry>
 </feed>

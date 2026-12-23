@@ -54,11 +54,13 @@
 
 RelatedNews Recommended
 
+居銮监狱采购涉及围标·6企业遭MyCC开罚136万
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/dffc0045f6715b7d123dc9f94d7e36db62c2ae917c81e-medium?w=800&ssl=1&quality=75"></div>
+
 丹州明年起强制零售商用eCOSS·加强管制袋装食油防止补贴流失
 
 内阁改组后指示现任部长续履职 · 法米：安华开始处理内政部事务
-
-法米促媒体理事会防范AI滥用 · TikTok检讨记者直播收入待遇
 
 標籤：部分国阵阁员愿续留政府 · 安华：元首谕令等候辞呈【视频】、news malaysia
 
@@ -124,13 +126,49 @@ RelatedNews Recommended
 
 
 ---
+### 居銮监狱采购涉及围标·6企业遭MyCC开罚136万
+
+*2026-12-23 11:08｜BERNAMA*
+
+居銮监狱采购涉及围标·6企业遭MyCC开
+
+<div align="center"><img src="https://web14.bernama.com/storage/photos/80556670a374ce2e976cd90e2e2ec87a62b3f666a20fd"></div>
+
+（吉隆坡23日马新社讯）大马竞争委员会（MyCC）对6家企业处以总额136万令吉罚款，因为它们涉及居銮监狱16项报价及1项招标的围标行为。
+
+MyCC文告指出，这6家企业分别是Smartview IT Solution、Duta Vision Resources、SM Wawasan Jaya、Perusahaan Suria Jaya、Wawasan Bistari及Sharipah Binti Roni。
+
+“MyCC发现，这些企业违反2010年竞争法令第4（1）条文，连同第4（2）（d）及第4（3）条文。”
+
+该委员会指出，这些总值726万令吉的采购项目，涵盖食品及原材料、烘焙与糕点工作坊设备及机械、工作坊原材料，以及牛饲料的供应。
+
+此次调查是根据国家审计局提供的资料展开，该局发现居銮监狱的采购活动中，存在可能涉及串通投标的迹象。
+
+经过调查，MyCC于2025年12月13日向上述6家企业发出拟议裁决。随后，有关企业于2026年3月9日提呈书面陈词，并于2026年10月12日向该委员会作出口头陈述。
+
+MyCC说，6家企业均承认涉及拟议裁决所列明的违法行为，并要求减轻拟议罚款。
+
+“在考虑有关陈词、承认违法责任的情况及相关减轻处罚因素后，MyCC决定将罚款额减少40%。
+
+“根据竞争法令，MyCC有权对涉案企业处以最高相等于其全球营业额10%的罚款。”
+
+MyCC首席执行员拿督哈芝依斯干达指出，企业承认违法责任，有助于更迅速地解决此案，从而节省宝贵时间、资源及公帑。
+
+他补充，承认违法责任也进一步印证MyCC的调查结果，有关结果是经过全面调查得出的，并有强而有力及令人信服的证据支持。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6-medium&q=75"></div>
+
+標籤：居銮监狱采购涉及围标·6企业遭MyCC开罚136万、news malaysia
+
+
+---
 ### 法米促媒体理事会防范AI滥用 · TikTok检讨记者直播收入待遇
 
 *2026-12-22 18:18｜BERNAMA*
 
 法米促媒体理事会防范AI滥用 · TikTok
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡22日马新社讯）马来西亚媒体理事会（MMM）受促更积极地与社交媒体公司展开讨论，并向媒体从业员获取反馈以鉴定措施，保护他们免受新闻业中人工智能（AI）相关风险及滥用行为的影响。
 
@@ -156,7 +194,7 @@ RelatedNews Recommended
 
 他也说，他希望与TikTok进行深入讨论能为媒体从业员带来正面进展，尤其是在确保主流媒体与网红在该平台享有更公平的机会方面。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe5028bc038407629958689f781a0047266bc6d3198c18-medium&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/dffc0045f6715b7d123dc9f94d7e36db62c2ae917c81e-medium?w=800&ssl=1&quality=75"></div>
 
 標籤：法米促媒体理事会防范AI滥用 · TikTok检讨记者直播收入待遇、news malaysia
 
@@ -170,7 +208,7 @@ RelatedNews Recommended
 
 218名议员中获126人支持 · 安华：行政事务照常运作
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3981534969cad0fbc8491ff7fc5488046b2a46dc2a283&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/3981534969cad0fbc8491ff7fc5488046b2a46dc2a283?w=800&ssl=1&quality=75"></div>
 
 （布城22日马新社讯）首相拿督斯里安华说，尽管当前政治局势出现变化，但政府的行政事务仍照常进行。
 
@@ -188,11 +226,11 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
+居銮监狱采购涉及围标·6企业遭MyCC开罚136万
+
 丹州明年起强制零售商用eCOSS·加强管制袋装食油防止补贴流失
 
 内阁改组后指示现任部长续履职 · 法米：安华开始处理内政部事务
-
-法米促媒体理事会防范AI滥用 · TikTok检讨记者直播收入待遇
 
 標籤：218名议员中获126人支持 · 安华：行政事务照常运作、news malaysia
 
@@ -204,7 +242,7 @@ RelatedNews Recommended
 
 指国阵希盟协议阐明做满5年 · 安华矢反贪反毒打击金融罪案
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F461a75277375f57801efd9e82014ef6f6b2a342855034&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/461a75277375f57801efd9e82014ef6f6b2a342855034?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡22日马新社讯）首相拿督斯里安华说，昌明政府将采取更迅速和严厉的行动打击贪污、毒品走私及金融犯罪活动。
 
@@ -220,11 +258,11 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
+居銮监狱采购涉及围标·6企业遭MyCC开罚136万
+
 丹州明年起强制零售商用eCOSS·加强管制袋装食油防止补贴流失
 
 内阁改组后指示现任部长续履职 · 法米：安华开始处理内政部事务
-
-法米促媒体理事会防范AI滥用 · TikTok检讨记者直播收入待遇
 
 標籤：指国阵希盟协议阐明做满5年 · 安华矢反贪反毒打击金融罪案、news malaysia
 
@@ -234,7 +272,7 @@ RelatedNews Recommended
 
 *2026-12-22 15:52｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡22日马新社讯）警方于12月17日突击搜查沙巴斗湖一间民宅，相信是警方正在通缉一名利用空军资产走私毒品集团的关键人物的名下资产。
 
@@ -260,7 +298,7 @@ RelatedNews Recommended
 
 *2026-12-22 17:59｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5f270664344d37d63004c25d899fb9d86b2a23bd54980&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f270664344d37d63004c25d899fb9d86b2a23bd54980?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡22日马新社讯）一名相信是某连锁金店创办人的男子，于今午被带往位于敦拉萨路的警方反洗黑钱罪案调查组（AMLA）办公室录取口供，协助调查该公司的黄金投资计划骗案。
 
@@ -284,37 +322,9 @@ RelatedNews Recommended
 
 “民众受促勿针对逮捕行动及调查作出任何揣测或臆断，也不要散播未经证实的消息，以免影响调查工作顺利进行。”
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/dffc0045f6715b7d123dc9f94d7e36db62c2ae917c81e-medium?w=800&ssl=1&quality=75"></div>
+
 標籤：连锁金店创办人机场落网 · 助查黄金投资计划诈骗案、news malaysia
-
-
----
-### 彭公正党表明续留州政府 · 行动党议员照常履职应变
-
-*2026-12-22 14:56｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4a7000f543712ec2cdb989492da976146b2a1d8b35008&q=75"></div>
-
-（关丹22日马新社讯）彭亨州人民公正党强调，尽管当前政治局势出现变化，但该党将继续留在彭亨州团结政府，无意改变现有的合作关系。
-
-彭亨公正党署理主席沈春祥指出，该党与巫统在州内的合作依然良好，不存在任何可能影响州政府行政稳定的问题。
-
-“作为团结政府的一员，我们会继续留在政府内。我们与巫统没有问题。
-
-“我们确实仍在政府内，也不想解散政府……没有解散的意愿。”
-
-沈春祥也是掌管消费人及人力资源事务的彭亨州行政议员，他今日出席彭亨首届技职教育与培训（TVET）人才发展计划闭幕仪式后，针对彭亨公正党的政治立场及该党可能扮演造王者角色一事，这么回应。
-
-他提到，国内的政治发展难以预测，因为各政党可能根据当前局势改变立场。
-
-“彭亨州的局势稳定。与巫统没有问题，大家都能够合作。”
-
-此外，民主行动党彭亨州主席李政贤指出，该党州议员将继续照常履行职责，以民为本，同时也为各种可能做好准备。
-
-也是彭州议会副议长的他说：“为了国家和人民的利益，所有彭亨行动党州议员将继续照常履行各自的职责。”
-
-2022年彭亨州选举中，国阵与国盟各赢得17席，希盟获8席。国阵随后与希盟组成州团结政府，由旺罗斯迪续任州务大臣。
-
-標籤：彭公正党表明续留州政府 · 行动党议员照常履职应变、news malaysia
 
 
 ---
@@ -346,7 +356,7 @@ RelatedNews Recommended
 
 他说，eCOSS系统被视为加强补贴食油供应监督的重要措施，同时有助于政府识别分销链中的违规行为。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe5028bc038407629958689f781a0047266bc6d3198c18-medium&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6-medium&q=75"></div>
 
 標籤：丹州明年起强制零售商用eCOSS·加强管制袋装食油防止补贴流失、news malaysia
 
@@ -380,13 +390,13 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
+居銮监狱采购涉及围标·6企业遭MyCC开罚136万
+
 丹州明年起强制零售商用eCOSS·加强管制袋装食油防止补贴流失
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6-medium&q=75"></div>
+
 法米促媒体理事会防范AI滥用 · TikTok检讨记者直播收入待遇
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe5028bc038407629958689f781a0047266bc6d3198c18-medium&q=75"></div>
-
-陆兆福批扎希撤挺还怪火箭 · 质疑巫统一周前后说法不一【视频】
 
 標籤：内阁改组后指示现任部长续履职 · 法米：安华开始处理内政部事务、news malaysia
 
@@ -449,6 +459,8 @@ RelatedNews Recommended
 同时，视频也展现我国与邻国的友好关系，包括黑木山至沙道的新道路通车仪式、第27届马汶年度领袖磋商会、第13届马新领导人非正式峰会，以及我国在国际层面致力于维护和平及人道精神的坚定立场，包括与缅甸总统敏昂莱展开的外交举措。
 
 安华说，马来西亚作为一个拥有主权、独立、坚持原则及具尊严的国家，将不断充满信心地阔步前行，并持续扮演积极角色，为世界塑造一个更公正和更具人道精神的未来。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/dffc0045f6715b7d123dc9f94d7e36db62c2ae917c81e-medium?w=800&ssl=1&quality=75"></div>
 
 標籤：安华回顾2026年外交成果 · 大马在国际舞台发挥作用、news malaysia
 
@@ -562,11 +574,11 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
+居銮监狱采购涉及围标·6企业遭MyCC开罚136万
+
 丹州明年起强制零售商用eCOSS·加强管制袋装食油防止补贴流失
 
 内阁改组后指示现任部长续履职 · 法米：安华开始处理内政部事务
-
-法米促媒体理事会防范AI滥用 · TikTok检讨记者直播收入待遇
 
 標籤：旺罗斯迪辞去MPUPK特别顾问职、news malaysia
 
@@ -926,11 +938,11 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 RelatedNews Recommended
 
+居銮监狱采购涉及围标·6企业遭MyCC开罚136万
+
 丹州明年起强制零售商用eCOSS·加强管制袋装食油防止补贴流失
 
 内阁改组后指示现任部长续履职 · 法米：安华开始处理内政部事务
-
-法米促媒体理事会防范AI滥用 · TikTok检讨记者直播收入待遇
 
 標籤：加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献、news malaysia
 
@@ -952,11 +964,11 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
+居銮监狱采购涉及围标·6企业遭MyCC开罚136万
+
 丹州明年起强制零售商用eCOSS·加强管制袋装食油防止补贴流失
 
 内阁改组后指示现任部长续履职 · 法米：安华开始处理内政部事务
-
-法米促媒体理事会防范AI滥用 · TikTok检讨记者直播收入待遇
 
 標籤：用户反映Meta旗下平台故障·Whatsapp面子书IG受影响、news malaysia
 
@@ -1188,11 +1200,11 @@ Multiverse Computing
 
 RelatedNews Recommended
 
+居銮监狱采购涉及围标·6企业遭MyCC开罚136万
+
 丹州明年起强制零售商用eCOSS·加强管制袋装食油防止补贴流失
 
 内阁改组后指示现任部长续履职 · 法米：安华开始处理内政部事务
-
-法米促媒体理事会防范AI滥用 · TikTok检讨记者直播收入待遇
 
 標籤：Xoople 与 Multiverse Computing 宣布建立战略合作、推进 AI 驱动的地球智能、news malaysia
 

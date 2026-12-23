@@ -58,13 +58,39 @@
 
 
 ---
-### 陈世顺同志担任市委宣教处副主任
+### 裴佐黄宇同志出任胡志明市文体与旅游厅厅长职务
 
-*2026-12-23 09:31｜吴平*
+*2026-12-23 10:00｜更新：2026-12-23 10:13｜吴平*
 
 12月23日上午，胡志明市市委、市人委会举行干部工作《决定》公布会议。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_23/2aoborlr8nenweykqrhyzce9hfyyuyzqmeygrtiy-3142-8494.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡志明市市委副书记文氏白雪颁授委任陈世顺同志担任市委宣教处副主任职务的决定。图：越勇</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_23/traoquyetdinh-6050-4122-8725-2050.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡志明市人委会主席黎国峰向市文体与旅游厅领导成员颁授委任《决定》。图：越勇</em></p>
+
+党中央委员、胡志明市市委副书记、市人委会主席黎国峰，市委副书记文氏白雪，市委常务处委员、市人委会常务副主席阮禄河出席。
+
+会上，胡志明市人委会公布市人民议会关于将市旅游厅并入市文体厅、成立胡志明市文体与旅游厅，以及将市食品安全厅重组为胡志明市卫生厅所属食品安全分局的决议。上述决议自2027年1月1日起生效。
+
+会上，胡志明市人委会主席黎国峰向胡志明市工商厅厅长裴佐黄宇出任胡志明市文体与旅游厅厅长职务颁授调动、委任《决定》。
+
+此前，第十一届胡志明市人民议会第八次会议已通过关于上述各厅重组的决议。将市旅游厅并入市文体厅，旨在精简架构，统一从文体与旅游部到市级及乡级的国家管理统筹，克服管理分散的状况，提高管理效能和发展协调能力。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_23/phamkhanhphonglan-6394-5577-7293-4473.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>phamkhanhphonglan-6394-5577.jpg</em></p>
+
+﻿胡志明市人委会主席黎国峰向获调动并委任新职务的同志颁授决定。图：越勇
+
+合并后，该厅设有12个专业及业务处室，比合并前两个厅的处室总数减少3个（相当于减少20%）。新厅总部设在西贡坊崛起街164号，第二办公地点设在春和坊武氏六街201号。
+
+標籤：裴佐黄武、文体与旅游厅、文体厅、管理效能、发展协调能力、干部工作《决定》公布会议
+
+
+---
+### 黎黄明秀同志出任市人委会办公厅主任
+
+*2026-12-23 09:31｜更新：2026-12-23 10:19｜吴平*
+
+12月23日上午，胡志明市市委、市人委会举行干部工作《决定》公布会议。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/yqdxlbjwq/2026_12_23/chanhvanphong-4612-7063-9470-5120-1830-5053.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡志明市人委会主席黎国峰已颁授委任胡志明市工商厅副厅长黎黄明秀出任市人委会办公厅主任职务的决定。图：越勇</em></p>
 
 党中央委员、胡志明市市委副书记、市人委会主席黎国峰，市委副书记文氏白雪，市委常务处委员、市人委会常务副主席阮禄河出席。
 
@@ -72,9 +98,9 @@
 
 黎黄明秀同志出生于1981年，具有经营管理硕士、高级政治理论学历。自2020年起担任胡志明市工商厅副厅长职务。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_23/chanhvanphong-4612-7063-9470-5120.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>chanhvanphong-4612-7063.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/yqdxlbjwq/2026_12_23/2aoborlr8nenweykqrhyzce9hfyyuyzqmeygrtiy-3142-8494-8544-438.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2aoborlr8nenweykqrhyzce9hfyyuyzqmeygrtiy-3142-8494.jpg</em></p>
 
-胡志明市人委会主席黎国峰已颁授委任胡志明市工商厅副厅长黎黄明秀出任市人委会办公厅主任职务的决定。图：越勇
+胡志明市市委副书记文氏白雪颁授委任陈世顺同志担任市委宣教处副主任职务的决定。图：越勇
 
 （又讯）会上，胡志明市人委会主席黎国峰向市人委会办公厅主任杨鸿胜担任胡志明市工商厅厅长职务颁授调动、委任《决定》。
 
@@ -165,30 +191,6 @@
 国会主席陈青敏赞同莉娜·甘德勒瑟·汉森大使的各项建议，重申越南国会将与丹麦议会密切配合，进一步深化议会合作，充分发挥立法和监督职能，为两国政府间各项承诺与协议的高效落地创造有利条件。
 
 標籤：丹麦、越南、外交关系、政治互信、双边贸易额、投资项目、全面战略伙伴关系、绿色转型、能源、气候变化
-
-
----
-### 胡志明市市委书记陈留光：建设更多为民着想的干部队伍
-
-*2026-12-22 20:37｜文明-秋怀*
-
-12月22日，党中央政治局委员、胡志明市市委书记、市国会代表团团长陈留光主持关于油汀、明盛、青安、隆和、除文兔乡和隆源坊经济社会、国防安全情况、党建和政治系统建设工作的会议。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_22/1-aoborlhrypwknjo23xy71jfnltrpqjjqxj0otlm18-540-712-9737-65.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月22日下午，胡志明市市委书记陈留光作会议结论致辞。图：越勇</em></p>
-
-本市市委书记陈留光作会议结论致辞时记取并高度评价各乡、坊为胡志明市2026年取得的共同成果所作出的努力和贡献。其中，各地方做好安全与秩序保障工作，保持基层稳定与安宁，为本市发展奠定坚实基础。
-
-陈留光书记肯定，未来期间，本市将大力推进数字化转型和行政手续改革，完善干部管理与考核系统（KPI）。从而，明确每个人的任务与责任，确保公务执行过程中的公开与透明。
-
-同时强调，最高目标是建设一支更贴近民众、更多为民众着想的干部、公务员和职工队伍。陈留光书记希望干部、公务员和职工队伍，尤其是基层干部，继续努力，更好地完成所承担的任务，为胡志明市的总体发展作出贡献。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_22/2-aoborlhrvmid4ldurci54yqb1igwvkibucu3rmo6-2980-6571-3644-8668.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>bi-thu-thanh-uy-tphcm-tran-luu-quang</em></p>
-
-﻿胡志明市市委书记陈留光在会上致辞。图：越勇
-
-本市市委书记明确指出胡志明市正在并将继续面向基层，关注在资源方面为基层提供支持，帮助基层排除困难和障碍的原则。他强调，基层必须更加贴近民众，直接解决基层民众生活中遇到的问题。胡志明市的发展不仅要用数字和指标来衡量，更重要的是要让每个人、每个家庭的生活越来越好，“不让任何人掉队”。
-
-標籤：经济社会、国防安全、党建、政治系统建设、安全与秩序、基层稳定、数字化转型、行政手续改革、干部队伍、KPI
 
 
 ---
@@ -520,15 +522,15 @@
 ---
 ### 12月22日天气预报：北部地区天气严寒 高山区须慎防冰冻
 
-*2026-12-22 08:45｜黎富*
+*2026-12-22 08:45｜更新：2026-12-22 14:28｜黎富*
 
 12月22日，尽管冷空气呈减弱趋势，但北部地区和中部北面地区仍维持严寒天气，有的地方天气极为严寒。至于高山区须注意提防冰冻和霜冻。海上东北风持续强劲，多片海域海浪高可达5米，海上波涛汹涌。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_22%2Fbac-bo-va-bac-trung-bo-duy-tri-tinh-trang-ret-dam-co-noi-ret-hai-1847-5118.jpg&q=75"></div><p align="center"><em>北部和中部北面地区继续维持严寒天气，有的地方天气极为严寒。</em></p>
 
 据国家气象水文预报中心消息，目前冷空气处于稳定阶段，随后将逐渐减弱，但仍继续主导北部各省及中部北面地区的天气形势。
 
 12月22日白天，北部地区以及从清化至广治省一带局部出现降雨，午后转晴。北部和中部北面天气严寒，有的地方天气极为严寒。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_22%2Fbac-bo-va-bac-trung-bo-duy-tri-tinh-trang-ret-dam-co-noi-ret-hai-1847-5118.jpg&q=75"></div><p align="center"><em>北部和中部北面地区继续维持严寒天气，有的地方天气极为严寒。</em></p>
 
 在海上方面，李山特区东北风达5至6级，阵风7级；富贵特区出现8级阵风；玄珍气象站录得6级东北风，阵风8级。
 
@@ -882,13 +884,37 @@
 
 
 ---
+### 胡志明市市委书记陈留光：建设更多为民着想的干部队伍
+
+*2026-12-22 20:37｜文明-秋怀*
+
+12月22日，党中央政治局委员、胡志明市市委书记、市国会代表团团长陈留光主持关于油汀、明盛、青安、隆和、除文兔乡和隆源坊经济社会、国防安全情况、党建和政治系统建设工作的会议。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_22/1-aoborlhrypwknjo23xy71jfnltrpqjjqxj0otlm18-540-712-9737-65.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月22日下午，胡志明市市委书记陈留光作会议结论致辞。图：越勇</em></p>
+
+本市市委书记陈留光作会议结论致辞时记取并高度评价各乡、坊为胡志明市2026年取得的共同成果所作出的努力和贡献。其中，各地方做好安全与秩序保障工作，保持基层稳定与安宁，为本市发展奠定坚实基础。
+
+陈留光书记肯定，未来期间，本市将大力推进数字化转型和行政手续改革，完善干部管理与考核系统（KPI）。从而，明确每个人的任务与责任，确保公务执行过程中的公开与透明。
+
+同时强调，最高目标是建设一支更贴近民众、更多为民众着想的干部、公务员和职工队伍。陈留光书记希望干部、公务员和职工队伍，尤其是基层干部，继续努力，更好地完成所承担的任务，为胡志明市的总体发展作出贡献。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_22/2-aoborlhrvmid4ldurci54yqb1igwvkibucu3rmo6-2980-6571-3644-8668.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>bi-thu-thanh-uy-tphcm-tran-luu-quang</em></p>
+
+﻿胡志明市市委书记陈留光在会上致辞。图：越勇
+
+本市市委书记明确指出胡志明市正在并将继续面向基层，关注在资源方面为基层提供支持，帮助基层排除困难和障碍的原则。他强调，基层必须更加贴近民众，直接解决基层民众生活中遇到的问题。胡志明市的发展不仅要用数字和指标来衡量，更重要的是要让每个人、每个家庭的生活越来越好，“不让任何人掉队”。
+
+標籤：经济社会、国防安全、党建、政治系统建设、安全与秩序、基层稳定、数字化转型、行政手续改革、干部队伍、KPI
+
+
+---
 ### 存款利率降温 银行仍加速揽储
 
 *2026-12-22 20:30｜绒阮*
 
 多家银行存款利率水平出现降温迹象，但年末揽储竞争依然激烈。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_22/2aoborlhcg4ido3ynaw45fqhb1pcnsftidi8guci-6383-9112-7439-8180.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>客户在胡志明市发展股份商业银行（HDBank）办理业务。图：黄朝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_22%2F2aoborlhcg4ido3ynaw45fqhb1pcnsftidi8guci-6383-9112-7439-8180.jpg&q=75"></div><p align="center"><em>客户在胡志明市发展股份商业银行（HDBank）办理业务。图：黄朝</em></p>
 
 据12月22日对30多家商业银行网上存款利率表的调查，6个月期限存款年息在3.5%至7%之间，12个月期限为4.5%至7%。与2026年11月中旬相比，这两个期限的最高利率没有变化，但挂牌高利率的银行数量有所减少。
 
@@ -926,7 +952,7 @@ TCBS评价称：“信贷增速与揽储增速之间的差距表明，银行补�
 
 据越通社报道，12月22日下午，党中央政治局委员、党中央书记处常务书记陈锦秀与中央工作岗位设置和编制管理指委会举行工作会议。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_22/potal-phien-hop-ban-chi-dao-trung-uong-ve-vi-tri-viec-lam-va-quan-ly-bien-che-9239130-4109-7595.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>党中央政治局委员、党中央书记处常务书记陈锦秀与中央工作岗位设置和编制管理指委会举行工作会议。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_22%2Fpotal-phien-hop-ban-chi-dao-trung-uong-ve-vi-tri-viec-lam-va-quan-ly-bien-che-9239130-4109-7595.jpeg&q=75"></div><p align="center"><em>党中央政治局委员、党中央书记处常务书记陈锦秀与中央工作岗位设置和编制管理指委会举行工作会议。</em></p>
 
 会上，与会代表听取了关于健全指委会的决定。该委员会由17名成员组成，陈锦秀书记担任主任；中央组织部部长阮维玉担任常务副主任。会议通过了工作条例，并听取了关于2027—2031年阶段工作岗位设置和编制完善工作成果的报告。
 
@@ -936,7 +962,7 @@ TCBS评价称：“信贷增速与揽储增速之间的差距表明，银行补�
 
 陈锦秀书记强调，各级党委书记和机关负责人必须直接领导、指导相关工作，并对其管理范围内的数据质量、工作岗位目录和编制方案负责。对于进度滞后或未达到要求的情况，必须查明原因，明确责任人并确定整改期限。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_22/potal-phien-hop-ban-chi-dao-trung-uong-ve-vi-tri-viec-lam-va-quan-ly-bien-che-9239112-3414-9755.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>phien-hop-ban-chi-dao-trung-uong-ve-vi-tri-viec-lam-va-quan-ly-bien-che-9239112.jpeg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_22%2Fpotal-phien-hop-ban-chi-dao-trung-uong-ve-vi-tri-viec-lam-va-quan-ly-bien-che-9239112-3414-9755.jpeg&q=75"></div><p align="center"><em>phien-hop-ban-chi-dao-trung-uong-ve-vi-tri-viec-lam-va-quan-ly-bien-che-9239112.jpeg</em></p>
 
 党中央书记处常务书记陈锦秀发表总结讲话。
 
@@ -947,42 +973,6 @@ TCBS评价称：“信贷增速与揽储增速之间的差距表明，银行补�
 会上，党中央书记处常务书记分配了各项任务，并要求指委会成员努力在2027年第一季度完成各项任务。
 
 標籤：政治体系、工作岗位、编制管理、干部队伍、组织架构、事业单位、人力资源、编制方案、数据质量
-
-
----
-### 胡志明市西贡—嘉定别动队烈士纪念空间落成
-
-*2026-12-22 20:00｜天平*
-
-12月22日上午，西贡-嘉定别动队英雄烈士纪念空间落成仪式以及“历史身影——越南军装各时期印记”专题展开幕式在胡志明市和兴坊八月革命街499/20号举行。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_22%2F1-8000-3519.jpg&q=75"></div><p align="center"><em>年轻人正在准备迎接仪式，并安放在1968年戊申春节总进攻和起义中牺牲的英雄烈士牌位。图：黄朝</em></p>
-
-上述活动由西贡-嘉定别动队博物馆系统与和兴坊越南祖国阵线委员会常务处，以及南部东区铜城抗战传统俱乐部共同举办。
-
-这是值越南人民军建军节82周年（1944.12.22—2026.12.22）、全民国防日37周年（1989.12.22—2026.12.22）纪念，以及响应“推进烈士遗骸寻找、归集及身份确认的500个昼夜战役”的一项有意义活动。
-
-仪式上，按照传统礼仪，庄严举办了迎接和安放1968年戊申春季总进攻和起义中牺牲的英雄烈士牌位的仪式。
-
-此次活动表达了对为祖国独立与自由而牺牲的烈士们的深切感恩之情。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_22%2F2-5360-6626.jpg&q=75"></div><p align="center"><em>thap-huong-tri-an.jpg</em></p>
-
-纪念空间有望成为一处“红色地址”，供烈士家属、战友及公众前来敬香缅怀，并延续每年农历正月初六为烈士举行集体忌辰仪式的惯例。
-
-通过该空间，博物馆将进一步加强与历史见证人的对接，收集资料，有效协助烈士遗骸的搜寻、归集及身份确认工作。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_22%2F3-9217-7503.jpg&q=75"></div>
-
-﻿退伍军人和居民敬香缅怀烈士。图：黄朝
-
-值此，组委会还为“历史身影——越南军装各时期印记”专题展举行开幕仪式。
-
-展览介绍了各类军服、军用装备、配饰以及与军人生活相结合的纪念物，生动再现越南部队从古代至今的发展历程和本领。
-
-展览每天上午9时至晚上6时免费向参观者开放，展期至2027年1月10日。
-
-標籤：西贡—嘉定别动队、英雄烈士、纪念空间、抗战传统、越南人民军、全民国防日、烈士遗骸、历史见证人、专题展览、军服
 
 
 ---
@@ -1180,13 +1170,27 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 
 ---
+### 美军宣布：在阿曼湾打击一艘试图突破封锁的商船
+
+*2026-12-23 10:20*
+
+据中新网报道，12月23日电 ，美国中央司令部当地时间22日在社交媒体上发表声明称，一艘商船因多次试图突破美国对伊朗实施的海上封锁，在阿曼湾遭到美军打击而失去了航行能力。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_20/metfone-2405-6647.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
+
+越南军队电信集团柬埔寨公司动工建设超6000万美元数据中心
+
+標籤：美国中央司令部、地区水域、美军、商船、巴拿马国旗、阿曼湾、伊朗、海上封锁、航行能力
+
+
+---
 ### 法国企业拟利用机器人在太空组装数据中心
 
 *2026-12-22 19:02｜罗毓*
 
 据新华社12月21日报道，据法国《回声报》21日报道，法国初创企业Alatyr计划利用机器人在距地面约800公里的太空轨道上组装模块化数据中心，以满足日益增长的人工智能算力需求，并为地面信息系统提供应急保障。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_19%2Flogo-2911-299.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/trncmxjwq/2026_12_19/logo-2911-299.jpg?w=1200&ssl=1&quality=75"></div>
 
 该公司在其官网介绍说，公司正在研发一款配备三条机械臂的机器人，其中两条机械臂用于沿着数据中心的整体结构移动，另一条用于组装。按照设想，机器人将在无人干预的情况下，在轨自主组装长度可达240米的太空数据中心。
 
@@ -1210,39 +1214,17 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 
 据新华社报道，联合国安理会12月21日向联大推荐主管管理战略、政策和合规事务的联合国副秘书长凯瑟琳·波拉德为联合国代理秘书长，任期从2027年1月1日至2月28日。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_22%2Fimage-1-3211-401.jpg&q=75"></div><p align="center"><em>安理会当月轮值主席、利比里亚常驻联合国代表布朗二世（前排中）向媒体宣布安理会当天通过的第2846号《决议》。新华社记者 谢锷 摄</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_22/image-1-3211-401.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>安理会当月轮值主席、利比里亚常驻联合国代表布朗二世（前排中）向媒体宣布安理会当天通过的第2846号《决议》。新华社记者 谢锷 摄</em></p>
 
 安理会当月轮值主席、利比里亚常驻联合国代表布朗二世说，安理会12月21日下午召开闭门会议通过第2846号《决议》，建议联大任命波拉德副秘书长为联合国代理秘书长，并决定不考虑任命波拉德副秘书长为下一任联合国秘书长。
 
 现年66岁的波拉德副秘书长来自圭亚那，1989年加入联合国系统，2019年起担任现职。此前，她担任主管联大和会议管理事务的副秘书长。波拉德副秘书长担任联合国代理秘书长期间，安理会将继续推进秘书长遴选工作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fsenugt%2F2026_12_22%2Fpollard-4370-1855jpg-6957-6783.jpg&q=75"></div><p align="center"><em>pollard-4370-1855.jpg.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/senugt/2026_12_22/pollard-4370-1855jpg-6957-6783.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>pollard-4370-1855.jpg.jpg</em></p>
 
 波拉德副秘书长被任命为联合国代理秘书长。 联合国供图
 
 標籤：联合国、秘书长、副秘书长、代理秘书长、联合国副秘书长、凯瑟琳·波拉德、安理会、利比里亚常驻联合国、布朗二世、中国常驻联合国代表傅聪
-
-
----
-### 美国众议院通过芯片出口管制法案
-
-*2026-12-22 08:37｜庆明*
-
-12月21日（美国东部时间），美国众议院以331票赞成、0票反对的结果表决通过收紧先进芯片出口管制的法案，以阻止中国获取美国敏感的半导体技术。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_22%2Fgw-bush-delivers-state-of-the-union-address-6412-6378-2766-6089.jpg&q=75"></div><p align="center"><em>美国众议院会议现场。图：PD</em></p>
-
-据美国媒体报道，该法案已提交美国总统唐纳德·特朗普审议签署颁布。
-
-此前，美国参议院也已通过该法案，赋予国会更多监督先进芯片出口的权力。
-
-美国众议院外交事务委员会主席、共和党议员布莱恩·马斯特表示，这些措施旨在阻止中国获取美国及其盟友的计算能力，同时确保美国技术不被用于发展企图损害美国利益的对手的军事能力。
-
-在有关英伟达（Nvidia）芯片被非法转运以及首席执行官黄仁勋所扮演角色的质疑出现后，美国议员加大施压力度，推动该法案，以限制中国获取先进芯片。
-
-与此同时，中国外交部12月21日呼吁美国不要将贸易问题政治化，也不要将其作为施压工具。
-
-標籤：美国众议院、芯片出口管制法案、半导体技术、美国参议院、唐纳德·特朗普、布莱恩·马斯特、英伟达（Nvidia）、黄仁勋、中国外交部、西贡解放日报
 
 
 ---

@@ -1,8 +1,16 @@
+### 澳洲擴大試種台灣荔枝品種 冀延長產季拓展市場
+
+*2026-12-23 13:50*
+
+澳洲本地荔枝農業將擴大試種六個來自台灣的荔枝品種，由於部份新品種比現有品種更早或更遲成熟，可能令已經長達五個月的澳洲荔枝產期，進一步延長，增加在國際市場的競爭優勢。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 連鎖超市受網絡攻擊影響供應 獨立零售商生意急增
 
 *2026-12-23 13:18*
 
-澳洲大型超市持續受到網絡攻擊影響，供應鏈運作受阻，令部分貨品供應不穩，帶動獨立零售商在聖誕前生意急增。 #sbsaudiopodcast #sbscantonese #cantonese
+澳洲大型超市持續受到網絡攻擊影響，供應鏈運作受阻，部份貨品供應不穩，有利獨立零售商在聖誕前的生意。 #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
@@ -22,11 +30,11 @@
 
 
 ---
-### 澳洲情報官員揭露近期連串網絡攻擊幕後黑手是誰？
+### 情報官員揭露近期連串網絡攻擊幕後黑手是誰？
 
 *2026-12-23 10:13*
 
-澳洲訊號局局長布拉德肖向記者表示，澳洲近期受到一連串網絡攻擊，並非受到由其他敵對國家操控的網絡戰所威脅。情報當局是否知道誰是幕後黑手？ #sbsaudiopodcast #sbscantonese #cantonese
+澳洲訊號局表示，澳洲近期受到一連串網絡攻擊，並非受到由其他敵對國家操控的網絡戰所威脅。情報當局是否知道誰是幕後黑手？ #sbsaudiopodcast #sbscantonese #cantonese
 
 
 ---
@@ -387,11 +395,3 @@ Practise speaking the dialogue from episode #125 Returning or exchanging an item
 *2026-12-17 13:16*
 
 維州 VCE 考試成績已放榜，今年哪些學校取得優異成績呢？ #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS廣東話新聞 (2026 年 12 月 17 日)
-
-*2026-12-17 11:11*
-
-2026 年 12 月 17 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese

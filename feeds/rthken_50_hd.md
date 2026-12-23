@@ -1,3 +1,45 @@
+### Yemen's Houthis say at least 19 killed in Saudi strike
+
+*2026-12-23 11:11*
+
+Yemen's Houthi rebels said on Tuesday that a strike killed at least 19 people and wounded dozens at an impoverished...
+
+added by RTHK
+
+Yemen's Houthis say at least 19 killed in Saudi strike
+
+2026-12-23 HKT 11:11
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882514_1_20261223024515.jpg?w=1200&ssl=1&quality=75"></div>
+
+Young Yemenis wait outside a hospital where some of the dead and wounded were taken. Photo: Reuters
+
+Yemen's Houthi rebels said on Tuesday that a strike killed at least 19 people and wounded dozens at an impoverished minority group's encampment outside Sanaa, blaming Saudi Arabia for the attack and announcing three retaliatory strikes on the kingdom. The Houthis and Riyadh, which supports Yemen's internationally recognised government, have been exchanging near-daily strikes since a four-year truce in Yemen's civil war collapsed in July. "The strike resulted in the deaths of 19 civilians, including 12 children, three women, and an elderly woman," Houthi health ministry spokesman Anees Alasbahi said, adding that 35 people were wounded. Members of the minority group of black Yemenis known as "Muhamasheen" – literally the "Marginalised" – live in dismal conditions in densely populated slums. The site of the alleged attack is a shanty town in the desert where the community lives in makeshift houses of tin, mud and concrete, some of them crumbling and with broken roofs. The Houthis' Almasirah television said dead and injured people were pouring into hospitals in the capital. In response Houthi military spokesperson Yahya Sarea said the group had carried out "three targeted military operations" inside Saudi Arabia. The first "targeted the Uthmaniyah gas facility" in Saudi Arabia's Eastern Province, he said, adding that "the strike was precise and direct... causing a major fire." The second "targeted the Aramco company in Riyadh," while the third "targeted the port of Jizan. The strike... caused significant damage to port facilities," he added. The broadcaster also shared footage of what appeared to be lifeless bodies, many of them children, covered in blood inside a hospital room. It also showed bodies wrapped in blankets and white sheets transported in the back of a truck. The Muhamasheen are among the poorest people in one of the world's most impoverished countries, which has been blighted by more than a decade of war. Black Yemenis have long struggled to survive, confined as they are to low-paying jobs like street sweeping or collecting garbage. Almasirah also reported that another strike in Sanaa killed one person. A journalist shared footage from the city of a building with a blackened impact hole. Since the truce fell apart in July, the Houthis have seized Yemen's entire Red Sea coast and encircled the city of Taiz, causing a humanitarian crisis. They have also launched near-daily strikes on Saudi Arabia, targeting tankers, energy facilities, airports and even Riyadh's landmark skyscrapers. In response, the Saudi-led coalition has launched air strikes on areas under Houthi control with the group reporting near-daily deadly attacks. The Houthis took control of Sanaa in 2014 and captured swathes of the country, prompting a Saudi-led coalition to intervene in 2015 in support of the internationally recognised government. (AFP)
+
+Edited by Tony Sabine
+
+
+---
+### Hang Seng shrugs off Wall Street tech slump
+
+*2026-12-23 11:08*
+
+added by RTHK
+
+Hang Seng shrugs off Wall Street tech slump
+
+2026-12-23 HKT 11:08
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882562_1_20261223110839.jpg?w=1200&ssl=1&quality=75"></div>
+
+The HSI opened almost one percent higher despite overnight losses on Wall Street. File photo: RTHK
+
+Local shares opened higher despite American lawmakers approving tighter restrictions on chip exports to China, a move which saw tech stocks take a beating on Wall Street overnight as investors fret about new trade tensions between Washington and Beijing. The Hang Seng Index gained 192 points, or 0.86 percent, to open at 22,422 on Wednesday. On the mainland, however, stocks opened lower, with the benchmark Shanghai Composite Index down 0.29 percent while the Shenzhen Component Index opened 0.12 percent lower. In Japan, equities fell for a second straight session in morning trade on Wednesday as an overnight rout in US semiconductor stocks weighed on the domestic sector. The benchmark Nikkei 225 fell 0.89 percent to 60,472. The broader Topix slipped 0.57 percent to 3,899. Although far off its record close of 72,366 reached in June, the Nikkei gauge is still on course for a 20 percent surge in 2026, driven largely by tech shares. (Agencies)
+
+Edited by Tony Sabine
+
+
+---
 ### Hollywood icon Clint Eastwood dies at 96
 
 *2026-12-23 10:33*
@@ -8,7 +50,7 @@ Hollywood icon Clint Eastwood dies at 96
 
 2026-12-23 HKT 10:33
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882555_2_20261223103152.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882555_2_20261223103152.jpg?w=1200&ssl=1&quality=75"></div>
 
 Clint Eastwood, whose career spanned more than 70 years, died at his ranch in Carmel, California. File photo: Reuters
 
@@ -28,7 +70,7 @@ Trump ponders veto on bill to curb chip exports
 
 2026-12-23 HKT 10:02
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882551_1_20261223094333.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882551_1_20261223094333.jpg?w=1200&ssl=1&quality=75"></div>
 
 China and the European Union both hit out at the proposed US curbs on chip exports. File photo: Reuters
 
@@ -48,7 +90,7 @@ No new Iran plan, Trump says after meeting Eisenkot
 
 2026-12-23 HKT 08:15
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882540_1_20261223081545.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882540_1_20261223081545.jpg?w=1200&ssl=1&quality=75"></div>
 
 Donald Trump met with Gadi Eisenkot for the first time at his Mar-a-Lago resort. Photo: Reuters
 
@@ -68,7 +110,7 @@ US airports brace for major holiday storm
 
 2026-12-23 HKT 07:52
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882517_3_20261223075616.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882517_3_20261223075616.jpg?w=1200&ssl=1&quality=75"></div>
 
 US weather forecasters are predicting major storms across large parts of the country for the second time in a month. Photo: AFP
 
@@ -88,7 +130,7 @@ Spanish Supreme Court confirms conviction of Rubiales
 
 2026-12-23 HKT 07:48
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882530_1_20261223071558.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882530_1_20261223071558.jpg?w=1200&ssl=1&quality=75"></div>
 
 Rubiales stepped down from his position after global outcry and was fined 10,800 euros in the initial court case. File photo: Reuters
 
@@ -108,7 +150,7 @@ NBA approves Las Vegas expansion franchise
 
 2026-12-23 HKT 07:45
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882529_1_20261223070942.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882529_1_20261223070942.jpg?w=1200&ssl=1&quality=75"></div>
 
 NBA commissioner Adam Silver praised the Lauries' ties to Las Vegas and their commitment to building a basketball-specific arena. File photo: Reuters
 
@@ -128,7 +170,7 @@ Trump says Red Cross HQ to be sold to his foundation
 
 2026-12-23 HKT 07:43
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882535_1_20261223074344.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882535_1_20261223074344.jpg?w=1200&ssl=1&quality=75"></div>
 
 Democrats have vowed to probe the proposed sale, calling it "blatant corrupt self-dealing". Photo: Reuters
 
@@ -148,7 +190,7 @@ At least 23 dead in Peru mudslide linked to El Nino
 
 2026-12-23 HKT 07:34
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882533_1_20261223073431.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882533_1_20261223073431.jpg?w=1200&ssl=1&quality=75"></div>
 
 A police officer inspects an interprovincial bus swept away by a mudslide in San Gaban, Peru. Photo: handout via AFP
 
@@ -170,7 +212,7 @@ Japan could become target over military buildup: DPRK
 
 2026-12-23 HKT 07:22
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882532_1_20261223072222.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882532_1_20261223072222.jpg?w=1200&ssl=1&quality=75"></div>
 
 The DPRK warned that Japan could become a target if it persists in escalating military tensions in the region. File photo: KCNA via AFP
 
@@ -190,7 +232,7 @@ SpaceX's Starship lands in first 'double-catch'
 
 2026-12-23 HKT 07:09
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882520_1_20261223045806.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882520_1_20261223045806.jpg?w=1200&ssl=1&quality=75"></div>
 
 The enormous Starship rocket's upper stage descends towards the launch tower. Photo: AFP
 
@@ -947,39 +989,3 @@ added by RTHK
 John Lee has told President Xi Jinping that the SAR government continues to provide full support to affected residents. Photo courtesy of John Lee's Facebook
 
 Chief Executive John Lee on Monday said President Xi Jinping has asked his administration to devote efforts to implement the raft of reforms that were rolled out following the Wang Fuk Court fire. Speaking to the press following his annual duty visit in Zhongnanhai, Lee said the reforms were part of the conversation he had with Xi. “I reported to President Xi that the government continues to provide full support to affected residents for their financial and livelihood needs, and has introduced long-term housing arrangements to help them resume normal life as soon as possible," he said. “We have taken action to pursue accountability.” While the administration has amended a number of laws aimed at combatting bid-rigging and corruption, and to step up the fire safety control regime after the release of the Tai Po fire report, the CE stressed that it would continue to eliminate risks and hidden dangers, and improve governance. He also expressed gratitude to Xi for his full affirmation to the SAR government's work over the past year. Lee noted that he also reported the city’s inaugural five-year plan to Xi. “Because it is an important initiative of the Hong Kong SAR to proactively align with strategies in the national 15th Five-Year plan, and it will lay a solid foundation for Hong Kong to better integrate into and serve the overall national development, and it will help enhance Hong Kong's economic development, competitiveness, and also promote people's livelihood in the long run.” Meanwhile, as next year marks the 30th anniversary of the city’s return to the motherland, Lee revealed that celebrations to mark the occasion will be unprecedented. More than a thousand celebratory events have already been planned, running throughout the year. “It is a historic moment. The government is devoted to making full preparations for the celebration. My team and I will spare no effort to make it a success.”
-
-
----
-### Falling TV screen injures worker in Kai Tak
-
-*2026-12-21 21:43*
-
-added by RTHK
-
-Falling TV screen injures worker in Kai Tak
-
-2026-12-21 HKT 21:43
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882369_1_20261221212111.jpg&q=75"></div>
-
-Kai Tak Sports Park says it attaches great importance to the incident. File photo: RTHK
-
-Police said a male worker in his 20s was injured at Kai Tak Sports Park on Monday when a television screen fell on him during dismantling work. Officers were told that a screen fell from a height of about two metres and struck the worker at around 2pm. He was taken to Queen Elizabeth Hospital for treatment. The force has classified the case as an industrial accident involving injury. In response to enquiries, Kai Tak Sports Park said a contractor hired by the event organiser was injured at about 1.30pm while carrying out dismantling work in the main stadium. It is known that the worker was wearing a safety helmet at the time and he was conscious on the way to the hospital. The park said it attaches great importance to the incident and immediately required the contractor to suspend the relevant works to ensure site safety. The cause of the accident is still under investigation. The park added that it would fully cooperate with police and other relevant departments, and that work may resume only after the site has been confirmed to be safe.
-
-
----
-### Thailand finds 240 migrants on uninhabited islands
-
-*2026-12-21 21:27*
-
-added by RTHK
-
-Thailand finds 240 migrants on uninhabited islands
-
-2026-12-21 HKT 21:27
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882370_1_20261221212749.jpg&q=75"></div>
-
-Bangladeshis and Myanmar nationals were among more than 120 people found over the weekend on Koh Kam. Photo: Reuters
-
-Thailand has found 240 migrants, mostly Bangladeshis, on uninhabited islands, police there said on Monday, after two fled a jungle camp where scores were allegedly held for ransom by traffickers. The Southeast Asian nation is a common transit country for thousands of migrants from neighbouring Myanmar and Bangladesh, including members of the persecuted Rohingya minority, who are often seeking work or safety and smuggled to Malaysia. Bangladeshis and Myanmar nationals, including 18 ethnic Rohingya, were among more than 120 people found over the weekend on Koh Kam, a small island off southern Thailand's popular tourist destination Krabi, according to Thai police. They were discovered after two Bangladeshi men escaped the jungle camp with a barbed-wire perimeter on another island, where scores of migrants were allegedly held by human smugglers until they paid ransoms, police said. Authorities found the abandoned camp on Friday inside a rubber plantation on Koh Tao Than, with makeshift shelters, firearms and food scattered around and no people in sight. Police said suspects "may have been alerted and moved the victims elsewhere" before officials arrived. Narong Onthong, a border police commander in coastal Krabi, had said that 105 Bangladeshis and 11 Myanmar nationals were found by Thai authorities on Sunday on Koh Mha, a small island southeast of the tourist destination Phi Phi Islands in the Andaman Sea. "The total is now 240 people," including 124 who were picked up at Koh Kam on Saturday and Sunday, Narong said. The migrants were undergoing screening to identify any victims of human trafficking, he added. Krabi is home to more than 150 islands, some major tourist draws known for beautiful beaches and diving, but most uninhabited. A Thai national has been arrested and charged with unlawful detention, kidnapping for ransom and related offences, Krabi provincial police chief Pitsanu Atchanaponkul said. The investigation was ongoing and two others suspects were wanted by police, he added. The two Bangladeshis who escaped told authorities that they had been lured by promises of jobs in Malaysia and held at the camp for two months with more than 170 people, including women and children, according to police. Migrants unable to pay a ransom were deprived of food and tortured, with some allegedly beaten to death, the men told police. After initially paying smugglers an approximately 14,000 baht (US$400) transit fee per person, the men told authorities that their captors demanded an additional payment of about 83,000 baht per person to continue their journey. "Every 20-30 days, victims would arrive regularly. Hundreds of victims who had the money to pay the ransom were allowed to continue to Malaysia," a police statement said. Thai authorities clamped down on trafficking networks in 2015, after the discovery of mass graves of Rohingya and Bangladeshi migrants along the border with Malaysia. More than 100 bodies were discovered buried deep in the jungle, triggering an investigation. Migrants were reportedly held in inhumane jungle camps where they faced physical violence and were often denied adequate access to food and water. (AFP)

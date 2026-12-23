@@ -142,7 +142,9 @@ SKZ成员Lee Know下月推首张个人专辑
 
 KOSPI开盘报5200.64点，较前一交易日上升27.23点。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223000900038_P1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>韩国西部忠南舒川郡昨夜发生3.6级地震</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223001800038_P1.jpg?w=800&ssl=1&quality=75"></div>
+
+韩五所高校学生大会通过谴责弹劾最高院长决议
 
 
 ---
@@ -298,7 +300,7 @@ SK海力士二季度营业利润同比增557.2%再创新高
 
 12月22日，在首尔汝矣岛国会大楼，国会弹劾检控团与媒体记者座谈。 韩联社
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223000900038_P1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>韩国西部忠南舒川郡昨夜发生3.6级地震</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223001800038_P1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>韩五所高校学生大会通过谴责弹劾最高院长决议</em></p>
 
 
 ---
@@ -318,7 +320,9 @@ SK海力士二季度营业利润同比增557.2%再创新高
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223000900038_P1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>韩国西部忠南舒川郡昨夜发生3.6级地震</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223001800038_P1.jpg?w=800&ssl=1&quality=75"></div>
+
+韩五所高校学生大会通过谴责弹劾最高院长决议
 
 韩国5000名大学生明将集会反对弹劾最高院长
 
@@ -436,7 +440,7 @@ lizhengyun@yna.co.kr
 
 资料图片：水原地方法院平泽分院 韩联社（图片严禁转载复制）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223000900038_P1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>韩国西部忠南舒川郡昨夜发生3.6级地震</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223001800038_P1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>韩五所高校学生大会通过谴责弹劾最高院长决议</em></p>
 
 
 ---
@@ -454,7 +458,9 @@ lizhengyun@yna.co.kr
 
 资料图片：一名求职者观看招聘信息公告栏。 韩联社
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223000900038_P1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>韩国西部忠南舒川郡昨夜发生3.6级地震</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223001800038_P1.jpg?w=800&ssl=1&quality=75"></div>
+
+韩五所高校学生大会通过谴责弹劾最高院长决议
 
 韩青年年均收入近16万元 约为中老年人群体七成
 

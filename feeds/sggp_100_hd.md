@@ -58,13 +58,39 @@
 
 
 ---
-### 陈世顺同志担任市委宣教处副主任
+### 裴佐黄宇同志出任胡志明市文体与旅游厅厅长职务
 
-*2026-12-23 09:31｜吴平*
+*2026-12-23 10:00｜更新：2026-12-23 10:13｜吴平*
 
 12月23日上午，胡志明市市委、市人委会举行干部工作《决定》公布会议。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_23/2aoborlr8nenweykqrhyzce9hfyyuyzqmeygrtiy-3142-8494.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡志明市市委副书记文氏白雪颁授委任陈世顺同志担任市委宣教处副主任职务的决定。图：越勇</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_23/traoquyetdinh-6050-4122-8725-2050.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡志明市人委会主席黎国峰向市文体与旅游厅领导成员颁授委任《决定》。图：越勇</em></p>
+
+党中央委员、胡志明市市委副书记、市人委会主席黎国峰，市委副书记文氏白雪，市委常务处委员、市人委会常务副主席阮禄河出席。
+
+会上，胡志明市人委会公布市人民议会关于将市旅游厅并入市文体厅、成立胡志明市文体与旅游厅，以及将市食品安全厅重组为胡志明市卫生厅所属食品安全分局的决议。上述决议自2027年1月1日起生效。
+
+会上，胡志明市人委会主席黎国峰向胡志明市工商厅厅长裴佐黄宇出任胡志明市文体与旅游厅厅长职务颁授调动、委任《决定》。
+
+此前，第十一届胡志明市人民议会第八次会议已通过关于上述各厅重组的决议。将市旅游厅并入市文体厅，旨在精简架构，统一从文体与旅游部到市级及乡级的国家管理统筹，克服管理分散的状况，提高管理效能和发展协调能力。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_23/phamkhanhphonglan-6394-5577-7293-4473.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>phamkhanhphonglan-6394-5577.jpg</em></p>
+
+﻿胡志明市人委会主席黎国峰向获调动并委任新职务的同志颁授决定。图：越勇
+
+合并后，该厅设有12个专业及业务处室，比合并前两个厅的处室总数减少3个（相当于减少20%）。新厅总部设在西贡坊崛起街164号，第二办公地点设在春和坊武氏六街201号。
+
+標籤：裴佐黄武、文体与旅游厅、文体厅、管理效能、发展协调能力、干部工作《决定》公布会议
+
+
+---
+### 黎黄明秀同志出任市人委会办公厅主任
+
+*2026-12-23 09:31｜更新：2026-12-23 10:19｜吴平*
+
+12月23日上午，胡志明市市委、市人委会举行干部工作《决定》公布会议。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/yqdxlbjwq/2026_12_23/chanhvanphong-4612-7063-9470-5120-1830-5053.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡志明市人委会主席黎国峰已颁授委任胡志明市工商厅副厅长黎黄明秀出任市人委会办公厅主任职务的决定。图：越勇</em></p>
 
 党中央委员、胡志明市市委副书记、市人委会主席黎国峰，市委副书记文氏白雪，市委常务处委员、市人委会常务副主席阮禄河出席。
 
@@ -72,9 +98,9 @@
 
 黎黄明秀同志出生于1981年，具有经营管理硕士、高级政治理论学历。自2020年起担任胡志明市工商厅副厅长职务。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_23/chanhvanphong-4612-7063-9470-5120.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>chanhvanphong-4612-7063.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/yqdxlbjwq/2026_12_23/2aoborlr8nenweykqrhyzce9hfyyuyzqmeygrtiy-3142-8494-8544-438.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2aoborlr8nenweykqrhyzce9hfyyuyzqmeygrtiy-3142-8494.jpg</em></p>
 
-胡志明市人委会主席黎国峰已颁授委任胡志明市工商厅副厅长黎黄明秀出任市人委会办公厅主任职务的决定。图：越勇
+胡志明市市委副书记文氏白雪颁授委任陈世顺同志担任市委宣教处副主任职务的决定。图：越勇
 
 （又讯）会上，胡志明市人委会主席黎国峰向市人委会办公厅主任杨鸿胜担任胡志明市工商厅厅长职务颁授调动、委任《决定》。
 
@@ -165,30 +191,6 @@
 国会主席陈青敏赞同莉娜·甘德勒瑟·汉森大使的各项建议，重申越南国会将与丹麦议会密切配合，进一步深化议会合作，充分发挥立法和监督职能，为两国政府间各项承诺与协议的高效落地创造有利条件。
 
 標籤：丹麦、越南、外交关系、政治互信、双边贸易额、投资项目、全面战略伙伴关系、绿色转型、能源、气候变化
-
-
----
-### 胡志明市市委书记陈留光：建设更多为民着想的干部队伍
-
-*2026-12-22 20:37｜文明-秋怀*
-
-12月22日，党中央政治局委员、胡志明市市委书记、市国会代表团团长陈留光主持关于油汀、明盛、青安、隆和、除文兔乡和隆源坊经济社会、国防安全情况、党建和政治系统建设工作的会议。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_22/1-aoborlhrypwknjo23xy71jfnltrpqjjqxj0otlm18-540-712-9737-65.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月22日下午，胡志明市市委书记陈留光作会议结论致辞。图：越勇</em></p>
-
-本市市委书记陈留光作会议结论致辞时记取并高度评价各乡、坊为胡志明市2026年取得的共同成果所作出的努力和贡献。其中，各地方做好安全与秩序保障工作，保持基层稳定与安宁，为本市发展奠定坚实基础。
-
-陈留光书记肯定，未来期间，本市将大力推进数字化转型和行政手续改革，完善干部管理与考核系统（KPI）。从而，明确每个人的任务与责任，确保公务执行过程中的公开与透明。
-
-同时强调，最高目标是建设一支更贴近民众、更多为民众着想的干部、公务员和职工队伍。陈留光书记希望干部、公务员和职工队伍，尤其是基层干部，继续努力，更好地完成所承担的任务，为胡志明市的总体发展作出贡献。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_22/2-aoborlhrvmid4ldurci54yqb1igwvkibucu3rmo6-2980-6571-3644-8668.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>bi-thu-thanh-uy-tphcm-tran-luu-quang</em></p>
-
-﻿胡志明市市委书记陈留光在会上致辞。图：越勇
-
-本市市委书记明确指出胡志明市正在并将继续面向基层，关注在资源方面为基层提供支持，帮助基层排除困难和障碍的原则。他强调，基层必须更加贴近民众，直接解决基层民众生活中遇到的问题。胡志明市的发展不仅要用数字和指标来衡量，更重要的是要让每个人、每个家庭的生活越来越好，“不让任何人掉队”。
-
-標籤：经济社会、国防安全、党建、政治系统建设、安全与秩序、基层稳定、数字化转型、行政手续改革、干部队伍、KPI
 
 
 ---
@@ -520,15 +522,15 @@
 ---
 ### 12月22日天气预报：北部地区天气严寒 高山区须慎防冰冻
 
-*2026-12-22 08:45｜黎富*
+*2026-12-22 08:45｜更新：2026-12-22 14:28｜黎富*
 
 12月22日，尽管冷空气呈减弱趋势，但北部地区和中部北面地区仍维持严寒天气，有的地方天气极为严寒。至于高山区须注意提防冰冻和霜冻。海上东北风持续强劲，多片海域海浪高可达5米，海上波涛汹涌。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_22%2Fbac-bo-va-bac-trung-bo-duy-tri-tinh-trang-ret-dam-co-noi-ret-hai-1847-5118.jpg&q=75"></div><p align="center"><em>北部和中部北面地区继续维持严寒天气，有的地方天气极为严寒。</em></p>
 
 据国家气象水文预报中心消息，目前冷空气处于稳定阶段，随后将逐渐减弱，但仍继续主导北部各省及中部北面地区的天气形势。
 
 12月22日白天，北部地区以及从清化至广治省一带局部出现降雨，午后转晴。北部和中部北面天气严寒，有的地方天气极为严寒。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_22%2Fbac-bo-va-bac-trung-bo-duy-tri-tinh-trang-ret-dam-co-noi-ret-hai-1847-5118.jpg&q=75"></div><p align="center"><em>北部和中部北面地区继续维持严寒天气，有的地方天气极为严寒。</em></p>
 
 在海上方面，李山特区东北风达5至6级，阵风7级；富贵特区出现8级阵风；玄珍气象站录得6级东北风，阵风8级。
 
@@ -882,13 +884,37 @@
 
 
 ---
+### 胡志明市市委书记陈留光：建设更多为民着想的干部队伍
+
+*2026-12-22 20:37｜文明-秋怀*
+
+12月22日，党中央政治局委员、胡志明市市委书记、市国会代表团团长陈留光主持关于油汀、明盛、青安、隆和、除文兔乡和隆源坊经济社会、国防安全情况、党建和政治系统建设工作的会议。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_22/1-aoborlhrypwknjo23xy71jfnltrpqjjqxj0otlm18-540-712-9737-65.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月22日下午，胡志明市市委书记陈留光作会议结论致辞。图：越勇</em></p>
+
+本市市委书记陈留光作会议结论致辞时记取并高度评价各乡、坊为胡志明市2026年取得的共同成果所作出的努力和贡献。其中，各地方做好安全与秩序保障工作，保持基层稳定与安宁，为本市发展奠定坚实基础。
+
+陈留光书记肯定，未来期间，本市将大力推进数字化转型和行政手续改革，完善干部管理与考核系统（KPI）。从而，明确每个人的任务与责任，确保公务执行过程中的公开与透明。
+
+同时强调，最高目标是建设一支更贴近民众、更多为民众着想的干部、公务员和职工队伍。陈留光书记希望干部、公务员和职工队伍，尤其是基层干部，继续努力，更好地完成所承担的任务，为胡志明市的总体发展作出贡献。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_22/2-aoborlhrvmid4ldurci54yqb1igwvkibucu3rmo6-2980-6571-3644-8668.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>bi-thu-thanh-uy-tphcm-tran-luu-quang</em></p>
+
+﻿胡志明市市委书记陈留光在会上致辞。图：越勇
+
+本市市委书记明确指出胡志明市正在并将继续面向基层，关注在资源方面为基层提供支持，帮助基层排除困难和障碍的原则。他强调，基层必须更加贴近民众，直接解决基层民众生活中遇到的问题。胡志明市的发展不仅要用数字和指标来衡量，更重要的是要让每个人、每个家庭的生活越来越好，“不让任何人掉队”。
+
+標籤：经济社会、国防安全、党建、政治系统建设、安全与秩序、基层稳定、数字化转型、行政手续改革、干部队伍、KPI
+
+
+---
 ### 存款利率降温 银行仍加速揽储
 
 *2026-12-22 20:30｜绒阮*
 
 多家银行存款利率水平出现降温迹象，但年末揽储竞争依然激烈。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_22/2aoborlhcg4ido3ynaw45fqhb1pcnsftidi8guci-6383-9112-7439-8180.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>客户在胡志明市发展股份商业银行（HDBank）办理业务。图：黄朝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_22%2F2aoborlhcg4ido3ynaw45fqhb1pcnsftidi8guci-6383-9112-7439-8180.jpg&q=75"></div><p align="center"><em>客户在胡志明市发展股份商业银行（HDBank）办理业务。图：黄朝</em></p>
 
 据12月22日对30多家商业银行网上存款利率表的调查，6个月期限存款年息在3.5%至7%之间，12个月期限为4.5%至7%。与2026年11月中旬相比，这两个期限的最高利率没有变化，但挂牌高利率的银行数量有所减少。
 
@@ -926,7 +952,7 @@ TCBS评价称：“信贷增速与揽储增速之间的差距表明，银行补�
 
 据越通社报道，12月22日下午，党中央政治局委员、党中央书记处常务书记陈锦秀与中央工作岗位设置和编制管理指委会举行工作会议。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_22/potal-phien-hop-ban-chi-dao-trung-uong-ve-vi-tri-viec-lam-va-quan-ly-bien-che-9239130-4109-7595.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>党中央政治局委员、党中央书记处常务书记陈锦秀与中央工作岗位设置和编制管理指委会举行工作会议。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_22%2Fpotal-phien-hop-ban-chi-dao-trung-uong-ve-vi-tri-viec-lam-va-quan-ly-bien-che-9239130-4109-7595.jpeg&q=75"></div><p align="center"><em>党中央政治局委员、党中央书记处常务书记陈锦秀与中央工作岗位设置和编制管理指委会举行工作会议。</em></p>
 
 会上，与会代表听取了关于健全指委会的决定。该委员会由17名成员组成，陈锦秀书记担任主任；中央组织部部长阮维玉担任常务副主任。会议通过了工作条例，并听取了关于2027—2031年阶段工作岗位设置和编制完善工作成果的报告。
 
@@ -936,7 +962,7 @@ TCBS评价称：“信贷增速与揽储增速之间的差距表明，银行补�
 
 陈锦秀书记强调，各级党委书记和机关负责人必须直接领导、指导相关工作，并对其管理范围内的数据质量、工作岗位目录和编制方案负责。对于进度滞后或未达到要求的情况，必须查明原因，明确责任人并确定整改期限。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_22/potal-phien-hop-ban-chi-dao-trung-uong-ve-vi-tri-viec-lam-va-quan-ly-bien-che-9239112-3414-9755.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>phien-hop-ban-chi-dao-trung-uong-ve-vi-tri-viec-lam-va-quan-ly-bien-che-9239112.jpeg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_22%2Fpotal-phien-hop-ban-chi-dao-trung-uong-ve-vi-tri-viec-lam-va-quan-ly-bien-che-9239112-3414-9755.jpeg&q=75"></div><p align="center"><em>phien-hop-ban-chi-dao-trung-uong-ve-vi-tri-viec-lam-va-quan-ly-bien-che-9239112.jpeg</em></p>
 
 党中央书记处常务书记陈锦秀发表总结讲话。
 
@@ -947,42 +973,6 @@ TCBS评价称：“信贷增速与揽储增速之间的差距表明，银行补�
 会上，党中央书记处常务书记分配了各项任务，并要求指委会成员努力在2027年第一季度完成各项任务。
 
 標籤：政治体系、工作岗位、编制管理、干部队伍、组织架构、事业单位、人力资源、编制方案、数据质量
-
-
----
-### 胡志明市西贡—嘉定别动队烈士纪念空间落成
-
-*2026-12-22 20:00｜天平*
-
-12月22日上午，西贡-嘉定别动队英雄烈士纪念空间落成仪式以及“历史身影——越南军装各时期印记”专题展开幕式在胡志明市和兴坊八月革命街499/20号举行。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_22%2F1-8000-3519.jpg&q=75"></div><p align="center"><em>年轻人正在准备迎接仪式，并安放在1968年戊申春节总进攻和起义中牺牲的英雄烈士牌位。图：黄朝</em></p>
-
-上述活动由西贡-嘉定别动队博物馆系统与和兴坊越南祖国阵线委员会常务处，以及南部东区铜城抗战传统俱乐部共同举办。
-
-这是值越南人民军建军节82周年（1944.12.22—2026.12.22）、全民国防日37周年（1989.12.22—2026.12.22）纪念，以及响应“推进烈士遗骸寻找、归集及身份确认的500个昼夜战役”的一项有意义活动。
-
-仪式上，按照传统礼仪，庄严举办了迎接和安放1968年戊申春季总进攻和起义中牺牲的英雄烈士牌位的仪式。
-
-此次活动表达了对为祖国独立与自由而牺牲的烈士们的深切感恩之情。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_22%2F2-5360-6626.jpg&q=75"></div><p align="center"><em>thap-huong-tri-an.jpg</em></p>
-
-纪念空间有望成为一处“红色地址”，供烈士家属、战友及公众前来敬香缅怀，并延续每年农历正月初六为烈士举行集体忌辰仪式的惯例。
-
-通过该空间，博物馆将进一步加强与历史见证人的对接，收集资料，有效协助烈士遗骸的搜寻、归集及身份确认工作。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_22%2F3-9217-7503.jpg&q=75"></div>
-
-﻿退伍军人和居民敬香缅怀烈士。图：黄朝
-
-值此，组委会还为“历史身影——越南军装各时期印记”专题展举行开幕仪式。
-
-展览介绍了各类军服、军用装备、配饰以及与军人生活相结合的纪念物，生动再现越南部队从古代至今的发展历程和本领。
-
-展览每天上午9时至晚上6时免费向参观者开放，展期至2027年1月10日。
-
-標籤：西贡—嘉定别动队、英雄烈士、纪念空间、抗战传统、越南人民军、全民国防日、烈士遗骸、历史见证人、专题展览、军服
 
 
 ---
@@ -1180,13 +1170,27 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 
 ---
+### 美军宣布：在阿曼湾打击一艘试图突破封锁的商船
+
+*2026-12-23 10:20*
+
+据中新网报道，12月23日电 ，美国中央司令部当地时间22日在社交媒体上发表声明称，一艘商船因多次试图突破美国对伊朗实施的海上封锁，在阿曼湾遭到美军打击而失去了航行能力。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_20/metfone-2405-6647.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
+
+越南军队电信集团柬埔寨公司动工建设超6000万美元数据中心
+
+標籤：美国中央司令部、地区水域、美军、商船、巴拿马国旗、阿曼湾、伊朗、海上封锁、航行能力
+
+
+---
 ### 法国企业拟利用机器人在太空组装数据中心
 
 *2026-12-22 19:02｜罗毓*
 
 据新华社12月21日报道，据法国《回声报》21日报道，法国初创企业Alatyr计划利用机器人在距地面约800公里的太空轨道上组装模块化数据中心，以满足日益增长的人工智能算力需求，并为地面信息系统提供应急保障。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_19%2Flogo-2911-299.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/trncmxjwq/2026_12_19/logo-2911-299.jpg?w=1200&ssl=1&quality=75"></div>
 
 该公司在其官网介绍说，公司正在研发一款配备三条机械臂的机器人，其中两条机械臂用于沿着数据中心的整体结构移动，另一条用于组装。按照设想，机器人将在无人干预的情况下，在轨自主组装长度可达240米的太空数据中心。
 
@@ -1210,39 +1214,17 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 
 据新华社报道，联合国安理会12月21日向联大推荐主管管理战略、政策和合规事务的联合国副秘书长凯瑟琳·波拉德为联合国代理秘书长，任期从2027年1月1日至2月28日。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_22%2Fimage-1-3211-401.jpg&q=75"></div><p align="center"><em>安理会当月轮值主席、利比里亚常驻联合国代表布朗二世（前排中）向媒体宣布安理会当天通过的第2846号《决议》。新华社记者 谢锷 摄</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_22/image-1-3211-401.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>安理会当月轮值主席、利比里亚常驻联合国代表布朗二世（前排中）向媒体宣布安理会当天通过的第2846号《决议》。新华社记者 谢锷 摄</em></p>
 
 安理会当月轮值主席、利比里亚常驻联合国代表布朗二世说，安理会12月21日下午召开闭门会议通过第2846号《决议》，建议联大任命波拉德副秘书长为联合国代理秘书长，并决定不考虑任命波拉德副秘书长为下一任联合国秘书长。
 
 现年66岁的波拉德副秘书长来自圭亚那，1989年加入联合国系统，2019年起担任现职。此前，她担任主管联大和会议管理事务的副秘书长。波拉德副秘书长担任联合国代理秘书长期间，安理会将继续推进秘书长遴选工作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fsenugt%2F2026_12_22%2Fpollard-4370-1855jpg-6957-6783.jpg&q=75"></div><p align="center"><em>pollard-4370-1855.jpg.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/senugt/2026_12_22/pollard-4370-1855jpg-6957-6783.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>pollard-4370-1855.jpg.jpg</em></p>
 
 波拉德副秘书长被任命为联合国代理秘书长。 联合国供图
 
 標籤：联合国、秘书长、副秘书长、代理秘书长、联合国副秘书长、凯瑟琳·波拉德、安理会、利比里亚常驻联合国、布朗二世、中国常驻联合国代表傅聪
-
-
----
-### 美国众议院通过芯片出口管制法案
-
-*2026-12-22 08:37｜庆明*
-
-12月21日（美国东部时间），美国众议院以331票赞成、0票反对的结果表决通过收紧先进芯片出口管制的法案，以阻止中国获取美国敏感的半导体技术。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_22%2Fgw-bush-delivers-state-of-the-union-address-6412-6378-2766-6089.jpg&q=75"></div><p align="center"><em>美国众议院会议现场。图：PD</em></p>
-
-据美国媒体报道，该法案已提交美国总统唐纳德·特朗普审议签署颁布。
-
-此前，美国参议院也已通过该法案，赋予国会更多监督先进芯片出口的权力。
-
-美国众议院外交事务委员会主席、共和党议员布莱恩·马斯特表示，这些措施旨在阻止中国获取美国及其盟友的计算能力，同时确保美国技术不被用于发展企图损害美国利益的对手的军事能力。
-
-在有关英伟达（Nvidia）芯片被非法转运以及首席执行官黄仁勋所扮演角色的质疑出现后，美国议员加大施压力度，推动该法案，以限制中国获取先进芯片。
-
-与此同时，中国外交部12月21日呼吁美国不要将贸易问题政治化，也不要将其作为施压工具。
-
-標籤：美国众议院、芯片出口管制法案、半导体技术、美国参议院、唐纳德·特朗普、布莱恩·马斯特、英伟达（Nvidia）、黄仁勋、中国外交部、西贡解放日报
 
 
 ---
@@ -1636,6 +1618,42 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 
 ---
+### 胡志明市西贡—嘉定别动队烈士纪念空间落成
+
+*2026-12-22 20:00｜天平*
+
+12月22日上午，西贡-嘉定别动队英雄烈士纪念空间落成仪式以及“历史身影——越南军装各时期印记”专题展开幕式在胡志明市和兴坊八月革命街499/20号举行。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_22%2F1-8000-3519.jpg&q=75"></div><p align="center"><em>年轻人正在准备迎接仪式，并安放在1968年戊申春节总进攻和起义中牺牲的英雄烈士牌位。图：黄朝</em></p>
+
+上述活动由西贡-嘉定别动队博物馆系统与和兴坊越南祖国阵线委员会常务处，以及南部东区铜城抗战传统俱乐部共同举办。
+
+这是值越南人民军建军节82周年（1944.12.22—2026.12.22）、全民国防日37周年（1989.12.22—2026.12.22）纪念，以及响应“推进烈士遗骸寻找、归集及身份确认的500个昼夜战役”的一项有意义活动。
+
+仪式上，按照传统礼仪，庄严举办了迎接和安放1968年戊申春季总进攻和起义中牺牲的英雄烈士牌位的仪式。
+
+此次活动表达了对为祖国独立与自由而牺牲的烈士们的深切感恩之情。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_22%2F2-5360-6626.jpg&q=75"></div><p align="center"><em>thap-huong-tri-an.jpg</em></p>
+
+纪念空间有望成为一处“红色地址”，供烈士家属、战友及公众前来敬香缅怀，并延续每年农历正月初六为烈士举行集体忌辰仪式的惯例。
+
+通过该空间，博物馆将进一步加强与历史见证人的对接，收集资料，有效协助烈士遗骸的搜寻、归集及身份确认工作。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_22%2F3-9217-7503.jpg&q=75"></div>
+
+﻿退伍军人和居民敬香缅怀烈士。图：黄朝
+
+值此，组委会还为“历史身影——越南军装各时期印记”专题展举行开幕仪式。
+
+展览介绍了各类军服、军用装备、配饰以及与军人生活相结合的纪念物，生动再现越南部队从古代至今的发展历程和本领。
+
+展览每天上午9时至晚上6时免费向参观者开放，展期至2027年1月10日。
+
+標籤：西贡—嘉定别动队、英雄烈士、纪念空间、抗战传统、越南人民军、全民国防日、烈士遗骸、历史见证人、专题展览、军服
+
+
+---
 ### 《山水同鸣》中越友好音乐会颂扬越中友谊
 
 *2026-12-22 10:28*
@@ -1658,7 +1676,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 据越通社报道，12月20日晚上，2026年第十一届大勒花卉节开幕式在林同省大勒市林园广场热闹举行，主题为“大勒——花色与音乐的交响”。党中央政治局委员、国会主席陈青敏出席并发表讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2Fman-1-8219-9498.jpeg&q=75"></div><p align="center"><em>党中央政治局委员、国会主席陈青敏出席2026年第十一届大勒花卉节开幕式。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_21/man-1-8219-9498.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>党中央政治局委员、国会主席陈青敏出席2026年第十一届大勒花卉节开幕式。</em></p>
 
 国会主席指出，林同省正强劲发展，成为全国领先的高科技农业生产中心以及绿色旅游和智慧旅游目的地。大自然赋予的优势、多样文化特色与创新创意精神的和谐结合，造就了独特吸引力，使大勒花卉品牌远播地区和世界。
 
@@ -1666,7 +1684,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 国会主席陈青敏强调，党和国家将继续关心、领导、指导并与林同省同行，使林同在下阶段强劲发展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2Fda-lat-1392-5881.jpeg&q=75"></div><p align="center"><em>da-lat.jpeg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_21/da-lat-1392-5881.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>da-lat.jpeg</em></p>
 
 2026年第十一届大勒花卉节开幕式在林同省大勒市林园广场热闹举行。
 
@@ -1684,7 +1702,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 本月中旬，培德精舍为77名白内障患者提供免费治疗手术，总值 6545万元，其中包括手术费6160万元，补养品385万 元。是次手术在徴王眼科中心举行，其中有不少患者是接受第2只眼治疗，他们来自南部各省偏远区，之前已经顺利完成了第1只眼的白内障手术，迎来光明视力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbwvvopqi%2F2026_12_20%2Fmo-mat-tu-thien-7069-5247.jpg&q=75"></div><p align="center"><em>培德精舍会长庄瑞雄（右五）、理事代表、市贫病者辅助会代表与部分术后病人合摄。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bwvvopqi/2026_12_20/mo-mat-tu-thien-7069-5247.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>培德精舍会长庄瑞雄（右五）、理事代表、市贫病者辅助会代表与部分术后病人合摄。</em></p>
 
 市贫病者辅助会两位副会长张氏映、武文春和仁和分会会长段友瑞出席见证。张氏映指出，辅助会今年发动的“1000个免费白内障手术”活动得到各善心赞助单位和个人的支持，持续进行并取得成效，其中培德精舍自始至终紧密配合，每个月定期提供资助，孜孜不倦地为活动作出贡献。
 
@@ -1692,7 +1710,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 （又讯）不久前，由胡志明市培德精舍资助建造的培德24号农村新桥在金瓯省（行政单位改革前是薄寮省）永美乡南兴村宣告落成通车。当天，乡人民委员会在永美乡南兴村举行了热闹的落成仪式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbwvvopqi%2F2026_12_20%2Fkhanh-thanh-cau-4698-5403.jpg&q=75"></div><p align="center"><em>khanh thanh cau.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bwvvopqi/2026_12_20/khanh-thanh-cau-4698-5403.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>khanh thanh cau.jpg</em></p>
 
 培德24号农村新桥在金瓯省永美乡南兴村落成。
 
@@ -1888,13 +1906,35 @@ quangcaohoavan09@gmail.com;
 
 
 ---
+### 美国众议院通过芯片出口管制法案
+
+*2026-12-22 08:37｜庆明*
+
+12月21日（美国东部时间），美国众议院以331票赞成、0票反对的结果表决通过收紧先进芯片出口管制的法案，以阻止中国获取美国敏感的半导体技术。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_22%2Fgw-bush-delivers-state-of-the-union-address-6412-6378-2766-6089.jpg&q=75"></div><p align="center"><em>美国众议院会议现场。图：PD</em></p>
+
+据美国媒体报道，该法案已提交美国总统唐纳德·特朗普审议签署颁布。
+
+此前，美国参议院也已通过该法案，赋予国会更多监督先进芯片出口的权力。
+
+美国众议院外交事务委员会主席、共和党议员布莱恩·马斯特表示，这些措施旨在阻止中国获取美国及其盟友的计算能力，同时确保美国技术不被用于发展企图损害美国利益的对手的军事能力。
+
+在有关英伟达（Nvidia）芯片被非法转运以及首席执行官黄仁勋所扮演角色的质疑出现后，美国议员加大施压力度，推动该法案，以限制中国获取先进芯片。
+
+与此同时，中国外交部12月21日呼吁美国不要将贸易问题政治化，也不要将其作为施压工具。
+
+標籤：美国众议院、芯片出口管制法案、半导体技术、美国参议院、唐纳德·特朗普、布莱恩·马斯特、英伟达（Nvidia）、黄仁勋、中国外交部、西贡解放日报
+
+
+---
 ### 塞尔维亚军工厂爆炸事故遇难人数升至17人
 
 *2026-12-21 21:56*
 
 据新华社援引塞尔维亚广播电视台12月21日报道，塞首都贝尔格莱德附近巴里奇地区军工厂爆炸事故中的一名重症伤者于20日在医院不治身亡，事故遇难人数升至17人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fmetfone-2405-6647.jpg&q=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_20/metfone-2405-6647.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
 
 越南军队电信集团柬埔寨公司动工建设超6000万美元数据中心
 
@@ -1908,7 +1948,7 @@ quangcaohoavan09@gmail.com;
 
 12月21日，中国和日本多个地区出现入冬以来最低气温。中国气象部门预报，另一股强冷空气即将来袭，部分地区气温可能下降多达16摄氏度。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_21/tuyet-8163-7251-1217-4636.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国安徽省合肥西站工作人员正在清理积雪。图：新华社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_21%2Ftuyet-8163-7251-1217-4636.jpeg&q=75"></div><p align="center"><em>中国安徽省合肥西站工作人员正在清理积雪。图：新华社</em></p>
 
 在中国，11个直辖市和省会城市录得7月初以来的最低气温。西安气温降至零下5.8摄氏度，合肥零下5.5摄氏度，南京零下4.4摄氏度。上海气温仅为0.1摄氏度。杭州、南昌和成都今年下半年首次出现零下气温。
 
@@ -1916,7 +1956,7 @@ quangcaohoavan09@gmail.com;
 
 中国政府近日拨款36亿6000万人民币（5亿4600万美元），用于在冬春季援助受灾地区的约2152万人，优先援助受灾严重、气候恶劣的地区。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/divkcwvo/2026_12_21/tuyet1-5670-7611.jpeg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本首都东京，民众冒雪出行。图：新华社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fdivkcwvo%2F2026_12_21%2Ftuyet1-5670-7611.jpeg.webp&q=75"></div><p align="center"><em>日本首都东京，民众冒雪出行。图：新华社</em></p>
 
 ﻿日本首都东京，民众冒雪出行。图：新华社
 
@@ -1938,7 +1978,7 @@ quangcaohoavan09@gmail.com;
 
 据越通社报道，代表老挝政府的老挝中央投资促进与管理委员会与越老电力股份公司（VIETLAOPOWER）近日在万象签署了关于研究、勘察在老挝南部阿速坡省开发配套50%储能电池系统（BESS）的太阳能发电项目可行性的谅解备忘录（MOU）。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_20/solar-energy-1370-7447.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>签署仪式现场。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fsolar-energy-1370-7447.jpg&q=75"></div><p align="center"><em>签署仪式现场。图自越通社</em></p>
 
 项目太阳能总装机容量预计为3280兆瓦，总投资额约30亿美元，投产首年交易电量约56.5亿千瓦时，勘察总面积3140公顷。项目拟布局在阿速坡省赛色塔县（3000兆瓦）和三赛县（280兆瓦）。
 
@@ -1964,7 +2004,7 @@ quangcaohoavan09@gmail.com;
 
 据越通社报道，12月20日，越南军队电信工业集团（Viettel）旗下柬埔寨电信公司（Metfone）在干丹省大金欧市（Ta Khmau）Prek Ho Lix 1动工建设大金欧数据中心。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fmetfone-2405-6647.jpg&q=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_20/metfone-2405-6647.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
 
 大金欧数据中心总投资额超过6000万美元，占地面积1万平方米，总建筑面积3000平方米。该项目信息技术基础设施电力容量达7.5兆瓦（MW），设计规模750个机柜，达到Uptime Tier III及以上国际标准，预计于2028年第一季度投入运营。
 
@@ -1976,7 +2016,7 @@ quangcaohoavan09@gmail.com;
 
 柬埔寨国务大臣兼国家灾害管理委员会第一副主席官金（Kun Kim）在活动现场接受越通社记者采访时，高度评价Metfone 为柬埔寨发展作出的贡献。他表示，Metfone已成为值得信赖的合作伙伴以及柬埔寨人民的同行挚友。该企业业务覆盖柬埔寨全国所有省市，率先将电信光缆基础设施铺设至众多地区，提供广泛的网络连接服务，为缩小城乡差距、便利偏远地区民众通信和获取信息作出了积极贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fmetfon-1-7244-3441.jpg&q=75"></div><p align="center"><em>metfon-1.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_20/metfon-1-7244-3441.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>metfon-1.jpg</em></p>
 
 柬埔寨国务大臣兼国家灾害管理委员会第一副主席官金。图自越通社
 
@@ -1998,7 +2038,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 12月20日，澳大利亚内政部表示，该单位正在应对一起针对若干在线服务的网络攻击事件。此次攻击发生之际，澳大利亚正接连记录到多起针对大型机构和企业的网络安全事件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fnhung-sieu-thi-ban-le-cua-australia-tro-thanh-muc-tieu-cua-cac-vu-tan-cong-mang-915-2343.jpeg&q=75"></div><p align="center"><em>澳大利亚多家零售超市成为网络攻击的目标。图：澳大利亚广播公司</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_20/nhung-sieu-thi-ban-le-cua-australia-tro-thanh-muc-tieu-cua-cac-vu-tan-cong-mang-915-2343.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>澳大利亚多家零售超市成为网络攻击的目标。图：澳大利亚广播公司</em></p>
 
 澳大利亚内政部已采取多项替代方案，确保民众在调查期间仍能继续使用受影响的服务，同时已将若干在线服务转入离线状态。
 
@@ -2020,7 +2060,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 据新华社报道，世界卫生组织12月 19日发布公报说，经评估，近期印度发生的尼帕病毒疫情对全球公共卫生造成的风险为低。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_08%2Fscreenshot-2026-08-27-142833-9605-876-911-3797.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_08/screenshot-2026-08-27-142833-9605-876-911-3797.png?w=1200&ssl=1&quality=75"></div>
 
 据公报介绍，12月7日至17日期间，印度向世卫组织报告，该国南部特伦甘纳邦出现7例实验室确诊的尼帕病毒感染病例，其中5例死亡。7名感染者均为成年人，主要表现出神经系统症状。目前印度方面已加强监测和防控措施，并调查感染源。
 
@@ -2042,13 +2082,13 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 12月19日晚，约8000名右翼支持者聚集在特拉维夫市卡普兰路口，举行示威活动，反对加迪·艾森科特总理领导的政府。这是该地点连续第二周发生示威活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_20%2Ff261219cg59-e1797710860502-1024x640-8117-9355-6750-2986.jpg&q=75"></div><p align="center"><em>12月19日，右翼示威者在特拉维夫反对加迪·艾森科特总理领导的政府。图：Chaim Goldberg/Flash90</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_20/f261219cg59-e1797710860502-1024x640-8117-9355-6750-2986.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月19日，右翼示威者在特拉维夫反对加迪·艾森科特总理领导的政府。图：Chaim Goldberg/Flash90</em></p>
 
 据《以色列时报》报道，示威活动造成18人受伤，其中包括5名警察。这是艾森科特于12月10日就任总理以来规模最大的一次反政府示威。警方不得不封锁阿亚隆高速公路南向车道，并部署约1000名警员，以维护安全和秩序。
 
 反对派领袖、前总理本雅明·内塔尼亚胡通过一段预先录制的视频参与示威。内塔尼亚胡表示，将继续开展抗议活动，直至新政府被推翻；同时指责艾森科特总理领导的政府是建立在不符合犹太国家利益的政治妥协之上。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ffcivpivp%2F2026_12_20%2Fthumbs-b-c-bfd14ec3a9ffdf19f18b96b041918007-4123-8631.jpg.webp&q=75"></div><p align="center"><em>示威者聚集在特拉维夫，反对加迪·艾森科特总理领导的政府。图：AA</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/fcivpivp/2026_12_20/thumbs-b-c-bfd14ec3a9ffdf19f18b96b041918007-4123-8631.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>示威者聚集在特拉维夫，反对加迪·艾森科特总理领导的政府。图：AA</em></p>
 
 ﻿示威者聚集在特拉维夫，反对加迪·艾森科特总理领导的政府。图：AA
 
@@ -2068,7 +2108,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 土耳其灾害和紧急情况管理局12月20日说，土耳其东部凡省当地时间12月20日零时36分发生5.7级地震。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fmetfone-2405-6647.jpg&q=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_20/metfone-2405-6647.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
 
 越南军队电信集团柬埔寨公司动工建设超6000万美元数据中心
 
@@ -2082,7 +2122,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 乌克兰媒体12月18日报道，位于俄罗斯南部克拉斯诺达尔边疆区的伊利斯基炼油厂发生火灾，疑似遭到无人机袭击。该事件是在俄罗斯能源基础设施接连被报道为袭击目标的背景下发生的。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_19%2F19122026locdau-7470-4936.jpeg&q=75"></div><p align="center"><em>2026年6月28日，俄罗斯克拉斯诺达尔边疆区斯拉维扬斯克纳库班镇的斯拉维扬斯克炼油厂遭无人机（UAV）袭击后发生火灾。图：Exilenova+/Telegram。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_19/19122026locdau-7470-4936.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年6月28日，俄罗斯克拉斯诺达尔边疆区斯拉维扬斯克纳库班镇的斯拉维扬斯克炼油厂遭无人机（UAV）袭击后发生火灾。图：Exilenova+/Telegram。</em></p>
 
 据乌克兰通讯社Ukrinform报道，乌克兰监测频道Exilenova+发布了据称记录伊利斯基炼油厂发生火灾的视频片段。
 
@@ -2106,7 +2146,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 中新网12月19日电 据朝中社报道，朝鲜劳动党第九届中央委员会第三次扩大全会于12月18日在平壤召开。朝鲜劳动党总书记、国务委员长金正恩主持全会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fmetfone-2405-6647.jpg&q=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_20/metfone-2405-6647.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
 
 越南军队电信集团柬埔寨公司动工建设超6000万美元数据中心
 
@@ -2120,7 +2160,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 据中新社12月18日报道，欧盟12月18日宣布向世界卫生组织追加340万欧元援助，应对正在非洲刚果(金)等国肆虐的埃博拉疫情。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_19%2Flogo-2911-299.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/trncmxjwq/2026_12_19/logo-2911-299.jpg?w=1200&ssl=1&quality=75"></div>
 
 据欧盟委员会当日发布的公告，欧盟将通过世卫组织直接支持刚果(金)埃博拉疫情防控工作，还将通过设立“区域认证中心”等方式加强国际协作，确保能够诊断检测引发埃博拉疫情的病原体。
 
@@ -2140,7 +2180,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 据《韩国时报》报道，当地时间12月18日，美国总统唐纳德·特朗普警告称，如果首尔不缩减对美900亿美元贸易顺差，美国将从韩国撤出驻军。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_19%2Fmy-han-5507-410.jpg&q=75"></div><p align="center"><em>韩国总统李在明与美国总统唐纳德·特朗普在美国海湖庄园举行首脑会晤。图：韩联社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_19/my-han-5507-410.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国总统李在明与美国总统唐纳德·特朗普在美国海湖庄园举行首脑会晤。图：韩联社</em></p>
 
 美国总统唐纳德·特朗普在美国佛罗里达州海湖庄园与韩国总统李在明举行首脑会晤时作出上述表态。
 
@@ -2164,7 +2204,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 12月17日（美国时间），在出席美国参议院银行委员会长达3个多小时的听证会时，美国商务部长霍华德·卢特尼克（Howard Lutnick）承认，先进人工智能（AI）芯片被走私运往中国的情况仍在持续。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_18%2Flutnick-8420-1819-9876-9497.png&q=75"></div><p align="center"><em>美国商务部长霍华德·卢特尼克。图：维基共享资源（WIKIMEDIA COMMONS）</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_18/lutnick-8420-1819-9876-9497.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国商务部长霍华德·卢特尼克。图：维基共享资源（WIKIMEDIA COMMONS）</em></p>
 
 据美国媒体报道，参议员们在质询中重点追究美国商务部在将总部位于新加坡的Megaspeed公司列入贸易限制“实体清单”（Entity List）一事上反应迟缓的责任。该公司被指控非法向中国转运英伟达（Nvidia）芯片。尽管美国商务部早在2024年便已启动对Megaspeed的调查，但直到2026年11月，在涉及英伟达的案件被曝光后，美国商务部才将该公司正式列入上述清单。
 
@@ -2186,7 +2226,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 12月17日，欧盟委员会（EC）宣布对短视频平台TikTok处以19亿1000万欧元（折合逾20亿美元）的巨额罚款，原因是该平台未能充分评估并有效降低其应用程式“成瘾性设计”对用户（尤其是未成年人）身心健康造成的风险。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_18%2Ftiktok-9383-320-825-755.jpg&q=75"></div><p align="center"><em>TikTok因成瘾性设计遭到处罚。图：PEXELS</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_18/tiktok-9383-320-825-755.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>TikTok因成瘾性设计遭到处罚。图：PEXELS</em></p>
 
 欧盟委员会负责技术事务的执行副主席汉娜·维尔库宁（Henna Virkkunen）将TikTok比作一台“老虎机”，称就连未成年人也能全天候24小时无障碍接触。
 
@@ -2206,7 +2246,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 据新华社报道，印度媒体12月16日报道，印度东部西孟加拉邦13日晚发生的煤矿爆炸事故遇难人数升至18人，仍有约40名矿工被困井下。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fsenugt%2F2026_12_16%2Fbengal-coal-mine-blast-iaf-1284-3857jpg-8947-6560.jpg&q=75"></div><p align="center"><em>印度空军救援力量准备飞往西孟加拉邦。 图：IAF</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/senugt/2026_12_16/bengal-coal-mine-blast-iaf-1284-3857jpg-8947-6560.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>印度空军救援力量准备飞往西孟加拉邦。 图：IAF</em></p>
 
 印度报业托拉斯援引当地官员的话报道说，救援人员又在井下发现10具遗体，遇难人数升至18人；另有约40名矿工在井下被困已超过60小时。
 
@@ -2222,7 +2262,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 据新华社报道，尼日利亚疾病预防控制中心12月15日发布的报告显示，截至11月29日，该国今年已累计报告1266例拉沙热确诊病例，其中283人死亡，病死率达22.4%，高于去年同期的18.1%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fmetfone-2405-6647.jpg&q=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_20/metfone-2405-6647.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
 
 越南军队电信集团柬埔寨公司动工建设超6000万美元数据中心
 
@@ -2236,7 +2276,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 12月15日，暴雪、结冰和气温骤降导致中国中部和东部地区大范围交通受阻。超过830架次航班取消，多条铁路和公路线路被迫暂时停运。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_15%2Fbao-tuyet-2466-1183-2162-4554.jpeg&q=75"></div><p align="center"><em>2026年12月13日，中国湖北省襄阳市保康县，专用车辆在224号省道上清理积雪。图：新华社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_15/bao-tuyet-2466-1183-2162-4554.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月13日，中国湖北省襄阳市保康县，专用车辆在224号省道上清理积雪。图：新华社</em></p>
 
 据《南华早报》报道，截至当日上午11时（当地时间），湖北省武汉市天河国际机场有320架次航班取消、10架次航班延误。河南省郑州市新郑国际机场则有141架次航班取消、2架次航班延误。
 
@@ -2260,7 +2300,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 据新华社援引《以色列时报》12月15日报道，耶路撒冷市中心一栋高层建筑14日晚发生火灾，53名被困人员全部获救，其中28人受伤。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fmetfone-2405-6647.jpg&q=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_20/metfone-2405-6647.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
 
 越南军队电信集团柬埔寨公司动工建设超6000万美元数据中心
 
@@ -2274,7 +2314,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 据越通社报道，出席在美国迈阿密市举行的G20峰会期间，当地时间12月14日，越南党中央总书记、国家主席苏林会见了印度尼西亚总统、哈萨克斯坦总统、肯尼亚总统、意大利总理和阿联酋王储。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_15%2F1000044246-4565-8213.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_15/1000044246-4565-8213.jpg?w=1200&ssl=1&quality=75"></div>
 
 在与印度尼西亚总统普拉博沃·苏比安托交谈时，苏林总书记、国家主席表示希望加强与普拉博沃总统的密切合作，推动双边关系持续走深走实。普拉博沃总统表示将应苏林总书记、国家主席邀请早日访问越南，重视并希望不断在多个领域发展与越南的全面战略伙伴关系。双方一致同意进一步加强在地区和国际场合，特别是东盟和联合国的密切合作和立场协调，巩固和发挥东盟中心作用，建设强大、团结的东盟共同体。
 
@@ -2296,7 +2336,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 据新华社报道，即将卸任的联合国秘书长古特雷斯12月14日在联大发表告别演说时表示，自己怀着沉重的心情离开联合国。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fthu-ky-lien-hiep-quoc-4590-9386.jpg&q=75"></div><p align="center"><em>联合国秘书长古特雷斯。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_15/thu-ky-lien-hiep-quoc-4590-9386.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>联合国秘书长古特雷斯。</em></p>
 
 联合国大会12月14日下午举行全会，通过一项向古特雷斯秘书长致敬的《决议》。《决议》指出，古特雷斯秘书长在政治、外交和组织工作方面取得的成就值得铭记。第81届联大主席拉赫曼和地区组织代表分别发言，向古特雷斯秘书长表达敬意。古特雷斯秘书长随后发表告别演说。
 
@@ -2316,7 +2356,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 据中新社12月15日报道，巴黎公共交通纸质车票于15日走入历史。自当天起，纸质车票正式停用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_15%2Fve-xe-paris-2032-2095.jpg&q=75"></div><p align="center"><em>12月15日起，巴黎公共交通纸质车票正式停用。图为巴黎公共交通纸质车票，在未停用前可凭票在巴黎乘坐地铁、公交车、轻轨列车等交通工具。 中新社记者 李洋 摄</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_15/ve-xe-paris-2032-2095.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月15日起，巴黎公共交通纸质车票正式停用。图为巴黎公共交通纸质车票，在未停用前可凭票在巴黎乘坐地铁、公交车、轻轨列车等交通工具。 中新社记者 李洋 摄</em></p>
 
 根据巴黎大区交通管理局公布的规定，纸质车票的最后使用日期为2026年12月14日。15日起，纸质车票验证失效，届时将无法刷开地铁验票闸机。
 
@@ -2340,7 +2380,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 据越通社报道，当地时间12月14日下午，在美国迈阿密举行的二十国集团（G20）峰会间隙，越南党中央总书记、国家主席苏林会见了法国总统埃马纽埃尔·马克龙（Emmanuel Macron）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg&q=75"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_15/potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-tong-thong-phap-emmanuel-macron-786-9592.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南党中央总书记、国家主席苏林在G20峰会间隙会见法国总统马克龙。图自越通社</em></p>
 
 苏林总书记、国家主席高度评价法国在国际事务和包括G20在内的多边机制中发挥的重要作用及作出的积极贡献。他表示，越南愿同法国一道，继续推动双边关系深入发展，尽快落实两国领导人达成的共识，并积极拓展符合两国共同利益和各自优势的务实合作。
 
@@ -2355,32 +2395,6 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 两国领导人一致认为，应加快落实双方高层达成的各项承诺和协议，尽早将合作共识转化为具体成果，为两国人民和企业带来实实在在的利益。
 
 標籤：越南、苏林、党中央总书记、国家主席、美国、迈阿密、二十国集团（G20）峰会、法国、总统、埃马纽埃尔·马克龙（Emmanuel Macron）
-
-
----
-### 越南与美国签署联合声明 宣布结束对等贸易协定谈判
-
-*2026-12-15 08:30*
-
-据越通社报道，当地时间12月14日下午，值二十国集团（G20）峰会在美国佛罗里达州迈阿密举行之际，越南党中央总书记、国家主席苏林与美国总统唐纳德·特朗普共同签署《越南与美国关于结束公平、对等和平衡贸易协定（ART）谈判的联合声明》。双方将继续推进后续工作，争取尽早正式签署协定。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_15%2Fpotal-viet-nam-va-hoa-ky-ky-tuyen-bo-chung-hoan-tat-dam-phan-hiep-dinh-thuong-mai-art-9220436-4155-8636.jpg&q=75"></div><p align="center"><em>越南党中央总书记、国家主席苏林与美国总统特朗普。图自越通社</em></p>
-
-在签署仪式上发表讲话时，特朗普总统高度评价苏林总书记、国家主席的领导力，并强调两国领导人之间的相互理解。特朗普总统指出，越南是美国第七大贸易伙伴，两国经贸合作给双方人民带来了巨大福祉。
-
-特朗普总统表示，该协定具有历史性和突破性意义，有助于解决双边贸易关系中的结构性问题，推动建立更加稳固、可持续的经济伙伴关系。他说，这是一项对越南和美国而言均堪称“黄金标准”的贸易协议，标志着两国关系开启新的篇章。
-
-他还强调，双方已就市场开放、消除贸易壁垒和加强知识产权保护等达成共识，并介绍了双边合作取得的具体成果，包括越南企业采购美国农产品和波音飞机以及双方在越南开展飞机发动机维修合作等。此外，两国在民用核能和超级智能领域的合作也取得新进展。特朗普总统表示，双方将加快完成剩余工作，推动协定尽早正式签署，并相信这将成为两国友好合作关系迈向新发展阶段的重要起点。
-
-苏林总书记、国家主席指出，联合声明的签署是越美关系发展进程中的重要历史里程碑，不仅为双方拓展合作空间创造了新的机遇，也为推动两国经贸关系稳定、务实、高效和可持续发展奠定了基础，将为两国人民和企业带来切实利益，并助力落实越美全面战略伙伴关系框架。此次签署恰逢《越美双边贸易协定》（BTA）生效25周年，更具特殊意义。
-
-苏林总书记、国家主席表示，越南拥有超过1亿人口的市场，对美国投资以及高科技、高附加值产品有着巨大需求。目前，越南企业已与美国合作伙伴签署总额近1400亿美元的商业合同，其中采购和租赁波音飞机的合同总额近1000亿美元。
-
-苏林总书记、国家主席强调，越南将继续为美国企业在越南长期投资经营创造有利条件，并与美国密切合作，推动双边贸易朝着平衡、协调、互利共赢的方向发展。
-
-值此机会，苏林总书记、国家主席诚挚邀请特朗普总统对越南进行国事访问并出席2027年亚太经合组织（APEC）领导人会议，同时欢迎美国企业赴越考察，积极寻找投资经营合作机遇。
-
-標籤：越南、苏林、党中央总书记、国家主席、二十国集团（G20）峰会、美国、佛罗里达州、迈阿密市、总统、唐纳德·特朗普
 
 
 ---
@@ -2562,13 +2576,13 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 12月22日，安江省人委会办公厅表示，安江省人委会主席胡文孟已指导，力争将朱笃—芹苴—滀臻高速公路项目途经安江省辖区路段在2027年丁未春节前通车。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_22%2F1-thi-cong-cao-toc-8557-5805.jpg&q=75"></div><p align="center"><em>45号发包所属的高速公路路面正在铺设沥青。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_22/1-thi-cong-cao-toc-8557-5805.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>45号发包所属的高速公路路面正在铺设沥青。</em></p>
 
 12月22日，记者在943号省道交通枢纽区域（安江省定美乡辖区）进行实地记录，工人们正加紧进行高速公路路面沥青铺设工程。施工采取分段推进的方式，朝芹苴市方向展开。施工现场还有许多工人正在施工建设边坡、护栏及围栏等工程……
 
 至于在91号国道交通枢纽区域（位于永济坊0+314公里处），承包商正进行路面收尾施工，车道标线及指示牌等设施也已接近安装完毕。车辆目前可从该路段通行，驶向安江省盛美西乡ĐT 945号路交通枢纽。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_22%2F2-thi-cong-cao-toc-5566-153.jpg&q=75"></div><p align="center"><em>2-thi-cong-cao-toc.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_22/2-thi-cong-cao-toc-5566-153.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2-thi-cong-cao-toc.jpg</em></p>
 
 压路机正在施工高速公路路面。
 
@@ -2586,7 +2600,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 据越通社报道，值此2026年圣诞节之际，12月22日上午，越南祖国阵线和中央各群众团体党委专职副书记赵才荣走访慰问了越南天主教团结委员会并致以节日祝福。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_22%2Fcong-giao-2058-3076.jpeg&q=75"></div><p align="center"><em>越南祖国阵线和中央各群众团体党委专职副书记赵才荣走访慰问越南天主教团结委员会并致以节日祝福。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_22/cong-giao-2058-3076.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南祖国阵线和中央各群众团体党委专职副书记赵才荣走访慰问越南天主教团结委员会并致以节日祝福。</em></p>
 
 越南祖国阵线和中央各群众团体党委专职副书记赵才荣向越南祖国阵线中央委员会兼职副主席、越南天主教团结委员会主席约瑟·陈春孟牧师，以及各位神父、神职人员、信教家庭和全体天主教同胞致以美好祝愿。
 
@@ -2606,11 +2620,11 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 12月22日上午，胡志明市棋盘坊党部执委会举行第15次会议，总结2026年任务执行情况，并提出2027年的重点方向和措施。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_22%2Fphuong-ban-co-2956-6687.jpg&q=75"></div><p align="center"><em>棋盘坊向家境贫困居民赠送慰问ì品。图：泰芳</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_22/phuong-ban-co-2956-6687.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>棋盘坊向家境贫困居民赠送慰问ì品。图：泰芳</em></p>
 
 胡志明市市委常务处委员、市委组织处主任范成坚出席会议并发表指导讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_22%2Fphuong-ban-co-1-9016-9273.jpg&q=75"></div><p align="center"><em>phuong-ban-co-1.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_22/phuong-ban-co-1-9016-9273.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>phuong-ban-co-1.jpg</em></p>
 
 棋盘坊党委书记阮成南在会议上发表讲话。图：泰芳
 
@@ -2618,7 +2632,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 在取得上述成果的同时，棋盘坊党委书记也坦率指出，国家财政预算收入仅达获责成的预算额的88.3%；居民参加医保和社保的比例尚未达到要求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_22%2Fphuong-ban-co-2-2586-9488.jpg&q=75"></div><p align="center"><em>phuong-ban-co-2.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_22/phuong-ban-co-2-2586-9488.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>phuong-ban-co-2.jpg</em></p>
 
 胡志明市市委组织处主任范成坚在会议上发表指导讲话。图：泰芳
 
@@ -2718,7 +2732,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 12月22日清晨，胡志明市的天气较前几日凉爽宜人，多个地区气温降至约23摄氏度。清晨的凉爽天气，让外出锻炼、上班和上学的民众感到舒适。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_22/thoitiet4-7522-1907.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡志明市清晨凉爽宜人，傍晚和夜间谨防雷阵雨。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_22%2Fthoitiet4-7522-1907.jpg&q=75"></div><p align="center"><em>胡志明市清晨凉爽宜人，傍晚和夜间谨防雷阵雨。</em></p>
 
 据南部气象水文台消息，来自北方的增强冷空气继续向南扩散，对胡志明市及南部各省市的天气产生轻微影响。此次冷空气影响期间，夜间和清晨气温较前几日下降约1至2摄氏度，天气更加舒适。不过，白天胡志明市仍有强烈阳光，傍晚和夜间可能出现反季节雷阵雨。
 
@@ -2733,37 +2747,3 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 民众参加户外娱乐和圣诞庆祝活动时，应经常关注天气预报信息，主动防范突发雷阵雨。此外，晴朗干燥的天气仍会增加居民区、生产和经营场所发生火灾及爆炸事故的风险。
 
 標籤：胡志明市、12月22日、天气预报、南部气象水文台、增强冷空气、反季节雷阵雨、昼夜温差、圣诞节、强降雨、火灾风险
-
-
----
-### 越南能源安全保障面临“试金石”考验
-
-*2026-12-22 08:15*
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_21/potal-nhieu-du-an-dien-gio-tai-ca-mau-duoc-phe-duyet-chu-truong-dau-tu-9013431-9562-2001.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>位于金瓯省永厚乡的和平2-1号风电厂和和平4号风电厂效果图。图自越通社</em></p>
-
-据越通社报道，2026年，中东冲突持续发酵，国际成品油市场风险加剧，成为检验越南能源调控能力、保障国家能源安全的一场考验。面对复杂多变的形势，越南通过实施多层次稳定措施，充分发挥党和政府的领导作用，加强各部委、行业间的协调配合，推动能源骨干企业积极应对，有效保障了能源供应稳定，为抑制通胀、保持宏观经济稳定发挥了积极作用。
-
-党中央政治局在2025年9月3日颁布的《关于到2030年保障国家能源安全及2045年愿景的第70号《决议》中，确立了主动作为、未雨绸缪地防范的思维，并提出“牢牢保障国家能源安全是基础，能源必须先行一步”的观点。2026年第一季度能源危机风险加剧之际，政治局于2026年3月20日继续发布第14号《结论》，要求在任何情况下都必须确保成品油供应，绝不允许供应链中断。
-
-在此基础上，越南政府部署了多项调控举措：2026年3月6日发布的第36号《决议》为越南国家工业与能源集团（Petrovietnam）在原油买卖、进出口方面赋予了更大自主权，并建立了灵活的价格调整机制；2026年3月19日发布的第55号《决议》进一步完善了随市场波动的成品油价格调控机制；2026年3月11日签发的第22号电文强调严防供应断链；2026年3月4日颁布的第385号《决定》成立了国家能源安全保障工作组，建立了跨部门协调机制。
-
-在调控供应和价格的同时，国会和政府还针对汽油、柴油和航空燃油实施了优惠进口关税、环境保护税、增值税及特别消费税等税收措施，并向成品油价格平抑基金提供财政预算垫付。2026年3月26日，政府总理颁布第482号《决定》，对相关税率作出临时规定；3月27日，又颁布第483号《决定》，向工商部追加2026年财政预算支出8万亿元，用于垫付成品油价格平抑基金。
-
-面对国际油价及越盾兑美元汇率波动，国会于2026年4月12日通过2026年第19号《决议》，对汽油、柴油和航空燃油税收作出若干规定。政府继续延长部分优惠进口关税、环境保护税和增值税税率的适用期限，并规定自2026年11月1日至2027年3月31日期间，各类汽油的特别消费税税率均为0%。此前，政府和工贸部还指示自2026年6月1日起在全国范围内推进生物汽油替代矿物汽油。
-
-紧扣中央指示，工商部要求全力保障供应、维持分销系统畅通运行，并责成各主力进口企业严格执行进口配额，杜绝局部短缺。得益于上述调控措施，越南国内市场供应得到切实保障，目前越南成品油价格在周边接壤国家中处于较低水平。
-
-越南石油协会（VINPA）主席裴玉宝博士指出，成品油类商品在居民消费价格指数（CPI）一篮子商品中的权重占4.53%，其中汽油单独占4.49%。将汽油特别消费税降至0%，既切实减轻了民众负担，又为控制通胀和稳定宏观经济提供了有力支撑。
-
-据财政部统计局数据显示，2026年11月越南CPI同比增长3.14%，创2026年2月以来最低水平。11月燃料价格同比增长5.04%，而前一个月曾同比上涨35.03%；零售成品油价格下降约17%—26%，加之汽油特别消费税下调，有效降低了运输、物流和生产成本。电价下调2%，预计为经济节约成本约1.5万亿元。总体来看，前11个月CPI同比增长4.44%，紧贴国会下达的约4.5%的目标。
-
-在企业层面，越南国家工业与能源集团保持榕桔和宜山两座炼油厂稳定、连续且超负荷运行。当宜山炼化厂主要来自科威特的原油供应因中东冲突受阻时，越南国家工业与能源集团积极与国际合作伙伴对接补充油源，协助宜山炼油化工有限责任公司（NSRP）增签购油合同；同时提出拓宽供应渠道的机制，并建议暂停原油出口以优先保障国内炼化需求。
-
-在贸易与分销环节，越南石油总公司（PVOIL）实现进口来源多元化，并自2026年4月起在全系统提前推广销售E5和E10生物汽油，早于全国统一实施时间节点。越南炼油石化总公司（BSR）将榕桔炼油厂负荷维持在设计产能的120%以上，同时配合恢复并运营榕桔生物燃料厂，保障E10汽油调配所需的乙醇原料供应，助力减少对进口燃料的依赖。
-
-越南油气协会主席阮国十博士认为，越南国家工业与能源集团建立了涵盖油气开采、炼化和销售的完整产业链，有效降低了越南对能源进口的依赖，减轻了贸易收支、汇率和外汇储备面临的压力。同时，在国际能源价格上涨的情况下，各炼油厂和燃气发电厂保持稳定运行，也有助于控制企业生产经营成本，减轻能源价格上涨对经济的影响。
-
-经济专家吴智龙副教授指出，越南需通过实现供应来源、进口市场、合作伙伴及运输通道多元化，不断提升自主能力和抵御外部冲击的韧性；全面增强开采、炼化、储备和分销能力，倡导节约高效用能并逐步发展新能源。同时，要进一步完善针对战略领域主力国有企业的体制机制和政策，为企业自主制定战略、开展投资、筹集与配置资源、选择合作伙伴以及推进符合发展导向的项目创造有利条件。
-
-標籤：越南、能源安全、中东冲突、国际成品油市场、越南国家工业与能源集团、Petrovietnam、汽油特别消费税、CPI、生物汽油、西贡解放日报

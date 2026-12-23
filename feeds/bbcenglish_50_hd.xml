@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-23T02:35:21+00:00</updated>
+  <updated>2026-12-23T02:59:01+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -161,6 +161,16 @@
     <published>2026-12-23T00:24:28+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/crd66qx9q6w3o</id>
+    <title>The Papers: 'Is any woman safe?' and 'Solstice lights up Stonehenge'</title>
+    <updated>2026-12-23T02:59:01+00:00</updated>
+    <content type="html"><![CDATA[<p>Many papers still focus on Joanne Young's case, while others reflect on Winter Solstice celebrations.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/crd66qx9q6w3o"/>
+    <summary>Many papers still focus on Joanne Young's case, while others reflect on Winter Solstice celebrations.</summary>
+    <published>2026-12-23T02:59:01+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo</id>
     <title>Inside Trump's $25m deal to buy American Red Cross building</title>
     <updated>2026-12-22T23:17:10+00:00</updated>
@@ -169,16 +179,6 @@
     <link href="https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo"/>
     <summary>The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving.</summary>
     <published>2026-12-22T23:17:10+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cx5yy8ep0plpo</id>
-    <title>Things we learned (and some we didn't) in The Legend of Zelda movie trailer</title>
-    <updated>2026-12-22T17:18:30+00:00</updated>
-    <content type="html"><![CDATA[<p>The live-action adaptation of The Legend of Zelda, based on the Nintendo series, is in cinemas in April.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cx5yy8ep0plpo"/>
-    <summary>The live-action adaptation of The Legend of Zelda, based on the Nintendo series, is in cinemas in April.</summary>
-    <published>2026-12-22T17:18:30+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwlym70y08n7o</id>

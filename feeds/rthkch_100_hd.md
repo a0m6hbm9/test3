@@ -1,3 +1,21 @@
+### 工業傷亡權益會：今年共100人因工死亡其中54宗為猝死
+
+*2026-12-23 11:03*
+
+added by RTHK
+
+工業傷亡權益會：今年共100人因工死亡其中54宗為猝死
+
+2026-12-23 HKT 11:03
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882560_1_20261223111418.jpg?w=1200&ssl=1&quality=75"></div>
+
+根據工業傷亡權益會統計，今年共有100人，包括自僱及受僱的人士因工死亡，其中54宗為猝死個案，46宗屬其他類型意外。（李俊傑攝）
+
+根據工業傷亡權益會統計，今年共有100人，包括自僱及受僱的人士因工死亡，其中54宗為猝死個案，46宗屬其他類型意外，當中建造業佔最多，佔超過四成。死亡個案總數較去年統計的125人少，但仍屬於偏高水平。 工權會根據傳媒報道及個案轉介等方法自行統計。其中建造業發生的43宗致命個案中，猝死個案佔17宗，意外佔26宗，其中11宗涉及裝修及維修工程。記錄中亦有15宗死亡個案涉及高處墮下。會方亦接獲2宗懷疑與暑熱相關的猝死個案，認為現時熱疾病相關的猝死要被認定為工傷極為困難，建議檢討及改善現行機制，包括將熱疾病納入職業病範圍。 工權會按勞工處新聞公報，統計涉及致命職業意外違反職安例、在2022年至2026年期間判罰的個案，顯示整體判罰金額有所上升。而職安健條例修訂後，簡易程序罪行的檢控時限已由半年延長至九個月，相信當局應有足夠時間調查、蒐集證據及提出檢控。 會方認為，從源頭預防事故、實現「零意外」，是社會共同目標。相信要減少悲劇，除了政府完善法例及業界改善管理外，推動安全教育至關重要。 編輯：譚佩貞
+
+
+---
 ### 日股半日跌逾1%
 
 *2026-12-23 10:40*
@@ -6,7 +24,7 @@ added by RTHK
 
 2026-12-23 HKT 10:40
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882559_1_20261223103806.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882559_1_20261223103806.jpg?w=1200&ssl=1&quality=75"></div>
 
 日經平均指數半日報60341點，跌671點，跌幅1.1%。（法新社資料圖片）
 
@@ -22,7 +40,7 @@ added by RTHK
 
 2026-12-23 HKT 10:32
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882553_1_20261223095803.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882553_1_20261223095803.jpg?w=1200&ssl=1&quality=75"></div>
 
 日本央行10月議息會議紀錄顯示，委員一致認為有必要繼續加息。（法新社資料圖片）
 
@@ -52,7 +70,7 @@ added by RTHK
 
 2026-12-23 HKT 10:30
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882557_1_20261223102852.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882557_1_20261223102852.jpg?w=1200&ssl=1&quality=75"></div>
 
 恒生指數升幅擴大至逾500點，一度升穿22800點水平。（港台圖片）
 
@@ -70,7 +88,7 @@ added by RTHK
 
 2026-12-23 HKT 10:28
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882556_1_20261223102836.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882556_1_20261223102836.jpg?w=1200&ssl=1&quality=75"></div>
 
 奇連伊士活逝世，享年96歲。(路透社資料圖片)
 
@@ -88,7 +106,7 @@ added by RTHK
 
 2026-12-23 HKT 10:24
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882546_2_20261223102503.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882546_2_20261223102503.jpg?w=1200&ssl=1&quality=75"></div>
 
 證監會葉志衡表示，黑客不會放假，呼籲持牌機構在節日期間保持警覺。（港台圖片）
 
@@ -104,7 +122,7 @@ added by RTHK
 
 2026-12-23 HKT 10:11
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882554_1_20261223100734.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882554_1_20261223100734.jpg?w=1200&ssl=1&quality=75"></div>
 
 恒生指數較早時報22639點，升409點，升幅1.84%。（港台圖片）
 
@@ -1665,17 +1683,3 @@ added by RTHK
 上證指數較早時報3625點，升不足1點。（港台圖片）
 
 滬深股市初段變動不大。 上證指數較早時報3625點，升不足1點。 深證成份指數報10847點，升14點，升幅0.13%。 創業板指數報2372點，升6點，升幅0.29%。 編輯：方嘉莉
-
-
----
-### 寒冷天氣警告取消
-
-*2026-12-22 09:47*
-
-added by RTHK
-
-2026-12-22 HKT 09:47
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882425_1_20261222094752.jpg&q=75"></div><p align="center"><em>寒冷天氣警告取消</em></p>
-
-寒冷天氣警告在早上9時45分取消。 編輯︰張萬燕

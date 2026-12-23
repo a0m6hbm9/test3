@@ -118,19 +118,19 @@ As of early December, organising surrogacy or recruiting surrogates in Georgia i
 
 
 ---
+### The Papers: 'Is any woman safe?' and 'Solstice lights up Stonehenge'
+
+*2026-12-23 02:59*
+
+Many papers still focus on Joanne Young's case, while others reflect on Winter Solstice celebrations.
+
+
+---
 ### Inside Trump's $25m deal to buy American Red Cross building
 
 *2026-12-22 23:17*
 
 The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving.
-
-
----
-### Things we learned (and some we didn't) in The Legend of Zelda movie trailer
-
-*2026-12-22 17:18*
-
-The live-action adaptation of The Legend of Zelda, based on the Nintendo series, is in cinemas in April.
 
 
 ---
