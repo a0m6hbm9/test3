@@ -326,8 +326,6 @@ noindex /noindex /noindex
 
 卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=1200&ssl=1&quality=75"></div>
-
 
 ---
 ### “世界在求合作，我们却陷在冲突里“卢卡申科谈为何尽快实现和平很重要
@@ -403,6 +401,8 @@ Tuesday, 22 December 2026
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797961445_50487_medium.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797960352_50486_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797956465_50484_medium.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797954108_50482_medium.jpg&q=75"></div>
 
@@ -527,6 +527,8 @@ noindex /noindex /noindex
 总统冰球队赢得共和国冰球联盟新赛季第二场比赛
 
 卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
+
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -728,6 +730,8 @@ noindex /noindex /noindex
 
 卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
 
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=1200&ssl=1&quality=75"></div>
+
 
 ---
 ### 谢尔盖延科谈与古巴议员合作：重要的是将政治信任转化为具体成果
@@ -822,9 +826,9 @@ Tuesday, 22 December 2026
 
 众议院议长表示相信，议会间委员会将成为有效、常设的机制。每项通过的决定都应带来益处，在不同项目中得到落实。
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797959920_50490_medium.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797959920_50490_medium.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797959745_50489_medium.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000020_1797959745_50489_medium.jpg&q=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000020_1797960270_50492_medium.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -852,11 +856,13 @@ noindex /noindex /noindex
 
 
 ---
-### 卢卡申科谈帕希尼扬在圣彼得堡峰会上的意外指责：“我们从未与亚美尼亚交战”
+### 卢卡申科表示，如果不考虑白俄罗斯的利益，就无法保障俄罗斯的安全
 
-*2026-12-22 19:43｜更新：2026-12-22 21:45*
+*2026-12-22 19:00｜更新：2026-12-22 19:21*
 
 Tuesday, 22 December 2026
+
+文化部：哪些国家和城市的剧目来白俄罗斯演出，白俄罗斯剧团又去哪里巡演
 
 尼日利亚首家公司获准参与白俄罗斯通用商品交易所交易
 
@@ -870,13 +876,11 @@ Tuesday, 22 December 2026
 
 谢尔盖延科谈与古巴议员合作：重要的是将政治信任转化为具体成果
 
-文化部：哪些国家和城市的剧目来白俄罗斯演出，白俄罗斯剧团又去哪里巡演
-
 卢卡申科：不能没有欧洲参与就讨论欧洲安全
 
 卢卡申科谈帕希尼扬在圣彼得堡峰会上的意外指责：“我们从未与亚美尼亚交战”
 
-卢卡申科谈欧亚经济联盟领导人关于亚美尼亚公投时间的决定
+卢卡申科谈欧亚经济联盟领导人关于亚美尼亚公投期限的决定
 
 卢卡申科表示，如果不考虑白俄罗斯的利益，就无法保障俄罗斯的安全
 
@@ -910,21 +914,17 @@ Tuesday, 22 December 2026
 
 卢卡申科：经济稳定发展与民众生活舒适度很大程度上取决于能源工作者
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797960352_50486_big.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797956465_50484_big.jpg&q=75"></div>
 
-白通社圣彼得堡12月22日电 白通社记者报道，白俄罗斯总统亚历山大·卢卡申科在圣彼得堡欧亚经济联盟峰会期间应记者请求，评论了亚美尼亚总理尼科尔·帕希尼扬对他的意外指责。
+白通社圣彼得堡12月22日电 白通社记者报道，俄罗斯总统亚历山大·卢卡申科在圣彼得堡回答记者提问时表示，俄罗斯与欧洲之间关于新安全方案的讨论必须考虑到白俄罗斯的利益。
 
-白俄罗斯国家元首被问及是否已与亚美尼亚总理和解。他说：“我们没和他打过仗。你们看到了，这是意外声明（白通社注：尼科尔·帕希尼扬的）。你们也明白这些声明针对谁。刺痛白俄罗斯是公认的做法。这是不对的。何况我们从未对亚美尼亚发动战争。他们是我们的兄弟，是我们的朋友。所有国家元首，尤其是俄罗斯总统和白俄罗斯总统，对亚美尼亚人的态度都是最正确的。帕希尼扬方面发出这种意外声明。虽然我知道问题在哪。需要指责某人，需要找到罪人。我在小范围内以男人的方式对他说，不要到亚美尼亚之外去找罪人，你们要在自己那里找造成当前局面的罪人。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2F4801-2_result.jpg&q=75"></div>
-
-亚历山大·卢卡申科补充说：“缺乏经验、其他不明原因导致形成这种局面。那你（白通社注：指尼科尔·帕希尼扬）为什么无视对亚美尼亚至关重要的原则性问题，开始‘开玩笑’，说得直白点。我举了他那场聚会（白通社注：指2026年5月议会选举前不久在亚美尼亚举行的有欧洲一些领导人参加的国际活动）的例子。让亚美尼亚人别生我的气。我不觊觎他们的主权。但这类问题必须更谨慎小心。”
-
-白俄罗斯领导人最后说：“我再次强调，他对白俄罗斯的这种言论和指责不体面。我尽可能作了回应。”
+白俄罗斯总统说道;“我认为，如果没有白俄罗斯的参与，俄罗斯不可能获得任何安全保障（白俄罗斯通讯社注）。在这方面，俄罗斯和白俄罗斯是一个整体，尤其是在安全方面。我可以列举很多例子和事实。但你们很清楚这一点。我们是一个统一的联盟，共享武器等等。那么，我们怎么能单独谈论俄罗斯或白俄罗斯的安全呢？不能。就我们的安全而言，它们是一个整体。因此，你们完全正确：俄罗斯的安全需要讨论和决策，而这些讨论和决策必须考虑到我们的利益。”
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797964390_50493_medium.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797961445_50487_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797960352_50486_medium.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797954108_50482_medium.jpg&q=75"></div>
 
@@ -949,6 +949,8 @@ noindex /noindex /noindex
 总统冰球队赢得共和国冰球联盟新赛季第二场比赛
 
 卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
+
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -1024,11 +1026,13 @@ Tuesday, 22 December 2026
 
 白俄罗斯总统指出，这不会有什么结果，“在这种压力下泽连斯基不会下台”。他最后说：“也许应该对特朗普、普京、对我、对其他人谈这个。但问题不在这里。所有想要和平的人都应尝试与他正常交谈。首先是欧洲人。”
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1797964390_50493_medium.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797964390_50493_medium.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1797961445_50487_medium.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797961445_50487_medium.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1797960352_50486_medium.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797960352_50486_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797956465_50484_medium.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797955116_50483_medium.jpg&q=75"></div>
 
@@ -1051,6 +1055,8 @@ noindex /noindex /noindex
 总统冰球队赢得共和国冰球联盟新赛季第二场比赛
 
 卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
+
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=1200&ssl=1&quality=75"></div>
 
 
 ---
@@ -1127,6 +1133,8 @@ Tuesday, 22 December 2026
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797961445_50487_medium.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797960352_50486_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797956465_50484_medium.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797954108_50482_medium.jpg&q=75"></div>
 
@@ -1246,11 +1254,13 @@ Tuesday, 22 December 2026
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FGOR_3686_result-1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1797964390_50493_medium.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797964390_50493_medium.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797961445_50487_medium.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1797960352_50486_medium.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797960352_50486_medium.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797956465_50484_medium.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1797954108_50482_medium.jpg&q=75"></div>
 
@@ -1377,3 +1387,5 @@ noindex /noindex /noindex
 总统冰球队赢得共和国冰球联盟新赛季第二场比赛
 
 卢卡申科称国家安全有三面盾牌，并指出该领域的风险和挑战
+
+<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/banners/000200_e6643cacd6a5dd1286f691bb59ac4509_work.jpg?w=1200&ssl=1&quality=75"></div>

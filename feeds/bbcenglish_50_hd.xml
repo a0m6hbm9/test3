@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-23T02:59:01+00:00</updated>
+  <updated>2026-12-23T04:11:17+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -12,7 +12,7 @@
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cle0xl2xxx7o</id>
-    <title>Clint Eastwood: Giant of American cinema who spent decades at the top</title>
+    <title>Clint Eastwood: The Man With No Name who became a giant of American cinema</title>
     <updated>2026-12-23T02:27:39+00:00</updated>
     <content type="html"><![CDATA[<p>Eastwood led the revival of the western genre and proved himself just as successful behind the camera.
 </p>]]></content>
@@ -51,14 +51,14 @@
     <published>2026-12-22T19:01:53+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/c9lyylzgen4xo</id>
-    <title>What we know about Ukraine's new ballistic missile</title>
-    <updated>2026-12-22T20:04:03+00:00</updated>
-    <content type="html"><![CDATA[<p>President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.
+    <id>https://www.bbc.co.uk/news/articles/cqgkk722013zo</id>
+    <title>Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire</title>
+    <updated>2026-12-23T03:54:52+00:00</updated>
+    <content type="html"><![CDATA[<p>In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/c9lyylzgen4xo"/>
-    <summary>President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.</summary>
-    <published>2026-12-22T20:04:03+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cqgkk722013zo"/>
+    <summary>In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.</summary>
+    <published>2026-12-23T03:54:52+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o</id>
@@ -69,16 +69,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o"/>
     <summary>In his first meeting with the US president, the new Israeli prime minister described Trump as the "best friend of Israel".</summary>
     <published>2026-12-23T02:16:02+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/weather/articles/ck300l8rm0reo</id>
-    <title>Exceptionally mild weather could break Christmas temperature records</title>
-    <updated>2026-12-23T01:32:25+00:00</updated>
-    <content type="html"><![CDATA[<p>Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/weather/articles/ck300l8rm0reo"/>
-    <summary>Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.</summary>
-    <published>2026-12-23T01:32:25+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmn00er4ddzzo</id>
@@ -99,6 +89,16 @@
     <link href="https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo"/>
     <summary>Look back at some of the most striking photographs sent in by BBC Weather Watchers.</summary>
     <published>2026-12-23T00:10:34+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/videos/c9lyylzgen4xo</id>
+    <title>What we know about Ukraine's new ballistic missile</title>
+    <updated>2026-12-22T20:04:03+00:00</updated>
+    <content type="html"><![CDATA[<p>President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/c9lyylzgen4xo"/>
+    <summary>President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.</summary>
+    <published>2026-12-22T20:04:03+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqrkkd74gl1yo</id>
@@ -141,6 +141,16 @@
     <published>2026-12-23T00:44:43+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqrkg3pj5157o</id>
+    <title>Lily Collins hints Emily in Paris could return after final series</title>
+    <updated>2026-12-23T04:06:40+00:00</updated>
+    <content type="html"><![CDATA[<p>After six years of berets, pastries and selfies, Emily in Paris is sashaying into its last season.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqrkg3pj5157o"/>
+    <summary>After six years of berets, pastries and selfies, Emily in Paris is sashaying into its last season.</summary>
+    <published>2026-12-23T04:06:40+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cqde1z6jp0ywo</id>
     <title>The night of football violence outside Villa Park that took three years to unpick</title>
     <updated>2026-12-23T01:39:26+00:00</updated>
@@ -149,16 +159,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cqde1z6jp0ywo"/>
     <summary>Officers relive the violence outside Villa Park and explain the three-year investigation.</summary>
     <published>2026-12-23T01:39:26+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cw7727lxj6v6o</id>
-    <title>Surrogacy ban in Georgia leaves couples racing to save their embryos</title>
-    <updated>2026-12-23T00:24:28+00:00</updated>
-    <content type="html"><![CDATA[<p>As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw7727lxj6v6o"/>
-    <summary>As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.</summary>
-    <published>2026-12-23T00:24:28+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/crd66qx9q6w3o</id>
@@ -171,6 +171,16 @@
     <published>2026-12-23T02:59:01+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cw7727lxj6v6o</id>
+    <title>Surrogacy ban in Georgia leaves couples racing to save their embryos</title>
+    <updated>2026-12-23T00:24:28+00:00</updated>
+    <content type="html"><![CDATA[<p>As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cw7727lxj6v6o"/>
+    <summary>As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.</summary>
+    <published>2026-12-23T00:24:28+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo</id>
     <title>Inside Trump's $25m deal to buy American Red Cross building</title>
     <updated>2026-12-22T23:17:10+00:00</updated>
@@ -181,14 +191,14 @@
     <published>2026-12-22T23:17:10+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cwlym70y08n7o</id>
-    <title>Seven of the biggest scientific discoveries this year - and an exclusive reveal</title>
-    <updated>2026-12-22T01:03:42+00:00</updated>
-    <content type="html"><![CDATA[<p>From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate.
+    <id>https://www.bbc.co.uk/weather/articles/ck300l8rm0reo</id>
+    <title>Exceptionally mild weather could break Christmas temperature records</title>
+    <updated>2026-12-23T01:32:25+00:00</updated>
+    <content type="html"><![CDATA[<p>Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cwlym70y08n7o"/>
-    <summary>From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate.</summary>
-    <published>2026-12-22T01:03:42+00:00</published>
+    <link href="https://www.bbc.co.uk/weather/articles/ck300l8rm0reo"/>
+    <summary>Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.</summary>
+    <published>2026-12-23T01:32:25+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo</id>
@@ -231,6 +241,26 @@
     <published>2026-12-19T15:32:24+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c935ry5zke5o</id>
+    <title>Coffee, cake and 'terrified' cats: Former Kitty Cafe staff speak out</title>
+    <updated>2026-12-23T04:11:17+00:00</updated>
+    <content type="html"><![CDATA[<p>Former staff from a chain of cat cafes have accused the business of mistreating the animals.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c935ry5zke5o"/>
+    <summary>Former staff from a chain of cat cafes have accused the business of mistreating the animals.</summary>
+    <published>2026-12-23T04:11:17+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo</id>
+    <title>UK renews calls for release of Jimmy Lai following reports of hospitalisation</title>
+    <updated>2026-12-23T02:01:15+00:00</updated>
+    <content type="html"><![CDATA[<p>Jimmy Lai's family have repeatedly warned about his deteriorating health over his years spent behind bars.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo"/>
+    <summary>Jimmy Lai's family have repeatedly warned about his deteriorating health over his years spent behind bars.</summary>
+    <published>2026-12-23T02:01:15+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cm700wj5n2n1o</id>
     <title>Rapper 50 Cent pardoned of drug-related crimes he committed at 19</title>
     <updated>2026-12-22T22:37:13+00:00</updated>
@@ -263,12 +293,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/crn88j3z3w00o</id>
     <title>Severe weather threatens busy US holiday travel</title>
-    <updated>2026-12-23T00:07:08+00:00</updated>
+    <updated>2026-12-23T03:45:09+00:00</updated>
     <content type="html"><![CDATA[<p>Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/crn88j3z3w00o"/>
     <summary>Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.</summary>
-    <published>2026-12-23T00:07:08+00:00</published>
+    <published>2026-12-23T03:45:09+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwy7780gjj2do</id>
@@ -279,26 +309,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cwy7780gjj2do"/>
     <summary>Many viewers were angered that the scene was only shown on screens branded as Disney's premium format.</summary>
     <published>2026-12-22T12:51:13+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/crkgg98k2j7eo</id>
-    <title>PM says smartphones for young children like giving them cigarettes</title>
-    <updated>2026-12-22T11:33:04+00:00</updated>
-    <content type="html"><![CDATA[<p>Andy Burnham says new guidance will help parents who are facing pressure to buy their young children phones.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/crkgg98k2j7eo"/>
-    <summary>Andy Burnham says new guidance will help parents who are facing pressure to buy their young children phones.</summary>
-    <published>2026-12-22T11:33:04+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o</id>
-    <title>Six members of Maradona's medical team guilty of contributing to his death</title>
-    <updated>2026-12-22T17:58:06+00:00</updated>
-    <content type="html"><![CDATA[<p>Maradona died while recovering at home from brain surgery to remove a blood clot.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o"/>
-    <summary>Maradona died while recovering at home from brain surgery to remove a blood clot.</summary>
-    <published>2026-12-22T17:58:06+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo</id>

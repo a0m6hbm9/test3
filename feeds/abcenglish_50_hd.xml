@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-23T03:39:36+00:00</updated>
+  <updated>2026-12-23T04:29:16+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,66 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/cooks-river-stench-keeping-sydney-residents-awake/107532128</id>
+    <title>Wastewater blockage leads to 'unpleasant' smell that woke riverside Sydney residents</title>
+    <updated>2026-12-23T04:29:16+00:00</updated>
+    <author>
+      <name>Declan Bowring</name>
+    </author>
+    <content type="html"><![CDATA[<p>Sydney Water says it has located and remedied the source of an unpleasant stench that has been noticed across several suburbs along the Cooks River in the city's south-west.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/cooks-river-stench-keeping-sydney-residents-awake/107532128"/>
+    <summary>Sydney Water says it has located and remedied the source of an unpleasant stench that has been noticed across several suburbs along the Cooks River in the city's south-west.</summary>
+    <category term="Pollution"/>
+    <published>2026-12-23T04:29:16+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/nsw-government-rejects-moratorium-waste-energy-projects/107531608</id>
+    <title>Backlash sparked as NSW rejects calls for moratorium on waste incinerators</title>
+    <updated>2026-12-23T04:21:34+00:00</updated>
+    <author>
+      <name>Hamish Cole</name>
+    </author>
+    <content type="html"><![CDATA[<p>The NSW government rejects a parliamentary inquiry's recommendation for a moratorium on waste-to-energy technology as it looks for ways to deal with red-bin rubbish.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/nsw-government-rejects-moratorium-waste-energy-projects/107531608"/>
+    <summary>The NSW government rejects a parliamentary inquiry's recommendation for a moratorium on waste-to-energy technology as it looks for ways to deal with red-bin rubbish.</summary>
+    <category term="Recycling and Waste Management"/>
+    <category term="Energy Policy"/>
+    <published>2026-12-23T04:21:34+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/janika-simon-russell-strong-liver-transplant-reunion/107531528</id>
+    <title>Man flown to Australia as baby for transplant reconnects with lifesaving surgeon</title>
+    <updated>2026-12-23T04:02:08+00:00</updated>
+    <author>
+      <name>Ned Hammond</name>
+    </author>
+    <content type="html"><![CDATA[<p>Janika Simon was flown to Australia from Hungary for a fundraised liver transplant as a baby 36 years ago. He has reconnected with the surgeon who saved his life.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/janika-simon-russell-strong-liver-transplant-reunion/107531528"/>
+    <summary>Janika Simon was flown to Australia from Hungary for a fundraised liver transplant as a baby 36 years ago. He has reconnected with the surgeon who saved his life.</summary>
+    <category term="Medical Procedures"/>
+    <published>2026-12-23T04:02:08+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-23/asic-government-agencies-offline-cyber-attack-holiday/107531722</id>
+    <title>ASIC goes offline over Christmas to avoid risk of cyber attack</title>
+    <updated>2026-12-23T04:01:44+00:00</updated>
+    <author>
+      <name>Courtney Gould and Holly Tregenza</name>
+    </author>
+    <content type="html"><![CDATA[<p>Australia's corporate regulator and other government agencies and portals will shutter systems to reduce the risk of a cybersecurity incident over the holiday period when staffing levels are low.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-23/asic-government-agencies-offline-cyber-attack-holiday/107531722"/>
+    <summary>Australia's corporate regulator and other government agencies and portals will shutter systems to reduce the risk of a cybersecurity incident over the holiday period when staffing levels are low.</summary>
+    <category term="Cyber Security"/>
+    <category term="Cyber Crime"/>
+    <category term="Federal Government"/>
+    <category term="Business and Industry Regulation"/>
+    <published>2026-12-23T04:01:44+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-23/adelaide-motogp-works-paused-after-security-guard-died/107530896</id>
     <title>Adelaide MotoGP works paused after security guard's death in parklands</title>
@@ -56,7 +116,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-23/why-passkeys-are-used-to-protect-online-accounts/107531014</id>
-    <title>What to know about passkeys and why they're recommended for cyber safety</title>
+    <title>Why experts recommend using passkeys to shield yourself against cyber attacks</title>
     <updated>2026-12-23T03:00:58+00:00</updated>
     <author>
       <name>Georgie Hewson</name>
@@ -96,7 +156,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-23/clint-eastwood-had-few-lines-in-movies-but-was-widely-quoted/105699526</id>
-    <title>Clint Eastwood had few lines in movies but was widely quoted</title>
+    <title>Remembering some of Clint Eastwood's most famous movie quotes</title>
     <updated>2026-12-23T02:22:18+00:00</updated>
     <author>
       <name>Mawunyo Gbogbo and Rod Quinn</name>
@@ -255,7 +315,7 @@
     <title>Queensland police shoot man armed with machete</title>
     <updated>2026-12-23T01:09:15+00:00</updated>
     <author>
-      <name>Rosanne Maloney</name>
+      <name>Rosanne Maloney and Holly Richardson</name>
     </author>
     <content type="html"><![CDATA[<p>Police say the man, who was wanted on a warrant, was armed with a machete when they arrived at the scene.
 </p>]]></content>
@@ -278,7 +338,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-23/search-resumes-for-missing-plane/107530826</id>
-    <title>Emergency services hoping for a miracle after plane wreckage spotted</title>
+    <title>Emergency services 'hoping for a miracle' after plane wreckage spotted</title>
     <updated>2026-12-23T00:41:02+00:00</updated>
     <author>
       <name>Elly Bradfield</name>
@@ -319,60 +379,5 @@
     <category term="Oil and Gas"/>
     <category term="Energy Industry"/>
     <published>2026-12-23T00:02:38+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/nba-set-for-expansion-with-new-las-vegas-team/107531076</id>
-    <title>NBA set for expansion with new Las Vegas team</title>
-    <updated>2026-12-23T00:01:13+00:00</updated>
-    <content type="html"><![CDATA[<p>The NBA has agreed to a 31st franchise to be set up in Las Vegas, with a 32nd team possible in Seattle.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/nba-set-for-expansion-with-new-las-vegas-team/107531076"/>
-    <summary>The NBA has agreed to a 31st franchise to be set up in Las Vegas, with a 32nd team possible in Seattle.</summary>
-    <category term="Basketball"/>
-    <category term="Sport"/>
-    <published>2026-12-23T00:01:13+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/bruce-lehrmann-discontinues-federal-court-case-against-the-nacc/107530452</id>
-    <title>Bruce Lehrmann discontinues Federal Court case against the NACC</title>
-    <updated>2026-12-22T23:30:46+00:00</updated>
-    <author>
-      <name>Jade Stanham</name>
-    </author>
-    <content type="html"><![CDATA[<p>Former Liberal staffer Bruce Lehrmann has discontinued his fight to be reimbursed for legal fees by the National Anti-Corruption Commission.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/bruce-lehrmann-discontinues-federal-court-case-against-the-nacc/107530452"/>
-    <summary>Former Liberal staffer Bruce Lehrmann has discontinued his fight to be reimbursed for legal fees by the National Anti-Corruption Commission.</summary>
-    <category term="Law, Crime and Justice"/>
-    <category term="Courts"/>
-    <published>2026-12-22T23:30:46+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/alexander-the-great-aristotle-ancient-greek-mosaic-discovery/107530780</id>
-    <title>Spectacular pebble mosaic unearthed at ancient Macedonian royal complex</title>
-    <updated>2026-12-22T23:30:05+00:00</updated>
-    <content type="html"><![CDATA[<p>Archaeologists uncover a 2,400-year-old mosaic described as the largest and one of the most beautiful artworks from the period.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/alexander-the-great-aristotle-ancient-greek-mosaic-discovery/107530780"/>
-    <summary>Archaeologists uncover a 2,400-year-old mosaic described as the largest and one of the most beautiful artworks from the period.</summary>
-    <category term="Archaeology"/>
-    <category term="Ancient History"/>
-    <published>2026-12-22T23:30:05+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/meet-the-givers-who-love-helping-others/107526816</id>
-    <title>Meet the 'givers' who share how helping others helps them</title>
-    <updated>2026-12-22T23:30:00+00:00</updated>
-    <author>
-      <name>Fiona Blackwood</name>
-    </author>
-    <content type="html"><![CDATA[<p>Whether it's helping to chop firewood, caring for wildlife, or volunteering with a food relief charity, the benefits of helping others are wide-reaching.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/meet-the-givers-who-love-helping-others/107526816"/>
-    <summary>Whether it's helping to chop firewood, caring for wildlife, or volunteering with a food relief charity, the benefits of helping others are wide-reaching.</summary>
-    <category term="Volunteering"/>
-    <category term="Human Interest"/>
-    <category term="Charities"/>
-    <published>2026-12-22T23:30:00+00:00</published>
   </entry>
 </feed>

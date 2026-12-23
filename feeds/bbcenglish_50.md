@@ -1,4 +1,4 @@
-### Clint Eastwood: Giant of American cinema who spent decades at the top
+### Clint Eastwood: The Man With No Name who became a giant of American cinema
 
 *2026-12-23 02:27*
 
@@ -30,11 +30,11 @@ Police are still trying to identify an unknown seventh suspect as part of their 
 
 
 ---
-### What we know about Ukraine's new ballistic missile
+### Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire
 
-*2026-12-22 20:04*
+*2026-12-23 03:54*
 
-President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.
+In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.
 
 
 ---
@@ -43,14 +43,6 @@ President Zelensky claims a ballistic missile developed in the country hit a Rus
 *2026-12-23 02:16*
 
 In his first meeting with the US president, the new Israeli prime minister described Trump as the "best friend of Israel".
-
-
----
-### Exceptionally mild weather could break Christmas temperature records
-
-*2026-12-23 01:32*
-
-Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.
 
 
 ---
@@ -67,6 +59,14 @@ Police were called to reports of a crash and found a 17-year-old with stab wound
 *2026-12-23 00:10*
 
 Look back at some of the most striking photographs sent in by BBC Weather Watchers.
+
+
+---
+### What we know about Ukraine's new ballistic missile
+
+*2026-12-22 20:04*
+
+President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.
 
 
 ---
@@ -102,19 +102,19 @@ Psychologists and board game experts share their tips for keeping the peace at C
 
 
 ---
+### Lily Collins hints Emily in Paris could return after final series
+
+*2026-12-23 04:06*
+
+After six years of berets, pastries and selfies, Emily in Paris is sashaying into its last season.
+
+
+---
 ### The night of football violence outside Villa Park that took three years to unpick
 
 *2026-12-23 01:39*
 
 Officers relive the violence outside Villa Park and explain the three-year investigation.
-
-
----
-### Surrogacy ban in Georgia leaves couples racing to save their embryos
-
-*2026-12-23 00:24*
-
-As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.
 
 
 ---
@@ -126,6 +126,14 @@ Many papers still focus on Joanne Young's case, while others reflect on Winter S
 
 
 ---
+### Surrogacy ban in Georgia leaves couples racing to save their embryos
+
+*2026-12-23 00:24*
+
+As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.
+
+
+---
 ### Inside Trump's $25m deal to buy American Red Cross building
 
 *2026-12-22 23:17*
@@ -134,11 +142,11 @@ The Trump administration has agreed to sell the historic American Red Cross head
 
 
 ---
-### Seven of the biggest scientific discoveries this year - and an exclusive reveal
+### Exceptionally mild weather could break Christmas temperature records
 
-*2026-12-22 01:03*
+*2026-12-23 01:32*
 
-From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate.
+Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.
 
 
 ---
@@ -174,6 +182,22 @@ From roads and supermarkets to GPs and dentists, here's all you need to know abo
 
 
 ---
+### Coffee, cake and 'terrified' cats: Former Kitty Cafe staff speak out
+
+*2026-12-23 04:11*
+
+Former staff from a chain of cat cafes have accused the business of mistreating the animals.
+
+
+---
+### UK renews calls for release of Jimmy Lai following reports of hospitalisation
+
+*2026-12-23 02:01*
+
+Jimmy Lai's family have repeatedly warned about his deteriorating health over his years spent behind bars.
+
+
+---
 ### Rapper 50 Cent pardoned of drug-related crimes he committed at 19
 
 *2026-12-22 22:37*
@@ -200,7 +224,7 @@ The strikes on bridges come as Ukraine says it has successfully launched a new d
 ---
 ### Severe weather threatens busy US holiday travel
 
-*2026-12-23 00:07*
+*2026-12-23 03:45*
 
 Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.
 
@@ -211,22 +235,6 @@ Powerful winter storms are hitting much of the US this week, bringing heavy rain
 *2026-12-22 12:51*
 
 Many viewers were angered that the scene was only shown on screens branded as Disney's premium format.
-
-
----
-### PM says smartphones for young children like giving them cigarettes
-
-*2026-12-22 11:33*
-
-Andy Burnham says new guidance will help parents who are facing pressure to buy their young children phones.
-
-
----
-### Six members of Maradona's medical team guilty of contributing to his death
-
-*2026-12-22 17:58*
-
-Maradona died while recovering at home from brain surgery to remove a blood clot.
 
 
 ---

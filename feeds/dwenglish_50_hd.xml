@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-22T22:22:00+00:00</updated>
+  <updated>2026-12-23T04:04:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,28 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/ukraine-imf-releases-1-6-billion-warns-debt-remains-unsustainable/a-80283025?maca=en-rss-en-all-1573-rdf</id>
+    <title>Ukraine: IMF releases $1.6 billion, warns debt remains 'unsustainable'</title>
+    <updated>2026-12-23T04:04:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The IMF approved another $1.6 billion for Kyiv but warned that public debt could exceed 130% of GDP by 2028, with the global lender expecting Russia's war to continue through next year.
+</p>]]></content>
+    <link href="https://www.dw.com/en/ukraine-imf-releases-1-6-billion-warns-debt-remains-unsustainable/a-80283025?maca=en-rss-en-all-1573-rdf"/>
+    <summary>The IMF approved another $1.6 billion for Kyiv but warned that public debt could exceed 130% of GDP by 2028, with the global lender expecting Russia's war to continue through next year.</summary>
+    <category term="News"/>
+    <published>2026-12-23T04:04:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/clint-eastwood-oscar-winning-director-and-actor-dies-at-96/a-80283027?maca=en-rss-en-all-1573-rdf</id>
+    <title>Clint Eastwood, Oscar-winning director and actor, dies at 96</title>
+    <updated>2026-12-23T04:01:00+00:00</updated>
+    <content type="html"><![CDATA[<p>A spokesperson for Eastwood's family said he died peacefully of natural causes at his ranch in Carmel, California.
+</p>]]></content>
+    <link href="https://www.dw.com/en/clint-eastwood-oscar-winning-director-and-actor-dies-at-96/a-80283027?maca=en-rss-en-all-1573-rdf"/>
+    <summary>A spokesperson for Eastwood's family said he died peacefully of natural causes at his ranch in Carmel, California.</summary>
+    <category term="News"/>
+    <published>2026-12-23T04:01:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/trump-meets-new-israeli-pm-eisenkot-for-first-time/a-80282555?maca=en-rss-en-all-1573-rdf</id>
     <title>Trump meets new Israeli PM Eisenkot for first time</title>
@@ -218,17 +240,6 @@
     <summary>Once victorious in Europe, 1. FC Magdeburg are dreaming of a first-ever Bundesliga promotion. Off the pitch, fans are protesting AfD austerity cuts, which threaten the club's fan project and local social work.</summary>
     <category term="Sports"/>
     <published>2026-12-22T09:55:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/rare-massive-mosaic-unearthed-at-alexander-the-great-s-school/a-80273925?maca=en-rss-en-all-1573-rdf</id>
-    <title>Rare, massive mosaic unearthed at Alexander the Great's school</title>
-    <updated>2026-12-22T09:21:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Archaeologists working at the Royal Gymnasium site in Mieza, Greece, have uncovered what they think is one of the best examples of mosaic art from the Classical period.
-</p>]]></content>
-    <link href="https://www.dw.com/en/rare-massive-mosaic-unearthed-at-alexander-the-great-s-school/a-80273925?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Archaeologists working at the Royal Gymnasium site in Mieza, Greece, have uncovered what they think is one of the best examples of mosaic art from the Classical period.</summary>
-    <category term="News"/>
-    <published>2026-12-22T09:21:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/many-times-many-ways-how-berlin-says-merry-christmas/a-80271164?maca=en-rss-en-all-1573-rdf</id>
@@ -548,16 +559,5 @@
     <summary>Since its inception, the Indian Premier League (IPL) has been the preferred destination for the world's best T20 cricketers. But now the rival Pakistan Super League is luring top foreign talent away from India.</summary>
     <category term="Sports"/>
     <published>2026-12-16T14:03:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/evs-are-booming-in-europe-but-german-carmakers-are-falling-behind/a-80221229?maca=en-rss-en-all-1573-rdf</id>
-    <title>EVs are booming in Europe, but German carmakers are falling behind</title>
-    <updated>2026-12-16T09:39:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Germany's car industry risks being left behind in the shift to electric mobility, despite record EV registrations. The challenge is to secure a place in the automotive value chain — but where?
-</p>]]></content>
-    <link href="https://www.dw.com/en/evs-are-booming-in-europe-but-german-carmakers-are-falling-behind/a-80221229?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Germany's car industry risks being left behind in the shift to electric mobility, despite record EV registrations. The challenge is to secure a place in the automotive value chain — but where?</summary>
-    <category term="Business"/>
-    <published>2026-12-16T09:39:00+00:00</published>
   </entry>
 </feed>

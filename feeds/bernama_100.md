@@ -54,11 +54,9 @@
 
 RelatedNews Recommended
 
+黄金投资案：警获174投报，损失总额约三百万
+
 东铁学校假期及新年增16班次·EOSB：额外提供6800个座位
-
-居銮监狱采购涉及围标·6企业遭MyCC开罚136万
-
-丹州明年起强制零售商用eCOSS·加强管制袋装食油防止补贴流失
 
 標籤：部分国阵阁员愿续留政府 · 安华：元首谕令等候辞呈【视频】、news malaysia
 
@@ -124,6 +122,70 @@ RelatedNews Recommended
 
 
 ---
+### 甲州议会：拉威末获选出任议长
+
+*2026-12-23 12:23｜BERNAMA*
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1c2835f71269c520b42830e1ec8cbe696b2b4cb024259?w=800&ssl=1&quality=75"></div>
+
+（马六甲23日马新社讯）丹绒比达拉前州议员拿督末拉威获选为第16任马六甲州议会议长。
+
+甲州首席部长拿督斯里阿都拉勿夫今天在甲州第16届第一季第一次（特别）会议，提名唯一人选末拉威（73岁）出任议长，并获得掌管乡区发展、科学、科技、创新及数码通讯食物的行政议员拿督阿克玛附议。
+
+在今早进行的投票环节中，上述提名获得24名州议员支持，其余4名州议员则弃权。
+
+末拉威接替第15任甲州议会议长拿督依布拉欣，后者自2021年12月担任该职，直到今年9月23日州议会解散。
+
+末拉威是一名退休教师，他曾在第13届和第14届全国大选成功拿下丹绒比达拉州议席，担任两届州议员。
+
+他在获选为议长后致词时说，这项任命对他而言不仅是一份殊荣，更是一项需要他秉持奉献精神、智慧、果断及诚信来履行的重大委托。
+
+他指出，这是为了确保甲州议会继续受到尊重，其威望得以维护，并依循甲州宪法及州议会常规的规定运作。
+
+他也向掌管甲州旅游、遗产、文化及团结事务行政议员拿督法鲁尼占致哀，后者的母亲莎丽花玛兹娜在星期一逝世，享年67岁。
+
+另外，阿都拉勿夫提名国盟国家宏愿党望万州议员莫哈末亚兹出任副议长，并获得掌管宗教、企业家发展、合作社及生活成本事务行政议员拿督莱士雅欣附议，同样获得24名州议员支持及4人弃权。
+
+在第16届甲州选举中选的28名州议员今天宣誓就职，其中21人来自国阵，希盟和国盟各4人及3人。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/80556670a374ce2e976cd90e2e2ec87a62b3f666a20fd-medium?w=800&ssl=1&quality=75"></div>
+
+標籤：甲州议会：拉威末获选出任议长、news malaysia
+
+
+---
+### 黄金投资案：警获174投报，损失总额约三百万
+
+*2026-12-23 12:20｜BERNAMA*
+
+黄金投资案：警获174投报，损失总额
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/fbf4599bba6340f4055d37308f47293f6b22695a0f454?w=800&ssl=1&quality=75"></div>
+
+（吉隆坡23日马新社讯）警方迄今共接获174宗涉及一家连锁金店黄金投资计划诈骗案的投报，损失总额达298万令吉。
+
+武吉阿曼商业罪案调查局总监拿督鲁斯迪说，警方也已开启30份调查档案，当中4份关于电子贸易，其余26份则与投资有关，涉及的损失超过67万令吉。
+
+他今天出席商业罪案调查局常月集会后对媒体说，迄今已有7人被捕助查此案，而涉及这7人的调查有别于武吉阿曼反洗黑钱罪案调查组（AMLA）针对有关连锁金店展开的调查。
+
+一名相信是该连锁金店创办人的男子于昨天凌晨在吉隆坡国际机场（KLIA）被捕，随后被延扣6天助查此案。
+
+媒体早前报道，警方至今已逮捕30人，并接获144宗与该黄金投资计划诈骗案有关的投报。
+
+警方援引刑事法典第420条文（欺诈）及第406条文（失信）展开调查工作。
+
+12月9日，警方与内陆税收局及大马网络安全机构合作，同步检查全国29个场所，包括工厂及金店总部，并逮捕12人，以及冻结34个银行户头，涉及超过318万令吉资金。
+
+警方上周三在首都一个场所展开进一步检查，起获32枚金币（181.68克）和36根金条（129.85克），均为999纯金，总重量达311.53克，价值约16万5000令吉。
+
+此外，警方也冻结位于巴生谷以外的3块土地和一栋独立式洋房，总估值达65万令吉。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/80556670a374ce2e976cd90e2e2ec87a62b3f666a20fd-medium?w=800&ssl=1&quality=75"></div>
+
+標籤：黄金投资案：警获174投报、损失总额约三百万、news malaysia
+
+
+---
 ### 居銮监狱采购涉及围标·6企业遭MyCC开罚136万
 
 *2026-12-23 11:08｜BERNAMA*
@@ -153,8 +215,6 @@ MyCC说，6家企业均承认涉及拟议裁决所列明的违法行为，并要
 MyCC首席执行员拿督哈芝依斯干达指出，企业承认违法责任，有助于更迅速地解决此案，从而节省宝贵时间、资源及公帑。
 
 他补充，承认违法责任也进一步印证MyCC的调查结果，有关结果是经过全面调查得出的，并有强而有力及令人信服的证据支持。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64-medium&q=75"></div>
 
 標籤：居銮监狱采购涉及围标·6企业遭MyCC开罚136万、news malaysia
 
@@ -222,11 +282,9 @@ MyCC首席执行员拿督哈芝依斯干达指出，企业承认违法责任，�
 
 RelatedNews Recommended
 
+黄金投资案：警获174投报，损失总额约三百万
+
 东铁学校假期及新年增16班次·EOSB：额外提供6800个座位
-
-居銮监狱采购涉及围标·6企业遭MyCC开罚136万
-
-丹州明年起强制零售商用eCOSS·加强管制袋装食油防止补贴流失
 
 標籤：218名议员中获126人支持 · 安华：行政事务照常运作、news malaysia
 
@@ -254,71 +312,11 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
+黄金投资案：警获174投报，损失总额约三百万
+
 东铁学校假期及新年增16班次·EOSB：额外提供6800个座位
 
-居銮监狱采购涉及围标·6企业遭MyCC开罚136万
-
-丹州明年起强制零售商用eCOSS·加强管制袋装食油防止补贴流失
-
 標籤：指国阵希盟协议阐明做满5年 · 安华矢反贪反毒打击金融罪案、news malaysia
-
-
----
-### 空军资产运毒集团首脑仍在逃 · 警搜斗湖民宅扣两辆四轮驱动
-
-*2026-12-22 15:52｜BERNAMA*
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1?w=800&ssl=1&quality=75"></div>
-
-（吉隆坡22日马新社讯）警方于12月17日突击搜查沙巴斗湖一间民宅，相信是警方正在通缉一名利用空军资产走私毒品集团的关键人物的名下资产。
-
-武吉阿曼全国警察毒品罪案调查局总监拿督胡申说，警方也在突击搜查行动中扣押两辆四轮驱动车，分别是丰田普拉多（Toyota Prado）和福特游骑侠（Ford Ranger）。
-
-他接受马新社询问时说：“调查仍在进行中，我们怀疑嫌犯利用这些车辆走私和分销毒品。”
-
-他也不排除将展开数轮后续突击搜查行动，以鉴定该集团通过分销毒品活动收益所获的资产。
-
-目前，警方积极追踪数人，包括一名绰号为“迈克”的男子，即47岁的洪裕轩（Ang Yue Suien）相信是整个集团的首脑，以及4名嫌犯分别是38岁的哈里依拉旺，又称“阿耶”（Aye）或“阿吉”（Aji）、34岁的邓顺泉（Thomas Then Soon Chuan），以及34岁的夫妻档纳兹里法费沙和努鲁莱达。
-
-另一名主嫌大卫乌丁日前在北加里曼丹省打拉根落网后，已于本月17日被引渡回国。
-
-目前，已有29人被扣留协助此案调查，包括9名空军军官及人员、2名监狱人员、1名关税局官员、15名公众人士及1名外国公民。
-
-此案起获的毒品估计重达1136公斤，价值5688万令吉，另有总值77万8700令吉的资产遭扣押。
-
-標籤：空军资产运毒集团首脑仍在逃 · 警搜斗湖民宅扣两辆四轮驱动、news malaysia
-
-
----
-### 连锁金店创办人机场落网 · 助查黄金投资计划诈骗案
-
-*2026-12-22 17:59｜BERNAMA*
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f270664344d37d63004c25d899fb9d86b2a23bd54980?w=800&ssl=1&quality=75"></div>
-
-（吉隆坡22日马新社讯）一名相信是某连锁金店创办人的男子，于今午被带往位于敦拉萨路的警方反洗黑钱罪案调查组（AMLA）办公室录取口供，协助调查该公司的黄金投资计划骗案。
-
-据了解，嫌犯今日凌晨在吉隆坡国际机场（KLIA）被捕，随后被带往位于增江的吉隆坡中央扣留所，等待延扣程序。
-
-这名男子身穿橙色扣留服，手持拐杖，于中午约12时05分抵达AMLA办公室。
-
-据悉，警方今日将针对这项逮捕行动发表文告。
-
-媒体早前报道，警方至今已逮捕30人，并接获144宗与该黄金投资计划诈骗案有关的投报。
-
-12月9日，警方与内陆税收局及大马网络安全机构合作，同步检查全国29个场所，包括工厂及金店总部，并逮捕12人，以及冻结34个银行户头，涉及超过318万令吉资金。
-
-警方上周三在首都一个场所展开进一步检查，起获32枚金币（181.68克）和36根金条（129.85克），均为999纯金，总重量达311.53克，价值约16万5000令吉。
-
-此外，警方也冻结位于巴生谷以外的3块土地和一栋独立式洋房，总估值达65万令吉。
-
-较后，反洗黑钱罪案调查组主任拿督法兹利指出，该名金店创办人已遭延扣6天，以协助调查连锁金店的洗黑钱案件。
-
-他今日发文告说，目前调查工作还在进行，警方将根据所掌握的事实、证据及调查结果，并依据现行法律规定，采取进一步行动。
-
-“民众受促勿针对逮捕行动及调查作出任何揣测或臆断，也不要散播未经证实的消息，以免影响调查工作顺利进行。”
-
-標籤：连锁金店创办人机场落网 · 助查黄金投资计划诈骗案、news malaysia
 
 
 ---
@@ -344,7 +342,7 @@ EOSB发文告指出，这些增开服务将于12月24日，以及12月28日至31
 
 当局建议民众提早规划行程及购票，以确保假期期间出行顺畅。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64-medium&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/80556670a374ce2e976cd90e2e2ec87a62b3f666a20fd-medium?w=800&ssl=1&quality=75"></div>
 
 標籤：东铁学校假期及新年增16班次·EOSB：额外提供6800个座位、news malaysia
 
@@ -378,8 +376,6 @@ EOSB发文告指出，这些增开服务将于12月24日，以及12月28日至31
 
 他说，eCOSS系统被视为加强补贴食油供应监督的重要措施，同时有助于政府识别分销链中的违规行为。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64-medium&q=75"></div>
-
 標籤：丹州明年起强制零售商用eCOSS·加强管制袋装食油防止补贴流失、news malaysia
 
 
@@ -412,11 +408,9 @@ EOSB发文告指出，这些增开服务将于12月24日，以及12月28日至31
 
 RelatedNews Recommended
 
+黄金投资案：警获174投报，损失总额约三百万
+
 东铁学校假期及新年增16班次·EOSB：额外提供6800个座位
-
-居銮监狱采购涉及围标·6企业遭MyCC开罚136万
-
-丹州明年起强制零售商用eCOSS·加强管制袋装食油防止补贴流失
 
 標籤：内阁改组后指示现任部长续履职 · 法米：安华开始处理内政部事务、news malaysia
 
@@ -560,11 +554,9 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
+黄金投资案：警获174投报，损失总额约三百万
+
 东铁学校假期及新年增16班次·EOSB：额外提供6800个座位
-
-居銮监狱采购涉及围标·6企业遭MyCC开罚136万
-
-丹州明年起强制零售商用eCOSS·加强管制袋装食油防止补贴流失
 
 標籤：旺罗斯迪辞去MPUPK特别顾问职、news malaysia
 
@@ -653,6 +645,64 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 巫统最高理事会也于昨晚召开紧急会议后一致决定，拒绝任何内阁职位的献议。
 
 標籤：沙和谐党及2独立议员挺安华 · 支持团结政府执政至任期届满、news malaysia
+
+
+---
+### 空军资产运毒集团首脑仍在逃 · 警搜斗湖民宅扣两辆四轮驱动
+
+*2026-12-22 15:52｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1&q=75"></div>
+
+（吉隆坡22日马新社讯）警方于12月17日突击搜查沙巴斗湖一间民宅，相信是警方正在通缉一名利用空军资产走私毒品集团的关键人物的名下资产。
+
+武吉阿曼全国警察毒品罪案调查局总监拿督胡申说，警方也在突击搜查行动中扣押两辆四轮驱动车，分别是丰田普拉多（Toyota Prado）和福特游骑侠（Ford Ranger）。
+
+他接受马新社询问时说：“调查仍在进行中，我们怀疑嫌犯利用这些车辆走私和分销毒品。”
+
+他也不排除将展开数轮后续突击搜查行动，以鉴定该集团通过分销毒品活动收益所获的资产。
+
+目前，警方积极追踪数人，包括一名绰号为“迈克”的男子，即47岁的洪裕轩（Ang Yue Suien）相信是整个集团的首脑，以及4名嫌犯分别是38岁的哈里依拉旺，又称“阿耶”（Aye）或“阿吉”（Aji）、34岁的邓顺泉（Thomas Then Soon Chuan），以及34岁的夫妻档纳兹里法费沙和努鲁莱达。
+
+另一名主嫌大卫乌丁日前在北加里曼丹省打拉根落网后，已于本月17日被引渡回国。
+
+目前，已有29人被扣留协助此案调查，包括9名空军军官及人员、2名监狱人员、1名关税局官员、15名公众人士及1名外国公民。
+
+此案起获的毒品估计重达1136公斤，价值5688万令吉，另有总值77万8700令吉的资产遭扣押。
+
+標籤：空军资产运毒集团首脑仍在逃 · 警搜斗湖民宅扣两辆四轮驱动、news malaysia
+
+
+---
+### 连锁金店创办人机场落网 · 助查黄金投资计划诈骗案
+
+*2026-12-22 17:59｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5f270664344d37d63004c25d899fb9d86b2a23bd54980&q=75"></div>
+
+（吉隆坡22日马新社讯）一名相信是某连锁金店创办人的男子，于今午被带往位于敦拉萨路的警方反洗黑钱罪案调查组（AMLA）办公室录取口供，协助调查该公司的黄金投资计划骗案。
+
+据了解，嫌犯今日凌晨在吉隆坡国际机场（KLIA）被捕，随后被带往位于增江的吉隆坡中央扣留所，等待延扣程序。
+
+这名男子身穿橙色扣留服，手持拐杖，于中午约12时05分抵达AMLA办公室。
+
+据悉，警方今日将针对这项逮捕行动发表文告。
+
+媒体早前报道，警方至今已逮捕30人，并接获144宗与该黄金投资计划诈骗案有关的投报。
+
+12月9日，警方与内陆税收局及大马网络安全机构合作，同步检查全国29个场所，包括工厂及金店总部，并逮捕12人，以及冻结34个银行户头，涉及超过318万令吉资金。
+
+警方上周三在首都一个场所展开进一步检查，起获32枚金币（181.68克）和36根金条（129.85克），均为999纯金，总重量达311.53克，价值约16万5000令吉。
+
+此外，警方也冻结位于巴生谷以外的3块土地和一栋独立式洋房，总估值达65万令吉。
+
+较后，反洗黑钱罪案调查组主任拿督法兹利指出，该名金店创办人已遭延扣6天，以协助调查连锁金店的洗黑钱案件。
+
+他今日发文告说，目前调查工作还在进行，警方将根据所掌握的事实、证据及调查结果，并依据现行法律规定，采取进一步行动。
+
+“民众受促勿针对逮捕行动及调查作出任何揣测或臆断，也不要散播未经证实的消息，以免影响调查工作顺利进行。”
+
+標籤：连锁金店创办人机场落网 · 助查黄金投资计划诈骗案、news malaysia
 
 
 ---
@@ -832,31 +882,13 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 ---
 ### 安华：年拨10亿仍不足应付债务 · 联土局完整报告料明年初呈内阁
 
-*2026-12-17 14:44｜BERNAMA*
+*2026-12-17 14:44*
 
-安华：年拨10亿仍不足应付债务 · 联
+|
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/21edde5231f35db2a111cfd253b88854649baaf0c92ce?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div><p align="center"><em>Image 1: BERNAMA</em></p>
 
-（莎阿南17日马新社讯）联邦土地发展局2025至2030年发展方向战略计划特别委员会（HTF30特委会）的完整报告，预计于明年初提呈内阁，内容涵盖研究成果和改善建议。
-
-首相拿督斯里安华说，昨日提呈内阁特委会初步报告显示，政府每年拨款近10亿令吉，仍不足以应付联土局的债务。
-
-“我们每年批准近10亿令吉的拨款，但联土局管理层和特工队却告知，10亿令吉还不足够。如果不拨款，联土局就会垮掉。
-
-“这就是我所说的治理、管理和廉正问题。”
-
-安华今日在配合2026年全国公共服务改革大会举行的“安华与公务员交流会”上这么说。
-
-尽管如此，他说，他昨天向内阁提呈特委会初步报告，还不是完整报告，完整报告将在明年初提呈。
-
-“昨天，我在内阁会议上先概述初步框架，完整报告将在之后提呈。”
-
-首相坦言，我国公共服务体系并不完善，因此，自他执政4年以来，政府已检讨多项服务制度，以完善整体架构，包括退休制度，以及调整护士等特定群体的津贴。
-
-不过，他说，若有需要进一步关注的具体诉求，可在今日的大会上提出，以便带到明日的公共服务局委员会会议上讨论。
-
-標籤：安华：年拨10亿仍不足应付债务 · 联土局完整报告料明年初呈内阁、news malaysia
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div><p align="center"><em>Image 3: BERNAMA</em></p>
 
 
 ---
@@ -956,11 +988,9 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 RelatedNews Recommended
 
+黄金投资案：警获174投报，损失总额约三百万
+
 东铁学校假期及新年增16班次·EOSB：额外提供6800个座位
-
-居銮监狱采购涉及围标·6企业遭MyCC开罚136万
-
-丹州明年起强制零售商用eCOSS·加强管制袋装食油防止补贴流失
 
 標籤：加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献、news malaysia
 
@@ -982,11 +1012,9 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
+黄金投资案：警获174投报，损失总额约三百万
+
 东铁学校假期及新年增16班次·EOSB：额外提供6800个座位
-
-居銮监狱采购涉及围标·6企业遭MyCC开罚136万
-
-丹州明年起强制零售商用eCOSS·加强管制袋装食油防止补贴流失
 
 標籤：用户反映Meta旗下平台故障·Whatsapp面子书IG受影响、news malaysia
 
@@ -1090,9 +1118,19 @@ RelatedNews Recommended
 ---
 ### 安华应拉赫蒙邀请明年出访 · 成大马首位首相官访塔吉克
 
-*2026-12-11 12:47｜BERNAMA*
+*2026-12-11 12:47*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/bc1df181d6000309e7ea15a0cc5878fc6b1b7dd9309c0?w=800&ssl=1&quality=75"></div>
+|
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div><p align="center"><em>Image 1: BERNAMA</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div><p align="center"><em>Image 3: BERNAMA</em></p>
+
+国际
+
+11/12/2026 12:47 PM
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/bc1df181d6000309e7ea15a0cc5878fc6b1b7dd9309c0?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 4</em></p>
 
 （布城11日马新社讯）首相拿督斯里安华应塔吉克斯坦总统拉赫蒙邀请，计划于明年初报聘塔吉克斯坦，这将是马来西亚首相首次出访该国。
 
@@ -1120,7 +1158,7 @@ RelatedNews Recommended
 
 出席者包括外交部长拿督斯里莫哈末哈山、投资、贸易及工业部长拿督斯里佐哈里阿都干尼，以及经济部长阿克玛纳斯鲁拉。
 
-標籤：安华应拉赫蒙邀请明年出访 · 成大马首位首相官访塔吉克、news malaysia
+KEYWORDS
 
 
 ---
@@ -1218,11 +1256,9 @@ Multiverse Computing
 
 RelatedNews Recommended
 
+黄金投资案：警获174投报，损失总额约三百万
+
 东铁学校假期及新年增16班次·EOSB：额外提供6800个座位
-
-居銮监狱采购涉及围标·6企业遭MyCC开罚136万
-
-丹州明年起强制零售商用eCOSS·加强管制袋装食油防止补贴流失
 
 標籤：Xoople 与 Multiverse Computing 宣布建立战略合作、推进 AI 驱动的地球智能、news malaysia
 
@@ -1230,13 +1266,27 @@ RelatedNews Recommended
 ---
 ### ​GTCFX 在迪拜举行 Golden Falcon Awards 2026 颁奖典礼，表彰年度成就
 
-*2026-12-18 11:14｜BERNAMA*
+*2026-12-18 11:14*
 
-​GTCFX 在迪拜举行 Golden Falcon Awards 2026
+|
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div><p align="center"><em>Image 1: BERNAMA</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div><p align="center"><em>Image 3: BERNAMA</em></p>
+
+商讯
+
+18/12/2026 11:14 AM
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/img_825x516_23.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 4</em></p>
 
 阿联酋迪拜, Dec 18 (Bernama) -- 全球金融服务品牌 GTCFX 在 Dubai World Trade Centre 举办 Golden Falcon Awards 2026，汇聚了来自阿联酋及全球其他地区的逾千名嘉宾，向塑造了公司这一年的人士、合作关系与里程碑致意。
 
+年度回 顾
+
 一部特别制作的 2026 年度成就影片回顾了公司的发展历程。其中一项重要里程碑是获得 UAE Capital Market Authority (CMA) 颁发的 Category 1 牌照。首席执行官 Charbel Raffoul 与总经理 Abdulrahman Ahmed Al Ali 向嘉宾致辞，创始人 Jack Zheng 以线上方式出席。
+
+全球影响力人士 齐 聚
 
 贵宾包括 UAE Securities and Commodities Authority 前首席执行官 Mariam Al Suwaidi 博士；Cambodia Derivatives Exchange 董事 Wang Yu Lin 与首席执行官 Yu Pei Ju；以及阿联酋当地工商协会的代表。
 
@@ -1248,23 +1298,37 @@ GTCFX 共设 34 个奖项类别，表彰各领域的杰出贡献，所颁荣誉�
 
 GTCFX 总经理 Abdulrahman Ahmed Al Ali 表示：“每一个里程碑的背后，都有一段关于奉献、信任与协作的故事。”
 
+全球舞台
+
 当晚活动包括灯光秀、宝莱坞舞蹈、女高音 Ana Kovačević 带来的歌剧《卡门》表演、国际文化演出、幸运抽奖及 DJ 压轴演出。
+
+庆典之 外
 
 Golden Falcon Awards 体现了 GTCFX 的承诺：表彰成就，并礼赞塑造其发展历程的各方关系。今夜属于成就，2027 年属于雄心。
 
+关于 GTCFX
+
 GTCFX 成立于 2012 年，是一家全球多资产在线交易经纪商，业务覆盖 100 多个国家和地区，通过 MT4、MT5 及 GTC GO 移动应用提供参与金融市场的渠道。
 
+风险提 示
+
 场外衍生品与外汇交易涉及高风险，可能不适合所有投资者。
+
+媒体 联系 人
 
 电子邮箱： marketing@gtcfx.com
 
 网站： https://www.gtcfx.com/en-intl
 
+本公告所附照片可通过以下链接获取：
+
 SOURCE: GTC Global Trade Capital Co. Limited
 
-DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article.
+_ DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article._
 
-標籤：表彰年度成就、news malaysia
+--BERNAMA
+
+KEYWORDS
 
 
 ---
@@ -1520,9 +1584,19 @@ PropertyGuru 标志性人物奖 GuocoLand 集团首席执行官 Cheng Hsing Yao�
 ---
 ### YYForce Inc. (NASDAQ: YFOR) 宣布回购 75,748 股 A 类普通股
 
-*2026-12-16 15:53｜BERNAMA*
+*2026-12-16 15:53*
 
-YYForce Inc. (NASDAQ: YFOR) 宣布回购 75,748
+|
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fbernama.png&q=75"></div><p align="center"><em>Image 1: BERNAMA</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fbm%2Fassets%2Fimg%2Fbernama.png&q=75"></div><p align="center"><em>Image 3: BERNAMA</em></p>
+
+商讯
+
+16/12/2026 03:53 PM
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/img_825x516_23.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 4</em></p>
 
 董事会批准以每股 1.00 美元的价格回购 75,748 股 A 类普通股并计入库存股
 
@@ -1534,19 +1608,27 @@ YYForce Inc. (NASDAQ: YFOR) 宣布回购 75,748
 
 YYForce Inc. 董事会主席兼首席执行官 Mike Fu 表示：“此次私下协商的股份回购体现了我们严谨的资本配置方式，以及优化股本结构的承诺。该交易符合我们为股东创造长期价值的重心。”
 
+关于 YYForce Inc.
+
 YYForce Inc. (NASDAQ：YFOR) 是一家 AI 赋能的劳动力解决方案与综合设施管理服务提供商，业务遍及亚洲及其他地区。公司以“通过 AI、机器人技术及综合劳动力解决方案变革一线工作”为使命，将人员、智能软件与商用机器人整合为一个互联生态。其业务组合涵盖智能劳动力匹配 (YY Circle、Yolara AI)、数字物业管理 (24iFM)，以及服务机器人的部署、租赁与维护，以及人形机器人的研发，服务于酒店、设施管理、零售、物流及其他以一线员工为主导的行业。秉持“开创人与智能技术共同发展的未来工作模式”的愿景，YYForce 帮助企业提升生产力、改善日常体验，并打造更智能、更可持续的员工队伍。
 
 如需了解更多信息，请访问 https://www.yyforce.ai 。
+
+安全港声明
 
 本新闻稿包含《1933 年证券法》（修订版）第 27A 条及《1934 年证券交易法》（修订版）第 21E 条所定义的前瞻性陈述，包括有关股份回购完成情况及时间、对公司股本预期影响以及公司资本配置目标的陈述。
 
 这些陈述基于当前预期，并受各种风险和不确定性影响，可能导致实际结果与预期存在重大差异，包括交割条件的满足；适用法律及偿付能力要求；公司的流动性和资本需求；以及公司最新 20-F 表格年度报告“风险因素”部分及其向美国证券交易委员会提交的其他文件中所述的其他风险。除法律要求外，公司无义务更新前瞻性陈述。
 
+投资者关系联系方式
+
 YYForce Inc. 投资者关系部 电子邮箱：ir@yyforce.ai 网站： https://www.yyforce.ai
 
 SOURCE: YYForce Inc.
 
-標籤：YYForce Inc. (NASDAQ: YFOR) 宣布回购 75、748 股 A 类普通股、news malaysia
+--BERNAMA
+
+KEYWORDS
 
 
 ---

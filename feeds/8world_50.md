@@ -1,3 +1,71 @@
+### 圣诞佳节减少浪费 傅海燕吁公众环保庆祝节日
+
+*2026-12-23 12:37｜8world*
+
+摘要：永续发展与环境部长傅海燕呼吁公众在欢庆佳节时，减少礼物包装、食物及一次性餐具所造成的浪费。
+
+她在Facebook发布视频，建议公众重复使用礼物包装纸，并与邻居分享多余的食物，或把剩菜做成其他料理。
+
+傅海燕也鼓励公众减少使用一次性用品，从日常习惯做起，以更环保的方式庆祝圣诞节。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fimg_20261223_122705.jpg%3Fitok%3DoRCadIgy&q=75"></div>
+
+傅海燕吁公众环保庆祝节。（图：facebook/Grace Fu）
+
+圣诞节即将到来，永续发展与环境部长傅海燕呼吁公众在欢庆佳节的同时，减少食物和包装浪费，并尽量减少使用一次性餐具，让节日庆祝活动更加环保。
+
+傅海燕今天（23日）在Facebook发布视频，分享圣诞节期间常见的浪费情况，包括礼物包装、节庆聚餐剩余的食物，以及聚会时使用的一次性餐具，并提醒公众在享受佳节气氛的同时，也关注环保。
+
+视频中，傅海燕以圣诞礼物为例指出，礼物的包装可能产生大量垃圾。她建议公众回收或保留包装纸，供下次包装礼物时再次使用，避免不必要的浪费。
+
+在节庆聚餐方面，傅海燕指出，人们往往会准备丰盛的食物，却容易留下大量剩菜。她建议公众与更多邻居分享食物，或将吃不完的食物做成新菜肴，例如用剩下的火鸡做成火鸡粥，减少食物浪费。
+
+此外，她也提醒公众留意聚会时使用的一次性餐具，并鼓励大家考虑更环保的替代方式，少用一次性用品。
+
+傅海燕呼吁公众在庆祝圣诞节时，也为环境着想，从日常生活习惯做起，让节庆活动更具永续性。
+
+標籤：圣诞节、永续发展与环境部长傅海燕、一次性餐具、圣诞礼物
+
+
+---
+### 公共领域恐无法如期实现碳排放达峰目标
+
+*2026-12-23 11:29｜8world*
+
+摘要：我国公共领域恐无法如期实现在2025年左右达到碳排放峰值的目标，但仍致力于在2045年左右实现净零碳排放。
+
+公共领域在2025财政年的碳排放量约为360万公吨二氧化碳当量，同比微跌0.6%；今年4月以来，每月估计节省约5%的能源，节省约600万元。
+
+公共领域的水效率指数已超越2030年改善10%的目标，但垃圾丢弃量回升，同比增加5.6%，达到2亿2770万公斤。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F08%2Fistock-1386672256.jpg%3Fitok%3DZxhe2OxK&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+
+我国公共领域恐无法实现在2025年左右达到碳排放峰值的目标，但仍致力于在2045年左右实现净零碳排放。
+
+永续发展与环境部今天（23日）公布2025财政年的绿色公共服务计划（GreenGov.SG）报告。报告显示，公共领域在2025财政年的碳排放大约为360万公吨二氧化碳当量，同比微跌0.6%。
+
+不过，随着各领域的公共服务及基础设施不断扩充，公共领域的碳排放量预计将增加。与此同时，低碳电力进口等关键脱碳措施的落实进度也有所延误。当局正在重新评估碳排放走势，并将在适当时候公布预计达到目标的时间。
+
+面对全球冲突扰乱供应链和能源市场，公共领域也加强节能措施。自今年4月以来，公共领域估计每月节省约5%的能源，相当于约5万个四房式组屋单位的用电量，每月节省开支约600万元。
+
+另外，在总额达3亿元的建筑能源效率基金（Building Energy Efficiency Fund）下，首批获批项目预计整体可提高约19%的能源效率，每年节省1980万千瓦时的电力，并减少约8000公吨二氧化碳当量的排放。
+
+报告也显示，公共领域的用水总量达到332亿公升。水效率指数也已超越2030年改善10%的目标。
+
+不过，公共领域的垃圾丢弃量回升到2亿2770万公斤，同比增加5.6%。每人每天平均丢弃365克垃圾。
+
+標籤：公共领域、绿色公共服务计划、GreenGov.sg、碳排放量、节能、用水量、垃圾、永续发展与环境部、MSE
+
+
+---
 ### 中国严打人工智能滥用乱象 删除逾30万条短视频
 
 *2026-12-23 11:34｜8world*
@@ -12,7 +80,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/06/11/istock-2153478836.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F06%2F11%2Fistock-2153478836.jpg%3Fitok%3DAL4AccUv&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 中国展开专项行动，严厉打击人工智能（AI)滥用乱象，包括利用人工智能冒充真人、假扮贫困人士博取同情，以及编造悲惨经历短视频吸引流量等行为，至今已删除逾30万条短视频，并处罚超过6万4000个账号。
 
@@ -44,11 +112,11 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/09/19/screenshot_2025-09-19_152536.png?w=800&ssl=1&quality=75"></div><p align="center"><em>国家法院。（图：CNA）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F19%2Fscreenshot_2025-09-19_152536.png%3Fitok%3DnScdUIF7&q=75"></div><p align="center"><em>国家法院。（图：CNA）</em></p>
 
 本地一起涉及设施管理服务的贪污案，10名男子涉嫌行贿和受贿，今天（23日）被控上庭，涉及的贿款总额至少达12万8000元。 贪污调查局发文告说，55岁被告李良发（Lee Liang Huat）在案发时担任设施管理与工程公司CBM的综合设施服务部门主管，之后出任首席运营官。根据领英上的资料，他在公司服务接近15年。CBM是城市发展集团（City Developments）旗下的全资子公司，成立至今已55年。 李良发涉嫌在2018年至今年1月期间收取贿赂，以协助涉案公司推进同CBM的业务往来。他共面对12项控状。 其中一家承包商Technicon Engineering 的三名董事郭国雄（Quek Kok Siong Ronald，55岁）、吴玉汶（Ng Yoke Mun，56岁）、谢财直（Cheah Chye Ti，51岁），以及47岁股东吴益铭（Ng Yeok Ming），涉嫌串谋向李良发行贿至少2万5000元。据Technicon公司网站所述，三名董事是公司的创办人，于2004年创办该公司。 另五名涉嫌行贿的被告为iFacilities董事经理杨钦雄（Yeo Chin Hsiung）、DS M&E董事邵亮鸿（Siew Leong Hoong）、John Holland Engineering董事方耀苹（Png Yew Peng）、 Chao Jun Electrical 董事黎己勇（Li Jiyong）和Ngee Chin Engineering董事经理卢业卓（Loh Niap Tuak）。五人个别涉嫌行贿的最低金额介于5000元至6万元。 其中，卢业卓被指在2023年7月至今年1月期间多次行贿，总额至少为6万元，共面对六条控状。黎己勇则面对两项控状，其余七人各面对一项控状。 贪污调查局强调，我国对贪污行为采取零容忍态度。贪污罪名一旦成立，可被判坐牢最长五年、罚款最高10万元，或两者兼施。涉及合并控状的罪名一旦成立，刑罚可加倍。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/09/17/statecourts_cna_file.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>五人和一公司涉贪污等罪被控 当中包括新翔集团前高管</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F17%2Fstatecourts_cna_file.jpg%3Fitok%3DBwL6ZdFZ&q=75"></div><p align="center"><em>五人和一公司涉贪污等罪被控 当中包括新翔集团前高管</em></p>
 
 標籤：贪污案、CPIB、anti-corruption、行贿、收贿
 
@@ -58,7 +126,7 @@
 
 *2026-12-23 11:17｜曾琬瑜*
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/pic1.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fpic1.jpeg%3Fitok%3DVRABPiRA&q=75"></div>
 
 涉嫌参与冒充政府官员诈骗案的23岁马来西亚籍女子Nurain Binti Otoh Baharim，今早（23日）被警方押回案发现场进行案情重组。（图：曾琬瑜）
 
@@ -90,7 +158,7 @@ In the first 11 months of this year, police arrested at least 100 Malaysians sus
 
 警员在游乐场向被告询问有关案情。整个案情重组过程持续约五分钟，警方随后将她带离现场。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/pic2.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fpic2.jpeg%3Fitok%3DaCyhPEks&q=75"></div>
 
 根据控状，受害者早前接获自称是电器零售商Harvey Norman员工的人来电，对方声称她购买了电器。受害者否认后，电话随即被转接给另一名假冒新加坡金融管理局官员的人。
 
@@ -124,7 +192,7 @@ In the first 11 months of this year, police arrested at least 100 Malaysians sus
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/14/grab_20260814_111925_742_0.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F14%2Fgrab_20260814_111925_742_0.jpg%3Fitok%3Dlip6ViEt&q=75"></div>
 
 本地婚礼摄影工作室韩国艺匠今年8月14日突然倒闭后，新加坡消费者协会从店内取回相册和相框共73件，至今已确认其中部分婚纱照属于四对新人。
 
@@ -146,7 +214,7 @@ In the first 11 months of this year, police arrested at least 100 Malaysians sus
 
 杨益财建议消费者在购买婚纱摄影配套时，同商家协商，按照服务和产品的交付进度分期付款，待商家履行所有约定的服务并交齐产品后，才付清余款。消费者也应尽可能在电子版照片备妥后，尽早向商家索取。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/19/6064553896119570953.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>婚礼摄影工作室突倒闭 消协接获66起投诉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F19%2F6064553896119570953.jpg%3Fitok%3D2_c2Zyt8&q=75"></div><p align="center"><em>婚礼摄影工作室突倒闭 消协接获66起投诉</em></p>
 
 標籤：婚纱照、倒闭、新加坡消费者协会、CASE
 
@@ -166,7 +234,7 @@ In the first 11 months of this year, police arrested at least 100 Malaysians sus
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/photo-2026-12-20-07-25-39.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>柔佛榴梿果园。（图：韩新根）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fphoto-2026-12-20-07-25-39.jpg%3Fitok%3DdujcC2hu&q=70"></div><p align="center"><em>柔佛榴梿果园。（图：韩新根）</em></p>
 
 中国今年头九个月从马来西亚进口的新鲜榴梿数量激增3.3倍，但仍供不应求。中国新任驻马大使姚文呼吁马国增产，并扩大对华出口，以满足需求。
 
@@ -196,7 +264,7 @@ In the first 11 months of this year, police arrested at least 100 Malaysians sus
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/cover_image.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fcover_image.png%3Fitok%3D55nvGKzZ&q=75"></div>
 
 日本东京一列电铁列车，今早（23日）发生脱轨事故，其中两节车厢脱离轨道。（图：X/@Edityla3）
 
@@ -226,7 +294,7 @@ In the first 11 months of this year, police arrested at least 100 Malaysians sus
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/2026-12-23t012336z_1_lynxmpembm02i_rtroptp_4_australia-cyber.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-23t012336z_1_lynxmpembm02i_rtroptp_4_australia-cyber.jpg%3Fitok%3DmeitQiH-&q=75"></div>
 
 2026年12月22日，澳大利亚总理阿尔巴尼斯（左）在悉尼出席国家内阁会议后召开记者会，国家网络安全协调员麦吉尼斯中将和澳大利亚信号局局长布拉德肖陪同出席。（图：路透社）
 
@@ -258,7 +326,7 @@ In the first 11 months of this year, police arrested at least 100 Malaysians sus
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/2026-12-22t234317z_1_lynxmpembl1tq_rtroptp_4_usa-trump.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t234317z_1_lynxmpembl1tq_rtroptp_4_usa-trump.jpg%3Fitok%3DylpQIPd0&q=75"></div>
 
 2026年12月22日，美国总统特朗普与以色列总理艾森科特在佛罗里达州海湖庄园会面时握手。（图：路透社）
 
@@ -305,36 +373,6 @@ In the first 11 months of this year, police arrested at least 100 Malaysians sus
 新捷运表示，这将让其他道路使用者更清楚地了解巴士的动向，有助于提高道路安全。
 
 標籤：公共巴士、电动巴士、新捷运、SBS
-
-
----
-### 特朗普对晶片管制法案持保留态度 担忧冲击美国晶片业
-
-*2026-12-23 08:23｜8world*
-
-摘要：特朗普对美国国会两院一致通过的晶片管制法案持保留态度，称仍在检视。
-
-他认为法案若生效，可能损害美国晶片领域，并导致相关股票大幅下跌。
-
-若特朗普否决法案，国会议员可在明年1月新国会开始前投票推翻，须获三分之二绝对多数支持。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F13%2Fea777d6e-7e43-4bd2-acca-da60004a82c4.png%3Fitok%3DhC4PrBdu&q=75"></div>
-
-美国国会吁对中国实施更严格AI晶片出口限制。（图：法新社）
-
-美国总统特朗普对国会参众两院一致通过的晶片管制法案持保留态度，认为可能会损害美国的晶片领域。
-
-特朗普接受《华尔街日报》访问时表示，法案如果生效也可能导致相关股票大幅下跌，这并非好事。
-
-当被问及会否签署法案时，特朗普未正面回应，只表示刚收到法案，正进行检视。
-
-如果特朗普否决这项法案，国会议员可以在明年1月新一届国会开始前，举行投票推翻总统的否决。而要推翻总统否决权，必须获得三分之二的绝对多数支持。
-
-標籤：特朗普、Donald Trump、晶片、chips、United States、美国
 
 
 ---
@@ -625,40 +663,6 @@ Adamas Technologies否认曾向对方购买或收到有关钻石，也否认收�
 指南明确规定，诉讼方不得使用生成式人工智能工具生成拟作为呈堂证据的材料，包括利用生成式人工智能工具创造、捏造、修饰、强化或弱化证据。
 
 標籤：生成式人工智能、诉讼、照片、diamond、court
-
-
----
-### 义顺两车相撞 一司机受轻伤正助查
-
-*2026-12-22 21:09｜8world*
-
-义顺下午发生一起涉及两辆轿车的交通意外，一人受轻伤但拒绝送院。社交媒体专页PROFESSIONAL PHV DRIVERS SINGAPORE今天（22日）上传到Facebook的照片显示，车祸发生在义顺公园小贩中心（Yishun Park Hawker Centre）附近。蓝色马自达轿车车头严重损毁，保险杠摇摇欲坠。停在旁边的白色起亚轿车右侧车门看似有擦痕，并轻微凹陷。警方和民防部队答复《8视界新闻网》询问时表示，今天（22日）下午3点05分接获通报，指在义顺11道和义顺环路的交界处发生了一起车祸。事故涉及两辆汽车。一名55岁男司机受轻伤，但拒绝送院。警方透露，这名男司机也正在协助警方调查。调查仍在进行中。
-
-摘要：义顺下午发生一起涉及两辆轿车的交通意外，一人受轻伤但拒绝送院。
-
-车祸发生在义顺公园小贩中心附近，义顺11道和义顺环路的交界处。
-
-一名55岁男司机受轻伤，但拒绝送院。警方也说，他目前也正协助警方调查。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fwhatsapp_image_2026-12-22_at_9.16.03_pm.jpeg%3Fitok%3DWB0KPb1N&q=75"></div>
-
-义顺下午发生一起涉及两辆轿车的交通意外，一人受轻伤但拒绝送院。（图：Facebook/PROFESSIONAL PHV DRIVERS SINGAPORE）
-
-义顺下午发生一起涉及两辆轿车的交通意外，一人受轻伤但拒绝送院。
-
-社交媒体专页PROFESSIONAL PHV DRIVERS SINGAPORE今天（22日）上传到Facebook的照片显示，车祸发生在义顺公园小贩中心（Yishun Park Hawker Centre）附近。蓝色马自达轿车车头严重损毁，保险杠摇摇欲坠。停在旁边的白色起亚轿车右侧车门看似有擦痕，并轻微凹陷。
-
-警方和民防部队答复《8视界新闻网》询问时表示，今天（22日）下午3点05分接获通报，指在义顺11道和义顺环路的交界处发生了一起车祸。
-
-事故涉及两辆汽车。一名55岁男司机受轻伤，但拒绝送院。
-
-警方透露，这名男司机也正在协助警方调查。调查仍在进行中。
-
-標籤：义顺、yishun、交通意外、accident
 
 
 ---
@@ -1150,6 +1154,36 @@ BN Withdraws Support For Unity Government
 
 
 ---
+### 特朗普对晶片管制法案持保留态度 担忧冲击美国晶片业
+
+*2026-12-23 08:23｜8world*
+
+摘要：特朗普对美国国会两院一致通过的晶片管制法案持保留态度，称仍在检视。
+
+他认为法案若生效，可能损害美国晶片领域，并导致相关股票大幅下跌。
+
+若特朗普否决法案，国会议员可在明年1月新国会开始前投票推翻，须获三分之二绝对多数支持。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F13%2Fea777d6e-7e43-4bd2-acca-da60004a82c4.png%3Fitok%3DhC4PrBdu&q=75"></div>
+
+美国国会吁对中国实施更严格AI晶片出口限制。（图：法新社）
+
+美国总统特朗普对国会参众两院一致通过的晶片管制法案持保留态度，认为可能会损害美国的晶片领域。
+
+特朗普接受《华尔街日报》访问时表示，法案如果生效也可能导致相关股票大幅下跌，这并非好事。
+
+当被问及会否签署法案时，特朗普未正面回应，只表示刚收到法案，正进行检视。
+
+如果特朗普否决这项法案，国会议员可以在明年1月新一届国会开始前，举行投票推翻总统的否决。而要推翻总统否决权，必须获得三分之二的绝对多数支持。
+
+標籤：特朗普、Donald Trump、晶片、chips、United States、美国
+
+
+---
 ### 朝鲜抨击日本新安全战略 警告日本列岛恐成打击目标
 
 *2026-12-23 07:54｜8world*
@@ -1228,7 +1262,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/2026-12-22t221916z_1_lynxmpembl1pt_rtroptp_4_usa-trump.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t221916z_1_lynxmpembl1pt_rtroptp_4_usa-trump.jpg%3Fitok%3DB3uK2Vp4&q=75"></div>
 
 2026年12月22日，美国总统特朗普在佛罗里达州海湖庄园迎接以色列总理艾森科特。（图：路透社）
 
@@ -1258,7 +1292,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/2026-12-22t150538z_1_lynxmpembl17w_rtroptp_4_nvidia-huang-ai.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t150538z_1_lynxmpembl17w_rtroptp_4_nvidia-huang-ai.jpg%3Fitok%3D4iMly4oP&q=75"></div>
 
 2026年7月28日，英伟达首席执行官黄仁勋在美国华盛顿国会山与议员会面期间，前往民主党参议员亚当·希夫的办公室。（图：路透社）
 
@@ -1791,29 +1825,3 @@ BN Withdraws Support For Unity Government
 消息公布后，之前已受晶片出口管制法案打击的英伟达股价一度大幅下挫，随后收复部分失地，闭市时下跌4.6%。
 
 標籤：黄仁勋、Jensen Huang、英伟达、NVIDIA、S&P Global、标普全球、信用评级
-
-
----
-### 美股结束四连涨 华尔街三大股指全面下滑
-
-*2026-12-23 06:44｜8world*
-
-美国华尔街股市在连涨四天后下滑。道琼斯工商指数下跌19点，报4万9781点；标准与普尔500指数跌31点，报7318点；反映科技股走势的纳斯达克指数下滑271点，报2万4746点。交易员说，美国众议院通过晶片出口管制法案，令市场重燃对人工智能相关贸易的担忧，导致半导体类股承压，导致股市下滑。
-
-摘要：美国华尔街股市连涨4天后回落。
-
-道琼斯指数跌19点，标普500指数跌31点，纳斯达克指数跌271点。
-
-交易员说，美国众议院通过晶片出口管制法案，重燃AI相关贸易担忧，半导体股承压。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F06%2F14%2F063_1401745675.jpg%3Fitok%3DTqxIYBje&q=75"></div><p align="center"><em>示意图。（图：法新社）</em></p>
-
-道琼斯工商指数下跌19点，报4万9781点；标准与普尔500指数跌31点，报7318点；反映科技股走势的纳斯达克指数下滑271点，报2万4746点。
-
-交易员说，美国众议院通过晶片出口管制法案，令市场重燃对人工智能相关贸易的担忧，导致半导体类股承压，导致股市下滑。
-
-標籤：华尔街股市、道琼斯工商指数、标准与普尔500指数、纳斯达克指数、美国

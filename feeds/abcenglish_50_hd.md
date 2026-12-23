@@ -1,3 +1,43 @@
+### Wastewater blockage leads to 'unpleasant' smell that woke riverside Sydney residents
+
+*2026-12-23 04:29｜Declan Bowring*
+
+Sydney Water says it has located and remedied the source of an unpleasant stench that has been noticed across several suburbs along the Cooks River in the city's south-west.
+
+標籤：Pollution
+
+
+---
+### Backlash sparked as NSW rejects calls for moratorium on waste incinerators
+
+*2026-12-23 04:21｜Hamish Cole*
+
+The NSW government rejects a parliamentary inquiry's recommendation for a moratorium on waste-to-energy technology as it looks for ways to deal with red-bin rubbish.
+
+標籤：Recycling and Waste Management、Energy Policy
+
+
+---
+### Man flown to Australia as baby for transplant reconnects with lifesaving surgeon
+
+*2026-12-23 04:02｜Ned Hammond*
+
+Janika Simon was flown to Australia from Hungary for a fundraised liver transplant as a baby 36 years ago. He has reconnected with the surgeon who saved his life.
+
+標籤：Medical Procedures
+
+
+---
+### ASIC goes offline over Christmas to avoid risk of cyber attack
+
+*2026-12-23 04:01｜Courtney Gould and Holly Tregenza*
+
+Australia's corporate regulator and other government agencies and portals will shutter systems to reduce the risk of a cybersecurity incident over the holiday period when staffing levels are low.
+
+標籤：Cyber Security、Cyber Crime、Federal Government、Business and Industry Regulation
+
+
+---
 ### Adelaide MotoGP works paused after security guard's death in parklands
 
 *2026-12-23 03:39｜Olivia Mason*
@@ -28,7 +68,7 @@ Queensland State of Origin forward Tom Gilbert has ended his time with the Dolph
 
 
 ---
-### What to know about passkeys and why they're recommended for cyber safety
+### Why experts recommend using passkeys to shield yourself against cyber attacks
 
 *2026-12-23 03:00｜Georgie Hewson*
 
@@ -58,7 +98,7 @@ Hanna Maqsudi, 19, covered her face as she left the Melbourne Magistrates Court 
 
 
 ---
-### Clint Eastwood had few lines in movies but was widely quoted
+### Remembering some of Clint Eastwood's most famous movie quotes
 
 *2026-12-23 02:22｜Mawunyo Gbogbo and Rod Quinn*
 
@@ -160,7 +200,7 @@ Police have arrested two teenagers over a fatal daylight shooting at a Sydney pu
 ---
 ### Queensland police shoot man armed with machete
 
-*2026-12-23 01:09｜Rosanne Maloney*
+*2026-12-23 01:09｜Rosanne Maloney and Holly Richardson*
 
 Police say the man, who was wanted on a warrant, was armed with a machete when they arrived at the scene.
 
@@ -178,7 +218,7 @@ A suspect dies in the aftermath of a violent arrest in WA's north after allegedl
 
 
 ---
-### Emergency services hoping for a miracle after plane wreckage spotted
+### Emergency services 'hoping for a miracle' after plane wreckage spotted
 
 *2026-12-23 00:41｜Elly Bradfield*
 
@@ -205,43 +245,3 @@ During the eight-month operation, officers seized 26 kilograms of cocaine and 29
 Woodside's controversial Scarborough project sends its first shipment of liquefied natural gas to Japan.
 
 標籤：Oil and Gas、Energy Industry
-
-
----
-### NBA set for expansion with new Las Vegas team
-
-*2026-12-23 00:01*
-
-The NBA has agreed to a 31st franchise to be set up in Las Vegas, with a 32nd team possible in Seattle.
-
-標籤：Basketball、Sport
-
-
----
-### Bruce Lehrmann discontinues Federal Court case against the NACC
-
-*2026-12-22 23:30｜Jade Stanham*
-
-Former Liberal staffer Bruce Lehrmann has discontinued his fight to be reimbursed for legal fees by the National Anti-Corruption Commission.
-
-標籤：Law, Crime and Justice、Courts
-
-
----
-### Spectacular pebble mosaic unearthed at ancient Macedonian royal complex
-
-*2026-12-22 23:30*
-
-Archaeologists uncover a 2,400-year-old mosaic described as the largest and one of the most beautiful artworks from the period.
-
-標籤：Archaeology、Ancient History
-
-
----
-### Meet the 'givers' who share how helping others helps them
-
-*2026-12-22 23:30｜Fiona Blackwood*
-
-Whether it's helping to chop firewood, caring for wildlife, or volunteering with a food relief charity, the benefits of helping others are wide-reaching.
-
-標籤：Volunteering、Human Interest、Charities

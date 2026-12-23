@@ -1,3 +1,43 @@
+### Govt proposes licensing regime for claw machines
+
+*2026-12-23 12:25*
+
+added by RTHK
+
+Govt proposes licensing regime for claw machines
+
+2026-12-23 HKT 12:25
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882566_1_20261223122509.jpg&q=75"></div>
+
+Claw machine shops will need a Places of Public Entertainment Licence and an Amusements with Prizes Licence. Photo: RTHK
+
+The government on Wednesday said it was considering a move to amend the law to bring prize games with gambling elements, such as claw machines and pachinko-style machines, under a licensing regime. It comes after the High Court in 2022 ruled that ordinary claw-machine venues did not require a public entertainment licence, creating a legal loophole which meant authorities needed to close that gap to regulate machine venues more precisely. The draft bill will be gazetted on Thursday before it heads to the Legislative Council for its first reading on January 6, with the amended legislation expected sometime in 2028 following an 18-month administrative adaptation period. Once the amended bill is passed, operators of claw machine shops open to the public will need both a Places of Public Entertainment Licence and an Amusements with Prizes Licence. Under the framework, a prize game must be licensed if it meets three criteria — it is operated as a business requiring payment to play, can be won by skill or a combination of skill and luck, and awards prizes. Permanent Secretary for Home and Youth Affairs Patrick Li said compliance costs are not expected to be high and should not have too big an impact on shops now in operation. "Our main reason for regulating it is to reduce the element of risking a little to win big and also to reduce the risk of people playing and subsequently becoming addicted [to gambling]," Li said. There are currently more than 2,000 unlicensed claw machine shops in the city, according to Li. In the proposed measure, shops with licences would be required to have them on display with the game rules clearly listed in writing as well as a contact number for customers. "When we conduct inspections, we will test it to make sure the person in charge can be reached to follow up on how to handle a case if you are dissatisfied," Li stressed. Li also said as part of the licensing conditions, shops would be required to remind players to "not get addicted" [to gambling]. To streamline applications, the Licensing Office under the Home Affairs Department will process future licence applications through a one-stop service, replacing separate applications, and Li expects approval to take two to three weeks once documents are complete. Li reiterated that the government does not encourage gambling and that tighter regulations aim to prevent addiction, control gambling-like behaviour and protect consumers.
+
+Edited by Tony Sabine
+
+
+---
+### Unregistered weight-loss injections seized in Tuen Mun
+
+*2026-12-23 12:12*
+
+added by RTHK
+
+Unregistered weight-loss injections seized in Tuen Mun
+
+2026-12-23 HKT 12:12
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882565_1_20261223115713.jpg&q=75"></div>
+
+The department warned that unregistered pharmaceutical products offer no guarantee of safety, quality or efficacy. Photo courtesy of Information Services Department
+
+Health officials have seized a range of suspected unregistered pharmaceutical products from a pharmacy in Tuen Mun after carrying out a surprise inspection on Tuesday. The haul included 28 vials of tirzepatide-based anti-obesity injections, which were being kept in a refrigerator used to store Chinese herbal medicines. Officers also found 20 boxes of oral isotretinoin and 88 boxes of topical products containing ketoprofen or methyl salicylate. Tirzepatide is prescribed for obesity and can cause hair loss, nausea and diarrhoea. Oral isotretinoin is used for severe acne; its common side effects include dry, scaly and red skin, conjunctivitis, a dry sore mouth, visual disturbance, thinning hair and mood changes. Topical ketoprofen, meanwhile, is used to ease localised pain and inflammation in muscles, tendons and joints, and may cause redness and itching at the application site. Under the Pharmacy and Poisons Ordinance, all three substances are classified as Part 1 poisons. The inspection found that some of the products seized were not kept in locked receptacles, as the ordinance requires. Products containing these medicines should be used under a doctor’s direction and supplied only under the supervision of a registered pharmacist and on a doctor’s prescription. The Department of Health said the seized products carried labels only in Japanese or English, with no Chinese, and lacked a Hong Kong pharmaceutical registration number. The department warned that unregistered pharmaceutical products offer no guarantee of safety, quality or efficacy.
+
+Edited by Altis Wong
+
+
+---
 ### Five injured in Tokyo train derailment
 
 *2026-12-23 11:21*
@@ -8,7 +48,7 @@ Five injured in Tokyo train derailment
 
 2026-12-23 HKT 11:21
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882563_1_20261223111912.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882563_1_20261223111912.jpg&q=75"></div>
 
 Workers attend to a Keisei Oshiage Line train that derailed near Keisei-Hikifune Station in Tokyo. Photo: Reuters
 
@@ -30,7 +70,7 @@ Yemen's Houthis say at least 19 killed in Saudi strike
 
 2026-12-23 HKT 11:11
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882514_1_20261223024515.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882514_1_20261223024515.jpg&q=75"></div>
 
 Young Yemenis wait outside a hospital where some of the dead and wounded were taken. Photo: Reuters
 
@@ -50,7 +90,7 @@ Hang Seng shrugs off Wall Street tech slump
 
 2026-12-23 HKT 11:08
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882562_1_20261223110839.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882562_1_20261223110839.jpg&q=75"></div>
 
 The HSI opened almost one percent higher despite overnight losses on Wall Street. File photo: RTHK
 
@@ -70,7 +110,7 @@ Hollywood icon Clint Eastwood dies at 96
 
 2026-12-23 HKT 10:33
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882555_2_20261223103152.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882555_2_20261223103152.jpg&q=75"></div>
 
 Clint Eastwood, whose career spanned more than 70 years, died at his ranch in Carmel, California. File photo: Reuters
 
@@ -90,7 +130,7 @@ Trump ponders veto on bill to curb chip exports
 
 2026-12-23 HKT 10:02
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882551_1_20261223094333.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882551_1_20261223094333.jpg&q=75"></div>
 
 China and the European Union both hit out at the proposed US curbs on chip exports. File photo: Reuters
 
@@ -1941,43 +1981,5 @@ Toll rises in Mediterranean migrant shipwreck
 Search and rescue staff look for survivors off Lampedusa. Photo: AFP
 
 The death toll from a migrant shipwreck off the Italian island of Lampedusa rose to 19, including nine children, after rescuers recovered four more bodies on Saturday, the Italian coast guard said. The latest victims were a woman, a man and two children. Rescuers were working to determine whether any other migrants remain missing. The dinghy apparently struck rocks along Lampedusa’s southeastern coast after leaving Zuwara, Libya, on Wednesday, according to the coast guard. Police found a group of survivors near Cala Maluk early on Friday, while a woman was rescued from the sea. Thirty-two people survived, including four who were hospitalised, the coast guard said. Survivors initially reported 49 people aboard, but that estimate may be revised after the recovery of more bodies brought the combined number of dead and survivors to 51. Lampedusa, a small Italian island closer to North Africa than to mainland Italy, is a major arrival point for migrants attempting the dangerous Mediterranean crossing to Europe. Italian Premier Giorgia Meloni expressed condolences to the victims’ families and said the tragedy underscored the need to combat human smuggling. Humanitarian rescue groups criticised Italy’s migration policies following the shipwreck. Giorgia Linardi, a spokesperson for Sea-Watch, described it as another tragedy in what she said was a particularly deadly year in the Mediterranean. Meloni’s government has sought to curb migrant arrivals through tighter border controls and agreements with North African countries, while humanitarian groups have criticised restrictions on rescue operations. (AP)
-
-Edited by Edmond Fong
-
-
----
-### Evening News on TV32 - Dec 19
-
-*2026-12-19 20:26*
-
-Top stories for Saturday, Dec 19, 2026 ...
-
-added by RTHK
-
-Evening News on TV32 - Dec 19
-
-2026-12-19 HKT 20:26
-
-- Chief Executive John Lee departs for Beijing tomorrow on a duty visit. - The Observatory issues the cold weather warning as monsoon winds approach from the north. - Family and officials pay tribute to Jacky Liang at a memorial in New York.
-
-Top stories for Saturday, Dec 19, 2026
-
-
----
-### US says Somali non-residents can be deported
-
-*2026-12-19 19:35*
-
-added by RTHK
-
-US says Somali non-residents can be deported
-
-2026-12-19 HKT 19:35
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882137_1_20261219111306.jpg&q=75"></div>
-
-People gather for a funeral in Minneapolis for a Somali-American Uber driver who was killed by a passenger in November. File photo: Reuters
-
-The US State Department said Somali refugees living in the United States who lack permanent resident status could be deported because they "present serious adverse foreign policy consequences". "This determination will allow the Department of Homeland Security to begin removal operations against thousands of Somali nationals who have not integrated into American society," Dylan Johnson, the assistant secretary of state for global public affairs, said in a statement. The White House said in a statement the determination affects "more than 4,440 Somali nationals who entered the country as refugees but failed to obtain lawful permanent resident status". The move is the latest by the Trump administration in cracking down on the Somali immigrant community in the United States. The Department of Homeland Security had previously revoked Temporary Protected Status (TPS) for Somali nationals, a designation which protects its holders from deportation and is granted to people deemed to be in danger if they return home because of war, natural disaster or other extraordinary circumstances. Friday's statement said Somalia posed a "persistent terrorist threat" to the United States. "Terrorists use regions of Somalia as safe havens from which they plan, facilitate and conduct their operations," it said, and that Somalia is a "destination for individuals attempting to join terrorist groups that threaten the national security of the United States". Johnson also said the move was meant to combat benefits fraud. Somali refugees "disproportionately" take federal welfare, and "significant proceeds from public benefits fraud committed by Somalis in the United States are sent to Somalia", he said in the statement. The administration has targeted the Somali community in a public assistance fraud case in Minnesota, home to about 80,000 Somalis, the largest in the country. The case involved the diversion of US$300 million in public grants intended to distribute free meals to children despite the meals never coming to pass. Nearly 100 people were charged in the scheme, including 85 "of Somali descent", according to federal prosecutors. As part of the crackdown, federal health officials announced a broad freeze of child care funding to Minnesota and across the country. In January, Immigration and Customs Enforcement (ICE) agents stepped up raids in the state. Ilhan Omar, a Democratic representative from Minnesota, is frequently targeted by the Trump administration and was the subject of a search by federal agents in October. President Donald Trump has frequently insulted Omar and broadly branded immigrants from the Horn of Africa nation as "low IQ people". (AFP)
 
 Edited by Edmond Fong

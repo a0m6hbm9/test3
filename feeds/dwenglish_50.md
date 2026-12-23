@@ -1,3 +1,23 @@
+### Ukraine: IMF releases $1.6 billion, warns debt remains 'unsustainable'
+
+*2026-12-23 04:04*
+
+The IMF approved another $1.6 billion for Kyiv but warned that public debt could exceed 130% of GDP by 2028, with the global lender expecting Russia's war to continue through next year.
+
+標籤：News
+
+
+---
+### Clint Eastwood, Oscar-winning director and actor, dies at 96
+
+*2026-12-23 04:01*
+
+A spokesperson for Eastwood's family said he died peacefully of natural causes at his ranch in Carmel, California.
+
+標籤：News
+
+
+---
 ### Trump meets new Israeli PM Eisenkot for first time
 
 *2026-12-22 22:22*
@@ -185,16 +205,6 @@ Iran's top security official vowed revenge on those responsible for strikes in I
 Once victorious in Europe, 1. FC Magdeburg are dreaming of a first-ever Bundesliga promotion. Off the pitch, fans are protesting AfD austerity cuts, which threaten the club's fan project and local social work.
 
 標籤：Sports
-
-
----
-### Rare, massive mosaic unearthed at Alexander the Great's school
-
-*2026-12-22 09:21*
-
-Archaeologists working at the Royal Gymnasium site in Mieza, Greece, have uncovered what they think is one of the best examples of mosaic art from the Classical period.
-
-標籤：News
 
 
 ---
@@ -485,13 +495,3 @@ A virus that circulates in European cattle has infected humans for the first tim
 Since its inception, the Indian Premier League (IPL) has been the preferred destination for the world's best T20 cricketers. But now the rival Pakistan Super League is luring top foreign talent away from India.
 
 標籤：Sports
-
-
----
-### EVs are booming in Europe, but German carmakers are falling behind
-
-*2026-12-16 09:39*
-
-Germany's car industry risks being left behind in the shift to electric mobility, despite record EV registrations. The challenge is to secure a place in the automotive value chain — but where?
-
-標籤：Business

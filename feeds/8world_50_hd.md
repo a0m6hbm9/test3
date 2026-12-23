@@ -1,3 +1,71 @@
+### 圣诞佳节减少浪费 傅海燕吁公众环保庆祝节日
+
+*2026-12-23 12:37｜8world*
+
+摘要：永续发展与环境部长傅海燕呼吁公众在欢庆佳节时，减少礼物包装、食物及一次性餐具所造成的浪费。
+
+她在Facebook发布视频，建议公众重复使用礼物包装纸，并与邻居分享多余的食物，或把剩菜做成其他料理。
+
+傅海燕也鼓励公众减少使用一次性用品，从日常习惯做起，以更环保的方式庆祝圣诞节。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fimg_20261223_122705.jpg%3Fitok%3DoRCadIgy&q=75"></div>
+
+傅海燕吁公众环保庆祝节。（图：facebook/Grace Fu）
+
+圣诞节即将到来，永续发展与环境部长傅海燕呼吁公众在欢庆佳节的同时，减少食物和包装浪费，并尽量减少使用一次性餐具，让节日庆祝活动更加环保。
+
+傅海燕今天（23日）在Facebook发布视频，分享圣诞节期间常见的浪费情况，包括礼物包装、节庆聚餐剩余的食物，以及聚会时使用的一次性餐具，并提醒公众在享受佳节气氛的同时，也关注环保。
+
+视频中，傅海燕以圣诞礼物为例指出，礼物的包装可能产生大量垃圾。她建议公众回收或保留包装纸，供下次包装礼物时再次使用，避免不必要的浪费。
+
+在节庆聚餐方面，傅海燕指出，人们往往会准备丰盛的食物，却容易留下大量剩菜。她建议公众与更多邻居分享食物，或将吃不完的食物做成新菜肴，例如用剩下的火鸡做成火鸡粥，减少食物浪费。
+
+此外，她也提醒公众留意聚会时使用的一次性餐具，并鼓励大家考虑更环保的替代方式，少用一次性用品。
+
+傅海燕呼吁公众在庆祝圣诞节时，也为环境着想，从日常生活习惯做起，让节庆活动更具永续性。
+
+標籤：圣诞节、永续发展与环境部长傅海燕、一次性餐具、圣诞礼物
+
+
+---
+### 公共领域恐无法如期实现碳排放达峰目标
+
+*2026-12-23 11:29｜8world*
+
+摘要：我国公共领域恐无法如期实现在2025年左右达到碳排放峰值的目标，但仍致力于在2045年左右实现净零碳排放。
+
+公共领域在2025财政年的碳排放量约为360万公吨二氧化碳当量，同比微跌0.6%；今年4月以来，每月估计节省约5%的能源，节省约600万元。
+
+公共领域的水效率指数已超越2030年改善10%的目标，但垃圾丢弃量回升，同比增加5.6%，达到2亿2770万公斤。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F08%2Fistock-1386672256.jpg%3Fitok%3DZxhe2OxK&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+
+我国公共领域恐无法实现在2025年左右达到碳排放峰值的目标，但仍致力于在2045年左右实现净零碳排放。
+
+永续发展与环境部今天（23日）公布2025财政年的绿色公共服务计划（GreenGov.SG）报告。报告显示，公共领域在2025财政年的碳排放大约为360万公吨二氧化碳当量，同比微跌0.6%。
+
+不过，随着各领域的公共服务及基础设施不断扩充，公共领域的碳排放量预计将增加。与此同时，低碳电力进口等关键脱碳措施的落实进度也有所延误。当局正在重新评估碳排放走势，并将在适当时候公布预计达到目标的时间。
+
+面对全球冲突扰乱供应链和能源市场，公共领域也加强节能措施。自今年4月以来，公共领域估计每月节省约5%的能源，相当于约5万个四房式组屋单位的用电量，每月节省开支约600万元。
+
+另外，在总额达3亿元的建筑能源效率基金（Building Energy Efficiency Fund）下，首批获批项目预计整体可提高约19%的能源效率，每年节省1980万千瓦时的电力，并减少约8000公吨二氧化碳当量的排放。
+
+报告也显示，公共领域的用水总量达到332亿公升。水效率指数也已超越2030年改善10%的目标。
+
+不过，公共领域的垃圾丢弃量回升到2亿2770万公斤，同比增加5.6%。每人每天平均丢弃365克垃圾。
+
+標籤：公共领域、绿色公共服务计划、GreenGov.sg、碳排放量、节能、用水量、垃圾、永续发展与环境部、MSE
+
+
+---
 ### 中国严打人工智能滥用乱象 删除逾30万条短视频
 
 *2026-12-23 11:34｜8world*
@@ -12,7 +80,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/06/11/istock-2153478836.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F06%2F11%2Fistock-2153478836.jpg%3Fitok%3DAL4AccUv&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 中国展开专项行动，严厉打击人工智能（AI)滥用乱象，包括利用人工智能冒充真人、假扮贫困人士博取同情，以及编造悲惨经历短视频吸引流量等行为，至今已删除逾30万条短视频，并处罚超过6万4000个账号。
 
@@ -25,8 +93,6 @@
 中国网信办表示，已依法依规对涉事账号采取处罚措施，并将进一步加强对网络平台的监管，督促平台履行内容审核责任，提升短视频内容质量。
 
 当局也将加强研究及规范AI技术在短视频中的应用，以维护公众利益，并改善网络环境。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：中国、China、人工智能、Artificial intelligence、短视频、shorts、博取流量、网络乱象
 
@@ -46,13 +112,11 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/09/19/screenshot_2025-09-19_152536.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>国家法院。（图：CNA）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F19%2Fscreenshot_2025-09-19_152536.png%3Fitok%3DnScdUIF7&q=75"></div><p align="center"><em>国家法院。（图：CNA）</em></p>
 
 本地一起涉及设施管理服务的贪污案，10名男子涉嫌行贿和受贿，今天（23日）被控上庭，涉及的贿款总额至少达12万8000元。 贪污调查局发文告说，55岁被告李良发（Lee Liang Huat）在案发时担任设施管理与工程公司CBM的综合设施服务部门主管，之后出任首席运营官。根据领英上的资料，他在公司服务接近15年。CBM是城市发展集团（City Developments）旗下的全资子公司，成立至今已55年。 李良发涉嫌在2018年至今年1月期间收取贿赂，以协助涉案公司推进同CBM的业务往来。他共面对12项控状。 其中一家承包商Technicon Engineering 的三名董事郭国雄（Quek Kok Siong Ronald，55岁）、吴玉汶（Ng Yoke Mun，56岁）、谢财直（Cheah Chye Ti，51岁），以及47岁股东吴益铭（Ng Yeok Ming），涉嫌串谋向李良发行贿至少2万5000元。据Technicon公司网站所述，三名董事是公司的创办人，于2004年创办该公司。 另五名涉嫌行贿的被告为iFacilities董事经理杨钦雄（Yeo Chin Hsiung）、DS M&E董事邵亮鸿（Siew Leong Hoong）、John Holland Engineering董事方耀苹（Png Yew Peng）、 Chao Jun Electrical 董事黎己勇（Li Jiyong）和Ngee Chin Engineering董事经理卢业卓（Loh Niap Tuak）。五人个别涉嫌行贿的最低金额介于5000元至6万元。 其中，卢业卓被指在2023年7月至今年1月期间多次行贿，总额至少为6万元，共面对六条控状。黎己勇则面对两项控状，其余七人各面对一项控状。 贪污调查局强调，我国对贪污行为采取零容忍态度。贪污罪名一旦成立，可被判坐牢最长五年、罚款最高10万元，或两者兼施。涉及合并控状的罪名一旦成立，刑罚可加倍。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/09/17/statecourts_cna_file.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>五人和一公司涉贪污等罪被控 当中包括新翔集团前高管</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F17%2Fstatecourts_cna_file.jpg%3Fitok%3DBwL6ZdFZ&q=75"></div><p align="center"><em>五人和一公司涉贪污等罪被控 当中包括新翔集团前高管</em></p>
 
 標籤：贪污案、CPIB、anti-corruption、行贿、收贿
 
@@ -62,7 +126,7 @@
 
 *2026-12-23 11:17｜曾琬瑜*
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/pic1.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fpic1.jpeg%3Fitok%3DVRABPiRA&q=75"></div>
 
 涉嫌参与冒充政府官员诈骗案的23岁马来西亚籍女子Nurain Binti Otoh Baharim，今早（23日）被警方押回案发现场进行案情重组。（图：曾琬瑜）
 
@@ -94,7 +158,7 @@ In the first 11 months of this year, police arrested at least 100 Malaysians sus
 
 警员在游乐场向被告询问有关案情。整个案情重组过程持续约五分钟，警方随后将她带离现场。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/pic2.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fpic2.jpeg%3Fitok%3DaCyhPEks&q=75"></div>
 
 根据控状，受害者早前接获自称是电器零售商Harvey Norman员工的人来电，对方声称她购买了电器。受害者否认后，电话随即被转接给另一名假冒新加坡金融管理局官员的人。
 
@@ -109,8 +173,6 @@ In the first 11 months of this year, police arrested at least 100 Malaysians sus
 警方早前指出，马来西亚人入境我国协助诈骗集团收取财物的情况有增加趋势。
 
 警方提醒公众，政府官员绝不会通过电话要求公众转账或交出首饰。公众如有疑问，可拨打24小时防诈骗热线1799查询。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：冒充政府官员诈骗案、Government Official Impersonation Scam
 
@@ -130,7 +192,7 @@ In the first 11 months of this year, police arrested at least 100 Malaysians sus
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/14/grab_20260814_111925_742_0.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F14%2Fgrab_20260814_111925_742_0.jpg%3Fitok%3Dlip6ViEt&q=75"></div>
 
 本地婚礼摄影工作室韩国艺匠今年8月14日突然倒闭后，新加坡消费者协会从店内取回相册和相框共73件，至今已确认其中部分婚纱照属于四对新人。
 
@@ -152,9 +214,7 @@ In the first 11 months of this year, police arrested at least 100 Malaysians sus
 
 杨益财建议消费者在购买婚纱摄影配套时，同商家协商，按照服务和产品的交付进度分期付款，待商家履行所有约定的服务并交齐产品后，才付清余款。消费者也应尽可能在电子版照片备妥后，尽早向商家索取。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/19/6064553896119570953.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>婚礼摄影工作室突倒闭 消协接获66起投诉</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F19%2F6064553896119570953.jpg%3Fitok%3D2_c2Zyt8&q=75"></div><p align="center"><em>婚礼摄影工作室突倒闭 消协接获66起投诉</em></p>
 
 標籤：婚纱照、倒闭、新加坡消费者协会、CASE
 
@@ -174,7 +234,7 @@ In the first 11 months of this year, police arrested at least 100 Malaysians sus
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/20/photo-2026-12-20-07-25-39.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>柔佛榴梿果园。（图：韩新根）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fphoto-2026-12-20-07-25-39.jpg%3Fitok%3DdujcC2hu&q=75"></div><p align="center"><em>柔佛榴梿果园。（图：韩新根）</em></p>
 
 中国今年头九个月从马来西亚进口的新鲜榴梿数量激增3.3倍，但仍供不应求。中国新任驻马大使姚文呼吁马国增产，并扩大对华出口，以满足需求。
 
@@ -185,8 +245,6 @@ In the first 11 months of this year, police arrested at least 100 Malaysians sus
 此外，姚文表示，对中、马两国进一步深化经济合作的潜力充满信心，并指出，中国能够为马国产品提供庞大的市场。
 
 他希望中、马合作的东海岸铁路未来能够成为连接中国无缝铁路网络的一部分，让马国产品更容易进入中国市场。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：榴梿、durian
 
@@ -206,7 +264,7 @@ In the first 11 months of this year, police arrested at least 100 Malaysians sus
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/cover_image.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fcover_image.png%3Fitok%3D55nvGKzZ&q=75"></div>
 
 日本东京一列电铁列车，今早（23日）发生脱轨事故，其中两节车厢脱离轨道。（图：X/@Edityla3）
 
@@ -215,8 +273,6 @@ In the first 11 months of this year, police arrested at least 100 Malaysians sus
 据日本广播协会（NHK）报道，这起事故发生在当地时间上午约8点40分，地点位于京成电铁（Keisei Electric Railway）押上线的押上站与京成曳舟站之间（Oshiage Station and Keisei Hikifune Station, Oshiage Line），涉及一列下行普通列车。 据大都会警察局（Metropolitan Police Department）表示，当局于上午约8点40分，接获目击者拨打110报警，指一列京成电铁押上线列车，在墨田区京岛一丁目（Kyōjima 1-chome, Sumida Ward)附近，发出异常声响后停下。 NHK直升机于上午9点10分过后拍摄的画面显示，一列红色列车停在铁轨上，其中一节车厢明显向侧边偏移，车轮已脱离轨道。
 
 \#列车乘客沿铁轨步行疏散 现场也可见消防人员赶抵了解情况，乘客则通过梯子离开车厢，并沿着铁轨步行疏散。 京成电铁证实，列车的第三节及第四节车厢脱轨，目前事故原因不明。 京成电铁也表示，接获四人受伤的消息，正在进一步核实。警方则正调查事故详情，包括是否有人受伤，并协助乘客疏散至安全地点。 报道说，受事故影响，京成电铁押上线全线暂停运行，目前尚未确定恢复通车时间。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：日本、Japan、脱轨
 
@@ -238,7 +294,7 @@ In the first 11 months of this year, police arrested at least 100 Malaysians sus
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/2026-12-23t012336z_1_lynxmpembm02i_rtroptp_4_australia-cyber.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-23t012336z_1_lynxmpembm02i_rtroptp_4_australia-cyber.jpg%3Fitok%3DmeitQiH-&q=75"></div>
 
 2026年12月22日，澳大利亚总理阿尔巴尼斯（左）在悉尼出席国家内阁会议后召开记者会，国家网络安全协调员麦吉尼斯中将和澳大利亚信号局局长布拉德肖陪同出席。（图：路透社）
 
@@ -251,8 +307,6 @@ In the first 11 months of this year, police arrested at least 100 Malaysians sus
 委员会坦承，公众可能因此无法按时提呈文件，履行年度审查的义务。当局将不会采取监管行动，也不会追讨逾期费用。
 
 委员会表示，暂停线上服务是预防性措施，以减少黑客可利用的入侵渠道，从而降低遭受网络威胁的风险，并保护系统所储存的资料。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：澳大利亚、Australia、澳洲证券和投资委员会、ASIC、网络威胁、cybersecurity
 
@@ -272,7 +326,7 @@ In the first 11 months of this year, police arrested at least 100 Malaysians sus
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/2026-12-22t234317z_1_lynxmpembl1tq_rtroptp_4_usa-trump.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t234317z_1_lynxmpembl1tq_rtroptp_4_usa-trump.jpg%3Fitok%3DylpQIPd0&q=75"></div>
 
 2026年12月22日，美国总统特朗普与以色列总理艾森科特在佛罗里达州海湖庄园会面时握手。（图：路透社）
 
@@ -287,8 +341,6 @@ In the first 11 months of this year, police arrested at least 100 Malaysians sus
 另外，特朗普认为，由以色列前总理内坦亚胡号召的反新政府示威将逐渐平息。
 
 艾森科特则盛赞特朗普是以色列“最好的朋友”，并感谢特朗普为以色列国家安全与繁荣作出的贡献。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：特朗普、Donald Trump、美国、United States、Israel、以色列、艾森科特
 
@@ -320,41 +372,7 @@ In the first 11 months of this year, police arrested at least 100 Malaysians sus
 
 新捷运表示，这将让其他道路使用者更清楚地了解巴士的动向，有助于提高道路安全。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
-
 標籤：公共巴士、电动巴士、新捷运、SBS
-
-
----
-### 特朗普对晶片管制法案持保留态度 担忧冲击美国晶片业
-
-*2026-12-23 08:23｜8world*
-
-摘要：特朗普对美国国会两院一致通过的晶片管制法案持保留态度，称仍在检视。
-
-他认为法案若生效，可能损害美国晶片领域，并导致相关股票大幅下跌。
-
-若特朗普否决法案，国会议员可在明年1月新国会开始前投票推翻，须获三分之二绝对多数支持。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F13%2Fea777d6e-7e43-4bd2-acca-da60004a82c4.png%3Fitok%3DhC4PrBdu&q=75"></div>
-
-美国国会吁对中国实施更严格AI晶片出口限制。（图：法新社）
-
-美国总统特朗普对国会参众两院一致通过的晶片管制法案持保留态度，认为可能会损害美国的晶片领域。
-
-特朗普接受《华尔街日报》访问时表示，法案如果生效也可能导致相关股票大幅下跌，这并非好事。
-
-当被问及会否签署法案时，特朗普未正面回应，只表示刚收到法案，正进行检视。
-
-如果特朗普否决这项法案，国会议员可以在明年1月新一届国会开始前，举行投票推翻总统的否决。而要推翻总统否决权，必须获得三分之二的绝对多数支持。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
-
-標籤：特朗普、Donald Trump、晶片、chips、United States、美国
 
 
 ---
@@ -391,8 +409,6 @@ In the first 11 months of this year, police arrested at least 100 Malaysians sus
 当局九天扣押126辆已注销车辆 一男子涉49次使用注销车辆被控
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F10%2Fwhatsapp_image_2026-09-10_at_23.56.35.jpeg%3Fitok%3DFDmyEUaa&q=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：陆路交通管理局、车辆、假车牌、已注销车辆
 
@@ -456,8 +472,6 @@ In the first 11 months of this year, police arrested at least 100 Malaysians sus
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F28%2Fslide1.jpg%3Fitok%3DQ-09IO7h&q=75"></div><p align="center"><em>伊势丹NEX分行也拉闸结业 经理率员工门口向顾客道谢</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
-
 標籤：百货公司、department stores、网上购物、零售业销售额、购物体验
 
 
@@ -500,8 +514,6 @@ In the first 11 months of this year, police arrested at least 100 Malaysians sus
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fspf_photo_man_arrested_17122026.png%3Fitok%3Dh4PJ5OhY&q=75"></div><p align="center"><em>涉毒驾拒绝调查还撞伤警员 26岁男子明天被控上法庭</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
-
 標籤：后港、危险驾驶、Tribecar、被控上法庭、impersonation
 
 
@@ -534,8 +546,6 @@ In the first 11 months of this year, police arrested at least 100 Malaysians sus
 
 警方说，水泥车相信是自行打滑侧翻。一名42岁的水泥车司机受轻伤但拒绝送院。他目前正在协助调查。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
-
 標籤：杨厝港、yio chu kang、交通事故、road accident
 
 
@@ -561,8 +571,6 @@ In the first 11 months of this year, police arrested at least 100 Malaysians sus
 本地出现冒充国内税务局的诈骗电邮，谎称纳税人的估税通知书已修订，并可供查阅和下载，诱使公众点击链接。国内税务局提醒公众提高警惕，切勿点击可疑链接或下载任何附件。 国内税务局（IRAS）在社交媒体Facebook发文说，当局接获通报，指有人冒充税务局发送主题为“Your revised tax bill (NOA) – YA 2026”的诈骗电邮。 电邮谎称收件人2026年估税年度的估税通知书（Notice of Assessment，简称NOA）已经修订，可供查阅和下载。 根据税务局发布的诈骗电邮截图，骗子不仅在电邮中使用税务局的标志，还附上链接，诱使收件人点击查阅通知书。 电邮也声称，收件人须在明年1月14日前缴税，否则未缴付的税款将被加征5%的罚款。 尽管电邮的发件人名称显示为“IRAS”，实际发件人的电邮地址却并非税务局的官方电邮地址。
 
 当局提醒公众，税务局的所有通知书和信函都会存放在myTax网站。 为避免受骗，公众在点击链接前应仔细核查，可将鼠标光标移至链接上方，查看实际网址。公众也切勿透露网上银行资料、信用卡或借记卡资料。 此外，即使电邮的发件人名称显示为“IRAS”，公众也应核查发件人的电邮地址。 公众可浏览go.gov.sg/iras-scam，了解更多防诈骗资讯。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：IRAS、国内税务局、税务局、估税通知书
 
@@ -654,45 +662,7 @@ Adamas Technologies否认曾向对方购买或收到有关钻石，也否认收�
 
 指南明确规定，诉讼方不得使用生成式人工智能工具生成拟作为呈堂证据的材料，包括利用生成式人工智能工具创造、捏造、修饰、强化或弱化证据。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
-
 標籤：生成式人工智能、诉讼、照片、diamond、court
-
-
----
-### 义顺两车相撞 一司机受轻伤正助查
-
-*2026-12-22 21:09｜8world*
-
-义顺下午发生一起涉及两辆轿车的交通意外，一人受轻伤但拒绝送院。社交媒体专页PROFESSIONAL PHV DRIVERS SINGAPORE今天（22日）上传到Facebook的照片显示，车祸发生在义顺公园小贩中心（Yishun Park Hawker Centre）附近。蓝色马自达轿车车头严重损毁，保险杠摇摇欲坠。停在旁边的白色起亚轿车右侧车门看似有擦痕，并轻微凹陷。警方和民防部队答复《8视界新闻网》询问时表示，今天（22日）下午3点05分接获通报，指在义顺11道和义顺环路的交界处发生了一起车祸。事故涉及两辆汽车。一名55岁男司机受轻伤，但拒绝送院。警方透露，这名男司机也正在协助警方调查。调查仍在进行中。
-
-摘要：义顺下午发生一起涉及两辆轿车的交通意外，一人受轻伤但拒绝送院。
-
-车祸发生在义顺公园小贩中心附近，义顺11道和义顺环路的交界处。
-
-一名55岁男司机受轻伤，但拒绝送院。警方也说，他目前也正协助警方调查。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fwhatsapp_image_2026-12-22_at_9.16.03_pm.jpeg%3Fitok%3DWB0KPb1N&q=75"></div>
-
-义顺下午发生一起涉及两辆轿车的交通意外，一人受轻伤但拒绝送院。（图：Facebook/PROFESSIONAL PHV DRIVERS SINGAPORE）
-
-义顺下午发生一起涉及两辆轿车的交通意外，一人受轻伤但拒绝送院。
-
-社交媒体专页PROFESSIONAL PHV DRIVERS SINGAPORE今天（22日）上传到Facebook的照片显示，车祸发生在义顺公园小贩中心（Yishun Park Hawker Centre）附近。蓝色马自达轿车车头严重损毁，保险杠摇摇欲坠。停在旁边的白色起亚轿车右侧车门看似有擦痕，并轻微凹陷。
-
-警方和民防部队答复《8视界新闻网》询问时表示，今天（22日）下午3点05分接获通报，指在义顺11道和义顺环路的交界处发生了一起车祸。
-
-事故涉及两辆汽车。一名55岁男司机受轻伤，但拒绝送院。
-
-警方透露，这名男司机也正在协助警方调查。调查仍在进行中。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
-
-標籤：义顺、yishun、交通意外、accident
 
 
 ---
@@ -713,8 +683,6 @@ Adamas Technologies否认曾向对方购买或收到有关钻石，也否认收�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F05%2F28%2Fistock-2151356729.jpg%3Fitok%3DVux8NRL5&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 马来西亚警队再传出警员涉毒事件。吉隆坡两名警员涉嫌贩运冰毒，遭同僚逮捕。警方起获约一公斤冰毒，并怀疑案件可能涉及更多警队人员。 《星洲日报》报道，雪兰莪州八打灵再也警方毒品罪案调查组日前展开行动，先后逮捕两名分别隶属旺沙马朱警区总部及十五碑警局的警员。 两人均为伍长，年龄分别为39岁及36岁。 初步调查显示，39岁嫌犯隶属旺沙马朱警区总部行政组，于本月18日晚上约7点，在八打灵再也一处公寓大堂被捕，警方当场起获约一公斤冰毒。 警方怀疑，他是受到另一名隶属十五碑警局的36岁警员招揽，协助运送毒品，每次可获得2000令吉（约623新元）酬劳。 调查也发现，首名嫌犯疑曾参与两次毒品运输活动，地点分别涉及吉隆坡旧巴生路及八打灵再也。 警方随后根据首名嫌犯提供的线索，前往十五碑警局逮捕第二名涉案警员。 第二名嫌犯声称，毒品来自另一名据称在武吉阿曼警察总部某部门任职的警员，对方承诺与他平分毒品销售所得利润。 武吉阿曼全国警察毒品罪案调查部目前援引1952年危险毒品法令第39B条文展开调查，重点追查毒品来源，以及是否有更多警员涉入贩毒活动。 全国总警长莫哈末卡力上任以来，多次警告警队成员，尤其是基层警员，必须远离违法活动。他也强调，警队管理层不应包庇违法警员，特别是涉及毒品案件的人员。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：毒品、drugs、警方、police、冰毒
 
@@ -760,8 +728,6 @@ BN Withdraws Support For Unity Government
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F03%2Fimage.png%3Fitok%3DpyuUCELv&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
-
 標籤：马国国阵退出团结政府、UMNO、巫统、resignation、辞职
 
 
@@ -795,8 +761,6 @@ BN Withdraws Support For Unity Government
 俄罗斯招募越来越多来自非洲、亚洲和拉丁美洲的人员参战。目前已有数百名东南亚人证实在俄罗斯军队服役，不少人在不清楚具体工作内容的情况下被卷入战争。
 
 一些受招募者和家属早前告诉《法新社》，他们实际获得的报酬远低于当初承诺的金额。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：参战、高薪、俄乌战争、失联
 
@@ -869,8 +833,6 @@ BN Withdraws Support For Unity Government
 巫统理事警告执意留任内阁者或被开除党籍 传阿末扎希扬言处分违令党员
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F03%2Fimage.png%3Fitok%3DpyuUCELv&q=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：马国国阵退出团结政府、Fahmi Fadzil、法米、安华、Anwar
 
@@ -950,8 +912,6 @@ BN Withdraws Support For Unity Government
 
 家属已请警方协助查询黄鑫汇的出境纪录，待确认是否已离境后，不排除亲赴台湾报案寻女儿，如今却得知黄鑫汇已遭收押。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
-
 標籤：失联、missing person、马国女子
 
 
@@ -999,8 +959,6 @@ BN Withdraws Support For Unity Government
 巫统理事警告执意留任内阁者或被开除党籍 传阿末扎希扬言处分违令党员
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F03%2Fimage.png%3Fitok%3DpyuUCELv&q=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：马国国阵退出团结政府、陆兆福、Anthony Loke
 
@@ -1096,8 +1054,6 @@ BN Withdraws Support For Unity Government
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F03%2Fimage.png%3Fitok%3DpyuUCELv&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
-
 標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、Malaysia、Anwar、安华
 
 
@@ -1162,8 +1118,6 @@ BN Withdraws Support For Unity Government
 
 在潘永强看来，国阵退出为安华打开了一扇 “ 机会之窗 ” ，让他有机会加速兑现尚未落实的改革承诺。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
-
 標籤：马国国阵退出团结政府、巫统、UMNO、国阵、Barisan Nasional、安华、Anwar Ibrahim、卡立诺丁、Khaled Nordin
 
 
@@ -1196,9 +1150,37 @@ BN Withdraws Support For Unity Government
 
 当局也将在巴士总站、海港、火车站及机场，加强安保措施，并将根据现场情况采取交通管制措施、调整道路安排，以避免交通拥堵。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
-
 標籤：安保人员、圣诞节、元旦、庆祝活动
+
+
+---
+### 特朗普对晶片管制法案持保留态度 担忧冲击美国晶片业
+
+*2026-12-23 08:23｜8world*
+
+摘要：特朗普对美国国会两院一致通过的晶片管制法案持保留态度，称仍在检视。
+
+他认为法案若生效，可能损害美国晶片领域，并导致相关股票大幅下跌。
+
+若特朗普否决法案，国会议员可在明年1月新国会开始前投票推翻，须获三分之二绝对多数支持。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F13%2Fea777d6e-7e43-4bd2-acca-da60004a82c4.png%3Fitok%3DhC4PrBdu&q=75"></div>
+
+美国国会吁对中国实施更严格AI晶片出口限制。（图：法新社）
+
+美国总统特朗普对国会参众两院一致通过的晶片管制法案持保留态度，认为可能会损害美国的晶片领域。
+
+特朗普接受《华尔街日报》访问时表示，法案如果生效也可能导致相关股票大幅下跌，这并非好事。
+
+当被问及会否签署法案时，特朗普未正面回应，只表示刚收到法案，正进行检视。
+
+如果特朗普否决这项法案，国会议员可以在明年1月新一届国会开始前，举行投票推翻总统的否决。而要推翻总统否决权，必须获得三分之二的绝对多数支持。
+
+標籤：特朗普、Donald Trump、晶片、chips、United States、美国
 
 
 ---
@@ -1229,8 +1211,6 @@ BN Withdraws Support For Unity Government
 这项计划旨在区域紧张局势日益加剧之际，提升日本应对长期冲突的作战能力。
 
 日本也承诺考虑采购核动力潜艇，预计将在2028年3月前作出决定。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：North Korea、Japan、朝鲜、日本、军事
 
@@ -1264,8 +1244,6 @@ BN Withdraws Support For Unity Government
 
 目前，已有超过1000趟国内和国际航班延误或取消。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
-
 標籤：美国、United States、冬季风暴、Severe weather
 
 
@@ -1284,7 +1262,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/2026-12-22t221916z_1_lynxmpembl1pt_rtroptp_4_usa-trump.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t221916z_1_lynxmpembl1pt_rtroptp_4_usa-trump.jpg%3Fitok%3DB3uK2Vp4&q=75"></div>
 
 2026年12月22日，美国总统特朗普在佛罗里达州海湖庄园迎接以色列总理艾森科特。（图：路透社）
 
@@ -1295,8 +1273,6 @@ BN Withdraws Support For Unity Government
 知情人士说，艾森科特此行的首要任务之一，是同特朗普建立互信，并让特朗普相信自己言出必行。
 
 预计，艾森科特将敦促特朗普维持美国每年向以色列提供的38亿美元军事援助，直到2028年。特朗普今年11月曾宣布，他和以色列前总理内坦亚胡已同意在今年结束这项援助。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：特朗普、Donald Trump、美国、United States、Israel、以色列、艾森科特
 
@@ -1316,7 +1292,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/2026-12-22t150538z_1_lynxmpembl17w_rtroptp_4_nvidia-huang-ai.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-22t150538z_1_lynxmpembl17w_rtroptp_4_nvidia-huang-ai.jpg%3Fitok%3D4iMly4oP&q=75"></div>
 
 2026年7月28日，英伟达首席执行官黄仁勋在美国华盛顿国会山与议员会面期间，前往民主党参议员亚当·希夫的办公室。（图：路透社）
 
@@ -1331,8 +1307,6 @@ BN Withdraws Support For Unity Government
 黄仁勋也详细介绍了获董事会支持的合规制度改革，包括聘请具有美国情报机构工作经验的前官员担任内部人员，以及将部分人工智能晶片改为出租而非出售，以遏制晶片绕过出口管制流入受限制市场。
 
 不过，公司计划让新任合规主管同时向黄仁勋及董事会汇报，引发了外界对监管问题的担忧。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：黄仁勋、Jensen Huang、英伟达、NVIDIA
 
@@ -1368,8 +1342,6 @@ BN Withdraws Support For Unity Government
 
 俄罗斯和乌克兰在美国的斡旋下，达成了三次节日停火安排，分别是圣诞节、元旦和1月份的东正教圣诞节。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
-
 標籤：乌克兰、Ukraine、United States、美国
 
 
@@ -1398,8 +1370,6 @@ BN Withdraws Support For Unity Government
 
 媒体监督组织“无国界记者”谴责这起网络攻击事件严重侵犯记者的隐私和危及他们的安全，并宣布将采取法律行动。组织也警告，资料外泄可能给受影响的新闻工作者带来严重后果，呼吁他们提高警惕。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
-
 標籤：法国、France、记者、cyberattack、网络攻击
 
 
@@ -1427,8 +1397,6 @@ BN Withdraws Support For Unity Government
 苹果公司没有立即回应路透社有关攻击者和攻击目标身份的询问。
 
 近几个月来接连发生的黑客攻击事件，加上先进的人工智能模型能够识别软件漏洞，引发外界对隐私和网络安全的担忧。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：苹果iPhone、美国苹果公司、Apple、cyberattack、cybersecurity、安全漏洞
 
@@ -1466,8 +1434,6 @@ BN Withdraws Support For Unity Government
 
 案件在今年4月重新开审，超过70名证人出庭供证，包括马拉多纳的亲属、医生和医疗专家。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
-
 標籤：阿根廷、Argentina、马拉多纳、Diego Maradona
 
 
@@ -1498,8 +1464,6 @@ BN Withdraws Support For Unity Government
 
 法案将赋予国会监管先进晶片出口的权力，同时要求企业加强追踪晶片的流向，以打击走私活动，并要求美国盟友进一步限制向中国出售晶片制造设备。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
-
 標籤：出口管制法案、反制措施、国际规则
 
 
@@ -1527,8 +1491,6 @@ BN Withdraws Support For Unity Government
 《星岛头条》引述的消息人士则透露，黎智英是因为急性肝衰竭，被送入玛丽医院抢救。
 
 现年79岁的黎智英今年二月因串谋勾结外国势力、串谋发布煽动刊物的罪名成立，被判监禁20年。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：香港、Hong Kong、黎智英、Jimmy Lai
 
@@ -1573,8 +1535,6 @@ BN Withdraws Support For Unity Government
 十大网络流行语： ××友好型、China+、爱你老己、不烧心、夯爆了、手搓、数字员工、新大众文艺、中国人能飞、短剧。
 
 十大新词语： 词元、一人公司、六张网、AI漫剧、韬定律、智能经济新形态、奥德赛时期、手搓经济、中国购物开箱、超级周末。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：中国、人工智能、汉语、Artificial Intelligence、China
 
@@ -1624,8 +1584,6 @@ BN Withdraws Support For Unity Government
 
 三人昔日的班主任赵高萍受访时也证实，三人自小就是同学。她说，自己于 2018 年退休，直到近日才得知张女士病逝的消息。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
-
 標籤：china 中国、好友、爬山、坟墓、女子
 
 
@@ -1649,8 +1607,6 @@ BN Withdraws Support For Unity Government
 香港行政长官李家超回应黎智英裁決。（图：星岛网）
 
 香港特区行政长官李家超到北京述职，工作表现获得中国国家主席习近平肯定。李家超昨天（21日）在中南海瀛台，向习近平汇报香港的整体情况和政府工作。习近平赞扬港府过去一年，全面准确贯彻“一国两制”方针，坚定维护国家主权、安全和发展利益，依法举行选举委员会选举，并发表经济民生蓝图，进一步巩固香港“由治及兴”的良好局面。习近平也肯定李家超率团出席亚太经济合作组织会议，以及香港成功举办财长会议的表现。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：香港、Hong Kong、Xi Jinping、习近平
 
@@ -1686,8 +1642,6 @@ BN Withdraws Support For Unity Government
 
 另一方面，香港金融管理局已要求全港银行立即展开网络安全检查，并成立专家小组，加强金融业应对量子计算技术带来的潜在安全威胁的能力。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
-
 標籤：香港、Hong Kong、股票交易
 
 
@@ -1714,8 +1668,6 @@ BN Withdraws Support For Unity Government
 
 当地医生提醒患有心血管疾病等慢性疾病的年长者得格外小心。香港天文台预计寒冷天气将持续，明天冬至上午的天气预计会凉爽，接下来几天早上的气温会略微回升，周末再转冷，最低气温大约11摄氏度左右。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
-
 標籤：气温、香港天文台、寒冷天气
 
 
@@ -1741,8 +1693,6 @@ BN Withdraws Support For Unity Government
 针对，进一步限制中国获取美国敏感技术，中国外交部发言人郭嘉昆在例行会议上回应说，中方已就有关法案阐明严正立场，坚决反对美方泛化国家安全、滥用出口管制、滥行非法制裁。
 
 郭嘉昆说，中方敦促美方尊重市场经济规律，停止将经贸问题政治化、武器化，为中美经贸合作创造良好环境。中方将采取坚决措施，坚定维护自身主权、安全、发展利益。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：出口管制、中国企业、中国外交部、US Senate
 
@@ -1771,8 +1721,6 @@ BN Withdraws Support For Unity Government
 澳门行政长官岑浩辉在庆祝特区成立27周年的酒会致词时表示，会迎难而上，破局开新，带领澳门更好地融入国家发展大局。
 
 岑浩辉下午前往北京述职，向国家领导人汇报澳门的经济、政治和社会情况。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
 
 標籤：回归中国大陆、升旗仪式、岑浩辉
 
@@ -1840,8 +1788,6 @@ BN Withdraws Support For Unity Government
 
 受访律师指出，陈姓女子在短期内多次闪婚闪离，并收取大额彩礼的行为，高度符合婚姻诈骗的特征，但是否构成诈骗罪，仍有待警方进一步调查。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
-
 標籤：中国、China、结婚、骗婚、marriage、彩礼
 
 
@@ -1878,34 +1824,4 @@ BN Withdraws Support For Unity Government
 
 消息公布后，之前已受晶片出口管制法案打击的英伟达股价一度大幅下挫，随后收复部分失地，闭市时下跌4.6%。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
-
 標籤：黄仁勋、Jensen Huang、英伟达、NVIDIA、S&P Global、标普全球、信用评级
-
-
----
-### 美股结束四连涨 华尔街三大股指全面下滑
-
-*2026-12-23 06:44｜8world*
-
-美国华尔街股市在连涨四天后下滑。道琼斯工商指数下跌19点，报4万9781点；标准与普尔500指数跌31点，报7318点；反映科技股走势的纳斯达克指数下滑271点，报2万4746点。交易员说，美国众议院通过晶片出口管制法案，令市场重燃对人工智能相关贸易的担忧，导致半导体类股承压，导致股市下滑。
-
-摘要：美国华尔街股市连涨4天后回落。
-
-道琼斯指数跌19点，标普500指数跌31点，纳斯达克指数跌271点。
-
-交易员说，美国众议院通过晶片出口管制法案，重燃AI相关贸易担忧，半导体股承压。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F06%2F14%2F063_1401745675.jpg%3Fitok%3DTqxIYBje&q=75"></div><p align="center"><em>示意图。（图：法新社）</em></p>
-
-道琼斯工商指数下跌19点，报4万9781点；标准与普尔500指数跌31点，报7318点；反映科技股走势的纳斯达克指数下滑271点，报2万4746点。
-
-交易员说，美国众议院通过晶片出口管制法案，令市场重燃对人工智能相关贸易的担忧，导致半导体类股承压，导致股市下滑。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/1797993909-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>maradonafinal</em></p>
-
-標籤：华尔街股市、道琼斯工商指数、标准与普尔500指数、纳斯达克指数、美国

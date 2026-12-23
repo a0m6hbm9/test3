@@ -1,3 +1,43 @@
+### Govt proposes licensing regime for claw machines
+
+*2026-12-23 12:25*
+
+added by RTHK
+
+Govt proposes licensing regime for claw machines
+
+2026-12-23 HKT 12:25
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882566_1_20261223122509.jpg&q=75"></div>
+
+Claw machine shops will need a Places of Public Entertainment Licence and an Amusements with Prizes Licence. Photo: RTHK
+
+The government on Wednesday said it was considering a move to amend the law to bring prize games with gambling elements, such as claw machines and pachinko-style machines, under a licensing regime. It comes after the High Court in 2022 ruled that ordinary claw-machine venues did not require a public entertainment licence, creating a legal loophole which meant authorities needed to close that gap to regulate machine venues more precisely. The draft bill will be gazetted on Thursday before it heads to the Legislative Council for its first reading on January 6, with the amended legislation expected sometime in 2028 following an 18-month administrative adaptation period. Once the amended bill is passed, operators of claw machine shops open to the public will need both a Places of Public Entertainment Licence and an Amusements with Prizes Licence. Under the framework, a prize game must be licensed if it meets three criteria — it is operated as a business requiring payment to play, can be won by skill or a combination of skill and luck, and awards prizes. Permanent Secretary for Home and Youth Affairs Patrick Li said compliance costs are not expected to be high and should not have too big an impact on shops now in operation. "Our main reason for regulating it is to reduce the element of risking a little to win big and also to reduce the risk of people playing and subsequently becoming addicted [to gambling]," Li said. There are currently more than 2,000 unlicensed claw machine shops in the city, according to Li. In the proposed measure, shops with licences would be required to have them on display with the game rules clearly listed in writing as well as a contact number for customers. "When we conduct inspections, we will test it to make sure the person in charge can be reached to follow up on how to handle a case if you are dissatisfied," Li stressed. Li also said as part of the licensing conditions, shops would be required to remind players to "not get addicted" [to gambling]. To streamline applications, the Licensing Office under the Home Affairs Department will process future licence applications through a one-stop service, replacing separate applications, and Li expects approval to take two to three weeks once documents are complete. Li reiterated that the government does not encourage gambling and that tighter regulations aim to prevent addiction, control gambling-like behaviour and protect consumers.
+
+Edited by Tony Sabine
+
+
+---
+### Unregistered weight-loss injections seized in Tuen Mun
+
+*2026-12-23 12:12*
+
+added by RTHK
+
+Unregistered weight-loss injections seized in Tuen Mun
+
+2026-12-23 HKT 12:12
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882565_1_20261223115713.jpg&q=75"></div>
+
+The department warned that unregistered pharmaceutical products offer no guarantee of safety, quality or efficacy. Photo courtesy of Information Services Department
+
+Health officials have seized a range of suspected unregistered pharmaceutical products from a pharmacy in Tuen Mun after carrying out a surprise inspection on Tuesday. The haul included 28 vials of tirzepatide-based anti-obesity injections, which were being kept in a refrigerator used to store Chinese herbal medicines. Officers also found 20 boxes of oral isotretinoin and 88 boxes of topical products containing ketoprofen or methyl salicylate. Tirzepatide is prescribed for obesity and can cause hair loss, nausea and diarrhoea. Oral isotretinoin is used for severe acne; its common side effects include dry, scaly and red skin, conjunctivitis, a dry sore mouth, visual disturbance, thinning hair and mood changes. Topical ketoprofen, meanwhile, is used to ease localised pain and inflammation in muscles, tendons and joints, and may cause redness and itching at the application site. Under the Pharmacy and Poisons Ordinance, all three substances are classified as Part 1 poisons. The inspection found that some of the products seized were not kept in locked receptacles, as the ordinance requires. Products containing these medicines should be used under a doctor’s direction and supplied only under the supervision of a registered pharmacist and on a doctor’s prescription. The Department of Health said the seized products carried labels only in Japanese or English, with no Chinese, and lacked a Hong Kong pharmaceutical registration number. The department warned that unregistered pharmaceutical products offer no guarantee of safety, quality or efficacy.
+
+Edited by Altis Wong
+
+
+---
 ### Five injured in Tokyo train derailment
 
 *2026-12-23 11:21*
@@ -8,7 +48,7 @@ Five injured in Tokyo train derailment
 
 2026-12-23 HKT 11:21
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882563_1_20261223111912.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882563_1_20261223111912.jpg&q=75"></div>
 
 Workers attend to a Keisei Oshiage Line train that derailed near Keisei-Hikifune Station in Tokyo. Photo: Reuters
 
@@ -30,7 +70,7 @@ Yemen's Houthis say at least 19 killed in Saudi strike
 
 2026-12-23 HKT 11:11
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882514_1_20261223024515.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882514_1_20261223024515.jpg&q=75"></div>
 
 Young Yemenis wait outside a hospital where some of the dead and wounded were taken. Photo: Reuters
 
@@ -50,7 +90,7 @@ Hang Seng shrugs off Wall Street tech slump
 
 2026-12-23 HKT 11:08
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882562_1_20261223110839.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882562_1_20261223110839.jpg&q=75"></div>
 
 The HSI opened almost one percent higher despite overnight losses on Wall Street. File photo: RTHK
 
@@ -70,7 +110,7 @@ Hollywood icon Clint Eastwood dies at 96
 
 2026-12-23 HKT 10:33
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882555_2_20261223103152.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882555_2_20261223103152.jpg&q=75"></div>
 
 Clint Eastwood, whose career spanned more than 70 years, died at his ranch in Carmel, California. File photo: Reuters
 
@@ -90,7 +130,7 @@ Trump ponders veto on bill to curb chip exports
 
 2026-12-23 HKT 10:02
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882551_1_20261223094333.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882551_1_20261223094333.jpg&q=75"></div>
 
 China and the European Union both hit out at the proposed US curbs on chip exports. File photo: Reuters
 
@@ -949,45 +989,5 @@ Israeli shells hit UN warehouse in Gaza
 At least three people died when a UNRWA building sheltering displaced Palestinians was hit by an Israeli strike. Photo: Reuters
 
 At least three people including a child were killed when Israeli shells hit a UN aid centre sheltering displaced people in Gaza, and three men were killed in a separate airstrike, Gaza authorities said on Monday, a day before Israel's new leader meets US President Donald Trump. An Israeli military official said that the attack targeted two militants in the area and that its earlier airstrike in Gaza City that killed three men had also targeted a militant. UNRWA said that two shells hit one of its distribution centres in eastern Gaza City. "The facility is currently non-operational, and no UNRWA staff were stationed there. We have received no reports of casualties among UNRWA staff in connection with the incident," an UNRWA spokesperson said. The strikes took place a day before Israeli Prime Minister Gadi Eisenkot is scheduled to meet Trump in Florida. More than 40 Palestinians have been killed in Gaza since Eisenkot took office, among them at least six children and three women. The Israeli military says the attacks targeted militants and has named at least 20 of the dead as Hamas men. Eisenkot previewed his meeting with Trump by saying it will be "very short and focused." "We will act responsibly to advance the national and security interests of the State of Israel during a period full of risks, but alongside which there are also opportunities," Eisenkot told his cabinet. He said "the main issue on the agenda is Iran," reiterating his commitment to preventing Tehran from obtaining nuclear weapons and pointing to the US-Israeli campaign's successes, while noting that there were "many steps that still need to be taken." Eisenkot has also indicated he will move forward on a Gaza peace plan launched by Trump in October 2025. Eisenkot on Monday met Trump's "Board of Peace", including former British prime minister Tony Blair. During the meeting, Eisenkot confirmed that his government would fully implement all agreements reached under his predecessor Benjamin Netanyahu, the board said. It added that Eisenkot had made clear that if Hamas failed to comply, Israel would not accept the group remaining armed and would act to ensure its full disarmament. The board did not specify how much time would be given to diplomatic efforts but said its teams would work closely with Israeli counterparts to finalise implementation plans in the coming weeks. Earlier on Monday, Eisenkot discussed Gaza in a phone call with Egyptian President Abdel Fattah al-Sisi, stressing the importance of demilitarising the territory and dismantling Hamas' capabilities, his office said. Sisi called for the implementation of Trump's plan, including unhindered aid deliveries and reconstruction, the Egyptian presidency said. (Agencies)
-
-Edited by Cecil Wong
-
-
----
-### US lawmakers approve chips export-control legislation
-
-*2026-12-22 07:00*
-
-added by RTHK
-
-US lawmakers approve chips export-control legislation
-
-2026-12-22 HKT 07:00
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882405_1_20261222070057.jpg&q=75"></div>
-
-The US House or Representatives approved broad export-control legislation opposed by China and the European Union. File photo: Reuters
-
-US lawmakers on Monday unanimously passed a major bill aimed at tightening export controls on semiconductor chips crucial to artificial intelligence (AI) technology, as Beijing slammed Washington's abuse of export controls. On the floor of the House of Representatives, lawmakers said passing the new measure – a combination of three bills – was crucial to maintaining Washington's lead in the tech race. "I personally believe that this decade and this century will be framed as the United States of America versus China. That is the stakes of what's going on," said Brian Mast, chair of the House foreign affairs committee. The legislation, which could lead to a fresh flare-up in trade tensions between the world's top two economies, has also raised concerns among Washington's allies who could be affected by the proposed restrictions. The vote sends the bill to President Donald Trump. The White House did not immediately answer if Trump plans to sign it. Beijing opposes the United States "overstretching the concept of national security, its abuse of export controls and its arbitrary imposition of unlawful sanctions," foreign ministry spokesman Guo Jiakun said before the House voted on the legislation. "China will take resolute measures to firmly safeguard its sovereignty, security and development interests, and to protect the legitimate rights and interests of Chinese enterprises," Guo told a regular briefing in Beijing. He urged Washington to "cease politicising and weaponising economic and trade issues, and to create a favourable environment for economic and trade cooperation between China and the US." The legislation would impact Dutch tech giant ASML, Europe's most valuable company, and chip-equipment makers in Japan. The legislation would pressure US allies to restrict sales and maintenance of advanced chipmaking equipment, including ASML's immersion deep ultraviolet lithography tools. One of the bills, the CHIP Security Act, would establish a mechanism to verify the location of chips intended for export. It would also require authorised chip exporters to report any suspected diversion. A second bill, the AI Overwatch Act, would give Congress greater oversight of US Commerce Department decisions on chip exports. The third, the MATCH Act, seeks to impose similar export restrictions on US allies, particularly on shipments to China. If those allies fail to comply, they could themselves face difficulties importing US chips. The European Union, and the Netherlands in particular, strongly oppose the measure. Shortly after Monday's vote, EU chief Ursula von der Leyen criticised the legislation, saying the move "would introduce extraterritorial export control measures. Even on its (the United States') closest partners." "Before the Act enters into force, there is a window of opportunity for the EU and the US to find common ground. We call on our US partners to seize this opportunity." Prime Minister Rob Jetten of the Netherlands called the MATCH Act "unnecessary" in a statement on X late on Monday, warning it risks financial harm to consumers and the industry by "disrupting global value chains, leading to unnecessary price increases." (Agencies)
-
-Edited by Cecil Wong
-
-
----
-### Wall Street bounces on renewed appetite for AI stocks
-
-*2026-12-22 06:44*
-
-added by RTHK
-
-Wall Street bounces on renewed appetite for AI stocks
-
-2026-12-22 HKT 06:44
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882396_1_20261222055503.jpg&q=75"></div>
-
-Investors on Wall Street seem to have regained their enthusiasm for artificial intelligence shares. File photo: Reuters
-
-Stock markets rose on Monday at the start of a holiday-shortened week as AI sentiment recovered after recent volatility. A series of spending announcements from tech giants including Apple, Samsung, Anthropic and Nvidia provided some much-needed support to traders who had grown worried about the outlook for the AI boom, sparking a bout of selling in December. "AI-focused stocks have crept back onto Christmas lists, as investors pounce on perceived bargains after weeks of selling," noted Susannah Streeter, chief investment strategist at Wealth Club. "With some of the biggest names still raking in eye-watering revenues, the sharp falls in valuations have brought buyers back in," she added. Alphabet and Meta were up 2.7 percent and 1.4 percent respectively, driving the S&P 500 communication services index 1.95 percent higher. Claude maker Anthropic closed 4.2 percent lower in its first session as a Nasdaq 100 index component. The Dow Jones Industrial Average closed up 225.20 points, or 0.5 percent, at 49,799.83, the S&P 500 gained 47.83 points, or 0.7 percent, to 7,349.16 and the Nasdaq Composite gained 129.10 points, or 0.5 percent, to 25,017.28. Markets are betting on a year-end rally after two months of volatility in AI stocks, driven by concerns over debt-funded investment and fears of a potential slowdown in AI infrastructure spending. "For stock pickers, there's good news," said Andrew Slimmon, senior portfolio manager at Morgan Stanley Investment Management. "This year the market has not rewarded fundamental strength, which is highly unusual," he said. "Many companies across a range of industries have consistently beaten earnings expectations, yet their stocks have gone nowhere. That disconnect creates a wealth of opportunity for investors willing to do the work." Despite the recent recovery, the S&P 500 is eyeing a fourth consecutive monthly decline, which would mark its first such streak at year-end since 1941. The Personal Consumption Expenditures report for November, scheduled for release later this week, will be the rally's next test. Other economic data this month reinforced assumptions of interest rate hikes in 2027, with markets widely pricing in a quarter-point increase in January. (Agencies)
 
 Edited by Cecil Wong

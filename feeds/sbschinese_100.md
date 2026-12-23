@@ -4,65 +4,65 @@
 
 聯邦政府宣布全面加強國會議員的保安措施，所有聯邦眾議員及參議員將獲配備個人緊急求救警報器。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/1a/9b/1afb5d9043bbb7dd9cc64221481f/screenshot-2026-11-24-145223.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Screenshot 2026-11-24 145223.png</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/1a/9b/1afb5d9043bbb7dd9cc64221481f/screenshot-2026-11-24-145223.png?w=800&ssl=1&quality=70"></div><p align="center"><em>Screenshot 2026-11-24 145223.png</em></p>
 
-在 10 月 26 日，聯邦眾議院全體議員起立，向獨立議員海恩斯 (Helen Haines) 致意。 Credit: Hilary Wardhaugh/Getty Images
+10 月 26 日聯邦眾議院全體議員起立，向獨立議員海恩斯 (Helen Haines) 致意。 Credit: Hilary Wardhaugh/Getty Images
 
 Published 23 December 2026 11:45 am
 
-Updated 8 min ago, 2:35 pm
+Updated 53 min ago, 2:47 pm
 
 維州獨立聯邦議員海恩斯 (Helen Haines) 今年 10 月遭人襲擊，重傷後須接受雙腿截肢手術。事件引起政界對議員、家屬及辦事處職員人身安全的關注。
 
-艾巴尼斯政府已原則上接納一項獨立檢討提出的全部 12 項建議，以改善國會議員及其職員的保安安排。
+艾巴尼斯政府已原則上接納一項獨立檢討，提出的全部 12 項建議，以改善國會議員及職員的保安安排。
 
 除了所有聯邦眾議員及參議員將獲配備個人緊急求救警報器外，政府亦將資助議員提升家居保安，以及加強選區辦事處的保安設施，以應對日益增加的暴力威脅。
 
 根據新措施，所有聯邦議員及其伴侶，以及選區辦事處，均將獲配備具備全球定位系統 (GPS) 功能、並在 000 緊急求助服務系統登記的流動求救警報器。
 
-政府亦將資助議員提升主要住所的基本保安設施，措施在適用情況下亦涵蓋議員位於坎培拉的住所。
+政府亦將資助議員提升主要住所的基本保安設施，措施在適用情況下，亦涵蓋議員位於坎培拉的住所。
 
-當局將全面檢查各選區辦事處的保安設施，並考慮為部分議員提供額外具保安保障的辦公空間，以及為職員提供安全泊車設施及流動電話等支援。
+當局將全面檢查各選區辦事處的保安設施，考慮為部份議員提供額外具保安保障的辦公空間，以及為職員提供安全泊車設施及流動電話等支援。
 
-其他建議包括加強保障議員及職員的私人資料，例如住址，以及容許議員基於保安理由，更靈活地使用交通津貼及政府專車服務。
+其他建議，包括：加強保障議員及職員的住址等私人資料、容許議員基於保安理由更靈活地使用交通津貼及政府專車服務。
 
-政府亦將協助各議員辦事處處理帶有侮辱或恐嚇成分的電郵、社交媒體訊息、電話及郵件，並加強警方與保安機構之間的協調，以識別及應對針對議員的威脅。
+政府亦將協助各議員辦事處，處理帶有侮辱或恐嚇成份的電郵、社交媒體訊息、電話及郵件，並加強警方與保安機構之間的協調，以識別及應對針對議員的威脅。
 
-相關措施的撥款已納入本月較早時公布的年中財政預算更新報告，但政府未有披露具體金額。
+相關措施撥款已納入本月較早時公布的年中財政預算更新報告，但政府未有披露具體金額。
 
-近年，澳洲政界面對的恐嚇、滋擾及暴力威脅問題日益嚴重。
+近年澳洲政界面對的恐嚇、滋擾及暴力威脅問題日益嚴重。
 
-澳洲聯邦警察 (AFP) 總監巴雷特 (Krissy Barrett) 表示，近年針對聯邦政界人士的威脅顯著增加，相關威脅數目自 2020 年以來已增至四倍。
+澳洲聯邦警察 (AFP) 總監巴雷特 (Krissy Barrett) 表示，針對聯邦政界人士的威脅顯著增加，相關威脅數目自 2020 年以來增至四倍。
 
-她表示，當局平均幾乎每星期都會起訴一名涉嫌針對聯邦國會議員或高級公職人員作出違法行為的人士。
+她表示當局平均每星期起訴一名，涉嫌針對聯邦國會議員或高級公職人員作出違法行為的人士。
 
-澳洲聯邦警察的數據顯示，過去一年共有 41 人因涉嫌威脅國會議員而被起訴。
+澳洲聯邦警察數據顯示，過去一年共有 41 人因涉嫌威脅國會議員而被起訴。
 
-今年首六個月，警方亦錄得 785 宗涉及針對聯邦議員的不當內容的保安報告。
+今年首六個月，警方共錄得 785 宗涉及針對聯邦議員的不當內容的保安報告。
 
-多名聯邦議員表示，自海恩斯涉嫌遇襲後，他們更加關注自身及辦事處職員的安全。
+多名聯邦議員表示，自海恩斯涉嫌遇襲後，更關注自身及辦事處職員安全。
 
-據澳洲《衛報》報道，工黨聯邦議員弗朗斯 (Ali France) 表示，自己當選後收到的網絡辱罵及死亡恐嚇持續增加，在海恩斯涉嫌遇襲後，情況更顯著惡化。
+據澳洲《衛報》報道，工黨聯邦議員弗朗斯 (Ali France) 表示，當選後收到的網絡辱罵及死亡恐嚇持續增加，海恩斯涉嫌遇襲後，情況更顯著惡化。
 
-她透露，過去五個月，一套社交媒體內容審查工具已篩查近 10 萬則涉及辱罵或暴力的留言。
+她透露過去五個月，一套社交媒體內容審查工具已篩查近 10 萬則，涉及辱罵或暴力的留言。
 
-部分議員亦因安全考慮而調整與選民接觸的安排，並接受緩和衝突的相關培訓。
+部份議員亦因安全考慮而調整與選民接觸的安排，並接受緩和衝突的相關培訓。
 
-聯邦社會服務部長普莉貝絲 (Tanya Plibersek) 警告，針對女性從政者的滋擾及辱罵，可能令她們在發表意見時有所顧慮，甚至打擊其他女性參政的意欲。
+聯邦社會服務部長普莉貝絲 (Tanya Plibersek) 警告，針對女性從政者的滋擾及辱罵，可能令她們在發表意見時有所顧慮，甚至打擊其他女性的參政意欲。
 
-65 歲的海恩斯是維州鄉郊選區 Indi 的獨立聯邦議員。
+65 歲海恩斯是維州鄉郊選區 Indi 獨立聯邦議員。
 
-今年 10 月，她在 Wangaratta 的選區辦事處外遭人駕車撞傷，其後因傷勢嚴重而須接受雙腿截肢手術。
+今年 10 月，在 Wangaratta 選區辦事處外遭人駕車撞傷，其後因傷勢嚴重，須接受雙腿截肢手術。
 
-海恩斯於 11 月中旬出院，轉往墨爾本一間康復治療中心繼續接受治療。
+海恩斯於 11 月中旬出院，轉往墨爾本一間康復治療中心，繼續接受治療。
 
-她近日向支持者發表聖誕節訊息，表示康復進度良好，形容這是人生中最艱難的一場挑戰，但她慶幸自己仍然活著，並決心以希望及樂觀的態度面對康復過程。
+她近日向支持者發表聖誕節訊息，表示康復進度良好，形容這是人生中最艱難的一場挑戰，她慶幸自己仍然活著，並決心以希望及樂觀態度面對康復過程。
 
-總理艾巴尼斯當時形容事件是澳洲政界的一個轉捩點，並承認議員、家屬及職員面對的安全威脅日益增加。
+總理艾巴尼斯當時形容事件是澳洲政界一個轉捩點，承認議員、家屬及職員面對的安全威脅日益增加。
 
-聯邦政府早於今年 4 月已委託進行國會支援服務的全面檢討，在海恩斯涉嫌遇襲後，政府要求加快完成涉及保安措施的部分。
+聯邦政府早於今年 4 月已委託進行國會支援服務的全面檢討，海恩斯涉嫌遇襲後，政府要求加快完成涉及保安措施的部份。
 
-聯邦特別事務部長費雷爾 (Don Farrell) 表示，澳洲人應享有健全的民主制度，民選代表應繼續與社區保持聯繫，同時，願意服務社區的民選代表及其職員，亦理應享有安全的工作環境。
+聯邦特別事務部長費雷爾 (Don Farrell) 表示，澳洲人應享有健全的民主制度，民選代表應繼續與社區保持聯繫，同時願意服務社區的民選代表及職員，理應享有安全的工作環境。
 
 ---
 
@@ -80,55 +80,57 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 *2026-12-23 11:13*
 
-澳洲航空 (Qantas) 機師為爭取加薪發起罷工，截至星期三 (12月23日)，罷工行動仍然持續。
+澳洲航空 (Qantas) 機師為爭取加薪發起罷工，截至星期三 (12 月 23 日) 罷工行動仍然持續。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Fyourlanguage%2Fpublic%2Fquantas_1.jpg&q=1"></div><p align="center"><em>QANTAS</em></p>
 
-澳洲航空（Qantas）機師為爭取加薪發起罷工，截至星期三 (12月23日），罷工行動仍然持續。 Credit: World Today News
+澳洲航空 (Qantas) 機師為爭取加薪發起罷工。 Credit: World Today News
 
 Published 23 December 2026 11:13 am
 
-今次罷工涉及約 250 名受僱於澳航旗下子公司 National Jet Systems 的機師，該公司負責營運澳航旗下的支線航空公司 QantasLink。
+Updated 35 min ago, 2:59 pm
 
-參與罷工的三個工會，包括澳洲飛機師聯會 (AFAP)、澳洲及國際飛行師協會 (AIPA)，以及運輸工人工會 (TWU) ，代表約 250 名機師，負責操作空中巴士 A220 客機。
+今次罷工涉及約 250 名受僱於澳航旗下子公司 National Jet Systems 機師，公司負責營運澳航旗下的支線航空公司 QantasLink。
 
-機師們星期日開始為期八天的工業行動，預計持續至 12 月 27 日。
+參與罷工的三個工會，包括澳洲飛機師聯會 (AFAP)、澳洲及國際飛行師協會 (AIPA) 及運輸工人工會 (TWU)，代表約 250 名機師，負責操作空中巴士 A220 客機。
 
-根據媒體統計，受影響的 QantasLink 航班由星期一接近 60 班，增加至星期二接近 100 班，當中布里斯本受影響最嚴重，其次是墨爾本及雪梨。
+機師星期日開始為期八天的工業行動，預計持續至 12 月 27 日。
 
-澳航發言人表示，預計星期三淨取消的航班約為 20 班，與罷工開始以來前幾天的情況相若。不過，澳洲各地機場的航班資訊顯示屏上，出現更多航班取消的通知。
+根據媒體統計，受影響的 QantasLink 航班由星期一近 60 班，增加至星期二接近 100 班，當中布里斯本受影響最嚴重，其次是墨爾本及雪梨。
 
-根據媒體NewsWire 統計，星期三取消的航班大部份來自布里斯本，包括：
+澳航發言人表示，預計星期三淨取消航班約為 20 班，與罷工開始以來前數天的情況相若。不過澳洲各地機場的航班資訊顯示屏上，出現更多航班取消通知。
 
-此外，漢密爾頓島返回布里斯本的航班亦已取消，令布里斯本、雪梨、墨爾本及漢密爾頓島之間取消的航班總數增至30班。
+根據媒體 NewsWire 統計，星期三取消的航班大部份來自布里斯本，包括：
 
-在墨爾本機場方面，三班由墨爾本飛往雪梨的 QantasLink 航班取消，分別是QF1500、QF1502及QF1510。
+此外，漢密爾頓島返回布里斯本的航班亦已取消，令布里斯本、雪梨、墨爾本及漢密爾頓島之間取消的航班總數，增至 30 班。
 
-另外，七班由墨爾本返回布里斯本的航班亦已取消，分別是QF1250、QF1252、QF1254、QF1256、QF1258、QF1588及QF1264。
+墨爾本機場方面，三班由墨爾本飛往雪梨的 QantasLink 航班取消，分別是 QF1500、QF1502 及 QF1510。
 
-由墨爾本飛往黃金海岸的 QF1570，以及由墨爾本飛往坎培拉的 QF1562 航班乘客，亦需要另作安排。
+另外，七班由墨爾本返回布里斯本的航班亦取消，分別是 QF1250、QF1252、QF1254、QF1256、QF1258、QF1588 及 QF1264。
 
-至於雪梨機場，清晨時份澳航及捷星航空 (Jetstar) 飛往墨爾本的航班已經取消。
+由墨爾本前往黃金海岸的 QF1570，以及由墨爾本飛往坎培拉的 QF1562 航班乘客，亦需要另作安排。
 
-另有六班QantasLink航班取消，包括：
+至於雪梨機場，清晨時份澳航及捷星航空 (Jetstar) 前往墨爾本的航班已取消。
 
-機師與澳航就薪酬及工作條件的爭議，已持續超過一年。
+另有六班 QantasLink 航班取消，包括：
 
-工會指，A220 機師是澳航旗下薪酬最低的一群，工作與生活平衡亦較差，職業發展機會有限。工會要求在四年內加薪約六成。
+機師與澳航就薪酬及工作條件的爭議，持續超過一年。
 
-澳洲飛機師聯會已指示會員拒絕執行雪梨、墨爾本及布里斯本之間的航班，這條航線網絡又稱為「黃金三角」。運輸工人工會會員則拒絕執行原定工作時間以外的額外職務；澳洲及國際機師協會會員亦拒絕駕駛任何存在機件故障的飛機離開所屬基地，即使只是輕微、不涉及飛行安全的問題亦包括在內。
+工會指，A220 機師是澳航旗下薪酬最低的一群，工作與生活平衡較差，職業發展機會有限。工會要求四年內加薪約六成。
 
-澳洲飛機師聯會代表 Chris Aikens 表示，機師對於不得不採取工業行動感到遺憾，但與澳航管理層談判一年半仍未取得成果，令他們別無選擇。他又指，機師願意繼續駕駛區域航線，但澳航管理層卻安排機師停工，不允許他們接載乘客。
+澳洲飛機師聯會已指示會員拒絕執行雪梨、墨爾本及布里斯本之間的航班，這航線網絡又稱為「黃金三角」。運輸工人工會會員拒絕執行原定工作時間以外的額外職務；澳洲及國際機師協會會員亦拒絕駕駛任何存在機件故障的航班離開所屬基地，即使只是輕微、不涉及飛行安全問題亦包括在內。
 
-澳洲及國際機師協會代理主席 Steve Cornell 亦表示，澳航只要提出合理方案，就可以結束航班受阻的情況。
+澳洲飛機師聯會代表 Chris Aikens 表示，機師對於不得不採取工業行動感到遺憾，但與澳航管理層談判一年半仍未取得成果，令他們別無選擇。又指機師願意繼續駕駛區域航線，但澳航管理層卻安排機師停工，不允許他們接載乘客。
 
-澳航則批評工會選擇在全年最繁忙的旅遊時段升級工業行動，影響乘客聖誕節回家與親友團聚的安排。
+澳洲及國際機師協會代理主席 Steve Cornell 表示，澳航只要提出合理方案，就可以結束航班受阻的情況。
 
-QantasLink 行政總裁 Mark Dal Pra 表示，航空公司已安排超過 1,000 名原定乘搭 A220 客機的乘客轉乘其他航班，並制定措施減低罷工影響。他強調，航空公司每日營運約 650 班航班，實際取消的只是少數。
+澳航批評工會選擇在全年最繁忙的旅遊時段，升級工業行動，影響乘客聖誕節回家與親友團聚的安排。
 
-他又表示，澳航無法接受機師要求在四年內加薪約六成，認為這個幅度並不切實際，亦會對機票價格造成上調壓力。但航空公司仍然致力尋求公平的協議。
+QantasLink 行政總裁 Mark Dal Pra 表示，航空公司已安排超過 1,000 名原定乘搭 A220 客機乘客轉乘其他航班，並制定措施減低罷工影響。強調航空公司每日營運約 650 班航班，實際取消的是少數。
 
-澳航表示，受影響航班的乘客可以選擇改乘其他機型或捷星航空同日航班、將行程改至其他日子，亦可以申請退款。航空公司呼籲乘客提早抵達機場，並留意航班最新消息。
+又表示，澳航無法接受機師要求四年內加薪約六成，認為這幅度不切實際，亦會對機票價格造成上調壓力。但航空公司仍然致力尋求公平協議。
+
+澳航表示，受影響航班的乘客可選擇改乘其他機型，或捷星航空同日航班、將行程改至其他日子，亦可申請退款。航空公司呼籲乘客提早抵達機場，並留意航班最新消息。
 
 ---
 
@@ -154,7 +156,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 23 December 2026 10:34 am
 
-Updated 30 min ago, 2:04 pm
+Updated 2 hrs ago, 2:04 pm
 
 維州連日經歷極端高溫後，緊急服務部門希望，巴拉瑞特 (Ballarat) 以南的林火已度過最嚴峻階段。
 
@@ -648,129 +650,13 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 
 ---
-### 一文睇清聖誕新年假期商舖營業時間
-
-*2026-12-22 13:18*
-
-澳洲主要零售商已公布 2026 年聖誕節及新年期間營業時間。
-
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/2a/d8/800490fd458b8aa4de2ce039b07b/20231224001881622757-original.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>CHRISTMAS SHOPPING RUSH</em></p>
-
-2026 年聖誕節及新年假期，主要零售商營業時間。 Credit: AAPIMAGE
-
-Published 22 December 2026 1:18 pm
-
-Updated 22 hrs ago, 5:03 pm
-
-部份零售商及購物中心在聖誕節前，延長營業時間，甚至營業至午夜或通宵；亦有商戶縮短營業時間，提早關門。
-
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/08/13/55a05a6c40d7bebace1b633694cc/20230120001754572442-originalwoolworths.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>WOOLWORTHS STOCK</em></p>
-
-Woolworths 部份分店聖誕節前，延長營業時間。 Source: AAP / GLENN CAMPBELL
-
-Woolworths 官方網站在網絡攻擊事件後，仍未能恢復運作。以下營業時間適用於全澳洲大部份分店。部份聖誕節前延長營業時間。Woolworths 建議消費者直接聯絡所屬分店，確認實際營業時間。
-
-昆州、新州、維州、澳洲首都領地、塔州、西澳及北領地
-
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/62/9d/af76f4e041309d93fff282ea9585/coles-faces-the-accc-in-court-aap.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>COLES SUPERMARKET STOCK</em></p>
-
-Coles 部份分店可能調整營業時間。 Source: AAP / JOEL CARRETT/AAPIMAGE
-
-部份 Coles 分店可能調整營業時間。消費者可透過 Coles 網站 查詢分店最新營業時間。
-
-昆州、新州、維州、首都領地、塔州、西澳及北領地
-
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/be966810-b6bc-4efc-bc71-516a2fd764fc_1618443704.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>An Aldi supermarket sign</em></p>
-
-聖誕及新年期間，Aldi 營業時間因地區而異。 Source: AAP
-
-Aldi 在聖誕及新年期間，營業時間因地區而異，消費者應預先查詢所屬分店的營業安排。
-
-北領地、塔州及首都領地沒有 Aldi 分店。
-
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/hanif_rahimi_iga_-4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Hanif Rahimi</em></p>
-
-IGA 全澳洲各分店營業時間不同。 Source: Supplied / Supplied/Hanif Rahimi
-
-IGA 屬於獨立經營的家庭式雜貨店，全澳洲各分店營業時間有所不同。
-
-部份維持正常營業，部份可能縮短營業時間，亦有分店全面休息。消費者應預先查詢所屬 IGA 網站 營業安排。
-
-不少分店在聖誕節 (12 月 25 日) 營業，但縮短營業時間。其他分店休息。
-
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/3209827b-577b-4e2c-869e-74e8a9e23f3a_1571807650.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>A shoppers leaves a Kmart store in Sydney on Thursday, Oct. 22, 2015. Wesfarmers total sales for the quarter were up 11.6 per cent to $2.5 billion compared to the same period last year. (AAP Image/Paul Miller) NO ARCHIVING</em></p>
-
-Kmart 聖誕節及新年假期營業時間。 Source: AAP
-
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/news/public/target.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Target will be restructured</em></p>
-
-Target 分店營業時間各有不同。 Source: AAP
-
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/bigw.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>General view of a BIG W department store in Brisbane</em></p>
-
-消費者可暫時透過 Big W 臨時資訊網站，查詢分店營業時間。 Source: AAP / AAP Image/Dave Hunt
-
-Big W 官方網站 同樣在網絡攻擊事件中受影響，至今仍未恢復運作。消費者可暫時透過臨時資訊網站，查詢分店營業時間。
-
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/myer_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Retail is one of slow growth sector</em></p>
-
-Myer 假期調整分店營業時間。 Source: AAP
-
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/21763235-648a-4ec0-8e90-37caeb8b7ba8_1513143053.jpeg?w=800&ssl=1&quality=70"></div><p align="center"><em>Westfield Corporation has agreed to a takeover by European property company Unibail-Rodamco in a deal that values the shopping centre giant at $32.7 billion.</em></p>
-
-Westfield 分店於聖誕節全部休息。 Source: AAP
-
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/nsw_campbelltown_bunnings_has_a_covid_infected_case.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Bunnings store</em></p>
-
-Bunnings 全澳洲各分店營業時間有所不同。 Source: AAP
-
-Bunnings 全澳洲各分店營業時間可能有所不同，消費者應先到 Bunnings 網站 查詢所屬分店最新安排。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-
----
-### 我們的團隊 - Meet the Cantonese team
-
-*2014-09-26 14:09*
-
-我們的團隊 - Meet the Cantonese team
-
-SBS 廣東話節目報道澳洲各大城市、中、港、台及全球新聞，並在各地設有廣東話通訊員，搜羅當地人文時事與趣聞。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fvideocdn-sbs.akamaized.net%2Fu%2Fvideo%2FSBS%2Fmanaged%2Fimages%2F2025%2F06%2F16%2F2433461315812_06160406_image162505_full.jpg&q=75"></div>
-
-31 December 2024 11:23 am
-
-Skip to article content
-
-為加強澳洲廣東話社群的凝聚力，專題節目訪問來自社會各層面的專家與人物，探討澳洲生活、移民政策、中西醫療、親子教育等議題，亦會播出電影藝術、烹飪及創業等環節。
-
-廣東話節目周一至周日，早上 9 至 11 時；周二至周五早上 10 時半至 11 時，邀請嘉賓與聽眾及網上朋友互動交流。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-
----
 ### 2026年澳洲政坛回顾：移民争议、一国党崛起与邦迪恐袭余波
 
 *2026-12-23 09:06｜Miles Proust*
 
 2026年，澳大利亚政坛经历多重挑战与变化。从邦迪恐怖袭击的政治余波、联邦自由党党魁更迭，到一国党支持率持续攀升，生活成本、住房危机和移民政策成为全年政治辩论的焦点。与此同时，联邦政府推动天然气供应、网络安全及残障保障等多项改革。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/6b/6c/8b77220d449b9d9bdbf0d99c585e/major-moments-2026-lead-img.png?w=800&ssl=1&quality=75"></div><p align="center"><em>A composite image of a man wearing a kippah looking over a flower tribute, and Australian politicians including Anthony Albanese, Pauline Hanson and Angus Taylor.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F6b%2F6c%2F8b77220d449b9d9bdbf0d99c585e%2Fmajor-moments-2026-lead-img.png&q=75"></div><p align="center"><em>A composite image of a man wearing a kippah looking over a flower tribute, and Australian politicians including Anthony Albanese, Pauline Hanson and Angus Taylor.</em></p>
 
 SBS新闻回顾了过去一年影响澳大利亚政治格局的重大事件。 Source: Getty, AAP
 
@@ -933,6 +819,122 @@ Updated 6 hrs ago, 9:13 am
 而在泰勒宣布竞逐自由党党魁时，网民也迅速翻出他2019年在社交媒体上发表的一句自我赞扬式评论：“Fantastic. Great move. Well done Angus.”（太棒了。这步棋走得好。干得漂亮，安格斯。）
 
 欢迎下载应用程序SBS Audio，订阅Mandarin。您也可以通过YouTube、Apple Podcasts、Spotify等平台随时收听SBS普通话音频内容。请在 YouTube、 X、 Instagram、 微博 和微信平台关注SBS中文，了解更多澳洲新闻。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+Share this with family and friends
+
+
+---
+### 一文睇清聖誕新年假期商舖營業時間
+
+*2026-12-22 13:18*
+
+澳洲主要零售商已公布 2026 年聖誕節及新年期間營業時間。
+
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/2a/d8/800490fd458b8aa4de2ce039b07b/20231224001881622757-original.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>CHRISTMAS SHOPPING RUSH</em></p>
+
+2026 年聖誕節及新年假期，主要零售商營業時間。 Credit: AAPIMAGE
+
+Published 22 December 2026 1:18 pm
+
+Updated 23 hrs ago, 5:03 pm
+
+部份零售商及購物中心在聖誕節前，延長營業時間，甚至營業至午夜或通宵；亦有商戶縮短營業時間，提早關門。
+
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/08/13/55a05a6c40d7bebace1b633694cc/20230120001754572442-originalwoolworths.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>WOOLWORTHS STOCK</em></p>
+
+Woolworths 部份分店聖誕節前，延長營業時間。 Source: AAP / GLENN CAMPBELL
+
+Woolworths 官方網站在網絡攻擊事件後，仍未能恢復運作。以下營業時間適用於全澳洲大部份分店。部份聖誕節前延長營業時間。Woolworths 建議消費者直接聯絡所屬分店，確認實際營業時間。
+
+昆州、新州、維州、澳洲首都領地、塔州、西澳及北領地
+
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/62/9d/af76f4e041309d93fff282ea9585/coles-faces-the-accc-in-court-aap.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>COLES SUPERMARKET STOCK</em></p>
+
+Coles 部份分店可能調整營業時間。 Source: AAP / JOEL CARRETT/AAPIMAGE
+
+部份 Coles 分店可能調整營業時間。消費者可透過 Coles 網站 查詢分店最新營業時間。
+
+昆州、新州、維州、首都領地、塔州、西澳及北領地
+
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/be966810-b6bc-4efc-bc71-516a2fd764fc_1618443704.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>An Aldi supermarket sign</em></p>
+
+聖誕及新年期間，Aldi 營業時間因地區而異。 Source: AAP
+
+Aldi 在聖誕及新年期間，營業時間因地區而異，消費者應預先查詢所屬分店的營業安排。
+
+北領地、塔州及首都領地沒有 Aldi 分店。
+
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/hanif_rahimi_iga_-4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Hanif Rahimi</em></p>
+
+IGA 全澳洲各分店營業時間不同。 Source: Supplied / Supplied/Hanif Rahimi
+
+IGA 屬於獨立經營的家庭式雜貨店，全澳洲各分店營業時間有所不同。
+
+部份維持正常營業，部份可能縮短營業時間，亦有分店全面休息。消費者應預先查詢所屬 IGA 網站 營業安排。
+
+不少分店在聖誕節 (12 月 25 日) 營業，但縮短營業時間。其他分店休息。
+
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/3209827b-577b-4e2c-869e-74e8a9e23f3a_1571807650.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>A shoppers leaves a Kmart store in Sydney on Thursday, Oct. 22, 2015. Wesfarmers total sales for the quarter were up 11.6 per cent to $2.5 billion compared to the same period last year. (AAP Image/Paul Miller) NO ARCHIVING</em></p>
+
+Kmart 聖誕節及新年假期營業時間。 Source: AAP
+
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/news/public/target.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Target will be restructured</em></p>
+
+Target 分店營業時間各有不同。 Source: AAP
+
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/bigw.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>General view of a BIG W department store in Brisbane</em></p>
+
+消費者可暫時透過 Big W 臨時資訊網站，查詢分店營業時間。 Source: AAP / AAP Image/Dave Hunt
+
+Big W 官方網站 同樣在網絡攻擊事件中受影響，至今仍未恢復運作。消費者可暫時透過臨時資訊網站，查詢分店營業時間。
+
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/myer_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Retail is one of slow growth sector</em></p>
+
+Myer 假期調整分店營業時間。 Source: AAP
+
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/21763235-648a-4ec0-8e90-37caeb8b7ba8_1513143053.jpeg?w=800&ssl=1&quality=70"></div><p align="center"><em>Westfield Corporation has agreed to a takeover by European property company Unibail-Rodamco in a deal that values the shopping centre giant at $32.7 billion.</em></p>
+
+Westfield 分店於聖誕節全部休息。 Source: AAP
+
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/nsw_campbelltown_bunnings_has_a_covid_infected_case.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Bunnings store</em></p>
+
+Bunnings 全澳洲各分店營業時間有所不同。 Source: AAP
+
+Bunnings 全澳洲各分店營業時間可能有所不同，消費者應先到 Bunnings 網站 查詢所屬分店最新安排。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+Share this with family and friends
+
+瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
+
+SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
+
+
+---
+### 我們的團隊 - Meet the Cantonese team
+
+*2014-09-26 14:09*
+
+我們的團隊 - Meet the Cantonese team
+
+SBS 廣東話節目報道澳洲各大城市、中、港、台及全球新聞，並在各地設有廣東話通訊員，搜羅當地人文時事與趣聞。
+
+<div align="center"><img src="https://i0.wp.com/videocdn-sbs.akamaized.net/u/video/SBS/managed/images/2025/06/16/2433461315812_06160406_image162505_full.jpg?w=800&ssl=1&quality=75"></div>
+
+31 December 2024 11:23 am
+
+Skip to article content
+
+為加強澳洲廣東話社群的凝聚力，專題節目訪問來自社會各層面的專家與人物，探討澳洲生活、移民政策、中西醫療、親子教育等議題，亦會播出電影藝術、烹飪及創業等環節。
+
+廣東話節目周一至周日，早上 9 至 11 時；周二至周五早上 10 時半至 11 時，邀請嘉賓與聽眾及網上朋友互動交流。
 
 ---
 
@@ -1384,7 +1386,7 @@ Updated 3 March 2026 11:45 am
 
 負責籌辦新春活動主席鄧佩宜亦指出：「這項年度盛會匯聚社區領袖、家庭及朋友，在團結與喜悅的氛圍中共慶新春。這是一個極具意義的機會，讓我們在弘揚世代相傳傳統文化，同時進一步加強社區之間的聯繫與合作。」
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/52/d0/12a898db4c41b92f23735878c96e/lion-dotted-eyes2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Lion dotted eyes2.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/52/d0/12a898db4c41b92f23735878c96e/lion-dotted-eyes2.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>Lion dotted eyes2.jpg</em></p>
 
 澳洲華人公益金主席鄧小穎 (右二)、前聯邦移民及多元文化事務部長盧迪 (Philip Ruddock，左二) 及嘉賓為醒獅點睛。
 
@@ -1725,84 +1727,6 @@ Share this with family and friends
 瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
 
 SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-
----
-### 巴基斯坦銅金礦遇襲 兩澳洲人質一死一生還
-
-*2026-12-06 12:00*
-
-巴基斯坦精銳部隊救出逾 1,000 名工人，一名澳洲人質與另外七人在襲擊中遇害。
-
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/b7/85/1651f15245a79019e444f2fa99fa/reko-diq-041222.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>A view of the Pakistan desert where the Reko Diq mine is situated.</em></p>
-
-俾路支叛亂分子伏擊巴里克礦場的外籍工人後，澳洲官員正尋求了解事件詳情。 Credit: Barrick Mining Corporation
-
-Published 6 December 2026 noon
-
-Updated 7 December 2026 1:45 pm
-
-巴基斯坦外交部證實，武裝分子襲擊加拿大礦業公司巴里克 (Barrick)，位於巴基斯坦的雷科迪克 (Reko Diq) 銅金礦項目，一名澳洲人質在事件中遇害。
-
-據信另一名澳洲人質生還，而另外兩名南非公民及五名巴基斯坦公民亦在事件中死亡。
-
-澳洲外長黃英賢 (Penny Wong) 星期日在聲明中表示：「澳洲政府向在雷科迪克礦場遭恐怖分子挾持後，遇害的澳洲公民家屬及朋友，致以最深切慰問。我們以最強烈措辭譴責這宗駭人聽聞的恐怖襲擊。」
-
-「這極其艱難時刻，我的心與這名澳洲公民的親友同在。」
-
-「我們將繼續竭盡所能提供支援，並呼籲各界尊重他們要求保障私隱的意願。」
-
-巴基斯坦外交部表示，兩名南非公民及五名巴基斯坦公民在襲擊中死亡，包括一名安全部隊成員。
-
-巴基斯坦政府在聲明中表示，軍方在礦場項目營地遭武裝分子襲擊後，展開救援行動，七名施襲者全部擊斃，另有一名士兵殉職。當局表示救援行動已結束。
-
-澳洲駐巴基斯坦高級專員凱恩 (Timothy Kane) 已與巴基斯坦外交秘書艾哈邁德 (Asim Iftikhar Ahmad) 會面，對方表達深切慰問。
-
-巴基斯坦政府證實，多名受襲擊事件影響的其他澳洲公民目前安全。澳洲領事官員正向他們家屬提供支援。
-
-澳洲外交貿易部表示，巴里克礦業公司位於巴基斯坦西南部的銅金礦項目遇襲後，當局一直與當地政府及該公司保持聯絡。
-
-黃英賢補充：「對這些澳洲家庭而言，將是一段令人憂慮的時期。」
-
-官員表示，事件涉及約 24 名人質，事發地點位於查蓋 (Chagai) 地區的礦場營地。
-
-俾路支省首席部長布格蒂 (Sarfraz Bugti) 在社交平台發表聲明指，巴基斯坦安全部隊已展開營救人質行動。
-
-巴基斯坦軍方精銳部隊在歷時數小時的救援行動中，疏散超過 1,000 名工人。
-
-布格蒂表示，襲擊由與俾路支解放軍 (Baloch Liberation Army) 有關聯的武裝分子發動。組織是一個尋求俾路支省獨立的分離主義組織。
-
-巴基斯坦政府表示，武裝分子曾拍攝宣傳影片，在要求未獲滿足後，殺害八人。
-
-巴基斯坦外交部強烈譴責今次襲擊，將事件歸咎於稱為「Fitna-ul-Hindustan」組織。這是巴基斯坦當局用以指稱懷疑獲印度支持、俾路支解放軍的用語。印度政府否認指控，反對使用這一稱呼。
-
-俾路支解放軍已被包括澳洲在內，多個國家正式列為恐怖組織。另一與其對立、未被列為恐怖組織的俾路支解放陣線 (Balochistan Liberation Front, BLF)，宣稱對今次襲擊負責。
-
-俾路支解放陣線少校瓜赫拉姆・俾路支 (Gwahram Baloch) 向當地傳媒發送聲明及人質影片，聲稱旗下薩多行動營 (Sado Operational Battalion) 主導今次針對礦場設施的襲擊。
-
-加拿大礦業公司巴里克證實發生襲擊，表示正與當地政府密切合作，應對事態發展。
-
-該礦業公司一份簡短聲明中表示：「員工安全是我們首要考慮，我們正與當地政府部門密切合作，應對今次事件。」
-
-礦產資源豐富的俾路支省，數十年來一直受分離主義叛亂活動困擾，武裝分子指責巴基斯坦中央政府掠奪當地的天然資源。
-
-尚未正式投產的雷科迪克礦場項目，擁有全球其中一個最大規模的未開發銅金礦藏。原定於 2028 年投入營運，由於涉及氣候、環境及公民權利等問題，長期備受爭議。
-
-巴里克持擁有項目 50% 股權，其餘由巴基斯坦國營企業及俾路支省政府持有。
-
-鑑於俾路支省安全局勢不穩，以及恐怖主義和綁架威脅加劇，澳洲政府呼籲國民切勿前往當地。
-
-澳洲政府目前對該省發出最高級別旅遊警示，警告外國公民可能成為特定襲擊目標。亦建議國民重新考慮前往巴基斯坦的必要性。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
 
 
 ---
@@ -2342,7 +2266,7 @@ Nelune 綜合癌症中心不但提供講座場地，更安排該中心內的多�
 
 活動最後將安排野餐聚會，讓大家享受春日悠閒時光。野餐後，參加者可以選擇乘坐輕軌返回中央火車站，或由組員陪同繼續沿綠道步行，按自己的體力及需要參與。
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/06/eb/33cf6eb94dc8a276945bdbebe92d/c-20261006-lung-support-group-outing-06-oct.png?w=800&ssl=1&quality=35"></div><p align="center"><em>C-20261006 Lung Support Group Outing 06 Oct.png</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/06/eb/33cf6eb94dc8a276945bdbebe92d/c-20261006-lung-support-group-outing-06-oct.png?w=800&ssl=1&quality=30"></div><p align="center"><em>C-20261006 Lung Support Group Outing 06 Oct.png</em></p>
 
 更生會誠意邀請肺癌患者、照顧者及家人參加，一起走出戶外，呼吸新鮮空氣，在春日陽光下放鬆身心。有時候，康復之路不一定是一個人走；有人同行、有人聆聽、有人分享，每一步都可以多一份支持與希望。
 

@@ -1924,15 +1924,13 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 *2026-12-22 22:45｜更新：2026-12-23 04:59｜Nhan Dan Online*
 
-当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1619.59点和244.24点。
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTp8_DimJQIsher9cHH27rrInJJN6TZHDGJFtfbzr6bYEA%2Fchung-khoan.png.webp&q=75"></div>
 
-2026年12月11日星期五 10:24
+2026年12月22日星期二 22:45
 
-越南外汇和黄金市场的相关信息【图表新闻】
+12月22日越南证券市场数据一览 【图表新闻】
 
-2026年12月11日上午，越南国家银行所公布的越盾对美元的中心汇率为25689。
+当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1619.59点和244.24点。
 
 標籤：越南证券市场、越南指数、河内指数、'越南证券市场、河内指数'
 
@@ -1946,11 +1944,9 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw2lzlsi9KVtiq_z5mJdEldFpCk1RNfCdzf9gd5gFU7d6Q%2F1.png.webp&q=75"></div>
 
-2026年12月22日星期二 22:45
+2026年12月08日星期二 13:52
 
-12月22日越南证券市场数据一览 【图表新闻】
-
-当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1619.59点和244.24点。
+面对越南证券市场升级为次级新兴市场后吸引国际资本流动的机遇，按照国际惯例对环境、社会和公司治理（ESG）信息披露进行标准化，正成为提升上市企业竞争力的迫切要求。 ​
 
 標籤：越南外汇、黄金市场、中心汇率、'越南外汇、中心汇率'
 
@@ -1964,11 +1960,9 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhRqL2x1Vru1UY3IsbAas3u0ZqpISYmLExW11ANiCKdTg%2Fle-hoi-van-hoa.jpg.webp&q=75"></div>
 
-2026年12月22日星期二 22:45
+2026年12月14日星期一 16:35
 
-12月22日越南证券市场数据一览 【图表新闻】
-
-当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1619.59点和244.24点。
+榴莲目前是越南最具高附加值的农产品之一。越南农业与环境部提出，2026年榴莲出口额力争至少持平2025年38.5亿美元的水平，并有望达到约40亿美元；同时着力推进市场多元化、品质标准化及原产地追溯，全面提升加工与物流能力。
 
 標籤：越南、文化、旅游、数字平台、'越南、数字平台'
 

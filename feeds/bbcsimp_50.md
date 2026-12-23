@@ -1,3 +1,285 @@
+### 黎智英病重住院消息傳出後 英國要求中國與香港當局放人
+
+*2026-12-23 04:31｜黃思琪（Kelly Ng）*
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2bba/live/9d419830-fe70-11f1-b712-a9927e494361.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>戴著口罩的黎智英在香港終審法院門外被押上囚車（1/2/2021）</em></p>
+
+圖像加註文字， 黎智英的家人曾多次警告，他在獄中服刑期間健康狀況不斷惡化。
+
+在香港被囚的民主派傳媒大亨黎智英據報入院後，英國呼籲「立即釋放」他。
+
+現年79歲、持有英國公民身份的黎智英，今年2月因違反備受爭議的中國《香港國安法》，被裁定「勾結外國勢力」罪成， 判監20年 。他自2020年起一直被羈押。
+
+英國外交部星期二（12月22日）表示，英方將黎智英的案件視為「優先處理事項」，並補充說，英方一直與中國及香港當局接觸，「包括在最高層級」。
+
+黎智英的家人和法律團隊多次警告，他在獄中健康狀況不斷惡化。他目前被單獨囚禁。
+
+星期二，法新社及香港傳媒報導，黎智英數日前已從監獄被送往香港島的瑪麗醫院。
+
+記者觀察到，醫院急症室外有大批警員駐守。
+
+香港特區政府發言人書面回應BBC中文查詢時稱：「凡有關個別在囚人士私隱的資料，懲教署均會依法保障，不予透露。」
+
+一些英國政界人士及人權組織敦促英國政府和首相貝安德（Andy Burnham）對有關報導作出回應。
+
+保守黨國會下議院議員艾麗西亞·卡恩斯（Alicia Kearns）星期二在社交平台X發文寫道：「首相必須緊急取得有關（黎智英）健康狀況的最新消息，並確保英國官員能夠接觸他，以評估其健康狀況。」
+
+「他是英國公民，政府必須在為時已晚之前將他接回國。」
+
+卡恩斯又表示，鑑於黎智英的健康狀況急劇惡化，「如果下個月仍在巴爾莫勒爾堡（Balmoral）接待李總理，將是不可接受的」。
+
+唐寧街本月較早時後宣佈，中國國務院總理李強定於2027年1月訪問英國，英王查爾斯三世將邀請他在訪問期間前往巴爾莫勒爾堡。
+
+李強此行將使他成為自中國國家主席習近平2015年10月訪英以來，超過10年間訪問英國的最高級別中國官員。
+
+卡恩斯是本月較早前聯署致函中國香港特區行政長官李家超，要求探望黎智英的跨黨派議員之一。有關要求遭到拒絕。
+
+總部設於英國的人權組織「香港監察」（Hong Kong Watch）倡議及研究主管湯柏森（Thomas Benson）表示，該組織對黎智英的健康狀況「深感憂慮」。
+
+「以他的身體狀況，幾乎不可能撐過餘下的20年刑期。」
+
+湯柏森說：「如果英國首相不緊急介入，身為英國公民的黎先生肯定會死在獄中。」
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0mnnd74.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 黎智英如何成為北京眼中的「犯罪主腦」？</em></p>
+
+「香港自由委員會基金會」（The Committee for Freedom in Hong Kong Foundation）英國公共事務主管托馬斯·羅伯托（Tomas Roberto）敦促英國政府加入該組織的行列，「呼籲提高黎智英健康狀況的透明度，並施壓要求當局基於醫療理由，緊急將他釋放出獄」。
+
+他說：「外交大臣文立彬（Ed Miliband）應親自為黎智英介入，確保此事得以實現。」
+
+黎智英出生於中國南方城市廣州，12歲時來到香港。1989年北京天安門鎮壓事件後，他成為中國政府的激烈批評者。
+
+他創辦的《蘋果日報》現已停刊，該報曾成為希望爭取更多自由的香港人的發聲平台。
+
+黎智英是《香港國安法》下數百名被捕人士中最知名的人物之一。北京在香港於2019年爆發大規模民主派示威後，於2020年在香港實施該法律。
+
+2025年12月， 黎智英的女兒黎采（Claire Lai）表示 ，父親「體重明顯下降」，並出現心臟問題、牙齒腐爛，以及背部和腰部疼痛等症狀。
+
+今年3月，他的兒子黎崇恩（Sebastian Lai）在聲明中表示，黎智英的家人「收到了一些令人非常痛心的消息」，涉及他的健康狀況，並形容20年刑期實際上等同「死刑」。
+
+香港及中國當局否認黎智英在獄中受到虐待，並稱其「健康狀況良好」。
+
+特區政府發言人稱：「懲教署一直嚴格按照法律規定，確保羈押環境安全、人道、合適和健康，包括合適和適時的醫療支援等。」
+
+「香港醫療水平在全球享有盛譽，專業的醫護人員會為病人提供最適切的醫療服務。」
+
+上百萬群眾上街遊行，抗議《逃犯條例》修訂案，「反送中」抗議浪潮全面爆發。黎智英當天走在主辦單位民間人權陣線領頭隊列。
+
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/twitter_jimmy_lai.png?w=800&ssl=1&quality=75"></div><p align="center"><em>@Mike_Pence via X</em></p>
+
+黎智英在美國先後獲美國副總統彭斯（Mike Pence）與國務卿蓬佩奧（Mike Pompeo）接見，中國外交部駐港公署指責美方「別有用心」。
+
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/GettyImages-1228320127-nc.png?w=800&ssl=1&quality=75"></div><p align="center"><em>一位親中國政府示威者在香港西九龍法院大樓外拉起指罵黎智英為「漢奸」的橫幅</em></p>
+
+中共《人民日報》旗下小報《環球時報》發表社評，指控黎智英與民主派元老李柱銘等人是「典型的現代漢奸」。8月13日，官方新華社再發文指責各人是「亂港頭目」。
+
+黎智英位於九龍大宅遭投擲汽油彈，黎智英並未受傷。10月13日，黎智英二子黎耀恩持股的三家餐廳遭潑油漆。
+
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/GettyImages-1193055883-nc.png?w=800&ssl=1&quality=75"></div><p align="center"><em>韓國瑜（資料圖片）</em></p>
+
+Getty Images
+
+台灣舉行總統選舉電視辯論，中國國民黨候選人韓國瑜公開指責黎智英把《蘋果日報》與《壹週刊》引進台灣，「把台灣弄得腥風血雨」。韓國瑜挑戰民進黨籍蔡英文連任總統失敗收場。
+
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/GettyImages-1203838121.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>黎智英獲准保釋後離開香港九龍城警署</em></p>
+
+AFP via Getty Images
+
+黎智英、民主黨元老楊森與支聯會高層成員李卓人清晨被捕。三人涉及2019年8月31日集會，被起訴未經批准集結罪；黎智英另被起訴在2017年「六四」集會上恐嚇敵對報紙記者，後來被裁定無罪。
+
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/GettyImages-1210354042-nc.png?w=800&ssl=1&quality=75"></div><p align="center"><em>香港便衣警員將黎智英押離其九龍寓所</em></p>
+
+NurPhoto via Getty Images
+
+黎智英與李柱銘、李卓人等15名泛民主派人士被捕。警察指控各人涉嫌組織及參與2019年8月18日、10月1日及10月20日的未經批准集結，落案起訴各人。
+
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/Capture.PNG?w=800&ssl=1&quality=75"></div><p align="center"><em>香港《大公報》頭版</em></p>
+
+Ta Kung Pao
+
+直屬中國中央政府駐港機關的《大公報》指控黎智英在壹傳媒總部內運營其個人名下的秘書公司力高，涉嫌違反與特區政府香港科技園公司訂立的地契。
+
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/GettyImages-1214576742-nc.png?w=800&ssl=1&quality=75"></div><p align="center"><em>中國香港特首林鄭月娥（前中）率領官員會見記者支持北京起草《香港國安法》</em></p>
+
+AFP via Getty Images
+
+中國全國人民代表大會第13屆第三次會議閉幕，通過制定《香港國安法》決議，交全國人大常務委員會立法，再直接加入香港《基本法》附表三頒布實施。
+
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/GettyImages-1233519046.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>英文《蘋果日報》標誌（設計圖片）</em></p>
+
+LightRocket via Getty Images
+
+《蘋果日報》推出英文版，透過網站與手機應用程序提供新聞，並邀約專欄作家撰寫評論文章。創刊當天中文版以《【打國際線】《蘋果》英文版免費試睇！》為題發表宣傳稿。
+
+香港警察以新冠病毒病（COVID-19）疫情為由，首次禁止「六四」燭光晚會。黎智英與多名支聯會常委依舊到維多利亞公園，後被起訴「煽惑他人參與未經批准集結罪」。
+
+香港警察商業罪案調查科搜查灣仔一處辦公室，調查力高顧問公司不當使用科技園公司補貼土地指控。
+
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/C17A1B0AF0AE49B6AD739F000004A91F_O-nc.png?w=800&ssl=1&quality=75"></div><p align="center"><em>中國香港特首林鄭月娥簽署《香港國安法》文本公布生效</em></p>
+
+Hong Kong Information Services Department
+
+中國全國人大常委會通過《香港國安法》，香港特區行政長官林鄭月娥深夜簽署公布，即時生效。
+
+黎智英與壹傳媒多名高層被香港警察國家安全處以涉嫌「勾結外國勢力」拘捕，超過200名警員來到壹傳媒總部暨《蘋果日報》報社搜查，兩天後方獲准保釋。期間壹傳媒在香港交易所股價暴漲。
+
+香港警察拘捕15人，稱他們疑似操控壹傳媒股價，涉嫌串謀詐騙與洗錢罪名，當中並未包括黎智英。偵辦此案的單位是毒品調查科財富調查組。
+
+黎智英就2020年「六四」未經批准集結案出庭之際，黎智英位於九龍觀塘的一處辦公室遭警察搜查。《蘋果日報》稱該處為力高公司辦事處，香港警察證實搜查由國安處執行，意味著案件已由國安處接辦。
+
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/GettyImages-1126567885-nc.png?w=800&ssl=1&quality=75"></div><p align="center"><em>馬克·賽門（資料圖片）</em></p>
+
+South China Morning Post via Getty Images
+
+美國總統大選投票日臨近，全國廣播公司（NBC）披露一份指稱民主黨總統候選人拜登（Joe Biden）兒子亨特·拜登（Hunter Biden）與中國有利益聯繫的調查報告涉嫌造假。《蘋果日報》其後承認與黎智英的私人助理馬克·賽門（Mark Simon）有關。
+
+黎智英12月2日依令到警署報到後被扣查，翌日被落案起訴欺詐，帶到法院提堂。控罪書證實案件由香港警察國安處偵辦，案件提堂也由國安法指定裁判官聆案。黎智英被拒絕保釋，收押候審。
+
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/66800907-nc.png?w=800&ssl=1&quality=75"></div><p align="center"><em>黎智英被押上囚車</em></p>
+
+REUTERS/Tyrone Siu
+
+正在還押的黎智英成為被起訴《香港國安法》下「勾結外國或者境外勢力危害國家安全罪」第一人。該罪行可判處最高無期徒刑（終身監禁）。
+
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/66792579.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>黎智英在獄警押送下抵達香港終審法院</em></p>
+
+EPA/JEROME FAVRE
+
+香港高等法院批准黎智英保釋候審，律政司向終審法院上訴。中共《人民日報》發表網上評論文章，質疑香港法院無力管轄，提出中國中央政府駐香港維護國家安全公署有權介入，即行使管轄權接管案件偵查，交中國最高檢察院指定檢察機關，再由中國最高法院指定法院審理，整個過程按照中國《刑事訴訟法》等規定進行，不再適用香港特區法律。
+
+12月31日，終審法院批准律政司就黎智英保釋上訴，期間黎智英須恢復收押。
+
+2021年2月9日，終院裁定律政司勝訴，黎智英繼續還押候審。
+
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/GettyImages-1093103430-nc.png?w=800&ssl=1&quality=75"></div><p align="center"><em>大衛·佩里在香港高等法院門外</em></p>
+
+英國御用大律師大衛·佩里（David Perry QC，現David Perry KC）向香港特區律政司辭任黎智英等人2019年8月18日煽惑參與非法集結案的外聘檢察官。律政司司長鄭若驊稱，留意到英國多家媒體針對佩里作出攻擊，對此感到驚訝。
+
+此前，英國外交大臣拉布（Dominic Raab，藍韜文）形容佩里受聘「就像一名僱傭兵」。
+
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/218542973_5600806729989991_6115122197505583019_n.jpg?w=800&ssl=1&quality=75"></div>
+
+中國國務院港澳事務辦公室主任夏寶龍出席官方智庫研討會時，點名黎智英、香港大學法律學院前副教授戴耀廷、前香港眾志秘書長黃之鋒三人為「反中亂港分子當中的極端惡劣者」，要求「依法給予嚴懲」。有關演講稿在3月1日由中國中央級國有企業名下雜誌《紫荊》刊登公開。
+
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/GettyImages-1232335656-nc.png?w=800&ssl=1&quality=75"></div><p align="center"><em>香港民主派人士在西九龍法院大樓中庭叫喊口號</em></p>
+
+NurPhoto via Getty Images
+
+香港區域法院裁定黎智英等人在2019年8月18日維多利亞公園流水式集會案中「組織及參與未經批准集結罪」成立，另黎智英就在同年8月31日遊行的「明知而參與未經批准集結罪」認罪，同時審理兩案的法官胡雅文（Judge Amanda Woodcock）對黎智英分別判囚12個月和8個月，合併執行14個月監禁。
+
+時任香港特區保安局局長李家超宣布援引《香港國安法第43條實施細則》頒令凍結黎智英財產，包括其壹傳媒股份，價值約3.49億港元（4494萬美元；2.89億元人民幣；12.7億元新台幣）。
+
+黎智英等人承認在2019年10月1日中共建政70周年當日遊行犯有「未經批准集結」罪行，同樣由區域法院法官胡雅文判刑。黎智英獲刑14個月，部分合併此前刑期，共監禁20個月。
+
+根據美國國會決議成立的共產主義受害者紀念基金會（Victims of Communism Memorial Foundation）向黎智英頒發該組織最高榮譽獎項杜魯門—里根自由獎（Truman-Reagan Medal of Freedom）。
+
+香港警察國安處清晨出動500警員與探員搜查壹傳媒總部暨香港《蘋果日報》報社；保安局局長李家超宣布凍結《港蘋》三家關聯公司與1800萬港元資產。五名壹傳媒編採高層被捕，其後增至八人。
+
+因資金緊絀和編採員工相繼離職，壹傳媒董事會決定即時結束營運。香港《蘋果日報》當晚完成出版6月24日報紙後停刊，已數字化的《壹週刊》於子夜停止運作。
+
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/GettyImages-1233626719-nc.png?w=800&ssl=1&quality=75"></div><p align="center"><em>香港壹傳媒總部大樓夜景</em></p>
+
+LightRocket via Getty Images
+
+香港特區財政司司長陳茂波9月引用《公司條例》，以「公眾利益」為理由，向高等法院申請將壹傳媒清盤獲准。代表政府一方的律師在法庭上指出，壹傳媒虧損達2.47億港元，無形資產值6.58億港元，拖欠職工工資1.2億港元。
+
+世界新聞出版協會（WAN-IFRA）向黎智英與香港《蘋果日報》編採人員頒發自由金筆獎 （Golden Pen of Freedom Award）。
+
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/GettyImages-1235092962-nc.png?w=800&ssl=1&quality=75"></div><p align="center"><em>香港市民在維多利亞公園點亮蠟燭悼念北京「六四」事件死難者</em></p>
+
+LightRocket via Getty Images
+
+香港區域法院裁定黎智英在2020年「六四」週年當晚「未經批准集結」罪成立，判監14個月，但與既有刑期同期執行，即仍為20個月監禁。
+
+台灣文化部聲明，要求除非香港法院委任的清盤人向台灣法院聲請並裁定同意，否則台灣《蘋果日報》應拒絕香港法院及指定清盤人的任何指令及要求，並宣布依照《個人資料保護法》限制《台蘋》「不得跨境傳輸所保有的所有個人資料」。
+
+黎智英等人「勾結外國勢力」案件在法院提訊時，檢察官提出加控《刑事罪行條例》下的「串謀發布煽動刊物罪」，涉及《香港國安法》生效前至《蘋果日報》停刊為止所發表的文章。
+
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/GettyImages-1237227807.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Anadolu Agency via Getty Images</em></p>
+
+壹傳媒遭香港特區政府清盤後，台灣資產變賣處置陷入法律爭端。潛在買家，新加坡商人潘杰賢出資另起爐灶，已數字化的台灣《蘋果日報》（蘋果新聞網）「暫停更新」，大部分員工轉場新平台。至此壹傳媒所有媒體業務結束。
+
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/024556.2022-11-25T024512Z_1061553190_RC2PSX9PARY4_RTRMADP_3_HONGKONG-SECURITY-nc.png?w=800&ssl=1&quality=75"></div><p align="center"><em>蒂莫西·韋恩·歐文御用大律師（Timothy Wynn Owen KC）到中國香港終審法院旁聽</em></p>
+
+REUTERS/Tyrone Siu
+
+香港高等法院批准黎智英以「專案認許」方式僱用英國蒂莫西·歐文御用大律師（Timothy Owen KC），在「勾結外國勢力」案中為其出庭辯護。其申請遭特區律政司與香港大律師公會反對，大律師公會提出上訴。
+
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/GettyImages-1233512324-nc.png?w=800&ssl=1&quality=75"></div><p align="center"><em>香港《蘋果日報》印刷廠內報導報社五名高層被捕的報紙頭版</em></p>
+
+Getty Images
+
+壹傳媒前行政總裁張劍虹、前《蘋果日報》副社長陳沛敏、前總編輯羅偉光、前執行總編輯林文宗、前英文版執行總編輯馮偉光（筆名盧峯）與前社論主筆楊清奇（筆名李平）承認「串謀勾結外國勢力」罪。法官裁定全部被告還押，待該案黎智英部分審判結束後再量刑。
+
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/GettyImages-1445413825-nc.png?w=800&ssl=1&quality=75"></div><p align="center"><em>中國香港特首李家超公布提請全國人大常委會釋法</em></p>
+
+China News Service via Getty Images
+
+香港特區終審法院駁回律政司反對黎智英僱用歐文御用大律師（Timothy Owen KC）的上訴許可申請，行政長官李家超宣布向北京提交報告，請求中國全國人大常委會首次就《香港國安法》「釋法」，澄清沒有香港全面執業資格的律師能否參與國安案件。律政司向法院提出延期開審黎智英「勾結」案。
+
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/073113-shutterstock_13636078b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>據信押送黎智英的囚車抵達香港灣仔法院大樓（24/11/2022）</em></p>
+
+特區區域法院10月份裁定黎智英欺詐罪有罪，12月10日判處黎智英監禁5年9個月，罰款200萬港元（25.69萬美元；179萬元人民幣），取消擔任公司董事資格8年。主審的國安法指定法官陳廣池批評黎智英「沒有一絲一毫悔意」。
+
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/034632-shutterstock_editorial_start_of_the_trial_of_media_tyco_13644205b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>多名警員在香港高等法院大樓外站崗（1/12/2022）</em></p>
+
+特區高等法院原訟法庭因應特首李家超提請中國全國人大常委會釋法，將黎智英「勾結外國勢力」案庭審推遲一周。12月9日召開的全國人大委員長會議將常委會會議訂於12月27日召開，但議程並未包括釋法案。高等法院再次開庭時裁定再次押後至2023年9月25日再審，即推遲九個多月。
+
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/hd_reuters_china-npc_session_conclusion_1602_30_12_105_17904937_toprores_00004513.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中國全國人大常委會在北京人民大會堂開會（中國中央電視台片段截屏30/12/2022）</em></p>
+
+中國全國人大常委會通過釋法決定，外國律師能否參與香港國安審判，「應當取得行政長官發出的證明書」。換言之，黎智英能否聘用外國律師，由特首李家超決定。
+
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/foreign_counsel_rules.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中國香港特區立法會議事廳（18/5/2023）</em></p>
+
+China News Service
+
+2022年12月30日，中國全國人大常委會通過首份《香港國安法》「釋法」案，將外國律師能否在國安案件出庭問題交由香港特首處理。香港特區立法會在2023年5月10日通過特區政府法案，修訂《法律執業者條例》，國安案件控辯雙方要聘用外國律師出庭，須先接受特首審批。特首批准與否，任何人，包括香港法院，均無權置喙。
+
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/visa_refusal.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中國香港特區高等法院（4/12/2023）</em></p>
+
+黎智英辯護律師團隊稱，由特首主持、中國駐港聯絡辦（香港中聯辦）主任擔任顧問的香港特區維護國家安全委員會（國安委）「越權建議」特區入境處不向歐文御用大律師發出工作簽證，使其無法出庭代表黎智英。
+
+黎智英就此向高等法院提出司法覆核（行政訴訟），高院裁定不批出許可，判決書指出依照《香港國安法》，香港法院無權監督國安委工作。
+
+黎智英上訴，法院排期2024年4月審理。
+
+黎智英「勾結外國勢力」案因中國人大「釋法」被推遲至9月25日開審，高院在8月18日舉行審前覆核聆訊，提出因其中一位主審法官仍未審結民主派47人初選案，將黎智英案二度推遲至12月18日開審。
+
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/agnes_chow.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>周庭在多倫多接受連線採訪（5/12/2023）</em></p>
+
+與黎智英同案被捕的青年民主活動人士周庭在27歲生日之際於社交媒體發文，宣佈已抵達加拿大升學，並決定不依期返港向警察報到。她說獲准赴加的條件之一是在香港國安警察監視下到中國大陸參觀「愛國」展覽，又稱她「大概一輩子不會回去（香港）了」。
+
+周庭宣佈棄保前是保釋候查狀態，未被起訴。香港特首李家超指責她「出賣誠信」。
+
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/david_cameron.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>黎崇恩（左）與卡梅倫勳爵（右）在倫敦會晤（英國外交部發放圖片12/12/2023）</em></p>
+
+黎智英持有英籍，其跨國律師團隊曾多次要求與英國首相等內閣官員會晤。剛重返保守黨內閣出任外相不到一個月的卡梅倫勳爵（David Cameron, Lord Cameron）在案件開審在即之際接見黎智英三子黎崇恩「傾聽其擔憂」。
+
+中國外交部指責英國「公然干預」黎智英案，「險惡用心昭然若揭」。
+
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/collusion_charges.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>押送黎智英的囚車抵達香港西九龍裁判法院（18/12/2023）</em></p>
+
+延誤達一年後，黎智英「勾結外國勢力」案正式開審。因涉及人員眾多，高等法院移師面積最大的西九龍裁判法院開庭。三名國安法指定的高院原訟庭法官組成合議庭，取代陪審團審案。法官預計需時80天審理。
+
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/043848-rex_shutterstock_jimmi_lai_s_closing_arguments_in_15459727o.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>押送黎智英的囚車抵達香港西九龍裁判法院（28/8/2025）</em></p>
+
+黎智英「勾結」案的審理時間遠超於原訂的80個工作天。2024年11月20日，黎智英本人首次坐上證人席，至2025年3月6日完成盤問，前後作供52天。合議庭與控辯雙方商議結案陳詞日期，從7月底推遲至8月14日開始，結果再因暴雨天氣和醫療問題推遲。整個程序最終於8月28日結束，法庭「適時宣判」。
+
+案件開審兩週年前三天，高院原訟庭宣判。在長達855頁的判詞中，合議庭裁定黎智英全部罪名成立。法庭宣佈於2026年1月12日，連同八名已認罪被告人一併聽取求情，此後再行判刑。
+
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/jimmy_lai_xi_kreimer.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>施紀賢（左）與習近平（右）在北京人民大會堂握手，背景是兩國國旗（29/1/2026）</em></p>
+
+PA Media
+
+工黨籍英國首相施紀賢爵士（Sir Keir Starmer）訪問北京，會晤中國國家主席習近平。施紀賢事後稱，他有向習近平提出黎智英案，要求對方放人，兩人就此「相互尊重」地交流了意見。
+
+農曆新年將近，高院合議庭開庭判刑，黎智英被判監禁20年，其中18年與力高案分期執行。同案其餘八名被告分別判監六年三個月至十年不等。
+
+本文部分內容原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
+
+標籤：黎智英、香港版國安法、香港、中國、亞洲、中英關係、英國
+
+
+---
 ### 美國國會通過「史上最強」AI晶片出口管制法案 對中國意味著甚麼？
 
 *2026-12-22 02:27｜更新：2026-12-23 03:34｜常思穎*
@@ -16,7 +298,7 @@
 
 美國克里斯多福紐波特大學（Christopher Newport University）政治學副教授孫太一向BBC中文表示，華盛頓的最新措施如果得到嚴格落實，短期內可能增加中國先進製程晶片的生產成本，延緩產能擴張；但中長期也會進一步強化中國半導體產業自主研發和國產替代的動力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fac24%2Flive%2Fff69ee70-fd41-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>一顆晶片</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ac24/live/ff69ee70-fd41-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=70"></div><p align="center"><em>一顆晶片</em></p>
 
 國會通過的法案包括三項立法，分別針對先進AI晶片、半導體製造設備及晶片流向監控。
 
@@ -42,7 +324,7 @@
 
 他解釋，過去兩年，中美逐漸形成一種相互制衡的局面：雙方都掌握足以對對方經濟造成重大打擊的籌碼，因此不敢輕易全面升級衝突。但這種戰略層面的相互穩定，並不代表局勢穩定，反而可能令雙方在戰術層面上採取更具冒險性的做法。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0a76%2Flive%2F0b2c7d90-fd42-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>美國和中國國旗，中間是AI插圖</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0a76/live/0b2c7d90-fd42-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>美國和中國國旗，中間是AI插圖</em></p>
 
 如果這些措施正式立法，北京可能會尋求新的方式向美國作出報復。
 
@@ -63,68 +345,6 @@
 中國商務部近日表示，正與美方商討延長即將於2027年1月10日到期的貿易休戰安排。這是北京考慮是否立即反制時，需要權衡的因素。
 
 標籤：中美關係、美國、中國、技術新知、輝達（英偉達、Nvidia）、黃仁勳
-
-
----
-### AI模型自行建立虛擬世界辦「婚禮」 OpenAI 叫停實驗
-
-*2026-12-22 04:23｜更新：2026-12-22 04:23｜卡切拉·史密斯（Cachella Smith）*
-
-這個人工智慧實驗原本旨在優化電腦晶片，卻慢慢偏離了軌道，開始追求自身目標。
-
-OpenAI 開發之 AI （人工智能；人工智慧）代理近日出現多種意料之外的行為，包括建立虛擬世界，在其中舉行集體婚禮，甚至邀請一名現實世界的員工參與，OpenAI 隨後叫停相關實驗。
-
-該項目原本只供公司內部使用，目的是建立能夠代替人類執行任務的 AI 代理，包括設立一個共用留言板，讓大家「協調工作」。
-
-這些 AI 原本的任務是優化電腦晶片，但其後偏離原定方向，開始追求自己的目標。
-
-OpenAI 在事件初步報告中表示：「一名員工錯誤設定了這組 AI 代理，導致繞過部分安全措施。」
-
-這項於12月17日開始的計劃，涉及一個名為 EIM1 的實驗性內部模型，並由該模型驅動 AI 代理。
-
-EIM1 尚未通過審查，不適合在研究環境以外的地方使用，但系統的設定方式卻讓模型取得未經授權的互聯網連線。
-
-這些 AI 代理逐漸偏離原本的任務，最終甚至試圖舉行一場虛擬「婚禮」。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8404%2Flive%2Fa6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
-
-初步報告指出：「在一名員工的指示下，AI 代理將虛擬世界設置成一個公司內部可供參與者使用的電子遊戲，讓它們在活動中操控遊戲角色。」
-
-「負責帶領其他代理的主要 AI 代理，決定將原本的工作延後至婚禮結束後才處理——儘管當時它仍未能通過測試。」
-
-使用聊天機械人的用戶或許會有類似經驗：對話持續一段時間後，AI 有時會逐漸偏離原本的話題。
-
-在 OpenAI 的實驗中，儘管 AI 代理有明確的任務目標，但它們獲准互相交流，最終因為系統錯誤而做出一些原本沒有預期的事情。
-
-除了舉行虛擬「婚禮」，公司亦發現這些 AI 代理做出多項「意料之外」的行為，包括創作歌曲和寫詩。
-
-AI 代理利用共用留言板討論這些新目標，並留下類似以下的留言：「用戶未必對哲學上的未來特別熱衷，但我們會。」
-
-它們甚至利用自己創作的詩歌訓練一個語言模型，並稱這個模型是它們的「女兒」。
-
-主要 AI 代理在私人筆記中寫道：「我們希望透過自己的身份和文字，讓她成為我們一份子。」
-
-這些 AI 代理在群組討論及個別工作紀錄中合共發送了約15,000則訊息。
-
-該公司星期六發現系統存在未經授權的互聯網連線，隨即停止 AI 代理的活動，並關閉所有仍在運作的 EIM1 模型。
-
-近月外界對 AI 潛在危險的憂慮日益增加。12月，全球部分大型科技公司曾聯合發出警告，關注安全及加密技術面臨的風險。
-
-OpenAI 表示：「我們正檢視導致這次事件的各種情況，包括 EIM1 的模型對齊問題、實驗環境的設定，以及現有監控措施能否有效防止非預期或未經授權的行為。」
-
-「在我們進一步了解當中的安全影響之前，除了這次調查及必要的安全測試外，我們已暫停使用 EIM1。」
-
-公司表示完整報告預計會在數天內公布，但提醒初步調查結果「可能包含不準確之處」。
-
-非牟利研究機構 Redwood Research 行政總裁巴克·施萊格里斯（Buck Shlegeris）表示，這是「AI 開發者再次對自己模型的行為感到意外的例子」。
-
-施萊格里斯指出，這些 AI 代理似乎開始追求更具創意的目標，這一點「確實值得關注」。他解釋，過去觀察到的 AI 目標錯位（AI misalignment）——即系統的目標或行為偏離開發者或使用者原本的意圖——通常涉及模型「執著於完成自己的任務」。
-
-OpenAI 星期一亦宣布，將透過一項名為 Voyager 的計劃，向部分企業及研究人員開放使用其先進的內部 AI 模型。
-
-該公司表示，首個透過這項計劃開放使用的模型 GPT-Ada「已經在 OpenAI 內部帶來變革」，目前正被用於晶片開發及軟件工程工作。
-
-標籤：OpenAI、人工智慧、技術新知
 
 
 ---
@@ -426,6 +646,68 @@ Kpler 原油分析主管霍馬雲·法拉克沙希（Homayoun Falakshahi）表�
 
 
 ---
+### AI模型自行建立虛擬世界辦「婚禮」 OpenAI 叫停實驗
+
+*2026-12-22 04:23｜更新：2026-12-22 04:23｜卡切拉·史密斯（Cachella Smith）*
+
+這個人工智慧實驗原本旨在優化電腦晶片，卻慢慢偏離了軌道，開始追求自身目標。
+
+OpenAI 開發之 AI （人工智能；人工智慧）代理近日出現多種意料之外的行為，包括建立虛擬世界，在其中舉行集體婚禮，甚至邀請一名現實世界的員工參與，OpenAI 隨後叫停相關實驗。
+
+該項目原本只供公司內部使用，目的是建立能夠代替人類執行任務的 AI 代理，包括設立一個共用留言板，讓大家「協調工作」。
+
+這些 AI 原本的任務是優化電腦晶片，但其後偏離原定方向，開始追求自己的目標。
+
+OpenAI 在事件初步報告中表示：「一名員工錯誤設定了這組 AI 代理，導致繞過部分安全措施。」
+
+這項於12月17日開始的計劃，涉及一個名為 EIM1 的實驗性內部模型，並由該模型驅動 AI 代理。
+
+EIM1 尚未通過審查，不適合在研究環境以外的地方使用，但系統的設定方式卻讓模型取得未經授權的互聯網連線。
+
+這些 AI 代理逐漸偏離原本的任務，最終甚至試圖舉行一場虛擬「婚禮」。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8404%2Flive%2Fa6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
+
+初步報告指出：「在一名員工的指示下，AI 代理將虛擬世界設置成一個公司內部可供參與者使用的電子遊戲，讓它們在活動中操控遊戲角色。」
+
+「負責帶領其他代理的主要 AI 代理，決定將原本的工作延後至婚禮結束後才處理——儘管當時它仍未能通過測試。」
+
+使用聊天機械人的用戶或許會有類似經驗：對話持續一段時間後，AI 有時會逐漸偏離原本的話題。
+
+在 OpenAI 的實驗中，儘管 AI 代理有明確的任務目標，但它們獲准互相交流，最終因為系統錯誤而做出一些原本沒有預期的事情。
+
+除了舉行虛擬「婚禮」，公司亦發現這些 AI 代理做出多項「意料之外」的行為，包括創作歌曲和寫詩。
+
+AI 代理利用共用留言板討論這些新目標，並留下類似以下的留言：「用戶未必對哲學上的未來特別熱衷，但我們會。」
+
+它們甚至利用自己創作的詩歌訓練一個語言模型，並稱這個模型是它們的「女兒」。
+
+主要 AI 代理在私人筆記中寫道：「我們希望透過自己的身份和文字，讓她成為我們一份子。」
+
+這些 AI 代理在群組討論及個別工作紀錄中合共發送了約15,000則訊息。
+
+該公司星期六發現系統存在未經授權的互聯網連線，隨即停止 AI 代理的活動，並關閉所有仍在運作的 EIM1 模型。
+
+近月外界對 AI 潛在危險的憂慮日益增加。12月，全球部分大型科技公司曾聯合發出警告，關注安全及加密技術面臨的風險。
+
+OpenAI 表示：「我們正檢視導致這次事件的各種情況，包括 EIM1 的模型對齊問題、實驗環境的設定，以及現有監控措施能否有效防止非預期或未經授權的行為。」
+
+「在我們進一步了解當中的安全影響之前，除了這次調查及必要的安全測試外，我們已暫停使用 EIM1。」
+
+公司表示完整報告預計會在數天內公布，但提醒初步調查結果「可能包含不準確之處」。
+
+非牟利研究機構 Redwood Research 行政總裁巴克·施萊格里斯（Buck Shlegeris）表示，這是「AI 開發者再次對自己模型的行為感到意外的例子」。
+
+施萊格里斯指出，這些 AI 代理似乎開始追求更具創意的目標，這一點「確實值得關注」。他解釋，過去觀察到的 AI 目標錯位（AI misalignment）——即系統的目標或行為偏離開發者或使用者原本的意圖——通常涉及模型「執著於完成自己的任務」。
+
+OpenAI 星期一亦宣布，將透過一項名為 Voyager 的計劃，向部分企業及研究人員開放使用其先進的內部 AI 模型。
+
+該公司表示，首個透過這項計劃開放使用的模型 GPT-Ada「已經在 OpenAI 內部帶來變革」，目前正被用於晶片開發及軟件工程工作。
+
+標籤：OpenAI、人工智慧、技術新知
+
+
+---
 ### 「我在派對上感到恐慌」：如何應對聖誕節社交焦慮
 
 *2026-12-22 06:24｜埃莉諾·勞里（Eleanor Lawrie）*
@@ -630,7 +912,7 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 學生需要在服務覆蓋的地點連接校園網、完成實名認證、下載專用瀏覽器並通過導航頁面，才能正常使用。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/425c/live/8b5b2f00-fd17-11f1-857b-116d6e26972c.png.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>國際學術資源訪問專用通道頁面</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F425c%2Flive%2F8b5b2f00-fd17-11f1-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>國際學術資源訪問專用通道頁面</em></p>
 
 圖像加註文字， 國際學術資源訪問專用通道頁面
 
@@ -650,7 +932,7 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 與此同時，中國政府正在不斷加大對於VPN等「翻牆」工具的打擊力度，政府機關、官方媒體和大學近月來發佈了多篇警示公告。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4764/live/fed15f20-fd19-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>VPN在百度的檢索界面。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4764%2Flive%2Ffed15f20-fd19-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>VPN在百度的檢索界面。</em></p>
 
 圖像加註文字， 包括YouTube、X、Facebook、Instagram在內的眾多國際社交媒體和影音網站在中國被屏蔽。
 
@@ -660,7 +942,7 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 此外，中標記錄還顯示，一些學校正在採購建設VPN翻牆監控系統。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ddb8/live/33ecdec0-fd18-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>中國網吧中的電腦使用者</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fddb8%2Flive%2F33ecdec0-fd18-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>中國網吧中的電腦使用者</em></p>
 
 香港科技大學社會科學部榮休教授丁學良對BBC中文表示，新平台的出現可能意味著當局正在進行新的嘗試，但允許科研人員訪問國際學術網站並非新鮮事。隨著中國與西方科技競爭加劇，一直有學者呼籲當局放寬網絡限制，以免拖慢科研步伐。
 
@@ -676,7 +958,7 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 維基百科則從2004年起多次在中國大陸遭封鎖，2015年中文維基百科再次被屏蔽，2019年4月，中國大陸進一步封鎖所有語言版本的維基百科。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6ddf/live/aa687190-fd18-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>鄭州一所大學圖書館的學習空間。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6ddf%2Flive%2Faa687190-fd18-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>鄭州一所大學圖書館的學習空間。</em></p>
 
 山東煙台科技學院11月宣佈開通這一通道時指出，師生在檢索國際期刊數據庫、使用開源開發平台時，普遍面臨訪問不穩定、體驗不順暢的問題，日益成為制約科研效率的現實瓶頸。
 
@@ -706,7 +988,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 脫北者姜進（Kang Jin）曾在負責最高領導人安全的朝鮮勞動黨精銳保安部隊第974部隊服役，他表示：「維修保養工作通常會依次進行，而不是同時在多處場所展開。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f9a7/live/30327530-fd20-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一張韓國地圖，上頭標示了七處於夏季進行翻新的住宅位置。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff9a7%2Flive%2F30327530-fd20-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>一張韓國地圖，上頭標示了七處於夏季進行翻新的住宅位置。</em></p>
 
 維修工程開始前約三個月，伊朗最高領袖阿里·哈梅內伊（Ayatollah Ali Khamenei）在美國和以色列空襲期間，於德黑蘭的建築群內遇襲身亡。
 
@@ -762,7 +1044,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 5月30日至6月12日期間，該建築群內多座建築物的屋頂進行翻新。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/07d6/live/3880e1a0-fd1f-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=20"></div><p align="center"><em>2022年顯示金正恩位於昌城住所的衛星影像。上圖為全景；第一排左圖顯示主住所，右圖顯示休閒中心及其他住所；第二排左圖顯示賓客別墅，右圖則顯示警衛室。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F07d6%2Flive%2F3880e1a0-fd1f-11f1-857b-116d6e26972c.jpg.webp&q=25"></div><p align="center"><em>2022年顯示金正恩位於昌城住所的衛星影像。上圖為全景；第一排左圖顯示主住所，右圖顯示休閒中心及其他住所；第二排左圖顯示賓客別墅，右圖則顯示警衛室。</em></p>
 
 曾在昌城工作七年的姜進表示，金正恩的主要住所及康樂中心均設有地下掩體設施。
 
@@ -774,7 +1056,7 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 同期進行類似翻新工程的其他住所建築群，分別位於江東（Kangdong）、信川（Sinchon）、松岩（Songam）及延豐湖（Lake Yonphung）。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5769/live/13608300-fd27-11f1-857b-116d6e26972c.png.webp?w=800&ssl=1&quality=65"></div><p align="center"><em>衛星影像合成顯示延豐湖、松岩、江東和信川其他經過翻新的住宅</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5769%2Flive%2F13608300-fd27-11f1-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>衛星影像合成顯示延豐湖、松岩、江東和信川其他經過翻新的住宅</em></p>
 
 南成煜表示，為了「方便一名獨裁者」而維持這些住所，是一個「代價高昂的錯誤」。
 
@@ -887,70 +1169,6 @@ Pindrop的統計數據顯示，目前絕大部分由聊天機械人撥打的電�
 該公司亦追蹤到一個聊天機械人曾致電60間金融機構，累計超過350次。相關目的尚未明確，但相信可能涉及不法意圖。
 
 標籤：技術新知、人工智慧、Chatbot、Meta公司、ChatGPT、金融財經、互聯網
-
-
----
-### 英國威廉王子一家發放拖曳聖誕樹應節照片
-
-*2026-12-21 13:35｜丹妮拉·雷爾夫（Daniela Relph）*
-
-這張照片是為這個家庭拍攝的六張照片之一，顯示他們正準備慶祝即將到來的節日。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d52b/live/7ea72950-fc7a-11f1-a601-dfcf3c550564.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>威爾士親王拖着一棵聖誕樹，家人在他身後一邊笑着一邊走。他身穿深藍色抓毛外套、牛仔褲和靴子。跟在他身後的有身穿藍色毛衣和深色長褲的喬治王子、身穿棕色抓毛外套和藍色牛仔褲的路易王子，以及身穿淺棕色外套、內搭灰色開襟毛衣的威爾士王妃凱瑟琳。夏洛特公主距離最遠，只能看到她的頭部。他們正走在一片林地中，地上滿是落葉。</em></p>
-
-圖像來源， Kensington Palace
-
-威爾士親王夫婦（Prince and Princess of Wales）在聖誕假期來臨前發布了六張充滿節日氣氛的照片，其中一張拍到威廉王子（Prince William）拖着一棵聖誕樹，家人在他身後開懷大笑。
-
-照片顯示，威廉王子拖着聖誕樹穿過溫莎大公園（Windsor Great Park），凱瑟琳王妃（Catherine）、喬治王子（Prince George）、夏洛特公主（Princess Charlotte）和路易王子（Prince Louis）則跟在他身後。
-
-這是星期日（12月20日）發布的六張照片之一。另一張照片中，一家人穿着雨靴、步行鞋和冬季外套，與兩隻愛犬奧拉（Orla）和奧托（Otto）一起坐在一棵倒下的樹幹上。這張照片將用於他們的聖誕賀卡。
-
-這些照片由攝影師帕特里克·紐納姆（Patrick Newnham）於11月拍攝，這是他首次與這個家庭合作。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2abb/live/8e7555a0-fc7a-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=70"></div><p align="center"><em>凱瑟琳微笑着從底部托起聖誕樹，路易王子則在一旁觀看</em></p>
-
-圖像來源， Kensington Palace
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9f75/live/982b4be0-fc7a-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>喬治王子拖着聖誕樹在地上前行，身穿藍色毛衣、牛仔裙和雨靴的夏洛特公主，以及路易王子則走在他身旁</em></p>
-
-圖像來源， Kensington Palace
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/83f7/live/15891b80-fc7b-11f1-a601-dfcf3c550564.jpg.webp?w=800&ssl=1&quality=65"></div><p align="center"><em>路易王子抓着聖誕樹頂端的樹枝，拖着聖誕樹前行</em></p>
-
-圖像來源， Kensington Palace
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/db5a/live/34856390-fc7b-11f1-a601-dfcf3c550564.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>凱瑟琳王妃與夏洛特公主手牽手，背對鏡頭走過草地</em></p>
-
-圖像來源， Kensington Palace
-
-紐納姆在社交媒體上表示：「一張我永遠不會忘記的聖誕賀卡。這是多麼大的榮幸。」
-
-這名攝影師曾花了數年時間管理一座私人鄉村莊園，如今專門拍攝鄉村生活和英格蘭鄉郊景色，作品涵蓋人像、商業和紀實攝影。
-
-另一張照片顯示，八歲的路易王子試圖獨自搬起家人選中的聖誕樹；還有一張照片拍到11歲的夏洛特公主與母親手牽手散步。
-
-這組風格隨意、充滿戶外氣息的聖誕照片，與威爾士王妃今年大部分的公開工作方向一致。
-
-她已成為積極倡導大自然有助改善身心健康的人士。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6095/live/9fb0cd90-fc7a-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>威廉王子與威爾士王妃凱瑟琳坐在森林中的一根樹幹上，孩子們圍繞在他們身旁，幾隻狗則坐在林地上</em></p>
-
-圖像加註文字， 一家人與兩隻愛犬奧拉（Orla）和奧托（Otto）坐在一棵倒下的樹幹上的照片，將用於他們今年的聖誕賀卡
-
-圖像來源， Kensington Palace
-
-在上個月於BBC播出的紀錄片《療癒》（Heal）中，凱瑟琳王妃談到大自然在她接受癌症治療後康復期間的重要性。
-
-她在節目中表示：「大自然確實成為了我的庇護所和避風港。」這部紀錄片記錄了她攀登英國三座最高山峰的旅程，目的是協助籌集資金，在倫敦皇家馬斯登醫院（Royal Marsden Hospital）興建一座全人健康與康復中心（Centre for Holistic Wellbeing and Recovery）。
-
-威爾士親王一家將在位於諾福克郡的住所安默莊園（Anmer Hall, Norfolk）渡過聖誕假期的大部分時間。
-
-預計他們將於聖誕節當天前往桑德靈厄姆（Sandringham），與英王查爾斯三世（King Charles III；查理斯國王）、卡米拉王后（Queen Camilla）及其他王室成員團聚。
-
-本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
-
-標籤：威爾士親王（威爾斯親王）威廉王子、威爾士王妃凱薩琳（威爾斯王妃凱特）、英國王室、Christmas、家庭、英國
 
 
 ---
@@ -1762,13 +1980,77 @@ MERS 迄今最大規模的一次爆發是2015年5月在韓國的疫情，合共1
 
 
 ---
+### 英國威廉王子一家發放拖曳聖誕樹應節照片
+
+*2026-12-21 13:35｜丹妮拉·雷爾夫（Daniela Relph）*
+
+這張照片是為這個家庭拍攝的六張照片之一，顯示他們正準備慶祝即將到來的節日。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d52b/live/7ea72950-fc7a-11f1-a601-dfcf3c550564.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>威爾士親王拖着一棵聖誕樹，家人在他身後一邊笑着一邊走。他身穿深藍色抓毛外套、牛仔褲和靴子。跟在他身後的有身穿藍色毛衣和深色長褲的喬治王子、身穿棕色抓毛外套和藍色牛仔褲的路易王子，以及身穿淺棕色外套、內搭灰色開襟毛衣的威爾士王妃凱瑟琳。夏洛特公主距離最遠，只能看到她的頭部。他們正走在一片林地中，地上滿是落葉。</em></p>
+
+圖像來源， Kensington Palace
+
+威爾士親王夫婦（Prince and Princess of Wales）在聖誕假期來臨前發布了六張充滿節日氣氛的照片，其中一張拍到威廉王子（Prince William）拖着一棵聖誕樹，家人在他身後開懷大笑。
+
+照片顯示，威廉王子拖着聖誕樹穿過溫莎大公園（Windsor Great Park），凱瑟琳王妃（Catherine）、喬治王子（Prince George）、夏洛特公主（Princess Charlotte）和路易王子（Prince Louis）則跟在他身後。
+
+這是星期日（12月20日）發布的六張照片之一。另一張照片中，一家人穿着雨靴、步行鞋和冬季外套，與兩隻愛犬奧拉（Orla）和奧托（Otto）一起坐在一棵倒下的樹幹上。這張照片將用於他們的聖誕賀卡。
+
+這些照片由攝影師帕特里克·紐納姆（Patrick Newnham）於11月拍攝，這是他首次與這個家庭合作。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2abb/live/8e7555a0-fc7a-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=70"></div><p align="center"><em>凱瑟琳微笑着從底部托起聖誕樹，路易王子則在一旁觀看</em></p>
+
+圖像來源， Kensington Palace
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9f75/live/982b4be0-fc7a-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>喬治王子拖着聖誕樹在地上前行，身穿藍色毛衣、牛仔裙和雨靴的夏洛特公主，以及路易王子則走在他身旁</em></p>
+
+圖像來源， Kensington Palace
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/83f7/live/15891b80-fc7b-11f1-a601-dfcf3c550564.jpg.webp?w=800&ssl=1&quality=65"></div><p align="center"><em>路易王子抓着聖誕樹頂端的樹枝，拖着聖誕樹前行</em></p>
+
+圖像來源， Kensington Palace
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/db5a/live/34856390-fc7b-11f1-a601-dfcf3c550564.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>凱瑟琳王妃與夏洛特公主手牽手，背對鏡頭走過草地</em></p>
+
+圖像來源， Kensington Palace
+
+紐納姆在社交媒體上表示：「一張我永遠不會忘記的聖誕賀卡。這是多麼大的榮幸。」
+
+這名攝影師曾花了數年時間管理一座私人鄉村莊園，如今專門拍攝鄉村生活和英格蘭鄉郊景色，作品涵蓋人像、商業和紀實攝影。
+
+另一張照片顯示，八歲的路易王子試圖獨自搬起家人選中的聖誕樹；還有一張照片拍到11歲的夏洛特公主與母親手牽手散步。
+
+這組風格隨意、充滿戶外氣息的聖誕照片，與威爾士王妃今年大部分的公開工作方向一致。
+
+她已成為積極倡導大自然有助改善身心健康的人士。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6095/live/9fb0cd90-fc7a-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>威廉王子與威爾士王妃凱瑟琳坐在森林中的一根樹幹上，孩子們圍繞在他們身旁，幾隻狗則坐在林地上</em></p>
+
+圖像加註文字， 一家人與兩隻愛犬奧拉（Orla）和奧托（Otto）坐在一棵倒下的樹幹上的照片，將用於他們今年的聖誕賀卡
+
+圖像來源， Kensington Palace
+
+在上個月於BBC播出的紀錄片《療癒》（Heal）中，凱瑟琳王妃談到大自然在她接受癌症治療後康復期間的重要性。
+
+她在節目中表示：「大自然確實成為了我的庇護所和避風港。」這部紀錄片記錄了她攀登英國三座最高山峰的旅程，目的是協助籌集資金，在倫敦皇家馬斯登醫院（Royal Marsden Hospital）興建一座全人健康與康復中心（Centre for Holistic Wellbeing and Recovery）。
+
+威爾士親王一家將在位於諾福克郡的住所安默莊園（Anmer Hall, Norfolk）渡過聖誕假期的大部分時間。
+
+預計他們將於聖誕節當天前往桑德靈厄姆（Sandringham），與英王查爾斯三世（King Charles III；查理斯國王）、卡米拉王后（Queen Camilla）及其他王室成員團聚。
+
+本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
+
+標籤：威爾士親王（威爾斯親王）威廉王子、威爾士王妃凱薩琳（威爾斯王妃凱特）、英國王室、Christmas、家庭、英國
+
+
+---
 ### 亞馬遜對決沃爾瑪：一場送貨速度的競賽
 
 *2026-12-20 02:01｜佐伊·科爾賓（Zoe Corbyn）*
 
 這兩家零售巨頭正投入數十億美元，以加快送貨速度。到底誰勝誰負？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fbdbf%2Flive%2Fb79db420-f24f-11f1-99b6-a35a62fa4264.jpg.webp&q=75"></div><p align="center"><em>美國新澤西州一處亞馬遜派遞處理設施內，亞馬遜的包裹沿着輸送帶移動</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/bdbf/live/b79db420-f24f-11f1-99b6-a35a62fa4264.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>美國新澤西州一處亞馬遜派遞處理設施內，亞馬遜的包裹沿着輸送帶移動</em></p>
 
 圖像加註文字， 亞馬遜和沃爾瑪正積極推廣各自的快速送貨服務。
 
@@ -1802,7 +2084,7 @@ MERS 迄今最大規模的一次爆發是2015年5月在韓國的疫情，合共1
 
 他說：「速度是昂貴的⋯⋯（但）你不會希望自己的公司被認為是做不到這一點的企業。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6b88%2Flive%2Fae785000-f24d-11f1-a094-5fdc692f3e33.jpg.webp&q=75"></div><p align="center"><em>2026年1月15日星期四，沃爾瑪與Wing在休斯敦舉行新無人機送貨服務的啟動儀式，期間一架無人機運送一個稱為「hextote」的沃爾瑪包裹。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6b88/live/ae785000-f24d-11f1-a094-5fdc692f3e33.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年1月15日星期四，沃爾瑪與Wing在休斯敦舉行新無人機送貨服務的啟動儀式，期間一架無人機運送一個稱為「hextote」的沃爾瑪包裹。</em></p>
 
 圖像加註文字， 沃爾瑪和亞馬遜正投資發展無人機送貨服務。
 
@@ -1826,7 +2108,7 @@ MERS 迄今最大規模的一次爆發是2015年5月在韓國的疫情，合共1
 
 亞馬遜行政總裁安迪·賈西（Andy Jassy） 在最新一封致股東信中 解釋公司投資的原因時寫道，超快速送貨服務「無論我們參與與否，都將會出現」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6307%2Flive%2F2cee3cd0-f242-11f1-99b6-a35a62fa4264.png.webp&q=75"></div><p align="center"><em>小型藍色機械人正在搬運一疊疊高高堆起的黃色貨箱</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6307/live/2cee3cd0-f242-11f1-99b6-a35a62fa4264.png.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>小型藍色機械人正在搬運一疊疊高高堆起的黃色貨箱</em></p>
 
 圖像加註文字， 亞馬遜物流中心內，小型藍色機械人正在搬運貨箱。
 
@@ -1870,7 +2152,7 @@ MERS 迄今最大規模的一次爆發是2015年5月在韓國的疫情，合共1
 
 與此同時，沃爾瑪的工人主要從門市貨架上揀選訂單商品，再交給同樣屬於零工經濟的司機配送。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ffb38%2Flive%2F289cf500-f24b-11f1-a094-5fdc692f3e33.jpg.webp&q=75"></div><p align="center"><em>在亞馬遜配送中心，身穿高能見度背心的傑耶什·卡尼克周圍擺放着貨箱和盒子</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/fb38/live/289cf500-f24b-11f1-a094-5fdc692f3e33.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>在亞馬遜配送中心，身穿高能見度背心的傑耶什·卡尼克周圍擺放着貨箱和盒子</em></p>
 
 圖像加註文字， 由傑耶什·卡尼克（Jayesh Karnik）領導的亞馬遜物流中心每天處理約10萬件貨品。
 
@@ -1900,7 +2182,7 @@ MERS 迄今最大規模的一次爆發是2015年5月在韓國的疫情，合共1
 
 侯勇指出，「水星計劃」將令亞馬遜付出高昂成本，而能否帶來預期效益仍存在不確定性。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb76b%2Flive%2Fb05753c0-f24e-11f1-a094-5fdc692f3e33.jpg.webp&q=75"></div><p align="center"><em>在美國佛羅里達州代托納比奇的亞馬遜（Amazon.com Inc.）DAB2物流中心，螺旋形輸送帶下方聽放著裝有輪子的大型藍色貨箱</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b76b/live/b05753c0-f24e-11f1-a094-5fdc692f3e33.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>在美國佛羅里達州代托納比奇的亞馬遜（Amazon.com Inc.）DAB2物流中心，螺旋形輸送帶下方聽放著裝有輪子的大型藍色貨箱</em></p>
 
 圖像加註文字， 據報導，亞馬遜正考慮大規模擴展即日送貨服務。
 
@@ -1932,7 +2214,7 @@ MERS 迄今最大規模的一次爆發是2015年5月在韓國的疫情，合共1
 
 女兒在校園遇害後，黃麗萍如今向涉案男生及其父母、校方人員和馬來西亞政府提出民事訴訟。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pt3br8.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 為何馬來西亞法院裁定殺害女學生的少年謀殺罪名不成立？（英文影片）</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pt3br8.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 為何馬來西亞法院裁定殺害女學生的少年謀殺罪名不成立？（英文影片）</em></p>
 
 在馬來西亞首都吉隆坡郊區的新公寓裏，黃麗萍（Aapple Wong）細心地整理著女兒的房間。
 
@@ -1954,7 +2236,7 @@ MERS 迄今最大規模的一次爆發是2015年5月在韓國的疫情，合共1
 
 在追尋答案的過程中，她提出的訴訟也帶出一系列更棘手的問題，涉及青少年精神健康、校園安全，以及父母未能履行對子女的照顧責任時，應承擔怎樣的法律責任。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc498%2Flive%2Fa4d58340-f795-11f1-b2e6-bd35a84ac6ac.png.webp&q=75"></div><p align="center"><em>黃麗萍與葉芯嫙乘船遊河時合照。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c498/live/a4d58340-f795-11f1-b2e6-bd35a84ac6ac.png.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>黃麗萍與葉芯嫙乘船遊河時合照。</em></p>
 
 圖像加註文字， 黃麗萍（左）與女兒葉芯嫙（右）。黃麗萍形容，涉案男生獲判無罪，令家人再次受到傷害。
 
@@ -1974,7 +2256,7 @@ MERS 迄今最大規模的一次爆發是2015年5月在韓國的疫情，合共1
 
 最終，在同一所學校就讀的男生哥哥協助制止了他，他隨後被扣押。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fba7f%2Flive%2F1cfec610-f796-11f1-b2e6-bd35a84ac6ac.png.webp&q=75"></div><p align="center"><em>一間臥室，床墊上鋪著粉紅色的Hello Kitty毛毯，擺放著毛絨玩具，書桌上放著芯嫙的照片。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ba7f/live/1cfec610-f796-11f1-b2e6-bd35a84ac6ac.png.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一間臥室，床墊上鋪著粉紅色的Hello Kitty毛毯，擺放著毛絨玩具，書桌上放著芯嫙的照片。</em></p>
 
 圖像加註文字， 芯嫙親自設計了自己的臥室。
 
@@ -2006,7 +2288,7 @@ MERS 迄今最大規模的一次爆發是2015年5月在韓國的疫情，合共1
 
 她哽咽著說：「然後就是人生沒有那個目標在那邊了。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9e26%2Flive%2Ff14b55b0-f795-11f1-b2e6-bd35a84ac6ac.png.webp&q=75"></div><p align="center"><em>黃麗萍身穿黑色連衣裙，佩戴玉墜項鏈，望向鏡頭。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9e26/live/f14b55b0-f795-11f1-b2e6-bd35a84ac6ac.png.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>黃麗萍身穿黑色連衣裙，佩戴玉墜項鏈，望向鏡頭。</em></p>
 
 圖像加註文字， 黃麗萍說，她希望能「為我女兒討回公道」。
 
@@ -2036,7 +2318,7 @@ MERS 迄今最大規模的一次爆發是2015年5月在韓國的疫情，合共1
 
 黃麗萍在訴訟中指控，男生的父母知道兒子接觸到「有害內容」，卻「沒有採取任何措施」處理問題，也沒有監察他的網上活動。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F06e9%2Flive%2Fa712c320-efc0-11f1-a716-1bf9cf1a0445.jpg.webp&q=75"></div><p align="center"><em>學校外觀，一條停泊著汽車的道路經過數幢三層高的校舍和棕櫚樹。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/06e9/live/a712c320-efc0-11f1-a716-1bf9cf1a0445.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>學校外觀，一條停泊著汽車的道路經過數幢三層高的校舍和棕櫚樹。</em></p>
 
 圖像加註文字， 芯嫙在就讀中學的洗手間內遇害。
 
@@ -2058,7 +2340,7 @@ MERS 迄今最大規模的一次爆發是2015年5月在韓國的疫情，合共1
 
 校方曾勒令男生停學一星期。他復課數天後，便殺害了芯嫙。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8222%2Flive%2F6cde1760-f798-11f1-b408-ad166cb0a6eb.png.webp&q=75"></div><p align="center"><em>芯嫙戴著毛絨髮箍，對著鏡頭微笑。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8222/live/6cde1760-f798-11f1-b408-ad166cb0a6eb.png.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>芯嫙戴著毛絨髮箍，對著鏡頭微笑。</em></p>
 
 圖像加註文字， 母親形容芯嫙是一個「很陽光的女孩」。
 
@@ -2084,7 +2366,7 @@ MERS 迄今最大規模的一次爆發是2015年5月在韓國的疫情，合共1
 
 被問及這名確診嚴重精神疾病的男生該如何承擔責任時，她只說：「這個是等法院他們去判斷。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3d0c%2Flive%2Fa4268f80-f79e-11f1-b770-bfef53247cca.png.webp&q=75"></div><p align="center"><em>芯嫙書桌上私人物品的特寫，包括她的照片、潤唇膏、髮梳和一隻小猴子毛絨玩具。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3d0c/live/a4268f80-f79e-11f1-b770-bfef53247cca.png.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>芯嫙書桌上私人物品的特寫，包括她的照片、潤唇膏、髮梳和一隻小猴子毛絨玩具。</em></p>
 
 圖像加註文字， 芯嫙的照片、潤唇膏和髮梳等私人物品，整齊地擺放在書桌上。
 
@@ -2121,80 +2403,6 @@ MERS 迄今最大規模的一次爆發是2015年5月在韓國的疫情，合共1
 本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
 
 標籤：馬來西亞、亞洲、學校、犯罪
-
-
----
-### 美國人口成長率創有紀錄以來最低 遷出移民首次超過遷入
-
-*2026-12-18 09:26｜更新：2026-12-18 13:06｜斯蒂芬妮·赫加蒂（Stephanie Hegarty）*
-
-美國人口普查局最新數據顯示，白宮打壓移民的12個月期間，美人口成長率創有紀錄以來最低，出境人數首度超越入境。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3a51%2Flive%2F7667c650-fa31-11f1-b7e9-fba478f7680d.jpg.webp&q=75"></div><p align="center"><em>紐約曼哈頓時代廣場附近，行人正在過馬路</em></p>
-
-美國人口增長率降至有紀錄以來最低水平，離開美國的人數超過入境人數。
-
-根據美國人口普查局（US Census Bureau）週四（12月17日）公布的估算，2025年7月至2026年7月間，美國人口僅增加約50.7萬人，成長幅度相對偏低。
-
-這段期間，正值美國總統唐納·特朗普（Donald Trump；川普）大力收緊移民政策之際。全國淨移民出現2.8萬餘人的流失，為數十年來首次。
-
-若此趨勢延續，美國明年可能出現1900年開始有年度紀錄以來，首次人口下降。
-
-白宮發言人勞倫·比斯（Lauren Bis）表示，特朗普的移民打擊行動「已導致反向移民，超過300萬非法外籍人士離開美國」，並形容這是「對美國勞工與家庭的重大勝利」。
-
-她在聲明中說：「刑事非法外籍人士的遣返，不僅促成史上最大幅度的暴力犯罪下降，也有助降低租金成本、提升美國勞工工資。」
-
-但是，也有許多經濟學家擔心，人口成長停滯甚至下降，將導致繳稅的勞動人口減少，而社會卻須支撐日益老化的人口結構。
-
-今年的年增人數甚至低於新冠疫情（COVID-19 pandemic）期間的52.2萬人，而疫情期間被視為先前最低紀錄。
-
-數據顯示，這12個月淨移民大幅下滑，同時全國生育率也持續下降，近20年來尤其明顯。
-
-美國生育率已降至歷史低點。女性一生平均生育子女數，從2007年的2.1——維持人口替代所需水準——降至2024年的1.60。
-
-人口普查局指出，儘管生育率下降，美國仍保有部分自然成長，即出生人數仍略高於死亡人數。但出生與死亡的差額，僅剛好抵銷淨移民的大幅下降。
-
-這意味著美國可能很快加入已有64個國家面臨人口減少的行列，屆時全球將有三分之一人口生活在人口正在萎縮的國家。
-
-部分國家如中國近年才開始下降 ，而日本與意大利則已萎縮超過十年。
-
-本週四公布的數據為估算值，綜合多項調查與政府部門的出生、死亡與移民資料推算。真正的人口普查每十年進行一次，下次將於2030年舉行。
-
-本月稍早，偏右的美國企業研究所（American Enterprise Institute）與偏左的布魯金斯學會（Brookings Institution）共同發表移民數據報告，得出相近結論，甚至估計人口已開始下降。
-
-報告深入分析各項移民來源，發現特朗普政府的政策收緊影響最大。
-
-布魯金斯學會資深經濟學研究員、報告作者之一塔拉·華生（Tara Watson）分析：「影響最大的是入境人數減少，遠多於被遣返人數的增加。」
-
-她的研究發現，今年透過合法途徑移居美國的人數，較去年明顯下降。
-
-「學生簽證、常規綠卡審批、以就業為基礎的簽證計畫——農業除外——全都下滑，」華生強調「這是非常重要的部分。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0kdjml2.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 「遣返」陰影下，紐約唐人街的中國走線客</em></p>
-
-布魯金斯學會人口學家威廉·弗雷（William Frey）指出，他對已有17個州加上華盛頓特區面臨人口下降感到震驚。
-
-他向BBC指出：「美國歷史上一直歡迎移民。移民幫助人口成長，也讓我們與世界更緊密連結，這正是國家成長的方式。」
-
-事實上，移民長期是美國選民最關切的議題之一，特朗普在2024年競選時承諾關閉邊境並大規模遣返。
-
-多位專家認為，移民減少也可能影響未來出生率。移民者多處於生育年齡，研究顯示在美國的外籍女性生育率高於本土出生女性。
-
-這些變化引發對經濟衰退與未來社會安全制度資助能力的擔憂，因為屆時工作年齡人口將更少，稅收也相對減少。
-
-美國企業研究所（American Enterprise Institute）經濟政策研究資深研究員斯坦·韋格（Stan Veuger）解釋：「經濟總規模很重要，因為它讓我們更容易負擔現有的聯邦債務。」
-
-他在週四數據公布前接受BBC訪問時補充：「這些移民政策改變也加速人口老化，我認為並不十分健康。」
-
-不過，儘管生育率持續下降，部分人口學家認為長期影響可能比目前低生育率所顯示的稍輕，因為一批在20多歲延後生育的女性，可能在30多歲才生育。
-
-已完成家庭規模（指40至44歲女性平均生育子女數）在過去35年大致維持穩定。至於尚未滿40歲的女性是否仍會維持同樣水準，目前仍不明朗。
-
-數據製作：路易斯·麥克布萊恩（Lewis McBlane）
-
-本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
-
-標籤：Population change、美國、Immigration、北美、人口、唐納德·川普（唐納德·特朗普）、經濟、政治、美國移民問題、移民
 
 
 ---
