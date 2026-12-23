@@ -1,3 +1,65 @@
+### vip-foadpanda-tw.wdw0.shop
+
+*2026-12-23 12:44｜Cofacts 真的假的（社群查核資料）*
+
+vip-foadpanda-tw.wdw0.shop
+
+Messenger
+
+foodpanda
+
+付款成功頁面
+
+訂單已鎖定
+
+您的繳費訂單已提交成功,我們正在為您處理訂單
+
+提醒:由於收件人尚未簽署《實名認證》導致訂單被鎖定,
+
+請聯絡線上客服完成簽署後將自動解除。超時未處理《消保
+
+會》將視為風險帳戶做永久凍結。
+
+聯絡線上客服
+
+
+---
+### 中共77年來為何不敢對臺灣動武，你想過嗎？
+
+*2026-12-23 12:34｜Cofacts 真的假的（社群查核資料）*
+
+中共77年來為何不敢對臺灣動武，你想過嗎？
+
+因爲
+
+一、臺灣的雲峰飛彈！射程2000多公里，極音速5馬赫！研發超30年，終於啟動量產！
+
+射程🉑射到北京、武漢、長江三峽大壩並🉑直接摧毀中國首都北京中南海及整個北京市！
+
+若把這雲峰飛彈裝置在金門、馬祖那射程更遠，可涵蓋整個中國大陸均可摧毀所有中國大陸整個城市！
+
+二、當然山東、上海、福建、廣東都在射程之內，若共軍敢侵犯臺灣國軍必將共軍摧毀沉到臺灣海峽去餵魚🐟！
+
+因此中共侵臺要三思再思，否則打敗中共五個軍區將分裂成五個國家！
+
+三、台灣研發的「擎天」（前身為雲峰）巡弋飛彈，其性能與型號不同，射程涵蓋中國大陸不同的區域：
+
+• 擎天一型：有效射程約 1,200 至 1,500 公里，足以直搗中國大陸華中、華東一帶的二線軍事據點。
+
+• 擎天二型（極音速版本）：射程可達 2,000 多公里以上，可直接摧毀中國首都北京中南海及整個北京市以及武漢、三峽大壩工程等內陸戰略重鎮！
+
+四、請點開下列視頻https://www.facebook.com/share/v/1dPKCqhPzG/?mibextid=wwXIfr
+
+
+---
+### https://www.facebook.com/share/r/1HwCrYt7Ha/
+
+*2026-12-23 12:09｜Cofacts 真的假的（社群查核資料）*
+
+https://www.facebook.com/share/r/1HwCrYt7Ha/
+
+
+---
 ### 剛看新聞，深感每次科技的進步，人類就是未蒙其利先受其害，從第一次工業革命後冷兵器變成熱兵器，後來演變成兩次世界大戰的歷史中，這種事能反覆印證。
 
 *2026-12-23 12:05｜Cofacts 真的假的（社群查核資料）*
@@ -957,27 +1019,3 @@ https://www.threads.com/share/IpOFA606j
 *2026-12-23 00:51｜Cofacts 真的假的（社群查核資料）*
 
 https://www.facebook.com/share/v/1MMfUTEHBG/
-
-
----
-### https://youtube.com/shorts/18ojsbHwdPc?si=0u_7g2Df1ksg7vCz
-
-*2026-12-23 00:48｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/18ojsbHwdPc?si=0u_7g2Df1ksg7vCz
-
-
----
-### https://www.facebook.com/share/1HMGdpXzSm/
-
-*2026-12-23 00:43｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/1HMGdpXzSm/
-
-
----
-### https://www.facebook.com/share/v/1FVfuXPYX5/
-
-*2026-12-23 00:38｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1FVfuXPYX5/

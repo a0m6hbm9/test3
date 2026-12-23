@@ -1,4 +1,4 @@
-### Can US and China maintain their brittle truce in 2027?
+### Can the US and China preserve their brittle truce in 2027?
 
 *2026-12-23 12:09*
 
@@ -58,11 +58,11 @@ Sheikh Hasina says she will return to Bangladesh between December 25 and 27. Mea
 
 
 ---
-### Hollywood monument Clint Eastwood has died
+### Clint Eastwood, Hollywood star and director, dies at 96
 
 *2026-12-23 07:57*
 
-A spaghetti western star whose "Dirty Harry" films made him an anti-hero of the political right, the Oscar-winning actor and filmmaker kept directing until 2024. He has died at the age of 96.
+Eastwood rose to fame as a spaghetti western star. The Oscar-winning actor and filmmaker continued directing until 2024.
 
 標籤：World
 
@@ -268,11 +268,11 @@ Icelandic authorities have killed two polar bears, believed to be a mother and h
 
 
 ---
-### Germany women's handball is on a run but lack vital league structures
+### Germany's women's handball shines abroad, but home league struggles
 
 *2026-12-21 13:22*
 
-Germany lost the Euro final to France, but celebrated despite the disappointment. Reaching the final twice in twelve months is historic, and yet the sport faces many structural challenges in Germany.
+Germany lost the Euro final to France but had plenty to celebrate. Two major finals in just 12 months mark a historic achievement, yet women's handball still faces major challenges at home.
 
 標籤：Sports
 

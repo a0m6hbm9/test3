@@ -350,7 +350,7 @@ MyCC首席执行员拿督哈芝依斯干达指出，企业承认违法责任，�
 
 *2026-12-23 18:39｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/aa1ae3877972baaa923e7cfe9ff404d26b2ba4d736744?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Faa1ae3877972baaa923e7cfe9ff404d26b2ba4d736744&q=75"></div>
 
 （布城23日马新社讯）反贪污委员会和大马半岛森林局（JPSM）在情报及执法方面加强战略合作，以遏制国家森林资源管理中的纰漏和贪污现象。
 

@@ -2,7 +2,7 @@
 
 *2026-12-23 17:21*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__eXctqc6.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__eXctqc6.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 吉总统：担任欧亚经济联盟轮值主席国是贡献一体化发展的机会
 
@@ -28,7 +28,7 @@
 
 *2026-12-23 17:15*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__sduX2IT.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__sduX2IT.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 萨德尔·扎帕罗夫呼吁在欧亚经济联盟平台上建立统一贸易规则
 
@@ -50,7 +50,7 @@
 
 *2026-12-23 08:28*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__uUEzXTv.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__uUEzXTv.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月22日，卡巴尔通讯社） 据吉尔吉斯斯坦总统办公厅消息，12月22日在圣彼得堡举行的最高欧亚经济理事会例行会议成果是签署了一系列文件。
 
@@ -62,7 +62,7 @@
 
 *2026-12-23 08:24*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__oEr3yn6.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__oEr3yn6.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 吉尔吉斯斯坦将于2027年担任欧亚经济联盟轮值主席国
 
@@ -84,7 +84,7 @@
 
 *2026-12-23 08:13*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__u1iQzXq.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__u1iQzXq.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 萨德尔·扎帕罗夫参加在圣彼得堡举行的最高欧亚经济理事会会议
 
@@ -118,7 +118,7 @@
 
 据哈萨克国际通讯社援引Oilprice.com数据报道，周三国际油价下跌。 具体而言，布伦特原油期货价格为每桶93.30美元，下跌0.60美元，跌幅0.64%。 美国WTI原油下跌0.23美元，跌幅0.27%，至每桶84.11美元。 跌幅最明显的是俄罗斯乌拉尔原油，价格下跌5.45美元，跌幅7.52%，至每桶66.98美元。
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__PNE7GHj.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__PNE7GHj.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据哈萨克国际通讯社援引数据报道，周三国际油价下跌。
 
@@ -136,7 +136,7 @@
 
 *2026-12-23 17:24*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__SCtbvMR.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__SCtbvMR.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据贾拉拉巴德州临床医院消息，12月15日，贾拉拉巴德州立产科医院出生三胞胎——两个女孩和一个男孩。
 
@@ -156,7 +156,7 @@
 
 *2026-12-23 17:19*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__HI3O7Aj.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__HI3O7Aj.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据哈萨克国际通讯社报道，12月23日上午，比特币价格超过4.68万美元。过去24小时加密货币价格上涨4.04%。
 
@@ -178,7 +178,7 @@
 
 吉尔吉斯共和国国家银行公布了12月23日外币对索姆的官方汇率。 根据数据，汇率为： 美元（USD）——87.45索姆；欧元（EUR）——93.66索姆；卢布（RUB）——1.05索姆；坚戈（KZT）——0.18索姆；人民币（CNY）——13.04索姆。 商业银行美元平均买入价为87.38索姆，卖出价为87.80索姆。卢布买入价为0.99索姆，卖出价为1.07索姆。
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__HyRVKt6.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__HyRVKt6.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 吉尔吉斯共和国国家银行公布了12月23日外币对索姆的官方汇率。
 
@@ -194,7 +194,7 @@
 
 *2026-12-23 08:21*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__zilTvme.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__zilTvme.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月22日，卡巴尔通讯社） 据吉尔吉斯斯坦内阁消息，内阁总理兼总统办公厅主任阿德尔别克·卡瑟马利耶夫主持了内阁例行会议。
 
@@ -222,7 +222,7 @@
 
 *2026-12-14 15:28*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__4v0Mz9G.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__4v0Mz9G.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月14日，卡巴尔通讯社） 据吉尔吉斯斯坦总统办公厅消息，吉尔吉斯共和国总统萨德尔·扎帕罗夫12月14日在纳伦州工作视察期间，参加了卡拉-克钦火电厂建设奠基胶囊安放仪式。
 
@@ -362,7 +362,7 @@
 
 *2026-12-17 08:50*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__luDLyQu.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__luDLyQu.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月16日，卡巴尔通讯社） 据吉尔吉斯斯坦交通和通信部消息，吉尔吉斯斯坦与巴基斯坦拟发展交通物流合作，包括增加货运量和扩大巴基斯坦海港的使用。
 
@@ -375,28 +375,6 @@
 巴基斯坦大使强调，发展交通联系是两国领导人提出的将贸易额提升至2亿美元目标的重要条件之一。
 
 法鲁赫·谢赫扎德·拉奥少将则建议增加国际公路运输许可证数量。他还指出，有必要与吉尔吉斯斯坦国有或私营物流公司建立合作，组织全天候运输，优化经吉尔吉斯斯坦境内运输货物的费用，并协助吉尔吉斯斯坦承运人组织经巴基斯坦海港（包括卡拉奇港）的货物运输。
-
-
----
-### 巴雷克奇—马克马尔铁路计划2032年前完工
-
-*2026-12-17 08:27*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__Yl4EQwe.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
-
-巴雷克奇—马克马尔铁路计划2032年前完工
-
-据吉尔吉斯斯坦交通和通信部副部长巴克特卢·蒙别科夫向卡巴尔通讯社介绍，巴雷克奇—科奇科尔—卡拉-克钦—马克马尔铁路计划2032年前完工。
-
-（比什凯克，12月16日，卡巴尔通讯社）
-
-据他介绍，自2023年以来，巴雷克奇—科奇科尔段已建成63公里铁路，投入超过90亿索姆。该段完全由国家预算出资建设。
-
-蒙别科夫表示：“项目下一阶段计划建设科奇科尔—卡拉-克钦段，然后是卡拉-克钦—马克马尔段。铁路总长236公里，概算预算为30至40亿美元。确切金额将根据技术经济论证确定。除国家预算拨款外，还计划吸引私人投资者建设后续路段。项目实施期限也取决于中吉乌铁路建设进度。”
-
-萨基耶夫：巴雷克奇-科奇科尔-卡拉-克切-马克马尔铁路将成为吉尔吉斯斯坦新的交通大动脉
-
-吉铁：巴雷克奇—科奇科尔铁路建设处于哪个阶段
 
 
 ---
@@ -421,6 +399,28 @@
 吉尔吉斯斯坦计划在近日以试点模式启动电子商务商品海关手续新机制。这将能够在实践中检验新系统，并确保逐步过渡到新规则。
 
 更多关于新规则的信息可查询国家海关总署官网 customs.kg 。
+
+
+---
+### 巴雷克奇—马克马尔铁路计划2032年前完工
+
+*2026-12-17 08:27*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__Yl4EQwe.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+
+巴雷克奇—马克马尔铁路计划2032年前完工
+
+据吉尔吉斯斯坦交通和通信部副部长巴克特卢·蒙别科夫向卡巴尔通讯社介绍，巴雷克奇—科奇科尔—卡拉-克钦—马克马尔铁路计划2032年前完工。
+
+（比什凯克，12月16日，卡巴尔通讯社）
+
+据他介绍，自2023年以来，巴雷克奇—科奇科尔段已建成63公里铁路，投入超过90亿索姆。该段完全由国家预算出资建设。
+
+蒙别科夫表示：“项目下一阶段计划建设科奇科尔—卡拉-克钦段，然后是卡拉-克钦—马克马尔段。铁路总长236公里，概算预算为30至40亿美元。确切金额将根据技术经济论证确定。除国家预算拨款外，还计划吸引私人投资者建设后续路段。项目实施期限也取决于中吉乌铁路建设进度。”
+
+萨基耶夫：巴雷克奇-科奇科尔-卡拉-克切-马克马尔铁路将成为吉尔吉斯斯坦新的交通大动脉
+
+吉铁：巴雷克奇—科奇科尔铁路建设处于哪个阶段
 
 
 ---
@@ -492,6 +492,36 @@
 
 
 ---
+### 吉总理卡瑟马利耶夫：卫星技术将有助于防止土地分配纠纷
+
+*2026-12-18 15:27*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__nQIEu4K.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+
+（比什凯克，12月18日，卡巴尔通讯社） 据卡巴尔通讯社报道，吉尔吉斯斯坦内阁总理阿德尔别克·卡瑟马利耶夫在第五届人民库鲁尔台大会上表示，卫星技术将能够跟踪农业用地和牧场状况、评估干旱风险并监控地块变化。此外，引入地籍规划将有助于排除同一地块被分配给不同人的情况。
+
+据他介绍，航天技术对监测、自然资源合理利用和农业发展具有重要意义。
+
+卡瑟马利耶夫指出，卫星数据能够获取关于受干旱风险影响区域、土壤水分保持水平和牧场状况的准确信息。
+
+此外，卫星图像能够比较地块过去和现在的状况并确定发生的变化。
+
+内阁总理指出：“地籍规划已投入使用，现在不可能对同一地块作出两项不同决议。”
+
+他还强调卫星技术在保障生态安全和工程规划方面的意义。
+
+卡瑟马利耶夫提醒，自2026年10月1日起开始实施2027至2031年航天行业发展国家计划。他称其为该国技术发展的重要步骤，并建议代表们了解基于卫星数据编制的视频材料。
+
+发言最后，内阁总理强调，吉尔吉斯斯坦的未来取决于人民的知识潜力。
+
+据他介绍，政府将继续落实至2030年国家发展计划规定的任务以及总统萨德尔·扎帕罗夫提出的方向。
+
+阿德尔别克·卡瑟马利耶夫指出，经济增长应伴随社会精神和道德发展。他呼吁公民将国家财产和国家利益视为共同责任。
+
+他说：“对祖国的爱始于我们的小小举动。这是最重要的价值。”
+
+
+---
 ### 马尔伦·马马塔利耶夫建议发展琼阿莱山区旅游
 
 *2026-12-18 08:30*
@@ -514,83 +544,53 @@
 
 
 ---
-### 卡瑟马利耶夫主张在独联体框架内启动新工业项目
+### 吉尔吉斯斯坦将引入企业行政成本统一评估程序
 
-*2026-12-12 15:16*
+*2026-12-15 13:59*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__BtxCANa.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__eAwffGN.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
-（比什凯克，12月11日，卡巴尔通讯社） 据吉尔吉斯斯坦内阁消息，吉尔吉斯斯坦内阁总理阿德尔别克·卡瑟马利耶夫在莫斯科举行的独联体国家政府首脑理事会例行会议上表示，必须扩大独联体国家间贸易经济合作、发展工业协作并落实联合投资项目。
+（比什凯克，12月15日，卡巴尔通讯社） 据吉尔吉斯斯坦内阁消息，内阁总理兼总统办公厅主任阿德尔别克·卡瑟马利耶夫主持了监测总统《关于进一步落实旨在提高吉尔吉斯共和国国家治理体系效率和去官僚化改革》命令执行情况跨部门委员会例行会议。
 
-据他介绍，吉尔吉斯斯坦经济增长为扩大相互贸易、加强生产领域合作和落实联合项目创造了新机遇。
+与会者讨论了提高国家治理效率、减少行政壁垒和发展数字解决方案的进一步措施。
 
-内阁总理强调，对没有直接出海口的吉尔吉斯斯坦而言，货物畅通运输、运输路线稳定和缩短交货期限尤为重要。
+关键倡议之一是引入企业行政成本统一评估程序，规定采用统一方法识别和估算企业家因执行国家监管强制性要求而产生的成本。
 
-因此，他建议在独联体框架内编制相互贸易和货运障碍清单，并制定消除障碍的具体措施。此外，他指出加快向电子单据流转过渡和简化企业行政程序的重要性。
+该倡议规定，对企业的每项新强制性要求都应伴随取消或简化现有要求，同时应规定可比或更大程度的行政成本削减。
 
-卡瑟马利耶夫强调，发展工业协作也是优先方向之一，并建议2027年编制有商界和金融机构参与的联合生产项目清单。
+落实这些机制将防止企业监管负担进一步增加，并成为“监管断头台”改革框架内的最后阶段。
 
-据他介绍，必须扩大加工工业、机械制造、建筑材料生产等领域的合作。
+此外，会议展示了 debur.gov.kg 平台，用于收集公民、企业代表、社会团体和其他利益相关方关于去官僚化的建议、倡议和诉求。
 
-此外，他指出发展交通领域合作、扩大多式联运、引入电子运输单据和改善运输与监管机构互动的重要性。
+会议成果是作出一系列指示，包括启动跨部门协作和数据交换试点项目以加强反垄断监管局能力；研究建立“Data Ashar”国家平台以系统化和存储社会学及分析研究的匿名数据。
 
-会议期间，内阁总理称旅游业是经济合作的前景方向之一。
-
-据他数据，2025年访吉游客超过500万人次，直接投资额超过8700万美元。
+落实所通过的决定旨在减少企业行政负担、改善国家机关与公民和企业家的互动并提高国家服务质量。
 
 
 ---
-### 朱马别科夫：“阿拉套度假区”将为各地区旅游业发展开辟新机遇
+### 欧亚经济联盟农工综合体合作项目或获额外财政支持
 
-*2026-12-02 15:15*
+*2026-12-11 13:30*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__QrzG91G.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__D4dCnRF.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
-朱马别科夫：“阿拉套度假区”将为各地区旅游业发展开辟新机遇
+欧亚经济联盟农工综合体合作项目或获额外财政支持
 
-吉尔吉斯斯坦最高议会议员达斯坦·朱马别科夫在项目一期开业仪式上向卡巴尔通讯社表示，山地滑雪场“阿拉套度假区”的开业将为吉尔吉斯斯坦旅游业发展和全年吸引游客到各地区创造新机遇。
+据吉尔吉斯斯坦内阁消息，吉尔吉斯斯坦内阁总理阿德尔别克·卡瑟马利耶夫在莫斯科举行的欧亚政府间理事会例行会议上表示，欧亚经济联盟正在研究将合作项目财政支持机制扩展至农工综合体的可能性。
 
-据他介绍，项目实施将为冬季和夏季旅游发展提供动力。具体而言，度假区发展可能促进附近村庄出现旅游村，为当地居民创造额外机会。
+（比什凯克，12月11日，卡巴尔通讯社）
 
-该议员表示：“这首先将促进吉尔吉斯斯坦冬季旅游发展。同时，在夏季，附近村庄完全有可能出现旅游村以吸引游客。”
+据他介绍，有效利用金融工具对发展伙伴关系和落实联盟国家联合倡议十分必要。
 
-他还强调，未来一两年内所有滑雪道建设完成后，“阿拉套度假区”可能成为中亚领先的滑雪综合体之一。
+卡瑟马利耶夫指出：“我们将支持合作项目机制扩展至农工综合体并为此修改相关规定视为重要步骤之一。”
 
-朱马别科夫称该项目是对国家旅游业的大型投资，并感谢总统萨德尔·扎帕罗夫的倡议和启动项目实施。
+此外，卡瑟马利耶夫通报，欧亚经济联盟正在积极筹备启动共同电力市场。
 
-塔兰特·马梅托夫：“阿拉套度假区”将全年吸引游客到吉尔吉斯斯坦
+他强调，联盟国家的联合决定不仅应作出，还应在实践中有效落实，确保其经济可持续发展。
 
-“阿拉套度假区”开业活动将由3000名内务部人员保障安全
+吉议会委员会批准修改欧亚经济联盟协议以支持农业合作
 
-“阿拉套度假区”在日尔加兰举行盛大开业活动——图片报道
-
-比什凯克设立观看著名“阿拉套度假区”开业直播区
-
-萨德尔·扎帕罗夫携夫人到“阿拉套度假区”滑雪
-
-
----
-### 吉尔吉斯斯坦脑膜炎发病率下降35%
-
-*2026-11-24 13:41*
-
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__Zf1o9MU.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
-
-据吉尔吉斯斯坦卫生部消息，2026年1月至10月，吉尔吉斯斯坦登记脑膜炎病例35例，去年同期为54例，发病率下降35.2%。
-
-（比什凯克，11月24日，卡巴尔通讯社）
-
-据疾病预防与国家卫生流行病学监督局数据，全国流行病学形势保持稳定，呈发病率下降趋势。
-
-卫生部提醒，脑膜炎球菌感染通过密切和长时间接触经空气飞沫传播。最易感人群为14岁以下儿童，尤其是幼儿，以及有组织集体中的青少年和年轻人。
-
-季节性发病高峰多见于2月至5月。主要症状包括突发高热、剧烈头痛、呕吐、明显乏力和颈部肌肉僵硬。重症可出现出血性皮疹。
-
-为预防疾病，专家建议定期通风、避免与患者密切接触并遵守个人和呼吸道卫生规则。如出现高热、剧烈头痛、反复呕吐或皮疹，须立即就医。
-
-该部指出，发现病例后会开展流行病学调查，确定接触者并组织必要的防疫措施。
-
-吉尔吉斯斯坦急性呼吸道感染和流感发病率下降
+吉尔吉斯斯坦与欧亚经济联盟国家相互贸易增长1.3%
 
 
 ---
@@ -962,7 +962,7 @@
 
 *2026-12-22 17:27*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__MsrUCQU.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__MsrUCQU.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月22日，卡巴尔通讯社） 据卡巴尔通讯社报道，2027年索姆汇率将取决于外汇市场形势、对外经济因素以及供求关系。国家货币大幅波动的可能性有多大，汇率变化如何影响价格、工资和房地产成本，吉尔吉斯斯坦民众应以何种方式储蓄——卡巴尔通讯社就这些问题及其他问题采访了吉尔吉斯斯坦国家银行代表。
 

@@ -86,7 +86,7 @@
 
 波斯湾局势再度紧张。导弹和无人机袭击、与油轮相关的事件正在加剧霍尔木兹海峡的风险。在这种形势下，华盛顿呼吁在中东的本国公民加强防范措施，并警告军事冲突“可能非常迅速地升级”。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/09/02/17/11/2lj7tjNvJd65PEP5BO3TQVKVYdJe7jCK_low.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F02%2F17%2F11%2F2lj7tjNvJd65PEP5BO3TQVKVYdJe7jCK_low.webp&q=75"></div>
 
 美国与伊朗之间的冲突：该地区正在发生什么？
 
@@ -98,7 +98,7 @@
 
 日本“丰田汽车”公司因可能导致发动机意外熄火的缺陷，从美国召回146,819辆“Tundra”和“Sequoia”混合动力汽车。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/files/2026/12/20/cc0c4e95901c6c607cbeb4db9bb2eeb6_low.png?w=800&ssl=1&quality=75"></div><p align="center"><em>美国参议院禁止进口中国汽车至2042年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F20%2Fcc0c4e95901c6c607cbeb4db9bb2eeb6_low.png&q=75"></div><p align="center"><em>美国参议院禁止进口中国汽车至2042年</em></p>
 
 
 ---
@@ -108,7 +108,7 @@
 
 乌兹别克斯坦航空运输市场迎来一家新的外国航空公司。在我国地区机场融入国际航线网络项目框架内，乌兹别克斯坦与沙特阿拉伯之间的航空交通地理又扩展了一个重要方向。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2024/11/15/17/59/tolWwyOa2GhzPs5Vhmryy1BmUa1c6dPp_low.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2024%2F11%2F15%2F17%2F59%2FtolWwyOa2GhzPs5Vhmryy1BmUa1c6dPp_low.jpg&q=75"></div>
 
 “Flyadeal”航空公司获得飞行许可
 
@@ -412,7 +412,7 @@
 
 哈萨克斯坦原子能机构主席阿尔马萨达姆·萨特卡利耶夫与美国副国务卿克里斯托弗·兰道签署了关于小型模块化反应堆（SMR）技术的谅解备忘录。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/07/01/10/43/Rop1GcCsu2P6wi1W4GGJNSEphKAIme34_low.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>美国和塔吉克斯坦在重要矿产领域开展合作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F07%2F01%2F10%2F43%2FRop1GcCsu2P6wi1W4GGJNSEphKAIme34_low.webp&q=75"></div><p align="center"><em>美国和塔吉克斯坦在重要矿产领域开展合作</em></p>
 
 
 ---
@@ -432,7 +432,7 @@
 
 沙夫卡特·米尔济约耶夫向首任总统塑像敬献了花圈。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2025/02/03/08/55/2FQPHJ480vIWGJJvbip8eGNCPs5J29ZK_low.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>每周摘要</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F02%2F03%2F08%2F55%2F2FQPHJ480vIWGJJvbip8eGNCPs5J29ZK_low.jpg&q=75"></div><p align="center"><em>每周摘要</em></p>
 
 
 ---
@@ -442,7 +442,7 @@
 
 独立为乌兹别克斯坦科学家融入世界科学、与外国科研中心建立联系、参与国际科研项目开辟了广阔的机遇。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/10/25/15/53/oZI6JkhCeqG1DFzdbtsh6J13iFHCXQcq_low.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F10%2F25%2F15%2F53%2FoZI6JkhCeqG1DFzdbtsh6J13iFHCXQcq_low.jpg&q=75"></div>
 
 在日内瓦联合国总部，中亚的科学和精神遗产得到了展示。
 
@@ -454,7 +454,7 @@
 
 《国际新闻》节目详细介绍了世界信息领域的最新新闻。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/08/18/13/41/3ng5BXPadqqDLfgwfspf0DZskgMO4Gg0_low.png?w=800&ssl=1&quality=75"></div><p align="center"><em>美国和日本计划建造世界上最深的海底矿井</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F18%2F13%2F41%2F3ng5BXPadqqDLfgwfspf0DZskgMO4Gg0_low.png&q=75"></div><p align="center"><em>美国和日本计划建造世界上最深的海底矿井</em></p>
 
 
 ---
@@ -464,7 +464,7 @@
 
 第五届国际环境大会以“青年——未来的创造者！”为主题，在卡什卡达里亚州沙赫里萨布兹区洛钦儿童健康营举行。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/11/13/08/32/Aa4cLODQLiqBWiQobxDgq1Zehr4imRM7_low.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F11%2F13%2F08%2F32%2FAa4cLODQLiqBWiQobxDgq1Zehr4imRM7_low.jpg&q=75"></div>
 
 迈向绿色发展：乌兹别克斯坦在气候稳定道路上的倡议
 
@@ -476,7 +476,7 @@
 
 最高会议参议院主席坦齐拉·纳尔巴耶娃会见了塔吉克斯坦最高会议代表院副主席马夫苏玛·穆伊尼，后者访问我国是为了参加区域会议以及中亚国家和阿塞拜疆女性领导人对话会议。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/02/20/14/25/ywNGABgRVdwiaWkE3avDQyNY1kRk9VKL_low.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F02%2F20%2F14%2F25%2FywNGABgRVdwiaWkE3avDQyNY1kRk9VKL_low.jpg&q=75"></div>
 
 塔吉克斯坦大使：“乌兹别克斯坦的理性政策有助于加强地区稳定”
 
@@ -488,7 +488,7 @@
 
 最高会议参议院主席坦齐拉·纳尔巴耶娃会见了欧盟中亚事务特别代表爱德华·斯蒂普赖斯。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2025/01/23/19/17/v0mKUqgWTB8OYkg695Bsf7WpYBRKrCqW_low.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F01%2F23%2F19%2F17%2Fv0mKUqgWTB8OYkg695Bsf7WpYBRKrCqW_low.jpg&q=75"></div>
 
 乌兹别克斯坦总统与欧洲委员会主席讨论了进一步扩大多边合作的问题
 
@@ -512,7 +512,7 @@
 
 乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫于12月13日在访问迈阿密市期间，接见了“Honeywell”公司董事会主席兼首席执行官维马尔·卡普尔。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/10/30/01/51/ZqrGTjTDX4ifQ17WlJWEdISaGi8zw1gT_low.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F10%2F30%2F01%2F51%2FZqrGTjTDX4ifQ17WlJWEdISaGi8zw1gT_low.jpg&q=75"></div>
 
 乌兹别克斯坦总统会见了阿纳多卢集团控股公司负责人
 
@@ -524,7 +524,7 @@
 
 乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫于12月13日在迈阿密进行工作访问期间，与阿塞拜疆共和国总统伊利哈姆·阿利耶夫举行了会晤。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/10/14/21/18/zmjVMqZb5h1YacNScrIzDDJw9jK6Tbbw_low.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F10%2F14%2F21%2F18%2FzmjVMqZb5h1YacNScrIzDDJw9jK6Tbbw_low.jpg&q=75"></div>
 
 乌兹别克斯坦和阿塞拜疆领导人讨论了高级别协议的执行情况
 
@@ -536,7 +536,7 @@
 
 值此我国同胞贾沃希尔·辛达罗夫夺得国际象棋世界冠军称号之际，土库曼人民民族领袖、土库曼斯坦人民委员会主席古尔班古雷·别尔德穆哈梅多夫向乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫发来贺信。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2025/12/29/17/16/ZwmlhARWkH3vMSsQFyhFBBBzEG33Q3yi_low.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F12%2F29%2F17%2F16%2FZwmlhARWkH3vMSsQFyhFBBBzEG33Q3yi_low.jpg&q=75"></div>
 
 乌兹别克斯坦总统和土库曼斯坦民族领袖强调了双边伙伴关系的强劲势头
 
@@ -548,7 +548,7 @@
 
 乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫携夫人抵达迈阿密市进行工作访问。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/02/18/09/51/jRhyUX9lmQjSvNQ03IUR4fqBeMHCtfid_low.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>乌兹别克斯坦共和国总统到达华盛顿</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F02%2F18%2F09%2F51%2FjRhyUX9lmQjSvNQ03IUR4fqBeMHCtfid_low.jpg&q=75"></div><p align="center"><em>乌兹别克斯坦共和国总统到达华盛顿</em></p>
 
 
 ---
@@ -558,7 +558,7 @@
 
 值此我国同胞贾沃希尔·辛达罗夫夺得国际象棋世界冠军称号之际，阿塞拜疆共和国总统伊利哈姆·阿利耶夫向乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫发来贺信。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/files/2026/12/11/5762e87009e1be167a440e168a017d02_low.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F11%2F5762e87009e1be167a440e168a017d02_low.jpg&q=75"></div>
 
 我国总统祝贺贾沃希尔·辛达罗夫取得历史性胜利
 
@@ -570,6 +570,6 @@
 
 吉尔吉斯共和国总统萨德尔·扎帕罗夫就我国同胞贾沃希尔·辛达罗夫在国际象棋世界冠军争夺战中的历史性胜利向乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫发来贺信。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2025/06/10/19/26/I2p8AEdzfEpGabQyNZeb6tdf8CoJaeLh_low.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F06%2F10%2F19%2F26%2FI2p8AEdzfEpGabQyNZeb6tdf8CoJaeLh_low.jpg&q=75"></div>
 
 乌兹别克斯坦总统强调扩大与吉尔吉斯斯坦务实合作的重要性

@@ -6,7 +6,7 @@
 
 近400名人参加了活动，其中众多越南和捷克儿童及家庭齐聚首都布拉格，在温馨的文化交流氛围中共迎圣诞佳节。活动不仅为参与者带来了丰富的节日体验，也进一步拉近了两个社群之间的距离，传播海外年轻一代越南人对民族文化的热爱，鼓励他们在融入当地社会的同时，不忘民族文化根脉。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtagkd-EpbJLxq20guGmYGt-In-oJDRa8DENpxTrjPgc-6/3.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>组委会负责人范英舒女士（身穿红色上衣）与捷克越南人协会联合会副主席黄晋平（左）及捷越友好协会副主席米洛什·库西（Miloš Kusý）合影。（主办方供图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtagkd-EpbJLxq20guGmYGt-In-oJDRa8DENpxTrjPgc-6%2F3.jpg.avif&q=75"></div><p align="center"><em>组委会负责人范英舒女士（身穿红色上衣）与捷克越南人协会联合会副主席黄晋平（左）及捷越友好协会副主席米洛什·库西（Miloš Kusý）合影。（主办方供图）</em></p>
 
 在年末喜庆热闹的节日氛围中，越南和捷克家庭共同参加了多项两国文化特色的体验活动。孩子们通过装饰姜饼、倒蜡占卜、按照传统方式切苹果等活动，了解捷克人的圣诞习俗。此外，孩子们还有机会进一步感受越南文化，了解即将到来的越南农历新年及其文化内涵。
 
@@ -16,7 +16,7 @@
 
 参与活动的阮海燕小朋友表示，她喜欢所有活动，尤其是儿童游戏。她认为，此次活动为越南和捷克儿童创造了相聚交流的机会，让他们相互了解捷克的圣诞节文化和越南文化。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/jlPS-3Jkkj99Rrn0wfWCeF_Ksr8-i4gQkgBauu9hxNDxcbx8JKZUqCEow_0szO7N/6.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>越南儿童在文艺演出中展示才艺。（主办方 供图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FjlPS-3Jkkj99Rrn0wfWCeF_Ksr8-i4gQkgBauu9hxNDxcbx8JKZUqCEow_0szO7N%2F6.jpg.avif&q=75"></div><p align="center"><em>越南儿童在文艺演出中展示才艺。（主办方 供图）</em></p>
 
 Phương Phan Spa企业代表潘氏明芳女士也表达了相同的感受。她认为，活动营造了亲切友好的氛围，儿童与成年人、越南人与捷克人之间没有隔阂，是一项适合不同年龄群体参与、具有积极意义的交流活动。
 
@@ -30,9 +30,9 @@ Olymp School校长兼创始人范英舒（Angela Collins）表示，组委会希
 
 捷方代表、捷越友好协会副主席米洛什·库西（Miloš Kusý）高度评价越南和捷克儿童在活动中的积极参与和互动。他认为，越南儿童融入捷克社会的进程正在取得积极进展，“连心圣诞”等活动有助于进一步巩固两国人民之间的友好关系。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtaus01JSlTE8XlXBsn6VXX0An-oJDRa8DENpxTrjPgc-6/9.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>孩子们兴致勃勃地参与交流，体验丰富多彩的文化活动。（主办方 供图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtaus01JSlTE8XlXBsn6VXX0An-oJDRa8DENpxTrjPgc-6%2F9.jpg.avif&q=75"></div><p align="center"><em>孩子们兴致勃勃地参与交流，体验丰富多彩的文化活动。（主办方 供图）</em></p>
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtatXRAuiGtukPZ7EVZhVJVTkn-oJDRa8DENpxTrjPgc-6/4.jpg.avif"></div><p align="center"><em>第二届“连心圣诞”活动吸引众多嘉宾参加。（主办方 供图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtatXRAuiGtukPZ7EVZhVJVTkn-oJDRa8DENpxTrjPgc-6%2F4.jpg.avif&q=75"></div><p align="center"><em>第二届“连心圣诞”活动吸引众多嘉宾参加。（主办方 供图）</em></p>
 
 捷克特殊教育教师达利博尔·兹多宾斯基（Dalibor Zdobinský）则认为，越南文化在一定程度上已成为捷克文化的一部分。两种文化能够在多元、开放的环境中和谐共存、相互补充、共同发展。
 
@@ -56,55 +56,55 @@ Olymp School于2014年在捷克成立，主要以捷克语、越南语和英语�
 
 越共中央政治局委员、中央书记处书记、中央宣教部部长郑文决出席大会并发表指导性讲话。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG_0J3US_1HgUYDX8C5D6juPpCk1RNfCdzf9gd5gFU7d6Q/261223hnb02.png.avif?w=800&ssl=1&quality=1"></div><p align="center"><em>261223hnb02.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG_0J3US_1HgUYDX8C5D6juPpCk1RNfCdzf9gd5gFU7d6Q%2F261223hnb02.png.avif&q=75"></div><p align="center"><em>261223hnb02.png</em></p>
 
 越南新闻工作者协会第十二次全国代表大会现场。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG-YMfHBf7vNWcap0EzKakJTpCk1RNfCdzf9gd5gFU7d6Q/261223hnb03.png.avif?w=800&ssl=1&quality=1"></div><p align="center"><em>261223hnb03.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG-YMfHBf7vNWcap0EzKakJTpCk1RNfCdzf9gd5gFU7d6Q%2F261223hnb03.png.avif&q=75"></div><p align="center"><em>261223hnb03.png</em></p>
 
 党、国家领导人和与会代表出席大会。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG_T06vvvb9DdFYIs_MUnRnFpCk1RNfCdzf9gd5gFU7d6Q/261223hnb04.png.avif"></div><p align="center"><em>261223hnb04.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG_T06vvvb9DdFYIs_MUnRnFpCk1RNfCdzf9gd5gFU7d6Q%2F261223hnb04.png.avif&q=75"></div><p align="center"><em>261223hnb04.png</em></p>
 
 各位老新闻工作者出席大会。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG8Lg_nlufg2SL1SyNn3bMpYpCk1RNfCdzf9gd5gFU7d6Q/261223hnb05.png.avif?w=800&ssl=1&quality=1"></div><p align="center"><em>261223hnb05.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG8Lg_nlufg2SL1SyNn3bMpYpCk1RNfCdzf9gd5gFU7d6Q%2F261223hnb05.png.avif&q=75"></div><p align="center"><em>261223hnb05.png</em></p>
 
 与会代表面向国旗庄严敬礼。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG-tKDLdTC7-jnXUCI4cs_zQpCk1RNfCdzf9gd5gFU7d6Q/261223hnb06.png.avif?w=800&ssl=1&quality=1"></div><p align="center"><em>261223hnb06.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG-tKDLdTC7-jnXUCI4cs_zQpCk1RNfCdzf9gd5gFU7d6Q%2F261223hnb06.png.avif&q=75"></div><p align="center"><em>261223hnb06.png</em></p>
 
 越共中央委员、《人民报》社总编辑、中央宣教部副部长、越南新闻工作者协会主席黎国明致开幕辞。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG8yhr7e66XZdmDhzHUW00x3pCk1RNfCdzf9gd5gFU7d6Q/261223hnb07.png.avif?w=800&ssl=1&quality=1"></div><p align="center"><em>261223hnb07.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG8yhr7e66XZdmDhzHUW00x3pCk1RNfCdzf9gd5gFU7d6Q%2F261223hnb07.png.avif&q=75"></div><p align="center"><em>261223hnb07.png</em></p>
 
 越南新闻工作者协会常务副主席阮德利在会上作报告。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG9VVs0j5E_B5gwubNLHOEHwpCk1RNfCdzf9gd5gFU7d6Q/261223hnb08.png.avif?w=800&ssl=1&quality=1"></div><p align="center"><em>261223hnb08.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG9VVs0j5E_B5gwubNLHOEHwpCk1RNfCdzf9gd5gFU7d6Q%2F261223hnb08.png.avif&q=75"></div><p align="center"><em>261223hnb08.png</em></p>
 
 各位代表出席大会。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG8yGU3UpPKR3I2eFVu82ba3pCk1RNfCdzf9gd5gFU7d6Q/261223hnb09.png.avif"></div><p align="center"><em>261223hnb09.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG8yGU3UpPKR3I2eFVu82ba3pCk1RNfCdzf9gd5gFU7d6Q%2F261223hnb09.png.avif&q=75"></div><p align="center"><em>261223hnb09.png</em></p>
 
 越共中央政治局委员、中央书记处书记、中央宣教部部长郑文决在会上发表指导性讲话。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG8gctx30ODnwcpg3F_d-SxQpCk1RNfCdzf9gd5gFU7d6Q/261223hnb10.png.avif?w=800&ssl=1&quality=1"></div><p align="center"><em>261223hnb10.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG8gctx30ODnwcpg3F_d-SxQpCk1RNfCdzf9gd5gFU7d6Q%2F261223hnb10.png.avif&q=75"></div><p align="center"><em>261223hnb10.png</em></p>
 
 越共中央政治局委员、中央书记处书记、中央宣教部部长郑文决向第十二届越南新闻工作者协会执行委员会赠送鲜花。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG8HqpNiVkyJheyO6E8xUeI-pCk1RNfCdzf9gd5gFU7d6Q/261223hnb11.png.avif?w=800&ssl=1&quality=1"></div><p align="center"><em>261223hnb11.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG8HqpNiVkyJheyO6E8xUeI-pCk1RNfCdzf9gd5gFU7d6Q%2F261223hnb11.png.avif&q=75"></div><p align="center"><em>261223hnb11.png</em></p>
 
 越共中央委员、《人民报》社总编辑、中央宣教部副部长、越南新闻工作者协会主席黎国明向不再参加选举的第十一届越南新闻工作者协会委员赠送鲜花。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG_ypWry_19Ck6zfp_9JjCBqpCk1RNfCdzf9gd5gFU7d6Q/261223hnb12.png.avif?w=800&ssl=1&quality=1"></div><p align="center"><em>261223hnb12.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG_ypWry_19Ck6zfp_9JjCBqpCk1RNfCdzf9gd5gFU7d6Q%2F261223hnb12.png.avif&q=75"></div><p align="center"><em>261223hnb12.png</em></p>
 
 大会表决通过大会决议。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG-KWOPEllOT_xycrXLqHp1JpCk1RNfCdzf9gd5gFU7d6Q/261223hnb13.png.avif?w=800&ssl=1&quality=1"></div><p align="center"><em>261223hnb13.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG-KWOPEllOT_xycrXLqHp1JpCk1RNfCdzf9gd5gFU7d6Q%2F261223hnb13.png.avif&q=75"></div><p align="center"><em>261223hnb13.png</em></p>
 
 新一届越南新闻工作者协会主席黎国明同与会代表合影。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG8rz5V7Ik9H6UB6_ieKNmKZpCk1RNfCdzf9gd5gFU7d6Q/261223hnb14.png.avif?w=800&ssl=1&quality=1"></div><p align="center"><em>261223hnb14.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG8rz5V7Ik9H6UB6_ieKNmKZpCk1RNfCdzf9gd5gFU7d6Q%2F261223hnb14.png.avif&q=75"></div><p align="center"><em>261223hnb14.png</em></p>
 
 新一届越南新闻工作者协会主席黎国明同与会代表合影。
 
@@ -118,7 +118,7 @@ Olymp School于2014年在捷克成立，主要以捷克语、越南语和英语�
 
 截至2026年12月21日，对实体经济发放的信贷余额约达21.49千万亿越盾，较2025年底增长15.5%，超过15%的目标水平。这是越南国家银行副行长范清河23日在河内举行的2026年银行活动成果及2027年任务部署新闻发布会上公布的最新信息。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo1ZzoooLzMyoCvhbJJKWr_mhuEtuYnuPLhfy1sm0NkwRQ/003a-8305.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo1ZzoooLzMyoCvhbJJKWr_mhuEtuYnuPLhfy1sm0NkwRQ%2F003a-8305.jpg.webp&q=75"></div>
 
 范清河副行长表示，在全球经济和金融市场复杂变化的背景下，国家银行同步、灵活调控货币政策工具，与财政政策和其他宏观政策密切配合，坚定优先控制通胀目标，为维护宏观经济稳定和支持可持续增长作出贡献。
 
@@ -144,7 +144,7 @@ Olymp School于2014年在捷克成立，主要以捷克语、越南语和英语�
 
 应泰国总理阿努廷·参威拉军邀请，越共中央总书记、国家主席苏林夫人吴芳璃于2026年12月21日至23日作为泰国皇家政府贵宾访问泰国，适逢越泰建交50周年（1976—2026年）。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo0g907am_roIwdUrsm8BwOxHkO3i02eaoDnB-9VyY4dbg/01-1363.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo0g907am_roIwdUrsm8BwOxHkO3i02eaoDnB-9VyY4dbg%2F01-1363.jpg.webp&q=75"></div>
 
 据越通社驻曼谷记者报道，访问期间，吴芳璃夫人与泰国总理夫人塔纳农·参威拉军共同出席“遗产之丝：编织友谊”时装展演和“越南河粉：遗产之旅”美食节，并于12月21日晚出席“越南文化日”活动开幕式，12月23日共同参观泰国国家博物馆。一系列文化交流活动增进了两国人民的相互了解和友好情谊，推动越泰全面战略伙伴关系不断深化。
 
@@ -196,7 +196,7 @@ Olymp School于2014年在捷克成立，主要以捷克语、越南语和英语�
 
 2026年第六届胡志明市国际音乐节——Hò dô（HOZO）于12月22日起启动系列活动，并于12月25日至26日在黎利大道和阮惠步行街举行为期两晚的免费大型音乐会。本届音乐节以“世界音乐之城”（City of World Music）为主题，预计将吸引超过20万人次观众。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo0ifnplt4RDPmrGlkHuhgOFJ_qCQ0WvAxDacU64z4HPug/01-729.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo0ifnplt4RDPmrGlkHuhgOFJ_qCQ0WvAxDacU64z4HPug%2F01-729.jpg.webp&q=75"></div>
 
 据组委会介绍，2026年HOZO音乐节围绕知识互联、人才培养和艺术展演三大支柱展开。位于市中心的两大艺术空间将同步运行：设在黎利大道的HOZO Super Fest舞台汇聚越南及国际艺人；阮惠步行街则用于举办社区互动活动以及面向青年艺人的HOZO国际灵感新星舞台（HIIT）。
 
@@ -222,7 +222,7 @@ Olymp School于2014年在捷克成立，主要以捷克语、越南语和英语�
 
 12月23日，在天主教顺化总教区，由越共中央政治局委员、政府副总理胡国勇率领的党、国家、越南祖国阵线中央委员会代表团前往顺化总教区，看望总主教约瑟·邓德银。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3cFjwb8uP5E2k08auE5SRTsdhUCvw7WftUTj2eutdY1Q/001-7005.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3cFjwb8uP5E2k08auE5SRTsdhUCvw7WftUTj2eutdY1Q%2F001-7005.jpg.webp&q=75"></div>
 
 会见中，胡国勇副总理向邓德银及顺化市神职人员、修道士和天主教同胞致以2026年圣诞和2027年新年幸福安康的祝福。
 
@@ -244,7 +244,7 @@ Olymp School于2014年在捷克成立，主要以捷克语、越南语和英语�
 
 越共中央政治局委员、越南政府总理黎明兴12月23日上午在胡志明国家政治学院同第十四届中央委员会候补委员知识更新培训班学员就“提升政府治理能力，为快速、可持续发展和两位数增长注入强劲动力”主题开展专题交流。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUI1tsPb0JJQxQSAb5scUcBSHkO3i02eaoDnB-9VyY4dbg/dsc-2907.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUI1tsPb0JJQxQSAb5scUcBSHkO3i02eaoDnB-9VyY4dbg%2Fdsc-2907.jpg.webp&q=75"></div>
 
 2026年12月21日星期一 20:34
 
@@ -262,7 +262,7 @@ Olymp School于2014年在捷克成立，主要以捷克语、越南语和英语�
 
 越南政府总理黎明兴12月23日强调，提升政府治理能力是实现两位数增长、推动国家快速可持续发展的迫切要求。政府将重点提升战略分析与政策应对、体制建设、组织执行、资源配置、数据技术应用、社会共识凝聚以及执行评估监督七大方面的能力。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2kncLxzTMySQfTLMLBRLptHkO3i02eaoDnB-9VyY4dbg/01-4594.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2kncLxzTMySQfTLMLBRLptHkO3i02eaoDnB-9VyY4dbg%2F01-4594.jpg.webp&q=75"></div>
 
 当天上午，黎明兴总理在胡志明国家政治学院向第十四届中央委员会候补委员知识更新培训班作主题为《提升政府治理能力，为快速可持续发展和两位数增长创造强劲突破》的专题报告。
 
@@ -292,7 +292,7 @@ Olymp School于2014年在捷克成立，主要以捷克语、越南语和英语�
 
 12月23日，越共中央政治局委员、政府副总理、国防部长潘文江大将在河内会见了柬埔寨内政部国务秘书森里·迪（Somrith Di）。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo0qWo9YJnPSd6cRBYPUlPYGHkO3i02eaoDnB-9VyY4dbg/01-3086.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo0qWo9YJnPSd6cRBYPUlPYGHkO3i02eaoDnB-9VyY4dbg%2F01-3086.jpg.webp&q=75"></div>
 
 会见中，潘文江大将和森里·迪大将对越柬双边关系全面发展，特别是在政治、外交、国防安全、经济、贸易、投资、文化、教育培训和民间交流等领域取得的积极进展表示高兴。其中，国防与安全合作继续成为双边关系的重要支柱之一。
 
@@ -316,7 +316,7 @@ Olymp School于2014年在捷克成立，主要以捷克语、越南语和英语�
 
 当天上午约7时，载有约2700名乘客的“蓝宝石公主号”与载有近3800名国际游客的“爱达·花城号”安全停靠金兰港。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_eM7vCh22kTc6qc7rws3KjV/2.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>2.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_eM7vCh22kTc6qc7rws3KjV%2F2.jpg.avif&q=75"></div><p align="center"><em>2.jpg</em></p>
 
 国际超级邮轮安全停靠金兰港。（武新 摄）
 
@@ -324,7 +324,7 @@ Olymp School于2014年在捷克成立，主要以捷克语、越南语和英语�
 
 两艘邮轮将于当天下午离港：“蓝宝石公主号”于18时启航前往同奈省福安港；“爱达·花城号”则于19时启航继续前往中国广州。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_etfZfIJB9NYZ1YvRyY42MM/3.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>3.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_etfZfIJB9NYZ1YvRyY42MM%2F3.jpg.avif&q=75"></div><p align="center"><em>3.jpg</em></p>
 
 邮轮靠港后，旅行社将组织游客前往庆和省各景点观光游览。（武新 摄）
 
@@ -342,7 +342,7 @@ Olymp School于2014年在捷克成立，主要以捷克语、越南语和英语�
 
 越南驻奥地利大使武黎泰黄12月22日会见奥地利前总理、网络安全和人工智能（AI）解决方案企业Dream集团创始主席塞巴斯蒂安·库尔茨，就加强两国合作，特别是科技和创新领域合作交换意见，为庆祝越奥建交55周年（1972-2027年）作准备。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULhmleKWhocq1MK9wpIcaOTcjufusa0h7kcXytDeuHQkrB5LJFkpodzTqoh0cCHqwxQCaIkrQmFPFzqIgN7o1uOuI9QnTi2B5um49rOBKUGBR5Dt4tNnmqA5wfvVcmOHW4/ao-mong-muon-hop-tac-khoa-hoc-cong-nghe-va-doi-moi-sang-tao-voi-viet-nam.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULhmleKWhocq1MK9wpIcaOTcjufusa0h7kcXytDeuHQkrB5LJFkpodzTqoh0cCHqwxQCaIkrQmFPFzqIgN7o1uOuI9QnTi2B5um49rOBKUGBR5Dt4tNnmqA5wfvVcmOHW4%2Fao-mong-muon-hop-tac-khoa-hoc-cong-nghe-va-doi-moi-sang-tao-voi-viet-nam.jpg.webp&q=75"></div>
 
 据越通社驻欧洲记者报道，武黎泰黄大使表示，2027年是越奥关系发展的重要节点。双方将借此回顾建交55年来的合作成果，并进一步推动双边关系迈上新台阶，特别是深化科技创新合作。
 
@@ -366,45 +366,45 @@ Olymp School于2014年在捷克成立，主要以捷克语、越南语和英语�
 
 越共中央政治局委员、中央书记处书记、中央宣教部部长郑文决，越共中央委员、《人民报》社总编辑、中央宣教部副部长、越南新闻工作者协会主席黎国明，中央各部委、行业和地方领导以及代表新闻工作者队伍的540名正式代表一同出席。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p03pAJgu5aru3Trm3uz6QZg/02-3581.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>02-3581.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p03pAJgu5aru3Trm3uz6QZg%2F02-3581.jpg.avif&q=75"></div><p align="center"><em>02-3581.jpg</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p2s6Z2ouq2RmsFnC0G15AEI/03-8195.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>03-8195.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p2s6Z2ouq2RmsFnC0G15AEI%2F03-8195.jpg.avif&q=75"></div><p align="center"><em>03-8195.jpg</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p33zeY_zF5C9xuoJ4WfgILH/04-6263.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>04-6263.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p33zeY_zF5C9xuoJ4WfgILH%2F04-6263.jpg.avif&q=75"></div><p align="center"><em>04-6263.jpg</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1joqfxtjQSaDn5yi7hh4t4/05-202.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>05-202.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1joqfxtjQSaDn5yi7hh4t4%2F05-202.jpg.avif&q=75"></div><p align="center"><em>05-202.jpg</em></p>
 
 越共中央委员、《人民报》社总编辑、中央宣教部副部长、越南新闻工作者协会主席黎国明（右二）和各位代表。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p2ebgO5V4i8eA3DL_oen9E6/06-9351.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>06-9351.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p2ebgO5V4i8eA3DL_oen9E6%2F06-9351.jpg.avif&q=75"></div><p align="center"><em>06-9351.jpg</em></p>
 
 越共中央政治局委员、中央书记处书记、中央宣教部部长郑文决出席会议。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p0GaVAmOw4u7JqfBW41mrSH/07-4064.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>07-4064.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p0GaVAmOw4u7JqfBW41mrSH%2F07-4064.jpg.avif&q=75"></div><p align="center"><em>07-4064.jpg</em></p>
 
 与会代表向国旗敬礼。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1iLEy4GlVb8OHTg4DXFG3y/08-9825.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>08-9825.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1iLEy4GlVb8OHTg4DXFG3y%2F08-9825.jpg.avif&q=75"></div><p align="center"><em>08-9825.jpg</em></p>
 
 与会代表向国旗敬礼。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p2tnUaQT2q80T3eVH8FvaDb/09-2062.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>09-2062.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p2tnUaQT2q80T3eVH8FvaDb%2F09-2062.jpg.avif&q=75"></div><p align="center"><em>09-2062.jpg</em></p>
 
 主席团指引会议。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrHb0_n52xFJlBU7PtqBZcBB1ol5tXFHffP6QafuEkaQB/10.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>10.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrHb0_n52xFJlBU7PtqBZcBB1ol5tXFHffP6QafuEkaQB%2F10.jpg.avif&q=75"></div><p align="center"><em>10.jpg</em></p>
 
 越共中央委员、《人民报》社总编辑、中央宣教部副部长、越南新闻工作者协会主席黎国明致开幕辞。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrHb0_n52xFJlBU7PtqBZcBBcq6Pv3esbPzkxLvT8dBWs/11.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>11.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrHb0_n52xFJlBU7PtqBZcBBcq6Pv3esbPzkxLvT8dBWs%2F11.jpg.avif&q=75"></div><p align="center"><em>11.jpg</em></p>
 
 《人民报》社代表出席大会。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrHb0_n52xFJlBU7PtqBZcBBkpO7TDRR6PxT9F2Vf6fH0/12.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>12.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrHb0_n52xFJlBU7PtqBZcBBkpO7TDRR6PxT9F2Vf6fH0%2F12.jpg.avif&q=75"></div><p align="center"><em>12.jpg</em></p>
 
 《人民报》社代表出席大会。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrHb0_n52xFJlBU7PtqBZcBBsrt8-TLMTbAeDPYM-cMI-/13.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>13.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrHb0_n52xFJlBU7PtqBZcBBsrt8-TLMTbAeDPYM-cMI-%2F13.jpg.avif&q=75"></div><p align="center"><em>13.jpg</em></p>
 
 標籤：越南新闻工作者协会、全国代表大会、'越南新闻工作者协会、全国代表大会'
 
@@ -416,35 +416,35 @@ Olymp School于2014年在捷克成立，主要以捷克语、越南语和英语�
 
 12月23日上午，由越共中央委员、《人民报》社总编辑、中央宣教部副部长、越南新闻工作者协会主席黎国明率领的越南新闻工作者协会代表团入陵瞻仰胡志明主席遗容。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1kpO7TDRR6PxT9F2Vf6fH0/02.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>02.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1kpO7TDRR6PxT9F2Vf6fH0%2F02.jpg.avif&q=75"></div><p align="center"><em>02.jpg</em></p>
 
 越南新闻工作者协会党委常委会委员、党部执委会、常务委员会、越南新闻工作者协会执委会委员和540名代表一同参加。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1srt8-TLMTbAeDPYM-cMI-/03.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>03.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1srt8-TLMTbAeDPYM-cMI-%2F03.jpg.avif&q=75"></div><p align="center"><em>03.jpg</em></p>
 
 越南新闻工作者协会代表团入陵瞻仰胡志明主席遗容。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1usMX3bwEXvvBiB3Pa6ytL/04.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>04.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1usMX3bwEXvvBiB3Pa6ytL%2F04.jpg.avif&q=75"></div><p align="center"><em>04.jpg</em></p>
 
 越南新闻工作者协会代表团入陵瞻仰胡志明主席遗容。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p2x2FQK_DtZ-1ROPZ6611jV/05.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>05.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p2x2FQK_DtZ-1ROPZ6611jV%2F05.jpg.avif&q=75"></div><p align="center"><em>05.jpg</em></p>
 
 在庄严肃穆的气氛中，在胡志明主席灵前，各位代表对这位深受爱戴的民族领袖、越南革命新闻业的创始人——他老人家的巨大功劳表示无限感激之情。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1hd1LK2UN6OalP0WdfKXe3/06.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>06.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1hd1LK2UN6OalP0WdfKXe3%2F06.jpg.avif&q=75"></div><p align="center"><em>06.jpg</em></p>
 
 越南新闻工作者协会代表团入陵瞻仰胡志明主席遗容。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1nwqcPFn_BjXMwCowAGzrc/07.jpg.avif?w=800&ssl=1&quality=1"></div><p align="center"><em>07.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1nwqcPFn_BjXMwCowAGzrc%2F07.jpg.avif&q=75"></div><p align="center"><em>07.jpg</em></p>
 
 越南新闻工作者协会代表团入陵瞻仰胡志明主席遗容。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1gRW6XxgZLU7evsopCpqMK/08.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>08.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1gRW6XxgZLU7evsopCpqMK%2F08.jpg.avif&q=75"></div><p align="center"><em>08.jpg</em></p>
 
 越南新闻工作者协会代表团入陵瞻仰胡志明主席遗容。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p0DtA8fUJSR4x6jt0xjMAwL/09.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>09.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p0DtA8fUJSR4x6jt0xjMAwL%2F09.jpg.avif&q=75"></div><p align="center"><em>09.jpg</em></p>
 
 越南新闻工作者协会代表团入陵瞻仰胡志明主席遗容。
 
@@ -460,7 +460,7 @@ Olymp School于2014年在捷克成立，主要以捷克语、越南语和英语�
 
 苏林总书记、国家主席12月23日在国会大厦举行的全国数字扫盲模式推广会议上发表指导讲话时指出，数字扫盲不仅要提高民众使用技术的能力，更要通过技术提高民智，培养科学思维、创新能力和自主学习能力，全面提升新时代越南人的综合素质。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfHKeIsoRjmd8RIDbxo4-IrYn-oJDRa8DENpxTrjPgc-6/4.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>国会主席陈青敏在会上致开幕词。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfHKeIsoRjmd8RIDbxo4-IrYn-oJDRa8DENpxTrjPgc-6%2F4.jpg.avif&q=75"></div><p align="center"><em>国会主席陈青敏在会上致开幕词。</em></p>
 
 国会主席陈青敏在开幕致辞中表示，越共中央总书记、国家主席苏林曾于2025年9月13日指示，应将“数字扫盲—数字国会”计划推广至整个政治体系。本次会议旨在总结经验、交流创新模式，推动“数字扫盲”运动在全国有效开展，落实越共中央政治局第57-NQ/TW号决议，提升全民数字素养，确保数字时代不让任何人掉队。
 
@@ -472,7 +472,7 @@ Olymp School于2014年在捷克成立，主要以捷克语、越南语和英语�
 
 苏林总书记、国家主席强调，必须以实际成效衡量数字扫盲运动，重点考察学习者掌握了哪些新能力、这些能力创造了什么价值，包括干部是否提高工作效率和服务质量，劳动者是否提升技能、生产率和收入，企业是否降低成本、增强竞争力。各行业、各机构和地方应从实际工作中确定亟待解决的问题，进而明确学习内容和技术应用方向，防止运动流于形式，沦为在数字平台上考证、拿证。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfJuvUUVBgSJRWUJBkVAEPHsn-oJDRa8DENpxTrjPgc-6/3.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>苏林总书记、国家主席发表讲话。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfJuvUUVBgSJRWUJBkVAEPHsn-oJDRa8DENpxTrjPgc-6%2F3.jpg.avif&q=75"></div><p align="center"><em>苏林总书记、国家主席发表讲话。</em></p>
 
 他建议各级党委和党组织推动数字扫盲运动覆盖各阶层群众。干部、党员特别是各单位主要负责人必须率先学习、以身作则，并对本单位的实施成效负责；人民群众是这项运动最广泛的主体。
 
@@ -494,7 +494,7 @@ Olymp School于2014年在捷克成立，主要以捷克语、越南语和英语�
 
 越共中央总书记、国家主席苏林出席会议并发表指导讲话。越共中央政治局委员、国会党委书记、国会主席陈青敏主持会议。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfKp-MPJQLnqZT3aa-cR8jKdFlOIANR5-YLRcYEGV1TDWYOuvilVtaL48Cs1i9O6unCET_YRz9u_IDVqrE5WNX4aXCtqG2R_9gK-aKMXgpJpOqBIDFbmo1uofRGz6bnKtPw/vnanet-potal-hoi-nghi-toan-quoc-nhan-rong-mo-hinh-binh-dan-hoc-vu-so.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>苏林与出席主会场的越共中央政治局委员、书记处书记共同举行仪式，启动将国会数字扫盲模式推广至整个政治体系的活动 （图片来源：越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfKp-MPJQLnqZT3aa-cR8jKdFlOIANR5-YLRcYEGV1TDWYOuvilVtaL48Cs1i9O6unCET_YRz9u_IDVqrE5WNX4aXCtqG2R_9gK-aKMXgpJpOqBIDFbmo1uofRGz6bnKtPw%2Fvnanet-potal-hoi-nghi-toan-quoc-nhan-rong-mo-hinh-binh-dan-hoc-vu-so.jpg.avif&q=75"></div><p align="center"><em>苏林与出席主会场的越共中央政治局委员、书记处书记共同举行仪式，启动将国会数字扫盲模式推广至整个政治体系的活动 （图片来源：越通社）</em></p>
 
 会议期间，苏林总书记、国家主席与出席主会场的越共中央政治局委员、中央书记处共同举行仪式，启动将国会数字扫盲模式推广至整个政治体系的活动。（完）
 
@@ -508,7 +508,7 @@ Olymp School于2014年在捷克成立，主要以捷克语、越南语和英语�
 
 据越南足协（VFF）消息，根据12月22日在马来西亚吉隆坡亚足联（AFC）总部举行的抽签结果，越南U17女足与日本、澳大利亚和印度尼西亚同分在C组。该组汇集了多支实力强劲的球队，其中包括上届亚军和一支亚洲顶级球队。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2sobXIDLqHZQJrbqGI1It-HkO3i02eaoDnB-9VyY4dbg/01-6660.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2sobXIDLqHZQJrbqGI1It-HkO3i02eaoDnB-9VyY4dbg%2F01-6660.jpg.webp&q=75"></div>
 
 抽签前，越南U17女足与菲律宾和印度同处第三档种子队，在12支参赛球队的种子排名中位列第七。亚足联的分档依据是亚足联根据各队在最近三届赛事中的排名进行积分，并据此确定种子档次。 按照分档规则，越南队将与其余三个种子档次各一支球队分在同一小组。
 
@@ -602,7 +602,7 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 *2026-12-20 11:17｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hBen0cJ3uNkWW_SA8nN6Vo8XG8fCSmVKghKMP9LMzuzQ/2012ninh.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hBen0cJ3uNkWW_SA8nN6Vo8XG8fCSmVKghKMP9LMzuzQ%2F2012ninh.jpg.webp&q=75"></div>
 
 应越南共产党中央委员会邀请，中共中央政治局常委、中国人民政治协商会议全国委员会主席王沪宁率领中国共产党代表团于2026年12月20日至22日对越南进行工作访问。
 
@@ -726,7 +726,7 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 12月21日至22日，由公安部8·19医院副院长阮泰兴率领的工作代表团访问鲁汶大学医院（UZ Leuven）和比利时核能研究中心(SCK-CEN)，旨在推动放射性药物癌症治疗合作。各方一致同意推动签署合作谅解备忘录，现阶段首先聚焦前列腺癌治疗方案。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo1CPK9VQ5lDR0UeQSOjUGUXHkO3i02eaoDnB-9VyY4dbg/01-3721.jpg.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo1CPK9VQ5lDR0UeQSOjUGUXHkO3i02eaoDnB-9VyY4dbg%2F01-3721.jpg.webp&q=75"></div>
 
 据越通社驻布鲁塞尔记者报道，在12月21日的工作会议上，鲁汶大学医院（UZ Leuven）的专家分享了采用靶向放射性药物治疗前列腺癌和神经内分泌肿瘤的研究成果。双方还就组织为期1至2个月的医院短期培训课程的可能性进行了交流。
 
@@ -748,7 +748,7 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 克服战争后遗留问题，特别是失踪军人遗骸搜寻、归集和身份确认工作，继续是越美全面战略伙伴关系的重要基石之一。美国国防部战俘与失踪人员统计署（DPAA）主任凯利·麦基格12月22日在华盛顿接受越通社记者采访时，重申美方承诺在这一极具人道主义意义的领域加大对越支持力度。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo0szFTuKqUqWeNvVRFNEwx8FQ8i6a4rYoa1jyDfqF_l7smYZYcTxLOB3NEjPHMNY0dtt0hmzdAAXrDm0LVrjSR7oacxoE1V44pQS8_Q_a74htIoZ3AeFX_we-UXYx4rcQiKtli4rFfnSKYon3r3kyif8XG8fCSmVKghKMP9LMzuzQ/0121730-vna-potal-dpaa-cam-ket-tang-cuong-ho-tro-viet-nam-tim-kiem-hai-cot-liet-si-stand-cropped-5208.jpg.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo0szFTuKqUqWeNvVRFNEwx8FQ8i6a4rYoa1jyDfqF_l7smYZYcTxLOB3NEjPHMNY0dtt0hmzdAAXrDm0LVrjSR7oacxoE1V44pQS8_Q_a74htIoZ3AeFX_we-UXYx4rcQiKtli4rFfnSKYon3r3kyif8XG8fCSmVKghKMP9LMzuzQ%2F0121730-vna-potal-dpaa-cam-ket-tang-cuong-ho-tro-viet-nam-tim-kiem-hai-cot-liet-si-stand-cropped-5208.jpg.webp&q=75"></div>
 
 历经40多年，搜寻战争失踪军人合作已成为弥合创伤、建立互信和推动越美关系的象征。麦基格表示，上世纪80年代初，尽管面临经济制裁和贸易禁运，越南仍主动提出协助美方搜寻失踪军人，为两国1995年实现外交关系正常化作出了贡献。
 
@@ -796,7 +796,7 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 伊朗拥有世界领先的天然气储量，却陷入能源危机的悖论。当2026年底冬季寒潮使部分地区气温降至零下16摄氏度以下时，这个资源丰富的国家不得不关闭政府办公机构并转向在线教学以节约能源。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUJpk--CGSPqxZHDBKo9ZWjw465-k4tvWiA6SZIV_CsbqqQpNUTXwnc3_YHeYBVO3ek/7424b935de7c5d22046d.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUJpk--CGSPqxZHDBKo9ZWjw465-k4tvWiA6SZIV_CsbqqQpNUTXwnc3_YHeYBVO3ek%2F7424b935de7c5d22046d.jpg.webp&q=75"></div>
 
 伊朗的能源危机已超出冬季常见的供需失衡问题范畴，演变为一场具有系统性影响、后果严重的冲击。伊朗每天短缺约1.3亿立方米天然气。长时间轮流停电打乱了民众日常生活节奏，供暖系统频繁中断使冬日的寒冷更加严酷。值得注意的是，许多生产设施因缺电被迫缩减产能或停产多日。生产线断裂使大批企业面临关闭风险，可能加重本已因通胀和长期制裁而动荡的经济负担。
 
@@ -828,7 +828,7 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 裴黎泰大使建议双方继续加强代表团互访，尤其是高级代表团和专业代表团；有效落实已签署的各项协定和协议；加快若干协定的谈判进程，其中包括重新接受公民返回的协定，力争在2027年签署；加强在预防和打击跨国犯罪、人口贩运、非法移民、网络安全、安全工业、消防与搜救、监狱管理等方面的合作。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfH-1HKtYDLaaMUkN1_WV2BNR4ycxLR5pHgJ0Xlxylhr6/anh-thai.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>各位代表合影留念。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfH-1HKtYDLaaMUkN1_WV2BNR4ycxLR5pHgJ0Xlxylhr6%2Fanh-thai.jpg.avif&q=75"></div><p align="center"><em>各位代表合影留念。</em></p>
 
 裴黎泰大使高度评价匈牙利内政部及职能机构与越南驻匈使馆在保护在匈越南公民工作中的配合，并建议匈牙利内政部继续关心并为越南人社群稳定生活、良好融入当地社会、积极为匈牙利经济社会发展作出贡献创造便利条件。
 
@@ -846,7 +846,7 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 *2026-12-23 11:29｜更新：2026-12-23 13:10｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIgDvD7nLoeACEOflkBXdzwy8XG8fCSmVKghKMP9LMzuzQ/tphcm.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIgDvD7nLoeACEOflkBXdzwy8XG8fCSmVKghKMP9LMzuzQ%2Ftphcm.jpg.webp&q=75"></div>
 
 合并后，胡志明市明确物流业不仅是需要优先投资发展的服务领域，更是重构增长模式、提高生产率、充分发挥新经济空间潜力的重要动力。
 
@@ -904,7 +904,7 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 4月1日举行的会议和研讨会将重点围绕以下议题展开交流：应用科学技术提高水产品捕捞和保鲜效率；水产养殖营养；各方在推动九龙江三角洲水产业可持续发展中的作用；海洋养殖发展解决方案；优质水产种苗资源开发；活鲜水产品对中国出口的现状与解决方案。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfFiMSocXCA-AqDWPYmcluHqL7dwYGglbs1c7JSIpuqs1/hop-bao.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>新闻发布会现场。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfFiMSocXCA-AqDWPYmcluHqL7dwYGglbs1c7JSIpuqs1%2Fhop-bao.jpg.avif&q=75"></div><p align="center"><em>新闻发布会现场。</em></p>
 
 在新闻发布会上，越南第十六届国会代表、前农业与环境部副部长、越南水产协会主席冯德进表示，2026年水产业取得积极成果，预计产量达到973万吨，增长4%以上。
 
@@ -934,7 +934,7 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 农林水产品方面，前11个月出口额达701亿美元，同比增长9.5%。值得注意的是，前11个月蔬果出口额达近92亿美元，同比增长18.4%。预计全年有望达到或超过100亿美元，其中，榴莲继续发挥主力作用。据越南咖啡与可可协会预计，2026年越南咖啡出口量约180万吨，创汇超80亿美元。今年最后一个月水产品出口额有望保持在10亿美元左右，推动全年出口额达到约125亿美元，较2025年增长近11%。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfKp-MPJQLnqZT3aa-cR8jKfH0LGAGcwSt9waOMeLFsqVCcHmH9ETmnLrQXpFn2fXT1CVp-muvTgWgV3CR91AMKe-NnV14d7eNoIMbmB_E31nBdC0HTsJtT9BYZvCj-ztBx5Dt4tNnmqA5wfvVcmOHW4/vnanet-potal-tay-ninh-tao-gia-tri-gia-tang-cao-tu-6-nhom-nganh-cong-nghiep-chu-yeu.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>纺织服装业预计2026年出口额将达480亿美元。（图片来源：越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfKp-MPJQLnqZT3aa-cR8jKfH0LGAGcwSt9waOMeLFsqVCcHmH9ETmnLrQXpFn2fXT1CVp-muvTgWgV3CR91AMKe-NnV14d7eNoIMbmB_E31nBdC0HTsJtT9BYZvCj-ztBx5Dt4tNnmqA5wfvVcmOHW4%2Fvnanet-potal-tay-ninh-tao-gia-tri-gia-tang-cao-tu-6-nhom-nganh-cong-nghiep-chu-yeu.jpg.avif&q=75"></div><p align="center"><em>纺织服装业预计2026年出口额将达480亿美元。（图片来源：越通社）</em></p>
 
 纺织服装业预计2026年出口额将达480亿美元，同比增长3.9%。在美国市场，越南继续保持最大服装供应国地位，市场份额达22.6%；在欧盟市场，越南从第六位跃升至第四位。
 
@@ -954,7 +954,7 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 40年来，在国家革新和发展进程中，河内市始终发挥模范带头作用，率先落实各项任务，取得了多项重要成就，将建设文明、现代、人民幸福的首都这一目标逐步转化为现实。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTpWfdX7STDzCJesKyIucQZQJ_qCQ0WvAxDacU64z4HPug/111.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTpWfdX7STDzCJesKyIucQZQJ_qCQ0WvAxDacU64z4HPug%2F111.jpg.webp&q=75"></div>
 
 这些也为河内稳步迈入新的发展时代奠定了重要基础。
 
@@ -1044,7 +1044,7 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 *2026-11-03 11:25｜更新：2026-11-04 04:15｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hMa_715hn0mPdmuIOvsiwo8XG8fCSmVKghKMP9LMzuzQ/311tauca.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hMa_715hn0mPdmuIOvsiwo8XG8fCSmVKghKMP9LMzuzQ%2F311tauca.jpg.webp&q=75"></div>
 
 目前，海防市已完成VNFishbase和VNeID系统中的全部渔船数据标准化和清理工作，同时确保所有长度15米以上的渔船接入渔船航行监控系统（VMS）。该市继续加强渔船管理和捕捞活动监管，加大宣传力度，提高渔民对防范非法、不报告和不受管制（IUU）捕捞的认识和责任意识。
 
@@ -1070,7 +1070,7 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 *2026-10-28 10:14｜更新：2026-10-28 11:34｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjsR9efl2MFeGGLYO51dgM6ONMa_S53GcISCznvV1NQmg/quang-ngai-iuu.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjsR9efl2MFeGGLYO51dgM6ONMa_S53GcISCznvV1NQmg%2Fquang-ngai-iuu.jpg.webp&q=75"></div>
 
 10月27日上午，广义省人民委员会召开会议，听取关于打击非法、不报告和不受管制（IUU）捕捞行动计划实施情况的报告。广义省人民委员会副主席杜心显要求各厅局、部门和地方在11月10日前完成水产品来源追溯软件（eCDT）的安装工作，同时对存在较高违规风险的渔船实施全天候监管。
 
@@ -1094,7 +1094,7 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 *2026-05-08 09:22｜更新：2026-05-08 10:35｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHSvO_L60TO1pjZOhXSDT3GMS_j-2Xks6SYirqQK0nSxfLWAYeOzhVx1UAYSnuaCFy1glJu3Cz4vGCg1oKOvzdEac0y2GzEfWRcERKZBcDGfVJsTfiotbdk4RdMbL4ymIb2bw0RC25o3IbdCzjsWHna/vnanet-khanh-hoa-phat-trien-kinh-te-tu-nhan-dong-luc-moi-cua-kinh-te-dia-phuong-8166967jpg.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAHSvO_L60TO1pjZOhXSDT3GMS_j-2Xks6SYirqQK0nSxfLWAYeOzhVx1UAYSnuaCFy1glJu3Cz4vGCg1oKOvzdEac0y2GzEfWRcERKZBcDGfVJsTfiotbdk4RdMbL4ymIb2bw0RC25o3IbdCzjsWHna%2Fvnanet-khanh-hoa-phat-trien-kinh-te-tu-nhan-dong-luc-moi-cua-kinh-te-dia-phuong-8166967jpg.jpg.webp&q=75"></div>
 
 据越通社报道，实施一年多来，越共中央政治局关于发展私营经济的第68号决议已在政策以及企业界的认知和行动方面产生了显著变化。在政府推动体制改革、削减行政手续和合规成本的背景下，这些影响正逐步显现，开辟了新的增长空间。
 
@@ -1126,7 +1126,7 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 *2026-06-04 18:55｜更新：2026-06-04 19:19｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjU2S_t6OMOdMqnlofMmLvmZRkWG6mec37sRJ5zoWVM14cBW8wBE-_UIMHQNksFfZlMTcYhkWofmdHgLzN9TZtTl5ULFA0ElJwEL1KX0VZ6-Qu1ZChLCByNXtlotzlvZgyV950VHVGk03SzfQsixzcIWap_TVbv-66LFiFj0N90BCf6gkNFrwMQ2nFOuM-Bz7o/viet-nam-len-tieng-ve-hoat-dong-cua-tau-de-ruyter-tai-khu-vuc-quan-dao-hoang-sa-20260604162750-17805675523391846284714.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjU2S_t6OMOdMqnlofMmLvmZRkWG6mec37sRJ5zoWVM14cBW8wBE-_UIMHQNksFfZlMTcYhkWofmdHgLzN9TZtTl5ULFA0ElJwEL1KX0VZ6-Qu1ZChLCByNXtlotzlvZgyV950VHVGk03SzfQsixzcIWap_TVbv-66LFiFj0N90BCf6gkNFrwMQ2nFOuM-Bz7o%2Fviet-nam-len-tieng-ve-hoat-dong-cua-tau-de-ruyter-tai-khu-vuc-quan-dao-hoang-sa-20260604162750-17805675523391846284714.jpg.webp&q=75"></div>
 
 6月4日下午，越南外交部发言人范秋姮在外交部例行记者会上回答记者关于中国与荷兰近期就荷兰海军护卫舰德- 鲁伊特（De Ruyter）号在越南黄沙群岛附近海域活动发表的声明提出的提问时表示：
 
@@ -1150,7 +1150,7 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 *2026-05-06 10:26｜更新：2026-05-06 10:42｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhHLx67_oaYaJHxTg5e1zB2HkO3i02eaoDnB-9VyY4dbg/laichau.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIhHLx67_oaYaJHxTg5e1zB2HkO3i02eaoDnB-9VyY4dbg%2Flaichau.jpg.webp&q=75"></div>
 
 莱州省委日前召开专题会议，就新发展阶段若干重要内容提出意见。
 
@@ -1174,7 +1174,7 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 12月22日下午，越共中央总书记、国家主席苏林在河内会见越南天主教会代表。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/4yZlAlrMy2Gm6Qo2izIyx31hDci16TexqttdXuCfSXkFeecdR-7f9ozPls6mHZSrJ_qCQ0WvAxDacU64z4HPug/dsc-7946.jpg.avif"></div><p align="center"><em>越南政府总理黎明兴和各位代表出席会议。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2F4yZlAlrMy2Gm6Qo2izIyx31hDci16TexqttdXuCfSXkFeecdR-7f9ozPls6mHZSrJ_qCQ0WvAxDacU64z4HPug%2Fdsc-7946.jpg.avif&q=75"></div><p align="center"><em>越南政府总理黎明兴和各位代表出席会议。</em></p>
 
 越南政府总理黎明兴出席监察部门2026年工作总结暨2027年任务部署会议【组图】
 
@@ -1224,7 +1224,7 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 据越南工贸部消息，2026年最后一个月，越南货物进出口活动继续保持良好势头。2026年11月，进出口总额超过650亿美元，同比增长66.1%。值得注意的是，国内经济部门和外商直接投资（FDI）部门均实现增长。其中，11月FDI经济部门出口额达556亿美元，同比增长79%；国内经济部门出口额近100亿美元，同比增长17.5%。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfKZ0a-dKAmvL7YefvkUW5x0m0jRpp8rkiDF26zAhZ-7O/1080.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfKZ0a-dKAmvL7YefvkUW5x0m0jRpp8rkiDF26zAhZ-7O%2F1080.jpg.avif&q=75"></div>
 
 今年前11个月，越南出口总额达5647亿美元，同比增长31%。同期，进出口总额达11372亿美元，同比增长35.2%；其中，进口额为5725亿美元，同比增长39.5%。
 
@@ -1246,7 +1246,7 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 以“加强互联互通，建设包容且具有韧性的经济体”为主题的2027年亚太经合组织（APEC）领导人会议周将于富国岛举行。这一盛会有望提升富国旅游目的地地位，为当地旅游业和房地产市场发展带来新机遇。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtanFkMSfHI6Q8e3cGSwXsU_X_eTabJ8YMJqpI5oIXinTN/1080.jpg.avif?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtanFkMSfHI6Q8e3cGSwXsU_X_eTabJ8YMJqpI5oIXinTN%2F1080.jpg.avif&q=75"></div>
 
 2017年APEC会议在岘港举行期间，当年前9个月，岘港接待游客515万人次，同比增长22.7%；外国直接投资增长近两倍，沿海地区房地产价格普遍上涨20%至30%。
 
@@ -1268,7 +1268,7 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 12月13日下午，为期4天的2026年越南国际防务展在河内嘉林机场圆满落幕。本届展会于12月10日开幕，期间举办了多项精彩活动，吸引了广大民众和国际友人的关注。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtaqYklbJRDxYAF0nL7syVXYyuDOrl8fNu2fIn6Htcv1b2/1080.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtaqYklbJRDxYAF0nL7syVXYyuDOrl8fNu2fIn6Htcv1b2%2F1080.jpg.avif&q=75"></div>
 
 本届展览面积近12.4万平方米，汇聚了众多国内外集团、企业和国防工业单位，展出大量现代化武器装备和军事技术，规模较2024年增长近24%，为历届三届之最。由越南自主研发、设计和制造的多款产品在展会上亮相，成为本届展会的一大亮点，充分展现了越南国防工业的发展进展。
 
@@ -1286,7 +1286,7 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 越南外交部近日公布了2027年亚太经济合作组织（APEC）越南年视觉识别系统的标志。该标志与“携手共创自强、创新与共同繁荣的新纪元”这一主题紧密相连。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfNpywDwgWawzRoTbrE6xNYWzcsa4UMARXzxL-kWDc4u-/1080.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfNpywDwgWawzRoTbrE6xNYWzcsa4UMARXzxL-kWDc4u-%2F1080.jpg.avif&q=75"></div>
 
 据越南外交部介绍，2027年越南APEC标志以越南莲花形象为灵感，将民族文化特色、APEC合作精神与地区发展愿景和谐融为一体。为传达APEC年主题，该标志围绕三个核心层次构思，并通过色彩和字体设计加以呈现。
 
@@ -1308,7 +1308,7 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtaoUNIPx5TnSG1C5-m9ok4_-MHfEMfeTWunV1t9K85N-e/1080.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtaoUNIPx5TnSG1C5-m9ok4_-MHfEMfeTWunV1t9K85N-e%2F1080.jpg.avif&q=75"></div>
 
 据联合国工业发展组织在11月4日至6日于奥地利维也纳举行的2026年全球质量论坛上公布的《2026年可持续发展质量基础设施指数》，越南得分为52.8分，在接受评估的170个国家和地区中排名第47位。与2024年相比，越南得分提高1.6分，从51.2分升至52.8分，但排名从第42位降至第47位，部分原因是接受评估的国家和地区数量从155个增加至170个。
 
@@ -1328,7 +1328,7 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 北宁市谅江坊党委书记、人民议会主席阮清松代表也表达了类似关切。他反映说，不少项目于2021年至2022年间开工建设，但在实施过程中遇到诸多困难，导致项目工期延长。目前，建筑材料价格大幅上涨，与合同签订时相比存在较大差距。而已签订的合同大多为总价合同或固定单价合同，在投入成本发生变化的情况下，缺乏调整价格的依据，进而影响了各地公共投资资金的拨付进度。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtap4WNP-eIClR3fYR1t3hZ8uQPP-KwMv18IOrthEoeJDGoxA2qaHONa8mqqY9En4zhIWKrefa0Y8GW1jDo8Ol1oF9VpKtlF5i071DiYGZfpPNylIBNCLCyy8SdY0o95MfUNzPvOPkTZ2qX3zYIS_2Kxk/1796881352830-9201840430120896965-g748831405963029266-3c839bca5aafd29677f4e77bdb6ca972.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>北宁市第一届人民议会（2026—2031年任期）第三次会议质询会现场。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtap4WNP-eIClR3fYR1t3hZ8uQPP-KwMv18IOrthEoeJDGoxA2qaHONa8mqqY9En4zhIWKrefa0Y8GW1jDo8Ol1oF9VpKtlF5i071DiYGZfpPNylIBNCLCyy8SdY0o95MfUNzPvOPkTZ2qX3zYIS_2Kxk%2F1796881352830-9201840430120896965-g748831405963029266-3c839bca5aafd29677f4e77bdb6ca972.jpg.avif&q=75"></div><p align="center"><em>北宁市第一届人民议会（2026—2031年任期）第三次会议质询会现场。</em></p>
 
 代表们建议，市政府采取措施，解决建筑材料价格上涨带来的困难，避免影响工程建设进度和公共投资资金拨付，特别是针对已移交乡级政府实施、采用总价合同或固定单价合同的项目。同时，重新评估建筑材料价格调查和发布机制，尤其是填土价格的调查和公布方式，使公布价格更加符合矿山实际储量和供应能力。
 
@@ -1338,7 +1338,7 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 对于各地和企业在建筑材料供应方面遇到的困难，北宁市建设局局长阮越雄表示，目前该市多个重点项目同步推进，导致建筑材料需求大幅增加，而北宁本地缺乏砂、石、砾石等矿产资源，所需建筑材料主要依靠外地供应。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtap4WNP-eIClR3fYR1t3hZ8usqtc0NTU8G65LzYkworj9oxA2qaHONa8mqqY9En4zhIWKrefa0Y8GW1jDo8Ol1oE34ixH99dfb3-yVNV-Pvhyy3tjTIlSUe-FOMFRp61abbp9ZNHSr3cQpUEXcA3Eh6Y/1796881357206-9201840430120896965-g748831405963029266-ba78f2692f8b307e3d1310097712e7bb.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>北宁市建设局局长阮越雄回答质询。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtap4WNP-eIClR3fYR1t3hZ8usqtc0NTU8G65LzYkworj9oxA2qaHONa8mqqY9En4zhIWKrefa0Y8GW1jDo8Ol1oE34ixH99dfb3-yVNV-Pvhyy3tjTIlSUe-FOMFRp61abbp9ZNHSr3cQpUEXcA3Eh6Y%2F1796881357206-9201840430120896965-g748831405963029266-ba78f2692f8b307e3d1310097712e7bb.jpg.avif&q=75"></div><p align="center"><em>北宁市建设局局长阮越雄回答质询。</em></p>
 
 另一方面，建筑材料价格还受到市场波动的影响，尤其是油价波动推高了运输成本。此外，部分项目业主在确定材料价格和编制工程预算时，采用的方法与实际情况存在一定差距。由于原材料价格波动和供应短缺，建筑材料价格持续出现异常涨跌，导致价格调查数据在采集后不久便可能失去时效性。
 
@@ -1346,7 +1346,7 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 北宁市建设局局长阮越雄强调：“必须区分国家管理部门公布建筑材料价格信息、各工程项目确定材料适用价格以及调整建设合同价格这三个不同环节。国家管理部门公布的建筑材料价格信息并不直接决定工程合同价格，也不能代替合同双方的约定，更不意味着承包商可以据此自动要求调整合同价格。是否调整合同价格应由项目业主与合同当事人依据法律规定和已签订的合同约定进行审查并作出决定。”
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtap4WNP-eIClR3fYR1t3hZ8tlJa7Sfe9webL3zKaeJq_BoxA2qaHONa8mqqY9En4zhIWKrefa0Y8GW1jDo8Ol1oG38A8bpWehcYmTjX1RHnfkj64jFenz-Fa2mwI-6a5lDzPjuZhJlVbNSIsrTmJLh5A/1796881349827-9201840430120896965-g748831405963029266-583880f953a1671824fed889329f6768.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>北宁市人民议会副主席林氏香成在质询会上作总结讲话。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtap4WNP-eIClR3fYR1t3hZ8tlJa7Sfe9webL3zKaeJq_BoxA2qaHONa8mqqY9En4zhIWKrefa0Y8GW1jDo8Ol1oG38A8bpWehcYmTjX1RHnfkj64jFenz-Fa2mwI-6a5lDzPjuZhJlVbNSIsrTmJLh5A%2F1796881349827-9201840430120896965-g748831405963029266-583880f953a1671824fed889329f6768.jpg.avif&q=75"></div><p align="center"><em>北宁市人民议会副主席林氏香成在质询会上作总结讲话。</em></p>
 
 目前，建设局已建立“建筑材料价格数据库管理系统”网站，企业、项目业主、项目管理委员会、施工承包商、咨询单位及有关机构均可通过该网站提供建筑材料价格信息。该系统旨在建立公开透明的建筑材料价格信息数据库，方便各方查询和参考，为建设投资成本管理提供依据。
 
@@ -1366,7 +1366,7 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 活动中，海军军种参谋部工作组为当地100名群众义诊、提供健康咨询并免费发药；向优抚家庭和有功人员赠送慰问品；向困难学生发放15份慰问品；向雅南第一小学赠送礼物，并向该校一至三年级的380名学生发放冬衣。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_fBwlgesYqmnYWPAQU2EJNM/2-9042.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>2-9042.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_fBwlgesYqmnYWPAQU2EJNM%2F2-9042.jpg.avif&q=75"></div><p align="center"><em>2-9042.jpg</em></p>
 
 工作组为雅南乡群众义诊、提供健康咨询并免费发药。（安珍 摄）
 
@@ -1426,7 +1426,7 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 在全球经济依然充满波动的背景下，越南正崛起为经济增长与吸引投资的亮点，并积极筹备履行2027年亚太经合组织（APEC）会议东道主职责。
 
-<div align="center"><img src="https://i0.wp.com/cdn.nhandan.vn/assets/web/styles/img/share_fb.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.nhandan.vn%2Fassets%2Fweb%2Fstyles%2Fimg%2Fshare_fb.jpg&q=75"></div>
 
 南非全球对话研究所（IGD）高级研究员阿什拉夫·帕特尔（Ashraf Patel）在接受越通社驻南非记者采访时高度评价越南在2026年取得的令人瞩目的经济社会发展成就，以及越南在筹备主办2027年APEC会议中所展现的作用与地位。
 

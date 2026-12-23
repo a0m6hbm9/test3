@@ -1,3 +1,49 @@
+### 成功捍卫埔奕议席 俞小珊访选区谢票
+
+*2026-12-23 12:51｜Mui Chin Tay*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-60.jpg&q=75"></div>
+
+（美里23日讯）美里埔奕区候任议员俞小珊在成功捍卫该议席后，陆续重返第13届砂选举竞选期间曾走访的地点，亲自向居民及选民谢票。
+
+他称，此举是为了感谢当地民众支持，让他在本月12日砂选举中成功蝉联。
+
+“我再次来到这里，向大家表达谢意。我从昨天开始展开谢票活动，由于投票结束后，我有事先安排好的行程，需要外出，直到星期一才回来。我会重返竞选期间曾走访的所有地点，向所有支持者及选民致谢。”
+
+俞小珊是今日在美里埔奕区走访当地居民后，接受媒体访问时，这么表示。
+
+在第13届砂选举中，代表砂盟上阵的俞小珊获得1万1344票，在与行动党候选人温凯富及砂肯雅兰全民党候选人陈祥业的三角战中，以5420张多数票胜出，成功守土。
+
+埔奕区共有4万5072名合格选民，投票率为41.68%。
+
+
+---
+### 苏海里被令停职 伤警案明年过堂
+
+*2026-12-23 12:47｜Mui Chin Tay*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261223-KL-TVS-SHUHAILY-AKPS.jpg&q=75"></div>
+
+（雪邦23日讯）涉嫌在吉隆坡国际机场第一航厦动粗，导致两名警员受伤的大马边境管制与保护机构前总监拿督斯里苏海里，遭全国警察总长办公室下令停职，停职令从本月7日起生效。
+
+苏海里的代表律师拿督罗沙阿兹敏今日在雪邦推事庭，就其当事人蓄意伤人案过堂时，向推事凯拉杜透露上述消息。
+
+罗沙指出，54岁苏海里早前接获全国警察总长丹斯里莫哈末卡立于11月29日发出的调职令。
+
+根据该信函，苏海里在边境管制及保护机构的借调任期正式结束，并从11月24日起调返武吉安曼警察总部，出任警察总长秘书处（策略规划及国际关系）职务，同时保留其警察总监（CP）警阶。
+
+“随后，我的当事人接获指示，于2026年12月7日返回武吉阿曼警察总部报到，在全国警察总长秘书处任职。惟随即接获根据《1967年警察法令》第78条文发出的停职令，信中也附带多项额外指示，包括苏海里必须每星期报到两次。”
+
+另一方面，推事凯拉杜择定此案于明年1月21日再次过堂，届时也将就苏海里申请获取相关文件的动议作出裁决。
+
+苏海里于今年10月21日，面对两项蓄意致伤警员的控状，惟他否认有罪。
+
+根据控状，他涉嫌于今年9月28日下午1时27分至1时35分之间，在吉隆坡国际机场第一航站楼5楼J柜台，蓄意致伤两名分别40岁及25岁警员。
+
+两项控状皆援引刑事法典第323条文（蓄意伤人）提控，一旦罪成，可被判监禁最长1年，或罚款最高2000令吉，或两者兼施。
+
+
+---
 ### 罗冰花园增建涵管 分流雨水缓解水患
 
 *2026-12-23 10:28｜Jeeridyne*
@@ -66,6 +112,122 @@
 
 
 ---
+### Diplomasi MADANI Angkat martabat sukan, perkukuh hubungan serantau - PM
+
+*2026-12-22 14:17｜Bernama*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F07%2FPIXX-20260703-AFP-WORLDCUP-SPAIN-AUSTRIA-01.jpg&q=75"></div>
+
+KUALA LUMPUR, 22 Dis: Malaysia memanfaatkan kekuatan diplomasi MADANI bukan sahaja di pentas persidangan antarabangsa dan meja rundingan malah turut memperluas kerjasama dalam usaha mengangkat martabat sukan.
+
+Perdana Menteri Datuk Seri Anwar Ibrahim berkata usaha itu termasuk menjalin kerjasama dengan Persekutuan Bolasepak Antarabangsa (FIFA) yang membawa kepada penganjuran julung kali Piala ASEAN FIFA tahun ini tatkala Malaysia mempengerusikan ASEAN tahun lepas.
+
+Beliau berkata kerajaan juga telah mengusahakan supaya rakyat Malaysia dapat menikmati siaran Piala Dunia FIFA 2026 secara percuma.
+
+“Bola sepak ini sukan rakyat. Dalam gegak gempita sorakan di stadium mahupun di kedai mamak, kita dapat melihat betapa hebatnya kuasa sukan dalam merapatkan hubungan merentas batas kaum, agama dan sempadan negara.
+
+“Insya-Allah, kita akan terus menyemarakkan semangat perpaduan dari gelanggang sukan ke kehidupan seharian agar semangat ini menjadi kekuatan kita untuk menenggelamkan hasutan kebencian dan perkauman yang cuba memecah-belahkan rakyat,” katanya menerusi hantaran di Facebook.
+
+Turut dikongsikan video berdurasi dua minit 13 saat yang memaparkan pertemuan Perdana Menteri dengan Presiden FIFA Gianni Infantino bagi membincangkan usaha memperkukuh ekosistem bola sepak Malaysia dan ASEAN di sela-sela Sidang Kemuncak ASEAN ke-47 di Kuala Lumpur tahun lepas.
+
+Video itu turut memaparkan majlis pemeteraian Memorandum Persefahaman (MoU) pembangunan bola sepak ASEAN-FIFA oleh Gianni dan Setiausaha Agung ASEAN Dr Kao Kim Hourn, dengan disaksikan Anwar selaku Pengerusi ASEAN 2025.
+
+Majlis itu turut menyaksikan pengumuman kejohanan baharu Piala ASEAN FIFA yang disertai kesemua 11 negara anggota ASEAN.
+
+Tahun depan, Malaysia kembali menggalas tanggungjawab selaku tuan rumah Sukan SEA ke-34 dan Sukan Para ASEAN ke-14 sekali gus menandakan edisi ketujuh negara menganjurkan temasya sukan serantau berkenaan. -TVS
+
+
+---
+### Suami isteri maut motosikal rempuh belakang lori di BKE
+
+*2026-12-22 14:47｜Bernama*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F08%2Flogo_polis_1633594109-e1684308094497-2-1.jpg&q=75"></div>
+
+BUKIT MERTAJAM, 22 Dis: Sepasang suami isteri yang dalam perjalanan ke tempat kerja maut selepas motosikal yang dinaiki mereka merempuh bahagian belakang sebuah lori di Kilometer 6.9 Lebuhraya Butterworth-Kulim (BKE) menghala ke Seberang Jaya, hari ini.
+
+Ketua Polis Daerah Seberang Perai Tengah ACP Nik Aminuddin Raja Abdullah berkata kemalangan yang berlaku kira-kira 7.51 pagi itu membabitkan seorang lelaki dan isterinya yang masing-masing berusia 35 tahun.
+
+“Siasatan awal mendapati motosikal itu dalam perjalanan dari Kubang Semang menuju ke Seberang Jaya sebelum melanggar bahagian belakang sebuah lori yang sedang bergerak di hadapannya.
+
+“Hasil siasatan juga mendapati motosikal tersebut tidak menggunakan laluan motosikal yang disediakan di lebuh raya tersebut,” katanya dalam kenyataan malam ini.
+
+Beliau berkata kedua-dua mangsa mengalami kecederaan parah dan disahkan meninggal dunia di tempat kejadian, manakala pemandu lori berusia 56 tahun tidak mengalami sebarang kecederaan.
+
+Kes disiasat mengikut Seksyen 41(1) Akta Pengangkutan Jalan 1987.
+
+Nik Aminuddin turut menasihatkan pengguna jalan raya supaya sentiasa mematuhi peraturan lalu lintas, menggunakan laluan yang ditetapkan serta mengutamakan keselamatan diri dan pengguna jalan raya lain bagi mengelakkan kejadian yang tidak diingini. -TVS
+
+
+---
+### 17 maut, 30 cedera dalam serangan Arab Saudi di Sanaa - Kumpulan Houthi
+
+*2026-12-22 14:44｜Bernama*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F11%2FNOOOOO-WATERMARK-2026-11-21T162926.959.jpg&q=75"></div>
+
+SANAA, 22 Dis: Kumpulan Houthi di Yaman pada Selasa memaklumkan bahawa 17 orang termasuk kanak-kanak terkorban dalam serangan Arab Saudi terhadap sebuah kem yang menempatkan keluarga daripada komuniti terpinggir di ibu negara Sanaa, lapor Agensi Berita Jerman (dpa).
+
+Kementerian Kesihatan yang bersekutu dengan kumpulan Houthi melaporkan bahawa 30 lagi cedera.
+
+Komuniti terpinggir di Yaman kebanyakannya hidup dalam keadaan daif serta berdepan diskriminasi sosial dan peminggiran ekonomi.
+
+Media yang bersekutu dengan kumpulan Houthi menyiarkan rakaman yang menunjukkan jasad mangsa dan tahap kerosakan di kem berkenaan, sambil menyalahkan pakatan tentera diketuai Arab Saudi.
+
+Pakatan itu tidak mengulas mengenai serangan berkenaan.
+
+Insiden itu berlaku ketika serangan antara kumpulan Houthi dengan pakatan tentera diketuai Arab Saudi semakin meningkat.
+
+Sejak beberapa bulan lepas, kumpulan Houthi mempergiat serangan terhadap Arab Saudi dengan menyasarkan kemudahan tenaga di negara itu, selain menuduh pakatan berkenaan menyerang kemudahan awam di kawasan yang dikuasai Houthi di Yaman.
+
+Kumpulan Houthi menguasai sebahagian besar kawasan di Yaman sejak 2014. Arab Saudi berjuang bersama kerajaan Yaman yang diiktiraf masyarakat antarabangsa dan kumpulan militia bersekutu untuk mematahkan kemaraan kumpulan Houthi.
+
+Pakatan tentera diketuai Arab Saudi pada Selasa memaklumkan bahawa pihaknya memintas sebuah dron Houthi yang menyasarkan kawasan di barat Arab Saudi. -TVS
+
+
+---
+### 中国促大马增加榴梿产量 鲜果进口首九月增330%
+
+*2026-12-23 04:25｜更新：2026-12-23 04:27｜Mui Chin Tay*
+
+（吉隆坡23日讯）中国鼓励马来西亚提高榴梿产量及扩大出口，以满足中国消费者日益增长的需求。今年首9个月，中国从马来西亚进口的鲜果榴梿增长330%。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F02%2Frian.jpg&q=75"></div>
+
+（吉隆坡23日讯）中国鼓励大马提高榴梿产量及扩大出口，以满足中国消费者日益增长的需求。今年首9个月，中国从大马进口的鲜果榴梿增长330%。
+
+中国驻马大使姚文指出，尽管大马榴梿在中国市场的需求持续增加，但目前供应量仍不足以满足市场需求。
+
+姚文周二晚在其到任招待会上致词时表示，中国为全球各国，尤其是大马，提供了广阔的市场空间。
+
+另一方面，姚文希望，大马东海岸铁路计划（ECRL）未来能够与通往中国的铁路网络实现无缝衔接，让大马产品更便捷地运送至中国市场。
+
+他说，作为马中两国合作的重要项目，东铁计划在建设期间已创造超过2万个就业机会，并培训逾5000名铁路专业人才，同时带动数千家本地企业发展。
+
+他指出，东铁计划将改变大马的交通格局，进一步巩固我国作为区域互联互通枢纽的地位，并推动更广泛的区域经济一体化。
+
+
+---
+### Pesara guru rugi RM619,040 diperdaya pelaburan saham tidak wujud
+
+*2026-12-23 00:46｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2025%2F06%2FWATERMARK-TVS-DO-NOT-DELETE-28-1.png&q=75"></div>
+
+KUCHING, 23 Dis: Seorang pesara guru wanita berusia 62 tahun mengalami kerugian RM619,040 selepas terpedaya dengan tawaran pelaburan saham tidak wujud yang dipromosikan menerusi aplikasi dalam talian.
+
+Ketua Polis Daerah Kuching, ACP Alexson Naga Chabu berkata, mangsa menerima mesej WhatsApp daripada nombor tidak dikenali yang menawarkan pelaburan perniagaan Jinsha International menerusi aplikasi SANDS kira-kira jam 9.05 malam pada 18 September 2026.
+
+“Mangsa kemudian berurusan dengan individu terbabit sebelum mempercayai tawaran pelaburan berkenaan dan bersetuju membuat beberapa pemindahan wang.
+
+“Bermula 27 November hingga 19 Disember 2026, mangsa melakukan 14 transaksi pemindahan wang ke enam akaun bank berbeza dengan jumlah keseluruhan RM619,040,” katanya dalam kenyataan hari ini.
+
+Beliau berkata, mangsa hanya menyedari dirinya ditipu selepas gagal mengeluarkan wang pelaburan berserta keuntungan yang dijanjikan, malah masih diminta membuat bayaran tambahan bagi tujuan berkenaan.
+
+“Kes berkenaan disiasat mengikut Seksyen 420 Kanun Keseksaan kerana menipu.-TVS
+
+
+---
 ### 卡立诺丁证实获邀任副揆 惟促安华先与扎希商讨
 
 *2026-12-23 09:02｜Siaw Yan*
@@ -113,134 +275,6 @@
 安华指出，国家元首苏丹依布拉欣陛下谕令，须等待有关人士正式提交辞职信，因为其中部分人士已向陛下表明，愿意继续留在团结政府服务。
 
 巫统主席拿督斯里阿末扎希于周一宣布，巫统及国阵因对安华失去信心，决定撤回对团结政府的支持。
-
-
----
-### Polis Johor gerakkan 2,269 anggota sempena Krismas, Tahun Baharu
-
-*2026-12-22 12:27｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-22-at-20.02.04.jpeg&q=75"></div>
-
-JOHOR BAHRU, 22 Dis: Seramai 2,269 pegawai dan anggota Polis Diraja Malaysia (PDRM) Kontinjen Johor digerakkan menerusi operasi khas selama 10 hari bermula esok hingga 1 Januari 2027 bagi memastikan keselamatan dan ketenteraman awam sepanjang sambutan Krismas serta Ambang Tahun Baharu.
-
-Ketua Polis Johor, Datuk Ab Rahaman Arsad berkata, operasi itu membabitkan 307 pegawai kanan polis dan 1,962 pegawai rendah polis daripada semua jabatan serta daerah di negeri ini.
-
-Menurutnya, pemantauan dan rondaan berterusan akan dilaksanakan dengan memberi tumpuan kepada kawasan tumpuan orang ramai sepanjang musim perayaan dan cuti akhir tahun.
-
-“Antara lokasi keutamaan termasuk pusat beli-belah, kawasan perniagaan, pusat hiburan, kawasan rekreasi, lokasi pelancongan, premis penginapan, lebuh raya utama serta pintu masuk antarabangsa khususnya Tambak Johor dan Linkedua (Tuas),” katanya dalam kenyataan hari ini.
-
-Beliau berkata, penguatkuasaan lalu lintas turut dipertingkat bagi mengawal aliran trafik, mengelakkan kesesakan serius dan mengurangkan risiko kemalangan jalan raya.
-
-Katanya, tindakan tegas tanpa kompromi akan dikenakan terhadap pengguna jalan raya yang melakukan kesalahan berbahaya, termasuk memandu di bawah pengaruh alkohol.
-
-Menurut Ab Rahaman, penugasan itu turut mengambil kira peningkatan pergerakan orang ramai serta kemasukan pelancong dari Singapura sempena cuti akhir tahun dan kempen Tahun Melawat Johor.
-
-Dalam pada itu, beliau menasihatkan orang ramai yang merancang pulang bercuti supaya mengambil langkah keselamatan sebelum meninggalkan kediaman masing-masing.
-
-“Pastikan semua pintu dan tingkap dikunci dengan sempurna, memutuskan bekalan elektrik bagi peralatan yang tidak diperlukan serta menyimpan barangan berharga di tempat selamat.
-
-“Orang ramai juga digalakkan memanfaatkan aplikasi Volunteer Smartphone Patrol (VSP) atau mengisi borang secara manual di balai polis berhampiran bagi merekodkan maklumat ketiadaan mereka di rumah,” katanya. – TVS
-
-
----
-### Gas metana dikesan di tapak penggerudian di Sebuyau
-
-*2026-12-22 13:08｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-22T195212.800.jpg&q=75"></div>
-
-SEBUYAU, 22 Dis: Pasukan Hazmat Jabatan Bomba dan Penyelamat Malaysia (JBPM) mengesahkan kehadiran gas mudah terbakar, berkemungkinan besar gas metana, di sebuah tapak kerja penggerudian bagi siasatan geoteknikal (Geotechnical Site Investigation – GIS) di Sebuyau, hari ini.
-
-Pengesanan itu dilakukan menerusi operasi penilaian risiko kejadian pelepasan gas asli yang dijalankan Pasukan Hazmat Zon Kuching dengan bantuan anggota Balai Bomba dan Penyelamat (BBP) Simunjan.
-
-Pemantauan di lokasi dijalankan menggunakan peralatan khas termasuk GfG Multi-Gas Detector, Serstech Raman Spectrometer dan kertas pH bagi mengenal pasti kandungan gas serta tahap risiko keselamatan di kawasan berkenaan.
-
-Menurut Pusat Gerakan Operasi (PGO) Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak, dalam pemantauan pertama pada jam 12.20 tengah hari, alat pengesan gas GfG merekodkan bacaan Lower Explosive Limit (LEL) sebanyak 48 peratus, manakala bacaan oksigen berada pada paras 20.9 peratus. Tiada kehadiran hidrogen sulfida (H2S) dan karbon monoksida (CO) dikesan.
-
-“Bagaimanapun, pemantauan kedua pada jam 1.30 tengah hari menunjukkan bacaan LEL melebihi julat pengukuran alat pengesan berkenaan, manakala bacaan oksigen kekal pada 20.9 peratus dan tiada bacaan dikesan bagi H2S serta CO.
-
-“Pemeriksaan menggunakan dron yang dilengkapi kamera termal pula menunjukkan keadaan normal dalam kedua-dua pemantauan, sementara ujian menggunakan kertas pH tidak menunjukkan sebarang bacaan,” kata kenyataan itu.
-
-Analisis sampel menggunakan Serstech Raman Spectrometer turut menunjukkan beberapa padanan bahan kimia, termasuk 6-(3-Thienyl)pyridine-2-carboxaldehyde pada sampel mendapan putih di sekitar kawasan penggerudian.
-
-Sementara itu, sampel dari lubang penggerudian menunjukkan padanan 46 peratus kepada Carbon Tetrachloride dalam pemantauan kedua.
-
-Berdasarkan keseluruhan hasil pemantauan, Pasukan Hazmat membuat kesimpulan bahawa terdapat kebarangkalian tinggi kehadiran gas metana (CH4), iaitu gas tidak berwarna dan tidak berbau yang mempunyai sifat mudah terbakar.
-
-Sehubungan itu, pasukan berkenaan mengesyorkan supaya semua kerja penggerudian dihentikan serta kawasan lubang penggerudian tidak diganggu bagi membolehkan proses pelepasan gas berlaku tanpa sebarang gangguan.
-
-Operasi berkenaan turut melibatkan empat anggota Polis Diraja Malaysia (PDRM) dan seorang wakil kontraktor.-TVS
-
-
----
-### Diplomasi MADANI Angkat martabat sukan, perkukuh hubungan serantau - PM
-
-*2026-12-22 14:17｜Bernama*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/07/PIXX-20260703-AFP-WORLDCUP-SPAIN-AUSTRIA-01.jpg?w=1200&ssl=1&quality=75"></div>
-
-KUALA LUMPUR, 22 Dis: Malaysia memanfaatkan kekuatan diplomasi MADANI bukan sahaja di pentas persidangan antarabangsa dan meja rundingan malah turut memperluas kerjasama dalam usaha mengangkat martabat sukan.
-
-Perdana Menteri Datuk Seri Anwar Ibrahim berkata usaha itu termasuk menjalin kerjasama dengan Persekutuan Bolasepak Antarabangsa (FIFA) yang membawa kepada penganjuran julung kali Piala ASEAN FIFA tahun ini tatkala Malaysia mempengerusikan ASEAN tahun lepas.
-
-Beliau berkata kerajaan juga telah mengusahakan supaya rakyat Malaysia dapat menikmati siaran Piala Dunia FIFA 2026 secara percuma.
-
-“Bola sepak ini sukan rakyat. Dalam gegak gempita sorakan di stadium mahupun di kedai mamak, kita dapat melihat betapa hebatnya kuasa sukan dalam merapatkan hubungan merentas batas kaum, agama dan sempadan negara.
-
-“Insya-Allah, kita akan terus menyemarakkan semangat perpaduan dari gelanggang sukan ke kehidupan seharian agar semangat ini menjadi kekuatan kita untuk menenggelamkan hasutan kebencian dan perkauman yang cuba memecah-belahkan rakyat,” katanya menerusi hantaran di Facebook.
-
-Turut dikongsikan video berdurasi dua minit 13 saat yang memaparkan pertemuan Perdana Menteri dengan Presiden FIFA Gianni Infantino bagi membincangkan usaha memperkukuh ekosistem bola sepak Malaysia dan ASEAN di sela-sela Sidang Kemuncak ASEAN ke-47 di Kuala Lumpur tahun lepas.
-
-Video itu turut memaparkan majlis pemeteraian Memorandum Persefahaman (MoU) pembangunan bola sepak ASEAN-FIFA oleh Gianni dan Setiausaha Agung ASEAN Dr Kao Kim Hourn, dengan disaksikan Anwar selaku Pengerusi ASEAN 2025.
-
-Majlis itu turut menyaksikan pengumuman kejohanan baharu Piala ASEAN FIFA yang disertai kesemua 11 negara anggota ASEAN.
-
-Tahun depan, Malaysia kembali menggalas tanggungjawab selaku tuan rumah Sukan SEA ke-34 dan Sukan Para ASEAN ke-14 sekali gus menandakan edisi ketujuh negara menganjurkan temasya sukan serantau berkenaan. -TVS
-
-
----
-### Suami isteri maut motosikal rempuh belakang lori di BKE
-
-*2026-12-22 14:47｜Bernama*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/08/logo_polis_1633594109-e1684308094497-2-1.jpg?w=1200&ssl=1&quality=75"></div>
-
-BUKIT MERTAJAM, 22 Dis: Sepasang suami isteri yang dalam perjalanan ke tempat kerja maut selepas motosikal yang dinaiki mereka merempuh bahagian belakang sebuah lori di Kilometer 6.9 Lebuhraya Butterworth-Kulim (BKE) menghala ke Seberang Jaya, hari ini.
-
-Ketua Polis Daerah Seberang Perai Tengah ACP Nik Aminuddin Raja Abdullah berkata kemalangan yang berlaku kira-kira 7.51 pagi itu membabitkan seorang lelaki dan isterinya yang masing-masing berusia 35 tahun.
-
-“Siasatan awal mendapati motosikal itu dalam perjalanan dari Kubang Semang menuju ke Seberang Jaya sebelum melanggar bahagian belakang sebuah lori yang sedang bergerak di hadapannya.
-
-“Hasil siasatan juga mendapati motosikal tersebut tidak menggunakan laluan motosikal yang disediakan di lebuh raya tersebut,” katanya dalam kenyataan malam ini.
-
-Beliau berkata kedua-dua mangsa mengalami kecederaan parah dan disahkan meninggal dunia di tempat kejadian, manakala pemandu lori berusia 56 tahun tidak mengalami sebarang kecederaan.
-
-Kes disiasat mengikut Seksyen 41(1) Akta Pengangkutan Jalan 1987.
-
-Nik Aminuddin turut menasihatkan pengguna jalan raya supaya sentiasa mematuhi peraturan lalu lintas, menggunakan laluan yang ditetapkan serta mengutamakan keselamatan diri dan pengguna jalan raya lain bagi mengelakkan kejadian yang tidak diingini. -TVS
-
-
----
-### Angka korban di Gaza hampiri 75,000, sembilan lagi rakyat Palestin maut
-
-*2026-12-22 12:52｜Bernama*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/10/PIXX-20261031-GAZA-AFP-PALESTINE-01.jpg?w=1200&ssl=1&quality=75"></div>
-
-ISTANBUL, 22 Dis: Sembilan lagi rakyat Palestin terkorban dan 32 yang lain cedera di Semenanjung Gaza dalam tempoh 24 jam lepas, menjadikan angka korban akibat genosid Israel meningkat kepada 74,956 orang, menurut Kementerian Kesihatan Gaza pada Selasa, lapor Anadolu Ajansi (AA).
-
-Dalam laporan statistik hariannya, kementerian itu memaklumkan bahawa sembilan mayat dan 32 individu yang cedera dibawa ke hospital di seluruh Semenanjung Gaza dalam tempoh 24 jam lepas.
-
-Menurut kementerian itu, jumlah keseluruhan rakyat Palestin yang cedera sejak genosid bermula pada Oktober 2023 meningkat kepada 176,709 orang.
-
-Kementerian itu memaklumkan bahawa jumlah rakyat Palestin yang terkorban sejak gencatan senjata berkuat kuasa pada 11 Okt 2025 meningkat kepada 1,817 orang, manakala 6,561 lagi cedera.
-
-Sebanyak 860 mayat turut ditemukan di bawah runtuhan sejak gencatan senjata berkuat kuasa, menurut kementerian itu.
-
-Peperangan Israel memusnahkan 90 peratus infrastruktur Gaza, dengan Pertubuhan Bangsa-Bangsa Bersatu (PBB) menganggarkan kos pembinaan semula sebanyak US$71.4 bilion.
-
-Meskipun gencatan senjata berkuat kuasa, Israel terus menyekat kemasukan makanan, ubat-ubatan, bekalan perubatan, bahan binaan tempat perlindungan dan rumah pasang siap dalam kuantiti yang mencukupi ke Gaza, dengan kira-kira 2.4 juta rakyat Palestin, termasuk 2.15 juta yang kehilangan tempat tinggal, hidup dalam keadaan amat daif. -TVS
 
 
 ---
@@ -384,33 +418,11 @@ WhatsApp：019-848 8000 电邮：e-aduan@kpdn.gov.my 投诉热线：1-800-886-80
 
 
 ---
-### 中国促大马增加榴梿产量 鲜果进口首九月增330%
-
-*2026-12-23 04:25｜更新：2026-12-23 04:27｜Mui Chin Tay*
-
-（吉隆坡23日讯）中国鼓励马来西亚提高榴梿产量及扩大出口，以满足中国消费者日益增长的需求。今年首9个月，中国从马来西亚进口的鲜果榴梿增长330%。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F02%2Frian.jpg&q=75"></div>
-
-（吉隆坡23日讯）中国鼓励大马提高榴梿产量及扩大出口，以满足中国消费者日益增长的需求。今年首9个月，中国从大马进口的鲜果榴梿增长330%。
-
-中国驻马大使姚文指出，尽管大马榴梿在中国市场的需求持续增加，但目前供应量仍不足以满足市场需求。
-
-姚文周二晚在其到任招待会上致词时表示，中国为全球各国，尤其是大马，提供了广阔的市场空间。
-
-另一方面，姚文希望，大马东海岸铁路计划（ECRL）未来能够与通往中国的铁路网络实现无缝衔接，让大马产品更便捷地运送至中国市场。
-
-他说，作为马中两国合作的重要项目，东铁计划在建设期间已创造超过2万个就业机会，并培训逾5000名铁路专业人才，同时带动数千家本地企业发展。
-
-他指出，东铁计划将改变大马的交通格局，进一步巩固我国作为区域互联互通枢纽的地位，并推动更广泛的区域经济一体化。
-
-
----
 ### 古晋再传投资诈骗案 退休教师被骗近62万
 
 *2026-12-23 04:20｜更新：2026-12-23 04:27｜Mui Chin Tay*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2024/02/PIXX-20240210-ENVATO-SCAM-PHISHING.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2024%2F02%2FPIXX-20240210-ENVATO-SCAM-PHISHING.jpg&q=75"></div>
 
 （古晋23日讯）古晋再传投资诈骗案！一名62岁退休女教师误信网上虚假股票投资计划，先后14次转账，最终被骗走61万9040令吉。
 
@@ -430,7 +442,7 @@ WhatsApp：019-848 8000 电邮：e-aduan@kpdn.gov.my 投诉热线：1-800-886-80
 
 *2026-12-23 04:16｜更新：2026-12-23 04:27｜Mui Chin Tay*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Screenshot-2026-12-23-121529.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-23-121529.jpg&q=75"></div>
 
 （古晋23日讯）针对社交媒体流传呼吁民众捐款，以支持乐松山国家公园及乌鲁双溪蒙央红毛猩猩保育工作的帖文，砂森林企业机构（SFC）澄清，该机构并未参与有关筹款活动。
 
@@ -469,65 +481,3 @@ SFC也强调，任何筹款活动即使提及砂红毛猩猩保育工作或相�
 国阵随后也宣布，旗下所有部长及8名副部长将辞去职务。
 
 国阵指出，团结政府在内阁职位委任方面，违反了双方在组建团结政府时所达成的协议。
-
-
----
-### 婆航推出“JUH SG!” 促进砂新旅游交流
-
-*2026-12-23 04:03｜Siaw Yan*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261222-AIRBORNEO-JUH-SG.jpg&q=75"></div>
-
-（古晋23日讯）从古晋飞往新加坡，仅需1小时35分钟！为进一步推动两地旅游业发展，婆罗洲航空（AirBorneo）携手新加坡旅游局（STB），正式推出“JUH SG! CLOSER. MORE FUN.”旅游推广活动，让砂民众更便捷地探索狮城。
-
-这项旅游推广活动从2026年12月18日持续至2027年2月28日，重点推介直飞新加坡的航班及全方位航空服务，为旅客提供更加便捷的出行体验。
-
-婆罗洲航空首席执行员梅格阿迪安发文告指出，这项举措也将进一步加强砂拉越与新加坡之间的经济及社会联系。
-
-“无论是探亲、商务、求学，还是短期度假，新加坡对许多砂拉越民众而言，已是一个熟悉的目的地。通过‘JUH SG!’旅游推广活动，我们希望展现出行的便利，只需搭乘一趟直飞航班，即可享有行李托运、机上餐饮及座位选择服务。”
-
-与此同时，新加坡旅游局东南亚区执行董事Terrence Voon表示，东马一直是新加坡旅游业的重要客源市场。
-
-他希望通过此次合作，吸引更多砂拉越旅客到访新加坡，体验当地丰富多元的旅游魅力。
-
-婆罗洲航空每周提供4趟古晋往返新加坡的航班，分别于星期二、星期三、星期四及星期六执飞。
-
-从古晋出发的航班于晚上7时35分起飞，而从新加坡樟宜机场返程的航班则于晚上10时起飞。
-
-每张机票均包含18公斤托运行李、10公斤手提行李、机上餐饮及座位选择服务。
-
-配合此次旅游推广活动，婆罗洲航空也推出一段60秒的宣传短片，由旗下空服人员担任活动宣传大使。
-
-短片重点推介新加坡多个热门旅游景点，包括星耀樟宜、飞禽公园、新加坡缆车及新加坡海洋生态馆，同时展现当地丰富的购物、文化遗产及美食体验。
-
-为彰显砂本土特色，活动名称“JUH SG!”结合了砂拉越马来方言中意为“一起走吧”的“JUH”，以及代表新加坡的英文缩写“SG”，借此拉近两地民众的距离。
-
-有兴趣的民众可通过婆罗洲航空官方网站（ www.airborneo.com）预订机票，须符合相关条款与条件。
-
-
----
-### 南砂六桂堂选出新届理事会 创会会长方文祥续掌会务
-
-*2026-12-22 09:39｜更新：2026-12-22 09:51｜Siaw Yan*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261222-REBAO-TVS-01.jpg?w=1200&ssl=1&quality=75"></div>
-
-（古晋22日讯） 南砂六桂堂宗亲会日前在石角德莎威拉博爱关怀中心召开会员大会，创会会长方文祥太平局绅获会员一致推选为新届理事会会长，拿督龚财兴则出任署理会长。
-
-方文祥致词时表示，该会早前向社团注册局申请注册，现已获得批准，理事会也从原本的7人扩大至15人，并在会员大会上选出新届理事。
-
-他说，自担任创会会长以来，一直致力于团结南砂六桂宗亲，加强彼此联系，并传承六桂堂的历史文化，推动宗亲组织持续发展。
-
-他期望新届理事能够秉持六桂宗亲团结互助的精神，凝聚力量，携手推动会务，为南砂六桂堂开创更美好的未来。
-
-方文祥指出，该会成立的主要宗旨，是联系南砂各地，包括古晋、三马拉汉、西连及斯里阿曼的六桂宗亲，扩大宗亲组织阵容，促进联谊与交流。
-
-他也介绍，六桂文化源远流长，六桂是洪、江、翁、方、龚、汪六姓的总称，各姓氏均有其祖系源流，在中国历史上留下重要印记。
-
-他分享，根据六桂堂的历史传承，五代十国时期，翁乾度公（898年至951年）曾任闽国补阙郎中，与林氏结为夫妇，育有六子。
-
-后来，闽国灭亡，翁乾度为避战乱，携家眷归隐莆田，并让六名儿子依次改姓洪、江、翁、方、龚及汪。
-
-他指出，到了北宋初年，翁乾度六子先后在三次科举考试中考取进士，创下「三科六进士」的佳绩，六兄弟同朝为官、声名显赫，因而有「六桂联辉」之美誉。
-
-方文祥强调，此次会员大会除了处理会务，也肩负组织交接与传承的重要意义，希望会员秉持团结、包容及互相尊重的精神，共同选出有责任感及热忱的理事团队。

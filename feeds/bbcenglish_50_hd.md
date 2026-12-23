@@ -8,7 +8,7 @@ After starting out as 6'4" Californian cowboy, Clint Eastwood took on a variety 
 ---
 ### Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire
 
-*2026-12-23 10:15*
+*2026-12-23 13:01*
 
 Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.
 
@@ -16,7 +16,7 @@ Those killed include a mother and her two daughters in Zaporizhzhia, as a sustai
 ---
 ### Joanne Young praised for 'remarkable' volunteering during court case
 
-*2026-12-23 09:28*
+*2026-12-23 12:48*
 
 Wiltshire Search and Rescue says it "could not be prouder" of her strength, courage and determination.
 
@@ -30,11 +30,19 @@ The emergence of one of Brazil's uncontacted tribes has raised questions over na
 
 
 ---
-### Pet owners given more information on vet costs as reforms kick in
+### Farage to receive state-funded armed security after increase in threats
 
-*2026-12-23 10:39*
+*2026-12-23 12:35*
 
-Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans
+Calls for a rethink of the Reform UK leader's security increased after the killing of party spokeswoman Ann Widdecombe.
+
+
+---
+### Anthropic AI agents could lie, cheat and bypass safety controls, says independent report
+
+*2026-12-23 12:36*
+
+Co-founder Sam McCandlish said on X that it was building stronger controls to stop rogue internal agents.
 
 
 ---
@@ -46,17 +54,17 @@ European mistletoe has the largest genome of any organism to be sequenced and as
 
 
 ---
-### Man's trial gives rare glimpse into Andrew Mountbatten-Windsor's world
+### Mother of Henry Nowak's killer refused major deportation appeal
 
-*2026-12-22 21:55*
+*2026-12-23 13:00*
 
-Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicted for threatening him.
+Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January.
 
 
 ---
-### Ex-officer in Couzens' Met unit jailed for rape
+### Ex-officer from same Met unit as Sarah Everard's killer jailed for rape
 
-*2026-12-23 12:05*
+*2026-12-23 13:18*
 
 Mark Tyrrell is jailed for rape, three counts of sexual assault and one count of perverting the course of justice.
 
@@ -78,14 +86,6 @@ The co-hosts say goodbye to the 5 Live Breakfast show, which will be presented b
 
 
 ---
-### Cole Palmer's mansion burgled during Chelsea match
-
-*2026-12-23 10:14*
-
-Police say an item of jewellery and a watch were reported stolen from a property in Cobham, Surrey.
-
-
----
 ### The Man With No Name who became a giant of American cinema
 
 *2026-12-23 02:27*
@@ -96,9 +96,9 @@ Eastwood led the revival of the western genre and proved himself just as success
 ---
 ### 'He was Hollywood': Showbiz mourns Clint Eastwood
 
-*2026-12-23 04:51*
+*2026-12-23 12:30*
 
-Peers remember Eastwood's prolific career spanning seven decades – and his friendship behind the scenes.
+Arnold Schwarzenegger is among the Hollywood stars paying tribute to the acclaimed actor and director.
 
 
 ---
@@ -115,6 +115,14 @@ See images from his most famous films and a life that took him from the Oscars t
 *2026-12-23 00:10*
 
 Look back at some of the most striking photographs sent in by BBC Weather Watchers.
+
+
+---
+### Man's trial gives rare glimpse into Andrew Mountbatten-Windsor's world
+
+*2026-12-22 21:55*
+
+Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicted for threatening him.
 
 
 ---
@@ -158,14 +166,6 @@ With Republicans losing control of Congress in January, Trump is hoping that a k
 
 
 ---
-### The night of football violence outside Villa Park that took three years to unpick
-
-*2026-12-23 01:39*
-
-Officers relive the violence outside Villa Park and explain the three-year investigation.
-
-
----
 ### Cats at Kitty Cafe kept in 'heartbreaking' conditions, former staff say
 
 *2026-12-23 04:11*
@@ -182,11 +182,27 @@ Jimmy Lai's family have repeatedly warned about his deteriorating health during 
 
 
 ---
-### Serbia's student movement finally agrees choice for PM two months after ousting Vučić
+### Bolton Wanderers footballer charged with rape
 
-*2026-12-23 08:03*
+*2026-12-23 12:40*
 
-As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.
+Defender Richard Taylor, 26, has been suspended by the club while an investigation continues.
+
+
+---
+### Pet owners given more information on vet costs as reforms kick in
+
+*2026-12-23 10:39*
+
+Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans
+
+
+---
+### Travis Scott teases GTA 6 music video with Lucia actress
+
+*2026-12-23 10:38*
+
+Travis Scott has teased a video for his GTA 6 track, featuring the actress who plays lead role Lucia.
 
 
 ---
@@ -198,27 +214,11 @@ The Trump administration's plan to sell off a building used by a humanitarian or
 
 
 ---
-### Deposed PM Sheikh Hasina signals bid to return to Bangladesh
-
-*2026-12-23 01:18*
-
-The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.
-
-
----
 ### Joey Barton remains in prison as bail refused
 
 *2026-12-23 11:26*
 
 The 44-year-old is due to stand trial next year accused of causing grievous bodily harm with intent.
-
-
----
-### Kenya declares itself free of Ebola after 42 days with no new cases
-
-*2026-12-23 11:09*
-
-Kenya has had a total of nine cases and two deaths, all linked to the first infection.
 
 
 ---
@@ -254,11 +254,19 @@ RAYE live at the Royal Albert Hall with the Heritage Orchestra and Flames Collec
 
 
 ---
+### The lost art of nicknames, and why Brazilians are dropping them
+
+*2026-12-23 07:20*
+
+Where once we had Ricardo 'Harry Potter' Quaresma and the 'Eighth King of Rome', it now seems the art of a good nickname in football is dying out.
+
+
+---
 ### English players top Test rankings for first time in 67 years
 
 *2026-12-23 08:45*
 
-Joe Root and Ollie Robinson rise to the top of the Test batting and bowling rankings, respectively, marking the first time England have players atop both standings in red-ball cricket for 67 years.
+England’s Ollie Robinson is ranked as the number one Test bowler in the world little more than two years after considering retiring from cricket.
 
 
 ---
@@ -278,16 +286,16 @@ Jake Paul - who fights on Christmas Eve - has become one of boxing's biggest dra
 
 
 ---
-### Anderson celebrates birthday with win over Smith
+### Palmer's mansion burgled during Chelsea match
 
-*2026-12-22 22:59*
+*2026-12-23 10:14*
 
-Gary Anderson celebrates his 56th birthday in style as he thrashes Michael Smith in a battle of two former PDC World Championship winners at Alexandra Palace.
+Police say an item of jewellery and a watch were reported stolen from a property in Cobham, Surrey.
 
 
 ---
-### Kerr to rejoin Chelsea - just six months after leaving
+### Will Tour's super grand depart spark new golden era in UK?
 
-*2026-12-22 19:28*
+*2026-12-23 12:07*
 
-Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club.
+A momentous ‘super grand depart’ will bring the Tour de France back to the UK this summer – but can the yellow jersey inspire a wave of love for the bike? And the new and upcoming homegrown talent?

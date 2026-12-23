@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-23T08:58:55+00:00</updated>
+  <updated>2026-12-23T13:22:33+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,18 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/auckland-mayor-refuses-to-quit-after-threat/107533638</id>
+    <title>NZ mayor vows to stop drinking after threatening reporter, but refuses to resign</title>
+    <updated>2026-12-23T13:22:33+00:00</updated>
+    <content type="html"><![CDATA[<p>Auckland council voted to censure their mayor after he threatened to kill a journalist who asked about his ties to China.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/auckland-mayor-refuses-to-quit-after-threat/107533638"/>
+    <summary>Auckland council voted to censure their mayor after he threatened to kill a journalist who asked about his ties to China.</summary>
+    <category term="Local Government"/>
+    <category term="World Politics"/>
+    <published>2026-12-23T13:22:33+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-23/beached-whale-in-port-augusta-dies-prompting-shark-warning/107533346</id>
     <title>Dead beached whale likely to be rare species</title>
@@ -369,22 +381,5 @@
     <category term="Courts"/>
     <category term="Domestic Violence"/>
     <published>2026-12-23T02:22:08+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/cyber-attacks-chinese-developed-online-tool-artex/107528438</id>
-    <title>Cyber attacks have put Chinese-developed ARTEX in the spotlight</title>
-    <updated>2026-12-23T02:14:12+00:00</updated>
-    <author>
-      <name>Jason Fang</name>
-    </author>
-    <content type="html"><![CDATA[<p>Online platform ARTEX was built to test cyber defences but criminals are using it to attack websites at speed, experts and government officials say.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/cyber-attacks-chinese-developed-online-tool-artex/107528438"/>
-    <summary>Online platform ARTEX was built to test cyber defences but criminals are using it to attack websites at speed, experts and government officials say.</summary>
-    <category term="Cyber Security"/>
-    <category term="AI"/>
-    <category term="National Security"/>
-    <category term="Cyber Crime"/>
-    <published>2026-12-23T02:14:12+00:00</published>
   </entry>
 </feed>

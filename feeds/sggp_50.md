@@ -58,19 +58,57 @@
 
 
 ---
+### 胡志明市为从泰国接收12只赤颈鹤创造便利
+
+*2026-12-23 20:00｜瑞宇—光荣*
+
+12月23日下午，党中央委员、胡志明市市委副书记、市人委会主席黎国峰会见由泰国国防部部长助理沃拉蓬·胶威集（Worapoj Kaewjit）中将率领的泰国代表团，此行赴越赠送12只赤颈鹤。同塔省人委会副主席阮福善也出席会见。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Ftiep-nhan-seu-dau-do-9981-3058.jpg&q=75"></div><p align="center"><em>胡志明市人委会主席黎国峰会见泰国国防部部长助理沃拉蓬·胶威集中将。图：越勇</em></p>
+
+会见时，胡志明市人委会主席黎国峰对泰王国政府向越南赠送这份意义深远的礼物表示衷心感谢。
+
+这不仅是对生物多样性保护工作的一份宝贵支持，也是越南与泰国友好、紧密关系的生动象征。
+
+胡志明市高度重视此次接收12只赤颈鹤，并期待此举为越南与泰国此前共同开展的赤颈鹤保护计划注入新动力，推动该计划迈上新台阶。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Ftiep-nhan-seu-dau-do-1-4239-5017.jpg&q=75"></div><p align="center"><em>tiep-nhan-seu-dau-do-1.jpg</em></p>
+
+胡志明市人委会主席黎国峰向泰国国防部部长助理沃拉蓬·胶威集中将赠送纪念品。图：越勇
+
+黎国峰同志表示，这批赤颈鹤将经由新山一国际机场转运入境越南，随后运往同塔省禽鸟白千层国家公园。胡志明市很高兴能够成为泰国与同塔省在此次活动中的联络枢纽。
+
+此前，越南政府总理要求胡志明市充分发挥联络协调作用，协助同塔省接收、照料和繁育白鹤群，为维护越泰友好关系的美好象征作出贡献。
+
+“胡志明市将继续密切配合并扶助同塔省照料这12只赤颈鹤，逐步将禽鸟白千层国家公园打造成为九龙江平原地区自然保护参观与学习基地。”胡志明市人委会主席黎国峰强调。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Ftiep-nhan-seu-dau-do-2-7736-6404.jpg&q=75"></div><p align="center"><em>tiep-nhan-seu-dau-do-2.jpg</em></p>
+
+胡志明市领导与泰国代表团合影留念。图：越勇
+
+会见时，沃拉蓬·胶威集中将表示，向越南赠送12只赤颈鹤，是庆祝越泰建交50周年（1976—2026）之际的一份特殊礼物，同时也为推动禽鸟白千层国家公园对这一珍稀鹤种的保护计划做出贡献。
+
+沃拉蓬·胶威集中将高度评价胡志明市在接收这批赤颈鹤及为其运往同塔省提供便利方面给予的关注、协调与支持。
+
+他表示，希望越南与泰国继续加强自然保护合作，进一步培育两国人民之间的友谊。
+
+標籤：胡志明市人委会主席、黎国峰、泰国国防部部长助理、沃拉蓬·胶威集、同塔省人委会副主席、阮福善、赤颈鹤、越泰建交50周年、泰国国防部代表团访越、同塔省禽鸟白千层国家公园
+
+
+---
 ### 胡志明市领导探访富强教区主教座堂并致以圣诞祝福
 
 *2026-12-23 19:00｜维陈—草阮*
 
 12月23日上午，由党中央委员、胡志明市市委副书记、市人委会主席黎国峰率领的胡志明市市委、市人民议会、市人委会及市越南祖国阵线委员会代表团已前往富强教区主教座堂探访，并致以2026年圣诞节祝福。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_23/giao-phan-phu-cuong-3126-285.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>黎国峰同志探访并向富强教区主教若瑟阮晋爵主教致以圣诞祝福。图：维陈</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Fgiao-phan-phu-cuong-3126-285.jpeg&q=75"></div><p align="center"><em>黎国峰同志探访并向富强教区主教若瑟阮晋爵主教致以圣诞祝福。图：维陈</em></p>
 
 探访期间，胡志明市人委会主席黎国峰与富强教区主教若瑟阮晋爵主教交流，并介绍本市2026年经济社会发展取得的突出成果。
 
 尽管仍面临诸多困难，但本市已取得重要成就，维护政治安全、社会秩序治安。在这些共同成果中，也有天主教教众的共同努力与贡献。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_23/giao-phan-phu-cuong-1-4451-5140.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>giao-phan-phu-cuong-1.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Fgiao-phan-phu-cuong-1-4451-5140.jpg&q=75"></div><p align="center"><em>giao-phan-phu-cuong-1.jpg</em></p>
 
 胡志明市人委会主席黎国峰向若瑟阮晋爵主教致以圣诞祝福。图：维陈
 
@@ -80,13 +118,13 @@
 
 感谢胡志明市领导的关心，若瑟阮晋爵主教表示，富强教区各位司铎、修士始终积极动员天主教教众遵守党的主张、政策和法律，积极响应爱国竞赛运动，为本市发展作出贡献。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_23/giao-phan-phu-cuong-2-908-9450.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>giao-phan-phu-cuong-2.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Fgiao-phan-phu-cuong-2-908-9450.jpg&q=75"></div><p align="center"><em>giao-phan-phu-cuong-2.jpg</em></p>
 
 代表团探访富强教区主教座堂并致以圣诞祝福。图：维陈
 
 2026年，富强教区所属各堂区和修会为基础设施建设捐助逾193亿元，并拨出近235亿元用于慈善活动。其中，112.6亿元用于扶助贫困边缘户及爱心餐食活动；97.4亿元用于照料孤寡老年人和孤儿；24.8亿元用于颁发奖学金。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_23/giao-phan-phu-cuong-3-8973-7571.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>giao-phan-phu-cuong-3.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Fgiao-phan-phu-cuong-3-8973-7571.jpg&q=75"></div><p align="center"><em>giao-phan-phu-cuong-3.jpg</em></p>
 
 黎国峰同志探访并向原富强教区主教伯多禄陈廷四主教致以圣诞祝福。图：维陈
 
@@ -100,7 +138,7 @@
 
 *2026-12-23 18:00*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_23/potal-thu-tuong-trao-doi-chuyen-de-ve-nang-cao-nang-luc-dieu-hanh-cua-chinh-phu-cho-uy-vien-du-khuyet-trung-uong-khoa-xiv-9240257-661-5013.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴在会议上发表讲话 图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Fpotal-thu-tuong-trao-doi-chuyen-de-ve-nang-cao-nang-luc-dieu-hanh-cua-chinh-phu-cho-uy-vien-du-khuyet-trung-uong-khoa-xiv-9240257-661-5013.jpg&q=75"></div><p align="center"><em>越南政府总理黎明兴在会议上发表讲话 图自越通社</em></p>
 
 据越通社报道，越南政府总理黎明兴12月23日强调，提升政府治理能力是实现两位数增长、推动国家快速可持续发展的迫切要求。政府将重点提升战略分析与政策应对、体制建设、组织执行、资源配置、数据技术应用、社会共识凝聚以及执行评估监督七大方面的能力。
 
@@ -112,7 +150,7 @@
 
 围绕这七个方面，政府将采取一系列措施：提高对全球经济、技术转型和地缘政治变化的分析预测能力，增强政策应对的及时性和灵活性；提高法律法规质量，解决规定之间相互重叠、矛盾等问题；完善部门间及中央与地方的协调机制，明确公务执行责任，及时调整不称职、未完成任务的干部，同时保护敢想敢干、为共同利益担当的干部。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_23/potal-thu-tuong-trao-doi-chuyen-de-ve-nang-cao-nang-luc-dieu-hanh-cua-chinh-phu-cho-uy-vien-du-khuyet-trung-uong-khoa-xiv-9240255-1-4393-6277.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>potal-thu-tuong-trao-doi-chuyen-de-ve-nang-cao-nang-luc-dieu-hanh-cua-chinh-phu-cho-uy-vien-du-khuyet-trung-uong-khoa-xiv-9240255-1.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Fpotal-thu-tuong-trao-doi-chuyen-de-ve-nang-cao-nang-luc-dieu-hanh-cua-chinh-phu-cho-uy-vien-du-khuyet-trung-uong-khoa-xiv-9240255-1-4393-6277.jpg&q=75"></div><p align="center"><em>potal-thu-tuong-trao-doi-chuyen-de-ve-nang-cao-nang-luc-dieu-hanh-cua-chinh-phu-cho-uy-vien-du-khuyet-trung-uong-khoa-xiv-9240255-1.jpg</em></p>
 
 越南政府总理黎明兴在会议上发表讲话。 图自越通社
 
@@ -136,7 +174,7 @@
 
 据越通社报道，党中央总书记、国家主席苏林强调，要将数字扫盲运动提升为新时代越南人的能力建设任务，推动工作重点从普及知识转向提升人的能力、从学习成果转向实际价值，切实提高国家劳动生产率，帮助民众掌握数字技术和人工智能（AI）的应用能力。苏林总书记、国家主席12月23日在国会大厦举行的全国数字扫盲模式推广会议上发表指导讲话时指出，数字扫盲不仅要提高民众使用技术的能力，更要通过技术提高民智，培养科学思维、创新能力和自主学习能力，全面提升新时代越南人的综合素质。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/yqdxlbjwq/2026_12_23/lam-2-4751-7381-1021-509.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>苏林总书记、国家主席发表讲话。图：光林</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_23%2Flam-2-4751-7381-1021-509.jpeg&q=75"></div><p align="center"><em>苏林总书记、国家主席发表讲话。图：光林</em></p>
 
 国会主席陈青敏在开幕致辞中表示，党中央总书记、国家主席苏林曾于2025年9月13日指示，应将“数字扫盲—数字国会”计划推广至整个政治体系。本次会议旨在总结经验、交流创新模式，推动“数字扫盲”运动在全国有效开展，落实党中央政治局第57号《决议》，提升全民数字素养，确保数字时代不让任何人掉队。
 
@@ -146,7 +184,7 @@
 
 苏林总书记、国家主席发表讲话，要求及时更新学习内容，紧密结合各行业、各职业和不同群体的实际需求，重点提高民众获取、吸收和应用科学技术最新成果的能力，特别是数字技术和人工智能的应用能力。民众既要学会利用人工智能获取新知识，也要避免过度依赖机器提供的信息，不能将属于人的责任交给机器，并须提高个人、机构和国家的信息安全保护意识。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_23/potal-hoi-nghi-toan-quoc-nhan-rong-mo-hinh-binh-dan-hoc-vu-so-9240269-3054-4856.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>potal-hoi-nghi-toan-quoc-nhan-rong-mo-hinh-binh-dan-hoc-vu-so-9240269.jpeg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_23%2Fpotal-hoi-nghi-toan-quoc-nhan-rong-mo-hinh-binh-dan-hoc-vu-so-9240269-3054-4856.jpeg&q=75"></div><p align="center"><em>potal-hoi-nghi-toan-quoc-nhan-rong-mo-hinh-binh-dan-hoc-vu-so-9240269.jpeg</em></p>
 
 国会主席陈青敏在开幕致辞。
 
@@ -160,7 +198,7 @@
 
 苏林总书记、国家主席建议，第57号《决议》指导委员会在2027年内全面检查全国数字扫盲运动实施情况，推动各项计划和模式协调开展；完善国家数字学习平台，彻底解决学习成果互联互通和认证问题，建立科学的评估机制，衡量运动对劳动生产率、工作效率和生活质量的实际影响，特别注重提升企业、劳动者和各阶层群众的技术应用能力。国会党委要继续发挥带头作用，完善和共享学习资料，推广实践经验，配合开展政治体系知识和技能更新计划，开发服务于国会及各级人民议会工作的专业内容，并采取适当方式将运动推广至广大选民。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/yqdxlbjwq/2026_12_23/potal-hoi-nghi-toan-quoc-nhan-rong-mo-hinh-binh-dan-hoc-vu-so-9240270-5344-6691-7568-341.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>potal-hoi-nghi-toan-quoc-nhan-rong-mo-hinh-binh-dan-hoc-vu-so-9240270-5344-6691.jpeg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_23%2Fpotal-hoi-nghi-toan-quoc-nhan-rong-mo-hinh-binh-dan-hoc-vu-so-9240270-5344-6691-7568-341.jpeg&q=75"></div><p align="center"><em>potal-hoi-nghi-toan-quoc-nhan-rong-mo-hinh-binh-dan-hoc-vu-so-9240270-5344-6691.jpeg</em></p>
 
 苏林总书记、国家主席12月23日出席在国会大厦举行的全国数字扫盲模式推广会议。
 
@@ -170,7 +208,7 @@
 
 此前，在听取会议报告和讨论意见后，苏林总书记、国家主席高度评价第57号《决议》实施工作及数字扫盲运动取得的成果，同时指出，国会党委已明确相关模式尚未全面推广至各级人民议会和广大选民，学习成果互联互通及认证工作仍存在障碍。目前，工作主要统计完成学习的人数，尚未衡量学习后工作效率和服务群众质量的实际变化。他要求在2027年集中解决这些问题。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_23/potal-hoi-nghi-toan-quoc-nhan-rong-mo-hinh-binh-dan-hoc-vu-so-9240608-7205-8129.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>potal-hoi-nghi-toan-quoc-nhan-rong-mo-hinh-binh-dan-hoc-vu-so-9240608.jpeg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_23%2Fpotal-hoi-nghi-toan-quoc-nhan-rong-mo-hinh-binh-dan-hoc-vu-so-9240608-7205-8129.jpeg&q=75"></div><p align="center"><em>potal-hoi-nghi-toan-quoc-nhan-rong-mo-hinh-binh-dan-hoc-vu-so-9240608.jpeg</em></p>
 
 苏林总书记、国家主席与出席主会场的党中央政治局委员、党中央书记处书记共同举行仪式，启动将国会数字扫盲模式推广至整个政治体系的活动。
 
@@ -190,7 +228,7 @@
 
 据越通社报道，12月23日，越南党中央政治局委员、政府副总理、国防部长潘文江大将在河内会见了柬埔寨内政部国务秘书森里·迪（Somrith Di）。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/base64-8140-4365.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>潘文江大将会见柬埔寨内政部国务秘书森里·迪</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2Fbase64-8140-4365.jpg&q=75"></div><p align="center"><em>潘文江大将会见柬埔寨内政部国务秘书森里·迪</em></p>
 
 会见中，潘文江大将和森里·迪大将对越柬双边关系全面发展，特别是在政治、外交、国防安全、经济、贸易、投资、文化、教育培训和民间交流等领域取得的积极进展表示高兴。其中，国防与安全合作继续成为双边关系的重要支柱之一。
 
@@ -203,58 +241,6 @@
 潘文江大将强调，越南国防部领导始终支持并为两国机要机构加强合作创造一切有利条件，为进一步深化越柬睦邻友好、传统友谊、全面合作和长期稳定关系作出贡献。
 
 標籤：越南、政府副总理、国防部长、潘文江大将、柬埔寨内政部国务秘书、森里·迪（Somrith Di）、柬埔寨、越柬双边关系、越柬友谊纪念碑、烈士遗骸
-
-
----
-### 阮仲义大将：建设坚强、现代化的全民国防
-
-*2026-12-23 17:00｜文明、孟胜*
-
-12月23日，第七军区党委召开审议通过2027年任务领导《决议》会议。党中央政治局委员、中央书记处书记、中央军委常务委员、越南人民军总政治局主任阮仲义大将出席并指导会议。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/anh-trung-tuong-tran-vinh-ngoc-phat-bieu-ket-luan-hoi-nghi-7570-873.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>陈荣玉中将在会上作总结发言。图：孟胜</em></p>
-
-陪同出席会议的有：党中央政治局委员、胡志明市市委书记陈留光，以及各位党中央委员：第七军区党委副书记、司令黎春世中将；林同省省委书记依·清河·尼埃·克（Y Thanh Hà Niê Kđăm）；西宁省省委书记阮文决；同奈市市委常务副书记、市人民议会主席孙玉幸。
-
-第七军区党委书记、政委陈荣玉中将主持会议。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/1-img-0382-2584-8818-5613-8627.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>1-img-0382-2584-8818.jpg</em></p>
-
-阮仲义大将在会上发表指导讲话。图：孟胜
-
-越南人民军总政治局主任阮仲义大将在会上发表指导讲话时要求，第七军区党委要集中力量贯彻落实党“十四大”《决议》、军队第十二次党代会《决议》以及上级各项《决议》和《指示》；高效落实军队2027年工作主题：“力量精锐——装备现代——艺术精湛”。
-
-与此同时，要建设廉洁、全面坚强、率先垂范的各级党委和党组织；加强检查监督，严格维护党的纪律。积极推进国际融入与国防对外工作；在科学研究、技术应用、革新创新及数字化转型中大力弘扬自力更生、自强不息精神。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/2-bi-thu-thanh-uy-tphcm-tran-luu-quang-va-lanh-dao-cac-tinh-du-hoi-nghi-6963-4562.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2-Bí thư Thành ủy TPHCM Trần Lưu Quang và lãnh đạo các tỉnh dự hội nghị.jpg</em></p>
-
-胡志明市市委书记陈留光及各省领导出席会议。图：孟胜
-
-同时，集中建设坚强、现代化的全民国防；创新政治思想教育工作，提高教育培训质量；深入推进学习和践行胡志明思想、道德、方法与作风，弘扬新时代“胡伯伯部队”文化价值。
-
-阮仲义大将特别指出，第七军区党委要继续领导和指导高效开展“报恩答义”活动、革命有功者优抚工作以及军队后方政策；扎实推进“加快搜寻、归集和鉴定烈士遗骸500个昼夜战役”。
-
-阮仲义大将提议，地方各级党委和政府继续高度重视建设坚强、现代化的全民国防，构筑主动、稳固的防御区；充分发挥全民族大团结力量，为夯实全民国防根基、从早从远捍卫祖国作出积极贡献。
-
-第七军区政委陈荣玉中将在会议总结讲话中，认真吸纳了越南人民军总政治局主任的指导意见。
-
-陈荣玉中将强调，第七军区党委将继续密切配合地方各级党委和政府，建设坚强、现代化的全民国防，构筑主动、稳固的防御区。
-
-与此同时，同步、高效落实各项举措，把第七军区党部建设成为纯洁、全面坚强、率先垂范的党组织；配合第七军区辖区内各省市加快推进乡级军事党部组建进度，把乡级军事党部打造成为基层真正具有表率作用的党组织。
-
-胡志明市市委书记陈留光在会上发言时建议，第七军区党委领导和指导乡级军事党委进一步加强与地方党委、政府的协调配合，积极参与落实地方各项工作任务，为构建高效能、强效力、高效率的两级地方政府作出贡献。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/3-dvd-4443-3277-1554-8481-9317.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3-dvd-4443-3277-1554.jpg</em></p>
-
-胡志明市市委书记陈留光在会上发言。图：文明
-
-陈留光同志表示，希望乡级军事党委积极配合地方大力推进科学技术应用，参与党建工作及新党员发展工作；同时主动预判、牢牢掌握辖区局势，及时妥善处置各类突发情况，坚决避免陷入被动和措手不及，切实保障辖区国防与安全任务的圆满完成。
-
-胡志明市市委书记陈留光重申，本市领导班子始终高度重视领导、指导、支持并为胡志明市武装力量圆满完成各项既定任务创造最佳条件，同时与第七军区同心协力，胜利实现既定的各项目标任务。
-
-* 此前，阮仲义大将及与会代表团已前往胡志明主席纪念碑前敬献鲜花、敬香缅怀，并在第七军区司令部园区种植纪念树。
-
-標籤：胡志明市、市委书记、陈留光、阮仲义大将、第七军区党委、越南人民军总政治局、黎春世中将、林同省、省委书记、依·清河·尼埃·克（Y Thanh Hà Niê Kđăm）
 
 
 ---
@@ -284,13 +270,109 @@
 
 
 ---
+### 越南与日本第十二次国防政策对话在胡志明市举行
+
+*2026-12-23 20:20*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_23%2Flogo-sggp-moi-2101-9397.jpg&q=75"></div><p align="center"><em>越南与日本第十二次国防政策对话在胡志明市举行</em></p>
+
+据越通社报道，越南与日本第十二次国防政策对话12月23日下午在胡志明市举行。越南国防部副部长阮长胜上将与日本防卫审议官安藤敦史（Ando Atsushi）共同主持对话。
+
+会上，阮长胜副部长强调，越日第十二次国防政策对话具有重要意义，旨在落实两国高层关于防务合作的共识，增强两国国防部之间互信、紧密与务实的关系，推动双边防务合作不断发展，与越日全面战略伙伴关系相称。
+
+在两国良好关系的基础上，自2025年2月在日本举行第十一次国防政策对话以来，越日防务合作继续得到双方重视，并取得了突出务实成果，如高层互访频繁，各项对话与磋商机制有效维持等。
+
+日本防卫审议官安藤敦史对越日第十二次国防政策对话重要意义的评价表示赞同。他表示，在2026年举行的多次会谈中，越南国防部部长与日本防卫大臣就推动双边防务合作迈上新台阶的诸多内容深入交换意见。
+
+在本次国防政策对话上，双方就共同关心的国际问题交换意见，评估双方合作情况，并围绕未来加强防务合作进行讨论。此次对话是双方分享目标以及困难和障碍的重要框架，旨在基于各自的理解、经验和优势，进一步推动防务合作。
+
+对于未来合作方向，在已签署文件和协议的基础上，双方将重点推进各层级，特别是高层互访，有效维持现有合作机制；加强军兵种合作、国防工业、人员培训、联合国维和行动以及多边合作，相互支持对方圆满履行2027—2030年周期东盟防长扩大会议（ADMM+）专家工作组的共同主席职责等。
+
+当天下午，第二次越日外交和国防副部长级对话（2+2对话）在胡志明市举行。
+
+標籤：越南、日本、越日第十二次国防政策对话、越日全面战略伙伴关系、国防部、阮长胜上将、日本防卫审议官安藤敦史（Ando Atsushi）、2027—2030年周期东盟防长扩大会议（ADMM+）、第二次越日外交和国防副部长级对话（2+2对话）、胡志明市
+
+
+---
+### 越南TCL向“点亮信念、刻苦上学”计划捐赠30台55英寸电视
+
+*2026-12-23 20:15｜更新：2026-12-23 20:15｜越娥*
+
+12月23日下午，在《西贡解放报》办事处，越南TCL智能电子有限责任公司（简称越南TCL）代表向本报主办的“点亮信念、刻苦上学”计划递交了捐赠30台55英寸电视的象征性捐赠牌。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2Fanh-ba-chen-ling-trao-bang-tuong-trung-ung-ho-chuong-trinh-thap-sang-niem-tin-vuot-kho-den-truong30-tivi-den-ba-bui-thi-hong-suong-4689-4130.jpg&q=75"></div><p align="center"><em>陈玲经理向裴氏红霜副总编辑递交支持“点亮信念、刻苦上学”计划的30台电视象征性捐赠牌。图：越娥</em></p>
+
+据此，该批30台高品质55英寸电视总价值近4亿5000万元。越南TCL市场部经理陈玲（Chen Ling）表示，希望通过这份捐赠，为改善偏远困难地区的教学条件贡献一份力量，让当地学生有更多机会接触直观、生动的现代课堂知识。
+
+陈玲经理指出，与《西贡解放报》携手同行不仅是一项慈善公益行动，更充分体现了企业长期践行社会责任的坚定承诺。
+
+陈玲经理表示，越南TCL希望在各项社会公益活动中继续与《西贡解放报》保持紧密合作，并已做好准备在2027年进一步扩大捐赠规模，向学生提供更多助力学习的科技教学设备。她期待此次合作能成为双方开展更深层次联动公益项目的良好开端，向社会传递崇高的人文关怀价值。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2F1-ba-bui-thi-hong-suong-pho-tong-bien-tap-bao-sggp-tiep-nhan-qua-do-ba-chen-ling-giam-doc-bo-phan-marketing-tcl-viet-nam-trao-tangjpg-2636-8957.jpg&q=75"></div><p align="center"><em>1-Bà Bùi Thị Hồng Sương, Phó Tổng Biên tập Báo SGGP tiếp nhận quà do bà Chen Ling, Giám đốc bộ phận Marketing TCL Việt Nam trao tặngjpg.jpg</em></p>
+
+《西贡解放报》副总编辑裴氏红霜接收由越南TCL市场部经理陈玲移交的捐赠物资。图：越娥
+
+在捐赠接收仪式上，《西贡解放报》副总编辑裴氏红霜对越南TCL全体领导层及员工积极支持本报社会公益事业的善举致以诚挚谢意。
+
+《西贡解放报》副总编辑裴氏红霜介绍，“点亮信念、刻苦上学”计划自2023年启动以来，至今已累计帮助全国各地53个教学点，募集善款总额逾320亿元。具体资助内容涵盖援建教室、电子图书馆、校园卫生间，以及颁发奖学金和配备教学设备等。
+
+《西贡解放报》副总编辑裴氏红霜强调：“走过逾51年的发展历程，社会慈善公益工作始终是《西贡解放报》的重要使命之一。我们郑重承诺，将通过与当地政府的密切配合，确保所有善款与捐赠物资精准送达真正需要帮扶的受助对象手中。”
+
+借此，双方就首批电视捐赠方案达成一致，计划在丁未年春节前夕深入各困难地区教学点开展发放工作。双方将紧密协作，确保帮扶行动取得务实成效，及时鼓舞基础设施匮乏地区学子的求学热情。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2F2-dai-dien-bao-sggp-va-dai-dien-tcl-viet-nam-trao-doi-tai-buoi-trao-qua-2884-9176.jpg&q=75"></div><p align="center"><em>2-Đại diện Báo SGGP và đại diện TCL Việt Nam trao đổi tại buổi trao quà.jpg</em></p>
+
+《西贡解放报》代表与越南TCL代表在捐赠仪式上进行亲切交流。图：越娥
+
+通过此次携手公益，双方共同期望在全社会进一步弘扬守望相助、乐于分享的精神，感召更多社会力量齐心协力关爱并助力困难地区学生顺利圆梦求学之路。
+
+標籤：胡志明市、《西贡解放报》、裴氏红霜、越南TCL智能电子有限责任公司（简称越南TCL）、“点亮信念、刻苦上学”计划、55英寸电视、陈玲（Chen Ling）、教室、电子图书馆
+
+
+---
+### 泽连斯基总统：俄军对乌克兰发动大规模袭击
+
+*2026-12-23 19:47｜王晋燕*
+
+据中新网报道，乌克兰总统泽连斯基12月23日表示，俄罗斯对乌克兰的大规模袭击仍在持续。从12月22日晚开始，俄军分多个波次发动袭击，基辅市及基辅州、第聂伯罗彼得罗夫斯克州、波尔塔瓦州、切尔卡瑟州等地遭到攻击，已有人员死亡。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fmetfone-2405-6647.jpg&q=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
+
+越南军队电信集团柬埔寨公司动工建设超6000万美元数据中心
+
+標籤：泽连斯基、总统、乌克兰、俄罗斯、俄军、基辅市、第聂伯罗彼得罗夫斯克州、波尔塔瓦州、切尔卡瑟州、袭击
+
+
+---
+### 工商部为企业纾解原产地证书（C/O）签发堵点
+
+*2026-12-23 19:19｜福厚*
+
+12月23日中午，工商部就旨在破解原产地证书（C/O）签发梗阻的新规定发布消息，为进出口企业创造便利条件，同时加强管理、严防原产地欺诈行为。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2Fimg-4079-9995-7470-3107-2750.jpeg&q=75"></div><p align="center"><em>印有“越南制造”（Made in Vietnam）标识的产品。示意图</em></p>
+
+据工商部表示，12月22日，政府正式颁行第449号《议定》，对《外贸管理法》中有关货物原产地的若干条款及组织、指引实施措施作出详细规定，正式取代2018年政府颁行的第31号《议定》。
+
+工商部还表示，未来期间的重点任务之一就是切实疏通C/O签发环节的瓶颈。
+
+对于属于越南已公告实施反倾销税、反补贴税、保障措施、关税配额或数量限制管理范围且尚未获发C/O的批次货物，贸易商可在自12月22日起最长30日的期限内向海关机构补交C/O。
+
+据工商部通报，新《议定》进一步完善了货物原产地认定规则，并明确界定了工商部、财政部以及省级人委会之间的管理职责分工。同时，针对C/O后发，以及在证书遗失、散失、损毁、分批拆单、复进口或出现非故意差错等情形下的C/O补发程序，新规定作出了更为具体、清晰的界定。
+
+此外，新规定还大力推进信息技术应用，依托集中式在线电子原产地管理与发证系统，全面辅助C/O签发手续及原产地自主声明核准文件的在线受理与办理。
+
+標籤：工商部、越南、原产地证书（C/O）、政府的第449号《议定》、外贸管理法、反倾销税、反补贴税、关税配额、海关机构、欺诈行为
+
+
+---
 ### 胡志明市市委副书记文氏白雪颁授干部任免《决定》
 
 *2026-12-23 18:38｜锦雪*
 
 12月23日下午，胡志明市市委常委务处举行了干部工作《决定》公布会议。胡志明市市委副书记文氏白雪主持会议。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/anh-pho-bi-thu-thanh-uy-tphcm-van-thi-bach-tuyet-trao-quyet-dinh-den-dong-chi-nguyen-ngoc-trung-499-7860.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市市委副书记文氏白雪向阮玉忠同志颁授任命《决定》。图：锦雪</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2Fanh-pho-bi-thu-thanh-uy-tphcm-van-thi-bach-tuyet-trao-quyet-dinh-den-dong-chi-nguyen-ngoc-trung-499-7860.jpg&q=75"></div><p align="center"><em>胡志明市市委副书记文氏白雪向阮玉忠同志颁授任命《决定》。图：锦雪</em></p>
 
 会上，胡志明市市委副书记文氏白雪向胡志明市发展研究委员会成员、本市市委办公厅原副主任阮玉忠颁授调动与任命《决定》，指定其参加胡志明市各大学、高等院校党部委员会、党委常务处，并出任胡志明市各大学及高等院校党委副书记职务。
 
@@ -298,7 +380,7 @@
 
 胡志明市市委副书记希望阮玉忠同志走上新岗位后，抓紧时间深入研究中央关于党的组织建设工作的各项新规定，以及市委有关相关工作领域的指导文件，从而为胡志明市各大学、高等院校党委常务处集体提出高质量参谋建议，圆满完成各项工作任务。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/1-dong-chi-van-thi-bach-tuyet-va-cac-dai-bieu-tang-hoa-chuc-mung-dong-chi-nguyen-ngoc-trung-8447-1395.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>1-Đồng chí Văn Thị Bạch Tuyết và các đại biểu tặng hoa chúc mừng đồng chí Nguyễn Ngọc Trung.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2F1-dong-chi-van-thi-bach-tuyet-va-cac-dai-bieu-tang-hoa-chuc-mung-dong-chi-nguyen-ngoc-trung-8447-1395.jpg&q=75"></div><p align="center"><em>1-Đồng chí Văn Thị Bạch Tuyết và các đại biểu tặng hoa chúc mừng đồng chí Nguyễn Ngọc Trung.jpg</em></p>
 
 文氏白雪同志与各位代表向阮玉忠同志献花表示祝贺。图：锦雪
 
@@ -314,7 +396,7 @@
 
 *2026-12-23 18:18*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_23/ca-si-truc-nhan-5623-4119.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>歌手竹仁参加演出。图自组委会</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Fca-si-truc-nhan-5623-4119.jpg&q=75"></div><p align="center"><em>歌手竹仁参加演出。图自组委会</em></p>
 
 据越通社报道，2026年第六届胡志明市国际音乐节——Hò dô（HOZO）于12月22日起启动系列活动，并于12月25日至26日在黎利大道和阮惠步行街举行为期两晚的免费大型音乐会。本届音乐节以“世界音乐之城”（City of World Music）为主题，预计将吸引超过20万人次观众。
 
@@ -326,7 +408,7 @@
 
 在阮惠步行街的国际灵感新星舞台上，韩国独立乐队Frankly、THE FIX将与越南青年艺人同台演出。总导演、音乐人辉俊表示，艺人之间的交流有助于进一步丰富城市的音乐生活。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_23/ban-nhac-han-quoc-9576-8877.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>ban-nhac-han-quoc.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Fban-nhac-han-quoc-9576-8877.jpg&q=75"></div><p align="center"><em>ban-nhac-han-quoc.jpg</em></p>
 
 韩国乐队GUGU。图自组委会
 
@@ -346,7 +428,7 @@
 
 据越通社报道， 12月22日，越南驻奥地利大使武黎泰黄会见奥地利原总理、网络安全和人工智能（AI）解决方案企业Dream集团创始主席塞巴斯蒂安·库尔茨，就加强两国合作，特别是科技和创新领域合作交换意见，为庆祝越奥建交55周年（1972—2027年）作准备。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_23/cuu-thu-tuong-ao-mong-muon-mo-rong-hop-tac-cong-nghe-voi-viet-nam-4358-962.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>越南驻奥地利大使武黎泰黄会见奥地利原总理、网络安全和人工智能（AI）解决方案企业Dream集团创始主席塞巴斯蒂安·库尔茨 图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_23%2Fcuu-thu-tuong-ao-mong-muon-mo-rong-hop-tac-cong-nghe-voi-viet-nam-4358-962.jpeg&q=75"></div><p align="center"><em>越南驻奥地利大使武黎泰黄会见奥地利原总理、网络安全和人工智能（AI）解决方案企业Dream集团创始主席塞巴斯蒂安·库尔茨 图自越通社</em></p>
 
 武黎泰黄大使表示，2027年是越奥关系发展的重要节点。双方将借此回顾建交55年来的合作成果，并进一步推动双边关系迈上新台阶，特别是深化科技创新合作。
 
@@ -368,7 +450,7 @@
 
 据越通社报道，克服战争后遗留问题，特别是失踪军人遗骸搜寻、归集和身份确认工作，继续是越美全面战略伙伴关系的重要基石之一。美国国防部战俘与失踪人员统计署（DPAA）主任凯利·麦基格12月22日在华盛顿接受越通社记者采访时，重申美方承诺在这一极具人道主义意义的领域加大对越支持力度。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/potal-dpaa-cam-ket-tang-cuong-ho-tro-viet-nam-tim-kiem-hai-cot-liet-si-6672-8629.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国国防部战俘与失踪人员统计署（DPAA）主任凯利·麦基格。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2Fpotal-dpaa-cam-ket-tang-cuong-ho-tro-viet-nam-tim-kiem-hai-cot-liet-si-6672-8629.jpg&q=75"></div><p align="center"><em>美国国防部战俘与失踪人员统计署（DPAA）主任凯利·麦基格。图自越通社</em></p>
 
 历经40多年，搜寻战争失踪军人合作已成为弥合创伤、建立互信和推动越美关系的象征。麦基格主任表示，上世纪80年代初，尽管面临经济制裁和贸易禁运，越南仍主动提出协助美方搜寻失踪军人，为两国1995年实现外交关系正常化作出了贡献。
 
@@ -379,108 +461,6 @@
 DPAA希望加强研究、联合研究及法医科学领域合作，助力越南加快推进战争失踪军人搜寻工作。麦基格强调：“这是一项极其神圣的使命，因为每个国家不仅对为国捐躯的军人负有责任，也对他们的家属负有责任。我们期待双方继续拓展合作，共同致力于搜寻各自国家的战争失踪军人。
 
 標籤：越南、500个昼夜行动、美国国防部战俘与失踪人员统计署（DPAA）、美国、越美全面战略伙伴关系、凯利·麦基格、华盛顿、搜寻战争失踪军人、国防部、潘文江
-
-
----
-### 韩国公布公共机构迁移计划：174家机构将迁离首尔
-
-*2026-12-23 16:36*
-
-据中新网援引韩联社报道，当地时间12月23日，韩国政府在首尔办公楼举行记者会，公布第二轮公共机构地方迁移计划。韩国银行(央行)、农协中央会、大韩贸易投资振兴公社(KOTRA)等174家机构将从首尔迁往地方。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fmetfone-2405-6647.jpg&q=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
-
-越南军队电信集团柬埔寨公司动工建设超6000万美元数据中心
-
-標籤：韩国银行、韩国、韩国政府、就业岗位、迁址、世宗市、大韩贸易投资振兴公社(KOTRA)、首尔、大田市、釜山市
-
-
----
-### 铁路部门推出最高80%春节火车票优惠并增投2万7000个席位
-
-*2026-12-23 16:16｜碧娟*
-
-2027丁未年春节期间，节前河内至西贡方向及节后返程方向的部分列车，全程硬座票价低至每张49万4000元，4人包厢软卧票价低至每张77万7000元。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/anh-ve-tau-2006-5248-5975-6766.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>河内火车站售票窗口正办理售票业务。图：红绒</em></p>
-
-12月23日，越南国家铁路集团表示，铁路部门将在2027丁未年春节春运高峰期，针对客流较少的反向列车推出多项优惠政策，票价最高降幅达80%。
-
-据越南国家铁路集团介绍，春节前后客流高峰期，铁路运输双向客运需求存在显著差异。
-
-为了提高列车运力利用效率、减少空驶情况，铁路部门针对客流较少的方向（包括节前由北向南方向及节后由南向北方向）实施多项票价优惠政策。
-
-具体是，节前的编号TN3、TN5列车及节后的编号TN4、TN6列车的河内—西贡全程及往返票价大幅下调，座票每张仅为49万4000元，4人包厢卧铺票每张仅为77万7000元，较对应高峰方向票价低约77%至80%。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/1-ve-tau-7030-5428-7695-8539.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>1-ve-tau-7030-5428.jpg</em></p>
-
-乘客在河内火车站购买火车票。图：红绒
-
-在多趟编号SE系列列车上，反向非高峰方向的部分长途区段座票价格也较客流密集方向低约63%至70%。
-
-其中，河内—荣市及往返区段票价较去年同期下调10%至20%。
-
-此外，铁路部门还针对反向非高峰方向、乘车里程800公里及以上的旅客推出一半票价优惠活动。每趟参与活动的列车均预留30张优惠票，全路累计投放约6000张。
-
-截至12月20日止，铁路部门已累计售出春节火车票14万5428张，实现客运收入2076亿元，其中，72%的车票通过线上渠道售出。
-
-目前，2027年1月27日至2月3日（即丙午年腊月二十至二十七）从西贡站开往北部各省的高峰方向车票，以及2027年2月9日至13日（即丁未年正月初四至初八）返程高峰车票已基本售罄。
-
-不过，自12月22日起，铁路部门已向整个春运售票系统增投约2万7000个席位，涵盖上述客流高峰日期。
-
-同时，在春节假期期间，铁路部门还将加开5趟西贡—芽庄列车、3趟西贡—三圻列车以及5趟河内—荣市列车，以满足民众新春出游需求。
-
-標籤：2027丁未年春节、铁路部门、越南国家铁路集团表、优惠政策、票价、西贡—芽庄列车、西贡—三圻列车、河内—荣市列车、河內至西贡列车、售罄
-
-
----
-### 胡志明市迈向发展绿色、可持续农业生产
-
-*2026-12-23 15:59｜德忠*
-
-12月23日，胡志明市农民协会举行2026年协会工作及农民运动总结会议，并部署2027年工作方向和任务。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_23/hoi-nong-nghiep-6505-2012.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市农民协会举行2026年协会工作及农民运动总结会议，并部署2027年工作方向和任务。图：德忠</em></p>
-
-越南农民协会中央委员会常务副主席潘如愿、胡志明市市委组织处副主任邓国全、胡志明市人民议会副主席黄清仁、胡志明市人委会副主席裴明盛出席会议。
-
-胡志明市人委会副主席裴明盛在会上发表时，表扬胡志明市农民协会2026年取得的突出成果。他强调，必须将农业、农民和农村纳入全市总体规划及发展战略。应正确认识农业空间在经济、生态、环境、文化及保障粮食安全等方面的作用和价值。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_23/hoi-nong-nghiep-1-1891-3912.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>hoi-nong-nghiep-1.jpg</em></p>
-
-胡志明市人委会副主席裴明盛表扬胡志明市农民协会2026年取得的突出成果。图：德忠
-
-胡志明市农民协会须重视推动合作社及农民开展绿色、安全、可持续生产，提高资源利用效率，保护环境；同时培养有知识的农民，逐步形成符合每个辖区条件和特点的现代化生产方式。
-
-裴明盛同志要求胡志明市农民协会重视结合劳动力市场需求开展职业培训；协助农民转变生计方式，发展家庭经济和合作经济，提升农民自主发展能力。
-
-值此之际，越南农民协会中央委员会领导向胡志明市农民协会颁发竞赛锦旗，表彰其在2026年竞赛运动中名列前茅。
-
-標籤：胡志明市、胡志明市农民协会、工作总结会议、绿色农业、农村发展、农业生态环境、现代化农业生产、合作社、农民生计转型
-
-
----
-### 2027 APEC“越南年：南非专家高度评价越南增长动力与东道主作用
-
-*2026-12-23 15:03*
-
-据越通社报道，在全球经济依然充满波动的背景下，越南正崛起为经济增长与吸引投资的亮点，并积极筹备履行2027年亚太经合组织（APEC）会议东道主职责。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_23/trung-tam-tai-chinh-quoc-te-du-kien-hoat-dong-cuoi-nam-nay-8186601-4798-2429.jpeg?w=800&ssl=1&quality=70"></div><p align="center"><em>2025年越南经济增长率达到8%，增速位居东盟首位。</em></p>
-
-南非全球对话研究所（IGD）高级研究员阿什拉夫·帕特尔（Ashraf Patel）在接受越通社驻南非记者采访时，高度评价越南在2026年取得的令人瞩目的经济社会发展成就，以及越南在筹备主办2027年APEC会议中所展现的作用与地位。
-
-帕特尔认为，越南成功实现了经济增长与经济发展的相互促进。国内生产总值（GDP）的高速增长有力吸引了外商直接投资（FDI），而FDI又通过补充资金和提升生产率反哺经济增长。他列举了2026年越南显著的投资吸引力：截至2026年11月30日，越南FDI注册总额达581.1亿美元，同比增长72.5%，实际到位资金预计达268亿美元。
-
-这位全球对话研究所专家指出，按购买力平价（PPP）计算，越南经济规模已突破1万亿美元大关，并正朝着两位数增长以及到2045年成为发达国家的目标迈进。越南已不再仅仅是一个专门出口纺织服装和鞋类的新兴市场，而是正在崛起为制造、电子与科技领域的重要中心。此前，世界银行（WB）也记录到，得益于出口和公共投资的拉动，2025年越南经济增长率达到8%，增速位居东盟首位。
-
-帕特尔指出，注重投资建设服务于生产和出口的高质量基础设施，这一政策是推动增长的“火车头”。此外，信息技术服务和旅游业等新增长极正创造大量就业岗位，助力越南保持均衡发展道路，成为过去十年亚洲的典型成功案例。凭借较高的劳动生产率、便利的互联互通网络以及作为亚洲支柱经济体重要伙伴的地位，越南正在多元化且极具韧性的供应链中占据稳固位置。
-
-谈及越南主办2027年APEC会议，帕特尔高度评价“共建自立自强、创新创意与共同繁荣的新纪元”这一主题，以及三大政策优先事项：提升经济生产率；促进区域贸易与投资；增强经济韧性与活力并提升民众生活质量。
-
-从南非和非洲的视角出发，帕特尔认为该地区可以向越南借鉴诸多实践经验，包括面向主力出口产业的产能建设战略与贸易政策、加大对机械设备及研发（R&D）的投入以及可持续能源转型。他强调，南非需要向越南学习的关键要素在于提高劳动生产率，同时升级公路、港口、铁路基础设施，并发展以旅游业为重点的服务经济，以培育新的增长动力和创造更多就业机会。
-
-標籤：越南、亚太经合组织、APEC、经济增长、国内生产总值、购买力平价、基础设施、劳动生产率、制造业、电子产业
 
 
 ---
@@ -526,13 +506,13 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 ---
 ### 美元汇率今日（12月23日）全面下跌
 
-*2026-12-23 09:45*
+*2026-12-23 09:45｜更新：2026-12-23 18:02*
 
 12月23日，越南盾（VND）兑美元（USD）汇率全面下跌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_23%2F1000074999-6439-3802.jpg&q=75"></div><p align="center"><em>今日，美元价格全面下跌。图片：陈越／越通社</em></p>
-
 据越南国家银行公布，今日美元中心汇率为2万5719元，较12月22日上午的2万5722元下跌3越盾。按照上下浮动5%的幅度，今日美元汇率上限为2万7005元，下限为2万4433元。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_23%2F1000074999-6439-3802.jpg&q=75"></div><p align="center"><em>今日，美元价格全面下跌。图片：陈越／越通社</em></p>
 
 截至今日上午8时20分，多家商业银行美元汇率大幅下调。
 
@@ -666,13 +646,115 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 
 ---
+### 韩国公布公共机构迁移计划：174家机构将迁离首尔
+
+*2026-12-23 16:36*
+
+据中新网援引韩联社报道，当地时间12月23日，韩国政府在首尔办公楼举行记者会，公布第二轮公共机构地方迁移计划。韩国银行(央行)、农协中央会、大韩贸易投资振兴公社(KOTRA)等174家机构将从首尔迁往地方。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fmetfone-2405-6647.jpg&q=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
+
+越南军队电信集团柬埔寨公司动工建设超6000万美元数据中心
+
+標籤：韩国银行、韩国、韩国政府、就业岗位、迁址、世宗市、大韩贸易投资振兴公社(KOTRA)、首尔、大田市、釜山市
+
+
+---
+### 铁路部门推出最高80%春节火车票优惠并增投2万7000个席位
+
+*2026-12-23 16:16｜碧娟*
+
+2027丁未年春节期间，节前河内至西贡方向及节后返程方向的部分列车，全程硬座票价低至每张49万4000元，4人包厢软卧票价低至每张77万7000元。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2Fanh-ve-tau-2006-5248-5975-6766.jpg&q=75"></div><p align="center"><em>河内火车站售票窗口正办理售票业务。图：红绒</em></p>
+
+12月23日，越南国家铁路集团表示，铁路部门将在2027丁未年春节春运高峰期，针对客流较少的反向列车推出多项优惠政策，票价最高降幅达80%。
+
+据越南国家铁路集团介绍，春节前后客流高峰期，铁路运输双向客运需求存在显著差异。
+
+为了提高列车运力利用效率、减少空驶情况，铁路部门针对客流较少的方向（包括节前由北向南方向及节后由南向北方向）实施多项票价优惠政策。
+
+具体是，节前的编号TN3、TN5列车及节后的编号TN4、TN6列车的河内—西贡全程及往返票价大幅下调，座票每张仅为49万4000元，4人包厢卧铺票每张仅为77万7000元，较对应高峰方向票价低约77%至80%。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2F1-ve-tau-7030-5428-7695-8539.jpg&q=75"></div><p align="center"><em>1-ve-tau-7030-5428.jpg</em></p>
+
+乘客在河内火车站购买火车票。图：红绒
+
+在多趟编号SE系列列车上，反向非高峰方向的部分长途区段座票价格也较客流密集方向低约63%至70%。
+
+其中，河内—荣市及往返区段票价较去年同期下调10%至20%。
+
+此外，铁路部门还针对反向非高峰方向、乘车里程800公里及以上的旅客推出一半票价优惠活动。每趟参与活动的列车均预留30张优惠票，全路累计投放约6000张。
+
+截至12月20日止，铁路部门已累计售出春节火车票14万5428张，实现客运收入2076亿元，其中，72%的车票通过线上渠道售出。
+
+目前，2027年1月27日至2月3日（即丙午年腊月二十至二十七）从西贡站开往北部各省的高峰方向车票，以及2027年2月9日至13日（即丁未年正月初四至初八）返程高峰车票已基本售罄。
+
+不过，自12月22日起，铁路部门已向整个春运售票系统增投约2万7000个席位，涵盖上述客流高峰日期。
+
+同时，在春节假期期间，铁路部门还将加开5趟西贡—芽庄列车、3趟西贡—三圻列车以及5趟河内—荣市列车，以满足民众新春出游需求。
+
+標籤：2027丁未年春节、铁路部门、越南国家铁路集团表、优惠政策、票价、西贡—芽庄列车、西贡—三圻列车、河内—荣市列车、河內至西贡列车、售罄
+
+
+---
+### 胡志明市迈向发展绿色、可持续农业生产
+
+*2026-12-23 15:59｜德忠*
+
+12月23日，胡志明市农民协会举行2026年协会工作及农民运动总结会议，并部署2027年工作方向和任务。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Fhoi-nong-nghiep-6505-2012.jpg&q=75"></div><p align="center"><em>胡志明市农民协会举行2026年协会工作及农民运动总结会议，并部署2027年工作方向和任务。图：德忠</em></p>
+
+越南农民协会中央委员会常务副主席潘如愿、胡志明市市委组织处副主任邓国全、胡志明市人民议会副主席黄清仁、胡志明市人委会副主席裴明盛出席会议。
+
+胡志明市人委会副主席裴明盛在会上发表时，表扬胡志明市农民协会2026年取得的突出成果。他强调，必须将农业、农民和农村纳入全市总体规划及发展战略。应正确认识农业空间在经济、生态、环境、文化及保障粮食安全等方面的作用和价值。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Fhoi-nong-nghiep-1-1891-3912.jpg&q=75"></div><p align="center"><em>hoi-nong-nghiep-1.jpg</em></p>
+
+胡志明市人委会副主席裴明盛表扬胡志明市农民协会2026年取得的突出成果。图：德忠
+
+胡志明市农民协会须重视推动合作社及农民开展绿色、安全、可持续生产，提高资源利用效率，保护环境；同时培养有知识的农民，逐步形成符合每个辖区条件和特点的现代化生产方式。
+
+裴明盛同志要求胡志明市农民协会重视结合劳动力市场需求开展职业培训；协助农民转变生计方式，发展家庭经济和合作经济，提升农民自主发展能力。
+
+值此之际，越南农民协会中央委员会领导向胡志明市农民协会颁发竞赛锦旗，表彰其在2026年竞赛运动中名列前茅。
+
+標籤：胡志明市、胡志明市农民协会、工作总结会议、绿色农业、农村发展、农业生态环境、现代化农业生产、合作社、农民生计转型
+
+
+---
+### 2027 APEC“越南年：南非专家高度评价越南增长动力与东道主作用
+
+*2026-12-23 15:03*
+
+据越通社报道，在全球经济依然充满波动的背景下，越南正崛起为经济增长与吸引投资的亮点，并积极筹备履行2027年亚太经合组织（APEC）会议东道主职责。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_23%2Ftrung-tam-tai-chinh-quoc-te-du-kien-hoat-dong-cuoi-nam-nay-8186601-4798-2429.jpeg&q=70"></div><p align="center"><em>2025年越南经济增长率达到8%，增速位居东盟首位。</em></p>
+
+南非全球对话研究所（IGD）高级研究员阿什拉夫·帕特尔（Ashraf Patel）在接受越通社驻南非记者采访时，高度评价越南在2026年取得的令人瞩目的经济社会发展成就，以及越南在筹备主办2027年APEC会议中所展现的作用与地位。
+
+帕特尔认为，越南成功实现了经济增长与经济发展的相互促进。国内生产总值（GDP）的高速增长有力吸引了外商直接投资（FDI），而FDI又通过补充资金和提升生产率反哺经济增长。他列举了2026年越南显著的投资吸引力：截至2026年11月30日，越南FDI注册总额达581.1亿美元，同比增长72.5%，实际到位资金预计达268亿美元。
+
+这位全球对话研究所专家指出，按购买力平价（PPP）计算，越南经济规模已突破1万亿美元大关，并正朝着两位数增长以及到2045年成为发达国家的目标迈进。越南已不再仅仅是一个专门出口纺织服装和鞋类的新兴市场，而是正在崛起为制造、电子与科技领域的重要中心。此前，世界银行（WB）也记录到，得益于出口和公共投资的拉动，2025年越南经济增长率达到8%，增速位居东盟首位。
+
+帕特尔指出，注重投资建设服务于生产和出口的高质量基础设施，这一政策是推动增长的“火车头”。此外，信息技术服务和旅游业等新增长极正创造大量就业岗位，助力越南保持均衡发展道路，成为过去十年亚洲的典型成功案例。凭借较高的劳动生产率、便利的互联互通网络以及作为亚洲支柱经济体重要伙伴的地位，越南正在多元化且极具韧性的供应链中占据稳固位置。
+
+谈及越南主办2027年APEC会议，帕特尔高度评价“共建自立自强、创新创意与共同繁荣的新纪元”这一主题，以及三大政策优先事项：提升经济生产率；促进区域贸易与投资；增强经济韧性与活力并提升民众生活质量。
+
+从南非和非洲的视角出发，帕特尔认为该地区可以向越南借鉴诸多实践经验，包括面向主力出口产业的产能建设战略与贸易政策、加大对机械设备及研发（R&D）的投入以及可持续能源转型。他强调，南非需要向越南学习的关键要素在于提高劳动生产率，同时升级公路、港口、铁路基础设施，并发展以旅游业为重点的服务经济，以培育新的增长动力和创造更多就业机会。
+
+標籤：越南、亚太经合组织、APEC、经济增长、国内生产总值、购买力平价、基础设施、劳动生产率、制造业、电子产业
+
+
+---
 ### 越南与匈牙利加强安全和公民保护等方面的合作
 
 *2026-12-23 14:34*
 
 据越通社报道，12月22日，越南驻匈牙利大使裴黎泰在布达佩斯与匈牙利内政部长外交顾问马加什·海吉奥利奥伊（Mátyás Hegyaljai）举行工作会谈，就双方在打击人口贩运、有组织跨国犯罪、非法移民以及保护在匈牙利越南公民等方面的合作进行交流。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/yqdxlbjwq/2026_12_23/vna-potal-viet-nam-va-hungary-thuc-day-hop-tac-an-ninh-bao-ho-cong-dan-9240103-7841-422-6963-122.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>越南驻匈牙利大使裴黎泰与匈牙利内政部长外交顾问马加什·海吉奥利奥伊合影留念。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_23%2Fvna-potal-viet-nam-va-hungary-thuc-day-hop-tac-an-ninh-bao-ho-cong-dan-9240103-7841-422-6963-122.jpeg&q=75"></div><p align="center"><em>越南驻匈牙利大使裴黎泰与匈牙利内政部长外交顾问马加什·海吉奥利奥伊合影留念。</em></p>
 
 会谈中，越南驻匈牙利大使裴黎泰强调，越南始终重视与匈牙利的传统友好关系和全面伙伴关系，高度评价两国关系取得的积极进展，其中包括安全和执法领域的合作。大使对越南公安部与匈牙利内政部取得的积极合作成果表示高兴，其中突出的是两国政府于2024年1月签署了关于打击有组织跨国犯罪合作的协定。
 
@@ -694,7 +776,7 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 国家银行副行长范青河在12月23日上午举行的越南国家银行（NHNN）新闻发布会上致辞时表示，截至12月21日，全国经济信贷余额约为21490万亿元，较2025年底增长15.5%。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_23/toancanh-6224-3288.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>信贷余额达21490万亿元，比2025年底增长15.5%</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_23%2Ftoancanh-6224-3288.jpeg&q=75"></div><p align="center"><em>信贷余额达21490万亿元，比2025年底增长15.5%</em></p>
 
 范青河副行长表示，2026年，由于受地缘政治冲突、通货膨胀、能源价格高企、贸易保护和公共债务风险影响，全球经济和金融市场面临诸多波动。包括美联储（Fed）在内的多家主要央行加息，给发展中经济体的资本流动、利率和汇率带来压力。
 
@@ -712,7 +794,7 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 国家银行开展若干机制，为各项增长动力创造信贷余地，其中，在管控房地产信贷时，社会住房、工业区、出口加工区、餐厅、酒店、旅游区、生态旅游区及度假区新增贷款余额不计入房地产信贷余额。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_23/anhha-7112-3105.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>anhha.jpeg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_23%2Fanhha-7112-3105.jpeg&q=75"></div><p align="center"><em>anhha.jpeg</em></p>
 
 国家银行副行长范青河。
 
@@ -738,7 +820,7 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 河内：多项优惠扶持政策助力基层文化体育设施发展
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/rgshuo/2026_12_23/1000075004-2727-8066.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>图：胡志明市公安厅对俊英、明俊及陈氏蓉（从左至右）作出起诉决定。图：胡志明市公安厅供图</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Frgshuo%2F2026_12_23%2F1000075004-2727-8066.jpg&q=75"></div><p align="center"><em>图：胡志明市公安厅对俊英、明俊及陈氏蓉（从左至右）作出起诉决定。图：胡志明市公安厅供图</em></p>
 
 涉嫌受贿逾1220亿元及50万美元，原春和坊人委会副主席被起诉并拘押
 
@@ -752,7 +834,7 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 据俄罗斯RT电视台报道，瑞典知名汽车制造商沃尔沃汽车（Volvo Cars）近日宣布，计划出售其位于比利时根特市（Ghent）工厂的大部分股权，同时将其位于中国成都的工厂转让给吉利集团旗下子公司。这两项交易均属于沃尔沃更广泛的重组战略，旨在降低生产成本。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_23/1000075001-3035-6854.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>沃尔沃位于比利时根特的工厂。图片：Photonews</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_23%2F1000075001-3035-6854.jpg&q=75"></div><p align="center"><em>沃尔沃位于比利时根特的工厂。图片：Photonews</em></p>
 
 根据沃尔沃汽车于12月22日发布的公告，根特工厂将通过沃尔沃汽车、吉利汽车和吉利控股共同成立的合资企业，转型为多品牌生产中心。
 
@@ -776,119 +858,33 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 
 ---
-### Vinafis Expo 2027预计吸引250多家参展商
+### TikTok账号“三煌（封杀）”运营者被起诉与暂拘
 
-*2026-12-23 12:38*
+*2026-12-23 19:44｜阮新*
 
-据越通社报道，第二届越南国际水产科技展（Vinafis Expo 2027）预计于2027年3月31日至4月2日在胡志明市举行，展览规模达9000平方米，预计将有250多家单位参展，并吸引约2万人次的贸易观众、专家和水产养殖户到场。
+胡志明市公安厅以“非法提供或使用计算机网络、电信网络信息”罪名对拥有逾2万2400名粉丝的TikTok账号“三煌（封杀）”运营者范鸿峰依法起诉并执行暂拘令。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_23/1000075015-7966-8555.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>各位代表按下启动按钮，正式启动第二届越南国际水产科技展—Vinafis Expo 2027的筹备工作。图：nhandan.vn</em></p>
+12月23日，胡志明市公安厅通报称，该厅调查警察机构已对犯下“非法提供或使用计算机网络、电信网络信息”罪名的TikTok账号“三煌（封杀）” (“Tam Hoàng (Phong Sát)”）运营者范鸿峰（1979年出生，常住在西宁省隆干乡，现居住在胡志明市茉莉园坊）作出嫌犯起诉《决定》并执行暂拘令。
 
-12月22日下午，越南水产协会在河内举行新闻发布会，介绍第二届越南国际水产科技展的相关信息。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2F1-cong-an-tphcm-bat-chu-tai-khoan-tiktok-tam-hoang-phong-sat-1-7196-5809-9354-9100-5271-163.jpg&q=75"></div><p align="center"><em>1-cong-an-tphcm-bat-chu-tai-khoan-tiktok-tam-hoang-phong-sat-1-7196-5809-9354-9100.jpg</em></p>
 
-在新闻发布会上，越南水产协会秘书长阮有勇表示，展览预计展出面积为9000平方米，吸引国内外250多家单位参展，并迎来约2万人次的贸易观众、专家和水产养殖户；同时，展览还将联结50多个国际组织和行业协会。
+胡志明市公安厅依法对范鸿峰作出起诉并暂拘。图：胡志明市公安厅提供
 
-展会展示的产品、技术和解决方案主要集中在六大领域：水产种苗；水产营养与病害防治；养殖技术与工艺；捕捞机械、设备及渔具；水产科技成果；物流及渔业后勤服务。
+此前，为贯彻落实公安部领导及胡志明市公安厅领导关于严厉打击利用网络空间从事违法犯罪活动的指示精神，刑警科已集中开展排查整治，重点打击“网络黑帮”团伙，同时严厉查处发布、传播宣扬暴力及黑社会、江湖习气等不良内容的行为。
 
-除展览活动外，Vinafis Expo 2027还计划举办多场专业会议和研讨会。3月31日将举行关于越南水产科技关键问题的研讨会，以及结合颁发Vinafis Expo 2027奖项的晚宴活动。
+经网络巡查，刑警科发现TikTok账号“三煌（封杀）”频繁发布大量视频，刻意塑造“江湖大哥”人设，在镜头前表现出凶狠嚣张、挑衅滋事的态度，并模仿暴力行为，以此虚张声势、博取社交媒体关注。
 
-4月1日举行的会议和研讨会将重点围绕以下议题展开交流：应用科学技术提高水产品捕捞和保鲜效率；水产养殖营养；各方在推动九龙江三角洲水产业可持续发展中的作用；海洋养殖发展解决方案；优质水产种苗资源开发；活鲜水产品对中国出口的现状与解决方案。
+警方调查核实，自2024年起，范鸿峰建立并运营上述账号，陆续发布多条视频打造“江湖老大”形象，企图令他人产生畏惧心理。截至警方核查时，该账号已积累逾2万2400名粉丝，累计有22万3200次点赞。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_23/1000075016-3748-7489.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>1000075016.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2F2-cong-an-tphcm-bat-chu-tai-khoan-tiktok-tam-hoang-phong-sat-3-3118-5668-3064-421.jpg&q=75"></div><p align="center"><em>2-cong-an-tphcm-bat-chu-tai-khoan-tiktok-tam-hoang-phong-sat-3-3118-5668.jpg</em></p>
 
-新闻发布会现场。图自nhandan.vn
+公安正对范鸿峰录取口供，为调查工作服务。图：胡志明市公安厅提供
 
-在新闻发布会上，越南第十六届国会代表、原农业与环境部副部长、越南水产协会主席冯德进表示，2026年水产业取得积极成果，预计产量达到973万吨，增长4%以上。
+胡志明市公安厅指出，此类内容公然鼓吹暴力、传播畸形价值观，对青少年的认知与行为构成潜在负面诱导，严重破坏社会治安与公共秩序。
 
-冯德进表示，为实现水产业可持续发展，需要同步实施各项解决方案，包括完善政策和法律，解决组织实施过程中存在的困难，推动科学技术应用以及捕捞和养殖设备更新；同时，有效动员各类资源，加强国家管理机构与行业协会之间的协调配合。
+根据依法收集的材料与证据，胡志明市公安厅调查警察机构已正式立案侦查、起诉嫌犯，并对范鸿峰实施暂拘令。目前，该案正在进一步扩大查并依法处理中。
 
-越南水产与渔政局局长陈廷伦认为，Vinafis Expo 2027的一大亮点是将养殖、捕捞及相关活动领域汇聚于同一展会。通过这一活动，企业、民众和管理机构将有更多机会接触新的科学技术成果。
-
-陈廷伦表示，水产业仍有很大发展潜力，但需要进一步推动科学技术应用、数字化转型和自动化，以提高捕捞和养殖的生产率、质量与效率；改善水产品保鲜环节，减少收获后损失，满足循环经济、减排和环境保护方面的要求。
-
-那通过展览、研讨会和企业对接活动，Vinafis Expo 2027旨在成为管理机构、科学家、专家和企业界交流的平台，推动科技进步成果转让与应用，促进贸易和水产全价值链投资合作。
-
-標籤：越南水产业、越南国际水产科技展、Vinafis Expo 2027、养殖技术、水产保鲜、活鲜水产品、水产业可持续发展、水产行业合作、环境保护、科技成果转让
-
-
----
-### 特朗普会见以色列新总理艾森科特
-
-*2026-12-23 12:18*
-
-据中新社报道，12月22日， 美国总统特朗普22日在佛罗里达州海湖庄园会见以色列新任总理艾森科特。特朗普在会晤后表示，目前没有立即针对伊朗采取新军事行动的计划。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_23/1000075019-661-8203.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>以色列总理加迪·艾森科特（左）于12月14日在议会会议上。图片：新华社（THX）</em></p>
-
-这是艾森科特就任以色列总理后，美以领导人首次面对面会晤。
-
-特朗普当天还表示，他和艾森科特讨论了伊朗、巴勒斯坦伊斯兰抵抗运动(哈马斯)和黎巴嫩真主党等问题。双方讨论“非常有成效”。
-
-美联社报道称，双方的会谈持续一个多小时。美方希望借此次会晤进一步了解艾森科特的政策构想，尤其是如何阻止伊朗获得核武器，同时评估以色列新政府对美方提出的所谓“加沙20点和平计划”的接受度。
-
-在当天会晤前，艾森科特对外表示，伊朗问题将是双方会晤的主要议题。他还重申了伊朗不得拥有核武器的立场。
-
-以色列中间派政党正直党领导人艾森科特12月10日晚就任以色列新一任总理，接替此前任看守政府总理的利库德集团领导人内塔尼亚胡。他曾表示，与美国联盟是以色列安全的核心支柱，新政府将重塑以色列的国际形象。
-
-標籤：特朗普、艾森科特、以色列、海湖庄园、美国、以色列新政府、以色列安全、国际形象、外交政策、巴以冲突
-
-
----
-### 河内市自2027年起扩大低排放区 燃油网约车不得在适用区域内通行
-
-*2026-12-23 12:01*
-
-据越通社报道，自2027年1月1日起，河内市将在还剑坊和南门坊扩大低排放区。燃油摩托车从事网约车运输经营的，不得在适用区域内通行。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_23/vna-potal-thanh-pho-ha-noi-thi-diem-vung-phat-thai-thap-tai-pho-co-tu-17-8865549-4419-741.jpeg?w=800&ssl=1&quality=65"></div><p align="center"><em>“低排放区”提示牌出现在官掌门附近——河内古街入口之一。</em></p>
-
-河内市农业与环境厅日前举行“环市一路低排放区——从试点结果到扩大路线图”会议，评估初期阶段成果，并讨论扩大试点范围时的交通组织和基础设施建设。
-
-落实2026年第3273号《决定》，自2026年7月1日起，河内市在还剑坊第1区和第2区试点低排放区，按车辆组别、时段和具体区域适用通行限制措施。
-
-据河内市农业与环境厅报告，试点区域内电动小汽车比例已增加。6条柴油公交线路已替换为电动车，使试点区域内运营的全部公交线路使用绿色能源车辆。
-
-与此同时，许多车辆也转移到外围道路或改在其他时段通行。
-
-到2027年6月底，河内预计对45条公交线路在环市一路范围内的行程免票。
-
-市农业与环境厅在试点区域内及周边运营7个监测点，以继续评估对空气质量的影响。
-
-在此期间，该市投入运营220个停车场、停车点和4个客运中转点，并计划在外围地区设置10个中转停车场。
-
-在各试点区域，管理单位已完善标志系统，组织78个巡逻组并结合摄像头监控。
-
-根据一期阶段低排放区实施结果，2027年河内将在还剑坊和南门坊第1、2、3区开展项目二期阶段。2028年和2029年，低排放区在环市一路全部区域实施。
-
-自2030年起，该市继续维持、评估效果并根据实际情况考虑调整。
-
-值得注意的是，在二期阶段，燃油摩托车从事网约车运输经营的，不得在适用区域内通行。应用程式提供单位有责任引导车辆。
-
-属于管控范围的燃油汽车必须满足4级以上排放标准。
-
-標籤：低排放区、还剑坊、南门坊、燃油摩托车、网约车、交通运输、电动车、公交线路、绿色能源、空气质量
-
-
----
-### 中东局势紧张，国际油价大涨
-
-*2026-12-23 11:40*
-
-12月22日，随着中东地区针对能源设施及油轮的新一轮袭击接连发生，国际原油价格在当天交易时段上涨逾3%，引发市场对石油供应中断风险的高度担忧。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_23/1000075018-6871-3549.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国得克萨斯州的一家炼油厂。图片：法新社／越通社</em></p>
-
-具体而言，布伦特原油期货价格上涨3.29美元，涨幅达3.6%，收于每桶93.90美元。美国西德克萨斯中质原油（WTI）价格上涨2.67美元，涨幅为3.3%，升至每桶84.34美元。两大国际原油基准价格均创下近三周以来的最高收盘水平，并从2026年8月的低位强劲反弹。
-
-从地区局势来看，地缘政治风险正在迅速升高。胡塞武装宣布，已将吉赞港、乌斯马尼亚天然气厂以及沙特阿美石油公司位于首都利雅得的相关设施列为袭击目标。与此同时，伊朗方面证实，有4艘油轮在霍尔木兹海峡遭爆炸物袭击后起火。
-
-分析人士认为，随着战事不断发展，国际石油市场正经历剧烈波动。本周，伊拉克及阿拉伯联合酋长国（UAE）近海商船遭袭事件增加，进一步加剧了波斯湾海域的航运拥堵状况。
-
-在外交努力方面，美国总统唐纳德·特朗普预计将与以色列新任总理加迪·艾森科特举行会晤，应对伊朗问题将成为会谈的首要议题。不过，面对冲突可能进一步扩大的风险，市场交易人士仍保持谨慎态度。
-
-从石油供需基本面来看，市场观察人士预计，美国上周原油库存将减少约80万桶，而成品油库存可能小幅增加。目前，市场正等待美国石油协会（API）及美国能源信息署（EIA）公布官方库存报告，以进一步了解全球最大经济体的石油消费情况。
-
-標籤：国际油价、原油价格、石油供应、美国原油库存、能源供应链、沙特阿美、石油市场、美国石油协会、美国能源信息、油轮
+標籤：胡志明市、公安部、胡志明市公安厅、刑警科、网络空间、违法犯罪活动、网络黑帮、网络巡查、排查整治、严厉打击
 
 
 ---
@@ -898,7 +894,7 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 一名曾任胡志明市春和坊干部的人员，因涉嫌受贿罪被批准起诉并执行临时拘押，另有两人一同被拘押。此案涉及行贿、受贿金额超过1220亿元及50万美元。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_23/1000075004-2727-8066.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>图：胡志明市公安厅对俊英、明俊及陈氏蓉（从左至右）作出起诉决定。图：胡志明市公安厅供图</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_23%2F1000075004-2727-8066.jpg&q=75"></div><p align="center"><em>图：胡志明市公安厅对俊英、明俊及陈氏蓉（从左至右）作出起诉决定。图：胡志明市公安厅供图</em></p>
 
 三名嫌疑人分别为：陈氏蓉（1968年出生，常住河内市安和坊），涉嫌行贿罪；范明俊，（1988年出生，常住胡志明市吉莱坊）及黎明俊英，后者曾任春和坊人委会副主席，涉嫌受贿罪。
 
@@ -949,28 +945,6 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 建设一支本领、廉洁、专业、负责任的检察干部队伍。每名干部、检察员都要真正做到“公明、正直、客观、谨慎、谦虚”，以人民的满意和信任作为衡量工作成效的标准。
 
 標籤：胡志明市人民检察院、检察工作、工作指标、公诉权、刑事案件、起诉阶段、社会发展目标、法律环境、司法活动、犯罪线索
-
-
----
-### 年息高达360%的两名高利贷放贷者被捕
-
-*2026-12-21 10:55｜阮新*
-
-胡志明市公安厅调查警察机关12月21日表示，已对丁英武（36岁，常住胡志明市富定坊）和邓高柏（42岁，常住胡志明市春和坊）作出紧急逮捕令，以调查 “民事交易中放高利贷”行为。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2Fimages-6157-3339.jpg&q=75"></div>
-
-此前，在执行2027年丁未年春节期间打击和镇压罪犯高峰期的辖区巡逻和管控过程中，胡志明市安会东坊公安发现丁英武和邓高柏形迹可疑，遂进行行政检查。经检查两人手机，公安发现与高利贷活动相关的数据，随即传唤二人到派出所接受调查。
-
-初步调查结果确定，丁英武和邓高柏共同出资，向安会东坊及周边部分坊的多名居民放贷，月息为20%至30%，相当于年息240%至360%，是《民法典》规定的最高利率的12至18倍。
-
-丁英武和邓高柏曾共同出资3000万元向一人放贷，最初适用月息30%，随后降至20%，利息两人平分。此外，丁英武还向另一人放贷4500万元，月息为20%。据调查材料，此人在借款期间共支付利息逾2亿零800万元。邓高柏也以月息20%向2人放贷，总额为2000万元。
-
-利息通过银行转账、电子钱包、转账服务和现金等方式支付。据调查机关表示，两名嫌疑人非法获利总额逾2亿5000万元。
-
-据安会东坊公安告知，由于利率过高，许多借款人陷入困境，无力偿还债务。有借款人借款时间长达数年，已支付的利息金额高达最初借款本金的数十倍。
-
-標籤：高利贷、紧急逮捕令、民事交易、犯罪、行政检查、非法获利
 
 
 ---
@@ -1148,13 +1122,13 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 12月22日上午，胡志明市平和坊人委会举行平和2小学升级扩建工程动工仪式，预计项目总额逾550亿元。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_22/tieu-hoc-binh-hoa2-8708-2785.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>各位代表举行项目动工仪式。图：维陈</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_22%2Ftieu-hoc-binh-hoa2-8708-2785.jpeg&q=75"></div><p align="center"><em>各位代表举行项目动工仪式。图：维陈</em></p>
 
 根据设计，工程将新建一栋设有半地下层及地面4层的教学楼，总建筑面积逾3000平方米。工程竣工后，将提升学校招生接纳能力，改善教学条件，并逐步朝着达到国家标准的目标迈进。项目计划于2026年至2028年期间实施，预计施工期为300天。
 
 在动工仪式上，平和坊人委会副主席阮进林表示，面对人口增长和都市化带来的压力，扩建学校及增加教室已成为迫切需求，对地方经济社会发展具有长远意义。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_22/tieu-hoc-binh-hoa2-1-3048-2637.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>tieu-hoc-binh-hoa2-1.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_22%2Ftieu-hoc-binh-hoa2-1-3048-2637.jpg&q=75"></div><p align="center"><em>tieu-hoc-binh-hoa2-1.jpg</em></p>
 
 各位代表参加项目动工仪式。图：维陈
 
@@ -1216,7 +1190,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 据越通社报道，12月20日下午，题为“两国一赛道”的越南老街—中国红河国际自行车赛闭幕式在越南老街省老街坊举行。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_21/potal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-2-4984-7772.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>参赛运动员。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_21%2Fpotal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-2-4984-7772.jpg&q=75"></div><p align="center"><em>参赛运动员。图自越通社</em></p>
 
 老街省文体与旅游厅领导代表在闭幕式上表示，本届赛事留下的不仅是成绩、奖牌和名次，更是越南老街与中国红河两地运动员、体育代表团及人民之间结下的深厚情谊与互助精神。赛事有助于促进老街省与红河州在体育、文化和旅游领域的交流，进一步深化双方友好合作，为建设和平、友好、稳定与发展的边境地区作出积极贡献。
 
@@ -1374,7 +1348,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 *2026-12-23 07:26*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_22/potal-dong-nai-khai-thac-loi-the-kinh-te-ho-huong-toi-tang-truong-xanh-8718551-3102-3575.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_22%2Fpotal-dong-nai-khai-thac-loi-the-kinh-te-ho-huong-toi-tang-truong-xanh-8718551-3102-3575.jpg&q=75"></div><p align="center"><em>图自越通社</em></p>
 
 据越通社报道，越南政府副总理胡国勇近日签署第2495号决定，批准《至2035年国家水资源战略和2075年展望》。
 

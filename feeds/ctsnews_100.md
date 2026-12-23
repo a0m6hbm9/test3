@@ -1,104 +1,64 @@
-### 秦慧珠開箱蔣萬安桌前電腦　揭幕僚提示內容 - 政治
+### 美國醞釀更嚴晶片管制「斷中後路」　中國握稀土反擊 - 國際
 
-*2026-12-23 19:50｜華視新聞網*
+*2026-12-23 21:00｜華視新聞網*
 
-秦慧珠開箱蔣萬安桌前電腦 揭幕僚提示內容
+美國醞釀更嚴晶片管制「斷中後路」 中國握稀土反擊
 
-台北市長到議會備詢，桌上除了麥克風，眼前還有提示螢幕。台北市議員秦慧珠卸任前開箱市長備詢台，揭露蔣萬安答詢時，會透過電腦查看幕僚整理的內容。回顧歷任市長，從馬英九時代的紙條提醒，到郝龍斌、柯文哲時期的提示螢幕，幕僚支援方式不斷進化。
+美中關係又陷緊張，美國國會進一步管制中國取得AI先進晶片和半導體設備，中國商務部開嗆反制，分析指出，中國已準備好因應，可能祭出稀土或AI零組件出口限制報復，將對美國造成衝擊，雖然美國正在努力建立替代供應鏈，但得要數年時間，才能大幅降低供應風險，令人擔心的是明年一月民主黨掌控國會，可能對中國再出招，局勢可能再升級。
 
-即將卸任的國民黨台北市議員秦慧珠，離開議會倒數中，特別回到工作25年的台北市議會，拍影片留下最後回憶，沒想到還意外公開市長蔣萬安備詢台的小秘密，台北市議員秦慧珠說：「市長在台上常常會看這個螢光幕，這個螢光幕到底長什麼樣子呢，我們今天就為大家介紹一下。」
+中國又來秀人形機器人多厲害，這回直接上工，帶上員工識別證後，認真查看今天的工作進度表，機器人說：「大家早上好啊。」接著隨即到工作崗位上打拚，接線鎖螺絲等精密組裝，都能應付得了，這款天軼2.0人形機器人，正在打造自己的升級版，只是中國機器人產業發展，能一路順遂嗎？
 
-秦慧珠親自帶鏡頭開箱，原來市長備詢台上設有兩塊螢幕，其中一塊同步顯示議員質詢內容，以及討論中的法案、議案，另一塊則是幕僚事先整理的答詢資料，輸入螢幕供市長即時查看，台北市議員秦慧珠說：「所以我們可以看到備詢的時候，市長常常會看這邊看這邊，就是看這塊螢幕上的答案。」
+隨著美國國會通過「出口管制現代化法案」，試圖斷了北京取得高階算力的後門，中國商務部發言人22日開嗆將反制，不滿美國過度延伸國安概念，破壞國際貿易秩序。
 
-台北市長柯文哲(2015.11)說：「坐立難安。」會坐立難安或許因為在這個位置上沒有任何螢幕可以看，在答詢台上就設置提示螢幕，柯文哲這時就要靠黃瀞瑩等幕僚協助除了市政議題。要是有問人時事題選總統有時就打上市長小心，面對議員質詢太過激動螢幕變成冷靜忍耐還加粗以放大，有時不忘打氣市長加油撐下去或是喊著要注意表情。
+CNA記者說：「中國正在準備並因應可能的衝擊，中國面臨的弱點不僅限於AI處理器，還可能進一步擴及記憶體晶片，英國金融時報報導中國政府，上週召集兩大晶片製造商開會，分別是長鑫存儲及長江存儲，兩家公司並不是生產，與輝達競爭的AI處理器，而是專門生產記憶體晶片，也面臨風險，因華盛頓打算限制出口，半導體製造設備和記憶體晶片。」
 
-台北市議員黃瀞瑩說：「有的時候會透過螢幕跟他稍微對話一下，不過在柯P時代這就參考使用而已，因為他有的時候還是會依照，他個人的意志去做回應這樣子。」同樣的螢幕台北市長郝龍斌時期也看的到，剛上任時只有眼前的米白色螢幕，到了後期2009年螢幕換成了黑色桌面上也擺了一台，除了提供市政資訊外台北市議員游淑慧想起當幕僚時，也常打上像是別生氣別動怒別吵架。
+分析指出中國如果反制，除了限制美國AI基礎建設，所需的關鍵零組件出口，最有利籌碼，就是眾所周知的，加強管制稀土出口。美國智庫戰略暨國際研究中心巴斯卡蘭說：「美國已投入數十億美元，建立不依賴中國的稀土供應鏈，但關鍵在供應鏈達全面運作規模，需要好幾年，因此任何供應中斷，都將立即衝擊美國，事實上我們的處境，甚至比去年更加危險，因中國對美國的稀土出口，從未完全恢復。」
 
-台北市議員游淑慧說：「透過螢幕呈現給市長，才不用說一直說有同仁上去幫忙，去補充背景。」相較之下電腦還沒普及前時任市長馬英九，當時還靠幕僚遞上小紙條到了2002年桌面上出現了電腦，從提示螢幕蔣萬安桌上還出現平板電腦，市長備詢工具一路升級幕僚支援也越來越即時。
+美國外交關係協會研究員麥奎爾說：「我認為最終他們會採取報復，也需要政府展現嫻熟的外交手腕，以確保他們不會脅迫我們的盟友，來對抗我們，話雖如此，我認為這情況會在可控範圍內。」
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/8b/53/96/97/8b5396977a4d90cf526e62bf17aba1ee.webp"></div>
+稀土是中國最好的武器，華爾街日報指出，儘管美中曾就恢復礦物供應談判，中國仍嚴格控制部分稀土出口，導致某些稀土價格較數年前，漲了超過100倍，買家都在急找其他供應來源，業界人士估算，美國至少需要18個月甚至數年，才能大幅降低供應風險，但就怕兩強打架的結果，又波及全球，且中國在此時再有重大計畫。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612043108562.jpg"></div>
+新華社記者說：「從國家發展改革委了解到，八部門近日聯合印發，『關於完善民營企業參與國家，重大項目建設長效機制的實施方案』。」計畫重點就是支持民營企業，投入AI積體電路等，高科技領域的發展，要拚突破美國技術封鎖顯而易見，就怕這波受到輝達晶片走私，引爆的立法只是開始，到了民主黨明年掌控國會，可能管控更多。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612043108470.jpg"></div>
+美國外交關係協會研究員麥奎爾說：「我還想指出拜登政府曾有規定，明確指出輝達只能向，可信賴的公司銷售晶片，輝達對此規定極力遊說，最終讓規定撤銷，所以他們才能向Megaspeed銷售晶片，這也是我們陷入當前局面的原因，必須制定實際的法規，防止這樣的情況發， 生 而不僅是仰賴對輝達的信任。」
 
-標籤：電腦、秦慧珠、蔣萬安
+美國巴倫周刊指出，這次法案主要是把商務部，現行出口禁令納入法律，對輝達的衝擊有限，路透引述知情人士還透露，趁輝達落難，英特爾獲得阿里巴巴騰訊等客戶，承諾購買超過200萬顆晶片。
 
+同一時間，華爾街日報報導，輝達原本在東南亞市場業績平平，是在轉而向中國提供算力的客戶，銷售晶片後獲利大增，然而接下來輝達風波，重塑AI供應鏈，美中科技戰誰能擺脫對手牽制，掌握AI主導權考驗接踵而來。
 
----
-### 歷史創舉！　SpaceX「星艦」第16次試飛　成功完整回收 - 國際
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114570.jpg&q=1"></div>
 
-*2026-12-23 19:45｜華視新聞網*
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113652.jpg"></div>
 
-歷史創舉！ SpaceX「星艦」第16次試飛 成功完整回收
-
-美國太空探索科技公司(SpaceX)，21日發射重型運載火箭「星艦」(Starship)，進行第16次測試飛行。「星艦」的下節超重型助推器，在發射後約6分半成功回收。上節星艦飛船完成約22小時軌道飛行，環繞地球14圈後，22日重返美國德州基地，由發射塔的巨型機械臂成功接住，首度在同一次任務中，成功回收火箭上下節，創下歷史紀錄。這項創舉讓火箭未來有望像民航客機一樣重複使用，降低衛星發射和太空運輸成本。
-
-美國太空探索科技公司SpaceX，21日在美國德州，發射旗下重型運載火箭星艦，進行第16次測試飛行，CNN記者哈柏德說：「到了週二(12/22)下午，星艦飛船及其高達236英尺(約72公尺)的，V3超重型火箭助推器，皆已安全返回地面，這是史上首次完整回收整套軌道運載火箭系統。」
-
-星艦發射後6分29秒，下節B23超重型助推器，成功回收，上節星艦飛船S43，完成約22小時軌道飛行，環繞地球14圈後，22日重返基地，被發射塔的巨型機械臂成功接住。
-
-太空與科學記者瓦托斯說：「SpaceX，將此視為火箭技術的『聖杯』，這代表火箭的兩大部分都能夠再次投入使用。」這是SpaceX首度在同一次任務中，成功回收火箭上下兩節，創下軌道級火箭完整回收的歷史紀錄。
-
-太空與科學記者瓦托斯說：「你可能很難相信，相較於巨大的星艦飛船本體，上面其實設有兩個小巧的掛鉤，透過這些掛鉤，星艦飛船能與發射塔上巨大的金屬臂，也就是他們所稱的「筷子」緊密扣合。」
-
-SpaceX這項創舉，讓火箭未來有望，像民航客機一樣重複使用，降低衛星發射和太空運輸成本，也攸關美國重返月球，以及執行長馬斯克，提倡移居火星的願景。CNN記者哈柏德(聲源)說：「SpaceX執行長伊隆馬斯克，週二(12/22)在社群媒體X上表示，太空船與推進器狀況皆良好，將會再次執行飛行任務。」路透社指出，星艦目前已經是全球威力最強大的火箭，這次試飛是為了驗證，耐用性與靈活操控能力。
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114555.jpg"></div>
-
-標籤：試飛、SPACEX、星艦
+標籤：美國、晶片、管制、打開世界之門
 
 
 ---
-### 季節限定天丼！　當季海味「廣島牡蠣」成碗中主角 - 綜合
+### 運動精英獎年度盛會　陳念琴紅禮服出席驚艷全場 - 運動
 
-*2026-12-23 19:45｜華視新聞網*
+*2026-12-23 20:40｜華視新聞網*
 
-季節限定天丼！ 當季海味「廣島牡蠣」成碗中主角
+運動精英獎年度盛會 陳念琴紅禮服出席驚艷全場
 
-天丼是天婦羅丼飯的簡稱，酥脆炸物搭配熱騰騰白飯，滿滿一碗視覺上超澎湃，有業者主打想吃什麼自己夾，可以按照個人喜好、預算及胃口來選擇，也有天丼品牌打破傳統從配飯改搭咖哩烏龍麵，帶來新的體驗。另外有業者則是以當季食材廣島牡蠣當天丼的主角，推出季節限定品項，讓饕客嚐嚐新鮮海味。
+來看到今年度體育界最大的頒獎典禮「運動精英獎」，拳擊國手林郁婷，榮獲最佳女運動員，是個人生涯的第3次。她在今年挺過性別風波，重新回到國際賽場，還拿下名古屋亞運金牌。能夠獲得精英獎肯定，讓她感觸很深，受訪時好幾次講到哽咽。而拳擊代表隊可說是大豐收，陳念琴也拿到最佳精神獎。她特別穿上紅色禮服出席，希望展現不同以往的魅力。
 
-超過30公分的星鰻下入油鍋中，師傅邊炸邊拉花，讓天婦羅既有酥脆口感也有視覺美感，一整碗澎湃天丼還要淋上醬汁，而隨冬季到來也要結合當季食材，有業者推出季節限定品項以廣島牡蠣當主角，現點現炸滿足饕客味蕾。
+一身紅色禮服出席，驚艷全場，拳擊女王陳念琴，雖然在名古屋亞運決賽惜敗、銀牌作收，但主動擁抱印度對手，展現氣度。拿到115年運動精英最佳精神獎，突破自我的裝扮，搶走眾人目光。
 
-還有業者主食也求新求變，烏龍麵淋上咖哩醬鋪起司，端上桌前要先炙燒，顛覆天丼傳統形式不配飯，改用烏龍麵搭配海陸天婦羅，吃完不夠滿足，還能用剩下的咖哩醬拌飯收尾，而吃天丼想握有更多選擇權也沒問題。
+運動精英獎最佳精神獎得主陳念琴說：「(嘗試過這樣的服裝或者出席這樣的場合嗎)，沒有，其實我非常地不自在，舉重選手(江)念欣給我很大的勇氣，長期以來被包裝得太中性了，她希望說拳擊手還是要展現自己的美，畢竟現在已經是大學姊了，不能說每次都西裝出席，所以就想說當學姊，應該要有學姊的樣子。」
 
-有品牌就主打「要吃什麼自己夾」一整排酥脆炸物任你選，想吃什麼全看個人喜好，也能考量當天的預算和胃口，還有多變吃法，民眾說：「我的話，可能會喜歡自己選吧，因為我喜歡吃不同口味，所以如果像是這種配好的，就會選它有沒有綜合或是，不然就是要再加點。」
+拳擊運動發揚光大，陳念琴第二度獲頒最佳精神、而林郁婷更是第三度封后，贏得最佳女運動員。但跟前兩次不同，她歷經了性別風波，被迫離開賽場，又谷底重生，勇奪名古屋亞運金牌，感觸更深。
 
-民眾說：「覺得看時間趕不趕跟餓不餓，因為假如說很餓的話，你就不用，這樣無腦就比較方便，假如說時間比較悠閒，比較多人，就可以大家各自點自己想吃的，也比較方便。」豐富天婦羅搭配熱騰騰白飯或麵，淋上醬汁讓人吃飽吃巧，要輕鬆點還是自由選，就看饕客自己想怎麼吃。
+運動精英獎最佳女運動員林郁婷說：「真的甚至自己都已經覺得自己沒有機會，再踏上到這種的賽場，還能夠讓我站在這邊，我是充滿感恩的心，大家看到光鮮亮麗的我們，但其實我自己是比較擔心後續基層的培養，希望未來我們培訓的機制可以更好，趕快讓後輩們進到國訓中心，經驗的傳承。」
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115216.jpg"></div>
+最佳男運動員，也是亞運金牌選手，台灣史上第一位跳高金牌傅兆玄脫穎而出。超過190公分的他，穿全白西裝領獎，顛覆過去的大男孩形象。運動精英獎最佳男運動員傅兆玄說：「我覺得這比比賽還要緊張，這(獲得精英獎)可以讓外界，不只外界，還有更多體育界，可以更認識，或是接觸到田徑這項運動，也會有更多資源的進入，我覺得這樣是非常不錯的。」
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115211.jpg"></div>
+田徑國家隊總教練孫念祖，攜手子弟兵，獲選最佳教練。最佳團隊，睽違15年出現並列得主，由田徑4*100公尺接力隊，跟軟網混雙余凱文、黃詩媛共享榮耀。年僅14歲的滑板女將林逸凡，則抱回最佳新秀，未來不可限量。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115213.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612233115177.jpg&q=1"></div>
 
-標籤：牡蠣、限定、廣島
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612233115160.jpg"></div>
 
-
----
-### 演唱會經濟藏商機！「雙蛋廊道」成飯店業新戰場 - 綜合
-
-*2026-12-23 19:35｜華視新聞網*
-
-演唱會經濟藏商機！「雙蛋廊道」成飯店業新戰場
-
-台北大巨蛋落成之後，帶動龐大的演唱會與賽事經濟，不少飯店業者，看準這樣的地理優勢，選擇就近布局在大小巨蛋周邊設點，搶攻追星族與球迷帶來的商機，有業者透露，每到演唱會前後，訂房需求都會大增，連同耶誕節、跨年這些熱門檔期，一樣也受惠。
-
-歌手蔡依林《Pleasure》，天后降臨大巨蛋，不只歌迷年年期盼，可觀的演唱會經濟，大小巨蛋周圍飯店業者，人人都想搶食這塊大餅，記者甘媄心說：「追星結束之後，從台北小巨蛋走路過來，只需要五分鐘的距離，就是看中這樣的地理位置優勢，新加坡酒店集團選擇在這，開設新的據點。」
-
-12月才開幕的簡約風飯店，超過半數房型都是雙人房，專攻外國旅客商務客為主，從房間能遠眺台北101，大小巨蛋通通走路可到，飯店企劃及品牌管理部副理謝宜君說：「大巨蛋只要步行大概15分鐘，那小巨蛋5分鐘內就會抵達，那不論你是商務，或是來觀光旅遊，週六的演唱會(客群)，其實滿明顯的。」
-
-另外還有坐落在，捷運忠孝復興站的精品飯店，與雙蛋之間相隔兩個捷運站，鄰近演唱會訂房需求暴增，尤其跨年耶誕等熱門檔期，三個月前就已經滿房，洲際酒店，今年開幕的五星級飯店，同樣也在「雙蛋廊道」間，圍繞著捷運板南線，精品飯店附近還有小巨蛋，大巨蛋旁的五星級飯店，與老牌設計旅店，客群定位大不同，但同樣以地理位置優勢，搶攻雙蛋及東區商圈市場。
-
-行銷專家胡恒士說：「像大巨蛋，它在整個棒球比賽的部分，其實占了相對來講比較小部分，很多時候其實是來自於演唱會，除了住房住宿之外，還有就是搭配著飯店的餐飲，也是很多飯店業者，想要爭取的商機之一。」專家認為演唱會及體育賽事等外溢效應，粉絲球迷帶來觀光財，也吸引業者插旗布局，商戰競爭持續升溫。
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/04/d5/eb/ae/04d5ebae3ec242c76db454bd32aea5db.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115211.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115212.jpg"></div>
-
-標籤：經濟、演唱會、廊道、雙蛋
+標籤：運動精英獎、林郁婷、陳念琴、傅兆玄
 
 
 ---
@@ -146,7 +106,7 @@ SpaceX這項創舉，讓火箭未來有望，像民航客機一樣重複使用�
 
 連鎖KTV副店長陳勁逸說：「主要都是點我們的三菜跟五菜，還有八菜一湯的組合，如果五六個人(平均)下來的話，一個人大概是一百出頭。」娛樂場所餐點掀起話題，也成了民眾另類的美食探索地點。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611233104445.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611233104445.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115186.jpg&q=1"></div>
 
@@ -176,7 +136,7 @@ SpaceX這項創舉，讓火箭未來有望，像民航客機一樣重複使用�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115186.jpg&q=1"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115184.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115184.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115183.jpg&q=1"></div>
 
@@ -206,7 +166,7 @@ SpaceX這項創舉，讓火箭未來有望，像民航客機一樣重複使用�
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611133100843.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F2b%2Fc0%2F46%2F3d%2F2bc0463d8a4d283e08472a770e0de378.webp&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F2b%2Fc0%2F46%2F3d%2F2bc0463d8a4d283e08472a770e0de378.webp&q=75"></div>
 
 標籤：訂房、爭議、追星、星國
 
@@ -228,7 +188,7 @@ SpaceX這項創舉，讓火箭未來有望，像民航客機一樣重複使用�
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/58/04/82/90/58048290ee7a99fabb03aa8674e929d6.webp"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115183.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115183.jpg&q=1"></div>
 
 標籤：中獎、烏龍、台中購物節
 
@@ -250,11 +210,11 @@ SpaceX這項創舉，讓火箭未來有望，像民航客機一樣重複使用�
 
 太平山莊經理阮名揚說：「(下午)1點45分左右啦，我們有接獲到通報，說有遊客在見晴步道那邊，滑落到下邊坡去，在我們步道封閉的，那個木柵欄杆那邊拍照，不慎滑落啦。」由於地點位處深山，消防人員從進入步道，到接觸傷者花了將近1小時，熱門祕境卻發生墜谷意外，民眾出遊拍照務必留意周遭，注意自身安全以免發生憾事。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112317.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112317.jpg&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115175.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115175.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115173.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115173.jpg&q=1"></div>
 
 標籤：宜蘭、太平山、墜谷
 
@@ -282,7 +242,7 @@ SpaceX這項創舉，讓火箭未來有望，像民航客機一樣重複使用�
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233114943.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612033108214.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612033108214.jpg&q=1"></div>
 
 標籤：台南、火災、宿舍、移工
 
@@ -306,11 +266,11 @@ SpaceX這項創舉，讓火箭未來有望，像民航客機一樣重複使用�
 
 財政部詳細說明時程，畢竟關乎是否能在過年前就能領到紅包，要使用哪種管道都要先看清楚，但相關部會也提醒民眾，目前尚未開放登記，正式網站也還沒公佈，也請國人小心，別受騙上當！
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612193113789.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612193113789.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612083109813.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612083109813.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/5b/0d/62/72/5b0d62720999b3f6921b0c70a88ec7eb.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F5b%2F0d%2F62%2F72%2F5b0d62720999b3f6921b0c70a88ec7eb.webp&q=75"></div>
 
 標籤：現金、領取、普發
 
@@ -332,11 +292,11 @@ SpaceX這項創舉，讓火箭未來有望，像民航客機一樣重複使用�
 
 屏東市公所工務課課員黃振瑞說：「民國85年的時候，由黃(清漢)前市長，同意扶輪社在那邊裝置，一個人90度鞠躬，等於是歡迎外縣市的人，來屏東市旅遊這樣子。」沒想到這回，因為起跑的外型太有想像空間，意外成為民眾眼中的雞腿和豬腳，讓這座28年老地標再度成為討論焦點。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202610/202610073087315.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202610%2F202610073087315.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202609/202609273083617.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202609%2F202609273083617.jpg&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115194.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115194.jpg&q=75"></div>
 
 標籤：全國運動會、裝置藝術、雞腿、地標、起跑
 
@@ -348,23 +308,23 @@ SpaceX這項創舉，讓火箭未來有望，像民航客機一樣重複使用�
 
 三重警車趕支援「鳴笛闖紅燈」 21歲騎士撞上傷重不治
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/18/e5/54/71/18e5547137c9c553d933d1fcf103441e.webp"></div><p align="center"><em>(圖/資料照片)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F18%2Fe5%2F54%2F71%2F18e5547137c9c553d933d1fcf103441e.webp&q=75"></div><p align="center"><em>(圖/資料照片)</em></p>
 
 新北市三重分局二重派出所巡邏車昨（22）日晚間11時許前往支援途中，行經光復路一段與興德路口時，與21歲江姓男大生騎乘的機車發生碰撞，江男傷重送醫不治。經初步了解，巡邏車駕駛27歲詹姓員警酒測值為0，途中均依規定開啟警示燈及鳴放警鳴器，詳細肇事原因及責任歸屬，警方將配合檢察官調查釐清。
 
 事發在22日晚間11點54分，三重分局二重派出所巡邏車前往支援途中，行經光復路一段與興德路口發生交通事故。從監視器畫面可以看到，當時警車有開啟警示燈並鳴放警鳴器，當下紅燈穿越路口時，21歲江姓男大生騎乘機車自左側駛來，雙方閃避不及猛烈相撞，機車車頭幾乎全毀，江男不幸傷重不治。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/4f/3b/7b/fd/4f3b7bfd38ff81241ea88bb8fa239816.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4f%2F3b%2F7b%2Ffd%2F4f3b7bfd38ff81241ea88bb8fa239816.webp&q=75"></div>
 
 三重分局深表遺憾與哀痛，經初步了解，巡邏車駕駛詹姓員警當時接獲通報前往支援，途中均依規定開啟警示燈及鳴放警鳴器。交通分隊已完成現場勘查與採證，駕駛員警酒測值為0。三重分局強調，全案將秉持客觀、公正立場，全力配合檢察官調查，釐清事故原因及相關責任。
 
 三重分局也於第一時間指派專人陪同家屬，後續將全力協助家屬處理喪葬及相關事宜。同時將持續關懷同仁身心狀況，適時提供心理支持及必要協助。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233114854.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114854.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233114855.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114855.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233114856.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233114856.jpg&q=75"></div>
 
 標籤：車禍、警車、騎士
 
@@ -376,7 +336,7 @@ SpaceX這項創舉，讓火箭未來有望，像民航客機一樣重複使用�
 
 新北第20座運動中心啟用！ 板橋光復運動中心試營運14天全館免費
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/ab/25/39/bf/ab2539bf4e8de523de93dfa1c8f63535.webp"></div><p align="center"><em>(圖/新北市政府 提供)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fab%2F25%2F39%2Fbf%2Fab2539bf4e8de523de93dfa1c8f63535.webp&q=75"></div><p align="center"><em>(圖/新北市政府 提供)</em></p>
 
 繼蘆洲三民運動中心啟用後，新北市迎來第20座國民運動中心，「板橋光復國民運動中心」於21日正式啟用，並從即日起至1月3日展開為期14天試營運全館設施免費體驗，還有一系列免費體驗課程，歡迎市民朋友踴躍一起來運動。
 
@@ -388,67 +348,67 @@ SpaceX這項創舉，讓火箭未來有望，像民航客機一樣重複使用�
 
 體育局指出，板橋光復運動中心除設置游泳池、健身房、羽球場、綜合球場及多功能教室等基礎運動設施外，更以「自由車」作為場館特色，設置專業自由車訓練室，結合自由車重點運動發展學校「光復高中」，提供競技選手專業訓練及一般民眾運動體驗使用，透過運動場館與學校運動發展相互串聯，讓全民運動與競技運動相輔相成，進一步厚植新北市基層運動人才培育量能。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/af/c0/e6/e8/afc0e6e891710aab1e2f407985130027.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Faf%2Fc0%2Fe6%2Fe8%2Fafc0e6e891710aab1e2f407985130027.webp&q=75"></div>
 
 除了豐富的運動設施，板橋光復運動中心更將運動元素轉化為藝術創作，以「從○開始」為公共藝術主題，將自由車的圓環意象、球體的運動軌跡與壺鈴造型融入場館空間，規劃《軌跡》、《自由》、《夜太美－板橋》及《登月計畫》等4件特色藝術作品，透過雕塑、動態裝置及數位互動體驗，讓民眾在運動之餘，也能感受藝術融入生活的趣味，為運動空間增添更多想像與活力。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610233093290.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610233093290.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/49/6f/1d/1d/496f1d1d538c48430c008c7151f88c68.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F49%2F6f%2F1d%2F1d%2F496f1d1d538c48430c008c7151f88c68.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114727.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114727.jpg&q=75"></div>
 
 標籤：板橋、免費、試營運、運動中心、新北
 
 
 ---
-### 暗諷？　鄭麗文讚竹市團結：沒只顧自己的議員里長 - 政治
+### 歷史創舉！　SpaceX「星艦」第16次試飛　成功完整回收 - 國際
 
-*2026-12-23 19:30｜華視新聞網*
+*2026-12-23 19:45｜華視新聞網*
 
-暗諷？ 鄭麗文讚竹市團結：沒只顧自己的議員里長
+歷史創舉！ SpaceX「星艦」第16次試飛 成功完整回收
 
-國民黨主席鄭麗文今(23)日上午，前往新竹市出席感恩茶會，同框連任成功的市長高虹安，除了要替議長、副議長選舉固票外，鄭麗文還在致詞時，大讚基層團結、並沒有因為市長不是國民黨籍的，就只顧著自己的選舉，似乎話中有話，另外，日前率領國民黨立委發出共同聲明，向黨中央喊話的總召傅崐萁，在下午時也缺席中常會，引發外界聯想。
+美國太空探索科技公司(SpaceX)，21日發射重型運載火箭「星艦」(Starship)，進行第16次測試飛行。「星艦」的下節超重型助推器，在發射後約6分半成功回收。上節星艦飛船完成約22小時軌道飛行，環繞地球14圈後，22日重返美國德州基地，由發射塔的巨型機械臂成功接住，首度在同一次任務中，成功回收火箭上下節，創下歷史紀錄。這項創舉讓火箭未來有望像民航客機一樣重複使用，降低衛星發射和太空運輸成本。
 
-致贈「眾望所歸」牌匾，祝賀新竹市長高虹安、高票連任，但這戰績、背後有藍營的全力奧援，黨主席鄭麗文藉著黨部「感恩茶會」，刻意點出團結的重要性，國民黨主席鄭麗文說：「我們國民黨新竹隊展現了高度的團結跟認真作戰，也沒有因為市長並非國民黨的候選人所以呢，我們就自顧自的，只顧著大家自己的議員跟里長。」
+美國太空探索科技公司SpaceX，21日在美國德州，發射旗下重型運載火箭星艦，進行第16次測試飛行，CNN記者哈柏德說：「到了週二(12/22)下午，星艦飛船及其高達236英尺(約72公尺)的，V3超重型火箭助推器，皆已安全返回地面，這是史上首次完整回收整套軌道運載火箭系統。」
 
-聽著是感恩基層，字裡行間，卻別有深意，致詞時更著重強調新竹市「藍白合」經驗，也是趁著跟高虹安同台，替正副議長選舉提前固票，國民黨主席鄭麗文說：「馬上就要再次地選舉議長副議長，這次的整合溝通也很順利。」新竹市長高虹安說：「前幾天呢，台灣民眾黨黃國昌主席，跟周榆修祕書長，也親自來到新竹市，拜會我們的目前的議長副議長的人選。」
+星艦發射後6分29秒，下節B23超重型助推器，成功回收，上節星艦飛船S43，完成約22小時軌道飛行，環繞地球14圈後，22日重返基地，被發射塔的巨型機械臂成功接住。
 
-只是民眾黨主席黃國昌，才公開抱怨、遭鄭麗文「已讀不回」，而隨後發言的高虹安，當著鄭麗文的面，不忘搬出民眾黨高層，在藍白互動，陷入僵局之際，日前率領國民黨團，向黨中央喊話的總召傅崐萁，也缺席中常會，因為這份「台灣必須贏」共同聲明。
+太空與科學記者瓦托斯說：「SpaceX，將此視為火箭技術的『聖杯』，這代表火箭的兩大部分都能夠再次投入使用。」這是SpaceX首度在同一次任務中，成功回收火箭上下兩節，創下軌道級火箭完整回收的歷史紀錄。
 
-傅崐萁被質疑衝著鄭麗文而來，甚至傳出是為了下屆不分區席次卡位，國民黨中央趕緊滅火，國民黨文傳會主委陳以信說：「許多中常委都特別提到說，其實在目前的黨章，在黨的相關規定，都有詳細的辦法跟作法，那應該要以黨章為主，那不應該在這個當中，等於是把黨中央架空，(鄭麗文)也強調自己相當是無私，無欲則剛。」對外要修補在野關係，對內得穩住2028提名話語權，選後國民黨布局，依舊暗潮洶湧。
+太空與科學記者瓦托斯說：「你可能很難相信，相較於巨大的星艦飛船本體，上面其實設有兩個小巧的掛鉤，透過這些掛鉤，星艦飛船能與發射塔上巨大的金屬臂，也就是他們所稱的「筷子」緊密扣合。」
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202610/202610263094051.jpg"></div>
+SpaceX這項創舉，讓火箭未來有望，像民航客機一樣重複使用，降低衛星發射和太空運輸成本，也攸關美國重返月球，以及執行長馬斯克，提倡移居火星的願景。CNN記者哈柏德(聲源)說：「SpaceX執行長伊隆馬斯克，週二(12/22)在社群媒體X上表示，太空船與推進器狀況皆良好，將會再次執行飛行任務。」路透社指出，星艦目前已經是全球威力最強大的火箭，這次試飛是為了驗證，耐用性與靈活操控能力。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202610/202610213092293.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114555.jpg&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202610/202610193091484.jpg"></div>
-
-標籤：鄭麗文、新竹市、高虹安
+標籤：試飛、SPACEX、星艦
 
 
 ---
-### 高議長綠兩派同挺康裕成　副手喬不攏將投票 - 政治
+### 季節限定天丼！　當季海味「廣島牡蠣」成碗中主角 - 綜合
 
-*2026-12-23 19:30｜華視新聞網*
+*2026-12-23 19:45｜華視新聞網*
 
-高議長綠兩派同挺康裕成 副手喬不攏將投票
+季節限定天丼！ 當季海味「廣島牡蠣」成碗中主角
 
-民進黨高雄市下屆正副議長選舉推派人選未定，新潮流與湧言會都支持現任議長康裕成續任，但副議長人選仍談不攏，協商不成將進行假投票，而現任副議長曾俊傑選前加入民進黨，假投票資格引發討論，對於捲入風波，他發文強調，不願陷入綠營派系問題，強調一切順其自然，給予祝福，期盼避開紛爭。
+天丼是天婦羅丼飯的簡稱，酥脆炸物搭配熱騰騰白飯，滿滿一碗視覺上超澎湃，有業者主打想吃什麼自己夾，可以按照個人喜好、預算及胃口來選擇，也有天丼品牌打破傳統從配飯改搭咖哩烏龍麵，帶來新的體驗。另外有業者則是以當季食材廣島牡蠣當天丼的主角，推出季節限定品項，讓饕客嚐嚐新鮮海味。
 
-高雄市議會這支議事槌，隨著新府會即將接手，會由誰來掌？民進黨內現任議長康裕成，是湧言會、新潮流兩派系，能接受的最大公約數，但副議長人選談不攏，高雄市議員(民)簡煥宗說：「我所知道還是有非湧言會的同志也想爭取，那我會覺得看小組今天(23日)就是說，利用今天的時間是不是來做協調，如果真的不行的話晚上就是做假投票。」
+超過30公分的星鰻下入油鍋中，師傅邊炸邊拉花，讓天婦羅既有酥脆口感也有視覺美感，一整碗澎湃天丼還要淋上醬汁，而隨冬季到來也要結合當季食材，有業者推出季節限定品項以廣島牡蠣當主角，現點現炸滿足饕客味蕾。
 
-根據了解兩大派系卡關主因，就在副議長人選，湧言會新潮流兩派，決定議長共挺康裕成，而副手人選，湧言會改推派李雨庭，新系則傳出有多人想角逐，如果協商不成，將進入假投票，而現任副議長曾俊傑，選前獲准加入民進黨，是否具有假投票資格引發討論。高雄市議員(民)簡煥宗說：「過去2014年也有假投票過，所以我會覺得這都是民主程序的一個部分。」
+還有業者主食也求新求變，烏龍麵淋上咖哩醬鋪起司，端上桌前要先炙燒，顛覆天丼傳統形式不配飯，改用烏龍麵搭配海陸天婦羅，吃完不夠滿足，還能用剩下的咖哩醬拌飯收尾，而吃天丼想握有更多選擇權也沒問題。
 
-邱俊憲在臉書發文表示，歡迎新同志加入，但地方黨部主委等選舉，設有入黨滿1年資格門檻，如果黨團假投票採不同標準，也應該交代依據，而曾俊傑則發文表示，他從政以來秉持不分派系的初衷，曾經是藍營議員的他，退黨後儘管加入綠營，敏感時機不願陷入派系問題，強調一切順其自然，盼避開派系紛爭，民進黨高雄市正副議長之爭，進入關鍵時刻，至今仍變數不斷。
+有品牌就主打「要吃什麼自己夾」一整排酥脆炸物任你選，想吃什麼全看個人喜好，也能考量當天的預算和胃口，還有多變吃法，民眾說：「我的話，可能會喜歡自己選吧，因為我喜歡吃不同口味，所以如果像是這種配好的，就會選它有沒有綜合或是，不然就是要再加點。」
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/27/81/13/0b/2781130bc967a0dfbee4e7a397cce5ad.webp"></div>
+民眾說：「覺得看時間趕不趕跟餓不餓，因為假如說很餓的話，你就不用，這樣無腦就比較方便，假如說時間比較悠閒，比較多人，就可以大家各自點自己想吃的，也比較方便。」豐富天婦羅搭配熱騰騰白飯或麵，淋上醬汁讓人吃飽吃巧，要輕鬆點還是自由選，就看饕客自己想怎麼吃。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115213.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115216.jpg&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115211.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115211.jpg&q=75"></div>
 
-標籤：高雄、投票、議長
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115213.jpg&q=75"></div>
+
+標籤：牡蠣、限定、廣島
 
 
 ---
@@ -510,11 +470,11 @@ SpaceX這項創舉，讓火箭未來有望，像民航客機一樣重複使用�
 
 秦慧珠開箱蔣萬安桌前電腦 揭幕僚提示內容
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115217.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115217.jpg&q=75"></div>
 
 季節限定天丼！ 當季海味「廣島牡蠣」成碗中主角
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115218.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115218.jpg&q=75"></div>
 
 歷史創舉！ SpaceX「星艦」第16次試飛 成功完整回收
 
@@ -542,7 +502,7 @@ SpaceX這項創舉，讓火箭未來有望，像民航客機一樣重複使用�
 
 學生說：「有些材料的話可以和家人一起學，比較傳統希望它能傳承下去。」憑著這股堅持與巧思，將傳統春仔花加入創新，更透過校園傳承，讓這門指尖上的老工藝，繼續綻放新生命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612223114827.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612223114827.jpg&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612223114826.jpg&q=75"></div>
 
@@ -574,7 +534,7 @@ SpaceX這項創舉，讓火箭未來有望，像民航客機一樣重複使用�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114777.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612233115241.jpg&q=75"></div>
 
 標籤：台達電、盧燕俐、鈔錢部署
 
@@ -684,63 +644,11 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612223114827.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612223114827.jpg&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612223114826.jpg&q=75"></div>
 
 標籤：宜蘭、環境、博覽會、永續
-
-
----
-### 高鐵「大學生優先訂位」是詐騙！　官方示警：勿提供個人及金融資料 - 生活
-
-*2026-12-23 17:20｜華視新聞網*
-
-高鐵「大學生優先訂位」是詐騙！ 官方示警：勿提供個人及金融資料
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/25/f0/d0/fd/25f0d0fd619df28c2a1257d515652e78.webp"></div><p align="center"><em>(圖/資料照片)</em></p>
-
-台灣高鐵今(23)日表示，近日有不明人士假冒台灣高鐵名義，寄發「大學生專屬優先訂位」電子郵件或訊息，要求提供個人及信用卡資料。台灣高鐵強調，並無推出「大學生專屬優先訂位」專案，切勿點擊不明連結，或提供個人及金融資料，以免遭受詐騙。
-
-高鐵公司表示，疑似有詐騙集團假冒台灣高鐵名義，寄發「大學生專屬優先訂位」電子郵件或訊息，宣稱提供大學生優先訂位及乘車優惠，要求提供個人及信用卡資料。
-
-高鐵公司澄清，目前並無推出「大學生專屬優先訂位」專案，亦未要求旅客提供學號、學校信箱密碼、身分證字號或信用卡資料等。大學生如有購票需求，請依循台灣高鐵官方公告之訂票通路及相關購票規定辦理，切勿點擊不明連結，或提供個人及金融資料，以免遭受詐騙。
-
-[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
-
-台灣Uber優快送年成長位居全球第四 耶誕送件量最高達平時7倍
-
-中華郵政調升存款利率 定存100萬元年可領1.85萬元利息
-
-友善家庭職場標章116年上路 金質獎免勞條專案勞檢
-
-陽明交大研究讓催化劑更耐用 有助二氧化碳回收
-
-藥局買事後避孕藥「不必當場吃」 食藥署曝試辦規劃：須藥師評估指導
-
-爆台北馬拉松拿到「即期麵包」！ 張景森再發聲澄清：公司已主動聯繫
-
-調查：台灣近6成過重及肥胖兒童 未採控制體重措施
-
-高中英聽二試成績12/24揭曉 可擇優用於入學管道
-
-高中完全免試入學135校參與 116年1/15公告簡章
-
-Muse登台！網友訂熱門Buffet 專家警告安全底線
-
-事後避孕藥試辦轉彎 食藥署：滿16歲可買且免現場服用
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612113111232.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612233115129.jpg"></div>
-
-竹北鳳崎、澎湖窟步道首期工程將完工 串聯山湖海景觀
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612233115127.jpg"></div>
-
-桃園跨年首移A16橫山站 機捷連續41小時不收班
-
-標籤：大學生、詐騙、信用卡、高鐵、訂位
 
 
 ---
@@ -756,39 +664,39 @@ Muse登台！網友訂熱門Buffet 專家警告安全底線
 
 [[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
 
-中共10項涉台措施 鄭麗文指示副主席組成工作小組
-
-今年開放印度移工來台？ 藍：反對 綠：藍態度轉彎
-
-張勝德.陳美玲4宜蘭老將未登記參選！ 藍黨部急開會討論
-
-北市松信議員初選白熱化！ 藍雙姝市場碰頭冷冰冰
+傳施壓幫中國瑞幸咖啡引進台灣？ 鄭正鈐認「收陳情」：從未要求任何機關違法放行
 
 洪孟楷推鞭刑公投！ 吳思瑤：立委該強化法制非丟給人民
 
-中國宣布10項對台措施 柯志恩：盼走得長遠
+藍委提議每人普發1萬元「石油津貼」 主計長：先以凍漲為主
+
+北市松信議員初選白熱化！ 藍雙姝市場碰頭冷冰冰
 
 卓揆批鄭習會「玩火玩過頭」 藍：處理不了兩岸就抹紅
 
-傳施壓幫中國瑞幸咖啡引進台灣？ 鄭正鈐認「收陳情」：從未要求任何機關違法放行
+中共10項涉台措施 鄭麗文指示副主席組成工作小組
 
 傳魏平政空降參選 謝衣鳯等3人籲中央擇1人徵召
 
 中共10項涉台措施 周春米籲農民做好品質行銷全世界
 
-藍委提議每人普發1萬元「石油津貼」 主計長：先以凍漲為主
+中國宣布10項對台措施 柯志恩：盼走得長遠
 
 柯文哲遭控收1500萬賄款 北院：自白須有補強證據
+
+今年開放印度移工來台？ 藍：反對 綠：藍態度轉彎
+
+張勝德.陳美玲4宜蘭老將未登記參選！ 藍黨部急開會討論
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202607%2F202607083053289.jpg&q=75"></div>
 
 藍白推經部主責「無人機」遭綠批 藍委：國防部仍監督機密
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/ac/ec/8c/af/acec8caf5fcbfb87fb794643f8d80fae.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fac%2Fec%2F8c%2Faf%2Facec8caf5fcbfb87fb794643f8d80fae.webp&q=75"></div>
 
 痛批翁曉玲「一稿13用」亂砍13部會預算 吳思瑤：無差別預算恐攻
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202606/202606163044611.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202606%2F202606163044611.jpg&q=75"></div>
 
 會期中！ 立委現身印尼台商晚宴 政院籲速審預算
 
@@ -810,10 +718,10 @@ Muse登台！網友訂熱門Buffet 專家警告安全底線
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/78/1f/58/5c/781f585ce3351b3e886ae8e4ac097362.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/1c/11/73/0d/1c11730d47ff24cb985cbca528365ef2.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1c%2F11%2F73%2F0d%2F1c11730d47ff24cb985cbca528365ef2.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/9d/97/32/1e/9d97321e8d548bdaf81af89df4710fd8.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9d%2F97%2F32%2F1e%2F9d97321e8d548bdaf81af89df4710fd8.webp&q=75"></div>
 
 標籤：高雄、音樂、亞洲明星盛典AAA

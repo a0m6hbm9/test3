@@ -1,30 +1,52 @@
+### 奪命工傷｜船工疑遭船東自製鐵勾擊中亡　資深船長質疑涉事鐵勾是否合法
+
+*2026-12-23 19:27*
+
+上月有船工疑遭船東自製、帶鐵勾的纜繩擊中身亡，船工朋友、資深拖船船長布先生聯同船工家屬（23 日）在工業傷亡權益會陪同下今見記者。布先生強調自己從未見過用涉事鐵勾進行工作，懷疑涉事船的船長操作不當，又質疑該船長未盡責通知船員退到安全區域。
+
+布先生有 33 年在拖船工作的經驗，他表示從未見過會使用涉事款式的鐵勾，更不會用於勾起鋼纜。他表示，通常會用拖船船尾的拖勾，勾起躉船船錨鋼纜，向前駛拖行，同時由躉船配合收起船錨。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-23-1024x683.jpeg"></div><p align="center"><em>Image 1</em></p>
+
+質疑使用涉事鐵勾是否合法
+
+另一個方法是用纜索，將有合格證書的勾，繫在拖船正前方，用該勾勾起鋼纜，拖船向後駛拖行，布先生質疑，使用涉事鐵勾是否合法，「嗰個過程都唔應該係用嗰種，佢哋公司唔應該畀人用嗰種。」
+
+繫於左前舷 質疑涉事船長操作不當
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-19-1024x683.jpeg"></div><p align="center"><em>Image 2</em></p>
+
+船工長子郭先生早前引述船東，指涉事鐵勾事發時繫於左前舷，布先生指他從未試過將帶勾纜繩繫於這個位置，「一係（繫於）船頭正中間嘅位，唔係側邊嗰啲位，個力學都唔同啦！」他和郭先生都懷疑，涉事船長將鐵勾繫於左前舷之餘，更操作不當，向拖駛拖行，才導致纜繩索回彈發生意外。
+
+感憤怒 「根本唔可以接受」
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-22-1024x683.jpeg"></div><p align="center"><em>Image 3</em></p>
+
+布先生又強調，船長有責任在拖錨時通知船員避向纜繩的相反方向，例如繫於船頭，則要求船員到船尾躲避，然後才啟動船隻，「問題上船長有冇做咗呢樣嘢呢？未做你自己私下開車（船），就係一個適當嘅問題嚟。」
+
+作為事主朋友，布先生感到很憤怒，「我睇到呢啲咁嘅動作，根本唔可以接受，再係咁落去會令到日後都會有人傷亡。」
+
+工權會總幹事蕭倩文再促請海事處作公平公正調查，還完事件真相。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-15-1024x683.jpeg"></div><p align="center"><em>Image 4</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 5</em></p>
+
+
+---
 ### 膳心月餅案｜官指包裝須持食物廠牌　供應子公司屬批發須存紀錄　母公司兩罪成罰 1.2 萬考慮上訴
 
-*2026-12-23 19:13*
+*2026-12-23 19:13｜更新：2026-12-23 19:14｜集誌社記者*
 
 社企「膳心小館」2024 年被食環署查封及檢走大批月餅，母公司否認「無牌食物製造廠」等兩罪受審。案件今（23 日）於九龍城法院裁決，暫委裁判官莊保兒指火，考慮環境證據整體累積，壓倒性指向現場正進行包裝工序，非辯方所言純粹貨倉用途，加上公司逾期未提交備存紀錄，裁定兩項罪名成立，共罰款 1.2 萬元。公司義務顧問表示，對結果感無奈荒謬，會考慮上訴。
 
-遭票控「無牌食物製造廠」等兩罪
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-09-at-13.46.12-1-1024x768.jpeg"></div><p align="center"><em>Image 1</em></p>
-
 膳心小館母公司「香港文網有限公司」，否認「沒按獲授權人員要求提供備存紀錄以供查閱」及「無牌食物製造廠」兩罪，指在 2024 年 8 月 30 日，未有提供 2024 年 5 月 23 日至 8 月 22 日期間，所有本地獲取或進口月餅、批發的紀錄；及於 2024 年 8 月 22 日，在九龍灣臨興街 19 號同力工業中心 B 座 5 樓 15 室，並非根據和按照署長所批出的牌照而經營食物製造廠。
-
-官：壓倒性指向現場包裝
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/09/image-7-1024x768.jpeg"></div><p align="center"><em>Image 2</em></p>
 
 就「無牌食物製造廠」罪，裁判官接納控方證人證供，指涉案處所內有大批不同口味散裝月餅，雖已放入透明膠袋密封，但缺乏完整食物標籤，根據法例僅屬半製成品，須裝入有食物標籤的盒才可作商業零售用途；而現場存有大量印有營養標籤及對應口味的月餅盒，有工人集中及大量地將紙卡摺成月餅盒。
 
-包裝工序須持食物製造廠牌照
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/PHOTO-2025-09-18-05-24-15.jpg"></div><p align="center"><em>Image 3</em></p>
-
 裁判官續指，雖然食環人員無親眼目睹工人將月餅入盒，但考慮環境證供整體累積，包括現場放有無標籤的散裝月餅、印有標籤的月餅盒、多名工人摺盒、附近有隨手可觸及的散裝月餅、有已入盒的月餅、有月餅送貨發票及疑似團購紀錄、同日在石硤尾「膳心小館」有標示價錢的同款月餅出售等，均壓倒性指向現場正進行包裝工序，將半製成品裝入有法定營養標籤的月餅盒。裁判官指，配製食物售給他人、包括包裝工序，須持食物製造廠牌照，不論有無爐具或封口機，凡將食品包裝或重新包裝，該處即屬食物製造廠。
 
-處所非純粹貨倉用途
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/06/0N5A8803-1024x768.jpeg"></div><p align="center"><em>Image 4</em></p>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223114909im_/https://thecollectivehk.com/wp-content/uploads/2026/06/0N5A8803-1024x768.jpeg?w=1200&quality=75"></div>
 
 就辯方稱處所僅用作「貨倉」，裁判官指據膳心小館商業登記，涉案處所業務性質為包裝工場和批發中心，指不論控方證人觀察、客觀環境相片或公司自述，均明顯一致指出，處所非如辯方所言純粹貨倉用途，相關抗辯理由不成立。
 
@@ -34,47 +56,191 @@
 
 就辯方稱涉案月餅是「自己賣畀自己」、並非分銷商，裁判官不同意，指法律上膳心小館的母公司及餐飲牌照持有公司是完全獨立實體，即使實質控制人相同也不能混為一談；而母公司將月餅供應予另一公司，已構成以批發方式供應，被告作為供應或分銷商須有相關完整紀錄。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-09-at-15.50.22-1024x768.jpeg"></div><p align="center"><em>Image 5</em></p>
-
 裁判官指，食環署發出通知書有法律效力，但被告逾期未提交，又指公司有責任尋求獨立法律意見了解，不能推給執法人員，因其無責任充當法律顧問。而辯方指負責人已回覆月餅來自萬昌製造廠等，亦完全不符條例要求，相關辯解不成立。
 
-公司無作供 無證據過萬月餅屬免費派發
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-09-at-15.50.24-1024x768.jpeg"></div><p align="center"><em>Image 6</em></p>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223114909im_/https://thecollectivehk.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-09-at-15.50.24-1024x768.jpeg?w=1200&quality=75"></div>
 
 裁判官續指，被告公司沒作供，無證據處所多達 2349 盒月餅及 9222 個散裝月餅，均屬免費派發用途，亦無證據解釋為何安排工人在處所批量摺疊月餅紙盒，法庭不能在缺乏事實基礎下憑空推測。
 
 就兩名辯方證人供稱，膳心小館過往免費派月餅，處所內月餅非供出售。裁判官接納兩人誠實、但認為對本案無實質幫助，因兩人均非處所管理人員或現場接洽工人，對月餅來源去向沒有認知。
 
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223114909im_/https:/thecollectivehk.com/wp-content/uploads/2025/07/DSCF1158.jpeg?w=1200&quality=75"></div>
+
 裁判官指，即使過往有慈善派月餅活動，但不能排除同時有商業銷售活動，而控方環境證據指向月餅作商業用途；又指如涉案月餅純粹慈善派發，無必要耗費人力摺疊有完整標籤的零售紙盒。就辯方稱因負責人曾向食環發律師信，因此遭針對，官認為純粹揣測，亦不能改變本案客觀事實和環境證供，裁定兩罪罪成。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2025/07/DSCF1158-1024x683.jpeg"></div><p align="center"><em>Image 7</em></p>
-
-求情指實體食肆已結業、經營困難
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2025/07/DSCF1174-1024x683.jpeg"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223114909im_/https:/thecollectivehk.com/wp-content/uploads/2025/07/DSCF1174.jpeg?w=1200&quality=75"></div>
 
 控方申請充公涉案逾萬個月餅產品，辯方無反對。辯方求情指，被告為社企，原本經營的食肆「膳心小館」已因種種原因結業，現時無任何實體營運。公司服務對象為弱屬社群，包括長者、單親媽媽、甚至流浪貓，昨晚冬至仍招待 240 個貧病長者過冬，當中九個為末期病患者，並曾獲香港社會服務聯會頒發證書，嘉許關懷社區，今日（23 日）亦獲發證書指其關懷社會文化九年。
 
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223114909im_/https:/thecollectivehk.com/wp-content/uploads/2025/06/0N5A8812-2.jpeg?w=1200&quality=75"></div>
+
 辯方指，公司為良心社企，大部分開支用於社會服務，如派飯、派月餅，每月盈利僅一萬多元，經營困難。加上本案不涉食物安全問題，望法庭體諒公司財政狀況和案件背景，亦非「落手落腳」製造月餅，判處較少罰款。
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2025/06/0N5A8812-2-1024x768.jpeg"></div><p align="center"><em>Image 9</em></p>
-
-判罰款 1.2 萬元
 
 裁判官表示，考慮公司屬初犯、結業前是社企，過往曾舉辦慈善性質活動，但本案乃經審訊定罪，考慮整體情況，判每張傳票罰款 6,500 元，兩張傳票合共 12,000 元，須 14 天內提交。
 
-公司義務顧問：無奈荒謬、考慮上訴
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2025/07/DSCF1150-1024x683.jpeg"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223114909im_/https:/thecollectivehk.com/wp-content/uploads/2025/07/DSCF1150.jpeg?w=1200&quality=75"></div>
 
 公司董事張子煒，及前區議員陳榮泰今到場旁聽。陳榮泰表示自己是公司的義務顧問，他對判決感無奈及荒謬，指大部分以環境證供入罪，會考慮上訴。他又指膳心小館一直派月餅、服務街坊，昨晚自己亦以義工身分與逾 200 名長者吃冬至飯，「今日裁決嘅時候，仲會收到社聯有一個獎頒畀佢哋，呢個係咪一個好荒謬嘅情況？」。但他認為，法官或接納膳心小館屬良心組織，因此罰款相較同類案件不算太重。
+
+相關報道： 膳心月餅｜申訴月餅被檢走 董事作供指食環要求開玻璃門 否則「叫警察上來爆開佢」 膳心小館｜遭食環檢走大批月餅 官裁民事申訴有效、由膳心舉證 押後 8.8 再訊
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223114909im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=1200&quality=75"></div>
+
+標籤：膳心小館、食環查月餅
+
+
+---
+### 奪命工傷｜最少 101宗因工死亡過半猝死　八宗意外涉政府工程　工權會：工程外判不等於責任外判
+
+*2026-12-23 16:07*
+
+臨近年尾，工業傷亡權益會（工權會）今（23 日）公布自行統計的因工死亡數字，指今年有 100 人在工作中離世，過半人是猝死。今年夏天天氣炎熱，有宗猝死個案，懷疑與暑熱有關，工權會促政府將熱疾病納入職業病。
+
+工權會指，最多死亡個案的行業續是建築業，有 43 宗，其中有 12 宗涉及工務工程，包括在啟德醫院、屯門簡約公屋、沙田 T4 號主幹路等地盤。工權會強調，工程外判，不等於責任外判。
+
+工權會召開記者會後，今日下午，再多一宗奪命工傷個案，在將軍澳百勝角路一個地盤，一名男工人被困在重型機器昏迷，當場證實死亡，令致命工傷數字增至 101 宗。
+
+另外，工權會統計修例後違反職安法例的平均罰款，由 8.2 萬元升至 21.2 萬元，但執行上見到仍有問題，亦希望可以公開意外調查報告。
+
+過半猝死 40 至 60 歲屬高危
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-05-1024x683.jpeg"></div><p align="center"><em>Image 1</em></p>
+
+工權會根據傳媒報道、求助個案等自行統計，今年截止昨日（22 日）有 100 人工作期間死亡，其中超過一半、有 54 宗為猝死。與過往集中高齡人士不同，今年在職猝死個案中，60 歲以上有 17 人、50-59 歲有 15 人、40-49 歲有 13 人、40 歲以下亦有 8 人，另有一人未知年齡，反映不同年齡層均有風險、40-60 歲存在較大風險，工權會建議僱主為高風險工友做身體檢查。
+
+猝死個案主要集中於建築，但亦有保安及物業管理業、物流倉庫、公共運輸、清潔等，普遍工時較長的行業，部分個案在晚上甚或凌晨工作期間猝死，翌日才被發現。
+
+兩宗猝死疑與暑熱相關
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/01/0N5A1327-1024x768.jpeg"></div><p align="center"><em>Image 2</em></p>
+
+今年夏天特別炎熱，天文台曾錄得 36.9 度破紀錄高溫，工權會亦接獲兩宗懷疑與暑熱相關的猝死個案。其中一宗是 7 月 4 日發生在愛秩序灣公廁，一名 58 歲清潔工工作期間暈倒，送院搶救之後不治。工權會指當日筲箕灣氣溫介乎 25.8 至 30.5 度，而事主當時進行滅蟲工作，身穿侷促的裝備。
+
+建議將熱疾病納入職業病範圍
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/09/0N5A4161-1024x1024.jpeg"></div><p align="center"><em>Image 3</em></p>
+
+另一宗是 7 月 14 日發生在東涌一個公營房屋地盤，62 歲地盤工工作期間暈倒送院不治，工權會指，黃色工作暑熱警告，在當日大部份時間生效。工權會幹事劉家樂指，家屬實際工傷索償會有困難，現時判斷是否工傷有「單一因果關係」要求，「究竟個工友嘅工傷甚至死亡，係咪必然由嗰個熱壓力引起呢，而要排除佢個人（身體）因素去計算」，建議將熱疾病納入職業病範圍，或者降低整體補償門檻。
+
+另外高處墮下死亡個案今年錄得 15 宗，較去年增加五宗，有四宗是事主從兩米以下高度墮下身亡，工權會建議加強安全教育及巡查，確保僱主提供正確梯台、工作平台使用。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/09/0N5A0250-1024x683.jpeg"></div><p align="center"><em>Image 4</em></p>
+
+建築業續最危險 八宗意外涉政府工程項目
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/DJI_0016-1024x576.jpeg"></div><p align="center"><em>Image 5</em></p>
+
+建築業仍然是最危險行業，今年發生 43 宗致命個案佔整體四成，撇除猝死個案有 26 宗意外死亡，11 宗涉及裝修及維修工程。工權會總幹事蕭倩文建議，長遠應就設計安全等立法，使不同持分者均有責任，在事前已做好安全計劃，使工程安全進行，亦建議將安全意識教育納入學校課程。
+
+工權會留意到，政府工程項目發生四宗猝死及八宗意外死亡個案。總幹事蕭倩文指情況令人擔憂，認為工務工程標準上應更嚴謹，「我哋重申外判工程不等於外判責任，就算嗰單工程畀咗承建商都好，佢哋都仍然有一個好重要嘅規管、監督、同承建商保持良好溝通、巡查監管角色。」她又指，公務工程資源較充足，理應投放更多資源在安全上。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/08433B32-AF0B-4672-A7C0-7E67723DD19A-2-1-1024x683.jpeg"></div><p align="center"><em>Image 6</em></p>
+
+加強違反職安健罰則未減意外
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-07-1024x683.jpeg"></div><p align="center"><em>Image 7</em></p>
+
+政府 2023 年修例加強違反職安健法例罰則，提升至最高罰款 1000 萬元及監禁兩年，或經簡易程序檢控，僱主及僱員一般責任罰款分別為 300 萬元及 15 萬元。工權會統計，平均每名持責者罰款金額由修例前的 82,826 元升至 212,207 元，但指出雖罰款有較大曾增幅，但意外未有減少，反映不能單靠罰款減少意外。
+
+其中有紀錄以來判罰最多的個案，是今年裁決的科學園男工觸電死亡案，四間被起訴承建商及分判商被罰 41.7 萬元至 90.8 萬元，但死者直接僱主「美明工程」起未被起訴。蕭倩文認為，事件反映法例有漏洞，亦指非單一事件，有其他個案因為已錄口供的證人不願上庭而撤控，她希望勞工處和律政司善用修定法例檢控。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-09-1024x683.jpeg"></div><p align="center"><em>Image 8</em></p>
+
+蕭倩文又指 10 月有 34 歲工友，在東涌居屋裕豐苑地盤墮下身亡，房屋署最初表示懷疑工友未將安全帶繫在穩固點，會方與家屬追問下才確認他是連同工作平台墮下。她指事故反映工作流程出現問題，官方調查報告透明度會直接影響業檢討，望政府在意外早期能公布簡單的意外原因重點訊息，並在審訊後公開整份報告。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/0N5A9884-1024x683.jpeg"></div><p align="center"><em>Image 9</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 10</em></p>
+
+
+---
+### 機場問卷造假｜直擊 Promoter 「代填」問卷谷排名　機管局：已暫停活動，終止與承辦商合約
+
+*2026-12-23 13:45｜更新：2026-12-23 14:12｜集誌社記者*
+
+航空運輸研究機構 Skytrax，每年透過旅客填寫問卷調查，公布全球最佳機場排名。香港國際機場自 2013 年起跌出三甲，2023 年跌至第 33 位，去年回升至第四位。2027 年問卷今年 9 月起開始投票，《集誌社》直擊，有穿著機管局風褸的「Promoter」，向旅客稱簡單回答幾條問題可獲贈紀念品、「氹」得旅客提供電郵後，Promoter 會「代填」問卷、揀選香港機場做全球最佳機場，涉就投票「造假」。 記者在機場被邀做問卷，Promoter 提問兩條簡單問題後，便向記者索電郵「做 reference」和派送紀念品，又說多提供一個電郵便可多取一份紀念品。記者全程毋需填寫有 36 條問題的問卷，Promoter 直言「我會幫你填」，透露自己是外判的「機場投票活動 Promoter」，每日開工十小時、時薪 70 元，每小時至少要完成十份問卷；以當日在非禁區範圍有 3 名 Promoter 計，全日最少便有 270 份「問卷」揀香港機場做最佳機場。 Skytrax 回覆指要查看與指控相關的影片證據，「否則一切只屬臆測」，又指如香港國際機場有員工提交虛假問卷，有關資料會被過濾和刪除。機管局回覆指經招標委聘承辦商派員「提醒旅客投票」，跟進後「發現有違反局方要求的個案」，已即時終止與承辦商合約，暫停相關活動。
+
+在機場抵港層和離境層，都可見到有穿著機管局風褸的 Promoter, 手持 iPad 遊說旅客答簡單問題「做問卷」。
+
+香港機場曾跌至最低 33 位 去年回升第四名
+
+位於英國的 Skytrax 是國際航空運輸研究機構，自 1999 年起發起由全球旅客填寫網上問卷調查，根據問卷調查結果公布全球最佳機場排名、最佳航空公司排名等等，去年收到約 2500 萬份問卷回覆。
+
+香港國際機場曾八度奪全球最佳機場，但在 2013 年起跌出三甲，最初的排名作徘徊在第四、五位，直至 2021 年跌至第 10 位、2022 年跌至第 20 位、2023 年更跌至最低的 33 位，之後幾年逐步回升，去年升至第四位。
+
+Skytrax 每年公布最佳機場排名，香港國際機場排名在 2023 年一度跌至 33，去年回升至第四位；新加坡樟宜機場在過去兩年奪冠。
+
+2027 年的問卷調查 今年 9 月開始啟動，旅客要回答 36 條問題，先揀選最佳機場、列出原因，再就所揀選機場的交通配套、標示、服務質素、等候時間、娛樂設施、餐飲等細項，由一分至五分評分，評分越高代表表現越優秀。
+
+在問卷的最後部分，投寫人須填寫居住地，並確認已閱讀相關條款，同意後方能提交；問卷亦以「重要」字眼標示，每人僅限提交一次回覆，提交亦代表確認當事人未任職於所提名的機場。
+
+有市民投訴機管人派人用「小禮物」誘騙旅客交電郵，人員「代填」問卷谷排名，形容「非常荒謬」。
+
+市民投訴以小禮物、同情牌誘騙電郵後「代填」
+
+有市民向《集誌社》投訴機管局派人「代填」問卷、涉偽造全球排名。該讀者表示今年 10 月底，在接機大堂被穿著機管局風褸的人員接觸，向他送上小禮物並著他留下電郵地址「支持香港機場」，他婉拒之際對方打「同情牌」，訴苦指自己要「跑數」、每小時要交數十個電郵地址才能「交差」，否則會被解僱，他心軟收下紀念品；之後人員用 iPad 啟動 VPN 連結，再到 Skytrax 問卷網站、著他填上電郵。
+
+該名市民強調過程中，對問卷內容全不知情、亦沒機會自行填寫評分，目睹人員逐題「代填」問卷，覺得「非常荒謬，有被呃嘅感覺…完全唔知自己嘅真實 email，會被用嚟喺背後冒名代填」，形容自己猶如「墮入騙案」，批評香港機場淪落到用這種手法「跑數」谷排名。
+
+直擊 Promoter 「代填」問卷：先接觸三五成群遊客，表示簡單答問題後可獲行李牌；數十秒後遊客提交電郵，期間沒填問卷；Promoter 「代填」揀香港機場為最佳機場、多個指標評四或五分高分；每交一份問卷，Promoter 要另行填「記錄表」和輸入編號；有 Promoter 自行記下提交問卷數目，多達近 90 份。
+
+遊客稱 Promoter 問香港機場是否「Number One」
+
+記者上周到機場一號客運大樓觀察，發現連續兩日，都有最少兩至三名、穿著機管局風褸的「Promoter」在離港層、抵港層，手持 iPad 和一袋紀念品游說出入境人士做問卷。綜合兩日的觀察，Promoter 特別熱衷接觸三五成群的旅客、特別是東南亞國家遊客，一般趨前查問數十秒便向對方索取電郵，並送贈行李牌；記者多次目睹有群組遊客，以一人為代表、提供多個電郵後獲贈多個行李牌，Promoter 會把電郵記錄在手機或 iPad 的筆記程式上。
+
+其中一名來自韓國的旅客說，只需花一分鐘完成問卷和提供電郵、很容易便可獲贈紀念品，稱Promoter 問到「你是否喜歡香港機場」、香港機場是否「Number One」，又指對方不會核實電郵真確性。 有一行六人來自印尼的旅客稱，Promoter 只簡單提問兩至三個問題，如「你覺得香港機場如何？是否方便？」又說自己提供了六個電郵、故取得六個行李牌；行李牌包裝印有「香港國際機場」、「旅途愉快」及最佳機場投票連結。
+
+記者觀察到，Promoter 在索取遊客電郵後，會使用已啟動 VPN 的 iPad「代填」36 條問卷答案，揀選香港國際機場為最佳機場，繼而在多項評分中揀選五分或四分的高分，確認條款後提交。每提交一份問卷，Promoter 會另行填寫一次「記錄表」(Sample Record for Promoter)，確認使用 Promoter 裝置投票予香港機場、輸入 Promoter 編號等。
+
+Promoter 不時接觸成群旅客，向他們稱提供一個電郵可獲贈一份紀念品，一次便可取得數個電郵。
+
+Promoter 稱「我會幫你填」 稱每小時要做十份
+
+記者上周在抵港層亦被 Promoter 接觸，對方稱欲簡單問幾條問題、做份問券，先問「你覺得香港機場對比其他機場，有咩地方你係最滿意？」又問有甚麼地方可改善；記者簡單回答後，Promoter 再問記者居住地，指「是但噏 ok」，並要求留下電郵「做 reference」和送上行李牌；記者問能否多拿一個行李牌送贈朋友，Promoter 說只要提供多一個電郵便可。期間 Promoter 未有解釋問卷的目的和用途，記者追問下，始解釋是 Skytrax 舉辦、每年公布的機場排名調查。
+
+記者追問為何要索取電郵，Promoter 稱「淨係做 reference，因為機管局…你當佢驚我老作回應，規定每交一份都要連一個 email」，強調旅客不會收到機場或宣傳訊息。記者再問是否不用填寫問卷？對方直言「我會幫你填」，說「我有問你好同埋唔好」、「如果你冇乜問題我會填 4 或 5」。
+
+Skytrax 問卷設有 36 條問題，要先揀選最佳機場、列出原因，再就機場的交通配套、服務質素、餐飲等細項，由一分至五分評分，評分越高代表表現越優秀。Promoter 在多項指標全評香港機場有五分。
+
+該名 Promoter 閒談中透露，自己是外判員工，每小時要完成十份問卷，有時亦會進入禁區範圍做調查；是在人力資源代理的「炒散 group」找到兼職，受訓和試工一日後便可「報更」上班，時薪 70 元、每天工作十小時。
+
+他又向記者展示相關招聘訊息，顯示職位為「機場投票活動 Promoter」，職責為邀請遊客進行網上投票、派發紀念品。據記者觀察，Promoter 每日下午約六時下班，有機管局職員經職員通道到非禁區範圍、取回 iPad 等物資。
+
+Promoter 表示透過「炒散」群組獲聘，時薪 70 元，每小時要完成十分問卷，每日工作十小時、有 45 分鐘飯鐘。
+
+Skytrax：如提交虛交資料會被過濾刪除
+
+根據 Skytrax 網站資料 ，為確保問卷結果真實性，機構會審查投票者的 IP Address、篩走重複或不符合資格的投票表格，又強調提交者全屬自願性質、不會獲任何金錢或報酬； 機構又強調 機場只能鼓勵、不應提供任何誘因促使乘客投票。
+
+未計及候機區、單以非禁區範圍內有三名 Promoter 計算，一名 Promoter 扣除飯鐘每天工作九小時，以每小時要完成十份問卷的 KPI 計算，三人一日便可完成 270 份問卷，揀選香港機場做最佳機場。《集誌社》向 Skytrax 查詢，有關做法有否違反規則？會否就此進行調查？
+
+Skytrax 市場部主管 Peter Miller 回覆指，需要查看與指控相關的影片證據，「否則一切只屬臆測，我們基於事實而非小說行事」，又強調每個機場都知悉不得向遊客提供任何形式誘因、機場員工亦不准填寫問卷。對方又指有精密軟件識別和過濾懷疑虛假的問卷，目前每日刪除 500 至 650 份回覆，又指如香港國際機場有員工提交虛假問卷，有關資料都會被過濾和刪除。
+
+Skytrax 回覆指，如香港國際機場有員工提交虛假問卷，有關資料都會被過濾和刪除。
+
+記者亦向機管局查詢，機管局相關行為是否涉及造假？而 Skytrax 網站私隱政策列明，用戶同意條款即授權 Skytrax 使用、保存和披露其個人資料，包括向分公司或潛在買家披露資料。但Promoter 在收集旅客電郵期間，未有說明或展示私隱政策，部分人員更曾以手機記下旅客電郵，相關做法是否符合《個人資料（私隱）條例》的要求？
+
+機管局回覆指透過公開招標聘請承辦商，於今年 9 月底至明年 3 月，派出承辦商的工作人員在機場「提醒旅客投票」及在有需要時協助旅客即場投票；在活動期間，每周派員實地視察。局方指在知悉「個別」工作人員「可能有不恰當做法後」，已與承辧商跟進，「發現有違反局方要求的個案」；已即時終止與承辦商合約，而在機場的相關活動亦已暫停。
+
+局方指已檢討事件，包括對承辦商的要求、培訓及監督機制等。回覆亦強調活動展開前，承辦商按機管局要求提供培訓，包括：清楚向旅客解釋投票性質、鼓勵旅客自行完成問卷、不可以任何形式記錄旅客電郵等。而工作人員會在旅客完成問卷後送出紀念品，但不能以紀念品吸引旅客投票。
+
+Promoter 朝八晚六開工，下班時有機管局職員到非禁區範圍，收回風褸、紀念品和 iPad 等物資。
+
+翻查資料，過去廉政公署曾就虛假的問卷調查展開執法，拘捕和起訴問卷調查員。2003 年，廉署落案 起訴 12 名市場調查公司的訪問員 ，指控他們在香港旅局委託進行的離港旅客意見調查中，涉嫌偽造訪問紀錄及在問卷上填寫虛假資料，詐騙有關市場調查公司。2014 年， 廉署起訴一名市場研究公司前兼職問卷調查員 ，控告他涉嫌以載有虛假資料的廉署周年民意調查問卷，欺詐公司及騙取酬金。
+
+有 Promoter 獲旅客提供電郵，把相關資料記錄在 iPad 或手機的筆記本程式。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223065532im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=1200&quality=75"></div>
+
+標籤：機場投票造假、機管局、香港國際機場
 
 
 ---
@@ -130,7 +296,7 @@ _戶戶送代表律師較早前出席法庭聆訊。（資料圖片）_
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 8</em></p>
 
 
 ---
@@ -228,29 +394,17 @@ _戶戶送代表律師較早前出席法庭聆訊。（資料圖片）_
 
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261212WorkPlaceBullying-4-1024x683.jpeg"></div><p align="center"><em>Image 12</em></p>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png"></div><p align="center"><em>Image 13</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 13</em></p>
 
 
 ---
 ### 47人案｜11 被告申終極上訴許可　終院 12.24 頒決定
 
-*2026-12-22 15:46*
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png"></div><p align="center"><em>Image 4</em></p>
-
-專業傳承 在地記錄
-
-Search
-
-* 聚焦一周 * 2026-12-22 * 3:46 pm * 集誌社記者
-
-分享：
+*2026-12-22 15:46｜集誌社記者*
 
 47 人案 45 名被告串謀顛覆國家政權罪成，其中 11 人申請終極上訴許可，司法機構資料顯示，終審法院將於本周四 12 月 24 日平安夜當天早上 10 時宣布決定，預計需時 5 分鐘。當日除法官霍兆剛外，其餘兩名法官李義及林文瀚均正在休假。
 
-_11 名被告申終院上訴許可，本月初聆訊，終院將於 12 月 24 日頒下決定。（資料相片）_
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/47-cover2-1024x538.jpeg"></div><p align="center"><em>Image 6</em></p>
+11 名被告申終院上訴許可，本月初聆訊，終院將於 12 月 24 日頒下決定。（資料相片）
 
 11 名提上訴被告為楊雪盈、黃碧雲、鄒家成、余慧明、何桂藍、林卓廷、吳政亨、鄭達鴻、何啟明、陳志全、梁國雄。 案件本月初聆訊 ，法官李義當天表示，就五項上訴庭批出證明書的法律議題，傾向就其中四項法律議題批出上訴許可。另有 8 名被告爭議案件涉實質及嚴重不公。
 
@@ -260,28 +414,38 @@ _11 名被告申終院上訴許可，本月初聆訊，終院將於 12 月 24 �
 
 相關報道： 47人案｜11 名被告申終極上訴許可 法庭押後頒決定 官：傾向就四法律議題批出許可
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/signal-2026-12-10-134803-1024x755.jpeg"></div><p align="center"><em>Image 7</em></p>
+---
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-19-1-e1798025295776-500x263.jpeg?v=1798025301"></div><p align="center"><em>Image 9</em></p>
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-09-09-at-15.50.24-e1798024478261-500x263.jpeg"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261222082852im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-07-1-e1798014206535-500x263.jpeg?v=1798014211"></div><p align="center"><em>Image 11</em></p>
+標籤：47人案、終審法院、終極上訴許可
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20250422-YIK_7736-e1798009555195-500x263.jpeg?v=1798009566"></div><p align="center"><em>Image 12</em></p>
 
-Prev Previous 黎智英入院｜傳肝臟發炎入院 警流動指揮車泊瑪麗醫院 政府：保障私隱不予透露
+---
+### 黎智英入院｜傳肝臟發炎入院　警流動指揮車泊瑪麗醫院　政府：保障私隱不予透露
 
-Next 工傷後遺｜清潔工病假紙被質疑 總監召見觸發情緒病 小童群益會否認欺凌 或追究不實指控 Next
+*2026-12-22 12:33｜更新：2026-12-22 14:32｜集誌社記者*
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg"></div><p align="center"><em>Image 13</em></p>
+據了解，被判囚 20 年、79 歲的前壹傳媒創辦人黎智英，因肝臟問題而被送往瑪麗醫院接受治療，情況穩定。政府發言人回覆傳媒查詢指，個別在囚人士私隱，懲教署會依法保障不予透露。
 
-一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
+據了解，黎智英近日身體情況有變，要特別照顧，已入院數日，情況不是網上所傳的「危急」。瑪麗醫院羈留病房所在的樓層，有警員駐守，有人員身穿防彈背心。記者今早（22日）於瑪麗醫院觀察，K 座大樓外停車場停泊了衝鋒車、警方流動指揮車，大樓外亦有便衣警員戒備。
 
-* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
+黎智英患病送院消息，最早於昨日在網上流傳，指其情況「危急」。《明報》昨日下午拍攝到瑪麗醫院，有大批警員駐守戒備，阻止記者拍攝外，亦登記在場記者資料。《星島日報》引述消息指，「近日有在囚人士因懷疑肝臟發炎，送往外間醫院接受診治，情況穩定」。
+
+政府發言人回覆該傳媒查詢指，凡有關個別在囚人士私隱的資料，懲教署均會依法保障，不予透露。發言人又指，懲教署一直嚴格按照法律規定，確保羈押環境安全、人道、合適和健康，包括合適和適時的醫療支援等。
+
+發言人續稱，所有懲教院所都設有醫院或診療室，由衞生署派駐的醫生和擁有護理資格的懲教人員提供 24小時醫療服務。如醫生認為有醫療需要，會轉介個別在囚人士到公立醫院作進一步檢查及適當跟進。
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261222192437im_/https://thecollectivehk.com/wp-content/uploads/2024/11/lai-4-1024x537.jpeg?w=1200&quality=75"></div>
+
+現年 79 歲的黎智英因「串謀勾結外國勢力」罪成，今年二月被判囚 20 年。法官在判詞曾透露其健康狀況，包括患有右眼眼疾、血壓高、體重下降、心悸、脾臟腫大等，亦曾表示牙痛、背痛、腰痛。黎在自 2025 年 9 月起，再出現聽力減退、甲溝炎和甲床剝離等情況。法官在量刑時亦表明，已考慮黎特健康因素，以及預料黎在獄中死亡的預期（prospect of dying in prison)。
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/Payme-500x237.png"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261222192437im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=1200&quality=75"></div>
+
+標籤：黎智英

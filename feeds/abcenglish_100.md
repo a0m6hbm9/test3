@@ -1,3 +1,13 @@
+### NZ mayor vows to stop drinking after threatening reporter, but refuses to resign
+
+*2026-12-23 13:22*
+
+Auckland council voted to censure their mayor after he threatened to kill a journalist who asked about his ties to China.
+
+標籤：Local Government、World Politics
+
+
+---
 ### Dead beached whale likely to be rare species
 
 *2026-12-23 08:58｜Matthew Ward Agius*
@@ -235,13 +245,3 @@ From Dirty Harry to the Man with No Name, Clint Eastwood's characters had lines 
 A young woman who killed her father on Boxing Day four years ago in Adelaide has been found not guilty of murder, but guilty of manslaughter.
 
 標籤：Homicide、Courts、Domestic Violence
-
-
----
-### Cyber attacks have put Chinese-developed ARTEX in the spotlight
-
-*2026-12-23 02:14｜Jason Fang*
-
-Online platform ARTEX was built to test cyber defences but criminals are using it to attack websites at speed, experts and government officials say.
-
-標籤：Cyber Security、AI、National Security、Cyber Crime

@@ -42,7 +42,7 @@
 
 *2026-12-23*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/6021d53a3371cc3152ac53774de8712e.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F6021d53a3371cc3152ac53774de8712e.webp&q=75"></div>
 
 阿尔及利亚将获释的6名中国公民移交给中国有关部门
 
@@ -56,7 +56,7 @@
 
 *2026-12-23*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/d76a81ac59438cf1b9080a350b2b9e14.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fd76a81ac59438cf1b9080a350b2b9e14.webp&q=75"></div>
 
 中国广东管理学院代表团在阿尔及尔政府总部受到接待
 
@@ -65,30 +65,6 @@
 2026年十二月23日 周三 11:24
 
 阿尔及尔——据阿尔及尔省政府部门周三发布的一份声明，来自中华人民共和国广东省管理学院的代表团在阿尔及尔省政府总部受到接待。此次访问旨在加强两国在人才培训和专业能力培养领域的合作。
-
-
----
-### 阿塔夫抵达莫斯科出席第七届阿俄合作论坛
-
-*2026-12-22*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Ff743166fbfccd6a24d3aa0594354eaf8.webp&q=75"></div>
-
-2026年十二月22日 周二 17:48
-
-阿尔及尔——外交部发布公报称，受共和国总统阿卜杜勒-马吉德·特本指派，国务部长、外交、海外侨民及非洲事务部长艾哈迈德·阿塔夫于周二抵达莫斯科，出席部长级第七届阿俄合作论坛会议。
-
-
----
-### 在阿尔及尔举办系列学术讲座与交流活动
-
-*2026-12-22*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F2f8b1f0f931d5bbcd1ee41ca1f6ac95b.webp&q=75"></div>
-
-2026年十二月22日 周二 19:44
-
-阿尔及尔——据内政与地方政府部发布的消息，作为中华人民共和国广东行政学院代表团访问阿尔及利亚日程的一部分，今天（周二）在阿尔及尔举办了一系列学术讲座与交流活动。
 
 
 ---
@@ -108,7 +84,7 @@
 
 *2026-12-21*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/c5d364f9de0bd6164c12f22be68c1d78.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fc5d364f9de0bd6164c12f22be68c1d78.webp&q=75"></div>
 
 阿塔夫会见中华人民共和国驻阿尔及利亚大使
 
@@ -122,7 +98,7 @@
 
 *2026-12-21*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/b293b4707b6e20f573e6f73b3628bfbc.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fb293b4707b6e20f573e6f73b3628bfbc.webp&q=75"></div>
 
 阿尔及尔穆卢迪亚足球俱乐部球迷在突尼斯遭遇交通事故
 
@@ -246,7 +222,7 @@
 
 *2026-12-23*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/c02181ca3ed5c7caeca93693f86c76c9.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fc02181ca3ed5c7caeca93693f86c76c9.webp&q=75"></div>
 
 拉布先生会见联合国驻阿尔及利亚常驻协调员
 
@@ -270,6 +246,18 @@
 
 
 ---
+### 在阿尔及尔举办系列学术讲座与交流活动
+
+*2026-12-22*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F2f8b1f0f931d5bbcd1ee41ca1f6ac95b.webp&q=75"></div>
+
+2026年十二月22日 周二 19:44
+
+阿尔及尔——据内政与地方政府部发布的消息，作为中华人民共和国广东行政学院代表团访问阿尔及利亚日程的一部分，今天（周二）在阿尔及尔举办了一系列学术讲座与交流活动。
+
+
+---
 ### 埃米尔·阿卜杜勒-卡迪尔：文明对话的桥梁与和平共处的典范
 
 *2026-12-22*
@@ -284,11 +272,23 @@
 
 
 ---
+### 阿塔夫抵达莫斯科出席第七届阿俄合作论坛
+
+*2026-12-22*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Ff743166fbfccd6a24d3aa0594354eaf8.webp&q=75"></div>
+
+2026年十二月22日 周二 17:48
+
+阿尔及尔——外交部发布公报称，受共和国总统阿卜杜勒-马吉德·特本指派，国务部长、外交、海外侨民及非洲事务部长艾哈迈德·阿塔夫于周二抵达莫斯科，出席部长级第七届阿俄合作论坛会议。
+
+
+---
 ### 国民议会：阿尔及利亚－埃及议会友好小组成立
 
 *2026-12-22*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/article/de4ef76a8e33fd3a7c922145eefe47e7.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fde4ef76a8e33fd3a7c922145eefe47e7.webp&q=75"></div>
 
 国民议会：阿尔及利亚－埃及议会友好小组成立
 
@@ -298,65 +298,11 @@
 
 
 ---
-### 阿尔及利亚接收六名在马里遭绑架的中国公民引发国际媒体广泛关注
-
-*2026-12-22*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fddfb56f45b20d2dee43c2a810e1d4d57.webp&q=75"></div>
-
-阿尔及利亚接收六名在马里遭绑架的中国公民引发国际媒体广泛关注
-
-2026年十二月22日 周二 15:45
-
-阿尔及尔——人民国民军（ANP）总参谋部安全部门接收六名中国公民一事在国际媒体间引发强烈反响。这六名中国公民此前在马里北部遭隶属于“伊斯兰国”（EI）的恐怖组织绑架逾一年。国际舆论普遍肯定了阿尔及利亚的行动效能及其在萨赫勒地区的稳定作用。
-
-
----
-### 首届阿卜杜勒卡迪尔埃米尔国际研讨会正式开幕
-
-*2026-12-22*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fa968132ec0d2afd958afc32a35b3b175.webp&q=75"></div>
-
-首届阿卜杜勒卡迪尔埃米尔国际研讨会正式开幕
-
-2026年十二月22日 周二 13:24
-
-阿尔及尔——首届阿卜杜勒卡迪尔埃米尔（Émir Abdelkader）国际研讨会于周二在阿尔及尔正式开幕。该研讨会旨在搭建一个交流科学、法律和思想观点及经验的平台，多名政府成员出席了开幕活动。
-
-
----
-### 持续发力与严惩一切威胁国民经济行为的决心
-
-*2026-12-22*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F1ebeefa33c986e66320fcb7c17d490bb.webp&q=75"></div>
-
-持续发力与严惩一切威胁国民经济行为的决心
-
-2026年十二月22日 周二 20:09
-
-阿尔及尔——国家正通过一系列威慑性与惩治性措施和规定，坚定推进打击跨境走私商品（尤其是补贴商品）的行动，旨在遏制这一损害国民经济的犯罪现象。
-
-
----
-### 布维拉：蒂克日达雪景吸引越来越多游客
-
-*2026-12-22*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F3f5fedc0c48c3ee57e778a01e14570c8.webp&q=40"></div>
-
-2026年十二月22日 周二 20:02
-
-布维拉——过去两天，朱尔朱拉山脉高地及蒂克日达（Tikjda，位于布维拉东北部）一带降下大雪。周二一早，这里便吸引了大批游客，其中包括来自周边省份、前来欣赏大自然在冬季奉上的美景的家庭。
-
-
----
 ### 共和国总统主持召开部长会议.
 
 *2026-12-20*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/80d49e08c4edc314f58649932100a0c6.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2F80d49e08c4edc314f58649932100a0c6.webp&q=75"></div>
 
 2026年十二月20日 周日 17:56
 
@@ -380,7 +326,7 @@
 
 *2026-12-20*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/5842100fb1810dc1c7076d804d800105.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2F5842100fb1810dc1c7076d804d800105.webp&q=75"></div>
 
 共和国总统会见美国负责近东事务的助理国务卿
 
@@ -404,7 +350,7 @@
 
 *2026-12-18*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/a1fa3b3fe6a98492ab9f596bce7d7472.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2Fa1fa3b3fe6a98492ab9f596bce7d7472.webp&q=75"></div>
 
 共和国总统为第34届阿尔及利亚生产商品博览会举行开幕仪式
 
@@ -428,7 +374,7 @@
 
 *2026-12-17*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/80ed51428b236becddc6c2c2895709fc.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2F80ed51428b236becddc6c2c2895709fc.webp&q=75"></div>
 
 2026年十二月17日 周四 11:53
 
@@ -452,7 +398,7 @@
 
 *2026-12-07*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/e4c2436781c06b7fdd1b25ec62f6d4cf.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2Fe4c2436781c06b7fdd1b25ec62f6d4cf.webp&q=75"></div>
 
 2026年十二月20日 周日 17:56
 
@@ -472,7 +418,7 @@
 
 *2026-12-04*
 
-<div align="center"><img src="https://i0.wp.com/www.aps.dz/cn/assets/video/617d2f4e77f86f8fd1c3a4cb4ce41c05.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Fvideo%2F617d2f4e77f86f8fd1c3a4cb4ce41c05.webp&q=75"></div>
 
 联合国教科文组织以阿尔及利亚的名义，将泽利杰马赛克艺术列入人类非物质文化遗产代表作名录
 
