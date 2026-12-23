@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-23T07:21:26+00:00</updated>
+  <updated>2026-12-23T08:04:26+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -83,22 +83,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo</id>
     <title>UK renews calls for release of Jimmy Lai following reports of hospitalisation</title>
-    <updated>2026-12-23T02:01:15+00:00</updated>
-    <content type="html"><![CDATA[<p>Jimmy Lai's family have repeatedly warned about his deteriorating health over his years spent behind bars.
+    <updated>2026-12-23T08:04:26+00:00</updated>
+    <content type="html"><![CDATA[<p>Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo"/>
-    <summary>Jimmy Lai's family have repeatedly warned about his deteriorating health over his years spent behind bars.</summary>
-    <published>2026-12-23T02:01:15+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/videos/c9lyylzgen4xo</id>
-    <title>What we know about Ukraine's new ballistic missile</title>
-    <updated>2026-12-22T20:04:03+00:00</updated>
-    <content type="html"><![CDATA[<p>President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/c9lyylzgen4xo"/>
-    <summary>President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.</summary>
-    <published>2026-12-22T20:04:03+00:00</published>
+    <summary>Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.</summary>
+    <published>2026-12-23T08:04:26+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c9m228z88rgdo</id>
@@ -109,6 +99,16 @@
     <link href="https://www.bbc.co.uk/news/articles/c9m228z88rgdo"/>
     <summary>University of East Anglia experts confirm Jess's discovery belonged to a prehistoric animal.</summary>
     <published>2026-12-23T05:57:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o</id>
+    <title>Serbia's student movement finally agrees PM choice two months after Vučić ousted</title>
+    <updated>2026-12-23T08:03:46+00:00</updated>
+    <content type="html"><![CDATA[<p>As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o"/>
+    <summary>As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.</summary>
+    <published>2026-12-23T08:03:46+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo</id>
@@ -201,14 +201,14 @@
     <published>2026-12-23T06:49:31+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/cq988yn96773o</id>
-    <title>Watch: SpaceX makes historic double catch of Starship rocket</title>
-    <updated>2026-12-22T20:13:34+00:00</updated>
-    <content type="html"><![CDATA[<p>The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.
+    <id>https://www.bbc.co.uk/news/videos/c9lyylzgen4xo</id>
+    <title>What we know about Ukraine's new ballistic missile</title>
+    <updated>2026-12-22T20:04:03+00:00</updated>
+    <content type="html"><![CDATA[<p>President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cq988yn96773o"/>
-    <summary>The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.</summary>
-    <published>2026-12-22T20:13:34+00:00</published>
+    <link href="https://www.bbc.co.uk/news/videos/c9lyylzgen4xo"/>
+    <summary>President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.</summary>
+    <published>2026-12-22T20:04:03+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqde1z6jp0ywo</id>
@@ -341,16 +341,6 @@
     <published>2026-12-22T22:59:36+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/boxing/articles/cmpdwdlyjxgno</id>
-    <title>Brook to come out of retirement to face Eubank in Manchester</title>
-    <updated>2026-12-22T18:46:10+00:00</updated>
-    <content type="html"><![CDATA[<p>Former world champion Kell Brook comes out of retirement to face fellow Briton Chris Eubank Jr at Manchester's AO Arena on 6 March.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/boxing/articles/cmpdwdlyjxgno"/>
-    <summary>Former world champion Kell Brook comes out of retirement to face fellow Briton Chris Eubank Jr at Manchester's AO Arena on 6 March.</summary>
-    <published>2026-12-22T18:46:10+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo</id>
     <title>Ipswich close to appointing England assistant Barry</title>
     <updated>2026-12-22T20:19:51+00:00</updated>
@@ -361,16 +351,6 @@
     <published>2026-12-22T20:19:51+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/rugby-union/articles/cje33z5642pno</id>
-    <title>Japan 2035 Rugby World Cup 'would spark Top League boom'</title>
-    <updated>2026-12-22T17:44:23+00:00</updated>
-    <content type="html"><![CDATA[<p>The Rugby World Cup's return to Japan, 16 years after the 2019 edition, would super-charge growth in the country's domestic game say bid officials
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/rugby-union/articles/cje33z5642pno"/>
-    <summary>The Rugby World Cup's return to Japan, 16 years after the 2019 edition, would super-charge growth in the country's domestic game say bid officials</summary>
-    <published>2026-12-22T17:44:23+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo</id>
     <title>Kerr to rejoin Chelsea - just six months after leaving</title>
     <updated>2026-12-22T19:28:20+00:00</updated>
@@ -379,5 +359,25 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo"/>
     <summary>Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club.</summary>
     <published>2026-12-22T19:28:20+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/boxing/articles/cm3rgg9y72dwo</id>
+    <title>A broken jaw and a thriving business - why is Paul still fighting?</title>
+    <updated>2026-12-23T07:28:17+00:00</updated>
+    <content type="html"><![CDATA[<p>Jake Paul - who fights on Christmas Eve - has become one of boxing's biggest draws, but how much of his appeal remains after defeat by Anthony Joshua?
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/boxing/articles/cm3rgg9y72dwo"/>
+    <summary>Jake Paul - who fights on Christmas Eve - has become one of boxing's biggest draws, but how much of his appeal remains after defeat by Anthony Joshua?</summary>
+    <published>2026-12-23T07:28:17+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/rugby-union/articles/cje33z5642pno</id>
+    <title>Japan 2035 Rugby World Cup 'would spark Top League boom'</title>
+    <updated>2026-12-22T17:44:23+00:00</updated>
+    <content type="html"><![CDATA[<p>The Rugby World Cup's return to Japan, 16 years after the 2019 edition, would super-charge growth in the country's domestic game say bid officials
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/rugby-union/articles/cje33z5642pno"/>
+    <summary>The Rugby World Cup's return to Japan, 16 years after the 2019 edition, would super-charge growth in the country's domestic game say bid officials</summary>
+    <published>2026-12-22T17:44:23+00:00</published>
   </entry>
 </feed>

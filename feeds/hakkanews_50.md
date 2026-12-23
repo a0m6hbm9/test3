@@ -6,7 +6,7 @@
 
 【生活中心／台中報導】 台中 6位農友今日獲林保署頒發 友善石虎 農作標章，台中自2022年至今已累計44位農友通過認證，共同營造逾82公頃的友善農地。今年 保育共生地 再增11位農友申請，顯見近年農業生產的生態獲農友認同，林保署也鼓勵民眾消費支持友善農友，選購友善石虎農作標章的農產品。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-4-1.webp?w=800&ssl=1&quality=55"></div><p align="center"><em>桃竹苗4千公頃金黃花海 油菜、向日葵接力迎新春</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-4-1.webp&q=50"></div><p align="center"><em>桃竹苗4千公頃金黃花海 油菜、向日葵接力迎新春</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-1-1.webp&q=55"></div><p align="center"><em>保存葉金萬派木工藝與蘇派交趾陶 苗栗「西湖天福宮」登錄歷史建築</em></p>
 
@@ -70,7 +70,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-21-1-2.webp&q=75"></div><p align="center"><em>客庄老屋榮耀！姜阿新基金會、大溪蘭室獲國家文化資產保存獎</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-22.webp?w=800&ssl=1&quality=65"></div><p align="center"><em>西湖天福宮22日通過文資審議會議，正式登錄為苗栗縣歷史建築。苗栗縣政府提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-22.webp&q=55"></div><p align="center"><em>西湖天福宮22日通過文資審議會議，正式登錄為苗栗縣歷史建築。苗栗縣政府提供</em></p>
 
 苗栗縣政府於12月18日召開今年度第2次苗栗縣古蹟歷史建築紀念建築聚落建築群審議會，經討論後決議，登錄歷史建築「西湖天福宮」等1件文化資產。
 
@@ -90,7 +90,7 @@
 
 *2026-12-23 14:14｜廖文琪*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-4-1.webp?w=800&ssl=1&quality=55"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-4-1.webp&q=50"></div>
 
 【生活中心／綜合報導】 桃竹苗 地區二期稻作後的農田，即將在12月底至1月迎來盛開的金黃 花海 ，農糧署北區分署免費提供油菜、向日葵等 綠肥 種子，在 新屋 、 楊梅 、 新豐 、 湖口 、 苑裡 、 通霄 、 後龍 等約4000公頃休耕田栽種，除增加土壤有機質、蜜蜂冬季優質蜜源，也美化農村帶動觀光，創造多贏效益。
 
@@ -582,7 +582,7 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 台東海端國小從山林觀察出發，製作動物避寒習性主題小書、手作森林鳥窩、3D列印獨角仙，並繪製植物分布圖；泰源國小透過四張主題海報介紹家鄉馬武窟溪的自然生態；興隆國小以戲劇呈現漁業廢棄物對海洋生物的危害。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-file-1797930229.webp?w=800&ssl=1&quality=65"></div><p align="center"><em>在「環境台灣」台東開幕式中，興隆國小以戲劇呈現漁業廢棄物對海洋生物的危害。看見·齊柏林基金會提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-file-1797930229.webp&q=60"></div><p align="center"><em>在「環境台灣」台東開幕式中，興隆國小以戲劇呈現漁業廢棄物對海洋生物的危害。看見·齊柏林基金會提供</em></p>
 
 三仙國小將城鄉發展議題融入自製桌遊，讓環境知識轉化為互動體驗；光明國小則透過表演及中、英語繪本朗讀，介紹台東糖廠的產業歷史，重溫鳳梨盛產、加工外銷的地方記憶，讓孩子從創作中認識家鄉的發展。
 
@@ -850,7 +850,7 @@ Facebook 短片以「移工補助33萬」為題，轉載中天新聞畫面；新
 
 *2026-12-21 14:00｜蔡依璇*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-600.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-600.webp&q=75"></div>
 
 【客庄中心／綜合報導】台北市政府客家事務委員會舉辦「我們在一起了，說自家的故事」音樂會20日在台北表演藝術中心球劇場落幕，吸引600多名觀眾到場。活動以「後生文學×音樂創作」為主題，由米莎、邱淑蟬等6組音樂團隊在金曲製作人黃培育統籌下，將8位後生文學獎得主分享的生命故事及地方風土轉化為8首歌曲，唱出當代後生對客家文化的多元詮釋。
 
@@ -858,17 +858,17 @@ Facebook 短片以「移工補助33萬」為題，轉載中天新聞畫面；新
 
 由邱淑蟬創作的〈命書〉則是她與後生創作者廖育辰初見面時，兩人都正經歷親人離世的傷痛，相似的生命處境，讓文學與音樂的共振有了更深層的情感交集。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-s-20308018-0-0.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>台北市客委會20日在台北表演藝術中心球劇場舉辦「我們在一起了，說自家的故事」音樂會，結合後生文學與音樂創作，吸引600名觀眾到場。台北市客委會提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-s-20308018-0-0.webp&q=75"></div><p align="center"><em>台北市客委會20日在台北表演藝術中心球劇場舉辦「我們在一起了，說自家的故事」音樂會，結合後生文學與音樂創作，吸引600名觀眾到場。台北市客委會提供</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-s-20308012-0-0.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>歌手透過音樂演繹後生創作者筆下的生命故事，唱出家庭記憶、世代情感與客家文化。台北市客委會提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-s-20308012-0-0.webp&q=75"></div><p align="center"><em>歌手透過音樂演繹後生創作者筆下的生命故事，唱出家庭記憶、世代情感與客家文化。台北市客委會提供</em></p>
 
 來自屏東左堆客庄的陳凱琳透過狗狗視角，描繪客家女子從童年到出嫁的歷程，呈現傳統客庄女性的情感與處境，歌手吉那（楊淑喻）汲取靈感，寫下〈細妹仔〉送上祝福。
 
 桃園客家創作者徐滋妤觀察外婆對家庭的傳統付出、母親對自我價值的追尋，到自身對愛情與婚姻的選擇，引起樂團一虎一虎iWhoiWhoo的好奇與想像，創作〈參詳戀愛惱〉這首獨特的歌曲。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-20251220-a7v5326-0-0.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>歌手透過現場演唱，呈現客家文學作品中的情感與故事，為觀眾帶來一場結合文字與旋律的音樂饗宴。台北市客委會提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-20251220-a7v5326-0-0.webp&q=75"></div><p align="center"><em>歌手透過現場演唱，呈現客家文學作品中的情感與故事，為觀眾帶來一場結合文字與旋律的音樂饗宴。台北市客委會提供</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-s-20308013-0-0.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音樂人登上舞台演唱，以歌聲詮釋客家文學作品，帶領觀眾感受文字與音樂交織的魅力。台北市客委會提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-s-20308013-0-0.webp&q=75"></div><p align="center"><em>音樂人登上舞台演唱，以歌聲詮釋客家文學作品，帶領觀眾感受文字與音樂交織的魅力。台北市客委會提供</em></p>
 
 苗栗頭份作家黃硯鋼分享與父母一同行經台三線的趣味兒時回憶，以及對客家話傳承的深刻體悟，成為米莎創作〈三號公路〉的靈感來源；在後生張弘政的故事裡，米莎又走進海風中的桃園客家小鎮，透過吉普賽爵士樂風格的編曲，譜寫充滿生命力的〈海風起〉。
 
@@ -970,7 +970,7 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 *2026-12-14 18:29｜蔡依璇*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-14-1-2.webp?w=800&ssl=1&quality=60"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-1-2.webp&q=55"></div>
 
 【生活中心／綜合報導】客家電視台推出全新運動實境節目《人生撞走 MAP ME OUT》，以「定向越野」為主題，集結金牌國手林郁婷、文姿云、羅嘉翎，以及楊一展、黃河、曹佑寧、夏騰宏、賈斯汀等9位選手，在禁用導航的情況下，僅憑地圖與指北針尋找目標，考驗體力、判斷力與團隊默契。節目深入台灣山海及客庄秘境，記錄選手在挑戰中突破自我、探索在地文化，預計明年播出。
 
@@ -978,7 +978,7 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 同樣首度參加運動競賽節目的黃河，則直呼這次體驗「超新鮮、超好玩的！」他表示，平時雖然多專注於戲劇演出，但自己相當喜歡大自然，平時也熱愛親近山林、溪水與野生動物，希望透過比賽認識新朋友，也深入探索各地歷史與在地文化。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-14-map-me-out.webp?w=800&ssl=1&quality=70"></div><p align="center"><em>人生撞走MAP ME OUT開鏡。客台提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-map-me-out.webp&q=70"></div><p align="center"><em>人生撞走MAP ME OUT開鏡。客台提供</em></p>
 
 談到團隊競賽，黃河認為自己比較擅長看地圖解題，但因過去較習慣單車、游泳等個人運動，對團隊合作稍有顧慮，擔心影響其他隊員。他也提到，這次能與《星空下的黑潮島嶼》合作過的老戰友重新合體，感到相當安心，尤其有曹佑寧加入，更讓他放心。
 
@@ -986,7 +986,7 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 楊一展則對自己的體能及團隊能力有信心，認為自己擅長耐力型任務，若遇到長距離競賽或負重挑戰，應該能夠勝任。他也看重團隊合作中的協調、穩定度，以及鼓勵隊員的能力，認為這些都是團隊競賽的重要關鍵。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-14-file-1797226987.webp?w=800&ssl=1&quality=70"></div><p align="center"><em>金牌選手與金獎演員全員九人集結。(左起)楊一展、文姿云、吳念軒、賈斯汀、林郁婷、羅嘉翎、夏騰宏、黃河、曹佑寧。客台提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-file-1797226987.webp&q=75"></div><p align="center"><em>金牌選手與金獎演員全員九人集結。(左起)楊一展、文姿云、吳念軒、賈斯汀、林郁婷、羅嘉翎、夏騰宏、黃河、曹佑寧。客台提供</em></p>
 
 客家電視台表示，《人生撞走 MAP ME OUT》將帶領觀眾透過「定向越野」這項全新形式，探索台灣客家文化與各地風土，「撞走」是客語「迷路」的意思，節目不只帶著一群迷路的選手走進山海與客庄秘境，也將陪伴他們在人生的地圖上尋找出路。隨著選手挑戰不同地形、探索各地風光，觀眾也將看見他們在競賽過程中的成長，以及內心深處那張屬於自己的人生地圖。
 
@@ -1092,9 +1092,9 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797327997-e1797331827264.webp&q=75"></div><p align="center"><em>罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-file-1797820227.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>龍潭永福宮門神歷經一年規劃及修復後舉辦門神復位儀式。桃園市政府提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-file-1797820227.webp&q=75"></div><p align="center"><em>龍潭永福宮門神歷經一年規劃及修復後舉辦門神復位儀式。桃園市政府提供</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-2021.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>百廟門」企劃自2021年起以「百廟百門，無私傳承」為理念，致力保存臺灣珍貴的門神彩繪。桃園市政府提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-2021.webp&q=75"></div><p align="center"><em>百廟門」企劃自2021年起以「百廟百門，無私傳承」為理念，致力保存臺灣珍貴的門神彩繪。桃園市政府提供</em></p>
 
 桃園龍潭三坑永福宮門神為北部彩繪名師張劍光於1967年所作，門神由百廟門修復團隊TSJ歷時約一年修復。桃園副市長蘇俊賓表示，此次由專業百廟門修復團隊蔡舜任老師操刀，在考量門板及彩繪風化程度後採修舊如舊，讓張劍光匠師一甲子前所繪門神重現風華；這是由民間百分之百出資協力，也是百廟門計畫跨越濁水溪以北的第一案。
 
@@ -1418,23 +1418,23 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 *2026-12-21 11:49｜更新：2026-12-21 11:49｜洪藝晅*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2025/02/2025-02-05-dsc09982.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F02%2F2025-02-05-dsc09982.webp&q=75"></div>
 
 【生活中心／綜合報導】行憲紀念日（聖誕節）連假與元旦連假皆放三天，旅運需求大增，台鐵今天（21）宣布，兩連假全線再加開EMU 3000型新自強號10列次，從明天凌晨0時起開放旅客訂票。
 
 台鐵表示，因應旅運需求增加，東線及西線再加開EMU 3000型新自強號10列次疏運旅客，其中12月24日至28日加開6列次，12月31日起至2027年1月4日加開4列次。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-2713362.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>聖誕、元旦連假到來，台鐵加開10列新自強號、明0時起開放訂票。台鐵提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-2713362.webp&q=75"></div><p align="center"><em>聖誕、元旦連假到來，台鐵加開10列新自強號、明0時起開放訂票。台鐵提供</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-2713360.webp&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-2713361.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-2713361.webp&q=75"></div>
 
 今年行憲紀念日與元旦假期皆為3天連假，根據台鐵規劃12月24日起至28日共5天，全線已加開各級列車計111列次（西線39列次、東線72列次）；12月31日起至2027年1月4日共5天，全線加開各級列車共計139列次（西線65列次、東線74列次）。
 
 台鐵表示，再加開班次訂於2026年12月22日凌晨0時起同步開放網路、訂票APP「台鐵e訂通」、超商及電話語音訂票。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/09/2026-09-15-20260915-091925.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>台鐵預估兩連假旅運需求增，各加開破百列次。朱愷元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-15-20260915-091925.webp&q=75"></div><p align="center"><em>台鐵預估兩連假旅運需求增，各加開破百列次。朱愷元攝</em></p>
 
 同樣面臨旅運需求高峰的高鐵表示，因應接續的兩連假，再加上週末南北各地常有大型活動，從12月19日至2027年1月30日的週六，將加開3班行駛南港與台中間半程車，以滿足桃園、新竹旅客週末旅運需求。
 
@@ -1482,15 +1482,15 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 【李台源／綜合報導】客家委員會自去年推出「客家幣」，成為首個導入TWQR金流平台的政府機關，客委會主委古秀妃今（18）天在台北世貿一館出席「FinTech Taipei 2026台北金融科技展」時表示，客家幣透過數位金融串聯全台客語友善店家，讓民眾在消費過程中自然地以客語與店家交流，將數位支付、地方經濟與客家文化緊密結合。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/10/2026-10-28-1-8.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>17萬份客家幣領取資格一次看 最高5000元、12月中陸續發放</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-28-1-8.webp&q=75"></div><p align="center"><em>17萬份客家幣領取資格一次看 最高5000元、12月中陸續發放</em></p>
 
 客家幣導入TWQR金流平台後，店家只須與一家金融機構合作，即可透過TWQR整合收款，無須設置多組QR Code，消費款項也能快速入帳；行政機關則可透過平台完成核銷，減少人工審核負擔。民眾也能透過整合支付工具完成付款，兼顧便利性與資訊安全。
 
 古秀妃並感謝財金公司、中央銀行、數位發展部及各金融機構共同合作。她表示，去年推出的客家幣1.0，總消費金額達1.88億元，占2億元發行額度逾九成，並帶動約4億多元的經濟效益；民眾及店家使用滿意度也達九成以上，顯示政策獲得良好回響。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-18-1-0.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>FinTech Taipei 2026台北金融科技展客家幣數位券展區。客家委員會提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-18-1-0.webp&q=75"></div><p align="center"><em>FinTech Taipei 2026台北金融科技展客家幣數位券展區。客家委員會提供</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-18-5.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>客委會表示，客家幣可讓每一次消費互動都成為練習客語的機會。客家委員會提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-18-5.webp&q=75"></div><p align="center"><em>客委會表示，客家幣可讓每一次消費互動都成為練習客語的機會。客家委員會提供</em></p>
 
 古秀妃說，客家幣2.0已於今年12月啟用，鑑於客家幣推動成效良好，且民眾使用意願高，未來將規劃客家幣3.0，朝長期推動方向努力，持續促進地方經濟發展、客語使用及數位支付工具普及。
 

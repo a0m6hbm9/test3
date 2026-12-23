@@ -1,10 +1,42 @@
+### 卡立诺丁明日提呈辞职信·辞去防长职及拒副揆献议
+
+*2026-12-23 16:15｜BERNAMA*
+
+卡立诺丁明日提呈辞职信·辞去防长职及拒副揆献议
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Faa370cdef296b7ce00e3eeb1fbab8a9f6b2b830deb816&q=75"></div>
+
+（吉隆坡23日马新社讯）国防部长拿督斯里卡立诺丁指出，他明日将向首相拿督斯里安华提交辞职信，以遵从巫统最高理事会周一议决退出团结政府的决定。
+
+“作为党的一分子，如果我的政党退出政府，而我继续留在政府内，显然无法有效地发挥作用。因此，我别无选择，只能遵循党的决定。因为没有政党的支持，我认为我们无法为政府贡献力量及稳定。”
+
+他今日在国防部大厦举行的国防部长特别见面会后，在记者会上这么说。
+
+卡立诺丁提到，这项决定也意味着他无法接受所献议的副首相职，因为这不符合国阵退出政府的立场。
+
+他说，首相上周曾数次联系他，商讨有关委任事宜，但他要求此事必须先与巫统主席拿督斯里阿末扎希讨论。
+
+RelatedNews Recommended
+
+苏海利民事诉讼案：地庭2月12日审裁两项申请
+
+反贪会明年锁定高贪污风险领域·阿都哈林：提升调查与执法能力
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F381fcc045004ad8620c466b34922fd93624192c0e2791-medium&q=75"></div>
+
+新马农历年巴士需求看涨 · 2月4及5日料迎返乡高峰
+
+標籤：卡立诺丁明日提呈辞职信·辞去防长职及拒副揆献议、news malaysia
+
+
+---
 ### 新马农历年巴士需求看涨 · 2月4及5日料迎返乡高峰
 
 *2026-12-23 15:24｜BERNAMA*
 
 新马农历年巴士需求看涨 · 2月4及5日
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/381fcc045004ad8620c466b34922fd93624192c0e2791?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F381fcc045004ad8620c466b34922fd93624192c0e2791&q=75"></div>
 
 （吉隆坡23日马新社讯）随着2027年农历新年临近，新加坡往返马来西亚的巴士出行需求预计在佳节前攀升，其中2月4日及5日预料成为跨境交通繁忙时段。
 
@@ -28,8 +60,6 @@ redBus首席商务官克里斯南拉马斯瓦米指出，过往出行趋势显�
 
 “2027年农历新年巴士车票现已透过 redBus 手机应用程式（iOS 及 Android）与官网 www.redbus.sg 放预订。”
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/c9d9ffb3ddf93aa1c96c85a7a827d4ab6b2b6729778af-medium?w=800&ssl=1&quality=75"></div>
-
 標籤：新马农历年巴士需求看涨 · 2月4及5日料迎返乡高峰、news malaysia
 
 
@@ -38,7 +68,7 @@ redBus首席商务官克里斯南拉马斯瓦米指出，过往出行趋势显�
 
 *2026-12-23 14:44｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/c9d9ffb3ddf93aa1c96c85a7a827d4ab6b2b6729778af?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc9d9ffb3ddf93aa1c96c85a7a827d4ab6b2b6729778af&q=75"></div>
 
 （吉隆坡23日马新社讯）警方发现数个组织的人士包括网红和“跑腿” ，相信是受雇协助一家连锁金店黄金投资计划诈骗活动顺利运作。
 
@@ -80,7 +110,7 @@ redBus首席商务官克里斯南拉马斯瓦米指出，过往出行趋势显�
 
 东铁学校假期及新年增16班次·EOSB：额
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4b95590f4508c9db8e696f1b95c11e7c6b2b41eda511a?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4b95590f4508c9db8e696f1b95c11e7c6b2b41eda511a&q=75"></div>
 
 （吉隆坡23日马新社讯）东海岸铁路（ECRL）营运私人有限公司（EOSB）将增开16个班次，提供6800个座位，以满足学校假期及2027年新年期间增加的出行需求。
 
@@ -100,43 +130,13 @@ EOSB发文告指出，这些增开服务将于12月24日，以及12月28日至31
 
 
 ---
-### 陆兆福批扎希撤挺还怪火箭 · 质疑巫统一周前后说法不一【视频】
-
-*2026-12-23 09:09｜BERNAMA*
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e5028bc038407629958689f781a0047266bc6d3198c18?w=800&ssl=1&quality=75"></div>
-
-（吉隆坡22日马新社讯）民主行动党秘书长陆兆福指出，该党将继续支持及信任拿督斯里安华出任首相，并支持昌明政府继续执政，直至第15届国会任期届满。
-
-他在文告中说，这是基于昌明政府目前仍获得至少126名国会议员的支持而作出的决定。
-
-他说，行动党也支持政府加快落实体制改革的努力，包括打击贪腐，以及推行能够提高人民收入与福祉的经济政策。
-
-“鉴于昌明政府仍获得至少126名国会议员支持，行动党认为，安华领导的政府应继续执政，直至第15届国会任期结束。
-
-“在剩余约12个月的任期内，行动党支持昌明政府加快落实体制改革、打击贪腐，以及推行能够提高人民收入与福祉的经济政策。”
-
-针对国阵兼巫统主席拿督斯里阿末扎希撤回对昌明政府支持的声明，陆兆福指出，阿末扎希再次归咎行动党，为撤回支持的决定寻找理由。
-
-“正如我所预料，巫统主席再次老调重弹，在为撤回对昌明政府的支持寻找理由时，把责任归咎于行动党，延续他们‘一切都是行动党的错’的口号。
-
-“令人费解的是，就在一周前，巫统最高理事会决定继续留在昌明政府，当时行动党留在政府内并未引起任何异议，如今却出现不同说法，前后才相隔一周！”
-
-陆兆福提到，尽管面对各种指责及政治博弈，行动党领袖仍将专注于其使命与职责，致力于建设一个先进及进步的马来西亚。
-
-巫统最高理事会昨日召开特别会议，一致决定拒绝接受任何内阁职位委任，包括副首相职，并维持撤回对安华领导的团结政府支持的立场。
-
-標籤：陆兆福批扎希撤挺还怪火箭 · 质疑巫统一周前后说法不一【视频】、news malaysia
-
-
----
 ### 苏海利民事诉讼案：地庭2月12日审裁两项申请
 
 *2026-12-23 15:25｜BERNAMA*
 
 苏海利民事诉讼案：地庭2月12日审裁
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/03e560642ccc11ea55187c6cb05131456b2b76ea50a0e?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F03e560642ccc11ea55187c6cb05131456b2b76ea50a0e&q=75"></div>
 
 （雪邦23日马新社讯）地庭今天择定于明年2月12日，聆审及裁决边境管制与保护机构（AKPS）前总监拿督斯里苏海利针对两名警员对他入禀的民事诉讼，所提出的两项申请。
 
@@ -166,7 +166,7 @@ EOSB发文告指出，这些增开服务将于12月24日，以及12月28日至31
 
 此前，这两名警员的代表律师卡马希山说，随着苏海利于10月21日在刑事法典第323条文（蓄意伤人）之下被控，他们入禀民事诉讼。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/c9d9ffb3ddf93aa1c96c85a7a827d4ab6b2b6729778af-medium?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F381fcc045004ad8620c466b34922fd93624192c0e2791-medium&q=75"></div>
 
 標籤：苏海利民事诉讼案：地庭2月12日审裁两项申请、news malaysia
 
@@ -178,7 +178,7 @@ EOSB发文告指出，这些增开服务将于12月24日，以及12月28日至31
 
 苏海利涉伤警案1月21日过堂 · 法庭同
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/147789369cbe73edb56712ce1c6f9bb56b2b63e3b4ea3?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F147789369cbe73edb56712ce1c6f9bb56b2b63e3b4ea3&q=75"></div>
 
 （雪邦23日马新社讯）推事庭今天择定边境管制与保护机构（AKPS）前总监拿督斯里苏海利涉嫌致伤两名警员的案件于明年1月21日重新过堂，并于当天对他提出的获取相关文件申请作出裁决。
 
@@ -212,7 +212,7 @@ EOSB发文告指出，这些增开服务将于12月24日，以及12月28日至31
 
 *2026-12-23 14:17｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1c2835f71269c520b42830e1ec8cbe696b2b4cb024259?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F1c2835f71269c520b42830e1ec8cbe696b2b4cb024259&q=75"></div>
 
 （马六甲23日马新社讯）丹绒比达拉前州议员拿督末拉威获选为第16任马六甲州议会议长。
 
@@ -244,7 +244,7 @@ EOSB发文告指出，这些增开服务将于12月24日，以及12月28日至31
 
 黄金投资案：警获174投报，损失总额
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/fbf4599bba6340f4055d37308f47293f6b22695a0f454?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ffbf4599bba6340f4055d37308f47293f6b22695a0f454&q=75"></div>
 
 （吉隆坡23日马新社讯）警方迄今共接获174宗涉及一家连锁金店黄金投资计划诈骗案的投报，损失总额达298万令吉。
 
@@ -274,7 +274,7 @@ EOSB发文告指出，这些增开服务将于12月24日，以及12月28日至31
 
 居銮监狱采购涉及围标·6企业遭MyCC开
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/80556670a374ce2e976cd90e2e2ec87a62b3f666a20fd?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F80556670a374ce2e976cd90e2e2ec87a62b3f666a20fd&q=75"></div>
 
 （吉隆坡23日马新社讯）大马竞争委员会（MyCC）对6家企业处以总额136万令吉罚款，因为它们涉及居銮监狱16项报价及1项招标的围标行为。
 
@@ -308,7 +308,7 @@ MyCC首席执行员拿督哈芝依斯干达指出，企业承认违法责任，�
 
 法米促媒体理事会防范AI滥用 · TikTok
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6&q=75"></div>
 
 （吉隆坡22日马新社讯）马来西亚媒体理事会（MMM）受促更积极地与社交媒体公司展开讨论，并向媒体从业员获取反馈以鉴定措施，保护他们免受新闻业中人工智能（AI）相关风险及滥用行为的影响。
 
@@ -342,7 +342,7 @@ MyCC首席执行员拿督哈芝依斯干达指出，企业承认违法责任，�
 
 *2026-12-23 14:44｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9fbb70d95789b0c54e9fb699e65cd69d6b2b6dbd71734?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F9fbb70d95789b0c54e9fb699e65cd69d6b2b6dbd71734&q=75"></div>
 
 （布城23日马新社讯）大马反贪污委员会将把资源与专业集中在高贪污风险领域，尤其是涉及公共利益的领域，作为该机构明年的战略重点。
 
@@ -358,7 +358,7 @@ MyCC首席执行员拿督哈芝依斯干达指出，企业承认违法责任，�
 
 他补充，必须关注关键领域的后备官员培养，以确保反贪会专业能力得以传承与延续。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/c9d9ffb3ddf93aa1c96c85a7a827d4ab6b2b6729778af-medium?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F381fcc045004ad8620c466b34922fd93624192c0e2791-medium&q=75"></div>
 
 標籤：反贪会明年锁定高贪污风险领域·阿都哈林：提升调查与执法能力、news malaysia
 
@@ -368,7 +368,7 @@ MyCC首席执行员拿督哈芝依斯干达指出，企业承认违法责任，�
 
 *2026-12-23 13:10｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/6113c9c8044cc6857769787507b587776249621d365b2?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6113c9c8044cc6857769787507b587776249621d365b2&q=75"></div>
 
 （乔治市23日马新社讯）尽管接获多宗汽油质量投诉，槟城国内贸易及生活成本部采集的135份RON95汽油样本中，只有一份样本的含水量略微超出允许水平。
 
@@ -402,7 +402,7 @@ MyCC首席执行员拿督哈芝依斯干达指出，企业承认违法责任，�
 
 丹州明年起强制零售商用eCOSS·加强管
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/dffc0045f6715b7d123dc9f94d7e36db62c2ae917c81e?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdffc0045f6715b7d123dc9f94d7e36db62c2ae917c81e&q=75"></div>
 
 （哥打峇鲁23日马新社讯）吉兰丹国内贸易及生活成本部将从2027年1月1日起，强制所有袋装食油零售商使用补贴食用油稳定价格计划（eCOSS）系统，以加强管制补贴食油的分销，并防止补贴流失。
 
@@ -566,11 +566,11 @@ MyCC首席执行员拿督哈芝依斯干达指出，企业承认违法责任，�
 
 RelatedNews Recommended
 
+卡立诺丁明日提呈辞职信·辞去防长职及拒副揆献议
+
 苏海利民事诉讼案：地庭2月12日审裁两项申请
 
 反贪会明年锁定高贪污风险领域·阿都哈林：提升调查与执法能力
-
-新马农历年巴士需求看涨 · 2月4及5日料迎返乡高峰
 
 標籤：旺罗斯迪辞去MPUPK特别顾问职、news malaysia
 
@@ -674,7 +674,7 @@ SOURCE: YYForce Inc.
 
 内阁改组后指示现任部长续履职 · 法米：安华开始处理内政部事务
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/f1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64&q=75"></div>
 
 （吉隆坡22日马新社讯）通讯部长拿督斯里法米指出，随着内阁阵容有变动，首相拿督斯里安华已指示所有现任部长继续履行各自职务。
 
@@ -696,13 +696,43 @@ SOURCE: YYForce Inc.
 
 RelatedNews Recommended
 
+卡立诺丁明日提呈辞职信·辞去防长职及拒副揆献议
+
 苏海利民事诉讼案：地庭2月12日审裁两项申请
 
 反贪会明年锁定高贪污风险领域·阿都哈林：提升调查与执法能力
 
-新马农历年巴士需求看涨 · 2月4及5日料迎返乡高峰
-
 標籤：内阁改组后指示现任部长续履职 · 法米：安华开始处理内政部事务、news malaysia
+
+
+---
+### 陆兆福批扎希撤挺还怪火箭 · 质疑巫统一周前后说法不一【视频】
+
+*2026-12-23 09:09｜BERNAMA*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe5028bc038407629958689f781a0047266bc6d3198c18&q=75"></div>
+
+（吉隆坡22日马新社讯）民主行动党秘书长陆兆福指出，该党将继续支持及信任拿督斯里安华出任首相，并支持昌明政府继续执政，直至第15届国会任期届满。
+
+他在文告中说，这是基于昌明政府目前仍获得至少126名国会议员的支持而作出的决定。
+
+他说，行动党也支持政府加快落实体制改革的努力，包括打击贪腐，以及推行能够提高人民收入与福祉的经济政策。
+
+“鉴于昌明政府仍获得至少126名国会议员支持，行动党认为，安华领导的政府应继续执政，直至第15届国会任期结束。
+
+“在剩余约12个月的任期内，行动党支持昌明政府加快落实体制改革、打击贪腐，以及推行能够提高人民收入与福祉的经济政策。”
+
+针对国阵兼巫统主席拿督斯里阿末扎希撤回对昌明政府支持的声明，陆兆福指出，阿末扎希再次归咎行动党，为撤回支持的决定寻找理由。
+
+“正如我所预料，巫统主席再次老调重弹，在为撤回对昌明政府的支持寻找理由时，把责任归咎于行动党，延续他们‘一切都是行动党的错’的口号。
+
+“令人费解的是，就在一周前，巫统最高理事会决定继续留在昌明政府，当时行动党留在政府内并未引起任何异议，如今却出现不同说法，前后才相隔一周！”
+
+陆兆福提到，尽管面对各种指责及政治博弈，行动党领袖仍将专注于其使命与职责，致力于建设一个先进及进步的马来西亚。
+
+巫统最高理事会昨日召开特别会议，一致决定拒绝接受任何内阁职位委任，包括副首相职，并维持撤回对安华领导的团结政府支持的立场。
+
+標籤：陆兆福批扎希撤挺还怪火箭 · 质疑巫统一周前后说法不一【视频】、news malaysia
 
 
 ---
@@ -714,7 +744,7 @@ RelatedNews Recommended
 
 218名议员中获126人支持 · 安华：行政事务照常运作
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/3981534969cad0fbc8491ff7fc5488046b2a46dc2a283?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F3981534969cad0fbc8491ff7fc5488046b2a46dc2a283&q=75"></div>
 
 （布城22日马新社讯）首相拿督斯里安华说，尽管当前政治局势出现变化，但政府的行政事务仍照常进行。
 
@@ -732,11 +762,11 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
+卡立诺丁明日提呈辞职信·辞去防长职及拒副揆献议
+
 苏海利民事诉讼案：地庭2月12日审裁两项申请
 
 反贪会明年锁定高贪污风险领域·阿都哈林：提升调查与执法能力
-
-新马农历年巴士需求看涨 · 2月4及5日料迎返乡高峰
 
 標籤：218名议员中获126人支持 · 安华：行政事务照常运作、news malaysia
 
@@ -746,7 +776,7 @@ RelatedNews Recommended
 
 *2026-12-22 17:23｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2265a4e9431ca9c0b54d8951df66538d6b2a41a67e2cb?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2265a4e9431ca9c0b54d8951df66538d6b2a41a67e2cb&q=75"></div>
 
 （亚庇22日马新社讯）沙巴民主和谐党（KDM）及2名独立议员表态，支持首相拿督斯里安华领导的团结政府，直至任期届满为止。
 
@@ -796,11 +826,11 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
+卡立诺丁明日提呈辞职信·辞去防长职及拒副揆献议
+
 苏海利民事诉讼案：地庭2月12日审裁两项申请
 
 反贪会明年锁定高贪污风险领域·阿都哈林：提升调查与执法能力
-
-新马农历年巴士需求看涨 · 2月4及5日料迎返乡高峰
 
 標籤：指国阵希盟协议阐明做满5年 · 安华矢反贪反毒打击金融罪案、news malaysia
 
@@ -838,7 +868,7 @@ RelatedNews Recommended
 
 部分国阵阁员愿续留政府 · 安华：元首谕令等候辞呈【视频】
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584&q=75"></div>
 
 （吉隆坡22日马新社讯）首相拿督斯里安华指出，国阵的部分正副部长，已向国家元首苏丹依布拉欣陛下表明，同意继续为政府服务。
 
@@ -858,11 +888,11 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
+卡立诺丁明日提呈辞职信·辞去防长职及拒副揆献议
+
 苏海利民事诉讼案：地庭2月12日审裁两项申请
 
 反贪会明年锁定高贪污风险领域·阿都哈林：提升调查与执法能力
-
-新马农历年巴士需求看涨 · 2月4及5日料迎返乡高峰
 
 標籤：部分国阵阁员愿续留政府 · 安华：元首谕令等候辞呈【视频】、news malaysia
 
@@ -872,7 +902,7 @@ RelatedNews Recommended
 
 *2026-12-22 17:59｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f270664344d37d63004c25d899fb9d86b2a23bd54980?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5f270664344d37d63004c25d899fb9d86b2a23bd54980&q=75"></div>
 
 （吉隆坡22日马新社讯）一名相信是某连锁金店创办人的男子，于今午被带往位于敦拉萨路的警方反洗黑钱罪案调查组（AMLA）办公室录取口供，协助调查该公司的黄金投资计划骗案。
 
@@ -1200,11 +1230,11 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 RelatedNews Recommended
 
+卡立诺丁明日提呈辞职信·辞去防长职及拒副揆献议
+
 苏海利民事诉讼案：地庭2月12日审裁两项申请
 
 反贪会明年锁定高贪污风险领域·阿都哈林：提升调查与执法能力
-
-新马农历年巴士需求看涨 · 2月4及5日料迎返乡高峰
 
 標籤：加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献、news malaysia
 
@@ -1226,11 +1256,11 @@ RelatedNews Recommended
 
 RelatedNews Recommended
 
+卡立诺丁明日提呈辞职信·辞去防长职及拒副揆献议
+
 苏海利民事诉讼案：地庭2月12日审裁两项申请
 
 反贪会明年锁定高贪污风险领域·阿都哈林：提升调查与执法能力
-
-新马农历年巴士需求看涨 · 2月4及5日料迎返乡高峰
 
 標籤：用户反映Meta旗下平台故障·Whatsapp面子书IG受影响、news malaysia
 
@@ -1462,11 +1492,11 @@ Multiverse Computing
 
 RelatedNews Recommended
 
+卡立诺丁明日提呈辞职信·辞去防长职及拒副揆献议
+
 苏海利民事诉讼案：地庭2月12日审裁两项申请
 
 反贪会明年锁定高贪污风险领域·阿都哈林：提升调查与执法能力
-
-新马农历年巴士需求看涨 · 2月4及5日料迎返乡高峰
 
 標籤：Xoople 与 Multiverse Computing 宣布建立战略合作、推进 AI 驱动的地球智能、news malaysia
 

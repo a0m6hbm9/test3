@@ -2,7 +2,7 @@
 
 *2026-12-23 07:30｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261223-KUCHING-TVS-KPDN-KRISMAS-01.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261223-KUCHING-TVS-KPDN-KRISMAS-01.jpg&q=75"></div>
 
 （古晋23日讯）配合圣诞佳节来临，国内贸易及生活成本部今日起落实2026年圣诞佳节顶价统制计划（SHMMP），砂共有14种商品被列为价格统制品，其中8种商品顶价较去年有所下调，1种商品则维持原价。
 
@@ -64,7 +64,7 @@ WhatsApp：019-848 8000 电邮：e-aduan@kpdn.gov.my 投诉热线：1-800-886-80
 
 （吉隆坡23日讯）中国鼓励马来西亚提高榴梿产量及扩大出口，以满足中国消费者日益增长的需求。今年首9个月，中国从马来西亚进口的鲜果榴梿增长330%。
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/02/rian.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F02%2Frian.jpg&q=75"></div>
 
 （吉隆坡23日讯）中国鼓励大马提高榴梿产量及扩大出口，以满足中国消费者日益增长的需求。今年首9个月，中国从大马进口的鲜果榴梿增长330%。
 
@@ -84,7 +84,7 @@ WhatsApp：019-848 8000 电邮：e-aduan@kpdn.gov.my 投诉热线：1-800-886-80
 
 *2026-12-23 04:20｜更新：2026-12-23 04:27｜Mui Chin Tay*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2024/02/PIXX-20240210-ENVATO-SCAM-PHISHING.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2024%2F02%2FPIXX-20240210-ENVATO-SCAM-PHISHING.jpg&q=75"></div>
 
 （古晋23日讯）古晋再传投资诈骗案！一名62岁退休女教师误信网上虚假股票投资计划，先后14次转账，最终被骗走61万9040令吉。
 
@@ -104,7 +104,7 @@ WhatsApp：019-848 8000 电邮：e-aduan@kpdn.gov.my 投诉热线：1-800-886-80
 
 *2026-12-23 04:16｜更新：2026-12-23 04:27｜Mui Chin Tay*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Screenshot-2026-12-23-121529.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-23-121529.jpg&q=75"></div>
 
 （古晋23日讯）针对社交媒体流传呼吁民众捐款，以支持乐松山国家公园及乌鲁双溪蒙央红毛猩猩保育工作的帖文，砂森林企业机构（SFC）澄清，该机构并未参与有关筹款活动。
 
@@ -128,7 +128,7 @@ SFC也强调，任何筹款活动即使提及砂红毛猩猩保育工作或相�
 
 *2026-12-23 04:11｜更新：2026-12-23 04:27｜Mui Chin Tay*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-50.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-50.jpg&q=75"></div>
 
 （布城23日讯）尽管国阵宣布撤回对团结政府的支持，首相拿督斯里安华保证，政府行政运作将一切如常，确保各部门事务顺利进行。
 
@@ -166,7 +166,7 @@ SFC也强调，任何筹款活动即使提及砂红毛猩猩保育工作或相�
 
 叶耀星也感谢砂政府通过乡区转型计划持续提供支持，以及古晋南市市政局负责落实有关工程。
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-22-at-4.32.47-PM.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>叶耀星（右三）见证市长黄鸿圣移交工程委任状给负责古晋甘榜实旦宾峇鲁伊班民众会堂的承包商。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-22-at-4.32.47-PM.jpeg&q=75"></div><p align="center"><em>叶耀星（右三）见证市长黄鸿圣移交工程委任状给负责古晋甘榜实旦宾峇鲁伊班民众会堂的承包商。</em></p>
 
 
 ---
@@ -174,7 +174,7 @@ SFC也强调，任何筹款活动即使提及砂红毛猩猩保育工作或相�
 
 *2026-12-22 12:27｜TVS*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-22-at-20.02.04.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-22-at-20.02.04.jpeg&q=75"></div>
 
 JOHOR BAHRU, 22 Dis: Seramai 2,269 pegawai dan anggota Polis Diraja Malaysia (PDRM) Kontinjen Johor digerakkan menerusi operasi khas selama 10 hari bermula esok hingga 1 Januari 2027 bagi memastikan keselamatan dan ketenteraman awam sepanjang sambutan Krismas serta Ambang Tahun Baharu.
 
@@ -202,7 +202,7 @@ Dalam pada itu, beliau menasihatkan orang ramai yang merancang pulang bercuti su
 
 *2026-12-22 13:08｜TVS*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-22T195212.800.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-22T195212.800.jpg&q=75"></div>
 
 SEBUYAU, 22 Dis: Pasukan Hazmat Jabatan Bomba dan Penyelamat Malaysia (JBPM) mengesahkan kehadiran gas mudah terbakar, berkemungkinan besar gas metana, di sebuah tapak kerja penggerudian bagi siasatan geoteknikal (Geotechnical Site Investigation – GIS) di Sebuyau, hari ini.
 
@@ -232,7 +232,7 @@ Operasi berkenaan turut melibatkan empat anggota Polis Diraja Malaysia (PDRM) da
 
 *2026-12-22 09:38｜更新：2026-12-22 11:14｜Mahathir Haroun*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-22T191341.541.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-22T191341.541.jpg&q=75"></div>
 
 KUCHING, 22 Dis: Keadaan sistem perparitan di Kampung Bintawa terus diberi perhatian bagi memastikan kemudahan saliran di kawasan itu berfungsi dengan baik, sekali gus mengurangkan risiko masalah berkaitan aliran air.
 
@@ -258,7 +258,7 @@ Usaha pemantauan secara berterusan itu penting bagi memastikan kemudahan infrast
 
 *2026-12-22 09:39｜更新：2026-12-22 09:51｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261222-REBAO-TVS-01.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261222-REBAO-TVS-01.jpg&q=75"></div>
 
 （古晋22日讯） 南砂六桂堂宗亲会日前在石角德莎威拉博爱关怀中心召开会员大会，创会会长方文祥太平局绅获会员一致推选为新届理事会会长，拿督龚财兴则出任署理会长。
 
@@ -286,7 +286,7 @@ Usaha pemantauan secara berterusan itu penting bagi memastikan kemudahan infrast
 
 *2026-12-23 04:03｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261222-AIRBORNEO-JUH-SG.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261222-AIRBORNEO-JUH-SG.jpg&q=75"></div>
 
 （古晋23日讯）从古晋飞往新加坡，仅需1小时35分钟！为进一步推动两地旅游业发展，婆罗洲航空（AirBorneo）携手新加坡旅游局（STB），正式推出“JUH SG! CLOSER. MORE FUN.”旅游推广活动，让砂民众更便捷地探索狮城。
 
@@ -320,7 +320,7 @@ Usaha pemantauan secara berterusan itu penting bagi memastikan kemudahan infrast
 
 *2026-12-22 09:30｜更新：2026-12-22 09:36｜Bong Yi Sien*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Screenshot-2026-12-22-172904.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-22-172904.jpg&q=75"></div>
 
 （古晋22日讯） 耗资8796万令吉的实旦宾徙置区防洪计划首阶段工程，预计将有助于缓解当地长期面对的闪电水患问题，改善居民的生活环境。
 
@@ -342,7 +342,7 @@ Usaha pemantauan secara berterusan itu penting bagi memastikan kemudahan infrast
 
 （石隆门22日讯）石隆门溪流戏水酿悲剧 大学生遇溺4名大学生今日结伴到石隆门一处度假村游玩，不料其中一人游向溪流中央时不慎遇溺，最终不幸身亡。
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-22T150942.159.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-22T150942.159.jpg&q=75"></div>
 
 （石隆门22日讯）4名大学生今日结伴到石隆门一处度假村游玩，不料其中一人游向溪流中央时不慎遇溺，最终不幸身亡。
 
@@ -364,7 +364,7 @@ Usaha pemantauan secara berterusan itu penting bagi memastikan kemudahan infrast
 
 *2026-12-22 09:18｜更新：2026-12-22 09:37｜Bong Yi Sien*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2025/04/PIXX-20250404-ENVATO-SCAM.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2025%2F04%2FPIXX-20250404-ENVATO-SCAM.jpg&q=75"></div>
 
 （石隆门22日讯） 一名18岁男学生误信通讯应用程式Telegram上的虚假国家信托基金（ASNB）投资广告，结果被骗走4000令吉。
 
@@ -445,33 +445,3 @@ Usaha pemantauan secara berterusan itu penting bagi memastikan kemudahan infrast
 不过，他表示，由于其中部分人士此前已向国家元首表达愿意继续留任的意愿，因此陛下希望等待有关人士正式提呈辞职信。
 
 安华说，在进一步厘清有关情况之前，他决定暂缓作出任何决定，尤其是涉及政府领导层阵容的安排。
-
-
----
-### 古晋大白猫换上圣诞新装 展现砂多元共融精神
-
-*2026-12-22 07:25｜更新：2026-12-22 08:17｜Kah Joo*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2F928262569_1713943496754542_7734901824729444177_n.jpg&q=75"></div>
-
-（古晋22日讯） 古晋浮罗岸的大白猫雕像换上圣诞及元旦新装，为砂拉越增添浓厚的节庆气氛，同时展现砂多元文化，以及各族群与不同宗教之间相互尊重、和谐共处的精神。
-
-砂副总理拿督阿玛沈桂贤表示，互相尊重是塑造砂社会特色的重要价值，也是维持社会团结与和谐的基础。
-
-他说，砂各族人民向来共享不同节庆的喜悦，即使是不同宗教背景的家庭，也会参与及欣赏其他族群的节庆装饰，充分体现砂社会的包容与接纳。
-
-他举例，曾看见穆斯林家庭在ICOM广场的圣诞树装饰前合影，反映不同族群之间相互尊重的精神。
-
-沈桂贤指出，除了圣诞节，砂也即将迎来农历新年及开斋节，各族人民都会共同欢庆，延续砂拉越多元共融的文化特色。
-
-另一方面，古晋南市市长拿督黄鸿圣表示，今年大白猫雕像的圣诞服装设计融入砂旗帜的颜色，以表达对砂的热爱与自豪。
-
-他说，雕像周围也悬挂砂旗帜，借此提升民众的爱国精神，并提醒大家珍惜砂拉越长期以来引以为傲的和谐氛围。
-
-针对服装制作费用，黄鸿圣指出，古晋南市市政局通常为每套设计拨款不超过1000令吉。
-
-他透露，大白猫雕像的服装由市政局自行设计，再购买布料交由裁缝制作，其中设计是较具挑战性的部分。
-
-他也澄清，过去更换节庆服装时若出现轻微延误，并不代表市政局不尊重其他节庆，而是制作及调整过程需要时间。
-
-黄鸿圣补充，每逢不同节庆更换大白猫雕像服装，都需要发挥创意，让每套设计各具特色，同时呈现砂丰富多元的节庆文化。

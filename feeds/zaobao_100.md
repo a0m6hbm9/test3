@@ -198,9 +198,9 @@ R&B巡茶的店长林小姐则说，近期生意额增加约30%，提前为应�
 
 男子装流氓，要美容院老板娘每星期五缴交100元保护费，否则让她“关店”，并在尝到甜头后重返美容院闹事，最终落网并被判坐牢九个月又四周。
 
-《新明日报》报道，被告大卫（49岁，David Vijaysurya）面对七项包括恐吓、蓄意伤人以及抵触防止骚扰法令等控状，他承认其中三项，余项待法官下判时一并考虑。
+《新明日报》报道，被告大卫（49岁，David Vijaysurya）面对七项包括恐吓、蓄意伤人，以及抵触防止骚扰法令等控状，他承认其中三项，余项待法官下判时一并考虑。
 
-案情显示，今年6月12日上午11时，被告到惹兰勿刹一带一间美容院，向39岁老板娘声称该区由他“照顾”，若要继续营业，须每星期五支付100元保护费。
+案情显示，今年6月12日上午11时，被告到惹兰勿刹一带一家美容院，向39岁老板娘声称该区由他“照顾”，若要继续营业，须每星期五支付100元保护费。
 
 老板娘回应称要付租金，腾不出钱，被告闻言大怒，撂话逼她想办法筹钱，否则让她关店。
 
@@ -250,7 +250,7 @@ R&B巡茶的店长林小姐则说，近期生意额增加约30%，提前为应�
 
 
 ---
-### 咖啡店成公司注册地址 律师：虽不寻常但并不违法
+### 咖啡店成公司注册地址 律师：虽不寻常但不违法
 
 *2026-12-23 14:34｜刘慧祺*
 
@@ -260,7 +260,7 @@ R&B巡茶的店长林小姐则说，近期生意额增加约30%，提前为应�
 
 不同公司使用同样注册地址的情况已有先例。据报道，超速国际（Megaspeed）唯一股东Swiftdata位于美景城的注册地址，有多达17家不同行业公司共用，当中一家室内设计公司受访时强调与超速国际和Swiftdata毫无关联。
 
-不过，政府委派调查官展开深入调查的其中一家公司Luxuriate Your Life，业务包括通信和数据中心，注册地址竟是一间咖啡店，引人关注，也让人质疑其合法性。
+不过，政府委派调查官展开深入调查的其中一家公司Luxuriate Your Life，业务包括通信和数据中心，注册地址竟是一家咖啡店，引人关注，也让人质疑其合法性。
 
 正气律师事务所萧锦耀律师接受《新明日报》访问时说，多家企业在办公楼共用同一注册地址，只要获得业主同意，原则上并不违法，且在企业服务领域也相当常见。但如今一家涉及服务器业务的公司竟将咖啡店列为注册地址，性质截然不同，消息公布后不少人感到好奇。
 
@@ -288,7 +288,7 @@ R&B巡茶的店长林小姐则说，近期生意额增加约30%，提前为应�
 
 *2026-12-23 14:32｜新明意外组*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F790147e645d7e688cdd662bbb8002dc46b73fa8c5822445c9ea400833ec192e6%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>多名女郎站被指在路边招揽客人。 （新明意外组摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F790147e645d7e688cdd662bbb8002dc46b73fa8c5822445c9ea400833ec192e6%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>多名女郎被指在路边招揽客人。 （新明意外组摄）</em></p>
 
 居民申诉，大约一年前开始，每逢入夜后，公寓外出现许多“流莺”，附近还有数个卖春药的摊位，钟点酒店林立，形同“一条龙”服务。
 
@@ -313,6 +313,48 @@ R&B巡茶的店长林小姐则说，近期生意额增加约30%，提前为应�
 完整报道，请翻阅2026年12月23日的《新明日报》。
 
 標籤：芽笼、民生民声、卖淫
+
+
+---
+### 汤勇任中共重庆市委常委
+
+*2026-12-23 16:05｜联合早报*
+
+《重庆日报》星期三（12月23日）消息，中共中央批准，汤勇任中共重庆市委委员、常委。
+
+今年10月至11月期间，汤勇多次出席重庆多个区人武部党委第一书记任职大会。当地官方报道对汤勇身份的表述不尽相同，部分称其为“重庆警备区领导”，部分则称“重庆警备区汤勇”。他在这些活动中代表重庆警备区党委宣读党内任职通知，并颁发《任职书》。
+
+重庆新任常委徐建履新两江新区书记 分析指身兼三职有助打通决策协调
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4d37e6485665e547092a6627b90cede4b0e23b3c98dc45b91955eb03ba13e395&q=75"></div>
+
+中国与东南亚五国领导人周日在桂林举行会议
+
+標籤：重庆、中国政坛人事
+
+
+---
+### 中国与东南亚五国领导人周日在桂林举行会议
+
+*2026-12-23 16:00｜联合早报*
+
+中国与湄公河流域五个东南亚国家的领导人，将于星期天（12月27日）起在中国广西桂林举行澜湄合作领导人会议。
+
+中国外交部发言人郭嘉昆星期三（23日）在例行记者会上宣布，澜沧江-湄公河合作第五次领导人会议将于星期天至下星期二（29日）在桂林举行。
+
+郭嘉昆说，中国总理李强和泰国首相阿努廷将共同主持会议，柬埔寨首相洪马内、老挝总理沙伦赛、缅甸总统敏昂莱，越南总理黎明兴将应邀与会。
+
+郭嘉昆称，在六国领导人战略引领下，澜湄合作启动10年来取得可感可及的普惠成果，为各国现代化建设注入发展动能，为流域民众带来切实福祉。
+
+郭嘉昆也介绍，澜湄合作第五次领导人会议将以“共启金色新十年，共绘合作新图景”为主题，总结成果经验，共商合作大计，加快推进“澜湄合作2.0”建设。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F570bb3f3838cadbf287aff478b3a4410f2e95da0f74e0141060c9e86316d9c40&q=75"></div><p align="center"><em>王毅吁加强中国与湄公河国家执法安全合作</em></p>
+
+他说，中国期待通过此次会议，同湄公河国家巩固互信、凝聚共识、形成合力，深化政治安全、经贸融通等领域合作，推动构建面向和平、繁荣和可持续发展的澜湄国家命运共同体。
+
+据新华社报道，澜沧江-湄公河合作是中国同柬埔寨、老挝、缅甸、泰国、越南共商共建共享的新型区域合作机制，于2016年3月正式启动。
+
+標籤：桂林、湄公河、东南亚
 
 
 ---
@@ -540,64 +582,6 @@ AI数据中心对服务器的需求激增，带动这条跨境供应链迅速扩
 
 
 ---
-### 习近平：加强离退休干部党建工作 强化管理监督
-
-*2026-12-23 14:08｜联合早报*
-
-中共总书记习近平就老干部工作作出指示，强调要进一步加强离退休干部党的建设工作，强化政治引领、管理监督，努力让广大老干部生活幸福、老有所为。
-
-据新华社报道，全国老干部工作先进集体和先进个人表彰大会星期三（12月23日）在北京召开，习近平作出重要指示。他强调，新征程上，要以新时代中国特色社会主义思想为指导，进一步加强离退休干部党的建设工作，强化政治引领、管理监督、激励关怀，扎实做好服务保障，努力让广大老干部生活幸福、老有所为。
-
-习近平称，老干部工作者要用心用情为老干部办实事、办好事，推动老干部工作创新发展。
-
-中共政治局常委、中央书记处书记蔡奇出席大会并讲话。他说，中共十八大以来，习近平就做好老干部工作作出一系列重要论述，深刻阐明新时代老干部工作一系列重大问题，为做好新形势下老干部工作提供了重要遵循。要深刻领悟“两个确立”的决定性意义，坚决做到“两个维护”，充分认识做好老干部工作的特殊重要性，进一步增强政治自觉、思想自觉、行动自觉，在服务党和国家工作大局中展现新担当新作为。
-
-蔡奇说，要全面贯彻习近平党建思想，深入学习贯彻中共二十届五中全会精神，以离退休干部党的建设为引领，加强思想政治建设，强化党组织政治功能和组织功能，从严从实抓好退休干部管理监督，组织引导离退休干部发挥优势作用，用心用情、精细精准做好对他们的服务保障，切实把党中央关于老干部工作的各项方针政策落到实处。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7ca18d90af9062a27d3e717cfe1671dd01a2d7fbd1b6cb3e6e108fbdf09ea309&q=75"></div><p align="center"><em>中共五中全会部署从严治党 从党建、治吏到反腐强化制度约束</em></p>
-
-蔡奇也说，要加强对老干部工作的组织领导，努力打造政治坚定、业务精通、作风优良的过硬队伍，以更高标准、更实举措做好新时代老干部工作。
-
-据报道，中共政治局委员、中央组织部部长石泰峰主持大会。大会对99个全国老干部工作先进集体和297名先进个人进行了表彰。
-
-標籤：习近平、蔡奇、中国共产党、退休
-
-
----
-### 两家在华日企违规出口金属镓 中国商务部合计罚逾5亿人民币
-
-*2026-12-23 13:30｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F338f04971d1128bd959689975377c46a70c7d8214e304259e4e989a25a3d46db%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>两家在华日资企业因未经许可大量出口金属镓，被中国商务部合计罚款约5.19亿元人民币。图为2025年6月23日，法国巴黎物理与材料研究实验室展示的金属镓样本。 （路透社档案照片）</em></p>
-
-两家在华日资企业因未经许可大量出口金属镓，被中国商务部合计罚款约5.19亿元（人民币，下同，约1.01亿新元）。中国商务部强调，相关案件仅针对个别违法违规企业，不影响中日正常经贸往来。
-
-据央视新闻报道，中国商务部新闻发言人星期三（12月23日）答记者问时说，商务部分别于今年6月和7月，对涉嫌违反中国《出口管制法》相关规定的信越（长汀）科技有限公司和赣州三德稀土产业有限公司立案调查。
-
-经查，两家企业规避中国出口管制措施，未经许可擅自大量出口受管制的金属镓。
-
-发言人说，商务部依据相关法律法规，综合案件事实、性质、情节、危害程度等，决定责令两家企业停止违法行为，没收其违法所得，并分别处以罚款约4.45亿元和7355.18万元。
-
-商务部没有透露两家企业违规出口金属镓的具体数量、金额及目的地。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3ac95425527e84d76a8530a80b170118c4c14ecb6168c06a1901418727778506&q=75"></div><p align="center"><em>何立峰：中日加强经贸合作符合双方利益 但需良好政治基础</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa572d75cde0c95dd7ae21a98fe5b9abf68626394bfcce499cc333bd8f685e561&q=75"></div><p align="center"><em>高市G20与习近平握手 但发言时对中方严控稀土出口暗表不满</em></p>
-
-发言人说，商务部在办案过程中严格公正执法，按照法定程序向两家企业送达行政处罚告知书，充分听取两家企业的陈述和申辩，并应其要求依法举行听证会，充分保障当事人的法定权利。
-
-发言人强调：“相关案件仅针对个别违法违规企业，不影响中日正常经贸往来，诚信守法的外资企业完全无需担心。”无论是中国国内企业还是外国企业，在华开展经营都应严格遵守中国法律法规。
-
-镓是生产砷化镓、氮化镓等半导体材料的重要原料，相关产品广泛应用于集成电路、光纤通信、太阳能电池等领域，也可用于制造军用雷达和电子战系统。
-
-中国商务部和海关总署2023年7月以维护国家安全和利益为由，宣布自同年8月1日起对镓、锗相关物项实施出口管制，未经许可不得出口。
-
-中国商务部今年1月6日宣布加强对日军民两用物项出口管制，禁止向日本军事用户、军事用途，以及一切有助于提升日本军事实力的其他最终用户和用途出口两用物项。
-
-標籤：中国、日本、中日关系、中国商务部
-
-
----
 ### 艾森科特：以色列愿就叙利亚问题对话
 
 *2026-12-23 15:37｜联合早报*
@@ -644,7 +628,7 @@ AI数据中心对服务器的需求激增，带动这条跨境供应链迅速扩
 
 俄乌战争持续近五年，双方已承诺遵守一系列节日期间的停火安排，但在停火生效前仍持续交火。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2a761f5cec82881a504da33514aee92bbaad1bc6a15d9e7e445f43747056a23d?w=800&ssl=1&quality=65"></div><p align="center"><em>塞尔维亚炸药厂爆炸已致20死 俄罗斯否认涉案</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2a761f5cec82881a504da33514aee92bbaad1bc6a15d9e7e445f43747056a23d&q=50"></div><p align="center"><em>塞尔维亚炸药厂爆炸已致20死 俄罗斯否认涉案</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7ffabb8065e61b27f6e5d65a4ac0233bd6003f698b04cce0b3a8e37d75123115&q=75"></div><p align="center"><em>分析：美中俄南极之争 引发地缘政治担忧</em></p>
 
@@ -706,7 +690,7 @@ AI数据中心对服务器的需求激增，带动这条跨境供应链迅速扩
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F155b84bf2f456cc59c75714f7fbf2d9439871850297e49612bea7b52ad0e4198&q=75"></div><p align="center"><em>韩国央行行长：总部迁离首尔将损害央行独立性</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/07a50a56a125a1fd63735d17ca72484adbefab3411a7ff69ad027a35c81b527e?w=800&ssl=1&quality=55"></div><p align="center"><em>反对迁离首尔 韩国银行业举行一年来最大抗议活动</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F07a50a56a125a1fd63735d17ca72484adbefab3411a7ff69ad027a35c81b527e&q=35"></div><p align="center"><em>反对迁离首尔 韩国银行业举行一年来最大抗议活动</em></p>
 
 此外，大韩贸易投资振兴公社等14家机构将迁往釜山市，另有多家机构将迁往大田市等地。
 
@@ -746,7 +730,7 @@ On December 22, under the direction of #SOUTHCOM , Joint Task Force Western Hemi
 
 *2026-12-23 12:16｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5eee0ce610575014ceda1ab2870cf2a6fcda2efdbcc9f2acb2449659b22a0246?w=800&ssl=1&quality=20"></div><p align="center"><em>秘鲁内政部发布的照片显示，一名警员星期二（12月22日）在东南部普诺地区圣加班镇涉过泥泞，查看一辆被泥石流冲走的巴士。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5eee0ce610575014ceda1ab2870cf2a6fcda2efdbcc9f2acb2449659b22a0246%3Fo%3Dzbimg%26oloc%3Dse&q=15"></div><p align="center"><em>秘鲁内政部发布的照片显示，一名警员星期二（12月22日）在东南部普诺地区圣加班镇涉过泥泞，查看一辆被泥石流冲走的巴士。 （法新社）</em></p>
 
 秘鲁安第斯山区发生严重 泥石流 灾害，多辆行驶中的汽车被冲入河中，造成至少31人死亡、100多人受伤。这是秘鲁一周内发生的 第二起致命山体滑坡灾害 。
 
@@ -1244,6 +1228,42 @@ H&M明年1月关闭Nex门店 在本地门店数量六年减半
 
 
 ---
+### 马国防长莫哈末卡立宣布辞职 12月24日生效
+
+*2026-12-23 16:00｜联合早报*
+
+马国防长莫哈末卡立宣布辞职 12月24日生效
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fac95d7f8e49332abf1f82c779d5ed381d1c0556f0ce374fad86c819924fe66d0%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+
+莫哈末卡立星期三（12月23日）宣布，将依据巫统的指示辞去国防部长职位。 （马新社）
+
+马来西亚巫统副主席莫哈末卡立宣布，他将卸下国防部长职务。
+
+《东方日报》报道，莫哈末卡立星期三（12月23日）出席国防部举办的“感恩国防部长贡献”仪式时指出，根据党的指示，他将辞去国防部长职务，星期四（24日）起生效。这是他自国民阵线退出团结政府以来，首次作出回应。
+
+国阵撤回对团结政府的支持导致政治陷入僵局，不过在星期三的活动上，莫哈末卡立仍与来自希望联盟诚信党的国防部副部长阿德里握手。
+
+国阵兼巫统主席阿末扎希星期一（21日）宣布，国阵正式撤回对团结政府的支持，巫统所有正副部长一致同意辞去政府职务。
+
+首相安华当天下午宣布内阁改组，指国家元首苏丹依布拉欣已御准阿末扎希辞去副首相职务，并委任莫哈末卡立接任副首相，但他星期二没有到王宫宣誓就职。
+
+国阵正副部长去留未定 安华暂缓公布内阁阵容
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F204af47a60c87cba546aaaa8874cb5608826b19e76469cb8976bffe3b703fd94&q=75"></div>
+
+莫哈末卡立缺席副首相宣誓仪式 安华组阁布局添变数
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd73fbbe3ddc31dd6cbe00cc67d7e2846676761d72c47dd03d4a99bf91cc9b6d5&q=75"></div>
+
+阿末扎希主持巫统最高理事会会议后也重申，国阵拒绝接受任何内阁及政治委任职位，包括副首相职务。
+
+36名泰国人疑被招募赴俄参战 泰外长促俄方查明下落
+
+標籤：马来西亚、国防部长
+
+
+---
 ### 36名泰国人疑被招募赴俄参战 泰外长促俄方查明下落
 
 *2026-12-23 15:18｜联合早报*
@@ -1540,42 +1560,6 @@ H&M明年1月关闭Nex门店 在本地门店数量六年减半
 
 
 ---
-### 政局动荡叠加美贸易限制 马国投资光环褪色
-
-*2026-12-22 21:14｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F130520b3bed91633455def30b4d304b8b0bafa6c997bba3dfb477b0e1e055cc2%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>马来西亚过去几年是东南亚表现最突出的市场之一，但国阵星期一（12月21日）宣布对首相安华失去信心并撤回支持，引发市场对可能提前举行大选的担忧，导致马国股市、债市及令吉汇率齐跌。 （法新社）</em></p>
-
-（新加坡路透电）分析指出， 马来西亚 政局出现变化，加上美国贸易限制措施为当地市场及人工智能（AI）相关的经济增长前景蒙上阴影，马国作为投资者避险首选的地位正逐渐动摇。
-
-马国过去几年凭借政局稳定，加上科技业和数据中心带动的经济动能，成功吸引大量外国资金流入，成为东南亚表现最突出的市场之一，光芒盖过泰国等增长放缓的邻国，以及投资者信心崩跌的印度尼西亚。
-
-马国经济今年第三季同比增长5.5%，表现超出预期。相比之下，菲律宾和泰国同期分别仅增长2.1%和2.9%；印尼则因主要股市指数可能被下调评级，加上投资者对政府议程感到不安，金融市场大幅下跌。
-
-然而，随着马国团结政府成员国民阵线星期一（12月21日）宣布对 首相安华失去信心并撤回支持 ，引发市场揣测马国可能提前举行大选，导致当地股市、 债市及令吉汇率齐跌 。
-
-这起政治风波来得极不是时候。近几个月，投资者担忧AI热潮降温与贸易紧张局势升温，早已重创马国资产。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F237c548c0dc33f7711822e558676fb95c0152d0043b7454896af4b9b12a48c77&q=75"></div><p align="center"><em>消息：马国国家元首拒绝会见国阵主席阿末扎希</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd204921180a9e4d3f1e01bae3e8a03d3d0124a8246c57d3b0ec8a6930bbd67b9&q=75"></div><p align="center"><em>从国阵退出到新副首相出炉 马国政坛一天内发生了什么？</em></p>
-
-马来西亚富时综合指数截至8月底原本稳步走高，此后却下跌约13%，星期一更跌至18个月来的低点，令马国股市可能创下2008年以来最大的全年跌幅。
-
-随着美元走强、亚洲货币普遍承压，令吉汇率也徘徊在13个月低点附近，今年以来已下跌超过3%，扭转此前连续两年的强劲涨势。
-
-三菱日联银行资深分析师陈进来（Lloyd Chan）说，政局不确定性不利于令吉走势，加上美国近期收紧晶片出口限制，马国短期面临的风险将进一步偏向下行。
-
-美国上个月规定马来西亚等国进口先进晶片须获美国许可证，上周又将马国、新加坡及其他国家地区的47个境外实体列入出口管制名单。与此同时，中国正积极推动科技自主，也可能对马国相关产业的盈利前景构成压力。
-
-澳新银行亚洲研究主管吴坤（Khoon Goh）说：“马来西亚经济一直表现良好……政府目前仍保有国会多数席位，可以继续执政。不过，市场将密切关注政府支持基础是否进一步减弱。如果出现2027年提前举行大选的迹象，投资者对马国资产的态度将转趋谨慎。”马国第16届全国大选最迟须在2028年2月举行。
-
-尽管国阵撤回支持，安华星期二（22日）重申，团结政府仍获得218名国会议员中的126人支持，跨过简单多数的执政门槛。不过，副首相一职仍悬空，为内阁布局增添变数。
-
-標籤：马来西亚、安华、马国政治、马国政局、马来西亚经济
-
-
----
 ### 飙18记三分球创赛季新高 小牛击败勇士取NBA二连胜
 
 *2026-12-23 15:57｜联合早报*
@@ -1662,9 +1646,9 @@ Wrapping up the W 😮‍💨 pic.twitter.com/NbIEuvHAaV
 
 南安普敦承认英足总的指控，即未能确保球员在比赛中不做出不当或挑衅性行为。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/29eeeaa66e5b810aab965f4a24ac8c97d09225bfe1449ffc8315230b4d63a51e?w=800&ssl=1&quality=75"></div><p align="center"><em>“间谍门”后首次交锋 南安普敦英冠主场击败米德尔斯伯勒</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F29eeeaa66e5b810aab965f4a24ac8c97d09225bfe1449ffc8315230b4d63a51e&q=75"></div><p align="center"><em>“间谍门”后首次交锋 南安普敦英冠主场击败米德尔斯伯勒</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b2aa5d39d126e331f50fc0613ffc32d7d2444667fd08086f8dc4d865bb274ed3?w=800&ssl=1&quality=75"></div><p align="center"><em>暗窥对手闭门训练 英格兰足总正式起诉南安普敦主帅</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb2aa5d39d126e331f50fc0613ffc32d7d2444667fd08086f8dc4d865bb274ed3&q=75"></div><p align="center"><em>暗窥对手闭门训练 英格兰足总正式起诉南安普敦主帅</em></p>
 
 独立监管委员会在裁决报告中也批评，南安普敦赛前播放一段“具煽动性的视频”，以及比赛日秩序册封面明显影射两家球会近期矛盾的内容，认为这些举动进一步加剧双方的敌对情绪。
 
@@ -1688,7 +1672,7 @@ Wrapping up the W 😮‍💨 pic.twitter.com/NbIEuvHAaV
 
 *2026-12-23 10:23｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/27ea6dda5647eb4f9fca8c4ca6becaf0b73c2cfb0e024d5527369acbc188efc8?w=800&ssl=1&quality=75"></div><p align="center"><em>NBA球星杜兰特（图）对于与耐吉结束长达20年的合作关系，感到震惊与心碎。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F27ea6dda5647eb4f9fca8c4ca6becaf0b73c2cfb0e024d5527369acbc188efc8%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>NBA球星杜兰特（图）对于与耐吉结束长达20年的合作关系，感到震惊与心碎。 （法新社）</em></p>
 
 （比弗顿综合电）美国运动品牌 耐吉 （Nike）日前宣布终止与美国职业篮球赛（NBA） 休斯敦火箭 （Houston Rockets）球星 杜兰特 （Durant）的终身合作关系，让这名两届NBA总冠军得主感到震惊与心碎，并暗示双方可能因此展开法律纠纷。
 
@@ -1702,7 +1686,7 @@ Wrapping up the W 😮‍💨 pic.twitter.com/NbIEuvHAaV
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc48f4454ddb35b8a66747215a3bec90be2d771d5d0e90d4be59c24318402dca1&q=75"></div><p align="center"><em>疑因投资竞争对手联赛 耐吉即日起终止杜兰特终身合作</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d3a08b2f9e54fece059e9f096048fe96ed6cf10de030d4133198de1533824bfd?w=800&ssl=1&quality=75"></div><p align="center"><em>火箭NBA大胜残阵76人 巫师主场惨败魔术后炒主帅</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd3a08b2f9e54fece059e9f096048fe96ed6cf10de030d4133198de1533824bfd&q=75"></div><p align="center"><em>火箭NBA大胜残阵76人 巫师主场惨败魔术后炒主帅</em></p>
 
 考虑到与耐吉之间长期的合作关系，杜兰特透露这一决定让他感到格外痛苦。他说：“在合作了20年、共同走遍世界各地、推动创新并留下无数故事之后，如今却因为一项投资而以这种方式结束合作，这让我和我的家人感到非常心碎。”
 
@@ -1718,7 +1702,7 @@ Wrapping up the W 😮‍💨 pic.twitter.com/NbIEuvHAaV
 
 据了解，杜兰特并非唯一可能因投资未来篮球联赛而与耐吉发生分歧的NBA球星。彭博社星期三（23日）援引知情人士报道，耐吉过去两周曾讨论终止41岁的詹姆斯的终身合作关系，原因同样是他参与了这个青少年篮球联赛。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8e40ac7ea85bf58a0b3bb1dac1c9dd1f8e7fc4b6f410ad421775b0b0ace092ea?w=800&ssl=1&quality=75"></div><p align="center"><em>76人球星詹姆斯据称也与耐吉发生分歧，有可能被取消终身代言人身份。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8e40ac7ea85bf58a0b3bb1dac1c9dd1f8e7fc4b6f410ad421775b0b0ace092ea&q=75"></div><p align="center"><em>76人球星詹姆斯据称也与耐吉发生分歧，有可能被取消终身代言人身份。（路透社）</em></p>
 
 效力于费城76人（Philadelphia 76ers）的詹姆斯于2003年首次与耐吉签约，随后在2010年续约，并于2015年与该公司达成终身合作协议。
 
@@ -1784,7 +1768,7 @@ Wrapping up the W 😮‍💨 pic.twitter.com/NbIEuvHAaV
 
 第29分钟，伊萨克森与从国米租借而来的弗拉泰西（Frattesi）完成配合后，面对出击的门将普罗维德尔（Provedel），在小角度下冷静挑射破门。经过视频助理裁判（VAR）确认后，拉齐奥进球有效，以1比0先拔头筹。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6ea3632c6ca2c8b9e91e6ea3771cc0958488e352f68337b6e077f0b9e766b438?w=800&ssl=1&quality=75"></div><p align="center"><em>拉齐奥前锋伊萨克森（右）小角度挑射破门，助球队率先打破场上僵局。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6ea3632c6ca2c8b9e91e6ea3771cc0958488e352f68337b6e077f0b9e766b438&q=75"></div><p align="center"><em>拉齐奥前锋伊萨克森（右）小角度挑射破门，助球队率先打破场上僵局。（路透社）</em></p>
 
 易边第51分钟，拉齐奥门将曼达斯（Mandas）出击解围失误，国米的迪乌夫（Diouf）获得远射空门的机会，却未能命中目标。拉齐奥则在第56分钟再下一城，伊萨克森在禁区外轰出一记低平球直钻球门死角，将比分改写为2比0。
 
@@ -1796,7 +1780,7 @@ Wrapping up the W 😮‍💨 pic.twitter.com/NbIEuvHAaV
 
 落后的国米随后展开猛烈反扑，但曼达斯在门线上神勇挡出埃斯波西托（Esposito）的射门，随后又化解柯蒂斯·琼斯（Curtis Jones）的攻势，帮助拉齐奥将2比1的比分保持到终场。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe3e75f0a2fcc4cd83d468f09c0b7118fae850ff8e9676fd0cde7754955e76604&q=1"></div><p align="center"><em>拉齐奥门将曼达斯（粉衣）在比赛最后阶段挡住国米的反扑，助球队守住2比1的胜果。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe3e75f0a2fcc4cd83d468f09c0b7118fae850ff8e9676fd0cde7754955e76604&q=75"></div><p align="center"><em>拉齐奥门将曼达斯（粉衣）在比赛最后阶段挡住国米的反扑，助球队守住2比1的胜果。（路透社）</em></p>
 
 拉齐奥在进入冬歇期前依旧保持不败战绩，目前以16轮42分领跑意甲，并领先排名第二的国米五分。这也让拉齐奥终结近10次对阵国米一胜难求（二和八负）的尴尬纪录，在争夺联赛冠军的道路上增添信心。
 
@@ -1804,7 +1788,7 @@ Wrapping up the W 😮‍💨 pic.twitter.com/NbIEuvHAaV
 
 如今，加图索本赛季带领拉齐奥取得亮眼成绩，让他终于吐气扬眉。他说：“我知道自己必须在教练岗位上闯出一番名堂。只要上天眷顾，让我拥有足够的时间和健康的身体，我就有机会实现这个目标。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2cb99fdc7f18f613ee3ed589233e3ab8a46d236cd74418245f9d8d0336cf0193?w=800&ssl=1&quality=75"></div><p align="center"><em>今年4月才卸下意大利国家队主帅的加图索可谓苦尽甘来，收获其执教生涯的第二座冠军奖杯。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2cb99fdc7f18f613ee3ed589233e3ab8a46d236cd74418245f9d8d0336cf0193&q=75"></div><p align="center"><em>今年4月才卸下意大利国家队主帅的加图索可谓苦尽甘来，收获其执教生涯的第二座冠军奖杯。（路透社）</em></p>
 
 “回想一下我们过去几个月所建立的一切，来到这里，在这样的球场面对如此强大的对手，与他们针锋相对，并展现出这样的强度和个性，对一名教练来说确实意义重大。”
 
@@ -1824,7 +1808,7 @@ Wrapping up the W 😮‍💨 pic.twitter.com/NbIEuvHAaV
 
 *2026-12-23 09:18｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dd3318607f727fda63067f7f066d3e9c04cb11d8e087937af98c8221da211458?w=800&ssl=1&quality=75"></div><p align="center"><em>勇士球星柯里将缺席主场对阵小牛的比赛。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdd3318607f727fda63067f7f066d3e9c04cb11d8e087937af98c8221da211458%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>勇士球星柯里将缺席主场对阵小牛的比赛。 （法新社）</em></p>
 
 （旧金山路透电）金州勇士（Golden State Warriors）当家后卫 柯里 （Curry）因右肘伤势，将缺席美国职业篮球赛（NBA）于新加坡时间星期三（12月23日）早上对阵达拉斯小牛（Dallas Mavericks）背靠背赛程的第一场比赛。
 
@@ -1852,7 +1836,7 @@ Wrapping up the W 😮‍💨 pic.twitter.com/NbIEuvHAaV
 
 *2026-12-23 09:07｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/743216e32a162935f21a60584e2af9eda789ac7fb0267302b439eca3d902c9d3?w=800&ssl=1&quality=75"></div><p align="center"><em>热刺主帅德泽尔比表示热刺需要一个找回信心的索兰克（图）。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F743216e32a162935f21a60584e2af9eda789ac7fb0267302b439eca3d902c9d3%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>热刺主帅德泽尔比表示热刺需要一个找回信心的索兰克（图）。 （法新社）</em></p>
 
 （伦敦路透电） 尽管“热刺”托特纳姆（Tottenham）在龙门举步维艰，主帅德泽尔比（De Zerbi）星期二（12月22日）淡化了球队要在1月份签下一名新前锋的需求，并发声力挺索兰克（Solanke）重新找回状态。
 
@@ -1864,9 +1848,9 @@ Wrapping up the W 😮‍💨 pic.twitter.com/NbIEuvHAaV
 
 德泽尔比还表示，关于热刺1月转会计划的讨论仍在进行中，尚未就潜在引援做出决定。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cf3e61c2dc816da92d4ff530a3bc5f28e9a40daedb5bffdec263dc576fdb157f?w=800&ssl=1&quality=75"></div><p align="center"><em>热刺英超两球不敌赫尔 德泽尔比批球队送“圣诞大礼”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf3e61c2dc816da92d4ff530a3bc5f28e9a40daedb5bffdec263dc576fdb157f&q=75"></div><p align="center"><em>热刺英超两球不敌赫尔 德泽尔比批球队送“圣诞大礼”</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/05d75678accca2e3334a2d51f8de528d670d2d166b54499596486063d4118880?w=800&ssl=1&quality=75"></div><p align="center"><em>哈克波梅开二度 率利物浦险胜热刺升英超第三</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F05d75678accca2e3334a2d51f8de528d670d2d166b54499596486063d4118880&q=75"></div><p align="center"><em>哈克波梅开二度 率利物浦险胜热刺升英超第三</em></p>
 
 在遭遇四场不胜后在英超积分榜排名第12位的热刺，将于星期六在主场迎战同样处于中游位置的伯恩茅斯（Bournemouth）。
 
@@ -1918,7 +1902,7 @@ NBA预计在西雅图增加另一支扩军球队，不过关于所有权的投�
 
 *2026-12-23 08:36｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/19ea61f5ff8af267e9a48380511cd18e8497964c7bda2d2c2a2489aef5401f1d?w=800&ssl=1&quality=75"></div><p align="center"><em>死忠球迷在法庭外布置马拉多纳的画像等待判决。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F19ea61f5ff8af267e9a48380511cd18e8497964c7bda2d2c2a2489aef5401f1d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>死忠球迷在法庭外布置马拉多纳的画像等待判决。 （路透社）</em></p>
 
 （圣伊西德罗法新电）阿根廷一家法院星期二（12月22日）裁定，球王 马拉多纳 （Maradona）的医疗团队对这名球星2020年的死亡负有刑事责任，团队六人被判处监禁，最高10年。
 
@@ -1928,11 +1912,11 @@ NBA预计在西雅图增加另一支扩军球队，不过关于所有权的投�
 
 达尔玛·马拉多纳（Dalma Maradona）对记者说，这些判决让她的父亲“得以安息”，并让家人“能够试着卸下为他寻求正义的沉重负担，继续生活”。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2336fd6c60c33899e4b970ec116731489ff07910d4ea0b373f5fef70b7b4c262?w=800&ssl=1&quality=75"></div><p align="center"><em>达尔玛·马拉多纳对记者说，法庭的判决让她的父亲“得以安息”。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2336fd6c60c33899e4b970ec116731489ff07910d4ea0b373f5fef70b7b4c262&q=75"></div><p align="center"><em>达尔玛·马拉多纳对记者说，法庭的判决让她的父亲“得以安息”。（路透社）</em></p>
 
 她的妹妹吉安妮娜·马拉多纳（Gianinna Maradona）说她“百感交集，因为没有什么能让他复活”。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bfcf743275330a79a279169a9bfe113fa08fc34d8315f50c055b60cab05ec670?w=800&ssl=1&quality=75"></div><p align="center"><em>医疗报告张冠李戴 马拉多纳案庭审误用亡父检测结果</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbfcf743275330a79a279169a9bfe113fa08fc34d8315f50c055b60cab05ec670&q=75"></div><p align="center"><em>医疗报告张冠李戴 马拉多纳案庭审误用亡父检测结果</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6a3485f5cd895bdd0439f48d00c96de1b0adce5e8f339fb5046cdec3ca8a0263&q=75"></div><p align="center"><em>称马拉多纳之死为“谋杀” 家属要求重判医疗团队</em></p>
 
@@ -1942,7 +1926,7 @@ NBA预计在西雅图增加另一支扩军球队，不过关于所有权的投�
 
 马拉多纳的私人医生莱奥波尔多·卢克（Leopoldo Luque，45岁）、精神科医生阿古斯蒂娜·科萨乔夫（Agustina Cosachov，41岁），以及医疗协调员南希·福尔里尼（Nancy Forlini，57岁）被判犯有间接故意杀人罪，这意味着尽管他们知道自己的决定可能会导致马拉多纳死亡，但他们还是采取了行动或未能采取行动。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6758e2f1e798c4868b8d680c9fd0714db2c9a7fd2fd4de44c9663435478ccf68?w=800&ssl=1&quality=75"></div><p align="center"><em>马拉多纳的私人医生莱奥波尔多·卢克被判处10年监禁。（法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6758e2f1e798c4868b8d680c9fd0714db2c9a7fd2fd4de44c9663435478ccf68&q=75"></div><p align="center"><em>马拉多纳的私人医生莱奥波尔多·卢克被判处10年监禁。（法新社）</em></p>
 
 卢克被判处10年监禁、科萨乔夫九年，福尔里尼八年，三人都被禁止在与他们刑期相等的时间内行医。
 
@@ -1982,7 +1966,7 @@ NBA预计在西雅图增加另一支扩军球队，不过关于所有权的投�
 
 *2026-12-23 14:00｜魏瑜嶙*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0c687c9c2b400a51b6175c60cc63b832b79742f7cc2d9fce9b89493c60e8df14?w=800&ssl=1&quality=75"></div><p align="center"><em>据《联合早报》统计，过去两个月至少有30家公司和其他机构系统被入侵，造成大量个人资料外泄。我国因此宣布提高国家网络威胁警戒级别；个人资料保护委员会也将加强执法，对没有妥善保管数据的机构采取行动。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0c687c9c2b400a51b6175c60cc63b832b79742f7cc2d9fce9b89493c60e8df14%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>据《联合早报》统计，过去两个月至少有30家公司和其他机构系统被入侵，造成大量个人资料外泄。我国因此宣布提高国家网络威胁警戒级别；个人资料保护委员会也将加强执法，对没有妥善保管数据的机构采取行动。 （档案照片）</em></p>
 
 人工智能 迅速发展，让黑客能以更低成本发动更快、更大规模的攻击。由于 网袭 事件近月来激增，我国宣布提高国家网络威胁警戒级别。同时，个人资料保护委员会将加强执法，对没有妥善保管数据的机构采取行动。
 
@@ -2026,7 +2010,7 @@ NBA预计在西雅图增加另一支扩军球队，不过关于所有权的投�
 
 *2026-12-23 13:52｜黄佩玲*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/427c8bef781b6d2f59cadc67ef109312dbf2b7d491b3c9673120719d381e9af0?w=800&ssl=1&quality=75"></div><p align="center"><em>起诉人普拉布是一名银行从业员，他在2025年全国大选中，代表人民联盟团队竞选丹戎巴葛集选区议席。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F427c8bef781b6d2f59cadc67ef109312dbf2b7d491b3c9673120719d381e9af0%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>起诉人普拉布是一名银行从业员，他在2025年全国大选中，代表人民联盟团队竞选丹戎巴葛集选区议席。 （档案照片）</em></p>
 
 一名网民在 2025年全国大选 结束后，发脸书贴文评论 人民联盟 参选人在群众大会上的表现，形容对方“像受到药物影响或患有抑郁症”，结果被起诉 诽谤 。不过，法官认为，网民的言论虽刻薄且不中听，却不构成诽谤，因此判参选人败诉。
 
@@ -2038,7 +2022,7 @@ NBA预计在西雅图增加另一支扩军球队，不过关于所有权的投�
 
 普拉布指有关贴文影射他吸食毒品、精神状态不稳定、不适合担任公职，以及缺乏公信力和诚信等。普拉布认为，自己除了是政治参选人，也在金融业任职，鉴于新加坡社会对吸毒行为的负面观感，黄炳川的言论足以损害他的声誉。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b26759ee1bef2442b6730a2992d45e4232bd09c48cdab0b794d0122869fae72a?w=800&ssl=1&quality=75"></div><p align="center"><em>称遭前体能教练抹黑多年 冯天薇起诉索偿至少50万元</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb26759ee1bef2442b6730a2992d45e4232bd09c48cdab0b794d0122869fae72a&q=75"></div><p align="center"><em>称遭前体能教练抹黑多年 冯天薇起诉索偿至少50万元</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5f8ef9594e7dcf68a637058edb1cfc4e6ccbc7ea249af6eb5f6e5c2d9df9ab58&q=75"></div><p align="center"><em>跨国追诉上海同济女校友诽谤 男子呈录音“自揭恶行”判败诉</em></p>
 
@@ -2060,7 +2044,7 @@ NBA预计在西雅图增加另一支扩军球队，不过关于所有权的投�
 
 *2026-12-23 13:05｜姚可嘉*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fa91f2fb3c514190caa368d52c4b5b7f4d1cf44ba4d16994b0d6ae0c821a5c1b?w=800&ssl=1&quality=75"></div><p align="center"><em>被告李良发（图）因涉嫌收受九人合计至少12万8000元的贿赂，12月23日与涉案九人一同在国家法院被控。 （新明日报）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffa91f2fb3c514190caa368d52c4b5b7f4d1cf44ba4d16994b0d6ae0c821a5c1b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>被告李良发（图）因涉嫌收受九人合计至少12万8000元的贿赂，12月23日与涉案九人一同在国家法院被控。 （新明日报）</em></p>
 
 一家综合设施管理公司前首席运营官涉嫌收受七家公司高层至少12万8000元的 贿赂 ，与涉案九人一同被控上法庭。
 
@@ -2074,7 +2058,7 @@ CBM官网显示，公司提供综合设施、清洁和安保等服务，客户�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F496602e992d3b9d395b39adb91887c7b9c030a57c7ca85b4efaadb45437d72ca&q=75"></div><p align="center"><em>新翔集团前副总裁涉受贿逾200万元 与另四人同被控</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6874a5f7f513300c82b26b6a2ecf45d380543947fb34cbc575a5ed19d4118f3a&q=1"></div><p align="center"><em>企图以20元行贿求批援助 男子另涉三项提供假信息罪被控</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6874a5f7f513300c82b26b6a2ecf45d380543947fb34cbc575a5ed19d4118f3a&q=75"></div><p align="center"><em>企图以20元行贿求批援助 男子另涉三项提供假信息罪被控</em></p>
 
 2018年，当时是Technicon Engineering私人有限公司董事的郭国雄、吴玉汶和谢财直以及股东吴益铭涉嫌串谋贿赂李良发至少2万5000元。
 
@@ -2106,7 +2090,7 @@ Chao Jun Electrical私人有限公司当时的董事黎己勇，涉嫌在2021年
 
 *2026-12-23 12:28｜黄银川*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7d0e89b4338ec0da65cd2e1e1da660645a4f0081e57f58b04d5cd7c727a68528?w=800&ssl=1&quality=75"></div><p align="center"><em>公共部门正检讨排放时间线，将考量公共服务和基础设施会预期增长，以及在成本和风险合理的水平上部署脱碳方案，待未来再公布公共领域达到排放峰值的预计时间。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7d0e89b4338ec0da65cd2e1e1da660645a4f0081e57f58b04d5cd7c727a68528%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>公共部门正检讨排放时间线，将考量公共服务和基础设施会预期增长，以及在成本和风险合理的水平上部署脱碳方案，待未来再公布公共领域达到排放峰值的预计时间。 （档案照片）</em></p>
 
 由于依赖国际合作和技术成熟的关键减碳措施进度延误，如进口低碳电力和跨境碳捕集与封存，我国公共部门料无法达成让温室气体排放在2025年达到峰值的目标。
 
@@ -2118,9 +2102,9 @@ Chao Jun Electrical私人有限公司当时的董事黎己勇，涉嫌在2021年
 
 范围二排放量减少，主要与电网碳排放因子有关。由于太阳能在我国发电燃料结构中的占比提高，以及电力公司的排放强度降低，从2023年至2024年，新加坡的平均电网碳排放因子下降。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1b61df293c68ce0207bdf6daf6b00318714cee03efea665a1c4a2309764a5ed7?w=800&ssl=1&quality=75"></div><p align="center"><em>我国料无法达成原有减排目标 排放顶峰延后至2035年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1b61df293c68ce0207bdf6daf6b00318714cee03efea665a1c4a2309764a5ed7&q=75"></div><p align="center"><em>我国料无法达成原有减排目标 排放顶峰延后至2035年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/502b3c65f28939186a42d9673e556ba81f60c565a742df504e9195e0364ae6ac?w=800&ssl=1&quality=75"></div><p align="center"><em>全球气候行动步伐放缓 我国将重新审视脱碳计划</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F502b3c65f28939186a42d9673e556ba81f60c565a742df504e9195e0364ae6ac&q=75"></div><p align="center"><em>全球气候行动步伐放缓 我国将重新审视脱碳计划</em></p>
 
 公共部门的全年用电量为5714吉瓦时（GWh），同比增加1.7%；能源消耗指数同比下降2.3%，每平方米用电量为109.8千瓦时（kWh/m²）。
 
@@ -2142,7 +2126,7 @@ Chao Jun Electrical私人有限公司当时的董事黎己勇，涉嫌在2021年
 
 *2026-12-23 12:24｜林美玲*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/870830ec04602b8f8e95690f1f9a3485407f3d41767dd61a685811a46ebb4e36?w=800&ssl=1&quality=75"></div><p align="center"><em>新翔集团星期三（12月23日）通知校方，所有使用Tappee的学校将在这段期间暂停使用平台。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F870830ec04602b8f8e95690f1f9a3485407f3d41767dd61a685811a46ebb4e36%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>新翔集团星期三（12月23日）通知校方，所有使用Tappee的学校将在这段期间暂停使用平台。 （档案照片）</em></p>
 
 新翔集团（SATS）旗下的学校订餐平台Tappee将在明年第一学期暂停服务，以加强系统安全措施，预计于第二学期恢复运作。
 
@@ -2154,7 +2138,7 @@ Chao Jun Electrical私人有限公司当时的董事黎己勇，涉嫌在2021年
 
 此外，现场也会视情况准备即食饭盒，让学生更快拿到食物，缩短等候时间。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a8ff0d73b880365726d38415cd8360f6c7726ffc1422a363b1dc80d42e57a461?w=800&ssl=1&quality=75"></div><p align="center"><em>学校订餐应用Tappee遭恶意入侵 四所学校学生信息外泄</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa8ff0d73b880365726d38415cd8360f6c7726ffc1422a363b1dc80d42e57a461&q=75"></div><p align="center"><em>学校订餐应用Tappee遭恶意入侵 四所学校学生信息外泄</em></p>
 
 学校订餐应用Tappee上个月遭网络攻击，导致四所使用该应用的学校出现学生和家长资料外泄的情况。
 
@@ -2174,7 +2158,7 @@ Chao Jun Electrical私人有限公司当时的董事黎己勇，涉嫌在2021年
 
 *2026-12-23 10:56｜姚进顺*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/426242802c18f04216b2bb0e73ccebf2db324ec9d176fb1fb1d869b54046b551?w=800&ssl=1&quality=75"></div><p align="center"><em>涉嫌在冒充政府官员诈骗案中充当钱骡，23岁马国女子星期三（12月23日）早上被警方押回三巴旺一座组屋旁的游乐场，协助重组案情。 （邬福梁摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F426242802c18f04216b2bb0e73ccebf2db324ec9d176fb1fb1d869b54046b551%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>涉嫌在冒充政府官员诈骗案中充当钱骡，23岁马国女子星期三（12月23日）早上被警方押回三巴旺一座组屋旁的游乐场，协助重组案情。 （邬福梁摄）</em></p>
 
 涉嫌在冒充政府官员诈骗案中充当钱骡，向女年长者收取总值1万5000元现金和珠宝，一名23岁马来西亚籍女子星期三（12月23日）早上被警方押回三巴旺组屋一游乐场，协助重组案情。
 
@@ -2186,11 +2170,11 @@ Chao Jun Electrical私人有限公司当时的董事黎己勇，涉嫌在2021年
 
 星期三早上9时56分，努拉因由一组警员押到三巴旺通道第479座组屋，协助警方重组案情和厘清细节。她身穿白色上衣、深蓝色短裤和透明人字拖，双手及双脚均被黑色束带束缚。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7d6172eadecea1c6de6c94185214d24093cb0de0f9a390e3fa3eb0a207c47aa5?w=800&ssl=1&quality=75"></div><p align="center"><em>239人涉欺诈或当钱骡被查 涉骗款约330万元</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7d6172eadecea1c6de6c94185214d24093cb0de0f9a390e3fa3eb0a207c47aa5&q=75"></div><p align="center"><em>239人涉欺诈或当钱骡被查 涉骗款约330万元</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2daaa231b3e24c968911769f96cd3bb0426dee14ac338bb340e906bb2ccff2eb?w=800&ssl=1&quality=75"></div><p align="center"><em>今年至今逾千起假冒政府官员骗局 聘钱骡收财物涉款至少8000万元</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2daaa231b3e24c968911769f96cd3bb0426dee14ac338bb340e906bb2ccff2eb&q=75"></div><p align="center"><em>今年至今逾千起假冒政府官员骗局 聘钱骡收财物涉款至少8000万元</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/17095110ea3327bf074e5b453d494017637cf0d47fddff01d2b3d5f28065ca54?w=800&ssl=1&quality=75"></div><p align="center"><em>努拉因（白衣者）已在上星期六被控上法庭，案件将于星期四（24日）过堂。（邬福梁摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F17095110ea3327bf074e5b453d494017637cf0d47fddff01d2b3d5f28065ca54&q=75"></div><p align="center"><em>努拉因（白衣者）已在上星期六被控上法庭，案件将于星期四（24日）过堂。（邬福梁摄）</em></p>
 
 下车后，努拉因被警员押到组屋旁的游乐场，协助警方还原案发当天收取财物的经过。警员随后带她走到游乐场的一个长凳旁，反复确认交物地点。
 
@@ -2216,7 +2200,7 @@ Chao Jun Electrical私人有限公司当时的董事黎己勇，涉嫌在2021年
 
 *2026-12-23 08:57｜魏瑜嶙*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/90b4531d9d262050c48a3d1cf63ebd74113d38d97ca1d969b1cfb1889c876ad2?w=800&ssl=1&quality=70"></div><p align="center"><em>来自新加坡的黄思惠今年10月加入《联合国气候变化框架公约》秘书处，担任高级传播官员。她希望未来能以更贴近当地情况的方式，向亚洲各地民众传达气候课题。 （受访者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F90b4531d9d262050c48a3d1cf63ebd74113d38d97ca1d969b1cfb1889c876ad2%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>来自新加坡的黄思惠今年10月加入《联合国气候变化框架公约》秘书处，担任高级传播官员。她希望未来能以更贴近当地情况的方式，向亚洲各地民众传达气候课题。 （受访者提供）</em></p>
 
 联合国气候变化大会的媒体中心犹如战场，全球媒体争分夺秒，抢先传递最新消息。在这场信息竞赛中，官方传播团队也不分昼夜，协助记者掌握会议进展，确保谈判信息及时准确地传向外界。
 
@@ -2228,7 +2212,7 @@ Chao Jun Electrical私人有限公司当时的董事黎己勇，涉嫌在2021年
 
 在公共领域任职期间，频繁出差让她看到更广阔的世界，进而萌生日后到海外生活的念头。在世界自然基金会工作的那五年，她有机会见证到包括新加坡在内的全球各地，对环境课题态度的转变。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c30cde49fef86ad312bdd6ee9d41111fa55e96ce6d6eff77385f34a5cb6ce696?w=800&ssl=1&quality=75"></div><p align="center"><em>从小斑秃不自弃 医科女生盼研发新疗法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc30cde49fef86ad312bdd6ee9d41111fa55e96ce6d6eff77385f34a5cb6ce696&q=75"></div><p align="center"><em>从小斑秃不自弃 医科女生盼研发新疗法</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F41aaaeceae13ef6d1018fc91dd23943bd69b94f6b05df3a198de060df5ecf2da&q=75"></div><p align="center"><em>狮城糕点师在阿曼烤出家乡味 班兰戚风蛋糕迎总统代表团</em></p>
 
@@ -2252,7 +2236,7 @@ Chao Jun Electrical私人有限公司当时的董事黎己勇，涉嫌在2021年
 
 *2026-12-22 21:56｜陆佳丽*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6739b089e170db45c1ce38c9fdaa297b75e8650eda269c92e2abdec8f0e5f5a7?w=800&ssl=1&quality=75"></div><p align="center"><em>高岛屋百货公司透露，迪士尼主题礼品包装和礼品卡等消费附赠商品在上星期六（12月19日）下午已被全数领完。为了满足最后一刻的购物需求，百货公司决定将18日至24日的营业时间延长至晚上10时30分。 （李冠卫摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6739b089e170db45c1ce38c9fdaa297b75e8650eda269c92e2abdec8f0e5f5a7%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>高岛屋百货公司透露，迪士尼主题礼品包装和礼品卡等消费附赠商品在上星期六（12月19日）下午已被全数领完。为了满足最后一刻的购物需求，百货公司决定将18日至24日的营业时间延长至晚上10时30分。 （李冠卫摄）</em></p>
 
 岁末聚餐与节庆需求带动本地 餐饮业 生意，受访 餐饮业者 反映，刚过去的周末生意比前个周末好，有业者估计客流量增加约20%；也有餐饮供应商透露，今年圣诞订单整体同比上升约15%，预计高需求会延续至 元旦 。
 
@@ -2264,9 +2248,9 @@ Chao Jun Electrical私人有限公司当时的董事黎己勇，涉嫌在2021年
 
 在本地只有一家店面的炭烤汉堡排专门店挽肉与米餐馆副店长容振辉（35岁）透露，他们的餐馆是不接受预订的，但他有观察到年底佳节带动餐馆生意，上周末客流较之前的周末有所增加，连21日的客流也比上个星期一多出约20%，他预计这段年底聚餐高峰期还会持续一段时间。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6130309e76ec94fda49aa1e66f0c112ba442a87f749dae03fab57fd2af74cadc?w=800&ssl=1&quality=75"></div><p align="center"><em>一身红袍汗流浃背 退休男街头送欢乐</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6130309e76ec94fda49aa1e66f0c112ba442a87f749dae03fab57fd2af74cadc&q=75"></div><p align="center"><em>一身红袍汗流浃背 退休男街头送欢乐</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/44d9588c0e454e922542a454bed8497617cab44467411e4d28d868db3c4994ad?w=800&ssl=1&quality=75"></div><p align="center"><em>义顺东为逾100名低收入家庭儿童送礼 传递佳节温情</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F44d9588c0e454e922542a454bed8497617cab44467411e4d28d868db3c4994ad&q=75"></div><p align="center"><em>义顺东为逾100名低收入家庭儿童送礼 传递佳节温情</em></p>
 
 提供餐饮外烩服务的How’s Catering的订单也显示节庆餐饮需求有所增加。公司董事经理罗志华在回复《联合早报》询问时说，与去年同期相比，今年圣诞餐饮整体销售额同比上升约15%，其中大型的自助餐需求尤其强劲，订单以企业客户为主。他预计，订单的数量在圣诞前几天还会进一步上升，节庆餐饮的强劲需求会延续到元旦假期。
 
@@ -2350,9 +2334,9 @@ SMRT汤东线列车工程维修副经理蒂雅娜（25岁）说，SMRT团队在�
 
 欧鸿辉说：“我当时不得不辞职，因为她们都有健康问题，三不五时就得去医院。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6130309e76ec94fda49aa1e66f0c112ba442a87f749dae03fab57fd2af74cadc?w=800&ssl=1&quality=75"></div><p align="center"><em>一身红袍汗流浃背 退休男街头送欢乐</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6130309e76ec94fda49aa1e66f0c112ba442a87f749dae03fab57fd2af74cadc&q=75"></div><p align="center"><em>一身红袍汗流浃背 退休男街头送欢乐</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/44d9588c0e454e922542a454bed8497617cab44467411e4d28d868db3c4994ad?w=800&ssl=1&quality=75"></div><p align="center"><em>义顺东为逾100名低收入家庭儿童送礼 传递佳节温情</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F44d9588c0e454e922542a454bed8497617cab44467411e4d28d868db3c4994ad&q=75"></div><p align="center"><em>义顺东为逾100名低收入家庭儿童送礼 传递佳节温情</em></p>
 
 他于2022年辞去工作，全职照顾家人，目前母子俩依靠政府和社区援助维持生计。
 
@@ -2474,7 +2458,7 @@ SMRT汤东线列车工程维修副经理蒂雅娜（25岁）说，SMRT团队在�
 
 另外，本地 年长者 就业率过去几年呈上升趋势。根据报告，50岁至59岁的居民就业率从2021年的81.1%增至2025年的81.9%；60岁至69岁的居民就业率从59.2%增至59.6%。我国法定退休和重新雇佣年龄，今年7月分别调高至64岁及69岁。从2029年1月1日起，分别上调至65岁和70岁。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/618e8a52ab0015aa87513781b68d1334f34c1854067ee7d5ad509e032be04038?w=800&ssl=1&quality=75"></div><p align="center"><em>人工智能缓冲电子与制造业下行冲击 我国五年经济年均增3.9%</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F618e8a52ab0015aa87513781b68d1334f34c1854067ee7d5ad509e032be04038&q=75"></div><p align="center"><em>人工智能缓冲电子与制造业下行冲击 我国五年经济年均增3.9%</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc5a5ef5c8b8aade8d9c421cd269d1b8cdf23d4afa0bbfdf714f4b5977628ccf8&q=75"></div><p align="center"><em>职总恒习调查：人力短缺加剧营运压力 企业须提升员工人工智能应用能力</em></p>
 
@@ -2538,27 +2522,61 @@ SMRT汤东线列车工程维修副经理蒂雅娜（25岁）说，SMRT团队在�
 
 
 ---
-### 中国与东南亚五国领导人周日在桂林举行会议
+### 习近平：加强离退休干部党建工作 强化管理监督
 
-*2026-12-23 16:00｜联合早报*
+*2026-12-23 14:08｜联合早报*
 
-中国与湄公河流域五个东南亚国家的领导人，将于星期天（12月27日）起在中国广西桂林举行澜湄合作领导人会议。
+中共总书记习近平就老干部工作作出指示，强调要进一步加强离退休干部党的建设工作，强化政治引领、管理监督，努力让广大老干部生活幸福、老有所为。
 
-中国外交部发言人郭嘉昆星期三（23日）在例行记者会上宣布，澜沧江-湄公河合作第五次领导人会议将于星期天至下星期二（29日）在桂林举行。
+据新华社报道，全国老干部工作先进集体和先进个人表彰大会星期三（12月23日）在北京召开，习近平作出重要指示。他强调，新征程上，要以新时代中国特色社会主义思想为指导，进一步加强离退休干部党的建设工作，强化政治引领、管理监督、激励关怀，扎实做好服务保障，努力让广大老干部生活幸福、老有所为。
 
-郭嘉昆说，中国总理李强和泰国首相阿努廷将共同主持会议，柬埔寨首相洪马内、老挝总理沙伦赛、缅甸总统敏昂莱，越南总理黎明兴将应邀与会。
+习近平称，老干部工作者要用心用情为老干部办实事、办好事，推动老干部工作创新发展。
 
-郭嘉昆称，在六国领导人战略引领下，澜湄合作启动10年来取得可感可及的普惠成果，为各国现代化建设注入发展动能，为流域民众带来切实福祉。
+中共政治局常委、中央书记处书记蔡奇出席大会并讲话。他说，中共十八大以来，习近平就做好老干部工作作出一系列重要论述，深刻阐明新时代老干部工作一系列重大问题，为做好新形势下老干部工作提供了重要遵循。要深刻领悟“两个确立”的决定性意义，坚决做到“两个维护”，充分认识做好老干部工作的特殊重要性，进一步增强政治自觉、思想自觉、行动自觉，在服务党和国家工作大局中展现新担当新作为。
 
-郭嘉昆也介绍，澜湄合作第五次领导人会议将以“共启金色新十年，共绘合作新图景”为主题，总结成果经验，共商合作大计，加快推进“澜湄合作2.0”建设。
+蔡奇说，要全面贯彻习近平党建思想，深入学习贯彻中共二十届五中全会精神，以离退休干部党的建设为引领，加强思想政治建设，强化党组织政治功能和组织功能，从严从实抓好退休干部管理监督，组织引导离退休干部发挥优势作用，用心用情、精细精准做好对他们的服务保障，切实把党中央关于老干部工作的各项方针政策落到实处。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F570bb3f3838cadbf287aff478b3a4410f2e95da0f74e0141060c9e86316d9c40&q=75"></div><p align="center"><em>王毅吁加强中国与湄公河国家执法安全合作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7ca18d90af9062a27d3e717cfe1671dd01a2d7fbd1b6cb3e6e108fbdf09ea309&q=75"></div><p align="center"><em>中共五中全会部署从严治党 从党建、治吏到反腐强化制度约束</em></p>
 
-他说，中国期待通过此次会议，同湄公河国家巩固互信、凝聚共识、形成合力，深化政治安全、经贸融通等领域合作，推动构建面向和平、繁荣和可持续发展的澜湄国家命运共同体。
+蔡奇也说，要加强对老干部工作的组织领导，努力打造政治坚定、业务精通、作风优良的过硬队伍，以更高标准、更实举措做好新时代老干部工作。
 
-据新华社报道，澜沧江-湄公河合作是中国同柬埔寨、老挝、缅甸、泰国、越南共商共建共享的新型区域合作机制，于2016年3月正式启动。
+据报道，中共政治局委员、中央组织部部长石泰峰主持大会。大会对99个全国老干部工作先进集体和297名先进个人进行了表彰。
 
-標籤：桂林、湄公河、东南亚
+標籤：习近平、蔡奇、中国共产党、退休
+
+
+---
+### 两家在华日企违规出口金属镓 中国商务部合计罚逾5亿人民币
+
+*2026-12-23 13:30｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F338f04971d1128bd959689975377c46a70c7d8214e304259e4e989a25a3d46db%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>两家在华日资企业因未经许可大量出口金属镓，被中国商务部合计罚款约5.19亿元人民币。图为2025年6月23日，法国巴黎物理与材料研究实验室展示的金属镓样本。 （路透社档案照片）</em></p>
+
+两家在华日资企业因未经许可大量出口金属镓，被中国商务部合计罚款约5.19亿元（人民币，下同，约1.01亿新元）。中国商务部强调，相关案件仅针对个别违法违规企业，不影响中日正常经贸往来。
+
+据央视新闻报道，中国商务部新闻发言人星期三（12月23日）答记者问时说，商务部分别于今年6月和7月，对涉嫌违反中国《出口管制法》相关规定的信越（长汀）科技有限公司和赣州三德稀土产业有限公司立案调查。
+
+经查，两家企业规避中国出口管制措施，未经许可擅自大量出口受管制的金属镓。
+
+发言人说，商务部依据相关法律法规，综合案件事实、性质、情节、危害程度等，决定责令两家企业停止违法行为，没收其违法所得，并分别处以罚款约4.45亿元和7355.18万元。
+
+商务部没有透露两家企业违规出口金属镓的具体数量、金额及目的地。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3ac95425527e84d76a8530a80b170118c4c14ecb6168c06a1901418727778506&q=75"></div><p align="center"><em>何立峰：中日加强经贸合作符合双方利益 但需良好政治基础</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa572d75cde0c95dd7ae21a98fe5b9abf68626394bfcce499cc333bd8f685e561&q=75"></div><p align="center"><em>高市G20与习近平握手 但发言时对中方严控稀土出口暗表不满</em></p>
+
+发言人说，商务部在办案过程中严格公正执法，按照法定程序向两家企业送达行政处罚告知书，充分听取两家企业的陈述和申辩，并应其要求依法举行听证会，充分保障当事人的法定权利。
+
+发言人强调：“相关案件仅针对个别违法违规企业，不影响中日正常经贸往来，诚信守法的外资企业完全无需担心。”无论是中国国内企业还是外国企业，在华开展经营都应严格遵守中国法律法规。
+
+镓是生产砷化镓、氮化镓等半导体材料的重要原料，相关产品广泛应用于集成电路、光纤通信、太阳能电池等领域，也可用于制造军用雷达和电子战系统。
+
+中国商务部和海关总署2023年7月以维护国家安全和利益为由，宣布自同年8月1日起对镓、锗相关物项实施出口管制，未经许可不得出口。
+
+中国商务部今年1月6日宣布加强对日军民两用物项出口管制，禁止向日本军事用户、军事用途，以及一切有助于提升日本军事实力的其他最终用户和用途出口两用物项。
+
+標籤：中国、日本、中日关系、中国商务部
 
 
 ---
@@ -2566,7 +2584,7 @@ SMRT汤东线列车工程维修副经理蒂雅娜（25岁）说，SMRT团队在�
 
 *2026-12-23 13:26｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/aab2dac6410973857aff1fefa022fb289bd36960c590ffa4be189ae135095b6c?w=800&ssl=1&quality=75"></div><p align="center"><em>中国浙江省嵊泗县与阿里巴巴携手，将黄龙岛打造成中国首个“词元自由岛”，长期旅居当地的创业者每人每年可免费申领约10亿个词元。图为黄龙岛海边竖立的“Token Free Island”标志。 （阿里巴巴微信公众号）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faab2dac6410973857aff1fefa022fb289bd36960c590ffa4be189ae135095b6c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国浙江省嵊泗县与阿里巴巴携手，将黄龙岛打造成中国首个“词元自由岛”，长期旅居当地的创业者每人每年可免费申领约10亿个词元。图为黄龙岛海边竖立的“Token Free Island”标志。 （阿里巴巴微信公众号）</em></p>
 
 中国浙江省舟山市嵊泗县与科技巨头阿里巴巴携手，将当地一座传统渔岛打造成中国首个“词元自由岛”，为数字游民和游客提供免费人工智能（AI）服务。长期旅居岛上的创业者每人每年可免费申领约10亿个词元。
 
@@ -2578,9 +2596,9 @@ SMRT汤东线列车工程维修副经理蒂雅娜（25岁）说，SMRT团队在�
 
 游客按规定预约登岛，即可免费申领阿里巴巴旗下AI智能体千问办公的一年期会员资格，离岛后仍可继续使用。长期旅居岛上的创业者还可申请专项支持，每人每年可免费申领约10亿个千问办公词元。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b411f30e40f5a6dd6d475ad13bd1de6420aacbc0ad7dcb9d70da7ec707310eb8?w=800&ssl=1&quality=75"></div><p align="center"><em>中国多地密集推出“算力券” 算力政策从建设转向消费端</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb411f30e40f5a6dd6d475ad13bd1de6420aacbc0ad7dcb9d70da7ec707310eb8&q=75"></div><p align="center"><em>中国多地密集推出“算力券” 算力政策从建设转向消费端</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b34783578d3eb905e3c3529af98afbc162cf25de1ff59bcdcf00e6f451aa0413?w=800&ssl=1&quality=75"></div><p align="center"><em>中国消费者AI算力服务需求快增 官方将健全AI词元标准规范</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb34783578d3eb905e3c3529af98afbc162cf25de1ff59bcdcf00e6f451aa0413&q=75"></div><p align="center"><em>中国消费者AI算力服务需求快增 官方将健全AI词元标准规范</em></p>
 
 据当地有关负责人介绍，越来越多设计师、建筑师、程序员、投资者和自由撰稿人等数字游民前往黄龙岛旅居。除了住宿、网络和办公空间，AI工具也逐渐成为他们日常工作的必需品。
 
@@ -2604,7 +2622,7 @@ SMRT汤东线列车工程维修副经理蒂雅娜（25岁）说，SMRT团队在�
 
 *2026-12-23 13:01｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/79fc30ac361919e006bf9ac371375c9788f0dd7958e3dbb34723ab1cc8319a5c?w=800&ssl=1&quality=75"></div><p align="center"><em>国民党立委柯志恩（左）星期二（12月22日）接受政论节目《中午来开汇》主持人黄光芹（右）专访时，预料台中市长卢秀燕将比外界预期更早表态参选2028年总统大选。 （汇流新闻网YouTube视频截图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F79fc30ac361919e006bf9ac371375c9788f0dd7958e3dbb34723ab1cc8319a5c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>国民党立委柯志恩（左）星期二（12月22日）接受政论节目《中午来开汇》主持人黄光芹（右）专访时，预料台中市长卢秀燕将比外界预期更早表态参选2028年总统大选。 （汇流新闻网YouTube视频截图）</em></p>
 
 台湾九合一地方选举落幕后，国民党内要求尽早敲定总统候选人的呼声渐高。国民党立委柯志恩预料，台中市长卢秀燕表态参选总统的时间将比预期更早，若卸任后迟迟不表态，势必面临党内立委催促的压力。
 
@@ -2642,13 +2660,13 @@ SMRT汤东线列车工程维修副经理蒂雅娜（25岁）说，SMRT团队在�
 
 *2026-12-23 12:57｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/39cf557130942537d19c884d6db8ceedb8935807e4122ca5029f558140d35ade?w=800&ssl=1&quality=75"></div><p align="center"><em>中国央视电影频道节目表显示，该频道将在星期六（12月26日）晚播出《沙丘》电影。 （央视节目官网截图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F39cf557130942537d19c884d6db8ceedb8935807e4122ca5029f558140d35ade%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国央视电影频道节目表显示，该频道将在星期六（12月26日）晚播出《沙丘》电影。 （央视节目官网截图）</em></p>
 
 好莱坞科幻史诗电影《沙丘3》因服装设计涉及西藏精神领袖达赖喇嘛，在中国陷入舆论风波。不过，中国央视电影频道节目表显示，该频道将在本周末播出《沙丘》系列电影。
 
 根据央视电影频道的节目表，该频道将于星期六（12月26日）晚分上下两部分播出《沙丘》，并在星期天（27日）下午重播。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d5ba6bc638cff1d8e28bb22e04b071e10a630c4f5ac923b98e5500d14b9e65af?w=800&ssl=1&quality=75"></div><p align="center"><em>中国央视电影频道节目表显示，该频道也将在星期天（12月27日）下午播出《沙丘》电影。（央视节目官网截图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd5ba6bc638cff1d8e28bb22e04b071e10a630c4f5ac923b98e5500d14b9e65af&q=75"></div><p align="center"><em>中国央视电影频道节目表显示，该频道也将在星期天（12月27日）下午播出《沙丘》电影。（央视节目官网截图）</em></p>
 
 《沙丘3》原定12月31日在中国上映，但因该片服装设计师此前在访谈中提到，片中男主角服饰的设计灵感来源与达赖喇嘛有关，在中国引发舆论风波。
 
@@ -2656,7 +2674,7 @@ SMRT汤东线列车工程维修副经理蒂雅娜（25岁）说，SMRT团队在�
 
 据《明报》星期三（23日）报道，多名电影博主发布消息称，《沙丘3》原定本周末在北京、上海、深圳等城市IMAX影厅举行的点映活动已被取消。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/10edcc0d0e51a0bd35b5cd23eae62c082d056594e928aa5ec354d896277ebc3d?w=800&ssl=1&quality=75"></div><p align="center"><em>英媒：《沙丘3》发行商致歉信 真实性有待确认</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F10edcc0d0e51a0bd35b5cd23eae62c082d056594e928aa5ec354d896277ebc3d&q=75"></div><p align="center"><em>英媒：《沙丘3》发行商致歉信 真实性有待确认</em></p>
 
 目前尚不清楚《沙丘3》能否如期在中国全面上映。据路透社报道，截至星期二，中国多家影院12月31日起的多场《沙丘3》放映场次仍可在当地票务平台购票，中国有关部门也未宣布对这部电影采取进一步措施。
 
@@ -2682,9 +2700,9 @@ SMRT汤东线列车工程维修副经理蒂雅娜（25岁）说，SMRT团队在�
 
 另据英国外交部一名发言人称，英国政府仍在呼吁立即释放持英国国籍的黎智英。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9bd9a2684e68270b400d7554d0bfbb5a1cdb336b0aec6ca2ec0a6bf36d9a7bd7?w=800&ssl=1&quality=75"></div><p align="center"><em>【视频】港媒：黎智英入院 医院附近有警车</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9bd9a2684e68270b400d7554d0bfbb5a1cdb336b0aec6ca2ec0a6bf36d9a7bd7&q=75"></div><p align="center"><em>【视频】港媒：黎智英入院 医院附近有警车</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/324dd5453884be6f0583c9f07cf88d6898758b8716ad279efe3ea52526ffb274?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普称与习近平在峰会期间讨论了黎智英案</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F324dd5453884be6f0583c9f07cf88d6898758b8716ad279efe3ea52526ffb274&q=75"></div><p align="center"><em>特朗普称与习近平在峰会期间讨论了黎智英案</em></p>
 
 这名发言人也说，英国一直与中国中央政府及香港特区政府保持“坦诚且具建设性的接触”，包括在最高层级进行沟通。
 
@@ -2702,7 +2720,7 @@ SMRT汤东线列车工程维修副经理蒂雅娜（25岁）说，SMRT团队在�
 
 *2026-12-23 12:36｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/183c2cb77f2570cd3b08b2e02ceedff79b19c64c8f7cbe2f9b36ab235f67c3aa?w=800&ssl=1&quality=75"></div><p align="center"><em>中共已故领导人毛泽东诞辰133周年纪念日临近，民众12月25日至27日进入湖南韶山毛泽东广场须提前实名预约。图为广场中央的毛泽东铜像。 （取自韶山政府网站）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F183c2cb77f2570cd3b08b2e02ceedff79b19c64c8f7cbe2f9b36ab235f67c3aa%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中共已故领导人毛泽东诞辰133周年纪念日临近，民众12月25日至27日进入湖南韶山毛泽东广场须提前实名预约。图为广场中央的毛泽东铜像。 （取自韶山政府网站）</em></p>
 
 中共已故领导人毛泽东诞辰133周年纪念日临近，中国多地陆续公布纪念活动安排。毛泽东故乡湖南韶山的毛泽东广场据报已提前设置大量护栏，民众在纪念日前后三天进入广场须实名预约。
 
@@ -2714,7 +2732,7 @@ SMRT汤东线列车工程维修副经理蒂雅娜（25岁）说，SMRT团队在�
 
 据《明报》报道，过去几年，每逢毛泽东诞辰纪念日前夕，来自中国各地的上万名民众都会在12月25日深夜涌向韶山毛泽东广场。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/32fe6817da14efd4f0db3a3c0b5ffac0504fa1d4e9351cec29bd66ad8f51079e?w=800&ssl=1&quality=75"></div><p align="center"><em>毛泽东家乡韶山颁革命纪念地新规 禁未经批准举行集会游行示威</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F32fe6817da14efd4f0db3a3c0b5ffac0504fa1d4e9351cec29bd66ad8f51079e&q=75"></div><p align="center"><em>毛泽东家乡韶山颁革命纪念地新规 禁未经批准举行集会游行示威</em></p>
 
 本月4日起施行的《湘潭市韶山革命纪念地保护利用若干规定》，明令禁止在纪念地和纪念设施范围内未经批准张挂、张贴横幅和标语，以及举行未经批准的集会、游行和示威活动。
 
@@ -2734,7 +2752,7 @@ SMRT汤东线列车工程维修副经理蒂雅娜（25岁）说，SMRT团队在�
 
 *2026-12-23 12:11｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6f36cacfd876bf9479b60800e3a10f248dcdd31b4b197c6d3d3db77b75c88112?w=800&ssl=1&quality=75"></div><p align="center"><em>上海出台“沪十条”扶持人工智能驱动的初创微型企业（OPC），包括发放词元（token）补贴。图为7月19日，在上海举办的世界人工智能大会暨人工智能全球治理高级别会议上，参观者在中科曙光展台拍摄AI超集群曙光8000（登峰）。 （新华社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6f36cacfd876bf9479b60800e3a10f248dcdd31b4b197c6d3d3db77b75c88112%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>上海出台“沪十条”扶持人工智能驱动的初创微型企业（OPC），包括发放词元（token）补贴。图为7月19日，在上海举办的世界人工智能大会暨人工智能全球治理高级别会议上，参观者在中科曙光展台拍摄AI超集群曙光8000（登峰）。 （新华社）</em></p>
 
 上海出台“沪十条”扶持人工智能驱动的初创微型企业（OPC），包括每月提供最高5000元（人民币，970新元）的词元（token）补贴。
 
@@ -2746,7 +2764,7 @@ SMRT汤东线列车工程维修副经理蒂雅娜（25岁）说，SMRT团队在�
 
 在要素支持方面，市区两级将依托OPC社区发放词元补贴，每月提供最高5000元基础额度，每家OPC累计最高5万元。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b411f30e40f5a6dd6d475ad13bd1de6420aacbc0ad7dcb9d70da7ec707310eb8?w=800&ssl=1&quality=75"></div><p align="center"><em>中国多地密集推出“算力券” 算力政策从建设转向消费端</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb411f30e40f5a6dd6d475ad13bd1de6420aacbc0ad7dcb9d70da7ec707310eb8&q=75"></div><p align="center"><em>中国多地密集推出“算力券” 算力政策从建设转向消费端</em></p>
 
 在培育路径方面，上海将聚焦工具研发型、服务即软件型、内容生成型等重点路径培育OPC。
 
@@ -2766,7 +2784,7 @@ SMRT汤东线列车工程维修副经理蒂雅娜（25岁）说，SMRT团队在�
 
 *2026-12-23 12:08｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/243a65e60c29dbd7a7faf34593bec296826bb317f53fc94c0f2b2bc2557bbc8f?w=800&ssl=1&quality=75"></div><p align="center"><em>“悲鸿生命——徐悲鸿收藏与艺术展”开幕式12月14日在中国美术馆举行，展出《八十七神仙卷》《奔马》等中国著名画家徐悲鸿收藏及其创作的艺术精品200余件。 （中新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F243a65e60c29dbd7a7faf34593bec296826bb317f53fc94c0f2b2bc2557bbc8f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>“悲鸿生命——徐悲鸿收藏与艺术展”开幕式12月14日在中国美术馆举行，展出《八十七神仙卷》《奔马》等中国著名画家徐悲鸿收藏及其创作的艺术精品200余件。 （中新社）</em></p>
 
 被视为中国古代白描绘画典范的《八十七神仙卷》，时隔八年再次与公众见面。这幅珍贵画作目前在北京的中国美术馆展出，展期仅15天，吸引大批观众慕名前来，有观众排队两三个小时才得以一睹真迹。
 
@@ -2778,7 +2796,7 @@ SMRT汤东线列车工程维修副经理蒂雅娜（25岁）说，SMRT团队在�
 
 中国著名画家徐悲鸿1937年在香港购得这幅画作，随后将其定名为《八十七神仙卷》，并刻“悲鸿生命”印钤于卷上。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5a0f595fcfee9fa69caf6512134e5a3b3b739bca2114650b4c3d4629599da2e0?w=800&ssl=1&quality=75"></div><p align="center"><em>【图集】中国国博展出近400件套回归文物 包括“曾伯克父”青铜组器</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5a0f595fcfee9fa69caf6512134e5a3b3b739bca2114650b4c3d4629599da2e0&q=75"></div><p align="center"><em>【图集】中国国博展出近400件套回归文物 包括“曾伯克父”青铜组器</em></p>
 
 徐悲鸿纪念馆典藏部主任、徐悲鸿之孙徐骥说，由于画作绘制在脆弱的丝绢材质上，极少公开展出。画作上一次开箱展出是在2018年中央美术学院百年校庆特展上，当时也仅对外展示三天。
 
@@ -2790,7 +2808,7 @@ SMRT汤东线列车工程维修副经理蒂雅娜（25岁）说，SMRT团队在�
 
 *2026-12-23 12:08｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4c44c372bdbf72d84c49adbc15bb386292f73a56240f99f8fbc3d6972302993e?w=800&ssl=1&quality=75"></div><p align="center"><em>中共中央政治局委员、国务院副总理何立峰12月21日在北京人民大会堂接见日本关西经济界访华团。 （新华社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4c44c372bdbf72d84c49adbc15bb386292f73a56240f99f8fbc3d6972302993e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中共中央政治局委员、国务院副总理何立峰12月21日在北京人民大会堂接见日本关西经济界访华团。 （新华社）</em></p>
 
 日本关西经济界时隔两年组团访华，寻求深化对华经贸合作之际，中国官媒《环球时报》发文称，中日关系不存在“政经分离”，并呼吁日本经济界向首相高市早苗施压，促使高市撤回涉台言论并公开道歉。
 
@@ -2828,7 +2846,7 @@ SMRT汤东线列车工程维修副经理蒂雅娜（25岁）说，SMRT团队在�
 
 *2026-12-23 11:25｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6363981ede8b1b1cf9aa0bf76fdf48c8ff73be5b1444ac0d55467eb499cd7cd5?w=800&ssl=1&quality=75"></div><p align="center"><em>中国国家发展改革委主任郑栅洁星期一（12月21日）与五家民营企业负责人座谈时说，当前中国经济处于转型发展的关键时期，稳增长、调结构、防风险、惠民生仍需要克服不少困难，但“只要信心不滑坡，办法总比困难多”。 （互联网）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6363981ede8b1b1cf9aa0bf76fdf48c8ff73be5b1444ac0d55467eb499cd7cd5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国国家发展改革委主任郑栅洁星期一（12月21日）与五家民营企业负责人座谈时说，当前中国经济处于转型发展的关键时期，稳增长、调结构、防风险、惠民生仍需要克服不少困难，但“只要信心不滑坡，办法总比困难多”。 （互联网）</em></p>
 
 中国国家发展改革委主任郑栅洁星期一（12月21日）与五家民营企业负责人座谈时说，当前中国经济处于转型发展的关键时期，稳增长、调结构、防风险、惠民生仍需要克服不少困难，但“只要信心不滑坡，办法总比困难多”。
 
@@ -2840,7 +2858,7 @@ SMRT汤东线列车工程维修副经理蒂雅娜（25岁）说，SMRT团队在�
 
 郑栅洁指出，国家发改委将把实施扩大内需战略和就业优先战略摆在突出位置，实施积极有为的宏观政策，加力稳就业、稳企业、稳市场、稳预期；同时，扎实开展民营经济发展环境优化行动，继续支持民营企业参与国家重大项目，不断提高与民营企业常态化沟通交流实效，因势利导纾解民营企业困难问题。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e06ed0d362d84dc5f85951b1598220a59ac33f46fc57542d85aa62adcfc297c3?w=800&ssl=1&quality=75"></div><p align="center"><em>中国支持民企发起人工智能和集成电路等国家重大项目</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe06ed0d362d84dc5f85951b1598220a59ac33f46fc57542d85aa62adcfc297c3&q=75"></div><p align="center"><em>中国支持民企发起人工智能和集成电路等国家重大项目</em></p>
 
 中国国家发改委等八部门星期二（22日）出台方案，支持民营企业主动发起人工智能、集成电路、商业航天等领域的重大项目，符合条件的可列为国家重大项目，享有同等政策支持。官方也严禁违法违规设置障碍，限制民企参与国家重大项目建设。
 
@@ -2864,9 +2882,9 @@ SMRT汤东线列车工程维修副经理蒂雅娜（25岁）说，SMRT团队在�
 
 中国去年对部分稀土及相关产品实施出口管制，导致全球制造商的原材料供应受到冲击。尽管此后出口量已有所回升，涵盖范围更广的出口管制措施也尚未实施，但最初出台的出口许可要求仍然有效。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/83845eabd918e0e3072ff7769f1782ab781f8e20d328bd83257d26fe3642fcba?w=800&ssl=1&quality=75"></div><p align="center"><em>中国向美国输出2023年来首批镓金属</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F83845eabd918e0e3072ff7769f1782ab781f8e20d328bd83257d26fe3642fcba&q=75"></div><p align="center"><em>中国向美国输出2023年来首批镓金属</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f2dce04384f0de412d9a823a00c5628fa810e1ad3d74955b36ad96bb74b851b9?w=800&ssl=1&quality=75"></div><p align="center"><em>中国商务部：中美将落实贸易休战协议进一步延期</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff2dce04384f0de412d9a823a00c5628fa810e1ad3d74955b36ad96bb74b851b9&q=75"></div><p align="center"><em>中国商务部：中美将落实贸易休战协议进一步延期</em></p>
 
 中国11月稀土磁体出口总量增长6.8%，至6081吨。不过，在中日外交关系持续紧张之际，中国对日本的稀土磁体出口量大幅下滑35%。
 
@@ -2882,7 +2900,7 @@ SMRT汤东线列车工程维修副经理蒂雅娜（25岁）说，SMRT团队在�
 
 *2026-12-23 10:29｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/61bb1ec384686c79187dd9c07cc27026096b1cd2964bd2d781b3a7c19b6e7a5d?w=800&ssl=1&quality=75"></div><p align="center"><em>中国电商巨头京东集团宣布，将向中国清洁家电龙头企业追觅科技注资，帮助企业缓解当前困境。图为追觅科技的全球代言人、葡萄牙足球巨星罗纳尔多（C.Ronaldo）。 （追觅科技微博）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F61bb1ec384686c79187dd9c07cc27026096b1cd2964bd2d781b3a7c19b6e7a5d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国电商巨头京东集团宣布，将向中国清洁家电龙头企业追觅科技注资，帮助企业缓解当前困境。图为追觅科技的全球代言人、葡萄牙足球巨星罗纳尔多（C.Ronaldo）。 （追觅科技微博）</em></p>
 
 中国电商巨头京东集团宣布，向中国清洁家电龙头企业追觅科技注资，帮助企业缓解当前困境。京东称，追觅当前的困境已不是一家企业之困，而是牵涉上万名员工的就业及其家庭的生计。
 
@@ -2894,9 +2912,9 @@ SMRT汤东线列车工程维修副经理蒂雅娜（25岁）说，SMRT团队在�
 
 京东强调，如果能帮助追觅走出困境，也能帮助它背后的数万名员工、数千家供应商和不少地方政府尽可能渡过难关。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/554846a82b13f8dce38a03057de588f955242dbaeae69d8ffac32bc3f9bbd272?w=800&ssl=1&quality=75"></div><p align="center"><em>追觅据报造车遇挫 大片工位闲置 高管在外求职</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F554846a82b13f8dce38a03057de588f955242dbaeae69d8ffac32bc3f9bbd272&q=75"></div><p align="center"><em>追觅据报造车遇挫 大片工位闲置 高管在外求职</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0e7f91e503c05e55df35ce9340cf00fe1ba71c2a110f28bdeedacffa6a1eae7a?w=800&ssl=1&quality=75"></div><p align="center"><em>微博回应俞浩被禁言：发布拉踩企业违规内容</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0e7f91e503c05e55df35ce9340cf00fe1ba71c2a110f28bdeedacffa6a1eae7a&q=75"></div><p align="center"><em>微博回应俞浩被禁言：发布拉踩企业违规内容</em></p>
 
 京东说，在作出上述决定前，集团已开展充分调研，并称追觅这些年出现过失误，也付出了沉重代价，但在高速数码马达、智能算法及仿生机械结构等方面积累了一批自主技术专利，也建立了不错的产品口碑。
 
@@ -2920,7 +2938,7 @@ SMRT汤东线列车工程维修副经理蒂雅娜（25岁）说，SMRT团队在�
 
 *2026-12-23 10:24｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bc1fa24f0fb809f0e4c7998f83a266c8bf3822b302f0a62873f3adeb2fb3425e?w=800&ssl=1&quality=75"></div><p align="center"><em>央视《焦点访谈》星期二（12月22日）播出湖南浏阳烟花厂爆炸事故调查报道，公开事发工房的监控画面。画面显示，一名员工将待返工的烟花半成品扔到对面工作台，撞击摩擦台面上残留的烟火药粉后引发爆炸，现场工人四散逃离。 （央视《焦点访谈》视频截图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbc1fa24f0fb809f0e4c7998f83a266c8bf3822b302f0a62873f3adeb2fb3425e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>央视《焦点访谈》星期二（12月22日）播出湖南浏阳烟花厂爆炸事故调查报道，公开事发工房的监控画面。画面显示，一名员工将待返工的烟花半成品扔到对面工作台，撞击摩擦台面上残留的烟火药粉后引发爆炸，现场工人四散逃离。 （央视《焦点访谈》视频截图）</em></p>
 
 中国湖南省浏阳市一烟花厂今年5月发生的爆炸事故造成38人死亡、62人受伤。官媒调查发现，涉事企业一间工房存放药量严重超标，且企业长期违规生产，当地监管部门也多次对重大安全隐患违规放行。
 
@@ -2932,7 +2950,7 @@ SMRT汤东线列车工程维修副经理蒂雅娜（25岁）说，SMRT团队在�
 
 最先发生爆炸的19号工房核定药量仅20公斤，实际存放约330公斤，达到核定上限的16.5倍。全厂当天共有36栋工库房超量储存，其中14栋超量5倍以上。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cd944e68fcbfd5f2f544139008bf0100d41cae15e5bdde1fa0e42fa918e949e8?w=800&ssl=1&quality=75"></div><p align="center"><em>湖南浏阳烟花厂爆炸事故 三名中管干部被问责</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcd944e68fcbfd5f2f544139008bf0100d41cae15e5bdde1fa0e42fa918e949e8&q=75"></div><p align="center"><em>湖南浏阳烟花厂爆炸事故 三名中管干部被问责</em></p>
 
 此外，19号工房原本只允许两人作业，事发时却有21人在场。企业还违规将高危工序安排在低危险等级工房，并存在安全距离不足、防护屏障不达标等问题。
 
@@ -2946,33 +2964,11 @@ SMRT汤东线列车工程维修副经理蒂雅娜（25岁）说，SMRT团队在�
 
 
 ---
-### 深圳一公立中学被指管控教师着装发型 区教育局：落实整改
-
-*2026-12-23 09:32｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
-
-中国广东省深圳市一公立中学被指要求教师统一着装、强制指定发型，并经常占用教师下班时间开会。当地教育局称，已要求学校落实整改。
-
-综合《南方日报》、“on.cc东网”等媒体报道，有网民在深圳论坛发贴称，深圳市光明区教育局主管的长育学校要求全体教师参加晨会时，统一指定服装、指定鞋子款式，同时对教师发型作出强制性要求，不按照要求执行会进行通报。
-
-这名网民批评该硬性强制规定加重教师负担，同时侵害教师个人合理权益，并称规定实施后，不少教师存在异议。此外，学校长期占用教师下班时间，常态化强制下班后开会，严重剥夺教师休息权。
-
-对此，光明区教育局在论坛公开回应称，学校在教育教学、大型集会等特定场合引导全体教师统一着装，主要为树立教师职业形象、规范教育教学场景管理，该要求不纳入教师日常考核，不与评优评先挂钩。
-
-教育局也称，学校的教师大会一般安排在星期四课后延时服务时段召开，主要传达上级工作要求，部署党建、师德师风、校园安全等重点工作，会议时长一般在一小时以内。
-
-光明区教育局在回应中表示，已要求学校落实整改，优化内部管理，调整沟通方式方法，充分倾听教职工意见建议，兼顾教学工作与教师权益保障，加强校风建设宣讲。
-
-標籤：深圳、学校
-
-
----
 ### 美军在古巴附近举行军演 美古紧张局势升温
 
 *2026-12-23 09:44｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/60fa52ba4cbfe5bb7719796d88caa11b2abd6ceb24e5adfd9bf5d3760704aa8c?w=800&ssl=1&quality=75"></div><p align="center"><em>12月22日，美国民主党众议员杰克逊（中）、格林（右二）及多名宗教领袖在华盛顿国会大厦外举行记者会及祈祷集会，呼吁特朗普政府通过外交途径而非军事行动解决与古巴的争端。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F60fa52ba4cbfe5bb7719796d88caa11b2abd6ceb24e5adfd9bf5d3760704aa8c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月22日，美国民主党众议员杰克逊（中）、格林（右二）及多名宗教领袖在华盛顿国会大厦外举行记者会及祈祷集会，呼吁特朗普政府通过外交途径而非军事行动解决与古巴的争端。 （法新社）</em></p>
 
 美国持续加大对古巴政府的施压力度，美军证实正在古巴附近海域举行军事演习，加剧外界对美国可能采取军事行动推翻古巴政府的猜测。
 
@@ -2984,9 +2980,9 @@ SMRT汤东线列车工程维修副经理蒂雅娜（25岁）说，SMRT团队在�
 
 美国总统特朗普上星期五（18日）预测，古巴未来两年内将发生“一些非常重大且积极的变化”。他被问及推翻古巴领导层的可能性时说：“事情可能会进展得更快。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a61e73b4d1f98c2146fb2fc7c7234437bde30c4aaaad89904ff4ade042039356?w=800&ssl=1&quality=75"></div><p align="center"><em>美驻联合国大使暗示美国或循委内瑞拉模式干预古巴</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa61e73b4d1f98c2146fb2fc7c7234437bde30c4aaaad89904ff4ade042039356&q=75"></div><p align="center"><em>美驻联合国大使暗示美国或循委内瑞拉模式干预古巴</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4cb48357ae7646d0aae3464758fa470c41dd83e35fdd805b04cc54fcc3be368e?w=800&ssl=1&quality=75"></div><p align="center"><em>古巴领导人回应特朗普威胁 若遭袭击将奉上“人间地狱”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4cb48357ae7646d0aae3464758fa470c41dd83e35fdd805b04cc54fcc3be368e&q=75"></div><p align="center"><em>古巴领导人回应特朗普威胁 若遭袭击将奉上“人间地狱”</em></p>
 
 古巴总统迪亚斯-卡内尔隔天表明，古巴不希望与美国发生军事对抗，但已做好准备，让任何入侵者置身“人间地狱”。
 
@@ -3004,7 +3000,7 @@ SMRT汤东线列车工程维修副经理蒂雅娜（25岁）说，SMRT团队在�
 
 *2026-12-23 09:14｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/eb4180ca40bb208e9146cea0add7d308f59defb1c784402aa5b92dfc69098a4e?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Feb4180ca40bb208e9146cea0add7d308f59defb1c784402aa5b92dfc69098a4e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 京成电铁押上线一列列车星期三（12月23日）当地时间早上8时40分左右在东京墨田区的京成曳舟站附近脱轨。 （路透社）
 
@@ -3020,11 +3016,11 @@ SMRT汤东线列车工程维修副经理蒂雅娜（25岁）说，SMRT团队在�
 
 清理铁轨杂草时遭火车撞击 日本四名工人遇难
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3a7c54a0d943de408ee5c726ad1d162183437952f7acdd2e6341577177805ccb?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3a7c54a0d943de408ee5c726ad1d162183437952f7acdd2e6341577177805ccb&q=75"></div>
 
 日本列车相撞脱轨两人伤 东京和大阪部分列车中断
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/557a3fdcfe2b6460e407ecee0421180af37452f7203ad42a96071795e86db6f7?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F557a3fdcfe2b6460e407ecee0421180af37452f7203ad42a96071795e86db6f7&q=75"></div>
 
 受事故影响，京成电铁部分列车服务暂停或延误，包括连接京成上野站与成田国际机场的线路。
 
@@ -3040,7 +3036,7 @@ SMRT汤东线列车工程维修副经理蒂雅娜（25岁）说，SMRT团队在�
 
 *2026-12-23 09:06｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e70a7f1e1237a2d5e109489f6f7d4737a3a88f84c2233ac3ea6c478c79a3689c?w=800&ssl=1&quality=75"></div><p align="center"><em>美国国会以压倒性票数通过法案，全面收紧人工智能晶片出口管制、加强晶片追踪要求，并限制对华晶片制造设备销售。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe70a7f1e1237a2d5e109489f6f7d4737a3a88f84c2233ac3ea6c478c79a3689c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国国会以压倒性票数通过法案，全面收紧人工智能晶片出口管制、加强晶片追踪要求，并限制对华晶片制造设备销售。 （路透社）</em></p>
 
 分析师指出，美国进一步收紧晶片出口管制，恐使中美科技战的冲击范围从人工智能（AI）晶片设计商，扩大至晶片制造设备供应商，以及仍依赖中国市场需求的美国盟友。
 
@@ -3052,9 +3048,9 @@ SMRT汤东线列车工程维修副经理蒂雅娜（25岁）说，SMRT团队在�
 
 相比之下，英伟达及超微半导体（AMD）短期内所受的冲击料相对有限，因为美国此前实施的出口管制，已基本将两家公司拒于中国数据中心市场门外。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a23e29c2168122590e9e3b5bc6ca0aad3f4fc4831596f34b9c8f9c7b922024f0?w=800&ssl=1&quality=75"></div><p align="center"><em>美国晶片出口管制法案引发市场忧虑 特朗普签署与否仍未明朗</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa23e29c2168122590e9e3b5bc6ca0aad3f4fc4831596f34b9c8f9c7b922024f0&q=75"></div><p align="center"><em>美国晶片出口管制法案引发市场忧虑 特朗普签署与否仍未明朗</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b2d0f4a639885a1f5dceba76b937c6db1770762e96d6a17b8cb5929119f581ea?w=800&ssl=1&quality=75"></div><p align="center"><em>彭博：美收紧英伟达晶片管制 中企加速转用国产晶片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb2d0f4a639885a1f5dceba76b937c6db1770762e96d6a17b8cb5929119f581ea&q=75"></div><p align="center"><em>彭博：美收紧英伟达晶片管制 中企加速转用国产晶片</em></p>
 
 新法案也可能拖慢中国长鑫存储（CXMT）及长江存储（YMTC）的扩张步伐。不过，这可能减轻美国存储晶片制造商美光科技，以及韩国竞争对手三星电子和SK海力士所面临的竞争压力。美光此前一直游说美国政府收紧出口管制。
 
@@ -3096,9 +3092,9 @@ SMRT汤东线列车工程维修副经理蒂雅娜（25岁）说，SMRT团队在�
 
 持续强降雨导致拉巴斯省北部多地河流水位上涨，道路及桥梁受损，部分社区与外界交通中断。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1cb6ebc5f8b2bbe34c37e6397dc73d910d910e31302af82fce1697ae6f899334?w=800&ssl=1&quality=75"></div><p align="center"><em>印度煤矿爆炸已致42死 军方潜水员加入搜救</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1cb6ebc5f8b2bbe34c37e6397dc73d910d910e31302af82fce1697ae6f899334&q=75"></div><p align="center"><em>印度煤矿爆炸已致42死 军方潜水员加入搜救</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/56b07a0ef1773167f77ec633399d280bec48a22c06a8be3d27fe35068912e34c?w=800&ssl=1&quality=75"></div><p align="center"><em>巴基斯坦矿场袭击事件 武装分子引爆两公吨汽车炸弹</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F56b07a0ef1773167f77ec633399d280bec48a22c06a8be3d27fe35068912e34c&q=75"></div><p align="center"><em>巴基斯坦矿场袭击事件 武装分子引爆两公吨汽车炸弹</em></p>
 
 厄尔尼诺是一种周期性自然气候现象，导致热带太平洋海水异常升温。近期，厄尔尼诺现象在拉丁美洲多地引发极端天气，一些地区旱情加剧，另一些地区则发生致命洪灾。
 
@@ -3112,7 +3108,7 @@ SMRT汤东线列车工程维修副经理蒂雅娜（25岁）说，SMRT团队在�
 
 *2026-12-23 08:32｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c36bd46de6e24f0a41280fe3e255cefeae8b35adca60410818d1940626f5fc21?w=800&ssl=1&quality=75"></div><p align="center"><em>美国人工智能晶片巨头英伟达首席执行官黄仁勋透露，他与董事会已组建一个临时运营领导团队，以便在他突然无法履职时接管公司运营。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc36bd46de6e24f0a41280fe3e255cefeae8b35adca60410818d1940626f5fc21%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国人工智能晶片巨头英伟达首席执行官黄仁勋透露，他与董事会已组建一个临时运营领导团队，以便在他突然无法履职时接管公司运营。 （法新社）</em></p>
 
 美国人工智能（AI）晶片巨头英伟达首席执行官 黄仁勋 透露，他与董事会已组建一个临时运营领导团队，以便在他突然无法履职时接管公司运营。这是英伟达经历上月领导层风波后，进一步完善接班人规划的举措。
 
@@ -3126,7 +3122,7 @@ SMRT汤东线列车工程维修副经理蒂雅娜（25岁）说，SMRT团队在�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2ec9646b131a8618bbb0bb9be95f1a15ef4fe4b322fe5e39e3282b1f07655bc2&q=75"></div><p align="center"><em>黄仁勋认错力稳军心 股东促降低董事罢免门槛</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/236c9e4b8ea2c3eb436928f2a9cc1ad2fcbb53590d341471c0486b2c742cc314?w=800&ssl=1&quality=75"></div><p align="center"><em>据报黄仁勋不断游说美政府 反对收紧对华晶片出口管制</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F236c9e4b8ea2c3eb436928f2a9cc1ad2fcbb53590d341471c0486b2c742cc314&q=75"></div><p align="center"><em>据报黄仁勋不断游说美政府 反对收紧对华晶片出口管制</em></p>
 
 黄仁勋透露，他近期已向管理团队及董事会提交一份书面接班人计划，今后将逐步完善。计划旨在确保公司拥有充足的内部专业人才储备，同时让管理层有余地考虑外部人选。理想情况下，他希望能在卸任前一年发出通知。
 
@@ -3142,7 +3138,7 @@ SMRT汤东线列车工程维修副经理蒂雅娜（25岁）说，SMRT团队在�
 
 *2026-12-23 08:04｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8b995142a19f3d929a4ff6c0d146491eb052323ccf054360949365c770dd2747?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普尚未表明是否会签署国会通过的收紧先进人工智能（AI）晶片出口管制法案，但警告法案一旦生效，可能损害美国晶片业。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8b995142a19f3d929a4ff6c0d146491eb052323ccf054360949365c770dd2747%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国总统特朗普尚未表明是否会签署国会通过的收紧先进人工智能（AI）晶片出口管制法案，但警告法案一旦生效，可能损害美国晶片业。 （法新社）</em></p>
 
 美国总统特朗普尚未表明是否会签署国会通过的 收紧先进人工智能（AI）晶片出口管制法案 ，但警告法案一旦生效，可能损害美国晶片业。市场对晶片出口管制的忧虑升温，美国晶片股应声下挫。
 
@@ -3154,7 +3150,7 @@ SMRT汤东线列车工程维修副经理蒂雅娜（25岁）说，SMRT团队在�
 
 美国参议院星期天（20日）凌晨一致通过这项法案，众议院隔天也以331票赞成、零票反对通过法案，并将法案呈交特朗普签署。这是民主党明年1月接掌国会参众两院前，现届国会通过的最后几项法案之一。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b2d0f4a639885a1f5dceba76b937c6db1770762e96d6a17b8cb5929119f581ea?w=800&ssl=1&quality=75"></div><p align="center"><em>彭博：美收紧英伟达晶片管制 中企加速转用国产晶片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb2d0f4a639885a1f5dceba76b937c6db1770762e96d6a17b8cb5929119f581ea&q=75"></div><p align="center"><em>彭博：美收紧英伟达晶片管制 中企加速转用国产晶片</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F59a7cbc2c477b9154aba57bdfdc322801719106f20e5e0fbb98f52d6d62219ec&q=75"></div><p align="center"><em>美国收紧晶片出口管制 中国人工智能产业面临哪些冲击？</em></p>
 
@@ -3186,7 +3182,7 @@ SMRT汤东线列车工程维修副经理蒂雅娜（25岁）说，SMRT团队在�
 
 艾森科特此次带给特朗普的礼物是一件镶有加沙石块的雕塑，石块取自他儿子2023年在加沙参与营救人质的军事行动中阵亡的地区。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fe47e771af893936633a7cabbde5705f147985bc313cfebecff91a422b8f24ee?w=800&ssl=1&quality=75"></div><p align="center"><em>以色列新总理将首晤特朗普 伊朗问题成首要议题</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffe47e771af893936633a7cabbde5705f147985bc313cfebecff91a422b8f24ee&q=75"></div><p align="center"><em>以色列新总理将首晤特朗普 伊朗问题成首要议题</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb7f8270bf3e81743c671d30730221d572ee9463967f3ea01b00e9ab4781c75cc&q=75"></div><p align="center"><em>内坦亚胡称新政府取消对伊朗袭击计划 遭驳斥</em></p>
 
@@ -3220,7 +3216,7 @@ SMRT汤东线列车工程维修副经理蒂雅娜（25岁）说，SMRT团队在�
 
 泽连斯基与特朗普通话 称乌克兰将获得新弹药
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/46977f95718d41bf9414657dcfaacaddb9116ca06a037183b7c7768fca462c3f?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F46977f95718d41bf9414657dcfaacaddb9116ca06a037183b7c7768fca462c3f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 泽连斯基说，美国为乌克兰提供的新一批拦截导弹预计很快会抵达。 （法新社）
 
@@ -3236,9 +3232,9 @@ SMRT汤东线列车工程维修副经理蒂雅娜（25岁）说，SMRT团队在�
 
 乌军公布菲律宾志愿兵受训照片 参军人数未明
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/526408737608bbd028d3876bee1879c3075d786b41e2dafa46da74d655416b8e?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F526408737608bbd028d3876bee1879c3075d786b41e2dafa46da74d655416b8e&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/994aa34656918369cb47f09301ce7087d13ed6a3535383bd6c681362e84348a9?w=800&ssl=1&quality=75"></div><p align="center"><em>美国制裁效果大减 反促对手抱团应对</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F994aa34656918369cb47f09301ce7087d13ed6a3535383bd6c681362e84348a9&q=75"></div><p align="center"><em>美国制裁效果大减 反促对手抱团应对</em></p>
 
 以色列新总理首晤特朗普 伊朗核问题成焦点
 
@@ -3292,7 +3288,7 @@ Fire Point说，FP-7的射程为250公里，公司目前正在研发体积更大
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1773d1b70fec942d317f14d470c8b39452adf7b52ac07d349af207e84f8a9364&q=75"></div><p align="center"><em>乌军称在东部再收复100平方公里领土</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/526408737608bbd028d3876bee1879c3075d786b41e2dafa46da74d655416b8e?w=800&ssl=1&quality=75"></div><p align="center"><em>乌军公布菲律宾志愿兵受训照片 参军人数未明</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F526408737608bbd028d3876bee1879c3075d786b41e2dafa46da74d655416b8e&q=75"></div><p align="center"><em>乌军公布菲律宾志愿兵受训照片 参军人数未明</em></p>
 
 不过，乌克兰的弹道导弹作战能力始终无法与俄罗斯匹敌。俄罗斯的弹道导弹能以数倍音速从高空俯冲而下，在几分钟内击中数百公里外的目标。
 

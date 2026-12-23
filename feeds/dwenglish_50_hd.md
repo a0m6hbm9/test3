@@ -58,11 +58,11 @@ From the mysterious gunslinger in spaghetti Westerns to an Oscar-winning directo
 
 
 ---
-### Trump meets new Israeli PM Eisenkot for first time
+### 'No immediate plan' for Iran strikes, Trump says after Eisenkot talks
 
 *2026-12-22 22:22*
 
-The two leaders met for the first time since Eisenkot took over as Israel's leader. Trump said that "there's no immediate plan" for a new attack on Iran.
+US President Donald Trump played down the likelihood of fresh attacks against Iran after holding his first meeting with new Israeli Prime Minister Gadi Eisenkot. The two also discussed Gaza and Syria.
 
 標籤：News
 

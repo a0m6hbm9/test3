@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.zaobao.com.sg/</id>
   <title>聯合早報（新報業媒體信託 SPH Media）</title>
-  <updated>2026-12-23T15:56:46+08:00</updated>
+  <updated>2026-12-23T16:05:11+08:00</updated>
   <author>
     <name>聯合早報（新報業媒體信託 SPH Media）</name>
   </author>
@@ -13,7 +13,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/singapore/story20261223-10196366</id>
     <title>珍珠大厦食阁天花板漏水 摊贩：生意未受影响</title>
-    <updated>2026-12-23T15:45:16+08:00</updated>
+    <updated>2026-12-23T07:45:16+00:00</updated>
     <author>
       <name>李高乐</name>
     </author>
@@ -56,7 +56,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/singapore/story20261223-10196297</id>
     <title>水泥车翻覆路旁 司机受轻伤助查</title>
-    <updated>2026-12-23T15:44:16+08:00</updated>
+    <updated>2026-12-23T07:44:16+00:00</updated>
     <author>
       <name>张曦予</name>
     </author>
@@ -90,7 +90,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/singapore/story20261223-10196502</id>
     <title>汽车停巴士站 阻五巴士驶入</title>
-    <updated>2026-12-23T15:41:55+08:00</updated>
+    <updated>2026-12-23T07:41:55+00:00</updated>
     <author>
       <name>管雅凡</name>
     </author>
@@ -130,7 +130,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/singapore/story20261223-10195969</id>
     <title>涉闯红灯撞伤七旬行人 资深电影人云晖翔被控</title>
-    <updated>2026-12-23T15:09:24+08:00</updated>
+    <updated>2026-12-23T07:09:24+00:00</updated>
     <author>
       <name>姚可嘉</name>
     </author>
@@ -175,7 +175,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/singapore/story20261223-10196124</id>
     <title>BTS光顾过的商家 粉丝跟风消费</title>
-    <updated>2026-12-23T14:58:04+08:00</updated>
+    <updated>2026-12-23T06:58:04+00:00</updated>
     <author>
       <name>陈佳怡</name>
     </author>
@@ -288,7 +288,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/singapore/story20261223-10195979</id>
     <title>男子拎铁锤上美容院 每周欲收百元保护费</title>
-    <updated>2026-12-23T08:02:12.280316+00:00</updated>
+    <updated>2026-12-23T08:21:21.709225+00:00</updated>
     <author>
       <name>李耀文</name>
     </author>
@@ -298,9 +298,9 @@
 </p>
 <p>男子装流氓，要美容院老板娘每星期五缴交100元保护费，否则让她“关店”，并在尝到甜头后重返美容院闹事，最终落网并被判坐牢九个月又四周。
 </p>
-<p>《新明日报》报道，被告大卫（49岁，David Vijaysurya）面对七项包括恐吓、蓄意伤人以及抵触防止骚扰法令等控状，他承认其中三项，余项待法官下判时一并考虑。
+<p>《新明日报》报道，被告大卫（49岁，David Vijaysurya）面对七项包括恐吓、蓄意伤人，以及抵触防止骚扰法令等控状，他承认其中三项，余项待法官下判时一并考虑。
 </p>
-<p>案情显示，今年6月12日上午11时，被告到惹兰勿刹一带一间美容院，向39岁老板娘声称该区由他“照顾”，若要继续营业，须每星期五支付100元保护费。
+<p>案情显示，今年6月12日上午11时，被告到惹兰勿刹一带一家美容院，向39岁老板娘声称该区由他“照顾”，若要继续营业，须每星期五支付100元保护费。
 </p>
 <p>老板娘回应称要付租金，腾不出钱，被告闻言大怒，撂话逼她想办法筹钱，否则让她关店。
 </p>
@@ -375,8 +375,8 @@
   </entry>
   <entry>
     <id>https://www.zaobao.com.sg/news/singapore/story20261223-10195944</id>
-    <title>咖啡店成公司注册地址 律师：虽不寻常但并不违法</title>
-    <updated>2026-12-23T08:02:12.280316+00:00</updated>
+    <title>咖啡店成公司注册地址 律师：虽不寻常但不违法</title>
+    <updated>2026-12-23T08:21:21.709225+00:00</updated>
     <author>
       <name>刘慧祺</name>
     </author>
@@ -388,7 +388,7 @@
 </p>
 <p>不同公司使用同样注册地址的情况已有先例。据报道，超速国际（Megaspeed）唯一股东Swiftdata位于美景城的注册地址，有多达17家不同行业公司共用，当中一家室内设计公司受访时强调与超速国际和Swiftdata毫无关联。
 </p>
-<p>不过，政府委派调查官展开深入调查的其中一家公司Luxuriate Your Life，业务包括通信和数据中心，注册地址竟是一间咖啡店，引人关注，也让人质疑其合法性。
+<p>不过，政府委派调查官展开深入调查的其中一家公司Luxuriate Your Life，业务包括通信和数据中心，注册地址竟是一家咖啡店，引人关注，也让人质疑其合法性。
 </p>
 <p>正气律师事务所萧锦耀律师接受《新明日报》访问时说，多家企业在办公楼共用同一注册地址，只要获得业主同意，原则上并不违法，且在企业服务领域也相当常见。但如今一家涉及服务器业务的公司竟将咖啡店列为注册地址，性质截然不同，消息公布后不少人感到好奇。
 </p>
@@ -422,13 +422,13 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/singapore/story20261223-10195923</id>
     <title>芽笼公寓外流莺占道 50米外四春药摊</title>
-    <updated>2026-12-23T08:02:12.280316+00:00</updated>
+    <updated>2026-12-23T08:21:21.709225+00:00</updated>
     <author>
       <name>新明意外组</name>
     </author>
     <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F790147e645d7e688cdd662bbb8002dc46b73fa8c5822445c9ea400833ec192e6%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
 </p>
-<p align="center"><em>多名女郎站被指在路边招揽客人。 （新明意外组摄）</em>
+<p align="center"><em>多名女郎被指在路边招揽客人。 （新明意外组摄）</em>
 </p>
 <p>居民申诉，大约一年前开始，每逢入夜后，公寓外出现许多“流莺”，附近还有数个卖春药的摊位，钟点酒店林立，形同“一条龙”服务。
 </p>
@@ -464,9 +464,64 @@
     <published>2026-12-23T14:32:27+08:00</published>
   </entry>
   <entry>
+    <id>https://www.zaobao.com.sg/news/china/story20261223-10196703</id>
+    <title>汤勇任中共重庆市委常委</title>
+    <updated>2026-12-23T16:05:11+08:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p>《重庆日报》星期三（12月23日）消息，中共中央批准，汤勇任中共重庆市委委员、常委。
+</p>
+<p>今年10月至11月期间，汤勇多次出席重庆多个区人武部党委第一书记任职大会。当地官方报道对汤勇身份的表述不尽相同，部分称其为“重庆警备区领导”，部分则称“重庆警备区汤勇”。他在这些活动中代表重庆警备区党委宣读党内任职通知，并颁发《任职书》。
+</p>
+<p>重庆新任常委徐建履新两江新区书记 分析指身兼三职有助打通决策协调
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4d37e6485665e547092a6627b90cede4b0e23b3c98dc45b91955eb03ba13e395&q=75"/>
+</p>
+<p>中国与东南亚五国领导人周日在桂林举行会议
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/china/story20261223-10196703"/>
+    <summary>重庆警备区领导汤勇任中共重庆市委常委。</summary>
+    <category term="重庆"/>
+    <category term="中国政坛人事"/>
+    <published>2026-12-23T16:05:11+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.zaobao.com.sg/news/china/story20261223-10196671</id>
+    <title>中国与东南亚五国领导人周日在桂林举行会议</title>
+    <updated>2026-12-23T08:00:55+00:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p>中国与湄公河流域五个东南亚国家的领导人，将于星期天（12月27日）起在中国广西桂林举行澜湄合作领导人会议。
+</p>
+<p>中国外交部发言人郭嘉昆星期三（23日）在例行记者会上宣布，澜沧江-湄公河合作第五次领导人会议将于星期天至下星期二（29日）在桂林举行。
+</p>
+<p>郭嘉昆说，中国总理李强和泰国首相阿努廷将共同主持会议，柬埔寨首相洪马内、老挝总理沙伦赛、缅甸总统敏昂莱，越南总理黎明兴将应邀与会。
+</p>
+<p>郭嘉昆称，在六国领导人战略引领下，澜湄合作启动10年来取得可感可及的普惠成果，为各国现代化建设注入发展动能，为流域民众带来切实福祉。
+</p>
+<p>郭嘉昆也介绍，澜湄合作第五次领导人会议将以“共启金色新十年，共绘合作新图景”为主题，总结成果经验，共商合作大计，加快推进“澜湄合作2.0”建设。
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F570bb3f3838cadbf287aff478b3a4410f2e95da0f74e0141060c9e86316d9c40&q=75"/>
+</p>
+<p align="center"><em>王毅吁加强中国与湄公河国家执法安全合作</em>
+</p>
+<p>他说，中国期待通过此次会议，同湄公河国家巩固互信、凝聚共识、形成合力，深化政治安全、经贸融通等领域合作，推动构建面向和平、繁荣和可持续发展的澜湄国家命运共同体。
+</p>
+<p>据新华社报道，澜沧江-湄公河合作是中国同柬埔寨、老挝、缅甸、泰国、越南共商共建共享的新型区域合作机制，于2016年3月正式启动。
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/china/story20261223-10196671"/>
+    <summary>中国与湄公河流域五个东南亚国家的领导人，将于星期天（12月27日）起在中国广西桂林举行澜湄合作领导人会议。</summary>
+    <category term="桂林"/>
+    <category term="湄公河"/>
+    <category term="东南亚"/>
+    <published>2026-12-23T16:00:55+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.zaobao.com.sg/news/china/story20261223-10196637</id>
     <title>中国拟明确虚拟货币挖矿范围 涵盖矿机生产销售和维修</title>
-    <updated>2026-12-23T15:56:46+08:00</updated>
+    <updated>2026-12-23T07:56:46+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -506,7 +561,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/china/story20261223-10196481</id>
     <title>广东一食品厂腊肠检出禁用兽药氯霉素</title>
-    <updated>2026-12-23T15:38:26+08:00</updated>
+    <updated>2026-12-23T07:38:26+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -535,7 +590,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/china/story20261223-10196281</id>
     <title>台湾云林县长张丽善将北上出任新北副市长</title>
-    <updated>2026-12-23T15:25:00+08:00</updated>
+    <updated>2026-12-23T07:25:00+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -573,7 +628,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/china/story20261223-10196233</id>
     <title>蓝委称“投共不是投降” 民进党批反共立场荡然无存</title>
-    <updated>2026-12-23T15:11:23+08:00</updated>
+    <updated>2026-12-23T07:11:23+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -613,7 +668,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/china/story20261223-10196189</id>
     <title>墨西哥据报拟调整台零部件报关方式 缩小对美贸易顺差</title>
-    <updated>2026-12-23T15:10:11+08:00</updated>
+    <updated>2026-12-23T07:10:11+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -660,7 +715,7 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/china/story20261223-10196120</id>
     <title>杭州娃哈哈科技更名为“宏胜”系 宗馥莉任公司董事</title>
-    <updated>2026-12-23T14:57:51+08:00</updated>
+    <updated>2026-12-23T06:57:51+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -764,89 +819,9 @@
     <published>2026-12-23T14:31:20+08:00</published>
   </entry>
   <entry>
-    <id>https://www.zaobao.com.sg/news/china/story20261223-10195788</id>
-    <title>习近平：加强离退休干部党建工作 强化管理监督</title>
-    <updated>2026-12-23T08:02:12.280316+00:00</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <content type="html"><![CDATA[<p>中共总书记习近平就老干部工作作出指示，强调要进一步加强离退休干部党的建设工作，强化政治引领、管理监督，努力让广大老干部生活幸福、老有所为。
-</p>
-<p>据新华社报道，全国老干部工作先进集体和先进个人表彰大会星期三（12月23日）在北京召开，习近平作出重要指示。他强调，新征程上，要以新时代中国特色社会主义思想为指导，进一步加强离退休干部党的建设工作，强化政治引领、管理监督、激励关怀，扎实做好服务保障，努力让广大老干部生活幸福、老有所为。
-</p>
-<p>习近平称，老干部工作者要用心用情为老干部办实事、办好事，推动老干部工作创新发展。
-</p>
-<p>中共政治局常委、中央书记处书记蔡奇出席大会并讲话。他说，中共十八大以来，习近平就做好老干部工作作出一系列重要论述，深刻阐明新时代老干部工作一系列重大问题，为做好新形势下老干部工作提供了重要遵循。要深刻领悟“两个确立”的决定性意义，坚决做到“两个维护”，充分认识做好老干部工作的特殊重要性，进一步增强政治自觉、思想自觉、行动自觉，在服务党和国家工作大局中展现新担当新作为。
-</p>
-<p>蔡奇说，要全面贯彻习近平党建思想，深入学习贯彻中共二十届五中全会精神，以离退休干部党的建设为引领，加强思想政治建设，强化党组织政治功能和组织功能，从严从实抓好退休干部管理监督，组织引导离退休干部发挥优势作用，用心用情、精细精准做好对他们的服务保障，切实把党中央关于老干部工作的各项方针政策落到实处。
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7ca18d90af9062a27d3e717cfe1671dd01a2d7fbd1b6cb3e6e108fbdf09ea309&q=75"/>
-</p>
-<p align="center"><em>中共五中全会部署从严治党 从党建、治吏到反腐强化制度约束</em>
-</p>
-<p>蔡奇也说，要加强对老干部工作的组织领导，努力打造政治坚定、业务精通、作风优良的过硬队伍，以更高标准、更实举措做好新时代老干部工作。
-</p>
-<p>据报道，中共政治局委员、中央组织部部长石泰峰主持大会。大会对99个全国老干部工作先进集体和297名先进个人进行了表彰。
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/china/story20261223-10195788"/>
-    <summary>中共总书记习近平就老干部工作作出指示，强调要进一步加强离退休干部党的建设工作，强化政治引领、管理监督，努力让广大老干部生活幸福、老有所为。</summary>
-    <category term="习近平"/>
-    <category term="蔡奇"/>
-    <category term="中国共产党"/>
-    <category term="退休"/>
-    <published>2026-12-23T14:08:10+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/china/story20261223-10195609</id>
-    <title>两家在华日企违规出口金属镓 中国商务部合计罚逾5亿人民币</title>
-    <updated>2026-12-23T08:02:12.280316+00:00</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F338f04971d1128bd959689975377c46a70c7d8214e304259e4e989a25a3d46db%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
-</p>
-<p align="center"><em>两家在华日资企业因未经许可大量出口金属镓，被中国商务部合计罚款约5.19亿元人民币。图为2025年6月23日，法国巴黎物理与材料研究实验室展示的金属镓样本。 （路透社档案照片）</em>
-</p>
-<p>两家在华日资企业因未经许可大量出口金属镓，被中国商务部合计罚款约5.19亿元（人民币，下同，约1.01亿新元）。中国商务部强调，相关案件仅针对个别违法违规企业，不影响中日正常经贸往来。
-</p>
-<p>据央视新闻报道，中国商务部新闻发言人星期三（12月23日）答记者问时说，商务部分别于今年6月和7月，对涉嫌违反中国《出口管制法》相关规定的信越（长汀）科技有限公司和赣州三德稀土产业有限公司立案调查。
-</p>
-<p>经查，两家企业规避中国出口管制措施，未经许可擅自大量出口受管制的金属镓。
-</p>
-<p>发言人说，商务部依据相关法律法规，综合案件事实、性质、情节、危害程度等，决定责令两家企业停止违法行为，没收其违法所得，并分别处以罚款约4.45亿元和7355.18万元。
-</p>
-<p>商务部没有透露两家企业违规出口金属镓的具体数量、金额及目的地。
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3ac95425527e84d76a8530a80b170118c4c14ecb6168c06a1901418727778506&q=75"/>
-</p>
-<p align="center"><em>何立峰：中日加强经贸合作符合双方利益 但需良好政治基础</em>
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa572d75cde0c95dd7ae21a98fe5b9abf68626394bfcce499cc333bd8f685e561&q=75"/>
-</p>
-<p align="center"><em>高市G20与习近平握手 但发言时对中方严控稀土出口暗表不满</em>
-</p>
-<p>发言人说，商务部在办案过程中严格公正执法，按照法定程序向两家企业送达行政处罚告知书，充分听取两家企业的陈述和申辩，并应其要求依法举行听证会，充分保障当事人的法定权利。
-</p>
-<p>发言人强调：“相关案件仅针对个别违法违规企业，不影响中日正常经贸往来，诚信守法的外资企业完全无需担心。”无论是中国国内企业还是外国企业，在华开展经营都应严格遵守中国法律法规。
-</p>
-<p>镓是生产砷化镓、氮化镓等半导体材料的重要原料，相关产品广泛应用于集成电路、光纤通信、太阳能电池等领域，也可用于制造军用雷达和电子战系统。
-</p>
-<p>中国商务部和海关总署2023年7月以维护国家安全和利益为由，宣布自同年8月1日起对镓、锗相关物项实施出口管制，未经许可不得出口。
-</p>
-<p>中国商务部今年1月6日宣布加强对日军民两用物项出口管制，禁止向日本军事用户、军事用途，以及一切有助于提升日本军事实力的其他最终用户和用途出口两用物项。
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/china/story20261223-10195609"/>
-    <summary>两家在华日资企业因未经许可大量出口金属镓，被中国商务部合计罚款约5.19亿元（人民币，下同，约1.01亿新元）。中国商务部强调，相关案件仅针对个别违法违规企业，不影响中日正常经贸往来。</summary>
-    <category term="中国"/>
-    <category term="日本"/>
-    <category term="中日关系"/>
-    <category term="中国商务部"/>
-    <published>2026-12-23T13:30:37+08:00</published>
-  </entry>
-  <entry>
     <id>https://www.zaobao.com.sg/news/world/story20261223-10196442</id>
     <title>艾森科特：以色列愿就叙利亚问题对话</title>
-    <updated>2026-12-23T15:37:59+08:00</updated>
+    <updated>2026-12-23T07:37:59+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -890,11 +865,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20261223-10195939</id>
     <title>俄乌节日停火前 俄军空袭乌克兰多地致12人死亡</title>
-    <updated>2026-12-23T08:02:12.280316+00:00</updated>
+    <updated>2026-12-23T08:21:21.709225+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dc8f51706bdf7007735f41eb001f59f880e3586f2ab480f1bdbb0a0f9fd098db?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdc8f51706bdf7007735f41eb001f59f880e3586f2ab480f1bdbb0a0f9fd098db%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
 </p>
 <p align="center"><em>乌克兰国家紧急情况局星期三（12月23日）发布的照片显示，首都基辅多座建筑物遭俄军空袭后燃起熊熊大火。 （法新社）</em>
 </p>
@@ -908,11 +883,11 @@
 </p>
 <p>俄乌战争持续近五年，双方已承诺遵守一系列节日期间的停火安排，但在停火生效前仍持续交火。
 </p>
-<p align="center"><img loading="lazy" src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2a761f5cec82881a504da33514aee92bbaad1bc6a15d9e7e445f43747056a23d?w=1200&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2a761f5cec82881a504da33514aee92bbaad1bc6a15d9e7e445f43747056a23d&q=75"/>
 </p>
 <p align="center"><em>塞尔维亚炸药厂爆炸已致20死 俄罗斯否认涉案</em>
 </p>
-<p align="center"><img loading="lazy" src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7ffabb8065e61b27f6e5d65a4ac0233bd6003f698b04cce0b3a8e37d75123115?w=1200&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7ffabb8065e61b27f6e5d65a4ac0233bd6003f698b04cce0b3a8e37d75123115&q=75"/>
 </p>
 <p align="center"><em>分析：美中俄南极之争 引发地缘政治担忧</em>
 </p>
@@ -975,11 +950,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20261223-10195693</id>
     <title>韩国计划将央行等174家机构迁离首尔</title>
-    <updated>2026-12-23T08:02:12.280316+00:00</updated>
+    <updated>2026-12-23T08:21:21.709225+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5ee77c93c8aef68e10b3c34ebbf7430101bf40cc223514eef6af926ad22fd15c?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5ee77c93c8aef68e10b3c34ebbf7430101bf40cc223514eef6af926ad22fd15c%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
 </p>
 <p align="center"><em>就韩国央行搬迁问题，韩国政府表示，考虑到央行的象征意义和独立性，将结合行政首都建设进程推进迁址，并视情况逐步实施。 （法新社）</em>
 </p>
@@ -993,11 +968,11 @@
 </p>
 <p>据报道，政府计划将韩国银行、存款保险公社、行政研究院、广播广告振兴公社、韩国言论振兴财团、离朝人员支援财团等27家机构迁至世宗，以强化世宗作为国家行政首都的职能，使其承担国家政策规划、研究和协调等任务。
 </p>
-<p align="center"><img loading="lazy" src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/155b84bf2f456cc59c75714f7fbf2d9439871850297e49612bea7b52ad0e4198?w=1200&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F155b84bf2f456cc59c75714f7fbf2d9439871850297e49612bea7b52ad0e4198&q=75"/>
 </p>
 <p align="center"><em>韩国央行行长：总部迁离首尔将损害央行独立性</em>
 </p>
-<p align="center"><img loading="lazy" src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/07a50a56a125a1fd63735d17ca72484adbefab3411a7ff69ad027a35c81b527e?w=1200&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F07a50a56a125a1fd63735d17ca72484adbefab3411a7ff69ad027a35c81b527e&q=75"/>
 </p>
 <p align="center"><em>反对迁离首尔 韩国银行业举行一年来最大抗议活动</em>
 </p>
@@ -1052,11 +1027,11 @@
   <entry>
     <id>https://www.zaobao.com.sg/news/world/story20261223-10195153</id>
     <title>秘鲁泥石流冲走多辆汽车 至少31人死亡逾百人受伤</title>
-    <updated>2026-12-23T08:02:12.280316+00:00</updated>
+    <updated>2026-12-23T08:21:21.709225+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5eee0ce610575014ceda1ab2870cf2a6fcda2efdbcc9f2acb2449659b22a0246?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5eee0ce610575014ceda1ab2870cf2a6fcda2efdbcc9f2acb2449659b22a0246%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
 </p>
 <p align="center"><em>秘鲁内政部发布的照片显示，一名警员星期二（12月22日）在东南部普诺地区圣加班镇涉过泥泞，查看一辆被泥石流冲走的巴士。 （法新社）</em>
 </p>
@@ -1070,11 +1045,11 @@
 </p>
 <p>秘鲁政府说，大量岩石及泥沙吞没公路上行驶的多辆汽车，并将它们冲入河中。
 </p>
-<p align="center"><img loading="lazy" src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/507c3c6c90bc3eabfb7b068b9f46cc98111d8db0fbf42bb89662e052c0a7f9f2?w=1200&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F507c3c6c90bc3eabfb7b068b9f46cc98111d8db0fbf42bb89662e052c0a7f9f2&q=75"/>
 </p>
 <p align="center"><em>强降雨致厄瓜多尔洪灾 至少11死12失踪</em>
 </p>
-<p align="center"><img loading="lazy" src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7339996676f8befb56b8083942ac365abde10a35096043e7e91595f3f8e75327?w=1200&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7339996676f8befb56b8083942ac365abde10a35096043e7e91595f3f8e75327&q=75"/>
 </p>
 <p align="center"><em>尼泊尔完成首批泥石流遇难者DNA比对</em>
 </p>
@@ -1614,7 +1589,7 @@
     <author>
       <name>联合早报</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fa1a32ef6f7a7f05188e2d97c174a935a60d837b1612af40aaea1dc17bfd7aec?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffa1a32ef6f7a7f05188e2d97c174a935a60d837b1612af40aaea1dc17bfd7aec%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
 </p>
 <p align="center"><em>星期三（12月23日）上午10时30分左右，布伦特原油处于每桶93美元，美国西得克萨斯中质原油略低于每桶84美元。 （路透社）</em>
 </p>
@@ -1628,7 +1603,7 @@
 </p>
 <p>伊朗伊斯兰革命卫队称，本周以来，至少有四艘船只在伊拉克和阿拉伯联合酋长国附近海域遇袭，进一步扰乱波斯湾航运。
 </p>
-<p align="center"><img loading="lazy" src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a0826d3c4f4d8da1372f0a8170ef3c29591b3f3c10c2a50d6d4f8b50aed7e1af?w=1200&ssl=1&quality=75"/>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa0826d3c4f4d8da1372f0a8170ef3c29591b3f3c10c2a50d6d4f8b50aed7e1af&q=75"/>
 </p>
 <p align="center"><em>国际油价大涨4%后延续涨势 海湾多艘油轮遇袭</em>
 </p>
@@ -1726,9 +1701,50 @@
     <published>2026-12-23T09:08:27+08:00</published>
   </entry>
   <entry>
+    <id>https://www.zaobao.com.sg/news/sea/story20261223-10196660</id>
+    <title>马国防长莫哈末卡立宣布辞职 12月24日生效</title>
+    <updated>2026-12-23T16:00:46+08:00</updated>
+    <author>
+      <name>联合早报</name>
+    </author>
+    <content type="html"><![CDATA[<p>马国防长莫哈末卡立宣布辞职 12月24日生效
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fac95d7f8e49332abf1f82c779d5ed381d1c0556f0ce374fad86c819924fe66d0%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
+</p>
+<p>莫哈末卡立星期三（12月23日）宣布，将依据巫统的指示辞去国防部长职位。 （马新社）
+</p>
+<p>马来西亚巫统副主席莫哈末卡立宣布，他将卸下国防部长职务。
+</p>
+<p>《东方日报》报道，莫哈末卡立星期三（12月23日）出席国防部举办的“感恩国防部长贡献”仪式时指出，根据党的指示，他将辞去国防部长职务，星期四（24日）起生效。这是他自国民阵线退出团结政府以来，首次作出回应。
+</p>
+<p>国阵撤回对团结政府的支持导致政治陷入僵局，不过在星期三的活动上，莫哈末卡立仍与来自希望联盟诚信党的国防部副部长阿德里握手。
+</p>
+<p>国阵兼巫统主席阿末扎希星期一（21日）宣布，国阵正式撤回对团结政府的支持，巫统所有正副部长一致同意辞去政府职务。
+</p>
+<p>首相安华当天下午宣布内阁改组，指国家元首苏丹依布拉欣已御准阿末扎希辞去副首相职务，并委任莫哈末卡立接任副首相，但他星期二没有到王宫宣誓就职。
+</p>
+<p>国阵正副部长去留未定 安华暂缓公布内阁阵容
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F204af47a60c87cba546aaaa8874cb5608826b19e76469cb8976bffe3b703fd94&q=75"/>
+</p>
+<p>莫哈末卡立缺席副首相宣誓仪式 安华组阁布局添变数
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd73fbbe3ddc31dd6cbe00cc67d7e2846676761d72c47dd03d4a99bf91cc9b6d5&q=75"/>
+</p>
+<p>阿末扎希主持巫统最高理事会会议后也重申，国阵拒绝接受任何内阁及政治委任职位，包括副首相职务。
+</p>
+<p>36名泰国人疑被招募赴俄参战 泰外长促俄方查明下落
+</p>]]></content>
+    <link href="https://www.zaobao.com.sg/news/sea/story20261223-10196660"/>
+    <summary>马来西亚巫统副主席莫哈末卡立宣布，他将卸下国防部长职务。</summary>
+    <category term="马来西亚"/>
+    <category term="国防部长"/>
+    <published>2026-12-23T16:00:46+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.zaobao.com.sg/news/sea/story20261223-10196251</id>
     <title>36名泰国人疑被招募赴俄参战 泰外长促俄方查明下落</title>
-    <updated>2026-12-23T15:18:27+08:00</updated>
+    <updated>2026-12-23T07:18:27+00:00</updated>
     <author>
       <name>联合早报</name>
     </author>
@@ -2120,55 +2136,5 @@
     <category term="马来西亚"/>
     <category term="巫统"/>
     <published>2026-12-22T21:31:01+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.zaobao.com.sg/news/sea/story20261222-10192895</id>
-    <title>政局动荡叠加美贸易限制 马国投资光环褪色</title>
-    <updated>2026-12-23T08:02:12.280316+00:00</updated>
-    <author>
-      <name>联合早报</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F130520b3bed91633455def30b4d304b8b0bafa6c997bba3dfb477b0e1e055cc2%3Fo%3Dzbimg%26oloc%3Dse&q=75"/>
-</p>
-<p align="center"><em>马来西亚过去几年是东南亚表现最突出的市场之一，但国阵星期一（12月21日）宣布对首相安华失去信心并撤回支持，引发市场对可能提前举行大选的担忧，导致马国股市、债市及令吉汇率齐跌。 （法新社）</em>
-</p>
-<p>（新加坡路透电）分析指出， 马来西亚 政局出现变化，加上美国贸易限制措施为当地市场及人工智能（AI）相关的经济增长前景蒙上阴影，马国作为投资者避险首选的地位正逐渐动摇。
-</p>
-<p>马国过去几年凭借政局稳定，加上科技业和数据中心带动的经济动能，成功吸引大量外国资金流入，成为东南亚表现最突出的市场之一，光芒盖过泰国等增长放缓的邻国，以及投资者信心崩跌的印度尼西亚。
-</p>
-<p>马国经济今年第三季同比增长5.5%，表现超出预期。相比之下，菲律宾和泰国同期分别仅增长2.1%和2.9%；印尼则因主要股市指数可能被下调评级，加上投资者对政府议程感到不安，金融市场大幅下跌。
-</p>
-<p>然而，随着马国团结政府成员国民阵线星期一（12月21日）宣布对 首相安华失去信心并撤回支持 ，引发市场揣测马国可能提前举行大选，导致当地股市、 债市及令吉汇率齐跌 。
-</p>
-<p>这起政治风波来得极不是时候。近几个月，投资者担忧AI热潮降温与贸易紧张局势升温，早已重创马国资产。
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F237c548c0dc33f7711822e558676fb95c0152d0043b7454896af4b9b12a48c77&q=75"/>
-</p>
-<p align="center"><em>消息：马国国家元首拒绝会见国阵主席阿末扎希</em>
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd204921180a9e4d3f1e01bae3e8a03d3d0124a8246c57d3b0ec8a6930bbd67b9&q=75"/>
-</p>
-<p align="center"><em>从国阵退出到新副首相出炉 马国政坛一天内发生了什么？</em>
-</p>
-<p>马来西亚富时综合指数截至8月底原本稳步走高，此后却下跌约13%，星期一更跌至18个月来的低点，令马国股市可能创下2008年以来最大的全年跌幅。
-</p>
-<p>随着美元走强、亚洲货币普遍承压，令吉汇率也徘徊在13个月低点附近，今年以来已下跌超过3%，扭转此前连续两年的强劲涨势。
-</p>
-<p>三菱日联银行资深分析师陈进来（Lloyd Chan）说，政局不确定性不利于令吉走势，加上美国近期收紧晶片出口限制，马国短期面临的风险将进一步偏向下行。
-</p>
-<p>美国上个月规定马来西亚等国进口先进晶片须获美国许可证，上周又将马国、新加坡及其他国家地区的47个境外实体列入出口管制名单。与此同时，中国正积极推动科技自主，也可能对马国相关产业的盈利前景构成压力。
-</p>
-<p>澳新银行亚洲研究主管吴坤（Khoon Goh）说：“马来西亚经济一直表现良好……政府目前仍保有国会多数席位，可以继续执政。不过，市场将密切关注政府支持基础是否进一步减弱。如果出现2027年提前举行大选的迹象，投资者对马国资产的态度将转趋谨慎。”马国第16届全国大选最迟须在2028年2月举行。
-</p>
-<p>尽管国阵撤回支持，安华星期二（22日）重申，团结政府仍获得218名国会议员中的126人支持，跨过简单多数的执政门槛。不过，副首相一职仍悬空，为内阁布局增添变数。
-</p>]]></content>
-    <link href="https://www.zaobao.com.sg/news/sea/story20261222-10192895"/>
-    <summary>（新加坡路透电）分析指出，马来西亚政局出现变化，加上美国贸易限制措施为当地市场及人工智能（AI）相关的经济增长前景蒙上阴影，马国作为投资者避险首选的地位正逐渐动摇。</summary>
-    <category term="马来西亚"/>
-    <category term="安华"/>
-    <category term="马国政治"/>
-    <category term="马国政局"/>
-    <category term="马来西亚经济"/>
-    <published>2026-12-22T21:14:26+08:00</published>
   </entry>
 </feed>

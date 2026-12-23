@@ -1,28 +1,36 @@
-### 中央及北宁市领导致以2026年圣诞祝福
+### 北宁市人民委员会副主席陶清长向日本和韩国驻越南大使馆拜年
 
 *2026-12-23*
 
-（北宁报网）值此2026年圣诞节之际，由越共中央委员、民族与宗教部部长阮廷康率领的民族与宗教部代表团走访了北宁教区，并致以节日问候。陪同代表团的还有政府宗教委员会主任武海北。
+北宁市人民委员会副主席陶清长向日本和韩国驻越南大使馆拜年
+
+（北宁报网）12月22日，北宁市委常委、市人民委员会副主席陶清长前往日本驻越南大使馆和韩国驻越南大使馆拜年。
+
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/23/chuc-mung-nam-moi-dai-su-quan-pho-chu-tich-ubnd-dao-thanh-truong-tang-hoa-ngai-dai-su-nhat-ban.jpg?w=1200&ssl=1&quality=75"></div>
+
+北宁市人民委员会副主席陶清长向日本大使伊藤直树赠送鲜花。
+
+在日本驻越南大使馆，伊藤直树大使迎接陶清长副主席一行。陶清长副主席代表北宁市领导简要介绍了本市近期经济社会发展情况。据此，2026年本市GRDP增速预计达12.67%，位居全国第二，超出既定目标。鉴于大规模经济与高速增长，北宁市2026年作为越南重要增长极之一，对推动全国增长发挥引领作用。
+
+目前，日本对北宁市的有效投资项目共有132个，投资总额约22亿美元，在对本市投资的国家和地区中排名第五。北宁市与日本的进出口总额近65亿美元。医疗、文化、教育、手工艺村发展等领域的合作成果丰硕。陶清长副主席希望日本驻越南大使馆继续为推动文化交流、民间交往，吸引对高科技、半导体、数字化转型、智慧城市等领域的投资发挥桥梁作用，同时为人力资源培训、贸易促进和对推进北宁特色产品在日本市场销售提供支持。值2027年新年即将来临之际，陶清长副主席祝愿伊藤直树大使及日本大使馆全体馆员身体健康、幸福和成功。
+
+伊藤直树大使衷心感谢北宁市领导人的感情，祝贺北宁市经济社会发展取得的成就，同时希望双方继续推动合作，也希望北宁市着力于优化投资环境、提高竞争力，吸引更多日本企业。
+
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/23/chuc-mung-nam-moi-dai-su-quan-pho-chu-tich-ubnd-dao-thanh-truong-tang-hoa-pho-dai-su-han-quoc.jpg?w=1200&ssl=1&quality=75"></div>
+
+陶清长同志向徐元三公使赠送鲜花表示祝贺。
+
+* 在韩国驻越南大使馆，徐元三公使兼总领事会见北宁市人民委员会副主席陶清长一行。
+
+陶清长副主席郑重向徐元三公使及韩国大使馆全体馆员致以最美好的新年祝福。陶清长副主席强调，近年来北宁市与韩国之间传统友好合作关系呈现良好发展态势。韩国是北宁市的战略投资伙伴之一，对北宁市工业发展扮演着特别重要的角色。（完）
 
 <div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/23/bo-truong-bo-dan-toc-va-ton-giao-tham-chuc-mung-giang-sinh-tai-toa-giam-muc-bac-ninh.jpg?w=1200&ssl=1&quality=75"></div>
 
-民族与宗教部部长阮廷康向北宁教区献花表示祝贺。
-
-北宁教区主教杜光康、北宁教区牧师、北江教区牧师以及北宁教区的牧师、修士、神职人员会见代表团。
-
-在温馨友好的氛围中，阮廷康同志向杜光康主教、教区牧师、修士、神职人员以及全体天主教信众致以圣诞平安幸福的美好祝愿。他肯定了神职人员、修士和天主教信众在建设全民族大团结方面所作出的积极贡献。他还希望北宁教区继续秉持团结的传统，并鼓励教区居民携手共建更加繁荣昌盛的家乡、祖国。
-
-杜光康主教对民族与宗教部领导的关注表示衷心感谢；并表示希望进一步加强各级政府与教会之间的密切关系，为巩固全民族大团结做出贡献。
-
-此前，12月21日上午，由北宁市委副书记陈辉方率领的北宁市代表团走访慰问了北江管辖牧师，春锦乡午舍教区和教民们致以2026年圣诞节的问候。（完）
-
 <div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/23/ct.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/22/kt2-copy-1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F22%2Fkt2-copy-1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/22/kt-copy-1.jpg?w=1200&ssl=1&quality=75"></div>
-
-標籤：中央及北宁市领导致以2026年圣诞祝福
+標籤：北宁市人民委员会副主席陶清长向日本和韩国驻越南大使馆拜年
 
 
 ---
@@ -68,7 +76,7 @@
 
 (北宁报网）物流业始终从辅助性服务产业改变为拉动经济增长的重要引擎。因此，越南需要继续在基础设施、体制机制、数字化转型以及提升企业竞争力方面实现协同突破。
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/22/kt2-copy-1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F22%2Fkt2-copy-1.jpg&q=75"></div>
 
 物流业始终从辅助性服务产业改变为拉动经济增长的重要引擎。因此，越南需要继续在基础设施、体制机制、数字化转型以及提升企业竞争力方面实现协同突破。
 
@@ -98,11 +106,11 @@
 
 据河内市工贸局副局长阮世协表示，该市确定物流在连接生产、电子商务与城市消费方面发挥着重要作用。河内已启动2026—2030年物流发展计划，提议将25个物流中心纳入首都规划，同时建议工贸部协助完善物流中心标准、建立城市物流、区域物流及电子商务机制，并推进数据互通平台建设。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/22/tt.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F22%2Ftt.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/22/kt.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F22%2Fkt.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/22/vh.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F22%2Fvh.jpg&q=75"></div>
 
 標籤：推动物流业实现突破 成为增长新引擎
 
@@ -182,7 +190,7 @@
 
 (北宁报网）12月21日，越南评估报告股份公司（Vietnam Report）发布《二十年来越南大型企业版图重塑》报告。报告汇总分析了2007年至2026年越南500强企业（VNR500）排行榜20届数据。数据显示，500强企业总营收增长7.4倍，从1230万亿越盾增至10390万亿越盾，民营企业占比则从约20%升至64.6%。
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/22/kt2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F22%2Fkt2.jpg&q=75"></div>
 
 12月21日，越南评估报告股份公司（Vietnam Report）发布《二十年来越南大型企业版图重塑》报告。报告汇总分析了2007年至2026年越南500强企业（VNR500）排行榜20届数据。数据显示，500强企业总营收增长7.4倍，从1230万亿越盾增至10390万亿越盾，民营企业占比则从约20%升至64.6%。
 
@@ -210,11 +218,39 @@ Vietnam Report总经理武登荣表示，民营经济崛起是越南企业结构
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F22%2Ftt.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/22/kt.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F22%2Fkt.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/22/vh.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F22%2Fvh.jpg&q=75"></div>
 
 標籤：越南大型企业规模二十年间增长7.4倍
+
+
+---
+### 中央及北宁市领导致以2026年圣诞祝福
+
+*2026-12-23*
+
+（北宁报网）值此2026年圣诞节之际，由越共中央委员、民族与宗教部部长阮廷康率领的民族与宗教部代表团走访了北宁教区，并致以节日问候。陪同代表团的还有政府宗教委员会主任武海北。
+
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/23/bo-truong-bo-dan-toc-va-ton-giao-tham-chuc-mung-giang-sinh-tai-toa-giam-muc-bac-ninh.jpg?w=1200&ssl=1&quality=75"></div>
+
+民族与宗教部部长阮廷康向北宁教区献花表示祝贺。
+
+北宁教区主教杜光康、北宁教区牧师、北江教区牧师以及北宁教区的牧师、修士、神职人员会见代表团。
+
+在温馨友好的氛围中，阮廷康同志向杜光康主教、教区牧师、修士、神职人员以及全体天主教信众致以圣诞平安幸福的美好祝愿。他肯定了神职人员、修士和天主教信众在建设全民族大团结方面所作出的积极贡献。他还希望北宁教区继续秉持团结的传统，并鼓励教区居民携手共建更加繁荣昌盛的家乡、祖国。
+
+杜光康主教对民族与宗教部领导的关注表示衷心感谢；并表示希望进一步加强各级政府与教会之间的密切关系，为巩固全民族大团结做出贡献。
+
+此前，12月21日上午，由北宁市委副书记陈辉方率领的北宁市代表团走访慰问了北江管辖牧师，春锦乡午舍教区和教民们致以2026年圣诞节的问候。（完）
+
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/23/ct.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F22%2Fkt2-copy-1.jpg&q=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/22/kt-copy-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+標籤：中央及北宁市领导致以2026年圣诞祝福
 
 
 ---
@@ -326,9 +362,9 @@ Vietnam Report总经理武登荣表示，民营经济崛起是越南企业结构
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F20%2Fct1.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fxh.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/xh.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F19%2Fkt.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/19/kt.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：越共中央总书记、国家主席苏林出席特别艺术晚会“胜利信念”
 
@@ -340,7 +376,7 @@ Vietnam Report总经理武登荣表示，民营经济崛起是越南企业结构
 
 (北宁报网）值此越南全国抗战日80周年（1946年12月19日—2026年12月19日）和越南人民军建军82周年（1944年12月22日—2026年12月22日）之际，12月20日下午，越共中央总书记、国家主席苏林走访慰问北宁市顺成伤残军人疗养中心的伤病残军人并送上慰问品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fct.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/21/ct.jpg?w=1200&ssl=1&quality=75"></div>
 
 越共中央总书记、国家主席苏林走访慰问北宁市顺成伤残军人疗养中心的伤病残军人并送上慰问品。
 
@@ -356,65 +392,13 @@ Vietnam Report总经理武登荣表示，民营经济崛起是越南企业结构
 
 值此机会，越共中央总书记、国家主席苏林及工作代表团向该中心伤病残军人送上了慰问品，同时向部分伤病残军人赠送了由河内理工大学及下属单位负责设计与样机制造的BkeGO三轮电动轮椅。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F20%2Fdl.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/20/dl.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F20%2Fct2.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/20/ct2.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F20%2Fct1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/20/ct1.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：越共中央总书记、国家主席苏林走访慰问北宁市顺成伤残军人疗养中心
-
-
----
-### 北宁市人民委员会副主席陶清长会见中华全国新闻工作者协会代表团
-
-*2026-12-18*
-
-北宁市人民委员会副主席陶清长会见中华全国新闻工作者协会代表团
-
-（北宁报网）北宁市委常委、市人民委员会副主席陶清长12月18日上午礼节性会见以《中国日报》文教部主任李文莎为团长的中华全国新闻工作者协会代表团。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fquang-canh-buoi-tiep-don.jpg&q=75"></div>
-
-越南新闻工作者协会代表、北宁市新闻工作者协会代表以及若干有关机构和单位的代表参加会见。
-
-北宁市人民委员会副主席陶清长在介绍当地发展概况时表示，北宁市面积超过4700平方公里，人口规模约400万人。2026年地区生产总值（GRDP）增速预计达12.67%，位居全国第二；进出口总额预计达2592.3亿美元，较2025年增长43.2%，走在全国前列。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fdong-chi-dao-thanh-truong-tang-qua-truong-doan-cong-tac.jpg&q=75"></div>
-
-北宁市人民委员会副主席陶清长向李文莎女士赠送东湖民间画。
-
-目前，北宁市外商直接投资（FDI）项目数量超过3700个，注册资金总额近529亿美元，42个工业园区已获投资主张审批和投资者核准，是越南一流工业生产与电子制造中心之一，也是河内首都地区的重要增长极。
-
-本市发展成果取决于中资企业的积极贡献。目前，中国对北宁的投资项目数为1689个，高居首位，注册投资总额近126.3亿美元，在对北宁市投资的47个国家和地区中排名第三，仅次于韩国和新加坡。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fba-ly-van-sa-tang-qua-dong-chi-dao-thanh-truong.jpg&q=75"></div>
-
-李文莎女士向北宁市人民委员会副主席陶清长赠送纪念品。
-
-目前，北宁市正与中国六个地方实施合作协议。本市领导强调，始终重视国际合作，其中包括与中国伙伴的经贸与投资合作关系，同时希望中国投资商继续关注并了解双方拥有潜力和互补性的合作领域。
-
-北宁市领导人高度评价越南新闻工作者协会和中华全国新闻工作者协会对推动两国新闻工作者队伍交流合作的作用；同时认为此次访问是加强经验共享、增进了解、寻求新合作的实际契机。
-
-北宁市希望今后两国新闻媒体机构和新闻工作者协会继续加强业务交流、共享有关数字化转型、人工智能应用、多媒体新闻发展的经验，同时加大各自国家和地方风土人情、经济潜力及合作机遇宣传与推介力度。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fcac-dai-bieu-chup-anh-luu-niem.jpg&q=75"></div>
-
-中华全国新闻工作者协会与陶清长同志及与会代表合影留念。
-
-李雯莎女士在会见中发言时感谢北宁市领导人的隆重、周到接待，同时表示此次访问不仅有助于加强两国新闻工作者之间的交流，也是代该表团深入了解北宁市乃至越南发展情况的契机。
-
-李雯莎女士表示，北宁市的发展与招商引资以及中资企业在当地投资兴业中所取得的成果，特别是京北地区已获联合国教科文组织公认的八项遗产的特色文化价值给她们留下了深刻印象。
-
-值此之际，北宁市领导人与中华全国新闻工作者协会代表团互赠礼品并合影留念。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fkt-copy-1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fct3.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fdl.jpg&q=75"></div>
-
-標籤：北宁市人民委员会副主席陶清长会见中华全国新闻工作者协会代表团
 
 
 ---
@@ -518,7 +502,7 @@ Vietnam Report总经理武登荣表示，民营经济崛起是越南企业结构
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fkt1.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Ftrai-cay-tieu-thu-thuan-loi.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/21/trai-cay-tieu-thu-thuan-loi.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：北宁市：安山Taseco工业园区开工建设
 
@@ -582,7 +566,7 @@ Vietnam Report总经理武登荣表示，民营经济崛起是越南企业结构
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fgd.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fkt.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/21/kt.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：2026年越南进出口总额逼近1.25万亿美元大关
 
@@ -594,7 +578,7 @@ Vietnam Report总经理武登荣表示，民营经济崛起是越南企业结构
 
 （北宁报网）据种植与植物保护分局报告，截至2026年12月20日，全市已采收橙子约7500吨，完成计划的26%；柚子采收量约1.58万吨，完成计划的32.65%。目前，各果园正集中开展采摘、分级，并将产品投放市场，以满足年底及农历新年期间的消费需求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Ftrai-cay-tieu-thu-thuan-loi.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/21/trai-cay-tieu-thu-thuan-loi.jpg?w=1200&ssl=1&quality=75"></div>
 
 各类水果售价总体保持稳定，与去年基本持平。具体而言，青皮柚售价为每公斤3万至5万越盾，其他品种柚子每个1万至1.5万越盾；黄心橙每公斤1.8万至3万越盾，甜橙每公斤4.5万至6万越盾。销售顺畅有助于果农保持生产效益，安心开展采收工作。
 
@@ -606,7 +590,7 @@ Vietnam Report总经理武登荣表示，民营经济崛起是越南企业结构
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fgd.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fkt.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/21/kt.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Ftt.jpg&q=75"></div>
 
@@ -642,9 +626,9 @@ Vietnam Report总经理武登荣表示，民营经济崛起是越南企业结构
 
 发挥生产标准化、价值链透明化、加工能力提升以及主动适应市场等方面的内生动力，将成为该行业保持增长势头、实现2027年出口目标的基础。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fct3.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/ct3.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fdl.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/dl.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/kt1.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -766,11 +750,11 @@ Vietnam Report总经理武登荣表示，民营经济崛起是越南企业结构
 
 全文学先生感谢市领导的盛情接待，同时分享说，西区是大田市5个自治区之一。他肯定，此次访问是西区工作代表团了解各工业行业培训模式和人力资源供应、了解当地经济、教育和农业发展潜力的契机，从而为今后开启对接与合作机会。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/22/kt2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F22%2Fkt2.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F22%2Ftt.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/22/kt.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F22%2Fkt.jpg&q=75"></div>
 
 標籤：北宁推动与韩国西区合作
 
@@ -784,7 +768,7 @@ APEC 2027两大建筑地标从设计图纸蜕变为现实
 
 （北宁报网）经过一年多的施工，安江省富国特区APEC会览中心和多功能演艺中心已逐渐呈现出标志性建筑线条。不仅外观面貌发生变化，内部大型室内空间也日渐成形，为2027年亚太经合组织（APEC）领导人会议周做好准备。
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/22/kt.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F22%2Fkt.jpg&q=75"></div>
 
 经过一年多的施工，安江省富国特区APEC会览中心和多功能演艺中心已逐渐呈现出标志性建筑线条。不仅外观面貌发生变化，内部大型室内空间也日渐成形，为2027年亚太经合组织（APEC）领导人会议周做好准备。
 
@@ -814,7 +798,7 @@ APEC会展中心最引人注目的是面积超过1.1万平方米的大型宴会�
 
 通过同时组织多个施工点开展作业，投资方太阳集团和各承包商正朝着2027年6月30日前完成整个项目群的目标推进。建筑设计图纸与现实工程之间的距离正一天天缩小。2027年APEC会议结束后，这两座建筑将继续为会展旅游、文化和艺术活动开辟新的空间，为塑造富国未来数十年的城市面貌作出贡献。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/22/vh.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F22%2Fvh.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F22%2Fct.jpg&q=75"></div>
 
@@ -840,9 +824,9 @@ APEC会展中心最引人注目的是面积超过1.1万平方米的大型宴会�
 
 在二级劳动勋章方面，北宁有2名学生获表彰，分别是申德正和冯光兴，两人均为2025-2026学年北江重点高中生物专长班三年级学生。目前两人均为河内医科大学学生。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fkt.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/21/kt.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Ftt.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/21/tt.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/21/vh.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -898,9 +882,9 @@ A330neo机队将扩大越捷从亚太到欧洲及更远市场的发展空间，�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fct2.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fct.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/21/ct.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F20%2Fdl.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/20/dl.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：越捷14天接收14架新飞机、首架空客A330neo投入机队
 
@@ -914,7 +898,7 @@ A330neo机队将扩大越捷从亚太到欧洲及更远市场的发展空间，�
 
 （北宁报网）国家公共服务门户网站公布的数据显示，截至12月16日晚，北宁市在支持民众、企业办理行政手续、提供公共服务的指标中获得93.31分（满分为100分），跃居全国首位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fxh.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/xh.jpg?w=1200&ssl=1&quality=75"></div>
 
 北宁市行政服务中心干部指导民众在线提交档案。
 
@@ -924,11 +908,11 @@ A330neo机队将扩大越捷从亚太到欧洲及更远市场的发展空间，�
 
 为提高分数、保持领先地位，各厅局、部门和地方应继续核查每个指标分项，明确需要克服的短板。其中，着力管控进度，减少逾期档案；提高在线公共服务质量和民众、企业的满意度；推进数字化、开发和再利用数据库，减少纸质行政手续、办理时间和成本。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fdong-chi-dao-thanh-truong-tang-qua-truong-doan-cong-tac.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/dong-chi-dao-thanh-truong-tang-qua-truong-doan-cong-tac.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fkt-copy-1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/kt-copy-1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fct3.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/ct3.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：北宁市在服务于民众、企业的指标中位列前茅
 
@@ -948,7 +932,7 @@ A330neo机队将扩大越捷从亚太到欧洲及更远市场的发展空间，�
 
 本次音乐会以越中两国风土人情、历史传统和文化特色为灵感，在融合西方古典音乐精髓与东方传统艺术价值的基础上打造而成。本次音乐会通过多种演出形式介绍器乐、声乐和合唱作品，两国许多著名艺术家分别以民族乐器、小提琴、钢琴独奏或管弦合奏。
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/22/vh.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F22%2Fvh.jpg&q=75"></div>
 
 来自越南剑湖剧院、越南国家音乐学院、中国国家大剧院的艺术家共同演出。《升龙之流》、《故乡的情怀》、《河内人》、《百年荣光》、《你来我往有情缘》、《我的祖国》、《我和我的祖国》、《越南—中国》等作品已刻画了两国山清水秀、对祖国的热爱以及两个民族的独特文化价值。
 
@@ -1028,7 +1012,7 @@ A330neo机队将扩大越捷从亚太到欧洲及更远市场的发展空间，�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fkt1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/ct1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fct1.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fct2.jpg&q=75"></div>
 
@@ -1056,9 +1040,9 @@ A330neo机队将扩大越捷从亚太到欧洲及更远市场的发展空间，�
 
 闭幕式上，组委会向在山地赛和公路赛中取得优异成绩的运动员及代表团颁发了10套个人奖项和5套友谊团体奖项。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/22/kt.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F22%2Fkt.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/22/vh.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F22%2Fvh.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F22%2Fct.jpg&q=75"></div>
 
@@ -1076,7 +1060,7 @@ A330neo机队将扩大越捷从亚太到欧洲及更远市场的发展空间，�
 
 (北宁报网）越南宁平省与越南体育联合会、越南体育局12月19日晚在宁平省体育馆联合举办2026年国际体育舞蹈系列赛开幕式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Ftt.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/21/tt.jpg?w=1200&ssl=1&quality=75"></div>
 
 2026年国际体育舞蹈系列赛在宁平省举行。
 
@@ -1100,7 +1084,7 @@ A330neo机队将扩大越捷从亚太到欧洲及更远市场的发展空间，�
 
 （北宁报网）文化产业和旅游领域数字平台及相关倡议的发布，有助于推动数字生态体系建设，拓展市场空间、提升产业价值，宣传推广越南国家形象和越南人民风貌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F21%2Fct.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/21/ct.jpg?w=1200&ssl=1&quality=75"></div>
 
 越共中央总书记、国家主席苏林走访慰问北宁市顺成伤残军人疗养中心
 
@@ -1326,6 +1310,58 @@ A330neo机队将扩大越捷从亚太到欧洲及更远市场的发展空间，�
 
 
 ---
+### 北宁市人民委员会副主席陶清长会见中华全国新闻工作者协会代表团
+
+*2026-12-18*
+
+北宁市人民委员会副主席陶清长会见中华全国新闻工作者协会代表团
+
+（北宁报网）北宁市委常委、市人民委员会副主席陶清长12月18日上午礼节性会见以《中国日报》文教部主任李文莎为团长的中华全国新闻工作者协会代表团。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fquang-canh-buoi-tiep-don.jpg&q=75"></div>
+
+越南新闻工作者协会代表、北宁市新闻工作者协会代表以及若干有关机构和单位的代表参加会见。
+
+北宁市人民委员会副主席陶清长在介绍当地发展概况时表示，北宁市面积超过4700平方公里，人口规模约400万人。2026年地区生产总值（GRDP）增速预计达12.67%，位居全国第二；进出口总额预计达2592.3亿美元，较2025年增长43.2%，走在全国前列。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fdong-chi-dao-thanh-truong-tang-qua-truong-doan-cong-tac.jpg&q=75"></div>
+
+北宁市人民委员会副主席陶清长向李文莎女士赠送东湖民间画。
+
+目前，北宁市外商直接投资（FDI）项目数量超过3700个，注册资金总额近529亿美元，42个工业园区已获投资主张审批和投资者核准，是越南一流工业生产与电子制造中心之一，也是河内首都地区的重要增长极。
+
+本市发展成果取决于中资企业的积极贡献。目前，中国对北宁的投资项目数为1689个，高居首位，注册投资总额近126.3亿美元，在对北宁市投资的47个国家和地区中排名第三，仅次于韩国和新加坡。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fba-ly-van-sa-tang-qua-dong-chi-dao-thanh-truong.jpg&q=75"></div>
+
+李文莎女士向北宁市人民委员会副主席陶清长赠送纪念品。
+
+目前，北宁市正与中国六个地方实施合作协议。本市领导强调，始终重视国际合作，其中包括与中国伙伴的经贸与投资合作关系，同时希望中国投资商继续关注并了解双方拥有潜力和互补性的合作领域。
+
+北宁市领导人高度评价越南新闻工作者协会和中华全国新闻工作者协会对推动两国新闻工作者队伍交流合作的作用；同时认为此次访问是加强经验共享、增进了解、寻求新合作的实际契机。
+
+北宁市希望今后两国新闻媒体机构和新闻工作者协会继续加强业务交流、共享有关数字化转型、人工智能应用、多媒体新闻发展的经验，同时加大各自国家和地方风土人情、经济潜力及合作机遇宣传与推介力度。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fcac-dai-bieu-chup-anh-luu-niem.jpg&q=75"></div>
+
+中华全国新闻工作者协会与陶清长同志及与会代表合影留念。
+
+李雯莎女士在会见中发言时感谢北宁市领导人的隆重、周到接待，同时表示此次访问不仅有助于加强两国新闻工作者之间的交流，也是代该表团深入了解北宁市乃至越南发展情况的契机。
+
+李雯莎女士表示，北宁市的发展与招商引资以及中资企业在当地投资兴业中所取得的成果，特别是京北地区已获联合国教科文组织公认的八项遗产的特色文化价值给她们留下了深刻印象。
+
+值此之际，北宁市领导人与中华全国新闻工作者协会代表团互赠礼品并合影留念。（完）
+
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/kt-copy-1.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/ct3.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/dl.jpg?w=1200&ssl=1&quality=75"></div>
+
+標籤：北宁市人民委员会副主席陶清长会见中华全国新闻工作者协会代表团
+
+
+---
 ### 越南国会主席陈青敏会见印度尼西亚驻越南大使
 
 *2026-12-18*
@@ -1386,9 +1422,9 @@ A330neo机队将扩大越捷从亚太到欧洲及更远市场的发展空间，�
 
 强调完善体制、法律是整个政治体系共同任务，不仅是司法行业，黎明兴总理相信，司法部门将圆满完成被交付任务，为将体制真正打造成为国家动力、资源和竞争优势，推动国家快速、可持续发展作出贡献。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/17/ct1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fct1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/17/vh1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fvh1.jpg&q=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/17/xh-copy-1.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -1450,7 +1486,7 @@ A330neo机队将扩大越捷从亚太到欧洲及更远市场的发展空间，�
 
 <div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/17/kt.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fct2.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/ct2.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/tang-qua.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -1492,9 +1528,9 @@ A330neo机队将扩大越捷从亚太到欧洲及更远市场的发展空间，�
 
 展览将开放至2027年4月15日。(完)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fvh1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/vh1.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F16%2Fkt1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/kt1.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/16/sk.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -1508,7 +1544,7 @@ A330neo机队将扩大越捷从亚太到欧洲及更远市场的发展空间，�
 
 （北宁报网）在革新事业不断向前推进的时代浪潮中，北宁市各族人民、党部和政府共同谱写了属于新时代的发展篇章。从一个传统农业省份起步，北宁正加快实现跨越式发展，朝着半导体产业“据点”和越南领先的创新中心迈进。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F19%2Fkt.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/19/kt.jpg?w=1200&ssl=1&quality=75"></div>
 
 京北地区正进一步巩固其作为高科技工业中心的地位。
 
@@ -1538,7 +1574,7 @@ A330neo机队将扩大越捷从亚太到欧洲及更远市场的发展空间，�
 
 <div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/dl2.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fdong-chi-dao-thanh-truong-tang-qua-truong-doan-cong-tac.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/dong-chi-dao-thanh-truong-tang-qua-truong-doan-cong-tac.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：北宁：打造高科技产业“据点”
 
@@ -1550,7 +1586,7 @@ A330neo机队将扩大越捷从亚太到欧洲及更远市场的发展空间，�
 
 (北宁报网）工业领域的蓬勃发展浪潮将推动2027年越南经济增长率达到11%。随着外国直接投资（FDI）资金流入，以及物流基础设施体系不断完善，这一增长前景正为越南国内工业地产市场奠定基础。
 
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/kt1-copy-1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fkt1-copy-1.jpg&q=75"></div>
 
 据世邦魏理仕（Cushman & Wakefield）发布的《2027年亚太地区工业地产展望报告》（APAC Outlook 2027）预测，工业领域的蓬勃发展浪潮将推动2027年越南经济增长率达到11%。随着外国直接投资（FDI）资金流入，以及物流基础设施体系不断完善，这一增长前景正为越南国内工业地产市场奠定基础。
 
@@ -1576,7 +1612,7 @@ A330neo机队将扩大越捷从亚太到欧洲及更远市场的发展空间，�
 
 <div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/dl2.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fdong-chi-dao-thanh-truong-tang-qua-truong-doan-cong-tac.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/dong-chi-dao-thanh-truong-tang-qua-truong-doan-cong-tac.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：越南工业地产迎来新一轮增长浪潮
 
@@ -1590,7 +1626,7 @@ A330neo机队将扩大越捷从亚太到欧洲及更远市场的发展空间，�
 
 （北宁报网）越南货物进出口总额历史上首次突破1万亿美元大关，标志着贸易规模与经济一体化水平迈上新台阶。在全球贸易动荡加剧、关税政策多变、各市场对进口商品要求不断提高的背景下，所要面临的挑战不仅在于保持增长势头，还在于拓展市场、提升竞争力，巩固越南货在全球供应链中的地位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fkt-copy-1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/kt-copy-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 越南货物进出口总额历史上首次突破1万亿美元大关，标志着贸易规模与经济一体化水平迈上新台阶。在全球贸易动荡加剧、关税政策多变、各市场对进口商品要求不断提高的背景下，所要面临的挑战不仅在于保持增长势头，还在于拓展市场、提升竞争力，巩固越南货在全球供应链中的地位。
 
@@ -1612,46 +1648,10 @@ A330neo机队将扩大越捷从亚太到欧洲及更远市场的发展空间，�
 
 专家认为，突破1万亿美元大关是一个重要里程碑，但巩固成果并提升增长质量才是长期要求。当市场拓展政策与生产能力、原材料自主保障能力及提升国内附加值协同推进时，越南进出口将拥有更加坚实的基础，继续为经济增长作出贡献，同时进一步巩固越南在全球贸易中的地位。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fct3.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/ct3.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fdl.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/dl.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F18%2Fkt1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/kt1.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：进出口总额突破1万亿美元大关 越南巩固贸易地位
-
-
----
-### 2026年经济与2027年展望：越南汽车市场电动化车型渐成主流
-
-*2026-12-18*
-
-2026年经济与2027年展望：越南汽车市场电动化车型渐成主流
-
-(北宁报网）2026年，越南汽车市场呈现出三大显著变化：汽车销量规模持续扩大，品牌间竞争日趋激烈，产品结构向电动化方向转变。
-
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/kt.jpg?w=1200&ssl=1&quality=75"></div>
-
-汽车专家、Otofun论坛管理员成黎表示，2026年市场主要有三大看点：消费规模持续扩大、品牌间竞争愈发激烈以及产品结构向绿色节能方向转型。值得关注的是，中国汽车品牌的深度参与正对长期在越南占据优势地位的日系、韩系和美系车企形成更大压力。特别是2026年，一家中国汽车品牌在越南投资建设的首座汽车制造厂正式竣工，体现出中国车企在越布局从进口分销向投资生产延伸的趋势。
-
-与此同时，产品结构在动力技术方面日益多元化。除燃油车外，纯电动车、混合动力车以及增程式电动车（REEV）不断增多。比亚迪（BYD）越南公司首席执行官武明力透露，2026年前10个月初步数据显示，越南汽车市场同比增长约23%；新能源汽车占据51%的市场份额，高于传统汽车的49%。其中，纯电动车和混合动力车增长超过70%，插电式混合动力车（PHEV）更是增长超过170%。
-
-业内专家认为，鼓励绿色转型的政策、多元化的产品供应以及价格竞争是支撑购买力的重要因素。众多车企推出的优惠、降价以及最高可达100%的车辆登记费补贴等优惠降低了购车成本，而新设计与新技术也进一步带动了购车和换车需求。
-
-根据越南汽车制造商协会（VAMA）、VinFast以及现代成功最新公布的数据，截至2026年11月底，上述三方累计销量达600286辆。其中，VAMA达337587辆，VinFast达220028辆，现代成功达42671辆。上述数据仅反映这三大企业集团的销售情况，尚未涵盖全市场总量。
-
-汽车专家世达预测，在年末降价促销及购置税补贴政策的推动下，2026年全年越南汽车市场总销量在保守情景下可达约65万辆，在乐观情景下有望接近70万辆。
-
-2027年，成黎预计越南汽车市场销量有望较2026年增长约15%至20%。其中，SUV、城市跨界车（Crossover）以及纯电、混动、增程等电动化车型被认为具有较强的市场吸引力。节能车型凭借较低的运营成本，在营运交通客户群体中也具备拓展潜力。
-
-除购买力外，充电基础设施仍是制约纯电动车和增程式电动车普及的挑战。成黎认为，相关基础设施网络需要进一步协调、完善，才能让消费者安心选择和使用电动化车型。明年另一项值得关注的竞争趋势是售后服务。承诺长期投资、拥有完善保修和保养体系的品牌，将在留住客户方面占据优势。
-
-预计2027年越南汽车市场将继续扩大，并加速向节能车型转型。然而，实际增长空间仍将在很大程度上取决于市场购买力、利率水平、电动车配套基础设施以及各品牌的长期竞争力。（完）
-
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/18/ct1.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.baobacninhtv.vn%2FMedias%2F469%2F2026%2F12%2F17%2Fct2.jpg&q=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/img.baobacninhtv.vn/Medias/469/2026/12/17/ct1.jpg?w=1200&ssl=1&quality=75"></div>
-
-標籤：2026年经济与2027年展望：越南汽车市场电动化车型渐成主流

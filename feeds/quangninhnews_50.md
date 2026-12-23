@@ -54,7 +54,7 @@
 
 （本报讯）12月18日，越南广宁市边防部队指挥部代表团与中国广西出入境边防检查总站代表团在芒街一坊举行会谈，就如何协同推进越南芒街与中国东兴智慧国际口岸建设交换意见。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXTdUFOXFBTzk5knkuZUJugXbjySqY5FAHn46h2KyO4Ou/1.jpg.avif"></div><p align="center"><em>1.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXTdUFOXFBTzk5knkuZUJugXbjySqY5FAHn46h2KyO4Ou/1.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>1.jpg</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXduNCWMSbDlq7XUPXgku0R3bjySqY5FAHn46h2KyO4Ou/3.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>3.jpg</em></p>
 
@@ -136,7 +136,7 @@
 
 （本报讯）距离2026年圣诞节仅剩几天，连日来，广宁市鸿基教区约4500名教民正忙着装饰家园和教堂，为迎接一个平安、温馨的圣诞节做准备。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q-Q7NUDyFtSwrqRGqVo64QR0G8GDzJIqkFKybBKr1UKqeMlWy2xHP8sFeX4M2YnHMx8mgSOvucFKEragjPHKqjWSeFPoYrS_SCltsN6j1YtJw/2295297-z6154610950634-9a5b9bb77ccd0c5cb4609662cac971e4-14550422.jpg.avif"></div><p align="center"><em>2295297-z6154610950634-9a5b9bb77ccd0c5cb4609662cac971e4-14550422.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q-Q7NUDyFtSwrqRGqVo64QR0G8GDzJIqkFKybBKr1UKqeMlWy2xHP8sFeX4M2YnHMx8mgSOvucFKEragjPHKqjWSeFPoYrS_SCltsN6j1YtJw/2295297-z6154610950634-9a5b9bb77ccd0c5cb4609662cac971e4-14550422.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>2295297-z6154610950634-9a5b9bb77ccd0c5cb4609662cac971e4-14550422.jpg</em></p>
 
 下龙市鸿基教堂忙着装饰，为迎接圣诞节的到来做好准备。
 
@@ -250,7 +250,7 @@
 
 广西艺术团表演舞蹈《春江水》。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXTdUFOXFBTzk5knkuZUJugWK5lFiZLK37ImQAynmG_lDecTiu4mFV4_cgITw3Q_IDw/1d0a1282-11zon.jpg.avif"></div><p align="center"><em>1d0a1282-11zon.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXTdUFOXFBTzk5knkuZUJugWK5lFiZLK37ImQAynmG_lDecTiu4mFV4_cgITw3Q_IDw/1d0a1282-11zon.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>1d0a1282-11zon.jpg</em></p>
 
 广西艺术团表演民族器乐合奏《火之舞》。
 
@@ -486,7 +486,7 @@ Halong Sailing Festival 2026
 
 （本报讯）根据广宁市人民议会刚刚通过的决议，广宁市将在每年两个特殊日子，即11月23日越南文化遗产日和11月24日越南文化日，对部分名胜古迹、文化设施及博物馆实行免门票政策。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q--6b0Pyu1gpxfFkv7jcxib018YuCYe8zZrxa8kutluCqgrAYEKxHMXJGy5OEpseHkVsuRSWola2fCCU6bkJfAU/2389654-wtm-b31d27cdd71664d4fba5521db460c05e.jpg.avif"></div><p align="center"><em>2389654-wtm-b31d27cdd71664d4fba5521db460c05e.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-gRGo9u9okZ5a52P-Z-8Q--6b0Pyu1gpxfFkv7jcxib018YuCYe8zZrxa8kutluCqgrAYEKxHMXJGy5OEpseHkVsuRSWola2fCCU6bkJfAU/2389654-wtm-b31d27cdd71664d4fba5521db460c05e.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>2389654-wtm-b31d27cdd71664d4fba5521db460c05e.jpg</em></p>
 
 该政策适用于国内外游客，涵盖由地方管理的多个景点，包括下龙湾、拜子龙湾、广宁博物馆以及沙尾边境宣传信息建筑群。其中，安子名胜遗迹区将继续实行免费参观政策，直至2028年底。该决议自2026年12月18日起生效，旨在为游客提供更多接触和体验文化遗产及历史价值的机会，同时传播热爱文化遗产的理念，提高社区保护和传承文化遗产的意识。
 
@@ -586,7 +586,7 @@ Halong Sailing Festival 2026
 
 要品尝这份独特的风味，最有趣的莫过于亲自挑选、采摘。穿行在一行行橙树之间，游客可以挑选饱满的果实，亲手摘下后直接在果园里品尝。对于带孩子出游的家庭来说，这也是一次亲近自然的好机会。孩子们既能观察橙树的生长特点，了解果农日常如何照料果树，也能亲身体验采摘的乐趣，感受丰收的喜悦。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXQR1YY2GK35-jfptAzEqLIy00FXX_aP9Pwim-XLaAXut/588-11zon.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>588-11zon.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXQR1YY2GK35-jfptAzEqLIy00FXX_aP9Pwim-XLaAXut/588-11zon.jpg.avif"></div><p align="center"><em>588-11zon.jpg</em></p>
 
 游客一家人在橙园里露营，享受悠闲时光。
 
@@ -644,7 +644,7 @@ Halong Sailing Festival 2026
 
 在实地巡逻中，双方执行了从1374号界碑至1377号界碑的巡逻任务，依法查处在北仑河口水域活动的“三无”船舶（无船名船号、无船舶证书、无船籍港）；严厉打击非法出入境、走私以及非法跨境运输货物等违法犯罪活动。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZmVSKvDINvgON2kCNpaXwJ4ETEZxyrM05tEa3UBHews/a3.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>a3.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZmVSKvDINvgON2kCNpaXwJ4ETEZxyrM05tEa3UBHews/a3.jpg.avif"></div><p align="center"><em>a3.jpg</em></p>
 
 巡逻人员在1377号界碑处进行检查。
 
@@ -962,7 +962,7 @@ Halong Sailing Festival 2026
 
 下午4时起，水面上的阳光渐渐柔和，陆门两岸也随之迎来一天中由白昼转入傍晚的时光。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdT5dqEA3UniTHZ4aet4ja7Tyh_0O7tOM3IItGAgEB-0/anh-8195.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>anh-8195.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdT5dqEA3UniTHZ4aet4ja7Tyh_0O7tOM3IItGAgEB-0/anh-8195.jpg.avif"></div><p align="center"><em>anh-8195.jpg</em></p>
 
 晴空之下，拜寨桥、缆车系统和太阳摩天轮将海湾两岸连接起来，共同构成一道亮丽的风景。
 
@@ -1412,7 +1412,7 @@ Con Ong－Hòn Nét港区的物流作业。
 
 （本报讯）在2027年亚太经合组织（APEC）越南年期间，广宁市将承办两场重要的部长级会议，分别为预计于2027年9月举行的APEC中小企业部长级会议，以及预计于2027年10月举行的APEC财长会。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXSEihxsuBAUK3lEiIXQkfutenZjh-dq4oGIlm2UGkg2DbDfyU0i6rcmYgRQg6gcOcA/1795157401520-apec-6766-jpg.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>1795157401520-apec-6766-jpg.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXSEihxsuBAUK3lEiIXQkfutenZjh-dq4oGIlm2UGkg2DbDfyU0i6rcmYgRQg6gcOcA/1795157401520-apec-6766-jpg.jpg.avif"></div><p align="center"><em>1795157401520-apec-6766-jpg.jpg</em></p>
 
 代表们在广宁实地考察各场会议相关活动的举办场地。
 

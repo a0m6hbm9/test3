@@ -1,3 +1,23 @@
+### Philippines Congress confirms Sotto as new VP
+
+*2026-12-23 15:59*
+
+added by RTHK
+
+Philippines Congress confirms Sotto as new VP
+
+2026-12-23 HKT 15:59
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882595_1_20261223155921.jpg&q=75"></div>
+
+Senator Vicente "Tito" Sotto gestures after his confirmation to become Vice President of Philippines, replacing Sara Duterte following her conviction. Photo: Reuters
+
+The Philippine Senate and House of Representatives on Wednesday confirmed President Ferdinand Marcos Jr.’s vice presidential nominee to replace Sara Duterte after an impeachment court expelled her on a charge of amassing unexplained wealth. The two chambers of Congress, which is dominated by Marcos’ allies, swiftly confirmed the nomination of Sen. Vicente Sotto III. Several legislators cited the new vice president’s extensive political experience and image as a consensus-builder. The choice of a political ally by Marcos, who has less than two years left in office, allows him to consolidate power after his stormy ties with Duterte, who was removed from office on December 17 and permanently banned from holding a government position. Philippine Senate President Sherwin Gatchalian hailed the 78-year-old Sotto as “one of our most experienced, one of our most hard-working and a unifier here in the Senate.” Sotto, who thanked his congressional colleagues ahead of taking the oath of office Thursday, is the longest-serving senator in Philippine history and once served as president of the 24-member Senate. Sotto was a former TV comedy host and actor before entering politics. He was elected vice mayor of suburban Quezon City in the capital region in 1988. He was later elected to a seat in the 24-member Senate, where he served five terms. In 2022, he ran for vice president but lost to Duterte. Sotto was one of 15 senators who, sitting as an impeachment court, found Duterte guilty of amassing unexplained wealth and falsely declaring her assets and net worth in recent years. She became the highest-ranking official in the Philippines to lose her post through impeachment. The House of Representatives impeached Duterte in May on charges of unexplained wealth, misuse of confidential state funds, bribery and a public threat to have Marcos, his wife and a former House speaker assassinated if she herself were killed. She has denied any wrongdoing. Duterte said on Friday she would comply with the ruling and asked her followers not to protest to avoid violence. Duterte, however, said the vice presidency was stolen from her as part of what she regarded as political attacks, but she would wait for her lawyers’ recommendations on what to do next. The 48-year-old lawyer and daughter of former president Rodrigo Duterte said she would focus on fighting corrupt politicians. The verdict against Sara Duterte dealt a crushing blow to her plan to run for president in 2028, when Marcos’ six-year term ends. She had been regarded as a front-runner to replace Marcos, her running mate in the 2022 election before their alliance fell apart and gave way to a bitter rivalry between two of the country’s most influential political clans. Duterte and her father still command considerable public support despite his arrest last year and handover to the International Criminal Court, which has put him on trial in The Hague for alleged crimes against humanity over his bloody anti-drug crackdown while in office. (AP)
+
+Edited by Tony Sabine
+
+
+---
 ### Japan firms fined for illegal critical mineral export
 
 *2026-12-23 15:26｜Tony Sabine*
@@ -692,7 +712,7 @@ Privacy Commissioner Ada Chung said on Tuesday that administrative fines under a
 
 *2026-12-22 15:32｜Robert Yeap*
 
-added by RTHK START OF SmartSource Data Collector TAG END OF SmartSource Data Collector TAG
+added by RTHK
 
 Party calls for all-out effort in quake-hit Gansu
 
@@ -700,7 +720,9 @@ Party calls for all-out effort in quake-hit Gansu
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882463_1_20261222150450.jpg&q=75"></div>
 
-Xi Jinping chaired the Politburo meeting on quake relief for Gansu. File photo: Xinhua
+Xi Jinping chaired the meeting on quake relief for Gansu. File photo: Xinhua
+
+Xi Jinping, general secretary of the Communist Party of China Central Committee, on Tuesday chaired a meeting of the Standing Committee of the Political Bureau of the CPC Central Committee to discuss and plan earthquake relief efforts in northwest Gansu Province. The meeting called for all-out efforts to treat every injured person and ensure the adequate supply of urgently needed medicines, medical equipment and other medical resources. Every effort must be made to minimise deaths and disabilities resulting from injuries, it said. The meeting urged proper arrangements for those affected by the earthquake and the delivery of sufficient relief supplies to meet their basic needs. It also called for special care for the elderly and children to ensure that all those affected stay safe and warm through the winter. A 5.8-magnitude earthquake struck Huining county in Gansu on December 14, leaving 62 people dead. (Xinhua)
 
 Edited by Altis Wong
 
@@ -967,25 +989,5 @@ Roberto Martinez takes over as USA coach
 Martinez succeeds Mauricio Pochettino, who left to manage Manchester United. File photo: Reuters
 
 Former Portugal and Belgium coach Roberto Martinez is taking charge of the United States men's national team, US Soccer announced on Monday. Martinez replaces Mauricio Pochettino, who left to join Manchester United in November, months after signing a contract extension. The Spaniard, who managed Swansea, Wigan and Everton before venturing into international management with Belgium in 2016, has been out of a job since leading Portugal to the round of 16 at this year's World Cup. The next World Cup will be hosted by Spain, Portugal and Morocco in 2030. "Martinez, 53, arrives with an impressive international resume," said a US Soccer statement. "Martinez will now bring that experience and winning pedigree to the USMNT as the programme turns toward 2030." Martinez guided Belgium to No. 1 in the world rankings and a World Cup third place. He led Portugal to the 2025 Uefa Nations League title. Portugal fell to Spain in the round of 16 at the World Cup in July. Pochettino's US team were knocked out at the same stage by Belgium. "I am incredibly excited and grateful for the opportunity to lead the US Men's National Team and work to continue the growth of US Soccer at all levels," Martinez said in a US Soccer press release. "My family and I are looking forward to moving to Atlanta and making the United States our home." US Soccer said that Martinez would also work with women's team coach Emma Hayes "to contribute to US Soccer's broader efforts to grow the game at all levels of play." The United States' next fixture will be against Mexico in the semi-finals of the Concacaf Nations League in Los Angeles on March 25. Martinez had been linked with coaching Qatar in recent weeks. He had reportedly long coveted the United States job, and emerged as the front-runner from a list of candidates that included former Germany and Bayern Munich coach Julian Nagelsmann and Nashville SC coach BJ Callaghan. (AFP)
-
-Edited by Cecil Wong
-
-
----
-### Ten-man Villa survive VAR chaos to beat Chelsea
-
-*2026-12-22 07:49*
-
-added by RTHK
-
-Ten-man Villa survive VAR chaos to beat Chelsea
-
-2026-12-22 HKT 07:49
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882399_1_20261222061804.jpg&q=75"></div>
-
-The contest at Stamford Bridge was marked by a chaotic second half filled with red-card and VAR drama. Photo: Reuters
-
-Brazilian winger Alysson scored twice and had a red card overturned as 10-man Aston Villa beat Chelsea 2-0 in a chaotic clash on Monday to extend their unbeaten Premier League run to 12 games. The home side twice had goals ruled out by VAR as they failed to take advantage of a sending-off for midfielder Joao Gomes 10 minutes after the half-time break. Midway through the second period Villa were briefly down to nine men when Alysson was shown a straight red card after bringing down Pep Chavarria but it was downgraded to a yellow after a VAR check. Chelsea poured forward in the desperate search for a goal but Villa held firm. Unai Emery's new-look side took just one point from their first four games this season but are playing with confidence and swagger as they push for a Champions League spot. The victory lifts Villa, unbeaten away in the Premier League since their first game of season, up to seventh in the table. The game in London pitted a number of former teammates against each other. Villa opened the scoring in the ninth minute when former Chelsea forward Nicolas Jackson fed John McGinn on the edge of the area, who in turn found Johan Manzambi on the left with a neat first-time pass. The Swiss forward swung in a cross to the back post, where Alysson leapt above Chavarria to head past goalkeeper Emiliano Martinez. Chelsea found their feet and former Villa forward Morgan Rogers registered their first shot on target with half an hour gone, goalkeeper Zion Suzuki tipping his curler behind. The home team dominated possession but Villa continued to threaten on the break and they doubled their lead in the 37th minute. Manzambi beat Estevao on the left and found Alysson, who controlled a ball that was just behind him to rifle home his fourth goal in two games. Veteran Chelsea forward Danny Welbeck, who had been a bystander in the first half, had the ball in the net early in the second period but the goal was ruled out for offside after a VAR check. The game changed complexion 10 minutes after half time when Villa's Gomes was sent off for a second bookable offence, a late foul on Moises Caicedo, prompting a furious reaction from Emery on the touchline. Chelsea boss Xabi Alonso introduced Cole Palmer and Joao Pedro, who had not played for two months. More drama followed almost immediately as 20-year-old Alysson was shown a straight red card. But referee John Brooks was sent to the TV monitor by VAR and downgraded the red to a yellow, ruling that it was not serious foul play. Ten minutes later Pedro appeared to have given Chelsea late hope when he tapped home but the goal was again ruled out for another narrow offside following a VAR check. Chelsea, packed with forward power, kept pushing but 10-man Villa survived 10 minutes of stoppage time. The inconsistent Blues, freescoring but porous at the back, will spend Christmas 10th in the table. (AFP)
 
 Edited by Cecil Wong

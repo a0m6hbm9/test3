@@ -2,19 +2,19 @@
 
 *2026-12-23 15:40｜廖文琪*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-file-1798011607.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-file-1798011607.webp&q=75"></div>
 
 【生活中心／台中報導】 台中 6位農友今日獲林保署頒發 友善石虎 農作標章，台中自2022年至今已累計44位農友通過認證，共同營造逾82公頃的友善農地。今年 保育共生地 再增11位農友申請，顯見近年農業生產的生態獲農友認同，林保署也鼓勵民眾消費支持友善農友，選購友善石虎農作標章的農產品。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-4-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>桃竹苗4千公頃金黃花海 油菜、向日葵接力迎新春</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-4-1.webp&q=75"></div><p align="center"><em>桃竹苗4千公頃金黃花海 油菜、向日葵接力迎新春</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-1-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>保存葉金萬派木工藝與蘇派交趾陶 苗栗「西湖天福宮」登錄歷史建築</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-1-1.webp&q=75"></div><p align="center"><em>保存葉金萬派木工藝與蘇派交趾陶 苗栗「西湖天福宮」登錄歷史建築</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-6-e1798008657865.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>今日頒發友善石虎農作標章予新通過認證的6位農友，肯定農友採行友善耕作方式，為石虎及其他野生動物營造安全的生活環境。林保署台中分署提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-6-e1798008657865.webp&q=75"></div><p align="center"><em>今日頒發友善石虎農作標章予新通過認證的6位農友，肯定農友採行友善耕作方式，為石虎及其他野生動物營造安全的生活環境。林保署台中分署提供</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-file-1798007808.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>林保署邀請民眾選購友善石虎農作標章產品，以日常消費支持友善農友。林保署台中分署提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-file-1798007808.webp&q=75"></div><p align="center"><em>林保署邀請民眾選購友善石虎農作標章產品，以日常消費支持友善農友。林保署台中分署提供</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-oecm.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>農友田家瑞架設自動相機，記錄田區的野生動物，石虎現蹤成為生態紀錄中的亮點，相關資料亦為申請OECM的佐證之一。田家瑞提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-oecm.webp&q=75"></div><p align="center"><em>農友田家瑞架設自動相機，記錄田區的野生動物，石虎現蹤成為生態紀錄中的亮點，相關資料亦為申請OECM的佐證之一。田家瑞提供</em></p>
 
 林保署台中分署今日在東勢林業文化園區舉辦「友善石虎邁向共生－2026臺中友善石虎農作標章頒布會」，頒發標章及證書予今年新取得認證的6位農友；現場同步展示友善石虎農作標章產品、農場生態影像及保育成果，及友善農產食材製作特色餐點，展現農友在友善耕作、農場經營及生態保育的多元實踐。
 
@@ -62,15 +62,15 @@
 
 *2026-12-23 14:15｜廖文琪*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-1-1.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-1-1.webp&q=75"></div>
 
 【客庄中心／苗栗報導】 苗栗縣 西湖 鄉金獅村的天福宮，保存蘇派交趾陶名匠朱朝鳳及朱文淵父子的泥塑、廣東大埔刻花匠師楊玉書神龕，及神龕牌樓木雕、大木匠師葉金萬拜殿藻井等具高度藝術價值的代表作品，苗栗縣府於18日召開古蹟歷建審議會議後，將天福宮登錄為 歷史建築 ，再為地方添一認識重要工藝技術及信仰記憶之 文化資產 。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-file-1797929739.webp&q=75"></div><p align="center"><em>巨型甜甜圈、絞碎紙堆迷宮！桃園兒美館「巴魯巴的謎題」開展 18歲以下免費逛</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/07/2026-07-21-1-2.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客庄老屋榮耀！姜阿新基金會、大溪蘭室獲國家文化資產保存獎</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-21-1-2.webp&q=75"></div><p align="center"><em>客庄老屋榮耀！姜阿新基金會、大溪蘭室獲國家文化資產保存獎</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-22.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>西湖天福宮22日通過文資審議會議，正式登錄為苗栗縣歷史建築。苗栗縣政府提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-22.webp&q=75"></div><p align="center"><em>西湖天福宮22日通過文資審議會議，正式登錄為苗栗縣歷史建築。苗栗縣政府提供</em></p>
 
 苗栗縣政府於12月18日召開今年度第2次苗栗縣古蹟歷史建築紀念建築聚落建築群審議會，經討論後決議，登錄歷史建築「西湖天福宮」等1件文化資產。
 
@@ -90,15 +90,15 @@
 
 *2026-12-23 14:14｜廖文琪*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-4-1.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-4-1.webp&q=75"></div>
 
 【生活中心／綜合報導】 桃竹苗 地區二期稻作後的農田，即將在12月底至1月迎來盛開的金黃 花海 ，農糧署北區分署免費提供油菜、向日葵等 綠肥 種子，在 新屋 、 楊梅 、 新豐 、 湖口 、 苑裡 、 通霄 、 後龍 等約4000公頃休耕田栽種，除增加土壤有機質、蜜蜂冬季優質蜜源，也美化農村帶動觀光，創造多贏效益。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-2026-35ai-1.webp&q=75"></div><p align="center"><em>桃園草莓季開跑！35家草莓農場地圖AI即時看果況</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-2026-1-0.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>記錄人物故事與產業變遷 新竹縣《細說峨眉》等3本新書亮相</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-2026-1-0.webp&q=75"></div><p align="center"><em>記錄人物故事與產業變遷 新竹縣《細說峨眉》等3本新書亮相</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-file-1797996938.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>農業部農糧署鼓勵農民善用冬季農田休耕期間栽培綠肥作物，目前北部桃竹苗地區種植的向日葵陸續形成金黃色花海，成為冬季農田美景。農糧署提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-file-1797996938.webp&q=75"></div><p align="center"><em>農業部農糧署鼓勵農民善用冬季農田休耕期間栽培綠肥作物，目前北部桃竹苗地區種植的向日葵陸續形成金黃色花海，成為冬季農田美景。農糧署提供</em></p>
 
 農業部農糧署為鼓勵農民善用冬季農田休耕期間栽培綠肥作物，每年免費提供種子，目前北部桃竹苗地區種植的向日葵、油菜等綠肥陸續形成金黃色花海，成為冬季農田美景；農民可至鄉（鎮、市）農會免費領取，種類包括油菜、埃及三葉草、苕子、向日葵及蕎麥等。
 
@@ -188,17 +188,17 @@
 
 *2026-12-23 12:12｜蔡依璇*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-2026-1-1.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-2026-1-1.webp&q=75"></div>
 
 【客庄中心／綜合報導】客家委員會補助新竹北埔鄉立圖書館空間改造，翻新使用20餘年的館內空間，並新增客家書籍典藏區及兒童客語說故事專區。客委會主委古秀妃表示，期盼圖書館未來持續充實客家藏書，吸引大小朋友培養閱讀習慣、提升素養，讓社會更加美好良善，並鼓勵北埔學子從小認識家鄉文學家 龍瑛宗 。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-2026-1-0.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>記錄人物故事與產業變遷 新竹縣《細說峨眉》等3本新書亮相</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-2026-1-0.webp&q=75"></div><p align="center"><em>記錄人物故事與產業變遷 新竹縣《細說峨眉》等3本新書亮相</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-1-1.webp&q=75"></div><p align="center"><em>彭莉惠／新族群性之後：從「被認同」到「被選擇」 回應蕭新煌教授</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-2-4-0.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>北埔鄉立圖書館4樓設置客家書籍典藏專區，讓民眾透過閱讀認識客家文化與在地歷史。客委會提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-2-4-0.webp&q=75"></div><p align="center"><em>北埔鄉立圖書館4樓設置客家書籍典藏專區，讓民眾透過閱讀認識客家文化與在地歷史。客委會提供</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-4-0-e1797993139699.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客委會古秀妃主委致詞表示，鼓勵在地學子從小閱讀龍瑛宗作品，認識家鄉文學家。客委會提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-4-0-e1797993139699.webp&q=75"></div><p align="center"><em>客委會古秀妃主委致詞表示，鼓勵在地學子從小閱讀龍瑛宗作品，認識家鄉文學家。客委會提供</em></p>
 
 北埔鄉立圖書館於2004年遷至北埔街90號多功能綜合性大樓4、5樓現址，該大樓是北埔市街最高的建築，館內格局方正、採光及通風良好，從5樓還可遠眺秀巒山、俯瞰老街景致，擁有良好的地理環境。
 
@@ -206,9 +206,9 @@
 
 此次改造範圍包括1樓入口意象設置及大門梯廳美化，4樓則規劃客家書籍典藏專區及溫馨的兒童客語說故事專區，未來故事媽媽將透過生動的故事及親切的客語陪伴孩子成長。此外，館內也設有電腦化流通服務櫃台，提供辦證及圖書借還服務，打造不同年齡層都能使用的閱讀空間。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-3-0.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新竹縣北埔鄉立圖書館完成空間改造，新增兒童客語說故事專區。客委會提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-3-0.webp&q=75"></div><p align="center"><em>新竹縣北埔鄉立圖書館完成空間改造，新增兒童客語說故事專區。客委會提供</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-5-0.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>北埔鄉立圖書館另設有電腦化流通服務櫃臺，提供辦證及圖書借還服務。客委會提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-5-0.webp&q=75"></div><p align="center"><em>北埔鄉立圖書館另設有電腦化流通服務櫃臺，提供辦證及圖書借還服務。客委會提供</em></p>
 
 「北埔是具有深厚歷史底蘊的客庄，也是客家先民展現保衛鄉土精神的重要場域。」古秀妃指出，清朝時期，河洛人與客家人攜手合資開墾，並以金廣福公館為重要據點，逐步開拓大隘地區，奠定北埔、寶山、峨眉等地的發展基礎；日本時代，客家先民積極投入抗日行動，其中姜紹祖年僅20歲便勇敢抗日，展現堅毅不屈的精神，並孕育出攝影家鄧南光、文學家龍瑛宗等重要文化人才，為台灣留下珍貴文化資產。
 
@@ -250,7 +250,7 @@
 
 *2026-12-23 11:01｜李宥妍*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-5.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-5.webp&q=75"></div>
 
 【生活中心／綜合報導】運動部「揮汗有禮延續活動」抽籤直播，抽出超過5萬名「500元運動幣」得主，同時公布明（2027）年全新運動任務方案，鼓勵國人持續規律運動。
 
@@ -258,15 +258,15 @@
 
 「揮汗有禮延續活動」22日舉辦抽獎直播，抽籤嘉賓由奧運羽球雙金得主王齊麟擔任，從取得金級證書的民眾中抽出5萬1147名的2027年「500元運動幣」得主，只要取得金級證書且身分證字號末兩碼為「07、09、13、29、41、47、55、75、80」者，可於2027年1月18日上午10時起至 活動官網 領取，並至合作店家消費抵用。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-1638x2048-wmkn-653858697292-0.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-1638x2048-wmkn-653858697292-0.webp&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-070913294147557580.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>運動部邀請臺灣羽球國手王齊麟擔任「揮汗有禮」抽籤嘉賓。運動部提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-070913294147557580.webp&q=75"></div><p align="center"><em>運動部邀請臺灣羽球國手王齊麟擔任「揮汗有禮」抽籤嘉賓。運動部提供</em></p>
 
 運動部也公布明年揮汗有禮方案，從1月18日起跑，全年劃分為4季、每季12週，完成每週任務即可領取50元運動幣（每季限量200萬份，發完為止）。每週任務可從「單次運動30分鐘以上」、「單日累積8000步以上」、「單次健走或跑步5公里以上」、「單次騎自行車15公里以上」中擇一完成並上傳紀錄。
 
 此外，為鼓勵高齡者運動，2027年特別針對65歲以上長者調降部分任務門檻，單日步數調整為6000步以上、單次健走或跑步3公里以上、單次騎自行車10公里以上，而單次運動時間維持30分鐘以上。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-2026-12-22-163153.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-2026-12-22-163153.webp&q=75"></div>
 
 2027年同步推出不限名額的分級數位榮譽證書，依每週運動頻率分為「一般組」（每週至少上傳1次）及「專業組」（每週至少上傳3次）。各季期滿後獨立結算，累計通過審查達5週、7週及9週者，分別核發銅級、銀級及金級證書。累積四季收集之證書可拼組成一張完整的專屬圖樣。憑證書可至合作店家享有「做運動」、「看比賽」及「添裝備」等分級專屬優惠，實際優惠依各季及店家公告為準。
 
@@ -566,23 +566,23 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 *2026-12-23 10:17｜李宥妍*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-file-1797930231.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-file-1797930231.webp&q=75"></div>
 
 【生活中心／綜合報導】看見・齊柏林基金會推動「環境台灣」校園環境教育推廣計畫，繼雲林、嘉義、苗栗、彰化及台南後，進一步推展至東部，10月分別在花蓮、台東舉辦開幕活動，邀集兩地10所國小展現環境教育成果。參與學生運用AI工具輔助撰寫導覽稿、認識在地農產，也透過戲劇、桌遊及繪本探索自然生態與地方歷史，將課堂所學轉化為多元創作，分享自己對環境的觀察與對家鄉的認識。
 
 康博集團永續長李森斌於台東場開幕活動致詞時表示，花蓮與台東擁有豐富且珍貴的自然環境，當地孩子的生活也與土地、自然有著深厚連結。他期盼透過環境台灣計畫，讓孩子學習與自然生態共存，同時將更多元的教育資源帶入偏鄉，活化在地學習機會。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-file-1797930227.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在「環境台灣」花蓮開幕式中，小朋友向康博集團永續長李森斌展示學習成果。看見·齊柏林基金會提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-file-1797930227.webp&q=75"></div><p align="center"><em>在「環境台灣」花蓮開幕式中，小朋友向康博集團永續長李森斌展示學習成果。看見·齊柏林基金會提供</em></p>
 
 花蓮佳民國小學生透過資料蒐集，並運用AI輔助整理導覽內容，從展覽中挑選印象深刻的語句，練習向來賓分享所學；卓溪國小將山林保育融入校園生活，透過校園半戶外廊道的主題展覽，讓環境教育成為日常的一部分。
 
 嘉里國小透過「穿越時空」的創意構想，設計海洋探索導覽，讓環境解說更具趣味；月眉國小學生跟著地方長輩認識特色農產「火蔥」，從家鄉文化與食農教育認識土地；西寶國小則從校園落葉去化問題出發，將落葉轉化為堆肥與清潔酵素，尋找環境議題的實踐方式。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-file-1797930225.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在「環境台灣」花蓮開幕式中，小導覽員向大家呼籲來自台灣海洋的警訊。看見·齊柏林基金會提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-file-1797930225.webp&q=75"></div><p align="center"><em>在「環境台灣」花蓮開幕式中，小導覽員向大家呼籲來自台灣海洋的警訊。看見·齊柏林基金會提供</em></p>
 
 台東海端國小從山林觀察出發，製作動物避寒習性主題小書、手作森林鳥窩、3D列印獨角仙，並繪製植物分布圖；泰源國小透過四張主題海報介紹家鄉馬武窟溪的自然生態；興隆國小以戲劇呈現漁業廢棄物對海洋生物的危害。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-file-1797930229.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在「環境台灣」台東開幕式中，興隆國小以戲劇呈現漁業廢棄物對海洋生物的危害。看見·齊柏林基金會提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-file-1797930229.webp&q=75"></div><p align="center"><em>在「環境台灣」台東開幕式中，興隆國小以戲劇呈現漁業廢棄物對海洋生物的危害。看見·齊柏林基金會提供</em></p>
 
 三仙國小將城鄉發展議題融入自製桌遊，讓環境知識轉化為互動體驗；光明國小則透過表演及中、英語繪本朗讀，介紹台東糖廠的產業歷史，重溫鳳梨盛產、加工外銷的地方記憶，讓孩子從創作中認識家鄉的發展。
 
@@ -596,17 +596,17 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 *2026-12-23 10:16｜洪藝晅*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-20261-1-0.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-20261-1-0.webp&q=75"></div>
 
 【生活中心／綜合報導】2027學科能力測驗（學測，2027年1月22日至1月24日）正式倒數一個月，不僅應試的高三生緊張，許多家長也面臨焦慮。心理師建議，家長現階段應「少問、多理解和陪伴」，與其頻繁追問成績，不如煮頓好吃的、陪伴孩子一起散步抒壓，協助維持生活節奏，至於家長的自身壓力紓解，則可向同為家長的同儕傾訴，千萬不要把情緒轉嫁給孩子。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/07/2026-07-08-00586f43399032cf5e194299809bbc4f.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027學科能力測驗（學測，2027年1月22日至1月24日）正式倒數一個月。新北教育局提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-08-00586f43399032cf5e194299809bbc4f.webp&q=75"></div><p align="center"><em>2027學科能力測驗（學測，2027年1月22日至1月24日）正式倒數一個月。新北教育局提供</em></p>
 
 象家園心理諮商所諮商心理師謝昀融指出，考前最後階段，家長往往壓力也很大，看到孩子多看了幾分鐘電視，就忍不住脫口而出：「怎麼還不去讀書。」其實學生還是需要休息和調適，看電視時也會有罪惡感，家長此時看似關心的一句話，可能適得其反。
 
 謝昀融表示，考試只剩一個月，成績往往已成定局，家長追問功課幫助有限，反而容易疊加罪惡感與衝突。她建議家長，可以煮頓好吃的、關心保暖、陪孩子在空檔散步、運動，或買份小點心、冰淇淋創造「小確幸」，都比不斷「追問功課」有更正面的效果。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-woman-feeling-stressed-with-a-man-arguing-2026-09-22-23-32-05-utc.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>心理師表示，學生還是需要休息和調適，家長此時看似關心的一句話，可能適得其反。資料圖源envato</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-woman-feeling-stressed-with-a-man-arguing-2026-09-22-23-32-05-utc.webp&q=75"></div><p align="center"><em>心理師表示，學生還是需要休息和調適，家長此時看似關心的一句話，可能適得其反。資料圖源envato</em></p>
 
 謝昀融指出，近來接到一些案例，有學生在高壓下出現砸門等發洩行為；建議家長「冷處理」，避免把焦慮直接丟回孩子身上，如果憋著不說很痛苦，可以找自己的「同溫層」、同是家長的同儕傾訴。
 
@@ -774,7 +774,7 @@ Facebook 短片以「移工補助33萬」為題，轉載中天新聞畫面；新
 
 財政部尚未公布「普發現金 1 萬元」的具體登記與領取時程，網傳圖卡皆非官方資訊。
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiNi62NsS2QuybgfiXR2FRtoZGrxlT_OUHGCSpxaysRq7mgrn6K_XKcU4r-SaytSeoEY1hDef2_0qRIoEEy-9eSwHewEBGxESUDZxdD6Kj7sHxKCGRrebADaJfN4KUdgN9MG5VPbw63F4seBVkNo184vi71uNnQpjrGX2VeFElgDAI9kFQeInGWYuCdVfM/s1600/social-cover-1797849412585.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiNi62NsS2QuybgfiXR2FRtoZGrxlT_OUHGCSpxaysRq7mgrn6K_XKcU4r-SaytSeoEY1hDef2_0qRIoEEy-9eSwHewEBGxESUDZxdD6Kj7sHxKCGRrebADaJfN4KUdgN9MG5VPbw63F4seBVkNo184vi71uNnQpjrGX2VeFElgDAI9kFQeInGWYuCdVfM%2Fs1600%2Fsocial-cover-1797849412585.png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEi9ogEWv8s9Z6JDe1EVA61gRDDW6vouspkL3SmpdRAtOPWhRww-xWRosJPaU0XYJReMPIuaJD0lot8aM6o4Hh92nTUuFvXkie7jHSmMoUuzNJp6zd1OlNP6V8vt4YpQI_8XFmOMtsbrThMZ0lMt9n29JksqyrnUt8DtRB0QiNVRD5YK-3go-xajKkwJkoI%2Fs1600%2Fimage2.jpg&q=75"></div>
 
@@ -850,7 +850,7 @@ Facebook 短片以「移工補助33萬」為題，轉載中天新聞畫面；新
 
 *2026-12-21 14:00｜蔡依璇*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-600.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-600.webp&q=75"></div>
 
 【客庄中心／綜合報導】台北市政府客家事務委員會舉辦「我們在一起了，說自家的故事」音樂會20日在台北表演藝術中心球劇場落幕，吸引600多名觀眾到場。活動以「後生文學×音樂創作」為主題，由米莎、邱淑蟬等6組音樂團隊在金曲製作人黃培育統籌下，將8位後生文學獎得主分享的生命故事及地方風土轉化為8首歌曲，唱出當代後生對客家文化的多元詮釋。
 
@@ -858,17 +858,17 @@ Facebook 短片以「移工補助33萬」為題，轉載中天新聞畫面；新
 
 由邱淑蟬創作的〈命書〉則是她與後生創作者廖育辰初見面時，兩人都正經歷親人離世的傷痛，相似的生命處境，讓文學與音樂的共振有了更深層的情感交集。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-s-20308018-0-0.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>台北市客委會20日在台北表演藝術中心球劇場舉辦「我們在一起了，說自家的故事」音樂會，結合後生文學與音樂創作，吸引600名觀眾到場。台北市客委會提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-s-20308018-0-0.webp&q=75"></div><p align="center"><em>台北市客委會20日在台北表演藝術中心球劇場舉辦「我們在一起了，說自家的故事」音樂會，結合後生文學與音樂創作，吸引600名觀眾到場。台北市客委會提供</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-s-20308012-0-0.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>歌手透過音樂演繹後生創作者筆下的生命故事，唱出家庭記憶、世代情感與客家文化。台北市客委會提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-s-20308012-0-0.webp&q=75"></div><p align="center"><em>歌手透過音樂演繹後生創作者筆下的生命故事，唱出家庭記憶、世代情感與客家文化。台北市客委會提供</em></p>
 
 來自屏東左堆客庄的陳凱琳透過狗狗視角，描繪客家女子從童年到出嫁的歷程，呈現傳統客庄女性的情感與處境，歌手吉那（楊淑喻）汲取靈感，寫下〈細妹仔〉送上祝福。
 
 桃園客家創作者徐滋妤觀察外婆對家庭的傳統付出、母親對自我價值的追尋，到自身對愛情與婚姻的選擇，引起樂團一虎一虎iWhoiWhoo的好奇與想像，創作〈參詳戀愛惱〉這首獨特的歌曲。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-20251220-a7v5326-0-0.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>歌手透過現場演唱，呈現客家文學作品中的情感與故事，為觀眾帶來一場結合文字與旋律的音樂饗宴。台北市客委會提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-20251220-a7v5326-0-0.webp&q=75"></div><p align="center"><em>歌手透過現場演唱，呈現客家文學作品中的情感與故事，為觀眾帶來一場結合文字與旋律的音樂饗宴。台北市客委會提供</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-s-20308013-0-0.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音樂人登上舞台演唱，以歌聲詮釋客家文學作品，帶領觀眾感受文字與音樂交織的魅力。台北市客委會提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-s-20308013-0-0.webp&q=75"></div><p align="center"><em>音樂人登上舞台演唱，以歌聲詮釋客家文學作品，帶領觀眾感受文字與音樂交織的魅力。台北市客委會提供</em></p>
 
 苗栗頭份作家黃硯鋼分享與父母一同行經台三線的趣味兒時回憶，以及對客家話傳承的深刻體悟，成為米莎創作〈三號公路〉的靈感來源；在後生張弘政的故事裡，米莎又走進海風中的桃園客家小鎮，透過吉普賽爵士樂風格的編曲，譜寫充滿生命力的〈海風起〉。
 
@@ -970,7 +970,7 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 *2026-12-14 18:29｜蔡依璇*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-14-1-2.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-1-2.webp&q=75"></div>
 
 【生活中心／綜合報導】客家電視台推出全新運動實境節目《人生撞走 MAP ME OUT》，以「定向越野」為主題，集結金牌國手林郁婷、文姿云、羅嘉翎，以及楊一展、黃河、曹佑寧、夏騰宏、賈斯汀等9位選手，在禁用導航的情況下，僅憑地圖與指北針尋找目標，考驗體力、判斷力與團隊默契。節目深入台灣山海及客庄秘境，記錄選手在挑戰中突破自我、探索在地文化，預計明年播出。
 
@@ -978,7 +978,7 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 同樣首度參加運動競賽節目的黃河，則直呼這次體驗「超新鮮、超好玩的！」他表示，平時雖然多專注於戲劇演出，但自己相當喜歡大自然，平時也熱愛親近山林、溪水與野生動物，希望透過比賽認識新朋友，也深入探索各地歷史與在地文化。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-14-map-me-out.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>人生撞走MAP ME OUT開鏡。客台提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-map-me-out.webp&q=75"></div><p align="center"><em>人生撞走MAP ME OUT開鏡。客台提供</em></p>
 
 談到團隊競賽，黃河認為自己比較擅長看地圖解題，但因過去較習慣單車、游泳等個人運動，對團隊合作稍有顧慮，擔心影響其他隊員。他也提到，這次能與《星空下的黑潮島嶼》合作過的老戰友重新合體，感到相當安心，尤其有曹佑寧加入，更讓他放心。
 
@@ -986,7 +986,7 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 楊一展則對自己的體能及團隊能力有信心，認為自己擅長耐力型任務，若遇到長距離競賽或負重挑戰，應該能夠勝任。他也看重團隊合作中的協調、穩定度，以及鼓勵隊員的能力，認為這些都是團隊競賽的重要關鍵。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-14-file-1797226987.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>金牌選手與金獎演員全員九人集結。(左起)楊一展、文姿云、吳念軒、賈斯汀、林郁婷、羅嘉翎、夏騰宏、黃河、曹佑寧。客台提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-14-file-1797226987.webp&q=75"></div><p align="center"><em>金牌選手與金獎演員全員九人集結。(左起)楊一展、文姿云、吳念軒、賈斯汀、林郁婷、羅嘉翎、夏騰宏、黃河、曹佑寧。客台提供</em></p>
 
 客家電視台表示，《人生撞走 MAP ME OUT》將帶領觀眾透過「定向越野」這項全新形式，探索台灣客家文化與各地風土，「撞走」是客語「迷路」的意思，節目不只帶著一群迷路的選手走進山海與客庄秘境，也將陪伴他們在人生的地圖上尋找出路。隨著選手挑戰不同地形、探索各地風光，觀眾也將看見他們在競賽過程中的成長，以及內心深處那張屬於自己的人生地圖。
 
@@ -1092,9 +1092,9 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-file-1797327997-e1797331827264.webp&q=75"></div><p align="center"><em>罕見客家貔貅獅亮相 《漢獅古影、客家風華》葉佳水傳習展龍潭登場</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-file-1797820227.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>龍潭永福宮門神歷經一年規劃及修復後舉辦門神復位儀式。桃園市政府提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-file-1797820227.webp&q=75"></div><p align="center"><em>龍潭永福宮門神歷經一年規劃及修復後舉辦門神復位儀式。桃園市政府提供</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-2021.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>百廟門」企劃自2021年起以「百廟百門，無私傳承」為理念，致力保存臺灣珍貴的門神彩繪。桃園市政府提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-2021.webp&q=75"></div><p align="center"><em>百廟門」企劃自2021年起以「百廟百門，無私傳承」為理念，致力保存臺灣珍貴的門神彩繪。桃園市政府提供</em></p>
 
 桃園龍潭三坑永福宮門神為北部彩繪名師張劍光於1967年所作，門神由百廟門修復團隊TSJ歷時約一年修復。桃園副市長蘇俊賓表示，此次由專業百廟門修復團隊蔡舜任老師操刀，在考量門板及彩繪風化程度後採修舊如舊，讓張劍光匠師一甲子前所繪門神重現風華；這是由民間百分之百出資協力，也是百廟門計畫跨越濁水溪以北的第一案。
 
@@ -1418,23 +1418,23 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 *2026-12-21 11:49｜更新：2026-12-21 11:49｜洪藝晅*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2025/02/2025-02-05-dsc09982.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F02%2F2025-02-05-dsc09982.webp&q=75"></div>
 
 【生活中心／綜合報導】行憲紀念日（聖誕節）連假與元旦連假皆放三天，旅運需求大增，台鐵今天（21）宣布，兩連假全線再加開EMU 3000型新自強號10列次，從明天凌晨0時起開放旅客訂票。
 
 台鐵表示，因應旅運需求增加，東線及西線再加開EMU 3000型新自強號10列次疏運旅客，其中12月24日至28日加開6列次，12月31日起至2027年1月4日加開4列次。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-2713362.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>聖誕、元旦連假到來，台鐵加開10列新自強號、明0時起開放訂票。台鐵提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-2713362.webp&q=75"></div><p align="center"><em>聖誕、元旦連假到來，台鐵加開10列新自強號、明0時起開放訂票。台鐵提供</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-2713360.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-2713360.webp&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-2713361.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-2713361.webp&q=75"></div>
 
 今年行憲紀念日與元旦假期皆為3天連假，根據台鐵規劃12月24日起至28日共5天，全線已加開各級列車計111列次（西線39列次、東線72列次）；12月31日起至2027年1月4日共5天，全線加開各級列車共計139列次（西線65列次、東線74列次）。
 
 台鐵表示，再加開班次訂於2026年12月22日凌晨0時起同步開放網路、訂票APP「台鐵e訂通」、超商及電話語音訂票。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/09/2026-09-15-20260915-091925.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>台鐵預估兩連假旅運需求增，各加開破百列次。朱愷元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-15-20260915-091925.webp&q=75"></div><p align="center"><em>台鐵預估兩連假旅運需求增，各加開破百列次。朱愷元攝</em></p>
 
 同樣面臨旅運需求高峰的高鐵表示，因應接續的兩連假，再加上週末南北各地常有大型活動，從12月19日至2027年1月30日的週六，將加開3班行駛南港與台中間半程車，以滿足桃園、新竹旅客週末旅運需求。
 
@@ -1482,15 +1482,15 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 【李台源／綜合報導】客家委員會自去年推出「客家幣」，成為首個導入TWQR金流平台的政府機關，客委會主委古秀妃今（18）天在台北世貿一館出席「FinTech Taipei 2026台北金融科技展」時表示，客家幣透過數位金融串聯全台客語友善店家，讓民眾在消費過程中自然地以客語與店家交流，將數位支付、地方經濟與客家文化緊密結合。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/10/2026-10-28-1-8.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>17萬份客家幣領取資格一次看 最高5000元、12月中陸續發放</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-28-1-8.webp&q=75"></div><p align="center"><em>17萬份客家幣領取資格一次看 最高5000元、12月中陸續發放</em></p>
 
 客家幣導入TWQR金流平台後，店家只須與一家金融機構合作，即可透過TWQR整合收款，無須設置多組QR Code，消費款項也能快速入帳；行政機關則可透過平台完成核銷，減少人工審核負擔。民眾也能透過整合支付工具完成付款，兼顧便利性與資訊安全。
 
 古秀妃並感謝財金公司、中央銀行、數位發展部及各金融機構共同合作。她表示，去年推出的客家幣1.0，總消費金額達1.88億元，占2億元發行額度逾九成，並帶動約4億多元的經濟效益；民眾及店家使用滿意度也達九成以上，顯示政策獲得良好回響。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-18-1-0.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>FinTech Taipei 2026台北金融科技展客家幣數位券展區。客家委員會提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-18-1-0.webp&q=75"></div><p align="center"><em>FinTech Taipei 2026台北金融科技展客家幣數位券展區。客家委員會提供</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-18-5.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客委會表示，客家幣可讓每一次消費互動都成為練習客語的機會。客家委員會提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-18-5.webp&q=75"></div><p align="center"><em>客委會表示，客家幣可讓每一次消費互動都成為練習客語的機會。客家委員會提供</em></p>
 
 古秀妃說，客家幣2.0已於今年12月啟用，鑑於客家幣推動成效良好，且民眾使用意願高，未來將規劃客家幣3.0，朝長期推動方向努力，持續促進地方經濟發展、客語使用及數位支付工具普及。
 

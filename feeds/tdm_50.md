@@ -16,7 +16,7 @@
 
 *2026-12-23 10:19｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe3d808aedeee987f3d5c784b4c5bc634.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe3d808aedeee987f3d5c784b4c5bc634.jpg&q=50"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ffa3353f979d54af10546578b19234f73.jpg&q=75"></div>
 
@@ -184,7 +184,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8edecb4bfadd1b5227060f726da8ecd7.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8d7f03ff6cefdbc1f16f380778809254.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8d7f03ff6cefdbc1f16f380778809254.jpg&q=35"></div>
 
 (澳門電台消息) 公共建設局表示，鑑於本月(12月)曾罕見發出紅色暴雨警告信號，面對極端天氣常態化挑戰，已常態化實施全年暴雨應急渠務工作，確保在突發強降雨下能迅速派員應對疏導積水。
 

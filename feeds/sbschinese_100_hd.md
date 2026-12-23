@@ -10,7 +10,7 @@
 
 Published 23 December 2026 4:13 pm
 
-Updated 57 min ago, 6:03 pm
+Updated 1 hr ago, 6:03 pm
 
 針對去年雪梨邦迪海灘恐擊事件展開調查的皇家委員會，經過一年調查後，12 月 18 日最終報告，提出 74 項建議。
 
@@ -54,7 +54,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 23 December 2026 11:45 am
 
-Updated 4 hrs ago, 2:47 pm
+Updated 5 hrs ago, 2:47 pm
 
 維州獨立聯邦議員海恩斯 (Helen Haines) 今年 10 月遭人襲擊，重傷後須接受雙腿截肢手術。事件引起政界對議員、家屬及辦事處職員人身安全的關注。
 
@@ -194,7 +194,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 澳洲南部經歷連日極端高溫後，隨著一股冷空氣抵達，維州及塔州的林火情況有望緩和。另外，昆州預料在聖誕節前，出現今年首個熱帶氣旋。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/56/00/7e5b515d431090e38c2639463f61/20261220138996097611-original.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A large, bright white-and-orange sun hangs low above a dark, silhouetted treeline and open field against a saturated orange sky.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F56%2F00%2F7e5b515d431090e38c2639463f61%2F20261220138996097611-original.jpg&q=75"></div><p align="center"><em>A large, bright white-and-orange sun hangs low above a dark, silhouetted treeline and open field against a saturated orange sky.</em></p>
 
 維州連日經歷極端高溫，氣溫曾高達攝氏 41 度。 Source: AAP / Ye Myo Khant / SOPA Images / Sipa USA
 

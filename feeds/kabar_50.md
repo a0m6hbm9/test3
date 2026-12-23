@@ -2,7 +2,7 @@
 
 *2026-12-23 08:28*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__uUEzXTv.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__uUEzXTv.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月22日，卡巴尔通讯社） 据吉尔吉斯斯坦总统办公厅消息，12月22日在圣彼得堡举行的最高欧亚经济理事会例行会议成果是签署了一系列文件。
 
@@ -14,7 +14,7 @@
 
 *2026-12-23 08:24*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__oEr3yn6.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__oEr3yn6.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 吉尔吉斯斯坦将于2027年担任欧亚经济联盟轮值主席国
 
@@ -38,7 +38,7 @@
 
 *2026-12-23 08:13*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__u1iQzXq.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__u1iQzXq.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 萨德尔·扎帕罗夫参加在圣彼得堡举行的最高欧亚经济理事会会议
 
@@ -70,7 +70,7 @@
 
 *2026-12-22 17:27*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__MsrUCQU.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__MsrUCQU.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月22日，卡巴尔通讯社） 据卡巴尔通讯社报道，2027年索姆汇率将取决于外汇市场形势、对外经济因素以及供求关系。国家货币大幅波动的可能性有多大，汇率变化如何影响价格、工资和房地产成本，吉尔吉斯斯坦民众应以何种方式储蓄——卡巴尔通讯社就这些问题及其他问题采访了吉尔吉斯斯坦国家银行代表。
 
@@ -106,7 +106,7 @@
 
 *2026-12-22 17:05*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__iqtylRG.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__iqtylRG.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 吉尔吉斯斯坦五年间从库姆托尔获得9.413亿美元
 
@@ -186,7 +186,7 @@
 
 *2026-12-23 08:21*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__zilTvme.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__zilTvme.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月22日，卡巴尔通讯社） 据吉尔吉斯斯坦内阁消息，内阁总理兼总统办公厅主任阿德尔别克·卡瑟马利耶夫主持了内阁例行会议。
 
@@ -214,7 +214,7 @@
 
 *2026-12-23 08:10*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__AllGzkV.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__AllGzkV.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 吉尔吉斯斯坦与克罗地亚贸易额一年增长32.4%
 
@@ -242,7 +242,7 @@
 
 *2026-12-23 08:07*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__gPt0BHX.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__gPt0BHX.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 据吉尔吉斯斯坦国家科学院地震研究所消息，吉哈边境附近发生3.5级地震。地震于12月22日当地时间15:11记录到。
 
@@ -256,7 +256,7 @@
 
 *2026-12-22 17:18*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__Q5gfuDN.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__Q5gfuDN.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月22日，卡巴尔通讯社） 据卡巴尔通讯社报道，吉尔吉斯斯坦经济在年末继续呈现稳定增长。2026年前11个月，国内生产总值增长10.2%，关键发展指标已连续四年保持两位数增长。
 
@@ -290,7 +290,7 @@
 
 *2026-12-14 15:28*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__4v0Mz9G.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__4v0Mz9G.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月14日，卡巴尔通讯社） 据吉尔吉斯斯坦总统办公厅消息，吉尔吉斯共和国总统萨德尔·扎帕罗夫12月14日在纳伦州工作视察期间，参加了卡拉-克钦火电厂建设奠基胶囊安放仪式。
 
@@ -378,7 +378,7 @@
 
 *2026-12-17 15:35*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__0aTpBDD.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__0aTpBDD.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月17日，卡巴尔通讯社） 据吉尔吉斯斯坦总统办公厅消息，总统萨德尔·扎帕罗夫签署了《关于在马纳斯市建立“马纳斯经济中心”金融经济中心的命令》。
 
@@ -408,7 +408,7 @@
 
 *2026-12-14 15:33*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__YlWKx5q.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__YlWKx5q.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 扎帕罗夫：吉尔吉斯斯坦电力短缺达40亿千瓦时
 
@@ -430,7 +430,7 @@
 
 *2026-12-17 08:50*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__luDLyQu.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__luDLyQu.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月16日，卡巴尔通讯社） 据吉尔吉斯斯坦交通和通信部消息，吉尔吉斯斯坦与巴基斯坦拟发展交通物流合作，包括增加货运量和扩大巴基斯坦海港的使用。
 
@@ -450,7 +450,7 @@
 
 *2026-12-17 08:27*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__Yl4EQwe.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__Yl4EQwe.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 巴雷克奇—马克马尔铁路计划2032年前完工
 
@@ -472,7 +472,7 @@
 
 *2026-12-15 08:30*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__KSOuP8L.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__KSOuP8L.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月14日，卡巴尔通讯社） 自12月初以来，吉尔吉斯斯坦频繁而大量地谈论制裁。据媒体泄露和网络流传的数据，欧盟可能对一个或两个交易引起怀疑的银行实施限制。上周，外交部长热恩别克·库卢巴耶夫在最高议会就这一主题作出解释，向议员说明了欧盟诉求的实质。
 
@@ -508,7 +508,7 @@
 
 *2026-12-18 15:31*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__SQ5joTq.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__SQ5joTq.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月18日，卡巴尔通讯社） 据吉尔吉斯斯坦国家海关总署消息，自2027年1月1日起，欧亚经济联盟国家计划实施网购商品海关手续新规。海关总署回答了买家将面临哪些变化、购物如何办理等问题。
 
@@ -532,7 +532,7 @@
 
 *2026-12-22 17:14*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__bw3BPY1.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__bw3BPY1.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
 （比什凯克，12月22日，卡巴尔通讯社） 据吉尔吉斯斯坦内阁消息，吉尔吉斯共和国内阁总理兼总统办公厅主任阿德尔别克·卡瑟马利耶夫参加了茹苏普·巴拉萨贡吉尔吉斯国立大学新16层综合体启用仪式。
 
@@ -560,57 +560,35 @@
 
 
 ---
-### 萨德尔·扎帕罗夫与弗拉基米尔·普京讨论2027年合作
+### 萨德尔·扎帕罗夫参加在俄罗斯举行的独联体国家元首传统非正式会晤
 
-*2026-12-22 08:58*
+*2026-12-22 09:05*
 
-<div align="center"><img src="https://i0.wp.com/cn.kabar.kg/media/images/image__1jqAi3p.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__kEbNTYA.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
 
-萨德尔·扎帕罗夫与弗拉基米尔·普京讨论2027年合作
+萨德尔·扎帕罗夫参加在俄罗斯举行的独联体国家元首传统非正式会晤
 
-据吉尔吉斯斯坦总统办公厅消息，吉尔吉斯共和国总统萨德尔·扎帕罗夫12月21日在独联体国家元首非正式会晤期间，在圣彼得堡与俄罗斯联邦总统弗拉基米尔·普京举行了会晤。
+据吉尔吉斯斯坦总统办公厅消息，吉尔吉斯斯坦总统萨德尔·扎帕罗夫12月21日参加了在圣彼得堡举行的独联体国家元首传统非正式会晤。
 
-（比什凯克，12月21日，卡巴尔通讯社）
+（比什凯克，12月22日，卡巴尔通讯社）
 
-两国元首讨论了吉俄合作现实问题和进一步加强战略伙伴与同盟关系的前景。
+会晤应俄罗斯总统弗拉基米尔·普京邀请，在鲍·尼·叶利钦总统图书馆举行。
 
-特别关注了此前达成协议的执行、扩大贸易经济和投资联系、推进能源、工业、交通和文化人文领域联合项目。
+俄罗斯总统弗拉基米尔·普京、白俄罗斯总统亚历山大·卢卡申科、哈萨克斯坦总统卡西姆若马尔特·托卡耶夫、塔吉克斯坦总统埃莫马利·拉赫蒙、土库曼斯坦总统谢尔达尔·别尔德穆哈梅多夫、乌兹别克斯坦总统沙夫卡特·米尔济约耶夫以及亚美尼亚总理尼科尔·帕希尼扬参加了活动。
 
-双方还讨论了过去一年双边合作成果和2027年互动优先方向。
+俄罗斯总统弗拉基米尔·普京致欢迎辞，感谢各国元首接受邀请并参加在圣彼得堡举行的传统非正式新年前会晤。
 
-两国元首确认有意进一步深化多领域合作，造福两国人民。
-
-萨德尔·扎帕罗夫与弗拉基米尔·普京举行扩大会谈
+此外，弗拉基米尔·普京强调，年底各国领导人找到机会在友好、非正式氛围中总结独联体工作成果、规划前景、讨论现实国际问题，这十分重要。
 
 萨德尔·扎帕罗夫与弗拉基米尔·普京在和谐宫正式会晤
 
-萨德尔·扎帕罗夫与弗拉基米尔·普京举通电话
+萨德尔·扎帕罗夫出席在杜尚别举行的独联体国家元首非正式晚宴
 
-萨德尔·扎帕罗夫同弗拉基米尔·普京通电话
+萨德尔·扎帕罗夫参加在圣彼得堡举行的最高欧亚经济理事会会议
 
+吉尔吉斯斯坦参加在莫斯科举行的独联体国家内务部长理事会会议
 
----
-### 总统：吉尔吉斯斯坦偏远地区将建设现代化医院和医疗中心
-
-*2026-12-18 15:17*
-
-总统：吉尔吉斯斯坦偏远地区将建设现代化医院和医疗中心
-
-据卡巴尔通讯社报道，吉尔吉斯斯坦总统萨德尔·扎帕罗夫在第五届人民库鲁尔台大会上表示，偏远地区居民应享有与大城市居民同等的优质医疗服务。为此，计划在全国各地区建设现代化医院和医疗中心，并配备必要设备。
-
-（比什凯克，12月18日，卡巴尔通讯社）
-
-国家元首指出，卫生系统仍存在一系列问题，包括医生短缺和就诊等待时间长。
-
-总统说：“问题确实存在，如今仍存在医生短缺、排队等待时间长以及许多其他困难。这一切都需要解决。”
-
-据总统介绍，未来几年必须将卫生系统提升到新水平。为此还计划创造条件培养高水平医生，并吸引在国外工作的吉尔吉斯斯坦籍医务人员回国。
-
-将特别关注医疗服务数字化，计划将医疗服务全面转为数字格式并引入电子排队系统，使患者能够在预约时间就诊。
-
-此外，萨德尔·扎帕罗夫强调疾病预防的重要性，指出预防疾病对国家而言比治疗更经济。
-
-2025年吉尔吉斯斯坦医院和医生数量统计结果
+萨德尔·扎帕罗夫与弗拉基米尔·普京讨论2027年合作
 
 
 ---
@@ -633,32 +611,6 @@
 他表示相信，会议期间形成的科学建议将被相关国家机关采纳，并成为地区发展实际决策的基础。
 
 会议期间还听取了关于琼阿莱区历史、档案材料、当前社会经济状况、投资潜力和前景发展方向的科学报告。
-
-
----
-### 欧亚经济联盟农工综合体合作项目或获额外财政支持
-
-*2026-12-11 13:30*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__D4dCnRF.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
-
-欧亚经济联盟农工综合体合作项目或获额外财政支持
-
-据吉尔吉斯斯坦内阁消息，吉尔吉斯斯坦内阁总理阿德尔别克·卡瑟马利耶夫在莫斯科举行的欧亚政府间理事会例行会议上表示，欧亚经济联盟正在研究将合作项目财政支持机制扩展至农工综合体的可能性。
-
-（比什凯克，12月11日，卡巴尔通讯社）
-
-据他介绍，有效利用金融工具对发展伙伴关系和落实联盟国家联合倡议十分必要。
-
-卡瑟马利耶夫指出：“我们将支持合作项目机制扩展至农工综合体并为此修改相关规定视为重要步骤之一。”
-
-此外，卡瑟马利耶夫通报，欧亚经济联盟正在积极筹备启动共同电力市场。
-
-他强调，联盟国家的联合决定不仅应作出，还应在实践中有效落实，确保其经济可持续发展。
-
-吉议会委员会批准修改欧亚经济联盟协议以支持农业合作
-
-吉尔吉斯斯坦与欧亚经济联盟国家相互贸易增长1.3%
 
 
 ---
@@ -689,6 +641,56 @@
 比什凯克设立观看著名“阿拉套度假区”开业直播区
 
 萨德尔·扎帕罗夫携夫人到“阿拉套度假区”滑雪
+
+
+---
+### 吉尔吉斯斯坦最高议会议员在广州会见同胞和律师
+
+*2026-11-27 12:04*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__INgeutN.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+
+（比什凯克，11月27日，卡巴尔通讯社） 据吉尔吉斯斯坦议会新闻处消息，最高议会国际事务、国防、安全和移民委员会议员在赴华工作访问期间，会见了广东金桥百信律师事务所代表以及居住在吉尔吉斯斯坦驻广州总领事馆领区的同胞。
+
+11月26日，吉尔吉斯斯坦代表团与所长莫哲率领的律师事务所代表会晤，了解了该所主要业务方向、组织结构和法律服务经验。
+
+委员会主席埃尔维拉·苏拉巴尔迪耶娃指出，加强吉中战略伙伴关系、发展经贸联系、吸引投资和为企业创造有利条件十分重要。
+
+她还强调，必须完善投资立法、确保国家程序透明度、加强对本国和外国投资者的法律保障。
+
+双方特别关注保护在华吉尔吉斯斯坦公民的权利，讨论了中国法律组织与吉尔吉斯斯坦外交代表机构合作，为同胞提供专业法律帮助和咨询的可能性。
+
+在第二场会见中，议员们与居住在吉尔吉斯斯坦驻广州总领事馆领区的吉尔吉斯斯坦公民交流。与会者讨论了海外公民权利保护、劳动移民、领事服务和遵守中国移民法等问题。
+
+同胞们还提出了教育、就业、劳动移民家庭成员在华居留、医疗服务可及性和国家创业支持等问题。
+
+埃尔维拉·苏拉巴尔迪耶娃指出，必须完善海外公民权利保护立法、提高国家机关互动效率、扩大电子政务和领事服务获取渠道。
+
+就提出的问题，委员会委员和吉尔吉斯斯坦驻广州总领事埃尔尼斯特·扎曼库洛夫向同胞提供了必要信息。
+
+会见结束后，双方表示有意进一步发展投资项目法律支持、专业经验交流和两国公民及企业家权利保护领域的合作。
+
+
+---
+### 最高议会二读通过奥什州农村供水项目
+
+*2026-11-17 13:10*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn.kabar.kg%2Fmedia%2Fimages%2Fimage__tmDfchK.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-65.jpg&q=75"></div>
+
+（比什凯克，11月17日，卡巴尔通讯社） 据吉尔吉斯斯坦议会新闻中心消息，吉尔吉斯斯坦最高议会国际事务、国防、安全和移民委员会二读通过了关于为奥什州农村居民点改善供水和卫生项目融资的法案。融资总额为6670万美元。
+
+该法案规定批准吉尔吉斯共和国与欧亚稳定与发展基金（EFSR）于7月16日在比什凯克签署的协定。
+
+据吉尔吉斯斯坦水资源、农业和加工业部副部长米尔别克·杜伊舍耶夫介绍，该项目旨在为奥什州卡拉苏区和乌兹根区超过17.8万名农村居民提供集中安全饮用水，并改善卫生条件。
+
+融资总额中6000万美元为欧亚稳定与发展基金贷款，另有670万美元为吉尔吉斯斯坦以税费形式提供的配套资金。
+
+贷款期限为20年，含8年宽限期，年利率为1%。
+
+讨论中，议员乌兰·贾安巴耶夫提出了纳奥卡特区库拉托夫乡建设农村医疗点的问 题。阿迪列特·别列科夫关注了托古兹-托罗区卡扎尔曼村的饮用水保障问题，乌兰·巴卡索夫询问了纳伦州居民点饮用水保障水平。
+
+此外，委员会二读还通过了关于批准修改2014年5月29日《欧亚经济联盟条约》议定书的法案。该文件规定在欧亚经济联盟成员国实施农工综合体领域联合合作项目时提供财政支持。该议定书于5月29日在阿斯塔纳最高欧亚经济委员会会议上签署。
 
 
 ---

@@ -10,7 +10,7 @@
 
 Published 23 December 2026 4:13 pm
 
-Updated 57 min ago, 6:03 pm
+Updated 1 hr ago, 6:03 pm
 
 針對去年雪梨邦迪海灘恐擊事件展開調查的皇家委員會，經過一年調查後，12 月 18 日最終報告，提出 74 項建議。
 
@@ -54,7 +54,7 @@ SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中�
 
 Published 23 December 2026 11:45 am
 
-Updated 4 hrs ago, 2:47 pm
+Updated 5 hrs ago, 2:47 pm
 
 維州獨立聯邦議員海恩斯 (Helen Haines) 今年 10 月遭人襲擊，重傷後須接受雙腿截肢手術。事件引起政界對議員、家屬及辦事處職員人身安全的關注。
 

@@ -1,3 +1,23 @@
+### Philippines Congress confirms Sotto as new VP
+
+*2026-12-23 15:59*
+
+added by RTHK
+
+Philippines Congress confirms Sotto as new VP
+
+2026-12-23 HKT 15:59
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882595_1_20261223155921.jpg&q=75"></div>
+
+Senator Vicente "Tito" Sotto gestures after his confirmation to become Vice President of Philippines, replacing Sara Duterte following her conviction. Photo: Reuters
+
+The Philippine Senate and House of Representatives on Wednesday confirmed President Ferdinand Marcos Jr.’s vice presidential nominee to replace Sara Duterte after an impeachment court expelled her on a charge of amassing unexplained wealth. The two chambers of Congress, which is dominated by Marcos’ allies, swiftly confirmed the nomination of Sen. Vicente Sotto III. Several legislators cited the new vice president’s extensive political experience and image as a consensus-builder. The choice of a political ally by Marcos, who has less than two years left in office, allows him to consolidate power after his stormy ties with Duterte, who was removed from office on December 17 and permanently banned from holding a government position. Philippine Senate President Sherwin Gatchalian hailed the 78-year-old Sotto as “one of our most experienced, one of our most hard-working and a unifier here in the Senate.” Sotto, who thanked his congressional colleagues ahead of taking the oath of office Thursday, is the longest-serving senator in Philippine history and once served as president of the 24-member Senate. Sotto was a former TV comedy host and actor before entering politics. He was elected vice mayor of suburban Quezon City in the capital region in 1988. He was later elected to a seat in the 24-member Senate, where he served five terms. In 2022, he ran for vice president but lost to Duterte. Sotto was one of 15 senators who, sitting as an impeachment court, found Duterte guilty of amassing unexplained wealth and falsely declaring her assets and net worth in recent years. She became the highest-ranking official in the Philippines to lose her post through impeachment. The House of Representatives impeached Duterte in May on charges of unexplained wealth, misuse of confidential state funds, bribery and a public threat to have Marcos, his wife and a former House speaker assassinated if she herself were killed. She has denied any wrongdoing. Duterte said on Friday she would comply with the ruling and asked her followers not to protest to avoid violence. Duterte, however, said the vice presidency was stolen from her as part of what she regarded as political attacks, but she would wait for her lawyers’ recommendations on what to do next. The 48-year-old lawyer and daughter of former president Rodrigo Duterte said she would focus on fighting corrupt politicians. The verdict against Sara Duterte dealt a crushing blow to her plan to run for president in 2028, when Marcos’ six-year term ends. She had been regarded as a front-runner to replace Marcos, her running mate in the 2022 election before their alliance fell apart and gave way to a bitter rivalry between two of the country’s most influential political clans. Duterte and her father still command considerable public support despite his arrest last year and handover to the International Criminal Court, which has put him on trial in The Hague for alleged crimes against humanity over his bloody anti-drug crackdown while in office. (AP)
+
+Edited by Tony Sabine
+
+
+---
 ### Japan firms fined for illegal critical mineral export
 
 *2026-12-23 15:26｜Tony Sabine*
@@ -692,7 +712,7 @@ Privacy Commissioner Ada Chung said on Tuesday that administrative fines under a
 
 *2026-12-22 15:32｜Robert Yeap*
 
-added by RTHK START OF SmartSource Data Collector TAG END OF SmartSource Data Collector TAG
+added by RTHK
 
 Party calls for all-out effort in quake-hit Gansu
 
@@ -700,7 +720,9 @@ Party calls for all-out effort in quake-hit Gansu
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882463_1_20261222150450.jpg&q=75"></div>
 
-Xi Jinping chaired the Politburo meeting on quake relief for Gansu. File photo: Xinhua
+Xi Jinping chaired the meeting on quake relief for Gansu. File photo: Xinhua
+
+Xi Jinping, general secretary of the Communist Party of China Central Committee, on Tuesday chaired a meeting of the Standing Committee of the Political Bureau of the CPC Central Committee to discuss and plan earthquake relief efforts in northwest Gansu Province. The meeting called for all-out efforts to treat every injured person and ensure the adequate supply of urgently needed medicines, medical equipment and other medical resources. Every effort must be made to minimise deaths and disabilities resulting from injuries, it said. The meeting urged proper arrangements for those affected by the earthquake and the delivery of sufficient relief supplies to meet their basic needs. It also called for special care for the elderly and children to ensure that all those affected stay safe and warm through the winter. A 5.8-magnitude earthquake struck Huining county in Gansu on December 14, leaving 62 people dead. (Xinhua)
 
 Edited by Altis Wong
 
@@ -1961,25 +1983,5 @@ Hamas accuses Eisenkot of disregarding Gaza ceasefire
 Gadi Eisenkot became prime minister earlier this month and warned that the Gaza deployment "will last a very long time". File photo: Reuters
 
 A senior Hamas official on Saturday accused new Israeli Prime Minister Gadi Eisenkot of disregarding the ceasefire in Gaza after he said Israeli forces would remain deployed there for "a very long time". Hamas political bureau member Bassem Naim called the premier's comments the day before "a blatant disregard for everything agreed upon with the Board of Peace", the body set up by US President Donald Trump to oversee the Washington-brokered truce. Saturday also saw Israeli strikes in Gaza that killed at least six Palestinians, including three members of the same family, according to emergency services and hospital sources. Eisenkot, who became prime minister this month, said on Friday while visiting areas on the border with the Gaza Strip that "this is a deployment that will last a very long time". "I do not see it ending in the foreseeable future, for one simple reason: The war objective that we defined in the first week of the war, dismantling the military and governing power of Islamic Jihad and Hamas, has not yet been achieved," he added. He has previously promised to end Hamas' rule over Gaza within 18 months, while the Israeli military has continued to strike the Palestinian territory since he came to office. On Saturday, the Israeli military said it had "struck a Hamas terrorist" in central Gaza. Mohammed Adnan Abdoul Rahman, 46, his 43-year-old wife and their 14-year-old niece were killed by "an Israeli strike targeting the Al-Maghazi refugee camp", Al-Aqsa Hospital in Deir el-Balah reported, adding that there were four wounded including a 12-year-old boy. Gaza's civil defence agency, which operates under Hamas authority, confirmed the toll, adding that the strike destroyed their home. "At two o'clock, I was shocked by a missile hitting the house without any prior warning. I got up and found my daughter martyred on her bed," Abdul Hamid Ismail, father of the teenager killed, told AFP. "I was working towards a dream and securing a future for her. All of a sudden, the dream and the joy ended for me and for Alma," he added. AFP footage showed relatives, including children, mourning over the bodies wrapped in shrouds on the hospital floor. The civil defence agency reported that a drone strike killed a Palestinian southwest of Deir el-Balah, and said Israeli forces killed one person in Beit Lahia with a tank shell. Al-Shifa Hospital in Gaza City said a man died from wounds sustained in a strike. The Israeli military said it had struck "a terrorist" in Gaza. It said the same thing regarding the incident outside Deir el-Balah, but could not immediately specify the person's affiliation. The military said it was checking the reports regarding Beit Lahia. Naim accused Eisenkot of wanting to "outflank the right wing and shift the battle toward an external enemy" amid fierce political clashes in Israel, with former premier Benjamin Netanyahu repeatedly attacking the legitimacy of the Eisenkot government. Israel's longest-serving leader has attacked the government for relying on the support of Arab-Israeli parties and has called repeated protests, including one on Saturday evening against the government. Hamas official Naim said his group remained "committed to everything that was agreed upon" in the ceasefire and called for its full implementation, including reconstruction of Gaza. The deal also calls for Hamas's disarmament and the demilitarisation of the Gaza Strip, alongside the gradual withdrawal of Israeli forces who currently control most of the territory. (AFP)
-
-Edited by Tony Sabine
-
-
----
-### City edge closer to Arsenal; Newcastle crush Brentford
-
-*2026-12-20 07:54*
-
-added by RTHK
-
-City edge closer to Arsenal; Newcastle crush Brentford
-
-2026-12-20 HKT 07:54
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882191_1_20261220075446.jpg&q=75"></div>
-
-Manchester City manager Enzo Maresca and Erling Haaland celebrate after the match. Photo: Reuters
-
-Erling Haaland struck twice as Manchester City beat Hull 2-1 to close the gap on Premier League leaders Arsenal on Saturday. Haaland put City ahead late in the first half and netted again in the closing stages at the Etihad Stadium. The prolific Norway striker has seven goals in his last six games and 19 in all competitions for City this season. Haaland's heroics ensured second-placed City won for just the second time in their last nine league games, lifting them to within three points of Arsenal. It was an uplifting end to another difficult week for City, whose appeal against a guilty verdict for breaching Premier League financial rules got underway on Monday. City are likely to be hit with a massive points deduction that could lead to relegation if they lose the appeal. Arsenal can re-establish a six-point lead over Enzo Maresca's side if they beat struggling Manchester United at the Emirates Stadium on Sunday. After labouring for much of the first half, City took the lead in the 42nd minute. Josko Gvardiol clipped the ball back from the byline to Erling Haaland, whose header just crossed the goal-line before Hull keeper Konstantinos Tzolakis could claw it away. Haaland struck again to put the result beyond doubt in the 76th minute. Iliman Ndiaye picked out Enzo Fernandez and the Argentine's superb cross allowed Haaland the easiest of tap-ins. City keeper Gianluigi Donnarumma gifted Hull a late present in their final game before Christmas. Donnarumma, who has endured an error-prone season, passed straight to Ilyas Ansah who slotted home in the 86th minute, but City held on. Leeds moved into fourth place as Dominic Calvert-Lewin's late double inspired a 3-0 win against 10-man Fulham at Elland Road. Fulham defender Antonee Robinson was sent off in first half stoppage-time for a second booking after fouling Jayden Bogle. Kenny Tete's 78th-minute handball conceded a penalty and although Calvert-Lewin's spot-kick was saved by Bernd Leno, the striker followed up to score the rebound for his fifth goal in his last six games. Daniel James finished emphatically from Harry Wilson's 86th-minute pass and Calvert-Lewin scored his second with a deft flick in stoppage-time. Newcastle crushed 10-man Brentford 4-1 as they took advantage of Caoimhin Kelleher's red card to extend their impressive run to four wins from their last five matches. Matthias Jaissle's side ran riot in west London after Brentford goalkeeper Kelleher was sent off for a foul on Joelinton in the first half. Newcastle trailed to Dango Ouattara's early goal but after Kelleher saw red, the visitors levelled through Harvey Barnes. Joelinton put Newcastle ahead after the interval and Barnes bagged his second before Matias Fernandez-Pardo wrapped up the rout. Newcastle moved up to seventh place in the Premier League, level on points with sixth-placed Brentford, who lost for the first time in six matches. The Magpies' fifth away league win this season bolstered their bid to qualify for the Champions League and continued their recovery after the frustration of losing to arch rivals Sunderland on December 6. Coventry rescued a late 1-1 draw at Bournemouth. Antonio Silva put Bournemouth ahead in first half stoppage-time, rising to meet James Hill's cross with a powerful header. But Frank Lampard's side stole a point in the 89th minute when Japan winger Tatsuhiro Sakamoto headed in from Gustavo Hamer's corner. In the late game, Liverpool forward Cody Gakpo's double secured a 2-1 home win against Tottenham Hotspur to move Andoni Iraola's side up to provisional third spot in the Premier League. Dutchman Gakpo poked the ball past goalkeeper Antonin Kinsky in the 37th minute after being played in by Florian Wirtz and headed the winner late on from Bradley Barcola's cross. James Maddison had equalised for Spurs from a tight angle shortly after halftime. Tottenham's second defeat this week left them in 12th place. (AFP/Reuters)
 
 Edited by Tony Sabine
