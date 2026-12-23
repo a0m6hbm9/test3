@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://zh.vietnamplus.vn/</id>
   <title>VietnamPlus 中文（越南通訊社 VNA）</title>
-  <updated>2026-12-24T01:12:00+07:00</updated>
+  <updated>2026-12-24T02:19:00+07:00</updated>
   <author>
     <name>VietnamPlus 中文（越南通訊社 VNA）</name>
   </author>
@@ -1483,6 +1483,31 @@
     <published>2026-12-18T11:00:47+07:00</published>
   </entry>
   <entry>
+    <id>https://zh.vietnamplus.vn/article-post272959.vnp</id>
+    <title>越南批准《至2035年国家水资源战略和2075年展望》</title>
+    <updated>2026-12-23T19:36:52.877958+00:00</updated>
+    <author>
+      <name>Vietnam+ (VietnamPlus)</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQtyLXwPcIPx6B9ziN4Mb90D9TW31OjQmZZufmZsPBDTwvyh6_qrshqU3II6jvTctUW256EWQ9O_TdmaaZ58Fn_zE_5o4-1CQy3ktGR4_t8ONbJmogGHg1gtnELxm5aPYYvN1S_tSFmHYKPcr5mEdAHTc/vnanet_potal-dong-nai-khai-thac-loi-the-kinh-te-ho-huong-toi-tang-truong-xanh-8718551.jpg.webp?w=1200&ssl=1&quality=75"/>
+</p>
+<p>越通社河内——越南政府副总理胡国勇近日签署第2495/QĐ-TTg号决定，批准《至2035年国家水资源战略和2075年展望》。 战略提出，到2035年，越南将实现主要流域水资源规划全覆盖，建立以数字技术为基础的智能化水资源管理体系，主动调配跨省流域水资源，加强水源保护和供水基础设施建设，全面提升国家水资源安全保障能力。 根据战略，到2035年，越南所有主要流域均须制定水资源规划，所有跨省流域水资源将依据水源情景、决策支持工具和实时数据进行主动调配。国家水资源信息系统和数据库将实现统一、互联互通、安全运行，确保数据准确、完整、动态更新和共享。 在水资源保护和防灾方面，越南将加强森林保护和水源涵养，恢复退化、枯竭及受污染水源，严格管理已列入禁止填埋名录的湖泊、池塘和湿地，重点防范河内、岘港、胡志明市和芹苴等城市内涝。同时，加强干旱、缺水、海水入侵、洪涝、河岸侵蚀和地面沉降等灾害防治，保护河流行洪空间。 在基础设施建设方面，越南将提高水库蓄水能力，优化现有水利工程运行，研究建设多目标蓄水和调节工程。优先加大对城市供水设施，特别是九龙江三角洲、河内、胡志明市，以及北部山区、中南部沿海和西原等经常发生干旱、缺水和海水入侵的地区的投资和升级改造力度。同时，加强乡镇、跨乡和农村供水设施建设，重点保障少数民族地区、山区和特别困难村庄的生活用水。 战略还强调以数字技术推动水资源治理现代化，应用大数据、人工智能（AI）、物联网（IoT）和数字孪生技术，加强水资源监测、预测、预警和调配，实现实时监管和数据共享。越南将完善国家水资源数据库，推动水资源开发利用申报和登记数字化，并加强基础调查，重点寻找特困地区、缺水地区、受气候变化影响严重地区及有人居住岛屿的生活水源。 展望2075年，越南力争建成先进、现代、高效的水资源治理体系，全面运用数字孪生技术开展水资源调配，完善从水源到用水主体的统一管理法律体系，使国家水资源安全指数跻身全球水资源安全保障水平较高的国家行列。（完）
+</p>]]></content>
+    <link href="https://zh.vietnamplus.vn/article-post272959.vnp"/>
+    <summary>越南政府副总理胡国勇近日签署第2495/QĐ-TTg号决定，批准《至2035年国家水资源战略和2075年展望》。</summary>
+    <category term="越南水资源"/>
+    <category term="国家水资源战略"/>
+    <category term="水资源安全"/>
+    <category term="水资源管理"/>
+    <category term="水资源规划"/>
+    <category term="数字化转型"/>
+    <category term="数字孪生"/>
+    <category term="人工智能"/>
+    <category term="水资源数据库"/>
+    <category term="跨省流域"/>
+    <published>2026-12-24T02:19:00+07:00</published>
+  </entry>
+  <entry>
     <id>https://zh.vietnamplus.vn/article-post272947.vnp</id>
     <title>白马国家公园发现珍稀大头平胸龟</title>
     <updated>2026-12-23T13:30:38.205743+00:00</updated>
@@ -1504,27 +1529,6 @@
     <category term="Chuyển đổi xanh - Kinh tế tuần hoàn"/>
     <category term="CDX"/>
     <published>2026-12-22T15:12:46+07:00</published>
-  </entry>
-  <entry>
-    <id>https://zh.vietnamplus.vn/article-post272893.vnp</id>
-    <title>越南启动碳市场 为绿色资本流入开辟道路</title>
-    <updated>2026-12-23T13:30:38.205743+00:00</updated>
-    <author>
-      <name>Vietnam+ (VietnamPlus)</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt8uCNQyXpkTywpoO_vmzOn2LR142mzinCch_8LIQ2JQSMcNsiJ-JVCE_NbYPl3xTVy9lcnQgeQMqVH71stEeoMe3Z1jVlez_vcvP6h6Qwue6GzXQotHj2uKAV7mEP7Rdx5hiYttMrpXWKCpGSt0SfTU%2Fvnanet_vna-potal-nang-cao-nang-luc-doanh-nghiep-tham-gia-thi-truong-carbon-8692770.jpg.webp&q=75"/>
-</p>
-<p>越通社河内——自2026年6月底越南国内碳交易所正式开市并启动试点运行以来，已完成7笔交易。前6笔交易涉及1210份VN2025配额，总价值超过1.61亿越盾；第7笔交易于2026年9月完成，成交100份配额。这是越南建设国家碳市场进程中的重要里程碑，为参与全球碳市场、推动绿色经济发展开辟了新机遇。 越南气候变化局副局长裴德孝表示，2026年标志着碳市场建设正式迈向实质性落地阶段。越南已向火电、钢铁、水泥三大行业的110家重点排放单位分配了2025—2026年阶段排放配额，并正式启用国家登记系统。在《联合国气候变化框架公约》第三十一次缔约方大会（COP31）上，在联合国开发计划署（UNDP）的支持下，越南碳市场信息门户网站正式上线，提供配额、碳信用、相关项目及政策等数据信息。 2026年1月19日颁布的第29/2026/NĐ-CP号议定，将碳配额和碳信用的买卖与转让活动纳入集中、受监管的交易框架。UNDP代表莱蒂西亚·吉马良斯（Leticia Guimaraes）认为，未来两到三年将是越南实现碳市场全面正式运行的关键阶段。 2026年4月1日颁布的第112/2026/NĐ-CP号议定，明确了依据《巴黎协定》第六条及独立标准向境外转让减排成果的三种方式。越南已与新加坡签署《巴黎协定》第6.2条合作协议，与日本签署联合信用机制（JCM）谅解备忘录，同时正与韩国和瑞士展开谈判。2025年7月4日颁布的第21/2025/QĐ-TTg号决定确立了绿色分类目录，涵盖7大领域的45类项目。 目前，碳市场在流动性、买方动力、法规制度、基础设施以及企业能力等方面仍存在局限。公共政策与农村发展学院副院长陈明海博士认为，必须建立透明的法律框架，确保碳信用经过严格核证，并实现利益公平分配。 农业与环境战略政策研究院副院长阮廷寿副教授指出，企业需推动生产创新、节约资源、减少排放并践行环境、社会和治理（ESG）理念；同时切实解决排放盘查与核证、数据建设以及人才培养方面的困难。 Dragon Capital公司ESG部门负责人阮日河芝博士建议，应形成可靠的价格信号、提升市场流动性、尽快将符合条件的碳信用纳入交易，并重视按照国际财务报告可持续发展披露准则S2（IFRS S2）披露气候相关信息。越南需在保留减排成果以履行自身气候承诺，以及向国际转让碳信用以吸引资金和技术之间做好平衡。第119/2025/NĐ-CP号议定虽允许参照《巴黎协定》第6.4条方法学进行审议，但仍需就具体流程、标准和权限出台明确指南。 越南还需加大基础设施投入，推动国内登记系统与国际接轨，并强化专业培训。越南碳市场信息门户网站提供的透明基础设施结合《巴黎协定》第六条机制是越南迈向2029年正式运行带拍卖机制的碳市场、引导绿色资本流向能源转型和低碳技术项目的重要前提。（完）
-</p>]]></content>
-    <link href="https://zh.vietnamplus.vn/article-post272893.vnp"/>
-    <summary>自2026年6月底越南国内碳交易所正式开市并启动试点运行以来，已完成7笔交易。前6笔交易涉及1210份VN2025配额，总价值超过1.61亿越盾；第7笔交易于2026年9月完成，成交100份配额。</summary>
-    <category term="越南"/>
-    <category term="碳市场"/>
-    <category term="绿色资本"/>
-    <category term="越南碳市场信息门户网站"/>
-    <category term="Chuyển đổi xanh - Kinh tế tuần hoàn"/>
-    <category term="CDX"/>
-    <published>2026-12-21T16:09:11+07:00</published>
   </entry>
   <entry>
     <id>https://zh.vietnamplus.vn/article-post272935.vnp</id>

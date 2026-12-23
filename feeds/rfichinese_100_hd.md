@@ -2468,6 +2468,60 @@ Chine © 网络
 
 
 ---
+### 美国入籍申请表大幅扩充至26页　须申报五年社群帐号、十年电邮纪录
+
+*2026-12-19 21:34｜华盛顿特约记者 陈米亚*
+
+美国公民及移民服务局（USCIS）公布新版美国公民入籍申请表（N-400），大幅扩充申请人的背景资料申报要求，绿卡持有人未来申请入籍，除了须提供过去五年使用的社群媒体帐号及电话号码，还须申报过去十年使用的电子邮件地址，并提供父母、子女及兄弟姊妹的详细个人资料。新版表格从原本14页增加至26页，政府估计，填写纸本申请平均需要近15小时，比旧版的8.5小时增加约75%。
+
+发表时间： 19/12/2026 - 22:34
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/7860050e-0cd9-11f0-934e-005056a97e36/w:1024/p:16x9/FMM%20RFI%20archive%20-%20US%20-Citizenship%20and%20Immigration%20Services%20-%20%20-%20archive%20RFI.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>存档图片 / 美国公民及移民服务局（USCIS）。 Image archive / U.S. Citizenship and Immigration Services.</em></p>
+
+存档图片 / 美国公民及移民服务局（USCIS）。 Image archive / U.S. Citizenship and Immigration Services. © archive RFI
+
+移民局12月17日公布相关改动，表示扩大资料收集是为了加强申请人的身分核实及国家安全背景审查。新版表格已经发布，版本日期为2026年1月30日，移民局将从2027年1月19日起只接受新版申请表。届时，使用旧版表格提交的电子申请，或邮戳日期为1月19日及之后的旧版纸本申请，都可能遭到退件。
+
+此次改版是特朗普（Donald Trump）政府扩大移民审查措施的一部分，申请人须回溯多年的网路活动、联络方式及家庭关系，资料范围不再局限于目前使用的帐号或与申请人同住的亲属。对曾在海外生活、使用多个社群平台，或经常更换电话及电子邮件的移民而言，整理申请资料可能更加费时。
+
+新版表格与先前公布的草案大致相同，主要新增及扩充五大类资料，包括社群媒体帐号、电话及电子邮件、家庭成员、国籍与身分证件，以及工作和教育背景。这些资料将让移民官能够交叉核对申请人过去提交的移民纪录，进一步了解其身分及取得绿卡的经过。
+
+在社群媒体方面，新版N-400要求申请人列出过去五年使用过的所有相关平台，以及各平台的使用者名称、帐号识别资讯、昵称或其他别名。即使帐号已经停用、删除，或申请人目前无法登入，只要曾在规定期间内使用，仍须申报。
+
+申报范围也不局限于美国常见的社群平台。除脸书（Facebook）、Instagram及YouTube等服务外，微信、微博、抖音、QQ、Telegram及WhatsApp等海外或跨国平台也可能涉及申报要求。 LINE、小红书等平台若符合表格所列的社群服务定义，同样可能需要提供相关帐号资料。
+
+申请人还须说明帐号用途，例如个人使用、商业用途，或与某个组织有关，并统计过去五年使用的社群帐号总数。如果平台没有传统的使用者名称或帐号昵称，则可能需要提供与帐号连结的电子邮件地址或电话号码等识别资讯。
+
+移民局并未要求申请人提供社群帐号密码或私人聊天纪录。针对外界关注的个人隐私问题，移民律师陈威宇表示，移民官只能查看社群媒体上的公开内容，而且必须完成相关训练及认证，才能执行这类审查。
+
+除了社群媒体，电话及电子邮件纪录也是此次改版的重点。申请人必须列出过去五年使用过的所有电话号码，包括手机及市内电话，并说明各号码的使用期间，以及属于个人或工作用途。过去十年使用过的电子邮件地址也必须申报，同样要区分个人及商业用途。
+
+这项要求也涵盖曾在美国以外地区使用的联络方式，以及已经停用或只短期使用的帐号。换言之，申请人不能只提供目前使用的手机号码及电子邮件地址，还须尽可能整理过去多年的联络纪录。
+
+家庭成员资料方面，新版表格扩大要求申报父母及兄弟姊妹的个人资讯，包括同父异母、同母异父及继兄弟姊妹。即使亲属已经过世，原则上仍须提供相关资料。
+
+申请人须提供家庭成员的法定姓名、出生日期及出生地点、目前居住地址、美国社会安全号码（Social Security Number，如有），以及过去五年使用过的电话号码。若父母或兄弟姊妹已经过世，或申请人不知道其目前下落，则可依照表格指示处理地址资料。
+
+子女方面，申报范围不再限于未成年子女或与申请人同住的孩子，而是涵盖所有年龄层及不同居住地的子女，包括成年子女、居住海外的子女、继子女及依法收养的子女。失踪或已经过世的子女也在申报范围内。
+
+此外，申请人还须提供目前及过去曾持有的国籍资料，以及现有护照、旅行文件和最近一本已过期护照等资讯。新版表格也要求提供一名可协助核实申请人身分的联络人。
+
+工作及教育背景同样有所扩充。除了原有的就业及就学纪录，申请人还须提供雇主的联邦税务识别号码（FEIN）、邮寄地址及实际营业地址，以及就读科系等资料。这些资讯可供移民官比对申请人过去的工作、教育及移民申报纪录。
+
+新版表格并未改变一般绿卡持有人申请入籍的基本资格。大部分永久居民仍须符合持有绿卡五年的规定，符合特定条件的美国公民配偶则通常可适用三年居住规定。不过，资料申报范围扩大后，移民官将能掌握更多申请人的历史资讯，核对过去移民申请中涉及的婚姻关系、工作经历，以及取得绿卡的过程。
+
+移民局表示，新增栏位若未填写，并不代表申请会自动遭到退件或拒绝入籍。不过，申请人仍应尽可能提供完整、准确的资料，若有重要资讯缺漏，可能引发进一步查询、要求补件或延长审理时间。
+
+移民局也警告，申请人不得故意提供虚假资料或隐瞒重要事实。若刻意提交不实资讯或伪造文件，除了可能导致入籍申请遭拒，也可能影响其他移民福利，严重情况甚至涉及刑事责任。
+
+新版表格的实施时间也受到关注。移民局已发布版本日期为2026年1月30日的N-400，并订于2027年1月19日起全面改用新版。根据陈威宇提供的资讯，目前移民局官网已停止提供旧版表格下载，线上申请系统也已更新。不过，已经下载旧版表格、并符合入籍资格的人士，仍可在期限前提交纸本申请，邮戳日期最迟须为2027年1月18日，并应保留邮寄凭证。
+
+这次N-400改版也可能只是移民申请资料扩充的开始。移民局表示，入籍申请表是此次新增背景审查资料要求的首份移民表格，未来其他移民申请表格也将陆续更新。对准备申请入籍的绿卡持有人而言，提早整理社群帐号、历年联络方式、家庭成员及工作教育纪录，将有助减少申请过程中的资料缺漏及审理延误。
+
+標籤：美国、移民、中国
+
+
+---
 ### 法国2027年借债创新高 达3400亿欧元
 
 *2026-12-22 16:09｜娜塔莎*
@@ -2476,7 +2530,7 @@ Chine © 网络
 
 发表时间： 22/12/2026 - 17:09
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F5e8eddf0-fa29-11f1-acd5-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP26345373500669.jpg&q=75"></div><p align="center"><em>2026年12月11日星期五，在巴黎，法国总理动用特别措施，未经表决便强行通过了一项关键预算法案，法国政府面临不信任动议投票，这是国民议会的现场画面。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/5e8eddf0-fa29-11f1-acd5-b345180e84f4/w:1024/p:16x9/AP26345373500669.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月11日星期五，在巴黎，法国总理动用特别措施，未经表决便强行通过了一项关键预算法案，法国政府面临不信任动议投票，这是国民议会的现场画面。</em></p>
 
 2026年12月11日星期五，在巴黎，法国总理动用特别措施，未经表决便强行通过了一项关键预算法案，法国政府面临不信任动议投票，这是国民议会的现场画面。 © AP Photo/Thibault Camus - Thibault Camus
 
@@ -2500,7 +2554,7 @@ Chine © 网络
 
 发表时间： 22/12/2026 - 15:33 更改时间： 22/12/2026 - 16:29
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6b92b882-65a0-11f1-99e2-005056bf30b7%2Fw%3A1024%2Fp%3A16x9%2FAP21083410826922-3.jpg&q=75"></div><p align="center"><em>在这张由法国海军提供的照片中，一名士兵于2021年3月21日星期日，在“迪克斯穆德”号直升机航母上，检查了在几内亚近海查获的装有古柯碱的包裹。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6b92b882-65a0-11f1-99e2-005056bf30b7/w:1024/p:16x9/AP21083410826922-3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>在这张由法国海军提供的照片中，一名士兵于2021年3月21日星期日，在“迪克斯穆德”号直升机航母上，检查了在几内亚近海查获的装有古柯碱的包裹。</em></p>
 
 在这张由法国海军提供的照片中，一名士兵于2021年3月21日星期日，在“迪克斯穆德”号直升机航母上，检查了在几内亚近海查获的装有古柯碱的包裹。 © Corentin Charles, AP
 
@@ -2526,7 +2580,7 @@ Chine © 网络
 
 发表时间： 21/12/2026 - 10:30 更改时间： 21/12/2026 - 10:33
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ffab8d9fe-fc83-11f1-9530-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAFP-20260218-97Z34X3-v2-HighRes-FrancePoliticsPartyKillingThreat.jpg&q=75"></div><p align="center"><em>警犬队的警员们站在法国左翼政党“不屈法国”（LFI）全国总部外。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/fab8d9fe-fc83-11f1-9530-dda51d11c6f2/w:1024/p:16x9/AFP-20260218-97Z34X3-v2-HighRes-FrancePoliticsPartyKillingThreat.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>警犬队的警员们站在法国左翼政党“不屈法国”（LFI）全国总部外。</em></p>
 
 警犬队的警员们站在法国左翼政党“不屈法国”（LFI）全国总部外。 © CHARLOTTE SIEMON, AFP
 
@@ -2552,7 +2606,7 @@ Chine © 网络
 
 发表时间： 21/12/2026 - 10:08 更改时间： 21/12/2026 - 10:10
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F76d8ca20-fd1b-11f1-9a43-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-21T084644Z-389441984-RC27CPATZ6O0-RTRMADP-3-ISRAEL-PALESTINIANS-FRANCE-FM-KEREM-SHALOM.jpg&q=75"></div><p align="center"><em>2026年12月21日，法国外交部长让-诺埃尔·巴罗在访问通往加沙地带南部的凯雷姆沙洛姆边境口岸以色列一侧时，指着一张加沙地带地图。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/76d8ca20-fd1b-11f1-9a43-dda51d11c6f2/w:1024/p:16x9/2026-12-21T084644Z-389441984-RC27CPATZ6O0-RTRMADP-3-ISRAEL-PALESTINIANS-FRANCE-FM-KEREM-SHALOM.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月21日，法国外交部长让-诺埃尔·巴罗在访问通往加沙地带南部的凯雷姆沙洛姆边境口岸以色列一侧时，指着一张加沙地带地图。</em></p>
 
 2026年12月21日，法国外交部长让-诺埃尔·巴罗在访问通往加沙地带南部的凯雷姆沙洛姆边境口岸以色列一侧时，指着一张加沙地带地图。 © Amir Cohen, Reuters
 
@@ -2576,7 +2630,7 @@ Chine © 网络
 
 发表时间： 20/12/2026 - 22:17 更改时间： 20/12/2026 - 22:18
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd053b7a6-fcba-11f1-a196-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-16T213359Z-1966089273-RC289PA1OH3A-RTRMADP-3-EU-SUMMIT.jpg&q=75"></div><p align="center"><em>EU leaders meet in Brussels</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d053b7a6-fcba-11f1-a196-216aed18483f/w:1024/p:16x9/2026-12-16T213359Z-1966089273-RC289PA1OH3A-RTRMADP-3-EU-SUMMIT.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>EU leaders meet in Brussels</em></p>
 
 EU leaders meet in Brussels REUTERS - Christian Hartmann
 
@@ -2618,7 +2672,7 @@ EU leaders meet in Brussels REUTERS - Christian Hartmann
 
 发表时间： 19/12/2026 - 22:22 更改时间： 19/12/2026 - 22:22
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F44303678-fbf2-11f1-a3c1-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-19T130503Z-1812216276-RC20BPAK3G8E-RTRMADP-3-FRANCE-PROTEST.jpg&q=75"></div><p align="center"><em>Protest against the high cost of living and austerity in France</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/44303678-fbf2-11f1-a3c1-dda51d11c6f2/w:1024/p:16x9/2026-12-19T130503Z-1812216276-RC20BPAK3G8E-RTRMADP-3-FRANCE-PROTEST.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Protest against the high cost of living and austerity in France</em></p>
 
 Protest against the high cost of living and austerity in France REUTERS - Stephanie Lecocq
 
@@ -2662,7 +2716,7 @@ Protest against the high cost of living and austerity in France REUTERS - Stepha
 
 发表时间： 19/12/2026 - 14:21
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6bbfdd90-5bbc-11ed-85df-005056a90284%2Fw%3A1024%2Fp%3A16x9%2F23802631lpw-23802637-article-grippe-covid19-vaccin-vaccination-pfizer-jpg_9129280_660x287.png&q=75"></div><p align="center"><em>一种基于mRNA的疫苗，可同时预防新冠肺炎和流感</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6bbfdd90-5bbc-11ed-85df-005056a90284/w:1024/p:16x9/23802631lpw-23802637-article-grippe-covid19-vaccin-vaccination-pfizer-jpg_9129280_660x287.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>一种基于mRNA的疫苗，可同时预防新冠肺炎和流感</em></p>
 
 一种基于mRNA的疫苗，可同时预防新冠肺炎和流感 © AFP
 
@@ -2698,7 +2752,7 @@ Protest against the high cost of living and austerity in France REUTERS - Stepha
 
 发表时间： 18/12/2026 - 22:39
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F771a06a8-fb2b-11f1-8c9c-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2Fexterior-bhv-marais-by.jpg&q=75"></div><p align="center"><em>France</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/771a06a8-fb2b-11f1-8c9c-dda51d11c6f2/w:1024/p:16x9/exterior-bhv-marais-by.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>France</em></p>
 
 France © 网络
 
@@ -2730,7 +2784,7 @@ BHV（Bazar de l'Hôtel de Ville），1856年开业，坐落于距离巴黎市�
 
 发表时间： 18/12/2026 - 00:42 更改时间： 18/12/2026 - 00:42
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa91b7da4-f3e6-11f1-bfbe-79671445f994%2Fw%3A1024%2Fp%3A16x9%2FAP26211606109110.jpg&q=75"></div><p align="center"><em>社交媒体</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a91b7da4-f3e6-11f1-bfbe-79671445f994/w:1024/p:16x9/AP26211606109110.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>社交媒体</em></p>
 
 社交媒体 AP Photo/undefined
 
@@ -2762,7 +2816,7 @@ BHV（Bazar de l'Hôtel de Ville），1856年开业，坐落于距离巴黎市�
 
 发表时间： 16/12/2026 - 22:47
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3678e2aa-f99a-11f1-abbb-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-12T133240Z-287432032-RC2B6PABAKLN-RTRMADP-3-FRANCE-CHINA-PANDAS.jpg&q=75"></div><p align="center"><em>France's Beauval Zoo bids final goodbye to giant panda twins</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/3678e2aa-f99a-11f1-abbb-dda51d11c6f2/w:1024/p:16x9/2026-12-12T133240Z-287432032-RC2B6PABAKLN-RTRMADP-3-FRANCE-CHINA-PANDAS.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>France's Beauval Zoo bids final goodbye to giant panda twins</em></p>
 
 France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicholson
 
@@ -2808,7 +2862,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 15/12/2026 - 20:58 更改时间： 16/12/2026 - 00:43
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F85f71d62-b5e1-11f1-a6b1-4d220c210a04%2Fw%3A1024%2Fp%3A16x9%2FAP26146481253686.jpg&q=75"></div><p align="center"><em>新生儿，示意图</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/85f71d62-b5e1-11f1-a6b1-4d220c210a04/w:1024/p:16x9/AP26146481253686.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新生儿，示意图</em></p>
 
 新生儿，示意图 AP Photo/Evgeniy Maloletka - Evgeniy Maloletka
 
@@ -2838,7 +2892,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 14/12/2026 - 20:17
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fbddb55de-f7f1-11f1-895b-2dd007c79b74%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T104406Z-1750758704-RC2M7PA7NJVM-RTRMADP-3-FRANCE-BUDGET.jpg&q=75"></div><p align="center"><em>法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/bddb55de-f7f1-11f1-895b-2dd007c79b74/w:1024/p:16x9/2026-12-14T104406Z-1750758704-RC2M7PA7NJVM-RTRMADP-3-FRANCE-BUDGET.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。</em></p>
 
 法国总理塞巴斯蒂安·勒科尔尼出席了针对法国政府社会保障融资法案（2027年社会保障融资法案第二部分）和预算法案（2027年预算法案第一部分）的一系列不信任动议的辩论和表决。 © Benoit Tessier, Reuters
 
@@ -2862,7 +2916,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 14/12/2026 - 19:17 更改时间： 14/12/2026 - 19:22
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F57eef73e-f7e8-11f1-9a34-c77440bc5c4d%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T175103Z-1089459953-RC22ZOAFZPUR-RTRMADP-3-FRANCE-MEDIA.jpg&q=75"></div><p align="center"><em>2026年12月1日，在法国巴黎国民议会，记者们正在工作，麦克风上可见法国一家全国性24小时私营新闻电视频道CNEWS的标志。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/57eef73e-f7e8-11f1-9a34-c77440bc5c4d/w:1024/p:16x9/2026-12-14T175103Z-1089459953-RC22ZOAFZPUR-RTRMADP-3-FRANCE-MEDIA.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月1日，在法国巴黎国民议会，记者们正在工作，麦克风上可见法国一家全国性24小时私营新闻电视频道CNEWS的标志。</em></p>
 
 2026年12月1日，在法国巴黎国民议会，记者们正在工作，麦克风上可见法国一家全国性24小时私营新闻电视频道CNEWS的标志。 © Sarah Meyssonnier, Reuters
 
@@ -2880,13 +2934,13 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 *2026-12-14 14:32｜艾米*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd05a247e-b451-11ee-94f4-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fmain-paris--autre-angle-v3.png&q=75"></div><p align="center"><em>法国生活</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d05a247e-b451-11ee-94f4-005056bfb2b6/w:480/p:1x1/main-paris--autre-angle-v3.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>法国生活</em></p>
 
 发表时间： 14/12/2026 - 15:32
 
 如今在法国做年轻人更难吗？这是一段时间以来，尤其是法国高中大学生抗议潮以来，媒体高度关注的话题，报道分析的一个焦点集中在Z 世代和婴儿潮一代之间代际冲突。退休、工作、住房等引发 Z 世代和婴儿潮一代之间代际冲突的热门话题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F10d7825e-c709-11f1-adf6-e362370cce2e%2Fw%3A1024%2Fp%3A16x9%2F2026-10-13T130745Z-610076641-RC2C2OALYP27-RTRMADP-3-FRANCE-PROTEST.jpg&q=75"></div><p align="center"><em>2026年10月13日，在巴黎举行的示威活动中，高中生和大学生挥舞着法国国旗，走过塞纳河上的一座桥。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/10d7825e-c709-11f1-adf6-e362370cce2e/w:1024/p:16x9/2026-10-13T130745Z-610076641-RC2C2OALYP27-RTRMADP-3-FRANCE-PROTEST.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年10月13日，在巴黎举行的示威活动中，高中生和大学生挥舞着法国国旗，走过塞纳河上的一座桥。</em></p>
 
 2026年10月13日，在巴黎举行的示威活动中，高中生和大学生挥舞着法国国旗，走过塞纳河上的一座桥。 REUTERS - Abdul Saboor
 
@@ -2928,7 +2982,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 13/12/2026 - 20:13 更改时间： 13/12/2026 - 20:13
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc84d548e-f6e5-11f1-bb46-79671445f994%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261213-E2D96XV-v1-HighRes-France2027PoliticsElection.jpg&q=75"></div><p align="center"><em>2026年12月13日，法国绿党（Les Ecologistes）主席玛丽娜·通德利耶在巴黎举行新闻发布会。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/c84d548e-f6e5-11f1-bb46-79671445f994/w:1024/p:16x9/AFP-20261213-E2D96XV-v1-HighRes-France2027PoliticsElection.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月13日，法国绿党（Les Ecologistes）主席玛丽娜·通德利耶在巴黎举行新闻发布会。</em></p>
 
 2026年12月13日，法国绿党（Les Ecologistes）主席玛丽娜·通德利耶在巴黎举行新闻发布会。 © Kenzo Tribouillard / AFP
 
@@ -2956,7 +3010,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 13/12/2026 - 19:13 更改时间： 13/12/2026 - 21:42
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F09a3591e-f71e-11f1-b8fd-79671445f994%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261213-E2DR4LC-v1-HighRes-France2027PoliticsElection.jpg&q=75"></div><p align="center"><em>2026年12月13日，2027年总统大选中“新能量”党的候选人大卫·利斯纳在里昂附近举行的一场竞选集会上发表讲话。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/09a3591e-f71e-11f1-b8fd-79671445f994/w:1024/p:16x9/AFP-20261213-E2DR4LC-v1-HighRes-France2027PoliticsElection.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月13日，2027年总统大选中“新能量”党的候选人大卫·利斯纳在里昂附近举行的一场竞选集会上发表讲话。</em></p>
 
 2026年12月13日，2027年总统大选中“新能量”党的候选人大卫·利斯纳在里昂附近举行的一场竞选集会上发表讲话。 © Alex Martin, AFP
 
@@ -2980,7 +3034,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 12/12/2026 - 21:46 更改时间： 12/12/2026 - 21:47
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fdb7a1c5a-c296-11f1-bbf1-c55799ef8309%2Fw%3A1024%2Fp%3A16x9%2F2026-09-10T140411Z-1315495157-RC2VFNAHQ2FY-RTRMADP-3-FRANCE-ECONOMY.jpg&q=75"></div><p align="center"><em>2026年9月9日，位于法国巴黎的法国经济与财政部大楼。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/db7a1c5a-c296-11f1-bbf1-c55799ef8309/w:1024/p:16x9/2026-09-10T140411Z-1315495157-RC2VFNAHQ2FY-RTRMADP-3-FRANCE-ECONOMY.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年9月9日，位于法国巴黎的法国经济与财政部大楼。</em></p>
 
 2026年9月9日，位于法国巴黎的法国经济与财政部大楼。 © Abdul Saboor, Reuters
 
@@ -3004,7 +3058,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 11/12/2026 - 21:43
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0bfc35d6-f3c8-11f1-9a89-39135063a4e7%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261202-HL-AJAUSSAUD-3410110-v1-HighRes-FrancePoliceRiotShieldsProtestCrow.jpg&q=75"></div><p align="center"><em>2026年12月1日，巴黎街头，全副武装的防暴警察手持盾牌。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/0bfc35d6-f3c8-11f1-9a89-39135063a4e7/w:1024/p:16x9/AFP-20261202-HL-AJAUSSAUD-3410110-v1-HighRes-FrancePoliceRiotShieldsProtestCrow.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月1日，巴黎街头，全副武装的防暴警察手持盾牌。</em></p>
 
 2026年12月1日，巴黎街头，全副武装的防暴警察手持盾牌。 © Hans Lucas via AFP - ANTOINE JAUSSAUD
 
@@ -3030,7 +3084,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 11/12/2026 - 21:32 更改时间： 11/12/2026 - 21:33
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd7c9ffde-f4e2-11f1-a2c5-f7e012e49acf%2Fw%3A1024%2Fp%3A16x9%2F2026-12-10T111846Z-1948243647-RC2Z4PA82SYQ-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg&q=75"></div><p align="center"><em>2026年12月10日，法国总统埃马纽埃尔·马克龙在位于法国巴黎军事学院（Ecole Militaire）园区内的战争学院（Ecole de Guerre）150周年纪念仪式上发表讲话。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d7c9ffde-f4e2-11f1-a2c5-f7e012e49acf/w:1024/p:16x9/2026-12-10T111846Z-1948243647-RC2Z4PA82SYQ-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月10日，法国总统埃马纽埃尔·马克龙在位于法国巴黎军事学院（Ecole Militaire）园区内的战争学院（Ecole de Guerre）150周年纪念仪式上发表讲话。</em></p>
 
 2026年12月10日，法国总统埃马纽埃尔·马克龙在位于法国巴黎军事学院（Ecole Militaire）园区内的战争学院（Ecole de Guerre）150周年纪念仪式上发表讲话。 © Thomas Samson, via Reuters
 
@@ -3056,7 +3110,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 11/12/2026 - 17:55
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fdb3ceb56-f55d-11f1-97a2-79671445f994%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261211-HL-XBOUZAS-3417786-v1-HighRes-FrancePoliticsGovernment493Plfss2027.jpg&q=75"></div><p align="center"><em>周五（12月11日），法国总理勒科尔尼在议会发言。</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/db3ceb56-f55d-11f1-97a2-79671445f994/w:1024/p:16x9/AFP-20261211-HL-XBOUZAS-3417786-v1-HighRes-FrancePoliticsGovernment493Plfss2027.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>周五（12月11日），法国总理勒科尔尼在议会发言。</em></p>
 
 周五（12月11日），法国总理勒科尔尼在议会发言。 Hans Lucas via AFP - XOSE BOUZAS
 
@@ -3082,7 +3136,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 11/12/2026 - 17:09 更改时间： 11/12/2026 - 17:09
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa250feb2-f57c-11f1-8326-efe0e62d6892%2Fw%3A1024%2Fp%3A16x9%2F2026-12-11T112730Z-946019487-RC2N5PACBSSJ-RTRMADP-3-CHINA-FRANCE.jpg&q=75"></div><p align="center"><em>2026年12月11日，法国外交部长让-诺埃尔·巴罗在中国北京举行的新闻发布会上向记者发表讲话。（Adek Berry/Pool via REUTERS）</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a250feb2-f57c-11f1-8326-efe0e62d6892/w:1024/p:16x9/2026-12-11T112730Z-946019487-RC2N5PACBSSJ-RTRMADP-3-CHINA-FRANCE.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月11日，法国外交部长让-诺埃尔·巴罗在中国北京举行的新闻发布会上向记者发表讲话。（Adek Berry/Pool via REUTERS）</em></p>
 
 2026年12月11日，法国外交部长让-诺埃尔·巴罗在中国北京举行的新闻发布会上向记者发表讲话。（Adek Berry/Pool via REUTERS） via REUTERS - ADEK BERRY
 
@@ -3130,7 +3184,7 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 发表时间： 10/12/2026 - 22:53
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F19070ae0-f4e4-11f1-88fb-f7e012e49acf%2Fw%3A1024%2Fp%3A16x9%2F2026-12-10T113055Z-395343254-RC2Z4PATXS6Y-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg&q=75"></div><p align="center"><em>French President Macron attends Ecole de Guerre anniversary in Paris</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/19070ae0-f4e4-11f1-88fb-f7e012e49acf/w:1024/p:16x9/2026-12-10T113055Z-395343254-RC2Z4PATXS6Y-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>French President Macron attends Ecole de Guerre anniversary in Paris</em></p>
 
 French President Macron attends Ecole de Guerre anniversary in Paris via REUTERS - Thomas Samson
 
@@ -3158,7 +3212,7 @@ French President Macron attends Ecole de Guerre anniversary in Paris via REUTERS
 
 发表时间： 10/12/2026 - 22:44
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd7c9ffde-f4e2-11f1-a2c5-f7e012e49acf%2Fw%3A1024%2Fp%3A16x9%2F2026-12-10T111846Z-1948243647-RC2Z4PA82SYQ-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg&q=75"></div><p align="center"><em>French President Macron attends Ecole de Guerre anniversary in Paris</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d7c9ffde-f4e2-11f1-a2c5-f7e012e49acf/w:1024/p:16x9/2026-12-10T111846Z-1948243647-RC2Z4PA82SYQ-RTRMADP-3-FRANCE-DEFENCE-MACRON.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>French President Macron attends Ecole de Guerre anniversary in Paris</em></p>
 
 French President Macron attends Ecole de Guerre anniversary in Paris via REUTERS - Thomas Samson
 
@@ -3188,7 +3242,7 @@ French President Macron attends Ecole de Guerre anniversary in Paris via REUTERS
 
 发表时间： 09/12/2026 - 22:25
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F02a3833c-f417-11f1-8fcd-79671445f994%2Fw%3A1024%2Fp%3A16x9%2Fimages-332.jpg&q=75"></div><p align="center"><em>France/Ukraine</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/02a3833c-f417-11f1-8fcd-79671445f994/w:1024/p:16x9/images-332.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>France/Ukraine</em></p>
 
 France/Ukraine © REUTERS - Alice Sacco
 
@@ -3220,7 +3274,7 @@ France/Ukraine © REUTERS - Alice Sacco
 
 发表时间： 09/12/2026 - 00:19
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0aaf750a-f259-11f1-a00e-bb901a9e300d%2Fw%3A1024%2Fp%3A16x9%2F2026-12-07T160223Z-1241755137-RC223PAAZ0TK-RTRMADP-3-FRANCE-PROTEST-PM.jpg&q=75"></div><p align="center"><em>法国总理勒科尔尼</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/0aaf750a-f259-11f1-a00e-bb901a9e300d/w:1024/p:16x9/2026-12-07T160223Z-1241755137-RC223PAAZ0TK-RTRMADP-3-FRANCE-PROTEST-PM.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>法国总理勒科尔尼</em></p>
 
 法国总理勒科尔尼 via REUTERS - JULIEN DE ROSA
 
@@ -3268,7 +3322,7 @@ France/Ukraine © REUTERS - Alice Sacco
 
 发表时间： 08/12/2026 - 22:29
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F71c4f0c6-f34e-11f1-a7cd-bb901a9e300d%2Fw%3A1024%2Fp%3A16x9%2F2026-12-08T094540Z-1947556056-RC2L3PATH94A-RTRMADP-3-FRANCE-POLITICS-NUCLEAR.jpg&q=75"></div><p align="center"><em>French President Macron holds a meeting about nuclear energy plans, in Paris</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/71c4f0c6-f34e-11f1-a7cd-bb901a9e300d/w:1024/p:16x9/2026-12-08T094540Z-1947556056-RC2L3PATH94A-RTRMADP-3-FRANCE-POLITICS-NUCLEAR.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>French President Macron holds a meeting about nuclear energy plans, in Paris</em></p>
 
 French President Macron holds a meeting about nuclear energy plans, in Paris via REUTERS - Teresa Suarez
 
@@ -3306,7 +3360,7 @@ French President Macron holds a meeting about nuclear energy plans, in Paris via
 
 发表时间： 07/12/2026 - 22:23
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6172191c-f284-11f1-b838-39135063a4e7%2Fw%3A1024%2Fp%3A16x9%2F2f9d585dbe1cc49c2a329b2a325fd91377bb78ff.jpg&q=75"></div><p align="center"><em>Le secrétaire général de la Défense et la sécurité nationale (SGDSN) Nicolas Roche, à Paris le 19 novembre 2026</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6172191c-f284-11f1-b838-39135063a4e7/w:1024/p:16x9/2f9d585dbe1cc49c2a329b2a325fd91377bb78ff.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Le secrétaire général de la Défense et la sécurité nationale (SGDSN) Nicolas Roche, à Paris le 19 novembre 2026</em></p>
 
 Le secrétaire général de la Défense et la sécurité nationale (SGDSN) Nicolas Roche, à Paris le 19 novembre 2026 © 网络
 
@@ -3365,21 +3419,3 @@ Le secrétaire général de la Défense et la sécurité nationale (SGDSN) Nicol
 奎恩和冰桶挑战另一发起人弗瑞兹（Pete Frates）曾一同被提名为「时代杂志」（Time）年度风云人物；曾是美国波士顿学院棒球队明星队长的弗瑞兹2012年诊断罹患渐冻症，与病魔缠斗7年后于去年底辞世，享年34岁。
 
 另一冰桶挑战发起人谢奈尔嘉（Anthony Senerchia）则于2017年过世，享年46岁。（译者：刘文瑜/核稿：卢映孜）
-
-
----
-### 川普竞选阵营宣布与律师鲍尔分道扬镳 – 法国国际广播电台 - RFI
-
-*2020-11-23 07:20｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-（法新社华盛顿22日电） 美国总统川普竞选阵营今天宣布，不再与律师鲍尔（Sidney Powell）合作。
-
-川普竞选阵营的律师朱利安尼（Rudy Giuliani）和艾里斯（Jenna Ellis）在声明中说：「鲍尔现在自行执行律师业务，她不是川普法律团队一员。」
-
-多家媒体报导，尽管拜登（Joe Biden）的普选票比川普多超过600万张，选举人票数也以306张领先川普232张，超过270张当选门槛，川普仍拒绝承认败选，鲍尔也主张川普压倒性击败拜登。
-
-朱利安尼和鲍尔等川普律师在19日记者会大谈选举阴谋论，广受嘲讽。
-
-鲍尔宣称投票系统出现舞弊问题，还说「共产主义国家资金」可能与投票系统遇骇有关，这些资金来自古巴、委内瑞拉，可能还包括中国。

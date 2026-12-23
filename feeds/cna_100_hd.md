@@ -2012,7 +2012,7 @@ METR研究人員芮恩（David Rein）在研究期間曾進駐Anthropic工作，
 
 這項研究結果將重創Anthropic試圖在瞬息萬變的AI產業中，將自己塑造成最負責任公司的形象。此時，美國及其他國家的許多國會議員，也正積極推動制定更嚴格的AI技術監管規範。（編譯： 陳昱婷 ）1151223
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/webphotos/WebOrigin/440x440_876548254971.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/webphotos/WebOrigin/650x650_309631672192.jpg?w=1200&ssl=1&quality=75"></div>
 
 Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models
 

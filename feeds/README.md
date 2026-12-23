@@ -107,7 +107,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：Public domain（僅限 VOA 原創內容）及公眾
 - 轉載條件 Reuse terms：VOA 原創報導屬美國公共領域（public domain）；AP、路透社、AFP 等第三方通訊社素材除外，本轉載只轉文字。
 - 公帑資助聲明 Public-funding statement：VOA 由美國國會撥款（USAGM）資助、章程保障編輯獨立；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-23 17:33 UTC
+- 最新文章時間 Latest article：2026-12-23 19:26 UTC
 - 訂閱 Subscribe：[XML 50篇](voachinese_50.xml)｜[MD 50篇](voachinese_50.md)｜[XML 50篇高清 HD](voachinese_50_hd.xml)｜[MD 50篇高清 HD](voachinese_50_hd.md)｜[XML 100篇](voachinese_100.xml)｜[MD 100篇](voachinese_100.md)｜[XML 100篇高清 HD](voachinese_100_hd.xml)｜[MD 100篇高清 HD](voachinese_100_hd.md)
 
 ## <img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.voacantonese.com.ico" width="20" height="20"> 美国之音粤语网 VOA Cantonese
@@ -125,7 +125,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：歡迎重用 RFA 原創文字內容及公眾
 - 轉載條件 Reuse terms：RFA 條款：歡迎重用原創文字，但嚴禁音訊、影片及圖片，因此本轉載只含文字；須附 RFA 指定致謝字句、原文網址，並保留文中所有超連結。
 - 公帑資助聲明 Public-funding statement：RFA 由美國國會撥款（USAGM）資助，屬非營利私營媒體；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-23 14:53 UTC
+- 最新文章時間 Latest article：2026-12-23 19:27 UTC
 - 訂閱 Subscribe：[XML 50篇](rfamandarin_50.xml)｜[MD 50篇](rfamandarin_50.md)｜[XML 50篇高清 HD](rfamandarin_50_hd.xml)｜[MD 50篇高清 HD](rfamandarin_50_hd.md)｜[XML 100篇](rfamandarin_100.xml)｜[MD 100篇](rfamandarin_100.md)｜[XML 100篇高清 HD](rfamandarin_100_hd.xml)｜[MD 100篇高清 HD](rfamandarin_100_hd.md)
 
 ## <img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.un.org.ico" width="20" height="20"> 聯合國新聞 UN News（中文）
@@ -295,7 +295,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬德國之聲（Deutsche Welle）及公眾
 - 轉載條件 Reuse terms：DW 由德國聯邦政府及各州稅收資助；DW 條款原則上不允許全文轉載，本轉載註明出處並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：DW 由德國納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-23 17:27 UTC
+- 最新文章時間 Latest article：2026-12-23 19:18 UTC
 - 訂閱 Subscribe：[XML 50篇](dwenglish_50.xml)｜[MD 50篇](dwenglish_50.md)｜[XML 50篇高清 HD](dwenglish_50_hd.xml)｜[MD 50篇高清 HD](dwenglish_50_hd.md)｜[XML 100篇](dwenglish_100.xml)｜[MD 100篇](dwenglish_100.md)｜[XML 100篇高清 HD](dwenglish_100_hd.xml)｜[MD 100篇高清 HD](dwenglish_100_hd.md)
 
 ## <img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.bbc.com.ico" width="20" height="20"> BBC News English（英國廣播公司英文）
@@ -313,7 +313,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬澳洲廣播公司（ABC）及公眾
 - 轉載條件 Reuse terms：ABC 由澳洲納稅人公帑資助；須註明出處 ABC News 並附原文連結。
 - 公帑資助聲明 Public-funding statement：ABC 由澳洲納稅人公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-23 18:44 UTC
+- 最新文章時間 Latest article：2026-12-23 19:24 UTC
 - 訂閱 Subscribe：[XML 50篇](abcenglish_50.xml)｜[MD 50篇](abcenglish_50.md)｜[XML 50篇高清 HD](abcenglish_50_hd.xml)｜[MD 50篇高清 HD](abcenglish_50_hd.md)｜[XML 100篇](abcenglish_100.xml)｜[MD 100篇](abcenglish_100.md)｜[XML 100篇高清 HD](abcenglish_100_hd.xml)｜[MD 100篇高清 HD](abcenglish_100_hd.md)
 
 ## <img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcn.yna.co.kr.ico" width="20" height="20"> 韓聯社中文網 Yonhap News（韓國國家通訊社）
@@ -349,7 +349,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬新報業媒體信託（SPH Media Trust）所有
 - 轉載條件 Reuse terms：聯合早報由新加坡政府資助之新報業媒體信託出版；須註明出處 聯合早報並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：聯合早報所屬新報業媒體信託獲新加坡政府公帑資助；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-23 23:46 UTC
+- 最新文章時間 Latest article：2026-12-24 03:20 UTC
 - 訂閱 Subscribe：[XML 50篇](zaobao_50.xml)｜[MD 50篇](zaobao_50.md)｜[XML 50篇高清 HD](zaobao_50_hd.xml)｜[MD 50篇高清 HD](zaobao_50_hd.md)｜[XML 100篇](zaobao_100.xml)｜[MD 100篇](zaobao_100.md)｜[XML 100篇高清 HD](zaobao_100_hd.xml)｜[MD 100篇高清 HD](zaobao_100_hd.md)
 
 ## <img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.redants.sg.ico" width="20" height="20"> 紅螞蟻 RedAnts（新報業媒體信託 SPH Media）
@@ -403,7 +403,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬西貢解放日報（Sai Gon Giai Phong）所有
 - 轉載條件 Reuse terms：西貢解放日報為胡志明市市委機關報（越南唯一華文日報）；須註明出處 西貢解放日報並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：西貢解放日報為胡志明市市委機關報（國有黨政媒體）；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-23 23:00 UTC
+- 最新文章時間 Latest article：2026-12-24 02:10 UTC
 - 訂閱 Subscribe：[XML 50篇](sggp_50.xml)｜[MD 50篇](sggp_50.md)｜[XML 50篇高清 HD](sggp_50_hd.xml)｜[MD 50篇高清 HD](sggp_50_hd.md)｜[XML 100篇](sggp_100.xml)｜[MD 100篇](sggp_100.md)｜[XML 100篇高清 HD](sggp_100_hd.xml)｜[MD 100篇高清 HD](sggp_100_hd.md)
 
 ## <img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcn.akp.gov.kh.ico" width="20" height="20"> 柬埔寨新聞社中文 AKP（Agence Kampuchea Presse）
@@ -520,7 +520,7 @@ Per-source details (official site, license, reuse terms, public-funding statemen
 - 授權條款 License：版權屬越南之聲（Voice of Vietnam）所有
 - 轉載條件 Reuse terms：VOV 為越南國家廣播電台（公帑撥款）；須註明出處 越南之聲並附原文連結，僅作資訊傳遞。
 - 公帑資助聲明 Public-funding statement：越南之聲（VOV）由越南政府公帑撥款；因此公眾可以將其內容用於非營利用途；this media source uses public funds, aka people's money; therefore, people get to use its contents for non-profit use cases.
-- 最新文章時間 Latest article：2026-12-23 12:30 UTC
+- 最新文章時間 Latest article：2026-12-23 12:28 UTC
 - 訂閱 Subscribe：[XML 50篇](vovworld_50.xml)｜[MD 50篇](vovworld_50.md)｜[XML 50篇高清 HD](vovworld_50_hd.xml)｜[MD 50篇高清 HD](vovworld_50_hd.md)｜[XML 100篇](vovworld_100.xml)｜[MD 100篇](vovworld_100.md)｜[XML 100篇高清 HD](vovworld_100_hd.xml)｜[MD 100篇高清 HD](vovworld_100_hd.md)
 
 ## <img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.swissinfo.ch.ico" width="20" height="20"> 瑞士資訊 SWI swissinfo.ch 中文（SRG SSR）

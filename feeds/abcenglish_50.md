@@ -1,3 +1,53 @@
+### Praise for firefighters who saved Victorian home as three others destroyed
+
+*2026-12-23 19:24｜Anna McGuinness, Kate Ashton, and Sacha Payne*
+
+One resident praises the efforts of CFA crews that helped save his home from a fierce bushfire at Dereel south of Ballarat, which has destroyed at least three homes.
+
+標籤：Bushfires
+
+
+---
+### The two-hour and four-hour rule on leaving food out at a party
+
+*2026-12-23 19:22｜Amy Sheehan*
+
+If you're planning to host a party or gathering this summer, it's important to understand the guidelines around how long food can safely stay out of the fridge.
+
+標籤：Food Safety
+
+
+---
+### 'Horrible' champagne a price worth paying, says rising Aussie kart racer
+
+*2026-12-23 19:09｜Michael Doyle*
+
+Melbourne teenager William Calleja is showing plenty of promise as a motor racer, after winning the FIA European Karting Championship in Sweden.
+
+標籤：Motor Racing、Sport
+
+
+---
+### Consumers rank seafood ahead of presents and crackers this Christmas
+
+*2026-12-23 19:04｜Elsie Adamo and Brooke Neindorf*
+
+Australians may be cutting back this Christmas, but seafood remains a festive favourite.
+
+標籤：Fishing and Aquaculture Industry、Christmas
+
+
+---
+### 'Beautiful' Christmas gift for tenants on Sydney social housing wait list
+
+*2026-12-23 18:57｜Miriah Davis*
+
+Sashi is one of 20 residents moving into a $8.5 million social housing complex managed by Homes NSW and built specifically for seniors.
+
+標籤：Social Housing
+
+
+---
 ### Illicit tobacco shutdown powers used for first time in Tasmania
 
 *2026-12-23 18:44*
@@ -195,53 +245,3 @@ Matt Renshaw struggles as he tests out his sore hamstring just days out from the
 A fisherman reported the suspicious package at Booyan Boat Ramp, north of Bundaberg, with police determining it could contain human remains.
 
 標籤：Police
-
-
----
-### Court dismisses defamation appeal from former partner of murdered Shandee Blackburn
-
-*2026-12-23 05:35｜Liam O'Connell*
-
-The Queensland Court of Appeal dismissed an appeal from the former partner of murdered Queensland woman Shandee Blackburn, over a failed 2024 defamation case against Ms Blackburn's sister and journalist Hedley Thomas.
-
-標籤：Courts
-
-
----
-### Almost 80 years separate Dom and Ruth but both find acceptance on the green
-
-*2026-12-23 05:28｜Oliver Brown*
-
-Thirteen-year-old Dominic Conti-Harding lives with multiple disabilities and has found his place in the world alongside 93-year-old lawn bowls competitor Ruth Christie.
-
-標籤：People With Disability、Disability Access、Older People、Sport
-
-
----
-### WA to buy back multi-billion-dollar freight rail network from private hands
-
-*2026-12-23 05:00｜Nicolas Perpitch and Courtney Withers*
-
-Deputy Premier Rita Saffioti announces the government will return the 5,500-kilometre network, crucial for transporting grain and other resources, to public ownership.
-
-標籤：Rail Transport Industry、State and Territory Government、Agriculture
-
-
----
-### Coles trumpets sales boost as losses mount for Woolworths
-
-*2026-12-23 04:43｜Nassim Khadem*
-
-Supermarket giant Coles says its sales have risen since the debilitating cyber-attack on its major rival Woolworths halted online ordering and crippled distribution and supply chains.
-
-標籤：Supermarkets、Christmas、Local Food Systems、Cyber Security
-
-
----
-### Wastewater blockage leads to 'unpleasant' smell that woke riverside Sydney residents
-
-*2026-12-23 04:29｜Declan Bowring*
-
-Sydney Water says it has located and remedied the source of an unpleasant stench that has been noticed across several suburbs along the Cooks River in the city's south-west.
-
-標籤：Pollution

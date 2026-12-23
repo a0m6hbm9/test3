@@ -194,11 +194,41 @@
 
 
 ---
+### 多数瑞士大型企业未公开在各国纳税情况
+
+*2026-12-23 08:30｜更新：2026-12-23 16:03｜SWI swissinfo.ch*
+
+瑞士 投资机构Ethos基金会调研发现，多数瑞士大型上市公司未按国家披露纳税情况，使投资者难以全面评估企业的税务风险。随着欧盟新规实施，多家瑞士大型企业将在年底前首次公布国别税务报告。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fec1717975118cccb9a9ffa66a795c6e52866f83f-92570718.jpg%3Fver%3Dbb99b5b5&q=75"></div><p align="center"><em>72%的大型企业税务信息披露不完整。</em></p>
+
+72%的大型企业税务信息披露不完整。 Keystone-SDA
+
+在接受评估的46家企业中，近四分之三的企业在这一指标上被Ethos基金会评为零分。
+
+按国家分别披露纳税信息，有助于投资者更准确地评估企业的税务行为及相关风险，例如可能面临的补缴税款和罚款等。
+
+Ethos基金会依据23项标准，对瑞士市场扩展指数(SMI Expanded Index)成分企业公开披露的信息进行了评估。目前，只有人力资源服务公司德科(Adecco)自愿披露其在各国的纳税情况。
+
+欧盟的新规定有望提高企业的税务透明度。根据相关要求，许多瑞士大型企业必须在今年年底前首次公布按国家划分的税务报告。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75"></div><p align="center"><em>符合JTI标准</em></p>
+
+相关内容: 瑞士资讯SWI swissinfo.ch得到新闻信任计划的认证
+
+您可以在这里找到读者与我们记者团队 正在讨论 交流的话题。
+
+请加入我们！如果您想就本文涉及的话题展开新的讨论，或者想向我们反映您发现的事实错误，请发邮件给我们： chinese@swissinfo.ch 。
+
+
+---
 ### 对空椅子骂欧巴马成名场面 硬汉克林伊斯威特挺同婚也反战
 
 *2026-12-23 08:20｜更新：2026-12-23 08:40｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92587571.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92587571.jpg%3Fver%3D0ffd417b&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社巴黎22日电） 以沉默寡言硬汉闻名的影星兼导演克林伊斯威特今天辞世，享寿96岁。他2012年在共和党大会对着空椅子痛骂前总统欧巴马，成了演艺圈最令人印象深刻的政治站台演说之一。
 
@@ -260,7 +290,7 @@
 
 *2026-12-23 08:05｜更新：2026-12-23 08:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92587554.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92587554.jpg%3Fver%3D2c697072&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社维尔纽斯22日电） 立陶宛国会今天通过法案，禁止俄罗斯与白俄罗斯公民在战略或军事设施附近购置房产，理由是担忧莫斯科与盟友明斯克带来的安全威胁。
 
@@ -286,7 +316,7 @@
 
 *2026-12-23 07:20｜更新：2026-12-23 07:40｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92587338.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92587338.jpg%3Fver%3Df6ad735d&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社基辅23日电） 俄罗斯加强以无人机和飞弹攻击乌克兰首都基辅，潘琴科－韦普希纳（Svitlana Panchenko-Vepshyna）一家收拾行李，离开基辅郊区的住家，搬到数百公里外、靠近罗马尼亚边界且相对安全的西部城市车尼夫契（Chernivtsi），准备在当地过耶诞假期。
 
@@ -308,7 +338,7 @@
 
 *2026-12-23 07:20｜更新：2026-12-23 07:41｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92587366.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92587366.jpg%3Fver%3D225ca4ec&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社威灵顿23日电） 纽西兰最大城市奥克兰性情多变的市长，先前扬言杀害一名询问他与中国关系的记者，如今承诺不再于公开活动上饮酒，并将接受愤怒管理谘商。
 
@@ -332,7 +362,7 @@
 
 *2026-12-23 07:20｜更新：2026-12-23 07:41｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92587380.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92587380.jpg%3Fver%3Dbfd4aeba&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社新德里23日电） 孟加拉前总理哈希纳下台后，遭缺席判处死刑的前内政部长已订好27日从印度返国的机票，引发孟加拉恐再陷政治动荡的忧虑。
 
@@ -354,7 +384,7 @@
 
 *2026-12-23 07:05｜更新：2026-12-23 07:41｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92587352.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92587352.jpg%3Fver%3Dd9acb8fb&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社布宜诺斯艾利斯22日电） 阿根廷足球传奇巨星马拉度纳（Diego Maradona）2020年逝世，法院今天判决他的医疗团队须为他的死负刑事责任，其中。私人医师卢克（Leopoldo Luque）判刑10年最重。
 
@@ -378,7 +408,7 @@
 
 *2026-12-23 06:50｜更新：2026-12-23 07:11｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92587203.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92587203.jpg%3Fver%3D1494a8fa&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社拉巴斯22日电） 玻利维亚政府今天表示，受与圣婴现象有关的致命暴洪影响，首都拉巴斯（La Paz）以北一座金矿共有35名矿工受困。
 
@@ -404,7 +434,7 @@
 
 *2026-12-23 06:50｜更新：2026-12-23 07:10｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92587175.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92587175.jpg%3Fver%3D202662c2&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社伦敦22日电） 英国一名男子头戴巴拉克拉瓦头套追逐前王子安德鲁，今天遭法院认定威胁行为罪名成立。这名丑闻缠身的王室成员曾为此案出庭作证。
 
@@ -426,7 +456,7 @@
 
 *2026-12-23 06:50｜更新：2026-12-23 07:10｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92587189.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92587189.jpg%3Fver%3Df180dcdb&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社雪梨23日电） 澳洲雪梨海滩每年都会举办「孤儿耶诞派对」，然而这类大型聚会现场留下堆积如山的垃圾与碎玻璃，带来严重环境负担与安全隐患，当局呼吁群众今年别再到海边狂欢。
 
@@ -454,7 +484,7 @@
 
 *2026-12-23 06:35｜更新：2026-12-23 07:11｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92587217.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92587217.jpg%3Fver%3D0c933630&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿22日电） 美国总统川普今天表示，政府将把美国红十字会总部出售给他自己的总统图书馆基金会，作为白宫扩建空间。批评人士痛斥这笔交易涉及贪腐，并誓言反对。
 
@@ -476,7 +506,7 @@
 
 *2026-12-23 06:05｜更新：2026-12-23 06:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92587085.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92587085.jpg%3Fver%3D47f1c5a5&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社利马22日电） 秘鲁政府今天表示，安地斯山区一条公路发生土石流，冲走多辆车辆，至少造成31人丧生。这是秘鲁5天内发生的第2起重大土石流灾害。
 
@@ -514,7 +544,7 @@
 
 纽时：伊朗无人机内惊见辉达晶片 美管制漏洞浮上台面
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92586956.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92586956.jpg%3Fver%3D64001596&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社纽约23日电） 「纽约时报」今天报导，美国情报单位检视遭拦截的伊朗无人机时，发现内部装有辉达（Nvidia）制造的晶片。
 
@@ -536,7 +566,7 @@
 
 韩国宣布迁出首尔计画 央行等174个机构将搬迁
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92586914.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92586914.jpg%3Fver%3D2b855927&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社首尔23日电） 韩国今天公布计画，将包括中央银行在内的174个机构迁出首尔，以缩小区域发展差距，尽管韩国银行（央行）强烈反对，政府仍决定推动这项计画。
 
@@ -558,7 +588,7 @@
 
 *2026-12-23 04:05｜更新：2026-12-23 04:30｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92586868.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92586868.jpg%3Fver%3D387f70bc&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社基辅22日电） 当空袭警报响彻基辅，示警俄罗斯无人机即将来袭时，瓦西柳克（Roman Vasyliuk）仍在农夫市集的摊位上整理猪肉切块，头顶仅有一顶单薄的黄蓝双色帐篷遮蔽。
 
@@ -600,7 +630,7 @@
 
 日本东京电车脱轨5伤 乘客沿铁轨徒步撤离
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92586810.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92586810.jpg%3Fver%3D3d346fbd&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社东京23日电） 日本一班列车今天上午在位于东京的京成曳舟站附近脱轨。事故车的营运商京成电铁表示，目前传出5人受伤。京成电铁将进一步调查列车出轨原因等详细情况。
 
@@ -622,7 +652,7 @@
 
 *2026-12-23 01:50｜更新：2026-12-23 02:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92586645.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92586645.jpg%3Fver%3Dfc94b285&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社佛州棕榈滩22日电） 美国总统川普今天首度会晤以色列新任总理艾森科特，会后表示对伊朗「没有迫切计画」，淡化美以对伊朗发动新一波攻势的可能性，似乎暂时否决以色列前总理尼坦雅胡力推的新攻势。
 
@@ -652,7 +682,7 @@
 
 *2026-12-23 00:35｜更新：2026-12-23 01:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92586573.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92586573.jpg%3Fver%3D80545f2f&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社首尔23日电） 北韩官媒今天报导，平壤当局抨击日本新版安全保障战略是「鲁莽」的军事扩张，并警告日本可能因此成为攻击目标。
 
@@ -676,7 +706,7 @@
 
 *2026-12-22 22:20｜更新：2026-12-22 22:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92586362.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92586362.jpg%3Fver%3D2063f5a4&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿22日电） 即将出任美国联邦参议院军事委员会主席的民主党籍参议员利德（Jack Reed）今天宣布，委员会已传唤美国国防部长赫格塞斯出席1月12日举行的听证会，就伊朗战争议题作证。
 
@@ -694,7 +724,7 @@
 
 *2026-12-22 22:20｜更新：2026-12-22 22:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92586376.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92586376.jpg%3Fver%3Df9dc515e&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社德州22日电） 美国太空探索科技公司（SpaceX）继昨天在德州发射塔回收「星舰」（Starship）火箭下节助推器后，今天成功回收上节太空船，朝完全可重复使用的轨道火箭迈进一大步。
 
@@ -718,7 +748,7 @@ SpaceX直播画面显示，这艘庞大的星舰火箭缓缓下降，稳稳停�
 
 *2026-12-22 15:50｜更新：2026-12-22 16:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92585214.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92585214.jpg%3Fver%3Dee904d32&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社佛州棕榈滩22日电） 以色列新任总理艾森科特今天展开短暂访美行程，希望挽回日益下滑的支持度，并与美国总统川普建立友谊。川普与备受争议的以色列前总理尼坦雅胡关系密切。
 
@@ -742,7 +772,7 @@ SpaceX直播画面显示，这艘庞大的星舰火箭缓缓下降，稳稳停�
 
 *2026-12-22 15:05｜更新：2026-12-22 15:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92585070.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92585070.jpg%3Fver%3D69f332cb&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社贝尔格勒22日电） 塞尔维亚首都贝尔格勒附近一座炸药工厂日前发生爆炸，内政部长今天表示，死亡人数增加到至少20人。纽时报导，美方情报指俄罗斯军事情报局是幕后主使者，遭俄方驳斥。
 
@@ -770,7 +800,7 @@ SpaceX直播画面显示，这艘庞大的星舰火箭缓缓下降，稳稳停�
 
 *2026-12-22 14:05｜更新：2026-12-22 14:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92584627.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92584627.jpg%3Fver%3Dfd2168b8&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社瓜达拉哈拉21日电） 墨西哥去年9月发生一起谋杀案，犯嫌不久后即遭逮捕，但案件于本月出现意想不到的转折，检方今天指控作家罗德里格斯的吸血鬼题材小说启发犯罪，他已遭到逮捕。
 
@@ -798,7 +828,7 @@ SpaceX直播画面显示，这艘庞大的星舰火箭缓缓下降，稳稳停�
 
 *2026-12-22 13:50｜更新：2026-12-22 14:10｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92584494.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92584494.jpg%3Fver%3De28a5114&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社吉隆坡22日电） 马来西亚首相安华（Anwar Ibrahim）今天拒绝前盟友要求解散国会的呼吁，他并坚称，尽管他与一个重要政治阵营的联盟关系破裂，自己仍掌握稳固的国会多数支持。
 
@@ -820,7 +850,7 @@ SpaceX直播画面显示，这艘庞大的星舰火箭缓缓下降，稳稳停�
 
 *2026-12-22 11:50｜更新：2026-12-22 12:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92583730.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92583730.jpg%3Fver%3Db99cab57&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社德黑兰22日电） 伊朗今天指控美国昨天在伊拉克发动无人机攻击，造成3名伊朗人及一名亲伊朗的指挥官丧生。近日伊朗首都德黑兰附近亦曾发生爆炸案，据称死者包括主导伊朗化武计画的科学家。
 
@@ -856,7 +886,7 @@ SpaceX直播画面显示，这艘庞大的星舰火箭缓缓下降，稳稳停�
 
 叶门青年运动：沙乌地空袭营地 酿13死18伤
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92583591.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92583591.jpg%3Fver%3D50d73032&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社沙那22日电） 叶门叛军「青年运动」（Houthi）今天表示，首都沙那（Sanaa）郊外一处营地遇袭，造成至少13人丧生，并指控沙乌地阿拉伯发动这起攻击。
 
@@ -1349,23 +1379,3 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 根据澳洲网路安全公司IronSights汇整的名单，12月已有超过90个澳洲组织遭遇网路事件。1151222
 
 在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
-### 秘书长人选出炉 波拉德有望暂时带领联合国
-
-*2026-12-21 22:20｜更新：2026-12-21 22:36｜SWI swissinfo.ch*
-
-秘书长人选出炉 波拉德有望暂时带领联合国
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92581208.jpg%3Fver%3D71a63a2e&q=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社联合国总部21日电） 在联合国秘书长即将卸任之际，联合国安全理事会今天票选出盖亚那籍联合国高阶官员波拉德（Catherine Pollard）出任代理秘书长。
-
-现任秘书长古特瑞斯（Antonio Guterres）任职将满10年，一周后即将卸任。
-
-波拉德的任期从2027年1月1日到2月28日，为期两个月，不过她必须经过联合国大会批准才能接替古特瑞斯。
-
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。

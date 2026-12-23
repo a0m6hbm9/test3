@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-23T18:44:52+00:00</updated>
+  <updated>2026-12-23T19:24:02+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,78 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/victoria-dereel-bushfire-south-ballarat-home-saved/107532402</id>
+    <title>Praise for firefighters who saved Victorian home as three others destroyed</title>
+    <updated>2026-12-23T19:24:02+00:00</updated>
+    <author>
+      <name>Anna McGuinness, Kate Ashton, and Sacha Payne</name>
+    </author>
+    <content type="html"><![CDATA[<p>One resident praises the efforts of CFA crews that helped save his home from a fierce bushfire at Dereel south of Ballarat, which has destroyed at least three homes.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/victoria-dereel-bushfire-south-ballarat-home-saved/107532402"/>
+    <summary>One resident praises the efforts of CFA crews that helped save his home from a fierce bushfire at Dereel south of Ballarat, which has destroyed at least three homes.</summary>
+    <category term="Bushfires"/>
+    <published>2026-12-23T19:24:02+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/how-long-can-party-food-stay-out-unrefridgerated/107402792</id>
+    <title>The two-hour and four-hour rule on leaving food out at a party</title>
+    <updated>2026-12-23T19:22:39+00:00</updated>
+    <author>
+      <name>Amy Sheehan</name>
+    </author>
+    <content type="html"><![CDATA[<p>If you're planning to host a party or gathering this summer, it's important to understand the guidelines around how long food can safely stay out of the fridge.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/how-long-can-party-food-stay-out-unrefridgerated/107402792"/>
+    <summary>If you're planning to host a party or gathering this summer, it's important to understand the guidelines around how long food can safely stay out of the fridge.</summary>
+    <category term="Food Safety"/>
+    <published>2026-12-23T19:22:39+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/teenage-kart-racer-australian-william-calleja-in-europe/107455500</id>
+    <title>'Horrible' champagne a price worth paying, says rising Aussie kart racer</title>
+    <updated>2026-12-23T19:09:56+00:00</updated>
+    <author>
+      <name>Michael Doyle</name>
+    </author>
+    <content type="html"><![CDATA[<p>Melbourne teenager William Calleja is showing plenty of promise as a motor racer, after winning the FIA European Karting Championship in Sweden.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/teenage-kart-racer-australian-william-calleja-in-europe/107455500"/>
+    <summary>Melbourne teenager William Calleja is showing plenty of promise as a motor racer, after winning the FIA European Karting Championship in Sweden.</summary>
+    <category term="Motor Racing"/>
+    <category term="Sport"/>
+    <published>2026-12-23T19:09:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/christmas-prawns-popular-despite-cost-of-living/107526984</id>
+    <title>Consumers rank seafood ahead of presents and crackers this Christmas</title>
+    <updated>2026-12-23T19:04:18+00:00</updated>
+    <author>
+      <name>Elsie Adamo and Brooke Neindorf</name>
+    </author>
+    <content type="html"><![CDATA[<p>Australians may be cutting back this Christmas, but seafood remains a festive favourite.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/christmas-prawns-popular-despite-cost-of-living/107526984"/>
+    <summary>Australians may be cutting back this Christmas, but seafood remains a festive favourite.</summary>
+    <category term="Fishing and Aquaculture Industry"/>
+    <category term="Christmas"/>
+    <published>2026-12-23T19:04:18+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/nsw-social-housing-complex-opens-to-tenants-for-christmas/107529096</id>
+    <title>'Beautiful' Christmas gift for tenants on Sydney social housing wait list</title>
+    <updated>2026-12-23T18:57:52+00:00</updated>
+    <author>
+      <name>Miriah Davis</name>
+    </author>
+    <content type="html"><![CDATA[<p>Sashi is one of 20 residents moving into a $8.5 million social housing complex managed by Homes NSW and built specifically for seniors.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/nsw-social-housing-complex-opens-to-tenants-for-christmas/107529096"/>
+    <summary>Sashi is one of 20 residents moving into a $8.5 million social housing complex managed by Homes NSW and built specifically for seniors.</summary>
+    <category term="Social Housing"/>
+    <published>2026-12-23T18:57:52+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-24/tas-illicit-tobacco-store-closures/107533376</id>
     <title>Illicit tobacco shutdown powers used for first time in Tasmania</title>
@@ -298,83 +370,5 @@
     <summary>A fisherman reported the suspicious package at Booyan Boat Ramp, north of Bundaberg, with police determining it could contain human remains.</summary>
     <category term="Police"/>
     <published>2026-12-23T06:00:27+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/john-peros-appeal-dismissed-queensland/107532208</id>
-    <title>Court dismisses defamation appeal from former partner of murdered Shandee Blackburn</title>
-    <updated>2026-12-23T05:35:38+00:00</updated>
-    <author>
-      <name>Liam O'Connell</name>
-    </author>
-    <content type="html"><![CDATA[<p>The Queensland Court of Appeal dismissed an appeal from the former partner of murdered Queensland woman Shandee Blackburn, over a failed 2024 defamation case against Ms Blackburn's sister and journalist Hedley Thomas.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/john-peros-appeal-dismissed-queensland/107532208"/>
-    <summary>The Queensland Court of Appeal dismissed an appeal from the former partner of murdered Queensland woman Shandee Blackburn, over a failed 2024 defamation case against Ms Blackburn's sister and journalist Hedley Thomas.</summary>
-    <category term="Courts"/>
-    <published>2026-12-23T05:35:38+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/teenage-lawn-bowler-finds-community-at-regional-club/107432290</id>
-    <title>Almost 80 years separate Dom and Ruth but both find acceptance on the green</title>
-    <updated>2026-12-23T05:28:13+00:00</updated>
-    <author>
-      <name>Oliver Brown</name>
-    </author>
-    <content type="html"><![CDATA[<p>Thirteen-year-old Dominic Conti-Harding lives with multiple disabilities and has found his place in the world alongside 93-year-old lawn bowls competitor Ruth Christie.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/teenage-lawn-bowler-finds-community-at-regional-club/107432290"/>
-    <summary>Thirteen-year-old Dominic Conti-Harding lives with multiple disabilities and has found his place in the world alongside 93-year-old lawn bowls competitor Ruth Christie.</summary>
-    <category term="People With Disability"/>
-    <category term="Disability Access"/>
-    <category term="Older People"/>
-    <category term="Sport"/>
-    <published>2026-12-23T05:28:13+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/wa-government-to-buy-back-regional-freight-rail-network/107531954</id>
-    <title>WA to buy back multi-billion-dollar freight rail network from private hands</title>
-    <updated>2026-12-23T05:00:09+00:00</updated>
-    <author>
-      <name>Nicolas Perpitch and Courtney Withers</name>
-    </author>
-    <content type="html"><![CDATA[<p>Deputy Premier Rita Saffioti announces the government will return the 5,500-kilometre network, crucial for transporting grain and other resources, to public ownership.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/wa-government-to-buy-back-regional-freight-rail-network/107531954"/>
-    <summary>Deputy Premier Rita Saffioti announces the government will return the 5,500-kilometre network, crucial for transporting grain and other resources, to public ownership.</summary>
-    <category term="Rail Transport Industry"/>
-    <category term="State and Territory Government"/>
-    <category term="Agriculture"/>
-    <published>2026-12-23T05:00:09+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/coles-sales-boost-as-woolworths-struggles-to-recover/107527820</id>
-    <title>Coles trumpets sales boost as losses mount for Woolworths</title>
-    <updated>2026-12-23T04:43:13+00:00</updated>
-    <author>
-      <name>Nassim Khadem</name>
-    </author>
-    <content type="html"><![CDATA[<p>Supermarket giant Coles says its sales have risen since the debilitating cyber-attack on its major rival Woolworths halted online ordering and crippled distribution and supply chains.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/coles-sales-boost-as-woolworths-struggles-to-recover/107527820"/>
-    <summary>Supermarket giant Coles says its sales have risen since the debilitating cyber-attack on its major rival Woolworths halted online ordering and crippled distribution and supply chains.</summary>
-    <category term="Supermarkets"/>
-    <category term="Christmas"/>
-    <category term="Local Food Systems"/>
-    <category term="Cyber Security"/>
-    <published>2026-12-23T04:43:13+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-23/cooks-river-stench-keeping-sydney-residents-awake/107532128</id>
-    <title>Wastewater blockage leads to 'unpleasant' smell that woke riverside Sydney residents</title>
-    <updated>2026-12-23T04:29:16+00:00</updated>
-    <author>
-      <name>Declan Bowring</name>
-    </author>
-    <content type="html"><![CDATA[<p>Sydney Water says it has located and remedied the source of an unpleasant stench that has been noticed across several suburbs along the Cooks River in the city's south-west.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-23/cooks-river-stench-keeping-sydney-residents-awake/107532128"/>
-    <summary>Sydney Water says it has located and remedied the source of an unpleasant stench that has been noticed across several suburbs along the Cooks River in the city's south-west.</summary>
-    <category term="Pollution"/>
-    <published>2026-12-23T04:29:16+00:00</published>
   </entry>
 </feed>

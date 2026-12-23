@@ -1,8 +1,54 @@
+### 男子驾巴士一路冲撞45辆车 男子被警方开枪制止后送院不治
+
+*2026-12-24 03:20｜董柏汝*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
+
+在快速公路上危险驾驶撞击多辆车辆的40岁印度籍巴士司机，无视警方多次停车警告，接连与其他车辆发生碰撞，最终遭多名警员连开多枪，上半身中弹送院后伤重身亡。事故共造成45辆车受损，21人送院接受治疗。
+
+警方星期四（12月24日）凌晨召开记者会表示，中枪身亡的是一名40岁印度籍男子，持工作准证，2010年起在新加坡工作。目前没有证据显示事件与恐怖主义有关，相信男子是独自干案；男子有精神疾病病史，事发时出现神志异常迹象。
+
+初步调查显示，男子原本应驾巴士上班，但雇主在发现他的言行怪异，还称想见外星人，怀疑他“精神有问题”，于是开车尾随其巴士。因担心男子可能对公众构成威胁，雇主于星期三（23日）傍晚报警，并通报男子的具体位置，即在泛岛快速公路（PIE）第24号出口前。
+
+警方接获通报后迅速调派警力追踪巴士，同时设法疏导沿途交通，保障其他道路使用者的安全。
+
+尽管警员多次警告男子停车，他仍置之不理，继续驾驶巴士。调查显示，车祸最终造成45辆车受损，另有21人被送往多家医院接受治疗，伤势均不危及生命。
+
+共有约20名交警和30名特别行动指挥处警员参与了这次行动。
+
+警方说，介入行动的首要目标是控制局面，避免有更多的公众受伤。由于男子不遵从警员的屡次停车警告，超过两名警员在武吉知马快速公路（BKE）向他开数枪，巴士终于停下。男子上半身中枪，送院后不治。
+
+目前没有证据显示这起事件与恐怖主义有关，警方相信男子是单独行动。警方也在调查男子的病史，以及事发前的种种情况。
+
+警方强调，警员开枪的具体情况和男子的死因，都将是调查的一部分。
+
+这场记者会由交通警局局长周利玲高级助理警察总监、特别行动指挥处区副司令许智明助理警察总监和刑事侦查局副局长许美弦高级助理警察总监主持。根据警方提供的资料，警方于傍晚约6时52分接获首通报警电话，得知男子正驾驶巴士行驶在泛岛快速公路（PIE）第24号出口前。
+
+男子随后沿着泛岛快速公路朝樟宜方向行驶。交警迅速展开行动，于晚上7时零8分，在泛岛快速公路靠近巴耶利峇路出口前开始追赶巴士。
+
+男子一路驶向樟宜，随后转入东海岸公园大道（ECP）朝市区方向行驶，再经滨海快速公路（MCE）驶上亚逸拉惹快速公路（AYE），朝大士方向前进。
+
+他抵达亚逸拉惹快速公路尽头后掉头，朝中央快速公路（CTE）方向行驶，并在晚上8时46分，于中央快速公路介于摩绵路（Moulmein Road）和惹兰峇合宜亚（Jalan Bahagia）之间的路段，与其他车辆发生碰撞。
+
+男子随后继续沿中央快速公路朝实里达快速公路（SLE）方向行驶，途经实里达快速公路，最终驶上武吉知马快速公路。
+
+国务资政兼国家安全统筹部长及内政部长尚穆根星期四凌晨2时38分在脸书发文说，男子危险驾驶雇主的巴士，危及其他道路使用者的安全。
+
+尚穆根说，警方接获通报后迅速找到巴士，并多次警告男子停车。然而，男子不予理会，反而开始撞击其他车辆，导致道路使用者受伤。
+
+为了防止更多人受伤，警方迅速采取必要行动，开枪制止男子。
+
+“我已告知警方，公众安全是首要考量。如果有人威胁公众安全，警方应在法律允许且有充分理由的情况下，按需使用致命武力。”
+
+標籤：民生民声
+
+
+---
 ### 驾巴士在快速公路上连撞20多辆车 警朝有精神病史司机开枪
 
 *2026-12-23 23:38｜董柏汝*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdb71ec4b7a19618da34a87e43aab772971108a246f7ceade5cfcd77acb3d96b4%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>警方出动大批警车、交警电单车甚至镇暴车尾随，巴士却仍像脱缰野马般继续向前冲撞。眼看可能殃及更多无辜民众，警方情急之下连开数枪，巴士才在司机中枪之后停在万礼立交桥（Mandai Flyover）附近。 （海峡时报）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/db71ec4b7a19618da34a87e43aab772971108a246f7ceade5cfcd77acb3d96b4?w=1200&ssl=1&quality=75"></div><p align="center"><em>警方出动大批警车、交警电单车甚至镇暴车尾随，巴士却仍像脱缰野马般继续向前冲撞。眼看可能殃及更多无辜民众，警方情急之下连开数枪，巴士才在司机中枪之后停在万礼立交桥（Mandai Flyover）附近。 （海峡时报）</em></p>
 
 一名有 精神病 史的司机驾驶巴士疑为躲避大队警车的尾追，在快速公路上横冲直撞，接连追撞超过20辆车子，造成20多人受伤。
 
@@ -18,7 +64,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F8b8cf576e57a797b0e7e9c225249a844f992c6371d65bc5560c0d220a537d198&q=75"></div><p align="center"><em>罗厘横跨三条车道 13巴士路线迫改道</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7f0f95adec18e2eb03a6b0e20ef11aff1c6cd2e1e41e07a84ea76940179f0e85&q=75"></div><p align="center"><em>目击者说，巴士来到万礼立交桥前的路段时，现场突然传出数声类似枪声的巨响，巴士不久后便缓缓放慢速度，最终停在路旁。（海峡时报）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7f0f95adec18e2eb03a6b0e20ef11aff1c6cd2e1e41e07a84ea76940179f0e85?w=1200&ssl=1&quality=75"></div><p align="center"><em>目击者说，巴士来到万礼立交桥前的路段时，现场突然传出数声类似枪声的巨响，巴士不久后便缓缓放慢速度，最终停在路旁。（海峡时报）</em></p>
 
 新加坡警察部队星期三晚上9时20分在 脸书发文 说，上述巴士在 武吉知马快速公路 上接连与多辆汽车发生碰撞，警方已在万礼立交桥前截停巴士，并控制住局势。警方透露，巴士当时没有载客。
 
@@ -32,7 +78,7 @@
 
 *2026-12-23 22:40｜张俊*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F52f40e3019fcfa648e45497ac07652d980cf9f29f5e87174ff3d612fda32069b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>严重萎缩膀胱症患者努尔希达雅（左二）今年3月接受机器人辅助手术后恢复良好，12月23日与医护团队合影。医护团队成员为（右起）陈笃生医院泌尿科部高级顾问医生张耀琳副教授、高级顾问医生杨尧琄助理教授、顾问医生朱振伟，以及高级临床护士庄佩音。 （余翊慧摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/52f40e3019fcfa648e45497ac07652d980cf9f29f5e87174ff3d612fda32069b?w=1200&ssl=1&quality=75"></div><p align="center"><em>严重萎缩膀胱症患者努尔希达雅（左二）今年3月接受机器人辅助手术后恢复良好，12月23日与医护团队合影。医护团队成员为（右起）陈笃生医院泌尿科部高级顾问医生张耀琳副教授、高级顾问医生杨尧琄助理教授、顾问医生朱振伟，以及高级临床护士庄佩音。 （余翊慧摄）</em></p>
 
 本地新娘努尔希达雅（Nurhidayah，28岁）去年10月婚后首次与丈夫卢克曼（Luqman，30岁）去雅加达度蜜月时，须随身带着导尿袋，甚为不便。然而相隔半年与丈夫重返雅加达“二度蜜月”时，却已经能像正常人般出行。
 
@@ -44,9 +90,9 @@
 
 负责为努尔希达雅动手术的陈笃生医院泌尿科部高级顾问医生杨尧琄助理教授，星期三（12月23日）在记者会上说，膀胱严重萎缩症患者过去只能通过传统手术开刀治疗，但术后要住院约两星期，而且伤口比较疼痛，康复期需三个月左右，术后出现并发症的风险也较高，因此多数病患宁愿默默承受各种不便或选择用药物控制，也不愿“挨刀”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb56b4d23f6ed0879768205e63bee7a7066f8dee677e8b12a6f671ed9d69e93c9&q=75"></div><p align="center"><em>国立健保集团首次：通过机器人用结肠重建食管 拯救食管癌患者</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b56b4d23f6ed0879768205e63bee7a7066f8dee677e8b12a6f671ed9d69e93c9?w=1200&ssl=1&quality=75"></div><p align="center"><em>国立健保集团首次：通过机器人用结肠重建食管 拯救食管癌患者</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F79f407fde8023e2d7191831550026ae448d0763d568a133c89a21dcbf77d9675&q=75"></div><p align="center"><em>南大研发4.4毫米微型机器人 可无线执行五手术功能</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/79f407fde8023e2d7191831550026ae448d0763d568a133c89a21dcbf77d9675?w=1200&ssl=1&quality=75"></div><p align="center"><em>南大研发4.4毫米微型机器人 可无线执行五手术功能</em></p>
 
 新的机器人辅助手术只须开六个微小切口，术后隔天就能坐在椅子上进行物理治疗，住院约八天就能出院。
 
@@ -70,7 +116,7 @@
 
 *2026-12-23 22:32｜郭培贤*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F93674b9f17bc2aab2c49a14fd24892b3c47d0209dbd347152d7e643692d6c57c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>新柔地铁运营公司RTS Operations（简称RTSO）在文告中将9元和9令吉称为“标准单程票价”，且未提及月票或优惠票。外界因此关注业者是否在观望市场反应，保留日后推出套票或非高峰时段优惠的空间。 （陈斌勤摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/93674b9f17bc2aab2c49a14fd24892b3c47d0209dbd347152d7e643692d6c57c?w=1200&ssl=1&quality=75"></div><p align="center"><em>新柔地铁运营公司RTS Operations（简称RTSO）在文告中将9元和9令吉称为“标准单程票价”，且未提及月票或优惠票。外界因此关注业者是否在观望市场反应，保留日后推出套票或非高峰时段优惠的空间。 （陈斌勤摄）</em></p>
 
 新柔地铁 标准票价公布后，网上随即出现各种精打细算的讨论，甚至有网民提出“早坐 巴士 、晚搭 地铁 ”的省钱搭法。受询学者指出，新柔地铁的核心价值在于更稳定、跨境通行时间可预期，未来或可由新山商业项目提供补贴，以捆绑优惠拉低 车资 。
 
@@ -82,9 +128,9 @@
 
 至于目前在本地租房、原本打算在新柔地铁通车后搬回新山居住的马国打工族，全程乘搭新柔地铁每月约260元的车资，虽仍低于在新加坡租房的开销，但加上两端接驳费、通勤所耗体力，以及新山关卡周边看涨的租金，高于预期的票价无疑削弱搬回新山的成本优势，是他们决定去留时须重新权衡的因素。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0a83a58a45d804dce87173a3eede9080b08b23ffdc7c9bb52652d0039d35532d&q=75"></div><p align="center"><em>新柔地铁单程车资从新加坡出发9新元 从新山出发9令吉</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0a83a58a45d804dce87173a3eede9080b08b23ffdc7c9bb52652d0039d35532d?w=1200&ssl=1&quality=75"></div><p align="center"><em>新柔地铁单程车资从新加坡出发9新元 从新山出发9令吉</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe440dfbd8a6b15f555d28035f586c1bb65e0119f8f4c9042bc3ef01970a429e2&q=75"></div><p align="center"><em>陆交局邀公众参与新柔地铁体验行</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e440dfbd8a6b15f555d28035f586c1bb65e0119f8f4c9042bc3ef01970a429e2?w=1200&ssl=1&quality=75"></div><p align="center"><em>陆交局邀公众参与新柔地铁体验行</em></p>
 
 新柔地铁运营公司RTS Operations（简称RTSO）在文告中将9元和9令吉称为“标准单程票价”，且未提及月票或优惠票。外界因此关注业者是否在观望市场反应，保留日后推出套票或非高峰时段优惠的空间。RTSO早前受询时说，票价属商业决定，涉及商业敏感的财务假设，不便披露。
 
@@ -104,7 +150,7 @@
 
 *2026-12-23 22:17｜周岳翔*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb79a42435e9f54c9ac310b967bab46720fba8c5542bac5704d8fc069274a1df0%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>随着国家网络威胁警戒级别提高至高度戒备状态，网络安全局星期三促请所有机构立即加强网络防御。受访商会领袖指出，中小企业缺乏资金和人手加强网安，资源最少的企业将首当其冲。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b79a42435e9f54c9ac310b967bab46720fba8c5542bac5704d8fc069274a1df0?w=1200&ssl=1&quality=75"></div><p align="center"><em>随着国家网络威胁警戒级别提高至高度戒备状态，网络安全局星期三促请所有机构立即加强网络防御。受访商会领袖指出，中小企业缺乏资金和人手加强网安，资源最少的企业将首当其冲。 （路透社）</em></p>
 
 本地不断发生 网络安全事故 ，政府将加强执法，并促请机构立即加强防御。受访商会领袖指出，中小企业缺乏资金和人手应对，资源最匮乏的企业将持续受激增的网安问题冲击。
 
@@ -118,7 +164,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F656cb15438373d8f3cd41a9f7d4804481784d4d25cf44c5ae9d31158a806acd1&q=75"></div><p align="center"><em>两个月逾30家公司机构遭网袭 我国提高警戒 个资保护委会加强执法</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb0c3b079dc7aee4fc4d50a01b68d09b7aee81b1eb552bbb7746ce1e81778e060&q=75"></div><p align="center"><em>【早知】本地网袭频发是AI惹祸？网络威胁警戒提高公众该如何应对？</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b0c3b079dc7aee4fc4d50a01b68d09b7aee81b1eb552bbb7746ce1e81778e060?w=1200&ssl=1&quality=75"></div><p align="center"><em>【早知】本地网袭频发是AI惹祸？网络威胁警戒提高公众该如何应对？</em></p>
 
 洪煜说：“除非更多中小企业能将基础安全防护与 人工智能 辅助检测结合起来，网安激增情况将继续重创整条链中最缺乏资源的这个薄弱环节。”
 
@@ -154,7 +200,7 @@
 
 *2026-12-23 21:50｜卢慧菁*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F25d3de5f38b1b2e9cc0446e52efca08fe204a48f2c3fd0c3e78430c76052a457%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>根据新加坡科学中心天文台的资料，又称“寒月”（Cold Moon）的12月超级月亮，星期三（23日）傍晚约6时20分升起，预计星期四（24日）早上约7时落下。 （唐家鸿摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/25d3de5f38b1b2e9cc0446e52efca08fe204a48f2c3fd0c3e78430c76052a457?w=1200&ssl=1&quality=75"></div><p align="center"><em>根据新加坡科学中心天文台的资料，又称“寒月”（Cold Moon）的12月超级月亮，星期三（23日）傍晚约6时20分升起，预计星期四（24日）早上约7时落下。 （唐家鸿摄）</em></p>
 
 今年最后一次超级月亮在星期三（12月23日）傍晚升起，为即将到来的 圣诞节 增添色彩。这也是2018年1月以来最大、最亮的一次满月。
 
@@ -166,9 +212,9 @@
 
 天文台指出，只要天空晴朗，公众在新加坡各处都能以肉眼观赏超级月亮。视野开阔、光害较少的地点，如东海岸公园、樟宜海滨公园、西海岸公园和滨海堤坝，都是理想的赏月地点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3ebf6f36507baac923a5af95484f7abf8fd5bdc048c26584da8ea0ba977836cb&q=75"></div><p align="center"><em>【早镜头】灯饰点亮邻里 商家携手营造佳节气氛</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3ebf6f36507baac923a5af95484f7abf8fd5bdc048c26584da8ea0ba977836cb?w=1200&ssl=1&quality=75"></div><p align="center"><em>【早镜头】灯饰点亮邻里 商家携手营造佳节气氛</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6130309e76ec94fda49aa1e66f0c112ba442a87f749dae03fab57fd2af74cadc&q=75"></div><p align="center"><em>一身红袍汗流浃背 退休男街头送欢乐</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6130309e76ec94fda49aa1e66f0c112ba442a87f749dae03fab57fd2af74cadc?w=1200&ssl=1&quality=75"></div><p align="center"><em>一身红袍汗流浃背 退休男街头送欢乐</em></p>
 
 下一次超级月亮预计在明年1月22日（星期五）出现，并于当天晚上约8时17分达到最圆状态。
 
@@ -180,7 +226,7 @@
 
 *2026-12-23 21:04｜周岳翔*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa05fec405d60aec7e52324a87d23de1508319d4d5aa3fb7e2a652c18c1e18c67%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>新加坡网络安全局发言人说，尽管目前无迹象显示近期频发网安事故之间存在关联，或属于针对新加坡的协同行动，政府须采取积极措施，加强网络防御能力。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a05fec405d60aec7e52324a87d23de1508319d4d5aa3fb7e2a652c18c1e18c67?w=1200&ssl=1&quality=75"></div><p align="center"><em>新加坡网络安全局发言人说，尽管目前无迹象显示近期频发网安事故之间存在关联，或属于针对新加坡的协同行动，政府须采取积极措施，加强网络防御能力。 （路透社）</em></p>
 
 本地 网络安全 事故近期层出不穷，是否与 人工智能 发展相关？ 新加坡网络安全局 星期三（12月23日）宣布，将国家网络威胁警戒级别（National Cyber Threat Alert Level，简称NCTAL）提高至高度戒备状态。这意味着什么？公众又该做什么？《联合早报》为您解答。
 
@@ -190,9 +236,9 @@
 
 政府提高网安警戒级别有多严重？过去是否曾上调？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F656cb15438373d8f3cd41a9f7d4804481784d4d25cf44c5ae9d31158a806acd1&q=75"></div><p align="center"><em>两个月逾30家公司机构遭网袭 我国提高警戒 个资保护委会加强执法</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/656cb15438373d8f3cd41a9f7d4804481784d4d25cf44c5ae9d31158a806acd1?w=1200&ssl=1&quality=75"></div><p align="center"><em>两个月逾30家公司机构遭网袭 我国提高警戒 个资保护委会加强执法</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1e169575435bc8557c7f65e531aa1b893ecf54aaf7b5028c04f2b1f3f97c56f2&q=75"></div><p align="center"><em>为数码服务中断做准备 公众可助我国加强数码韧性</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1e169575435bc8557c7f65e531aa1b893ecf54aaf7b5028c04f2b1f3f97c56f2?w=1200&ssl=1&quality=75"></div><p align="center"><em>为数码服务中断做准备 公众可助我国加强数码韧性</em></p>
 
 我国自9月以来每月平均接获的网安事件，是今年1月至8月平均水平的三倍。
 
@@ -216,7 +262,7 @@
 
 *2026-12-23 20:56｜许耀泉*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8f5e4fe27a2f3a17e0485201965035167f00f50b207cf5a778ee1e7951949641%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>尚穆根接受美国哥伦比亚广播公司（CBS News）访问的《60分钟》电视访谈节目，节目于12月21日播出。 （哥伦比亚广播公司视频截图）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8f5e4fe27a2f3a17e0485201965035167f00f50b207cf5a778ee1e7951949641?w=1200&ssl=1&quality=75"></div><p align="center"><em>尚穆根接受美国哥伦比亚广播公司（CBS News）访问的《60分钟》电视访谈节目，节目于12月21日播出。 （哥伦比亚广播公司视频截图）</em></p>
 
 俗话说，人要衣装，佛要金装。人的外在形象需要经营，国家的形象亦如是。
 
@@ -228,11 +274,11 @@
 
 但在CNA的访问中，尚穆根作了更完整的解释。他强调，新加坡在这起事件中所涉及的业务环节完全合法，并不是因为美国要求，新加坡才考虑采取行动。真正的问题是，这起事件已经影响新加坡作为可信赖商业中心的声誉。新加坡必须查明事实，也不能让本地商业制度成为别人规避管制的工具。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3c6c2bfb1478f2c0b42316b43ab31891a9f4b734a610d91cd624ef68786824b9&q=75"></div><p align="center"><em>涉中美英伟达风波 尚穆根：必要时立法维护新加坡信誉</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3c6c2bfb1478f2c0b42316b43ab31891a9f4b734a610d91cd624ef68786824b9?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉中美英伟达风波 尚穆根：必要时立法维护新加坡信誉</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0847aa968de4db1131777d0333424d0616dfcb9070650782704c571289316a32&q=75"></div><p align="center"><em>尚穆根：回应美国晶片关注同时 坦诚透明处理对华关系</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0847aa968de4db1131777d0333424d0616dfcb9070650782704c571289316a32?w=1200&ssl=1&quality=75"></div><p align="center"><em>尚穆根：回应美国晶片关注同时 坦诚透明处理对华关系</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd5887fa05a7f30ebd4d9d0e13752bd22e3fa18899c2d96b60a3a1801c7be3636&q=75"></div><p align="center"><em>尚穆根受访时指出，超速国际事件确实有损我国的声望和商业信誉。当局接下来还有很多工作要做，向外界解释我国没有牵涉其中。（亚洲新闻台视频截图）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d5887fa05a7f30ebd4d9d0e13752bd22e3fa18899c2d96b60a3a1801c7be3636?w=1200&ssl=1&quality=75"></div><p align="center"><em>尚穆根受访时指出，超速国际事件确实有损我国的声望和商业信誉。当局接下来还有很多工作要做，向外界解释我国没有牵涉其中。（亚洲新闻台视频截图）</em></p>
 
 这番解释，点出了新加坡的考量：不是美国说什么就做什么，也不是为了讨好任何国家而改变立场，而是必须根据自身利益，维护作为国际商业据点的信誉。
 
@@ -244,7 +290,7 @@
 
 虽然有关研究有其局限，不能单凭论文就认定公务员涉及不当行为，但事件还是引起社会关注。当局随后检视191名公务员的房地产交易，其中八起个案交由警方进一步调查。不过，公共服务统筹部长兼国防部长陈振声在国会上透露这件事时强调，交警方调查不代表已经确认当中存在不当行为，所有个案仍须按照正当程序处理。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc228c98a92eea9494397b24a67981bcfbd22f6f825a14ed684c404e64581bcc0&q=75"></div><p align="center"><em>陈振声今年10月在国会上透露，共有191名公务员的房地产交易接受了检视，其中八起个案交由警方进一步调查。（gov.sg视频截图）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c228c98a92eea9494397b24a67981bcfbd22f6f825a14ed684c404e64581bcc0?w=1200&ssl=1&quality=75"></div><p align="center"><em>陈振声今年10月在国会上透露，共有191名公务员的房地产交易接受了检视，其中八起个案交由警方进一步调查。（gov.sg视频截图）</em></p>
 
 值得注意的是，有关交易涉及十多年前的“陈年往事”。即使如此，当局仍有必要查明公务员是否曾利用职务所接触的未公开信息，为自己谋取利益。
 
@@ -339,60 +385,6 @@
 当局也将研究增设另一项罪行，以遏制商家通过广告或其他方式传播有关债务偿还计划的虚假和误导性信息。相关修正法案尚未提呈国会一读。
 
 標籤：律政部、破产、债务
-
-
----
-### 债务辅导机构求助者增加 专家：破产申请减少不代表债务压力缓解
-
-*2026-12-23 18:37｜傅丽云*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F73aba7cfddaa83c09703de0d373847d823e3a47fc6723b5d89699b7d1321a1d3%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>与个人破产令数量增加的趋势不同，本地公司遭强制清盘的宗数今年从去年高位明显回落。 （李冠卫摄）</em></p>
-
-本地今年首11个月的 破产 申请与 债务 偿还计划个案皆减少，但债务 辅导 机构接获的求助个案却有所增加。受访专家认为，当局防止债务偿还计划遭滥用的举措，可能减少了投机性破产申请，但负债者的求助需求并未下降。
-
-律政部最新数据显示，今年首11个月的破产申请同比减少18.3%，债务偿还计划（Debt Repayment Scheme）转介评估和正式启动的个案也减少约两成，破产令数量却增加12.7%，创下十年来新高。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F26a2bf29bde1f8cdd25324ba40eb707ceab251893d459144f375694ef78314ac&q=75"></div>
-
-债务偿还计划旨在协助有固定收入且债务总额不超过15万元的债务人避免破产。律政部去年6月建议修法，将商家招揽或劝诱他人申请破产的行为列为刑事罪行，以遏制计划遭滥用。
-
-新加坡信贷辅导服务（Credit Counselling Singapore）总经理陈慧敏答复《联合早报》询问时指出，债务人须先面对破产申请，才有可能获转介评估是否适合加入债务偿还计划。她认为，两类个案一起减少，可能与律政部防止计划遭滥用的举措有关。
-
-至于破产令增加，可能是因为更多债务人经评估后被认定不适合加入债务偿还计划，也可能与提出破产申请至高庭发出破产令之间存在时间差有关。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdfa1e538cb73e9a3c8fadb79cc7393d3cbb41849e123df9fc365f773ab1e7cc9&q=75"></div><p align="center"><em>首11个月破产申请减近两成 破产令却创10年新高</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9aad529199fbaa92aed6f9c20380da2c224389c4999719e15f071e4b2045b472&q=75"></div><p align="center"><em>沉迷直播购物借钱疗情伤 申请破产者写21年新高 欠债人趋年轻化</em></p>
-
-陈慧敏指出，新加坡信贷辅导服务接待的首次求助者有所增加，“这可能反映更多陷入债务困境的人正寻求其他解决债务问题的途径”。
-
-亚杜兰生命辅导中心（Adullam Life Counselling）经理李玉玲也认为，律政部表明将严打不良债务咨询公司，加上持牌放贷商须在批准贷款前向借贷者说明破产相关的法律后果及可能涉及的罪行，有助减少以加入债务偿还计划为目的的投机性破产申请。
-
-她认为，随着投机性破产申请减少，真正陷入严重财务困境的债务人可能占申请者的更大比重。
-
-李玉玲说：“债务偿还计划个案减少，不应被视为需要债务援助的人减少。”
-
-她指出，当局加强转介，也让更多债务人寻求适当的协助。亚杜兰生命辅导中心今年的求助个案同比增加23.4%，约七成半求助者属于中等收入群体。
-
-中心也观察到，因失业或收入减少而陷入债务困境、债务人趋向年轻化，以及因受骗而举债等情况日益明显。
-
-截至今年11月底，本地未脱离穷籍人数已达1万1778人。李玉玲指出，脱离穷籍往往须经历数年，一些破产者可能因失业、患病或缺乏动力而难以达到相关条件，因此仍须接受持续辅导和财务教育，也需要家人和雇主的支持。
-
-陈慧敏则指出，今年首11个月脱离穷籍个案同比增加23%，可能意味着更多破产者已达到目标偿还额（Target Contribution），但单凭统计数字尚无法证实这一点。
-
-根据现行规定，破产者脱离穷籍时若已缴足目标偿还额，姓名将在五年后从公开登记册删除；未缴足者的姓名则会永久保留在登记册上。
-
-陈慧敏说，部分破产者可能不了解偿还要求，也可能因为无力偿还、有其他更迫切的开支，或缺乏财务自律而无法达标。财务教育、预算规划指导、财务辅导及就业支援，都有助他们改善财务状况。
-
-与个人破产令数量增加的趋势不同，本地公司遭强制清盘的宗数今年从去年高位明显回落。
-
-不过，今年首11个月仍有292家公司被强制清盘，超过冠病疫情前2019年全年的287家，也高于2011年至2023年任何一年的全年总数，仅低于2024年的307家和去年的392家。
-
-律政部最新数据显示，今年首11个月共有343宗公司强制清盘申请，较去年同期的464宗减少26.1%；同期被强制清盘的公司数量则同比减少18.2%，从357家降至292家。
-
-从单月走势来看，今年9月的强制清盘申请最多，有45宗；被强制清盘的公司则以10月最多，达38家。11月有26家公司被强制清盘，仍高于去年同期的20家。
-
-標籤：破产、辅导、债务
 
 
 ---
@@ -1576,7 +1568,7 @@ FSM Global研究及投资组合管理部研究分析员高苑惠接受《联合�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa6420788ce47519c7bcdd50ad1fccde869e1eb657db7fe099c922f4ae52729ba&q=75"></div><p align="center"><em>马国1月4日起 禁止拖欠交通罚单的外国车辆离境</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe440dfbd8a6b15f555d28035f586c1bb65e0119f8f4c9042bc3ef01970a429e2&q=75"></div><p align="center"><em>新柔地铁兀兰北站及关卡面积约一般地铁站10倍 一地两检通关便捷</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e440dfbd8a6b15f555d28035f586c1bb65e0119f8f4c9042bc3ef01970a429e2?w=1200&ssl=1&quality=75"></div><p align="center"><em>新柔地铁兀兰北站及关卡面积约一般地铁站10倍 一地两检通关便捷</em></p>
 
 对此，榜鹅居民陈方晖（55岁）接受《联合早报》访问时说，他每月平均至少一次会在平日开车到新山购物和用餐。他早前已下载MyNIISe手机应用，也曾尝试使用二维码通关，但因技术问题，最后还是使用护照入境。
 
@@ -2156,6 +2148,60 @@ Wrapping up the W 😮‍💨 pic.twitter.com/NbIEuvHAaV
 
 
 ---
+### 债务辅导机构求助者增加 专家：破产申请减少不代表债务压力缓解
+
+*2026-12-23 18:37｜傅丽云*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F73aba7cfddaa83c09703de0d373847d823e3a47fc6723b5d89699b7d1321a1d3%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>与个人破产令数量增加的趋势不同，本地公司遭强制清盘的宗数今年从去年高位明显回落。 （李冠卫摄）</em></p>
+
+本地今年首11个月的 破产 申请与 债务 偿还计划个案皆减少，但债务 辅导 机构接获的求助个案却有所增加。受访专家认为，当局防止债务偿还计划遭滥用的举措，可能减少了投机性破产申请，但负债者的求助需求并未下降。
+
+律政部最新数据显示，今年首11个月的破产申请同比减少18.3%，债务偿还计划（Debt Repayment Scheme）转介评估和正式启动的个案也减少约两成，破产令数量却增加12.7%，创下十年来新高。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F26a2bf29bde1f8cdd25324ba40eb707ceab251893d459144f375694ef78314ac&q=75"></div>
+
+债务偿还计划旨在协助有固定收入且债务总额不超过15万元的债务人避免破产。律政部去年6月建议修法，将商家招揽或劝诱他人申请破产的行为列为刑事罪行，以遏制计划遭滥用。
+
+新加坡信贷辅导服务（Credit Counselling Singapore）总经理陈慧敏答复《联合早报》询问时指出，债务人须先面对破产申请，才有可能获转介评估是否适合加入债务偿还计划。她认为，两类个案一起减少，可能与律政部防止计划遭滥用的举措有关。
+
+至于破产令增加，可能是因为更多债务人经评估后被认定不适合加入债务偿还计划，也可能与提出破产申请至高庭发出破产令之间存在时间差有关。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdfa1e538cb73e9a3c8fadb79cc7393d3cbb41849e123df9fc365f773ab1e7cc9&q=75"></div><p align="center"><em>首11个月破产申请减近两成 破产令却创10年新高</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9aad529199fbaa92aed6f9c20380da2c224389c4999719e15f071e4b2045b472&q=75"></div><p align="center"><em>沉迷直播购物借钱疗情伤 申请破产者写21年新高 欠债人趋年轻化</em></p>
+
+陈慧敏指出，新加坡信贷辅导服务接待的首次求助者有所增加，“这可能反映更多陷入债务困境的人正寻求其他解决债务问题的途径”。
+
+亚杜兰生命辅导中心（Adullam Life Counselling）经理李玉玲也认为，律政部表明将严打不良债务咨询公司，加上持牌放贷商须在批准贷款前向借贷者说明破产相关的法律后果及可能涉及的罪行，有助减少以加入债务偿还计划为目的的投机性破产申请。
+
+她认为，随着投机性破产申请减少，真正陷入严重财务困境的债务人可能占申请者的更大比重。
+
+李玉玲说：“债务偿还计划个案减少，不应被视为需要债务援助的人减少。”
+
+她指出，当局加强转介，也让更多债务人寻求适当的协助。亚杜兰生命辅导中心今年的求助个案同比增加23.4%，约七成半求助者属于中等收入群体。
+
+中心也观察到，因失业或收入减少而陷入债务困境、债务人趋向年轻化，以及因受骗而举债等情况日益明显。
+
+截至今年11月底，本地未脱离穷籍人数已达1万1778人。李玉玲指出，脱离穷籍往往须经历数年，一些破产者可能因失业、患病或缺乏动力而难以达到相关条件，因此仍须接受持续辅导和财务教育，也需要家人和雇主的支持。
+
+陈慧敏则指出，今年首11个月脱离穷籍个案同比增加23%，可能意味着更多破产者已达到目标偿还额（Target Contribution），但单凭统计数字尚无法证实这一点。
+
+根据现行规定，破产者脱离穷籍时若已缴足目标偿还额，姓名将在五年后从公开登记册删除；未缴足者的姓名则会永久保留在登记册上。
+
+陈慧敏说，部分破产者可能不了解偿还要求，也可能因为无力偿还、有其他更迫切的开支，或缺乏财务自律而无法达标。财务教育、预算规划指导、财务辅导及就业支援，都有助他们改善财务状况。
+
+与个人破产令数量增加的趋势不同，本地公司遭强制清盘的宗数今年从去年高位明显回落。
+
+不过，今年首11个月仍有292家公司被强制清盘，超过冠病疫情前2019年全年的287家，也高于2011年至2023年任何一年的全年总数，仅低于2024年的307家和去年的392家。
+
+律政部最新数据显示，今年首11个月共有343宗公司强制清盘申请，较去年同期的464宗减少26.1%；同期被强制清盘的公司数量则同比减少18.2%，从357家降至292家。
+
+从单月走势来看，今年9月的强制清盘申请最多，有45宗；被强制清盘的公司则以10月最多，达38家。11月有26家公司被强制清盘，仍高于去年同期的20家。
+
+標籤：破产、辅导、债务
+
+
+---
 ### 网红脸AI嘴：假美女相似台词炒作新加坡经济危机
 
 *2026-12-23 18:31｜黎康*
@@ -2260,7 +2306,7 @@ Wrapping up the W 😮‍💨 pic.twitter.com/NbIEuvHAaV
 
 为数码服务中断做准备 公众可助我国加强数码韧性
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5ff37ddb2af26fe9a7631b54dd8ee5f9c1e3d53caf830152a5eee66759c4f620%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5ff37ddb2af26fe9a7631b54dd8ee5f9c1e3d53caf830152a5eee66759c4f620?w=1200&ssl=1&quality=75"></div>
 
 公众可学习一些简单技巧，为数码服务中断做好准备，减少对日常生活的影响。例如，若家中宽带网络无法使用，可把手机设为“热点”继续上网。 （ 示意图／iStock）
 
@@ -2280,7 +2326,7 @@ Wrapping up the W 😮‍💨 pic.twitter.com/NbIEuvHAaV
 
 全球网络威胁加剧 新加坡金管局促金融机构提高戒备
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6aa644b0962ba90e73209a851cc7c525d8d06fffcb2e50c6df4809e90980fa6f&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6aa644b0962ba90e73209a851cc7c525d8d06fffcb2e50c6df4809e90980fa6f?w=1200&ssl=1&quality=75"></div>
 
 杨莉明说：“正如养成良好的网络安全习惯一样，为数码服务中断做好准备，也应成为日常生活的一部分。”
 
@@ -2296,7 +2342,7 @@ Wrapping up the W 😮‍💨 pic.twitter.com/NbIEuvHAaV
 
 *2026-12-23 17:37｜林美玲*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff24a008fb73d92e005ee9631de5924c281902358e88747d6ff74608b0bedeb57%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>传染病管理局透过网站和社媒提醒，前往新疆及中东高风险地区的旅客，应保持警惕，并采取预防措施，包括保持良好个人卫生、避免用未洗净的手触摸眼睛、鼻子和嘴巴，以及避免与身体不适者密切接触。 （邬福梁摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f24a008fb73d92e005ee9631de5924c281902358e88747d6ff74608b0bedeb57?w=1200&ssl=1&quality=75"></div><p align="center"><em>传染病管理局透过网站和社媒提醒，前往新疆及中东高风险地区的旅客，应保持警惕，并采取预防措施，包括保持良好个人卫生、避免用未洗净的手触摸眼睛、鼻子和嘴巴，以及避免与身体不适者密切接触。 （邬福梁摄）</em></p>
 
 传染病管理局密切关注 中国 新疆 乌鲁木齐 的 中东呼吸综合征 疫情。虽然目前新加坡没有出现相关病例，但当局已加强边境卫生检查及疾病监测措施，以降低病毒输入和传播的风险。
 
@@ -2308,9 +2354,9 @@ Wrapping up the W 😮‍💨 pic.twitter.com/NbIEuvHAaV
 
 三名患者都有潜在健康状况，其中一人已经康复，一人仍被隔离，另一人则已于12月2日病逝。三人在出现症状前14天都不曾离开乌鲁木齐，也没有接触已知的中东呼吸综合征患者、骆驼或骆驼衍生产品，彼此之间也没有已知的流行病学关联。目前，曾与他们接触者正接受监测，尚未发现二代病例。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6b66d4186448f7cd7b1fb7fc6b6217aaa7d39ac028b1bee9f6399c35639d0b57&q=75"></div><p align="center"><em>借助AI每周预测未来四周疫情走势 当局及早掌握冠病流感传播风险</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6b66d4186448f7cd7b1fb7fc6b6217aaa7d39ac028b1bee9f6399c35639d0b57?w=1200&ssl=1&quality=75"></div><p align="center"><em>借助AI每周预测未来四周疫情走势 当局及早掌握冠病流感传播风险</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8dee43232783a6d8db9dd4a002febb89d2cc39081ee22ede4ba58681599917e9&q=75"></div><p align="center"><em>中国向世卫通报三起中东呼吸综合征病例 2015年以来首批</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8dee43232783a6d8db9dd4a002febb89d2cc39081ee22ede4ba58681599917e9?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国向世卫通报三起中东呼吸综合征病例 2015年以来首批</em></p>
 
 传染病管理局指出，新疆与新加坡之间没有直飞航班，往来旅客人数也不多。根据目前掌握的资料，病毒输入新加坡的可能性低。
 
@@ -2340,7 +2386,7 @@ Wrapping up the W 😮‍💨 pic.twitter.com/NbIEuvHAaV
 
 *2026-12-23 17:31｜姚进顺*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2a377a08aded2d69caee26a7482255c4ed9e0e90e0131409f9123f26c748bf22%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>韩国艺匠突然倒闭，新加坡消费者协会今年8月14日至11月30日期间，接到222起投诉，损失总金额超过78万9000元。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2a377a08aded2d69caee26a7482255c4ed9e0e90e0131409f9123f26c748bf22?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国艺匠突然倒闭，新加坡消费者协会今年8月14日至11月30日期间，接到222起投诉，损失总金额超过78万9000元。 （档案照片）</em></p>
 
 婚礼摄影工作室韩国艺匠（Korea Artiz Studio）今年8月无预警倒闭， 新加坡消费者协会 呼吁想取回婚纱照的受影响消费者，最迟在明年2月28日前提出相关诉求。
 
@@ -2352,9 +2398,9 @@ Wrapping up the W 😮‍💨 pic.twitter.com/NbIEuvHAaV
 
 消协指出，受影响消费者若要取回婚纱照，须提供以下相关文件与资料，以协助核实所有权：韩国艺匠发出的合约或发票；付款证明；相册或合约参考编号（如有）；以及可协助辨认婚纱相册或相框的相关照片。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe24995544fade0240251dd6d2f606fcdc4c1e392f59cae82571909f6ede27d4b&q=75"></div><p align="center"><em>涉健身房接连倒闭 今年首三季预付款通报损失远超去年全年</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e24995544fade0240251dd6d2f606fcdc4c1e392f59cae82571909f6ede27d4b?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉健身房接连倒闭 今年首三季预付款通报损失远超去年全年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2a15a2cd9e444f843ddbc26a87d1c51e6a84e5b2a19e6fedfc50fbc47db9d028&q=75"></div><p align="center"><em>婚礼摄影工作室突倒闭 消协五天接66起投诉 涉金额逾27万元</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2a15a2cd9e444f843ddbc26a87d1c51e6a84e5b2a19e6fedfc50fbc47db9d028?w=1200&ssl=1&quality=75"></div><p align="center"><em>婚礼摄影工作室突倒闭 消协五天接66起投诉 涉金额逾27万元</em></p>
 
 受影响消费者可拨打热线6277 5100联系消协，或浏览消协网站（ www.case.org.sg ）提交投诉。
 
@@ -2372,7 +2418,7 @@ Wrapping up the W 😮‍💨 pic.twitter.com/NbIEuvHAaV
 
 *2026-12-23 17:02｜姚进顺*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fecfbc47351cabd9297d1c2811f3a2939a50a57f35db9eb89ddea2597cd47cc0f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>警方在实龙岗路上段一栋商业大楼展开扫黄行动，四名年龄介于50岁至61岁的女子被捕。 （新加坡警察部队提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ecfbc47351cabd9297d1c2811f3a2939a50a57f35db9eb89ddea2597cd47cc0f?w=1200&ssl=1&quality=75"></div><p align="center"><em>警方在实龙岗路上段一栋商业大楼展开扫黄行动，四名年龄介于50岁至61岁的女子被捕。 （新加坡警察部队提供）</em></p>
 
 涉嫌参与卖淫相关活动，年龄介于50岁至61岁的四名女子被警方逮捕。
 
@@ -2386,7 +2432,7 @@ Wrapping up the W 😮‍💨 pic.twitter.com/NbIEuvHAaV
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdadb515e1ec92ba4ccf985ca06da011e25cc0eeab83922c2347c4819cf826d1b&q=75"></div><p align="center"><em>警方全岛扫黄逮捕195人 冻结逾60万元银行户头资金</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F95387acb1c43472aaca740517545a314143381b341bee48e7560e28f3b13595e&q=75"></div><p align="center"><em>警方突击牛车水按摩院 捕两女子另五人助查</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/95387acb1c43472aaca740517545a314143381b341bee48e7560e28f3b13595e?w=1200&ssl=1&quality=75"></div><p align="center"><em>警方突击牛车水按摩院 捕两女子另五人助查</em></p>
 
 此外，任何人若经营、管理或协助管理淫窟，一旦罪名成立，可被判处最长五年监禁，或最高10万元罚款，或两者兼施。重犯者则可被判处最长七年监禁，或最高15万元罚款，或两者兼施。
 
@@ -2400,7 +2446,7 @@ Wrapping up the W 😮‍💨 pic.twitter.com/NbIEuvHAaV
 
 *2026-12-23 17:00｜吴佳芸*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F338f03bd8258e4204c09ff0e23510d866b9eef96b43de129285d591a70cf97b8%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>陆路交通管理局和新加坡警察部队的执法人员星期三（12月23日）在西部一个停车场展开执法行动，扣押一辆没有后车牌的报销车。 （白艳琳摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/338f03bd8258e4204c09ff0e23510d866b9eef96b43de129285d591a70cf97b8?w=1200&ssl=1&quality=75"></div><p align="center"><em>陆路交通管理局和新加坡警察部队的执法人员星期三（12月23日）在西部一个停车场展开执法行动，扣押一辆没有后车牌的报销车。 （白艳琳摄）</em></p>
 
 停车场里，几辆覆盖着灰尘的车子格外显眼。执法人员锁定这些“嫌疑车”并走近检查，果然发现端倪：有的车牌与底盘号不符，涉嫌挂假车牌；有的则是未处置的报销车。
 
@@ -2412,9 +2458,9 @@ Wrapping up the W 😮‍💨 pic.twitter.com/NbIEuvHAaV
 
 根据规定，车辆的10年拥车证到期后，车主有责任妥当处置已注销车辆，如通过报废厂报废、直接出口至境外，或存放在加工出口区（Export Processing Zone）等待出口。车主必须在注销后一个月内，向陆交局提供处置凭证。明年起宽限期会进一步缩短。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb4001adc608a24aefa906cc0279de6c4ce997343f76521f2ae444a79a52cde7a&q=75"></div><p align="center"><em>涉虚报19辆注销车已出口却暗中留新加坡 两男子被控</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b4001adc608a24aefa906cc0279de6c4ce997343f76521f2ae444a79a52cde7a?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉虚报19辆注销车已出口却暗中留新加坡 两男子被控</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2370285caf0bd976434e93098d104f18efcacb58525d3a08cafd1231956b4b69&q=75"></div><p align="center"><em>报销车遭滥用来干案 多管齐下打击违法销售或供应行为</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2370285caf0bd976434e93098d104f18efcacb58525d3a08cafd1231956b4b69?w=1200&ssl=1&quality=75"></div><p align="center"><em>报销车遭滥用来干案 多管齐下打击违法销售或供应行为</em></p>
 
 随着执法力度和侦测能力加强，当局今年发现更多未按期报废或出口的报销车。截至11月底，有1.2%已注销车辆超过一个月未处置，比去年的0.7%高出0.5个百分点。
 
@@ -2422,7 +2468,7 @@ Wrapping up the W 😮‍💨 pic.twitter.com/NbIEuvHAaV
 
 文告指出，并非所有逾期未处置的报销车都涉及非法使用，但这些车辆难以追踪，不仅可用来进行非法活动，还可能重新上路，危及其他道路使用者的安全。这是因为报销车未必达到上路的安全标准，并缺乏有效保险。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9f00a7f09b22444ceeabd3d12e6834862d5851b5df5c717f202d5681e0650eba&q=75"></div><p align="center"><em>国会已于今年10月通过新法令，规定车主必须在14天内将报销车交由陆交局授权的业者处理，较现有的30天期限有所缩短。违例者一旦罪成，每拖一天可罚款最高500元，直到报销车获妥善处置。（白艳琳摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9f00a7f09b22444ceeabd3d12e6834862d5851b5df5c717f202d5681e0650eba?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会已于今年10月通过新法令，规定车主必须在14天内将报销车交由陆交局授权的业者处理，较现有的30天期限有所缩短。违例者一旦罪成，每拖一天可罚款最高500元，直到报销车获妥善处置。（白艳琳摄）</em></p>
 
 非法上路的报销车中，有些是通过套用假车牌伪装成其他车辆，俗称“克隆车”。例如，今年10月酿两死一伤的淡滨尼 致命车祸 ，肇事者驾驶的就是一辆已注销、套用假车牌且无保险的汽车。
 
@@ -2440,7 +2486,7 @@ Wrapping up the W 😮‍💨 pic.twitter.com/NbIEuvHAaV
 
 *2026-12-23 16:29｜董柏汝*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0b2ea628ac2d649cd05b2e09b2eda4c32afaed5c412113abfdf6b29541eeba6d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>这场“便利店迪斯科”活动上星期五（12月18日）下午4时，在实龙岗4道第214座组屋底层的Dojin便利店正式拉开帷幕。现场有DJ打碟，播放动感音乐和耳熟能详的流行歌曲；店内灯光也调暗了，配合闪烁的迪斯科灯，让人仿佛置身夜店，忍不住想“原地蹦迪”。 （郑一鸣摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0b2ea628ac2d649cd05b2e09b2eda4c32afaed5c412113abfdf6b29541eeba6d?w=1200&ssl=1&quality=75"></div><p align="center"><em>这场“便利店迪斯科”活动上星期五（12月18日）下午4时，在实龙岗4道第214座组屋底层的Dojin便利店正式拉开帷幕。现场有DJ打碟，播放动感音乐和耳熟能详的流行歌曲；店内灯光也调暗了，配合闪烁的迪斯科灯，让人仿佛置身夜店，忍不住想“原地蹦迪”。 （郑一鸣摄）</em></p>
 
 买饮料、选零食，还能顺便蹦个迪？ 实龙岗 一家 便利店 大胆尝试，将店铺变身小型迪斯科舞厅，加入DJ打碟和闪烁灯光，不仅为邻里注入新活力，还为日常购物增添不一样的乐趣。
 
@@ -2452,9 +2498,9 @@ Dojin便利店老板黎国祥（44岁）接受《联合早报》采访时说，�
 
 黎国祥说，他曾在马里士他经营的另一家分店，每逢星期五晚上都会播放较动感的音乐。“我当时观察到，有些顾客在光顾分店时，会随着音乐摇摆、打节拍，整个气氛非常轻松愉快。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9061ad3c2aa7d84730cb9b501a21ac7dd81e39b432111b70d433b31a518d942c&q=75"></div><p align="center"><em>从古早味饼干到奇趣蚂蚁店 首场义顺中邻里之旅开跑</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9061ad3c2aa7d84730cb9b501a21ac7dd81e39b432111b70d433b31a518d942c?w=1200&ssl=1&quality=75"></div><p align="center"><em>从古早味饼干到奇趣蚂蚁店 首场义顺中邻里之旅开跑</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F25f3151f73735696121512f80c2091228b4dd11eb16ae24463041fc631392956&q=75"></div><p align="center"><em>关注身心健康 7-Eleven推动盒式与五指呼吸练习</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/25f3151f73735696121512f80c2091228b4dd11eb16ae24463041fc631392956?w=1200&ssl=1&quality=75"></div><p align="center"><em>关注身心健康 7-Eleven推动盒式与五指呼吸练习</em></p>
 
 有了这次经验，加上自己对音乐和蹦迪的喜爱，黎国祥决定加入DJ打碟、迪斯科灯光等元素，吸引顾客驻足更久。
 
@@ -2687,36 +2733,6 @@ R&B巡茶的店长林小姐则说，近期生意额增加约30%，提前为应�
 完整报道，请翻阅2026年12月23日的《新明日报》。
 
 標籤：民生民声、BTS（防弹少年团）、老巴刹、滨海湾金沙、演唱会、嘉龙威购物广场、K-pop
-
-
----
-### 两小时连破获四起走私案 移民局逮三男一女 查获640条漏税烟
-
-*2026-12-23 14:40｜黄俊贤*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fccd2a51c6c51cdaddb797bc01b5e55e781be93ecadea1c839532877f17b080b3%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>移民局星期三（12月23日）在脸书发文说，这四起走私案件都发生在本月14日，全涉及马来西亚注册车牌车辆。 （取自移民与关卡局脸书）</em></p>
-
-天刚破晓之际，“走私车队”齐出动！ 移民与关卡局 大破漏税香烟走私勾当，从清晨5时到7时许的短短两小时里，在 兀兰关卡 先后拦下四辆运载 漏税香烟 的马国车辆，搜出超过640条漏税香烟，并逮捕四名涉案马来西亚籍男女。
-
-移民局星期三（12月23日）在脸书发文说，这四起走私案件都发生在本月14日，全涉及马来西亚注册车牌车辆。
-
-第一起案件发生在当天清晨5时左右，移民局人员指示一辆汽车到一旁接受检查时，在引擎盖下方发现超过40条和600包散装漏税香烟。30岁马来西亚籍男驾驶员当场被捕。
-
-几乎在同一时段，另一组移民局人员在检查另外一辆车时，同样在引擎盖下有猫腻，最终搜出超过100条和400包散装漏税香烟。21岁马来西亚籍女驾驶员因涉案落网。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F61af70b7a9aaeab96fcb4b5b34f545a942333ad838a0ef127624810d9ed9e81e&q=75"></div><p align="center"><em>约20分钟之后，当局指示另一辆汽车接受进一步检查，结果发现汽车多处经改装后用来藏匿漏税香烟，企图走私入境我国。（取自移民与关卡局脸书）</em></p>
-
-约20分钟之后，当局指示另一辆汽车接受进一步检查，结果发现汽车多处经改装后用来藏匿漏税香烟，企图走私入境我国。移民局当场搜出超过300条和1000包漏税香烟，并将涉案的34岁马来西亚籍男子逮捕。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4c621e2e41fe461a92a00409aa717520d24e6de2525043e826569e124f2ceb5a&q=75"></div><p align="center"><em>逾500条漏税烟藏车内图走私入境 50岁马国男子被捕</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf84f181efacd932670c4196014ab5ca658ecd57b48c1f13e2da27533de656b0&q=75"></div><p align="center"><em>移民局四天查获50起电子烟案 四外国旅客行李藏逾5200支电子烟</em></p>
-
-到了早上约7时15分，执法人员依据综合目标中心（Integrated Targeting Centre）提供的线索，拦下一辆车进行检查。执法人员发现汽车多处被改装，且搜出超过200条和900包散装漏税香烟。涉案的46岁马来西亚籍男子被捕。
-
-所有案件已转交给 新加坡关税局 进一步调查。
-
-標籤：民生民声、移民与关卡局、新加坡关税局、兀兰关卡、漏税香烟、走私
 
 
 ---

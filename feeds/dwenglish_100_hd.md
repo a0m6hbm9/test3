@@ -1,3 +1,13 @@
+### AfD remigration plans in Saxony-Anhalt: How far can they go?
+
+*2026-12-23 19:18*
+
+In the German state of Saxony-Anhalt, the new far-right AfD government plans to set up a "remigration coordination office." Not all of its proposals are feasible, but challenging them in court could be a problem.
+
+標籤：Germany
+
+
+---
 ### Spain to boycott Eurovision for second year in a row
 
 *2026-12-23 17:27*
@@ -185,16 +195,6 @@ US President Donald Trump played down the likelihood of fresh attacks against Ir
 SpaceX has successfully recovered both stages of its Starship rocket from a single mission for the first time, marking a major step toward reducing spaceflight costs.
 
 標籤：News
-
-
----
-### Gaza's Board of Peace ceasefire process stalls amid political deadlock
-
-*2026-12-22 20:41*
-
-Donald Trump's 20-point ceasefire plan outlines a path forward for Gaza, but its implementation faces major security and governance obstacles.
-
-標籤：World
 
 
 ---

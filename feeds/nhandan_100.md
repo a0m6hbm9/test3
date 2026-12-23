@@ -2346,9 +2346,11 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUJfhW4PJPALt_u69oK5rhcZLR6iedxeqrWq-CBWjnIX1A%2Fava-lubae1a7-91b4.png.webp&q=75"></div>
 
-2026年12月14日星期一 16:35
+2026年12月23日星期三 08:54
 
-榴莲目前是越南最具高附加值的农产品之一。越南农业与环境部提出，2026年榴莲出口额力争至少持平2025年38.5亿美元的水平，并有望达到约40亿美元；同时着力推进市场多元化、品质标准化及原产地追溯，全面提升加工与物流能力。
+越南外汇和黄金市场的相关信息【图表新闻】
+
+2026年12月23日上午，越南国家银行所公布的越盾对美元的中心汇率为25722。
 
 標籤：优惠扶持政策、文化体育设施、首都法、国家预算资金、文化体育事业、'优惠扶持政策、文化体育事业'
 
@@ -2362,11 +2364,11 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTp8_DimJQIsher9cHH27rrInJJN6TZHDGJFtfbzr6bYEA%2Fchung-khoan.png.webp&q=75"></div>
 
-2026年12月12日星期六 08:08
+2026年12月23日星期三 08:54
 
-2026年前11个月，越南对外投资资金达34.6亿美元【图表新闻】
+越南外汇和黄金市场的相关信息【图表新闻】
 
-2026年前11个月，越南对外投资总额（包括新批投资和追加增资）达34.6亿美元，是去年同期的3.1倍。
+2026年12月23日上午，越南国家银行所公布的越盾对美元的中心汇率为25722。
 
 標籤：越南证券市场、越南指数、河内指数、'越南证券市场、河内指数'
 

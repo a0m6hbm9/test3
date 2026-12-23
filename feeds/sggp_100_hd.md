@@ -216,13 +216,59 @@
 
 
 ---
+### APEC 2027：数字化体验提升富国岛旅游价值
+
+*2026-12-24 02:10*
+
+据越通社报道，吸引更多国际游客固然重要，但越南若要将旅游业真正打造为支柱产业，还需提高游客消费水平、延长停留时间、丰富旅游体验。随着富国岛筹备举办2027年亚太经合组织（APEC）会议，这一要求愈发迫切。届时，来自21个成员经济体的代表将齐聚富国岛，为越南展示现代化、专业化且富有民族特色的国家形象提供重要契机。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_23/1000075008-4776-9224.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>富国新面貌 图自越通社</em></p>
+
+党中央政治局2026年8月22日颁布的第26-NQ/TW号《决议》提出，到2030年，越南国际游客接待量达到4500万至5000万人次，国内游客达到1.6亿人次，旅游总收入达到800亿至900亿美元，对国内生产总值（GDP）的直接贡献率达到10%至12%。决议同时强调，要重点开发高消费、长停留的客源市场，建设智慧旅游生态系统、国家旅游数据库和数字平台。
+
+APEC 2027不仅考验富国岛的国际会议组织与接待能力，也是展示当地旅游服务和文化特色的重要契机。如何整合基础设施、旅游产品和服务，让游客更便捷地体验当地文化、美食、艺术和自然风光，是提升旅游价值的关键所在。
+
+2025年，越南接待国际游客近2120万人次，2026年计划接待2500万人次，但游客人均消费仍有提升空间。太阳集团数字与数据业务部总监阮德龙介绍，据企业分析，来自中国、韩国、日本和印度的游客人均消费约为800至900美元，美国和澳大利亚游客约为1400美元，较相应客源市场赴泰游客低约30%至40%。
+
+目前，越南旅游服务仍较为分散，约80%的在线预订市场份额由外国平台占据，既影响游客体验，也制约国内企业获取客户、利用数据和留存交易价值的能力。
+
+富国岛旅游基础设施正加快完善。2025年，该岛接待国际游客近180万人次。富国国际机场于2026年2月14日创下单日接待50架次国际航班的纪录；农历新年期间接待旅客超过16.6万人次，其中国际游客占60%。太阳富国航空运营一年后已开通16条国际航线。
+
+据阮德龙介绍，富国岛正在扩建机场，新建T2航站楼和跑道，力争2027年将年接待能力提升至2000万人次；同时推进APEC会议与展览中心、连接机场与会议中心的轻轨以及新增1.5万多间五星级酒店客房等项目。太阳富国航空计划将机队扩大至60架，国际航线覆盖40多个目的地。
+
+太阳集团旗下旅游、度假和航空业务每年服务游客超过2000万人次，其中大部分为国际游客。阮德龙认为，扩大接待能力的同时，还须打通各项服务，为游客提供便捷、连贯的旅行体验，进一步提高旅游附加值。
+
+Visit Vietnam打造数字旅游入口
+
+为整合旅游服务，太阳集团正投资开发越南旅游数据平台Visit Vietnam，项目得到公安部、越南国家旅游局、国家数据协会及有关合作伙伴支持。阮德龙表示，经过试运行，该平台已连接1000多家合作伙伴和10万个目的地，采取开放模式，面向全国企业、服务商和旅游目的地；企业计划到2027年将合作伙伴数量扩大至1万家。
+
+在APEC 2027期间，Visit Vietnam有望成为服务国际代表和游客的数字入口，提供从信息查询、行程规划到服务预订的全流程支持。游客可查询越南和富国的旅游信息，通过官方系统了解电子签证办理指南，并利用多语言人工智能助手获取个性化建议。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_23/1000075006-3753-4164.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1000075006.jpg</em></p>
+
+富国岛跻身2026年十大热门度假岛屿 图自越通社
+
+会议期间，AI Trip Planner功能可根据代表的空闲时间和个人兴趣规划行程，推荐当地美食、景点、度假、娱乐和文化活动。平台还将连接餐厅、旅游景点、艺术演出及娱乐设施，逐步整合预订和支付服务，减少语言、信息和交易障碍。
+
+阮德龙指出，Visit Vietnam重点推进三项工作：整合旅游信息与服务，运用大数据、人工智能和数字支付改善体验，建设开放平台吸引企业参与并为管理部门提供数据支持。
+
+APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色旅游产品创造机会，让当地企业直接接触国际游客，扩大旅游收益。太阳集团表示，正与Visa和NCB合作推进数字支付、数据应用及国际市场推广，并在富国岛试点酒店值机服务；同时通过新加坡ITB Asia旅游展开展合作伙伴对接，重点拓展韩国、中国、日本、印度和东南亚市场。
+
+为进一步发挥Visit Vietnam的作用，太阳集团建议在依法合规的前提下，推动平台与出入境、航空、交通和住宿等专业系统开展受控数据共享，并考虑将其认定为富国岛APEC 2027期间服务国际代表、记者和游客的官方信息及数字服务渠道。企业还建议推动遗产景点和传统手工艺村落普及非现金支付，支持小微企业和个体经营户接入开放平台，加强与安江省的协调合作，让更多地方文化产品和服务进入国际旅游市场。
+
+第26-NQ/TW号《决议》提出建设智慧旅游生态系统、国家旅游数据库和数字旅游平台，Visit Vietnam等模式可为完善国家旅游生态系统提供实践经验。APEC 2027则是检验富国岛实体基础设施与数字服务、规模化旅游项目与地方特色产品协同能力的重要契机。通过整合数据、服务和企业资源，富国岛有望为国际游客提供更加便捷、丰富的旅游体验，让游客在参加会议和休闲度假之余深入了解当地文化特色，同时为地方企业创造更多发展机会，进一步提升越南旅游业的附加值和国际竞争力。
+
+標籤：越南旅游业、国际游客、旅游支柱产业、富国岛、亚太经合组织、旅游基础设施、旅游产品、文化体验、民族特色、旅游发展
+
+
+---
 ### 美国总统警报芯片出口法案或引发严重后果
 
 *2026-12-23 21:21｜明珠*
 
 12月23日，美国总统特朗普发出警报称，一项旨在阻止包括中国在内的美国竞争对手获取美方最先进芯片的法案，一旦获批成为正式法律，可能会引发一场大规模贸易战。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2Ftq-9473-8796-8152-8360.jpeg&q=75"></div><p align="center"><em>在中国江苏省南京市举行的第十一届世界智能制造博览会上展出的一款人形机器人。图：新华社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/tq-9473-8796-8152-8360.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>在中国江苏省南京市举行的第十一届世界智能制造博览会上展出的一款人形机器人。图：新华社</em></p>
 
 美国总统在发送给《华尔街日报》的一则信息中直言，当前芯片市场正处于急剧下滑态势，同时警报该项相关法案恐将引爆大规模贸易冲突，甚至给美国国内农民带来严重负面冲击，阻碍中方扩大进口美国农产品。
 
@@ -242,7 +288,7 @@
 
 在各国家储存中心提供的逾4000条信息中，绝大部分用于搜寻烈士集体墓葬，其中包括胡志明市黎氏莲公园区域。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2Fcong-tac-mo-rong-tim-kiem-khai-quat-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-ngay-9-7-duoc-cac-luc-luong-thuoc-btl-tphcm-thuc-hien-ti-mi-chinh-xac-3817-3675-3759-9062.jpg&q=75"></div><p align="center"><em>职能力量在胡志明市黎氏莲公园谨慎扩大烈士遗骸搜寻与发掘范围。图：孟胜</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/cong-tac-mo-rong-tim-kiem-khai-quat-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-ngay-9-7-duoc-cac-luc-luong-thuoc-btl-tphcm-thuc-hien-ti-mi-chinh-xac-3817-3675-3759-9062.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>职能力量在胡志明市黎氏莲公园谨慎扩大烈士遗骸搜寻与发掘范围。图：孟胜</em></p>
 
 12月23日，在2026年工作总结暨2027年工作方向新闻发布会上，国家文书与储存局局长邓青松表示，自今年6月1日以来，各国家储存中心累计已提供了逾4000条关于烈士、战斗、战役及军事活动区域的相关信息，有力服务于烈士遗骸的搜寻、归集和身份鉴定工作。
 
@@ -266,7 +312,7 @@
 
 *2026-12-23 20:20*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_23%2Flogo-sggp-moi-2101-9397.jpg&q=75"></div><p align="center"><em>越南与日本第十二次国防政策对话在胡志明市举行</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/yqdxlbjwq/2026_12_23/logo-sggp-moi-2101-9397.jpg"></div><p align="center"><em>越南与日本第十二次国防政策对话在胡志明市举行</em></p>
 
 据越通社报道，越南与日本第十二次国防政策对话12月23日下午在胡志明市举行。越南国防部副部长阮长胜上将与日本防卫审议官安藤敦史（Ando Atsushi）共同主持对话。
 
@@ -292,7 +338,7 @@
 
 12月23日下午，在《西贡解放报》办事处，越南TCL智能电子有限责任公司（简称越南TCL）代表向本报主办的“点亮信念、刻苦上学”计划递交了捐赠30台55英寸电视的象征性捐赠牌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2Fanh-ba-chen-ling-trao-bang-tuong-trung-ung-ho-chuong-trinh-thap-sang-niem-tin-vuot-kho-den-truong30-tivi-den-ba-bui-thi-hong-suong-4689-4130.jpg&q=75"></div><p align="center"><em>陈玲经理向裴氏红霜副总编辑递交支持“点亮信念、刻苦上学”计划的30台电视象征性捐赠牌。图：越娥</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/anh-ba-chen-ling-trao-bang-tuong-trung-ung-ho-chuong-trinh-thap-sang-niem-tin-vuot-kho-den-truong30-tivi-den-ba-bui-thi-hong-suong-4689-4130.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>陈玲经理向裴氏红霜副总编辑递交支持“点亮信念、刻苦上学”计划的30台电视象征性捐赠牌。图：越娥</em></p>
 
 据此，该批30台高品质55英寸电视总价值近4亿5000万元。越南TCL市场部经理陈玲（Chen Ling）表示，希望通过这份捐赠，为改善偏远困难地区的教学条件贡献一份力量，让当地学生有更多机会接触直观、生动的现代课堂知识。
 
@@ -300,7 +346,7 @@
 
 陈玲经理表示，越南TCL希望在各项社会公益活动中继续与《西贡解放报》保持紧密合作，并已做好准备在2027年进一步扩大捐赠规模，向学生提供更多助力学习的科技教学设备。她期待此次合作能成为双方开展更深层次联动公益项目的良好开端，向社会传递崇高的人文关怀价值。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2F1-ba-bui-thi-hong-suong-pho-tong-bien-tap-bao-sggp-tiep-nhan-qua-do-ba-chen-ling-giam-doc-bo-phan-marketing-tcl-viet-nam-trao-tangjpg-2636-8957.jpg&q=75"></div><p align="center"><em>1-Bà Bùi Thị Hồng Sương, Phó Tổng Biên tập Báo SGGP tiếp nhận quà do bà Chen Ling, Giám đốc bộ phận Marketing TCL Việt Nam trao tặngjpg.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/1-ba-bui-thi-hong-suong-pho-tong-bien-tap-bao-sggp-tiep-nhan-qua-do-ba-chen-ling-giam-doc-bo-phan-marketing-tcl-viet-nam-trao-tangjpg-2636-8957.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1-Bà Bùi Thị Hồng Sương, Phó Tổng Biên tập Báo SGGP tiếp nhận quà do bà Chen Ling, Giám đốc bộ phận Marketing TCL Việt Nam trao tặngjpg.jpg</em></p>
 
 《西贡解放报》副总编辑裴氏红霜接收由越南TCL市场部经理陈玲移交的捐赠物资。图：越娥
 
@@ -312,7 +358,7 @@
 
 借此，双方就首批电视捐赠方案达成一致，计划在丁未年春节前夕深入各困难地区教学点开展发放工作。双方将紧密协作，确保帮扶行动取得务实成效，及时鼓舞基础设施匮乏地区学子的求学热情。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2F2-dai-dien-bao-sggp-va-dai-dien-tcl-viet-nam-trao-doi-tai-buoi-trao-qua-2884-9176.jpg&q=75"></div><p align="center"><em>2-Đại diện Báo SGGP và đại diện TCL Việt Nam trao đổi tại buổi trao quà.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/2-dai-dien-bao-sggp-va-dai-dien-tcl-viet-nam-trao-doi-tai-buoi-trao-qua-2884-9176.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2-Đại diện Báo SGGP và đại diện TCL Việt Nam trao đổi tại buổi trao quà.jpg</em></p>
 
 《西贡解放报》代表与越南TCL代表在捐赠仪式上进行亲切交流。图：越娥
 
@@ -342,7 +388,7 @@
 
 12月23日中午，工商部就旨在破解原产地证书（C/O）签发梗阻的新规定发布消息，为进出口企业创造便利条件，同时加强管理、严防原产地欺诈行为。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2Fimg-4079-9995-7470-3107-2750.jpeg&q=75"></div><p align="center"><em>印有“越南制造”（Made in Vietnam）标识的产品。示意图</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/img-4079-9995-7470-3107-2750.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>印有“越南制造”（Made in Vietnam）标识的产品。示意图</em></p>
 
 据工商部表示，12月22日，政府正式颁行第449号《议定》，对《外贸管理法》中有关货物原产地的若干条款及组织、指引实施措施作出详细规定，正式取代2018年政府颁行的第31号《议定》。
 
@@ -364,7 +410,7 @@
 
 12月23日下午，胡志明市市委常委务处举行了干部工作《决定》公布会议。胡志明市市委副书记文氏白雪主持会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2Fanh-pho-bi-thu-thanh-uy-tphcm-van-thi-bach-tuyet-trao-quyet-dinh-den-dong-chi-nguyen-ngoc-trung-499-7860.jpg&q=75"></div><p align="center"><em>胡志明市市委副书记文氏白雪向阮玉忠同志颁授任命《决定》。图：锦雪</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/anh-pho-bi-thu-thanh-uy-tphcm-van-thi-bach-tuyet-trao-quyet-dinh-den-dong-chi-nguyen-ngoc-trung-499-7860.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡志明市市委副书记文氏白雪向阮玉忠同志颁授任命《决定》。图：锦雪</em></p>
 
 会上，胡志明市市委副书记文氏白雪向胡志明市发展研究委员会成员、本市市委办公厅原副主任阮玉忠颁授调动与任命《决定》，指定其参加胡志明市各大学、高等院校党部委员会、党委常务处，并出任胡志明市各大学及高等院校党委副书记职务。
 
@@ -372,7 +418,7 @@
 
 胡志明市市委副书记希望阮玉忠同志走上新岗位后，抓紧时间深入研究中央关于党的组织建设工作的各项新规定，以及市委有关相关工作领域的指导文件，从而为胡志明市各大学、高等院校党委常务处集体提出高质量参谋建议，圆满完成各项工作任务。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2F1-dong-chi-van-thi-bach-tuyet-va-cac-dai-bieu-tang-hoa-chuc-mung-dong-chi-nguyen-ngoc-trung-8447-1395.jpg&q=75"></div><p align="center"><em>1-Đồng chí Văn Thị Bạch Tuyết và các đại biểu tặng hoa chúc mừng đồng chí Nguyễn Ngọc Trung.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/1-dong-chi-van-thi-bach-tuyet-va-cac-dai-bieu-tang-hoa-chuc-mung-dong-chi-nguyen-ngoc-trung-8447-1395.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1-Đồng chí Văn Thị Bạch Tuyết và các đại biểu tặng hoa chúc mừng đồng chí Nguyễn Ngọc Trung.jpg</em></p>
 
 文氏白雪同志与各位代表向阮玉忠同志献花表示祝贺。图：锦雪
 
@@ -381,36 +427,6 @@
 阮玉忠同志于1987年出生，籍贯永隆省。学历：建设工程师、经济学博士；高级政治理论水平。
 
 標籤：胡志明市、文氏白雪、阮玉忠、胡志明市各大学、高等院校、干部工作《决定》、胡志明市发展研究委员会、市委办公厅
-
-
----
-### 2026年胡志明市国际音乐节启幕 预计吸引逾20万人次
-
-*2026-12-23 18:18*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Fca-si-truc-nhan-5623-4119.jpg&q=75"></div><p align="center"><em>歌手竹仁参加演出。图自组委会</em></p>
-
-据越通社报道，2026年第六届胡志明市国际音乐节——Hò dô（HOZO）于12月22日起启动系列活动，并于12月25日至26日在黎利大道和阮惠步行街举行为期两晚的免费大型音乐会。本届音乐节以“世界音乐之城”（City of World Music）为主题，预计将吸引超过20万人次观众。
-
-据组委会介绍，2026年HOZO音乐节围绕知识互联、人才培养和艺术展演三大支柱展开。位于市中心的两大艺术空间将同步运行：设在黎利大道的HOZO Super Fest舞台汇聚越南及国际艺人；阮惠步行街则用于举办社区互动活动以及面向青年艺人的HOZO国际灵感新星舞台（HIIT）。
-
-12月25日晚的演出主题为“爱之城”（City of Love），通过将当代音乐与本土文化元素相结合来礼赞爱，黄垂玲、光雄MasterD、高伯兴、清瑞等艺人参演。
-
-12月26日晚以“世界音乐之城”（City of World Music）为主题，汇聚了美心、竹仁、光雄MasterD、登魁、郑升平、14 Casper以及DJ Vinjaz。演出还将推介韩国乐队GUGU、THE FIX、Yangbans以及韩国男团TEMPEST成员Hanbin（吴玉兴）。Hanbin将迎来在家乡的首次个人独唱舞台，献唱歌曲《No Fear》。
-
-在阮惠步行街的国际灵感新星舞台上，韩国独立乐队Frankly、THE FIX将与越南青年艺人同台演出。总导演、音乐人辉俊表示，艺人之间的交流有助于进一步丰富城市的音乐生活。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Fban-nhac-han-quoc-9576-8877.jpg&q=75"></div><p align="center"><em>ban-nhac-han-quoc.jpg</em></p>
-
-韩国乐队GUGU。图自组委会
-
-音乐人辉俊介绍，本届音乐节的一大亮点是HOZO与韩国京畿内容振兴院（Gyeonggi Content Agency/Gyeonggi Music，即京畿独立音乐节Gyeonggi Inmufe的主办方）达成战略合作。通过这一合作，双方得以推介多种曲风的韩国青年艺人，拓展艺术交流。
-
-系列活动已于12月22日下午拉开帷幕，首场活动是在胡志明市平阳坊WTC Becamex平阳举办的题为“人工智能与音乐及文化产业时代的挑战”国际座谈会。
-
-本届音乐节由胡志明市重大节日纪念活动组委会指导，胡志明市文化与体育局协调各相关单位联合主办，市艺术中心与Beyond Entertainment & Communication具体承办。
-
-標籤：胡志明市第六届国际音乐节、2026年HOZO音乐节、世界音乐之城、文化艺术活动、免费大型音乐会、黎利大道、阮惠步行街、国际艺人、韩国乐队、越韩音乐文化合作
 
 
 ---
@@ -620,13 +636,43 @@
 
 
 ---
+### 2026年胡志明市国际音乐节启幕 预计吸引逾20万人次
+
+*2026-12-23 18:18*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Fca-si-truc-nhan-5623-4119.jpg&q=75"></div><p align="center"><em>歌手竹仁参加演出。图自组委会</em></p>
+
+据越通社报道，2026年第六届胡志明市国际音乐节——Hò dô（HOZO）于12月22日起启动系列活动，并于12月25日至26日在黎利大道和阮惠步行街举行为期两晚的免费大型音乐会。本届音乐节以“世界音乐之城”（City of World Music）为主题，预计将吸引超过20万人次观众。
+
+据组委会介绍，2026年HOZO音乐节围绕知识互联、人才培养和艺术展演三大支柱展开。位于市中心的两大艺术空间将同步运行：设在黎利大道的HOZO Super Fest舞台汇聚越南及国际艺人；阮惠步行街则用于举办社区互动活动以及面向青年艺人的HOZO国际灵感新星舞台（HIIT）。
+
+12月25日晚的演出主题为“爱之城”（City of Love），通过将当代音乐与本土文化元素相结合来礼赞爱，黄垂玲、光雄MasterD、高伯兴、清瑞等艺人参演。
+
+12月26日晚以“世界音乐之城”（City of World Music）为主题，汇聚了美心、竹仁、光雄MasterD、登魁、郑升平、14 Casper以及DJ Vinjaz。演出还将推介韩国乐队GUGU、THE FIX、Yangbans以及韩国男团TEMPEST成员Hanbin（吴玉兴）。Hanbin将迎来在家乡的首次个人独唱舞台，献唱歌曲《No Fear》。
+
+在阮惠步行街的国际灵感新星舞台上，韩国独立乐队Frankly、THE FIX将与越南青年艺人同台演出。总导演、音乐人辉俊表示，艺人之间的交流有助于进一步丰富城市的音乐生活。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Fban-nhac-han-quoc-9576-8877.jpg&q=75"></div><p align="center"><em>ban-nhac-han-quoc.jpg</em></p>
+
+韩国乐队GUGU。图自组委会
+
+音乐人辉俊介绍，本届音乐节的一大亮点是HOZO与韩国京畿内容振兴院（Gyeonggi Content Agency/Gyeonggi Music，即京畿独立音乐节Gyeonggi Inmufe的主办方）达成战略合作。通过这一合作，双方得以推介多种曲风的韩国青年艺人，拓展艺术交流。
+
+系列活动已于12月22日下午拉开帷幕，首场活动是在胡志明市平阳坊WTC Becamex平阳举办的题为“人工智能与音乐及文化产业时代的挑战”国际座谈会。
+
+本届音乐节由胡志明市重大节日纪念活动组委会指导，胡志明市文化与体育局协调各相关单位联合主办，市艺术中心与Beyond Entertainment & Communication具体承办。
+
+標籤：胡志明市第六届国际音乐节、2026年HOZO音乐节、世界音乐之城、文化艺术活动、免费大型音乐会、黎利大道、阮惠步行街、国际艺人、韩国乐队、越韩音乐文化合作
+
+
+---
 ### 越南与奥地利加强科技创新合作
 
 *2026-12-23 17:37*
 
 据越通社报道， 12月22日，越南驻奥地利大使武黎泰黄会见奥地利原总理、网络安全和人工智能（AI）解决方案企业Dream集团创始主席塞巴斯蒂安·库尔茨，就加强两国合作，特别是科技和创新领域合作交换意见，为庆祝越奥建交55周年（1972—2027年）作准备。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_23%2Fcuu-thu-tuong-ao-mong-muon-mo-rong-hop-tac-cong-nghe-voi-viet-nam-4358-962.jpeg&q=75"></div><p align="center"><em>越南驻奥地利大使武黎泰黄会见奥地利原总理、网络安全和人工智能（AI）解决方案企业Dream集团创始主席塞巴斯蒂安·库尔茨 图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_23/cuu-thu-tuong-ao-mong-muon-mo-rong-hop-tac-cong-nghe-voi-viet-nam-4358-962.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南驻奥地利大使武黎泰黄会见奥地利原总理、网络安全和人工智能（AI）解决方案企业Dream集团创始主席塞巴斯蒂安·库尔茨 图自越通社</em></p>
 
 武黎泰黄大使表示，2027年是越奥关系发展的重要节点。双方将借此回顾建交55年来的合作成果，并进一步推动双边关系迈上新台阶，特别是深化科技创新合作。
 
@@ -648,7 +694,7 @@
 
 据越通社报道，克服战争后遗留问题，特别是失踪军人遗骸搜寻、归集和身份确认工作，继续是越美全面战略伙伴关系的重要基石之一。美国国防部战俘与失踪人员统计署（DPAA）主任凯利·麦基格12月22日在华盛顿接受越通社记者采访时，重申美方承诺在这一极具人道主义意义的领域加大对越支持力度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2Fpotal-dpaa-cam-ket-tang-cuong-ho-tro-viet-nam-tim-kiem-hai-cot-liet-si-6672-8629.jpg&q=75"></div><p align="center"><em>美国国防部战俘与失踪人员统计署（DPAA）主任凯利·麦基格。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/potal-dpaa-cam-ket-tang-cuong-ho-tro-viet-nam-tim-kiem-hai-cot-liet-si-6672-8629.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国国防部战俘与失踪人员统计署（DPAA）主任凯利·麦基格。图自越通社</em></p>
 
 历经40多年，搜寻战争失踪军人合作已成为弥合创伤、建立互信和推动越美关系的象征。麦基格主任表示，上世纪80年代初，尽管面临经济制裁和贸易禁运，越南仍主动提出协助美方搜寻失踪军人，为两国1995年实现外交关系正常化作出了贡献。
 
@@ -682,7 +728,7 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 2027丁未年春节期间，节前河内至西贡方向及节后返程方向的部分列车，全程硬座票价低至每张49万4000元，4人包厢软卧票价低至每张77万7000元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2Fanh-ve-tau-2006-5248-5975-6766.jpg&q=75"></div><p align="center"><em>河内火车站售票窗口正办理售票业务。图：红绒</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/anh-ve-tau-2006-5248-5975-6766.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>河内火车站售票窗口正办理售票业务。图：红绒</em></p>
 
 12月23日，越南国家铁路集团表示，铁路部门将在2027丁未年春节春运高峰期，针对客流较少的反向列车推出多项优惠政策，票价最高降幅达80%。
 
@@ -692,7 +738,7 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 具体是，节前的编号TN3、TN5列车及节后的编号TN4、TN6列车的河内—西贡全程及往返票价大幅下调，座票每张仅为49万4000元，4人包厢卧铺票每张仅为77万7000元，较对应高峰方向票价低约77%至80%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2F1-ve-tau-7030-5428-7695-8539.jpg&q=75"></div><p align="center"><em>1-ve-tau-7030-5428.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/1-ve-tau-7030-5428-7695-8539.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1-ve-tau-7030-5428.jpg</em></p>
 
 乘客在河内火车站购买火车票。图：红绒
 
@@ -720,13 +766,13 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 12月23日，胡志明市农民协会举行2026年协会工作及农民运动总结会议，并部署2027年工作方向和任务。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Fhoi-nong-nghiep-6505-2012.jpg&q=75"></div><p align="center"><em>胡志明市农民协会举行2026年协会工作及农民运动总结会议，并部署2027年工作方向和任务。图：德忠</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_23/hoi-nong-nghiep-6505-2012.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡志明市农民协会举行2026年协会工作及农民运动总结会议，并部署2027年工作方向和任务。图：德忠</em></p>
 
 越南农民协会中央委员会常务副主席潘如愿、胡志明市市委组织处副主任邓国全、胡志明市人民议会副主席黄清仁、胡志明市人委会副主席裴明盛出席会议。
 
 胡志明市人委会副主席裴明盛在会上发表时，表扬胡志明市农民协会2026年取得的突出成果。他强调，必须将农业、农民和农村纳入全市总体规划及发展战略。应正确认识农业空间在经济、生态、环境、文化及保障粮食安全等方面的作用和价值。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Fhoi-nong-nghiep-1-1891-3912.jpg&q=75"></div><p align="center"><em>hoi-nong-nghiep-1.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_23/hoi-nong-nghiep-1-1891-3912.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>hoi-nong-nghiep-1.jpg</em></p>
 
 胡志明市人委会副主席裴明盛表扬胡志明市农民协会2026年取得的突出成果。图：德忠
 
@@ -783,50 +829,6 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 双方一致同意维持越南大使馆与匈牙利内政部职能部门之间定期交流与协调机制，推动双方合作关系不断走深走实、取得实效，使合作水平与越南-匈牙利全面伙伴关系框架相称。
 
 標籤：越南、匈牙利、安全合作、公民保护、人口贩运、有组织跨国犯罪、非法移民、全面伙伴关系、代表团互访、网络安全
-
-
----
-### 信贷余额达21490万亿元，比2025年底增长15.5%
-
-*2026-12-23 14:05｜明芳/《新闻与民族报》*
-
-国家银行副行长范青河在12月23日上午举行的越南国家银行（NHNN）新闻发布会上致辞时表示，截至12月21日，全国经济信贷余额约为21490万亿元，较2025年底增长15.5%。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_23%2Ftoancanh-6224-3288.jpeg&q=75"></div><p align="center"><em>信贷余额达21490万亿元，比2025年底增长15.5%</em></p>
-
-范青河副行长表示，2026年，由于受地缘政治冲突、通货膨胀、能源价格高企、贸易保护和公共债务风险影响，全球经济和金融市场面临诸多波动。包括美联储（Fed）在内的多家主要央行加息，给发展中经济体的资本流动、利率和汇率带来压力。
-
-在国内，经济社会形势继续呈现积极转变。今年前9个月，国内生产总值（GDP）增长9.01%；今年前11个月，居民消费价格指数（CPI）平均同比上涨4.44%，通胀率处于国会设定的目标范围内。2026年11月底，穆迪将越南国家信用评级从Ba2上调至Ba1。
-
-在此背景下，越南国家银行同步、灵活地运用各项货币政策工具，与财政政策及其他宏观政策密切配合，坚定优先控制通胀、稳定宏观经济、辅助可持续增长。
-
-在流动性调控方面，国家银行已灵活运用各项辅助工具，确保信贷组织系统的支付能力。公开市场业务每日开展，期限为7至91天，共进行320多场交易，中标总额约2800万亿元。有价证券买入报价余额一度接近50万亿元。
-
-外汇掉期业务共开展15场交易，期限从3天至6个月，有助于支持短期流动性，为信贷组织系统补充越盾资金来源，并稳定外汇市场。
-
-在利率方面，国家银行2026年维持各项政策利率不变，同时指导各信贷组织削减成本、分享利润并降低贷款利率。2026年10月，国家银行指导将挂牌存款利率及新增存款利率（期限6个月及以上）下调0.5%/年；对生产经营领域及优先领域，贷款年息下调1.5%至2%。
-
-值得注意的是，截至12月21日，经济信贷余额约为21490万亿元，比2025年底增长15.5%。信贷结构按照经济社会发展方向进行调整，集中于生产经营、优先领域及各项增长动力，同时严格管控潜在风险领域的信贷。
-
-国家银行开展若干机制，为各项增长动力创造信贷余地，其中，在管控房地产信贷时，社会住房、工业区、出口加工区、餐厅、酒店、旅游区、生态旅游区及度假区新增贷款余额不计入房地产信贷余额。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_23%2Fanhha-7112-3105.jpeg&q=75"></div><p align="center"><em>anhha.jpeg</em></p>
-
-国家银行副行长范青河。
-
-对于具有广泛带动效应的大型重点项目，国家银行也开展排除或补充信贷增长指标的机制。短期资金用于中长期贷款的最高比例从30%提高至40%。
-
-与此同时，银行业大力推进数字化转型，发展非现金支付和数字银行。许多信贷组织的数字交易比例超过95%。双边二维码零售支付已与泰国、老挝、柬埔寨、中国、韩国和新加坡6个国家实现互联互通。
-
-国家银行还开展支付活动诈骗风险管理、监察和防范支持信息系统（SIMO），以便在各支付服务提供组织之间共享欺诈风险预警信息，帮助银行在交易前主动提醒客户。
-
-与处理不良贷款相结合的信贷组织系统重组工作继续取得重要成果。截至目前，全系统总资产超过31600万亿元，比2025年底增长12.6%；注册资本超过1400万亿元，增长13%。
-
-关于2027年计划，国家银行将继续主动、灵活地调控货币政策，与财政政策和其他宏观政策同步配合，优先控制通胀，稳定宏观经济，辅助增长目标。
-
-国家银行代表告知：“信贷调度工作将紧贴实际形势，引导资金流向生产经营、优先领域及重点项目；控制风险，确保系统安全；同时，银行业将继续完善法律框架，推动数字化转型，提高服务质量和治理能力。”
-
-標籤：信贷余额、国家银行、货币政策、通货膨胀、国内生产总值、居民消费价格指数、国家信用评级、利率、外汇市场、信贷组织
 
 
 ---
@@ -1678,28 +1680,6 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 
 ---
-### 2027年起，每年11月23日和24日下龙湾将免门票
-
-*2026-12-21 19:03*
-
-据越通社报道，根据广宁市人民议会新通过的决议，国内外游客每年11月23日和24日可免费游览下龙湾、拜子龙湾以及广宁部分旅游景点和博物馆。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_21%2Fpotal-dai-bieu-10-quoc-gia-say-dam-truoc-ve-dep-vinh-ha-long-9215251-6282-4991.jpg&q=75"></div><p align="center"><em>世界自然遗产——下龙湾汇聚越南自然奇观的瑰丽之地。图自越通社</em></p>
-
-该政策在《关于广宁市文化、体育与旅游领域收费标准、征收、缴纳、管理和使用制度的2026年第12号《决议》中作出规定。该决议于2026年12月8日通过，自2026年12月18日起正式生效。
-
-据此，每年的两个免费游览日分别为越南文化遗产日（11月23日）和越南文化日（11月24日）。该政策适用于国内外游客参观决议调整范围内的名胜古迹、文化设施和博物馆。
-
-免费参观景点包括：世界自然遗产下龙湾、拜子龙湾、广宁博物馆以及茶古边境宣传信息集群。根据该决议，首次免票活动将于2027年11月23日和24日施行。
-
-值得注意的是，对于安子遗迹与名胜区，广宁省继续维持免票标准截至2028年12月31日。该政策为民众、信众以及国内外游客前往安子遗迹参观、礼佛，深入了解与陈仁宗佛皇相关的历史、文化、建筑及竹林禅宗价值创造了便利条件。
-
-每年设立两天免票日，不仅让民众和游客有更多机会接触、体验文化遗产价值，还为旅行社主动设计旅游线路创造条件，进而助力推广目的地形象，提升社会公众对保护和弘扬广宁省自然与文化遗产价值的意识。
-
-標籤：下龙湾、免门票、拜子龙湾、广宁省、越南文化遗产日、越南文化日、11月23日、11月24日、广宁博物馆、安子遗迹与名胜区
-
-
----
 ### 華文西貢解放日報—31/07/2025
 
 *2025-07-31 07:26｜更新：2026-07-06 16:14*
@@ -1856,7 +1836,7 @@ quangcaohoavan09@gmail.com;
 
 据俄罗斯RT电视台报道，瑞典知名汽车制造商沃尔沃汽车（Volvo Cars）近日宣布，计划出售其位于比利时根特市（Ghent）工厂的大部分股权，同时将其位于中国成都的工厂转让给吉利集团旗下子公司。这两项交易均属于沃尔沃更广泛的重组战略，旨在降低生产成本。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_23%2F1000075001-3035-6854.jpg&q=75"></div><p align="center"><em>沃尔沃位于比利时根特的工厂。图片：Photonews</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_23/1000075001-3035-6854.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>沃尔沃位于比利时根特的工厂。图片：Photonews</em></p>
 
 根据沃尔沃汽车于12月22日发布的公告，根特工厂将通过沃尔沃汽车、吉利汽车和吉利控股共同成立的合资企业，转型为多品牌生产中心。
 
@@ -1946,13 +1926,13 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 
 据新华社报道，联合国安理会12月21日向联大推荐主管管理战略、政策和合规事务的联合国副秘书长凯瑟琳·波拉德为联合国代理秘书长，任期从2027年1月1日至2月28日。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_22%2Fimage-1-3211-401.jpg&q=75"></div><p align="center"><em>安理会当月轮值主席、利比里亚常驻联合国代表布朗二世（前排中）向媒体宣布安理会当天通过的第2846号《决议》。新华社记者 谢锷 摄</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_22/image-1-3211-401.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>安理会当月轮值主席、利比里亚常驻联合国代表布朗二世（前排中）向媒体宣布安理会当天通过的第2846号《决议》。新华社记者 谢锷 摄</em></p>
 
 安理会当月轮值主席、利比里亚常驻联合国代表布朗二世说，安理会12月21日下午召开闭门会议通过第2846号《决议》，建议联大任命波拉德副秘书长为联合国代理秘书长，并决定不考虑任命波拉德副秘书长为下一任联合国秘书长。
 
 现年66岁的波拉德副秘书长来自圭亚那，1989年加入联合国系统，2019年起担任现职。此前，她担任主管联大和会议管理事务的副秘书长。波拉德副秘书长担任联合国代理秘书长期间，安理会将继续推进秘书长遴选工作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fsenugt%2F2026_12_22%2Fpollard-4370-1855jpg-6957-6783.jpg&q=75"></div><p align="center"><em>pollard-4370-1855.jpg.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/senugt/2026_12_22/pollard-4370-1855jpg-6957-6783.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>pollard-4370-1855.jpg.jpg</em></p>
 
 波拉德副秘书长被任命为联合国代理秘书长。 联合国供图
 
@@ -1966,7 +1946,7 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 
 12月21日（美国东部时间），美国众议院以331票赞成、0票反对的结果表决通过收紧先进芯片出口管制的法案，以阻止中国获取美国敏感的半导体技术。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_22%2Fgw-bush-delivers-state-of-the-union-address-6412-6378-2766-6089.jpg&q=75"></div><p align="center"><em>美国众议院会议现场。图：PD</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_22/gw-bush-delivers-state-of-the-union-address-6412-6378-2766-6089.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国众议院会议现场。图：PD</em></p>
 
 据美国媒体报道，该法案已提交美国总统唐纳德·特朗普审议签署颁布。
 
@@ -2002,7 +1982,7 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 
 12月21日，中国和日本多个地区出现入冬以来最低气温。中国气象部门预报，另一股强冷空气即将来袭，部分地区气温可能下降多达16摄氏度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_21%2Ftuyet-8163-7251-1217-4636.jpeg&q=75"></div><p align="center"><em>中国安徽省合肥西站工作人员正在清理积雪。图：新华社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_21/tuyet-8163-7251-1217-4636.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国安徽省合肥西站工作人员正在清理积雪。图：新华社</em></p>
 
 在中国，11个直辖市和省会城市录得7月初以来的最低气温。西安气温降至零下5.8摄氏度，合肥零下5.5摄氏度，南京零下4.4摄氏度。上海气温仅为0.1摄氏度。杭州、南昌和成都今年下半年首次出现零下气温。
 
@@ -2010,7 +1990,7 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 
 中国政府近日拨款36亿6000万人民币（5亿4600万美元），用于在冬春季援助受灾地区的约2152万人，优先援助受灾严重、气候恶劣的地区。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fdivkcwvo%2F2026_12_21%2Ftuyet1-5670-7611.jpeg.webp&q=75"></div><p align="center"><em>日本首都东京，民众冒雪出行。图：新华社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/divkcwvo/2026_12_21/tuyet1-5670-7611.jpeg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本首都东京，民众冒雪出行。图：新华社</em></p>
 
 ﻿日本首都东京，民众冒雪出行。图：新华社
 
@@ -2032,7 +2012,7 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 
 据越通社报道，代表老挝政府的老挝中央投资促进与管理委员会与越老电力股份公司（VIETLAOPOWER）近日在万象签署了关于研究、勘察在老挝南部阿速坡省开发配套50%储能电池系统（BESS）的太阳能发电项目可行性的谅解备忘录（MOU）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fsolar-energy-1370-7447.jpg&q=75"></div><p align="center"><em>签署仪式现场。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_20/solar-energy-1370-7447.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>签署仪式现场。图自越通社</em></p>
 
 项目太阳能总装机容量预计为3280兆瓦，总投资额约30亿美元，投产首年交易电量约56.5亿千瓦时，勘察总面积3140公顷。项目拟布局在阿速坡省赛色塔县（3000兆瓦）和三赛县（280兆瓦）。
 
@@ -2725,3 +2705,23 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 12月22日上午，涵新乡人委会已召集公司代表及相关单位举行工作会议，并组织探望遇难者家属。
 
 標籤：劳动事故、义和工业群、涵新乡、集装箱、Gear Meister Vina公司、急救、重伤、死亡、罗夷区域全科医院
+
+
+---
+### 胡志明市破获特大毒品专案 依法处置逾1000名涉案人员
+
+*2026-12-22 15:00*
+
+据越通社报道，12月21日，胡志明市公安厅调查警察机关通报称，该机构刚刚破获一起特大毒品专案，依法处置逾1000名涉案人员，其中对近700人进行立案侦查，缴获数百公斤各类毒品，主要为大麻。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_22%2Fpotal-tp-ho-chi-minh-triet-pha-chuyen-an-ma-tuy-xu-ly-hon-1000-doi-tuong-9237188-3527-2996.jpg&q=75"></div><p align="center"><em>缴获数百公斤各类毒品，主要为大麻。图自越通社</em></p>
+
+该专案系从对Aplus西贡酒吧的突击检查中发现6名人员毒品检测呈阳性一案顺藤摸瓜、扩大侦查而来。根据初步核查结果，调查警察机关决定立案侦查，同时成立专案组追查并打击相关涉案人员。
+
+在扩大侦查过程中，警方重点深挖线索，追查跨省贩毒团伙。截至目前，警方已依法处置逾1000名涉案人员，其中对近700人进行立案侦查，逾400人被行政处罚并送交强制戒毒。缴获物证包括数百公斤各类毒品，绝大部分为大麻。
+
+此次扩大专案侦查是在2027年丁未年春节前夕严打犯罪、维护社会治安秩序的高峰行动中开展的。调查工作重点追查犯罪团伙与组织，查明从非法吸毒人员到组织、贩卖、运输毒品人员等各相关人员的涉案角色。
+
+胡志明市公安厅提醒广大民众特别是青少年，切勿以任何形式尝试或非法使用毒品；提高警惕，防范在娱乐服务场所及网络空间内被拉拢、诱骗吸食和买卖毒品。
+
+標籤：胡志明市、毒品专案、胡志明市公安厅、调查警察机关、涉案人员、立案侦查、强制戒毒、大麻、2027年丁未年春节、严打犯罪
