@@ -604,19 +604,19 @@
 
 在网络空间里，真正值得传播的不是耸人听闻、煽动对立或弄虚作假的内容，而是真相、仁爱与责任担当。切莫让谎言淹没真相，令美好价值在夹缝中艰难求存。（完）
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/217-7-53-45.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>时评：文化——国家发展动力与软实力</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F217-7-53-45.png&q=75"></div><p align="center"><em>时评：文化——国家发展动力与软实力</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/1716-8-58-27.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F1716-8-58-27.jpg&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F12%2F912-8-42-46.png&q=75"></div><p align="center"><em>时评：真相——社交媒体用户的文化标尺</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/10/vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-khai-mac-trien-lam-quoc-phong-quoc-te-2026-921130110-10-16-54.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越共中央总书记、国家主席苏林出席2026年越南国际防务展开幕式</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F10%2Fvna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-khai-mac-trien-lam-quoc-phong-quoc-te-2026-921130110-10-16-54.jpg&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林出席2026年越南国际防务展开幕式</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/10/310-7-37-20.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南与塔吉克斯坦发表关于发展两国友好和全面互利合作关系的联合声明</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F10%2F310-7-37-20.png&q=75"></div><p align="center"><em>越南与塔吉克斯坦发表关于发展两国友好和全面互利合作关系的联合声明</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/08/38-8-12-31.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南与捷克联合声明（全文）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F08%2F38-8-12-31.png&q=75"></div><p align="center"><em>越南与捷克联合声明（全文）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/28/vna-potal-khai-mac-hoi-nghi-cap-cao-clmv-12-918463028-19-38-32.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴主持第十二届柬老缅越合作峰会</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F28%2Fvna-potal-khai-mac-hoi-nghi-cap-cao-clmv-12-918463028-19-38-32.jpg&q=75"></div><p align="center"><em>越南政府总理黎明兴主持第十二届柬老缅越合作峰会</em></p>
 
 標籤：时评：莫让网络空间沦为散布恐惧与谎言之地
 
@@ -1492,17 +1492,17 @@
 
 由此可见，新阶段九龙江三角洲的发展不仅要继续发挥农业优势，更要加快向生态农业、多元价值农业、精深加工、海洋经济、物流、科技和创新领域转型。其中，区域联动成为将各自优势转化为整体合力的重要条件；各增长极、重点城市、经济走廊以及生产和服务中心则应纳入统一的发展格局。（完）
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/22/1-222-12-8-20.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>改革开放40年：焕发新貌的土地</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F1-222-12-8-20.png&q=75"></div><p align="center"><em>改革开放40年：焕发新貌的土地</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/17/217-14-49-48.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>陇八----石山间的亚麻风情</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F17%2F217-14-49-48.jpg&q=75"></div><p align="center"><em>陇八----石山间的亚麻风情</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/02/mm112-10-19-9.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>芒族芒巫：越南第18项列入联合国教科文组织名录的文化遗产</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F02%2Fmm112-10-19-9.jpg&q=75"></div><p align="center"><em>芒族芒巫：越南第18项列入联合国教科文组织名录的文化遗产</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/04/vna-potal-dac-sac-le-hoi-xuan-xu-kinh-bac-86211864-10-20-23.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>拔河——连接多元文化的遗产</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F04%2Fvna-potal-dac-sac-le-hoi-xuan-xu-kinh-bac-86211864-10-20-23.jpg&q=75"></div><p align="center"><em>拔河——连接多元文化的遗产</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/06/16-8-59-4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027 APEC年：越南为塑造区域议程作出贡献</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F06%2F16-8-59-4.jpg&q=75"></div><p align="center"><em>2027 APEC年：越南为塑造区域议程作出贡献</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/29/vnanet-thang-lng29-14-44-41.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>传统武术——连接越南与世界的新桥梁</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F29%2Fvnanet-thang-lng29-14-44-41.jpg&q=75"></div><p align="center"><em>传统武术——连接越南与世界的新桥梁</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F10%2F26%2Fwww26-12-41-19.jpg&q=75"></div><p align="center"><em>烟火气里的无界课堂</em></p>
 
@@ -1686,17 +1686,17 @@
 
 该项目由Choice非营利有限公司在越南野生动植物保护基金和野生救援协会（WildAid）的支持下，于2026年至2029年期间实施。各项活动重点围绕提升社区保护意识、开展宣传教育以及动员重点地区民众的积极参与。 在宣光省，当地正积极推进与野生动植物保护国际组织（FFI）、生物多样性与濒危物种保护中心（CBES）及越南野生动物保护中心（SVW）等国内外保护机构的合作，实施栖息地保护计划；调查、监测并制定2026—2035年及展望2050年越南仰鼻猴保护行动计划。各项保护工作需与扶持缓冲区社区可持续生计相结合，并对涉及越南仰鼻猴栖息地的敏感坐标信息予以保密，以降低其遭受盗猎与侵害的风险。（完）
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/17/le-minh-7017-9-57-11.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>富国——2027年APEC前夕的世界之约</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F17%2Fle-minh-7017-9-57-11.jpg&q=75"></div><p align="center"><em>富国——2027年APEC前夕的世界之约</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/09/vna-potal-lang-chai-mui-ne-lam-dong-binh-yen-trong-anh-hoang-hon-92090349-13-10-26.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美奈渔村的黄昏</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F09%2Fvna-potal-lang-chai-mui-ne-lam-dong-binh-yen-trong-anh-hoang-hon-92090349-13-10-26.jpg&q=75"></div><p align="center"><em>美奈渔村的黄昏</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/02/9-32-15-19-13.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>河内大力推进安全优质农产品供应网络建设</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F02%2F9-32-15-19-13.jpg&q=75"></div><p align="center"><em>河内大力推进安全优质农产品供应网络建设</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/10/26/16-thanh-hoa26-16-42-48.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>顺化让故都遗产迈入数字时代</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F10%2F26%2F16-thanh-hoa26-16-42-48.jpg&q=75"></div><p align="center"><em>顺化让故都遗产迈入数字时代</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/30/potal-festival-cong-chieng-tuan-le-hoa-da-quy-nui-lua-chu-dang-ya-9121936-130-13-6-24.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年APEC会议：为嘉莱省开启推介形象、吸引投资的机遇</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F30%2Fpotal-festival-cong-chieng-tuan-le-hoa-da-quy-nui-lua-chu-dang-ya-9121936-130-13-6-24.png&q=75"></div><p align="center"><em>2027年APEC会议：为嘉莱省开启推介形象、吸引投资的机遇</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/27/vna-potal-khai-mac-le-hoi-khinh-khi-cau-quoc-te-tai-quang-tri-918170627-11-38-40.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年广治国际热气球节：在和平家乡上空飞翔</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F27%2Fvna-potal-khai-mac-le-hoi-khinh-khi-cau-quoc-te-tai-quang-tri-918170627-11-38-40.jpg&q=75"></div><p align="center"><em>2026年广治国际热气球节：在和平家乡上空飞翔</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F28%2Fchu-tich-dac-khu-ly-son-truc-tiep-lan-bien-kiem-tra-ran-san-ho-chi-dao-bao-ton-gan-voi-phat-trien-du-lich-328-13-39-19.png&q=75"></div><p align="center"><em>李山岛海底的拾荒者</em></p>
 
@@ -3172,17 +3172,17 @@ CT Group Hi-Tech董事长陈金忠认为，该地区经济发展仍较分散，�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F622-7-47-27.png&q=75"></div><p align="center"><em>时评：莫让网络空间沦为散布恐惧与谎言之地</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/1716-8-58-27.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F1716-8-58-27.jpg&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F12%2F912-8-42-46.png&q=75"></div><p align="center"><em>时评：真相——社交媒体用户的文化标尺</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/10/vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-khai-mac-trien-lam-quoc-phong-quoc-te-2026-921130110-10-16-54.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越共中央总书记、国家主席苏林出席2026年越南国际防务展开幕式</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F10%2Fvna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-khai-mac-trien-lam-quoc-phong-quoc-te-2026-921130110-10-16-54.jpg&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林出席2026年越南国际防务展开幕式</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/10/310-7-37-20.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南与塔吉克斯坦发表关于发展两国友好和全面互利合作关系的联合声明</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F10%2F310-7-37-20.png&q=75"></div><p align="center"><em>越南与塔吉克斯坦发表关于发展两国友好和全面互利合作关系的联合声明</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/08/38-8-12-31.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南与捷克联合声明（全文）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F08%2F38-8-12-31.png&q=75"></div><p align="center"><em>越南与捷克联合声明（全文）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/28/vna-potal-khai-mac-hoi-nghi-cap-cao-clmv-12-918463028-19-38-32.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴主持第十二届柬老缅越合作峰会</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F28%2Fvna-potal-khai-mac-hoi-nghi-cap-cao-clmv-12-918463028-19-38-32.jpg&q=75"></div><p align="center"><em>越南政府总理黎明兴主持第十二届柬老缅越合作峰会</em></p>
 
 標籤：时评：文化——国家发展动力与软实力
 
@@ -3282,17 +3282,17 @@ CT Group Hi-Tech董事长陈金忠认为，该地区经济发展仍较分散，�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F622-7-47-27.png&q=75"></div><p align="center"><em>时评：莫让网络空间沦为散布恐惧与谎言之地</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/17/217-7-53-45.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>时评：文化——国家发展动力与软实力</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F217-7-53-45.png&q=75"></div><p align="center"><em>时评：文化——国家发展动力与软实力</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/16/1716-8-58-27.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F16%2F1716-8-58-27.jpg&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林圆满结束赴美出席G20峰会及开展双边活动行程</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/10/vna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-khai-mac-trien-lam-quoc-phong-quoc-te-2026-921130110-10-16-54.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越共中央总书记、国家主席苏林出席2026年越南国际防务展开幕式</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F10%2Fvna-potal-tong-bi-thu-chu-tich-nuoc-to-lam-du-khai-mac-trien-lam-quoc-phong-quoc-te-2026-921130110-10-16-54.jpg&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林出席2026年越南国际防务展开幕式</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/10/310-7-37-20.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南与塔吉克斯坦发表关于发展两国友好和全面互利合作关系的联合声明</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F10%2F310-7-37-20.png&q=75"></div><p align="center"><em>越南与塔吉克斯坦发表关于发展两国友好和全面互利合作关系的联合声明</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/08/38-8-12-31.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南与捷克联合声明（全文）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F08%2F38-8-12-31.png&q=75"></div><p align="center"><em>越南与捷克联合声明（全文）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/28/vna-potal-khai-mac-hoi-nghi-cap-cao-clmv-12-918463028-19-38-32.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴主持第十二届柬老缅越合作峰会</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F28%2Fvna-potal-khai-mac-hoi-nghi-cap-cao-clmv-12-918463028-19-38-32.jpg&q=75"></div><p align="center"><em>越南政府总理黎明兴主持第十二届柬老缅越合作峰会</em></p>
 
 標籤：时评：真相——社交媒体用户的文化标尺
 
@@ -3838,17 +3838,17 @@ AMM-59会议：越南深化与巴拿马、卢森堡、荷兰及卡塔尔之间�
 
 分析人士认为，2027 APEC年的成功将体现在具体合作成果、东道主重任结束后各项倡议能否持续有效实施以及国际社会对越南发展成就和其为区域经济一体化进程所作贡献的认可等方面。（完）
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/22/1-222-12-8-20.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>改革开放40年：焕发新貌的土地</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F1-222-12-8-20.png&q=75"></div><p align="center"><em>改革开放40年：焕发新貌的土地</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/17/217-14-49-48.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>陇八----石山间的亚麻风情</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F17%2F217-14-49-48.jpg&q=75"></div><p align="center"><em>陇八----石山间的亚麻风情</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F117-22-52-24.png&q=75"></div><p align="center"><em>培育新动能推动九龙江三角洲 可持续发展</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/02/mm112-10-19-9.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>芒族芒巫：越南第18项列入联合国教科文组织名录的文化遗产</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F02%2Fmm112-10-19-9.jpg&q=75"></div><p align="center"><em>芒族芒巫：越南第18项列入联合国教科文组织名录的文化遗产</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/04/vna-potal-dac-sac-le-hoi-xuan-xu-kinh-bac-86211864-10-20-23.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>拔河——连接多元文化的遗产</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F04%2Fvna-potal-dac-sac-le-hoi-xuan-xu-kinh-bac-86211864-10-20-23.jpg&q=75"></div><p align="center"><em>拔河——连接多元文化的遗产</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/29/vnanet-thang-lng29-14-44-41.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>传统武术——连接越南与世界的新桥梁</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F29%2Fvnanet-thang-lng29-14-44-41.jpg&q=75"></div><p align="center"><em>传统武术——连接越南与世界的新桥梁</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F10%2F26%2Fwww26-12-41-19.jpg&q=75"></div><p align="center"><em>烟火气里的无界课堂</em></p>
 
@@ -3942,17 +3942,17 @@ AMM-59会议：越南深化与巴拿马、卢森堡、荷兰及卡塔尔之间�
 
 回顾历史，1946年，胡志明主席曾号召全民参加体育锻炼，并坚信“民强则国盛”。80年后，胡伯伯的号召正得到越南国内外民众的热情响应。随着越南传统武术俱乐部在世界各地不断建立，越南传统武术不仅帮助人们增强体质，也真正成为连接越南与世界的文化桥梁。（完）
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/22/1-222-12-8-20.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>改革开放40年：焕发新貌的土地</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F1-222-12-8-20.png&q=75"></div><p align="center"><em>改革开放40年：焕发新貌的土地</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/17/217-14-49-48.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>陇八----石山间的亚麻风情</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F17%2F217-14-49-48.jpg&q=75"></div><p align="center"><em>陇八----石山间的亚麻风情</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F117-22-52-24.png&q=75"></div><p align="center"><em>培育新动能推动九龙江三角洲 可持续发展</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/02/mm112-10-19-9.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>芒族芒巫：越南第18项列入联合国教科文组织名录的文化遗产</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F02%2Fmm112-10-19-9.jpg&q=75"></div><p align="center"><em>芒族芒巫：越南第18项列入联合国教科文组织名录的文化遗产</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/04/vna-potal-dac-sac-le-hoi-xuan-xu-kinh-bac-86211864-10-20-23.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>拔河——连接多元文化的遗产</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F04%2Fvna-potal-dac-sac-le-hoi-xuan-xu-kinh-bac-86211864-10-20-23.jpg&q=75"></div><p align="center"><em>拔河——连接多元文化的遗产</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/06/16-8-59-4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027 APEC年：越南为塑造区域议程作出贡献</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F06%2F16-8-59-4.jpg&q=75"></div><p align="center"><em>2027 APEC年：越南为塑造区域议程作出贡献</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F10%2F26%2Fwww26-12-41-19.jpg&q=75"></div><p align="center"><em>烟火气里的无界课堂</em></p>
 
@@ -4136,19 +4136,19 @@ AMM-59会议：越南深化与巴拿马、卢森堡、荷兰及卡塔尔之间�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F11%2F24%2Fvanhoa-ok24-15-52-29.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/22/1-222-12-8-20.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>改革开放40年：焕发新貌的土地</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F1-222-12-8-20.png&q=75"></div><p align="center"><em>改革开放40年：焕发新貌的土地</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/17/217-14-49-48.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>陇八----石山间的亚麻风情</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F17%2F217-14-49-48.jpg&q=75"></div><p align="center"><em>陇八----石山间的亚麻风情</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F117-22-52-24.png&q=75"></div><p align="center"><em>培育新动能推动九龙江三角洲 可持续发展</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/02/mm112-10-19-9.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>芒族芒巫：越南第18项列入联合国教科文组织名录的文化遗产</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F02%2Fmm112-10-19-9.jpg&q=75"></div><p align="center"><em>芒族芒巫：越南第18项列入联合国教科文组织名录的文化遗产</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/04/vna-potal-dac-sac-le-hoi-xuan-xu-kinh-bac-86211864-10-20-23.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>拔河——连接多元文化的遗产</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F04%2Fvna-potal-dac-sac-le-hoi-xuan-xu-kinh-bac-86211864-10-20-23.jpg&q=75"></div><p align="center"><em>拔河——连接多元文化的遗产</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/06/16-8-59-4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027 APEC年：越南为塑造区域议程作出贡献</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F06%2F16-8-59-4.jpg&q=75"></div><p align="center"><em>2027 APEC年：越南为塑造区域议程作出贡献</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/29/vnanet-thang-lng29-14-44-41.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>传统武术——连接越南与世界的新桥梁</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F29%2Fvnanet-thang-lng29-14-44-41.jpg&q=75"></div><p align="center"><em>传统武术——连接越南与世界的新桥梁</em></p>
 
 標籤：越南文化日：构筑越南价值
 
@@ -4376,19 +4376,19 @@ Các hoạt động trình diễn của các nghệ nhân làm nón, đan cói, 
 
 11月14日，文湖旁的遗迹将在国家级纪念典礼上闪耀，向历代越南人传递信息：一个重视学习、重视贤才的民族将走得更远、将突破发展，并将在2076年国子监1000周年时有许多有趣的故事告诉世界。（完）
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/22/1-222-12-8-20.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>改革开放40年：焕发新貌的土地</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F22%2F1-222-12-8-20.png&q=75"></div><p align="center"><em>改革开放40年：焕发新貌的土地</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/17/217-14-49-48.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>陇八----石山间的亚麻风情</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F17%2F217-14-49-48.jpg&q=75"></div><p align="center"><em>陇八----石山间的亚麻风情</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F17%2F117-22-52-24.png&q=75"></div><p align="center"><em>培育新动能推动九龙江三角洲 可持续发展</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/02/mm112-10-19-9.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>芒族芒巫：越南第18项列入联合国教科文组织名录的文化遗产</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F02%2Fmm112-10-19-9.jpg&q=75"></div><p align="center"><em>芒族芒巫：越南第18项列入联合国教科文组织名录的文化遗产</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/04/vna-potal-dac-sac-le-hoi-xuan-xu-kinh-bac-86211864-10-20-23.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>拔河——连接多元文化的遗产</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F04%2Fvna-potal-dac-sac-le-hoi-xuan-xu-kinh-bac-86211864-10-20-23.jpg&q=75"></div><p align="center"><em>拔河——连接多元文化的遗产</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/06/16-8-59-4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027 APEC年：越南为塑造区域议程作出贡献</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F06%2F16-8-59-4.jpg&q=75"></div><p align="center"><em>2027 APEC年：越南为塑造区域议程作出贡献</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/29/vnanet-thang-lng29-14-44-41.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>传统武术——连接越南与世界的新桥梁</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F29%2Fvnanet-thang-lng29-14-44-41.jpg&q=75"></div><p align="center"><em>传统武术——连接越南与世界的新桥梁</em></p>
 
 標籤：国子监950周年：弘扬尊贤重才文化、助力国家 稳步迈入新纪元
 
@@ -4654,19 +4654,19 @@ Các hoạt động trình diễn của các nghệ nhân làm nón, đan cói, 
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2024%2F04%2F03%2F303-18-51-50.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/17/le-minh-7017-9-57-11.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>富国——2027年APEC前夕的世界之约</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F17%2Fle-minh-7017-9-57-11.jpg&q=75"></div><p align="center"><em>富国——2027年APEC前夕的世界之约</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/09/vna-potal-lang-chai-mui-ne-lam-dong-binh-yen-trong-anh-hoang-hon-92090349-13-10-26.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美奈渔村的黄昏</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F09%2Fvna-potal-lang-chai-mui-ne-lam-dong-binh-yen-trong-anh-hoang-hon-92090349-13-10-26.jpg&q=75"></div><p align="center"><em>美奈渔村的黄昏</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F12%2F19%2F219-9-59-37.png&q=75"></div><p align="center"><em>保护濒临野外灭绝的越南仰鼻猴</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/02/9-32-15-19-13.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>河内大力推进安全优质农产品供应网络建设</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F02%2F9-32-15-19-13.jpg&q=75"></div><p align="center"><em>河内大力推进安全优质农产品供应网络建设</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/10/26/16-thanh-hoa26-16-42-48.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>顺化让故都遗产迈入数字时代</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F10%2F26%2F16-thanh-hoa26-16-42-48.jpg&q=75"></div><p align="center"><em>顺化让故都遗产迈入数字时代</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/30/potal-festival-cong-chieng-tuan-le-hoa-da-quy-nui-lua-chu-dang-ya-9121936-130-13-6-24.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年APEC会议：为嘉莱省开启推介形象、吸引投资的机遇</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F30%2Fpotal-festival-cong-chieng-tuan-le-hoa-da-quy-nui-lua-chu-dang-ya-9121936-130-13-6-24.png&q=75"></div><p align="center"><em>2027年APEC会议：为嘉莱省开启推介形象、吸引投资的机遇</em></p>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/11/27/vna-potal-khai-mac-le-hoi-khinh-khi-cau-quoc-te-tai-quang-tri-918170627-11-38-40.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年广治国际热气球节：在和平家乡上空飞翔</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FThumb%2F2026%2F11%2F27%2Fvna-potal-khai-mac-le-hoi-khinh-khi-cau-quoc-te-tai-quang-tri-918170627-11-38-40.jpg&q=75"></div><p align="center"><em>2026年广治国际热气球节：在和平家乡上空飞翔</em></p>
 
 標籤：壮丽的建中殿
 

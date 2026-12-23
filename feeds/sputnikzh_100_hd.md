@@ -892,26 +892,6 @@ MIA „Rossiya Segodnya“
 
 
 ---
-### 美军南方司令部证实在古巴附近举行演习
-
-*2026-12-23 05:14｜俄罗斯卫星通讯社*
-
-俄罗斯卫星通讯社华盛顿电 美军南方司令部向卫星社证实，美军正在古巴关塔那摩海军基地附近举行演习。
-
-12月22日早些时候，路透社报道，在加勒比海进行了一系列演习，其中包括关塔那摩基地附近。
-
-美军南方司令部发言人对卫星社说：“美军南方司令部正在加勒比海地区进行一系列海上和登陆演习，其中包括在古巴美国关塔那摩海军基地地区。”
-
-12月19日，《华尔街日报》援引美国消息人士的话报道，美国将在未来几周向关塔那摩基地调派海军陆战队部队进行军事演习，以此作为向古巴施压的杠杆。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F04%2F11%2F1058451712_0%3A410%3A3072%3A1639_1920x0_80_0_0_d402a7a5b6f5a353b7ecda5249c9e2c0.jpg.webp&q=75"></div><p align="center"><em>美国五角大楼 - 俄罗斯卫星通讯社, 1920, 19.12.2026</em></p>
-
-美媒：五角大楼讨论针对古巴可能开展军事行动的方案
-
-標籤：国际、军事、美国、古巴
-
-
----
 ### 中国商务部因擅自大量出口金属镓对两家在华日资企业作出行政处罚
 
 *2026-12-23 14:22｜俄罗斯卫星通讯社*
@@ -926,11 +906,47 @@ MIA „Rossiya Segodnya“
 
 中国是全球镓的主要供应国，镓广泛应用于半导体、电信和国防等多个领域。北京于2023年8月对部分类型的这一战略金属实施出口管制。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F0d%2F1074097709_0%3A820%3A3072%3A2048_1920x0_80_0_0_583e3cafd14114f6f6a10fcf198b0b7c.jpg&q=75"></div><p align="center"><em>日越高调谈稀土合作，专家：越南替代不了中国 - 俄罗斯卫星通讯社, 1920, 13.11.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0b/0d/1074097709_0:820:3072:2048_1920x0_80_0_0_583e3cafd14114f6f6a10fcf198b0b7c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>日越高调谈稀土合作，专家：越南替代不了中国 - 俄罗斯卫星通讯社, 1920, 13.11.2026</em></p>
 
 日越高调谈稀土合作，专家：越南替代不了中国
 
 標籤：日本、公司、中国、中国商务部、金属、出口
+
+
+---
+### 中国11月对美稀土磁体出口量创2025年初以来新高
+
+*2026-12-23 12:36｜俄罗斯卫星通讯社*
+
+LiveInternet counter /LiveInternet
+
+中国11月对美稀土磁体出口量创2025年初以来新高
+
+据彭博社援引中国海关数据显示，中国11月对美稀土磁体出口量环比增长20%，至678吨，创下美国总统特朗普2025年1月重返白宫以来的新高。 2026年12月23日, 俄罗斯卫星通讯社
+
+2026-12-23T12:36+0800
+
+稀土磁体广泛应用于电动汽车、电子产品、航空航天和武器装备。今年1月，中方即对镝等提升磁体性能的关键稀土元素实施严格出口管制。美国总统特朗普和中国国家主席习近平上周在迈阿密附近举行的二十国集团（G20）峰会期间会晤。中国商务部表示，两国经贸团队将落实进一步延长贸易休战协议的安排，为双方企业提供稳定预期和良好环境。
+
+feedback.cn@sputniknews.com
+
+MIA „Rossiya Segodnya“
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F02%2F1a%2F1064259766_0%3A79%3A1606%3A982_1920x0_80_0_0_49b76225f87e85d81416133beb5ea68d.png.webp&q=75"></div><p align="center"><em>中国11月对美稀土磁体出口量创2025年初以来新高 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+
+据彭博社援引中国海关数据显示，中国11月对美稀土磁体出口量环比增长20%，至678吨，创下美国总统特朗普2025年1月重返白宫以来的新高。
+
+磁体广泛应用于电动汽车、电子产品、航空航天和武器装备。今年1月，中方即对镝等提升磁体性能的关键稀土元素实施严格出口管制。
+
+美国总统特朗普和中国国家主席习近平上周在迈阿密附近举行的二十国集团（G20）峰会期间会晤。中国商务部表示，两国经贸团队将落实进一步延长贸易休战协议的安排，为双方企业提供稳定预期和良好环境。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F02%2F1a%2F1064259766_0%3A209%3A1606%3A851_1920x0_80_0_0_895d4ad71c95c4b8801826a5b5093b54.png.webp&q=75"></div><p align="center"><em>稀土金属 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
+
+© 2026 Sputnik (卫星社) 所有权利均受保护 18+
+
+京公网安备11010502053235号
+
+標籤：中国、美国、出口、稀土金属
 
 
 ---
@@ -1276,42 +1292,6 @@ MIA „Rossiya Segodnya“
 
 
 ---
-### 中国11月对美稀土磁体出口量创2025年初以来新高
-
-*2026-12-23 12:36｜俄罗斯卫星通讯社*
-
-LiveInternet counter /LiveInternet
-
-中国11月对美稀土磁体出口量创2025年初以来新高
-
-据彭博社援引中国海关数据显示，中国11月对美稀土磁体出口量环比增长20%，至678吨，创下美国总统特朗普2025年1月重返白宫以来的新高。 2026年12月23日, 俄罗斯卫星通讯社
-
-2026-12-23T12:36+0800
-
-稀土磁体广泛应用于电动汽车、电子产品、航空航天和武器装备。今年1月，中方即对镝等提升磁体性能的关键稀土元素实施严格出口管制。美国总统特朗普和中国国家主席习近平上周在迈阿密附近举行的二十国集团（G20）峰会期间会晤。中国商务部表示，两国经贸团队将落实进一步延长贸易休战协议的安排，为双方企业提供稳定预期和良好环境。
-
-feedback.cn@sputniknews.com
-
-MIA „Rossiya Segodnya“
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F02%2F1a%2F1064259766_0%3A79%3A1606%3A982_1920x0_80_0_0_49b76225f87e85d81416133beb5ea68d.png.webp&q=75"></div><p align="center"><em>中国11月对美稀土磁体出口量创2025年初以来新高 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
-
-据彭博社援引中国海关数据显示，中国11月对美稀土磁体出口量环比增长20%，至678吨，创下美国总统特朗普2025年1月重返白宫以来的新高。
-
-磁体广泛应用于电动汽车、电子产品、航空航天和武器装备。今年1月，中方即对镝等提升磁体性能的关键稀土元素实施严格出口管制。
-
-美国总统特朗普和中国国家主席习近平上周在迈阿密附近举行的二十国集团（G20）峰会期间会晤。中国商务部表示，两国经贸团队将落实进一步延长贸易休战协议的安排，为双方企业提供稳定预期和良好环境。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F02%2F1a%2F1064259766_0%3A209%3A1606%3A851_1920x0_80_0_0_895d4ad71c95c4b8801826a5b5093b54.png.webp&q=75"></div><p align="center"><em>稀土金属 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
-
-© 2026 Sputnik (卫星社) 所有权利均受保护 18+
-
-京公网安备11010502053235号
-
-標籤：中国、美国、出口、稀土金属
-
-
----
 ### 中国国台办：敦促日方停止在台湾问题上挑衅滋事
 
 *2026-12-23 12:01｜俄罗斯卫星通讯社*
@@ -1452,7 +1432,7 @@ MIA „Rossiya Segodnya“
 
 王文还表示， 2027年将是一个转折点，标志着金砖国家第二个黄金十年的开始。金砖国家成员国将在此期间建立在政治、安全、金融和人文交流等领域的合作框架。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F02%2F17%2F1039528358_0%3A383%3A2875%3A1533_1920x0_80_0_0_331bcd03eebb1071d0b4583c44b41646.jpg&q=75"></div><p align="center"><em>俄外交部 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e6/02/17/1039528358_0:383:2875:1533_1920x0_80_0_0_331bcd03eebb1071d0b4583c44b41646.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄外交部 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
 俄外交部：金砖国家2027年将聚焦维护和平和援助发展中国家
 
@@ -1504,7 +1484,7 @@ MIA „Rossiya Segodnya“
 
 绍伊古说：“此外，正在研究俄罗斯国家原子能集团公司与埃及进一步互动的前景以及在苏伊士运河经济区建立俄罗斯工业区问题。”
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101900/04/1019000475_0:161:1001:561_1920x0_80_0_0_e2e08958dad18b301b20e380bfa3fab5.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>克宫：普京与埃及总统通电话 - 俄罗斯卫星通讯社, 1920, 30.11.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101900/04/1019000475_0:161:1001:561_1920x0_80_0_0_20b033156bfbbfb566d140dcd56ea2a5.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>克宫：普京与埃及总统通电话 - 俄罗斯卫星通讯社, 1920, 30.11.2026</em></p>
 
 標籤：国际、俄罗斯、埃及
 
@@ -1664,7 +1644,7 @@ MIA „Rossiya Segodnya“
 
 尽管个别船只仍继续通过霍尔木兹海峡航行，但通行量大幅低于冲突前的水平。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F09%2F09%2F1073151725_0%3A716%3A3068%3A1943_1920x0_80_0_0_cefebe370087075827971c83c7b25a79.jpg&q=75"></div><p align="center"><em>俄副总理：全球石油市场仍然供应短缺 霍尔木兹海峡问题仍然存在 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F09%2F09%2F1073151725_0%3A716%3A3068%3A1943_1920x0_80_0_0_ebad337496f20a6d02935164872d82f7.jpg.webp&q=75"></div><p align="center"><em>俄副总理：全球石油市场仍然供应短缺 霍尔木兹海峡问题仍然存在 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 俄副总理：全球石油市场仍然供应短缺 霍尔木兹海峡问题仍然存在
 
@@ -1750,7 +1730,7 @@ MIA „Rossiya Segodnya“
 
 The Ministry of Foreign Affairs of the Russian Federation
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/09/09/1073163739_0:36:820:497_1920x0_80_0_0_012f677396140dfd46caf5bc9dd9843a.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄外长：俄阿论坛与会方呼吁防止中东爆发新战争 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F09%2F09%2F1073163739_0%3A36%3A820%3A497_1920x0_80_0_0_012f677396140dfd46caf5bc9dd9843a.jpg&q=75"></div><p align="center"><em>俄外长：俄阿论坛与会方呼吁防止中东爆发新战争 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月23日电 俄罗斯外交部长拉夫罗夫表示，俄罗斯-阿拉伯合作论坛与会各方认为，必须防止中东地区爆发新的全面战争。
 
@@ -1782,7 +1762,7 @@ The Ministry of Foreign Affairs of the Russian Federation
 
 他指出：“此外，2026年还开通了四趟“韩国行”的特别旅游列车。这条线路从符拉迪沃斯托克出发，途经图们，到达罗津，然后返回，全程需要五天时间。”
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/02/1074428536_0:249:2736:1343_1920x0_80_0_0_067d9fed1e981e724c9ad30975d0699a.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>朝鲜白头山 - 俄罗斯卫星通讯社, 1920, 02.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F02%2F1074428536_0%3A249%3A2736%3A1343_1920x0_80_0_0_067d9fed1e981e724c9ad30975d0699a.jpg&q=75"></div><p align="center"><em>朝鲜白头山 - 俄罗斯卫星通讯社, 1920, 02.12.2026</em></p>
 
 俄旅游公司推出从符拉迪沃斯托克前往朝鲜温泉的旅游产品
 
@@ -1812,13 +1792,13 @@ MIA „Rossiya Segodnya“
 
 © Sputnik / Natalia Seliverstova
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/02/04/1069613820_0:35:1024:611_1920x0_80_0_0_a20c72e46cd1edef08f59676b39d99d2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄外交部：俄方希望将全面措施作为核不扩散对话的基础 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F04%2F1069613820_0%3A35%3A1024%3A611_1920x0_80_0_0_a20c72e46cd1edef08f59676b39d99d2.jpg&q=75"></div><p align="center"><em>俄外交部：俄方希望将全面措施作为核不扩散对话的基础 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月23日电 俄罗斯外交部副部长里亚布科夫表示，如果美国与中国愿意就核不扩散进行三方对话，俄罗斯希望把全面降低冲突风险作为讨论基础。
 
 里亚布科夫指出：“如果类似的三方机制确实能够建立，我方正是希望将这些观点作为俄核不扩散问题与风险对话的基础。”
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e5/08/0a/1034246709_0:445:3072:1674_1920x0_80_0_0_3a088db234fbd4b4135087daa5af94a3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国外交部：不接受、不制造、不拥有、不扩散核武器是日方不可推卸的国际法义务 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F08%2F0a%2F1034246709_0%3A445%3A3072%3A1674_1920x0_80_0_0_3a088db234fbd4b4135087daa5af94a3.jpg&q=75"></div><p align="center"><em>中国外交部：不接受、不制造、不拥有、不扩散核武器是日方不可推卸的国际法义务 - 俄罗斯卫星通讯社, 1920, 18.12.2026</em></p>
 
 中国外交部：不接受、不制造、不拥有、不扩散核武器是日方不可推卸的国际法义务
 
@@ -1866,7 +1846,7 @@ MIA „Rossiya Segodnya“
 
 此次商务考察覆盖三个城市——上海、扬州和南京。考察期间举行了一系列双边会谈，讨论了工业和技术合作的优先方向。优先领域包括生物技术、医疗和电气设备制造，以及汽车零部件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F07%2F09%2F1060307888_0%3A131%3A1600%3A771_1920x0_80_0_0_a29ab0f3fe969fd46e5f67cb1b77c4ee.jpg&q=75"></div><p align="center"><em>中国300多家企业参加俄叶卡捷琳堡国际工业展览会 - 俄罗斯卫星通讯社, 1920, 07.07.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e8/07/09/1060307888_0:131:1600:771_1920x0_80_0_0_a29ab0f3fe969fd46e5f67cb1b77c4ee.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国300多家企业参加俄叶卡捷琳堡国际工业展览会 - 俄罗斯卫星通讯社, 1920, 07.07.2026</em></p>
 
 专家：中俄工业合作的未来应聚焦共同研发、联合制造、技术合作与人才培养
 
@@ -1888,7 +1868,7 @@ MIA „Rossiya Segodnya“
 
 根据俄中两国领导人的决定，2026至2027年被宣布为俄中教育年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F05%2F10%2F1059088944_0%3A361%3A3114%3A1607_1920x0_80_0_0_ce3eeeaa56a3662f96bb00bd42182344.jpg&q=75"></div><p align="center"><em>中俄关系是国际稳定的一个支撑结构 - 俄罗斯卫星通讯社, 1920, 17.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e8/05/10/1059088944_0:361:3114:1607_1920x0_80_0_0_ce3eeeaa56a3662f96bb00bd42182344.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中俄关系是国际稳定的一个支撑结构 - 俄罗斯卫星通讯社, 1920, 17.12.2026</em></p>
 
 中国外交部：中俄友谊历久弥坚，两国合作前景广阔
 
@@ -2118,7 +2098,7 @@ MIA „Rossiya Segodnya“
 
 莫尔古洛夫补充道，莫斯科与北京共同反对将霸权主义强加于世界，反对将少数国家绕开《联合国宪章》制定的所谓“规则”强加于国际社会。他认为，这种立场上的高度契合，使两国对话更具可预见性，也更富有实质性内涵。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0a%2F1074587213_0%3A156%3A1920%3A924_1920x0_80_0_0_956377d44201d65a135b91423f43faa6.jpg&q=75"></div><p align="center"><em>普京：2026年俄中贸易额将达约2900亿美元 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/0a/1074587213_0:156:1920:924_1920x0_80_0_0_956377d44201d65a135b91423f43faa6.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京：2026年俄中贸易额将达约2900亿美元 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
 
 普京：2026年俄中贸易额将达约2900亿美元
 
@@ -2294,7 +2274,7 @@ MIA „Rossiya Segodnya“
 
 发言人表示，中俄友谊历久弥坚，两国合作前景广阔。展望2027年，相信在两国元首领航掌舵下，中俄双方将牢牢把握新时代发展机遇，夯实永久睦邻友好，深化全面战略协作，提升互利合作水平，不断推动两国各自发展振兴，完善全球治理。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F05%2F14%2F1071414383_0%3A140%3A1024%3A550_1920x0_80_0_0_e72a169a8416444231802da47f98aca4.jpg&q=75"></div><p align="center"><em>普京：俄中伙伴关系是国家间关系的典范 - 俄罗斯卫星通讯社, 1920, 31.08.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/05/14/1071414383_0:140:1024:550_1920x0_80_0_0_e72a169a8416444231802da47f98aca4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京：俄中伙伴关系是国家间关系的典范 - 俄罗斯卫星通讯社, 1920, 31.08.2026</em></p>
 
 標籤：中国、俄罗斯、俄中关系、合作、友谊
 
@@ -2312,7 +2292,7 @@ MIA „Rossiya Segodnya“
 
 英国海上贸易行动办公室进一步表示，事件发生于世界协调时间12月23日10时48分。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102929%2F69%2F1029296977_0%3A119%3A1100%3A559_1920x0_80_0_0_575e4e8160020937f3fe3d1533ae7922.jpg&q=75"></div><p align="center"><em>波斯湾 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102929/69/1029296977_0:119:1100:559_1920x0_80_0_0_575e4e8160020937f3fe3d1533ae7922.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>波斯湾 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 標籤：国际、伊朗、油轮
 
@@ -2450,7 +2430,7 @@ MIA „Rossiya Segodnya“
 
 © AP Photo / Aaron Favila
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0b%2F10%2F1068406877_0%3A0%3A3072%3A1728_1920x0_80_0_0_7c842a7382d24bd46babd22e8dd0e415.jpg.webp&q=75"></div><p align="center"><em>俄外交部：美国军事技术计划对战略稳定产生负面影响 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0b%2F10%2F1068406877_0%3A0%3A3072%3A1728_1920x0_80_0_0_2a74de9621220d4e3164baf3f0855db3.jpg&q=75"></div><p align="center"><em>俄外交部：美国军事技术计划对战略稳定产生负面影响 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月23日电 俄罗斯副外长里亚布科夫表示，美国及其盟友的军事技术计划，其中包括“金穹”计划，对战略稳定产生负面影响。
 
@@ -2458,7 +2438,7 @@ MIA „Rossiya Segodnya“
 
 里亚布科夫说：“我现在就不打算一一列举所有对战略稳定产生负面影响的因素，我只举一个例子，大概是最具代表性的，那就是的‘金穹’计划。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F14%2F1074268252_0%3A103%3A1024%3A513_1920x0_80_0_0_8af13680ee0099b7e5b92d161c8c705b.jpg.webp&q=75"></div><p align="center"><em>俄中美三国元首会晤 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F14%2F1074268252_0%3A103%3A1024%3A513_1920x0_80_0_0_51ad9feed4a573f88a9415a961ed57ec.jpg&q=75"></div><p align="center"><em>俄中美三国元首会晤 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 前美国国防部长助手：中俄美领导人会晤有助于解决诸多问题，令人鼓舞
 
@@ -2480,7 +2460,7 @@ MIA „Rossiya Segodnya“
 
 里亚布科夫强调：“如果不考虑的欧洲盟友的潜力，尤其是在他们朝着‘延伸威慑’的方向推动其学说的情况下，我方甚至不会考虑任何进程。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F0a%2F1069705858_0%3A438%3A3192%3A1714_1920x0_80_0_0_c5520610837b7038e1d37461ae8b736a.jpg.webp&q=75"></div><p align="center"><em>俄副外长：核军控对话近期不会重启 - 俄罗斯卫星通讯社, 1920, 20.11.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F0a%2F1069705858_0%3A438%3A3192%3A1714_1920x0_80_0_0_0dbb83fb57b0ea0a659ea5c4f93f9e8b.jpg&q=75"></div><p align="center"><em>俄副外长：核军控对话近期不会重启 - 俄罗斯卫星通讯社, 1920, 20.11.2026</em></p>
 
 標籤：核武器、核技术、军事、国际、军控
 

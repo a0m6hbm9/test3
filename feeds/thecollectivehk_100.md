@@ -474,37 +474,17 @@ _戶戶送代表律師較早前出席法庭聆訊。（資料圖片）_
 ---
 ### 工傷後遺｜清潔工病假紙被質疑　總監召見觸發情緒病　小童群益會否認欺凌　或追究不實指控
 
-*2026-12-23 01:30*
+*2026-12-23 01:30｜更新：2026-12-23 14:34｜集誌社記者*
 
-娟姐（化名）是小童群益會兒童中心職工，負責清潔工作。四年前她工傷後，獲醫生發 13 星期病假紙，被上司質疑，要求她到醫院取得醫生證明屬實，最終她放棄休假。前年再因為工作問題，被高層召見她五小時，雙方有爭論，其間娟姐提出要清潔房間及用膳被拒絕，此後娟姐會因為見到該高層，而出現恐慌症狀。
-
-娟姐要求機構對她的精神創傷作道歉，協助她的勞工組織，本月曾到機構示威，有人報警求助。
-
-小童群益會發聲明回應事件指，曾建議調職，惟遭拒絕而「五小時會面」中，上司主要是澄清工作要求，並無欺凌或禁止職工離開，又指涉事職工及其夥伴，曾兩度在中心引發混亂、派發失實傳單，會對不實指控，保留追究權利。
-
-工傷後主動要求復工 同一手再受傷
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261209_Workplacebullying-02-1024x683.jpeg"></div><p align="center"><em>Image 1</em></p>
+娟姐（化名）是小童群益會兒童中心職工，負責清潔工作。四年前她工傷後，獲醫生發 13 星期病假紙，被上司質疑，要求她到醫院取得醫生證明屬實，最終她放棄休假。前年再因為工作問題，被高層召見她五小時，雙方有爭論，其間娟姐提出要清潔房間及用膳被拒絕，此後娟姐會因為見到該高層，而出現恐慌症狀。 娟姐要求機構對她的精神創傷作道歉，協助她的勞工組織，本月曾到機構示威，有人報警求助。 小童群益會發聲明回應事件指，曾建議調職，惟遭拒絕而「五小時會面」中，上司主要是澄清工作要求，並無欺凌或禁止職工離開，又指涉事職工及其夥伴，曾兩度在中心引發混亂、派發失實傳單，會對不實指控，保留追究權利。
 
 娟姐（化名）自 2008 年起於小童群益會一兒童中心擔任職工，2021年，她在工作中左手手掌受傷，之後患上情緒病，後主動向醫生提出復工。
 
 2022 年 5 月，她以「輕工」模式復工，約一星期後，中心裝修，娟姐幫忙搬櫃期間，左手手臂再度拉傷，兩次工傷令她手不時會突然發痛和手震。
 
-醫生再開 13 星期假 主任質疑有誤
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261209_Workplacebullying-06-1024x683.jpeg"></div><p align="center"><em>Image 2</em></p>
-
 娟姐後來變成有時會放病假、有時以輕工模式復工的情況。2023 年 11 月，娟姐放取精神科醫生建議的病假後再傷復工，同時呈交精神科和骨科醫生的醫生紙。中心林主任收到之後，質疑已事隔一年，骨科醫生同時開出 13 星期病假和建議 13 星期避免粗重工作是出錯。人事部其後要求娟姐取得醫院書面解釋，但醫院職員拒絕娟姐要求，她最終決定放棄，在未見到醫生的情況下，要求醫院更改假紙到當日完結，並在次日復工。
 
-考績評語批管理情緒不佳、推卸責任
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261209_Workplacebullying-15-1024x683.jpeg"></div><p align="center"><em>Image 3</em></p>
-
 娟姐以為事件告一段落，她 2024 年 2 月收到考積，雖總分仍屬良好，但上司在評語中寫到她管理情緒不佳，又指她將病假紙事件的責任推卸給會方。娟姐形容，當刻感到很辛苦，於是申訴。
-
-被上司召見五小時 總監指責多投訴
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261209_Workplacebullying-19-1024x683.jpeg"></div><p align="center"><em>Image 4</em></p>
 
 同年 9 月 20 日娟姐再復工。她因為清潔安排的問題，被總監甘先生召見近五小時，雙方又就此前病假紙、考績等事爭吵。根據錄音，娟姐再向甘先生解釋，甘先生最終接受，但用相當強烈的語氣說：「我頭先唔啱！」
 
@@ -512,83 +492,45 @@ _戶戶送代表律師較早前出席法庭聆訊。（資料圖片）_
 
 其後又提及到考績時，甘先生說不是很大件事，娟姐則以強硬語氣指對自己很大件事，因自己有要求。甘先生又回應，要明白别人的看法，「有時候調整下啲諗法，去適應呢個社會囉。」
 
-拒絕事主離開 稱想講清楚先
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261209_Workplacebullying-21-683x1024.jpeg"></div><p align="center"><em>Image 5</em></p>
-
 召見接近兩小時時，娟姐提出要清潔房間然後用膳，甘先生拒絕，「我想講清楚啲先，我唔想突然間又咁樣，每一次都突然間傾唔到，傾到最後衰咗又走喇！」娟姐說：「我真係唔知點，嗰一刻係慌到，我唔夠膽去逆佢意，我好驚呀。」
-
-兩度見到總監便恐慌
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261209_Workplacebullying-17-1024x683.jpeg"></div><p align="center"><em>Image 6</em></p>
 
 去年初完成判傷復工後，娟姐分別在二月和六月兩度見到甘先生便出現恐慌反應，最終分別召救護車到急症室及入院到精神科求診。基督教工業委員會去年初介入後，三方在四月會面。
 
 工委會向機構要求甘先生道歉及在他到訪中心前通知，避免觸發娟姐的創傷後遺症狀。據了解，小童群益會書面回覆否則全部指控，對於甘先生到訪中心前通知以避免二人接觸，會方認為要求不合理拒絕。直到娟姐 7 月獲精神科醫生開出證明，建議採取隔離措施，會方答應。
 
-要求解釋沒做事 再觸發恐慌
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261212WorkPlaceBullying-5-1024x683.jpeg"></div><p align="center"><em>Image 7</em></p>
-
 去年 11 月 6 日，甘先生透過通訊軟件聯絡林主任，要娟姐解釋為何他看到娟姐前一天下午 三時至四時只是站著沒做事，再次觸發娟姐的恐慌症狀，「自己就覺得仲可以做到啲咩呢，我就行出去死畀你睇！」惟她身體不自覺震動而無法走出去，最後癱坐在地上，之後在工委會幹事陪同下再度入院。
-
-正申索精神創傷工傷
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261212WorkPlaceBullying-2-1024x683.jpeg"></div><p align="center"><em>Image 8</em></p>
 
 事件之後，娟姐決定就五小時召見報工傷，機構不承認。她希望甘先生道歉，機構承認事件對她的精神創傷，「（道歉）非常重要，佢抹殺咗我呢 18 年服務呢個社區嘅工作。」娟姐將向僱主提出工傷補償訴訟，申請法緩被拒，現正上訟。工委會項目幹事蔡美琦表示，暫時判斷上訴成功機會不大，因法例缺乏對精神損傷保障，過往案例亦確立老闆罵員工是職權範圍。」
 
-小童群益會：建議調職遭拒絕
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261212WorkPlaceBullying-8-1024x683.jpeg"></div><p align="center"><em>Image 9</em></p>
-
 小童群益會回覆《集誌社》查詢，指自 2021 年起已配合涉事職工需要，提供工作調適並建議調職，惟遭拒絕；勞工處、私隱專員公署跟進個案後亦無裁定投訴成立。會方指，因涉及私隱及法律程序，不便透露詳情。
 
-並無欺凌或禁止職工離開
-
 會方又指「五小時會面」指控，經翻查由該職工提供的錄音，服務總監並無欺凌或禁止職工離開，主要是互相溝通澄清工作要求，及給予對方足夠的發言時間，並按對方的要求聆聽，嘗試緩和對方的情緒。
-
-工委會抗議 警到場
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261212WorkPlaceBullying-1-1024x683.jpeg"></div><p align="center"><em>Image 10</em></p>
 
 工委會本月 12 日到中心門外拉起橫額及派傳單，蔡美琦解釋，行動是希望令家長都知道事件和觸法娟姐創傷後遺症的背後原因，「因為其實過往每次娟姐有創傷後遺症，然後佢哋中心主任都會話佢嘅不是、話佢發癲，甚至 11 月 6 號嗰次話佢影響到服務使用者，令到嘅小朋友好驚，我哋都覺得係一個唔係好公道嘅講法。」
 
 行動期間，至少九名警員先後接報到場，要求在場人士出示身份證，期間一名警署警長一度要求他們留下，並向蔡解釋指行為有機會破壞社會安寧。最後在場人士獲警方放行，自行散去。
 
-會方指對不實指控保留追究權利
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261212WorkPlaceBullying-9-1024x683.jpeg"></div><p align="center"><em>Image 11</em></p>
-
 會方又強調首要保障兒童及青少年安全，免受滋擾，表示涉事職工及其夥伴曾兩度在中心引發混亂、拉橫額及派發失實傳單，令兒童受驚、家長不安，會對不實指控保留追究權利。
 
 勞工處回覆查詢，案件已交由法院處理，不會評論有關個案；警方指當日接報有人聚集，人員接報到場，發現上址有六人聚集並展示標語，他們其後自行散去。事件列作「公眾集會」。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261212WorkPlaceBullying-4-1024x683.jpeg"></div><p align="center"><em>Image 12</em></p>
+---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 13</em></p>
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223192538im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=800&quality=75"></div>
+
+標籤：工傷
 
 
 ---
 ### 47人案｜11 被告申終極上訴許可　終院 12.24 頒決定
 
-*2026-12-22 15:46*
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png"></div><p align="center"><em>Image 4</em></p>
-
-專業傳承 在地記錄
-
-Search
-
-* 聚焦一周 * 2026-12-22 * 3:46 pm * 集誌社記者
-
-分享：
+*2026-12-22 15:46｜集誌社記者*
 
 47 人案 45 名被告串謀顛覆國家政權罪成，其中 11 人申請終極上訴許可，司法機構資料顯示，終審法院將於本周四 12 月 24 日平安夜當天早上 10 時宣布決定，預計需時 5 分鐘。當日除法官霍兆剛外，其餘兩名法官李義及林文瀚均正在休假。
 
-_11 名被告申終院上訴許可，本月初聆訊，終院將於 12 月 24 日頒下決定。（資料相片）_
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/47-cover2-1024x538.jpeg"></div><p align="center"><em>Image 6</em></p>
+11 名被告申終院上訴許可，本月初聆訊，終院將於 12 月 24 日頒下決定。（資料相片）
 
 11 名提上訴被告為楊雪盈、黃碧雲、鄒家成、余慧明、何桂藍、林卓廷、吳政亨、鄭達鴻、何啟明、陳志全、梁國雄。 案件本月初聆訊 ，法官李義當天表示，就五項上訴庭批出證明書的法律議題，傾向就其中四項法律議題批出上訴許可。另有 8 名被告爭議案件涉實質及嚴重不公。
 
@@ -598,36 +540,10 @@ _11 名被告申終院上訴許可，本月初聆訊，終院將於 12 月 24 �
 
 相關報道： 47人案｜11 名被告申終極上訴許可 法庭押後頒決定 官：傾向就四法律議題批出許可
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/signal-2026-12-10-134803-1024x755.jpeg"></div><p align="center"><em>Image 7</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_Xmas_CWB-01-1-e1798037882405-500x263.jpeg?v=1798037888"></div><p align="center"><em>Image 9</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/RRR-500x263.jpg"></div><p align="center"><em>Image 10</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-19-1-e1798025295776-500x263.jpeg?v=1798025301"></div><p align="center"><em>Image 11</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-09-09-at-15.50.24-e1798024478261-500x263.jpeg"></div><p align="center"><em>Image 12</em></p>
-
-Prev Previous 黎智英入院｜傳肝臟發炎入院 警流動指揮車泊瑪麗醫院 政府：保障私隱不予透露
-
-Next 工傷後遺｜清潔工病假紙被質疑 總監召見觸發情緒病 小童群益會否認欺凌 或追究不實指控 Next
-
-深入瞭解
-
-香港旅遊指南
-
-香港新聞訂閱
-
-台灣選舉分析
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg"></div><p align="center"><em>Image 13</em></p>
-
-一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
-
-* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
-
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261222082852im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
+
+標籤：47人案、終審法院、終極上訴許可

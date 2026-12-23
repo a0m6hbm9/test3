@@ -1,3 +1,13 @@
+### Thousands injured in NSW road crashes each year face years of pain
+
+*2026-12-23 21:01｜Catherine James and Kim Goldsmith*
+
+Tim Short survived a road crash that happened on his way home from work. Sixteen years later, he still remembers it every day.
+
+標籤：Road Accidents and Incidents
+
+
+---
 ### What Victoria can learn from sewerage privatisation in the UK
 
 *2026-12-23 20:53｜Alex Sinnott*
@@ -235,13 +245,3 @@ Despite declaring the Flinders Island fire "under control" last week, the island
 Applying for a rental property means providing a host of personal information, which is risky in the current climate of frequent data breaches.
 
 標籤：Consumer Protection、Rental Housing、Technology、Data Privacy
-
-
----
-### Who wrote Silent Night and where was Good King Wenceslas from?
-
-*2026-12-23 18:30｜Ria Andriani*
-
-From Silent Night to We Wish You a Merry Christmas, how well do you know the lyrics and stories behind these festive favourites? Take our quiz and find out.
-
-標籤：Classical Music、Choral Music、Christmas

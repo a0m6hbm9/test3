@@ -216,13 +216,45 @@
 
 
 ---
+### 企业加速冲刺，越南2026年出口额有望达到6000亿美元
+
+*2026-12-24 04:14*
+
+据越通社报道，越南2026年前11个月出口额接近5650亿美元，全年出口额达到6000亿美元的目标有望实现。随着出口订单增加、年底进口需求回暖，加之企业积极扩大产能、提高产品质量以满足国际标准，越南出口有望在最后阶段进一步提速。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_23/1000075010-4708-1694.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>虾类生产线。图自越通社</em></p>
+
+据越南工贸部统计，2026年11月越南货物出口额超过650亿美元，同比增长66.1%。前11个月累计出口额达5647亿美元，同比增长31%。据此，在今年最后一个月，越南距离6000亿美元的目标仅差约353亿美元。
+
+增长的主要动力仍来自加工制造业产品，前11个月出口额达5130亿美元。其中，计算机、电子产品及零部件继续成为亮点，出口额突破1620亿美元。
+
+在关于2026—2030年阶段贸易顺差及国际贸易风险管理计划的第403号决议中，越南政府明确了在扩大出口的同时增加生产用机械设备、技术和原材料进口，实现供应来源多元化，并提高本地化率和国内附加值的导向。
+
+农林水产品方面，前11个月出口额达701亿美元，同比增长9.5%。值得注意的是，前11个月蔬果出口额达近92亿美元，同比增长18.4%。预计全年有望达到或超过100亿美元，其中，榴莲继续发挥主力作用。据越南咖啡与可可协会预计，2026年越南咖啡出口量约180万吨，创汇超80亿美元。今年最后一个月水产品出口额有望保持在10亿美元左右，推动全年出口额达到约125亿美元，较2025年增长近11%。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_23/1000075012-878-8958.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1000075012.jpg</em></p>
+
+纺织服装业预计2026年出口额将达480亿美元。图自越通社
+
+纺织服装业预计2026年出口额将达480亿美元，同比增长3.9%。在美国市场，越南继续保持最大服装供应国地位，市场份额达22.6%；在欧盟市场，越南从第六位跃升至第四位。
+
+在评估进出口前景时，越南工贸部副部长梁黄泰指出，尽管国际贸易面临诸多波动，特别是受美国关税政策影响，越南仍有效管控风险并保持了积极成果。据此，2026年越南进出口总额有望创下1.2万亿美元的历史新高，超额完成既定目标。
+
+然而，增长机遇也伴随着对产品质量、原材料来源及供应链透明度日益提高的要求。为实现出口可持续增长，各行业需加大科技、研发及创新投入，加强与外资企业的对接以更深入地融入供应链，同时继续拓展东盟、清真及中东市场，并更有效地开发中国市场。
+
+12月份，多个市场节假日、新年及春节的进口需求有望继续拉动出口。因此，企业需主动保障原材料供应，确保交货进度，并满足进口市场日益提高的标准。
+
+標籤：东盟市场、越南出口、进出口贸易、出口额、国际贸易、水产品出口、美国市场、欧盟市场、中国市场、越南工贸部
+
+
+---
 ### APEC 2027：数字化体验提升富国岛旅游价值
 
 *2026-12-24 02:10*
 
 据越通社报道，吸引更多国际游客固然重要，但越南若要将旅游业真正打造为支柱产业，还需提高游客消费水平、延长停留时间、丰富旅游体验。随着富国岛筹备举办2027年亚太经合组织（APEC）会议，这一要求愈发迫切。届时，来自21个成员经济体的代表将齐聚富国岛，为越南展示现代化、专业化且富有民族特色的国家形象提供重要契机。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_23%2F1000075008-4776-9224.jpg&q=75"></div><p align="center"><em>富国新面貌 图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_23/1000075008-4776-9224.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>富国新面貌 图自越通社</em></p>
 
 党中央政治局2026年8月22日颁布的第26-NQ/TW号《决议》提出，到2030年，越南国际游客接待量达到4500万至5000万人次，国内游客达到1.6亿人次，旅游总收入达到800亿至900亿美元，对国内生产总值（GDP）的直接贡献率达到10%至12%。决议同时强调，要重点开发高消费、长停留的客源市场，建设智慧旅游生态系统、国家旅游数据库和数字平台。
 
@@ -244,7 +276,7 @@ Visit Vietnam打造数字旅游入口
 
 在APEC 2027期间，Visit Vietnam有望成为服务国际代表和游客的数字入口，提供从信息查询、行程规划到服务预订的全流程支持。游客可查询越南和富国的旅游信息，通过官方系统了解电子签证办理指南，并利用多语言人工智能助手获取个性化建议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_23%2F1000075006-3753-4164.jpg&q=75"></div><p align="center"><em>1000075006.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_23/1000075006-3753-4164.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1000075006.jpg</em></p>
 
 富国岛跻身2026年十大热门度假岛屿 图自越通社
 
@@ -268,7 +300,7 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 12月23日，美国总统特朗普发出警报称，一项旨在阻止包括中国在内的美国竞争对手获取美方最先进芯片的法案，一旦获批成为正式法律，可能会引发一场大规模贸易战。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2Ftq-9473-8796-8152-8360.jpeg&q=75"></div><p align="center"><em>在中国江苏省南京市举行的第十一届世界智能制造博览会上展出的一款人形机器人。图：新华社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/tq-9473-8796-8152-8360.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>在中国江苏省南京市举行的第十一届世界智能制造博览会上展出的一款人形机器人。图：新华社</em></p>
 
 美国总统在发送给《华尔街日报》的一则信息中直言，当前芯片市场正处于急剧下滑态势，同时警报该项相关法案恐将引爆大规模贸易冲突，甚至给美国国内农民带来严重负面冲击，阻碍中方扩大进口美国农产品。
 
@@ -288,7 +320,7 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 在各国家储存中心提供的逾4000条信息中，绝大部分用于搜寻烈士集体墓葬，其中包括胡志明市黎氏莲公园区域。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2Fcong-tac-mo-rong-tim-kiem-khai-quat-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-ngay-9-7-duoc-cac-luc-luong-thuoc-btl-tphcm-thuc-hien-ti-mi-chinh-xac-3817-3675-3759-9062.jpg&q=75"></div><p align="center"><em>职能力量在胡志明市黎氏莲公园谨慎扩大烈士遗骸搜寻与发掘范围。图：孟胜</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/cong-tac-mo-rong-tim-kiem-khai-quat-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-ngay-9-7-duoc-cac-luc-luong-thuoc-btl-tphcm-thuc-hien-ti-mi-chinh-xac-3817-3675-3759-9062.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>职能力量在胡志明市黎氏莲公园谨慎扩大烈士遗骸搜寻与发掘范围。图：孟胜</em></p>
 
 12月23日，在2026年工作总结暨2027年工作方向新闻发布会上，国家文书与储存局局长邓青松表示，自今年6月1日以来，各国家储存中心累计已提供了逾4000条关于烈士、战斗、战役及军事活动区域的相关信息，有力服务于烈士遗骸的搜寻、归集和身份鉴定工作。
 
@@ -312,7 +344,7 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 *2026-12-23 20:20*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_23%2Flogo-sggp-moi-2101-9397.jpg&q=75"></div><p align="center"><em>越南与日本第十二次国防政策对话在胡志明市举行</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/yqdxlbjwq/2026_12_23/logo-sggp-moi-2101-9397.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南与日本第十二次国防政策对话在胡志明市举行</em></p>
 
 据越通社报道，越南与日本第十二次国防政策对话12月23日下午在胡志明市举行。越南国防部副部长阮长胜上将与日本防卫审议官安藤敦史（Ando Atsushi）共同主持对话。
 
@@ -338,7 +370,7 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 12月23日下午，在《西贡解放报》办事处，越南TCL智能电子有限责任公司（简称越南TCL）代表向本报主办的“点亮信念、刻苦上学”计划递交了捐赠30台55英寸电视的象征性捐赠牌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2Fanh-ba-chen-ling-trao-bang-tuong-trung-ung-ho-chuong-trinh-thap-sang-niem-tin-vuot-kho-den-truong30-tivi-den-ba-bui-thi-hong-suong-4689-4130.jpg&q=75"></div><p align="center"><em>陈玲经理向裴氏红霜副总编辑递交支持“点亮信念、刻苦上学”计划的30台电视象征性捐赠牌。图：越娥</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/anh-ba-chen-ling-trao-bang-tuong-trung-ung-ho-chuong-trinh-thap-sang-niem-tin-vuot-kho-den-truong30-tivi-den-ba-bui-thi-hong-suong-4689-4130.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>陈玲经理向裴氏红霜副总编辑递交支持“点亮信念、刻苦上学”计划的30台电视象征性捐赠牌。图：越娥</em></p>
 
 据此，该批30台高品质55英寸电视总价值近4亿5000万元。越南TCL市场部经理陈玲（Chen Ling）表示，希望通过这份捐赠，为改善偏远困难地区的教学条件贡献一份力量，让当地学生有更多机会接触直观、生动的现代课堂知识。
 
@@ -346,7 +378,7 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 陈玲经理表示，越南TCL希望在各项社会公益活动中继续与《西贡解放报》保持紧密合作，并已做好准备在2027年进一步扩大捐赠规模，向学生提供更多助力学习的科技教学设备。她期待此次合作能成为双方开展更深层次联动公益项目的良好开端，向社会传递崇高的人文关怀价值。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2F1-ba-bui-thi-hong-suong-pho-tong-bien-tap-bao-sggp-tiep-nhan-qua-do-ba-chen-ling-giam-doc-bo-phan-marketing-tcl-viet-nam-trao-tangjpg-2636-8957.jpg&q=75"></div><p align="center"><em>1-Bà Bùi Thị Hồng Sương, Phó Tổng Biên tập Báo SGGP tiếp nhận quà do bà Chen Ling, Giám đốc bộ phận Marketing TCL Việt Nam trao tặngjpg.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/1-ba-bui-thi-hong-suong-pho-tong-bien-tap-bao-sggp-tiep-nhan-qua-do-ba-chen-ling-giam-doc-bo-phan-marketing-tcl-viet-nam-trao-tangjpg-2636-8957.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1-Bà Bùi Thị Hồng Sương, Phó Tổng Biên tập Báo SGGP tiếp nhận quà do bà Chen Ling, Giám đốc bộ phận Marketing TCL Việt Nam trao tặngjpg.jpg</em></p>
 
 《西贡解放报》副总编辑裴氏红霜接收由越南TCL市场部经理陈玲移交的捐赠物资。图：越娥
 
@@ -358,7 +390,7 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 借此，双方就首批电视捐赠方案达成一致，计划在丁未年春节前夕深入各困难地区教学点开展发放工作。双方将紧密协作，确保帮扶行动取得务实成效，及时鼓舞基础设施匮乏地区学子的求学热情。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2F2-dai-dien-bao-sggp-va-dai-dien-tcl-viet-nam-trao-doi-tai-buoi-trao-qua-2884-9176.jpg&q=75"></div><p align="center"><em>2-Đại diện Báo SGGP và đại diện TCL Việt Nam trao đổi tại buổi trao quà.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/2-dai-dien-bao-sggp-va-dai-dien-tcl-viet-nam-trao-doi-tai-buoi-trao-qua-2884-9176.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2-Đại diện Báo SGGP và đại diện TCL Việt Nam trao đổi tại buổi trao quà.jpg</em></p>
 
 《西贡解放报》代表与越南TCL代表在捐赠仪式上进行亲切交流。图：越娥
 
@@ -374,7 +406,7 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 据中新网报道，乌克兰总统泽连斯基12月23日表示，俄罗斯对乌克兰的大规模袭击仍在持续。从12月22日晚开始，俄军分多个波次发动袭击，基辅市及基辅州、第聂伯罗彼得罗夫斯克州、波尔塔瓦州、切尔卡瑟州等地遭到攻击，已有人员死亡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fmetfone-2405-6647.jpg&q=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_20/metfone-2405-6647.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
 
 越南军队电信集团柬埔寨公司动工建设超6000万美元数据中心
 
@@ -388,7 +420,7 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 12月23日中午，工商部就旨在破解原产地证书（C/O）签发梗阻的新规定发布消息，为进出口企业创造便利条件，同时加强管理、严防原产地欺诈行为。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2Fimg-4079-9995-7470-3107-2750.jpeg&q=75"></div><p align="center"><em>印有“越南制造”（Made in Vietnam）标识的产品。示意图</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/img-4079-9995-7470-3107-2750.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>印有“越南制造”（Made in Vietnam）标识的产品。示意图</em></p>
 
 据工商部表示，12月22日，政府正式颁行第449号《议定》，对《外贸管理法》中有关货物原产地的若干条款及组织、指引实施措施作出详细规定，正式取代2018年政府颁行的第31号《议定》。
 
@@ -401,32 +433,6 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 此外，新规定还大力推进信息技术应用，依托集中式在线电子原产地管理与发证系统，全面辅助C/O签发手续及原产地自主声明核准文件的在线受理与办理。
 
 標籤：工商部、越南、原产地证书（C/O）、政府的第449号《议定》、外贸管理法、反倾销税、反补贴税、关税配额、海关机构、欺诈行为
-
-
----
-### 胡志明市市委副书记文氏白雪颁授干部任免《决定》
-
-*2026-12-23 18:38｜锦雪*
-
-12月23日下午，胡志明市市委常委务处举行了干部工作《决定》公布会议。胡志明市市委副书记文氏白雪主持会议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2Fanh-pho-bi-thu-thanh-uy-tphcm-van-thi-bach-tuyet-trao-quyet-dinh-den-dong-chi-nguyen-ngoc-trung-499-7860.jpg&q=75"></div><p align="center"><em>胡志明市市委副书记文氏白雪向阮玉忠同志颁授任命《决定》。图：锦雪</em></p>
-
-会上，胡志明市市委副书记文氏白雪向胡志明市发展研究委员会成员、本市市委办公厅原副主任阮玉忠颁授调动与任命《决定》，指定其参加胡志明市各大学、高等院校党部委员会、党委常务处，并出任胡志明市各大学及高等院校党委副书记职务。
-
-胡志明市市委副书记文氏白雪在会上发表讲话时，对阮玉忠同志获得组织信任委以新重任表示祝贺，同时高度肯定了他在实际工作历练中不断拼搏、锻炼和成长的历程。
-
-胡志明市市委副书记希望阮玉忠同志走上新岗位后，抓紧时间深入研究中央关于党的组织建设工作的各项新规定，以及市委有关相关工作领域的指导文件，从而为胡志明市各大学、高等院校党委常务处集体提出高质量参谋建议，圆满完成各项工作任务。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2F1-dong-chi-van-thi-bach-tuyet-va-cac-dai-bieu-tang-hoa-chuc-mung-dong-chi-nguyen-ngoc-trung-8447-1395.jpg&q=75"></div><p align="center"><em>1-Đồng chí Văn Thị Bạch Tuyết và các đại biểu tặng hoa chúc mừng đồng chí Nguyễn Ngọc Trung.jpg</em></p>
-
-文氏白雪同志与各位代表向阮玉忠同志献花表示祝贺。图：锦雪
-
-胡志明市市委副书记同时提议本市各大学、高等院校党委常务处集体积极支持和协助阮玉忠同志尽快熟悉新业务，在领导班子内部营造团结一致、凝聚力强的良好氛围。
-
-阮玉忠同志于1987年出生，籍贯永隆省。学历：建设工程师、经济学博士；高级政治理论水平。
-
-標籤：胡志明市、文氏白雪、阮玉忠、胡志明市各大学、高等院校、干部工作《决定》、胡志明市发展研究委员会、市委办公厅
 
 
 ---
@@ -502,13 +508,13 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 ---
 ### 金条价格下跌100万元后维持在每两1亿3450万元
 
-*2026-12-23 11:19｜海燕*
+*2026-12-23 11:19｜更新：2026-12-23 17:08｜海燕*
 
 今天上午8时29分，西贡金银宝石公司（SJC）挂牌的金条买入价和卖出价分别为每两1亿3050万和1亿3450万元，与开盘前持平。在昨日交易时段，SJC已将金条买入价和卖出价每两均下调100万元。与周一上午每两1亿3150万至1亿3550万元的水平相比，目前金条价格已下降每两100万元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_23%2Fvang200926-7603-1112.jpeg&q=75"></div><p align="center"><em>12月23日上午，西贡金银宝石公司（SJC）将金条买入价和卖出价分别挂牌为每两1亿3050万和1亿3450万元。资料图片</em></p>
-
 昨日买卖价格各下调100万元之后，1至5钱规格的SJC 99.99%金戒指价格也维持在每两1亿3030万至1亿3430万元。开盘前，DOJI金戒指挂牌价为每两1亿2980万至1亿3380万元，宝信明珠公司为1亿3000万至1亿3400万元，富贵集团为1亿3000万至1亿3350万元。昨日PNJ降幅最大，金戒指买卖价格各下调150万元，降至每两1亿2450万至1亿2900万元，卖出价比SJC金戒指低530万元。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_23%2Fvang200926-7603-1112.jpeg&q=75"></div><p align="center"><em>12月23日上午，西贡金银宝石公司（SJC）将金条买入价和卖出价分别挂牌为每两1亿3050万和1亿3450万元。资料图片</em></p>
 
 对于金条，开盘前，DOJI、PNJ和宝信孟海的挂牌价均为每两1亿3050万至1亿3450万元，宝信明珠和富贵的买入价则低50万元，为每两1亿3000万元。在胡志明市，媚红金店昨日收盘价为每两1亿3270万至1亿3420万元，买卖价格各下调100万元；该店买入价仍比SJC高220万元，卖出价低30万元，买卖价差仅为每两150万元。
 
@@ -636,11 +642,37 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 
 ---
+### 胡志明市市委副书记文氏白雪颁授干部任免《决定》
+
+*2026-12-23 18:38｜锦雪*
+
+12月23日下午，胡志明市市委常委务处举行了干部工作《决定》公布会议。胡志明市市委副书记文氏白雪主持会议。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2Fanh-pho-bi-thu-thanh-uy-tphcm-van-thi-bach-tuyet-trao-quyet-dinh-den-dong-chi-nguyen-ngoc-trung-499-7860.jpg&q=75"></div><p align="center"><em>胡志明市市委副书记文氏白雪向阮玉忠同志颁授任命《决定》。图：锦雪</em></p>
+
+会上，胡志明市市委副书记文氏白雪向胡志明市发展研究委员会成员、本市市委办公厅原副主任阮玉忠颁授调动与任命《决定》，指定其参加胡志明市各大学、高等院校党部委员会、党委常务处，并出任胡志明市各大学及高等院校党委副书记职务。
+
+胡志明市市委副书记文氏白雪在会上发表讲话时，对阮玉忠同志获得组织信任委以新重任表示祝贺，同时高度肯定了他在实际工作历练中不断拼搏、锻炼和成长的历程。
+
+胡志明市市委副书记希望阮玉忠同志走上新岗位后，抓紧时间深入研究中央关于党的组织建设工作的各项新规定，以及市委有关相关工作领域的指导文件，从而为胡志明市各大学、高等院校党委常务处集体提出高质量参谋建议，圆满完成各项工作任务。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2F1-dong-chi-van-thi-bach-tuyet-va-cac-dai-bieu-tang-hoa-chuc-mung-dong-chi-nguyen-ngoc-trung-8447-1395.jpg&q=75"></div><p align="center"><em>1-Đồng chí Văn Thị Bạch Tuyết và các đại biểu tặng hoa chúc mừng đồng chí Nguyễn Ngọc Trung.jpg</em></p>
+
+文氏白雪同志与各位代表向阮玉忠同志献花表示祝贺。图：锦雪
+
+胡志明市市委副书记同时提议本市各大学、高等院校党委常务处集体积极支持和协助阮玉忠同志尽快熟悉新业务，在领导班子内部营造团结一致、凝聚力强的良好氛围。
+
+阮玉忠同志于1987年出生，籍贯永隆省。学历：建设工程师、经济学博士；高级政治理论水平。
+
+標籤：胡志明市、文氏白雪、阮玉忠、胡志明市各大学、高等院校、干部工作《决定》、胡志明市发展研究委员会、市委办公厅
+
+
+---
 ### 2026年胡志明市国际音乐节启幕 预计吸引逾20万人次
 
 *2026-12-23 18:18*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Fca-si-truc-nhan-5623-4119.jpg&q=75"></div><p align="center"><em>歌手竹仁参加演出。图自组委会</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_23/ca-si-truc-nhan-5623-4119.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>歌手竹仁参加演出。图自组委会</em></p>
 
 据越通社报道，2026年第六届胡志明市国际音乐节——Hò dô（HOZO）于12月22日起启动系列活动，并于12月25日至26日在黎利大道和阮惠步行街举行为期两晚的免费大型音乐会。本届音乐节以“世界音乐之城”（City of World Music）为主题，预计将吸引超过20万人次观众。
 
@@ -652,7 +684,7 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 在阮惠步行街的国际灵感新星舞台上，韩国独立乐队Frankly、THE FIX将与越南青年艺人同台演出。总导演、音乐人辉俊表示，艺人之间的交流有助于进一步丰富城市的音乐生活。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Fban-nhac-han-quoc-9576-8877.jpg&q=75"></div><p align="center"><em>ban-nhac-han-quoc.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_23/ban-nhac-han-quoc-9576-8877.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>ban-nhac-han-quoc.jpg</em></p>
 
 韩国乐队GUGU。图自组委会
 
@@ -714,7 +746,7 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 据中新网援引韩联社报道，当地时间12月23日，韩国政府在首尔办公楼举行记者会，公布第二轮公共机构地方迁移计划。韩国银行(央行)、农协中央会、大韩贸易投资振兴公社(KOTRA)等174家机构将从首尔迁往地方。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fmetfone-2405-6647.jpg&q=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_20/metfone-2405-6647.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
 
 越南军队电信集团柬埔寨公司动工建设超6000万美元数据中心
 
@@ -807,28 +839,6 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 从南非和非洲的视角出发，帕特尔认为该地区可以向越南借鉴诸多实践经验，包括面向主力出口产业的产能建设战略与贸易政策、加大对机械设备及研发（R&D）的投入以及可持续能源转型。他强调，南非需要向越南学习的关键要素在于提高劳动生产率，同时升级公路、港口、铁路基础设施，并发展以旅游业为重点的服务经济，以培育新的增长动力和创造更多就业机会。
 
 標籤：越南、亚太经合组织、APEC、经济增长、国内生产总值、购买力平价、基础设施、劳动生产率、制造业、电子产业
-
-
----
-### 越南与匈牙利加强安全和公民保护等方面的合作
-
-*2026-12-23 14:34*
-
-据越通社报道，12月22日，越南驻匈牙利大使裴黎泰在布达佩斯与匈牙利内政部长外交顾问马加什·海吉奥利奥伊（Mátyás Hegyaljai）举行工作会谈，就双方在打击人口贩运、有组织跨国犯罪、非法移民以及保护在匈牙利越南公民等方面的合作进行交流。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fyqdxlbjwq%2F2026_12_23%2Fvna-potal-viet-nam-va-hungary-thuc-day-hop-tac-an-ninh-bao-ho-cong-dan-9240103-7841-422-6963-122.jpeg&q=75"></div><p align="center"><em>越南驻匈牙利大使裴黎泰与匈牙利内政部长外交顾问马加什·海吉奥利奥伊合影留念。</em></p>
-
-会谈中，越南驻匈牙利大使裴黎泰强调，越南始终重视与匈牙利的传统友好关系和全面伙伴关系，高度评价两国关系取得的积极进展，其中包括安全和执法领域的合作。大使对越南公安部与匈牙利内政部取得的积极合作成果表示高兴，其中突出的是两国政府于2024年1月签署了关于打击有组织跨国犯罪合作的协定。
-
-裴黎泰大使建议双方继续加强代表团互访，特别是高层代表团和专业代表团互访；有效落实已签署的各项协定和协议；加快若干协定的谈判进程，其中包括关于接收本国公民返国的协定，力争于2027年签署；加强在打击跨国犯罪、人口贩运、非法移民、网络安全、安全产业、消防和搜救以及监狱管理等领域的合作。
-
-裴黎泰大使高度评价匈牙利内政部及有关职能机关在保护旅匈越南公民方面与越南大使馆开展的协调合作，并建议匈牙利内政部继续给予关注、创造便利条件，帮助旅匈越南人社群稳定生活、顺利融入当地社会，为匈牙利经济社会发展作出积极贡献。
-
-马加什·海吉奥利奥伊高度评价两国有关部门近期取得的合作成果，希望继续推动双方在共同关心的领域开展合作；并强调，将继续与越南驻匈牙利大使馆密切配合开展公民保护工作，加强信息交流，按照匈牙利当地法律规定，协助处理涉及在匈牙利越南公民的相关问题。他强调，将指示有关部门加快谈判进程，尽早签署两国政府关于接收本国公民返国的协定，为两国职能机关在出入境管理和打击非法移民领域开展协调合作创造便利条件。
-
-双方一致同意维持越南大使馆与匈牙利内政部职能部门之间定期交流与协调机制，推动双方合作关系不断走深走实、取得实效，使合作水平与越南-匈牙利全面伙伴关系框架相称。
-
-標籤：越南、匈牙利、安全合作、公民保护、人口贩运、有组织跨国犯罪、非法移民、全面伙伴关系、代表团互访、网络安全
 
 
 ---
@@ -1888,7 +1898,7 @@ quangcaohoavan09@gmail.com;
 
 据中新网报道，12月23日电 ，美国中央司令部当地时间22日在社交媒体上发表声明称，一艘商船因多次试图突破美国对伊朗实施的海上封锁，在阿曼湾遭到美军打击而失去了航行能力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fmetfone-2405-6647.jpg&q=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_20/metfone-2405-6647.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
 
 越南军队电信集团柬埔寨公司动工建设超6000万美元数据中心
 
@@ -1968,7 +1978,7 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 
 据新华社援引塞尔维亚广播电视台12月21日报道，塞首都贝尔格莱德附近巴里奇地区军工厂爆炸事故中的一名重症伤者于20日在医院不治身亡，事故遇难人数升至17人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fmetfone-2405-6647.jpg&q=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_20/metfone-2405-6647.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
 
 越南军队电信集团柬埔寨公司动工建设超6000万美元数据中心
 
@@ -2142,7 +2152,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 土耳其灾害和紧急情况管理局12月20日说，土耳其东部凡省当地时间12月20日零时36分发生5.7级地震。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fmetfone-2405-6647.jpg&q=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_20/metfone-2405-6647.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
 
 越南军队电信集团柬埔寨公司动工建设超6000万美元数据中心
 
@@ -2180,7 +2190,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 中新网12月19日电 据朝中社报道，朝鲜劳动党第九届中央委员会第三次扩大全会于12月18日在平壤召开。朝鲜劳动党总书记、国务委员长金正恩主持全会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fmetfone-2405-6647.jpg&q=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_20/metfone-2405-6647.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
 
 越南军队电信集团柬埔寨公司动工建设超6000万美元数据中心
 
@@ -2296,7 +2306,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 据新华社报道，尼日利亚疾病预防控制中心12月15日发布的报告显示，截至11月29日，该国今年已累计报告1266例拉沙热确诊病例，其中283人死亡，病死率达22.4%，高于去年同期的18.1%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fmetfone-2405-6647.jpg&q=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_20/metfone-2405-6647.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
 
 越南军队电信集团柬埔寨公司动工建设超6000万美元数据中心
 

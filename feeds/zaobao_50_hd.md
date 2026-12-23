@@ -26,7 +26,7 @@
 
 这场记者会由交通警局局长周利玲高级助理警察总监、特别行动指挥处区副司令许智明助理警察总监，以及刑事侦查局副局长许美弦高级助理警察总监主持。根据警方提供的资料，警方于傍晚约6时52分接获首通报警电话，得知男子正驾驶巴士行驶在泛岛快速公路（PIE）第24号出口前。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9a8485c70321febb291f09c438f9130b18d65f001f134ad038b0b0fb330c3127&q=75"></div><p align="center"><em>根据警方在记者会上公开的路线图，巴士司机前后被雇主与警方跟了超过两小时、近100公里之后，才因身中多枪而停下来。（唐家鸿摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9a8485c70321febb291f09c438f9130b18d65f001f134ad038b0b0fb330c3127&q=75"></div><p align="center"><em>根据警方在记者会上公开的路线图，巴士司机前后被雇主与警方跟了超过两小时、近100公里之后，才因身中多枪而停下来。（新加坡警察部队提供）</em></p>
 
 男子随后沿着泛岛快速公路朝樟宜方向行驶。交警迅速展开行动，于晚上7时零8分，在泛岛快速公路靠近巴耶利峇路出口前开始追赶巴士。
 
@@ -66,9 +66,9 @@
 
 根据视频，有至少两辆警车和三辆交警电单车，一路追赶巴士，试图截停它。目击者说，巴士来到万礼立交桥前的路段时，现场突然传出数声类似枪声的巨响，巴士不久后便缓缓放慢速度，最终停在路旁。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbc4f0e34f770cdb3b589c01cf5f8616463f8321a82b8c45a8af094b50ed47a5d&q=75"></div><p align="center"><em>26岁男租车驾驶拒捕致两交警送院 涉提供账户40岁男子面控</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/49d7d852eb5577dc5356be25dde404272fd7b0763ddd04d9b058a2dfbe41e72d?w=1200&ssl=1&quality=75"></div><p align="center"><em>驾巴士一路冲撞45辆车酿21人伤 男子被警方开枪制止后送院不治</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F8b8cf576e57a797b0e7e9c225249a844f992c6371d65bc5560c0d220a537d198&q=75"></div><p align="center"><em>罗厘横跨三条车道 13巴士路线迫改道</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbc4f0e34f770cdb3b589c01cf5f8616463f8321a82b8c45a8af094b50ed47a5d&q=75"></div><p align="center"><em>26岁男租车驾驶拒捕致两交警送院 涉提供账户40岁男子面控</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7f0f95adec18e2eb03a6b0e20ef11aff1c6cd2e1e41e07a84ea76940179f0e85&q=75"></div><p align="center"><em>目击者说，巴士来到万礼立交桥前的路段时，现场突然传出数声类似枪声的巨响，巴士不久后便缓缓放慢速度，最终停在路旁。（海峡时报）</em></p>
 
@@ -394,13 +394,33 @@
 
 
 ---
+### 沈泽玮：从特朗普涉台表态到学者论战
+
+*2026-12-24 05:00｜沈泽玮*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c3b93e9d69847f9ed6ad05ffaade26bd2eef8ecd278e4e35738490e99ac11e53?w=1200&ssl=1&quality=75"></div>
+
+美国总统特朗普（右）12月15日在佛罗里达州多拉尔市举行的二十国集团（G20）领导人峰会期间，与中国国家主席习近平（左）交谈。 （路透社）
+
+中美元首今年罕见地举行了四次线下会晤，台湾问题在每次会晤后都出现在北京发布的峰会通稿中，但华盛顿未公布完整的涉台会谈记录。
+
+特朗普5月在今年第一次习特会后称，对台军售是与北京谈判的“筹码”，并表示暂缓作出决定。6月，美国助理国务卿德松布雷（Michael DeSombre）称，对台军售不取决于与北京的谈判。9月，白宫会晤说明未提台湾；11月，北京称特朗普表示美国不支持台独；12月15日会晤后，北京称特朗普表示美国“不支持台湾地区领导人的想法和举动”，特朗普则称双方“很少谈及台湾”。美国国务院随后称中方引述“不准确”，并重申对台政策没有改变。
+
+特朗普还将台湾制造的晶片（中国大陆称芯片）称为“中国制造”，招致台北反驳。有分析认为，从北京发布的四次“习特会”通稿判断，特朗普对台立场出现战略收缩，但这不等于美国正式改变对台政策。
+
+下午察：中共打虎再破纪录 “还有很多人等着处理”
+
+標籤：中国早点、台湾、特朗普、美国、两岸关系、中国、中美关系、习近平
+
+
+---
 ### 下午察：中共打虎再破纪录 “还有很多人等着处理”
 
 *2026-12-23 22:13｜察客*
 
 下午察：中共打虎再破纪录 “还有很多人等着处理”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa6fa42a26d410d3213004552a28b12092316ff2549f7fba4fa06d5ecd427a142%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a6fa42a26d410d3213004552a28b12092316ff2549f7fba4fa06d5ecd427a142?w=1200&ssl=1&quality=75"></div>
 
 12月9日在广东珠海举行的中国国际航空航天博览会上，一面中共党旗迎风飘扬。 （路透社）
 
@@ -420,7 +440,7 @@
 
 *2026-12-23 21:51｜戴庆成*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff806d7a177d80033bd0a60cd7f79b15be464d00168be8bb589780a6d9ed8a6d8%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>香港大学教学医院玛丽医院12月23日的外观。被判监20年的香港壹传媒创办人黎智英据报从监狱被转移到这里接受治疗。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f806d7a177d80033bd0a60cd7f79b15be464d00168be8bb589780a6d9ed8a6d8?w=1200&ssl=1&quality=75"></div><p align="center"><em>香港大学教学医院玛丽医院12月23日的外观。被判监20年的香港壹传媒创办人黎智英据报从监狱被转移到这里接受治疗。 （路透社）</em></p>
 
 因违反《香港国安法》等罪名被判监20年的香港壹传媒创办人黎智英，近日传出因病被送入医院救治。英美政府和海外多个组织要求港府让黎智英保外就医，但受访学者认为这个可能性相当低。
 
@@ -460,7 +480,7 @@
 
 *2026-12-23 18:22｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F36dc75434b90e64077e55304be1325bdc5ff1990fab56b6b045345fd911640e4%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国官方通报，原中共重庆市委副书记、市长胡衡华被开除党籍和公职（简称“双开”），并指他私自阅看有严重政治问题的书籍，支持纵容亲属利用他的职务影响谋取私利、搞家族式腐败等。 （互联网）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/36dc75434b90e64077e55304be1325bdc5ff1990fab56b6b045345fd911640e4?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国官方通报，原中共重庆市委副书记、市长胡衡华被开除党籍和公职（简称“双开”），并指他私自阅看有严重政治问题的书籍，支持纵容亲属利用他的职务影响谋取私利、搞家族式腐败等。 （互联网）</em></p>
 
 中国官方通报，原中共重庆市委副书记、市长胡衡华被开除党籍和公职（简称“双开”），并指他私自阅看有严重政治问题的书籍，支持纵容亲属利用他的职务影响谋取私利、搞家族式腐败等。
 
@@ -472,9 +492,9 @@
 
 通报称，胡衡华严重违反党的政治纪律、组织纪律、廉洁纪律、工作纪律和生活纪律，构成严重职务违法并涉嫌受贿、滥用职权犯罪，且在党的十八大后不收敛、不收手，性质严重，影响恶劣，应予严肃处理。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8650e051f8d102ebff52b6d778ebc790fd32df2b76ddb94a23aa5fa9f923e2b5&q=75"></div><p align="center"><em>杨丹旭：胡衡华案背后的女律师与冷钱包</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8650e051f8d102ebff52b6d778ebc790fd32df2b76ddb94a23aa5fa9f923e2b5?w=1200&ssl=1&quality=75"></div><p align="center"><em>杨丹旭：胡衡华案背后的女律师与冷钱包</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1533e03498f5c7eed26dd7251978460aa79ad03b280b8cca779ca1e9bd2fab7f&q=75"></div><p align="center"><em>重庆政坛再地震 市长胡衡华任上落马</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1533e03498f5c7eed26dd7251978460aa79ad03b280b8cca779ca1e9bd2fab7f?w=1200&ssl=1&quality=75"></div><p align="center"><em>重庆政坛再地震 市长胡衡华任上落马</em></p>
 
 通报指出，依据有关规定，经中央纪委常委会会议研究并报中央政治局会议审议，决定给予胡衡华开除党籍处分；由国家监委给予其开除公职处分；终止他的中共二十大代表资格；收缴违纪违法所得，并将他的涉嫌犯罪问题移送检察机关依法审查起诉，所涉财物一并移送。给予他开除党籍的处分，待召开中央委员会全体会议时予以追认。
 
@@ -492,7 +512,7 @@
 
 *2026-12-23 17:52｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4e04375797b4583da5fef863dd64ff6efa3070f1fda41cca2c944bf581ab8f60%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国商务部数据显示，今年前11个月，消费品“以旧换新”政策带动相关商品销售额超过2.2万亿元（人民币，下同，约4268亿新元），惠及超过2.8亿人次。图为上海市民12月10日在京东MALL上海七宝店选购数码产品。 （中新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4e04375797b4583da5fef863dd64ff6efa3070f1fda41cca2c944bf581ab8f60?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国商务部数据显示，今年前11个月，消费品“以旧换新”政策带动相关商品销售额超过2.2万亿元（人民币，下同，约4268亿新元），惠及超过2.8亿人次。图为上海市民12月10日在京东MALL上海七宝店选购数码产品。 （中新社）</em></p>
 
 中国商务部数据显示，今年前11个月，消费品“以旧换新”政策带动相关商品销售额超过2.2万亿元（人民币，下同，约4268亿新元），惠及超过2.8亿人次，低于去年同期的超过2.5万亿元和3.6亿人次。
 
@@ -502,9 +522,9 @@
 
 同期，中国社会消费品零售总额达46.1万亿元人民币，同比增长1%。其中，除汽车以外的消费品零售额增长2.8%。粮油食品、饮料和服装零售额分别增长5.8%、4.6%和3.5%；通讯器材和化妆品分别增长15.1%和4.6%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6e8ded0b5d8a1d46e4444745eb551f0143a27488ebec4f4b0f74dcd2c40dc486&q=75"></div><p align="center"><em>中国商务部部署明年工作：推动消费扩容提质并优化消费品政策</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6e8ded0b5d8a1d46e4444745eb551f0143a27488ebec4f4b0f74dcd2c40dc486?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国商务部部署明年工作：推动消费扩容提质并优化消费品政策</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F026a3f86039f486856e1ae3c0c791b31e35601ba341c0d11758233c5a18f423a&q=75"></div><p align="center"><em>中国家电以旧换新超1亿台 比去年少约20%</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/026a3f86039f486856e1ae3c0c791b31e35601ba341c0d11758233c5a18f423a?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国家电以旧换新超1亿台 比去年少约20%</em></p>
 
 標籤：消费、中国
 
@@ -514,7 +534,7 @@
 
 *2026-12-23 17:23｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F42d33d1e7238667bd6997c75ca974b8d265c5c5c43f2ec823a4e9823c98fa623%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>一件用于航空航天和高科技产业的超高纯钛样品，3月24日在北京中国国家博物馆举办的稀土材料生产展区展出。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/42d33d1e7238667bd6997c75ca974b8d265c5c5c43f2ec823a4e9823c98fa623?w=1200&ssl=1&quality=75"></div><p align="center"><em>一件用于航空航天和高科技产业的超高纯钛样品，3月24日在北京中国国家博物馆举办的稀土材料生产展区展出。 （路透社）</em></p>
 
 知情人士称，中国正考虑扩大稀土出口管制范围，包括可能全面禁止稀土出口，以反制美国国会通过收紧对华晶片出口的新法案。
 
@@ -526,7 +546,7 @@
 
 路透社无法确认北京是否已决定实施上述措施，也无法确定这些措施可能针对哪些市场。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F83a4df271a51192163eaf54c82f1ff6ea8ad3eaa487b1286e07daa94c37a8d46&q=75"></div><p align="center"><em>美通过新法收紧对华晶片出口 中国商务部警告必将反制</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/83a4df271a51192163eaf54c82f1ff6ea8ad3eaa487b1286e07daa94c37a8d46?w=1200&ssl=1&quality=75"></div><p align="center"><em>美通过新法收紧对华晶片出口 中国商务部警告必将反制</em></p>
 
 报道指出，这显示北京仍有意利用其在关键矿产领域的优势，对抗华盛顿不断收紧的科技限制。但这也意味着，美国限制中国晶片产业发展的措施，可能反过来冲击美国及其盟友的半导体供应链。
 
@@ -546,7 +566,7 @@
 
 *2026-12-23 16:34｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F02b965840430eebe91777387ca9a7d7acaf5373e793a73aed785679a7fee9ee7%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国北京市税务部门星期三（12月23日）发布公告，提醒中国知名地产商潘石屹的妻子潘张欣（原名张欣）等五人，及时办理离岸信托个人所得税申报事宜。 （张欣微博）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/02b965840430eebe91777387ca9a7d7acaf5373e793a73aed785679a7fee9ee7?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国北京市税务部门星期三（12月23日）发布公告，提醒中国知名地产商潘石屹的妻子潘张欣（原名张欣）等五人，及时办理离岸信托个人所得税申报事宜。 （张欣微博）</em></p>
 
 （北京/香港综合讯）中国北京市税务部门公告，提醒知名地产商潘石屹的妻子潘张欣（原名张欣）等五人，及时办理离岸信托个人所得税申报事宜。
 
@@ -558,9 +578,9 @@
 
 孙红梅说，对于仍未按规定申报或申报不实的纳税人，税务部门将通过发送《税务事项通知书》等形式提醒督促，如采取各种方式仍无法联系到纳税人，可采取在官网等公开渠道公告的方式送达文书。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa36dfa8e6e1ef36b72630765c1a140fb2d4deff992dd6851223e37d46a9b9fe8&q=75"></div><p align="center"><em>下午察：税务机关追旧账，中国富豪补税忙</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a36dfa8e6e1ef36b72630765c1a140fb2d4deff992dd6851223e37d46a9b9fe8?w=1200&ssl=1&quality=75"></div><p align="center"><em>下午察：税务机关追旧账，中国富豪补税忙</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd7795bd8c9ee9d01c10498a477753260e5107c106c4158951a5085eaf3b8eb78&q=75"></div><p align="center"><em>新闻人间：潘石屹被删除的反思</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d7795bd8c9ee9d01c10498a477753260e5107c106c4158951a5085eaf3b8eb78?w=1200&ssl=1&quality=75"></div><p align="center"><em>新闻人间：潘石屹被删除的反思</em></p>
 
 公告期为30日，期满即视为合法送达。如经过通知仍拒不申报，税务机关将依法立案调查，并予以处理处罚。
 
@@ -582,7 +602,7 @@
 
 *2026-12-23 16:27｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F194f2ba1f480b5fb1e33a0cce62a9ca06fa14db7fd8b01e5ae0e77445b65cb42%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>天主教香港教区主教周守仁枢机星期三（12月23日）发表圣诞文告时指出，香港过度强调国家安全，已对民众的心理状态造成负面影响，导致焦虑、不满、挫败和“习得性无助”。 （公教频道YouTube视频截图）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/194f2ba1f480b5fb1e33a0cce62a9ca06fa14db7fd8b01e5ae0e77445b65cb42?w=1200&ssl=1&quality=75"></div><p align="center"><em>天主教香港教区主教周守仁枢机星期三（12月23日）发表圣诞文告时指出，香港过度强调国家安全，已对民众的心理状态造成负面影响，导致焦虑、不满、挫败和“习得性无助”。 （公教频道YouTube视频截图）</em></p>
 
 天主教香港教区主教周守仁枢机在圣诞文告中指出，香港过度强调国家安全，已对民众的心理状态造成负面影响，导致焦虑、不满、挫败和“习得性无助”。
 
@@ -594,9 +614,9 @@
 
 周守仁认为，缺乏灵性支持与宗教启迪时，人们的心灵更容易受到外在环境影响，因惨剧或社会秩序逐渐瓦解等令人不安的情况而感到困扰。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa1881158c1b7968b6d35d3bcf7e14630f312c5a4ec50bb7ed7a99d72a8cc6220&q=75"></div><p align="center"><em>延安设港澳爱国教育基地 陈国基称长征精神助港攻坚克难</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a1881158c1b7968b6d35d3bcf7e14630f312c5a4ec50bb7ed7a99d72a8cc6220?w=1200&ssl=1&quality=75"></div><p align="center"><em>延安设港澳爱国教育基地 陈国基称长征精神助港攻坚克难</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0afca4576c1eaec1d16410e337b3852e98deb880d26b58100c9703e0d20aca24&q=75"></div><p align="center"><em>黄之锋勾结外国势力罪追加10年监禁 出狱时或已40岁</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0afca4576c1eaec1d16410e337b3852e98deb880d26b58100c9703e0d20aca24?w=1200&ssl=1&quality=75"></div><p align="center"><em>黄之锋勾结外国势力罪追加10年监禁 出狱时或已40岁</em></p>
 
 他也呼吁社会为年轻人提供一个明确而有希望的未来，而不单单是统计数字又或是空泛的承诺，“否则年轻人怎会相信我们。”
 
@@ -649,36 +669,6 @@
 据新华社报道，澜沧江-湄公河合作是中国同柬埔寨、老挝、缅甸、泰国、越南共商共建共享的新型区域合作机制，于2016年3月正式启动。
 
 標籤：桂林、湄公河、东南亚
-
-
----
-### 中国拟明确虚拟货币挖矿范围 涵盖矿机生产销售和维修
-
-*2026-12-23 15:56｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F954f278213adba5ed4ac460eb92f33d5186146f7d33449aabc19a89a719f692d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国拟进一步明确虚拟货币“挖矿”活动的定义，将矿机的生产、销售和维修，以及矿池的搭建和运营等纳入挖矿活动范畴。图为12月4日拍摄的比特币模型和一把解锁的挂锁示意图。 （路透社档案照片）</em></p>
-
-中国拟进一步明确虚拟货币“挖矿”活动的定义，将矿机的进口、生产、销售、存储和维修，以及矿池的搭建、运营和维护等纳入挖矿活动范畴。
-
-中国国家发展改革委星期二（12月22日）公布《关于明确“虚拟货币‘挖矿’活动”释义的通知》征求意见稿，向社会公开征求意见，直至明年1月21日。
-
-中国国家发改委称，为进一步防范和处置虚拟货币相关风险，发改委会同有关部门起草上述通知，对《产业结构调整指导目录（2024年本）》中列为淘汰类的虚拟货币“挖矿”活动作出具体释义。
-
-根据征求意见稿，虚拟货币“挖矿”活动是指产生虚拟货币所涉及的相关工艺、装备和设备，包括但不限于矿机的进口、转移、生产、销售、使用、存储、维修和改装，矿池的搭建、运营和维护，以及挖矿程序的运行等。
-
-其中，矿机是指专门用于虚拟货币挖矿的硬件设备，通常是为采用“工作量证明”机制的网络专门设计或配置的服务器，由集成电路、电源系统和散热系统等组成。
-
-矿池则是汇集算力、统一分配记账运算任务，集中参与虚拟货币区块打包竞争，并按算力份额分配虚拟货币奖励的网络服务平台。
-
-中国近年来持续加强对虚拟货币挖矿活动的监管。中国国家发改委、央行等11个部门2021年9月联合发布通知，要求严禁新增虚拟货币挖矿项目，加快现有项目有序退出。
-
-中国国家发改委当时将虚拟货币挖矿活动定义为通过专用矿机计算生产虚拟货币的过程，并指这类活动“能源消耗和碳排放量大，对国民经济贡献度低，对产业发展、科技进步等带动作用有限”。
-
-同年12月，中国国家发改委正式将虚拟货币挖矿活动列入《产业结构调整指导目录》的淘汰类项目。
-
-中国央行、国家发改委等八部门今年2月再联合发文，要求各省级政府全面排查并关停现有虚拟货币挖矿项目，严禁新增挖矿项目，同时严禁矿机生产企业在中国境内提供矿机销售等各类服务。
-
-標籤：虚拟货币、发改委、中国国家发改委、中国经济、财经看点
 
 
 ---
@@ -736,7 +726,7 @@
 
 特朗普星期二（22日）被记者问及会否签署法案时说：“再看看吧……我现在正在看，刚刚才收到。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F83a4df271a51192163eaf54c82f1ff6ea8ad3eaa487b1286e07daa94c37a8d46&q=75"></div><p align="center"><em>美通过新法收紧对华晶片出口 中国商务部警告必将反制</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/83a4df271a51192163eaf54c82f1ff6ea8ad3eaa487b1286e07daa94c37a8d46?w=1200&ssl=1&quality=75"></div><p align="center"><em>美通过新法收紧对华晶片出口 中国商务部警告必将反制</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6e0833fb978deb346cf3a4d76f690abd29912cf452339efc3be041b8aa346fb8&q=75"></div><p align="center"><em>美国晶片出口管制冲击扩大 设备供应商及盟友恐首当其冲</em></p>
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-23T20:53:07+00:00</updated>
+  <updated>2026-12-23T21:01:19+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,20 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/living-with-legacy-road-trauma/107527434</id>
+    <title>Thousands injured in NSW road crashes each year face years of pain</title>
+    <updated>2026-12-23T21:01:19+00:00</updated>
+    <author>
+      <name>Catherine James and Kim Goldsmith</name>
+    </author>
+    <content type="html"><![CDATA[<p>Tim Short survived a road crash that happened on his way home from work. Sixteen years later, he still remembers it every day.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/living-with-legacy-road-trauma/107527434"/>
+    <summary>Tim Short survived a road crash that happened on his way home from work. Sixteen years later, he still remembers it every day.</summary>
+    <category term="Road Accidents and Incidents"/>
+    <published>2026-12-23T21:01:19+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-24/how-the-uk-privatised-its-water-and-sewerage/107480722</id>
     <title>What Victoria can learn from sewerage privatisation in the UK</title>
@@ -358,21 +372,5 @@
     <category term="Technology"/>
     <category term="Data Privacy"/>
     <published>2026-12-23T18:34:58+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/abc-classic-christmas-carols-quiz/107473756</id>
-    <title>Who wrote Silent Night and where was Good King Wenceslas from?</title>
-    <updated>2026-12-23T18:30:00+00:00</updated>
-    <author>
-      <name>Ria Andriani</name>
-    </author>
-    <content type="html"><![CDATA[<p>From Silent Night to We Wish You a Merry Christmas, how well do you know the lyrics and stories behind these festive favourites? Take our quiz and find out.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/abc-classic-christmas-carols-quiz/107473756"/>
-    <summary>From Silent Night to We Wish You a Merry Christmas, how well do you know the lyrics and stories behind these festive favourites? Take our quiz and find out.</summary>
-    <category term="Classical Music"/>
-    <category term="Choral Music"/>
-    <category term="Christmas"/>
-    <published>2026-12-23T18:30:00+00:00</published>
   </entry>
 </feed>

@@ -998,7 +998,7 @@ ASML是全球唯一供應極紫外光（EUV）微影設備的廠商，這類設�
 
 *2026-12-23 19:35｜更新：2026-12-23 19:53｜廖文綺*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261216/1701x1276_wmky_002522506313_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>近日網路流傳影片稱，持退伍軍人證去中國景區旅遊可以享有優待票。陸委會23日對此表示，此為中共常用統戰手法，2024年至今已有9名退休軍警赴陸遭留置盤查，提醒民眾赴陸旅遊前評估風險。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261216%2F1701x1276_wmky_002522506313_0.jpg&q=75"></div><p align="center"><em>近日網路流傳影片稱，持退伍軍人證去中國景區旅遊可以享有優待票。陸委會23日對此表示，此為中共常用統戰手法，2024年至今已有9名退休軍警赴陸遭留置盤查，提醒民眾赴陸旅遊前評估風險。（中央社檔案照片）</em></p>
 
 （中央社記者 廖文綺 台北23日電）近日網路流傳影片稱，持退伍軍人證去中國景區旅遊可以享有優待票。陸委會今天對此表示，此為中共常用統戰手法，且2024年至今已有9名退休軍警赴陸遭留置盤查，提醒民眾赴陸旅遊前評估風險。
 
@@ -1180,7 +1180,7 @@ ASML是全球唯一供應極紫外光（EUV）微影設備的廠商，這類設�
 
 *2026-12-23 21:25｜更新：2026-12-23 22:01｜蘇思云*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261223/1220x900_wmky_0_C20261223000203.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>金融科技產業聯盟23日舉行「台灣金融大語言模型─保險」專案啟動記者會。圖為金管會主委彭金隆（右4）、數發部長林宜敬（左4）、台灣金融服務業聯合總會秘書長林衍茂（右2）、國泰金總經理李長庚（左3）、壽險公會副理事長林昭廷（左2）與產險公會理事長陳萬祥（左1）。中央社記者蘇思云攝 115年12月23日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1220x900_wmky_0_C20261223000203.jpg&q=75"></div><p align="center"><em>金融科技產業聯盟23日舉行「台灣金融大語言模型─保險」專案啟動記者會。圖為金管會主委彭金隆（右4）、數發部長林宜敬（左4）、台灣金融服務業聯合總會秘書長林衍茂（右2）、國泰金總經理李長庚（左3）、壽險公會副理事長林昭廷（左2）與產險公會理事長陳萬祥（左1）。中央社記者蘇思云攝 115年12月23日</em></p>
 
 （中央社記者 蘇思云 台北23日點）金融科技產業聯盟今天宣布啟動台灣保險大語言模型專案，34家保險業者響應。作為召集單位的國泰人壽表示，模型核心應用能力包含保險知識理解與保險風險推演，希望減少評議案件、提升服務品質，拚明年第4季初版模型出爐。
 
@@ -1984,7 +1984,7 @@ METR研究人員芮恩（David Rein）在研究期間曾進駐Anthropic工作，
 
 這項研究結果將重創Anthropic試圖在瞬息萬變的AI產業中，將自己塑造成最負責任公司的形象。此時，美國及其他國家的許多國會議員，也正積極推動制定更嚴格的AI技術監管規範。（編譯： 陳昱婷 ）1151223
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebphotos%2FWebOrigin%2F650x650_309631672192.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebphotos%2FWebOrigin%2F440x440_876548254971.jpg&q=75"></div>
 
 Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models
 

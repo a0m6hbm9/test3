@@ -16,11 +16,11 @@
 
 CNN記者蒙哥馬利說：「當局指出，獲救的240人目前正在泰國接受健康檢查，但尚不清楚他們接下來的去向。」泰國警方目前已逮捕1名泰國籍男子，依非法拘禁和綁架勒索等，相關罪名起訴，同時通緝另兩名嫌犯。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612233115241.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612233115241.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115234.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115234.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612233115238.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612233115238.jpg"></div>
 
 標籤：詐騙、泰國、囚禁
 
@@ -46,9 +46,9 @@ CNN記者蒙哥馬利說：「當局指出，獲救的240人目前正在泰國�
 
 田徑國家隊總教練孫念祖，攜手子弟兵，獲選最佳教練。最佳團隊，睽違15年出現並列得主，由田徑4*100公尺接力隊，跟軟網混雙余凱文、黃詩媛共享榮耀。年僅14歲的滑板女將林逸凡，則抱回最佳新秀，未來不可限量。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612233115177.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612233115177.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612233115160.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612233115160.jpg"></div>
 
 標籤：運動精英獎、林郁婷、陳念琴、傅兆玄
 
@@ -72,37 +72,13 @@ CNN記者蒙哥馬利說：「當局指出，獲救的240人目前正在泰國�
 
 台北市議員游淑慧說：「透過螢幕呈現給市長，才不用說一直說有同仁上去幫忙，去補充背景。」相較之下電腦還沒普及前時任市長馬英九，當時還靠幕僚遞上小紙條到了2002年桌面上出現了電腦，從提示螢幕蔣萬安桌上還出現平板電腦，市長備詢工具一路升級幕僚支援也越來越即時。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F8b%2F53%2F96%2F97%2F8b5396977a4d90cf526e62bf17aba1ee.webp&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/8b/53/96/97/8b5396977a4d90cf526e62bf17aba1ee.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612043108562.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612043108562.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612043108470.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612043108470.jpg"></div>
 
 標籤：電腦、秦慧珠、蔣萬安
-
-
----
-### 歷史創舉！　SpaceX「星艦」第16次試飛　成功完整回收 - 國際
-
-*2026-12-23 19:45｜華視新聞網*
-
-歷史創舉！ SpaceX「星艦」第16次試飛 成功完整回收
-
-美國太空探索科技公司(SpaceX)，21日發射重型運載火箭「星艦」(Starship)，進行第16次測試飛行。「星艦」的下節超重型助推器，在發射後約6分半成功回收。上節星艦飛船完成約22小時軌道飛行，環繞地球14圈後，22日重返美國德州基地，由發射塔的巨型機械臂成功接住，首度在同一次任務中，成功回收火箭上下節，創下歷史紀錄。這項創舉讓火箭未來有望像民航客機一樣重複使用，降低衛星發射和太空運輸成本。
-
-美國太空探索科技公司SpaceX，21日在美國德州，發射旗下重型運載火箭星艦，進行第16次測試飛行，CNN記者哈柏德說：「到了週二(12/22)下午，星艦飛船及其高達236英尺(約72公尺)的，V3超重型火箭助推器，皆已安全返回地面，這是史上首次完整回收整套軌道運載火箭系統。」
-
-星艦發射後6分29秒，下節B23超重型助推器，成功回收，上節星艦飛船S43，完成約22小時軌道飛行，環繞地球14圈後，22日重返基地，被發射塔的巨型機械臂成功接住。
-
-太空與科學記者瓦托斯說：「SpaceX，將此視為火箭技術的『聖杯』，這代表火箭的兩大部分都能夠再次投入使用。」這是SpaceX首度在同一次任務中，成功回收火箭上下兩節，創下軌道級火箭完整回收的歷史紀錄。
-
-太空與科學記者瓦托斯說：「你可能很難相信，相較於巨大的星艦飛船本體，上面其實設有兩個小巧的掛鉤，透過這些掛鉤，星艦飛船能與發射塔上巨大的金屬臂，也就是他們所稱的「筷子」緊密扣合。」
-
-SpaceX這項創舉，讓火箭未來有望，像民航客機一樣重複使用，降低衛星發射和太空運輸成本，也攸關美國重返月球，以及執行長馬斯克，提倡移居火星的願景。CNN記者哈柏德(聲源)說：「SpaceX執行長伊隆馬斯克，週二(12/22)在社群媒體X上表示，太空船與推進器狀況皆良好，將會再次執行飛行任務。」路透社指出，星艦目前已經是全球威力最強大的火箭，這次試飛是為了驗證，耐用性與靈活操控能力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114555.jpg&q=75"></div>
-
-標籤：試飛、SPACEX、星艦
 
 
 ---

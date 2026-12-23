@@ -1,8 +1,8 @@
-### Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches
+### Ukraine and Russia two-day Christmas ceasefire period begins
 
-*2026-12-23 18:43*
+*2026-12-23 21:02*
 
-Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.
+Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.
 
 
 ---
@@ -94,11 +94,11 @@ Eastwood led the revival of the western genre and proved himself just as success
 
 
 ---
-### Five of Clint Eastwood's essential films and how to watch them
+### How Hollywood gunslinger Clint Eastwood turned his sights on local politics
 
-*2026-12-23 17:53*
+*2026-12-23 21:08*
 
-Eastwood was responsible for a number of classic Hollywood movies as both an actor and director.
+Clint Eastwood spent two years as mayor of Carmel-by-the-Sea, California, in the late 1980's, reforming zoning laws in the small coastal city.
 
 
 ---
