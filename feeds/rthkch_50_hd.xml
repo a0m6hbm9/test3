@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2026-12-24T22:02:00+08:00</updated>
+  <updated>2026-12-24T22:49:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,9 +11,35 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882763-20261224.htm</id>
+    <title>美股三大指數初段升近1%</title>
+    <updated>2026-12-24T22:49:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882763_1_20261224224720.jpg&q=75"/>
+</p>
+<p>道瓊斯指數較早時報50412點，升306點，升幅0.61%。（新華社資料圖片）
+</p>
+<p>紐約股市初段上升。 道瓊斯指數較早時報50412點，升306點，升幅0.61%。 納斯達克指數報25197點，升168點，升幅0.67%。 標準普爾500指數報7417點，升39點，升幅0.53%。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882763-20261224.htm"/>
+    <summary>紐約股市初段上升。 道瓊斯指數較早時報50412點，升306點，升幅0.61%。 納斯達克指數報25197點，升168點，升幅0.67%。 標準普爾500指數報7417點，升39點，升幅0.53%。 編輯：羅煒皓</summary>
+    <published>2026-12-24T22:49:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882759-20261224.htm</id>
+    <title>董軍會見沙特國防大臣　稱雙方應推動兩軍關係提質增效</title>
+    <updated>2026-12-24T22:39:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882759_1_20261224230031.jpg&q=75"/>
+</p>
+<p>國防部長董軍在北京會見到訪的沙特阿拉伯國防大臣哈立德。 董軍說，近年中沙兩國關係的廣度深度持續拓展。雙方應以中沙建立全面戰略伙伴關係10周年為契機，推動兩軍關係提質增效。中方將秉持國家主席習近平提出的一系列倡議主張，繼續為恢復中東地區和平安寧發揮建設性作用。 哈立德表示，中國是沙特非常重要、值得信賴的伙伴。沙方願同中方加強兩軍戰略溝通，深化友好交流與務實合作，感謝中方為維護地區和平穩定發揮重要作用。 編輯︰張萬燕
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882759-20261224.htm"/>
+    <summary>國防部長董軍在北京會見到訪的沙特阿拉伯國防大臣哈立德。 董軍說，近年中沙兩國關係的廣度深度持續拓展。雙方應以中沙建立全面戰略伙伴關係10周年為契機，推動兩軍關係提質增效。中方將秉持國家主席習近平提出的一系列倡議主張，繼續為恢復中東地區和平安...</summary>
+    <published>2026-12-24T22:39:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882761-20261224.htm</id>
     <title>粉嶺有私家車冒煙起火無人受傷　初步相信涉及電池過熱</title>
-    <updated>2026-12-24T22:02:00+08:00</updated>
+    <updated>2026-12-24T14:02:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882761_1_20261224220520.jpg&q=75"/>
 </p>
 <p>粉嶺安居街下午有私家車冒煙起火，初步相信涉及電池過熱。（港台圖片）
@@ -69,12 +95,8 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882752-20261224.htm</id>
     <title>尖沙咀人頭湧湧旅客稱聖誕氣氛濃厚　有市民稱留港消費刺激經濟</title>
-    <updated>2026-12-24T14:43:40.761101+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882752_3_20261224204320.jpg&q=75"/>
-</p>
-<p>不少市民旅客趁平安夜外出歡度聖誕。在尖沙咀一帶人頭湧湧。（鍾家銘攝）
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882752_4_20261224204355.jpg&q=75"/>
+    <updated>2026-12-24T15:13:50.575781+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882752_4_20261224204355.jpg&q=75"/>
 </p>
 <p>文化中心、藝術館等設光影表演，並播放聖誕音樂。（任浩鋒攝）
 </p>
@@ -679,33 +701,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1882701-20261224.htm"/>
     <summary>港股平安夜半日市，恒生指數先低後高，半日高低點數波幅只有185點，收市報22697點，升103點，升幅0.46%，主板成交額934億元。 科技指數報3621點，升幅0.81%，ATMXJ個別發展，小米升逾2%，騰訊和阿里巴巴偏軟。 人工智能...</summary>
     <published>2026-12-24T12:20:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882695-20261224.htm</id>
-    <title>內地首11個月ODI按年跌7.5%</title>
-    <updated>2026-12-24T07:34:59.033591+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882695_1_20261224113521.jpg&q=75"/>
-</p>
-<p>商務部公布，首11個月內地對外非金融類直接投資（ODI）為1221.5億美元，按年跌7.5%。（港台圖片）
-</p>
-<p>商務部公布，今年首11個月，內地對外非金融類直接投資（ODI）為1221.5億美元，按年跌7.5%；以人民幣計價8342.6億元，下跌11.7%。 首10個月ODI為1107.4億美元，按年跌9.2%。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882695-20261224.htm"/>
-    <summary>商務部公布，今年首11個月，內地對外非金融類直接投資（ODI）為1221.5億美元，按年跌7.5%；以人民幣計價8342.6億元，下跌11.7%。 首10個月ODI為1107.4億美元，按年跌9.2%。 編輯：方嘉莉</summary>
-    <published>2026-12-24T11:52:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882697-20261224.htm</id>
-    <title>滬股半日跌3點　深證成指升0.2%</title>
-    <updated>2026-12-24T07:34:59.033591+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882697_1_20261224114459.jpg&q=75"/>
-</p>
-<p>內地股市個別發展，上證指數半日報3574點，跌3點。（港台圖片）
-</p>
-<p>內地股市半日個別發展，人形機器人、醫療、消費電子股造好，油氣、乳業、旅遊、酒店、豬肉及白酒等股份下跌。 上證指數半日報3574點，跌3點，跌幅0.1%。 深證成份指數報10458點，升21點，升幅0.21%。 創業板指數報2229點，升2點，升幅0.1%。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882697-20261224.htm"/>
-    <summary>內地股市半日個別發展，人形機器人、醫療、消費電子股造好，油氣、乳業、旅遊、酒店、豬肉及白酒等股份下跌。 上證指數半日報3574點，跌3點，跌幅0.1%。 深證成份指數報10458點，升21點，升幅0.21%。 創業板指數報2229點，升2點...</summary>
-    <published>2026-12-24T11:48:00+08:00</published>
   </entry>
 </feed>

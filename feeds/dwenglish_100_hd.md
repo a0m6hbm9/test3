@@ -1,3 +1,13 @@
+### Meta ordered to stop selling smart glasses in the Netherlands
+
+*2026-12-24 15:06*
+
+A Dutch court ruled that the AI-powered, camera-equipped glasses threaten to violate people's privacy. The US tech giant says it will appeal.
+
+標籤：News
+
+
+---
 ### India and Pakistan close 2026 with old rows, new accusations
 
 *2026-12-24 12:56*
@@ -743,16 +753,6 @@ Harakat Ashab al-Yamin al-Islamiya, or HAYI, has been linked to acts of arson, b
 *2026-12-13 06:48*
 
 Kryvyi Rih was once an industrial powerhouse, but key production sites are shutting down as Russia's attacks continue. What does this mean for the city's residents?
-
-標籤：World
-
-
----
-### Serbia: Is the Balkans' arms powerhouse in trouble?
-
-*2026-12-12 19:03*
-
-The deadly blasts at an explosives plant near Belgrade have shaken Serbia's defense industry, the largest in the Western Balkans. How important is the sector at home and abroad?
 
 標籤：World
 

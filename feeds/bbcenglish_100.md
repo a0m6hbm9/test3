@@ -38,7 +38,7 @@ A country music superstar, a British cinema icon and a US civil rights pioneer a
 
 
 ---
-### Mum of boy, 6, with childhood dementia targeted by scammers raising money in her name
+### Scammers target mum of six-year-old with childhood dementia by fundraising in her name
 
 *2026-12-24 09:11*
 
@@ -94,7 +94,7 @@ Ex-armed forces minister Al Carns hopes a £50,000 reward will make the thieves 
 
 
 ---
-### Final and biggest supermoon of 2026 brightens night sky around the world
+### In Pictures: Final and biggest supermoon of 2026 brightens night sky around the world
 
 *2026-12-24 02:24*
 
@@ -192,7 +192,7 @@ Zoe Sugg suddenly stopped posting in 2025 and acknowledged her millions of fans 
 ---
 ### A stormy Christmas Eve and more travel disruption ahead for millions of Americans
 
-*2026-12-24 11:15*
+*2026-12-24 14:53*
 
 The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.
 

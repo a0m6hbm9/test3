@@ -124,7 +124,7 @@
 
 荷蘭一家法院裁定，Meta旗下配備攝影頭的智慧型眼鏡可能導致大規模、系統性侵犯個人隱私，下令立即停止在荷蘭銷售這款產品。Meta表示將提起上訴。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/77152393_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>西班牙巴塞隆納 2026 | 世界移動通信大會 | Ray-Ban Meta Wayfarer 智慧型眼鏡</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F77152393_605.jpg&q=75"></div><p align="center"><em>西班牙巴塞隆納 2026 | 世界移動通信大會 | Ray-Ban Meta Wayfarer 智慧型眼鏡</em></p>
 
 阿姆斯特丹法院在公佈的裁決摘要中指出，有充分理由相信，用戶也會利用這款眼鏡在他人不知情的情況下進行拍攝，從而可能造成大規模、系統性的非法侵犯個人隱私行為 圖片來源： Joan Cros/NurPhoto/picture alliance
 
@@ -178,7 +178,7 @@ Meta還稱，其智慧型眼鏡的隱私保護措施遠超智慧型手機，並�
 
 烏克蘭總統日前喊話北京，利用對莫斯科的影響力推動結束俄烏戰爭。澤倫斯基還設定了中資企業參與烏克蘭戰後重建的前提條件：中方必須也為重建工作出錢。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79927396_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>澤倫斯基：北京有能力結束這場戰爭 這也符合中國利益</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79927396_605.jpg&q=75"></div><p align="center"><em>澤倫斯基：北京有能力結束這場戰爭 這也符合中國利益</em></p>
 
 烏克蘭總統澤倫斯基 圖片來源： Niall Carson/PA Wire/dpa/picture alliance
 
@@ -202,7 +202,7 @@ Meta還稱，其智慧型眼鏡的隱私保護措施遠超智慧型手機，並�
 
 隨著人工智慧技術助長網路犯罪，歐洲中央銀行（ECB）12月21日罕見呼籲民眾在家中儲備適量現金，以備電子支付系統中斷時使用。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80234913_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>歐元新紙幣</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80234913_605.jpg&q=75"></div><p align="center"><em>歐元新紙幣</em></p>
 
 歐元未來新紙幣 圖片來源： Kirill Kudryavtsev/AFP
 
@@ -266,7 +266,7 @@ Meta還稱，其智慧型眼鏡的隱私保護措施遠超智慧型手機，並�
 
 SpaceX公司周三詳細解釋了為何限制烏克蘭用於對抗俄羅斯的無人機系統的網速。該公司表示，基輔從未獲准將關鍵的Starlink和軍用級Starshield服務用於無人機作戰。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79753299_605.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>烏克蘭影片使用星鏈通訊</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79753299_605.jpg&q=65"></div><p align="center"><em>烏克蘭影片使用星鏈通訊</em></p>
 
 烏克蘭官員表示，SpaceX的衛星網路服務是該國無人機行動的支柱。 圖片來源： REUTERS
 
@@ -306,7 +306,7 @@ SpaceX周三給出了類似解釋。該公司表示，民用星鏈網路禁止�
 
 即將卸任的德國總統施泰因邁爾在任內最後一次聖誕致辭中警告，仇恨和憤怒正在毒化社會氣氛。不過，他對德國民主依然充滿信心。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80287758_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>德國柏林，2026年 | 德國聯邦總統施泰因邁爾在錄製聖誕致辭後</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80287758_605.jpg&q=75"></div><p align="center"><em>德國柏林，2026年 | 德國聯邦總統施泰因邁爾在錄製聖誕致辭後</em></p>
 
 國家元首施泰因邁爾：「多樣性並非負擔，而是我們的力量。」 圖片來源： John Macdougall/AFP/dpa/picture alliance
 
@@ -330,7 +330,7 @@ SpaceX周三給出了類似解釋。該公司表示，民用星鏈網路禁止�
 
 「真正心懷感恩的人，也會感到自己有責任做些什麼。」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80287733_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>德國柏林，2026年 | 德國總統弗蘭克-瓦爾特‧施泰因邁爾在聖誕樹上點燃蠟燭</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80287733_605.jpg&q=75"></div><p align="center"><em>德國柏林，2026年 | 德國總統弗蘭克-瓦爾特‧施泰因邁爾在聖誕樹上點燃蠟燭</em></p>
 
 聯邦總統施泰因邁爾身處裝飾一新的官邸中：「難得的休憩」 圖片來源： John Macdougall/AFP/dpa/picture alliance
 
@@ -352,7 +352,7 @@ SpaceX周三給出了類似解釋。該公司表示，民用星鏈網路禁止�
 
 德國文化與媒體事務國務部長魏默（Wolfram Weimer）要求TikTok在2027年第一季度前明確表態，是否願意商討將其歐洲業務的多數控制權移交給歐洲投資者的事宜。他同時警告稱，如果TikTok拒絕，將面臨承擔政治後果。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/70973431_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>tiktok</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F70973431_605.jpg&q=75"></div><p align="center"><em>tiktok</em></p>
 
 魏默提出這一建議，距離歐盟監管機構對TikTok處以創紀錄的19.1億歐元罰款，並要求其整改被認定具有「有害成癮性」的設計僅一周。 圖片來源： Jakub Porzycki/NurPhoto/picture alliance
 
@@ -360,7 +360,7 @@ SpaceX周三給出了類似解釋。該公司表示，民用星鏈網路禁止�
 
 他並未明確指出可能產生的「政治後果」具體為何，僅表示TikTok在歐洲的業務可能會變得更加困難。他補充道：「不過，我更希望在不久的將來能進行公開的討論。」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/75479027_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>魏默</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F75479027_605.jpg&q=75"></div><p align="center"><em>魏默</em></p>
 
 魏默設想建立一家合資企業，其中歐洲投資者持有至少51%的股份。 圖片來源： Bernd Elmenthaler/IMAGO
 
@@ -388,7 +388,7 @@ TikTok發言人在一份電子郵件評論中表示：「這些無稽之談毫�
 
 法新社等媒體機構報導，79歲的香港媒體大亨黎智英從獄中被送往醫院。美國和英國呼籲出於人道主義，立即釋放黎智英。黎智英被判處20年監禁，是國安法下迄今最嚴厲的判罰案例。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/76129718_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為2015年黎智英接受法新社採訪</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F76129718_605.jpg&q=75"></div><p align="center"><em>圖為2015年黎智英接受法新社採訪</em></p>
 
 （資料圖片）媒體報導，黎智英被送往醫院 圖片來源： Philippe Lopez/AFP
 
@@ -824,7 +824,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 《新蘇黎世報》評論指出，技術官僚曾是中國經濟快速發展的重要推手，但習近平曠日持久的政治清洗運動，卻令黨政官員膽戰心驚，已大都不敢作為。這對疲軟的國民經濟來說，無疑是一針毒劑。《商報》評論稱，一些西方企業高管對中國經濟模式贊不絕口之際，中國企業家們卻怨聲載道。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80034136_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>前中共上海市委書記陳吉寧</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80034136_605.jpg&q=75"></div><p align="center"><em>前中共上海市委書記陳吉寧</em></p>
 
 德語媒體：政治清洗癱瘓了中國經濟 圖片來源： Ng Han Guan/AP Photo/picture alliance
 
@@ -838,7 +838,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 馬興瑞和陳吉寧都是由24人組成的中共中央政治局的成員。去年一月和十月， 習近平 就已經罷免了另外兩名政治局委員。政治局出現四個空缺的情形，此前只有在1976年文革末期的動蕩時期出現過。這也說明了當前政治氣氛的緊張程度。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/70905002_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2023年3月，新一屆中央軍委宣誓就職。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F70905002_605.jpg&q=75"></div><p align="center"><em>2023年3月，新一屆中央軍委宣誓就職。</em></p>
 
 新蘇黎世報：政治局中出現四個空缺的情況文革後從未有過。 圖片來源： Yue YueweiXinhua//picture alliance
 
@@ -860,7 +860,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 這種說法本身並沒有錯， 中國 按照計畫打造關鍵產業的能力確實令人贊嘆。然而，這一模式也暴露出了其嚴重的弊端。僅汽車行業，目前就有上百家企業在相互競爭。殘酷無情的價格戰不僅吞噬了利潤，也將嚴重的過剩產能推向了世界市場。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80236377_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>等待裝船出口的中國商品。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80236377_605.jpg&q=75"></div><p align="center"><em>等待裝船出口的中國商品。</em></p>
 
 商報：中國企業家只能想方設法進入利潤更多的市場 圖片來源： DW
 
@@ -876,7 +876,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 《法蘭克福匯報》評論稱，儘管美國在算力和模型方面仍佔據明顯優勢，但憑借成本和規模優勢，中國有望在人工智慧的商業應有領域領先美國。《南德意志報》評論指出，在制定對華政策問題上，美國總統川普的權限已經大大折扣。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79428023_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中美競爭愈演愈烈</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79428023_605.jpg&q=75"></div><p align="center"><em>中美競爭愈演愈烈</em></p>
 
 德語媒體：誰將是人工智慧博弈的最後贏家？ 圖片來源： Valerio Rosati/Zoonar/picture alliance
 
@@ -896,7 +896,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 「這並不意味著中國已經在人工智慧領域超過了美國。美國在晶片、算力基礎設施、高端模型方面仍佔據優勢，而出口限制也仍在阻礙著中國人工智慧技術的發展。但投資者並不需要將全部籌碼押在唯一的贏家身上：美國仍將是最先進人工智慧的全球領跑者，而中國則是人工智慧實際應用的先行者。 歐洲和德國 也同樣有機會參與人工智慧領域的第二場革命。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79894268_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>英偉達出產的晶片。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79894268_605.jpg&q=75"></div><p align="center"><em>英偉達出產的晶片。</em></p>
 
 法蘭克福匯報：美國在晶片、算力基礎設施、高端模型方面仍佔據優勢。 圖片來源： Dado Ruvic/REUTERS
 
@@ -938,7 +938,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 德國駐華商會前主席伍德克在《焦點》雜誌發表客座評論指出，儘管房地產危機、巨額債務以及日益嚴峻的人口老齡化問題，確實給中國經濟帶來了重重挑戰。但如果因此而認為中國已進入不可逆轉的衰退進程，那將是戰略性的誤判：
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/75102015_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2025年，北京在建的一處樓盤。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F75102015_605.jpg&q=75"></div><p align="center"><em>2025年，北京在建的一處樓盤。</em></p>
 
 焦點周刊：不應誤判中國經濟 圖片來源： Jiang Qiming/VCG/IMAGO
 
@@ -954,7 +954,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 九合一選舉結束兩天後，國民黨副主席張榮恭便率團赴北京。有評論指出，北京為這場選舉設了類似「選對會」的工作小組；選後中台辦報上去的是「選得不錯」，王滬寧一通盤檢視便判定不滿意。九合一隻是2028的預演。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/65300138_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中國及台灣國旗圖案。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F65300138_605.jpg&q=75"></div><p align="center"><em>中國及台灣國旗圖案。</em></p>
 
 有評論指出，中國為台灣這次九合一選舉投入大量資源介入對台輿論，力道堪稱歷年之最。資料圖片 圖片來源： Jakub Porzycki/NurPhoto/picture alliance
 
@@ -964,7 +964,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 文章引述北京消息指出，針對今年的九合一，中國也成立類似台灣「選對會」（選舉對策委員會）的工作小組，由全國政協主席王滬寧親自主持，宋濤負責對接執行。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/76687108_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為國民黨黨主席鄭麗文4月7日抵達上海與國台辦主任宋濤握手</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F76687108_605.jpg&q=75"></div><p align="center"><em>圖為國民黨黨主席鄭麗文4月7日抵達上海與國台辦主任宋濤握手</em></p>
 
 有評論稱，選後當晚及隔天，中台辦向王滬寧及中共高層交出的報告是「選得不錯」，次日王滬寧通盤檢視選舉結果，一眼判定選舉結果不滿意。圖為國民黨黨主席鄭麗文4月7日抵達上海與國台辦主任宋濤握手 圖片來源： Lu Chia-jung/Central News Agency/AFP
 
@@ -978,7 +978,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 文章說，12月14日領袖合照前，美國總統川普单獨邀高市參觀他的辦公室，還向美方官員介紹「這位就是了不起、受到大家尊敬的日本首相」；高市是唯一獲此禮遇者，「實際上也是做給習近平看的」。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80229722_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>高市早苗在G20會場主動與習近平握手，雙方短暫交談</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80229722_605.jpg&q=75"></div><p align="center"><em>高市早苗在G20會場主動與習近平握手，雙方短暫交談</em></p>
 
 針對邁阿密G20峰會，《新頭殼》刊出林保華的評論，認為表現最出色的是日本首相高市早苗。圖為高市早苗在G20會場主動與習近平握手，雙方短暫交談 圖片來源： Kaname Yoneyama/AP Photo/picture alliance
 
@@ -994,7 +994,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 《新蘇黎世報》評論稱，剛剛結束的G20峰會，未能就當今世界的各類緊要問題找到任何解決方案，而中美兩大國應為此承擔主要責任。《商報》評論，一些中國企業被迫以「白菜價」戰略在海外市場尋求生路，只會加劇了各國同中國的貿易摩擦。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80238149_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>G20峰會上，正在閉目養神的美國總統川普。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80238149_605.jpg&q=75"></div><p align="center"><em>G20峰會上，正在閉目養神的美國總統川普。</em></p>
 
 德語媒體：川普错失良機 圖片來源： Kay Nietfeld/dpa/picture alliance
 
@@ -1006,7 +1006,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 現在，歐盟內部主張採取貿易保護主義措施的呼聲也越來越高。歐洲越來越擔心遭到中國現代化工業實力的碾壓。布魯塞爾希望今後能夠動用關稅和配額等手段，應對單方面依賴的問題。此外，歐盟委員會還希望能夠迅速採取行動，應對外國低價傾銷和補貼所帶來的市場扭曲。」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/77752911_605.png?w=800&ssl=1&quality=75"></div><p align="center"><em>歐盟是中國商品的最大買家。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F77752911_605.png&q=75"></div><p align="center"><em>歐盟是中國商品的最大買家。</em></p>
 
 新蘇黎世報：一旦使用貿易工具，就會引發一場曠日持久、代價高昂的貿易衝突。 圖片來源： DW
 
@@ -1030,7 +1030,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 黎智英在香港獄中度過79歲生日一周後，川普在邁阿密的晚宴上稱習近平是「偉大的領導人」。中美雙方都沒有在峰會上公開提到黎智英。兩位被中國羈押的美國學者也未獲釋。時事評論作家長平指出，從「百分之百把他弄出來」到「很難辦」，人權已經從元首外交中退場，而這正是全球自由倒退的一個縮影。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80247296_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>G20-Gipfel 2026 | Donald Trump begrüßt Xi Jinping vor dem Abendessen in Doral</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80247296_605.jpg&q=75"></div><p align="center"><em>G20-Gipfel 2026 | Donald Trump begrüßt Xi Jinping vor dem Abendessen in Doral</em></p>
 
 12月15日晚上，川普在邁阿密的多拉爾莊園宴請習近平，稱習近平是「偉大的領導人」。時事評論作家長平指出，人權已經從元首外交中退場 圖片來源： Julia Demaree Nikhinson/AP Photo/dpa/picture alliance
 
@@ -1076,7 +1076,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 因緊抱紅毛猩猩玩偶而萌翻全球的日本小獼猴Punch，12月11日不幸病逝，年僅1歲多。從出生後遭母猴遺棄，到逐漸融入猴群，Punchi的成長故事牽動著無數網友的心。如今，曾給予它溫暖與安全感的玩偶「媽媽」，也陪伴它走完了生命的最後一程。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80199086_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>日本小獼猴Punch與猩猩玩偶</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80199086_605.jpg&q=75"></div><p align="center"><em>日本小獼猴Punch與猩猩玩偶</em></p>
 
 日本小獼猴Punch被母親遺棄後抱著玩偶長大，虜獲了全球粉絲的心 圖片來源： JIJI PRESS/AFP
 
@@ -1088,7 +1088,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 田中甲表示：「那個一直扮演Punch母親角色的絨毛玩偶，被輕輕地放在它的遺體旁。」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80199219_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>飼育員與Punch</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80199219_605.jpg&q=75"></div><p align="center"><em>飼育員與Punch</em></p>
 
 Punch出生後遭到母猴遺棄，由飼育員以人工方式喂養 圖片來源： Kim Kyung-Hoon/REUTERS
 
@@ -1096,7 +1096,7 @@ Punch於2025年7月出生後遭母親遺棄，由園方人工照料。為了訓�
 
 今年2月，園方開始在社群網站發布Punchi努力融入猴群的影片。它緊抱玩偶的模樣及成長故事打動全球無數網友，也吸引大批海內外遊客前往動物園。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80199100_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>大批遊客參觀動物園</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80199100_605.jpg&q=75"></div><p align="center"><em>大批遊客參觀動物園</em></p>
 
 Punch的故事打動許多民眾，吸引大批遊客前往動物園 圖片來源： Hiro Komae/AP Photo/dpa/picture alliance
 
@@ -1322,7 +1322,7 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 
 法國攝影師吉爾布（Gaëlle Girbes）憑借一組記錄烏克蘭戰爭中身受重傷兒童的攝影報導，榮獲聯合國兒童基金會（UNICEF）德國分會2026年年度照片大獎。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80283463_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>一名臉部嚴重燒傷的烏克蘭兒童</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80283463_605.jpg&q=75"></div><p align="center"><em>一名臉部嚴重燒傷的烏克蘭兒童</em></p>
 
 獲獎作品之一：2022年7月，俄軍轟炸烏克蘭文尼察市一所醫院，造成羅曼全身燒傷，他的母親也在襲擊中喪生 圖片來源： Gaëlle Girbes/UNICEF/dpa/picture alliance
 
@@ -1352,7 +1352,7 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 
 在香港服刑的民主派傳媒大亨黎智英近日傳出被緊急送醫。在此背景下，來自反對派陣營的英國保守黨議員敦促英國政府，取消中國總理李強的訪英行程。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/75871026_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>數名警員將抓捕了一名男子</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F75871026_605.jpg&q=75"></div><p align="center"><em>數名警員將抓捕了一名男子</em></p>
 
 黎智英2020年4月被港警帶走 圖片來源： Vincent Yu/AP Photo/picture alliance
 
@@ -1370,7 +1370,7 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 
 「黎智英所遭遇的就是酷刑，中國共產黨對此心知肚明。」 卡恩斯表示，她及其同事曾要求香港當局允許其探視黎智英，但遭到了拒絕。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/63961162_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>時任台灣總統的蔡英文會見英國議會代表團（2022年12月）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F63961162_605.jpg&q=75"></div><p align="center"><em>時任台灣總統的蔡英文會見英國議會代表團（2022年12月）</em></p>
 
 英國保守黨議員卡恩斯2022年12月率團訪問台灣 圖片來源： via REUTERS
 
@@ -1388,7 +1388,7 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 
 古特雷斯的聯合國秘書長任期將於今年底結束，但繼任人選尚未確定。12月21日，安理會提議圭亞那的女性外交官波拉德為任期兩個月的聯合國臨時秘書長。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80273211_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為2023年波拉德在聯合國一次新聞發布會上</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80273211_605.jpg&q=75"></div><p align="center"><em>圖為2023年波拉德在聯合國一次新聞發布會上</em></p>
 
 安理會提議任命波拉德為聯合國臨時秘書長 圖片來源： John Lamparski/NurPhoto/picture alliance
 
@@ -1412,7 +1412,7 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 
 德國聯邦參議院日前以壓倒性多數支持成立聯合工作組，審查取締極右翼政黨德國選擇黨（AfD）的可能性。總理梅爾茨明確拒絕這一提議，稱聯邦政府現階段不會展開相關審查。不過，梅爾茨強調，不會與選擇黨展開政治合作。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80170728_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為德國總理梅爾茨</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80170728_605.jpg&q=75"></div><p align="center"><em>圖為德國總理梅爾茨</em></p>
 
 梅爾茨稱各州已經掌握足夠訊息，可自行研究取締選擇黨的可能性。聯邦政府現階段不會開展此類評估 圖片來源： Michael Kappeler/dpa/picture alliance
 
@@ -1428,7 +1428,7 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 
 德國國內情報機構已將選擇黨的部分地方組織認定為「確鑿的右翼極端主義」組織。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80209848_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為斯圖加特示威者</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80209848_605.jpg&q=75"></div><p align="center"><em>圖為斯圖加特示威者</em></p>
 
 12月12日，在斯圖加特舉行的一場示威活動中，參與者手持寫有政治訴求的標語牌，要求對取締「德國選擇黨」（AfD）的可能性進行評估 圖片來源： Franziska Kraufmann/dpa/picture alliance
 
@@ -1444,7 +1444,7 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 
 20日至21日，美國參眾兩院先後無異議通過了更嚴格的出口管制新法案，內容關切了晶片遠端存取和非法轉運至中國等問題，並尋求美國盟友也配合設備出口的管制。中國商務部22日批評美方「長臂管轄」，敦促其「立即停止錯誤做法」，否則中國將會反制。歐盟則希望能對其網開一面。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/74722890_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為輝達公司在加州聖塔克拉拉的總部外觀。（資料照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F74722890_605.jpg&q=75"></div><p align="center"><em>圖為輝達公司在加州聖塔克拉拉的總部外觀。（資料照）</em></p>
 
 輝達（NVIDIA，又稱英偉達）執行長黃仁勳跟被美國情報機構認定為中國間諜的女子黃樂爆發婚外情，在美國掀起一系列國安爭議。 圖片來源： Justin Sullivan/Getty Images/AFP
 
@@ -1458,7 +1458,7 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 
 美國商務部長盧特尼克（Howard Lutnick）是否對企業「放水」，也面臨質疑。盧特尼克上週出席參院銀行委員聽證會，會議上兩黨議員都批評他太晚把涉嫌走私、非法轉運輝達晶片的新加坡公司Megaspeed納入實體清單。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80260281_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為12月17日，美國商務部長盧特尼克出席參院銀行委員會聽證會。（資料照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80260281_605.jpg&q=75"></div><p align="center"><em>圖為12月17日，美國商務部長盧特尼克出席參院銀行委員會聽證會。（資料照）</em></p>
 
 美國參議員班克斯（Jim Banks）認為，美國商務部長盧特尼克（圖中站立者）本可阻止美國高階晶片流入中國，但他卻太晚把Megaspeed公司列入實體清單。 圖片來源： Win McNamee/AP Photo/Getty Images/dpa/picture alliance
 
@@ -1482,7 +1482,7 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 
 在輝達與Megaspeed的爭議之中，最受質疑的問題之一就是海外資料中心。過去幾年，美國政府主要管控半導體設備和高階AI晶片出口，為的是防止中國將之用於解放軍發展，不利於美國國安。儘管如此，還是時有媒體消息稱中企透過各種管道取得發展AI所需的資源，例如在東南亞租用資料中心，藉此獲取美國先進AI算力。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80136336_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為12月3日，輝達執行長黃仁勳出席參院聽證會。（資料照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80136336_605.jpg&q=75"></div><p align="center"><em>圖為12月3日，輝達執行長黃仁勳出席參院聽證會。（資料照）</em></p>
 
 12月以來，黃仁勳多次赴華府參加國會聽證會，但許多議員認為他對敏感提問都表現出不知情、不瞭解的態度，因此對他是否足夠坦白，打上問號。 圖片來源： Michael Brochstein/Sipa USA/picture alliance
 
@@ -1686,7 +1686,7 @@ Scott 指出，那些認可亞裔美國人運動進步遺產的人，正極力�
 
 台灣九合一選舉結束兩天後，國民黨副主席張榮恭赴北京會見國台辦主任宋濤。有評論指出，這是國共的默契：臨近選舉，國民黨收起親中言行；選戰激烈時以認知作戰醜化對手；投完票，再回到「統一大勢不可阻擋」的主旋律。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/76687108_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為國民黨黨主席鄭麗文4月7日抵達上海與國台辦主任宋濤握手</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F76687108_605.jpg&q=75"></div><p align="center"><em>圖為國民黨黨主席鄭麗文4月7日抵達上海與國台辦主任宋濤握手</em></p>
 
 台灣《鏡報》論壇一篇專欄文章稱，國民黨這張兩岸牌「打得越來越謹慎，算計得更細致」，手法則很簡單——「只要遇到選舉，國民黨就『暫時』不訪中也不表態親中，投完票後，再肆無忌憚的前往北京」。圖為國民黨黨主席鄭麗文4月7日抵達上海與國台辦主任宋濤握手 圖片來源： Lu Chia-jung/Central News Agency/AFP
 

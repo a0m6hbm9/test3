@@ -1,3 +1,13 @@
+### Meta ordered to stop selling smart glasses in the Netherlands
+
+*2026-12-24 15:06*
+
+A Dutch court ruled that the AI-powered, camera-equipped glasses threaten to violate people's privacy. The US tech giant says it will appeal.
+
+標籤：News
+
+
+---
 ### India and Pakistan close 2026 with old rows, new accusations
 
 *2026-12-24 12:56*
@@ -485,13 +495,3 @@ Car owners in German cities can essentially "rent" a patch of public space for p
 Nine Olympic sports — including field hockey, golf and equestrian events — could be cut as the IOC plans for Brisbane 2032. Nine new disciplines, including cricket and flag football, could replace them.
 
 標籤：Sports
-
-
----
-### Ukraine wants to boost mobilization despite war fatigue
-
-*2026-12-16 20:36*
-
-So far, many employed Ukrainians have been able to obtain military deferments, but the government is now tightening the criteria. Tens of thousands of men are likely to be affected.
-
-標籤：World

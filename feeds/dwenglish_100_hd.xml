@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-24T12:56:00+00:00</updated>
+  <updated>2026-12-24T15:06:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands/a-80292881?maca=en-rss-en-all-1573-rdf</id>
+    <title>Meta ordered to stop selling smart glasses in the Netherlands</title>
+    <updated>2026-12-24T15:06:00+00:00</updated>
+    <content type="html"><![CDATA[<p>A Dutch court ruled that the AI-powered, camera-equipped glasses threaten to violate people's privacy. The US tech giant says it will appeal.
+</p>]]></content>
+    <link href="https://www.dw.com/en/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands/a-80292881?maca=en-rss-en-all-1573-rdf"/>
+    <summary>A Dutch court ruled that the AI-powered, camera-equipped glasses threaten to violate people's privacy. The US tech giant says it will appeal.</summary>
+    <category term="News"/>
+    <published>2026-12-24T15:06:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/india-and-pakistan-close-2026-with-old-rows-new-accusations/a-80292177?maca=en-rss-en-all-1573-rdf</id>
     <title>India and Pakistan close 2026 with old rows, new accusations</title>
@@ -834,17 +845,6 @@
     <summary>Kryvyi Rih was once an industrial powerhouse, but key production sites are shutting down as Russia's attacks continue. What does this mean for the city's residents?</summary>
     <category term="World"/>
     <published>2026-12-13T06:48:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/serbia-is-the-balkans-arms-powerhouse-in-trouble/a-80210125?maca=en-rss-en-all-1573-rdf</id>
-    <title>Serbia: Is the Balkans' arms powerhouse in trouble?</title>
-    <updated>2026-12-12T19:03:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The deadly blasts at an explosives plant near Belgrade have shaken Serbia's defense industry, the largest in the Western Balkans. How important is the sector at home and abroad?
-</p>]]></content>
-    <link href="https://www.dw.com/en/serbia-is-the-balkans-arms-powerhouse-in-trouble/a-80210125?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The deadly blasts at an explosives plant near Belgrade have shaken Serbia's defense industry, the largest in the Western Balkans. How important is the sector at home and abroad?</summary>
-    <category term="World"/>
-    <published>2026-12-12T19:03:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/what-lgbtq-migrant-and-disability-communities-fear-under-afd/a-80198115?maca=en-rss-en-all-1573-rdf</id>

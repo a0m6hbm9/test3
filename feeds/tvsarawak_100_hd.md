@@ -30,7 +30,7 @@
 
 民众若有任何与消费者权益相关投诉或疑问，可拨打砂消费者协会热线017-7109299进行咨询。
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-5.50.06-PM.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>砂消费者协会王得宾（左）赠送礼品予住院儿童。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-5.50.06-PM.jpeg&q=75"></div><p align="center"><em>砂消费者协会王得宾（左）赠送礼品予住院儿童。</em></p>
 
 
 ---
@@ -38,7 +38,7 @@
 
 *2026-12-24 11:02｜Mui Chin Tay*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-TVS-PERUTUSANKRISMAS-ABANGJOHARITUNOPENG-01.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-TVS-PERUTUSANKRISMAS-ABANGJOHARITUNOPENG-01.jpg&q=75"></div>
 
 （古晋24日讯）砂政府明年将拨款2亿令吉，继续推行砂免费高等教育计划（FTES），预计将惠及多达1万零600名学生。
 
@@ -62,7 +62,7 @@
 
 *2026-12-24 10:55｜Mui Chin Tay*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-TVS-PERUTUSANKRISMAS-ABANGJOHARITUNOPENG-01.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-TVS-PERUTUSANKRISMAS-ABANGJOHARITUNOPENG-01.jpg&q=75"></div>
 
 （古晋24日讯）砂总理拿督巴丁宜丹斯里阿邦佐哈里指出，随着越来越多跨国企业进驻砂各领域，不仅进一步提升了砂投资吸引力，也为经济发展注入新动力。
 
@@ -122,13 +122,13 @@
 
 此外，紫辉阁也将于12月25日，利用圣诞节公共假期进行布施物资的包装工作，为即将展开的新春布施活动做好准备。
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-5.12.47-PM.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>晋汉省德教会紫辉阁阁长蔡岷谷（左五）率领2027丁未年新春布施大会筹委会成员，拜访并移交邀请函予社区领袖本固鲁拿督斯里贝朝兴（右四）、本固鲁严安干（右二）、古晋济兴善社社长陈瑞兴伉俪（左一及二）及林瑞钊（左四）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-5.12.47-PM.jpeg&q=75"></div><p align="center"><em>晋汉省德教会紫辉阁阁长蔡岷谷（左五）率领2027丁未年新春布施大会筹委会成员，拜访并移交邀请函予社区领袖本固鲁拿督斯里贝朝兴（右四）、本固鲁严安干（右二）、古晋济兴善社社长陈瑞兴伉俪（左一及二）及林瑞钊（左四）。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-5.12.11-PM.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>紫辉阁阁长蔡岷谷（中）、总务彭国良（右二）及副财政刘良俊（左），代表该阁移交邀请函予阿莎再也社区领袖本曼查杨慈德（左三）、吻龙福德天圣宫总理李伟城（右三）及甲必丹蔡锦强（左二）。紫辉阁青年团团长谢嵩也在场。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-5.12.11-PM.jpeg&q=75"></div><p align="center"><em>紫辉阁阁长蔡岷谷（中）、总务彭国良（右二）及副财政刘良俊（左），代表该阁移交邀请函予阿莎再也社区领袖本曼查杨慈德（左三）、吻龙福德天圣宫总理李伟城（右三）及甲必丹蔡锦强（左二）。紫辉阁青年团团长谢嵩也在场。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-5.12.48-PM-1.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>答邦中公校董会主席刘天亮（左二）接领紫辉阁阁长蔡岷谷移交的邀请函时摄。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-5.12.48-PM-1.jpeg&q=75"></div><p align="center"><em>答邦中公校董会主席刘天亮（左二）接领紫辉阁阁长蔡岷谷移交的邀请函时摄。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-5.13.04-PM.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>三马拉汉省华人社区最高领袖天猛公刘石星（左二）接领紫辉阁阁长蔡岷谷（右二）移交的邀请函。左为总务彭国良，筹委会主席谢玶豪亦在场。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-5.13.04-PM.jpeg&q=75"></div><p align="center"><em>三马拉汉省华人社区最高领袖天猛公刘石星（左二）接领紫辉阁阁长蔡岷谷（右二）移交的邀请函。左为总务彭国良，筹委会主席谢玶豪亦在场。</em></p>
 
 
 ---
@@ -136,7 +136,7 @@
 
 *2026-12-24 10:36｜Wee Sing Chia*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-15.59.43.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-15.59.43.jpeg&q=75"></div>
 
 （古晋24日讯）砂元首敦旺朱乃迪提醒砂公务员，坚守廉正操守，不断提升工作效率和科技应用能力，进一步提高政府的行政效能，确保人民享有更优质的公共服务。
 
@@ -158,7 +158,7 @@
 
 *2026-12-23 23:37｜Amirah Shawel*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-TVS-IMMANUEL-KUCHINGCITY-AIDILSHARINSAHAK.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-TVS-IMMANUEL-KUCHINGCITY-AIDILSHARINSAHAK.jpg&q=75"></div>
 
 KUCHING, 24 Dis: Kuching City FC menyasarkan untuk membawa masuk tiga hingga empat pemain baharu bagi memperkukuh skuad pasukan itu dalam mengharungi baki saingan musim ini.
 
@@ -188,7 +188,7 @@ Bagaimanapun tuan rumah tidak berputus asa untuk bangkit dengan kemenangan berga
 
 *2026-12-24 00:30｜Amirah Shawel*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-FB-KUCHINGCITY-AIDILSHARINSAHAK.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-FB-KUCHINGCITY-AIDILSHARINSAHAK.jpg&q=75"></div>
 
 KUCHING, 24 Dis: Ketua Jurulatih Kuching City FC, Aidil Sharin Sahak meluahkan kekecewaan selepas pasukannya mensia-siakan kelebihan dua gol sebelum tewas 3-2 kepada Terengganu FC (TFC) dalam aksi Liga Super, malam tadi.
 
@@ -216,7 +216,7 @@ Dalam aksi berkenaan, Kuching City mendahului 2-0 pada babak kedua sebelum TFC b
 
 *2026-12-24 03:12｜TVS*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-BAU-POLIS-RUMAH.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-BAU-POLIS-RUMAH.jpg&q=75"></div>
 
 BAU, 24 Dis: Seorang pemilik rumah mengalami kerugian kira-kira RM100,000 selepas kediamannya di Jalan Dahan Estate, Bau, dirobohkan sepenuhnya tanpa pengetahuan dan kebenarannya, petang semalam.
 
@@ -242,7 +242,7 @@ Sehubungan itu, katanya, pihak polis mengingatkan orang ramai supaya menghormati
 
 *2026-12-24 06:53｜TVS*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-KUCHING-JBPM-MAYATREPUT.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-KUCHING-JBPM-MAYATREPUT.jpg&q=75"></div>
 
 KUCHING, 24 Dis: Seorang individu ditemukan meninggal dunia dalam keadaan mayat telah reput di sebuah rumah di Inspire Villa, Jalan Matang, di sini, pagi tadi.
 
@@ -264,25 +264,33 @@ Kes seterusnya diserahkan kepada pihak polis untuk tindakan dan siasatan lanjut.
 
 
 ---
-### AirBorneo kendali penerbangan 11 negara ke Sukan SEA 2027
+### Mayat mangsa terakhir bot karam di Santubong dibawa keluar dari gua
 
-*2026-12-24 05:33｜更新：2026-12-24 05:46｜Izzah Kamilah Yunus*
+*2026-12-24 04:50｜Farah Elisabeth*
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Xw8BMQT0vo0/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-KUCHING-JBPM-MAYAT.jpg&q=75"></div>
 
-KUCHING, 24 Dis: Syarikat penerbangan milik Kerajaan Sarawak, AirBorneo dipilih sebagai syarikat penerbangan rasmi bagi Sukan SEA ke-34 yang bakal berlangsung pada 2027.
+KUCHING, 24 Dis: Mayat mangsa terakhir kejadian bot karam di perairan Santubong, Hafizi Maas, 34, berjaya dibawa keluar dari sebuah gua berhampiran Tanjung Sipang sekitar 10 pagi tadi.
 
-Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, pelantikan itu menyaksikan AirBorneo akan menguruskan penerbangan atlet dari 11 negara yang mengambil bahagian dalam temasya sukan serantau berkenaan.
+Pengarah Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak, Jamri Masran berkata, operasi mencari dan menyelamat (SAR) berdepan kesukaran berikutan arus deras, ombak tinggi serta keadaan kawasan berbatu yang menyukarkan pasukan penyelamat menghampiri lokasi mangsa.
 
-“Saya amat berbangga kerana syarikat penerbangan AirBorneo milik Kerajaan Sarawak telah dipilih sebagai “Official Airline” bagi Sukan SEA ke-34 yang bermakna AirBorneo akan menguruskan pernerbangan ahli-ahli sukan daripada 11 negara yang bertanding kelak.
+“Cubaan untuk melakukan operasi penyelamatan agak sukar disebabkan arus dan gelombang yang kuat, selain terdapat batu-batu kecil di kawasan berkenaan.
 
-“Peluasan rangkaian ini membuka ruang kepada peningkatan mobiliti rakyat, pelancongan, perdagangan, pelaburan dan hubungan perniagaan serantau yang dijangka akan membawa impak tambahan kepada ekonomi Sarawak pada masa hadapan,” kata beliau menerusi perutusan sempena Hari Krismas 2026 dan Tahun Baharu 2027 hari ini.
+“Keadaan itu menyukarkan bot kami untuk menghampiri lokasi mangsa yang berada di dalam gua,” katanya ketika ditemui selepas menghadiri satu program di Majlis Bandaraya Kuching Selatan (MBKS), di sini, hari ini.
 
-Sarawak diberi kepercayaan sebagai tuan rumah bersama Sukan SEA ke-34 dan bakal menganjurkan 18 daripada 43 jenis sukan yang dipertandingkan, termasuk upacara pembukaan rasmi di Stadium Sarawak.
+Menurut Jamri, dua daripada tiga mangsa yang terlibat dalam kejadian itu berjaya diselamatkan lebih awal, manakala Hafizi ditemukan di dalam gua.
 
-Untuk rekod, AirBorneo memulakan penerbangan komersial antara Kuching dan Kuala Lumpur pada 20 Julai, disusuli penerbangan sulung ke Singapura pada 22 Julai 2026, bersempena sambutan Hari Sarawak 2026.
+Beliau berkata, pasukan penyelam Pasukan Penyelamat Di Air (PPDA) perlu menunggu keadaan arus yang sesuai sebelum menghampiri gua dan membawa keluar mangsa menggunakan pengusung dengan bantuan bot yang bersesuaian.
 
-Pada 13 November 2026, AirBorneo memperluas rangkaian penerbangannya ke Jakarta dan dijangka seterusnya ke Bangkok. – TVS
+“Yang boleh menghampiri mangsa hanyalah pasukan penyelam PPDA kami untuk ke lokasi, dengan membawa peralatan yang sesuai bagi mengeluarkan mangsa dari gua.
+
+“Objektif kami ketika itu hanya untuk membawa mangsa keluar apabila keadaan arus lebih tenang kerana kami juga tidak mahu membahayakan pasukan penyelamat,” katanya.
+
+Mayat Hafizi kemudian dihantar ke Hospital Umum Sarawak untuk proses bedah siasat. Operasi SAR yang melibatkan pelbagai agensi penyelamat turut ditamatkan selepas penemuan mangsa terakhir itu, menurut laporan RTM.
+
+Dalam kejadian itu, tiga beradik berkenaan dipercayai sedang mengambil pukat di laut sebelum bot yang dinaiki mereka karam akibat dipukul ombak.
+
+Dua lagi mangsa, Mahyan Maas, 38, dan Mohd Royhiemie Maas, 36, berjaya dibawa keluar lebih awal sebelum Hafizi ditemukan. – TVS
 
 
 ---
@@ -368,7 +376,7 @@ Pada 13 November 2026, AirBorneo memperluas rangkaian penerbangannya ke Jakarta 
 
 *2026-12-24 09:04｜Wee Sing Chia*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-KPN-KENYATAAN.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-KPN-KENYATAAN.jpg&q=75"></div>
 
 （吉隆坡24日讯）针对马来西亚边境管制与保护机构（AKPS）前总监拿督斯里莫哈末苏海里所发出的停职令，并不属于惩罚，也不代表已裁定他涉及任何罪行。全国总警长丹斯里莫哈末卡立解释，这项行动属于公务纪律管理程序中的行政措施。
 
@@ -390,7 +398,7 @@ Pada 13 November 2026, AirBorneo memperluas rangkaian penerbangannya ke Jakarta 
 
 *2026-12-24 08:35｜Mui Chin Tay*
 
-<div align="center"><img src="https://i0.wp.com/www.tvsarawak.my/wp-content/uploads/2026/08/AFP__20260819__C62R99D__v1__HighRes__UsPoliticsTrump-1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.tvsarawak.my%2Fwp-content%2Fuploads%2F2026%2F08%2FAFP__20260819__C62R99D__v1__HighRes__UsPoliticsTrump-1.jpg&q=75"></div>
 
 （棕榈滩24日讯）美国总统特朗普签署获得两党支持的《2026年农业法案》，将各项农业计划延长5年，同时暂缓落实涉及数百万美国民众的粮食援助新规定。
 
@@ -416,7 +424,7 @@ Pada 13 November 2026, AirBorneo memperluas rangkaian penerbangannya ke Jakarta 
 
 *2026-12-24 08:27｜Mui Chin Tay*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-RIBUT.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-RIBUT.jpg&q=75"></div>
 
 （民都鲁24日讯）民都鲁昨午遭强风吹袭，相关视频在社交媒体广泛流传。大马气象局证实，这是由局部雷雨引发的小型龙卷风现象。
 
@@ -444,7 +452,7 @@ Pada 13 November 2026, AirBorneo memperluas rangkaian penerbangannya ke Jakarta 
 
 *2026-12-24 08:22｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-24T145858.595.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-24T145858.595.jpg&q=75"></div>
 
 （吉隆坡24日讯）巫统副主席拿督斯里佐哈里阿都甘尼率先表态，宣布将遵从国家元首苏丹依布拉欣陛下的谕令，继续留在联邦政府任职。
 
@@ -470,7 +478,7 @@ Pada 13 November 2026, AirBorneo memperluas rangkaian penerbangannya ke Jakarta 
 
 *2026-12-24 05:12｜Wee Sing Chia*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-KUCHING-JBPM-MAYAT.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-KUCHING-JBPM-MAYAT.jpg&q=75"></div>
 
 （古晋24日讯）在山都望丹绒瑟邦水域发生的沉船事故中，最后一名遇难者，34岁的哈菲兹证实身亡。其遗体于今早约10时成功从丹绒瑟邦附近的一处洞穴中移出。
 
@@ -502,7 +510,7 @@ Pada 13 November 2026, AirBorneo memperluas rangkaian penerbangannya ke Jakarta 
 
 *2026-12-24 04:00｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-FB-SULTANIBRAHIM-TITAH-02.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-FB-SULTANIBRAHIM-TITAH-02.jpg&q=75"></div>
 
 （吉隆坡24日讯）国家元首苏丹依布拉欣陛下谕令联邦政府全体部长和副部长继续留任，以确保国家政局稳定，维持政府正常运作。
 

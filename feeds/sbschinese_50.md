@@ -1412,7 +1412,7 @@ QantasLink 行政總裁 Mark Dal Pra 表示，航空公司已安排超過 1,000 
 
 Published 23 December 2026 10:34 am
 
-Updated 1 day ago, 2:04 pm
+Updated 2 days ago, 2:04 pm
 
 維州連日經歷極端高溫後，緊急服務部門希望，巴拉瑞特 (Ballarat) 以南的林火已度過最嚴峻階段。
 

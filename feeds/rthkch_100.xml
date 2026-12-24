@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2026-12-24T22:02:00+08:00</updated>
+  <updated>2026-12-24T22:49:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,9 +11,35 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882763-20261224.htm</id>
+    <title>美股三大指數初段升近1%</title>
+    <updated>2026-12-24T22:49:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882763_1_20261224224720.jpg&q=75"/>
+</p>
+<p>道瓊斯指數較早時報50412點，升306點，升幅0.61%。（新華社資料圖片）
+</p>
+<p>紐約股市初段上升。 道瓊斯指數較早時報50412點，升306點，升幅0.61%。 納斯達克指數報25197點，升168點，升幅0.67%。 標準普爾500指數報7417點，升39點，升幅0.53%。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882763-20261224.htm"/>
+    <summary>紐約股市初段上升。 道瓊斯指數較早時報50412點，升306點，升幅0.61%。 納斯達克指數報25197點，升168點，升幅0.67%。 標準普爾500指數報7417點，升39點，升幅0.53%。 編輯：羅煒皓</summary>
+    <published>2026-12-24T22:49:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882759-20261224.htm</id>
+    <title>董軍會見沙特國防大臣　稱雙方應推動兩軍關係提質增效</title>
+    <updated>2026-12-24T22:39:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882759_1_20261224230031.jpg&q=75"/>
+</p>
+<p>國防部長董軍在北京會見到訪的沙特阿拉伯國防大臣哈立德。 董軍說，近年中沙兩國關係的廣度深度持續拓展。雙方應以中沙建立全面戰略伙伴關係10周年為契機，推動兩軍關係提質增效。中方將秉持國家主席習近平提出的一系列倡議主張，繼續為恢復中東地區和平安寧發揮建設性作用。 哈立德表示，中國是沙特非常重要、值得信賴的伙伴。沙方願同中方加強兩軍戰略溝通，深化友好交流與務實合作，感謝中方為維護地區和平穩定發揮重要作用。 編輯︰張萬燕
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882759-20261224.htm"/>
+    <summary>國防部長董軍在北京會見到訪的沙特阿拉伯國防大臣哈立德。 董軍說，近年中沙兩國關係的廣度深度持續拓展。雙方應以中沙建立全面戰略伙伴關係10周年為契機，推動兩軍關係提質增效。中方將秉持國家主席習近平提出的一系列倡議主張，繼續為恢復中東地區和平安...</summary>
+    <published>2026-12-24T22:39:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882761-20261224.htm</id>
     <title>粉嶺有私家車冒煙起火無人受傷　初步相信涉及電池過熱</title>
-    <updated>2026-12-24T22:02:00+08:00</updated>
+    <updated>2026-12-24T14:02:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882761_1_20261224220520.jpg&q=75"/>
 </p>
 <p>粉嶺安居街下午有私家車冒煙起火，初步相信涉及電池過熱。（港台圖片）
@@ -69,12 +95,8 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882752-20261224.htm</id>
     <title>尖沙咀人頭湧湧旅客稱聖誕氣氛濃厚　有市民稱留港消費刺激經濟</title>
-    <updated>2026-12-24T14:43:40.761101+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882752_3_20261224204320.jpg&q=75"/>
-</p>
-<p>不少市民旅客趁平安夜外出歡度聖誕。在尖沙咀一帶人頭湧湧。（鍾家銘攝）
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882752_4_20261224204355.jpg&q=75"/>
+    <updated>2026-12-24T15:13:50.575781+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882752_4_20261224204355.jpg&q=75"/>
 </p>
 <p>文化中心、藝術館等設光影表演，並播放聖誕音樂。（任浩鋒攝）
 </p>
@@ -1355,33 +1377,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1882629-20261223.htm"/>
     <summary>行政長官李家超表示，很高興看到香港特區首名載荷專家黎家盈，今天出席國務院新聞辦公室在北京舉行的中外記者見面會，在會上分享其參與國家載人航天工程的深切體會。他與廣大香港市民一樣，深感自豪和鼓舞。祝願黎家盈早日完成恢復期，並期望她回港後分享更多...</summary>
     <published>2026-12-23T21:01:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882628-20261223.htm</id>
-    <title>香港網絡安全事故協調中心籲企業及機構慎防長假期間的網絡攻擊</title>
-    <updated>2026-12-24T07:34:59.033591+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882628_2_20261223215412.jpg&q=75"/>
-</p>
-<p>中心表示，騙徒可能利用外洩的姓名、電話號碼、電郵地址、職位或交易紀錄等資料，冒充不同機構發送高度個人化的「精準釣魚」訊息。（港台圖片）
-</p>
-<p>聖誕及新年假期將至，香港網絡安全事故協調中心提醒，企業及機構慎防聖誕及新年長假期間的網絡攻擊。 中心提醒企業及機構，在假期期間應持續密切監察及妥善管理其資訊系統及網絡，保持高度警覺，檢視並加強現有的網絡保安措施，以及作出適當安排，確保在假期期間能及時偵測、調查及應對網絡安全事故，保障資訊系統安全並維持業務正常運作。 中心表示，有鑑於近期接連發生資料外洩事件，騙徒可能利用外洩的姓名、電話號碼、電郵地址、職位或交易紀錄等資料，冒充不同機構發送高度個人化的「精準釣魚」訊息，令騙局更具可信性，市民應慎防相關釣魚訊息。即使訊息載有真實的個人資料或訂單資料，也不代表發訊者可信。如訊息要求收件人點擊連結、開啟附件、登入帳戶、付款，或提供密碼及一次性驗證碼，切勿倉促行動，應透過官方網站、官方應用程式或已知的聯絡方式獨立核實。 中心說，企業及機構亦應提醒員工提高警覺，切勿開啟可疑附件或點擊來歷不明的連結，同時應加強監察異常登入活動、完善假期期間的事故應變安排，並提醒員工慎防冒充管理層、同事或供應商的高度個人化「精準釣魚」訊息，並應特別加強對外開放系統及網站的保安。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882628-20261223.htm"/>
-    <summary>聖誕及新年假期將至，香港網絡安全事故協調中心提醒，企業及機構慎防聖誕及新年長假期間的網絡攻擊。 中心提醒企業及機構，在假期期間應持續密切監察及妥善管理其資訊系統及網絡，保持高度警覺，檢視並加強現有的網絡保安措施，以及作出適當安排，確保在假期...</summary>
-    <published>2026-12-23T20:35:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882627-20261223.htm</id>
-    <title>高市早苗稱來年度預算規模151.7萬億日圓　連續三年創新高</title>
-    <updated>2026-12-24T07:34:59.033591+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882627_1_20261223202106.jpg&q=75"/>
-</p>
-<p>日本政府編制的2027年度預算案總額，連續三年創新高。(路透社)
-</p>
-<p>日本首相高市早苗表示，政府編制的2027年度預算案的一般會計財政支出總額預計為151.7萬億日圓，較2026年度高出近30萬億日圓，連續三年創新高。 預算案將於本月25日由日本內閣會議正式敲定。 由於高市政府主張「負責任的積極財政」，預計中央政府多個部門的財政支出規模都將創新高。經濟產業省在新設的「強大富裕日本投資框架」總額預計達到近6萬億日圓。防衛省預算將達到創新高的逾13萬億日圓。 高市早苗說，2027財政年度日本稅收總額預計將接近100萬億日圓。消費稅、所得稅和法人稅三大核心稅種收入均將有所增加。此外，日本政府將把新年度國債發行總規模控制在39.5萬億日圓，與本年度基本持平。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882627-20261223.htm"/>
-    <summary>日本首相高市早苗表示，政府編制的2027年度預算案的一般會計財政支出總額預計為151.7萬億日圓，較2026年度高出近30萬億日圓，連續三年創新高。 預算案將於本月25日由日本內閣會議正式敲定。 由於高市政府主張「負責任的積極財政」，預計中...</summary>
-    <published>2026-12-23T20:21:00+08:00</published>
   </entry>
 </feed>
