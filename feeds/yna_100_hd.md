@@ -1,3 +1,29 @@
+### 韩大法院终审裁定SK会长崔泰源向前妻分割9440亿韩元
+
+*2026-12-24 11:36｜尹洪京*
+
+韩联社首尔12月24日电 韩国大法院（最高法院）24日驳回SK集团会长崔泰源就与其前妻、美术馆“蝴蝶艺术中心”馆长卢素英的离婚财产分割案重审结果提起的上诉。至此，两人持续‌9年多‌的法律纠纷正式落幕。
+
+随着大法院驳回上诉，该案二审重审判决发生法律效力。据此，崔泰源须以现金形式向卢素英支付9440亿韩元（约合人民币47亿元）分割款。自判决生效次日起至款项付清之日止，崔泰源还需按年利率5%向卢素英支付逾期利息，折算下来每年472亿韩元、每天约1.3亿韩元。
+
+卢素英是已故前总统卢泰愚之女，崔泰源和卢素英于1988年9月结婚，育有三名子女。自崔泰源2017年提出离婚调解申请以来，双方诉讼纠纷持续9年多后终于落幕。（完）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/07/24/PYH2026072410120001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：崔泰源（左）和卢素英 韩联社</em></p>
+
+崔泰源卢素英离婚财产分割案将重新接受大法院审理
+
+SK掌门崔泰源离婚财产分割案能否终结即将见分晓
+
+详讯：韩法院裁定SK会长向前妻分割9440亿韩元身家
+
+韩法院裁定SK会长崔泰源向前妻分割9440亿韩元身家
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F24%2FMYH20261224003700038_P1.jpg&q=75"></div><p align="center"><em>韩美或在战权移交完成后更新作战计划</em></p>
+
+韩大法院终审裁定SK会长崔泰源向前妻分割9440亿韩元
+
+
+---
 ### 韩今年前11月接待外国游客2115万 同比增21.4%
 
 *2026-12-24 11:09｜边龙珠*
@@ -10,7 +36,7 @@
 
 另外，今年前11个月，外国人在韩旅游相关刷卡消费额为19.9056万亿韩元（约合人民币999亿元），同比大增44.7%，创下历史新高。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F22%2FPYH2026112204630001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：首尔明洞 韩联社</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/22/PYH2026112204630001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：首尔明洞 韩联社</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F24%2FMYH20261224003700038_P1.jpg&q=75"></div><p align="center"><em>韩美或在战权移交完成后更新作战计划</em></p>
 
@@ -24,7 +50,7 @@
 
 大声表示，希望能把国内外粉丝的厚爱转化为对世界各地弱势群体的帮助，愿这份分享能带去一丝温暖。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2023%2F12%2F20%2F43%2FPCM20231220000243505_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/cms/2023/12/20/43/PCM20231220000243505_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：大声 韩联社/RND Company供图（图片严禁转载复制）
 
@@ -52,7 +78,7 @@ BIGBANG大声向高丽大学医疗院捐款100万元
 
 双方商定，下月在华盛顿举行会晤，就有关韩美关系主要事宜、韩半岛无核化等朝鲜和朝核问题、地区和国际问题等两国共同关注的各种事宜进行深入讨论。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F24%2FACK20261224000700881_01_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/24/ACK20261224000700881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：任雄淳 外交部供图（图片严禁转载复制）
 
@@ -72,7 +98,7 @@ BIGBANG大声向高丽大学医疗院捐款100万元
 
 SK海力士认为，随着AI应用领域迅速扩大，除半导体、数据中心等现有AI基础设施外，机器人、自动驾驶等各种产业也不断出现新的投资机会，公司据此作出上述决定。SK海力士相关人士表示，公司将持续推进投资、落实既有的股东回报政策，推动投资成果转化为中长期企业价值提升。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F10%2F28%2FPYH2026102808720006100_P4.jpg&q=75"></div><p align="center"><em>资料图片：SK海力士总部大楼 韩联社</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/10/28/PYH2026102808720006100_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：SK海力士总部大楼 韩联社</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F24%2FMYH20261224003700038_P1.jpg&q=75"></div><p align="center"><em>韩美或在战权移交完成后更新作战计划</em></p>
 
@@ -136,7 +162,7 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 
 韩联社首尔12月24日电 韩国多所高校学生23日举行大规模集会，谴责国会弹劾大法院（最高法院）院长曹喜大。学生们当天下午从首尔新村出发，游行至国会前，并于晚间结束集会。在历时约6小时的集会和游行中未发生特别的冲突。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122323500001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122323500001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月23日，在首尔新村，大学生们准备游行前往国会。 韩联社
 
@@ -146,11 +172,11 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 
 另外，在游行之前，联合行动发表题为《民主不该是这样》的联合宣言文，共32所大学总学生会参与。声明指出，将此次弹劾定性为不满判决结果而实施的政治报复，国会不是大法院的上级机构，议席多少不能成为判断法院审判结果的标准。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F24%2FACK20261224000200881_04_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/24/ACK20261224000200881_04_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 高丽大学毕业生向师弟师妹们提供的餐车 韩联社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122321480001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122321480001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月23日晚，在首尔西大门区的延世路，“捍卫民主宪政秩序全国大学总学生会联合行动”举行游行前的预备集会活动。 韩联社
 
@@ -176,7 +202,7 @@ zhanglili456@yna.co.kr
 
 另外，尹锡悦指示向朝鲜平壤投放无人机案二审于12月4日宣判，尹锡悦被判有期徒刑23年，较一审判决减少7年。尹锡悦妨害执行拘留案已终审获刑7年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F02%2F19%2FPYH2026021916720001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/02/19/PYH2026021916720001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：尹锡悦 韩联社/首尔中央地方法院供图（图片严禁转载复制）
 
@@ -188,7 +214,7 @@ zhanglili456@yna.co.kr
 
 在出口飘红推动经济增长、韩元走强等利好推动下，今年韩国人均国民总收入（GNI）有望突破4万美元。韩国副总理兼财政经济部长官李炯日12月2日表示，人均国民总收入有望突破4万美元，预计韩国将成为全球第六个跻身“5040俱乐部”的国家。所谓“5040俱乐部”是指人口5000万以上、人均国民总收入破4万美元的国家，美国、德国、英国、法国和意大利已位列其中。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216004000881_01_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/16/ACK20261216004000881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：11月19日，在首尔江南区的韩国国际会展中心（COEX）广场，韩国贸易协会员工纪念韩国年度累计出口破1万亿美元大关。 韩联社/韩国贸易协会供图（图片严禁转载复制）
 
@@ -202,7 +228,7 @@ zhanglili456@yna.co.kr
 
 此举在司法及社会各界引发强烈反弹。继全国法官代表会议和全国法院院长会议后，各级法院法官会议相继发表声明，谴责此举侵犯司法独立。律师、法学院师生纷纷发声批评其破坏三权分立原则。各大院校学生们纷纷加入集体发声反对的行列。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216004000881_06_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/16/ACK20261216004000881_06_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：曹喜大 韩联社（图片严禁转载复制）
 
@@ -212,7 +238,7 @@ zhanglili456@yna.co.kr
 
 保障尖端产业的水电供应问题有待解决，央地政府正联合相关机构组建工作组制定解决方案。环保团体则提出反对，认为相关项目有违国家温室气体减排目标。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F06%2F30%2FPYH2026063017840001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/06/30/PYH2026063017840001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：李在明（右二）在全南光州参观AI半导体展 韩联社（图片严禁转载复制）
 
@@ -254,7 +280,7 @@ zhanglili456@yna.co.kr
 
 得益于AI革命带来的半导体超级周期、政府政策，KOSPI仅在上半年就累计上涨101.14%，位居全球主要股指之首。然而，受AI泡沫论抬头和高息负担等因素叠加的影响，股市自下半年起出现剧烈震荡，政府推出的杠杆ETF产品‌被指‌加剧了市场波动。8月至9月，KOSPI险守6000点关口，10月一度跌破5000点，此后虽重新站上该点位，但下半年累计降幅在全球主要股指居首。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216004000881_03_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/16/ACK20261216004000881_03_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：6月22日，在韩亚银行总交易大厅，电子屏显示KOSPI收盘价。 韩联社（图片严禁转载复制）
 
@@ -342,7 +368,7 @@ lizhengyun@yna.co.kr
 
 惠誉积极评价人工智能（AI）主导韩国经济保持稳健增长，出口表现良好，以及坚实的对外健全性。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2021%2F07%2F27%2F22%2FPCM20210727000022990_P4.jpg&q=75"></div><p align="center"><em>资料图片 韩联社</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/cms/2021/07/27/22/PCM20210727000022990_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片 韩联社</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F24%2FMYH20261224003700038_P1.jpg&q=75"></div><p align="center"><em>韩美或在战权移交完成后更新作战计划</em></p>
 
@@ -382,7 +408,7 @@ lizhengyun@yna.co.kr
 
 韩联社首尔12月23日电 韩国约5000名学生和市民23日在首尔新村举行大规模集会，抗议国会通过大法院（最高法院）院长曹喜大弹劾案，呼吁捍卫司法独立与三权分立原则。集会结束后，参加者向国会方向游行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F23%2FACK20261223003600881_07_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/23/ACK20261223003600881_07_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月23日，在首尔新村，韩国学生和市民举行大规模集会，抗议国会通过大法院（最高法院）院长曹喜大弹劾案。 韩联社
 
@@ -392,13 +418,13 @@ lizhengyun@yna.co.kr
 
 自本月10日韩国国会通过曹喜大弹劾案以来，高丽大学、中央大学、釜山大学、延世大学、首尔大学、梨花女子大学等多所高校学生会相继通过决议，谴责曹喜大被弹劾。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F23%2FACK20261223003600881_05_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/23/ACK20261223003600881_05_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月23日，韩国学生和市民行进，抗议国会通过大法院（最高法院）院长曹喜大弹劾案。 韩联社
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223017800038_P1.jpg&q=75"></div><p align="center"><em>韩国大学生反对弹劾最高院长集会游行和平结束</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F24%2FMYH20261224003700038_P1.jpg&q=75"></div><p align="center"><em>韩美或在战权移交完成后更新作战计划</em></p>
 
 
 ---
@@ -414,7 +440,7 @@ lizhengyun@yna.co.kr
 
 饮食方面，以“K-Tasting”为主题的丰富多彩的体验互动将在大田和釜山等地举行，积极吸引外国人游客；体验方面，将举行爬山、跑步和桑拿等展现韩国人日常生活的体验活动。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122312440001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122312440001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月23日，在首尔明洞，“2027韩国购物季”活动开幕式举行。图为韩国文化体育观光部长官姜由祯（左三）和韩国访韩年委员会委员长、新罗酒店社长李富真（右三）等人士合影留念。 韩联社
 
@@ -442,7 +468,7 @@ lizhengyun@yna.co.kr
 
 韩国国家数据处23日发布的“2026年10月人口动向”资料显示，今年前10个月出生人口达到24.3万人，同比增加13.9%，出生人口规模创2019年以来同期最高水平，同比增幅创1981年相关统计启动以来最高纪录。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F23%2FACK20261223002500881_01_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/23/ACK20261223002500881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：由上到下依次为韩国银行、NH农协银行、KOTRA标志 韩联社
 
@@ -456,7 +482,7 @@ lizhengyun@yna.co.kr
 
 韩联社首尔12月23日电 韩国食品公司三养食品23日表示，当天在中国浙江省嘉兴市经济技术开发区举行嘉兴工厂竣工仪式。这是三养食品首座海外工厂。工厂将于明年1月正式投产，生产的产品将全部供应中国市场。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F23%2FACK20261223002400881_01_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/23/ACK20261223002400881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 三养食品嘉兴工厂竣工仪式 三养食品供图（图片严禁转载复制）
 
@@ -464,7 +490,7 @@ lizhengyun@yna.co.kr
 
 数据显示，三养食品中国分公司销售额从2024年的4110亿韩元增至去年的5804亿韩元。今年前三个季度累计销售额达5563亿韩元，较去年同期增长28.7%。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F23%2FACK20261223002400881_02_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/23/ACK20261223002400881_02_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 三养食品嘉兴工厂 三养食品供图（图片严禁转载复制）
 
@@ -482,7 +508,7 @@ lizhengyun@yna.co.kr
 
 此前，首尔中央地方法院独任法官和部长法官于7日分别举行会议并发表联合立场文件称，坚决反对不当弹劾等政治企图动摇审判独立的根基。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121612130001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121612130001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：位于首尔市瑞草洞的首尔中央地方法院 韩联社
 
@@ -496,9 +522,7 @@ lizhengyun@yna.co.kr
 
 韩大学生团体今晚将游行至国会 反对弹劾最高院长
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223017800038_P1.jpg&q=75"></div>
-
-韩国大学生反对弹劾最高院长集会游行和平结束
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F24%2FMYH20261224003700038_P1.jpg&q=75"></div><p align="center"><em>韩美或在战权移交完成后更新作战计划</em></p>
 
 首尔中央地方法院开全体法官会议讨论曹喜大弹劾案
 
@@ -514,7 +538,7 @@ lizhengyun@yna.co.kr
 
 在韩国生活满意度方面，85%的受访者表示满意，同比上升3.8个百分点，自2011年开始相关调查以来创新高。对韩国生活表示满意的理由，41.1%回答“可享受自由生活”，占比最高。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F23%2FACK20261223001900881_01_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/23/ACK20261223001900881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：离朝人员支援财团发布的2026北乡民相关数据 韩联社/离朝人员支援财团供图
 
@@ -529,16 +553,6 @@ lizhengyun@yna.co.kr
 *2026-12-23 15:32｜中文新闻组*
 
 KOSDAQ收盘报740.53点，较前一交易日下跌3.74点。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F24%2FMYH20261224003700038_P1.jpg&q=75"></div><p align="center"><em>韩美或在战权移交完成后更新作战计划</em></p>
-
-
----
-### 股市收盘:KOSPI▲50.03
-
-*2026-12-23 15:32｜中文新闻组*
-
-KOSPI收盘报5223.44点，较前一交易日上升50.03点。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F24%2FMYH20261224003700038_P1.jpg&q=75"></div><p align="center"><em>韩美或在战权移交完成后更新作战计划</em></p>
 
@@ -562,6 +576,8 @@ KOSPI收盘报5223.44点，较前一交易日上升50.03点。
 
 资料图片：由上到下依次为韩国银行、NH农协银行、KOTRA标志 韩联社
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
+
 
 ---
 ### 韩美或在战权移交完成后更新作战计划
@@ -582,6 +598,8 @@ KOSPI收盘报5223.44点，较前一交易日上升50.03点。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122216990001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：韩国防长姜信哲 韩联社</em></p>
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
+
 
 ---
 ### 韩国国会向宪院提交最高院长弹劾案举证计划
@@ -600,6 +618,8 @@ KOSPI收盘报5223.44点，较前一交易日上升50.03点。
 
 12月22日，在首尔汝矣岛国会大楼，国会弹劾检控团与媒体记者座谈。 韩联社
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
+
 
 ---
 ### 韩总统府：韩美元首会谈推动双边关系获进展
@@ -615,6 +635,8 @@ KOSPI收盘报5223.44点，较前一交易日上升50.03点。
 就特朗普涉及撤军可能性的发言，该官员称，特朗普总统的意思并不是真正要撤离驻韩美军，而是出于商业逻辑作出相关发言，即在对韩出现巨额逆差的情况下不必进一步为韩方花费。这也是特朗普的固有话风。（完）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2025%2F12%2F24%2F48%2FPCM20251224000048990_P4.jpg&q=75"></div><p align="center"><em>资料图片：青瓦台 韩联社</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
 
 
 ---
@@ -633,6 +655,8 @@ KOSPI收盘报5223.44点，较前一交易日上升50.03点。
 资料图片：中共中央政治局委员、外交部长王毅 韩联社/联合采访团
 
 lizhengyun@yna.co.kr
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
 
 
 ---
@@ -656,6 +680,8 @@ lizhengyun@yna.co.kr
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左二）和美国战争部（国防部）部长赫格塞思（右二）举行会晤。 韩联社/国防部供图（图片严禁转载复制）
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
+
 
 ---
 ### 韩执政党党首：将同大学生就最高院长弹劾案进行沟通
@@ -674,6 +700,8 @@ lizhengyun@yna.co.kr
 
 12月22日，在国会，金民锡就多所高校将联合举行集会谴责大法院院长曹喜大弹劾案表明立场。 韩联社
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
+
 
 ---
 ### 韩执政党最高委员崔民熙被中止党员权利两年
@@ -691,6 +719,8 @@ lizhengyun@yna.co.kr
 12月21日，在国会，崔民熙出席共同民主党伦理审判院复审。 韩联社
 
 lizhengyun@yna.co.kr
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
 
 韩执政党最高委员崔民熙被中止党员权利两年
 
@@ -716,6 +746,8 @@ lizhengyun@yna.co.kr
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122115710001300_P4.jpg&q=75"></div>
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
+
 
 ---
 ### 韩总统府对最高院长遭弹劾引发舆情表示严重关切
@@ -740,6 +772,8 @@ lizhengyun@yna.co.kr
 
 韩执政党党首：倾听大学生对弹劾最高院长的意见
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
+
 韩总统府对最高院长遭弹劾引发舆情表示严重关切
 
 
@@ -762,6 +796,8 @@ lizhengyun@yna.co.kr
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F08%2F10%2FPYH2026081006000001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：郑缤娜 韩联社</em></p>
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
+
 
 ---
 ### 民调：李在明施政好评率首次跌破30%
@@ -781,6 +817,8 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122100860001300_P4.jpg&q=75"></div>
 
 资料图片：12月21日，在京畿道城南市的首尔机场，韩国总统李在明（右二）和夫人金惠景结束美国、秘鲁之行后回国，同前来迎接的人士握手交谈。 韩联社
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
 
 
 ---
@@ -802,6 +840,8 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 12月21日，在京畿道城南市的首尔机场，李在明（左）和夫人金惠景结束美国、秘鲁之行后回国。 韩联社
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
+
 
 ---
 ### 韩执政党党首：倾听大学生对弹劾最高院长的意见
@@ -822,6 +862,8 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 金民锡认为，在弹劾审判过程中，国民将能了解到更多争点和事实真相，舆情会随之发生变化。（完）
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
+
 
 ---
 ### 李在明结束美国、秘鲁之行启程回国
@@ -839,6 +881,8 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 当地时间12月19日，在美国佛罗里达州迈阿密国际机场，韩国总统李在明（右）和夫人金惠景在总统专机“空军一号”舷梯上向送行人群致意。 韩联社
 
 韩青瓦台：韩美元首暂无计划借会谈之机打高球
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
 
 
 ---
@@ -859,6 +903,8 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 韩情报机构首长被提名人回应在华任职经历争议
 
 韩国情报首长人选：推动中方为缓和半岛紧张局势发挥作用
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
 
 
 ---
@@ -889,6 +935,8 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 魏圣洛表示，双方通过此次会谈检查韩美同盟面临的问题，并就互利发展方案进行坦诚交流，具有重要意义。政府将与美方保持沟通，致力于推动韩美同盟发展，维护韩半岛和平。（完）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121902200001300_P4.jpg&q=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
 
 
 ---
@@ -928,6 +976,8 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121902230001300_P4.jpg&q=75"></div>
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
+
 
 ---
 ### 朝鲜去年经济增速保三 韩朝GDP相差56倍
@@ -949,6 +999,8 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 粮食产量同比增长2.3%，为489万吨，较韩国多出75万吨。其中大米产量同比增长4.5%，达225万吨，为韩国的63.5%水平。
 
 人口方面，朝鲜总人口为2594万人，约为韩国（5182万人）的一半。韩朝人口总量为7776万人。朝鲜总和生育率为1.59，较韩国高出0.79。朝鲜男女预期寿命分别为72.8岁和79.1岁，较韩国分别短8.4岁和7.8岁。（完）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
 
 
 ---
@@ -976,6 +1028,8 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122201230004200_P4.jpg&q=75"></div>
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
+
 
 ---
 ### 朝鲜劳动党九届三中全会实施党政军高层人事调整
@@ -998,21 +1052,17 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 资料图片：朴正天 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
+
 
 ---
-### 韩国高粱酒进口额创26年新高 价格走高成主因
+### 股市收盘:KOSPI▲50.03
 
-*2026-12-22 10:47｜刘羽安*
+*2026-12-23 15:32｜中文新闻组*
 
-韩联社首尔12月22日电 今年以来，韩国高粱酒进口量降至12年来最低，但进口额创下2000年以来新高。
+KOSPI收盘报5223.44点，较前一交易日上升50.03点。
 
-据韩国关税厅（海关）22日公布的数据，今年1月至11月，韩国高粱酒进口额为1747万美元，较去年同期的1625万美元增长7.5%。以前11个月为准，今年高粱酒进口额创2000年以来26年间新高。同期，高粱酒进口量为5833吨，较去年同期的6052吨减少3.6%。自2022年达到7044吨后，高粱酒进口量已连续4年下降，今年降至2014年以来的最低水平。
-
-进口量减少而进口额增加，主要是由于进口单价上涨。高粱酒平均进口单价由去年同期的每公斤2.69美元升至今年的2.99美元，涨幅达11.5%。这一价格为2000年以来最高水平，是10年前（每公斤1.08美元）的2.8倍。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2025%2F06%2F26%2FPYH2025062616260001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：中国白酒 韩联社</em></p>
-
-韩国高粱酒进口额创26年新高 价格走高成主因
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
 
 
 ---
@@ -1021,6 +1071,8 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 *2026-12-23 15:30｜中文新闻组*
 
 韩元对美元汇率报1338.9，较前一交易日上升0.4韩元。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
 
 15：30外汇汇率:1美元=1338.9韩元
 
@@ -1032,6 +1084,8 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 KOSPI开盘报5200.64点，较前一交易日上升27.23点。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
+
 
 ---
 ### 股市开盘:KOSDAQ▲1.38
@@ -1039,6 +1093,8 @@ KOSPI开盘报5200.64点，较前一交易日上升27.23点。
 *2026-12-23 09:01｜中文新闻组*
 
 KOSDAQ开盘报745.65点，较前一交易日上升1.38点。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
 
 
 ---
@@ -1064,6 +1120,8 @@ SK海力士在美举行HBM先进封装厂动工仪式
 
 SK海力士二季度营业利润同比增557.2%再创新高
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
+
 
 ---
 ### 韩青年年均收入近16万元 约为中老年人群体七成
@@ -1080,6 +1138,8 @@ SK海力士二季度营业利润同比增557.2%再创新高
 
 资料图片：一名求职者观看招聘信息公告栏。 韩联社
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
+
 韩青年年均收入近16万元 约为中老年人群体七成
 
 
@@ -1090,6 +1150,8 @@ SK海力士二季度营业利润同比增557.2%再创新高
 
 KOSDAQ收盘报744.27点，较前一交易日下跌14.92点。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
+
 
 ---
 ### 股市收盘:KOSPI▼116.93
@@ -1098,6 +1160,8 @@ KOSDAQ收盘报744.27点，较前一交易日下跌14.92点。
 
 KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
+
 
 ---
 ### 15：30外汇汇率:1美元=1339.3韩元
@@ -1105,6 +1169,8 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 *2026-12-22 15:31｜中文新闻组*
 
 韩元对美元汇率报1339.3，较前一交易日下跌6.9韩元。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
 
 15：30外汇汇率:1美元=1339.3韩元
 
@@ -1128,6 +1194,8 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 12月22日，在中央政府首尔办公楼，李炯日（左三）介绍“2027年度经济政策方向”等。 韩联社
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
+
 
 ---
 ### 韩产业部长：力求阿拉斯加LNG项目具备商业合理性
@@ -1146,6 +1214,26 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F20%2FPYH2026112008390001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：金正官 韩联社</em></p>
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
+
+
+---
+### 韩国高粱酒进口额创26年新高 价格走高成主因
+
+*2026-12-22 10:47｜刘羽安*
+
+韩联社首尔12月22日电 今年以来，韩国高粱酒进口量降至12年来最低，但进口额创下2000年以来新高。
+
+据韩国关税厅（海关）22日公布的数据，今年1月至11月，韩国高粱酒进口额为1747万美元，较去年同期的1625万美元增长7.5%。以前11个月为准，今年高粱酒进口额创2000年以来26年间新高。同期，高粱酒进口量为5833吨，较去年同期的6052吨减少3.6%。自2022年达到7044吨后，高粱酒进口量已连续4年下降，今年降至2014年以来的最低水平。
+
+进口量减少而进口额增加，主要是由于进口单价上涨。高粱酒平均进口单价由去年同期的每公斤2.69美元升至今年的2.99美元，涨幅达11.5%。这一价格为2000年以来最高水平，是10年前（每公斤1.08美元）的2.8倍。（完）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2025/06/26/PYH2025062616260001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：中国白酒 韩联社</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
+
+韩国高粱酒进口额创26年新高 价格走高成主因
+
 
 ---
 ### 股市开盘:KOSPI▼28.71
@@ -1153,6 +1241,8 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 *2026-12-22 09:02｜中文新闻组*
 
 KOSPI开盘报5261.63点，较前一交易日下跌28.71点。
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
 
 
 ---
@@ -1168,6 +1258,8 @@ KOSPI开盘报5261.63点，较前一交易日下跌28.71点。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F25%2FPYH2026112509450001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：儿童用品卖场 韩联社</em></p>
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
+
 
 ---
 ### 韩大学生团体今晚将游行至国会 反对弹劾最高院长
@@ -1180,7 +1272,7 @@ KOSPI开盘报5261.63点，较前一交易日下跌28.71点。
 
 联合行动计划于当晚8时至9时30分从新村出发，经西江大桥，游行至汝矣岛国会议事堂站。届时，若有毕业生和普通市民加入，游行规模可能进一步扩大。警方将于当天下午2时至晚9时对新村延世路实施交通管制，禁止车辆通行。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122300190001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122300190001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：12月23日，在首尔大学，学生大会表决通过关于谴责国会弹劾大法院院长曹喜大的决议，学生们欢呼庆祝。 韩联社
 
@@ -1196,6 +1288,8 @@ KOSPI开盘报5261.63点，较前一交易日下跌28.71点。
 
 韩又有多所高校学生会通过决议谴责最高院长被弹劾
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
+
 韩大学生团体今晚将游行至国会 反对弹劾最高院长
 
 
@@ -1206,7 +1300,7 @@ KOSPI开盘报5261.63点，较前一交易日下跌28.71点。
 
 韩联社首尔、大田12月23日电 据韩国气象厅消息，22日晚11时58分左右，忠清南道舒川郡以东9公里处发生3.6级地震。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F12%2F23%2F02%2FPCM20261223000002990_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/cms/2026/12/23/02/PCM20261223000002990_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：图为忠清南道舒川郡韩山面，图文无关。 韩联社
 
@@ -1216,9 +1310,11 @@ KOSPI开盘报5261.63点，较前一交易日下跌28.71点。
 
 此次地震与上月17日发生在庆尚北道尚州市西北22公里处的地震震级相同，均为今年韩半岛及周边海域发生的最高震级地震。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F23%2FACK20261223000200881_01_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/23/ACK20261223000200881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 震中位置示意图 气象厅供图（图片严禁转载复制）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
 
 
 ---
@@ -1248,6 +1344,8 @@ KOSPI开盘报5261.63点，较前一交易日下跌28.71点。
 
 2026年12月17日韩国主要报纸头条新闻
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
+
 2026年12月23日韩国主要报纸头条新闻
 
 
@@ -1271,6 +1369,8 @@ KOSPI开盘报5261.63点，较前一交易日下跌28.71点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122224030001300_P4.jpg&q=75"></div>
 
 12月22日，首尔大学学生会召开学生大会，讨论大法院院长弹劾事态。 韩联社
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
 
 
 ---
@@ -1308,6 +1408,8 @@ KOSPI开盘报5261.63点，较前一交易日下跌28.71点。
 
 2025年 韩国太空新创公司INNOSPACE研制的运载火箭“韩光-NANO”号正常发射升空，但因箭体异常而坠落。这是韩国民营企业首次执行商业发射任务。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
+
 
 ---
 ### 韩国5000名大学生明将集会反对弹劾最高院长
@@ -1325,6 +1427,8 @@ KOSPI开盘报5261.63点，较前一交易日下跌28.71点。
 12月22日，在庆熙大学门前，庆熙大学、首尔市立大学、韩国外国语大学的学生举行集会谴责弹劾大法院院长。 韩联社
 
 lizhengyun@yna.co.kr
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
 
 韩国5000名大学生明将集会反对弹劾最高院长
 
@@ -1356,47 +1460,7 @@ lizhengyun@yna.co.kr
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左）和美国战争部（国防部）部长赫格塞思举行会晤。 韩联社/国防部供图（图片严禁转载复制）
 
-
----
-### 韩最高院长就弹劾案证人范围向宪院提出异议
-
-*2026-12-22 16:50｜刘羽安*
-
-韩联社首尔12月22日电 韩国大法院（最高法院）院长曹喜大方面22日向负责审理弹劾案的宪法裁判所（宪法法院）提交弹劾案举证计划，主张不应将大法院法官及大法院审判研究员列为证人。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F22%2FACK20261222002300881_01_i_P4.jpg&q=75"></div>
-
-资料图片：大法院院长曹喜大 韩联社/联合采访团
-
-曹喜大代理律师团当天下午通过新闻资料公布上述内容。代理律师团表示，国会弹劾方要求传唤两类人员出庭作证并接受询问，一类是紧急戒严实施后参加大法院相关会议的法官，另一类是参与总统李在明涉嫌违反《公职选举法》一案审理工作的审判研究员。国会方面还在弹劾议决书中提出，应要求大法院提供相关资料。
-
-对此，代理律师团指出，就大法院会议、审判及其准备过程进行询问，本身就直接违反《宪法》第101条第1款等有关司法权独立、审判独立和法官身份保障的规定，宪法法院不应采纳相关证人申请。律师团还表示，国会方面的要求也违反《国政监查及调查法》第8条有关国会不得干预审理中案件的规定，以及《法院组织法》第65条有关审判合议过程不公开的规定。
-
-律师团还指出，国会方面声称有必要确认当时的会议记录，但在弹劾议决书中又引用了法院行政处处长在国会答询时所作的“并未制作会议记录”的说明。此外，国会方面甚至未能明确指出具体要传唤哪些证人。律师团强调，对违法行为作出一定程度的举证，是提出弹劾的前提。但申请方在不清楚大法院院长参与程度的情况下，打算通过在宪法法院审判庭上对证人进行询问来寻找弹劾理由，这不应被允许。
-
-另针对国会弹劾方所提六项弹劾理由之一的“长期未行使法官提名权及拒绝再次提名”，律师团表示，已向总统府和大法院法院行政处申请调取相关文件。（完）
-
-
----
-### 一中国人涉嫌在韩窃听军事通信被求刑7年
-
-*2026-12-22 16:27｜全寅庆*
-
-韩联社平泽12月22日电 涉嫌在韩国窃听韩美军事通信内容的一名中国人被求刑7年。韩国水原地方法院平泽分院刑事审判第二庭22日开庭审理中国人马某涉嫌窃听军事通信内容案，听取被告人最后...
-
-韩联社平泽12月22日电 涉嫌在韩国窃听韩美军事通信内容的一名中国人被求刑7年。
-
-韩国水原地方法院平泽分院刑事审判第二庭22日开庭审理中国人马某涉嫌窃听军事通信内容案，听取被告人最后陈述。水原地方公诉厅平泽分厅提出判处有期徒刑7年的量刑建议。
-
-被告人曾在中国人民解放军工作约40年，以中校军衔退役。其被指控自2024年3月至今年8月共13次在平泽、群山等地窃听军机与塔台之间的通信内容，因涉嫌一般利敌罪和违反《通信秘密保护法》于今年9月被提起公诉。
-
-经查发现，被告人将容量约14太字节（TB）的窃听资料储存到移动硬盘，并将此携带至中国。警方正在调查被告人将资料交给何人。
-
-被告人的律师在庭上表示，被告人承认罪行，并深刻反省。考虑到他在被羁押期间接受过手术，希望法院能酌情从轻处罚。被告人在最后陈述环节承认自己犯下的错误，并表示很后悔。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F12%2F17%2F09%2FPCM20261217000109061_P4.jpg&q=75"></div>
-
-资料图片：水原地方法院平泽分院 韩联社（图片严禁转载复制）
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
 
 
 ---
@@ -1419,6 +1483,8 @@ BTS智旻《Set Me Free Pt.2》Spotify播放量破5亿
 防弹少年团成为2026年Melon音乐奖六冠王
 
 防弹智旻《Who》Spotify播放量破25亿
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
 
 BTS智旻《Like Crazy》Spotify播放量破15亿
 
@@ -1443,6 +1509,8 @@ Lee Know JYP娱乐供图（图片严禁转载复制）
 SKZ成员I.N推个人单曲《NO RETURN》
 
 Stray Kids世巡加场 共在31城开46场
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
 
 SKZ成员Lee Know下月推首张个人专辑
 
@@ -1472,6 +1540,8 @@ SKZ成员Lee Know下月推首张个人专辑
 
 韩片《可能的爱》获波士顿影评人协会外语片奖
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
+
 韩片《可能的爱》斩获新墨西哥影评人协会奖四冠王
 
 
@@ -1496,6 +1566,8 @@ LE SSERAFIM《HOT》Spotify播放量破2亿
 
 LE SSERAFIM《Smart》MV播放量破2亿次
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
+
 LE SSERAFIM第二轮世巡圆满落幕
 
 
@@ -1519,6 +1591,8 @@ SM与腾讯音乐成立合资公司 将推出中国本土组合
 韩中日音乐平台下月携手推出全球K-POP榜单
 
 BIGBANG世巡台北站演出吸引约10万观众捧场
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
 
 
 ---
@@ -1564,6 +1638,8 @@ BIGBANG东京巨蛋演出现场 YG娱乐供图（图片严禁转载复制）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F18%2FACK20261218001200881_02_i_P4.jpg&q=75"></div><p align="center"><em>资料图片：朴宝剑 韩联社</em></p>
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
+
 
 ---
 ### 韩国K-POP专辑年销量时隔3年再破亿张
@@ -1592,6 +1668,8 @@ Circle Chart分析称，黑胶唱片（LP）和通过二维码或NFC芯片下载
 
 2026年1至11月K—POP专辑累计销量排行榜 Circle Chart供图（图片严禁转载复制）
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
+
 
 ---
 ### 朝鲜“我故乡”女足队下月赴美参加FIFA女足冠军杯
@@ -1616,6 +1694,8 @@ Circle Chart分析称，黑胶唱片（LP）和通过二维码或NFC芯片下载
 
 今年5月，“我故乡”女足队曾访韩参加2025—2026赛季亚足联女子冠军联赛，先后击败韩国水原FC女子足球队和日本日视东京绿茵美人队，夺得冠军。（完）
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
+
 
 ---
 ### Stray Kids发布新数字专辑
@@ -1638,6 +1718,8 @@ Stray Kids世巡加场 共在31城开46场
 
 Stray Kids釜山游宣传视频播放量破千万
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
+
 
 ---
 ### 演员朴宝剑连续两年被评选为“年度最闪耀艺人”
@@ -1656,6 +1738,8 @@ Stray Kids釜山游宣传视频播放量破千万
 
 zhanglili456@yna.co.kr
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
+
 演员朴宝剑连续两年被评选为“年度最闪耀艺人”
 
 
@@ -1673,6 +1757,8 @@ zhanglili456@yna.co.kr
 BTS智旻 BIGHIT MUSIC、奈飞供图（图片严禁转载复制）
 
 lizhengyun@yna.co.kr
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
 
 
 ---
@@ -1693,6 +1779,8 @@ BIGBANG表示，“我们9年前许下一定会再来的承诺，而现在终于
 BIGBANG将通过此轮世巡在全球20座城市共举办41场演唱会。他们还将于本月26日至27日在瑞穗PayPay福冈巨蛋举行演唱会，为日本四大巨蛋演出画上句号。（完）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216002200881_02_i_P4.jpg&q=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
 
 
 ---
@@ -1718,6 +1806,8 @@ BIGBANG将通过此轮世巡在全球20座城市共举办41场演唱会。他们
 
 详讯：韩片《可能的爱》荣膺洛杉矶影评人协会奖三冠王
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
+
 韩片《可能的爱》入围奥斯卡最佳国际影片短名单
 
 
@@ -1739,6 +1829,8 @@ BIGBANG将通过此轮世巡在全球20座城市共举办41场演唱会。他们
 韩片《可能的爱》获波士顿影评人协会外语片奖
 
 韩片《可能的爱》跻身《卫报》年度最佳电影榜单前五
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
 
 韩片《可能的爱》荣膺纽约在线影评人协会奖三冠王
 
@@ -1764,6 +1856,8 @@ NewJeans谐潾惠仁明年上半年以两人组回归
 
 NewJeans《Super Shy》Spotify播放量破9亿
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
+
 NewJeans《Ditto》Spotify播放量破10亿
 
 
@@ -1783,3 +1877,5 @@ NewJeans《Ditto》Spotify播放量破10亿
 IU世巡“A Known Person”宣传海报 EDAM娱乐供图（图片严禁转载复制）
 
 IU发行新单曲辑《Unknown Planet》
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>

@@ -1,218 +1,190 @@
-### 北市議會「藍白合」破局？　藍22人反對禮讓副議長 - 政治
+### 年末演唱會手舉不起來？小心「追星肩」找上門　就醫警訊一次看 - 生活
 
-*2026-12-24 10:00｜華視新聞網*
+*2026-12-24 10:50｜華視新聞網*
 
-北市議會「藍白合」破局？ 藍22人反對禮讓副議長
+年末演唱會手舉不起來？小心「追星肩」找上門 就醫警訊一次看
 
-台北市議會正副議長投票，25日就要登場，但藍白合作似乎亮起紅燈！代表國民黨角逐議長的市議員陳炳甫透露，經過私下徵詢黨團意向，有22個人反對將副議長禮讓給民眾黨，另外3個人表達贊成，其中就包括市議員鍾沛君和張斯綱，兩人逆風發聲，力挺正副議長選舉藍白合作。
+<div align="center"><img src="https://www.cts.com.tw/data/images/44/04/56/56/4404565684f48ef7a5690bf67ae132d5.webp"></div><p align="center"><em>示意圖/取自pexels</em></p>
 
-為了搶下、台北市議會龍頭寶座，國民黨展開固票行動，國民黨議員「陳炳甫」以及副議長「葉林傳」，親自拜會無黨籍議員，尋求奧援，眼看投票日進入倒數，藍營步步為營，也私下進行意向調查，台北市議員(國)陳炳甫說：「(黨團)22個反對但是有三個是支持的贊成的，然後有兩個是不表意見。」
+12月適逢歲末演唱會高峰，不少歌迷為了捕捉偶像風采與璀璨煙火，數小時雙手輪番高舉應援手燈或手機錄影，隔天卻發現肩膀劇痛、手臂舉不起來，甚至連穿脫衣服、洗頭都困難。對此，台北市立聯合醫院中興院區骨科主治醫師李智堯就提醒，這類俗稱「追星肩」的急性肩痛，背後常見的元兇正是「肩峰下夾擠症候群」與「旋轉肌袖肌腱炎」。
 
-多數反對、將副議長禮讓給民眾黨，但這「主合派」的3人，依舊選擇逆風表態，台北市議員鍾沛君在社群上開出第一槍，喊話在正副議長選舉，會支持藍白合作，緊接著議員張斯綱也主張，在選前要民眾黨的朋友一起支持市長蔣萬安，那麼選後應該持續合作創造新的局面。
+李智堯指出，人體肩關節的活動度極大，但穩定度高度仰賴深層的「旋轉肌袖」肌群來維持。當手臂高舉超過90度（高於肩膀水平）時，肩關節上方的肩峰骨頭與下方肱骨頭之間的空間會瞬間變窄。若此時手上又握著手機或應援手燈，長時間維持高舉姿勢或大幅度反覆揮舞，夾在兩塊骨頭之間的棘上肌肌腱與肩峰下滑囊就會不斷遭受擠壓與摩擦，進而引發急性發炎、腫脹甚至微細撕裂傷。
 
-傳出第三位轉為支持禮讓民眾黨的則是吳世正，張斯綱說：「不要因為正副議長的選舉，而這個良好的氛圍被中斷，所以我說我個人表達就是希望能夠雙方合作的這種意願，如果說黨內的決議還是作為就是支持國民黨的候選人，我們當然還要按照黨團的決議來投票。」
+此外，李智堯也指出，12月底跨年活動多在戶外舉行，夜間氣溫偏低，冷風直吹容易導致肩頸周邊血管收縮、肌肉與肌腱延展性下降。在缺乏暖身且局部冰冷的情況下突然劇烈揮手，更容易讓原本緊繃的肌腱拉傷。
 
-語帶保留，即便個人支持，最終還是會尊重決議，團進團出，而這背後最大的考量，傳出黨團要力保葉林傳連任第三屆副議長，攤開葉林傳的從政資歷，雖然作風低調鮮少在鏡頭前受訪，但基層實力雄厚，父親葉明財是「牛埔幫」的創幫幫主，也讓葉家在地方擁有一定人脈，家族開設建設公司葉林傳也有相當的持股！
+而許多人在活動後出現肩膀痠痛、手抬不高，常直覺以為是「五十肩」或單純肌肉痠痛，便自行前往按摩推拿，用力甩手想把筋「拉開」。對此，李智堯強調，若本身已是旋轉肌袖發炎或部分撕裂，過度拉扯或大力推拿不僅無法舒緩，反而會加劇肌腱磨損，導致撕裂傷口擴大。
 
-而這回、陳炳甫跟葉林傳搭檔競選，兩人都剛好來自中山大同，是否也是基於地方考量？台北市議員(國)陳炳甫說：「我想這個這個是沒有考慮到那麼多啦，因為其實議長跟副議長對外代表議會嘛，那對內就是主持會議，然後來協助我們所有議員。」
+針對急性期不適，李智堯建議，若肩膀有明顯紅、腫、熱、痛，應在48小時內先採冰敷（每次約15分鐘）並充分休息。若休息3至5天症狀仍未改善，或出現以下警訊，應儘速至骨科門診評估，包含晚上睡覺翻身壓到患側，肩膀會劇痛驚醒；如側舉至60度至120度之間出現明顯疼痛；或者拿水杯、吹頭髮或扣內衣時感覺手臂使不上力。
 
-根據了解，陳炳甫這幾天，已經在整理辦公室準備動身換到樓上的議長室，但如今民眾黨6席動向未明，不到開票前一刻恐怕都還有變數。
+李智堯表示，門診會透過理學檢查與影像學檢查精準判斷肌腱受損程度。多數輕中度發炎可透過口服抗發炎藥物、物理治療或影像導引局部注射獲得良好緩解；若檢查發現已有嚴重旋轉肌袖撕裂或頑固性骨刺夾擠，則可評估以微創肩關節鏡手術進行修補與減壓，傷口小且能有效恢復肩關節功能。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115212.jpg"></div>
+李智堯也整理了「護肩三招」，包含揮舞應援手燈時，手肘盡量微彎、高度控制在「胸前至視線水平（低於90度）」，減少手臂長時間高舉過頭造成的肩峰夾擠；高舉手機錄影建議每5至10分鐘就放下休息或換手操作；趁著歌手換場、串場談話時，順勢放下手臂做幾次輕柔的聳肩與肩胛骨後收動作，促進血液循環。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114554.jpg"></div>
+最後則是若要前往戶外跨年，務必配戴圍巾或穿著高領衣物保護肩頸，並於開唱前可先做1至2分鐘的雙肩畫圓與擴胸暖身，讓肌肉進入備戰狀態再開始應援。提醒大家，追星與跨年是年度開心的回憶，切勿因一時興起過度透支關節。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612203113901.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/9gwIr50HYFw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-標籤：議會、議長、破局、藍白合
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/doiYYqmwwiY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/K94l5UWnIJA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
----
-### "週末最強大"再傳捷報! 奪2026年綜藝類節目 - 娛樂
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/rvBzonlNe_w/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-*2026-12-24 10:00｜華視新聞網*
+<div align="center"><img src="https://www.cts.com.tw/data/images/14/1b/e4/1a/141be41ab8403a27b26033911578114b.webp"></div>
 
-"週末最強大"再傳捷報! 奪2026年綜藝類節目
+<div align="center"><img src="https://www.cts.com.tw/data/images/ee/46/59/39/ee465939d6aa4d8dd437f3e417c08cee.webp"></div>
 
-綜藝節目《週末最強大》再傳捷報，憑藉逗趣短劇、歌中劇及外景單元，擄獲觀眾目光，勇奪影視平台2026年度綜藝類節目冠軍，究竟讓人一看就轉不了台的魅力有哪些，帶您一起來看。
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610283094874.jpg"></div>
 
-《週末最強大》說：「不知初戀心茫茫，(卡卡卡卡)，什麼事情你叫我卡。」主持人一開口，就是滿滿笑料，金鐘強檔綜藝，《週末最強大》第二季，再度創造佳績，榮獲影視平台2026年度，綜藝類節目冠軍。
-
-《週末最強大》說：「你如果覺得熱的時候，不是你如果覺得冷的時候，我可以變成你的火爐，(你講快一點)你吃滷肉飯，我也可以變成你的滷肉，真抱歉我只吃雞肉飯。」節目融入台灣本土元素，除了有歌中劇及本土劇，也傳承傳統綜藝精神，從開播以來話題不斷。
-
-主持人胡瓜說：「路上幾乎每一段影片的流量上百萬，然後碰到很多人說有這個節目，大家網路上都在探討而且每個人說很好看啊，尤其是青年朋友像國中生.國小生看短劇啊，爸爸媽媽陪著看，已經說很久沒有看到這種綜藝性的節目，又唱歌又外景又短劇的。」
-
-面對拿下冠軍的好消息，三位主持人，興奮向觀眾致謝，更表示《週末最強大》，最大的魅力就是讓藝人，有更多表演空間擦出火花。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fdd%2F2f%2F15%2F82%2Fdd2f158225c09de6ab81335a260f02df.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115313.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115312.jpg&q=75"></div>
-
-標籤：綜藝節目、冠軍、週末最強大
+標籤：肌肉、醫師、演唱會、跨年、肩膀、年末
 
 
 ---
-### 藍白合辦「正義守夜」　殉職警凃二姊：我們不放棄 - 綜合
+### 山西化工廠突發爆炸！　5工人失聯　1人受傷 - 國際
 
-*2026-12-24 09:55｜華視新聞網*
+*2026-12-24 10:50｜華視新聞網*
 
-藍白合辦「正義守夜」 殉職警凃二姊：我們不放棄
+山西化工廠突發爆炸！ 5工人失聯 1人受傷
 
-2022年台南殺警案，凶嫌林信吾二審獲得改判無期徒刑，社會譁然。國民黨和民眾黨立院黨團，昨晚在台北愛國西路舉辦「正義守夜」哀悼活動，殉職員警圖明誠的二姊也出席，她表示會和大家一起走，不放棄，直到制度改變。圖明誠的爸爸則在台南高分院前響應，爸爸激動落淚，怒批恐龍法官。
+昨(23)日晚上10點多，中國山西一處化工廠發生爆炸，造成五名工人失聯、一名工人受輕傷。
 
-殉職警凃明誠二姊說：「我想說的是，前行的人就像是光一樣，會帶給後來的人，長出勇氣走出黑暗。」一字一句沉痛傾訴，殉職員警凃明誠的二姊，參加藍白立院黨團合辦，「正義守夜」活動，為最愛的弟弟哀悼。
+震耳欲聾的爆炸聲響打破夜晚寧靜，畫面中可以看到大片白光閃現，接著燃起熊熊橘紅色大火，附近居民家中天花板被震出碎片，現場更是一片混亂。目前現場滅火跟救援行動還在持續中，事故原因還在進一步調查。
 
-殉職警凃明誠二姊說：「在時間的長河裡，我們都會是前行的光，我們一起走，我們不放棄直到制度改變，直到正義落實。」不滿台南高分院二審，改判殺警嫌犯無期徒刑，群眾聚集愛國西路，時而靜坐默哀點燈哀悼，時而高喊口號，立委(國)洪孟楷VS.現場群眾說：「還警察公道，還警察公道。」國民黨團總召傅崐萁更宣布，將修法讓無期徒刑不得假釋。
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
 
-而另一邊台南高分院前，凃明誠的爸爸也來了，殉職警凃明誠父親說：「更感謝我們二分局的員警，他們今天變成兩種使命，一個是自己的兄弟被殺死了。」殉職警凃明誠父親VS.現場群眾說：「(加油，加油，凃爸爸加油)。」殉職警凃明誠父親說：「還要來維護他們那些恐龍法官。」
+避開勞動節示威爭議 法國2027年總統大選提前一週登場
 
-講到激動落淚，怒批恐龍法官，竟用嫌犯患有，「重度酒精使用障礙症」，讓他逃過死刑，殉職警凃明誠父親說：「用這一味天方夜譚的理由，來推翻這個死刑，這對我們全國2300萬的同胞，何苦的無奈啊，所以我今天也是非常心痛。」台南台北兩地，隔空為正義守夜，盼望能陪伴家屬，走過這段難熬的路。
+中國山西太原住商混合大樓火災 致14死25傷
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612183113305.jpg&q=75"></div>
+湖口工廠爆炸！2台籍員工失聯 今尋獲1遺體「嚴重碳化」身份待確認
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612223114596.jpg&q=75"></div>
+川普改口稱「晶片都來自台灣」 再提台積電「魏哲家掌握近100%市場」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612223114566.jpg&q=75"></div>
+川普簽署近1.4兆美元農業法案 食品援助制度暫緩改革
 
-標籤：殉職、無期徒刑、殺警、林信吾
+美中同意貿易休戰延長6個月 美財長：到明年7/10
 
+面對中國脅迫不退縮 比利時漫畫家：噤聲是民主警訊
 
----
-### 高議長綠兩派同挺康裕成　副議長張勝富出線 - 政治
+勇消浴火救命！ 風吹熱氣.水線阻火煙 男死裡逃生
 
-*2026-12-24 09:55｜華視新聞網*
+聯合國81年來首位女掌門 波拉德接棒救火從幕後走向台前
 
-高議長綠兩派同挺康裕成 副議長張勝富出線
+南韓SK集團會長離婚案定讞 需支付9440億韓元
 
-高雄市正副議長選舉，民進黨新潮流與湧言會，都支持現任議長康裕成續任，但副議長人選一度出現分歧，23日的協調會議沒有結果，湧言會成員陸續離開，湧言會推出的副議長人選李雨庭事後表達退讓，卻也說整個處理過程讓他覺得遺憾！！現在民進黨團已敲定由張勝富角逐副議長。
+俄耶誕停火前轟炸基輔總部 紅十字會譴責違反國際法
 
-高雄市長陳其邁，手上拿著大蛋糕坐C位，一旁是準市長賴瑞隆，以及市黨部主委黃捷，後方民進黨籍議員全到齊，除了慶祝陳其邁生日，更要敲定正副議長人選，高雄市議長康裕成(資料畫面)說：「繼續開會。」高雄市議會這支議事槌，民進黨內現任議長康裕成，是湧言會、新潮流兩派系，能接受的最大公約數，副議長人選一度出現分歧。
+彰濱化工廠大火困1人 雲梯車挺進殘壁驚險救援
 
-23日晚間市黨部與黨團開協調會，傳出不到10分鐘，湧言會成員集體離席，隨後湧言會推出的副議長人選李雨庭，則表達退選禮讓給新潮流張勝富，但退選聲明似乎仍不太服氣，李雨庭強調中央黨部協調以來，沒有接過任何一通徵詢電話，黨團大會召開時才得知有另一位候選人，對於處理方式深感遺憾。
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/9gwIr50HYFw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-典禮主持人(2023)說：「請用剪。」站在市長陳其邁旁邊，出席通車典禮，張勝富是連任5屆的資深議員，2020年曾代表民進黨，參加議長補選落敗，這次將和康裕成搭檔，角逐正副議長大位，但派系之間角力是否真正落幕，外界都在看。
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/doiYYqmwwiY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612233115252.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/K94l5UWnIJA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612183113482.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/rvBzonlNe_w/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612153112182.jpg"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/bf/03/ef/25/bf03ef251a389127b4ab61a54710bb7e.webp"></div>
 
-標籤：康裕成、議長、張勝富、分歧
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611093099173.jpg"></div>
 
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611053097601.jpg"></div>
 
----
-### 台南耶誕演唱會倒數　玉澤演.日本男團彩排　粉絲搶看 - 綜合
-
-*2026-12-24 09:55｜華視新聞網*
-
-台南耶誕演唱會倒數 玉澤演.日本男團彩排 粉絲搶看
-
-台南好Young搖滾耶誕演唱會，將在24日平安夜登場，今年邀請到韓國男日玉澤演、日本男團THE BEAT GARDEN等國際卡司開唱，他們23日提前抵達台南，登台彩排吸引不少粉絲到場搶先看，市長黃偉哲也特地準備在地農特產，展開「美食外交」，讓他們感受到滿滿熱情。
-
-跟著音樂節奏熱力開唱，日本男團THE BEAT GARDEN，登上舞台彩排為耶誕演唱會提前暖身，台下已經聚集不少民眾搶先看，韓星玉澤演VS.粉絲說：「在這看我(對)所以你們在這。」穿著一身閃亮夾克，韓國男星玉澤演也來了，和粉絲親切互動。
-
-得來到台南，市長黃偉哲，展開美食外交歡迎他，台南市長黃偉哲說：「從下面往上吃越來越甜。」面對滿桌農產和特色飲品，玉澤演試吃一口頻頻點頭比讚，難得來到台南，玉澤演透露想把握機會到處走走，韓文翻譯說：「明天的話，我想要去市區，去逛一下台南的一些風景。」
-
-THE BEAT GARDEN，同樣受到熱情款待，黃偉哲親自介紹農特產品，團員們吃得津津有味，也說來到台南不僅感受到暖和的天氣，還有滿滿熱情，日文翻譯說：「台南人都好熱情很溫暖，不管我們去吃飯還是今天有去逛逛，大家都很溫暖的跟我們搭話。」日韓明星齊聚台南，就是為了24日平安夜登場的，台南好Young搖滾耶誕演唱會，除了搶先亮相的玉澤演和日團，還集結彭佳慧、周湯豪等歌手接力開唱。
-
-而卸任倒數24小時的黃偉哲強調，即使是任期最後一天還是要把活動辦好，台南市長黃偉哲說：「(明天是)當市長最後一天，但是我們還是有把最好的表現，最好的團體來邀請給各位，同時也會邀請我們新任的市長一起上台。」耶誕演唱會倒數，日韓卡司準備用精彩演出，陪伴粉絲度過平安夜。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611163101707.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115313.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115308.jpg&q=75"></div>
-
-標籤：耶誕、演唱會、平安夜、玉澤演
+標籤：化工廠、爆炸、失聯、山西
 
 
 ---
-### 看到高雄夫妻命案「5歲童畫作」 ！女主播錄節目忍不住哽咽　事後發聲道歉 - 娛樂
+### 殺警案逃死遭轟「實質廢死」　司法院駁：憲判8號後仍有5案判死 - 政治
 
-*2026-12-24 09:53｜華視新聞網*
+*2026-12-24 10:50｜華視新聞網*
 
-看到高雄夫妻命案「5歲童畫作」 ！女主播錄節目忍不住哽咽 事後發聲道歉
+殺警案逃死遭轟「實質廢死」 司法院駁：憲判8號後仍有5案判死
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F95%2F08%2F99%2F6b%2F9508996b36e046400bf3aaaaae7b89ba.webp&q=75"></div><p align="center"><em>圖/翻攝threads</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/d2/5d/e7/37/d25de73742b354a906e656c516cd71f7.webp"></div><p align="center"><em>(圖/資料照片)</em></p>
 
-2023年高雄發生一起命案，是一對夫妻遭到鄰居殺害，而2名幼童全程目睹，震驚社會，如今一幅孩子的畫作曝光，竟是畫上雙親躺在冰櫃的樣子，再次惹哭全網，就連TVBS主播譚伊倫也忍不住在節目中哽咽，事後發文道歉，並透露直到回到家裡才敢哭出了。
+台南殺警案凶嫌林信吾二審判決改判無期徒刑，引發軒然大波，而憲法法庭113年憲判8號也被指為「實質廢死」。對此，司法院今(24)日指出，113年9月20日憲判8宣告死刑有條件合憲後，仍有5案宣告死刑，並無所謂「實質廢死」。
 
-譚伊倫昨天（23日）在新聞節目中談到台南殺警案以及2023苓雅夫婦遭鄰居殺害事件。而回顧這起夫妻命案，2023年9月15日，兇嫌吳龍滿嫌樓上太吵，因此持利器闖入羅姓夫婦住家，在2個小孩面前殺死雙親。事發至今3年，2個孩子都不敢獨自在房睡覺，深怕壞人突然從客廳闖進來，甚至要求阿公睡在客廳，而阿公也就這樣睡在客廳沙發3年，可見孩子至今難以走出傷痛和陰影。
+立法院內政委員會今邀內政部、法務部、司法院等相關部會，就「台灣高等法院台南分院112年度矚上重訴字第1號改判無期徒刑之判決對警察執法尊嚴及基層員警士氣之影響，暨員警生命安全保障機制與員額之策進作為」進行專案報告。
 
-儘管此案一、二審判死刑，最高法院發回更審，檢方為防止有機會逃死，甚至當庭主張必須排除有「廢死」立場的專家參與鑑定，沒想到吳龍滿竟囂張拒絕鑑定，至今不認罪，甚至還要求幼童出庭作證，引發外界議論。如今孩子的一幅畫作曝光，只見畫中雙親躺在冰櫃，一旁的小朋友滿臉淚水，看了讓人相當鼻酸。
+司法院於書面報告中指出，113年9月20日憲判8號宣告後，各級法院依最嚴密的正當法律程序，審酌個案犯罪情節與量刑事由，仍有5案宣告死刑，並無所謂「實質廢死」。
 
-對此，譚伊倫發文表示，在節目中談到殺警案，最後講到2023年高雄夫妻命案，隨後看到小孩的畫作，讓她心裡好酸，可能是也有孩子，因此心裡一個念頭是「孩子沒有父母怎麼辦」，於是講到一半，一度講不出來，但她知道正在工作，所以忍著，沒有哭出來。對此，她也直呼「怎麼覺得，現在我們除了要恐懼言論的撻伐；還要恐懼隨時會被傷害的可能性，而這些怪獸正是社會高官們養出來的」。
+這5案包括2024年5月間的三重祖孫三代滅門慘案，凶手為女婿張泓毅，一、二審均遭判處死刑；2024年9月毒駕女子陳嘉瑩拒檢並拖行派出所所長劉宗鑫，導致他撞擊護欄殉職，陳女一審判處死刑，上訴二審審理中；2024年至2025年間連環殺害並分屍3名婦人的張介宗，國民法官一審判處他3個死刑；2025年因毒品交易糾紛而虐殺並埋屍，主嫌鄭仁雄一審判死刑；2022年間持槍闖入南投「康建生技」釀4死1重傷的前員工李鴻淵，一審、二審、以及更審都判3個死刑，全案上訴到最高法院。
 
-譚伊倫也提到，昨天跟兒子講到過馬路時，兒子問她「綠燈可以過對嗎」，自己回應「照理來說是，但現在我還是覺得要邊走邊小心，因為有很多酒駕毒駕，這個不知啥時出現」，一席話道盡做母親的心聲，充滿著焦慮不安。針對台南殺警案，她也直言，「就像殺警案，當波麗士大人努力的保護人民，但國家卻不能保護波麗士大人，那這又算什麼？」
+司法院也表示，深切體認被害人與家屬所受的傷痛，將持續督促各法院落實被害人權益保障，包括針對審理中之一般被害人保護規定，法院應保護被害人及其家屬之隱私，並適當隔離被害人與被告、旁聽人，且一定親屬、專業人士或被害人信賴之人，經被害人同意後，亦得陪同在場，以強化被害人之訴訟主體性，維護其尊嚴與需求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612053108934.jpg&q=75"></div>
+對於被害人訴訟參與之程序上權利，如被害人或其家屬依法聲請訴訟參與，並經法院裁定准許者，訴訟參與人即有選任或獲法院指定代理人、卷證資訊獲知、期日受通知及到場、選定訴訟參與代表人、對準備程序事項、證據調查及科刑範圍表示意見等權利，而享有程序主體權。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115321.jpg&q=75"></div>
+司法院也說明被害人資訊獲知之保障措施，法院會主動對被害人或其家屬寄發「犯罪被害人及告訴人訴訟權益告知書」、「犯罪被害人訴訟參與權益告知書」等資料，俾適時告知相關保護措施及得行使之權利；且特定案件之被害人或其家屬經具狀聲請，便可隨時於「被害人刑事訴訟資訊獲知平台」查詢案件進度、強制處分及裁判結果或受通知。又法院亦會依犯罪被害人權益保障法之規定，告知被害人或其家屬得申請法律扶助，或告知相關程序及權利。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115320.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/9gwIr50HYFw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-標籤：高雄、主播、幼童、夫妻、畫作、節目
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/doiYYqmwwiY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/K94l5UWnIJA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
----
-### 謝典霖放棄連任！　謝家改推「顧張配」力保議長寶座 - 政治
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/rvBzonlNe_w/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-*2026-12-24 09:50｜華視新聞網*
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114729.jpg"></div>
 
-謝典霖放棄連任！ 謝家改推「顧張配」力保議長寶座
+<div align="center"><img src="https://www.cts.com.tw/data/images/eb/89/36/22/eb8936225f36cfedf15d5806ece62058.webp"></div>
 
-遭羈押禁見的彰化縣議長謝典霖，由母親、前立委鄭汝芬出面宣布放棄連任，但謝家並未放棄議長大位，改推兩名具有政二代背景的新科議員顧勝敏、張愉婕，串聯南北彰化地方勢力，對決同黨、連任四屆副議長的許原龍。地方人士更推測，謝家此舉，可能是為謝典霖盤算，日後重返議長大位預留空間。
+<div align="center"><img src="https://www.cts.com.tw/data/images/25/88/6a/ae/25886aaed0f2255d8dab55c06e589219.webp"></div>
 
-但此舉，形同國民黨分裂，也使得擁有16席次的民進黨，支持誰成為關鍵！即將上任的縣長陳素月，首度鬆口擬採「跨黨派」合作，支持許原龍！也使得綠營，有機會取得彰化縣議會史上、首席副議長寶座！但對此，藍綠地方黨部都表態，將在明天(24)日開會決定推舉人選！
-
-前立委 鄭汝芬說：「(謝典霖)這次退出議長選舉，因為經過這次的司法的，這樣的一個也不能講不公啦。」遭羈押禁見的彰化議長謝典霖，由母親出面受訪，宣布退出議長選舉放棄連任，不過謝家為了延續家族政治影響力，改推與家族關係良好的，新科議員兼政二代的顧勝敏，搭檔張愉婕，串聯南北彰化地方勢力，對決已經連任四屆副議長的許原龍，爭取議長大位。
-
-顧勝敏來自北彰化花壇顧家，父母長期深耕地方政壇，家族勢力橫跨農會及議會系統，岳父更是前議長白鴻森，而張愉婕來自南彰化員林張家，父親張錦昆從政長達25年，擔任過多屆縣議員，以及員林鎮長、市長。
-
-地方知情人士推測，謝家可能另有盤算，因為顧勝敏本身也有官司纏身，過去擔任花壇鄉長期間，涉及圖利案，一審遭判刑5年8個月，目前上訴二審，若顧勝敏順利當選議長，未來無論是主動辭職，或因判決三審定讞，遭依法解職，都可能促成議長補選，被鄭汝芬點名的顧勝敏，尚未出面回應，國民黨最終推誰，將等24日上午10點，黨部召開會議後才能定調！
-
-進一步來看，新一屆彰化縣議會55席議員中，國民黨取得26席、民進黨16席、無黨籍10席、民眾黨3席，過半要28席，其中，謝典霖與白玉如因案在押，當天出席人數僅有53席，也讓擁有16席次的民進黨「支持意向」，成為國民黨分裂之下的關鍵！
-
-即將上任的縣長、民進黨籍的陳素月表態，在府會和諧前提下，不排除藍綠合作，擬支持國民黨現任副議長許原龍，並積極爭取副議長之位，若成功合作，民進黨將有機會，取得彰化縣議會史上，第一席副議長！
-
-雖然陳素月表態，但民進黨、彰化縣黨部，預計在24日下午召開會議，由黨團決定人選，採團進團出！從謝家布局、許原龍不退，到民進黨伺機而動，25日投票結果，將牽動未來彰化縣政與議會的權力結構！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115213.jpg&q=75"></div>
-
-標籤：議長、鄭汝芬、放棄、謝典霖
+標籤：死刑、司法院、殺警案、廢死
 
 
 ---
-### 紅包來了！　普發現金1萬1/20登記　1/26開始領取 - 綜合
+### 南韓SK集團會長離婚案定讞　需支付9440億韓元 - 國際
 
-*2026-12-24 09:50｜華視新聞網*
+*2026-12-24 10:45｜華視新聞網*
 
-紅包來了！ 普發現金1萬1/20登記 1/26開始領取
+南韓SK集團會長離婚案定讞 需支付9440億韓元
 
-農曆過年前，有機會領到普發現金1萬元！行政院祕書長張惇涵昨天明確表示，1月20日開放上網預登記，預登記的民眾就可以在1月26日領取1萬元，但ATM現領、郵局現領的，還是要等到過年之後才領的到。
+南韓SK集團會長崔泰源，與元配盧素英，也就是南韓前總統盧泰愚的女兒，兩人是離婚財產分割官司，歷經9年多司法攻防，終於有結果。南韓大法院，在今天稍早駁回崔泰源的上訴，正式判決，他必須以現金方式支付9440億韓元，等於新台幣230億元的財產分割金，給元配盧素英。
 
-白花花的鈔票人人愛，隔著螢幕都覺得這錢可真香，受惠於AI紅利，政府規劃普發現金一萬元，如今確定能在過年前入袋，五大領去方式一次看，包含登記入帳ATM領現郵局領現，直接入帳以及造冊發放。
+兩人在1988年9月結婚，一共育有2女1子。不過，兩人婚姻關係2015年起宣告破滅，崔泰源在2017年提出離婚調解申請，雙方隨後展開漫長訴訟，龐大的財產分配，讓雙方僵持不下，雙方拉扯九年多，這場豪門婚姻訴訟，終於在今天畫下句點。
 
-其中比較特別的是直接入帳跟造冊發放，前者是讓例行性領取特定政府年金，津貼或補助者免登記直接匯入原帳戶，造冊發放則是針對，矯正機關收容人與特定偏鄉民眾。
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
 
-行政院祕書長張惇涵，謝謝立法院通過了先把普發現金一萬這個動支，而且未來在三讀的過程當中不會刪凍，讓行政院可以各部會可以，按部就班來推動普發現金的工作，怎麼領知道了，但大家還是最關心何時能領到。
+聯合國81年來首位女掌門 波拉德接棒救火從幕後走向台前
 
-進一步來看政府規劃的時程，明年1月8日偏鄉優先登記，1月20日全民上網預登記，按慣例，前四天，依身分證尾數分流，1月26日完成登記者跟直接入帳的民眾，就可以領到1萬元，但像是ATM與郵局領現就要等到過年後。
+面對中國脅迫不退縮 比利時漫畫家：噤聲是民主警訊
 
-立委(民)李坤城VS.財政部長莊翠雲說：「ATM(領現)可以再提早嗎，農曆春節期間那如果ATM提早到開始就開放的話，因為您知道就是在過年前，大家第一個資金的需求大的話，那我們的行員可能過年期間就要經常去補鈔。」
+看好需求強勁成長 SK會長承諾光州晶片廠儘速動工
 
-財政部詳細說明時程，畢竟關乎是否能在過年前就能領到紅包，要使用哪種管道都要先看清楚，但相關部會也提醒民眾，目前尚未開放登記，正式網站也還沒公佈，也請國人小心，別受騙上當！
+巴西南部暴雨釀洪災2死逾430人撤離 伊泰普水壩大洩洪
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115173.jpg&q=1"></div>
+俄耶誕停火前轟炸基輔總部 紅十字會譴責違反國際法
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F5c%2F28%2F0a%2F7e%2F5c280a7e9f6d6afb38869bc8cd1a47b0.webp&q=75"></div>
+川普改口稱「晶片都來自台灣」 再提台積電「魏哲家掌握近100%市場」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115294.jpg&q=75"></div>
+美中同意貿易休戰延長6個月 美財長：到明年7/10
 
-標籤：過年、登記、普發
+秘魯山崩已54死！ 洪災.高溫襲 全國進入緊急狀態
+
+聯合國秘書長接班陷僵 波拉德暫代領導人至明年2月底
+
+川普簽署近1.4兆美元農業法案 食品援助制度暫緩改革
+
+報復美國晶片法案 中國考慮擴大稀土出口限制
+
+避開勞動節示威爭議 法國2027年總統大選提前一週登場
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/9gwIr50HYFw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/doiYYqmwwiY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/K94l5UWnIJA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/rvBzonlNe_w/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/25/88/6a/ae/25886aaed0f2255d8dab55c06e589219.webp"></div>
+
+才宣布退出國民黨！基隆藍敏煌將參選議長 再曝「藍營人選早內定」
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/97/17/7d/4d/97177d4d1184e798e8d49e0a7aaf3958.webp"></div>
+
+標籤：離婚、SK集團、崔泰源、盧素英
 
 
 ---
@@ -233,6 +205,14 @@ THE BEAT GARDEN，同樣受到熱情款待，黃偉哲親自介紹農特產品�
 警方表示，兩名孟加拉籍男子，17日從閣道島上的叢林營地逃脫，游到另一座島上岸後，抵達一座村莊求救，叢林營地周圍設置鐵絲網，人口販運集團，把數十名移民囚禁在這裡，強迫他們支付贖金，當局18日前往查緝時，發現營地已被棄置，現場散落臨時搭建的住所，還有槍械和食物，但已不見人影。
 
 CNN記者蒙哥馬利說：「當局指出，獲救的240人目前正在泰國接受健康檢查，但尚不清楚他們接下來的去向。」泰國警方目前已逮捕1名泰國籍男子，依非法拘禁和綁架勒索等，相關罪名起訴，同時通緝另兩名嫌犯。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/9gwIr50HYFw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/doiYYqmwwiY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/K94l5UWnIJA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/rvBzonlNe_w/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612233115241.jpg&q=75"></div>
 
@@ -263,6 +243,14 @@ CNN記者蒙哥馬利說：「當局指出，獲救的240人目前正在泰國�
 最佳男運動員，也是亞運金牌選手，台灣史上第一位跳高金牌傅兆玄脫穎而出。超過190公分的他，穿全白西裝領獎，顛覆過去的大男孩形象。運動精英獎最佳男運動員傅兆玄說：「我覺得這比比賽還要緊張，這(獲得精英獎)可以讓外界，不只外界，還有更多體育界，可以更認識，或是接觸到田徑這項運動，也會有更多資源的進入，我覺得這樣是非常不錯的。」
 
 田徑國家隊總教練孫念祖，攜手子弟兵，獲選最佳教練。最佳團隊，睽違15年出現並列得主，由田徑4*100公尺接力隊，跟軟網混雙余凱文、黃詩媛共享榮耀。年僅14歲的滑板女將林逸凡，則抱回最佳新秀，未來不可限量。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/9gwIr50HYFw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/doiYYqmwwiY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/K94l5UWnIJA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/rvBzonlNe_w/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612233115177.jpg&q=75"></div>
 
@@ -316,6 +304,14 @@ CNN記者蒙哥馬利說：「當局指出，獲救的240人目前正在泰國�
 
 三重分局在事故發生後說明，巡邏車駕駛詹姓員警當時接獲通報前往支援，途中均依規定開啟警示燈及鳴放警鳴器。交通分隊已完成現場勘查與採證，駕駛員警酒測值為0。三重分局強調，全案將秉持客觀、公正立場，全力配合檢察官調查，釐清事故原因及相關責任。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/9gwIr50HYFw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/doiYYqmwwiY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/K94l5UWnIJA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/rvBzonlNe_w/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611283106191.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115085.jpg&q=75"></div>
@@ -343,6 +339,14 @@ CNN記者蒙哥馬利說：「當局指出，獲救的240人目前正在泰國�
 三重分局深表遺憾與哀痛，經初步了解，巡邏車駕駛詹姓員警當時接獲通報前往支援，途中均依規定開啟警示燈及鳴放警鳴器。交通分隊已完成現場勘查與採證，駕駛員警酒測值為0。三重分局強調，全案將秉持客觀、公正立場，全力配合檢察官調查，釐清事故原因及相關責任。
 
 三重分局也於第一時間指派專人陪同家屬，後續將全力協助家屬處理喪葬及相關事宜。同時將持續關懷同仁身心狀況，適時提供心理支持及必要協助。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/9gwIr50HYFw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/doiYYqmwwiY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/K94l5UWnIJA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/rvBzonlNe_w/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115308.jpg&q=75"></div>
 
@@ -376,11 +380,19 @@ CNN記者蒙哥馬利說：「當局指出，獲救的240人目前正在泰國�
 
 動物園說，位於捷運動物園站後方區域的機車停車格，目前仍維持開放提供停放機車。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/9gwIr50HYFw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/doiYYqmwwiY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/K94l5UWnIJA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/rvBzonlNe_w/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc1%2Fd6%2F91%2Ffa%2Fc1d691facc5d10871b29848439f8e5d4.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fe2%2F20%2F5e%2F7b%2Fe2205e7bc837dd62b6a12d5198f30d6b.webp&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fdd%2F2f%2F15%2F82%2Fdd2f158225c09de6ab81335a260f02df.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fdd%2F2f%2F15%2F82%2Fdd2f158225c09de6ab81335a260f02df.webp&q=75"></div>
 
 標籤：動物園、台北、停車場、北市動物園
 
@@ -404,6 +416,14 @@ CNN記者蒙哥馬利說：「當局指出，獲救的240人目前正在泰國�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F89%2F46%2F9c%2F1b%2F89469c1b85cf18356428d5ad614c1050.webp&q=1"></div>
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/9gwIr50HYFw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/doiYYqmwwiY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/K94l5UWnIJA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/rvBzonlNe_w/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F85%2F89%2F34%2F01%2F8589340148d3db4362077ef5fedefdef.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F83%2F25%2Fe3%2F9f%2F8325e39fce6abf6ce6541a386a74c799.webp&q=75"></div>
@@ -414,97 +434,63 @@ CNN記者蒙哥馬利說：「當局指出，獲救的240人目前正在泰國�
 
 
 ---
-### 任期最後一天！黃偉哲換頭貼「比YA」　稱「一個讚今天提離職」 - 政治
+### 藍白合辦「正義守夜」　殉職警凃二姊：我們不放棄 - 綜合
 
-*2026-12-24 09:40｜華視新聞網*
+*2026-12-24 09:55｜華視新聞網*
 
-任期最後一天！黃偉哲換頭貼「比YA」 稱「一個讚今天提離職」
+藍白合辦「正義守夜」 殉職警凃二姊：我們不放棄
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F5c%2F28%2F0a%2F7e%2F5c280a7e9f6d6afb38869bc8cd1a47b0.webp&q=75"></div><p align="center"><em>(圖/翻攝自 黃偉哲 臉書)</em></p>
+2022年台南殺警案，凶嫌林信吾二審獲得改判無期徒刑，社會譁然。國民黨和民眾黨立院黨團，昨晚在台北愛國西路舉辦「正義守夜」哀悼活動，殉職員警圖明誠的二姊也出席，她表示會和大家一起走，不放棄，直到制度改變。圖明誠的爸爸則在台南高分院前響應，爸爸激動落淚，怒批恐龍法官。
 
-今(24)日是台南市長黃偉哲任期最後1天，將交棒給新任市長陳亭妃。黃偉哲發出影片感性表示，8年前他曾說這一班市政列車就要出發了，「一轉眼，也到了列車到站的時候。」不過感性之外，他也在今日發文表示「一個讚今天提離職」，還換上俏皮比YA的大頭貼，不少網友也紛紛留言祝他「畢業快樂！」
+殉職警凃明誠二姊說：「我想說的是，前行的人就像是光一樣，會帶給後來的人，長出勇氣走出黑暗。」一字一句沉痛傾訴，殉職員警凃明誠的二姊，參加藍白立院黨團合辦，「正義守夜」活動，為最愛的弟弟哀悼。
 
-黃偉哲日前PO出回顧8年市政歲月的短片，並感性告白，「常常有人問我說，卸任後最想做的是什麼？我說：我想好好出國玩一玩，不再只是工作的過客，而是好好當一個旅客。但是無論在哪裡，我還是會一直介紹我最深愛的故鄉，台南。」
+殉職警凃明誠二姊說：「在時間的長河裡，我們都會是前行的光，我們一起走，我們不放棄直到制度改變，直到正義落實。」不滿台南高分院二審，改判殺警嫌犯無期徒刑，群眾聚集愛國西路，時而靜坐默哀點燈哀悼，時而高喊口號，立委(國)洪孟楷VS.現場群眾說：「還警察公道，還警察公道。」國民黨團總召傅崐萁更宣布，將修法讓無期徒刑不得假釋。
 
-而今日是任期最後一天，黃偉哲也在凌晨12點一過就發文「一個讚今天提離職」，並換上俏皮比YA的大頭貼，網友們也紛紛留言送上祝福，網友說「謝謝哲哲市長8年來的辛勤耕耘！ 離職最大」、「謝謝市長八年來對台南的照顧」、「市長，畢業快樂，辛苦了」、「這個笑得有點太過開心了」、「哲哲你有點太開心了」。
+而另一邊台南高分院前，凃明誠的爸爸也來了，殉職警凃明誠父親說：「更感謝我們二分局的員警，他們今天變成兩種使命，一個是自己的兄弟被殺死了。」殉職警凃明誠父親VS.現場群眾說：「(加油，加油，凃爸爸加油)。」殉職警凃明誠父親說：「還要來維護他們那些恐龍法官。」
 
-[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+講到激動落淚，怒批恐龍法官，竟用嫌犯患有，「重度酒精使用障礙症」，讓他逃過死刑，殉職警凃明誠父親說：「用這一味天方夜譚的理由，來推翻這個死刑，這對我們全國2300萬的同胞，何苦的無奈啊，所以我今天也是非常心痛。」台南台北兩地，隔空為正義守夜，盼望能陪伴家屬，走過這段難熬的路。
 
-台南議會龍頭之爭 陳亭妃：尊重黨中央最後決定
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/9gwIr50HYFw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-「洋流」現象 沈伯洋：代表整個台灣和渴求新治理方式
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/doiYYqmwwiY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-扎根基層28年 陳亭妃成府城400年首位女市長
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/K94l5UWnIJA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-台南小內閣 陳致中接研考會主委.洪忠修掌農業局
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/rvBzonlNe_w/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-藤本壯介打造台南藝術新地景 「打開的環」啟用
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612183113305.jpg"></div>
 
-二仁溪污染整治最後一哩路開工 將清逾2萬噸廢棄物
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114596.jpg"></div>
 
-陳亭妃新團隊副市長 徐中強、卓春英、姜淋煌出任
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612223114566.jpg"></div>
 
-台南首條捷運路線 「第1期藍線」啟動先期工程
-
-回任台南文化局長 葉澤山：對文化界感情太深厚
-
-陳亭妃青商後援會成立 盼打造讓台南人驕傲的城市
-
-民進黨備戰正副議長選舉 徐國勇林錫耀掌督導小組
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202610%2F202610183091163.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202609%2F202609283083806.jpg&q=75"></div>
-
-標籤：黃偉哲、台南市長、離職、陳亭妃
+標籤：殉職、無期徒刑、殺警、林信吾
 
 
 ---
-### 美中同意貿易休戰延長6個月　美財長：到明年7/10 - 國際
+### "週末最強大"再傳捷報! 奪2026年綜藝類節目 - 娛樂
 
-*2026-12-24 08:45｜華視新聞網*
+*2026-12-24 10:00｜華視新聞網*
 
-美中同意貿易休戰延長6個月 美財長：到明年7/10
+"週末最強大"再傳捷報! 奪2026年綜藝類節目
 
-美國總統川普與中國國家主席習近平，上週進行今年第4次會晤之後，美國財政部長貝森特23日宣布，延長美中貿易休戰時間。
+綜藝節目《週末最強大》再傳捷報，憑藉逗趣短劇、歌中劇及外景單元，擄獲觀眾目光，勇奪影視平台2026年度綜藝類節目冠軍，究竟讓人一看就轉不了台的魅力有哪些，帶您一起來看。
 
-原本貿易休戰將在2027年1月10日到期，美中雙方同意延長6個月至7月10日，貝森特的聲明中提到，這能避免對經濟造成不必要的干擾。不過美國媒體指出，休戰協議包含美國同意不實施新的科技管制，換取中國不封鎖稀土元素出口。然而美國國會21日通過的限制AI晶片出口至中國的法案，雖然川普還沒有簽署，法案也還沒上路，但已為兩國貿易停戰增添新的變數。
+《週末最強大》說：「不知初戀心茫茫，(卡卡卡卡)，什麼事情你叫我卡。」主持人一開口，就是滿滿笑料，金鐘強檔綜藝，《週末最強大》第二季，再度創造佳績，榮獲影視平台2026年度，綜藝類節目冠軍。
 
-[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+《週末最強大》說：「你如果覺得熱的時候，不是你如果覺得冷的時候，我可以變成你的火爐，(你講快一點)你吃滷肉飯，我也可以變成你的滷肉，真抱歉我只吃雞肉飯。」節目融入台灣本土元素，除了有歌中劇及本土劇，也傳承傳統綜藝精神，從開播以來話題不斷。
 
-日本沖繩將舉行大規模居民撤離演練 日媒：以台灣有事為前提
+主持人胡瓜說：「路上幾乎每一段影片的流量上百萬，然後碰到很多人說有這個節目，大家網路上都在探討而且每個人說很好看啊，尤其是青年朋友像國中生.國小生看短劇啊，爸爸媽媽陪著看，已經說很久沒有看到這種綜藝性的節目，又唱歌又外景又短劇的。」
 
-耶誕休戰前俄羅斯空襲烏克蘭 教宗致電澤倫斯基聲援
+面對拿下冠軍的好消息，三位主持人，興奮向觀眾致謝，更表示《週末最強大》，最大的魅力就是讓藝人，有更多表演空間擦出火花。
 
-美財長：美中同意貿易休戰延長至明年7月10日
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fdd%2F2f%2F15%2F82%2Fdd2f158225c09de6ab81335a260f02df.webp&q=75"></div>
 
-秘魯山崩已54死！ 洪災.高溫襲 全國進入緊急狀態
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115313.jpg&q=75"></div>
 
-SpaceX坦承對烏克蘭星鏈限速 為保護平民已局部解除
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115312.jpg&q=75"></div>
 
-俄耶誕停火前轟炸基輔總部 紅十字會譴責違反國際法
-
-韓國大學生寒冬上街發聲 盼成為不畏任何權力的世代
-
-報復美國晶片法案 中國考慮擴大稀土出口限制
-
-美議員警告：美若對古巴動武 恐給中國犯台理由
-
-俄軍耶誕停火前發動攻擊 紅十字會基輔總部陷火海
-
-沙丘3中國宣傳接連喊卡 央視原定週末重播前作也遭撤換
-
-英媒：中俄聯手監控英國國會政要 鎖定批評中國者
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115294.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115291.jpg&q=75"></div>
-
-今舒適溫暖早晚稍涼 耶誕節恐迎寒流全台凍
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115292.jpg&q=1"></div>
-
-標籤：貿易、延長、休戰
+標籤：綜藝節目、冠軍、週末最強大
 
 
 ---
@@ -525,6 +511,14 @@ SpaceX坦承對烏克蘭星鏈限速 為保護平民已局部解除
 社會局長李美珍表示，此次擴大與車隊及平台合作，將從116年1月1日起開始施行，好孕專車在合作陣容與數位服務上都有升級。在合作擴大方面， 從原有3家車隊包含台灣大車隊、大都會車隊、龍星車隊(後併入台灣大車隊)增加LINE GO、平安大車隊、Yoxi、大豐車隊、聖惠車隊，合計共有7家車隊及叫車平台可供選擇。另外也與Uber積極洽談合作中，預計於116年上半年加入服務，以提供孕產婦更多元的乘車選擇。同時在智慧便民與多元叫車上，將申請及叫車功能整合至「我的新北市APP」，在好孕專車專區裡就可以送出申請，市府將透過簡訊及EMAIL通知審核完成，之後還可直接從我的新北市APP上跳轉至叫車平台，讓申請、審核、支付與叫車更加方便快速。
 
 116年新北市將好孕專車服務升級為更便利的工具，詳細資訊可至新北市政府社會局官網及臉書查看，期待透過暖心的服務，陪伴孕產家庭安心迎接新生命。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/9gwIr50HYFw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/doiYYqmwwiY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/K94l5UWnIJA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/rvBzonlNe_w/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F2b%2F86%2F76%2F1c%2F2b86761c122157cb534ff5bbab5ac75b.webp&q=75"></div>
 
@@ -561,6 +555,14 @@ SpaceX坦承對烏克蘭星鏈限速 為保護平民已局部解除
 強冷空氣週五來襲「挑戰寒流」！ 氣象署曝「最冷時段」：低溫探9度
 
 今晚探10度！ 明起3天回暖 耶誕恐有強烈冷氣團
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/9gwIr50HYFw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/doiYYqmwwiY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/K94l5UWnIJA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/rvBzonlNe_w/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115290.jpg&q=1"></div>
 
@@ -708,6 +710,14 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 外來種綠鬣蜥肆虐農田！南台灣最強獵龍部隊出動｜華視新聞雜誌
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/9gwIr50HYFw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/doiYYqmwwiY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/K94l5UWnIJA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/rvBzonlNe_w/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fbe%2F6a%2F22%2Fc6%2Fbe6a22c6595e8a99e68790c061a55ca6.webp&q=75"></div>
 
 深耕在地母語教育 翁章梁：要讓孩子們聽懂台語俗諺
@@ -741,6 +751,34 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115247.jpg&q=75"></div>
 
 標籤：宜蘭、環境、博覽會、永續
+
+
+---
+### 川普改口稱「晶片都來自台灣」　再提台積電「魏哲家掌握近100%市場」 - 國際
+
+*2026-12-24 10:15｜華視新聞網*
+
+川普改口稱「晶片都來自台灣」 再提台積電「魏哲家掌握近100%市場」
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/97/17/7d/4d/97177d4d1184e798e8d49e0a7aaf3958.webp"></div><p align="center"><em>(圖/資料照片)</em></p>
+
+美國總統川普（Donald Trump）日前提到先進AI晶片時，稱台灣晶片是「在中國製造的」，引發爭議。而他今日在一場活動致詞時改口，表示台積電董事長魏哲家掌握了接近100%的市場，「這些晶片都來自台灣」。
+
+川普今日在活動致詞時談及美國晶片政策，並再度提到台積電擴大對美投資，川普也稱讚魏哲家「他真的是一位非常了不起的人。老實說，他幾乎掌握了100%的市場，你能相信嗎？他來自台灣，這些晶片全都來自台灣。」
+
+不過川普也宣稱美國晶片產業被奪走，也沒有對銷回美國的晶片課徵關稅，導致對方的產業規模愈來愈大，美國卻愈來愈小，「到最後，我們什麼都沒有了。」川普也重申美國的晶片出口政策：「我們的晶片政策很簡單，就是在美國製造晶片，並將Blackwell等最先進的晶片留給自己，同時向世界各地出口其他品質非常好的晶片。」
+
+川普上週受訪時曾表示：「晶片是在大家都在談論的那個國家製造的。確切來說，是在台灣製造的，是在中國製造的。」該言論一出立刻引發外界關注，美國官員隨後澄清，美國的半導體出口政策及對台政策均未改變。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/9gwIr50HYFw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/doiYYqmwwiY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/K94l5UWnIJA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/rvBzonlNe_w/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+標籤：台灣、台積電、晶片、AI、川普、魏哲家
 
 
 ---

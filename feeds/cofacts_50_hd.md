@@ -1,3 +1,19 @@
+### https://youtube.com/shorts/S-WIFuByqRI?si=y5cVvQ2GSNnJlRWi
+
+*2026-12-24 02:55｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/S-WIFuByqRI?si=y5cVvQ2GSNnJlRWi
+
+
+---
+### https://miniapp.line.me/2008479303-zpEB3WDQ/rent/22443745?kind=2&itm_source=rent…
+
+*2026-12-24 02:09｜Cofacts 真的假的（社群查核資料）*
+
+https://miniapp.line.me/2008479303-zpEB3WDQ/rent/22443745?kind=2&itm_source=rent&itm_medium=list&itm_campaign=filter_results&itm_content=big
+
+
+---
 ### [新聞轉發]
 
 *2026-12-24 01:51｜Cofacts 真的假的（社群查核資料）*
@@ -1253,95 +1269,3 @@ https://youtube.com/shorts/NrWu9Q1bz7A?si=1fPgoF7_UXNrXf3z
 被抓包當然是~強詞奪理！
 
 綠色執政掏空台灣，這是鐵的歷史！詐騙台灣就是有那種最不要臉的綠色🤬🤬🤬💩💩💩
-
-
----
-### 14:32
-
-*2026-12-23 07:07｜Cofacts 真的假的（社群查核資料）*
-
-9
-
-ozturkneyfel1@i... 》
-
-標記原因:消費模式落
-
-差明顯,且登入裝置留
-
-有異常紀錄,系統已加
-
-強監控。請於期限內聯
-
-繫 Apple 支援中心客
-
-服,避免帳號遭系統暫
-
-時凍結。
-
-期限:2026/12/23
-
-23:59前
-
-處理方式:
-
-本人購買:請勿重複付
-
-款。系統將透過綁定之
-
-「信用卡/簽帳金融卡」
-
-自動扣款並出貨。
-
-非本人授權:帳號密碼
-
-可能外洩。請盡快更新
-
-+
-
-訊息・SMS
-
-50
-
-
----
-### 14:35
-
-*2026-12-23 07:07｜Cofacts 真的假的（社群查核資料）*
-
-9
-
-ozturkneyfel1@i... 》
-
-期限:2026/12/23
-
-23:59前
-
-處理方式:
-
-本人購買:請勿重複付
-
-款。系統將透過綁定之
-
-「信用卡/簽帳金融卡」
-
-自動扣款並出貨。
-
-非本人授權:帳號密碼
-
-可能外洩。請盡快更新
-
-密碼並立即聯絡 Apple
-
-支援中心。
-
-Apple 支援官方客服
-
-LINE
-
-ID:@011hqywi
-
-+
-
-訊息・SMS
-
-50

@@ -1492,6 +1492,24 @@ MIA „Rossiya Segodnya“
 
 
 ---
+### 俄国防部：“中部”集群炮兵在特别军事行动区获授勋
+
+*2026-12-24 10:23｜俄罗斯卫星通讯社*
+
+俄罗斯国防部通报称，“中部”集群炮兵因在特别军事行动第聂伯罗彼得罗夫斯克方向顺利完成作战任务，在行动区获颁国家勋章与部门奖章。
+
+通报称：“‘’集群某自行火炮团副团长斯坦尼斯拉夫·卡扎克中校，向该团炮班班长、瞄准手及FPV无人机操控员颁发‘勇敢’奖章、二级‘英勇’奖章和‘战功’奖章，以表彰他们在执行作战任务中表现出的坚毅、果敢与英雄气概。”
+
+活动最后，卡扎克中校感谢全体官兵恪尽职守完成作战任务，并称赞其专业素养。
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0b/01/1073891432_0:131:1000:531_1920x0_80_0_0_8e14ffd34a234a2fec4626a5e78ce583.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄国防部：俄军在特别军事行动期间共击落超32万架乌克兰无人机 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+
+俄国防部：俄军在特别军事行动期间共击落超32万架乌克兰无人机
+
+標籤：俄罗斯、俄中部军区、炮兵、军事行动
+
+
+---
 ### 俄罗斯驻英国大使馆：俄对伦敦的政策不抱幻想
 
 *2026-12-24 07:09｜俄罗斯卫星通讯社*
@@ -1532,7 +1550,7 @@ MIA „Rossiya Segodnya“
 
 绍伊古说：“此外，正在研究俄罗斯国家原子能集团公司与埃及进一步互动的前景以及在苏伊士运河经济区建立俄罗斯工业区问题。”
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101900/04/1019000475_0:161:1001:561_1920x0_80_0_0_e2e08958dad18b301b20e380bfa3fab5.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>克宫：普京与埃及总统通电话 - 俄罗斯卫星通讯社, 1920, 30.11.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101900/04/1019000475_0:161:1001:561_1920x0_80_0_0_20b033156bfbbfb566d140dcd56ea2a5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>克宫：普京与埃及总统通电话 - 俄罗斯卫星通讯社, 1920, 30.11.2026</em></p>
 
 標籤：国际、俄罗斯、埃及
 
@@ -1594,7 +1612,7 @@ MIA „Rossiya Segodnya“
 
 © Sputnik / Alexey Maishev
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e5/07/17/1034125360_0:225:3241:2048_1920x0_80_0_0_55c19c565ceef95e8a82ef32715df246.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯国家杜马 - 俄罗斯卫星通讯社, 1920, 24.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F07%2F17%2F1034125360_0%3A225%3A3241%3A2048_1920x0_80_0_0_55c19c565ceef95e8a82ef32715df246.jpg&q=75"></div><p align="center"><em>俄罗斯国家杜马 - 俄罗斯卫星通讯社, 1920, 24.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科电 俄罗斯国家杜马12月23日举行了秋季会期最后一次全体会议。
 
@@ -1602,7 +1620,7 @@ MIA „Rossiya Segodnya“
 
 12月28日至30日，俄国家杜马议员将赴各地区开展工作。俄罗斯国家杜马春季会期的首次全体会议将于1月12日举行。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/08/1a/1067066078_0:0:1024:411_1920x0_80_0_0_b95cc935fae78ccc0b71dec0767e5359.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄国家杜马主席与欧洲议员讨论恢复议会间对话的问题 - 俄罗斯卫星通讯社, 1920, 12.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F08%2F1a%2F1067066078_0%3A0%3A1024%3A411_1920x0_80_0_0_b95cc935fae78ccc0b71dec0767e5359.jpg&q=75"></div><p align="center"><em>俄国家杜马主席与欧洲议员讨论恢复议会间对话的问题 - 俄罗斯卫星通讯社, 1920, 12.12.2026</em></p>
 
 俄国家杜马主席与欧洲议员讨论恢复议会间对话的问题
 
@@ -1636,7 +1654,7 @@ MIA „Rossiya Segodnya“
 
 © Depositphotos.com / Aaelboeollosy
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e6/04/02/1040441039_0:56:2000:1181_1920x0_80_0_0_cffa6c7f1992e09c8d1157f1e30657a7.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄外交部：俄副外长与伊朗大使讨论双边合作发展问题 - 俄罗斯卫星通讯社, 1920, 24.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F04%2F02%2F1040441039_0%3A56%3A2000%3A1181_1920x0_80_0_0_cffa6c7f1992e09c8d1157f1e30657a7.jpg&q=75"></div><p align="center"><em>俄外交部：俄副外长与伊朗大使讨论双边合作发展问题 - 俄罗斯卫星通讯社, 1920, 24.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月23日电 俄罗斯外交部表示，俄罗斯副外长鲁登科与伊朗大使贾拉利讨论了双边合作发展以及危机问题。
 
@@ -1644,7 +1662,7 @@ MIA „Rossiya Segodnya“
 
 俄罗斯外交部在官网发布消息说：“双方在详细讨论俄伊多领域合作现实问题的同时指出，在即将结束的2026年，两国合作发展取得积极成果。双方重申愿进一步扩大双边联系，重点推动落实相关协议。”
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/02/04/1069613820_0:118:1024:528_1920x0_80_0_0_a94b5ae21de104250472582cb5921b59.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄外交部：以色列伙伴向俄方保证 其在涉乌问题上的方针不会改变 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F04%2F1069613820_0%3A118%3A1024%3A528_1920x0_80_0_0_a94b5ae21de104250472582cb5921b59.jpg&q=75"></div><p align="center"><em>俄外交部：以色列伙伴向俄方保证 其在涉乌问题上的方针不会改变 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 俄外交部：以色列伙伴向俄方保证 其在涉乌问题上的方针不会改变
 
@@ -1653,25 +1671,3 @@ MIA „Rossiya Segodnya“
 京公网安备11010502053235号
 
 標籤：俄罗斯、伊朗、国际、国际关系
-
-
----
-### 摩尔多瓦前总统：桑杜断绝与俄罗斯关系的政策违背摩尔多瓦利益
-
-*2026-12-24 00:11｜俄罗斯卫星通讯社*
-
-摩尔多瓦前总统、反对党社会领导人伊戈尔·多东表示，摩尔多瓦现任领导层断绝与俄罗斯关系并退出独联体的政策违背了国家利益和相当一部分公民的意愿。
-
-多东在Telegram自己的频道上写道：“大多数摩尔多瓦公民赞同与俄罗斯和其他独联体国家保持良好、友好和互利的关系。但是现任的领导层却选择了完全另外的政策——断绝与俄罗斯的关系，退出独联体，并终止长期以来的合作。这个政策违背了摩尔多瓦的国家利益和相当一部分公民的意愿。”
-
-多东表示，社会党赞同与俄罗斯和独联体国家保持联系。
-
-他强调：“我们始终倡导对话、伙伴关系和维护传统关系。”
-
-在2020年底亲西方政治家玛雅·桑杜在总统选举获胜后俄罗斯与摩尔多瓦之间的关系显著恶化。摩尔多瓦官员多次表示希望与独联体机构保持距离，暂停了独联体合作协议，封锁了俄罗斯的电视广播并减少了俄罗斯驻摩尔多瓦大使馆的人员数量。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F15%2F1074749366_0%3A72%3A1350%3A612_1920x0_80_0_0_56cba77ecc3f8539922b07a1549d7089.jpg&q=75"></div><p align="center"><em>摩尔多瓦副总理兼外交部长米哈伊·波普绍 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
-
-摩尔多瓦外交部：摩在加入欧盟后将对俄罗斯公民实施签证制度
-
-標籤：摩尔多瓦、前总统、俄罗斯、关系、断绝、桑杜

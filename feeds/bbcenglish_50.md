@@ -14,11 +14,11 @@ The airspace restrictions follow a string of high-profile incidents at military 
 
 
 ---
-### Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96
+### The complicated politics of Clint Eastwood
 
-*2026-12-23 16:02*
+*2026-12-23 22:56*
 
-Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.
+The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.
 
 
 ---
@@ -38,19 +38,27 @@ The move comes as Trump considers tighter US chip restrictions, a move criticise
 
 
 ---
-### Lord offers £50k for ex-minister's stolen medals
-
-*2026-12-23 20:04*
-
-Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE were taken.
-
-
----
 ### Inside King's choice to deliver 'personal' Christmas message from Highgrove
 
 *2026-12-23 22:00*
 
 The contents of the King's message is being kept under wraps, but the Hawkstone Farmers Choir are set to appear.
+
+
+---
+### Final and biggest supermoon of 2026 brightens night sky around the world
+
+*2026-12-24 02:24*
+
+December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.
+
+
+---
+### Singapore bus driver 'looking for aliens' shot by police after dramatic expressway chase
+
+*2026-12-24 02:01*
+
+Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.
 
 
 ---
@@ -70,19 +78,11 @@ What to know about Sheikh Hasina's promised return to Bangladesh, where she face
 
 
 ---
-### Severe weather sweeps across US on busiest travel day before Christmas
+### Lord offers £50k for ex-minister's stolen medals
 
-*2026-12-24 01:46*
+*2026-12-23 20:04*
 
-Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.
-
-
----
-### Musk's SpaceX says it restricted Starlink in Ukraine over drone use
-
-*2026-12-23 23:54*
-
-In a statement, the company justified its decision by claiming Ukraine had engaged in "extensive" unauthorised drone activity.
+Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE were taken.
 
 
 ---
@@ -91,46 +91,6 @@ In a statement, the company justified its decision by claiming Ukraine had engag
 *2026-12-23 20:17*
 
 The broadcaster says journalists working for its Persian service and their families face escalating threats.
-
-
----
-### The complicated politics of Clint Eastwood
-
-*2026-12-23 22:56*
-
-The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.
-
-
----
-### The Man With No Name who became a giant of American cinema
-
-*2026-12-23 02:27*
-
-Eastwood led the revival of the western genre and proved himself just as successful behind the camera.
-
-
----
-### 'Camera captures a lot if you allow it': Eastwood on being an introvert
-
-*2026-12-23 15:16*
-
-Presenter Michael Parkinson asked Clint Eastwood about his introverted personality in 2003.
-
-
----
-### Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career
-
-*2026-12-23 05:21*
-
-After starting out as 6'4" Californian cowboy, Clint Eastwood took on a variety of roles and self-directed movies that won Oscar after Oscar.
-
-
----
-### In pictures: Legendary actor and director's life on screen and off
-
-*2026-12-23 02:35*
-
-See images from his most famous films and a life that took him from the Oscars to the White House.
 
 
 ---
@@ -190,6 +150,38 @@ Experts have warned existing loopholes and customs challenges will undermine the
 
 
 ---
+### When do shops shut on Christmas Eve and will parcels be delivered today? Your essential guide to Christmas
+
+*2026-12-24 01:26*
+
+From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.
+
+
+---
+### Meet the supermarket bargain hunters doing Christmas dinner for under £20
+
+*2026-12-15 15:14*
+
+As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.
+
+
+---
+### Severe weather sweeps across US on busiest travel day before Christmas
+
+*2026-12-24 01:46*
+
+Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.
+
+
+---
+### Musk's SpaceX says it restricted Starlink in Ukraine over drone use
+
+*2026-12-23 23:54*
+
+In a statement, the company justified its decision by claiming Ukraine had engaged in "extensive" unauthorised drone activity.
+
+
+---
 ### Girl, 12, finds 700,000-year-old mammoth tooth
 
 *2026-12-23 05:57*
@@ -227,30 +219,6 @@ Wiltshire Search and Rescue says it "could not be prouder" of her strength, cour
 *2026-12-23 16:56*
 
 Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.
-
-
----
-### Cats at Kitty Cafe kept in 'heartbreaking' conditions, former staff say
-
-*2026-12-23 04:11*
-
-Former staff from a chain of cat cafes have accused the business of mistreating the animals.
-
-
----
-### Ex-officer from same Met unit as Sarah Everard's killer jailed for rape
-
-*2026-12-23 13:18*
-
-Mark Tyrrell is jailed for rape, three counts of sexual assault and one count of perverting the course of justice.
-
-
----
-### When do shops shut on Christmas Eve and will parcels be delivered today? Your essential guide to Christmas
-
-*2026-12-24 01:26*
-
-From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.
 
 
 ---

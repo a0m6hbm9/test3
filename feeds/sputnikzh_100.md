@@ -1492,6 +1492,24 @@ MIA „Rossiya Segodnya“
 
 
 ---
+### 俄国防部：“中部”集群炮兵在特别军事行动区获授勋
+
+*2026-12-24 10:23｜俄罗斯卫星通讯社*
+
+俄罗斯国防部通报称，“中部”集群炮兵因在特别军事行动第聂伯罗彼得罗夫斯克方向顺利完成作战任务，在行动区获颁国家勋章与部门奖章。
+
+通报称：“‘’集群某自行火炮团副团长斯坦尼斯拉夫·卡扎克中校，向该团炮班班长、瞄准手及FPV无人机操控员颁发‘勇敢’奖章、二级‘英勇’奖章和‘战功’奖章，以表彰他们在执行作战任务中表现出的坚毅、果敢与英雄气概。”
+
+活动最后，卡扎克中校感谢全体官兵恪尽职守完成作战任务，并称赞其专业素养。
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0b/01/1073891432_0:131:1000:531_1920x0_80_0_0_8e14ffd34a234a2fec4626a5e78ce583.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄国防部：俄军在特别军事行动期间共击落超32万架乌克兰无人机 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+
+俄国防部：俄军在特别军事行动期间共击落超32万架乌克兰无人机
+
+標籤：俄罗斯、俄中部军区、炮兵、军事行动
+
+
+---
 ### 俄罗斯驻英国大使馆：俄对伦敦的政策不抱幻想
 
 *2026-12-24 07:09｜俄罗斯卫星通讯社*
@@ -1532,7 +1550,7 @@ MIA „Rossiya Segodnya“
 
 绍伊古说：“此外，正在研究俄罗斯国家原子能集团公司与埃及进一步互动的前景以及在苏伊士运河经济区建立俄罗斯工业区问题。”
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101900/04/1019000475_0:161:1001:561_1920x0_80_0_0_e2e08958dad18b301b20e380bfa3fab5.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>克宫：普京与埃及总统通电话 - 俄罗斯卫星通讯社, 1920, 30.11.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101900/04/1019000475_0:161:1001:561_1920x0_80_0_0_20b033156bfbbfb566d140dcd56ea2a5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>克宫：普京与埃及总统通电话 - 俄罗斯卫星通讯社, 1920, 30.11.2026</em></p>
 
 標籤：国际、俄罗斯、埃及
 
@@ -1594,7 +1612,7 @@ MIA „Rossiya Segodnya“
 
 © Sputnik / Alexey Maishev
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e5/07/17/1034125360_0:225:3241:2048_1920x0_80_0_0_55c19c565ceef95e8a82ef32715df246.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯国家杜马 - 俄罗斯卫星通讯社, 1920, 24.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F07%2F17%2F1034125360_0%3A225%3A3241%3A2048_1920x0_80_0_0_55c19c565ceef95e8a82ef32715df246.jpg&q=75"></div><p align="center"><em>俄罗斯国家杜马 - 俄罗斯卫星通讯社, 1920, 24.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科电 俄罗斯国家杜马12月23日举行了秋季会期最后一次全体会议。
 
@@ -1602,7 +1620,7 @@ MIA „Rossiya Segodnya“
 
 12月28日至30日，俄国家杜马议员将赴各地区开展工作。俄罗斯国家杜马春季会期的首次全体会议将于1月12日举行。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/08/1a/1067066078_0:0:1024:411_1920x0_80_0_0_b95cc935fae78ccc0b71dec0767e5359.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄国家杜马主席与欧洲议员讨论恢复议会间对话的问题 - 俄罗斯卫星通讯社, 1920, 12.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F08%2F1a%2F1067066078_0%3A0%3A1024%3A411_1920x0_80_0_0_b95cc935fae78ccc0b71dec0767e5359.jpg&q=75"></div><p align="center"><em>俄国家杜马主席与欧洲议员讨论恢复议会间对话的问题 - 俄罗斯卫星通讯社, 1920, 12.12.2026</em></p>
 
 俄国家杜马主席与欧洲议员讨论恢复议会间对话的问题
 
@@ -1636,7 +1654,7 @@ MIA „Rossiya Segodnya“
 
 © Depositphotos.com / Aaelboeollosy
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e6/04/02/1040441039_0:56:2000:1181_1920x0_80_0_0_cffa6c7f1992e09c8d1157f1e30657a7.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄外交部：俄副外长与伊朗大使讨论双边合作发展问题 - 俄罗斯卫星通讯社, 1920, 24.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e6%2F04%2F02%2F1040441039_0%3A56%3A2000%3A1181_1920x0_80_0_0_cffa6c7f1992e09c8d1157f1e30657a7.jpg&q=75"></div><p align="center"><em>俄外交部：俄副外长与伊朗大使讨论双边合作发展问题 - 俄罗斯卫星通讯社, 1920, 24.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月23日电 俄罗斯外交部表示，俄罗斯副外长鲁登科与伊朗大使贾拉利讨论了双边合作发展以及危机问题。
 
@@ -1644,7 +1662,7 @@ MIA „Rossiya Segodnya“
 
 俄罗斯外交部在官网发布消息说：“双方在详细讨论俄伊多领域合作现实问题的同时指出，在即将结束的2026年，两国合作发展取得积极成果。双方重申愿进一步扩大双边联系，重点推动落实相关协议。”
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/02/04/1069613820_0:118:1024:528_1920x0_80_0_0_a94b5ae21de104250472582cb5921b59.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄外交部：以色列伙伴向俄方保证 其在涉乌问题上的方针不会改变 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F02%2F04%2F1069613820_0%3A118%3A1024%3A528_1920x0_80_0_0_a94b5ae21de104250472582cb5921b59.jpg&q=75"></div><p align="center"><em>俄外交部：以色列伙伴向俄方保证 其在涉乌问题上的方针不会改变 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 俄外交部：以色列伙伴向俄方保证 其在涉乌问题上的方针不会改变
 
@@ -1744,7 +1762,7 @@ MIA „Rossiya Segodnya“
 
 他补充说，必须解决向提供各类援助，包括人道主义援助的问题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F04%2F1a%2F1070975551_0%3A0%3A1274%3A510_1920x0_80_0_0_595024d71462c5232ea2bf2ec4b63f1c.png&q=75"></div><p align="center"><em>特朗普：古巴境内的军事行动将取决于当地武器生产情况 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/04/1a/1070975551_0:0:1274:510_1920x0_80_0_0_595024d71462c5232ea2bf2ec4b63f1c.png?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普：古巴境内的军事行动将取决于当地武器生产情况 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 特朗普：古巴境内的军事行动将取决于当地武器生产情况
 
@@ -1766,7 +1784,7 @@ MIA „Rossiya Segodnya“
 
 此前，美国总统特朗普表示，两年内，甚至更短时间内，古巴将发生“重大变故”，古巴领导层将“别无选择，只能垮台”。国家主席迪亚斯-卡内尔则承诺，任何企图攻击古巴的势力都将面临“人间地狱”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F04%2F1a%2F1070975551_0%3A0%3A1274%3A510_1920x0_80_0_0_595024d71462c5232ea2bf2ec4b63f1c.png&q=75"></div><p align="center"><em>特朗普：古巴境内的军事行动将取决于当地武器生产情况 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/04/1a/1070975551_0:0:1274:510_1920x0_80_0_0_595024d71462c5232ea2bf2ec4b63f1c.png?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普：古巴境内的军事行动将取决于当地武器生产情况 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 特朗普：古巴境内的军事行动将取决于当地武器生产情况
 
@@ -1786,63 +1804,11 @@ MIA „Rossiya Segodnya“
 
 拉夫罗夫表示，应首先依靠地区国家间的对话与自身力量解决问题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F101611%2F36%2F1016113691_0%3A262%3A1936%3A1036_1920x0_80_0_0_443d13fc3bc944265180231e29bda64f.jpg&q=75"></div><p align="center"><em>美国航空母舰乔治•华盛顿号 - 俄罗斯卫星通讯社, 1920, 19.11.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101611/36/1016113691_0:262:1936:1036_1920x0_80_0_0_443d13fc3bc944265180231e29bda64f.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国航空母舰乔治•华盛顿号 - 俄罗斯卫星通讯社, 1920, 19.11.2026</em></p>
 
 媒体：在波斯湾的三艘美国航母中的一艘已离开该地区
 
 標籤：俄罗斯、伊朗、波斯湾、安全、国际、国际关系
-
-
----
-### 克宫：俄罗斯邀请欧洲方面来莫斯科阐明立场，欧方不愿来
-
-*2026-12-23 20:45｜更新：2026-12-23 22:42｜俄罗斯卫星通讯社*
-
-LiveInternet counter /LiveInternet
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e7%2F04%2F0a%2F1049443447_0%3A1039%3A3186%3A1570_1920x0_80_0_0_101b5a40a2c7cd28cf88d8a41d00cc7a.jpg&q=75"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
-
-俄罗斯总统2月21日签署承认两国的总统令，24日宣布决定对乌克兰采取特别军事行动。弗拉基米尔·普京指出特别军事行动的目的是“保护那些八年来遭受基辅政权欺凌和种族灭绝的人们”。
-
-克宫：俄罗斯邀请欧洲方面来莫斯科阐明立场，欧方不愿来
-
-俄罗斯卫星通讯社莫斯科12月23日电 俄罗斯总统新闻秘书佩斯科夫表示，俄罗斯曾邀请欧洲方面来莫斯科说明调解立场，但对方目前不愿意来。 2026年12月23日, 俄罗斯卫星通讯社
-
-2026-12-23T20:45+0800
-
-2026-12-23T22:42+0800
-
-佩斯科夫就卫星通讯社问题对记者说：“我们邀请过欧洲方面及同仁来俄罗斯，好与他们交谈，了解他们对乌克兰事务下一步走向的看法。但目前没能成行，欧洲人不愿来。” 佩斯科夫指出，欧洲有一份长长的谈判团队名单。
-
-feedback.cn@sputniknews.com
-
-MIA „Rossiya Segodnya“
-
-俄罗斯, 乌克兰, 军事, 军事行动, 欧洲, 欧盟, 谈判
-
-© Sputnik / Alexey Vitvitsky
-
-克宫：俄罗斯邀请过欧洲方面来莫斯科阐明立场 他们不愿来
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F0c%2F03%2F1068694408_0%3A51%3A1024%3A627_1920x0_80_0_0_7e2ac77db2ec431b3dde09592e903941.jpg&q=75"></div><p align="center"><em>克宫：俄罗斯邀请过欧洲方面来莫斯科阐明立场 他们不愿来 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
-
-俄罗斯卫星通讯社莫斯科12月23日电 俄罗斯总统新闻秘书佩斯科夫表示，俄罗斯曾邀请欧洲方面来莫斯科说明调解立场，但对方目前不愿意来。
-
-佩斯科夫就卫星通讯社问题对记者说：“我们邀请过欧洲方面及同仁来俄罗斯，好与他们交谈，了解他们对乌克兰事务下一步走向的看法。但目前没能成行，欧洲人不愿来。”
-
-佩斯科夫指出，欧洲有一份长长的谈判团队名单。
-
-佩斯科夫最后说：“当然，我们希望随着时间推移，方面能以某种方式转向更具建设性的立场。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F1b%2F1074385572_0%3A213%3A3064%3A1438_1920x0_80_0_0_d96ac5cd246e9b7415957c6a0d53b93e.jpg&q=75"></div><p align="center"><em>媒体：布鲁塞尔拟在欧盟实施有害食品管控规则 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
-
-媒体：布鲁塞尔拟在欧盟实施有害食品管控规则
-
-© 2026 Sputnik (卫星社) 所有权利均受保护 18+
-
-京公网安备11010502053235号
-
-標籤：俄罗斯、乌克兰、军事、军事行动、欧洲、欧盟、谈判
 
 
 ---
@@ -1980,7 +1946,7 @@ MIA „Rossiya Segodnya“
 
 11月，跻身中国啤酒前五大进口国之列。缅甸位居榜首，进口额达590万美元。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e5/0c/16/1036749285_0:403:3103:1644_1920x0_80_0_0_799e6ec86657b2f81331fb92748378b4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>11月俄罗斯对华猪肉出口增长两倍 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F0c%2F16%2F1036749285_0%3A403%3A3103%3A1644_1920x0_80_0_0_799e6ec86657b2f81331fb92748378b4.jpg&q=75"></div><p align="center"><em>11月俄罗斯对华猪肉出口增长两倍 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -2052,7 +2018,7 @@ MIA „Rossiya Segodnya“
 
 11月，成为中国卡车的第二大买家，仅次于墨西哥，该国进口额为1.625亿美元。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e5/0c/16/1036749285_0:403:3103:1644_1920x0_80_0_0_799e6ec86657b2f81331fb92748378b4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>11月俄罗斯对华猪肉出口增长两倍 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F0c%2F16%2F1036749285_0%3A403%3A3103%3A1644_1920x0_80_0_0_799e6ec86657b2f81331fb92748378b4.jpg&q=75"></div><p align="center"><em>11月俄罗斯对华猪肉出口增长两倍 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -2116,7 +2082,7 @@ MIA „Rossiya Segodnya“
 
 莫尔古洛夫补充道，莫斯科与北京共同反对将霸权主义强加于世界，反对将少数国家绕开《联合国宪章》制定的所谓“规则”强加于国际社会。他认为，这种立场上的高度契合，使两国对话更具可预见性，也更富有实质性内涵。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0a%2F1074587213_0%3A156%3A1920%3A924_1920x0_80_0_0_956377d44201d65a135b91423f43faa6.jpg&q=75"></div><p align="center"><em>普京：2026年俄中贸易额将达约2900亿美元 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/0a/1074587213_0:156:1920:924_1920x0_80_0_0_956377d44201d65a135b91423f43faa6.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>普京：2026年俄中贸易额将达约2900亿美元 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
 
 普京：2026年俄中贸易额将达约2900亿美元
 
@@ -2134,7 +2100,7 @@ MIA „Rossiya Segodnya“
 
 他表示：“我相信，将俄罗斯的科研基础和中国的生产制造能力有机结合，有望成为保障两国技术主权、推动两国经济全面发展等战略目标得以实现的重要支撑，也将成为培育俄中经贸合作新增长点的关键因素。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0a%2F1074587213_0%3A156%3A1920%3A924_1920x0_80_0_0_956377d44201d65a135b91423f43faa6.jpg&q=75"></div><p align="center"><em>普京：2026年俄中贸易额将达约2900亿美元 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/0a/1074587213_0:156:1920:924_1920x0_80_0_0_956377d44201d65a135b91423f43faa6.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>普京：2026年俄中贸易额将达约2900亿美元 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
 
 普京：2026年俄中贸易额将达约2900亿美元
 
@@ -2231,6 +2197,24 @@ MIA „Rossiya Segodnya“
 俄罗斯建筑师考察中国成都城市规划实践经验
 
 標籤：中国、俄罗斯、俄中关系、国际、中小企业
+
+
+---
+### 媒体：胡塞武装袭击利雅得炼油厂和发电站
+
+*2026-12-24 11:10｜俄罗斯卫星通讯社*
+
+据西方媒体报道，也门胡塞武装宣称，袭击了沙特阿拉伯首都利雅得的炼油厂和发电站，以及延布市一座炼油厂的蒸馏装置。
+
+报道称：“也门胡塞武装宣称袭击了利雅得的炼油厂……延布炼油厂的蒸馏装置……以及沙特首都利雅得的发电站。”
+
+也门胡塞武装与沙特领导的阿拉伯联军之间的军事对抗于2026年7月加剧。胡塞武装声称，打击沙特境内目标是回应空军对也门的空袭和对该国的持续封锁。据“安萨拉”运动（胡塞武装）军事发言人叶海亚·萨雷亚称，自局势升级以来，联军已对也门发动约8000次空袭和导弹打击。
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0a/0e/1073603956_0:216:1281:728_1920x0_80_0_0_1dd8e3d5ffdcc69727ff33b7cd2aced3.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>沙特阿拉伯航空兵 F-15SA Eagle 战机 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+
+胡塞武装称一昼夜内沙特航空兵对也门发动124次打击
+
+標籤：国际、胡塞武装、利雅得
 
 
 ---
@@ -2336,7 +2320,7 @@ SpaceX12月23日首次公开承认，今年早些时候曾对乌克兰星链（S
 
 特朗普补充道：“我们领先了一年多，而在那个世界里，一年就像永恒一样。”
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/05/15/1065599485_0:163:853:504_1920x0_80_0_0_4852373b70c9991dfd1f373180cf3eae.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>AI芯片概念图 - 俄罗斯卫星通讯社, 1920, 17.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/05/15/1065599485_0:163:853:504_1920x0_80_0_0_20c6f62f136a7c9f120ea07bdee9a783.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>AI芯片概念图 - 俄罗斯卫星通讯社, 1920, 17.12.2026</em></p>
 
 特朗普政府启动“超级智能劳动力中心”，追踪AI如何重塑就业市场
 
@@ -2416,7 +2400,7 @@ MIA „Rossiya Segodnya“
 
 他同时强调，内部达成协议的能力经常因西方成员国不具建设性的立场而受损。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/03/1b/1070480741_0:171:1280:683_1920x0_80_0_0_9173ab80b4483cdad6d7971fb89ccc35.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄副外长：联合国新任秘书长遴选在安理会投票阶段陷入僵局 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F03%2F1b%2F1070480741_0%3A171%3A1280%3A683_1920x0_80_0_0_9173ab80b4483cdad6d7971fb89ccc35.jpg&q=75"></div><p align="center"><em>俄副外长：联合国新任秘书长遴选在安理会投票阶段陷入僵局 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 俄副外长：联合国新任秘书长遴选在安理会投票阶段陷入僵局
 
@@ -2425,25 +2409,3 @@ MIA „Rossiya Segodnya“
 京公网安备11010502053235号
 
 標籤：国际、国际关系、联合国、联合国秘书长、联合国安理会
-
-
----
-### 俄副外长：联合国新任秘书长遴选在安理会投票阶段陷入僵局
-
-*2026-12-23 23:20｜俄罗斯卫星通讯社*
-
-俄罗斯卫星通讯社莫斯科12月23日电 俄罗斯副外长亚历山大•阿利莫夫告诉卫星通讯社，联合国秘书长遴选在安理会意向性投票阶段陷入僵局。
-
-意向性投票是指安理会成员就每位秘书长候选人表达立场。
-
-阿利莫夫表示：“尽管安理会正在审议几位优秀的候选人，但安东尼奥•古特雷斯继任者的遴选工作却在安理会‘意向性投票’的关键阶段陷入僵局。”
-
-阿利莫夫指出，目前秘书长遴选的局面非常不同寻常。
-
-21日，在新任秘书长遴选陷入僵局之际，安理会成员同意任命联合国高级官员凯瑟琳•波拉德为联合国临时秘书长。
-
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/05/09/1071168831_0:426:2958:1609_1920x0_80_0_0_f1bf92111c09948584ce7c1e83bebaa6.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯外交部发言人扎哈罗娃 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
-
-俄外交部发言人呼吁继续向联合国和欧安组织通报侵犯人权的情况
-
-標籤：联合国、国际、国际关系

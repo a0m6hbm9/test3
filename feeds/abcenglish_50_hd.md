@@ -1,3 +1,33 @@
+### Farmers confident hosting $2b wind energy project will help their properties
+
+*2026-12-24 02:48｜Andrew Chounding*
+
+West Arthur Wind Farm set to be one of WA's most significant when completed.
+
+標籤：Wind Energy、State and Territory Government、Regional Communities
+
+
+---
+### Betty wanted a cowboy outfit for Christmas. Her dad's reply is an NT classic
+
+*2026-12-24 02:44｜Matt Garrick*
+
+More than 30 years after it was first released, Chips Mackinolty's iconic artwork about the girl who wanted a cowboy outfit for Christmas lives on as a commentary on NT politics – and has now returned for a new exhibition.
+
+標籤：Art、Community and Society、History
+
+
+---
+### Donald Trump to decide if Australian lamb should have higher tariffs
+
+*2026-12-24 02:12｜Lauren Bohane, Michael Condon, Emma Field, and Selina Green*
+
+The Australian lamb industry is pondering the repercussions of a possible hike in tariffs on product exported to the US, with the US president set to have the final say.
+
+標籤：Tariffs、Trade、Sheep Farming、Exports
+
+
+---
 ### Patient data stolen from University of Melbourne dental clinic
 
 *2026-12-24 02:03｜Nicole Asher*
@@ -8,7 +38,7 @@ The University of Melbourne says the Melbourne Dental Clinic data breach was not
 
 
 ---
-### US says trade truce with China extended for six months
+### US says trade truce with China extended, but Beijing is silent
 
 *2026-12-24 01:50｜Jason Fang*
 
@@ -215,33 +245,3 @@ A Vietnamese airline has officially announced plans to operate as an Australian 
 The 38-year-old had a blood-alcohol reading of 0.284 when he reversed his vehicle over the woman, before driving away and crashing into a school.
 
 標籤：Courts、Traffic Offences、Road Accidents and Incidents
-
-
----
-### Thousands injured in NSW road crashes each year face years of pain
-
-*2026-12-23 21:01｜Catherine James and Kim Goldsmith*
-
-Tim Short survived a road crash that happened on his way home from work. Sixteen years later, he still remembers it every day.
-
-標籤：Road Accidents and Incidents
-
-
----
-### What Victoria can learn from sewerage privatisation in the UK
-
-*2026-12-23 20:53｜Alex Sinnott*
-
-Victoria's new government is set to privatise Melbourne's sewerage network to pay down debt. Opponents say the English experience provides a cautionary tale.
-
-標籤：State and Territory Government、State and Territory Parliament、Recycling and Waste Management
-
-
----
-### Live: ASX rises after strong results on Wall Street
-
-*2026-12-23 20:42｜Adelaide Miller*
-
-The Aussie share market opens higher in morning trading following strong results on Wall Street. Follow the day's events and insights from our business reporters on the ABC News live markets blog.
-
-標籤：Stock Market、Financial Markets、Currency、Company News、Business, Economics and Finance、Economic Trends and Indicators、Cryptocurrency

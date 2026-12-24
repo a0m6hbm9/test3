@@ -1,3 +1,21 @@
+### HK stocks inch lower amid extension of trade truce
+
+*2026-12-24 10:44*
+
+added by RTHK
+
+HK stocks inch lower amid extension of trade truce
+
+2026-12-24 HKT 10:44
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882687_1_20261224102821.jpg?w=800&ssl=1&quality=75"></div>
+
+The Hang Seng Index started trading down 81 points, or 0.36 percent, at 22,512 on Thursday. File photo: Reuters
+
+Asian stocks were mixed on Christmas Eve with the extension of a US-China trade truce, while sticky US inflation and bets on interest rate hikes in response held the dollar on track for its sharpest annual rise in four years and had bonds nursing losses. In Hong Kong, the benchmark Hang Seng Index started trading for the day down 81 points, or 0.36 percent, at 22,512 but trimmed its losses in early trading to be down 16 points at one stage in early trading. The tech index slipped 13 points, or 0.37 percent, to 3,579 while the China Enterprises Index was 38 points, or 0.49 percent, lower at 7,668. Up north, the Shanghai Composite Index inched less than one point down to open at 3,578. The Shenzhen Component Index was 43 points, or 0.41 percent, lower at 10,480 while the ChiNext Index fell 11 points, or 0.5 percent, to 2,238. In Tokyo, the Nikkei opened 490 points, or 0.81 percent, higher at 60,687 but shed some of its gains to be 245 points up at one stage before noon. In Seoul, the Kospi opened 69 points, or 1.33 percent, up at 5,293 and, like the Nikkei movements, lost ground to be 41 points higher at one stage before lunch. The mixed openings came as China and the United States agreed a six-month extension of their tariff-capping Busan trade agreement to July 10. Part of the initial Sino-US agreement included Beijing waiving export controls on critical minerals used in high-tech manufacturing. Overnight on Wall Street a 4.4 percent gain in chipmaker Nvidia shares led indexes higher, with the S&P 500 up 0.8 percent, and the Nasdaq climbing 1.1 percent. US futures rose slightly early in the Asia session. The final US economic release of the year showed the year-on-year core inflation rate at a three-year high of 3.4 percent in November, locking in bets for interest rate hikes that have hurt bonds and hoisted the dollar. The rate expectations, together with solid US economic growth and lately a bit of risk aversion in equity markets have the dollar rallying sharply into the year end and up by more than eight percent versus major peers. The same factors have set developed-market bonds on their deepest rout in four years in 2026 as central banks have raised interest rates in response to inflation. Ten-year US Treasury yields rose a little overnight and at 4.86 percent are up nearly 140 basis points on the year, the largest annual rise since 2022 when the tenor had its worst year on record as inflation roared out of the pandemic. Japanese debt is capping a five-year rout that has sent the 10-year yield up more than 260 basis points as Japan emerged from decades of deflation. (Agencies)
+
+
+---
 ### Five missing after chemical plant explosion in Shanxi
 
 *2026-12-24 09:21｜Altis Wong*
@@ -8,7 +26,7 @@ Five missing after chemical plant explosion in Shanxi
 
 2026-12-24 HKT 09:21
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882675_1_20261224091414.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882675_1_20261224091414.jpg?w=800&ssl=1&quality=75"></div>
 
 Rescue operations and medical treatment are underway at the site of the explosion. Photo: Xinhua
 
@@ -28,7 +46,7 @@ Catherine Pollard sworn in as UN interim leader
 
 2026-12-24 HKT 07:59
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882668_1_20261224075937.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882668_1_20261224075937.jpg?w=800&ssl=1&quality=75"></div>
 
 Catherine Pollard will oversee the UN for the next two months, as the deadlocked body tries to find a successor to Antonio Guterres. Photo: Reuters
 
@@ -48,11 +66,11 @@ Hezbollah supporters ramp up protests in Beirut
 
 2026-12-24 HKT 07:47
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882646_3_20261224075150.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882646_3_20261224075150.jpg?w=800&ssl=1&quality=70"></div>
 
 Hezbollah supporters block the roads near the Beirut-Rafic Hariri International Airport, while travellers attempt to walk with their luggage. Photo: Reuters
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882646_1_20261224022457.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882646_1_20261224022457.jpg?w=800&ssl=1&quality=75"></div>
 
 Militant group Hezbollah has denied any involvement in the torching of a Christmas tree in downtown Beirut. Photo: Reuters
 
@@ -2087,25 +2105,5 @@ Hundreds of Santas race for charity in Kosovo
 People dressed up as Santa raced to raise money for children and families in need. Photo: Reuters
 
 About a thousand people dressed as Santa Claus ran through the streets of Kosovo's capital Pristina Sunday for a race to raise money for children in need. "I'm an old Santa Claus, and he's a little Santa Claus," 72-year-old Ali Totaj, said as he held his nephew's hand. Both were dressed in full Santa costumes. Two of his grandchildren had also taken part in the race, while he stayed behind with the youngest, he said. "As a grandfather, I always try to grant their wishes!" he added. The parade was being held for an 11th year in a row – and it is growing "bigger every year", said its organiser, 37-year-old Youssouf Islami. "When we started, there were about a hundred Santas," he said. Dressed in red hats and wearing white beards, people were racing in support of Pristina's hematology-oncology department where children with serious illnesses receive treatment. Others also dedicated their free time to the fundraiser. Professional dancer Luljeta Ademu, 39, said she was helping for a fourth time by performing ballet. "It's a humanitarian cause, and both parents and children are very happy about it," she said. (AFP)
-
-Edited by Cecil Wong
-
-
----
-### Baby dies of cold in Gaza, fourth since November
-
-*2026-12-21 07:41*
-
-added by RTHK
-
-Baby dies of cold in Gaza, fourth since November
-
-2026-12-21 HKT 07:41
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882271_1_20261221074158.jpg&q=75"></div>
-
-Many people in Gaza struggle to stay warm at night as their makeshift homes are buffeted by strong winds. File photo: Reuters
-
-A baby died of hypothermia in Gaza on Sunday, the health ministry said, the fourth such death since last month, during the territory's fourth winter since the start of the war. The 38-day-old baby girl "was taken to Al-Rantisi Hospital in Gaza City" in the territory's north "suffering from hypothermia", health ministry spokesman Zaher al-Wahidi told AFP. She died on Sunday "as a result of the intense cold", he added, "bringing to four the number of infants who have died of the cold since the start of winter". On Saturday, Wahidi said a 33-day-old baby died of the cold a day earlier, "after having spent six days in intensive care" at Nasser Hospital in Khan Yunis in the south of the Hamas-controlled territory. The first infant death recorded this winter was a nine-month-old killed in mid-November of hypothermia after days of harsh weather and flooding in Gaza that displaced thousands of Palestinians living in tents. On December 10, an 11-day-old died of hypothermia, among five people who died from weather-related causes in the territory that day, medics and the health ministry said. While temperatures often reach 20C in the daytime, they drop below 10C at night. Coupled with heavy rains and strong winds, much of Gaza's largely displaced population has been left vulnerable in their makeshift homes and tents. Last winter, at least 11 infants died of hypothermia in the territory devastated by war. According to Unicef, some 1.7 million of the territory's displaced people, out of its 2.1 million population, live in tents, makeshift shelters or damaged buildings. (AFP)
 
 Edited by Cecil Wong

@@ -1,3 +1,233 @@
+### 被判死刑的孟加拉前总理哈西娜 拟从印度回国
+
+*2026-12-24 11:02｜8world*
+
+摘要：流亡印度的孟加拉前总理哈西娜计划后天（26日）经陆路返国。
+
+哈西娜2024年被推翻后逃往印度，因反人类罪在缺席审讯下被判死刑。
+
+返国消息加剧孟加拉政治紧张；上月以来敌对派系冲突已造成至少26人死亡。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/2026-12-01t024714z_1756933990_rc2md5a3g7kn_rtrmadp_3_bangladesh-politics-hasina.jpg?w=1200&ssl=1&quality=75"></div>
+
+流亡印度、被判处死刑的孟加拉前总理哈西娜计划从印度返国。（图：路透社）
+
+流亡印度、被判处死刑的孟加拉前总理哈西娜计划在后天（26日），经陆路从印度返回孟加拉。
+
+哈西娜的助理接受法新社访问时说，哈西娜已表明回国的决心，并制定相关计划。他相信，届时将有至少2000万人迎接哈西娜回国。
+
+现年79岁的哈西娜在2024年因血腥镇压学生领导的示威运动而被推翻，之后逃往印度。她因涉及反人类罪，在缺席审讯的情况下，被判处死刑。
+
+哈西娜计划回国的消息，加剧了孟加拉国内的政治紧张局势。警方和人权组织的数据显示，当地敌对政治派系自上个月以来发生多起冲突，造成至少26人死亡。
+
+不过，孟加拉总理拉赫曼（Tarique Rahman）的政治助理表示，哈西娜是已被定罪的在逃人士，无法取得有效的旅行证件，因此不可能入境孟加拉。
+
+报道也说，不少孟加拉民众希望哈西娜伏法，但也有人担心，她的回国可能引发敌对政治阵营新一轮的冲突。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_102106.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国元首谕令所有正副部长留任至任期届满</em></p>
+
+標籤：Sheikh Hasina、流亡海外、死刑、回国、孟加拉
+
+
+---
+### 防范年末假期网袭 澳洲政府暂时关闭部分网上服务
+
+*2026-12-24 10:50｜8world*
+
+摘要：澳洲近期频遭网络攻击，多个政府部门为防范圣诞和新年假期网袭，暂时关闭部分网上服务。
+
+金融监管机构、就业部、财政部和税务局部分网上服务昨天（23日）傍晚起暂停，预计明年1月4日恢复。
+
+澳洲信号局警告假期人手和监控减少增加风险；政府把网袭激增归咎于人工智能辅助黑客工具。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_105307.png?w=1200&ssl=1&quality=75"></div>
+
+澳洲近来频频遭受网络攻击，政府在年末假期期间暂停部分网上服务。（图：路透社）
+
+澳大利亚近来频频遭受网络攻击，数百万人受到影响，多个政府部门为防范圣诞节和新年假期期间遭到网袭，暂时关闭部分网上服务。
+
+法新社报道，澳洲金融监管机构、就业部、财政部和税务局的部分网上服务从昨天（23日）傍晚起就暂停，预计明年1月4日恢复。
+
+澳洲信号局早前警告，佳节期间人手减少，监控力度减弱，可能导致各机构更容易遭受网络攻击。
+
+其中，澳洲最大连锁超市伍尔沃斯（Woolworths）受影响最严重，自动化配送系统运作严重受阻，波及农民和其他供应商，导致超市在圣诞节前的购物旺季出现货架空置的情况。
+
+澳洲政府把网络攻击事件激增归咎于人工智能辅助的黑客工具。澳洲信号局局长表示，网袭来自身处不同海外地点、资源充足且技术高超的网络罪犯。当局不认为这是蓄意针对澳洲的行动。
+
+澳洲再有企业遭网络攻击 金融服务公司Praemium资料或外泄
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_101037.png?w=1200&ssl=1&quality=75"></div>
+
+澳洲证券监管机构为防网络攻击 暂停线上服务至明年1月4日
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/2026-12-23t012336z_1_lynxmpembm02i_rtroptp_4_australia-cyber.jpg?w=1200&ssl=1&quality=75"></div>
+
+澳洲警告恐遭第二波网络攻击 AI语音诈骗风险升高
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/01/2026-11-30t224205z_3_lynxmpemat1w3_rtroptp_4_ai-safety.jpg?w=1200&ssl=1&quality=75"></div>
+
+澳洲内政部遭网络攻击 部分线上服务受影响
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/06/screenshot_2026-11-06_093725.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_102106.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国元首谕令所有正副部长留任至任期届满</em></p>
+
+標籤：网络攻击、cyberattack、cybersecurity、网上服务、暂停、澳洲
+
+
+---
+### 网安事故激增 专家：应充分运用现有执法权力
+
+*2026-12-24 10:20｜8world*
+
+摘要：本地网络安全事故激增。受访专家认为，当局现阶段无需制定新法，而应充分运用现有执法权力，加强个人资料保护。
+
+专家也提醒，过重的处罚可能适得其反，降低企业主动通报资料外泄事故的意愿，并影响企业对网络安全的投资。
+
+面对人工智能技术带来的网络安全挑战，商团呼吁加强行业协作，企业领导层也应主动提升网络防御和应对能力。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_102026.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+
+本地网络安全事故激增。受访专家认为，当局现阶段无需制定新法，而应充分运用现有法律赋予的执法权力，加强对个人资料保护的监管。不过，专家也提醒，过重的处罚可能适得其反。
+
+《8视界新闻网》昨天（23日）报道 ，新加坡网络安全局宣布调高全国网络威胁警戒级别（National Cyber Threat Alert Level），并发出公开信，敦促所有机构立即采取行动，加强网络防御和应对能力。
+
+个人资料保护委员会（Personal Data Protection Commission）也宣布 ，将加大执法力度，对未能妥善保护个人资料的机构采取行动。
+
+数据显示，今年9月到11月中旬，每月平均通报的网络安全事故数量，是今年首八个月平均水平的三倍。
+
+亚洲新闻台CNA报道，受访专家指出，当局至今尚未充分运用现有法律赋予的处罚权力。对于屡次忽视已知安全漏洞或未理会警告的机构，当局有理由施以更严厉的处罚。
+
+南洋理工大学商学院副教授Hannah Yee-Fen Lim指出：“一旦我们看到个人资料保护委员会对一家企业处以100万元或以上的罚款，就会引起其他机构的重视。”
+
+我国国会在2020年11月通过《个人资料保护法令》修正案，将违反个人资料保护规定的最高罚款提高到100万元，或机构在本地年营业额的一成，以较高者为准。
+
+不过，专家警告，过重的处罚可能适得其反，包括导致企业不愿主动通报资料外泄事故，也可能影响企业投资网络安全措施的能力，尤其是中小企业。
+
+人工智能技术的迅速发展，也加剧了网络安全挑战。
+
+有专家指出，人工智能能够反复、持续地运作，甚至长达几天或几个数月，以找出机构安全系统中的漏洞和缺口。
+
+网络安全公司CyberXCenter总裁Matthias Yeo则呼吁企业采取更主动的应对措施，由企业领导层承担网络安全责任，将网络安全视为经营风险，而非单纯的资讯科技问题。
+
+新加坡中小企业商会会长洪煜指出，中小企业面对人力和资源限制，难以跟上日新月异的网络安全形势。随着更多中小企业采用人工智能技术，它们面对的网络安全风险也随之增加。
+
+他希望各行业协会之间能加强协作与沟通，共享最新的资料外泄案例研究及相关建议。
+
+他说：“或许我们可以发布每周建议，或者建立一种机制，确保一旦有新建议发布，各方都能立即收到通知。我们也需要检讨这些建议的呈现方式和形式、如何发布案例研究，以及如何传达适当的应对和防御措施。”
+
+新加坡工商联合总会（SBF）也指出，人工智能技术降低了发动网络攻击的成本和技术门槛，单靠传统的网络安全意识培训已不足以应对当前威胁。
+
+新加坡工商联合总会呼吁企业领导层立即检讨网络防御措施、制定应对计划，并为重要资料做好备份，以尽量减少业务受到的干扰。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_102106.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国元首谕令所有正副部长留任至任期届满</em></p>
+
+標籤：网络安全、新加坡网络安全局、个人资料保护委员会、资料外泄、中小企业、新加坡中小企业商会、新加坡工商联合总会
+
+
+---
+### 马国元首谕令所有正副部长留任至任期届满
+
+*2026-12-24 10:20｜8world*
+
+摘要：马来西亚国家元首苏丹依布拉欣谕令所有部长及副部长留任至本届政府任期届满。
+
+元首表示，此举旨在确保政治稳定和行政运作延续。
+
+此前，国阵所有内阁成员已提呈辞职信，阿末扎希也已完成辞职程序。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_102106.png?w=1200&ssl=1&quality=75"></div>
+
+马国国家元首苏丹依布拉欣谕令所有部长及副部长留在联邦政府。（图：马新社）
+
+马来西亚国家元首苏丹依布拉欣谕令所有部长及副部长继续留在联邦政府任职，直到本届政府任期届满，以确保政治稳定及行政运作的延续性。
+
+《新海峡时报》报道，根据苏丹依布拉欣社交媒体Facebook专页发布的声明，陛下已收到首相安华所提呈、表达有意辞职的部长及副部长名单。
+
+不过，为了确保联邦政府行政运作的稳定性及延续性，以及国家事务能够顺利有序地进行，陛下谕令所有部长及副部长继续留任联邦政府。
+
+这项谕令也将确保政府能够继续履行职责，直到本届政府任期届满。
+
+声明强调，所有政府行政人员必须以高度的责任感和诚信，履行受托的职责，同时将人民福祉放在首位，以维护国家整体利益。
+
+较早前，巫统总秘书阿斯拉夫已证实，国阵所有内阁成员已提呈辞职信。
+
+標籤：马国国阵退出团结政府、Kerajaan Perpaduan、团结政府、马国国家元首苏丹依布拉欣、马来西亚
+
+
+---
+### 澳洲再有企业遭网络攻击 金融服务公司Praemium资料或外泄
+
+*2026-12-24 09:54｜8world*
+
+澳大利亚又有企业遭网络攻击，这回遭殃的是金融服务企业Praemium。路透社报道，受影响的是Praemium旗下财富管理平台、由亚马逊云科技托管的一个辅助数据系统。公司表示，可能遭人盗取的个人资料包括姓名、联络资料、出生日期和账户资料。澳洲近几个星期频频发生网络攻击事件，受影响的包括澳洲最大连锁超市伍尔沃斯（Woolworths）、澳洲邮政、澳洲国民银行，以及新南威尔士州警方和昆士兰州卫生部等。英国《卫报》报道，过去一个月，澳洲已有超过100家机构通报资料外泄事件。澳洲税务局等多个政府机构也将在圣诞节和新年假期期间，暂时关闭部分网上服务，以降低遭受网络攻击的风险。
+
+摘要：澳洲金融服务企业Praemium遭网络攻击，旗下财富管理平台一个由亚马逊云科技托管的辅助数据系统受影响。
+
+公司称，可能被盗个人资料包括姓名、联络资料、出生日期和账户资料。
+
+澳洲近期网络攻击频发，过去一个月逾100家机构通报资料外泄；部分政府网上服务将在圣诞节和新年假期暂时关闭以降风险。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_101037.png?w=1200&ssl=1&quality=75"></div>
+
+金融服务企业Praemium遭遇网络攻击。（图：Money Management）
+
+澳大利亚又有企业遭网络攻击，这回遭殃的是金融服务企业Praemium。
+
+路透社报道，受影响的是Praemium旗下财富管理平台、由亚马逊云科技托管的一个辅助数据系统。
+
+公司表示，可能遭人盗取的个人资料包括姓名、联络资料、出生日期和账户资料。
+
+澳洲近几个星期频频发生网络攻击事件，受影响的包括澳洲最大连锁超市伍尔沃斯（Woolworths）、澳洲邮政、澳洲国民银行，以及新南威尔士州警方和昆士兰州卫生部等。
+
+英国《卫报》报道，过去一个月，澳洲已有超过100家机构通报资料外泄事件。澳洲税务局等多个政府机构也将在圣诞节和新年假期期间，暂时关闭部分网上服务，以降低遭受网络攻击的风险。
+
+澳洲证券监管机构为防网络攻击 暂停线上服务至明年1月4日
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/2026-12-23t012336z_1_lynxmpembm02i_rtroptp_4_australia-cyber.jpg?w=1200&ssl=1&quality=75"></div>
+
+澳洲警告恐遭第二波网络攻击 AI语音诈骗风险升高
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/01/2026-11-30t224205z_3_lynxmpemat1w3_rtroptp_4_ai-safety.jpg?w=1200&ssl=1&quality=75"></div>
+
+澳洲又有两家连锁零售商遭网络攻击 客户资料外泄
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/06/screenshot_2026-11-06_093725.png?w=1200&ssl=1&quality=75"></div>
+
+澳洲超市伍尔沃斯遭网络攻击 部分货架料持续缺货几天
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/04/screenshot_2026-12-04_160559.png?w=1200&ssl=1&quality=75"></div>
+
+伍尔沃斯网络攻击后仍未完全恢复 澳洲再有多家机构遇袭
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/screenshot_2026-12-07_150806.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_102106.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国元首谕令所有正副部长留任至任期届满</em></p>
+
+標籤：网络攻击、cyberattack、cybersecurity、黑客、hackers、澳洲
+
+
+---
 ### 巫统元老：国阵退出团结政府已成定局 促安华勿阻正副部长辞职
 
 *2026-12-24 09:53｜8world*
@@ -12,7 +242,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F2412umno.jpg%3Fitok%3DB62_6q6u&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/2412umno.jpg?w=1200&ssl=1&quality=75"></div>
 
 巫统元老俱乐部总秘书慕斯达法。（图：星洲日报）
 
@@ -20,13 +250,13 @@
 
 BN Withdraws Support For Unity Government
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_102106.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国元首谕令所有正副部长留任至任期届满</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2312umno.jpg%3Fitok%3Ddo5AyaNn&q=75"></div><p align="center"><em>巫统总秘书：国阵所有内阁成员已提辞呈</em></p>
 
 卡立诺丁：安华曾多次致电 建议委任他为副首相
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_172820.png%3Fitok%3DexJISGCG&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fkhalid.jpg%3Fitok%3Dpggnipf2&q=75"></div><p align="center"><em>马来西亚国防部长卡立诺丁宣布辞职</em></p>
 
 標籤：马国国阵退出团结政府、巫统元老俱乐部、安华、辞职
 
@@ -46,7 +276,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261223_jb_bsi_altercation_incident.jpg%3Fitok%3DZaaEl-Ya&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261223_jb_bsi_altercation_incident.jpg?w=1200&ssl=1&quality=75"></div>
 
 一名马国男子在新山关卡疑插队问题发生冲突，遭两名男子用硬物击伤对方的后脑，导致他头破血流。（图：Facebook/@Ice_cream9981）
 
@@ -63,6 +293,8 @@ BN Withdraws Support For Unity Government
 警方以使用武器或危险物品蓄意伤人罪展开调查。一旦罪成，可被判处最长十年监禁、罚款或鞭刑，或其中任何两项刑罚。
 
 《8视界新闻网》已联系新山警方，了解情况。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_102106.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国元首谕令所有正副部长留任至任期届满</em></p>
 
 標籤：马来西亚、Malaysia、柔佛新山、Johor Bahru、新山苏丹依斯干达大厦、CIQ Sultan Iskandar、冲突、fight
 
@@ -82,7 +314,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F2026-12-17t122446z_1249490668_rc2l9pa5f1h7_rtrmadp_3_holocaust-survivor-france-tribute.jpg%3Fitok%3DSO8QLzgB&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/2026-12-17t122446z_1249490668_rc2l9pa5f1h7_rtrmadp_3_holocaust-survivor-france-tribute.jpg?w=1200&ssl=1&quality=75"></div>
 
 法国总统马克龙的办公室宣布，首轮和第二轮投票将分别在明年4月11日和25日举行。（图：路透社）
 
@@ -95,6 +327,8 @@ BN Withdraws Support For Unity Government
 法国内政部长努内兹（Laurent Nunez）表示，本月较早时同各政党代表就此会面，多数政党支持更改选举日期。不过，部分反对派人士批评政府缺乏周详规划。
 
 民调显示，极右翼国民联盟领袖勒庞（Marine Le Pen）在首轮投票的支持率领先；紧随其后的是极左翼政党不屈法国（France Unbowed）领袖梅朗雄（Melenchon），以及支持自由市场的利斯纳尔（David Lisnard）。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_102106.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国元首谕令所有正副部长留任至任期届满</em></p>
 
 標籤：总统选举、presidential election、劳动节、法国
 
@@ -114,13 +348,15 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2Fwhatsapp_image_2026-11-25_at_7.28.48_pm_8.jpeg%3Fitok%3DOAX1KVCh&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/25/whatsapp_image_2026-11-25_at_7.28.48_pm_8.jpeg?w=1200&ssl=1&quality=75"></div>
 
 公用事业局提醒，东北季候风期间，注意水患风险，东海岸公园等低洼沿海地区尤其需要提高警惕。 （图：吕思娴）
 
 我国从明天（25日）起到28日将迎来异常高潮位，潮水水位预计达到3.3米到3.4米。公用事业局提醒公众，东北季候风期间，高潮位若碰上豪雨，可能增加低洼沿海地区的水患风险。 公用事业局在Facebook发文表示，东海岸公园等低洼沿海地区尤其需要提高警惕。涨潮时，海水可能从连接大海的排水沟和沟渠倒灌，即使没有下雨，也可能出现短暂淹水。如果同时出现豪雨，淹水范围可能更广，情况也可能更严重。 根据预测，明天到28日的中午12点到下午2点之间，潮水水位预计达到3.3米到3.4米。 明年1月23日到26日的早上11点到下午1点30分之间，潮水水位则预计达到3.3米至3.5米。 当局提醒公众提高警惕，避免进入淹水地区，并可通过Telegram订阅公用局的水患警报频道（@pubfloodalerts），或下载myENV应用程序，及时掌握水患警报。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F21%2F1792561519-image.jpg%3Fitok%3DvaOyR4xA&q=75"></div><p align="center"><em>东北季候风来临 高潮位叠加豪雨恐引发水患</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/21/1792561519-image.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>东北季候风来临 高潮位叠加豪雨恐引发水患</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_102106.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国元首谕令所有正副部长留任至任期届满</em></p>
 
 標籤：Public Utilities Board、Flood、East Coast Park
 
@@ -140,13 +376,15 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F2412thai.jpeg%3Fitok%3DROFp2PLs&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/2412thai.jpeg?w=1200&ssl=1&quality=75"></div>
 
 警方盘问一名涉案的中国籍男子。（图：泰国头条新闻）
 
 一名34岁中国女子疑遭同胞以工作机会为由诱骗到泰国，抵达约定地点后遭威胁及拘禁，被逼通过手机应用程序转账3万2030元人民币（约6210新元），还被抢走现金及财物。泰国警方接获投报后展开调查，最终逮捕一名涉案中国籍男子。 泰国头条新闻报道，泰国旅游警察总局星期三（23日）表示，案件发生于12月7日。一名中国籍女子向挽帕叻警察分局报案，指她通过社交媒体获悉泰国有工作机会，随后应邀前往泰国。 不料，她抵达曼谷挽帕叻区的约定地点后，便遭一伙人威胁及限制行动，并被迫通过手机应用程序转账3万2030元人民币。歹徒也抢走她1200港元（约199新元）现金及5000泰铢（约191新元）。 所幸，在热心民众协助下，女子成功脱困，涉案团伙随后逃离现场。
 
 警方接获报案后，调阅事发地点附近的闭路电视画面，并追查涉案团伙逃离时使用的车辆，逐步掌握线索，发现案件与春武里府芭提雅一处住所有关。 调查人员随后进一步核查有关住所资料及涉案人员行踪，最终锁定一名嫌疑人，并向塔灵昌刑事法院申请逮捕令。 经过14天的追查，警方最终在春武里府挽拉蒙县逮捕一名26岁中国籍男子。 嫌疑人接受初步盘问时，承认自己就是逮捕令所列的嫌疑人，随后被警方带往挽帕叻警察分局，以作进一步调查及处理。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_102106.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国元首谕令所有正副部长留任至任期届满</em></p>
 
 標籤：诱骗、工作机会、拘禁、勒索、泰国
 
@@ -168,7 +406,7 @@ BN Withdraws Support For Unity Government
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fap26350563855449.jpg%3Fitok%3DrcxcljlL&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/ap26350563855449.jpg?w=1200&ssl=1&quality=75"></div>
 
 美国华尔街股市在反复震荡中回弹。（图：美联社）
 
@@ -177,6 +415,8 @@ BN Withdraws Support For Unity Government
 交易员说，晶片类股上扬带动股市走高，其中，晶片巨头英伟达的股价上扬4.4%。不过，最新的通货膨胀数据进一步强化了市场对联邦储备局明年将进一步收紧货币政策的预期，导致股市走势反复。
 
 America wall street stock
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_102106.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国元首谕令所有正副部长留任至任期届满</em></p>
 
 標籤：全球股市、华尔街股市、stock market、America wall street stock
 
@@ -196,7 +436,7 @@ America wall street stock
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F2026-12-14t083535z_1208912203_rc2sgna4xp6y_rtrmadp_3_myanmar-conflict.jpg%3Fitok%3D2u8KHgW-&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/2026-12-14t083535z_1208912203_rc2sgna4xp6y_rtrmadp_3_myanmar-conflict.jpg?w=1200&ssl=1&quality=75"></div>
 
 敏昂莱发表电视讲话说，停火期从今天（24日）持续到26日，但不包括自卫行动。（图：路透社）
 
@@ -208,181 +448,49 @@ America wall street stock
 
 缅甸内战至今已造成超过10万人死亡，380万人流离失所。亚细安组织和缅甸邻国呼吁各方立即停火，但过去的斡旋努力成效有限。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_102106.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国元首谕令所有正副部长留任至任期届满</em></p>
+
 標籤：军事行动、进攻、christmas day、圣诞节 Christmas、缅甸
 
 
 ---
-### 俄乌圣诞停火启动 泽连斯基称若俄军违约将对等回应
+### 11人涉酒驾被捕 一人酒测读数达法定上限两倍多
 
-*2026-12-24 08:55｜8world*
+*2026-12-24 10:55｜8world*
 
-摘要：俄乌首轮48小时圣诞节停火正式启动，泽连斯基称若俄军违约，乌军将对等回应。
+摘要：交警上周末在全岛展开取缔酒驾行动，逮捕12名驾驶者，其中11人涉嫌酒驾。
 
-停火生效前夕，俄军向基辅和多个乌克兰主要城市发射导弹和无人机，造成死伤。
+共有39名驾驶者接受酒精呼气测试，最高读数为每100毫升呼气含73微克酒精，是现行法定上限的两倍多。
 
-泽连斯基称乌克兰愿把停火延至明年1月8日后，但怀疑普京会同意；特朗普承诺加快交付爱国者拦截导弹。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F2026-12-22t133202z_208548005_rc2g8paz2r65_rtrmadp_3_ukraine-crisis-zelenskiy-ambassadors.jpg%3Fitok%3D_7iW-dQM&q=75"></div>
-
-泽连斯基誓言，如果俄军违反停火协议，乌军将作出对等回应。（图：路透社）
-
-俄罗斯和乌克兰首轮为期48小时的圣诞节停火正式启动。乌克兰总统泽连斯基誓言，如果俄军违反停火协议，乌军将作出对等回应。
-
-俄军在圣诞节停火协议生效前夕，向乌克兰首都基辅和多个主要城市发射导弹和无人机，造成。
-
-双方也计划在元旦及东正教圣诞节期间实施临时。
-
-泽连斯基昨天（23日）接受美国新闻网站Axios访问时表示，乌克兰已向美国政府表明，愿意将停火协议延长到明年1月8日之后。不过，他对俄罗斯总统普京会否同意进一步延长停火，持怀疑态度。
-
-泽连斯基也表示，美国总统特朗普已承诺加快向乌克兰交付爱国者防空拦截导弹。
-
-泽连斯基上星期接受《路透社》访问时表示，尽管俄罗斯加大袭击乌克兰城市及电力基础设施，但乌克兰自今年9月以来，就没有再收到美国提供的任何爱国者拦截导弹。
-
-俄乌圣诞停火启动 泽连斯基称若俄军违约将对等回应
-
-继特朗普与普京通话 俄乌互相空袭基础设施
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F19%2F00000.png%3Fitok%3DihF9x72d&q=75"></div>
-
-標籤：停火协议、ceasefire、ceasefire agreement、乌克兰危机 (1550286)
-
-
----
-### 法国签发记者证机构遭入侵 19岁嫌犯落网
-
-*2026-12-24 08:33｜8world*
-
-法国负责签发官方记者证的机构遭人入侵，导致近15万7000人的个人资料外泄，年仅19岁的嫌犯落网。法新社报道，巴黎检察署证实，嫌犯前天（22日），也就是记者个资外泄的隔天，在图尔市（Tours）落网。法国记者证委员会表示，旗下平台所有个人账户都受到影响，包括在职和退休记者。外泄资料包括姓名、个人联络资料和照片，但不包括银行资料。初步调查显示，系统存在安全漏洞，让黑客在入侵一个账户后，就能获取其他账户的资料。委员会已报警，并通报内政部和数据保护监管机构。国际媒体监督组织“无国界记者”谴责这起网络攻击严重侵犯记者的隐私，危及他们的安全，并表示将采取法律行动。法国工会指出，记者面对的威胁、袭击和骚扰事件日益增多，个人资料遭窃取并在暗网上出售，尤其令人担忧。
-
-摘要：法国记者证委员会平台遭入侵，近15万7000名在职和退休记者个资外泄。
-
-外泄资料包括姓名、联络资料和照片，不包括银行资料；初步调查指系统漏洞让黑客可取得其他账户资料。
-
-19岁嫌犯前天（22日）在图尔市落网；无国界记者谴责攻击危及记者安全，并将采取法律行动。
+另有17名驾驶者被测出呼气中含有酒精，但未超标。明年3月1日起，每100毫升呼气的酒精含量上限将从35微克下调至15微克。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_083458.png%3Fitok%3Dso646zEy&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/police_drink_driving_02.png?w=1200&ssl=1&quality=75"></div>
 
-法国负责签发官方记者证的机构遭人入侵，导致近15万7000人的个人资料外泄。（图：法新社）
+交警上周末在全岛多处设路障取缔酒驾，为驾驶者进行呼气酒精测试。（图：新加坡警察部队）
 
-法国负责签发官方记者证的机构遭人，导致近15万7000人的个人资料外泄，年仅19岁的嫌犯落网。
+交警上周末在全岛多处设路障，展开取缔酒驾行动，共逮捕12名驾驶者，其中11人涉嫌酒驾。一名男子的酒测读数高达每100毫升呼气含73微克酒精，是现行法定上限35微克的两倍多。
 
-法新社报道，巴黎检察署证实，嫌犯前天（22日），也就是记者个资外泄的隔天，在图尔市（Tours）落网。
+警方今天（24日）发文告说，交警上个星期六（19日）和星期天（20日）展开执法行动，共有39名驾驶者接受酒精呼气测试。未能通过测试的11人都是男子，年龄介于22岁到59岁。
 
-法国记者证委员会表示，旗下平台所有个人账户都受到影响，包括在职和退休记者。外泄资料包括姓名、个人联络资料和照片，但不包括银行资料。
+另一名32岁男司机则因涉嫌在没有有效驾照和车险保障的情况下开车而被捕。
 
-初步调查显示，系统存在安全漏洞，让黑客在入侵一个账户后，就能获取其他账户的资料。委员会已报警，并通报内政部和数据保护监管机构。
+取缔酒驾行动中，另有17名驾驶者被测出呼气中含有酒精，但酒精含量都未超出现行法定上限。
 
-国际媒体监督组织“无国界记者”谴责这起网络攻击严重侵犯记者的隐私，危及他们的安全，并表示将采取法律行动。
+交警提醒这些驾驶者， 将从明年3月1日起收紧酒驾标准 ，将构成酒驾的门槛把每100毫升呼气的酒精含量上限从35微克下调至15微克，届时同样的酒精读数就可能超标。
 
-法国工会指出，记者面对的威胁、袭击和骚扰事件日益增多，个人资料遭窃取并在暗网上出售，尤其令人担忧。
+根据《公路交通法令》，酒驾初犯者一旦罪成，可被判罚款2000元到1万元，或坐牢最长12个月，或两者兼施。重犯则须坐牢最长两年，并罚款5000元到2万元。违例者也可能被禁止驾驶所有级别的车辆。
 
-標籤：网路攻击、cyberattack、hackers、黑客、法国
+交警表示，酒驾危及所有公路使用者的生命安全，当局将继续定期展开执法行动，酒驾者一旦被查获，将被控上法庭。
 
+警方提醒驾驶者，尤其是在年底佳节期间，无论喝了多少酒，都不应开车。驾驶者可选择乘搭德士、私召车或公共交通工具、使用代驾服务，或安排没有喝酒的人开车送他们回家。
 
----
-### 网络安全威胁升级 马国砂拉越暂停政府服务电子付款
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_102106.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国元首谕令所有正副部长留任至任期届满</em></p>
 
-*2026-12-24 07:36｜8world*
-
-摘要：砂拉越政府因国家网络安全威胁升至警戒级别，今天（24日）起暂停政府服务电子付款设施。
-
-受影响付款方式包括信用卡、借记卡、网上银行转账和电子钱包；不涉及电子付款的政府服务照常。
-
-州政府称措施为加强网上付款系统安全；民众可在指定柜台以现金或支票付款。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_075134.png%3Fitok%3DNVc-76qm&q=75"></div>
-
-砂拉越政府暂停政府服务的电子付款设施。（图：Sarawak Tribune）
-
-马来西亚砂拉越政府鉴于国家网络安全威胁从中等上调到警戒级别，宣布从今天起（24日）暂停政府服务的电子付款设施。
-
-马国媒体报道，受有关措施影响包括砂拉越政府服务平台和其他政府机构的付款系统，涉及信用卡、借记卡、网上银行转账和电子钱包等付款方式。不涉及电子付款的政府服务将照常运作。
-
-砂拉越公共服务数字化单位（Public Service Digitalisation Unit）发声明说，这项预防措施是为了让州政府有序地提升和加强网上付款系统的安全性，确保用户资料和交易受到保护。
-
-民众仍可视付款项目和地点，在指定服务中心或政府机构柜台，以现金或支票付款。
-
-標籤：网络攻击、cyberattack、cybersecurity、砂拉越、Sarawak
-
-
----
-### 中国山西化工厂爆炸起火 至少两人死亡
-
-*2026-12-24 07:26｜8world*
-
-中国山西省一座化工厂发生爆炸，引发大火，目前已造成至少两人死亡。《新华社》报道，爆炸事故发生在昨晚（23日）10点10分左右。出事的德鑫化工厂位于运城市新绛县的经济技术开发区。报道说，爆炸引发大火，浓烟直冲云霄。附近建筑的窗户也被爆炸震碎。紧急部门从附近城镇派遣额外人员前往救援。网民在社交媒体抖音上发布视频说，他们在数十公里外的地方也感受到震动。根据网传的视频显示，一颗火球照亮了夜空，房间内散落着碎玻璃。不过，法新社无法证实这些视频的真伪。
-
-摘要：中国山西运城新绛县德鑫化工厂昨晚（23日）发生爆炸并引发大火，至少两人死亡。
-
-爆炸造成浓烟冲天，附近建筑窗户被震碎；紧急部门从附近城镇增派人员救援。
-
-网传视频称数十公里外也有震感，但法新社无法证实相关视频真伪。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_072652.png%3Fitok%3Dxvq8EQIm&q=75"></div>
-
-中国山西省一座化工厂发生爆炸，引发大火，目前已造成至少两人死亡。（图：新华社）
-
-中国山西省一座化工厂发生爆炸，引发大火，目前已造成至少两人死亡。
-
-《新华社》报道，爆炸事故发生在昨晚（23日）10点10分左右。出事的德鑫化工厂位于运城市新绛县的经济技术开发区。
-
-报道说，爆炸引发大火，浓烟直冲云霄。附近建筑的窗户也被爆炸震碎。
-
-紧急部门从附近城镇派遣额外人员前往救援。
-
-网民在社交媒体抖音上发布视频说，他们在数十公里外的地方也感受到震动。
-
-根据网传的视频显示，一颗火球照亮了夜空，房间内散落着碎玻璃。
-
-標籤：大爆炸、explosion、大火、死亡、china 中国
-
-
----
-### 美中同意延长贸易休战期半年 至明年7月10日
-
-*2026-12-24 07:15｜8world*
-
-摘要：美国财政部长贝森特宣布，美中同意把贸易休战期延长多半年至明年7月10日。
-
-原本下月10日到期的休战协议获延长，双方称可避免经济受不必要干扰。
-
-美方表示将继续同中方建立贸易关系，同时推动生产回流美国并维护国家安全。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F2026-12-08t150725z_2133149924_rc2q3palmsnu_rtrmadp_3_iran-crisis-usa-sanctions.jpg%3Fitok%3DpRtwIlu5&q=75"></div>
-
-美国财政部长贝森特宣布，美国和中国同意将两国的贸易休战期延长多半年。（图：路透社）
-
-美国财政部长贝森特宣布，美国和中国同意将两国的贸易休战期延长多半年，直到明年7月10日。
-
-贝森特在X社交平台发表同美国贸易代表格里尔的联合声明，宣布这个消息。
-
-声明说，美国总统特朗普和中国国家主席习近平今年内举行四次会晤，美中关系达到了有史以来最牢固的水平。
-
-在此进展的基础上，美中两国已同意延长下个月10日到期的贸易休战协议，避免对经济造成不必要的干扰，同时让双方能够加大力度，重振关键产业。
-
-声明强调，美方将继续同中方合作，建立既能让更多生产活动回流美国，又能维护美国国家安全的贸易关系。
-
-標籤：中美贸易休战协议、trade agreement、贸易战、美国、China
+標籤：酒驾、交通警察、SPF、执法行动、警方、公路安全、酒精呼气检测
 
 
 ---
@@ -390,7 +498,7 @@ America wall street stock
 
 *2026-12-24 00:46｜8world*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fayt_3713.jpg%3Fitok%3DYECRbGWN&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/ayt_3713.jpg?w=1200&ssl=1&quality=75"></div>
 
 警方证实在中央快速公路连撞多车的巴士司机被警员开枪击中上半身，送院后不治。（图：CNA/Alyssa Tan）
 
@@ -410,7 +518,7 @@ America wall street stock
 
 警方发布的地图显示，警方在傍晚6点52分接获第一通求助电话，交警随后在7点08分跟上涉案巴士。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fmap.png%3Fitok%3Df6YJr4HR&q=75"></div><p align="center"><em>（图：新加坡警察部队）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/map.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：新加坡警察部队）</em></p>
 
 根据初步调查，有45辆车子在事件中损毁，还有21人受伤送院治疗，所有伤者的伤势都没有危及生命。
 
@@ -434,10 +542,6 @@ America wall street stock
 
 他说：“我已告诉警方，公众安全是首要考量。如果有人对公众安全构成威胁，警方应在必要且符合法律规定的情况下，使用致命武力。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fscreenshot_2026-12-23_235136.png%3Fitok%3DPO8cZxQF&q=75"></div><p align="center"><em>警证实司机有精神病史 目击者：现场听到枪声</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fimage_title_4.jpg%3Fitok%3DvH76fE7y&q=75"></div><p align="center"><em>巴士在中央快速公路接连撞上多辆车 警方已截停巴士</em></p>
-
 標籤：巴士意外、Central Expressway、CTE、CTE巴士撞多车
 
 
@@ -456,7 +560,7 @@ CapitaStar应用程序已恢复运作，公司已报警并向个人资料保护�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2FUntitled%2520Design%2520%285%29.jpg%3Fitok%3DqgXK0mEE&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/Untitled%20Design%20%285%29.jpg?w=1200&ssl=1&quality=75"></div>
 
 凯德集团旗下的会员奖励计划CapitaStar发生网络安全事故。（图：Google Play）
 
@@ -486,7 +590,9 @@ CapitaStar是本地的生活与购物奖励计划，会员可在参与计划的�
 
 公司对此事引起的担忧和不便致歉，并感谢会员的耐心等候和体谅。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_capitastar_apps.jpg%3Fitok%3DBmfcH2JA&q=75"></div><p align="center"><em>CapitaStar应用程序及相关服务暂无法使用 恢复后将补发积分</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_capitastar_apps.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>CapitaStar应用程序及相关服务暂无法使用 恢复后将补发积分</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_102106.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国元首谕令所有正副部长留任至任期届满</em></p>
 
 標籤：凯德集团、CapitaLand、capitastar
 
@@ -526,6 +632,8 @@ CapitaStar是本地的生活与购物奖励计划，会员可在参与计划的�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fimage_title_4.jpg%3Fitok%3DvH76fE7y&q=75"></div><p align="center"><em>巴士在中央快速公路接连撞上多辆车 警方已截停巴士</em></p>
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_102106.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国元首谕令所有正副部长留任至任期届满</em></p>
+
 標籤：accident、严重车祸、连环车祸、CTE巴士撞多车
 
 
@@ -554,6 +662,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 发言人也表示，如果订单由买家或系统取消，受影响的商家不会因此受到取消订单的处罚。 如果商家的订单履行表现因物流延误而受到影响，也可通过商家客服渠道寻求协助，并在适用的情况下申请豁免。 发言人表示，平台将继续为商家提供支持，并尽可能减少对商家业务运作的影响。 《8视界新闻网》已联系Ninja Van，以了解更多详情。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_102106.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国元首谕令所有正副部长留任至任期届满</em></p>
+
 標籤：物流公司、Ninja Van、Lazada、网购平台
 
 
@@ -575,6 +685,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2FB43268EF-318F-46B4-BE28-D7FB3D7B0F91.jpeg%3Fitok%3D4kyd5nVf&q=75"></div><p align="center"><em>示意图。（图：TODAY）</em></p>
 
 文庆路上段一个住宅单位发生破门行窃案，警方在接获报案后三小时内，逮捕一名涉嫌干案的60岁男子。警方今天（23日）发表文告说，昨天中午12点左右接获报案，指文庆路上段一个住宅单位发生破门行窃案。勿洛警署的警员展开后续调查，并借助警方电眼和闭路电视拍下的画面，确认男子的身份，在接获报案后三小时内将他逮捕。男子将在明天（24日）被控上法庭。他涉嫌触犯《刑事法典》第451条文，即破门入屋以干下可判监禁的罪行。一旦罪成，可被判坐牢最长十年及罚款。警方提醒公众，即使只是短暂外出，也应确保门窗和其他出入口锁好，同时避免在屋内存放大量现金和贵重物品。公众也可在出入口安装防盗警报器、感应灯或闭路电视，并定期检查，确保设备运作正常。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_102106.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国元首谕令所有正副部长留任至任期届满</em></p>
 
 標籤：housebreaking、破门行窃、文庆路
 
@@ -618,6 +730,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fscreenshot_2026-12-23_235136.png%3Fitok%3DPO8cZxQF&q=75"></div>
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_102106.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国元首谕令所有正副部长留任至任期届满</em></p>
+
 標籤：CTE巴士撞多车、中央快速公路、accident、交通意外、CTE
 
 
@@ -648,6 +762,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 针对个人资料保护委员会建议，无法充分保护个人资料的机构应将相关数据库转为离线状态，或减少持有的个人资料，龚君文认为，这些做法切实可行，不意味着数码化发展倒退。 他说，不少企业仍保存着多年前的顾客记录、未获录取的求职者资料，以及用于系统测试的资料副本。这些已经不再使用的资料，继续存放在网上，只会增加风险。 企业可以先将资料分类，日常营运所需的资料继续保留在线上，但加强保护；不常使用但仍须保存的资料可转为离线存档，超过保存期限的资料则应删除。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_102106.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国元首谕令所有正副部长留任至任期届满</em></p>
+
 標籤：网络攻击、网安事故、网络安全、个人资料保护、中小企业
 
 
@@ -669,6 +785,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 我国网安进入高度戒备状态，受访专家呼吁企业和机构立即行动，将网络安全列为首要任务。专家建议商家减少暴露在网上的资料，并主动、定期检查系统弱点，比攻击者先行一步解决疏漏，才能有效提高防护。
 
 新加坡科技设计大学信息系统科技与设计实务副教授龚君文表示：“不只是新加坡，我们的邻国马来西亚、印度、印尼、日本过去几个星期也先后提高了警戒那个成效就需要（商家）把那个网络安全看成必要，因为很多公司都能省就省，也有的企业买了很多防护工具，却没有足够的人手跟预算去设置和管理，一定要双双管齐下。”
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_102106.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国元首谕令所有正副部长留任至任期届满</em></p>
 
 標籤：网络安全、cybersecurity
 
@@ -722,83 +840,41 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 阿都阿兹指出，适逢年底学校假期及佳节，跨境交通需求有所增加。随着跨境德士配额扩大，协会目前也正在为新加入的司机处理相关行政事宜。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_102106.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国元首谕令所有正副部长留任至任期届满</em></p>
+
 標籤：新柔地铁系统、RTS
 
 
 ---
-### 实龙岗路商业大楼 四名中年妇涉嫌从事色情活动被捕
+### 网络安全威胁升级 马国砂拉越暂停政府服务电子付款
 
-*2026-12-23 18:40｜8world*
+*2026-12-24 07:36｜8world*
 
-警方在实龙岗路一带的商业大楼展开扫黄行动，逮捕四名涉嫌从事色情活动的中年女子。四名落网女子的年龄介于50岁至61岁，她们是在实龙岗路上段（Upper Serangoon Road）一座商业大厦落网。警方今天（23日）发文告说，宏茂桥警署的警员本月19日至22日到这座大厦展开执法行动，主要针对色情活动及按摩院相关违法行为。四名妇女因涉嫌触犯《妇女宪章》被捕，警方也在调查她们是否违反《按摩院法令》。警方：将严厉对付纵容租户违法的业主警方提醒业主对出租的场所负责，除了保持警惕，也应主动查核租户的经营活动。警方强调，将继续严厉打击色情活动。业主若明知租户利用有关场所从事色情活动或无照提供按摩服务，却仍加以纵容，警方也将采取严厉的执法行动。根据《妇女宪章》，任何人若在知情的情况下，完全或部分依靠他人卖淫所得维生，一旦罪成，可被判监禁最长七年及罚款最高10万元。重犯可被判监禁最长十年及罚款最高15万元。任何人经营、管理或协助管理色情交易场所，一旦罪成，可被判监禁最长五年、罚款最高10万元，或两者兼施。重犯可被判监禁最长七年、罚款最高15万元，或两者兼施。
+摘要：砂拉越政府因国家网络安全威胁升至警戒级别，今天（24日）起暂停政府服务电子付款设施。
 
-摘要：警方本月19日至22日在实龙岗路上段一座商业大厦展开扫黄行动，逮捕四名年龄介于50岁至61岁的女子。
+受影响付款方式包括信用卡、借记卡、网上银行转账和电子钱包；不涉及电子付款的政府服务照常。
 
-四名女子因涉嫌触犯《妇女宪章》被捕，警方也在调查她们是否违反《按摩院法令》。
-
-警方呼吁业主主动查核租户的经营活动，并强调将严厉对付纵容租户从事卖淫活动或无照提供按摩服务的业主。
+州政府称措施为加强网上付款系统安全；民众可在指定柜台以现金或支票付款。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Ffour_women_arrested.png%3Fitok%3D6XKrT9rN&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_075134.png?w=1200&ssl=1&quality=75"></div>
 
-警方在实龙岗路一带的商业大楼展开扫黄行动，逮捕四名涉嫌从事色情活动的中年女子。（图：新加坡警察部队）
+砂拉越政府暂停政府服务的电子付款设施。（图：Sarawak Tribune）
 
-警方在实龙岗路一带的商业大楼展开扫黄行动，逮捕四名涉嫌从事色情活动的中年女子。
+马来西亚砂拉越政府鉴于国家网络安全威胁从中等上调到警戒级别，宣布从今天起（24日）暂停政府服务的电子付款设施。
 
-四名落网女子的年龄介于50岁至61岁，她们是在实龙岗路上段（Upper Serangoon Road）一座商业大厦落网。
+马国媒体报道，受有关措施影响包括砂拉越政府服务平台和其他政府机构的付款系统，涉及信用卡、借记卡、网上银行转账和电子钱包等付款方式。不涉及电子付款的政府服务将照常运作。
 
-警方今天（23日）发文告说，宏茂桥警署的警员本月19日至22日到这座大厦展开执法行动，主要针对色情活动及按摩院相关违法行为。
+砂拉越公共服务数字化单位（Public Service Digitalisation Unit）发声明说，这项预防措施是为了让州政府有序地提升和加强网上付款系统的安全性，确保用户资料和交易受到保护。
 
-四名妇女因涉嫌触犯《妇女宪章》被捕，警方也在调查她们是否违反《按摩院法令》。
+民众仍可视付款项目和地点，在指定服务中心或政府机构柜台，以现金或支票付款。
 
-警方提醒业主对出租的场所负责，除了保持警惕，也应主动查核租户的经营活动。
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_102106.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国元首谕令所有正副部长留任至任期届满</em></p>
 
-警方强调，将继续严厉打击色情活动。业主若明知租户利用有关场所从事色情活动或无照提供按摩服务，却仍加以纵容，警方也将采取严厉的执法行动。
-
-根据《妇女宪章》，任何人若在知情的情况下，完全或部分依靠他人卖淫所得维生，一旦罪成，可被判监禁最长七年及罚款最高10万元。重犯可被判监禁最长十年及罚款最高15万元。
-
-任何人经营、管理或协助管理色情交易场所，一旦罪成，可被判监禁最长五年、罚款最高10万元，或两者兼施。重犯可被判监禁最长七年、罚款最高15万元，或两者兼施。
-
-標籤：实龙岗路上段、upper serangoon road、扫黄、卖淫活动、按摩院、妇女宪章、SPF
-
-
----
-### 聚会规模缩小 圣诞蛋糕掀“小巧风”
-
-*2026-12-23 16:03｜蔡可涵*
-
-欢庆圣诞节，传统树桐蛋糕不再是唯一选择。今年，小巧精致、造型可爱的圣诞蛋糕受到更多消费者的青睐。
-
-本地连锁烘焙业者Edith Patisserie今年推出三种口味的树桐蛋糕，包括黑巧克力麻糬、抹茶黑巧克力，以及无糖葡萄酸奶口味。每个蛋糕重约一公斤，可供至少十人享用。
-
-联合创办人王永发接受《8视界新闻网》访问时表示，尽管今年推出的树桐蛋糕口味新颖，销量却同比下滑约20%。反观直径约10公分、以圣诞树和圣诞老人等为造型的小型蛋糕，销量同比增加约76%。
-
-他说：“可能是因为现在聚会人数比较少，顾客不需要购买太大的蛋糕，如果推出尺寸较小的树桐蛋糕，市场反应或许会更好。“
-
-他也观察到，近年来消费者越来越注重健康，就连一些年轻顾客也希望减少糖分的摄取。店里今年推出的无糖树桐蛋糕反应不错，明年考虑推出更多这类产品。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Flogcakes.jpeg%3Fitok%3DvGQapLGy&q=75"></div>
-
-连锁烘焙业者Edith Patisserie今年的小型圣诞蛋糕销量同比增加约76%，树桐蛋糕销量则下滑约两成。
-
-位于勿洛的邻里蛋糕店Choc a Bloc预计，今年的蛋糕销量同比增加一到两成，目前仍陆续接到订单。
-
-蛋糕店老板罗如億说，顾客虽然愿意尝试新口味，但往往还是会回头购买熟悉的巧克力经典口味。
-
-业者指出，节庆送礼也是推动销量的因素之一，有顾客为了送礼给客户和同事，一次过购买了4000到5000元的产品。
-
-罗如億说：“平时生活压力不小，到了圣诞还是有很多人愿意花钱，让自己和身边的人开心一下。”
-
-业者指出，原材料成本今年上涨至少两成，其中巧克力的成本就涨了三到四成。
-
-面对激烈的市场竞争，罗如億只把巧克力蛋糕的售价每公斤调高三到五元，涨幅仍不足以抵消增加的成本。至于为圣诞节推出的树桐蛋糕，则维持去年的售价。
-
-“消费者对价格较为敏感，如果商品涨价，就可能减少购买，所以我们宁可薄利多销，也要留住顾客。”
-
-標籤：Christmas、logcakes、树桐蛋糕、圣诞蛋糕
+標籤：网络攻击、cyberattack、cybersecurity、砂拉越、Sarawak
 
 
 ---
@@ -828,6 +904,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 生态旅游将继续是柔佛州力争吸引更多游客的一大焦点，但要如何兼顾旅游发展，生态保育和村民的利益，将是这些村落面对的挑战。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_102106.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国元首谕令所有正副部长留任至任期届满</em></p>
+
 標籤：马来西亚、柔佛州、Malaysia、Johor
 
 
@@ -854,9 +932,9 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 其中，天然资源及环境永续部长亚瑟古律（Arthur Joseph Kurup）的辞职情况仍有待确认。 亚瑟古律较早前在社媒Facebook透露，自己正在越南代表马国出席研讨会，并强调对国家的责任与承诺不变。 媒体已联系亚瑟确认是否已提呈辞职信。 随着国阵主席阿末扎希宣布撤回对首相安华领导的团结政府的支持，国阵内阁成员纷纷辞职。 据早前报道，巫统最高理事会已指示国阵国会议员辞去内阁职务，并提醒他们，若选择继续留在安华领导的政府，可能面对党纪处分，甚至法律行动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_172820.png%3Fitok%3DexJISGCG&q=75"></div><p align="center"><em>卡立诺丁：安华曾多次致电 建议委任他为副首相</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_102106.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国元首谕令所有正副部长留任至任期届满</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fkhalid.jpg%3Fitok%3Dpggnipf2&q=75"></div><p align="center"><em>马来西亚国防部长卡立诺丁宣布辞职</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_172820.png%3Fitok%3DexJISGCG&q=75"></div><p align="center"><em>卡立诺丁：安华曾多次致电 建议委任他为副首相</em></p>
 
 標籤：马国国阵退出团结政府、巫统、辞职、阿末扎希、安华
 
@@ -892,6 +970,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 另一方面，受东北季候风影响，泰国湾南部海域的浪高介于两到三米，雷雨地区的浪高可能超过三米。当局提醒沿海居民提防巨浪，并吁请小型船只暂时不要出海。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_102106.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国元首谕令所有正副部长留任至任期届满</em></p>
+
 標籤：曼谷、Bangkok、降温
 
 
@@ -925,6 +1005,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 马国永久居民、长期准证持有者，以及外交人员可豁免提交数码入境卡，但仍需提交健康申报。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fscreenshot_2026-12-22_101219.png%3Fitok%3DPuJpOOBT&q=75"></div><p align="center"><em>马国明年起启用新版数码入境卡 外国旅客须申报健康资料</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_102106.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国元首谕令所有正副部长留任至任期届满</em></p>
 
 標籤：马来西亚、入境卡、Malaysia、arrival card
 
@@ -976,6 +1058,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 不过，一旦入境准证收费调高、每年十天免费入境优惠取消，他认为继续在平日开车入境已不符经济效益，因此将考虑改搭新柔地铁或巴士。 他也和其他受访的乘客一样，愿意花9令吉搭地铁过来狮城，回程若不赶时间或关卡交通不太拥堵，则将选择乘搭巴士。 他认为，新柔地铁开跑将能改善关卡拥堵的问题，乘客可在出发站完成两国的通关手续，无须像搭巴士一样，在两国关卡分别下车再重新排队等候巴士，能省下不少时间。 不过，若要携带行李前往机场，或购买较多生活必需品带到新加坡，他认为开车始终比较方便。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_102106.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国元首谕令所有正副部长留任至任期届满</em></p>
+
 標籤：新柔地铁、RTS Link、马来西亚、Malaysia、票价、越堤
 
 
@@ -1004,41 +1088,123 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 警方目前也在调查另外四名年龄介于15岁至19岁的涉案者，怀疑他们事发时也在场目睹袭击过程，却没有出手制止。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_102106.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国元首谕令所有正副部长留任至任期届满</em></p>
+
 標籤：霸凌、控谋杀罪、致死、青少年、东爪哇省
 
 
 ---
-### 厄尔尼诺现象引发严重旱情 印尼白米产量或大幅下滑
+### 俄乌圣诞停火启动 泽连斯基称若俄军违约将对等回应
 
-*2026-12-23 18:33｜8world*
+*2026-12-24 08:55｜8world*
 
-摘要：厄尔尼诺引发严重旱情，可能导致印尼白米产量大幅下滑，并推高明年进口压力。
+摘要：俄乌首轮48小时圣诞节停火正式启动，泽连斯基称若俄军违约，乌军将对等回应。
 
-官方预计今年11月至明年1月白米产量年比减25%至372万吨；明年1月料锐减近五成至89万吨。
+停火生效前夕，俄军向基辅和多个乌克兰主要城市发射导弹和无人机，造成死伤。
 
-供应紧张可能使米价维持近历史高位，加剧食品通胀和民众生活负担。
+泽连斯基称乌克兰愿把停火延至明年1月8日后，但怀疑普京会同意；特朗普承诺加快交付爱国者拦截导弹。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fscreenshot_2026-12-23_183330.png%3Fitok%3DiQlQWkd5&q=75"></div><p align="center"><em>示意图。（图：法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F2026-12-22t133202z_208548005_rc2g8paz2r65_rtrmadp_3_ukraine-crisis-zelenskiy-ambassadors.jpg%3Fitok%3D_7iW-dQM&q=75"></div>
 
-厄尔尼诺现象引发的严重旱情，可能导致印度尼西亚的白米产量大幅下滑。分析人士指出，印尼明年可能面临越来越大的白米进口压力，国内米价也可能持续处于接近历史最高纪录的水平。
+泽连斯基誓言，如果俄军违反停火协议，乌军将作出对等回应。（图：路透社）
 
-《路透社》报道，印尼官方数据显示，今年11月到明年1月的白米产量预计同比减少25%，到372万吨。其中，明年1月的产量预计锐减近五成，到89万吨。
+俄罗斯和乌克兰首轮为期48小时的圣诞节停火正式启动。乌克兰总统泽连斯基誓言，如果俄军违反停火协议，乌军将作出对等回应。
 
-分析人士指出，持续干旱和间歇性暴雨等恶劣天气，可能导致明年4月收割的稻米进一步减产。
+俄军在圣诞节停火协议生效前夕，向乌克兰首都基辅和多个主要城市发射导弹和无人机，造成。
 
-印尼是全球第四大白米消费国，每年必须生产至少3280万吨白米，才能避免进口。分析人士预计，政府可能在明年8月或9月决定是否进口大米，届时全年大部分产量将已明朗。
+双方也计划在元旦及东正教圣诞节期间实施临时。
 
-印尼气象部门预计，全国61%的地区将比往年更迟进入雨季，雨季持续时间也将缩短。旱情也推高了农业成本，农民必须增设水井，以确保农作物获得足够水源。
+泽连斯基昨天（23日）接受美国新闻网站Axios访问时表示，乌克兰已向美国政府表明，愿意将停火协议延长到明年1月8日之后。不过，他对俄罗斯总统普京会否同意进一步延长停火，持怀疑态度。
 
-为应对厄尔尼诺现象带来的影响，印尼政府今年已加大国内白米采购力度。不过，截至本月中旬，印尼国家粮食物流管理局的白米库存已从今年7月的525万吨，下降到410万吨。
+泽连斯基也表示，美国总统特朗普已承诺加快向乌克兰交付爱国者防空拦截导弹。
 
-白米供应紧张可能导致米价居高不下，加剧食品通胀，并加重民众的生活负担。
+泽连斯基上星期接受《路透社》访问时表示，尽管俄罗斯加大袭击乌克兰城市及电力基础设施，但乌克兰自今年9月以来，就没有再收到美国提供的任何爱国者拦截导弹。
 
-標籤：印度尼西亚、Indonesia、白米、rice、El Niño、厄尔尼诺
+俄乌圣诞停火启动 泽连斯基称若俄军违约将对等回应
+
+继特朗普与普京通话 俄乌互相空袭基础设施
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F19%2F00000.png%3Fitok%3DihF9x72d&q=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_102106.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国元首谕令所有正副部长留任至任期届满</em></p>
+
+標籤：停火协议、ceasefire、ceasefire agreement、乌克兰危机 (1550286)
+
+
+---
+### 法国签发记者证机构遭入侵 19岁嫌犯落网
+
+*2026-12-24 08:33｜8world*
+
+法国负责签发官方记者证的机构遭人入侵，导致近15万7000人的个人资料外泄，年仅19岁的嫌犯落网。法新社报道，巴黎检察署证实，嫌犯前天（22日），也就是记者个资外泄的隔天，在图尔市（Tours）落网。法国记者证委员会表示，旗下平台所有个人账户都受到影响，包括在职和退休记者。外泄资料包括姓名、个人联络资料和照片，但不包括银行资料。初步调查显示，系统存在安全漏洞，让黑客在入侵一个账户后，就能获取其他账户的资料。委员会已报警，并通报内政部和数据保护监管机构。国际媒体监督组织“无国界记者”谴责这起网络攻击严重侵犯记者的隐私，危及他们的安全，并表示将采取法律行动。法国工会指出，记者面对的威胁、袭击和骚扰事件日益增多，个人资料遭窃取并在暗网上出售，尤其令人担忧。
+
+摘要：法国记者证委员会平台遭入侵，近15万7000名在职和退休记者个资外泄。
+
+外泄资料包括姓名、联络资料和照片，不包括银行资料；初步调查指系统漏洞让黑客可取得其他账户资料。
+
+19岁嫌犯前天（22日）在图尔市落网；无国界记者谴责攻击危及记者安全，并将采取法律行动。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_083458.png%3Fitok%3Dso646zEy&q=75"></div>
+
+法国负责签发官方记者证的机构遭人入侵，导致近15万7000人的个人资料外泄。（图：法新社）
+
+法国负责签发官方记者证的机构遭人，导致近15万7000人的个人资料外泄，年仅19岁的嫌犯落网。
+
+法新社报道，巴黎检察署证实，嫌犯前天（22日），也就是记者个资外泄的隔天，在图尔市（Tours）落网。
+
+法国记者证委员会表示，旗下平台所有个人账户都受到影响，包括在职和退休记者。外泄资料包括姓名、个人联络资料和照片，但不包括银行资料。
+
+初步调查显示，系统存在安全漏洞，让黑客在入侵一个账户后，就能获取其他账户的资料。委员会已报警，并通报内政部和数据保护监管机构。
+
+国际媒体监督组织“无国界记者”谴责这起网络攻击严重侵犯记者的隐私，危及他们的安全，并表示将采取法律行动。
+
+法国工会指出，记者面对的威胁、袭击和骚扰事件日益增多，个人资料遭窃取并在暗网上出售，尤其令人担忧。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_102106.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国元首谕令所有正副部长留任至任期届满</em></p>
+
+標籤：网路攻击、cyberattack、hackers、黑客、法国
+
+
+---
+### 美中同意延长贸易休战期半年 至明年7月10日
+
+*2026-12-24 07:15｜8world*
+
+摘要：美国财政部长贝森特宣布，美中同意把贸易休战期延长多半年至明年7月10日。
+
+原本下月10日到期的休战协议获延长，双方称可避免经济受不必要干扰。
+
+美方表示将继续同中方建立贸易关系，同时推动生产回流美国并维护国家安全。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F2026-12-08t150725z_2133149924_rc2q3palmsnu_rtrmadp_3_iran-crisis-usa-sanctions.jpg%3Fitok%3DpRtwIlu5&q=75"></div>
+
+美国财政部长贝森特宣布，美国和中国同意将两国的贸易休战期延长多半年。（图：路透社）
+
+美国财政部长贝森特宣布，美国和中国同意将两国的贸易休战期延长多半年，直到明年7月10日。
+
+贝森特在X社交平台发表同美国贸易代表格里尔的联合声明，宣布这个消息。
+
+声明说，美国总统特朗普和中国国家主席习近平今年内举行四次会晤，美中关系达到了有史以来最牢固的水平。
+
+在此进展的基础上，美中两国已同意延长下个月10日到期的贸易休战协议，避免对经济造成不必要的干扰，同时让双方能够加大力度，重振关键产业。
+
+声明强调，美方将继续同中方合作，建立既能让更多生产活动回流美国，又能维护美国国家安全的贸易关系。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_102106.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国元首谕令所有正副部长留任至任期届满</em></p>
+
+標籤：中美贸易休战协议、trade agreement、贸易战、美国、China
 
 
 ---
@@ -1070,6 +1236,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 爱知县警方认为这是一起街头抢劫案，相信有三名嫌犯乘坐白色休旅车逃离现场，目前正追查他们的下落。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_102106.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国元首谕令所有正副部长留任至任期届满</em></p>
+
 標籤：日本、Japan、街头抢劫、robbery
 
 
@@ -1097,6 +1265,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 一名受访者说，要她从头到尾自己腌制泡菜，她可应付不来。调查显示购买现成泡菜的韩国家庭比率，已从2020年的不到三成增到四成以上。有泡菜工厂就表示，今年的整体销售额倍增。高档泡菜也越来越受欢迎，有业者的销售额去年就激增42%。不过,韩国泡菜业者仍面对低价中国进口泡菜的竞争。
 
 一名泡菜研究所的专家指出，韩国泡菜必须以品质取胜，突出保健价值。韩国泡菜去年的出口额创下1亿6400万美元的新高。亲手腌制泡菜的韩国人越来越少，这道国民美食却在现成泡菜助推下，继续风靡国际。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_102106.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国元首谕令所有正副部长留任至任期届满</em></p>
 
 標籤：韩国、泡菜、South Korea、Kimchi
 
@@ -1132,6 +1302,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 近年来，东南亚诈骗集团每年从全球网民手中骗取数百亿美元。随着缅甸和柬埔寨加大打击诈骗活动的力度，部分犯罪集团已转移到规模较小的据点，继续从事诈骗活动。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_102106.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国元首谕令所有正副部长留任至任期届满</em></p>
+
 標籤：诈骗园区、scam centre、缅甸
 
 
@@ -1152,7 +1324,7 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fscreenshot_2026-12-23_215549.png%3Fitok%3DvZtMcXoR&q=75"></div><p align="center"><em>芬兰空军。（图：美联社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_215549.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>芬兰空军。（图：美联社）</em></p>
 
 芬兰空军在芬兰领空击落一架疑似无人机，相关部门正调查这起涉嫌侵犯领空的事件。
 
@@ -1161,6 +1333,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 芬兰军方较早前表示，正在西海岸展开反无人机行动，但拒绝透露被击落的飞行器是否从西面进入芬兰领空。
 
 今年以来，多架军用无人机从东面误入芬兰、爱沙尼亚、拉脱维亚和立陶宛领空，其中大部分来自乌克兰，引发外界担忧俄乌战争可能蔓延到同俄罗斯接壤的北大西洋公约组织成员国。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_102106.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国元首谕令所有正副部长留任至任期届满</em></p>
 
 標籤：芬兰、Finland、侵犯领空、airspace
 
@@ -1198,111 +1372,47 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 俄乌双方都否认蓄意攻击平民。根据双方达成的协议，第一轮为期48小时的圣诞节停火，将在新加坡时间明天（24日）清晨5点生效。双方都承诺遵守停火安排。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_102106.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国元首谕令所有正副部长留任至任期届满</em></p>
+
 標籤：俄罗斯、Russia、Ukraine、乌克兰
 
 
 ---
-### 梁杰财遇害掀安全忧虑 纽约亚裔还安全吗？
+### 中国山西化工厂爆炸起火 至少两人死亡
 
-*2026-12-23 19:38｜8world*
+*2026-12-24 07:26｜8world*
 
-摘要：华裔厨师梁杰财在纽约地铁遇袭身亡，再次引发当地亚裔社群对人身安全的忧虑。
+中国山西省一座化工厂发生爆炸，引发大火，目前已造成至少两人死亡。《新华社》报道，爆炸事故发生在昨晚（23日）10点10分左右。出事的德鑫化工厂位于运城市新绛县的经济技术开发区。报道说，爆炸引发大火，浓烟直冲云霄。附近建筑的窗户也被爆炸震碎。紧急部门从附近城镇派遣额外人员前往救援。网民在社交媒体抖音上发布视频说，他们在数十公里外的地方也感受到震动。根据网传的视频显示，一颗火球照亮了夜空，房间内散落着碎玻璃。不过，法新社无法证实这些视频的真伪。
 
-纽约警方将在地铁增派300名警员并获国民警卫队支援；亚裔社群对加强保安和扩大监控风险看法不一。
+摘要：中国山西运城新绛县德鑫化工厂昨晚（23日）发生爆炸并引发大火，至少两人死亡。
 
-当局称暂无证据显示袭击涉及种族动机，但今年纽约反亚裔仇恨犯罪案件总数已超过去年全年。
+爆炸造成浓烟冲天，附近建筑窗户被震碎；紧急部门从附近城镇增派人员救援。
 
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2312newyork.jpg%3Fitok%3DLUMhGVYz&q=75"></div>
-
-民众在纽约市进行抗议活动，声援不幸遇害的梁杰财。（图：法新社）
-
-华裔厨师梁杰财在美国纽约地铁遇袭身亡，再次引发当地亚裔社群对人身安全的忧虑。部分居民甚至劝家人尽量避免搭乘地铁，包括年长者、女性及需要上夜班的家庭成员。 亚洲新闻台CNA报道，尽管当局表示，目前没有证据显示这起袭击涉及种族动机，但事件已令原本就对自身安全感到忧虑的亚裔社群，再次陷入不安。 非营利组织亚裔美国人联合会（Asian American Federation）项目主任金雅英（Ahyoung Kim）说，她近期听到最令人心痛的情况，就是亚裔居民感到不安全，甚至劝家人不要搭乘地铁。 她说，被劝告的对象不仅包括年长人士，也包括孩子、女性家庭成员，以及需要上夜班的人。 梁杰财遇害事件在美国引发广泛愤慨，各地陆续举行抗议和悼念活动，其中包括一场横跨布鲁克林大桥（Brooklyn Bridge）的大型游行。 纽约市长曼达尼（Zohran Mamdani）上星期承诺，将为梁杰财的家属争取公道。 这起案件也引起中国政府的外交抗议，美国总统特朗普则协助安排梁杰财在中国的亲属赴美。
-
-梁杰财遇害后，纽约市警察局（NYPD）宣布在地铁系统增派300名警员巡逻，并获得国民警卫队（National Guard）支援。 不过，亚裔社群对于如何加强安全保障，有不一样的看法。 金雅英指出，许多居民，尤其是曾发生类似事件的社区，要求当局重新加强保安措施。 但另一方面，也有人担心，加强保安是否会导致政府扩大监控，进而让新移民或移民家庭面临新的风险。 她呼吁设立由警方以外的独立机构负责的机制，专门追踪针对亚裔的事件，并强调当局不应只在案件受到关注时才采取行动，而应在媒体关注热度消退后，继续推动相关改革。 梁杰才遇害案并非纽约华裔社群近期发生的唯一暴力事件。 上个月，皇后区法拉盛（Flushing）一名按摩院女员工遭人刺伤身亡；同月，另一名华裔妇女在唐人街的公寓内遭性侵及杀害。
-
-纽约市有超过150万名亚裔居民。自19世纪以来，亚裔移民一直是当地多元文化的重要组成部分。 然而，亚裔社群对安全的担忧并非新现象。冠病疫情期间，针对亚裔的骚扰及暴力事件更为严重。 哥伦比亚大学中国社会政策中心（China Center for Social Policy）研究团队一份报告显示，2022年有70%纽约华裔居民在日常生活中经历种族歧视。 尽管纽约市警察局记录的反亚裔仇恨犯罪案件数量在疫情后大幅下降，但初步数据显示，今年的案件总数已比去年全年多。
-
-標籤：华裔厨师遇袭、梁杰财、Jacky Liang Jie Cai、地铁遇袭、Subway Attack、亚裔、纽约市
-
-
----
-### 玻利维亚暴雨成灾 至少六人死亡 35名矿工受困
-
-*2026-12-23 15:48｜8world*
-
-摘要：厄尔尼诺引发玻利维亚暴雨成灾，造成至少6人死亡、60多人失踪。
-
-拉巴斯以北马皮里镇一座金矿被河水灌入，35名矿工受困地下。
-
-矿工已爬到通风井高处待援；救援人员需专门机械设备展开营救。
+网传视频称数十公里外也有震感，但法新社无法证实相关视频真伪。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fscreenshot_2026-12-23_154740.png%3Fitok%3DRvoZK0xU&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_072652.png%3Fitok%3Dxvq8EQIm&q=75"></div>
 
-玻利维亚马皮里镇暴雨成灾，35名矿工受困。（图：美联社）
+中国山西省一座化工厂发生爆炸，引发大火，目前已造成至少两人死亡。（图：新华社）
 
-受厄尔尼诺现象影响，导致玻利维亚暴雨成灾，造成至少六人死亡，60多人失踪，另外35名矿工受困。
+中国山西省一座化工厂发生爆炸，引发大火，目前已造成至少两人死亡。
 
-《法新社》报道，受困矿工所在的金矿位于距离玻利维亚行政首都拉巴斯以北约320公里的马皮里镇。
+《新华社》报道，爆炸事故发生在昨晚（23日）10点10分左右。出事的德鑫化工厂位于运城市新绛县的经济技术开发区。
 
-当地民防部门表示，救援人员正争分夺秒，设法营救受困矿工。
+报道说，爆炸引发大火，浓烟直冲云霄。附近建筑的窗户也被爆炸震碎。
 
-军方表示，事发时，矿工正在一座只有一个出入口的地下矿井作业，附近河流的河水涌入矿井，导致矿工受困。
+紧急部门从附近城镇派遣额外人员前往救援。
 
-矿工已沿着通风井爬到矿井内的最高处，等待水位下降。救援人员需要专门的机械设备才能展开营救行动。
+网民在社交媒体抖音上发布视频说，他们在数十公里外的地方也感受到震动。
 
-当局指出，厄尔尼诺现象尚未达到顶峰，但已在拉丁美洲多个地区引发极端天气，导致一些地区旱情加剧，另一些地区则发生致命洪灾。
+根据网传的视频显示，一颗火球照亮了夜空，房间内散落着碎玻璃。
 
-標籤：厄尔尼诺、El Nino、玻利维亚、Bolivia
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_102106.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国元首谕令所有正副部长留任至任期届满</em></p>
 
-
----
-### 老板用AI写电邮派工作 员工抱怨：感觉被AI骚扰
-
-*2026-12-23 15:39｜8world*
-
-摘要：越来越多管理人员用AI写报告、发信息、追踪进度，但员工反映因此收到更多冗长指示、工作量增加。
-
-法国调查显示，55%管理人员每周至少使用一次AI工具处理报告、数据分析和同事沟通。
-
-专家提醒，AI可协助生产和组织工作，但团队沟通不应只为省时间而交给AI，管理仍须以人为本。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261204_ls_ai-tools-chatgpt.jpg%3Fitok%3DeOPgcEOp&q=75"></div><p align="center"><em>示意图。（图：Pexels）</em></p>
-
-从撰写电邮、制作报告，到利用人工智能（AI）代理追踪工作进度，越来越多管理人员将AI融入日常管理。不过，老板利用AI节省时间的同时，却可能给员工带来更多工作和冗长的信息，甚至有员工直言，感觉自己正被老板的AI“骚扰”。
-
-法新社报道，法国一项调查显示，55%的管理人员每星期至少使用一次人工智能工具，处理撰写报告、分析数据和向同事发送信息等工作。
-
-一名曾在瑞士一家媒体担任社交媒体经理的女子表示，过去发现自己经常重复向员工传达相同信息，却没有达到效果，于是开始尝试利用生成式AI给予团队反馈，结果令她相当满意。
-
-此外，大型科技企业高层也开始利用AI协助管理。Google首席执行官皮查伊（Sundar Pichai）利用AI代理追踪工作进度；Meta首席执行官扎克伯格据报尝试打造AI分身与员工互动；瑞典金融科技公司Klarna首席执行官西米亚特科夫斯基（Sebastian Siemiatkowski）则曾以AI虚拟分身发布季度业绩。
-
-不过，并非所有员工都欢迎老板利用AI管理团队。
-
-一名时尚初创公司的客户经理说，老板几乎所有工作成果都经过AI处理，就连发给员工的信息也不例外。同事之间甚至开玩笑称：“我们的老板就是ChatGPT。”
-
-她称老板利用AI生成过于复杂的Excel文件和晦涩难懂的简报，导致员工还得花时间修改和精简。
-
-另一名在阿姆斯特丹科技初创公司工作的员工也表示，自从老板大量使用AI代理后，她不断收到由AI草拟的工作指示，工作量随之增加，让她感觉自己像是被“骚扰”。
-
-法国国家数字科学与技术研究所（INRIA）社会学家弗格森（Yann Ferguson）指出，AI正改变管理人员的工作方式，尤其是负责管理大型团队的中层主管。
-
-不过，AI生成的电邮可能过于冗长、缺乏人情味，甚至未能准确反映实际情况。他认为，人与人之间的沟通是管理工作的重要部分，不应单纯为了节省时间而交给AI。
-
-法国国立工艺学院管理与人力资源转型观察站主任德茹（Cécile Dejoux）则认为，管理人员可利用AI处理生产和组织工作，但在与团队互动时，必须以人为本。
-
-標籤：职场、老板、boss、人工智能、Artificial Intelligence
+標籤：大爆炸、explosion、大火、死亡、china 中国
 
 
 ---
@@ -1329,6 +1439,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 根据警方调查，三重警分局于当天晚上11点50分左右接获通报，指中兴桥附近有五六人发生打架纠纷，随即调派警员前往支援。 警员到场后发现，事件涉及一名54岁吴姓男子与46岁黄姓女友发生争吵。一名18岁蔡姓男子路过时上前劝阻，双方发生口角及推挤。 当时，二重派出所詹姓警员听见无线电通报后，立即驾驶警车鸣笛赶往现场，不料途中发生致命车祸。 三重警分局长黄国政星期三（23日）亲自前往相验现场向死者家属致歉。他表示，涉案警员因一时心急，未能停等并留意左右车辆，导致悲剧发生。 他也说，事故发生后涉案警员非常懊悔，也承认自身疏失，并表示会承担责任。
 
 根据台湾《道路交通安全规则》，警备车执行紧急任务时，若同时开启警示灯及警鸣器，可不受交通标志、标线及号志指示限制。 不过，享有优先通行权并不代表可以免除交通安全责任。即使执行紧急任务，警员经过红灯路口时，仍须减速慢行、注意左右来车及其他道路使用者的安全。 据报道，若警员通过路口时未充分减速，或未留意横向来车情况，仍可能须为事故承担过失责任。 新北地检署指出，詹姓警员已被移送地检署接受讯问，检警将调查事故经过及厘清责任。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_102106.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国元首谕令所有正副部长留任至任期届满</em></p>
 
 標籤：致命车祸、不治身亡、警车
 
@@ -1359,6 +1471,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 此外，截至昨天（22日），香港本流感季共通报了1126起重症或死亡病例，当中超过八成是年长者，大部分患有长期疾病。
 
 在儿童方面，又有一名三岁女童感染甲型流感后并发急性坏死性脑病变，目前情况危急。这也是香港今年第32起儿童流感重症病例。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_102106.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国元首谕令所有正副部长留任至任期届满</em></p>
 
 標籤：香港、Hong Kong、流感、influenza
 
@@ -1396,6 +1510,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 暂停期限将在明年1月10日届满，两国目前正商讨延长安排。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_102106.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国元首谕令所有正副部长留任至任期届满</em></p>
+
 標籤：中美关系、中国、China、稀土
 
 
@@ -1417,10 +1533,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 中东呼吸综合征于2012年首次在沙特阿拉伯及约旦被发现，与冠病毒病（COVID-19）一样，属于冠状病毒家族。 不过，昆士兰大学医学院教授保罗·格里芬（Paul Griffin）指出，中东呼吸综合征虽然可能引发更严重的疾病，但传播能力远低于冠病。 他说，中东呼吸综合征被发现至今超过十年，全球累计确诊病例仍只有2649例。 世卫组织数据显示，全球至今累计通报超过2600例经实验室确诊的中东呼吸综合征病例，其中约84%来自阿拉伯半岛。 中东呼吸综合征主要通过接触受感染的骆驼传播，也可能在人与人之间传播，尤其是在密切接触的情况下。 感染者可能出现发烧、咳嗽及呼吸急促等症状，严重时可引发肺炎及多重器官衰竭。
 
 目前尚无专门针对中东呼吸综合征的疫苗或特效药物。世卫组织建议民众接触动物及其产品前后应彻底洗手，并避免接触生病的骆驼，也不应饮用未经消毒的生驼奶或食用未彻底煮熟的驼肉。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F1798023348-image.jpg%3Fitok%3D4Jyp6SVS&q=75"></div><p align="center"><em>中国时隔11年再现MERS病例 我国加强入境筛查</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fmers.jpg%3Fitok%3Dm9LxmByc&q=75"></div><p align="center"><em>新疆出现中东呼吸综合征病例 传染病管理局：加强边境防疫</em></p>
 
 標籤：中东呼吸综合征、MERS、中国新疆、病源、传播途径
 
@@ -1462,6 +1574,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 有关协会强调，商家在提供宠物友好服务时，也应兼顾其他消费者的权益。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_102106.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国元首谕令所有正副部长留任至任期届满</em></p>
+
 標籤：中国、China、宠物、pet dog
 
 
@@ -1491,6 +1605,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 氯霉素是一种抗生素，中国禁止将它用于食用动物养殖。人体摄入残留在食品中的氯霉素，可能损害造血功能，并增加细菌产生耐药性的风险。
 
 此外，当局也发现多种食品不符合食品安全标准，包括鸡肉、长豆角、辣椒、香蕉、带子、海虾和海鱼，涉及农兽药残留和重金属超标等问题。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_102106.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国元首谕令所有正副部长留任至任期届满</em></p>
 
 標籤：中国、China、chinese sausage、腊肠
 
@@ -1536,6 +1652,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 受访律师指出，若楼下住户能证明渗漏造成财产损失，可依法要求赔偿维修、清洁及房屋贬值等损失。不过，要求对方强制置换或购买房屋，获得法院支持的可能性较低。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_102106.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国元首谕令所有正副部长留任至任期届满</em></p>
+
 標籤：独居老人、elderly man、湖南、China、中国
 
 
@@ -1569,6 +1687,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 《新城广播》报道，中国外交部发言人郭嘉昆在例行记者会上，没有证实黎智英住院，但指出，香港特区政府对所有在囚人员一视同仁，严格按照法律规定，确保羁押环境安全、人道和健康，并提供适当和及时的医疗照顾。
 
 79岁的黎智英今年2月因涉及勾结外国势力和发布煽动刊物，被判坐牢20年，是香港国安法实施以来最重的刑罚。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_102106.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国元首谕令所有正副部长留任至任期届满</em></p>
 
 標籤：Jimmy Lai、黎智英、Hong Kong、香港
 
@@ -1606,6 +1726,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 根据《中华人民共和国消费者权益保护法》，鲜花等容易腐坏的商品，一般不适用于七日无理由退货规定。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_102106.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国元首谕令所有正副部长留任至任期届满</em></p>
+
 標籤：中国、China、长春、玫瑰
 
 
@@ -1638,6 +1760,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 当局也将加强研究及规范AI技术在短视频中的应用，以维护公众利益，并改善网络环境。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_102106.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国元首谕令所有正副部长留任至任期届满</em></p>
+
 標籤：中国、China、人工智能、Artificial intelligence、短视频、shorts、博取流量、网络乱象
 
 
@@ -1667,6 +1791,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 此外，姚文表示，对中、马两国进一步深化经济合作的潜力充满信心，并指出，中国能够为马国产品提供庞大的市场。
 
 他希望中、马合作的东海岸铁路未来能够成为连接中国无缝铁路网络的一部分，让马国产品更容易进入中国市场。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_102106.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国元首谕令所有正副部长留任至任期届满</em></p>
 
 標籤：榴梿、durian
 
@@ -1703,5 +1829,7 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 标普全球是首家下调英伟达信用评级的主要评级机构。机构上个月底曾以英伟达管理层存在“弱点”为由，将公司列入负面信用观察名单。
 
 消息公布后，之前已受晶片出口管制法案打击的英伟达股价一度大幅下挫，随后收复部分失地，闭市时下跌4.6%。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_102106.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国元首谕令所有正副部长留任至任期届满</em></p>
 
 標籤：黄仁勋、Jensen Huang、英伟达、NVIDIA、S&P Global、标普全球、信用评级

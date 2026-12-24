@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-24T02:03:17+00:00</updated>
+  <updated>2026-12-24T02:48:54+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,55 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/darkan-wind-farm-latest-wa-renewable-project-approved/107533054</id>
+    <title>Farmers confident hosting $2b wind energy project will help their properties</title>
+    <updated>2026-12-24T02:48:54+00:00</updated>
+    <author>
+      <name>Andrew Chounding</name>
+    </author>
+    <content type="html"><![CDATA[<p>West Arthur Wind Farm set to be one of WA's most significant when completed.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/darkan-wind-farm-latest-wa-renewable-project-approved/107533054"/>
+    <summary>West Arthur Wind Farm set to be one of WA's most significant when completed.</summary>
+    <category term="Wind Energy"/>
+    <category term="State and Territory Government"/>
+    <category term="Regional Communities"/>
+    <published>2026-12-24T02:48:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/chips-mackinolty-betty-cowboy-outfit-cartoon-darwin-exhibition/107529188</id>
+    <title>Betty wanted a cowboy outfit for Christmas. Her dad's reply is an NT classic</title>
+    <updated>2026-12-24T02:44:37+00:00</updated>
+    <author>
+      <name>Matt Garrick</name>
+    </author>
+    <content type="html"><![CDATA[<p>More than 30 years after it was first released, Chips Mackinolty's iconic artwork about the girl who wanted a cowboy outfit for Christmas lives on as a commentary on NT politics – and has now returned for a new exhibition.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/chips-mackinolty-betty-cowboy-outfit-cartoon-darwin-exhibition/107529188"/>
+    <summary>More than 30 years after it was first released, Chips Mackinolty's iconic artwork about the girl who wanted a cowboy outfit for Christmas lives on as a commentary on NT politics – and has now returned for a new exhibition.</summary>
+    <category term="Art"/>
+    <category term="Community and Society"/>
+    <category term="History"/>
+    <published>2026-12-24T02:44:37+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/us-trade-panel-recommends-increasing-tariffs-on-australian-lamb/107534178</id>
+    <title>Donald Trump to decide if Australian lamb should have higher tariffs</title>
+    <updated>2026-12-24T02:12:45+00:00</updated>
+    <author>
+      <name>Lauren Bohane, Michael Condon, Emma Field, and Selina Green</name>
+    </author>
+    <content type="html"><![CDATA[<p>The Australian lamb industry is pondering the repercussions of a possible hike in tariffs on product exported to the US, with the US president set to have the final say.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/us-trade-panel-recommends-increasing-tariffs-on-australian-lamb/107534178"/>
+    <summary>The Australian lamb industry is pondering the repercussions of a possible hike in tariffs on product exported to the US, with the US president set to have the final say.</summary>
+    <category term="Tariffs"/>
+    <category term="Trade"/>
+    <category term="Sheep Farming"/>
+    <category term="Exports"/>
+    <published>2026-12-24T02:12:45+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-24/melbourne-university-dental-clinic-data-breach-victoria/107534284</id>
     <title>Patient data stolen from University of Melbourne dental clinic</title>
@@ -27,7 +76,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-24/us-says-china-trade-truce-extended-for-six-months/107534346</id>
-    <title>US says trade truce with China extended for six months</title>
+    <title>US says trade truce with China extended, but Beijing is silent</title>
     <updated>2026-12-24T01:50:10+00:00</updated>
     <author>
       <name>Jason Fang</name>
@@ -347,55 +396,5 @@
     <category term="Traffic Offences"/>
     <category term="Road Accidents and Incidents"/>
     <published>2026-12-23T21:36:11+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/living-with-legacy-road-trauma/107527434</id>
-    <title>Thousands injured in NSW road crashes each year face years of pain</title>
-    <updated>2026-12-23T21:01:19+00:00</updated>
-    <author>
-      <name>Catherine James and Kim Goldsmith</name>
-    </author>
-    <content type="html"><![CDATA[<p>Tim Short survived a road crash that happened on his way home from work. Sixteen years later, he still remembers it every day.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/living-with-legacy-road-trauma/107527434"/>
-    <summary>Tim Short survived a road crash that happened on his way home from work. Sixteen years later, he still remembers it every day.</summary>
-    <category term="Road Accidents and Incidents"/>
-    <published>2026-12-23T21:01:19+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/how-the-uk-privatised-its-water-and-sewerage/107480722</id>
-    <title>What Victoria can learn from sewerage privatisation in the UK</title>
-    <updated>2026-12-23T20:53:07+00:00</updated>
-    <author>
-      <name>Alex Sinnott</name>
-    </author>
-    <content type="html"><![CDATA[<p>Victoria's new government is set to privatise Melbourne's sewerage network to pay down debt. Opponents say the English experience provides a cautionary tale.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/how-the-uk-privatised-its-water-and-sewerage/107480722"/>
-    <summary>Victoria's new government is set to privatise Melbourne's sewerage network to pay down debt. Opponents say the English experience provides a cautionary tale.</summary>
-    <category term="State and Territory Government"/>
-    <category term="State and Territory Parliament"/>
-    <category term="Recycling and Waste Management"/>
-    <published>2026-12-23T20:53:07+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058</id>
-    <title>Live: ASX rises after strong results on Wall Street</title>
-    <updated>2026-12-23T20:42:37+00:00</updated>
-    <author>
-      <name>Adelaide Miller</name>
-    </author>
-    <content type="html"><![CDATA[<p>The Aussie share market opens higher in morning trading following strong results on Wall Street. Follow the day's events and insights from our business reporters on the ABC News live markets blog.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058"/>
-    <summary>The Aussie share market opens higher in morning trading following strong results on Wall Street. Follow the day's events and insights from our business reporters on the ABC News live markets blog.</summary>
-    <category term="Stock Market"/>
-    <category term="Financial Markets"/>
-    <category term="Currency"/>
-    <category term="Company News"/>
-    <category term="Business, Economics and Finance"/>
-    <category term="Economic Trends and Indicators"/>
-    <category term="Cryptocurrency"/>
-    <published>2026-12-23T20:42:37+00:00</published>
   </entry>
 </feed>

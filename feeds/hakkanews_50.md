@@ -1,10 +1,154 @@
+### 動保組織替馴鹿爭取「退休」　籲聖誕老人追蹤系統改用電動雪橇
+
+*2026-12-24 10:26｜於慶中*
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-2026-1.webp?w=800&ssl=1&quality=75"></div>
+
+【於慶中／綜合報導】美國動物保護組織「動物倫理待遇促進會」（PETA，即「善待動物組織」）上周二（15日）致函北美洲航空太空防衛司令部（NORAD）公共事務主任、美國空軍赫恩登上校（Col. David R. Herndon），要求該司令部在每年聖誕夜進行的「 NORAD追蹤聖誕老人 」（NORAD Tracks Santa）活動中，將傳統由馴鹿拉動的雪橇改為電動雪橇，讓「魯道夫」（Rudolph）等馴鹿「退休」。
+
+Hey @NoradSanta, take PETA’s advice: Give Santa’s sleigh a high-tech upgrade & retire the reindeer! 🦌🎅
+
+Reindeer are timid animals, not holiday props, & this kind switch could help steer kids away from cruel live-reindeer events.
+
+Reindeer deserve a magical Christmas, too! ✨ https://t.co/xcYJww2lzf
+
+— PETA (@peta) December 17, 2026
+
+PETA並在新聞稿中喊出「釋放魯道夫」（Release Rudolph）的口號，同時公開一張近未來風格的電動雪橇示意圖，圖中描繪藍色發光推進裝置、金色滑板與數位儀表板。
+
+綜合《euronews》與《Fox News》報導，PETA創辦人紐柯克（Ingrid Newkirk）在信中寫道：「請考慮將聖誕老人的雪橇推進到21世紀，為這個備受喜愛的聖誕老人追蹤活動進行一次歡樂改造，描繪聖誕老人駕駛一輛最先進的電動雪橇在天空中巡遊，而非由馴鹿拉動」。
+
+紐柯克指出，馴鹿是社會性群居動物，每年在苔原遷移可達一千英里以上，但在聖誕活動中被使用的真實馴鹿卻被綁綁、受到喧鬧人群騷擾，並被剝奪自由移動、覓食與與族群社交的機會，「為魯道夫加油的孩子們如果發現聖誕活動中使用的馴鹿被綁、受到喧鬧人群騷擾，並被剝奪自由移動、覓食與與族群社交的權利，將會心碎的」。
+
+紐柯克強調：「時代在變，傳統也應隨我們對與我們共享世界的動物理解加深而演進。將聖誕老人的交通工具更新為電動雪橇，既能讓聖誕魔法繼續翱翔，也能給魯道夫以及聖誕活動中常被使用的真實馴鹿一個應有的退休機會」，這項「微小但富有同情心的改變」可引導未來世代遠離支持涉及活體動物的有害節日活動，轉向「地球和平與對所有有感知生命的善意」。
+
+ONE MORE SLEEP! SANTA TAKES FLIGHT TOMORROW! 🎅🚨
+
+The countdown is almost over, and the day we’ve been waiting for all month is nearly here!
+
+Tomorrow, Santa will embark on his annual journey around the world, and NORAD will once again be tracking his travels as we celebrate our 71st year of this beloved holiday tradition.
+
+Over the past several weeks, we’ve taken you behind the scenes, challenged your knowledge with trivia, introduced you to the people who help make this tradition possible and explored the technology NORAD uses to track Santa.
+
+Above all, we’ve shared the Mission Behind the Magic — NORAD, defending North America 24 hours a day, seven days a week, 365 days a year.
+
+Now, it’s almost time for another unforgettable Christmas Eve!
+
+From first-time Santa trackers to families who have been joining us for generations, we can’t wait to share tomorrow with you.
+
+Share this post with your friends and family so everyone knows how to track Santa this Christmas Eve! 🎄❤️
+
+Track Santa with us TOMORROW, December 24!
+
+🌐 Visit https://t.co/Ytk25oNoYz
+
+📱 Download the NORAD Tracks Santa Claus app, available on the Apple App Store and Google Play.
+
+☎️ Call 1-877-HI-NORAD (1-877-446-6723) on Christmas Eve!
+
+For year-round information on NORAD’s mission, follow @NORADCommand
+
+\#NORADTracksSanta #MissionBehindTheMagic #NORAD #NTS #NTS2026
+
+— NORAD Tracks Santa (@NoradSanta) December 23, 2026
+
+PETA媒體關係協調人佩恩（Alex Payne）指出：「聖誕老人的馴鹿是虛構的，但聖誕活動中使用的真實馴鹿所受的痛苦卻是確鑿的現實。今年聖誕節能送給馴鹿的最佳禮物，就是讓牠們不必被當成活動道具，而是能自由地像馴鹿一樣生活」。
+
+PETA認為，NORAD追蹤系統中的馴鹿形象，會讓孩子們認為使用真實馴鹿的聖誕活動是可接受的，進而助長對動物的不當對待。PETA並在官方社群呼籲：「馴鹿是膽小的動物，不是節日道具，這項善良的轉變可幫助引導孩子遠離殘忍的活體馴鹿活動。馴鹿也應得一個神奇的聖誕節！」
+
+該組織今年11月24日也曾抗議紐約無線電城音樂廳（Radio City Music Hall）的聖誕表演使用活駱駝、羊與驢，3名活動志工因此被控干擾演出。
+
+Reindeer belong in nature with their herds, not penned or tethered for crowded Christmas displays. At these attractions, they can be denied proper nutrition, adequate space, and exercise 💔 Take action: https://t.co/lkxdQPXEVO https://t.co/1WJZC9DKKW
+
+— PETA (@peta) December 19, 2026
+
+NORAD公共事務主任赫恩登上校回應表示，該司令部無法控制聖誕老人的故事，這個故事遠早於NORAD於1958年成立之前就已存在。他強調：「我們仍致力於展現『魔法背後的任務』（Mission Behind the Magic），追蹤聖誕老人環遊全球的旅程。關於聖誕老人馴鹿的進一步問題，我們建議您向北極（North Pole）詢問」。
+
+NORAD在官方社群上也發布類似聲明，確認將繼續進行追蹤，並未表示會改變傳統形象。事實查核網站《Snopes》確認PETA確實提出此要求，評級為「真實」。
+
+NORAD的聖誕老人追蹤傳統始於1955年。當時稱為大陸防空司令部（CONAD）的單位接到一通孩子打來的電話，孩子原本想聯絡聖誕老人，卻因西爾斯百貨（Sears）廣告的電話號碼錯誤或撥錯，而打到司令部的緊急專線。值勤的舒普上校（Col. Harry Shoup）起初以為是惡作劇，後來決定配合，指示部屬告訴孩子們聖誕老人的位置。
+
+此後每年聖誕夜，NORAD都會追蹤聖誕老人。2024年有975名志工接聽約38萬通來電，追蹤網站瀏覽次數達3200萬次；一般年份平均約有超過一千名志工接聽近40萬通來電。
+
+國際媒體如《今日美國》（USA Today）與《獨立報》（The Independent）等皆報導此事，多數以事實陳述為主，並提及NORAD的回應。社群平台上則出現大量嘲諷聲音，許多用戶質疑PETA為何針對虛構或電腦動畫的馴鹿，例如有人留言：「當你們為了假馴鹿生氣時，你們怎麼能期望被認真對待？」
+
+PETA則回應：「聖誕傳統應激發對動物的善意，而非正常化牠們的剝削」。另有用戶表示這已「超越諷刺」，或質疑「你知道這只是動畫嗎？」整體而言，社群反應以不以為然與戲謔為主，而NORAD維持傳統的立場也獲得不少支持。
+
+PETA wants NORAD to give Rudolph and the rest of Santa’s reindeer an early retirement this Christmas.
+
+The animal rights group sent a letter to the military command asking it to overhaul its beloved Santa tracker by replacing the flying reindeer with an electric sleigh.
+
+In the Dec. 15 letter, PETA founder Ingrid Newkirk wrote: “Updating Santa’s vehicle to an electric sleigh would keep the Christmas magic soaring while giving Rudolph, and the real-world reindeer often used in holiday events, a well-deserved retirement.”
+
+The group even sent over a rendering of the proposed upgrade, featuring glowing blue propulsion systems, gold runners, and a digital dashboard.
+
+Why PETA wants NORAD to retire Rudolph and put Santa in an electric sleigh this Christmas: https://t.co/7WSSgogeYs
+
+— Fox News (@FoxNews) December 20, 2026
+
+標籤：北美洲航空太空防衛司令部、善待動物組織、聖誕節、追蹤聖誕老人、退休、釋放魯道夫、電動雪橇、馴鹿、魯道夫
+
+
+---
+### 客座教授安烈炫／Siripen Ungsitipoonporn的泰國母語復甦田野
+
+*2026-12-24 10:19｜李宥妍*
+
+文／張維安（陽明交通大學榮譽教授） 從護理師到語言學家：跨界田野的起點 泰國瑪希敦大學亞洲語言與文化研究所副教授Siripen Ungsitipoonporn，1968年3月生於曼谷。她於1991年取得護理學學士，1989 至1996年完成銀行與金融工商管理學士，1997年轉入語言學，2007年以曼谷客家話聲調分析取得...
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-file-1798078760.webp?w=800&ssl=1&quality=75"></div>
+
+泰國瑪希敦大學亞洲語言與文化研究所副教授Siripen Ungsitipoonporn，1968年3月生於曼谷。她於1991年取得護理學學士，1989 至1996年完成銀行與金融工商管理學士，1997年轉入語言學，2007年以曼谷客家話聲調分析取得博士學位，這段訓練影響她日後的田野實踐。
+
+泰國流通逾七十種活語言，在標準泰語獨大下，至少十五種嚴重瀕危。2004年瑪希敦大學成立瀕危語言與文化記錄暨復振中心，轉向社區協作。Siripen參與莊族、涅庫族與素林府北高棉族復振，與清邁府新雲南村合作雙語教學，同時展開近二十年的泰國客語調查。
+
+泰國原住民村落多採學者進駐、泰文拼音編製繪本並於小學開課的模式。但近百萬泰國客裔先民多於十九世紀末至1949年移入，後代散居全泰三十多府都市商圈，缺乏專屬小學。可從聚落空間、家庭活力、書寫共識及體制介入四面向對照。
+
+瑪希敦模式由Suwilai Premsrirat於2012與2017年歸納而成。該模式講究社區本位，將語言學家定位為技術顧問，把決定權交還族人；Siripen認為族人自己才是文化主體，不應等待局外人指示。雲
+
+此模式包含十一步驟：先調查語音語法，以青年詞彙流失喚醒危機意識；借泰文字母依一音一符設計拼音（逾二十族採行），製作小書與大書；隨後於小學設科、建社區學習中心與博物館，並在托兒所或幼兒園設語言巢；最後研究地方知識、監測評估、串聯校際網絡與國家政策倡議。
+
+套用到泰國客家人時卻遭遇兩大障礙：一為缺乏專屬學校，客裔學童散落各公校，使開課與語言巢難尋著力點，客家會館亦因會務繁雜且青年不諳客語而難擔教學；二為正寫法難達共識，客語聲調複雜且深客、半山客調值互異，族人在漢字、泰文與羅馬拼音上各執己見，使泰文拼音無法標準化。
+
+素林府班波空村實驗是聚居原住民代表案例。2007年調查顯示全村日常講北高棉語達90%至100%。但北高棉語無聲調，泰語有五個聲調，學童入小學後出現混語與理解障礙，教師遂與瑪希敦團隊展開十年行動研究。
+
+2007年第一階段沿用1987年泰文拼音，採集三十一類地方文化，手製二十五本小書、二十四本大書與讀本字卡，在小四每週上兩小時母語課。2010年第二階段前移至幼兒園，導入肢體反應與故事教學，增編四十六本大書與二十三首兒歌，使孩子更自信健談。
+
+不料2011至2012年年輕父母外流打工，加上媒體嘲弄方言口音，部分家長改說泰語。2012年幼兒園新生講泰語時間達64%，變成聽得懂卻只回泰語。團隊於2014至2015年在學前托兒所建立語言巢，嚴格區隔時段並全程只講北高棉語，訂定五項指標追蹤，穩固聽說基礎並於2017年在八校比賽奪冠。但老校長退休、教師調職與補助期滿，使計畫面臨中斷。
+
+清邁府新雲南村約九千人，日常廣泛使用雲南話，學童課後至中文學校學繁體漢字。鄰近清萊府第四代華裔亦能依對象切換雲南話、客語、普通話與泰北話。
+
+在母語活力充沛下，新雲南村小學推動雙語教學，旨在協助幼童克服入學恐懼、平順銜接泰語。因公校缺乏雲南話教師，校方與瑪希敦大學合作，聘請受訓的雲南裔校友擔任教學助理。幼兒園一、二年級堅持只動口、不學拼音，全採在地文化繪本，將泰文與漢字讀寫交給日間泰校與課後華校。
+
+一年級初期純以雲南話帶讀繪本，學期末由泰籍教師以肢體反應教學法帶入基礎指令，雲南話輔助至二年級第二學期再引入泰語讀寫。家長原擔心延後學泰語，見證孩子在課堂展現熱情與自信、回家主動要求買繪本後，便更信任公立學校。
+
+全泰三十四府三十八聚落共3,442份問卷顯示，78.1%受訪者轉為泰語單語者，雙語者佔19.9%，客語單語長輩僅2.0%，熟練繁體漢字者僅2.3%。已婚者49%與泰人通婚，流失組跨族通婚達72.0%（維持組內婚47.1%），傳承在二、三代間斷裂，多數落入第7至8b 級。
+
+唯一例外是泰南也拉府勿洞市。勿洞位處邊境山谷，距馬來西亞十公里，當地159位受訪者中，客語單語者佔34.6%、雙語者佔 53.5%，全泰十五至二十三歲青年客語使用者75% 集中於此，維持第6a級活力。因無大學使青年留鄉就讀至十八歲，課間多以客語交談，加上橡膠農業、高內婚率與馬來西亞跨境互動，在無學校課程下維繫多語生態。
+
+勿洞以外都市，Siripen與夥伴轉向基礎研究、喚醒意識、地方知識與網絡串聯。她於2007年釐清曼谷客語六聲調特徵；2008年結識設立客家研究中心的泰籍客商Nopphadol Chawalkorn，記錄青年以泰語改寫童謠《月光光》；並加入泰文網站 hakkapeople.com，促進散居後代線上交流與線下聚會。
+
+2012至2016年團隊執行兩項參與式行動研究：在叻丕府懷卡博村搶救傳統醃菜與米食，卻見青年外流缺乏兒童學藝；另一項改為培訓網友訪談四府會館耆老並合編家族史，創造說客語場合。因應網站停擺與錄音劣化，她自2016年與英國倫敦大學亞非學院合作，以Mukurtu CMS架設LangArchive-TH，收錄十八族385組套件並將主權歸還社群。近年懷卡博村也結合大學復興方口獅舞與美食節。
+
+比較三案例，聚落空間、家庭活力與文字共識決定了復振路徑：聚居且母語流失中的北高棉村落，適合泰文拼音與語言巢搶救；聚居且母語強勢的新雲南村，適合純口語繪本與校友助教銜接泰語；散居且次方言分歧的客家族群，則須依靠虛擬論壇、家族史、節慶與社群主權數位典藏延續記憶。同屬高活力的勿洞與新雲南村，則因入學適應落差分別走向民間自發與體制過渡。
+
+近二十年實踐中，Siripen始終堅持社區主體的賦能倫理，但田野亦揭示挑戰：新雲南村尚缺中高年級長期泰語測驗追蹤；班波空村顯現專案退場與校長異動的脆弱性；全泰客家流失組94.0% 無意學習。未來除借重跨境往來與文化觀光創造使用動機，更需泰國政府制定明文扶植政策與常態預算，讓多元母語長遠流傳。
+
+講客廣播電臺邀請國內3位重量級客家學者張維安、羅烈師與林本炫，共同主持知識含金量超高的廣播節目《客座教授！安烈炫》，將嚴肅的族群文化與客家議題，透過輕鬆對談的方式，傳遞給大家，把學術研究和民眾的距離，拉得更近一點。
+
+您還可以透過以下平台隨選收聽： Apple Podcast https://reurl.cc/yLy3bl Spotify https://reurl.cc/Dj1VpN SoundOn https://reurl.cc/Gj9o2D KKBOX https://reurl.cc/Wx5kK5
+
+標籤：原住民、客座教授安烈炫、張維安、拼音、正字、泰國、泰國客家人、社區本位、語言巢、語言復振
+
+
+---
 ### 羅世宏／客家幣如何鼓勵更多人開口講客
 
 *2026-12-24 09:00｜廖文琪*
 
 文／羅世宏 畢業於倫敦政經學院，立志不做大官，也不做大事。平日最喜歡做的事是閱讀、思考和寫作。最大缺點是「好為人師」。 十二月十五日起，客家幣2.0正式上路，預計發放十七萬份，使用期限至明年十月底；新版不僅將使用範圍從客庄與客家文化重點發展區擴大到全台，領取對象也納入修讀客語課程的學生與授課教師。這些調整顯示，客家幣正...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-1-2.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-1-2.webp?w=800&ssl=1&quality=75"></div>
 
 畢業於倫敦政經學院，立志不做大官，也不做大事。平日最喜歡做的事是閱讀、思考和寫作。最大缺點是「好為人師」。
 
@@ -12,9 +156,9 @@
 
 客委會主委 古秀妃 表示，推行客家幣2.0最大的目的，是要「讓客語融入生活，透過客家幣走入店家、社區交流，把客語講回來」。這個方向值得肯定；下一步的關鍵，是建立適當的評估方式，了解客家幣究竟創造了多少使用客語的機會。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-17-2026-1.webp&q=75"></div><p align="center"><em>羅世宏／資安正義的客家視角</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-17-2026-1.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>羅世宏／資安正義的客家視角</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-2026-1.webp&q=75"></div><p align="center"><em>羅世宏／當母語走上大銀幕：語言復振影展的可貴</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-2026-1.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>羅世宏／當母語走上大銀幕：語言復振影展的可貴</em></p>
 
 客委會今年一月向行政院報告，客家幣1.0共發放約二十八萬份，截至去年底累計消費九千一百多萬元，民眾滿意度高達九成七；超過七成使用者曾前往居住地以外的縣市消費。可見客家幣確實帶動民眾走進客庄，認識地方飲食、物產與文化，也為客庄店家增加收入。
 
@@ -40,7 +184,7 @@
 
 *2026-12-24 04:00｜MyGoPen事實查證網站*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1798016809155.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1798016809155.webp?w=800&ssl=1&quality=75"></div>
 
 編按：《客新聞》與《MyGoPen》合作反詐騙，將提供「事實查核」、「詐騙破解」等相關新聞訊息，本篇文章由《MyGoPen》提供，若疑似遭到詐騙，仍有疑問可撥打「165」反詐騙專線。
 
@@ -48,11 +192,11 @@
 
 （2）傳言將上述游離甲醛總限量 1000 ppm，與歐盟「加註警語」的門檻 10 ppm 混為一談。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEh-fNpTZN4bKgC4L35wAYzeLQ810jNZzy1uBeVGmsvkRr6E-ph6vBQUeXQPHYNjshF_PxQXWrun1Uo3vTmbv6k6oj1BQ-Y9-Q8OsJ6Us0JObfLJVqEoP4puoBcldRstZPE3EzDEvutqAg_7PJV-B7_y9LavNFW7hcsM8cCvjynCKwP-WnHz7MsH3ZWrPq8%2Fs1600%2Fsocial-cover-1798016809155.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh-fNpTZN4bKgC4L35wAYzeLQ810jNZzy1uBeVGmsvkRr6E-ph6vBQUeXQPHYNjshF_PxQXWrun1Uo3vTmbv6k6oj1BQ-Y9-Q8OsJ6Us0JObfLJVqEoP4puoBcldRstZPE3EzDEvutqAg_7PJV-B7_y9LavNFW7hcsM8cCvjynCKwP-WnHz7MsH3ZWrPq8/s1600/social-cover-1798016809155.png?w=800&ssl=1&quality=1"></div>
 
 洗澡恐接觸一級致癌物？13款洗沐品驗出甲醛，你家那瓶中了嗎？ #洗沐品 #甲醛 #歐盟 #消基會
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgi2RIU5aXVd9nuA_G5LqRqOg6u_Z05YFq3CPLt2LCTU54DJVZjVXxRKN81j2-aFcBaRXmAzI-u7rB9J2XVaOjMOBaPzkEzlb7QWXuzLjM1BWSXQqzaZdAHxWlm_qjiwm7uFaWSfytmLLPT33G8rM5wNqM6X0E4dqh4Sc-_GdFd2-cIfTYCAbQh8OeDFQM%2Fs1600%2Fimage%2B%281%29-stamped.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgi2RIU5aXVd9nuA_G5LqRqOg6u_Z05YFq3CPLt2LCTU54DJVZjVXxRKN81j2-aFcBaRXmAzI-u7rB9J2XVaOjMOBaPzkEzlb7QWXuzLjM1BWSXQqzaZdAHxWlm_qjiwm7uFaWSfytmLLPT33G8rM5wNqM6X0E4dqh4Sc-_GdFd2-cIfTYCAbQh8OeDFQM/s1600/image%20%281%29-stamped.png?w=800&ssl=1&quality=1"></div>
 
 傳言提到「食藥署規定，總釋出游離甲醛不得超過 1000 ppm，因此他們全數都能過關」、「不過對比歐盟在 2022 年從 500 ppm 大幅下修到 10 ppm，兩者相差甚遠」。由於傳言提到「消基會抽樣 19 件商品，有 13 件檢出游離甲醛」，MyGoPen 查詢消基會官網，消基會確實於 12 月 3 日 發布新聞 ，重點包括：
 
@@ -71,6 +215,76 @@ DMDM hydantoin 上限為 0.6%（6000 ppm，附錄五第 33 項） Imidazolidinyl
 總結而言，傳言影片將「臺灣限量標準 1000 ppm」和「歐盟加註警語的標準 10 ppm」混為一談，傳言為部分正確、部分錯誤的資訊。
 
 歐盟 Annex V：准用防腐劑清單 EUR-Lex 歐盟 2022/1181 號規則：甲醛警語標示 消基會：2026 化粧品類防腐劑調查測試
+
+
+---
+### ​​​​​​​​​​​​​​屏東風域祭25日回歸　戴曉君、舒米恩等接力演出
+
+*2026-12-23 19:05｜王于郡*
+
+屏東風域祭25日回歸 戴曉君、舒米恩等接力演出 【王于郡／南投四縣腔】屏東縣政府交通旅遊處今天（23日）指出，「2026 屏東風域祭」先前因考量天候與活動安全停辦，經與地方各社區重新盤點整合資源，正式宣布活動回歸，25至27日每天中午12時至晚間8時在牡丹遊客中心登場。 交旅處表示，今年「大風子音樂會」打造「大風子舞台...
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-9a12f7f7316cf1a5ecec6c6aace70fd7.webp?w=800&ssl=1&quality=75"></div>
+
+【王于郡／南投四縣腔】屏東縣政府交通旅遊處今天（23日）指出，「2026 屏東風域祭」先前因考量天候與活動安全停辦，經與地方各社區重新盤點整合資源，正式宣布活動回歸，25至27日每天中午12時至晚間8時在牡丹遊客中心登場。
+
+交旅處表示，今年「大風子音樂會」打造「大風子舞台」與「風域福利社舞台」雙舞台，並於市集區設置大螢幕同步轉播主舞台實況。3天活動由25組跨世代、跨風格卡司輪番上陣。首日由石門部落文化健康站、戴曉君等揭開序幕；26日Suming舒米恩等人接力；27日壓軸則由高士古謠薪唱、鐵肺歌后戴愛玲等登台演出，並於活動場域搭配光雕聲光秀，將落山風與半島意象投映於牡丹遊客中心。（中央社）
+
+勞動部勞動條件及就業平等司司長黃維琛表示，友善家庭照顧職場標章評選分為六大面向，包含彈性工作安排、優於法令給假、優於法令留職停薪制度、家庭照顧津貼補助或設施、友善家庭促進措施及友善家庭組織文化。
+
+不過，根據規定，若企業在申請前1年及審查期間，有違反性別平等工作法、違反勞動法令達3次以上、遭裁罰金額累計新台幣30萬元以上，或者是發生重大職災等，都不得申請。
+
+黃維琛表示，考量獲得金質獎標章的企業，多是願意給予勞工優於法令的組織，因此認證有效期間，若無勞工申訴，也將不列入勞動部的勞動條件專案勞檢名單之中。（中央社）
+
+桃園跨年晚會首度移師機場捷運A16橫山站周邊舉辦，桃園市長張善政要求市府各局處落實維安、人流管制及交通疏運。桃捷公司說，機捷將從12月31日上午6時起連續41小時不收班。
+
+桃捷公司表示，跨年當天將動員542名工作人員，其中橫山站配置37人，負責現場指揮、人流管制及乘車引導，並已完成列車檢查及情境模擬演練，將視現場人潮機動調度加班車，確保活動散場交通順暢。（中央社）
+
+屏東縣政府交通旅遊處今晡日指出，「2026 屏東風域祭」先前因為考量天時摎活動安全停辦，經過同地方各社區重新彙整過整合資源，正式宣布活動回歸，25到27號逐日當晝12點到暗晡8點在牡丹遊客中心登場。
+
+交旅處表示，今年「大風子音樂會」打造「大風子舞台」同「風域福利社舞台」雙舞台，過在市集區會設置大螢幕同步轉播主舞台情況。3日活動由25組跨世代、跨風格來輪等演出。第一日由石門部落文化健康站、戴曉君這兜來揭開序幕；26號Suming舒米恩這兜來接力；27號最尾場演出係高士古謠薪唱、鐵肺歌后戴愛玲這兜來登台，也會在活動場域搭配光雕聲光秀，同落山風還有半島意象投映到牡丹遊客中心。
+
+勞動部勞動條件摎就業平等司司長黃維琛表示，友善家庭照顧職場標章評選分做六大面向，包含彈性工作安排、用比法令較好个條件來核假還有留職停薪制度、家庭照顧津貼補助抑設施、友善家庭促進措施摎友善家庭組織文化。
+
+毋過，根據規定，若係企業在申請前1年還有審查期間，有違反性別平等工作法、違反勞動法令有3擺以上、分人裁罰金額累積有新台票30萬個銀以上，抑係有發生重大職災這兜，都做毋得申請。
+
+黃維琛表示，考量得著金質獎標章个企業，大體係肯分勞工比法令較好个保障个組織，故所認證有效期間，若係無勞工申訴，也毋會列到勞動部个勞動條件專案勞檢名單當中。
+
+桃園跨年晚會第一擺徙到機場捷運A16橫山站邊脣來舉辦，桃園市長張善政要求市府各局都愛來做好安全維護、人流管制摎交通疏運。桃園捷運公司講，機場捷運會對12月31號上晝6點起勢連續41點鐘無收班。
+
+桃園捷運公司表示，跨年當日會出動542儕工作人員，其中橫山站會安排37儕人，負責現場指揮、人流管制摎坐車仔个引導，也完成了列車檢查摎情境模擬演練，到時會看現場人潮來機動調度加班車，確保活動散場个交通順序。
+
+官網網路收聽： https://www.hakkaradio.org.tw/ Android版 APP下載： https://reurl.cc/8GWlXd IOS版 APP下載： https://reurl.cc/O1pb59
+
+標籤：勞工、屏東、落山風、跨年
+
+
+---
+### 看護移工政策　行政院：1個月內提配套
+
+*2026-12-23 18:05｜洪藝晅*
+
+看護移工政策 行政院：1個月內提配套 【洪藝晅／雲林崙背詔安腔】看護移工政策近期引發討論，行政院秘書長張惇涵今天表示，行政院長卓榮泰及勞動部長洪申翰都已強調，行政院預計在1個月左右提出相關修法及配套，政策將聚焦縮短30天空窗期、銜接長照資源、鬆綁法規，以及提升外籍看護移工服務品質與培訓。 張惇涵表示，之所以要主動講，因...
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2026/12/2026-12-24-b333a6e0dcb7dc5f578bca5b8ae24733.webp?w=800&ssl=1&quality=75"></div>
+
+【洪藝晅／雲林崙背詔安腔】看護移工政策近期引發討論，行政院秘書長張惇涵今天表示，行政院長卓榮泰及勞動部長洪申翰都已強調，行政院預計在1個月左右提出相關修法及配套，政策將聚焦縮短30天空窗期、銜接長照資源、鬆綁法規，以及提升外籍看護移工服務品質與培訓。 張惇涵表示，之所以要主動講，因為希望社會討論回到兩項優先政策目標，第一是讓失能長者獲得更妥善的照顧，第二是讓有照顧需求的家庭獲得實質協助。（中央社）
+
+立委關切國安基金2000年進場護盤時，是否曾5天虧損92%。財政部次長暨國安基金執行秘書阮清華表示，國安基金2000年剛成立時，前幾次為財政部自行操作，初期是有些虧損，但實際金額並沒有外界所說的虧那麼多，國安基金9次已經完成的護盤紀錄中，全數獲利出場。（中央社）
+
+行政院長卓榮泰22日表態，勞工育兒減工時不減薪的政策，公教人員應一體適用。13個公教團體今天發布聯合聲明，呼籲修改「性別平等工作法」，讓權利回歸法律而非獎勵補助。（中央社）
+
+看護移工政策頭近得足多人在討論，行政院秘書長張惇涵今日講，行政院長卓榮泰和勞動部長洪申翰攏有強調，行政院大討在1個月提出相關个修法和方案，政策討會減少30日个空窗期、和長照資源連起來、法規較鬆一兜，擱有提高外國看護移工个服務品質和訓練。
+
+張惇涵講，討愛主動來講，係希望社會个討論會用轉到兩個優先政策个目標，第一個係得無法度活動个序大人會有擱較好个照顧，第二個係得有照顧需求个家庭得著實在个協助。
+
+立委關心國安基金2000年進場護盤个時務，係有在5日虧92百分比。財政部次長和國安基金執行秘書阮清華講，國安基金2000年正成立个時務，頭幾擺係財政部自家來做，初期係有一兜仔虧，毋過實際个錢無外頭講个恁多，國安基金9擺完成个護盤紀錄，全部攏有趁錢出場。
+
+行政院長卓榮泰22號講，勞工供細子減工時無減薪个政策，公教人員愛共款來用。13個公教團體今日發出聯合聲明，希望修改「性別平等工作法」，得權利轉到法律毋係單單獎勵補助定。
+
+官網網路收聽： https://www.hakkaradio.org.tw/ Android版 APP下載： https://reurl.cc/8GWlXd IOS版 APP下載： https://reurl.cc/O1pb59
+
+標籤：國安基金、股票、育兒、詔安、長照
 
 
 ---
@@ -220,60 +434,6 @@ DMDM hydantoin 上限為 0.6%（6000 ppm，附錄五第 33 項） Imidazolidinyl
 
 
 ---
-### 陳其邁訪飛象家園　盼跨域守護受虐兒少
-
-*2026-12-23 15:05｜江芮敏*
-
-陳其邁訪飛象家園 盼跨域守護受虐兒少 【江芮敏／苗栗市四縣腔】高雄市長陳其邁昨天至市立民生醫院附設住宿長照機構「飛象家園」關懷兒少，他致贈故事機、保暖背心、尿布等耶誕禮物，盼透過醫療、社政及司法跨領域合作，守護孩子。民生醫院今天表示，「飛象家園」收治因重大兒虐或特殊狀況而有高度醫療及復健需求的兒少，陳其邁昨天探視入住兒...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-ca35bd810997e8a5e6593501f168fd5e.webp&q=75"></div>
-
-【江芮敏／苗栗市四縣腔】高雄市長陳其邁昨天至市立民生醫院附設住宿長照機構「飛象家園」關懷兒少，他致贈故事機、保暖背心、尿布等耶誕禮物，盼透過醫療、社政及司法跨領域合作，守護孩子。民生醫院今天表示，「飛象家園」收治因重大兒虐或特殊狀況而有高度醫療及復健需求的兒少，陳其邁昨天探視入住兒童。陳其邁表示，每個孩子都值得被溫柔對待、用心守護，市府持續強化婦幼及兒少安全網，飛象家園是完善兒少保護、安置照護及權益保障的重要一環，感謝司法、社政、衛生及醫療團隊共同努力，讓有特殊照護需求的孩子獲得專業照顧與穩定陪伴。(中央社)
-
-南投縣政府今天舉辦融合教育活動，盼學生換位思考視障、身障者生活挑戰與需求，縣府表示，持續推動融合教育，完善特殊教育資源與支持服務，攜手各界打造友善包容學習環境。為深化學生對身心障礙者理解與尊重、營造多元包容友善教育環境，南投縣政府教育處今天在草屯鎮欣隆休閒農場舉辦融合教育闖關活動，邀縣內國中、小近240名師生參與，透過多元體驗、團隊合作及食農教育，讓孩子學習尊重差異、接納與互助並體會融合教育精神。南投縣長許淑華表示，有些孩子只是學習步調較慢，更需老師耐心指導與陪伴，也需要同儕彼此理解與支持，因此透過不同情境體驗，引導孩子換位思考，當自己行動不便或視力受限時，也會希望身邊的人伸出援手，藉此學習理解差異，尊重與接納不同的人。 (中央社)
-
-近期外籍家庭看護工爭取休假與台灣雇主權益的爭議頻傳，有媒體關注印度移工引進進度，勞動部長洪申翰今天說，與印度方一直有保持聯繫，但對於印度移工引進，「沒有時間表」。行政院政務委員陳時中昨天表示，台灣仍以東南亞幾個國家作為主要優先引進來源，也提及未來會視國內實際需求，在不影響本國籍勞工就業機會前提下，適度擴大移工引進來源與規模，也是未來政策發展的方向之一。(中央社)
-
-高雄市長陳其邁昨晡日去市立民生醫院附設住宿長照機構「飛象家園」關懷兒少，佢送故事機、裌仔、尿裙這兜耶誕禮物，期盼透過醫療、社政還有司法跨領域合作，守護細人仔。民生醫院今晡日表示，「飛象家園」收這兜因為重大苦毒抑係特殊狀況有高度醫療同復健需求个兒少，陳其邁昨晡日探視戴到這个兒童。陳其邁表示，逐儕細人仔都值得溫柔對佢、用心守護，市政府持續強化婦幼還有兒少安全網，飛象家園係完善兒少保護、安置照護還有權益保障當重要个一步，感謝司法、社政、衛生還有醫療團隊共同打拼，分有特殊照護需求个細人仔得著專業照顧同穩定陪伴。
-
-南投縣政府今晡日舉辦融合教育活動，期盼學生仔換位思考視障、身障者个生活挑戰同需求，縣政府表示，持續推動融合教育，完善特殊教育資源還有支持服務，同各界共下打造友善包容學習環境。為著深化學生仔對身心障礙者个理解摎尊重、營造多元包容友善教育環境，南投縣政府教育處今晡日在草屯鎮欣隆休閒農場舉辦融合教育闖關活動，邀請縣內國中、小會240儕先生同學生仔參與，透過多元體驗、團隊合作摎食農教育，分細人仔學習尊重差異、接受同互相𢯭手還過體會融合教育精神。南投縣長許淑華表示，有个細人仔淨係學較慢，還較需要先生耐心指導同陪伴，乜需要同學个理解支持，故所透過不同情境體驗，引導細人仔換位思考，在自家行動無利便抑係視力受著限制个時節，也會希望脣項个人𢯭手，來學習理解差異，尊重同接受無共樣个人。
-
-這站仔外籍家庭看護工爭取放尞同台灣頭家權益个爭議緊傳，有媒體關注印度移工引進進度，勞動部長洪申翰今晡日講，同印度該片一直都有保持聯絡，毋過對引進印度移工，「無時間表」。行政院政務委員陳時中昨晡日表示，台灣還係以東南亞幾隻國家做為主要優先引進來源，也講著未來會看國內實際需求，在毋會影響本國籍勞工就業機會个前提之下，適當擴大移工引進來源還有規模，也係未來政策發展方向之一。
-
-官網網路收聽： https://www.hakkaradio.org.tw/ Android版 APP下載： https://reurl.cc/8GWlXd IOS版 APP下載： https://reurl.cc/O1pb59
-
-標籤：兒少保護、印度移工、融合教育
-
-
----
-### 保存葉金萬派木工藝與蘇派交趾陶　苗栗「西湖天福宮」登錄歷史建築
-
-*2026-12-23 14:15｜廖文琪*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-1-1.webp&q=55"></div>
-
-【客庄中心／苗栗報導】 苗栗縣 西湖 鄉金獅村的天福宮，保存蘇派交趾陶名匠朱朝鳳及朱文淵父子的泥塑、廣東大埔刻花匠師楊玉書神龕，及神龕牌樓木雕、大木匠師葉金萬拜殿藻井等具高度藝術價值的代表作品，苗栗縣府於18日召開古蹟歷建審議會議後，將天福宮登錄為 歷史建築 ，再為地方添一認識重要工藝技術及信仰記憶之 文化資產 。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-file-1797929739.webp&q=65"></div><p align="center"><em>巨型甜甜圈、絞碎紙堆迷宮！桃園兒美館「巴魯巴的謎題」開展 18歲以下免費逛</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-21-1-2.webp&q=75"></div><p align="center"><em>客庄老屋榮耀！姜阿新基金會、大溪蘭室獲國家文化資產保存獎</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-22.webp&q=55"></div><p align="center"><em>西湖天福宮22日通過文資審議會議，正式登錄為苗栗縣歷史建築。苗栗縣政府提供</em></p>
-
-苗栗縣政府於12月18日召開今年度第2次苗栗縣古蹟歷史建築紀念建築聚落建築群審議會，經討論後決議，登錄歷史建築「西湖天福宮」等1件文化資產。
-
-縣府表示，此次登錄歷史建築「西湖天福宮」位於苗栗縣西湖鄉金獅村2鄰9號，主祀關聖帝君，建於1913年；日治初期鸞堂信仰活動盛行，西湖鄉三湖街設有三座鸞堂，分別為1901年建堂的崇德堂、1902年建堂的重華堂，以及警化堂；1912年，三堂主持人決定將三堂合建為一廟，次年於鴨母坑金鵝洞建廟，並取名為天福宮，1935年大地震後遷於現址。
-
-西湖天福宮為新竹地區交趾陶名匠朱朝鳳所主持，後期修建為其子朱文淵所作，見證「蘇派」在台傳承朱氏家族的重要作品；保存廣東大埔刻花匠師楊玉書神龕及神龕牌樓木雕，蘇派交趾泥塑作品，葉派大木作品（派下傳人如徐清）等，均具有高度藝術價值。
-
-文化觀光局長林彥甫表示，經過這次審議後，苗栗縣指定與登錄之有形文化資產計112件，含國定古蹟1處、縣定古蹟17處、歷史建築68處、文化景觀4處、史蹟1處、一般古物21件，文化資產承載著土地與人民的歷史記憶，形塑出珍貴且多元的文化樣貌。
-
-林彥甫說，無論是有形或無形文化資產，皆是延續地方歷史脈絡、深化文化認同及建構文化主體性的重要根基；透過鼓勵各界共同關注、積極投入文化資產保存與維護工作，凝聚文化保存共識，讓珍貴文化得以傳承、活化與永續發展，進而厚植苗栗縣文化底蘊，促進地方文化蓬勃發展。
-
-標籤：1935、天福宮、徐清、文化資產、朱文淵、朱朝鳳、歷史建築、苗栗縣、葉派、葉金萬
-
-
----
 ### 桃竹苗4千公頃金黃花海　油菜、向日葵接力迎新春
 
 *2026-12-23 14:14｜廖文琪*
@@ -298,47 +458,21 @@ DMDM hydantoin 上限為 0.6%（6000 ppm，附錄五第 33 項） Imidazolidinyl
 
 
 ---
-### 全教產：14歲免照可騎乘微電車、肇事率升　應先考照再上路
-
-*2026-12-23 14:05｜朱品諭*
-
-全教產：14歲免照可騎乘微電車、肇事率升 應先考照再上路 【朱品諭／高雄美濃四縣腔】微型電動二輪車目前年滿14歲即可免考照騎乘，全國教育產業總工會今天表示，微電車車禍造成的受傷人數逐年攀升，到114年已高達1萬1445人，肇事率也不斷升高，全教產理事長林蕙蓉指出，14歲國中八年級的學生可無駕照騎乘微電車，跨越雙黃線、無...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-14eddc55d5a249b30521044e1de193b4.webp&q=75"></div>
-
-【朱品諭／高雄美濃四縣腔】微型電動二輪車目前年滿14歲即可免考照騎乘，全國教育產業總工會今天表示，微電車車禍造成的受傷人數逐年攀升，到114年已高達1萬1445人，肇事率也不斷升高，全教產理事長林蕙蓉指出，14歲國中八年級的學生可無駕照騎乘微電車，跨越雙黃線、無預警鬼切，導致肇事率不斷升高；微電車實際上已不算慢車，改裝後時速可跟一般機車差不多，學生若要騎乘上路，應具備風險評估能力以及對交通規則的了解。呼籲交通部儘速修法，規定14歲以上騎乘微電車應先考照再上路。（中央社）
-
-中華電信今天公布，旗下兒童數位閱讀平台「FunPark童書夢工廠」與有聲內容平台「i聽聽」今年累計閱讀及收聽時間近150萬小時。其中，i聽聽總收聽時長年增近8成，顯示多元有聲內容帶動閱聽需求成長。（中央社）
-
-立法院今天初審教育部預算，多名立委提及國中小代理教師占比偏高，各縣市擔心少子女化，控留太多正式教師缺額。教育部則以提前教師甄試作業、逐校列管員額因應，盼補足師資，對此，教育部國民及學前教育署長彭富源表示，今年教育部因應新一年度的教師增補措施，整體作業提前2個月，希望教師甄試能較往年提前1個月。預計民國116年1月也會邀集各縣市教育局處長討論，透過人才庫媒合、提前作業等方式，提高正式教師聘任率。（中央社）
-
-微型電動二輪車年滿14歲都做得騎毋使駕照，全國教育產業總工會今表示，微型電車造成个著傷人數年年變多，到114年已經有1萬1445人，電動二輪車个車禍乜緊來緊多，全教產理事長林蕙蓉指出，14歲國中生做得無駕照騎電動車，蓋多橫跨雙黃線、黑白緊切車道等亂象；微電動車實際上已經無算慢車吔，改裝以後速度撖一般引擎差毋多吔，學生仔係等愛騎，應該愛知風險還有交通規矩。呼籲交通部共快修法，規定14歲以上騎微型電動車應該先考駕照再騎。
-
-中華電信今晡日公布，旗下个兒童數位閱讀平台「FunPark童書夢工廠」有聲內容平台「i聽聽」今年累計閱讀還有收聽時間愛150萬點鐘。其中，i聽聽總收聽時長一年增加愛8成，顯示多元有聲內容帶動閱聽需求成長。
-
-立法院今初審教育部預算，立委反應國中小代理教師比例高，各縣市愁少子女化，留太多正式教師缺額。教育部用提前教師甄試作業、逐校列管員額因應，希望補齊先生，對此，教育部國民同學前教育署長彭富源表示，今年教育部因應新一年度个教師增補措施，整體作業提前2隻月，希望教師甄試做得比以前幾下年再提前1隻月。預計116年1月乜會邀集各縣市教育局處長討論，透過人才庫媒合、提前作業等方式，提高正式教師聘任率。
-
-官網網路收聽： https://www.hakkaradio.org.tw/ Android版 APP下載： https://reurl.cc/8GWlXd IOS版 APP下載： https://reurl.cc/O1pb59
-
-標籤：交通亂象、代理教師、有聲書、電動二輪車
-
-
----
 ### 北埔圖書館煥新增設客家藏書區　古秀妃：盼學子讀龍瑛宗認識家鄉
 
 *2026-12-23 12:12｜蔡依璇*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-2026-1-1.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-2026-1-1.webp?w=800&ssl=1&quality=75"></div>
 
 【客庄中心／綜合報導】客家委員會補助新竹北埔鄉立圖書館空間改造，翻新使用20餘年的館內空間，並新增客家書籍典藏區及兒童客語說故事專區。客委會主委古秀妃表示，期盼圖書館未來持續充實客家藏書，吸引大小朋友培養閱讀習慣、提升素養，讓社會更加美好良善，並鼓勵北埔學子從小認識家鄉文學家 龍瑛宗 。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-2026-1-0.webp&q=75"></div><p align="center"><em>記錄人物故事與產業變遷 新竹縣《細說峨眉》等3本新書亮相</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-1-1.webp&q=75"></div><p align="center"><em>彭莉惠／新族群性之後：從「被認同」到「被選擇」 回應蕭新煌教授</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-1-1.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>彭莉惠／新族群性之後：從「被認同」到「被選擇」 回應蕭新煌教授</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-2-4-0.webp&q=75"></div><p align="center"><em>北埔鄉立圖書館4樓設置客家書籍典藏專區，讓民眾透過閱讀認識客家文化與在地歷史。客委會提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-2-4-0.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>北埔鄉立圖書館4樓設置客家書籍典藏專區，讓民眾透過閱讀認識客家文化與在地歷史。客委會提供</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-4-0-e1797993139699.webp&q=75"></div><p align="center"><em>客委會古秀妃主委致詞表示，鼓勵在地學子從小閱讀龍瑛宗作品，認識家鄉文學家。客委會提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-4-0-e1797993139699.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>客委會古秀妃主委致詞表示，鼓勵在地學子從小閱讀龍瑛宗作品，認識家鄉文學家。客委會提供</em></p>
 
 北埔鄉立圖書館於2004年遷至北埔街90號多功能綜合性大樓4、5樓現址，該大樓是北埔市街最高的建築，館內格局方正、採光及通風良好，從5樓還可遠眺秀巒山、俯瞰老街景致，擁有良好的地理環境。
 
@@ -346,9 +480,9 @@ DMDM hydantoin 上限為 0.6%（6000 ppm，附錄五第 33 項） Imidazolidinyl
 
 此次改造範圍包括1樓入口意象設置及大門梯廳美化，4樓則規劃客家書籍典藏專區及溫馨的兒童客語說故事專區，未來故事媽媽將透過生動的故事及親切的客語陪伴孩子成長。此外，館內也設有電腦化流通服務櫃台，提供辦證及圖書借還服務，打造不同年齡層都能使用的閱讀空間。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-3-0.webp&q=75"></div><p align="center"><em>新竹縣北埔鄉立圖書館完成空間改造，新增兒童客語說故事專區。客委會提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-3-0.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>新竹縣北埔鄉立圖書館完成空間改造，新增兒童客語說故事專區。客委會提供</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-5-0.webp&q=75"></div><p align="center"><em>北埔鄉立圖書館另設有電腦化流通服務櫃臺，提供辦證及圖書借還服務。客委會提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-5-0.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>北埔鄉立圖書館另設有電腦化流通服務櫃臺，提供辦證及圖書借還服務。客委會提供</em></p>
 
 「北埔是具有深厚歷史底蘊的客庄，也是客家先民展現保衛鄉土精神的重要場域。」古秀妃指出，清朝時期，河洛人與客家人攜手合資開墾，並以金廣福公館為重要據點，逐步開拓大隘地區，奠定北埔、寶山、峨眉等地的發展基礎；日本時代，客家先民積極投入抗日行動，其中姜紹祖年僅20歲便勇敢抗日，展現堅毅不屈的精神，並孕育出攝影家鄧南光、文學家龍瑛宗等重要文化人才，為台灣留下珍貴文化資產。
 
@@ -362,15 +496,15 @@ DMDM hydantoin 上限為 0.6%（6000 ppm，附錄五第 33 項） Imidazolidinyl
 
 *2026-12-23 10:38｜洪藝晅*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-file-1797993495.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-file-1797993495.webp?w=800&ssl=1&quality=75"></div>
 
 【生活中心／綜合報導】聖誕節（行憲紀念日）及元旦連假都是3天連假，交通部表示，預期將有大量返鄉、旅遊及跨年人潮，其中 高鐵預計自由座在尖峰時段，等候時間可能長達1小時以上。 交通部呼籲，台鐵及國道客運仍有6至7成的餘位，旅客可多加利用。
 
 今年聖誕節（行憲紀念日）連假為12月25日至12月27日；明年元旦連假為1月1日至1月3日。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-18-file-1797587076.webp&q=75"></div><p align="center"><em>跨年北捷42小時不打烊！南京三民、小巨蛋散場進站免費</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-18-file-1797587076.webp?w=800&ssl=1&quality=65"></div><p align="center"><em>跨年北捷42小時不打烊！南京三民、小巨蛋散場進站免費</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-04-dsc08814.webp&q=75"></div><p align="center"><em>聖誕節（行憲紀念日）及元旦連假都是3天連假，交通部表示，預期將有大量返鄉、旅遊及跨年人潮。圖為高鐵雲林站自由座排隊人潮。李台源攝（資料照）</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-04-dsc08814.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>聖誕節（行憲紀念日）及元旦連假都是3天連假，交通部表示，預期將有大量返鄉、旅遊及跨年人潮。圖為高鐵雲林站自由座排隊人潮。李台源攝（資料照）</em></p>
 
 交通部公共運輸及監理司長胡廸琦表示，台鐵於行憲紀念日連假加開117列次，目前整體餘位尚有6成；元旦連假加開143列次，整體餘位尚有7成；2次連假，國道5號客運每日開行逾1550班次，西部國道客運每日開行逾5300班次，整體餘位尚有7成。
 
@@ -386,7 +520,7 @@ DMDM hydantoin 上限為 0.6%（6000 ppm，附錄五第 33 項） Imidazolidinyl
 
 *2026-12-23 09:55｜李台源*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-ai-2.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-ai-2.webp?w=800&ssl=1&quality=75"></div>
 
 國立聯合大學客家研究學院院長、文化創意與數位行銷學系特聘教授
 
@@ -394,9 +528,9 @@ DMDM hydantoin 上限為 0.6%（6000 ppm，附錄五第 33 項） Imidazolidinyl
 
 一所位在苗栗的大學，靠客語AI站上全國AI獎項的舞台。獎項肯定的是方向，不只是技術：客家人的問題，應該由客家人自己訓練的AI來回答。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F06%2F2026-06-05-20261-1.webp&q=75"></div><p align="center"><em>張陳基專欄／語料、模型、服務三方向開放 讓客語AI走向「可被使用」</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/06/2026-06-05-20261-1.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>張陳基專欄／語料、模型、服務三方向開放 讓客語AI走向「可被使用」</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-24-20-1.webp&q=75"></div><p align="center"><em>科技賦能客家文化！聯大客院慶20週年 辦研討會聚焦AI客語復振</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/11/2026-11-24-20-1.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>科技賦能客家文化！聯大客院慶20週年 辦研討會聚焦AI客語復振</em></p>
 
 今天的人遇到問題，先問AI。AI的回答看似中立，其實背後是訓練它的語料與知識。當客家人問一個客語詞彙怎麼寫、一個祭祀習俗的由來、一首山歌的典故，外部模型能給的，多半是簡體中文語料與梅縣腔知識拼湊出的答案。即使教育部臺灣客語辭典已經進了外部模型的訓練資料，查得到詞，不等於懂臺灣客語：四縣、海陸、大埔、饒平、詔安、南四縣六腔的差異，客庄的族譜、祭祀與地方文史脈絡，仍然不在它的理解裡。回答得越流暢，稀釋得越徹底，久而久之，客家就會被別人定義成「客家味的華語」。解釋權不在自己手上，文化的主體性就守不住。
 
@@ -422,7 +556,7 @@ DMDM hydantoin 上限為 0.6%（6000 ppm，附錄五第 33 項） Imidazolidinyl
 
 客家，跈等社會、時代向前行。 客新聞「論壇」公開徵稿，廣邀關心客家公共事務个社會大眾投稿。 無論係返鄉實踐个後生、第一線教育／文化工作者，或是熱愛藝文與客庄風土的觀察家，歡迎用文字寫下現場故事與獨到建言、觀點。 今分日開始，歡迎提筆共下來關心客家公共事務！ ｜投稿請寄｜news@hakkanews.tw 信件主旨：...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-2026-1.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-2026-1.webp?w=800&ssl=1&quality=75"></div>
 
 客新聞「論壇」公開徵稿，廣邀關心客家公共事務个社會大眾投稿。
 
@@ -442,7 +576,7 @@ DMDM hydantoin 上限為 0.6%（6000 ppm，附錄五第 33 項） Imidazolidinyl
 
 近日，蕭新煌教授回顧他三十年的客家研究三部曲，提出「新族群性」觀點。他說：「語言減少了，語言不太會講，客家習慣也少了，但是客家認同依舊成長。」蕭老師談的是客家已經走到哪裡，我想接著談的，是客家接下來可以往哪裡走......
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-1-1.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-1-1.webp?w=800&ssl=1&quality=75"></div>
 
 淡江大學教育與未來設計學系助理教授、世界台灣客家聯合會理事長、客家委員會委員
 
@@ -450,7 +584,7 @@ DMDM hydantoin 上限為 0.6%（6000 ppm，附錄五第 33 項） Imidazolidinyl
 
 蕭老師的根據，是客委會從2004年以來的歷次客家人口及語言基礎調查。住在客庄、家裡講客語的人，認同一直最高，「這個是傳統客家認同的延續」。讓他覺得奇妙的是另一群人：「不住在客庄也不講客家話的，不講客語的客家人，他的認同也逐年上升。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796984924.webp&q=75"></div><p align="center"><em>客語漸失、客家仍在！蕭新煌修正鍾老名言：台灣政策讓認同逆勢成長</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-file-1796984924.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>客語漸失、客家仍在！蕭新煌修正鍾老名言：台灣政策讓認同逆勢成長</em></p>
 
 這個發現，其實對不少人是一種鬆綁。父母搬到都市、或是跨族群通婚，讓許多年輕人從小沒有機會學客語，長久背著「不會講就不算客家人」的壓力。新族群性告訴他們，認同的門是開放的。今年在巴西參加2026海外台灣客家懇親大會，我也遇見不會說客家話、卻始終保有客家認同的鄉親。海外鄉親這份認同令人感動，但台灣擁有更好的條件，也許能讓這份認同走得更遠。
 
@@ -462,7 +596,7 @@ DMDM hydantoin 上限為 0.6%（6000 ppm，附錄五第 33 項） Imidazolidinyl
 
 近日不少客家先進對蕭新煌教授的新族群性觀點提出不同看法，擔心少了客家語，客家認同終究會變空，甚至憂慮客家最終將走向式微與消亡。我認為兩種看法都有道理，也有其互補。我也和這些先進一樣在意語言：設計客家的終點，仍是客語在生活中被說出口。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-len00613.webp&q=75"></div><p align="center"><em>蕭新煌日前在屏東科技大學的學術研討會中，回顧他三十年的客家研究三部曲，提出「新族群性」觀點。莊勝鴻攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-len00613.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>蕭新煌日前在屏東科技大學的學術研討會中，回顧他三十年的客家研究三部曲，提出「新族群性」觀點。莊勝鴻攝</em></p>
 
 從未來學來看，蕭老師描繪的是一條趨勢線，趨勢卻不等於必然。客語會說比例從2016年的46.8%降到2021年的38.3%，客家認同卻往上走，兩條線正在拉開。客家若只有認同在日常生活裡始終用不上，社會學者甘斯（Herbert Gans）所說的「象徵性族群認同」就會出現，「我是客家人」慢慢變成「我的祖先是客家人」。
 
@@ -474,7 +608,7 @@ DMDM hydantoin 上限為 0.6%（6000 ppm，附錄五第 33 項） Imidazolidinyl
 
 我在今年10月〈從五大洲回到台北〉一文提過，設計客家可以著重三個方向：走進日常、走出同溫層、以強姿態出場。走進日常，是讓客家出現在交通、校園、社群媒體和手機裡，不只出現在節慶與客家館舍中，例如主要多鐵共構的車站呈現客語標示或主視覺。走出同溫層，是讓客家走出客庄與社團，接住那些不會說客語、卻願意認同客家的人，甚至是還沒認同客家的客家人，或其他族群的人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-29-2.webp&q=75"></div><p align="center"><em>彭莉惠／從五大洲回到台北：十幾秒的祝福串起世界客家</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/10/2026-10-29-2.webp?w=800&ssl=1&quality=70"></div><p align="center"><em>彭莉惠／從五大洲回到台北：十幾秒的祝福串起世界客家</em></p>
 
 新族群性所描述的這一群人，正是同溫層之外最有潛力的對象。以強姿態出場，是讓客家在悲情與懷舊之外，也帶著文化自信的身影出現；《茶金》用客語拍出精緻的時代劇，是很好的例子。文化不能只靠前人留下的資產，要有人繼續用客語創作。三個方向是目標，四個斷點是檢驗：前者說明客家可以往哪裡去，後者檢查路上在哪裡斷了。要把斷點接起來，可以照一個順序來做。
 
@@ -496,13 +630,13 @@ DMDM hydantoin 上限為 0.6%（6000 ppm，附錄五第 33 項） Imidazolidinyl
 
 【客庄中心／綜合報導】冬天迎接草莓季，除了苗栗大湖，桃園也有不少草莓農場值得走訪！桃園市政府農業局與桃園市草莓推廣協會推出「 桃園市草莓農場地圖 」，集結全市35家草莓農場，並結合AI智慧導覽，民眾出發前就能查看果園即時畫面、草莓成熟程度及人潮資訊；此外桃園草莓農場多採溫室栽培不擔心風吹雨淋，成為冬季親子出遊的新選擇。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-ab2e3add-9af6-4fa0-bf7b-02709c936d9c.webp&q=75"></div><p align="center"><em>桃園草莓農場多採溫室栽培，讓民眾不受天候影響，也能享受親手採摘草莓的樂趣。圖取自桃園好農網站</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-ab2e3add-9af6-4fa0-bf7b-02709c936d9c.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>桃園草莓農場多採溫室栽培，讓民眾不受天候影響，也能享受親手採摘草莓的樂趣。圖取自桃園好農網站</em></p>
 
 「桃園市草莓農場地圖」收錄的35家農場分布於桃園各行政區，其中以中壢區11家最多，新屋、大溪區各有6家，觀音區3家，楊梅、平鎮及八德區各2家，大園、蘆竹及龍潭區則各有1家；農場型態分為觀光採果型、生產型及體驗型，分別提供親手採果、認識在地草莓產業及多元農場體驗等不同選擇，民眾可依出遊需求安排行程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-17-1-3.webp&q=75"></div><p align="center"><em>大湖草莓季甜蜜登場 推果凍、米香新品搶攻冬季觀光商機</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-17-1-3.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>大湖草莓季甜蜜登場 推果凍、米香新品搶攻冬季觀光商機</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-936173156-1642586410483647-7504234969844070608-n.webp&q=75"></div><p align="center"><em>桃園農業局與桃園市草莓推廣協會推出「桃園市草莓農場地圖」，集結全市35家草莓農場，便民眾規劃冬季採果行程。圖取自桃園好農臉書</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-936173156-1642586410483647-7504234969844070608-n.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>桃園農業局與桃園市草莓推廣協會推出「桃園市草莓農場地圖」，集結全市35家草莓農場，便民眾規劃冬季採果行程。圖取自桃園好農臉書</em></p>
 
 地圖整合桃園市各區草莓農場資料，包括農場分布、特色介紹、營業時間、參考費用、草莓品種、停車資訊、付款方式及聯絡電話等，並串接Google導航，方便民眾查詢農場資訊及規劃交通路線。
 
@@ -520,101 +654,43 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 *2026-12-22 14:47｜更新：2026-12-22 16:50｜張鈺昀*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-file-1797922046.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-file-1797922046.webp?w=800&ssl=1&quality=70"></div>
 
 【張鈺昀 / 苗栗報導】位在苗栗明德水庫旁逾60年歷史的「南昌製茶廠」，近年由第二代茶廠繼承人陳美玉返鄉接手，在外地經營服飾店近20年的她，因不捨家中酸柑茶手藝失傳，決定回來接棒並創立「養茶三味」，她透過木槌撞茶與手作體驗，將繁瑣的酸柑茶九蒸九曬轉化為適合大眾參與的課程，讓遊客能親手參與製作與敲碎茶磚，認識客家酸柑茶。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-2026-1-1.webp&q=75"></div><p align="center"><em>沒有虎頭柑也能體驗！苗栗「養茶三味」改用檸檬做酸柑茶</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-2026-1-1.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>沒有虎頭柑也能體驗！苗栗「養茶三味」改用檸檬做酸柑茶</em></p>
 
 現年60歲的陳美玉回憶，早期苗栗明德茶區是全台前兩大的產區，南昌製茶廠由父親與同輩的兄弟們共同經營，每逢採茶製茶旺季甚至會外聘台南玉井的婦女們駐廠採茶製茶近一個月，村裡的小孩也都會來茶廠打工幫忙。
 
 長大後她離鄉經營服飾店近20年，但因不捨家中酸柑茶手藝失傳，加上在網路上看到酸柑茶食療價值的報導，便決定回鄉接手並創立「養茶三味」，「媽媽對茶的專注與熱情是我學不來的。」陳美玉說，母親對茶的堅持代表傳統茶農的精神，過去她常聽不進去母親的叮嚀，如今回想起來，這些經驗反而幫助她轉型推廣客家茶文化。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-1000013971-scaled-2.webp&q=75"></div><p align="center"><em>陳美玉為店內顧客泡茶。張鈺昀攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-1000013971-scaled-2.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>陳美玉為店內顧客泡茶。張鈺昀攝</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-33241-scaled-1.webp&q=75"></div><p align="center"><em>陳美玉女士分享自身故事與返鄉接手茶葉工作的想法。李禹璇攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-33241-scaled-1.webp?w=800&ssl=1&quality=65"></div><p align="center"><em>陳美玉女士分享自身故事與返鄉接手茶葉工作的想法。李禹璇攝</em></p>
 
 返鄉接手後，陳美玉以手作體驗來推廣自家茶品，她強調：「要親手製作體驗，才能產生感覺跟連結。」她希望讓酸柑茶融入日常飲茶生活，讓大人與小孩都能輕鬆參與，但要把質地堅硬的酸柑茶磚推廣給大眾並不容易，過去敲茶磚（撞茶）被視為繁重的粗活，「一開始我根本不敢讓客人敲，這太累了。」陳美玉笑著說，沒想到隨著茶磚碎裂、茶香散開，遊客不僅能近距離感受酸柑茶的氣味，也覺得撞茶很紓壓，於是她便在店內設置了木柱體驗區，讓遊客親身體驗撞茶過程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-1000013769-scaled-1.webp&q=75"></div><p align="center"><em>撞茶木柱體驗區，遊客撞茶時會感覺紓壓。張鈺昀攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-1000013769-scaled-1.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>撞茶木柱體驗區，遊客撞茶時會感覺紓壓。張鈺昀攝</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-1000013820-scaled-1.webp&q=75"></div><p align="center"><em>酸檸茶製作之裁出頂蓋。張鈺昀攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-1000013820-scaled-1.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>酸檸茶製作之裁出頂蓋。張鈺昀攝</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-1000013909-scaled-1.webp&q=75"></div><p align="center"><em>現場民眾撞茶體驗畫面。張鈺昀攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-1000013909-scaled-1.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>現場民眾撞茶體驗畫面。張鈺昀攝</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-1000013787-scaled-1.webp&q=75"></div><p align="center"><em>養茶三味手作體驗空間，可讓遊客手作體驗。張鈺昀攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-1000013787-scaled-1.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>養茶三味手作體驗空間，可讓遊客手作體驗。張鈺昀攝</em></p>
 
 除了撞茶，陳美玉也設計了四季皆宜的手作體驗，客家酸柑茶源自先民不捨過年祭拜的虎頭柑浪費，便將果肉掏空結合茶葉與草藥加工保存。陳美玉說，九蒸九曬本質上是「蒸很久、曬很久」，並不是剛好蒸曬各九次，而是須反覆蒸、壓、曬、烘，這些工序至少須歷三個月才能完成。
 
 陳美玉說，考量虎頭柑僅在冬季產出，為了讓遊客一年四季都能參與手作體驗，她也用檸檬研發「酸檸茶DIY」，引導參與者經歷開蓋、掏肉、收汁揉茶、填茶壓實等完整工法。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-1000013893-scaled-1.webp&q=75"></div><p align="center"><em>現場民眾體驗製作的酸檸茶。許嘉妤攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-1000013893-scaled-1.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>現場民眾體驗製作的酸檸茶。許嘉妤攝</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-1000013798-scaled-1.webp&q=75"></div><p align="center"><em>不同品種、大小之檸檬製成的酸檸茶磚成品。張鈺昀攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-1000013798-scaled-1.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>不同品種、大小之檸檬製成的酸檸茶磚成品。張鈺昀攝</em></p>
 
 「認識客家可以從一杯茶開始。」看著許多走進茶藝館、親手填茶撞茶的遊客，陳美玉認為，推廣傳統文化最大的挑戰在於「知曉的人太少」，只要提供親手接觸的機會，就容易讓民眾產生興趣。
 
 對陳美玉而言，酸柑茶不只是茶廠延續下來的傳統產品，更是讓不同世代認識客家文化的媒介，她也期待未來有更多人投入包裝與風味研發，讓酸柑茶除了過年節慶外，也能成為日常飲品。
 
 標籤：九蒸九曬、南昌製茶廠、客家茶文化、手作體驗、撞茶、明德水庫、明德茶區、檸檬、苗栗、茶磚
-
-
----
-### 楊國鑫／芎林樵坪做戲：戲棚下的童年與人生
-
-*2026-12-22 11:16｜廖文琪*
-
-文／楊國鑫 長年深耕台灣客家研究，專注客家歌謠與客家議題，現任教於新竹縣內思高工 《家在九芎林》的作者徐仁修大師，捎來一張芎林樵坪做戲的照片，頓時將我帶回童年。我彷彿是那個站在戲棚下的小孩，看著各庄頭大大小小的人們，陸續往廣福宮廟坪聚集。一張老照片，喚醒的不只是做戲的場景，更是整個庄頭共同的生活記憶。 楊國鑫／《家在九...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-2026-1-0.webp&q=75"></div>
-
-長年深耕台灣客家研究，專注客家歌謠與客家議題，現任教於新竹縣內思高工
-
-《家在九芎林》的作者 徐仁修 大師，捎來一張 芎林 樵坪做戲的照片，頓時將我帶回童年。我彷彿是那個站在戲棚下的小孩，看著各庄頭大大小小的人們，陸續往廣福宮廟坪聚集。一張老照片，喚醒的不只是做戲的場景，更是整個庄頭共同的生活記憶。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-2026-1.webp&q=75"></div><p align="center"><em>楊國鑫／《家在九芎林》：徐仁修筆下的童年與故鄉</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-08-2026-1.webp&q=75"></div><p align="center"><em>楊國鑫／竹塹城東的人，怎麼這麼愛打來打去</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-1973.webp&q=75"></div><p align="center"><em>芎林樵坪做戲。1973，芎林廣福宮。徐仁修攝</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-19842026.webp&q=70"></div><p align="center"><em>徐仁修著《家在九芎林》，皇冠雜誌1984年出版的版本。2026，楊國鑫翻拍</em></p>
-
-做戲，其實是酬神戲。這張樵坪做戲的照片，戲棚正對著廣福宮，演的是給神明與庄民看的戲。有人是去看戲，有人卻是去看仙楂仔；對當年的孩子而言，戲棚下的熱鬧，可不只有舞台上的戲。
-
-我最難忘的事情是去打魷魚（海陸腔：daˊ rhiu ng）。
-
-戲棚下有烤魷魚的攤位，老闆拿出一個圓形木盤，從圓心向外用鉛線仔（rhan sienˇ er）拉出許多線條，分成不同區塊，每一區都有一個數字；老闆旋轉木盤，我們便拿著類似小標槍的東西去丟，丟中哪一個數字，就得到相對應大小的魷魚。
-
-拿到魷魚後，自己到旁邊的火爐烤，再沾上老闆準備的醬油。那炭烤魷魚，香得不得了！丟一次要五角，可惜當時褲袋大多沒有錢，只能看別人丟、別人烤；難得口袋有五角，才有機會自己丟一次。
-
-如今褲袋有錢，卻再也買不到那種自己丟、自己烤的魷魚。那份滋味，早已成為童年獨有的記憶。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-1998.webp&q=75"></div><p align="center"><em>陳永淘的〈大戲〉這首歌，描寫街上做戲時，孩子想盡辦法偷跑去看戲的情景。1998，新北市淡水捷運站。楊國鑫攝</em></p>
-
-陳永淘的〈大戲〉，描寫街上做戲時，孩子想盡辦法偷跑去看戲的情景。大人不讓小孩去看戲，因為還有一大堆農事要做；孩子卻趁大人不注意，從雞栖（gaiˋ ziˇ）偷偷爬出去，在河壩洗掉一身雞屎，再摸黑趕往戲棚。
-
-遠遠我聽到廟坪做大戲 聽講裡擺係老戲班 該一定當生趣 心肝跈該銅鑼叮咚叮咚響呀 阿姆發閼鎖門 毋知我會爬雞栖
-
-最後更唱出：「甘願一身雞屎 河壩洗淨正來去」
-
-照片裡，樵坪做戲的觀眾，許多都戴著笠嫲；若連做幾天戲，田園恐怕真要荒蕪了！阿淘真有本事，連那麼小的雞栖洞，都能讓孩子爬出去看戲。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-1990.webp&q=75"></div><p align="center"><em>新竹縣長范振宗(左)講做戲中演皇帝的故事，鄭榮興校長(右)很會做戲。1990，新竹縣政府大禮堂。楊國鑫攝</em></p>
-
-戲棚上的皇帝，看起來威風八面，其實也有說不出的無奈。我記得，很久以前新竹有一位競選連任的縣長候選人，在政見發表會上說，別以為縣太爺權力很大，有時候就像戲棚上的皇帝。
-
-皇帝袍穿在身上，熱得不得了，底下只穿內褲；偏偏有人在戲棚下，拿長竹籤去戳皇帝的核卵（hagˋ lonˊ），皇帝還得繼續演下去。
-
-這段話雖然有趣，卻也道出縣長的無奈：一天到晚都有相關人士到縣府抗爭，縣太爺並不好做。
-
-再看這張樵坪做戲的照片，戲棚舞台是用一塊塊木板鋪成，木板與木板之間留有不小的縫隙。如此看來，戲棚下的人要用長竹籤戳皇帝的核卵，還真不是不可能！
-
-我有一位叔公太，有一次晚上去看戲，看完回家的半路上，坐在一塊石頭上休息，沒想到就這樣過世了。
-
-我常想，他的人生還真是圓滿。看完一場戲，帶著滿足的心情回家，在路途中安然離世。戲棚下，有人看戲，有人做生意，有人追逐童年的快樂，也有人在戲棚頂演著人生。
-
-標籤：做戲、家在九芎林、廣福宮、徐仁修、新竹縣、楊國鑫、樵坪、芎林、芎林鄉
 
 
 ---
@@ -856,7 +932,7 @@ Facebook 短片以「移工補助33萬」為題，轉載中天新聞畫面；新
 
 【生活中心／綜合報導】把握冬至好天氣！氣象專家吳德榮表示，今（22）天白天起至週四（24日）回溫，北舒適、南微熱，各地早晚偏涼微冷，不過到了耶誕節（25日起）將變天，連假北部、東半部轉有雨，預估為首波強烈大陸冷氣團等級，有機會再創入冬新低溫紀錄。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-17-1-3.webp&q=75"></div><p align="center"><em>大湖草莓季甜蜜登場 推果凍、米香新品搶攻冬季觀光商機</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-17-1-3.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>大湖草莓季甜蜜登場 推果凍、米香新品搶攻冬季觀光商機</em></p>
 
 中央大學大氣科學系兼任副教授吳德榮在氣象應用推廣基金會的「洩天機教室」專欄表示，最新（21日20時）歐洲（ECMWF）模式模擬顯示，今（22）天白天起至週四（24日）冷空氣漸減弱，氣溫逐日漸升，各地晴朗穩定，東半部偶有局部零星降雨的機率，明起中南部晨間易起霧。
 
@@ -1142,13 +1218,71 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 
 ---
+### 楊國鑫／芎林樵坪做戲：戲棚下的童年與人生
+
+*2026-12-22 11:16｜廖文琪*
+
+文／楊國鑫 長年深耕台灣客家研究，專注客家歌謠與客家議題，現任教於新竹縣內思高工 《家在九芎林》的作者徐仁修大師，捎來一張芎林樵坪做戲的照片，頓時將我帶回童年。我彷彿是那個站在戲棚下的小孩，看著各庄頭大大小小的人們，陸續往廣福宮廟坪聚集。一張老照片，喚醒的不只是做戲的場景，更是整個庄頭共同的生活記憶。 楊國鑫／《家在九...
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-2026-1-0.webp?w=800&ssl=1&quality=75"></div>
+
+長年深耕台灣客家研究，專注客家歌謠與客家議題，現任教於新竹縣內思高工
+
+《家在九芎林》的作者 徐仁修 大師，捎來一張 芎林 樵坪做戲的照片，頓時將我帶回童年。我彷彿是那個站在戲棚下的小孩，看著各庄頭大大小小的人們，陸續往廣福宮廟坪聚集。一張老照片，喚醒的不只是做戲的場景，更是整個庄頭共同的生活記憶。
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-2026-1.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>楊國鑫／《家在九芎林》：徐仁修筆下的童年與故鄉</em></p>
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-08-2026-1.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>楊國鑫／竹塹城東的人，怎麼這麼愛打來打去</em></p>
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-1973.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>芎林樵坪做戲。1973，芎林廣福宮。徐仁修攝</em></p>
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-19842026.webp?w=800&ssl=1&quality=65"></div><p align="center"><em>徐仁修著《家在九芎林》，皇冠雜誌1984年出版的版本。2026，楊國鑫翻拍</em></p>
+
+做戲，其實是酬神戲。這張樵坪做戲的照片，戲棚正對著廣福宮，演的是給神明與庄民看的戲。有人是去看戲，有人卻是去看仙楂仔；對當年的孩子而言，戲棚下的熱鬧，可不只有舞台上的戲。
+
+我最難忘的事情是去打魷魚（海陸腔：daˊ rhiu ng）。
+
+戲棚下有烤魷魚的攤位，老闆拿出一個圓形木盤，從圓心向外用鉛線仔（rhan sienˇ er）拉出許多線條，分成不同區塊，每一區都有一個數字；老闆旋轉木盤，我們便拿著類似小標槍的東西去丟，丟中哪一個數字，就得到相對應大小的魷魚。
+
+拿到魷魚後，自己到旁邊的火爐烤，再沾上老闆準備的醬油。那炭烤魷魚，香得不得了！丟一次要五角，可惜當時褲袋大多沒有錢，只能看別人丟、別人烤；難得口袋有五角，才有機會自己丟一次。
+
+如今褲袋有錢，卻再也買不到那種自己丟、自己烤的魷魚。那份滋味，早已成為童年獨有的記憶。
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-1998.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>陳永淘的〈大戲〉這首歌，描寫街上做戲時，孩子想盡辦法偷跑去看戲的情景。1998，新北市淡水捷運站。楊國鑫攝</em></p>
+
+陳永淘的〈大戲〉，描寫街上做戲時，孩子想盡辦法偷跑去看戲的情景。大人不讓小孩去看戲，因為還有一大堆農事要做；孩子卻趁大人不注意，從雞栖（gaiˋ ziˇ）偷偷爬出去，在河壩洗掉一身雞屎，再摸黑趕往戲棚。
+
+遠遠我聽到廟坪做大戲 聽講裡擺係老戲班 該一定當生趣 心肝跈該銅鑼叮咚叮咚響呀 阿姆發閼鎖門 毋知我會爬雞栖
+
+最後更唱出：「甘願一身雞屎 河壩洗淨正來去」
+
+照片裡，樵坪做戲的觀眾，許多都戴著笠嫲；若連做幾天戲，田園恐怕真要荒蕪了！阿淘真有本事，連那麼小的雞栖洞，都能讓孩子爬出去看戲。
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-1990.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>新竹縣長范振宗(左)講做戲中演皇帝的故事，鄭榮興校長(右)很會做戲。1990，新竹縣政府大禮堂。楊國鑫攝</em></p>
+
+戲棚上的皇帝，看起來威風八面，其實也有說不出的無奈。我記得，很久以前新竹有一位競選連任的縣長候選人，在政見發表會上說，別以為縣太爺權力很大，有時候就像戲棚上的皇帝。
+
+皇帝袍穿在身上，熱得不得了，底下只穿內褲；偏偏有人在戲棚下，拿長竹籤去戳皇帝的核卵（hagˋ lonˊ），皇帝還得繼續演下去。
+
+這段話雖然有趣，卻也道出縣長的無奈：一天到晚都有相關人士到縣府抗爭，縣太爺並不好做。
+
+再看這張樵坪做戲的照片，戲棚舞台是用一塊塊木板鋪成，木板與木板之間留有不小的縫隙。如此看來，戲棚下的人要用長竹籤戳皇帝的核卵，還真不是不可能！
+
+我有一位叔公太，有一次晚上去看戲，看完回家的半路上，坐在一塊石頭上休息，沒想到就這樣過世了。
+
+我常想，他的人生還真是圓滿。看完一場戲，帶著滿足的心情回家，在路途中安然離世。戲棚下，有人看戲，有人做生意，有人追逐童年的快樂，也有人在戲棚頂演著人生。
+
+標籤：做戲、家在九芎林、廣福宮、徐仁修、新竹縣、楊國鑫、樵坪、芎林、芎林鄉
+
+
+---
 ### 南投燈會規劃大型藝文表演　許淑華將唱歌仔戲
 
 *2026-12-21 16:05｜鍾惠欣*
 
 南投燈會規劃大型藝文表演 許淑華將唱歌仔戲 【鍾惠欣／桃園龍潭四縣腔】「南投燈會」明年1月30日至2月21日舉行，南投縣政府表示，為展現在地傑出演藝團隊藝術能量，縣府邀李靜芳歌仔戲團、南投舞蹈團、南投民族管絃樂團、埔里薪傳舞蹈團演出，並由李靜芳擔任總策展人，屆時南投縣長許淑華也將登台演出歌仔戲。 南投縣長說，李靜芳老師...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-36d2fe3a7ef98d80007e804af892ebfd.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-36d2fe3a7ef98d80007e804af892ebfd.webp?w=800&ssl=1&quality=75"></div>
 
 【鍾惠欣／桃園龍潭四縣腔】「南投燈會」明年1月30日至2月21日舉行，南投縣政府表示，為展現在地傑出演藝團隊藝術能量，縣府邀李靜芳歌仔戲團、南投舞蹈團、南投民族管絃樂團、埔里薪傳舞蹈團演出，並由李靜芳擔任總策展人，屆時南投縣長許淑華也將登台演出歌仔戲。
 
@@ -1165,6 +1299,34 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 官網網路收聽： https://www.hakkaradio.org.tw/ Android版 APP下載： https://reurl.cc/8GWlXd IOS版 APP下載： https://reurl.cc/O1pb59
 
 標籤：分級制、南投燈會、廢棄物、桃園市、歌仔戲、許淑華
+
+
+---
+### 保存葉金萬派木工藝與蘇派交趾陶　苗栗「西湖天福宮」登錄歷史建築
+
+*2026-12-23 14:15｜廖文琪*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-1-1.webp&q=55"></div>
+
+【客庄中心／苗栗報導】 苗栗縣 西湖 鄉金獅村的天福宮，保存蘇派交趾陶名匠朱朝鳳及朱文淵父子的泥塑、廣東大埔刻花匠師楊玉書神龕，及神龕牌樓木雕、大木匠師葉金萬拜殿藻井等具高度藝術價值的代表作品，苗栗縣府於18日召開古蹟歷建審議會議後，將天福宮登錄為 歷史建築 ，再為地方添一認識重要工藝技術及信仰記憶之 文化資產 。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-file-1797929739.webp&q=65"></div><p align="center"><em>巨型甜甜圈、絞碎紙堆迷宮！桃園兒美館「巴魯巴的謎題」開展 18歲以下免費逛</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-21-1-2.webp&q=75"></div><p align="center"><em>客庄老屋榮耀！姜阿新基金會、大溪蘭室獲國家文化資產保存獎</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-22.webp&q=55"></div><p align="center"><em>西湖天福宮22日通過文資審議會議，正式登錄為苗栗縣歷史建築。苗栗縣政府提供</em></p>
+
+苗栗縣政府於12月18日召開今年度第2次苗栗縣古蹟歷史建築紀念建築聚落建築群審議會，經討論後決議，登錄歷史建築「西湖天福宮」等1件文化資產。
+
+縣府表示，此次登錄歷史建築「西湖天福宮」位於苗栗縣西湖鄉金獅村2鄰9號，主祀關聖帝君，建於1913年；日治初期鸞堂信仰活動盛行，西湖鄉三湖街設有三座鸞堂，分別為1901年建堂的崇德堂、1902年建堂的重華堂，以及警化堂；1912年，三堂主持人決定將三堂合建為一廟，次年於鴨母坑金鵝洞建廟，並取名為天福宮，1935年大地震後遷於現址。
+
+西湖天福宮為新竹地區交趾陶名匠朱朝鳳所主持，後期修建為其子朱文淵所作，見證「蘇派」在台傳承朱氏家族的重要作品；保存廣東大埔刻花匠師楊玉書神龕及神龕牌樓木雕，蘇派交趾泥塑作品，葉派大木作品（派下傳人如徐清）等，均具有高度藝術價值。
+
+文化觀光局長林彥甫表示，經過這次審議後，苗栗縣指定與登錄之有形文化資產計112件，含國定古蹟1處、縣定古蹟17處、歷史建築68處、文化景觀4處、史蹟1處、一般古物21件，文化資產承載著土地與人民的歷史記憶，形塑出珍貴且多元的文化樣貌。
+
+林彥甫說，無論是有形或無形文化資產，皆是延續地方歷史脈絡、深化文化認同及建構文化主體性的重要根基；透過鼓勵各界共同關注、積極投入文化資產保存與維護工作，凝聚文化保存共識，讓珍貴文化得以傳承、活化與永續發展，進而厚植苗栗縣文化底蘊，促進地方文化蓬勃發展。
+
+標籤：1935、天福宮、徐清、文化資產、朱文淵、朱朝鳳、歷史建築、苗栗縣、葉派、葉金萬
 
 
 ---
@@ -1226,11 +1388,11 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-17-file-1797505027.webp&q=75"></div><p align="center"><em>全國客家日結合聖誕狂歡 羅時豐、黃子軒與山平快12/19新竹開唱</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-file-1797830127.webp&q=75"></div><p align="center"><em>跨越濁水溪的文化守護！龍潭三坑永福宮迎回「一甲子門神」</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-file-1797830127.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>跨越濁水溪的文化守護！龍潭三坑永福宮迎回「一甲子門神」</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-file-1797930618.webp&q=75"></div><p align="center"><em>新竹縣政府文化局舉辦「時代行者」新書發表會，《細說峨眉歷史人物故事》、《薪火竹光－新竹縣百年人物訪談錄III》及《從田園到晶圓：竹縣與竹科的共生和變遷》3本新作正式亮相。新竹縣政府提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-file-1797930618.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>新竹縣政府文化局舉辦「時代行者」新書發表會，《細說峨眉歷史人物故事》、《薪火竹光－新竹縣百年人物訪談錄III》及《從田園到晶圓：竹縣與竹科的共生和變遷》3本新作正式亮相。新竹縣政府提供</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-s-135168062-e1797930992390.webp&q=75"></div><p align="center"><em>新竹縣政府文化局舉辦「時代行者」年度新書發表會，正式推出《細說峨眉歷史人物故事》、《薪火竹光－新竹縣百年人物訪談錄III》及《從田園到晶圓：竹縣與竹科的共生和變遷》3本新作。新竹縣政府文化局提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-s-135168062-e1797930992390.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>新竹縣政府文化局舉辦「時代行者」年度新書發表會，正式推出《細說峨眉歷史人物故事》、《薪火竹光－新竹縣百年人物訪談錄III》及《從田園到晶圓：竹縣與竹科的共生和變遷》3本新作。新竹縣政府文化局提供</em></p>
 
 文化局22日舉辦「時代行者年度新書發表會」，公布《細說峨眉歷史人物故事》、《薪火竹光－新竹縣百年人物訪談錄III》及《從田園到晶圓：竹縣與竹科的共生和變遷》三本新作，現場齊聚受訪者、地方耆老、在地文史工作者等，共同見證珍貴文史成果的發表，為地方文史留下重要紀錄。
 
@@ -1238,7 +1400,7 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 《細說峨眉歷史人物故事》主編的鄧君婷表示，書籍採訪超過100位受訪者及參與者，過程中調查的史料、家族文獻與老照片在在厚實了書的內容，特別感念獅頭坪已故楊雲貴老先生的協助與支持，他在102歲最後一刻，陪伴完成〈獅頭坪楊屋〉篇章；並與本書陳淑容、詹益承、吳祈得等作者群，近三年來共同經歷訪談、撰稿與修正，反覆核對文獻、口述記憶，與受訪者確認細節，這些「看似平凡」生命經驗，構成了地方歷史最真實面貌，更成就了不平凡的峨眉。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-102.webp&q=75"></div><p align="center"><em>峨眉獅頭坪高齡102歲的楊雲貴，今年四月時協助校對文章內容。鄧君婷提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-102.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>峨眉獅頭坪高齡102歲的楊雲貴，今年四月時協助校對文章內容。鄧君婷提供</em></p>
 
 三本書籍分別從地方人物、耆老生命故事及科技產業發展等不同面向，勾勒新竹縣豐富多元的歷史樣貌。《細說峨眉歷史人物故事》以峨眉鄉為範圍，透過超過50場田野訪調及文獻、影像比對，撰寫25篇歷史人物與地方家族傳記，從清代拓墾、日治時期到戰後，呈現地方治理、茶農產業、教育宗教、藝術及女性常民生活等多元面貌。
 
@@ -1254,17 +1416,17 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 *2026-12-22 16:50｜更新：2026-12-22 16:55｜張鈺昀*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-2026-1-1.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-2026-1-1.webp?w=800&ssl=1&quality=75"></div>
 
 【張鈺昀 / 苗栗報導】非虎頭柑產季走進苗栗頭屋的「養茶三味」，檸檬香氣飄散在店內空間中，木桌上，學員手持開洞器切開鮮綠檸檬頂蓋、挖出果肉，再將混合茶葉與草藥的茶料填入果皮中。這個以檸檬取代虎頭柑的酸柑茶「酸檸茶DIY」，讓傳統酸柑茶的手作體驗不再受限於季節，也讓參與者有機會親近客家傳統工藝。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-file-1797922046.webp&q=75"></div><p align="center"><em>苗栗老茶廠二代返鄉敲茶磚 讓遊客從手作認識酸柑茶</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-file-1797922046.webp?w=800&ssl=1&quality=70"></div><p align="center"><em>苗栗老茶廠二代返鄉敲茶磚 讓遊客從手作認識酸柑茶</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-1000013864-scaled-1.webp&q=75"></div><p align="center"><em>酸檸茶製作之放進蒸籠進行蒸的過程。張鈺昀攝</em></p>
 
 「虎頭柑只有過年前後才有，但檸檬一年四季都有！」養茶三味創辦人陳美玉解釋，因虎頭柑有產季限制，為了想讓遊客全年都能體驗手作，所以選擇檸檬作為替代素材。無論是虎頭柑或檸檬，都能裝載茶葉與草藥，因檸檬體積較小，挖除果肉與填入茶料時更考驗遊客的技巧，但從填茶壓實到固定，仍保留傳統酸柑茶的製作方式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-1000013820-scaled-1.webp&q=75"></div><p align="center"><em>酸檸茶製作之裁出頂蓋。張鈺昀攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-1000013820-scaled-1.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>酸檸茶製作之裁出頂蓋。張鈺昀攝</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-1000013826-scaled-1.webp&q=75"></div><p align="center"><em>酸檸茶製作之挖出果肉製作容器。張鈺昀攝</em></p>
 
@@ -1294,9 +1456,9 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 古秀妃並感謝財金公司、中央銀行、數位發展部及各金融機構共同合作。她表示，去年推出的客家幣1.0，總消費金額達1.88億元，占2億元發行額度逾九成，並帶動約4億多元的經濟效益；民眾及店家使用滿意度也達九成以上，顯示政策獲得良好回響。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-18-1-0.webp&q=75"></div><p align="center"><em>FinTech Taipei 2026台北金融科技展客家幣數位券展區。客家委員會提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-18-1-0.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>FinTech Taipei 2026台北金融科技展客家幣數位券展區。客家委員會提供</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-18-5.webp&q=75"></div><p align="center"><em>客委會表示，客家幣可讓每一次消費互動都成為練習客語的機會。客家委員會提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-18-5.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>客委會表示，客家幣可讓每一次消費互動都成為練習客語的機會。客家委員會提供</em></p>
 
 古秀妃說，客家幣2.0已於今年12月啟用，鑑於客家幣推動成效良好，且民眾使用意願高，未來將規劃客家幣3.0，朝長期推動方向努力，持續促進地方經濟發展、客語使用及數位支付工具普及。
 
@@ -1310,7 +1472,7 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 *2026-12-10 18:04｜蔡依璇*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-file-1796897054.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-file-1796897054.webp?w=800&ssl=1&quality=65"></div>
 
 【生活中心／綜合報導】苗栗縣山邊媽祖宮將於本週六（12日）前往新北淡水，舉辦「大台北懷古贊境之旅」遶境參香活動。隊伍將以徒步方式行經淡水老街及周邊道路，全程約2.1公里，並前往參拜龍山寺、清水巖及福佑宮3間宮廟，活動期間部分路段也將開放信眾鑽轎腳。適逢假日預期將吸引大批信眾及遊客前往，淡水警分局宣布，當日下午1時至晚間7時將實施彈性交通管制，呼籲用路人提前改道，並多加利用大眾運輸工具。
 
@@ -1318,7 +1480,7 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 考量遶境期間人潮與車流交織，警方將在中正路、文化路、中山路及清水街等周邊路口部署警力與義交，依現場人潮及交通狀況，彈性管制汽機車通行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-927708452-1454795403500667-8148040196767470774-n.webp&q=75"></div><p align="center"><em>山邊媽祖宮將於12日到淡水徒步遶境，行經淡水老街及周邊道路，全程約2.1公里，部分路段也將開放信眾鑽轎腳。資料照，圖取自財團法人苗栗縣山邊媽祖宮FB</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-927708452-1454795403500667-8148040196767470774-n.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>山邊媽祖宮將於12日到淡水徒步遶境，行經淡水老街及周邊道路，全程約2.1公里，部分路段也將開放信眾鑽轎腳。資料照，圖取自財團法人苗栗縣山邊媽祖宮FB</em></p>
 
 淡水警分局指出，當日下午1時至晚間7時，將針對中正路老街、中山路、清水街、中山路129巷及三民街等路段實施交通管制，並於中正路與文化路口、文化路與三民街口、文化路與重建街口、中山路與文化路口、中山路與中山路129巷口、中山路與原德路口、中山路與中山路95巷口、中山路與清水街口，以及中山路與中正路口等9處路口設崗疏導，必要時實施改道措施。
 
@@ -1332,15 +1494,15 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 *2026-12-21 18:02｜廖文琪*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-file-1797839828-e1797840196602.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-file-1797839828-e1797840196602.webp?w=800&ssl=1&quality=75"></div>
 
 【生活中心／綜合報導】 台東縣 政府近日舉辦「托育人員職前訓練市區B班」結業典禮，26名學員順利完成126小時專業課程及實務訓練，並推出考照及就業雙重獎勵措施，學員結訓後2年內取得托育人員技術士證照，可獲得3000元獎勵金，實際投入托育職場服務，再加碼3000元就業獎勵金，實質鼓勵學員取得專業證照、進一步投入 托育 服務，為地方注入新力量。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-file-1797830127.webp&q=75"></div><p align="center"><em>跨越濁水溪的文化守護！龍潭三坑永福宮迎回「一甲子門神」</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-file-1797830127.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>跨越濁水溪的文化守護！龍潭三坑永福宮迎回「一甲子門神」</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-17-1-3.webp&q=75"></div><p align="center"><em>大湖草莓季甜蜜登場 推果凍、米香新品搶攻冬季觀光商機</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-17-1-3.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>大湖草莓季甜蜜登場 推果凍、米香新品搶攻冬季觀光商機</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-file-1797839829-e1797840175433.webp&q=75"></div><p align="center"><em>台東縣政府委託台東大學辦理「115年度托育人員職前訓練市區B班」，為在地培育托育服務的人才。台東縣政府提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-file-1797839829-e1797840175433.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>台東縣政府委託台東大學辦理「115年度托育人員職前訓練市區B班」，為在地培育托育服務的人才。台東縣政府提供</em></p>
 
 台東縣府表示，訓練自8月29日起，共有30名學員參訓，歷經126小時的專業課程及實務操作訓練後有26名順利結訓，並透過考照輔導及就業獎勵措施，協助學員將專業技能轉化為就業力，為台東在地托育服務注入新力量。
 
@@ -1484,7 +1646,7 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 *2026-12-11 18:47｜莊勝鴻*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796984924.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-file-1796984924.webp?w=800&ssl=1&quality=75"></div>
 
 【莊勝鴻／屏東報導】總統府資政、中央研究院社會學研究所特聘研究員蕭新煌今天發表專題演講時指出，許多人憂心客語消失、客家就會消失，但他經過30年的研究，發現雖然客語逐年流失，但客家認同卻逐年上升，主因就是客委會的客家政策促成、誘發並持續了客家認同；蕭新煌表示，客家文學大老鍾肇政生前說「客家話沒了，客家人就沒了」，他認為要做一些修正：「客語慢慢消失了，但客家還是存在。」
 
@@ -1498,7 +1660,7 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 根據客委會自2004年起歷年的「客家人口及語言基礎調查」，住在客庄、家中仍講客語的民眾，客家認同度一直最高；但蕭新煌說，最奇妙的是「不住在客庄也不講客家話的、不講客語的客家人，他的客家認同也逐年上升。」他對此現象回顧過往的研究，發現政府的客家政策影響很大。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-len00613.webp&q=75"></div><p align="center"><em>蕭新煌表示，20年前他對政府舉辦客家慶典的作法並不重視，也無法評估對客家復振是否有幫助。莊勝鴻攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-len00613.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>蕭新煌表示，20年前他對政府舉辦客家慶典的作法並不重視，也無法評估對客家復振是否有幫助。莊勝鴻攝</em></p>
 
 蕭新煌表示，2008年他與其他學者評估客家運動20年成效時，對於台北、新北等地舉辦的義民節等節慶，並沒有意識到這類的慶典活動對客家有什麼影響；但再經過了10年、也就是30年的長期觀察，他的看法有了轉變，他說：「20年前我不太重視這個慶典，但現在我非常重視這個慶典。」他說，由政府主辦或支持地方舉辦的活動，能夠「讓慶典來提醒我們是客家人」，在語言慢慢消失時，認同還能繼續成長，「就是靠這些公共政策」，且「這一點，東南亞沒有，全世界沒有，台灣只有。」
 
@@ -1556,7 +1718,7 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 *2026-12-10 15:31｜蔡依璇*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-117923.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-10-117923.webp?w=800&ssl=1&quality=70"></div>
 
 【生活中心／綜合報導】內政部統計，截至今年11月底，台灣人口數為2319萬7511人，總人口數較10月減少6489人，人口連續35個月負成長；11月新生兒為7923人，較10月減少112人，今年1至11月的新生兒共8萬5404人。
 
@@ -1581,59 +1743,3 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 就縣市別言，0至14歲人口比率最高為新竹市14.61%，最低為金門縣7.48%；15至64歲人口比率最高為連江縣73.00%，最低為台北市63.44%；65歲以上人口比率最高為台北市25.04%，最低為新竹縣15.66%。
 
 標籤：11月新生兒、人口、人口統計、人口自然增加、人口遷徙、內政部統計、出生人數、台灣人口、少子化、死亡人數
-
-
----
-### 中選會公布　8席立委補選明年3月13日投票
-
-*2026-12-18 17:13｜更新：2026-12-18 17:42｜李台源*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-18-313-1.webp&q=75"></div>
-
-【李台源／綜合報導】九合一大選後共有8席區域 立委 因當選縣市長而須補選， 中央選舉委員會 今天會議討論通過，第11屆立法委員缺額補選投票日期，定於明年年3月13日（星期六）舉行投票。
-
-中選會表示，依115年地方公職人員選舉選舉結果，立委何欣純當選台中市長、立委陳亭妃當選台南市長、立委賴瑞隆當選高雄市長、立委陳素月當選彰化縣縣長、立委劉建國當選雲林縣縣長、立委蔡易餘當選嘉義縣縣長、立委陳玉珍當選金門縣縣長、立委王美惠當選嘉義市市長。各該當選人於今年12月25日宣誓就職，立委補選依法應於明年3月24日前完成補選投票。
-
-中選會表示，補選投票日期在17日邀集考選部、教育部、經濟部、內政部民政司、內政部戶政司、內政部資訊服務司、內政部警政署、台中市、台南市、高雄市、彰化縣、雲林縣、嘉義縣、金門縣、嘉義市選舉委員會召開協調會議會商，投票日期擬訂於明年3月6日或3月13日，並提請中選會委員會議審議決定。
-
-中選會表示，考量法定補選完成投票期限等各項因素，今日委員會議討論通過缺額補選投票日期定為2027年3月13日，投票起止時間為上午8時至下午4時。
-
-中選會也公布重要選務工作日程：今年12月29日發布選舉公告；12月31日公告候選人登記日期及必備事項；2027年1月4日至1月8日受理候選人登記申請；1月8日政黨推薦之候選人政黨撤回其推薦截止；1月26日前審定候選人名單，並通知抽籤；2月3日候選人抽籤決定號次；2月21日選舉人名冊編造完成。
-
-3月2日公告候選人名單；3月3日至3月12日舉辦公辦政見發表會；3月9日前公告選舉人人數；3月13日投票、開票；3月19日前審定當選人名單；3月19日公告當選人名單；3月24日前發給當選證書；4月18日前通知候選人領取補貼之競選費用。
-
-標籤：中央選舉委員會、中選會、何欣純、內政部戶政司、內政部民政司、內政部警政署、內政部資訊服務司、劉建國、台中、台中市
-
-
----
-### 520新內閣／古秀妃投身客家逾30年　豐富實務歷練成出線關鍵
-
-*2024-04-19 11:56｜更新：2024-04-19 11:56｜要聞中心*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F04%2Fhakkanews.tw-2024-04-19_11-56-42_263823-jpg.webp&q=75"></div>
-
-準客家委員會主委古秀妃歷任中央到地方客家事務，目前擔任台南市政府客家事務委員會主委，歷練完整，她自信、低調又簡樸，充分展現客家人氣質，丈夫是導演陳文彬。
-
-「半年來我一直以為你們主委是臨時人員」，台南市政府1名主管曾向台南市客委會幹部說。 古秀妃 2021年接掌台南市客委會，多襯衫、長褲打扮，相較於其他一級局處長外表光鮮亮麗，古秀妃穿著真的樸素，使得很多市府員工一睹廬山真面目後仍無法置信。
-
-1972年出生的古秀妃，出身高雄美濃客家庄，歷任客委會專門委員及主任秘書、台灣省政府參議、屏東縣政府客家事務處長、高雄市客委會主委，接任台南市客委會主委前是財團法人人本教育文教基金會南部辦公室主任。
-
-古秀妃就讀東海大學時期熱心客家事務，創立客家社，曾參與社運，投入反美濃水庫運動，並參與美濃愛鄉協進會推動社區事務，編纂美濃鎮誌，也曾任中央研究院研究助理。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F04%2Fhakkanews.tw-2024-04-19_11-49-57_538377-jpg.webp&q=75"></div><p align="center"><em>準行政院長卓榮泰（左）與準客委會主委古秀妃（右）。宋佩遙攝</em></p>
-
-看更多《客新聞》： https://hakkanews.tw/
-
-古秀妃任屏東縣政府客家事務處長期間，推動全台首創「幼兒客語沉浸式教學」，落實客語返鄉運動。她2011年從高雄市88風災重建會執行長轉任高雄市客委會主委，也是當時全台首名擔任客委會主委的女性（2018年底期滿卸任），大刀闊斧推行小學客華雙語教學、籌建美濃圖書館及文創園區、推動設立全台首座客家實驗學校等。
-
-她渾身上下充滿客家人氣息，為人自信、低調又簡樸，從中央到地方歷練完整，推廣客家文化復甦與傳承工作逾30年。
-
-當然，古秀妃還有一個身分，就是導演陳文彬的老婆，陳文彬是電影「不能沒有你」的男主角，也曾服務於副總統賴清德辦公室，古秀妃和陳文彬2004年合作拍攝紀錄片「家」，獲金馬獎最佳紀錄片入圍。但許多人聽到古秀妃，浮上腦海的名字反而是陳文彬，忽略她在客家事務的專業和歷練，從這裡也能看出古秀妃不想引人注目的個性。
-
-知情人士說，客委會主委職務多由「北客」出任、但也曾有「南客」接任，即使古秀妃事前否認，只是她身為「南客」、又熟悉台南、高雄及屏東客家事務，如今雀屏中選入閣，其實不會讓人太意外。
-
-賴清德選前曾提出「客家六箭」政策，承諾普及客語公共服務、強化青年與客家文化連結、推動客家文創工作、讓客家文化走進國際等。古秀妃長年投身客語復甦、推動客家文化，以及其完整豐富的實務歷練，都是出線重要關鍵。未來她將如何帶動客庄文化繁榮發展、增進台灣客家國際能見度，表現備受期待。（中央社）
-
-「語言」是重要政策 客委會準主委古秀妃：語言若存續，文化就存續
-
-標籤：古秀妃、客家委員會

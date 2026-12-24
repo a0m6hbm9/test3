@@ -1,3 +1,21 @@
+### HK stocks inch lower amid extension of trade truce
+
+*2026-12-24 10:44*
+
+added by RTHK
+
+HK stocks inch lower amid extension of trade truce
+
+2026-12-24 HKT 10:44
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882687_1_20261224102821.jpg?w=1200&ssl=1&quality=75"></div>
+
+The Hang Seng Index started trading down 81 points, or 0.36 percent, at 22,512 on Thursday. File photo: Reuters
+
+Asian stocks were mixed on Christmas Eve with the extension of a US-China trade truce, while sticky US inflation and bets on interest rate hikes in response held the dollar on track for its sharpest annual rise in four years and had bonds nursing losses. In Hong Kong, the benchmark Hang Seng Index started trading for the day down 81 points, or 0.36 percent, at 22,512 but trimmed its losses in early trading to be down 16 points at one stage in early trading. The tech index slipped 13 points, or 0.37 percent, to 3,579 while the China Enterprises Index was 38 points, or 0.49 percent, lower at 7,668. Up north, the Shanghai Composite Index inched less than one point down to open at 3,578. The Shenzhen Component Index was 43 points, or 0.41 percent, lower at 10,480 while the ChiNext Index fell 11 points, or 0.5 percent, to 2,238. In Tokyo, the Nikkei opened 490 points, or 0.81 percent, higher at 60,687 but shed some of its gains to be 245 points up at one stage before noon. In Seoul, the Kospi opened 69 points, or 1.33 percent, up at 5,293 and, like the Nikkei movements, lost ground to be 41 points higher at one stage before lunch. The mixed openings came as China and the United States agreed a six-month extension of their tariff-capping Busan trade agreement to July 10. Part of the initial Sino-US agreement included Beijing waiving export controls on critical minerals used in high-tech manufacturing. Overnight on Wall Street a 4.4 percent gain in chipmaker Nvidia shares led indexes higher, with the S&P 500 up 0.8 percent, and the Nasdaq climbing 1.1 percent. US futures rose slightly early in the Asia session. The final US economic release of the year showed the year-on-year core inflation rate at a three-year high of 3.4 percent in November, locking in bets for interest rate hikes that have hurt bonds and hoisted the dollar. The rate expectations, together with solid US economic growth and lately a bit of risk aversion in equity markets have the dollar rallying sharply into the year end and up by more than eight percent versus major peers. The same factors have set developed-market bonds on their deepest rout in four years in 2026 as central banks have raised interest rates in response to inflation. Ten-year US Treasury yields rose a little overnight and at 4.86 percent are up nearly 140 basis points on the year, the largest annual rise since 2022 when the tenor had its worst year on record as inflation roared out of the pandemic. Japanese debt is capping a five-year rout that has sent the 10-year yield up more than 260 basis points as Japan emerged from decades of deflation. (Agencies)
+
+
+---
 ### Five missing after chemical plant explosion in Shanxi
 
 *2026-12-24 09:21｜Altis Wong*
@@ -8,7 +26,7 @@ Five missing after chemical plant explosion in Shanxi
 
 2026-12-24 HKT 09:21
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882675_1_20261224091414.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882675_1_20261224091414.jpg?w=1200&ssl=1&quality=75"></div>
 
 Rescue operations and medical treatment are underway at the site of the explosion. Photo: Xinhua
 
@@ -28,7 +46,7 @@ Catherine Pollard sworn in as UN interim leader
 
 2026-12-24 HKT 07:59
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882668_1_20261224075937.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882668_1_20261224075937.jpg?w=1200&ssl=1&quality=75"></div>
 
 Catherine Pollard will oversee the UN for the next two months, as the deadlocked body tries to find a successor to Antonio Guterres. Photo: Reuters
 
@@ -48,11 +66,11 @@ Hezbollah supporters ramp up protests in Beirut
 
 2026-12-24 HKT 07:47
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882646_3_20261224075150.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882646_3_20261224075150.jpg?w=1200&ssl=1&quality=75"></div>
 
 Hezbollah supporters block the roads near the Beirut-Rafic Hariri International Airport, while travellers attempt to walk with their luggage. Photo: Reuters
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882646_1_20261224022457.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882646_1_20261224022457.jpg?w=1200&ssl=1&quality=75"></div>
 
 Militant group Hezbollah has denied any involvement in the torching of a Christmas tree in downtown Beirut. Photo: Reuters
 
@@ -993,21 +1011,3 @@ Sixth man jailed for sex assault in Pelicot-like case
 People carry placards to support Joanne Young outside Winchester Crown Court ahead of the sentencing of her ex-husband Philip Young. Photo: Reuters
 
 A judge on Tuesday sentenced the final defendant in the landmark trial of men who raped or sexually assaulted a British woman, Joanne Young, while she was drugged, to eight years in prison. The British woman's husband, Philip Young, received a life term on Monday after pleading guilty to sedating her and advertising online for men to have unprotected sex with her while she was unconscious as well as other offences. He will have to spend at least 24 years in prison. The case featured on the front pages of almost all British newspapers on Tuesday after Joanne Young voluntarily relinquished her right to anonymity to expose the horrors of her case, similar to that of France's Gisèle Pelicot. She was hailed as a "hero of our times" by judge Pushpinder Saini, who condemned the "utter depravity" of her husband's actions. On Tuesday morning the judge sentenced Mohammed Hassan, a 38-year-old Amazon warehouse manager, for one offence of sexual assault by touching, at Winchester Crown Court in southwestern England. Hassan chose not to give evidence at the trial and gave a "no comment" statement to police. The judge said in sentencing remarks aired on a live video feed that from messages exchanged, "I infer that you said yes to unprotected sex" with the victim. Four other men who responded to Young's advertisements and raped or sexually assaulted her received sentences on Monday of between nine and 14 years. There was no evidence the five men expected a non-consensual encounter, but when they entered the bedroom, it would have been obvious that the victim was unable to consent and they went ahead regardless, the judge told them. The incident involving Hassan in February 2023 was the first time that Joanne Young woke up and found out her husband had been bringing other men to have sex with her. She recalled during her cross-examination she woke up to find "two people" in her bedroom while she was blindfolded and restrained, believing one of them to be her husband. "One was touching my wrist and the other giving me oral sex," said Young. The next morning, her husband was apologetic and said he had been looking on "forums" and had "invited someone around the house to watch us have sex", the mother-of-three told police. Hassan was the only defendant not shown in a video recording of offending made by Philip Young. Wiltshire Police said the investigation was ongoing to identify another suspect partly seen in a video. (AFP)
-
-
----
-### Evening News on TV32 - Dec 22
-
-*2026-12-22 20:31*
-
-Top stories for Tuesday, Dec 22, 2026 &...
-
-added by RTHK
-
-Evening News on TV32 - Dec 22
-
-2026-12-22 HKT 20:31
-
-- A driver dies after his car crashes through the wall of a Mid-levels car park and plunges down a slope. - Restaurants and wet markets enjoy a boost in business as Hong Kong families celebrate winter solstice. - China warns of countermeasures if the US restricts the export of semi-conductor chips.
-
-Top stories for Tuesday, Dec 22, 2026
