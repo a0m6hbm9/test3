@@ -1,14 +1,10 @@
 ### 罗首都工商会推介中国提供的商机
 
-*2023-05-30 14:29*
-
-))
-
-<div align="center"><img src="https://www.rri.ro/wp-content/themes/rri/images/MagnifyingGlass.svg"></div>
-
-首頁 » 现实时事 » 罗中关系 » 罗首都工商会推介中国提供的商机
+*2023-05-30 14:29｜Serban Toader (谢芦宾)*
 
 据布加勒斯特工商会5月30日的声明，工商会在《卡罗一世》大厅举行了中国国际进口博览会推介会。为世界上最大的多行业进口展览会的中国国际进口博览会（CIIE）将从今年11月5日到10日在上海举行。
+
+<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/eveniment-promovare-ciie-iuliu-stocklosa.jpg"></div><p align="center"><em>罗首都工商会推介中国提供的商机</em></p>
 
 Serban Toader (谢芦宾) , 30.05.2023, 17:29
 
@@ -26,309 +22,33 @@ Serban Toader (谢芦宾) , 30.05.2023, 17:29
 
 2023年4月30日，罗马尼亚注册了 1万3千430 家中资企业，并排在外国企业数量名单的第 5位。它们的社会资本达 4亿零7百万美元，因而中国作为罗马尼亚的第 20个投资者。
 
-无线电反馈
-
-Currency Converter
-
-货币换算 RON/EUR : 周三, 23 12 月.
-
-SoundCloud 播放列表
-
-罗中关系 星期四, 11 2 月 2021
-
-春节到了！祝愿罗台汉语节目的听众朋友们：身体健康、万事如意、工作顺利、生意兴隆！！！
-
-罗中关系 星期四, 23 1 月 2020
-
-罗马尼亚国际广播电台汉语编辑部驻海内外的中国朋友们：春节快乐、身体健康、万事如意！！！
-
-罗中关系 星期五, 20 12 月 2019
-
-罗马尼亚国际广播电台中文部采访王冏女士 听众朋友，在12月份这个总结过去展望未来的时节，锡比乌大学孔子学院的的中方院长王冏女士接受了罗马尼亚国际广播电台记者的专访。王院长神采奕奕谈锋极健，言辞清晰条理分明，听她回顾接手后院务的蓬勃发展及未来展…
-
-罗中关系 星期四, 28 11 月 2019
-
-中国人民大学出版社代表团参加罗马尼亚参加高迪亚姆斯国际书展 为庆祝新中国成立七十周年罗中建交七十周年，中国人民大学出版社11月20-25日在罗马尼亚布加勒斯特参加第26届高迪亚姆斯国际书展。 高迪亚姆斯国际书展创办于1994年，是罗马尼亚国家广播电台主办的…
-
-罗中关系 星期四, 14 11 月 2019
-
-亲爱的听众朋友们，大家好！我是主持人谢芦宾。欢迎大家收听新的一期《友谊纽带》专题节目！ 今年 10月5日罗马尼亚与中国庆祝了建交 70周年。罗国际广播电台的汉语编辑部10月1日也庆贺了成立 20周年。从9月6日起，我们给听众朋友们准备了题为《罗中关系，历…
-
-罗中关系 星期六, 09 11 月 2019
-
-各位听众朋友，今年是罗中 两国关系上不同寻常的一年，恰逢中国国庆70周年、罗中建交70周年和建立全面友好合作伙伴关系15周年。 金秋时节，为庆祝罗中建交70周年，10月19日，在布加勒斯特议会宫举行了2019“汉字之美汉字创意设计“一带一路交流展罗马尼亚站的开幕式。驻罗大使姜瑜…
-
-罗中关系 星期四, 31 10 月 2019
-
-同往年一样， 10月锡比乌举行题为《阿斯特拉》的国际纪录片电影节（ASTRA FILM FESTIVAL），今年举行了第26届，是10月14日拉开帷幕的， 20日闭幕。来自世界各地的导演跟专家参加了此次电影节。 在电影节期间共有46部纪录片参加了4个竞赛…
-
-罗中关系 星期五, 18 10 月 2019
-
-星期四是在锡比乌市举行的第26届题为《阿斯特拉》国际纪录片电影节（AFF）的第五天，该电影节于10月19日授予奖项，20日星期日闭幕。来自国内外的纪录片制片人跟专家参加本届电影节。共有数百个活动将在锡比乌古城里的9个放映厅举行。 来自世界各地的导演跟专家…
-
-Muzeul Național al Țăranului Român
-
-Liga Studentilor Romani din Strainatate - LSRS
-
-Modernism | The Leading Romanian Art Magazine Online
-
-Institului European din România
-
-Institutul Francez din România – Bucureşti
-
-Muzeul Național de Artă al României
-
-Radio Prague International
-
-Muzeul Național de Istorie a României
-
-Radio Canada International
-
-Muzeul Național al Satului „Dimitrie Gusti”
-
-Strona główna - English Section - polskieradio.pl
-
-creart - Centrul de Creație Artă și Tradiție al Municipiului Bucuresti
-
-BUCPRESS - știri din Cernăuți
-
-AIB | the trade association for international broadcasters
-
-News and current affairs from Germany and around the world
-
-Comunità radiotelevisiva italofona
-
-Zeno Media - The Everything Audio Company
-
-* Rador Radio România
-
-* Sala Radio & Orchestre și Coruri
-
-* 罗马尼亚国际广播电台网站利用规定与条件 * 频率 * 联系方式 * Politica Cookie * Politica de confidențialitate * Modifică Setările;)
-
-罗马尼亚国际广播电台 © 2026
-
-Str. General Berthelot, Nr. 60-64, RO-010165, București, România
-
-)
-
-) 搜索
-
-搜索
-
 
 ---
 ### 春节！
 
-*2021-02-11 13:01*
-
-))
+*2021-02-11 13:01｜România Internațional*
 
 春节到了！祝愿罗台汉语节目的听众朋友们：身体健康、万事如意、工作顺利、生意兴隆！！！
-
-春节！
-
-România Internațional , 11.02.2021, 15:01
-
-无线电反馈
-
-Currency Converter
-
-货币换算 RON/EUR : 周三, 23 12 月.
-
-SoundCloud 播放列表
-
-罗中关系 星期二, 30 5 月 2023
-
-据布加勒斯特工商会5月30日的声明，工商会在《卡罗一世》大厅举行了中国国际进口博览会推介会。为世界上最大的多行业进口展览会的中国国际进口博览会（CIIE）将从今年11月5日到10日在上海举行。 布加勒斯特的活动是由中国国际进口博览局、中国驻罗马尼亚大使馆…
-
-罗中关系 星期四, 23 1 月 2020
-
-罗马尼亚国际广播电台汉语编辑部驻海内外的中国朋友们：春节快乐、身体健康、万事如意！！！
-
-罗中关系 星期五, 20 12 月 2019
-
-罗马尼亚国际广播电台中文部采访王冏女士 听众朋友，在12月份这个总结过去展望未来的时节，锡比乌大学孔子学院的的中方院长王冏女士接受了罗马尼亚国际广播电台记者的专访。王院长神采奕奕谈锋极健，言辞清晰条理分明，听她回顾接手后院务的蓬勃发展及未来展…
-
-罗中关系 星期四, 28 11 月 2019
-
-中国人民大学出版社代表团参加罗马尼亚参加高迪亚姆斯国际书展 为庆祝新中国成立七十周年罗中建交七十周年，中国人民大学出版社11月20-25日在罗马尼亚布加勒斯特参加第26届高迪亚姆斯国际书展。 高迪亚姆斯国际书展创办于1994年，是罗马尼亚国家广播电台主办的…
-
-罗中关系 星期四, 14 11 月 2019
-
-亲爱的听众朋友们，大家好！我是主持人谢芦宾。欢迎大家收听新的一期《友谊纽带》专题节目！ 今年 10月5日罗马尼亚与中国庆祝了建交 70周年。罗国际广播电台的汉语编辑部10月1日也庆贺了成立 20周年。从9月6日起，我们给听众朋友们准备了题为《罗中关系，历…
-
-罗中关系 星期六, 09 11 月 2019
-
-各位听众朋友，今年是罗中 两国关系上不同寻常的一年，恰逢中国国庆70周年、罗中建交70周年和建立全面友好合作伙伴关系15周年。 金秋时节，为庆祝罗中建交70周年，10月19日，在布加勒斯特议会宫举行了2019“汉字之美汉字创意设计“一带一路交流展罗马尼亚站的开幕式。驻罗大使姜瑜…
-
-罗中关系 星期四, 31 10 月 2019
-
-同往年一样， 10月锡比乌举行题为《阿斯特拉》的国际纪录片电影节（ASTRA FILM FESTIVAL），今年举行了第26届，是10月14日拉开帷幕的， 20日闭幕。来自世界各地的导演跟专家参加了此次电影节。 在电影节期间共有46部纪录片参加了4个竞赛…
-
-罗中关系 星期五, 18 10 月 2019
-
-星期四是在锡比乌市举行的第26届题为《阿斯特拉》国际纪录片电影节（AFF）的第五天，该电影节于10月19日授予奖项，20日星期日闭幕。来自国内外的纪录片制片人跟专家参加本届电影节。共有数百个活动将在锡比乌古城里的9个放映厅举行。 来自世界各地的导演跟专家…
-
-Muzeul Național al Țăranului Român
-
-Liga Studentilor Romani din Strainatate - LSRS
-
-Modernism | The Leading Romanian Art Magazine Online
-
-Institului European din România
-
-Institutul Francez din România – Bucureşti
-
-Muzeul Național de Artă al României
-
-Radio Prague International
-
-Muzeul Național de Istorie a României
-
-Radio Canada International
-
-Muzeul Național al Satului „Dimitrie Gusti”
-
-Strona główna - English Section - polskieradio.pl
-
-creart - Centrul de Creație Artă și Tradiție al Municipiului Bucuresti
-
-BUCPRESS - știri din Cernăuți
-
-AIB | the trade association for international broadcasters
-
-News and current affairs from Germany and around the world
-
-Comunità radiotelevisiva italofona
-
-Zeno Media - The Everything Audio Company
-
-* Rador Radio România
-
-* Sala Radio & Orchestre și Coruri
-
-* 罗马尼亚国际广播电台网站利用规定与条件 * 频率 * 联系方式 * Politica Cookie * Politica de confidențialitate * Modifică Setările;)
-
-罗马尼亚国际广播电台 © 2026
-
-Str. General Berthelot, Nr. 60-64, RO-010165, București, România
-
-)
-
-) 搜索
-
-搜索
 
 
 ---
 ### 春节快乐！
 
-*2020-01-23 10:33*
-
-))
+*2020-01-23 10:33｜România Internațional*
 
 罗马尼亚国际广播电台汉语编辑部驻海内外的中国朋友们：春节快乐、身体健康、万事如意！！！
 
-春节快乐！
-
-România Internațional , 23.01.2020, 12:33
-
-无线电反馈
-
-Currency Converter
-
-货币换算 RON/EUR : 周三, 23 12 月.
-
-SoundCloud 播放列表
-
-罗中关系 星期二, 30 5 月 2023
-
-据布加勒斯特工商会5月30日的声明，工商会在《卡罗一世》大厅举行了中国国际进口博览会推介会。为世界上最大的多行业进口展览会的中国国际进口博览会（CIIE）将从今年11月5日到10日在上海举行。 布加勒斯特的活动是由中国国际进口博览局、中国驻罗马尼亚大使馆…
-
-罗中关系 星期四, 11 2 月 2021
-
-春节到了！祝愿罗台汉语节目的听众朋友们：身体健康、万事如意、工作顺利、生意兴隆！！！
-
-罗中关系 星期五, 20 12 月 2019
-
-罗马尼亚国际广播电台中文部采访王冏女士 听众朋友，在12月份这个总结过去展望未来的时节，锡比乌大学孔子学院的的中方院长王冏女士接受了罗马尼亚国际广播电台记者的专访。王院长神采奕奕谈锋极健，言辞清晰条理分明，听她回顾接手后院务的蓬勃发展及未来展…
-
-罗中关系 星期四, 28 11 月 2019
-
-中国人民大学出版社代表团参加罗马尼亚参加高迪亚姆斯国际书展 为庆祝新中国成立七十周年罗中建交七十周年，中国人民大学出版社11月20-25日在罗马尼亚布加勒斯特参加第26届高迪亚姆斯国际书展。 高迪亚姆斯国际书展创办于1994年，是罗马尼亚国家广播电台主办的…
-
-罗中关系 星期四, 14 11 月 2019
-
-亲爱的听众朋友们，大家好！我是主持人谢芦宾。欢迎大家收听新的一期《友谊纽带》专题节目！ 今年 10月5日罗马尼亚与中国庆祝了建交 70周年。罗国际广播电台的汉语编辑部10月1日也庆贺了成立 20周年。从9月6日起，我们给听众朋友们准备了题为《罗中关系，历…
-
-罗中关系 星期六, 09 11 月 2019
-
-各位听众朋友，今年是罗中 两国关系上不同寻常的一年，恰逢中国国庆70周年、罗中建交70周年和建立全面友好合作伙伴关系15周年。 金秋时节，为庆祝罗中建交70周年，10月19日，在布加勒斯特议会宫举行了2019“汉字之美汉字创意设计“一带一路交流展罗马尼亚站的开幕式。驻罗大使姜瑜…
-
-罗中关系 星期四, 31 10 月 2019
-
-同往年一样， 10月锡比乌举行题为《阿斯特拉》的国际纪录片电影节（ASTRA FILM FESTIVAL），今年举行了第26届，是10月14日拉开帷幕的， 20日闭幕。来自世界各地的导演跟专家参加了此次电影节。 在电影节期间共有46部纪录片参加了4个竞赛…
-
-罗中关系 星期五, 18 10 月 2019
-
-星期四是在锡比乌市举行的第26届题为《阿斯特拉》国际纪录片电影节（AFF）的第五天，该电影节于10月19日授予奖项，20日星期日闭幕。来自国内外的纪录片制片人跟专家参加本届电影节。共有数百个活动将在锡比乌古城里的9个放映厅举行。 来自世界各地的导演跟专家…
-
-Muzeul Național al Țăranului Român
-
-Liga Studentilor Romani din Strainatate - LSRS
-
-Modernism | The Leading Romanian Art Magazine Online
-
-Institului European din România
-
-Institutul Francez din România – Bucureşti
-
-Muzeul Național de Artă al României
-
-Radio Prague International
-
-Muzeul Național de Istorie a României
-
-Radio Canada International
-
-Muzeul Național al Satului „Dimitrie Gusti”
-
-Strona główna - English Section - polskieradio.pl
-
-creart - Centrul de Creație Artă și Tradiție al Municipiului Bucuresti
-
-BUCPRESS - știri din Cernăuți
-
-AIB | the trade association for international broadcasters
-
-News and current affairs from Germany and around the world
-
-Comunità radiotelevisiva italofona
-
-Zeno Media - The Everything Audio Company
-
-* Rador Radio România
-
-* Sala Radio & Orchestre și Coruri
-
-* 罗马尼亚国际广播电台网站利用规定与条件 * 频率 * 联系方式 * Politica Cookie * Politica de confidențialitate * Modifică Setările;)
-
-罗马尼亚国际广播电台 © 2026
-
-Str. General Berthelot, Nr. 60-64, RO-010165, București, România
-
-)
-
-) 搜索
-
-搜索
+<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/img-6529.jpg"></div><p align="center"><em>春节快乐！</em></p>
 
 
 ---
 ### 罗马尼亚国际广播电台中文部采访王冏女士
 
-*2019-12-20 11:44*
+*2019-12-20 11:44｜Su Yan (苏燕)*
+
+罗马尼亚国际广播电台中文部采访王冏女士 听众朋友， […]
+
+Su Yan (苏燕) , 20.12.2019, 13:44
 
 听众朋友，在12月份这个总结过去展望未来的时节，锡比乌大学孔子学院的的中方院长王冏女士接受了罗马尼亚国际广播电台记者的专访。王院长神采奕奕谈锋极健，言辞清晰条理分明，听她回顾接手后院务的蓬勃发展及未来展望，会让听众对中罗间文化的相传相知，友谊的濡沫流长抱有极大的欢欣与希望。所以记者不发一问，但听院长发人深省的娓娓陈述：
 
@@ -372,13 +92,15 @@ Str. General Berthelot, Nr. 60-64, RO-010165, București, România
 ---
 ### 中国人民大学出版社代表团参加罗马尼亚参加高迪亚姆斯国际书展
 
-*2019-11-28 08:59*
+*2019-11-28 08:59｜Su Yan (苏燕)*
 
-))
+中国人民大学出版社代表团参加罗马尼亚参加高迪亚姆斯国际书展 为庆祝新中国成立七十周年罗 […]
 
-首頁 » 现实时事 » 罗中关系 » 中国人民大学出版社代表团参加罗马尼亚参加高迪亚姆斯国际书展
+<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/ro-cn.jpg"></div>
 
 Su Yan (苏燕) , 28.11.2019, 10:59
+
+中国人民大学出版社代表团参加罗马尼亚参加高迪亚姆斯国际书展
 
 为庆祝新中国成立七十周年罗中建交七十周年，中国人民大学出版社11月20-25日在罗马尼亚布加勒斯特参加第26届高迪亚姆斯国际书展。
 
@@ -388,111 +110,17 @@ Su Yan (苏燕) , 28.11.2019, 10:59
 
 罗马尼亚的一些出版社对中文图书的翻译和出版非常感兴趣，不断有人前来谈论出版合作相关事宜。11月22日，人大社与罗马尼亚（corint）出版社举办了发现中国系列丛书的新书首发仪式，副社长郭晓明就近期两国在图书出版方面的合作发表了演讲。
 
-人大社与罗马尼亚出版社洽谈版权贸易
-
 人大社在这次是书展上引起强烈反响，罗马尼亚国家广播电台对人大社副社长郭晓明进行采访，报道了人大社参展实况。
-
-无线电反馈
-
-Currency Converter
-
-货币换算 RON/EUR : 周三, 23 12 月.
-
-SoundCloud 播放列表
-
-罗中关系 星期二, 30 5 月 2023
-
-据布加勒斯特工商会5月30日的声明，工商会在《卡罗一世》大厅举行了中国国际进口博览会推介会。为世界上最大的多行业进口展览会的中国国际进口博览会（CIIE）将从今年11月5日到10日在上海举行。 布加勒斯特的活动是由中国国际进口博览局、中国驻罗马尼亚大使馆…
-
-罗中关系 星期四, 11 2 月 2021
-
-春节到了！祝愿罗台汉语节目的听众朋友们：身体健康、万事如意、工作顺利、生意兴隆！！！
-
-罗中关系 星期四, 23 1 月 2020
-
-罗马尼亚国际广播电台汉语编辑部驻海内外的中国朋友们：春节快乐、身体健康、万事如意！！！
-
-罗中关系 星期五, 20 12 月 2019
-
-罗马尼亚国际广播电台中文部采访王冏女士 听众朋友，在12月份这个总结过去展望未来的时节，锡比乌大学孔子学院的的中方院长王冏女士接受了罗马尼亚国际广播电台记者的专访。王院长神采奕奕谈锋极健，言辞清晰条理分明，听她回顾接手后院务的蓬勃发展及未来展…
-
-罗中关系 星期四, 14 11 月 2019
-
-亲爱的听众朋友们，大家好！我是主持人谢芦宾。欢迎大家收听新的一期《友谊纽带》专题节目！ 今年 10月5日罗马尼亚与中国庆祝了建交 70周年。罗国际广播电台的汉语编辑部10月1日也庆贺了成立 20周年。从9月6日起，我们给听众朋友们准备了题为《罗中关系，历…
-
-罗中关系 星期六, 09 11 月 2019
-
-各位听众朋友，今年是罗中 两国关系上不同寻常的一年，恰逢中国国庆70周年、罗中建交70周年和建立全面友好合作伙伴关系15周年。 金秋时节，为庆祝罗中建交70周年，10月19日，在布加勒斯特议会宫举行了2019“汉字之美汉字创意设计“一带一路交流展罗马尼亚站的开幕式。驻罗大使姜瑜…
-
-罗中关系 星期四, 31 10 月 2019
-
-同往年一样， 10月锡比乌举行题为《阿斯特拉》的国际纪录片电影节（ASTRA FILM FESTIVAL），今年举行了第26届，是10月14日拉开帷幕的， 20日闭幕。来自世界各地的导演跟专家参加了此次电影节。 在电影节期间共有46部纪录片参加了4个竞赛…
-
-罗中关系 星期五, 18 10 月 2019
-
-星期四是在锡比乌市举行的第26届题为《阿斯特拉》国际纪录片电影节（AFF）的第五天，该电影节于10月19日授予奖项，20日星期日闭幕。来自国内外的纪录片制片人跟专家参加本届电影节。共有数百个活动将在锡比乌古城里的9个放映厅举行。 来自世界各地的导演跟专家…
-
-Muzeul Național al Țăranului Român
-
-Liga Studentilor Romani din Strainatate - LSRS
-
-Modernism | The Leading Romanian Art Magazine Online
-
-Institului European din România
-
-Institutul Francez din România – Bucureşti
-
-Muzeul Național de Artă al României
-
-Radio Prague International
-
-Muzeul Național de Istorie a României
-
-Radio Canada International
-
-Muzeul Național al Satului „Dimitrie Gusti”
-
-Strona główna - English Section - polskieradio.pl
-
-creart - Centrul de Creație Artă și Tradiție al Municipiului Bucuresti
-
-BUCPRESS - știri din Cernăuți
-
-AIB | the trade association for international broadcasters
-
-News and current affairs from Germany and around the world
-
-Comunità radiotelevisiva italofona
-
-Zeno Media - The Everything Audio Company
-
-* Rador Radio România
-
-* Sala Radio & Orchestre și Coruri
-
-* 罗马尼亚国际广播电台网站利用规定与条件 * 频率 * 联系方式 * Politica Cookie * Politica de confidențialitate * Modifică Setările;)
-
-罗马尼亚国际广播电台 © 2026
-
-Str. General Berthelot, Nr. 60-64, RO-010165, București, România
-
-)
-
-) 搜索
-
-搜索
 
 
 ---
 ### 2019年11月14日：罗中关系，历史一瞥（第十部）
 
-*2019-11-14 10:42*
-
-))
-
-首頁 » 现实时事 » 罗中关系 » 2019年11月14日：罗中关系，历史一瞥（第十部）
+*2019-11-14 10:42｜Serban Toader (谢芦宾)*
 
 亲爱的听众朋友们，大家好！我是主持人谢芦宾。欢迎大家收听新的一期《友谊纽带》专题节目！
+
+<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/ro-cn.jpg"></div><p align="center"><em>2019年11月14日：罗中关系，历史一瞥（第十部）</em></p>
 
 Serban Toader (谢芦宾) , 14.11.2019, 12:42
 
@@ -532,111 +160,15 @@ Milescu在离开了中国以后写了3本书：《西伯利亚路线》、《国
 
 （摘自：拉杜·多瓦德尔 -《罗报刊反应对东方的了解》（1840-1940），第四章 ，“罗马尼亚人主观与客观遇上中国的一瞥。）
 
-_注意：本文版权仅属罗马尼亚国际广播电台所有，并受国家版权法保护。任何复制，引用及转载需得本电台同意，并不得超过_ _500_ _字，且须在文后注明文本出处及链接网页。_
-
-无线电反馈
-
-Currency Converter
-
-货币换算 RON/EUR : 周三, 23 12 月.
-
-SoundCloud 播放列表
-
-罗中关系 星期二, 30 5 月 2023
-
-据布加勒斯特工商会5月30日的声明，工商会在《卡罗一世》大厅举行了中国国际进口博览会推介会。为世界上最大的多行业进口展览会的中国国际进口博览会（CIIE）将从今年11月5日到10日在上海举行。 布加勒斯特的活动是由中国国际进口博览局、中国驻罗马尼亚大使馆…
-
-罗中关系 星期四, 11 2 月 2021
-
-春节到了！祝愿罗台汉语节目的听众朋友们：身体健康、万事如意、工作顺利、生意兴隆！！！
-
-罗中关系 星期四, 23 1 月 2020
-
-罗马尼亚国际广播电台汉语编辑部驻海内外的中国朋友们：春节快乐、身体健康、万事如意！！！
-
-罗中关系 星期五, 20 12 月 2019
-
-罗马尼亚国际广播电台中文部采访王冏女士 听众朋友，在12月份这个总结过去展望未来的时节，锡比乌大学孔子学院的的中方院长王冏女士接受了罗马尼亚国际广播电台记者的专访。王院长神采奕奕谈锋极健，言辞清晰条理分明，听她回顾接手后院务的蓬勃发展及未来展…
-
-罗中关系 星期四, 28 11 月 2019
-
-中国人民大学出版社代表团参加罗马尼亚参加高迪亚姆斯国际书展 为庆祝新中国成立七十周年罗中建交七十周年，中国人民大学出版社11月20-25日在罗马尼亚布加勒斯特参加第26届高迪亚姆斯国际书展。 高迪亚姆斯国际书展创办于1994年，是罗马尼亚国家广播电台主办的…
-
-罗中关系 星期六, 09 11 月 2019
-
-各位听众朋友，今年是罗中 两国关系上不同寻常的一年，恰逢中国国庆70周年、罗中建交70周年和建立全面友好合作伙伴关系15周年。 金秋时节，为庆祝罗中建交70周年，10月19日，在布加勒斯特议会宫举行了2019“汉字之美汉字创意设计“一带一路交流展罗马尼亚站的开幕式。驻罗大使姜瑜…
-
-罗中关系 星期四, 31 10 月 2019
-
-同往年一样， 10月锡比乌举行题为《阿斯特拉》的国际纪录片电影节（ASTRA FILM FESTIVAL），今年举行了第26届，是10月14日拉开帷幕的， 20日闭幕。来自世界各地的导演跟专家参加了此次电影节。 在电影节期间共有46部纪录片参加了4个竞赛…
-
-罗中关系 星期五, 18 10 月 2019
-
-星期四是在锡比乌市举行的第26届题为《阿斯特拉》国际纪录片电影节（AFF）的第五天，该电影节于10月19日授予奖项，20日星期日闭幕。来自国内外的纪录片制片人跟专家参加本届电影节。共有数百个活动将在锡比乌古城里的9个放映厅举行。 来自世界各地的导演跟专家…
-
-Muzeul Național al Țăranului Român
-
-Liga Studentilor Romani din Strainatate - LSRS
-
-Modernism | The Leading Romanian Art Magazine Online
-
-Institului European din România
-
-Institutul Francez din România – Bucureşti
-
-Muzeul Național de Artă al României
-
-Radio Prague International
-
-Muzeul Național de Istorie a României
-
-Radio Canada International
-
-Muzeul Național al Satului „Dimitrie Gusti”
-
-Strona główna - English Section - polskieradio.pl
-
-creart - Centrul de Creație Artă și Tradiție al Municipiului Bucuresti
-
-BUCPRESS - știri din Cernăuți
-
-AIB | the trade association for international broadcasters
-
-News and current affairs from Germany and around the world
-
-Comunità radiotelevisiva italofona
-
-Zeno Media - The Everything Audio Company
-
-* Rador Radio România
-
-* Sala Radio & Orchestre și Coruri
-
-* 罗马尼亚国际广播电台网站利用规定与条件 * 频率 * 联系方式 * Politica Cookie * Politica de confidențialitate * Modifică Setările;)
-
-罗马尼亚国际广播电台 © 2026
-
-Str. General Berthelot, Nr. 60-64, RO-010165, București, România
-
-)
-
-) 搜索
-
-搜索
-
 
 ---
 ### 《汉字之美》来到罗马尼亚
 
-*2019-11-09 09:22*
-
-))
-
-<div align="center"><img src="https://www.rri.ro/wp-content/themes/rri/images/MagnifyingGlass.svg"></div>
-
-首頁 » 现实时事 » 罗中关系 » 《汉字之美》来到罗马尼亚
+*2019-11-09 09:22｜Su Yan (苏燕)*
 
 各位听众朋友，今年是罗中 两国关系上不同寻常的一年，恰逢中国国庆70周年、罗中建交70周年和建立全面友好合作伙伴关系15周年。
+
+<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/su.jpg"></div><p align="center"><em>《汉字之美》来到罗马尼亚</em></p>
 
 Su Yan (苏燕) , 09.11.2019, 11:22
 
@@ -660,221 +192,27 @@ Su Yan (苏燕) , 09.11.2019, 11:22
 
 今天的节目是由苏燕为您采编制作的，谢谢您的收听。
 
-无线电反馈
-
-Currency Converter
-
-货币换算 RON/EUR : 周三, 23 12 月.
-
-SoundCloud 播放列表
-
-罗中关系 星期二, 30 5 月 2023
-
-据布加勒斯特工商会5月30日的声明，工商会在《卡罗一世》大厅举行了中国国际进口博览会推介会。为世界上最大的多行业进口展览会的中国国际进口博览会（CIIE）将从今年11月5日到10日在上海举行。 布加勒斯特的活动是由中国国际进口博览局、中国驻罗马尼亚大使馆…
-
-罗中关系 星期四, 11 2 月 2021
-
-春节到了！祝愿罗台汉语节目的听众朋友们：身体健康、万事如意、工作顺利、生意兴隆！！！
-
-罗中关系 星期四, 23 1 月 2020
-
-罗马尼亚国际广播电台汉语编辑部驻海内外的中国朋友们：春节快乐、身体健康、万事如意！！！
-
-罗中关系 星期五, 20 12 月 2019
-
-罗马尼亚国际广播电台中文部采访王冏女士 听众朋友，在12月份这个总结过去展望未来的时节，锡比乌大学孔子学院的的中方院长王冏女士接受了罗马尼亚国际广播电台记者的专访。王院长神采奕奕谈锋极健，言辞清晰条理分明，听她回顾接手后院务的蓬勃发展及未来展…
-
-罗中关系 星期四, 28 11 月 2019
-
-中国人民大学出版社代表团参加罗马尼亚参加高迪亚姆斯国际书展 为庆祝新中国成立七十周年罗中建交七十周年，中国人民大学出版社11月20-25日在罗马尼亚布加勒斯特参加第26届高迪亚姆斯国际书展。 高迪亚姆斯国际书展创办于1994年，是罗马尼亚国家广播电台主办的…
-
-罗中关系 星期四, 14 11 月 2019
-
-亲爱的听众朋友们，大家好！我是主持人谢芦宾。欢迎大家收听新的一期《友谊纽带》专题节目！ 今年 10月5日罗马尼亚与中国庆祝了建交 70周年。罗国际广播电台的汉语编辑部10月1日也庆贺了成立 20周年。从9月6日起，我们给听众朋友们准备了题为《罗中关系，历…
-
-罗中关系 星期四, 31 10 月 2019
-
-同往年一样， 10月锡比乌举行题为《阿斯特拉》的国际纪录片电影节（ASTRA FILM FESTIVAL），今年举行了第26届，是10月14日拉开帷幕的， 20日闭幕。来自世界各地的导演跟专家参加了此次电影节。 在电影节期间共有46部纪录片参加了4个竞赛…
-
-罗中关系 星期五, 18 10 月 2019
-
-星期四是在锡比乌市举行的第26届题为《阿斯特拉》国际纪录片电影节（AFF）的第五天，该电影节于10月19日授予奖项，20日星期日闭幕。来自国内外的纪录片制片人跟专家参加本届电影节。共有数百个活动将在锡比乌古城里的9个放映厅举行。 来自世界各地的导演跟专家…
-
-Muzeul Național al Țăranului Român
-
-Liga Studentilor Romani din Strainatate - LSRS
-
-Modernism | The Leading Romanian Art Magazine Online
-
-Institului European din România
-
-Institutul Francez din România – Bucureşti
-
-Muzeul Național de Artă al României
-
-Radio Prague International
-
-Muzeul Național de Istorie a României
-
-Radio Canada International
-
-Muzeul Național al Satului „Dimitrie Gusti”
-
-Strona główna - English Section - polskieradio.pl
-
-creart - Centrul de Creație Artă și Tradiție al Municipiului Bucuresti
-
-BUCPRESS - știri din Cernăuți
-
-AIB | the trade association for international broadcasters
-
-News and current affairs from Germany and around the world
-
-Comunità radiotelevisiva italofona
-
-Zeno Media - The Everything Audio Company
-
-* Rador Radio România
-
-* Sala Radio & Orchestre și Coruri
-
-* 罗马尼亚国际广播电台网站利用规定与条件 * 频率 * 联系方式 * Politica Cookie * Politica de confidențialitate * Modifică Setările;)
-
-罗马尼亚国际广播电台 © 2026
-
-Str. General Berthelot, Nr. 60-64, RO-010165, București, România
-
-)
-
-) 搜索
-
-搜索
-
 
 ---
 ### 中国导演张杨
 
-*2019-10-31 09:52*
-
-) )
-
-<div align="center"><img src="https://www.rri.ro/wp-content/themes/rri/images/MagnifyingGlass.svg"></div>
-
-<div align="center"><img src="https://www.rri.ro/wp-content/themes/rri/images/List.svg"></div>
+*2019-10-31 09:52｜Serban Toader (谢芦宾)*
 
 同往年一样， 10月锡比乌举行题为《阿斯特拉》的国际纪录片电影节（ASTRA FILM FESTIVAL），今年举行了第26届，是10月14日拉开帷幕的， 20日闭幕。来自世界各地的导演跟专家参加了此次电影节。
 
-中国导演张杨
-
-Serban Toader (谢芦宾) , 31.10.2019, 11:52
+<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/zhang-yang-2019.jpg"></div><p align="center"><em>中国导演张杨</em></p>
 
 在电影节期间共有46部纪录片参加了4个竞赛项目，其中一个叫做《中东欧纪录片竞赛》。今年，来自中国的导演张杨也参加了锡比乌电影节评审团。在本届电影节举行授奖仪式后我们采访了这位来自北京的导演。下面让我们听一听访谈内容。
-
-无线电反馈
-
-Currency Converter
-
-货币换算 RON/EUR : 周三, 23 12 月.
-
-SoundCloud 播放列表
-
-罗中关系 星期二, 30 5 月 2023
-
-据布加勒斯特工商会5月30日的声明，工商会在《卡罗一世》大厅举行了中国国际进口博览会推介会。为世界上最大的多行业进口展览会的中国国际进口博览会（CIIE）将从今年11月5日到10日在上海举行。 布加勒斯特的活动是由中国国际进口博览局、中国驻罗马尼亚大使馆…
-
-罗中关系 星期四, 11 2 月 2021
-
-春节到了！祝愿罗台汉语节目的听众朋友们：身体健康、万事如意、工作顺利、生意兴隆！！！
-
-罗中关系 星期四, 23 1 月 2020
-
-罗马尼亚国际广播电台汉语编辑部驻海内外的中国朋友们：春节快乐、身体健康、万事如意！！！
-
-罗中关系 星期五, 20 12 月 2019
-
-罗马尼亚国际广播电台中文部采访王冏女士 听众朋友，在12月份这个总结过去展望未来的时节，锡比乌大学孔子学院的的中方院长王冏女士接受了罗马尼亚国际广播电台记者的专访。王院长神采奕奕谈锋极健，言辞清晰条理分明，听她回顾接手后院务的蓬勃发展及未来展…
-
-罗中关系 星期四, 28 11 月 2019
-
-中国人民大学出版社代表团参加罗马尼亚参加高迪亚姆斯国际书展 为庆祝新中国成立七十周年罗中建交七十周年，中国人民大学出版社11月20-25日在罗马尼亚布加勒斯特参加第26届高迪亚姆斯国际书展。 高迪亚姆斯国际书展创办于1994年，是罗马尼亚国家广播电台主办的…
-
-罗中关系 星期四, 14 11 月 2019
-
-亲爱的听众朋友们，大家好！我是主持人谢芦宾。欢迎大家收听新的一期《友谊纽带》专题节目！ 今年 10月5日罗马尼亚与中国庆祝了建交 70周年。罗国际广播电台的汉语编辑部10月1日也庆贺了成立 20周年。从9月6日起，我们给听众朋友们准备了题为《罗中关系，历…
-
-罗中关系 星期六, 09 11 月 2019
-
-各位听众朋友，今年是罗中 两国关系上不同寻常的一年，恰逢中国国庆70周年、罗中建交70周年和建立全面友好合作伙伴关系15周年。 金秋时节，为庆祝罗中建交70周年，10月19日，在布加勒斯特议会宫举行了2019“汉字之美汉字创意设计“一带一路交流展罗马尼亚站的开幕式。驻罗大使姜瑜…
-
-罗中关系 星期五, 18 10 月 2019
-
-星期四是在锡比乌市举行的第26届题为《阿斯特拉》国际纪录片电影节（AFF）的第五天，该电影节于10月19日授予奖项，20日星期日闭幕。来自国内外的纪录片制片人跟专家参加本届电影节。共有数百个活动将在锡比乌古城里的9个放映厅举行。 来自世界各地的导演跟专家…
-
-Muzeul Național al Țăranului Român
-
-Liga Studentilor Romani din Strainatate - LSRS
-
-Modernism | The Leading Romanian Art Magazine Online
-
-Institului European din România
-
-Institutul Francez din România – Bucureşti
-
-Muzeul Național de Artă al României
-
-Radio Prague International
-
-Muzeul Național de Istorie a României
-
-Radio Canada International
-
-Muzeul Național al Satului „Dimitrie Gusti”
-
-Strona główna - English Section - polskieradio.pl
-
-creart - Centrul de Creație Artă și Tradiție al Municipiului Bucuresti
-
-BUCPRESS - știri din Cernăuți
-
-AIB | the trade association for international broadcasters
-
-News and current affairs from Germany and around the world
-
-Comunità radiotelevisiva italofona
-
-Zeno Media - The Everything Audio Company
-
-* Rador Radio România
-
-* Sala Radio & Orchestre și Coruri
-
-* 罗马尼亚国际广播电台网站利用规定与条件 * 频率 * 联系方式 * Politica Cookie * Politica de confidențialitate * Modifică Setările;)
-
-罗马尼亚国际广播电台 © 2026
-
-Str. General Berthelot, Nr. 60-64, RO-010165, București, România
-
-)
-
-) 搜索
-
-搜索
 
 
 ---
 ### 《阿斯特拉》国际纪录片电影节（AFF）的第五天
 
-*2019-10-18 11:16*
-
-) )
-
-<div align="center"><img src="https://www.rri.ro/wp-content/themes/rri/images/MagnifyingGlass.svg"></div>
-
-<div align="center"><img src="https://www.rri.ro/wp-content/themes/rri/images/List.svg"></div>
-
-首頁 » 现实时事 » 罗中关系 » 《阿斯特拉》国际纪录片电影节（AFF）的第五天
+*2019-10-18 11:16｜Serban Toader (谢芦宾)*
 
 星期四是在锡比乌市举行的第26届题为《阿斯特拉》国际纪录片电影节（AFF）的第五天，该电影节于10月19日授予奖项，20日星期日闭幕。来自国内外的纪录片制片人跟专家参加本届电影节。共有数百个活动将在锡比乌古城里的9个放映厅举行。
+
+<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/confucian-dream-2.jpeg"></div><p align="center"><em>《阿斯特拉》国际纪录片电影节（AFF）的第五天</em></p>
 
 Serban Toader (谢芦宾) , 18.10.2019, 14:16
 
@@ -884,319 +222,31 @@ Serban Toader (谢芦宾) , 18.10.2019, 14:16
 
 ASTRA电影节是1993年成立的，以民族学纪录片为主题。目前为中东欧地区最重要的纪录片联欢节之一。除了得到地方当局和欧盟相关机构的支持和资助之外，ASTRA 国际纪录片电影节也是在罗马尼亚总统的主持下举行的。
 
-无线电反馈
-
-Currency Converter
-
-货币换算 RON/EUR : 周三, 23 12 月.
-
-SoundCloud 播放列表
-
-罗中关系 星期二, 30 5 月 2023
-
-据布加勒斯特工商会5月30日的声明，工商会在《卡罗一世》大厅举行了中国国际进口博览会推介会。为世界上最大的多行业进口展览会的中国国际进口博览会（CIIE）将从今年11月5日到10日在上海举行。 布加勒斯特的活动是由中国国际进口博览局、中国驻罗马尼亚大使馆…
-
-罗中关系 星期四, 11 2 月 2021
-
-春节到了！祝愿罗台汉语节目的听众朋友们：身体健康、万事如意、工作顺利、生意兴隆！！！
-
-罗中关系 星期四, 23 1 月 2020
-
-罗马尼亚国际广播电台汉语编辑部驻海内外的中国朋友们：春节快乐、身体健康、万事如意！！！
-
-罗中关系 星期五, 20 12 月 2019
-
-罗马尼亚国际广播电台中文部采访王冏女士 听众朋友，在12月份这个总结过去展望未来的时节，锡比乌大学孔子学院的的中方院长王冏女士接受了罗马尼亚国际广播电台记者的专访。王院长神采奕奕谈锋极健，言辞清晰条理分明，听她回顾接手后院务的蓬勃发展及未来展…
-
-罗中关系 星期四, 28 11 月 2019
-
-中国人民大学出版社代表团参加罗马尼亚参加高迪亚姆斯国际书展 为庆祝新中国成立七十周年罗中建交七十周年，中国人民大学出版社11月20-25日在罗马尼亚布加勒斯特参加第26届高迪亚姆斯国际书展。 高迪亚姆斯国际书展创办于1994年，是罗马尼亚国家广播电台主办的…
-
-罗中关系 星期四, 14 11 月 2019
-
-亲爱的听众朋友们，大家好！我是主持人谢芦宾。欢迎大家收听新的一期《友谊纽带》专题节目！ 今年 10月5日罗马尼亚与中国庆祝了建交 70周年。罗国际广播电台的汉语编辑部10月1日也庆贺了成立 20周年。从9月6日起，我们给听众朋友们准备了题为《罗中关系，历…
-
-罗中关系 星期六, 09 11 月 2019
-
-各位听众朋友，今年是罗中 两国关系上不同寻常的一年，恰逢中国国庆70周年、罗中建交70周年和建立全面友好合作伙伴关系15周年。 金秋时节，为庆祝罗中建交70周年，10月19日，在布加勒斯特议会宫举行了2019“汉字之美汉字创意设计“一带一路交流展罗马尼亚站的开幕式。驻罗大使姜瑜…
-
-罗中关系 星期四, 31 10 月 2019
-
-同往年一样， 10月锡比乌举行题为《阿斯特拉》的国际纪录片电影节（ASTRA FILM FESTIVAL），今年举行了第26届，是10月14日拉开帷幕的， 20日闭幕。来自世界各地的导演跟专家参加了此次电影节。 在电影节期间共有46部纪录片参加了4个竞赛…
-
-Muzeul Național al Țăranului Român
-
-Liga Studentilor Romani din Strainatate - LSRS
-
-Modernism | The Leading Romanian Art Magazine Online
-
-Institului European din România
-
-Institutul Francez din România – Bucureşti
-
-Muzeul Național de Artă al României
-
-Radio Prague International
-
-Muzeul Național de Istorie a României
-
-Radio Canada International
-
-Muzeul Național al Satului „Dimitrie Gusti”
-
-Strona główna - English Section - polskieradio.pl
-
-creart - Centrul de Creație Artă și Tradiție al Municipiului Bucuresti
-
-BUCPRESS - știri din Cernăuți
-
-AIB | the trade association for international broadcasters
-
-News and current affairs from Germany and around the world
-
-Comunità radiotelevisiva italofona
-
-Zeno Media - The Everything Audio Company
-
-* Rador Radio România
-
-* Sala Radio & Orchestre și Coruri
-
-* 罗马尼亚国际广播电台网站利用规定与条件 * 频率 * 联系方式 * Politica Cookie * Politica de confidențialitate * Modifică Setările;)
-
-罗马尼亚国际广播电台 © 2026
-
-Str. General Berthelot, Nr. 60-64, RO-010165, București, România
-
-)
-
-) 搜索
-
-搜索
-
 
 ---
 ### 丁超教授在《特兰西瓦尼亚》大学礼堂发表了演讲
 
-*2019-10-10 10:02*
-
-))
-
-首頁 » 现实时事 » 罗中关系 » 丁超教授在《特兰西瓦尼亚》大学礼堂发表了演讲
+*2019-10-10 10:02｜Serban Toader (谢芦宾)*
 
 很高兴有机会于10月9日在罗马尼亚中部的布拉索夫市《特兰西瓦尼亚》大学聆听中东欧研究中心主任丁超教授的讲演。感谢丁超老师为促进罗马尼亚和中国两国人民的友谊作出的贡献！
-
-Serban Toader (谢芦宾) , 10.10.2019, 13:02
-
-无线电反馈
-
-Currency Converter
-
-货币换算 RON/EUR : 周三, 23 12 月.
-
-SoundCloud 播放列表
-
-罗中关系 星期二, 30 5 月 2023
-
-据布加勒斯特工商会5月30日的声明，工商会在《卡罗一世》大厅举行了中国国际进口博览会推介会。为世界上最大的多行业进口展览会的中国国际进口博览会（CIIE）将从今年11月5日到10日在上海举行。 布加勒斯特的活动是由中国国际进口博览局、中国驻罗马尼亚大使馆…
-
-罗中关系 星期四, 11 2 月 2021
-
-春节到了！祝愿罗台汉语节目的听众朋友们：身体健康、万事如意、工作顺利、生意兴隆！！！
-
-罗中关系 星期四, 23 1 月 2020
-
-罗马尼亚国际广播电台汉语编辑部驻海内外的中国朋友们：春节快乐、身体健康、万事如意！！！
-
-罗中关系 星期五, 20 12 月 2019
-
-罗马尼亚国际广播电台中文部采访王冏女士 听众朋友，在12月份这个总结过去展望未来的时节，锡比乌大学孔子学院的的中方院长王冏女士接受了罗马尼亚国际广播电台记者的专访。王院长神采奕奕谈锋极健，言辞清晰条理分明，听她回顾接手后院务的蓬勃发展及未来展…
-
-罗中关系 星期四, 28 11 月 2019
-
-中国人民大学出版社代表团参加罗马尼亚参加高迪亚姆斯国际书展 为庆祝新中国成立七十周年罗中建交七十周年，中国人民大学出版社11月20-25日在罗马尼亚布加勒斯特参加第26届高迪亚姆斯国际书展。 高迪亚姆斯国际书展创办于1994年，是罗马尼亚国家广播电台主办的…
-
-罗中关系 星期四, 14 11 月 2019
-
-亲爱的听众朋友们，大家好！我是主持人谢芦宾。欢迎大家收听新的一期《友谊纽带》专题节目！ 今年 10月5日罗马尼亚与中国庆祝了建交 70周年。罗国际广播电台的汉语编辑部10月1日也庆贺了成立 20周年。从9月6日起，我们给听众朋友们准备了题为《罗中关系，历…
-
-罗中关系 星期六, 09 11 月 2019
-
-各位听众朋友，今年是罗中 两国关系上不同寻常的一年，恰逢中国国庆70周年、罗中建交70周年和建立全面友好合作伙伴关系15周年。 金秋时节，为庆祝罗中建交70周年，10月19日，在布加勒斯特议会宫举行了2019“汉字之美汉字创意设计“一带一路交流展罗马尼亚站的开幕式。驻罗大使姜瑜…
-
-罗中关系 星期四, 31 10 月 2019
-
-同往年一样， 10月锡比乌举行题为《阿斯特拉》的国际纪录片电影节（ASTRA FILM FESTIVAL），今年举行了第26届，是10月14日拉开帷幕的， 20日闭幕。来自世界各地的导演跟专家参加了此次电影节。 在电影节期间共有46部纪录片参加了4个竞赛…
-
-Muzeul Național al Țăranului Român
-
-Liga Studentilor Romani din Strainatate - LSRS
-
-Modernism | The Leading Romanian Art Magazine Online
-
-Institului European din România
-
-Institutul Francez din România – Bucureşti
-
-Muzeul Național de Artă al României
-
-Radio Prague International
-
-Muzeul Național de Istorie a României
-
-Radio Canada International
-
-Muzeul Național al Satului „Dimitrie Gusti”
-
-Strona główna - English Section - polskieradio.pl
-
-creart - Centrul de Creație Artă și Tradiție al Municipiului Bucuresti
-
-BUCPRESS - știri din Cernăuți
-
-AIB | the trade association for international broadcasters
-
-News and current affairs from Germany and around the world
-
-Comunità radiotelevisiva italofona
-
-Zeno Media - The Everything Audio Company
-
-* Rador Radio România
-
-* Sala Radio & Orchestre și Coruri
-
-* 罗马尼亚国际广播电台网站利用规定与条件 * 频率 * 联系方式 * Politica Cookie * Politica de confidențialitate * Modifică Setările;)
-
-罗马尼亚国际广播电台 © 2026
-
-Str. General Berthelot, Nr. 60-64, RO-010165, București, România
-
-)
-
-) 搜索
-
-搜索
 
 
 ---
 ### 中国艺术家参加《艺术漫游》
 
-*2019-09-28 10:31*
-
-))
-
-<div align="center"><img src="https://www.rri.ro/wp-content/themes/rri/images/MagnifyingGlass.svg"></div>
-
-首頁 » 现实时事 » 罗中关系 » 中国艺术家参加《艺术漫游》
+*2019-09-28 10:31｜Serban Toader (谢芦宾)*
 
 27日星期五晚间题为《艺术漫游》的年度艺术展览会在罗马尼亚首都布加勒斯特拉开了帷幕。来自中国的包括近30名艺术家的代表团以当代艺术作品参加此次展览会，其标题为《中国制造》。中华人民共和国驻罗马尼亚大使姜瑜、《艺术漫游》创始人兼经理Ioana Ciocan以及罗马尼亚文化部、《布加勒斯特中国文化中心》、《罗马尼亚文化中心》的代表出席了开幕式。
-
-Serban Toader (谢芦宾) , 28.09.2019, 13:31
-
-《艺术漫游》艺术活动于10月6日闭幕。
-
-无线电反馈
-
-Currency Converter
-
-货币换算 RON/EUR : 周三, 23 12 月.
-
-SoundCloud 播放列表
-
-罗中关系 星期二, 30 5 月 2023
-
-据布加勒斯特工商会5月30日的声明，工商会在《卡罗一世》大厅举行了中国国际进口博览会推介会。为世界上最大的多行业进口展览会的中国国际进口博览会（CIIE）将从今年11月5日到10日在上海举行。 布加勒斯特的活动是由中国国际进口博览局、中国驻罗马尼亚大使馆…
-
-罗中关系 星期四, 11 2 月 2021
-
-春节到了！祝愿罗台汉语节目的听众朋友们：身体健康、万事如意、工作顺利、生意兴隆！！！
-
-罗中关系 星期四, 23 1 月 2020
-
-罗马尼亚国际广播电台汉语编辑部驻海内外的中国朋友们：春节快乐、身体健康、万事如意！！！
-
-罗中关系 星期五, 20 12 月 2019
-
-罗马尼亚国际广播电台中文部采访王冏女士 听众朋友，在12月份这个总结过去展望未来的时节，锡比乌大学孔子学院的的中方院长王冏女士接受了罗马尼亚国际广播电台记者的专访。王院长神采奕奕谈锋极健，言辞清晰条理分明，听她回顾接手后院务的蓬勃发展及未来展…
-
-罗中关系 星期四, 28 11 月 2019
-
-中国人民大学出版社代表团参加罗马尼亚参加高迪亚姆斯国际书展 为庆祝新中国成立七十周年罗中建交七十周年，中国人民大学出版社11月20-25日在罗马尼亚布加勒斯特参加第26届高迪亚姆斯国际书展。 高迪亚姆斯国际书展创办于1994年，是罗马尼亚国家广播电台主办的…
-
-罗中关系 星期四, 14 11 月 2019
-
-亲爱的听众朋友们，大家好！我是主持人谢芦宾。欢迎大家收听新的一期《友谊纽带》专题节目！ 今年 10月5日罗马尼亚与中国庆祝了建交 70周年。罗国际广播电台的汉语编辑部10月1日也庆贺了成立 20周年。从9月6日起，我们给听众朋友们准备了题为《罗中关系，历…
-
-罗中关系 星期六, 09 11 月 2019
-
-各位听众朋友，今年是罗中 两国关系上不同寻常的一年，恰逢中国国庆70周年、罗中建交70周年和建立全面友好合作伙伴关系15周年。 金秋时节，为庆祝罗中建交70周年，10月19日，在布加勒斯特议会宫举行了2019“汉字之美汉字创意设计“一带一路交流展罗马尼亚站的开幕式。驻罗大使姜瑜…
-
-罗中关系 星期四, 31 10 月 2019
-
-同往年一样， 10月锡比乌举行题为《阿斯特拉》的国际纪录片电影节（ASTRA FILM FESTIVAL），今年举行了第26届，是10月14日拉开帷幕的， 20日闭幕。来自世界各地的导演跟专家参加了此次电影节。 在电影节期间共有46部纪录片参加了4个竞赛…
-
-Muzeul Național al Țăranului Român
-
-Liga Studentilor Romani din Strainatate - LSRS
-
-Modernism | The Leading Romanian Art Magazine Online
-
-Institului European din România
-
-Institutul Francez din România – Bucureşti
-
-Muzeul Național de Artă al României
-
-Radio Prague International
-
-Muzeul Național de Istorie a României
-
-Radio Canada International
-
-Muzeul Național al Satului „Dimitrie Gusti”
-
-Strona główna - English Section - polskieradio.pl
-
-creart - Centrul de Creație Artă și Tradiție al Municipiului Bucuresti
-
-BUCPRESS - știri din Cernăuți
-
-AIB | the trade association for international broadcasters
-
-News and current affairs from Germany and around the world
-
-Comunità radiotelevisiva italofona
-
-Zeno Media - The Everything Audio Company
-
-* Rador Radio România
-
-* Sala Radio & Orchestre și Coruri
-
-* 罗马尼亚国际广播电台网站利用规定与条件 * 频率 * 联系方式 * Politica Cookie * Politica de confidențialitate * Modifică Setările;)
-
-罗马尼亚国际广播电台 © 2026
-
-Str. General Berthelot, Nr. 60-64, RO-010165, București, România
-
-)
-
-) 搜索
-
-搜索
 
 
 ---
 ### 特别节目
 
-*2019-09-21 08:00*
-
-))
+*2019-09-21 08:00｜Su Yan (苏燕)*
 
 各位听众朋友，初秋的布加勒斯特绚丽多采，炎热已过，天高气爽，在这美好的季节，旅罗华侨华人社团9月14日在布加勒斯特少年宫联合举办了庆祝新中国成立暨中罗建交70周年的文艺晚会。中华人民共和国驻罗大使姜瑜，公使衔参赞屠江，罗营商环境、贸易和创业部、青年和体育部等政府部门领导、罗中之家等友华组织以及华侨华人、中资机构、留学生代表、新闻机构代表等800余人到场观看演出。
 
-特别节目
+<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/su-70.jpg"></div><p align="center"><em>特别节目</em></p>
 
 Su Yan (苏燕) , 21.09.2019, 11:00
 
@@ -1216,107 +266,15 @@ Su Yan (苏燕) , 21.09.2019, 11:00
 
 各位听众朋友，今天的节目是由苏燕为您编辑制作的， 谢谢您的收听。
 
-无线电反馈
-
-Currency Converter
-
-货币换算 RON/EUR : 周三, 23 12 月.
-
-SoundCloud 播放列表
-
-罗中关系 星期二, 30 5 月 2023
-
-据布加勒斯特工商会5月30日的声明，工商会在《卡罗一世》大厅举行了中国国际进口博览会推介会。为世界上最大的多行业进口展览会的中国国际进口博览会（CIIE）将从今年11月5日到10日在上海举行。 布加勒斯特的活动是由中国国际进口博览局、中国驻罗马尼亚大使馆…
-
-罗中关系 星期四, 11 2 月 2021
-
-春节到了！祝愿罗台汉语节目的听众朋友们：身体健康、万事如意、工作顺利、生意兴隆！！！
-
-罗中关系 星期四, 23 1 月 2020
-
-罗马尼亚国际广播电台汉语编辑部驻海内外的中国朋友们：春节快乐、身体健康、万事如意！！！
-
-罗中关系 星期五, 20 12 月 2019
-
-罗马尼亚国际广播电台中文部采访王冏女士 听众朋友，在12月份这个总结过去展望未来的时节，锡比乌大学孔子学院的的中方院长王冏女士接受了罗马尼亚国际广播电台记者的专访。王院长神采奕奕谈锋极健，言辞清晰条理分明，听她回顾接手后院务的蓬勃发展及未来展…
-
-罗中关系 星期四, 28 11 月 2019
-
-中国人民大学出版社代表团参加罗马尼亚参加高迪亚姆斯国际书展 为庆祝新中国成立七十周年罗中建交七十周年，中国人民大学出版社11月20-25日在罗马尼亚布加勒斯特参加第26届高迪亚姆斯国际书展。 高迪亚姆斯国际书展创办于1994年，是罗马尼亚国家广播电台主办的…
-
-罗中关系 星期四, 14 11 月 2019
-
-亲爱的听众朋友们，大家好！我是主持人谢芦宾。欢迎大家收听新的一期《友谊纽带》专题节目！ 今年 10月5日罗马尼亚与中国庆祝了建交 70周年。罗国际广播电台的汉语编辑部10月1日也庆贺了成立 20周年。从9月6日起，我们给听众朋友们准备了题为《罗中关系，历…
-
-罗中关系 星期六, 09 11 月 2019
-
-各位听众朋友，今年是罗中 两国关系上不同寻常的一年，恰逢中国国庆70周年、罗中建交70周年和建立全面友好合作伙伴关系15周年。 金秋时节，为庆祝罗中建交70周年，10月19日，在布加勒斯特议会宫举行了2019“汉字之美汉字创意设计“一带一路交流展罗马尼亚站的开幕式。驻罗大使姜瑜…
-
-罗中关系 星期四, 31 10 月 2019
-
-同往年一样， 10月锡比乌举行题为《阿斯特拉》的国际纪录片电影节（ASTRA FILM FESTIVAL），今年举行了第26届，是10月14日拉开帷幕的， 20日闭幕。来自世界各地的导演跟专家参加了此次电影节。 在电影节期间共有46部纪录片参加了4个竞赛…
-
-Muzeul Național al Țăranului Român
-
-Liga Studentilor Romani din Strainatate - LSRS
-
-Modernism | The Leading Romanian Art Magazine Online
-
-Institului European din România
-
-Institutul Francez din România – Bucureşti
-
-Muzeul Național de Artă al României
-
-Radio Prague International
-
-Muzeul Național de Istorie a României
-
-Radio Canada International
-
-Muzeul Național al Satului „Dimitrie Gusti”
-
-Strona główna - English Section - polskieradio.pl
-
-creart - Centrul de Creație Artă și Tradiție al Municipiului Bucuresti
-
-BUCPRESS - știri din Cernăuți
-
-AIB | the trade association for international broadcasters
-
-News and current affairs from Germany and around the world
-
-Comunità radiotelevisiva italofona
-
-Zeno Media - The Everything Audio Company
-
-* Rador Radio România
-
-* Sala Radio & Orchestre și Coruri
-
-* 罗马尼亚国际广播电台网站利用规定与条件 * 频率 * 联系方式 * Politica Cookie * Politica de confidențialitate * Modifică Setările;)
-
-罗马尼亚国际广播电台 © 2026
-
-Str. General Berthelot, Nr. 60-64, RO-010165, București, România
-
-)
-
-) 搜索
-
-搜索
-
 
 ---
 ### 罗中关系
 
-*2019-09-19 10:19*
-
-))
+*2019-09-19 10:19｜Serban Toader (谢芦宾)*
 
 今年 10月份罗马尼亚与中国庆祝建交 70周年。罗马尼亚国际广播电台的汉语编辑部也庆贺成立 20周年，我们是 1999年10月1日成立的。
 
-罗中关系
+<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/ro-cn.jpg"></div><p align="center"><em>罗中关系</em></p>
 
 Serban Toader (谢芦宾) , 19.09.2019, 13:19
 
@@ -1326,109 +284,15 @@ Serban Toader (谢芦宾) , 19.09.2019, 13:19
 
 明信片照片的征集和筛选工作得到了新华社驻布加勒斯特分社、中国大使馆教育组、罗马尼亚中国留学生会、布加勒斯特大学孔子学院跟华侨华人社团、中资华企等机构单位的帮助和支持。
 
-无线电反馈
-
-Currency Converter
-
-货币换算 RON/EUR : 周三, 23 12 月.
-
-SoundCloud 播放列表
-
-罗中关系 星期二, 30 5 月 2023
-
-据布加勒斯特工商会5月30日的声明，工商会在《卡罗一世》大厅举行了中国国际进口博览会推介会。为世界上最大的多行业进口展览会的中国国际进口博览会（CIIE）将从今年11月5日到10日在上海举行。 布加勒斯特的活动是由中国国际进口博览局、中国驻罗马尼亚大使馆…
-
-罗中关系 星期四, 11 2 月 2021
-
-春节到了！祝愿罗台汉语节目的听众朋友们：身体健康、万事如意、工作顺利、生意兴隆！！！
-
-罗中关系 星期四, 23 1 月 2020
-
-罗马尼亚国际广播电台汉语编辑部驻海内外的中国朋友们：春节快乐、身体健康、万事如意！！！
-
-罗中关系 星期五, 20 12 月 2019
-
-罗马尼亚国际广播电台中文部采访王冏女士 听众朋友，在12月份这个总结过去展望未来的时节，锡比乌大学孔子学院的的中方院长王冏女士接受了罗马尼亚国际广播电台记者的专访。王院长神采奕奕谈锋极健，言辞清晰条理分明，听她回顾接手后院务的蓬勃发展及未来展…
-
-罗中关系 星期四, 28 11 月 2019
-
-中国人民大学出版社代表团参加罗马尼亚参加高迪亚姆斯国际书展 为庆祝新中国成立七十周年罗中建交七十周年，中国人民大学出版社11月20-25日在罗马尼亚布加勒斯特参加第26届高迪亚姆斯国际书展。 高迪亚姆斯国际书展创办于1994年，是罗马尼亚国家广播电台主办的…
-
-罗中关系 星期四, 14 11 月 2019
-
-亲爱的听众朋友们，大家好！我是主持人谢芦宾。欢迎大家收听新的一期《友谊纽带》专题节目！ 今年 10月5日罗马尼亚与中国庆祝了建交 70周年。罗国际广播电台的汉语编辑部10月1日也庆贺了成立 20周年。从9月6日起，我们给听众朋友们准备了题为《罗中关系，历…
-
-罗中关系 星期六, 09 11 月 2019
-
-各位听众朋友，今年是罗中 两国关系上不同寻常的一年，恰逢中国国庆70周年、罗中建交70周年和建立全面友好合作伙伴关系15周年。 金秋时节，为庆祝罗中建交70周年，10月19日，在布加勒斯特议会宫举行了2019“汉字之美汉字创意设计“一带一路交流展罗马尼亚站的开幕式。驻罗大使姜瑜…
-
-罗中关系 星期四, 31 10 月 2019
-
-同往年一样， 10月锡比乌举行题为《阿斯特拉》的国际纪录片电影节（ASTRA FILM FESTIVAL），今年举行了第26届，是10月14日拉开帷幕的， 20日闭幕。来自世界各地的导演跟专家参加了此次电影节。 在电影节期间共有46部纪录片参加了4个竞赛…
-
-Muzeul Național al Țăranului Român
-
-Liga Studentilor Romani din Strainatate - LSRS
-
-Modernism | The Leading Romanian Art Magazine Online
-
-Institului European din România
-
-Institutul Francez din România – Bucureşti
-
-Muzeul Național de Artă al României
-
-Radio Prague International
-
-Muzeul Național de Istorie a României
-
-Radio Canada International
-
-Muzeul Național al Satului „Dimitrie Gusti”
-
-Strona główna - English Section - polskieradio.pl
-
-creart - Centrul de Creație Artă și Tradiție al Municipiului Bucuresti
-
-BUCPRESS - știri din Cernăuți
-
-AIB | the trade association for international broadcasters
-
-News and current affairs from Germany and around the world
-
-Comunità radiotelevisiva italofona
-
-Zeno Media - The Everything Audio Company
-
-* Rador Radio România
-
-* Sala Radio & Orchestre și Coruri
-
-* 罗马尼亚国际广播电台网站利用规定与条件 * 频率 * 联系方式 * Politica Cookie * Politica de confidențialitate * Modifică Setările;)
-
-罗马尼亚国际广播电台 © 2026
-
-Str. General Berthelot, Nr. 60-64, RO-010165, București, România
-
-)
-
-) 搜索
-
-搜索
-
 
 ---
 ### 罗中关系，历史一瞥（第二部)
 
-*2019-09-16 08:40*
-
-))
-
-<div align="center"><img src="https://www.rri.ro/wp-content/themes/rri/images/MagnifyingGlass.svg"></div>
-
-首頁 » 现实时事 » 罗中关系 » 罗中关系，历史一瞥（第二部)
+*2019-09-16 08:40｜Serban Toader (谢芦宾)*
 
 亲爱的听众朋友们，大家好！我是主持人谢芦宾。欢迎大家收听新的一期《友谊纽带》专题节目！
+
+<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/ro-cn.jpg"></div><p align="center"><em>罗中关系，历史一瞥（第二部)</em></p>
 
 Serban Toader (谢芦宾) , 16.09.2019, 11:40
 
@@ -1456,221 +320,29 @@ Serban Toader (谢芦宾) , 16.09.2019, 11:40
 
 各位听友们，希望您继续对我主持的节目感兴趣，同时希望大家收听我主持的《听众信箱》节目。希望新、老的听众朋友们给我们来信，或是在社会媒体平台与我们直接互动。今天的节目到这里结束，我是谢芦宾，谢谢大家的收听，下次节目再见！
 
-_注意：本文版权仅属罗马尼亚国际广播电台所有，并受国家版权法保护。任何复制，引用及转载需得本电台同意，并不得超过_ _500_ _字，且须在文后注明文本出处及链接网页。_
-
-无线电反馈
-
-Currency Converter
-
-货币换算 RON/EUR : 周三, 23 12 月.
-
-SoundCloud 播放列表
-
-罗中关系 星期二, 30 5 月 2023
-
-据布加勒斯特工商会5月30日的声明，工商会在《卡罗一世》大厅举行了中国国际进口博览会推介会。为世界上最大的多行业进口展览会的中国国际进口博览会（CIIE）将从今年11月5日到10日在上海举行。 布加勒斯特的活动是由中国国际进口博览局、中国驻罗马尼亚大使馆…
-
-罗中关系 星期四, 11 2 月 2021
-
-春节到了！祝愿罗台汉语节目的听众朋友们：身体健康、万事如意、工作顺利、生意兴隆！！！
-
-罗中关系 星期四, 23 1 月 2020
-
-罗马尼亚国际广播电台汉语编辑部驻海内外的中国朋友们：春节快乐、身体健康、万事如意！！！
-
-罗中关系 星期五, 20 12 月 2019
-
-罗马尼亚国际广播电台中文部采访王冏女士 听众朋友，在12月份这个总结过去展望未来的时节，锡比乌大学孔子学院的的中方院长王冏女士接受了罗马尼亚国际广播电台记者的专访。王院长神采奕奕谈锋极健，言辞清晰条理分明，听她回顾接手后院务的蓬勃发展及未来展…
-
-罗中关系 星期四, 28 11 月 2019
-
-中国人民大学出版社代表团参加罗马尼亚参加高迪亚姆斯国际书展 为庆祝新中国成立七十周年罗中建交七十周年，中国人民大学出版社11月20-25日在罗马尼亚布加勒斯特参加第26届高迪亚姆斯国际书展。 高迪亚姆斯国际书展创办于1994年，是罗马尼亚国家广播电台主办的…
-
-罗中关系 星期四, 14 11 月 2019
-
-亲爱的听众朋友们，大家好！我是主持人谢芦宾。欢迎大家收听新的一期《友谊纽带》专题节目！ 今年 10月5日罗马尼亚与中国庆祝了建交 70周年。罗国际广播电台的汉语编辑部10月1日也庆贺了成立 20周年。从9月6日起，我们给听众朋友们准备了题为《罗中关系，历…
-
-罗中关系 星期六, 09 11 月 2019
-
-各位听众朋友，今年是罗中 两国关系上不同寻常的一年，恰逢中国国庆70周年、罗中建交70周年和建立全面友好合作伙伴关系15周年。 金秋时节，为庆祝罗中建交70周年，10月19日，在布加勒斯特议会宫举行了2019“汉字之美汉字创意设计“一带一路交流展罗马尼亚站的开幕式。驻罗大使姜瑜…
-
-罗中关系 星期四, 31 10 月 2019
-
-同往年一样， 10月锡比乌举行题为《阿斯特拉》的国际纪录片电影节（ASTRA FILM FESTIVAL），今年举行了第26届，是10月14日拉开帷幕的， 20日闭幕。来自世界各地的导演跟专家参加了此次电影节。 在电影节期间共有46部纪录片参加了4个竞赛…
-
-Muzeul Național al Țăranului Român
-
-Liga Studentilor Romani din Strainatate - LSRS
-
-Modernism | The Leading Romanian Art Magazine Online
-
-Institului European din România
-
-Institutul Francez din România – Bucureşti
-
-Muzeul Național de Artă al României
-
-Radio Prague International
-
-Muzeul Național de Istorie a României
-
-Radio Canada International
-
-Muzeul Național al Satului „Dimitrie Gusti”
-
-Strona główna - English Section - polskieradio.pl
-
-creart - Centrul de Creație Artă și Tradiție al Municipiului Bucuresti
-
-BUCPRESS - știri din Cernăuți
-
-AIB | the trade association for international broadcasters
-
-News and current affairs from Germany and around the world
-
-Comunità radiotelevisiva italofona
-
-Zeno Media - The Everything Audio Company
-
-* Rador Radio România
-
-* Sala Radio & Orchestre și Coruri
-
-* 罗马尼亚国际广播电台网站利用规定与条件 * 频率 * 联系方式 * Politica Cookie * Politica de confidențialitate * Modifică Setările;)
-
-罗马尼亚国际广播电台 © 2026
-
-Str. General Berthelot, Nr. 60-64, RO-010165, București, România
-
-)
-
-) 搜索
-
-搜索
-
 
 ---
 ### 最新新闻
 
-*2019-09-07 14:00*
-
-))
+*2019-09-07 14:00｜Serban Toader (谢芦宾)*
 
 《欧洲时报》驻罗马尼亚办事处9月7日（周六）于罗首都布加勒斯特成立。中华人民共和国驻我国大使姜瑜女士出席了揭牌仪式活动及座谈会。
 
-最新新闻：
-
-Serban Toader (谢芦宾) , 07.09.2019, 17:00
+<div align="center"><img src="https://www.rri.ro/wp-content/uploads/2023/10/ro-cn.jpg"></div><p align="center"><em>最新新闻：</em></p>
 
 参加揭牌仪式人士还包括《欧洲时报》文化媒体集团张晓贝总裁、《欧洲时报》中东欧分社王敢总经理、《欧洲时报》驻罗马尼亚办事处代表曾旭东先生以及旅罗华侨华人社团负责人、中资华企、布大孔院中方院长李立教授、罗马尼亚华文媒体等。（谢芦宾报道）
-
-无线电反馈
-
-Currency Converter
-
-货币换算 RON/EUR : 周三, 23 12 月.
-
-SoundCloud 播放列表
-
-罗中关系 星期二, 30 5 月 2023
-
-据布加勒斯特工商会5月30日的声明，工商会在《卡罗一世》大厅举行了中国国际进口博览会推介会。为世界上最大的多行业进口展览会的中国国际进口博览会（CIIE）将从今年11月5日到10日在上海举行。 布加勒斯特的活动是由中国国际进口博览局、中国驻罗马尼亚大使馆…
-
-罗中关系 星期四, 11 2 月 2021
-
-春节到了！祝愿罗台汉语节目的听众朋友们：身体健康、万事如意、工作顺利、生意兴隆！！！
-
-罗中关系 星期四, 23 1 月 2020
-
-罗马尼亚国际广播电台汉语编辑部驻海内外的中国朋友们：春节快乐、身体健康、万事如意！！！
-
-罗中关系 星期五, 20 12 月 2019
-
-罗马尼亚国际广播电台中文部采访王冏女士 听众朋友，在12月份这个总结过去展望未来的时节，锡比乌大学孔子学院的的中方院长王冏女士接受了罗马尼亚国际广播电台记者的专访。王院长神采奕奕谈锋极健，言辞清晰条理分明，听她回顾接手后院务的蓬勃发展及未来展…
-
-罗中关系 星期四, 28 11 月 2019
-
-中国人民大学出版社代表团参加罗马尼亚参加高迪亚姆斯国际书展 为庆祝新中国成立七十周年罗中建交七十周年，中国人民大学出版社11月20-25日在罗马尼亚布加勒斯特参加第26届高迪亚姆斯国际书展。 高迪亚姆斯国际书展创办于1994年，是罗马尼亚国家广播电台主办的…
-
-罗中关系 星期四, 14 11 月 2019
-
-亲爱的听众朋友们，大家好！我是主持人谢芦宾。欢迎大家收听新的一期《友谊纽带》专题节目！ 今年 10月5日罗马尼亚与中国庆祝了建交 70周年。罗国际广播电台的汉语编辑部10月1日也庆贺了成立 20周年。从9月6日起，我们给听众朋友们准备了题为《罗中关系，历…
-
-罗中关系 星期六, 09 11 月 2019
-
-各位听众朋友，今年是罗中 两国关系上不同寻常的一年，恰逢中国国庆70周年、罗中建交70周年和建立全面友好合作伙伴关系15周年。 金秋时节，为庆祝罗中建交70周年，10月19日，在布加勒斯特议会宫举行了2019“汉字之美汉字创意设计“一带一路交流展罗马尼亚站的开幕式。驻罗大使姜瑜…
-
-罗中关系 星期四, 31 10 月 2019
-
-同往年一样， 10月锡比乌举行题为《阿斯特拉》的国际纪录片电影节（ASTRA FILM FESTIVAL），今年举行了第26届，是10月14日拉开帷幕的， 20日闭幕。来自世界各地的导演跟专家参加了此次电影节。 在电影节期间共有46部纪录片参加了4个竞赛…
-
-Muzeul Național al Țăranului Român
-
-Liga Studentilor Romani din Strainatate - LSRS
-
-Modernism | The Leading Romanian Art Magazine Online
-
-Institului European din România
-
-Institutul Francez din România – Bucureşti
-
-Muzeul Național de Artă al României
-
-Radio Prague International
-
-Muzeul Național de Istorie a României
-
-Radio Canada International
-
-Muzeul Național al Satului „Dimitrie Gusti”
-
-Strona główna - English Section - polskieradio.pl
-
-creart - Centrul de Creație Artă și Tradiție al Municipiului Bucuresti
-
-BUCPRESS - știri din Cernăuți
-
-AIB | the trade association for international broadcasters
-
-News and current affairs from Germany and around the world
-
-Comunità radiotelevisiva italofona
-
-Zeno Media - The Everything Audio Company
-
-* Rador Radio România
-
-* Sala Radio & Orchestre și Coruri
-
-* 罗马尼亚国际广播电台网站利用规定与条件 * 频率 * 联系方式 * Politica Cookie * Politica de confidențialitate * Modifică Setările;)
-
-罗马尼亚国际广播电台 © 2026
-
-Str. General Berthelot, Nr. 60-64, RO-010165, București, România
-
-)
-
-) 搜索
-
-搜索
 
 
 ---
 ### 2026年12月23日
 
-*2026-12-23 08:08*
+*2026-12-23 08:08｜Radio România Internațional*
 
-))
-
-<div align="center"><img src="https://www.rri.ro/wp-content/themes/rri/images/MagnifyingGlass.svg"></div>
-
-首頁 » 现实时事 » 新闻时事 » 2026年12月23日
+布加勒斯特讯 罗马尼亚财政部长亚历山德鲁·纳扎雷表示，2027年全年罗马尼亚预计将支付695亿列伊的债务利息， […]
 
 罗马尼亚财政部长亚历山德鲁·纳扎雷表示，2027年全年罗马尼亚预计将支付695亿列伊的债务利息，超过教育部的全部预算的数额。
 
 Radio România Internațional , 23.12.2026, 10:08
-
-布加勒斯特讯
 
 罗马尼亚财政部长亚历山德鲁·纳扎雷表示，2027年全年罗马尼亚预计将支付695亿列伊的债务利息，超过教育部的全部预算的数额。他还强调，坚持财政整顿的既定路线是对民众资金的一种尊重。据财政部长称，明年的工作重点是重启经济增长、支持投资、恢复购买力，同时缩减财政赤字。他表示：“我们的经济基础比一年前更为稳固：经济增长已恢复，通胀率下降，而且政府公信力是通过实际成果而非空头承诺重建的。我相信罗马尼亚有机会通过生产、投资和出口实现增长，而不是依靠债务融资的消费，而2027年预算正朝着这一方向迈出第一步。明年的关键在于巩固预算调整的成果，并逐步将其转化为惠及民众和企业的实际利益。他补充道：“在新的一年伊始便通过预算，是我们能够向经济界、投资者、欧洲机构及评级机构传递的关于稳定性和可预测性的最明确信号”。罗马尼亚政府今天上午10点在议会两院全体会议上就预算案承担了责任。
 
@@ -1680,347 +352,55 @@ Radio România Internațional , 23.12.2026, 10:08
 
 根据罗马尼亚国家气象局最新预测，截至1月中旬，全国气温将高于常年同期水平。本周，全国各地区气温均将高于常年同期，尤其是东南部地区。南部和东南部降水量将多于往年同期，北部和中部地区降水量偏少，其余地区则接近正常水平。12月28日至1月4日期间，全国气温将高于常年同期水平，东部和东南部地区尤为明显。西部、西北部以及部分山区降水量将较常年同期偏多。1月4日至11日期间，全国各地区平均气温将略高于常年同期水平，尤其是东部地区。全国大部分地区降水量将略高于常年同期水平。1月11日至18日这一周，全国气温将继续略高于同期平均水平，各地区降水量将接近正常水平。
 
-无线电反馈
-
-Currency Converter
-
-货币换算 RON/EUR : 周三, 23 12 月.
-
-SoundCloud 播放列表
-
-新闻时事 星期二, 22 12 月 2026
-
-布加勒斯特 罗马尼亚明年的预算草案设定了占GDP 5.3%的赤字目标， 预计经济增长率为1.9%， 重点在于控制经常性支出并优先发展投资。财政部正准备将该文件提交政府会议审议通过，但这取决于能否在审批流程中获得足够的签字。构成预算总体方向的规范性文件已经获得批准，其中包括自1月1日起将养老金和国家津…
-
-新闻时事 星期一, 21 12 月 2026
-
-布加勒斯特 37年前的1989年12月21日，罗马尼亚革命在布加勒斯特爆发。当时，共产主义政权组织了一场群众集会，试图谴责自12月17日起在罗马尼亚西部城市蒂米什瓦拉爆发的抗议活动。然而，尼古拉·齐奥塞斯库的讲话被现场群众的嘘声和抗议声打断。当天晚上，大批民众聚集在布加勒斯特市中心，并在那里筑起街垒…
-
-新闻时事 星期六, 19 12 月 2026
-
-布加勒斯特 罗马尼亚财政部最近宣布，穆迪评级机构认可罗马尼亚在削减预算赤字方面取得的进展，但维持对我国评级的负面展望。穆迪周五发布的信用评级更新报告中指出，财政整顿是罗马尼亚经济和银行业的优势所在，到2024年，预算赤字占GDP的比重从9.2%降至7.8%，并预计到2026年年底降至6%。然而，穆迪…
-
-新闻时事 星期五, 18 12 月 2026
-
-布鲁塞尔讯 罗马尼亚总统尼库绍尔·达恩（Nicușor Dan）周四在布鲁塞尔表示，俄罗斯目前无意结束与乌克兰的冲突。尼库绍尔·达恩在出席欧盟峰会后举行的记者会上还表示，明年上半年，他将把遏制他所谓的 “俄罗斯在罗马尼亚信息领域的影响” 列为首要任务之一。据罗马尼亚广播电台驻布鲁塞尔记者报道，欧盟成…
-
-新闻时事 星期四, 17 12 月 2026
-
-布加勒斯特讯 罗马尼亚政府计划在2027年继续实行财政紧缩政策。根据财政部周二晚公布并征求公众意见的一揽子财政措施草案，明年公共部门职工的基本工资和各项津贴将维持在今年12月的水平，儿童津贴也将保持不变。公共部门职工加班只能在90天内安排补休。不过，税后月收入不超过6000列伊（约合1123欧元）的…
-
-新闻时事 星期三, 16 12 月 2026
-
-布加勒斯特讯 据罗马尼亚总统府消息，罗马尼亚总统尼库绍尔·达恩（Nicușor Dan）将于周三晚在布鲁塞尔出席欧洲理事会会议。据欧洲理事会网站介绍，欧盟各国领导人将评估“一个欧洲，一个市场”议程的落实进展。该议程提出了一系列旨在增强欧盟竞争力、韧性和战略自主性的具体措施。当晚，欧盟各国领导人还将任…
-
-新闻时事 星期二, 15 12 月 2026
-
-布加勒斯特 罗马尼亚总统尼库索尔·丹和葡萄牙共和国总统安东尼奥·若泽·马丁斯·塞古罗访问了我国南部的卡拉卡尔军事基地，该基地驻扎着罗马尼亚、葡萄牙和北马其顿的军队。丹总统表示，罗马尼亚和葡萄牙的关系建立在共同的原则和价值观之上，北约东翼的威慑力取决于军事装备以及军队的协同作战能力。罗马尼亚是可靠的盟…
-
-新闻时事 星期一, 14 12 月 2026
-
-布加勒斯特 葡萄牙总统正对罗马尼亚进行正式访问。罗马尼亚总统尼库绍尔·丹（Nicușor Dan）与葡萄牙共和国总统安东尼奥·何塞·马丁斯·塞古罗（António José Martins Seguro）周一访问了位于罗马尼亚南部卡拉卡尔市的“奥尔特”第一训练基地。目前，来自罗马尼亚、葡萄牙和北马其…
-
-Muzeul Național al Țăranului Român
-
-Liga Studentilor Romani din Strainatate - LSRS
-
-Modernism | The Leading Romanian Art Magazine Online
-
-Institului European din România
-
-Institutul Francez din România – Bucureşti
-
-Muzeul Național de Artă al României
-
-Radio Prague International
-
-Muzeul Național de Istorie a României
-
-Radio Canada International
-
-Muzeul Național al Satului „Dimitrie Gusti”
-
-Strona główna - English Section - polskieradio.pl
-
-creart - Centrul de Creație Artă și Tradiție al Municipiului Bucuresti
-
-BUCPRESS - știri din Cernăuți
-
-AIB | the trade association for international broadcasters
-
-News and current affairs from Germany and around the world
-
-Comunità radiotelevisiva italofona
-
-Zeno Media - The Everything Audio Company
-
-* Rador Radio România
-
-* Sala Radio & Orchestre și Coruri
-
-* 罗马尼亚国际广播电台网站利用规定与条件 * 频率 * 联系方式 * Politica Cookie * Politica de confidențialitate * Modifică Setările;)
-
-罗马尼亚国际广播电台 © 2026
-
-Str. General Berthelot, Nr. 60-64, RO-010165, București, România
-
-)
-
-) 搜索
-
-搜索
-
 
 ---
 ### 2026年12月22日：新闻
 
-*2026-12-22 15:09*
+*2026-12-22 15:09｜更新：2026-12-22 16:04｜Roxana Ribu (洛河)*
 
-))
-
-首頁 » 现实时事 » 新闻时事 » 2026年12月22日：新闻
+布加勒斯特 罗马尼亚明年的预算草案设定了占GDP 5.3%的赤字目标， 预计经济增长率为1.9%， 重点在于控 […]
 
 罗马尼亚明年的预算草案设定了占GDP 5.3%的赤字目标， 预计经济增长率为1.9%， 重点在于控制经常性支出并优先发展投资。
 
 Roxana Ribu (洛河) , 22.12.2026, 17:09
 
-布加勒斯特
-
 罗马尼亚明年的预算草案设定了占GDP 5.3%的赤字目标， 预计经济增长率为1.9%， 重点在于控制经常性支出并优先发展投资。财政部正准备将该文件提交政府会议审议通过，但这取决于能否在审批流程中获得足够的签字。构成预算总体方向的规范性文件已经获得批准，其中包括自1月1日起将养老金和国家津贴提高7.3%，增加假期补贴，以及冻结公共部门雇员的工资和服务养老金。财政部长亚历山德鲁·纳扎雷表示，恢复经济增长、支持投资、恢复购买力，同时削减赤字，这也是预算草案的基石。他还指出，预计到2027年底，通货膨胀率将降至国内生产总值的3.7%，实际平均工资也将恢复增长。2027年国家预算预计将在议会接受政府承担责任后获得通过。反对党罗马尼亚人统一联盟批评政府的这一意图，并正在准备不信任动议。该党参议员领袖佩特里索尔·佩尤表示，年终法令中提出的拨款和财政措施将继续维持对雇员和弱势群体的紧缩政策，以及对企业的特别税收。目前，罗马尼亚人统一联盟尚未获得提交该动议所需的足够签名，但正在与两个未提及的政党进行谈判。
 
 在罗马尼亚，民族主义反对党——罗马尼亚人统一联盟在议会选举的投票意向中位居榜首，支持率达33%，其次是执政党社会民主党，支持率为25%，反对党自由党则为16%。城市与区域社会学中心发布的最新调查显示，反对党拯救罗马尼亚联盟的支持率为9%，而匈牙利族民主联盟的支持率为5%。另一方面，民众对国家发展的看法普遍消极，68%的受访者认为罗马尼亚正朝着错误的方向发展。关于行政改革，十分之七的罗马尼亚人赞成重组小型地方政府，十分之四的人认为此举可以减少公务员人数或节省预算。该调查于12月5日至17日进行，样本量为1200人，误差幅度为正负2.8%。
-
-XXX
 
 欧盟刑事司法合作机构已向塞尔维亚派遣一个工作组，协助调查12月12日在塞尔维亚一家炸药厂发生的爆炸事件。该爆炸事件造成16人死亡，1700多人受伤。据塞尔维亚媒体报道，该工作组包括三名检察官和两名来自欧洲司法组织快速反应系统的专家。此次援助是应塞尔维亚的请求而提出的。此前，《纽约时报》报道称，美国将炸药厂爆炸事件归咎于俄罗斯军事情报总局的破坏活动，但莫斯科否认了这一指控。爆炸发生后，罗马尼亚总统尼库绍尔·丹和总理卢卡·尼库列斯库向邻国塞尔维亚表示声援，并表示愿意接收和治疗部分伤者。罗马尼亚还向塞尔维亚派遣了一个由42名专家组成的团队，来评估化学污染的风险。
 
 为黑海地区的安全需求支持 来自罗马尼亚的欧洲议会议员维克托·内格雷斯库认为，欧盟和北约应效仿在波罗的海和红海开展行动的模式，在黑海启动海上安全行动。俄罗斯袭击商船、屡次侵犯领空以及罗马尼亚当局挫败的破坏企图，都印证了黑海安全对整个欧洲的战略重要性。内格雷斯库在社交媒体上发文指出，罗马尼亚正努力应对这些威胁，但维护边境安全也是欧洲和跨大西洋的共同责任。他还指出，有两种任务模式可以适用于黑海地区的局势，即北约的“波罗的海哨兵”行动和欧洲海军的“阿斯皮德斯”行动。这位欧洲议会议员认为，通过这些任务，罗马尼亚、保加利亚和土耳其可以保护商业航运、能源和港口基础设施，加强海上和空中监视，防止破坏活动，打击混合威胁，同时提高在危机情况下进行干预和应对的能力。 维克托·内格雷斯库还提及了他近期为改善黑海安全状况所采取的措施，包括：致函欧盟外交与安全政策高级代表卡娅·卡拉斯，请求欧盟与北约就黑海安全问题启动专门磋商；在罗马尼亚和保加利亚启动一项欧洲试点项目，旨在探测无人机并保护关键基础设施以及确定必要的欧洲资金。此外，欧洲议会十月启动了关于黑海安全的决议，并推动了为康斯坦察海上安全中心拨款的计划。
 
-无线电反馈
-
-Currency Converter
-
-货币换算 RON/EUR : 周三, 23 12 月.
-
-SoundCloud 播放列表
-
-新闻时事 星期三, 23 12 月 2026
-
-布加勒斯特讯 罗马尼亚财政部长亚历山德鲁·纳扎雷表示，2027年全年罗马尼亚预计将支付695亿列伊的债务利息，超过教育部的全部预算的数额。他还强调，坚持财政整顿的既定路线是对民众资金的一种尊重。据财政部长称，明年的工作重点是重启经济增长、支持投资、恢复购买力，同时缩减财政赤字。他表示：“我们的经济基…
-
-新闻时事 星期一, 21 12 月 2026
-
-布加勒斯特 37年前的1989年12月21日，罗马尼亚革命在布加勒斯特爆发。当时，共产主义政权组织了一场群众集会，试图谴责自12月17日起在罗马尼亚西部城市蒂米什瓦拉爆发的抗议活动。然而，尼古拉·齐奥塞斯库的讲话被现场群众的嘘声和抗议声打断。当天晚上，大批民众聚集在布加勒斯特市中心，并在那里筑起街垒…
-
-新闻时事 星期六, 19 12 月 2026
-
-布加勒斯特 罗马尼亚财政部最近宣布，穆迪评级机构认可罗马尼亚在削减预算赤字方面取得的进展，但维持对我国评级的负面展望。穆迪周五发布的信用评级更新报告中指出，财政整顿是罗马尼亚经济和银行业的优势所在，到2024年，预算赤字占GDP的比重从9.2%降至7.8%，并预计到2026年年底降至6%。然而，穆迪…
-
-新闻时事 星期五, 18 12 月 2026
-
-布鲁塞尔讯 罗马尼亚总统尼库绍尔·达恩（Nicușor Dan）周四在布鲁塞尔表示，俄罗斯目前无意结束与乌克兰的冲突。尼库绍尔·达恩在出席欧盟峰会后举行的记者会上还表示，明年上半年，他将把遏制他所谓的 “俄罗斯在罗马尼亚信息领域的影响” 列为首要任务之一。据罗马尼亚广播电台驻布鲁塞尔记者报道，欧盟成…
-
-新闻时事 星期四, 17 12 月 2026
-
-布加勒斯特讯 罗马尼亚政府计划在2027年继续实行财政紧缩政策。根据财政部周二晚公布并征求公众意见的一揽子财政措施草案，明年公共部门职工的基本工资和各项津贴将维持在今年12月的水平，儿童津贴也将保持不变。公共部门职工加班只能在90天内安排补休。不过，税后月收入不超过6000列伊（约合1123欧元）的…
-
-新闻时事 星期三, 16 12 月 2026
-
-布加勒斯特讯 据罗马尼亚总统府消息，罗马尼亚总统尼库绍尔·达恩（Nicușor Dan）将于周三晚在布鲁塞尔出席欧洲理事会会议。据欧洲理事会网站介绍，欧盟各国领导人将评估“一个欧洲，一个市场”议程的落实进展。该议程提出了一系列旨在增强欧盟竞争力、韧性和战略自主性的具体措施。当晚，欧盟各国领导人还将任…
-
-新闻时事 星期二, 15 12 月 2026
-
-布加勒斯特 罗马尼亚总统尼库索尔·丹和葡萄牙共和国总统安东尼奥·若泽·马丁斯·塞古罗访问了我国南部的卡拉卡尔军事基地，该基地驻扎着罗马尼亚、葡萄牙和北马其顿的军队。丹总统表示，罗马尼亚和葡萄牙的关系建立在共同的原则和价值观之上，北约东翼的威慑力取决于军事装备以及军队的协同作战能力。罗马尼亚是可靠的盟…
-
-新闻时事 星期一, 14 12 月 2026
-
-布加勒斯特 葡萄牙总统正对罗马尼亚进行正式访问。罗马尼亚总统尼库绍尔·丹（Nicușor Dan）与葡萄牙共和国总统安东尼奥·何塞·马丁斯·塞古罗（António José Martins Seguro）周一访问了位于罗马尼亚南部卡拉卡尔市的“奥尔特”第一训练基地。目前，来自罗马尼亚、葡萄牙和北马其…
-
-Muzeul Național al Țăranului Român
-
-Liga Studentilor Romani din Strainatate - LSRS
-
-Modernism | The Leading Romanian Art Magazine Online
-
-Institului European din România
-
-Institutul Francez din România – Bucureşti
-
-Muzeul Național de Artă al României
-
-Radio Prague International
-
-Muzeul Național de Istorie a României
-
-Radio Canada International
-
-Muzeul Național al Satului „Dimitrie Gusti”
-
-Strona główna - English Section - polskieradio.pl
-
-creart - Centrul de Creație Artă și Tradiție al Municipiului Bucuresti
-
-BUCPRESS - știri din Cernăuți
-
-AIB | the trade association for international broadcasters
-
-News and current affairs from Germany and around the world
-
-Comunità radiotelevisiva italofona
-
-Zeno Media - The Everything Audio Company
-
-* Rador Radio România
-
-* Sala Radio & Orchestre și Coruri
-
-* 罗马尼亚国际广播电台网站利用规定与条件 * 频率 * 联系方式 * Politica Cookie * Politica de confidențialitate * Modifică Setările;)
-
-罗马尼亚国际广播电台 © 2026
-
-Str. General Berthelot, Nr. 60-64, RO-010165, București, România
-
-)
-
-) 搜索
-
-搜索
-
 
 ---
 ### 2026年12月21日
 
-*2026-12-21 11:19*
+*2026-12-21 11:19｜Nora Zainea（小玉）*
 
-))
-
-首頁 » 现实时事 » 新闻时事 » 2026年12月21日
-
-布加勒斯特
+布加勒斯特 37年前的1989年12月21日，罗马尼亚革命在布加勒斯特爆发。当时，共产主义政权组织了一场群众集 […]
 
 Nora Zainea（小玉） , 21.12.2026, 13:19
 
-37 年前的 1989 年 12 月 21 日，罗马尼亚革命在布加勒斯特爆发。当时，共产主义政权组织了一场群众集会，试图谴责自 12 月 17 日起在罗马尼亚西部城市蒂米什瓦拉爆发的抗议活动。然而，尼古拉·齐奥塞斯库的讲话被现场群众的嘘声和抗议声打断。当天晚上，大批民众聚集在布加勒斯特市中心，并在那里筑起街垒。夜间，示威者遭到枪击，数百人死亡或受伤，另有许多人被逮捕。反共革命于 12 月 22 日达到高潮，独裁夫妇尼古拉·齐奥塞斯库和埃列娜·齐奥塞斯库逃离权力中心。三天后，两人在一场由军事法庭审理的简易审判后被处决。在随后的冲突中，共有 1,000 多人丧生，约 3,000 人受伤。罗马尼亚是东欧唯一一个通过暴力方式实现政权更迭的国家。为了缅怀 1989 年 12 月为自由献出生命的英雄，周一在革命英雄公墓以及首都各处纪念碑举行军事和宗教纪念仪式。
+37 年前的 1989 年 12 月 21 日，罗马尼亚革命在布加勒斯特爆发。当时，共产主义政权组织了一场群众集会，试图谴责自 12 月 17 日起在罗马尼亚西部城市蒂米什瓦拉爆发的抗议活动。然而，尼古拉 · 齐奥塞斯库的讲话被现场群众的嘘声和抗议声打断。当天晚上，大批民众聚集在布加勒斯特市中心，并在那里筑起街垒。夜间，示威者遭到枪击，数百人死亡或受伤，另有许多人被逮捕。反共革命于 12 月 22 日达到高潮，独裁夫妇尼古拉 · 齐奥塞斯库和埃列娜 · 齐奥塞斯库逃离权力中心。三天后，两人在一场由军事法庭审理的简易审判后被处决。在随后的冲突中，共有 1,000 多人丧生，约 3,000 人受伤。罗马尼亚是东欧唯一一个通过暴力方式实现政权更迭的国家。为了缅怀 1989 年 12 月为自由献出生命的英雄，周一在革命英雄公墓以及首都各处纪念碑举行军事和宗教纪念仪式。
 
-在 1989 年 12 月革命 37 周年之际，罗马尼亚总理卢卡·尼库列斯库（Luca Niculescu）呼吁年轻人了解共产主义政权的历史，珍惜今天所享有的自由，并对歪曲历史和煽动仇恨的企图及行为采取明确立场。在周一上午发表的一份声明中，政府首脑同时强调了那些为自由献出生命的人们所作出的牺牲，以及曾在共产主义政权统治下生活的人们所承受的苦难。他表示：
+在 1989 年 12 月革命 37 周年之际，罗马尼亚总理卢卡 · 尼库列斯库（ Luca Niculescu ）呼吁年轻人了解共产主义政权的历史，珍惜今天所享有的自由，并对歪曲历史和煽动仇恨的企图及行为采取明确立场。在周一上午发表的一份声明中，政府首脑同时强调了那些为自由献出生命的人们所作出的牺牲，以及曾在共产主义政权统治下生活的人们所承受的苦难。他表示：
 
-“我们今天所享有的民主和权利，都归功于他们。我们有责任让他们的记忆永远鲜活。”
+“ 我们今天所享有的民主和权利，都归功于他们。我们有责任让他们的记忆永远鲜活。 ”
 
-罗马尼亚明年的国家预算草案以以下经济指标为基础：财政赤字目标：占国内生产总值的 5.3%；预计经济增长率为 1.9%；重点控制经常性支出，并优先保障投资项目。财政部正准备在政府会议上提交该文件，以便正式通过，但这一进程取决于相关审批程序中各方能否完成签字。确定预算总体方针的规范性文件已经获得批准，其中包括以下措施：自 1 月 1 日起，养老金和国家补贴提高 7.3%；提高度假券的金额；冻结公共部门雇员工资和特殊养老金；重度视力残疾成年人的陪护津贴提高 4.5%；对处于育儿假期间的父母、战争老兵及其他弱势群体，取消 10%的医疗保险缴费。关于最低工资，政府提出的方案是自 7 月 1 日起将最低工资提高至每月 为 850 欧元。2027 年国家预算预计将通过政府向议会承担政治责任的程序获得通过。这是一种相对快捷的立法程序，但同时也为反对党提出不信任动议提供了机会。
+罗马尼亚明年的国家预算草案以以下经济指标为基础：财政赤字目标：占国内生产总值的 5.3% ；预计经济增长率为 1.9% ；重点控制经常性支出，并优先保障投资项目。财政部正准备在政府会议上提交该文件，以便正式通过，但这一进程取决于相关审批程序中各方能否完成签字。确定预算总体方针的规范性文件已经获得批准，其中包括以下措施：自 1 月 1 日起，养老金和国家补贴提高 7.3% ；提高度假券的金额；冻结公共部门雇员工资和特殊养老金；重度视力残疾成年人的陪护津贴提高 4.5% ；对处于育儿假期间的父母、战争老兵及其他弱势群体，取消 10% 的医疗保险缴费。关于最低工资，政府提出的方案是自 7 月 1 日起将最低工资提高至每月 为 850 欧元。 2027 年国家预算预计将通过政府向议会承担政治责任的程序获得通过。这是一种相对快捷的立法程序，但同时也为反对党提出不信任动议提供了机会。
 
-布达佩斯
+罗马尼亚外交部长丹 · 内库莱埃斯库（ Dan Necul ă escu ）周日周一对布达佩斯进行为期两天的正式访问。根据罗马尼亚外交部公布的消息，此次访问应匈牙利副总理兼外交部长安妮塔 · 奥尔班（ Anita Orban ）的邀请进行。访问日程包括一轮双边政治磋商，以及与匈牙利境内罗马尼亚少数民族代表举行会晤。
 
-罗马尼亚外交部长丹·内库莱埃斯库（Dan Necul ă escu）周日周一对布达佩斯进行为期两天的正式访问。根据罗马尼亚外交部公布的消息，此次访问应匈牙利副总理兼外交部长安妮塔·奥尔班（Anita Orban）的邀请进行。访问日程包括一轮双边政治磋商，以及与匈牙利境内罗马尼亚少数民族代表举行会晤。
-
-罗马尼亚国防部长拉杜·奥普雷亚（Radu Oprea）在布加勒斯特会见了荷兰副首相兼国防部长迪兰·耶希尔戈兹–泽赫里乌斯（Dilan Ye ş ilgöz-Zegerius）。双方讨论了黑海地区的安全局势、航行自由，以及维护黑海地区商业航线和经济贸易往来的重要性。借此机会，奥普雷亚部长对荷兰军人参与在罗马尼亚执行的北约任务表示感谢。荷兰官员则再次确认，面对地区安全威胁，荷兰将继续支持罗马尼亚的安全与防务。
-
-无线电反馈
-
-Currency Converter
-
-货币换算 RON/EUR : 周三, 23 12 月.
-
-SoundCloud 播放列表
-
-新闻时事 星期三, 23 12 月 2026
-
-布加勒斯特讯 罗马尼亚财政部长亚历山德鲁·纳扎雷表示，2027年全年罗马尼亚预计将支付695亿列伊的债务利息，超过教育部的全部预算的数额。他还强调，坚持财政整顿的既定路线是对民众资金的一种尊重。据财政部长称，明年的工作重点是重启经济增长、支持投资、恢复购买力，同时缩减财政赤字。他表示：“我们的经济基…
-
-新闻时事 星期二, 22 12 月 2026
-
-布加勒斯特 罗马尼亚明年的预算草案设定了占GDP 5.3%的赤字目标， 预计经济增长率为1.9%， 重点在于控制经常性支出并优先发展投资。财政部正准备将该文件提交政府会议审议通过，但这取决于能否在审批流程中获得足够的签字。构成预算总体方向的规范性文件已经获得批准，其中包括自1月1日起将养老金和国家津…
-
-新闻时事 星期六, 19 12 月 2026
-
-布加勒斯特 罗马尼亚财政部最近宣布，穆迪评级机构认可罗马尼亚在削减预算赤字方面取得的进展，但维持对我国评级的负面展望。穆迪周五发布的信用评级更新报告中指出，财政整顿是罗马尼亚经济和银行业的优势所在，到2024年，预算赤字占GDP的比重从9.2%降至7.8%，并预计到2026年年底降至6%。然而，穆迪…
-
-新闻时事 星期五, 18 12 月 2026
-
-布鲁塞尔讯 罗马尼亚总统尼库绍尔·达恩（Nicușor Dan）周四在布鲁塞尔表示，俄罗斯目前无意结束与乌克兰的冲突。尼库绍尔·达恩在出席欧盟峰会后举行的记者会上还表示，明年上半年，他将把遏制他所谓的 “俄罗斯在罗马尼亚信息领域的影响” 列为首要任务之一。据罗马尼亚广播电台驻布鲁塞尔记者报道，欧盟成…
-
-新闻时事 星期四, 17 12 月 2026
-
-布加勒斯特讯 罗马尼亚政府计划在2027年继续实行财政紧缩政策。根据财政部周二晚公布并征求公众意见的一揽子财政措施草案，明年公共部门职工的基本工资和各项津贴将维持在今年12月的水平，儿童津贴也将保持不变。公共部门职工加班只能在90天内安排补休。不过，税后月收入不超过6000列伊（约合1123欧元）的…
-
-新闻时事 星期三, 16 12 月 2026
-
-布加勒斯特讯 据罗马尼亚总统府消息，罗马尼亚总统尼库绍尔·达恩（Nicușor Dan）将于周三晚在布鲁塞尔出席欧洲理事会会议。据欧洲理事会网站介绍，欧盟各国领导人将评估“一个欧洲，一个市场”议程的落实进展。该议程提出了一系列旨在增强欧盟竞争力、韧性和战略自主性的具体措施。当晚，欧盟各国领导人还将任…
-
-新闻时事 星期二, 15 12 月 2026
-
-布加勒斯特 罗马尼亚总统尼库索尔·丹和葡萄牙共和国总统安东尼奥·若泽·马丁斯·塞古罗访问了我国南部的卡拉卡尔军事基地，该基地驻扎着罗马尼亚、葡萄牙和北马其顿的军队。丹总统表示，罗马尼亚和葡萄牙的关系建立在共同的原则和价值观之上，北约东翼的威慑力取决于军事装备以及军队的协同作战能力。罗马尼亚是可靠的盟…
-
-新闻时事 星期一, 14 12 月 2026
-
-布加勒斯特 葡萄牙总统正对罗马尼亚进行正式访问。罗马尼亚总统尼库绍尔·丹（Nicușor Dan）与葡萄牙共和国总统安东尼奥·何塞·马丁斯·塞古罗（António José Martins Seguro）周一访问了位于罗马尼亚南部卡拉卡尔市的“奥尔特”第一训练基地。目前，来自罗马尼亚、葡萄牙和北马其…
-
-Muzeul Național al Țăranului Român
-
-Liga Studentilor Romani din Strainatate - LSRS
-
-Modernism | The Leading Romanian Art Magazine Online
-
-Institului European din România
-
-Institutul Francez din România – Bucureşti
-
-Muzeul Național de Artă al României
-
-Radio Prague International
-
-Muzeul Național de Istorie a României
-
-Radio Canada International
-
-Muzeul Național al Satului „Dimitrie Gusti”
-
-Strona główna - English Section - polskieradio.pl
-
-creart - Centrul de Creație Artă și Tradiție al Municipiului Bucuresti
-
-BUCPRESS - știri din Cernăuți
-
-AIB | the trade association for international broadcasters
-
-News and current affairs from Germany and around the world
-
-Comunità radiotelevisiva italofona
-
-Zeno Media - The Everything Audio Company
-
-* Rador Radio România
-
-* Sala Radio & Orchestre și Coruri
-
-* 罗马尼亚国际广播电台网站利用规定与条件 * 频率 * 联系方式 * Politica Cookie * Politica de confidențialitate * Modifică Setările;)
-
-罗马尼亚国际广播电台 © 2026
-
-Str. General Berthelot, Nr. 60-64, RO-010165, București, România
-
-)
-
-) 搜索
-
-搜索
+罗马尼亚国防部长拉杜 · 奥普雷亚（ Radu Oprea ）在布加勒斯特会见了荷兰副首相兼国防部长迪兰 · 耶希尔戈兹 – 泽赫里乌斯（ Dilan Ye ş ilgöz-Zegerius ）。双方讨论了黑海地区的安全局势、航行自由，以及维护黑海地区商业航线和经济贸易往来的重要性。借此机会，奥普雷亚部长对荷兰军人参与在罗马尼亚执行的北约任务表示感谢。荷兰官员则再次确认，面对地区安全威胁，荷兰将继续支持罗马尼亚的安全与防务。
 
 
 ---
 ### 2026年12月19日：新闻
 
-*2026-12-19 21:07*
-
-) )
-
-<div align="center"><img src="https://www.rri.ro/wp-content/themes/rri/images/MagnifyingGlass.svg"></div>
-
-<div align="center"><img src="https://www.rri.ro/wp-content/themes/rri/images/List.svg"></div>
-
-首頁 » 现实时事 » 新闻时事 » 2026年12月19日：新闻
+*2026-12-19 21:07｜Roxana Ribu (洛河)*
 
 罗马尼亚财政部最近宣布，穆迪评级机构认可罗马尼亚在削减预算赤字方面取得的进展，但维持对我国评级的负面展望。穆迪周五发布的信用评级更新报告中指出，财政整顿是罗马尼亚经济和银行业的优势所在，到2024年，预算赤字占GDP的比重从9.2%降至7.8%，并预计到2026年年底降至6%。
-
-新闻
 
 Roxana Ribu (洛河) , 19.12.2026, 23:07
 
@@ -2030,117 +410,19 @@ Roxana Ribu (洛河) , 19.12.2026, 23:07
 
 布鲁塞尔 罗马尼亚总统尼库索尔·丹对摩尔多瓦共和国和乌克兰开启加入欧盟最后两章的谈判表示欢迎。丹总统表示，希望这两个罗马尼亚邻国能够尽快进行必要的改革，以便完成新章节的谈判。开启加入欧盟最后两章谈判的决定是由齐聚布鲁塞尔的成员国领导人做出的。
 
-无线电反馈
-
-Currency Converter
-
-货币换算 RON/EUR : 周三, 23 12 月.
-
-SoundCloud 播放列表
-
-新闻时事 星期三, 23 12 月 2026
-
-布加勒斯特讯 罗马尼亚财政部长亚历山德鲁·纳扎雷表示，2027年全年罗马尼亚预计将支付695亿列伊的债务利息，超过教育部的全部预算的数额。他还强调，坚持财政整顿的既定路线是对民众资金的一种尊重。据财政部长称，明年的工作重点是重启经济增长、支持投资、恢复购买力，同时缩减财政赤字。他表示：“我们的经济基…
-
-新闻时事 星期二, 22 12 月 2026
-
-布加勒斯特 罗马尼亚明年的预算草案设定了占GDP 5.3%的赤字目标， 预计经济增长率为1.9%， 重点在于控制经常性支出并优先发展投资。财政部正准备将该文件提交政府会议审议通过，但这取决于能否在审批流程中获得足够的签字。构成预算总体方向的规范性文件已经获得批准，其中包括自1月1日起将养老金和国家津…
-
-新闻时事 星期一, 21 12 月 2026
-
-布加勒斯特 37年前的1989年12月21日，罗马尼亚革命在布加勒斯特爆发。当时，共产主义政权组织了一场群众集会，试图谴责自12月17日起在罗马尼亚西部城市蒂米什瓦拉爆发的抗议活动。然而，尼古拉·齐奥塞斯库的讲话被现场群众的嘘声和抗议声打断。当天晚上，大批民众聚集在布加勒斯特市中心，并在那里筑起街垒…
-
-新闻时事 星期五, 18 12 月 2026
-
-布鲁塞尔讯 罗马尼亚总统尼库绍尔·达恩（Nicușor Dan）周四在布鲁塞尔表示，俄罗斯目前无意结束与乌克兰的冲突。尼库绍尔·达恩在出席欧盟峰会后举行的记者会上还表示，明年上半年，他将把遏制他所谓的 “俄罗斯在罗马尼亚信息领域的影响” 列为首要任务之一。据罗马尼亚广播电台驻布鲁塞尔记者报道，欧盟成…
-
-新闻时事 星期四, 17 12 月 2026
-
-布加勒斯特讯 罗马尼亚政府计划在2027年继续实行财政紧缩政策。根据财政部周二晚公布并征求公众意见的一揽子财政措施草案，明年公共部门职工的基本工资和各项津贴将维持在今年12月的水平，儿童津贴也将保持不变。公共部门职工加班只能在90天内安排补休。不过，税后月收入不超过6000列伊（约合1123欧元）的…
-
-新闻时事 星期三, 16 12 月 2026
-
-布加勒斯特讯 据罗马尼亚总统府消息，罗马尼亚总统尼库绍尔·达恩（Nicușor Dan）将于周三晚在布鲁塞尔出席欧洲理事会会议。据欧洲理事会网站介绍，欧盟各国领导人将评估“一个欧洲，一个市场”议程的落实进展。该议程提出了一系列旨在增强欧盟竞争力、韧性和战略自主性的具体措施。当晚，欧盟各国领导人还将任…
-
-新闻时事 星期二, 15 12 月 2026
-
-布加勒斯特 罗马尼亚总统尼库索尔·丹和葡萄牙共和国总统安东尼奥·若泽·马丁斯·塞古罗访问了我国南部的卡拉卡尔军事基地，该基地驻扎着罗马尼亚、葡萄牙和北马其顿的军队。丹总统表示，罗马尼亚和葡萄牙的关系建立在共同的原则和价值观之上，北约东翼的威慑力取决于军事装备以及军队的协同作战能力。罗马尼亚是可靠的盟…
-
-新闻时事 星期一, 14 12 月 2026
-
-布加勒斯特 葡萄牙总统正对罗马尼亚进行正式访问。罗马尼亚总统尼库绍尔·丹（Nicușor Dan）与葡萄牙共和国总统安东尼奥·何塞·马丁斯·塞古罗（António José Martins Seguro）周一访问了位于罗马尼亚南部卡拉卡尔市的“奥尔特”第一训练基地。目前，来自罗马尼亚、葡萄牙和北马其…
-
-Muzeul Național al Țăranului Român
-
-Liga Studentilor Romani din Strainatate - LSRS
-
-Modernism | The Leading Romanian Art Magazine Online
-
-Institului European din România
-
-Institutul Francez din România – Bucureşti
-
-Muzeul Național de Artă al României
-
-Radio Prague International
-
-Muzeul Național de Istorie a României
-
-Radio Canada International
-
-Muzeul Național al Satului „Dimitrie Gusti”
-
-Strona główna - English Section - polskieradio.pl
-
-creart - Centrul de Creație Artă și Tradiție al Municipiului Bucuresti
-
-BUCPRESS - știri din Cernăuți
-
-AIB | the trade association for international broadcasters
-
-News and current affairs from Germany and around the world
-
-Comunità radiotelevisiva italofona
-
-Zeno Media - The Everything Audio Company
-
-* Rador Radio România
-
-* Sala Radio & Orchestre și Coruri
-
-* 罗马尼亚国际广播电台网站利用规定与条件 * 频率 * 联系方式 * Politica Cookie * Politica de confidențialitate * Modifică Setările;)
-
-罗马尼亚国际广播电台 © 2026
-
-Str. General Berthelot, Nr. 60-64, RO-010165, București, România
-
-)
-
-) 搜索
-
-搜索
-
 
 ---
 ### 2026年12月18日
 
-*2026-12-18 17:44*
+*2026-12-18 17:44｜Irina Ivașcu （逸雪）*
 
-))
-
-<div align="center"><img src="https://www.rri.ro/wp-content/themes/rri/images/MagnifyingGlass.svg"></div>
-
-首頁 » 现实时事 » 新闻时事 » 2026年12月18日
+布鲁塞尔讯 罗马尼亚总统尼库绍尔·达恩（Nicușor Dan）周四在布鲁塞尔表示，俄罗斯目前无意结束与乌克兰 […]
 
 罗马尼亚总统尼库绍尔·达恩（Nicușor Dan）周四在布鲁塞尔表示，俄罗斯目前无意结束与乌克兰的冲突。尼库绍尔·达恩在出席欧盟峰会后举行的记者会上还表示，明年上半年，他将把遏制他所谓的 “俄罗斯在罗马尼亚信息领域的影响” 列为首要任务之一。
 
 Irina Ivașcu （逸雪） , 18.12.2026, 19:44
 
-布鲁塞尔讯
-
 罗马尼亚总统尼库绍尔·达恩（Nicușor Dan）周四在布鲁塞尔表示，俄罗斯目前无意结束与乌克兰的冲突。尼库绍尔·达恩在出席欧盟峰会后举行的记者会上还表示，明年上半年，他将把遏制他所谓的 “俄罗斯在罗马尼亚信息领域的影响” 列为首要任务之一。据罗马尼亚广播电台驻布鲁塞尔记者报道，欧盟成员国领导人在此次峰会上达成共识，摩尔多瓦共和国和乌克兰有望在圣诞节前就最后两组章节展开入盟谈判。乌克兰总统弗拉基米尔·泽连斯基（Volodimir Zelenski）也出席了此次峰会。欧盟领导人再次向他保证，将继续对乌克兰提供支持。不过，欧盟领导人推迟了有关2028年至2034年欧盟多年期预算的讨论。
-
-布加勒斯特讯
 
 罗马尼亚国防部长拉杜·奥普雷亚（Radu Oprea）表示，罗官员已掌握周二晚进入罗马尼亚领空的两个气球的放飞地点和飞行路线，但尚无法确定气球的归属及放飞者的身份。拉杜·奥普雷亚说，有关部门从一开始就掌握了这些信息，并及时向民众发出了警报。他解释说，在尚未查明气球归属的情况下，罗官员不便公开对气球来源的种种推测。军方始终对这两个气球进行监控。罗马尼亚国防部此前通报说，一架F-16战斗机击落了其中一个气球，另一个则从雷达屏幕上消失。被击落的气球从国家北部的马拉穆列什地区（Maramureș）飞至南部的奥尔特尼亚地区（Oletenia），纵贯罗马尼亚南北。
 
@@ -2148,245 +430,43 @@ Irina Ivașcu （逸雪） , 18.12.2026, 19:44
 
 欧盟统计局周四公布的数据显示，尽管罗马尼亚11月份的年通胀率较10月份有所下降，但仍居欧盟成员国之首。罗马尼亚的年通胀率从10月份的7%降至11月份的6.7%。同期，欧元区和欧盟的年通胀率均从4%降至3.7%。
 
-斯特拉斯堡讯
-
 欧洲议会于12月14日至17日在斯特拉斯堡举行了全体会议，主要议题包括欧盟多年期预算、促进汽车工业发展以及打击网络儿童性侵犯罪等。欧洲议会主张放宽2035年后的燃油车注册限制，为汽车制造商和消费者向电动汽车过渡留出更多时间，以保障就业，促进价格更为低廉的电动汽车上市。此外，欧洲议会还决定将利用人工智能生成儿童性虐待图像及视频以及传播专门用于生成此类内容的人工智能工具列为刑事犯罪。本次会议期间，欧洲议会还向国际刑事法院颁发了萨哈罗夫思想自由奖。欧洲议会议长罗伯塔·梅措拉（Roberta Metsola）表示，欧洲议会将继续致力于维护国际司法体系，捍卫欧盟的基本原则。
 
 据周四在布加勒斯特公布的消息，第28届享誉世界的乔治·埃内斯库（George Enescu）国际音乐节将于2027年8月27日至9月26日举行，届时将有来自世界各地的4千多名艺术家和70多个管弦乐团及室内乐团参加。主办方表示，音乐节期间将在布加勒斯特及罗马尼亚其它10多个城市举办130多场音乐会。具体演出安排以及套票和单场门票的发售时间将于下个月公布。乔治·埃内斯库国际音乐节是世界上最重要的古典音乐盛事之一，也是罗马尼亚文化外交的一张名片，在罗马尼亚总统的赞助下举办。
-
-无线电反馈
-
-Currency Converter
-
-货币换算 RON/EUR : 周三, 23 12 月.
-
-SoundCloud 播放列表
-
-新闻时事 星期三, 23 12 月 2026
-
-布加勒斯特讯 罗马尼亚财政部长亚历山德鲁·纳扎雷表示，2027年全年罗马尼亚预计将支付695亿列伊的债务利息，超过教育部的全部预算的数额。他还强调，坚持财政整顿的既定路线是对民众资金的一种尊重。据财政部长称，明年的工作重点是重启经济增长、支持投资、恢复购买力，同时缩减财政赤字。他表示：“我们的经济基…
-
-新闻时事 星期二, 22 12 月 2026
-
-布加勒斯特 罗马尼亚明年的预算草案设定了占GDP 5.3%的赤字目标， 预计经济增长率为1.9%， 重点在于控制经常性支出并优先发展投资。财政部正准备将该文件提交政府会议审议通过，但这取决于能否在审批流程中获得足够的签字。构成预算总体方向的规范性文件已经获得批准，其中包括自1月1日起将养老金和国家津…
-
-新闻时事 星期一, 21 12 月 2026
-
-布加勒斯特 37年前的1989年12月21日，罗马尼亚革命在布加勒斯特爆发。当时，共产主义政权组织了一场群众集会，试图谴责自12月17日起在罗马尼亚西部城市蒂米什瓦拉爆发的抗议活动。然而，尼古拉·齐奥塞斯库的讲话被现场群众的嘘声和抗议声打断。当天晚上，大批民众聚集在布加勒斯特市中心，并在那里筑起街垒…
-
-新闻时事 星期六, 19 12 月 2026
-
-布加勒斯特 罗马尼亚财政部最近宣布，穆迪评级机构认可罗马尼亚在削减预算赤字方面取得的进展，但维持对我国评级的负面展望。穆迪周五发布的信用评级更新报告中指出，财政整顿是罗马尼亚经济和银行业的优势所在，到2024年，预算赤字占GDP的比重从9.2%降至7.8%，并预计到2026年年底降至6%。然而，穆迪…
-
-新闻时事 星期四, 17 12 月 2026
-
-布加勒斯特讯 罗马尼亚政府计划在2027年继续实行财政紧缩政策。根据财政部周二晚公布并征求公众意见的一揽子财政措施草案，明年公共部门职工的基本工资和各项津贴将维持在今年12月的水平，儿童津贴也将保持不变。公共部门职工加班只能在90天内安排补休。不过，税后月收入不超过6000列伊（约合1123欧元）的…
-
-新闻时事 星期三, 16 12 月 2026
-
-布加勒斯特讯 据罗马尼亚总统府消息，罗马尼亚总统尼库绍尔·达恩（Nicușor Dan）将于周三晚在布鲁塞尔出席欧洲理事会会议。据欧洲理事会网站介绍，欧盟各国领导人将评估“一个欧洲，一个市场”议程的落实进展。该议程提出了一系列旨在增强欧盟竞争力、韧性和战略自主性的具体措施。当晚，欧盟各国领导人还将任…
-
-新闻时事 星期二, 15 12 月 2026
-
-布加勒斯特 罗马尼亚总统尼库索尔·丹和葡萄牙共和国总统安东尼奥·若泽·马丁斯·塞古罗访问了我国南部的卡拉卡尔军事基地，该基地驻扎着罗马尼亚、葡萄牙和北马其顿的军队。丹总统表示，罗马尼亚和葡萄牙的关系建立在共同的原则和价值观之上，北约东翼的威慑力取决于军事装备以及军队的协同作战能力。罗马尼亚是可靠的盟…
-
-新闻时事 星期一, 14 12 月 2026
-
-布加勒斯特 葡萄牙总统正对罗马尼亚进行正式访问。罗马尼亚总统尼库绍尔·丹（Nicușor Dan）与葡萄牙共和国总统安东尼奥·何塞·马丁斯·塞古罗（António José Martins Seguro）周一访问了位于罗马尼亚南部卡拉卡尔市的“奥尔特”第一训练基地。目前，来自罗马尼亚、葡萄牙和北马其…
-
-Muzeul Național al Țăranului Român
-
-Liga Studentilor Romani din Strainatate - LSRS
-
-Modernism | The Leading Romanian Art Magazine Online
-
-Institului European din România
-
-Institutul Francez din România – Bucureşti
-
-Muzeul Național de Artă al României
-
-Radio Prague International
-
-Muzeul Național de Istorie a României
-
-Radio Canada International
-
-Muzeul Național al Satului „Dimitrie Gusti”
-
-Strona główna - English Section - polskieradio.pl
-
-creart - Centrul de Creație Artă și Tradiție al Municipiului Bucuresti
-
-BUCPRESS - știri din Cernăuți
-
-AIB | the trade association for international broadcasters
-
-News and current affairs from Germany and around the world
-
-Comunità radiotelevisiva italofona
-
-Zeno Media - The Everything Audio Company
-
-* Rador Radio România
-
-* Sala Radio & Orchestre și Coruri
-
-* 罗马尼亚国际广播电台网站利用规定与条件 * 频率 * 联系方式 * Politica Cookie * Politica de confidențialitate * Modifică Setările;)
-
-罗马尼亚国际广播电台 © 2026
-
-Str. General Berthelot, Nr. 60-64, RO-010165, București, România
-
-)
-
-) 搜索
-
-搜索
 
 
 ---
 ### 2026年12月17日
 
-*2026-12-17 14:16*
+*2026-12-17 14:16｜Radio România Internațional*
 
-))
-
-<div align="center"><img src="https://www.rri.ro/wp-content/themes/rri/images/MagnifyingGlass.svg"></div>
-
-首頁 » 现实时事 » 新闻时事 » 2026年12月17日
+布加勒斯特讯 罗马尼亚政府计划在2027年继续实行财政紧缩政策。根据财政部周二晚公布并征求公众意见的一揽子财政 […]
 
 罗马尼亚政府计划在2027年继续实行财政紧缩政策。根据财政部周二晚公布并征求公众意见的一揽子财政措施草案，明年公共部门职工的基本工资和各项津贴将维持在今年12月的水平，儿童津贴也将保持不变。
 
 Radio România Internațional , 17.12.2026, 16:16
 
-布加勒斯特讯
-
 罗马尼亚政府计划在2027年继续实行财政紧缩政策。根据财政部周二晚公布并征求公众意见的一揽子财政措施草案，明年公共部门职工的基本工资和各项津贴将维持在今年12月的水平，儿童津贴也将保持不变。公共部门职工加班只能在90天内安排补休。不过，税后月收入不超过6000列伊（约合1123欧元）的公共部门职工享受的度假券面值将从800列伊（约合150欧元）提高到1000列伊（约合187欧元）。此外，领取最低工资的职工每月可享受200列伊（约合37欧元）免税额度的政策将延长至明年年中。公共部门将继续严格限制招聘，除教育、医疗等关键领域外，其他领域新招聘人数不得超过空缺岗位总数的15%。财政部预计，上述措施将使明年的财政赤字减少近90亿列伊（约合16亿8千万欧元）。据议会消息人士透露，明年的国家预算草案预计将于本周末提交议会，政府可能于下周一或周二就预算草案向议会承担责任。
 
-布鲁塞尔讯
-
 欧盟委员会宣布，罗马尼亚、拉脱维亚和立陶宛通过“欧洲安全行动”（SAFE）防务融资与联合采购工具获得了总额超过21亿欧元的拨款。据欧委会称，罗马尼亚获得的金额最高，达9亿9千5百万欧元。此次拨款后，2026年罗马尼亚共获得了近35亿欧元，约占其总拨款额（近168亿欧元）的20%。据罗马尼亚财政部称，通过“欧洲安全行动”计划获得的资金主要用于军事采购以及公共秩序和民防领域的项目。剩余资金将用于建设资助既可用于民用运输，也可用于军队调动的公路基础设施。
-
-布加勒斯特
 
 周三，罗马尼亚众议院全体会议否决了针对国防部长拉杜·奥普雷亚（Radu Oprea）的简单不信任案。110名议员投了“赞成”票，106人投了“反对”票，11人弃权，9人未投票。该不信任案由罗马尼亚人团结联盟（AUR）议员发起，他们要求国防部长就包括“欧洲安全行动”（SAFE）计划在内的多项议题提供详细说明。同日，众议院全体会议还否决了题为“农业部长——承诺多，成效少” 的简单不信任案，投票结果为141票“赞成”、94票“反对”、23票“弃权”，另有11名议员未投票。该不信案由国家自由党（PNL）和拯救罗马尼亚联盟（USR）联合发起。本周一，众议院举行全体会议就此展开辩论，农业部长弗洛林·巴尔布（Florin Barbu）也出席了会议。
 
 由罗马尼亚导演克里斯蒂安·蒙吉（Cristian Mungiu）编剧并执导的电影《峡湾》（Fjord），入围了第99届奥斯卡（Oscar）金像奖“最佳国际影片”、“最佳摄影”和“最佳选角”三个奖项的短名单。第99届（2027年）奥斯卡奖提名短名单已于周二晚在美国电影艺术与科学学院官网公布。在今年参选最佳国际影片奖的100部影片中，共有15部入围短名单。同日，《峡湾》获得了西班牙戈雅奖（Goya） “最佳欧洲电影” 的提名，颁奖典礼将于2月6日举行。与此同时，该片还获得了由驻巴黎国际媒体评选的卢米埃尔奖（Lumière） “最佳国际合拍片” 的提名，最终获奖名单将于1月25日揭晓。值得指出的是，《峡湾》今年在戛纳电影节上斩获了金棕榈（Palme d’Or）奖。
 
-无线电反馈
-
-Currency Converter
-
-货币换算 RON/EUR : 周三, 23 12 月.
-
-SoundCloud 播放列表
-
-新闻时事 星期三, 23 12 月 2026
-
-布加勒斯特讯 罗马尼亚财政部长亚历山德鲁·纳扎雷表示，2027年全年罗马尼亚预计将支付695亿列伊的债务利息，超过教育部的全部预算的数额。他还强调，坚持财政整顿的既定路线是对民众资金的一种尊重。据财政部长称，明年的工作重点是重启经济增长、支持投资、恢复购买力，同时缩减财政赤字。他表示：“我们的经济基…
-
-新闻时事 星期二, 22 12 月 2026
-
-布加勒斯特 罗马尼亚明年的预算草案设定了占GDP 5.3%的赤字目标， 预计经济增长率为1.9%， 重点在于控制经常性支出并优先发展投资。财政部正准备将该文件提交政府会议审议通过，但这取决于能否在审批流程中获得足够的签字。构成预算总体方向的规范性文件已经获得批准，其中包括自1月1日起将养老金和国家津…
-
-新闻时事 星期一, 21 12 月 2026
-
-布加勒斯特 37年前的1989年12月21日，罗马尼亚革命在布加勒斯特爆发。当时，共产主义政权组织了一场群众集会，试图谴责自12月17日起在罗马尼亚西部城市蒂米什瓦拉爆发的抗议活动。然而，尼古拉·齐奥塞斯库的讲话被现场群众的嘘声和抗议声打断。当天晚上，大批民众聚集在布加勒斯特市中心，并在那里筑起街垒…
-
-新闻时事 星期六, 19 12 月 2026
-
-布加勒斯特 罗马尼亚财政部最近宣布，穆迪评级机构认可罗马尼亚在削减预算赤字方面取得的进展，但维持对我国评级的负面展望。穆迪周五发布的信用评级更新报告中指出，财政整顿是罗马尼亚经济和银行业的优势所在，到2024年，预算赤字占GDP的比重从9.2%降至7.8%，并预计到2026年年底降至6%。然而，穆迪…
-
-新闻时事 星期五, 18 12 月 2026
-
-布鲁塞尔讯 罗马尼亚总统尼库绍尔·达恩（Nicușor Dan）周四在布鲁塞尔表示，俄罗斯目前无意结束与乌克兰的冲突。尼库绍尔·达恩在出席欧盟峰会后举行的记者会上还表示，明年上半年，他将把遏制他所谓的 “俄罗斯在罗马尼亚信息领域的影响” 列为首要任务之一。据罗马尼亚广播电台驻布鲁塞尔记者报道，欧盟成…
-
-新闻时事 星期三, 16 12 月 2026
-
-布加勒斯特讯 据罗马尼亚总统府消息，罗马尼亚总统尼库绍尔·达恩（Nicușor Dan）将于周三晚在布鲁塞尔出席欧洲理事会会议。据欧洲理事会网站介绍，欧盟各国领导人将评估“一个欧洲，一个市场”议程的落实进展。该议程提出了一系列旨在增强欧盟竞争力、韧性和战略自主性的具体措施。当晚，欧盟各国领导人还将任…
-
-新闻时事 星期二, 15 12 月 2026
-
-布加勒斯特 罗马尼亚总统尼库索尔·丹和葡萄牙共和国总统安东尼奥·若泽·马丁斯·塞古罗访问了我国南部的卡拉卡尔军事基地，该基地驻扎着罗马尼亚、葡萄牙和北马其顿的军队。丹总统表示，罗马尼亚和葡萄牙的关系建立在共同的原则和价值观之上，北约东翼的威慑力取决于军事装备以及军队的协同作战能力。罗马尼亚是可靠的盟…
-
-新闻时事 星期一, 14 12 月 2026
-
-布加勒斯特 葡萄牙总统正对罗马尼亚进行正式访问。罗马尼亚总统尼库绍尔·丹（Nicușor Dan）与葡萄牙共和国总统安东尼奥·何塞·马丁斯·塞古罗（António José Martins Seguro）周一访问了位于罗马尼亚南部卡拉卡尔市的“奥尔特”第一训练基地。目前，来自罗马尼亚、葡萄牙和北马其…
-
-Muzeul Național al Țăranului Român
-
-Liga Studentilor Romani din Strainatate - LSRS
-
-Modernism | The Leading Romanian Art Magazine Online
-
-Institului European din România
-
-Institutul Francez din România – Bucureşti
-
-Muzeul Național de Artă al României
-
-Radio Prague International
-
-Muzeul Național de Istorie a României
-
-Radio Canada International
-
-Muzeul Național al Satului „Dimitrie Gusti”
-
-Strona główna - English Section - polskieradio.pl
-
-creart - Centrul de Creație Artă și Tradiție al Municipiului Bucuresti
-
-BUCPRESS - știri din Cernăuți
-
-AIB | the trade association for international broadcasters
-
-News and current affairs from Germany and around the world
-
-Comunità radiotelevisiva italofona
-
-Zeno Media - The Everything Audio Company
-
-* Rador Radio România
-
-* Sala Radio & Orchestre și Coruri
-
-* 罗马尼亚国际广播电台网站利用规定与条件 * 频率 * 联系方式 * Politica Cookie * Politica de confidențialitate * Modifică Setările;)
-
-罗马尼亚国际广播电台 © 2026
-
-Str. General Berthelot, Nr. 60-64, RO-010165, București, România
-
-)
-
-) 搜索
-
-搜索
-
 
 ---
 ### 2026年12月16日
 
-*2026-12-16 08:55*
+*2026-12-16 08:55｜更新：2026-12-16 16:40｜Irina Ivașcu （逸雪）*
 
-) )
-
-<div align="center"><img src="https://www.rri.ro/wp-content/themes/rri/images/MagnifyingGlass.svg"></div>
-
-<div align="center"><img src="https://www.rri.ro/wp-content/themes/rri/images/List.svg"></div>
-
-首頁 » 现实时事 » 新闻时事 » 2026年12月16日
+布加勒斯特讯 据罗马尼亚总统府消息，罗马尼亚总统尼库绍尔·达恩（Nicușor Dan）将于周三晚在布鲁塞尔出 […]
 
 据罗马尼亚总统府消息，罗马尼亚总统尼库绍尔·达恩（Nicușor Dan）将于周三晚在布鲁塞尔出席欧洲理事会会议。
 
 Irina Ivașcu （逸雪） , 16.12.2026, 10:55
 
-布加勒斯特讯
-
 据罗马尼亚总统府消息，罗马尼亚总统尼库绍尔·达恩（Nicușor Dan）将于周三晚在布鲁塞尔出席欧洲理事会会议。据欧洲理事会网站介绍，欧盟各国领导人将评估“一个欧洲，一个市场”议程的落实进展。该议程提出了一系列旨在增强欧盟竞争力、韧性和战略自主性的具体措施。当晚，欧盟各国领导人还将任命欧洲中央银行新一届领导层，并讨论对乌克兰的援助问题。鉴于乌克兰平民和关键基础设施遭到大规模导弹和无人机袭击，欧盟各国领导人还将重申进一步向俄罗斯施压的决心。在欧洲理事会会议召开前，欧盟各国领导人将与印度总理纳伦德拉·莫迪（Narendra Modi）举行会晤。
-
-XXX
 
 为期两天的二十国集团峰会周二在美国闭幕。乌克兰战争、贸易紧张局势以及大国之间的科技竞争是本次峰会的主要议题。美国总统唐纳德·特朗普（Donald Trump）与中国国家主席习近平的会晤是本次峰会的焦点之一。鉴于中美两国的贸易休战期将于1月10日届满，两国元首就双边经贸关系进行了磋商。峰会首日的讨论主要围绕乌克兰战争展开。俄罗斯总统弗拉基米尔·普京（Vladimir Putin）通过视频连线发表讲话。欧洲各国领导人对莫斯科提出批评，呼吁继续对俄施压。英国即将接任二十国集团轮值主席国。英国首相安迪·伯纳姆（Andy Burnham）声称，本次峰会为俄罗斯提供了一个进行 “极具侮辱性” 宣传的平台，并对此表示遗憾。法国总统埃马纽埃尔·马克龙（Emmanuel Macron）则对峰会最终宣言未提及乌克兰表示遗憾。特朗普宣布，俄罗斯和乌克兰已同意在圣诞节期间，即12月24日至26日停火。与此同时，俄乌双方已开始大规模交换战俘，双方各自释放至少500人。
 
@@ -2396,473 +476,71 @@ XXX
 
 万事达卡经济研究所周三发布的一份报告显示，2027年罗马尼亚经济预计将增长2.8%，接近欧洲经济预期增幅的两倍。在报告涉及的欧洲国家中，罗马尼亚的经济增幅位居第二，仅次于波兰的3.3%。报告指出，在政府采取措施削减财政赤字的背景下，欧盟资金支持的投资项目仍将是推动罗马尼亚经济增长的主要动力。随着通胀率回落和利率下调，居民购买力所承受的压力将有所减轻，消费也有望回升。预计明年欧洲经济将增长1.5%，主要得益于消费增长、贸易复苏以及人工智能、国防和能源基础设施领域的投资。能源价格高企和融资条件趋紧仍是主要风险因素。
 
-无线电反馈
-
-Currency Converter
-
-货币换算 RON/EUR : 周三, 23 12 月.
-
-SoundCloud 播放列表
-
-新闻时事 星期三, 23 12 月 2026
-
-布加勒斯特讯 罗马尼亚财政部长亚历山德鲁·纳扎雷表示，2027年全年罗马尼亚预计将支付695亿列伊的债务利息，超过教育部的全部预算的数额。他还强调，坚持财政整顿的既定路线是对民众资金的一种尊重。据财政部长称，明年的工作重点是重启经济增长、支持投资、恢复购买力，同时缩减财政赤字。他表示：“我们的经济基…
-
-新闻时事 星期二, 22 12 月 2026
-
-布加勒斯特 罗马尼亚明年的预算草案设定了占GDP 5.3%的赤字目标， 预计经济增长率为1.9%， 重点在于控制经常性支出并优先发展投资。财政部正准备将该文件提交政府会议审议通过，但这取决于能否在审批流程中获得足够的签字。构成预算总体方向的规范性文件已经获得批准，其中包括自1月1日起将养老金和国家津…
-
-新闻时事 星期一, 21 12 月 2026
-
-布加勒斯特 37年前的1989年12月21日，罗马尼亚革命在布加勒斯特爆发。当时，共产主义政权组织了一场群众集会，试图谴责自12月17日起在罗马尼亚西部城市蒂米什瓦拉爆发的抗议活动。然而，尼古拉·齐奥塞斯库的讲话被现场群众的嘘声和抗议声打断。当天晚上，大批民众聚集在布加勒斯特市中心，并在那里筑起街垒…
-
-新闻时事 星期六, 19 12 月 2026
-
-布加勒斯特 罗马尼亚财政部最近宣布，穆迪评级机构认可罗马尼亚在削减预算赤字方面取得的进展，但维持对我国评级的负面展望。穆迪周五发布的信用评级更新报告中指出，财政整顿是罗马尼亚经济和银行业的优势所在，到2024年，预算赤字占GDP的比重从9.2%降至7.8%，并预计到2026年年底降至6%。然而，穆迪…
-
-新闻时事 星期五, 18 12 月 2026
-
-布鲁塞尔讯 罗马尼亚总统尼库绍尔·达恩（Nicușor Dan）周四在布鲁塞尔表示，俄罗斯目前无意结束与乌克兰的冲突。尼库绍尔·达恩在出席欧盟峰会后举行的记者会上还表示，明年上半年，他将把遏制他所谓的 “俄罗斯在罗马尼亚信息领域的影响” 列为首要任务之一。据罗马尼亚广播电台驻布鲁塞尔记者报道，欧盟成…
-
-新闻时事 星期四, 17 12 月 2026
-
-布加勒斯特讯 罗马尼亚政府计划在2027年继续实行财政紧缩政策。根据财政部周二晚公布并征求公众意见的一揽子财政措施草案，明年公共部门职工的基本工资和各项津贴将维持在今年12月的水平，儿童津贴也将保持不变。公共部门职工加班只能在90天内安排补休。不过，税后月收入不超过6000列伊（约合1123欧元）的…
-
-新闻时事 星期二, 15 12 月 2026
-
-布加勒斯特 罗马尼亚总统尼库索尔·丹和葡萄牙共和国总统安东尼奥·若泽·马丁斯·塞古罗访问了我国南部的卡拉卡尔军事基地，该基地驻扎着罗马尼亚、葡萄牙和北马其顿的军队。丹总统表示，罗马尼亚和葡萄牙的关系建立在共同的原则和价值观之上，北约东翼的威慑力取决于军事装备以及军队的协同作战能力。罗马尼亚是可靠的盟…
-
-新闻时事 星期一, 14 12 月 2026
-
-布加勒斯特 葡萄牙总统正对罗马尼亚进行正式访问。罗马尼亚总统尼库绍尔·丹（Nicușor Dan）与葡萄牙共和国总统安东尼奥·何塞·马丁斯·塞古罗（António José Martins Seguro）周一访问了位于罗马尼亚南部卡拉卡尔市的“奥尔特”第一训练基地。目前，来自罗马尼亚、葡萄牙和北马其…
-
-Muzeul Național al Țăranului Român
-
-Liga Studentilor Romani din Strainatate - LSRS
-
-Modernism | The Leading Romanian Art Magazine Online
-
-Institului European din România
-
-Institutul Francez din România – Bucureşti
-
-Muzeul Național de Artă al României
-
-Radio Prague International
-
-Muzeul Național de Istorie a României
-
-Radio Canada International
-
-Muzeul Național al Satului „Dimitrie Gusti”
-
-Strona główna - English Section - polskieradio.pl
-
-creart - Centrul de Creație Artă și Tradiție al Municipiului Bucuresti
-
-BUCPRESS - știri din Cernăuți
-
-AIB | the trade association for international broadcasters
-
-News and current affairs from Germany and around the world
-
-Comunità radiotelevisiva italofona
-
-Zeno Media - The Everything Audio Company
-
-* Rador Radio România
-
-* Sala Radio & Orchestre și Coruri
-
-* 罗马尼亚国际广播电台网站利用规定与条件 * 频率 * 联系方式 * Politica Cookie * Politica de confidențialitate * Modifică Setările;)
-
-罗马尼亚国际广播电台 © 2026
-
-Str. General Berthelot, Nr. 60-64, RO-010165, București, România
-
-)
-
-) 搜索
-
-搜索
-
 
 ---
 ### 2026年12月15日：新闻
 
-*2026-12-15 10:11*
+*2026-12-15 10:11｜Roxana Ribu (洛河)*
 
-))
-
-<div align="center"><img src="https://www.rri.ro/wp-content/themes/rri/images/MagnifyingGlass.svg"></div>
-
-首頁 » Actualitate » 新闻时事 » 2026年12月15日：新闻
+布加勒斯特 罗马尼亚总统尼库索尔·丹和葡萄牙共和国总统安东尼奥·若泽·马丁斯·塞古罗访问了我国南部的卡拉卡尔军 […]
 
 罗马尼亚总统尼库索尔·丹和葡萄牙共和国总统安东尼奥·若泽·马丁斯·塞古罗访问了我国南部的卡拉卡尔军事基地，该基地驻扎着罗马尼亚、葡萄牙和北马其顿的军队。
 
-新闻
-
 Roxana Ribu (洛河) , 15.12.2026, 12:11
-
-布加勒斯特
 
 罗马尼亚总统尼库索尔·丹和葡萄牙共和国总统安东尼奥·若泽·马丁斯·塞古罗访问了我国南部的卡拉卡尔军事基地，该基地驻扎着罗马尼亚、葡萄牙和北马其顿的军队。丹总统表示，罗马尼亚和葡萄牙的关系建立在共同的原则和价值观之上，北约东翼的威慑力取决于军事装备以及军队的协同作战能力。罗马尼亚是可靠的盟友。罗马尼亚总统还表示，我们将继续尽一切努力与盟军加强协同作战。葡萄牙总统表示，欧洲各国正遭受持续不断的侵略，乌克兰战争不仅令罗马尼亚陷入困境，也对整个欧洲产生影响。塞古罗总统指出，罗马尼亚人民的安全就是葡萄牙人民的安全。他还表示，葡萄牙在罗马尼亚的军事存在不仅是北约的承诺，也是友谊的体现。葡萄牙总统回顾说，葡萄牙将于2027年1月1日起担任联合国安理会轮值主席国，海上安全将是其优先议题之一。
 
 威尼斯委员会已要求罗马尼亚当局修改《诚信法》。此前，反对派拯救罗马尼亚联盟领导人多米尼克·弗里茨因违反该法而失去蒂米什瓦拉市长的职务。根据一份已在媒体上公布的临时文件，威尼斯委员会认为，此次修改违反了可预见性、法律确定性和比例原则。然而，执政党社会民主党在一份声明中谴责了拯救罗马尼亚联盟和自由党向欧洲机构提出的绝望请求，以及为使多米尼克·弗里茨免于因利益冲突而受到最终定罪而采取的反国家、不道德的做法。
 
-布鲁塞尔
-
 包括罗马尼亚外长丹·内库勒埃斯库在内的欧盟成员国外长周一批准了一项关于对俄罗斯实施第22轮制裁的政治协议。这项新制裁措施将提交欧盟理事会表决，禁止俄罗斯体育队参加在欧盟境内举行的比赛。会前，内库勒埃斯库表示，罗马尼亚同意实施这些制裁，尤其是在俄罗斯持续攻击乌克兰民用基础设施的背景下。罗外长还表示，罗马尼亚希望结束冲突，并支持欧洲伙伴和美国为和平所做的努力。
 
 罗马尼亚教育与研究部周二在布加勒斯特举行颁奖典礼，表彰在2026年国际学校竞赛中获奖的学生。据该部门称，有174名学生以及200多名指导他们的教师获得表彰。罗马尼亚学生在36项国际学校竞赛中共获得220项奖项。获奖领域主要集中在数学、天文学和天体物理学、物理学、计算机科学、网络安全和人工智能。
 
-XXX
-
 由世界20个主要经济体领导人出席的二十国集团峰会周二在美国总统唐纳德·特朗普位于佛罗里达州的度假胜地继续举行。周一，乌克兰战争成为焦点，俄罗斯领导人弗拉基米尔·普京受邀出席，尽管自他入侵乌克兰以来，他一直被排除在此类活动之外。另一方面，弗拉基米尔·泽连斯基则未受邀，唐纳德·特朗普给出的解释是乌克兰并非二十国集团成员国。 普京通过视频连线在峰会上发表讲话，甚至否认俄罗斯入侵乌克兰，这招致了包括意大利总理乔治娅·梅洛尼在内的欧洲领导人的强烈批评。梅洛尼指责普京应对全球和平与经济面临的主要威胁负责。多位欧洲领导人敦促普京结束战争。唐纳德·特朗普则驳斥了欧洲对俄罗斯领导人弗拉基米尔·普京的批评，称结束战争需要双方共同努力。
-
-无线电反馈
-
-Currency Converter
-
-货币换算 RON/EUR : 周三, 23 12 月.
-
-SoundCloud 播放列表
-
-新闻时事 星期三, 23 12 月 2026
-
-布加勒斯特讯 罗马尼亚财政部长亚历山德鲁·纳扎雷表示，2027年全年罗马尼亚预计将支付695亿列伊的债务利息，超过教育部的全部预算的数额。他还强调，坚持财政整顿的既定路线是对民众资金的一种尊重。据财政部长称，明年的工作重点是重启经济增长、支持投资、恢复购买力，同时缩减财政赤字。他表示：“我们的经济基…
-
-新闻时事 星期二, 22 12 月 2026
-
-布加勒斯特 罗马尼亚明年的预算草案设定了占GDP 5.3%的赤字目标， 预计经济增长率为1.9%， 重点在于控制经常性支出并优先发展投资。财政部正准备将该文件提交政府会议审议通过，但这取决于能否在审批流程中获得足够的签字。构成预算总体方向的规范性文件已经获得批准，其中包括自1月1日起将养老金和国家津…
-
-新闻时事 星期一, 21 12 月 2026
-
-布加勒斯特 37年前的1989年12月21日，罗马尼亚革命在布加勒斯特爆发。当时，共产主义政权组织了一场群众集会，试图谴责自12月17日起在罗马尼亚西部城市蒂米什瓦拉爆发的抗议活动。然而，尼古拉·齐奥塞斯库的讲话被现场群众的嘘声和抗议声打断。当天晚上，大批民众聚集在布加勒斯特市中心，并在那里筑起街垒…
-
-新闻时事 星期六, 19 12 月 2026
-
-布加勒斯特 罗马尼亚财政部最近宣布，穆迪评级机构认可罗马尼亚在削减预算赤字方面取得的进展，但维持对我国评级的负面展望。穆迪周五发布的信用评级更新报告中指出，财政整顿是罗马尼亚经济和银行业的优势所在，到2024年，预算赤字占GDP的比重从9.2%降至7.8%，并预计到2026年年底降至6%。然而，穆迪…
-
-新闻时事 星期五, 18 12 月 2026
-
-布鲁塞尔讯 罗马尼亚总统尼库绍尔·达恩（Nicușor Dan）周四在布鲁塞尔表示，俄罗斯目前无意结束与乌克兰的冲突。尼库绍尔·达恩在出席欧盟峰会后举行的记者会上还表示，明年上半年，他将把遏制他所谓的 “俄罗斯在罗马尼亚信息领域的影响” 列为首要任务之一。据罗马尼亚广播电台驻布鲁塞尔记者报道，欧盟成…
-
-新闻时事 星期四, 17 12 月 2026
-
-布加勒斯特讯 罗马尼亚政府计划在2027年继续实行财政紧缩政策。根据财政部周二晚公布并征求公众意见的一揽子财政措施草案，明年公共部门职工的基本工资和各项津贴将维持在今年12月的水平，儿童津贴也将保持不变。公共部门职工加班只能在90天内安排补休。不过，税后月收入不超过6000列伊（约合1123欧元）的…
-
-新闻时事 星期三, 16 12 月 2026
-
-布加勒斯特讯 据罗马尼亚总统府消息，罗马尼亚总统尼库绍尔·达恩（Nicușor Dan）将于周三晚在布鲁塞尔出席欧洲理事会会议。据欧洲理事会网站介绍，欧盟各国领导人将评估“一个欧洲，一个市场”议程的落实进展。该议程提出了一系列旨在增强欧盟竞争力、韧性和战略自主性的具体措施。当晚，欧盟各国领导人还将任…
-
-新闻时事 星期一, 14 12 月 2026
-
-布加勒斯特 葡萄牙总统正对罗马尼亚进行正式访问。罗马尼亚总统尼库绍尔·丹（Nicușor Dan）与葡萄牙共和国总统安东尼奥·何塞·马丁斯·塞古罗（António José Martins Seguro）周一访问了位于罗马尼亚南部卡拉卡尔市的“奥尔特”第一训练基地。目前，来自罗马尼亚、葡萄牙和北马其…
-
-Muzeul Național al Țăranului Român
-
-Liga Studentilor Romani din Strainatate - LSRS
-
-Modernism | The Leading Romanian Art Magazine Online
-
-Institului European din România
-
-Institutul Francez din România – Bucureşti
-
-Muzeul Național de Artă al României
-
-Radio Prague International
-
-Muzeul Național de Istorie a României
-
-Radio Canada International
-
-Muzeul Național al Satului „Dimitrie Gusti”
-
-Strona główna - English Section - polskieradio.pl
-
-creart - Centrul de Creație Artă și Tradiție al Municipiului Bucuresti
-
-BUCPRESS - știri din Cernăuți
-
-AIB | the trade association for international broadcasters
-
-News and current affairs from Germany and around the world
-
-Comunità radiotelevisiva italofona
-
-Zeno Media - The Everything Audio Company
-
-* Rador Radio România
-
-* Sala Radio & Orchestre și Coruri
-
-* 罗马尼亚国际广播电台网站利用规定与条件 * 频率 * 联系方式 * Politica Cookie * Politica de confidențialitate * Modifică Setările;)
-
-罗马尼亚国际广播电台 © 2026
-
-Str. General Berthelot, Nr. 60-64, RO-010165, București, România
-
-)
-
-) 搜索
-
-搜索
 
 
 ---
 ### 2026年12月14日
 
-*2026-12-14 11:09*
+*2026-12-14 11:09｜Nora Zainea（小玉）*
 
-) )
-
-<div align="center"><img src="https://www.rri.ro/wp-content/themes/rri/images/MagnifyingGlass.svg"></div>
-
-<div align="center"><img src="https://www.rri.ro/wp-content/themes/rri/images/List.svg"></div>
-
-首頁 » 现实时事 » 新闻时事 » 2026年12月14日
-
-布加勒斯特
+布加勒斯特 葡萄牙总统正对罗马尼亚进行正式访问。罗马尼亚总统尼库绍尔·丹（Nicușor Dan）与葡萄牙共和 […]
 
 Nora Zainea（小玉） , 14.12.2026, 13:09
 
-葡萄牙总统正对罗马尼亚进行正式访问。罗马尼亚总统尼库绍尔·丹（Nicușor Dan）与葡萄牙共和国总统安东尼奥·何塞·马丁斯·塞古罗（António José Martins Seguro）周一访问了位于罗马尼亚南部卡拉卡尔市的“奥尔特”第一训练基地。目前，来自罗马尼亚、葡萄牙和北马其顿的部队驻扎于该军事基地。周日，在与罗马尼亚总统举行会谈时，他呼吁要维护欧洲和平，并强调有必要通过外交或政治手段解决冲突。此外，他还强调，葡萄牙人民希望在国防领域以外的其他领域进一步加强合作。安东尼奥·何塞·马丁斯·塞古罗同时呼吁欧盟各成员国加强团结，共同制定一项能够保障欧盟内部凝聚力、安全和竞争力的预算。他还提到，自 2027 年 1 月 1 日起，葡萄牙将担任联合国安全理事会轮值主席国职务，其中一项优先议题将是海上安全。
+葡萄牙总统正对罗马尼亚进行正式访问。罗马尼亚总统尼库绍尔 · 丹（ Nicușor Dan ）与葡萄牙共和国总统安东尼奥 · 何塞 · 马丁斯 · 塞古罗（ António José Martins Seguro ）周一访问了位于罗马尼亚南部卡拉卡尔市的 “ 奥尔特 ” 第一训练基地。目前，来自罗马尼亚、葡萄牙和北马其顿的部队驻扎于该军事基地。周日，在与罗马尼亚总统举行会谈时，他呼吁要维护欧洲和平，并强调有必要通过外交或政治手段解决冲突。此外，他还强调，葡萄牙人民希望在国防领域以外的其他领域进一步加强合作。安东尼奥 · 何塞 · 马丁斯 · 塞古罗同时呼吁欧盟各成员国加强团结，共同制定一项能够保障欧盟内部凝聚力、安全和竞争力的预算。他还提到，自 2027 年 1 月 1 日起，葡萄牙将担任联合国安全理事会轮值主席国职务，其中一项优先议题将是海上安全。
 
-罗马尼亚总理卢卡·尼库列斯库（Luca Niculescu）周一在罗马尼亚边境城市久尔久（Giurgiu）和保加利亚边境城市鲁塞（Ruse）与保加利亚总理鲁门·拉德夫（Rumen Radev）举行会晤。双方会谈将重点讨论改善两国之间的联系、发展交通运输和贸易往来，以及黑海地区的安全问题。在久尔久市，访问日程包括与议员及地方政府代表举行会谈。随后，两国总理及官方代表团举行正式会谈。之后，卢卡·尼库列斯库和鲁门·拉德夫前往港口附近的保加利亚诗人赫里斯托·博捷夫（Hristo Botev）纪念碑敬献花圈。随后两位总理继续访问鲁塞。此前不久，保加利亚总统伊利亚娜·约托娃（Iliana Iotova）也曾对罗马尼亚进行了一次正式访问。此次访问发生在一系列无人机袭击事件之后。这些袭击影响了两国附近黑海地区的货物运输。
+罗马尼亚总理卢卡 · 尼库列斯库（ Luca Niculescu ）周一在罗马尼亚边境城市久尔久（ Giurgiu ）和保加利亚边境城市鲁塞（ Ruse ）与保加利亚总理鲁门 · 拉德夫（ Rumen Radev ）举行会晤。双方会谈将重点讨论改善两国之间的联系、发展交通运输和贸易往来，以及黑海地区的安全问题。在久尔久市，访问日程包括与议员及地方政府代表举行会谈。随后，两国总理及官方代表团举行正式会谈。之后，卢卡 · 尼库列斯库和鲁门 · 拉德夫前往港口附近的保加利亚诗人赫里斯托 · 博捷夫（ Hristo Botev ）纪念碑敬献花圈。随后两位总理继续访问鲁塞。此前不久，保加利亚总统伊利亚娜 · 约托娃（ Iliana Iotova ）也曾对罗马尼亚进行了一次正式访问。此次访问发生在一系列无人机袭击事件之后。这些袭击影响了两国附近黑海地区的货物运输。
 
-华盛顿
+罗马尼亚卫生部长亚历山德鲁 · 罗戈贝特（ Alexandru Rogobete ）正对美国进行工作访问。此次访问的主要目标包括推动医疗卫生领域的投资、获取医疗创新技术，以及加强战略合作。访问期间，他将与世界银行、美国卫生部以及美国制药和医疗技术行业的多家企业代表举行多场重要会谈，以推动罗马尼亚医疗卫生体系的发展。此次访问提出的主要目标包括：推进医疗卫生系统数字化；提高医疗体系应对紧急情况的能力；促进罗马尼亚患者获得创新药物和先进治疗方案；发展机器人辅助手术技术；推动先进医疗技术在罗马尼亚医院中的应用。
 
-罗马尼亚卫生部长亚历山德鲁·罗戈贝特（Alexandru Rogobete）正对美国进行工作访问。此次访问的主要目标包括推动医疗卫生领域的投资、获取医疗创新技术，以及加强战略合作。访问期间，他将与世界银行、美国卫生部以及美国制药和医疗技术行业的多家企业代表举行多场重要会谈，以推动罗马尼亚医疗卫生体系的发展。此次访问提出的主要目标包括：推进医疗卫生系统数字化；提高医疗体系应对紧急情况的能力；促进罗马尼亚患者获得创新药物和先进治疗方案；发展机器人辅助手术技术；推动先进医疗技术在罗马尼亚医院中的应用。
+罗马尼亚当局有两个月的时间，争取尽可能多地追回欧盟委员会暂停拨付的国家复苏与韧性计划（ PNRR ）资金。这笔资金总额超过 20 亿欧元。 罗马尼亚投资与欧洲项目部已经收到欧盟委员会对布加勒斯特提交的最后两份付款申请的评估结果。这两份申请分别于 8 月中旬和 9 月底提交。 近 30 项阶段性里程碑和目标未能令人满意地完成，因此，所申请资金中约四分之一目前处于冻结状态。近日，罗马尼亚总理将与各项改革和投资计划的负责人举行会谈，以确定针对每一项里程碑和目标的初步立场。 尽管如此，罗马尼亚预计仍将从最后两份付款申请中获得超过 42 亿欧元的资金。这将使罗马尼亚通过国家复苏与韧性计划累计获得的资金总额达到近 175 亿欧元。这一金额略低于该计划近 200 亿欧元总拨款额度的 87% 。
 
-罗马尼亚当局有两个月的时间，争取尽可能多地追回欧盟委员会暂停拨付的国家复苏与韧性计划（PNRR）资金。这笔资金总额超过 20 亿欧元。罗马尼亚投资与欧洲项目部已经收到欧盟委员会对布加勒斯特提交的最后两份付款申请的评估结果。这两份申请分别于 8 月中旬和 9 月底提交。近 30 项阶段性里程碑和目标未能令人满意地完成，因此，所申请资金中约四分之一目前处于冻结状态。近日，罗马尼亚总理将与各项改革和投资计划的负责人举行会谈，以确定针对每一项里程碑和目标的初步立场。尽管如此，罗马尼亚预计仍将从最后两份付款申请中获得超过 42 亿欧元的资金。这将使罗马尼亚通过国家复苏与韧性计划累计获得的资金总额达到近 175 亿欧元。这一金额略低于该计划近 200 亿欧元总拨款额度的 87%。
-
-布加勒斯特
-
-罗马尼亚 11 月份年度通货膨胀率降至 6.7%。根据罗马尼亚国家统计局公布的数据显示，汽油、柴油价格以及集中供暖费用的下降，推动了通货膨胀率的回落。近 12 个月内，食品价格上涨了 3.7%，非食品商品价格上涨了 7.1%，服务价格上涨了 10.7%。与 10 月份相比，11 月份汽油价格下降了 6.5%，柴油价格下降了 2.2%。尽管如此，与去年同期相比，汽油价格仍上涨了 22%，柴油价格上涨了 35%。11 月份与上个月相比，部分主要商品和服务价格出现了较为明显的变化。总体而言，食品价格和 10 月份来比上涨了 0.7%，而非食品商品价格则略有下降。在三大主要消费类别中，服务价格的年度涨幅仍然最高，达到 10.7%。
-
-无线电反馈
-
-Currency Converter
-
-货币换算 RON/EUR : 周三, 23 12 月.
-
-SoundCloud 播放列表
-
-新闻时事 星期三, 23 12 月 2026
-
-布加勒斯特讯 罗马尼亚财政部长亚历山德鲁·纳扎雷表示，2027年全年罗马尼亚预计将支付695亿列伊的债务利息，超过教育部的全部预算的数额。他还强调，坚持财政整顿的既定路线是对民众资金的一种尊重。据财政部长称，明年的工作重点是重启经济增长、支持投资、恢复购买力，同时缩减财政赤字。他表示：“我们的经济基…
-
-新闻时事 星期二, 22 12 月 2026
-
-布加勒斯特 罗马尼亚明年的预算草案设定了占GDP 5.3%的赤字目标， 预计经济增长率为1.9%， 重点在于控制经常性支出并优先发展投资。财政部正准备将该文件提交政府会议审议通过，但这取决于能否在审批流程中获得足够的签字。构成预算总体方向的规范性文件已经获得批准，其中包括自1月1日起将养老金和国家津…
-
-新闻时事 星期一, 21 12 月 2026
-
-布加勒斯特 37年前的1989年12月21日，罗马尼亚革命在布加勒斯特爆发。当时，共产主义政权组织了一场群众集会，试图谴责自12月17日起在罗马尼亚西部城市蒂米什瓦拉爆发的抗议活动。然而，尼古拉·齐奥塞斯库的讲话被现场群众的嘘声和抗议声打断。当天晚上，大批民众聚集在布加勒斯特市中心，并在那里筑起街垒…
-
-新闻时事 星期六, 19 12 月 2026
-
-布加勒斯特 罗马尼亚财政部最近宣布，穆迪评级机构认可罗马尼亚在削减预算赤字方面取得的进展，但维持对我国评级的负面展望。穆迪周五发布的信用评级更新报告中指出，财政整顿是罗马尼亚经济和银行业的优势所在，到2024年，预算赤字占GDP的比重从9.2%降至7.8%，并预计到2026年年底降至6%。然而，穆迪…
-
-新闻时事 星期五, 18 12 月 2026
-
-布鲁塞尔讯 罗马尼亚总统尼库绍尔·达恩（Nicușor Dan）周四在布鲁塞尔表示，俄罗斯目前无意结束与乌克兰的冲突。尼库绍尔·达恩在出席欧盟峰会后举行的记者会上还表示，明年上半年，他将把遏制他所谓的 “俄罗斯在罗马尼亚信息领域的影响” 列为首要任务之一。据罗马尼亚广播电台驻布鲁塞尔记者报道，欧盟成…
-
-新闻时事 星期四, 17 12 月 2026
-
-布加勒斯特讯 罗马尼亚政府计划在2027年继续实行财政紧缩政策。根据财政部周二晚公布并征求公众意见的一揽子财政措施草案，明年公共部门职工的基本工资和各项津贴将维持在今年12月的水平，儿童津贴也将保持不变。公共部门职工加班只能在90天内安排补休。不过，税后月收入不超过6000列伊（约合1123欧元）的…
-
-新闻时事 星期三, 16 12 月 2026
-
-布加勒斯特讯 据罗马尼亚总统府消息，罗马尼亚总统尼库绍尔·达恩（Nicușor Dan）将于周三晚在布鲁塞尔出席欧洲理事会会议。据欧洲理事会网站介绍，欧盟各国领导人将评估“一个欧洲，一个市场”议程的落实进展。该议程提出了一系列旨在增强欧盟竞争力、韧性和战略自主性的具体措施。当晚，欧盟各国领导人还将任…
-
-新闻时事 星期二, 15 12 月 2026
-
-布加勒斯特 罗马尼亚总统尼库索尔·丹和葡萄牙共和国总统安东尼奥·若泽·马丁斯·塞古罗访问了我国南部的卡拉卡尔军事基地，该基地驻扎着罗马尼亚、葡萄牙和北马其顿的军队。丹总统表示，罗马尼亚和葡萄牙的关系建立在共同的原则和价值观之上，北约东翼的威慑力取决于军事装备以及军队的协同作战能力。罗马尼亚是可靠的盟…
-
-Muzeul Național al Țăranului Român
-
-Liga Studentilor Romani din Strainatate - LSRS
-
-Modernism | The Leading Romanian Art Magazine Online
-
-Institului European din România
-
-Institutul Francez din România – Bucureşti
-
-Muzeul Național de Artă al României
-
-Radio Prague International
-
-Muzeul Național de Istorie a României
-
-Radio Canada International
-
-Muzeul Național al Satului „Dimitrie Gusti”
-
-Strona główna - English Section - polskieradio.pl
-
-creart - Centrul de Creație Artă și Tradiție al Municipiului Bucuresti
-
-BUCPRESS - știri din Cernăuți
-
-AIB | the trade association for international broadcasters
-
-News and current affairs from Germany and around the world
-
-Comunità radiotelevisiva italofona
-
-Zeno Media - The Everything Audio Company
-
-* Rador Radio România
-
-* Sala Radio & Orchestre și Coruri
-
-* 罗马尼亚国际广播电台网站利用规定与条件 * 频率 * 联系方式 * Politica Cookie * Politica de confidențialitate * Modifică Setările;)
-
-罗马尼亚国际广播电台 © 2026
-
-Str. General Berthelot, Nr. 60-64, RO-010165, București, România
-
-)
-
-) 搜索
-
-搜索
+罗马尼亚 11 月份年度通货膨胀率降至 6.7% 。 根据罗马尼亚国家统计局公布的数据显示，汽油、柴油价格以及集中供暖费用的下降，推动了通货膨胀率的回落。近 12 个月内，食品价格上涨了 3.7% ，非食品商品价格上涨了 7.1% ，服务价格上涨了 10.7% 。与 10 月份相比， 11 月份汽油价格下降了 6.5% ，柴油价格下降了 2.2% 。尽管如此，与去年同期相比，汽油价格仍上涨了 22% ，柴油价格上涨了 35% 。 11 月份与上个月相比，部分主要商品和服务价格出现了较为明显的变化。总体而言，食品价格和 10 月份来比上涨了 0.7% ，而非食品商品价格则略有下降。在三大主要消费类别中，服务价格的年度涨幅仍然最高，达到 10.7% 。
 
 
 ---
 ### 2026年12月13日
 
-*2026-12-13 09:46*
+*2026-12-13 09:46｜Nora Zainea（小玉）*
 
-))
-
-<div align="center"><img src="https://www.rri.ro/wp-content/themes/rri/images/MagnifyingGlass.svg"></div>
-
-首頁 » 现实时事 » 新闻时事 » 2026年12月13日
-
-贝尔格莱德
+贝尔格莱德 塞尔维亚将从周日起进入为期三天的全国哀悼期。此前，贝尔格莱德附近一家炸药厂发生多起爆炸，造成至少1 […]
 
 Nora Zainea（小玉） , 13.12.2026, 11:46
 
 塞尔维亚将从周日起进入为期三天的全国哀悼期。此前，贝尔格莱德附近一家炸药厂发生多起爆炸，造成至少11人死亡，近1800人受伤。据法新社报道，遇难者中包括一名消防员和一名女性宪兵。塞尔维亚代理内政部长伊维察·达契奇表示，约有180名伤者已被送往医院接受治疗。这场灾难发生于周六上午，地点位于巴里奇镇（Barič）的普尔瓦·伊斯克拉（Prva Iskra）工厂，该地距离贝尔格莱德西南方向约30公里。一系列爆炸产生的地震波相当于一次里氏2.8级地震。当局已宣布该地区进入紧急状态，并下令疏散全体居民。据红十字会称，约有6000人被迫离开家园。数十栋住宅被毁，另有大量建筑物遭到严重损坏。救援队伍仍在持续检查建筑物，以确认是否还有其他受害者。塞尔维亚临时总统亚历山大·丘皮奇（Aleksandar Čupić）宣布，将于周日召开国家安全委员会会议，检察机关代表也将出席。目前，事故原因尚未查明。当局正在调查多种可能性，包括技术故障、人为失误或蓄意破坏行为。贝尔格莱德总检察院已对此事展开调查，随后案件移交给负责打击有组织犯罪的特别检察官。这场悲剧发生在塞尔维亚政治过渡时期。此前，亚历山大·武契奇（Aleksandar Vučić）在10月25日举行的提前议会选举中落败。在新一届政府组建之前，现任内阁将继续负责处理日常政务。
 
-布加勒斯特
-
 葡萄牙总统安东尼奥·若泽·马丁斯·塞古罗（António José Martins Seguro）将于周日访问罗马尼亚，并将在科特罗切尼宫受到罗马尼亚总统尼库绍尔·丹（Nicușor Dan）的接待。欢迎仪式定于16时举行，随后两国总统将举行会谈，并共同发表新闻声明。据罗马尼亚总统府介绍，此次访问体现了两国之间的密切关系。这种关系建立在长期友谊以及双方共同加入欧盟和北约的基础之上。黑海地区局势、乌克兰安全形势以及和平倡议将成为双方会谈的核心议题。安全是两国双边合作的重点领域之一。葡萄牙通过向卡拉卡尔派驻一支陆军部队，加强北约东翼的防务力量。此外，周一，葡萄牙和罗马尼亚两国总统将共同访问位于卡拉卡尔的奥尔特第1训练营，并与罗马尼亚军人以及东南多国旅的盟军官兵进行交流。
 
-XXX
-
 全球最大20个经济体（G20）的领导人将于周日陆续抵达迈阿密。在全球分歧不断加深、冲突日益升级的背景下，此次峰会将再次考验多边组织的相关性及其国际影响力。据美联社报道，此次峰会标志着美国担任G20轮值主席国的一年任期即将结束。此前，特朗普政府因对南非政策不满，于2025年抵制了在南非举行的相关会议。从周一开始，美国的盟友和竞争对手，包括中国、俄罗斯、法国、德国和英国，将齐聚美国总统唐纳德·特朗普位于多拉尔的高尔夫度假综合体，举行为期两天的讨论。各方就任何重大议题达成共识的可能性都很低，尤其是考虑到可能讨论的议题极具争议性，包括与伊朗的冲突、俄乌战争、人工智能以及能源问题。分析人士指出，随着共和党政府质疑国际组织的影响力，美国及其他大国越来越倾向于在规模较小的国家集团中开展合作，各国也正逐渐远离全球性解决方案。
-
-无线电反馈
-
-Currency Converter
-
-货币换算 RON/EUR : 周三, 23 12 月.
-
-SoundCloud 播放列表
-
-新闻时事 星期三, 23 12 月 2026
-
-布加勒斯特讯 罗马尼亚财政部长亚历山德鲁·纳扎雷表示，2027年全年罗马尼亚预计将支付695亿列伊的债务利息，超过教育部的全部预算的数额。他还强调，坚持财政整顿的既定路线是对民众资金的一种尊重。据财政部长称，明年的工作重点是重启经济增长、支持投资、恢复购买力，同时缩减财政赤字。他表示：“我们的经济基…
-
-新闻时事 星期二, 22 12 月 2026
-
-布加勒斯特 罗马尼亚明年的预算草案设定了占GDP 5.3%的赤字目标， 预计经济增长率为1.9%， 重点在于控制经常性支出并优先发展投资。财政部正准备将该文件提交政府会议审议通过，但这取决于能否在审批流程中获得足够的签字。构成预算总体方向的规范性文件已经获得批准，其中包括自1月1日起将养老金和国家津…
-
-新闻时事 星期一, 21 12 月 2026
-
-布加勒斯特 37年前的1989年12月21日，罗马尼亚革命在布加勒斯特爆发。当时，共产主义政权组织了一场群众集会，试图谴责自12月17日起在罗马尼亚西部城市蒂米什瓦拉爆发的抗议活动。然而，尼古拉·齐奥塞斯库的讲话被现场群众的嘘声和抗议声打断。当天晚上，大批民众聚集在布加勒斯特市中心，并在那里筑起街垒…
-
-新闻时事 星期六, 19 12 月 2026
-
-布加勒斯特 罗马尼亚财政部最近宣布，穆迪评级机构认可罗马尼亚在削减预算赤字方面取得的进展，但维持对我国评级的负面展望。穆迪周五发布的信用评级更新报告中指出，财政整顿是罗马尼亚经济和银行业的优势所在，到2024年，预算赤字占GDP的比重从9.2%降至7.8%，并预计到2026年年底降至6%。然而，穆迪…
-
-新闻时事 星期五, 18 12 月 2026
-
-布鲁塞尔讯 罗马尼亚总统尼库绍尔·达恩（Nicușor Dan）周四在布鲁塞尔表示，俄罗斯目前无意结束与乌克兰的冲突。尼库绍尔·达恩在出席欧盟峰会后举行的记者会上还表示，明年上半年，他将把遏制他所谓的 “俄罗斯在罗马尼亚信息领域的影响” 列为首要任务之一。据罗马尼亚广播电台驻布鲁塞尔记者报道，欧盟成…
-
-新闻时事 星期四, 17 12 月 2026
-
-布加勒斯特讯 罗马尼亚政府计划在2027年继续实行财政紧缩政策。根据财政部周二晚公布并征求公众意见的一揽子财政措施草案，明年公共部门职工的基本工资和各项津贴将维持在今年12月的水平，儿童津贴也将保持不变。公共部门职工加班只能在90天内安排补休。不过，税后月收入不超过6000列伊（约合1123欧元）的…
-
-新闻时事 星期三, 16 12 月 2026
-
-布加勒斯特讯 据罗马尼亚总统府消息，罗马尼亚总统尼库绍尔·达恩（Nicușor Dan）将于周三晚在布鲁塞尔出席欧洲理事会会议。据欧洲理事会网站介绍，欧盟各国领导人将评估“一个欧洲，一个市场”议程的落实进展。该议程提出了一系列旨在增强欧盟竞争力、韧性和战略自主性的具体措施。当晚，欧盟各国领导人还将任…
-
-新闻时事 星期二, 15 12 月 2026
-
-布加勒斯特 罗马尼亚总统尼库索尔·丹和葡萄牙共和国总统安东尼奥·若泽·马丁斯·塞古罗访问了我国南部的卡拉卡尔军事基地，该基地驻扎着罗马尼亚、葡萄牙和北马其顿的军队。丹总统表示，罗马尼亚和葡萄牙的关系建立在共同的原则和价值观之上，北约东翼的威慑力取决于军事装备以及军队的协同作战能力。罗马尼亚是可靠的盟…
-
-Muzeul Național al Țăranului Român
-
-Liga Studentilor Romani din Strainatate - LSRS
-
-Modernism | The Leading Romanian Art Magazine Online
-
-Institului European din România
-
-Institutul Francez din România – Bucureşti
-
-Muzeul Național de Artă al României
-
-Radio Prague International
-
-Muzeul Național de Istorie a României
-
-Radio Canada International
-
-Muzeul Național al Satului „Dimitrie Gusti”
-
-Strona główna - English Section - polskieradio.pl
-
-creart - Centrul de Creație Artă și Tradiție al Municipiului Bucuresti
-
-BUCPRESS - știri din Cernăuți
-
-AIB | the trade association for international broadcasters
-
-News and current affairs from Germany and around the world
-
-Comunità radiotelevisiva italofona
-
-Zeno Media - The Everything Audio Company
-
-* Rador Radio România
-
-* Sala Radio & Orchestre și Coruri
-
-* 罗马尼亚国际广播电台网站利用规定与条件 * 频率 * 联系方式 * Politica Cookie * Politica de confidențialitate * Modifică Setările;)
-
-罗马尼亚国际广播电台 © 2026
-
-Str. General Berthelot, Nr. 60-64, RO-010165, București, România
-
-)
-
-) 搜索
-
-搜索
 
 
 ---
 ### 2026年12月12日
 
-*2026-12-12 11:16*
+*2026-12-12 11:16｜Nora Zainea（小玉）*
 
-) )
-
-<div align="center"><img src="https://www.rri.ro/wp-content/themes/rri/images/MagnifyingGlass.svg"></div>
-
-<div align="center"><img src="https://www.rri.ro/wp-content/themes/rri/images/List.svg"></div>
-
-首頁 » 现实时事 » 新闻时事 » 2026年12月12日
-
-布加勒斯特
+布加勒斯特 罗马尼亚政府发言人丹·卡尔布纳鲁表示，罗马尼亚已经完成经济合作与发展组织（OECD）25个委员会中 […]
 
 Nora Zainea（小玉） , 12.12.2026, 13:16
 
@@ -2872,233 +550,35 @@ Nora Zainea（小玉） , 12.12.2026, 13:16
 
 根据罗马尼亚国家统计局（INS）周五公布的数据，罗马尼亚10月份的平均税后月工资为5755列伊，约合1075欧元，较2026年9月份增长0.7%，同比增长4.8%。工资水平最高的行业是计算机编程及信息技术咨询服务业，平均净工资达到13135列伊，约合2460欧元；其次是原油和天然气开采业，平均净工资为11615列伊，约合2175欧元。工资涨幅最大的行业是计算机、电子及光学产品制造业，增长12.5%，其次是租赁及相关服务业。工资降幅最大的行业则是焦炭及石油精炼产品制造业。在公共部门，教育、公共行政、卫生和社会福利等领域的平均净工资均较上月略有增长。
 
-无线电反馈
-
-Currency Converter
-
-货币换算 RON/EUR : 周三, 23 12 月.
-
-SoundCloud 播放列表
-
-新闻时事 星期三, 23 12 月 2026
-
-布加勒斯特讯 罗马尼亚财政部长亚历山德鲁·纳扎雷表示，2027年全年罗马尼亚预计将支付695亿列伊的债务利息，超过教育部的全部预算的数额。他还强调，坚持财政整顿的既定路线是对民众资金的一种尊重。据财政部长称，明年的工作重点是重启经济增长、支持投资、恢复购买力，同时缩减财政赤字。他表示：“我们的经济基…
-
-新闻时事 星期二, 22 12 月 2026
-
-布加勒斯特 罗马尼亚明年的预算草案设定了占GDP 5.3%的赤字目标， 预计经济增长率为1.9%， 重点在于控制经常性支出并优先发展投资。财政部正准备将该文件提交政府会议审议通过，但这取决于能否在审批流程中获得足够的签字。构成预算总体方向的规范性文件已经获得批准，其中包括自1月1日起将养老金和国家津…
-
-新闻时事 星期一, 21 12 月 2026
-
-布加勒斯特 37年前的1989年12月21日，罗马尼亚革命在布加勒斯特爆发。当时，共产主义政权组织了一场群众集会，试图谴责自12月17日起在罗马尼亚西部城市蒂米什瓦拉爆发的抗议活动。然而，尼古拉·齐奥塞斯库的讲话被现场群众的嘘声和抗议声打断。当天晚上，大批民众聚集在布加勒斯特市中心，并在那里筑起街垒…
-
-新闻时事 星期六, 19 12 月 2026
-
-布加勒斯特 罗马尼亚财政部最近宣布，穆迪评级机构认可罗马尼亚在削减预算赤字方面取得的进展，但维持对我国评级的负面展望。穆迪周五发布的信用评级更新报告中指出，财政整顿是罗马尼亚经济和银行业的优势所在，到2024年，预算赤字占GDP的比重从9.2%降至7.8%，并预计到2026年年底降至6%。然而，穆迪…
-
-新闻时事 星期五, 18 12 月 2026
-
-布鲁塞尔讯 罗马尼亚总统尼库绍尔·达恩（Nicușor Dan）周四在布鲁塞尔表示，俄罗斯目前无意结束与乌克兰的冲突。尼库绍尔·达恩在出席欧盟峰会后举行的记者会上还表示，明年上半年，他将把遏制他所谓的 “俄罗斯在罗马尼亚信息领域的影响” 列为首要任务之一。据罗马尼亚广播电台驻布鲁塞尔记者报道，欧盟成…
-
-新闻时事 星期四, 17 12 月 2026
-
-布加勒斯特讯 罗马尼亚政府计划在2027年继续实行财政紧缩政策。根据财政部周二晚公布并征求公众意见的一揽子财政措施草案，明年公共部门职工的基本工资和各项津贴将维持在今年12月的水平，儿童津贴也将保持不变。公共部门职工加班只能在90天内安排补休。不过，税后月收入不超过6000列伊（约合1123欧元）的…
-
-新闻时事 星期三, 16 12 月 2026
-
-布加勒斯特讯 据罗马尼亚总统府消息，罗马尼亚总统尼库绍尔·达恩（Nicușor Dan）将于周三晚在布鲁塞尔出席欧洲理事会会议。据欧洲理事会网站介绍，欧盟各国领导人将评估“一个欧洲，一个市场”议程的落实进展。该议程提出了一系列旨在增强欧盟竞争力、韧性和战略自主性的具体措施。当晚，欧盟各国领导人还将任…
-
-新闻时事 星期二, 15 12 月 2026
-
-布加勒斯特 罗马尼亚总统尼库索尔·丹和葡萄牙共和国总统安东尼奥·若泽·马丁斯·塞古罗访问了我国南部的卡拉卡尔军事基地，该基地驻扎着罗马尼亚、葡萄牙和北马其顿的军队。丹总统表示，罗马尼亚和葡萄牙的关系建立在共同的原则和价值观之上，北约东翼的威慑力取决于军事装备以及军队的协同作战能力。罗马尼亚是可靠的盟…
-
-Muzeul Național al Țăranului Român
-
-Liga Studentilor Romani din Strainatate - LSRS
-
-Modernism | The Leading Romanian Art Magazine Online
-
-Institului European din România
-
-Institutul Francez din România – Bucureşti
-
-Muzeul Național de Artă al României
-
-Radio Prague International
-
-Muzeul Național de Istorie a României
-
-Radio Canada International
-
-Muzeul Național al Satului „Dimitrie Gusti”
-
-Strona główna - English Section - polskieradio.pl
-
-creart - Centrul de Creație Artă și Tradiție al Municipiului Bucuresti
-
-BUCPRESS - știri din Cernăuți
-
-AIB | the trade association for international broadcasters
-
-News and current affairs from Germany and around the world
-
-Comunità radiotelevisiva italofona
-
-Zeno Media - The Everything Audio Company
-
-* Rador Radio România
-
-* Sala Radio & Orchestre și Coruri
-
-* 罗马尼亚国际广播电台网站利用规定与条件 * 频率 * 联系方式 * Politica Cookie * Politica de confidențialitate * Modifică Setările;)
-
-罗马尼亚国际广播电台 © 2026
-
-Str. General Berthelot, Nr. 60-64, RO-010165, București, România
-
-)
-
-) 搜索
-
-搜索
-
 
 ---
 ### 2026年12月11日
 
-*2026-12-11 14:52*
+*2026-12-11 14:52｜Nora Zainea（小玉）*
 
-))
-
-<div align="center"><img src="https://www.rri.ro/wp-content/themes/rri/images/MagnifyingGlass.svg"></div>
-
-首頁 » 现实时事 » 新闻时事 » 2026年12月11日
-
-布加勒斯特
+布加勒斯特 罗马尼亚政府在周五召开的会议上批准一项紧急政令草案，授权地方政府根据7.3%的通货膨胀率，自主决定 […]
 
 Nora Zainea（小玉） , 11.12.2026, 16:52
 
 罗马尼亚政府在周五召开的会议上批准一项紧急政令草案，授权地方政府根据7.3%的通货膨胀率，自主决定是否对地方税费进行指数化调整。该政令的初始草案曾规定，地方政府必须上调相关税费，但由于引发公众批评，政府随后撤回了这一版本。目前，财政部正在拟定的新版本可能赋予各市政府更大的自主权，使其能够自行决定明年的地方税费标准。另一方面，在周四举行的内阁会议上，尼库莱斯库政府决定延长面向低收入家庭的电子电费补贴计划。政府发言人丹·卡尔布纳鲁表示，该项电费补贴政策将持续实施至明年年底。此外，在1月、2月和3月期间，补贴金额将提高一倍。
 
-XXX
-
 罗马尼亚总理卢卡·尼库莱斯库向以色列新任总理加迪·艾森科特表示祝贺。尼库莱斯库在社交平台X上写道：“我期待与您进行密切合作，进一步深化两国之间的合作关系，并巩固两国人民之间长期以来的友谊与联系。”加迪·艾森科特曾是一名职业军人，并于2015年至2019年期间担任过以色列国防军总参谋长。如今，他从以色列历史上最右翼的政府手中接过执政权。此前的政府由本雅明·内塔尼亚胡领导，其中甚至包括极右翼政治人物。就任后，艾森科特承诺将改变以色列的发展方向，并作出努力弥合内塔尼亚胡执政期间以色列社会日益加深的分歧。在国家安全问题上，艾森科特与内塔尼亚胡持有一些相似观点，但双方也存在若干重大分歧。艾森科特将哈马斯和伊朗视为以色列面临的根本性威胁，但与前任领导人不同的是，他认为制定冲突结束后的战略同样至关重要。在国内政策方面，新任总理承诺说，将成立一个调查委员会，既要调查三年前哈马斯袭击事件发生的原因及相关责任，也要结束本雅明·内塔尼亚胡备受争议的司法改革政策。
 
 罗马尼亚国防部长拉杜·奥普雷亚周四在布加勒斯特会见了美国洛克希德·马丁公司的代表。双方就F-16型战斗机的现代化改造与维护、F-35型战斗机采购项目相关的工业合作，以及HIMARS高机动性火箭炮系统和“爱国者”防空系统所需弹药及装备的交付问题进行了讨论。根据国防部发布的一份声明，奥普雷亚强调，应充分利用罗马尼亚国防工业的能力，参与F-16战斗机的现代化改造工作。他再次表示，希望罗马尼亚企业能够参与洛克希德·马丁公司的生产项目及供应链建设，从而长期提升和保障罗马尼亚武装部队的作战能力。此外，罗马尼亚还成为了欧洲首个启动“特里顿”自主水下系统生产的国家。该系统是全球最先进的海上无人监测设备之一，专门用于海上无人系统的探测与监控。康斯坦察国家海港管理局已与美国制造商Ocean Aero签署合同，采购首批四套无人系统。从明年开始，这些设备将在米迪亚港投入生产。
-
-无线电反馈
-
-Currency Converter
-
-货币换算 RON/EUR : 周三, 23 12 月.
-
-SoundCloud 播放列表
-
-新闻时事 星期三, 23 12 月 2026
-
-布加勒斯特讯 罗马尼亚财政部长亚历山德鲁·纳扎雷表示，2027年全年罗马尼亚预计将支付695亿列伊的债务利息，超过教育部的全部预算的数额。他还强调，坚持财政整顿的既定路线是对民众资金的一种尊重。据财政部长称，明年的工作重点是重启经济增长、支持投资、恢复购买力，同时缩减财政赤字。他表示：“我们的经济基…
-
-新闻时事 星期二, 22 12 月 2026
-
-布加勒斯特 罗马尼亚明年的预算草案设定了占GDP 5.3%的赤字目标， 预计经济增长率为1.9%， 重点在于控制经常性支出并优先发展投资。财政部正准备将该文件提交政府会议审议通过，但这取决于能否在审批流程中获得足够的签字。构成预算总体方向的规范性文件已经获得批准，其中包括自1月1日起将养老金和国家津…
-
-新闻时事 星期一, 21 12 月 2026
-
-布加勒斯特 37年前的1989年12月21日，罗马尼亚革命在布加勒斯特爆发。当时，共产主义政权组织了一场群众集会，试图谴责自12月17日起在罗马尼亚西部城市蒂米什瓦拉爆发的抗议活动。然而，尼古拉·齐奥塞斯库的讲话被现场群众的嘘声和抗议声打断。当天晚上，大批民众聚集在布加勒斯特市中心，并在那里筑起街垒…
-
-新闻时事 星期六, 19 12 月 2026
-
-布加勒斯特 罗马尼亚财政部最近宣布，穆迪评级机构认可罗马尼亚在削减预算赤字方面取得的进展，但维持对我国评级的负面展望。穆迪周五发布的信用评级更新报告中指出，财政整顿是罗马尼亚经济和银行业的优势所在，到2024年，预算赤字占GDP的比重从9.2%降至7.8%，并预计到2026年年底降至6%。然而，穆迪…
-
-新闻时事 星期五, 18 12 月 2026
-
-布鲁塞尔讯 罗马尼亚总统尼库绍尔·达恩（Nicușor Dan）周四在布鲁塞尔表示，俄罗斯目前无意结束与乌克兰的冲突。尼库绍尔·达恩在出席欧盟峰会后举行的记者会上还表示，明年上半年，他将把遏制他所谓的 “俄罗斯在罗马尼亚信息领域的影响” 列为首要任务之一。据罗马尼亚广播电台驻布鲁塞尔记者报道，欧盟成…
-
-新闻时事 星期四, 17 12 月 2026
-
-布加勒斯特讯 罗马尼亚政府计划在2027年继续实行财政紧缩政策。根据财政部周二晚公布并征求公众意见的一揽子财政措施草案，明年公共部门职工的基本工资和各项津贴将维持在今年12月的水平，儿童津贴也将保持不变。公共部门职工加班只能在90天内安排补休。不过，税后月收入不超过6000列伊（约合1123欧元）的…
-
-新闻时事 星期三, 16 12 月 2026
-
-布加勒斯特讯 据罗马尼亚总统府消息，罗马尼亚总统尼库绍尔·达恩（Nicușor Dan）将于周三晚在布鲁塞尔出席欧洲理事会会议。据欧洲理事会网站介绍，欧盟各国领导人将评估“一个欧洲，一个市场”议程的落实进展。该议程提出了一系列旨在增强欧盟竞争力、韧性和战略自主性的具体措施。当晚，欧盟各国领导人还将任…
-
-新闻时事 星期二, 15 12 月 2026
-
-布加勒斯特 罗马尼亚总统尼库索尔·丹和葡萄牙共和国总统安东尼奥·若泽·马丁斯·塞古罗访问了我国南部的卡拉卡尔军事基地，该基地驻扎着罗马尼亚、葡萄牙和北马其顿的军队。丹总统表示，罗马尼亚和葡萄牙的关系建立在共同的原则和价值观之上，北约东翼的威慑力取决于军事装备以及军队的协同作战能力。罗马尼亚是可靠的盟…
-
-Muzeul Național al Țăranului Român
-
-Liga Studentilor Romani din Strainatate - LSRS
-
-Modernism | The Leading Romanian Art Magazine Online
-
-Institului European din România
-
-Institutul Francez din România – Bucureşti
-
-Muzeul Național de Artă al României
-
-Radio Prague International
-
-Muzeul Național de Istorie a României
-
-Radio Canada International
-
-Muzeul Național al Satului „Dimitrie Gusti”
-
-Strona główna - English Section - polskieradio.pl
-
-creart - Centrul de Creație Artă și Tradiție al Municipiului Bucuresti
-
-BUCPRESS - știri din Cernăuți
-
-AIB | the trade association for international broadcasters
-
-News and current affairs from Germany and around the world
-
-Comunità radiotelevisiva italofona
-
-Zeno Media - The Everything Audio Company
-
-* Rador Radio România
-
-* Sala Radio & Orchestre și Coruri
-
-* 罗马尼亚国际广播电台网站利用规定与条件 * 频率 * 联系方式 * Politica Cookie * Politica de confidențialitate * Modifică Setările;)
-
-罗马尼亚国际广播电台 © 2026
-
-Str. General Berthelot, Nr. 60-64, RO-010165, București, România
-
-)
-
-) 搜索
-
-搜索
 
 
 ---
 ### 2026年12月9日
 
-*2026-12-09 09:58*
+*2026-12-09 09:58｜更新：2026-12-09 14:54｜Irina Ivașcu （逸雪）*
 
-) )
-
-<div align="center"><img src="https://www.rri.ro/wp-content/themes/rri/images/MagnifyingGlass.svg"></div>
-
-<div align="center"><img src="https://www.rri.ro/wp-content/themes/rri/images/List.svg"></div>
-
-首頁 » 现实时事 » 新闻时事 » 2026年12月9日
+布加勒斯特讯 罗马尼亚将重新在《税法》中引入根据通胀率调整地方税费的机制，但明年各地方政府可自行决定是否按这一 […]
 
 罗马尼亚将重新在《税法》中引入根据通胀率调整地方税费的机制，但明年各地方政府可自行决定是否按这一机制上调税费。
 
 Irina Ivașcu （逸雪） , 09.12.2026, 11:58
 
-布加勒斯特讯
-
 罗马尼亚将重新在《税法》中引入根据通胀率调整地方税费的机制，但明年各地方政府可自行决定是否按这一机制上调税费。罗马尼亚财政部在与地方政府代表进行磋商后公布了这一消息。双方还商定，2026年已经大幅上调的税种将不再纳入新一轮统一调整的范围。此前，按市场价值征收房产税的计划推迟实施，加之国家经济复苏计划经过多次修改，现行法律对明年的税费调整缺乏明确规定。罗财政部此前曾出台一项法令，规定所有地方税费统一上调7.3%，但遭到全国大多数市镇政府的反对，随后撤回了这项法令。
-
-布鲁塞尔讯
 
 欧洲议会周三公布的今年秋季“欧洲晴雨表”民调结果显示，在欧盟27个成员国中，罗马尼亚公民最不认同欧盟有必要在能源、国防和技术等战略领域减少对其它国家的依赖。对于将遵守法治和民主原则作为获得欧盟资金的条件，罗公民的支持率也最低。71%的罗马尼亚受访者认为，欧盟在上述战略领域减少对其它国家的依赖很重要，26%的受访者则认为这并不重要。罗马尼亚受访者中持肯定态度的比例在欧盟27国中最低，而欧盟平均水平为87%。此次调查于2026年9月24日至10月18日在欧盟全部27个成员国进行。
 
@@ -3106,343 +586,47 @@ Irina Ivașcu （逸雪） , 09.12.2026, 11:58
 
 罗马尼亚导演克里斯蒂安·蒙久（Cristian Mungiu）周三在布鲁塞尔出席其最新影片《峡湾》（Fjord）在比利时的上映活动。该片荣获今年戛纳国际电影节金棕榈奖。据罗马尼亚文化研究院介绍，活动将以与影片有关的摄影展和一本介绍导演外祖母的图书推介会拉开序幕，随后举行签名活动并放映影片。活动最后，导演将与观众交流并回答提问。本周一，《峡湾》获得美国金球奖最佳剧情片和最佳非英语影片两项提名，影片的两位主演塞巴斯蒂安·斯坦（Sebastian Stan）和雷娜特·赖因斯韦（Renate Reinsve）也分别获得最佳男主角和最佳女主角提名。《峡湾》也是罗马尼亚选送角逐奥斯卡奖的影片。
 
-逸雪（翻译）
-
-无线电反馈
-
-Currency Converter
-
-货币换算 RON/EUR : 周三, 23 12 月.
-
-SoundCloud 播放列表
-
-新闻时事 星期三, 23 12 月 2026
-
-布加勒斯特讯 罗马尼亚财政部长亚历山德鲁·纳扎雷表示，2027年全年罗马尼亚预计将支付695亿列伊的债务利息，超过教育部的全部预算的数额。他还强调，坚持财政整顿的既定路线是对民众资金的一种尊重。据财政部长称，明年的工作重点是重启经济增长、支持投资、恢复购买力，同时缩减财政赤字。他表示：“我们的经济基…
-
-新闻时事 星期二, 22 12 月 2026
-
-布加勒斯特 罗马尼亚明年的预算草案设定了占GDP 5.3%的赤字目标， 预计经济增长率为1.9%， 重点在于控制经常性支出并优先发展投资。财政部正准备将该文件提交政府会议审议通过，但这取决于能否在审批流程中获得足够的签字。构成预算总体方向的规范性文件已经获得批准，其中包括自1月1日起将养老金和国家津…
-
-新闻时事 星期一, 21 12 月 2026
-
-布加勒斯特 37年前的1989年12月21日，罗马尼亚革命在布加勒斯特爆发。当时，共产主义政权组织了一场群众集会，试图谴责自12月17日起在罗马尼亚西部城市蒂米什瓦拉爆发的抗议活动。然而，尼古拉·齐奥塞斯库的讲话被现场群众的嘘声和抗议声打断。当天晚上，大批民众聚集在布加勒斯特市中心，并在那里筑起街垒…
-
-新闻时事 星期六, 19 12 月 2026
-
-布加勒斯特 罗马尼亚财政部最近宣布，穆迪评级机构认可罗马尼亚在削减预算赤字方面取得的进展，但维持对我国评级的负面展望。穆迪周五发布的信用评级更新报告中指出，财政整顿是罗马尼亚经济和银行业的优势所在，到2024年，预算赤字占GDP的比重从9.2%降至7.8%，并预计到2026年年底降至6%。然而，穆迪…
-
-新闻时事 星期五, 18 12 月 2026
-
-布鲁塞尔讯 罗马尼亚总统尼库绍尔·达恩（Nicușor Dan）周四在布鲁塞尔表示，俄罗斯目前无意结束与乌克兰的冲突。尼库绍尔·达恩在出席欧盟峰会后举行的记者会上还表示，明年上半年，他将把遏制他所谓的 “俄罗斯在罗马尼亚信息领域的影响” 列为首要任务之一。据罗马尼亚广播电台驻布鲁塞尔记者报道，欧盟成…
-
-新闻时事 星期四, 17 12 月 2026
-
-布加勒斯特讯 罗马尼亚政府计划在2027年继续实行财政紧缩政策。根据财政部周二晚公布并征求公众意见的一揽子财政措施草案，明年公共部门职工的基本工资和各项津贴将维持在今年12月的水平，儿童津贴也将保持不变。公共部门职工加班只能在90天内安排补休。不过，税后月收入不超过6000列伊（约合1123欧元）的…
-
-新闻时事 星期三, 16 12 月 2026
-
-布加勒斯特讯 据罗马尼亚总统府消息，罗马尼亚总统尼库绍尔·达恩（Nicușor Dan）将于周三晚在布鲁塞尔出席欧洲理事会会议。据欧洲理事会网站介绍，欧盟各国领导人将评估“一个欧洲，一个市场”议程的落实进展。该议程提出了一系列旨在增强欧盟竞争力、韧性和战略自主性的具体措施。当晚，欧盟各国领导人还将任…
-
-新闻时事 星期二, 15 12 月 2026
-
-布加勒斯特 罗马尼亚总统尼库索尔·丹和葡萄牙共和国总统安东尼奥·若泽·马丁斯·塞古罗访问了我国南部的卡拉卡尔军事基地，该基地驻扎着罗马尼亚、葡萄牙和北马其顿的军队。丹总统表示，罗马尼亚和葡萄牙的关系建立在共同的原则和价值观之上，北约东翼的威慑力取决于军事装备以及军队的协同作战能力。罗马尼亚是可靠的盟…
-
-Muzeul Național al Țăranului Român
-
-Liga Studentilor Romani din Strainatate - LSRS
-
-Modernism | The Leading Romanian Art Magazine Online
-
-Institului European din România
-
-Institutul Francez din România – Bucureşti
-
-Muzeul Național de Artă al României
-
-Radio Prague International
-
-Muzeul Național de Istorie a României
-
-Radio Canada International
-
-Muzeul Național al Satului „Dimitrie Gusti”
-
-Strona główna - English Section - polskieradio.pl
-
-creart - Centrul de Creație Artă și Tradiție al Municipiului Bucuresti
-
-BUCPRESS - știri din Cernăuți
-
-AIB | the trade association for international broadcasters
-
-News and current affairs from Germany and around the world
-
-Comunità radiotelevisiva italofona
-
-Zeno Media - The Everything Audio Company
-
-* Rador Radio România
-
-* Sala Radio & Orchestre și Coruri
-
-* 罗马尼亚国际广播电台网站利用规定与条件 * 频率 * 联系方式 * Politica Cookie * Politica de confidențialitate * Modifică Setările;)
-
-罗马尼亚国际广播电台 © 2026
-
-Str. General Berthelot, Nr. 60-64, RO-010165, București, România
-
-)
-
-) 搜索
-
-搜索
-
 
 ---
 ### 2026年12月8日：新闻
 
-*2026-12-08 14:23*
+*2026-12-08 14:23｜Roxana Ribu (洛河)*
 
-))
-
-<div align="center"><img src="https://www.rri.ro/wp-content/themes/rri/images/MagnifyingGlass.svg"></div>
-
-首頁 » 现实时事 » 新闻时事 » 2026年12月8日：新闻
+布加勒斯特 罗马尼亚驻美国大使安德烈·穆拉鲁周一宣布辞职。他在脸书上写道：“能够为我的国家服务，尤其是在与最重 […]
 
 罗马尼亚驻美国大使安德烈·穆拉鲁周一宣布辞职。他在脸书上写道：“能够为我的国家服务，尤其是在与最重要的战略伙伴、世界最强大的军事和经济强国——美国的关系方面，我深感荣幸。我人生中的一个重要篇章即将结束。但我对罗马尼亚及其与美国关系的承诺不会改变。”
 
 Roxana Ribu (洛河) , 08.12.2026, 16:23
 
-布加勒斯特
-
 罗马尼亚驻美国大使安德烈·穆拉鲁周一宣布辞职。他在脸书上写道：“能够为我的国家服务，尤其是在与最重要的战略伙伴、世界最强大的军事和经济强国——美国的关系方面，我深感荣幸。我人生中的一个重要篇章即将结束。但我对罗马尼亚及其与美国关系的承诺不会改变。”他表示，他是在一段艰难时期履行职责的，在他上任仅几个月后，罗马尼亚邻国乌克兰就爆发了战争，随之而来的是重大的政治变革和国际秩序的深刻转变，这要求大使馆保持清醒的头脑、坚韧的意志和冷静的头脑。安德烈·穆拉鲁于2021年被前总统克劳斯·约翰尼斯任命为驻美国大使，并在华盛顿任职五年半，超过了通常的四年任期。
-
-巴黎
 
 罗马尼亚总理卢卡·尼古列斯库周一在巴黎与经合组织秘书长马蒂亚斯·科尔曼讨论了罗马尼亚加入经济合作与发展组织进程的最新进展和前景，以期罗马尼亚能够尽快加入该组织。罗马尼亚目前正处于加入进程的最后阶段。该进程于2022年启动，由尼古列斯库本人在担任外交部国务秘书期间负责协调。罗马尼亚广播电台驻巴黎记者报道称，从技术层面讲，布加勒斯特已获得经合组织各专门委员会25项必要批准中的24项。最终决定仍需经均为世界最强大的经济体38个成员国一致同意。专家指出，加入经合组织将有助于吸引更多外国投资，以更优惠的利率从国际市场获得贷款，实现行政现代化，并提升国际影响力。
 
-基希讷乌
-
 据基希讷乌媒体报道，摩尔多瓦内政部长丹妮拉·米萨伊尔-尼奇廷宣布，前苏联加盟共和国前总理尤里·莱安卡将被列入国际通缉名单。“上周，所有相关文件已提交国际刑警组织，等待列入国际通缉名单。最终决定权在国际刑警组织。莱安卡先生同时也是罗马尼亚公民，罗马尼亚当局在收到国际刑警组织的通知后，将立即进行审查并做出决定。” 内政部长还指出，一家法院的判决将得到执行，但也不排除上诉”。莱安卡在2013年至2015年期间担任基希讷乌政府首脑，因为一家由亲俄寡头伊兰·索尔控制的公司谋取利益而获得共和国首都国际机场49年的特许经营权，被判处六年监禁， 不过当今他逃到国外。机场于 2023 年 3 月返回国家财产。莱安卡表示，他正在布加勒斯特，并否认了这些指控。他宣布：“通过我的律师，我正式通知司法部和罗马尼亚警方，一旦摩尔多瓦共和国提出请求，我将立即向罗马尼亚当局投降”。
-
-无线电反馈
-
-Currency Converter
-
-货币换算 RON/EUR : 周三, 23 12 月.
-
-SoundCloud 播放列表
-
-新闻时事 星期三, 23 12 月 2026
-
-布加勒斯特讯 罗马尼亚财政部长亚历山德鲁·纳扎雷表示，2027年全年罗马尼亚预计将支付695亿列伊的债务利息，超过教育部的全部预算的数额。他还强调，坚持财政整顿的既定路线是对民众资金的一种尊重。据财政部长称，明年的工作重点是重启经济增长、支持投资、恢复购买力，同时缩减财政赤字。他表示：“我们的经济基…
-
-新闻时事 星期二, 22 12 月 2026
-
-布加勒斯特 罗马尼亚明年的预算草案设定了占GDP 5.3%的赤字目标， 预计经济增长率为1.9%， 重点在于控制经常性支出并优先发展投资。财政部正准备将该文件提交政府会议审议通过，但这取决于能否在审批流程中获得足够的签字。构成预算总体方向的规范性文件已经获得批准，其中包括自1月1日起将养老金和国家津…
-
-新闻时事 星期一, 21 12 月 2026
-
-布加勒斯特 37年前的1989年12月21日，罗马尼亚革命在布加勒斯特爆发。当时，共产主义政权组织了一场群众集会，试图谴责自12月17日起在罗马尼亚西部城市蒂米什瓦拉爆发的抗议活动。然而，尼古拉·齐奥塞斯库的讲话被现场群众的嘘声和抗议声打断。当天晚上，大批民众聚集在布加勒斯特市中心，并在那里筑起街垒…
-
-新闻时事 星期六, 19 12 月 2026
-
-布加勒斯特 罗马尼亚财政部最近宣布，穆迪评级机构认可罗马尼亚在削减预算赤字方面取得的进展，但维持对我国评级的负面展望。穆迪周五发布的信用评级更新报告中指出，财政整顿是罗马尼亚经济和银行业的优势所在，到2024年，预算赤字占GDP的比重从9.2%降至7.8%，并预计到2026年年底降至6%。然而，穆迪…
-
-新闻时事 星期五, 18 12 月 2026
-
-布鲁塞尔讯 罗马尼亚总统尼库绍尔·达恩（Nicușor Dan）周四在布鲁塞尔表示，俄罗斯目前无意结束与乌克兰的冲突。尼库绍尔·达恩在出席欧盟峰会后举行的记者会上还表示，明年上半年，他将把遏制他所谓的 “俄罗斯在罗马尼亚信息领域的影响” 列为首要任务之一。据罗马尼亚广播电台驻布鲁塞尔记者报道，欧盟成…
-
-新闻时事 星期四, 17 12 月 2026
-
-布加勒斯特讯 罗马尼亚政府计划在2027年继续实行财政紧缩政策。根据财政部周二晚公布并征求公众意见的一揽子财政措施草案，明年公共部门职工的基本工资和各项津贴将维持在今年12月的水平，儿童津贴也将保持不变。公共部门职工加班只能在90天内安排补休。不过，税后月收入不超过6000列伊（约合1123欧元）的…
-
-新闻时事 星期三, 16 12 月 2026
-
-布加勒斯特讯 据罗马尼亚总统府消息，罗马尼亚总统尼库绍尔·达恩（Nicușor Dan）将于周三晚在布鲁塞尔出席欧洲理事会会议。据欧洲理事会网站介绍，欧盟各国领导人将评估“一个欧洲，一个市场”议程的落实进展。该议程提出了一系列旨在增强欧盟竞争力、韧性和战略自主性的具体措施。当晚，欧盟各国领导人还将任…
-
-新闻时事 星期二, 15 12 月 2026
-
-布加勒斯特 罗马尼亚总统尼库索尔·丹和葡萄牙共和国总统安东尼奥·若泽·马丁斯·塞古罗访问了我国南部的卡拉卡尔军事基地，该基地驻扎着罗马尼亚、葡萄牙和北马其顿的军队。丹总统表示，罗马尼亚和葡萄牙的关系建立在共同的原则和价值观之上，北约东翼的威慑力取决于军事装备以及军队的协同作战能力。罗马尼亚是可靠的盟…
-
-Muzeul Național al Țăranului Român
-
-Liga Studentilor Romani din Strainatate - LSRS
-
-Modernism | The Leading Romanian Art Magazine Online
-
-Institului European din România
-
-Institutul Francez din România – Bucureşti
-
-Muzeul Național de Artă al României
-
-Radio Prague International
-
-Muzeul Național de Istorie a României
-
-Radio Canada International
-
-Muzeul Național al Satului „Dimitrie Gusti”
-
-Strona główna - English Section - polskieradio.pl
-
-creart - Centrul de Creație Artă și Tradiție al Municipiului Bucuresti
-
-BUCPRESS - știri din Cernăuți
-
-AIB | the trade association for international broadcasters
-
-News and current affairs from Germany and around the world
-
-Comunità radiotelevisiva italofona
-
-Zeno Media - The Everything Audio Company
-
-* Rador Radio România
-
-* Sala Radio & Orchestre și Coruri
-
-* 罗马尼亚国际广播电台网站利用规定与条件 * 频率 * 联系方式 * Politica Cookie * Politica de confidențialitate * Modifică Setările;)
-
-罗马尼亚国际广播电台 © 2026
-
-Str. General Berthelot, Nr. 60-64, RO-010165, București, România
-
-)
-
-) 搜索
-
-搜索
 
 
 ---
 ### 2026年12月6日：新闻
 
-*2026-12-06 17:48*
+*2026-12-06 17:48｜Xuebin Burican (学斌)*
 
-) )
+布加勒斯特 每年的12月6日基督徒们庆祝圣尼古拉斯节，他是最受欢迎的圣人之一，与他相关的还有给孩子们送礼物的传 […]
 
-<div align="center"><img src="https://www.rri.ro/wp-content/themes/rri/images/MagnifyingGlass.svg"></div>
-
-<div align="center"><img src="https://www.rri.ro/wp-content/themes/rri/images/List.svg"></div>
-
-首頁 » 现实时事 » 新闻时事 » 2026年12月6日：新闻
-
-布加勒斯特
-
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/Sf-Iearh-Nicolae-foto-M-Chirita-RRI.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/Sf-Iearh-Nicolae-foto-M-Chirita-RRI.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月6日：新闻</em></p>
 
 Xuebin Burican (学斌) , 06.12.2026, 19:48
 
 每年的12月6日基督徒们庆祝圣尼古拉斯节，他是最受欢迎的圣人之一，与他相关的还有给孩子们送礼物的传统。在罗马尼亚，今天有近80万人庆祝他们的圣名日。圣尼古拉斯是公元4世纪初米拉（今土耳其德姆雷市）的一位主教。他非常慷慨，总是默默地帮助有需要的人，以至于受助者都不知道帮助的来源。因此，孩子们期待圣诞老人在12月6日早上把礼物放在鞋子里送来的传统就此形成。圣尼古拉斯的遗物保存在意大利巴里，而他的手自16世纪以来就被安放在布加勒斯特的新圣乔治教堂。
 
-雅典
-
 罗马尼亚财政部长亚历山德鲁·纳扎雷表示，罗马尼亚必须更加积极地参与制定欧盟经济和金融方向的欧洲对话。他认为，布加勒斯特不仅要关注欧洲的发展动态，更要参与塑造这些动态。12月3日至5日，纳扎雷部长随罗马尼亚总理卢卡·尼古列斯库代表团访问雅典，并与希腊总统、法国、意大利和希腊的财政部长以及欧洲主要中央银行的代表举行了会晤。纳扎雷在脸书上发文称，参与此类讨论能够增强罗马尼亚的影响力、谈判能力，并有助于维护其经济利益。他相信，罗马尼亚在欧洲决策层中的地位需要通过持续对话、伙伴关系和令人信服的论据来赢得。
 
 罗马尼亚卫生部长亚历山德鲁·罗戈贝特宣布，罗马尼亚为罕见病患者提供诊断和治疗的医院网络将新增7个医疗中心。这些新中心分别位于克卢日-纳波卡、蒂米什瓦拉、克拉约瓦、布拉索夫、扎勒乌、米耶尔库雷亚-丘克和布加勒斯特，将能够接收重症肌无力、法布里病、视神经脊髓炎等罕见病患者。相关立法修正案由卫生部与国家医疗保险机构共同制定。此外，卫生部正准备引入针对罕见病的创新疗法，这些疗法将于年底前纳入医保报销药品清单。
-
-无线电反馈
-
-Currency Converter
-
-货币换算 RON/EUR : 周三, 23 12 月.
-
-SoundCloud 播放列表
-
-新闻时事 星期三, 23 12 月 2026
-
-布加勒斯特讯 罗马尼亚财政部长亚历山德鲁·纳扎雷表示，2027年全年罗马尼亚预计将支付695亿列伊的债务利息，超过教育部的全部预算的数额。他还强调，坚持财政整顿的既定路线是对民众资金的一种尊重。据财政部长称，明年的工作重点是重启经济增长、支持投资、恢复购买力，同时缩减财政赤字。他表示：“我们的经济基…
-
-新闻时事 星期二, 22 12 月 2026
-
-布加勒斯特 罗马尼亚明年的预算草案设定了占GDP 5.3%的赤字目标， 预计经济增长率为1.9%， 重点在于控制经常性支出并优先发展投资。财政部正准备将该文件提交政府会议审议通过，但这取决于能否在审批流程中获得足够的签字。构成预算总体方向的规范性文件已经获得批准，其中包括自1月1日起将养老金和国家津…
-
-新闻时事 星期一, 21 12 月 2026
-
-布加勒斯特 37年前的1989年12月21日，罗马尼亚革命在布加勒斯特爆发。当时，共产主义政权组织了一场群众集会，试图谴责自12月17日起在罗马尼亚西部城市蒂米什瓦拉爆发的抗议活动。然而，尼古拉·齐奥塞斯库的讲话被现场群众的嘘声和抗议声打断。当天晚上，大批民众聚集在布加勒斯特市中心，并在那里筑起街垒…
-
-新闻时事 星期六, 19 12 月 2026
-
-布加勒斯特 罗马尼亚财政部最近宣布，穆迪评级机构认可罗马尼亚在削减预算赤字方面取得的进展，但维持对我国评级的负面展望。穆迪周五发布的信用评级更新报告中指出，财政整顿是罗马尼亚经济和银行业的优势所在，到2024年，预算赤字占GDP的比重从9.2%降至7.8%，并预计到2026年年底降至6%。然而，穆迪…
-
-新闻时事 星期五, 18 12 月 2026
-
-布鲁塞尔讯 罗马尼亚总统尼库绍尔·达恩（Nicușor Dan）周四在布鲁塞尔表示，俄罗斯目前无意结束与乌克兰的冲突。尼库绍尔·达恩在出席欧盟峰会后举行的记者会上还表示，明年上半年，他将把遏制他所谓的 “俄罗斯在罗马尼亚信息领域的影响” 列为首要任务之一。据罗马尼亚广播电台驻布鲁塞尔记者报道，欧盟成…
-
-新闻时事 星期四, 17 12 月 2026
-
-布加勒斯特讯 罗马尼亚政府计划在2027年继续实行财政紧缩政策。根据财政部周二晚公布并征求公众意见的一揽子财政措施草案，明年公共部门职工的基本工资和各项津贴将维持在今年12月的水平，儿童津贴也将保持不变。公共部门职工加班只能在90天内安排补休。不过，税后月收入不超过6000列伊（约合1123欧元）的…
-
-新闻时事 星期三, 16 12 月 2026
-
-布加勒斯特讯 据罗马尼亚总统府消息，罗马尼亚总统尼库绍尔·达恩（Nicușor Dan）将于周三晚在布鲁塞尔出席欧洲理事会会议。据欧洲理事会网站介绍，欧盟各国领导人将评估“一个欧洲，一个市场”议程的落实进展。该议程提出了一系列旨在增强欧盟竞争力、韧性和战略自主性的具体措施。当晚，欧盟各国领导人还将任…
-
-新闻时事 星期二, 15 12 月 2026
-
-布加勒斯特 罗马尼亚总统尼库索尔·丹和葡萄牙共和国总统安东尼奥·若泽·马丁斯·塞古罗访问了我国南部的卡拉卡尔军事基地，该基地驻扎着罗马尼亚、葡萄牙和北马其顿的军队。丹总统表示，罗马尼亚和葡萄牙的关系建立在共同的原则和价值观之上，北约东翼的威慑力取决于军事装备以及军队的协同作战能力。罗马尼亚是可靠的盟…
-
-Muzeul Național al Țăranului Român
-
-Liga Studentilor Romani din Strainatate - LSRS
-
-Modernism | The Leading Romanian Art Magazine Online
-
-Institului European din România
-
-Institutul Francez din România – Bucureşti
-
-Muzeul Național de Artă al României
-
-Radio Prague International
-
-Muzeul Național de Istorie a României
-
-Radio Canada International
-
-Muzeul Național al Satului „Dimitrie Gusti”
-
-Strona główna - English Section - polskieradio.pl
-
-creart - Centrul de Creație Artă și Tradiție al Municipiului Bucuresti
-
-BUCPRESS - știri din Cernăuți
-
-AIB | the trade association for international broadcasters
-
-News and current affairs from Germany and around the world
-
-Comunità radiotelevisiva italofona
-
-Zeno Media - The Everything Audio Company
-
-* Rador Radio România
-
-* Sala Radio & Orchestre și Coruri
-
-* 罗马尼亚国际广播电台网站利用规定与条件 * 频率 * 联系方式 * Politica Cookie * Politica de confidențialitate * Modifică Setările;)
-
-罗马尼亚国际广播电台 © 2026
-
-Str. General Berthelot, Nr. 60-64, RO-010165, București, România
-
-)
-
-) 搜索
-
-搜索
 
 
 ---
 ### 2026年12月23日：从难民中转国到第二故乡
 
-*2026-12-23 08:07*
-
-))
-
-首頁 » 现实时事 » 时事述评 » 2026年12月23日：从难民中转国到第二故乡
+*2026-12-23 08:07｜Radio România Internațional*
 
 联合国难民署驻罗马尼亚代表帕布罗·萨帕塔表示，罗马尼亚不再仅仅是一个中转国，而是已成为难民的最终目的地国，约有20万5千名逃离战火的人在这里找到了新家。
 
@@ -3454,113 +638,13 @@ Radio România Internațional , 23.12.2026, 10:07
 
 联合国难民署驻罗马尼亚代表帕布罗·萨帕塔还表示，全球范围内有超过4000万名难民和另外1亿18千万流离失所者，而这是一个巨大的数字，世界不应该对此习以为常。巴勃罗·萨帕塔特别肯定了近年来位于罗马尼亚西部蒂米什瓦拉的紧急过境中心所发挥的作用，该中心自2009年成立以来，已为超过8000名难民提供了临时庇护。
 
-无线电反馈
-
-Currency Converter
-
-货币换算 RON/EUR : 周三, 23 12 月.
-
-SoundCloud 播放列表
-
-时事述评 星期二, 22 12 月 2026
-
-罗马尼亚反共革命至今已过去37年，这场革命始于我国西部的蒂米什瓦拉市。在东欧共产主义政权崩溃以及罗马尼亚民众对生活水平极度不满的背景下，事态迅速爆发，并迅速演变为席卷全国多个城市的反抗独裁统治的起义。这场革命的导火索始于蒂米什瓦拉，起因是当地民众声援改革宗牧师拉斯洛·托克什，当局企图将他驱逐到其他地…
-
-时事述评 星期一, 21 12 月 2026
-
-罗马尼亚东部的安全局势持续承受压力，此前我国领海和领空接连发生多起事件，促使当局采取额外的监控措施。周日，罗马尼亚东部边境再次进入警戒状态。一架无人机侵入罗马尼亚国家领空，出现在黑海上空，随后被罗马尼亚空军的一架F-16战斗机击落。罗马尼亚国防部宣布，在罗马尼亚执行任务的罗马尼亚和土耳其战斗机多次紧…
-
-时事述评 星期五, 18 12 月 2026
-
-罗马尼亚国家银行公布的数据显示，今年前10个月，罗马尼亚经常账户赤字，即对外经济往来中支出超过收入的差额，接近260亿欧元，比2025年同期增加了10亿欧元。赤字扩大主要源于货物贸易逆差的增加。服务贸易顺差虽然有所扩大，尤其是在运输、信息技术和通信领域，但仍不足以抵消货物贸易逆差的增幅。与此同时，外…
-
-时事述评 星期四, 17 12 月 2026
-
-应罗马尼亚总统尼库绍尔·达恩的邀请，葡萄牙总统安东尼奥·何塞·马丁斯·塞古罗对罗马尼亚进行了为期两天的正式访问。鉴于近几个月来俄罗斯无人机袭击商船，会谈议程主要围绕国防合作展开，重点讨论了黑海地区的安全局势。此外，双方还讨论了旨在平息俄乌冲突的和平谈判，以及继续向乌克兰提供积极支持的问题。 会晤中，…
-
-时事述评 星期三, 16 12 月 2026
-
-欧盟委员会暂缓拨付罗马尼亚国家经济复苏计划中超过20亿欧元的资金。罗马尼亚有两个月的时间向欧委会提交说明和证明材料，争取解冻这笔资金。罗马尼亚预计仍可根据最近两笔申请获得超过42亿欧元。 罗马尼亚分别在8月中旬和9月底向欧盟委员会提交了两笔拨款申请。罗马尼亚投资和欧盟项目部近日收到评估结果。欧委会认…
-
-时事述评 星期二, 15 12 月 2026
-
-根据罗马尼亚国家统计局最新公布的数据，罗马尼亚的通货膨胀率出现放缓迹象。数据显示，11月份年通货膨胀率小幅下降至6.7%，低于10月份的6.9%。这一变化表明物价上涨速度有所放缓，但这并不意味着罗马尼亚民众购买所需商品和服务的价格会降低。国家统计局的数据显示，消费者价格继续上涨，环比上涨0.23%。…
-
-时事述评 星期一, 14 12 月 2026
-
-全球最大20个经济体（G20）的领导人于周日陆续抵达迈阿密。在全球分歧不断加深、冲突日益升级的背景下，此次峰会将再次考验多边组织的相关性及其国际影响力。 据美联社报道，此次峰会标志着美国担任G20轮值主席国的一年任期即将结束。此前，特朗普政府因对南非政策不满，于2025年抵制了在南非举行的相关会议。…
-
-时事述评 星期五, 11 12 月 2026
-
-罗马尼亚政部宣布，罗马尼亚已获得欧盟委员会批准，正式通过“欧洲安全行动”（SAFE）计划下首笔拨款申请，总金额为12亿欧元。 在扣除此前已获得的部分预融资款项后，约有9.95亿欧元将于本月拨付至罗马尼亚。因此，罗马尼亚通过SAFE计划获得的资金总额达到166.8亿欧元，在欧盟成员国中排名第二，仅次于…
-
-Muzeul Național al Țăranului Român
-
-Liga Studentilor Romani din Strainatate - LSRS
-
-Modernism | The Leading Romanian Art Magazine Online
-
-Institului European din România
-
-Institutul Francez din România – Bucureşti
-
-Muzeul Național de Artă al României
-
-Radio Prague International
-
-Muzeul Național de Istorie a României
-
-Radio Canada International
-
-Muzeul Național al Satului „Dimitrie Gusti”
-
-Strona główna - English Section - polskieradio.pl
-
-creart - Centrul de Creație Artă și Tradiție al Municipiului Bucuresti
-
-BUCPRESS - știri din Cernăuți
-
-AIB | the trade association for international broadcasters
-
-News and current affairs from Germany and around the world
-
-Comunità radiotelevisiva italofona
-
-Zeno Media - The Everything Audio Company
-
-* Rador Radio România
-
-* Sala Radio & Orchestre și Coruri
-
-* 罗马尼亚国际广播电台网站利用规定与条件 * 频率 * 联系方式 * Politica Cookie * Politica de confidențialitate * Modifică Setările;)
-
-罗马尼亚国际广播电台 © 2026
-
-Str. General Berthelot, Nr. 60-64, RO-010165, București, România
-
-)
-
-) 搜索
-
-搜索
-
 
 ---
 ### 2026年12月22日：纪念罗马尼亚反共革命37周年
 
-*2026-12-22 15:19*
-
-) )
-
-<div align="center"><img src="https://www.rri.ro/wp-content/themes/rri/images/MagnifyingGlass.svg"></div>
-
-<div align="center"><img src="https://www.rri.ro/wp-content/themes/rri/images/List.svg"></div>
-
-首頁 » 现实时事 » 时事述评 » 2026年12月22日：纪念罗马尼亚反共革命37周年
+*2026-12-22 15:19｜Leyla Cheamil, Roxana Ribu (洛河)*
 
 罗马尼亚反共革命至今已过去37年，这场革命始于我国西部的蒂米什瓦拉市。在东欧共产主义政权崩溃以及罗马尼亚民众对生活水平极度不满的背景下，事态迅速爆发，并迅速演变为席卷全国多个城市的反抗独裁统治的起义。
-
-Radio Romania International
 
 Leyla Cheamil 和 Roxana Ribu (洛河) , 22.12.2026, 17:19
 
@@ -3570,217 +654,21 @@ Leyla Cheamil 和 Roxana Ribu (洛河) , 22.12.2026, 17:19
 
 蒂米什瓦拉和克卢日-纳波卡也举行了纪念活动，缅怀这些英雄。罗马尼亚总统尼库索尔·丹发来贺电，强调革命英雄的牺牲将永远提醒我们，来之不易的自由必须继续捍卫。罗总统指出，必须铭记共产主义的历史，年轻一代必须了解独裁统治和公民权利被践踏的后果，尤其是在我们日益看到对共产主义的怀旧情绪以及对一个意味着镇压、恐惧和剥夺的政权进行理想化尝试的背景下。尼库索尔·丹还表示，12月事件后建立的民主制度并不完美，罗马尼亚需要可信且高效的机构来捍卫它。此外，议会缅怀了1989年12月的英雄，参议员们默哀片刻。各政党代表在参议院全体会议上回顾了1989年的英雄时刻，当时罗马尼亚人民展现了勇气和团结，体现了人民的力量和认同感。
 
-无线电反馈
-
-Currency Converter
-
-货币换算 RON/EUR : 周三, 23 12 月.
-
-SoundCloud 播放列表
-
-时事述评 星期三, 23 12 月 2026
-
-联合国难民署驻罗马尼亚代表帕布罗·萨帕塔表示，罗马尼亚不再仅仅是一个中转国，而是已成为难民的安置国，约有20万5千名逃离战火的人在这里找到了新家。他指出，其中大多数来自乌克兰，也有来自叙利亚、伊拉克或阿富汗的人。萨帕塔还表示，罗马尼亚之所以能吸引这难民，是因为罗马尼亚人民的高素质、热情和开放的胸怀；…
-
-时事述评 星期一, 21 12 月 2026
-
-罗马尼亚东部的安全局势持续承受压力，此前我国领海和领空接连发生多起事件，促使当局采取额外的监控措施。周日，罗马尼亚东部边境再次进入警戒状态。一架无人机侵入罗马尼亚国家领空，出现在黑海上空，随后被罗马尼亚空军的一架F-16战斗机击落。罗马尼亚国防部宣布，在罗马尼亚执行任务的罗马尼亚和土耳其战斗机多次紧…
-
-时事述评 星期五, 18 12 月 2026
-
-罗马尼亚国家银行公布的数据显示，今年前10个月，罗马尼亚经常账户赤字，即对外经济往来中支出超过收入的差额，接近260亿欧元，比2025年同期增加了10亿欧元。赤字扩大主要源于货物贸易逆差的增加。服务贸易顺差虽然有所扩大，尤其是在运输、信息技术和通信领域，但仍不足以抵消货物贸易逆差的增幅。与此同时，外…
-
-时事述评 星期四, 17 12 月 2026
-
-应罗马尼亚总统尼库绍尔·达恩的邀请，葡萄牙总统安东尼奥·何塞·马丁斯·塞古罗对罗马尼亚进行了为期两天的正式访问。鉴于近几个月来俄罗斯无人机袭击商船，会谈议程主要围绕国防合作展开，重点讨论了黑海地区的安全局势。此外，双方还讨论了旨在平息俄乌冲突的和平谈判，以及继续向乌克兰提供积极支持的问题。 会晤中，…
-
-时事述评 星期三, 16 12 月 2026
-
-欧盟委员会暂缓拨付罗马尼亚国家经济复苏计划中超过20亿欧元的资金。罗马尼亚有两个月的时间向欧委会提交说明和证明材料，争取解冻这笔资金。罗马尼亚预计仍可根据最近两笔申请获得超过42亿欧元。 罗马尼亚分别在8月中旬和9月底向欧盟委员会提交了两笔拨款申请。罗马尼亚投资和欧盟项目部近日收到评估结果。欧委会认…
-
-时事述评 星期二, 15 12 月 2026
-
-根据罗马尼亚国家统计局最新公布的数据，罗马尼亚的通货膨胀率出现放缓迹象。数据显示，11月份年通货膨胀率小幅下降至6.7%，低于10月份的6.9%。这一变化表明物价上涨速度有所放缓，但这并不意味着罗马尼亚民众购买所需商品和服务的价格会降低。国家统计局的数据显示，消费者价格继续上涨，环比上涨0.23%。…
-
-时事述评 星期一, 14 12 月 2026
-
-全球最大20个经济体（G20）的领导人于周日陆续抵达迈阿密。在全球分歧不断加深、冲突日益升级的背景下，此次峰会将再次考验多边组织的相关性及其国际影响力。 据美联社报道，此次峰会标志着美国担任G20轮值主席国的一年任期即将结束。此前，特朗普政府因对南非政策不满，于2025年抵制了在南非举行的相关会议。…
-
-时事述评 星期五, 11 12 月 2026
-
-罗马尼亚政部宣布，罗马尼亚已获得欧盟委员会批准，正式通过“欧洲安全行动”（SAFE）计划下首笔拨款申请，总金额为12亿欧元。 在扣除此前已获得的部分预融资款项后，约有9.95亿欧元将于本月拨付至罗马尼亚。因此，罗马尼亚通过SAFE计划获得的资金总额达到166.8亿欧元，在欧盟成员国中排名第二，仅次于…
-
-Muzeul Național al Țăranului Român
-
-Liga Studentilor Romani din Strainatate - LSRS
-
-Modernism | The Leading Romanian Art Magazine Online
-
-Institului European din România
-
-Institutul Francez din România – Bucureşti
-
-Muzeul Național de Artă al României
-
-Radio Prague International
-
-Muzeul Național de Istorie a României
-
-Radio Canada International
-
-Muzeul Național al Satului „Dimitrie Gusti”
-
-Strona główna - English Section - polskieradio.pl
-
-creart - Centrul de Creație Artă și Tradiție al Municipiului Bucuresti
-
-BUCPRESS - știri din Cernăuți
-
-AIB | the trade association for international broadcasters
-
-News and current affairs from Germany and around the world
-
-Comunità radiotelevisiva italofona
-
-Zeno Media - The Everything Audio Company
-
-* Rador Radio România
-
-* Sala Radio & Orchestre și Coruri
-
-* 罗马尼亚国际广播电台网站利用规定与条件 * 频率 * 联系方式 * Politica Cookie * Politica de confidențialitate * Modifică Setările;)
-
-罗马尼亚国际广播电台 © 2026
-
-Str. General Berthelot, Nr. 60-64, RO-010165, București, România
-
-)
-
-) 搜索
-
-搜索
-
 
 ---
 ### 2026年12月26日:黑海地区的安全局势
 
-*2026-12-21 11:17*
+*2026-12-21 11:17｜Nora Zainea（小玉）*
 
-))
-
-<div align="center"><img src="https://www.rri.ro/wp-content/themes/rri/images/MagnifyingGlass.svg"></div>
-
-首頁 » 现实时事 » 时事述评 » 2026年12月26日:黑海地区的安全局势
-
-罗马尼亚东部的安全局势持续承受压力，此前我国领海和领空接连发生多起事件，促使当局采取额外的监控措施。周日，罗马尼亚东部边境再次进入警戒状态。一架无人机侵入罗马尼亚国家领空，出现在黑海上空，随后被罗马尼亚空军的一架F-16 战斗机击落。罗马尼亚国防部宣布，在罗马尼亚执行任务的罗马尼亚和土耳其战斗机多次紧急起飞，因为雷达在蛇岛附近发现了空中目标。这一事件发生的前一天，三艘商船在罗马尼亚领海内遭到无人机袭击。据罗马尼亚总统尼库绍尔·丹（Nicușor Dan）表示，无人机的飞行轨迹清楚地表明，它们来自克里米亚半岛。该半岛于 2014 年被俄罗斯非法吞并。在内政部与国防及公共秩序部门负责人举行紧急会议后，国家元首强调，罗马尼亚始终与北约盟国保持密切联系，并介绍了罗方为加强黑海安全而采取的几项措施。罗马尼亚总统尼库绍尔·丹宣布：“我们已经安装了监控摄像头，这些设备能够全天候运行，包括探测水下无人机。我们提高了对各类威胁的情报掌握水平，一方面通过盟国为我们提供支持的巡逻飞机，另一方面通过直接从北约机构获取的卫星情报。”他还补充说，在罗马尼亚盟国的支持下，我国已经扩大了雷达探测能力。此外，首批通过 SAFE 计划订购的雷达预计将于 2027 年上半年交付。这些雷达具有一项优势：与传统雷达相比，它们能够探测飞行高度更低的目标。欧盟强烈谴责了发生在黑海、靠近罗马尼亚海岸的无人机袭击事件。欧洲理事会主席安东尼奥·科斯塔（Antonio Costa）将这些事件定性为该地区面临的重大危险，并强调，此类行为严重威胁黑海的海上安全和航行自由。与此同时，欧盟委员会主席乌尔苏拉·冯德莱恩（Ursula von der Leyen）向罗马尼亚表达了支持，并指出俄罗斯的袭击对欧洲安全构成威胁。她补充表示：“正如我上个月在布加勒斯特宣布的那样，我们将再调动 7000 万欧元，以加强罗马尼亚和保加利亚海岸附近海域的搜救能力。与此同时，我们正在加快建立黑海海事安全中心的进程。黑海的安全，就是整个欧盟的安全。”
+罗马尼亚东部的安全局势持续承受压力，此前我国领海和领空接连发生多起事件，促使当局采取额外的监控措施。 周日，罗马尼亚东部边境再次进入警戒状态。一架无人机侵入罗马尼亚国家领空，出现在黑海上空，随后被罗马尼亚空军的一架F-16 战斗机击落。 罗马尼亚国防部宣布，在罗马尼亚执行任务的罗马尼亚和土耳其战斗机多次紧急起飞，因为雷达在蛇岛附近发现了空中目标。这一事件发生的前一天，三艘商船在罗马尼亚领海内遭到无人机袭击。据罗马尼亚总统尼库绍尔· 丹（ Nicușor Dan ）表示，无人机的飞行轨迹清楚地表明，它们来自克里米亚半岛。该半岛于 2014 年被俄罗斯非法吞并。 在内政部与国防及公共秩序部门负责人举行紧急会议后，国家元首强调，罗马尼亚始终与北约盟国保持密切联系，并介绍了罗方为加强黑海安全而采取的几项措施。罗马尼亚总统尼库绍尔· 丹宣布： “ 我们已经安装了监控摄像头，这些设备能够全天候运行，包括探测水下无人机。我们提高了对各类威胁的情报掌握水平，一方面通过盟国为我们提供支持的巡逻飞机，另一方面通过直接从北约机构获取的卫星情报。 ” 他还补充说，在罗马尼亚盟国的支持下，我国已经扩大了雷达探测能力。此外，首批通过 SAFE 计划订购的雷达预计将于 2027 年上半年交付。这些雷达具有一项优势：与传统雷达相比，它们能够探测飞行高度更低的目标。 欧盟强烈谴责了发生在黑海、靠近罗马尼亚海岸的无人机袭击事件。欧洲理事会主席安东尼奥· 科斯塔（ Antonio Costa ）将这些事件定性为该地区面临的重大危险，并强调，此类行为严重威胁黑海的海上安全和航行自由。 与此同时，欧盟委员会主席乌尔苏拉· 冯德莱恩（ Ursula von der Leyen ）向罗马尼亚表达了支持，并指出俄罗斯的袭击对欧洲安全构成威胁。 她补充表示：“ 正如我上个月在布加勒斯特宣布的那样，我们将再调动 7000 万欧元，以加强罗马尼亚和保加利亚海岸附近海域的搜救能力。 与此同时，我们正在加快建立黑海海事安全中心的进程。黑海的安全，就是整个欧盟的安全。”
 
 Nora Zainea（小玉） , 21.12.2026, 13:17
-
-无线电反馈
-
-Currency Converter
-
-货币换算 RON/EUR : 周三, 23 12 月.
-
-SoundCloud 播放列表
-
-时事述评 星期三, 23 12 月 2026
-
-联合国难民署驻罗马尼亚代表帕布罗·萨帕塔表示，罗马尼亚不再仅仅是一个中转国，而是已成为难民的安置国，约有20万5千名逃离战火的人在这里找到了新家。他指出，其中大多数来自乌克兰，也有来自叙利亚、伊拉克或阿富汗的人。萨帕塔还表示，罗马尼亚之所以能吸引这难民，是因为罗马尼亚人民的高素质、热情和开放的胸怀；…
-
-时事述评 星期二, 22 12 月 2026
-
-罗马尼亚反共革命至今已过去37年，这场革命始于我国西部的蒂米什瓦拉市。在东欧共产主义政权崩溃以及罗马尼亚民众对生活水平极度不满的背景下，事态迅速爆发，并迅速演变为席卷全国多个城市的反抗独裁统治的起义。这场革命的导火索始于蒂米什瓦拉，起因是当地民众声援改革宗牧师拉斯洛·托克什，当局企图将他驱逐到其他地…
-
-时事述评 星期五, 18 12 月 2026
-
-罗马尼亚国家银行公布的数据显示，今年前10个月，罗马尼亚经常账户赤字，即对外经济往来中支出超过收入的差额，接近260亿欧元，比2025年同期增加了10亿欧元。赤字扩大主要源于货物贸易逆差的增加。服务贸易顺差虽然有所扩大，尤其是在运输、信息技术和通信领域，但仍不足以抵消货物贸易逆差的增幅。与此同时，外…
-
-时事述评 星期四, 17 12 月 2026
-
-应罗马尼亚总统尼库绍尔·达恩的邀请，葡萄牙总统安东尼奥·何塞·马丁斯·塞古罗对罗马尼亚进行了为期两天的正式访问。鉴于近几个月来俄罗斯无人机袭击商船，会谈议程主要围绕国防合作展开，重点讨论了黑海地区的安全局势。此外，双方还讨论了旨在平息俄乌冲突的和平谈判，以及继续向乌克兰提供积极支持的问题。 会晤中，…
-
-时事述评 星期三, 16 12 月 2026
-
-欧盟委员会暂缓拨付罗马尼亚国家经济复苏计划中超过20亿欧元的资金。罗马尼亚有两个月的时间向欧委会提交说明和证明材料，争取解冻这笔资金。罗马尼亚预计仍可根据最近两笔申请获得超过42亿欧元。 罗马尼亚分别在8月中旬和9月底向欧盟委员会提交了两笔拨款申请。罗马尼亚投资和欧盟项目部近日收到评估结果。欧委会认…
-
-时事述评 星期二, 15 12 月 2026
-
-根据罗马尼亚国家统计局最新公布的数据，罗马尼亚的通货膨胀率出现放缓迹象。数据显示，11月份年通货膨胀率小幅下降至6.7%，低于10月份的6.9%。这一变化表明物价上涨速度有所放缓，但这并不意味着罗马尼亚民众购买所需商品和服务的价格会降低。国家统计局的数据显示，消费者价格继续上涨，环比上涨0.23%。…
-
-时事述评 星期一, 14 12 月 2026
-
-全球最大20个经济体（G20）的领导人于周日陆续抵达迈阿密。在全球分歧不断加深、冲突日益升级的背景下，此次峰会将再次考验多边组织的相关性及其国际影响力。 据美联社报道，此次峰会标志着美国担任G20轮值主席国的一年任期即将结束。此前，特朗普政府因对南非政策不满，于2025年抵制了在南非举行的相关会议。…
-
-时事述评 星期五, 11 12 月 2026
-
-罗马尼亚政部宣布，罗马尼亚已获得欧盟委员会批准，正式通过“欧洲安全行动”（SAFE）计划下首笔拨款申请，总金额为12亿欧元。 在扣除此前已获得的部分预融资款项后，约有9.95亿欧元将于本月拨付至罗马尼亚。因此，罗马尼亚通过SAFE计划获得的资金总额达到166.8亿欧元，在欧盟成员国中排名第二，仅次于…
-
-Muzeul Național al Țăranului Român
-
-Liga Studentilor Romani din Strainatate - LSRS
-
-Modernism | The Leading Romanian Art Magazine Online
-
-Institului European din România
-
-Institutul Francez din România – Bucureşti
-
-Muzeul Național de Artă al României
-
-Radio Prague International
-
-Muzeul Național de Istorie a României
-
-Radio Canada International
-
-Muzeul Național al Satului „Dimitrie Gusti”
-
-Strona główna - English Section - polskieradio.pl
-
-creart - Centrul de Creație Artă și Tradiție al Municipiului Bucuresti
-
-BUCPRESS - știri din Cernăuți
-
-AIB | the trade association for international broadcasters
-
-News and current affairs from Germany and around the world
-
-Comunità radiotelevisiva italofona
-
-Zeno Media - The Everything Audio Company
-
-* Rador Radio România
-
-* Sala Radio & Orchestre și Coruri
-
-* 罗马尼亚国际广播电台网站利用规定与条件 * 频率 * 联系方式 * Politica Cookie * Politica de confidențialitate * Modifică Setările;)
-
-罗马尼亚国际广播电台 © 2026
-
-Str. General Berthelot, Nr. 60-64, RO-010165, București, România
-
-)
-
-) 搜索
-
-搜索
 
 
 ---
 ### 2026年12月18日：罗马尼亚经常账户赤字扩大
 
-*2026-12-18 10:00*
-
-) )
-
-<div align="center"><img src="https://www.rri.ro/wp-content/themes/rri/images/MagnifyingGlass.svg"></div>
-
-<div align="center"><img src="https://www.rri.ro/wp-content/themes/rri/images/List.svg"></div>
-
-首頁 » Actualitate » 时事述评 » 2026年12月18日：罗马尼亚经常账户赤字扩大
-
-罗马尼亚的国内支出仍然超过国内产出。
+*2026-12-18 10:00｜Bogdan Matei, Irina Ivașcu （逸雪）*
 
 Bogdan Matei 和 Irina Ivașcu （逸雪） , 18.12.2026, 12:00
 
@@ -3792,107 +680,11 @@ Bogdan Matei 和 Irina Ivașcu （逸雪） , 18.12.2026, 12:00
 
 今年夏季，国际信用评级机构标准普尔认为，在中东欧各国中，罗马尼亚经济最为脆弱。该机构还警告说，欧盟就2028年至2034年多年期预算进行的谈判，可能导致中东欧各国今后获得的欧盟资金减少。分析人士指出，要缩小经常账户赤字，罗马尼亚首先需要大幅提高国内生产满足本国市场需求的能力，或大幅扩大具有比较优势的产品的出口，当然也可以同时从这两方面着手。
 
-无线电反馈
-
-Currency Converter
-
-货币换算 RON/EUR : 周三, 23 12 月.
-
-SoundCloud 播放列表
-
-时事述评 星期三, 23 12 月 2026
-
-联合国难民署驻罗马尼亚代表帕布罗·萨帕塔表示，罗马尼亚不再仅仅是一个中转国，而是已成为难民的安置国，约有20万5千名逃离战火的人在这里找到了新家。他指出，其中大多数来自乌克兰，也有来自叙利亚、伊拉克或阿富汗的人。萨帕塔还表示，罗马尼亚之所以能吸引这难民，是因为罗马尼亚人民的高素质、热情和开放的胸怀；…
-
-时事述评 星期二, 22 12 月 2026
-
-罗马尼亚反共革命至今已过去37年，这场革命始于我国西部的蒂米什瓦拉市。在东欧共产主义政权崩溃以及罗马尼亚民众对生活水平极度不满的背景下，事态迅速爆发，并迅速演变为席卷全国多个城市的反抗独裁统治的起义。这场革命的导火索始于蒂米什瓦拉，起因是当地民众声援改革宗牧师拉斯洛·托克什，当局企图将他驱逐到其他地…
-
-时事述评 星期一, 21 12 月 2026
-
-罗马尼亚东部的安全局势持续承受压力，此前我国领海和领空接连发生多起事件，促使当局采取额外的监控措施。周日，罗马尼亚东部边境再次进入警戒状态。一架无人机侵入罗马尼亚国家领空，出现在黑海上空，随后被罗马尼亚空军的一架F-16战斗机击落。罗马尼亚国防部宣布，在罗马尼亚执行任务的罗马尼亚和土耳其战斗机多次紧…
-
-时事述评 星期四, 17 12 月 2026
-
-应罗马尼亚总统尼库绍尔·达恩的邀请，葡萄牙总统安东尼奥·何塞·马丁斯·塞古罗对罗马尼亚进行了为期两天的正式访问。鉴于近几个月来俄罗斯无人机袭击商船，会谈议程主要围绕国防合作展开，重点讨论了黑海地区的安全局势。此外，双方还讨论了旨在平息俄乌冲突的和平谈判，以及继续向乌克兰提供积极支持的问题。 会晤中，…
-
-时事述评 星期三, 16 12 月 2026
-
-欧盟委员会暂缓拨付罗马尼亚国家经济复苏计划中超过20亿欧元的资金。罗马尼亚有两个月的时间向欧委会提交说明和证明材料，争取解冻这笔资金。罗马尼亚预计仍可根据最近两笔申请获得超过42亿欧元。 罗马尼亚分别在8月中旬和9月底向欧盟委员会提交了两笔拨款申请。罗马尼亚投资和欧盟项目部近日收到评估结果。欧委会认…
-
-时事述评 星期二, 15 12 月 2026
-
-根据罗马尼亚国家统计局最新公布的数据，罗马尼亚的通货膨胀率出现放缓迹象。数据显示，11月份年通货膨胀率小幅下降至6.7%，低于10月份的6.9%。这一变化表明物价上涨速度有所放缓，但这并不意味着罗马尼亚民众购买所需商品和服务的价格会降低。国家统计局的数据显示，消费者价格继续上涨，环比上涨0.23%。…
-
-时事述评 星期一, 14 12 月 2026
-
-全球最大20个经济体（G20）的领导人于周日陆续抵达迈阿密。在全球分歧不断加深、冲突日益升级的背景下，此次峰会将再次考验多边组织的相关性及其国际影响力。 据美联社报道，此次峰会标志着美国担任G20轮值主席国的一年任期即将结束。此前，特朗普政府因对南非政策不满，于2025年抵制了在南非举行的相关会议。…
-
-时事述评 星期五, 11 12 月 2026
-
-罗马尼亚政部宣布，罗马尼亚已获得欧盟委员会批准，正式通过“欧洲安全行动”（SAFE）计划下首笔拨款申请，总金额为12亿欧元。 在扣除此前已获得的部分预融资款项后，约有9.95亿欧元将于本月拨付至罗马尼亚。因此，罗马尼亚通过SAFE计划获得的资金总额达到166.8亿欧元，在欧盟成员国中排名第二，仅次于…
-
-Muzeul Național al Țăranului Român
-
-Liga Studentilor Romani din Strainatate - LSRS
-
-Modernism | The Leading Romanian Art Magazine Online
-
-Institului European din România
-
-Institutul Francez din România – Bucureşti
-
-Muzeul Național de Artă al României
-
-Radio Prague International
-
-Muzeul Național de Istorie a României
-
-Radio Canada International
-
-Muzeul Național al Satului „Dimitrie Gusti”
-
-Strona główna - English Section - polskieradio.pl
-
-creart - Centrul de Creație Artă și Tradiție al Municipiului Bucuresti
-
-BUCPRESS - știri din Cernăuți
-
-AIB | the trade association for international broadcasters
-
-News and current affairs from Germany and around the world
-
-Comunità radiotelevisiva italofona
-
-Zeno Media - The Everything Audio Company
-
-* Rador Radio România
-
-* Sala Radio & Orchestre și Coruri
-
-* 罗马尼亚国际广播电台网站利用规定与条件 * 频率 * 联系方式 * Politica Cookie * Politica de confidențialitate * Modifică Setările;)
-
-罗马尼亚国际广播电台 © 2026
-
-Str. General Berthelot, Nr. 60-64, RO-010165, București, România
-
-)
-
-) 搜索
-
-搜索
-
 
 ---
 ### 2026年12月17日：从东翼到大西洋沿岸
 
-*2026-12-17 10:00*
-
-))
-
-<div align="center"><img src="https://www.rri.ro/wp-content/themes/rri/images/MagnifyingGlass.svg"></div>
-
-首頁 » Actualitate » 时事述评 » 2026年12月17日：从东翼到大西洋沿岸
+*2026-12-17 10:00｜Radio România Internațional*
 
 在俄乌冲突持续的背景下，葡萄牙总统与罗马尼亚总统会晤的主要议题包括双方军事合作以及黑海地区的安全局势。
 
@@ -3908,105 +700,11 @@ Radio România Internațional , 17.12.2026, 12:00
 
 葡萄牙总统还表示，欧洲各国正面临持续的侵略威胁，而葡萄牙的军事存在不仅是履行北约成员国义务的体现，更是友谊的证明。
 
-无线电反馈
-
-Currency Converter
-
-货币换算 RON/EUR : 周三, 23 12 月.
-
-SoundCloud 播放列表
-
-时事述评 星期三, 23 12 月 2026
-
-联合国难民署驻罗马尼亚代表帕布罗·萨帕塔表示，罗马尼亚不再仅仅是一个中转国，而是已成为难民的安置国，约有20万5千名逃离战火的人在这里找到了新家。他指出，其中大多数来自乌克兰，也有来自叙利亚、伊拉克或阿富汗的人。萨帕塔还表示，罗马尼亚之所以能吸引这难民，是因为罗马尼亚人民的高素质、热情和开放的胸怀；…
-
-时事述评 星期二, 22 12 月 2026
-
-罗马尼亚反共革命至今已过去37年，这场革命始于我国西部的蒂米什瓦拉市。在东欧共产主义政权崩溃以及罗马尼亚民众对生活水平极度不满的背景下，事态迅速爆发，并迅速演变为席卷全国多个城市的反抗独裁统治的起义。这场革命的导火索始于蒂米什瓦拉，起因是当地民众声援改革宗牧师拉斯洛·托克什，当局企图将他驱逐到其他地…
-
-时事述评 星期一, 21 12 月 2026
-
-罗马尼亚东部的安全局势持续承受压力，此前我国领海和领空接连发生多起事件，促使当局采取额外的监控措施。周日，罗马尼亚东部边境再次进入警戒状态。一架无人机侵入罗马尼亚国家领空，出现在黑海上空，随后被罗马尼亚空军的一架F-16战斗机击落。罗马尼亚国防部宣布，在罗马尼亚执行任务的罗马尼亚和土耳其战斗机多次紧…
-
-时事述评 星期五, 18 12 月 2026
-
-罗马尼亚国家银行公布的数据显示，今年前10个月，罗马尼亚经常账户赤字，即对外经济往来中支出超过收入的差额，接近260亿欧元，比2025年同期增加了10亿欧元。赤字扩大主要源于货物贸易逆差的增加。服务贸易顺差虽然有所扩大，尤其是在运输、信息技术和通信领域，但仍不足以抵消货物贸易逆差的增幅。与此同时，外…
-
-时事述评 星期三, 16 12 月 2026
-
-欧盟委员会暂缓拨付罗马尼亚国家经济复苏计划中超过20亿欧元的资金。罗马尼亚有两个月的时间向欧委会提交说明和证明材料，争取解冻这笔资金。罗马尼亚预计仍可根据最近两笔申请获得超过42亿欧元。 罗马尼亚分别在8月中旬和9月底向欧盟委员会提交了两笔拨款申请。罗马尼亚投资和欧盟项目部近日收到评估结果。欧委会认…
-
-时事述评 星期二, 15 12 月 2026
-
-根据罗马尼亚国家统计局最新公布的数据，罗马尼亚的通货膨胀率出现放缓迹象。数据显示，11月份年通货膨胀率小幅下降至6.7%，低于10月份的6.9%。这一变化表明物价上涨速度有所放缓，但这并不意味着罗马尼亚民众购买所需商品和服务的价格会降低。国家统计局的数据显示，消费者价格继续上涨，环比上涨0.23%。…
-
-时事述评 星期一, 14 12 月 2026
-
-全球最大20个经济体（G20）的领导人于周日陆续抵达迈阿密。在全球分歧不断加深、冲突日益升级的背景下，此次峰会将再次考验多边组织的相关性及其国际影响力。 据美联社报道，此次峰会标志着美国担任G20轮值主席国的一年任期即将结束。此前，特朗普政府因对南非政策不满，于2025年抵制了在南非举行的相关会议。…
-
-时事述评 星期五, 11 12 月 2026
-
-罗马尼亚政部宣布，罗马尼亚已获得欧盟委员会批准，正式通过“欧洲安全行动”（SAFE）计划下首笔拨款申请，总金额为12亿欧元。 在扣除此前已获得的部分预融资款项后，约有9.95亿欧元将于本月拨付至罗马尼亚。因此，罗马尼亚通过SAFE计划获得的资金总额达到166.8亿欧元，在欧盟成员国中排名第二，仅次于…
-
-Muzeul Național al Țăranului Român
-
-Liga Studentilor Romani din Strainatate - LSRS
-
-Modernism | The Leading Romanian Art Magazine Online
-
-Institului European din România
-
-Institutul Francez din România – Bucureşti
-
-Muzeul Național de Artă al României
-
-Radio Prague International
-
-Muzeul Național de Istorie a României
-
-Radio Canada International
-
-Muzeul Național al Satului „Dimitrie Gusti”
-
-Strona główna - English Section - polskieradio.pl
-
-creart - Centrul de Creație Artă și Tradiție al Municipiului Bucuresti
-
-BUCPRESS - știri din Cernăuți
-
-AIB | the trade association for international broadcasters
-
-News and current affairs from Germany and around the world
-
-Comunità radiotelevisiva italofona
-
-Zeno Media - The Everything Audio Company
-
-* Rador Radio România
-
-* Sala Radio & Orchestre și Coruri
-
-* 罗马尼亚国际广播电台网站利用规定与条件 * 频率 * 联系方式 * Politica Cookie * Politica de confidențialitate * Modifică Setările;)
-
-罗马尼亚国际广播电台 © 2026
-
-Str. General Berthelot, Nr. 60-64, RO-010165, București, România
-
-)
-
-) 搜索
-
-搜索
-
 
 ---
 ### 2026年12月16日：欧盟委员会暂缓向罗马尼亚拨付部分经济复苏资金
 
-*2026-12-16 08:51*
-
-))
-
-首頁 » 现实时事 » 时事述评 » 2026年12月16日：欧盟委员会暂缓向罗马尼亚拨付部分经济复苏资金
+*2026-12-16 08:51｜Mihai Pelin, Irina Ivașcu （逸雪）*
 
 欧盟委员会暂缓拨付罗马尼亚国家经济复苏计划中超过20亿欧元的资金。罗马尼亚有两个月的时间向欧委会提交说明和证明材料，争取解冻这笔资金。罗马尼亚预计仍可根据最近两笔申请获得超过42亿欧元。
 
@@ -4018,111 +716,13 @@ Mihai Pelin 和 Irina Ivașcu （逸雪） , 16.12.2026, 10:51
 
 亚历山德鲁-米哈伊·吉久希望，罗马尼亚能在2029年底前用完通过欧盟凝聚政策可获得的资金。根据政府通过的一项紧急法令，地方政府可用其它来源的资金继续实施一批由国家经济复苏计划启动的项目，完工期限延长六个月。此次延期涉及455个项目，施工进度各不相同，总额为54亿列伊，约合10亿欧元。法令还调整了地方税收规定。政府还须在年底前决定如何上调养老金。根据现行法律，养老金应从明年1月1日起上调约7.3%。
 
-无线电反馈
-
-Currency Converter
-
-货币换算 RON/EUR : 周三, 23 12 月.
-
-SoundCloud 播放列表
-
-时事述评 星期三, 23 12 月 2026
-
-联合国难民署驻罗马尼亚代表帕布罗·萨帕塔表示，罗马尼亚不再仅仅是一个中转国，而是已成为难民的安置国，约有20万5千名逃离战火的人在这里找到了新家。他指出，其中大多数来自乌克兰，也有来自叙利亚、伊拉克或阿富汗的人。萨帕塔还表示，罗马尼亚之所以能吸引这难民，是因为罗马尼亚人民的高素质、热情和开放的胸怀；…
-
-时事述评 星期二, 22 12 月 2026
-
-罗马尼亚反共革命至今已过去37年，这场革命始于我国西部的蒂米什瓦拉市。在东欧共产主义政权崩溃以及罗马尼亚民众对生活水平极度不满的背景下，事态迅速爆发，并迅速演变为席卷全国多个城市的反抗独裁统治的起义。这场革命的导火索始于蒂米什瓦拉，起因是当地民众声援改革宗牧师拉斯洛·托克什，当局企图将他驱逐到其他地…
-
-时事述评 星期一, 21 12 月 2026
-
-罗马尼亚东部的安全局势持续承受压力，此前我国领海和领空接连发生多起事件，促使当局采取额外的监控措施。周日，罗马尼亚东部边境再次进入警戒状态。一架无人机侵入罗马尼亚国家领空，出现在黑海上空，随后被罗马尼亚空军的一架F-16战斗机击落。罗马尼亚国防部宣布，在罗马尼亚执行任务的罗马尼亚和土耳其战斗机多次紧…
-
-时事述评 星期五, 18 12 月 2026
-
-罗马尼亚国家银行公布的数据显示，今年前10个月，罗马尼亚经常账户赤字，即对外经济往来中支出超过收入的差额，接近260亿欧元，比2025年同期增加了10亿欧元。赤字扩大主要源于货物贸易逆差的增加。服务贸易顺差虽然有所扩大，尤其是在运输、信息技术和通信领域，但仍不足以抵消货物贸易逆差的增幅。与此同时，外…
-
-时事述评 星期四, 17 12 月 2026
-
-应罗马尼亚总统尼库绍尔·达恩的邀请，葡萄牙总统安东尼奥·何塞·马丁斯·塞古罗对罗马尼亚进行了为期两天的正式访问。鉴于近几个月来俄罗斯无人机袭击商船，会谈议程主要围绕国防合作展开，重点讨论了黑海地区的安全局势。此外，双方还讨论了旨在平息俄乌冲突的和平谈判，以及继续向乌克兰提供积极支持的问题。 会晤中，…
-
-时事述评 星期二, 15 12 月 2026
-
-根据罗马尼亚国家统计局最新公布的数据，罗马尼亚的通货膨胀率出现放缓迹象。数据显示，11月份年通货膨胀率小幅下降至6.7%，低于10月份的6.9%。这一变化表明物价上涨速度有所放缓，但这并不意味着罗马尼亚民众购买所需商品和服务的价格会降低。国家统计局的数据显示，消费者价格继续上涨，环比上涨0.23%。…
-
-时事述评 星期一, 14 12 月 2026
-
-全球最大20个经济体（G20）的领导人于周日陆续抵达迈阿密。在全球分歧不断加深、冲突日益升级的背景下，此次峰会将再次考验多边组织的相关性及其国际影响力。 据美联社报道，此次峰会标志着美国担任G20轮值主席国的一年任期即将结束。此前，特朗普政府因对南非政策不满，于2025年抵制了在南非举行的相关会议。…
-
-时事述评 星期五, 11 12 月 2026
-
-罗马尼亚政部宣布，罗马尼亚已获得欧盟委员会批准，正式通过“欧洲安全行动”（SAFE）计划下首笔拨款申请，总金额为12亿欧元。 在扣除此前已获得的部分预融资款项后，约有9.95亿欧元将于本月拨付至罗马尼亚。因此，罗马尼亚通过SAFE计划获得的资金总额达到166.8亿欧元，在欧盟成员国中排名第二，仅次于…
-
-Muzeul Național al Țăranului Român
-
-Liga Studentilor Romani din Strainatate - LSRS
-
-Modernism | The Leading Romanian Art Magazine Online
-
-Institului European din România
-
-Institutul Francez din România – Bucureşti
-
-Muzeul Național de Artă al României
-
-Radio Prague International
-
-Muzeul Național de Istorie a României
-
-Radio Canada International
-
-Muzeul Național al Satului „Dimitrie Gusti”
-
-Strona główna - English Section - polskieradio.pl
-
-creart - Centrul de Creație Artă și Tradiție al Municipiului Bucuresti
-
-BUCPRESS - știri din Cernăuți
-
-AIB | the trade association for international broadcasters
-
-News and current affairs from Germany and around the world
-
-Comunità radiotelevisiva italofona
-
-Zeno Media - The Everything Audio Company
-
-* Rador Radio România
-
-* Sala Radio & Orchestre și Coruri
-
-* 罗马尼亚国际广播电台网站利用规定与条件 * 频率 * 联系方式 * Politica Cookie * Politica de confidențialitate * Modifică Setările;)
-
-罗马尼亚国际广播电台 © 2026
-
-Str. General Berthelot, Nr. 60-64, RO-010165, București, România
-
-)
-
-) 搜索
-
-搜索
-
 
 ---
 ### 2026年12月15日：通胀有所缓和
 
-*2026-12-15 08:05*
-
-))
-
-<div align="center"><img src="https://www.rri.ro/wp-content/themes/rri/images/MagnifyingGlass.svg"></div>
-
-首頁 » 现实时事 » 时事述评 » 2026年12月15日：通胀有所缓和
+*2026-12-15 08:05｜Corina Cristea, Roxana Ribu (洛河)*
 
 根据罗马尼亚国家统计局最新公布的数据，罗马尼亚的通货膨胀率出现放缓迹象。数据显示，11月份年通货膨胀率小幅下降至6.7%，低于10月份的6.9%。
-
-Radio Romania International
 
 Corina Cristea 和 Roxana Ribu (洛河) , 15.12.2026, 10:05
 
@@ -4132,107 +732,11 @@ Corina Cristea 和 Roxana Ribu (洛河) , 15.12.2026, 10:05
 
 然而，通缩前景仍受多种因素制约。主要风险包括3月31日后生效的天然气新定价机制、消费税和地方税的变动、汇率稳定以及预算纪律的执行情况。在此背景下，企业界乃至民众最关心的问题之一是，国家银行何时开始降低货币政策利率。分析人士指出，目前年利率为6.5%，到2027年底可能会降至5.5%至5.75%之间。
 
-无线电反馈
-
-Currency Converter
-
-货币换算 RON/EUR : 周三, 23 12 月.
-
-SoundCloud 播放列表
-
-时事述评 星期三, 23 12 月 2026
-
-联合国难民署驻罗马尼亚代表帕布罗·萨帕塔表示，罗马尼亚不再仅仅是一个中转国，而是已成为难民的安置国，约有20万5千名逃离战火的人在这里找到了新家。他指出，其中大多数来自乌克兰，也有来自叙利亚、伊拉克或阿富汗的人。萨帕塔还表示，罗马尼亚之所以能吸引这难民，是因为罗马尼亚人民的高素质、热情和开放的胸怀；…
-
-时事述评 星期二, 22 12 月 2026
-
-罗马尼亚反共革命至今已过去37年，这场革命始于我国西部的蒂米什瓦拉市。在东欧共产主义政权崩溃以及罗马尼亚民众对生活水平极度不满的背景下，事态迅速爆发，并迅速演变为席卷全国多个城市的反抗独裁统治的起义。这场革命的导火索始于蒂米什瓦拉，起因是当地民众声援改革宗牧师拉斯洛·托克什，当局企图将他驱逐到其他地…
-
-时事述评 星期一, 21 12 月 2026
-
-罗马尼亚东部的安全局势持续承受压力，此前我国领海和领空接连发生多起事件，促使当局采取额外的监控措施。周日，罗马尼亚东部边境再次进入警戒状态。一架无人机侵入罗马尼亚国家领空，出现在黑海上空，随后被罗马尼亚空军的一架F-16战斗机击落。罗马尼亚国防部宣布，在罗马尼亚执行任务的罗马尼亚和土耳其战斗机多次紧…
-
-时事述评 星期五, 18 12 月 2026
-
-罗马尼亚国家银行公布的数据显示，今年前10个月，罗马尼亚经常账户赤字，即对外经济往来中支出超过收入的差额，接近260亿欧元，比2025年同期增加了10亿欧元。赤字扩大主要源于货物贸易逆差的增加。服务贸易顺差虽然有所扩大，尤其是在运输、信息技术和通信领域，但仍不足以抵消货物贸易逆差的增幅。与此同时，外…
-
-时事述评 星期四, 17 12 月 2026
-
-应罗马尼亚总统尼库绍尔·达恩的邀请，葡萄牙总统安东尼奥·何塞·马丁斯·塞古罗对罗马尼亚进行了为期两天的正式访问。鉴于近几个月来俄罗斯无人机袭击商船，会谈议程主要围绕国防合作展开，重点讨论了黑海地区的安全局势。此外，双方还讨论了旨在平息俄乌冲突的和平谈判，以及继续向乌克兰提供积极支持的问题。 会晤中，…
-
-时事述评 星期三, 16 12 月 2026
-
-欧盟委员会暂缓拨付罗马尼亚国家经济复苏计划中超过20亿欧元的资金。罗马尼亚有两个月的时间向欧委会提交说明和证明材料，争取解冻这笔资金。罗马尼亚预计仍可根据最近两笔申请获得超过42亿欧元。 罗马尼亚分别在8月中旬和9月底向欧盟委员会提交了两笔拨款申请。罗马尼亚投资和欧盟项目部近日收到评估结果。欧委会认…
-
-时事述评 星期一, 14 12 月 2026
-
-全球最大20个经济体（G20）的领导人于周日陆续抵达迈阿密。在全球分歧不断加深、冲突日益升级的背景下，此次峰会将再次考验多边组织的相关性及其国际影响力。 据美联社报道，此次峰会标志着美国担任G20轮值主席国的一年任期即将结束。此前，特朗普政府因对南非政策不满，于2025年抵制了在南非举行的相关会议。…
-
-时事述评 星期五, 11 12 月 2026
-
-罗马尼亚政部宣布，罗马尼亚已获得欧盟委员会批准，正式通过“欧洲安全行动”（SAFE）计划下首笔拨款申请，总金额为12亿欧元。 在扣除此前已获得的部分预融资款项后，约有9.95亿欧元将于本月拨付至罗马尼亚。因此，罗马尼亚通过SAFE计划获得的资金总额达到166.8亿欧元，在欧盟成员国中排名第二，仅次于…
-
-Muzeul Național al Țăranului Român
-
-Liga Studentilor Romani din Strainatate - LSRS
-
-Modernism | The Leading Romanian Art Magazine Online
-
-Institului European din România
-
-Institutul Francez din România – Bucureşti
-
-Muzeul Național de Artă al României
-
-Radio Prague International
-
-Muzeul Național de Istorie a României
-
-Radio Canada International
-
-Muzeul Național al Satului „Dimitrie Gusti”
-
-Strona główna - English Section - polskieradio.pl
-
-creart - Centrul de Creație Artă și Tradiție al Municipiului Bucuresti
-
-BUCPRESS - știri din Cernăuți
-
-AIB | the trade association for international broadcasters
-
-News and current affairs from Germany and around the world
-
-Comunità radiotelevisiva italofona
-
-Zeno Media - The Everything Audio Company
-
-* Rador Radio România
-
-* Sala Radio & Orchestre și Coruri
-
-* 罗马尼亚国际广播电台网站利用规定与条件 * 频率 * 联系方式 * Politica Cookie * Politica de confidențialitate * Modifică Setările;)
-
-罗马尼亚国际广播电台 © 2026
-
-Str. General Berthelot, Nr. 60-64, RO-010165, București, România
-
-)
-
-) 搜索
-
-搜索
-
 
 ---
 ### 2026年12月11日: 欧洲安全行动计划
 
-*2026-12-11 15:02*
-
-))
-
-<div align="center"><img src="https://www.rri.ro/wp-content/themes/rri/images/MagnifyingGlass.svg"></div>
-
-首頁 » 现实时事 » 时事述评 » 2026年12月11日: 欧洲安全行动计划
+*2026-12-11 15:02｜Nora Zainea（小玉）*
 
 罗马尼亚政部宣布，罗马尼亚已获得欧盟委员会批准，正式通过“欧洲安全行动”（SAFE）计划下首笔拨款申请，总金额为12亿欧元。
 
@@ -4254,113 +758,15 @@ Nora Zainea（小玉） , 11.12.2026, 17:02
 
 近期，罗马尼亚已表示愿意争取额外资金，这些资金来自最初分配后尚未被其他国家全部签约使用的剩余额度。
 
-无线电反馈
-
-Currency Converter
-
-货币换算 RON/EUR : 周三, 23 12 月.
-
-SoundCloud 播放列表
-
-时事述评 星期三, 23 12 月 2026
-
-联合国难民署驻罗马尼亚代表帕布罗·萨帕塔表示，罗马尼亚不再仅仅是一个中转国，而是已成为难民的安置国，约有20万5千名逃离战火的人在这里找到了新家。他指出，其中大多数来自乌克兰，也有来自叙利亚、伊拉克或阿富汗的人。萨帕塔还表示，罗马尼亚之所以能吸引这难民，是因为罗马尼亚人民的高素质、热情和开放的胸怀；…
-
-时事述评 星期二, 22 12 月 2026
-
-罗马尼亚反共革命至今已过去37年，这场革命始于我国西部的蒂米什瓦拉市。在东欧共产主义政权崩溃以及罗马尼亚民众对生活水平极度不满的背景下，事态迅速爆发，并迅速演变为席卷全国多个城市的反抗独裁统治的起义。这场革命的导火索始于蒂米什瓦拉，起因是当地民众声援改革宗牧师拉斯洛·托克什，当局企图将他驱逐到其他地…
-
-时事述评 星期一, 21 12 月 2026
-
-罗马尼亚东部的安全局势持续承受压力，此前我国领海和领空接连发生多起事件，促使当局采取额外的监控措施。周日，罗马尼亚东部边境再次进入警戒状态。一架无人机侵入罗马尼亚国家领空，出现在黑海上空，随后被罗马尼亚空军的一架F-16战斗机击落。罗马尼亚国防部宣布，在罗马尼亚执行任务的罗马尼亚和土耳其战斗机多次紧…
-
-时事述评 星期五, 18 12 月 2026
-
-罗马尼亚国家银行公布的数据显示，今年前10个月，罗马尼亚经常账户赤字，即对外经济往来中支出超过收入的差额，接近260亿欧元，比2025年同期增加了10亿欧元。赤字扩大主要源于货物贸易逆差的增加。服务贸易顺差虽然有所扩大，尤其是在运输、信息技术和通信领域，但仍不足以抵消货物贸易逆差的增幅。与此同时，外…
-
-时事述评 星期四, 17 12 月 2026
-
-应罗马尼亚总统尼库绍尔·达恩的邀请，葡萄牙总统安东尼奥·何塞·马丁斯·塞古罗对罗马尼亚进行了为期两天的正式访问。鉴于近几个月来俄罗斯无人机袭击商船，会谈议程主要围绕国防合作展开，重点讨论了黑海地区的安全局势。此外，双方还讨论了旨在平息俄乌冲突的和平谈判，以及继续向乌克兰提供积极支持的问题。 会晤中，…
-
-时事述评 星期三, 16 12 月 2026
-
-欧盟委员会暂缓拨付罗马尼亚国家经济复苏计划中超过20亿欧元的资金。罗马尼亚有两个月的时间向欧委会提交说明和证明材料，争取解冻这笔资金。罗马尼亚预计仍可根据最近两笔申请获得超过42亿欧元。 罗马尼亚分别在8月中旬和9月底向欧盟委员会提交了两笔拨款申请。罗马尼亚投资和欧盟项目部近日收到评估结果。欧委会认…
-
-时事述评 星期二, 15 12 月 2026
-
-根据罗马尼亚国家统计局最新公布的数据，罗马尼亚的通货膨胀率出现放缓迹象。数据显示，11月份年通货膨胀率小幅下降至6.7%，低于10月份的6.9%。这一变化表明物价上涨速度有所放缓，但这并不意味着罗马尼亚民众购买所需商品和服务的价格会降低。国家统计局的数据显示，消费者价格继续上涨，环比上涨0.23%。…
-
-时事述评 星期一, 14 12 月 2026
-
-全球最大20个经济体（G20）的领导人于周日陆续抵达迈阿密。在全球分歧不断加深、冲突日益升级的背景下，此次峰会将再次考验多边组织的相关性及其国际影响力。 据美联社报道，此次峰会标志着美国担任G20轮值主席国的一年任期即将结束。此前，特朗普政府因对南非政策不满，于2025年抵制了在南非举行的相关会议。…
-
-Muzeul Național al Țăranului Român
-
-Liga Studentilor Romani din Strainatate - LSRS
-
-Modernism | The Leading Romanian Art Magazine Online
-
-Institului European din România
-
-Institutul Francez din România – Bucureşti
-
-Muzeul Național de Artă al României
-
-Radio Prague International
-
-Muzeul Național de Istorie a României
-
-Radio Canada International
-
-Muzeul Național al Satului „Dimitrie Gusti”
-
-Strona główna - English Section - polskieradio.pl
-
-creart - Centrul de Creație Artă și Tradiție al Municipiului Bucuresti
-
-BUCPRESS - știri din Cernăuți
-
-AIB | the trade association for international broadcasters
-
-News and current affairs from Germany and around the world
-
-Comunità radiotelevisiva italofona
-
-Zeno Media - The Everything Audio Company
-
-* Rador Radio România
-
-* Sala Radio & Orchestre și Coruri
-
-* 罗马尼亚国际广播电台网站利用规定与条件 * 频率 * 联系方式 * Politica Cookie * Politica de confidențialitate * Modifică Setările;)
-
-罗马尼亚国际广播电台 © 2026
-
-Str. General Berthelot, Nr. 60-64, RO-010165, București, România
-
-)
-
-) 搜索
-
-搜索
-
 
 ---
 ### 2026年12月9日：罗马尼亚与美国的战略伙伴关系至关重要
 
-*2026-12-09 09:58*
-
-))
-
-<div align="center"><img src="https://www.rri.ro/wp-content/themes/rri/images/MagnifyingGlass.svg"></div>
-
-首頁 » 现实时事 » 时事述评 » 2026年12月9日：罗马尼亚与美国的战略伙伴关系至关重要
+*2026-12-09 09:58｜Irina Ivașcu （逸雪）*
 
 罗马尼亚外交部长丹·内库勒耶斯库表示，罗马尼亚与美国的战略伙伴关系至关重要，“稳固的跨大西洋关系比以往任何时候都更加重要”。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/dan-neculaescu-si-marco-rubio-foto-fb-dan-neculaescu_16x9.jpg?w=800&ssl=1&quality=75"></div>
-
-(Dan Neculăescu
+<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/dan-neculaescu-si-marco-rubio-foto-fb-dan-neculaescu_16x9.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>(Dan Neculăescu</em></p>
 
 Irina Ivașcu （逸雪） , 09.12.2026, 11:58
 
@@ -4374,111 +780,13 @@ Irina Ivașcu （逸雪） , 09.12.2026, 11:58
 
 罗美战略伙伴关系于1997年7月11日正式启动，当时美国总统比尔·克林顿（Bill Clinton）正在布加勒斯特访问。两国战略伙伴关系发展过程中的重要进展包括2006年签署有关美军驻扎罗马尼亚的协议，以及在罗马尼亚南部德韦塞卢（Deveselu）部署反导系统。
 
-无线电反馈
-
-Currency Converter
-
-货币换算 RON/EUR : 周三, 23 12 月.
-
-SoundCloud 播放列表
-
-时事述评 星期三, 23 12 月 2026
-
-联合国难民署驻罗马尼亚代表帕布罗·萨帕塔表示，罗马尼亚不再仅仅是一个中转国，而是已成为难民的安置国，约有20万5千名逃离战火的人在这里找到了新家。他指出，其中大多数来自乌克兰，也有来自叙利亚、伊拉克或阿富汗的人。萨帕塔还表示，罗马尼亚之所以能吸引这难民，是因为罗马尼亚人民的高素质、热情和开放的胸怀；…
-
-时事述评 星期二, 22 12 月 2026
-
-罗马尼亚反共革命至今已过去37年，这场革命始于我国西部的蒂米什瓦拉市。在东欧共产主义政权崩溃以及罗马尼亚民众对生活水平极度不满的背景下，事态迅速爆发，并迅速演变为席卷全国多个城市的反抗独裁统治的起义。这场革命的导火索始于蒂米什瓦拉，起因是当地民众声援改革宗牧师拉斯洛·托克什，当局企图将他驱逐到其他地…
-
-时事述评 星期一, 21 12 月 2026
-
-罗马尼亚东部的安全局势持续承受压力，此前我国领海和领空接连发生多起事件，促使当局采取额外的监控措施。周日，罗马尼亚东部边境再次进入警戒状态。一架无人机侵入罗马尼亚国家领空，出现在黑海上空，随后被罗马尼亚空军的一架F-16战斗机击落。罗马尼亚国防部宣布，在罗马尼亚执行任务的罗马尼亚和土耳其战斗机多次紧…
-
-时事述评 星期五, 18 12 月 2026
-
-罗马尼亚国家银行公布的数据显示，今年前10个月，罗马尼亚经常账户赤字，即对外经济往来中支出超过收入的差额，接近260亿欧元，比2025年同期增加了10亿欧元。赤字扩大主要源于货物贸易逆差的增加。服务贸易顺差虽然有所扩大，尤其是在运输、信息技术和通信领域，但仍不足以抵消货物贸易逆差的增幅。与此同时，外…
-
-时事述评 星期四, 17 12 月 2026
-
-应罗马尼亚总统尼库绍尔·达恩的邀请，葡萄牙总统安东尼奥·何塞·马丁斯·塞古罗对罗马尼亚进行了为期两天的正式访问。鉴于近几个月来俄罗斯无人机袭击商船，会谈议程主要围绕国防合作展开，重点讨论了黑海地区的安全局势。此外，双方还讨论了旨在平息俄乌冲突的和平谈判，以及继续向乌克兰提供积极支持的问题。 会晤中，…
-
-时事述评 星期三, 16 12 月 2026
-
-欧盟委员会暂缓拨付罗马尼亚国家经济复苏计划中超过20亿欧元的资金。罗马尼亚有两个月的时间向欧委会提交说明和证明材料，争取解冻这笔资金。罗马尼亚预计仍可根据最近两笔申请获得超过42亿欧元。 罗马尼亚分别在8月中旬和9月底向欧盟委员会提交了两笔拨款申请。罗马尼亚投资和欧盟项目部近日收到评估结果。欧委会认…
-
-时事述评 星期二, 15 12 月 2026
-
-根据罗马尼亚国家统计局最新公布的数据，罗马尼亚的通货膨胀率出现放缓迹象。数据显示，11月份年通货膨胀率小幅下降至6.7%，低于10月份的6.9%。这一变化表明物价上涨速度有所放缓，但这并不意味着罗马尼亚民众购买所需商品和服务的价格会降低。国家统计局的数据显示，消费者价格继续上涨，环比上涨0.23%。…
-
-时事述评 星期一, 14 12 月 2026
-
-全球最大20个经济体（G20）的领导人于周日陆续抵达迈阿密。在全球分歧不断加深、冲突日益升级的背景下，此次峰会将再次考验多边组织的相关性及其国际影响力。 据美联社报道，此次峰会标志着美国担任G20轮值主席国的一年任期即将结束。此前，特朗普政府因对南非政策不满，于2025年抵制了在南非举行的相关会议。…
-
-Muzeul Național al Țăranului Român
-
-Liga Studentilor Romani din Strainatate - LSRS
-
-Modernism | The Leading Romanian Art Magazine Online
-
-Institului European din România
-
-Institutul Francez din România – Bucureşti
-
-Muzeul Național de Artă al României
-
-Radio Prague International
-
-Muzeul Național de Istorie a României
-
-Radio Canada International
-
-Muzeul Național al Satului „Dimitrie Gusti”
-
-Strona główna - English Section - polskieradio.pl
-
-creart - Centrul de Creație Artă și Tradiție al Municipiului Bucuresti
-
-BUCPRESS - știri din Cernăuți
-
-AIB | the trade association for international broadcasters
-
-News and current affairs from Germany and around the world
-
-Comunità radiotelevisiva italofona
-
-Zeno Media - The Everything Audio Company
-
-* Rador Radio România
-
-* Sala Radio & Orchestre și Coruri
-
-* 罗马尼亚国际广播电台网站利用规定与条件 * 频率 * 联系方式 * Politica Cookie * Politica de confidențialitate * Modifică Setările;)
-
-罗马尼亚国际广播电台 © 2026
-
-Str. General Berthelot, Nr. 60-64, RO-010165, București, România
-
-)
-
-) 搜索
-
-搜索
-
 
 ---
 ### 2026年12月8日：罗马尼亚拥有必要的天然气和电力资源
 
-*2026-12-08 14:19*
-
-))
-
-<div align="center"><img src="https://www.rri.ro/wp-content/themes/rri/images/MagnifyingGlass.svg"></div>
-
-首頁 » 现实时事 » 时事述评 » 2026年12月8日：罗马尼亚拥有必要的天然气和电力资源
+*2026-12-08 14:19｜Daniela Budu, Roxana Ribu (洛河)*
 
 罗马尼亚政府宣布，我国已确保今年冬季民众和经济所需的天然气和电力资源充足，天然气库存约为77%，高于欧盟为62%的平均水平。
-
-Radio Romania International
 
 Daniela Budu 和 Roxana Ribu (洛河) , 08.12.2026, 16:19
 
@@ -4490,237 +798,45 @@ Daniela Budu 和 Roxana Ribu (洛河) , 08.12.2026, 16:19
 
 目前，临时部长一职由总理卢卡·尼库列斯库代理。
 
-无线电反馈
-
-Currency Converter
-
-货币换算 RON/EUR : 周三, 23 12 月.
-
-SoundCloud 播放列表
-
-时事述评 星期三, 23 12 月 2026
-
-联合国难民署驻罗马尼亚代表帕布罗·萨帕塔表示，罗马尼亚不再仅仅是一个中转国，而是已成为难民的安置国，约有20万5千名逃离战火的人在这里找到了新家。他指出，其中大多数来自乌克兰，也有来自叙利亚、伊拉克或阿富汗的人。萨帕塔还表示，罗马尼亚之所以能吸引这难民，是因为罗马尼亚人民的高素质、热情和开放的胸怀；…
-
-时事述评 星期二, 22 12 月 2026
-
-罗马尼亚反共革命至今已过去37年，这场革命始于我国西部的蒂米什瓦拉市。在东欧共产主义政权崩溃以及罗马尼亚民众对生活水平极度不满的背景下，事态迅速爆发，并迅速演变为席卷全国多个城市的反抗独裁统治的起义。这场革命的导火索始于蒂米什瓦拉，起因是当地民众声援改革宗牧师拉斯洛·托克什，当局企图将他驱逐到其他地…
-
-时事述评 星期一, 21 12 月 2026
-
-罗马尼亚东部的安全局势持续承受压力，此前我国领海和领空接连发生多起事件，促使当局采取额外的监控措施。周日，罗马尼亚东部边境再次进入警戒状态。一架无人机侵入罗马尼亚国家领空，出现在黑海上空，随后被罗马尼亚空军的一架F-16战斗机击落。罗马尼亚国防部宣布，在罗马尼亚执行任务的罗马尼亚和土耳其战斗机多次紧…
-
-时事述评 星期五, 18 12 月 2026
-
-罗马尼亚国家银行公布的数据显示，今年前10个月，罗马尼亚经常账户赤字，即对外经济往来中支出超过收入的差额，接近260亿欧元，比2025年同期增加了10亿欧元。赤字扩大主要源于货物贸易逆差的增加。服务贸易顺差虽然有所扩大，尤其是在运输、信息技术和通信领域，但仍不足以抵消货物贸易逆差的增幅。与此同时，外…
-
-时事述评 星期四, 17 12 月 2026
-
-应罗马尼亚总统尼库绍尔·达恩的邀请，葡萄牙总统安东尼奥·何塞·马丁斯·塞古罗对罗马尼亚进行了为期两天的正式访问。鉴于近几个月来俄罗斯无人机袭击商船，会谈议程主要围绕国防合作展开，重点讨论了黑海地区的安全局势。此外，双方还讨论了旨在平息俄乌冲突的和平谈判，以及继续向乌克兰提供积极支持的问题。 会晤中，…
-
-时事述评 星期三, 16 12 月 2026
-
-欧盟委员会暂缓拨付罗马尼亚国家经济复苏计划中超过20亿欧元的资金。罗马尼亚有两个月的时间向欧委会提交说明和证明材料，争取解冻这笔资金。罗马尼亚预计仍可根据最近两笔申请获得超过42亿欧元。 罗马尼亚分别在8月中旬和9月底向欧盟委员会提交了两笔拨款申请。罗马尼亚投资和欧盟项目部近日收到评估结果。欧委会认…
-
-时事述评 星期二, 15 12 月 2026
-
-根据罗马尼亚国家统计局最新公布的数据，罗马尼亚的通货膨胀率出现放缓迹象。数据显示，11月份年通货膨胀率小幅下降至6.7%，低于10月份的6.9%。这一变化表明物价上涨速度有所放缓，但这并不意味着罗马尼亚民众购买所需商品和服务的价格会降低。国家统计局的数据显示，消费者价格继续上涨，环比上涨0.23%。…
-
-时事述评 星期一, 14 12 月 2026
-
-全球最大20个经济体（G20）的领导人于周日陆续抵达迈阿密。在全球分歧不断加深、冲突日益升级的背景下，此次峰会将再次考验多边组织的相关性及其国际影响力。 据美联社报道，此次峰会标志着美国担任G20轮值主席国的一年任期即将结束。此前，特朗普政府因对南非政策不满，于2025年抵制了在南非举行的相关会议。…
-
-Muzeul Național al Țăranului Român
-
-Liga Studentilor Romani din Strainatate - LSRS
-
-Modernism | The Leading Romanian Art Magazine Online
-
-Institului European din România
-
-Institutul Francez din România – Bucureşti
-
-Muzeul Național de Artă al României
-
-Radio Prague International
-
-Muzeul Național de Istorie a României
-
-Radio Canada International
-
-Muzeul Național al Satului „Dimitrie Gusti”
-
-Strona główna - English Section - polskieradio.pl
-
-creart - Centrul de Creație Artă și Tradiție al Municipiului Bucuresti
-
-BUCPRESS - știri din Cernăuți
-
-AIB | the trade association for international broadcasters
-
-News and current affairs from Germany and around the world
-
-Comunità radiotelevisiva italofona
-
-Zeno Media - The Everything Audio Company
-
-* Rador Radio România
-
-* Sala Radio & Orchestre și Coruri
-
-* 罗马尼亚国际广播电台网站利用规定与条件 * 频率 * 联系方式 * Politica Cookie * Politica de confidențialitate * Modifică Setările;)
-
-罗马尼亚国际广播电台 © 2026
-
-Str. General Berthelot, Nr. 60-64, RO-010165, București, România
-
-)
-
-) 搜索
-
-搜索
-
 
 ---
 ### 2026年12月4日：新闻
 
-*2026-12-04 15:00*
+*2026-12-04 15:00｜Serban Toader (谢芦宾)*
 
-))
-
-<div align="center"><img src="https://www.rri.ro/wp-content/themes/rri/images/MagnifyingGlass.svg"></div>
-
-首頁 » 现实时事 » 时事述评 » 2026年12月4日：新闻
+2026年12月4日：新闻 布加勒斯特 罗马尼亚和保加利亚将加强合作，共同维护黑海航行安全，保护欧盟外部边界， […]
 
 由罗马尼亚导演克里斯蒂安·蒙久执导的电影《峡湾》，近日又获得了多个美国电影奖项的提名，包括2027年独立精神奖、阿斯特拉电影奖，以及2026年
 
 Serban Toader (谢芦宾) , 04.12.2026, 17:00
 
-2026 年 12 月 4 日：新闻
-
 两国总统星期三在罗马尼亚东南部港口城市康斯坦察参观了黑海交通观察、监测与控制系统的指挥控制中心。双方还讨论了在两国之间修建一座新的多瑙河大桥的计划。在欧盟事务方面，两国重申了共同立场，主张保留用于地区凝聚力和农业发展的资金，同时确保发展水平相对较低的国家也能参与提高竞争力的相关计划。请大家在时事述评节目里收听详细报道。
 
 第 33 届 Gaudeamus 罗马尼亚广播公司图书博览会正在布加勒斯特举行，将持续到本周日。本届书展安排了约 600 场活动，包括新书发布会、专题讨论、作家见面会和签名活动。参展商的各类优惠和特别项目也可以通过 gaudeamus.ro 网站了解。
 
-星期三的开幕式上，罗马尼亚总理卢卡·尼库列斯库和文化部长伊娅娜·乔坎出席了活动。这是罗马尼亚历史最悠久的图书博览会，由罗马尼亚广播公司主办。
+星期三的开幕式上，罗马尼亚总理卢卡 · 尼库列斯库和文化部长伊娅娜 · 乔坎出席了活动。这是罗马尼亚历史最悠久的图书博览会，由罗马尼亚广播公司主办。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/fjord-afis_16x9.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/12/fjord-afis_16x9.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Filmul „Fjord”, regizat de Cristian Mungiu</em></p>
 
 由罗马尼亚导演克里斯蒂安·蒙久执导的电影《峡湾》，近日又获得了多个美国电影奖项的提名，包括2027年独立精神奖、阿斯特拉电影奖，以及2026年堪萨斯城影评人协会奖。
 
 目前，蒙久正在美国积极开展影片的宣传活动。《峡湾》曾为他赢得 2026 年戛纳电影节金棕榈奖，同时也是罗马尼亚选送参加 2027 年奥斯卡奖最佳国际影片评选的作品。此外，在第 39 届欧洲电影学院奖评选中，《峡湾》也获得了五项提名。
 
-无线电反馈
-
-Currency Converter
-
-货币换算 RON/EUR : 周三, 23 12 月.
-
-SoundCloud 播放列表
-
-时事述评 星期三, 23 12 月 2026
-
-联合国难民署驻罗马尼亚代表帕布罗·萨帕塔表示，罗马尼亚不再仅仅是一个中转国，而是已成为难民的安置国，约有20万5千名逃离战火的人在这里找到了新家。他指出，其中大多数来自乌克兰，也有来自叙利亚、伊拉克或阿富汗的人。萨帕塔还表示，罗马尼亚之所以能吸引这难民，是因为罗马尼亚人民的高素质、热情和开放的胸怀；…
-
-时事述评 星期二, 22 12 月 2026
-
-罗马尼亚反共革命至今已过去37年，这场革命始于我国西部的蒂米什瓦拉市。在东欧共产主义政权崩溃以及罗马尼亚民众对生活水平极度不满的背景下，事态迅速爆发，并迅速演变为席卷全国多个城市的反抗独裁统治的起义。这场革命的导火索始于蒂米什瓦拉，起因是当地民众声援改革宗牧师拉斯洛·托克什，当局企图将他驱逐到其他地…
-
-时事述评 星期一, 21 12 月 2026
-
-罗马尼亚东部的安全局势持续承受压力，此前我国领海和领空接连发生多起事件，促使当局采取额外的监控措施。周日，罗马尼亚东部边境再次进入警戒状态。一架无人机侵入罗马尼亚国家领空，出现在黑海上空，随后被罗马尼亚空军的一架F-16战斗机击落。罗马尼亚国防部宣布，在罗马尼亚执行任务的罗马尼亚和土耳其战斗机多次紧…
-
-时事述评 星期五, 18 12 月 2026
-
-罗马尼亚国家银行公布的数据显示，今年前10个月，罗马尼亚经常账户赤字，即对外经济往来中支出超过收入的差额，接近260亿欧元，比2025年同期增加了10亿欧元。赤字扩大主要源于货物贸易逆差的增加。服务贸易顺差虽然有所扩大，尤其是在运输、信息技术和通信领域，但仍不足以抵消货物贸易逆差的增幅。与此同时，外…
-
-时事述评 星期四, 17 12 月 2026
-
-应罗马尼亚总统尼库绍尔·达恩的邀请，葡萄牙总统安东尼奥·何塞·马丁斯·塞古罗对罗马尼亚进行了为期两天的正式访问。鉴于近几个月来俄罗斯无人机袭击商船，会谈议程主要围绕国防合作展开，重点讨论了黑海地区的安全局势。此外，双方还讨论了旨在平息俄乌冲突的和平谈判，以及继续向乌克兰提供积极支持的问题。 会晤中，…
-
-时事述评 星期三, 16 12 月 2026
-
-欧盟委员会暂缓拨付罗马尼亚国家经济复苏计划中超过20亿欧元的资金。罗马尼亚有两个月的时间向欧委会提交说明和证明材料，争取解冻这笔资金。罗马尼亚预计仍可根据最近两笔申请获得超过42亿欧元。 罗马尼亚分别在8月中旬和9月底向欧盟委员会提交了两笔拨款申请。罗马尼亚投资和欧盟项目部近日收到评估结果。欧委会认…
-
-时事述评 星期二, 15 12 月 2026
-
-根据罗马尼亚国家统计局最新公布的数据，罗马尼亚的通货膨胀率出现放缓迹象。数据显示，11月份年通货膨胀率小幅下降至6.7%，低于10月份的6.9%。这一变化表明物价上涨速度有所放缓，但这并不意味着罗马尼亚民众购买所需商品和服务的价格会降低。国家统计局的数据显示，消费者价格继续上涨，环比上涨0.23%。…
-
-时事述评 星期一, 14 12 月 2026
-
-全球最大20个经济体（G20）的领导人于周日陆续抵达迈阿密。在全球分歧不断加深、冲突日益升级的背景下，此次峰会将再次考验多边组织的相关性及其国际影响力。 据美联社报道，此次峰会标志着美国担任G20轮值主席国的一年任期即将结束。此前，特朗普政府因对南非政策不满，于2025年抵制了在南非举行的相关会议。…
-
-Muzeul Național al Țăranului Român
-
-Liga Studentilor Romani din Strainatate - LSRS
-
-Modernism | The Leading Romanian Art Magazine Online
-
-Institului European din România
-
-Institutul Francez din România – Bucureşti
-
-Muzeul Național de Artă al României
-
-Radio Prague International
-
-Muzeul Național de Istorie a României
-
-Radio Canada International
-
-Muzeul Național al Satului „Dimitrie Gusti”
-
-Strona główna - English Section - polskieradio.pl
-
-creart - Centrul de Creație Artă și Tradiție al Municipiului Bucuresti
-
-BUCPRESS - știri din Cernăuți
-
-AIB | the trade association for international broadcasters
-
-News and current affairs from Germany and around the world
-
-Comunità radiotelevisiva italofona
-
-Zeno Media - The Everything Audio Company
-
-* Rador Radio România
-
-* Sala Radio & Orchestre și Coruri
-
-* 罗马尼亚国际广播电台网站利用规定与条件 * 频率 * 联系方式 * Politica Cookie * Politica de confidențialitate * Modifică Setările;)
-
-罗马尼亚国际广播电台 © 2026
-
-Str. General Berthelot, Nr. 60-64, RO-010165, București, România
-
-)
-
-) 搜索
-
-搜索
-
 
 ---
 ### 时事述评
 
-*2026-12-04 14:57*
+*2026-12-04 14:57｜Serban Toader (谢芦宾)*
 
-))
-
-<div align="center"><img src="https://www.rri.ro/wp-content/themes/rri/images/MagnifyingGlass.svg"></div>
-
-罗马尼亚与保加利亚将加强黑海合作
-
-时事述评
+罗马尼亚和保加利亚决定加强在黑海地区的合作。 两国将共同努力，提高黑海航行安全，保护欧盟外部边界 […]
 
 Serban Toader (谢芦宾) , 04.12.2026, 16:57
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/04/pod-giurgiu-ruse-foto-politia-de-frontiera.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/04/pod-giurgiu-ruse-foto-politia-de-frontiera.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Podul Prieteniei Giurgiu – Ruse</em></p>
 
 罗马尼亚和保加利亚决定加强在黑海地区的合作。
 
-两国将共同努力，提高黑海航行安全，保护欧盟外部边界，并加强北约东翼的安全。这是罗马尼亚总统尼库绍尔·丹和保加利亚总统伊利亚娜·约托娃共同传达的信息。
+两国将共同努力，提高黑海航行安全，保护欧盟外部边界，并加强北约东翼的安全。这是罗马尼亚总统尼库绍尔 · 丹和保加利亚总统伊利亚娜 · 约托娃共同传达的信息。
 
 星期三，两位总统参观了在罗马尼亚东南部港口城市康斯坦察 举行的 黑海交通观察、监测与控制系统的指挥控制中心。
 
@@ -4728,119 +844,23 @@ Serban Toader (谢芦宾) , 04.12.2026, 16:57
 
 罗马尼亚总统表示，两国将签署一份谅解备忘录，明确双方在黑海安全中心项目中的职责分工。该中心将在保加利亚瓦尔纳 港口 和罗马尼亚康斯坦察分别设立一个工作地点。
 
-尼库绍尔 ·丹 说 ： “ _我们承诺，到_ _2028 年秋季，将在康斯坦察建成永久性_ _的_ _总部。在此之前，计划于_ _2027 年春季设立一个临时办公地点，让相关工作能够先行开展。目前，双方正在起草一份谅解备忘录，计划于今年年底_ _之_ _前_ _得到_ _签署。_ _”_
+尼库绍尔 · 丹 说 ： “ 我们承诺，到 2028 年秋季，将在康斯坦察建成永久性 的 总部。在此之前，计划于 2027 年春季设立一个临时办公地点，让相关工作能够先行开展。目前，双方正在起草一份谅解备忘录，计划于今年年底 之 前 得到 签署。 ”
 
-罗马尼亚 同 保加利亚还将共同努力，让国际社会更加关注黑海的重要性。黑海不仅是通往欧洲的重要经济门户，也是维护北约东翼安全的关键地区。保加利亚总统也 强调了两国合作的重要性：“_我们最重要的是寻找双方的共同点。因为我们相信，只有团结一致、立场相同，才_ _能够_ _更好地维护共同立场。团结起来，也_ _能够_ _让我们在与合作伙伴打交道时更_ _具_ _说服力。_
+罗马尼亚 同 保加利亚还将共同努力，让国际社会更加关注黑海的重要性。黑海不仅是通往欧洲的重要经济门户，也是维护北约东翼安全的关键地区。 保加利亚总统也 强调了两国合作的重要性： “ 我们最重要的是寻找双方的共同点。因为我们相信，只有团结一致、立场相同，才 能够 更好地维护共同立场。团结起来，也 能够 让我们在与合作伙伴打交道时更 具 说服力。
 
 两国总统还讨论了修建连接 左岸的 久尔久 市跟右岸的保加利亚城市 鲁塞的一座新 的 多瑙河大桥的可能性，以及开发多瑙河沿岸其他交通线路的问题。
 
-在欧盟事务方面，双方重申了共同立场，主张保留用于地区凝聚力和农业发展的资金，同时确保发展水平相对较低的国家也 能够 参与提高竞争力的相关计划。保加利亚总统还与罗马尼亚总理卢卡·尼库列斯库举行了会谈，讨论两国互联互通以及黑海安全问题。
+在欧盟事务方面，双方重申了共同立场，主张保留用于地区凝聚力和农业发展的资金，同时确保发展水平相对较低的国家也 能够 参与提高竞争力的相关计划。保加利亚总统还与罗马尼亚总理卢卡 · 尼库列斯库举行了会谈，讨论两国互联互通以及黑海安全问题。
 
 罗马尼亚总理强调，继续推进跨境交通基础设施和能源可持续发展等战略项目十分重要。他向保加利亚总统保证，布加勒斯特将支持保加利亚筹备 2027 年 4 月举行的区域互联互通峰会。
 
-双方还谈到了加强协调、扩大共同声音的重要性。尤其是明年，两国将共同 庆祝 加入欧盟 20 周年。另一方面，罗总理 对近年来两国双边贸易的积极发展表示欢迎。去 年，罗马尼亚与保加利亚的贸易额达到 103 亿欧元，创下 了 历史新高。
-
-无线电反馈
-
-Currency Converter
-
-货币换算 RON/EUR : 周三, 23 12 月.
-
-SoundCloud 播放列表
-
-时事述评 星期三, 23 12 月 2026
-
-联合国难民署驻罗马尼亚代表帕布罗·萨帕塔表示，罗马尼亚不再仅仅是一个中转国，而是已成为难民的安置国，约有20万5千名逃离战火的人在这里找到了新家。他指出，其中大多数来自乌克兰，也有来自叙利亚、伊拉克或阿富汗的人。萨帕塔还表示，罗马尼亚之所以能吸引这难民，是因为罗马尼亚人民的高素质、热情和开放的胸怀；…
-
-时事述评 星期二, 22 12 月 2026
-
-罗马尼亚反共革命至今已过去37年，这场革命始于我国西部的蒂米什瓦拉市。在东欧共产主义政权崩溃以及罗马尼亚民众对生活水平极度不满的背景下，事态迅速爆发，并迅速演变为席卷全国多个城市的反抗独裁统治的起义。这场革命的导火索始于蒂米什瓦拉，起因是当地民众声援改革宗牧师拉斯洛·托克什，当局企图将他驱逐到其他地…
-
-时事述评 星期一, 21 12 月 2026
-
-罗马尼亚东部的安全局势持续承受压力，此前我国领海和领空接连发生多起事件，促使当局采取额外的监控措施。周日，罗马尼亚东部边境再次进入警戒状态。一架无人机侵入罗马尼亚国家领空，出现在黑海上空，随后被罗马尼亚空军的一架F-16战斗机击落。罗马尼亚国防部宣布，在罗马尼亚执行任务的罗马尼亚和土耳其战斗机多次紧…
-
-时事述评 星期五, 18 12 月 2026
-
-罗马尼亚国家银行公布的数据显示，今年前10个月，罗马尼亚经常账户赤字，即对外经济往来中支出超过收入的差额，接近260亿欧元，比2025年同期增加了10亿欧元。赤字扩大主要源于货物贸易逆差的增加。服务贸易顺差虽然有所扩大，尤其是在运输、信息技术和通信领域，但仍不足以抵消货物贸易逆差的增幅。与此同时，外…
-
-时事述评 星期四, 17 12 月 2026
-
-应罗马尼亚总统尼库绍尔·达恩的邀请，葡萄牙总统安东尼奥·何塞·马丁斯·塞古罗对罗马尼亚进行了为期两天的正式访问。鉴于近几个月来俄罗斯无人机袭击商船，会谈议程主要围绕国防合作展开，重点讨论了黑海地区的安全局势。此外，双方还讨论了旨在平息俄乌冲突的和平谈判，以及继续向乌克兰提供积极支持的问题。 会晤中，…
-
-时事述评 星期三, 16 12 月 2026
-
-欧盟委员会暂缓拨付罗马尼亚国家经济复苏计划中超过20亿欧元的资金。罗马尼亚有两个月的时间向欧委会提交说明和证明材料，争取解冻这笔资金。罗马尼亚预计仍可根据最近两笔申请获得超过42亿欧元。 罗马尼亚分别在8月中旬和9月底向欧盟委员会提交了两笔拨款申请。罗马尼亚投资和欧盟项目部近日收到评估结果。欧委会认…
-
-时事述评 星期二, 15 12 月 2026
-
-根据罗马尼亚国家统计局最新公布的数据，罗马尼亚的通货膨胀率出现放缓迹象。数据显示，11月份年通货膨胀率小幅下降至6.7%，低于10月份的6.9%。这一变化表明物价上涨速度有所放缓，但这并不意味着罗马尼亚民众购买所需商品和服务的价格会降低。国家统计局的数据显示，消费者价格继续上涨，环比上涨0.23%。…
-
-时事述评 星期一, 14 12 月 2026
-
-全球最大20个经济体（G20）的领导人于周日陆续抵达迈阿密。在全球分歧不断加深、冲突日益升级的背景下，此次峰会将再次考验多边组织的相关性及其国际影响力。 据美联社报道，此次峰会标志着美国担任G20轮值主席国的一年任期即将结束。此前，特朗普政府因对南非政策不满，于2025年抵制了在南非举行的相关会议。…
-
-Muzeul Național al Țăranului Român
-
-Liga Studentilor Romani din Strainatate - LSRS
-
-Modernism | The Leading Romanian Art Magazine Online
-
-Institului European din România
-
-Institutul Francez din România – Bucureşti
-
-Muzeul Național de Artă al României
-
-Radio Prague International
-
-Muzeul Național de Istorie a României
-
-Radio Canada International
-
-Muzeul Național al Satului „Dimitrie Gusti”
-
-Strona główna - English Section - polskieradio.pl
-
-creart - Centrul de Creație Artă și Tradiție al Municipiului Bucuresti
-
-BUCPRESS - știri din Cernăuți
-
-AIB | the trade association for international broadcasters
-
-News and current affairs from Germany and around the world
-
-Comunità radiotelevisiva italofona
-
-Zeno Media - The Everything Audio Company
-
-* Rador Radio România
-
-* Sala Radio & Orchestre și Coruri
-
-* 罗马尼亚国际广播电台网站利用规定与条件 * 频率 * 联系方式 * Politica Cookie * Politica de confidențialitate * Modifică Setările;)
-
-罗马尼亚国际广播电台 © 2026
-
-Str. General Berthelot, Nr. 60-64, RO-010165, București, România
-
-)
-
-) 搜索
-
-搜索
+双方还谈到了加强协调、扩大共同声音的重要性。尤其是明年，两国将共同 庆祝 加入欧盟 20 周年。另一方面， 罗总理 对近年来两国双边贸易的积极发展表示欢迎。 去 年，罗马尼亚与保加利亚的贸易额达到 103 亿欧元，创下 了 历史新高。
 
 
 ---
 ### 2026年12月3日：有关毒品走私和使用的调查
 
-*2026-12-03 10:11*
-
-))
-
-<div align="center"><img src="https://www.rri.ro/wp-content/themes/rri/images/MagnifyingGlass.svg"></div>
-
-首頁 » Actualitate » 时事述评 » 2026年12月3日：有关毒品走私和使用的调查
+*2026-12-03 10:11｜Radio România Internațional*
 
 欧洲人希望采取更强硬的措施打击毒品贩运，但对于使用行为更倾向于帮助和支持，而非惩罚行动。
 
@@ -4866,115 +886,15 @@ Radio România Internațional , 03.12.2026, 12:11
 
 该调查基于来自35个欧洲国家（包括欧盟27个成员国）的9万5883名15岁以上受访者的回答。
 
-无线电反馈
-
-Currency Converter
-
-货币换算 RON/EUR : 周三, 23 12 月.
-
-SoundCloud 播放列表
-
-时事述评 星期三, 23 12 月 2026
-
-联合国难民署驻罗马尼亚代表帕布罗·萨帕塔表示，罗马尼亚不再仅仅是一个中转国，而是已成为难民的安置国，约有20万5千名逃离战火的人在这里找到了新家。他指出，其中大多数来自乌克兰，也有来自叙利亚、伊拉克或阿富汗的人。萨帕塔还表示，罗马尼亚之所以能吸引这难民，是因为罗马尼亚人民的高素质、热情和开放的胸怀；…
-
-时事述评 星期二, 22 12 月 2026
-
-罗马尼亚反共革命至今已过去37年，这场革命始于我国西部的蒂米什瓦拉市。在东欧共产主义政权崩溃以及罗马尼亚民众对生活水平极度不满的背景下，事态迅速爆发，并迅速演变为席卷全国多个城市的反抗独裁统治的起义。这场革命的导火索始于蒂米什瓦拉，起因是当地民众声援改革宗牧师拉斯洛·托克什，当局企图将他驱逐到其他地…
-
-时事述评 星期一, 21 12 月 2026
-
-罗马尼亚东部的安全局势持续承受压力，此前我国领海和领空接连发生多起事件，促使当局采取额外的监控措施。周日，罗马尼亚东部边境再次进入警戒状态。一架无人机侵入罗马尼亚国家领空，出现在黑海上空，随后被罗马尼亚空军的一架F-16战斗机击落。罗马尼亚国防部宣布，在罗马尼亚执行任务的罗马尼亚和土耳其战斗机多次紧…
-
-时事述评 星期五, 18 12 月 2026
-
-罗马尼亚国家银行公布的数据显示，今年前10个月，罗马尼亚经常账户赤字，即对外经济往来中支出超过收入的差额，接近260亿欧元，比2025年同期增加了10亿欧元。赤字扩大主要源于货物贸易逆差的增加。服务贸易顺差虽然有所扩大，尤其是在运输、信息技术和通信领域，但仍不足以抵消货物贸易逆差的增幅。与此同时，外…
-
-时事述评 星期四, 17 12 月 2026
-
-应罗马尼亚总统尼库绍尔·达恩的邀请，葡萄牙总统安东尼奥·何塞·马丁斯·塞古罗对罗马尼亚进行了为期两天的正式访问。鉴于近几个月来俄罗斯无人机袭击商船，会谈议程主要围绕国防合作展开，重点讨论了黑海地区的安全局势。此外，双方还讨论了旨在平息俄乌冲突的和平谈判，以及继续向乌克兰提供积极支持的问题。 会晤中，…
-
-时事述评 星期三, 16 12 月 2026
-
-欧盟委员会暂缓拨付罗马尼亚国家经济复苏计划中超过20亿欧元的资金。罗马尼亚有两个月的时间向欧委会提交说明和证明材料，争取解冻这笔资金。罗马尼亚预计仍可根据最近两笔申请获得超过42亿欧元。 罗马尼亚分别在8月中旬和9月底向欧盟委员会提交了两笔拨款申请。罗马尼亚投资和欧盟项目部近日收到评估结果。欧委会认…
-
-时事述评 星期二, 15 12 月 2026
-
-根据罗马尼亚国家统计局最新公布的数据，罗马尼亚的通货膨胀率出现放缓迹象。数据显示，11月份年通货膨胀率小幅下降至6.7%，低于10月份的6.9%。这一变化表明物价上涨速度有所放缓，但这并不意味着罗马尼亚民众购买所需商品和服务的价格会降低。国家统计局的数据显示，消费者价格继续上涨，环比上涨0.23%。…
-
-时事述评 星期一, 14 12 月 2026
-
-全球最大20个经济体（G20）的领导人于周日陆续抵达迈阿密。在全球分歧不断加深、冲突日益升级的背景下，此次峰会将再次考验多边组织的相关性及其国际影响力。 据美联社报道，此次峰会标志着美国担任G20轮值主席国的一年任期即将结束。此前，特朗普政府因对南非政策不满，于2025年抵制了在南非举行的相关会议。…
-
-Muzeul Național al Țăranului Român
-
-Liga Studentilor Romani din Strainatate - LSRS
-
-Modernism | The Leading Romanian Art Magazine Online
-
-Institului European din România
-
-Institutul Francez din România – Bucureşti
-
-Muzeul Național de Artă al României
-
-Radio Prague International
-
-Muzeul Național de Istorie a României
-
-Radio Canada International
-
-Muzeul Național al Satului „Dimitrie Gusti”
-
-Strona główna - English Section - polskieradio.pl
-
-creart - Centrul de Creație Artă și Tradiție al Municipiului Bucuresti
-
-BUCPRESS - știri din Cernăuți
-
-AIB | the trade association for international broadcasters
-
-News and current affairs from Germany and around the world
-
-Comunità radiotelevisiva italofona
-
-Zeno Media - The Everything Audio Company
-
-* Rador Radio România
-
-* Sala Radio & Orchestre și Coruri
-
-* 罗马尼亚国际广播电台网站利用规定与条件 * 频率 * 联系方式 * Politica Cookie * Politica de confidențialitate * Modifică Setările;)
-
-罗马尼亚国际广播电台 © 2026
-
-Str. General Berthelot, Nr. 60-64, RO-010165, București, România
-
-)
-
-) 搜索
-
-搜索
-
 
 ---
 ### 2026年12月2日：国防、安全与韧性银行
 
-*2026-12-02 08:18*
-
-) )
-
-<div align="center"><img src="https://www.rri.ro/wp-content/themes/rri/images/MagnifyingGlass.svg"></div>
-
-<div align="center"><img src="https://www.rri.ro/wp-content/themes/rri/images/List.svg"></div>
-
-首頁 » 现实时事 » 时事述评 » 2026年12月2日：国防、安全与韧性银行
+*2026-12-02 08:18｜Daniela Budu, Irina Ivașcu （逸雪）*
 
 布加勒斯特将设立国防、安全与韧性银行南翼区域办事处。这家新成立的国际金融机构将支持战略领域的投资。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/11/alexandru-nazare-foto-gov-ro_16x9.jpg?w=800&ssl=1&quality=75"></div>
-
-Alexandru Nazare
+<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/11/alexandru-nazare-foto-gov-ro_16x9.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Alexandru Nazare</em></p>
 
 Daniela Budu 和 Irina Ivașcu （逸雪） , 02.12.2026, 10:18
 
@@ -4986,117 +906,15 @@ Daniela Budu 和 Irina Ivașcu （逸雪） , 02.12.2026, 10:18
 
 亚历山德鲁·纳扎雷说：“作为创始成员国，我们有责任参与建设一家稳健、可信的金融机构，使各国的安全承诺转化为实实在在的投资，让罗马尼亚经济长期受益。”接下来，各方将履行协议批准程序，为银行注资，并推动其投入运营。罗马尼亚将继续积极参与各阶段的筹建工作。该银行将与欧洲投资银行、欧洲安全行动计划（SAFE）以及各国开发银行形成互补。
 
-逸雪（翻译）
-
-无线电反馈
-
-Currency Converter
-
-货币换算 RON/EUR : 周三, 23 12 月.
-
-SoundCloud 播放列表
-
-时事述评 星期三, 23 12 月 2026
-
-联合国难民署驻罗马尼亚代表帕布罗·萨帕塔表示，罗马尼亚不再仅仅是一个中转国，而是已成为难民的安置国，约有20万5千名逃离战火的人在这里找到了新家。他指出，其中大多数来自乌克兰，也有来自叙利亚、伊拉克或阿富汗的人。萨帕塔还表示，罗马尼亚之所以能吸引这难民，是因为罗马尼亚人民的高素质、热情和开放的胸怀；…
-
-时事述评 星期二, 22 12 月 2026
-
-罗马尼亚反共革命至今已过去37年，这场革命始于我国西部的蒂米什瓦拉市。在东欧共产主义政权崩溃以及罗马尼亚民众对生活水平极度不满的背景下，事态迅速爆发，并迅速演变为席卷全国多个城市的反抗独裁统治的起义。这场革命的导火索始于蒂米什瓦拉，起因是当地民众声援改革宗牧师拉斯洛·托克什，当局企图将他驱逐到其他地…
-
-时事述评 星期一, 21 12 月 2026
-
-罗马尼亚东部的安全局势持续承受压力，此前我国领海和领空接连发生多起事件，促使当局采取额外的监控措施。周日，罗马尼亚东部边境再次进入警戒状态。一架无人机侵入罗马尼亚国家领空，出现在黑海上空，随后被罗马尼亚空军的一架F-16战斗机击落。罗马尼亚国防部宣布，在罗马尼亚执行任务的罗马尼亚和土耳其战斗机多次紧…
-
-时事述评 星期五, 18 12 月 2026
-
-罗马尼亚国家银行公布的数据显示，今年前10个月，罗马尼亚经常账户赤字，即对外经济往来中支出超过收入的差额，接近260亿欧元，比2025年同期增加了10亿欧元。赤字扩大主要源于货物贸易逆差的增加。服务贸易顺差虽然有所扩大，尤其是在运输、信息技术和通信领域，但仍不足以抵消货物贸易逆差的增幅。与此同时，外…
-
-时事述评 星期四, 17 12 月 2026
-
-应罗马尼亚总统尼库绍尔·达恩的邀请，葡萄牙总统安东尼奥·何塞·马丁斯·塞古罗对罗马尼亚进行了为期两天的正式访问。鉴于近几个月来俄罗斯无人机袭击商船，会谈议程主要围绕国防合作展开，重点讨论了黑海地区的安全局势。此外，双方还讨论了旨在平息俄乌冲突的和平谈判，以及继续向乌克兰提供积极支持的问题。 会晤中，…
-
-时事述评 星期三, 16 12 月 2026
-
-欧盟委员会暂缓拨付罗马尼亚国家经济复苏计划中超过20亿欧元的资金。罗马尼亚有两个月的时间向欧委会提交说明和证明材料，争取解冻这笔资金。罗马尼亚预计仍可根据最近两笔申请获得超过42亿欧元。 罗马尼亚分别在8月中旬和9月底向欧盟委员会提交了两笔拨款申请。罗马尼亚投资和欧盟项目部近日收到评估结果。欧委会认…
-
-时事述评 星期二, 15 12 月 2026
-
-根据罗马尼亚国家统计局最新公布的数据，罗马尼亚的通货膨胀率出现放缓迹象。数据显示，11月份年通货膨胀率小幅下降至6.7%，低于10月份的6.9%。这一变化表明物价上涨速度有所放缓，但这并不意味着罗马尼亚民众购买所需商品和服务的价格会降低。国家统计局的数据显示，消费者价格继续上涨，环比上涨0.23%。…
-
-时事述评 星期一, 14 12 月 2026
-
-全球最大20个经济体（G20）的领导人于周日陆续抵达迈阿密。在全球分歧不断加深、冲突日益升级的背景下，此次峰会将再次考验多边组织的相关性及其国际影响力。 据美联社报道，此次峰会标志着美国担任G20轮值主席国的一年任期即将结束。此前，特朗普政府因对南非政策不满，于2025年抵制了在南非举行的相关会议。…
-
-Muzeul Național al Țăranului Român
-
-Liga Studentilor Romani din Strainatate - LSRS
-
-Modernism | The Leading Romanian Art Magazine Online
-
-Institului European din România
-
-Institutul Francez din România – Bucureşti
-
-Muzeul Național de Artă al României
-
-Radio Prague International
-
-Muzeul Național de Istorie a României
-
-Radio Canada International
-
-Muzeul Național al Satului „Dimitrie Gusti”
-
-Strona główna - English Section - polskieradio.pl
-
-creart - Centrul de Creație Artă și Tradiție al Municipiului Bucuresti
-
-BUCPRESS - știri din Cernăuți
-
-AIB | the trade association for international broadcasters
-
-News and current affairs from Germany and around the world
-
-Comunità radiotelevisiva italofona
-
-Zeno Media - The Everything Audio Company
-
-* Rador Radio România
-
-* Sala Radio & Orchestre și Coruri
-
-* 罗马尼亚国际广播电台网站利用规定与条件 * 频率 * 联系方式 * Politica Cookie * Politica de confidențialitate * Modifică Setările;)
-
-罗马尼亚国际广播电台 © 2026
-
-Str. General Berthelot, Nr. 60-64, RO-010165, București, România
-
-)
-
-) 搜索
-
-搜索
-
 
 ---
 ### 2026年12月19日：一周要闻回顾
 
-*2026-12-19 21:01*
-
-) )
-
-<div align="center"><img src="https://www.rri.ro/wp-content/themes/rri/images/MagnifyingGlass.svg"></div>
-
-<div align="center"><img src="https://www.rri.ro/wp-content/themes/rri/images/List.svg"></div>
-
-首頁 » 现实时事 » 2026年12月19日：一周要闻回顾
+*2026-12-19 21:01｜Bogdan Matei, Roxana Ribu (洛河)*
 
 罗马尼亚国家统计局公布的数据显示，我国上个月年通货膨胀率降至6.7%，低于10月份的6.9%。然而，过去一年租金上涨了近38%，柴油价格上涨超过35%，汽油价格上涨22%，机票价格上涨近19%，电力价格上涨超过7%。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025.jpg?w=800&ssl=1&quality=75"></div>
-
-一周要闻回顾
+<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>一周要闻回顾</em></p>
 
 Bogdan Matei 和 Roxana Ribu (洛河) , 19.12.2026, 23:01
 
@@ -5110,113 +928,17 @@ Bogdan Matei 和 Roxana Ribu (洛河) , 19.12.2026, 23:01
 
 根据政治评级机构12月4日至6日进行的一项调查，60%的罗马尼亚人认为下一代的生活会更糟。31.2%的受访者认为年轻人和儿童的生活会比现在的成年人略差，27.9%的人认为会差很多，只有3.3%的人认为会好很多，14.9%的人认为会好一些，13.8%的人认为会和现在的成年人一样。近38%的人认为政治体制需要进行深刻的改革，但必须通过民主手段；同样比例的人认为体制存在严重缺陷，必须彻底替换，无论采用何种手段。只有14.7%的人认为体制存在问题，但可以逐步改进，1.3%的人认为体制运行良好，不需要重大改革。超过17%的受访者认为，罗马尼亚政界人士最迫切需要解决的问题是腐败。
 
-无线电反馈
-
-Currency Converter
-
-货币换算 RON/EUR : 周三, 23 12 月.
-
-SoundCloud 播放列表
-
-一周要闻回顾 星期六, 12 12 月 2026
-
-罗马尼亚将重新在《税法》中引入根据通胀率调整地方税费的机制，但明年各地方政府可自行决定是否按这一机制上调税费。罗马尼亚财政部在与地方政府代表进行磋商后公布了这一消息。双方还商定，2026年已经大幅上调的税种将不再纳入新一轮统一调整的范围。此前，按市场价值征收房产税的计划推迟实施，加之国家经济复苏计划…
-
-一周要闻回顾 星期六, 28 11 月 2026
-
-（一）罗马尼亚总统出席欧洲理事会特别会议 罗马尼亚总统尼库绍尔·达恩（Nicușor Dan）本周在布鲁塞尔出席欧洲理事会特别会议期间表示，罗马尼亚只能在本国领空击落俄罗斯无人机或导弹，如果在他国领空实施拦截，就可能构成直接参战。此前，波兰境内发生涉及俄罗斯导弹的事件，波方随后提议，如果能够确认无人…
-
-一周要闻回顾 星期六, 21 11 月 2026
-
-罗马尼亚国家银行将今年年底的通胀预期从6.1%上调至7.4%。同时，2027年12月的通胀预期也从3.4%上调至3.7%。罗马尼亚国家银行行长穆古尔·伊萨雷斯库表示，主要原因是国际燃料和能源价格上涨，其影响正蔓延至整个经济领域。但他同时指出，尽管面临通胀压力，预计假期期间不会出现异yì常的价格上涨，…
-
-一周要闻回顾 星期六, 14 11 月 2026
-
-欧盟委员会主席乌尔苏拉·冯·德莱恩周一对布加勒斯特进行正式访问，与总统尼库肖尔·丹及总理卢卡·尼库莱斯库举行了分别会谈。她与罗马尼亚国家元首共同探讨有关欧洲防务与安全问题，重点关注黑海地区的安全局势。其他议题涉及到欧洲竞争力（特别是当前的能源状况）、欧盟扩大（尤其是罗马尼亚对摩尔多瓦共和国的支持），…
-
-一周要闻回顾 星期六, 07 11 月 2026
-
-罗马尼亚情报局周四晚间宣布，罗马尼亚最大的机场——布加勒斯特奥托佩尼机场——再次收到虚假炸弹威胁。其中一起威胁针对的是一架经停布加勒斯特飞往特拉维夫的荷兰皇家航空公司航班。飞行员要求进行烟火检查，但罗马尼亚情报局随后宣布未发现爆炸装置。罗马尼亚情报局报告称，另一起警报内容不明，未采取任何措施。此前，…
-
-一周要闻回顾 星期六, 31 10 月 2026
-
-罗马尼亚反黑手党和反恐检察官局与罗马尼亚情报局本周记录并公布了三名外国公民的犯罪活动，其中两名是白俄罗斯人，一名是乌克兰人。据罗马尼亚情报局称，他们是受俄罗斯协调的破坏网络分子，9月份参与了罗马尼亚中部布拉索夫市一家工业平台的爆炸和纵火事件。该平台是罗马尼亚主要军工设备生产商的子公司。目前，针对这三…
-
-一周要闻回顾 星期六, 24 10 月 2026
-
-（一）罗马尼亚终于组建了一个拥有完整权力的政府 本周，罗马尼亚终于组建了一个拥有完整权力的政府，此前上一届政府于5月5日被议会通过不信任案罢免。以自由党人伊利耶·博洛冉（Ilie Bolojan）为首的，由国家自由党（PNL）、拯救罗马尼亚联盟（USR）和匈牙利族民主联盟（UDMR）组成的前政府，以…
-
-一周要闻回顾 星期六, 17 10 月 2026
-
-罗马尼亚外交部通知身处阿尔巴尼亚或计划前往阿尔巴尼亚的罗马尼亚公民，地拉那正在发生抗议活动，目前已演变为暴力事件。这些暴力事件可能造成交通和公共交通等部分中断，并可能蔓延至其他城市。鉴于此，罗马尼亚外交部建议罗马尼亚公民保持警惕，严格遵守当地政府的指示，并持续关注局势发展。地拉那的学生要求总理埃迪·…
-
-Muzeul Național al Țăranului Român
-
-Liga Studentilor Romani din Strainatate - LSRS
-
-Modernism | The Leading Romanian Art Magazine Online
-
-Institului European din România
-
-Institutul Francez din România – Bucureşti
-
-Muzeul Național de Artă al României
-
-Radio Prague International
-
-Muzeul Național de Istorie a României
-
-Radio Canada International
-
-Muzeul Național al Satului „Dimitrie Gusti”
-
-Strona główna - English Section - polskieradio.pl
-
-creart - Centrul de Creație Artă și Tradiție al Municipiului Bucuresti
-
-BUCPRESS - știri din Cernăuți
-
-AIB | the trade association for international broadcasters
-
-News and current affairs from Germany and around the world
-
-Comunità radiotelevisiva italofona
-
-Zeno Media - The Everything Audio Company
-
-* Rador Radio România
-
-* Sala Radio & Orchestre și Coruri
-
-* 罗马尼亚国际广播电台网站利用规定与条件 * 频率 * 联系方式 * Politica Cookie * Politica de confidențialitate * Modifică Setările;)
-
-罗马尼亚国际广播电台 © 2026
-
-Str. General Berthelot, Nr. 60-64, RO-010165, București, România
-
-)
-
-) 搜索
-
-搜索
-
 
 ---
 ### 2026年11月28日
 
-*2026-11-28 10:00*
+*2026-11-28 10:00｜Roxana Vasile, Irina Ivașcu （逸雪）*
 
-))
-
-<div align="center"><img src="https://www.rri.ro/wp-content/themes/rri/images/MagnifyingGlass.svg"></div>
-
-首頁 » Actualitate » 一周要闻回顾 » 2026年11月28日
+（一）罗马尼亚总统出席欧洲理事会特别会议 罗马尼亚总统尼库绍尔·达恩（Nicușor Dan）本周在布鲁塞尔出 […]
 
 罗马尼亚总统尼库绍尔·达恩本周在布鲁塞尔出席欧洲理事会特别会议期间表示，罗马尼亚只能在本国领空击落俄罗斯无人机或导弹，如果在他国领空实施拦截，就可能构成直接参战。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025.jpg?w=800&ssl=1&quality=75"></div>
-
-一周要闻回顾
+<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>一周要闻回顾</em></p>
 
 Roxana Vasile 和 Irina Ivașcu （逸雪） , 28.11.2026, 12:00
 
@@ -5224,15 +946,11 @@ Roxana Vasile 和 Irina Ivașcu （逸雪） , 28.11.2026, 12:00
 
 罗马尼亚总统尼库绍尔·达恩（Nicușor Dan）本周在布鲁塞尔出席欧洲理事会特别会议期间表示，罗马尼亚只能在本国领空击落俄罗斯无人机或导弹，如果在他国领空实施拦截，就可能构成直接参战。此前，波兰境内发生涉及俄罗斯导弹的事件，波方随后提议，如果能够确认无人机或导弹正飞向北约领空，盟国应在乌克兰上空击落它。此次会议讨论的首要议题是欧盟2028年至2034年的预算，各方在这一问题上的谈判十分艰难。欧盟各国领导人未能达成妥协，谈判将继续进行。分歧既涉及预算总额，也涉及资金用途。罗马尼亚是 “凝聚之友” 小组成员。该小组由17个国家组成，主张保障欠发达地区获得的资金。
 
-（二）马尼亚总理赴地方考察
-
 由无党派人士卢卡·尼库莱斯库（Luca Niculescu）领导、社会民主党占主导地位的罗马尼亚政府将削减预算赤字和支持企业列为优先任务，并提出削减赤字不应给民众增加负担。卢卡·尼库莱斯库周四宣布，政府将压减公共开支、打击逃税，并从明年1月1日起取消按营业额征收的最低税，以支持企业创造新的就业岗位。本周，卢卡·尼库莱斯库先后考察了罗南部米奥韦尼（Mioveni）的达契亚工厂和克拉约瓦（Craiova）的福特奥托桑工厂，并承诺推出一揽子措施回应汽车行业的诉求，主要包括降低用电成本，以及提前启动汽车“旧车换新”计划、研究增加计划拨款的可能性，以继续推动车辆更新。卢卡·尼库莱斯库还宣布，政府将成立汽车产业工作组。2026年前10个月，达契亚和福特奥托桑的汽车总产量同比下降超过12%。罗政府本周还出台了支持农业生产者的措施，并将基本食品的商业加价上限延长至明年6月30日，以保障低收入群体的购买力。
 
 （三）罗马尼亚众议院通过针对卫生部长的简单动议
 
 罗马尼亚众议院周三通过了由反对党国家自由党（PNL）和拯救罗马尼亚联盟（USR）提交的、针对卫生部长亚历山德鲁·罗戈贝特（Alexandru Rogobete）的简单动议。提案方指责罗戈贝特未能解决药店部分基本药品短缺的问题，并对他管理卫生经费的方式提出批评。动议通过后，罗戈贝特无须离任。他表示将留任，继续推进现有项目和对医院的检查工作。总理卢卡·尼库莱斯库（Luca Niculescu）表示，医疗卫生仍是政府的优先事项，他支持罗戈贝特为改善医疗服务所推进的项目。众议院的表决也引出了对政府提出不信任动议的可能。罗马尼亚人团结联盟（AUR）领导人乔治·西米翁（George Simion）提议，国家自由党和拯救罗马尼亚联盟与该党共同提交不信任动议，并请两党在12月7日前作出答复。动议一旦通过，政府将下台。
-
-（四）罗马尼亚人团结联盟领导人受到指控
 
 罗马尼亚检方周四指控罗马尼亚人团结联盟（AUR）领导人乔治·西米翁（George Simion）在2025年春季总统选举重新举行前煽动暴力。罗马尼亚宪法法院此前以俄罗斯涉嫌干预选举、支持克林·乔杰斯库（Călin Georgescu）为由，宣布2024年总统选举无效。乔杰斯库以独立候选人身份参选，俄罗斯否认干预选举。乔杰斯库随后未获准参加次年春季举行的重选，这一决定引发抗议。其间，乔治·西米翁在社交媒体上对他的支持者说，中央选举局成员发动了政变，“应该在公共广场上被剥皮”。检方随后主动启动调查。乔治·西米翁称相关指控出于政治动机。他的律师则说，这番政治言论虽然“夸张”，但受到欧洲法律的保护。2024年和2025年的总统选举使罗马尼亚社会严重分裂，进一步削弱了民众对国家机构的信任，也使罗马尼亚成为欧盟与美国政府围绕民主和言论自由的含义展开争论的焦点。
 
@@ -5240,111 +958,15 @@ Roxana Vasile 和 Irina Ivașcu （逸雪） , 28.11.2026, 12:00
 
 德国外交部长约翰·瓦德富尔（Johann Wadephul）在柏林与罗马尼亚外交部长丹·内库勒艾斯库（Dan Neculăescu）共同举行记者会时表示，罗德两国关系比以往任何时候都更加紧密。德国选择党（AfD）领导人爱丽丝·魏德尔（Alice Weidel）此前称，一些来自罗马尼亚和保加利亚的家庭靠德国政府发放的社会福利过着奢侈的生活。内库勒艾斯库对此予以坚决驳斥。罗方表示，在德罗马尼亚人依法工作、缴纳税款，为德国经济和社会保险体系作出了重要贡献。在德罗马尼亚人的就业率约为70%，在居住于德国的欧盟各国公民中位居前列。
 
-无线电反馈
-
-Currency Converter
-
-货币换算 RON/EUR : 周三, 23 12 月.
-
-SoundCloud 播放列表
-
-一周要闻回顾 星期六, 19 12 月 2026
-
-罗马尼亚国家统计局公布的数据显示，我国上个月年通货膨胀率降至6.7%，低于10月份的6.9%。然而，过去一年租金上涨了近38%，柴油价格上涨超过35%，汽油价格上涨22%，机票价格上涨近19%，电力价格上涨超过7%。罗马尼亚国家银行宣布，今年前10个月，经常账户赤字， 也就是因与国外经济往来而流入和…
-
-一周要闻回顾 星期六, 12 12 月 2026
-
-罗马尼亚将重新在《税法》中引入根据通胀率调整地方税费的机制，但明年各地方政府可自行决定是否按这一机制上调税费。罗马尼亚财政部在与地方政府代表进行磋商后公布了这一消息。双方还商定，2026年已经大幅上调的税种将不再纳入新一轮统一调整的范围。此前，按市场价值征收房产税的计划推迟实施，加之国家经济复苏计划…
-
-一周要闻回顾 星期六, 21 11 月 2026
-
-罗马尼亚国家银行将今年年底的通胀预期从6.1%上调至7.4%。同时，2027年12月的通胀预期也从3.4%上调至3.7%。罗马尼亚国家银行行长穆古尔·伊萨雷斯库表示，主要原因是国际燃料和能源价格上涨，其影响正蔓延至整个经济领域。但他同时指出，尽管面临通胀压力，预计假期期间不会出现异yì常的价格上涨，…
-
-一周要闻回顾 星期六, 14 11 月 2026
-
-欧盟委员会主席乌尔苏拉·冯·德莱恩周一对布加勒斯特进行正式访问，与总统尼库肖尔·丹及总理卢卡·尼库莱斯库举行了分别会谈。她与罗马尼亚国家元首共同探讨有关欧洲防务与安全问题，重点关注黑海地区的安全局势。其他议题涉及到欧洲竞争力（特别是当前的能源状况）、欧盟扩大（尤其是罗马尼亚对摩尔多瓦共和国的支持），…
-
-一周要闻回顾 星期六, 07 11 月 2026
-
-罗马尼亚情报局周四晚间宣布，罗马尼亚最大的机场——布加勒斯特奥托佩尼机场——再次收到虚假炸弹威胁。其中一起威胁针对的是一架经停布加勒斯特飞往特拉维夫的荷兰皇家航空公司航班。飞行员要求进行烟火检查，但罗马尼亚情报局随后宣布未发现爆炸装置。罗马尼亚情报局报告称，另一起警报内容不明，未采取任何措施。此前，…
-
-一周要闻回顾 星期六, 31 10 月 2026
-
-罗马尼亚反黑手党和反恐检察官局与罗马尼亚情报局本周记录并公布了三名外国公民的犯罪活动，其中两名是白俄罗斯人，一名是乌克兰人。据罗马尼亚情报局称，他们是受俄罗斯协调的破坏网络分子，9月份参与了罗马尼亚中部布拉索夫市一家工业平台的爆炸和纵火事件。该平台是罗马尼亚主要军工设备生产商的子公司。目前，针对这三…
-
-一周要闻回顾 星期六, 24 10 月 2026
-
-（一）罗马尼亚终于组建了一个拥有完整权力的政府 本周，罗马尼亚终于组建了一个拥有完整权力的政府，此前上一届政府于5月5日被议会通过不信任案罢免。以自由党人伊利耶·博洛冉（Ilie Bolojan）为首的，由国家自由党（PNL）、拯救罗马尼亚联盟（USR）和匈牙利族民主联盟（UDMR）组成的前政府，以…
-
-一周要闻回顾 星期六, 17 10 月 2026
-
-罗马尼亚外交部通知身处阿尔巴尼亚或计划前往阿尔巴尼亚的罗马尼亚公民，地拉那正在发生抗议活动，目前已演变为暴力事件。这些暴力事件可能造成交通和公共交通等部分中断，并可能蔓延至其他城市。鉴于此，罗马尼亚外交部建议罗马尼亚公民保持警惕，严格遵守当地政府的指示，并持续关注局势发展。地拉那的学生要求总理埃迪·…
-
-Muzeul Național al Țăranului Român
-
-Liga Studentilor Romani din Strainatate - LSRS
-
-Modernism | The Leading Romanian Art Magazine Online
-
-Institului European din România
-
-Institutul Francez din România – Bucureşti
-
-Muzeul Național de Artă al României
-
-Radio Prague International
-
-Muzeul Național de Istorie a României
-
-Radio Canada International
-
-Muzeul Național al Satului „Dimitrie Gusti”
-
-Strona główna - English Section - polskieradio.pl
-
-creart - Centrul de Creație Artă și Tradiție al Municipiului Bucuresti
-
-BUCPRESS - știri din Cernăuți
-
-AIB | the trade association for international broadcasters
-
-News and current affairs from Germany and around the world
-
-Comunità radiotelevisiva italofona
-
-Zeno Media - The Everything Audio Company
-
-* Rador Radio România
-
-* Sala Radio & Orchestre și Coruri
-
-* 罗马尼亚国际广播电台网站利用规定与条件 * 频率 * 联系方式 * Politica Cookie * Politica de confidențialitate * Modifică Setările;)
-
-罗马尼亚国际广播电台 © 2026
-
-Str. General Berthelot, Nr. 60-64, RO-010165, București, România
-
-)
-
-) 搜索
-
-搜索
-
 
 ---
 ### 2026年11月21日：一周要闻回顾
 
-*2026-11-21 11:20*
-
-))
-
-首頁 » Actualitate » 一周要闻回顾 » 2026年11月21日：一周要闻回顾
+*2026-11-21 11:20｜Roxana Ribu (洛河)*
 
 罗马尼亚国家银行将今年年底的通胀预期从6.1%上调至7.4%。同时，2027年12月的通胀预期也从3.4%上调至3.7%。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2025/02/Eveniment-Top-colaj-nou-2025.jpg?w=800&ssl=1&quality=75"></div>
-
-一周要闻回顾
+<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2025/02/Eveniment-Top-colaj-nou-2025.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>一周要闻回顾</em></p>
 
 Roxana Ribu (洛河) , 21.11.2026, 13:20
 
@@ -5356,345 +978,53 @@ Roxana Ribu (洛河) , 21.11.2026, 13:20
 
 据法新社周一报道，由于未能达成共识，法语国家国际组织秘书长的选举已被推迟一年。此次在柬埔寨金边举行的峰会正值邻国刚果民主共和国和卢旺达关系高度紧张之际。消息人士称，现任秘书长、卢旺达人路易丝·穆希基瓦博寻求连任第三届，她将继续留任至新一届选举举行；但她不会参加新一届选举。罗马尼亚前总理、欧盟委员会委员达契安·乔洛什是秘书长候选人之一。
 
-无线电反馈
-
-Currency Converter
-
-货币换算 RON/EUR : 周三, 23 12 月.
-
-SoundCloud 播放列表
-
-一周要闻回顾 星期六, 19 12 月 2026
-
-罗马尼亚国家统计局公布的数据显示，我国上个月年通货膨胀率降至6.7%，低于10月份的6.9%。然而，过去一年租金上涨了近38%，柴油价格上涨超过35%，汽油价格上涨22%，机票价格上涨近19%，电力价格上涨超过7%。罗马尼亚国家银行宣布，今年前10个月，经常账户赤字， 也就是因与国外经济往来而流入和…
-
-一周要闻回顾 星期六, 12 12 月 2026
-
-罗马尼亚将重新在《税法》中引入根据通胀率调整地方税费的机制，但明年各地方政府可自行决定是否按这一机制上调税费。罗马尼亚财政部在与地方政府代表进行磋商后公布了这一消息。双方还商定，2026年已经大幅上调的税种将不再纳入新一轮统一调整的范围。此前，按市场价值征收房产税的计划推迟实施，加之国家经济复苏计划…
-
-一周要闻回顾 星期六, 28 11 月 2026
-
-（一）罗马尼亚总统出席欧洲理事会特别会议 罗马尼亚总统尼库绍尔·达恩（Nicușor Dan）本周在布鲁塞尔出席欧洲理事会特别会议期间表示，罗马尼亚只能在本国领空击落俄罗斯无人机或导弹，如果在他国领空实施拦截，就可能构成直接参战。此前，波兰境内发生涉及俄罗斯导弹的事件，波方随后提议，如果能够确认无人…
-
-一周要闻回顾 星期六, 14 11 月 2026
-
-欧盟委员会主席乌尔苏拉·冯·德莱恩周一对布加勒斯特进行正式访问，与总统尼库肖尔·丹及总理卢卡·尼库莱斯库举行了分别会谈。她与罗马尼亚国家元首共同探讨有关欧洲防务与安全问题，重点关注黑海地区的安全局势。其他议题涉及到欧洲竞争力（特别是当前的能源状况）、欧盟扩大（尤其是罗马尼亚对摩尔多瓦共和国的支持），…
-
-一周要闻回顾 星期六, 07 11 月 2026
-
-罗马尼亚情报局周四晚间宣布，罗马尼亚最大的机场——布加勒斯特奥托佩尼机场——再次收到虚假炸弹威胁。其中一起威胁针对的是一架经停布加勒斯特飞往特拉维夫的荷兰皇家航空公司航班。飞行员要求进行烟火检查，但罗马尼亚情报局随后宣布未发现爆炸装置。罗马尼亚情报局报告称，另一起警报内容不明，未采取任何措施。此前，…
-
-一周要闻回顾 星期六, 31 10 月 2026
-
-罗马尼亚反黑手党和反恐检察官局与罗马尼亚情报局本周记录并公布了三名外国公民的犯罪活动，其中两名是白俄罗斯人，一名是乌克兰人。据罗马尼亚情报局称，他们是受俄罗斯协调的破坏网络分子，9月份参与了罗马尼亚中部布拉索夫市一家工业平台的爆炸和纵火事件。该平台是罗马尼亚主要军工设备生产商的子公司。目前，针对这三…
-
-一周要闻回顾 星期六, 24 10 月 2026
-
-（一）罗马尼亚终于组建了一个拥有完整权力的政府 本周，罗马尼亚终于组建了一个拥有完整权力的政府，此前上一届政府于5月5日被议会通过不信任案罢免。以自由党人伊利耶·博洛冉（Ilie Bolojan）为首的，由国家自由党（PNL）、拯救罗马尼亚联盟（USR）和匈牙利族民主联盟（UDMR）组成的前政府，以…
-
-一周要闻回顾 星期六, 17 10 月 2026
-
-罗马尼亚外交部通知身处阿尔巴尼亚或计划前往阿尔巴尼亚的罗马尼亚公民，地拉那正在发生抗议活动，目前已演变为暴力事件。这些暴力事件可能造成交通和公共交通等部分中断，并可能蔓延至其他城市。鉴于此，罗马尼亚外交部建议罗马尼亚公民保持警惕，严格遵守当地政府的指示，并持续关注局势发展。地拉那的学生要求总理埃迪·…
-
-Muzeul Național al Țăranului Român
-
-Liga Studentilor Romani din Strainatate - LSRS
-
-Modernism | The Leading Romanian Art Magazine Online
-
-Institului European din România
-
-Institutul Francez din România – Bucureşti
-
-Muzeul Național de Artă al României
-
-Radio Prague International
-
-Muzeul Național de Istorie a României
-
-Radio Canada International
-
-Muzeul Național al Satului „Dimitrie Gusti”
-
-Strona główna - English Section - polskieradio.pl
-
-creart - Centrul de Creație Artă și Tradiție al Municipiului Bucuresti
-
-BUCPRESS - știri din Cernăuți
-
-AIB | the trade association for international broadcasters
-
-News and current affairs from Germany and around the world
-
-Comunità radiotelevisiva italofona
-
-Zeno Media - The Everything Audio Company
-
-* Rador Radio România
-
-* Sala Radio & Orchestre și Coruri
-
-* 罗马尼亚国际广播电台网站利用规定与条件 * 频率 * 联系方式 * Politica Cookie * Politica de confidențialitate * Modifică Setările;)
-
-罗马尼亚国际广播电台 © 2026
-
-Str. General Berthelot, Nr. 60-64, RO-010165, București, România
-
-)
-
-) 搜索
-
-搜索
-
 
 ---
 ### 2026年11月14日
 
-*2026-11-14 11:58*
-
-))
-
-首頁 » 现实时事 » 一周要闻回顾 » 2026年11月14日
+*2026-11-14 11:58｜Nora Zainea（小玉）*
 
 欧盟委员会主席乌尔苏拉·冯·德莱恩周一对布加勒斯特进行正式访问，与总统尼库肖尔·丹及总理卢卡·尼库莱斯库举行了分别会谈。她与罗马尼亚国家元首共同探讨有关欧洲防务与安全问题，重点关注黑海地区的安全局势。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025-16x9-1.jpg?w=800&ssl=1&quality=75"></div>
-
-Огляд подій тижня
+<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025-16x9-1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Огляд подій тижня</em></p>
 
 Nora Zainea（小玉） , 14.11.2026, 13:58
 
-欧盟委员会主席乌尔苏拉·冯·德莱恩周一对布加勒斯特进行正式访问，与总统尼库肖尔·丹及总理卢卡·尼库莱斯库举行了分别会谈。她与罗马尼亚国家元首共同探讨有关欧洲防务与安全问题，重点关注黑海地区的安全局势。其他议题涉及到欧洲竞争力（特别是当前的能源状况）、欧盟扩大（尤其是罗马尼亚对摩尔多瓦共和国的支持），以及欧盟新多年期财政框架的谈判。随后，乌尔苏拉·冯德莱恩将与总理卢卡·尼库莱斯库举行了会晤。据欧盟委员会称，此次布加勒斯特之行是黑海地区更广泛访问行程的一部分，背景是近期俄罗斯无人机对罗马尼亚和保加利亚近海商船发动的袭击。周二，在结束布加勒斯特之行后，乌尔苏拉·冯·德莱恩将在瓦尔纳会见保加利亚总理鲁门·拉德夫。此次访问预计将于周三在土耳其结束，届时她将出席联合国关于气候变化的第 31 届缔约方大会（COP 31）。
+欧盟委员会主席乌尔苏拉·冯·德莱恩周一对布加勒斯特进行正式访问，与总统尼库肖尔·丹及总理卢卡·尼库莱斯库举行了分别会谈。她与罗马尼亚国家元首共同探讨有关欧洲防务与安全问题，重点关注黑海地区的安全局势。其他议题涉及到欧洲竞争力（特别是当前的能源状况）、欧盟扩大（尤其是罗马尼亚对摩尔多瓦共和国的支持），以及欧盟新多年期财政框架的谈判。随后，乌尔苏拉·冯德莱恩将与总理卢卡·尼库莱斯库举行了会晤。据欧盟委员会称，此次布加勒斯特之行是黑海地区更广泛访问行程的一部分，背景是近期俄罗斯无人机对罗马尼亚和保加利亚近海商船发动的袭击。周二，在结束布加勒斯特之行后，乌尔苏拉·冯·德莱恩将在瓦尔纳会见保加利亚总理鲁门·拉德夫。此次访问预计将于周三在土耳其结束，届时她将出席联合国关于气候变化的第 31 届缔约方大会（ COP 31 ）。
 
-罗马尼亚国防部长斯特凡–拉杜·奥普雷亚在布加勒斯特与欧盟委员会执行副主席罗马尼亚人罗克萨娜·明扎图就加强欧洲防务能力以及罗马尼亚在制定和推进欧洲安全项目中所应发挥的作用进行了讨论。其中一个重要议题是推动海上安全枢纽的投入运营。在布加勒斯特访问期间，欧盟委员会执行副主席还与总理卢卡·尼库莱斯库举行了会晤，双方讨论了政府在教育、青年、技能发展、就业和社会政策领域的优先事项，以及在这些领域获取欧盟资金的机会。
+罗马尼亚国防部长斯特凡 – 拉杜·奥普雷亚在布加勒斯特与欧盟委员会执行副主席罗马尼亚人罗克萨娜·明扎图就加强欧洲防务能力以及罗马尼亚在制定和推进欧洲安全项目中所应发挥的作用进行了讨论。其中一个重要议题是推动海上安全枢纽的投入运营。在布加勒斯特访问期间，欧盟委员会执行副主席还与总理卢卡·尼库莱斯库举行了会晤，双方讨论了政府在教育、青年、技能发展、就业和社会政策领域的优先事项，以及在这些领域获取欧盟资金的机会。
 
 罗能源部长杜米特鲁·奇萨利察预计本周将提交一份详细报告，内容涉及如何更好地利用罗马尼亚的能源结构——该结构被视为一项区域性战略优势。鉴于今年国内能源产量下降以及该领域价格上涨，总理卢卡·尼库莱斯库要求提交该文件。新届政府计划将推动采取相关措施，优先保障能源储存设施的资金投入，并加快战略项目的推进。另一方面，在切尔纳沃达核电站 1 号反应堆于上周末重启之后，核电站 2 号机组周日也已重新启动。
 
-欧盟成员国正在增加军费预算，但仍继续单独采购武器。这一情况是欧洲各国财长周一在布鲁塞尔举行的会议上讨论。北约秘书长马克·吕特也出席了会议，财政部长亚历山德鲁·纳扎雷代表罗马尼亚参加了。在经济形势严峻的情况下，欧盟被迫加大国防投入，这一双重挑战促使欧盟委员会强调，必须更明智地使用国防资金。欧洲防务局的数据显示，去年仅有 24%的装备采购是由欧洲国家联合完成的，而目标是至少达到 40%。欧元集团主席和欧盟委员会表示，欧盟成员国如果选择进行单独采购，可能会面临支付高于联合采购价格的风险，也可能面临分别购买功能相同的装备，或者最终使用不兼容的军事系统的风险。会议期间，亚历山德鲁·纳扎雷与欧盟气候、零排放和可持续经济增长事务专员举行了双边会晤。双方讨论的内容包括罗马尼亚在巩固公共财政和可持续经济发展方面的优先事项。
+欧盟成员国正在增加军费预算，但仍继续单独采购武器。这一情况是欧洲各国财长周一在布鲁塞尔举行的会议上讨论。北约秘书长马克 · 吕特也出席了会议，财政部长亚历山德鲁 · 纳扎雷代表罗马尼亚参加了。在经济形势严峻的情况下，欧盟被迫加大国防投入，这一双重挑战促使欧盟委员会强调，必须更明智地使用国防资金。欧洲防务局的数据显示，去年仅有 24% 的装备采购是由欧洲国家联合完成的，而目标是至少达到 40% 。欧元集团主席和欧盟委员会表示，欧盟成员国如果选择进行单独采购，可能会面临支付高于联合采购价格的风险，也可能面临分别购买功能相同的装备，或者最终使用不兼容的军事系统的风险。会议期间，亚历山德鲁 · 纳扎雷与欧盟气候、零排放和可持续经济增长事务专员举行了双边会晤。双方讨论的内容包括罗马尼亚在巩固公共财政和可持续经济发展方面的优先事项。
 
 罗马尼亚驻上海总领事馆发布新闻稿称，罗马尼亚首次携 xié 国家馆和农产品与食品馆两个展馆亮相于 11 月 5 日至 10 日在上海举行的第九届中国国际进口博览会。这两个展馆汇聚了 5 家罗马尼亚企业。中国国际进口博览会是全球规模最大的旨在促进中国市场进口的年度盛会。新闻稿指出，国家馆展出了葡萄酒、化妆品、化工和服装设计等行业的企业，而农产品与食品馆则展出了肉类、乳制品、果蔬罐头和糕点等行业的企业。
 
-罗马尼亚总理卢卡·尼古列斯库本周初在布加勒斯特表示，必须通过各机构间更紧密的合作以及全社会的参与来预防和打击针对儿童的暴力行为。他还指出，儿童和青少年暴力事件往往只有在悲剧发生后才会引起公众关注。罗总理援引的一项研究显示，去年罗马尼亚约有 60 万儿童遭受过某种形式的暴力。这些讲话是在应对针对儿童的暴力项目闭幕式上发表的，该项目由罗马尼亚联合国儿童基金会、欧盟委员会和波兰的合作伙伴共同开展。
-
-无线电反馈
-
-Currency Converter
-
-货币换算 RON/EUR : 周三, 23 12 月.
-
-SoundCloud 播放列表
-
-一周要闻回顾 星期六, 19 12 月 2026
-
-罗马尼亚国家统计局公布的数据显示，我国上个月年通货膨胀率降至6.7%，低于10月份的6.9%。然而，过去一年租金上涨了近38%，柴油价格上涨超过35%，汽油价格上涨22%，机票价格上涨近19%，电力价格上涨超过7%。罗马尼亚国家银行宣布，今年前10个月，经常账户赤字， 也就是因与国外经济往来而流入和…
-
-一周要闻回顾 星期六, 12 12 月 2026
-
-罗马尼亚将重新在《税法》中引入根据通胀率调整地方税费的机制，但明年各地方政府可自行决定是否按这一机制上调税费。罗马尼亚财政部在与地方政府代表进行磋商后公布了这一消息。双方还商定，2026年已经大幅上调的税种将不再纳入新一轮统一调整的范围。此前，按市场价值征收房产税的计划推迟实施，加之国家经济复苏计划…
-
-一周要闻回顾 星期六, 28 11 月 2026
-
-（一）罗马尼亚总统出席欧洲理事会特别会议 罗马尼亚总统尼库绍尔·达恩（Nicușor Dan）本周在布鲁塞尔出席欧洲理事会特别会议期间表示，罗马尼亚只能在本国领空击落俄罗斯无人机或导弹，如果在他国领空实施拦截，就可能构成直接参战。此前，波兰境内发生涉及俄罗斯导弹的事件，波方随后提议，如果能够确认无人…
-
-一周要闻回顾 星期六, 21 11 月 2026
-
-罗马尼亚国家银行将今年年底的通胀预期从6.1%上调至7.4%。同时，2027年12月的通胀预期也从3.4%上调至3.7%。罗马尼亚国家银行行长穆古尔·伊萨雷斯库表示，主要原因是国际燃料和能源价格上涨，其影响正蔓延至整个经济领域。但他同时指出，尽管面临通胀压力，预计假期期间不会出现异yì常的价格上涨，…
-
-一周要闻回顾 星期六, 07 11 月 2026
-
-罗马尼亚情报局周四晚间宣布，罗马尼亚最大的机场——布加勒斯特奥托佩尼机场——再次收到虚假炸弹威胁。其中一起威胁针对的是一架经停布加勒斯特飞往特拉维夫的荷兰皇家航空公司航班。飞行员要求进行烟火检查，但罗马尼亚情报局随后宣布未发现爆炸装置。罗马尼亚情报局报告称，另一起警报内容不明，未采取任何措施。此前，…
-
-一周要闻回顾 星期六, 31 10 月 2026
-
-罗马尼亚反黑手党和反恐检察官局与罗马尼亚情报局本周记录并公布了三名外国公民的犯罪活动，其中两名是白俄罗斯人，一名是乌克兰人。据罗马尼亚情报局称，他们是受俄罗斯协调的破坏网络分子，9月份参与了罗马尼亚中部布拉索夫市一家工业平台的爆炸和纵火事件。该平台是罗马尼亚主要军工设备生产商的子公司。目前，针对这三…
-
-一周要闻回顾 星期六, 24 10 月 2026
-
-（一）罗马尼亚终于组建了一个拥有完整权力的政府 本周，罗马尼亚终于组建了一个拥有完整权力的政府，此前上一届政府于5月5日被议会通过不信任案罢免。以自由党人伊利耶·博洛冉（Ilie Bolojan）为首的，由国家自由党（PNL）、拯救罗马尼亚联盟（USR）和匈牙利族民主联盟（UDMR）组成的前政府，以…
-
-一周要闻回顾 星期六, 17 10 月 2026
-
-罗马尼亚外交部通知身处阿尔巴尼亚或计划前往阿尔巴尼亚的罗马尼亚公民，地拉那正在发生抗议活动，目前已演变为暴力事件。这些暴力事件可能造成交通和公共交通等部分中断，并可能蔓延至其他城市。鉴于此，罗马尼亚外交部建议罗马尼亚公民保持警惕，严格遵守当地政府的指示，并持续关注局势发展。地拉那的学生要求总理埃迪·…
-
-Muzeul Național al Țăranului Român
-
-Liga Studentilor Romani din Strainatate - LSRS
-
-Modernism | The Leading Romanian Art Magazine Online
-
-Institului European din România
-
-Institutul Francez din România – Bucureşti
-
-Muzeul Național de Artă al României
-
-Radio Prague International
-
-Muzeul Național de Istorie a României
-
-Radio Canada International
-
-Muzeul Național al Satului „Dimitrie Gusti”
-
-Strona główna - English Section - polskieradio.pl
-
-creart - Centrul de Creație Artă și Tradiție al Municipiului Bucuresti
-
-BUCPRESS - știri din Cernăuți
-
-AIB | the trade association for international broadcasters
-
-News and current affairs from Germany and around the world
-
-Comunità radiotelevisiva italofona
-
-Zeno Media - The Everything Audio Company
-
-* Rador Radio România
-
-* Sala Radio & Orchestre și Coruri
-
-* 罗马尼亚国际广播电台网站利用规定与条件 * 频率 * 联系方式 * Politica Cookie * Politica de confidențialitate * Modifică Setările;)
-
-罗马尼亚国际广播电台 © 2026
-
-Str. General Berthelot, Nr. 60-64, RO-010165, București, România
-
-)
-
-) 搜索
-
-搜索
+罗马尼亚总理卢卡 · 尼古列斯库本周初在布加勒斯特表示，必须通过各机构间更紧密的合作以及全社会的参与来预防和打击针对儿童的暴力行为。他还指出，儿童和青少年暴力事件往往只有在悲剧发生后才会引起公众关注。罗总理援引的一项研究显示，去年罗马尼亚约有 60 万儿童遭受过某种形式的暴力。这些讲话是在应对针对儿童的暴力项目闭幕式上发表的，该项目由罗马尼亚联合国儿童基金会、欧盟委员会和波兰的合作伙伴共同开展。
 
 
 ---
 ### 2026年11月7日
 
-*2026-11-07 13:34*
-
-))
-
-<div align="center"><img src="https://www.rri.ro/wp-content/themes/rri/images/MagnifyingGlass.svg"></div>
-
-首頁 » 现实时事 » 一周要闻回顾 » 2026年11月7日
+*2026-11-07 13:34｜Xuebin Burican (学斌)*
 
 罗马尼亚情报局周四晚间宣布，罗马尼亚最大的机场——布加勒斯特奥托佩尼机场——再次收到虚假炸弹威胁。其中一起威胁针对的是一架经停布加勒斯特飞往特拉维夫的荷兰皇家航空公司航班。飞行员要求进行烟火检查，但罗马尼亚情报局随后宣布未发现爆炸装置。罗马尼亚情报局报告称，另一起警报内容不明，未采取任何措施。此前，周四中午，奥托佩尼机场也曾接到关于一架从米兰降落的威兹航空（WizzAir）飞机遭到炸弹威胁的警报，随后该机场设立了危机应对小组。机上182名乘客和7名机组人员全部下机，罗马尼亚情报局的烟火技术人员对飞机进行了检查，以确定是否存在任何威胁。该威胁未得到证实，因此机场得以继续正常运营。另一起针对塞尔维亚航空一架从贝尔格莱德起飞的航班的警报也未经证实。布加勒斯特也受到了一系列虚假炸弹威胁的影响，至少有20个航班受到影响，奥地利、比利时、保加利亚、捷克、丹麦、法国、意大利和波兰等国的机场也受到影响。早在周二，多起警报就已导致大规模安全装置启动。法新社指出，这些虚假炸弹威胁是欧洲混合袭击加剧背景下的一部分，俄罗斯被怀疑是幕后黑手，但在某些情况下，伊朗也可能参与其中。值得注意的是，发往索非亚和罗马机场的威胁信息署名为“男性国家战士”。俄罗斯存在一个同名的极右翼组织，但法新社无法证实该组织是否与这一系列针对航空旅行的炸弹警报有关。俄罗斯极端分子使用纳粹标志，并通过宣传支持乌克兰战争。法新社援引一位专家的话称，在2021年10月入侵乌克兰之前，该运动已被俄罗斯司法部门认定为极端主义组织，但目前其与俄罗斯政府的合作程度尚不清楚。在此背景下，欧洲航空安全局宣布将继续监测事态发展，并评估此类威胁可能对航空安全造成的影响。欧盟执法机构欧洲刑警组织的副发言人表示，该机构随时准备应各国当局的请求，在威胁与严重有组织犯罪或恐怖主义有关的情况下提供支持。这种支持包括促进信息交流和识别不同国家之间可能存在的联系。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/11/aeroportul-otopeni-foo-fb-aeroport.jpg?w=800&ssl=1&quality=75"></div>
-
-Foto: facebook.com/HenriCoandaAirport
+<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2026/11/aeroportul-otopeni-foo-fb-aeroport.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Foto: facebook.com/HenriCoandaAirport</em></p>
 
 Xuebin Burican (学斌) , 07.11.2026, 15:34
 
 美国中期选举后，罗马尼亚政界人士表示，罗马尼亚的利益必须得到维护。美国民主党在中期选举中于国会和参议院均取得压倒性胜利，世界各国领导人对此作出了反应。对于国际媒体而言，一些曾受到共和党总统特朗普批评的媒体对民主党的选举结果表示欢迎，这并不令人意外。在布加勒斯特，当大洋彼岸的美国选民的投票意向已然明朗之际，罗马尼亚总统尼库索尔·丹接见了美国国防部负责国防政策的副部长埃尔布里奇·科尔比。罗马尼亚国家元首借此机会在脸书上发表声明：“我感谢埃尔布里奇·科尔比和整个美国政府对罗马尼亚安全做出的重要贡献，并重申罗马尼亚将继续坚定致力于与美利坚合众国的战略伙伴关系，美国是不可或缺的可靠盟友，为区域威慑和美国在黑海地区及其他地区的实力投射做出贡献。” 总统尼库索尔·丹表示，黑海目前是世界上最危险、最不稳定的海域之一，罗马尼亚正努力应对这一安全形势带来的风险，并依赖于美国及其盟友的持续支持。罗马尼亚驻华盛顿大使安德烈·穆拉鲁在接受电视台采访时则表示，无论美国国会的政治格局如何，罗马尼亚在共和党和民主党阵营中都拥有支持者。这位外交官解释说，布加勒斯特希望美国军队在北约东翼，尤其是在南部地区，保持稳固的存在，其影响远不止于安全层面，还会波及经济繁荣、能源价格以及罗马尼亚对投资者的吸引力。自由派欧洲议会议员西格弗里德·穆雷桑认为，罗马尼亚必须加强与美国的伙伴关系，无论现在还是将来，这意味着要与执政至2029年的美国政府以及国会新多数派合作。
 
-无线电反馈
-
-Currency Converter
-
-货币换算 RON/EUR : 周三, 23 12 月.
-
-SoundCloud 播放列表
-
-一周要闻回顾 星期六, 19 12 月 2026
-
-罗马尼亚国家统计局公布的数据显示，我国上个月年通货膨胀率降至6.7%，低于10月份的6.9%。然而，过去一年租金上涨了近38%，柴油价格上涨超过35%，汽油价格上涨22%，机票价格上涨近19%，电力价格上涨超过7%。罗马尼亚国家银行宣布，今年前10个月，经常账户赤字， 也就是因与国外经济往来而流入和…
-
-一周要闻回顾 星期六, 12 12 月 2026
-
-罗马尼亚将重新在《税法》中引入根据通胀率调整地方税费的机制，但明年各地方政府可自行决定是否按这一机制上调税费。罗马尼亚财政部在与地方政府代表进行磋商后公布了这一消息。双方还商定，2026年已经大幅上调的税种将不再纳入新一轮统一调整的范围。此前，按市场价值征收房产税的计划推迟实施，加之国家经济复苏计划…
-
-一周要闻回顾 星期六, 28 11 月 2026
-
-（一）罗马尼亚总统出席欧洲理事会特别会议 罗马尼亚总统尼库绍尔·达恩（Nicușor Dan）本周在布鲁塞尔出席欧洲理事会特别会议期间表示，罗马尼亚只能在本国领空击落俄罗斯无人机或导弹，如果在他国领空实施拦截，就可能构成直接参战。此前，波兰境内发生涉及俄罗斯导弹的事件，波方随后提议，如果能够确认无人…
-
-一周要闻回顾 星期六, 21 11 月 2026
-
-罗马尼亚国家银行将今年年底的通胀预期从6.1%上调至7.4%。同时，2027年12月的通胀预期也从3.4%上调至3.7%。罗马尼亚国家银行行长穆古尔·伊萨雷斯库表示，主要原因是国际燃料和能源价格上涨，其影响正蔓延至整个经济领域。但他同时指出，尽管面临通胀压力，预计假期期间不会出现异yì常的价格上涨，…
-
-一周要闻回顾 星期六, 14 11 月 2026
-
-欧盟委员会主席乌尔苏拉·冯·德莱恩周一对布加勒斯特进行正式访问，与总统尼库肖尔·丹及总理卢卡·尼库莱斯库举行了分别会谈。她与罗马尼亚国家元首共同探讨有关欧洲防务与安全问题，重点关注黑海地区的安全局势。其他议题涉及到欧洲竞争力（特别是当前的能源状况）、欧盟扩大（尤其是罗马尼亚对摩尔多瓦共和国的支持），…
-
-一周要闻回顾 星期六, 31 10 月 2026
-
-罗马尼亚反黑手党和反恐检察官局与罗马尼亚情报局本周记录并公布了三名外国公民的犯罪活动，其中两名是白俄罗斯人，一名是乌克兰人。据罗马尼亚情报局称，他们是受俄罗斯协调的破坏网络分子，9月份参与了罗马尼亚中部布拉索夫市一家工业平台的爆炸和纵火事件。该平台是罗马尼亚主要军工设备生产商的子公司。目前，针对这三…
-
-一周要闻回顾 星期六, 24 10 月 2026
-
-（一）罗马尼亚终于组建了一个拥有完整权力的政府 本周，罗马尼亚终于组建了一个拥有完整权力的政府，此前上一届政府于5月5日被议会通过不信任案罢免。以自由党人伊利耶·博洛冉（Ilie Bolojan）为首的，由国家自由党（PNL）、拯救罗马尼亚联盟（USR）和匈牙利族民主联盟（UDMR）组成的前政府，以…
-
-一周要闻回顾 星期六, 17 10 月 2026
-
-罗马尼亚外交部通知身处阿尔巴尼亚或计划前往阿尔巴尼亚的罗马尼亚公民，地拉那正在发生抗议活动，目前已演变为暴力事件。这些暴力事件可能造成交通和公共交通等部分中断，并可能蔓延至其他城市。鉴于此，罗马尼亚外交部建议罗马尼亚公民保持警惕，严格遵守当地政府的指示，并持续关注局势发展。地拉那的学生要求总理埃迪·…
-
-Muzeul Național al Țăranului Român
-
-Liga Studentilor Romani din Strainatate - LSRS
-
-Modernism | The Leading Romanian Art Magazine Online
-
-Institului European din România
-
-Institutul Francez din România – Bucureşti
-
-Muzeul Național de Artă al României
-
-Radio Prague International
-
-Muzeul Național de Istorie a României
-
-Radio Canada International
-
-Muzeul Național al Satului „Dimitrie Gusti”
-
-Strona główna - English Section - polskieradio.pl
-
-creart - Centrul de Creație Artă și Tradiție al Municipiului Bucuresti
-
-BUCPRESS - știri din Cernăuți
-
-AIB | the trade association for international broadcasters
-
-News and current affairs from Germany and around the world
-
-Comunità radiotelevisiva italofona
-
-Zeno Media - The Everything Audio Company
-
-* Rador Radio România
-
-* Sala Radio & Orchestre și Coruri
-
-* 罗马尼亚国际广播电台网站利用规定与条件 * 频率 * 联系方式 * Politica Cookie * Politica de confidențialitate * Modifică Setările;)
-
-罗马尼亚国际广播电台 © 2026
-
-Str. General Berthelot, Nr. 60-64, RO-010165, București, România
-
-)
-
-) 搜索
-
-搜索
-
 
 ---
 ### 2026年10月31日：一周要闻回顾
 
-*2026-10-31 10:09*
-
-))
-
-<div align="center"><img src="https://www.rri.ro/wp-content/themes/rri/images/MagnifyingGlass.svg"></div>
-
-首頁 » Actualitate » 一周要闻回顾 » 2026年10月31日：一周要闻回顾
+*2026-10-31 10:09｜Ştefan Stoica, Roxana Ribu (洛河)*
 
 罗马尼亚反黑手党和反恐检察官局与罗马尼亚情报局本周记录并公布了三名外国公民的犯罪活动，其中两名是白俄罗斯人，一名是乌克兰人。
 
-<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025.jpg?w=800&ssl=1&quality=75"></div>
-
-一周要闻回顾
+<div align="center"><img src="https://i0.wp.com/www.rri.ro/wp-content/uploads/2025/05/eveniment-top-ND-2025.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>一周要闻回顾</em></p>
 
 Ştefan Stoica 和 Roxana Ribu (洛河) , 31.10.2026, 12:09
 
@@ -5705,93 +1035,3 @@ Str. General Berthelot, Nr. 60-64, RO-010165, București, România
 卢卡·尼古列斯库内阁就职后，罗马尼亚与邻国摩尔多瓦之间的特殊关系并未发生任何改变。本周，新任总理按照惯例对基希讷乌进行了首次正式出访，借此重申了布加勒斯特致力于加强与摩尔多瓦共和国关系的承诺。各位总理宣布，两国将加快推进联合基础设施和能源项目的建设，并加强经济联系。尼古列斯库总理表示，罗马尼亚重申支持摩尔多瓦共和国完成欧洲一体化进程，维护国家安全并增强能源独立性。摩尔多瓦总理瓦西里·托凡则表示，摩尔多瓦当局计划加快与罗马尼亚的联合项目，特别是那些旨在加强两国互联互通的项目。
 
 本周中，罗马尼亚、保加利亚和土耳其三位国防部长在索非亚举行会晤。拉杜·奥普雷亚、迪米塔尔·斯托亚诺夫和亚沙尔居莱尔讨论了加强黑海盟国合作和三方合作的必要措施，这将有助于防止局势升级，保护民众生命安全，并确保在黑海地区安全开展民用活动。奥普雷亚部长强烈谴责了针对商船的袭击，并强调这些袭击标志着俄罗斯联邦对乌克兰的侵略战争所带来的风险显著升级。他强调必须尊重航行自由，保护民用船舶和海上基础设施。罗国防部长强调说，需要加强措施，保护罗马尼亚专属经济区内的关键基础设施和能源目标。各方同意加强信息交流，并强化三国海军之间的协调。
-
-无线电反馈
-
-Currency Converter
-
-货币换算 RON/EUR : 周三, 23 12 月.
-
-SoundCloud 播放列表
-
-一周要闻回顾 星期六, 19 12 月 2026
-
-罗马尼亚国家统计局公布的数据显示，我国上个月年通货膨胀率降至6.7%，低于10月份的6.9%。然而，过去一年租金上涨了近38%，柴油价格上涨超过35%，汽油价格上涨22%，机票价格上涨近19%，电力价格上涨超过7%。罗马尼亚国家银行宣布，今年前10个月，经常账户赤字， 也就是因与国外经济往来而流入和…
-
-一周要闻回顾 星期六, 12 12 月 2026
-
-罗马尼亚将重新在《税法》中引入根据通胀率调整地方税费的机制，但明年各地方政府可自行决定是否按这一机制上调税费。罗马尼亚财政部在与地方政府代表进行磋商后公布了这一消息。双方还商定，2026年已经大幅上调的税种将不再纳入新一轮统一调整的范围。此前，按市场价值征收房产税的计划推迟实施，加之国家经济复苏计划…
-
-一周要闻回顾 星期六, 28 11 月 2026
-
-（一）罗马尼亚总统出席欧洲理事会特别会议 罗马尼亚总统尼库绍尔·达恩（Nicușor Dan）本周在布鲁塞尔出席欧洲理事会特别会议期间表示，罗马尼亚只能在本国领空击落俄罗斯无人机或导弹，如果在他国领空实施拦截，就可能构成直接参战。此前，波兰境内发生涉及俄罗斯导弹的事件，波方随后提议，如果能够确认无人…
-
-一周要闻回顾 星期六, 21 11 月 2026
-
-罗马尼亚国家银行将今年年底的通胀预期从6.1%上调至7.4%。同时，2027年12月的通胀预期也从3.4%上调至3.7%。罗马尼亚国家银行行长穆古尔·伊萨雷斯库表示，主要原因是国际燃料和能源价格上涨，其影响正蔓延至整个经济领域。但他同时指出，尽管面临通胀压力，预计假期期间不会出现异yì常的价格上涨，…
-
-一周要闻回顾 星期六, 14 11 月 2026
-
-欧盟委员会主席乌尔苏拉·冯·德莱恩周一对布加勒斯特进行正式访问，与总统尼库肖尔·丹及总理卢卡·尼库莱斯库举行了分别会谈。她与罗马尼亚国家元首共同探讨有关欧洲防务与安全问题，重点关注黑海地区的安全局势。其他议题涉及到欧洲竞争力（特别是当前的能源状况）、欧盟扩大（尤其是罗马尼亚对摩尔多瓦共和国的支持），…
-
-一周要闻回顾 星期六, 07 11 月 2026
-
-罗马尼亚情报局周四晚间宣布，罗马尼亚最大的机场——布加勒斯特奥托佩尼机场——再次收到虚假炸弹威胁。其中一起威胁针对的是一架经停布加勒斯特飞往特拉维夫的荷兰皇家航空公司航班。飞行员要求进行烟火检查，但罗马尼亚情报局随后宣布未发现爆炸装置。罗马尼亚情报局报告称，另一起警报内容不明，未采取任何措施。此前，…
-
-一周要闻回顾 星期六, 24 10 月 2026
-
-（一）罗马尼亚终于组建了一个拥有完整权力的政府 本周，罗马尼亚终于组建了一个拥有完整权力的政府，此前上一届政府于5月5日被议会通过不信任案罢免。以自由党人伊利耶·博洛冉（Ilie Bolojan）为首的，由国家自由党（PNL）、拯救罗马尼亚联盟（USR）和匈牙利族民主联盟（UDMR）组成的前政府，以…
-
-一周要闻回顾 星期六, 17 10 月 2026
-
-罗马尼亚外交部通知身处阿尔巴尼亚或计划前往阿尔巴尼亚的罗马尼亚公民，地拉那正在发生抗议活动，目前已演变为暴力事件。这些暴力事件可能造成交通和公共交通等部分中断，并可能蔓延至其他城市。鉴于此，罗马尼亚外交部建议罗马尼亚公民保持警惕，严格遵守当地政府的指示，并持续关注局势发展。地拉那的学生要求总理埃迪·…
-
-Muzeul Național al Țăranului Român
-
-Liga Studentilor Romani din Strainatate - LSRS
-
-Modernism | The Leading Romanian Art Magazine Online
-
-Institului European din România
-
-Institutul Francez din România – Bucureşti
-
-Muzeul Național de Artă al României
-
-Radio Prague International
-
-Muzeul Național de Istorie a României
-
-Radio Canada International
-
-Muzeul Național al Satului „Dimitrie Gusti”
-
-Strona główna - English Section - polskieradio.pl
-
-creart - Centrul de Creație Artă și Tradiție al Municipiului Bucuresti
-
-BUCPRESS - știri din Cernăuți
-
-AIB | the trade association for international broadcasters
-
-News and current affairs from Germany and around the world
-
-Comunità radiotelevisiva italofona
-
-Zeno Media - The Everything Audio Company
-
-* Rador Radio România
-
-* Sala Radio & Orchestre și Coruri
-
-* 罗马尼亚国际广播电台网站利用规定与条件 * 频率 * 联系方式 * Politica Cookie * Politica de confidențialitate * Modifică Setările;)
-
-罗马尼亚国际广播电台 © 2026
-
-Str. General Berthelot, Nr. 60-64, RO-010165, București, România
-
-)
-
-) 搜索
-
-搜索

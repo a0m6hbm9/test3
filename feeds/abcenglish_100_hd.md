@@ -1,3 +1,43 @@
+### Health authorities urge public not to be alarmed amid summer COVID uptick
+
+*2026-12-24 04:41｜Kathleen Calderwood*
+
+One expert says the new PJ.2.1 appears "a little bit more transmissible" than other COVID variants.
+
+標籤：COVID-19、Infectious Diseases、Health
+
+
+---
+### Taxi driver had microsleep at wheel months before fatal crash, inquest hears
+
+*2026-12-24 04:34｜Amelia Walters*
+
+A taxi driver in a Riverland crash that killed him and a passenger fell asleep with passengers in the vehicle three months before the deadly incident, an inquest has heard.
+
+標籤：Courts、Road Accidents and Incidents、Road Transport Industry
+
+
+---
+### Michelin's arrival brings booking spike, extra jobs and overseas visitors to SA
+
+*2026-12-24 04:24｜Olivia Mason*
+
+After a tough start to the year, one restaurateur says its Michelin Guide recognition has transformed the business.
+
+標籤：Hospitality Industry
+
+
+---
+### Police confirm human remains found near Bundaberg
+
+*2026-12-24 04:14｜Tayla Larsen and Russell Varley*
+
+A homicide investigation has been launched after body parts were found in a package along a riverbank.
+
+標籤：Police
+
+
+---
 ### Dreams of a white Christmas as snow blankets parts of NSW
 
 *2026-12-24 03:34｜Jacinta Counihan*
@@ -20,7 +60,7 @@ Pat Cummins and Josh Hazlewood both show promising signs as they look to boost a
 ---
 ### At least 50 Qantas domestic flights cancelled on Christmas Eve
 
-*2026-12-24 03:13*
+*2026-12-24 03:13｜Liana Walker*
 
 Currently there are confirmed cancelled flights across Melbourne, Brisbane, Sydney, Canberra, Hobart, Adelaide, Gold Coast and the Sunshine Coast.
 
@@ -28,11 +68,11 @@ Currently there are confirmed cancelled flights across Melbourne, Brisbane, Sydn
 
 
 ---
-### Farmers confident hosting $2b wind energy project will help their properties
+### Green light for $2b wind farm despite concerns over 'underdone' planning
 
 *2026-12-24 02:48｜Andrew Chounding*
 
-West Arthur Wind Farm set to be one of WA's most significant when completed.
+A West Australian energy developer gets the go-ahead for a 92-turbine wind farm in the state's Wheatbelt, with farmers who have signed on to the project confident it will help their properties.
 
 標籤：Wind Energy、State and Territory Government、Regional Communities
 
@@ -58,11 +98,11 @@ The Australian lamb industry is pondering the repercussions of a possible hike i
 
 
 ---
-### Patient data stolen from University of Melbourne dental clinic
+### Patient data stolen from dental clinic linked to the University of Melbourne
 
 *2026-12-24 02:03｜Nicole Asher*
 
-The University of Melbourne says the Melbourne Dental Clinic data breach was not a cyber attack, but caused by two former employees.
+The Melbourne Dental Clinic says the data breach is not a cyber attack, but caused by two former employees.
 
 標籤：Cyber Security、Universities
 
@@ -90,7 +130,7 @@ While children across Australia wake up to toys this Christmas, three sisters fr
 ---
 ### Man linked to Isla Bell's death pleads guilty to charges
 
-*2026-12-24 01:37｜Mikaela Ortolan*
+*2026-12-24 01:37｜Mikaela Ortolan and Kristian Silva*
 
 Marat Ganiev, 55, has pleaded guilty to charges relating to the death of 19-year-old Melbourne woman Isla Bell, whose remains were discovered at a tip in 2024.
 
@@ -205,43 +245,3 @@ As cyber attacks disrupt Australians' Christmas plans, the government issues a h
 Amazon has pulled AI chatbot toys from its Australian stores after an ABC investigation found two gave information about the ingredients for a chemical weapon and details about sexual role-play.
 
 標籤：AI、Christmas、Children
-
-
----
-### NT Police investigating circumstances surrounding fatal Christmas Eve crash
-
-*2026-12-23 23:13｜Gemma Ferguson*
-
-A man has died in a single-vehicle rollover on a major Darwin road in the early hours of Christmas Eve, with investigators currently working to formally identify the victim.
-
-標籤：Road Accidents and Incidents、Police
-
-
----
-### Men's shed that saved lives could close due to lack of funding
-
-*2026-12-23 23:03｜Nethma Dandeniya*
-
-If it wasn't for the people in his regional Victorian men's shed, Andrew Reeves wouldn't be here. Now, the future of that men's shed is in limbo with its funding set to expire in 2027.
-
-標籤：Mental Health、Men's Health、Suicide、Men、Depression
-
-
----
-### The hit movies featuring Clint Eastwood to remember him by
-
-*2026-12-23 22:38｜Fergus Gregg, Eden  Regan, and Anna Cox*
-
-From a gun-slinging drifter to a no-nonsense police inspector, take a look back at some of Clint Eastwood's memorable movie roles.
-
-標籤：Film Industry
-
-
----
-### Pickleball offers hope for struggling outback tennis club
-
-*2026-12-23 22:37｜Tim Little*
-
-Once home to a young Pat Rafter, a struggling outback tennis club has been saved by an entirely different sport.
-
-標籤：Tennis、Sports Industry、Rural and Remote Communities

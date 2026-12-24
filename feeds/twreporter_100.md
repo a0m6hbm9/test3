@@ -570,7 +570,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 教育現場中的課堂衝突，是許多親師共同面臨的棘手難題。不少特教老師為了更理解行為問題背後的需求，選擇進修成為情支教師，跨校服務嚴重個案。他們如何與親師及孩子合作，重新找到方向？過程中遇到哪些考驗？
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261217202226-922236a062f291ea6261d26895b5c84a-mobile.png?w=800&ssl=1&quality=70"></div><p align="center"><em>日前，一場「預防與化解校園衝突」的研習中，與會講者分享：「出問題的孩子通常是環境裡最弱的孩子，他的行為是在發聲與求救。」當遇上這樣的高難度個案，便需要孩子周遭大人跨專業合作。（攝影／陳曉威；設計／黃禹禛）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261217202226-922236a062f291ea6261d26895b5c84a-mobile.png?w=800&ssl=1&quality=75"></div><p align="center"><em>日前，一場「預防與化解校園衝突」的研習中，與會講者分享：「出問題的孩子通常是環境裡最弱的孩子，他的行為是在發聲與求救。」當遇上這樣的高難度個案，便需要孩子周遭大人跨專業合作。（攝影／陳曉威；設計／黃禹禛）</em></p>
 
 近年來，教育現場挑戰日益加劇，其中尤以 課堂衝突 ，是許多親師共同面臨的棘手難題。無論普通生或特教生，都可能出現情緒行為問題，除了第一時間的危機處理，如何理解行為背後的需求、避免衝突一再發生，也同樣重要。不少特教老師為了更理解行為問題背後的需求，選擇進修成為「情緒及行為問題專業支援種子教師」（情支教師），跨校服務嚴重個案──透過密集訪視、觀察，陪伴學校與家庭調整環境及互動方式，讓孩子逐步建立情緒調節能力，更好地融入群體。
 
@@ -1270,7 +1270,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 <div align="center"><img src="https://www.twreporter.org/images/logo/logo-header-white.release.svg"></div><p align="center"><em>The Reporter Logo</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261222153755-d01043884dee4b24fabebdadd487f731-mobile.png?w=800&ssl=1&quality=30"></div>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261222153755-d01043884dee4b24fabebdadd487f731-mobile.png?w=800&ssl=1&quality=35"></div>
 
 <div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261222153720-de339d41620ef6185ad5522639c48146-mobile.png?w=800&ssl=1&quality=75"></div>
 
@@ -1288,7 +1288,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 <div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261222154001-7481bf467dfd6b36637d6a50411eae54-mobile.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261222154009-0858fd9209c98c8a0f044c105e8d1f53-mobile.jpg?w=800&ssl=1&quality=60"></div>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261222154009-0858fd9209c98c8a0f044c105e8d1f53-mobile.jpg?w=800&ssl=1&quality=65"></div>
 
 <div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261222154018-0fa3fd29fe234f4a8c1b7c9eee77e7e8-mobile.jpg?w=800&ssl=1&quality=50"></div>
 
@@ -1550,7 +1550,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 台中市都會區內的樹冠則減少約8.7公頃，其中成片減少約5公頃，包含北屯台中巨蛋周圍的土地開發及台中文山焚化爐附近的土地利用等；零星樹冠面積則減少約3.7公頃，但也增加約2.7公頃，減少的區域集中在北屯區，而樹冠增加的區域則大多分布在西屯的東海大學、中央公園及旱溪河濱步道。
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261214104857-a3859e4e441725c13276a3ae999972fa-mobile.png?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261214104857-a3859e4e441725c13276a3ae999972fa-mobile.png?w=800&ssl=1&quality=75"></div>
 
 高雄市都會區則減少了約35公頃的樹冠面積，有約26.8公頃是成片樹冠的消失，主要集中在前鎮凱旋站、左營世運站、楠梓台積電以及大林蒲南星計畫周邊的土地開發；而市區零星的樹冠縮減約8.4公頃，有60%位在左營及楠梓區，與近年都市擴張的輪廓相符。
 
@@ -1586,7 +1586,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 陳鴻楷說，樹木種植、環境改善、健康診斷、風險評估、移除與修剪各自都是專業，如果專業人才不足，光靠規範還是難以實現目標。他指出，從專業人才的培訓認證、標準樹苗的規範、道路工程與建築法規都需要把都市林納入考量進行調整，需要有完整的配套措施，「種樹造林是漫漫長路，我希望政府不要急於一時，能通盤完整地規劃，否則20年後可能又要回來檢討我們是不是種錯了、沒種好，又要再砍掉重來。」
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261214120039-c2c3b7b279990af9ea23de61f504abaf-mobile.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>都市林是氣候變遷的解方，但同時也受到極端氣候的威脅，當暴雨、乾旱、寒害、熱浪加劇，都市裡的樹木也愈來愈難維持健康生長。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261214120039-c2c3b7b279990af9ea23de61f504abaf-mobile.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>都市林是氣候變遷的解方，但同時也受到極端氣候的威脅，當暴雨、乾旱、寒害、熱浪加劇，都市裡的樹木也愈來愈難維持健康生長。（攝影／謝佩穎）</em></p>
 
 本文分析台北、縣市合併前的原台中市跟原高雄市的樹冠變化方式，是透過歐洲太空總署解析度為10公尺的哨兵2號（Sentinel-2）衛星影像計算。我們參考中研院生物多樣性研究中心研究員沈聖峰的分析方式，選擇2024、2025、2026年，這三年7～9月間的衛星影像，將影像以10公尺乘10公尺為一格分割，每一個城市分割成百萬格以上，接著判斷每一格中是否有樹冠。
 
@@ -2710,7 +2710,7 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 陽明交大土木工程學系副教授趙韋安解釋，當米克拉颱風可能帶來大雨讓堰塞湖溢流時間提前，應變團隊在極短時間內能做的只有撤離；但颱風帶來的預期雨量不如預期，溢流時間往後延，就有時間派出特遣隊，尋找更靠近堰塞湖的地點以及通訊良好的地方，後續才能在較近的位置使用無人機空中勘察並快速回傳影像，更精確掌握堰塞湖狀況，「有多少應變時間，規劃能做多少事。」
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20260722202445-c3907c9b2bdd39ddc90597c58e81f37b-mobile.png?w=800&ssl=1&quality=45"></div>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20260722202445-c3907c9b2bdd39ddc90597c58e81f37b-mobile.png?w=800&ssl=1&quality=55"></div>
 
 不過，6月25日的實際降雨量不如預期，堰塞湖的水位持續維持在3成左右，且中央氣象署預報雨量又下修，6月26日下午4點花蓮分署解除黃色警戒，預估不會在48小時內溢流，花蓮縣政府的災害應變中心降為常態開設，預警性疏散的居民也得以返家。
 
@@ -2974,7 +2974,7 @@ SoundOn｜ https://bit.ly/39XGpdy
 
 《報導者》能持續不受任何政治與廣告干預走到現在，仰賴所有捐款者的支持。我們深知自己還有許多不足之處，期待所有讀者、捐款者給予鞭策指教。希望每一筆捐款匯聚成持續改變的力量，與我們一起走更長遠的路。
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20210208145233-fcf73a95c56d6ec43939c0408bbaf27c-mobile.JPG?w=800&ssl=1&quality=55"></div><p align="center"><em>2020影響力報告內頁圖</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20210208145233-fcf73a95c56d6ec43939c0408bbaf27c-mobile.JPG?w=800&ssl=1&quality=60"></div><p align="center"><em>2020影響力報告內頁圖</em></p>
 
 創立4年、獲得超過40座國內外專業新聞獎項之後，《報導者》第一份影響力報告出爐，完整呈現《報導者》走過的路。
 

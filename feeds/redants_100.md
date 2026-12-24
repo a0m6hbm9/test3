@@ -2924,7 +2924,7 @@ Tikam tikam在马来语里意为“随机抽取”。只要掏出几分钱或一
 
 这组照片中最吸引眼球的，是尚穆根在“杨家岭毛泽东旧居”前的个人照。他身上的外套款式与颜色有没有让你联想到什么？
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/f7e026d47c8b7e8103628243b288613be9b32236387970d0045784548b09d58d?w=800&ssl=1&quality=70"></div><p align="center"><em>尚穆根的这件外套很“吸睛”。</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/f7e026d47c8b7e8103628243b288613be9b32236387970d0045784548b09d58d?w=800&ssl=1&quality=75"></div><p align="center"><em>尚穆根的这件外套很“吸睛”。</em></p>
 
 尚穆根的这件外套很“吸睛”。（尚穆根脸书）
 
@@ -5098,7 +5098,7 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 
 一旦因虫害、环境卫生问题、违规被控，或没替摊位助理办理登记而被记分，甚至吊销执照，评级就会一口气跌到“C”，并须接受更频密的稽查。食品局预计，近八成业者可获A或B评级，C级不到1%。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/4e07265ef39ad6a90f442b2ab01a23315670736a297ff6f42f17fa0c7968c9a7?w=800&ssl=1&quality=50"></div><p align="center"><em>新的食品安全评级标准。</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/4e07265ef39ad6a90f442b2ab01a23315670736a297ff6f42f17fa0c7968c9a7?w=800&ssl=1&quality=55"></div><p align="center"><em>新的食品安全评级标准。</em></p>
 
 新的食品安全评级标准。（联合早报制图）
 
@@ -6914,7 +6914,7 @@ Meta则将采用英国公司Yoti的脸部辨识技术，Yoti的人工智能据�
 
 公安部强调，这些犯罪嫌疑人 在境外势力庇护下 ，组织招募人员， 长期实施针对中国公民 的电信网络诈骗犯罪活动，诈骗数额巨大，性质极其恶劣。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/c870fb764a2a0999035579c42907ea9dab7519fa32912588bf526f04dd4b4e27?w=800&ssl=1&quality=70"></div><p align="center"><em>（微信公众号：公安部）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/c870fb764a2a0999035579c42907ea9dab7519fa32912588bf526f04dd4b4e27?w=800&ssl=1&quality=75"></div><p align="center"><em>（微信公众号：公安部）</em></p>
 
 联合国报告的数据显示，2023年在东南亚和东亚地区被诈骗的受害者，受骗金额高达到370亿美元。
 
@@ -7290,7 +7290,7 @@ HIP必须获得75%合格屋主投赞成票，才能进行。
 
 Cheong Kah Wai 11月21日致函《海峡时报》称自己乘坐新航SQ11航班在11月17日凌晨12时37分抵达新加坡樟宜机场后，入境手续非常迅速，但是直至凌晨1时12分，仍有多名机上乘客站在行李传送带旁一脸不耐烦地等待行李传送出来。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/5ac110a40c491db8f34cdf2715561bc63fa8b85605e66bda2ebc04e744708a13?w=800&ssl=1&quality=25"></div><p align="center"><em>读者 Cheong Kah Wai 投函《海峡时报》申诉樟宜机场“出行李”的速度需得到重视。</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/5ac110a40c491db8f34cdf2715561bc63fa8b85605e66bda2ebc04e744708a13?w=800&ssl=1&quality=30"></div><p align="center"><em>读者 Cheong Kah Wai 投函《海峡时报》申诉樟宜机场“出行李”的速度需得到重视。</em></p>
 
 读者 Cheong Kah Wai 投函《海峡时报》申诉樟宜机场“出行李”的速度需得到重视。（海峡时报截图）
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-24T03:20:17+00:00</updated>
+  <updated>2026-12-24T04:18:35+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -31,16 +31,6 @@
     <published>2026-12-24T00:00:08+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o</id>
-    <title>The complicated politics of Clint Eastwood</title>
-    <updated>2026-12-23T22:56:45+00:00</updated>
-    <content type="html"><![CDATA[<p>The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o"/>
-    <summary>The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.</summary>
-    <published>2026-12-23T22:56:45+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cm1j6e1w00pko</id>
     <title>Who died in 2026? Notable deaths of the year</title>
     <updated>2026-12-24T00:09:06+00:00</updated>
@@ -49,6 +39,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cm1j6e1w00pko"/>
     <summary>A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026.</summary>
     <published>2026-12-24T00:09:06+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o</id>
+    <title>The complicated politics of Clint Eastwood</title>
+    <updated>2026-12-23T22:56:45+00:00</updated>
+    <content type="html"><![CDATA[<p>The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o"/>
+    <summary>The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.</summary>
+    <published>2026-12-23T22:56:45+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwr55m6j35r9o</id>
@@ -83,12 +83,22 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o</id>
     <title>Singapore bus driver 'looking for aliens' shot by police after dramatic expressway chase</title>
-    <updated>2026-12-24T02:01:59+00:00</updated>
+    <updated>2026-12-24T04:06:39+00:00</updated>
     <content type="html"><![CDATA[<p>Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o"/>
     <summary>Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.</summary>
-    <published>2026-12-24T02:01:59+00:00</published>
+    <published>2026-12-24T04:06:39+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo</id>
+    <title>Peru landslide death toll jumps as rescue efforts continue</title>
+    <updated>2026-12-24T03:38:18+00:00</updated>
+    <content type="html"><![CDATA[<p>Heavy rains linked to El Niño caused a landslide that destroyed homes, wiped out kilometres of a highway and buried vehicles under mud and rock.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo"/>
+    <summary>Heavy rains linked to El Niño caused a landslide that destroyed homes, wiped out kilometres of a highway and buried vehicles under mud and rock.</summary>
+    <published>2026-12-24T03:38:18+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm1ddpgq4vn1o</id>
@@ -111,24 +121,14 @@
     <published>2026-12-23T23:00:48+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cv5yy3y80l40o</id>
-    <title>Lord offers £50k for ex-minister's stolen medals</title>
-    <updated>2026-12-23T20:04:41+00:00</updated>
-    <content type="html"><![CDATA[<p>Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE were taken.
+    <id>https://www.bbc.co.uk/news/articles/cxyvv777r1rdo</id>
+    <title>Musk's SpaceX says it restricted Starlink in Ukraine over drone use</title>
+    <updated>2026-12-23T23:54:02+00:00</updated>
+    <content type="html"><![CDATA[<p>In a statement, the company justified its decision by claiming Ukraine had engaged in "extensive" unauthorised drone activity.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cv5yy3y80l40o"/>
-    <summary>Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE were taken.</summary>
-    <published>2026-12-23T20:04:41+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm5yy3yleev6o</id>
-    <title>BBC appeals to UN against Iran after being called 'military target'</title>
-    <updated>2026-12-23T20:17:22+00:00</updated>
-    <content type="html"><![CDATA[<p>The broadcaster says journalists working for its Persian service and their families face escalating threats.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm5yy3yleev6o"/>
-    <summary>The broadcaster says journalists working for its Persian service and their families face escalating threats.</summary>
-    <published>2026-12-23T20:17:22+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cxyvv777r1rdo"/>
+    <summary>In a statement, the company justified its decision by claiming Ukraine had engaged in "extensive" unauthorised drone activity.</summary>
+    <published>2026-12-23T23:54:02+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno</id>
@@ -173,12 +173,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm1jjr0825w9o</id>
     <title>The Papers: 'A fistful of memories and 'Have more babies'</title>
-    <updated>2026-12-24T00:56:26+00:00</updated>
+    <updated>2026-12-24T04:18:35+00:00</updated>
     <content type="html"><![CDATA[<p>A majority of papers lead with tributes to Clint Eastwood, the legendary actor and director, who has died aged 96.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cm1jjr0825w9o"/>
     <summary>A majority of papers lead with tributes to Clint Eastwood, the legendary actor and director, who has died aged 96.</summary>
-    <published>2026-12-24T00:56:26+00:00</published>
+    <published>2026-12-24T04:18:35+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cq1kk74exxmdo</id>
@@ -221,6 +221,26 @@
     <published>2026-12-15T15:14:24+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/videos/ck0jj8g2wd86o</id>
+    <title>Watch: Santa's many faces and festivities around the world</title>
+    <updated>2026-12-24T02:57:57+00:00</updated>
+    <content type="html"><![CDATA[<p>Skiing in Maine, surfing in Florida, swimming in Rio – Santas take on the festive season right across the world, reaching communities in their own special way.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/ck0jj8g2wd86o"/>
+    <summary>Skiing in Maine, surfing in Florida, swimming in Rio – Santas take on the festive season right across the world, reaching communities in their own special way.</summary>
+    <published>2026-12-24T02:57:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cv5yy3y80l40o</id>
+    <title>Lord offers £50k for ex-minister's stolen medals</title>
+    <updated>2026-12-23T20:04:41+00:00</updated>
+    <content type="html"><![CDATA[<p>Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE were taken.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cv5yy3y80l40o"/>
+    <summary>Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE were taken.</summary>
+    <published>2026-12-23T20:04:41+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/ckgjj77x61neo</id>
     <title>Severe weather sweeps across US on busiest travel day before Christmas</title>
     <updated>2026-12-24T01:46:12+00:00</updated>
@@ -241,16 +261,6 @@
     <published>2026-12-24T03:20:17+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cxyvv777r1rdo</id>
-    <title>Musk's SpaceX says it restricted Starlink in Ukraine over drone use</title>
-    <updated>2026-12-23T23:54:02+00:00</updated>
-    <content type="html"><![CDATA[<p>In a statement, the company justified its decision by claiming Ukraine had engaged in "extensive" unauthorised drone activity.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cxyvv777r1rdo"/>
-    <summary>In a statement, the company justified its decision by claiming Ukraine had engaged in "extensive" unauthorised drone activity.</summary>
-    <published>2026-12-23T23:54:02+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c9m228z88rgdo</id>
     <title>Girl, 12, finds 700,000-year-old mammoth tooth</title>
     <updated>2026-12-23T05:57:57+00:00</updated>
@@ -259,6 +269,16 @@
     <link href="https://www.bbc.co.uk/news/articles/c9m228z88rgdo"/>
     <summary>University of East Anglia experts confirm Jess's discovery belonged to a prehistoric animal.</summary>
     <published>2026-12-23T05:57:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm5yy3yleev6o</id>
+    <title>BBC appeals to UN against Iran after being called 'military target'</title>
+    <updated>2026-12-23T20:17:22+00:00</updated>
+    <content type="html"><![CDATA[<p>The broadcaster says journalists working for its Persian service and their families face escalating threats.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm5yy3yleev6o"/>
+    <summary>The broadcaster says journalists working for its Persian service and their families face escalating threats.</summary>
+    <published>2026-12-23T20:17:22+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c9gkk7lg03e4o</id>
@@ -279,16 +299,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cq622mjrxxrdo"/>
     <summary>Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future "catastrophic" AI risks.</summary>
     <published>2026-12-23T12:36:17+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cme33zrnk2ero</id>
-    <title>Hezbollah supporters disrupt Beirut airport access as protests intensify</title>
-    <updated>2026-12-23T16:56:28+00:00</updated>
-    <content type="html"><![CDATA[<p>Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cme33zrnk2ero"/>
-    <summary>Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.</summary>
-    <published>2026-12-23T16:56:28+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo</id>

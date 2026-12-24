@@ -4,7 +4,7 @@
 
 基礎設施受損、災民生計中斷、援助透明度飽受質疑，在在都讓重建災區、恢復公共服務，以及幫助災民重拾生計的工作變得更加艱困， ──對於近期遭遇洪災的尼泊爾社區來說，眼前的復原之路還很漫長。
 
-<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2026/10/IMG_8663.webp?w=800&ssl=1&quality=70"></div><p align="center"><em>塔迪河（Tadi River）沿岸的住宅／怒瓦闊特縣（Nuwakot）德維加特（Devighat）／攝於 2026 年 10 月 7 日（照片由作者提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2026/10/IMG_8663.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>塔迪河（Tadi River）沿岸的住宅／怒瓦闊特縣（Nuwakot）德維加特（Devighat）／攝於 2026 年 10 月 7 日（照片由作者提供）</em></p>
 
 圖為怒瓦闊特縣德維加特村，塔迪河畔的民宅／攝於 2026 年 10 月 7 日（照片由作者提供；經授權使用）
 
@@ -28,7 +28,7 @@
 
 當局尚未對長期重建計畫的具體進度發布 更進一步的消息 。 大部分的外援目前仍然用於滿足醫療援助、食物和臨時住所（如帳篷）等緊急需求 。
 
-<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2026/10/What-are-the-houses-675x900.webp?w=800&ssl=1&quality=55"></div><p align="center"><em>空無一人的房子還能叫做家嗎？圖中為記者 Susmita Aryal。怒瓦闊特縣比德爾市／攝於2026 年 10 月 7 日（照片由 Maya Devi Aryal 提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2026/10/What-are-the-houses.webp?w=800&ssl=1&quality=25"></div><p align="center"><em>空無一人的房子還能叫做家嗎？圖中為記者 Susmita Aryal。怒瓦闊特縣比德爾市／攝於2026 年 10 月 7 日（照片由 Maya Devi Aryal 提供）</em></p>
 
 空無一人的房子還能叫做家嗎？本文作者 Susmita Aryal 在 2026 年 10 月 7 日，於怒瓦闊特縣比德爾市的廢墟之中留下了身影（照片由 Maya Devi Aryal 提供；經授權使用）
 
@@ -48,7 +48,7 @@
 
 怒瓦闊特縣比德爾市／半毀的避難所，這裡曾是溫暖的家（照片由作者提供；經授權使用）
 
-<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2026/10/Once-a-whole-world-of-somebody-1200x675.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>某人曾經的一切只剩下瓦礫堆／怒瓦闊特縣比德爾市（照片由作者提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2026/10/Once-a-whole-world-of-somebody.webp?w=800&ssl=1&quality=70"></div><p align="center"><em>某人曾經的一切只剩下瓦礫堆／怒瓦闊特縣比德爾市（照片由作者提供）</em></p>
 
 怒瓦闊特縣比德爾市／某人曾經的一切如今都成了瓦礫（照片由作者提供；經授權使用）
 
@@ -60,7 +60,7 @@
 
 怒瓦闊特縣比德爾市／災區的一處河畔，房屋已蕩然無存（照片由作者提供；經授權使用）
 
-<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2026/10/IMG_8586-1200x675.webp?w=800&ssl=1&quality=70"></div><p align="center"><em>一頂安全帽孤零零地留在原地，騎士再也不見蹤影 / 怒瓦闊特縣比德爾市（照片由作者提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2026/10/IMG_8586.webp?w=800&ssl=1&quality=50"></div><p align="center"><em>一頂安全帽孤零零地留在原地，騎士再也不見蹤影 / 怒瓦闊特縣比德爾市（照片由作者提供）</em></p>
 
 怒瓦闊特縣比德爾市／一頂安全帽孤零零地留在原地，等待主人（照片由作者提供；經授權使用）
 
@@ -460,7 +460,7 @@ TK： 我認為現在老中青三代都非常樂於接觸 Line 、 抖音 或 FB
 
 要讓年輕人覺得：使用族語不只是學習義務，而是一件「酷的事」；只有讓語言成為生活的一部分，才能把它真正地延續下去
 
-<div align="center"><img src="https://i0.wp.com/zht.globalvoices.org/wp-content/uploads/2025/06/IMG_9986-1200x800.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/zht.globalvoices.org/wp-content/uploads/2025/06/IMG_9986.jpeg?w=800&ssl=1&quality=75"></div>
 
 泰雅 族語工作者 Pasang Teru（照片提供：Pasang Teru；經同意使用）
 
@@ -708,7 +708,7 @@ ANC總部。影像來源： Babak Fakhamzadeh. 授權條款：需標示原作者
 
 港警考慮使用無人機執行例行勤務，並利用AI分析無人機捕捉的影像。
 
-<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2024/12/pexels-peepsbeirne-20339626-1200x683.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2024/12/pexels-peepsbeirne-20339626.jpg?w=800&ssl=1&quality=75"></div>
 
 飛行中的無人機。由Ryan Beirne上傳至 Pexels ，可免費使用。
 
@@ -1028,7 +1028,7 @@ PNME 的研究顯示，電動車購買仍然集中在巴西東南部，該地區
 
 米翁波林地 涵蓋了剛果盆地和南部非洲的好幾個國家。 這些林地由熱帶和亞熱帶草原組成，每公頃每年可吸收 0.5 噸至 0.9 噸的碳 ，使它們成為抵消人類碳排放的重要組成部分。 布隆迪、坦尚尼亞、馬拉威、剛果民主共和國、安哥拉、莫三比克、南非、納米比亞、尚比亞和辛巴威等擁有米翁波林地的國家從森林中受益匪淺，因為這些森林能有效對抗全球暖化和侵蝕現象，並有助於 限制該地區的氣候災害 。
 
-<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2024/06/Nyika_miombo.jpg?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2024/06/Nyika_miombo.jpg?w=800&ssl=1&quality=70"></div>
 
 馬拉維的米翁波森林。圖片許可： Wikicommons license CC BY-SA 3.0
 
@@ -1048,7 +1048,7 @@ PNME 的研究顯示，電動車購買仍然集中在巴西東南部，該地區
 
 Fodeco 公司不是孤例 。 Downstream 是一家在香港註冊的公司，它是 Booming 集團 的子公司，同樣 違反了剛果法律 而從事硬木採伐。這些公司也獲得了當地的伐木許可證，在地方政府官員的參與或默許下，從事非法伐木和運輸。
 
-<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2024/06/Screenshot-2024-06-05-at-6.54.32%E2%80%AFPM.png?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2024/06/Screenshot-2024-06-05-at-6.54.32%E2%80%AFPM.png?w=800&ssl=1&quality=75"></div>
 
 在 Linkedin 上的一篇帖子中，Booming Green 公司董事長宣傳了該公司的瀕危樹種 Afrormosia。
 
@@ -1264,7 +1264,7 @@ The government aims to decarbonize the Amazon, to replace the diesel-based gener
 
 亞塞拜然針對女性的仇恨謀殺犯罪尚待被重視
 
-<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2021/02/Screen-Shot-2021-02-13-at-16.34.17.png?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2021/02/Screen-Shot-2021-02-13-at-16.34.17.png?w=800&ssl=1&quality=75"></div>
 
 一群婦女拿著「殺謬女性是具政治性的手段」的標語。照片取自古爾娜拉·邁赫迪耶娃（Gulnara Mehdiyeva）的臉書專頁，通過OC Media的使用許可。
 
@@ -2758,7 +2758,7 @@ Why do we have to see this poster [Editor's note: the poster reads “we want br
 
 「公民科學」的概念，就是鼓勵未經訓練的社會大眾〔一起投入科學活動〕，來協助專業團隊達成他們的研究目標；這些民眾可以參與的任務也是相當多元，比方說：在美國航太總署的「 特徵獵人 」計畫中，他們就在資料分析方面幫了大忙；在「 看見鬣蜥 」的計畫裡，他們也在瀕危物種的數量統計中起到了作用；有時候，他們也會協助收集樣本 ── 收集塑膠碎片的活動，便是這樣的例子。我總認為，如果可以從宏觀的角度去看事情、再搭配生活中的在地實踐，那麼便可以期待最好的結果 ── 因為你在拯救地球的同時，也可以造福鄉里。我在我任職的科學中心負責推動這項有關塑膠碎片的公民科學計畫時，也是這樣想的。
 
-<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2022/07/Fot.-Michal-Karmelita-4-800x600.jpg?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2022/07/Fot.-Michal-Karmelita-4.jpg?w=800&ssl=1&quality=70"></div>
 
 公民科學的參與者是尋找塑膠碎片的重要助力（攝影：Michał Karmelita／經許可使用）
 
@@ -3050,7 +3050,7 @@ Choc Cuz 被人救出的時候，可以看到她的額上有傷；而對她動�
 
 七月九日，斯里蘭卡迎來了一場人民起義的勝利；民眾要求總統為物價飆升、加之以燃油／食物／藥品的嚴重短缺辭職下台。
 
-<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2022/07/amaliniphoto1-1.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>People taking back power. At the Presidential Secretariat in Colombo, Sri Lanka. Image by Amalini. Used with permission.</em></p>
+<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2022/07/amaliniphoto1-1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>People taking back power. At the Presidential Secretariat in Colombo, Sri Lanka. Image by Amalini. Used with permission.</em></p>
 
 群眾齊集總統官邸外，要為自己討回公道（照片係由 Amalini 於 2022 年 7 月 9 日攝於斯里蘭卡首都可倫坡；經許可使用）
 
@@ -4630,7 +4630,7 @@ The FCCC is concerned and saddened to learn that John Sudworth, the BBC’s awar
 
 過去三年，作為其「一帶一路 」計劃的一部分，中國開始在拉丁美洲收購能源作為戰略資產。據 《天然氣情報》指 ，2017年至2019年，「一帶一路」計劃中的能源投資，56%用於石油和天然氣，39%用於可再生能源。目前，中國是世界上 最大 的溫室氣體排放國。
 
-<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2021/04/Map1.png?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2021/04/Map1.png?w=800&ssl=1&quality=75"></div>
 
 左起：乾旱森林（3.2%）、安第斯森林（0.2%）和亚马逊的热带森林（53.9%）；58號區塊位處亞馬遜森林。地圖來自秘鲁環境部。
 
@@ -5246,7 +5246,7 @@ In the image: “The world says it already misses you. Come back!”.
 
 Valzhyna Mort著有Factory of Tears(暫譯：眼淚工廠)和Collected Body(暫譯：收集而成的身體)兩本詩集。她曾獲得蘭南基金會獎金(Lannan foundation fellowship)、 艾美克蘭皮特獎金(Amy Clampitt fellowship foundation fellowship)以及《詩歌》雜誌(Poetry magazine)的貝絲霍金絲獎(Bess Hokins prize)。她也在康乃爾大學任教。她的第二本白俄羅斯語著作Эпідэмія Ружаў (The Rose Epidemic，暫譯：玫瑰瘟疫)於2017年問世。她的下一本著作Music for the Dead and Resurrected(暫譯：獻給死者與復活者的音樂)將於2020年出版。
 
-<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2020/08/117430524_10220335074301426_2026704710088837776_o.jpg?w=800&ssl=1&quality=20"></div>
+<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2020/08/117430524_10220335074301426_2026704710088837776_o.jpg?w=800&ssl=1&quality=25"></div>
 
 圖為白俄羅斯藝術家Rufina Bazlova描繪白俄羅斯人支持反對派候選人Sviatlana Tsihanouskaya的刺繡作品。圖片經授權使用。
 

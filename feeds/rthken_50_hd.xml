@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/en/</id>
   <title>RTHK English News (Hong Kong public broadcaster)</title>
-  <updated>2026-12-24T11:26:00+08:00</updated>
+  <updated>2026-12-24T12:24:00+08:00</updated>
   <author>
     <name>RTHK English News (Hong Kong public broadcaster)</name>
   </author>
@@ -11,9 +11,39 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>RTHK English News (Hong Kong public broadcaster) 自動轉載 ─ 授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/en/component/k2/1882704-20261224.htm</id>
+    <title>'No mechanical faults found in Ocean Park Tower'</title>
+    <updated>2026-12-24T12:24:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882704_1_20261224122422.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p>Following a review of the incident, Ocean Park has said it has decided to adopt more prudent criteria for suspending rides. File photo: RTHK
+</p>
+<p>Ocean Park Tower will resume operations on Thursday after a technical investigation confirmed the ride's operational suspension in November involved no mechanical faults or operational issues, the park said. Dozens of visitors had been stranded mid-air on November 9 with park staff escorting 40 passengers down an emergency stairwell while firemen assisted another passenger with reduced mobility. No injuries were reported. The park said it has completed the probe and submitted a detailed report to the authorities. Following thorough checks and repeated testing, it said the attraction has been verified to meet all safety requirements. The investigation revealed that a sharp gust of wind that afternoon triggered the tower's automatic safety system, bringing the cabin to a controlled halt as designed – meaning the suspension showed the safety system had activated as intended during high winds. "Under the ride's default manufacturer safety design, once the safety mechanism is activated the cabin must remain stationary until all passengers have disembarked before lowering to ground level," the park said in a statement. Following a review of the incident, the park said it has decided to adopt more prudent criteria for suspending rides, with a view to minimising uncertainties caused by sudden gusts to ride operations in the park. It said the wind-speed suspension alert for park tower has been lowered from 64 km/h to 41 km/h, referencing the lower threshold of the Strong Wind Signal No 3. In addition, suspension arrangements for five wind-sensitive rides – the Ocean Park Tower, Ferris Wheel, Flying Swing, Whirly Bird and Hair Raiser – will now be linked with its cable car system. Alongside individual limits based on local wind readings, it said, a precautionary closure of all five rides will follow any wind-related suspension of the cable car across its wider footprint, even if local gusts have not reached their respective thresholds. The park said that once winds subside and safety checks are complete, service will resume promptly.
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/en/component/k2/1882704-20261224.htm"/>
+    <summary>Ocean Park Tower will resume operations on Thursday after a technical investigation confirmed the ride's operationa...</summary>
+    <published>2026-12-24T12:24:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/en/component/k2/1882694-20261224.htm</id>
+    <title>SK boss loses top court appeal against divorce payment</title>
+    <updated>2026-12-24T11:52:00+08:00</updated>
+    <content type="html"><![CDATA[<p>South Korea's supreme court on Thursday upheld an appeals court ruling ordering SK Group chairman Chey Tae-won to p...
+</p>
+<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882694_1_20261224113233.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p>Chey Tae-won has said, through his lawyer, that he will pay his ex the US$706 million ordered by the courts. File photo: Reuters
+</p>
+<p>South Korea's supreme court on Thursday upheld an appeals court ruling ordering SK Group chairman Chey Tae-won to pay 944 billion won, or US$706 million, to his former wife, Roh Soh-yeong, bringing a years-long legal battle to a close. The ruling, which is final, dismissed Chey's appeal against a July decision by the Seoul high court, which ordered him to pay the sum in cash and allowed him to keep his shares in SK Inc, the holding company of South Korea's second-largest conglomerate. The divorce proceedings began in 2017 and have engrossed the South Korean public due to the stature of both parties. Roh, the daughter of a former South Korean president, married Chey in 1988. In 2015, Chey publicly disclosed an extramarital affair and said he had fathered a child outside his marriage. The case had also drawn investor attention because of Chey's 17.9 percent stake in SK Inc, the main source of his wealth. SK Inc holds a stake of about 32 percent in the top shareholder of chipmaker SK Hynix, which is a key supplier of high-bandwidth memory chips for AI processors for Nvidia and whose shares have soared due to the AI boom. Analysts have said Chey may need to sell shares or use them as collateral to fund a payout, but that this is unlikely to affect management control of the group. "Chairman Chey Tae-won respects the supreme court's judgment and will faithfully fulfill his obligation to divide the assets as determined by the final ruling," Chey's legal counsel said in front of the court building. Roh's legal counsel said they respect the Supreme Court's decision. (Reuters)
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/en/component/k2/1882694-20261224.htm"/>
+    <summary>South Korea's supreme court on Thursday upheld an appeals court ruling ordering SK Group chairman Chey Tae-won to p...</summary>
+    <published>2026-12-24T11:52:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/en/component/k2/1882691-20261224.htm</id>
     <title>Malaysian king orders Anwar turncoat ministers to stay</title>
-    <updated>2026-12-24T11:26:00+08:00</updated>
+    <updated>2026-12-24T03:26:00+00:00</updated>
     <content type="html"><![CDATA[<p>Malaysia's King Sultan Ibrahim said on Thursday that he has ordered ministers and deputy ministers who reportedly r...
 </p>
 <p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882691_1_20261224111201.jpg?w=1200&ssl=1&quality=75"/>
@@ -29,7 +59,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/en/component/k2/1882689-20261224.htm</id>
     <title>Claw machine licensing plan balanced: lawmaker</title>
-    <updated>2026-12-24T11:02:00+08:00</updated>
+    <updated>2026-12-24T03:02:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882689_1_20261224110238.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>Lawmaker Bill Tang says the licensing regime is expected to encourage the industry to be more cautious. File photo: AFP
@@ -718,36 +748,5 @@
     <link href="https://news.rthk.hk/rthk/en/component/k2/1882513-20261223.htm"/>
     <summary>American forces are carrying out exercises near Cuba, the US military said on Tuesday, as Washington ramps up pressure o...</summary>
     <published>2026-12-23T06:24:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/en/component/k2/1882504-20261222.htm</id>
-    <title>China is Europe's partner, not rival: Wang Yi</title>
-    <updated>2026-12-24T04:00:28.256133+00:00</updated>
-    <author>
-      <name>Aaron Tam</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882504_1_20261222232301.jpg?w=1200&ssl=1&quality=75"/>
-</p>
-<p>Wang Yi has expressed the hope that the EU will view China objectively and rationally. File photo: Reuters
-</p>
-<p>Foreign Minister Wang Yi on Tuesday spoke on the phone with the European Union's High Representative for Foreign Affairs and Security Policy Kaja Kallas, to discuss bilateral ties and exchange views on the situation in the Black Sea region, the Ukraine crisis and other issues. Wang expressed the hope that the EU will view China objectively and rationally, continue to see it as a partner and keep mutually beneficial cooperation at the heart of bilateral relations. He also stressed that China is a partner of Europe, not a rival. Wang noted that China has always viewed Europe as an important pole in a multipolar world and supported the EU in achieving strategic autonomy. (Xinhua)
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/en/component/k2/1882504-20261222.htm"/>
-    <summary>Foreign Minister Wang Yi on Tuesday spoke on the phone with the European Union's High Representative for Foreign Af...</summary>
-    <published>2026-12-22T23:22:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/en/component/k2/1882501-20261222.htm</id>
-    <title>Serbia factory blast death toll rises to 20</title>
-    <updated>2026-12-24T04:00:28.256133+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882501_1_20261222224255.jpg?w=1200&ssl=1&quality=75"/>
-</p>
-<p>Some 100 civil engineers in more than 30 teams are assessing buildings in Baric. File photo: Reuters
-</p>
-<p>The death toll from a blast at an explosives factory near Belgrade that devastated a small town has risen to at least 20, Serbia's interior minister said on Tuesday. The new toll came amid intense speculation over the cause of the December 12 pre-dawn explosions at the Prva Iskra factory at Baric. The blast has placed Belgrade at the centre of tensions between Moscow and the West after the New York Times reported over the weekend that US intelligence believes Russia's military spy agency was responsible. Russia has dismissed the "insinuations" of its involvement, accusing Western media of an "information attack" on Russia-Serbia relations. Caretaker Interior Minister Ivica Dacic said the official death toll had risen from 16 to 20 following new reports. "One person has since died in hospital, while the Institute of Forensic Medicine has confirmed three others as victims of the explosion," Dacic told private television channel K1. Experts have so far found that nearly 200 homes were completely destroyed and more than 2,200 buildings damaged. Some 100 civil engineers in more than 30 teams are still assessing buildings in Baric. Serbian authorities have yet to announce the cause of the blast. Prosecutors opened an investigation last week after the last fires were extinguished. Serbia has sought international help and EU judicial cooperation agency Eurojust organised a mission that arrived on Monday. The United States and Britain have also offered help. Russia said on Monday it wanted to be involved in any international probe amid the arrival of the EU experts and the allegations made by the New York Times. During a surprise visit to Belgrade on Monday, Russia's Economic Development Minister Maxim Reshetnikov dismissed the "insinuations" of Moscow's involvement. "We expect an objective investigation to be conducted to establish all the circumstances of what happened," Reshetnikov told a press conference. (AFP)
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/en/component/k2/1882501-20261222.htm"/>
-    <summary>The death toll from a blast at an explosives factory near Belgrade that devastated a small town has risen to at least 20...</summary>
-    <published>2026-12-22T22:42:00+08:00</published>
   </entry>
 </feed>

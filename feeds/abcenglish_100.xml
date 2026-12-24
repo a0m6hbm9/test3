@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-24T03:34:16+00:00</updated>
+  <updated>2026-12-24T04:41:27+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,66 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/summer-covid-uptick-new-variant-warnings/107535336</id>
+    <title>Health authorities urge public not to be alarmed amid summer COVID uptick</title>
+    <updated>2026-12-24T04:41:27+00:00</updated>
+    <author>
+      <name>Kathleen Calderwood</name>
+    </author>
+    <content type="html"><![CDATA[<p>One expert says the new  PJ.2.1 appears "a little bit more transmissible" than other COVID variants.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/summer-covid-uptick-new-variant-warnings/107535336"/>
+    <summary>One expert says the new  PJ.2.1 appears "a little bit more transmissible" than other COVID variants.</summary>
+    <category term="COVID-19"/>
+    <category term="Infectious Diseases"/>
+    <category term="Health"/>
+    <published>2026-12-24T04:41:27+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/riverland-taxi-driver-microslept-months-before-fatal-2023-crash-/107532536</id>
+    <title>Taxi driver had microsleep at wheel months before fatal crash, inquest hears</title>
+    <updated>2026-12-24T04:34:47+00:00</updated>
+    <author>
+      <name>Amelia Walters</name>
+    </author>
+    <content type="html"><![CDATA[<p>A taxi driver in a Riverland crash that killed him and a passenger fell asleep with passengers in the vehicle three months before the deadly incident, an inquest has heard.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/riverland-taxi-driver-microslept-months-before-fatal-2023-crash-/107532536"/>
+    <summary>A taxi driver in a Riverland crash that killed him and a passenger fell asleep with passengers in the vehicle three months before the deadly incident, an inquest has heard.</summary>
+    <category term="Courts"/>
+    <category term="Road Accidents and Incidents"/>
+    <category term="Road Transport Industry"/>
+    <published>2026-12-24T04:34:47+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/michelin-arrival-brings-booking-spike-extra-jobs-tourism/107534748</id>
+    <title>Michelin's arrival brings booking spike, extra jobs and overseas visitors to SA</title>
+    <updated>2026-12-24T04:24:05+00:00</updated>
+    <author>
+      <name>Olivia Mason</name>
+    </author>
+    <content type="html"><![CDATA[<p>After a tough start to the year, one restaurateur says its Michelin Guide recognition has transformed the business.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/michelin-arrival-brings-booking-spike-extra-jobs-tourism/107534748"/>
+    <summary>After a tough start to the year, one restaurateur says its Michelin Guide recognition has transformed the business.</summary>
+    <category term="Hospitality Industry"/>
+    <published>2026-12-24T04:24:05+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/police-confirm-human-remains-found-along-bundaberg-riverbank/107534944</id>
+    <title>Police confirm human remains found near Bundaberg</title>
+    <updated>2026-12-24T04:14:42+00:00</updated>
+    <author>
+      <name>Tayla Larsen and Russell Varley</name>
+    </author>
+    <content type="html"><![CDATA[<p>A homicide investigation has been launched after body parts were found in a package along a riverbank.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/police-confirm-human-remains-found-along-bundaberg-riverbank/107534944"/>
+    <summary>A homicide investigation has been launched after body parts were found in a package along a riverbank.</summary>
+    <category term="Police"/>
+    <published>2026-12-24T04:14:42+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-24/nsw-christmas-snow-falls-in-snowy-mountains/107534266</id>
     <title>Dreams of a white Christmas as snow blankets parts of NSW</title>
@@ -40,6 +100,9 @@
     <id>https://www.abc.net.au/news/2026-12-24/qantas-flights-cancelled-christmas-eve/107534958</id>
     <title>At least 50 Qantas domestic flights cancelled on Christmas Eve</title>
     <updated>2026-12-24T03:13:01+00:00</updated>
+    <author>
+      <name>Liana Walker</name>
+    </author>
     <content type="html"><![CDATA[<p>Currently there are confirmed cancelled flights across Melbourne, Brisbane, Sydney, Canberra, Hobart, Adelaide, Gold Coast and the Sunshine Coast.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-24/qantas-flights-cancelled-christmas-eve/107534958"/>
@@ -51,15 +114,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-24/darkan-wind-farm-latest-wa-renewable-project-approved/107533054</id>
-    <title>Farmers confident hosting $2b wind energy project will help their properties</title>
+    <title>Green light for $2b wind farm despite concerns over 'underdone' planning</title>
     <updated>2026-12-24T02:48:54+00:00</updated>
     <author>
       <name>Andrew Chounding</name>
     </author>
-    <content type="html"><![CDATA[<p>West Arthur Wind Farm set to be one of WA's most significant when completed.
+    <content type="html"><![CDATA[<p>A West Australian energy developer gets the go-ahead for a 92-turbine wind farm in the state's Wheatbelt, with farmers who have signed on to the project confident it will help their properties.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-24/darkan-wind-farm-latest-wa-renewable-project-approved/107533054"/>
-    <summary>West Arthur Wind Farm set to be one of WA's most significant when completed.</summary>
+    <summary>A West Australian energy developer gets the go-ahead for a 92-turbine wind farm in the state's Wheatbelt, with farmers who have signed on to the project confident it will help their properties.</summary>
     <category term="Wind Energy"/>
     <category term="State and Territory Government"/>
     <category term="Regional Communities"/>
@@ -99,16 +162,16 @@
     <published>2026-12-24T02:12:45+00:00</published>
   </entry>
   <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/melbourne-university-dental-clinic-data-breach-victoria/107534284</id>
-    <title>Patient data stolen from University of Melbourne dental clinic</title>
+    <id>https://www.abc.net.au/news/2026-12-24/melbourne-dental-clinic-data-breach-victoria-university-teaching/107534284</id>
+    <title>Patient data stolen from dental clinic linked to the University of Melbourne</title>
     <updated>2026-12-24T02:03:17+00:00</updated>
     <author>
       <name>Nicole Asher</name>
     </author>
-    <content type="html"><![CDATA[<p>The University of Melbourne says the Melbourne Dental Clinic data breach was not a cyber attack, but caused by two former employees.
+    <content type="html"><![CDATA[<p>The Melbourne Dental Clinic says the data breach is not a cyber attack, but caused by two former employees.
 </p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/melbourne-university-dental-clinic-data-breach-victoria/107534284"/>
-    <summary>The University of Melbourne says the Melbourne Dental Clinic data breach was not a cyber attack, but caused by two former employees.</summary>
+    <link href="https://www.abc.net.au/news/2026-12-24/melbourne-dental-clinic-data-breach-victoria-university-teaching/107534284"/>
+    <summary>The Melbourne Dental Clinic says the data breach is not a cyber attack, but caused by two former employees.</summary>
     <category term="Cyber Security"/>
     <category term="Universities"/>
     <published>2026-12-24T02:03:17+00:00</published>
@@ -149,7 +212,7 @@
     <title>Man linked to Isla Bell's death pleads guilty to charges</title>
     <updated>2026-12-24T01:37:36+00:00</updated>
     <author>
-      <name>Mikaela Ortolan</name>
+      <name>Mikaela Ortolan and Kristian Silva</name>
     </author>
     <content type="html"><![CDATA[<p>Marat Ganiev, 55, has pleaded guilty to charges relating to the death of 19-year-old Melbourne woman Isla Bell, whose remains were discovered at a tip in 2024.
 </p>]]></content>
@@ -324,68 +387,5 @@
     <category term="Christmas"/>
     <category term="Children"/>
     <published>2026-12-23T23:39:20+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/man-dies-palmerston-crash-near-gateway-shopping-centre-rollover/107534224</id>
-    <title>NT Police investigating circumstances surrounding fatal Christmas Eve crash</title>
-    <updated>2026-12-23T23:13:54+00:00</updated>
-    <author>
-      <name>Gemma Ferguson</name>
-    </author>
-    <content type="html"><![CDATA[<p>A man has died in a single-vehicle rollover on a major Darwin road in the early hours of Christmas Eve, with investigators currently working to formally identify the victim.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/man-dies-palmerston-crash-near-gateway-shopping-centre-rollover/107534224"/>
-    <summary>A man has died in a single-vehicle rollover on a major Darwin road in the early hours of Christmas Eve, with investigators currently working to formally identify the victim.</summary>
-    <category term="Road Accidents and Incidents"/>
-    <category term="Police"/>
-    <published>2026-12-23T23:13:54+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/funding-needed-for-stawell-mens-shed-future/107505468</id>
-    <title>Men's shed that saved lives could close due to lack of funding</title>
-    <updated>2026-12-23T23:03:36+00:00</updated>
-    <author>
-      <name>Nethma Dandeniya</name>
-    </author>
-    <content type="html"><![CDATA[<p>If it wasn't for the people in his regional Victorian men's shed, Andrew Reeves wouldn't be here. Now, the future of that men's shed is in limbo with its funding set to expire in 2027.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/funding-needed-for-stawell-mens-shed-future/107505468"/>
-    <summary>If it wasn't for the people in his regional Victorian men's shed, Andrew Reeves wouldn't be here. Now, the future of that men's shed is in limbo with its funding set to expire in 2027.</summary>
-    <category term="Mental Health"/>
-    <category term="Men's Health"/>
-    <category term="Suicide"/>
-    <category term="Men"/>
-    <category term="Depression"/>
-    <published>2026-12-23T23:03:36+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/clint-eastwood-top-films/107533210</id>
-    <title>The hit movies featuring Clint Eastwood to remember him by</title>
-    <updated>2026-12-23T22:38:37+00:00</updated>
-    <author>
-      <name>Fergus Gregg, Eden  Regan, and Anna Cox</name>
-    </author>
-    <content type="html"><![CDATA[<p>From a gun-slinging drifter to a no-nonsense police inspector, take a look back at some of Clint Eastwood's memorable movie roles.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/clint-eastwood-top-films/107533210"/>
-    <summary>From a gun-slinging drifter to a no-nonsense police inspector, take a look back at some of Clint Eastwood's memorable movie roles.</summary>
-    <category term="Film Industry"/>
-    <published>2026-12-23T22:38:37+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/mount-isa-pickleball-growth/107524384</id>
-    <title>Pickleball offers hope for struggling outback tennis club</title>
-    <updated>2026-12-23T22:37:33+00:00</updated>
-    <author>
-      <name>Tim Little</name>
-    </author>
-    <content type="html"><![CDATA[<p>Once home to a young Pat Rafter, a struggling outback tennis club has been saved by an entirely different sport.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/mount-isa-pickleball-growth/107524384"/>
-    <summary>Once home to a young Pat Rafter, a struggling outback tennis club has been saved by an entirely different sport.</summary>
-    <category term="Tennis"/>
-    <category term="Sports Industry"/>
-    <category term="Rural and Remote Communities"/>
-    <published>2026-12-23T22:37:33+00:00</published>
   </entry>
 </feed>

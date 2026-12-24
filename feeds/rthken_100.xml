@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/en/</id>
   <title>RTHK English News (Hong Kong public broadcaster)</title>
-  <updated>2026-12-24T11:26:00+08:00</updated>
+  <updated>2026-12-24T12:24:00+08:00</updated>
   <author>
     <name>RTHK English News (Hong Kong public broadcaster)</name>
   </author>
@@ -11,9 +11,39 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>RTHK English News (Hong Kong public broadcaster) 自動轉載 ─ 授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/en/component/k2/1882704-20261224.htm</id>
+    <title>'No mechanical faults found in Ocean Park Tower'</title>
+    <updated>2026-12-24T12:24:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882704_1_20261224122422.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p>Following a review of the incident, Ocean Park has said it has decided to adopt more prudent criteria for suspending rides. File photo: RTHK
+</p>
+<p>Ocean Park Tower will resume operations on Thursday after a technical investigation confirmed the ride's operational suspension in November involved no mechanical faults or operational issues, the park said. Dozens of visitors had been stranded mid-air on November 9 with park staff escorting 40 passengers down an emergency stairwell while firemen assisted another passenger with reduced mobility. No injuries were reported. The park said it has completed the probe and submitted a detailed report to the authorities. Following thorough checks and repeated testing, it said the attraction has been verified to meet all safety requirements. The investigation revealed that a sharp gust of wind that afternoon triggered the tower's automatic safety system, bringing the cabin to a controlled halt as designed – meaning the suspension showed the safety system had activated as intended during high winds. "Under the ride's default manufacturer safety design, once the safety mechanism is activated the cabin must remain stationary until all passengers have disembarked before lowering to ground level," the park said in a statement. Following a review of the incident, the park said it has decided to adopt more prudent criteria for suspending rides, with a view to minimising uncertainties caused by sudden gusts to ride operations in the park. It said the wind-speed suspension alert for park tower has been lowered from 64 km/h to 41 km/h, referencing the lower threshold of the Strong Wind Signal No 3. In addition, suspension arrangements for five wind-sensitive rides – the Ocean Park Tower, Ferris Wheel, Flying Swing, Whirly Bird and Hair Raiser – will now be linked with its cable car system. Alongside individual limits based on local wind readings, it said, a precautionary closure of all five rides will follow any wind-related suspension of the cable car across its wider footprint, even if local gusts have not reached their respective thresholds. The park said that once winds subside and safety checks are complete, service will resume promptly.
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/en/component/k2/1882704-20261224.htm"/>
+    <summary>Ocean Park Tower will resume operations on Thursday after a technical investigation confirmed the ride's operationa...</summary>
+    <published>2026-12-24T12:24:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/en/component/k2/1882694-20261224.htm</id>
+    <title>SK boss loses top court appeal against divorce payment</title>
+    <updated>2026-12-24T11:52:00+08:00</updated>
+    <content type="html"><![CDATA[<p>South Korea's supreme court on Thursday upheld an appeals court ruling ordering SK Group chairman Chey Tae-won to p...
+</p>
+<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882694_1_20261224113233.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p>Chey Tae-won has said, through his lawyer, that he will pay his ex the US$706 million ordered by the courts. File photo: Reuters
+</p>
+<p>South Korea's supreme court on Thursday upheld an appeals court ruling ordering SK Group chairman Chey Tae-won to pay 944 billion won, or US$706 million, to his former wife, Roh Soh-yeong, bringing a years-long legal battle to a close. The ruling, which is final, dismissed Chey's appeal against a July decision by the Seoul high court, which ordered him to pay the sum in cash and allowed him to keep his shares in SK Inc, the holding company of South Korea's second-largest conglomerate. The divorce proceedings began in 2017 and have engrossed the South Korean public due to the stature of both parties. Roh, the daughter of a former South Korean president, married Chey in 1988. In 2015, Chey publicly disclosed an extramarital affair and said he had fathered a child outside his marriage. The case had also drawn investor attention because of Chey's 17.9 percent stake in SK Inc, the main source of his wealth. SK Inc holds a stake of about 32 percent in the top shareholder of chipmaker SK Hynix, which is a key supplier of high-bandwidth memory chips for AI processors for Nvidia and whose shares have soared due to the AI boom. Analysts have said Chey may need to sell shares or use them as collateral to fund a payout, but that this is unlikely to affect management control of the group. "Chairman Chey Tae-won respects the supreme court's judgment and will faithfully fulfill his obligation to divide the assets as determined by the final ruling," Chey's legal counsel said in front of the court building. Roh's legal counsel said they respect the Supreme Court's decision. (Reuters)
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/en/component/k2/1882694-20261224.htm"/>
+    <summary>South Korea's supreme court on Thursday upheld an appeals court ruling ordering SK Group chairman Chey Tae-won to p...</summary>
+    <published>2026-12-24T11:52:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/en/component/k2/1882691-20261224.htm</id>
     <title>Malaysian king orders Anwar turncoat ministers to stay</title>
-    <updated>2026-12-24T11:26:00+08:00</updated>
+    <updated>2026-12-24T03:26:00+00:00</updated>
     <content type="html"><![CDATA[<p>Malaysia's King Sultan Ibrahim said on Thursday that he has ordered ministers and deputy ministers who reportedly r...
 </p>
 <p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882691_1_20261224111201.jpg?w=800&ssl=1&quality=75"/>
@@ -29,7 +59,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/en/component/k2/1882689-20261224.htm</id>
     <title>Claw machine licensing plan balanced: lawmaker</title>
-    <updated>2026-12-24T11:02:00+08:00</updated>
+    <updated>2026-12-24T03:02:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882689_1_20261224110238.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p>Lawmaker Bill Tang says the licensing regime is expected to encourage the industry to be more cautious. File photo: AFP
@@ -1446,35 +1476,5 @@
     <link href="https://news.rthk.hk/rthk/en/component/k2/1882295-20261221.htm"/>
     <summary>A family doctor has warned of a recent surge in seasonal flu infections as cold weather grips the city. This came as hea...</summary>
     <published>2026-12-21T11:07:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/en/component/k2/1882287-20261221.htm</id>
-    <title>HK stocks rise amid wait for US inflation direction</title>
-    <updated>2026-12-24T04:00:28.256133+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882287_1_20261221105946.jpg?w=800&ssl=1&quality=75"/>
-</p>
-<p>The Hang Seng Index opened trading up 30 points, or 0.14 percent, at 22,037 in Hong Kong on Monday. File photo: RTHK
-</p>
-<p>Asian share markets mostly crept higher on Monday to track gains on Wall Street, though a key US inflation report due this week is likely to underline the risk that yet higher interest rates are coming from the Federal Reserve. In Hong Kong, the benchmark Hang Seng Index opened trading up 30 points, or 0.14 percent, at 22,037 and moved on up to be 152 points up at one stage in early trading. The tech index was 17 points, or 0.49 percent, higher at 3,570 while the China enterprises index edged 10 points, or 0.14 percent, higher to 7,525. Up north, the Shanghai Composite Index opened down six points, or 0.17 percent, at 3,613. The Shenzhen Component Index opened up 17 points, or 0.16 percent, at 10,740 while the ChiNext Index opened up five points, or 0.24 percent, at 2,343. In Tokyo, the Nikkei opened 573 points, or 0.95 percent, higher at 61,055 and was 637 points up at one stage before lunch. In Seoul, the Kospi opened 62 points, or 1.21 percent, up at 5,212 before losing a bit of ground to be 42 points higher at one stage before noon. The tentative gains come as concerns over the AI boom are also unlikely to go away as the US House of Representatives is set to consider new export-control legislation aimed at cracking down on access to sensitive American technology. Lawmakers are still trying to call US Treasury Secretary Scott Bessent to testify on the Nvidia saga, though it is not clear if that will happen this week. "The [semiconductor] trade has come under the most pressure as the AI playbook faces intense scrutiny," wrote analysts at Citi in a note. "A hawkish Fed has added to the angst. "Interestingly, the combination of forces has resulted in a broadening bias away from tech and comm services but with a defensive leaning." Citi recommends being overweight communications, consumer discretionary and healthcare, while underweight energy, financials, consumer staples, materials and industrials. For bond markets, yields on 10-year US Treasuries held at 4.987 percent, having climbed almost 10 basis points last week as equities rallied. Two-year yields stood at 4.826 percent, after rising six basis points last week as the yield curve steepened and Federal Reserve officials kept up a hawkish drumbeat on inflation. Markets imply an 83 percent chance the Fed will hike rates again when it next meets on January 27, and are fully priced for a further 25 basis points by June. Those odds could change depending on what the Fed's favoured inflation measures show on Wednesday, with analysts expecting the core personal consumption index to rise 0.2 percent in November. That would nudge the annual rate up to 3.4 percent and further away from the Fed's target of two percent. "Inflation still above target with robust activity makes the bar high for the Fed to not hike in January," analysts at TD Securities said. They also said it would take a lot more than a pullback in Wall Street stocks to stop the central bank from acting. "The Fed is hyper-focused on inflation, and tighter financial conditions are necessary to quell price pressures," they added. "A declining stock market is a feature, not a bug." (Agencies)
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/en/component/k2/1882287-20261221.htm"/>
-    <summary>Asian share markets mostly crept higher on Monday to track gains on Wall Street, though a key US inflation report due th...</summary>
-    <published>2026-12-21T10:59:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/en/component/k2/1882289-20261221.htm</id>
-    <title>Malaysia's BN coalition to withdraw support for PM</title>
-    <updated>2026-12-24T04:00:28.256133+00:00</updated>
-    <content type="html"><![CDATA[<p>Malaysia's Barisan Nasional coalition will withdraw all its ministers from the government after losing confidence i...
-</p>
-<p align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882289_1_20261221102912.jpg?w=800&ssl=1&quality=75"/>
-</p>
-<p>Malaysia's Prime Minister Anwar Ibrahim will have a slim majority in parliament after Barisan Nasional said it would pull out of his unity government. File photo: Reuters
-</p>
-<p>Malaysia's Barisan Nasional coalition will withdraw all its ministers from the government after losing confidence in Malaysian Prime Minister Anwar Ibrahim, the bloc's chairman said on Monday, a move that could lead to an early election. The withdrawal of the bloc would leave Anwar with only a slim parliamentary majority. Anwar's office did not immediately respond to a request for comment. The coalition, which includes the once-dominant United Malays National Organisation (UMNO), no longer supports Anwar's unity government, its chairman Ahmad Zahid Hamidi said in a statement. The announcement follows days of uncertainty and simmering tensions that followed Anwar's announcement on Thursday that Malaysia had been shaken by attempts to "topple the government", which had now been "put on hold". UMNO on Friday said that it had no plans to withdraw its support for Anwar's ruling alliance and denied holding discussions about staging a takeover or toppling the country's senior leadership. Anwar leads a unity government consisting of several blocs, including his own Pakatan Harapan coalition and the UMNO-led Barisan Nasional. Ahmad Zahid said the decision came after he heard that he would be replaced as deputy premier, as early as Tuesday. Ahmad Zahid said a top leader of UMNO had received a phone call from Anwar about the plan. "This move by the Prime Minister is perceived as an attempt to sow division within the party’s top leadership and undermine internal unity in UMNO," he said in the statement. Tensions have been brewing between the two coalition partners after allies raised concerns about corruption allegations and the rollback of democratic reforms. Malaysia's next general election must be held by February 2028, but Anwar has previously said a snap poll is possible if there are problems in the ruling alliance. (Reuters)
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/en/component/k2/1882289-20261221.htm"/>
-    <summary>Malaysia's Barisan Nasional coalition will withdraw all its ministers from the government after losing confidence i...</summary>
-    <published>2026-12-21T10:35:00+08:00</published>
   </entry>
 </feed>

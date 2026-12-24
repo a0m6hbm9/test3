@@ -4,13 +4,13 @@
 
 2026年圣诞节临近之际，同奈市统一乡的俯山（Núi Cúi）圣母中心成为众多民众和游客的目的地，前来观赏由数千个手工制作细节装饰、长逾9米的圣诞岩石洞穴工程。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_fWARKI7knJtSYR44mLQxp-NV3wJf6fT69jlE2CxTi4ZoqPJvXNMDg3AkxllzJR_hk-6Dc_9-7zMK7hybhd2Zo_/vnanet-01-doc-dao-mo-hinh-hang-da-dai-hon-9m-o-dong-nai.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>岩石洞穴模拟伯利恒古城空间，配有街道、房屋、民众生活场景以及多个与《圣经》故事相关的分场景。</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_fWARKI7knJtSYR44mLQxp-NV3wJf6fT69jlE2CxTi4ZoqPJvXNMDg3AkxllzJR_hk-6Dc_9-7zMK7hybhd2Zo_/vnanet-01-doc-dao-mo-hinh-hang-da-dai-hon-9m-o-dong-nai.jpg.avif"></div><p align="center"><em>岩石洞穴模拟伯利恒古城空间，配有街道、房屋、民众生活场景以及多个与《圣经》故事相关的分场景。</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_c4mHBzFMGsVbNg2gN3OtYLNV3wJf6fT69jlE2CxTi4ZoqPJvXNMDg3AkxllzJR_hk-6Dc_9-7zMK7hybhd2Zo_/vnanet-02-doc-dao-mo-hinh-hang-da-dai-hon-9m-o-dong-nai.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>用微型雕像和材料重现耶稣诞生的岩石洞穴。</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_c2pJAnBslglq1QpLVMMNxlNV3wJf6fT69jlE2CxTi4ZoqPJvXNMDg3AkxllzJR_hk-6Dc_9-7zMK7hybhd2Zo_/vnanet-03-doc-dao-mo-hinh-hang-da-dai-hon-9m-o-dong-nai.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>一位民众兴致勃勃地拍摄岩石洞穴中装饰的每个微小细节。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_dPrm2W4Bf3Gjyrt1ChgrUVNV3wJf6fT69jlE2CxTi4ZoqPJvXNMDg3AkxllzJR_hk-6Dc_9-7zMK7hybhd2Zo_/vnanet-04-doc-dao-mo-hinh-hang-da-dai-hon-9m-o-dong-nai.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_dPrm2W4Bf3Gjyrt1ChgrUVNV3wJf6fT69jlE2CxTi4ZoqPJvXNMDg3AkxllzJR_hk-6Dc_9-7zMK7hybhd2Zo_/vnanet-04-doc-dao-mo-hinh-hang-da-dai-hon-9m-o-dong-nai.jpg.avif"></div>
 
 <div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_dPVzjphLjeRfyVq9mg8TXGNV3wJf6fT69jlE2CxTi4ZoqPJvXNMDg3AkxllzJR_hk-6Dc_9-7zMK7hybhd2Zo_/vnanet-06-doc-dao-mo-hinh-hang-da-dai-hon-9m-o-dong-nai.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>民众在观赏同奈市统一乡由数千个手工制作微型细节组成的岩石洞穴模型时兴致盎然。</em></p>
 
@@ -216,7 +216,7 @@
 
 本次论坛以“促进投资，拓展新的发展空间，推动边境地区物流业发展”为主题。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyVUL8GrPA_w3XuQj1NA8cJY/ls2.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyVUL8GrPA_w3XuQj1NA8cJY/ls2.jpg.avif"></div>
 
 越共中央书记处书记、政府副总理范氏清茶与谅山省人民委员会领导交谈。（国达 摄）
 
@@ -226,7 +226,7 @@
 
 谅山省委副书记、省人民委员会主席阮景全在论坛开幕致辞中强调，谅山省承办今天这一意义重大的活动是一个巨大荣誉，同时也体现了中央和企业界对该省发展潜力、优势及发展愿景的关心与信任。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyV0jus7gQMfKJ8E1MQuzEt9/ls4.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyV0jus7gQMfKJ8E1MQuzEt9/ls4.jpg.avif"></div>
 
 谅山省委副书记、省人民委员会主席阮景全致开幕辞。（国达 摄）
 
@@ -1240,7 +1240,7 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 越南新闻工作者协会代表团入陵瞻仰胡志明主席遗容。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1gRW6XxgZLU7evsopCpqMK/08.jpg.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/SDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1gRW6XxgZLU7evsopCpqMK/08.jpg.avif"></div>
 
 越南新闻工作者协会代表团入陵瞻仰胡志明主席遗容。
 
@@ -1356,7 +1356,7 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 *2026-12-13 17:08｜更新：2026-12-24 06:45｜Nhan Dan Online*
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hjZFS_qML-fZjpGFQMTLqlpk9U5LeQoZr7VaiBKxvyog/2312bacninh.jpg.webp"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hjZFS_qML-fZjpGFQMTLqlpk9U5LeQoZr7VaiBKxvyog/2312bacninh.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 12月12日下午，由越南卫生部副部长陶春基率领的工作代表团与北宁市人民委员会举行工作会议，就诊疗、定期健康检查、疾病筛查、数字化转型以及北宁市各医疗机构与白梅医院之间的数据互联互通等工作进行交流。
 

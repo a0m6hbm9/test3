@@ -1,3 +1,31 @@
+### 元旦起分阶段推多层年龄验证·四大社媒账号持有人须满16岁
+
+*2026-12-24 12:16｜BERNAMA*
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/dcad056cb7b18393e40c5c0826adf6bc695b3338bd691?w=800&ssl=1&quality=75"></div>
+
+（布城24日马新社讯）多层年龄验证机制（MLAV）将从2027年1月1日起分阶段落实，以确保用户年满16岁才能拥有YouTube、面子书、Instagram及TikTok社交媒体账号。
+
+通讯部、大马通讯及多媒体委员会、谷歌、Meta及TikTok今日发联合文告宣布此事，并重申共同加强我国线上安全的承诺。
+
+文告指出，这项机制的落实符合2025年线上安全法令（ONSA）下的儿童保护守则（CPC）。
+
+多层年龄验证机制将在3个月内分阶段落实，直至2027年3月31日，相关平台则将通过各自的官方页面提供指南。
+
+文告说，通讯委会将定期与相关平台交流，监督落实进展，确保以统一标准评估3家服务供应商的落实成效。
+
+“在此过程中，用户隐私及公众信任始终是首要考量。”
+
+根据国家监管要求，多层年龄验证机制将遵循比例原则，也就是仅使用必要的资料，并采取适当的个人资料保护措施。
+
+文告强调，保障16岁以下用户的线上安全，需要政府、平台、家长、监护人及社会各界共同努力。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/831bc11a99fd4eee692a2cd6780d312e5ee5bb2f72b3d-medium?w=800&ssl=1&quality=75"></div>
+
+標籤：元旦起分阶段推多层年龄验证·四大社媒账号持有人须满16岁、news malaysia
+
+
+---
 ### 元首再度谕令正副部长留任·确保联邦政府完成本届任期
 
 *2026-12-24 11:00｜BERNAMA*
@@ -90,67 +118,33 @@
 
 
 ---
-### 新马农历年巴士需求看涨 · 2月4及5日料迎返乡高峰
+### 苏海利停职属纪律行政措施·警察总长：非被惩认定犯错
 
-*2026-12-23 15:24｜BERNAMA*
+*2026-12-24 12:37｜BERNAMA*
 
-新马农历年巴士需求看涨 · 2月4及5日
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/350a3faaa1db1116159f4cbdb2d0f9e26ab8b1f09e745?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/381fcc045004ad8620c466b34922fd93624192c0e2791?w=800&ssl=1&quality=75"></div>
+（吉隆坡24日马新社讯）全国警察总长丹斯里莫哈末卡立指出，向调任警察总长秘书处的马来西亚边境管制及保护机构（AKPS）前总监拿督斯里苏海利发出的停职令，属于公务纪律管理范围的行政措施，并非惩罚，也不代表有关官员已被认定犯错。
 
-（吉隆坡23日马新社讯）随着2027年农历新年临近，新加坡往返马来西亚的巴士出行需求预计在佳节前攀升，其中2月4日及5日预料成为跨境交通繁忙时段。
+他说，该停职令于本月7日生效，是由他以纪律主管当局的身份，依据1967年警察法令（344法令）第78（1）条文发出，即警员停职或暂缓行使职务。
 
-线上巴士及渡轮订票平台redBus指出，根据历年订票数据预测，由于明年除夕落在2月5日（周五），不少在狮城工作的大马人，预计将在过年前最后一个工作日及除夕当天返乡。
+“大马皇家警察时刻确保警队成员的一切服务和纪律事务，均依据现有法律条文和条例处理，不论警阶或职位。”
 
-该平台今天发给马新社的一篇文告说，连接新加坡与吉隆坡、马六甲、柔佛新山及森美兰芙蓉的跨境巴士路线，届时可能面对较高需求。
+他今天发文告说，警方尊重目前正在法庭进行的司法程序。
 
-此外，返乡人潮也预计带动大马国内巴士交通需求，尤其是新山至吉隆坡、马六甲至吉隆坡等主要路线。
+据媒体早前报道，苏海利的代表律师拿督罗沙阿兹敏说，根据全国警察总长办公室于2026年11月29日发出的调职令，其当事人的AKPS总监职务已被终止，并调往警察总长秘书处，从11月24日起生效。
 
-redBus首席商务官克里斯南拉马斯瓦米指出，过往出行趋势显示，当农历除夕落在周五，游子通常倾向在节前最后一个工作日及除夕当天出发。
+罗沙阿兹敏说，其当事人从本月7日起受到全国警察总长办公室发出的停职令约束。
 
-他说，游子尤其是携家眷出行，且计划在佳节后短期内返回新加坡者，受促提早安排往返行程。
+苏海利于今年10月21日面对两项蓄意致伤他人的控罪时，皆否认有罪。
 
-该平台也预测，大马前往狮城的返程需求可能在2月7日（大年初二）走高，建议旅客预先安排回程交通。
+他被控于2026年9月28日，在吉隆坡国际机场第一航站楼（KLIA T1），蓄意致伤两名警员，即40岁的莫哈末法依兹和25岁的莫哈末艾克马。
 
-此外，redBus数据显示，大马国内巴士返程高峰通常落在农历新年假期最后一个星期日，2025年及2026年相关单日订票量均约达5万个座位。
+法庭择定此案于2027年1月21日重新过堂。
 
-为应付节庆出行需求，该平台已于今年11月开放2027年农历新年车票预订，涵盖明年1月29日至2月17日的出行时段。
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/831bc11a99fd4eee692a2cd6780d312e5ee5bb2f72b3d-medium?w=800&ssl=1&quality=75"></div>
 
-“为鼓励早鸟订票，redBus于2027年农历新年期间推出促销码 HUAT88，巴士、渡轮及活动门票最高可享 70% 折扣。
-
-“2027年农历新年巴士车票现已透过 redBus 手机应用程式（iOS 及 Android）与官网 www.redbus.sg 放预订。”
-
-標籤：新马农历年巴士需求看涨 · 2月4及5日料迎返乡高峰、news malaysia
-
-
----
-### 国家网安威胁升至警戒级·公众受促防诈骗身份盗用
-
-*2026-12-24 10:29｜BERNAMA*
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/831bc11a99fd4eee692a2cd6780d312e5ee5bb2f72b3d?w=800&ssl=1&quality=75"></div>
-
-（布城24日马新社讯）随着国家网络安全威胁等级（NCTL）从今日起由“中等”上调至“警戒”，各方受促提高警惕，提防身份盗用、冒名及金融诈骗风险。
-
-个人资料保护专员莎丽法今日发文告指出，全球网络威胁日趋复杂，包括人工智能（AI）遭滥用，可能增加个人资料外泄及遭滥用的风险，进而引发身份盗用、冒名及金融诈骗等问题，对个人造成各种损害。
-
-“专员提醒公众，作为资料主体，在分享个人资料时须时刻保持警惕，并加倍提防任何通过各种媒介及手段获取或利用其个人资料的企图。”
-
-专员也提醒资料控制者及处理者重新评估个人资料保护措施的成效，并考量当前网络威胁的演变，以及一旦发生个人资料外泄，可能对资料主体造成的损害。
-
-文告指出，在资料处理的整个生命周期内，须优先履行保护个人资料的责任，包括在发生网络安全事故、营运或服务受干扰期间。
-
-“有鉴于此，专员提醒受2010年个人资料保护法令（709号法令）管辖的资料控制者及处理者，须确保遵守该法令第9条文规定的安全原则。”
-
-专员指出，资料控制者也须做好准备应对任何个人资料外泄事件，包括根据709号法令第12B条文，履行通知专员及受影响人士的义务。
-
-“专员将继续监督各方遵守709号法令的情况，并对任何被发现违反该法令条文者采取严厉行动。”
-
-专员强调，保护个人资料是维护个人权益及加强对国家数码生态系统信任的重要一环。
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/aa1ae3877972baaa923e7cfe9ff404d26b2ba4d736744-medium?w=800&ssl=1&quality=75"></div>
-
-標籤：国家网安威胁升至警戒级·公众受促防诈骗身份盗用、news malaysia
+標籤：苏海利停职属纪律行政措施·警察总长：非被惩认定犯错、news malaysia
 
 
 ---
@@ -290,37 +284,11 @@ redBus首席商务官克里斯南拉马斯瓦米指出，过往出行趋势显�
 
 
 ---
-### 东铁学校假期及新年增16班次·EOSB：额外提供6800个座位
-
-*2026-12-23 18:20｜BERNAMA*
-
-东铁学校假期及新年增16班次·EOSB：额
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4b95590f4508c9db8e696f1b95c11e7c6b2b41eda511a?w=800&ssl=1&quality=75"></div>
-
-（吉隆坡23日马新社讯）东海岸铁路（ECRL）营运私人有限公司（EOSB）将增开16个班次，提供6800个座位，以满足学校假期及2027年新年期间增加的出行需求。
-
-EOSB发文告指出，这些增开服务将于12月24日，以及12月28日至31日运行。
-
-“有关列车服务涵盖哥打峇鲁至苏丹阿末沙城（KotaSAS），以及哥打峇鲁至鹅唛的路线。”
-
-12月24日将增开2趟列车，分别是K21列车（哥打峇鲁至苏丹阿末沙城）及K22列车（苏丹阿末沙城至哥打峇鲁）；12月28日则增开3趟列车，包括上述两趟列车，以及M312列车（鹅唛至哥打峇鲁）。
-
-此外，12月29日和30日每天增开趟列车，包括K21及K22列车，以及M311列车（哥打峇鲁至鹅唛）和M312列车；12月31日则增开3趟列车，包括K21及K22列车，以及M311列车。
-
-“所有增开列车服务的车票将于今日中午12时起开售，公众可通过东铁官网www.ecrl.com.my，以及各东铁车站的售票柜台购票。”
-
-当局建议民众提早规划行程及购票，以确保假期期间出行顺畅。
-
-標籤：东铁学校假期及新年增16班次·EOSB：额外提供6800个座位、news malaysia
-
-
----
 ### 反贪会与半岛森林局加强合作 · 遏制森林资源管理纰漏和贪污
 
 *2026-12-23 18:39｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/aa1ae3877972baaa923e7cfe9ff404d26b2ba4d736744?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://web14.bernama.com/storage/photos/aa1ae3877972baaa923e7cfe9ff404d26b2ba4d736744"></div>
 
 （布城23日马新社讯）反贪污委员会和大马半岛森林局（JPSM）在情报及执法方面加强战略合作，以遏制国家森林资源管理中的纰漏和贪污现象。
 
@@ -392,9 +360,17 @@ EOSB发文告指出，这些增开服务将于12月24日，以及12月28日至31
 ---
 ### 安华回顾2026年外交成果 · 大马在国际舞台发挥作用
 
-*2026-12-21 18:19｜BERNAMA*
+*2026-12-21 18:19*
 
-安华回顾2026年外交成果 · 大马在国际
+|
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=800&ssl=1&quality=75"></div>
+
+国际
+
+21/12/2026 06:19 PM
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/41dea0de9f0efee85dfd49ac963cd5716ab2504475b13?w=800&ssl=1&quality=75"></div>
 
@@ -416,7 +392,57 @@ EOSB发文告指出，这些增开服务将于12月24日，以及12月28日至31
 
 安华说，马来西亚作为一个拥有主权、独立、坚持原则及具尊严的国家，将不断充满信心地阔步前行，并持续扮演积极角色，为世界塑造一个更公正和更具人道精神的未来。
 
-標籤：安华回顾2026年外交成果 · 大马在国际舞台发挥作用、news malaysia
+KEYWORDS
+
+7m ago
+
+28m ago
+
+1h ago
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/en/assets/img/kerjaya.png?w=800&ssl=1&quality=75"></div>
+
+BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+
+Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+
+PORTAL KERJAYA BERNAMA
+
+BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+
+Close
+
+Para Pelanggan Yang Dihormati,
+
+Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+
+Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+
+Maklum balas yang diberikan adalah SULIT.
+
+Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+
+Sila klik pautan berikut:
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/en/assets/img/bnr-hubungi-kami.jpg?w=800&ssl=1&quality=75"></div>
+
+General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/fotoBERNAMA-eng.png?w=800&ssl=1&quality=75"></div>
+
+Malaysian National News Agency
+
+Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
+
+[[click here]](https://bernama.com/man/news.php?id=2650453#) helpdesk[at]bernama.com
+
+Post
+
+<div align="center"><img src="https://platform-cdn.sharethis.com/img/twitter.svg"></div>
+
+<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_left.svg"></div>
+
+<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_right.svg"></div>
 
 
 ---
@@ -613,8 +639,6 @@ HKC 是一家显示技术公司，专注于显示器及其他显示产品的研�
 此公告随附的照片可在以下网址查看： https://www.globenewswire.com/NewsRoom/AttachmentNg/5aad454e-1668-42fa-8a00-05ecf2f2fbfd
 
 SOURCE: HKC Corporation Limited
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/aa1ae3877972baaa923e7cfe9ff404d26b2ba4d736744-medium?w=800&ssl=1&quality=75"></div>
 
 標籤：HKC、news malaysia
 
@@ -956,17 +980,7 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 ---
 ### 用户反映Meta旗下平台故障·Whatsapp面子书IG受影响
 
-*2026-12-14 16:24*
-
-|
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=800&ssl=1&quality=75"></div>
-
-国际
-
-14/12/2026 04:24 PM
+*2026-12-14 16:24｜BERNAMA*
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4f12369e444e0c33b14c923623e28b315ea143b30066c?w=800&ssl=1&quality=75"></div>
 
@@ -976,55 +990,7 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 尽管这次服务中断的规模和受影响的平台尚不明确，但实时监测网络服务故障的网站Downdetector已录得用户通报数量激增。
 
-KEYWORDS
-
-1h ago
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/img_350x219_23.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/en/assets/img/kerjaya.png?w=800&ssl=1&quality=75"></div>
-
-BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
-
-Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
-
-PORTAL KERJAYA BERNAMA
-
-BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
-
-Close
-
-Para Pelanggan Yang Dihormati,
-
-Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
-
-Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
-
-Maklum balas yang diberikan adalah SULIT.
-
-Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
-
-Sila klik pautan berikut:
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/en/assets/img/bnr-hubungi-kami.jpg?w=800&ssl=1&quality=75"></div>
-
-General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/fotoBERNAMA-eng.png?w=800&ssl=1&quality=75"></div>
-
-Malaysian National News Agency
-
-Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
-
-[[click here]](https://bernama.com/man/news.php?id=2647857#) helpdesk[at]bernama.com
-
-Post
-
-<div align="center"><img src="https://platform-cdn.sharethis.com/img/twitter.svg"></div>
-
-<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_left.svg"></div>
-
-<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_right.svg"></div>
+標籤：用户反映Meta旗下平台故障·Whatsapp面子书IG受影响、news malaysia
 
 
 ---

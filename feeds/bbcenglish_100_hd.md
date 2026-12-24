@@ -14,19 +14,19 @@ The airspace restrictions follow a string of high-profile incidents at military 
 
 
 ---
-### The complicated politics of Clint Eastwood
-
-*2026-12-23 22:56*
-
-The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.
-
-
----
 ### Who died in 2026? Notable deaths of the year
 
 *2026-12-24 00:09*
 
 A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026.
+
+
+---
+### The complicated politics of Clint Eastwood
+
+*2026-12-23 22:56*
+
+The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.
 
 
 ---
@@ -56,9 +56,17 @@ December's supermoon, known as the Cold Moon, was the biggest of the year and th
 ---
 ### Singapore bus driver 'looking for aliens' shot by police after dramatic expressway chase
 
-*2026-12-24 02:01*
+*2026-12-24 04:06*
 
 Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.
+
+
+---
+### Peru landslide death toll jumps as rescue efforts continue
+
+*2026-12-24 03:38*
+
+Heavy rains linked to El Niño caused a landslide that destroyed homes, wiped out kilometres of a highway and buried vehicles under mud and rock.
 
 
 ---
@@ -78,19 +86,11 @@ What to know about Sheikh Hasina's promised return to Bangladesh, where she face
 
 
 ---
-### Lord offers £50k for ex-minister's stolen medals
+### Musk's SpaceX says it restricted Starlink in Ukraine over drone use
 
-*2026-12-23 20:04*
+*2026-12-23 23:54*
 
-Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE were taken.
-
-
----
-### BBC appeals to UN against Iran after being called 'military target'
-
-*2026-12-23 20:17*
-
-The broadcaster says journalists working for its Persian service and their families face escalating threats.
+In a statement, the company justified its decision by claiming Ukraine had engaged in "extensive" unauthorised drone activity.
 
 
 ---
@@ -128,7 +128,7 @@ After starting out as 6'4" Californian cowboy, Clint Eastwood took on a variety 
 ---
 ### The Papers: 'A fistful of memories and 'Have more babies'
 
-*2026-12-24 00:56*
+*2026-12-24 04:18*
 
 A majority of papers lead with tributes to Clint Eastwood, the legendary actor and director, who has died aged 96.
 
@@ -166,6 +166,22 @@ As shoppers try to drive down the cost of a Christmas dinner, some are turning t
 
 
 ---
+### Watch: Santa's many faces and festivities around the world
+
+*2026-12-24 02:57*
+
+Skiing in Maine, surfing in Florida, swimming in Rio – Santas take on the festive season right across the world, reaching communities in their own special way.
+
+
+---
+### Lord offers £50k for ex-minister's stolen medals
+
+*2026-12-23 20:04*
+
+Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE were taken.
+
+
+---
 ### Severe weather sweeps across US on busiest travel day before Christmas
 
 *2026-12-24 01:46*
@@ -182,19 +198,19 @@ The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.
 
 
 ---
-### Musk's SpaceX says it restricted Starlink in Ukraine over drone use
-
-*2026-12-23 23:54*
-
-In a statement, the company justified its decision by claiming Ukraine had engaged in "extensive" unauthorised drone activity.
-
-
----
 ### Girl, 12, finds 700,000-year-old mammoth tooth
 
 *2026-12-23 05:57*
 
 University of East Anglia experts confirm Jess's discovery belonged to a prehistoric animal.
+
+
+---
+### BBC appeals to UN against Iran after being called 'military target'
+
+*2026-12-23 20:17*
+
+The broadcaster says journalists working for its Persian service and their families face escalating threats.
 
 
 ---
@@ -211,14 +227,6 @@ Georgiev controlled the woman's life, even telling her how much shampoo to use, 
 *2026-12-23 12:36*
 
 Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future "catastrophic" AI risks.
-
-
----
-### Hezbollah supporters disrupt Beirut airport access as protests intensify
-
-*2026-12-23 16:56*
-
-Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.
 
 
 ---

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://uza.uz/cn</id>
   <title>烏茲別克國家通訊社中文 UzA</title>
-  <updated>2026-12-23T16:04:45+05:00</updated>
+  <updated>2026-12-23T16:04:55+05:00</updated>
   <author>
     <name>烏茲別克國家通訊社中文 UzA</name>
   </author>
@@ -87,6 +87,19 @@
     <link href="https://uza.uz/cn/posts/post_958527"/>
     <summary>乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫在迈阿密市与美国商务部长霍华德·卢特尼克举行了会谈。</summary>
     <published>2026-12-14T06:13:33+05:00</published>
+  </entry>
+  <entry>
+    <id>https://uza.uz/cn/posts/post_963448</id>
+    <title>肯尼亚宣布埃博拉疫情结束</title>
+    <updated>2026-12-23T16:04:55+05:00</updated>
+    <author>
+      <name>Sherzod Isayev</name>
+    </author>
+    <content type="html"><![CDATA[<p>肯尼亚卫生部宣布，由于该国连续42天未记录到新增病例，埃博拉疫情正式结束。
+</p>]]></content>
+    <link href="https://uza.uz/cn/posts/post_963448"/>
+    <summary>肯尼亚卫生部宣布，由于该国连续42天未记录到新增病例，埃博拉疫情正式结束。</summary>
+    <published>2026-12-23T16:04:55+05:00</published>
   </entry>
   <entry>
     <id>https://uza.uz/cn/posts/370_963270</id>
@@ -317,19 +330,6 @@
     <published>2026-12-21T17:45:13+05:00</published>
   </entry>
   <entry>
-    <id>https://uza.uz/cn/posts/post_962204</id>
-    <title>日本刊物广泛报道了乌兹别克斯坦的民族旅游潜力</title>
-    <updated>2026-12-24T04:05:12.343485+00:00</updated>
-    <author>
-      <name>Sherzod Isayev</name>
-    </author>
-    <content type="html"><![CDATA[<p>里什坦陶艺学校是费尔干纳谷地最古老、最著名的釉陶传统，以其鲜艳的绿松石蓝色、“伊什科尔”釉和当地红陶土制成的器物而著称。我国如此丰富的文化遗产、民族手工艺传统和独特的旅游方向也正吸引着外国大众媒体的关注。
-</p>]]></content>
-    <link href="https://uza.uz/cn/posts/post_962204"/>
-    <summary>里什坦陶艺学校是费尔干纳谷地最古老、最著名的釉陶传统，以其鲜艳的绿松石蓝色、“伊什科尔”釉和当地红陶土制成的器物而著称。我国如此丰富的文化遗产、民族手工艺传统和独特的旅游方向也正吸引着外国大众媒体的关注。</summary>
-    <published>2026-12-21T17:00:36+05:00</published>
-  </entry>
-  <entry>
     <id>https://uza.uz/cn/posts/g20_960438</id>
     <title>G20峰会上的倡议是迈向经济发展的又一重要步骤</title>
     <updated>2026-12-24T04:05:12.343485+00:00</updated>
@@ -509,8 +509,8 @@
   <entry>
     <id>https://uza.uz/cn/posts/type/video</id>
     <title>视频</title>
-    <updated>2026-12-24T04:05:12.343485+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn.uza.uz/files/2026/12/14/20346279fd5499da90afafdde567d6eb_low.jpg?w=1200&ssl=1&quality=75"/>
+    <updated>2026-12-24T04:47:05.673368+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn.uza.uz/files/2026/12/15/52e158169df595cdcf33ed1252ee3e21_low.jpg?w=1200&ssl=1&quality=75"/>
 </p>]]></content>
     <link href="https://uza.uz/cn/posts/type/video"/>
     <summary>乌兹别克斯坦国家通讯社官方网站</summary>
