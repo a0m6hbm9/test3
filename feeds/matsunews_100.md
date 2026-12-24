@@ -2656,7 +2656,7 @@ li> 感謝泰山企業三年攜手推廣馬祖酒品 王忠銘致贈奔馬琉璃
 
 ShareThis BEGIN ShareThis END
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261223123442_21.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261223123442_21.jpg&q=75"></div>
 
 【本報訊】馬祖酒廠與泰山企業三年經銷合作即將告一段落，為感謝泰山企業過去三年來協助推廣馬祖酒品、拓展台灣市場的努力，縣長王忠銘利用赴台機會特別前往泰山企業拜會董事長劉偉龍，雙方回顧合作歷程，王忠銘致贈以「偉業龍騰．忠誼永銘」為題的奔馬琉璃，象徵對這段合作情誼的珍惜與感謝。
 
@@ -2710,7 +2710,7 @@ ShareThis BEGIN ShareThis END
 
 介壽附幼24日校外報佳音 藍天、白雲班攜手傳祝福
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261223180459_59.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261223180459_59.jpg&q=75"></div>
 
 【本報訊】佳音報喜，溫馨傳愛！介壽國中小附設幼兒園大班藍天班、白雲班將於12月24日（週四）上午舉行校外聖誕報佳音活動，預計自學校出發，依序前往警察局、農會、消防局及縣政府，以童真的祝福傳遞歲末暖意。園方提醒，活動各站時間均為預估，將視當天流程彈性調整，隨行家長請跟緊隊伍，共同維護幼童安全。
 
@@ -2768,7 +2768,7 @@ ShareThis BEGIN ShareThis END
 
 國發會主委葉俊顯視察馬祖酒廠南竿二廠 關注智慧製酒與觀光發展
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261222133511_11.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261222133511_11.png&q=75"></div>
 
 【本報訊】國家發展委員會主委葉俊顯今（22）日率國土區域離島發展處處長黃文彥等人前往馬祖酒廠南竿二廠新建工程現場視察，了解工程規劃及未來營運方向，並就智慧化生產、製程自動化及觀光工廠等面向提出建議，期盼結合科技應用與產業轉型，提升馬祖高粱酒產業競爭力。
 
@@ -2838,7 +2838,7 @@ li> 連江縣衛生局11月食品抽驗及專案稽查結果 抽驗27件全數�
 
 ShareThis BEGIN ShareThis END
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261221132015_71.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261221132015_71.jpg&q=75"></div>
 
 【本報訊】為維護民眾飲食安全，連江縣衛生局持續辦理市售食品例行抽驗及專案稽查，於115年11月份針對市售蔬果、加工食品、肉品及各類食品等辦理抽樣檢驗，檢驗項目包含農藥殘留、黃麴毒素及塑化劑等，共計抽驗27件，檢驗結果全數符合相關食品安全衛生標準，合格率達100%。 連江縣衛生局表示，食品安全需要政府、業者及民眾共同維護，除了持續辦理市售食品抽驗及食品業者稽查，也呼籲業者落實食品良好衛生規範，做好食材來源管理、環境清潔及食品保存；民眾則應建立正確的食品選購與保存觀念。 衛生局將持續推動食品安全監測與源頭管理，守護縣民及來馬旅遊遊客的飲食安全，也祝福大家在年節期間都能吃得安心、健康過好年。
 
@@ -3026,9 +3026,9 @@ li> 北竿衛禮堂教會聖誕鋼琴成果發表 孩子自信登台展現練習
 
 ShareThis BEGIN ShareThis END
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261220215545_86.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261220215545_86.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261220215545_58.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261220215545_58.jpg&q=75"></div>
 
 【本報訊】今（20日）晚，北竿衛禮堂教會舉辦一年一度的聖誕節鋼琴成果發表會！現場充滿溫馨與歡樂，孩子們與家長齊聚一堂，共同分享這份美好的聖誕喜悅。 每位上台演出的孩子都展現出極佳的狀態，從容自信地演奏，將平日練習的成果完美呈現。 看見孩子們在舞台上閃閃發光，不僅展現了努力與堅持，也讓大家感受到音樂帶來的美好與感動。 讓美妙的琴聲，為今年的聖誕節留下最動人的回憶！
 
@@ -3222,7 +3222,7 @@ li> 即將告別25年從政歲月 張永江捐百萬回饋東引家鄉 ShareThis
 
 ShareThis BEGIN ShareThis END
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261219104527_89.JPG?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261219104527_89.JPG&q=75"></div>
 
 【本報訊】即將告別25年從政歲月，連江縣議長張永江今（19）日上午再以實際行動回饋家鄉，捐贈新台幣100萬元，作為白馬尊王廟修繕經費，表達對地方信仰及鄉親的關懷。張永江表示，感謝東引鄉親多年來的厚愛與支持，這份情誼始終銘記在心。
 
@@ -3290,7 +3290,7 @@ li> 縣長王忠銘東引祝賀新當選人 送證書也送上傳統禮餅 Share
 
 ShareThis BEGIN ShareThis END
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261219102745_80.JPG?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261219102745_80.JPG&q=75"></div>
 
 【本報訊】連江縣長兼縣選舉委員會主任委員王忠銘今（19）日偕同議長張永江到東引鄉，逐一致送當選證書，向新當選的縣議員林德建、鄉民代表劉昌宏、張雪華、陳子驎，以及中柳村長陳昌龍表達祝賀，肯定大家獲得選民支持與信任，順利當選。鄉民代表王維德、王禮翼，以及樂華村長陳志忠因不在島上，由家人代表接受當選證書。鄉長當選人馮印樂的當選證書，預定於21日在縣政府另行致送。
 
@@ -3346,9 +3346,9 @@ ShareThis BEGIN ShareThis END
 
 連江縣科技教育創意實作生活科技競賽今登場 東引國中奪冠
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261219170559_12.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261219170559_12.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261219170618_27.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261219170618_27.jpg&q=75"></div>
 
 【本報訊】連江縣政府教育處今(19)日在中正國中小舉辦「115學年度科技教育創意實作—生活科技組競賽」，共有來自介壽、中正、東引及中山4校共6隊、18名國中學生參加競賽，以「災後安全巡檢與緊急救援挑戰」為主題，打造遙控運輸裝置，考驗設計、實作與團隊合作能力。比賽結果第一名由東引國中林芷琦、鄭琇芸、林靖雅奪得。
 
@@ -3412,9 +3412,9 @@ ShareThis BEGIN ShareThis END
 
 介壽村謝鶯金歡慶95歲壽辰 代理秘書長陳明傑赴護理之家祝壽
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261218113526_25.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261218113526_25.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261218113545_67.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261218113545_67.jpg&q=75"></div>
 
 【本報訊】介壽村謝鶯金女士歡慶95歲壽辰，代理秘書長陳明傑今（18）日上午偕同南竿鄉長林志東前往縣立醫院護理之家祝壽，親自為壽星戴上金戒指，致贈祝壽禮金與禮物，獻上生日祝福；祝福謝鶯金健康喜樂、福壽綿長。在家屬及照護人員陪伴下，謝女士度過溫馨的生日，也感受到各界的關懷。
 
@@ -3536,11 +3536,11 @@ ShareThis BEGIN ShareThis END
 
 介壽附幼48童參訪縣府 認識公共建設與兒少安全觀念
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261217141109_15.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261217141109_15.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261217141131_94.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261217141131_94.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261217141148_92.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261217141148_92.jpg&q=75"></div>
 
 【本報訊】介壽國中小附設幼兒園大班藍天班、白雲班共48位小朋友，今(17)日上午在師長帶領下參訪連江縣政府，透過工程介紹、社福闖關及文書作業體驗，認識地方政府與公共事務，了解各處室工作，培養感恩及關懷家鄉的情懷。
 
@@ -3604,7 +3604,7 @@ ShareThis BEGIN ShareThis END
 
 馬祖酒廠台灣總經銷權由世華企業取得 明年元旦起展開合作
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261216160900_48.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261216160900_48.jpg&q=75"></div>
 
 【本報訊】馬祖酒廠台灣地區產品總經銷公開招商甄選結果出爐，由「世華企業股份有限公司」取得經銷權，雙方預計自民國116年1月1日起正式展開合作，將結合世華企業的酒品通路經營經驗，逐步拓展馬祖酒品在台灣的銷售據點，並強化品牌行銷，提升市場能見度。
 
@@ -3662,11 +3662,11 @@ ShareThis BEGIN ShareThis END
 
 *2026-12-16*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261216165420_39.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長頒發當選證書給南竿鄉民代表。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261216165420_39.jpg&q=75"></div><p align="center"><em>縣長頒發當選證書給南竿鄉民代表。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261216165441_24.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>縣長頒發當選證書給南竿鄉各村長。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261216165441_24.jpg&q=75"></div><p align="center"><em>縣長頒發當選證書給南竿鄉各村長。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261216165455_15.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261216165455_15.jpg&q=75"></div>
 
 【本報訊】連江縣選舉委員會今（16）日下午在縣政府舉行南竿鄉民代表及村長當選證書頒發典禮，由縣長王忠銘親自頒發當選證書，給新任鄉民代表包括陳錦泰、陳彥錡、李忠堅、曹爾淼、曹雅評及李哲宇，與復興村長陳玉媛、福澳村長陳震森、珠螺村長吳健明、仁愛村長黃寶清及津沙村長劉用順等村長，正式取得鄉代表及村長當選資格。
 
@@ -3788,6 +3788,72 @@ ShareThis BEGIN ShareThis END
 
 
 ---
+### 第18屆兩馬運動會登場　馬祖90多位選手啟程赴馬尾參賽
+
+*2026-12-14*
+
+南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 24 日 農曆冬月十六 li> 第18屆兩馬運動會登場 馬祖90多位選手啟程赴馬尾參賽 ShareThis BEGIN ShareThis END 【本報訊】第18屆兩馬運動會今年移師福建馬尾舉行，馬祖代表隊90多位選手今（14）日上午啟程前往參賽，縣長王忠銘特別前往碼頭送行，為選手加油打氣，祝福代表隊旗開得勝、比賽順利。兩地選手也將透過賽事切磋球技、交流情誼，延續多年來的體育交流傳統。 兩馬體育交流已持續多年，今年邁入第18屆，是馬祖與馬尾之間規模最大的體育交流賽事。本屆比賽共規劃網球、羽球、籃球、桌球、自由車、槌球、路跑等項目，並首度加入匹克球，讓賽事內容更加多元。 感感謝泰山3年推廣馬酒 縣長致贈「奔馬」琉璃紀念合作情誼 境外污染物南下 馬祖空品25至27日恐達橘色等級 明年228連假離島管制航線 28日起開放訂位 11月市售食品抽驗27件全數合格 連江縣獲「災防金鐸獎」 王忠銘赴政院受獎 強調打造更安全韌性馬祖 國發會主委葉俊顯視察馬祖酒廠南竿二廠工程 建議導入AI智慧生產 2026城鎮韌性演習 連江縣警察局獲特優肯定 有他在，很安心！唐氏症基金會感謝議長張永江長年相挺 芹壁防空避難設施聯合會勘 初步朝保留及維護方向辦理 本壘攻防守住勝利 馬中2比1擊退科班大同高中 肯定基層辛勞 縣府臨時人員每月加薪2千元 馬祖、草嶺地質公園跨海交流 百株櫻花種植官帽山 清水公廁又臭又髒又漏水 Re: 北竿警察大人，還我河山劃紅線意義在哪裡？ 新台馬輪寵物友善建議 Re: 農會營業 北竿鄉公所擾民的補助政策 關於衛生所週六是否開診, 宜多做考慮 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+南竿雲高: 能見度: 北竿雲高: 能見度:
+
+中華民國 115 年 12 月 24 日 農曆冬月十六
+
+li> 第18屆兩馬運動會登場 馬祖90多位選手啟程赴馬尾參賽 ShareThis BEGIN ShareThis END 【本報訊】第18屆兩馬運動會今年移師福建馬尾舉行，馬祖代表隊90多位選手今（14）日上午啟程前往參賽，縣長王忠銘特別前往碼頭送行，為選手加油打氣，祝福代表隊旗開得勝、比賽順利。兩地選手也將透過賽事切磋球技、交流情誼，延續多年來的體育交流傳統。 兩馬體育交流已持續多年，今年邁入第18屆，是馬祖與馬尾之間規模最大的體育交流賽事。本屆比賽共規劃網球、羽球、籃球、桌球、自由車、槌球、路跑等項目，並首度加入匹克球，讓賽事內容更加多元。 感感謝泰山3年推廣馬酒 縣長致贈「奔馬」琉璃紀念合作情誼 境外污染物南下 馬祖空品25至27日恐達橘色等級 明年228連假離島管制航線 28日起開放訂位 11月市售食品抽驗27件全數合格 連江縣獲「災防金鐸獎」 王忠銘赴政院受獎 強調打造更安全韌性馬祖 國發會主委葉俊顯視察馬祖酒廠南竿二廠工程 建議導入AI智慧生產 2026城鎮韌性演習 連江縣警察局獲特優肯定 有他在，很安心！唐氏症基金會感謝議長張永江長年相挺 芹壁防空避難設施聯合會勘 初步朝保留及維護方向辦理 本壘攻防守住勝利 馬中2比1擊退科班大同高中 肯定基層辛勞 縣府臨時人員每月加薪2千元 馬祖、草嶺地質公園跨海交流 百株櫻花種植官帽山 清水公廁又臭又髒又漏水 Re: 北竿警察大人，還我河山劃紅線意義在哪裡？ 新台馬輪寵物友善建議 Re: 農會營業 北竿鄉公所擾民的補助政策 關於衛生所週六是否開診, 宜多做考慮 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+第18屆兩馬運動會登場 馬祖90多位選手啟程赴馬尾參賽
+
+ShareThis BEGIN ShareThis END
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261214121056_63.jpg&q=75"></div>
+
+【本報訊】第18屆兩馬運動會今年移師福建馬尾舉行，馬祖代表隊90多位選手今（14）日上午啟程前往參賽，縣長王忠銘特別前往碼頭送行，為選手加油打氣，祝福代表隊旗開得勝、比賽順利。兩地選手也將透過賽事切磋球技、交流情誼，延續多年來的體育交流傳統。
+
+兩馬體育交流已持續多年，今年邁入第18屆，是馬祖與馬尾之間規模最大的體育交流賽事。本屆比賽共規劃網球、羽球、籃球、桌球、自由車、槌球、路跑等項目，並首度加入匹克球，讓賽事內容更加多元。
+
+地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
+
+標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
+
+
+---
 ### 3位鄉長連任成功　縣選委會頒發鄉長當選證書
 
 *2026-12-14*
@@ -3856,81 +3922,15 @@ ShareThis BEGIN ShareThis END
 
 
 ---
-### 第18屆兩馬運動會登場　馬祖90多位選手啟程赴馬尾參賽
-
-*2026-12-14*
-
-南竿雲高 南竿雲高: 能見度: 北竿雲高: 能見度: 中華民國 115 年 12 月 24 日 農曆冬月十六 li> 第18屆兩馬運動會登場 馬祖90多位選手啟程赴馬尾參賽 ShareThis BEGIN ShareThis END 【本報訊】第18屆兩馬運動會今年移師福建馬尾舉行，馬祖代表隊90多位選手今（14）日上午啟程前往參賽，縣長王忠銘特別前往碼頭送行，為選手加油打氣，祝福代表隊旗開得勝、比賽順利。兩地選手也將透過賽事切磋球技、交流情誼，延續多年來的體育交流傳統。 兩馬體育交流已持續多年，今年邁入第18屆，是馬祖與馬尾之間規模最大的體育交流賽事。本屆比賽共規劃網球、羽球、籃球、桌球、自由車、槌球、路跑等項目，並首度加入匹克球，讓賽事內容更加多元。 感感謝泰山3年推廣馬酒 縣長致贈「奔馬」琉璃紀念合作情誼 境外污染物南下 馬祖空品25至27日恐達橘色等級 明年228連假離島管制航線 28日起開放訂位 11月市售食品抽驗27件全數合格 連江縣獲「災防金鐸獎」 王忠銘赴政院受獎 強調打造更安全韌性馬祖 國發會主委葉俊顯視察馬祖酒廠南竿二廠工程 建議導入AI智慧生產 2026城鎮韌性演習 連江縣警察局獲特優肯定 有他在，很安心！唐氏症基金會感謝議長張永江長年相挺 芹壁防空避難設施聯合會勘 初步朝保留及維護方向辦理 本壘攻防守住勝利 馬中2比1擊退科班大同高中 肯定基層辛勞 縣府臨時人員每月加薪2千元 馬祖、草嶺地質公園跨海交流 百株櫻花種植官帽山 清水公廁又臭又髒又漏水 Re: 北竿警察大人，還我河山劃紅線意義在哪裡？ 新台馬輪寵物友善建議 Re: 農會營業 北竿鄉公所擾民的補助政策 關於衛生所週六是否開診, 宜多做考慮 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-南竿雲高: 能見度: 北竿雲高: 能見度:
-
-中華民國 115 年 12 月 24 日 農曆冬月十六
-
-li> 第18屆兩馬運動會登場 馬祖90多位選手啟程赴馬尾參賽 ShareThis BEGIN ShareThis END 【本報訊】第18屆兩馬運動會今年移師福建馬尾舉行，馬祖代表隊90多位選手今（14）日上午啟程前往參賽，縣長王忠銘特別前往碼頭送行，為選手加油打氣，祝福代表隊旗開得勝、比賽順利。兩地選手也將透過賽事切磋球技、交流情誼，延續多年來的體育交流傳統。 兩馬體育交流已持續多年，今年邁入第18屆，是馬祖與馬尾之間規模最大的體育交流賽事。本屆比賽共規劃網球、羽球、籃球、桌球、自由車、槌球、路跑等項目，並首度加入匹克球，讓賽事內容更加多元。 感感謝泰山3年推廣馬酒 縣長致贈「奔馬」琉璃紀念合作情誼 境外污染物南下 馬祖空品25至27日恐達橘色等級 明年228連假離島管制航線 28日起開放訂位 11月市售食品抽驗27件全數合格 連江縣獲「災防金鐸獎」 王忠銘赴政院受獎 強調打造更安全韌性馬祖 國發會主委葉俊顯視察馬祖酒廠南竿二廠工程 建議導入AI智慧生產 2026城鎮韌性演習 連江縣警察局獲特優肯定 有他在，很安心！唐氏症基金會感謝議長張永江長年相挺 芹壁防空避難設施聯合會勘 初步朝保留及維護方向辦理 本壘攻防守住勝利 馬中2比1擊退科班大同高中 肯定基層辛勞 縣府臨時人員每月加薪2千元 馬祖、草嶺地質公園跨海交流 百株櫻花種植官帽山 清水公廁又臭又髒又漏水 Re: 北竿警察大人，還我河山劃紅線意義在哪裡？ 新台馬輪寵物友善建議 Re: 農會營業 北竿鄉公所擾民的補助政策 關於衛生所週六是否開診, 宜多做考慮 地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-第18屆兩馬運動會登場 馬祖90多位選手啟程赴馬尾參賽
-
-ShareThis BEGIN ShareThis END
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261214121056_63.jpg?w=800&ssl=1&quality=75"></div>
-
-【本報訊】第18屆兩馬運動會今年移師福建馬尾舉行，馬祖代表隊90多位選手今（14）日上午啟程前往參賽，縣長王忠銘特別前往碼頭送行，為選手加油打氣，祝福代表隊旗開得勝、比賽順利。兩地選手也將透過賽事切磋球技、交流情誼，延續多年來的體育交流傳統。
-
-兩馬體育交流已持續多年，今年邁入第18屆，是馬祖與馬尾之間規模最大的體育交流賽事。本屆比賽共規劃網球、羽球、籃球、桌球、自由車、槌球、路跑等項目，並首度加入匹克球，讓賽事內容更加多元。
-
-地址：209連江縣南竿鄉仁愛村19號｜經理部電話：0836-22276
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261201101421_23.gif&q=30"></div><p align="center"><em>捷斯文-2027跨年</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616081417_44.jpg&q=75"></div><p align="center"><em>縣長臉書</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260616143903_64.jpg&q=75"></div><p align="center"><em>馬祖酒廠</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260104142036_60.jpg&q=75"></div><p align="center"><em>衛生局-衛生所門診表</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260922115400_52.jpg&q=75"></div><p align="center"><em>疫苗宣導</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260728110209_62.png&q=75"></div><p align="center"><em>家庭教育中心</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261102115356_47.png&q=75"></div><p align="center"><em>衛生局-菸害防制法</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730093222_61.png&q=75"></div><p align="center"><em>1馬祖旅遊玩家</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260731101254_74.jpg&q=75"></div><p align="center"><em>2馬祖海上訂位交通購票系統</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260730144416_46.jpg&q=75"></div><p align="center"><em>3智慧水管家</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260417160923_18.png&q=75"></div><p align="center"><em>4北海坑道藍眼淚</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260328114508_60.jpg&q=75"></div><p align="center"><em>5衛生局毒防中心×</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260831142756_42.jpg&q=75"></div><p align="center"><em>8消防局</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260917141134_65.jpg&q=75"></div><p align="center"><em>10白日夢-馬祖好物</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261021161109_98.jpg&q=75"></div><p align="center"><em>12白日夢-藝術島商標</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20261221151807_96.jpg&q=75"></div><p align="center"><em>6圖亞圖-社區規劃師</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fad%2F20260907154726_69.jpg&q=75"></div><p align="center"><em>9環資局-環境維護</em></p>
-
-標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
-
-
----
 ### 介壽村林木花歡慶90大壽　縣長王忠銘登門溫馨祝壽
 
 *2026-12-14*
 
 介壽村林木花歡慶90大壽 縣長王忠銘登門溫馨祝壽
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261214144817_77.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261214144817_77.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261214144840_84.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261214144840_84.jpg&q=75"></div>
 
 【本報訊】南竿鄉介壽村林木花女士歡慶90歲壽辰，縣長王忠銘今（14）日上午偕同代理秘書長陳明傑、民政社會副處長劉剛前往介壽村祝壽，獻上誠摯的生日祝福。縣長並親自替林木花戴上金戒指，致贈祝壽禮金與禮物，祝福林木花健康快樂、福壽綿長。林木花早年務農、賣菜，辛勤養育5名子女，如今子女都在南竿，可就近探望照顧，生日當天親人也相聚陪伴，共享團圓時光。
 
@@ -3998,7 +3998,7 @@ li> ShareThis BEGIN ShareThis END 【記者蔡夢玲報導】莒光鄉新一屆�
 
 ShareThis BEGIN ShareThis END
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261213164059_42.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261213164059_42.jpg&q=75"></div>
 
 【記者蔡夢玲報導】莒光鄉新一屆當選人領取當選證書！縣長王忠銘13日分別前往東、西莒，親自頒發當選證書予縣議員、鄉民代表及村長當選人，並向各當選人表達祝賀。新一屆地方公職人員將於12月25日正式就職。
 
@@ -4052,9 +4052,9 @@ ShareThis BEGIN ShareThis END
 
 馬祖閩東語首次舉辦認證考試 馬祖、桃園約220人報考見證傳承里程碑
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261213122153_71.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261213122153_71.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261213122201_79.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261213122201_79.jpg&q=75"></div>
 
 【本報訊】馬祖閩東語傳承邁入重要里程碑！文化部首次舉辦馬祖閩東語認證考試，今（13）日上午在馬祖、桃園兩地同步登場，共有223人報名，報考情形踴躍。文化部司長鄧美容率試務團隊來馬祖主持試務，表示很榮幸能見證馬祖語傳承的重要時刻，期盼透過認證制度及更多生活化推廣，讓馬祖閩東語持續扎根、世代傳承。
 
@@ -4114,9 +4114,9 @@ ShareThis BEGIN ShareThis END
 
 深化馬祖老酒文化保存 文化處舉辦說明會暨小雪家釀活動
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261212185823_82.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261212185823_82.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261212185840_99.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261212185840_99.jpg&q=75"></div>
 
 【本報訊】為深化馬祖老酒文化之定義，連江縣政府文化處今（12）日下午在仁愛活動中心舉辦「馬祖老酒文化之定義與保存維護計畫說明會暨『小雪家釀』馬祖老酒釀造活動」，副縣長陳冠人、代理秘書長陳明傑、文化處處長吳曉雲與在地釀造保存者、社區居民共同參與，透過文化分享與實作，延續家釀技藝。
 

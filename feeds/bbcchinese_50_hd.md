@@ -462,7 +462,7 @@ PA Media
 
 新西蘭梅西大學（Massey University）傳染病專家戴維·海曼教授（Prof David Hayman）表示，這種病毒通常在駱駝之間傳播，而駱駝在當地十分普遍，但中國這幾宗病例的感染源頭仍然是個謎。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8404%2Flive%2Fa6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
 
 他說：「尤其令人擔憂的是，這三宗病例似乎沒有關聯，而且據報所有感染者都沒有接觸過駱駝或駱駝產品。」
 
@@ -1122,7 +1122,7 @@ Interac向用戶保證，事件造成的影響很小，而且安全漏洞已在2
 
 他抓住該名警員的頸部，將對方推向牆壁，其他警員不得不出手制止。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8404%2Flive%2Fa6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
 
 週二（12月22日），英巴拉吉承認一項蓄意傷人罪，以及一項蓄意傷害執勤公務員的罪名。
 

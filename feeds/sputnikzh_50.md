@@ -592,7 +592,7 @@ MIA „Rossiya Segodnya“
 
 两院表决仅相隔一天，均无人反对。芯片管制条款原本被放在年度国防授权法案中，因两党在伊朗战事拨款等问题上分歧过大而夭折，议员们干脆将其单独拿出，在国会休会前以最快速度完成立法。目前，法案现已送交美国总统，白宫尚未明确表示特朗普是否签署。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102080/80/1020808054_0:379:3227:1670_1920x0_80_0_0_c8d68b2cf703238102001ccc13c6980f.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>美国国会 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102080/80/1020808054_0:379:3227:1670_1920x0_80_0_0_a1454ea104581a9a6e7b69d3d5f596eb.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国国会 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 美国众议院支持加强对人工智能芯片出口的管制
 
@@ -606,7 +606,7 @@ MIA „Rossiya Segodnya“
 
 11月底至12月初，AI在密码分析领域的进展引发连锁反应。11月30日，Anthropic公布格密码学研究论文，提出理论上可攻破部分后量子密码标准的算法，但需远超当今水平的量子计算机才能运行。12月2日，美国国家安全局、国家网络总监办公室与网络安全和基础设施安全局联合发声，敦促国家安全系统立即加速向后量子密码迁移，警告攻击者已在收集加密数据以备未来解密。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/0a/1f/1054541226_0:556:1920:1324_1920x0_80_0_0_d4c6c1e26a5eacfa1af958e575b74bd1.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>中国外交部：中方坚决反对美方泛化国家安全、滥用出口管制 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/0a/1f/1054541226_0:556:1920:1324_1920x0_80_0_0_f24a57cd9d66a0650e46a1050a9d0584.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中国外交部：中方坚决反对美方泛化国家安全、滥用出口管制 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 中国外交部：中方坚决反对美方泛化国家安全、滥用出口管制
 
@@ -630,7 +630,7 @@ MIA „Rossiya Segodnya“
 
 荷兰首相罗布·耶滕表示，荷兰政府将继续反对损害荷兰国家安全主权的实施措施，并称荷兰现行出口管制政策已经严格且经过审慎规划。 在一封电子邮件声明中表示，该公司正在审查这项立法；仅凭国会投票不会立即带来运营方面的变化；相关规则可能削弱其履行在中国的维修义务的能力，使其知识产权和专业技术面临风险，加速替代方案的开发，并扰乱全球半导体供应链。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101919/47/1019194733_0:408:3077:1639_1920x0_80_0_0_1bd9ecd871426dc02bded722cc495428.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>欧盟委员会对美通过Match Act法案表示遗憾 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101919/47/1019194733_0:408:3077:1639_1920x0_80_0_0_bf66674ff62cf69a0cdc516e75592291.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>欧盟委员会对美通过Match Act法案表示遗憾 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 欧盟委员会对美通过Match Act法案表示遗憾
 

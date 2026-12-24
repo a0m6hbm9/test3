@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-24T01:46:12+00:00</updated>
+  <updated>2026-12-24T01:50:32+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -81,6 +81,16 @@
     <published>2026-12-23T22:00:01+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm1ddpgq4vn1o</id>
+    <title>Farage taxes not being investigated by HMRC, Reform UK says</title>
+    <updated>2026-12-24T01:50:32+00:00</updated>
+    <content type="html"><![CDATA[<p>The clarification comes after Nigel Farage tells an interviewer tax authorities are "all over" him.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm1ddpgq4vn1o"/>
+    <summary>The clarification comes after Nigel Farage tells an interviewer tax authorities are "all over" him.</summary>
+    <published>2026-12-24T01:50:32+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/crn44yd9q1d5o</id>
     <title>Why Sheikh Hasina's vow to return is dividing Bangladesh</title>
     <updated>2026-12-23T23:00:48+00:00</updated>
@@ -109,16 +119,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cxyvv777r1rdo"/>
     <summary>In a statement, the company justified its decision by claiming Ukraine had engaged in "extensive" unauthorised drone activity.</summary>
     <published>2026-12-23T23:54:02+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo</id>
-    <title>Farage to receive state-funded armed security after increase in threats</title>
-    <updated>2026-12-23T16:53:24+00:00</updated>
-    <content type="html"><![CDATA[<p>Calls for a rethink of the Reform UK leader's security increased after the killing of party spokeswoman Ann Widdecombe.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo"/>
-    <summary>Calls for a rethink of the Reform UK leader's security increased after the killing of party spokeswoman Ann Widdecombe.</summary>
-    <published>2026-12-23T16:53:24+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm5yy3yleev6o</id>

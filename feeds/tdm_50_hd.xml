@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.tdm.com.mo/zh-hant/news</id>
   <title>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</title>
-  <updated>2026-12-24T09:10:00+00:00</updated>
+  <updated>2026-12-24T09:48:00+00:00</updated>
   <author>
     <name>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</name>
   </author>
@@ -74,6 +74,22 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1275345"/>
     <published>2026-12-21T15:46:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1276155</id>
+    <title>朝鮮稱將更強力應對日本新軍國主義</title>
+    <updated>2026-12-24T09:48:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F467f3f3e6f6b71bca38715f4ce2a9196.jpg&q=75"/>
+</p>
+<p>(澳門電台消息) 朝鮮表示，日本新軍國主義是破壞亞太地區和平穩定、挑起新地緣政治衝突的嚴重威脅，將採取更強力應對措施。
+</p>
+<p>朝鮮外務省發布備忘錄，指日本不斷將軍事安全政策向攻擊型轉變，逐步擺脫戰敗國政治軍事束縛，加速轉向戰爭國家，日本軍國主義以全球地緣政治不穩定為藉口，試圖再次演變為亞太地區的侵略勢力。朝鮮將立足於周邊軍事政治形勢的嚴峻變化，壓制和粉碎日本新軍國主義圖謀，懲治幕後操縱勢力。(鄭家賜 曾雪菲)
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1276155"/>
+    <published>2026-12-24T09:48:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1276149</id>
@@ -955,23 +971,5 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1275966"/>
     <published>2026-12-23T16:04:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1275954</id>
-    <title>2間被罰在華日企涉違規出口管制金屬</title>
-    <updated>2026-12-23T15:30:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ffaef8f5111cd056c7784684f1cee1f14.jpg&q=75"/>
-</p>
-<p>(澳門電台消息) 商務部稱，2間在華日資企業涉嫌規避中國出口管制措施，被行政處罰，分別處以罰款約 4.45億元和 7,300多萬元。
-</p>
-<p>發言人稱，今年 (2026年)6月和 7月，對信越 (長汀)科技有限公司和贛州三德稀土產業有限公司立案調查。2間企業規避中國出口管制措施，未經許可擅自大量出口管制物項金屬鎵。商務部責令 2間企業停止違法行為，沒收違法所得，並處以罰款。
-</p>
-<p>發言人稱，相關案件僅針對個別違法違規企業，不影響中日正常經貿往來。發言人強調，無論國內企業還是國外企業，在華開展經營都應嚴格遵守中國法律法規。(鄭婉英 林智文)
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1275954"/>
-    <published>2026-12-23T15:30:00+00:00</published>
   </entry>
 </feed>

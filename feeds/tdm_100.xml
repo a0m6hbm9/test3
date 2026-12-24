@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.tdm.com.mo/zh-hant/news</id>
   <title>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</title>
-  <updated>2026-12-24T09:10:00+00:00</updated>
+  <updated>2026-12-24T09:48:00+00:00</updated>
   <author>
     <name>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</name>
   </author>
@@ -74,6 +74,22 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1275345"/>
     <published>2026-12-21T15:46:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1276155</id>
+    <title>朝鮮稱將更強力應對日本新軍國主義</title>
+    <updated>2026-12-24T09:48:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F467f3f3e6f6b71bca38715f4ce2a9196.jpg&q=75"/>
+</p>
+<p>(澳門電台消息) 朝鮮表示，日本新軍國主義是破壞亞太地區和平穩定、挑起新地緣政治衝突的嚴重威脅，將採取更強力應對措施。
+</p>
+<p>朝鮮外務省發布備忘錄，指日本不斷將軍事安全政策向攻擊型轉變，逐步擺脫戰敗國政治軍事束縛，加速轉向戰爭國家，日本軍國主義以全球地緣政治不穩定為藉口，試圖再次演變為亞太地區的侵略勢力。朝鮮將立足於周邊軍事政治形勢的嚴峻變化，壓制和粉碎日本新軍國主義圖謀，懲治幕後操縱勢力。(鄭家賜 曾雪菲)
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1276155"/>
+    <published>2026-12-24T09:48:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1276149</id>
@@ -1871,19 +1887,5 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1275791"/>
     <published>2026-12-23T00:26:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1275789</id>
-    <title>岑浩輝勉北京澳生珍惜學習機會回澳貢獻所長</title>
-    <updated>2026-12-23T00:18:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p>
-  <p>行政長官岑浩輝在北京與就讀高等院校的澳門學子親切交流，瞭解他們的學習與生活情況。目前在北京求學的澳門學生大約有1,300人。岑浩輝鼓勵青年學子珍惜學習機會，未來回澳貢獻所長。
-  </p>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1275789"/>
-    <published>2026-12-23T00:18:00+00:00</published>
   </entry>
 </feed>

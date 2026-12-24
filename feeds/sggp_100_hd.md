@@ -4,7 +4,7 @@
 
 应中华人民共和国国务院总理李强的邀请，越南社会主义共和国政府总理黎明兴将于2026年12月27日至28日率领越南高级代表团赴中国出席湄公河—澜沧江合作第五次领导人会议。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_23/potal-tong-bi-thu-chu-tich-nuoc-to-lam-chu-tri-phien-hop-thu-hai-ban-chi-dao-trung-uong-ve-hoan-thien-the-che-va-thuc-thi-phap-luat-9241737-2-6977-3590.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>党中央总书记、国家主席苏林主持召开党中央完善法律制度指委会第二次会议。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-chu-tri-phien-hop-thu-hai-ban-chi-dao-trung-uong-ve-hoan-thien-the-che-va-thuc-thi-phap-luat-9241737-2-6977-3590.jpg&q=75"></div><p align="center"><em>党中央总书记、国家主席苏林主持召开党中央完善法律制度指委会第二次会议。图自越通社</em></p>
 
 党中央总书记、国家主席苏林主持召开党中央完善法律制度指委会第二次会议
 
@@ -38,7 +38,7 @@
 
 *2026-12-24 06:56*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/tmxpcwvo/2026_12_24/quyet-9548-8473.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>党中央宣教部部长郑文决会见中国广东省委宣传部部长胡劲军。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_24%2Fquyet-9548-8473.jpg&q=75"></div><p align="center"><em>党中央宣教部部长郑文决会见中国广东省委宣传部部长胡劲军。图自越通社</em></p>
 
 据越通社报导，党中央政治局委员、中央书记处书记、中央宣教部部长郑文决12月23日在河内礼节性会见中国广东省委常委、宣传部部长胡劲军。中国驻越南大使何炜参加会见。
 
@@ -102,7 +102,7 @@
 
 越南驻法国大使郑德海在致辞中回顾了115年前的历史。1911年7月6日，年仅21岁的阮必成乘坐“拉图什-特雷维尔海军上将号”轮船抵达马赛港。当时的阮必成怀揣着民族解放的理想，希望探寻“自由、平等、博爱”三大理念的真正内涵，并亲眼目睹其他民族争取独立的斗争。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bwvvopqi/2026_12_23/chu-tich-ho-chi-minh-tai-phap-1-2652-7514.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南驻法国大使郑德海致辞（图：越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbwvvopqi%2F2026_12_23%2Fchu-tich-ho-chi-minh-tai-phap-1-2652-7514.jpg&q=75"></div><p align="center"><em>越南驻法国大使郑德海致辞（图：越通社）</em></p>
 
 《马赛报》社长莱奥·皮尔盖特（Léo Purguette）：“胡志明主席不仅是越南的缔造者之一，也是法国共产党创始人之一。我们《马赛报》的新闻工作者始终铭记这一点。他老人家通过为各民族争取自决权的斗争，为改变世界面貌作出了贡献。对我们而言，胡志明主席是一位具有全球影响力的伟大人物。”
 
@@ -110,7 +110,7 @@
 
 越裔法国人金·戈蒂埃： “我真的非常高兴，看到一段历史重新焕发生机。我原以为人们已经忘记了这些历史，因为在法国，人们很少提及这些故事。我身上承载着两种文化，始终与越南保持着深厚的联系。我的母系祖先曾在那里生活。我正在办理申请越南国籍的手续，并希望未来能够回到越南长期生活。”
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bwvvopqi/2026_12_23/chu-tich-ho-chi-minh-tai-phap-2-1359-1958.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>chu_tich_ho_chi_minh_tai_phap_2.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbwvvopqi%2F2026_12_23%2Fchu-tich-ho-chi-minh-tai-phap-2-1359-1958.jpg&q=75"></div><p align="center"><em>chu_tich_ho_chi_minh_tai_phap_2.jpg</em></p>
 
 越南驻法国大使郑德海（左）与《马赛报》社长莱奥·皮尔盖特在《马赛报》日报社门前举行的胡志明主席献花纪念仪式上（图：越通社）
 
@@ -171,6 +171,126 @@
 各队参加初赛抽签。图：心雨
 
 標籤：市龙狮协会、穗城会馆理事长卢耀南、梅花桩、龙狮艺术、26队、初赛、堤岸HTV国际龙狮锦标赛、胡志明市体育师范大学、胡志明市、林同
+
+
+---
+### 联大任命联合国副秘书长波拉德为代理秘书长
+
+*2026-12-24 09:00*
+
+据新华社报道，联合国大会12月23日通过决议，任命主管管理战略、政策和合规事务的联合国副秘书长凯瑟琳·波拉德为联合国代理秘书长。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9604-4998-8451.jpg&q=75"></div><p align="center"><em>凯瑟琳·波拉德女士成为首位获任联合国代理秘书长的女性。图片：联合国</em></p>
+
+安理会12月21日通过决议，建议联大任命波拉德为联合国代理秘书长，任期从2027年1月1日至2月28日，并决定不考虑任命波拉德为下一任联合国秘书长。联大决议根据安理会推荐作出任命，任期与安理会推荐一致。联大决议强调，遴选和任命下一任秘书长的程序将继续进行。
+
+联大决议通过后，主持会议的第81届联大主席拉赫曼为波拉德举行宣誓仪式，并表示联大将全力支持波拉德的工作。
+
+即将离任的联合国秘书长古特雷斯在发言中，称赞波拉德为“具有非凡诚信和明智判断、愿为联合国事业献身”的领导人。
+
+波拉德在讲话中承诺以独立、公正、诚信和对《联合国宪章》坚定不移的忠诚开展工作。波拉德承诺致力于保证联合国工作的连贯、平稳和对会员国的服务。
+
+现年66岁的波拉德来自圭亚那，1989年加入联合国系统，2019年起担任主管管理战略、政策和合规事务的副秘书长。此前，波拉德担任主管联大和会议管理事务的副秘书长。
+
+根据《联合国宪章》，联合国秘书长经安理会推荐，由联大任命。下一任联合国秘书长遴选于2025年11月启动。今年7月30日至今，安理会就下一任联合国秘书长遴选共举行11轮意向性投票。截至目前，尚无候选人达到安理会推荐门槛。
+
+標籤：联合国、联合国大会、安理会、代理秘书长、凯瑟琳·波拉德、波拉德、古特雷斯、秘书长任命、秘书长遴选、联合国宪章
+
+
+---
+### 胡志明市色彩缤纷迎佳节
+
+*2026-12-24 08:53｜孟胜、竹江、维陈、松梅、秋怀、锦雪*
+
+12月23日晚，数以千计的市民和游客纷纷前往胡志明市各教堂、天主教徒聚居区及装饰一新的街道参观、拍照，欢庆2026年圣诞节。
+
+在胡志明市中心区域，崛起街、黎笋街、黎利街及阮惠步行街等多条街道洋溢着浓厚的圣诞气氛。
+
+许多购物中心、酒店及商店纷纷摆设圣诞树、圣诞老人造型，并装上五彩缤纷的灯饰，营造浓厚的节日气氛。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9587-2503-1395.jpeg&q=75"></div><p align="center"><em>Xa_hoi</em></p>
+
+市民聚集在钻石广场购物中心。
+
+其中，圣母大教堂一带尤为引人注目，古老的建筑外墙环绕着五彩LED灯饰，在市中心营造出璀璨夺目的景致。这里也是许多市民和游客喜爱的游览地点，大家纷纷前来漫步、拍照，留下年终佳节的美好瞬间。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9588-8144-4108.jpeg&q=75"></div>
+
+圣母大教堂LED灯饰璀璨夺目。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9589-2305-3324.jpeg&q=75"></div>
+
+人潮涌向圣母大教堂一带。
+
+在西贡坊的莫司儒教堂，今年的圣诞布置以粉红色为主调，搭配多个主题造景、圣诞树及醒目的灯饰，别具特色。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9590-6304-834.jpeg&q=75"></div>
+
+莫司儒教堂以亮眼的粉红色装饰，格外绚丽。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9591-1924-8849.jpeg&q=75"></div>
+
+武心先生与蔡芳女士夫妇兴致勃勃地拍照，留下美好瞬间。
+
+许多市民满怀期待地等候教堂亮灯，随后入内参观、拍照。不少教友在参与弥撒后也留下来拍照，与亲友一同感受圣诞节的欢乐气氛。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9592-3263-3082.jpeg&q=75"></div>
+
+市民在莫司儒教堂内的主题造景前拍照。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9593-2186-7244.jpeg&q=75"></div>
+
+孩子们兴高采烈地参观粉红色装饰的节日场景。
+
+在新和坊的禄兴教堂，一座巨型圣诞老人造型成为亮点，尤其吸引儿童前来参观、拍照。教堂内外布置得绚丽多彩，为圣诞节前夕增添欢乐热闹的气氛。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9594-1574-3168.jpeg&q=75"></div>
+
+市民在巨型圣诞老人造型前拍照。
+
+居住在新山和坊的黎氏清玄女士表示，圣诞节是她与朋友相聚、一起逛街的好时机，也让她在年终之际享受片刻轻松与惬意。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9601-5073-2570.jpeg&q=75"></div>
+
+小朋友兴致勃勃地观赏主题造景。
+
+在巴地坊，圣诞节的欢乐气氛遍布八月革命街、巴地公园一带及各居民区。
+
+各商店、购物中心、咖啡馆及许多家庭纷纷布置圣诞树、圣诞洞景、圣诞老人等主题造景，并同时点亮各式装饰灯，灯光璀璨，为年终增添欢乐气息。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9596-1677-1514.jpeg&q=75"></div>
+
+市民在主题造景前拍照留念。
+
+巴地主教座堂以及该坊各堂区、教会分区的圣诞装饰和圣诞前夕活动筹备工作均已完成。
+
+各处圣诞洞景设计精致，将传统风格与现代灯光巧妙结合，成为吸引众多教友及当地居民前来观赏、拍照留念的亮点。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9597-4211-3315.jpeg&q=75"></div>
+
+年轻父母带着孩子逛街，感受节日气氛。
+
+2026年圣诞节的欢乐气氛也洋溢在土龙木坊各条中心街道，吸引大批市民和游客前来游玩、参观。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9598-6514-8719.jpeg&q=75"></div>
+
+富强主教座堂的圣诞装饰布置精致。
+
+今年，各处模拟耶稣诞生场景的主题造景、圣诞洞景及马槽布置继续精心打造，将传统庄严风格与现代灯光效果巧妙融合。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9599-3805-7444.jpeg&q=75"></div>
+
+富强主教座堂点亮各式装饰灯，灯光璀璨。
+
+其中，一棵高达数十米的巨型圣诞树矗立在教堂园区正前方，树冠间布满LED灯饰，在市中心营造出温馨的节日氛围。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9600-2882-7590.jpeg&q=75"></div>
+
+2026年将临期祈祷歌咏晚会在富强主教座堂举行，主题为“开启爱的道路”。
+
+居住在富利坊的阮明珠表示：“今年教堂的主题造景和圣诞树装饰得非常绚丽夺目。天气凉爽，现场又热闹，让我们一家人度过了一个温馨的夜晚，一起逛街、拍照留念。”
+
+標籤：胡志明市、圣诞节、圣诞灯饰、圣诞树、圣母大教堂、莫司儒教堂、禄兴教堂、巴地主教座堂、巴地坊、守油一坊
 
 
 ---
@@ -364,54 +484,6 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 
 ---
-### 政府副总理胡国勇圣诞节期间在顺化市开展节前走访慰问活动
-
-*2026-12-23 21:00*
-
-据越通社报道，12月23日，在天主教顺化总教区，由党中央政治局委员、政府副总理胡国勇率领的党、国家、越南祖国阵线中央委员会代表团前往顺化总教区，看望总主教约瑟·邓德银。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2Fpotal-pho-thu-tuong-ho-quoc-dung-tham-chuc-mung-giang-sinh-tai-hue-7329-2661.jpg&q=75"></div><p align="center"><em>党中央政治局委员、政府副总理胡国勇向总主教邓德银及各位神职人士、修道士和天主教同胞致以2026年圣诞和2027年新年幸福安康的祝福。图自越通社</em></p>
-
-会见中，胡国勇副总理向总主教约瑟·邓德银及顺化市神职人士、修道士和天主教同胞致以2026年圣诞和2027年新年幸福安康的祝福。
-
-回顾2026年国家发展形势，胡国勇副总理强调，这是举行许多重大政治事件的一年，如:党“十四大＂、国会代表和各级人民议会选举，众多天主教同胞积极参与。国家在经济、政治和对外三个领域取得了许多突出成果。这些共同成就中有全国天主教同胞，特别是顺化总教区教徒的重要贡献。
-
-值此机会，胡国勇副总理希望顺化总教区继续与顺化市和国家在新发展征程上同行，同时肯定政府和顺化市政府始终为各宗教在法律规定框架内稳定活动和发展创造一切便利条件。
-
-总主教约瑟·邓德银对国家的突出发展成就、国家国际地位以及顺化自成为中央直辖市以来的积极转变感到高兴和骄傲。
-
-面对国家新机遇，总主教约瑟·邓德银强调，顺化教友社群将继续发扬协作精神，与政府和人民携手建设顺化市日益发展，为落实党、国家发展目标作出贡献，建设国家日益美好、繁荣并提高国际地位。
-
-標籤：越南、天主教顺化总教区、政府副总理、胡国勇、约瑟·邓德银、党“十四大＂、顺化市、2026年圣诞节、神职人士、修道士
-
-
----
-### 逾4000条档案信息助力搜寻烈士遗骸
-
-*2026-12-23 20:40｜永春*
-
-在各国家储存中心提供的逾4000条信息中，绝大部分用于搜寻烈士集体墓葬，其中包括胡志明市黎氏莲公园区域。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/cong-tac-mo-rong-tim-kiem-khai-quat-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-ngay-9-7-duoc-cac-luc-luong-thuoc-btl-tphcm-thuc-hien-ti-mi-chinh-xac-3817-3675-3759-9062.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>职能力量在胡志明市黎氏莲公园谨慎扩大烈士遗骸搜寻与发掘范围。图：孟胜</em></p>
-
-12月23日，在2026年工作总结暨2027年工作方向新闻发布会上，国家文书与储存局局长邓青松表示，自今年6月1日以来，各国家储存中心累计已提供了逾4000条关于烈士、战斗、战役及军事活动区域的相关信息，有力服务于烈士遗骸的搜寻、归集和身份鉴定工作。
-
-此项活动旨在积极响应“加快搜寻、归集和鉴定烈士遗骸500个昼夜战役”。
-
-国家文书与储存局已指导各国家储存中心全面梳理、统计和深度挖掘馆藏档案，同时建立信息汇总、更新与报送机制，切实服务于国家指委会及各有关职能机构。
-
-据悉，所提供的绝大部分信息均服务于烈士集体墓葬的搜寻工作。国家文书与储存局已围绕胡志明市黎氏莲公园、广治省以及广义省等多个烈士集体墓葬重点搜寻区域，提供并补充了大量珍贵信息。
-
-从历史档案中发掘出的信息有助于各职能机关比对、核实相关战斗、战役及军事行动的发生地点与具体经过，从而为精准锁定搜寻范围、组织开展烈士遗骸搜寻与归集提供更多科学依据。
-
-据国家文书与储存局表示，今后各国家储存中心将进一步扩大馆藏全宗及档案文献的排查范围，重点聚焦旧政权档案文献及相关史料来源。
-
-同时，各中心还将继续加强与相关职能机关的协同配合，做好信息汇总、核查与报送工作，全力服务于烈士遗骸的搜寻、归集和身份鉴定任务。
-
-標籤：各国家储存中心、胡志明市、黎氏莲公园、国家文书与储存局、邓青松、烈士遗骸、搜寻、归集和身份鉴定工作、烈士集体墓、广治省
-
-
----
 ### 阮仲义大将：建设坚强、现代化的全民国防
 
 *2026-12-23 17:00｜更新：2026-12-23 21:19｜文明、孟胜*
@@ -528,17 +600,17 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 ---
 ### 南部炎热，北部转冷
 
-*2026-12-23 09:02｜更新：2026-12-23 14:28｜富文*
+*2026-12-23 09:02｜富文*
 
 12月23日上午，南部气象水文台表示，未来3天（12月23日至25日），南部地区及胡志明市天气少云，白天阳光充足，东部地区局部可能出现炎热天气。不过，民众仍需提防傍晚及夜间出现季节性阵雨和雷雨。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_23%2F1000074997-3383-9596.jpg&q=75"></div><p align="center"><em>附图。</em></p>
 
 据气象部门称，未来几天，东北季风在南部海域的强度将逐渐减弱。预计南部地区白天持续晴朗，空气较为干燥，天气闷热。
 
 白天最高气温普遍为32至35摄氏度，局部地区超过35摄氏度。夜间及清晨基本无雨，气温与12月22日相比呈回升趋势。
 
 东部地区最低气温普遍为23至26摄氏度，东部北部部分地区可能低于23摄氏度；西部地区最低气温则为24至27摄氏度。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_23%2F1000074997-3383-9596.jpg&q=75"></div><p align="center"><em>附图。</em></p>
 
 傍晚及夜间，东部地区可能出现降雨，主要集中在同奈市北部、胡志明市北部及西宁省一带。至12月25日，降雨范围预计扩大至东部和西部地区。部分地方可能出现局部强降雨，并伴有雷雨及强烈闪电。
 
@@ -618,6 +690,54 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 
 ---
+### 政府副总理胡国勇圣诞节期间在顺化市开展节前走访慰问活动
+
+*2026-12-23 21:00*
+
+据越通社报道，12月23日，在天主教顺化总教区，由党中央政治局委员、政府副总理胡国勇率领的党、国家、越南祖国阵线中央委员会代表团前往顺化总教区，看望总主教约瑟·邓德银。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2Fpotal-pho-thu-tuong-ho-quoc-dung-tham-chuc-mung-giang-sinh-tai-hue-7329-2661.jpg&q=75"></div><p align="center"><em>党中央政治局委员、政府副总理胡国勇向总主教邓德银及各位神职人士、修道士和天主教同胞致以2026年圣诞和2027年新年幸福安康的祝福。图自越通社</em></p>
+
+会见中，胡国勇副总理向总主教约瑟·邓德银及顺化市神职人士、修道士和天主教同胞致以2026年圣诞和2027年新年幸福安康的祝福。
+
+回顾2026年国家发展形势，胡国勇副总理强调，这是举行许多重大政治事件的一年，如:党“十四大＂、国会代表和各级人民议会选举，众多天主教同胞积极参与。国家在经济、政治和对外三个领域取得了许多突出成果。这些共同成就中有全国天主教同胞，特别是顺化总教区教徒的重要贡献。
+
+值此机会，胡国勇副总理希望顺化总教区继续与顺化市和国家在新发展征程上同行，同时肯定政府和顺化市政府始终为各宗教在法律规定框架内稳定活动和发展创造一切便利条件。
+
+总主教约瑟·邓德银对国家的突出发展成就、国家国际地位以及顺化自成为中央直辖市以来的积极转变感到高兴和骄傲。
+
+面对国家新机遇，总主教约瑟·邓德银强调，顺化教友社群将继续发扬协作精神，与政府和人民携手建设顺化市日益发展，为落实党、国家发展目标作出贡献，建设国家日益美好、繁荣并提高国际地位。
+
+標籤：越南、天主教顺化总教区、政府副总理、胡国勇、约瑟·邓德银、党“十四大＂、顺化市、2026年圣诞节、神职人士、修道士
+
+
+---
+### 逾4000条档案信息助力搜寻烈士遗骸
+
+*2026-12-23 20:40｜永春*
+
+在各国家储存中心提供的逾4000条信息中，绝大部分用于搜寻烈士集体墓葬，其中包括胡志明市黎氏莲公园区域。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2Fcong-tac-mo-rong-tim-kiem-khai-quat-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-ngay-9-7-duoc-cac-luc-luong-thuoc-btl-tphcm-thuc-hien-ti-mi-chinh-xac-3817-3675-3759-9062.jpg&q=75"></div><p align="center"><em>职能力量在胡志明市黎氏莲公园谨慎扩大烈士遗骸搜寻与发掘范围。图：孟胜</em></p>
+
+12月23日，在2026年工作总结暨2027年工作方向新闻发布会上，国家文书与储存局局长邓青松表示，自今年6月1日以来，各国家储存中心累计已提供了逾4000条关于烈士、战斗、战役及军事活动区域的相关信息，有力服务于烈士遗骸的搜寻、归集和身份鉴定工作。
+
+此项活动旨在积极响应“加快搜寻、归集和鉴定烈士遗骸500个昼夜战役”。
+
+国家文书与储存局已指导各国家储存中心全面梳理、统计和深度挖掘馆藏档案，同时建立信息汇总、更新与报送机制，切实服务于国家指委会及各有关职能机构。
+
+据悉，所提供的绝大部分信息均服务于烈士集体墓葬的搜寻工作。国家文书与储存局已围绕胡志明市黎氏莲公园、广治省以及广义省等多个烈士集体墓葬重点搜寻区域，提供并补充了大量珍贵信息。
+
+从历史档案中发掘出的信息有助于各职能机关比对、核实相关战斗、战役及军事行动的发生地点与具体经过，从而为精准锁定搜寻范围、组织开展烈士遗骸搜寻与归集提供更多科学依据。
+
+据国家文书与储存局表示，今后各国家储存中心将进一步扩大馆藏全宗及档案文献的排查范围，重点聚焦旧政权档案文献及相关史料来源。
+
+同时，各中心还将继续加强与相关职能机关的协同配合，做好信息汇总、核查与报送工作，全力服务于烈士遗骸的搜寻、归集和身份鉴定任务。
+
+標籤：各国家储存中心、胡志明市、黎氏莲公园、国家文书与储存局、邓青松、烈士遗骸、搜寻、归集和身份鉴定工作、烈士集体墓、广治省
+
+
+---
 ### 越南与日本第十二次国防政策对话在胡志明市举行
 
 *2026-12-23 20:20*
@@ -684,7 +804,7 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 12月23日下午，党中央委员、胡志明市市委副书记、市人委会主席黎国峰会见由泰国国防部部长助理沃拉蓬·胶威集（Worapoj Kaewjit）中将率领的泰国代表团，此行赴越赠送12只赤颈鹤。同塔省人委会副主席阮福善也出席会见。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_23/tiep-nhan-seu-dau-do-9981-3058.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡志明市人委会主席黎国峰会见泰国国防部部长助理沃拉蓬·胶威集中将。图：越勇</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Ftiep-nhan-seu-dau-do-9981-3058.jpg&q=75"></div><p align="center"><em>胡志明市人委会主席黎国峰会见泰国国防部部长助理沃拉蓬·胶威集中将。图：越勇</em></p>
 
 会见时，胡志明市人委会主席黎国峰对泰王国政府向越南赠送这份意义深远的礼物表示衷心感谢。
 
@@ -692,7 +812,7 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 胡志明市高度重视此次接收12只赤颈鹤，并期待此举为越南与泰国此前共同开展的赤颈鹤保护计划注入新动力，推动该计划迈上新台阶。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_23/tiep-nhan-seu-dau-do-1-4239-5017.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>tiep-nhan-seu-dau-do-1.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Ftiep-nhan-seu-dau-do-1-4239-5017.jpg&q=75"></div><p align="center"><em>tiep-nhan-seu-dau-do-1.jpg</em></p>
 
 胡志明市人委会主席黎国峰向泰国国防部部长助理沃拉蓬·胶威集中将赠送纪念品。图：越勇
 
@@ -702,7 +822,7 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 “胡志明市将继续密切配合并扶助同塔省照料这12只赤颈鹤，逐步将禽鸟白千层国家公园打造成为九龙江平原地区自然保护参观与学习基地。”胡志明市人委会主席黎国峰强调。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_23/tiep-nhan-seu-dau-do-2-7736-6404.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>tiep-nhan-seu-dau-do-2.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Ftiep-nhan-seu-dau-do-2-7736-6404.jpg&q=75"></div><p align="center"><em>tiep-nhan-seu-dau-do-2.jpg</em></p>
 
 胡志明市领导与泰国代表团合影留念。图：越勇
 
@@ -779,70 +899,6 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 此外，新规定还大力推进信息技术应用，依托集中式在线电子原产地管理与发证系统，全面辅助C/O签发手续及原产地自主声明核准文件的在线受理与办理。
 
 標籤：工商部、越南、原产地证书（C/O）、政府的第449号《议定》、外贸管理法、反倾销税、反补贴税、关税配额、海关机构、欺诈行为
-
-
----
-### 胡志明市领导探访富强教区主教座堂并致以圣诞祝福
-
-*2026-12-23 19:00｜维陈—草阮*
-
-12月23日上午，由党中央委员、胡志明市市委副书记、市人委会主席黎国峰率领的胡志明市市委、市人民议会、市人委会及市越南祖国阵线委员会代表团已前往富强教区主教座堂探访，并致以2026年圣诞节祝福。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Fgiao-phan-phu-cuong-3126-285.jpeg&q=75"></div><p align="center"><em>黎国峰同志探访并向富强教区主教若瑟阮晋爵主教致以圣诞祝福。图：维陈</em></p>
-
-探访期间，胡志明市人委会主席黎国峰与富强教区主教若瑟阮晋爵主教交流，并介绍本市2026年经济社会发展取得的突出成果。
-
-尽管仍面临诸多困难，但本市已取得重要成就，维护政治安全、社会秩序治安。在这些共同成果中，也有天主教教众的共同努力与贡献。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Fgiao-phan-phu-cuong-1-4451-5140.jpg&q=75"></div><p align="center"><em>giao-phan-phu-cuong-1.jpg</em></p>
-
-胡志明市人委会主席黎国峰向若瑟阮晋爵主教致以圣诞祝福。图：维陈
-
-胡志明市人委会主席还介绍说，在推动经济增长的同时，本市正集中实施各项措施，缓解交通拥堵、保护环境；加强社会民生保障工作，关怀优抚家庭及家境贫困民众。
-
-黎国峰同志表示相信，天主教各神职人员、司铎、修士及教众将继续与政府同行，为完成2027年各项目标和任务作出贡献。值2026年圣诞节和新年之际，他祝愿若瑟阮晋爵主教及各位司铎、修士和天主教教众度过一个温馨、平安的圣诞节，并在新的一年里幸福安康。
-
-感谢胡志明市领导的关心，若瑟阮晋爵主教表示，富强教区各位司铎、修士始终积极动员天主教教众遵守党的主张、政策和法律，积极响应爱国竞赛运动，为本市发展作出贡献。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Fgiao-phan-phu-cuong-2-908-9450.jpg&q=75"></div><p align="center"><em>giao-phan-phu-cuong-2.jpg</em></p>
-
-代表团探访富强教区主教座堂并致以圣诞祝福。图：维陈
-
-2026年，富强教区所属各堂区和修会为基础设施建设捐助逾193亿元，并拨出近235亿元用于慈善活动。其中，112.6亿元用于扶助贫困边缘户及爱心餐食活动；97.4亿元用于照料孤寡老年人和孤儿；24.8亿元用于颁发奖学金。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Fgiao-phan-phu-cuong-3-8973-7571.jpg&q=75"></div><p align="center"><em>giao-phan-phu-cuong-3.jpg</em></p>
-
-黎国峰同志探访并向原富强教区主教伯多禄陈廷四主教致以圣诞祝福。图：维陈
-
-同日，工作代表团还前往探访原富强教区主教伯多禄陈廷四主教。黎国峰同志代表市领导，肯定并感谢伯多禄陈廷四主教在巩固全民大团结、动员天主教教众遵守党的主张和政策，以及积极参与社会民生保障工作等方面所作出的贡献。胡志明市人委会主席黎国峰祝愿主教圣诞平安、新年身体健康。
-
-標籤：胡志明市、胡志明市人委会主席、黎国峰、富强教区、天主教、爱国竞赛、慈善活动、贫困边缘户、爱心餐食、全民大团结
-
-
----
-### 胡志明市市委副书记文氏白雪颁授干部任免《决定》
-
-*2026-12-23 18:38｜锦雪*
-
-12月23日下午，胡志明市市委常委务处举行了干部工作《决定》公布会议。胡志明市市委副书记文氏白雪主持会议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2Fanh-pho-bi-thu-thanh-uy-tphcm-van-thi-bach-tuyet-trao-quyet-dinh-den-dong-chi-nguyen-ngoc-trung-499-7860.jpg&q=75"></div><p align="center"><em>胡志明市市委副书记文氏白雪向阮玉忠同志颁授任命《决定》。图：锦雪</em></p>
-
-会上，胡志明市市委副书记文氏白雪向胡志明市发展研究委员会成员、本市市委办公厅原副主任阮玉忠颁授调动与任命《决定》，指定其参加胡志明市各大学、高等院校党部委员会、党委常务处，并出任胡志明市各大学及高等院校党委副书记职务。
-
-胡志明市市委副书记文氏白雪在会上发表讲话时，对阮玉忠同志获得组织信任委以新重任表示祝贺，同时高度肯定了他在实际工作历练中不断拼搏、锻炼和成长的历程。
-
-胡志明市市委副书记希望阮玉忠同志走上新岗位后，抓紧时间深入研究中央关于党的组织建设工作的各项新规定，以及市委有关相关工作领域的指导文件，从而为胡志明市各大学、高等院校党委常务处集体提出高质量参谋建议，圆满完成各项工作任务。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2F1-dong-chi-van-thi-bach-tuyet-va-cac-dai-bieu-tang-hoa-chuc-mung-dong-chi-nguyen-ngoc-trung-8447-1395.jpg&q=75"></div><p align="center"><em>1-Đồng chí Văn Thị Bạch Tuyết và các đại biểu tặng hoa chúc mừng đồng chí Nguyễn Ngọc Trung.jpg</em></p>
-
-文氏白雪同志与各位代表向阮玉忠同志献花表示祝贺。图：锦雪
-
-胡志明市市委副书记同时提议本市各大学、高等院校党委常务处集体积极支持和协助阮玉忠同志尽快熟悉新业务，在领导班子内部营造团结一致、凝聚力强的良好氛围。
-
-阮玉忠同志于1987年出生，籍贯永隆省。学历：建设工程师、经济学博士；高级政治理论水平。
-
-標籤：胡志明市、文氏白雪、阮玉忠、胡志明市各大学、高等院校、干部工作《决定》、胡志明市发展研究委员会、市委办公厅
 
 
 ---
@@ -991,20 +1047,6 @@ The Grand Festive Menu 节庆菜单专为新年晚宴设计，以鸡尾酒配无
 Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适的节庆用餐环境，适合庆祝佳绩、接待合作伙伴，以及与家人朋友欢聚，共度岁末及新年时光。
 
 標籤：特选菜单跨年盛宴尽享节庆风味、特选菜单、节庆风味、跨年盛宴、特选节庆风味、跨年、Union Square、The Grand Festive Menu、圣诞、朋友欢聚
-
-
----
-### 韩国公布公共机构迁移计划：174家机构将迁离首尔
-
-*2026-12-23 16:36*
-
-据中新网援引韩联社报道，当地时间12月23日，韩国政府在首尔办公楼举行记者会，公布第二轮公共机构地方迁移计划。韩国银行(央行)、农协中央会、大韩贸易投资振兴公社(KOTRA)等174家机构将从首尔迁往地方。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fmetfone-2405-6647.jpg&q=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
-
-越南军队电信集团柬埔寨公司动工建设超6000万美元数据中心
-
-標籤：韩国银行、韩国、韩国政府、就业岗位、迁址、世宗市、大韩贸易投资振兴公社(KOTRA)、首尔、大田市、釜山市
 
 
 ---
@@ -1498,7 +1540,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 *2026-12-23 18:18*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_23/ca-si-truc-nhan-5623-4119.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>歌手竹仁参加演出。图自组委会</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Fca-si-truc-nhan-5623-4119.jpg&q=75"></div><p align="center"><em>歌手竹仁参加演出。图自组委会</em></p>
 
 据越通社报道，2026年第六届胡志明市国际音乐节——Hò dô（HOZO）于12月22日起启动系列活动，并于12月25日至26日在黎利大道和阮惠步行街举行为期两晚的免费大型音乐会。本届音乐节以“世界音乐之城”（City of World Music）为主题，预计将吸引超过20万人次观众。
 
@@ -1510,7 +1552,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 在阮惠步行街的国际灵感新星舞台上，韩国独立乐队Frankly、THE FIX将与越南青年艺人同台演出。总导演、音乐人辉俊表示，艺人之间的交流有助于进一步丰富城市的音乐生活。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_23/ban-nhac-han-quoc-9576-8877.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>ban-nhac-han-quoc.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Fban-nhac-han-quoc-9576-8877.jpg&q=75"></div><p align="center"><em>ban-nhac-han-quoc.jpg</em></p>
 
 韩国乐队GUGU。图自组委会
 
@@ -1839,6 +1881,20 @@ SGGP Đầu tư Tài chính
 quangcaohoavan09@gmail.com;
 
 標籤：華文西貢解放日報—29/07/2025
+
+
+---
+### 韩国公布公共机构迁移计划：174家机构将迁离首尔
+
+*2026-12-23 16:36*
+
+据中新网援引韩联社报道，当地时间12月23日，韩国政府在首尔办公楼举行记者会，公布第二轮公共机构地方迁移计划。韩国银行(央行)、农协中央会、大韩贸易投资振兴公社(KOTRA)等174家机构将从首尔迁往地方。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fmetfone-2405-6647.jpg&q=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
+
+越南军队电信集团柬埔寨公司动工建设超6000万美元数据中心
+
+標籤：韩国银行、韩国、韩国政府、就业岗位、迁址、世宗市、大韩贸易投资振兴公社(KOTRA)、首尔、大田市、釜山市
 
 
 ---
@@ -2316,30 +2372,6 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 
 ---
-### 受多地暴雪天气影响 中国取消逾830架次航班
-
-*2026-12-15 16:56｜映云*
-
-12月15日，暴雪、结冰和气温骤降导致中国中部和东部地区大范围交通受阻。超过830架次航班取消，多条铁路和公路线路被迫暂时停运。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_15%2Fbao-tuyet-2466-1183-2162-4554.jpeg&q=75"></div><p align="center"><em>2026年12月13日，中国湖北省襄阳市保康县，专用车辆在224号省道上清理积雪。图：新华社</em></p>
-
-据《南华早报》报道，截至当日上午11时（当地时间），湖北省武汉市天河国际机场有320架次航班取消、10架次航班延误。河南省郑州市新郑国际机场则有141架次航班取消、2架次航班延误。
-
-据《湖北日报》报道，结冰导致天河机场跑道一度关闭。机场工作人员彻夜工作，清除积雪和冰层，以确保航空运行安全。
-
-陕西、河南、湖北和安徽等省的多个地区出现强降雪。扬子江中下游沿线部分地方政府已安排学生停课，暂停列车运行，并关闭多个旅游景点。
-
-中国国家气象中心继续发布暴雪、冰冻和低温预警。湖北、湖南和安徽等省的部分地区新增积雪厚度可能达到15厘米。
-
-预计从12月17日起将出现下一轮雨雪和冰冻天气，影响范围与当前这一轮天气过程基本重合。
-
-气象部门警告，持续的恶劣天气可能影响农业生产以及电力、供水和通信系统，并建议民众在强降雪期间尽量减少外出。
-
-標籤：中国、暴雪天气、取消、航班、武汉天河国际机场、郑州新郑国际机场、中央气象台、冰冻、西贡解放日报
-
-
----
 ### 新加坡樟宜机场集团网络安全事件致百万护照信息外泄
 
 *2026-12-10 21:52*
@@ -2509,6 +2541,44 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 这是唐纳德·特朗普于2025年初重返白宫以来，两国领导人之间的第15次通话，也是2026年以来的第5次通话。
 
 標籤：弗拉基米尔·普京、唐纳德·特朗普、俄美总统、乌克兰冲突、双边关系、外交接触渠道、史蒂夫·维特科夫、贾里德·库什纳、斡旋努力、人道问题
+
+
+---
+### 胡志明市领导探访富强教区主教座堂并致以圣诞祝福
+
+*2026-12-23 19:00｜维陈—草阮*
+
+12月23日上午，由党中央委员、胡志明市市委副书记、市人委会主席黎国峰率领的胡志明市市委、市人民议会、市人委会及市越南祖国阵线委员会代表团已前往富强教区主教座堂探访，并致以2026年圣诞节祝福。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Fgiao-phan-phu-cuong-3126-285.jpeg&q=75"></div><p align="center"><em>黎国峰同志探访并向富强教区主教若瑟阮晋爵主教致以圣诞祝福。图：维陈</em></p>
+
+探访期间，胡志明市人委会主席黎国峰与富强教区主教若瑟阮晋爵主教交流，并介绍本市2026年经济社会发展取得的突出成果。
+
+尽管仍面临诸多困难，但本市已取得重要成就，维护政治安全、社会秩序治安。在这些共同成果中，也有天主教教众的共同努力与贡献。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Fgiao-phan-phu-cuong-1-4451-5140.jpg&q=75"></div><p align="center"><em>giao-phan-phu-cuong-1.jpg</em></p>
+
+胡志明市人委会主席黎国峰向若瑟阮晋爵主教致以圣诞祝福。图：维陈
+
+胡志明市人委会主席还介绍说，在推动经济增长的同时，本市正集中实施各项措施，缓解交通拥堵、保护环境；加强社会民生保障工作，关怀优抚家庭及家境贫困民众。
+
+黎国峰同志表示相信，天主教各神职人员、司铎、修士及教众将继续与政府同行，为完成2027年各项目标和任务作出贡献。值2026年圣诞节和新年之际，他祝愿若瑟阮晋爵主教及各位司铎、修士和天主教教众度过一个温馨、平安的圣诞节，并在新的一年里幸福安康。
+
+感谢胡志明市领导的关心，若瑟阮晋爵主教表示，富强教区各位司铎、修士始终积极动员天主教教众遵守党的主张、政策和法律，积极响应爱国竞赛运动，为本市发展作出贡献。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Fgiao-phan-phu-cuong-2-908-9450.jpg&q=75"></div><p align="center"><em>giao-phan-phu-cuong-2.jpg</em></p>
+
+代表团探访富强教区主教座堂并致以圣诞祝福。图：维陈
+
+2026年，富强教区所属各堂区和修会为基础设施建设捐助逾193亿元，并拨出近235亿元用于慈善活动。其中，112.6亿元用于扶助贫困边缘户及爱心餐食活动；97.4亿元用于照料孤寡老年人和孤儿；24.8亿元用于颁发奖学金。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Fgiao-phan-phu-cuong-3-8973-7571.jpg&q=75"></div><p align="center"><em>giao-phan-phu-cuong-3.jpg</em></p>
+
+黎国峰同志探访并向原富强教区主教伯多禄陈廷四主教致以圣诞祝福。图：维陈
+
+同日，工作代表团还前往探访原富强教区主教伯多禄陈廷四主教。黎国峰同志代表市领导，肯定并感谢伯多禄陈廷四主教在巩固全民大团结、动员天主教教众遵守党的主张和政策，以及积极参与社会民生保障工作等方面所作出的贡献。胡志明市人委会主席黎国峰祝愿主教圣诞平安、新年身体健康。
+
+標籤：胡志明市、胡志明市人委会主席、黎国峰、富强教区、天主教、爱国竞赛、慈善活动、贫困边缘户、爱心餐食、全民大团结
 
 
 ---

@@ -592,7 +592,7 @@ MIA „Rossiya Segodnya“
 
 两院表决仅相隔一天，均无人反对。芯片管制条款原本被放在年度国防授权法案中，因两党在伊朗战事拨款等问题上分歧过大而夭折，议员们干脆将其单独拿出，在国会休会前以最快速度完成立法。目前，法案现已送交美国总统，白宫尚未明确表示特朗普是否签署。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102080/80/1020808054_0:379:3227:1670_1920x0_80_0_0_c8d68b2cf703238102001ccc13c6980f.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国国会 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102080/80/1020808054_0:379:3227:1670_1920x0_80_0_0_a1454ea104581a9a6e7b69d3d5f596eb.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国国会 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 美国众议院支持加强对人工智能芯片出口的管制
 
@@ -606,7 +606,7 @@ MIA „Rossiya Segodnya“
 
 11月底至12月初，AI在密码分析领域的进展引发连锁反应。11月30日，Anthropic公布格密码学研究论文，提出理论上可攻破部分后量子密码标准的算法，但需远超当今水平的量子计算机才能运行。12月2日，美国国家安全局、国家网络总监办公室与网络安全和基础设施安全局联合发声，敦促国家安全系统立即加速向后量子密码迁移，警告攻击者已在收集加密数据以备未来解密。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/0a/1f/1054541226_0:556:1920:1324_1920x0_80_0_0_d4c6c1e26a5eacfa1af958e575b74bd1.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国外交部：中方坚决反对美方泛化国家安全、滥用出口管制 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/0a/1f/1054541226_0:556:1920:1324_1920x0_80_0_0_f24a57cd9d66a0650e46a1050a9d0584.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国外交部：中方坚决反对美方泛化国家安全、滥用出口管制 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 中国外交部：中方坚决反对美方泛化国家安全、滥用出口管制
 
@@ -630,7 +630,7 @@ MIA „Rossiya Segodnya“
 
 荷兰首相罗布·耶滕表示，荷兰政府将继续反对损害荷兰国家安全主权的实施措施，并称荷兰现行出口管制政策已经严格且经过审慎规划。 在一封电子邮件声明中表示，该公司正在审查这项立法；仅凭国会投票不会立即带来运营方面的变化；相关规则可能削弱其履行在中国的维修义务的能力，使其知识产权和专业技术面临风险，加速替代方案的开发，并扰乱全球半导体供应链。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101919/47/1019194733_0:408:3077:1639_1920x0_80_0_0_1bd9ecd871426dc02bded722cc495428.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>欧盟委员会对美通过Match Act法案表示遗憾 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/101919/47/1019194733_0:408:3077:1639_1920x0_80_0_0_bf66674ff62cf69a0cdc516e75592291.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>欧盟委员会对美通过Match Act法案表示遗憾 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 欧盟委员会对美通过Match Act法案表示遗憾
 
@@ -1980,7 +1980,7 @@ MIA „Rossiya Segodnya“
 
 11月，跻身中国啤酒前五大进口国之列。缅甸位居榜首，进口额达590万美元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F0c%2F16%2F1036749285_0%3A403%3A3103%3A1644_1920x0_80_0_0_799e6ec86657b2f81331fb92748378b4.jpg&q=75"></div><p align="center"><em>11月俄罗斯对华猪肉出口增长两倍 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e5/0c/16/1036749285_0:403:3103:1644_1920x0_80_0_0_799e6ec86657b2f81331fb92748378b4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>11月俄罗斯对华猪肉出口增长两倍 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -2052,7 +2052,7 @@ MIA „Rossiya Segodnya“
 
 11月，成为中国卡车的第二大买家，仅次于墨西哥，该国进口额为1.625亿美元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F0c%2F16%2F1036749285_0%3A403%3A3103%3A1644_1920x0_80_0_0_799e6ec86657b2f81331fb92748378b4.jpg&q=75"></div><p align="center"><em>11月俄罗斯对华猪肉出口增长两倍 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e5/0c/16/1036749285_0:403:3103:1644_1920x0_80_0_0_799e6ec86657b2f81331fb92748378b4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>11月俄罗斯对华猪肉出口增长两倍 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -2116,7 +2116,7 @@ MIA „Rossiya Segodnya“
 
 莫尔古洛夫补充道，莫斯科与北京共同反对将霸权主义强加于世界，反对将少数国家绕开《联合国宪章》制定的所谓“规则”强加于国际社会。他认为，这种立场上的高度契合，使两国对话更具可预见性，也更富有实质性内涵。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/0a/1074587213_0:156:1920:924_1920x0_80_0_0_956377d44201d65a135b91423f43faa6.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京：2026年俄中贸易额将达约2900亿美元 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0a%2F1074587213_0%3A156%3A1920%3A924_1920x0_80_0_0_956377d44201d65a135b91423f43faa6.jpg&q=75"></div><p align="center"><em>普京：2026年俄中贸易额将达约2900亿美元 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
 
 普京：2026年俄中贸易额将达约2900亿美元
 
@@ -2134,7 +2134,7 @@ MIA „Rossiya Segodnya“
 
 他表示：“我相信，将俄罗斯的科研基础和中国的生产制造能力有机结合，有望成为保障两国技术主权、推动两国经济全面发展等战略目标得以实现的重要支撑，也将成为培育俄中经贸合作新增长点的关键因素。”
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/0a/1074587213_0:156:1920:924_1920x0_80_0_0_956377d44201d65a135b91423f43faa6.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京：2026年俄中贸易额将达约2900亿美元 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0a%2F1074587213_0%3A156%3A1920%3A924_1920x0_80_0_0_956377d44201d65a135b91423f43faa6.jpg&q=75"></div><p align="center"><em>普京：2026年俄中贸易额将达约2900亿美元 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
 
 普京：2026年俄中贸易额将达约2900亿美元
 
@@ -2234,6 +2234,30 @@ MIA „Rossiya Segodnya“
 
 
 ---
+### 波拉德谈其作为联合国代理秘书长的原则：连续、稳定和服务
+
+*2026-12-24 10:10｜俄罗斯卫星通讯社*
+
+即将上任的联合国代理秘书长凯瑟琳•波拉德表示，她将在工作中坚持三大核心原则：连续、稳定与服务。
+
+此前，据卫星通讯社报道，联合国大会根据安理会的建议，任命为联合国代理秘书长，自2027年1月1日起生效。她将成为联合国历史上首位女性领导人。
+
+波拉德在联合国大会讲台上说道：“我的首要职责是确保三件事：连续性、稳定性与提供服务。”
+
+她解释称，所谓“连续性”，是指履行联合国所承担的各项任务；所谓“稳定性”，是指联合国领导层、管理和工作的平稳；所谓“服务”，是指为所有会员国和世界人民的利益而努力。
+
+她补充指出：“在履行这些职责时，我将遵守常识、审慎和克制的原则。”
+
+波拉德现任主管管理战略、政策和合规事务的副秘书长。她是联合国系统内任职的职业工作人员，而非政治任命者。
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/18/1074796526_0:23:513:228_1920x0_80_0_0_d9d1b419481b1769dade0e824e7187b6.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>凯瑟琳·波拉德 - 俄罗斯卫星通讯社, 1920, 24.12.2026</em></p>
+
+联合国大会已任命波拉德自1月1日起担任代理秘书长
+
+標籤：国际、联合国、秘书长
+
+
+---
 ### SpaceX首次承认限速乌克兰星链
 
 *2026-12-24 09:49｜更新：2026-12-24 09:54｜俄罗斯卫星通讯社*
@@ -2272,7 +2296,7 @@ SpaceX12月23日首次公开承认，今年早些时候曾对乌克兰星链（S
 
 俄罗斯国防部此前宣布，在特别军事行动区整个战斗接触线以及乌克兰全境，新年和圣诞节日期间实行停火制度。停火时间为：天主教圣诞节——12月24日莫斯科时间0时01分至12月26日0时01分；新年——12月31日0时01分至1月2日0时01分；东正教圣诞节——1月6日0时01分至1月8日0时01分。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102908/06/1029080623_0:605:7360:3549_1920x0_80_0_0_5bd69a59c234888f74472092b476b251.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯国防部 - 俄罗斯卫星通讯社, 1920, 24.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102908/06/1029080623_0:605:7360:3549_1920x0_80_0_0_f0695c255edb38a80b6c4af7f0210a2b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯国防部 - 俄罗斯卫星通讯社, 1920, 24.12.2026</em></p>
 
 標籤：国际、美国、乌克兰冲突、停火、和平
 
@@ -2312,7 +2336,7 @@ SpaceX12月23日首次公开承认，今年早些时候曾对乌克兰星链（S
 
 特朗普补充道：“我们领先了一年多，而在那个世界里，一年就像永恒一样。”
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/05/15/1065599485_0:163:853:504_1920x0_80_0_0_20c6f62f136a7c9f120ea07bdee9a783.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>AI芯片概念图 - 俄罗斯卫星通讯社, 1920, 17.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/05/15/1065599485_0:163:853:504_1920x0_80_0_0_4852373b70c9991dfd1f373180cf3eae.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>AI芯片概念图 - 俄罗斯卫星通讯社, 1920, 17.12.2026</em></p>
 
 特朗普政府启动“超级智能劳动力中心”，追踪AI如何重塑就业市场
 
@@ -2382,7 +2406,7 @@ MIA „Rossiya Segodnya“
 
 © AP Photo / Bebeto Matthews
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/103148/85/1031488561_8:0:3649:2048_1920x0_80_0_0_b46d098949161d4b63d435dbb68a135c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄副外长解释联合国安理会尚未选出秘书长候选人的原因 - 俄罗斯卫星通讯社, 1920, 24.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/103148/85/1031488561_8:0:3649:2048_1920x0_80_0_0_6aa28192c734e95faff95f6c66f273fa.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄副外长解释联合国安理会尚未选出秘书长候选人的原因 - 俄罗斯卫星通讯社, 1920, 24.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月23日电 俄罗斯副外长亚历山大•阿利莫夫告诉卫星通讯社，联合国安理会成员国未能选出共同认可的秘书长候选人，这反映出各国之间存在分歧、缺乏信任。
 
@@ -2392,7 +2416,7 @@ MIA „Rossiya Segodnya“
 
 他同时强调，内部达成协议的能力经常因西方成员国不具建设性的立场而受损。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/03/1b/1070480741_0:171:1280:683_1920x0_80_0_0_4824ef6f74489bb804970baee37e02ff.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄副外长：联合国新任秘书长遴选在安理会投票阶段陷入僵局 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/03/1b/1070480741_0:171:1280:683_1920x0_80_0_0_9173ab80b4483cdad6d7971fb89ccc35.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄副外长：联合国新任秘书长遴选在安理会投票阶段陷入僵局 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 俄副外长：联合国新任秘书长遴选在安理会投票阶段陷入僵局
 

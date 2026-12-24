@@ -534,7 +534,7 @@ _10月，白俄罗斯总统亚历山大·卢卡申科赴上德文斯克区工作
 
 *2026-12-23 13:16*
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1798019935_50507_big.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1798019935_50507_big.jpg&q=75"></div><p align="center"><em>Image 8</em></p>
 
 白通社明斯克12月23日电 白通社从政府新闻处获悉。白俄罗斯总理亚历山大·图尔钦签署了部长会议"关于对已销售和（或）送交加工（处理）的农产品单位给予补贴形式的支付"的决议。
 
@@ -590,7 +590,7 @@ _10月，白俄罗斯总统亚历山大·卢卡申科赴上德文斯克区工作
 
 *2026-12-23 12:43*
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1798019178_50506_big.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 10</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798019178_50506_big.jpg&q=75"></div><p align="center"><em>Image 10</em></p>
 
 白通社明斯克12月23日电 白通社报道。共和国院专家委员会审议了“关于修改反腐败问题相关法律的法律”草案。
 
@@ -598,9 +598,9 @@ _10月，白俄罗斯总统亚历山大·卢卡申科赴上德文斯克区工作
 
 共和国院主席娜塔莉亚·科恰诺娃在专家委员会会议上表示：“今天我们必须审议一个非常重要的问题。白俄罗斯总统亚历山大·卢卡申科责成再次详细研究这一问题，进行审议并汇报。”
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/NPET3713_result.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 11</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FNPET3713_result.jpg&q=75"></div><p align="center"><em>Image 11</em></p>
 
-<div align="center"><img src="https://i0.wp.com/img.belta.by/uploads/2026/2026-12-01-Images/naznachenija/NPET3120_result.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 12</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.belta.by%2Fuploads%2F2026%2F2026-12-01-Images%2Fnaznachenija%2FNPET3120_result.jpg&q=75"></div><p align="center"><em>Image 12</em></p>
 
 专家委员会将根据审议结果拟定有关修改和补充反腐败立法的建议。
 
@@ -630,7 +630,7 @@ _10月，白俄罗斯总统亚历山大·卢卡申科赴上德文斯克区工作
 
 *2026-12-23 11:51*
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000019_1798045075_50503_big.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000019_1798045075_50503_big.jpg&q=75"></div><p align="center"><em>Image 8</em></p>
 
 白通社明斯克12月23日电 白通社从白俄罗斯领导人新闻处获悉。白俄罗斯总统亚历山大·卢卡申科签署了《关于与“白俄罗斯妇女年”相关的赦免法》。
 
@@ -648,7 +648,7 @@ _10月，白俄罗斯总统亚历山大·卢卡申科赴上德文斯克区工作
 
 *2026-12-23 11:48*
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000021_1798015586_50502_big.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000021_1798015586_50502_big.jpg&q=75"></div><p align="center"><em>Image 8</em></p>
 
 白通社明斯克12月23日电 白通社从政府新闻处获悉。白俄罗斯将扩大商品和服务非现金支付方式。总理亚历山大·图尔钦签署了相应决议。
 
@@ -668,7 +668,7 @@ _10月，白俄罗斯总统亚历山大·卢卡申科赴上德文斯克区工作
 
 *2026-12-23 11:12*
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1798010562_50501_big.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798010562_50501_big.jpg&q=75"></div><p align="center"><em>Image 8</em></p>
 
 白通社明斯克12月23日电 白通社从白俄罗斯击剑联合会新闻处获悉。白俄罗斯重剑选手阿列克谢·列基什在莫斯科举行的俄罗斯杯中获奖。
 
@@ -746,7 +746,7 @@ _10月，白俄罗斯总统亚历山大·卢卡申科赴上德文斯克区工作
 
 *2026-12-23 10:10*
 
-<div align="center"><img src="https://i0.wp.com/chn.belta.by/images/storage/news/with_archive/2026/000022_1798005260_50495_big.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchn.belta.by%2Fimages%2Fstorage%2Fnews%2Fwith_archive%2F2026%2F000022_1798005260_50495_big.jpg&q=75"></div><p align="center"><em>Image 8</em></p>
 
 白通社明斯克12月23日电 白通社从白俄罗斯国家边防委员会获悉。波兰允许客车和货车经“库兹尼察-别洛斯托茨卡亚”口岸（白俄罗斯一侧为“布鲁兹吉”）通行。
 

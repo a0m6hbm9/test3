@@ -54,6 +54,14 @@ The contents of the King's message is being kept under wraps, but the Hawkstone 
 
 
 ---
+### Farage taxes not being investigated by HMRC, Reform UK says
+
+*2026-12-24 01:50*
+
+The clarification comes after Nigel Farage tells an interviewer tax authorities are "all over" him.
+
+
+---
 ### Why Sheikh Hasina's vow to return is dividing Bangladesh
 
 *2026-12-23 23:00*
@@ -75,14 +83,6 @@ Blizzard warnings are in place across large parts of the central US, with the th
 *2026-12-23 23:54*
 
 In a statement, the company justified its decision by claiming Ukraine had engaged in "extensive" unauthorised drone activity.
-
-
----
-### Farage to receive state-funded armed security after increase in threats
-
-*2026-12-23 16:53*
-
-Calls for a rethink of the Reform UK leader's security increased after the killing of party spokeswoman Ann Widdecombe.
 
 
 ---

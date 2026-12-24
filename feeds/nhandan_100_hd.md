@@ -2270,11 +2270,11 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3fAEkTI0JuENgfjYVWas5PKNtENCKQ4a4uVO6kRc6ybg%2Fty-gia-1179.jpg.webp&q=75"></div>
 
-2026年12月07日星期一 09:06
+2026年12月07日星期一 20:28
 
-越南外汇和黄金市场的相关信息【图表新闻】
+12月7日越南证券市场数据一览 【图表新闻】
 
-2026年12月7日上午，越南国家银行所公布的越盾对美元的中心汇率为25695。
+当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1657.80点和226.51点。
 
 標籤：越南外汇、黄金市场、越盾、美元、越南国家银行、中心汇率、'越南外汇、中心汇率'
 
@@ -2404,7 +2404,7 @@ Visit Vietnam打造数字旅游入口
 
 在APEC 2027期间，Visit Vietnam有望成为服务国际代表和游客的数字入口，提供从信息查询、行程规划到服务预订的全流程支持。游客可查询越南和富国的旅游信息，通过官方系统了解电子签证办理指南，并利用多语言人工智能助手获取个性化建议。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfKp-MPJQLnqZT3aa-cR8jKcmZWS4X2kUBIlfaBrnbJAiDuym134hB34kdRbTCgUI5QEyIgbWeYFZKE9O3YrCFa2tRVjAqi9G5WFMpJNXkxWbRNxucXYmAJ1we0XQFIKo1g/vnanet-potal-phu-quoc-ghi-danh-vao-top-10-hon-dao-nghi-duong-noi-bat-nam.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>富国岛跻身2026年十大热门度假岛屿 图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfKp-MPJQLnqZT3aa-cR8jKcmZWS4X2kUBIlfaBrnbJAiDuym134hB34kdRbTCgUI5QEyIgbWeYFZKE9O3YrCFa2tRVjAqi9G5WFMpJNXkxWbRNxucXYmAJ1we0XQFIKo1g%2Fvnanet-potal-phu-quoc-ghi-danh-vao-top-10-hon-dao-nghi-duong-noi-bat-nam.jpg.avif&q=75"></div><p align="center"><em>富国岛跻身2026年十大热门度假岛屿 图自越通社</em></p>
 
 会议期间，AI Trip Planner功能可根据代表的空闲时间和个人兴趣规划行程，推荐当地美食、景点、度假、娱乐和文化活动。平台还将连接餐厅、旅游景点、艺术演出及娱乐设施，逐步整合预订和支付服务，减少语言、信息和交易障碍。
 
@@ -2434,7 +2434,7 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 特别是，昆丁（Kon Chênh）村的水槽祭祀节将再现与当地社区传统信仰相关的精神文化空间。祭祀水神、迎水入村、演奏锣钲、跳爽舞庆祝新水以及其他社区活动等仪式和活动将向游客展示，从而传播世代传承和保护的文化价值。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfERqr-IeEZOcSrc0PLF9UcCx2FQK_DtZ-1ROPZ6611jV/md5.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>广义省芒登（Măng Đen）乡人民委员会举行新闻发布会。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfERqr-IeEZOcSrc0PLF9UcCx2FQK_DtZ-1ROPZ6611jV%2Fmd5.jpg.avif&q=75"></div><p align="center"><em>广义省芒登（Măng Đen）乡人民委员会举行新闻发布会。</em></p>
 
 除传统文化活动外，文化周还设有专门空间，宣传推广当地特色产品。芒登特色咖啡体验区将在芒登艺术园持续开放，让游客有机会体验咖啡烘焙、冲泡和品尝过程，了解咖啡文化，并参加连接咖啡原料种植区的参观旅游线路。
 
@@ -2442,13 +2442,13 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 面向自然体验的活动之一是“花季之旅”旅游线路，将旅行社与芒登特色旅游目的地连接起来。游客还可以参加匹克球、骑行、徒步等户外体育活动，以及2027年芒登超级越野跑赛事，赛程距离从25公里至100公里不等。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfERqr-IeEZOcSrc0PLF9UcBcq6Pv3esbPzkxLvT8dBWs/md1.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>“芒登风味”美食节将展示广义省山区的特色菜肴。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfERqr-IeEZOcSrc0PLF9UcBcq6Pv3esbPzkxLvT8dBWs%2Fmd1.jpg.avif&q=75"></div><p align="center"><em>“芒登风味”美食节将展示广义省山区的特色菜肴。</em></p>
 
 在芒登夜间经济区举办的“芒登风味”美食节将展示广义省山区的特色菜肴。
 
 据组委会介绍，“2027年新年文化旅游周”的亮点在于将保护和弘扬本土文化遗产价值与宣传推广产品、服务及发展旅游相结合。其中，艺人和当地社区被确定为直接参与保护、传承文化遗产并向游客介绍文化遗产的主体。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfERqr-IeEZOcSrc0PLF9UcBusMX3bwEXvvBiB3Pa6ytL/md4.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>广义省芒登乡希望在2027年年初打造吸引游客的亮点。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfERqr-IeEZOcSrc0PLF9UcBusMX3bwEXvvBiB3Pa6ytL%2Fmd4.jpg.avif&q=75"></div><p align="center"><em>广义省芒登乡希望在2027年年初打造吸引游客的亮点。</em></p>
 
 芒登乡人民委员会副主席张文明强调：“芒登乡举办2027年新年文化旅游周，清晰传递了当地的发展方向，即发展绿色旅游，将其与保护自然、弘扬民族文化特色和提高人民生活水平相结合。”
 
@@ -2464,7 +2464,7 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 越南正迎来依托基础设施同步建设、质量标准化和公私合作（PPP）三大支柱发展会奖旅游（MICE）的良好机遇。签证政策放宽与航线网络拓展，为开拓包括俄罗斯在内的潜力市场创造了广阔前景。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUL5WbUPwKkGrs1YLQVgS-Zb8fTi1ml0mb66mzSEfvOeW8Kz51G6c6WBq_Eyd4NhNiNsa1cmRMsw6jHnr4NScCnDHCl0-m8jwaTLjsaWoFRpxifuzukkb1XWbzKW9PPFghY/vnanet-potal-du-lich-mice-tu-dia-diem-sang-trai-nghiem-gia-tang-gia-tri-kinh-te.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUL5WbUPwKkGrs1YLQVgS-Zb8fTi1ml0mb66mzSEfvOeW8Kz51G6c6WBq_Eyd4NhNiNsa1cmRMsw6jHnr4NScCnDHCl0-m8jwaTLjsaWoFRpxifuzukkb1XWbzKW9PPFghY%2Fvnanet-potal-du-lich-mice-tu-dia-diem-sang-trai-nghiem-gia-tang-gia-tri-kinh-te.jpg.webp&q=75"></div>
 
 在全球各旅游目的地竞争日趋激烈的背景下，发展会奖旅游、打造富有吸引力的旅游产品是越南旅游业的重要发展方向之一。
 
@@ -2498,7 +2498,7 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 越共中央政治局委员、越南政府总理黎明兴12月23日上午在胡志明国家政治学院同第十四届中央委员会候补委员知识更新培训班学员就“提升政府治理能力，为快速、可持续发展和两位数增长注入强劲动力”主题开展专题交流。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUI1tsPb0JJQxQSAb5scUcBSHkO3i02eaoDnB-9VyY4dbg/dsc-2907.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUI1tsPb0JJQxQSAb5scUcBSHkO3i02eaoDnB-9VyY4dbg%2Fdsc-2907.jpg.webp&q=75"></div>
 
 2026年12月21日星期一 22:19
 

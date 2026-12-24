@@ -1,3 +1,43 @@
+### 韩今年前11月接待外国游客2115万 同比增21.4%
+
+*2026-12-24 11:09｜边龙珠*
+
+韩联社首尔12月24日电 韩国文化体育观光部24日发布的一份资料显示，韩国11月接待外国游客188万人次，同比增加17.9%。今年前11月累计访韩外国游客超过2100万人次。
+
+今年前11月累计外国游客同比增加21.4%，为2115万人次，较去年全年接待外国游客（1894万人次）高出221万人次。今年2月至11月连续十个月单月接待外国游客人数创下历年同月最高纪录。
+
+按来源地看，中国大陆游客以657万人次居首，其后依次是日本游客（389万人次）、台湾游客（224万人次）、美国游客（155万人次）。中国大陆及港澳台地区游客合计952万人次，同比增加28.6%，占整体游客的45%。同期，来自美洲（208万人次）和欧洲（150万人次）的游客同比分增14.1%和20.9%。
+
+另外，今年前11个月，外国人在韩旅游相关刷卡消费额为19.9056万亿韩元（约合人民币999亿元），同比大增44.7%，创下历史新高。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F22%2FPYH2026112204630001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：首尔明洞 韩联社</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F24%2FMYH20261224003700038_P1.jpg&q=75"></div><p align="center"><em>韩美或在战权移交完成后更新作战计划</em></p>
+
+
+---
+### BIGBANG大声向高丽大学医疗院捐款100万元
+
+*2026-12-24 10:49｜尹洪京*
+
+韩联社首尔12月24日电 高丽大学医疗院24日表示，男团BIGBANG成员大声和其东家RND Company向该院捐款2亿韩元（约合人民币100万元）。这笔善款将用于帮助欠发达国家的患者和患儿接受治疗。
+
+大声表示，希望能把国内外粉丝的厚爱转化为对世界各地弱势群体的帮助，愿这份分享能带去一丝温暖。（完）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2023%2F12%2F20%2F43%2FPCM20231220000243505_P4.jpg&q=75"></div>
+
+资料图片：大声 韩联社/RND Company供图（图片严禁转载复制）
+
+演员金秀贤为地雷爆炸事故伤员捐款150万元
+
+JYP朴轸永为弱势群体患儿捐款10亿韩元
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F24%2FMYH20261224003700038_P1.jpg&q=75"></div><p align="center"><em>韩美或在战权移交完成后更新作战计划</em></p>
+
+BIGBANG大声向高丽大学医疗院捐款100万元
+
+
+---
 ### 韩新任外长同美国国务卿首通话 商定下月会晤
 
 *2026-12-24 10:31*
@@ -16,7 +56,7 @@
 
 资料图片：任雄淳 外交部供图（图片严禁转载复制）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223017800038_P1.jpg&q=75"></div><p align="center"><em>韩国大学生反对弹劾最高院长集会游行和平结束</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F24%2FMYH20261224003700038_P1.jpg&q=75"></div><p align="center"><em>韩美或在战权移交完成后更新作战计划</em></p>
 
 
 ---
@@ -34,7 +74,7 @@ SK海力士认为，随着AI应用领域迅速扩大，除半导体、数据中�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F10%2F28%2FPYH2026102808720006100_P4.jpg&q=75"></div><p align="center"><em>资料图片：SK海力士总部大楼 韩联社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223017800038_P1.jpg&q=75"></div><p align="center"><em>韩国大学生反对弹劾最高院长集会游行和平结束</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F24%2FMYH20261224003700038_P1.jpg&q=75"></div><p align="center"><em>韩美或在战权移交完成后更新作战计划</em></p>
 
 
 ---
@@ -44,9 +84,7 @@ SK海力士认为，随着AI应用领域迅速扩大，除半导体、数据中�
 
 KOSPI开盘报5293.32点，较前一交易日上升69.88点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223017800038_P1.jpg&q=75"></div>
-
-韩国大学生反对弹劾最高院长集会游行和平结束
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F24%2FMYH20261224003700038_P1.jpg&q=75"></div><p align="center"><em>韩美或在战权移交完成后更新作战计划</em></p>
 
 
 ---
@@ -56,9 +94,7 @@ KOSPI开盘报5293.32点，较前一交易日上升69.88点。
 
 KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223017800038_P1.jpg&q=75"></div>
-
-韩国大学生反对弹劾最高院长集会游行和平结束
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F24%2FMYH20261224003700038_P1.jpg&q=75"></div><p align="center"><em>韩美或在战权移交完成后更新作战计划</em></p>
 
 
 ---
@@ -88,9 +124,7 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 
 2026年12月18日韩国主要报纸头条新闻
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223017800038_P1.jpg&q=75"></div>
-
-韩国大学生反对弹劾最高院长集会游行和平结束
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F24%2FMYH20261224003700038_P1.jpg&q=75"></div><p align="center"><em>韩美或在战权移交完成后更新作战计划</em></p>
 
 2026年12月24日韩国主要报纸头条新闻
 
@@ -122,7 +156,7 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 
 zhanglili456@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223017800038_P1.jpg&q=75"></div><p align="center"><em>韩国大学生反对弹劾最高院长集会游行和平结束</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F24%2FMYH20261224003700038_P1.jpg&q=75"></div><p align="center"><em>韩美或在战权移交完成后更新作战计划</em></p>
 
 
 ---
@@ -252,7 +286,7 @@ zhanglili456@yna.co.kr
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223017800038_P1.jpg&q=75"></div><p align="center"><em>韩国大学生反对弹劾最高院长集会游行和平结束</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F24%2FMYH20261224003700038_P1.jpg&q=75"></div><p align="center"><em>韩美或在战权移交完成后更新作战计划</em></p>
 
 
 ---
@@ -294,7 +328,7 @@ lizhengyun@yna.co.kr
 
 2019年 韩国总统文在寅在成都与中国国务院总理李克强、日本首相安倍晋三共同出席第八次韩中日领导人会议。三方一致认为，韩半岛实现完全无核化和永久和平符合三国利益，并将为此继续紧密合作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223017800038_P1.jpg&q=75"></div><p align="center"><em>韩国大学生反对弹劾最高院长集会游行和平结束</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F24%2FMYH20261224003700038_P1.jpg&q=75"></div><p align="center"><em>韩美或在战权移交完成后更新作战计划</em></p>
 
 
 ---
@@ -310,9 +344,7 @@ lizhengyun@yna.co.kr
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2021%2F07%2F27%2F22%2FPCM20210727000022990_P4.jpg&q=75"></div><p align="center"><em>资料图片 韩联社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223017800038_P1.jpg&q=75"></div>
-
-韩国大学生反对弹劾最高院长集会游行和平结束
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F24%2FMYH20261224003700038_P1.jpg&q=75"></div><p align="center"><em>韩美或在战权移交完成后更新作战计划</em></p>
 
 
 ---
@@ -340,7 +372,7 @@ lizhengyun@yna.co.kr
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223017800038_P1.jpg&q=75"></div><p align="center"><em>韩国大学生反对弹劾最高院长集会游行和平结束</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F24%2FMYH20261224003700038_P1.jpg&q=75"></div><p align="center"><em>韩美或在战权移交完成后更新作战计划</em></p>
 
 
 ---
@@ -386,7 +418,7 @@ lizhengyun@yna.co.kr
 
 12月23日，在首尔明洞，“2027韩国购物季”活动开幕式举行。图为韩国文化体育观光部长官姜由祯（左三）和韩国访韩年委员会委员长、新罗酒店社长李富真（右三）等人士合影留念。 韩联社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223017800038_P1.jpg&q=75"></div><p align="center"><em>韩国大学生反对弹劾最高院长集会游行和平结束</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F24%2FMYH20261224003700038_P1.jpg&q=75"></div><p align="center"><em>韩美或在战权移交完成后更新作战计划</em></p>
 
 
 ---
@@ -414,7 +446,7 @@ lizhengyun@yna.co.kr
 
 资料图片：由上到下依次为韩国银行、NH农协银行、KOTRA标志 韩联社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223017800038_P1.jpg&q=75"></div><p align="center"><em>韩国大学生反对弹劾最高院长集会游行和平结束</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F24%2FMYH20261224003700038_P1.jpg&q=75"></div><p align="center"><em>韩美或在战权移交完成后更新作战计划</em></p>
 
 
 ---
@@ -436,7 +468,7 @@ lizhengyun@yna.co.kr
 
 三养食品嘉兴工厂 三养食品供图（图片严禁转载复制）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223017800038_P1.jpg&q=75"></div><p align="center"><em>韩国大学生反对弹劾最高院长集会游行和平结束</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F24%2FMYH20261224003700038_P1.jpg&q=75"></div><p align="center"><em>韩美或在战权移交完成后更新作战计划</em></p>
 
 
 ---
@@ -486,9 +518,7 @@ lizhengyun@yna.co.kr
 
 资料图片：离朝人员支援财团发布的2026北乡民相关数据 韩联社/离朝人员支援财团供图
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223017800038_P1.jpg&q=75"></div>
-
-韩国大学生反对弹劾最高院长集会游行和平结束
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F24%2FMYH20261224003700038_P1.jpg&q=75"></div><p align="center"><em>韩美或在战权移交完成后更新作战计划</em></p>
 
 调查：今年弃朝投韩劳动者月均收入同比增3.9%
 
@@ -500,9 +530,7 @@ lizhengyun@yna.co.kr
 
 KOSDAQ收盘报740.53点，较前一交易日下跌3.74点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223017800038_P1.jpg&q=75"></div>
-
-韩国大学生反对弹劾最高院长集会游行和平结束
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F24%2FMYH20261224003700038_P1.jpg&q=75"></div><p align="center"><em>韩美或在战权移交完成后更新作战计划</em></p>
 
 
 ---
@@ -512,39 +540,7 @@ KOSDAQ收盘报740.53点，较前一交易日下跌3.74点。
 
 KOSPI收盘报5223.44点，较前一交易日上升50.03点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223017800038_P1.jpg&q=75"></div>
-
-韩国大学生反对弹劾最高院长集会游行和平结束
-
-
----
-### 15：30外汇汇率:1美元=1338.9韩元
-
-*2026-12-23 15:30｜中文新闻组*
-
-韩元对美元汇率报1338.9，较前一交易日上升0.4韩元。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223017800038_P1.jpg&q=75"></div>
-
-韩国大学生反对弹劾最高院长集会游行和平结束
-
-15：30外汇汇率:1美元=1338.9韩元
-
-
----
-### 韩今年前10月出生人口同比增13.9% 增幅创新高
-
-*2026-12-23 15:23｜刘羽安*
-
-韩联社世宗12月23日电 韩国国家数据处23日发布的“2026年10月人口动向”资料显示，今年前10个月出生人口达到24.3万人，同比增加13.9%，出生人口规模创2019年以来同期最高水平，同比增幅创1981年相关统计启动以来最高纪录。
-
-数据显示，10月单月出生人口为2.4万人，创2019年以来同期最高水平，同比增加11%。韩国国家数据处表示，近两年来结婚登记数量回升、30多岁女性人口增加，以及人们对生育的认知趋于积极等因素，对出生人口增长产生了影响。若这一趋势得以延续，今年全年出生人口有望连续三年增长。
-
-另外，10月总和生育率为0.9，同比增加0.08；结婚登记量为1.7万对，同比减少12.9%，已连续3个月下降；离婚登记量为7426对，同比减少0.7%。尽管出生人口有所增加，但死亡人口仍多于出生人口，韩国10月人口自然减少7077人。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F25%2FPYH2026112509450001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：儿童用品卖场 韩联社</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223017800038_P1.jpg&q=75"></div><p align="center"><em>韩国大学生反对弹劾最高院长集会游行和平结束</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F24%2FMYH20261224003700038_P1.jpg&q=75"></div><p align="center"><em>韩美或在战权移交完成后更新作战计划</em></p>
 
 
 ---
@@ -1020,6 +1016,16 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 
 ---
+### 15：30外汇汇率:1美元=1338.9韩元
+
+*2026-12-23 15:30｜中文新闻组*
+
+韩元对美元汇率报1338.9，较前一交易日上升0.4韩元。
+
+15：30外汇汇率:1美元=1338.9韩元
+
+
+---
 ### 股市开盘:KOSPI▲27.23
 
 *2026-12-23 09:01｜中文新闻组*
@@ -1101,23 +1107,3 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 韩元对美元汇率报1339.3，较前一交易日下跌6.9韩元。
 
 15：30外汇汇率:1美元=1339.3韩元
-
-
----
-### 韩政府预测明年GDP增长3.9% 将大力扶持芯片AI产业
-
-*2026-12-22 14:51*
-
-韩联社世宗12月22日电 韩国政府22日预测，明年国内生产总值（GDP）增幅将达3.9%，并计划重点发展半导体和人工智能（AI）等核心产业。
-
-副总理兼财政经济部长官李炯日当天在总统府青瓦台出席国务会议，向总统李在明汇报包含上述内容的“2027年度经济政策方向”等。
-
-财政部预测，今明两年的实际GDP增速将分别为3.8%和3.9%。得益于出口、投资势头良好和内需改善等，明年经济增速将同比上升0.1个百分点。若预测成为现实，明年经济增速将是自2021年（4.7%）以来的最高值。
-
-出口方面，考虑到韩国今年前11个月累计出口额突破1万亿美元大关，预计韩国今年有望赶超荷兰，成为继中国、美国和德国之后的全球第四大出口国。政府同时预测，今年人均国民总收入（GNI）有望达到4.5万美元左右。
-
-财政部预测，半导体热潮有望延续到明年，据此认为，明年可能实现潜在GDP增幅3%、出口跻身全球第4、人均国民总收入5万美元的“3·4·5远景”。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122214600001300_P4.jpg&q=75"></div>
-
-12月22日，在中央政府首尔办公楼，李炯日（左三）介绍“2027年度经济政策方向”等。 韩联社

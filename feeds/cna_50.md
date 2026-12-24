@@ -1,26 +1,34 @@
-### 台股早盤漲逾700點　逼近38000點
+### 傳與豐田協商引擎合作　日產股價一度飆逾14%
 
-*2026-12-24 09:21｜更新：2026-12-24 09:41｜潘智義*
+*2026-12-24 09:44｜更新：2026-12-24 10:04｜陳昱婷*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261224%2F2000x1361_wmky_41194061608973_202611240057000000.jpg&q=75"></div><p align="center"><em>台股24日早盤高點37990.76點，漲719.63點，逼近38000點，隨後呈震盪走勢。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261224%2F640x427_wmkn_848335589775_0.jpg&q=75"></div><p align="center"><em>日產汽車標誌。（路透社）</em></p>
 
-（中央社記者台北24日電）與台股連動密切的美股費城半導體指數上漲1.75%，台積電ADR上揚0.8%，台指期夜盤漲798點，台股今天早盤高點37990.76點，漲719.63點，逼近38000點，隨後呈震盪走勢。
+（中央社東京24日綜合外電報導）在報導指出日產汽車（Nissan Motor）尋求與豐田汽車（Toyota Motor Corp.）建立引擎採購合作關係後，日產股價今天在東京股市早盤大漲逾14%。
 
-9時7分左右，加權指數達37772.42點，漲501.29點，漲幅1.34%，成交金額新台幣752.47億元。
+法新社報導，日產股價隨後回落至279.4日圓，但仍上漲9.31%或23.8日圓。此前，日本經濟新聞（Nikkei）等媒體報導，日產與豐田已就油電混合車引擎合作展開談判。
 
-台積電早盤達2110元，漲45元，聯發科漲115元至3625元，台達電達1040元，上揚50元；鴻海為221.5元，漲2元。（編輯：張均懋）1151224
+法新社聯繫日產與豐田查證，雙方均未證實相關報導。
 
-11月零售營收創高、餐飲轉負成長 經部：消費力道仍平穩
+日產在法新社取得的聲明中表示：「我們不對市場臆測置評。」並補充說公司「始終在考慮各種可能性，以為客戶和利害關係人創造價值」。
 
-長榮航擬斥資67億美元 增購16架波音787-9客機
+豐田在法新社取得的聲明中表示：「儘管我們持續與各家公司及利害關係人就潛在合作夥伴關係進行討論，但目前尚未做出任何具體決定。」
 
-台指期夜盤漲近800點 投顧：台股跌勢止緩醞釀反彈
+豐田並表示：「此外，我們目前沒有考慮任何資本結盟。」這是針對日經新聞及讀賣新聞報導所做的回應。兩家媒體指出，雙方也在評估豐田入股日產的可能性。
+
+「日經新聞」報導，日產也將與合作夥伴本田展開新一輪協商，討論如何加強雙方關係，包括建立資本合作關係。
+
+日產再次轉向日本國內規模較大的競爭對手尋求協助。儘管日產已裁員並關閉工廠，但仍未能減輕沉重的債務負擔，也無助於公司跟上中國車廠快速發展的步伐。
+
+在這項報導傳出前，日產與本田去年曾就合併事宜展開協商，但在本田提議將日產納為子公司後，談判宣告破局。儘管如此，這兩家車廠仍持續就其他形式的合作進行磋商。（編譯： 陳昱婷 ）1151224
 
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -30,7 +38,85 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：費城半導體指數、聯發科、台積電、台達電、台股、鴻海、早盤
+標籤：日產汽車、豐田汽車、豐田、本田、日產
+
+
+---
+### 指游智彬是中國人無法參選挨告　李正皓、尚毅夫獲不起訴
+
+*2026-12-24 09:55｜林長順*
+
+（中央社記者 林長順 台北24日電）男子游智彬不滿媒體人李正皓、尚毅夫在電視節目中稱他是中國人無法參選民代等，提告誹謗等罪。北檢查出游智彬是中國人且確因在台設籍未滿10年無法取得參選資格，將李正皓2人不起訴處分。
+
+游智彬提告表示，尚毅夫於今年6月25日在李正皓主持的電視節目「新台派上線」中，稱他「就是中國人嘛」、「有中國籍應該當不了民意代表」等語，以此貶損他的人格及社會評價，因此提告尚毅夫、李正皓涉嫌違反公職人員選舉罷免法意圖使人不當選及刑法誹謗等罪。
+
+台北地檢署調查，根據游智彬個人戶籍資料及新聞報導，游智彬在中國福建省漳浦縣出生，於出生後依中華人民共和國國籍法規定取得中國國籍，並於民國114年參選時因未繳交喪失原籍證明一事經內政部移民署命補交。尚毅夫基於公開資訊在節目上發表游智彬為中國人之言論，並無不實。
+
+檢方查出，依台灣地區與大陸地區人民關係條例、公職人員選舉罷免法等相關規定，游智彬確因在台灣設有戶籍尚未滿10年而無法取得公職人員選舉的參選資格，所以尚毅夫提到游智彬有中國籍應該當不了民意代表等言論不構成誹謗。
+
+另外，李正皓僅為「新台派上線」的主持人，從未發表過本案言論，也無相關事證證明該發言是李正皓指使尚毅夫發表。檢察官認為李正皓、尚毅夫罪嫌不足，今天予以不起訴處分。（編輯：李錫璋）1151224
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：台灣地區與大陸地區人民關係條例、游智彬、李正皓、公職人員選舉罷免法
+
+
+---
+### 保障員警執勤安全　內政部推動3.0方案購置防護裝備
+
+*2026-12-24 09:45｜王承中*
+
+（中央社記者 王承中 、張璦台北24日電）林信吾殺警案二審改判無期徒刑引發議論，為強化員警防護，內政部長劉世芳今天表示，規劃經費新台幣12億4523萬元於2027年、2028年推動「精進員警執勤安全方案3.0」，購置防護型噴霧器、止血帶等個人裝備，強化個人防護、緊急救護及執勤蒐證能力。
+
+立法院內政委員會今天邀請內政部長，就「台灣高等法院台南分院112年度矚上重訴字第1號改判無期徒刑之判決對警察執法尊嚴及基層員警士氣之影響，暨員警生命安全保障機制與員額之策進作為」進行專題報告。
+
+劉世芳表示，對於判決結果，內政部深感遺憾，也理解家屬及基層員警難以接受的心情。內政部強烈支持檢察機關依法提起上訴，未來無論司法程序如何發展，內政部都會與家屬站在一起，絕不讓家屬單獨面對，並竭盡所能為殉職員警及家屬爭取應有的正義。
+
+劉世芳說，先前已表達內政部、警政署以及法務部的立場，除支持一定要上訴之外，未來如果要聘請律師，也已向家屬代表提到，聘請律師的費用全額支應，由警政署協助。
+
+劉世芳指出，希望未來法院在審理時，還是要秉持公正公平，除了依法以外，更要考慮到社會上對此事非常不同的看法，這樣才可以回應社會大眾的期待。
+
+媒體追問，支持上訴是否意味認為應判處死刑。劉世芳表示，司法院有其權責，她站在行政機關的立場回應，重申強烈支持上訴，現在也已經上訴，若有需要任何法律輔助，會協助家屬。
+
+劉世芳表示，這起案件發生後，內政部即持續精進各項員警執勤安全措施，從裝備提升、警械使用、教育訓練，及後續的心理諮商、訴訟輔助與照護及適時增補警察人力等6個面向，強化員警安全保障。
+
+劉世芳指出，內政部規劃經費12億4523萬元於2027年、2028年推動「精進員警執勤安全方案3.0」，購置防暴鋼叉、防護型噴霧器、止血帶、警棍（結合破窗器、警棍套）、警銬及微型攝影機等6項個人裝備，強化個人防護、緊急救護及執勤蒐證能力。
+
+劉世芳表示，警察工作除了面對身體上的危險，也承受相當大的心理壓力，尤其遭遇重大傷亡、暴力攻擊或司法訴訟時，更需要適當的心理支持。今年警政署編列心理諮商輔導預算500萬元，提供員警每年每人免費諮商6次；委外合作心理諮商機構也增加至182處，透過分區設點，提升服務量能。
+
+劉世芳指出，內政部為完善員警因公涉訟輔助制度，在現有公務人員因公涉訟輔助辦法輔助延聘律師費用基礎上，結合民間資源成立「警察人員因公涉訟審議委員會」，另設置24小時法律諮詢專線、各警察機關成立專屬律師團、提供心理諮商與輔導資源，強化職場支持系統等，以維護員警依法執行職務之權益，減輕因公涉訟員警身心壓力。（編輯：蘇龍麒）1151224
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：林信吾殺警案、立法院、警政署、劉世芳、台灣高等法院台南分院、內政部
 
 
 ---
@@ -82,7 +168,9 @@
 ---
 ### NASA「好奇號」寫下火星探測新紀錄　自拍照見證里程碑
 
-*2026-12-24 09:23｜劉文瑜*
+*2026-12-24 09:23｜更新：2026-12-24 09:55｜劉文瑜*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261224%2F960x1200_wmkn_460858636874_0.jpg&q=75"></div><p align="center"><em>NASA火星探測車「好奇號」23日打破火星地表任務運作時間最長紀錄。（圖取自x.com/NASAMars）</em></p>
 
 （中央社華盛頓23日綜合外電報導）美國國家航空暨太空總署（NASA）火星探測車「好奇號」（Curiosity）今天打破火星地表任務運作時間最長紀錄，為了紀念這項里程碑，它特地自拍了一張照片。
 
@@ -119,6 +207,42 @@ NASA JPL探測車操作員卡斯登（Joseph Carsten）說，探測車的自拍�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：美國國家航空暨太空總署
+
+
+---
+### 台股早盤漲逾700點　逼近38000點
+
+*2026-12-24 09:21｜更新：2026-12-24 09:41｜潘智義*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261224%2F2000x1361_wmky_41194061608973_202611240057000000.jpg&q=75"></div><p align="center"><em>台股24日早盤高點37990.76點，漲719.63點，逼近38000點，隨後呈震盪走勢。（中央社檔案照片）</em></p>
+
+（中央社記者台北24日電）與台股連動密切的美股費城半導體指數上漲1.75%，台積電ADR上揚0.8%，台指期夜盤漲798點，台股今天早盤高點37990.76點，漲719.63點，逼近38000點，隨後呈震盪走勢。
+
+9時7分左右，加權指數達37772.42點，漲501.29點，漲幅1.34%，成交金額新台幣752.47億元。
+
+台積電早盤達2110元，漲45元，聯發科漲115元至3625元，台達電達1040元，上揚50元；鴻海為221.5元，漲2元。（編輯：張均懋）1151224
+
+11月零售營收創高、餐飲轉負成長 經部：消費力道仍平穩
+
+長榮航擬斥資67億美元 增購16架波音787-9客機
+
+台指期夜盤漲近800點 投顧：台股跌勢止緩醞釀反彈
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：費城半導體指數、聯發科、台積電、台達電、台股、鴻海、早盤
 
 
 ---
@@ -162,9 +286,9 @@ NASA JPL探測車操作員卡斯登（Joseph Carsten）說，探測車的自拍�
 
 
 ---
-### 聯合國81年來首位女掌門　波拉德接棒救火從幕後走向台前
+### 聯合國81年來首位女掌門　波拉德任代理秘書長從幕後走向台前
 
-*2026-12-24 09:11｜更新：2026-12-24 09:38｜張茗喧*
+*2026-12-24 09:11｜更新：2026-12-24 09:45｜張茗喧*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261224%2F960x640_wmkn_195911061299_0.jpg&q=75"></div><p align="center"><em>聯合國大會23日通過任命資深聯合國官員波拉德暫代領導人職位。（路透社）</em></p>
 
@@ -269,34 +393,6 @@ NASA JPL探測車操作員卡斯登（Joseph Carsten）說，探測車的自拍�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：晶片、台積電、魏哲家、德州、亞利桑那州、川普
-
-
----
-### 新台幣開盤升2.6分　為33.07元
-
-*2026-12-24 09:08*
-
-（中央社台北24日電）台北外匯市場新台幣兌美元匯率今天以33.07元開盤，升2.6分。
-
-新台幣兌美元開盤交易區間為33.07元至33.135元。1151224
-
-AI利空頻傳台股重挫 新台幣逆勢收升2.4分
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：新台幣兌美元、美元、新台幣匯率、開盤、升值、台北外匯市場
 
 
 ---
@@ -608,40 +704,6 @@ AI利空頻傳台股重挫 新台幣逆勢收升2.4分
 
 
 ---
-### 蕭副總統與中山女高學生談戰貓外交　勉勇敢走向世界
-
-*2026-12-23 20:30｜更新：2026-12-23 21:00｜葉素萍*
-
-（中央社記者 葉素萍 台北23日電）副總統蕭美琴今天在總統府接受中山女高學生課程訪談，分享女性領導者走進國際權力場域的經歷及「戰貓外交」精神。她勉勵學生對自己、對台灣有信心，勇敢追尋理想，用自己的方式走向世界，讓世界聽見更多來自台灣的聲音。
-
-蕭副總統晚間透過臉書表示，最近有許多與學生互動的機會，今天在總統府接受中山女高學生的課程訪談，學生對於女性領導者如何走進國際權力場域很感興趣，她也透過自身經歷，與學生分享「戰貓外交」的精神。
-
-蕭副總統提到，與學生結緣的過程相當奇妙。不久前，其中一名學生獨自從北部趕到苗栗，想參加苗栗縣議員陳品安的女力之夜領取戰貓飄帶，結果限量飄帶剛好發完，她在社群平台Threads看到這名學生的文章，便請助理寄送飄帶，學生後來來信道謝，也因此搭起邀訪的橋樑。
-
-蕭副總統說，年紀輕輕就有這樣的熱情與行動力，相信學生未來一定會比她更厲害。
-
-她也鼓勵學生，要對自己、對台灣有信心，台灣人的良善與勤奮，是國際上獨一無二的珍貴特質，期待學生勇敢追尋理想，用自己的方式走向世界，也讓世界聽見更多來自台灣的聲音。（編輯：王揚宇）1151223
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：蕭美琴、中山女高
-
-
----
 ### 中企大規模採購輝達禁售晶片　公開文件揭3年達5億美元
 
 *2026-12-24 08:59｜更新：2026-12-24 09:38｜陳昱婷*
@@ -931,48 +993,6 @@ CBS新聞檢視資料後發現，2023年至2026年8月間，在上海、深圳�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：教宗良十四世、普丁、澤倫斯基、紅十字國際委員會、烏克蘭、俄羅斯、俄烏戰爭、川普
-
-
----
-### 美財長：美中同意貿易休戰延長至明年7月10日
-
-*2026-12-24 06:10｜更新：2026-12-24 06:34｜侯姿瑩*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F800x600_wmkn_902628202929_0.jpg&q=75"></div><p align="center"><em>美國財政部長貝森特23日宣布，美中同意貿易休戰將延長6個月至明年7月10日，「這避免對經濟造成不必要的干擾」。（示意圖／shutterstock圖庫）</em></p>
-
-（中央社記者 侯姿瑩 華盛頓23日專電）美國總統川普與中國國家主席習近平上週進行今年第4度雙邊會晤後，美國財政部長貝森特今天宣布，美中同意貿易休戰將延長6個月至明年7月10日，「這避免對經濟造成不必要的干擾」。
-
-貝森特（Scott Bessent）今天在X平台發布和美國貿易代表葛里爾（Jamieson Greer）的共同聲明指出，「美中關係正處於前所未有的最佳狀態」。川普（Donald Trump）和習近平「透過相互尊重，駕馭變動的局勢，雙邊關係中增加的互惠性，促進美國的繁榮」。
-
-聲明指出，基於這項進展，美中雙方今天同意將釜山協議延長6個月至2027年7月10日。「這避免對經濟造成不必要的干擾，同時我們加緊努力重振關鍵產業」。
-
-聲明提及，「我們的首要任務一直是美國的安全、供應鏈韌性及國民的經濟繁榮，而這些目標由確保美中關係的戰略穩定、平衡與公平來推動」。美國將繼續與中方合作，建立一種能將更多生產帶回美國、同時捍衛美國國安的貿易關係。
-
-川普去年10月在韓國釜山與習近平會晤，兩國同意貿易休戰至今年11月10日。美中雙方今年9月同意將貿易休戰期延長2個月至2027年1月10日，如今將再延長6個月。
-
-美媒報導，作為美中現行貿易休戰協議的一部分，美國先前已同意不對中國實施新的科技管制，以換取中國不封鎖稀土元素的出口，這些元素對許多製造業都至關重要。
-
-不過，本週稍早，美國國會參眾兩院通過攸關人工智慧（AI）研發所需半導體晶片的出口管制包裹法案，川普目前尚未簽署這項法案。
-
-這項法案將禁止美國或其盟友向中國出口多種類型的半導體製造設備與材料。中國在法案通過後揚言採取反制措施。（編輯：陳正健）1151224
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：貿易、葛里爾、貝森特、人工智慧、美國、美中、習近平、川普、中國
 
 
 ---
@@ -1353,6 +1373,34 @@ CBS新聞檢視資料後發現，2023年至2026年8月間，在上海、深圳�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：台灣金融服務業聯合總會、林衍茂、壽險公會、國泰金、國泰人壽、彭金隆、產險公會、金管會、李長庚
+
+
+---
+### 新台幣開盤升2.6分　為33.07元
+
+*2026-12-24 09:08*
+
+（中央社台北24日電）台北外匯市場新台幣兌美元匯率今天以33.07元開盤，升2.6分。
+
+新台幣兌美元開盤交易區間為33.07元至33.135元。1151224
+
+AI利空頻傳台股重挫 新台幣逆勢收升2.4分
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：新台幣兌美元、美元、新台幣匯率、開盤、升值、台北外匯市場
 
 
 ---
@@ -1969,41 +2017,3 @@ OpenAI將這項非預期的活動歸因於一名員工設定系統有誤，讓�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：Anthropic、人工智慧、AI
-
-
----
-### Meta：有惡意程式鎖定舊版iOS　籲iPhone用戶速更新
-
-*2026-12-23 12:17｜更新：2026-12-23 15:41｜吳家豪*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F960x630_wmkn_99696459133_0.jpg&q=75"></div><p align="center"><em>Meta企業標誌。（路透社）</em></p>
-
-（中央社記者 吳家豪 台北23日電）Meta安全團隊偵測發現，有人利用惡意程式攻擊有安全漏洞、使用舊版iOS系統的iPhone，這並非Instagram或Facebook（臉書）的安全漏洞；使用者只要瀏覽受感染的網站，即使沒有下載或點選任何內容，裝置也可能遭到入侵。
-
-Meta今天發布新聞稿指出，攻擊者可能因此接管裝置上的任何App，包括Instagram與Facebook。Meta呼籲iPhone使用者立即前往「設定」頁面中「一般」的「軟體更新」，安裝最新版iOS。
-
-為了保護使用者，Meta同步採取以下措施。首先是發送安全警示，通知可能仍在使用舊版iOS的使用者，提醒更新iPhone；其次是要求更新後再登入，若偵測到這款惡意程式造成的入侵跡象，Meta會讓使用者登出Instagram與Facebook，要求先更新iOS，再重新登入。
-
-Meta表示，更新後需開啟Facebook、Instagram或Threads App，並嘗試再次登入，系統可能會要求按照畫面上的步驟操作，確保帳號的安全性。若仍無法登入且認為自己的Facebook或Instagram帳號遭盜用，可前往https://www.facebook.com/hacked網站或https://www.instagram.com/hacked尋求協助。
-
-Meta提醒，僅更新Facebook、Instagram與Threads App無法解決此問題，因為這並非Instagram或Facebook的安全漏洞，需要更新裝置上的iOS。（編輯：張均懋）1151223
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1200x900_wmkn_0_C20261223003007.jpg&q=75"></div><p align="center"><em>Meta安全團隊偵測發現，有人利用惡意程式攻擊有安全漏洞的舊版iOS系統，因此向可能受影響的iPhone使用者發送安全警示，提醒安裝最新版iOS，以免個人檔案與私人訊息遭駭客竊取。（Meta提供）中央社記者吳家豪台北傳真 115年12月23日</em></p>
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：Threads、iPhone、Meta、iOS、Instagram、Facebook

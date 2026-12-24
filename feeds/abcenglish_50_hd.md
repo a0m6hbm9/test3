@@ -1,3 +1,33 @@
+### Patient data stolen from University of Melbourne dental clinic
+
+*2026-12-24 02:03｜Nicole Asher*
+
+The University of Melbourne says the Melbourne Dental Clinic data breach was not a cyber attack, but caused by two former employees.
+
+標籤：Cyber Security、Universities
+
+
+---
+### US says trade truce with China extended for six months
+
+*2026-12-24 01:50｜Jason Fang*
+
+The apparent agreement comes about a week after Donald Trump and Xi Jinping met on the sidelines of the G20 summit in Miami.
+
+標籤：Trade Agreements、Tariffs
+
+
+---
+### Unconventional request tops Christmas list for station kids
+
+*2026-12-24 01:44｜Nikki Bailey*
+
+While children across Australia wake up to toys this Christmas, three sisters from a cattle station in WA's remote Pilbara have given Santa the tough ask of bringing them some rain.
+
+標籤：Christmas、Rural and Remote Communities、Human Interest
+
+
+---
 ### Man linked to Isla Bell's death pleads guilty to charges
 
 *2026-12-24 01:37｜Mikaela Ortolan*
@@ -14,7 +44,7 @@ Marat Ganiev, 55, has pleaded guilty to charges relating to the death of 19-year
 
 Authorities say six homes have been impacted by two grassfires that swept through communities south of Ballarat this week.
 
-標籤：Bushfires、Disaster and Emergency Response
+標籤：Bushfires、Disaster and Emergency Response、Public Emergencies
 
 
 ---
@@ -38,13 +68,13 @@ Sassy and sardonic, documentary filmmaker John Wilson's The History of Concrete 
 
 
 ---
-### Breaking: Victorian Coalition's adult crime, adult time laws pass parliament
+### Victorian government passes adult crime legislation during Christmas Eve sitting
 
 *2026-12-24 00:40｜Ethan White*
 
 The Victorian government's much-anticipated youth justice law changes have passed, increasing the number of offences where juveniles can be tried as adults.
 
-標籤：State and Territory Parliament
+標籤：State and Territory Parliament、Laws
 
 
 ---
@@ -80,7 +110,7 @@ Victoria's State Emergency Service has received more than 500 requests for assis
 ---
 ### WA road toll reaches 200 after three people killed in one day
 
-*2026-12-24 00:12*
+*2026-12-24 00:12｜Will Corbett and Andrew Chounding*
 
 Fatal crashes in Perth and the Wheatbelt see Western Australia record its 200th road death for the year, the first time the grim milestone has been reached in almost two decades.
 
@@ -215,33 +245,3 @@ Victoria's new government is set to privatise Melbourne's sewerage network to pa
 The Aussie share market opens higher in morning trading following strong results on Wall Street. Follow the day's events and insights from our business reporters on the ABC News live markets blog.
 
 標籤：Stock Market、Financial Markets、Currency、Company News、Business, Economics and Finance、Economic Trends and Indicators、Cryptocurrency
-
-
----
-### Ronaldo penalty helps Postecoglou win another trophy
-
-*2026-12-23 20:42*
-
-Australian manager Ange Postecoglou wins his first trophy in Saudi Arabia as Al Nassr claims the Saudi Super Cup.
-
-標籤：Soccer、Sport
-
-
----
-### Remote NT town rallies to secure food supply as supermarket prepares to exit
-
-*2026-12-23 20:36｜Tilda Colling*
-
-As the looming closure of East Arnhem Land's main supermarket raises food security fears in the region, some residents are starting local farms to help plug supply-chain gaps.
-
-標籤：Rural and Remote Communities、Local Food Systems、Supermarkets、Cost of Living、Indigenous Australians
-
-
----
-### Steve Smith signs deal worth reported $1.1m in Pakistan Super League
-
-*2026-12-23 20:26*
-
-Pakistan Super League franchise Multan Sultans have announced the retention of Australian batter Steve Smith, making him their third direct signing ahead of the 2027 season.
-
-標籤：Cricket、Sport

@@ -34,7 +34,7 @@ PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”，树立移�
 ---
 ### 卡立诺丁明日提呈辞职信·辞去防长职及拒副揆献议
 
-*2026-12-23 17:11｜BERNAMA*
+*2026-12-24 09:50｜BERNAMA*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Faa370cdef296b7ce00e3eeb1fbab8a9f6b2b830deb816&q=75"></div>
 
@@ -152,19 +152,11 @@ redBus首席商务官克里斯南拉马斯瓦米指出，过往出行趋势显�
 ---
 ### 苏海利民事诉讼案：地庭2月12日审裁两项申请
 
-*2026-12-23 15:25*
+*2026-12-23 15:25｜BERNAMA*
 
-|
+苏海利民事诉讼案：地庭2月12日审裁
 
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 1: BERNAMA</em></p>
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 3: BERNAMA</em></p>
-
-普通新闻
-
-23/12/2026 03:25 PM
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F03e560642ccc11ea55187c6cb05131456b2b76ea50a0e&q=75"></div><p align="center"><em>Image 4</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F03e560642ccc11ea55187c6cb05131456b2b76ea50a0e&q=75"></div>
 
 （雪邦23日马新社讯）地庭今天择定于明年2月12日，聆审及裁决边境管制与保护机构（AKPS）前总监拿督斯里苏海利针对两名警员对他入禀的民事诉讼，所提出的两项申请。
 
@@ -194,7 +186,7 @@ redBus首席商务官克里斯南拉马斯瓦米指出，过往出行趋势显�
 
 此前，这两名警员的代表律师卡马希山说，随着苏海利于10月21日在刑事法典第323条文（蓄意伤人）之下被控，他们入禀民事诉讼。
 
-KEYWORDS
+標籤：苏海利民事诉讼案：地庭2月12日审裁两项申请、news malaysia
 
 
 ---
@@ -294,6 +286,32 @@ KEYWORDS
 
 
 ---
+### 东铁学校假期及新年增16班次·EOSB：额外提供6800个座位
+
+*2026-12-23 18:20｜BERNAMA*
+
+东铁学校假期及新年增16班次·EOSB：额
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4b95590f4508c9db8e696f1b95c11e7c6b2b41eda511a&q=75"></div>
+
+（吉隆坡23日马新社讯）东海岸铁路（ECRL）营运私人有限公司（EOSB）将增开16个班次，提供6800个座位，以满足学校假期及2027年新年期间增加的出行需求。
+
+EOSB发文告指出，这些增开服务将于12月24日，以及12月28日至31日运行。
+
+“有关列车服务涵盖哥打峇鲁至苏丹阿末沙城（KotaSAS），以及哥打峇鲁至鹅唛的路线。”
+
+12月24日将增开2趟列车，分别是K21列车（哥打峇鲁至苏丹阿末沙城）及K22列车（苏丹阿末沙城至哥打峇鲁）；12月28日则增开3趟列车，包括上述两趟列车，以及M312列车（鹅唛至哥打峇鲁）。
+
+此外，12月29日和30日每天增开趟列车，包括K21及K22列车，以及M311列车（哥打峇鲁至鹅唛）和M312列车；12月31日则增开3趟列车，包括K21及K22列车，以及M311列车。
+
+“所有增开列车服务的车票将于今日中午12时起开售，公众可通过东铁官网www.ecrl.com.my，以及各东铁车站的售票柜台购票。”
+
+当局建议民众提早规划行程及购票，以确保假期期间出行顺畅。
+
+標籤：东铁学校假期及新年增16班次·EOSB：额外提供6800个座位、news malaysia
+
+
+---
 ### 居銮监狱采购涉及围标·6企业遭MyCC开罚136万
 
 *2026-12-23 11:08｜BERNAMA*
@@ -390,21 +408,9 @@ PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”，树立移�
 ---
 ### 反贪会明年锁定高贪污风险领域·阿都哈林：提升调查与执法能力
 
-*2026-12-23 14:44*
+*2026-12-23 14:44｜BERNAMA*
 
-|
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 1: BERNAMA</em></p>
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 3: BERNAMA</em></p>
-
-普通新闻
-
-23/12/2026 02:44 PM
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F9fbb70d95789b0c54e9fb699e65cd69d6b2b6dbd71734&q=75"></div><p align="center"><em>Image 4</em></p>
-
-取自反贪会面子书
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F9fbb70d95789b0c54e9fb699e65cd69d6b2b6dbd71734&q=75"></div>
 
 （布城23日马新社讯）大马反贪污委员会将把资源与专业集中在高贪污风险领域，尤其是涉及公共利益的领域，作为该机构明年的战略重点。
 
@@ -420,7 +426,7 @@ PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”，树立移�
 
 他补充，必须关注关键领域的后备官员培养，以确保反贪会专业能力得以传承与延续。
 
-KEYWORDS
+標籤：反贪会明年锁定高贪污风险领域·阿都哈林：提升调查与执法能力、news malaysia
 
 
 ---
@@ -544,13 +550,31 @@ KEYWORDS
 ---
 ### 旺罗斯迪辞去MPUPK特别顾问职
 
-*2026-12-22 18:00*
+*2026-12-22 18:00｜BERNAMA*
 
-|
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd0ba9ab0005e4326a3503077c40c0a1e6b2a059e57360&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 1: BERNAMA</em></p>
+（北根22日马新社讯）彭亨州务大臣拿督斯里旺罗斯迪宣布辞去全国企业家与中小微型企业发展理事会（MPUPK）特别顾问职，即日起生效。
 
-<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 3: BERNAMA</em></p>
+他说，这项决定是在昨晚于首都举行的巫统最高理事会会议后作出的。
+
+“我将辞去MPUPK特别顾问职，即日起生效。我已经签署辞职信。”
+
+他今日出席彭亨东南部人民土地计划（STR）参与者地契移交仪式后，向记者这么说。
+
+旺罗斯迪是于2025年4月11日受委为MPUPK特别顾问。
+
+巫统主席拿督斯里阿末扎希博士昨晚指出，巫统最高理事会会议一致拒绝接受任何内阁职位委任，包括副首相职、部长及副部长，以及任何政治委任职位。
+
+RelatedNews Recommended
+
+反贪会与半岛森林局加强合作 · 遏制森林资源管理纰漏和贪污
+
+辞职部长可进办公室收拾物品·首相署：须遵守安全管控程序
+
+甲首长：与联邦政府关系良好 · 政治分歧不应影响履行职责
+
+標籤：旺罗斯迪辞去MPUPK特别顾问职、news malaysia
 
 
 ---
@@ -684,7 +708,7 @@ SOURCE: YYForce Inc.
 ---
 ### 槟城接获179宗汽油质量投诉·内贸部：仅1样本含水量超标
 
-*2026-12-23 13:10｜BERNAMA*
+*2026-12-24 09:52｜BERNAMA*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6113c9c8044cc6857769787507b587776249621d365b2&q=75"></div>
 
@@ -716,13 +740,45 @@ SOURCE: YYForce Inc.
 ---
 ### 逾213亿令吉多缴税款已退还 · 允商家更新电子发票资料免罚
 
-*2026-12-21 20:38*
+*2026-12-21 20:38｜BERNAMA*
 
-|
+逾213亿令吉多缴税款已退还 · 允商家
 
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 1: BERNAMA</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fad45d2e20a1416518da817e713455bf1671099ccbef20&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 3: BERNAMA</em></p>
+（吉隆坡21日马新社讯）国会上议院今日通过2026年税务征收、管理及执法措施法案，法案重点包括规定自明年1月1日起，境外电子商务平台须向内陆税收局注册，并开具电子发票（e-Invois）。
+
+财政部副部长刘镇东指出，该法案旨在解决针对境外电商平台供应商执法的限制，尤其是在获取交易资料、没有在马来西亚注册的实体或代表，以及跨境执法方面所面临的挑战。
+
+他也强调，开具电子发票的责任由平台供应商承担，而非商家，不过，商家仍要为交易资料是否准确、记账和申报收入负责。
+
+“此举可确保符合豁免资格的商家，尤其是中小微型企业，不会面对责任重叠或额外的合规负担，也能提高数码经济交易的透明度。”
+
+他今日在国会上议院会议，就该法案总结辩论时指出，年销售额或年收入低于300万令吉的商家，仍可享有电子发票豁免，但须符合条件规定。
+
+刘镇东说，政府也推出电子发票特别自愿申报计划（PKPS），发放至2027年12月31日，以允许平台供应商和商家更新交易资料，以及纠正电子发票开具方面的错误，而无需受到处罚。
+
+对于中小微企业对营运成本增加和合规负担的担忧，刘镇东说，政府愿意重新检讨向非居民服务供应商支付数码广告费用所涉及的预扣税政策，包括预扣税的征收范围、税率，以及更简化的合规机制。
+
+他说，为减轻中小微企业的合规负担，政府允许每笔交易不超过500令吉的小额预扣税，每6个月的预扣税集中一次缴。
+
+刘镇东说，截至2026年11月30日，政府已退还总额213亿4000万令吉的多缴税款，涉及371万宗纳税人退税个案。
+
+其中，69亿2000万令吉退还予350万名个人纳税人，另有140亿令吉退还予21万776家企业纳税人，包括中小微企业。
+
+截至今年9月30日，政府也针对延迟退税的情况，支付1亿900万令吉的赔偿金，涉及超过27万宗纳税人个案。
+
+他说，内陆税收局目前也正扩大低风险个案的自动化快速处理机制，无需经过冗长的人工文件审核程序，以加快将多缴税款退还至纳税人账户。
+
+刘镇东说，政府也致力于确保定期向退税基金注入充足拨款，并优先处理中小微企业的退税申请。
+
+此外，他说，政府也理解中小微企业对缴付CP204预估税款可能影响企业现金流的担忧，因此，从2024课税年起，企业获准在计税基期内的第6、第9及第11个月，按当前财务能力和表现修订年度预估税额。
+
+谈及税务申报义务的执法工作，刘镇东指出，将罚款额定在2万至10万令吉，旨在加强税务合规和透明度。
+
+他说，有关法案的修正本质上属于行政与执法层面的调整，并非推介新税或提高税率。
+
+標籤：逾213亿令吉多缴税款已退还 · 允商家更新电子发票资料免罚、news malaysia
 
 
 ---
@@ -858,13 +914,31 @@ SOURCE: YYForce Inc.
 ---
 ### 安华：年拨10亿仍不足应付债务 · 联土局完整报告料明年初呈内阁
 
-*2026-12-17 14:44*
+*2026-12-17 14:44｜BERNAMA*
 
-|
+安华：年拨10亿仍不足应付债务 · 联
 
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 1: BERNAMA</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F21edde5231f35db2a111cfd253b88854649baaf0c92ce&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Image 3: BERNAMA</em></p>
+（莎阿南17日马新社讯）联邦土地发展局2025至2030年发展方向战略计划特别委员会（HTF30特委会）的完整报告，预计于明年初提呈内阁，内容涵盖研究成果和改善建议。
+
+首相拿督斯里安华说，昨日提呈内阁特委会初步报告显示，政府每年拨款近10亿令吉，仍不足以应付联土局的债务。
+
+“我们每年批准近10亿令吉的拨款，但联土局管理层和特工队却告知，10亿令吉还不足够。如果不拨款，联土局就会垮掉。
+
+“这就是我所说的治理、管理和廉正问题。”
+
+安华今日在配合2026年全国公共服务改革大会举行的“安华与公务员交流会”上这么说。
+
+尽管如此，他说，他昨天向内阁提呈特委会初步报告，还不是完整报告，完整报告将在明年初提呈。
+
+“昨天，我在内阁会议上先概述初步框架，完整报告将在之后提呈。”
+
+首相坦言，我国公共服务体系并不完善，因此，自他执政4年以来，政府已检讨多项服务制度，以完善整体架构，包括退休制度，以及调整护士等特定群体的津贴。
+
+不过，他说，若有需要进一步关注的具体诉求，可在今日的大会上提出，以便带到明日的公共服务局委员会会议上讨论。
+
+標籤：安华：年拨10亿仍不足应付债务 · 联土局完整报告料明年初呈内阁、news malaysia
 
 
 ---
