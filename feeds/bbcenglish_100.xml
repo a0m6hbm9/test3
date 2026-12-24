@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-24T19:53:56+00:00</updated>
+  <updated>2026-12-24T19:16:27+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -21,14 +21,14 @@
     <published>2026-12-24T17:14:35+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/c37004k7zk2ro</id>
-    <title>Watch: Ceasefire brings uneasy Christmas calm for Ukrainians</title>
-    <updated>2026-12-24T19:53:56+00:00</updated>
-    <content type="html"><![CDATA[<p>A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.
+    <id>https://www.bbc.co.uk/news/videos/c8e33y26x5ezo</id>
+    <title>Watch: 'We wish it could last longer' - Ukrainians enjoy calm during ceasefire</title>
+    <updated>2026-12-24T12:22:55+00:00</updated>
+    <content type="html"><![CDATA[<p>Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/c37004k7zk2ro"/>
-    <summary>A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.</summary>
-    <published>2026-12-24T19:53:56+00:00</published>
+    <link href="https://www.bbc.co.uk/news/videos/c8e33y26x5ezo"/>
+    <summary>Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.</summary>
+    <published>2026-12-24T12:22:55+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o</id>
@@ -71,16 +71,14 @@
     <published>2026-12-24T17:33:06+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/weather/articles/c6eqqngr533po</id>
-    <title>Warning for Christmas Day swims as large waves and high tides forecast</title>
-    <updated>2026-12-24T18:10:35+00:00</updated>
-    <content type="html"><![CDATA[<p>The RNLI has issued a warning to swimmers, with potentially difficult conditions expected for some of this year's organised festive swims. 
-Many people take to the waters in mass organised swims.
+    <id>https://www.bbc.co.uk/weather/articles/cknvvj7e4g8jo</id>
+    <title>Exceptionally mild Christmas puts century-old record at risk</title>
+    <updated>2026-12-24T13:22:02+00:00</updated>
+    <content type="html"><![CDATA[<p>Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/weather/articles/c6eqqngr533po"/>
-    <summary>The RNLI has issued a warning to swimmers, with potentially difficult conditions expected for some of this year's organised festive swims. 
-Many people take to the waters in mass organised swims.</summary>
-    <published>2026-12-24T18:10:35+00:00</published>
+    <link href="https://www.bbc.co.uk/weather/articles/cknvvj7e4g8jo"/>
+    <summary>Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.</summary>
+    <published>2026-12-24T13:22:02+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c39wwrknqlg8o</id>
@@ -123,14 +121,14 @@ Many people take to the waters in mass organised swims.</summary>
     <published>2026-12-24T14:22:48+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o</id>
-    <title>Where's Santa? Follow his sleigh with US military's annual tracker</title>
-    <updated>2026-12-24T18:08:52+00:00</updated>
-    <content type="html"><![CDATA[<p>The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.
+    <id>https://www.bbc.co.uk/news/articles/c3177gj5471ro</id>
+    <title>The snow art Christmas scenes that have taken over part of Glasgow</title>
+    <updated>2026-12-24T06:04:42+00:00</updated>
+    <content type="html"><![CDATA[<p>Lisa Good has created snow art for the windows of more than two dozen shops and homes.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o"/>
-    <summary>The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.</summary>
-    <published>2026-12-24T18:08:52+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c3177gj5471ro"/>
+    <summary>Lisa Good has created snow art for the windows of more than two dozen shops and homes.</summary>
+    <published>2026-12-24T06:04:42+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/crz66w6djndjo</id>
@@ -153,14 +151,14 @@ Many people take to the waters in mass organised swims.</summary>
     <published>2026-12-24T06:27:38+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c3x22ller1dno</id>
-    <title>Why the King's Christmas message is coming from Highgrove this year</title>
-    <updated>2026-12-23T22:00:01+00:00</updated>
-    <content type="html"><![CDATA[<p>The contents of the King's message is being kept under wraps, but the Hawkstone Farmers Choir are set to appear.
+    <id>https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o</id>
+    <title>Where's Santa? Follow his sleigh with US military's annual tracker</title>
+    <updated>2026-12-24T18:08:52+00:00</updated>
+    <content type="html"><![CDATA[<p>The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c3x22ller1dno"/>
-    <summary>The contents of the King's message is being kept under wraps, but the Hawkstone Farmers Choir are set to appear.</summary>
-    <published>2026-12-23T22:00:01+00:00</published>
+    <link href="https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o"/>
+    <summary>The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.</summary>
+    <published>2026-12-24T18:08:52+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c5744lpv293jo</id>
@@ -173,14 +171,14 @@ Many people take to the waters in mass organised swims.</summary>
     <published>2026-12-24T06:01:20+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c3x22lpx1v9do</id>
-    <title>Smithfield Market holds Christmas Eve meat auction</title>
-    <updated>2026-12-24T15:56:56+00:00</updated>
-    <content type="html"><![CDATA[<p>The traditional meat auction draws hundreds of people every year hoping to bag a bargain cut.
+    <id>https://www.bbc.co.uk/news/articles/c3x22ller1dno</id>
+    <title>Why the King's Christmas message is coming from Highgrove this year</title>
+    <updated>2026-12-23T22:00:01+00:00</updated>
+    <content type="html"><![CDATA[<p>The contents of the King's message is being kept under wraps, but the Hawkstone Farmers Choir are set to appear.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c3x22lpx1v9do"/>
-    <summary>The traditional meat auction draws hundreds of people every year hoping to bag a bargain cut.</summary>
-    <published>2026-12-24T15:56:56+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c3x22ller1dno"/>
+    <summary>The contents of the King's message is being kept under wraps, but the Hawkstone Farmers Choir are set to appear.</summary>
+    <published>2026-12-23T22:00:01+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo</id>
@@ -191,26 +189,6 @@ Many people take to the waters in mass organised swims.</summary>
     <link href="https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo"/>
     <summary>December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.</summary>
     <published>2026-12-24T02:24:17+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/weather/articles/cknvvj7e4g8jo</id>
-    <title>UK could see one of its warmest Christmas Days on record</title>
-    <updated>2026-12-24T13:22:02+00:00</updated>
-    <content type="html"><![CDATA[<p>Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/weather/articles/cknvvj7e4g8jo"/>
-    <summary>Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.</summary>
-    <published>2026-12-24T13:22:02+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6200j57zdqxo</id>
-    <title>One in four Church of England senior bishop posts vacant at Christmas</title>
-    <updated>2026-12-24T06:00:04+00:00</updated>
-    <content type="html"><![CDATA[<p>The Church is facing accusations that the appointment system is gridlocked by political differences.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6200j57zdqxo"/>
-    <summary>The Church is facing accusations that the appointment system is gridlocked by political differences.</summary>
-    <published>2026-12-24T06:00:04+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo</id>
@@ -243,16 +221,6 @@ Many people take to the waters in mass organised swims.</summary>
     <published>2026-12-24T17:53:39+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo</id>
-    <title>Musicians' emotional tribute to Glen Hansard at Christmas Eve busk</title>
-    <updated>2026-12-24T18:44:18+00:00</updated>
-    <content type="html"><![CDATA[<p>The Irish singer and actor, who died in a crash in July, organised a charity fundraiser every year.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo"/>
-    <summary>The Irish singer and actor, who died in a crash in July, organised a charity fundraiser every year.</summary>
-    <published>2026-12-24T18:44:18+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c65yyrjn18vno</id>
     <title>Belgium's king uses Christmas message to call for end to political crisis</title>
     <updated>2026-12-24T16:58:08+00:00</updated>
@@ -263,16 +231,6 @@ Many people take to the waters in mass organised swims.</summary>
     <published>2026-12-24T16:58:08+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmd66vw04228o</id>
-    <title>Man arrested after teenager found fatally stabbed at car accident scene</title>
-    <updated>2026-12-24T16:28:41+00:00</updated>
-    <content type="html"><![CDATA[<p>Police and the London Ambulance Service were called to reports of a car accident in Greenwich on Tuesday.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmd66vw04228o"/>
-    <summary>Police and the London Ambulance Service were called to reports of a car accident in Greenwich on Tuesday.</summary>
-    <published>2026-12-24T16:28:41+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/crpddvjpyx50o</id>
     <title>Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover</title>
     <updated>2026-12-24T15:28:06+00:00</updated>
@@ -281,6 +239,16 @@ Many people take to the waters in mass organised swims.</summary>
     <link href="https://www.bbc.co.uk/news/articles/crpddvjpyx50o"/>
     <summary>Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.</summary>
     <published>2026-12-24T15:28:06+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6200j57zdqxo</id>
+    <title>One in four senior bishop posts vacant at Christmas</title>
+    <updated>2026-12-24T06:00:04+00:00</updated>
+    <content type="html"><![CDATA[<p>The Church is facing accusations that the appointment system is gridlocked by political differences.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6200j57zdqxo"/>
+    <summary>The Church is facing accusations that the appointment system is gridlocked by political differences.</summary>
+    <published>2026-12-24T06:00:04+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo</id>

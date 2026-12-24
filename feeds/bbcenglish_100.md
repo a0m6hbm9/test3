@@ -6,11 +6,11 @@ The Ukrainian leader said the situation was "calm in most sectors" while his Rus
 
 
 ---
-### Watch: Ceasefire brings uneasy Christmas calm for Ukrainians
+### Watch: 'We wish it could last longer' - Ukrainians enjoy calm during ceasefire
 
-*2026-12-24 19:53*
+*2026-12-24 12:22*
 
-A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.
+Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.
 
 
 ---
@@ -46,11 +46,11 @@ Australians shared footage of the summer snowfall in the Snowy Mountains, home t
 
 
 ---
-### Warning for Christmas Day swims as large waves and high tides forecast
+### Exceptionally mild Christmas puts century-old record at risk
 
-*2026-12-24 18:10*
+*2026-12-24 13:22*
 
-The RNLI has issued a warning to swimmers, with potentially difficult conditions expected for some of this year's organised festive swims. Many people take to the waters in mass organised swims.
+Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.
 
 
 ---
@@ -86,11 +86,11 @@ The stars, resembling coloured, twinkling ornaments, were detected shining throu
 
 
 ---
-### Where's Santa? Follow his sleigh with US military's annual tracker
+### The snow art Christmas scenes that have taken over part of Glasgow
 
-*2026-12-24 18:08*
+*2026-12-24 06:04*
 
-The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.
+Lisa Good has created snow art for the windows of more than two dozen shops and homes.
 
 
 ---
@@ -110,11 +110,11 @@ All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas cross
 
 
 ---
-### Why the King's Christmas message is coming from Highgrove this year
+### Where's Santa? Follow his sleigh with US military's annual tracker
 
-*2026-12-23 22:00*
+*2026-12-24 18:08*
 
-The contents of the King's message is being kept under wraps, but the Hawkstone Farmers Choir are set to appear.
+The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.
 
 
 ---
@@ -126,11 +126,11 @@ Restoration work at one of Christianity's holiest sites is expected to be comple
 
 
 ---
-### Smithfield Market holds Christmas Eve meat auction
+### Why the King's Christmas message is coming from Highgrove this year
 
-*2026-12-24 15:56*
+*2026-12-23 22:00*
 
-The traditional meat auction draws hundreds of people every year hoping to bag a bargain cut.
+The contents of the King's message is being kept under wraps, but the Hawkstone Farmers Choir are set to appear.
 
 
 ---
@@ -139,22 +139,6 @@ The traditional meat auction draws hundreds of people every year hoping to bag a
 *2026-12-24 02:24*
 
 December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.
-
-
----
-### UK could see one of its warmest Christmas Days on record
-
-*2026-12-24 13:22*
-
-Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.
-
-
----
-### One in four Church of England senior bishop posts vacant at Christmas
-
-*2026-12-24 06:00*
-
-The Church is facing accusations that the appointment system is gridlocked by political differences.
 
 
 ---
@@ -182,14 +166,6 @@ The day of industrial action by the TSSA union would have affected services on t
 
 
 ---
-### Musicians' emotional tribute to Glen Hansard at Christmas Eve busk
-
-*2026-12-24 18:44*
-
-The Irish singer and actor, who died in a crash in July, organised a charity fundraiser every year.
-
-
----
 ### Belgium's king uses Christmas message to call for end to political crisis
 
 *2026-12-24 16:58*
@@ -198,19 +174,19 @@ King Philippe accuses "partisan interests" of prevailing over "the common good" 
 
 
 ---
-### Man arrested after teenager found fatally stabbed at car accident scene
-
-*2026-12-24 16:28*
-
-Police and the London Ambulance Service were called to reports of a car accident in Greenwich on Tuesday.
-
-
----
 ### Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover
 
 *2026-12-24 15:28*
 
 Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.
+
+
+---
+### One in four senior bishop posts vacant at Christmas
+
+*2026-12-24 06:00*
+
+The Church is facing accusations that the appointment system is gridlocked by political differences.
 
 
 ---

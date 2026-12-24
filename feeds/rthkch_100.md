@@ -1,8 +1,16 @@
+### 剛果民主共和國暴雨成災造成過百人遇難
+
+*2026-12-25 04:17*
+
+剛果民主共和國首都金沙薩近日因強降雨引發洪災，已造成最少115人死亡。 金沙薩省省長本巴說災情仍在發展，相關數據只屬初步統計，又指建築物倒塌及洪水泛濫是今次災害損失嚴重的主要原因。 自當地過去的星期一起，金沙薩連續遭遇強降雨。在星期三晚，暴雨更導致多個社區的道路被淹浸，有車輛被洪水沖走，部分住宅入水。氣象部門指受厄爾尼諾氣候現象影響，金沙薩及剛果民主共和國南部地區的降雨量高於正常水平，情況可能持續至明年3月。
+
+
+---
 ### 特朗普稱出口管制法案或引發很多問題但會簽署成法
 
 *2026-12-25 02:39*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882776_1_20261225025114.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882776_1_20261225025114.jpg?w=800&ssl=1&quality=75"></div>
 
 特朗普指有關法案可能會引發許多問題，但他不會行使否決權。（路透社資料圖片）
 
@@ -14,7 +22,7 @@
 
 *2026-12-25 01:39*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882774_1_20261225024847.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882774_1_20261225024847.jpg?w=800&ssl=1&quality=75"></div>
 
 澤連斯基說自星期四停火以來，前線多地局勢平穩。（路透社資料圖片）
 
@@ -26,7 +34,7 @@
 
 *2026-12-25 01:30*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882773_1_20261225024645.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882773_1_20261225024645.jpg?w=800&ssl=1&quality=75"></div>
 
 俄方通報停火時間為莫斯科時間本月24日零時1分至26日零時1分。（路透社資料圖片）
 
@@ -38,7 +46,7 @@
 
 *2026-12-25 01:20*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882772_1_20261225024334.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882772_1_20261225024334.jpg?w=800&ssl=1&quality=75"></div>
 
 扎哈羅娃說俄方將繼續以政治和經濟手段，回應歐盟的不友好行為。（路透社資料圖片）
 
@@ -50,7 +58,7 @@
 
 *2026-12-25 01:15*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882771_1_20261225015516.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882771_1_20261225015516.jpg?w=800&ssl=1&quality=75"></div>
 
 聲明提醒公眾謹慎分享個人數據，警惕通過各類平台和手段非法獲取或濫用個人信息的行為。（法新社資料圖片）
 
@@ -62,7 +70,7 @@
 
 *2026-12-25 01:14*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882770_1_20261225015142.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882770_1_20261225015142.jpg?w=800&ssl=1&quality=75"></div>
 
 新加坡約110萬名居民的個人資料可能外洩。（法新社資料圖片）
 
@@ -74,7 +82,7 @@
 
 *2026-12-25 01:12*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882769_1_20261225014654.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882769_1_20261225014654.jpg?w=800&ssl=1&quality=75"></div>
 
 強風、大雪、結冰及低溫天氣導致當地大量樹木倒塌，電力設施受損。（法新社資料圖片）
 
@@ -1145,15 +1153,3 @@ C朗贏得職業生涯第38座冠軍獎盃。（路透社）
 毛焦爾證實財政部長告知他歐盟撥付的資金已匯入匈牙利賬戶。（路透社資料圖片）
 
 匈牙利傳媒引述歐盟委員會發表的聲明報道，歐盟委員會已向匈牙利，撥付90億8千萬歐元解凍資金，加上之前撥付的約9億2千萬歐元預付款，已累計向匈牙利撥付解凍資金約100億歐元。 匈牙利總理毛焦爾在社交媒體發文證實，財政部長安德拉什告知他，歐盟撥付的資金已匯入匈牙利賬戶。 歐盟委員會之前以法治及腐敗問題為由，在匈牙利前總理歐爾班政府執政期間凍結了這筆資金。匈牙利政府於本月17日發聲明說，經過數月談判及立法改革，歐盟委員會於11月底確認，匈牙利已滿足歐盟資金撥付所需127項條件中的126項。
-
-
----
-### 微短劇成為內地用戶規模增長最快互聯網應用　海外影響力續提升
-
-*2026-12-24 00:38*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882642_1_20261224005155.jpg&q=75"></div>
-
-依託人工智能，微短劇創作者可一站式完成字幕翻譯及配音等工作。（新華社資料圖片）
-
-微短劇在內地成為用戶規模增長最快的互聯網應用。 中國互聯網絡信息中心昨日在北京發表統計報告，顯示截至今年9月，中國微短劇用戶規模達7億7千萬人，較去年12月增長1億6百萬人。 報告又指今年1至9月，中國數碼文化娛樂用戶規模持續擴大，精品化轉型加快推進，海外影響力進一步提升。依託人工智能，微短劇創作者可一站式完成字幕翻譯及配音等工作，集中生成多語言版本同步上線。數據顯示，中國微短劇海外應用已突破300款。

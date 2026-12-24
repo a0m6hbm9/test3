@@ -1,8 +1,16 @@
+### 剛果民主共和國暴雨成災造成過百人遇難
+
+*2026-12-25 04:17*
+
+剛果民主共和國首都金沙薩近日因強降雨引發洪災，已造成最少115人死亡。 金沙薩省省長本巴說災情仍在發展，相關數據只屬初步統計，又指建築物倒塌及洪水泛濫是今次災害損失嚴重的主要原因。 自當地過去的星期一起，金沙薩連續遭遇強降雨。在星期三晚，暴雨更導致多個社區的道路被淹浸，有車輛被洪水沖走，部分住宅入水。氣象部門指受厄爾尼諾氣候現象影響，金沙薩及剛果民主共和國南部地區的降雨量高於正常水平，情況可能持續至明年3月。
+
+
+---
 ### 特朗普稱出口管制法案或引發很多問題但會簽署成法
 
 *2026-12-25 02:39*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882776_1_20261225025114.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882776_1_20261225025114.jpg?w=800&ssl=1&quality=75"></div>
 
 特朗普指有關法案可能會引發許多問題，但他不會行使否決權。（路透社資料圖片）
 
@@ -14,7 +22,7 @@
 
 *2026-12-25 01:39*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882774_1_20261225024847.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882774_1_20261225024847.jpg?w=800&ssl=1&quality=75"></div>
 
 澤連斯基說自星期四停火以來，前線多地局勢平穩。（路透社資料圖片）
 
@@ -26,7 +34,7 @@
 
 *2026-12-25 01:30*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882773_1_20261225024645.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882773_1_20261225024645.jpg?w=800&ssl=1&quality=75"></div>
 
 俄方通報停火時間為莫斯科時間本月24日零時1分至26日零時1分。（路透社資料圖片）
 
@@ -38,7 +46,7 @@
 
 *2026-12-25 01:20*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882772_1_20261225024334.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882772_1_20261225024334.jpg?w=800&ssl=1&quality=75"></div>
 
 扎哈羅娃說俄方將繼續以政治和經濟手段，回應歐盟的不友好行為。（路透社資料圖片）
 
@@ -50,7 +58,7 @@
 
 *2026-12-25 01:15*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882771_1_20261225015516.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882771_1_20261225015516.jpg?w=800&ssl=1&quality=75"></div>
 
 聲明提醒公眾謹慎分享個人數據，警惕通過各類平台和手段非法獲取或濫用個人信息的行為。（法新社資料圖片）
 
@@ -62,7 +70,7 @@
 
 *2026-12-25 01:14*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882770_1_20261225015142.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882770_1_20261225015142.jpg?w=800&ssl=1&quality=75"></div>
 
 新加坡約110萬名居民的個人資料可能外洩。（法新社資料圖片）
 
@@ -74,7 +82,7 @@
 
 *2026-12-25 01:12*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882769_1_20261225014654.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882769_1_20261225014654.jpg?w=800&ssl=1&quality=75"></div>
 
 強風、大雪、結冰及低溫天氣導致當地大量樹木倒塌，電力設施受損。（法新社資料圖片）
 
@@ -569,13 +577,3 @@ SpaceX首次承認，曾經在10月對烏克蘭使用星鏈衛星互聯網服務
 林子彬預計，沙田小瀝源學生宿舍用地估值約3.37億元，估計可吸引10個或以內的財團入標。（港台圖片）
 
 政府首次以賣地形式推出的學生宿舍用地今日起招標，地皮位於沙田小瀝源源順圍與源康街交界，預計可以提供約600個宿位，將於明年1月22日截標。綜合市場估值約3.4億至5.6億元，每呎樓面地價介乎約3000至5000元。 美聯測量師行董事林子彬表示，參考市區同類項目的買賣及成本，預計項目估值約3.37億元，因為項目屬長線收租投資，亦不能拆售，風險較高，地價會較一般住宅用地低。 他表示，地皮鄰近港鐵站和不少高等院校，方便往返大學站及九龍塘，加上地價門檻低，整體開發成本或少於10億元，估計可吸引10個或以內的財團入標。 林子彬指，投資者或基金首選收購酒店改裝為學生宿舍，因為間隔與宿舍要求接近，可較快開業；改裝商廈涉及的工序及成本較高，動輒需時約2年重建。他認為，全新推出的學生宿舍地皮，優勢在於設計可配合標準，亦較具成本效益，隨著市場上整幢酒店的供應相對減少，相信項目仍具備一定吸引力。
-
-
----
-### 海關在葵涌及天水圍物流倉檢1500萬支私煙　市值6750萬元
-
-*2026-12-24 15:04*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882716_1_20261224150802.jpg&q=60"></div><p align="center"><em>海關檢獲的懷疑私煙。（政府新聞處）</em></p>
-
-海關於本月18日在葵涌及天水圍兩個物流倉庫檢獲共約1500萬支懷疑私煙，估計市值共約6750萬元，應課稅值約5000萬元。 海關人員當日下午突擊搜查物流倉庫並檢獲懷疑私煙。海關相信不法分子利用物流倉庫作為臨時儲存點，並用正當貨物紙箱收藏懷疑私煙，稍後再安排走私出口往海外市場。 案件仍在調查。海關會繼續追查該批懷疑私煙的來源及去向，不排除會有人被捕。

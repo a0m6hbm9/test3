@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-24T19:03:22+00:00</updated>
+  <updated>2026-12-24T20:34:38+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,42 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-25/kinshasa-congo-flooding/107536422</id>
+    <title>At least 115 people killed in Congo during days of flooding</title>
+    <updated>2026-12-24T20:34:38+00:00</updated>
+    <content type="html"><![CDATA[<p>As flooding rain falls in Congo, authorities say at least 5,600 households have been affected and 12 people have been reported missing.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-25/kinshasa-congo-flooding/107536422"/>
+    <summary>As flooding rain falls in Congo, authorities say at least 5,600 households have been affected and 12 people have been reported missing.</summary>
+    <category term="Floods"/>
+    <published>2026-12-24T20:34:38+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-25/vic-parliament-sitting-jess-wilson-crime-tax-reforms/107535466</id>
+    <title>The Coalition wanted to pass six bills before Christmas. It managed three</title>
+    <updated>2026-12-24T20:21:39+00:00</updated>
+    <content type="html"><![CDATA[<p>Premier Jess Wilson managed to pass three significant pieces of legislation in her first sitting week, but was frustrated as the Greens, One Nation and Labor blocked the swift passage of others through the upper house.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-25/vic-parliament-sitting-jess-wilson-crime-tax-reforms/107535466"/>
+    <summary>Premier Jess Wilson managed to pass three significant pieces of legislation in her first sitting week, but was frustrated as the Greens, One Nation and Labor blocked the swift passage of others through the upper house.</summary>
+    <category term="State and Territory Parliament"/>
+    <published>2026-12-24T20:21:39+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-25/christmas-day-sunshine-qld-tropical-low-far-north/107534550</id>
+    <title>Christmas sunshine for most of Qld but eyes on tropical low in far north</title>
+    <updated>2026-12-24T20:01:34+00:00</updated>
+    <author>
+      <name>Hannah Walsh</name>
+    </author>
+    <content type="html"><![CDATA[<p>The Christmas forecast is clear for most of the state, but a system moving across the Gulf of Carpentaria into the Coral Sea is bringing rain across the far north.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-25/christmas-day-sunshine-qld-tropical-low-far-north/107534550"/>
+    <summary>The Christmas forecast is clear for most of the state, but a system moving across the Gulf of Carpentaria into the Coral Sea is bringing rain across the far north.</summary>
+    <category term="Weather Forecasts"/>
+    <published>2026-12-24T20:01:34+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-25/christmas-message-reflects-calls-against-injustice-in-indonesia/107528698</id>
     <title>Indonesian church leaders raise three-finger salute before Christmas</title>
@@ -85,23 +121,6 @@
     <published>2026-12-24T18:30:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.abc.net.au/news/2026-12-25/the-long-road-to-rebooting-harry-potter/107527768</id>
-    <title>The long and fraught road to rebooting Harry Potter</title>
-    <updated>2026-12-24T18:30:00+00:00</updated>
-    <author>
-      <name>Velvet Winter</name>
-    </author>
-    <content type="html"><![CDATA[<p>Hogwarts is opening its doors anew for the first time in 15 years, but some fans are still grappling with the author who created The Boy Who Lived.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-25/the-long-road-to-rebooting-harry-potter/107527768"/>
-    <summary>Hogwarts is opening its doors anew for the first time in 15 years, but some fans are still grappling with the author who created The Boy Who Lived.</summary>
-    <category term="Television"/>
-    <category term="Arts, Culture and Entertainment"/>
-    <category term="Movies"/>
-    <category term="Books"/>
-    <published>2026-12-24T18:30:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.abc.net.au/news/2026-12-25/friendships-fathers-sons-caliban-sydney-hobart-journey/107458142</id>
     <title>Friendships, fathers and sons – Caliban's Sydney-Hobart journey</title>
     <updated>2026-12-24T18:30:00+00:00</updated>
@@ -132,21 +151,6 @@
     <category term="Internet"/>
     <category term="Bushfires"/>
     <category term="Regional Communities"/>
-    <published>2026-12-24T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-25/air-traffic-control-simulator-suggested-to-fix-industry-problems/107531352</id>
-    <title>Calls to expand use of air traffic control simulator to fix shortages</title>
-    <updated>2026-12-24T18:30:00+00:00</updated>
-    <author>
-      <name>Harry Frost</name>
-    </author>
-    <content type="html"><![CDATA[<p>A string of near-collisions, flight delays and cancellations in recent months has put the pressure faced by Australian air traffic controllers in the spotlight, with industry experts calling for a simulator only used for defence trainees to be shared with other aspiring controllers.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-25/air-traffic-control-simulator-suggested-to-fix-industry-problems/107531352"/>
-    <summary>A string of near-collisions, flight delays and cancellations in recent months has put the pressure faced by Australian air traffic controllers in the spotlight, with industry experts calling for a simulator only used for defence trainees to be shared with other aspiring controllers.</summary>
-    <category term="Air Transport Industry"/>
-    <category term="Air Incidents"/>
     <published>2026-12-24T18:30:00+00:00</published>
   </entry>
   <entry>
@@ -199,6 +203,38 @@
     <summary>Australia and New Zealand are in Melbourne for the Boxing Day Test. Here's everything you need to know before the first ball.</summary>
     <category term="Sport"/>
     <category term="Cricket"/>
+    <published>2026-12-24T18:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-25/the-long-road-to-rebooting-harry-potter/107527768</id>
+    <title>The long and fraught road to rebooting Harry Potter</title>
+    <updated>2026-12-24T18:30:00+00:00</updated>
+    <author>
+      <name>Velvet Winter</name>
+    </author>
+    <content type="html"><![CDATA[<p>Hogwarts is opening its doors anew for the first time in 15 years, but some fans are still grappling with the author who created The Boy Who Lived.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-25/the-long-road-to-rebooting-harry-potter/107527768"/>
+    <summary>Hogwarts is opening its doors anew for the first time in 15 years, but some fans are still grappling with the author who created The Boy Who Lived.</summary>
+    <category term="Television"/>
+    <category term="Arts, Culture and Entertainment"/>
+    <category term="Movies"/>
+    <category term="Books"/>
+    <published>2026-12-24T18:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-25/air-traffic-control-simulator-suggested-to-fix-industry-problems/107531352</id>
+    <title>Calls to expand use of air traffic control simulator to fix shortages</title>
+    <updated>2026-12-24T18:30:00+00:00</updated>
+    <author>
+      <name>Harry Frost</name>
+    </author>
+    <content type="html"><![CDATA[<p>A string of near-collisions, flight delays and cancellations in recent months has put the pressure faced by Australian air traffic controllers in the spotlight, with industry experts calling for a simulator only used for defence trainees to be shared with other aspiring controllers.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-25/air-traffic-control-simulator-suggested-to-fix-industry-problems/107531352"/>
+    <summary>A string of near-collisions, flight delays and cancellations in recent months has put the pressure faced by Australian air traffic controllers in the spotlight, with industry experts calling for a simulator only used for defence trainees to be shared with other aspiring controllers.</summary>
+    <category term="Air Transport Industry"/>
+    <category term="Air Incidents"/>
     <published>2026-12-24T18:30:00+00:00</published>
   </entry>
   <entry>
@@ -330,51 +366,5 @@
     <category term="Netball"/>
     <category term="Sport"/>
     <published>2026-12-24T06:44:11+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/nt-darwin-antisocial-behaviour-rough-sleeping-alcohol/107529962</id>
-    <title>Antisocial behaviour 'terrifying' Darwin business owners</title>
-    <updated>2026-12-24T06:21:11+00:00</updated>
-    <author>
-      <name>Jack Hislop</name>
-    </author>
-    <content type="html"><![CDATA[<p>NT Police have confirmed more people are sleeping rough in the Darwin CBD, as businesses say antisocial behaviour is impacting trade.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/nt-darwin-antisocial-behaviour-rough-sleeping-alcohol/107529962"/>
-    <summary>NT Police have confirmed more people are sleeping rough in the Darwin CBD, as businesses say antisocial behaviour is impacting trade.</summary>
-    <category term="Community and Society"/>
-    <category term="Alcohol"/>
-    <category term="Antisocial Behaviour"/>
-    <category term="Homelessness"/>
-    <category term="Crime Prevention"/>
-    <published>2026-12-24T06:21:11+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/australians-christmas-eve-last-minute-shopping/107532042</id>
-    <title>Shoppers flock for seafood, last-minute presents on Christmas Eve</title>
-    <updated>2026-12-24T06:03:18+00:00</updated>
-    <author>
-      <name>Jake Sturmer, Grace Atta, and Jasmine Hughes</name>
-    </author>
-    <content type="html"><![CDATA[<p>Amidst the retail chaos triggered by the hack of Woolworths, collapse of David Jones and rising interest rates, Australians raced to pick up their last-minute prawns and presents.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/australians-christmas-eve-last-minute-shopping/107532042"/>
-    <summary>Amidst the retail chaos triggered by the hack of Woolworths, collapse of David Jones and rising interest rates, Australians raced to pick up their last-minute prawns and presents.</summary>
-    <category term="Christmas"/>
-    <category term="Charities"/>
-    <category term="Retail Industry"/>
-    <category term="Cost of Living"/>
-    <published>2026-12-24T06:03:18+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/three-bodies-located-in-search-for-recreational-crayfish-boat/107535318</id>
-    <title>Adults missing, three children found dead after 'absolute tragedy' off Tasmanian coast</title>
-    <updated>2026-12-24T05:31:49+00:00</updated>
-    <content type="html"><![CDATA[<p>Rescuers have located the bodies of three children and a missing boat, with two adults still unaccounted-for, in a search near Bicheno off Tasmania's east coast.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/three-bodies-located-in-search-for-recreational-crayfish-boat/107535318"/>
-    <summary>Rescuers have located the bodies of three children and a missing boat, with two adults still unaccounted-for, in a search near Bicheno off Tasmania's east coast.</summary>
-    <category term="Marine Incidents"/>
-    <published>2026-12-24T05:31:49+00:00</published>
   </entry>
 </feed>

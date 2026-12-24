@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.cna.com.tw/</id>
   <title>中央社 CNA 全球書面語新聞</title>
-  <updated>2026-12-25T03:38:00+08:00</updated>
+  <updated>2026-12-25T04:29:00+08:00</updated>
   <author>
     <name>中央社 CNA 全球書面語新聞</name>
   </author>
@@ -41,9 +41,33 @@
     <published>2026-12-24T22:46:00+08:00</published>
   </entry>
   <entry>
+    <id>https://www.cna.com.tw/news/afe/202612250008.aspx</id>
+    <title>國際油價持穩　全年漲幅估至少4成</title>
+    <updated>2026-12-25T04:29:00+08:00</updated>
+    <author>
+      <name>楊昭彥</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>（中央社倫敦24日綜合外電報導）美國總統川普（Donald Trump）排除立即對伊朗採取軍事行動，緩解市場對中東原油供應進一步中斷的疑慮，國際油價今天終場大致持平，但全年漲幅仍可能達到至少40%。
+</p>
+<p>路透社報導，布倫特原油期貨上漲15美分或0.17%，收在每桶90.80美元。
+</p>
+<p>美國西德州中級原油期貨下跌36美分或0.44%，收在每桶80.93美元。
+</p>
+<p>兩大基準原油期貨昨天均下跌逾3%。（編譯：）1151225
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/afe/202612250008.aspx"/>
+    <summary>美國總統川普（Donald Trump）排除立即對伊朗採取軍事行動，緩解市場對中東原油供應進一步中斷的疑慮，國際油價今天終場大致持平，但全年漲幅仍可能達到至少40%。</summary>
+    <category term="布倫特原油期貨"/>
+    <category term="西德州中級原油"/>
+    <category term="伊朗"/>
+    <category term="川普"/>
+    <published>2026-12-25T04:29:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.cna.com.tw/news/aopl/202612250007.aspx</id>
     <title>新加坡醫療集團疑遭AI駭客入侵　逾百萬居民個資恐外洩</title>
-    <updated>2026-12-25T03:38:00+08:00</updated>
+    <updated>2026-12-24T19:38:00+00:00</updated>
     <author>
       <name>高照芬</name>
     </author>
@@ -222,31 +246,6 @@
     <category term="美國"/>
     <category term="中國"/>
     <published>2026-12-25T00:40:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/afe/202612240367.aspx</id>
-    <title>美中貿易休戰延長提振市場情緒　美股開盤走揚</title>
-    <updated>2026-12-24T14:55:00+00:00</updated>
-    <author>
-      <name>陳彥鈞</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>（中央社紐約24日綜合外電報導）美中兩國同意貿易休戰延長6個月，該消息提振了投資人情緒，使華爾街股市主要指數今天開盤走高。
-</p>
-<p>道瓊工業指數開盤揚升128.5點或0.26%，報50234.93點。
-</p>
-<p>標準普爾500指數開盤小漲17.9點或0.24%，報7396.35點。
-</p>
-<p>那斯達克指數開盤攀漲82.1點或0.33%，報25111.05點。（編譯：）1151224
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/afe/202612240367.aspx"/>
-    <summary>美中兩國同意貿易休戰延長6個月，該消息提振了投資人情緒，使華爾街股市主要指數今天開盤走高。</summary>
-    <category term="那斯達克指數"/>
-    <category term="標準普爾500指數"/>
-    <category term="華爾街"/>
-    <category term="道瓊工業指數"/>
-    <category term="開盤"/>
-    <published>2026-12-24T22:55:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/aipl/202612240346.aspx</id>
@@ -1268,59 +1267,13 @@
     <published>2026-12-24T19:26:00+08:00</published>
   </entry>
   <entry>
-    <id>https://www.cna.com.tw/news/afe/202612240319.aspx</id>
-    <title>美晶片管制添變數　機械業者：需求仍強、看好AI供應鏈發展</title>
-    <updated>2026-12-24T15:16:43.836466+00:00</updated>
-    <author>
-      <name>曾筠庭</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261224%2F1324x900_wmky_0_C20261224000133.jpg&q=75"/>
-</p>
-<p align="center"><em>台中精機董事長黃明和（圖）24日表示，公司今年陸續接獲AI伺服器散熱、半導體、低軌衛星、航太及無人機等新興領域需求，隨著台美關稅情勢逐步明朗，營運可望逐步恢復成長。中央社記者鄭清元攝 115年12月24日</em>
-</p>
-<p>（中央社記者 曾筠庭 台北24日電）美國加強晶片出口管制，AI資料中心建置有變數，外界關注是否影響半導體設備需求。台中精機今天表示，看好長期AI供應鏈發展，預期實體AI及機器人應用將為精密機械產業帶來新商機；上銀科技則指出，目前訂單需求仍強勁，部分半導體及計畫性訂單已排至明年第3、4季，尚未觀察到需求放緩。
-</p>
-<p>經濟部次長何晉滄今天參訪台中精機及上銀科技，了解機械業者因應國際經貿變局及產業轉型情形。
-</p>
-<p>針對美國晶片管制及AI發展可能面臨的變數，台中精機協理鄭生懋表示，雖然近期可能受到國際情勢干擾，但從台灣、美國及全球市場來看，AI供應鏈長期發展不會停歇，未來AI應用將持續突破，甚至延伸至實體AI及機器人，都將為精密機械產業帶來新機會。
-</p>
-<p>鄭生懋表示，明年將持續看好半導體相關需求，尤其先進封裝是台灣重要的產業布局方向，客戶需求仍相當強勁，預期未來2年相關業務可望持續成長。
-</p>
-<p>上銀科技董事長卓文恒則表示，從公司目前接單情況觀察，滾珠螺桿、線性滑軌等主要產品的交期都需要超過7個月，部分甚至達7.5個月，部分半導體及計畫性需求已排至明年第3、4季，目前沒有感受到需求放緩。
-</p>
-<p>卓文恒表示，雖然美國對晶片的管制，以及AI資料中心建置審查等因素，可能讓市場出現短期波動，但AI發展已是全球趨勢，各國及企業對於機密、航太、軍事等資料有不同需求，也可能自行建置地端資料中心，因此不認為AI發展會因此停滯。
-</p>
-<p>他指出，從去年底開始，市場需求逐步增加，在今年10月赴日參展時，日本工具機業者也表達感受到AI及資料中心相關設備需求升溫，部分工具機交期甚至已排至2028年，顯示這波需求趨勢並非僅限於台灣市場。
-</p>
-<p>談及美國市場，2家業者均肯定台美關稅談判成果。台中精機董事長黃明和表示，台幣先前快速升值，加上關稅及國際市場需求疲弱，機械業承受不小壓力，近期匯率回貶至33元，加上對等關稅底定，有助於國內業者與日本、韓國等競爭對手站在同樣的起跑點，提升出口競爭力。
-</p>
-<p>黃明和指出，台中精機近年積極調整產品結構，從傳統汽機車、自行車零組件市場，轉向AI散熱、低軌衛星、半導體及流體系統等領域，相關轉型約從3年前開始布局，隨著新產品陸續開發完成，今年相關新興產業客戶占比已提升至近6成，預期隨著新興產業需求持續成長，加上傳統產業經過調整後逐步復甦，台中精機明年營運有機會成長約1成。
-</p>
-<p>卓文恒則表示，上銀今年整體營收成長約25%，創歷史新高，其中美國市場成長超過4成，台灣與日本、韓國等競爭對手的關稅條件趨於一致，有助於業者爭取美國市場訂單，且美國推動製造業回流，對工具機、半導體設備及自動化產業所需的精密傳動零組件形成商機，以機器人領域為例，公司機器人相關業務占比已從過去約5%至7%，提高至今年約10%，看好未來將持續成長。（編輯：黃國倫）1151224
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261224%2F1226x900_wmky_0_C20261224000145.jpg&q=75"/>
-</p>
-<p align="center"><em>上銀科技董事長卓文恒24日表示，隨著關稅情勢逐步明朗，客戶觀望氣氛趨緩，未來將持續深化機器人及半導體設備零組件布局，拓展國際市場。中央社記者鄭清元攝 115年12月24日</em>
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/afe/202612240319.aspx"/>
-    <summary>美國加強晶片出口管制，AI資料中心建置有變數，外界關注是否影響半導體設備需求。台中精機今天表示，看好長期AI供應鏈發展，預期實體AI及機器人應用將為精密機械產業帶來新商機；上銀科技則指出，目前訂單需求仍強勁，部分半導體及計畫性訂單已排至明年第3、4季，尚未觀察到需求放緩。</summary>
-    <category term="AI資料中心"/>
-    <category term="對等關稅"/>
-    <category term="先進封裝"/>
-    <category term="美國"/>
-    <category term="何晉滄"/>
-    <category term="升值"/>
-    <category term="上銀科技"/>
-    <published>2026-12-24T19:18:00+08:00</published>
-  </entry>
-  <entry>
     <id>https://www.cna.com.tw/news/afe/202612240300.aspx</id>
     <title>台股反彈外資買超252億元　加碼華南金12萬餘張居冠</title>
-    <updated>2026-12-24T15:16:43.836466+00:00</updated>
+    <updated>2026-12-24T20:44:36.497210+00:00</updated>
     <author>
       <name>潘智義</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261224%2F1200x800_wmky_265644987002_202611300015000000.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261224/1200x800_wmky_265644987002_202611300015000000.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>台股反彈768.89點，外資買超新台幣252.99億元，買超華南金12萬7255張居冠，其次為中信金12萬88張，兆豐金8萬9043張排第3；圖為台股示意圖。（中央社檔案照片）</em>
 </p>
@@ -1341,6 +1294,31 @@
     <category term="外資"/>
     <category term="中信金"/>
     <published>2026-12-24T18:43:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cna.com.tw/news/afe/202612240367.aspx</id>
+    <title>美中貿易休戰延長提振市場情緒　美股開盤走揚</title>
+    <updated>2026-12-24T14:55:00+00:00</updated>
+    <author>
+      <name>陳彥鈞</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>（中央社紐約24日綜合外電報導）美中兩國同意貿易休戰延長6個月，該消息提振了投資人情緒，使華爾街股市主要指數今天開盤走高。
+</p>
+<p>道瓊工業指數開盤揚升128.5點或0.26%，報50234.93點。
+</p>
+<p>標準普爾500指數開盤小漲17.9點或0.24%，報7396.35點。
+</p>
+<p>那斯達克指數開盤攀漲82.1點或0.33%，報25111.05點。（編譯：）1151224
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/afe/202612240367.aspx"/>
+    <summary>美中兩國同意貿易休戰延長6個月，該消息提振了投資人情緒，使華爾街股市主要指數今天開盤走高。</summary>
+    <category term="那斯達克指數"/>
+    <category term="標準普爾500指數"/>
+    <category term="華爾街"/>
+    <category term="道瓊工業指數"/>
+    <category term="開盤"/>
+    <published>2026-12-24T22:55:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/afe/202612243007.aspx</id>

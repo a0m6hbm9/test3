@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.rfi.fr/cn/</id>
   <title>法廣 RFI 華語（France Médias Monde）</title>
-  <updated>2026-12-24T18:25:05+00:00</updated>
+  <updated>2026-12-24T20:55:33+00:00</updated>
   <author>
     <name>法廣 RFI 華語（France Médias Monde）</name>
   </author>
@@ -338,6 +338,33 @@
     <published>2026-12-24T12:15:10+00:00</published>
   </entry>
   <entry>
+    <id>https://www.rfi.fr/cn/%E8%B4%A2%E7%BB%8F%E5%BF%AB%E8%AE%AF/20261224-%E7%BE%8E%E8%82%A1%E5%A4%9A%E6%94%B6%E9%AB%98</id>
+    <title>美股多收高</title>
+    <updated>2026-12-24T19:32:07+00:00</updated>
+    <author>
+      <name>RFI - 法国国际广播电台</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"/>
+</p>
+<p>（法新社纽约24日电） 全球股市今天在耶诞夜的清淡交易中走扬，华尔街股市因应假期而缩短交易时间，终场多半收高。尽管美国与中国在晶片出口问题的紧张情势仍未缓解，双方延长贸易休兵仍提振市场。
+</p>
+<p>将 RFI 添加到 Google 收藏夹中
+</p>
+<p>以便在搜索结果中优先显示 RFI 的内容。
+</p>
+<p>道琼工业指数上涨432.69点或0.86%，收报50539.15点。
+</p>
+<p>标普500指数扬升52.49点或0.71%，收在7430.93点。
+</p>
+<p>那斯达克综合指数上涨158.19点或0.63%，收25187.15点。
+</p>
+<p>费城半导体指数下跌88.01点或0.90%，收9743.25点。
+</p>]]></content>
+    <link href="https://www.rfi.fr/cn/%E8%B4%A2%E7%BB%8F%E5%BF%AB%E8%AE%AF/20261224-%E7%BE%8E%E8%82%A1%E5%A4%9A%E6%94%B6%E9%AB%98"/>
+    <summary>（法新社纽约24日电）    全球股市今天在耶诞夜的清淡交易中走扬，华尔街股市因应假期而缩短交易时间，终场多半收高。尽管美国与中国在晶片出口问题的紧张情势仍未缓解，双方延长贸易休兵仍提振市场。</summary>
+    <published>2026-12-24T19:32:07+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.rfi.fr/cn/%E8%B4%A2%E7%BB%8F%E5%BF%AB%E8%AE%AF/20261224-%E4%BC%A6%E6%95%A6-%E5%B7%B4%E9%BB%8E%E8%82%A1%E5%B8%82%E6%94%B6%E9%AB%98</id>
     <title>伦敦、巴黎股市收高</title>
     <updated>2026-12-24T17:04:09+00:00</updated>
@@ -442,29 +469,6 @@
     <link href="https://www.rfi.fr/cn/%E8%B4%A2%E7%BB%8F%E5%BF%AB%E8%AE%AF/20261224-%E7%BE%8E%E6%97%A5%E8%8F%B8%E5%95%86%E6%8F%90%E9%AB%98%E6%94%B6%E8%B4%AD%E4%BB%B7%E7%A0%81-%E8%8B%B1%E5%B8%9D%E5%9B%BD%E8%8F%B8%E8%8D%89%E5%80%BE%E5%90%91%E6%8E%A5%E5%8F%97"/>
     <summary>（法新社伦敦24日电）    英国菸商帝国菸草（Imperial Brands）今天表示，该公司倾向接受美国奥驰亚（Altria）与日本菸草产业（Japan……</summary>
     <published>2026-12-24T13:02:07+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85%E6%8A%A5%E9%81%93/20261224-%E7%BE%8E%E5%9B%BD%E4%BC%9A%E9%80%9A%E8%BF%87%E6%99%B6%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88-%E4%B8%AD%E5%9B%BD%E5%A4%96%E4%BA%A4%E9%83%A8-%E6%8D%9F%E5%AE%B3%E4%B8%AD%E7%BE%8E%E5%85%B3%E7%B3%BB</id>
-    <title>美国会通过晶片出口管制法案 中国外交部：损害中美关系</title>
-    <updated>2026-12-24T12:32:06+00:00</updated>
-    <author>
-      <name>RFI - 法国国际广播电台</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"/>
-</p>
-<p>（法新社北京24日电） 美国国会参众两院近日通过晶片出口管制法案并送交总统川普签署，中国外交部发言人郭嘉昆今天在例行记者会表示，相关法案严重损害中美两国关系。 郭嘉昆指称，「中方已经多次阐明在美国输华芯片问题上的立场，有关法案严重背离两国元首重要共识和双方经贸磋商安排，严重损害两国关系」。
-</p>
-<p>将 RFI 添加到 Google 收藏夹中
-</p>
-<p>以便在搜索结果中优先显示 RFI 的内容。
-</p>
-<p>他还说：「一旦落地实施，将严重破坏国际经贸秩序，严重冲击全球半导体产供链稳定，严重影响国际人工智能合作向上向善发展。」
-</p>
-<p>郭嘉昆更指出：「中方再次敦促美方停止将经贸和科技问题政治化、武器化，不得推动法案落地实施，否则中方必将坚决反制。」
-</p>]]></content>
-    <link href="https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85%E6%8A%A5%E9%81%93/20261224-%E7%BE%8E%E5%9B%BD%E4%BC%9A%E9%80%9A%E8%BF%87%E6%99%B6%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88-%E4%B8%AD%E5%9B%BD%E5%A4%96%E4%BA%A4%E9%83%A8-%E6%8D%9F%E5%AE%B3%E4%B8%AD%E7%BE%8E%E5%85%B3%E7%B3%BB"/>
-    <summary>（法新社北京24日电）    美国国会参众两院近日通过晶片出口管制法案并送交总统川普签署，中国外交部发言人郭嘉昆今天在例行记者会表示，相关法案严重损害中美两国关系。……</summary>
-    <published>2026-12-24T12:32:06+00:00</published>
   </entry>
   <entry>
     <id>https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81/20261224-%E4%B8%AD%E7%BE%8E%E5%85%B3%E7%A8%8E%E4%BC%91%E6%88%98%E5%9B%A0%E4%BD%95%E5%BB%B6%E9%95%BF-%E8%B4%9D%E6%A3%AE%E7%89%B9-%E5%9C%A8%E9%87%8D%E5%BB%BA%E5%85%B3%E9%94%AE%E4%BA%A7%E4%B8%9A%E7%9A%84%E8%BF%87%E7%A8%8B%E4%B8%AD%E9%81%BF%E5%85%8D%E4%B8%8D%E5%BF%85%E8%A6%81%E7%9A%84%E5%B9%B2%E6%89%B0</id>
@@ -975,17 +979,87 @@
     <published>2026-12-24T08:39:02+00:00</published>
   </entry>
   <entry>
+    <id>https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90/20261224-%E5%9C%A3%E8%AF%9E%E8%8A%82%E5%89%8D%E5%90%8E%E6%82%B2%E5%96%9C%E4%BA%A4%E5%8A%A0%E7%9A%84%E4%B8%96%E7%95%8C</id>
+    <title>要闻分析 - 圣诞节前后悲喜交加的世界</title>
+    <updated>2026-12-24T19:58:58+00:00</updated>
+    <author>
+      <name>肖曼</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75"/>
+</p>
+<p>发表时间： 24/12/2026 - 20:58
+</p>
+<p>当世界各地的人们迎接基督教圣诞节到来之际，世界各地继续上演悲喜交加的一幕幕。在离地球表面遥远的国际太空站（International Space Station）上，太空人们准备在圣诞平安夜进行太空漫步，以非常特别的方式度过圣诞节。
+</p>
+<p align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/f66b1ade-ff8e-11f1-bc44-b345180e84f4/w:1024/p:16x9/4706164-HD-1080p50-00-00-04-45-Still001.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>圣诞节</em>
+</p>
+<p>圣诞节 © اسکرین‌شات AP
+</p>
+<p>美国国家航空航天局（NASA）指出，国际太空站上第75远征队（Expedition 75）的太空人准备进行几次太空漫步，以更换一个有故障的外部模组。两名太空人正好是在平安夜的时候在太空进行第一次太空漫步，执行这项维修任务。
+</p>
+<p>NASA表示，国际太空站的组员在每90分钟绕行地球一圈的过程中，也会庆祝感恩节、圣诞节、光明节（Hanukkah，犹太教的一个节日）、新年、生日以及各国的国定假日。
+</p>
+<p>此外，NASA在12月24日分享了圣诞树星团（Christmas Tree Cluster）的最新图片。它就像太空中闪闪发光的圣诞树一样，为这个一年一度的佳节增添了欢乐的气氛。
+</p>
+<p>但在波兰等国家,今年的圣诞节并不能掉以轻心,波兰能源部副部长皮奥特‧马斯沃夫斯基（Piotr Masłowski）呼吁民众在圣诞节及新年到来前加满油箱，并在家中准备一些现金，以便应对日益增加的网络攻击威胁。他告诉民众：历史上从未发生过如此大量的攻击，近期针对欧洲各地的网络攻击规模惊人增长，主要集中在金融、电信及能源产业。
+</p>
+<p>据彭博社引用的政府资料，波兰今年12月平均每天记录约900起网络安全事件，类型涵盖假冒讯息诈骗、勒索软体攻击，以及高度复杂的情报搜集行动。
+</p>
+<p>英国、比利时、卢森堡、荷兰及北欧多国近期也都呼吁民众储备至少72小时至一周的饮用水、食品、药品及现金，以应对网络攻击、停电、能源供应中断及其它突发危机。
+</p>
+<p>在韩国, 最大国有企业韩国电力公司（KEPCO，简称韩电）周三（12月23日）承认，11月遭到黑客攻击后，除了152万人个资外泄，还有6份涉及空军设施的非公开军事资料流出。韩电在事发约一个月后才承认涉及国家安全的机密数据泄露，引发韩国社会与舆论对其资安管理及国安意识的质疑。
+</p>
+<p>台湾 民众 1 万元 “AI 红利 ” 普发现金
+</p>
+<p>相对快乐的是台湾民众，他们已经确定可以领取新台币1万元“AI红利”普发现金。台湾财政部规划于2027年1月20日起开放预登记，民众最快可于1月26日领取普发现金。
+</p>
+<p>中华民国总统赖清德23日说，立法院日前通过“AI红利全民共享”预算先行动支，请行政团队做好准备，让民众在过年前都能领取普发1万元；为了不让重要施政停滞，盼朝野各党团能加快审查进度，尽速通过总预算案。
+</p>
+<p>在中国大陆的黑龙江，哈尔滨病猪事 :件之后，又爆五常大米造假风波。五常大米产自黑龙江省五常市，该地有“米中之王”的沃土之称，大米味道以香甜软糯、夹带稻花香著称，曾是清朝皇家御用贡米。
+</p>
+<p>但日前媒体调查发现，从外地稻米收购、跨省运输到黑龙江的五常市，在米厂掺混品质低下的外地大米进行加工、网红直播带货，已形成一条涉嫌造假的产业链，多家获得五常大米品牌授权的企业也卷入其中。
+</p>
+<p>在五常，调查发现，外地稻米已成为部分当地米厂的原料来源。多名货车司机透露，他们从吉林白城、黑龙江绥化、大庆、依兰等地向五常运送水稻。远至江苏宿迁的企业也参与了“南米北运”的生意。
+</p>
+<p>据报导，外地米每斤成本约为2元，而正宗五常大米成本约为3.1至3.15元，两者之间的成本差距为掺假提供了牟利空间。
+</p>
+<p>新疆现MERS 疫情 多种病毒同时蔓延 多地医院病患爆满
+</p>
+<p>更加危急的事件是新疆出现源头成谜的中东呼吸综合症（MERS）疫情，据报道，近日来全中国多地医院病患爆满。有患者说搞不清楚是什么病毒。引发外界对新一波传染病爆发的担忧。
+</p>
+<p>大陆社交媒体流出中国多地医院涌入大批病患的视频。画面显示，山东青岛、辽宁大连的儿童医院，天津市大型医院人山人海，急诊科密密麻麻都是人，大批神情疲惫、佩戴口罩的病患与家属在焦急等待，很多老人、孩童正在输液。
+</p>
+<p>中国官方报告显示，目前中国大陆有新冠（COVID-19，病毒）、流感、人类偏肺病毒和鼻病毒等多种病毒同时蔓延；其中最严重的是流感病毒，有3种毒株同时流传，包括甲型H1N1、甲型H3N2和乙型维多利亚系（Victoria）。
+</p>
+<p>官方数据显示，2026年12月7日至13日，全国流感活动整体处于中流行水平，门急诊流感样病例的呼吸道样本中，流感病毒检测阳性率为41.6%，5至14岁病例组阳性率高于其它年龄组。
+</p>
+<p>目前流行的甲型H1N1病毒传播力很强，容易引发大规模流行。患者感染后，通常会出现高烧、全身酸痛、疲倦等症状，各个年龄层的人都容易感染。
+</p>]]></content>
+    <link href="https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90/20261224-%E5%9C%A3%E8%AF%9E%E8%8A%82%E5%89%8D%E5%90%8E%E6%82%B2%E5%96%9C%E4%BA%A4%E5%8A%A0%E7%9A%84%E4%B8%96%E7%95%8C"/>
+    <summary>当世界各地的人们迎接基督教圣诞节到来之际，世界各地继续上演悲喜交加的一幕幕。在离地球表面遥远的国际太空站（International Space……</summary>
+    <category term="中国"/>
+    <category term="台湾"/>
+    <category term="波兰"/>
+    <category term="网络袭击"/>
+    <category term="太空开发"/>
+    <category term="国际"/>
+    <category term="要闻分析"/>
+    <published>2026-12-24T19:58:58+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E6%92%AD%E9%9F%B3-19-00-20-00-%E5%8C%97%E4%BA%AC%E6%97%B6%E9%97%B4/20261224-%E7%AC%AC%E4%BA%8C%E6%AC%A1%E6%92%AD%E9%9F%B3-2026%E5%B9%B412%E6%9C%8824%E6%97%A5-%E5%8C%97%E4%BA%AC%E6%97%B6%E9%97%B419%E7%82%B9-20%E7%82%B9</id>
     <title>第二次播音 19:00 - 20:00（北京时间） - 第二次播音 2026年12月24日 北京时间19点-20点</title>
     <updated>2026-12-24T12:41:07+00:00</updated>
     <author>
       <name>RFI - 法国国际广播电台</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc3968476-7000-11ed-8449-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25BA%258C%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-deuxiemediffusion.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/c3968476-7000-11ed-8449-005056a90284/w:480/p:1x1/carre-3000-%E7%AC%AC%E4%BA%8C%E6%AC%A1%E6%92%AD%E9%9F%B3%20%E5%8C%97%E4%BA%AC%E6%97%B6%E9%97%B4-deuxiemediffusion.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>第二次播音 2026年12月24日 北京时间19点-20点
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Face10f80-2170-11ea-a76b-005056a98db9%2Fw%3A1024%2Fp%3A16x9%2Fmicro_studio_issy_0_7.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ace10f80-2170-11ea-a76b-005056a98db9/w:1024/p:16x9/micro_studio_issy_0_7.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>Studio phát thanh RFI.</em>
 </p>
@@ -1007,9 +1081,9 @@
     <id>https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E7%AC%AC%E4%B8%80%E6%AC%A1%E6%92%AD%E9%9F%B3-06-00-07-00-%E5%8C%97%E4%BA%AC%E6%97%B6%E9%97%B4/20261223-%E6%B3%95%E5%B9%BF2026%E5%B9%B412%E6%9C%8824%E6%97%A5%E7%AC%AC%E4%B8%80%E6%AC%A1%E6%92%AD%E9%9F%B3-%E5%8C%97%E4%BA%AC%E6%97%B6%E9%97%B46%E7%82%B9%E8%87%B37%E7%82%B9</id>
     <title>第一次播音 06:00 - 07:00（北京时间） - 法广2026年12月24日第一次播音 北京时间6点至7点</title>
     <updated>2026-12-23T23:15:16+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F92c66816-7000-11ed-9f79-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25B8%2580%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-premierediffusion.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/92c66816-7000-11ed-9f79-005056a97e36/w:480/p:1x1/carre-3000-%E7%AC%AC%E4%B8%80%E6%AC%A1%E6%92%AD%E9%9F%B3%20%E5%8C%97%E4%BA%AC%E6%97%B6%E9%97%B4-premierediffusion.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F914f6a8c-4506-11ea-bf0b-005056a917b9%2Fw%3A1024%2Fp%3A16x9%2Fdi_yi_ci_bo_yin_wb161909-rfi-cn-20150122_cartouche.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/914f6a8c-4506-11ea-bf0b-005056a917b9/w:1024/p:16x9/di_yi_ci_bo_yin_wb161909-rfi-cn-20150122_cartouche.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>第一次播音 北京时间 06:00-07:00</em>
 </p>
@@ -1020,62 +1094,6 @@
     <category term="首页"/>
     <category term="第一次播音 06:00 - 07:00（北京时间）"/>
     <published>2026-12-23T23:15:16+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90/20261223-%E6%98%AF%E5%90%A6%E7%AD%BE%E7%BD%B2%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88-%E7%89%B9%E6%9C%97%E6%99%AE%E8%A1%A8%E6%80%81</id>
-    <title>要闻分析 - 是否签署芯片出口管制法案？特朗普表态</title>
-    <updated>2026-12-23T20:36:08+00:00</updated>
-    <author>
-      <name>肖曼</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75"/>
-</p>
-<p>发表时间： 23/12/2026 - 21:36
-</p>
-<p>美国国会本周通过芯片出口管制法案并送美国总统签署，因此特朗普的态度受到关注。一开始他暧昧表示，他正“非常仔细地研究法案”，并未马上说明是否打算直接否决。因为美国国会两院的民主党人士已表态，如果特朗普否决法案，他们将在明年1月掌权后推动通过新法案。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F95d09ca0-f9a1-11f1-84b9-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-16T062547Z-1273316383-RC218PANJLK4-RTRMADP-3-G20-SUMMIT-CHINA.jpg&q=75"/>
-</p>
-<p align="center"><em>2026年12月14日，在美国佛罗里达州棕榈滩的马阿拉戈俱乐部举行的二十国集团（G20）领导人峰会上，美国总统特朗普迎接出席晚宴的中国国家主席习近平。</em>
-</p>
-<p>2026年12月14日，在美国佛罗里达州棕榈滩的马阿拉戈俱乐部举行的二十国集团（G20）领导人峰会上，美国总统特朗普迎接出席晚宴的中国国家主席习近平。 REUTERS - Jonathan Ernst
-</p>
-<p>之后第二天，据“华尔街日报”23日采访特朗普的内容，特朗普已经亮出自己的态度，他强调说：这项法案如果成为法律，可能会伤害美国的芯片产业。
-</p>
-<p>由于该法案周一刚过关后就导致科技股重挫，特朗普表示：这项法案导致这些股票大幅下跌。“这对我们不是好事，因为我们正在制造芯片。” 他也就台积电在亚利桑那州兴建全球最大的芯片厂一事说：我们将在很短的时间内，生产全球50%的芯片。
-</p>
-<p>接受华尔街日报专访后不久，特朗普再传简讯给该报，表示法案如果成为法律，将伤害经济。他写道，“芯片市场正在崩跌”，还“很可能引发大规模贸易战，甚至更糟的后果”。
-</p>
-<p>特朗普表示，法案可能危及美国农业，并提到他最近在20国集团（G20）峰会闭幕时与中国国家主席习近平会面，以及北京可能增加进口美国农产品的迹象。
-</p>
-<p>他写道：“这一切都将告终！为什么要伤害我们的农民和牧场主？我所建立的其他一切也都将化为乌有。”
-</p>
-<p>特朗普强调说：“我们现在与中国的往来进展非常顺利，包括关税，以及没有攻打台湾。我们应该只针对Blackwell（即英伟达研发的绘图处理器（GPU），以及未来的顶尖芯片採取保护措施，其他的都卖给他们。态度要强硬，但也要尊重中国。”
-</p>
-<p>有关北京方面的反应，路透社引述2名知情人士报导：中国正考虑扩大稀土出口限制，甚至可能全面禁止出口，北京在评估是否将管制范围扩大到含有中国稀土的外国制芯片制造设备。此举可能干扰美国本土及盟友的半导体供应链，使中国取得牵制全球半导体制造商的筹码，包括美国业者。
-</p>
-<p>据国际能源总署（IEA）数据，2024年中国占全球磁铁用稀土精炼产量的91%，以及高性能烧结永久磁铁产量的94%。
-</p>
-<p>中国现行出口管制范围较窄，要求出口17种稀土元素中的7种，以及部分相关产品须申请许可。
-</p>
-<p>路透社5月分析中国海关数据发现，自2025年4月出口管制生效以来，对先进制造业至关重要的3种稀土元素，包括钇、镝与铽，出口量已大幅减少约50%。
-</p>
-<p>北京2025年10月进一步宣布大范围限制措施，规定部分外国制产品即使所含受管制中国稀土原料价值仅占产品总值0.1%，仍须申请出口许可。
-</p>
-<p>这些规定也加强对先进芯片制造及相关设备的审查，做法与美国限制外国制造产品输往中国的措施相似。
-</p>
-<p>北京随后将这些措施暂缓实施，作为与美国达成贸易休兵的一部分。暂缓期限将于明年1月10日届满，目前两国正磋商延长贸易休兵。
-</p>]]></content>
-    <link href="https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90/20261223-%E6%98%AF%E5%90%A6%E7%AD%BE%E7%BD%B2%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88-%E7%89%B9%E6%9C%97%E6%99%AE%E8%A1%A8%E6%80%81"/>
-    <summary>美国国会本周通过芯片出口管制法案并送美国总统签署，因此特朗普的态度受到关注。一开始他暧昧表示，他正“非常仔细地研究法案”，并未马上说明是否打算直接否决。因为美国国会两院的民主党人士已表态，如果特朗普否决法案，他们将在明年1月掌权后推动通过新法案。</summary>
-    <category term="人工智能"/>
-    <category term="科技"/>
-    <category term="中美关系"/>
-    <category term="特朗普"/>
-    <category term="稀土"/>
-    <category term="政治"/>
-    <category term="要闻分析"/>
-    <published>2026-12-23T20:36:08+00:00</published>
   </entry>
   <entry>
     <id>https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5/20261223-%E4%BB%8E%E5%A7%86%E5%B7%B4%E4%BD%A9%E9%A3%8E%E6%B3%A2%E5%88%B0%E7%94%B5%E5%BD%B1%E6%B2%99%E4%B8%98-%E5%AF%B9%E5%8D%8E%E7%8A%AF%E9%94%99%E7%9A%84%E4%BB%A3%E4%BB%B7%EF%BC%8C%E8%AE%A9%E4%B8%AD%E5%9B%BD%E5%BC%8F%E5%AE%A1%E6%9F%A5%E8%B5%B0%E5%90%91%E4%B8%96%E7%95%8C</id>
@@ -1208,6 +1226,62 @@
     <published>2026-12-24T07:35:28+00:00</published>
   </entry>
   <entry>
+    <id>https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90/20261223-%E6%98%AF%E5%90%A6%E7%AD%BE%E7%BD%B2%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88-%E7%89%B9%E6%9C%97%E6%99%AE%E8%A1%A8%E6%80%81</id>
+    <title>要闻分析 - 是否签署芯片出口管制法案？特朗普表态</title>
+    <updated>2026-12-23T20:36:08+00:00</updated>
+    <author>
+      <name>肖曼</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75"/>
+</p>
+<p>发表时间： 23/12/2026 - 21:36
+</p>
+<p>美国国会本周通过芯片出口管制法案并送美国总统签署，因此特朗普的态度受到关注。一开始他暧昧表示，他正“非常仔细地研究法案”，并未马上说明是否打算直接否决。因为美国国会两院的民主党人士已表态，如果特朗普否决法案，他们将在明年1月掌权后推动通过新法案。
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F95d09ca0-f9a1-11f1-84b9-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-16T062547Z-1273316383-RC218PANJLK4-RTRMADP-3-G20-SUMMIT-CHINA.jpg&q=75"/>
+</p>
+<p align="center"><em>2026年12月14日，在美国佛罗里达州棕榈滩的马阿拉戈俱乐部举行的二十国集团（G20）领导人峰会上，美国总统特朗普迎接出席晚宴的中国国家主席习近平。</em>
+</p>
+<p>2026年12月14日，在美国佛罗里达州棕榈滩的马阿拉戈俱乐部举行的二十国集团（G20）领导人峰会上，美国总统特朗普迎接出席晚宴的中国国家主席习近平。 REUTERS - Jonathan Ernst
+</p>
+<p>之后第二天，据“华尔街日报”23日采访特朗普的内容，特朗普已经亮出自己的态度，他强调说：这项法案如果成为法律，可能会伤害美国的芯片产业。
+</p>
+<p>由于该法案周一刚过关后就导致科技股重挫，特朗普表示：这项法案导致这些股票大幅下跌。“这对我们不是好事，因为我们正在制造芯片。” 他也就台积电在亚利桑那州兴建全球最大的芯片厂一事说：我们将在很短的时间内，生产全球50%的芯片。
+</p>
+<p>接受华尔街日报专访后不久，特朗普再传简讯给该报，表示法案如果成为法律，将伤害经济。他写道，“芯片市场正在崩跌”，还“很可能引发大规模贸易战，甚至更糟的后果”。
+</p>
+<p>特朗普表示，法案可能危及美国农业，并提到他最近在20国集团（G20）峰会闭幕时与中国国家主席习近平会面，以及北京可能增加进口美国农产品的迹象。
+</p>
+<p>他写道：“这一切都将告终！为什么要伤害我们的农民和牧场主？我所建立的其他一切也都将化为乌有。”
+</p>
+<p>特朗普强调说：“我们现在与中国的往来进展非常顺利，包括关税，以及没有攻打台湾。我们应该只针对Blackwell（即英伟达研发的绘图处理器（GPU），以及未来的顶尖芯片採取保护措施，其他的都卖给他们。态度要强硬，但也要尊重中国。”
+</p>
+<p>有关北京方面的反应，路透社引述2名知情人士报导：中国正考虑扩大稀土出口限制，甚至可能全面禁止出口，北京在评估是否将管制范围扩大到含有中国稀土的外国制芯片制造设备。此举可能干扰美国本土及盟友的半导体供应链，使中国取得牵制全球半导体制造商的筹码，包括美国业者。
+</p>
+<p>据国际能源总署（IEA）数据，2024年中国占全球磁铁用稀土精炼产量的91%，以及高性能烧结永久磁铁产量的94%。
+</p>
+<p>中国现行出口管制范围较窄，要求出口17种稀土元素中的7种，以及部分相关产品须申请许可。
+</p>
+<p>路透社5月分析中国海关数据发现，自2025年4月出口管制生效以来，对先进制造业至关重要的3种稀土元素，包括钇、镝与铽，出口量已大幅减少约50%。
+</p>
+<p>北京2025年10月进一步宣布大范围限制措施，规定部分外国制产品即使所含受管制中国稀土原料价值仅占产品总值0.1%，仍须申请出口许可。
+</p>
+<p>这些规定也加强对先进芯片制造及相关设备的审查，做法与美国限制外国制造产品输往中国的措施相似。
+</p>
+<p>北京随后将这些措施暂缓实施，作为与美国达成贸易休兵的一部分。暂缓期限将于明年1月10日届满，目前两国正磋商延长贸易休兵。
+</p>]]></content>
+    <link href="https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90/20261223-%E6%98%AF%E5%90%A6%E7%AD%BE%E7%BD%B2%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88-%E7%89%B9%E6%9C%97%E6%99%AE%E8%A1%A8%E6%80%81"/>
+    <summary>美国国会本周通过芯片出口管制法案并送美国总统签署，因此特朗普的态度受到关注。一开始他暧昧表示，他正“非常仔细地研究法案”，并未马上说明是否打算直接否决。因为美国国会两院的民主党人士已表态，如果特朗普否决法案，他们将在明年1月掌权后推动通过新法案。</summary>
+    <category term="人工智能"/>
+    <category term="科技"/>
+    <category term="中美关系"/>
+    <category term="特朗普"/>
+    <category term="稀土"/>
+    <category term="政治"/>
+    <category term="要闻分析"/>
+    <published>2026-12-23T20:36:08+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261223-%E7%BE%8E%E4%B8%AD%E4%B8%A4%E5%9B%BD%E5%B0%86%E6%8A%8A%E4%BA%92%E6%83%A0%E5%85%B3%E7%A8%8E%E4%BC%91%E6%88%98%E6%9C%9F%E5%BB%B6%E9%95%BF%E8%87%B37%E6%9C%8810%E6%97%A5</id>
     <title>美中两国将把互惠关税休战期延长至7月10日</title>
     <updated>2026-12-23T21:53:35+00:00</updated>
@@ -1215,7 +1289,7 @@
 </p>
 <p>发表时间： 23/12/2026 - 22:53
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fdcdbccf2-fa62-11f1-b7a5-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FAP26349733659015.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/dcdbccf2-fa62-11f1-b7a5-93f4f5b28d02/w:1024/p:16x9/AP26349733659015.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>Le Premier ministre britannique Andy Burnham, à gauche, s'exprime aux côtés du président chinois Xi Jinping et du président américain Donald Trump au G20, à Doral (Floride), le mardi 15 décembre 2026.</em>
 </p>
@@ -1252,7 +1326,7 @@
 </p>
 <p>发表时间： 23/12/2026 - 19:25
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcd222e26-e1d2-11f1-ac30-5f54d898a954%2Fw%3A1024%2Fp%3A16x9%2F2026-10-21T064015Z-838177920-RC2W3HAOKVGH-RTRMADP-3-USA-TRUMP-AI-DATACENTERS.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/cd222e26-e1d2-11f1-ac30-5f54d898a954/w:1024/p:16x9/2026-10-21T064015Z-838177920-RC2W3HAOKVGH-RTRMADP-3-USA-TRUMP-AI-DATACENTERS.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>Centro de dados de inteligência artificial da Amazon Web Services, em New Carlisle, Indiana, Estados Unidos, a 02 de Outubro de 2025.</em>
 </p>
@@ -1294,7 +1368,7 @@
     <author>
       <name>台北特约记者 陈筱涵</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F770a47dc-50c4-11ee-a73a-005056a90284%2Fw%3A480%2Fp%3A1x1%2FKINMEN-National-Park-Map-Taiwan-1.png&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/770a47dc-50c4-11ee-a73a-005056a90284/w:480/p:1x1/KINMEN-National-Park-Map-Taiwan-1.png?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>台湾海峡</em>
 </p>
@@ -1302,7 +1376,7 @@
 </p>
 <p>国民党立委罗智强12月19日列出多项质疑并指控民进党狭持司法作为清算武器。他以《我的罪名，叫「莫须有」》指控，并表示他已经做好坐牢的心理准备。他质疑，在大罢免期间，国民党从南到北的党部遭搜索，许多党职干部、志工遭约谈、羁押及起诉，但亲绿罢团也有瑕疵连署，检调却不查不办。但民进党中央新闻部副主任黄子一则反驳表示，涉案的民进党员，民进党不愿为其背书，所以不提名他们参选。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fdcb9aa1a-ebcf-11f1-b9d6-174dac1c1bf0%2Fw%3A1024%2Fp%3A16x9%2F2026-11-28T133939Z-465670415-RC2YWOAZA7FR-RTRMADP-3-TAIWAN-ELECTION.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/dcb9aa1a-ebcf-11f1-b9d6-174dac1c1bf0/w:1024/p:16x9/2026-11-28T133939Z-465670415-RC2YWOAZA7FR-RTRMADP-3-TAIWAN-ELECTION.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>2026年11月28日，在台湾台北，反对党国民党（KMT）台北市长候选人蒋万安的支持者们在其竞选总部等待地方选举计票结果，巨型屏幕上显示着计票数据。</em>
 </p>
@@ -1340,13 +1414,13 @@
     <author>
       <name>柏林特约记者 丹兰</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F62c6aefc-6ffe-11ed-9b7a-005056bf30b7%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%259F%258F%25E6%259E%2597%25E9%25A3%259E%25E9%25B8%25BF-berlinpsd.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/62c6aefc-6ffe-11ed-9b7a-005056bf30b7/w:480/p:1x1/carre-3000-%E6%9F%8F%E6%9E%97%E9%A3%9E%E9%B8%BF-berlinpsd.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>发表时间： 22/12/2026 - 13:30
 </p>
 <p>2026年即将过去，德国度过了一个什么样的年头呢？
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc238b7cc-cfef-11f1-aeb5-bba4eee3dc72%2Fw%3A1024%2Fp%3A16x9%2FAP26295456444383.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/c238b7cc-cfef-11f1-aeb5-bba4eee3dc72/w:1024/p:16x9/AP26295456444383.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>Germany's Chancellor Friedrich Merz speaks during a press conference at the Berlin Process Leaders' Summit in Sveti Stefan, Montenegro, Thursday, Oct. 22, 2026. (AP Photo/Risto Bozovic)</em>
 </p>
@@ -1385,13 +1459,13 @@
     <author>
       <name>东京特约记者 楚良一</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2c48bb24-6fe8-11ed-8e84-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E4%25B8%259C%25E4%25BA%25AC%25E4%25B8%2593%25E6%25A0%258F-relationssinojaponaises.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/2c48bb24-6fe8-11ed-8e84-005056bfb2b6/w:480/p:1x1/carre-3000-%E4%B8%9C%E4%BA%AC%E4%B8%93%E6%A0%8F-relationssinojaponaises.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>发表时间： 21/12/2026 - 16:45
 </p>
 <p>12月13日至17日，日本首相高市早苗赴美国出席G20迈阿密峰会，日本认为这是高市首相在外交上大显身手的舞台，而她遇到的两个最大的问题是，在日中关系越来越冷却的情况下，能不能有与中国高层对话的机会，再一个就是面对构成前所未有的最大战略挑战的中国，能不能得到唯一的同盟国美国的支持，而在这最重要的两个方面，都没有得到她希望得到相应的回应。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff503d702-f85a-11f1-854a-69cf48cc74da%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T162046Z-280028481-RC2S7PAHMV88-RTRMADP-3-G20-SUMMIT.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/f503d702-f85a-11f1-854a-69cf48cc74da/w:1024/p:16x9/2026-12-14T162046Z-280028481-RC2S7PAHMV88-RTRMADP-3-G20-SUMMIT.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>2026年12月14日，日本首相高市早苗、英国首相安迪·伯纳姆、中国国家主席习近平和美国总统唐纳德·特朗普，在位于佛罗里达州多拉尔（迈阿密郊区）的特朗普多拉尔国家度假村出席了二十国集团（G20）领导人峰会的全体会议。</em>
 </p>
@@ -1460,13 +1534,13 @@
     <author>
       <name>娜塔莎</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcb393878-6fff-11ed-bdaa-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%2589%25B9%25E5%2588%25AB%25E8%258A%2582%25E7%259B%25AE-programmespecial.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/cb393878-6fff-11ed-bdaa-005056bfb2b6/w:480/p:1x1/carre-3000-%E7%89%B9%E5%88%AB%E8%8A%82%E7%9B%AE-programmespecial.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>发表时间： 21/12/2026 - 11:20
 </p>
 <p>澳大利亚籍华裔新闻主播成蕾，2020年8月在中国被拘押，经历超过三年的监禁生活，直到2023年10月获释并返回澳大利亚。 之后，她将这段经历写入回忆录《如果牆能说话：她在国安牢狱的1,154天》。这本书近期也推出了中文版。 上集，我们谈到她如何踏入新闻媒体，以及那三年多失去自由的日子。这一集，我们将继续与成蕾探讨中国媒体环境的变化、新闻自由空间的收窄，以及北京如何透过跨境镇压，持续影响她在海外的工作。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F77a6d930-fd32-11f1-884f-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP26134094954003.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/77a6d930-fd32-11f1-884f-b345180e84f4/w:1024/p:16x9/AP26134094954003.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>2026年4月29日，成蕾在澳大利亚墨尔本北墨尔本市政厅的“艺术之家”演出场馆内。</em>
 </p>
@@ -1556,13 +1630,13 @@
     <author>
       <name>台北特约记者 陈筱涵</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1931358e-6ff2-11ed-95fe-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E5%25BE%25AE%25E8%25A8%2580%25E5%25BE%25AE%25E8%25AF%25AD-microconversations.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/1931358e-6ff2-11ed-95fe-005056bfb2b6/w:480/p:1x1/carre-3000-%E5%BE%AE%E8%A8%80%E5%BE%AE%E8%AF%AD-microconversations.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>发表时间： 19/12/2026 - 11:49
 </p>
 <p>2026年中国大专院校毕业生人数达1,270万人，创下新高，中国青年失业率已逼近20 %。更有网友戏称，毕业即失业，渐渐成为常态。不是个人不够努力是大环境这样，能够有工作不容易。但真的是如此吗？看看微博上中国网友们如何议论现今求职市场？
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fec41e3bc-61f0-11f1-92ac-005056a90284%2Fw%3A1024%2Fp%3A16x9%2F000-49NL3FQ.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ec41e3bc-61f0-11f1-92ac-005056a90284/w:1024/p:16x9/000-49NL3FQ.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>Des parents prennent des photos de leurs enfants à leur sortie de l'examen national d'entrée à l'université (NCEE), connu sous le nom de « gaokao », à Nankin, dans la province du Jiangsu (est de la Chine), le 9 juin 2025.</em>
 </p>
@@ -1631,7 +1705,7 @@
 </p>
 <p>发表时间： 23/12/2026 - 21:59
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F429286ee-86dc-11f1-88df-005056a90284%2Fw%3A1024%2Fp%3A16x9%2F2025-11-26-ihes-cours-hong-wang-c-christophe-peus-0269-vp.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/429286ee-86dc-11f1-88df-005056a90284/w:1024/p:16x9/2025-11-26-ihes-cours-hong-wang-c-christophe-peus-0269-vp.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>2026菲尔兹奖得主、中国数学家，法国高等科学研究院(IHES)终身教授王虹2025年11月在IHES讲课的情景。</em>
 </p>
@@ -1666,7 +1740,7 @@
 </p>
 <p>发表时间： 23/12/2026 - 19:34
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F15f97448-c65c-11f1-a807-3774aeac812a%2Fw%3A1024%2Fp%3A16x9%2FAP26285556560315.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/15f97448-c65c-11f1-a807-3774aeac812a/w:1024/p:16x9/AP26285556560315.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>Vizitatorii urmăresc un BYD ATT08 expus la Salonul Auto de la Paris, 12 octombrie 2026.</em>
 </p>
@@ -1704,7 +1778,7 @@
 </p>
 <p>发表时间： 23/12/2026 - 22:06
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fbb5aef5c-ff14-11f1-b959-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-23T175411Z-770292697-RC2RDPA57I0F-RTRMADP-3-UKRAINE-CRISIS-ATTACK-KYIV-ICRC.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/bb5aef5c-ff14-11f1-b959-c96e65c7c051/w:1024/p:16x9/2026-12-23T175411Z-770292697-RC2RDPA57I0F-RTRMADP-3-UKRAINE-CRISIS-ATTACK-KYIV-ICRC.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>Des pompiers ukrainiens interviennent près du bâtiment en feu du Comité international de la Croix-Rouge, endommagé à la suite d'une attaque aérienne russe à Kiev, le 23 décembre 2026</em>
 </p>
@@ -1734,7 +1808,7 @@
 </p>
 <p>发表时间： 23/12/2026 - 21:59
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff11432e8-fee2-11f1-a0bb-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAP26356862022307.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/f11432e8-fee2-11f1-a0bb-dda51d11c6f2/w:1024/p:16x9/AP26356862022307.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>Le président Donald Trump a rencontré le Premier ministre israélien Gadi Eisenkot, mardi 22 décembre 2026, dans sa résidence de Mar-a-Lago, à Palm Beach, en Floride.</em>
 </p>
@@ -1772,7 +1846,7 @@
 </p>
 <p>发表时间： 23/12/2026 - 21:29
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fb4baea08-fdf7-11f1-9941-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F2026-12-21T204123Z-1943326116-RC2JCPANKWY8-RTRMADP-3-USA-TRUMP.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/b4baea08-fdf7-11f1-9941-c96e65c7c051/w:1024/p:16x9/2026-12-21T204123Z-1943326116-RC2JCPANKWY8-RTRMADP-3-USA-TRUMP.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>ЗМІ дізналися про нацистське минуле родичів президента США Дональда Трампа</em>
 </p>
@@ -1804,7 +1878,7 @@
 </p>
 <p>发表时间： 23/12/2026 - 21:42
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F643780a8-ff11-11f1-93d1-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2275-actu-afp-news-576484bc-9411-49f8-ad8f-3533fd9b621b-2.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/643780a8-ff11-11f1-93d1-216aed18483f/w:1024/p:16x9/2275-actu-afp-news-576484bc-9411-49f8-ad8f-3533fd9b621b-2.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>USA: la mauvaise météo perturbe les transports mercredi (le 23 décembre 2026), jour le plus chargé dans le ciel</em>
 </p>
@@ -1844,7 +1918,7 @@
 </p>
 <p>发表时间： 23/12/2026 - 21:50
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7f0cdf26-ff12-11f1-b4ec-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FD74CQWLLKZHI7B5IWZMS7LXIKI.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/7f0cdf26-ff12-11f1-b4ec-dda51d11c6f2/w:1024/p:16x9/D74CQWLLKZHI7B5IWZMS7LXIKI.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>Le Palais de Tokyo fermera ses portes l'été prochain, pour une réouverture au public prévue début 2030</em>
 </p>
@@ -1872,7 +1946,7 @@
 </p>
 <p>发表时间： 23/12/2026 - 21:46
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fec18d1fc-ff11-11f1-ac3b-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2Ffb10c1c0-79d7-47ef-93f9-c00c3031229a.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ec18d1fc-ff11-11f1-ac3b-216aed18483f/w:1024/p:16x9/fb10c1c0-79d7-47ef-93f9-c00c3031229a.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>L'aéroport de Qlayaat, dans l'une des régions les plus pauvres du Liban, a servi, pendant des décennies, de base militaire à l'armée libanaise. Son aéroport René-Mouawad, du nom d'un ancien président libanais des années 1980, a été construit par l'armée française dans les années 1930 sous la forme d'une piste d'atterrissage.</em>
 </p>
@@ -1895,81 +1969,98 @@
     <published>2026-12-23T20:46:31+00:00</published>
   </entry>
   <entry>
-    <id>https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261214-%E5%8D%B0%E5%BA%A6%E5%90%AF%E7%94%A8%E9%A6%96%E5%BA%A7%E7%A8%80%E5%9C%9F%E7%A3%81%E9%93%81%E5%B7%A5%E5%8E%82-%E5%87%8F%E5%B0%91%E4%BE%9D%E8%B5%96%E4%B8%AD%E5%9B%BD%E8%BF%9B%E5%8F%A3</id>
-    <title>印度启用首座稀土磁铁工厂 减少依赖中国进口</title>
-    <updated>2026-12-14T19:00:27+00:00</updated>
+    <id>https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261224-%E4%B8%A4%E5%8F%AA-%E5%87%BA%E7%94%9F-%E4%BA%8E%E9%95%BF%E6%98%A5%E5%B8%82%E7%9A%84%E5%B0%8F%E4%BC%81%E9%B9%85%E5%88%9A%E6%BB%A1%E6%9C%88</id>
+    <title>两只“出生”于长春市的小企鹅刚满月</title>
+    <updated>2026-12-24T20:55:33+00:00</updated>
+    <content type="html"><![CDATA[<p>中国 – 今年11月底，吉林省今年一对儿巴布亚企鹅宝宝在长春中泰海洋世界顺利破壳降生。现在已满月企鹅获悉心照料 “长海儿”和“春生儿”是在吉林长春降生的一对企鹅宝宝。刚满一个月的两只小企鹅，现阶段正接受人工辅助喂养。
+</p>
+<p>发表时间： 24/12/2026 - 21:55
+</p>
+<p align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/587f86b8-ffdc-11f1-9c64-216aed18483f/w:1024/p:16x9/2f40055f7e1b715310af42b28854b6049ab81feb13f1c3e0b5ffc297cf746c4c.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>Penguin keepers hand-feeding the gentoo chick (left) and Pascale, the rescued rockhopper penguin (right)</em>
+</p>
+<p>Penguin keepers hand-feeding the gentoo chick (left) and Pascale, the rescued rockhopper penguin (right) © MANDAI WILDLIFE GROUP
+</p>
+<p>“长海儿”和“春生儿”是吉林长春中泰海洋世界孵化的一对巴布亚企鹅宝宝，也是今年吉林省破壳降生的第一窝巴布亚企鹅。
+</p>
+<p>两枚受精蛋分别于 2026 年 11 月 16 日和 11 月 20 日破壳（孵化率 100%），12 月 8 日在全网征名票选后正式公布大名。
+</p>
+<p>老大“长海儿”取自“长春中泰海洋世界”，老二“春生儿”取自“长春”，寓意四时常春、生生不息。
+</p>
+<p>截至 12 月下旬刚满月不久，正处于人工辅助喂养阶段（此前报道体重分别约 1100 克和 800～880 克），预计约 90 天长到亚成体/成年体型；幼崽暂难分辨雌雄。
+</p>]]></content>
+    <link href="https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261224-%E4%B8%A4%E5%8F%AA-%E5%87%BA%E7%94%9F-%E4%BA%8E%E9%95%BF%E6%98%A5%E5%B8%82%E7%9A%84%E5%B0%8F%E4%BC%81%E9%B9%85%E5%88%9A%E6%BB%A1%E6%9C%88"/>
+    <summary>今年11月底，吉林省今年一对儿巴布亚企鹅宝宝在长春中泰海洋世界顺利破壳降生。现在已满月企鹅获悉心照料 “长海儿”和“春生儿”是在吉林长春降生的一对企鹅宝宝。刚满一个月的两只小企鹅，现阶段正接受人工辅助喂养。</summary>
+    <category term="动物保护"/>
+    <category term="中国"/>
+    <published>2026-12-24T20:55:33+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261211-%E5%9B%A0%E6%8A%B1%E7%8E%A9%E5%81%B6%E8%B5%B0%E7%BA%A2-%E6%97%A5%E6%9C%AC%E5%B0%8F%E7%8C%95%E7%8C%B4punch%E7%A6%BB%E4%B8%96</id>
+    <title>因抱玩偶走红 日本小猕猴Punch离世</title>
+    <updated>2026-12-11T18:24:32+00:00</updated>
     <author>
       <name>娜塔莎</name>
     </author>
-    <content type="html"><![CDATA[<p>印度星期一在中部城市海得拉巴启用全国首座稀土磁铁制造工厂，目标是减少对中国进口稀土产品的依赖。
+    <content type="html"><![CDATA[<p>据法新社报道，日本千叶县市川市动物园星期五宣布，曾经风靡全球社交媒体的日本猕猴“Punch”已经去世，终年一岁。
 </p>
-<p>将 RFI 添加到 Google 收藏夹中
+<p>发表时间： 11/12/2026 - 19:22 更改时间： 11/12/2026 - 19:24
 </p>
-<p>以便在搜索结果中优先显示 RFI 的内容。
+<p align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/c7b431e8-f58f-11f1-9cb4-f11af202405b/w:1024/p:16x9/2026-12-11T114251Z-1243372922-RC2UOJA75APJ-RTRMADP-3-JAPAN-PUNCH-MONKEY.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F99156060-f7f0-11f1-a657-39a63247833c%2Fw%3A1024%2Fp%3A16x9%2FAP9690048429742680-1.jpg&q=75"/>
+<p align="center"><em>2026年2月19日，在日本千叶县市川市市川市动物园，一只名叫“Punch”的日本猕猴幼崽站在一只猩猩毛绒玩具旁边，手里拿着一根树枝。</em>
 </p>
-<p align="center"><em>美国公司MP Materials位于德克萨斯州沃思堡市的工厂内，一名工作人员正在检查一块稀土磁铁。</em>
+<p>2026年2月19日，在日本千叶县市川市市川市动物园，一只名叫“Punch”的日本猕猴幼崽站在一只猩猩毛绒玩具旁边，手里拿着一根树枝。 © Kim Kyung-Hoon, Reuters
 </p>
-<p>美国公司MP Materials位于德克萨斯州沃思堡市的工厂内，一名工作人员正在检查一块稀土磁铁。 © AP
+<p>Punch出生后遭到母猴遗弃，因为总是紧紧抱着一只宜家猩猩玩偶而意外走红。动物园今年二月开始在社交平台发布它努力融入猴群的影片，吸引了世界各地网友关注，并掀起“#HangInTherePunch”的应援热潮。
 </p>
-<p>法新社报道，这座由印度企业Midwest Energy兴建的工厂，投资约2,500万欧元，初期年产能为500吨。稀土磁铁广泛应用于汽车、智能手机和国防工业，是高科技制造的重要零部件。
+<p>法新社引述动物园消息说，Punch星期五中午12点10分在园内兽医院死亡。市川市市长田中甲也在社交平台发文证实消息，形容这是“令人无比悲伤的消息”。
 </p>
-<p>中国目前仍是全球最大的稀土开采和加工国，并曾限制对部分国家出口稀土，令各国加快建立本土供应链。
+<p>据报道，Punch从本周三开始出现食欲下降、身体虚弱等症状。粪便检测显示，它感染了肠道寄生虫疾病——小袋虫病。虽然接受药物治疗，并多次输液抢救，但星期五病情急剧恶化。园方表示，兽医和饲养员进行了心肺复苏、注射强心药等抢救措施，但最终仍未能挽回它的生命。
 </p>
-<p>虽然印度拥有丰富的稀土资源，但长期开发不足。印度政府预计，到2030年，国内稀土磁铁需求将增加一倍，并已于2025年推出总值8亿1,500万美元的扶持计划，目标把年产能提升至6,000吨，加强供应自主，并推动印度成为全球稀土产业的重要参与者。
+<p>法新社指出，Punch走红后，不仅让动物园游客人数大幅增加，还收到来自世界各地约2500张生日贺卡。不过，它也曾因爆红而受到骚扰，包括有人闯入猴舍拍摄，以及有人向猴群照射激光。
+</p>
+<p>市川市政府表示，将择日为Punch举行告别仪式，并感谢全球支持者一路以来给予它的关爱。
 </p>]]></content>
-    <link href="https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261214-%E5%8D%B0%E5%BA%A6%E5%90%AF%E7%94%A8%E9%A6%96%E5%BA%A7%E7%A8%80%E5%9C%9F%E7%A3%81%E9%93%81%E5%B7%A5%E5%8E%82-%E5%87%8F%E5%B0%91%E4%BE%9D%E8%B5%96%E4%B8%AD%E5%9B%BD%E8%BF%9B%E5%8F%A3"/>
-    <summary>印度星期一在中部城市海得拉巴启用全国首座稀土磁铁制造工厂，目标是减少对中国进口稀土产品的依赖。</summary>
-    <category term="印度"/>
-    <category term="中国"/>
-    <category term="稀土"/>
+    <link href="https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261211-%E5%9B%A0%E6%8A%B1%E7%8E%A9%E5%81%B6%E8%B5%B0%E7%BA%A2-%E6%97%A5%E6%9C%AC%E5%B0%8F%E7%8C%95%E7%8C%B4punch%E7%A6%BB%E4%B8%96"/>
+    <summary>据法新社报道，日本千叶县市川市动物园星期五宣布，曾经风靡全球社交媒体的日本猕猴“Punch”已经去世，终年一岁。</summary>
+    <category term="日本"/>
+    <category term="动物保护"/>
     <category term="亚洲"/>
-    <published>2026-12-14T19:00:27+00:00</published>
+    <published>2026-12-11T18:22:17+00:00</published>
   </entry>
   <entry>
-    <id>https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261222-%E6%97%A5%E6%9C%AC%E5%85%B3%E8%A5%BF%E7%BB%8F%E6%B5%8E%E7%95%8C%E4%B8%8E%E4%B8%AD%E5%9B%BD%E5%89%AF%E6%80%BB%E7%90%86%E4%BC%9A%E8%B0%88-%E8%A6%81%E6%B1%82%E5%8A%A0%E5%BF%AB%E5%AE%A1%E6%89%B9%E7%A8%80%E5%9C%9F%E5%87%BA%E5%8F%A3%E5%B9%B6%E8%B4%B7%E4%B8%8E%E7%86%8A%E7%8C%AB</id>
-    <title>日本关西经济界与中国副总理会谈 要求加快审批稀土出口并贷与熊猫</title>
-    <updated>2026-12-22T14:58:27+00:00</updated>
-    <author>
-      <name>东京特约记者 楚良一</name>
-    </author>
-    <content type="html"><![CDATA[<p>由关西经济联合会会长松本正义和大阪商工会议所会长鸟井信吾担任共同团长的关西经济界代表团，21日在北京人民大会堂与主要负责中国经济政策的国务院副总理何立峰举行了会谈。
+    <id>https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20260308-%E7%88%B1%E6%8A%A4%E6%B5%81%E6%B5%AA%E5%8A%A8%E7%89%A9-%E6%B3%95%E5%AA%92%E5%85%B3%E6%B3%A8%E4%B8%AD%E5%9B%BD%E6%9A%96%E5%BF%83%E7%8C%AB%E5%92%96</id>
+    <title>爱护流浪动物 法媒关注中国暖心猫咖</title>
+    <updated>2026-03-08T20:55:47+00:00</updated>
+    <content type="html"><![CDATA[<p>中国 – 中国的宠物产业迅速发展，但同时也有一些养不起猫、狗的主人丢弃了它们。法国《世界报》记者8日刊文表示：在中国，很多动物因为兽医费用过高而被遗弃。95后的北京青年韩子豪创建的“山谷店”引发了法国记者的极大兴趣。
 </p>
-<p>发表时间： 22/12/2026 - 10:52 更改时间： 22/12/2026 - 15:58
+<p>发表时间： 08/03/2026 - 21:55 更改时间： 08/03/2026 - 21:55
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2205ecec-2bc2-11f1-bb61-005056a97e36%2Fw%3A1024%2Fp%3A16x9%2FCHINE-JAPON-DRAPEAUX.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/168ad518-1b31-11f1-b02a-005056a90284/w:1024/p:16x9/1200x680-dog-festival.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><em>Les drapeaux chinois et japonais côte à côte lors de la cérémonie de clôture des Jeux asiatiques, le 8 octobre 2023 à Hangzhou.</em>
+<p align="center"><em>"Dog Eating Festival" à Yulin (Jie Zhao)</em>
 </p>
-<p>Les drapeaux chinois et japonais côte à côte lors de la cérémonie de clôture des Jeux asiatiques, le 8 octobre 2023 à Hangzhou. AP - Eugene Hoshiko
+<p>"Dog Eating Festival" à Yulin (Jie Zhao) © LP/Victoire Haffreingue Getty
 </p>
-<p>自日本首相高市早苗围绕台湾有事的国会答辩以来，这是关西经济界大型代表团首次访华并与中国政府高层官员举行会谈。
+<p>《世界报》写道：过去二十年来，宠物在中国城市和人们的生活中扮演着越来越重要的角色。如此庞大的市场也导致了大量的宠物被遗弃。面对监管的缺失，民间社会组织起来，给流浪动物提供一个温暖的家。
 </p>
-<p>据代表团秘书处介绍，松本表示：“关西经济界历来重视与中国的联系。”他表达了对恢复关西国际机场与中国各地之间的航线，以及加快稀土和重要矿产的出口许可审批、简化海关手续等方面的期待。此外，他还表达了希望中国再次出借大熊猫的愿望。
+<p>法国记者表示，自2018年开始，顾客只需花几元人民币就可以尽情抚摸这些被丢弃的宠物。韩子豪告诉法国记者，他收门费是为了缴纳300平米的租金、水电费、食物费和兽医费用。这个被命名为“平行世界”的公益猫咖是为曾被遗弃的猫咪建一个新家。
 </p>
-<p>据称，何立峰副总理虽然没有作出具体答复，但也表示期待日本经济界与中国企业加强合作。他希望日本关西经济界继续发扬“以民促官、以经促政”传统，推动日方遵守正确立场，为中日经贸合作创造良好条件。
+<p>韩子豪和同学们还一起为这间小小的救助站起了个名字——“平行世界”。
 </p>
-<p>在东京上野动物园出生的雌性大熊猫香香，2023年2月回归中国，一对大熊猫晓晓及蕾蕾，也在今年1月从上野动物园送返中国，目前日本境内从1972年以来首次处于无大熊猫状态。
+<p>谈起这个名字的由来，韩子豪至今仍带著一分学生时代的理想主义。他希望在这个温暖的小世界里，曾被遗弃的毛孩子们能拥有平等的生存权利。“希望在猫咖这方小小天地里，小动物们的命运是公平的。在现实世界之外再创造一个新的世界，这就是‘平行世界’。
 </p>
-<p>何立峰提及自己去年曾赴日本参加大阪·关西世博会。何立峰表示：“我们就关西与中国经济界的交流以及其他活动进行了富有意义的讨论。然而，此后形势发生了变化。”“经济与政治并非毫无关联”，并就日本新制定的三份安保文件阐述了中方立场。
+<p>韩子豪对法国记者表示，能好好对待流浪动物对她来说是一项至高无上的成就。 “韩子豪希望将自己的时间、精力和有限的资源奉献给弱势群体，帮助他们重获安全和希望！”
 </p>
-<p>另据报道，日中经济协会已于12月14日透露，正在向中方提出，希望于2027年3月下旬访问北京。如果成行，这将是自上一次2025年2月访华以来，时隔约两年的再次访问。由于高市早苗首相2025年11月围绕台湾有事发表相关言论，访华活动一直停滞不前。
-</p>
-<p>代表团预计将由日中经济协会会长进藤孝生、日本经济团体联合会（经团联）会长筒井义信、日本商工会议所会头小林健等经济团体负责人及企业高管组成。日中经济协会计划于12月内开始征集参加此次访问的企业。
-</p>
-<p>而共同社22日报道，中国政府已决定，时隔两年再次邀请日立制作所、瑞穗金融集团、野村控股等日本企业高管，参加将于2027年3月在北京市举办的国际会议。这有可能成为日中高层经济关系出现改善迹象的一个信号。
-</p>
-<p>由于中国对日本首相高市早苗围绕台湾有事的国会答辩表示强烈不满，2026年日本企业高管未获邀请。
-</p>
-<p>多名日中关系人士于22日透露了这一消息。此次国际会议名为“中国发展高层论坛”，每年都会汇聚全球知名企业的高层负责人。
+<p>法国记者表示，《北京青年报》报道了韩子豪的公益活动。相关报道标题为“95后小伙儿的猫咖救助站”。
 </p>]]></content>
-    <link href="https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261222-%E6%97%A5%E6%9C%AC%E5%85%B3%E8%A5%BF%E7%BB%8F%E6%B5%8E%E7%95%8C%E4%B8%8E%E4%B8%AD%E5%9B%BD%E5%89%AF%E6%80%BB%E7%90%86%E4%BC%9A%E8%B0%88-%E8%A6%81%E6%B1%82%E5%8A%A0%E5%BF%AB%E5%AE%A1%E6%89%B9%E7%A8%80%E5%9C%9F%E5%87%BA%E5%8F%A3%E5%B9%B6%E8%B4%B7%E4%B8%8E%E7%86%8A%E7%8C%AB"/>
-    <summary>由关西经济联合会会长松本正义和大阪商工会议所会长鸟井信吾担任共同团长的关西经济界代表团，21日在北京人民大会堂与主要负责中国经济政策的国务院副总理何立峰举行了会谈。</summary>
+    <link href="https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20260308-%E7%88%B1%E6%8A%A4%E6%B5%81%E6%B5%AA%E5%8A%A8%E7%89%A9-%E6%B3%95%E5%AA%92%E5%85%B3%E6%B3%A8%E4%B8%AD%E5%9B%BD%E6%9A%96%E5%BF%83%E7%8C%AB%E5%92%96"/>
+    <summary>中国的宠物产业迅速发展，但同时也有一些养不起猫、狗的主人丢弃了它们。法国《世界报》记者8日刊文表示：在中国，很多动物因为兽医费用过高而被遗弃。95后的北京青年韩子豪创建的“山谷店”引发了法国记者的极大兴趣。</summary>
+    <category term="动物保护"/>
     <category term="中国"/>
-    <category term="日本"/>
-    <category term="亚洲"/>
-    <published>2026-12-22T09:52:49+00:00</published>
+    <published>2026-03-08T20:55:12+00:00</published>
   </entry>
   <entry>
     <id>https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261223-%E9%87%8D%E5%BA%86%E5%89%8D%E5%B8%82%E9%95%BF%E8%83%A1%E8%A1%A1%E5%8D%8E%E8%90%BD%E9%A9%AC-%E9%81%AD%E5%BC%80%E9%99%A4%E5%85%9A%E7%B1%8D%E5%85%AC%E8%81%8C</id>
@@ -1982,7 +2073,7 @@
 </p>
 <p>发表时间： 23/12/2026 - 14:47 更改时间： 23/12/2026 - 14:47
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F54550e38-fed7-11f1-bb21-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FAP26327805329934.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/54550e38-fed7-11f1-bb21-93f4f5b28d02/w:1024/p:16x9/AP26327805329934.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>资料图片——2026年3月3日，在中国北京人民大会堂举行的中国人民政治协商会议（CPPCC）开幕前新闻发布会上，士兵们在天安门广场的国家旗前站岗。</em>
 </p>
@@ -2016,7 +2107,7 @@
 </p>
 <p>美国影星兼导演克林特·伊斯特伍德周二在加州卡梅尔的自家牧场安然离世，享年96岁，死因为自然原因。其家庭经纪人苏西·阿龙斯发表声明：“我们怀着无比沉痛的心情宣布克林特·伊斯特伍德逝世”，并称他“在起伏的山丘与百年橡树、草莓树和松树间平静离去”，消息由《纽约时报》率先披露。法国各大日报随后迅速在头版或文化版重点报道了这一消息。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6c5fe0d8-feb0-11f1-b416-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2F2026-12-22T222456Z-581759869-HP1EMCM1Q9I07-RTRMADP-3-USA-TRUMP.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6c5fe0d8-feb0-11f1-b416-dda51d11c6f2/w:1024/p:16x9/2026-12-22T222456Z-581759869-HP1EMCM1Q9I07-RTRMADP-3-USA-TRUMP.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>美国总统唐纳德·特朗普</em>
 </p>
@@ -2024,7 +2115,7 @@
 </p>
 <p>《解放报》以《克林特·伊斯特伍德之死：善、恶与巨人》为题，回顾了这位从塞尔吉奥·莱昂内的西部片中被发掘、因《警探哈里》成为传奇、后以《不可饶恕》《廊桥遗梦》等片成为备受推崇的多产导演的一生，称其为好莱坞“长寿非凡的重量级人物”。並强调他是“好莱坞最后的古典大师”：从道德暧昧的西部片到哲学寓言，他毕生都在以美国暴烈的历史为背景，叩问“美国英雄”这一形象。他一生参与百余部影片，1993年凭《不可饶恕》、2005年凭《百万美元宝贝》两夺奥斯卡最佳影片与最佳导演，94岁高龄还完成了第41部、也是最后一部导演作品《 juror No.2》（2024）。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fac696240-feaa-11f1-a922-b345180e84f4%2Fw%3A1024%2FAP26357117388613.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ac696240-feaa-11f1-a922-b345180e84f4/w:1024/AP26357117388613.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>Clint Eastwood, réalisateur et acteur principal de « Gran Torino », arrive à la première du film aux studios Warner Bros. à Burbank, en Californie, le mardi 9 décembre 2008.</em>
 </p>
@@ -2061,75 +2152,5 @@
     <category term="芯片"/>
     <category term="法国报纸摘要"/>
     <published>2026-12-23T10:53:35+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261223-%E4%B8%AD%E5%9B%BD%E9%87%8D%E7%BD%9A%E4%B8%A4%E5%AE%B6%E6%97%A5%E8%B5%84%E4%BC%81%E4%B8%9A%E8%BF%9D%E8%A7%84%E5%87%BA%E5%8F%A3%E9%95%93</id>
-    <title>中国重罚两家日资企业违规出口镓</title>
-    <updated>2026-12-23T10:40:49+00:00</updated>
-    <author>
-      <name>娜塔莎</name>
-    </author>
-    <content type="html"><![CDATA[<p>中国商务部周三宣布，两家在华日资企业因违反《中华人民共和国出口管制法》相关规定，遭到行政处罚。商务部表示，信越（长汀）科技有限公司和赣州三德稀土产业有限公司“规避中国出口管制措施，未经许可擅自大量出口管制物项金属镓”，因此被责令停止违法行为、没收违法所得，并分别处以约人民币4.45亿元和7355万元罚款，合计超过5亿元人民币。
-</p>
-<p>发表时间： 23/12/2026 - 09:38 更改时间： 23/12/2026 - 11:40
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F30f74bf2-feac-11f1-a001-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-23T065422Z-1531347809-RC2GX1A8X8RR-RTRMADP-3-CHINA-JAPAN-GALLIUM.jpg&q=75"/>
-</p>
-<p align="center"><em>资料图片：在这张摄于2023年7月6日的插图中，中国国旗被放置在元素周期表中镓和锗元素的旁边。</em>
-</p>
-<p>资料图片：在这张摄于2023年7月6日的插图中，中国国旗被放置在元素周期表中镓和锗元素的旁边。 © Florence Lo, Reuters
-</p>
-<p>商务部表示，办案过程中依法向两家公司送达行政处罚告知书，充分听取陈述、申辩，并应企业要求举行听证会，保障当事人法定权利。对于外界关注是否影响中日经贸关系，商务部强调，相关案件“仅针对个别违法违规企业，不影响中日正常经贸往来”，并表示“诚信守法的外资企业完全无需担心”。
-</p>
-<p>路透社报道，日本信越化学及日本经济产业省目前尚未回应置评请求；赣州三德则表示，不评论商务部声明。
-</p>
-<p>中央社指出，镓广泛应用于半导体、通信及国防等领域，是重要的战略金属。美国地质调查局数据显示，2024年全球镓产量约760公吨，其中约99%来自中国。中国自2023年起对镓实施出口管制，在全球关键矿产供应链中占据主导地位。
-</p>
-<p>与此同时，路透社引述知情人士报道，北京正考虑进一步扩大稀土出口限制，甚至可能实施更广泛的禁令，以回应美国针对先进人工智能芯片及芯片制造设备的新一轮限制措施。相关讨论包括是否将管制范围扩大至含有中国稀土材料的外国制造芯片设备。
-</p>
-<p>报道指出，美国国会日前通过新的芯片出口限制措施，要求荷兰、日本等盟友加强对华芯片设备出口管制。分析人士警告，如果中国以稀土供应作为反制工具，可能进一步增加全球半导体供应链的不确定性。
-</p>]]></content>
-    <link href="https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261223-%E4%B8%AD%E5%9B%BD%E9%87%8D%E7%BD%9A%E4%B8%A4%E5%AE%B6%E6%97%A5%E8%B5%84%E4%BC%81%E4%B8%9A%E8%BF%9D%E8%A7%84%E5%87%BA%E5%8F%A3%E9%95%93"/>
-    <summary>中国商务部周三宣布，两家在华日资企业因违反《中华人民共和国出口管制法》相关规定，遭到行政处罚。商务部表示，信越（长汀）科技有限公司和赣州三德稀土产业有限公司“规避中国出口管制措施，未经许可擅自大量出口管制物项金属镓”，因此被责令停止违法行为、没收违法所得，并分别处以约人民币4.45亿元和7355万元罚款，合计超过5亿元人民币。</summary>
-    <category term="中国"/>
-    <category term="日本"/>
-    <category term="稀土"/>
-    <published>2026-12-23T08:38:19+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261222-%E4%B8%AD%E5%95%86%E5%8A%A1%E9%83%A8-%E5%AF%B9%E6%AC%A7%E7%9B%9F%E4%B9%B3%E5%88%B6%E5%93%81%E5%BE%81%E5%8F%8D%E8%A1%A5%E8%B4%B4%E7%A8%8E%E7%AC%A6%E5%90%88%E4%B8%96%E8%B4%B8%E8%A7%84%E5%88%99</id>
-    <title>中商务部：对欧盟乳制品征反补贴税符合世贸规则</title>
-    <updated>2026-12-22T20:57:51+00:00</updated>
-    <content type="html"><![CDATA[<p>中国 – 12月22日，在布鲁塞尔就中国对部分欧洲乳制品加征关税一事向世界贸易组织（WTO）提起申诉后，北京誓言将“捍卫自身合法权益”。中国最初对欧盟乳制品加征了较高的关税，但在今年2月，随着双方寻求缓和紧张关系，中国将关税降至7.4%至11.7%之间。
-</p>
-<p>发表时间： 22/12/2026 - 21:57
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F4c5ec332-fe4a-11f1-829d-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F0e66237bee23144a6e0fcf0d0878b252968c238c518cba659ab15d6aae7c6996.jpg&q=75"/>
-</p>
-<p align="center"><em>Beijing imposed the duties in the wake of a trade spat with Brussels that saw the two economic giants implementing tit-for-tat measures.</em>
-</p>
-<p>Beijing imposed the duties in the wake of a trade spat with Brussels that saw the two economic giants implementing tit-for-tat measures. © REUTERS
-</p>
-<p>欧盟农业专员克里斯托夫·汉森（Christophe Hansen）周一表示，这些关税“毫无根据，具有报复性质，违反了世贸组织规则”。
-</p>
-<p>北京商务部表示，“中国在运用贸易救济措施维护公平自由贸易方面一贯保持谨慎克制”。一位商务部官员在一份声明中表示，“中国将按照世贸组织争端解决程序处理后续事宜，并将坚决捍卫自身合法权益。”
-</p>
-<p>在与布鲁塞尔爆发贸易争端后，北京方面对一系列商品（从酒类到电动汽车）采取了针锋相对的措施。
-</p>
-<p>此次关税下调涉及多种商品，包括新鲜和加工奶酪、凝乳、蓝纹奶酪以及部分牛奶和奶油。北京方面表示，此次关税下调是基于一项调查，该调查发现欧盟“补贴”产品对中国乳制品行业造成了“实质性损害”。北京方面还表示，此次关税下调是基于一项调查，该调查发现欧盟“补贴”产品对中国乳制品行业造成了“实质性损害”。
-</p>
-<p>欧盟驳斥了这一调查结果，并已向世贸组织提起诉讼，要求进行磋商。布鲁塞尔和北京现在有两个月的时间来寻求双方都能接受的解决方案，否则该问题将提交专家组进行裁决。
-</p>
-<p>此前，双方在10月份达成了一项协议，限制中国混合动力汽车进口到欧盟，但此后双方的贸易关系一直处于脆弱状态。由27个成员国组成的欧盟日益担忧来自中国的进口增长。去年，欧盟与世界第二大经济体中国的贸易逆差扩大到每天约10亿欧元。
-</p>
-<p>周二，北京最高外交官王毅在与欧盟外交事务负责人卡娅·卡拉斯（Kaja Kallas）的通话中表示，“中国是欧洲的伙伴，而不是竞争对手”。
-</p>
-<p>王毅办公室发表声明称，中方希望欧盟“继续把中国当作伙伴，并将互利合作置于中欧关系的核心”。
-</p>]]></content>
-    <link href="https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261222-%E4%B8%AD%E5%95%86%E5%8A%A1%E9%83%A8-%E5%AF%B9%E6%AC%A7%E7%9B%9F%E4%B9%B3%E5%88%B6%E5%93%81%E5%BE%81%E5%8F%8D%E8%A1%A5%E8%B4%B4%E7%A8%8E%E7%AC%A6%E5%90%88%E4%B8%96%E8%B4%B8%E8%A7%84%E5%88%99"/>
-    <summary>12月22日，在布鲁塞尔就中国对部分欧洲乳制品加征关税一事向世界贸易组织（WTO）提起申诉后，北京誓言将“捍卫自身合法权益”。中国最初对欧盟乳制品加征了较高的关税，但在今年2月，随着双方寻求缓和紧张关系，中国将关税降至7.4%至11.7%之间。</summary>
-    <category term="欧洲"/>
-    <category term="中国"/>
-    <published>2026-12-22T20:57:51+00:00</published>
   </entry>
 </feed>

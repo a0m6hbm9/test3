@@ -72,11 +72,13 @@
 
 *2026-12-24 23:27｜更新：2026-12-25 00:14｜Nhan Dan Online*
 
+当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1571.11点和245.72点。
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw1RGX4vdZZ_O_sNz03M5GJu8CqHwK9ZcY-t9rI7TdJUeQ%2F1-4986.png.webp&q=75"></div>
 
-2026年12月24日星期四 23:27
+2026年12月08日星期二 13:52
 
-当天，胡志明市证券交易所的越南指数（VN-Index）和河内证券交易所的河内指数（HNX-Index）分别收报1571.11点和245.72点。
+面对越南证券市场升级为次级新兴市场后吸引国际资本流动的机遇，按照国际惯例对环境、社会和公司治理（ESG）信息披露进行标准化，正成为提升上市企业竞争力的迫切要求。 ​
 
 標籤：越南证券市场、越南指数、河内指数、'越南证券市场、河内指数'
 

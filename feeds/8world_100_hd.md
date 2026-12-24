@@ -70,68 +70,6 @@ Derrick从青少年时期便开始与朋友庆祝圣诞节，喜欢交换礼物�
 
 
 ---
-### 荷兰法院下令禁售Meta智能眼镜 理由：偷拍风险不可接受
-
-*2026-12-24 23:30｜8world*
-
-摘要：荷兰法院24日临时裁定Meta智能眼镜威胁隐私，须立即停止在荷兰销售。
-
-法院认为产品外观隐蔽、拍摄指示灯提醒不足，可能助长他人不知情下被拍摄。
-
-Meta将上诉；若明年1月18日起不遵守裁决，将面对每日10万欧元罚款。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_233022.png%3Fitok%3Dx1gjc254&q=75"></div><p align="center"><em>Meta生产的智能眼镜。（图：路透社）</em></p>
-
-荷兰法院裁定美国科技巨头Meta生产的智能眼镜对隐私构成不可接受的威胁，必须立即停止在荷兰销售这款产品。Meta表示会提出上诉。
-
-路透社报道，荷兰阿姆斯特丹地方法院今天（24日）作出这项临时裁决，理由是这类设备让大规模偷拍成为可能，对个人隐私构成不可接受的威胁。
-
-根据法院的裁决摘要，Meta智能眼镜的外观设计较为隐蔽，而且拍摄指示灯未能发挥有效的提醒作用，使得佩戴者更容易在他人不知情的情况下进行拍摄。
-
-尽管这项临时禁令仅适用于荷兰，但它已成为迄今全球针对配备摄像头的智能眼镜最严厉的限制措施之一，也可能促使欧洲进一步加强对Meta及其竞争对手的隐私监管。
-
-自明年1月18日起，如果Meta未遵守裁决，将面临每天10万欧元的罚款，累计罚款上限为1000万欧元。
-
-同时，法院也驳回了Meta有关产品滥用责任应由用户承担的辩解。Meta表示会提出上诉。
-
-標籤：智能眼镜、Smart Glasses、Meta
-
-
----
-### 洛曼：佐哈利违党意留任部长 已自动丧失党籍
-
-*2026-12-24 23:00｜8world*
-
-马来西亚国民阵线最大成员党巫统的最高理事洛曼声称，党副主席佐哈利违反党意，宣布留任部长，因此已自动丧失党籍。洛曼在社交网站Facebook贴文表示，巫统最高理事会在最近的特别会议上，一致赞同党主席阿末扎希的立场，也就是巫统与国阵撤回对首相安华的支持，巫统的所有正副部长将辞去内阁职务。洛曼表示，所有最高理事当时都同意，凡是接受安华政府官职者，一律自动丧失党籍，且无需交由纪律委员会处理。马国国家元首苏丹依布拉欣今早谕令全体巫统正副部长继续留任，以确保国家政务得以继续推进。担任投资、贸易及工业部长的佐哈利随后率先回应，表明会尊重元首指示，继续履行职务，直到本届政府任期届满为止。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_230426.png%3Fitok%3D2-rJdczI&q=75"></div><p align="center"><em>佐哈利。（图：马新社）</em></p>
-
-Lokman: Johari automatically lost party membership by defying UMNO and staying on as Minister
-
-UMNO supreme council member Lokman claimed that vice-president and Minister Johari had automatically lost his party membership by announcing that he would remain in his post.
-
-Lokman said the UMNO supreme council had agreed to withdraw its support for Prime Minister Anwar Ibrahim, and that all Ministers and deputy ministers must resign from the Cabinet.
-
-Malaysia's King instructed UMNO Ministers and deputy ministers this morning to remain in their posts; Johari said he would respect the directive and continue serving until the government's term ends.
-
-马来西亚国民阵线最大成员党巫统的最高理事洛曼声称，，因此已自动丧失党籍。
-
-洛曼在社交网站Facebook贴文表示，巫统最高理事会在最近的特别会议上，一致赞同党主席阿末扎希的立场，也就是巫统与国阵撤回对首相安华的支持，巫统的所有正副部长将辞去内阁职务。
-
-洛曼表示，所有最高理事当时都同意，凡是接受安华政府官职者，一律自动丧失党籍，且无需交由纪律委员会处理。
-
-马国国家元首苏丹依布拉欣今早谕令全体巫统正副部长继续留任，以确保国家政务得以继续推进。
-
-担任投资、贸易及工业部长的佐哈利随后率先回应，表明会尊重元首指示，继续履行职务，直到本届政府任期届满为止。
-
-標籤：马国国阵退出团结政府、UMNO、巫统
-
-
----
 ### 乌节路平安夜派对人山人海 海内外访客齐迎圣诞
 
 *2026-12-24 22:30｜8world*
@@ -162,7 +100,7 @@ Malaysia's King instructed UMNO Ministers and deputy ministers this morning to r
 
 也有家长趁着学校假期，带孩子到乌节路走走。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fxmas_1.jpeg%3Fitok%3DySyyeo9h&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/xmas_1.jpeg?w=1200&ssl=1&quality=75"></div>
 
 乌节路平安夜圣诞派对热闹登场，吸引大批海内外访客到场同欢共乐。（图：李怡桦）
 
@@ -219,98 +157,6 @@ Malaysia's King instructed UMNO Ministers and deputy ministers this morning to r
 一些网民也把今天这起发生在裕廊西的案件形容为GTA6戏码再度上演。
 
 標籤：新加坡警察部队、裕廊西、jurong west、GTA6、持刀
-
-
----
-### 伊朗公开多地无人机生产画面
-
-*2026-12-24 22:25｜8world*
-
-伊朗国家电视台展示多个生产各类无人机的车间。法新社报道，伊朗国家电视台今天（24日）播放全国各地车间画面，可见工作人员正在制造“第一人称视角”（FPV）无人机。这类无人机由操作员通过实时摄像头画面进行远程操控。报道称，这些FPV无人机具备隐身性能，能够规避探测，最高时速可达300公里。伊朗陆军司令贾汉沙希在电视报道中说：“伊朗陆军目前正在生产各类微型无人机和FPV无人机，包括侦察型、作战型，以及自杀式（神风特攻型）无人机。”他还表示，FPV无人机能发挥重要作用，实施精确打击、确保目标彻底摧毁，并降低作战成本。
-
-摘要：伊朗国家电视台24日展示全国多个车间生产各类无人机的画面。
-
-画面显示工作人员制造FPV无人机，伊朗陆军称包括侦察型、作战型和自杀式无人机。
-
-报道指FPV无人机具隐身性能、可规避探测，最高时速达300公里。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_225103.png%3Fitok%3D1ZHueC5I&q=75"></div><p align="center"><em>导弹与无人机展览。（图：法新社）</em></p>
-
-伊朗国家电视台展示多个生产各类无人机的车间。
-
-法新社报道，伊朗国家电视台今天（24日）播放全国各地车间画面，可见工作人员正在制造“第一人称视角”（FPV）无人机。
-
-这类无人机由操作员通过实时摄像头画面进行远程操控。
-
-报道称，这些FPV无人机具备隐身性能，能够规避探测，最高时速可达300公里。
-
-伊朗陆军司令贾汉沙希在电视报道中说：“伊朗陆军目前正在生产各类微型无人机和FPV无人机，包括侦察型、作战型，以及自杀式（神风特攻型）无人机。”
-
-他还表示，FPV无人机能发挥重要作用，实施精确打击、确保目标彻底摧毁，并降低作战成本。
-
-標籤：无人机、drone、远程操控
-
-
----
-### 【一文看懂】网络攻击威胁日益加剧 现金会否“王者归来”？
-
-*2026-12-24 22:37｜8world*
-
-摘要：欧洲央行再呼吁民众在家中保留现金，以防支付系统因网络攻击、停电或通讯故障中断。
-
-欧盟危机策略建议家庭能在无外援下维持72小时；奥地利、荷兰和芬兰建议每人备70至100欧元现金。
-
-欧洲央行称今年银行通报的网络攻击事件倍增；法国金融监管机构警告AI发展加剧金融网络风险。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F21%2Fistock-121306620.jpg%3Fitok%3D4IBe1Yuu&q=75"></div><p align="center"><em>欧元。（图：iStock）</em></p>
-
-随着银行卡、手机支付及加密货币日益普及，现金的使用率多年来持续下降。不过，破坏性极强的网络攻击所带来的威胁，能否扭转这一趋势？
-
-法新社报道，就连积极推动数码欧元的欧洲中央银行，近期也再次呼吁民众在家中保留一些现金，以备不时之需。
-
-欧洲央行去年发表题为《保持冷静，备妥现金》（Keep calm and carry cash）的报告，建议欧盟民众在家中存放现金，以防银行卡支付系统出现故障。
-
-欧洲央行监管委员会成员图奥米宁（Anneli Tuominen）周一（21日）接受德国财经日报《商报》（Handelsblatt）访问时指出，网络攻击可能导致银行电脑系统瘫痪，这也是民众有必要保留现金的另一个原因。
-
-一旦通讯或电力基础设施发生故障，导致支付网络无法正常运作，现金就显得尤为重要。
-
-近年来，欧洲多个地区曾发生类似情况，包括2024年12月热带气旋奇多（Chido）重创法国海外属地马约特岛，以及去年西班牙和葡萄牙发生大规模停电事故。
-
-欧洲央行指出，去年4月28日伊比利亚半岛发生的大规模停电事故，凸显了数码基础设施瘫痪时，实体现金（physical cash）所发挥的重要作用。
-
-图奥米宁表示，即使银行遭到网络攻击，民众也无需担心存款会凭空消失，但必须做好应对服务延误及中断的准备。
-
-因此，民众应保留一些现金，以便在紧急情况下购买几天的生活必需品。
-
-法国巴黎造币厂负责人施瓦茨（Marc Schwartz）则以摩天大楼比喻现金的重要性。
-
-他说，有电时，搭乘电梯上下楼十分方便，但一旦停电，楼梯就变得至关重要。
-
-根据欧盟委员会制定的危机应对策略，欧洲家庭应做好准备，在危机发生后的72小时内，即使没有外界援助，也能维持基本生活。
-
-欧盟委员会也建议民众准备装有生活必需品的应急包，以便能随时携带撤离，并备有一些现金。
-
-根据欧洲央行，奥地利、荷兰和芬兰当局建议，每个家庭成员应保留约70至100欧元（约97至139新元）的现金，或足以应付三天基本生活开销的金额。
-
-英国首相伯纳姆（Andy Burnham）近期也在电台节目中表示，他认为英国民众应该在手边保留几十甚至几百英镑现金。
-
-不过，欧洲各国使用现金的情况存在明显差异。欧洲央行上个月公布的数据显示，荷兰只有18%的交易使用现金，斯洛文尼亚的比率则高达58%。
-
-图奥米宁透露，今年银行向欧洲央行通报的网络攻击事件数量增加了一倍，下半年的增幅尤其显著。
-
-葡萄牙最大银行Caixa Geral de Depositos（CGD）周二（22日）也证实遭到网络攻击，导致银行网站及手机应用程序的运作受到影响。
-
-由法国经济部和法国央行共同组成的法国金融稳定高级委员会也警告，随着人工智能技术不断发展，网络威胁对金融体系构成的风险日益严峻。
-
-標籤：网络攻击、电子付款、现金
 
 
 ---
@@ -736,6 +582,36 @@ Prakash Mathivanan后来因多项罪行被判坐牢。
 
 
 ---
+### 洛曼：佐哈利违党意留任部长 已自动丧失党籍
+
+*2026-12-24 23:00｜8world*
+
+马来西亚国民阵线最大成员党巫统的最高理事洛曼声称，党副主席佐哈利违反党意，宣布留任部长，因此已自动丧失党籍。洛曼在社交网站Facebook贴文表示，巫统最高理事会在最近的特别会议上，一致赞同党主席阿末扎希的立场，也就是巫统与国阵撤回对首相安华的支持，巫统的所有正副部长将辞去内阁职务。洛曼表示，所有最高理事当时都同意，凡是接受安华政府官职者，一律自动丧失党籍，且无需交由纪律委员会处理。马国国家元首苏丹依布拉欣今早谕令全体巫统正副部长继续留任，以确保国家政务得以继续推进。担任投资、贸易及工业部长的佐哈利随后率先回应，表明会尊重元首指示，继续履行职务，直到本届政府任期届满为止。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_230426.png%3Fitok%3D2-rJdczI&q=75"></div><p align="center"><em>佐哈利。（图：马新社）</em></p>
+
+Lokman: Johari automatically lost party membership by defying UMNO and staying on as Minister
+
+UMNO supreme council member Lokman claimed that vice-president and Minister Johari had automatically lost his party membership by announcing that he would remain in his post.
+
+Lokman said the UMNO supreme council had agreed to withdraw its support for Prime Minister Anwar Ibrahim, and that all Ministers and deputy ministers must resign from the Cabinet.
+
+Malaysia's King instructed UMNO Ministers and deputy ministers this morning to remain in their posts; Johari said he would respect the directive and continue serving until the government's term ends.
+
+马来西亚国民阵线最大成员党巫统的最高理事洛曼声称，，因此已自动丧失党籍。
+
+洛曼在社交网站Facebook贴文表示，巫统最高理事会在最近的特别会议上，一致赞同党主席阿末扎希的立场，也就是巫统与国阵撤回对首相安华的支持，巫统的所有正副部长将辞去内阁职务。
+
+洛曼表示，所有最高理事当时都同意，凡是接受安华政府官职者，一律自动丧失党籍，且无需交由纪律委员会处理。
+
+马国国家元首苏丹依布拉欣今早谕令全体巫统正副部长继续留任，以确保国家政务得以继续推进。
+
+担任投资、贸易及工业部长的佐哈利随后率先回应，表明会尊重元首指示，继续履行职务，直到本届政府任期届满为止。
+
+標籤：马国国阵退出团结政府、UMNO、巫统
+
+
+---
 ### 否认加入其他政党 佐哈利：愿留任不等于背弃巫统
 
 *2026-12-24 21:16｜8world*
@@ -826,7 +702,7 @@ Prakash Mathivanan后来因多项罪行被判坐牢。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fcover_for_article_2.png%3Fitok%3D2vcPjI4S&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/cover_for_article_2.png?w=1200&ssl=1&quality=75"></div>
 
 首相安华与巫统主席阿末扎希的长女先后在社交媒体分享生活动态。（图：Facebook/Nurulhidayah Ahmad Zahid Official 、安华）
 
@@ -864,7 +740,7 @@ Prakash Mathivanan后来因多项罪行被判坐牢。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_180144.png%3Fitok%3DJF_1c2nV&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_180144.png?w=1200&ssl=1&quality=75"></div>
 
 新柔地铁。（图：CNA/Zamzahuri Abas）
 
@@ -1131,6 +1007,130 @@ Prakash Mathivanan后来因多项罪行被判坐牢。
 另一方面，蓝志锋指出，伊斯兰党在这场政治风波中相对低调，没有高调表态支持或力挺扎希。 虽然巫统总秘书阿斯拉夫今早（24日）在社媒Facebook发布照片，显示伊党主席哈迪阿旺到访扎希位于雪兰莪加影的住家，但他认为，哈迪的言论并没有展现政治盟友之间应有的支持姿态。 他形容，这次会面看起来更像是探访一名遭遇政治挫折的朋友，而非明确表达政治立场。 阿斯拉夫在贴文中指出，两党领袖已决定不再翻旧账或陷入过去无休止的争论，转而推动马来人及伊斯兰事业。 蓝志锋认为，伊党与巫统之间的接触，主要围绕马来人团结及伊斯兰事务，而伊党在这起风波所持的态度，显示该党不要介入巫统与希盟之间的政治纠纷。
 
 標籤：马国国阵退出团结政府、阿末扎希、巫统、安华、马国国家元首苏丹依布拉欣
+
+
+---
+### 荷兰法院下令禁售Meta智能眼镜 理由：偷拍风险不可接受
+
+*2026-12-24 23:30｜8world*
+
+摘要：荷兰法院24日临时裁定Meta智能眼镜威胁隐私，须立即停止在荷兰销售。
+
+法院认为产品外观隐蔽、拍摄指示灯提醒不足，可能助长他人不知情下被拍摄。
+
+Meta将上诉；若明年1月18日起不遵守裁决，将面对每日10万欧元罚款。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_233022.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Meta生产的智能眼镜。（图：路透社）</em></p>
+
+荷兰法院裁定美国科技巨头Meta生产的智能眼镜对隐私构成不可接受的威胁，必须立即停止在荷兰销售这款产品。Meta表示会提出上诉。
+
+路透社报道，荷兰阿姆斯特丹地方法院今天（24日）作出这项临时裁决，理由是这类设备让大规模偷拍成为可能，对个人隐私构成不可接受的威胁。
+
+根据法院的裁决摘要，Meta智能眼镜的外观设计较为隐蔽，而且拍摄指示灯未能发挥有效的提醒作用，使得佩戴者更容易在他人不知情的情况下进行拍摄。
+
+尽管这项临时禁令仅适用于荷兰，但它已成为迄今全球针对配备摄像头的智能眼镜最严厉的限制措施之一，也可能促使欧洲进一步加强对Meta及其竞争对手的隐私监管。
+
+自明年1月18日起，如果Meta未遵守裁决，将面临每天10万欧元的罚款，累计罚款上限为1000万欧元。
+
+同时，法院也驳回了Meta有关产品滥用责任应由用户承担的辩解。Meta表示会提出上诉。
+
+標籤：智能眼镜、Smart Glasses、Meta
+
+
+---
+### 伊朗公开多地无人机生产画面
+
+*2026-12-24 22:25｜8world*
+
+伊朗国家电视台展示多个生产各类无人机的车间。法新社报道，伊朗国家电视台今天（24日）播放全国各地车间画面，可见工作人员正在制造“第一人称视角”（FPV）无人机。这类无人机由操作员通过实时摄像头画面进行远程操控。报道称，这些FPV无人机具备隐身性能，能够规避探测，最高时速可达300公里。伊朗陆军司令贾汉沙希在电视报道中说：“伊朗陆军目前正在生产各类微型无人机和FPV无人机，包括侦察型、作战型，以及自杀式（神风特攻型）无人机。”他还表示，FPV无人机能发挥重要作用，实施精确打击、确保目标彻底摧毁，并降低作战成本。
+
+摘要：伊朗国家电视台24日展示全国多个车间生产各类无人机的画面。
+
+画面显示工作人员制造FPV无人机，伊朗陆军称包括侦察型、作战型和自杀式无人机。
+
+报道指FPV无人机具隐身性能、可规避探测，最高时速达300公里。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_225103.png%3Fitok%3D1ZHueC5I&q=75"></div><p align="center"><em>导弹与无人机展览。（图：法新社）</em></p>
+
+伊朗国家电视台展示多个生产各类无人机的车间。
+
+法新社报道，伊朗国家电视台今天（24日）播放全国各地车间画面，可见工作人员正在制造“第一人称视角”（FPV）无人机。
+
+这类无人机由操作员通过实时摄像头画面进行远程操控。
+
+报道称，这些FPV无人机具备隐身性能，能够规避探测，最高时速可达300公里。
+
+伊朗陆军司令贾汉沙希在电视报道中说：“伊朗陆军目前正在生产各类微型无人机和FPV无人机，包括侦察型、作战型，以及自杀式（神风特攻型）无人机。”
+
+他还表示，FPV无人机能发挥重要作用，实施精确打击、确保目标彻底摧毁，并降低作战成本。
+
+標籤：无人机、drone、远程操控
+
+
+---
+### 【一文看懂】网络攻击威胁日益加剧 现金会否“王者归来”？
+
+*2026-12-24 22:37｜8world*
+
+摘要：欧洲央行再呼吁民众在家中保留现金，以防支付系统因网络攻击、停电或通讯故障中断。
+
+欧盟危机策略建议家庭能在无外援下维持72小时；奥地利、荷兰和芬兰建议每人备70至100欧元现金。
+
+欧洲央行称今年银行通报的网络攻击事件倍增；法国金融监管机构警告AI发展加剧金融网络风险。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F21%2Fistock-121306620.jpg%3Fitok%3D4IBe1Yuu&q=75"></div><p align="center"><em>欧元。（图：iStock）</em></p>
+
+随着银行卡、手机支付及加密货币日益普及，现金的使用率多年来持续下降。不过，破坏性极强的网络攻击所带来的威胁，能否扭转这一趋势？
+
+法新社报道，就连积极推动数码欧元的欧洲中央银行，近期也再次呼吁民众在家中保留一些现金，以备不时之需。
+
+欧洲央行去年发表题为《保持冷静，备妥现金》（Keep calm and carry cash）的报告，建议欧盟民众在家中存放现金，以防银行卡支付系统出现故障。
+
+欧洲央行监管委员会成员图奥米宁（Anneli Tuominen）周一（21日）接受德国财经日报《商报》（Handelsblatt）访问时指出，网络攻击可能导致银行电脑系统瘫痪，这也是民众有必要保留现金的另一个原因。
+
+一旦通讯或电力基础设施发生故障，导致支付网络无法正常运作，现金就显得尤为重要。
+
+近年来，欧洲多个地区曾发生类似情况，包括2024年12月热带气旋奇多（Chido）重创法国海外属地马约特岛，以及去年西班牙和葡萄牙发生大规模停电事故。
+
+欧洲央行指出，去年4月28日伊比利亚半岛发生的大规模停电事故，凸显了数码基础设施瘫痪时，实体现金（physical cash）所发挥的重要作用。
+
+图奥米宁表示，即使银行遭到网络攻击，民众也无需担心存款会凭空消失，但必须做好应对服务延误及中断的准备。
+
+因此，民众应保留一些现金，以便在紧急情况下购买几天的生活必需品。
+
+法国巴黎造币厂负责人施瓦茨（Marc Schwartz）则以摩天大楼比喻现金的重要性。
+
+他说，有电时，搭乘电梯上下楼十分方便，但一旦停电，楼梯就变得至关重要。
+
+根据欧盟委员会制定的危机应对策略，欧洲家庭应做好准备，在危机发生后的72小时内，即使没有外界援助，也能维持基本生活。
+
+欧盟委员会也建议民众准备装有生活必需品的应急包，以便能随时携带撤离，并备有一些现金。
+
+根据欧洲央行，奥地利、荷兰和芬兰当局建议，每个家庭成员应保留约70至100欧元（约97至139新元）的现金，或足以应付三天基本生活开销的金额。
+
+英国首相伯纳姆（Andy Burnham）近期也在电台节目中表示，他认为英国民众应该在手边保留几十甚至几百英镑现金。
+
+不过，欧洲各国使用现金的情况存在明显差异。欧洲央行上个月公布的数据显示，荷兰只有18%的交易使用现金，斯洛文尼亚的比率则高达58%。
+
+图奥米宁透露，今年银行向欧洲央行通报的网络攻击事件数量增加了一倍，下半年的增幅尤其显著。
+
+葡萄牙最大银行Caixa Geral de Depositos（CGD）周二（22日）也证实遭到网络攻击，导致银行网站及手机应用程序的运作受到影响。
+
+由法国经济部和法国央行共同组成的法国金融稳定高级委员会也警告，随着人工智能技术不断发展，网络威胁对金融体系构成的风险日益严峻。
+
+標籤：网络攻击、电子付款、现金
 
 
 ---
@@ -2394,6 +2394,12 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 ---
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_bryankok.jpg%3Fitok%3D8iNigvXM&q=75"></div><p align="center"><em>被指涉嫌爱情诈骗，午言媒体艺人郭鑫首发声！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jackneo_01.jpg%3Fitok%3DBeBowhHO&q=75"></div><p align="center"><em>Ah Boys变身消防员！梁志强羊年贺岁片《英雄无名》预告出炉</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_anggeckgeck_01.jpg%3Fitok%3DLlzLWo00&q=75"></div><p align="center"><em>痛别一手带大自己的80岁阿嬷，洪玉桔：我会学着放手</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
 被指涉及爱情诈骗 ，午言媒体艺人郭鑫首度发声，澄清有人开设假账号冒充自己，并呼吁公众提高警惕，切勿轻信有关账号发出的信息。
@@ -2431,6 +2437,12 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_bryankok.jpg%3Fitok%3D8iNigvXM&q=75"></div><p align="center"><em>被指涉嫌爱情诈骗，午言媒体艺人郭鑫首发声！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jackneo_01.jpg%3Fitok%3DBeBowhHO&q=75"></div><p align="center"><em>Ah Boys变身消防员！梁志强羊年贺岁片《英雄无名》预告出炉</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_anggeckgeck_01.jpg%3Fitok%3DLlzLWo00&q=75"></div><p align="center"><em>痛别一手带大自己的80岁阿嬷，洪玉桔：我会学着放手</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
@@ -2470,7 +2482,13 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_bryankok.jpg%3Fitok%3D8iNigvXM&q=75"></div><p align="center"><em>被指涉嫌爱情诈骗，午言媒体艺人郭鑫首发声！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jackneo_01.jpg%3Fitok%3DBeBowhHO&q=75"></div><p align="center"><em>Ah Boys变身消防员！梁志强羊年贺岁片《英雄无名》预告出炉</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_anggeckgeck_01.jpg%3Fitok%3DLlzLWo00&q=75"></div><p align="center"><em>痛别一手带大自己的80岁阿嬷，洪玉桔：我会学着放手</em></p>
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_jh.jpg?w=1200&ssl=1&quality=75"></div>
 
 本地导演洪玉桔的阿嬷宋荣宝逝世，享寿80岁。洪玉桔在社媒上公布噩耗，并分享一段纪念阿嬷的视频，字里行间流露出对至亲离世的不舍与思念。她也庆幸，自己的电影作品《 泡泡糖女孩 》赶在阿嬷有生之年上映，让阿嬷的爱得以透过电影延续。
 
@@ -2513,6 +2531,12 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_bryankok.jpg%3Fitok%3D8iNigvXM&q=75"></div><p align="center"><em>被指涉嫌爱情诈骗，午言媒体艺人郭鑫首发声！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jackneo_01.jpg%3Fitok%3DBeBowhHO&q=75"></div><p align="center"><em>Ah Boys变身消防员！梁志强羊年贺岁片《英雄无名》预告出炉</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_anggeckgeck_01.jpg%3Fitok%3DLlzLWo00&q=75"></div><p align="center"><em>痛别一手带大自己的80岁阿嬷，洪玉桔：我会学着放手</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_bryankok_starsearch_noontalk.jpg%3Fitok%3Dn5boWVaI&q=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
 
@@ -2559,6 +2583,12 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_bryankok.jpg%3Fitok%3D8iNigvXM&q=75"></div><p align="center"><em>被指涉嫌爱情诈骗，午言媒体艺人郭鑫首发声！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jackneo_01.jpg%3Fitok%3DBeBowhHO&q=75"></div><p align="center"><em>Ah Boys变身消防员！梁志强羊年贺岁片《英雄无名》预告出炉</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_anggeckgeck_01.jpg%3Fitok%3DLlzLWo00&q=75"></div><p align="center"><em>痛别一手带大自己的80岁阿嬷，洪玉桔：我会学着放手</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_kenshih_rachelchang.jpg%3Fitok%3DtF9h4MJ9&q=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
 
@@ -2622,6 +2652,12 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 ---
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_bryankok.jpg%3Fitok%3D8iNigvXM&q=75"></div><p align="center"><em>被指涉嫌爱情诈骗，午言媒体艺人郭鑫首发声！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jackneo_01.jpg%3Fitok%3DBeBowhHO&q=75"></div><p align="center"><em>Ah Boys变身消防员！梁志强羊年贺岁片《英雄无名》预告出炉</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_anggeckgeck_01.jpg%3Fitok%3DLlzLWo00&q=75"></div><p align="center"><em>痛别一手带大自己的80岁阿嬷，洪玉桔：我会学着放手</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ent_kunhua_02.jpg%3Fitok%3Dt83w5eCu&q=75"></div><p align="center"><em>（图：钟坤华提供）</em></p>
@@ -2678,6 +2714,12 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 ---
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_bryankok.jpg%3Fitok%3D8iNigvXM&q=75"></div><p align="center"><em>被指涉嫌爱情诈骗，午言媒体艺人郭鑫首发声！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jackneo_01.jpg%3Fitok%3DBeBowhHO&q=75"></div><p align="center"><em>Ah Boys变身消防员！梁志强羊年贺岁片《英雄无名》预告出炉</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_anggeckgeck_01.jpg%3Fitok%3DLlzLWo00&q=75"></div><p align="center"><em>痛别一手带大自己的80岁阿嬷，洪玉桔：我会学着放手</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_hongguo.jpg%3Fitok%3D5646lESi&q=75"></div>
 
 （综合讯）中国短剧平台“红果短剧”近期配合官方加强内容审查，短短1个多月内就拦截、下架高达8.5万部违规微短剧。不过，近日却有不少用户傻眼反映，部分剧集的吻戏、床戏一到关键时刻，画面竟直接切换成“老虎舔兔子”、“河马张嘴”等动物画面，甚至连武打戏都变成广场舞，让大批观众当场出戏！
@@ -2714,6 +2756,12 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 ---
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_bryankok.jpg%3Fitok%3D8iNigvXM&q=75"></div><p align="center"><em>被指涉嫌爱情诈骗，午言媒体艺人郭鑫首发声！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jackneo_01.jpg%3Fitok%3DBeBowhHO&q=75"></div><p align="center"><em>Ah Boys变身消防员！梁志强羊年贺岁片《英雄无名》预告出炉</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_anggeckgeck_01.jpg%3Fitok%3DLlzLWo00&q=75"></div><p align="center"><em>痛别一手带大自己的80岁阿嬷，洪玉桔：我会学着放手</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_music_lo-ta-yu-concert-2026_01.png%3Fitok%3D58nYaPRo&q=75"></div><p align="center"><em>（图：演出主办方提供）</em></p>
@@ -2748,6 +2796,12 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 ---
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_bryankok.jpg%3Fitok%3D8iNigvXM&q=75"></div><p align="center"><em>被指涉嫌爱情诈骗，午言媒体艺人郭鑫首发声！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jackneo_01.jpg%3Fitok%3DBeBowhHO&q=75"></div><p align="center"><em>Ah Boys变身消防员！梁志强羊年贺岁片《英雄无名》预告出炉</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_anggeckgeck_01.jpg%3Fitok%3DLlzLWo00&q=75"></div><p align="center"><em>痛别一手带大自己的80岁阿嬷，洪玉桔：我会学着放手</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_kimjongkook.jpg%3Fitok%3DogjU00V8&q=75"></div><p align="center"><em>（图：金钟国IG）</em></p>
 
 （综合讯）金钟国在去年9月低调迎娶小他9岁的圈外妻子，婚后生活始终保持低调，外界对两人的生子计划也相当好奇。近日他登上综艺节目《屋塔房的问题儿童们》，难得谈起生育话题，不仅透露夫妻俩预计2027年开始准备迎接新生命，更首度公开近期精子检查结果，表示医师告知他的精子数量高达2亿个，惊人数字让现场来宾全都吓了一跳。
@@ -2768,6 +2822,12 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 材料：金瓜泥/120g斑兰汁/110ml木薯粉/70g粘米粉A/30g盐A/3g浓椰奶/100ml蔗糖/80g盐B/3g清水/100ml木薯粉/90g粘米粉B/20g做法：1. 金瓜去皮、去籽，切成小块，放入蒸锅蒸至软熟。取出后趁热压成细腻的金瓜泥（120g），放凉备用。2. 取适量新鲜斑兰叶，洗净后剪成小段，加入清水用搅拌机打碎。过滤取110ml斑兰汁备用。3. 准备一个大碗，加入木薯粉、粘米粉A及盐A。倒入斑兰汁和浓椰奶，充分搅拌至没有粉粒。将粉浆过筛，让质地更加细滑。将斑兰粉浆平均分成两份。4. 将金瓜泥、蔗糖及盐B放入大碗，搅拌均匀。加入浓椰奶及清水，继续搅拌。加入木薯粉和粘米粉B，充分混合至顺滑。最后过筛，确保粉浆细腻，没有颗粒。5. 准备一个适合的蒸盘，底部抹上一层薄薄的食用油。蒸锅水煮滚后，将第一份斑兰粉浆搅拌均匀，倒入蒸盘。以大火蒸约8分钟，直到表面基本凝固。6. 将金瓜粉浆再次搅拌均匀，慢慢倒在已经凝固的斑兰层上。继续以大火蒸约12分钟，直到金瓜层凝固（倒入时动作轻柔，避免破坏底层）。7. 将剩下的斑兰粉浆再次搅拌均匀，轻轻倒在金瓜层上。继续以大火蒸约15分钟，直到整块糕完全熟透。8. 蒸好后取出，放在一旁自然冷却（一定要等糕点完全冷却）、定型后才脱模切块。切刀可以抹少许食用油，切出来的边缘会更加整齐漂亮。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_bryankok.jpg%3Fitok%3D8iNigvXM&q=75"></div><p align="center"><em>被指涉嫌爱情诈骗，午言媒体艺人郭鑫首发声！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jackneo_01.jpg%3Fitok%3DBeBowhHO&q=75"></div><p align="center"><em>Ah Boys变身消防员！梁志强羊年贺岁片《英雄无名》预告出炉</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_anggeckgeck_01.jpg%3Fitok%3DLlzLWo00&q=75"></div><p align="center"><em>痛别一手带大自己的80岁阿嬷，洪玉桔：我会学着放手</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_food_steamed-pandan-pumpkin-cake-recipe.jpeg%3Fitok%3DA4_9pd34&q=75"></div>
 
 （食谱、图：Mr. Peter Cooking Show FB）
@@ -2785,6 +2845,12 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 *2026-12-24 13:56｜vibes by 8world*
 
 巨塔之后港剧《巨塔之后》由宣萱、陈展鹏、陈炜和刘佩玥领衔主演，钟镇涛、汤镇业、马国明、萧正南特别演出。剧集以心脏外科医生为核心，讲述医疗团队与豪门权势之间的暗涌角力。剧中，宣萱饰演的医生意外卷入豪门阴谋，并与陈展鹏饰演的银行家联手破局。剧情紧扣医疗专业细节，同时结合豪门恩怨与商战博弈，张力十足。除了强大的演员阵容，《巨塔之后》还打造多个紧张刺激的大场面：飞机失事、吊臂坍塌、群医奔走救人……场景震撼逼真，带来极致观感。剧组更远赴布拉格取景，力求呈现电影级质感，堪称年度不容错过的大制作。12月30日起，每逢星期一至五，7.30pm，8频道播出。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_bryankok.jpg%3Fitok%3D8iNigvXM&q=75"></div><p align="center"><em>被指涉嫌爱情诈骗，午言媒体艺人郭鑫首发声！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jackneo_01.jpg%3Fitok%3DBeBowhHO&q=75"></div><p align="center"><em>Ah Boys变身消防员！梁志强羊年贺岁片《英雄无名》预告出炉</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_anggeckgeck_01.jpg%3Fitok%3DLlzLWo00&q=75"></div><p align="center"><em>痛别一手带大自己的80岁阿嬷，洪玉桔：我会学着放手</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_tvhighlights_03.png%3Fitok%3D5FvOWxCY&q=75"></div>
 
@@ -2841,6 +2907,12 @@ Nikki爱他爱到无法挡，把Bear当作世界的中心，你就是我的唯�
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_bryankok.jpg%3Fitok%3D8iNigvXM&q=75"></div><p align="center"><em>被指涉嫌爱情诈骗，午言媒体艺人郭鑫首发声！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jackneo_01.jpg%3Fitok%3DBeBowhHO&q=75"></div><p align="center"><em>Ah Boys变身消防员！梁志强羊年贺岁片《英雄无名》预告出炉</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_anggeckgeck_01.jpg%3Fitok%3DLlzLWo00&q=75"></div><p align="center"><em>痛别一手带大自己的80岁阿嬷，洪玉桔：我会学着放手</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -2914,6 +2986,12 @@ Nikki爱他爱到无法挡，把Bear当作世界的中心，你就是我的唯�
 
 ---
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_bryankok.jpg%3Fitok%3D8iNigvXM&q=75"></div><p align="center"><em>被指涉嫌爱情诈骗，午言媒体艺人郭鑫首发声！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jackneo_01.jpg%3Fitok%3DBeBowhHO&q=75"></div><p align="center"><em>Ah Boys变身消防员！梁志强羊年贺岁片《英雄无名》预告出炉</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_anggeckgeck_01.jpg%3Fitok%3DLlzLWo00&q=75"></div><p align="center"><em>痛别一手带大自己的80岁阿嬷，洪玉桔：我会学着放手</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_johnathanheung.jpg%3Fitok%3DsgoT847t&q=75"></div>
 
 （综合讯）香港影视大亨向华强日前庆祝78岁生日，大儿子向佐昨天（23日）——惊喜晒出家庭聚会影片，曝光久未露面的弟弟向佑现身替爸爸庆生！
@@ -2947,6 +3025,12 @@ Jake Kasdan继续执导，Dwayne Johnson、Jack Black、Kevin Hart及Karen Gilla
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_bryankok.jpg%3Fitok%3D8iNigvXM&q=75"></div><p align="center"><em>被指涉嫌爱情诈骗，午言媒体艺人郭鑫首发声！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jackneo_01.jpg%3Fitok%3DBeBowhHO&q=75"></div><p align="center"><em>Ah Boys变身消防员！梁志强羊年贺岁片《英雄无名》预告出炉</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_anggeckgeck_01.jpg%3Fitok%3DLlzLWo00&q=75"></div><p align="center"><em>痛别一手带大自己的80岁阿嬷，洪玉桔：我会学着放手</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
@@ -2994,6 +3078,12 @@ Jake Kasdan继续执导，Dwayne Johnson、Jack Black、Kevin Hart及Karen Gilla
 
 ---
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_bryankok.jpg%3Fitok%3D8iNigvXM&q=75"></div><p align="center"><em>被指涉嫌爱情诈骗，午言媒体艺人郭鑫首发声！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jackneo_01.jpg%3Fitok%3DBeBowhHO&q=75"></div><p align="center"><em>Ah Boys变身消防员！梁志强羊年贺岁片《英雄无名》预告出炉</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_anggeckgeck_01.jpg%3Fitok%3DLlzLWo00&q=75"></div><p align="center"><em>痛别一手带大自己的80岁阿嬷，洪玉桔：我会学着放手</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_annieyi_01.jpg%3Fitok%3Dp-GpBOTP&q=75"></div><p align="center"><em>（图：伊能静微博）</em></p>
 
 （综合讯）庾澄庆与伊能静的24岁儿子庾恩利近年将演艺事业重心转往上海。伊能静近日直播时透露，儿子已经逐渐把上海当成自己的家，甚至萌生帮他买房的念头，笑说：“我在考虑帮他付个首期，后面他自己付”，母子未来是否将在上海正式定居，也引发外界关注。
@@ -3032,6 +3122,12 @@ Cloudfields位于Tan Boon Liat Building，营业时间为10am - 10pm；农历新
 
 ---
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_bryankok.jpg%3Fitok%3D8iNigvXM&q=75"></div><p align="center"><em>被指涉嫌爱情诈骗，午言媒体艺人郭鑫首发声！</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jackneo_01.jpg%3Fitok%3DBeBowhHO&q=75"></div><p align="center"><em>Ah Boys变身消防员！梁志强羊年贺岁片《英雄无名》预告出炉</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_anggeckgeck_01.jpg%3Fitok%3DLlzLWo00&q=75"></div><p align="center"><em>痛别一手带大自己的80岁阿嬷，洪玉桔：我会学着放手</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_cloudfields-champion-bolo-bun-cny-2027-1.png%3Fitok%3DiDYzVibe&q=75"></div><p align="center"><em>（图：商家提供）</em></p>
@@ -3055,593 +3151,3 @@ Cloudfields在2025年11月开幕，主打把熟悉的comfort food玩出新方向
 地址：Tan Boon Liat Building, 313A Outram Road, #02-01, Singapore 169074 时间：10am – 10pm 农历新年期间，2月5日营业至2pm，2月6日休息，2月7日恢复平常营业时间。 预订： inline.app
 
 標籤：Cloudfields、Champion Bolo Bun、2027新春攻略
-
-
----
-### TWG Tea推火羊年红茶与菠萝国王饼 2026年12月28日开卖，买茶送红包封套
-
-*2026-12-22 08:57｜吴淑慧*
-
-摘要：TWG Tea为农历新年推出限量版“Red Mountain Tea”，采用深红金色山羊包装，100g售价$50，2026年12月28日起在全岛沙龙、精品店及官网发售。
-
-凡购买Red Mountain Tea，可获赠一套8个装限定红包封套，只限新加坡TWG Tea沙龙与精品店及官网，送完为止。
-
-TWG Tea同步推荐1.2ℓ宜兴紫砂茶壶，售价$188，并推出传统杏仁茶口味和菠萝椰香口味两款《Galette des Rois》。
-
-国王饼切片堂食每片$14，配冰淇淋$18；20cm整份售价$56，可供6至8人享用，2027年1月3日至31日发售。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_twg-5.jpg%3Fitok%3DUpaI2Q6a&q=75"></div><p align="center"><em>（图：商家提供）</em></p>
-
-农历新年快到，TWG Tea也端出应景新品！配合火羊年，品牌推出限量版“Red Mountain Tea”（红山茶），包装以抢眼的深红与金色为主，印上优雅的山羊图案，茶罐本身就像一件收藏品。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_twg-1.jpg%3Fitok%3DuBdjF6qO&q=75"></div>
-
-这款来自Grand Mode Tea Collection的高海拔红茶，茶汤呈明亮琥珀红色，入口有熟莓果和柔和焦糖香，再带一点佛手柑与香草豆的细致气息，尾韵丝滑悠长。
-
-Red Mountain Tea每罐100g售价$50，2026年12月28日起在全岛TWG Tea沙龙与精品店及官网发售。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_twg-2.jpg%3Fitok%3DLNrksfft&q=75"></div>
-
-配合新茶，TWG Tea也推出限定版8个装的Red Mountain Tea红包封套，同样以深红配金色，寓意丰盛、活力与好运。2026年12月28日起，凡购买Red Mountain Tea，即可获赠一套8个红包封套，只限新加坡TWG Tea沙龙与精品店及官网，送完为止。品牌同时推荐搭配传统宜兴紫砂茶壶，1.2ℓ售价$188，让茶香与茶具相得益彰。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_twg-3.jpg%3Fitok%3Dz_sg8VN1&q=75"></div>
-
-Traditional King’s Cale Infused with Almond Tea（图：商家提供）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_twg-4.jpg%3Fitok%3DVRWLPv2y&q=75"></div>
-
-Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
-
-新年糕点方面，TWG Tea带来两款法国国王饼（Galette des Rois）。传统国王饼以酥皮包裹杏仁奶油馅，内馅融入杏仁茶，带出坚果香气；新推出的菠萝国王饼则把焦糖菠萝、椰香杏仁奶油和椰子茶结合，菠萝在华人文化里象征财富与兴旺，为法式经典添上吉祥寓意。
-
-国王饼切片堂食每片$14，配冰淇淋$18；整个20cm国王饼可供6至8人享用，售价$56，2027年1月3日至31日在全岛TWG Tea沙龙与精品店发售。
-
-標籤：TWG Tea、2027新春攻略
-
-
----
-### 麦当劳福气汉堡回归！伯爵薰衣草甜点、McDonaldland盲盒、福字门贴……哪天开卖看这里！
-
-*2026-12-21 15:44｜吴淑慧*
-
-摘要：麦当劳新春限定福气汉堡回归，经典Prosperity Chicken Burger和Prosperity Beef Burger将于2026年12月28日开卖，主打黑胡椒酱、洋葱与芝麻面包组合。
-
-2027年1月14日起推出全新Bountiful Prosperity鸡肉和牛肉汉堡，加入鲜蘑菇提升层次，套餐从$10.55起，并可加价升级扭扭薯条和Passionfruit McFizz。
-
-2027年1月7日起，Sweet 'N Sour酱、Spicy Chicken McNuggets和伯爵薰衣草甜点回归；1月21日起另售Prosperity Huat Bundle，并推出McDonaldland盲盒和“福”字装饰。
-
-麦当劳连续第2年为每份福气汉堡套餐捐出1角钱给Ronald McDonald House Singapore，顾客也可通过自助点餐机或MyMcDonald's奖励积分参与捐款。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_mcdonalds-7.png%3Fitok%3Dh-TKw-kS&q=75"></div>
-
-（图：McDonald's Singapore）
-
-农历新年快到了，麦当劳的福气汉堡（Prosperity Burger）也准时回归啦！
-
-这次不只经典鸡肉及牛肉福气汉堡，还多了一款全新的“Bountiful Prosperity”系列，汉堡里加入鲜嫩蘑菇，让黑胡椒香气更有层次。配合新菜单，还有百香果气泡饮（Passionfruit McFizz）、伯爵薰衣草甜点，以及 McDonaldland 盲盒和“福”字装饰，年味直接拉满。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_mcdonalds-1.png%3Fitok%3D_kQbYU5y&q=75"></div>
-
-（图：McDonald's Singapore）
-
-先说大家最关心的汉堡。经典福气鸡肉堡（Prosperity Chicken Burger）和福气牛肉堡（Prosperity Beef Burger）从2026年12月28日起开卖，鸡肉嫩滑、牛肉多汁，淋上招牌黑胡椒酱再夹洋葱，夹在松软芝麻面包里，无论是单层还是双层，一口下去就是熟悉的年味。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_mcdonalds-2.jpg%3Fitok%3D-AoXyM3O&q=75"></div>
-
-（图：McDonald's Singapore）
-
-2027年1月14日起，全新的Bountiful Prosperity Beef Burger和Bountiful Prosperity Chicken Burger登场，在原本的黑胡椒酱和洋葱之上，再加一层鲜蘑菇，口感更丰富，套餐从$10.55起。
-
-配餐方面，升级扭扭薯条（Prosperity Twister Fries）只要$1，金黄酥脆、内里松软，很适合新年分享。升级百香果气泡饮（Passionfruit McFizz）只要$0.70，酸甜清爽，解腻一流。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_mcdonalds-3.jpg%3Fitok%3Dwq3gfh30&q=75"></div>
-
-（图：McDonald's Singapore）
-
-2027年1月7日起，颇受欢迎的Sweet 'N Sour酱和辣味鸡块（Spicy Chicken McNuggets）也回来了，另外还有一款神秘新酱料会在之后揭晓，麦当劳卖关子说“先不剧透”。甜点则是全新的伯爵薰衣草系列，从$1.50起，有甜筒、圣代和McFlurry，伯爵茶香配淡淡薰衣草，吃完汉堡来一份刚刚好。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_mcdonalds-4.png%3Fitok%3D1qdtRg7u&q=75"></div>
-
-（图：McDonald's Singapore）
-
-想在家办聚餐的话，2027年1月21日起有Prosperity Huat Bundle，从$38.80起，里面有6块McCrispy炸鸡、大份扭扭薯条、两盒coleslaw、6块鸡块和4个McWings，一大盘足够一家人“围炉”。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_mcdonalds-5.png%3Fitok%3D9erpC-SF&q=75"></div>
-
-（图：McDonald's Singapore）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_mcdonalds-6.png%3Fitok%3DfV7Q-jfA&q=75"></div>
-
-（图：McDonald's Singapore）
-
-收藏控则别错过2027年1月7日起的McDonaldland Pals Blind Box，每个$8.80，随餐加购，Grimace、Birdie和Hamburglar穿上金色山羊装，盲盒随机出货。2027年1月21日起买任何Prosperity Special Meal，还送“福”字门贴装饰，可以选不同McDonaldland角色设计，贴在门或窗上迎福气。
-
-更暖的是，今年每卖出一份福气汉堡套餐，麦当劳就会捐出1角钱给Ronald McDonald House Singapore，用于支持那些需要帮助的家庭。这个传统已经连续第2年进行，你也可以在自助点餐机把零钱凑整捐出，或用MyMcDonald's奖励积分捐款。吃汉堡之余还能做善事，这个新年过得更有意义。
-
-標籤：麦当劳、McDonald's、福气汉堡、Prosperity Burger、2027新春攻略
-
-
----
-### 窦靖童翻唱五月天《拥抱》，大安森林公园拍MV，收工乐吃炒饭！
-
-*2026-12-23 12:19｜vibes by 8world*
-
-摘要：王菲时隔23年推出新EP《是名王菲》，窦靖童也带来音乐新作，母女先后发声，成为岁末华语乐坛一大亮点。
-
-窦靖童参与《女也 Herstory 2 with Mayday》，翻唱五月天经典《拥抱》，以个人唱腔诠释，并保留One Take录音的小细节。
-
-《拥抱》MV由余静萍执导，在五月天首次登台的台北大安森林公园拍摄，以一镜到底呈现户外即兴感。
-
-窦靖童透露，自己最早熟悉的五月天歌曲其实是《温柔》；拍摄结束后，她还与团队到热炒店吃炒饭庆功。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ent_leah-dou.png%3Fitok%3DbcDJZ442&q=75"></div>
-
-（综合讯）天后 王菲 时隔23年再发唱片， 近期推出全新EP《是名王菲》 ，为华语乐坛送上岁末惊喜。巧的是，爱女 窦靖童 也有音乐新作，母女俩先后献声，让歌迷大饱耳福！
-
-窦靖童这次挑战翻唱 五月天 经典歌曲《拥抱》，更特地到五月天首次登台演出的“七号公园”（现为台北大安森林公园）拍摄MV，别具意义。
-
-音乐企划 《女也 Herstory 2 with Mayday》 集结12组音乐人重新诠释五月天经典歌曲。窦靖童以独具个人特色的唱腔演绎《拥抱》，刻意保留一次录音（One Take）时不完美的小细节，为歌曲增添自然、随性的韵味。
-
-MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁地将录音室搬进公园。现场的虫鸣鸟叫、偶然入镜的路人，都成为MV的一部分，宛如一场浑然天成的户外即兴演出。
-
-谈及拍摄过程，窦靖童分享：“我们的MV在大安森林公园拍摄，这里也是五月天首次演出的地方，具有非常特别的意义。拍摄当天天气很好，周围有正在散步的人，MV里能看到零星的路人穿过画面的后景，有的人坐在长椅上休息。有私密的录音室，也有蓝天下的公园。”
-
-收工后一行人还到热炒店大啖美味炒饭，让她满足直呼 “It was a good day! "
-
-虽然这次演唱的是《拥抱》，但窦靖童透露，自己最初接触五月天的歌曲其实是《温柔》。
-
-学生时期，她曾与几位好友趁暑假到台中游玩，当时大家反复播放的正是这首歌，也成为她对五月天最早的音乐记忆。
-
-標籤：窦靖童、Leah Dou、拥抱、五月天、女也 Herstory 2 with Mayday
-
-
----
-### SEVENTEEN文俊辉把6张投票卡全投给它！新马5人共创《吞吞吐吐爱》登中国综艺《音乐缘计划》
-
-*2026-12-22 17:19｜vibes by 8world*
-
-摘要：新马音乐人合创的原创歌曲《吞吞吐吐爱》入选中国实境秀《音乐缘计划》第3季，登上中国综艺舞台。
-
-SEVENTEEN成员文俊辉在节目中把6张投票卡全投给《吞吞吐吐爱》，并以个人风格重新演绎这首作品。
-
-《吞吞吐吐爱》由Khai Zhen、Brendonse7an、菲凡、林巧儿及WHYLUCAS（黄宏溢）共同创作，WHYLUCAS也代表团队现场演唱，获得嘉宾肯定。
-
-《音乐缘计划》第3季集结薛之谦、容祖儿、周深、刘宇宁、黄弘凡等嘉宾，节目每逢星期五8pm在爱奇艺上线。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ent_seventeen-jun-backs-a-spore-msia-track-on-variety-1.jpg%3Fitok%3DDTLewEnF&q=75"></div>
-
-（综合讯）一首由新马音乐人共同创作的原创歌曲《吞吞吐吐爱》，日前入选中国实境秀节目《音乐缘计划》第3季，并在节目中获得韩国人气男团SEVENTEEN成员文俊辉的青睐。加盟嘉宾文俊辉随后更将手中的6张投票卡全数投给这首歌，并在节目中以独具个人风格的舞台演绎，赋予作品全新的生命。新马原创音乐登上中国综艺，还拿到韩团成员的满票，这一步走得不容易。
-
-《吞吞吐吐爱》由5位来自新加坡与马来西亚的词曲创作者合力完成，包括Khai Zhen、Brendonse7an、菲凡、林巧儿以及WHYLUCAS（黄宏溢）。歌曲以充满未来感的电子音色与利落节拍，展现出新锐而大胆的姿态，让“说不出口的喜欢”有了出人意料的表达。本地唱作人WHYLUCAS代表创作团队在节目中演唱《吞吞吐吐爱》，凭借扎实的唱功、张弛有度的节奏把握，唱出了歌曲勇敢追爱的态度与酷劲，赢得现场嘉宾赞赏。
-
-《音乐缘计划》第3季汇聚薛之谦、容祖儿、周深、刘宇宁、黄弘凡等歌手嘉宾，节目给予幕后创作者与重量级歌手一同打磨歌曲与同台演出的机会，每逢星期五8pm上线爱奇艺。
-
-標籤：SEVENTEEN、文俊辉、音乐缘计划、Melody Journey、Whylucas
-
-
----
-### 为什么新加坡海南鸡饭特别好吃？4个原因证明我们不是“先入为主”！
-
-*2026-12-23 18:24｜高明*
-
-摘要：新加坡海南鸡饭由海南文昌鸡演变而来，经过本土化改良，已成为国民美食，魅力不只在情怀，也在长期打磨出的稳定水准。
-
-其风味关键在4环：鸡肉讲究浸煮与冰镇，口感嫩滑；鸡饭以鸡油、蒜姜和鸡汤烹煮；酱料靠辣椒酱、姜蓉和黑酱油提味。
-
-蔡笃翠认为本地鸡饭胜在软嫩和酱料对味，但海南文昌鸡也有鲜香嚼劲；钱翰群则指出，真正让本地鸡饭出众的是数十年的持续改良。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_01.png%3Fitok%3DbuaSXjyt&q=75"></div><p align="center"><em>（图：Chatterbox FB）</em></p>
-
-海南鸡饭世界各地都有，但不少新加坡人在海外尝遍各款版本后，心里总会冒出一句：“吃来吃去，还是我们家的最对味！”
-
-就连不少海内外明星艺人来到狮城，也会特别指定要吃上一盘地道的新加坡海南鸡饭。
-
-这究竟是我们从小吃到大的味觉滤镜，还是本地鸡饭确实技高一筹？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_02.png%3Fitok%3DlPT2BYYP&q=75"></div>
-
-这道源于海南文昌鸡的料理，随早年移民来到南洋后，几经本土化改良，早已演变成新加坡的国民美食。它绝非“把鸡煮熟、把饭煮香”那么简单，而是胜在4个环环相扣的细节：
-
-嫩滑是核心，火候定成败。不同于海南文昌鸡讲究鲜香与嚼劲，新加坡版本更追求极致嫩滑。关键在于以热水“浸煮”而非大火滚煮，牢牢锁住肉汁；煮熟后迅速过冰水，令鸡皮骤缩、爽滑弹牙，入口细致不干柴。
-
-香气扑鼻，单吃也迷人。不少人念念不忘的，其实是那一碗油润却不腻的鸡油饭。熬香鸡油后爆炒蒜蓉、姜与香兰叶，再拌入生米与鸡汤同煮。煮出的米粒松散分明、吸饱精华，即便不配鸡肉也香气十足。
-
-三剑合璧，提鲜解腻！如果鸡与饭是主角，酱料就是灵魂。以酸柑汁调制的酸辣辣椒酱解腻提味，辛香浓郁的姜蓉增添层次，微甜咸香的黑酱油圆润风味，三者各司其职，缺一不可。
-
-小贩文化淬炼出的高标准，从咖啡店、小贩中心到知名餐馆，新加坡食客对鸡饭极其挑剔——肉略柴、饭欠香或辣椒少一分酸辣，都难逃口碑考验。正是这种激烈的良性竞争，倒逼各家不断精进配方，立下了极高的风味基准。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_03.jpeg%3Fitok%3DXMYxjd84&q=75"></div><p align="center"><em>（图：蔡笃翠提供）</em></p>
-
-海南籍前艺人蔡笃翠认为，本地饮食习惯确实有影响——新加坡鸡肉软嫩不韧，酱料也最合本地人口味。不过她也欣赏海南文昌鸡的嚼劲与鲜辣。谈及海外体验，她觉得曼谷鸡饭也不错，马六甲版本则不太合胃口；在她看来，唯有白斩鸡才能真正吃出鸡肉本味。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_04_0.png%3Fitok%3DqRe1p2ua&q=75"></div><p align="center"><em>（图：钱翰群提供）</em></p>
-
-海南哥钱翰群坦言，小时候的味觉记忆确实让人先入为主，但光靠情怀不足以征服外国游客与明星食客。在他看来，本地先辈几十年的改良才是关键，造就了鸡皮滑嫩、肉质不干的优势。身为道地的海南人，他出国只要看到“新加坡海南鸡饭”的招牌，一定会忍不住进去一试。
-
-新 加坡海南鸡饭之所以让人牵肠挂肚，既是因为它承载了我们的成长记忆，也归功于一代代摊贩对鸡、饭、酱的极致打磨。对许多新加坡人而言，它早已不只是一顿温饱，更是刻在舌尖上的城市印记。
-
-標籤：鸡饭、海南鸡饭、本地美食、新加坡美食、小贩美食、平民美食、文昌鸡
-
-
----
-### 琼荣记海鲜把镬气酿进啤酒，2027年1月登场！
-
-*2026-12-23 16:46｜陈诗雨*
-
-煮炒的灵魂镬气，竟然也能喝下肚！本地知名煮炒餐厅琼荣记海鲜（KEK Seafood）跨界携手本地精酿啤酒厂兼餐酒馆People People Brewing Co.，打造号称全球首款镬气啤酒Wok Hei Lager，将新加坡人熟悉的煮炒风味融入啤酒中。镬气啤酒有什么特别之处？酿酒原料加入琼荣记海鲜以炒锅炒制的米饭，创意十足，将本地煮炒独有的镬气带入精酿啤酒的世界。People People Brewing Co.创办人Dave Pynt以及琼荣记海鲜第3代老板刘健文、刘健伟已于12月3日展开首轮酿制工作，经过数周的发酵及熟成后，啤酒将在2027年1月24日正式面市。这款在本地研发及酿制的啤酒，首批仅酿制500L，售完为止。
-
-摘要：琼荣记海鲜与People People Brewing Co.跨界合作，推出号称全球首款镬气啤酒Wok Hei Lager，把新加坡熟悉的煮炒风味融入精酿啤酒。
-
-啤酒原料加入以炒锅炒制的米饭，首批本地酿制500L；Dave Pynt与刘健文、刘健伟已于12月3日启动酿制，预计2027年1月24日面市。
-
-配合新品上市，双方将于2027年1月24日5pm起在People People Brewing Co.举办一夜限定煮炒派对，菜单$48，啤酒试饮份量$3、半品脱$5、一品脱$10。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_ppbc-kek.jpg%3Fitok%3DYqy1-OIx&q=75"></div>
-
-（图：People People Brewing Co.）
-
-本地知名煮炒餐厅 琼荣记海鲜 （KEK Seafood）跨界携手本地精酿啤酒厂兼餐酒馆 People People Brewing Co. ，打造号称全球首款镬气啤酒Wok Hei Lager，将新加坡人熟悉的煮炒风味融入啤酒中。
-
-镬气啤酒有什么特别之处？酿酒原料加入琼荣记海鲜以炒锅炒制的米饭，创意十足，将本地煮炒独有的镬气带入精酿啤酒的世界。
-
-People People Brewing Co.创办人Dave Pynt以及琼荣记海鲜第3代老板刘健文、刘健伟已于12月3日展开首轮酿制工作，经过数周的发酵及熟成后，啤酒将在2027年1月24日正式面市。这款在本地研发及酿制的啤酒，首批仅酿制500L，售完为止。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_ppbc-kek2.jpg%3Fitok%3DkXDsBM6_&q=75"></div>
-
-（图：People People Brewing Co.）
-
-为庆祝镬气啤酒面世，琼荣记海鲜将于2027年1月24日傍晚5pm起，进驻位于圣淘沙名胜世界WEAVE商场的People People Brewing Co.，举办仅此一晚的煮炒派对。
-
-届时，食客除了能品尝KEK Seafood特别策划的煮炒菜单，还能喝到直接从酿酒罐供应的新鲜啤酒，现场也有音乐表演助兴。具体菜色将在稍后公布。
-
-限定菜单售价$48，啤酒须另外付费。镬气啤酒试饮份量$3、半品脱$5、一品脱$10。
-
-Wok Hei Lager推介派对 日期： 2027年1月24日（星期日） 时间： 5pm起 地点： People People Brewing Co.，WEAVE, Resorts World Sentosa, 26 Sentosa Gateway, #B1-209至#B1-217 网站： www.peoplepeople.co
-
-標籤：People People Brewing Co.、KEK Seafood、琼荣记海鲜
-
-
----
-### 订了餐厅却临时变卦，你会通知店家吗？答案，解码你的处世性格
-
-*2026-12-23 17:08｜高明*
-
-假设你已提前订好餐厅、预留了座位，但临近用餐时突然改变主意不想去了。你会：A. 主动通知餐厅取消，避免店家白白留位。B. 不通知，反正餐厅每天客人这么多，少一桌没差。一起来看看这个小举动背后的性格密码。解析选A：有责任感、懂得尊重他人、做事有交代你注重他人感受，认为做事要有始有终。在你看来，一通电话或一则讯息只是举手之劳，却能避免店家白白耗费人手、备料与客流成本。你注重信用、懂得换位思考，不爱给别人添麻烦。在朋友和同事眼中，你是可靠、细心且有分寸的人；但有时也容易因为过度顾虑他人，而忽略了自己的需求。负责任是优点，但无需事事背负压力，适时表达自己的需要同样重要。选B：随性自在、怕麻烦、重视自我你做事随性，不喜欢把简单事情复杂化。你觉得餐饮业每天面对各种突发状况，少一桌客人实属常态，既然决定不去，便没必要刻意解释。你渴望个人自由、抗拒尴尬的沟通，习惯用最省力的方式处理事情。但有时可能因觉得“事小”，而忽略了对方已付出的安排；长期如此，容易让人觉得你不够细心、做事缺乏交代。随性无妨，但多一通电话或一则简讯，既能避免别人白等，也是最基本的尊重。
-
-摘要：这个心理测验以“预订餐厅后临时不去，是否主动取消”为题，借日常选择分析个人性格与处事习惯。
-
-选择A的人通常较有责任感，重视信用与他人感受，做事有交代，但也可能因过度顾虑别人而忽略自己。
-
-选择B的人多半较随性、怕麻烦，重视自由与省事，不过可能忽视店家安排，让人觉得不够细心。
-
-临时改主意时主动通知餐厅，不仅能减少店家损失，也是基本礼貌与尊重。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_lifetips_quiz-last-minute-change-of-plans-would-you-inform-the-restaurant_01_0.jpg%3Fitok%3DzdjYKBU3&q=75"></div><p align="center"><em>（图：Pexels）</em></p>
-
-假设你已提前订好餐厅、预留了座位，但临近用餐时突然改变主意不想去了。
-
-A. 主动通知餐厅取消，避免店家白白留位。 B. 不通知，反正餐厅每天客人这么多，少一桌没差。
-
-你注重他人感受，认为做事要有始有终。在你看来，一通电话或一则讯息只是举手之劳，却能避免店家白白耗费人手、备料与客流成本。
-
-你注重信用、懂得换位思考，不爱给别人添麻烦。在朋友和同事眼中，你是可靠、细心且有分寸的人；但有时也容易因为过度顾虑他人，而忽略了自己的需求。
-
-负责任是优点，但无需事事背负压力，适时表达自己的需要同样重要。
-
-你做事随性，不喜欢把简单事情复杂化。你觉得餐饮业每天面对各种突发状况，少一桌客人实属常态，既然决定不去，便没必要刻意解释。
-
-你渴望个人自由、抗拒尴尬的沟通，习惯用最省力的方式处理事情。但有时可能因觉得“事小”，而忽略了对方已付出的安排；长期如此，容易让人觉得你不够细心、做事缺乏交代。
-
-随性无妨，但多一通电话或一则简讯，既能避免别人白等，也是最基本的尊重。
-
-標籤：quiz、心理测验、性格分析、心理、心理学、社交礼仪
-
-
----
-### 你是固定菜色派，还是尝鲜派？吃杂菜饭看出你的本性！
-
-*2026-12-22 14:05｜高明*
-
-摘要：这个心理测验从杂菜饭点菜习惯切入，指出人们偏爱固定选择或不断尝鲜，可能反映不同的生活态度与性格倾向。
-
-“固定菜色派”通常较实际、有主见，偏好熟悉、稳定和有规律的安排，优点是稳重可靠，但也可能较少尝试新事物。
-
-“尝鲜探索派”则较开放灵活，喜欢变化与新体验，容易从生活小变化中找到乐趣，但偶尔会因选择太多而拿不定主意。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_lifetips_quiz-are-you-a-creature-of-habit-or-an-adventurous-eater.jpeg%3Fitok%3DtubeLxVw&q=75"></div>
-
-站在杂菜饭档口前，有些人会用眼睛扫过整排菜色，最后还是点回那几样最熟悉、最爱吃的；有些人却喜欢每天换花样，什么都想试一试，吃饭也要寻求新鲜感。
-
-看似只是点菜的小习惯，也可能反映一个人的生活态度和性格倾向。
-
-不管档口今天推出什么新菜，你总有自己的“必点名单”。咖喱鸡、卤肉、炒蛋、豆腐……只要是自己喜欢的，吃多少次都不会厌倦。
-
-你是一个比较实际、有主见的人，知道自己喜欢什么，也不喜欢为了新鲜感而随便改变。对你来说，熟悉的味道就是一种满足，不需要每天花时间研究吃什么。
-
-在生活中，你可能也比较喜欢有计划、有规律的安排。面对选择时，倾向于采用自己熟悉、觉得可靠的方式，不喜欢无谓冒险。
-
-你的优点是稳重、可靠、懂得珍惜已经拥有的东西。不过，有时也可能因为太习惯原有模式，而错过一些值得尝试的新事物。
-
-今天试试新推出的冬菇焖鸡，明天尝一份从没吃过的咖喱马尼菜，即使偶尔踩雷，你也觉得没关系，至少尝试过了！
-
-你通常是一个比较开放、乐于接受新事物的人，不喜欢生活一成不变。面对未知的事物，你往往抱着尝试的心态，觉得人生有趣的地方，就是不断发现新的可能。
-
-在生活中，你可能也喜欢探索新餐馆、认识新朋友、体验不同活动。你不一定喜欢冒险，但通常不会轻易被熟悉的环境限制。
-
-你的优点是灵活、好奇、适应力强，容易从生活中的小变化找到乐趣。不过，有时也可能因为选择太多而犹豫，甚至为了尝鲜而忽略了自己真正喜欢的东西。
-
-標籤：quiz、心理测验、性格分析
-
-
----
-### 快闪新山Sutera巡店 杨明2026年收获满满
-
-*2026-12-24 11:05｜李宛纹*
-
-摘要：杨明近年积极经营餐饮事业，参与创办的丰六道烧腊铺从八打灵再也SS2起步，现已拓展至Sunway Pyramid、沙巴亚庇和新山，并以联营模式进驻Sutera潮六鲜鸡煲牛肉火锅。
-
-杨明因喜爱香港烧腊，加上长期往返马来西亚，决定把港式风味带入当地；品牌主打现烤脆皮、黑胡椒烧味，也重视辣椒酱、姜蓉和药材汤等细节。
-
-杨明坦言叉烧是最爱，也承载入行初期拍戏吃盒饭的回忆。回顾2026年，他完成《爱回家开心速递》《超时空男臣2》工作，并与庄思明结婚，事业爱情双丰收。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming1a.jpg%3Fitok%3Dt9M7ZWFM&q=75"></div><p align="center"><em>2026年事业爱情丰收，杨明形容这是相当开心、收获丰富的一年。（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming2.jpg%3Fitok%3DdN-v8j02&q=75"></div><p align="center"><em>杨明目前在演艺工作与餐饮事业之间两边奔波。（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming3.jpg%3Fitok%3D3FP_c7fw&q=75"></div><p align="center"><em>杨明12月22日快闪新山Sutera巡店！（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming4.jpg%3Fitok%3D7rTI5cgX&q=75"></div><p align="center"><em>杨明在店里跟粉丝顾客合照、聊天。（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming5.jpg%3Fitok%3D7wuLgSDA&q=75"></div><p align="center"><em>杨明最喜欢吃叉烧，还说是叉烧养大他的！（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming6.jpg%3Fitok%3DJ43emN_k&q=75"></div><p align="center"><em>黑胡椒烧鸭（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming7.jpg%3Fitok%3DUE1wlJQ6&q=75"></div><p align="center"><em>双拼（烧鸡/白斩鸡）（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming8.jpg%3Fitok%3DT4JbA9Qn&q=75"></div><p align="center"><em>黯然销魂叉烧（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming9.jpg%3Fitok%3DjOkD2CL7&q=75"></div><p align="center"><em>丰六道进驻Sutera潮六鲜鸡煲牛肉火锅，以联营模式扩展烧腊供应。（图：李宛纹）</em></p>
-
-香港艺人杨明除了活跃于演艺圈，近年来也积极发展餐饮事业。由他参与创办的丰六道烧腊铺从吉隆坡起步后逐步拓展版图，如今更将香港风味烧腊带到新山，进驻Sutera潮六鲜鸡煲牛肉火锅，以联营模式扩展烧腊供应。
-
-杨明于12月22日特别快闪新山巡店，与粉丝见面。谈起为什么会投资烧腊店，杨明告诉记者，早在20年前第一次来马来西亚就很喜欢这里，几乎每年都会来。后来认识了马来西亚籍太太庄思明，更经常陪伴太太回马来西亚探亲。本身就是烧腊爱好者的他，尤其钟情叉烧、烧鹅和烧鸭，也因此萌生了一个想法：为什么马来西亚没有一间像香港这样的烧腊店？在香港，几乎每条街都能找到烧腊店，于是他便与吉隆坡的朋友聊起开店的可能性。不过，杨明强调，既然要做，味道一定要达到香港的水准，尤其必须先找到好的烧腊师傅。
-
-丰六道于2026年8月从八打灵再也SS2起步，以现烤脆皮及黑胡椒风味烧味作为特色。开业后获得街坊邻居支持，甚至有人不惜开车数小时专程前来品尝，让他更有信心继续拓展。目前品牌已陆续进驻Sunway Pyramid、沙巴亚庇，并进一步来到新山，杨明希望未来在不同地方都能看到丰六道的身影。
-
-问杨明最喜欢哪一种烧腊，他毫不犹豫选择叉烧。他说：“我从小到大最喜欢吃叉烧，总之看到叉烧，不管多饱都要吃！”
-
-其实，这份对叉烧的喜爱还与他的演艺生涯有关。杨明透露，自己28年前从训练班入行，刚开始拍戏并不是每天都有工开，而在外景拍摄时，剧组通常会准备盒饭，其中最常见的就是叉烧拼鸡或拼烧肉。每次拿盒饭，他都会特别挑选有叉烧的那一份。他笑说：“可以说是烧腊饭养大我的！”
-
-对当时刚入行的他而言，能够拿到盒饭就代表当天有工作、有演出机会，因此烧腊饭也成为那段日子里一种特别的精神支柱。
-
-对于丰六道的出品，杨明表示目前还没有找到自己觉得“不好吃”的食物，因为团队一直在根据顾客反馈调整和改良。除了烧味本身，他也特别重视搭配的酱料与汤品。例如太太庄思明特别喜欢吃烧鸡，而店里有一款自行调配的辣椒酱，就是专门搭配烧鸡享用。另外，姜蓉也是坚持由香港师傅带过来的配方，因为他发现不少地方的姜蓉只有姜，却少了葱花的香气。至于店里看起来颜色有点像酱油的汤，杨明笑指，那其实不是酱油，而是以多种药材熬煮的汤品，灵感来自婆婆家里的传统煲汤方式，每天需要花上约4小时慢慢熬制。这些看似不起眼的细节，正是他希望保留的香港烧腊风味。
-
-除了经营烧腊店，丰六道也与我来也合作推出联名肉干及盆菜，其中比较特别的是大胆尝试推出黑胡椒烧鸭肉干，希望在传统年货中加入不一样的风味。至于盆菜，则象征着丰足与圆满，也承载着新年一家人团聚的美好寓意。
-
-回顾2026年，杨明形容这是相当开心、收获丰富的一年。演艺事业方面，他参与了长达3年的《爱回家开心速递》，并迎来圆满大结局，《超时空男臣2》则刚在两周前杀青。感情生活同样迎来重要里程碑，他与庄思明自2016年相恋，携手走过10年，于2026年8月在吉隆坡举行婚礼，并在12月初于香港正式完成法律登记注册。除了结婚，他还跨足餐饮业，香港的拍摄结束后，他便赶回来看店，目前在演艺工作与餐饮事业之间两边奔波。
-
-谈到2027年的愿望，杨明希望新一年能够过得更加丰富，最重要的是少一些不开心的事情。他笑说，自己其实不喜欢不开心，即使遇到不愉快的事情，也会很快忘记，可能是因为记性比较差。他也希望大家面对生活中的不开心时，都能够尽快调整心情，开开心心走下去。
-
-“我们要继续往前看，一定会有开心的事情等着我们。”
-
-📍 丰六道烧腊铺/潮六鲜鸡煲牛肉火锅 66, Jalan Sutera Tanjung 8/4, Taman Sutera Utama, 81300 Johor Bahru, Johor.
-
-標籤：丰六道、杨明
-
-
----
-### 【JB吃喝玩乐】新山圣诞跨年新去处 Sunway Puteri Hills悠闲趴趴走
-
-*2026-12-24 10:42｜李宛纹*
-
-摘要：Sunway City Iskandar Puteri推出“HAPIDANBUI圣诞音乐节”，活动至12月27日；Sunway Big Box设有Sanrio圣诞打卡屋、小市集和亮灯仪式，消费满RM350（约S$109）可换限定徽章。
-
-HAPIDANBUI是Sanrio于2020年推出的6人男子偶像企划组合，成员包括Pochacco、Tuxedosam、Kerokerokeroppi、Bad Badtz-Maru、Hangyodon和Ahiru no Pekkle。
-
-Sunway Puteri Hills主打户外体验，可看海边灯饰、扭蛋屋，集齐3个印章可免费兑换Gelato冰淇淋；这里也是今年8月开放的新山休闲新地标。
-
-12月31日5pm至12am，Sunway Puteri Hills将办跨年活动，包含Live Band、市集、拍照赠礼、10家餐厅深夜营业，以及Circuit Dynamic Area烟花秀。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox03.jpg%3Fitok%3DNeGeNRwS&q=75"></div><p align="center"><em>圣诞亮灯仪式邀请了网络人气歌手Bell玲惠来演唱（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox06.jpg%3Fitok%3DxBO0RDUH&q=75"></div><p align="center"><em>Sunway Big Box消费满RM350可兑换限定徽章。（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox01.jpg%3Fitok%3Dcrp_1-cS&q=75"></div><p align="center"><em>这里是HAPIDANBUI圣诞音乐节的必来打卡点（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox02.jpg%3Fitok%3Di27hJ2Iz&q=75"></div><p align="center"><em>小小圣诞市集，主要售卖面包、小饼干、冰淇淋和宠物零食（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox04.jpg%3Fitok%3D9B1lISmm&q=75"></div><p align="center"><em>HAPIDANBUI带来不一样的圣诞气氛（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox05.jpg%3Fitok%3DWr2fJHs4&q=75"></div><p align="center"><em>HAPIDANBUI是三丽鸥（Sanrio）于2020年 推出的六人男子偶像企划组合，主打用轻松治愈的氛围给粉丝打气（图：李宛纹）</em></p>
-
-这个圣诞节，Sunway City Iskandar Puteri把HAPIDANBUI Sanrio 6大角色带来新山了！这次的主题是HAPIDANBUI圣诞音乐节，是那种很不一样的圣诞气氛，活动到12月27日。
-
-这里有个特别打造的Sanrio圣诞打卡屋，全部设计到很精致，还有小小圣诞市集，圣诞亮灯仪式还邀请了网络人气歌手Bell玲惠来演唱。在这里消费满RM350（约S$109）可兑换限定徽章。
-
-HAPIDANBUI是Sanrio于2020年推出的6人男子偶像企划组合，主打用轻松治愈的氛围给粉丝打气。成员包括：帕恰狗（Pochacco）、山姆企鹅（Tuxedosam）、大眼蛙（Kerokerokeroppi）、酷企鹅（Bad Badtz-Maru）、人鱼汉顿（Hangyodon）、贝克鸭（Ahiru no Pekkle）。
-
-来这里看HAPIDANBUI海边灯饰和可爱的扭蛋屋，白天和晚上景观大不同。集齐3个印章，可以免费换取Gelato冰淇淋，也有限量周边可以兑换。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills03.jpg%3Fitok%3DzZMZdwcq&q=75"></div><p align="center"><em>这里的餐厅都是独栋山坡式设计（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills04.jpg%3Fitok%3DlrwDSCWx&q=75"></div><p align="center"><em>大家熟悉的连锁南洋餐厅福气安康“升级”为Makan Makan by Hock Kee（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills05.jpg%3Fitok%3Dl1QH9BoM&q=75"></div><p align="center"><em>来这里有一种远离城市繁忙节奏的感觉（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills06.jpg%3Fitok%3DYKygQ83q&q=75"></div><p align="center"><em>小小跨年市集，摊位不多但是有特色（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills08.jpg%3Fitok%3DsuslO6xy&q=75"></div><p align="center"><em>随便逛会出其不意看到圣诞惊喜摆设（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills07.jpg%3Fitok%3DtK4kq89h&q=75"></div><p align="center"><em>领取免费固本可以到Photobooth拍即时照片（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills09.jpg%3Fitok%3DcYdDOmim&q=75"></div><p align="center"><em>不喜欢太热闹，可以考虑来这里跨年倒数和看烟花（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills10.jpg%3Fitok%3D0qkaL5uV&q=75"></div><p align="center"><em>HAPIDANBUI圣诞音乐节活动到12月27日（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills11.jpg%3Fitok%3DG3THhGOU&q=75"></div><p align="center"><em>可爱的扭蛋屋（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills12.jpg%3Fitok%3Dgx70Me46&q=75"></div><p align="center"><em>来这里看HAPIDANBUI海边灯饰（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills13.jpg%3Fitok%3DFQ4DqaYW&q=75"></div><p align="center"><em>集齐3个印章，可以免费换取Gelato冰淇淋（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills01.jpg%3Fitok%3D9C0Uli4E&q=75"></div><p align="center"><em>Sunway Puteri Hills今年8月才正式开放（图：李宛纹）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills02.jpg%3Fitok%3DTzD34EMf&q=75"></div><p align="center"><em>这家泰国餐厅的最大特色就是在店外停放了一辆可爱古董车（图：李宛纹）</em></p>
-
-今年8月才正式开放的 Sunway Puteri Hills，最近成为新山值得探索的休闲新地标。这里与一般购物商场很不一样，占地超过10英亩，采用独栋山坡式设计，集合餐厅、咖啡馆及休闲空间。这里最大的特色，就是一边可以眺望柔佛海峡及对岸新加坡方向的海景，另一边则能俯瞰 Jeffrey Cheah Circuit 赛车场景观。无论是吃饭、喝咖啡，还是沿着山坡散步，都有一种远离城市繁忙节奏的感觉。
-
-12月31日，Sunway Puteri Hills 将举办跨年活动，从下午5pm一直持续至凌晨12am，让大家可以在比较轻松的环境中享受美食、音乐与烟花。
-
-在The Viewpoint（Reef Seafood后方），可以欣赏海边现场乐队、萨克斯风演奏，也能点歌+留下自己的故事。现场设有市集摊位，可以寻找饮料、特色小吃及本地特色商品，边逛边吃，为跨年增添热闹气氛。
-
-这里有不少值得拍照的角落，结合山坡建筑、海景、夕阳及赛车场景观，喜欢拍照的朋友可以慢慢探索。活动期间还准备了免费小礼物，包括即时照片及活动限定钥匙扣。
-
-Cheval Café Bar & Bistro、Made on Monday、a’rest Cafe、Kaetsu、Makan Makan by Hock Kee、Reef Seafood、Khunya Thai Signature、Padi Malaya、Padi House 及 Classico Gelato。无论想吃海鲜、泰餐、日料还是甜品，都有不同选择。
-
-重头戏当然是午夜倒数！大家可以在 Circuit Dynamic Area 欣赏独特赛车场景下的烟花秀，一起倒数迎接2027年。相比人挤人的大型跨年场地，Sunway Puteri Hills 多了一份山海景观与休闲氛围。想找一个可以吃美食、听音乐、逛市集，又能看烟花的跨年地点，这里或许是不错的选择。
-
-標籤：Sunway Puteri Hills、Sunway City Iskandar Puteri、HAPIDANBUI、Sanrio、圣诞2026
-
-
----
-### 新柔RTS Link票价出炉！新加坡到新山$9 、反方向RM9 ，车程约5分钟
-
-*2026-12-22 17:54｜吴淑慧*
-
-摘要：RTS Operations公布新柔地铁（RTS Link）票价：从兀兰北站到武吉查卡站，单程新币$9；反方向则为RM9（约新币$2.79）。
-
-车费按出发国家的货币收取，标准单程票价依据乘客量研究、财务模型和预估需求制定。
-
-RTS每天6am至12am运行，单程约5分钟，无需提前订票或划位，可经闸门直接付费，也能用应用程式、网站或售票机购票。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-被指涉嫌爱情诈骗，午言媒体艺人郭鑫首发声！
-
-Ah Boys变身消防员！梁志强羊年贺岁片《英雄无名》预告出炉
-
-痛别一手带大自己的80岁阿嬷，洪玉桔：我会学着放手
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_rts-link-1.jpg%3Fitok%3DOfYbd12f&q=75"></div>
-
-新柔地铁（RTS Link）票价正式公布！从新加坡兀兰北站（Woodlands North）到新山武吉查卡站（Bukit Chagar），单程票价为新币$9；从新山到新加坡则为RM9（约新币$2.79）。
-
-RTS Operations今天（22日）发文告说，票价按出发国家的货币收费，标准单程票价是根据乘客量研究和财务模型，并考虑预计乘客需求后定下。公司也表示会致力于提供安全、可靠和可持续的跨境铁路服务。
-
-RTS每天从6am运行至12am，往返武吉查卡站和兀兰北站，车程约5分钟，不需要提前订票或划位。你可以选择在自动闸门直接付费，或通过RTS Link应用程式和网站购票，也可以在车站的售票机买票。
-
-標籤：新柔地铁、RTS Link
-
-
----
-### 歌手艾薇想当打女，霸气喊话：钱少没关系，我一定接！
-
-*2026-12-18 10:46｜林家豪*
-
-摘要：艾薇在音乐上已尝试多种风格，现阶段想跨界拍戏，尤其想挑战卧底、杀手或警察等动作角色，直言即使片酬不高也愿意接演。
-
-艾薇希望有机会与王识贤合作，饰演对方女儿，连台语剧也愿意尝试，继续朝武打女星梦迈进。
-
-艾薇与小3岁的吳霏感情稳定，并组成“iF”一起发展音乐；两人经历磨合后合作更顺，也暂时不急着结婚。
-
-谈到老板邱锋泽，艾薇形容对方私下比荧幕上更放得开，像哥哥般没有距离感，也很愿意支持和倾听旗下艺人。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_ivylee_01.jpg%3Fitok%3D1pqCqEQu&q=75"></div><p align="center"><em>（图：艾薇IG）</em></p>
-
-在台湾发展演艺事业的马来西亚女歌手艾薇，不只拥有爆发力十足的唱功，还有一个武打女星梦！她自认身手不凡，渴望跨界挑战动作戏。
-
-艾薇接受vibes专访时透露，从R&B、抒情歌曲到摇滚及唱跳，她已尝试过多种音乐风格，现阶段更希望在音乐之外寻求突破，尤其钟情动作戏，想挑战卧底、杀手或警察等角色。
-
-艾薇对自己的身手相当有信心，更迫不及待想一圆武打女星梦，直言只要有机会出演动作戏，即使片酬不高也愿意接演。她更主动向影视圈喊话：“钱少没关系，我一定接！有人要找我拍戏吗？我很厉害打的哦！”
-
-艾薇还有一个演戏心愿，就是与台湾演员王识贤合作，饰演对方的女儿，甚至不介意挑战台语剧。王识贤早前担任她的演唱会嘉宾，两人曾在台上演出一小段戏，让她过足戏瘾。
-
-“这样就圆了我自己的梦，也圆了我爸爸的梦。但我相信吸引力法则，我一直想、一直想，我觉得有一天一定会成功的。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_ivylee_02.jpg%3Fitok%3DZQAEkbyW&q=75"></div>
-
-艾薇与小3岁的男友吳霏交往多年，感情始终甜蜜，两人更从情侣变成音乐搭档，组成双人组合“iF”，携手在音乐路上探索更多可能性。
-
-艾薇透露，他和吳霏都是射手座，性格直接又有主见，早在组成组合之前，平时就难免发生争执。
-
-两人没有固定由谁先让步，而是视情况而定。“看那个事情谁错，如果我错的话，我就说对不起；他错的话，他就说对不起。但我比较少错，哈哈！”
-
-虽然交往多年，但艾薇笑称两人还没有“老夫老妻”的感觉，成为工作伙伴后，反而发现彼此还有不少需要磨合的地方。
-
-艾薇坦言，两人在组合成立初期经历了一个月的磨合期，尤其在工作节奏和沟通方式上有所不同。
-
-她自认个性较急，想到什么就会立即提出，希望对方尽快执行，吳霏则需要一些时间消化和思考。为了让合作更加顺利，两人都愿意为对方作出调整，而这段磨合过程也让彼此的感情进一步升温。
-
-尽管感情稳定，两人现阶段并不急于步入人生的下一阶段。艾薇透露，成家可能还需要等上几年，笑言：“因为吳霏小我3岁啦，他还很年轻，是千禧年出生的。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_ivylee_03.jpg%3Fitok%3D7JLpgcQK&q=75"></div>
-
-艾薇与身为老板的本地歌手邱锋泽私交甚笃。她形容，尽管对方是乐坛大前辈，却从未让她感到有距离感。“其实我们跟锋泽哥的相处不像跟老板的相处，比较像是一个哥哥。”
-
-她更爆料：“他私底下比在荧幕上疯很多，是一个很疯狂的人，但可能一般人看不出来。他要跟你非常熟悉、关系很亲近，才会展现自己幼稚的一面。”
-
-艾薇也大赞邱锋泽是个十分支持旗下艺人的老板，不仅给予艺人支持，也愿意认真聆听大家的想法和需求。
-
-標籤：艾薇、Ivy Lee

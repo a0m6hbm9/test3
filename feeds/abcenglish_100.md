@@ -1,3 +1,33 @@
+### At least 115 people killed in Congo during days of flooding
+
+*2026-12-24 20:34*
+
+As flooding rain falls in Congo, authorities say at least 5,600 households have been affected and 12 people have been reported missing.
+
+標籤：Floods
+
+
+---
+### The Coalition wanted to pass six bills before Christmas. It managed three
+
+*2026-12-24 20:21*
+
+Premier Jess Wilson managed to pass three significant pieces of legislation in her first sitting week, but was frustrated as the Greens, One Nation and Labor blocked the swift passage of others through the upper house.
+
+標籤：State and Territory Parliament
+
+
+---
+### Christmas sunshine for most of Qld but eyes on tropical low in far north
+
+*2026-12-24 20:01｜Hannah Walsh*
+
+The Christmas forecast is clear for most of the state, but a system moving across the Gulf of Carpentaria into the Coral Sea is bringing rain across the far north.
+
+標籤：Weather Forecasts
+
+
+---
 ### Indonesian church leaders raise three-finger salute before Christmas
 
 *2026-12-24 19:03｜Natasya Salim*
@@ -48,16 +78,6 @@ Cyanergy, which was put into administration in March, has been referred to autho
 
 
 ---
-### The long and fraught road to rebooting Harry Potter
-
-*2026-12-24 18:30｜Velvet Winter*
-
-Hogwarts is opening its doors anew for the first time in 15 years, but some fans are still grappling with the author who created The Boy Who Lived.
-
-標籤：Television、Arts, Culture and Entertainment、Movies、Books
-
-
----
 ### Friendships, fathers and sons – Caliban's Sydney-Hobart journey
 
 *2026-12-24 18:30｜Andrew McGarry*
@@ -75,16 +95,6 @@ Ian Creak has made many friendships through sailing; those connections continue 
 As Victoria's bushfire season kicks off, there are concerns power blackouts could again result in mobile phone outages.
 
 標籤：Disaster Preparedness、Mobile and Internet Access、Internet、Bushfires、Regional Communities
-
-
----
-### Calls to expand use of air traffic control simulator to fix shortages
-
-*2026-12-24 18:30｜Harry Frost*
-
-A string of near-collisions, flight delays and cancellations in recent months has put the pressure faced by Australian air traffic controllers in the spotlight, with industry experts calling for a simulator only used for defence trainees to be shared with other aspiring controllers.
-
-標籤：Air Transport Industry、Air Incidents
 
 
 ---
@@ -125,6 +135,26 @@ Think you know what happened this week in the news? Test yourself and find out.
 Australia and New Zealand are in Melbourne for the Boxing Day Test. Here's everything you need to know before the first ball.
 
 標籤：Sport、Cricket
+
+
+---
+### The long and fraught road to rebooting Harry Potter
+
+*2026-12-24 18:30｜Velvet Winter*
+
+Hogwarts is opening its doors anew for the first time in 15 years, but some fans are still grappling with the author who created The Boy Who Lived.
+
+標籤：Television、Arts, Culture and Entertainment、Movies、Books
+
+
+---
+### Calls to expand use of air traffic control simulator to fix shortages
+
+*2026-12-24 18:30｜Harry Frost*
+
+A string of near-collisions, flight delays and cancellations in recent months has put the pressure faced by Australian air traffic controllers in the spotlight, with industry experts calling for a simulator only used for defence trainees to be shared with other aspiring controllers.
+
+標籤：Air Transport Industry、Air Incidents
 
 
 ---
@@ -215,33 +245,3 @@ Travellers on the Eyre Highway were able to witness an RFDS plane landing as wet
 Although the 2027 Netball World Cup in Sydney is supposed to inspire the next generation of Aussie kids, the home team are playing beyond their bedtime.
 
 標籤：Netball、Sport
-
-
----
-### Antisocial behaviour 'terrifying' Darwin business owners
-
-*2026-12-24 06:21｜Jack Hislop*
-
-NT Police have confirmed more people are sleeping rough in the Darwin CBD, as businesses say antisocial behaviour is impacting trade.
-
-標籤：Community and Society、Alcohol、Antisocial Behaviour、Homelessness、Crime Prevention
-
-
----
-### Shoppers flock for seafood, last-minute presents on Christmas Eve
-
-*2026-12-24 06:03｜Jake Sturmer, Grace Atta, and Jasmine Hughes*
-
-Amidst the retail chaos triggered by the hack of Woolworths, collapse of David Jones and rising interest rates, Australians raced to pick up their last-minute prawns and presents.
-
-標籤：Christmas、Charities、Retail Industry、Cost of Living
-
-
----
-### Adults missing, three children found dead after 'absolute tragedy' off Tasmanian coast
-
-*2026-12-24 05:31*
-
-Rescuers have located the bodies of three children and a missing boat, with two adults still unaccounted-for, in a search near Bicheno off Tasmania's east coast.
-
-標籤：Marine Incidents

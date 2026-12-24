@@ -270,32 +270,6 @@ Dalam aksi berkenaan, Kuching City mendahului 2-0 pada babak kedua sebelum TFC b
 
 
 ---
-### Polis siasat kes rumah di Bau diroboh tanpa kebenaran
-
-*2026-12-24 03:12｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-BAU-POLIS-RUMAH.jpg&q=75"></div>
-
-BAU, 24 Dis: Seorang pemilik rumah mengalami kerugian kira-kira RM100,000 selepas kediamannya di Jalan Dahan Estate, Bau, dirobohkan sepenuhnya tanpa pengetahuan dan kebenarannya, petang semalam.
-
-Kejadian disedari pengadu kira-kira jam 3.20 petang ketika tiba di rumah miliknya sebelum mendapati kediaman berkenaan telah dirobohkan.
-
-Ketua Polis Daerah Bau, Superintendan Mohd Haide A. Rahman berkata, rumah berkenaan dibeli pengadu pada 2019 bersama sebidang tanah berkeluasan kira-kira 6.25 ekar.
-
-Menurutnya, siasatan awal mendapati rumah tersebut tidak didiami dan pengadu hanya mengunjunginya sekali-sekala.
-
-“Pihak polis telah menjalankan pemeriksaan di tempat kejadian, mengambil gambar serta menyediakan rajah kasar bagi membantu siasatan.
-
-“Kes disiasat mengikut Seksyen 427 dan Seksyen 447 Kanun Keseksaan,” katanya dalam kenyataan hari ini.
-
-Sehubungan itu, katanya, pihak polis mengingatkan orang ramai supaya menghormati hak milik harta benda pihak lain kerana sebarang tindakan menceroboh tanah, merosakkan atau merobohkan harta tanpa kebenaran boleh dikenakan tindakan undang-undang.
-
-“Pemilik tanah dan rumah yang tidak didiami turut dinasihatkan supaya melakukan pemantauan berkala serta memastikan dokumen berkaitan pemilikan harta disimpan dengan baik.
-
-“Orang ramai yang mempunyai maklumat berhubung kejadian itu diminta tampil membantu siasatan dengan menghubungi IPD Bau atau mana-mana balai polis berhampiran,” ujarnya. – TVS
-
-
----
 ### 砂元首：公仆须坚守廉正 提升行政效率
 
 *2026-12-24 10:36｜Wee Sing Chia*
