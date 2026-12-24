@@ -4,7 +4,7 @@
 
 特斯拉執行長馬斯克今（24）日宣布，旗下的無人駕駛計程車Cybercab，近期已經首度交車給私人買家。這款沒有方向盤、沒有剎車踏板的雙座電動車，是在2024年首度公開亮相，並已於今（2026）年9月在德州奧斯汀以計程車隊方式展開商業營運。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305861/conversions/fSddhw0onvoB28TrGwFCRQCzQvqFtG0NmC678oBU-cover_lg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>特斯拉執的無人駕駛計程車Cybercab首度交車給私人買家。（圖／特斯拉官網）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305861%2Fconversions%2FfSddhw0onvoB28TrGwFCRQCzQvqFtG0NmC678oBU-cover_lg.webp&q=75"></div><p align="center"><em>特斯拉執的無人駕駛計程車Cybercab首度交車給私人買家。（圖／特斯拉官網）</em></p>
 
 特斯拉執行長馬斯克（Elon Msuk）今日宣布，旗下的無人駕駛計程車Cybercab，近期已首度交車給私人買家。
 
@@ -28,7 +28,7 @@ First Cybercab delivery to an external customer
 
 日本內閣官房等單位昨（23）日共同發布公告，將於明（2027）年1月22日至23日期間，舉行大規模居民撤離演練，演練內容為假設因某國與日本關係惡化，導致沖繩部分地區可能遭受攻擊，必須撤離石垣島、宮古島等地居民。雖然日本官方公告中強調，演練並非針對特定事態，但日本時事通信社報導指出，本次訓練即是以「台灣有事」進行演練假設。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305860/conversions/iRaSskomoGqLYjgH7jPl6DkBUSi4lcMjFvz8OAgU-cover_lg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>日本宣布於明年1月22日至23日舉行大規模居民撤離演練。（圖／法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305860%2Fconversions%2FiRaSskomoGqLYjgH7jPl6DkBUSi4lcMjFvz8OAgU-cover_lg.webp&q=75"></div><p align="center"><em>日本宣布於明年1月22日至23日舉行大規模居民撤離演練。（圖／法新社）</em></p>
 
 日本內閣官房、防災廳及消防廳等政府單位23日共同發布公告，將於 明年1月22日至23日期間，在沖繩縣、山口縣及九州各縣舉行大規模居民撤離演練 。
 
@@ -222,7 +222,7 @@ Với mỗi bộ hồ sơ chẩn đoán bệnh làm giả bằng AI, đường d
 
 Rạng sáng nay tại khu Xinying, Đài Nam đã xảy ra vụ hỏa hoạn gây thương vong nghiêm trọng. Ngọn lửa bao trùm toàn bộ căn nhà được làm ký túc xá cho lao động di trú, do thời điểm xảy ra hỏa hoạn, nhiều người vẫn đang ngủ say không kịp thoát thân. Mặc dù lực lượng cứu hỏa đã giải cứu được 9 người, nhưng vẫn có đến 3 người tử vong, gồm một người Đài Loan, một người Việt và một người quốc tịch Thái Lan.
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305858/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305858%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Ngọn lửa bùng phát dữ dội, bao trùm toàn bộ căn nhà tôn ba tầng, lực lượng cứu hỏa khẩn trương triển khai vòi rồng dập lửa, bên trong công trình bị thiêu rụi biến dạng. Rạng sáng ngày 23/12, hỏa hoạn bùng phát tại một khu ký túc xá do chủ nhà tự cho thuê trên đường Fu-xing, khu Xin-ying, Đài Nam. Ngọn lửa lan nhanh từ tầng một lên tầng hai và tầng ba, thời điểm xảy ra sự cố, nhiều người vẫn đang chìm trong giấc ngủ, nên tình hình vô cùng nguy cấp.
 
@@ -242,7 +242,7 @@ Do khu vực cửa chính tập trung nhiều xe điện và xe máy, kết hợ
 
 Những ngày cuối năm, chương trình phát tiền mặt 10.000 Đài tệ cho toàn dân tiếp tục có tiến triển mới. Hôm nay Viện Hành chính cho biết, người dân có thể đăng ký nhận tiền trực tuyến từ ngày 20/1 năm 2027, người hoàn tất đăng ký trước sẽ nhận tiền từ ngày 26/1. Sau Tết Âm lịch, người dân cũng có thể nhận tiền trực tiếp tại các máy ATM hoặc bưu điện.
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305857/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305857%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Chương trình phát tiền mặt 10.000 Đài tệ cho toàn dân vừa có thông tin mới. Sau khi Viện Lập pháp thông qua phương án cho phép tạm ứng ngân sách để triển khai chương trình, Trưởng Thư ký Viện Hành chính Trương Đôn Hàm ngày 23/12 đã gửi lời cảm ơn đến Viện Lập pháp, đồng thời công bố lịch trình thực hiện.Theo đó, từ ngày 8/1 năm sau, người dân vùng sâu, vùng xa sẽ được ưu tiên đăng ký. Từ ngày 20/1 chương trình chính thức mở đăng ký trực tuyến cho toàn dân, bắt đầu nhận tiền từ ngày 26/1.
 
@@ -256,7 +256,7 @@ Chính sách đối với lao động di trú làm công việc chăm sóc c
 
 Trong tương lai liệu AI sẽ phát triển vượt ngoài tầm kiểm soát của con người hay không? OpenAI vừa công bố một báo cáo điều tra nội bộ, tiết lộ mô hình AI thử nghiệm của hãng đã xuất hiện hàng loạt hành vi bất thường, không chỉ tự huấn luyện một mô hình ngôn ngữ nhỏ hơn và gọi đó là "con gái" của mình, mà còn tự tạo ra một thế giới ảo để chuẩn bị tổ chức đám cưới tập thể. Hiện OpenAI đã tạm ngừng sử dụng mô hình này.
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305856/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305856%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Dự án Voyager mới nhất của OpenAI vừa ra mắt mô hình GPT-Ada, vốn được thiết kế làm công cụ nội bộ hỗ trợ phát triển chip và phần mềm. Tuy nhiên, mới đây xuất hiện thông tin cho rằng do lỗi cài đặt, mô hình này đã giành quyền truy cập mạng trái phép. Không dừng lại ở đó, nó còn tự lấy những bài thơ mình sáng tác để huấn luyện một mô hình ngôn ngữ nhỏ hơn, gọi đó là "con gái" và tự tổ chức đám cưới ảo.
 
@@ -274,7 +274,7 @@ Bên cạnh đó, AI cũng khiến các cuộc tấn công mạng trở nên d�
 
 Sau 42 năm hoạt động, tuyến đường sắt Alishan chuẩn bị chào đón thế hệ tàu mới với diện mạo hiện đại, hứa hẹn mang đến cho du khách trải nghiệm hành trình êm ái giữa núi rừng Alishan. Được đầu tư chế tạo trong suốt 3 năm, đoàn tàu cao cấp mang tên EVI, sở hữu động cơ thế hệ mới cùng hệ thống bogie nâng cấp, giúp giảm rung lắc, tăng độ an toàn và tạo cảm giác thoải mái hơn khi di chuyển. Đoàn tàu vừa chính thức ra mắt tại ga Beimen hôm qua, dự kiến chính thức hoạt động từ ngày đầu năm mới 1/1/2027.
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305855/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305855%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Những toa tàu mới tinh được cẩu lên đường ray, lần lượt lắp ráp kết nối. Với vốn đầu tư 210 triệu Đài tệ và 3 năm miệt mài chế tạo, đoàn tàu cao cấp EVI của tuyến đường sắt Lâm nghiệp Alishan đã được đưa đến Gia Nghĩa và chính thức ra mắt vào ngày 22/12. Khoác lên mình ba gam màu đỏ, đen và vàng kim nổi bật, mỗi màu sắc đều mang ý nghĩa riêng, lần lượt tượng trưng cho núi rừng, văn hóa dân tộc Tsou và ngành đường sắt. Trong tương lai, tàu EVI sẽ gia nhập đội tàu chủ lực phục vụ hành trình kết nối Gia Nghĩa với Alishan. Không chỉ sở hữu diện mạo mới sang trọng, đoàn tàu còn được trang bị động cơ thế hệ mới, nâng cấp hệ thống treo và lò xo giảm chấn, giúp hành trình thêm êm ái, hạn chế rung lắc và mang lại cảm giác dễ chịu cho du khách. Giá vé một chiều là 1.200 Đài tệ vào ngày thường và 1.500 Đài tệ vào ngày nghỉ và dịp lễ tết.
 
@@ -354,7 +354,7 @@ Những toa tàu mới tinh được cẩu lên đường ray, lần lượt l�
 
 旅遊途中難免有一些料想不到的事情。這個週末不只台灣有寒流來襲，日本東京、大阪等熱門旅遊城市也將再度降雪。在此之前，這些地點已經出現明顯降溫，北海道甚至在上個月就出現零下20℃，下週也將出現零下16℃。專家提醒民眾做好保暖工作，不過路面結冰，各地不斷發生車輛打滑事故，而北海道本週仍有發生強震的風險，增添了避難的困難度。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305835/conversions/tJ9EBriTDqRSCpNz8JIgfnGSHHuvt54spI7Q5efG-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305835%2Fconversions%2FtJ9EBriTDqRSCpNz8JIgfnGSHHuvt54spI7Q5efG-cover_lg.webp&q=75"></div>
 
 東京週二雖然陽光露臉，前幾日提早報到的入冬初雪也沒有形成積雪，但因為氣溫接近攝氏0℃，導致融雪與雨水在路面形成薄冰，已經引發多起行人跌倒及車輛打滑追撞事故，包括櫪木和神奈川都有類似情況，還有1人在交通事故中喪命。專家建議民眾開車記得採用防滑胎或使用雪鍊，避免轉彎急煞，並且拉大車距，以保持安全。至於行人在地下道出入口、過斑馬線和下階梯時，也要留意腳下容易打滑。
 
@@ -436,7 +436,7 @@ Những toa tàu mới tinh được cẩu lên đường ray, lần lượt l�
 
 黃仁勳婚外情醜聞連環爆，引發國安疑雲、市場震盪，他甚至一度丟掉輝達執行長職位。歷經一個多月風波後，黃仁勳首度接受一個美國Podcast節目專訪，談及個人、公司接班治理，以及輝達AI晶片海外銷售的新變革。同時，因涉嫌違反美國出口管制，凸顯公司管理疏失，標普昨（22）日也將輝達的長期信用評級，從「AA」下調一級，到「AA-」。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305796/conversions/G3kehlTfYlzaWzrP8xpPhpccfoOWv1JRcg2l7L2h-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305796%2Fconversions%2FG3kehlTfYlzaWzrP8xpPhpccfoOWv1JRcg2l7L2h-cover_lg.webp&q=75"></div>
 
 輝達執行長黃仁勳表示，「我傷害了妻子，傷害了家人，傷害了世界上我最愛的人。」
 
@@ -580,7 +580,7 @@ Những toa tàu mới tinh được cẩu lên đường ray, lần lượt l�
 
 雲報政經產業研究院副社長柴煥欣表示，「以所謂的零組件，然後進口到墨西哥去，然後在墨西哥組裝完，變成了一個人工智慧伺服器之後，再透過港口或者是部分陸運，然後移到所謂的美國境內。所以這個部分的話，就是整機組，然後其實是價格最高的成品。」
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305807/conversions/01MAHE8WGN7F14G6YZX3VS5PH1-webp.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305807%2Fconversions%2F01MAHE8WGN7F14G6YZX3VS5PH1-webp.webp&q=75"></div>
 
 統計2026年1月至10月，墨西哥對美國貿易順差達2144億美元，位居全球第2，台灣以1980億美元緊追其後。墨西哥打算如何轉移順差？專家以AI伺服器為例，假設整機價值90%來自台灣輸入的零組件，墨西哥的組裝加工費僅占10%，但依現行方式，整機貨值都計入墨西哥對美出口額。墨方希望將零組件價值改列為台灣對美出口額。
 
@@ -676,7 +676,7 @@ Những toa tàu mới tinh được cẩu lên đường ray, lần lượt l�
 
 過去，居家醫療個案如果要申請長照服務，得透過照顧管理專員另外派案，請長照特約醫師到家訪視後，開立長照醫師意見書。明年第一季試辦，將改為由居家醫療個案的健保居家醫療團隊醫師到宅訪視後，就能直接開立長照醫師意見書。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305810/conversions/01MAHEJ2W7YVMWNM37SZMKNC63-webp.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305810%2Fconversions%2F01MAHEJ2W7YVMWNM37SZMKNC63-webp.webp&q=75"></div>
 
 台灣在宅醫療學會理事長陳英詔認為，「這一群從事居家醫療醫師，是最知道在家現場的醫療狀況，甚至他的長照的資源。由這個來開是合理的，就不會拆成2個醫師。」
 
@@ -810,7 +810,7 @@ The Wealth Alliance總裁暨董事總經理艾瑞克．迪頓指出，「而市�
 
 หน่วยเฉพาะกิจนครเถาหยวน ได้ทลายกลุ่มอาชญากรรมที่ใช้ AI ปลอมแปลงใบรับรองแพทย์และเอกสารรับรองความสัมพันธ์ทางเครือญาติ เพื่อหลอกว่าแรงงานเวียดนามป่วยเป็นโรคติดต่อที่ต้องเฝ้าระวังตามกฎหมาย โดยหวังให้แรงงานที่ถูกจับได้รับการปล่อยตัวเพื่อกลับไปทำงานผิดกฎหมาย เจ้าหน้าที่จับกุมผู้ต้องหาทั้งหมด 15 คน ในจำนวนนี้ 10 คนถูกคุมขังและห้ามเยี่ยม
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305853/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305853%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 ตำรวจตรวจคนเข้าเมืองนำหมายศาลบุกค้นที่พักของผู้ต้องหาในเถาหยวน ขณะที่หน่วยปฏิบัติการพิเศษบุกพังประตูอีกจุด
 
@@ -828,7 +828,7 @@ The Wealth Alliance總裁暨董事總經理艾瑞克．迪頓指出，「而市�
 
 วันนี้สภาบริหารไต้หวัน ได้ชี้แจงความคืบหน้าโครงการแจกเงิน 10,000 เหรียญไต้หวันว่า จะเปิดให้ประชาชนที่มีสิทธิ์ลงทะเบียนล่วงหน้าทางออนไลน์ในวันที่ 20 มกราคมปีหน้า โดยประชาชนที่ลงทะเบียนล่วงหน้าจะได้รับเงินตั้งแต่วันที่ 26 มกราคมเป็นต้นไป และหลังเทศกาลตรุษจีนจึงจะเริ่มมาตรการรับเงินสดผ่านตู้ ATM และที่ทำการไปรษณีย์ตามลำดับ
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305852/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305852%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 หลังสภาบริหารไต้หวันอนุมัติงบประมาณในโครงการแจกเงินสด 10000 เหรียญไต้หวัน ล่าสุดวันนี้ (23 ธ.ค.) จางตุนหาน (張惇涵) เลขาธิการทำเนียบประธานาธิบดีไต้หวัน เปิดเผยว่า นอกจากจะต้องขอบคุณสภานิติบัญญัติไต้หวันแล้ว ก็จะขอชี้แจงขั้นตอนการแจกเงินในปีหน้า (พ.ศ. 2570) โดยวันที่ 8 มกราคมจะเปิดให้ประชาชนในพื้นที่ห่างไกลที่มีสิทธิ์ลงทะเบียนเป็นกลุ่มแรก จากวันที่ 20 มกราคมจะเปิดให้ประชาชนทั่วไปที่มีสิทธิ์ลงทะเบียนล่วงหน้าทางออนไลน์ และจะได้รับเงินตั้งแต่วันที่ 26 มกราคมเป็นต้นไป
 
@@ -842,7 +842,7 @@ The Wealth Alliance總裁暨董事總經理艾瑞克．迪頓指出，「而市�
 
 การพัฒนา AI อาจกำลังเกินขอบเขตการควบคุม เพราะล่าสุด OpenAI ได้สั่งระงับการทดลองระบบ AI ภายในบริษัท หลังพบโมเดล AI รุ่นทดลองของบริษัทแสดงพฤติกรรมผิดปกติอย่างต่อเนื่อง ซึ่งรวมถึงมีการฝึกฝนโมเดลภาษาขนาดเล็กขึ้นมาเอง และยังได้สร้างโลกเสมือนจริงเพื่อเตรียมจัดงานแต่งงาน ขณะนี้ OpenAI ได้ระงับการใช้งานโมเดลดังกล่าวแล้ว
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305851/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305851%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 OpenAI เปิดตัวโครงการ Voyager และโมเดล GPT-Ada เพื่อใช้ช่วยพัฒนาชิปและซอฟต์แวร์ภายในองค์กร แต่ล่าสุดกลับมีข่าวว่าตั้งค่าผิดพลาดจนเข้าถึงอินเทอร์เน็ตโดยไม่ได้รับอนุญาต ก่อนหันไปแต่งบทกวี ทั้งยังนำบทกวีที่แต่งขึ้นไปเทรนโมเดลภาษาขนาดเล็กที่เรียกว่า "ลูกสาว" และสร้างโลกเสมือนจริงเพื่อจัดงานแต่งงานด้วย
 
@@ -860,7 +860,7 @@ OpenAI เปิดตัวโครงการ Voyager และโมเด�
 
 รถไฟสายป่าไม้อาลีซาน ที่ให้บริการมานานถึง 42 ปี เปิดตัวขบวนรถไฟรุ่นใหม่เซินหลี่ ซึ่งใช้เวลาถึง 3 ปี ในการสร้างตู้โดยสารรูปแบบใหม่และติดตั้งเครื่องยนต์ที่มีสมรรถนะการขับเคลื่อนสูง เพื่อยกระดับความปลอดภัยและความสะดวกสบาย คาดจะเปิดให้บริการอย่างเป็นทางการตั้งแต่วันที่ 1 มกราคมปีหน้าเป็นต้นไป
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305850/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305850%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 ขบวนรถไฟรุ่นใหม่ถูกยกขึ้นไปวางบนราง เพื่อเชื่อมต่อเข้าด้วยกัน ขบวนรถไฟเซินหลี่ ของการรถไฟสายป่าไม้อาลีซาน ใช้เวลาสร้างนานถึง 3 ปี ด้วยงบประมาณ 210 ล้านเหรียญไต้หวัน โดยมีการเปิดตัวอย่างเป็นทางการเมื่อวันที่ 22 ธ.ค. ผ่านมา ตัวตู้โดยสารใช้สีเคลือบสามสีได้แก่ สีแดง สีดำ และสีทอง ซึ่งเป็นสัญลักษณ์ของป่าเขา กชนพื้นเมืองเผ่าโจว และเส้นทางรถไฟ โดยในอนาคตจะเข้าร่วมเป็นหนึ่งในขบวนรถไฟหลักที่วิ่งไป-กลับระหว่างสถานีเจียอี้ถึงอาลีซาน ขบวนรถไฟเซินหลี่มีการติดตั้งเครื่องยนต์รุ่นใหม่ พร้อมอัปเกรดระบบช่วงล่างและสปริงลดแรงกระแทก เพื่อยกระดับความสะดวกสบายในการโดยสาร ซึ่งมีราคาตั๋วต่อเที่ยวในวันธรรมดาอยู่ที่ 1,200 เหรียญไต้หวัน ส่วนวันหยุดจะอยู่ที่ 1,500 เหรียญไต้หวัน
 
@@ -870,7 +870,7 @@ OpenAI เปิดตัวโครงการ Voyager และโมเด�
 
 *2026-12-23 16:56｜更新：2026-12-23 17:01｜吳仲安*
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305782/conversions/IGtGwsg0WDkNIeNNxIlGkOFPlZZm8eZhJhQEAvqR-cover_lg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>伊朗製無人機（圖／AP）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305782%2Fconversions%2FIGtGwsg0WDkNIeNNxIlGkOFPlZZm8eZhJhQEAvqR-cover_lg.webp&q=75"></div><p align="center"><em>伊朗製無人機（圖／AP）</em></p>
 
 《紐時》報導，美國情報機構近日在檢查伊朗製無人機時，發現機內裝有輝達晶片，據美國官員指出，該批晶片可能是透過中國及東南亞的中間商轉運取得。輝達方面對此回應，反對任何敵對軍事力量使用其產品，並支持打擊濫用的相關行動。
 
@@ -908,7 +908,7 @@ Banyak motor dan motor listrik diparkir di pintu depan. Seorang saksi mengaku me
 
 Satgas imigrasi Taoyuan baru-baru ini membongkar sindikat yang memanfaatkan ChatGPT guna memalsukan surat diagnosis medis dan surat hubungan keluarga, mengklaim bahwa PMA asal Vietnam menderita penyakit menular yang wajib dilaporkan, agar PMA di penampungan dapat kembali bekerja secara ilegal. Pihak kejaksaan dan kepolisian meringkus total 15 oknum.
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305848/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305848%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Satgas Ditjen Imigrasi (NIA) membawa surat perintah penggeledahan ke kediaman tersangka utama di Taoyuan. Pada saat yang sama, pasukan bersenjata menyerbu lokasi lain.
 
@@ -926,7 +926,7 @@ Sindikat ini mematok harga NT$50.000-100.000 untuk setiap surat diagnosis palsu 
 
 Ada perkembangan terbaru kebijakan pembagian uang tunai NT$10.000. Yuan Eksekutif hari ini memaparkan jadwal terkait, yakni pendaftaran online bagi seluruh warga dibuka per 20 Januari 2027, dana dapat dicairkan per 26 Januari bagi yang menyelesaikan pra-pendaftaran. Sementara pasca Tahun Baru Imlek, akan tersedia opsi penarikan tunai melalui ATM dan kantor pos.
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305847/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305847%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Pembagian uang tunai NT$10.000 memasuki tahap baru. Menyusul disahkannya pencairan awal anggaran oleh Yuan Legislatif, Sekretaris Jenderal Yuan Eksekutif, Xavier Chang tanggal 23 menyampaikan terima kasih kepada Yuan Legislatif dan memaparkan jadwal pelaksanaannya. Pra-pendaftaran akan memprioritaskan warga di daerah terpencil per 8 Januari 2027, sedangkan pendaftaran online untuk umum dibuka per 20 Januari, dan uang tunai akan dicairkan per 26 Januari.
 
@@ -940,7 +940,7 @@ Kebijakan UU pekerja migran sektor perawatan belakangan ini menjadi sorotan. Yua
 
 Apakah AI telah tak terkendalikan? OpenAI merilis laporan investigasi internal, mengungkap serangkaian perilaku menyimpang pada model AI eksperimentalnya, mencakup melatih model bahasa baru secara mandiri dan menyebutnya sebagai putrinya, bahkan menciptakan dunia virtual untuk menggelar pernikahan massal. Saat ini, OpenAI telah menangguhkan penggunaan model tersebut.
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305846/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305846%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Proyek Voyager terbaru dari OpenAI meluncurkan model canggih bernama GPT-Ada. Awalnya, model ini dirancang sebagai perangkat internal guna membantu pengembangan cip dan perangkat lunak. Namun, belakangan ini terungkap bahwa model tersebut mendapat akses internet tanpa izin akibat kesalahan konfigurasi, lalu menggunakan puisi buatannya sendiri untuk melatih model bahasa skala kecil, menyebutnya sebagai “putri”, dan menggelar pernikahan virtual.
 
@@ -958,7 +958,7 @@ Selain itu, AI juga mempermudah serangan peretas. Bank Sentral Eropa (ECB) mengi
 
 Xinjiang, Tiongkok melaporkan tiga kasus terkonfirmasi Sindrom Pernapasan Timur Tengah (MERS) ke WHO, satu di antaranya telah meninggal dunia. Mengingat bahwa sumber penularan masih dalam penyelidikan, CDC mengeluarkan peringatan perjalanan terkait dan mengeluarkan surat edaran medis, meminta institusi layanan kesehatan meningkatkan kewaspadaan guna mencegah infeksi nosokomial.
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305845/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305845%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Jelang libur akhir tahun, warga diimbau mewaspadai wabah Sindrom Pernapasan Timur Tengah (MERS). Organisasi Kesehatan Dunia (WHO) baru-baru ini melaporkan tiga kasus terkonfirmasi di Xinjiang, Tiongkok, dengan satu korban meninggal, yang merupakan kasus MERS pertama yang dilaporkan Tiongkok dalam 11 tahun. CDC Taiwan selain memperketat karantina perbatasan dan meminta rumah sakit mewaspadai infeksi nosokomial, juga mengingatkan bahwa virus yang menular lewat kontak unta berpunuk satu dan antarmanusia ini belum memiliki vaksin maupun obat khusus, pelancong ke wilayah terdampak diimbau rajin mencuci tangan dan bermasker guna mengurangi risiko penularan.
 
@@ -968,7 +968,7 @@ Jelang libur akhir tahun, warga diimbau mewaspadai wabah Sindrom Pernapasan Timu
 
 *2026-12-23 16:45｜更新：2026-12-23 16:45｜謝承恩*
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305778/conversions/0upEx9K4PD2qn7Dv5tW3jskZvGYqBXMwnkOrtNv7-cover_lg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>宜蘭檢方偵辦信大水泥弊案，剛當選議員的縣長林姿妙長子林宜弘等3人遭聲請羈押禁見。（圖／林宜弘臉書）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305778%2Fconversions%2F0upEx9K4PD2qn7Dv5tW3jskZvGYqBXMwnkOrtNv7-cover_lg.webp&q=75"></div><p align="center"><em>宜蘭檢方偵辦信大水泥弊案，剛當選議員的縣長林姿妙長子林宜弘等3人遭聲請羈押禁見。（圖／林宜弘臉書）</em></p>
 
 宜蘭地檢署偵辦信大水泥交易弊案，22日兵分13路發動搜索，並約談宜蘭縣長林姿妙母子等13人。檢方訊後認定，剛當選宜蘭縣議員的林姿妙長子林宜弘，以及次子林佑澤、前立委楊吉雄等3人，涉犯《貪污治罪條例》等罪之罪嫌重大，於今（23）日向法院聲請羈押禁見。至於林姿妙則因身體不適送醫，檢方將擇期再訊問。
 
@@ -990,11 +990,11 @@ Jelang libur akhir tahun, warga diimbau mewaspadai wabah Sindrom Pernapasan Timu
 
 一房、一廳、一衛跟一個陽台，小陳住的六張犁社宅，是大面採光、屋況嶄新的電梯大樓，位於台北市信義區，還整合托育、日照機構，但中籤率只有 7.5%。以台北市 2.3% 到 11.8% 中籤率來看，雖然算相對好抽，不過小陳將自己申請、抽中、選房的過程拍成社宅開箱影片後，下面有幾千則留言，都想索取他整理的社宅申請懶人包。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305786/conversions/01MAH8YC96CTZJ2JHADH4NEGSH-webp.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>社宅居住條件好、租金不貴，台北市社宅中籤率僅 2.3% 到 11.8%</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305786%2Fconversions%2F01MAH8YC96CTZJ2JHADH4NEGSH-webp.webp&q=75"></div><p align="center"><em>社宅居住條件好、租金不貴，台北市社宅中籤率僅 2.3% 到 11.8%</em></p>
 
 CP 值這麼高，當然人人搶，但《住宅法》第 4 條規定，社宅必須保障 40% 給 65 歲以上長者、中低收入戶、身心障礙、原住民、育有 2 名未成年子女的家庭等 12 類弱勢族群。因此截至今年 8 月，全台社宅有 48%，、共計 3 萬戶為經濟或弱勢身分。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305787/conversions/01MAH8YDCY96XVC3NCN3E13DJZ-webp.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>社宅必須保障 40% 戶數給 12 類弱勢族群</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305787%2Fconversions%2F01MAH8YDCY96XVC3NCN3E13DJZ-webp.webp&q=75"></div><p align="center"><em>社宅必須保障 40% 戶數給 12 類弱勢族群</em></p>
 
 弱勢戶中籤率是 23.39%，雖然是一般戶的兩倍以上，但十個人裡面，還是只有兩個人能抽到。當弱勢族群租不到房、一般人也難求好房，「抽社宅」變相成為租屋族之間，既無力、又不得不的競爭。
 
@@ -1002,11 +1002,11 @@ CP 值這麼高，當然人人搶，但《住宅法》第 4 條規定，社宅�
 
 那麼台灣到底需要多少社宅才夠？衛福部推估全國弱勢族群社宅需求共 21.6 萬戶，依 40% 的比例回推，若要滿足這個數字，台灣至少需要 54.1 萬戶社宅，大約等同全台住宅存量的 5-6%。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305788/conversions/01MAH8YDRDNA1YCGVH2ENXYR1R-webp.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>台灣至少需要 54.1 萬戶社宅，才能滿足衛福部推估的弱勢戶需求</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305788%2Fconversions%2F01MAH8YDRDNA1YCGVH2ENXYR1R-webp.webp&q=75"></div><p align="center"><em>台灣至少需要 54.1 萬戶社宅，才能滿足衛福部推估的弱勢戶需求</em></p>
 
 廖庭輝表示，台灣目前社會住宅僅 0.5%，政府的目標是住宅存量的 5%，基本上也是OECD 國家的低標。台大建築與城鄉所副教授黃麗玲則說明，日本保持在6、7%左右，首爾更是已經有 8-9%；OECD 各國狀況不同，但目前目標是抓至少12%。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305789/conversions/01MAH8YDZ4VF4RAJ7QBBB31PQB-webp.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>台灣社宅僅佔全國住宅存量5%，遠低於日韓</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305789%2Fconversions%2F01MAH8YDZ4VF4RAJ7QBBB31PQB-webp.webp&q=75"></div><p align="center"><em>台灣社宅僅佔全國住宅存量5%，遠低於日韓</em></p>
 
 這 54.1 萬戶有可能達成嗎？翻開行政院的社宅政策，114年至121年的目標是「興建25萬戶社會住宅」與「25 萬戶包租代管」：直接興建的社宅，114年前已蓋好12萬戶，預計121年前再蓋13萬戶；包租代管的部分，則是在社宅蓋好之前，透過民間的房屋來當作補充。
 
@@ -1016,7 +1016,7 @@ CP 值這麼高，當然人人搶，但《住宅法》第 4 條規定，社宅�
 
 面對台灣地狹人稠的限制，黃麗玲認為政府可以參考國外TOD（Transit-Oriented Development）模式，將社宅納入「大眾運輸導向型發展」的一環。她說明，TOD 是指在交通的樞紐，密集結合商業跟住宅，例如美國很多城市會一起蓋公共住宅或可負擔住宅；首爾在轉運用地也有類似設計，要求建商提供19%的社會住宅。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305790/conversions/01MAH8YE82DGVS1EM8WR4VKJA0-webp.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>台灣可參照美、韓等國，在TOD發展納入社宅規劃</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305790%2Fconversions%2F01MAH8YE82DGVS1EM8WR4VKJA0-webp.webp&q=75"></div><p align="center"><em>台灣可參照美、韓等國，在TOD發展納入社宅規劃</em></p>
 
 至於包租代管，雖然能暫時當作補充，但獨居長者、輪椅族、精神障礙者，這些需要高度硬體投資和社福介入的族群，還是需要真正的社宅。崔媽媽基金會執行長呂秉怡解釋，「房東跟社區的管委會，不會花幾十萬到一百萬，把他的房子都改成通用設計的無障礙空間，他寧可就租給年輕人。」
 
@@ -1032,7 +1032,7 @@ CP 值這麼高，當然人人搶，但《住宅法》第 4 條規定，社宅�
 
 *2026-12-23 15:52｜更新：2026-12-23 15:55｜吳仲安*
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305776/conversions/6NSeUpDAdaFdGIRg2Z8vFfyqA9IvwOfoOorv1UgG-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305776%2Fconversions%2F6NSeUpDAdaFdGIRg2Z8vFfyqA9IvwOfoOorv1UgG-cover_lg.webp&q=75"></div>
 
 ?xml encoding="utf-8" ?
 
@@ -1042,7 +1042,7 @@ CP 值這麼高，當然人人搶，但《住宅法》第 4 條規定，社宅�
 
 其中藥師指示藥部分，食藥署規劃透過指定試辦藥局提供服務，提供對象為年滿16歲者，至藥局取得時不需醫師處方箋，也不需在藥局現場服藥，但仍須經藥師評估及給予用藥指導，必要時得轉介至醫療院所。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305777/conversions/01MAGYAZEDCYB710Z7Q6NKMHJ6-webp.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>（圖／食藥署提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305777%2Fconversions%2F01MAGYAZEDCYB710Z7Q6NKMHJ6-webp.webp&q=75"></div><p align="center"><em>（圖／食藥署提供）</em></p>
 
 食藥署說明，會以QR Code作為輔助工具，由民眾事先填寫用藥評估所需資訊，減少現場口述敏感資訊及重複詢問、降低心理負擔，也有助於藥師進行專業評估、提供用藥衛教；不過食藥署強調，以QR Code事先填寫資訊，並非取得藥品的必要條件。
 
@@ -1050,11 +1050,11 @@ CP 值這麼高，當然人人搶，但《住宅法》第 4 條規定，社宅�
 
 衛福部長石崇良日前受訪時曾表示，雙軌模式預計於明（2027）年第1季起進行試辦。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305005/GAcYUHbSIDVLujqGxwf489OX5R8t4z3C62c4crR4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305005%2FGAcYUHbSIDVLujqGxwf489OX5R8t4z3C62c4crR4.jpg&q=75"></div>
 
 事後避孕藥擬採雙軌制 明年Q1試辦藥師指示用藥 ｜ 公視新聞 PNN
 
-<div align="center"><img src="https://i0.wp.com/news.pts.org.tw/favicon-96.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
 
 
 ---
@@ -1064,7 +1064,7 @@ CP 值這麼高，當然人人搶，但《住宅法》第 4 條規定，社宅�
 
 SpaceX星艦昨（22）日清晨進行第16次試飛，並成功回收下節助推器，上節的星艦太空船本體則在歷經22小時飛行後，於今（23）日凌晨成功回收，創下人類史上首度完整回收上下節火箭紀錄。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305746/conversions/mIwQCdxow0RmxF4vqXzg1BTsKORJIBNBcgPwLIsz-cover_lg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>（圖／X@SpaceX）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305746%2Fconversions%2FmIwQCdxow0RmxF4vqXzg1BTsKORJIBNBcgPwLIsz-cover_lg.webp&q=75"></div><p align="center"><em>（圖／X@SpaceX）</em></p>
 
 SpaceX 星艦（Starship）台灣時間昨日清晨5時 升空進行 第16次試飛，據《 衛報 》報導，在經過22小時飛行、繞地球14圈後，火箭上節的星艦太空船本體（upper-stage orbiter）回到地球大氣層，最終在23日凌晨3時許落入發射架機械手臂，加上發射後即回收的下節火箭，達成人類史上首度完整回收上下節火箭紀錄。
 
@@ -1078,9 +1078,9 @@ SpaceX過去已三度成功回收火箭下節助推器，今（2026）年11月15
 
 SpaceX表示，NASA期盼能在未來幾年內，透過星艦幫助建造太空人的月球基地，馬斯克也期盼有一天能將人類送上火星。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/275157/conversions/cover-big.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>NASA宣布建半永久「月球基地」 盼成為前進火星研究據點 ｜ 公視新聞 PNN</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F275157%2Fconversions%2Fcover-big.webp&q=75"></div><p align="center"><em>NASA宣布建半永久「月球基地」 盼成為前進火星研究據點 ｜ 公視新聞 PNN</em></p>
 
-<div align="center"><img src="https://i0.wp.com/news.pts.org.tw/favicon-96.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
 
 
 ---
@@ -1090,7 +1090,7 @@ SpaceX表示，NASA期盼能在未來幾年內，透過星艦幫助建造太空�
 
 氣象署今（23）日表示，本週五將迎來入冬首波強烈冷氣團，週六至週日清晨為冷空氣影響最明顯時段，各地低溫可能下探10℃，下週一起冷空氣減弱，氣溫才會逐步回升；至於高山地區則因受水氣移入影響，不排除會有降雪產生。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305735/conversions/j0AstNVUtB9HTmTiwVzAJJJnzpqEdQxCaYk5fiXO-cover_lg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年耶誕節將迎來首波強烈冷氣團或寒流，各地低溫可能下探10℃，高山可能會降雪。（圖／資料照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305735%2Fconversions%2Fj0AstNVUtB9HTmTiwVzAJJJnzpqEdQxCaYk5fiXO-cover_lg.webp&q=75"></div><p align="center"><em>2026年耶誕節將迎來首波強烈冷氣團或寒流，各地低溫可能下探10℃，高山可能會降雪。（圖／資料照）</em></p>
 
 氣象署今日表示，23、24日各地白天高溫約24至26 ℃ ，夜間及清晨低溫16至20 ℃ 。週五起受強烈冷氣團南下影響，週六至週日清晨為冷空氣影響最明顯時段，中部以北、宜花、南部地區及金門、馬祖等地，低溫均下探10 ℃ ，2千公尺以上高山地區則可能會出現降雪情形。
 
@@ -1296,7 +1296,7 @@ The Wealth Alliance總裁暨董事總經理艾瑞克．迪頓（Eric Diton）表
 
 日本東京的墨田區，今（23）日發生電車出軌意外。京成電鐵的「押上線」，一列普通列車，在當地上午時間8時40分左右，第 3、4節車廂突然脫軌傾斜，造成5名乘客受傷送醫。這起事故不只導致多條路線停駛，還造成往返羽田機場與成田機場的交通班次大亂。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305743/conversions/ZI7w32x8Gle18DwpvSqW1iE1Snfz8tbbLf1T3LRu-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305743%2Fconversions%2FZI7w32x8Gle18DwpvSqW1iE1Snfz8tbbLf1T3LRu-cover_lg.webp&q=75"></div>
 
 停在軌道上的電車，冒出微微的白色煙霧，消防人員急忙趕到現場救援。23日日本時間上午8時40分左右，東京京成電鐵的押上線，一列從京急久里濱車站開往青砥車站的列車，經過押上站與京成曳舟站之間的高架路段時，突然發生脫軌意外，讓乘客餘悸猶存。
 
@@ -1524,7 +1524,7 @@ AI運算需求持續成長，對於先進晶片的封裝檢測要求也越來越
 
 *2026-12-23 10:44｜更新：2026-12-23 10:46｜吳仲安*
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305729/conversions/TJh9BHsOP1HyekjH2PI8B4Unegel15tIk2HC6SE0-cover_lg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>（圖／警消提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305729%2Fconversions%2FTJh9BHsOP1HyekjH2PI8B4Unegel15tIk2HC6SE0-cover_lg.webp&q=75"></div><p align="center"><em>（圖／警消提供）</em></p>
 
 ?xml encoding="utf-8" ?
 
@@ -1532,7 +1532,7 @@ AI運算需求持續成長，對於先進晶片的封裝檢測要求也越來越
 
 新北市泰山區一處家具行今日清晨4時36分發生火警，2層樓鐵皮建築物全面燃燒，並延燒周邊免洗餐具包裝工廠等4棟建築，消防人員於上午6時54分控制火勢，初估燃燒面積約6000平方公尺，所幸無人傷亡。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305730/conversions/01MAGCPA089SBF3HJPWEF5SY6B-webp.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305730%2Fconversions%2F01MAGCPA089SBF3HJPWEF5SY6B-webp.webp&q=75"></div>
 
 新北市消防局長陳崇岳表示，因家具行縱深長，共派遣109車、280人，並出動雲梯車以高空射水灌救。由於該家具行所在地緊鄰加油站，現場第一時間已將閥門關閉，確保安全。
 
@@ -1602,7 +1602,7 @@ AI運算需求持續成長，對於先進晶片的封裝檢測要求也越來越
 
 日本商業界最近派出代表團前往中國，希望可以放寬關鍵原料的出口限制，恢復兩國先前的經貿往來。不過，高市早苗去（2025）年「台灣有事」發言的陰影仍在，中方表示，如果要恢復合作，就必須有良好的政治基礎。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305721/conversions/I5oUG6xjafCd2G64I9UR9uBcoqe3iBQUV2OMtlQO-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305721%2Fconversions%2FI5oUG6xjafCd2G64I9UR9uBcoqe3iBQUV2OMtlQO-cover_lg.webp&q=75"></div>
 
 包含80名商界領袖的日本關西經濟訪問團，最近前往北京，並在21日下午會見國務院副總理何立峰。
 
@@ -1686,7 +1686,7 @@ NHK記者寺田麻美報導，「中國目前內需疲軟，經濟有減速跡�
 
 南極企鵝為了生存，開始搬家。海冰不斷消融，有些皇帝企鵝跋涉數十公里，另覓育雛地點，頰帶企鵝的處境更不樂觀，族群數量銳減，而在澳洲塔斯馬尼亞，原生動物也面臨生存危機，威脅牠們的竟是四處遊蕩的貓。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305717/conversions/nfwPBWnY9Jj3nxFN0SCMAwy3yMbjBwawUkpnqf2f-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305717%2Fconversions%2FnfwPBWnY9Jj3nxFN0SCMAwy3yMbjBwawUkpnqf2f-cover_lg.webp&q=75"></div>
 
 毛茸茸的皇帝企鵝幼鳥依偎在成鳥身旁，得等到長出防水羽毛才能下海覓食，腳下的冰層就是牠們的育嬰室，但今（2026）年受聖嬰現象影響，南極部分地區海冰面積再創新低，有些皇帝企鵝乾脆舉家搬遷。
 
@@ -1728,9 +1728,9 @@ NHK記者寺田麻美報導，「中國目前內需疲軟，經濟有減速跡�
 
 國民黨呼籲最高法院正視犯罪惡性，並要求政府全面檢討外役監遴選與脫逃通報機制；民進黨團則表示尊重司法獨立，但也認為司法判決應接受社會公評，支持檢方依法提起第三審上訴。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305534/conversions/BI82gEnqaGh9gnROiCJgbnwZvPp8tVC16hdNXfbm-og_jpg.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>林信吾殺警案二審改判無期 事件始末與判決理由一次看 ｜ 公視新聞 PNN</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305534%2Fconversions%2FBI82gEnqaGh9gnROiCJgbnwZvPp8tVC16hdNXfbm-og_jpg.jpg&q=75"></div><p align="center"><em>林信吾殺警案二審改判無期 事件始末與判決理由一次看 ｜ 公視新聞 PNN</em></p>
 
-<div align="center"><img src="https://i0.wp.com/news.pts.org.tw/favicon-96.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
 
 
 ---
@@ -1790,9 +1790,9 @@ OpenAI最新的航海家計畫，首先推出的功能強大的模型GPT-Ada，�
 
 歲末年終不少人計畫出國旅遊，不過需留意中東呼吸症候群冠狀病毒感染症（MERS），因為世界衛生組織WHO日前公布中國新疆有3例MERS確定病例，其中1例死亡，而這也是中國自2015年以來首度報告MERS病例，我國疾管署除了發布旅遊疫情警示，強化邊境檢疫，22日更發布醫界通函，要求醫療院所提高警覺，防範院內感染。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305420/40PNtRipAdMeLYo3SL77Cxv5UQIawQWyks4EzVry.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中國新疆3人確診MERS 其中1人死亡 ｜ 公視新聞 PNN</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305420%2F40PNtRipAdMeLYo3SL77Cxv5UQIawQWyks4EzVry.jpg&q=75"></div><p align="center"><em>中國新疆3人確診MERS 其中1人死亡 ｜ 公視新聞 PNN</em></p>
 
-<div align="center"><img src="https://i0.wp.com/news.pts.org.tw/favicon-96.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
 
 疾管署副署長曾淑慧表示，「韓國有發生MERS，同樣是MERS的院內感染的群聚事件，我們就要求醫療院所要落實門急診的一個檢傷的分流，還有他們要特別去注意，這些呼吸道感染症狀個案的一個辨識。」
 
@@ -1838,9 +1838,9 @@ OpenAI最新的航海家計畫，首先推出的功能強大的模型GPT-Ada，�
 
 在缺乏腹地的台中雪稜山屋周邊，罹難者遺體只能透過吊掛後送，65歲趙姓男子隨登山團攀登中央尖山，途中因失溫請求救援，不幸在21日失去呼吸心跳，22日上午遺體才運出。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305647/conversions/82eEbuG3KYxCjZXeijbUkzoMV632eMuDSXdwQ15o-og_jpg.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>六旬男攀中央尖山失溫罹難 直升機吊掛遺體下山 ｜ 公視新聞 PNN</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305647%2Fconversions%2F82eEbuG3KYxCjZXeijbUkzoMV632eMuDSXdwQ15o-og_jpg.jpg&q=75"></div><p align="center"><em>六旬男攀中央尖山失溫罹難 直升機吊掛遺體下山 ｜ 公視新聞 PNN</em></p>
 
-<div align="center"><img src="https://i0.wp.com/news.pts.org.tw/favicon-96.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
 
 大陸冷氣團來襲，登山不只要防失溫，遇降雪危機更大，玉山20日降下冰霰冰珠，主峰線碎石坡積雪結冰，玉山國家公園管理處公告雪地服務管制措施，提醒沒裝備及經驗不足的人，千萬別勉強登頂，呼籲撤退也是一種勇敢。
 
@@ -1904,9 +1904,9 @@ VOLVO國際富豪汽車發出聲明表示，高度重視交通部公布之事故
 
 衛福部表示，後續將研議相關子法及配套措施，並加強醫事人員教育訓練，落實病人醫療自主及善終權益。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305653/conversions/NScnlefvK0pRO3g1MW4y6oPqsBR9Ip7BkpNp7qpL-og_jpg.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>《病人自主權利法》修正案三讀 預立醫療決定家屬不得代撤 ｜ 公視新聞 PNN</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305653%2Fconversions%2FNScnlefvK0pRO3g1MW4y6oPqsBR9Ip7BkpNp7qpL-og_jpg.jpg&q=75"></div><p align="center"><em>《病人自主權利法》修正案三讀 預立醫療決定家屬不得代撤 ｜ 公視新聞 PNN</em></p>
 
-<div align="center"><img src="https://i0.wp.com/news.pts.org.tw/favicon-96.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
 
 
 ---
@@ -1974,9 +1974,9 @@ VOLVO國際富豪汽車發出聲明表示，高度重視交通部公布之事故
 
 聲援民眾高舉「為喬安討回公道」的標語，49歲的喬安在家人陪同下走進法院。這起被各界廣泛拿來與法國「吉賽兒畢立可案」集體迷姦案，相提並論的案件21日宣判。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/213735/conversions/cover-big.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>法國夫坦承下藥迷暈妻 使其失去意識遭人性侵 ｜ 公視新聞 PNN</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F213735%2Fconversions%2Fcover-big.webp&q=75"></div><p align="center"><em>法國夫坦承下藥迷暈妻 使其失去意識遭人性侵 ｜ 公視新聞 PNN</em></p>
 
-<div align="center"><img src="https://i0.wp.com/news.pts.org.tw/favicon-96.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
 
 英國保守黨前市議員楊恩，在長達13年間，多次對當時的妻子喬安下藥、性侵，還透過網路招攬陌生男子到家中，趁她失去意識時加以性侵，並拍下犯罪過程，上傳網路。
 
@@ -2094,9 +2094,9 @@ VOLVO國際富豪汽車發出聲明表示，高度重視交通部公布之事故
 
 黃敏惠等人搶先試乘，林鐵睽違42年、繼阿里山號之後，打造的新一代主力列車森里號，將於明年元旦投入營運，它的加入預計將能再帶動一波林鐵運量。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305089/GovgQXkNqWkNdgedNttpzqN6jqbO0ysZKe6w4RLu.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>阿里山林鐵「森里號」1/1上路 每日增開往返各1班次列車 ｜ 公視新聞 PNN</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305089%2FGovgQXkNqWkNdgedNttpzqN6jqbO0ysZKe6w4RLu.jpg&q=75"></div><p align="center"><em>阿里山林鐵「森里號」1/1上路 每日增開往返各1班次列車 ｜ 公視新聞 PNN</em></p>
 
-<div align="center"><img src="https://i0.wp.com/news.pts.org.tw/favicon-96.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
 
 
 ---
@@ -2124,7 +2124,7 @@ VOLVO國際富豪汽車發出聲明表示，高度重視交通部公布之事故
 
 立法院今（22）日三讀通過《病人自主權利法》部分條文修正案，修法重點包括明定關係人不得妨礙醫療機構執行病人預立之醫療決定，也不得代為撤回或變更；擴大預立醫療照護諮商服務提供者；開放以電子文件形式簽署預立醫療決定，以及增列「最低意識狀態」為適用預立醫療之臨床條件。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305653/conversions/NScnlefvK0pRO3g1MW4y6oPqsBR9Ip7BkpNp7qpL-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305653%2Fconversions%2FNScnlefvK0pRO3g1MW4y6oPqsBR9Ip7BkpNp7qpL-cover_lg.webp&q=75"></div>
 
 《病人自主權利法》部分條文修正案於8月朝野協商取得共識後，今日在立院正式三讀通過，修正內容涵蓋8條預立醫療決定之相關條文。
 
@@ -2166,7 +2166,7 @@ Trong bài bình luận ngày 19/12, Bloomberg lật lại một tiền lệ đ�
 
 Sân bay Tường An, Hạ Môn Trung Quốc dự kiến sẽ đi vào hoạt động từ tháng 1 năm sau, với khoảng cách đến đảo Kim Môn của Đài Loan chỉ khoảng 3 km tại điểm gần nhất. Do vùng trời khai thác chồng lấn, dự án làm dấy lên lo ngại về an toàn hàng không. Đáng chú ý, Trung Quốc còn tuyên bố dành sẵn quỹ đất xây nhà ga riêng cho Kim Môn, trong khi cầu Kim Hạ cũng chừa sẵn điểm kết nối sang đảo này. Quan chức quốc phòng Đài Loan nghi ngờ, cây cầu có thể là một phần trong kế hoạch của Trung Quốc nhằm chiếm đóng Kim Môn.
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305669/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305669%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Ngày 21/12, Sở Tuần tra biển tổ chức lễ tiếp nhận tàu tuần tra đa năng thế hệ mới. Bên cạnh công tác chống buôn lậu, bài toán nặng nề nhất của lực lượng vẫn là ngăn chặn tàu hải cảnh Trung Quốc áp sát và quấy nhiễu, trong đó điểm nóng nhất là Kim Môn, nơi chỉ cách Hạ Môn (Trung Quốc) khoảng 2 km. Nỗi lo càng bị khoét sâu khi Sân bay Tường An tại Hạ Môn sắp vận hành từ 21/1 năm sau, cộng thêm chi tiết công trình cầu Kim Hạ của phía Trung Quốc đã chừa sẵn điểm đấu nối vượt biển sang Kim Môn. Những hạ tầng này khiến giới chức an ninh quốc gia đặt dấu hỏi lớn về nguy cơ dọn đường cho mục tiêu quân sự tại Kim Môn.
 
@@ -2186,7 +2186,7 @@ Theo phân tích của chuyên gia, Sân bay Tường An nằm trong phạm vi h
 
 Nhằm khuyến khích người dân rèn luyện sức khỏe, Bộ Thể thao Đài Loan đã triển khai chương trình "Đổ mồ hôi nhận quà" từ ngày 1/9. Hôm nay, chương trình đã bốc thăm chọn ra hơn 51.000 người may mắn nhận phiếu thể thao trị giá 500 Đài tệ, trong số hơn 560.000 người đạt chứng nhận Vàng. Sang năm sau, chương trình sẽ được tích hợp với cơ chế phiếu thể thao, triển khai theo bốn mùa với các nhiệm vụ vận động tương ứng.
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305668/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305668%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Vận động viên cầu lông từng giành huy chương vàng Olympic, đã trực tiếp tham gia bốc thăm, chọn ra 51.147 người may mắn, với tỷ lệ trúng thưởng khoảng 9%. Người trúng thưởng có thể nhận phiếu trên trang web Dòngzī từ ngày 18/1 năm sau. Từ năm 2027, chương trình sẽ được tích hợp vào cơ chế phiếu thể thao và triển khai theo bốn mùa trong năm. Người dân hoàn thành nhiệm vụ luyện tập thể chất hằng tuần và vượt qua khâu xét duyệt sẽ được nhận phiếu thể thao trị giá 50 Đài tệ, với 2 triệu suất mỗi mùa. Trong khi đó, tổng số tiền phiếu thể thao được sử dụng trong năm nay đã đạt khoảng 112 triệu Đài tệ. Người dân cần sử dụng hết số phiếu còn lại trước khi kết thúc năm.
 
@@ -2198,7 +2198,7 @@ Vận động viên cầu lông từng giành huy chương vàng Olympic, đã t
 
 Hôm nay là ngày Đông Chí, một trong 24 tiết khí trong năm. Theo phong tục, mọi người thường ăn chè trôi nước, tượng trưng cho sự viên mãn và thêm một tuổi. Riêng tại Đài Nam, ngoài chè trôi nước còn có món bánh bao Đông Chí độc đáo, được lưu truyền hơn 100 năm và thường chỉ bán vài ngày mỗi năm. Hãy cùng tìm hiểu ý nghĩa của món ăn đặc biệt này.
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305667/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305667%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Nếu chè trôi nước là biểu tượng quen thuộc mỗi dịp Đông Chí, thì ở Đài Nam, ngày này lại dậy mùi bởi một thức quà hoàn toàn khác biệt, đó là bánh bao Đông Chí lưu truyền suốt trăm năm qua. Lớp vỏ nếp dẻo dai bọc lấy nhân cải mặn xào thơm, tôm khô, rau củ và đậu phộng giã nhuyễn, hòa quyện tròn vị mặn ngọt. Mỗi năm chỉ mở đặt trước hai ngày, nhưng gần 20.000 chiếc bánh bao Đông Chí đã mua sạch.
 

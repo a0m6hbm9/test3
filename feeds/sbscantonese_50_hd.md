@@ -1,3 +1,11 @@
+### SBS晚間新聞 (2026 年 12 月 24 日)
+
+*2026-12-24 18:02*
+
+請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 【環球薈報】財來自有方 英國每戶每年課金睇BBC
 
 *2026-12-24 17:26*
@@ -387,11 +395,3 @@ Practise speaking the dialogue from episode #125 Returning or exchanging an item
 *2026-12-18 16:10*
 
 本地企業及政府部門持續遭受網絡攻擊，導致客戶資料被盜，有人工智能專家擔心，黑客針對小市民個人網騙與身份盜用的第二波攻勢，將在人工智能下，變得更頻密及危險。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【超市網絡危機五天蝕1.8億】食品市場加價風險在所難免？
-
-*2026-12-18 14:14*
-
-超市集團遭網絡攻擊後，五日內錄得近 1.8 億元銷售額虧損，有分析指，問題將為超市帶來持續衝擊，食品市場加價風險是否在所難免？ #sbsaudiopodcast #sbscantonese #cantonese

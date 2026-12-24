@@ -182,28 +182,6 @@
 
 
 ---
-### 卡立诺丁证实获邀任副揆 惟促安华先与扎希商讨
-
-*2026-12-23 09:02｜Siaw Yan*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-23T160326.084.jpg?w=1200&ssl=1&quality=75"></div>
-
-（吉隆坡23日讯）国防部长拿督斯里莫哈末卡立诺丁证实，首相拿督斯里安华曾多次致电他，表达有意委任他为副首相。
-
-他说，安华在数次通话中提出上述意愿，但他要求安华先与巫统主席拿督斯里阿末扎希商讨此事。
-
-他表示，在尚未了解所属政党立场之前，他不愿就有关职务邀约作出任何决定。
-
-“首相告诉我，他有意委任我，但与拿督斯里阿末扎希之间存在问题。因此，我告诉他，应该先与阿末扎希商讨。”
-
-“当首相再次联系我时，我认为此事可能尚未经过商讨，因此立即向党主席汇报。在不了解党的立场之前，我不能接受这项委任。”
-
-卡立诺丁今日出席国防部及大马武装部队人员特别集会后，在记者会上如是表示。
-
-他解释，之所以向阿末扎希汇报此事，是因为他不愿在未获得巫统主席同意之前，接受任何委任。
-
-
----
 ### Dua lelaki didakwa pecah rumah di Igan
 
 *2026-12-23 10:07｜TVS*
@@ -229,6 +207,50 @@ Mereka kemudian didakwa mengikut Seksyen 380, Seksyen 411 dan Seksyen 414 Kanun 
 Tiada pengakuan direkodkan dan mahkamah menetapkan 26 Januari 2027 sebagai tarikh sebutan lanjut kes.
 
 Sementara menunggu tarikh berkenaan, kedua-dua tertuduh menjalani tahanan reman di Penjara Sibu. – TVS
+
+
+---
+### 卡立诺丁证实获邀任副揆 惟促安华先与扎希商讨
+
+*2026-12-23 09:02｜Siaw Yan*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-23T160326.084.jpg?w=1200&ssl=1&quality=75"></div>
+
+（吉隆坡23日讯）国防部长拿督斯里莫哈末卡立诺丁证实，首相拿督斯里安华曾多次致电他，表达有意委任他为副首相。
+
+他说，安华在数次通话中提出上述意愿，但他要求安华先与巫统主席拿督斯里阿末扎希商讨此事。
+
+他表示，在尚未了解所属政党立场之前，他不愿就有关职务邀约作出任何决定。
+
+“首相告诉我，他有意委任我，但与拿督斯里阿末扎希之间存在问题。因此，我告诉他，应该先与阿末扎希商讨。”
+
+“当首相再次联系我时，我认为此事可能尚未经过商讨，因此立即向党主席汇报。在不了解党的立场之前，我不能接受这项委任。”
+
+卡立诺丁今日出席国防部及大马武装部队人员特别集会后，在记者会上如是表示。
+
+他解释，之所以向阿末扎希汇报此事，是因为他不愿在未获得巫统主席同意之前，接受任何委任。
+
+
+---
+### Tiga mangsa bot karam ditemui di perairan Tanjung Sepang
+
+*2026-12-23 14:17｜TVS*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-23T204834.336.jpg?w=1200&ssl=1&quality=75"></div>
+
+KUCHING, 23 Dis: Tiga mangsa bot karam di perairan Tanjung Sepang, Santubong di sini, berjaya ditemui menerusi operasi mencari dan menyelamat (SAR) yang diaktifkan hari ini.
+
+Ketua Polis Daerah Kuching, ACP Alexson Naga anak Chabu berkata, operasi SAR itu dilaksanakan dengan kerjasama pelbagai agensi termasuk Jabatan Bomba dan Penyelamat Malaysia (JBPM), Angkatan Pertahanan Awam Malaysia (APM), Polis Diraja Malaysia (PDRM), Pasukan Gerakan Marin, Pasukan Gerakan Udara dan Agensi Penguatkuasaan Maritim Malaysia (APMM), selain bantuan orang awam.
+
+“Ketiga-tiga mangsa berjaya ditemui kira-kira jam 8.25 pagi hasil bantuan serta maklumat yang disalurkan orang awam.
+
+“Usaha membawa pulang mangsa ke jeti berhampiran sedang giat dijalankan,” katanya dalam kenyataan hari ini.
+
+Dalam pada itu, beliau menasihatkan orang ramai supaya sentiasa berwaspada dan mengutamakan keselamatan diri serta keluarga ketika menghadapi musim tengkujuh dan Monsun Timur Laut.
+
+“Orang ramai turut dinasihatkan mengelakkan aktiviti di kawasan pantai ketika laut bergelora, ombak besar dan arus deras serta sentiasa mematuhi arahan pihak berkuasa,” ujarnya.
+
+Individu yang mempunyai maklumat berkaitan kejadian diminta menghubungi Ketua Polis Balai Santubong, Sub Inspektor Steward Albert menerusi talian 013-7595095 atau hadir ke balai polis berhampiran.-TVS
 
 
 ---
@@ -297,28 +319,6 @@ Sementara menunggu tarikh berkenaan, kedua-dua tertuduh menjalani tahanan reman 
 安华指出，国家元首苏丹依布拉欣陛下谕令，须等待有关人士正式提交辞职信，因为其中部分人士已向陛下表明，愿意继续留在团结政府服务。
 
 巫统主席拿督斯里阿末扎希于周一宣布，巫统及国阵因对安华失去信心，决定撤回对团结政府的支持。
-
-
----
-### Tiga mangsa bot karam ditemui di perairan Tanjung Sepang
-
-*2026-12-23 14:17｜TVS*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-23T204834.336.jpg?w=1200&ssl=1&quality=75"></div>
-
-KUCHING, 23 Dis: Tiga mangsa bot karam di perairan Tanjung Sepang, Santubong di sini, berjaya ditemui menerusi operasi mencari dan menyelamat (SAR) yang diaktifkan hari ini.
-
-Ketua Polis Daerah Kuching, ACP Alexson Naga anak Chabu berkata, operasi SAR itu dilaksanakan dengan kerjasama pelbagai agensi termasuk Jabatan Bomba dan Penyelamat Malaysia (JBPM), Angkatan Pertahanan Awam Malaysia (APM), Polis Diraja Malaysia (PDRM), Pasukan Gerakan Marin, Pasukan Gerakan Udara dan Agensi Penguatkuasaan Maritim Malaysia (APMM), selain bantuan orang awam.
-
-“Ketiga-tiga mangsa berjaya ditemui kira-kira jam 8.25 pagi hasil bantuan serta maklumat yang disalurkan orang awam.
-
-“Usaha membawa pulang mangsa ke jeti berhampiran sedang giat dijalankan,” katanya dalam kenyataan hari ini.
-
-Dalam pada itu, beliau menasihatkan orang ramai supaya sentiasa berwaspada dan mengutamakan keselamatan diri serta keluarga ketika menghadapi musim tengkujuh dan Monsun Timur Laut.
-
-“Orang ramai turut dinasihatkan mengelakkan aktiviti di kawasan pantai ketika laut bergelora, ombak besar dan arus deras serta sentiasa mematuhi arahan pihak berkuasa,” ujarnya.
-
-Individu yang mempunyai maklumat berkaitan kejadian diminta menghubungi Ketua Polis Balai Santubong, Sub Inspektor Steward Albert menerusi talian 013-7595095 atau hadir ke balai polis berhampiran.-TVS
 
 
 ---

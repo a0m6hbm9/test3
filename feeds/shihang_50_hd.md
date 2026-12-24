@@ -288,8 +288,6 @@ Press release regarding the launch of the World Bank World Development Report 20
 
 在东亚与太平洋地区动员私人资本，利用数字化、人工智能和创新解决方案
 
-/content/dam/theworldbankgroupasset/corporate/fragment/news/en/new-pathways-to-jobs-and-growth---chinese
-
 
 ---
 ### 就业、小型人工智能与私营资本
@@ -301,5 +299,3 @@ Press release regarding the launch of the World Bank World Development Report 20
 <div align="center"><img src="https://i0.wp.com/www.shihang.org/zh/news/immersive-story/2026/10/18/media_1fbcf035b611f6e37b529e7fb97a7156b01385528.avif?w=1200&ssl=1&quality=75"></div>
 
 就业、小型人工智能与私营资本: 世界银行集团2026年年会亮点
-
-/content/dam/theworldbankgroupasset/corporate/fragment/news/zh/--------------

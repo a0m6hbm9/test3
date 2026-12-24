@@ -1,6 +1,6 @@
 ### Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment
 
-*2026-12-24 05:21*
+*2026-12-24 07:09*
 
 Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.
 
@@ -46,19 +46,19 @@ December's supermoon, known as the Cold Moon, was the biggest of the year and th
 
 
 ---
-### The complicated politics of Clint Eastwood
-
-*2026-12-23 22:56*
-
-The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.
-
-
----
 ### Musk's SpaceX says it restricted Starlink in Ukraine over drone use
 
 *2026-12-23 23:54*
 
 In a statement, the company justified its decision by claiming Ukraine had engaged in "extensive" unauthorised drone activity.
+
+
+---
+### The complicated politics of Clint Eastwood
+
+*2026-12-23 22:56*
+
+The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.
 
 
 ---
@@ -74,7 +74,7 @@ Police say 45 vehicles were damaged and 21 people were treated for non-life thre
 
 *2026-12-24 03:38*
 
-Heavy rains linked to El Niño caused a landslide that destroyed homes, wiped out kilometres of a highway and buried vehicles under mud and rock.
+Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.
 
 
 ---
@@ -262,19 +262,19 @@ West Bromwich Albion confirm that former goalkeeper Russell Hoult - who starred 
 
 
 ---
+### Weekly sports quiz: When were Man Utd last bottom at Christmas?
+
+*2026-12-24 07:23*
+
+How much attention have you paid to what's happened in the world of sport over the past seven days?
+
+
+---
 ### Woods to use career money exemption to play on 2027 Tour
 
 *2026-12-23 21:25*
 
 Tiger Woods choses to activate his top-25 career money list exemption to compete on the 2027 PGA Tour before the deadline on Wednesday.
-
-
----
-### Doumbe charges Paul at chaotic weigh-in
-
-*2026-12-23 17:53*
-
-Cedric Doumbe charges Jake Paul during a heated weigh-in before their cruiserweight fight in Dubai.
 
 
 ---

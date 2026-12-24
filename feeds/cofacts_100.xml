@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-24T06:53:26.013000+00:00</updated>
+  <updated>2026-12-24T07:06:10.396000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/yitnzttg9kbf</id>
+    <title>插座、插頭及電線的絕緣材料異常過熱時，可能散發腐爛魚肉般的腥臭味，英國官方的居家安全手冊也曾將魚腥味列為用電異常警訊。若懷疑插頭已過熱熔化，切勿貿然徒手拔除，以…</title>
+    <updated>2026-12-24T07:06:10.396000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>插座、插頭及電線的絕緣材料異常過熱時，可能散發腐爛魚肉般的腥臭味，英國官方的居家安全手冊也曾將魚腥味列為用電異常警訊。若懷疑插頭已過熱熔化，切勿貿然徒手拔除，以免燙傷或觸電，應在安全情況下切斷電源，並請專業人員檢修。
+</p>]]></content>
+    <link href="https://cofacts.tw/article/yitnzttg9kbf"/>
+    <summary>插座、插頭及電線的絕緣材料異常過熱時，可能散發腐爛魚肉般的腥臭味，英國官方的居家安全手冊也曾將魚腥味列為用電異常警訊。若懷疑插頭已過熱熔化，切勿貿然徒手拔除，以免燙傷或觸電，應在安全情況下切斷電源，並請專業人員檢修。</summary>
+    <published>2026-12-24T07:06:10.396000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/xvuao6tcjpk1</id>
     <title>#插座的魚臭味</title>
@@ -2093,31 +2106,5 @@
     <link href="https://cofacts.tw/article/cixrr12a7jms"/>
     <summary>【全鋒道路救援】邀您填1分鐘滿意度問卷https://tms.tw/s/kr3mg8uc 有機會獲得機場接送$500折抵券。也歡迎您加入全鋒道路救援LINE好友bsms.tw/QCvVGd</summary>
     <published>2026-12-23T03:38:12.551000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/tDmvoKIBEY7yIwhplftm</id>
-    <title>只是把家裡的食鹽換一罐，全球每年竟然能挽救近三百萬人的生命。</title>
-    <updated>2026-12-24T03:59:24.456478+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>現代人鈉吃太多，鉀卻太少，血管就像長期高壓的水管，超載運轉。
-</p>
-<p>富鉀低鈉鹽，用部分鉀取代鈉，味道幾乎一樣，卻能同時減壓排鈉。
-</p>
-<p>不用等待外食全改，光是換掉自家廚房這罐鹽，就能獲得六成以上的保護力。
-</p>
-<p>但如果你是中重度腎臟病患，或正在吃特定藥物，一定要先諮詢醫師。
-</p>
-<p>換鹽不是多吃鹽，總量還是要少。
-</p>
-<p>從今天廚房這罐開始，守護你和家人的健康。
-</p>
-<p>台灣癌症臨床研究發展基金會
-</p>]]></content>
-    <link href="https://cofacts.tw/article/tDmvoKIBEY7yIwhplftm"/>
-    <summary>只是把家裡的食鹽換一罐，全球每年竟然能挽救近三百萬人的生命。</summary>
-    <published>2026-12-23T02:16:31.316000+00:00</published>
   </entry>
 </feed>

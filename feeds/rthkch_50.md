@@ -1,8 +1,86 @@
+### IKEA：送貨及車隊管理系統遭未經授權存取或涉1.6萬名顧客
+
+*2026-12-24 15:25*
+
+香港宜家家居的第三方物流服務供應商系統曾遭未經授權存取，可能涉及的資料包括顧客姓名、電話號碼、送貨地址、訂單編號及所購買的產品資料。根據公司目前調查結果，事件並不涉及銀行帳戶或信用卡資料。 公司說，事件可能影響約16328名上月30日至本月15日期間下單並安排送貨的顧客，又說明白有關消息可能令顧客感到不安，對此深感抱歉。 香港宜家家居向客戶發出電郵，表示近日收到顧客反映，有人懷疑冒充IKEA職員，並在可疑來電或訊息中提及顧客的訂單資料。公司隨即展開調查，目前沒有發現香港 IKEA 自身系統曾遭未經授權存取或出現資料外洩的證據。 而在進一步調查第三方物流服務供應商的系統，本月15日確認，該供應商的送貨及車隊管理系統曾遭未經授權存取。 公司立即暫停使用該供應商的服務，並已於本月16日起生效，同時一直配合有關當局的調查。 截至目前，香港宜家家居未再收到涉及新訂單的懷疑詐騙報告。公司會繼續密切留意情況，並檢視及加強資訊安全和個人資料保障措施。
+
+
+---
+### 漁護署：於高風險地點已捕捉45隻無人看管狗隻　全部扣留觀察
+
+*2026-12-24 15:17*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882719_1_20261224152404.jpg&q=75"></div>
+
+漁護署進行共42次捕捉行動，捕捉45隻無人看管狗隻，當中6隻植有晶片。（港台圖片）
+
+漁護署表示，自今年10月8日展開為期4個月的特別行動，在各高風險地點，持續加強捕捉無人看管狗隻。截至昨日，在元朗、北區、大嶼山、觀塘、大埔及長洲的高風險地點進行共42次捕捉行動，捕捉45隻無人看管狗隻，當中6隻植有晶片。所有捕捉的狗隻已送往動物管理中心扣留及觀察。 漁護署說，會核對報失紀錄，確定狗隻是否有畜養人。如有足夠證據證明有畜養人違反法例，漁護署會提出檢控。至於未能尋回畜養人的狗隻，一般情況下，經動物管理中心人員及獸醫師耐心觀察，並確認身體健康及性情溫馴後，會轉交夥伴動物福利機構接受絕育手術，並安排供市民領養。
+
+
+---
+### 韓股高收逾0.4%　本周累計升近2%
+
+*2026-12-24 15:07*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882714_1_20261224144523.jpg&q=75"></div>
+
+首爾綜合指數收市報5246點，升幅0.44%，本周升近1.9%。（法新社資料圖片）
+
+韓股靠穩收市。首爾綜合指數收市報5246點，升22點，升幅0.44%。 韓股明日假期休市，本周累計升近1.9%，連升兩星期。
+
+
+---
+### 有飲食業界料聖誕除夕檔期餐飲市道較去年增長約一成
+
+*2026-12-24 15:04*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882718_1_20261224152147.jpg&q=75"></div>
+
+黃家和說，近日聖誕氣氛比較濃厚，很多餐廳及酒店的訂座率相當高。（港台圖片）
+
+香港餐飲聯業協會會長黃家和表示，今年聖誕節及除夕檔期，整體餐飲市道較去年增長約一成，對此感到滿意。 黃家和說，近日聖誕氣氛比較濃厚，很多餐廳及酒店的訂座率相當高，不少內地及海外旅客來港，加上本港舉辦不同活動，都能吸引及帶動消費。 他表示，雖然不少市民在聖誕假期外遊，但仍有大批人留港，例如不少市民會光顧特色餐廳，相信能對餐飲業有幫助。他又期望當局明年繼續舉辦不同活動，令良好勢頭能持續。
+
+
+---
+### 沙田小瀝源學生宿舍用地今日起招標　項目估值最少逾3億元
+
+*2026-12-24 15:04*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882717_1_20261224150430.jpg&q=75"></div>
+
+林子彬預計，沙田小瀝源學生宿舍用地估值約3.37億元，估計可吸引10個或以內的財團入標。（港台圖片）
+
+政府首次以賣地形式推出的學生宿舍用地今日起招標，地皮位於沙田小瀝源源順圍與源康街交界，預計可以提供約600個宿位，將於明年1月22日截標。綜合市場估值約3.4億至5.6億元，每呎樓面地價介乎約3000至5000元。 美聯測量師行董事林子彬表示，參考市區同類項目的買賣及成本，預計項目估值約3.37億元，因為項目屬長線收租投資，亦不能拆售，風險較高，地價會較一般住宅用地低。 他表示，地皮鄰近港鐵站和不少高等院校，方便往返大學站及九龍塘，加上地價門檻低，整體開發成本或少於10億元，估計可吸引10個或以內的財團入標。 林子彬指，投資者或基金首選收購酒店改裝為學生宿舍，因為間隔與宿舍要求接近，可較快開業；改裝商廈涉及的工序及成本較高，動輒需時約2年重建。他認為，全新推出的學生宿舍地皮，優勢在於設計可配合標準，亦較具成本效益，隨著市場上整幢酒店的供應相對減少，相信項目仍具備一定吸引力。
+
+
+---
+### 海關在葵涌及天水圍物流倉檢1500萬支私煙　市值6750萬元
+
+*2026-12-24 15:04*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882716_1_20261224150802.jpg&q=60"></div><p align="center"><em>海關檢獲的懷疑私煙。（政府新聞處）</em></p>
+
+海關於本月18日在葵涌及天水圍兩個物流倉庫檢獲共約1500萬支懷疑私煙，估計市值共約6750萬元，應課稅值約5000萬元。 海關人員當日下午突擊搜查物流倉庫並檢獲懷疑私煙。海關相信不法分子利用物流倉庫作為臨時儲存點，並用正當貨物紙箱收藏懷疑私煙，稍後再安排走私出口往海外市場。 案件仍在調查。海關會繼續追查該批懷疑私煙的來源及去向，不排除會有人被捕。
+
+
+---
+### 消防巡查火警風險較高商廈　提10宗檢控及發14張通知書
+
+*2026-12-24 15:01*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882715_1_20261224153058.jpg&q=75"></div>
+
+消防處過去兩日派員到8幢商業大廈巡查及執法。（消防處社交網站圖片）
+
+消防處在聖誕假期前，再進行特別執法行動，針對火警風險較高商業大廈。過去兩日派員到8幢商業大廈巡查及執法，發現41項火警危險違規事項，就涉及阻塞逃生途徑及防煙門被楔開的個案，提出10宗檢控，並發出14張消除火警危險通知書，期間動員80名消防人員。 針對消防裝置損壞或被阻塞的情況，消防處將向相關負責人發出消除火警危險通知書，並持續跟進，確保風險較高的商業大廈及處所在節日期間保持消防安全。 今次巡查亦包括覆查個案，數據顯示在持續執法及業界配合下，相關大廈的消防安全情況已顯著改善。 消防處會持續檢動成效，並在長假期等高風險時期加強巡查執法，致力提升樓宇消防安全。
+
+
+---
 ### 日股高收0.7%
 
 *2026-12-24 14:51*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882713_1_20261224143625.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882713_1_20261224143625.jpg&q=75"></div>
 
 日經指數曾高見61036點，收市報60615點，升418點，升幅0.7%。（日本交易所圖片）
 
@@ -14,7 +92,7 @@
 
 *2026-12-24 14:49*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882712_1_20261224143141.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882712_1_20261224143141.jpg&q=75"></div>
 
 加權指數收報38040點，升768點，升幅2.06%，本周累計跌約1%。（港台圖片）
 
@@ -26,7 +104,7 @@
 
 *2026-12-24 14:23*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882711_1_20261224150559.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882711_1_20261224150559.jpg&q=75"></div>
 
 發言人表示，三幅招標出租的土地可用於多類型用途，包括露天存放、貨倉、工場、回收和循環再造或再加工業務和收費公眾停車場。（港台圖片）
 
@@ -38,6 +116,10 @@
 
 *2026-12-24 13:33*
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882710_1_20261224151037.jpg&q=75"></div>
+
+旅議會認為香港的聖誕節氣氛濃厚，吸引不少內地及海外旅客。（港台圖片）
+
 不少巿民趁聖誕及新年假期外出旅遊，旅遊業議會總幹事楊淑芬表示，以本月20至29號為出發日子計算，今年大約有1900個旅行團出發，數字與去年相若，目的地以短線的高鐵團居多。 楊淑芬表示，由於今年聖誕假期連周末僅三日假，以短線團較多，目的地主要是大灣區，特別是有主題的旅行團，例如提供演唱會門票的行程，或其中一晚屬於「明星晚會」都較受歡迎。三日兩夜的旅行團以前往廈門或廣州等較多。如果再遠的目的地，需約乘三小時高鐵的旅程，例如長沙及桂林等都是熱門地點。 她說，因航機有燃油附加費，不少市民選擇高鐵團，外遊團有約六成半屬高鐵團。航空團則以前往日韓或北歐的報名頗為踴躍。 入境旅客方面，楊淑芬表示，於第四季開始較暢旺，主要由盛事帶動，據悉聖誕節酒店業入住率高企，形容非常樂觀。她認為香港的聖誕節氣氛濃厚，吸引不少內地及海外旅客，估計內地過夜旅客比例，較平時的約四成會有些微升幅。
 
 
@@ -45,6 +127,10 @@
 ### 城大專業進修學院明年1月起停止運作　課程轉由城大轄下學術單位
 
 *2026-12-24 13:07*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882708_1_20261224150932.jpg&q=75"></div>
+
+校方表示，相關課程已轉由城大轄下學術單位統籌，所有在讀學生可繼續學業直至完成課程。（港台圖片）
 
 香港城市大學專業進修學院公布，將於2027年1月1日正式停止運作。校方表示，相關課程已轉由城大轄下學術單位統籌，所有在讀學生可繼續學業直至完成課程。 校方表示，早前已制定相關過渡安排，確保學生、合作夥伴及畢業生等不同持份者的需要得到妥善處理，令過程平穩有序。 過渡期間，城大與在讀學生保持緊密溝通，因應他們的需要作適切安排；城大亦與各合作夥伴維持溝通，確保相關項目順利交接。至於歷屆畢業生的學術紀錄，將由城大統一保存。
 
@@ -54,7 +140,7 @@
 
 *2026-12-24 12:54*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882706_1_20261224125733.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882706_1_20261224125733.jpg&q=75"></div>
 
 特朗普說，這項協議歸功於他與中國國家主席習近平之間穩固的關係。(路透社資料圖片)
 
@@ -66,7 +152,7 @@
 
 *2026-12-24 12:25*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882699_1_20261224120903.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882699_1_20261224120903.jpg&q=75"></div>
 
 孫德基再獲委任為會計及財務匯報局主席，任期兩年，至2028年12月底。（港台圖片）
 
@@ -78,7 +164,7 @@
 
 *2026-12-24 12:22*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882703_2_20261224130834.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882703_2_20261224130834.jpg&q=75"></div>
 
 海關共拘捕7人，檢獲約1000支減肥針劑，市值約231萬元。（廖漢榮攝）
 
@@ -90,7 +176,7 @@
 
 *2026-12-24 12:20*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882701_1_20261224122056.jpg?w=800&ssl=1&quality=60"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882701_1_20261224122056.jpg&q=60"></div>
 
 港股平安夜半日市，恒生指數收報22697點，升103點；本周累計升3.1%，結束3星期跌勢。（港台圖片）
 
@@ -102,7 +188,7 @@
 
 *2026-12-24 11:52*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882695_1_20261224113521.jpg?w=800&ssl=1&quality=60"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882695_1_20261224113521.jpg&q=70"></div>
 
 商務部公布，首11個月內地對外非金融類直接投資（ODI）為1221.5億美元，按年跌7.5%。（港台圖片）
 
@@ -114,7 +200,7 @@
 
 *2026-12-24 11:48*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882697_1_20261224114459.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882697_1_20261224114459.jpg&q=75"></div>
 
 內地股市個別發展，上證指數半日報3574點，跌3點。（港台圖片）
 
@@ -126,7 +212,7 @@
 
 *2026-12-24 11:37*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882696_1_20261224113704.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882696_1_20261224113704.jpg&q=75"></div>
 
 天文台預測，一道冷鋒會在明日初時橫過華南沿岸，聖誕節北風增強，稍後氣溫顯著下降，周末期間風勢頗大，早晚寒冷，內陸地區嚴寒。 根據天文台九天天氣預報，預測星期六市區最低氣溫12度，星期日更會低見9度，星期一早上仍然寒冷，隨著季候風緩和，下周中期氣溫回升，不過預料另一股季候風會在下周後期影響華南沿岸，屆時氣溫再度下降。
 
@@ -136,7 +222,7 @@
 
 *2026-12-24 11:24*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882693_1_20261224112402.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882693_1_20261224112402.jpg&q=75"></div>
 
 易卜拉欣要求所有辭職的巫統部長和副部長留任。（法新社資料圖片）
 
@@ -148,7 +234,7 @@
 
 *2026-12-24 11:21*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882692_1_20261224114321.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882692_1_20261224114321.jpg&q=75"></div>
 
 終審法院頒布決定，在5個法律議題中，批出其中4項上訴許可，並排期於明年4月7日進行聆訊。（港台圖片）
 
@@ -168,7 +254,7 @@
 
 *2026-12-24 10:45*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882688_1_20261224104112.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882688_1_20261224104112.jpg&q=75"></div>
 
 日經平均指數上午收市報60517點，升320點，升幅0.53%。（交易所圖片）
 
@@ -180,7 +266,7 @@
 
 *2026-12-24 10:20*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882686_1_20261224102033.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882686_1_20261224102033.jpg&q=75"></div>
 
 交通運輸部組織福建海事局、上海海事局和東海救助局，再次在台灣以東海域展開海上交通專項執法行動，以及海上人命安全救助演練，檢驗海上應急救援能力，履行中國海上行政執法管轄權，保障船隻航行安全。 交通運輸部說，行動是要回應日本和菲律賓單方面宣布，啟動台灣以東的海域劃界談判、嚴重侵犯中國領土主權和海洋權益。
 
@@ -190,7 +276,7 @@
 
 *2026-12-24 10:12*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882683_1_20261224095125.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882683_1_20261224095125.jpg&q=75"></div>
 
 SK海力士計劃明年通過設立專項基金，向人工智能（AI）和半導體領域投資100億美元。（路透社資料圖片）
 
@@ -210,7 +296,7 @@ SK海力士監管文件顯示，公司計劃明年通過設立專項基金，向
 
 *2026-12-24 10:02*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882684_1_20261224100209.jpg?w=800&ssl=1&quality=60"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882684_1_20261224100209.jpg&q=70"></div>
 
 商務部世貿司負責人說，中方希望透過報告，敦促美方切實糾正錯誤做法。（港台圖片）
 
@@ -222,7 +308,7 @@ SK海力士監管文件顯示，公司計劃明年通過設立專項基金，向
 
 *2026-12-24 09:46*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882682_1_20261224094650.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882682_1_20261224094650.jpg&q=75"></div>
 
 東京地方法院判處村田晃大監禁18個月，緩刑4年。（法新社資料圖片）
 
@@ -250,7 +336,7 @@ SK海力士監管文件顯示，公司計劃明年通過設立專項基金，向
 
 *2026-12-24 09:45*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882679_1_20261224093905.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882679_1_20261224093905.jpg&q=75"></div>
 
 上證綜合指數較早時報3577點，跌1點。深證成份指數報10463點，升幅0.25%。（港台圖片）
 
@@ -262,7 +348,7 @@ SK海力士監管文件顯示，公司計劃明年通過設立專項基金，向
 
 *2026-12-24 09:44*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882678_1_20261224093424.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882678_1_20261224093424.jpg&q=75"></div>
 
 人民銀行公開市場開展585億元人民幣隔夜逆回購操作，單日淨回籠585億元人民幣，連續3日淨回籠。（港台圖片）
 
@@ -274,7 +360,7 @@ SK海力士監管文件顯示，公司計劃明年通過設立專項基金，向
 
 *2026-12-24 09:43*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882681_1_20261224100530.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882681_1_20261224100530.jpg&q=75"></div>
 
 海關針對打擊進口及網上非法銷售受管制減肥針劑，並破獲五宗案件。（港台圖片）
 
@@ -286,7 +372,7 @@ SK海力士監管文件顯示，公司計劃明年通過設立專項基金，向
 
 *2026-12-24 09:42*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882680_1_20261224094205.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882680_1_20261224094205.jpg&q=75"></div>
 
 新加坡一名巴士司機懷疑因為精神問題在高速公路危險駕駛，撞到多架汽車，最終被警員開槍擊斃，當局指目前沒有證據顯示事件與恐怖主義有關。 事發在昨日傍晚，警方指，涉事的40歲印度籍男子持有工作證，2010年起在新加坡工作，原本昨日應該駕巴士上班，但僱主發現他言行怪異，懷疑精神有問題，於是開車尾隨巴士，由於擔心男子可能對公眾構成威脅，僱主報警並通報男子的具體位置。 警方接報後調派警力追蹤巴士，並設法疏導沿途交通，雖然警員多次警告男子停車，但不獲理會，男子最終被多名警員連開多槍，送院後不治，事件造成45架車受損，另外有21人送院治理。
 
@@ -296,7 +382,7 @@ SK海力士監管文件顯示，公司計劃明年通過設立專項基金，向
 
 *2026-12-24 09:26*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882677_1_20261224092438.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882677_1_20261224092438.jpg&q=75"></div>
 
 恒生指數競價時段報22512點，跌81點，跌幅0.36%。（港台圖片）
 
@@ -308,7 +394,7 @@ SK海力士監管文件顯示，公司計劃明年通過設立專項基金，向
 
 *2026-12-24 09:22*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882676_1_20261224092042.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882676_1_20261224092042.jpg&q=75"></div>
 
 人民幣中間價報6.704兌1美元，升41點子，創近4年半高位。（港台圖片）
 
@@ -320,7 +406,7 @@ SK海力士監管文件顯示，公司計劃明年通過設立專項基金，向
 
 *2026-12-24 09:08*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882674_1_20261224090648.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882674_1_20261224090648.jpg&q=75"></div>
 
 台灣加權指數較早時報37927點，升656點，升幅1.76%。（港台圖片）
 
@@ -332,7 +418,7 @@ SK海力士監管文件顯示，公司計劃明年通過設立專項基金，向
 
 *2026-12-24 08:47*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882673_1_20261224084756.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882673_1_20261224084756.jpg&q=75"></div>
 
 參加者先在首爾西部的延世大學附近集合。（路透社）
 
@@ -344,7 +430,7 @@ SK海力士監管文件顯示，公司計劃明年通過設立專項基金，向
 
 *2026-12-24 08:20*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882670_1_20261224081912.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882670_1_20261224081912.jpg&q=75"></div>
 
 日經平均指數較早時報60817點，升620點，升幅1.03%。（交易所圖片）
 
@@ -356,7 +442,7 @@ SK海力士監管文件顯示，公司計劃明年通過設立專項基金，向
 
 *2026-12-24 07:59*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882669_1_20261224075956.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882669_1_20261224075956.jpg&q=75"></div>
 
 奇連伊士活在加州的莊園安詳離世，享年96歲。（路透社資料圖片）
 
@@ -370,7 +456,7 @@ SK海力士監管文件顯示，公司計劃明年通過設立專項基金，向
 
 *2026-12-24 07:55*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882667_1_20261224075528.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882667_1_20261224075528.jpg&q=75"></div>
 
 特朗普指出，協議歸功於他與習近平之間穩固的關係。（路透社資料圖片）
 
@@ -382,7 +468,7 @@ SK海力士監管文件顯示，公司計劃明年通過設立專項基金，向
 
 *2026-12-24 07:31*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882666_1_20261224073138.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882666_1_20261224073138.jpg&q=75"></div>
 
 俄烏雙方在聖誕節停火，圖為烏克蘭首都基輔。（路透社）
 
@@ -394,7 +480,7 @@ SK海力士監管文件顯示，公司計劃明年通過設立專項基金，向
 
 *2026-12-24 07:18*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882663_1_20261224071618.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882663_1_20261224071618.jpg&q=75"></div>
 
 加拿大央行議息會議紀錄顯示，決策官員本月就加息達成明確共識，認為可降低能源價格上升的影響，向整體經濟擴大的風險。（法新社資料圖片）
 
@@ -406,7 +492,7 @@ SK海力士監管文件顯示，公司計劃明年通過設立專項基金，向
 
 *2026-12-24 07:17*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882664_1_20261224071734.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882664_1_20261224071734.jpg&q=75"></div>
 
 66歲的波拉德來自圭亞那，1989年加入聯合國系統。（路透社資料圖片）
 
@@ -418,7 +504,7 @@ SK海力士監管文件顯示，公司計劃明年通過設立專項基金，向
 
 *2026-12-24 07:14*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882662_1_20261224063909.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882662_1_20261224063909.jpg&q=75"></div>
 
 C朗贏得職業生涯第38座冠軍獎盃。（路透社）
 
@@ -430,7 +516,7 @@ C朗贏得職業生涯第38座冠軍獎盃。（路透社）
 
 *2026-12-24 06:40*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882660_1_20261224062323.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882660_1_20261224062323.jpg&q=75"></div>
 
 滙控ADR較本港收市跌約0.5%。（港台圖片）
 
@@ -442,7 +528,7 @@ C朗贏得職業生涯第38座冠軍獎盃。（路透社）
 
 *2026-12-24 06:40*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882658_1_20261224061345.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882658_1_20261224061345.jpg&q=75"></div>
 
 美元指數在紐約尾市升逾0.2%，報106.32。（港台圖片）
 
@@ -454,7 +540,7 @@ C朗贏得職業生涯第38座冠軍獎盃。（路透社）
 
 *2026-12-24 06:34*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882657_1_20261224055309.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882657_1_20261224055309.jpg&q=75"></div>
 
 道瓊斯指數重上5萬點以上，收市報50106點，升325點，升幅近0.7%。（法新社資料圖片）
 
@@ -466,7 +552,7 @@ C朗贏得職業生涯第38座冠軍獎盃。（路透社）
 
 *2026-12-24 06:33*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882655_1_20261224053725.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882655_1_20261224053725.jpg&q=75"></div>
 
 現貨金在每盎司3600美元水平上落，較早時報3619.68美元，升幅逾0.6%。（法新社資料圖片）
 
@@ -478,92 +564,8 @@ C朗贏得職業生涯第38座冠軍獎盃。（路透社）
 
 *2026-12-24 05:26*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882654_1_20261224052550.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882654_1_20261224052550.jpg&q=75"></div>
 
 倫敦布蘭特期油收市跌近3.5%，紐約期油跌3.6%。（法新社資料圖片）
 
 國際油價收市跌逾3%，因之前美國總統特朗普表示，目前沒有計劃對伊朗採取軍事行動。 倫敦布蘭特期油收市報每桶90.65美元，跌3.25美元，跌幅近3.5%。 紐約期油報每桶81.29美元，跌3.05美元，跌幅3.6%。 另外，美國原油庫存出乎市場預期增加。美國能源信息署（EIA）數據顯示，上星期美國原油庫存增加82.8萬桶，市場原先預期減少76.4萬桶。
-
-
----
-### 歐股高收近1%或以上　連升5日
-
-*2026-12-24 05:23*
-
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882651_1_20261224051638.jpg?w=800&ssl=1&quality=75"></div>
-
-德國DAX指數一度創5星期高位，收市報26305點，升365點，升幅1.4%。（法新社資料圖片）
-
-歐洲主要股市收市升近1%或以上，連升5個交易日。 德國DAX指數一度創5星期高位，收市報26305點，升365點，升幅1.4%。 法國CAC指數報8355點，升88點，升幅近1.1%。 英國富時100指數報10907點，升105點，升幅近1%。
-
-
----
-### 美財長稱美中同意延長釜山協議半年　將推動更多生產活動回流美國
-
-*2026-12-24 05:23*
-
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882653_1_20261224052613.jpg?w=800&ssl=1&quality=75"></div>
-
-貝森特說美方將繼續與中方合作。（路透社資料圖片）
-
-美國財長貝森特表示，美國與中國已同意將釜山協議延長6個月，至明年7月10日。他說美方將繼續與中方合作，在維護美國國家安全的同時，推動建立能夠讓更多生產活動回流美國的貿易關係。 在北京，商務部上星期表示，中美經貿團隊以兩國元首重要共識為引領，繼續加強溝通，尊重彼此核心利益及重大關切，落實吉隆坡經貿磋商聯合安排進一步延期，為雙方企業提供穩定預期和良好環境。 發言人當時回應關於中美關稅休戰協議是否延長的提問時又說，兩國加強分歧管控、擴大互利合作，找到妥善解決雙方關切的辦法，不斷豐富基於尊重、公平、對等的建設性戰略穩定關係的內涵。
-
-
----
-### 美國中部大片地區處於暴風雪警告之下　東岸嚴陣以待強風暴雨
-
-*2026-12-24 04:37*
-
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882650_1_20261224053543.jpg?w=800&ssl=1&quality=75"></div>
-
-在科羅拉多州博爾德，車輛在風雪及大霧中行駛。（路透社）
-
-暴風雪警告在美國中部大片地區生效，南部就面對山洪暴發及龍捲風威脅，東岸地區亦嚴陣以待，應對強風及暴雨。 明尼蘇達州落大雪。氣象部門預料，艾奧瓦州亦將迎來更多降雪，當地兩條主要州際公路因惡劣天氣封閉。美國聯邦航空管理局預計，星期三是聖誕假期期間最繁忙的航空出行日，預料航班將大受影響。
-
-
----
-### 美國新澤西州將進入緊急狀態以應對惡劣天氣
-
-*2026-12-24 04:27*
-
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882649_1_20261224053122.jpg?w=800&ssl=1&quality=75"></div>
-
-在新澤西州，有人在河道支流垂釣。（路透社）
-
-美國新澤西州州長謝里爾宣布，當地於星期三晚上10時，進入全州緊急狀態，以應對可能出現的強降雨、大風及洪水等惡劣天氣。 謝里爾在記者會說，星期四及五集中出現的強降雨，可能導致多條河流水位上漲，並引發洪水，州內大部分地區預計將出現每小時約48至64公里的大風。 謝里爾又說，惡劣天氣可能導致停電、山洪暴發、道路封閉及交通改道。州政府辦公機構在星期四關閉，工作人員改為遙距辦公。
-
-
----
-### 歐盟已累計向匈牙利撥付約100億歐元解凍資金
-
-*2026-12-24 00:39*
-
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882643_1_20261224005625.jpg?w=800&ssl=1&quality=75"></div>
-
-毛焦爾證實財政部長告知他歐盟撥付的資金已匯入匈牙利賬戶。（路透社資料圖片）
-
-匈牙利傳媒引述歐盟委員會發表的聲明報道，歐盟委員會已向匈牙利，撥付90億8千萬歐元解凍資金，加上之前撥付的約9億2千萬歐元預付款，已累計向匈牙利撥付解凍資金約100億歐元。 匈牙利總理毛焦爾在社交媒體發文證實，財政部長安德拉什告知他，歐盟撥付的資金已匯入匈牙利賬戶。 歐盟委員會之前以法治及腐敗問題為由，在匈牙利前總理歐爾班政府執政期間凍結了這筆資金。匈牙利政府於本月17日發聲明說，經過數月談判及立法改革，歐盟委員會於11月底確認，匈牙利已滿足歐盟資金撥付所需127項條件中的126項。
-
-
----
-### 微短劇成為內地用戶規模增長最快互聯網應用　海外影響力續提升
-
-*2026-12-24 00:38*
-
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882642_1_20261224005155.jpg?w=800&ssl=1&quality=75"></div>
-
-依託人工智能，微短劇創作者可一站式完成字幕翻譯及配音等工作。（新華社資料圖片）
-
-微短劇在內地成為用戶規模增長最快的互聯網應用。 中國互聯網絡信息中心昨日在北京發表統計報告，顯示截至今年9月，中國微短劇用戶規模達7億7千萬人，較去年12月增長1億6百萬人。 報告又指今年1至9月，中國數碼文化娛樂用戶規模持續擴大，精品化轉型加快推進，海外影響力進一步提升。依託人工智能，微短劇創作者可一站式完成字幕翻譯及配音等工作，集中生成多語言版本同步上線。數據顯示，中國微短劇海外應用已突破300款。
-
-
----
-### 法國明年總統選舉投票將提前一星期舉行
-
-*2026-12-24 00:27*
-
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882641_1_20261224004952.jpg?w=800&ssl=1&quality=75"></div>
-
-愛麗舍宮宣布，2027年總統選舉投票將提前一星期舉行。（法新社資料圖片）
-
-法國總統府愛麗舍宮宣布，2027年總統選舉投票將提前一星期舉行。 法國總統任期5年，選舉採用多數兩輪投票制。愛麗舍宮表示，經過與各方政治力量磋商，原定於明年4月18日舉行的總統選舉第一輪投票，最終確定於4月11日舉行，原定於5月2日舉行的第二輪投票，定於4月25日舉行。 法國傳媒報道，有關安排是因為原定的第二輪投票日期，與五一國際勞動節日期相近，引發部分總統選舉候選人反對。

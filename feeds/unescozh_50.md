@@ -112,7 +112,7 @@ Copied to clipboard
 
 新闻稿 教科文组织新报告：全球教育性别差距缩小，但早婚仍是女童教育主要障碍 8 October 2026
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/small_fixed/article/2026-10/GWE%20Flyer%20photo-Vietnam%20-%20%28c%29%20Truong%20Van%20Vi.jpg.webp?itok=_XkGbZnU&width=289&height=192"></div>
+<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-10/GWE%20Flyer%20photo-Vietnam%20-%20%28c%29%20Truong%20Van%20Vi.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 新闻稿 教宗良十四世在教科文组织强力呼吁和平与人的尊严 26 September 2026
 
@@ -1180,7 +1180,7 @@ UNESCO
 
 <div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-10/image013_1.png.webp?w=800&ssl=1&quality=75"></div>
 
-1/
+1/2
 
 Previous _chevron\_left_ Next _chevron\_right_
 
@@ -1216,11 +1216,11 @@ Previous _chevron\_left_ Next _chevron\_right_
 
 <div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-10/image015.jpg.webp?w=800&ssl=1&quality=75"></div>
 
+1/3
+
 <div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2026-10/image008.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 为期五天的工作坊涵盖开幕研讨、主题论坛、互动工作坊及学校企业参访等多元环节，构建了政策对话、实践分享与人文交流深度融合的研修平台。代表们在课堂观摩与产业考察中真切感受了 AI 与数字化重塑教育生态的鲜活实践，也在跨文化互动中增进理解、深化互信。农教中心也将以此次工作坊为契机，通过教师互访、课程共建与知识共享，持续拓展区域教育合作网络，携手各方构建人工智能时代的跨国学习社区，为推动包容普惠的教育数字化转型、助力联合国 2030 年可持续发展目标贡献教育力量。
-
-Copied to clipboard
 
 新闻 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设 17 December 2026
 
@@ -1828,7 +1828,7 @@ Previous _chevron\_left_ Next _chevron\_right_
 
 * Azizah teaches a class of 19 students. ©Riska Munawarah * ©Riska Munawarah
 
-<div align="center"><img src="https://courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_06_WEB.jpg.webp?itok=79aWheOh"></div>
+<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_06_WEB.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_07_WEB.jpg.webp?w=800&ssl=1&quality=75"></div>
 
@@ -2138,7 +2138,7 @@ UNESCO
 
 2026年7月17日 | 巴黎联合国教科文组织总部一号厅 | 13:00–14:30
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2026-06/M-Prize_color_3rd_Edition.png.webp?itok=OG_Th1Ks"></div>
+<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2026-06/M-Prize_color_3rd_Edition.png.webp?w=800&ssl=1&quality=75"></div>
 
 UNESCO
 
@@ -2228,7 +2228,7 @@ Group photo
 
 <div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/image006.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-1/
+1/4
 
 Previous _chevron\_left_ Next _chevron\_right_
 
@@ -2272,6 +2272,8 @@ group photo
 
 <div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/image013.jpg.webp?w=800&ssl=1&quality=75"></div>
 
+1/5
+
 会后，东南亚参会代表参访北京师范大学在线教育资源中心，体验思维教研与可视化智能体和动态学科建设平台，观摩前沿教育技术在课堂中的落地实践。
 
 <div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2026-07/image014.jpg.webp?w=800&ssl=1&quality=75"></div>
@@ -2290,7 +2292,7 @@ Site visiting
 
 <div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-07/image016.jpg.webp?w=800&ssl=1&quality=75"></div>
 
-Copied to clipboard
+1/2
 
 SDG 4 - Ensure inclusive and equitable quality education and promote lifelong learning opportunities for all
 
@@ -2406,7 +2408,7 @@ Prof. Shahbaz Khan delivering opening remarks © UNESCO
 
 “通过这一项目形成的框架、工具、专业人才和伙伴关系，都是能够在‘十五五’ 时期及以后继续服务中国残障包容发展的宝贵资产。摆在我们面前的问题，是如何确保这些成果真正持续下去——如何从个别举措走向更系统性的变革。” —— 联合国教科文组织东亚地区办事处主任兼代表、联合国中国残障主题组主席夏泽翰教授
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-06/Picture5.png.webp?itok=LezZZNU4"></div>
+<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-06/Picture5.png.webp?w=800&ssl=1&quality=75"></div>
 
 Mr. Mu Fangting delivering opening remarks © UNESCO
 
@@ -2430,7 +2432,7 @@ Ms. Nadia Rasheed presenting an overview of the Joint Programme © UNESCO
 
 对话最后，各方共同承诺，将继续深化合作，推动项目形成的工具、框架和伙伴关系发挥更大作用，促进更广泛、更持久的系统性变革。
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-06/1_6.png.webp?itok=b4hkOt8p"></div>
+<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-06/1_6.png.webp?w=800&ssl=1&quality=75"></div>
 
 Mr. Changhee Lee delivering closing remarks © UNESCO
 
@@ -2616,7 +2618,7 @@ Decline 接受
 
 由联合国教科文组织与李锦记共同发起的“ 忘不了的味道·档案计划 ”，于 2026 年 1 月 21 日至 3 月 15 日期间发起故事征集活动，邀请公众分享塑造社群饮食记忆的味道、技艺与情感，以期收集跨地域与世代“饮食传统即非遗”的记忆档案。
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-06/Cover_0.png.webp?itok=BN94LaHy"></div>
+<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-06/Cover_0.png.webp?w=800&ssl=1&quality=75"></div>
 
 Forever Flavors Project
 
@@ -2634,7 +2636,7 @@ Rib soup © Forever Flavors Project
 
 还有不少故事聚焦于饮食知识与技艺如何在代际之间传承。旅居法国布列塔尼的南京人沙春燕表示：“所谓传承，从来不是复制味道，而是延续那份认真。”而对于分享祖父煲仔饭故事的 Jess 而言，这种传承同样意味着对身份认同的重新连接：“我感觉自己终于拥有了这些知识，它让我重新与自己的文化根源建立联系。”
 
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2026-06/Sha%20Chunyan%20preparing%20for%20her%20family%E2%80%99s%20traditional%20Spring%20Festival%20dish%20%C2%A9%20Sha%20Chunyan.jpg.webp?itok=dYNkAvtF"></div>
+<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2026-06/Sha%20Chunyan%20preparing%20for%20her%20family%E2%80%99s%20traditional%20Spring%20Festival%20dish%20%C2%A9%20Sha%20Chunyan.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 Sha Chunyan preparing for her family’s traditional Spring Festival dish © Sha Chunyan
 

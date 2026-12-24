@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-24T06:44:11+00:00</updated>
+  <updated>2026-12-24T07:30:00+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,21 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/rfds-plane-makes-rare-eyre-highway-landing-eucla-sa-wa/107535088</id>
+    <title>Nullarbor travellers treated to RFDS plane landing on highway</title>
+    <updated>2026-12-24T07:30:00+00:00</updated>
+    <author>
+      <name>Charlotte Martin and Isabella Kelly</name>
+    </author>
+    <content type="html"><![CDATA[<p>Travellers on the Eyre Highway were able to witness an RFDS plane landing as wet weather conditions caused the plane to make a diversion.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/rfds-plane-makes-rare-eyre-highway-landing-eucla-sa-wa/107535088"/>
+    <summary>Travellers on the Eyre Highway were able to witness an RFDS plane landing as wet weather conditions caused the plane to make a diversion.</summary>
+    <category term="Regional Communities"/>
+    <category term="Emergency Care"/>
+    <published>2026-12-24T07:30:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-24/diamonds-fans-unhappy-about-late-world-cup-matches/107535700</id>
     <title>World Cup timeslot too late for young Diamonds fans</title>
@@ -43,7 +58,7 @@
     <title>Shoppers flock for seafood, last-minute presents on Christmas Eve</title>
     <updated>2026-12-24T06:03:18+00:00</updated>
     <author>
-      <name>Jake Sturmer</name>
+      <name>Jake Sturmer, Grace Atta, and Jasmine Hughes</name>
     </author>
     <content type="html"><![CDATA[<p>Amidst the retail chaos triggered by the hack of Woolworths, collapse of David Jones and rising interest rates, Australians are racing to pick up their last-minute prawns and presents.
 </p>]]></content>
@@ -365,20 +380,5 @@
     <category term="State and Territory Parliament"/>
     <category term="Laws"/>
     <published>2026-12-24T00:40:04+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/photos-show-how-close-waverley-mill-came-to-disaster/107533954</id>
-    <title>Photos show how close historic Waverley Mills came to disaster</title>
-    <updated>2026-12-24T00:39:02+00:00</updated>
-    <author>
-      <name>Daniel Miller</name>
-    </author>
-    <content type="html"><![CDATA[<p>Firefighters managed to contain a massive blaze to outbuildings at Tasmania's 152-year-old Waverley Mills, preserving the production facility and main building.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/photos-show-how-close-waverley-mill-came-to-disaster/107533954"/>
-    <summary>Firefighters managed to contain a massive blaze to outbuildings at Tasmania's 152-year-old Waverley Mills, preserving the production facility and main building.</summary>
-    <category term="Bushfires"/>
-    <category term="Fires"/>
-    <published>2026-12-24T00:39:02+00:00</published>
   </entry>
 </feed>

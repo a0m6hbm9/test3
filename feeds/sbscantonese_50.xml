@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast/sbs-cantonese</id>
   <title>SBS Cantonese（澳洲特別廣播服務粵語頻道）</title>
-  <updated>2026-12-24T17:26:00+11:00</updated>
+  <updated>2026-12-24T18:02:00+11:00</updated>
   <author>
     <name>SBS Cantonese（澳洲特別廣播服務粵語頻道）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.sbs.com.au.ico</icon>
   <subtitle>SBS Cantonese（澳洲特別廣播服務粵語頻道） 自動轉載 ─ 授權：版權屬澳洲特別廣播服務公司（SBS）及公眾</subtitle>
+  <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261224-sbscantonese-nightly-news/83hxmltxq</id>
+    <title>SBS晚間新聞 (2026 年 12 月 24 日)</title>
+    <updated>2026-12-24T18:02:00+11:00</updated>
+    <content type="html"><![CDATA[<p>請收聽本台為大家準備的每日重點新聞簡報。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261224-sbscantonese-nightly-news/83hxmltxq"/>
+    <summary><![CDATA[請收聽本台為大家準備的每日重點新聞簡報。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
+    <published>2026-12-24T18:02:00+11:00</published>
+  </entry>
   <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/britains-bbc-fee-shake-up-and-education-reform-spark-debate/k88kh1fqh</id>
     <title>【環球薈報】財來自有方 英國每戶每年課金睇BBC</title>
@@ -499,15 +509,5 @@
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/ai-cyberattacks-enter-a-new-wave-typo-free-phishing-emails-and-voice-cloning-scams-loom/rrldecfcl"/>
     <summary><![CDATA[本地企業及政府部門持續遭受網絡攻擊，導致客戶資料被盜，有人工智能專家擔心，黑客針對小市民個人網騙與身份盜用的第二波攻勢，將在人工智能下，變得更頻密及危險。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
     <published>2026-12-18T16:10:00+11:00</published>
-  </entry>
-  <entry>
-    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/woolworths-cyberattack-fallout-could-grocery-prices-rise-as-losses-top-180-million/wnt0irxw9</id>
-    <title>【超市網絡危機五天蝕1.8億】食品市場加價風險在所難免？</title>
-    <updated>2026-12-18T14:14:00+11:00</updated>
-    <content type="html"><![CDATA[<p>超市集團遭網絡攻擊後，五日內錄得近 1.8 億元銷售額虧損，有分析指，問題將為超市帶來持續衝擊，食品市場加價風險是否在所難免？<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
-</p>]]></content>
-    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/woolworths-cyberattack-fallout-could-grocery-prices-rise-as-losses-top-180-million/wnt0irxw9"/>
-    <summary><![CDATA[超市集團遭網絡攻擊後，五日內錄得近 1.8 億元銷售額虧損，有分析指，問題將為超市帶來持續衝擊，食品市場加價風險是否在所難免？<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
-    <published>2026-12-18T14:14:00+11:00</published>
   </entry>
 </feed>

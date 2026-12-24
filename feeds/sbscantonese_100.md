@@ -1,3 +1,11 @@
+### SBS晚間新聞 (2026 年 12 月 24 日)
+
+*2026-12-24 18:02*
+
+請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 【環球薈報】財來自有方 英國每戶每年課金睇BBC
 
 *2026-12-24 17:26*
@@ -787,11 +795,3 @@ Learn everyday English useful for taking an item back to a shop. Practise explai
 *2026-12-14 11:02*
 
 澳洲今年 11 月每售出 10 輛新車，有 4 輛在中國製造，佔整體新車銷量 41%。最暢銷車款是哪款？ #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 研究首揭澳洲蜱蟲肉類過敏症高危區
-
-*2026-12-14 10:59*
-
-一項研究首次揭示，澳洲因蜱蟲叮咬而引發肉類過敏症的高危地區。 #sbsaudiopodcast #sbscantonese #cantonese

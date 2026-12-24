@@ -1,3 +1,35 @@
+### 李在明呼吁公共机构配合地方迁移计划
+
+*2026-12-24 16:32｜边龙珠*
+
+韩联社首尔12月24日电 韩国总统李在明24日在总统府青瓦台主持召开首席秘书和辅佐官会议，呼吁所有公共机构以负责任的态度，积极参与推进国家均衡发展这一时代课题。
+
+李在明表示，公共机构选址应该从全体国民的便利、国家发展的角度来出发，而不应受个别机构利益得失的影响。公共机构的业务独立性将通过法律、制度、决策结构得到保障，与其所在地区毫无关系。
+
+分析指出，在韩国银行（央行）等部分公共机构反对政府第二轮公共机构地方迁移计划的背景下，李在明上述言论意在以“国家均衡发展”为由，呼吁公共机构协助地方迁移计划。
+
+李在明表示，由首都圈一极体制向全国各地共同发展的多级体制转型，是不可抗拒的时代使命，也是国家级课题。第二轮公共机构地方迁移计划将进一步扩充各地区发展据点、推动各地区发展走深走实，成为国家均衡发展的里程碑。（完）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122410810001300_P4.jpg?w=800&ssl=1&quality=75"></div>
+
+12月24日，李在明在青瓦台主持召开首席秘书和辅佐官会议。 韩联社
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/24/MYH20261224011400038_P1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>韩法院终审裁定SK会长崔泰源向前妻分割9440亿韩元</em></p>
+
+
+---
+### 《百日谎言》登顶美国《时代》年度最佳韩剧榜
+
+*2026-12-24 16:12｜朴慧润*
+
+韩联社首尔12月24日电 美国《时代》周刊当地时间22日公布“2026年度最佳韩剧十强”榜单，由金裕贞和朴珍荣主演的《百日谎言》位居榜首。
+
+《百日谎言》以日帝强占时期为背景，讲述隐藏密探身份、伪装成朝鲜总督府翻译实习生的“李佳景”（金裕贞饰）在执行为期100天的任务期间，与朝鲜总督府精英翻译家“金泰雄”（朴珍荣饰）之间发生的谍报爱情故事。
+
+此外，《现在不是出轨的问题》《炊事兵成为传说》《四手联弹》《杀手妈咪》分列第二至第五。（完）
+
+
+---
 ### 股市收盘:KOSDAQ▼3.30
 
 *2026-12-24 15:33｜中文新闻组*
@@ -46,7 +78,7 @@ KOSPI收盘报5246.43点，较前一交易日上升22.99点。
 ---
 ### 尹锡悦涉嫌违法接受民调案终审被判无罪
 
-*2026-12-24 14:27｜尹洪京*
+*2026-12-24 14:27*
 
 韩联社首尔12月24日电 韩国前总统尹锡悦涉嫌违法接受民调服务案24日迎来终审宣判，尹锡悦被判无罪。
 
@@ -396,56 +428,6 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 
 
 ---
-### 详讯：韩32高校联合发声 5000余人游行反对弹劾最高院院长
-
-*2026-12-23 21:09｜更新：2026-12-24 08:15｜李政芸*
-
-韩联社首尔12月23日电 韩国32所高校学生会23日发表联合声明，谴责国会通过大法院（最高法院）院长曹喜大弹劾案，称此举是因不服判决而对司法机关实施的政治报复，呼吁捍卫司法独立和三权分立原则。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122323650088100_P4.jpg?w=800&ssl=1&quality=70"></div>
-
-12月23日，在首尔新村延世路，韩国32所高效学生发起联合集会，就国会通过大法院（最高法院）院长曹喜大弹劾案表示抗议。图为游行队伍向首尔汝矣岛的国会方向行进。 韩联社
-
-当天下午，韩国多所高校学生会在首尔新村举行大规模集会，约有5000名学生和市民参加。集会参加者高举标语牌，高喊“停止向司法施压，尊重法律和良知”等口号，并于晚8时5分左右起从新村经西江大桥游行至汝矣岛国会前。
-
-学生会发表题为《民主不该是这样》的联合声明，指出两年前的冬天，他们曾为捍卫民主宪政秩序挺身反对时任总统尹锡悦发动内乱。本月10日国会通过曹喜大弹劾案，让他们不得不再次追问，韩国民主是否正朝着正确的方向发展。
-
-声明强调，反对弹劾并非为曹喜大个人辩护。国会行使弹劾权是宪法和法律赋予其制衡司法机关的手段，但若因对个案审理过程和结果心存政治不满而弹劾法官，任何作出不符合执政阵营意愿判决的法官都可能面临弹劾压力。
-
-声明指出，“国会不是大法院的上级机关，议席多寡也不能成为衡量判决是非的标准”，并呼吁终结滥用权力的历史。（完）
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122322180088100_P4.jpg?w=800&ssl=1&quality=70"></div>
-
-12月23日，在首尔西大门区延世路举行的“为守护民主宪政秩序的全国大学总学生会共同行动”总动员预备大会上，学生们正在呼喊口号，反对弹劾大法院（最高法院）院长曹喜大。 韩联社
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/24/MYH20261224011400038_P1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>韩法院终审裁定SK会长崔泰源向前妻分割9440亿韩元</em></p>
-
-
----
-### 韩国约5000名学生和市民集会抗议弹劾大法院院长
-
-*2026-12-23 21:07｜李政芸*
-
-韩联社首尔12月23日电 韩国约5000名学生和市民23日在首尔新村举行大规模集会，抗议国会通过大法院（最高法院）院长曹喜大弹劾案，呼吁捍卫司法独立与三权分立原则。集会结束后，参加者向国会方向游行。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/23/ACK20261223003600881_07_i_P4.jpg?w=800&ssl=1&quality=75"></div>
-
-12月23日，在首尔新村，韩国学生和市民举行大规模集会，抗议国会通过大法院（最高法院）院长曹喜大弹劾案。 韩联社
-
-此次集会共有全国24所高校响应。据主办方统计，截至当晚8时，约有5000名学生和市民参加。在集会现场，参加者高举标语牌，高喊“停止向司法施压，尊重法律和良知”“反对因不服判决而进行政治报复性弹劾”等口号。
-
-晚8时5分许，参加者从新村出发，经西江大桥向汝矣岛国会方向游行，随后将在国会附近举行集会，学生代表登台发言。活动预计于晚11时结束。
-
-自本月10日韩国国会通过曹喜大弹劾案以来，高丽大学、中央大学、釜山大学、延世大学、首尔大学、梨花女子大学等多所高校学生会相继通过决议，谴责曹喜大被弹劾。（完）
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/23/ACK20261223003600881_05_i_P4.jpg?w=800&ssl=1&quality=75"></div>
-
-12月23日，韩国学生和市民行进，抗议国会通过大法院（最高法院）院长曹喜大弹劾案。 韩联社
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/24/MYH20261224011400038_P1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>韩法院终审裁定SK会长崔泰源向前妻分割9440亿韩元</em></p>
-
-
----
 ### 调查：今年弃朝投韩劳动者月均收入同比增3.9%
 
 *2026-12-23 15:41｜朴慧润*
@@ -490,12 +472,6 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 
 据预测，韩美将在战权移交完成之后研讨调整联合指挥结构，届时一并开展作战计划更新工作。据悉，韩美已就需制定符合未来战争作战体系的作战计划形成共识。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216990001300_P4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片：韩国防长姜信哲 韩联社</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122404430088100_P2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>兴高采烈迎寒假</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122403420088100_P2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>春川大雾弥漫</em></p>
-
 
 ---
 ### 韩国国会向宪院提交最高院长弹劾案举证计划
@@ -514,10 +490,6 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 
 12月22日，在首尔汝矣岛国会大楼，国会弹劾检控团与媒体记者座谈。 韩联社
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413240088100_P2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>水上智能救援服务演示</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413710088100_P2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>首尔插画展开幕</em></p>
-
 
 ---
 ### 韩总统府：韩美元首会谈推动双边关系获进展
@@ -531,12 +503,6 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 青瓦台一名高官当天也向媒体记者们表示，从大局来看，双方通过此次会谈取得了新进展，希望媒体能从全局出发看待韩美关系取得的新进展。该官员说，应将特朗普总统提及美对韩贸易逆差问题，以及撤军可能性一事视为一个“小插曲”。
 
 就特朗普涉及撤军可能性的发言，该官员称，特朗普总统的意思并不是真正要撤离驻韩美军，而是出于商业逻辑作出相关发言，即在对韩出现巨额逆差的情况下不必进一步为韩方花费。这也是特朗普的固有话风。（完）
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/cms/2025/12/24/48/PCM20251224000048990_P4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片：青瓦台 韩联社</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122404430088100_P2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>兴高采烈迎寒假</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122403420088100_P2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>春川大雾弥漫</em></p>
 
 
 ---
@@ -572,10 +538,6 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左二）和美国战争部（国防部）部长赫格塞思（右二）举行会晤。 韩联社/国防部供图（图片严禁转载复制）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413240088100_P2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>水上智能救援服务演示</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413710088100_P2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>首尔插画展开幕</em></p>
-
 
 ---
 ### 韩执政党党首：将同大学生就最高院长弹劾案进行沟通
@@ -593,10 +555,6 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122203640001300_P4.jpg?w=800&ssl=1&quality=75"></div>
 
 12月22日，在国会，金民锡就多所高校将联合举行集会谴责大法院院长曹喜大弹劾案表明立场。 韩联社
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122404430088100_P2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>兴高采烈迎寒假</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122403420088100_P2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>春川大雾弥漫</em></p>
 
 
 ---
@@ -635,10 +593,6 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 对于特朗普提及从韩半岛撤离驻韩美军可能性一事，任雄淳说，这并非特朗普第一次进行相关发言。安全问题事关国家存亡，应该严肃对待。但如今我国经济、军事实力较前大幅提升，无需持有过于悲观的态度，而应以冷静、理性的态度作出应对。（完）
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122115710001300_P4.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413240088100_P2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>水上智能救援服务演示</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413710088100_P2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>首尔插画展开幕</em></p>
 
 
 ---
@@ -696,10 +650,6 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 资料图片：12月21日，在京畿道城南市的首尔机场，韩国总统李在明（右二）和夫人金惠景结束美国、秘鲁之行后回国，同前来迎接的人士握手交谈。 韩联社
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413240088100_P2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>水上智能救援服务演示</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413710088100_P2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>首尔插画展开幕</em></p>
-
 
 ---
 ### 李在明结束出访回国 内政外交任重道远
@@ -720,10 +670,6 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 12月21日，在京畿道城南市的首尔机场，李在明（左）和夫人金惠景结束美国、秘鲁之行后回国。 韩联社
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122404430088100_P2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>兴高采烈迎寒假</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122403420088100_P2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>春川大雾弥漫</em></p>
-
 
 ---
 ### 韩执政党党首：倾听大学生对弹劾最高院长的意见
@@ -743,10 +689,6 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 金民锡强调，近两年来，解决司法机关违法、违宪问题的呼声持续不断，其中包括弹劾大法院长，但国会其间始终保持了克制。国会认为，若继续对有关情况放任不管，将无法挽救民主秩序与司法部门的未来，而且这也是一种渎职行为，故作出弹劾决定。
 
 金民锡认为，在弹劾审判过程中，国民将能了解到更多争点和事实真相，舆情会随之发生变化。（完）
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413240088100_P2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>水上智能救援服务演示</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413710088100_P2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>首尔插画展开幕</em></p>
 
 
 ---
@@ -776,40 +718,6 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 
 ---
-### 韩美元首商定推动安全磋商提速
-
-*2026-12-20 10:11*
-
-韩联社迈阿密12月19日电 韩国总统李在明和美国总统特朗普18日举行会谈，就核动力潜艇建造等安全事宜、造船合作等议题交换意见，并商定正式讨论相关安全问题。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/ap/2026/12/19/PAP20261219062101009_P4.jpg?w=800&ssl=1&quality=75"></div>
-
-当地时间12月18日，在美国佛罗里达州棕榈滩的海湖庄园，韩国总统李在明（左）和美国总统特朗普举行会谈。 韩联社
-
-据韩国总统府青瓦台国家安保室长魏圣洛介绍，会谈从当天下午4时8分至6时许在位于美国佛罗里达州棕榈滩的海湖庄园举行，时长约2小时。
-
-据介绍，李在明请求特朗普对推动韩美有关核动力潜艇、核能等安全领域的磋商取得实质性进展给予关注与支持。青瓦台一名高官就此表示，双方就正式讨论安全相关事宜达成了一致。政府将致力于明年初安排两国代表团进行互访，推动相关磋商取得实质性进展。
-
-魏圣洛介绍，李在明在会上建议，在变乱交织的安全环境下，韩美应紧密合作，保持联合防卫态势，进一步巩固同盟关系。李在明向美方介绍韩国增强自主防卫力量的情况，并承诺韩方作为盟国将发挥应有作用。
-
-特朗普强调韩美同盟关系的重要性，并表示愿与韩方在包括美国对韩贸易逆差、驻韩美军经费等在内的所有问题上紧密合作，推动同盟关系在军事上、经济上朝着更加互惠互利的方向发展。魏圣洛说，美方重点介绍贸易逆差逐渐扩大的情况。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121902230001300_P4.jpg?w=800&ssl=1&quality=65"></div>
-
-就特朗普在现场直播环节提到驻韩美军撤军可能性一事，青瓦台负责人表示，特朗普的发言主要涉及贸易逆差问题，而非地区局势或安全相关内容，不宜对相关言论进行过度解读。
-
-韩美元首重申加强造船合作的意愿，并一致认为建造军舰等造船领域合作能为推动经济发展、维护安全作出贡献。双方还一致认为，韩企对美进行投资，巩固两国造船合作基础，并商定将为取得具体成果共同努力。
-
-魏圣洛表示，双方通过此次会谈检查韩美同盟面临的问题，并就互利发展方案进行坦诚交流，具有重要意义。政府将与美方保持沟通，致力于推动韩美同盟发展，维护韩半岛和平。（完）
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121902200001300_P4.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413240088100_P2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>水上智能救援服务演示</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413710088100_P2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>首尔插画展开幕</em></p>
-
-
----
 ### 朝鲜去年经济增速保三 韩朝GDP相差56倍
 
 *2026-12-22 15:33｜全寅庆*
@@ -829,10 +737,6 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 粮食产量同比增长2.3%，为489万吨，较韩国多出75万吨。其中大米产量同比增长4.5%，达225万吨，为韩国的63.5%水平。
 
 人口方面，朝鲜总人口为2594万人，约为韩国（5182万人）的一半。韩朝人口总量为7776万人。朝鲜总和生育率为1.59，较韩国高出0.79。朝鲜男女预期寿命分别为72.8岁和79.1岁，较韩国分别短8.4岁和7.8岁。（完）
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122404430088100_P2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>兴高采烈迎寒假</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122403420088100_P2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>春川大雾弥漫</em></p>
 
 
 ---
@@ -859,10 +763,6 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 全会还讨论了2026年党和国家政策执行情况及2027年工作计划、劳动党中央检查委员会2026年度工作、改善残疾人保护工作、加强执法机关职能及作用、2026年国家预算执行情况及2027年国家预算案、组织问题等。（完）
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201230004200_P4.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413240088100_P2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>水上智能救援服务演示</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413710088100_P2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>首尔插画展开幕</em></p>
 
 
 ---
@@ -900,10 +800,6 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 12月23日，在首尔明洞，“2027韩国购物季”活动开幕式举行。图为韩国文化体育观光部长官姜由祯（左三）和韩国访韩年委员会委员长、新罗酒店社长李富真（右三）等人士合影留念。 韩联社
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413240088100_P2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>水上智能救援服务演示</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413710088100_P2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>首尔插画展开幕</em></p>
-
 
 ---
 ### 韩国三养食品首座海外工厂在浙江嘉兴建成
@@ -928,10 +824,6 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 KOSDAQ收盘报740.53点，较前一交易日下跌3.74点。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122404430088100_P2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>兴高采烈迎寒假</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122403420088100_P2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>春川大雾弥漫</em></p>
-
 
 ---
 ### 股市收盘:KOSPI▲50.03
@@ -939,10 +831,6 @@ KOSDAQ收盘报740.53点，较前一交易日下跌3.74点。
 *2026-12-23 15:32｜中文新闻组*
 
 KOSPI收盘报5223.44点，较前一交易日上升50.03点。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122404430088100_P2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>兴高采烈迎寒假</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122403420088100_P2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>春川大雾弥漫</em></p>
 
 
 ---
@@ -960,10 +848,6 @@ KOSPI收盘报5223.44点，较前一交易日上升50.03点。
 
 KOSPI开盘报5200.64点，较前一交易日上升27.23点。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413240088100_P2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>水上智能救援服务演示</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413710088100_P2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>首尔插画展开幕</em></p>
-
 
 ---
 ### 股市开盘:KOSDAQ▲1.38
@@ -971,10 +855,6 @@ KOSPI开盘报5200.64点，较前一交易日上升27.23点。
 *2026-12-23 09:01｜中文新闻组*
 
 KOSDAQ开盘报745.65点，较前一交易日上升1.38点。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122404430088100_P2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>兴高采烈迎寒假</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122403420088100_P2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>春川大雾弥漫</em></p>
 
 
 ---
@@ -1003,3 +883,11 @@ KOSDAQ开盘报745.65点，较前一交易日上升1.38点。
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121612750001300_P4.jpg?w=800&ssl=1&quality=75"></div>
 
 资料图片：一名求职者观看招聘信息公告栏。 韩联社
+
+
+---
+### 股市收盘:KOSDAQ▼14.92
+
+*2026-12-22 15:33｜中文新闻组*
+
+KOSDAQ收盘报744.27点，较前一交易日下跌14.92点。

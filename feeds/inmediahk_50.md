@@ -8,27 +8,27 @@
 
 近日有人在網上翻看Google地圖街景歷史，發現這個空間，十幾年來經歷了一場耐人尋味的變形記。原本是一個藍色花槽，2019年花槽不見了，變成斜路，並被圍欄封起；2020年又變成鐵馬圍封；2023年再改成樓梯；2024年仍一度處於圍封狀態，其後才正式開放。
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55724423327_c927a6c0b9_h.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2009年利東邨道Google 地圖街景</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55724423327_c927a6c0b9_h.jpg&q=75"></div><p align="center"><em>2009年利東邨道Google 地圖街景</em></p>
 
 2009年利東邨道（Google地圖街景截圖）
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55725806245_615a924af6_h.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2017年利東邨道Google 地圖街景.jpeg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55725806245_615a924af6_h.jpg&q=75"></div><p align="center"><em>2017年利東邨道Google 地圖街景.jpeg</em></p>
 
 2017年利東邨道（Google地圖街景截圖）
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55724423322_a220416d82_h.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2019年利東邨道Google 地圖街景</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55724423322_a220416d82_h.jpg&q=75"></div><p align="center"><em>2019年利東邨道Google 地圖街景</em></p>
 
 2019年利東邨道（Google地圖街景截圖）
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55725806215_8c0c907e6d_h.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2020年利東邨道Google 地圖街景</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55725806215_8c0c907e6d_h.jpg&q=75"></div><p align="center"><em>2020年利東邨道Google 地圖街景</em></p>
 
 2020年利東邨道（Google地圖街景截圖）
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55725544473_cb31ad8cef_h.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2022年利東邨道Google 地圖街景</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55725544473_cb31ad8cef_h.jpg&q=75"></div><p align="center"><em>2022年利東邨道Google 地圖街景</em></p>
 
 2022年利東邨道（Google地圖街景截圖）
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55724423292_07e356e074_h.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2023年利東邨道Google 地圖街景</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55724423292_07e356e074_h.jpg&q=75"></div><p align="center"><em>2023年利東邨道Google 地圖街景</em></p>
 
 2023年利東邨道（Google地圖街景截圖）
 
@@ -72,15 +72,15 @@
 
 如今這幾級樓梯挨著斜路，新舊修補痕跡頗為明顯。每到放學時間，總有家長及外傭會站在樓梯間接送放學，學生則會走原有的斜路。它不完美，轉角局促。但每一部分，都對應一個年代的規矩。
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55725603939_175275e24f_h.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2024年利東邨道Google 地圖街景</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55725603939_175275e24f_h.jpg&q=75"></div><p align="center"><em>2024年利東邨道Google 地圖街景</em></p>
 
 2024年利東邨道（Google地圖街景截圖）
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55725603959_33a1efbd3f_h.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>利東邨道的樓梯1</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55725603959_33a1efbd3f_h.jpg&q=75"></div><p align="center"><em>利東邨道的樓梯1</em></p>
 
 利東邨道的樓梯
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55725806210_816edcf387_h.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>利東邨道的樓梯3</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55725806210_816edcf387_h.jpg&q=75"></div><p align="center"><em>利東邨道的樓梯3</em></p>
 
 
 ---
@@ -98,7 +98,7 @@
 
 資料圖片
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/54575703891_dfcf12ef11_b.jpg]%28https:/live.staticflickr.com/65535/54575703891_dfcf12ef11_b.jpg%29?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F54575703891_dfcf12ef11_b.jpg%5D%28https%3A%2Flive.staticflickr.com%2F65535%2F54575703891_dfcf12ef11_b.jpg%29&q=75"></div>
 
 官：環境證據累積效應 壓倒性顯示正進行包裝工序
 
@@ -158,7 +158,7 @@ DSE熱線接160通電話 平均5至6分鐘
 
 陳偉良
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55724333283_0a10dea8d8_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55724333283_0a10dea8d8_b.jpg&q=75"></div>
 
 強調AI僅為小助理 難取代真人
 
@@ -166,7 +166,7 @@ DSE熱線接160通電話 平均5至6分鐘
 
 莊婉華
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55724399304_6b49c86c86_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55724399304_6b49c86c86_b.jpg&q=75"></div>
 
 Pureverse聯合創辦人兼主席莊婉華表示，AI熱線旨在聆聽及陪伴，並不會提供感情意見或診斷。陳偉良則指，求助需要勇氣，部分人士未準備面對真人，或涉及敏感話題可即時向AI熱線求助。
 
@@ -206,17 +206,17 @@ Pureverse聯合創辦人兼主席莊婉華表示，AI熱線旨在聆聽及陪伴
 
 今年平安夜及除夕，港鐵本地鐵路綫（機場快綫、迪士尼綫及東鐵綫來往羅湖及落馬洲站的車程除外）及七條輕鐵路綫會通宵行駛。
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55722095676_119704629c_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55722095676_119704629c_b.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55722095971_2d94ea9c1c_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55722095971_2d94ea9c1c_b.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55722095681_6bd243422b_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55722095681_6bd243422b_b.jpg&q=75"></div>
 
 聖誕前夕，尖沙咀晚上已人頭湧湧，除海港城等傳統聖誕裝置景點外，尖沙咀鐘樓、藝術館、文化中心及太空館外牆，有多媒體光影表演​，亮燈時間為晚上6時至11時。
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55722095831_2c106a401e_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55722095831_2c106a401e_b.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55722234473_edba7b308e_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55722234473_edba7b308e_b.jpg&q=75"></div>
 
 至於尖東，今年仍有不少商廈外牆設聖誕燈飾。警務處則續在尖東市政局百週年紀念花園，設主題為「提子 Bling Bling 星際漫遊」聖誕及節日裝置，包括掛上「提子」的聖誕樹等。
 
@@ -234,7 +234,7 @@ Pureverse聯合創辦人兼主席莊婉華表示，AI熱線旨在聆聽及陪伴
 
 在2020年正式退役後，任桂辛成為內蒙古科技大學的體育老師及教練。她在江蘇大學被「特招」收生，在唸本科的時候已是職業足球員，每年要到不同地方比賽，沒能真正體驗校園生活。
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55676250461_20b6643566_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55676250461_20b6643566_b.jpg&q=75"></div>
 
 畢業後返內地 嘆香港生活開支大
 
@@ -244,7 +244,7 @@ Pureverse聯合創辦人兼主席莊婉華表示，AI熱線旨在聆聽及陪伴
 
 然而，任桂辛初時不太適應，因為香港的消費太高：「其他都OK，住和個人打理事情都可以，主要是開支比較大，對我來說肯定是衝擊。」
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55676420189_8c21b558c3_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55676420189_8c21b558c3_b.jpg&q=75"></div>
 
 曾獲仁足社、傑志招手 邊讀書邊踢足球
 
@@ -252,11 +252,11 @@ Pureverse聯合創辦人兼主席莊婉華表示，AI熱線旨在聆聽及陪伴
 
 為何加入丙組的深水埗？任桂辛向《獨媒》透露曾獲仁足社、傑志招手，更跟隨後者參加了一課訓練：「我覺得我來這地方，是上學為主。我已退役6年了吧，隨著年齡增長，甲組的節奏及強度對我來說，會很累吧。」她表示，現時踢波只是課餘後保持運動的活動，踢丙組反而更隨心所欲。
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55664754382_0981656fbc_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55664754382_0981656fbc_b.jpg&q=75"></div>
 
 任桂辛在朋友的介紹下，加盟了由王建邦任負責人的深水埗女足，邊讀書邊踢足球。她笑言踢完深水埗的比賽很累，需要兩日才能恢復過來。踢了數場比賽，任桂辛有感香港的女子足球氛圍不俗，認為一眾球員均熱愛足球，因為會在周末晚上空餘時間踢足球一點也不容易：「他們都很年輕，都00後，在他們身上能看到很陽光的一面，一到球場上來也想學習，挺好的。」
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55665921344_a853546942_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55665921344_a853546942_b.jpg&q=75"></div>
 
 來港充電學好英文 想有更大能力
 
@@ -266,7 +266,7 @@ Pureverse聯合創辦人兼主席莊婉華表示，AI熱線旨在聆聽及陪伴
 
 任桂辛對比賽的人造草球場有點微言，因為膝蓋曾經受傷做手術，仿真草太硬令其關節承受力太差。被問到對香港女子足球的體會，她認為女性的魅力更多時候在於意志，「足球是個一長期持續做的事」，希望能從中感受到快樂。
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55664754242_7165b28518_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55664754242_7165b28518_b.jpg&q=75"></div>
 
 11歲被送秦皇島足球學校 為國效力夢想成真
 
@@ -276,7 +276,7 @@ Pureverse聯合創辦人兼主席莊婉華表示，AI熱線旨在聆聽及陪伴
 
 任桂辛沒曾想過自己能到多遠，小時候曾被問到有什麼夢想，脫口而出的話就是要進國家隊。不過，她隨即尷尬苦笑說，後來在懂事的時候，便明白有那麼艱難，甚或曾經的遙不可及。
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55664755237_2da5689ec4_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55664755237_2da5689ec4_b.jpg&q=75"></div>
 
 曾自我懷疑 不忘首次入選國家隊的興奮
 
@@ -288,7 +288,7 @@ Pureverse聯合創辦人兼主席莊婉華表示，AI熱線旨在聆聽及陪伴
 
 其實不是妄自菲薄，任桂辛坦言自己從來不被看好，先是亞洲球員速度、爆發力都不及歐美球員，然後身形比同齡球員要顯得矮小。她進一步提到，那年頭科技還沒那麼發達，不少教練都是肉眼統計繼而點兵，「看見什麼就是什麼」，近年才全面透過測試及數據說話。
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55665750506_1670bdcd79_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55665750506_1670bdcd79_b.jpg&q=75"></div>
 
 七年國足生涯 世界盃不敵美國印象深刻
 
@@ -298,7 +298,7 @@ Pureverse聯合創辦人兼主席莊婉華表示，AI熱線旨在聆聽及陪伴
 
 除此之外，任桂辛指世界盃賽期較長，新冠疫情前每場比賽只能換3名球員，加上亞洲球員體質不及對方：「所以說從頭打到尾，那一次第五場球的時候，整個主力陣容都是在一個疲勞的階段。對，那個時候你最後就是靠意志。」
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55665920594_046111519c_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55665920594_046111519c_b.jpg&q=75"></div>
 
 任桂辛：必須熱愛才有能力做好一件事
 
@@ -306,7 +306,7 @@ Pureverse聯合創辦人兼主席莊婉華表示，AI熱線旨在聆聽及陪伴
 
 任桂辛補充說足球是團體項目，球員、教練及職員必須齊心團結，並用上內地用語「格局」作解釋：「心胸和包容很重要，比方說大家在一塊踢球，你總是覺得她不傳球給我，又總是覺得她沒有我踢得好。那這樣的話，這球怎麼能踢得好？」就是這份心胸，令任桂辛走得更遠。她慚愧地說，記者假若在十年前訪問自己，肯定說不出同一番說話。
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55666156905_d0aa3b5691_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55666156905_d0aa3b5691_b.jpg&q=75"></div>
 
 因傷缺陣里約奧運成遺憾 難忘錐心之痛
 
@@ -318,7 +318,7 @@ Pureverse聯合創辦人兼主席莊婉華表示，AI熱線旨在聆聽及陪伴
 
 在受傷之後，任桂辛跟母親回到她的足球起點，吃媽媽煮的飯，好好休息了十天：「中國隊有比賽，但我不敢看。」她倒去了看中國女排在奧運的比賽，後來轉到國家體育總局位於北京的設施作恢復時，剛好遇上女排奪金後凱旋歸來，成為了苦中一點慰藉。
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55664754377_3d0257528e_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55664754377_3d0257528e_b.jpg&q=75"></div>
 
 使用社交媒體適可而止 不追星、不追球隊
 
@@ -328,7 +328,7 @@ Pureverse聯合創辦人兼主席莊婉華表示，AI熱線旨在聆聽及陪伴
 
 任桂辛多年來都穿上23號球衣：「說實話，就是沒有原因。其實人家給你多少號，你就穿多少號。」不過，箇中有一個巧合，她說名字筆劃總數是23，感覺幸運便一直穿下去。
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55666156940_10f6898047_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55666156940_10f6898047_b.jpg&q=75"></div>
 
 顯紮實基本功 輕鬆一入球一助攻
 
@@ -336,7 +336,7 @@ Pureverse聯合創辦人兼主席莊婉華表示，AI熱線旨在聆聽及陪伴
 
 在上半場尾段「阿豆」在一次碰撞中需出場治理，半場休息時主教練蘇來強前來關心，「阿豆」爽快回答「可以」，蘇來強亦笑言「不能不行呀」，「阿豆」最終踢足全場，協助球隊穩住勝局。
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55665860093_30791e7f86_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55665860093_30791e7f86_b.jpg&q=75"></div>
 
 在明年畢業後，任桂辛將會回到內蒙，她有一個目標，希望成為「國字號」球隊教練。她寄語有興趣踢足球的女孩子，要相信足球既能夠帶來快樂，亦可以減壓、鍛鍊身體：「我覺得這不僅僅是一個運動，足球這兩個字，可能更多的是教會你怎麼做人。」
 
@@ -368,7 +368,7 @@ Pureverse聯合創辦人兼主席莊婉華表示，AI熱線旨在聆聽及陪伴
 
 （獨媒報導）昨日政府舉行公務員優質服務獎勵計劃頒獎典禮，「同一個政府」卓越獎（金獎）由房屋署、土木工程拓展署、屋宇署、消防處、水務署、運輸署及地政總署獲得。有記者問到會否擔心近日不同公務員失職或違紀事件，削弱公眾對公務員的信心時，各得獎人沉默數秒後，主持人後先問「對於我哋嘅得獎項目會唔會有補充」，其後房屋署助理署長王國興稱「我哋講返我哋呢個項目啦，我再補充少少頭先我哋嗰個感受呀」，未有回應提問。
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55719406382_e65c6c0309_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55719406382_e65c6c0309_b.jpg&q=75"></div>
 
 公屋提速提效獲「同一個政府」卓越獎金獎
 
@@ -376,7 +376,7 @@ Pureverse聯合創辦人兼主席莊婉華表示，AI熱線旨在聆聽及陪伴
 
 王國興指，由於過往遇上變質沉積岩層時，會影響地基設計，部門遂與地政總署合作研究，在多個施工地盤作測試，提升地基承托力及減少樁柱數目，加快進度及節省成本。
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55720374926_270cf59544_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720374926_270cf59544_b.jpg&q=75"></div>
 
 有記者再追問跨部門合作涉及眾多公務員，如何確保每名員工均履行本分，避免出現違規行為。此外宏福苑獨立委員會點名消防處失職，處方卻獲金獎，對此有何感受。
 
@@ -384,19 +384,19 @@ Pureverse聯合創辦人兼主席莊婉華表示，AI熱線旨在聆聽及陪伴
 
 消防處助理處長（機構策略）趙汝珏指，各個部門彼此合作至為重要，相信得獎項目體現各個部門於有限時間內完成工作。
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55720785925_08f141d5d8_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720785925_08f141d5d8_b.jpg&q=75"></div>
 
 同出席見記者的得獎代表尚包括土木工程拓展處土木工程署副署長（房屋）曹偉雄及總土力工程師施漢裕。「公務員優質服務獎勵計劃」由公務員事務局舉辦，旨在表揚跨部門協作及公共服務表現。署理行政長官陳國基昨日在典禮上指，當局一方面嘉許優秀人員，一方面會對違法違紀的公務員嚴肅處理、絕不姑息。
 
 陳國基
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55720941655_a321d1496f_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720941655_a321d1496f_b.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55720373416_9dcb4c5472_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720373416_9dcb4c5472_b.jpg&q=75"></div>
 
 施漢裕
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55719407867_2485c82cc4_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55719407867_2485c82cc4_b.jpg&q=75"></div>
 
 
 ---
@@ -418,19 +418,19 @@ Pureverse聯合創辦人兼主席莊婉華表示，AI熱線旨在聆聽及陪伴
 
 近日不少資料外洩的機構，包括私家醫院等，業界代表林哲玄表示，醫生並非使用病人資料牟利，而是協助病人將重要的個人病歷資訊保存在診所，病人事隔多年後仍可以尋回當時對哪種藥物敏感。他指醫生不是IT專業人士，對資訊保安的知識有限，「你話唔夠，我都唔知點算」。他又提到，一間診所可能擁有過萬名病人資料，不可能在48小時通知所有當事人，若相關謹慎責任不予釐清，他直言「唔好用電腦，用返手寫囉」。
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55720980927_4d8697e5fc_b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>螢幕截圖 2026-12-22 上午9.46.13</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720980927_4d8697e5fc_b.jpg&q=75"></div><p align="center"><em>螢幕截圖 2026-12-22 上午9.46.13</em></p>
 
 林哲玄又提到當局對「切實可行」的理解令他「好驚」，不清楚「切實可行」是IT專家的水平或是一般人水平。舉例指作為醫生的他，進行大腸切除手術毫無難度，但「對你（私隱專員）嚟講唔係切實可行，但對我嚟講點解唔得啫，點解你唔識切條腸啫。」他除下耳機，並大力拍在枱面表達不滿。
 
 個人資料私隱專員鍾麗玲回應稱，「合理地切實可行」（reasonably practicable）有客觀標準，亦在《條例》列明。即一般人認為已經盡力，便已達到要求。至於收集資料的方法，她稱理解機構有需要，只要資料使者釐清政策，清楚說明為何要保留資料，已滿足法例的要求。
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55720980917_dd7296d5ce_b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>螢幕截圖 2026-12-22 上午9.45.41</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720980917_dd7296d5ce_b.jpg&q=75"></div><p align="center"><em>螢幕截圖 2026-12-22 上午9.45.41</em></p>
 
 邵家輝重提職安健針對僱主重罰 「等於叫佢結業」
 
 多名議員代表中小企表達強烈關注，代表批發及零售界的自由黨邵家輝以中電為例，指其營業額達880億元，一旦出事是否意味最高可罰88億，質疑合理性何在。他重提職安健修例，同樣建議重罰營業額10％，認為「等於叫佢結業」，對營商環境造成影響。
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55722363435_5c5a7605ab_b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>螢幕截圖 2026-12-22 上午10.13.17</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55722363435_5c5a7605ab_b.jpg&q=75"></div><p align="center"><em>螢幕截圖 2026-12-22 上午10.13.17</em></p>
 
 他又指近日「中招」的零售商向他反映，出事後曾要求外判供應商找出哪些資料外洩，但「搵咗一個星期都未能夠搵到」，難以滿足通報門檻。
 
@@ -488,7 +488,7 @@ Pureverse聯合創辦人兼主席莊婉華表示，AI熱線旨在聆聽及陪伴
 
 政府新聞處圖片
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55721016786_26bc804d2d_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55721016786_26bc804d2d_b.jpg&q=75"></div>
 
 李強、蔡奇及丁薛祥出席
 
@@ -504,7 +504,7 @@ Pureverse聯合創辦人兼主席莊婉華表示，AI熱線旨在聆聽及陪伴
 
 他又提到在宏福苑大火吸收的經驗，就是要排查各類風險隱患，做好治理工作。他透露習近平要求自己做好落實工作，包括認真做好改革和善後工作。
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55721016746_3a6ee8033a_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55721016746_3a6ee8033a_b.jpg&q=75"></div>
 
 被問是否意味連任 李家超未有正面回應
 
@@ -524,35 +524,35 @@ Pureverse聯合創辦人兼主席莊婉華表示，AI熱線旨在聆聽及陪伴
 
 （獨媒報導）坐落九龍城及樂富之間的「格仔山」（Checkerboard Hill），見證舊啟德機場歷史。該山名為九龍仔山，海拔高度約98米。斜坡上的紅白格源於1955年，當時舊啟德機場擴建跑道，山丘位於「13/31跑道」途經之處，當時「13跑道」的降落航道，須飛越「格仔山」並右轉47度對準跑道。當局將部分山邊削平並髹上紅白格，作為機師重要的目視導航標誌。啟德機場於1998年停用後，紅白格一度被灰色油漆及松樹遮蓋，直至2021年7月才重新髹上紅白格。
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55713829262_b1be609f62_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713829262_b1be609f62_b.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55713829557_b6e3c29fde_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713829557_b6e3c29fde_b.jpg&q=75"></div>
 
 該處能飽覽九龍甚至港島景色，吸引不少市民登上山頂平台，觀賞日落及夜景。不過「格仔山」上的平台，近月已變成「道德經碣石園」，引起熱議，認為道教與啟德機場的歷史不符。 地政總署網站顯示 ，該地面積1,030平方米，以短期租約形式批出予「省善真堂社會服務有限公司」，每月租金為8,170元，用作宗教用途，生效日期2025年3月3日，為期五年，期滿後可再續租。
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55714810926_c04b8bf2ac_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55714810926_c04b8bf2ac_b.jpg&q=75"></div>
 
 地政總署回覆《獨媒》查詢指，該地屬空置政府土地，載列於「可供短期使用的空置政府用地」名單上，供合資格非政府機構或社會企業申請作社區、機構或非牟利用途。在處理租約申請時，已按程序徵詢相關政策局及政府部門意見，並於2023年透過九龍城民政事務處進行地區諮詢，涵蓋地盤面積、擬議用途及批租年期等租約基本資料，期間並無收到反對意見。此外項目亦獲民青局支持，用途主要為「道德經碑林以弘揚道教文化」，承租機構可按租約條款及法例，自行擬訂及安排場地設計、布局及開放時間等運作細節。
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55720162206_311cb57fdc_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720162206_311cb57fdc_b.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55720574935_77a72d2045_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720574935_77a72d2045_b.jpg&q=75"></div>
 
 美國白麻石打造碣石
 
 《獨媒》記者12月中到訪碣石園，入口處設有一塊方形石碑，碑上刻有「道德經碣石園緣起與設計說明」，指《道德經》對非道教背景的社會大眾較為陌生，故省善真堂創建碣石園，以弘揚《道德經》的真義與智慧，讓不同宗教及信仰人士有機會接近經典。
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55720304393_e4c29586f3_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720304393_e4c29586f3_b.jpg&q=75"></div>
 
 園內豎立九塊碣石，簡介指碣石選用美國白麻石打造，高達1.4米，長度介乎3至5米之間，單件重量3至5噸，在運輸與安裝條件限制下，碣石須先分割3至5件構件，運抵現場後再組裝，石上摹刻著名書法家趙孟頫手書《道德經》，排佈如展開經卷。
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55715007874_7e74c6bfaa_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55715007874_7e74c6bfaa_b.jpg&q=75"></div>
 
 碣石園設有12個閉路電視，連同照明裝置皆使用太陽能發電短燈柱頂貼上「道德經知多少」的二維碼，遊客掃描後可問答遊戲，有機會獲獎。範圍內原有的巨石，園方稱按租約規定須禁止市民攀爬，故安裝兩幅人工智能鐫刻圖景的圍欄阻隔，包括老子出函谷關之「紫氣東來」，以及聖賢交往之「孔子問道」。
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55720303783_f703803b1e_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720303783_f703803b1e_b.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55720303803_ab878c5d3c_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720303803_ab878c5d3c_b.jpg&q=75"></div>
 
 市民讚地方乾淨安全 惟碣石形狀設計不佳
 
@@ -560,19 +560,19 @@ Pureverse聯合創辦人兼主席莊婉華表示，AI熱線旨在聆聽及陪伴
 
 不過他坦言碑石設計「核突」，笑著反問記者「你覺得咁嘅形狀、有字嘅石碑似咩？」又稱如果碣石改為雲形狀會更美觀。
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55720368109_f1874f8b17_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720368109_f1874f8b17_b.jpg&q=75"></div>
 
 年輕時的郭先生亦常到「格仔山」，憶述當時山頂為一片草地，「我哋成日夏天暑假嚟，四圍成座山玩，捉嗰啲蜻蜓、蟬、草蜢咁樣，兜好大個圈，下邊模範村咁咪走嚟走去，有山又有水」，山邊有一個「識轉雷達」，並指向白田邨。他稱飛機會從該方向駛入，經過「格仔山」再轉彎修正降落，距離之近，恍似伸手便能觸摸飛機，當年吸引不少市民上山「睇飛機」。
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55720161881_4665d42512_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720161881_4665d42512_b.jpg&q=75"></div>
 
 說著當年回憶，郭先生感嘆見證九龍仔變遷，笑言「講真我鍾意細個嗰時（格仔山）多啲」，但認為年代各有不同，舊事舊物無可避免消失。
 
 中五生梁同學趁學校假期，慕名前來「格仔山」觀光。他指園內環境尚算舒適，「我就唔係好清楚點解（格仔山）同道德經有關，不過幾有趣嘅，突然間有個碑刻咗啲字。」「唔係話以前係飛機場，就一定永遠都要同飛機相關嘅。」
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55719194777_36a9b944b3_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55719194777_36a9b944b3_b.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55720367699_13e902e262_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720367699_13e902e262_b.jpg&q=75"></div>
 
 省善真堂指目的為宣揚道教
 
@@ -598,7 +598,7 @@ Pureverse聯合創辦人兼主席莊婉華表示，AI熱線旨在聆聽及陪伴
 
 鄧飛（資料圖片）
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/53832545809_5ba62512b6_b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>鄧飛</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F53832545809_5ba62512b6_b.jpg&q=75"></div><p align="center"><em>鄧飛</em></p>
 
 被問到內地考場要求考生進場前要除下眼鏡作檢查，鄧飛就稱「暫時未去到咁樣嘅一步」，指考評局監考人員現時假若有懷疑，有權檢查考生眼鏡。
 
@@ -634,7 +634,7 @@ Pureverse聯合創辦人兼主席莊婉華表示，AI熱線旨在聆聽及陪伴
 
 Eric 表示，如果想了解他，與其跟他聊天一小時，還不如看他演出一小時。
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55720301284_9b11d3e8be_c.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720301284_9b11d3e8be_c.jpg&q=75"></div>
 
 Eric 喜愛爵士樂可即興表達。他解釋，音樂很多時候都講求「彈得啱」，但在爵士樂裏，同一首歌由不同人、甚至只是抱不同心情去彈，都可以不一樣。只要樂手之間有共同認知便可以在基礎上合奏，一起自由創作：「嗰種即興嘅感覺好符合我個人個性格，即係比較 free 少少，比較唔需要畀啲嘢框住咗。」
 
@@ -650,7 +650,7 @@ Eric 認為一個地方的聲音與城市特質息息相關。在香港成長、
 
 他坦言偏好荷蘭及北京爵士樂較含蓄的風格，亦與國內樂手在音樂上溝通得很好，但身處異地時，卻總是感到格格不入。除了語言不同，他亦不習慣內地「飲啤酒食烤串」的交際應酬。雖然音樂上的交流令他很滿足，卻難有交心好友。他直言就算能「一落機場就即刻轉到（講普通話）」，跟着說「牛逼」，但感覺像逢場作戲：「你始終你都係戲子⋯⋯唔係 from your heart 囉」。唯有回到香港用廣東話溝通才最舒服：「我攞支咪講嘢可以搞吓 gag ，喺大陸我點搞 gag 呀？普通話都講得唔係話⋯⋯（好地道）」更直言：「我擁抱香港粗口，擁抱香港嘢，擁抱香港文化，擁抱香港女仔！」隨即又笑着改口：「即係擁抱成個地方嘅 community 呀！」
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55720508940_b14fa315c3_c.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720508940_b14fa315c3_c.jpg&q=75"></div>
 
 重編經典廣東歌 望拉近與觀眾距離
 
@@ -664,7 +664,7 @@ Eric 認為同行在普及入門層面已做得很好，但要真正培養出一
 
 即使 Eric 自覺暫未被香港的主流聽眾理解，仍決定要在香港發展，望以自身經歷，為香港帶來新的聲音：「我依家嘅睇法就係我擁抱呢一種獨特，亦都希望帶住呢種獨特去⋯⋯我唔話改變啦，起碼可以影響到更加多香港人對 jazz guitar 嘅睇法。」長遠，他亦希望可慢慢擴闊大家對結他的想像，讓大家知道結他不一定只有像「Guitar Hero」一樣的炫技演出，或只附屬於樂隊的伴奏，而是可以像鋼琴一樣，能自己撐起整場演出的獨奏樂器。
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55719128767_d7cc8e30be_c.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55719128767_d7cc8e30be_c.jpg&q=75"></div>
 
 《莊軒偉爵士結他獨奏》 場次：1月17日 4:00pm 地點：香港藝穗會奶庫 票價：$250 購票： https://www.art-mate.net/doc/102628
 
@@ -672,9 +672,9 @@ Eric 認為同行在普及入門層面已做得很好，但要真正培養出一
 
 記者：Iris Wong
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55720508975_59b9884e3f_c.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720508975_59b9884e3f_c.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55719129122_a3648f6ed4_c.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55719129122_a3648f6ed4_c.jpg&q=75"></div>
 
 
 ---

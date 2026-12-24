@@ -1,12 +1,24 @@
+### HKJC rescues horses stranded in riding school closure
+
+*2026-12-24 15:24*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882702_5_20261224152824.jpg&q=75"></div>
+
+The Jockey Club is taking over ownership of Doodle (pictured) and providing temporary stabling for Elmo. Screenshot courtesy of International Riding Centre's website
+
+The Hong Kong Jockey Club said on Thursday it would step in to safeguard the welfare of Elmo (Ah Mo) and Doodle, two horses still left stranded as a result of the International Riding Centre going out of business, despite neither being former racehorses. The club said it has been closely monitoring the situation since being notified of the closure of the privately operated riding school, taken in several of its horses and ponies, providing veterinary assistance and actively working with "relevant parties" to secure suitable arrangements for the horses. Owners and the centre operator should be responsible for making appropriate arrangements for the horses, it stressed, while pointing out that options that it had proposed for the future care of the remaining horses had been declined by the school's operator. Given the urgency of the situation, the club has decided to take ownership of Doodle and provide temporary accommodation and appropriate care for Elmo, while his new owner secures long-term stabling arrangements.
+
+
+---
 ### 21 injured in Singapore expressway rampage
 
 *2026-12-24 14:54*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882709_1_20261224133122.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882709_1_20261224133122.jpg&q=75"></div>
 
 Emergency responders attend to commuters hit by the coach during its rampage through Singapore's expressway. Photo: Xinhua
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882709_2_20261224133122.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882709_2_20261224133122.jpg&q=75"></div>
 
 Traffic is brought to a halt on one of the expressways in the wake of the rampage by the bus driver. Photo: Xinhua
 
@@ -18,7 +30,7 @@ Singapore police fatally shot a driver who ploughed his employer's empty bus int
 
 *2026-12-24 12:57｜Aaron Tam*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882707_1_20261224125730.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882707_1_20261224125730.jpg&q=75"></div>
 
 The truce between China and the US was due to expire on January 10. File photo: AFP
 
@@ -30,7 +42,7 @@ China and the United States have agreed to extend their trade truce by six month
 
 *2026-12-24 12:47*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882705_1_20261224124712.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882705_1_20261224124712.jpg&q=75"></div>
 
 The suspects, aged between 31 and 57, were arrested across five separate cases. File photo: RTHK
 
@@ -42,7 +54,7 @@ Customs officers arrested seven people and seized around 1,124 suspected control
 
 *2026-12-24 12:35｜Robert Yeap*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882698_1_20261224120340.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882698_1_20261224120340.jpg&q=75"></div>
 
 The number of newborns has remained at eight million despite a decline in births in recent years. File photo courtesy of Xinhua
 
@@ -54,7 +66,7 @@ China has granted childcare subsidies to more than 29 million people across the 
 
 *2026-12-24 12:31*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882700_1_20261224123100.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882700_1_20261224123100.jpg&q=75"></div>
 
 Long queues were seen at the West Kowloon High-Speed Rail Station as people headed out of Hong Kong for the Christmas break. Photo: RTHK
 
@@ -66,7 +78,7 @@ Visitors from the mainland are heading to Hong Kong on Christmas Eve to soak up 
 
 *2026-12-24 12:24*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882704_1_20261224122422.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882704_1_20261224122422.jpg&q=75"></div>
 
 Following a review of the incident, Ocean Park has said it has decided to adopt more prudent criteria for suspending rides. File photo: RTHK
 
@@ -80,7 +92,7 @@ Ocean Park Tower will resume operations on Thursday after a technical investigat
 
 South Korea's supreme court on Thursday upheld an appeals court ruling ordering SK Group chairman Chey Tae-won to p...
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882694_1_20261224113233.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882694_1_20261224113233.jpg&q=75"></div>
 
 Chey Tae-won has said, through his lawyer, that he will pay his ex the US$706 million ordered by the courts. File photo: Reuters
 
@@ -94,7 +106,7 @@ South Korea's supreme court on Thursday upheld an appeals court ruling ordering 
 
 Malaysia's King Sultan Ibrahim said on Thursday that he has ordered ministers and deputy ministers who reportedly r...
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882691_1_20261224111201.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882691_1_20261224111201.jpg&q=75"></div>
 
 Umno leaders announce their decision to leave the ruling coalition at a press conference in Kuala Lumpur. File photo: Reuters
 
@@ -106,7 +118,7 @@ Malaysia's King Sultan Ibrahim said on Thursday that he has ordered ministers an
 
 *2026-12-24 11:02*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882689_1_20261224110238.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882689_1_20261224110238.jpg&q=75"></div>
 
 Lawmaker Bill Tang says the licensing regime is expected to encourage the industry to be more cautious. File photo: AFP
 
@@ -118,7 +130,7 @@ Bringing claw machine and pachinko-style shops under a licensing regime is a key
 
 *2026-12-24 10:44*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882687_1_20261224102821.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882687_1_20261224102821.jpg&q=75"></div>
 
 The Hang Seng Index started trading down 81 points, or 0.36 percent, at 22,512 on Thursday. File photo: Reuters
 
@@ -130,7 +142,7 @@ Asian stocks were mixed on Christmas Eve with the extension of a US-China trade 
 
 *2026-12-24 09:21｜Altis Wong*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882675_1_20261224091414.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882675_1_20261224091414.jpg&q=75"></div>
 
 Rescue operations and medical treatment are underway at the site of the explosion. Photo: Xinhua
 
@@ -142,7 +154,7 @@ Five workers were reported missing and one was slightly injured after an explosi
 
 *2026-12-24 07:59*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882668_1_20261224075937.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882668_1_20261224075937.jpg&q=75"></div>
 
 Catherine Pollard will oversee the UN for the next two months, as the deadlocked body tries to find a successor to Antonio Guterres. Photo: Reuters
 
@@ -154,11 +166,11 @@ Guyanese diplomat Catherine Pollard was sworn in as the United Nations' interim 
 
 *2026-12-24 07:47*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882646_3_20261224075150.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882646_3_20261224075150.jpg&q=75"></div>
 
 Hezbollah supporters block the roads near the Beirut-Rafic Hariri International Airport, while travellers attempt to walk with their luggage. Photo: Reuters
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882646_1_20261224022457.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882646_1_20261224022457.jpg&q=75"></div>
 
 Militant group Hezbollah has denied any involvement in the torching of a Christmas tree in downtown Beirut. Photo: Reuters
 
@@ -174,7 +186,7 @@ Hezbollah supporters blocked roads across Beirut for hours on Wednesday, ramping
 
 Al Nassr's Cristiano Ronaldo converted a penalty as his side beat Al Ahli 3-1 to win the Saudi Super Cup on Wednesd...
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882659_1_20261224061741.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882659_1_20261224061741.jpg&q=75"></div>
 
 Cristiano Ronaldo is now just eight goals shy of 1,000 career goals. Photo: Reuters
 
@@ -186,7 +198,7 @@ Al Nassr's Cristiano Ronaldo converted a penalty as his side beat Al Ahli 3-1 to
 
 *2026-12-24 07:38*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882648_1_20261224034057.jpg?w=800&ssl=1&quality=60"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882648_1_20261224034057.jpg&q=35"></div>
 
 Two buses were struck by an avalanche of rocks and mud in southeastern Peru. Photo: Reuters
 
@@ -200,7 +212,7 @@ The death toll from a mud-and-rock avalanche on a road in southeastern Peru rose
 
 Myanmar's military-backed leader, Min Aung Hlaing, said on Wednesday that the country's military will stop all...
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882647_1_20261224031927.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882647_1_20261224031927.jpg&q=75"></div>
 
 Min Aung Hlaing said the truce would allow Christian communities to "celebrate joyfully with peace of mind and body." Photo: Reuters
 
@@ -214,7 +226,7 @@ Myanmar's military-backed leader, Min Aung Hlaing, said on Wednesday that the co
 
 *2026-12-24 07:27*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882665_1_20261224072745.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882665_1_20261224072745.jpg&q=75"></div>
 
 Russia had launched missiles and drones against Ukraine targets hours before the Christmas ceasefire began. Photo: Reuters
 
@@ -230,7 +242,7 @@ A rare and fragile Christmas truce between Russia and Ukraine took hold late on 
 
 Elon Musk's SpaceX acknowledged for the first time on Wednesday that it had imposed speed limits on Ukraine's...
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882652_2_20261224072010.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882652_2_20261224072010.jpg&q=75"></div>
 
 SpaceX said Ukraine had misused its commercial internet service for unauthorised drone warfare. File photo: Reuters
 
@@ -242,7 +254,7 @@ Elon Musk's SpaceX acknowledged for the first time on Wednesday that it had impo
 
 *2026-12-24 07:00*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882645_1_20261224014011.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882645_1_20261224014011.jpg&q=75"></div>
 
 Sheikh Hasina was sentenced to death in absentia for crimes against humanity over a crackdown on students during an uprising in 2024. File photo: Reuters
 
@@ -254,7 +266,7 @@ Fugitive Bangladeshi former prime minister Sheikh Hasina will return home from e
 
 *2026-12-24 06:57*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882644_1_20261224005627.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882644_1_20261224005627.jpg&q=75"></div>
 
 The two-round election will take place on April 11 and 25, to avoid clashing with the May 1 Labour Day holiday. File photo: Reuters
 
@@ -268,7 +280,7 @@ France will hold its presidential election a week earlier than planned, the Elys
 
 The US Federal Reserve's preferred inflation gauge remained at close to a three-year high in November, official dat...
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882637_1_20261223234435.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882637_1_20261223234435.jpg&q=75"></div>
 
 The US Federal Reserve's rate-hiking cycle looks set to continue, with inflation still way above its two percent target. File photo: Reuters
 
@@ -282,7 +294,7 @@ The US Federal Reserve's preferred inflation gauge remained at close to a three-
 
 Wall Street's main indexes ended higher on Wednesday, fuelled by gains in chipmakers led by Nvidia, but the market...
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882656_2_20261224064824.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882656_2_20261224064824.jpg&q=75"></div>
 
 All three major indices on Wall Street gained on Wednesday, as hopes rose for a year-end rally. File photo: Reuters
 
@@ -294,7 +306,7 @@ Wall Street's main indexes ended higher on Wednesday, fuelled by gains in chipma
 
 *2026-12-24 06:35*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882661_1_20261224063508.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882661_1_20261224063508.jpg&q=75"></div>
 
 The Trump administration announced the six-month extension of the Busan trade agreement just over a week after Presidents Xi Jinping and Donald Trump met on the sidelines of the G20 summit. File photo: Reuters
 
@@ -306,7 +318,7 @@ The United States and China have agreed to another extension of a trade truce, f
 
 *2026-12-23 22:24*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882634_1_20261223222426.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882634_1_20261223222426.jpg&q=75"></div>
 
 Caritas says the new hotline is not meant to replace social workers. Photo: RTHK
 
@@ -318,7 +330,7 @@ Caritas has launched a round-the-clock hotline that uses artificial intelligence
 
 *2026-12-23 21:35*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882631_1_20261223224212.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882631_1_20261223224212.jpg&q=75"></div>
 
 Assistant district commander Lo Chi-lik says the skeletal remains are believed to belong to a missing man. Photo: RTHK
 
@@ -342,11 +354,11 @@ Evening News on TV32 - Dec 23
 
 Hong Kong’s religious leaders have raised concerns over the rapid advancement of artificial intelligence (AI) in t...
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882610_1_20261223172913.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882610_1_20261223172913.jpg&q=75"></div>
 
 Cardinal Stephen Chow says human education must never be replaced by AI. Photo courtesy of Hong Kong Catholic Social Communications Office
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882610_2_20261223172913.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882610_2_20261223172913.jpg&q=75"></div>
 
 The Archbishop of the Hong Kong Anglican Church, Andrew Chan, says AI developments are testing what people can trust. Photo courtesy of Hong Kong Sheng Kung Hui
 
@@ -358,7 +370,7 @@ Hong Kong’s religious leaders have raised concerns over the rapid advancement 
 
 *2026-12-23 19:06*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882616_1_20261223190637.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882616_1_20261223190637.jpg&q=75"></div>
 
 Police urge members of the public to use public transportation during the festive season. Photo: RTHK
 
@@ -382,7 +394,7 @@ Hong Kong’s first astronaut Lai Ka-ying on Wednesday said she had met the expe
 
 *2026-12-23 17:29*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882615_1_20261223172921.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882615_1_20261223172921.jpg&q=75"></div>
 
 While many Asian markets fell on Wednesday, the Hang Seng Index bucked that trend to finish 1.6 percent higher. File photo: RTHK
 
@@ -396,7 +408,7 @@ Hong Kong stocks their extended gains amid thin holiday trade on Wednesday as in
 
 Hong Kong’s flagship carrier Cathay Pacific announced on Wednesday that it would reduce fuel surcharges across muc...
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882602_1_20261223170020.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882602_1_20261223170020.jpg&q=75"></div>
 
 Cathay Pacific says fuel surcharges will be cut by up to 18 percent starting from next Friday. File photo: RTHK
 
@@ -408,7 +420,7 @@ Hong Kong’s flagship carrier Cathay Pacific announced on Wednesday that it wou
 
 *2026-12-23 15:59*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882595_1_20261223155921.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882595_1_20261223155921.jpg&q=75"></div>
 
 Senator Vicente "Tito" Sotto gestures after his confirmation to become Vice President of Philippines, replacing Sara Duterte following her conviction. Photo: Reuters
 
@@ -420,7 +432,7 @@ The Philippine Senate and House of Representatives on Wednesday confirmed Presid
 
 *2026-12-23 15:26｜Tony Sabine*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882592_1_20261223152629.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882592_1_20261223152629.jpg&q=75"></div>
 
 Beijing says it fined two Japanese firms for illegally exporting large quantities of a critical mineral. File photo: Xinhua
 
@@ -432,7 +444,7 @@ The Ministry of Commerce on Wednesday said that two Japanese-invested firms in C
 
 *2026-12-23 15:07*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882585_1_20261223150751.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882585_1_20261223150751.jpg&q=75"></div>
 
 Police say the worker was certified dead at the construction site. File photo: RTHK
 
@@ -452,7 +464,7 @@ Total arrivals and departures at various land boundary control points during the
 
 *2026-12-23 12:46*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882572_1_20261223124642.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882572_1_20261223124642.jpg&q=75"></div>
 
 The CHP is urging parents who have not yet vaccinated their children to ensure they get their flu jabs. File photo: RTHK
 
@@ -472,7 +484,7 @@ The government has proposed amending the law to bring prize games with gambling 
 
 *2026-12-23 12:12*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882565_1_20261223115713.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882565_1_20261223115713.jpg&q=75"></div>
 
 The Department of Health warned that unregistered pharmaceutical products offer no guarantee of safety, quality or efficacy. Photo courtesy of Information Services Department
 
@@ -484,7 +496,7 @@ Health officials have seized a range of suspected unregistered pharmaceutical pr
 
 *2026-12-23 11:21*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882563_1_20261223111912.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882563_1_20261223111912.jpg&q=75"></div>
 
 Workers attend to a Keisei Oshiage Line train that derailed near Keisei-Hikifune Station in Tokyo. Photo: Reuters
 
@@ -498,7 +510,7 @@ A train derailed in Tokyo on Wednesday, local media said, with rescue workers he
 
 Yemen's Houthi rebels said on Tuesday that a strike killed at least 19 people and wounded dozens at an impoverished...
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882514_1_20261223024515.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882514_1_20261223024515.jpg&q=75"></div>
 
 Young Yemenis wait outside a hospital where some of the dead and wounded were taken. Photo: Reuters
 
@@ -510,7 +522,7 @@ Yemen's Houthi rebels said on Tuesday that a strike killed at least 19 people an
 
 *2026-12-23 11:08*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882562_1_20261223110839.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882562_1_20261223110839.jpg&q=75"></div>
 
 The HSI opened almost one percent higher despite overnight losses on Wall Street. File photo: RTHK
 
@@ -530,7 +542,7 @@ Iconic tough-guy Hollywood actor and director Clint Eastwood has died at the age
 
 *2026-12-23 10:02*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882551_1_20261223094333.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882551_1_20261223094333.jpg&q=75"></div>
 
 China and the European Union both hit out at the proposed US curbs on chip exports. File photo: Reuters
 
@@ -542,7 +554,7 @@ US President Donald Trump said on Tuesday he was still deciding whether to veto 
 
 *2026-12-23 08:15*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882540_1_20261223081545.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882540_1_20261223081545.jpg&q=75"></div>
 
 Donald Trump met with Gadi Eisenkot for the first time at his Mar-a-Lago resort. Photo: Reuters
 
@@ -554,7 +566,7 @@ US President Donald Trump said Tuesday after meeting Israel's new prime minister
 
 *2026-12-23 07:52*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882517_3_20261223075616.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882517_3_20261223075616.jpg&q=75"></div>
 
 US weather forecasters are predicting major storms across large parts of the country for the second time in a month. Photo: AFP
 
@@ -566,7 +578,7 @@ US airlines promised on Tuesday to waive change fees across major travel markets
 
 *2026-12-23 07:48*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882530_1_20261223071558.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882530_1_20261223071558.jpg&q=75"></div>
 
 Rubiales stepped down from his position after global outcry and was fined 10,800 euros in the initial court case. File photo: Reuters
 
@@ -578,7 +590,7 @@ The Spanish Supreme Court confirmed on Tuesday the conviction of former head of 
 
 *2026-12-23 07:45*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882529_1_20261223070942.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882529_1_20261223070942.jpg&q=75"></div>
 
 NBA commissioner Adam Silver praised the Lauries' ties to Las Vegas and their commitment to building a basketball-specific arena. File photo: Reuters
 
@@ -590,7 +602,7 @@ NBA owners on Tuesday accepted a reported US$13 billion bid from a group led by 
 
 *2026-12-23 07:43*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882535_1_20261223074344.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882535_1_20261223074344.jpg&q=75"></div>
 
 Democrats have vowed to probe the proposed sale, calling it "blatant corrupt self-dealing". Photo: Reuters
 
@@ -602,22 +614,8 @@ US President Donald Trump announced on Tuesday that his administration had agree
 
 *2026-12-23 07:34*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882533_1_20261223073431.jpg?w=800&ssl=1&quality=20"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882533_1_20261223073431.jpg&q=15"></div>
 
 A police officer inspects an interprovincial bus swept away by a mudslide in San Gaban, Peru. Photo: handout via AFP
 
 At least 23 people have died in a mudslide that swept away several vehicles on a road through the Peruvian Andes, the second such disaster in the country in five days, the government said on Tuesday. The most recent mudslide occurred in the town of San Gaban in the Puno region on Monday night, following heavy rains that authorities have linked to the El Nino ocean warming phenomenon. Local media broadcast footage of crushed, overturned vehicles lying in a riverbed filled with rocks and mud, while injured people, covered in mud, received care at a nearby health centre. "23 people have lost their lives," said Marco Vinelli, head of the National Commission for El Nino Risk Management, during a press conference, adding that rescuers were searching for survivors. Five of the dead are children, Transport Minister Angello Tangherlini said, adding that 120 people were injured. Tangherlini told state-run TV Peru that the mudslide was "huge" and that heavy rain falling in San Gaban, in the foothills of the Andes, was hindering rescue efforts. The disaster comes five days after a landslide buried dozens of homes on a hillside in the central city of Huancavelica, killing 25 people. Authorities did not specifically link that landslide to El Nino. In the most recent incident, a torrent of rocks and debris engulfed several vehicles travelling on a highway and swept them into a river, the government said. According to local media, more than 200 metres of the highway connecting Peru and Brazil collapsed. Traffic on the road was suspended, the transport ministry confirmed. According to the National Institute of Civil Defense, two buses carrying dozens of passengers were among the vehicles hit by the landslide. Antonio Escobar, mayor of San Gaban, where the disaster occurred, told the Andina news agency that some survivors escaped by smashing the bus windows. Others were swept away by the river's current. Parts of Peru are experiencing the usual rainy season, which runs from November to April. But others, including the arid northern coast, have been battered by the most intense El Nino on record, which has caused deadly floods. The National Service of Meteorology and Hydrology has issued an alert for moderate to heavy rainfall in the central and southern highlands until Wednesday. In neighbouring Bolivia, 35 miners were trapped in a gold mine north of La Paz following deadly flash floods also linked to El Nino. Deputy Minister of Civil Defense Roberto Rivero said that emergency workers were racing to "save the lives of these 35 trapped miners" in Mapiri, about 300 kilometres from La Paz, Bolivia's political capital. Rivero added that six people had died in towns across the region as a result of the floods. (AFP)
-
-
----
-### Japan could become target over military buildup: DPRK
-
-*2026-12-23 07:22*
-
-The Democratic People's Republic of Korea has slammed Tokyo's new security strategy as a "reckless"...
-
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882532_1_20261223072222.jpg?w=800&ssl=1&quality=75"></div>
-
-The DPRK warned that Japan could become a target if it persists in escalating military tensions in the region. File photo: KCNA via AFP
-
-The Democratic People's Republic of Korea has slammed Tokyo's new security strategy as a "reckless" military buildup and warned that it could make Japan a target, the country's state news agency reported on Wednesday. "As regards Japan's reckless military moves, the DPRK has already warned that it can not but inevitably set the areas, where long-range attack weapons... are deployed, as important targets of the strategic weapon systems of the DPRK," a Foreign Ministry spokesperson was quoted as saying by the KCNA news agency. The statement continued: "If Japan, a war criminal state, persists in realising anachronistic daydream and escalating military tension in the region, failing to understand the objective reality and changed situation, it will be an inevitable result that the whole archipelago would be set as a target of the DPRK." The statement comes days after Japan announced it was overhauling its national security strategy and had approved sharp increases to the defence budget due to a "strong sense of crisis". The plan aims to boost Japan's ability to fight in a prolonged conflict at a time of growing frictions in the region. Tokyo also pledged to consider acquiring nuclear-powered submarines, with a decision expected by March 2028. Japan has been beefing up defence spending and security cooperation in Asia in response to frostier ties with Beijing, as well as other countries such as the DPRK and Russia. It has also been deploying missile launchers to outer islands and easing rules on weapons exports, as Tokyo gradually sheds its traditional pacifist stance that limited the use of force purely for self-defence within its territory. Addressing Japan's new security strategy the spokesperson said: "Japan's dangerous attempt for reinvasion was clearly revealed again at a time when the impudent moves of the neo-militarist forces to turn Japan into a major military giant are causing great concern in the region." (AFP)

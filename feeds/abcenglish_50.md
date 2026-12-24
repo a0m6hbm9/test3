@@ -1,3 +1,13 @@
+### Nullarbor travellers treated to RFDS plane landing on highway
+
+*2026-12-24 07:30｜Charlotte Martin and Isabella Kelly*
+
+Travellers on the Eyre Highway were able to witness an RFDS plane landing as wet weather conditions caused the plane to make a diversion.
+
+標籤：Regional Communities、Emergency Care
+
+
+---
 ### World Cup timeslot too late for young Diamonds fans
 
 *2026-12-24 06:44｜Brittany Carter*
@@ -18,7 +28,7 @@ NT Police have confirmed more people are sleeping rough in the Darwin CBD, as bu
 ---
 ### Shoppers flock for seafood, last-minute presents on Christmas Eve
 
-*2026-12-24 06:03｜Jake Sturmer*
+*2026-12-24 06:03｜Jake Sturmer, Grace Atta, and Jasmine Hughes*
 
 Amidst the retail chaos triggered by the hack of Woolworths, collapse of David Jones and rising interest rates, Australians are racing to pick up their last-minute prawns and presents.
 
@@ -233,13 +243,3 @@ Sassy and sardonic, documentary filmmaker John Wilson's The History of Concrete 
 The Victorian government's much-anticipated youth justice law changes have passed, but efforts from the Greens, Labor and One Nation have delayed multiple bills the Coalition had hoped to pass before Christmas.
 
 標籤：State and Territory Parliament、Laws
-
-
----
-### Photos show how close historic Waverley Mills came to disaster
-
-*2026-12-24 00:39｜Daniel Miller*
-
-Firefighters managed to contain a massive blaze to outbuildings at Tasmania's 152-year-old Waverley Mills, preserving the production facility and main building.
-
-標籤：Bushfires、Fires

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://world.kbs.co.kr/chinese/index.htm</id>
   <title>KBS World 韓國廣播公司中文新聞</title>
-  <updated>2026-12-24T15:14:12+00:00</updated>
+  <updated>2026-12-24T15:48:30+00:00</updated>
   <author>
     <name>KBS World 韓國廣播公司中文新聞</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fworld.kbs.co.kr.ico</icon>
   <subtitle>KBS World 韓國廣播公司中文新聞 自動轉載 ─ 授權：版權屬韓國廣播公司（KBS）及公眾</subtitle>
+  <entry>
+    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91661]]></id>
+    <title>韩国大法院裁定SK集团会长崔泰源向卢素英支付9440亿韩元分割款</title>
+    <updated>2026-12-24T15:48:30+00:00</updated>
+    <content type="html"><![CDATA[<p>韩国国际广播电台报道：韩国大法院裁定SK集团会长崔泰源向美术馆“蝴蝶艺术中心”馆长卢素英支付9440亿韩元分割款。 24日上午，大法院驳回崔泰源就其与卢素英之间的财产分割诉讼提出的重审上诉，维持原判。距离崔泰源与卢素英的财产分割诉讼启动已过去9年，而距离今年7月作出发回重审后的判 ...
+</p>]]></content>
+    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91661"/>
+    <summary>韩国国际广播电台报道：韩国大法院裁定SK集团会长崔泰源向美术馆“蝴蝶艺术中心”馆长卢素英支付9440亿韩元分割款。 24日上午，大法院驳回崔泰源就其与卢素英之间的财产分割诉讼提出的重审上诉，维持原判。距离崔泰源与卢素英的财产分割诉讼启动已过去9年，而距离今年7月作出发回重审后的判 ...</summary>
+    <published>2026-12-24T15:48:30+00:00</published>
+  </entry>
   <entry>
     <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91660]]></id>
     <title>韩国宪法裁判所推翻大法院终审判决 决定发回重审</title>
@@ -101,16 +111,6 @@
     <published>2026-12-24T09:23:53+00:00</published>
   </entry>
   <entry>
-    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91651]]></id>
-    <title>12月23日主要外汇牌价和韩国综合股价指数</title>
-    <updated>2026-12-24T04:00:38.503993+00:00</updated>
-    <content type="html"><![CDATA[<p>韩国国际广播电台报道：顾客现钞买入价，1美元兑韩币的汇率是1比1362.12, 1元人民币兑韩币的汇率是1比209.62；顾客现钞卖出价，1美元兑韩币的汇率是1比1315.28，1元人民币兑韩币的汇率是1比189.66。12月23日韩国综合股价指数（KOSPI）以5223.44点 ...
-</p>]]></content>
-    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91651"/>
-    <summary>韩国国际广播电台报道：顾客现钞买入价，1美元兑韩币的汇率是1比1362.12, 1元人民币兑韩币的汇率是1比209.62；顾客现钞卖出价，1美元兑韩币的汇率是1比1315.28，1元人民币兑韩币的汇率是1比189.66。12月23日韩国综合股价指数（KOSPI）以5223.44点 ...</summary>
-    <published>2026-12-23T17:21:18+00:00</published>
-  </entry>
-  <entry>
     <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91600]]></id>
     <title>民调：李在明支持率降至31% 三周内下滑10个百分点</title>
     <updated>2026-12-24T04:00:38.503993+00:00</updated>
@@ -149,5 +149,15 @@
     <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91646"/>
     <summary>韩国国际广播电台报道：北韩指责日本修订“安保三文件”是新的战争战略和再次入侵企图，并威胁称，如果日本继续加强军事力量，整个日本可能成为攻击目标。 朝中社23日报道称，外务省发言人对记者关于日本修订安保战略的提问作出了上述回应。 该发言人就最近日本修订“安保三文件”表示，这 ...</summary>
     <published>2026-12-23T14:19:44+00:00</published>
+  </entry>
+  <entry>
+    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91651]]></id>
+    <title>12月23日主要外汇牌价和韩国综合股价指数</title>
+    <updated>2026-12-24T04:00:38.503993+00:00</updated>
+    <content type="html"><![CDATA[<p>韩国国际广播电台报道：顾客现钞买入价，1美元兑韩币的汇率是1比1362.12, 1元人民币兑韩币的汇率是1比209.62；顾客现钞卖出价，1美元兑韩币的汇率是1比1315.28，1元人民币兑韩币的汇率是1比189.66。12月23日韩国综合股价指数（KOSPI）以5223.44点 ...
+</p>]]></content>
+    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91651"/>
+    <summary>韩国国际广播电台报道：顾客现钞买入价，1美元兑韩币的汇率是1比1362.12, 1元人民币兑韩币的汇率是1比209.62；顾客现钞卖出价，1美元兑韩币的汇率是1比1315.28，1元人民币兑韩币的汇率是1比189.66。12月23日韩国综合股价指数（KOSPI）以5223.44点 ...</summary>
+    <published>2026-12-23T17:21:18+00:00</published>
   </entry>
 </feed>
