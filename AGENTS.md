@@ -190,15 +190,16 @@ python3 -m unittest discover -s code/tests -v  # 回歸測試（喺 code/tests/�
   blogger `clipboard.jpeg` 係唔同上傳檔名撞名（md5 唔同），唔好用 basename 去重。
   `clean_article_html` 嘅 identity 去重已有回歸測試（`code/tests/test_production.py`，15 測試）。
 
-## 廣告政策（2026-12-10 用戶確認：顯示真廣告，多謝來源）
+## 廣告政策（2026-12-10 用戶確認：顯示真廣告 → 2026-12-22 用戶定版：廣告一律剔除）
 
-- 來源網站／媒體嘅真廣告要顯示喺 feed 入面（多謝佢哋嘅工作），分類做 `ad`
-  嘅內容**保留並搬去文章末尾**（署名尾註之前），加 `AD_DIVIDER`
-  「廣告說明：以下廣告由來源網站提供。Ads below are served by the source website.」
-  分隔。唔好改做剔除；`code/tests/test_production.py` 有 `AdShownTests` 鎖實呢個行為。
-- `junk`（logo、debug、cookie consent、追蹤圖等唔屬於文章內容嘅樣板）照剔，
-  唔好同真廣告混為一談。跨文章去重對 ad 有豁免（`classify != "ad"` 先計 crossdup），
-  唔好改。
+- **2026-12-22 用戶定版**：廣告／推廣唔屬於文章內容，一律剔除。`classify` 只回
+  `junk`／`keep`；`AD_TEXT`／`AD_IMG` 規則而家回 `junk`，`AD_DIVIDER_RE` 只剩
+  舊 feed 兼容（`clean_feeds` 清走分隔線同之後區塊）；`build_feed` 唔再生成廣告分隔線。
+  `code/tests/test_production.py` 有 `AdRemovedTests` 鎖實新行為。
+- 舊政策（2026-12-10 至 2026-12-21，歷史）：真廣告分類做 `ad`、保留並搬文末加
+  `AD_DIVIDER`；該政策已取消，唔好還原。
+- `junk`（logo、debug、cookie consent、追蹤圖等唔屬於文章內容嘅樣板）照剔。
+  跨文章去重而家冇 ad 豁免（廣告已按 junk 規則先剔走）。
 - `code/scan_blocked_urls.py`（braveblock）掃**全部 URL**（XML＋MD，圖片＋非圖片）：
   圖片只盤點報告、**永遠唔剔**（顯示真廣告）；`--apply` 只過濾非圖片 URL
   （正文連結解包保留文字、裸網址變主機名），原文連結永遠唔郁。
@@ -559,3 +560,42 @@ python3 -m unittest discover -s code/tests -v  # 回歸測試（喺 code/tests/�
 - `_gen.py` 文件字串同 README（雙語）／AGENTS 同步更新，82 個生成腳本已 regen
   （只改 docstring）。測試 239 個 OK（新增候選鏈順序、wsrv+DDG 第二、
   i0.wp.com 第三、DDG 直連第四測試）。
+
+## 全量清理非文章區塊（2026-12-24 追加）
+
+- 用戶要求全量清除 82 個源（`_50`／`_50_hd`／`_100`／`_100_hd` 同 MD）唔屬於文章內容／
+  上下文嘅區塊：相關新聞、站方樣板、頁尾、導航、推廣、殘留 placeholder、廣告；
+  XML／MD 兩邊一致。全部規則喺共用 `feed_clean.py`（XML／生成）同 `clean_feeds.py`
+  （MD 遷移）兩邊同步實作。
+- 通用規則：`_trim_related_tail` 認 exact markers（相關報道／相關報導／相关阅读／
+  延伸閱讀／`★`／`☆` 前綴／heading prefix），容許同一 `<p>` marker 後黐標題文字；
+  有非 junk substantive 正文（≥20 字＋句末標點）就只剔 marker 段，否則位置
+  ≥15% 就由 marker 剪尾。跨文章標題比對高精確度規則全域生效；形態式標題群／圖卡群
+  剪尾只限 `_TAIL_TRIM_SLUGS`；`_STRONG_TAIL_SLUGS = {"mygopen", "hakkanews"}`。
+- 逐源精準規則：`twreporter` 文末 `-w400`／`-mobile` 圖卡群（≥2 張連 `<em>` 標題／
+  摘要整群剪，尾端 orphan 卡圖跳過）；`unescozh` `small_fixed`＋`<em>` 雜誌 rail、
+  文末組織樣板段／`更多信息：`／rights declaration／WhatsApp 段剪走（聯絡資料保留）；
+  `rtinews` `listimg/.../small` 卡群同尾相關標題剪走（`listimg/.../LIST` 正文主圖保留）；
+  `rcichinese` 有 `adaptation en chinois par` 由署名行起切，冇署名就用
+  `tail_duplicate_texts`（跨文重複 ≥30 字、有篇 ≥0.9 尾／有篇 <0.85 中段、排除
+  `照片：` credit）只喺尾部 occurrence 剔，summary 同步清；
+  `hkcitycreation` `相關報道：` 行有正文後續只剔 marker、冇正文位置 ≥15% 剪尾；
+  `rthken` `_{3,}` 底線殘留清理；`vietnampictorial` `（完）` 保留句子剪之後卡群，
+  冇 `（完）` 用跨文標題／尾端連續 `IMG+<em>` 卡群剪（`_trim_vietnampictorial_related`
+  同 MD `_trim_md_vietnam_cards`）；`nhandan` 文末摘要←標題←日期←縮圖卡剪走；
+  `abcchinese` 文末英文 topic 尾列剪走。
+- `clean_feeds._trim_md_tail`：非 `_TAIL_TRIM_SLUGS`／非 strong slug 遇到跨文相關標題
+  就即刻由該標題剪，唔好再向上掃前面正文圖（`<em>` 圖說）而吞圖（hkcitycreation
+  entry 79 實證：5 張正文圖要保留）。
+- `clean_feeds._clean_article_lines` 廣告說明偵測修正：只有純廣告說明行（可帶 ⚠️／
+  粗體／引用符號，≤180 字）先觸發 `_ad_tail` 截尾；Jina 全頁噪聲將廣告說明黐入正文
+  長行（matsunews 50／100 實證）只剔該行，唔可以截走後面正文（原本 5 篇變空殼被 drop）。
+- 必須保留（唔好誤刪）：8world AI 摘要標籤、bbcsimp／bbcchinese 翻譯聲明、redants
+  列點正文、cna 編輯署名、圖說／案件編號、sggp 餐廳地址、`tfc` `原文：`、`rri` 作者
+  日期署名、`nhkenglish` 作者署名、照片來源 credit、`kazinform` `Фото:`、`uza`
+  `每周摘要`、`hakkanews` 參考資料連結、`abcchinese` 英文圖說、unescozh 聯絡資料。
+- 空殼策略：乾淨後 substance drop（XML／MD 一致）；`has_substance` 唔用同標題相同
+  summary 救援；MD `標籤：` metadata 必須保留。
+- 2026-12-24 驗證：測試 248 個 OK（新增 `FullCleanup20261224Tests` 8 個）；
+  全量 `clean_feeds.py` 656 檔跑完 0 警告；`validate_feeds.py` 328 XML／17866 篇
+  ALL OK；`audit_clean.py` 重複尾 block 只剩 5 個源 13 行正常正文（無樣板殘留）。

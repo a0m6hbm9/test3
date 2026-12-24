@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """清理已生成嘅 feeds/<slug>.md 同 feeds/<slug>.xml：剔除唔屬於文章嘅樣板／系統雜訊，
-廣告（如贊助呼籲、APP 下載、宣傳橫額）保留但一律搬到每篇文章末尾（出處署名尾註之前）。
+廣告／推廣／站方宣傳一律剔走（2026-12-22 用戶定版）。
 規則同 code/feed_clean.py 一套，同抓取腳本日後嘅輸出保持一致。
 
 用法：python code/clean_feeds.py [slug ...]     # 唔帶參數就清晒全部
@@ -12,10 +12,11 @@ import os
 import re
 import sys
 import xml.etree.ElementTree as ET
-from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
+from urllib.parse import parse_qsl, unquote, urlencode, urlsplit, urlunsplit
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from feed_clean import (  # noqa: E402
+    AD_DIVIDER_RE,
     atom_cdata_normalize,
     atomic_write_text,
     plaintext_html,
@@ -28,15 +29,28 @@ from feed_clean import (  # noqa: E402
     TEXT_CROSSDUP_MIN_RATIO,
     TEXT_CROSSDUP_SLUGS,
     TEXT_CROSSDUP_THRESHOLDS,
+    _TAIL_DATE_RE,
+    _STRONG_TAIL_SLUGS,
+    _TAIL_TRIM_SLUGS,
+    _RELATED_SENT_END_RE,
+    _TAIL_CONTENT_LINE_RE,
     _crossdup_threshold,
+    _is_strong_related_headline,
+    _is_tail_headline,
+    _is_twreporter_card_img,
+    is_related_marker,
     clean_article_html,
+    cleaned_content_has_substance,
     classify,
     clean_text_line,
     clean_title,
     crossdup_srcs,
     crossdup_texts,
     img_identity,
+    tail_duplicate_texts,
+    tail_duplicate_texts_lines,
     md_url_encode,
+    norm_title_key,
     real_src,
     repair_malformed_url,
     strip_legacy_photon,
@@ -117,7 +131,7 @@ def _crossdup_drop(slug, articles):
     threshold = _crossdup_threshold(slug, total, CROSSDUP_MIN_COUNT, CROSSDUP_MIN_RATIO)
     return frozenset(
         src for src, n in counts.items()
-        if n >= threshold and classify(slug, "img", src) != "ad"
+        if n >= threshold
     )
 
 
@@ -141,11 +155,509 @@ def _crossdup_texts(slug, articles):
     )
     return frozenset(
         text for text, n in counts.items()
-        if n >= threshold and classify(slug, "text", text) != "ad"
+        if n >= threshold
     )
 
 
-def _clean_article_lines(slug, lines, drop_srcs, drop_texts=frozenset()):
+_MD_RELATED_HEADING_RE = re.compile(
+    r"^(?:相關|相关|延伸|推薦|推荐)(?:閱讀|阅读|報道|报道|報導|报导|新聞|新闻|文章|內容|内容|連結|链接|推薦|推荐)\s*[:：]")
+_MD_ABC_EN_TOPIC_RE = re.compile(r"^[A-Za-z][A-Za-z0-9 &,'’/-]{2,80}$")
+_MD_NHANDAN_DATE_RE = re.compile(
+    r"^(?:19|20)\d{2}年\d{1,2}月\d{1,2}日\s*星期[一二三四五六日天]\s*\d{1,2}:\d{2}$")
+
+
+def _md_is_title_line(line):
+    return _title_text(line) is not None
+
+
+def _md_img_srcs(line):
+    srcs = re.findall(r'<img\b[^>]*\bsrc="([^"]+)"', line, re.I)
+    if not srcs:
+        m = re.search(r"!\[[^\]]*\]\((.+?)\)", line)
+        if m:
+            srcs = [m.group(1)]
+    return [html_mod.unescape(s.strip()) for s in srcs]
+
+
+def _md_image_only_part(line):
+    """拆 MD 一行圖片結構：回 (img_part, em_text_or_None, valid_bool)。
+
+    允許 `<div ...><img ...></div>` 或 `<div ...><img ...></div><p ...><em>標題</em></p>`；
+    任何額外文字都唔算純圖卡／內文圖行。
+    """
+    s = line.strip()
+    em_text = None
+    mm = re.search(r"<p\b[^>]*>\s*<em\b[^>]*>(.*?)</em>\s*</p>\s*$", s, re.S | re.I)
+    if mm:
+        em_text = " ".join(re.sub(r"<[^>]+>", "", html_mod.unescape(mm.group(1))).split())
+        s = s[: mm.start()].strip()
+    if not s:
+        return None, em_text, False
+    srcs = _md_img_srcs(s)
+    if not srcs:
+        return None, em_text, False
+    bare = re.sub(r"<img\b[^>]*>", "", s, flags=re.I)
+    bare = re.sub(r"</?(?:div|p)\b[^>]*>", "", bare, flags=re.I).strip()
+    if bare:
+        return None, em_text, False
+    return srcs, em_text, True
+
+
+def _md_is_em_only_line(line):
+    m = re.fullmatch(r"\s*<p\b[^>]*>\s*<em\b[^>]*>(.*?)</em>\s*</p>\s*", line, re.S | re.I)
+    if not m:
+        return None
+    return " ".join(re.sub(r"<[^>]+>", "", html_mod.unescape(m.group(1))).split())
+
+
+def _md_substance_stats(lines):
+    texts = []
+    has_img = False
+    for i, line in enumerate(lines):
+        s = line.strip()
+        if not s or s == "---":
+            continue
+        if i == 0 and _title_text(s) is not None:
+            continue
+        if s.startswith("![") or "<img" in s:
+            has_img = True
+        if META_LINE_RE.match(s) or re.match(r"^標籤\s*[:：]", s):
+            continue
+        if s.startswith("<"):
+            t = " ".join(html_mod.unescape(re.sub(r"<[^>]+>", " ", s)).split())
+            if t:
+                texts.append(t)
+        elif not s.startswith("!["):
+            texts.append(clean_text_line(s))
+    return has_img, len(" ".join(texts))
+
+
+def _md_block_indices(lines):
+    return [i for i, ln in enumerate(lines) if ln.strip()]
+
+
+def _trim_md_twreporter_cards(lines):
+    idxs = _md_block_indices(lines)
+    if len(idxs) < 3:
+        return lines
+    infos = []
+    for i in idxs:
+        srcs, em, ok = _md_image_only_part(lines[i])
+        if ok and any(_is_twreporter_card_img(src) for src in srcs):
+            infos.append(("img", em))
+        elif ok:
+            infos.append(("otherimg", em))
+        else:
+            em_only = _md_is_em_only_line(lines[i])
+            if em_only is not None:
+                infos.append(("em", em_only))
+            else:
+                infos.append(("text", lines[i]))
+    k = len(idxs) - 1
+    # 尾端純卡圖（冇標題／有短標題但冇摘要，junk 文字已被移除）先跳過（同 XML 一致）
+    while k >= 1:
+        if infos[k][0] == "img" and (not infos[k][1] or len(infos[k][1]) <= 60):
+            k -= 1
+        else:
+            break
+    cards = []
+    while k >= 1:
+        if infos[k][0] != "text":
+            break
+        text = clean_text_line(lines[idxs[k]])
+        if len(text) < 15:
+            break
+        j = k - 1
+        if infos[j][0] == "em":
+            if len(infos[j][1]) > 60:
+                break
+            j -= 1
+            if j < 0:
+                break
+        if infos[j][0] != "img":
+            break
+        if infos[j][1] is not None and len(infos[j][1]) > 60:
+            break
+        cards.append(j)
+        k = j - 1
+    if len(cards) >= 2:
+        head = lines[: idxs[cards[-1]]]
+        while head and not head[-1].strip():
+            head.pop()
+        has_img, ntext = _md_substance_stats(head)
+        if ntext >= 20 or has_img:
+            return head
+    return lines
+
+
+def _trim_md_unescozh_cards(lines):
+    idxs = _md_block_indices(lines)
+    if len(idxs) < 2:
+        return lines
+    i = len(idxs) - 1
+    allowed = 0
+    earliest = None
+    img_count = 0
+    while i >= 0:
+        line = lines[idxs[i]]
+        em_only = _md_is_em_only_line(line)
+        if em_only is not None:
+            if len(em_only) <= 120:
+                allowed += 1
+                earliest = idxs[i]
+                i -= 1
+                continue
+            break
+        srcs, em, ok = _md_image_only_part(line)
+        if ok and srcs:
+            if all("small_fixed" in unquote(src) for src in srcs):
+                allowed += 1
+                earliest = idxs[i]
+                img_count += 1
+                i -= 1
+                continue
+            break
+        break
+    if allowed >= 2 and img_count >= 1:
+        head = lines[:earliest]
+        while head and not head[-1].strip():
+            head.pop()
+        has_img, ntext = _md_substance_stats(head)
+        if ntext >= 20 or has_img:
+            return head
+    return lines
+
+
+def _trim_md_rtinews_tail(lines):
+    cut = None
+    for i, line in enumerate(lines):
+        if "<img" not in line and not line.strip().startswith("!["):
+            continue
+        dec = unquote(html_mod.unescape(line))
+        if "/listimg/" in dec and "/small/" in dec:
+            cut = i
+            break
+    if cut is not None:
+        head = lines[:cut]
+        while head and not head[-1].strip():
+            head.pop()
+        has_img, ntext = _md_substance_stats(head)
+        if ntext >= 20 or has_img:
+            lines = head
+    # 文末短相關標題列（無句號）亦剪走
+    end = len(lines)
+    while end > 0:
+        s = lines[end - 1].strip()
+        if not s:
+            end -= 1
+            continue
+        if s == "---":
+            end -= 1
+            continue
+        if s.startswith("<") or s.startswith("![") or s.startswith(">"):
+            break
+        t = clean_text_line(s)
+        if _is_tail_headline(t) and len(t) <= 60:
+            end -= 1
+            continue
+        break
+    if end < len(lines):
+        head = lines[:end]
+        while head and not head[-1].strip():
+            head.pop()
+        has_img, ntext = _md_substance_stats(head)
+        if ntext >= 20 or has_img:
+            lines = head
+    return lines
+
+
+def _md_has_substantive_after(lines, idx, slug, end):
+    for j in range(idx + 1, end):
+        s = lines[j].strip()
+        if not s or s == "---":
+            continue
+        if s.startswith(("<", "![", "> ")) or _title_text(s) is not None:
+            continue
+        if META_LINE_RE.match(s) or re.match(r"^標籤\s*[:：]", s):
+            continue
+        t = clean_text_line(s)
+        if not t or classify(slug, "text", t) == "junk":
+            continue
+        if len(t) >= 20 and _RELATED_SENT_END_RE.search(t):
+            return True
+    return False
+
+
+def _collapse_md_blanks(lines):
+    out = []
+    prev_blank = False
+    for line in lines:
+        blank = not line.strip()
+        if blank and prev_blank:
+            continue
+        out.append(line)
+        prev_blank = blank
+    while out and not out[-1].strip():
+        out.pop()
+    return out
+
+
+def _trim_md_vietnam_cards(lines, all_titles=frozenset()):
+    """越南畫報 MD 文末連續「圖＋em 標題」相關卡群（≥2 張，含短標題如「越南河粉」）整群剪走。"""
+    title_keys = {norm_title_key(t) for t in all_titles if norm_title_key(t)}
+    card_idxs = []
+    k = len(lines) - 1
+    while k >= 0:
+        s = lines[k].strip()
+        if not s:
+            k -= 1
+            continue
+        srcs, em, ok = _md_image_only_part(s)
+        if ok and srcs and em:
+            card_idxs.append(k)
+            k -= 1
+            continue
+        break
+    if len(card_idxs) < 2:
+        return lines
+    # 至少一張標題似相關新聞標題或同其他文章標題吻合，避免誤剪普通圖說
+    def _looks(i):
+        _s, em, _ok = _md_image_only_part(lines[i])
+        if not em:
+            return False
+        return _is_tail_headline(em) or norm_title_key(em) in title_keys
+    if not any(_looks(i) for i in card_idxs):
+        return lines
+    head = lines[: min(card_idxs)]
+    while head and not head[-1].strip():
+        head.pop()
+    has_img, ntext = _md_substance_stats(head)
+    if ntext >= 20 or has_img:
+        return head
+    return lines
+
+
+def _trim_md_slug_specific(lines, slug, own_title="", all_titles=frozenset()):
+    """MD 逐源尾部修正：同 feed_clean XML 側對齊。"""
+    if slug == "rcichinese":
+        for i, line in enumerate(lines):
+            if "adaptation en chinois par" in line.lower():
+                lines = lines[:i]
+                break
+    if slug == "bacninhnews":
+        for i, line in enumerate(lines):
+            if "（完）" in line:
+                lines = lines[: i + 1]
+                break
+    if slug == "vietnampictorial":
+        lines = _trim_md_vietnam_cards(lines, all_titles)
+        for i in range(len(lines) - 1, -1, -1):
+            line = lines[i]
+            if "（完）" in line or "(完)" in line:
+                lines = lines[: i + 1]
+                break
+        else:
+            keys = {norm_title_key(t) for t in all_titles if norm_title_key(t)}
+            own_key = norm_title_key(own_title)
+            if own_key:
+                keys.discard(own_key)
+            if keys:
+                start = 1 if lines and _title_text(lines[0]) is not None else 0
+                for i in range(start, len(lines)):
+                    s_line = lines[i].strip()
+                    if not s_line or s_line.startswith(("<", "![", "標籤", ">")):
+                        continue
+                    if norm_title_key(clean_text_line(s_line)) not in keys:
+                        continue
+                    substantive = 0
+                    for l2 in lines[i + 1:]:
+                        t2 = l2.strip()
+                        if not t2 or t2 == "---" or t2.startswith(("<", "![", "標籤", ">")):
+                            continue
+                        t2c = clean_text_line(t2)
+                        if len(t2c) >= 15 and _RELATED_SENT_END_RE.search(t2c):
+                            substantive += 1
+                            if substantive > 1:
+                                break
+                    if substantive <= 1:
+                        lines = lines[:i]
+                        while lines and not lines[-1].strip():
+                            lines.pop()
+                        break
+    if slug == "twreporter":
+        lines = _trim_md_twreporter_cards(lines)
+    if slug == "unescozh":
+        lines = _trim_md_unescozh_cards(lines)
+    if slug == "rtinews":
+        lines = _trim_md_rtinews_tail(lines)
+    if slug == "rthken":
+        lines = [re.sub(r"[ \t]*_{3,}[ \t]*$", "", ln) for ln in lines]
+    if slug == "nhandan":
+        # 文末相關卡：摘要句（有句號）← 相關標題 ← 日期行 ← 縮圖
+        idxs = [i for i, ln in enumerate(lines) if ln.strip()]
+        if len(idxs) >= 3:
+            last, prev, prev2 = idxs[-1], idxs[-2], idxs[-3]
+            _last_t = clean_text_line(lines[last])
+            _ti_t = clean_text_line(lines[prev])
+            _dt_t = clean_text_line(lines[prev2])
+            if (len(_last_t) >= 20 and _last_t.rstrip().endswith(("。", "！", "？"))
+                    and _is_tail_headline(_ti_t) and _MD_NHANDAN_DATE_RE.match(_dt_t)):
+                cut = prev2
+                if len(idxs) >= 4:
+                    p3 = idxs[-4]
+                    p3s = lines[p3].strip()
+                    if p3s.startswith('<div align="center"><img') or p3s.startswith("!["):
+                        cut = p3
+                lines = lines[:cut]
+    # 相關新聞／延伸閱讀類 marker（同 feed_clean _trim_related_tail 一致）：
+    # 有實質正文之後就只剔 marker 行；冇正文而且位置 ≥15% 就由 marker 剪尾。
+    marker_idxs = []
+    for i, line in enumerate(lines):
+        s = line.strip()
+        if not s or s == "---":
+            continue
+        if s.startswith(("<", "![", "> ", "#")) or META_LINE_RE.match(s):
+            continue
+        if _title_text(s) is not None:
+            continue
+        t = clean_text_line(s)
+        if t and is_related_marker(t, slug):
+            marker_idxs.append(i)
+    if marker_idxs:
+        cut = len(lines)
+        removals = set()
+        for i in reversed(marker_idxs):
+            if i >= cut:
+                continue
+            if _md_has_substantive_after(lines, i, slug, cut):
+                removals.add(i)
+            elif i >= len(lines) * 0.15:
+                cut = i
+        if cut < len(lines) or removals:
+            kept = [ln for i, ln in enumerate(lines[:cut]) if i not in removals]
+            lines = _collapse_md_blanks(kept)
+    # 荷蘭／英文 topic tag 尾列（ABC 中文）
+    if slug == "abcchinese":
+        for i in range(len(lines) - 1, -1, -1):
+            _s = lines[i].strip()
+            if not _s:
+                continue
+            if "<" in _s or _s.startswith("!"):
+                break
+            if _MD_ABC_EN_TOPIC_RE.match(clean_text_line(_s)):
+                lines = lines[:i]
+                continue
+            break
+    return lines
+
+
+def _trim_md_tail(lines, own_title, all_titles, slug=""):
+    """MD 版文末非文章區塊清理：相關標題群／圖卡群／日期列（同 XML 版同一判斷）。"""
+    lines = _trim_md_slug_specific(list(lines), slug, own_title, all_titles)
+    title_keys = {norm_title_key(t) for t in all_titles if norm_title_key(t)}
+    own_key = norm_title_key(own_title)
+    if own_key:
+        title_keys.add(own_key)
+    start = 1 if lines and _title_text(lines[0]) is not None else 0
+    cut = len(lines)
+    matched = False
+    matched_cut = None
+    strong_cut = None
+    strong_h = 0
+    text_h = 0
+    img_h = 0
+    dates = 0
+    for i in range(len(lines) - 1, start - 1, -1):
+        s = lines[i].strip()
+        if not s:
+            continue
+        if s == "---":
+            cut = i
+            continue
+        if "<img" in s:
+            alt = ""
+            _am = re.search(r'alt="([^"]*)"', s, re.I)
+            if _am:
+                alt = " ".join(html_mod.unescape(_am.group(1)).split())
+            _em = re.search(r"<em>(.*?)</em>", s, re.S)
+            cap = alt or (" ".join(re.sub(r"<[^>]+>", " ", _em.group(1)).split()) if _em else "")
+            key = norm_title_key(cap)
+            if key and key in title_keys:
+                matched = True
+                matched_cut = i
+                img_h += 1
+                cut = i
+                continue
+            if cap and _is_tail_headline(cap):
+                img_h += 1
+                cut = i
+                continue
+            if not cap:
+                if text_h:
+                    img_h += 1
+                    cut = i
+                continue
+            break
+        text = clean_text_line(s)
+        if not text:
+            cut = i
+            continue
+        if _TAIL_CONTENT_LINE_RE.match(text):
+            break
+        key = norm_title_key(text)
+        if slug in _STRONG_TAIL_SLUGS and _is_strong_related_headline(text):
+            strong_h += 1
+            strong_cut = i
+            cut = i
+            continue
+        if key and key in title_keys:
+            matched = True
+            matched_cut = i
+            cut = i
+            if slug in _TAIL_TRIM_SLUGS or slug in _STRONG_TAIL_SLUGS:
+                continue
+            # 非剪尾群 slug（實證 hkcitycreation）：跨文章相關標題就係剪尾起點，
+            # 唔好再向上掃前面正文圖片（有 <em> 圖說）而吞圖
+            break
+        if _TAIL_DATE_RE.match(text):
+            dates += 1
+            cut = i
+            continue
+        if _is_tail_headline(text):
+            text_h += 1
+            cut = i
+            continue
+        if (text_h or img_h or dates) and 8 <= len(text) <= 70 and "。" not in text:
+            text_h += 1
+            cut = i
+            continue
+        break
+    if cut >= len(lines):
+        return lines
+    if slug in _STRONG_TAIL_SLUGS and strong_h >= 1:
+        cut_at = strong_cut
+    elif slug in _TAIL_TRIM_SLUGS and (
+            text_h >= 3 or (text_h >= 2 and img_h >= 1)
+            or (text_h >= 1 and img_h >= 1)
+            or img_h >= 3 or (text_h >= 1 and dates >= 1)
+            or (slug == "montsame" and text_h >= 1)):
+        cut_at = cut
+    elif matched and matched_cut is not None:
+        cut_at = cut if (text_h or img_h or strong_h or dates) else matched_cut
+    else:
+        return lines
+    head = lines[:cut_at]
+    while head and not head[-1].strip():
+        head.pop()
+    body_text = " ".join(clean_text_line(x) for x in head[start:])
+    if len(body_text) < 20 and not any("<img" in x for x in head[start:]):
+        return lines
+    return head
+
+
+def _clean_article_lines(slug, lines, drop_srcs, drop_texts=frozenset(), all_titles=frozenset(),
+                         drop_tail_texts=frozenset()):
+    own_title = _title_text(lines[0]) if lines and _title_text(lines[0]) is not None else ""
     attr_idx = None
     for i, line in enumerate(lines):
         if ATTR_LINE_RE.match(line):
@@ -155,14 +667,31 @@ def _clean_article_lines(slug, lines, drop_srcs, drop_texts=frozenset()):
     body = lines[:body_end]
     tail = lines[body_end:]
     out = []
-    ads = []
     _pending_tags = None
+    _ad_tail = False
+    _text_seen = 0
     seen_img_ids = set()
     seen_alts = set()        # 同一篇文章唔重複 alt 文字（2026-12-16 用戶要求）
     seen_caption_texts = set()
-    for line in body:
+    for _line_idx, line in enumerate(body):
         if not line.strip():
             out.append(line)
+            continue
+        if AD_DIVIDER_RE.search(line):
+            # 只有純廣告說明行（可帶 ⚠️／粗體／引用符號）先當文末廣告分界；
+            # 癡埋正文嘅全頁噪聲行（Jina，matsunews 2026-12-24 實證）只剔該行，唔可以截走後面正文
+            _st = line.strip().lstrip("*> ").strip()
+            _is_pure = len(_st) <= 180 and bool(
+                _st.startswith(("⚠️", "廣告說明"))
+                or re.match(r"^\*+⚠️?\s*廣告說明", _st))
+            if _is_pure:
+                _ad_tail = True
+            continue
+        if _ad_tail:
+            # 舊 feed 分隔線之後全部係廣告／推廣；只保留文末標籤 metadata
+            _st = line.strip()
+            if _st.startswith("標籤："):
+                _pending_tags = _st
             continue
         if line.startswith(IMAGE_LINE_PREFIX) or "<img" in line:
             _caption = None
@@ -173,7 +702,7 @@ def _clean_article_lines(slug, lines, drop_srcs, drop_texts=frozenset()):
                 _orig_line = line
                 _src_raw = strip_legacy_photon(_hm.group(1).strip())
                 _alt = " ".join(html_mod.unescape(_hm.group(2) or "").split())
-                if _alt == "圖片":
+                if _alt == "圖片" or (_alt and classify(slug, "text", _alt) == "junk"):
                     _alt = ""
                 _dup_alt = False
                 if _alt and _alt.casefold() in seen_alts:
@@ -189,10 +718,22 @@ def _clean_article_lines(slug, lines, drop_srcs, drop_texts=frozenset()):
                             + '<p align="center"><em>' + html_mod.escape(_alt) + "</em></p>")
                 else:
                     # 無 alt 或重複 alt：不輸出可見圖說（首次已顯示過，或本身無 alt）
-                    # 若原行已帶 <p align="center"><em> 圖說且非重複 alt（冪等重跑首次），保留之。
+                    # 若原行已帶 <p align="center"><em> 圖說且非重複 alt（冪等重跑首次），保留之
+                    # （junk 圖說如檔名 P1082963 同 XML 側一樣剔走）
                     if not _dup_alt and '<p align="center"><em>' in _orig_line:
-                        line = ('<div align="center"><img src="' + _enc + '"></div>'
-                                + _orig_line[_orig_line.index('<p align="center"><em>'):])
+                        _cap_idx = _orig_line.index('<p align="center"><em>')
+                        _cap_part = _orig_line[_cap_idx:]
+                        _capm = re.search(r"<em>([^<]*)</em>", _cap_part)
+                        _capt = " ".join(_capm.group(1).split()) if _capm else ""
+                        if _capt and classify(slug, "text", _capt) == "junk":
+                            line = '<div align="center"><img src="' + _enc + '"></div>'
+                        elif _capt and _capt.casefold() in seen_caption_texts:
+                            line = '<div align="center"><img src="' + _enc + '"></div>'
+                        else:
+                            line = ('<div align="center"><img src="' + _enc + '"></div>'
+                                    + _cap_part)
+                            if _capt:
+                                seen_caption_texts.add(_capt.casefold())
                     else:
                         line = '<div align="center"><img src="' + _enc + '"></div>'
                 src = real_src(_src_raw)
@@ -203,14 +744,12 @@ def _clean_article_lines(slug, lines, drop_srcs, drop_texts=frozenset()):
                 verdict = classify(slug, "img", _src_raw) if src else "keep"
                 if src and (verdict == "junk" or src in drop_srcs):
                     continue
-                if verdict == "ad":
-                    if line not in ads:
-                        ads.append(line)
-                    continue
             else:
                 m = IMG_LINE_RE.match(line)
                 if m:
                     _alt = "" if m.group(1) == "圖片" else " ".join(m.group(1).split())
+                    if _alt and classify(slug, "text", _alt) == "junk":
+                        _alt = ""
                     if _alt and _alt.casefold() in seen_alts:
                         _alt = ""
                     elif _alt:
@@ -233,22 +772,35 @@ def _clean_article_lines(slug, lines, drop_srcs, drop_texts=frozenset()):
                     verdict = classify(slug, "img", _md_src) if src else "keep"
                     if src and (verdict == "junk" or src in drop_srcs):
                         continue
-                    if verdict == "ad":
-                        if line not in ads:
-                            ads.append(line)
-                        continue
             if _kept_alt_key:
                 seen_alts.add(_kept_alt_key)
             out.append(line)
         else:
             stripped = line.strip()
+            if re.match(r"^標籤\s*[:：]", stripped):
+                # 我們生成嘅 MD 標籤 metadata 必須保留（global junk 有 ^標籤 規則，要先行捕獲）
+                _pending_tags = stripped
+                continue
+            if slug == "rthkch":
+                stripped = re.sub(r"\s*編輯[:：]\s*\S{1,12}\s*$", "", stripped).rstrip()
+                line = stripped
+            if slug == "sbscantonese":
+                _nh = re.sub(r"\s+(?:#[^\s#]+(?:\s+|$))+$", "", stripped).rstrip()
+                if _nh != stripped:
+                    line = _nh
+                    stripped = _nh
             _tt = _title_text(stripped)
             if _tt is not None:
                 out.append("### " + _clean_t(slug, _tt))
                 continue
+            if not stripped:
+                continue
             if stripped.startswith(_CAPTION_PREFIX):
                 _capm = re.search(r"<em>([^<]*)</em>", stripped)
-                _capkey = " ".join(_capm.group(1).split()).casefold() if _capm else ""
+                _capt = " ".join(_capm.group(1).split()) if _capm else ""
+                _capkey = _capt.casefold()
+                if _capt and classify(slug, "text", _capt) == "junk":
+                    continue  # junk 圖說（檔名等）同 XML 側一致剔走
                 if _capkey and _capkey in seen_caption_texts:
                     continue  # 同一圖說喺同文重複出現，只留首次
                 if _capkey:
@@ -270,15 +822,20 @@ def _clean_article_lines(slug, lines, drop_srcs, drop_texts=frozenset()):
                     out.append(fixed if fixed != stripped else line)
                 continue
             fixed = clean_text_line(line)
+            if slug == "sbscantonese":
+                fixed = re.sub(r"\s+(?:#[^\s#]+(?:\s+|$))+$", "", fixed).rstrip()
             if not fixed:
                 continue
             text = fixed
             verdict = classify(slug, "text", text)
             if verdict == "junk" or (drop_texts and text in drop_texts):
                 continue
-            if verdict == "ad":
-                if text not in ads:
-                    ads.append(text)
+            if (drop_tail_texts and " ".join(text.split()) in drop_tail_texts
+                    and _line_idx >= len(body) * 0.9):
+                continue
+            # 正文開頭同標題逐字相同＝標題重複（Jina 全頁轉換源常見）
+            _text_seen += 1
+            if _text_seen <= 2 and own_title and norm_title_key(text) == norm_title_key(own_title):
                 continue
             out.append(fixed)
     cleaned = []
@@ -292,10 +849,10 @@ def _clean_article_lines(slug, lines, drop_srcs, drop_texts=frozenset()):
     while cleaned and not cleaned[-1].strip():
         cleaned.pop()
     result = cleaned
-    if ads:
-        result = result + [""]
-        for ad in ads:
-            result = result + [ad, ""]
+    if _ad_tail:
+        while result and result[-1].strip() in ("", "---"):
+            result.pop()
+    result = _trim_md_tail(result, own_title, all_titles, slug)
     result = result + [""]
     if _pending_tags:
         result = result + [_pending_tags, ""]
@@ -352,7 +909,7 @@ def _article_link(lines):
 
 def _article_has_substance(lines):
     # 同 template _has_substance 對齊：正文文字合共 >=20 字、或有圖片。
-    # lines[0] 係標題（### 新制／## 舊制）；跳過 meta 行（*...*）、空行、--- 分隔，原文出處尾註起唔計
+    # lines[0] 係標題（### 新制／## 舊制）；跳過 meta 行（*...*）、標籤 metadata、空行，原文出處尾註起唔計
     texts = []
     has_img = False
     for line in lines[1:]:
@@ -361,12 +918,16 @@ def _article_has_substance(lines):
             continue
         if ATTR_LINE_RE.match(s):
             break
-        if META_LINE_RE.match(s):
+        if META_LINE_RE.match(s) or re.match(r"^標籤\s*[:：]", s):
             continue
         if s.startswith("![") or "<img" in s:
             has_img = True
             continue
-        texts.append(s)
+        if "<" in s:
+            s = re.sub(r"<[^>]+>", " ", s)
+            s = " ".join(html_mod.unescape(s).split())
+        if s:
+            texts.append(s)
     return has_img or len(" ".join(texts)) >= 20
 
 
@@ -470,13 +1031,24 @@ def _clean_markdown(slug, path):
     if cur is not None:
         articles.append(cur)
     articles = _drop_bad_articles(articles)
+    all_titles = [_title_text(a["lines"][0]) for a in articles if a["lines"]]
     drop_srcs = _crossdup_drop(slug, articles) if slug in CROSSDUP_SLUGS else frozenset()
     drop_texts = _crossdup_texts(slug, articles) if slug in TEXT_CROSSDUP_SLUGS else frozenset()
+    drop_tail_texts = tail_duplicate_texts_lines(slug, [a["lines"] for a in articles])
     out = list(header)
+    _cleaned_dropped = 0
     for art in articles:
-        out.extend(_clean_article_lines(
-            slug, [_fix_meta(l) for l in art["lines"]], drop_srcs, drop_texts
-        ))
+        _cleaned_lines = _clean_article_lines(
+            slug, [_fix_meta(l) for l in art["lines"]], drop_srcs, drop_texts,
+            all_titles=all_titles, drop_tail_texts=drop_tail_texts,
+        )
+        # 清理後空殼（樣板／廣告剔走後冇內容）同步剔走，同 XML 側一致
+        if not _article_has_substance(_cleaned_lines):
+            _cleaned_dropped += 1
+            continue
+        out.extend(_cleaned_lines)
+    if _cleaned_dropped:
+        print(f"  dropped {_cleaned_dropped} empty articles after clean")
     new_text = "\n".join(out).rstrip() + "\n"
     changed = new_text != text
     if changed:
@@ -514,6 +1086,65 @@ def _visible_texts_of(html_text):
     return texts
 
 
+def _block_raw_content(block):
+    for pat in (r"<content:encoded>(.*?)</content:encoded>",
+                r"<content\b[^>]*>(.*?)</content\s*>"):
+        m = re.search(pat, block, re.S | re.I)
+        if m:
+            text = m.group(1).strip()
+            cdata = re.match(r"^<!\[CDATA\[(.*)\]\]>$", text, re.S)
+            if cdata:
+                text = cdata.group(1).replace("]]]]><![CDATA[>", "]]>")
+            else:
+                text = html_mod.unescape(text)
+            return text
+    return ""
+
+
+def _block_plain_title(block):
+    m = re.search(r"<title>(.*?)</title>", block, re.S | re.I)
+    if not m:
+        return ""
+    raw = m.group(1).strip()
+    cdata = re.match(r"^<!\[CDATA\[(.*)\]\]>$", raw, re.S)
+    if cdata:
+        raw = cdata.group(1).replace("]]]]><![CDATA[>", "]]>")
+    else:
+        raw = html_mod.unescape(raw)
+    return unescape_text_deep(raw).strip()
+
+
+def _drop_bad_cleaned_items(raw, slug):
+    """清理後再篩：剔走清理後已無實質內容（空殼）嘅 item／entry。"""
+    seen = set()
+    out = []
+    pos = 0
+    dropped = 0
+    for m in ITEM_BLOCK_RE.finditer(raw):
+        block = m.group(0)
+        link_m = ITEM_LINK_RE.search(block) or ATOM_LINK_RE.search(block)
+        link = html_mod.unescape(link_m.group(1).strip()) if link_m else ""
+        content = _block_raw_content(block)
+        title = _block_plain_title(block)
+        ok = cleaned_content_has_substance(slug, content, title)
+        if link and link in seen:
+            ok = False
+        if ok:
+            if link:
+                seen.add(link)
+            out.append(raw[pos:m.start()])
+            out.append(block)
+            pos = m.end()
+        else:
+            dropped += 1
+            out.append(raw[pos:m.start()])
+            pos = m.end()
+    out.append(raw[pos:])
+    if dropped:
+        print(f"  dropped {dropped} empty/duplicate XML items after clean")
+    return "".join(out)
+
+
 def _clean_rss(slug, path):
     with open(path, encoding="utf-8") as handle:
         raw = handle.read()
@@ -536,12 +1167,24 @@ def _clean_rss(slug, path):
         return m.group(1) + "\0CLEAN%d\0" % (len(items_html) - 1) + m.group(3)
 
     raw = _clean_item_titles(_drop_bad_items(raw), slug)
+    item_titles = []
+    for _im in ITEM_BLOCK_RE.finditer(raw):
+        _tm = re.search(r"<title>(.*?)</title>", _im.group(0), re.S)
+        _t = _tm.group(1) if _tm else ""
+        _cd = re.match(r"^\s*<!\[CDATA\[(.*)\]\]>\s*$", _t, re.S)
+        if _cd:
+            _t = _cd.group(1).replace("]]]]><![CDATA[>", "]]>")
+        else:
+            _t = html_mod.unescape(_t)
+        item_titles.append(unescape_text_deep(_t).strip())
+    all_titles = frozenset(item_titles)
     raw = (CONTENT_RE if "<content:encoded>" in raw else ATOM_CONTENT_RE).sub(_grab, raw)
     # 舊 Photon 直連（i3.wp.com，已停用）還原做原圖 URL
     items_html = [strip_legacy_photon_in_html(h) for h in items_html]
     pseudo_items = [{"content_html": h} for h in items_html]
     drop_srcs = crossdup_srcs(slug, pseudo_items)
     drop_texts = crossdup_texts(slug, pseudo_items)
+    drop_tail_texts = tail_duplicate_texts(slug, items_html)
 
     # 跨區塊可見文本：收集 content + description + summary 裡的純文本／圖說，
     # 供跨區塊 alt 去重（inmediahk 等源：<content> 有 <p><em>圖說</em></p>，
@@ -565,6 +1208,8 @@ def _clean_rss(slug, path):
             clean_article_html(
                 slug, items_html[idx], drop_srcs=drop_srcs, drop_texts=drop_texts,
                 extra_visible_texts=_all_visible,
+                title=item_titles[idx] if idx < len(item_titles) else "",
+                all_titles=all_titles, drop_tail_texts=drop_tail_texts,
             )
         )
         if items_cdata[idx]:
@@ -579,18 +1224,25 @@ def _clean_rss(slug, path):
         inner = m.group(2)
         cdata = re.match(r"^\s*<!\[CDATA\[(.*)\]\]>\s*$", inner, re.S)
         if not cdata:
+            plain = unescape_text_deep(html_mod.unescape(inner))
+            if " ".join(plain.split()) in drop_tail_texts:
+                return ""
             return m.group(0)
         text = cdata.group(1).replace("]]]]><![CDATA[>", "]]>")
         if re.search(r"<(p|img|br|div|html|body)\b", text, re.I):
             cleaned = html_mod.escape(
                 clean_article_html(
                     slug, text, drop_srcs=drop_srcs, drop_texts=drop_texts,
-                    extra_visible_texts=_all_visible,
+                    extra_visible_texts=_all_visible, all_titles=all_titles,
+                    drop_tail_texts=drop_tail_texts,
                 ),
                 quote=False,
             )
         else:
-            cleaned = html_mod.escape(unescape_text_deep(html_mod.unescape(text)), quote=False)
+            plain = unescape_text_deep(html_mod.unescape(text))
+            if " ".join(plain.split()) in drop_tail_texts:
+                return ""
+            cleaned = html_mod.escape(plain, quote=False)
         return m.group(1) + cleaned + m.group(3)
 
     raw = re.sub(r"(<description>)(.*?)(</description>)", _clean_desc, raw, flags=re.S)
@@ -602,6 +1254,7 @@ def _clean_rss(slug, path):
     raw = raw.replace("\ufffd", "")
     # 剝除 <link>／<link href=...> 入面的追蹤參數（BBC at_* 等），避免重複 entry／id
     raw = _strip_links_tracking_params(raw)
+    raw = _drop_bad_cleaned_items(raw, slug)
     ET.fromstring(raw)
     atomic_write_text(path, raw)
     return True
@@ -644,9 +1297,21 @@ def _strip_links_tracking_params(raw):
     # Atom <link href="url" .../>
     raw = re.sub(r'<link\s+href="([^"]+)"',
                  lambda m: '<link href="' + _strip_link_tracking_params(m.group(1)) + '"', raw)
-    # Atom/RSS <id>url</id>（BBC id 入面亦帶 at_* 參數，可能包裝喺 CDATA 裡）
-    raw = re.sub(r"<id>(?:<!\[CDATA\[)?([^\]]*?)(?:\]\]>)?</id>",
-                 lambda m: "<id><![CDATA[" + _strip_link_tracking_params(m.group(1)) + "]]></id>", raw)
+    # Atom/RSS <id>url</id>（BBC id 入面亦帶 at_* 參數，可能包裝喺 CDATA 裡）；
+    # 保持原本 plain／CDATA 寫法，無追蹤參數就原樣唔郁（避免無謂 diff）
+    def _id_repl(m):
+        inner = m.group(1)
+        cd = re.match(r"^\s*<!\[CDATA\[(.*)\]\]>\s*$", inner, re.S)
+        if cd:
+            stripped = _strip_link_tracking_params(cd.group(1))
+            if stripped == cd.group(1):
+                return m.group(0)
+            return "<id><![CDATA[" + stripped + "]]></id>"
+        stripped = _strip_link_tracking_params(inner)
+        if stripped == inner:
+            return m.group(0)
+        return "<id>" + stripped + "</id>"
+    raw = re.sub(r"<id>(.*?)</id>", _id_repl, raw, flags=re.S)
     return raw
 
 

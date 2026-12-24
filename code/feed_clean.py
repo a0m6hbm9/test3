@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""每來源文章內容清理：剔除唔屬於文章本身嘅樣板／系統雜訊；廣告保留但一律搬到文章末尾。
+"""每來源文章內容清理：剔除唔屬於文章本身嘅樣板／系統雜訊（包括來源廣告／推廣）。
 
 同一套規則用喺三個地方：
   1. 生成腳本（<slug>.py）抓到內容之後（clean_article_html）
@@ -129,6 +129,23 @@ JUNK_TEXT = {
         r"^本網站之文字、圖片及影音",
         r"^請同意我們的隱私權規範",
     ),
+    "cofacts": (
+        # 截圖 OCR 殘留嘅手機 UI 字（2026-12-22 審計）
+        r"^iMessage$",
+        r"^\+ iMessage$",
+        r"^回報垃圾訊息$",
+        r"^寄件人不在你的聯絡列表中。$",
+        r"^(?:\||●)?\s*4G734$",
+        r"^(?:Aa|LINE|Ⓡ|\+|52|624|06)$",
+        r"^晚上\d{1,2}[:：]\d{2}$",
+        r"^\d{1,2}:\d{2}-$",
+        r"^[A-Z] \d{1,3}$",
+        r"^[+=☑⚫●Ⓡ|X-]+$",
+        r"^共\d+張$",
+        r"^(?:訂單總額|目前狀態)[:：]",
+        r"^NT\$[\d,]+$",
+        r"^已授權,?待?$",
+    ),
     "bbcchinese": (
         r"此文包含Google\s*YouTube提供",
     ),
@@ -136,6 +153,9 @@ JUNK_TEXT = {
         # 翻譯意見回饋 callout＋文末版權行（Jina 文章頁實證 2026-12-16，29/43 篇）
         r"^您对我们的翻译满意吗",
         r"^© RNZ, original at\b",
+        # 站頭導航殘留同來源 credit（2026-12-22 全量尾部審計）
+        r"^RNZ / News / 中文 / 精选新闻$",
+        r"^RNZ$",
     ),
     "rfacantonese": (
         # 「關於亞洲事實查核實驗室」自我介紹盒：14/61 篇逐字重複嘅站方樣板（2026-12-16 實證）
@@ -155,6 +175,8 @@ JUNK_TEXT = {
     ),
     "twreporter": (
         r"^Copyright © The Reporter",
+        r"^© \d{4} All rights reserved\.?$",
+        r"^(?:Spotify|Apple Podcast|Google Podcast|KKBOX)｜",
     ),
     "globalvoices": (
         r"·\s*所有文章\s*$",
@@ -164,6 +186,9 @@ JUNK_TEXT = {
     "tfc": (
         r"特別感謝排行榜技術提供",
         r"特別感謝排行榜資料來源",
+        # 節目製作名單（每篇文末固定兩行，2026-12-22 審計）
+        r"^主持人[｜|]\s",
+        r"^節目團隊[︱｜|]\s",
     ),
     "abcchinese": (
         r"^Topic: ",
@@ -172,6 +197,8 @@ JUNK_TEXT = {
         r"Set 8world as your preferred source on Google",
         r"Vertical Video grid list items",
         r"start of custom page design",
+        # 文末英文 category／alt 殘留（2026-12-22 審計：BN Withdraws…、artificial intelligence）
+        r"^[A-Za-z][A-Za-z0-9 ,.'’&-]{5,80}$",
     ),
     "rthkch": (
         r"googleoff",
@@ -203,15 +230,12 @@ JUNK_TEXT = {
         r"class=\"youtube\"",
         r"class=\"instagram\"",
     ),
-    "belta": (
-        r"Copyright ©Belarusian Telegraph Agency",
-        r"必須有指向資料來源",
-        r"使用資料條件",
-    ),
     "hakkanews": (
         r"fb-comment-title",
         r"fb-root",
         r"class=\"fb-comments\"",
+        # 文末兩條相關查核標題黐成一段（2026-12-22 審計）
+        r"^【(?:誤導|易誤解|錯誤)】",
     ),
     "vovworld": (
         r"\[if IE",
@@ -276,6 +300,11 @@ JUNK_TEXT = {
         r"^Director: ",
         r"^Deputy Director: ",
         r"^\(084\) 38266707",
+        # 文末「在線收聽／最新」同編號相關摘要列表（2026-12-22 審計）
+        r"^在线收听 VOV5$",
+        r"^最新$",
+        r"^\d{4}/\d{1,2}/\d{1,2}$",
+        r"^\d+\.\s+.+\d+\.\s+",
     ),
     "redants": (
         r"^请电邮[:：]\s*antseditorial@redants\.sg",
@@ -284,6 +313,28 @@ JUNK_TEXT = {
     "hkcitycreation": (
         r"^分享到 (?:Facebook|WhatsApp|Telegram)",
         r"^以電子郵件將連結傳送給朋友",
+        r"^推薦電影[:：]",
+        r"^Unnamed(?: \(\d+\))?$",
+        r"P\d{6,}$",
+    ),
+    "inmediahk": (
+        # Flickr 圖說 OCR 殘留編號（2026-12-22 審計）
+        r"^\d{3}$",
+    ),
+    "belta": (
+        r"Copyright ©Belarusian Telegraph Agency",
+        r"必須有指向資料來源",
+        r"使用資料條件",
+        r"^(?:X|Rss|Flag|BelTA)$",
+    ),
+    "bacninhnews": (
+        r"-postid\d+\.bbg$",
+    ),
+    "rcichinese": (
+        r"adaptation en chinois par",
+    ),
+    "thecollectivehk": (
+        r"^thecollectivehk\.com$",
     ),
     "yna": (
         r"^【版权归韩联社所有",
@@ -291,10 +342,6 @@ JUNK_TEXT = {
     "akp": (
         r"Address\s*:\s*\u200b?#62, Preah Monivong",
         r"^© Copyright AKP",
-    ),
-    "twreporter": (
-        r"^© \d{4} All rights reserved\.?$",
-        r"^(?:Spotify|Apple Podcast|Google Podcast|KKBOX)｜",
     ),
     "hakkatv": (
         r"^(?:返回|分享|收藏|APP下載|社群媒體|接受|客家焦點|A)$",
@@ -352,6 +399,8 @@ JUNK_TEXT = {
         r"^This item is part of$",
     ),
     "voachinese": (
+        # 作者簡介（文末固定段，2026-12-22 審計）
+        r"^[^，。]{2,14}是美国之音.*(?:主播|记者|编辑)",
         r"^\* 复制链接",
         r"^前进$",
         r"^关闭 后退 前进$",
@@ -408,6 +457,17 @@ JUNK_TEXT = {
         r"^由越南新闻与传播部所属报刊局",
         r"^西贡解放日报版权所有$",
     ),
+    "swissinfo": (
+        # JTI 認證徽章圖說（文末站方 badge，2026-12-22 審計）
+        r"^符合JTI标准$",
+    ),
+    "unescozh": (
+        # 文末組織樣板段／組織法引文／WhatsApp 群組／素材版權聲明（2026-12-23 審計）
+        r"^联合国教育、科学及文化组织拥有\b.*会员国",
+        r'^[“"\']?战争起源于人之思想.*(?:组织法|組織法)',
+        r"^点击\s*此处\s*加入\s*WhatsApp",
+        r"^教科文组织不持有各项非遗提名材料中所含照片",
+    ),
     "unnews": (
         r"^欢迎来到联合国",
         r"^全球视野, 常人故事$",
@@ -423,9 +483,17 @@ JUNK_TEXT = {
         r"正在播放\s*当前正在播放的音频项目$",
         r"^本节目音频不得用于人工智能训练和应用。$",
     ),
+    "matsunews": (
+        # 文末站方天氣列／日期列／論壇列表膠水（2026-12-22 審計）
+        r"^南竿雲高",
+        r"^中華民國\s*\d+\s*年\s*\d+\s*月\s*\d+\s*日",
+        r"^ShareThis BEGIN",
+        r"^li>\s",
+        r"^\d{1,2}[\u4e00-\u9fffA-Za-z]",
+    ),
 }
 
-# 廣告／宣傳文字（屬於廣告，保留但搬到文章末尾）
+# 廣告／宣傳文字（唔屬於文章內容，一律剔除；保留分類表方便舊 feed 遷移同審計）
 AD_TEXT = {
     "cna": (
         r"^選擇與事實站在一起",
@@ -495,6 +563,20 @@ JUNK_IMG = {
     ),
     "belta": (
         r"informer\.yandex\.ru",
+        r"banners/",
+        r"desimages/",
+        r"_medium\.(?:jpe?g|png|webp)",
+        r"_small\.(?:jpe?g|png|webp)",
+    ),
+    "bacninhnews": (
+        r"-postid\d+\.bbg",
+    ),
+    "thecollectivehk": (
+        r"captcha\.mysitearea\.com",
+    ),
+    "rnzchinese": (
+        r"w_250(?:/|&|$)",
+        r"w_32(?:/|&|$)",
     ),
     "kabar": (
         r"/static/images/banner_kg\.png$",
@@ -542,7 +624,7 @@ JUNK_IMG = {
     ),
 }
 
-# 廣告／宣傳圖片（屬於廣告，保留但搬到文章末尾）
+# 廣告／宣傳圖片（唔屬於文章內容，一律剔除；保留分類表方便舊 feed 遷移同審計）
 AD_IMG = {
     "cna": (
         r"imgcdn\.cna\.com\.tw/www/website/img/(?:support|appstore|googleplay)\.(?:svg|png)",
@@ -614,7 +696,7 @@ CROSSDUP_THRESHOLDS = {
 }
 
 # 跨文章重複出現嘅樣板文字行（例如 8world 嘅相關新聞標題、twreporter 嘅延伸閱讀摘要）都剔走
-TEXT_CROSSDUP_SLUGS = frozenset({"8world", "twreporter", "rfacantonese", "rcichinese", "undpzh"})
+TEXT_CROSSDUP_SLUGS = frozenset({"8world", "twreporter", "rfacantonese", "rcichinese", "undpzh", "rnzchinese", "vietnampictorial", "matsunews"})
 TEXT_CROSSDUP_MIN_COUNT = 6
 TEXT_CROSSDUP_MIN_RATIO = 0.2
 TEXT_CROSSDUP_MIN_LEN = 12
@@ -628,6 +710,11 @@ TEXT_CROSSDUP_THRESHOLDS = {
     "rcichinese": (10, 0.35),
     # UNDP 中文站將同一篇英文新聞稿全文黐喺每篇文末（4/4 篇實證），全段剔走
     "undpzh": (3, 0.5),
+    # RNZ 中文文末共用圖片英文說明（5-13/43 篇）；vietnampictorial 文末相關標題（20-21/50 篇）
+    "rnzchinese": (5, 0.1),
+    "vietnampictorial": (8, 0.3),
+    # 馬祖日報文末相關標題卡（每條重複 5/50 篇）
+    "matsunews": (3, 0.06),
 }
 
 _JUNK_TEXT = {slug: _compile_all(pats) for slug, pats in JUNK_TEXT.items()}
@@ -635,10 +722,14 @@ _AD_TEXT = {slug: _compile_all(pats) for slug, pats in AD_TEXT.items()}
 _JUNK_IMG = {slug: _compile_all(pats) for slug, pats in JUNK_IMG.items()}
 _AD_IMG = {slug: _compile_all(pats) for slug, pats in AD_IMG.items()}
 
-# 廣告搬文末時插入嘅分隔線＋說明（廣告由來源網站提供）
+# 舊 feed 嘅廣告分隔線（新政策唔再生成；clean_feeds 遷移時由呢個標記起成段剔走）
 AD_DIVIDER = (
     '<hr/><p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。'
     'Ads below are served by the source website.</p>'
+)
+AD_DIVIDER_RE = re.compile(
+    r"廣告說明[:：].*?以下廣告由來源網站提供|Ads below are served by the source website",
+    re.I,
 )
 
 
@@ -810,39 +901,322 @@ def _trim_trailing_media_cards(body):
 
 
 _RELATED_TAIL_MARKERS = frozenset((
-    "相關新聞", "相关新闻", "相關報導", "相关报道", "相關文章", "相关文章",
+    "相關新聞", "相关新闻", "相關報導", "相关报道", "相關報道", "相關文章", "相关文章",
     "延伸閱讀", "延伸阅读", "延伸阅读", "推薦閱讀", "推荐阅读",
     "往日新闻", "往日新聞", "最新推荐", "最新推薦", "热点新闻", "熱點新聞",
     "熱門推薦", "热门推荐", "猜你喜歡", "猜你喜欢", "更多新聞", "更多新闻",
     "相關內容", "相关内容", "所有新聞", "所有新闻", "熱門新聞", "热门新闻",
+    "RelatedNews", "RelatedNews Recommended", "Recommended",
 ))
 
 
-def _trim_related_tail(body, slug=""):
-    """文章後半出現獨立「相關新聞／延伸閱讀／最新推薦」heading／段落＝站尾推薦列表，
-    連同後面所有連結一齊切走（unnews／kazinform／hakkatv 等實證 2026-12-15）。
-    只認獨立 block（唔係句內出現，例如「論文及相關新聞稿」），並要求喺後 85% 位置，
-    避免剪走文章中段嵌入嘅延伸閱讀盒後面嘅正文。"""
-    markers = _RELATED_TAIL_MARKERS
+_RELATED_HEADING_PREFIX_RE = re.compile(
+    r"^(?:相關|相关|延伸|推薦|推荐)"
+    r"(?:閱讀|阅读|報道|报道|報導|报导|新聞|新闻|文章|內容|内容|連結|链接|推薦|推荐|視頻|视频|圖片|图片|專題|专题)?"
+    r"\s*[:：]"
+)
+_RELATED_SENT_END_RE = re.compile(r"[。！？!?\.][」』”’\"'）)\]]*\s*$")
+_TAIL_CONTENT_LINE_RE = re.compile(r"^(?:餐馆推荐|餐廳推薦|餐厅推荐|地址\s*[:：]|地址：)")
+
+
+def _related_markers_for(slug):
+    markers = set(_RELATED_TAIL_MARKERS)
     if slug == "akp":
-        markers = markers | {"Social Media"}
+        markers.add("Social Media")
     if slug == "hakkatv":
-        markers = markers | {"分享", "收藏"}
+        markers.update({"分享", "收藏"})
     if slug == "vovworld":
         # 舊格式 Jina 輸出冇「最新推荐」heading：相關列表以「●」子彈／「查看全部」結束列
         # 注意：Facebook 分享列喺標題之後、正文之前（0.32 處實證），唔可以做切尾 marker；
-        # 站尾切點用正文之後嘅 Tag: 行／● 列表／查看全部／Director: 頁腳
-        markers = markers | {"●", "查看全部"}
-    cut = None
-    for m in re.finditer(r"<(p|h[1-6])\b[^>]*>(.*?)</\1\s*>", body, re.S | re.I):
-        inner = re.sub(r"<[^>]+>", "", m.group(2)).strip().strip(":：").strip()
-        hit = inner in markers
-        if slug == "vovworld" and (inner.startswith("Tag:VOV") or inner.startswith("Director:")):
-            hit = True
-        if hit and m.start() >= len(body) * 0.15:
-            cut = m.start()
+        # 站尾切點用正文之後嘅 Tag: 行／● 列表／查看全部／在線收聽／最新／Director: 頁腳
+        markers.update({"●", "查看全部", "最新", "在线收听 VOV5"})
+    return markers
+
+
+def is_related_marker(text, slug=""):
+    """文字係咪「相關新聞／延伸閱讀」類 marker（容許 ★／☆ 前綴、colon 標題、marker 黐標題）。"""
+    t = re.sub(r"\s+", " ", (text or "")).strip()
+    if not t:
+        return False
+    markers = _related_markers_for(slug)
+    if slug == "vovworld" and (
+            t.startswith("●") or t.startswith("Tag:VOV") or t.startswith("Director:")):
+        return True
+    if t.strip(":：").strip() in markers:
+        return True
+    lead = t.lstrip("★☆✦✧◆◇■□▸►▶➤→※•· ").strip()
+    core = lead.strip(":：").strip()
+    if core in markers:
+        return True
+    if _RELATED_HEADING_PREFIX_RE.match(core):
+        return True
+    for mk in markers:
+        if core.startswith(mk):
+            rest = core[len(mk):].lstrip()
+            if rest.startswith((":", "：")):
+                return True
+    return False
+
+
+def _has_substantive_body_after(body, pos, slug, limit=None):
+    end = len(body) if limit is None else limit
+    for m in _BLOCK_RE.finditer(body, pos):
+        if m.start() >= end:
             break
-    return body[:cut] if cut is not None else body
+        block = m.group(0)
+        if not block.startswith(("<p", "<h")):
+            continue
+        text = _text_of(block)
+        if not text:
+            continue
+        if classify(slug, "text", text) == "junk":
+            continue
+        if len(text) >= 20 and _RELATED_SENT_END_RE.search(text):
+            return True
+    return False
+
+
+def _trim_vietnampictorial_related(body, own_title, all_titles):
+    """越南畫報文末相關新聞卡群：尾端連續 IMG+EM 卡片對，或跨文章標題（可跟摘要）起剪走。"""
+    blocks = list(_BLOCK_RE.finditer(body))
+    if len(blocks) >= 2:
+        i = len(blocks) - 1
+        pairs = []
+        while i >= 1:
+            cur = blocks[i]
+            prev = blocks[i - 1]
+            blk = cur.group(0)
+            pblk = prev.group(0)
+            is_em = _is_em_only_block(blk) and bool(_text_of(blk).strip())
+            is_img = (pblk.startswith("<p") and "<img" in pblk
+                      and not _text_of(pblk).strip())
+            if (is_em and is_img
+                    and not body[prev.end():cur.start()].strip()):
+                pairs.append((i - 1, i))
+                i -= 2
+            else:
+                break
+        if len(pairs) >= 2:
+            head = body[:blocks[pairs[-1][0]].start()].rstrip()
+            if len(_text_of(head)) >= 20 or "<img" in head:
+                return head
+    keys = {norm_title_key(t) for t in all_titles if norm_title_key(t)}
+    own_key = norm_title_key(own_title)
+    if own_key:
+        keys.discard(own_key)
+    if not keys:
+        return body
+    blocks = list(_BLOCK_RE.finditer(body))
+    for idx, m in enumerate(blocks):
+        blk = m.group(0)
+        if not blk.startswith("<p") or "<img" in blk:
+            continue
+        key = norm_title_key(_text_of(blk))
+        if not key or key not in keys:
+            continue
+        substantive = 0
+        for rm in blocks[idx + 1:]:
+            rb = rm.group(0)
+            if not rb.startswith("<p") or "<img" in rb:
+                continue
+            txt = _text_of(rb).strip()
+            if len(txt) >= 15 and _RELATED_SENT_END_RE.search(txt):
+                substantive += 1
+                if substantive > 1:
+                    break
+        if substantive > 1:
+            continue
+        cut_start = m.start()
+        # 卡片形態：相關卡縮圖 + <em>標題</em>（標題段係 em-only），連前一張圖一齊剪
+        if _is_em_only_block(blk) and idx >= 1:
+            prev = blocks[idx - 1]
+            pblk = prev.group(0)
+            if (pblk.startswith("<p") and "<img" in pblk and not _text_of(pblk)
+                    and not body[prev.end():m.start()].strip()):
+                cut_start = prev.start()
+        head = body[:cut_start].rstrip()
+        if len(_text_of(head)) >= 20 or "<img" in head:
+            return head
+    return body
+
+
+def _trim_related_tail(body, slug=""):
+    """文章後半出現「相關新聞／延伸閱讀／最新推薦」類 marker：
+    逐個 marker 向後檢查有冇非 junk 實質正文（≥20 字＋句末標點）。
+    有正文就只剔 marker 段（hkcitycreation 33、dwchinese 29/31 實證）；
+    冇正文就由 marker 起剪到尾（thecollectivehk 0/7、swissinfo 2/3 等）。"""
+    matches = []
+    for m in re.finditer(r"<(p|h[1-6])\b[^>]*>.*?</\1\s*>", body, re.S | re.I):
+        inner = _text_of(m.group(0))
+        if is_related_marker(inner, slug):
+            matches.append((m.start(), m.end()))
+    if not matches:
+        return body
+    cut = len(body)
+    removals = []
+    for start, end in reversed(matches):
+        if start >= cut:
+            continue
+        if _has_substantive_body_after(body, end, slug, limit=cut):
+            removals.append((start, end))
+        elif start >= len(body) * 0.15:
+            cut = start
+    out = body[:cut]
+    for start, end in sorted(removals, reverse=True):
+        if end <= len(out):
+            out = out[:start] + out[end:]
+    return out
+
+
+def _is_twreporter_card_img(src):
+    u = unquote(src or "").lower()
+    return "-w400" in u or "-mobile" in u
+
+
+def _is_em_only_block(block):
+    return bool(re.fullmatch(
+        r"\s*<p\b[^>]*>\s*<em\b[^>]*>.*?</em>\s*</p\s*>", block, re.S | re.I))
+
+
+def _trim_twreporter_cards(body):
+    """報導者文末相關卡群：IMG(-w400/-mobile) → 可選 <em> 標題 → 摘要段(≥15字)。
+    由尾倒數 ≥2 張連續卡整群由最早卡剪走；單張保留（entry 31 單卡實證）。"""
+    blocks = list(_BLOCK_RE.finditer(body))
+    if len(blocks) < 3:
+        return body
+    if body[blocks[-1].end():].strip():
+        return body
+
+    def _ws(a, b):
+        return not body[blocks[a].end():blocks[b].start()].strip()
+
+    def _card_img_block(blk):
+        if "<img" not in blk or _text_of(blk):
+            return False
+        srcs = _img_srcs(blk)
+        if not srcs:
+            am = _ATTR_RE.search(blk)
+            if am:
+                srcs = [am.group(1)]
+        return any(_is_twreporter_card_img(s) for s in srcs)
+
+    i = len(blocks) - 1
+    # 尾端可能係一張未跟標題／摘要嘅相關卡圖（entry 19 實證），先跳過
+    while i >= 0:
+        blk = blocks[i].group(0)
+        if not blk.startswith("<p") or not _card_img_block(blk):
+            break
+        i -= 1
+    cards = []
+    while i >= 1:
+        blk = blocks[i].group(0)
+        if not blk.startswith("<p") or "<img" in blk or _is_em_only_block(blk):
+            break
+        text = _text_of(blk)
+        if len(text) < 15:
+            break
+        j = i - 1
+        if not _ws(j, i):
+            break
+        cap_blk = blocks[j].group(0)
+        if _is_em_only_block(cap_blk) and j >= 1:
+            cap_text = _text_of(cap_blk)
+            if len(cap_text) > 60:
+                break
+            j -= 1
+            if not _ws(j, j + 1):
+                break
+        img_blk = blocks[j].group(0)
+        if not _card_img_block(img_blk):
+            break
+        cards.append((j, i))
+        if j - 1 < 0 or not _ws(j - 1, j):
+            break
+        i = j - 1
+    if len(cards) >= 2:
+        head = body[:blocks[cards[-1][0]].start()].rstrip()
+        if len(_text_of(head)) >= 20 or "<img" in head:
+            return head
+    return body
+
+
+def _trim_unescozh_cards(body):
+    """教科文組織文末 small_fixed 相關雜誌卡 rail（IMG+EM 連續組）整群剪走。"""
+    blocks = list(_BLOCK_RE.finditer(body))
+    if len(blocks) < 2:
+        return body
+    if body[blocks[-1].end():].strip():
+        return body
+    i = len(blocks) - 1
+    allowed = 0
+    earliest = None
+    img_count = 0
+    while i >= 0:
+        blk = blocks[i].group(0)
+        is_card = False
+        if blk.startswith("<p"):
+            text = _text_of(blk)
+            if "<img" in blk and not text:
+                srcs = _img_srcs(blk)
+                if srcs and all("small_fixed" in unquote(s) for s in srcs):
+                    is_card = True
+                    img_count += 1
+            elif "<em>" in blk.replace(" ", "").replace("\n", "") or (
+                    "<em>" in blk and "<img" not in blk and len(text) <= 120):
+                is_card = True
+            elif "<img" not in blk and not text:
+                is_card = True
+        if not is_card:
+            break
+        allowed += 1
+        earliest = blocks[i].start()
+        i -= 1
+    if allowed >= 2 and img_count >= 1:
+        head = body[:earliest].rstrip()
+        if len(_text_of(head)) >= 20 or "<img" in head:
+            return head
+    return body
+
+
+def _trim_rtinews_tail(body):
+    """央廣文末：listimg/.../small 相關卡群由第一張 small 圖起剪走；
+    文末殘留短相關標題列（無句號）亦剪走。正文 main 圖（large／LIST）保留。"""
+    for m in _BLOCK_RE.finditer(body):
+        block = m.group(0)
+        if "<img" not in block:
+            continue
+        dec = unquote(block)
+        if "/listimg/" in dec and "/small/" in dec:
+            head = body[:m.start()].rstrip()
+            if len(_text_of(head)) >= 20 or "<img" in head:
+                body = head
+            break
+    blocks = list(_TAIL_BLOCK_RE.finditer(body))
+    cut = len(body)
+    removed = 0
+    for m in reversed(blocks):
+        if body[m.end():cut].strip():
+            break
+        block = m.group(0)
+        if block.startswith("<hr"):
+            cut = m.start()
+            continue
+        if not block.startswith("<p") or "<img" in block:
+            break
+        text = _text_of(block)
+        if not text:
+            cut = m.start()
+            continue
+        if _is_tail_headline(text) and len(text) <= 60:
+            removed += 1
+            cut = m.start()
+            continue
+        break
+    if removed:
+        head = body[:cut].rstrip()
+        if len(_text_of(head)) >= 20 or "<img" in head:
+            body = head
+    return body
 
 
 # JW Player 等播放器控制字（vovworld／VOA 經 Jina 全頁實證）：全部源通用，精準行匹配
@@ -913,17 +1287,145 @@ _GLOBAL_JUNK_TEXT_RE = tuple(re.compile(pat, re.I) for pat in (
     r"^This image contains sensitive content",
     r"^此图片内容敏感",
     r"^此圖片內容敏感",
+    # 舊廣告分隔線／站方推廣標籤／影片進度條殘留
+    r"^⚠️?\s*廣告說明[:：]",
+    r"^Single Featured Post$",
+    r"^\[\[\s*\]",
+    # 2026-12-22 全量尾部審計：來源 CMS 自動灌入嘅圖片佔位圖說（唔係真圖說）
+    r"^Image\s+\d+(?::|\s*$)",
+    r"^Image carrée$",
+    # 相關新聞／推薦標題（多數源冇 link，只剩純文字）
+    r"^RelatedNews(?:\s+Recommended)?$",
+    r"^Recommended$",
+    r"^热门$",
+    r"^熱門$",
+    r"^标签[:：]",
+    r"^標籤[:：]",
+    r"^Tag[:：]",
+    # 站方訂閱／社交／分享／編輯署名頁腳
+    r"^订阅我们[:：]?$",
+    r"^訂閱我們[:：]?$",
+    r"^關注我們$",
+    r"^关注我们$",
+    r"^Follow us$",
+    r"^Share this with family and friends$",
+    r"^Edited by\b",
+    r"^Last updated[:：]",
+    r"^added by RTHK$",
+    r"^Top stories\s*$",
+    # Swissinfo 推廣（39 篇文末）
+    r"^在 Google 搜索(?:结果|結果)中查看更多",
+    r"^在 Google 上优先(?:显示|顯示)",
+    # 聯絡／地址頁腳
+    r"^更多信息[:：]",
+    r"^电话[:：]\s*\+",
+    r"^Deutsche Welle\b.*\b53113\b",
+    r"^Kurt-Schumacher-Str\.",
+    r"^T \+49\.",
+    r"^\d{4}-\d{2}-\d{2}\s+HKT\s+\d{1,2}:\d{2}$",
+    r"^京公网安备",
+    r"^feedback\.cn@",
+    r"^MIA [„\"]",
+    # ---- 2026-12-22 全量尾部審計：版權／聯絡／翻譯聲明／站方頁腳 ----
+    r"^©\s*(?:\d{4}\s*)?(?:www\.)?[A-Za-z0-9.-]+\.[A-Za-z]{2,}",
+    r"^©\s*\d{4}\s+Sputnik",
+    r"^地址[:：].*(?:電話|电话)[:：]",
+    r"^[\w.+-]+@[\w.-]+\.\w+$",
+    r"^本文原以英文(?:撰寫|撰写)，我[們们]使用了人工智能協助翻譯",
+    r"^摘編自其他媒體的內容，不代表德國之聲的立場",
+    r"^摘编自其他媒体的内容，不代表德国之声的立场",
+    r"^注意：本文版权仅属罗马尼亚国际广播电台",
+    r"^România Internațional$",
+    r"^為提供您更好的網站服務，本網站使用cookies",
+    r"^（以上評論純屬作者個人觀點，並不代表本台立場。）$",
+    r"^\*?SBS 只負責轉載有關資訊，並無參與籌辦。?$",
+    r"^请加入我们！如果您想就本文涉及的话题展开新的讨论",
+    r"^今天的ABC中文《头条》就是这些",
+    r"^Government and Politics$",
+    r"^中文编译\s*[:：]",
+    r"^[\u4e00-\u9fff]{2,8}(?:\s+[\u4e00-\u9fff]{2,8})?\s*编译$",
+    r"^官網網路收聽",
+    r"^我們會對本次的活動進行錄影",
+    r"^我们会[对對]本次的活动进行录影",
+    r"^本網歡迎各界投稿，文章內容為作者個人意見",
+    r"^《漫话国乐》",
+    r"^《漫話國樂》",
+    r"^法广\d{4}年.*第一次播音",
+    r"^The Associated Press, adaptation en chinois par",
+    r"^我们使用 YouTube 嵌入内容",
+    r"^我們使用 YouTube 嵌入內容",
+    r"^請收聽本台為大家準備的每日重點新聞簡報",
+    r"^Aa$",
+    # 圖片檔名式圖說殘留（DSCF／P103…／vnanet_…／IMG_…）
+    r"^(?:DSCF|DSC_|IMG_|P)\d{3,}[A-Za-z0-9_-]*$",
+    r"^\d{8,}_[A-Za-z0-9_]+$",
+    r"^vnanet_[A-Za-z0-9_.-]+$",
+    r"^[A-Za-z0-9_-]+\.(?:jpe?g|png|webp)$",
+
+    # 2026-12-22 全量審計通用頁腳／系統／導航殘留
+    r"^最後更新[:：]",
+    r"^最后更新[:：]",
+    r"^本文(?:改編|改编)自BBC(?:國際部|国际部)?電台節目",
+    r"^Checking the site connection security$",
+    r"^Robot Challenge Screen$",
+    r"^Legacy multi-author rendering via news\.Authors removed$",
+    r"^Top stories for\b",
+    r"^You can also (?:contact us by )?(?:mail|e-?mail) or telephone[:：]?",
+    r"^[上下]集[:：]",
+    r"^(?:#\S+\s*)+$",
+    r"^An error has occurred\. Please try again later\.$",
+    r"^我们已向您登记的邮箱发出确认电邮",
+    r"^我們已向您登記的郵箱發出確認電郵",
+    r"^您想了解更多有关德国的信息吗？",
+    r"^_+$",
+    r"^-{3,}$",
+    r"^(?:www\.)?[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}(?:/\S*)?$",
+    r"^\d{4}年[一二三四五六七八九十]+月\d{1,2}日\s*(?:周|星期)[一二三四五六日天]\s*\d{1,2}:\d{2}$",
+    # 站方編輯署名（rthkch 等）
+    r"^編輯[:：]\s*\S{1,12}$",
+    r"^编辑[:：]\s*\S{1,12}$",
+    r"^Re:\s",
+    r"^Dieses YouTube-Video kann",
+    r"^Podcast © FMM$",
+    r"^您可以在这里找到读者与我们记者团队",
+    r"^請多多支持全球之聲的募款活動",
+    r"^我們誠摯地希望，您會願意考慮",
+    r"^欢迎下载应用程序SBS Audio",
+    r"^您也可以通过YouTube",
+    r"^\*?以上內容為一般資訊",
+    r"^\*?以上内容为一般资讯",
+    r"^（本文借助翻译软件",
+    r"^（?以上評論純屬作者個人觀點，並不代表本台立場",
+    r"^法广\d{4}年.*播音",
+    r"^Podcast$",
+    r"^相关新闻$",
+    r"^相關新聞$",
+    r"^Annie Lab Team icon$",
+    r"^#World Travel Awards$",
+    r"^Solomon 打鼓 IG$",
+    # 2026-12-22 追加：電台播音時間表行／社交平台連結推廣／聯絡電郵尾註／節目推廣
+    r"^第[一二三四五]次播音\s+\d{1,2}:\d{2}\s*-\s*\d{1,2}:\d{2}",
+    r"^(?:TikTok|Tiktok|Facebook|Instagram|YouTube|X)\s*[:：]\s*https?://",
+    r"^(?:媒体|媒體|媒体联系|媒體聯絡|新聞聯絡|新闻联络|联系方式|聯繫方式)[:：]?\s*[^。]{0,80}@[\w.-]+\.[A-Za-z]{2,}$",
+    r"^联系(?:方式)?[:：].*@[\w.-]+\.[A-Za-z]{2,}$",
+    r"^《報導者》影響力報告",
+    r"^《澳門講場特派員》是由",
+    r"^更多精彩內容請搜尋",
 ))
 
 
 def classify(slug, kind, value):
-    """回傳 'junk'（剔除）／'ad'（搬到文末）／'keep'。kind: 'text' 或 'img'。"""
+    """回傳 'junk'（剔除）／'keep'。kind: 'text' 或 'img'。
+
+    2026-12-22 用戶定版：廣告／推廣／站方宣傳都唔屬於文章內容，一律當 junk 剔走
+    （以前保留並搬文末嘅政策已取消）。
+    """
     if _match_any(_JUNK_TEXT.get(slug, ()), value):
         return "junk"
     if kind == "text" and _match_any(_GLOBAL_JUNK_TEXT_RE, value):
         return "junk"
     if _match_any(_AD_TEXT.get(slug, ()), value):
-        return "ad"
+        return "junk"
     if kind == "img":
         real = real_src(value)
         _path = real.split("?")[0].lower()
@@ -932,7 +1434,7 @@ def classify(slug, kind, value):
         if _match_any(_JUNK_IMG.get(slug, ()), real):
             return "junk"
         if _match_any(_AD_IMG.get(slug, ()), real):
-            return "ad"
+            return "junk"
     return "keep"
 
 
@@ -953,6 +1455,8 @@ _SANITIZE_IE_COND_RE = re.compile(r"<!--\[if[^\]]*\]>.*?<!\[endif\]-->", re.I | 
 _SANITIZE_IE_LEFTOVER_RE = re.compile(r"\[if [^\]]*\]\s*&gt;|<!--\[endif\]|<!\[endif\]|\[endif\]", re.I)
 _SANITIZE_VIDEO_RE = re.compile(r"<video\b[^>]*>.*?</video\s*>|<video\b[^>]*/?>|</video\s*>|<source\b[^>]*/?>", re.I | re.S)
 _SANITIZE_EMPTY_P_RE = re.compile(r"<p\b[^>]*>\s*</p\s*>|<p\b[^>]*>\s*</p-->|</p-->", re.I)
+# 空連結（包括來源畸形嵌套寫法 `<a <img="" href="…"></a>` 呢類廣告位）剔走
+_SANITIZE_EMPTY_A_RE = re.compile(r"<a\b[^>]*>\s*</a\s*>", re.I)
 # 來源 CMS 有時將 markdown 粗體標記當文字出（montsame 標題／正文「**…**」，2026-12-15 實證）
 _MD_BOLD_RE = re.compile(r"\*\*([^*<>\n]{1,200})\*\*")
 _SANITIZE_COMMENT_RE = re.compile(r"<!--.*?-->", re.S)
@@ -1054,6 +1558,7 @@ def _sanitize_body(body, slug=""):
     body = _SANITIZE_IE_LEFTOVER_RE.sub("", body)
     body = _SANITIZE_VIDEO_RE.sub("", body)
     body = _SANITIZE_EMPTY_P_RE.sub("", body)
+    body = _SANITIZE_EMPTY_A_RE.sub("", body)
     body = _MD_BOLD_RE.sub(r"\1", body)
     body = _SANITIZE_COMMENT_RE.sub("", body)
     if "](" in body:
@@ -1068,6 +1573,234 @@ def _sanitize_body(body, slug=""):
 
 def _is_headline_like(text):
     return 8 <= len(text) <= 45 and text[-1] not in "。！？；"
+
+
+def norm_title_key(text):
+    """標題比對 key：去掉空白、前後分隔符，casefold（跨文章標題／文末相關標題用）。"""
+    s = unescape_text_deep(text or "")
+    s = re.sub(r"\s*[-–—|｜]\s*RTHK\s*$", "", s, flags=re.I)
+    s = re.sub(r"[\s\u3000]+", "", s)
+    s = s.strip("·・|｜:：-–—")
+    return s.casefold()
+
+
+_TAIL_DATE_RE = re.compile(
+    r"^(?:"
+    r"(?:19|20)\d{2}年\d{1,2}月\d{1,2}日\s*(?:周|星期)[一二三四五六日天]\s*\d{1,2}:\d{2}"
+    r"|(?:19|20)\d{2}年[一二三四五六七八九十]+月\d{1,2}日\s*(?:周|星期)[一二三四五六日天]\s*\d{1,2}:\d{2}"
+    r"|(?:19|20)\d{2}[-/]\d{1,2}[-/]\d{1,2}(?:[ T]\d{1,2}:\d{2}(?::\d{2})?)?"
+    r"|\d{1,2}月\d{1,2}日\s*\d{1,2}:\d{2}"
+    r"|\d{1,2}:\d{2}(?::\d{2})?"
+    r"|(?:更新|发布|發布|Last updated)[:：].*"
+    r")$",
+    re.I,
+)
+
+
+def _is_tail_headline(text):
+    """似「相關新聞標題」嘅短句：夠短、句內冇句號、句尾冇逗號／引號收尾。"""
+    t = (text or "").strip()
+    if not (8 <= len(t) <= 70):
+        return False
+    if "。" in t:
+        return False
+    if t[-1] in "，,、：:；;…":
+        return False
+    return True
+
+
+_TAIL_BLOCK_RE = re.compile(
+    r"<p\b[^>]*>.*?</p\s*>|<h[1-6]\b[^>]*>.*?</h[1-6]\s*>|<img\b[^>]*/?>|<hr\b[^>]*/?>",
+    re.S | re.I,
+)
+
+
+def _alt_of_block(block):
+    m = re.search(r'alt="([^"]*)"', block, re.I)
+    return re.sub(r"\s+", " ", html_mod.unescape(m.group(1))).strip() if m else ""
+
+
+def _drop_leading_title(body, own_title):
+    """正文開頭三塊之內同 feed 標題逐字相同＝標題重複，剔走（Jina 全頁轉換源常見）。"""
+    own_key = norm_title_key(own_title)
+    if not own_key:
+        return body
+    for n, m in enumerate(_BLOCK_RE.finditer(body)):
+        if n >= 3:
+            break
+        if norm_title_key(_text_of(m.group(0))) == own_key:
+            return body[:m.start()] + body[m.end():]
+    return body
+
+
+# 有「文末相關新聞 rail」實證嘅來源：先准許按標題群／圖卡群形狀剪尾。
+# 其他來源只會剪「同 feed 內另一篇文章標題逐字相同」嘅高精確度情況，
+# 防止誤剪正常結尾（例如 redants 列點、cna 編輯署名、bbc 網民諷刺句）。
+_TAIL_TRIM_SLUGS = frozenset({
+    "8world", "akp", "appchinese", "apsdz", "armenpress", "bacninhnews",
+    "bernama", "ctsnews", "dwchinese", "kabar", "kinmennews", "mangmang",
+    "mediaselangor", "montsame", "nhandan", "ptstaigi", "rcichinese", "rfacantonese", "rtinews",
+    "rfichinese", "rthken", "sggp", "sputnikzh", "thainguyennews",
+    "thecollectivehk", "thewitness", "trtchinese", "tvbrics", "unescozh",
+    "uza", "vietnampictorial", "vietnamplus", "voachinese", "vovworld",
+    "yna", "zaobao",
+})
+
+
+# 相關標題群冇跨文章標題可比對、但形態好明確嘅來源（mygopen 文末多條
+# 「【錯誤】…」「【易誤解】…」或「兩截式標題 用空格分隔」）
+_STRONG_TAIL_SLUGS = frozenset({"mygopen", "hakkanews"})
+_CJK_GAP_RE = re.compile(r"[\u4e00-\u9fff][ \u3000]+[\u4e00-\u9fff]")
+
+
+_YEAR_TAIL_HEADLINE_RE = re.compile(r"^(?:1\d{2}|20\d{2})\s*年")
+
+
+def _is_strong_related_headline(text):
+    """高精確度相關新聞標題：以【…】開頭、年份開頭（mygopen 115 年…），
+    或兩截中文標題用空格分隔（冇句號／逗號）。"""
+    t = (text or "").strip()
+    if not _is_tail_headline(t) or _TAIL_DATE_RE.match(t):
+        return False
+    if t.startswith("【"):
+        return True
+    if _YEAR_TAIL_HEADLINE_RE.match(t):
+        return True
+    return bool(_CJK_GAP_RE.search(t)) and "，" not in t and "," not in t
+
+
+def _trim_tail_nonarticle(body, own_title, all_titles, slug=""):
+    """由文末倒數，剔走相關新聞標題群／圖卡群／日期列／頁腳 metadata。
+
+    只會喺以下任何一個情況先落刀（防止剪走正常結尾）：
+      * 有段落同另一篇文章標題（或自己標題重複）逐字相同；
+      * 文末有 ≥2 段「似標題」短句；
+      * 一段標題短句＋一段標題式圖片 alt；
+      * ≥3 張標題式圖片 alt。
+    普通文章結尾嘅完整句子（有句號）、單張相、圖說明確句子都唔會中。
+    """
+    own_key = norm_title_key(own_title)
+    title_keys = {norm_title_key(t) for t in all_titles if norm_title_key(t)}
+    if own_key:
+        title_keys.add(own_key)
+    blocks = list(_TAIL_BLOCK_RE.finditer(body))
+    if not blocks:
+        return body
+    suffix_start = len(body)
+    matched_title = False
+    matched_start = None
+    strong_start = None
+    strong_headlines = 0
+    text_headlines = 0
+    img_headlines = 0
+    date_lines = 0
+    summary_cards = 0
+    _pending_summary = False
+    for m in reversed(blocks):
+        _between = re.sub(r"<[^>]*$", "", body[m.end():suffix_start])
+        if _between.strip() and _text_of(_between).strip():
+            break
+        block = m.group(0)
+        if block.startswith("<hr"):
+            suffix_start = m.start()
+            continue
+        text = _text_of(block)
+        key = norm_title_key(text)
+        if "<img" in block and not text:
+            alt = _alt_of_block(block)
+            alt_key = norm_title_key(alt)
+            if alt_key and alt_key in title_keys:
+                matched_title = True
+                matched_start = m.start()
+                img_headlines += 1
+                suffix_start = m.start()
+                continue
+            if alt and _is_tail_headline(alt):
+                img_headlines += 1
+                suffix_start = m.start()
+                continue
+            # 冇 alt 嘅圖：可能係相關卡縮圖；先當候選，最後睇有冇標題群先決定
+            if not alt and text_headlines:
+                img_headlines += 1
+            suffix_start = m.start()
+            continue
+        if not text:
+            suffix_start = m.start()
+            continue
+        if _TAIL_CONTENT_LINE_RE.match(text):
+            break
+        if slug in _STRONG_TAIL_SLUGS and _is_strong_related_headline(text):
+            strong_headlines += 1
+            strong_start = m.start()
+            suffix_start = m.start()
+            continue
+        if key and key in title_keys:
+            matched_title = True
+            matched_start = m.start()
+            suffix_start = m.start()
+            continue
+        if _TAIL_DATE_RE.match(text):
+            date_lines += 1
+            suffix_start = m.start()
+            continue
+        if (len(text) >= 20 and text.rstrip().endswith(("...", "…"))
+                and not _pending_summary and slug in _TAIL_TRIM_SLUGS):
+            # 相關新聞卡嘅截斷摘要（結尾 ...／…）：要配下面標題先算數
+            _pending_summary = True
+            summary_cards += 0
+            suffix_start = m.start()
+            continue
+        if _is_tail_headline(text):
+            text_headlines += 1
+            if _pending_summary:
+                summary_cards += 1
+                _pending_summary = False
+            suffix_start = m.start()
+            continue
+        _pending_summary = False
+        # 已經確認後面係相關標題群：放寬接受以引號／括號收尾嘅標題
+        # （例：ctsnews「…『北部探10度』」）；單獨一段引號結尾正文唔會中
+        if (text_headlines or img_headlines or date_lines) and 8 <= len(text) <= 70 and "。" not in text:
+            text_headlines += 1
+            suffix_start = m.start()
+            continue
+        # 短 <em> 圖說：跟住標題群／圖卡群先算
+        if "<em>" in block and len(text) <= 120:
+            if text_headlines or img_headlines:
+                text_headlines += 1
+            suffix_start = m.start()
+            continue
+        break
+    if suffix_start >= len(body):
+        return body
+    if slug in _STRONG_TAIL_SLUGS and strong_headlines >= 1:
+        cut_at = strong_start
+    elif slug in _TAIL_TRIM_SLUGS and (
+        text_headlines >= 3
+        or (text_headlines >= 2 and img_headlines >= 1)
+        or (text_headlines >= 1 and img_headlines >= 1)
+        or img_headlines >= 3
+        or (text_headlines >= 1 and date_lines >= 1)
+        or (slug == "montsame" and text_headlines >= 1)
+        or summary_cards >= 2
+        or (summary_cards >= 1 and matched_title)
+    ):
+        cut_at = suffix_start
+    elif matched_title and matched_start is not None:
+        # 跨文章標題比對係高精確度訊號：只剪由第一個匹配標題起，唔好連上面
+        # 嘅正文／引文一齊吞（mygopen 實證：相關標題上面係英文原文引述）；
+        # 若前面黐住未跨文匹配嘅相關標題（appchinese 實證），連佢一齊剪
+        if (text_headlines or img_headlines or strong_headlines) and suffix_start < matched_start:
+            cut_at = suffix_start
+        else:
+            cut_at = matched_start
+    else:
+        return body
+    # 唔好清到一篇文章得返零字：保留最起碼嘅正文
+    head = body[:cut_at].rstrip()
+    if len(_text_of(head)) < 20 and "<img" not in head:
+        return body
+    return head
 
 
 def _trim_trailing_headlines(body):
@@ -1213,7 +1946,7 @@ _MEANINGLESS_ALT = frozenset({
 })
 
 
-def _dedupe_alt_and_captions(body, visible_texts=None):
+def _dedupe_alt_and_captions(body, visible_texts=None, slug=""):
     """同一篇文章入面唔重複 alt 文字（用戶 2026-12-16 要求）：相同 alt 只留第一次，
     其後嘅圖剔走 alt 屬性（圖本身保留）；完全由 <em> 圖說組成嘅段落重複出現都只留首次。
     另外，任何有可見圖說（<p><em> 或 純 <p> 段落，內容與 alt 逐字相同）嘅 img，
@@ -1251,6 +1984,8 @@ def _dedupe_alt_and_captions(body, visible_texts=None):
             return tag[:am.start()] + tag[am.end():]
         # 無意義 alt 佔位符（如「無標題」）：直接剔走 alt，不顯示（用戶要求）
         if key in _MEANINGLESS_ALT:
+            return tag[:am.start()] + tag[am.end():]
+        if classify(slug, "text", val.strip()) == "junk":
             return tag[:am.start()] + tag[am.end():]
         if key in seen_alts:
             _alt_state["drop_caption"] = True
@@ -1358,9 +2093,62 @@ def _dedupe_alt_and_captions(body, visible_texts=None):
     return _IMG_TAG_RE.sub(_img_outside_p, body)
 
 
+_Nhandan_TAIL_DATE_RE = re.compile(
+    r"^(?:19|20)\d{2}年\d{1,2}月\d{1,2}日\s*星期[一二三四五六日天]\s*\d{1,2}:\d{2}$"
+)
+_ABC_EN_TOPIC_RE = re.compile(r"^[A-Za-z][A-Za-z0-9 &,'’/-]{2,80}$")
+
+
+def _trim_nhandan_tail(body):
+    """Nhan Dan 文末相關卡：縮圖 → 日期 → 相關標題 → 有句號摘要，整張卡切走。"""
+    blocks = list(_BLOCK_RE.finditer(body))
+    if len(blocks) < 3:
+        return body
+    i = len(blocks) - 1
+    # 區塊之間唔可以有其他文字（只可以空白）
+    for j in range(len(blocks) - 1):
+        if body[blocks[j].end():blocks[j + 1].start()].strip():
+            return body
+    last_text = _text_of(blocks[i].group(0))
+    if not (len(last_text) >= 20 and last_text.rstrip().endswith(("。", "！", "？"))):
+        return body
+    if blocks[i].group(0).startswith("<img"):
+        return body
+    title_text = _text_of(blocks[i - 1].group(0))
+    if not _is_tail_headline(title_text):
+        return body
+    date_text = _text_of(blocks[i - 2].group(0))
+    if not _Nhandan_TAIL_DATE_RE.match(date_text):
+        return body
+    cut = blocks[i - 2].start()
+    if i >= 3:
+        prev = blocks[i - 3]
+        if (prev.group(0).startswith("<p") and "<img" in prev.group(0)
+                and not _text_of(prev.group(0))):
+            cut = prev.start()
+    return body[:cut]
+
+
+def _trim_abc_english_topics(body):
+    """ABC 中文文末英文 topic tag 段落（純英文短句、無 em/img/a）剪走。"""
+    blocks = list(_BLOCK_RE.finditer(body))
+    for m in reversed(blocks):
+        if not m.group(0).startswith("<p"):
+            break
+        block = m.group(0)
+        if re.search(r"<(?:em|img|a)\b", block, re.I):
+            break
+        text = _text_of(block)
+        if not _ABC_EN_TOPIC_RE.match(text):
+            break
+        body = body[:m.start()].rstrip()
+    return body
+
+
 def clean_article_html(slug, html_text, drop_srcs=frozenset(), drop_texts=frozenset(),
-                       extra_visible_texts=None):
-    """清理單篇文章 HTML：<p>／<img> 逐塊分類；廣告搬文末；雜訊剔除。"""
+                       extra_visible_texts=None, title="", all_titles=frozenset(),
+                       drop_tail_texts=frozenset()):
+    """清理單篇文章 HTML：<p>／<img> 逐塊分類；雜訊／廣告一律剔除。"""
     if not html_text:
         return html_text
     if slug == "unnews":
@@ -1397,7 +2185,58 @@ def clean_article_html(slug, html_text, drop_srcs=frozenset(), drop_texts=frozen
         _vtext = re.sub(r"\s+", " ", _vtext).strip()
         if _vtext:
             _visible_texts.add(_alt_key(_vtext))
+    # 舊版生成嘅廣告區塊（分隔線之後全部係廣告／推廣）整段剔走
+    _ad = AD_DIVIDER_RE.search(body)
+    if _ad:
+        _cut = _ad.start()
+        _pre = body[:_cut]
+        _hr = _pre.rfind("<hr")
+        if _hr >= 0 and not re.search(r"[0-9A-Za-z\u4e00-\u9fff]", re.sub(r"<[^>]+>", "", _pre[_hr:])):
+            _cut = _hr
+        body = body[:_cut]
+    # 文末殘留嘅純分隔 <hr>（例如舊廣告區塊截走後留低）唔係內容
+    body = re.sub(r"(?:\s*<hr\b[^>]*>\s*)+$", "", body)
+    if slug == "rthkch":
+        # 文末並入正文段落嘅「編輯：XXX」署名（2026-12-22 審計）
+        body = re.sub(r"\s*編輯：[^\s<>]{1,12}\s*(?=</p>)", "", body)
+    if slug == "bacninhnews":
+        # （完）之後嘅相關卡圖群（summaries 等）唔屬於文章
+        _end = re.search(r"（完）\s*</p\s*>", body)
+        if _end:
+            body = body[: _end.end()]
+    if slug == "vietnampictorial":
+        # （完）表示文章結束；之後嘅相關新聞縮圖卡／摘要一律剪走（保留（完）那段）
+        _ends = list(re.finditer(
+            r"<p\b[^>]*>(?:(?!</p\s*>).)*?[（(]\s*完\s*[）)].*?</p\s*>",
+            body, re.S | re.I))
+        if _ends:
+            body = body[: _ends[-1].end()]
+        body = _trim_vietnampictorial_related(body, title, all_titles)
+    if slug == "rthken":
+        # 段尾底線分隔裝飾（緊接 </p> 嘅 ____）清走（2026-12-22 審計 3 篇實證）
+        body = re.sub(r"[ \t\r\n]*_{3,}[ \t\r\n]*(?=</p\s*>)", "", body)
+    if slug == "sbscantonese":
+        # 段尾 hashtag metadata（<br>＋#…）保留正文
+        body = re.sub(r"(?:<br\s*/?>\s*)+(?:#[^\s<]+\s*)+(?=</p\s*>)", "", body, flags=re.I)
+    if slug == "rcichinese":
+        # Jina 文章頁會將其他文章段落黐喺署名行之後（50/50 篇實證 2026-12-16）：
+        # 「adaptation en chinois par …」署名行連同之後其他文章內容全部切走
+        _credits = re.search(
+            r"<p\b[^>]*>[^<]*adaptation en chinois par[^<]*</p\s*>", body, re.I)
+        if _credits:
+            body = body[: _credits.start()]
+    if slug == "matsunews":
+        # 正文之後接站方相關文章／論壇列表（畸形 <h3 <li ...> 一堆連結，2026-12-22 審計）
+        _rel = re.search(r"<h3\s+<li", body)
+        if _rel:
+            body = body[:_rel.start()]
     body = _sanitize_body(body, slug)
+    body = _drop_leading_title(body, title)
+    body = _trim_related_tail(body, slug)
+    if slug == "abcchinese":
+        body = _trim_abc_english_topics(body)
+    if slug == "nhandan":
+        body = _trim_nhandan_tail(body)
     if slug == "vovworld":
         # 舊格式 Jina 全頁：H2 文章標題之前成段導航（語言列／選單／聯絡方式）切走，
         # 標題之後到 Tag: 頁腳之前先係正文（2026-12-15 實證，nav 佔成頁三成）
@@ -1409,7 +2248,6 @@ def clean_article_html(slug, html_text, drop_srcs=frozenset(), drop_texts=frozen
         lambda m: m.group(1) + repair_malformed_url(m.group(2)) + m.group(3), body
     )
     out = []
-    ads = []
     pos = 0
     seen_img_ids = set()
     seen_texts = set()
@@ -1434,13 +2272,6 @@ def clean_article_html(slug, html_text, drop_srcs=frozenset(), drop_texts=frozen
                 if all(v == "junk" or real_src(s) in drop_srcs for v, s in zip(verdicts, srcs)):
                     pos = m.end()
                     continue
-                if any(v == "ad" for v in verdicts) and all(
-                    v == "ad" or real_src(s) in drop_srcs for v, s in zip(verdicts, srcs)
-                ):
-                    if block not in ads:
-                        ads.append(block)
-                    pos = m.end()
-                    continue
             if srcs and text:
                 def _dedup_img_tag(mm):
                     sm = _ATTR_RE.search(mm.group(0))
@@ -1461,9 +2292,8 @@ def clean_article_html(slug, html_text, drop_srcs=frozenset(), drop_texts=frozen
             if verdict == "junk" or (drop_texts and text in drop_texts):
                 pos = m.end()
                 continue
-            if verdict == "ad":
-                if block not in ads:
-                    ads.append(block)
+            if (drop_tail_texts and text in drop_tail_texts
+                    and m.start() >= len(body) * 0.9):
                 pos = m.end()
                 continue
             if _is_ad_widget_block(block, text) or _is_nav_link_block(block):
@@ -1490,20 +2320,16 @@ def clean_article_html(slug, html_text, drop_srcs=frozenset(), drop_texts=frozen
         else:
             src = _ATTR_RE.search(block)
             src = src.group(1) if src else ""
-            if src:
-                ident = img_identity(src)
-                if ident in seen_img_ids:
-                    pos = m.end()
-                    continue
-                seen_img_ids.add(ident)
-            verdict = classify(slug, "img", src) if src else "keep"
-            if verdict == "junk" or (src and real_src(src) in drop_srcs):
+            if not src:
                 pos = m.end()
                 continue
-            if verdict == "ad":
-                ad_block = "<p>" + block + "</p>"
-                if ad_block not in ads:
-                    ads.append(ad_block)
+            ident = img_identity(src)
+            if ident in seen_img_ids:
+                pos = m.end()
+                continue
+            seen_img_ids.add(ident)
+            verdict = classify(slug, "img", src)
+            if verdict == "junk" or real_src(src) in drop_srcs:
                 pos = m.end()
                 continue
         out.append(block)
@@ -1534,7 +2360,7 @@ def clean_article_html(slug, html_text, drop_srcs=frozenset(), drop_texts=frozen
         _credits = re.search(
             r"<p\b[^>]*>[^<]*adaptation en chinois par[^<]*</p\s*>", body, re.I)
         if _credits:
-            body = body[: _credits.end()]
+            body = body[: _credits.start()]
     if slug in ("hakkanews", "rnzchinese"):
         # 文末相關文章 rail：連續「圖片＋圖說／標題卡」成群剔走（hakkanews 20 篇、
         # rnzchinese 29 篇實證 2026-12-16）；單張結尾相保留
@@ -1545,14 +2371,22 @@ def clean_article_html(slug, html_text, drop_srcs=frozenset(), drop_texts=frozen
         _trimmed, _removed = _trim_trailing_headlines(body)
         if _removed >= 3:
             body = _trimmed
-    if ads:
-        divider = "" if AD_DIVIDER in body else AD_DIVIDER + "\n"
-        body = body.rstrip() + "\n" + divider + "\n".join(ads) + "\n"
+    if slug == "twreporter":
+        body = _trim_twreporter_cards(body)
+    if slug == "unescozh":
+        body = _trim_unescozh_cards(body)
+    if slug == "rtinews":
+        body = _trim_rtinews_tail(body)
+    body = _trim_tail_nonarticle(body, title, all_titles, slug)
+    if slug == "abcchinese":
+        body = _trim_abc_english_topics(body)
+    if slug == "nhandan":
+        body = _trim_nhandan_tail(body)
     # 唔好把 <html><body> wrapper 帶入 feed：Atom content 應該係 HTML fragment，
     # 全文件 wrapper 有啲閱讀器會渲染怪（2026-12-15 全樹審計 4591 篇受影響）
     if extra_visible_texts:
         _visible_texts |= set(extra_visible_texts)
-    return _dedupe_alt_and_captions(body, _visible_texts) + footer
+    return _dedupe_alt_and_captions(body, _visible_texts, slug) + footer
 
 
 def _iter_item_srcs(items):
@@ -1592,7 +2426,7 @@ def _crossdup_threshold(slug, total, min_count, min_ratio, overrides=None):
 
 
 def crossdup_srcs(slug, items):
-    """計算跨文章重複出現嘅站方圖片（只對 CROSSDUP_SLUGS 生效；廣告圖唔當站飾剔，依規則搬文末）。"""
+    """計算跨文章重複出現嘅站方圖片（只對 CROSSDUP_SLUGS 生效；廣告圖已經當 junk 剔走，唔使豁免）。"""
     if slug not in CROSSDUP_SLUGS or not items:
         return frozenset()
     counts = {}
@@ -1601,12 +2435,12 @@ def crossdup_srcs(slug, items):
     threshold = _crossdup_threshold(slug, len(items), CROSSDUP_MIN_COUNT, CROSSDUP_MIN_RATIO)
     return frozenset(
         src for src, n in counts.items()
-        if n >= threshold and classify(slug, "img", src) != "ad"
+        if n >= threshold
     )
 
 
 def crossdup_texts(slug, items):
-    """計算跨文章重複出現嘅樣板文字（只對 TEXT_CROSSDUP_SLUGS 生效；廣告文字唔當樣板剔，依規則搬文末）。"""
+    """計算跨文章重複出現嘅樣板文字（只對 TEXT_CROSSDUP_SLUGS 生效；廣告文字已經當 junk 剔走，唔使豁免）。"""
     if slug not in TEXT_CROSSDUP_SLUGS or not items:
         return frozenset()
     counts = {}
@@ -1618,24 +2452,105 @@ def crossdup_texts(slug, items):
     )
     return frozenset(
         text for text, n in counts.items()
-        if n >= threshold and classify(slug, "text", text) != "ad"
+        if n >= threshold
         and text != "本摘要由AI辅助生成，仅供参考"  # 8world AI 摘要標籤係刻意顯示，唔當樣板剔
     )
 
 
+_TAIL_DUP_SKIP_RE = re.compile(
+    r"^(?:照片|图片|圖片|Photo|Image|Credit|图|圖|資料來源|来源|來源)\s*[:：]", re.I,
+)
+
+
+def _tail_duplicate_from_occurrences(slug, per_item_occurrences):
+    """跨文章重複出現、喺某篇係文末（≥90%）但喺另一篇係中段（<85%）嘅長段落＝
+    文章頁尾部黐錯嘅另一篇文章內容（rcichinese 無署名文章實證）。"""
+    if slug != "rcichinese":
+        return frozenset()
+    occ = {}
+    for occurrences in per_item_occurrences:
+        seen = {}
+        for text, pos in occurrences:
+            t = " ".join((text or "").split())
+            if len(t) < 30 or t in seen:
+                continue
+            seen[t] = pos
+        for t, pos in seen.items():
+            occ.setdefault(t, []).append(pos)
+    out = set()
+    for t, positions in occ.items():
+        if len(positions) < 2 or _TAIL_DUP_SKIP_RE.match(t):
+            continue
+        if any(p >= 0.9 for p in positions) and any(p < 0.85 for p in positions):
+            out.add(t)
+    return frozenset(out)
+
+
+def tail_duplicate_texts(slug, raw_bodies):
+    """HTML 版本：喺 raw content_html 列表度揾尾部黐錯段落。"""
+    per = []
+    for body in raw_bodies or ():
+        if not body:
+            per.append([])
+            continue
+        idx = body.find("<hr/><p>原文出處：")
+        if idx < 0:
+            idx = body.find("<hr/><p>📄")
+        if idx >= 0:
+            body = body[:idx]
+        occ = []
+        for m in _BLOCK_RE.finditer(body):
+            blk = m.group(0)
+            if not blk.startswith("<p") or "<img" in blk:
+                continue
+            t = _text_of(blk)
+            if len(t) >= 30:
+                occ.append((t, m.start() / max(1, len(body))))
+        per.append(occ)
+    return _tail_duplicate_from_occurrences(slug, per)
+
+
+def tail_duplicate_texts_lines(slug, line_lists):
+    """Markdown 版本：喺 articles lines 列表度揾尾部黐錯段落。"""
+    per = []
+    for lines in line_lists or ():
+        body = []
+        for line in lines:
+            if line.startswith("> 原文出處："):
+                break
+            body.append(line)
+        n = max(1, len(body))
+        occ = []
+        for i, line in enumerate(body):
+            s = line.strip()
+            if not s or s == "---" or s.startswith(("![", "<", "*", "#")):
+                continue
+            t = re.sub(r"\s+", " ", s)
+            if len(t) >= 30:
+                occ.append((t, i / n))
+        per.append(occ)
+    return _tail_duplicate_from_occurrences(slug, per)
+
+
 def dedup_items(slug, items):
-    """組 feed 之前：剔走跨文章重複出現嘅站方圖片同樣板文字。"""
+    """組 feed 之前：剔走跨文章重複出現嘅站方圖片同樣板文字，同埋文末相關標題群。"""
     drop = crossdup_srcs(slug, items)
     drop_t = crossdup_texts(slug, items)
-    if not drop and not drop_t:
+    drop_tail = tail_duplicate_texts(slug, [it.get("content_html") or "" for it in items])
+    titles = frozenset(it.get("title") or "" for it in items)
+    if not drop and not drop_t and not drop_tail and not titles:
         return items
     for it in items:
         it["content_html"] = clean_article_html(
-            slug, it.get("content_html") or "", drop_srcs=drop, drop_texts=drop_t
+            slug, it.get("content_html") or "", drop_srcs=drop, drop_texts=drop_t,
+            drop_tail_texts=drop_tail,
+            title=it.get("title") or "", all_titles=titles,
         )
         if it.get("content_hd") is not None:
             it["content_hd"] = clean_article_html(
-                slug, it["content_hd"], drop_srcs=drop, drop_texts=drop_t
+                slug, it["content_hd"], drop_srcs=drop, drop_texts=drop_t,
+                drop_tail_texts=drop_tail,
+                title=it.get("title") or "", all_titles=titles,
             )
     return items
 
@@ -1644,10 +2559,24 @@ def _norm_text(s):
     return re.sub(r"\s+", "", html_mod.unescape(s or ""))
 
 
+def cleaned_content_has_substance(slug, body, title=""):
+    """清理後 HTML 空殼判斷（XML／MD 遷移共用；同 has_substance 嘅正文判斷一致）。"""
+    body = body or ""
+    text = re.sub(r"<[^>]+>", " ", html_mod.unescape(body))
+    text = re.sub(r"\s+", " ", text).strip()
+    if "<img" not in body and re.fullmatch(r"https?://\S+", text):
+        return False
+    if slug != "cofacts" and "<img" not in body and _norm_text(text) and \
+            _norm_text(text) == _norm_text(title):
+        return False
+    return len(text) >= 20 or "<img" in body
+
+
 def has_substance(it, slug=None):
     """空殼判斷：內文冇文字、冇圖、連摘要都冇（通常係抓取失敗／提取唔到內文）。"""
     body = it.get("content_html") or ""
-    text = re.sub(r"<[^>]+>", " ", body).strip()
+    text = re.sub(r"<[^>]+>", " ", html_mod.unescape(body)).strip()
+    title = it.get("title") or ""
     # 正文淨係一條 URL、冇圖（cofacts 分享影片條目實證 35 篇：標題同正文都係
     # Facebook/YouTube 連結，冇任何查核內容）＝空殼，唔可以當文章收貨
     if "<img" not in body and re.fullmatch(r"https?://\S+", text):
@@ -1655,11 +2584,17 @@ def has_substance(it, slug=None):
     # 內文只係標題本身、又冇圖（montsame legacy mpost 頁實證，2026-12-15）＝空殼；
     # cofacts 文章本身就係短事實查核句、標題等於全文，屬正常內容唔剔
     if slug != "cofacts" and "<img" not in body and _norm_text(text) and \
-            _norm_text(text) == _norm_text(it.get("title") or ""):
+            _norm_text(text) == _norm_text(title):
         return False
     if len(text) >= 20 or "<img" in body:
         return True
-    return len((it.get("summary") or "").strip()) >= 20
+    summary = (it.get("summary") or "").strip()
+    if len(summary) >= 20:
+        # 摘要只係標題重複（rthkch「... - RTHK」實證）唔可以當救援內容
+        stitle = norm_title_key(summary)
+        if not stitle or (stitle != norm_title_key(title) and stitle != norm_title_key(text)):
+            return True
+    return False
 
 
 def filter_substance(items, slug=None):

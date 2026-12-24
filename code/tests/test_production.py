@@ -124,22 +124,31 @@ class DedupImageTests(unittest.TestCase):
         self.assertEqual(out.count("<img"), 1)
 
 
-class AdShownTests(unittest.TestCase):
-    # 用戶政策：來源網站嘅真廣告要顯示（多謝來源媒體），分類做 ad 嘅內容搬去文末保留，唔好剔除
-    def test_ad_text_kept_at_end_with_divider(self):
+class AdRemovedTests(unittest.TestCase):
+    # 用戶 2026-12-22 定版：廣告／推廣唔屬於文章內容，一律剔走（唔再搬文末）
+    def test_ad_text_removed(self):
         html = ('<p>正常段落內容，講述事件經過同背景資料，夠長先叫合格。</p>'
                 '<p>獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。</p>')
         out = clean_article_html("twreporter", html)
-        self.assertIn("獨立的精神，是自由思想的條件", out)
-        self.assertLess(out.index("正常段落內容"), out.index("廣告說明"))
-        self.assertLess(out.index("廣告說明"), out.index("獨立的精神"))
+        self.assertNotIn("獨立的精神，是自由思想的條件", out)
+        self.assertNotIn("廣告說明", out)
+        self.assertIn("正常段落內容", out)
 
-    def test_ad_image_kept_at_end(self):
+    def test_ad_image_removed(self):
         html = ('<p>正常段落內容，講述事件經過同背景資料。</p>'
                 '<p><img src="https://imgcdn.cna.com.tw/www/website/img/support.svg"></p>')
         out = clean_article_html("cna", html)
-        self.assertIn("support.svg", out)
-        self.assertLess(out.index("正常段落內容"), out.index("support.svg"))
+        self.assertNotIn("support.svg", out)
+        self.assertIn("正常段落內容", out)
+
+    def test_legacy_ad_divider_removed(self):
+        html = ('<p>正常段落內容，講述事件經過同背景資料，夠長先叫合格。</p>'
+                '<hr/><p>⚠️ <b>廣告說明：</b>以下廣告由來源網站提供。Ads below are served by the source website.</p>'
+                '<p>贊助呼籲內容。</p>')
+        out = clean_article_html("demo", html)
+        self.assertNotIn("廣告說明", out)
+        self.assertNotIn("贊助呼籲", out)
+        self.assertIn("正常段落內容", out)
 
     def test_legit_similar_text_kept_inline(self):
         html = '<p>獨立調查顯示，事件經過多個單位交叉確認，資料來源完整可信。</p>'
@@ -3406,16 +3415,16 @@ class HeadingBlockTests(unittest.TestCase):
         self.assertIn("臺中市府新人事", out)
         self.assertIn("首波13人小內閣", out)
 
-    def test_midarticle_further_reading_link_paragraph_not_cut(self):
+    def test_midarticle_further_reading_link_marker_dropped_body_kept(self):
         # dwchinese 實證：文章中段有「延伸閱讀： 標題」連結段，後面仲有成段正文；
-        # 段文字唔係淨係 marker（inner 含標題文字），_trim_related_tail 唔可以切走
+        # 政策（2026-12-22）：marker 段本身剔走，但唔可以切走後面正文
         from feed_clean import clean_article_html
         html = ("<p>他表示，如果這一趨勢在未來幾年持續下去，可能會有更多工作崗位流失。</p> "
                 "<p>延伸閱讀： 德國工業每月流失1.5萬就業崗位 </p> "
                 "<p>維特邁耶指出，德國工業正面臨嚴峻且日益加劇的挑戰。他呼籲德國政府降低非薪水性勞動力成本。</p> "
                 "<p>此外，維特邁耶還呼籲柏林方面和歐盟為鋼鐵加工企業提供更有力的支持。</p>")
         out = clean_article_html("dwchinese", html)
-        self.assertIn("延伸閱讀", out)
+        self.assertNotIn("延伸閱讀", out)
         self.assertIn("維特邁耶指出", out)
         self.assertIn("提供更有力的支持", out)
 
@@ -3882,8 +3891,9 @@ class BoilerplateTailTests(unittest.TestCase):
                 "<p>John Paul Tasker de CBC News, adaptation en chinois par Donna Chan.</p>"
                 "<p>另一篇文章嘅段落，唔应该出现喺呢篇文入面。" + "字" * 20 + "</p>")
         out = clean_article_html("rcichinese", body)
-        self.assertIn("adaptation en chinois par Donna Chan", out)
+        self.assertNotIn("adaptation en chinois par Donna Chan", out)
         self.assertNotIn("另一篇文章", out)
+        self.assertIn("正文第一段", out)
 
     def test_hakkanews_trailing_media_cards_trimmed(self):
         try:
@@ -4029,17 +4039,17 @@ class ResidualBoilerplateTests(unittest.TestCase):
         self.assertNotIn("United Nations Development Programme", out)
         self.assertIn("联合国新闻事件", out)
 
-    def test_sbs_follow_promo_classified_as_ad(self):
+    def test_sbs_follow_promo_removed(self):
         try:
-            from feed_clean import clean_article_html, AD_DIVIDER
+            from feed_clean import clean_article_html
         except Exception:
             self.skipTest("feed_clean deps not installed")
         body = ('<p>正文段落，讲述澳元新闻事件。' + "字" * 40 + "</p>"
                 "<p>瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 。</p>")
         out = clean_article_html("sbschinese", body)
         self.assertIn("正文段落", out)
-        self.assertIn(AD_DIVIDER, out)
-        self.assertLess(out.index("正文段落"), out.index("瀏覽更多最新時事資訊"))
+        self.assertNotIn("瀏覽更多最新時事資訊", out)
+        self.assertNotIn("廣告說明", out)
 
 
 class PlaintextEntityEdgeTests(unittest.TestCase):
@@ -4099,3 +4109,190 @@ class PlaintextEntityEdgeTests(unittest.TestCase):
         self.assertNotIn("&quot;", out)
         self.assertNotIn("alt=", out)
         self.assertIn('<em>He said "largest ever" and it\'s done.</em>', out)
+
+
+class FullCleanup20261224Tests(unittest.TestCase):
+    """2026-12-24 全量清理：非文章內容區塊（XML／MD 兩邊一致）。"""
+
+    PROSE = "<p>正文段落，講述採訪內容，長度足夠二十個字以上。</p>"
+
+    def test_twreporter_cards_removed_xml_and_md(self):
+        try:
+            import clean_feeds
+            from feed_clean import clean_article_html
+        except Exception:
+            self.skipTest("deps not installed")
+        html = self.PROSE
+        for i in range(2):
+            html += ('<p><img src="https://www.twreporter.org/images/c%d-w400.jpg" /></p>'
+                     '<p align="center"><em>卡標題%d</em></p>'
+                     '<p>卡摘要%d，內容長度超過十五個字以上。</p>' % (i, i, i))
+        out = clean_article_html("twreporter", html)
+        self.assertIn("正文段落", out)
+        self.assertNotIn("卡標題", out)
+        self.assertNotIn("卡摘要", out)
+        self.assertNotIn("c0-w400", out)
+        lines = ["### 正文標題", "", "正文段落，講述採訪內容，長度足夠二十個字以上。"]
+        for i in range(2):
+            lines += ["",
+                      '<div align="center"><img src="https://www.twreporter.org/images/c%d-w400.jpg"></div>' % i,
+                      "", '<p align="center"><em>卡標題%d</em></p>' % i, "",
+                      "卡摘要%d，內容長度超過十五個字以上。" % i]
+        md = "\n".join(clean_feeds._trim_md_slug_specific(lines, "twreporter"))
+        self.assertIn("正文段落", md)
+        self.assertNotIn("卡標題", md)
+        self.assertNotIn("c0-w400", md)
+
+    def test_unescozh_small_cards_rail_xml_and_md(self):
+        try:
+            import clean_feeds
+            from feed_clean import clean_article_html
+        except Exception:
+            self.skipTest("deps not installed")
+        rail = "".join(
+            '<p><img src="https://e.com/small_fixed/a%d.jpg" /></p>'
+            '<p align="center"><em>雜誌%d</em></p>' % (i, i) for i in range(2))
+        out = clean_article_html("unescozh", self.PROSE + rail)
+        self.assertIn("正文段落", out)
+        self.assertNotIn("small_fixed", out)
+        self.assertNotIn("雜誌", out)
+        lines = ["### T", "", "正文段落，講述採訪內容，長度足夠二十個字以上。"]
+        for i in range(2):
+            lines += ["",
+                      '<div align="center"><img src="https://e.com/small_fixed/a%d.jpg"></div>' % i,
+                      "", '<p align="center"><em>雜誌%d</em></p>' % i]
+        md = "\n".join(clean_feeds._trim_md_slug_specific(lines, "unescozh"))
+        self.assertIn("正文段落", md)
+        self.assertNotIn("small_fixed", md)
+        self.assertNotIn("雜誌", md)
+
+    def test_rtinews_small_tail_cards_removed_main_image_kept(self):
+        try:
+            import clean_feeds
+            from feed_clean import clean_article_html
+        except Exception:
+            self.skipTest("deps not installed")
+        html = ('<p><img src="https://e.com/listimg/2026/LIST/a.jpg" /></p>'
+                + self.PROSE
+                + '<p><img src="https://e.com/listimg/2026/x/small/b.jpg" /></p>'
+                + '<p align="center"><em>相關標題一</em></p>')
+        out = clean_article_html("rtinews", html)
+        self.assertIn("LIST/a.jpg", out)
+        self.assertIn("正文段落", out)
+        self.assertNotIn("/small/", out)
+        self.assertNotIn("相關標題一", out)
+        lines = ["### T", "",
+                 '<div align="center"><img src="https://e.com/listimg/2026/LIST/a.jpg"></div>', "",
+                 "正文段落，講述採訪內容，長度足夠二十個字以上。", "",
+                 '<div align="center"><img src="https://e.com/listimg/2026/x/small/b.jpg"></div>', "",
+                 "相關標題一"]
+        md = "\n".join(clean_feeds._trim_md_slug_specific(lines, "rtinews"))
+        self.assertIn("LIST/a.jpg", md)
+        self.assertIn("正文段落", md)
+        self.assertNotIn("/small/", md)
+        self.assertNotIn("相關標題一", md)
+
+    def test_rcichinese_trailing_duplicate_text_dropped(self):
+        try:
+            from feed_clean import tail_duplicate_texts, clean_article_html
+        except Exception:
+            self.skipTest("deps not installed")
+        dup = "委員會內多名議員對盧特尼克全力攻擊，而盧特尼克在超過三小時的質詢期間，表現出態度強硬、極力辯護、好斗且毫無歉意的姿態。"
+        mid = "<p>%s</p><p>%s</p>" % (dup, "甲" * 200)
+        tail = "<p>%s</p><p>%s</p><p>%s</p>" % ("乙" * 500, "丙" * 100, dup)
+        drop = tail_duplicate_texts("rcichinese", [mid, tail])
+        self.assertIn(dup, drop)
+        out = clean_article_html("rcichinese", tail, drop_tail_texts=drop)
+        self.assertIn("乙", out)
+        self.assertNotIn(dup, out)
+
+    def test_hkcitycreation_related_marker_xml_and_md(self):
+        try:
+            import clean_feeds
+            from feed_clean import clean_article_html
+        except Exception:
+            self.skipTest("deps not installed")
+        html = ("<p>正文前半，講述新聞內容，長度足夠二十個字以上。</p>"
+                "<p>相關報道：</p>"
+                "<p>正文後半，繼續講述事件細節同背景資料，長度足夠。</p>")
+        out = clean_article_html("hkcitycreation", html)
+        self.assertNotIn("相關報道", out)
+        self.assertIn("正文前半", out)
+        self.assertIn("正文後半", out)
+        tail = self.PROSE * 3 + "<p>相關報道：</p><p>相關標題一</p><p>相關標題二</p>"
+        out2 = clean_article_html("hkcitycreation", tail)
+        self.assertNotIn("相關報道", out2)
+        self.assertNotIn("相關標題", out2)
+        self.assertIn("正文段落", out2)
+        lines = ["### T", "",
+                 "正文前半，講述新聞內容，長度足夠二十個字以上。", "",
+                 "相關報道：", "",
+                 "正文後半，繼續講述事件細節同背景資料，長度足夠。"]
+        md = "\n".join(clean_feeds._trim_md_slug_specific(lines, "hkcitycreation"))
+        self.assertNotIn("相關報道", md)
+        self.assertIn("正文前半", md)
+        self.assertIn("正文後半", md)
+
+    def test_rthken_underscore_residue_stripped(self):
+        try:
+            import clean_feeds
+            from feed_clean import clean_article_html
+        except Exception:
+            self.skipTest("deps not installed")
+        out = clean_article_html("rthken", self.PROSE + "<p>____</p>")
+        self.assertNotIn("____", out)
+        self.assertIn("正文段落", out)
+        lines = ["### T", "", "正文段落，講述採訪內容，長度足夠二十個字以上。____"]
+        md = "\n".join(clean_feeds._trim_md_slug_specific(lines, "rthken"))
+        self.assertNotIn("____", md)
+        self.assertIn("正文段落", md)
+
+    def test_vietnampictorial_related_title_and_cards_trimmed(self):
+        try:
+            import clean_feeds
+            from feed_clean import clean_article_html
+        except Exception:
+            self.skipTest("deps not installed")
+        other = "其他文章標題：越南軍隊電信集團動工建設數據中心"
+        html = ("<p>正文段落，講述文化活動內容，長度足夠二十個字以上。</p>"
+                "<p>%s</p>"
+                '<p><img src="https://imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/20/120.png" /></p>'
+                '<p align="center"><em>%s</em></p>' % (other, other))
+        out = clean_article_html("vietnampictorial", html, all_titles=[other])
+        self.assertIn("正文段落", out)
+        self.assertNotIn(other, out)
+        self.assertNotIn("120.png", out)
+        done = ("<p>正文段落，講述文化活動內容，長度足夠二十個字以上。</p>"
+                "<p>活動圓滿結束。（完）</p>"
+                '<p><img src="https://imagevietnam.vnanet.vn/MediaUpload/Thumb/x.png" /></p>'
+                '<p align="center"><em>%s</em></p>' % other)
+        out2 = clean_article_html("vietnampictorial", done)
+        self.assertIn("（完）", out2)
+        self.assertNotIn("x.png", out2)
+        lines = ["### T", "", "正文段落，講述文化活動內容，長度足夠二十個字以上。", "",
+                 other, "",
+                 '<div align="center"><img src="https://imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/20/120.png"></div>']
+        md = "\n".join(clean_feeds._trim_md_slug_specific(
+            lines, "vietnampictorial", own_title="T", all_titles=[other]))
+        self.assertIn("正文段落", md)
+        self.assertNotIn(other, md)
+        self.assertNotIn("120.png", md)
+
+    def test_md_cross_article_title_does_not_eat_body_images(self):
+        try:
+            import clean_feeds
+        except Exception:
+            self.skipTest("clean_feeds import failed")
+        own = "圖輯︱千人圍觀法國奇幻夜"
+        other = "移英港人黃雋亮相《全英一叮》 寄語放遠目光：我們有很多可能"
+        lines = ["### " + own, "",
+                 "將燈光融入服飾，舞蹈員隨著音樂翩翩起舞，一個個幻影點亮漆黑的大館檢閱廣場。", "",
+                 "大會形容，街頭巡遊《幻夜舞會》以法國印象派大師雷諾阿和德加的畫作為靈感。"]
+        for i in range(5):
+            lines += ["",
+                      '<div align="center"><img src="https://wsrv.nl/?url=a%d.jpg"></div>'
+                      '<p align="center"><em>P108296%d</em></p>' % (i, i)]
+        lines += ["", other]
+        out = clean_feeds._trim_md_tail(lines, own, [own, other], "hkcitycreation")
+        self.assertEqual(sum("<img" in l for l in out), 5)
+        self.assertNotIn(other, "\n".join(out))

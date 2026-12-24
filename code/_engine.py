@@ -118,9 +118,12 @@ def make_item(ctx, title, link, published=None, author="", content_html="", summ
     author = _CTRL_CHARS_RE.sub("", author).strip()
     if author.startswith("http"):
         author = ""
-    content_html = clean_article_html(ctx.slug, _CTRL_CHARS_RE.sub("", content_html or ""))
+    clean_t = re.sub(r"\*\*([^*]+)\*\*", r"\1", strip_title_suffix(ctx, unescape_text_deep(_CTRL_CHARS_RE.sub("", title.strip())))) or link
+    content_html = clean_article_html(
+        ctx.slug, _CTRL_CHARS_RE.sub("", content_html or ""), title=clean_t
+    )
     return {
-        "title": re.sub(r"\*\*([^*]+)\*\*", r"\1", strip_title_suffix(ctx, unescape_text_deep(_CTRL_CHARS_RE.sub("", title.strip())))) or link,
+        "title": clean_t,
         "link": link,
         "published": published,
         "author": author,
