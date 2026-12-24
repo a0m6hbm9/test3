@@ -472,6 +472,14 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 
 据预测，韩美将在战权移交完成之后研讨调整联合指挥结构，届时一并开展作战计划更新工作。据悉，韩美已就需制定符合未来战争作战体系的作战计划形成共识。（完）
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216990001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：韩国防长姜信哲 韩联社</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122415180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>汉江圣诞集市</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>水上智能救援服务演示</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413710088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔插画展开幕</em></p>
+
 
 ---
 ### 韩国国会向宪院提交最高院长弹劾案举证计划
@@ -490,11 +498,11 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 
 12月22日，在首尔汝矣岛国会大楼，国会弹劾检控团与媒体记者座谈。 韩联社
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122415180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>汉江圣诞集市</em></p>
+
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>水上智能救援服务演示</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413710088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔插画展开幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
 
 
 ---
@@ -509,6 +517,14 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 青瓦台一名高官当天也向媒体记者们表示，从大局来看，双方通过此次会谈取得了新进展，希望媒体能从全局出发看待韩美关系取得的新进展。该官员说，应将特朗普总统提及美对韩贸易逆差问题，以及撤军可能性一事视为一个“小插曲”。
 
 就特朗普涉及撤军可能性的发言，该官员称，特朗普总统的意思并不是真正要撤离驻韩美军，而是出于商业逻辑作出相关发言，即在对韩出现巨额逆差的情况下不必进一步为韩方花费。这也是特朗普的固有话风。（完）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/cms/2025/12/24/48/PCM20251224000048990_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：青瓦台 韩联社</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122415180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>汉江圣诞集市</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>水上智能救援服务演示</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413710088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔插画展开幕</em></p>
 
 
 ---
@@ -544,11 +560,11 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左二）和美国战争部（国防部）部长赫格塞思（右二）举行会晤。 韩联社/国防部供图（图片严禁转载复制）
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122415180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>汉江圣诞集市</em></p>
+
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>水上智能救援服务演示</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413710088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔插画展开幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
 
 
 ---
@@ -568,11 +584,11 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 
 12月22日，在国会，金民锡就多所高校将联合举行集会谴责大法院院长曹喜大弹劾案表明立场。 韩联社
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122415180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>汉江圣诞集市</em></p>
+
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>水上智能救援服务演示</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413710088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔插画展开幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
 
 
 ---
@@ -612,11 +628,11 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122115710001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122415180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>汉江圣诞集市</em></p>
+
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>水上智能救援服务演示</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413710088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔插画展开幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
 
 
 ---
@@ -653,6 +669,14 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 韩国总统李在明和美国总统特朗普于18日（以下均为当地时间）在美国佛罗里达州棕榈滩的海湖庄园举行会谈。特朗普在会上以韩国对美贸易实现顺差为由，公开提及驻韩美军撤离的可能性。分析认为，国防部上述表态被解读为两国国防部门未研究过相关事宜。
 
 被问及韩美能否在定于明年初的第58次韩美安保会议（SCM）上发表韩国从美国收回战时作战指挥权的具体年份时，郑缤娜表示，韩美正在就此进行紧密的协调沟通，将在韩美安保会议之前持续展开协商，争取取得积极成果。据悉，韩美防长于15日在美国举行会谈，对2027年初在美举行的第58次韩美安保会议推动包括公布战时作战指挥权移交目标年份在内的韩美同盟现代化议题取得进展表示期待。（完）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/08/10/PYH2026081006000001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：郑缤娜 韩联社</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122415180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>汉江圣诞集市</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>水上智能救援服务演示</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413710088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔插画展开幕</em></p>
 
 
 ---
@@ -700,11 +724,11 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 12月21日，在京畿道城南市的首尔机场，李在明（左）和夫人金惠景结束美国、秘鲁之行后回国。 韩联社
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122415180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>汉江圣诞集市</em></p>
+
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>水上智能救援服务演示</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413710088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔插画展开幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
 
 
 ---
@@ -726,11 +750,11 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 金民锡认为，在弹劾审判过程中，国民将能了解到更多争点和事实真相，舆情会随之发生变化。（完）
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122415180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>汉江圣诞集市</em></p>
+
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>水上智能救援服务演示</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413710088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔插画展开幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
 
 
 ---
@@ -780,11 +804,11 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 人口方面，朝鲜总人口为2594万人，约为韩国（5182万人）的一半。韩朝人口总量为7776万人。朝鲜总和生育率为1.59，较韩国高出0.79。朝鲜男女预期寿命分别为72.8岁和79.1岁，较韩国分别短8.4岁和7.8岁。（完）
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122415180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>汉江圣诞集市</em></p>
+
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>水上智能救援服务演示</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413710088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔插画展开幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
 
 
 ---
@@ -812,11 +836,11 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201230004200_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122415180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>汉江圣诞集市</em></p>
+
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>水上智能救援服务演示</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413710088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔插画展开幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
 
 
 ---
@@ -854,11 +878,11 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 12月23日，在首尔明洞，“2027韩国购物季”活动开幕式举行。图为韩国文化体育观光部长官姜由祯（左三）和韩国访韩年委员会委员长、新罗酒店社长李富真（右三）等人士合影留念。 韩联社
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122415180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>汉江圣诞集市</em></p>
+
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>水上智能救援服务演示</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413710088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔插画展开幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
 
 
 ---
@@ -884,11 +908,11 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 KOSDAQ收盘报740.53点，较前一交易日下跌3.74点。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>水上智能救援服务演示</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413710088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔插画展开幕</em></p>
-
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122404430088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>兴高采烈迎寒假</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122403420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>春川大雾弥漫</em></p>
 
 
 ---
@@ -898,11 +922,11 @@ KOSDAQ收盘报740.53点，较前一交易日下跌3.74点。
 
 KOSPI收盘报5223.44点，较前一交易日上升50.03点。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122415180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>汉江圣诞集市</em></p>
+
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>水上智能救援服务演示</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413710088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔插画展开幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
 
 
 ---
@@ -920,11 +944,11 @@ KOSPI收盘报5223.44点，较前一交易日上升50.03点。
 
 KOSPI开盘报5200.64点，较前一交易日上升27.23点。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122415180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>汉江圣诞集市</em></p>
+
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>水上智能救援服务演示</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413710088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔插画展开幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
 
 
 ---
@@ -934,11 +958,11 @@ KOSPI开盘报5200.64点，较前一交易日上升27.23点。
 
 KOSDAQ开盘报745.65点，较前一交易日上升1.38点。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122415180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>汉江圣诞集市</em></p>
+
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>水上智能救援服务演示</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413710088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔插画展开幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
 
 
 ---
@@ -976,11 +1000,11 @@ KOSDAQ开盘报745.65点，较前一交易日上升1.38点。
 
 KOSDAQ收盘报744.27点，较前一交易日下跌14.92点。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122415180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>汉江圣诞集市</em></p>
+
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>水上智能救援服务演示</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413710088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔插画展开幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
 
 
 ---
@@ -990,11 +1014,11 @@ KOSDAQ收盘报744.27点，较前一交易日下跌14.92点。
 
 KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>水上智能救援服务演示</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413710088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔插画展开幕</em></p>
-
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122404430088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>兴高采烈迎寒假</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122403420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>春川大雾弥漫</em></p>
 
 
 ---
@@ -1024,11 +1048,11 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 12月22日，在中央政府首尔办公楼，李炯日（左三）介绍“2027年度经济政策方向”等。 韩联社
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122415180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>汉江圣诞集市</em></p>
+
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>水上智能救援服务演示</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413710088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔插画展开幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
 
 
 ---
@@ -1054,11 +1078,11 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 12月23日，在首尔西大门区延世路举行的“为守护民主宪政秩序的全国大学总学生会共同行动”总动员预备大会上，学生们正在呼喊口号，反对弹劾大法院（最高法院）院长曹喜大。 韩联社
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122415180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>汉江圣诞集市</em></p>
+
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>水上智能救援服务演示</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413710088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔插画展开幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
 
 
 ---
@@ -1082,11 +1106,11 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 12月23日，韩国学生和市民行进，抗议国会通过大法院（最高法院）院长曹喜大弹劾案。 韩联社
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122415180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>汉江圣诞集市</em></p>
+
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>水上智能救援服务演示</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413710088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔插画展开幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
 
 
 ---
@@ -1133,6 +1157,14 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 数据显示，10月单月出生人口为2.4万人，创2019年以来同期最高水平，同比增加11%。韩国国家数据处表示，近两年来结婚登记数量回升、30多岁女性人口增加，以及人们对生育的认知趋于积极等因素，对出生人口增长产生了影响。若这一趋势得以延续，今年全年出生人口有望连续三年增长。
 
 另外，10月总和生育率为0.9，同比增加0.08；结婚登记量为1.7万对，同比减少12.9%，已连续3个月下降；离婚登记量为7426对，同比减少0.7%。尽管出生人口有所增加，但死亡人口仍多于出生人口，韩国10月人口自然减少7077人。（完）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/25/PYH2026112509450001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：儿童用品卖场 韩联社</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122415180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>汉江圣诞集市</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>水上智能救援服务演示</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413710088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔插画展开幕</em></p>
 
 
 ---
@@ -1196,11 +1228,11 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 2026年12月17日韩国主要报纸头条新闻
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122415180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>汉江圣诞集市</em></p>
+
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>水上智能救援服务演示</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413710088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔插画展开幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
 
 2026年12月23日韩国主要报纸头条新闻
 
@@ -1268,11 +1300,11 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 2025年 韩国太空新创公司INNOSPACE研制的运载火箭“韩光-NANO”号正常发射升空，但因箭体异常而坠落。这是韩国民营企业首次执行商业发射任务。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122415180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>汉江圣诞集市</em></p>
+
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>水上智能救援服务演示</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413710088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔插画展开幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
 
 
 ---
@@ -1394,6 +1426,14 @@ BIGBANG东京巨蛋演出现场 YG娱乐供图（图片严禁转载复制）
 
 韩国盖洛普自11月12日至12月2日，面向除济州外的全国1753名13周岁以上民众进行了关于“今年表现最活跃艺人”的问卷调查，并于16日公布调查结果。结果显示，选择朴宝剑的受访者最多，占11.6%。朴宝剑去年凭借奈飞（Netflix）剧集《苦尽柑来遇见你》获评第一，今年虽未推出新的影视作品，但仍成功守住榜首位置，连续两年成为最闪耀艺人。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/18/ACK20261218001200881_02_i_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：朴宝剑 韩联社</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122415180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>汉江圣诞集市</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>水上智能救援服务演示</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413710088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔插画展开幕</em></p>
+
 
 ---
 ### 韩国K-POP专辑年销量时隔3年再破亿张
@@ -1442,11 +1482,11 @@ Circle Chart分析称，黑胶唱片（LP）和通过二维码或NFC芯片下载
 
 今年5月，“我故乡”女足队曾访韩参加2025—2026赛季亚足联女子冠军联赛，先后击败韩国水原FC女子足球队和日本日视东京绿茵美人队，夺得冠军。（完）
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122415180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>汉江圣诞集市</em></p>
+
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>水上智能救援服务演示</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413710088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔插画展开幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
 
 
 ---
@@ -1502,6 +1542,14 @@ BIGBANG表示，“我们9年前许下一定会再来的承诺，而现在终于
 
 BIGBANG将通过此轮世巡在全球20座城市共举办41场演唱会。他们还将于本月26日至27日在瑞穗PayPay福冈巨蛋举行演唱会，为日本四大巨蛋演出画上句号。（完）
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/16/ACK20261216002200881_02_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122415180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>汉江圣诞集市</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>水上智能救援服务演示</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413710088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔插画展开幕</em></p>
+
 
 ---
 ### 韩片《可能的爱》入围奥斯卡最佳国际影片短名单
@@ -1525,17 +1573,3 @@ BIGBANG将通过此轮世巡在全球20座城市共举办41场演唱会。他们
 综合当地媒体报道，《可能的爱》荣获NYFCO最佳剧本奖和最佳国际影片奖，领衔主演全度妍获得最佳女主角奖。这是全度妍继获得纽约影评人协会奖和洛杉矶影评人协会奖后，再次摘得影评人协会颁发的表演类奖项。此外，美国南东影评人协会（SEFCA）同一天公布年度十佳影片榜，《可能的爱》位列第九。
 
 《可能的爱》最近广受国际影评界好评。美国电影媒体网站IndieWire面向17个国家和地区的94名影评人进行调查后发布的榜单显示，《可能的爱》在年度最佳影片榜上排名第二，在2026年度最佳导演和最佳剧本评选中位列第一，全度妍则领跑2026年度最佳演技榜。（完）
-
-
----
-### NewJeans《Ditto》Spotify播放量破10亿
-
-*2026-12-15 14:19｜边龙珠*
-
-韩联社首尔12月15日电 经纪公司ADOR于15日表示，旗下女团NewJeans的热曲《Ditto》在全球最大音乐流媒体平台Spotify上的播放量突破10亿次大关。
-
-截至13日，《Ditto》累计播放量达到10.00368217亿次。这是继《OMG》后，NewJeans第二首在Spotify上累计播放量破10亿次的歌曲。
-
-《Ditto》是2022年12月发布的单曲辑《OMG》的收录曲。NewJeans凭借这首歌跻身公告牌百强单曲榜和英国官方排行榜百强单曲榜。
-
-另外，NewJeans明年上半年将由谐潾和惠仁两人继续以组合形式推出新专辑，回归歌坛。其余成员中，玟池将以演员身份活动，HANNI（范玉欣）则将以个人歌手身份开展活动。（完）

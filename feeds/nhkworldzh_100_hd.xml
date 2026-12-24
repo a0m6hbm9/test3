@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www3.nhk.or.jp/nhkworld/zh/</id>
   <title>NHK WORLD-JAPAN 中文新聞</title>
-  <updated>2026-12-24T13:36:54+09:00</updated>
+  <updated>2026-12-24T16:15:05+09:00</updated>
   <author>
     <name>NHK WORLD-JAPAN 中文新聞</name>
   </author>
@@ -13,7 +13,7 @@
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261224_ML01/</id>
     <title>中国商务部以未经许可出口金属镓为由处罚两家日系企业</title>
-    <updated>2026-12-24T04:36:54+00:00</updated>
+    <updated>2026-12-24T14:22:38+09:00</updated>
     <content type="html"><![CDATA[<p>中国商务部12月23日宣布，对两家日系企业处以共计125亿日元的罚款，理由是这两家企业“未经许可擅自大量出口管制物项金属镓”。金属镓是被用作半导体材料的稀有金属。
 </p>
 <p>今年6月和7月，商务部以涉嫌违反《中华人民共和国出口管制法》相关规定为由，分别对生产加工半导体相关材料的大型化工产品制造商信越化学工业公司的子公司和总部位于神户的三德公司的子公司立案调查。据称，经查两家企业规避中国出口管制措施，未经许可擅自大量出口管制物项金属镓。对此，商务部决定没收其违法所得，并处以总计超过5亿元人民币，约合125亿日元的罚款。
@@ -34,12 +34,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:36:54+09:00</published>
+    <published>2026-12-24T14:22:38+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261224de96600/</id>
     <title>日本驻俄使馆对被拘记者进行第三次领事探视</title>
-    <updated>2026-12-24T04:36:54+00:00</updated>
+    <updated>2026-12-24T14:22:38+09:00</updated>
     <content type="html"><![CDATA[<p>12月23日，位于俄罗斯首都莫斯科的日本驻俄大使馆表示，已对以涉嫌从事间谍活动为由被俄罗斯安全部门拘押的《北海道新闻》记者今井裕纪进行了第三次“领事探视”。
 </p>
 <p>据悉，日本大使馆工作人员等前往莫斯科的列福尔托沃看守所对今井进行了探视，并确认到其健康状况没有问题。
@@ -62,12 +62,62 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:36:54+09:00</published>
+    <published>2026-12-24T14:22:38+09:00</published>
+  </entry>
+  <entry>
+    <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261224_ML02/</id>
+    <title>外交文件披露日本前首相村山富市访问卢沟桥前的表态</title>
+    <updated>2026-12-24T14:22:38+09:00</updated>
+    <content type="html"><![CDATA[<p>1995年，时任日本首相村山富市作为日本首相首次访问了卢沟桥。据新公开的外交文件显示，村山富市在访华之前曾向中方表示，访问卢沟桥对于树立正确的历史认识具有重要意义。
+</p>
+<p>1995年5月，即在发表“村山谈话”的3个多月前，村山富市前往中国，作为日本首相首次访问了卢沟桥。“卢沟桥事变”是引发日中战争的事件。
+</p>
+<p>村山还在卢沟桥附近的中国人民抗日战争纪念馆留下亲笔题词：正视历史，祈愿日中友好、永久和平。
+</p>
+<p>据12月23日公开的外交文件显示，村山曾在访华前与时任中国驻日大使徐敦信会谈时表示，参观卢沟桥的纪念馆对于树立正确的历史认识具有重要意义；重要的是实事求是地看待历史，该反省的就反省，为和平而努力。
+</p>
+<p>对此，徐敦信表示，日本首相首次访问卢沟桥，中国人民必定会予以高度评价。
+</p>
+<p>当时正值战后50周年，中方期待日本真诚反省过去的历史，日中关系处于稍有不慎就容易引发摩擦的敏感时期。村山对卢沟桥的访问，以及他向时任中国国务院总理李鹏等人阐述的历史认识，均获得了中方的肯定。
+</p>]]></content>
+    <link href="https://www3.nhk.or.jp/nhkworld/zh/news/20261224_ML02/"/>
+    <summary>1995年，时任日本首相村山富市作为日本首相首次访问了卢沟桥。据新公开的外交文件显示，村山富市在访华之前曾向中方表示，访问卢沟桥对于树立正确的历史认识具有重要意义。</summary>
+    <category term="News"/>
+    <category term="Japan"/>
+    <category term="Asia"/>
+    <category term="World"/>
+    <category term="Nuclear"/>
+    <category term="Biz"/>
+    <category term="Tech"/>
+    <category term="NHK"/>
+    <category term="Japan Broadcasting Corporation"/>
+    <category term="Public Broadcaster"/>
+    <published>2026-12-24T14:22:38+09:00</published>
+  </entry>
+  <entry>
+    <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261224de96585/</id>
+    <title>名古屋发生街头抢劫案 约1.2亿日元现金被抢</title>
+    <updated>2026-12-24T14:22:38+09:00</updated>
+    <content type="html"><![CDATA[<p>12月23日晚，在日本爱知县名古屋市中心发生一起抢劫案，一名男子随身携带的装有约1亿2000万日元现金的行李箱等物品被抢，作案团伙实施抢劫后乘车逃离了现场。目前，警方正在追查该团伙的下落。 23日18时前，在名古屋市东区的街头，一名居住在东京的30岁男性公司职员突然被喷了喷雾，附近的一男一女也因感到身体不适被送往医院。 警方在后续调查中得知，这名被喷喷雾的男子还遭到多人用棍棒状物体殴打，其随身携带的装有约1亿2000万日元现金的行李箱及手提包被抢走。 据警方透露，该男子当时为了收购钟表而前往事发地点，遭到突然出现的约3人团伙的袭击。 该团伙成员的年龄和性别不详，身着深色衣物，实施抢劫后乘坐一辆白色厢式车逃离了现场。 在事发地点附近，22日也曾发生过两名男子险些被抢走数千万日元现金的案件。由于两起案件的受害人都是在为收购钟表而来时遭袭，警方认为其中可能存在关联，目前正在展开调查。
+</p>]]></content>
+    <link href="https://www3.nhk.or.jp/nhkworld/zh/news/20261224de96585/"/>
+    <summary>12月23日晚，在日本爱知县名古屋市中心发生一起抢劫案，一名男子随身携带的装有约1亿2000万日元现金的行李箱等物品被抢，作案团伙实施抢劫后乘车逃离了现场。目前，警方正在追查该团伙的下落。</summary>
+    <category term="News"/>
+    <category term="Japan"/>
+    <category term="Asia"/>
+    <category term="World"/>
+    <category term="Nuclear"/>
+    <category term="Biz"/>
+    <category term="Tech"/>
+    <category term="NHK"/>
+    <category term="Japan Broadcasting Corporation"/>
+    <category term="Public Broadcaster"/>
+    <published>2026-12-24T14:22:38+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261224_ML01/</id>
     <title>鳥取縣若櫻鐵道定期票乘客雖減少 台灣等海外遊客大幅成長</title>
-    <updated>2026-12-24T04:12:41+00:00</updated>
+    <updated>2026-12-24T16:15:05+09:00</updated>
     <content type="html"><![CDATA[<p>鳥取縣第三部門的鐵道公司「若櫻鐵道」，雖然通勤及學生定期票的乘客收入下滑，但受惠於海外遊客增加等因素，2026年度上半期的乘客收入較去年同期僅減少1%。
 </p>
 <p>連結鳥取縣東部郡家站與若櫻站的若櫻鐵道，於12月22日召開股東大會，會中報告了截至2026年9月為止的上半期營運狀況。
@@ -90,12 +140,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:12:41+09:00</published>
+    <published>2026-12-24T16:15:05+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261223de96536/</id>
     <title>日本众议院议席将减31席 减席规模为战后最大</title>
-    <updated>2026-12-24T04:36:54+00:00</updated>
+    <updated>2026-12-24T14:22:38+09:00</updated>
     <content type="html"><![CDATA[<p>在日本国会会期的最后一天12月23日，减少众议院议席数的法案在参议院全体会议上进行表决，最终自民党、日本维新会、国民民主党等投下的赞成票占多数，法案获得通过并成立。今后，众议院比例代表议席数将减少31席，减少规模为二战结束后最大。
 </p>
 <p>减少众议院议席数法案的内容包括：众议院比例代表议席数减少31席；将比例代表制的中国、四国选区合并；修改议席分配制度，使得票较少的政党能够更加容易获得席位等。
@@ -120,12 +170,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:36:54+09:00</published>
+    <published>2026-12-24T14:22:38+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261223_ML07/</id>
     <title>【快讯】日本参议院通过减少众议院议席数的法案</title>
-    <updated>2026-12-24T04:36:54+00:00</updated>
+    <updated>2026-12-24T14:22:38+09:00</updated>
     <content type="html"><![CDATA[<p>在日本国会会期的最后一天12月23日，减少众议院议席数的法案在参议院全体会议上进行表决，最终自民党、日本维新会、国民民主党等投下的赞成票占多数，法案获得通过并成立。今后，众议院比例代表议席数将减少31席，减少规模为二战结束后最大。
 </p>]]></content>
     <link href="https://www3.nhk.or.jp/nhkworld/zh/news/20261223_ML07/"/>
@@ -140,12 +190,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:36:54+09:00</published>
+    <published>2026-12-24T14:22:38+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261223_ML06/</id>
     <title>外交文件显示日本曾向美国表达对中国核试验的强烈担忧</title>
-    <updated>2026-12-24T04:36:54+00:00</updated>
+    <updated>2026-12-24T14:22:38+09:00</updated>
     <content type="html"><![CDATA[<p>在法国和中国进行核试验的1995年，联合国通过了一项要求停止核试验的决议。关于该决议，12月23日公开的外交文件显示，日本曾以非公开方式向美国表达了对中国扩大核力量的强烈担忧，并争取美国支持这项决议。 1995年，日本等国向联合国提交了一份核试验停止决议案，要求立即停止一切核试验。该决议案其后获得通过。从公开的外交文件来看，尽管当时正在进行核试验的法国提出了强烈抗议，但日本仍继续向各国开展外交斡旋，以争取获得更多的支持。 其中，时任日本常驻联合国代表小和田恒向外务省发送了一份题名为《意见陈述》的文件。小和田在文件中指出：“中国目前在核武持有国中或许还处于第二梯队，但通过核试验，中国与其他核武持有国，尤其与美国之间的差距将会缩小，这将成为亚太地区一个极大的不稳定因素，因此理应成为日美双方的重要关切事项。” 同一时期，外务省指示时任驻美大使栗山尚一，要求他向包括白宫在内的美国高层强调，中国推进核武器现代化的动向对美国而言也是一个极其重要的问题。 可以看出，在当时国际社会对法国核试验尤为担忧的情况下，日本已将中国视为安全方面的威胁。
 </p>]]></content>
     <link href="https://www3.nhk.or.jp/nhkworld/zh/news/20261223_ML06/"/>
@@ -160,12 +210,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:36:54+09:00</published>
+    <published>2026-12-24T14:22:38+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261223_RS06/</id>
     <title>京成电铁押上线一列普通列车脱轨 5人受伤</title>
-    <updated>2026-12-24T04:36:54+00:00</updated>
+    <updated>2026-12-24T14:22:38+09:00</updated>
     <content type="html"><![CDATA[<p>12月23日早晨，京成电铁押上线京成曳舟站附近发生了一起普通列车脱轨事故。据东京警视厅和东京消防厅消息，事故造成5人受伤。日本政府的运输安全委员会已派遣事故调查官赶赴现场，调查事故的具体原因。 12月23日8时40分左右，在东京都墨田区京成电铁押上线的押上站与京成曳舟站之间，一列下行方向的普通列车发生脱轨。据京成电铁介绍，这列从京急电铁直通运行的8节编组列车中，第3节和第4节车厢发生脱轨，列车在驶出押上站约700米处停了下来。 事发时，列车上有130多名乘客。据东京警视厅和东京消防厅消息，年龄20多岁至80多岁的5名男女乘客因头部受到撞击等不同程度受伤，其中3人被送往医院。所有伤者均意识清醒，能够自行行走。 另据介绍，10时以前，车上乘客已通过沿铁轨步行等方式，疏散到附近车站。
 </p>]]></content>
     <link href="https://www3.nhk.or.jp/nhkworld/zh/news/20261223_RS06/"/>
@@ -180,12 +230,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:36:54+09:00</published>
+    <published>2026-12-24T14:22:38+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261223_RS08/</id>
     <title>调查显示日本上班族工作日前往公司次数增至新冠疫情前水平</title>
-    <updated>2026-12-24T04:36:54+00:00</updated>
+    <updated>2026-12-24T14:22:38+09:00</updated>
     <content type="html"><![CDATA[<p>日本国土交通省开展的调查显示，2025年上班族在工作日因通勤而外出的次数较2021年的调查有所增加，几乎恢复到新冠疫情前的水平。
 </p>
 <p>围绕城市人员的移动情况，国土交通省大约每五年开展一次调查。其公布的2025年最新相关调查结果的快报数据显示，上班族于工作日前往公司的次数为平均每天0.65次，较2021年实施的上一次调查增加了0.06次。
@@ -206,12 +256,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:36:54+09:00</published>
+    <published>2026-12-24T14:22:38+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261223_ML05/</id>
     <title>生活问答 近期消费纠纷解析⑤通过社交平台的推销</title>
-    <updated>2026-12-24T04:36:54+00:00</updated>
+    <updated>2026-12-24T14:22:38+09:00</updated>
     <content type="html"><![CDATA[<p>本系列的《生活问答》结合近期消费者遇到的纠纷案例，汇总一些对外国消费者也有用的信息。本期介绍有人通过社交平台的聊天功能突然进行推销的情况。
 </p>
 <p>人们在搜索兼职等信息时，有时会在社交媒体上看到广告，并在其平台上注册。不过，在与广告发布方聊天后，用户有时会被推荐进行一些最初并未考虑过的投资、或是被推荐购买价格昂贵的指南手册的情况。
@@ -236,12 +286,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:36:54+09:00</published>
+    <published>2026-12-24T14:22:38+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261223de96017/</id>
     <title>俄军在年末停火前对乌克兰加强攻势</title>
-    <updated>2026-12-24T04:36:54+00:00</updated>
+    <updated>2026-12-24T14:22:38+09:00</updated>
     <content type="html"><![CDATA[<p>乌克兰和俄罗斯已同意在圣诞节、年末年初和新年之后的俄罗斯东正教圣诞节期间进行三次停火，每次停火时长均为48小时。但在停火之前，战况却愈发激烈。
 </p>
 <p>在乌克兰南部的扎波罗热，俄军最近一周左右加强了攻势。据乌克兰国家紧急情况局称，大学宿舍等地点12月21日遭到袭击，造成25人受伤。
@@ -262,12 +312,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:36:54+09:00</published>
+    <published>2026-12-24T14:22:38+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261223_RS11/</id>
     <title>京成電鐵押上線一列普通列車脫軌 5人受傷</title>
-    <updated>2026-12-24T04:12:41+00:00</updated>
+    <updated>2026-12-24T16:15:05+09:00</updated>
     <content type="html"><![CDATA[<p>12月23日早晨，京成電鐵押上線京成曳舟站附近發生了一起普通列車脫軌事故。據東京警視廳和東京消防廳消息，事故造成5人受傷。日本政府的運輸安全委員會已派遣事故調查官趕赴現場，調查事故的具體原因。
 </p>
 <p>12月23日上午8時40分左右，在東京都墨田區京成電鐵押上線的押上站與京成曳舟站之間，一列下行方向的普通列車發生脫軌。據京成電鐵表示，這列京急電鐵的8節車廂列車中，第3節和第4節車廂發生脫軌，列車在駛出押上站約700公尺處停了下來。
@@ -288,12 +338,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:12:41+09:00</published>
+    <published>2026-12-24T16:15:05+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261223_ML01/</id>
     <title>自衛隊為姬路城進行年底大掃除</title>
-    <updated>2026-12-24T04:12:41+00:00</updated>
+    <updated>2026-12-24T16:15:05+09:00</updated>
     <content type="html"><![CDATA[<p>12月22日，日本自衛隊依照往年慣例，在兵庫縣姬路市的國寶「姬路城」進行大掃除。
 </p>
 <p>日本國寶「姬路城」，也是登錄為聯合國教科文組織的世界遺產。每年陸上自衛隊姬路駐屯地都會應姬路市的要求，進行大掃除，並作為訓練的一環。
@@ -314,12 +364,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:12:41+09:00</published>
+    <published>2026-12-24T16:15:05+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261223_ML02/</id>
     <title>迎接元旦日出 靜岡縣掛川市海岸豎立鳥居</title>
-    <updated>2026-12-24T04:12:41+00:00</updated>
+    <updated>2026-12-24T16:15:05+09:00</updated>
     <content type="html"><![CDATA[<p>12月22日，靜岡縣掛川市的海岸豎起了一座3.5公尺高的鳥居，這是為了讓民眾能欣賞從遠州灘海平面升起的元旦日出。
 </p>
 <p>每年都有許多民眾，為了欣賞元旦日出而前往位於掛川市的國安海岸，當地的觀光協會為了讓遊客在莊嚴的氛圍中迎接元旦，都會在這個時期設置鳥居。
@@ -342,12 +392,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:12:41+09:00</published>
+    <published>2026-12-24T16:15:05+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261222_RS15/</id>
     <title>日本防相就自卫队员身亡事件称一度以为死者身上的淤青由格斗造成</title>
-    <updated>2026-12-24T04:36:54+00:00</updated>
+    <updated>2026-12-24T14:22:38+09:00</updated>
     <content type="html"><![CDATA[<p>关于一名陆上自卫队队员在参加一场以“私人训练”为名的活动后身亡的事件，日本防卫大臣小泉进次郎12月22日在会见记者时表示，在通过邮件收到相关汇报时，自己以为邮件中提到的死者身上留有的“无数淤青”是由格斗活动造成的。 22日，小泉在内阁会议结束后会见了记者。有记者就自卫队员身亡事件询问，为何在收到相关汇报后未下令展开调查。小泉解释称：“虽然汇报中提到了死者身上留有‘无数淤青’，但其内容无法令人认识到是集体暴力或是使用鞭子、竹刀等器械施暴而造成的，给我产生的印象是格斗造成了这些淤青。坦白说，我当时完全没想到这是一起如媒体所报道的事件。” 小泉进一步表示：“尽管如此，对于认为我当时本应察觉的批评，我十分重视，诚挚接受。无论是关于我的应对措施是否妥当，还是信息汇报流程及联络机制是否存在问题，希望都能通过特别防卫监察这一方式开展切实调查，得出明确的结论。”
 </p>]]></content>
     <link href="https://www3.nhk.or.jp/nhkworld/zh/news/20261222_RS15/"/>
@@ -362,12 +412,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:36:54+09:00</published>
+    <published>2026-12-24T14:22:38+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261222_RS14/</id>
     <title>加强先进芯片等出口管制的法案在美国国会众议院也获通过</title>
-    <updated>2026-12-24T04:36:54+00:00</updated>
+    <updated>2026-12-24T14:22:38+09:00</updated>
     <content type="html"><![CDATA[<p>美国国会众议院12月21日通过了一项旨在针对中国等加强先进芯片和芯片制造设备出口管制的法案。该法案20日在参议院获得全票通过，在众议院也得到了所有参与投票议员的一致赞成。 法案内容包括：禁止向中国等出口尖端芯片；对于其他受管制的芯片，政府在发放出口许可前须向国会汇报；将就已出口的先进芯片建立追踪管理机制等，以确认芯片所处地区，从而防止芯片经由第三国被中国等违规获取；对于生产芯片制造设备的同盟国，美国将要求其针对中国等加强特定设备的出口管制，如果出现相关同盟国所采取的措施不够充分等情况，美国将把其国内生产的设备纳入美方出口管制适用对象。
 </p>]]></content>
     <link href="https://www3.nhk.or.jp/nhkworld/zh/news/20261222_RS14/"/>
@@ -382,12 +432,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:36:54+09:00</published>
+    <published>2026-12-24T14:22:38+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261222_ML04/</id>
     <title>日本政府有识之士会议就新设外国代理人报备制度汇总建议大纲</title>
-    <updated>2026-12-24T04:36:54+00:00</updated>
+    <updated>2026-12-24T14:22:38+09:00</updated>
     <content type="html"><![CDATA[<p>日本政府的有识之士会议12月21日召开会议，就防止来自海外的不当干预汇总了一份建议大纲，其中包括一项新制度的有关内容。这一新制度旨在防止来自海外的不当干预，要求受外国政府指示、在日本国内开展活动的代理人，即“外国影响力活动受托者”进行报备。 建议大纲指出，如果同时符合以下三个条件，即为“外国影响力活动受托者”：一、接受外国政府或政党的指示或委托开展活动；二、相关活动旨在向日本的选举或政府决策施加影响力，从而为外国政府等谋求利益；三、有接触日本的国会议员、地方议会议员或公务员等的行为。同时符合上述三个条件的当事者须作为“外国影响力活动受托者”向国家公安委员会报备，提供姓名、职业、联系方式、所代理的外国政府名称等信息。 如果“外国影响力活动受托者”提交的报备信息不实，或在未进行报备的情况下开展代理人活动，将面临处罚。另外，“外国影响力活动受托者”隐瞒真实身份与相关人员进行接触的欺瞒行为、通过以曝光对方“软肋”等不利信息进行要挟的胁迫行为等也被列入处罚范畴。 日本政府计划基于有识之士会议的建议，争取快的话向明年召开的国会常会提交相关法案。
 </p>]]></content>
     <link href="https://www3.nhk.or.jp/nhkworld/zh/news/20261222_ML04/"/>
@@ -402,12 +452,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:36:54+09:00</published>
+    <published>2026-12-24T14:22:38+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261222_ML03/</id>
     <title>中国大陆在2025财年日本国家安全重要区域土地和建筑物外国获取者中占比最高</title>
-    <updated>2026-12-24T04:36:54+00:00</updated>
+    <updated>2026-12-24T14:22:38+09:00</updated>
     <content type="html"><![CDATA[<p>关于被认为在国家安全领域具有重要意义的区域，日本政府公布了2025财年的土地和建筑物获取情况。数据显示，整体的约3%由外国的个人或法人获取，其中约46%由中国大陆的个人或法人获取。
 </p>
 <p>根据对国家安全重要区域的土地使用进行管制的法律，政府将自卫队设施和核电站等“重要设施”的周围等区域指定为“关注区域”或“特别关注区域”，并公布了这些区域2025财年一年期间土地和建筑物的获取情况。
@@ -430,12 +480,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:36:54+09:00</published>
+    <published>2026-12-24T14:22:38+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261222_RS09/</id>
     <title>2026财年日本名义GDP预计将首破700万亿日元</title>
-    <updated>2026-12-24T04:36:54+00:00</updated>
+    <updated>2026-12-24T14:22:38+09:00</updated>
     <content type="html"><![CDATA[<p>反映出物价状况的2026财年日本名义国内生产总值、即名义GDP预计将首次突破700万亿日元。日本政府正在进行协调，以便公布以上预测，这反映了日本经济正从通货紧缩转向通货膨胀的现状。
 </p>
 <p>据相关人士透露，政府正在进行协调，以便公布2026财年日本GDP的预测，反映出物价状况的名义GDP预计将首次突破700万亿日元。
@@ -458,12 +508,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:36:54+09:00</published>
+    <published>2026-12-24T14:22:38+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261222_RS05/</id>
     <title>日本天皇和皇后两位陛下明年或将访问丹麦和卢森堡</title>
-    <updated>2026-12-24T04:36:54+00:00</updated>
+    <updated>2026-12-24T14:22:38+09:00</updated>
     <content type="html"><![CDATA[<p>本台NHK采访相关人士获悉，有关方面正在为日本天皇和皇后两位陛下2027年对丹麦和卢森堡两国进行正式访问推进协调工作。 据相关人士透露，2027年恰逢日本与丹麦建交160周年、与卢森堡建交100周年，有关方面正在为日本天皇和皇后两位陛下对两国进行正式访问推进协调工作，目前打算将出访时间安排在6月份。 日本皇室与丹麦王室和卢森堡大公家族长期保持着良好的关系。关于丹麦，上皇和上皇后两位陛下曾于1998年、天皇陛下曾于2017年进行过访问。此外，去年丹麦国王腓特烈十世访日时，曾受邀前往天皇陛下一家居住的御所共进晚餐，并与两位陛下及其长女爱子殿下进行了交流。 关于卢森堡，天皇陛下曾于2012年进行过访问，出席了当时还是王储的纪尧姆大公的婚礼； 2024年，纪尧姆大公访日时，天皇陛下也在御所与其进行了会晤。 今年早些时候，天皇和皇后两位陛下访问了荷兰和比利时，这是两位陛下24年来首次同时出访两个国家。如果2027年的丹麦、卢森堡访问得以成行，将是两位陛下再次同时出访两个国家。
 </p>]]></content>
     <link href="https://www3.nhk.or.jp/nhkworld/zh/news/20261222_RS05/"/>
@@ -478,12 +528,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:36:54+09:00</published>
+    <published>2026-12-24T14:22:38+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261222_ML02/</id>
     <title>生活问答 近期消费纠纷解析④办理智能手机手续的注意事项</title>
-    <updated>2026-12-24T04:36:54+00:00</updated>
+    <updated>2026-12-24T14:22:38+09:00</updated>
     <content type="html"><![CDATA[<p>本系列的《生活问答》结合近期消费者遇到的纠纷案例，汇总一些对外国消费者也有用的信息。本期介绍办理智能手机手续的注意事项。 在日本办理智能手机入网手续时，除了通信服务外，往往还会一并签约手机保修服务、视频流媒体服务等附加的付费项目。由于入网服务人员大多用日语进行相关说明，因此对于一些外国人来说，很难完全理解合同所有内容。在此背景下，日本政府准备针对这类复杂的手机合同调整相关的消费者保护规则。 总务省下辖审议会曾于2026年9月指出，将通信服务与附加项目捆绑签约，可能会导致合同总价高出消费者预期，或容易导致消费者忘记及时取消某些并不需要的附加服务。审议会在就相关问题的答辩中特别提到，有必要就老年人等难以理解现行复杂合同内容的人群采取措施，让合同内容更加简单明了。尽管审议会在答辩中并未提及在日外国人用户，但对于只能通过日语了解手机合同内容的外国人来说，面对的是同类问题。 目前，总务省尚未出台相关消费者保护新规，审议会计划2027年夏季左右就新规完成最终答辩。因此，建议在办理手机入网手续、签订相关合同时确认以下事项：合同中是否含有自己并不需要的附加的付费项目；在解约通信服务时，附加的付费项目是会同时解约，还是需要另行办理解约手续。 （以上是截至2026年12月17日的信息）
 </p>]]></content>
     <link href="https://www3.nhk.or.jp/nhkworld/zh/news/20261222_ML02/"/>
@@ -498,12 +548,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:36:54+09:00</published>
+    <published>2026-12-24T14:22:38+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261222de95432/</id>
     <title>欧盟未能就域内产EV优惠措施达成共识</title>
-    <updated>2026-12-24T04:36:54+00:00</updated>
+    <updated>2026-12-24T14:22:38+09:00</updated>
     <content type="html"><![CDATA[<p>欧盟成员国希望在电动汽车（EV）的公共采购等方面给予欧盟制造的电动汽车优惠待遇，已就相关事宜进入最后阶段的磋商。12月21日，成员国再次进行了磋商，但因未能达成共识，年内达成协议的计划已被搁置。 在与中国制造商的竞争日益激烈的情况下，欧盟成员国为保护域内产业，正寻求出台相关措施，将公共采购的车辆及补贴发放对象限定为“欧盟制造”。 根据目前的讨论方向，该措施拟针对电动汽车及插电式混合动力汽车等车型，要求其必须在欧盟域内组装，且使用的欧盟产零部件金额须达到一定比例，同时考虑将在欧盟域外生产的日本汽车排除在优惠范围之外。 另一方面，主席国爱尔兰提议，即便使用了日本或韩国生产的零部件，只要车辆是在欧盟域内组装，到2030年为止在满足一定条件的前提下也可享受优惠。然而，据多名欧盟相关人士透露，法国和德国等国对此持保留态度。 该措施一旦出台，可能会对日本厂商产生广泛影响。在12月举行的首脑会谈中，日本首相高市早苗曾向欧盟委员会主席冯德莱恩提出，希望从日本出口的电动汽车也能享受到与欧盟域内产汽车同等的优惠待遇。日本政府正在加大游说力度。
 </p>]]></content>
     <link href="https://www3.nhk.or.jp/nhkworld/zh/news/20261222de95432/"/>
@@ -518,12 +568,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:36:54+09:00</published>
+    <published>2026-12-24T14:22:38+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261222de95421/</id>
     <title>泽连斯基称已获得德国追加提供的IRIS-T防空系统</title>
-    <updated>2026-12-24T04:36:54+00:00</updated>
+    <updated>2026-12-24T14:22:38+09:00</updated>
     <content type="html"><![CDATA[<p>乌克兰总统泽连斯基12月20日在一段视频讲话中称，“已获得德国追加提供的一套IRIS-T防空系统，防卫能力得以强化”，对此表示了感谢。
 </p>
 <p>IRIS-T是一款主要由德国企业研发的防空系统。据德国国防部称，自2022年10月以来，德国已向乌克兰陆续交付了该系统。
@@ -544,12 +594,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:36:54+09:00</published>
+    <published>2026-12-24T14:22:38+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261222_ML01/</id>
     <title>大分縣佐伯市酸漿花燈飾點綴街道</title>
-    <updated>2026-12-24T04:12:41+00:00</updated>
+    <updated>2026-12-24T16:15:05+09:00</updated>
     <content type="html"><![CDATA[<p>在大分縣佐伯市的市中心，街道上點綴著使用當地特產酸漿花製作的燈飾，在燈光照映下，橘色的酸漿花營造出溫馨的氣氛。
 </p>
 <p>這項彩燈活動是由佐伯商工會議所首次舉辦，希望藉此讓更多人知道，以日本全國產量第一而聞名的當地特產酸漿花的魅力。
@@ -568,12 +618,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:12:41+09:00</published>
+    <published>2026-12-24T16:15:05+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261222_ML02/</id>
     <title>三重縣志摩市 掃帚草點燈活動</title>
-    <updated>2026-12-24T04:12:41+00:00</updated>
+    <updated>2026-12-24T16:15:05+09:00</updated>
     <content type="html"><![CDATA[<p>三重縣的志摩市觀光農園，從12月19日起舉辦「掃帚草」點燈活動，為造訪的遊客帶來樂趣。掃帚草是一種外形呈現球狀的植物。
 </p>
 <p>志摩市觀光農園中，在5000多平方公尺的平緩斜坡田地上，種植了約5200株外形呈現球狀的「掃帚草」，每年都會在聖誕節時期舉行點燈活動。
@@ -592,12 +642,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:12:41+09:00</published>
+    <published>2026-12-24T16:15:05+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261221_RS11/</id>
     <title>日本与南美国家的EPA谈判仍未启动实质性磋商</title>
-    <updated>2026-12-24T04:36:54+00:00</updated>
+    <updated>2026-12-24T14:22:38+09:00</updated>
     <content type="html"><![CDATA[<p>日本政府今年6月与巴西、阿根廷等南美国家组成的关税同盟“南方共同市场”达成协议，同意启动经济伙伴关系协定（EPA）谈判。当时，日本经济界对此表示期待，认为这不仅有助于扩大汽车等产品的出口，还有助于确保关键矿产等资源的稳定供应。然而，协议达成至今已过去半年，双方仍未举行正式的谈判会议，实质性磋商一直处于迟迟未启动的状态。 “南方共同市场”首脑会议于12月举行，并发表了一份联合声明，表示有意推动与日本的谈判取得进展。 另一方面，巴西总统卢拉在演讲中表示强烈担忧称“部分成员国单独与其他国家进行谈判”，表明今后巴西也有意与其他国家单独进行谈判。这反映出“南方共同市场”成员国之间出现了步调不一致的情况。 围绕与“南方共同市场”的经济伙伴关系协定谈判，不少人表示担忧，认为扩大牛肉等价格低廉的南美农畜产品进口将对日本国内农业造成严重影响。明年以后谈判能否取得进展备受关注。
 </p>]]></content>
     <link href="https://www3.nhk.or.jp/nhkworld/zh/news/20261221_RS11/"/>
@@ -612,12 +662,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:36:54+09:00</published>
+    <published>2026-12-24T14:22:38+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261221_RS12/</id>
     <title>福岛县双叶町“特定返乡居住区域”部分地区避难指示首次解除</title>
-    <updated>2026-12-24T04:36:54+00:00</updated>
+    <updated>2026-12-24T14:22:38+09:00</updated>
     <content type="html"><![CDATA[<p>12月21日9时，日本福岛县双叶町的“特定返乡居住区域”部分地区的避难指示被解除。这是以福岛县内“特定返乡居住区域”为对象发布的避难指示首次被解除。
 </p>
 <p>2011年3月东京电力公司福岛第一核电站事故发生后，日本政府在福岛县发布了避难指示，至今县内约309平方公里范围内的避难指示仍未解除。
@@ -642,12 +692,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:36:54+09:00</published>
+    <published>2026-12-24T14:22:38+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261221_ML03/</id>
     <title>生活问答 近期消费纠纷解析③小心手机附加服务产生额外费用</title>
-    <updated>2026-12-24T04:36:54+00:00</updated>
+    <updated>2026-12-24T14:22:38+09:00</updated>
     <content type="html"><![CDATA[<p>本系列的《生活问答》结合近期消费者遇到的纠纷案例，汇总一些对外国消费者也有用的信息。本期介绍与智能手机付费附加服务相关的陷阱。 在日本的手机店，除了通信套餐之外，店家有时还会推荐各种附加服务，例如终端保障服务、安全服务、视频播放服务等。有些服务最初虽然免费，但过了一定期限就会自动转为收费服务，在用户自行办理解约之前，相关费用会一直产生。 千叶县一名40多岁的女性，为更换手机运营商查看了自己的消费明细，结果发现自己每个月都在支付880日元的附加服务费。10多年来，她支付的费用据信已经超过10万日元。不过，目前尚不清楚该女性当初签约时，店家向她进行了什么样的说明。即使每个月只需支付880日元，一年下来也会超过1万日元。因此，签约时请务必确认附加服务的名称、免费期结束日期、其后的月费以及解约方法。 此外，不要只关注每个月的账单金额，还应定期查看消费明细，确认其中是否包含自己并未使用的服务费用。如果对用日语进行的说明感到没有把握，可以请店员将相关内容写在纸上，或者与自己信任的人一起确认。 （以上是截至2026年12月16日的信息）
 </p>]]></content>
     <link href="https://www3.nhk.or.jp/nhkworld/zh/news/20261221_ML03/"/>
@@ -662,12 +712,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:36:54+09:00</published>
+    <published>2026-12-24T14:22:38+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261221_RS05/</id>
     <title>“北海道及三陆近海后发地震注意信息”相关地区民众需做好冬季避难准备</title>
-    <updated>2026-12-24T04:36:54+00:00</updated>
+    <updated>2026-12-24T14:22:38+09:00</updated>
     <content type="html"><![CDATA[<p>鉴于12月18日发生了以北海道东面近海为震中的里氏7.4级大地震，日本气象厅指出，千岛海沟和日本海沟沿线发生巨大地震的可能性相较于平时有所增大，因此发布了“北海道及三陆近海后发地震注意信息”。
 </p>
 <p>北海道、青森县、岩手县、宫城县、福岛县、茨城县和千叶县的共182个地方政府需采取防灾措施。
@@ -690,12 +740,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:36:54+09:00</published>
+    <published>2026-12-24T14:22:38+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261221de94793/</id>
     <title>以新政府再遭大规模示威抗议 混乱局面不见平息</title>
-    <updated>2026-12-24T04:36:54+00:00</updated>
+    <updated>2026-12-24T14:22:38+09:00</updated>
     <content type="html"><![CDATA[<p>12月10日，以色列总理艾森科特组建的新一届政府正式成立，但前总理内塔尼亚胡指责新政府获得了阿拉伯裔政党的支持，并称这些政党是“恐怖主义支持者”。19日至20日，以色列最大商业城市特拉维夫继上一周之后再次爆发了抗议新政府的大规模示威活动。 呼吁举行示威活动的内塔尼亚胡发布视频声明称：“左翼势力与恐怖主义支持者的政府企图破坏以色列。” 其后，部分示威者闯入附近的高速公路，放火点燃带来的物品，并向警察投掷石块。 据当地媒体报道，共有43名警察受伤，45名示威者被警方控制。 艾森科特20日表示：“出于政治目的煽动暴力是极其危险的行为。” 但内塔尼亚胡呼吁支持者将示威活动继续下去，直到新政府垮台。事态何时能够平息尚不明朗。
 </p>]]></content>
     <link href="https://www3.nhk.or.jp/nhkworld/zh/news/20261221de94793/"/>
@@ -710,12 +760,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:36:54+09:00</published>
+    <published>2026-12-24T14:22:38+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261221_RS02/</id>
     <title>媒体称美国务院就对以军售计划向国会发出通知</title>
-    <updated>2026-12-24T04:36:54+00:00</updated>
+    <updated>2026-12-24T14:22:38+09:00</updated>
     <content type="html"><![CDATA[<p>据《纽约时报》等多家媒体报道，美国国务院12月18日通知国会，计划向以色列出售总额近70亿美元的武器装备，其中包括大型炸弹和反导导弹。对于特朗普政府的这一做法，在11月的中期选举中夺回参众两院多数席位的在野党、民主党的国会议员纷纷发出批评之声。 其中，有望出任下一任众议院议长的杰弗里斯等议员19日发表声明批评指出：“政府无视法律规定的国会审查程序而作出向以色列出售大型炸弹等武器装备的决定，这是不可接受的。” 民调等显示，受加沙及伊朗局势影响，美国民众对以色列的支持度较以往有所减弱。在此背景下，预计美国新一届国会议员在明年1月履职后，朝野两党之间在对以军事援助等问题上会出现更加尖锐的对立。
 </p>]]></content>
     <link href="https://www3.nhk.or.jp/nhkworld/zh/news/20261221_RS02/"/>
@@ -730,12 +780,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:36:54+09:00</published>
+    <published>2026-12-24T14:22:38+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261221de94800/</id>
     <title>关东甲信降雪高峰已过 仍需注意路面结冰等</title>
-    <updated>2026-12-24T04:36:54+00:00</updated>
+    <updated>2026-12-24T14:22:38+09:00</updated>
     <content type="html"><![CDATA[<p>受伴随锋面的低气压影响，日本关东甲信地区12月20日至21日以沿山地带为中心降雪加剧，东京都市中心等平原地带也出现降雪。尽管降雪高峰已过，但各地天气寒冷，请充分注意路面结冰对交通造成的影响等。
 </p>
 <p>据日本气象厅消息，由于伴随锋面的低气压过境，20日下午起，关东甲信地区以沿山地带为中心降雪加剧，东京都市中心、神奈川县横滨市、埼玉县熊谷市、群马县前桥市、茨城县水户市等平原地带也观测到了今冬的第一场雪。
@@ -756,12 +806,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:36:54+09:00</published>
+    <published>2026-12-24T14:22:38+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261221_ML03/</id>
     <title>山梨縣政府擬定富士山直升機救援收費方案</title>
-    <updated>2026-12-24T04:12:41+00:00</updated>
+    <updated>2026-12-24T16:15:05+09:00</updated>
     <content type="html"><![CDATA[<p>關於陸續出現在富士山封山期間遇難的登山者，透過防災直升機進行救援要如何收費的問題，本台NHK採訪山梨縣政府相關人士得知，山梨縣政府已確定方針，將相關救援的收費標準定為防災直升機每飛行5分鐘收取約1萬300日圓的手續費。
 </p>
 <p>按山梨縣政府統計的平均每次救援需1小時計算，單次救援的手續費約為12萬4000日圓，適用對象為在富士山封山期間進山且進入大約「六合目」以上的山區、透過防災直升機進行救援的遇難登山者。
@@ -784,12 +834,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:12:41+09:00</published>
+    <published>2026-12-24T16:15:05+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261221_ML02/</id>
     <title>大分縣與台灣簽署備忘錄 促進中小企業經濟交流</title>
-    <updated>2026-12-24T04:12:41+00:00</updated>
+    <updated>2026-12-24T16:15:05+09:00</updated>
     <content type="html"><![CDATA[<p>隨著連結大分縣與台灣機場的直飛航班持續運作，大分縣政府與台灣行政機關設立的團體簽署備忘錄，以促進雙方中小企業間的經濟交流。
 </p>
 <p>12月21日，提供中小企業經營輔導等服務的台灣公設團體「中衛發展中心」代表團造訪大分縣廳，出席與大分縣政府締結的備忘錄簽署儀式。
@@ -814,12 +864,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:12:41+09:00</published>
+    <published>2026-12-24T16:15:05+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261221_ML01/</id>
     <title>中部機場跨年期間航班預約人數 前往台灣香港最多</title>
-    <updated>2026-12-24T04:12:41+00:00</updated>
+    <updated>2026-12-24T16:15:05+09:00</updated>
     <content type="html"><![CDATA[<p>位於愛知縣的中部機場跨年期間的旅客預約狀況已統計完成，預約國際航班的旅客約13萬4000多人，較前一年同期減少了2%。
 </p>
 <p>中部機場的營運公司表示，預定在12月25日至1月3日跨年期間，從中部機場起降的國際航班人數，截至12月18日，達13萬4543人。
@@ -838,12 +888,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:12:41+09:00</published>
+    <published>2026-12-24T16:15:05+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261220de94737/</id>
     <title>日中韩环境部长会议就推进防治塑料污染对策达成共识</title>
-    <updated>2026-12-24T04:36:54+00:00</updated>
+    <updated>2026-12-24T14:22:38+09:00</updated>
     <content type="html"><![CDATA[<p>日本、中国和韩国三国环境部长会议于12月20日在横滨市举行。会议通过了联合声明，表示将加强合作，推动制定首个旨在防治塑料污染的国际条约。 日本环境大臣笹川博义、韩国气候能源环境部长官金星焕，以及中国生态环境部国际合作司司长李永红出席了会议。 担任会议主席的笹川博义表示，采取酷暑应对措施已刻不容缓，三国合作的重要性进一步提升。关于防治塑料污染的问题，他表示：“希望集结各方技术和知识，深化区域合作，为全球防治塑料污染做出贡献。” 会议指出，在复杂的地缘政治形势下，三国在环境问题上的合作对于推动区域性和全球性相关举措发挥着越来越重要的作用。会议还通过了联合声明，其内容包括：为推动制定首个防治塑料污染的国际条约，三国将开展紧密合作，面向2027年3月在肯尼亚举行、旨在汇总该条约的会议做好准备。
 </p>]]></content>
     <link href="https://www3.nhk.or.jp/nhkworld/zh/news/20261220de94737/"/>
@@ -858,12 +908,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:36:54+09:00</published>
+    <published>2026-12-24T14:22:38+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261220_RS03/</id>
     <title>日本政府地震调查委员会呼吁民众对北海道后发地震做好充分准备</title>
-    <updated>2026-12-24T04:36:54+00:00</updated>
+    <updated>2026-12-24T14:22:38+09:00</updated>
     <content type="html"><![CDATA[<p>12月18日22时前，日本发生了以北海道东面近海为震中的里氏7.4级大地震，在北海道别海町观测到了震度5强的晃动。19日，日本政府的地震调查委员会召开临时会议，讨论了地震活动状况等事宜。
 </p>
 <p>据悉，此次地震发生在从海洋一侧沉入的太平洋板块内部相对较浅的地方，周边地区过去曾在几天内连续发生过同等规模的地震。
@@ -884,12 +934,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:36:54+09:00</published>
+    <published>2026-12-24T14:22:38+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261220_RS05/</id>
     <title>美国务院积极评价日本的新版安保三文件</title>
-    <updated>2026-12-24T04:36:54+00:00</updated>
+    <updated>2026-12-24T14:22:38+09:00</updated>
     <content type="html"><![CDATA[<p>日本政府于12月18日敲定了新版安全保障相关三文件，其内容包括，在2027财年起的5年期间，日本防卫开支将达到约66.3万亿日元。对此，美国国务院发言人皮戈特19日发表声明，对日本的这一决定表示欢迎。 声明指出：“日本为加强防卫力所采取的措施，有助于推进日美双方的安全保障，加强日美同盟这一印太地区和平与安全的基石，是具有积极意义的一步。” 声明还对日本首相高市早苗力图在地区安全方面承担更多责任的领导力给予肯定，并指出：“这些投资将增强日美共同的威慑力，加强同盟应对地区威胁的能力，同时也将推动特朗普总统‘以实力寻求和平’的愿景向前发展。” 在此之上，声明称“在日美同盟的这一黄金时代，美国对日本防卫的承诺坚定不移”，再次强调了美方继续致力于推动印太地区和平与稳定的立场。
 </p>]]></content>
     <link href="https://www3.nhk.or.jp/nhkworld/zh/news/20261220_RS05/"/>
@@ -904,12 +954,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:36:54+09:00</published>
+    <published>2026-12-24T14:22:38+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261220_RS04/</id>
     <title>东日本地区或降大雪 需注意交通受到的影响</title>
-    <updated>2026-12-24T04:36:54+00:00</updated>
+    <updated>2026-12-24T14:22:38+09:00</updated>
     <content type="html"><![CDATA[<p>受低气压在日本本州南部移动的影响，预计12月20日正午过后至21日早晨，关东甲信地区以及静冈县山区等地将降大雪，包括东京都23区在内的关东南部平原地区也有可能出现积雪。 据日本气象厅公布，截至21日中午的24小时内，预计各地最大降雪量如下：甲信地区30厘米，关东北部山区25厘米，箱根至多摩地区和埼玉县秩父地区，以及静冈县山区20厘米，关东北部和南部的平原地区10厘米，东京都23区5厘米。 气象厅表示，如果地面气温低于预期，则可能出现警报级别的大雪。 气象厅呼吁民众充分注意大雪和路面结冰对交通造成的影响，也要注意电线和树木上的积雪。 在预计有降雪的地区驾车时，务必安装冬季轮胎，并备好防滑链。 请确认最新气象信息和交通信息，出行时预留充足的时间。
 </p>]]></content>
     <link href="https://www3.nhk.or.jp/nhkworld/zh/news/20261220_RS04/"/>
@@ -924,12 +974,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:36:54+09:00</published>
+    <published>2026-12-24T14:22:38+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261219de94418/</id>
     <title>北朝鲜绑架问题受害者莲池薰呼吁公众舆论助力促成解决绑架问题</title>
-    <updated>2026-12-24T04:36:54+00:00</updated>
+    <updated>2026-12-24T14:22:38+09:00</updated>
     <content type="html"><![CDATA[<p>1978年遭到北朝鲜绑架、2002年返回日本的莲池薰12月19日在鸟取县发表演讲，呼吁公众舆论助力促成绑架问题受害者的回国。
 </p>
 <p>莲池在演讲中表示：“我回到日本24年了，已过去的时间与曾在北朝鲜生活的时间同样长，但现实是，至今仍有一些北朝鲜不承认对其实施了绑架的受害者。”
@@ -952,12 +1002,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:36:54+09:00</published>
+    <published>2026-12-24T14:22:38+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261219_RS05/</id>
     <title>日本北海道近海18日发生地震 气象厅发布后发地震注意信息</title>
-    <updated>2026-12-24T04:36:54+00:00</updated>
+    <updated>2026-12-24T14:22:38+09:00</updated>
     <content type="html"><![CDATA[<p>12月18日22时前，日本发生了以北海道东面近海为震中的里氏7.4级地震，在北海道观测到了震度5强的晃动。日本气象厅指出，千岛海沟和日本海沟沿线发生巨大地震的可能性比往常增大，并发布了“北海道及三陆近海后发地震注意信息”。
 </p>
 <p>18日22时前，日本发生了以北海道东面近海附近为震中的地震，在北海道别海町观测到了震度5强的晃动，在北海道根室市、清里町、滨中町、中标津町和标津町均观测到了震度5弱的晃动。
@@ -984,12 +1034,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:36:54+09:00</published>
+    <published>2026-12-24T14:22:38+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261219de94170/</id>
     <title>台湾媒体称有百枚英伟达先进芯片在台被盗后被转售给中国大陆</title>
-    <updated>2026-12-24T04:36:54+00:00</updated>
+    <updated>2026-12-24T14:22:38+09:00</updated>
     <content type="html"><![CDATA[<p>台湾媒体报道称，约有100枚美国半导体巨头英伟达的先进芯片有可能从一家台湾公司被盗后被转售给了中国大陆。
 </p>
 <p>据多家台湾媒体报道，在位于台湾北部新竹县的大型电子产品制造商鸿海精密工业股份有限公司的一家子公司，约有100枚英伟达的先进芯片被盗。
@@ -1014,12 +1064,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:36:54+09:00</published>
+    <published>2026-12-24T14:22:38+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261219de94168/</id>
     <title>泽连斯基希望3次临时停火不间断进行</title>
-    <updated>2026-12-24T04:36:54+00:00</updated>
+    <updated>2026-12-24T14:22:38+09:00</updated>
     <content type="html"><![CDATA[<p>围绕俄罗斯和乌克兰就圣诞节和新年期间实施临时停火达成的协议，乌克兰总统泽连斯基12月18日透露，他已向从中斡旋的美国传达了希望3次停火不间断进行，并在此后进一步延长停火的意愿。
 </p>
 <p>俄罗斯和乌克兰就分3次实施临时停火达成协议，分别是圣诞节期间的12月24日至26日、年末年初的12月31日至明年1月2日，以及俄罗斯东正教庆祝圣诞节期间的1月6日至8日。每次停火均从莫斯科时间零时1分开始，为期48小时。
@@ -1042,12 +1092,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:36:54+09:00</published>
+    <published>2026-12-24T14:22:38+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261219_RS12/</id>
     <title>特朗普表示明年或与金正恩举行会谈</title>
-    <updated>2026-12-24T04:36:54+00:00</updated>
+    <updated>2026-12-24T14:22:38+09:00</updated>
     <content type="html"><![CDATA[<p>美国总统特朗普12月18日在位于佛罗里达州的私人宅邸与韩国总统李在明举行了会谈。其间，特朗普表示：“我与北朝鲜的金正恩总书记建立了非常良好的关系。我想，将会安排我与金正恩总书记在2027年的某个时候举行会谈。”特朗普以此表达了对2027年内举行美朝首脑会谈的期待。
 </p>
 <p>不过，在被媒体问及会谈地点时，特朗普仅表示“尚不知晓”，并未谈及具体细节。
@@ -1070,12 +1120,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:36:54+09:00</published>
+    <published>2026-12-24T14:22:38+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261218_RS11/</id>
     <title>日本政府敲定新版安保三文件</title>
-    <updated>2026-12-24T04:36:54+00:00</updated>
+    <updated>2026-12-24T14:22:38+09:00</updated>
     <content type="html"><![CDATA[<p>日本政府在12月18日的临时内阁会议上敲定了新版安全保障相关三文件。 关于防卫费等方面的方针，新版三文件表示，包括针对利用AI、无人机等的“新型作战方式”的应对措施在内，为了提升防卫能力，自2027财年起5年的防卫费定为66万3000亿日元左右；在2031财年，防卫费与其他安全保障方面的支出之和达到国内生产总值（GDP）的约3%。 关于比原计划提前一年对安保三文件进行修订的原因，新版三文件解释称，国际局势不透明性和不确定性日益加剧的潮流仍在持续，国际秩序面临重大挑战，在此背景下，有必要切实捍卫国家利益。 新版三文件强调：“我国作为和平国家的基本方针毫无改变，将贯彻专守防卫原则，绝不会成为对其他国家构成威胁的军事大国，维护积极和平主义和普世价值观。” 关于此次三文件修订的焦点、如何表述“无核三原则”的问题，新版三文件明确表示将“坚持这一政策方针”，但最终并未写入政府此前探讨的对“不运进”核武器的具体认识。 另外，关于日本是否可拥有核潜艇的问题，新版三文件表示，将就是否引进把核能作为动力的潜艇的问题进行探讨，争取在2027财年当中得出结论。
 </p>]]></content>
     <link href="https://www3.nhk.or.jp/nhkworld/zh/news/20261218_RS11/"/>
@@ -1090,12 +1140,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:36:54+09:00</published>
+    <published>2026-12-24T14:22:38+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261218de93640/</id>
     <title>日本银行决定将政策利率上调至1.5%左右</title>
-    <updated>2026-12-24T04:36:54+00:00</updated>
+    <updated>2026-12-24T14:22:38+09:00</updated>
     <content type="html"><![CDATA[<p>日本央行日本银行的货币政策决策会议12月18日闭幕。会议决定将政策利率上调至1.5%左右，这是继6月和9月之后，日本银行再次加息。日本银行一年当中3次加息，这一举措上一次还是在泡沫经济时期的1989年。 据分析，本次加息是出于对通货膨胀恐大幅超过日本银行政策目标的担忧。 日本银行认为趋势性通货膨胀率已经达到2%的政策目标，从而非常重视保持通胀率的稳定，同时也认识到当前的金融环境依然很宽松，形成了继续推高物价的压力。 日本的食品、石油相关产品等的售价不断上涨，同时，反映企业间商品交易价格的企业商品交易价格指数也居高不下，预计企业将成本增加转嫁到产品售价上的现象仍将持续。此外，在外汇市场上，日元汇率跌破1美元兑160日元，日元贬值的趋势加剧，这也可能引发进口商品价格上涨，从而拉高国内物价水平。 据分析，日本银行正是基于上述情况，认为有必要通过加息来应对今后通胀率大幅上扬的风险，因此做出了今年第3次加息的决定。
 </p>]]></content>
     <link href="https://www3.nhk.or.jp/nhkworld/zh/news/20261218de93640/"/>
@@ -1110,12 +1160,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:36:54+09:00</published>
+    <published>2026-12-24T14:22:38+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261218_ML05/</id>
     <title>美官员：中国就特朗普对台发言所发布的内容不正确</title>
-    <updated>2026-12-24T04:36:54+00:00</updated>
+    <updated>2026-12-24T14:22:38+09:00</updated>
     <content type="html"><![CDATA[<p>中国外交部日前发布了美国总统特朗普在美中首脑会谈中就台湾问题所作的发言，就此，美国政府官员12月17日接受本台NHK采访时指出，中方发布的内容“不正确”。
 </p>
 <p>美国总统特朗普和中国国家主席习近平15日在二十国集团（G20）峰会的举办地、美国南部佛罗里达州举行了今年的第4次首脑会谈。
@@ -1140,12 +1190,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:36:54+09:00</published>
+    <published>2026-12-24T14:22:38+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261218_ML04/</id>
     <title>生活问答 近期消费纠纷解析②先买后付</title>
-    <updated>2026-12-24T04:36:54+00:00</updated>
+    <updated>2026-12-24T14:22:38+09:00</updated>
     <content type="html"><![CDATA[<p>本系列的《生活问答》结合近期消费者遇到的纠纷案例，汇总一些对外国消费者也有用的信息。本期介绍在利用网购等的先买后付服务时所应注意的事项。 有些网购商户提供先买后付服务，这样，即便不持有日本的信用卡也能进行消费，对于刚刚来到日本的消费者来说具有一定的便利性。先买后付，顾名思义，就是消费者在收到货品之后再付款，但这项服务并不意味着可以收到货品后再作出是否购买的最终决定，也不意味着可以随意退货。 近期，日本各地的消费生活中心等消费咨询机构收到的有关先买后付的咨询急剧增加，2025财年总计超过6万6000起。 其中一个案例是这样的：一名消费者在社交媒体看到广告后以先买后付的方式购买了一款美容液，但使用后发现产品并不适合自己，因此向销售方提交申请要求解除购货合约。但销售方声称，该消费者在下单后使用了优惠券，致使订单已变更为4次定期配送套餐，因此拒绝解除购货合约，并把货品相继发送给了消费者。消费者还收到了这一先买后付交易的收款方发出的催款通知，收款方声称，如未收到相应款项，将把该消费者告上法庭。 这一案例说明，如果先买后付交易发生纠纷，消费者不仅要联系货品销售方，还要联系交易收款方。收款方的详细信息可从订单详情或手机短信中查询。另外，可以拨打消费热线电话“188”或向附近的消费生活中心咨询。 （以上是截至2026年12月15日的信息）
 </p>]]></content>
     <link href="https://www3.nhk.or.jp/nhkworld/zh/news/20261218_ML04/"/>
@@ -1160,12 +1210,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:36:54+09:00</published>
+    <published>2026-12-24T14:22:38+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261218de93453/</id>
     <title>日本常驻联合国代表称将继续致力于删除所谓“原敌国条款”</title>
-    <updated>2026-12-24T04:36:54+00:00</updated>
+    <updated>2026-12-24T14:22:38+09:00</updated>
     <content type="html"><![CDATA[<p>日本自1956年12月18日加入联合国以来，已过去70年。值此节点，日本常驻联合国代表山崎和之在接受本台NHK采访时指出，日本对全球的稳定与繁荣所作出的贡献得到了各国的理解，日本打算努力推动删除《联合国宪章》中至今仍保留的所谓“原敌国条款”。
 </p>
 <p>山崎在采访中表示，气候变化对策及核裁军等问题“不借助联合国这一手段是无法解决的”，他还强调“对日本而言，联合国的重要性与日俱增”。
@@ -1186,12 +1236,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:36:54+09:00</published>
+    <published>2026-12-24T14:22:38+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261218de93432/</id>
     <title>中国商务部阐明与美延长贸易摩擦“休战”期的方针</title>
-    <updated>2026-12-24T04:36:54+00:00</updated>
+    <updated>2026-12-24T14:22:38+09:00</updated>
     <content type="html"><![CDATA[<p>关于将于1月10日到期的美中贸易摩擦“休战”期，中国商务部发言人阐明了打算延长这一期限的方针。
 </p>
 <p>在中国商务部于12月17日召开的例行新闻发布会上，当被记者问及将于1月10日到期的中美贸易摩擦“休战”期是否会延长时，发言人黄玲表示，双方经贸团队将以两国元首重要共识为引领，继续加强沟通，落实进一步延期， 但是她并未透露延长的期限。
@@ -1212,12 +1262,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:36:54+09:00</published>
+    <published>2026-12-24T14:22:38+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261218_ML03/</id>
     <title>自民黨與日本維新會就修訂安保3文件達成一致</title>
-    <updated>2026-12-24T04:12:41+00:00</updated>
+    <updated>2026-12-24T16:15:05+09:00</updated>
     <content type="html"><![CDATA[<p>關於安全保障相關3文件的修訂工作，自民黨和日本維新會的作業小組已完成關於非核三原則以及是否應擁有核動力潛艦等措辭的調整並達成一致。日本政府計劃在兩黨履行相關程序後，於12月18日在內閣會議上正式敲定這3份文件。
 </p>
 <p>自民黨和日本維新會的作業小組於17日上午舉行了第7輪協商，就此前懸而未決的非核三原則的相關表述及是否應擁有核動力潛艦等問題交換了意見。
@@ -1244,12 +1294,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:12:41+09:00</published>
+    <published>2026-12-24T16:15:05+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261218_ML01/</id>
     <title>日本台灣簽署經濟架構協議 中方反彈抗議</title>
-    <updated>2026-12-24T04:12:41+00:00</updated>
+    <updated>2026-12-24T16:15:05+09:00</updated>
     <content type="html"><![CDATA[<p>日本與台灣雙方的窗口機構，在經濟領域上簽署推動全面合作的相關協議，據了解，中國大陸外交部對此向日本表達抗議。
 </p>
 <p>日本與台灣雙方的窗口機構「日本台灣交流協會」與「台灣日本關係協會」，於12月16日在東京都，簽署在經濟領域上推動全面合作的相關協議。
@@ -1272,12 +1322,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:12:41+09:00</published>
+    <published>2026-12-24T16:15:05+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261218_ML04/</id>
     <title>外國人被高薪誘騙賣淫案件頻發 成田機場呼籲民眾注意</title>
-    <updated>2026-12-24T04:12:41+00:00</updated>
+    <updated>2026-12-24T16:15:05+09:00</updated>
     <content type="html"><![CDATA[<p>由於接連發生外國女子在社群媒體等平台上，被高薪誘騙至日本，並被迫從事賣淫等案件，成田機場警察呼籲旅客多加注意。
 </p>
 <p>警方表示，接連發生多起在社群媒體等平台上，隱瞞工作內容並以高薪為誘餌，將女子誘騙至日本後再沒收護照，強迫她們從事賣淫等案件。
@@ -1296,12 +1346,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:12:41+09:00</published>
+    <published>2026-12-24T16:15:05+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261218_ML02/</id>
     <title>新海誠宣布 新動畫電影《窗》2027年上映</title>
-    <updated>2026-12-24T04:12:41+00:00</updated>
+    <updated>2026-12-24T16:15:05+09:00</updated>
     <content type="html"><![CDATA[<p>新海誠導演曾執導過《你的名字》、《鈴芽之旅》等熱門的動畫電影，日前他宣布將在2027年推出名為《窗》的新作品。
 </p>
 <p>新海導演於12月17日，在東京都的會場舉行記者會，宣布將於2027年推出睽違5年的新動畫電影《窗》。
@@ -1326,12 +1376,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:12:41+09:00</published>
+    <published>2026-12-24T16:15:05+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261218_ML05/</id>
     <title>青森縣弘前市耶誕市集 12月18日登場</title>
-    <updated>2026-12-24T04:12:41+00:00</updated>
+    <updated>2026-12-24T16:15:05+09:00</updated>
     <content type="html"><![CDATA[<p>青森縣弘前市的「耶誕市集」於12月18日登場，日前進行了事前準備工作，包括點綴整個會場的巨大耶誕樹，以及燈飾布置等。
 </p>
 <p>弘前市為了打造冬季的新觀光亮點，從2025年起舉辦「耶誕市集」。
@@ -1350,12 +1400,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:12:41+09:00</published>
+    <published>2026-12-24T16:15:05+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261217de93356/</id>
     <title>11月访日旅客人数同比创新高</title>
-    <updated>2026-12-24T04:36:54+00:00</updated>
+    <updated>2026-12-24T14:22:38+09:00</updated>
     <content type="html"><![CDATA[<p>据日本国家旅游局统计，今年11月来日外国旅客人数超过362万人次，比去年同期增长3%，创下11月外国旅客人数历史新高。虽然来自中国大陆的旅客人数有所减少，但来自韩国等其他国家和地区的旅客人数增加，拉抬了整体旅客人数。
 </p>
 <p>来日旅客人数已连续两个月同比增加，同时也创下11月的新高，这主要归因于秋季赏枫季带动了来日旅游需求等因素。
@@ -1380,12 +1430,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:36:54+09:00</published>
+    <published>2026-12-24T14:22:38+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261217_ML04/</id>
     <title>生活问答 近期消费纠纷解析①“到店出售”</title>
-    <updated>2026-12-24T04:36:54+00:00</updated>
+    <updated>2026-12-24T14:22:38+09:00</updated>
     <content type="html"><![CDATA[<p>本系列的《生活问答》结合近期消费者遇到的纠纷案例，汇总一些对外国消费者也有用的信息。本期介绍利用二手店的“到店出售”需特别留意的地方。
 </p>
 <p>由于近期黄金价格飙升等因素，一些消费者可能在考虑将闲置的黄金首饰等带到二手店去卖掉。这里尤其需要注意的是，估价和签署售卖合约是两个独立的流程。即便进行了估价也没有义务当场卖掉。
@@ -1408,12 +1458,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:36:54+09:00</published>
+    <published>2026-12-24T14:22:38+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261217de92795/</id>
     <title>警方以涉嫌故意伤害罪逮捕组织“私人训练”的前自卫队员等</title>
-    <updated>2026-12-24T04:36:54+00:00</updated>
+    <updated>2026-12-24T14:22:38+09:00</updated>
     <content type="html"><![CDATA[<p>关于一名日本陆上自卫队队员在参加一场以“私人训练”为名的活动后身亡的事件，本台NHK采访与调查有关的人员了解到，警方以涉嫌故意伤害罪逮捕了包括此次活动的组织者、一名前陆上自卫队队员在内的5人，这名前队员现任某公司社长。
 </p>
 <p>今年9月，一名隶属于陆上自卫队弘前驻屯地的男性三等陆尉参加一场以“私人训练”为名、在长野县松本市的山中举行的活动后身亡。
@@ -1436,12 +1486,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:36:54+09:00</published>
+    <published>2026-12-24T14:22:38+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261217_RS03/</id>
     <title>俄乌双方进行此轮第二批战俘交换 美特使称将继续开展斡旋</title>
-    <updated>2026-12-24T04:36:54+00:00</updated>
+    <updated>2026-12-24T14:22:38+09:00</updated>
     <content type="html"><![CDATA[<p>乌克兰总统泽连斯基与俄罗斯国防部均于12月16日通过社交媒体发布消息称，乌俄双方作为交换各自释放了502名战俘。 俄国防部称，此次交换战俘是在美国和阿拉伯联合酋长国的斡旋下实现的。乌俄双方在前一天15日就曾各自释放了500名战俘。 据路透社报道，本次战俘交换在白俄罗斯进行，美国特使威特科夫和美国总统特朗普的女婿库什纳16日造访了当地。 威特科夫指出：“我想强调，这一天对于俄乌之间建立互信关系来说具有极其重要的意义。”他表示，将为实现和平而继续推进斡旋工作。库什纳表示：“俄罗斯、乌克兰和欧洲都有必要走出各自的‘安全区’，承担一定程度的风险。”他以此强调，为了实现和平，各方都必须作出让步。
 </p>]]></content>
     <link href="https://www3.nhk.or.jp/nhkworld/zh/news/20261217_RS03/"/>
@@ -1456,12 +1506,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:36:54+09:00</published>
+    <published>2026-12-24T14:22:38+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261217de92796/</id>
     <title>CPJ称各国当局拘押的新闻从业人员至少有341人 中国拘押的最多</title>
-    <updated>2026-12-24T04:36:54+00:00</updated>
+    <updated>2026-12-24T14:22:38+09:00</updated>
     <content type="html"><![CDATA[<p>致力于维护新闻自由的国际非营利组织“保护记者委员会”（CPJ）12月16日发布统计结果称，截至12月1日，被各国当局拘押的新闻从业人员至少有341人，连续第6年超过300人。 分国家来看，中国拘押有45人，人数最多。接下来依次是以色列37人、俄罗斯31人。 关于俄罗斯，保护记者委员会提到了今年10月被俄国家安全部门拘押的日本媒体《北海道新闻》的记者今井裕纪，指出“他因涉嫌间谍罪被逮捕，目前仍处于被拘押的状态。近年来，一些其他国家的记者也在俄罗斯被安上同样的罪名”。 据保护记者委员会统计，在被各国当局拘押的新闻从业人员当中，有56%的人被控犯有间谍罪等危害国家安全的罪行。保护记者委员会不无担忧地指出，政府将新闻机构视为国家安全威胁、将新闻采访活动视为犯罪行为，这一现象在全球有蔓延的趋势。
 </p>]]></content>
     <link href="https://www3.nhk.or.jp/nhkworld/zh/news/20261217de92796/"/>
@@ -1476,12 +1526,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:36:54+09:00</published>
+    <published>2026-12-24T14:22:38+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zh/news/20261217de92757/</id>
     <title>日台签署旨在推进经济领域全面合作的协议</title>
-    <updated>2026-12-24T04:36:54+00:00</updated>
+    <updated>2026-12-24T14:22:38+09:00</updated>
     <content type="html"><![CDATA[<p>日本与台湾双方的联络机构“日本台湾交流协会”和“台湾日本关系协会”12月16日在东京都内举行会议，并签署了旨在推进经济领域全面合作的协议。
 </p>
 <p>根据协议，双方将在经济韧性与技术创新、防灾、数字贸易等五个领域建立对话机制，以促进相关领域的合作以及贸易和投资。
@@ -1504,12 +1554,12 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:36:54+09:00</published>
+    <published>2026-12-24T14:22:38+09:00</published>
   </entry>
   <entry>
     <id>https://www3.nhk.or.jp/nhkworld/zt/news/20261217de92795/</id>
     <title>警方以涉嫌傷害罪逮捕「私人訓練」的前自衛隊員等5人</title>
-    <updated>2026-12-24T04:12:41+00:00</updated>
+    <updated>2026-12-24T16:15:05+09:00</updated>
     <content type="html"><![CDATA[<p>關於一名日本陸上自衛隊隊員在參加一場以「私人訓練」為名的集會後身亡的事件，本台NHK採訪與調查相關的人員了解到，警方以涉嫌傷害罪，逮捕了此次集會主辦者、現任某公司社長的前陸上自衛隊隊員等共5人。
 </p>
 <p>今年9月，一名隸屬於陸上自衛隊弘前駐屯地的男性3等陸尉參加一場以「私人訓練」為名，在長野縣松本市的山中舉行的集會後身亡。
@@ -1532,6 +1582,6 @@
     <category term="NHK"/>
     <category term="Japan Broadcasting Corporation"/>
     <category term="Public Broadcaster"/>
-    <published>2026-12-24T13:12:41+09:00</published>
+    <published>2026-12-24T16:15:05+09:00</published>
   </entry>
 </feed>

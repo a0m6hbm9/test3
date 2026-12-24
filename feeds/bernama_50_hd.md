@@ -190,7 +190,7 @@
 
 去年农产品进口额至927亿 · 末沙布：
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/78222ad35aa3011ed13543adcdfddebd632fb61aa14c5?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://web14.bernama.com/storage/photos/78222ad35aa3011ed13543adcdfddebd632fb61aa14c5"></div>
 
 （吉隆坡24日马新社讯）农业及粮食安全部长拿督斯里莫哈末沙布说，我国去年的农产品进口额与前一年的937亿令吉相比，下降1.1%至927亿令吉。
 
@@ -342,7 +342,7 @@
 
 *2026-12-23 18:39｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/aa1ae3877972baaa923e7cfe9ff404d26b2ba4d736744?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://web14.bernama.com/storage/photos/aa1ae3877972baaa923e7cfe9ff404d26b2ba4d736744"></div>
 
 （布城23日马新社讯）反贪污委员会和大马半岛森林局（JPSM）在情报及执法方面加强战略合作，以遏制国家森林资源管理中的纰漏和贪污现象。
 

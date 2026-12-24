@@ -104,7 +104,7 @@
 
 在各教区、教会团体，博爱精神通过探访慰问、向贫困群众赠送礼物、帮助处境困难的儿童、照顾孤寡老人和社会弱势群体等活动得到体现。许多活动由宗教组织、政府、祖国阵线和地方群众团体协同举办，旨在不分宗教地关心和改善民众生活。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9612-8259-6671.jpeg?w=800&ssl=1&quality=70"></div><p align="center"><em>Xa_hoi</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9612-8259-6671.jpeg"></div><p align="center"><em>Xa_hoi</em></p>
 
 近日，从中心街道到教堂区域，红色和绿色装饰、闪烁的灯光以及绚丽的圣诞树，共同营造出年末特有的节日面貌。圣诞节不仅是庆祝宗教节日的时机，还成为游玩、相聚和联结社区的空间。图为：河内太阳幼儿园的小朋友们兴致勃勃地观察、探索涵龙教堂院内的动物和活动空间。图： 越通社
 

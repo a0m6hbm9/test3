@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-24T07:23:37+00:00</updated>
+  <updated>2026-12-24T07:48:00+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -13,12 +13,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c9m228j70d4go</id>
     <title>Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment</title>
-    <updated>2026-12-24T07:09:37+00:00</updated>
+    <updated>2026-12-24T07:48:00+00:00</updated>
     <content type="html"><![CDATA[<p>Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c9m228j70d4go"/>
     <summary>Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.</summary>
-    <published>2026-12-24T07:09:37+00:00</published>
+    <published>2026-12-24T07:48:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c39wwrknqlg8o</id>
@@ -61,16 +61,6 @@
     <published>2026-12-23T22:00:01+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo</id>
-    <title>Final and biggest supermoon of 2026 brightens night sky around the world</title>
-    <updated>2026-12-24T02:24:17+00:00</updated>
-    <content type="html"><![CDATA[<p>December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo"/>
-    <summary>December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.</summary>
-    <published>2026-12-24T02:24:17+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cxyvv777r1rdo</id>
     <title>Musk's SpaceX says it restricted Starlink in Ukraine over drone use</title>
     <updated>2026-12-23T23:54:02+00:00</updated>
@@ -79,6 +69,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cxyvv777r1rdo"/>
     <summary>In a statement, the company justified its decision by claiming Ukraine had engaged in "extensive" unauthorised drone activity.</summary>
     <published>2026-12-23T23:54:02+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo</id>
+    <title>Final and biggest supermoon of 2026 brightens night sky around the world</title>
+    <updated>2026-12-24T02:24:17+00:00</updated>
+    <content type="html"><![CDATA[<p>December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo"/>
+    <summary>December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.</summary>
+    <published>2026-12-24T02:24:17+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o</id>
@@ -142,7 +142,7 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/ck0jj8g2wd86o</id>
-    <title>Watch: Santa's many faces and festivities around the world</title>
+    <title>Watch: Santa takes to the skies, seas and slopes around the world</title>
     <updated>2026-12-24T02:57:57+00:00</updated>
     <content type="html"><![CDATA[<p>Skiing in Maine, surfing in Florida, swimming in Rio – Santas take on the festive season right across the world, reaching communities in their own special way.
 </p>]]></content>

@@ -76,7 +76,7 @@ The latest data shows a 51.3 per cent uptick in COVID cases from October to Nove
 
 
 ---
-### Taxi driver had microsleep at wheel months before fatal crash, inquest hears
+### Taxi driver fell asleep at the wheel months before fatal crash, inquest hears
 
 *2026-12-24 04:34｜Amelia Walters*
 
@@ -216,7 +216,7 @@ With a dozen homes destroyed in this week's Dereel grassfires in western Victori
 
 
 ---
-### Tony Modra's wife reflects on 'emotional' year as AFL legend recovers from crash
+### Modra back behind wheel of same truck involved in tree crash in June
 
 *2026-12-24 01:21｜Olivia Mason*
 

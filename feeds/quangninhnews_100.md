@@ -158,7 +158,7 @@
 
 与此同时，当地还登记实施了融合人工智能及虚拟助手的“YT-Heritage”数字平台建设任务，该任务隶属“新时代服务广宁市快速可持续发展的人文社科与教育培训领域科技研究、应用及创新计划”。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcH36gb7tnEixnRww_j9S3nB/yt113.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcH36gb7tnEixnRww_j9S3nB/yt113.jpg.avif"></div>
 
 国际游客团在安子遗产区惠光金塔禅修。
 
@@ -186,7 +186,7 @@
 
 其中，与会代表建议市政府进一步重视产业发展，支持提升初加工、深加工、保鲜及物流能力；加强质量安全、食品安全及溯源管理；加大贸易促进力度，拓宽销售渠道并大力发展电子商务等。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcEUvifgXQ_90ISP7925t0noFAAdN8Mh3t8XDYYAtbLACw/img-4310-20261224.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcEUvifgXQ_90ISP7925t0noFAAdN8Mh3t8XDYYAtbLACw/img-4310-20261224.jpg.avif"></div>
 
 越南科学技术部知识产权局向广宁市农业与环境厅颁发“广宁生蚝”商标注册证。
 
@@ -658,7 +658,7 @@
 
 此次演出为展示广宁和广西独具特色的文化艺术、自然风光和人文风貌提供了契机，也为双方艺术家交流经验、共同创作和同台演出创造了条件。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXTdUFOXFBTzk5knkuZUJugVoay9UKcwgTpoBRdBPAqLhWiflWO1AVanvzcdz6nnpIy4MyXiSpGwvjUxTGohxdUz5Sel_ETClcQNQiLE9gx_T2wNuZH-U1CnwLXDWh71nxv5gBUkKmnsubOw5yHH4S8c/1797607239990-1075973786979892553-1075973786979892553-10491e64ad842c046c29391270d058fb-11zon.jpg.avif?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXTdUFOXFBTzk5knkuZUJugVoay9UKcwgTpoBRdBPAqLhWiflWO1AVanvzcdz6nnpIy4MyXiSpGwvjUxTGohxdUz5Sel_ETClcQNQiLE9gx_T2wNuZH-U1CnwLXDWh71nxv5gBUkKmnsubOw5yHH4S8c/1797607239990-1075973786979892553-1075973786979892553-10491e64ad842c046c29391270d058fb-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 两地代表和艺术家共同高歌《广宁—广西友谊之歌》。
 
@@ -1334,7 +1334,7 @@
 
 广宁地处国际贸易通道，拥有250多公里海岸线、约6100平方公里海域和数千座岛屿，具有得天独厚的地缘经济优势。这片海域不仅将广宁与越南北部重点经济区紧密相连，也为广宁加强与区域及世界各地的联系创造了有利条件。海港、公路、内河航道、国际机场和口岸等基础设施，为构建大规模供应链、服务网络和贸易网络奠定了坚实基础。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfHOfu2H9_zryYkipRy8Jtu6QUyHmDtQPXvuylpQXpxWLDLQBJwkwAxuhtx4FXqNartD0Ijfvyy7hBEbs77KO1o/boc-xep-hang-hoa-tai-cang-cai-lan-11zon.jpg.avif?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfHOfu2H9_zryYkipRy8Jtu6QUyHmDtQPXvuylpQXpxWLDLQBJwkwAxuhtx4FXqNartD0Ijfvyy7hBEbs77KO1o/boc-xep-hang-hoa-tai-cang-cai-lan-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 钙麟国际集装箱码头一角。
 
@@ -2130,7 +2130,7 @@ APEC财长会预计为期4天，参会人数约500人，包括来自APEC 21个�
 
 其中，最受游客欢迎的打卡点之一是位于万安二村陈文厚先生家的“68号橙园”。这片果园占地11公顷多，成片的橙树沿着山坡铺展开来，其间点缀着天然溪流和瀑布，非常适合游客周末与家人、朋友一同前来游玩散心。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXSmwGaDGTvb8pPc0sKn3HSFwRYWO5jFli7sIadO1ZtI3ecTiu4mFV4_cgITw3Q_IDw/888-5829-11zon.jpg.avif?w=800&ssl=1&quality=35"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXSmwGaDGTvb8pPc0sKn3HSFwRYWO5jFli7sIadO1ZtI3ecTiu4mFV4_cgITw3Q_IDw/888-5829-11zon.jpg.avif?w=800&ssl=1&quality=40"></div>
 
 68号橙园里，成片的老橙树硕果累累，枝头挂满了金黄色的成熟果实，格外悦目。
 
@@ -2652,7 +2652,7 @@ Halong Sailing Festival 2026
 
 赛后，组委会为获奖球队和球员举行颁奖仪式。蒙阳坊队、陆魂乡队和平辽队分获冠、亚、季军。此外，组委会还颁发了多项个人奖项。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXRkdjWiiB4Aa_XhBBU66BiInGMOPSAN92x6x2W3eU9iH/8999-11zon.jpg.avif?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXRkdjWiiB4Aa_XhBBU66BiInGMOPSAN92x6x2W3eU9iH/8999-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 东道主陆魂队表现出色，夺得亚军。
 

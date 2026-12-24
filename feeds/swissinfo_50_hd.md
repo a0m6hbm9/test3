@@ -1,57 +1,3 @@
-### 英国155处国防据点增设禁飞区　防范敌对无人机
-
-*2026-12-24 06:35｜更新：2026-12-24 07:05｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92591791.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社伦敦24日电） 英国政府今天宣布，将限制另155处国防相关设施上空的空域，以因应「敌对无人机」日益升高的威胁。
-
-国会议员今年通过一项涵盖多项国防事务的新法案，让这项措施得以推动；在此之前，英国敏感军事地点也接连发生疑似无人机出没事件，引发高度关注。
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
-
-这些事件包括英国皇家空军（Royal Air Force）拉肯希斯（Lakenheath）基地上空疑似出现未经授权的无人机活动。这座基地是美军战机进驻的数座基地之一，据报导，此事促使基地连夜将军机移入机库并强化掩体。
-
-英国国防部表示，根据新的限制措施，任何人未经许可将无人机飞入所谓的「反无人机区」都将触法，相关人员也将获准采取「立即行动」，可能包括「以武力摧毁无人机」。 国防部指出，新增的155处地点涵盖国防部与产业据点，包括英国皇家空军、海军与陆军基地，以及军事研究中心，这意味着国防部所有「最敏感地点」如今都已实施空域管制。
-
-英国国防部补充表示，继今年2月首度对44处地点实施限制后，明年还预计纳入更多地点。
-
-武装部队部长桑德赫-琼斯（Louise Sandher-Jones）在声明中说：「违规且可能具有敌意的无人机，对英国各地国防设施安全构成的威胁日益升高。」
-
-「这些措施将因应这项威胁，为保卫基地的人员提供明确指引，并赋予他们迅速采取行动的权力。」
-
-随着相关措施于平安夜生效，英国国防部打趣表示，已给予「耶诞老人特别豁免，允许他穿越新划设的管制空域，不会遭到反制」。
-
-
----
-### 安理会11轮表决卡关　联大通过波拉德暂掌联合国
-
-*2026-12-24 06:05｜更新：2026-12-24 06:35｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92591773.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社纽约联合国总部23日电） 联合国安全理事会未能选出任期5年的新任秘书长，盖亚那外交官波拉德（Catherine Pollard）今天宣誓就任联合国临时秘书长。
-
-联合国大会（General Assembly）批准由资深联合国官员波拉德，自1月1日至2月28日代理秘书长职务。
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
-
-她宣誓就职后表示：「我深知这项任命的特殊性。虽然本组织的领导阶层正处于交接期，但我们的工作不能因此中断。」
-
-联合国安理会自7月起展开复杂的遴选程序，以选出葡萄牙籍秘书长古特瑞斯（Antonio Guterres）的接班人。古特瑞斯任期将于12月31日届满。
-
-然而，拥有否决权的中国、法国、俄罗斯、英国及美国等未能达成共识，遴选程序似乎陷入僵局。
-
-主要候选人包括哥斯大黎加前副总统葛林斯潘（Rebeca Grynspan）、阿根廷籍国际原子能总署（IAEA）署长葛罗西（Rafael Grossi），以及阿拉伯联合大公国外交官纽塞柏（Lana Nusseibeh）。
-
-波拉德1960年出生于盖亚那。根据安理会达成的协议，她不得角逐正式秘书长职位。
-
-依照联合国最高职位惯行的区域轮替原则，这次应轮到拉丁美洲候选人掌舵。
-
-安理会也有数个成员国表示，希望首度由女性出任秘书长。
-
-
----
 ### 韩国最高法院判前总统无罪　政治资金案维持原判
 
 *2026-12-24 03:50｜更新：2026-12-24 04:10｜SWI swissinfo.ch*
@@ -61,6 +7,8 @@
 （法新社首尔24日电） 韩国最高法院今天维持前总统尹锡悦违反政治资金法案件的无罪判决。
 
 尹锡悦被控在2021年至2022年间，免费接受民调服务，作为协助特定候选人取得所属政党提名、参选国会补选的交换条件。
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 韩国最高法院在声明中表示：「最高法院维持下级法院的判决，判定被告违反政治资金法的指控不成立。」
 
@@ -115,8 +63,6 @@ SK集团一名代表告诉法新社：「最高法院已维持下级法院的判
 （法新社巴黎23日电） 法国艾里赛宫今天宣布，2027年总统大选将提前一周于4月11日及25日举行，以避免第二轮投票日落在政治色彩浓厚的五一劳动节示威隔天。
 
 这场两轮制大选原订于明年4月18日及5月2日举行。
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 然而，多数政党对原订日期提出异议，担心若在5月1日劳动节假期隔天举行第二轮投票，可能让左翼候选人获得不公平的优势，因为法国法律规定投票前一天不得进行竞选活动。
 
@@ -356,34 +302,6 @@ SpaceX将这些合约称为「星盾漫游」（Starshield Roaming），目的�
 
 
 ---
-### 瑞士向德国军工企业采购防空系统
-
-*2026-12-23 08:30｜SWI swissinfo.ch*
-
-瑞士已向德国军工企业莱茵金属采购八套“天空游侠35”防空系统火力单元，每套都配备高射炮和指挥所，合同总额达数亿瑞郎。这项采购旨在加强瑞士对民用和军事关键基础设施的防空保护。
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/77801db347e5a7c9c0445b0efcb99e5cc8bc1135-92582307.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>瑞士将采购八套“天空游侠35”防空系统火力单元。</em></p>
-
-瑞士将采购八套“天空游侠35”防空系统火力单元。 Keystone-SDA
-
-这套系统旨在加强对民用和军事关键基础设施的保护。
-
-瑞士联邦军备局(armasuisse)周二(12月22日)表示，每套火力单元包括四门高射炮和一个指挥所，合同还包含后勤保障装备及首批弹药。
-
-该局补充说，合同金额为数亿瑞郎，处于这一金额区间的中段。
-
-“天空游侠35”(Skyranger 35)是一种机动式近程防空系统，配备35毫米机关炮、雷达及火控系统，可使用可编程空爆弹药拦截无人机、巡航导弹等空中目标。瑞士此次采购的是车载型号Skyranger 35 TM，由德国莱茵金属集团旗下、位于苏黎世的莱茵金属防空公司生产。
-
-这批装备主要用于加强瑞士对机场、发电厂及军事设施等关键基础设施的保护，提升应对无人机和其他低空威胁的能力。首批装备预计于2028年底交付，全部八套火力单元计划于2030年初完成交付。
-
-信息来源： 联邦军备局新闻稿(英) 外部链接
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=1200&ssl=1&quality=75"></div>
-
-
----
 ### 日内瓦酒驾引发交通事故发生率居瑞士首位
 
 *2026-12-23 08:30｜SWI swissinfo.ch*
@@ -429,6 +347,34 @@ SpaceX将这些合约称为「星盾漫游」（Starshield Roaming），目的�
 Ethos基金会依据23项标准，对瑞士市场扩展指数(SMI Expanded Index)成分企业公开披露的信息进行了评估。目前，只有人力资源服务公司德科(Adecco)自愿披露其在各国的纳税情况。
 
 欧盟的新规定有望提高企业的税务透明度。根据相关要求，许多瑞士大型企业必须在今年年底前首次公布按国家划分的税务报告。
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=1200&ssl=1&quality=75"></div>
+
+
+---
+### 瑞士向德国军工企业采购防空系统
+
+*2026-12-23 08:30｜SWI swissinfo.ch*
+
+瑞士已向德国军工企业莱茵金属采购八套“天空游侠35”防空系统火力单元，每套都配备高射炮和指挥所，合同总额达数亿瑞郎。这项采购旨在加强瑞士对民用和军事关键基础设施的防空保护。
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/77801db347e5a7c9c0445b0efcb99e5cc8bc1135-92582307.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>瑞士将采购八套“天空游侠35”防空系统火力单元。</em></p>
+
+瑞士将采购八套“天空游侠35”防空系统火力单元。 Keystone-SDA
+
+这套系统旨在加强对民用和军事关键基础设施的保护。
+
+瑞士联邦军备局(armasuisse)周二(12月22日)表示，每套火力单元包括四门高射炮和一个指挥所，合同还包含后勤保障装备及首批弹药。
+
+该局补充说，合同金额为数亿瑞郎，处于这一金额区间的中段。
+
+“天空游侠35”(Skyranger 35)是一种机动式近程防空系统，配备35毫米机关炮、雷达及火控系统，可使用可编程空爆弹药拦截无人机、巡航导弹等空中目标。瑞士此次采购的是车载型号Skyranger 35 TM，由德国莱茵金属集团旗下、位于苏黎世的莱茵金属防空公司生产。
+
+这批装备主要用于加强瑞士对机场、发电厂及军事设施等关键基础设施的保护，提升应对无人机和其他低空威胁的能力。首批装备预计于2028年底交付，全部八套火力单元计划于2030年初完成交付。
+
+信息来源： 联邦军备局新闻稿(英) 外部链接
 
 <div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
@@ -1297,3 +1243,59 @@ SpaceX直播画面显示，这艘庞大的星舰火箭缓缓下降，稳稳停�
 随着伍尔沃斯超市持续面临营运中断，当局目前正与各大超市合作确保杂货与生鲜食品供应，同时呼吁澳洲民众克制恐慌性抢购的冲动。
 
 布莱德夏说：「银行并未被骇。」她并补充，先前导致澳洲国民银行（National Australia Bank）网路服务停摆数小时的阻断服务攻击，并未造成资料外泄。
+
+
+---
+### 马斯克送耶诞礼 920万美国儿童收到2股SpaceX股票
+
+*2026-12-22 07:05｜更新：2026-12-22 07:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581926.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社棕榈滩21日电） 美国总统川普表示，亿万富豪马斯克（Elon Musk）旗下太空探索科技公司（SpaceX）股票已于今天拨入为美国儿童设立且已启用的「川普帐户」（Trump Accounts）。
+
+自该计画于今年稍早启动以来，所有已启用的政府支持型投资帐户都收到2股SpaceX股票。
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
+SpaceX 11月宣布，将捐赠1股股票给每个帐户，全球首富马斯克也加码捐赠相同数量的股票，也就是每个帐户再获赠1股。
+
+川普在佛罗里达州棕榈滩（Palm Beach）海湖俱乐部（Mar-a-Lago）出席活动时说：「我们鼓励每位家长今天就为孩子申领川普帐户，动作要快。」
+
+川普还说，他想「感谢一位非常了不起的人，在我看来，马斯克是一位伟大人物，感谢他和SpaceX向所有已启用的川普帐户各捐出2股公司股票，这可是数十亿美元。」
+
+SpaceX股价今天收在每股151.77美元。
+
+川普帐户是为未满18岁者设立的税务优惠投资帐户，目的在于协助儿童累积储蓄，约有7000万名美国孩童符合资格。
+
+报导指出，假如所有符合资格帐户均获认领，这项计画总规模上看逾200亿美元（约新台币6600亿元）。白宫和SpaceX目前尚未正式公布确切金额。
+
+白宫数据显示，这项计画启动数月以来，超过7000万个帐户大多尚未启用。有些家长不清楚这项计画，有些则担心因此失去政府福利，或无意认领以川普命名的帐户。
+
+科技巨头戴尔（Michael Dell）夫妇先前承诺捐出数十亿美元，响应川普帐户计画，让全美2500万名儿童每人获得250美元（约新台币8260元）。戴尔上月底表示，他们资助的帐户中，有超过90%尚未被认领。
+
+马斯克表示，随着更多家长为子女启用帐户，SpaceX与他个人每月将持续分批发放股票。
+
+
+---
+### 英男下药妻子邀网友性侵 判刑至少24年
+
+*2026-12-22 07:05｜更新：2026-12-22 07:36｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581954.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社英国温彻斯特21日电） 英国男子杨恩（Philip Young）趁妻子失去意识时性侵她，并邀请在网路上结识的陌生人性侵妻子，这名50岁男子今天遭判处至少服刑24年。
+
+曾任保守党地方议员的杨恩承认曾在10多年期间对当时的妻子乔安（Joanne Young）下药性侵，还在网路刊登广告邀请陌生男子性侵妻子。
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
+乔安现年49岁，育有3名子女。她在法庭陈述中表示，杨恩的行为彻底摧毁了她，让她至今深陷焦虑，在自己家中也感到恐惧，无法信任他人，但她仍努力为孩子保持坚强。
+
+乔安曾因杨恩的行为怀孕，后来流产。检方表示，杨恩对外塑造完美丈夫、父亲及商人的形象，实际上却过着双重生活。
+
+警方2024年发现与杨恩有关的网路帐号发布兽交影像，才循线揭发此案。警方搜索他的装置后，发现乔安遭捆绑、蒙眼的私密照片及影片，确认她是在不知情且未同意的情况下遭其他男子性侵。
+
+除杨恩外，另有5名男子因涉及性侵或性虐待乔安遭定罪，其中4人判处9年至14年徒刑，另1人预定明天接受宣判。
+
+这起案件与法国毕立可案相似。法国女子吉赛尔．毕立可（Gisele Pelicot）的丈夫多明尼克．毕立可（Dominique Pelicot）也是下药后邀请其他男子性侵她，相关被告后来遭判有罪。

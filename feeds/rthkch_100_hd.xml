@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2026-12-24T15:25:00+08:00</updated>
+  <updated>2026-12-24T15:30:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,10 +11,27 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882722-20261224.htm</id>
+    <title>海洋公園：摩天塔上月暫停運作不涉機件故障或操作問題　今日重開</title>
+    <updated>2026-12-24T15:30:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882722_1_20261224154723.jpg&q=75"/>
+</p>
+<p>調查顯示，海洋摩天塔上月9日下午運作期間，一股短暫而強烈的陣風觸發自動安全防護系統，觀景艙隨即按預設安全程序停止行駛。（港台圖片）
+</p>
+<p>海洋公園摩天塔上月因強風觸發自動安全防護系統，令摩天塔暫停運作，一度令41名乘客被困。海洋公園已完成相關技術調查，並向當局提交報告。調查確定事件不涉及機件故障或操作問題。設施經全面檢查及重複測試後，確認符合所有安全要求，今日重新開放。 調查顯示，海洋摩天塔上月9日下午運作期間，一股短暫而強烈的陣風觸發自動安全防護系統，觀景艙隨即按預設安全程序停止行駛。公園團隊當日即時啟動標準應變程序，其中40名乘客在公園員工引領下，經塔內緊急樓梯通道返回地面，另一名行動不便的乘客則由消防處人員協助安全離開。事件中無人受傷。 海洋公園表示，檢視事件後決定採取更審慎的機動遊戲暫停運作標準，包括參考發出三號強風信號的風速下限，海洋摩天塔的暫停運作風速，由每小時64公里收緊至每小時41公里。 5款對風速較敏感的機動遊戲設施，包括海洋摩天塔、摩天巨輪、飛天鞦韆、超速旋風及動感快車，除繼續按各自所在地錄得的風速及預設上限決定是否暫停外，亦會與登山纜車的暫停運作安排掛鈎。只要登山纜車因強風暫停，有關5款設施即使所在地風速尚未達各自上限，也會同步暫停。待風速回落並經檢查確認安全後，有關設施會隨即恢復服務。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882722-20261224.htm"/>
+    <summary>海洋公園摩天塔上月因強風觸發自動安全防護系統，令摩天塔暫停運作，一度令41名乘客被困。海洋公園已完成相關技術調查，並向當局提交報告。調查確定事件不涉及機件故障或操作問題。設施經全面檢查及重複測試後，確認符合所有安全要求，今日重新開放。 調查...</summary>
+    <published>2026-12-24T15:30:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882720-20261224.htm</id>
     <title>IKEA：送貨及車隊管理系統遭未經授權存取或涉1.6萬名顧客</title>
-    <updated>2026-12-24T15:25:00+08:00</updated>
-    <content type="html"><![CDATA[
+    <updated>2026-12-24T07:58:31.211642+00:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882720_1_20261224154841.jpg&q=75"/>
+</p>
+<p>香港宜家家居表示，會繼續密切留意情況，並檢視及加強資訊安全和個人資料保障措施。（港台圖片）
+</p>
 <p>香港宜家家居的第三方物流服務供應商系統曾遭未經授權存取，可能涉及的資料包括顧客姓名、電話號碼、送貨地址、訂單編號及所購買的產品資料。根據公司目前調查結果，事件並不涉及銀行帳戶或信用卡資料。 公司說，事件可能影響約16328名上月30日至本月15日期間下單並安排送貨的顧客，又說明白有關消息可能令顧客感到不安，對此深感抱歉。 香港宜家家居向客戶發出電郵，表示近日收到顧客反映，有人懷疑冒充IKEA職員，並在可疑來電或訊息中提及顧客的訂單資料。公司隨即展開調查，目前沒有發現香港 IKEA 自身系統曾遭未經授權存取或出現資料外洩的證據。 而在進一步調查第三方物流服務供應商的系統，本月15日確認，該供應商的送貨及車隊管理系統曾遭未經授權存取。 公司立即暫停使用該供應商的服務，並已於本月16日起生效，同時一直配合有關當局的調查。 截至目前，香港宜家家居未再收到涉及新訂單的懷疑詐騙報告。公司會繼續密切留意情況，並檢視及加強資訊安全和個人資料保障措施。
 </p>]]></content>
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1882720-20261224.htm"/>
@@ -24,7 +41,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882719-20261224.htm</id>
     <title>漁護署：於高風險地點已捕捉45隻無人看管狗隻　全部扣留觀察</title>
-    <updated>2026-12-24T15:17:00+08:00</updated>
+    <updated>2026-12-24T07:17:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882719_1_20261224152404.jpg&q=75"/>
 </p>
 <p>漁護署進行共42次捕捉行動，捕捉45隻無人看管狗隻，當中6隻植有晶片。（港台圖片）
@@ -38,7 +55,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882714-20261224.htm</id>
     <title>韓股高收逾0.4%　本周累計升近2%</title>
-    <updated>2026-12-24T15:07:00+08:00</updated>
+    <updated>2026-12-24T07:07:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882714_1_20261224144523.jpg&q=75"/>
 </p>
 <p>首爾綜合指數收市報5246點，升幅0.44%，本周升近1.9%。（法新社資料圖片）
@@ -52,7 +69,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882718-20261224.htm</id>
     <title>有飲食業界料聖誕除夕檔期餐飲市道較去年增長約一成</title>
-    <updated>2026-12-24T15:04:00+08:00</updated>
+    <updated>2026-12-24T07:04:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882718_1_20261224152147.jpg&q=75"/>
 </p>
 <p>黃家和說，近日聖誕氣氛比較濃厚，很多餐廳及酒店的訂座率相當高。（港台圖片）
@@ -66,7 +83,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882717-20261224.htm</id>
     <title>沙田小瀝源學生宿舍用地今日起招標　項目估值最少逾3億元</title>
-    <updated>2026-12-24T15:04:00+08:00</updated>
+    <updated>2026-12-24T07:04:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882717_1_20261224150430.jpg&q=75"/>
 </p>
 <p>林子彬預計，沙田小瀝源學生宿舍用地估值約3.37億元，估計可吸引10個或以內的財團入標。（港台圖片）
@@ -80,7 +97,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882716-20261224.htm</id>
     <title>海關在葵涌及天水圍物流倉檢1500萬支私煙　市值6750萬元</title>
-    <updated>2026-12-24T15:04:00+08:00</updated>
+    <updated>2026-12-24T07:04:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882716_1_20261224150802.jpg&q=75"/>
 </p>
 <p align="center"><em>海關檢獲的懷疑私煙。（政府新聞處）</em>
@@ -94,7 +111,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882715-20261224.htm</id>
     <title>消防巡查火警風險較高商廈　提10宗檢控及發14張通知書</title>
-    <updated>2026-12-24T15:01:00+08:00</updated>
+    <updated>2026-12-24T07:01:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882715_1_20261224153058.jpg&q=75"/>
 </p>
 <p>消防處過去兩日派員到8幢商業大廈巡查及執法。（消防處社交網站圖片）
@@ -1348,19 +1365,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1882589-20261223.htm"/>
     <summary>國務院新聞辦舉行中外記者見面會。來自本港的神舟二十三號飛行任務乘組航天員黎家盈表示，能代表香港參加國家任務，是全體香港市民的光榮，通過今次飛天之旅，深深感受到，祖國永遠是最溫暖、最堅實的靠山，希望港澳青年抬頭追夢、埋頭努力，一起為祖國、為港...</summary>
     <published>2026-12-23T15:15:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882587-20261223.htm</id>
-    <title>黎家盈等航天員及航天專家於北京與記者會面交流</title>
-    <updated>2026-12-24T07:34:59.033591+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882587_1_20261223152419.jpg&q=75"/>
-</p>
-<p>黎家盈等航天員及航天專家於北京與記者會面交流（黃維波攝）
-</p>
-<p>本港航天員黎家盈等航天員及航天專家下午在北京國新辦與記者見面交流。 神舟二十三號載人飛行任務乘組航天員張志遠表示，今年5月24日與朱楊柱、黎家盈搭乘飛船進入天宮空間站，在軌工作6個月，圓滿完成各項任務，並見證中外航天員太空握手的歷史時刻。返回時，自己作為任務指令長，帶領黎家盈和巴基斯坦籍的阿里，於11月30日平安順利返回地球家園。 他表示，任務期間非常榮幸能與香港籍航天員黎家盈在軌工作6個月，亦非常自豪參與首次中外聯合短期飛行任務，返回後的三個星期進行隔離後恢復等相關工作，目前三人身心狀態良好。 巴基斯坦籍航天員阿里表示，自己既是首位進入地球軌道的巴基斯坦航天員，也是全球首位進駐中國空間站的外籍航天員，雙重歷史性身分是至高無上的榮耀。目前已經與中國同事圓滿完成首飛之旅，深度參與科學試驗和太空醫療項目，為書寫中巴航天合作，嶄新篇章作出了自己的貢獻。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882587-20261223.htm"/>
-    <summary>本港航天員黎家盈等航天員及航天專家下午在北京國新辦與記者見面交流。 神舟二十三號載人飛行任務乘組航天員張志遠表示，今年5月24日與朱楊柱、黎家盈搭乘飛船進入天宮空間站，在軌工作6個月，圓滿完成各項任務，並見證中外航天員太空握手的歷史時刻。返...</summary>
-    <published>2026-12-23T15:01:00+08:00</published>
   </entry>
 </feed>

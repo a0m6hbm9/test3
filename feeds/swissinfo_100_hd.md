@@ -1,57 +1,3 @@
-### 英国155处国防据点增设禁飞区　防范敌对无人机
-
-*2026-12-24 06:35｜更新：2026-12-24 07:05｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92591791.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社伦敦24日电） 英国政府今天宣布，将限制另155处国防相关设施上空的空域，以因应「敌对无人机」日益升高的威胁。
-
-国会议员今年通过一项涵盖多项国防事务的新法案，让这项措施得以推动；在此之前，英国敏感军事地点也接连发生疑似无人机出没事件，引发高度关注。
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
-
-这些事件包括英国皇家空军（Royal Air Force）拉肯希斯（Lakenheath）基地上空疑似出现未经授权的无人机活动。这座基地是美军战机进驻的数座基地之一，据报导，此事促使基地连夜将军机移入机库并强化掩体。
-
-英国国防部表示，根据新的限制措施，任何人未经许可将无人机飞入所谓的「反无人机区」都将触法，相关人员也将获准采取「立即行动」，可能包括「以武力摧毁无人机」。 国防部指出，新增的155处地点涵盖国防部与产业据点，包括英国皇家空军、海军与陆军基地，以及军事研究中心，这意味着国防部所有「最敏感地点」如今都已实施空域管制。
-
-英国国防部补充表示，继今年2月首度对44处地点实施限制后，明年还预计纳入更多地点。
-
-武装部队部长桑德赫-琼斯（Louise Sandher-Jones）在声明中说：「违规且可能具有敌意的无人机，对英国各地国防设施安全构成的威胁日益升高。」
-
-「这些措施将因应这项威胁，为保卫基地的人员提供明确指引，并赋予他们迅速采取行动的权力。」
-
-随着相关措施于平安夜生效，英国国防部打趣表示，已给予「耶诞老人特别豁免，允许他穿越新划设的管制空域，不会遭到反制」。
-
-
----
-### 安理会11轮表决卡关　联大通过波拉德暂掌联合国
-
-*2026-12-24 06:05｜更新：2026-12-24 06:35｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92591773.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社纽约联合国总部23日电） 联合国安全理事会未能选出任期5年的新任秘书长，盖亚那外交官波拉德（Catherine Pollard）今天宣誓就任联合国临时秘书长。
-
-联合国大会（General Assembly）批准由资深联合国官员波拉德，自1月1日至2月28日代理秘书长职务。
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
-
-她宣誓就职后表示：「我深知这项任命的特殊性。虽然本组织的领导阶层正处于交接期，但我们的工作不能因此中断。」
-
-联合国安理会自7月起展开复杂的遴选程序，以选出葡萄牙籍秘书长古特瑞斯（Antonio Guterres）的接班人。古特瑞斯任期将于12月31日届满。
-
-然而，拥有否决权的中国、法国、俄罗斯、英国及美国等未能达成共识，遴选程序似乎陷入僵局。
-
-主要候选人包括哥斯大黎加前副总统葛林斯潘（Rebeca Grynspan）、阿根廷籍国际原子能总署（IAEA）署长葛罗西（Rafael Grossi），以及阿拉伯联合大公国外交官纽塞柏（Lana Nusseibeh）。
-
-波拉德1960年出生于盖亚那。根据安理会达成的协议，她不得角逐正式秘书长职位。
-
-依照联合国最高职位惯行的区域轮替原则，这次应轮到拉丁美洲候选人掌舵。
-
-安理会也有数个成员国表示，希望首度由女性出任秘书长。
-
-
----
 ### 韩国最高法院判前总统无罪　政治资金案维持原判
 
 *2026-12-24 03:50｜更新：2026-12-24 04:10｜SWI swissinfo.ch*
@@ -61,6 +7,8 @@
 （法新社首尔24日电） 韩国最高法院今天维持前总统尹锡悦违反政治资金法案件的无罪判决。
 
 尹锡悦被控在2021年至2022年间，免费接受民调服务，作为协助特定候选人取得所属政党提名、参选国会补选的交换条件。
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 韩国最高法院在声明中表示：「最高法院维持下级法院的判决，判定被告违反政治资金法的指控不成立。」
 
@@ -115,8 +63,6 @@ SK集团一名代表告诉法新社：「最高法院已维持下级法院的判
 （法新社巴黎23日电） 法国艾里赛宫今天宣布，2027年总统大选将提前一周于4月11日及25日举行，以避免第二轮投票日落在政治色彩浓厚的五一劳动节示威隔天。
 
 这场两轮制大选原订于明年4月18日及5月2日举行。
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 然而，多数政党对原订日期提出异议，担心若在5月1日劳动节假期隔天举行第二轮投票，可能让左翼候选人获得不公平的优势，因为法国法律规定投票前一天不得进行竞选活动。
 
@@ -356,34 +302,6 @@ SpaceX将这些合约称为「星盾漫游」（Starshield Roaming），目的�
 
 
 ---
-### 瑞士向德国军工企业采购防空系统
-
-*2026-12-23 08:30｜SWI swissinfo.ch*
-
-瑞士已向德国军工企业莱茵金属采购八套“天空游侠35”防空系统火力单元，每套都配备高射炮和指挥所，合同总额达数亿瑞郎。这项采购旨在加强瑞士对民用和军事关键基础设施的防空保护。
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/77801db347e5a7c9c0445b0efcb99e5cc8bc1135-92582307.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>瑞士将采购八套“天空游侠35”防空系统火力单元。</em></p>
-
-瑞士将采购八套“天空游侠35”防空系统火力单元。 Keystone-SDA
-
-这套系统旨在加强对民用和军事关键基础设施的保护。
-
-瑞士联邦军备局(armasuisse)周二(12月22日)表示，每套火力单元包括四门高射炮和一个指挥所，合同还包含后勤保障装备及首批弹药。
-
-该局补充说，合同金额为数亿瑞郎，处于这一金额区间的中段。
-
-“天空游侠35”(Skyranger 35)是一种机动式近程防空系统，配备35毫米机关炮、雷达及火控系统，可使用可编程空爆弹药拦截无人机、巡航导弹等空中目标。瑞士此次采购的是车载型号Skyranger 35 TM，由德国莱茵金属集团旗下、位于苏黎世的莱茵金属防空公司生产。
-
-这批装备主要用于加强瑞士对机场、发电厂及军事设施等关键基础设施的保护，提升应对无人机和其他低空威胁的能力。首批装备预计于2028年底交付，全部八套火力单元计划于2030年初完成交付。
-
-信息来源： 联邦军备局新闻稿(英) 外部链接
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=1200&ssl=1&quality=75"></div>
-
-
----
 ### 日内瓦酒驾引发交通事故发生率居瑞士首位
 
 *2026-12-23 08:30｜SWI swissinfo.ch*
@@ -429,6 +347,34 @@ SpaceX将这些合约称为「星盾漫游」（Starshield Roaming），目的�
 Ethos基金会依据23项标准，对瑞士市场扩展指数(SMI Expanded Index)成分企业公开披露的信息进行了评估。目前，只有人力资源服务公司德科(Adecco)自愿披露其在各国的纳税情况。
 
 欧盟的新规定有望提高企业的税务透明度。根据相关要求，许多瑞士大型企业必须在今年年底前首次公布按国家划分的税务报告。
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=1200&ssl=1&quality=75"></div>
+
+
+---
+### 瑞士向德国军工企业采购防空系统
+
+*2026-12-23 08:30｜SWI swissinfo.ch*
+
+瑞士已向德国军工企业莱茵金属采购八套“天空游侠35”防空系统火力单元，每套都配备高射炮和指挥所，合同总额达数亿瑞郎。这项采购旨在加强瑞士对民用和军事关键基础设施的防空保护。
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/77801db347e5a7c9c0445b0efcb99e5cc8bc1135-92582307.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>瑞士将采购八套“天空游侠35”防空系统火力单元。</em></p>
+
+瑞士将采购八套“天空游侠35”防空系统火力单元。 Keystone-SDA
+
+这套系统旨在加强对民用和军事关键基础设施的保护。
+
+瑞士联邦军备局(armasuisse)周二(12月22日)表示，每套火力单元包括四门高射炮和一个指挥所，合同还包含后勤保障装备及首批弹药。
+
+该局补充说，合同金额为数亿瑞郎，处于这一金额区间的中段。
+
+“天空游侠35”(Skyranger 35)是一种机动式近程防空系统，配备35毫米机关炮、雷达及火控系统，可使用可编程空爆弹药拦截无人机、巡航导弹等空中目标。瑞士此次采购的是车载型号Skyranger 35 TM，由德国莱茵金属集团旗下、位于苏黎世的莱茵金属防空公司生产。
+
+这批装备主要用于加强瑞士对机场、发电厂及军事设施等关键基础设施的保护，提升应对无人机和其他低空威胁的能力。首批装备预计于2028年底交付，全部八套火力单元计划于2030年初完成交付。
+
+信息来源： 联邦军备局新闻稿(英) 外部链接
 
 <div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
@@ -1297,3 +1243,195 @@ SpaceX直播画面显示，这艘庞大的星舰火箭缓缓下降，稳稳停�
 随着伍尔沃斯超市持续面临营运中断，当局目前正与各大超市合作确保杂货与生鲜食品供应，同时呼吁澳洲民众克制恐慌性抢购的冲动。
 
 布莱德夏说：「银行并未被骇。」她并补充，先前导致澳洲国民银行（National Australia Bank）网路服务停摆数小时的阻断服务攻击，并未造成资料外泄。
+
+
+---
+### 马斯克送耶诞礼 920万美国儿童收到2股SpaceX股票
+
+*2026-12-22 07:05｜更新：2026-12-22 07:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581926.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社棕榈滩21日电） 美国总统川普表示，亿万富豪马斯克（Elon Musk）旗下太空探索科技公司（SpaceX）股票已于今天拨入为美国儿童设立且已启用的「川普帐户」（Trump Accounts）。
+
+自该计画于今年稍早启动以来，所有已启用的政府支持型投资帐户都收到2股SpaceX股票。
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
+SpaceX 11月宣布，将捐赠1股股票给每个帐户，全球首富马斯克也加码捐赠相同数量的股票，也就是每个帐户再获赠1股。
+
+川普在佛罗里达州棕榈滩（Palm Beach）海湖俱乐部（Mar-a-Lago）出席活动时说：「我们鼓励每位家长今天就为孩子申领川普帐户，动作要快。」
+
+川普还说，他想「感谢一位非常了不起的人，在我看来，马斯克是一位伟大人物，感谢他和SpaceX向所有已启用的川普帐户各捐出2股公司股票，这可是数十亿美元。」
+
+SpaceX股价今天收在每股151.77美元。
+
+川普帐户是为未满18岁者设立的税务优惠投资帐户，目的在于协助儿童累积储蓄，约有7000万名美国孩童符合资格。
+
+报导指出，假如所有符合资格帐户均获认领，这项计画总规模上看逾200亿美元（约新台币6600亿元）。白宫和SpaceX目前尚未正式公布确切金额。
+
+白宫数据显示，这项计画启动数月以来，超过7000万个帐户大多尚未启用。有些家长不清楚这项计画，有些则担心因此失去政府福利，或无意认领以川普命名的帐户。
+
+科技巨头戴尔（Michael Dell）夫妇先前承诺捐出数十亿美元，响应川普帐户计画，让全美2500万名儿童每人获得250美元（约新台币8260元）。戴尔上月底表示，他们资助的帐户中，有超过90%尚未被认领。
+
+马斯克表示，随着更多家长为子女启用帐户，SpaceX与他个人每月将持续分批发放股票。
+
+
+---
+### 英男下药妻子邀网友性侵 判刑至少24年
+
+*2026-12-22 07:05｜更新：2026-12-22 07:36｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581954.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社英国温彻斯特21日电） 英国男子杨恩（Philip Young）趁妻子失去意识时性侵她，并邀请在网路上结识的陌生人性侵妻子，这名50岁男子今天遭判处至少服刑24年。
+
+曾任保守党地方议员的杨恩承认曾在10多年期间对当时的妻子乔安（Joanne Young）下药性侵，还在网路刊登广告邀请陌生男子性侵妻子。
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
+乔安现年49岁，育有3名子女。她在法庭陈述中表示，杨恩的行为彻底摧毁了她，让她至今深陷焦虑，在自己家中也感到恐惧，无法信任他人，但她仍努力为孩子保持坚强。
+
+乔安曾因杨恩的行为怀孕，后来流产。检方表示，杨恩对外塑造完美丈夫、父亲及商人的形象，实际上却过着双重生活。
+
+警方2024年发现与杨恩有关的网路帐号发布兽交影像，才循线揭发此案。警方搜索他的装置后，发现乔安遭捆绑、蒙眼的私密照片及影片，确认她是在不知情且未同意的情况下遭其他男子性侵。
+
+除杨恩外，另有5名男子因涉及性侵或性虐待乔安遭定罪，其中4人判处9年至14年徒刑，另1人预定明天接受宣判。
+
+这起案件与法国毕立可案相似。法国女子吉赛尔．毕立可（Gisele Pelicot）的丈夫多明尼克．毕立可（Dominique Pelicot）也是下药后邀请其他男子性侵她，相关被告后来遭判有罪。
+
+
+---
+### 格陵兰总理一度忧遭美军逮捕 曾拟应变计画保政府运作
+
+*2026-12-22 07:05｜更新：2026-12-22 07:36｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581968.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社哥本哈根21日电） 美国先前扬言要接管北极岛屿格陵兰，格陵兰总理尼尔森（Jens-Frederik Nielsen）今天在丹麦媒体刊出的专访中表示，领导阶层当时曾拟定应变计画，以防他遭到美方逮捕。
+
+尼尔森接受丹麦公共广播公司（DR）访问时说，当时确实做好准备，以防自己被美方抓走。
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
+美国总统川普重返白宫后，一再强调华府基于战略考量需要这座丹麦自治领地，不仅引发与北大西洋公约组织（NATO）盟友丹麦长达数月的紧张关系，也引发欧洲各国忧虑。
+
+在危机最严峻时，川普一度不排除动用武力夺取这座人口仅5万7000人的岛屿。
+
+美军今年1月逮捕委内瑞拉前总统马杜洛（Nicolas Maduro）后，外界开始担忧类似行动可能锁定尼尔森。
+
+尼尔森告诉DR，由于委内瑞拉的行动显示美方已准备付诸实行、不再只是口头说说，因此他们「当然」要针对这种可能性预作规划。
+
+他补充说，被迫陷入这些讨论让他感到「极度不寒而栗」。
+
+尼尔森表示：「有时我会想，如果他们真的打算做些什么、采取激烈手段走到最后一步，那他们直接来抓我，放过其他所有人就好。」
+
+川普1月21日收回威胁，宣布已就格陵兰达成「架构」协议。
+
+在美国、丹麦与格陵兰展开会谈后，三方于9月宣布并签署协议。
+
+根据协议，美国获准在格陵兰兴建两座军事基地，同时禁止欧盟与北约以外的国家涉足当地战略领域，藉此阻止中国或俄罗斯透过投资在格陵兰建立经济据点。
+
+
+---
+### 北韩劳动党年终会议落幕 金正恩矢言强化核武力量
+
+*2026-12-22 07:05｜更新：2026-12-22 07:36｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581996.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社首尔22日电） 北韩「中央通信社」（KCNA）今天报导，为期4天的执政劳动党第九届中央委员会第三次扩大会议昨天在平壤落幕，领导人金正恩在会中表示，北韩将强化其核武库。
+
+金正恩通常会在这场年终重要会议为这个拥核国家制定政策方向。
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
+金正恩在会中强调：「我们的党和政府将维护并彻底落实无条件加强核武力量的发展路线。」
+
+金正恩说：「我们绝不容许敌对势力单方面采取行动，试图改变朝鲜民主主义人民共和国（DPRK）的宪法和战略地位，并将彻底予以遏制。」
+
+金正恩在会中表示，对北韩核武应对准备状态感到非常满意，同时宣布劳动党「已采取额外果断措施，强化国家核武态势」，但未多做说明。
+
+首尔庆南大学（Kyungnam University）教授林乙哲（Lim Eul-chul）指出，这番言论显示平壤不仅不打算放弃核武，也无意停止扩充核武库。
+
+他表示，金正恩提及「宪法与战略地位」，等于宣告拥有及发展核武力量已不再只是政策选择或谈判筹码，而是国家认同不可或缺的一部分。
+
+林乙哲说，这显示平壤不仅会拒绝外界要求无核化，也会拒绝冻结核武发展。
+
+自2019年与美国总统川普在河内的谈判破局后，金正恩加速扩充北韩核武库；2023年，平壤将核武国家地位纳入宪法。
+
+金正恩还说，北韩「武装部队编制已有所调整」，军方也「已准备好凭藉新型武器系统来应对最新威胁」，但未透露具体细节。
+
+川普多次表达有意与金正恩再次会面，但相关核谈判仍陷入停滞。
+
+经济方面，金正恩呼吁尽可能提高产量并降低成本。北韩因发展核武及弹道飞弹计画，多年来一直受到国际制裁。
+
+金正恩胞妹金与正本月初驳斥美国和南韩再次提出的「无核化」主张，称其「不切实际且片面」，并坚称北韩拥核国地位是永久的。
+
+国际原子能总署（IAEA）署长葛罗西（Rafael Grossi）本月表示，北韩核弹头数量估计已接近100枚。平壤先前曾对此提出异议，称这项评估并不准确，但未透露其核武库的实际规模。
+
+
+---
+### 伊朗异议人士 斯德哥尔摩郊区遇枪击未受伤
+
+*2026-12-22 06:50｜更新：2026-12-22 07:05｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581795.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社斯德哥尔摩21日电） 据称是伊朗反对派团体「伊朗人民圣战者组织」（MEK）的一名支持者，周末在斯德哥尔摩成为枪击目标，所幸没有受伤。
+
+MEK政治侧翼「伊朗全国抵抗委员会」（NCRI）的代表在声明中强调，这起攻击针对的是MEK「一名长期且活跃的支持者」。
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
+瑞典警方今天表示，不会对受害者身分置评。
+
+警方指出，昨天「有不明人士或多人朝斯德哥尔摩以北郊区布鲁（Bro）一栋房屋的窗户开枪」。这起案件无人受伤，已列为杀人未遂与加重枪械犯罪调查。
+
+NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗户开枪，子弹击碎玻璃射入屋内，贴近支持者的头部飞过，但安然无恙。
+
+瑞典国内情报机构「瑞典安全局」（Swedish Security Service）新闻发言人史文森（Jonathan Svensson）表示获悉此事，但案件正由警方侦办。
+
+
+---
+### 美指控中共代理人扩大影响力　对拉美及加勒比海9人祭签证限制
+
+*2026-12-22 06:05｜更新：2026-12-22 06:36｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581720.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社华盛顿22日电） 美国今天宣布，对9名在加勒比海及拉丁美洲活动的人士祭出签证限制，指控他们代表中国共产党行事。
+
+美国国务卿卢比欧（Marco Rubio）透过声明表示，这项措施针对贝里斯、牙买加、巴拿马及千里达及托巴哥人士，这些国家都是美国坚定的合作伙伴。他说，美方此举再次表明，反对北京企图胁迫及收买美国在区域内的伙伴。
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
+遭撤销签证者包括多名政治人物及商界人士，其中包括千里达及托巴哥前国安部长海因兹（Fitzgerald Ethelbert Hinds）。
+
+海因兹今天在记者会上否认相关指控，称这些说法是「诽谤」，并要求美方提出证据。他表示，自己从政以来从未收受任何贿赂，并要求卢比欧及其他官员公开指出他涉嫌的不法行为。
+
+
+---
+### 纽西兰城市官员提议大规模屠杀天鹅　引发众怒
+
+*2026-12-22 05:35｜更新：2026-12-22 06:05｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92581536.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社威灵顿22日电） 纽西兰最大城市奥克兰（Auckland）的地方代表提议「大规模天鹅屠杀」，以控制日益增加的天鹅数量，消息曝光后引发众怒，动保政党要求政府调查。
+
+天鹅在纽西兰受法律保护，必须经保育部（Department of Conservation）许可才能扑杀。不过，依据资讯自由法公开的电子邮件显示，奥拉基地方委员会（Orakei Local Board）成员主张大规模扑杀天鹅。
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
+其中一名民选代表邱顿（Troy Churton）要求进行「专业规划的大规模天鹅屠杀」，在2年内彻底清除当地的天鹅族群。
+
+另一名官员说：「我不支持零星扑杀天鹅蛋或小规模、渐进式的作法。」
+
+这些言论激怒了小党「动物正义党」（Animal Justice Party），党方已要求地方政府部长调查这项计画。
+
+动物正义党共同党魁韦雷塔（Danette Wereta）说：「我们现在看到的，早已远远超出对于海滩上鸟粪的意见分歧…我们看到的是民选代表公开讨论如何影响舆论、选择性呈现科学证据，并建立支持扑杀野生动物的声浪，尽管专家的建议恰恰相反。」
+
+韦雷塔表示：「这些天鹅是有知觉的个体，拥有自己的生命、家庭与社会连结。」
+
+邱顿今天告诉纽西兰国家广播电台（RNZ），电子邮件中引述的内容「听起来很耳熟」，不过他仍认为「天鹅有它们的容身之处，但目前那个地方不是塔玛基大道（Tamaki Drive），过去也从来不是」。他也驳斥动保人士的「觉醒主义」，并称当地海滨的天鹅粪便「多得过分」。

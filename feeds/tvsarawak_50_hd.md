@@ -182,6 +182,28 @@
 
 
 ---
+### 卡立诺丁证实获邀任副揆 惟促安华先与扎希商讨
+
+*2026-12-23 09:02｜Siaw Yan*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-23T160326.084.jpg?w=1200&ssl=1&quality=75"></div>
+
+（吉隆坡23日讯）国防部长拿督斯里莫哈末卡立诺丁证实，首相拿督斯里安华曾多次致电他，表达有意委任他为副首相。
+
+他说，安华在数次通话中提出上述意愿，但他要求安华先与巫统主席拿督斯里阿末扎希商讨此事。
+
+他表示，在尚未了解所属政党立场之前，他不愿就有关职务邀约作出任何决定。
+
+“首相告诉我，他有意委任我，但与拿督斯里阿末扎希之间存在问题。因此，我告诉他，应该先与阿末扎希商讨。”
+
+“当首相再次联系我时，我认为此事可能尚未经过商讨，因此立即向党主席汇报。在不了解党的立场之前，我不能接受这项委任。”
+
+卡立诺丁今日出席国防部及大马武装部队人员特别集会后，在记者会上如是表示。
+
+他解释，之所以向阿末扎希汇报此事，是因为他不愿在未获得巫统主席同意之前，接受任何委任。
+
+
+---
 ### Dua lelaki didakwa pecah rumah di Igan
 
 *2026-12-23 10:07｜TVS*
@@ -207,28 +229,6 @@ Mereka kemudian didakwa mengikut Seksyen 380, Seksyen 411 dan Seksyen 414 Kanun 
 Tiada pengakuan direkodkan dan mahkamah menetapkan 26 Januari 2027 sebagai tarikh sebutan lanjut kes.
 
 Sementara menunggu tarikh berkenaan, kedua-dua tertuduh menjalani tahanan reman di Penjara Sibu. – TVS
-
-
----
-### 卡立诺丁证实获邀任副揆 惟促安华先与扎希商讨
-
-*2026-12-23 09:02｜Siaw Yan*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-23T160326.084.jpg?w=1200&ssl=1&quality=75"></div>
-
-（吉隆坡23日讯）国防部长拿督斯里莫哈末卡立诺丁证实，首相拿督斯里安华曾多次致电他，表达有意委任他为副首相。
-
-他说，安华在数次通话中提出上述意愿，但他要求安华先与巫统主席拿督斯里阿末扎希商讨此事。
-
-他表示，在尚未了解所属政党立场之前，他不愿就有关职务邀约作出任何决定。
-
-“首相告诉我，他有意委任我，但与拿督斯里阿末扎希之间存在问题。因此，我告诉他，应该先与阿末扎希商讨。”
-
-“当首相再次联系我时，我认为此事可能尚未经过商讨，因此立即向党主席汇报。在不了解党的立场之前，我不能接受这项委任。”
-
-卡立诺丁今日出席国防部及大马武装部队人员特别集会后，在记者会上如是表示。
-
-他解释，之所以向阿末扎希汇报此事，是因为他不愿在未获得巫统主席同意之前，接受任何委任。
 
 
 ---

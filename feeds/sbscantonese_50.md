@@ -1,3 +1,11 @@
+### Have we reached the tipping point for Australians' privacy? - 【SBS Examines】數據外洩到智能眼鏡：澳洲人私隱何去何從？
+
+*2026-12-24 18:30*
+
+Do you ever feel like you're being watched — through CCTV cameras, smart glasses, or data breaches? Experts say Australians have typically been pretty relaxed about their privacy, but new surveillance technology is sparking concern. - 你有沒有曾覺得自己被監視？無論透過閉路電視、智能眼鏡，還是資料外洩？專家表示，澳洲人向來對私隱問題持相對寬鬆的態度，但創新監控技術正引發大家的擔憂。 #sbsaudiopodcast #sbsexamines - #sbsaudiopodcast #sbscantonese #cantonese #sbsexamines
+
+
+---
 ### SBS晚間新聞 (2026 年 12 月 24 日)
 
 *2026-12-24 18:02*
@@ -27,14 +35,6 @@
 *2026-12-24 16:35*
 
 今年全澳聖誕禮物總消費微升，但有研究指，大部份澳洲人要減價才買禮物，業界正憂慮澳洲零售業未必能順利捱過年關。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### Have we reached the tipping point for Australians' privacy? - 【SBS Examines】數據外洩到智能眼鏡：澳洲人私隱何去何從？
-
-*2026-12-24 16:30*
-
-Do you ever feel like you're being watched — through CCTV cameras, smart glasses, or data breaches? Experts say Australians have typically been pretty relaxed about their privacy, but new surveillance technology is sparking concern. - 你有沒有曾覺得自己被監視？無論透過閉路電視、智能眼鏡，還是資料外洩？專家表示，澳洲人向來對私隱問題持相對寬鬆的態度，但創新監控技術正引發大家的擔憂。 #sbsaudiopodcast #sbsexamines - #sbsaudiopodcast #sbscantonese #cantonese #sbsexamines
 
 
 ---

@@ -1,6 +1,6 @@
 ### Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment
 
-*2026-12-24 07:09*
+*2026-12-24 07:48*
 
 Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.
 
@@ -38,19 +38,19 @@ The contents of the King's message is being kept under wraps, but the Hawkstone 
 
 
 ---
-### Final and biggest supermoon of 2026 brightens night sky around the world
-
-*2026-12-24 02:24*
-
-December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.
-
-
----
 ### Musk's SpaceX says it restricted Starlink in Ukraine over drone use
 
 *2026-12-23 23:54*
 
 In a statement, the company justified its decision by claiming Ukraine had engaged in "extensive" unauthorised drone activity.
+
+
+---
+### Final and biggest supermoon of 2026 brightens night sky around the world
+
+*2026-12-24 02:24*
+
+December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.
 
 
 ---
@@ -102,7 +102,7 @@ Restoration work at one of Christianity's holiest sites is expected to be comple
 
 
 ---
-### Watch: Santa's many faces and festivities around the world
+### Watch: Santa takes to the skies, seas and slopes around the world
 
 *2026-12-24 02:57*
 
