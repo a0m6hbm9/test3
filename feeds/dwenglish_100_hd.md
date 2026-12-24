@@ -1,3 +1,13 @@
+### Why the AfD wants to unravel the COVID debate again
+
+*2026-12-24 16:05*
+
+The new far-right government in Saxony-Anhalt is planning yet another COVID inquiry — and wants to name names. The government's handling of the pandemic remains a troublesome political issue in Germany.
+
+標籤：Germany
+
+
+---
 ### Meta ordered to stop selling smart glasses in the Netherlands
 
 *2026-12-24 15:06*
@@ -82,7 +92,7 @@ Ukraine and European allies have called on Russia to prolong the two-day truce t
 
 *2026-12-24 08:36*
 
-Dense fog to blanket over other states like Uttar Pradesh, Bihar, Punjab and Haryana too. Plus, Sheikh Hasina has reportedly signaled that she is hoping to return to Bangladesh by December 26th night.
+Dense fog to blanket over other states like Uttar Pradesh, Bihar, Punjab and Haryana too. Plus, Sheikh Hasina has reportedly signaled that she is hoping to return to Bangladesh by December 26th night. DW has more.
 
 標籤：News
 
@@ -755,16 +765,6 @@ Harakat Ashab al-Yamin al-Islamiya, or HAYI, has been linked to acts of arson, b
 Kryvyi Rih was once an industrial powerhouse, but key production sites are shutting down as Russia's attacks continue. What does this mean for the city's residents?
 
 標籤：World
-
-
----
-### What LGBTQ+, migrant and disability communities fear under AfD
-
-*2026-12-12 15:28*
-
-Migrants and refugees have long been targets of the far-right Alternative for Germany party in Saxony-Anhalt. Now, the AfD's policies may also target children with disabilities and LGBTQ+ communities.
-
-標籤：Germany
 
 
 ---

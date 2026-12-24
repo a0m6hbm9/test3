@@ -1,3 +1,13 @@
+### Why the AfD wants to unravel the COVID debate again
+
+*2026-12-24 16:05*
+
+The new far-right government in Saxony-Anhalt is planning yet another COVID inquiry — and wants to name names. The government's handling of the pandemic remains a troublesome political issue in Germany.
+
+標籤：Germany
+
+
+---
 ### Meta ordered to stop selling smart glasses in the Netherlands
 
 *2026-12-24 15:06*
@@ -82,7 +92,7 @@ Ukraine and European allies have called on Russia to prolong the two-day truce t
 
 *2026-12-24 08:36*
 
-Dense fog to blanket over other states like Uttar Pradesh, Bihar, Punjab and Haryana too. Plus, Sheikh Hasina has reportedly signaled that she is hoping to return to Bangladesh by December 26th night.
+Dense fog to blanket over other states like Uttar Pradesh, Bihar, Punjab and Haryana too. Plus, Sheikh Hasina has reportedly signaled that she is hoping to return to Bangladesh by December 26th night. DW has more.
 
 標籤：News
 
@@ -485,13 +495,3 @@ A year after Vancouver lost the MLS Cup Final to Lionel Messi's Inter Miami, Tho
 Car owners in German cities can essentially "rent" a patch of public space for pennies a day. But mobility experts say that space could be put to better use.
 
 標籤：Environment
-
-
----
-### Olympics could cut 9 sports ahead of Brisbane 2032 — and add 9 others
-
-*2026-12-17 08:19*
-
-Nine Olympic sports — including field hockey, golf and equestrian events — could be cut as the IOC plans for Brisbane 2032. Nine new disciplines, including cricket and flag football, could replace them.
-
-標籤：Sports

@@ -30,7 +30,7 @@
 
 *2026-12-23 16:05｜華視新聞網*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F60%2F01%2Fc9%2F57%2F6001c957a078371e9c7104604698db97.webp&q=75"></div><p align="center"><em>警車「鳴笛闖紅燈」撞死男大生 母崩潰怒控警「完全沒煞車」：下地獄</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F60%2F01%2Fc9%2F57%2F6001c957a078371e9c7104604698db97.webp&q=75"></div><p align="center"><em>警車「鳴笛闖紅燈」撞死男大生 母崩潰怒控警「完全沒煞車」：下地獄</em></p>
 
 新北市三重警分局1輛巡邏車昨(22)晚前往支援途中，鳴笛闖紅燈穿越光復路一段與興德路口時，與綠燈直行的21歲江姓騎士發生碰撞，江男傷重送醫不治。江男母親今(23)日下午到殯儀館相驗，江母悲痛控訴警察為了處理情侶吵架而鳴笛、闖紅燈，「開得飛快完全不煞車，就把我兒子撞死了！我要負責的人負責，下地獄的人下地獄。」
 
@@ -42,7 +42,7 @@
 
 三重分局在事故發生後說明，巡邏車駕駛詹姓員警當時接獲通報前往支援，途中均依規定開啟警示燈及鳴放警鳴器。交通分隊已完成現場勘查與採證，駕駛員警酒測值為0。三重分局強調，全案將秉持客觀、公正立場，全力配合檢察官調查，釐清事故原因及相關責任。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115194.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115194.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611283106191.jpg&q=75"></div>
 
@@ -56,7 +56,7 @@
 
 三重警車趕支援「鳴笛闖紅燈」 21歲騎士撞上傷重不治
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/18/e5/54/71/18e5547137c9c553d933d1fcf103441e.webp"></div><p align="center"><em>(圖/資料照片)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F18%2Fe5%2F54%2F71%2F18e5547137c9c553d933d1fcf103441e.webp&q=75"></div><p align="center"><em>(圖/資料照片)</em></p>
 
 新北市三重分局二重派出所巡邏車昨（22）日晚間11時許前往支援途中，行經光復路一段與興德路口時，與21歲江姓男大生騎乘的機車發生碰撞，江男傷重送醫不治。經初步了解，巡邏車駕駛27歲詹姓員警酒測值為0，途中均依規定開啟警示燈及鳴放警鳴器，詳細肇事原因及責任歸屬，警方將配合檢察官調查釐清。
 
@@ -100,7 +100,7 @@
 
 動物園說，位於捷運動物園站後方區域的機車停車格，目前仍維持開放提供停放機車。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc1%2Fd6%2F91%2Ffa%2Fc1d691facc5d10871b29848439f8e5d4.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc1%2Fd6%2F91%2Ffa%2Fc1d691facc5d10871b29848439f8e5d4.webp&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fe2%2F20%2F5e%2F7b%2Fe2205e7bc837dd62b6a12d5198f30d6b.webp&q=75"></div>
 
@@ -188,7 +188,7 @@
 
 房產專家賴志昶說：「在繼承取得這樣子的物件之後呢，有可能會有一些家產啊，或者說遺產的爭議，那在這種情況之下呢，他如果急於脫手，他就可能會在價格上面，會有相當大的議價空間。」明星動向外界關注，生前持有的豪宅如今賠價轉售，背後原因也引發粉絲好奇。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610063086706.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610063086706.jpg&q=1"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115656.jpg"></div>
 
@@ -226,7 +226,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612093110285.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612073109458.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612073109458.jpg&q=75"></div>
 
 標籤：公益
 
@@ -264,11 +264,11 @@
 
 學生說：「有些材料的話可以和家人一起學，比較傳統希望它能傳承下去。」憑著這股堅持與巧思，將傳統春仔花加入創新，更透過校園傳承，讓這門指尖上的老工藝，繼續綻放新生命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612233115260.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612243115712.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115247.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115703.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612233115252.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612243115708.jpg"></div>
 
 標籤：彰化、傳承、手藝、傳統工藝、花
 

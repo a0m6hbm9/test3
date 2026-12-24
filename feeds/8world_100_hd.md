@@ -1,3 +1,107 @@
+### 脚车店每年变身圣诞乐园 老板坚守近百年家族生意
+
+*2026-12-24 23:42｜8world*
+
+摘要：芽笼路一家脚踏车店每年9月变身圣诞装饰品专卖店，63岁第三代老板Derrick Tan延续多年传统。
+
+家族生意始于1930年同址肉铺，历经杂货、节庆礼篮等转型；圣诞装饰品1990年代起扩大成主业。
+
+面对网购竞争、成本上涨和接班难题，Derrick说只要身体允许会继续经营，家族生意再过4年将满百年。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Funtitled_design_3_0.jpg%3Fitok%3DmB2gbMHa&q=75"></div>
+
+63岁的店主 Derrick Tan每年到了圣诞节前夕，会将店铺变成摆满各式圣诞装饰品的店铺。（图：亚洲新闻台/Lim Li Ting）
+
+位于芽笼路的一家脚踏车店，每年9月都会摇身一变，成为充满浓浓佳节气氛的圣诞装饰品专卖店。这家店的63岁第三代老板本身其实是佛教徒，不过多年来凭着对圣诞节的热爱，多年来一直延续这个特别的传统。
+
+根据亚洲新闻台CNA报道，这家名为Henry Christmas Wholesaler的店铺位于芽笼路和巴耶利峇交界处，鲜红色的招牌和装上彩灯的圣诞树格外醒目。
+
+走进店内，驯鹿摆设、人工雪花、五彩缤纷的灯饰和红金色的圣诞挂饰映入眼帘，店内还播放着轻快的圣诞歌曲。
+
+老板Derrick Tan说，每年七月，他便和员工开始将脚踏车搬到仓库，为圣诞节做准备。到了8月，他们开始布置店铺，整个过程需超过三个星期。
+
+Derrick说，他希望顾客走进店里时能感受到圣诞气氛，而不是像走进超市一样。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fllt_3574_0.jpg%3Fitok%3DgJdP0hUw&q=75"></div>
+
+店铺的圣诞装饰品。(图：亚洲新闻台/Lim Li Ting)
+
+这家店铺的历史可追溯到近一个世纪前。Derrick的祖父于1930年从中国来到新加坡，并在芽笼路同一个地点经营肉铺。
+
+后来，肉铺转为杂货店，再由他父亲接手经营，之后这门生意又传到了Derrick手中。
+
+他说，家族是这间店屋最早也是唯一的租户。多年来，家族经营的商品也不断改变，曾售卖酒类、鲜花、灯笼，甚至榴梿。
+
+每年农历新年、屠妖节及开斋节等节日，他们也会推出礼篮，希望让顾客感受到节日气氛。不过，在众多节日生意中，圣诞节逐渐成为店铺最受欢迎的节日。
+
+Derrick从青少年时期便开始与朋友庆祝圣诞节，喜欢交换礼物、听圣诞歌曲以及参加聚会，也逐渐对节日布置产生兴趣。
+
+后来，他建议在家族店铺售卖圣诞装饰品。起初，商品只占店内一个小角落，但到了1990年代初期，他发现越来越多人开始重视圣诞节，于是决定扩大规模，将店铺转为专门售卖圣诞装饰的店。
+
+这个决定起初并没有获得父亲的支持。由于布置店铺需要使用大量灯饰，电费也随之增加，父亲曾多次责备他。不过，顾客反应良好，父亲后来也逐渐接受了他的经营方式。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fllt_3462_0.jpg%3Fitok%3D7oD23ciM&q=75"></div>
+
+店铺今年的圣诞装饰品。(图：亚洲新闻台/Lim Li Ting)
+
+除了圣诞装饰品，因父亲对脚踏车感兴趣，家族也在2000年加入脚踏车生意。如今，店铺在圣诞旺季以外，仍继续以另一个品牌Heng Yak售卖脚踏车。
+
+不过，Derrick坦言，脚踏车生意已不如从前，以前一天能卖20辆，如今一天能卖出两辆已算不错。他认为，共享脚踏车服务的普及是其中一个原因。
+
+不过这门圣诞装饰生意也并非一帆风顺，随着网购竞争加剧，加上店租、装饰品及人力成本不断上涨，Derrick坦言曾考虑放弃，也曾考虑进军网购市场，但碍于人手不足，尤其难以应付顾客换货等事宜，最终仍以实体店经营为主。
+
+患有软骨发育不全症的Derrick如今须依靠个人代步工具行动。随着双腿日渐乏力，他也减少亲自到中国采购商品的次数。
+
+家族生意再过四年就将迎来百年里程碑，他希望有人接班，但至今仍未找到合适的人选。
+
+支撑他继续经营的动力，是多年来一直光顾店铺的老顾客，其中一些人与他相识超过40年，如今已当上祖父母。
+
+对于未来，他表示，只要身体状况允许，就会继续经营，直到有一天做不动为止。
+
+有趣的是，尽管每天置身于充满圣诞气氛的店铺，Derrick却没有在自己家中摆放圣诞装饰。
+
+在他看来，如果要举办圣诞派对，直接邀请朋友到店里庆祝就好，因为这里的圣诞气氛更加浓厚。
+
+標籤：圣诞、芽笼、脚踏车、geylang、christmas
+
+
+---
+### 荷兰法院下令禁售Meta智能眼镜 理由：偷拍风险不可接受
+
+*2026-12-24 23:30｜8world*
+
+摘要：荷兰法院24日临时裁定Meta智能眼镜威胁隐私，须立即停止在荷兰销售。
+
+法院认为产品外观隐蔽、拍摄指示灯提醒不足，可能助长他人不知情下被拍摄。
+
+Meta将上诉；若明年1月18日起不遵守裁决，将面对每日10万欧元罚款。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_233022.png%3Fitok%3Dx1gjc254&q=75"></div><p align="center"><em>Meta生产的智能眼镜。（图：路透社）</em></p>
+
+荷兰法院裁定美国科技巨头Meta生产的智能眼镜对隐私构成不可接受的威胁，必须立即停止在荷兰销售这款产品。Meta表示会提出上诉。
+
+路透社报道，荷兰阿姆斯特丹地方法院今天（24日）作出这项临时裁决，理由是这类设备让大规模偷拍成为可能，对个人隐私构成不可接受的威胁。
+
+根据法院的裁决摘要，Meta智能眼镜的外观设计较为隐蔽，而且拍摄指示灯未能发挥有效的提醒作用，使得佩戴者更容易在他人不知情的情况下进行拍摄。
+
+尽管这项临时禁令仅适用于荷兰，但它已成为迄今全球针对配备摄像头的智能眼镜最严厉的限制措施之一，也可能促使欧洲进一步加强对Meta及其竞争对手的隐私监管。
+
+自明年1月18日起，如果Meta未遵守裁决，将面临每天10万欧元的罚款，累计罚款上限为1000万欧元。
+
+同时，法院也驳回了Meta有关产品滥用责任应由用户承担的辩解。Meta表示会提出上诉。
+
+標籤：智能眼镜、Smart Glasses、Meta
+
+
+---
 ### 洛曼：佐哈利违党意留任部长 已自动丧失党籍
 
 *2026-12-24 23:00｜8world*
@@ -228,7 +332,7 @@ Malaysia's King instructed UMNO Ministers and deputy ministers this morning to r
 
 关爱动物研究协会（ACRES）今天（24日）在Facebook发文说，协会星期一（21日）接获通报，指有人为了阻止其他八哥飞入家中，竟将一只爪哇八哥（Javan myna）的双脚捆绑。
 
-ACRES发布的视频显示，这只八哥双脚被绳子绑住，倒挂在吊衣架上。
+ACRES发布的视频显示 ，这只八哥双脚被绳子绑住，倒挂在吊衣架上。
 
 协会接报后救出了这只八哥，并借此机会向屋主讲解捕捉野生动物的相关问题。协会也已向国家公园局通报此事。
 
@@ -319,42 +423,6 @@ Zig新加坡点对点交通业务主管Michael Huang表示，调整平台费有�
 受访天文学家指出，下一次超级月亮恰逢平安夜，可能要等到2140年甚至更迟，意味着今晚的天象对许多人来说，或许是一生仅有一次的观赏机会。
 
 標籤：超级月亮、supermoon、寒月、cold moon
-
-
----
-### 否认加入其他政党 佐哈利：愿留任不等于背弃巫统
-
-*2026-12-24 21:16｜8world*
-
-摘要：巫统副主席佐哈利说，愿继续担任投资、贸易及工业部长，是遵从国家元首劝谕，并非背弃巫统。
-
-佐哈利称已于22日辞去部长职务，较早前表态留任是为回应国家元首要求部长继续履职、维持政府稳定。
-
-他否认加入其他政党，并表示若巫统召开紧急会议，愿出席说明立场。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-马来西亚巫统副主席佐哈利表示，他愿意继续担任投资、贸易及工业部长，是为了遵从国家元首苏丹依布拉欣的劝谕，并不意味着他背弃巫统。他也否认加入其他政党。
-
-马国网络媒体MalaysiaGazette报道，巫统大港区部主席嘉马尤诺斯早前质疑，佐哈利为何在国家元首作出劝谕后，表明愿意继续履行部长职务。
-
-佐哈利今天（24日）通过私人讯息回应时解释，他已于本月22日辞去部长职务，在团结政府中的任职已告一段落。
-
-他较早前发表文告，是为了回应国家元首要求全体部长及副部长继续履行职责，以维持联邦政府行政稳定及正常运作的劝谕。
-
-佐哈利表示，如果巫统召开紧急会议，他愿意出席并说明自己的立场。
-
-他也质疑，为何国家元首作出劝谕后，至今没有其他巫统领袖作出回应。
-
-他说：“我是巫统的坚定支持者，我知道自己在做什么。”
-
-佐哈利早前发文告 表明，将继续履行职务，直到本届政府任期届满。
-
-他也是国阵日前宣布撤回对首相安华领导的联合政府的支持后，首位公开表态将遵从国家元首谕令、继续留任的巫统部长。
-
-標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、佐哈利、巫统
 
 
 ---
@@ -660,59 +728,39 @@ Prakash Mathivanan后来因多项罪行被判坐牢。
 
 
 ---
-### 【一文看懂】巴士连撞多车事件时间线 来了解这两小时18分钟发生什么事
+### 否认加入其他政党 佐哈利：愿留任不等于背弃巫统
 
-*2026-12-24 15:42｜8world*
+*2026-12-24 21:16｜8world*
 
-摘要：昨晚（23日）轰动我国的中央快速公路（CTE）巴士连撞多车事件，造成45辆车受损、21人受伤送院。
+摘要：巫统副主席佐哈利说，愿继续担任投资、贸易及工业部长，是遵从国家元首劝谕，并非背弃巫统。
 
-从雇主发现司机情况异常报警，到警方展开长达两小时的追截行动，共有四个关键时间点，《8视界新闻网》为你梳理。
+佐哈利称已于22日辞去部长职务，较早前表态留任是为回应国家元首要求部长继续履职、维持政府稳定。
 
-警方正在调查男子的病史及导致事件发生的原因，也将全面调查警员开枪和男子死亡的相关情况。
+他否认加入其他政党，并表示若巫统召开紧急会议，愿出席说明立场。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fimg_8711_still.jpg%3Fitok%3DBePvzM2J&q=75"></div>
+马来西亚巫统副主席佐哈利表示，他愿意继续担任投资、贸易及工业部长，是为了遵从国家元首苏丹依布拉欣的劝谕，并不意味着他背弃巫统。他也否认加入其他政党。
 
-中央快速公路（CTE）巴士连撞多车事件。(图：CNA/Alyssa Tan))
+马国网络媒体MalaysiaGazette报道，巫统大港区部主席嘉马尤诺斯早前质疑，佐哈利为何在国家元首作出劝谕后，表明愿意继续履行部长职务。
 
-我国昨天（23日）发生巴士连撞多车事件，造成45辆车受损、21人受伤送院。涉事巴士司机被警方开枪击中，送院后不治。
+佐哈利今天（24日）通过私人讯息回应时解释，他已于本月22日辞去部长职务，在团结政府中的任职已告一段落。
 
-从雇主报警求助，到警方最终截停巴士，长达两小时18分钟，整个过程究竟发生了什么事？最终结果是什么？ 《8视界新闻网》为你梳理警方目前公布的事件详情和初步调查结果。
+他较早前发表文告，是为了回应国家元首要求全体部长及副部长继续履行职责，以维持联邦政府行政稳定及正常运作的劝谕。
 
-警方昨天（23日）傍晚6点52分接获涉事巴士司机雇主的求助电话。
+佐哈利表示，如果巫统召开紧急会议，他愿意出席并说明自己的立场。
 
-雇主察觉司机的言行出现异常。司机告诉雇主说他要“开车去找外星人”。雇主担心他会危及其他公路使用者的安全，于是决定报警。
+他也质疑，为何国家元首作出劝谕后，至今没有其他巫统领袖作出回应。
 
-当时雇主正开车跟在巴士后面，具体位置是泛岛高速公路（PIE）的24号出口前。
+他说：“我是巫统的坚定支持者，我知道自己在做什么。”
 
-警方透露，初步调查显示，男子有精神疾病病史，事发时精神状态出现异常。
+佐哈利早前发文告 表明，将继续履行职务，直到本届政府任期届满。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fmap.png%3Fitok%3Df6YJr4HR&q=75"></div><p align="center"><em>（图：新加坡警察部队）</em></p>
+他也是国阵日前宣布撤回对首相安华领导的联合政府的支持后，首位公开表态将遵从国家元首谕令、继续留任的巫统部长。
 
-交警接获通报后展开追截行动，在晚上7点08分左右，沿着泛岛快速公路（PIE）朝樟宜方向、在巴耶利峇路出口附近，开始尾随巴士。
-
-涉事司机接着途经多条快速公路，行驶范围横跨我国东西部，期间一度驶入西部工业区一带，随后又朝市中心前去，朝中央快速公路（CTE）方向行驶。
-
-警方说，在长达一小时半的尾随行动中，警方曾多次警告男子停车，但男子始终没有遵从指示，继续驾驶。
-
-晚上8点46分左右，巴士开始在中央快速公路介于摩绵路（Moulmein Road）和惹兰峇合宜亚（Jalan Bahagia）之间的路段，同其他车辆发生碰撞。
-
-警方表示，鉴于事态升级，当局采取更强硬的措施，试图截停巴士。
-
-警方说，由于警员的安全受到威胁，特别行动指挥部人员在确保周围环境安全的情况下，向涉事司机开枪，以制止他，并防止公众受到进一步伤害。
-
-晚上9点10分，40岁的印度籍巴士司机在武吉知马快速公路（BKE）、靠近万礼立交桥前，被警方连开多枪击中，车子才逐步停下。
-
-警方证实，男子上半身中弹，警员为他提供急救。他随后被送往医院，最终宣告不治。
-
-根据警方初步调查，共有45辆车在事件中受损，另有21人受伤送院治疗，所有伤者的伤势均未危及生命。
-
-警方今天凌晨1点召开记者会说，目前没有证据显示事件涉及恐怖主义，并相信男子是单独行事。
-
-標籤：严重车祸、连环车祸、traffic accident、一文看懂、CTE巴士撞多车
+標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、佐哈利、巫统
 
 
 ---
@@ -1373,66 +1421,6 @@ SpaceX指出，这些活动很大一部分涉及从零售商店购买的商用�
 美国汽车协会估计，从12月23日到明年1月3日，将有超过1亿2100万名美国民众出远门，人数接近去年创下的纪录。
 
 標籤：snow、snow storm、暴风雪、恶劣天气、美国
-
-
----
-### 假期不享乐反而去“吃苦” 亚洲家长为何砸钱让孩子接受挑战？
-
-*2026-12-24 12:01｜林勤易*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fsuffering_yonhap.png%3Fitok%3D3zHqRwdu&q=75"></div><p align="center"><em>韩国军事体验性质训练营（图：韩联社）</em></p>
-
-学校假期原本是孩子放松身心的好时机，不过，有些家长却选择花钱让孩子走出舒适圈。从进山挖土豆、背柴喂猪，到寒冬露营和体验军事训练，亚洲一些家长相信这些活动能帮助孩子培养独立性、自律能力和心理韧性。
-
-家长为何愿意花钱让孩子“吃苦”？这些挑战真的能让孩子成长吗？
-
-《华西都市报》8月报道，中国四川、云南和贵州等地出现所谓的“吃苦夏令营”，10天收费约5000元人民币（约970新元），30天则超过1万元人民币（约1940新元），部分营地甚至出现家长排队报名的情况。
-
-孩子远离手机和网络，每天早起挖土豆、背柴和喂养家禽家畜，部分营地还要求孩子通过劳动赚取“工分”，换取生活物资。
-
-韩国也有军事体验性质的训练营。韩国海军陆战队今年1月就在庆尚北道浦项举办冬季训练营，让包括初高中生在内的参与者通过军事操练和户外挑战，体验军队生活。
-
-相比之下，日本和泰国的一些假期训练营则更侧重户外生活技能。日本有教育机构举办冬季农园露营活动，让孩子自行探索和学习自理；泰国清迈也有为期七天的野外生存营，让孩子学习生火、户外烹饪和急救等技能。
-
-马来西亚则有侧重心理素质和个人成长的训练营。当地培训机构Raizing推出四天三夜的假期成长营，强调自我认知、沟通能力、生活技能和心理韧性，旨在帮助孩子建立自信和培养自律能力。
-
-随着生活条件改善，一些家长担心孩子成长环境过于安逸，缺乏独立生活和面对挫折的能力，希望通过假期训练营让孩子学会珍惜现有生活。
-
-本地家长孙先生接受《8视界新闻网》访问时表示，新加坡家长普遍忙于工作，加上有女佣和祖父母帮忙照顾，孩子的生活较为安逸，可能缺乏独立思考和应对困难的机会。
-
-他自己不排斥日后送孩子参加海外训练营，但对短期训练能否有效培养良好的生活习惯有所保留。
-
-“如果目的是培养良好的生活习惯，就不必等到出国体验才开始。好习惯应该从家庭和日常生活中培养。”
-
-亚洲新闻台早前报道，一些中国家长希望孩子暂时远离电子产品，体验父母赚钱和维持家庭生活的不易，同时培养课堂以外的生活技能。
-
-不过，家长希望孩子变得坚强，并不意味着刻意让他们吃苦就能达到目的。
-
-南洋理工大学社会科学学院心理学教授司徒佩佩接受《亚洲新闻台》访问时指出，培养心理韧性的关键，在于让孩子在获得适当支持的情况下，学习应对力所能及的挑战，而不是单纯让他们承受苦难。
-
-孩子的年龄、训练强度，以及他们在面对困难时能否获得适当支持，都会影响这类经历对孩子产生的作用。
-
-让孩子走出舒适圈，并非没有教育价值，但训练越艰苦，不代表效果越好。
-
-美国哈佛大学儿童发展中心指出，并非所有压力都有害。儿童的压力反应可分为三种：
-
-毒性压力可能干扰大脑发育，影响孩子的学习、注意力和决策能力，甚至增加成年后患上抑郁症、心脏病和糖尿病等疾病的风险。
-
-哈佛大学儿童发展中心指出，同样的挑战可能给不同孩子带来不同的压力反应，关键在于孩子如何应对，以及他们在过程中获得多少支持。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fistock-1331799746.jpg%3Fitok%3DNS8XkQ6N&q=75"></div>
-
-孩子频繁或长期面对严重逆境却缺乏成年人适当的支持，可能对身心发展造成负面影响。（图：iStock）
-
-新加坡也重视通过户外教育培养学生的心理韧性。
-
-我国教育部与外展训练中心（OBS）推出的挑战课程，让中三学生通过五天住宿式户外活动走出舒适圈，在教练指导下培养心理韧性、团队合作和解决问题的能力。
-
-对有意让孩子参加假期训练营的家长而言，除了了解课程的教育目标，也应注意以下几个方面：
-
-让孩子走出舒适圈，不一定要刻意制造艰苦环境。比起孩子在假期吃了多少苦，更重要的是他们能否在安全、有适当指导的环境下，从挑战中学习，并把所学运用到日常生活中。
-
-標籤：学校假期、吃苦、心理韧性、压力、儿童
 
 
 ---
@@ -2398,15 +2386,7 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_bryankok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>被指涉嫌爱情诈骗，午言媒体艺人郭鑫首发声！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jackneo_01.jpg%3Fitok%3DBeBowhHO&q=75"></div><p align="center"><em>Ah Boys变身消防员！梁志强羊年贺岁片《英雄无名》预告出炉</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_anggeckgeck_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>痛别一手带大自己的80岁阿嬷，洪玉桔：我会学着放手</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_bryankok.jpg%3Fitok%3D6fsjSHXK&q=75"></div><p align="center"><em>（图：郭鑫IG）</em></p>
 
 被指涉及爱情诈骗 ，午言媒体艺人郭鑫首度发声，澄清有人开设假账号冒充自己，并呼吁公众提高警惕，切勿轻信有关账号发出的信息。
 
@@ -2443,12 +2423,6 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_bryankok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>被指涉嫌爱情诈骗，午言媒体艺人郭鑫首发声！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jackneo_01.jpg%3Fitok%3DBeBowhHO&q=75"></div><p align="center"><em>Ah Boys变身消防员！梁志强羊年贺岁片《英雄无名》预告出炉</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_anggeckgeck_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>痛别一手带大自己的80岁阿嬷，洪玉桔：我会学着放手</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
@@ -2488,15 +2462,7 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_bryankok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>被指涉嫌爱情诈骗，午言媒体艺人郭鑫首发声！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jackneo_01.jpg%3Fitok%3DBeBowhHO&q=75"></div><p align="center"><em>Ah Boys变身消防员！梁志强羊年贺岁片《英雄无名》预告出炉</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_anggeckgeck_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>痛别一手带大自己的80岁阿嬷，洪玉桔：我会学着放手</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_anggeckgeck_01.jpg%3Fitok%3DoJeyw0ZC&q=75"></div><p align="center"><em>（图：洪玉桔IG）</em></p>
 
 本地导演洪玉桔的阿嬷宋荣宝逝世，享寿80岁。洪玉桔在社媒上公布噩耗，并分享一段纪念阿嬷的视频，字里行间流露出对至亲离世的不舍与思念。她也庆幸，自己的电影作品《 泡泡糖女孩 》赶在阿嬷有生之年上映，让阿嬷的爱得以透过电影延续。
 
@@ -2539,12 +2505,6 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_bryankok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>被指涉嫌爱情诈骗，午言媒体艺人郭鑫首发声！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jackneo_01.jpg%3Fitok%3DBeBowhHO&q=75"></div><p align="center"><em>Ah Boys变身消防员！梁志强羊年贺岁片《英雄无名》预告出炉</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_anggeckgeck_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>痛别一手带大自己的80岁阿嬷，洪玉桔：我会学着放手</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_bryankok_starsearch_noontalk.jpg%3Fitok%3Dn5boWVaI&q=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
 
@@ -2591,12 +2551,6 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_bryankok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>被指涉嫌爱情诈骗，午言媒体艺人郭鑫首发声！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jackneo_01.jpg%3Fitok%3DBeBowhHO&q=75"></div><p align="center"><em>Ah Boys变身消防员！梁志强羊年贺岁片《英雄无名》预告出炉</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_anggeckgeck_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>痛别一手带大自己的80岁阿嬷，洪玉桔：我会学着放手</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_kenshih_rachelchang.jpg%3Fitok%3DtF9h4MJ9&q=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
 
@@ -2660,12 +2614,6 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_bryankok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>被指涉嫌爱情诈骗，午言媒体艺人郭鑫首发声！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jackneo_01.jpg%3Fitok%3DBeBowhHO&q=75"></div><p align="center"><em>Ah Boys变身消防员！梁志强羊年贺岁片《英雄无名》预告出炉</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_anggeckgeck_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>痛别一手带大自己的80岁阿嬷，洪玉桔：我会学着放手</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ent_kunhua_02.jpg%3Fitok%3Dt83w5eCu&q=75"></div><p align="center"><em>（图：钟坤华提供）</em></p>
@@ -2722,12 +2670,6 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_bryankok.jpg%3Fitok%3D8iNigvXM&q=75"></div><p align="center"><em>被指涉嫌爱情诈骗，午言媒体艺人郭鑫首发声！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jackneo_01.jpg%3Fitok%3DBeBowhHO&q=75"></div><p align="center"><em>Ah Boys变身消防员！梁志强羊年贺岁片《英雄无名》预告出炉</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_anggeckgeck_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>痛别一手带大自己的80岁阿嬷，洪玉桔：我会学着放手</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_hongguo.jpg%3Fitok%3D5646lESi&q=75"></div>
 
 （综合讯）中国短剧平台“红果短剧”近期配合官方加强内容审查，短短1个多月内就拦截、下架高达8.5万部违规微短剧。不过，近日却有不少用户傻眼反映，部分剧集的吻戏、床戏一到关键时刻，画面竟直接切换成“老虎舔兔子”、“河马张嘴”等动物画面，甚至连武打戏都变成广场舞，让大批观众当场出戏！
@@ -2764,13 +2706,7 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_bryankok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>被指涉嫌爱情诈骗，午言媒体艺人郭鑫首发声！</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_jackneo_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Ah Boys变身消防员！梁志强羊年贺岁片《英雄无名》预告出炉</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_anggeckgeck_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>痛别一手带大自己的80岁阿嬷，洪玉桔：我会学着放手</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_km.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_music_lo-ta-yu-concert-2026_01.png%3Fitok%3D58nYaPRo&q=75"></div><p align="center"><em>（图：演出主办方提供）</em></p>
 
@@ -2804,12 +2740,6 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_bryankok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>被指涉嫌爱情诈骗，午言媒体艺人郭鑫首发声！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jackneo_01.jpg%3Fitok%3DBeBowhHO&q=75"></div><p align="center"><em>Ah Boys变身消防员！梁志强羊年贺岁片《英雄无名》预告出炉</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_anggeckgeck_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>痛别一手带大自己的80岁阿嬷，洪玉桔：我会学着放手</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_kimjongkook.jpg%3Fitok%3DogjU00V8&q=75"></div><p align="center"><em>（图：金钟国IG）</em></p>
 
 （综合讯）金钟国在去年9月低调迎娶小他9岁的圈外妻子，婚后生活始终保持低调，外界对两人的生子计划也相当好奇。近日他登上综艺节目《屋塔房的问题儿童们》，难得谈起生育话题，不仅透露夫妻俩预计2027年开始准备迎接新生命，更首度公开近期精子检查结果，表示医师告知他的精子数量高达2亿个，惊人数字让现场来宾全都吓了一跳。
@@ -2830,12 +2760,6 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 材料：金瓜泥/120g斑兰汁/110ml木薯粉/70g粘米粉A/30g盐A/3g浓椰奶/100ml蔗糖/80g盐B/3g清水/100ml木薯粉/90g粘米粉B/20g做法：1. 金瓜去皮、去籽，切成小块，放入蒸锅蒸至软熟。取出后趁热压成细腻的金瓜泥（120g），放凉备用。2. 取适量新鲜斑兰叶，洗净后剪成小段，加入清水用搅拌机打碎。过滤取110ml斑兰汁备用。3. 准备一个大碗，加入木薯粉、粘米粉A及盐A。倒入斑兰汁和浓椰奶，充分搅拌至没有粉粒。将粉浆过筛，让质地更加细滑。将斑兰粉浆平均分成两份。4. 将金瓜泥、蔗糖及盐B放入大碗，搅拌均匀。加入浓椰奶及清水，继续搅拌。加入木薯粉和粘米粉B，充分混合至顺滑。最后过筛，确保粉浆细腻，没有颗粒。5. 准备一个适合的蒸盘，底部抹上一层薄薄的食用油。蒸锅水煮滚后，将第一份斑兰粉浆搅拌均匀，倒入蒸盘。以大火蒸约8分钟，直到表面基本凝固。6. 将金瓜粉浆再次搅拌均匀，慢慢倒在已经凝固的斑兰层上。继续以大火蒸约12分钟，直到金瓜层凝固（倒入时动作轻柔，避免破坏底层）。7. 将剩下的斑兰粉浆再次搅拌均匀，轻轻倒在金瓜层上。继续以大火蒸约15分钟，直到整块糕完全熟透。8. 蒸好后取出，放在一旁自然冷却（一定要等糕点完全冷却）、定型后才脱模切块。切刀可以抹少许食用油，切出来的边缘会更加整齐漂亮。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_bryankok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>被指涉嫌爱情诈骗，午言媒体艺人郭鑫首发声！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jackneo_01.jpg%3Fitok%3DBeBowhHO&q=75"></div><p align="center"><em>Ah Boys变身消防员！梁志强羊年贺岁片《英雄无名》预告出炉</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_anggeckgeck_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>痛别一手带大自己的80岁阿嬷，洪玉桔：我会学着放手</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_food_steamed-pandan-pumpkin-cake-recipe.jpeg%3Fitok%3DA4_9pd34&q=75"></div>
 
 （食谱、图：Mr. Peter Cooking Show FB）
@@ -2853,12 +2777,6 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 *2026-12-24 13:56｜vibes by 8world*
 
 巨塔之后港剧《巨塔之后》由宣萱、陈展鹏、陈炜和刘佩玥领衔主演，钟镇涛、汤镇业、马国明、萧正南特别演出。剧集以心脏外科医生为核心，讲述医疗团队与豪门权势之间的暗涌角力。剧中，宣萱饰演的医生意外卷入豪门阴谋，并与陈展鹏饰演的银行家联手破局。剧情紧扣医疗专业细节，同时结合豪门恩怨与商战博弈，张力十足。除了强大的演员阵容，《巨塔之后》还打造多个紧张刺激的大场面：飞机失事、吊臂坍塌、群医奔走救人……场景震撼逼真，带来极致观感。剧组更远赴布拉格取景，力求呈现电影级质感，堪称年度不容错过的大制作。12月30日起，每逢星期一至五，7.30pm，8频道播出。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_bryankok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>被指涉嫌爱情诈骗，午言媒体艺人郭鑫首发声！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jackneo_01.jpg%3Fitok%3DBeBowhHO&q=75"></div><p align="center"><em>Ah Boys变身消防员！梁志强羊年贺岁片《英雄无名》预告出炉</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_anggeckgeck_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>痛别一手带大自己的80岁阿嬷，洪玉桔：我会学着放手</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_tvhighlights_03.png%3Fitok%3D5FvOWxCY&q=75"></div>
 
@@ -2916,13 +2834,7 @@ Nikki爱他爱到无法挡，把Bear当作世界的中心，你就是我的唯�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_bryankok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>被指涉嫌爱情诈骗，午言媒体艺人郭鑫首发声！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jackneo_01.jpg%3Fitok%3DBeBowhHO&q=75"></div><p align="center"><em>Ah Boys变身消防员！梁志强羊年贺岁片《英雄无名》预告出炉</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_anggeckgeck_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>痛别一手带大自己的80岁阿嬷，洪玉桔：我会学着放手</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_km.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_lifetips_why-does-love-scam-works_01.jpg%3Fitok%3DB6VtcY_n&q=75"></div><p align="center"><em>（图：Pexels）</em></p>
 
@@ -2994,12 +2906,6 @@ Nikki爱他爱到无法挡，把Bear当作世界的中心，你就是我的唯�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_bryankok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>被指涉嫌爱情诈骗，午言媒体艺人郭鑫首发声！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jackneo_01.jpg%3Fitok%3DBeBowhHO&q=75"></div><p align="center"><em>Ah Boys变身消防员！梁志强羊年贺岁片《英雄无名》预告出炉</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_anggeckgeck_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>痛别一手带大自己的80岁阿嬷，洪玉桔：我会学着放手</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_johnathanheung.jpg%3Fitok%3DsgoT847t&q=75"></div>
 
 （综合讯）香港影视大亨向华强日前庆祝78岁生日，大儿子向佐昨天（23日）——惊喜晒出家庭聚会影片，曝光久未露面的弟弟向佑现身替爸爸庆生！
@@ -3033,12 +2939,6 @@ Jake Kasdan继续执导，Dwayne Johnson、Jack Black、Kevin Hart及Karen Gilla
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_bryankok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>被指涉嫌爱情诈骗，午言媒体艺人郭鑫首发声！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jackneo_01.jpg%3Fitok%3DBeBowhHO&q=75"></div><p align="center"><em>Ah Boys变身消防员！梁志强羊年贺岁片《英雄无名》预告出炉</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_anggeckgeck_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>痛别一手带大自己的80岁阿嬷，洪玉桔：我会学着放手</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
@@ -3086,12 +2986,6 @@ Jake Kasdan继续执导，Dwayne Johnson、Jack Black、Kevin Hart及Karen Gilla
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_bryankok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>被指涉嫌爱情诈骗，午言媒体艺人郭鑫首发声！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jackneo_01.jpg%3Fitok%3DBeBowhHO&q=75"></div><p align="center"><em>Ah Boys变身消防员！梁志强羊年贺岁片《英雄无名》预告出炉</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_anggeckgeck_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>痛别一手带大自己的80岁阿嬷，洪玉桔：我会学着放手</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_annieyi_01.jpg%3Fitok%3Dp-GpBOTP&q=75"></div><p align="center"><em>（图：伊能静微博）</em></p>
 
 （综合讯）庾澄庆与伊能静的24岁儿子庾恩利近年将演艺事业重心转往上海。伊能静近日直播时透露，儿子已经逐渐把上海当成自己的家，甚至萌生帮他买房的念头，笑说：“我在考虑帮他付个首期，后面他自己付”，母子未来是否将在上海正式定居，也引发外界关注。
@@ -3130,13 +3024,7 @@ Cloudfields位于Tan Boon Liat Building，营业时间为10am - 10pm；农历新
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_bryankok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>被指涉嫌爱情诈骗，午言媒体艺人郭鑫首发声！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jackneo_01.jpg%3Fitok%3DBeBowhHO&q=75"></div><p align="center"><em>Ah Boys变身消防员！梁志强羊年贺岁片《英雄无名》预告出炉</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_anggeckgeck_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>痛别一手带大自己的80岁阿嬷，洪玉桔：我会学着放手</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sh.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_cloudfields-champion-bolo-bun-cny-2027-1.png%3Fitok%3DiDYzVibe&q=75"></div><p align="center"><em>（图：商家提供）</em></p>
 
@@ -3178,13 +3066,7 @@ TWG Tea同步推荐1.2ℓ宜兴紫砂茶壶，售价$188，并推出传统杏仁
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_bryankok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>被指涉嫌爱情诈骗，午言媒体艺人郭鑫首发声！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jackneo_01.jpg%3Fitok%3DBeBowhHO&q=75"></div><p align="center"><em>Ah Boys变身消防员！梁志强羊年贺岁片《英雄无名》预告出炉</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_anggeckgeck_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>痛别一手带大自己的80岁阿嬷，洪玉桔：我会学着放手</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sh.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_twg-5.jpg%3Fitok%3DUpaI2Q6a&q=75"></div><p align="center"><em>（图：商家提供）</em></p>
 
@@ -3232,13 +3114,7 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_bryankok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>被指涉嫌爱情诈骗，午言媒体艺人郭鑫首发声！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jackneo_01.jpg%3Fitok%3DBeBowhHO&q=75"></div><p align="center"><em>Ah Boys变身消防员！梁志强羊年贺岁片《英雄无名》预告出炉</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_anggeckgeck_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>痛别一手带大自己的80岁阿嬷，洪玉桔：我会学着放手</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sh.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_mcdonalds-7.png%3Fitok%3Dh-TKw-kS&q=75"></div>
 
@@ -3306,12 +3182,6 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_bryankok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>被指涉嫌爱情诈骗，午言媒体艺人郭鑫首发声！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jackneo_01.jpg%3Fitok%3DBeBowhHO&q=75"></div><p align="center"><em>Ah Boys变身消防员！梁志强羊年贺岁片《英雄无名》预告出炉</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_anggeckgeck_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>痛别一手带大自己的80岁阿嬷，洪玉桔：我会学着放手</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ent_leah-dou.png%3Fitok%3DbcDJZ442&q=75"></div>
 
 （综合讯）天后 王菲 时隔23年再发唱片， 近期推出全新EP《是名王菲》 ，为华语乐坛送上岁末惊喜。巧的是，爱女 窦靖童 也有音乐新作，母女俩先后献声，让歌迷大饱耳福！
@@ -3350,12 +3220,6 @@ SEVENTEEN成员文俊辉在节目中把6张投票卡全投给《吞吞吐吐爱�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_bryankok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>被指涉嫌爱情诈骗，午言媒体艺人郭鑫首发声！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jackneo_01.jpg%3Fitok%3DBeBowhHO&q=75"></div><p align="center"><em>Ah Boys变身消防员！梁志强羊年贺岁片《英雄无名》预告出炉</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_anggeckgeck_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>痛别一手带大自己的80岁阿嬷，洪玉桔：我会学着放手</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ent_seventeen-jun-backs-a-spore-msia-track-on-variety-1.jpg%3Fitok%3DDTLewEnF&q=75"></div>
 
 （综合讯）一首由新马音乐人共同创作的原创歌曲《吞吞吐吐爱》，日前入选中国实境秀节目《音乐缘计划》第3季，并在节目中获得韩国人气男团SEVENTEEN成员文俊辉的青睐。加盟嘉宾文俊辉随后更将手中的6张投票卡全数投给这首歌，并在节目中以独具个人风格的舞台演绎，赋予作品全新的生命。新马原创音乐登上中国综艺，还拿到韩团成员的满票，这一步走得不容易。
@@ -3382,13 +3246,7 @@ SEVENTEEN成员文俊辉在节目中把6张投票卡全投给《吞吞吐吐爱�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_bryankok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>被指涉嫌爱情诈骗，午言媒体艺人郭鑫首发声！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jackneo_01.jpg%3Fitok%3DBeBowhHO&q=75"></div><p align="center"><em>Ah Boys变身消防员！梁志强羊年贺岁片《英雄无名》预告出炉</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_anggeckgeck_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>痛别一手带大自己的80岁阿嬷，洪玉桔：我会学着放手</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_km.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_01.png%3Fitok%3DbuaSXjyt&q=75"></div><p align="center"><em>（图：Chatterbox FB）</em></p>
 
@@ -3440,12 +3298,6 @@ SEVENTEEN成员文俊辉在节目中把6张投票卡全投给《吞吞吐吐爱�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_bryankok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>被指涉嫌爱情诈骗，午言媒体艺人郭鑫首发声！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jackneo_01.jpg%3Fitok%3DBeBowhHO&q=75"></div><p align="center"><em>Ah Boys变身消防员！梁志强羊年贺岁片《英雄无名》预告出炉</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_anggeckgeck_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>痛别一手带大自己的80岁阿嬷，洪玉桔：我会学着放手</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_ppbc-kek.jpg%3Fitok%3DYqy1-OIx&q=75"></div>
@@ -3492,13 +3344,7 @@ Wok Hei Lager推介派对 日期： 2027年1月24日（星期日） 时间： 5p
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_bryankok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>被指涉嫌爱情诈骗，午言媒体艺人郭鑫首发声！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jackneo_01.jpg%3Fitok%3DBeBowhHO&q=75"></div><p align="center"><em>Ah Boys变身消防员！梁志强羊年贺岁片《英雄无名》预告出炉</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_anggeckgeck_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>痛别一手带大自己的80岁阿嬷，洪玉桔：我会学着放手</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_km.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_lifetips_quiz-last-minute-change-of-plans-would-you-inform-the-restaurant_01_0.jpg%3Fitok%3DzdjYKBU3&q=75"></div><p align="center"><em>（图：Pexels）</em></p>
 
@@ -3536,13 +3382,7 @@ A. 主动通知餐厅取消，避免店家白白留位。 B. 不通知，反正�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_bryankok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>被指涉嫌爱情诈骗，午言媒体艺人郭鑫首发声！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jackneo_01.jpg%3Fitok%3DBeBowhHO&q=75"></div><p align="center"><em>Ah Boys变身消防员！梁志强羊年贺岁片《英雄无名》预告出炉</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_anggeckgeck_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>痛别一手带大自己的80岁阿嬷，洪玉桔：我会学着放手</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_km.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_lifetips_quiz-are-you-a-creature-of-habit-or-an-adventurous-eater.jpeg%3Fitok%3DtubeLxVw&q=75"></div>
 
@@ -3583,12 +3423,6 @@ A. 主动通知餐厅取消，避免店家白白留位。 B. 不通知，反正�
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_bryankok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>被指涉嫌爱情诈骗，午言媒体艺人郭鑫首发声！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jackneo_01.jpg%3Fitok%3DBeBowhHO&q=75"></div><p align="center"><em>Ah Boys变身消防员！梁志强羊年贺岁片《英雄无名》预告出炉</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_anggeckgeck_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>痛别一手带大自己的80岁阿嬷，洪玉桔：我会学着放手</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming1a.jpg%3Fitok%3Dt9M7ZWFM&q=75"></div><p align="center"><em>2026年事业爱情丰收，杨明形容这是相当开心、收获丰富的一年。（图：李宛纹）</em></p>
 
@@ -3651,12 +3485,6 @@ Sunway Puteri Hills主打户外体验，可看海边灯饰、扭蛋屋，集齐3
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_bryankok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>被指涉嫌爱情诈骗，午言媒体艺人郭鑫首发声！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jackneo_01.jpg%3Fitok%3DBeBowhHO&q=75"></div><p align="center"><em>Ah Boys变身消防员！梁志强羊年贺岁片《英雄无名》预告出炉</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_anggeckgeck_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>痛别一手带大自己的80岁阿嬷，洪玉桔：我会学着放手</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox03.jpg%3Fitok%3DNeGeNRwS&q=75"></div><p align="center"><em>圣诞亮灯仪式邀请了网络人气歌手Bell玲惠来演唱（图：李宛纹）</em></p>
 
@@ -3736,17 +3564,11 @@ RTS每天6am至12am运行，单程约5分钟，无需提前订票或划位，可
 
 被指涉嫌爱情诈骗，午言媒体艺人郭鑫首发声！
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_bryankok.jpg?w=1200&ssl=1&quality=75"></div>
-
 Ah Boys变身消防员！梁志强羊年贺岁片《英雄无名》预告出炉
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jackneo_01.jpg%3Fitok%3DBeBowhHO&q=75"></div>
 
 痛别一手带大自己的80岁阿嬷，洪玉桔：我会学着放手
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_anggeckgeck_01.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sh.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_rts-link-1.jpg%3Fitok%3DOfYbd12f&q=75"></div>
 
@@ -3775,12 +3597,6 @@ RTS每天从6am运行至12am，往返武吉查卡站和兀兰北站，车程约5
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_bryankok.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>被指涉嫌爱情诈骗，午言媒体艺人郭鑫首发声！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jackneo_01.jpg%3Fitok%3DBeBowhHO&q=75"></div><p align="center"><em>Ah Boys变身消防员！梁志强羊年贺岁片《英雄无名》预告出炉</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_anggeckgeck_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>痛别一手带大自己的80岁阿嬷，洪玉桔：我会学着放手</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 

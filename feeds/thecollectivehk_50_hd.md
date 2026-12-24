@@ -30,11 +30,29 @@
 ---
 ### 平安夜｜入夜港九封路　警察食環巡邏
 
-*2026-12-24 21:13｜更新：2026-12-24 21:14｜集誌社記者*
+*2026-12-24 21:13*
 
 平安夜晚上，警方在港九多處實施封路措施。警方昨天已公布，今午二時開始，在蘭桂坊一帶禁止車輛駛入。傍晚六時開始，尖沙嘴也實施封路措施。晚上，尖沙咀的一段彌敦道變成行人專用區，晚上八時許，人流不算太多，彼此都有空間，有市民報佳音，不少人拍照留念，也有 coser 以漫畫人物造型過平安夜迎接聖誕。警察和食環署人員，晚上都在街上執勤。
 
-標籤：平安夜、聖誕節
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-20.54.13-1-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-20.54.11-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-20.54.38-1-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-20.54.39-2-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-20.54.11-3-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-21.04.47-1024x684.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-20.54.27-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-20.54.38-3-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-20.54.29-1-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
 
 
 ---
@@ -83,6 +101,14 @@ Search
 Prev Previous 資料外洩｜IKEA 物流供應商系統被入侵 逾 1.6 萬名顧客受影響
 
 Next 平安夜｜入夜港九封路 警察食環巡邏 Next
+
+深入瞭解
+
+香港新聞
+
+新聞自由指數
+
+調解服務
 
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg"></div>
 
@@ -168,11 +194,19 @@ Search
 
 Prev Previous 47人案｜11 名被告申終極上訴 終院批上訴許可 排期 2027.4.7 聆訊
 
+深入瞭解
+
+香港新聞
+
+新聞自由指數
+
+調解服務
+
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg"></div>
 
 一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
 
-* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： [[email protected]](https://thecollectivehk.com/cdn-cgi/l/email-protection) * WhatsApp/Signal 報料：64631619
+* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
 
 
 ---
@@ -282,55 +316,11 @@ _鄒家成等三人發起「墨落無悔」聲明，終院指未有簽署該聲�
 ---
 ### 平安夜前夕　裝甲車進駐銅鑼灣　市民報佳音
 
-*2026-12-23 22:57*
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png"></div>
-
-專業傳承 在地記錄
-
-Search
-
-* 影像 * 2026-12-23 * 10:57 pm * 集誌社記者
-
-分享：
+*2026-12-23 22:57｜更新：2026-12-23 22:58｜集誌社記者*
 
 平安夜前夕，銅鑼灣崇光百貨門外，今晚（23日）有市民報佳音，送上祝福。也有人以聖誕裝扮，在街頭起舞。大時大節，狗狗也以聖誕裝行街。平均成本逾八萬元一條，在崇光門外的反恐防撞柱，經已完工。警方反恐特勤隊，及劍齒虎裝甲車，也在八時許一度進駐軒尼詩道。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_Xmas_CWB-01-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_Xmas_CWB-27-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_Xmas_CWB-15-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_Xmas_CWB-07-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_Xmas_CWB-19-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_Xmas_CWB-22-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_Xmas_CWB-21-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-20.54.13-1-1-e1798118056805-500x263.jpeg?v=1798118063"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261224_Airport-26-1-e1798096676949-500x263.jpeg?v=1798096682"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_9970-500x263.png"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_TaiKwun-1-1-e1798089124480-500x263.jpeg?v=1798089130"></div>
-
-* 圖輯
-
-Prev Previous 資料外洩｜外洩「無止境」 勞力士影響逾 15 萬人 民政署「人為錯誤」洩 1800 人電郵
-
-Next 47人案｜11 名被告申終極上訴 終院批上訴許可 排期 2027.4.7 聆訊 Next
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg"></div>
-
-一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
-
-* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
+標籤：圖輯
 
 
 ---
@@ -356,15 +346,27 @@ Next 47人案｜11 名被告申終極上訴 終院批上訴許可 排期 2027.4.
 ---
 ### 奪命工傷｜船工疑遭船東自製鐵勾擊中亡　資深船長質疑涉事鐵勾是否合法
 
-*2026-12-23 19:27｜更新：2026-12-23 19:58｜集誌社記者*
+*2026-12-23 19:27*
 
 上月有船工疑遭船東自製、帶鐵勾的纜繩擊中身亡，船工朋友、資深拖船船長布先生聯同船工家屬（23 日）在工業傷亡權益會陪同下今見記者。布先生強調自己從未見過用涉事鐵勾進行工作，懷疑涉事船的船長操作不當，又質疑該船長未盡責通知船員退到安全區域。
 
 布先生有 33 年在拖船工作的經驗，他表示從未見過會使用涉事款式的鐵勾，更不會用於勾起鋼纜。他表示，通常會用拖船船尾的拖勾，勾起躉船船錨鋼纜，向前駛拖行，同時由躉船配合收起船錨。
 
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-23-1024x683.jpeg"></div>
+
+質疑使用涉事鐵勾是否合法
+
 另一個方法是用纜索，將有合格證書的勾，繫在拖船正前方，用該勾勾起鋼纜，拖船向後駛拖行，布先生質疑，使用涉事鐵勾是否合法，「嗰個過程都唔應該係用嗰種，佢哋公司唔應該畀人用嗰種。」
 
+繫於左前舷 質疑涉事船長操作不當
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-19-1024x683.jpeg"></div>
+
 船工長子郭先生早前引述船東，指涉事鐵勾事發時繫於左前舷，布先生指他從未試過將帶勾纜繩繫於這個位置，「一係（繫於）船頭正中間嘅位，唔係側邊嗰啲位，個力學都唔同啦！」他和郭先生都懷疑，涉事船長將鐵勾繫於左前舷之餘，更操作不當，向拖駛拖行，才導致纜繩索回彈發生意外。
+
+感憤怒 「根本唔可以接受」
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-22-1024x683.jpeg"></div>
 
 布先生又強調，船長有責任在拖錨時通知船員避向纜繩的相反方向，例如繫於船頭，則要求船員到船尾躲避，然後才啟動船隻，「問題上船長有冇做咗呢樣嘢呢？未做你自己私下開車（船），就係一個適當嘅問題嚟。」
 
@@ -372,4 +374,6 @@ Next 47人案｜11 名被告申終極上訴 終院批上訴許可 排期 2027.4.
 
 工權會總幹事蕭倩文再促請海事處作公平公正調查，還完事件真相。
 
-標籤：奪命工傷
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-15-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>

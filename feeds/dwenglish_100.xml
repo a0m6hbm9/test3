@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-24T15:06:00+00:00</updated>
+  <updated>2026-12-24T16:05:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/why-the-afd-wants-to-unravel-the-covid-debate-again/a-80291573?maca=en-rss-en-all-1573-rdf</id>
+    <title>Why the AfD wants to unravel the COVID debate again</title>
+    <updated>2026-12-24T16:05:00+00:00</updated>
+    <content type="html"><![CDATA[<p>The new far-right government in Saxony-Anhalt is planning yet another COVID inquiry — and wants to name names. The government's handling of the pandemic remains a troublesome political issue in Germany.
+</p>]]></content>
+    <link href="https://www.dw.com/en/why-the-afd-wants-to-unravel-the-covid-debate-again/a-80291573?maca=en-rss-en-all-1573-rdf"/>
+    <summary>The new far-right government in Saxony-Anhalt is planning yet another COVID inquiry — and wants to name names. The government's handling of the pandemic remains a troublesome political issue in Germany.</summary>
+    <category term="Germany"/>
+    <published>2026-12-24T16:05:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands/a-80292881?maca=en-rss-en-all-1573-rdf</id>
     <title>Meta ordered to stop selling smart glasses in the Netherlands</title>
@@ -102,10 +113,10 @@
     <id>https://www.dw.com/en/india-news-dense-fog-descends-over-new-delhi/live-80290669?maca=en-rss-en-all-1573-rdf</id>
     <title>India news: Dense fog descends over New Delhi</title>
     <updated>2026-12-24T08:36:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Dense fog to blanket over other states like Uttar Pradesh, Bihar, Punjab and Haryana too. Plus, Sheikh Hasina has reportedly signaled that she is hoping to return to Bangladesh by December 26th night.
+    <content type="html"><![CDATA[<p>Dense fog to blanket over other states like Uttar Pradesh, Bihar, Punjab and Haryana too. Plus, Sheikh Hasina has reportedly signaled that she is hoping to return to Bangladesh by December 26th night. DW has more.
 </p>]]></content>
     <link href="https://www.dw.com/en/india-news-dense-fog-descends-over-new-delhi/live-80290669?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Dense fog to blanket over other states like Uttar Pradesh, Bihar, Punjab and Haryana too. Plus, Sheikh Hasina has reportedly signaled that she is hoping to return to Bangladesh by December 26th night.</summary>
+    <summary>Dense fog to blanket over other states like Uttar Pradesh, Bihar, Punjab and Haryana too. Plus, Sheikh Hasina has reportedly signaled that she is hoping to return to Bangladesh by December 26th night. DW has more.</summary>
     <category term="News"/>
     <published>2026-12-24T08:36:00+00:00</published>
   </entry>
@@ -845,17 +856,6 @@
     <summary>Kryvyi Rih was once an industrial powerhouse, but key production sites are shutting down as Russia's attacks continue. What does this mean for the city's residents?</summary>
     <category term="World"/>
     <published>2026-12-13T06:48:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/what-lgbtq-migrant-and-disability-communities-fear-under-afd/a-80198115?maca=en-rss-en-all-1573-rdf</id>
-    <title>What LGBTQ+, migrant and disability communities fear under AfD</title>
-    <updated>2026-12-12T15:28:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Migrants and refugees have long been targets of the far-right Alternative for Germany party in Saxony-Anhalt. Now, the AfD's policies may also target children with disabilities and LGBTQ+ communities.
-</p>]]></content>
-    <link href="https://www.dw.com/en/what-lgbtq-migrant-and-disability-communities-fear-under-afd/a-80198115?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Migrants and refugees have long been targets of the far-right Alternative for Germany party in Saxony-Anhalt. Now, the AfD's policies may also target children with disabilities and LGBTQ+ communities.</summary>
-    <category term="Germany"/>
-    <published>2026-12-12T15:28:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/fifa-women-s-world-cup-draw-usa-face-sweden-rematch/a-80205098?maca=en-rss-en-all-1573-rdf</id>

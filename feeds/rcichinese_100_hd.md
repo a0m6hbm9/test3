@@ -84,9 +84,57 @@
 
 照片：La Presse canadienne / Adrian Wyld
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/jensen-huang-trump.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國總統特朗普和英偉達（亦稱輝達，Nvidia）首席執行官黃仁勛。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/jimmy-lai-magnat-presse-hong-kong.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>《蘋果日報》創辦人黎智英。</em></p>
 
-歷史性原住民峰會、《印第安人法》修訂討論、抵制大型經濟項目的浪潮，以及省級政治轉向——第一民族（First Nations）在各個戰線上捍衛自身權利，并爭取更大自治權。
+
+---
+### 加拿大及英美兩國敦促以人道理由釋放黎智英
+
+*2026-12-24 16:05*
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/jimmy-lai-magnat-presse-hong-kong.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>《蘋果日報》創辦人黎智英。</em></p>
+
+因國安法罪名在香港被判刑20年的《蘋果日報》創辦人黎智英，目前正留院治療。 照片：Getty Images / Anthony Kwan
+
+因國安法罪名在香港被判刑20年的《蘋果日報》創辦人黎智英，目前正留院治療。
+
+照片：Getty Images / Anthony Kwan
+
+香港《蘋果日報》創辦人黎智英入院，加拿大及英美及再次呼吁當局釋放黎智英。 渥太華表示希望黎能獲釋，并由家人照顧。
+
+加拿大《環球郵報》The Globe and Mail報道，全球事務部星期三發聲明表示： 鑒于黎智英先生年事已高且健康狀況惡化，加拿大希望能夠找到解決辦法，讓他獲釋與家人共度晚年。
+
+聲明又重申， 加拿大支持新聞自由、言論自由以及持有個人政治觀點的權利 。
+
+自由黨議員斯格羅（Judy Sgro） 周二在社交媒體Instagram上發文，指在圣誕節這個傳揚同理心，和平和家人關愛的時節，她想起黎智英和他的家人。
+
+她指黎已被囚六年，目前身體狀況已轉壞至令人關注的地步，呼吁中國及香港當局以人道理由釋放黎。
+
+去年12月，黎智英的女兒黎采表示父親體重顯著下降，并患有心臟問題、牙齒腐壞以及背部和腰部疼痛。
+
+美國國務院周三亦作出同類呼吁。國務院發言人表示： 黎智英及其家人已經承受了太多痛苦。美國敦促當局批準以人道主義理由假釋黎智英。
+
+繼2019年香港親民主抗議活動后，黎于2020年被捕，經審訊被裁定串謀勾結外國勢力及串謀發布煽動刊物等三項國安法罪名成立， 今年二月被判處20年監禁 。
+
+國務院表示，判決表明 北京將不惜一切代價，讓那些在香港倡導基本自由的人噤聲 。
+
+美國總統特朗普今年九月曾表示，他已向中國國家主席習近平提及黎智英一案。
+
+英國外交部周二表示，英國將黎智英案視為 優先事項 ，并補充稱英方一直 包括在最高層面上 與中國及香港當局保持接觸。
+
+黎智英的家人和法律團隊一再警告，他在獄中被單獨監禁期間健康狀況已經惡化。
+
+當被問及國際社會呼吁對黎智英實施人道主義假釋一事時，中國方面周三回應稱， 堅決反對外部勢力利用黎智英案抹黑香港、制造事端 。
+
+中國外交部發言人郭嘉昆表示，香港特區政府確保羈押環境 安全、人道、合適、健康，包括提供適當及時的醫療支援 。
+
+中國國務院總理李強定于明年一月訪問英國，期間將應國王查爾斯（King Charles）的邀請前往巴爾莫勒爾堡（Belmoral）。
+
+英國保守黨議員卡恩斯（Alicia Kearns）周二在社交媒體平臺X發文寫道： 首相必須緊急獲取黎智英狀況的最新消息，并為英國官員爭取探視權以評估其健康狀況。
+
+她表示黎是英國公民，政府必須在為時已晚之前接他回家。 鑒于黎智英健康狀況惡化，下個月在巴爾莫勒爾堡迎接李強總理將是違背良知的。
+
+這將是自2015年10月中國國家主席習近平訪英以來，中國最高級別的官員訪問英國。
 
 
 ---
@@ -328,7 +376,7 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/anonymous-attack-computer-center-concept-confidential-cyber-digi.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
 
-歷史性原住民峰會、《印第安人法》修訂討論、抵制大型經濟項目的浪潮，以及省級政治轉向——第一民族（First Nations）在各個戰線上捍衛自身權利，并爭取更大自治權。
+去年12月，黎智英的女兒黎采表示父親體重顯著下降，并患有心臟問題、牙齒腐壞以及背部和腰部疼痛。
 
 
 ---
@@ -435,62 +483,6 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 在沒有盲目陷入樂觀下，多位第一民族代表表示看到與新任省政府重建橋梁的機會。
 
 魁人黨的主權獨立項目、林業制度改革、祖傳領土保護、預先咨詢以及權利承認，都將成為考驗新政府與第一民族關系的試金石。
-
-
----
-### 節日期間，新冠與流感病例上升
-
-*2026-12-22 17:13*
-
-魁省有關當局呼吁市民采取措施防止呼吸道病毒傳播，并善用其他醫療資源，如非必要，避免到急診室。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/transit/16x9/salle-dattente-de-lurgence-de-lhopital-charles-lemoyne-la-salle-etait-tres-achalandee-ce-matin-sur-la-photo-urgence-attente-811-8-1-1-priorite-triage-patients-patient-photo-prise-a-lhopital-char-31187.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>急診室。</em></p>
-
-魁北克省和艾伯塔省的新冠肺炎和流感病例正在上升，令急診室面臨壓力。 照片：Radio-Canada / Ivanoh Demers
-
-魁北克省和艾伯塔省的新冠肺炎和流感病例正在上升，令急診室面臨壓力。
-
-照片：Radio-Canada / Ivanoh Demers
-
-隨著假日臨近，魁北克省的新冠肺炎和流感病例正在上升，令該省急診室面臨壓力。艾伯塔省的新冠病毒檢測陽性率，亦達到兩年來最高水平。
-
-魁北克衛生局（Santé Québec）急診及初級醫療服務協調總經理威爾遜（Véronique Wilson）指出，過去三周全省急診室平均每日接待逾萬人次，高于去年同期的9920人。
-
-蒙特利爾大學醫療中心（CHUM）魁北克衛生局急診臨床行政協調員博塞（Karell Bossé）表示，醫院要周轉流暢，全賴患者家屬配合： 當患者獲準從急診室或住院部出院時，我們非常希望親屬們能夠協助患者盡快回家。 她說，每騰出一張病床，都能讓下一位患者及時獲得可能挽救生命的醫療照護。
-
-博塞還又表示，若經初步分流護士評估為情況不緊急，她鼓勵前往急診室病人接受建議，分流至其他醫療資源，以讓醫護人員集中精力處理更緊迫病例。
-
-魁北克衛生局提醒市民除急診室外，還可利用其他醫療服務，包括811健康與社會咨詢熱線（Info-Santé et Info-Social）、藥劑師，以及面向無家庭醫生人士的初級醫療服務入口 （Guichet d’accès à la première ligne, GAP）。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/transit/16x9/vaccination-grippe-influenza-covid-19-conference-de-presse-sante-publique-img2937.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>接種疫苗</em></p>
-
-省衛生部國家公共衛生主任郭-清（Caroline Quach-Thanh）表示，接種疫苗仍是降低脆弱人群并發癥和住院風險最有效的方法。 照片：Radio-Canada / Jean-Luc Blanchet
-
-省衛生部國家公共衛生主任郭-清（Caroline Quach-Thanh）表示，接種疫苗仍是降低脆弱人群并發癥和住院風險最有效的方法。
-
-照片：Radio-Canada / Jean-Luc Blanchet
-
-省衛生部國家公共衛生主任郭-清（Caroline Quach-Thanh）表示，盡管新冠肺炎和流感病例有所增加，因此前往急癥室的病人也在上升，但目前兩病毒的傳播度仍處于中等水平。
-
-郭-清預測病癥高峰期會在節日期間到來，她提醒大眾，若發燒應留在家中休息；若出現呼吸道癥狀且需與他人接觸，應佩戴口罩。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/transit/16x9/photo-radio-canada-ivanoh-demers-cp-du-directeur-national-de-sante-publique-par-interim-luc-boileau-accompagne-de-la-conseillere-medicale-strategique-senior-de-la-direction-generale-de-la-sante-publiq-91234.jpg?w=1200&ssl=1&quality=75"></div>
-
-魁北克省衛生部國家公共衛生主任郭-清（Caroline Quach-Thanh）。 照片：Radio-Canada / Ivanoh Demers
-
-魁北克省衛生部國家公共衛生主任郭-清（Caroline Quach-Thanh）。
-
-她同時呼吁大眾接種疫苗，指出患有慢性病的成年人面臨更高的并發癥風險，但目前只有不到三分一人接種了新冠或流感疫苗。
-
-郭-清表示，合資格人士現在仍可免費接種疫苗。她還提醒，在呼吸道合胞病毒（Respiratory syncytial virus, RSV）流行季出生的新生兒及其他符合條件的嬰兒，均可獲得預防性治療。
-
-艾伯塔省級公共衛生數據顯示，自11月初以來，新冠肺炎的病毒一直在艾省迅速傳播。
-
-艾省在12月6日當周，新冠病毒（SARS-CoV-2）的檢測陽性率達到12.1%，為兩年來的最高水平。
-
-自八月底呼吸道病毒流行季開始以來，艾省已有32人死于新冠病毒，住院和重癥監護室的入院人數已連續數周上升。
-
-現時年滿六個月的艾省居民均可接種新冠疫苗。部分省民如老年人、有基礎疾病者、孕婦和醫護人員，可以免費接種該疫苗。
 
 
 ---
@@ -3684,67 +3676,59 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 
 ---
-### 加拿大多個城市面臨氟化物短缺
+### 節日期間，新冠與流感病例上升
 
-*2026-12-09 19:00*
+*2026-12-22 17:13*
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/transit/16x9/photo-radio-canada-ivanoh-demers-controverse-sur-le-brossage-des-dents-dans-le-milieu-scolaire-et-dans-les-garderies-brosse-a-dents-brossage-dent-dents-enfants-dentifrice-photo-prise-a-montreal-quebec-26290.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名正在刷牙的兒童。</em></p>
+魁省有關當局呼吁市民采取措施防止呼吸道病毒傳播，并善用其他醫療資源，如非必要，避免到急診室。
 
-加美多座城市的官員表示，目前正難以采購到添加到供水系統中以幫助預防蛀牙的氟化物。 照片：Radio-Canada / Ivanoh Demers
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/transit/16x9/salle-dattente-de-lurgence-de-lhopital-charles-lemoyne-la-salle-etait-tres-achalandee-ce-matin-sur-la-photo-urgence-attente-811-8-1-1-priorite-triage-patients-patient-photo-prise-a-lhopital-char-31187.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>急診室。</em></p>
 
-加美多座城市的官員表示，目前正難以采購到添加到供水系統中以幫助預防蛀牙的氟化物。
+魁北克省和艾伯塔省的新冠肺炎和流感病例正在上升，令急診室面臨壓力。 照片：Radio-Canada / Ivanoh Demers
+
+魁北克省和艾伯塔省的新冠肺炎和流感病例正在上升，令急診室面臨壓力。
 
 照片：Radio-Canada / Ivanoh Demers
 
-受全球生產及供應鏈問題影響，加拿大多個城市的氟化物庫存即將耗盡，迫使當地暫停在飲用水中添加氟化物。
+隨著假日臨近，魁北克省的新冠肺炎和流感病例正在上升，令該省急診室面臨壓力。艾伯塔省的新冠病毒檢測陽性率，亦達到兩年來最高水平。
 
-卡爾加里大學（University of Calgary）社區健康科學教授麥克拉倫（Lindsay McLaren）對情況表示擔憂，指這種情況若持續，居民就得做好口腔健康受影響的準備。
+魁北克衛生局（Santé Québec）急診及初級醫療服務協調總經理威爾遜（Véronique Wilson）指出，過去三周全省急診室平均每日接待逾萬人次，高于去年同期的9920人。
 
-氟化物是一種深受牙醫青睞的天然礦物質。由于其有助于預防蛀牙，加拿大部分供水系統添加氟化物已有80多年歷史，做法也得到了加拿大牙科協會（Canadian Dental Association）的支持。
+蒙特利爾大學醫療中心（CHUM）魁北克衛生局急診臨床行政協調員博塞（Karell Bossé）表示，醫院要周轉流暢，全賴患者家屬配合： 當患者獲準從急診室或住院部出院時，我們非常希望親屬們能夠協助患者盡快回家。 她說，每騰出一張病床，都能讓下一位患者及時獲得可能挽救生命的醫療照護。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/eau-potable-sept-iles-robinet-contaminants.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>供水系統。</em></p>
+博塞還又表示，若經初步分流護士評估為情況不緊急，她鼓勵前往急診室病人接受建議，分流至其他醫療資源，以讓醫護人員集中精力處理更緊迫病例。
 
-氟化物是一種深受牙醫青睞的天然礦物質。由于其有助于預防蛀牙，加拿大部分供水系統添加氟化物已有80多年歷史。 照片：Radio-Canada / Alban Normandin
+魁北克衛生局提醒市民除急診室外，還可利用其他醫療服務，包括811健康與社會咨詢熱線（Info-Santé et Info-Social）、藥劑師，以及面向無家庭醫生人士的初級醫療服務入口 （Guichet d’accès à la première ligne, GAP）。
 
-氟化物是一種深受牙醫青睞的天然礦物質。由于其有助于預防蛀牙，加拿大部分供水系統添加氟化物已有80多年歷史。
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/transit/16x9/vaccination-grippe-influenza-covid-19-conference-de-presse-sante-publique-img2937.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>接種疫苗</em></p>
 
-照片：Radio-Canada / Alban Normandin
+省衛生部國家公共衛生主任郭-清（Caroline Quach-Thanh）表示，接種疫苗仍是降低脆弱人群并發癥和住院風險最有效的方法。 照片：Radio-Canada / Jean-Luc Blanchet
 
-加拿大和美國多座城市近來都出現氟化物采購困難。今年四月，美國部分城市出現短缺，據報道當時市政當局將原因歸咎于美國與以色列—伊朗戰爭。
+省衛生部國家公共衛生主任郭-清（Caroline Quach-Thanh）表示，接種疫苗仍是降低脆弱人群并發癥和住院風險最有效的方法。
 
-安大略省的渥太華和漢密爾頓（Hamilton）近日均宣布，將暫時停止在市政供水中添加該物質。渥太華將于12月16日至24日期間停止使用氟化物，而漢密爾頓則計劃于本月底開始暫停添加。
+照片：Radio-Canada / Jean-Luc Blanchet
 
-周二，溫尼伯官員也表示將減少市政供水中的氟化物添加量，以延長現有庫存的使用時間。
+省衛生部國家公共衛生主任郭-清（Caroline Quach-Thanh）表示，盡管新冠肺炎和流感病例有所增加，因此前往急癥室的病人也在上升，但目前兩病毒的傳播度仍處于中等水平。
 
-三市均表示，此舉不會影響飲用水的安全性或水質。
+郭-清預測病癥高峰期會在節日期間到來，她提醒大眾，若發燒應留在家中休息；若出現呼吸道癥狀且需與他人接觸，應佩戴口罩。
 
-根據加拿大首席牙科官辦公室（Office of the Chief Dental Officer of Canada）2022年發布的報告，僅有38.8%的加拿大人能夠使用含氟供水系統。
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/transit/16x9/photo-radio-canada-ivanoh-demers-cp-du-directeur-national-de-sante-publique-par-interim-luc-boileau-accompagne-de-la-conseillere-medicale-strategique-senior-de-la-direction-generale-de-la-sante-publiq-91234.jpg?w=1200&ssl=1&quality=75"></div>
 
-美國緬因州（Maine）部分地區也曾短暫暫停在水中添加氟化物，持續時間從今年8月至11月。今年四月，馬里蘭州（Maryland）巴爾的摩市（Baltimore）也曾下調飲用水中的氟化物含量，以延長庫存供應時間。
+魁北克省衛生部國家公共衛生主任郭-清（Caroline Quach-Thanh）。 照片：Radio-Canada / Ivanoh Demers
 
-新不倫瑞克省（New Brunswick）圣約翰市（Saint John）自20世紀80年代起在飲用水中加氟，但當地官員于2014年停止了這一做法。當地牙醫表示，自那以后，該市的蛀牙病例有所增加。
+魁北克省衛生部國家公共衛生主任郭-清（Caroline Quach-Thanh）。
 
-2011年，卡爾加里市議會投票決定停止在飲用水中添加氟化物；不過在2021年就此問題舉行的公投顯示公眾支持加氟后，該市已于2025年重新恢復了這一做法。
+她同時呼吁大眾接種疫苗，指出患有慢性病的成年人面臨更高的并發癥風險，但目前只有不到三分一人接種了新冠或流感疫苗。
 
-在此期間，麥克拉倫研究了停用氟化物對卡爾加里兒童的影響，并將他們的牙齒狀況與仍在使用氟化物的埃德蒙頓兒童進行了對比。
+郭-清表示，合資格人士現在仍可免費接種疫苗。她還提醒，在呼吸道合胞病毒（Respiratory syncytial virus, RSV）流行季出生的新生兒及其他符合條件的嬰兒，均可獲得預防性治療。
 
-麥克拉倫說： 我們發現，在隨后的幾年里，卡爾加里兒童的口腔健康狀況明顯惡化，也就是說蛀牙或齲齒明顯增多，而埃德蒙頓兒童的狀況則保持相當穩定。
+艾伯塔省級公共衛生數據顯示，自11月初以來，新冠肺炎的病毒一直在艾省迅速傳播。
 
-此外，她指出，短缺將對社區中的弱勢群體產生更大影響。對于無法獲得其他牙科保健服務的人來說，擁有含氟飲用水變得至關重要。
+艾省在12月6日當周，新冠病毒（SARS-CoV-2）的檢測陽性率達到12.1%，為兩年來的最高水平。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/dent-enfant-dentiste-carie-sante-buccale.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>牙科護理。</em></p>
+自八月底呼吸道病毒流行季開始以來，艾省已有32人死于新冠病毒，住院和重癥監護室的入院人數已連續數周上升。
 
-卡爾加里大學（University of Calgary）社區健康科學教授麥克拉倫（Lindsay McLaren）表示，對于難以獲得牙科護理的人群而言，氟化物尤為重要。 照片：Autre banque d’images / Akira_Photo/Shutterstock)
-
-卡爾加里大學（University of Calgary）社區健康科學教授麥克拉倫（Lindsay McLaren）表示，對于難以獲得牙科護理的人群而言，氟化物尤為重要。
-
-照片：Autre banque d’images / Akira_Photo/Shutterstock)
-
-麥克拉倫還特別指出這對兒童的顯著影響。她表示，如果兒童患上齲齒，牙痛會影響他們的睡眠質量和在校學習專注力，嚴重時甚至需要接受手術治療。
-
-她說： 飲用水加氟惠及每一個人，是一項面向全民的預防措施。
-
-麥克拉倫呼吁民眾積極發聲。以免市議員們遺忘。
+現時年滿六個月的艾省居民均可接種新冠疫苗。部分省民如老年人、有基礎疾病者、孕婦和醫護人員，可以免費接種該疫苗。
 
 
 ---
@@ -4993,86 +4977,6 @@ You Want It Darker：父子間的最后一次合作
 意外的是，其行為 贏得不少人支持 ，許多同樣對美國私人醫療保險的不公感到憤怒的美國人對此表示同情。
 
 曼吉奧內的司法訴訟尚未結束。明年二月，他還必須在紐約州法院出庭面臨分開起訴的謀殺罪指控。他仍然可能面臨終身監禁的命運。
-
-
----
-### 英偉達芯片流入中國，美國商務部長被斥失職，參議員：是無能，還是腐敗？
-
-*2026-12-17 21:21*
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/howard-lutnick-temoignage-senat-nvidia.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國商務部長盧特尼克（Howard Lutnick）。</em></p>
-
-美國商務部長盧特尼克（Howard Lutnick）強烈否認部門處理芯片流入中國有誤。 照片：Reuters / Kevin Lamarque
-
-美國商務部長盧特尼克（Howard Lutnick）強烈否認部門處理芯片流入中國有誤。
-
-照片：Reuters / Kevin Lamarque
-
-美國商務部長盧特尼克（Howard Lutnick）周四出席美國參議院銀行委員會聽證會，就英偉達（亦稱輝達，Nvidia）間諜丑聞接受質詢。 除了要為商務部在阻止芯片被運到中國問題上涉失職辯護外，盧特尼克亦提及黃樂及新加坡公司Megaspeed 在涉轉口英偉達芯片到中國一事，指相信黃樂 “很快就會被起訴”。
-
-黃樂曾任高層的新加坡云計算公司Megaspeed ，被指將英偉達（Nvidia，亦稱輝達）人工智能芯片走私至中國。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/alice-huang-jensen-megaspeed-nvidia.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）首席執行官黃仁勛與黃樂。</em></p>
-
-英偉達（亦稱輝達，Nvidia）首席執行官黃仁勛與被指是中國間諜的黃樂發展婚外情，加上黃樂曾任高層的公司涉將英偉達的人工智能芯片走私到中國，令事件上升至美國國家安全問題。 照片：Reuters / CTI
-
-英偉達（亦稱輝達，Nvidia）首席執行官黃仁勛與被指是中國間諜的黃樂發展婚外情，加上黃樂曾任高層的公司涉將英偉達的人工智能芯片走私到中國，令事件上升至美國國家安全問題。
-
-公司去年被美國商務部列入禁售名單，早前美國亦 起訴一名中國商人 ，指他代表Megaspeed協助有關走私活動。
-
-除了黃樂外，盧特尼克也對康偉作出同樣預測。《華爾街日報》和路透社稱，康偉是黃樂的丈夫。
-
-民主黨參議員沃諾克（Raphael Warnock）問盧特尼克，他是否認為黃仁勛將美國國家安全置于風險之中。
-
-盧特尼克表示， 據我所知沒有 ，他認為黃仁勛不應該被起訴。
-
-盧特尼克在作證甫開場時，提及在美國建立工業供應鏈的使命，包括支撐美國在AI領域領導地位所需的先進芯片和關鍵礦產。
-
-我們正試圖打破臺灣生產所有芯片的壟斷局面，改變我們現在談論的所有芯片都是在臺灣制造、而非美國制造的現實 ，他說。
-
-如果中國攻擊臺灣，我們就麻煩了。我們需要在美國本土制造。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/nvidia-jensen-huang-puces-ia-cpu-gpu-vera.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英偉達（Nvidia）創始人兼首席執行官黃仁勛展示其新款人工智能芯片。</em></p>
-
-英偉達（Nvidia）創始人兼首席執行官黃仁勛在拉斯維加斯舉行的2026年國際消費電子展上展示其新款人工智能芯片。 照片：Getty Images / PATRICK T. FALLON
-
-英偉達（Nvidia）創始人兼首席執行官黃仁勛在拉斯維加斯舉行的2026年國際消費電子展上展示其新款人工智能芯片。
-
-照片：Getty Images / PATRICK T. FALLON
-
-遲遲未將Megaspeed列入貿易黑名單
-
-在聽證會上，議員炮轟商務部行動遲緩，未有及時將Megaspeed列入實體清單（entity list，即貿易黑名單），令上十億美元的芯片流入到中國。
-
-盧特尼克辯稱，Megaspeed在去年六月已被列入英偉達的禁售名單（no-sell list），這實際上與列入 實體清單 效果相同。
-
-但參議員斯科特（Tim Scott）直言兩者大有分別。他說英偉達的禁售清單是公司內部、非公開、無強制執行力的企業政策；商務部的實體清單，則要求每一家出口商在向清單上的公司銷售產品時都必須申請許可證。
-
-事實上，商務部僅在今年11月才終于將Megaspeed列入 實體清單 。
-
-盧特尼克說，相信目前令中國獲取受限英偉達芯片的 漏洞 已被堵住。同時商務部也在制定新規則，要求芯片制造商使用類似GPS的技術，將進入中國的芯片 變磚并關閉 。
-
-委員會內多名議員對盧特尼克全力攻擊，而盧特尼克在超過三小時的質詢期間，表現出態度強硬、極力辯護、好斗且毫無歉意的姿態。
-
-民主黨參議員里德（Jack Reed） 指控盧特尼克在處理芯片問題上利用職權為其前公司——目前由其兩子控制——謀利。
-
-參議員金安迪（Andy Kim）直接呼吁盧特尼克辭職，指控他逆轉國家安全政策，讓中國得以獲取受限的英偉達芯片。
-
-盧特尼克非但否認部門處理有誤，否認事件與私利有關，反指他任內，商務部已加強出口管制的執法力度。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/warren-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國參議員沃倫（Elizabeth Warren）。</em></p>
-
-美國參議員沃倫（Elizabeth Warren） 照片：Radio-Canada / Raphaël Bouvier-Auclair
-
-美國參議員沃倫（Elizabeth Warren）
-
-照片：Radio-Canada / Raphaël Bouvier-Auclair
-
-參議員沃倫（Elizabeth Warren）駁斥了盧特尼克的說法，指商務部下屬的工業與安全局（Bureau of Industry and Security, BIS）放寬了對英偉達先進芯片的出口管制，使其更容易流向中國。BIS還批準向與中國國防工業有關聯的公司出口。
-
-沃倫稱，盧特尼克和BIS允許英偉達的總法律顧問修改這些出口管制規則。她還說，據報道盧特尼克曾親自介入，叫停了數十項涉及英偉達芯片的正在進行的調查。
-
-她說： 理性的人可能會問，這怎么可能發生？是無能，還是腐敗？
 
 
 ---

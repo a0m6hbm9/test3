@@ -1,22 +1,10 @@
-### 阿尔及利亚将获释的6名中国公民移交给中国有关部门
+### 共和国总统主持召开专门打击跨境走私的工作会议
 
-*2026-12-23*
+*2026-12-21*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F6021d53a3371cc3152ac53774de8712e.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F56a03997fda21e2684abdf79285e4e66.webp&q=75"></div>
 
-阿尔及尔——今天（周三），阿尔及利亚在外交部总部，将此前由人民国民军解救的6名中国公民移交给中华人民共和国驻阿尔及利亚大使馆有关部门。
-
-
----
-### 阿尔及利尔省政府总部接待中国广东省管理学院代表团
-
-*2026-12-23*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fd76a81ac59438cf1b9080a350b2b9e14.webp&q=75"></div>
-
-中国广东管理学院代表团在阿尔及尔政府总部受到接待
-
-阿尔及尔——据阿尔及尔省政府部门周三发布的一份声明，来自中华人民共和国广东省管理学院的代表团在阿尔及尔省政府总部受到接待。此次访问旨在加强两国在人才培训和专业能力培养领域的合作。
+阿尔及尔——据共和国总统府发表的一份声明称，共和国总统、武装力量最高统帅兼国防部长阿卜杜勒马吉德·特本先生今天周一主持召开了一场专门打击跨境走私的工作会议，会上作出了严厉决定，以遏制已对国民经济造成损害的“失血”现象。
 
 
 ---
@@ -37,16 +25,6 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2Fc5d364f9de0bd6164c12f22be68c1d78.webp&q=75"></div>
 
 阿尔及尔——据外交部发布的一份声明称，外交与海外侨民及非洲事务国务部长艾哈迈德·阿塔夫先生今天周一在外交部总部，会见了友好的中华人民共和国驻阿尔及利亚大使董广利先生。
-
-
----
-### 共和国总统主持召开专门打击跨境走私的工作会议
-
-*2026-12-21*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.aps.dz%2Fcn%2Fassets%2Farticle%2F56a03997fda21e2684abdf79285e4e66.webp&q=75"></div>
-
-阿尔及尔——据共和国总统府发表的一份声明称，共和国总统、武装力量最高统帅兼国防部长阿卜杜勒马吉德·特本先生今天周一主持召开了一场专门打击跨境走私的工作会议，会上作出了严厉决定，以遏制已对国民经济造成损害的“失血”现象。
 
 
 ---

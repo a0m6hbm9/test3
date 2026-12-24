@@ -212,32 +212,6 @@ Dalam aksi berkenaan, Kuching City mendahului 2-0 pada babak kedua sebelum TFC b
 
 
 ---
-### Polis siasat kes rumah di Bau diroboh tanpa kebenaran
-
-*2026-12-24 03:12｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-BAU-POLIS-RUMAH.jpg&q=75"></div>
-
-BAU, 24 Dis: Seorang pemilik rumah mengalami kerugian kira-kira RM100,000 selepas kediamannya di Jalan Dahan Estate, Bau, dirobohkan sepenuhnya tanpa pengetahuan dan kebenarannya, petang semalam.
-
-Kejadian disedari pengadu kira-kira jam 3.20 petang ketika tiba di rumah miliknya sebelum mendapati kediaman berkenaan telah dirobohkan.
-
-Ketua Polis Daerah Bau, Superintendan Mohd Haide A. Rahman berkata, rumah berkenaan dibeli pengadu pada 2019 bersama sebidang tanah berkeluasan kira-kira 6.25 ekar.
-
-Menurutnya, siasatan awal mendapati rumah tersebut tidak didiami dan pengadu hanya mengunjunginya sekali-sekala.
-
-“Pihak polis telah menjalankan pemeriksaan di tempat kejadian, mengambil gambar serta menyediakan rajah kasar bagi membantu siasatan.
-
-“Kes disiasat mengikut Seksyen 427 dan Seksyen 447 Kanun Keseksaan,” katanya dalam kenyataan hari ini.
-
-Sehubungan itu, katanya, pihak polis mengingatkan orang ramai supaya menghormati hak milik harta benda pihak lain kerana sebarang tindakan menceroboh tanah, merosakkan atau merobohkan harta tanpa kebenaran boleh dikenakan tindakan undang-undang.
-
-“Pemilik tanah dan rumah yang tidak didiami turut dinasihatkan supaya melakukan pemantauan berkala serta memastikan dokumen berkaitan pemilikan harta disimpan dengan baik.
-
-“Orang ramai yang mempunyai maklumat berhubung kejadian itu diminta tampil membantu siasatan dengan menghubungi IPD Bau atau mana-mana balai polis berhampiran,” ujarnya. – TVS
-
-
----
 ### Mayat reput ditemukan dalam rumah di Jalan Matang
 
 *2026-12-24 06:53｜TVS*
@@ -264,33 +238,51 @@ Kes seterusnya diserahkan kepada pihak polis untuk tindakan dan siasatan lanjut.
 
 
 ---
-### Mayat mangsa terakhir bot karam di Santubong dibawa keluar dari gua
+### Polis siasat kes rumah di Bau diroboh tanpa kebenaran
 
-*2026-12-24 04:50｜Farah Elisabeth*
+*2026-12-24 03:12｜TVS*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-KUCHING-JBPM-MAYAT.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-BAU-POLIS-RUMAH.jpg&q=75"></div>
 
-KUCHING, 24 Dis: Mayat mangsa terakhir kejadian bot karam di perairan Santubong, Hafizi Maas, 34, berjaya dibawa keluar dari sebuah gua berhampiran Tanjung Sipang sekitar 10 pagi tadi.
+BAU, 24 Dis: Seorang pemilik rumah mengalami kerugian kira-kira RM100,000 selepas kediamannya di Jalan Dahan Estate, Bau, dirobohkan sepenuhnya tanpa pengetahuan dan kebenarannya, petang semalam.
 
-Pengarah Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak, Jamri Masran berkata, operasi mencari dan menyelamat (SAR) berdepan kesukaran berikutan arus deras, ombak tinggi serta keadaan kawasan berbatu yang menyukarkan pasukan penyelamat menghampiri lokasi mangsa.
+Kejadian disedari pengadu kira-kira jam 3.20 petang ketika tiba di rumah miliknya sebelum mendapati kediaman berkenaan telah dirobohkan.
 
-“Cubaan untuk melakukan operasi penyelamatan agak sukar disebabkan arus dan gelombang yang kuat, selain terdapat batu-batu kecil di kawasan berkenaan.
+Ketua Polis Daerah Bau, Superintendan Mohd Haide A. Rahman berkata, rumah berkenaan dibeli pengadu pada 2019 bersama sebidang tanah berkeluasan kira-kira 6.25 ekar.
 
-“Keadaan itu menyukarkan bot kami untuk menghampiri lokasi mangsa yang berada di dalam gua,” katanya ketika ditemui selepas menghadiri satu program di Majlis Bandaraya Kuching Selatan (MBKS), di sini, hari ini.
+Menurutnya, siasatan awal mendapati rumah tersebut tidak didiami dan pengadu hanya mengunjunginya sekali-sekala.
 
-Menurut Jamri, dua daripada tiga mangsa yang terlibat dalam kejadian itu berjaya diselamatkan lebih awal, manakala Hafizi ditemukan di dalam gua.
+“Pihak polis telah menjalankan pemeriksaan di tempat kejadian, mengambil gambar serta menyediakan rajah kasar bagi membantu siasatan.
 
-Beliau berkata, pasukan penyelam Pasukan Penyelamat Di Air (PPDA) perlu menunggu keadaan arus yang sesuai sebelum menghampiri gua dan membawa keluar mangsa menggunakan pengusung dengan bantuan bot yang bersesuaian.
+“Kes disiasat mengikut Seksyen 427 dan Seksyen 447 Kanun Keseksaan,” katanya dalam kenyataan hari ini.
 
-“Yang boleh menghampiri mangsa hanyalah pasukan penyelam PPDA kami untuk ke lokasi, dengan membawa peralatan yang sesuai bagi mengeluarkan mangsa dari gua.
+Sehubungan itu, katanya, pihak polis mengingatkan orang ramai supaya menghormati hak milik harta benda pihak lain kerana sebarang tindakan menceroboh tanah, merosakkan atau merobohkan harta tanpa kebenaran boleh dikenakan tindakan undang-undang.
 
-“Objektif kami ketika itu hanya untuk membawa mangsa keluar apabila keadaan arus lebih tenang kerana kami juga tidak mahu membahayakan pasukan penyelamat,” katanya.
+“Pemilik tanah dan rumah yang tidak didiami turut dinasihatkan supaya melakukan pemantauan berkala serta memastikan dokumen berkaitan pemilikan harta disimpan dengan baik.
 
-Mayat Hafizi kemudian dihantar ke Hospital Umum Sarawak untuk proses bedah siasat. Operasi SAR yang melibatkan pelbagai agensi penyelamat turut ditamatkan selepas penemuan mangsa terakhir itu, menurut laporan RTM.
+“Orang ramai yang mempunyai maklumat berhubung kejadian itu diminta tampil membantu siasatan dengan menghubungi IPD Bau atau mana-mana balai polis berhampiran,” ujarnya. – TVS
 
-Dalam kejadian itu, tiga beradik berkenaan dipercayai sedang mengambil pukat di laut sebelum bot yang dinaiki mereka karam akibat dipukul ombak.
 
-Dua lagi mangsa, Mahyan Maas, 38, dan Mohd Royhiemie Maas, 36, berjaya dibawa keluar lebih awal sebelum Hafizi ditemukan. – TVS
+---
+### AirBorneo kendali penerbangan 11 negara ke Sukan SEA 2027
+
+*2026-12-24 05:33｜更新：2026-12-24 05:46｜Izzah Kamilah Yunus*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FXw8BMQT0vo0%2Fhqdefault.jpg&q=75"></div>
+
+KUCHING, 24 Dis: Syarikat penerbangan milik Kerajaan Sarawak, AirBorneo dipilih sebagai syarikat penerbangan rasmi bagi Sukan SEA ke-34 yang bakal berlangsung pada 2027.
+
+Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, pelantikan itu menyaksikan AirBorneo akan menguruskan penerbangan atlet dari 11 negara yang mengambil bahagian dalam temasya sukan serantau berkenaan.
+
+“Saya amat berbangga kerana syarikat penerbangan AirBorneo milik Kerajaan Sarawak telah dipilih sebagai “Official Airline” bagi Sukan SEA ke-34 yang bermakna AirBorneo akan menguruskan pernerbangan ahli-ahli sukan daripada 11 negara yang bertanding kelak.
+
+“Peluasan rangkaian ini membuka ruang kepada peningkatan mobiliti rakyat, pelancongan, perdagangan, pelaburan dan hubungan perniagaan serantau yang dijangka akan membawa impak tambahan kepada ekonomi Sarawak pada masa hadapan,” kata beliau menerusi perutusan sempena Hari Krismas 2026 dan Tahun Baharu 2027 hari ini.
+
+Sarawak diberi kepercayaan sebagai tuan rumah bersama Sukan SEA ke-34 dan bakal menganjurkan 18 daripada 43 jenis sukan yang dipertandingkan, termasuk upacara pembukaan rasmi di Stadium Sarawak.
+
+Untuk rekod, AirBorneo memulakan penerbangan komersial antara Kuching dan Kuala Lumpur pada 20 Julai, disusuli penerbangan sulung ke Singapura pada 22 Julai 2026, bersempena sambutan Hari Sarawak 2026.
+
+Pada 13 November 2026, AirBorneo memperluas rangkaian penerbangannya ke Jakarta dan dijangka seterusnya ke Bangkok. – TVS
 
 
 ---

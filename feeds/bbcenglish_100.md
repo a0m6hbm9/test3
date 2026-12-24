@@ -46,19 +46,19 @@ Tate McDaid has Sanfilippo syndrome, and his story appeared online in an unautho
 
 
 ---
-### Australian mainland set for first white Christmas in 20 years
-
-*2026-12-24 11:29*
-
-Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.
-
-
----
 ### At least 19 people killed in suicide bombing at Pakistan funeral
 
 *2026-12-24 15:31*
 
 Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.
+
+
+---
+### Australian mainland set for first white Christmas in 20 years
+
+*2026-12-24 11:29*
+
+Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.
 
 
 ---
@@ -70,14 +70,6 @@ In a statement, the company justified its decision by claiming Ukraine had engag
 
 
 ---
-### Sale of Meta smart glasses banned in Netherlands
-
-*2026-12-24 12:32*
-
-Meta said it would appeal, saying the decision was based on "an incorrect assessment" of its products and privacy protections.
-
-
----
 ### Medal thieves are scum of the earth, MP Carns says
 
 *2026-12-24 12:32*
@@ -86,11 +78,11 @@ Ex-armed forces minister Al Carns hopes a £50,000 reward will make the thieves 
 
 
 ---
-### UK could see one of its warmest Christmas Days on record
+### Sale of Meta smart glasses banned in Netherlands
 
-*2026-12-24 13:22*
+*2026-12-24 12:32*
 
-Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.
+Meta said it would appeal, saying the decision was based on "an incorrect assessment" of its products and privacy protections.
 
 
 ---
@@ -166,19 +158,19 @@ As shoppers try to drive down the cost of a Christmas dinner, some are turning t
 
 
 ---
-### Nasa shares image of 'Christmas Tree' star cluster on holiday eve
+### Smithfield Market holds Christmas Eve meat auction
 
-*2026-12-24 14:22*
+*2026-12-24 15:56*
 
-The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.
+The traditional meat auction draws hundreds of people every year hoping to bag a bargain cut.
 
 
 ---
-### Warning for Christmas Day swims as large waves and high tides forecast
+### UK could see one of its warmest Christmas Days on record
 
-*2026-12-24 09:54*
+*2026-12-24 13:22*
 
-The RNLI has issued a warning to swimmers, with potentially difficult conditions expected for some of this year's organised festive swims. Many people take to the waters in mass organised swims.
+Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.
 
 
 ---
@@ -187,6 +179,14 @@ The RNLI has issued a warning to swimmers, with potentially difficult conditions
 *2026-12-24 15:28*
 
 Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.
+
+
+---
+### Nasa shares image of 'Christmas Tree' star cluster
+
+*2026-12-24 14:22*
+
+The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.
 
 
 ---
@@ -203,14 +203,6 @@ Zoe Sugg suddenly stopped posting in 2025 and acknowledged her millions of fans 
 *2026-12-24 15:13*
 
 The pair are also accused of several other crimes following the shooting in Alum Rock.
-
-
----
-### A stormy Christmas Eve and more travel disruption ahead for millions of Americans
-
-*2026-12-24 14:53*
-
-The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.
 
 
 ---
@@ -254,11 +246,11 @@ Asa Tribe misses England training on Thursday and is a doubt to play in the seco
 
 
 ---
-### 'In the dark ages' - or is rugby finally letting stars shine?
+### Is Barrett the biggest signing in Prem history?
 
-*2026-12-24 11:18*
+*2026-12-24 15:50*
 
-Has a focus on the team ethic held back rugby union as a sport? And is the power of personality starting to shine through?
+BBC Sport analyses Beauden Barrett's move to Bristol - and you can have your say on the biggest signings down the years.
 
 
 ---
@@ -286,8 +278,8 @@ British world champion Chantelle Cameron will swap festive traditions for a Chri
 
 
 ---
-### Saracens sign England and Lions prop Sinckler
+### Yeboah, Asprilla, Wanchope - who is your club's cult hero?
 
-*2026-12-24 13:17*
+*2026-12-24 06:20*
 
-England and British and Irish Lions prop Kyle Sinckler will be eligible for a third World Cup after signing a one-year deal with Saracens.
+Every club has a cult hero. We've remembered 10 of the Premier League's greatest, and would love to hear your stories, too.
