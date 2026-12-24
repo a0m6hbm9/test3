@@ -392,7 +392,7 @@
 
 （本报讯）背上行囊，远离城市的喧嚣，走进乡村和山区，闻一闻泥土的芬芳，体验农家的日常生活：种稻、摘八角、捕鱼……在越南广宁，这些新鲜而独特的体验正逐渐成为农业旅游的新风尚。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXXek7IXEYxxjjzDXU8BNLseY-qWFfNV3_GZ7BNvvSJ-9qOhe80KnFDCtAf9R4SmloUYWbDphP6fwJTMEHsmcmp_JwPrwglBeR2c4vIK_0W_J0_HXIs9lGwjY59C7DENTFcm-2-n9RbqI80YpyjRRg7s/1797094715349-1584671167053188786-5939033793570217764-ec59b376002a3e9979f920d42dda7c57.jpg.avif"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXXek7IXEYxxjjzDXU8BNLseY-qWFfNV3_GZ7BNvvSJ-9qOhe80KnFDCtAf9R4SmloUYWbDphP6fwJTMEHsmcmp_JwPrwglBeR2c4vIK_0W_J0_HXIs9lGwjY59C7DENTFcm-2-n9RbqI80YpyjRRg7s/1797094715349-1584671167053188786-5939033793570217764-ec59b376002a3e9979f920d42dda7c57.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 先安乡梯田风光。
 
@@ -1066,7 +1066,7 @@
 
 <div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZmVSKvDINvgON2kCNpaXwIRwkWo7HDDePdEdFzWUEo3RbIX0PV2liqicwxCg4uAwA/anh-hessen-6465.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZCvd-HqyL3nCFbVfIaifXe6pkIDPtIwdNS4ONiuH9iu/dc-bt.jpg.avif"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZCvd-HqyL3nCFbVfIaifXe6pkIDPtIwdNS4ONiuH9iu/dc-bt.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 越共中央委员、广宁市委书记、广宁市国会代表团团长管明强在会谈中发言。
 
@@ -1076,7 +1076,7 @@
 
 黑森州负责联邦、欧洲及国际事务的国务秘书卡琳·穆勒在会谈中发言。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXbsn0yD0hoPdHFwgmfS1rh57Ot-5LEbLa_z2HzMrdqygRbIX0PV2liqicwxCg4uAwA/tang-qua-hessen.jpg.avif"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXbsn0yD0hoPdHFwgmfS1rh57Ot-5LEbLa_z2HzMrdqygRbIX0PV2liqicwxCg4uAwA/tang-qua-hessen.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 越共中央委员、广宁市委书记、广宁市国会代表团团长管明强向黑森州负责联邦、欧洲及国际事务的国务秘书卡琳·穆勒赠送纪念品。
 

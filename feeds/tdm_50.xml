@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.tdm.com.mo/zh-hant/news</id>
   <title>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</title>
-  <updated>2026-12-24T16:06:00+00:00</updated>
+  <updated>2026-12-24T17:28:00+00:00</updated>
   <author>
     <name>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</name>
   </author>
@@ -10,6 +10,24 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.tdm.com.mo.ico</icon>
   <subtitle>澳廣視 TDM 新聞（澳門廣播電視股份有限公司） 自動轉載 ─ 授權：版權屬澳門廣播電視股份有限公司（TDM）及公眾</subtitle>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1276137</id>
+    <title>聖誕節將降溫 週日最低溫8℃</title>
+    <updated>2026-12-24T08:20:49.779520+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F064ca4cbe26a5f8ed5fa847da9dfc009.jpg&q=75"/>
+</p>
+<p>(澳門電台消息) 氣象局表示，一股冬季季風正影響本澳天氣，今日 (24日)平安夜氣溫介乎 16℃至 24℃；預料冬季季風補充將於聖誕節 (25日)抵達華南沿岸，氣溫下降並伴隨幾陣微雨，明晚最低溫約 13℃。
+</p>
+<p>氣象局展望週末至下週初本澳天氣寒冷及日間晴朗乾燥，週日 (27日)最低溫降至 8℃，下週中期雲量增多及有幾陣微雨。(曾雪菲 鄭家賜)<br/>
+<br/>
+音頻:氣象局氣象高級技術員勞美明講述天氣
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1276137"/>
+    <published>2026-12-24T07:50:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1276245</id>
     <title>平安夜本澳多區人流絡繹不絕</title>
@@ -138,50 +156,6 @@
     <published>2026-12-24T11:38:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1276137</id>
-    <title>聖誕節將降溫 週日最低溫8℃</title>
-    <updated>2026-12-24T08:20:49.779520+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F064ca4cbe26a5f8ed5fa847da9dfc009.jpg&q=75"/>
-</p>
-<p>(澳門電台消息) 氣象局表示，一股冬季季風正影響本澳天氣，今日 (24日)平安夜氣溫介乎 16℃至 24℃；預料冬季季風補充將於聖誕節 (25日)抵達華南沿岸，氣溫下降並伴隨幾陣微雨，明晚最低溫約 13℃。
-</p>
-<p>氣象局展望週末至下週初本澳天氣寒冷及日間晴朗乾燥，週日 (27日)最低溫降至 8℃，下週中期雲量增多及有幾陣微雨。(曾雪菲 鄭家賜)<br/>
-<br/>
-音頻:氣象局氣象高級技術員勞美明講述天氣
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1276137"/>
-    <published>2026-12-24T07:50:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1276146</id>
-    <title>中美同意延長貿易休戰期六個月</title>
-    <updated>2026-12-24T13:24:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p>
-  <p>中美雙方同意延長貿易休戰期六個月，國家商務部表示，將繼續透過中美經貿磋商機制保持溝通，共同推動雙邊經貿關係穩定發展。
-  </p>
-  <p>國家商務部公布，中美經貿團隊經磋商後，同意延長去年10月達成的《中美吉隆坡經貿磋商聯合安排》協議，貿易休戰期由明年1月10日延長至7月10日，雙方會適時公布相關消息，及將繼續透過中美經貿磋商機制保持溝通，共同推動雙邊經貿關係穩定發展。
-  </p>
-  <p>美國總統特朗普當地周三在佛羅里達州出席活動時表示，有關做法能避免局勢再升級。
-  </p>
-  <p>美國總統特朗普：“原本大家對此感到擔憂，但他們（中方）現已同意延長六個月，我們還將達成一些額外進展，讓雙方都能避免局勢再升級，這意味着關稅問題，將使我們能延續前所未有的進展，讓關鍵產業回流美國，並重新平衡我們的貿易關係。”
-  </p>
-  <p>當日早前，美國財長貝森特在社交媒體上，發布與美國貿易代表格里爾的聯合聲明亦提到有關消息，並指美方首要任務始終是美國的安全、供應鏈的韌性及經濟繁榮，美方將繼續與中方合作，建立一種能夠將更多生產活動帶回美國，同時維護國家安全的貿易關係。
-  </p>
-  <p>不過，近日美國國會兩院通過收緊晶片出口管制法案，加強限制中國取得美國先進人工智能晶片和相關製造設備，被指可能令中美兩國緊張貿易關係升溫，有關法案仍需要特朗普在今屆國會會期屆滿前簽署，才能正式生效，否則法案將於下月3日國會換屆後失效。
-  </p>
-  <p>特朗普目前仍未表明會否簽署法案，他周三向《華爾街日報》記者表示，法案可能觸發大規模貿易戰，同時憂慮會破壞中方增購美國農產品的承諾，損害美國農民利益。特朗普建議只限制向中國出售英偉達的Blackwell，以及未來的先進晶片等，其他晶片仍可出售，被外界解讀為暗示傾向否決法案。路透社報道指，中國正考慮擴大稀土出口限制範圍，甚至可能全面禁止稀土出口作為反制。
-  </p>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1276146"/>
-    <published>2026-12-24T13:24:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1276167</id>
     <title>李斌生發表聖誕文告 冀共融合作友誼延續</title>
     <updated>2026-12-24T10:21:00+00:00</updated>
@@ -198,6 +172,53 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1276167"/>
     <published>2026-12-24T10:21:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1276146</id>
+    <title>中美同意延長貿易休戰期六個月</title>
+    <updated>2026-12-24T16:24:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p>
+  <p>中美雙方同意延長貿易休戰期六個月，國家商務部表示，將繼續透過中美經貿磋商機制保持溝通，共同推動雙邊經貿關係穩定發展。
+  </p>
+  <p>國家商務部公布，中美經貿團隊經磋商後，同意延長去年10月達成的《中美吉隆坡經貿磋商聯合安排》協議，貿易休戰期由明年1月10日延長至7月10日。
+  </p>
+  <p>商務部發言人黃玲:“本次延期安排符合兩國人民期待，將為中美經貿合作與世界經濟注入更多確定性和穩定性，也充分證明雙方秉持平等、尊重和互惠的精神，通過開展對話和合作，可以建設性管控分歧，找到解決問題的辦法。中方期待與美方通過中美經貿磋商機制，繼續保持建設性溝通，推動雙邊經貿關係穩定發展。”
+  </p>
+  <p><br />
+美國總統特朗普當地周三在佛羅里達州出席活動時表示，有關做法能避免局勢再升級。
+  </p>
+  <p><br />
+美國總統特朗普：“原本大家對此感到擔憂，但他們（中方）現已同意延長六個月，我們還將達成一些額外進展，讓雙方都能避免局勢再升級，這意味着關稅問題，將使我們能延續前所未有的進展，讓關鍵產業回流美國，並重新平衡我們的貿易關係。”
+  </p>
+  <p><br />
+當日早前，美國財長貝森特在社交媒體上，發布與美國貿易代表格里爾的聯合聲明亦提到有關消息，並指美方首要任務始終是美國的安全、供應鏈的韌性及經濟繁榮，美方將繼續與中方合作，建立一種能夠將更多生產活動帶回美國，同時維護國家安全的貿易關係。
+  </p>
+  <p>不過，近日美國國會兩院通過收緊晶片出口管制法案，加強限制中國取得美國先進人工智能晶片和相關製造設備，被指可能令中美兩國緊張貿易關係升溫，有關法案仍需要特朗普在今屆國會會期屆滿前簽署，才能正式生效，否則法案將於下月3日國會換屆後失效。
+  </p>
+  <p>特朗普目前仍未表明會否簽署法案，他周三向《華爾街日報》記者表示，法案可能觸發大規模貿易戰，同時憂慮會破壞中方增購美國農產品的承諾，損害美國農民利益。特朗普建議只限制向中國出售英偉達的Blackwell，以及未來的先進晶片等，其他晶片仍可出售，被外界解讀為暗示傾向否決法案。路透社報道指，中國正考慮擴大稀土出口限制範圍，甚至可能全面禁止稀土出口作為反制。
+  </p>
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1276146"/>
+    <published>2026-12-24T16:24:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1276284</id>
+    <title>7旬翁流感重症需深切治療</title>
+    <updated>2026-12-24T17:18:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3e49f8340d35bbc657e0ed118afc958f.jpg&q=75"/>
+</p>
+<p>(澳門電台消息) 78歲有慢性病史的本澳男長者流感重症，衛生局稱，患者需呼吸機輔助治療並入住深切治療部，現時病情危重。
+</p>
+<p>當局稱，患者早前出現胸痛症狀，曾在內地就醫，上週四(17日)由內地返澳，到鏡湖醫院就醫並收入院治療，診斷甲型流感併肺炎；患者未接種本年度季節性流感疫苗，同住家人無不適。 (蔡鎮涵  梁舒婷)
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1276284"/>
+    <published>2026-12-24T17:18:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1275345</id>
@@ -217,6 +238,132 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1275345"/>
     <published>2026-12-21T15:46:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1276293</id>
+    <title>嫦娥七號、攬月一號將於明年發射</title>
+    <updated>2026-12-24T17:28:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p>
+  <p>中國明年將組織實施八次飛行任務，包括嫦娥七號、攬月一號等。
+  </p>
+  <p>中國探月工程四期的核心任務之一嫦娥七號，原定今年8月下旬在海南文昌發射，但經綜合研判，任務不滿足發射條件，不能在今年預定窗口實施。
+  </p>
+  <p>嫦娥七號由軌道器、着陸器、巡視器和飛躍器組成，任務目標是突破高精度月面軟著陸，原定前往月球南極探測環境和資源。
+  </p>
+  <p>央視報道，明年還將組織實施包括神舟二十五號、二十六號、長征十號運載火箭技術驗證飛行試驗等。
+  </p>
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1276293"/>
+    <published>2026-12-24T17:28:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1276287</id>
+    <title>NBA：湖人 110-132 金塊</title>
+    <updated>2026-12-24T17:27:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p>
+  <p>NBA，丹佛金塊作客132比110擊敗洛杉磯湖人，排在西岸第七位。
+  </p>
+  <p>黑衫的湖人帶著五連勝的強勢在主場迎戰金塊，當錫三分不錯，8射4中，不過手感不及占姆梅利火熱，三分12投8中，轟入全場最高39分，金塊全隊射入今季新高22個三分球，包括祖傑完首節壓哨這球，交出14分和10次助攻的雙雙數據，第二節更打出一波19比6的攻勢拉開，半場客隊領先71比58，換邊後湖人一度追至落後九分，但占姆梅利又發力，完成今場第二次“四分打”，湖人球星當錫第三節切入時右腿撞到前隊友八村壘膝蓋受傷，隨即退下火線，今場有24分、8次助攻，但有6次失誤，缺少主力的湖人打得相當艱辛，里夫斯硬闖得分，交出18分已經是陣中第二高，七人得分上雙的金塊，尾段最多拉開至32分優勢，結果大勝132比110，低對手五位，排在西岸第七。<br />
+  </p>
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1276287"/>
+    <published>2026-12-24T17:27:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1276290</id>
+    <title>至下午5時43.2萬人次出入境</title>
+    <updated>2026-12-24T17:27:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8888319f7bb276303fdd495c1fa20f4c.jpg&q=75"/>
+</p>
+<p>(澳門電台消息) 治安警公布，今日(24日)截至下午 5時，各口岸共錄得 43.2萬人次出入境，當中入境 24萬人次，出境 19.2萬人次。
+</p>
+<p>期內有 9.9萬人次旅客入境，主要行經關閘口岸、港珠澳大橋口岸；出境旅客則有 6.4萬人次。 (蔡鎮涵  雷翠雲)
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1276290"/>
+    <published>2026-12-24T17:27:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1276281</id>
+    <title>意見冀修法引入超時收費 防車輛佔位不充電</title>
+    <updated>2026-12-24T17:03:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F06d4b0a385f95b378712e7e2acdca57e.jpg&q=75"/>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb5f5b436b5b8bc15e23804a828884999.jpg&q=75"/>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F48eb994faedc44331456d78762c7afd1.jpg&q=75"/>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F13adcafb81184101286f9709c8775b1a.jpg&q=75"/>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F87eac9de660e6a500bb6d55a153d2af7.jpg&q=75"/>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff5f1d9a89f0edab5c5d92eb41deea6c4.jpg&q=75"/>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff0b30c73b49da0f0b05c96216b8f611b.jpg&q=75"/>
+</p>
+<p>(澳門電台消息) 有聽眾在本台時事節目《澳門講場》反映，公共停車場充電泊位被佔用，建議透過調整費用改善問題或增設更多充電泊位。
+</p>
+<p>現場所見，在宋玉生廣場停車場內，部分充電樁已亮起完成充電燈號，但車輛仍然停泊，栢威停車場亦存在相關情況。駕駛者阮先生稱，佔用情況時有發生，曾有完成充電車輛由早上停泊至下午；駕駛者施小姐稱，停車場會提醒車主完成充電後儘快駛走，她亦建議優化充電樁的充電功率以提升流轉率。
+</p>
+<p>中區社諮會副召集人曾家樺建議政府加強宣傳教育，提醒電動車駕駛者自覺將完成充電車輛駛至普通泊位，停車場營運方亦可統計不同時段各類泊位使用情況，再針對性以經濟、管理等方式改善佔用問題。
+</p>
+<p>由輕軌公司管理的媽閣交通樞紐停車場亦設有輕型汽車充電服務，並加入超時佔用費每小時 50元。立法議員梁普宇稱，充電與停車在過去分屬不同行為，並受不同制度監管，但電動車出現後讓 2者同時開展，建議探討修法等不同方法促進充電車位有效流動。 (潘幸暉  譚偉浩  雷翠雲)
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1276281"/>
+    <published>2026-12-24T17:03:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1276278</id>
+    <title>內地油價午夜起下調</title>
+    <updated>2026-12-24T16:32:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1b84a9f187fb4804d5fc888f9de44c8b.jpg&q=75"/>
+</p>
+<p>(澳門電台消息) 國家發改委表示，根據國際市場油價變化情況，午夜起國內汽、柴油價格每噸分別下調 275元和 270元人民幣，折合每升 92號汽油、 95號汽油和 0號柴油分別下調 0.22元、0.23元和 0.23元人民幣。
+</p>
+<p>國家發改委稱，上次國內成品油價格調整以來，國際市場原油價格劇烈震盪，今次調價的前 10個工作日平均價格，低於上次調價前 10個工作日。(蔡宛凌  林智文)
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1276278"/>
+    <published>2026-12-24T16:32:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1276275</id>
+    <title>塔石聖誕市集人流旺 市民旅客樂迎佳節</title>
+    <updated>2026-12-24T16:19:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0844e5da04629f07e31ce75b33ca6f13.jpg&q=75"/>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7354a7ece0d0101433578400dc6aff37.jpg&q=75"/>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F958e7e0abbfb8fb7bcb42f699c00651f.jpg&q=75"/>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5930f3eb25b4a22c0f2142aeb20cad52.jpg&q=75"/>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1f0e78443f602f27847be49ff349c9c3.jpg&q=75"/>
+</p>
+<p>(澳門電台消息) 塔石廣場舉行的聖誕市集至明年(2027 年) 1月 2日，其中在平安夜、聖誕日(24及 25日)和除夕(31日)將延長開放至凌晨 12時。現場設有精品檔、小食攤檔、遊樂設施及大型節日佈置，吸引不少市民及旅客到場感受聖誕氣氛。
+</p>
+<p>市民趙小姐專程帶小朋友到場，她認為，今年市集的攤位及美食選擇較以往豐富，遊玩設施的預約安排亦相當方便；黃小朋友表示，場內設有多間童話小屋，遊玩設施豐富，充滿聖誕氣氛；內地旅客蔡小姐認為，佈置精緻及有特色，小火車和旋轉木馬亦適合小朋友。
+</p>
+<p>第 3年擺檔的飾物商販劉小姐表示，近日天氣回暖，人流有所恢復，生意與去年相若。小食店負責人祝小姐亦推出應節特色產品，預料聖誕過後人流會再增加，又認同今年遊樂設施等有所優化。 (陳嘉信  雷翠雲)
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1276275"/>
+    <published>2026-12-24T16:19:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1276263</id>
@@ -889,141 +1036,5 @@
 </p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1276104"/>
     <published>2026-12-23T23:15:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1276107</id>
-    <title>菲律賓國會通過索托出任副總統</title>
-    <updated>2026-12-23T23:15:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p>
-  <p>菲律賓國會批准參議員索托出任副總統，接替被彈劾罷免的莎拉，任期直至2028年6月。
-  </p>
-  <p>菲律賓參眾兩院當地周三先後召開全體會議，通過由總統小馬可斯提名參議員索托擔任副總統的決議。
-  </p>
-  <p>索托之後會宣誓就職，儀式由最高法院資深大法官主持。索托將完成前副總統莎拉餘下的任期，即直至2028年6月。
-  </p>
-  <p>小馬可斯早前宣布提名時指，索托經驗豐富，了解政府機構可以如何合作服務國民。
-  </p>
-  <p>現年78歲的索托曾是電視節目主持人和演員，1988年當選首都圈奎松市副市長，從此踏入政壇，其後當選為參議院議員，並連任五屆，是菲律賓歷來任期最長的參議員。他曾在2022年大選中競選副總統，但敗給莎拉。
-  </p>
-  <p>菲律賓參議院彈劾法庭上周裁定莎拉在任期間財富來源不明、申報不實，嚴重違反憲法，宣布解除她的職務，並永久禁止她擔任公職。
-  </p>
-  <p>莎拉其後表示接受彈劾結果，但批評裁決是權力鬥爭。<br />
-  </p>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1276107"/>
-    <published>2026-12-23T23:15:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1276110</id>
-    <title>重慶原市長胡衡華涉嚴重違紀違法被“雙開”</title>
-    <updated>2026-12-23T23:15:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p>
-  <p>重慶市委原副書記、市政府原市長胡衡華嚴重違紀違法，被開除黨籍及公職，終止二十大代表資格，涉嫌犯罪問題移送檢察機關審查起訴。
-  </p>
-  <p>中央紀委國家監委通報，經調查，胡衡華政績觀扭曲錯位，嚴重背離新發展理念和高質量發展要求，盲目引進項目，私自閱看有嚴重政治問題的書籍，在幹部選拔任用工作中違規為他人謀取利益，支持縱容親屬謀取私利，搞家族式腐敗，給黨、國家和人民利益以及公共財產造成特別重大損失等。
-  </p>
-  <p>通報又指，胡衡華嚴重違反黨的政治紀律及廉潔紀律等，且在黨的十八大後不收斂、不收手，性質嚴重，影響惡劣，應予嚴肅處理。<br />
-  </p>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1276110"/>
-    <published>2026-12-23T23:15:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1276113</id>
-    <title>韓逾30所大學發起集會 抗議最高法院院長遭彈劾</title>
-    <updated>2026-12-23T23:15:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p>
-  <p>韓國超過三十間大學發起遊行集會，抗議執政共同民主黨推動國會彈劾最高法院院長，並呼籲大眾捍衛司法獨立和三權分立原則。
-  </p>
-  <p>韓國超過三十間大學周三在首爾發起大規模集會，抗議執政共同民主黨推動國會彈劾最高法院院長曹喜大。韓聯社報道，約五千名學生及市民參與，遊行路線由新村經西江大橋至國會大樓前地。
-  </p>
-  <p>報道又引述學生強調，反對彈劾並非為曹喜大個人辯護，指國會行使彈劾權是憲法和法律賦予其制衡司法機關的手段，但若因對個案審理過程和結果心存政治不滿而彈劾法官，任何作出不符合執政陣營意願判決的法官都可能面臨彈劾壓力。
-  </p>
-  <p>韓國國會本月十日表決通過彈劾曹喜大的議案。發起彈劾的共同民主黨指控曹喜大在前年十二月緊急戒嚴事件期間未能履行職責守護司法權，並在審理當時主要在野黨總統候選人李在明涉嫌違反《公職選舉法》一案時採取不尋常的審判程序。目前曹喜大已被停職，正等待憲法法院作出最終裁決。
-  </p>
-  <p>彈劾案引發全國學界廣泛關注與質疑，包括李在明的母校中央大學、釜山大學及延世大學等多間大學的學生會相繼召開大會譴責這次彈劾。
-  </p>
-  <p>共同民主黨早前表示，彈劾曹喜大是審慎考慮後的決定，但會虛心接受外界批評，並將就彈劾案與大學生進行溝通。<br />
-  </p>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1276113"/>
-    <published>2026-12-23T23:15:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1276074</id>
-    <title>俄羅斯在節日停火前夕大規模襲烏</title>
-    <updated>2026-12-24T08:20:49.779520+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb2537efcb4b77121af1182307411e05f.jpg&q=75"/>
-</p>
-<p>(澳門電台消息) 俄羅斯在節日停火前夕，對烏克蘭多地實施大規模襲擊，並擊落逾 1,000架烏方無人機。
-</p>
-<p>俄羅斯國防部稱，俄軍今日 (23日)攻擊烏方 142個區域的能源、交通基礎設施及無人機生產地點，以及對烏軍部隊等地實施打擊，期間俄方防空力量擊落 1,242架固定翼無人機，並聲稱烏軍單日損失約 1,030人。烏克蘭總統澤連斯基同日表示，俄軍自昨晚 (22日)起發起多輪襲擊，至少發射近30枚導彈，基輔、扎波羅熱等地均遭到攻擊，並造成傷亡。
-</p>
-<p>俄羅斯國防部早前宣布，自明日起 (24日)至下月 (2027年1月) 8日，將在特別軍事行動的整條交火線上停火 3次，每次持續 2天。(蔡宛凌 林智文)<br/>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1276074"/>
-    <published>2026-12-23T21:45:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1276071</id>
-    <title>粵澳與深港跨境資料驗證平台實現對接</title>
-    <updated>2026-12-24T08:20:49.779520+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0c8c0fc6a8660897104c9c1223856ea8.jpg&q=75"/>
-</p>
-<p>(澳門電台消息) 深合區金融發展局聯合相關部門指導建設的粵澳跨境資料驗證平台，與深港跨境資料驗證平台正式實現對接。標誌著大灣區構建起覆蓋“9+2”城市群的跨境數據雙向實時驗證體系，推動大灣區跨境數字基礎設施建設與規則機制銜接邁出關鍵一步。
-</p>
-<p>深合區金融發展局稱，隨著雙平台正式對接，首批跨平台資料驗證場景將陸續落地，首批應用集中聚焦跨境金融領域，粵港澳金融機構正積極開展部署，推動跨平台“南向”與“北向”雙向資料流程驗證，協助跨境客戶便捷辦理信用卡、個人貸款、企業融資授信等多元化金融服務，意味琴澳跨境金融服務的聯動範圍將進一步延伸至大灣區全域城市。
-</p>
-<p>粵澳跨境資料驗證平台自 2022年啟動以來，已接入 6家銀行數十個分支機搆，可觸達超過 2萬個銀行網點，累計對接超過 20個場景機構、落地逾 10個業務場景上線。(蔡宛凌 林智文)<br/>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1276071"/>
-    <published>2026-12-23T21:24:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1276068</id>
-    <title>肯尼亞宣布本輪伊波拉疫情結束</title>
-    <updated>2026-12-24T08:20:49.779520+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd1ab9fb0ab31215c9a54544e308b8429.jpg&q=75"/>
-</p>
-<p>(澳門電台消息) 肯尼亞衛生部宣布，連續 42天無新增埃博拉病例，本輪伊波拉疫情結束。疫情期間，肯尼亞累計報告 9例確診病例，其中 2例死亡、7例康復。
-</p>
-<p>肯尼亞衛生部長杜阿萊表示，疫情得到控制得益於各方協同努力，接下來肯尼亞將繼續在各邊境口岸保持高度戒備，防範疫情輸入風險。
-</p>
-<p>世衛駐肯尼亞代表基曼博表示，將繼續與肯尼亞政府保持密切合作，共同遏制伊波拉病毒傳播。(林智文 蔡宛凌)<br/>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1276068"/>
-    <published>2026-12-23T20:53:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1276056</id>
-    <title>內地現山寨官方火車票App 意見促嚴審把關</title>
-    <updated>2026-12-24T08:20:49.779520+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F399022410b66444beec909e9d73031eb.jpg&q=75"/>
-</p>
-<p>(澳門電台專稿) 內地近日有網民指，發現山寨版的官方火車票售票應用程序，誤導消費者。鐵路部門提示這類購票平台，存在不少安全陷阱。有意見就促請當局嚴審把關。請點擊收聽鄭婉英報道。<br/>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1276056"/>
-    <published>2026-12-23T20:30:00+00:00</published>
   </entry>
 </feed>

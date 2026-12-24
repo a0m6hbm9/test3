@@ -1226,11 +1226,11 @@ Once classes are over, the teachers gather to talk.
 
 After school, Azizah tends to chilis she grows near her home. This additional source of income is essential to provide for her family.
 
-<div align="center"><img src="https://courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_10_WEB.jpg.webp?itok=Byj37w45"></div>
+<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_10_WEB.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 Night has fallen. Soon, it will be time to make dinner for her daughters.
 
-<div align="center"><img src="https://courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_11_WEB.jpg.webp?itok=W3F-R5ot"></div>
+<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_11_WEB.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 Azizah washes rice to prepare dinner.
 

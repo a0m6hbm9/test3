@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-24T07:57:18+00:00</updated>
+  <updated>2026-12-24T09:11:03+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -13,22 +13,22 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c9m228j70d4go</id>
     <title>Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment</title>
-    <updated>2026-12-24T07:48:00+00:00</updated>
+    <updated>2026-12-24T08:44:03+00:00</updated>
     <content type="html"><![CDATA[<p>Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c9m228j70d4go"/>
     <summary>Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.</summary>
-    <published>2026-12-24T07:48:00+00:00</published>
+    <published>2026-12-24T08:44:03+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c39wwrknqlg8o</id>
     <title>Drone restrictions introduced at over 150 UK defence sites</title>
-    <updated>2026-12-24T00:00:08+00:00</updated>
+    <updated>2026-12-24T09:11:03+00:00</updated>
     <content type="html"><![CDATA[<p>The airspace restrictions follow a string of high-profile incidents at military bases in recent months.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c39wwrknqlg8o"/>
     <summary>The airspace restrictions follow a string of high-profile incidents at military bases in recent months.</summary>
-    <published>2026-12-24T00:00:08+00:00</published>
+    <published>2026-12-24T09:11:03+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm1j6e1w00pko</id>
@@ -52,7 +52,7 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c3x22ller1dno</id>
-    <title>Inside King's choice to deliver 'personal' Christmas message from Highgrove</title>
+    <title>Why the King's Christmas message is coming from Highgrove this year</title>
     <updated>2026-12-23T22:00:01+00:00</updated>
     <content type="html"><![CDATA[<p>The contents of the King's message is being kept under wraps, but the Hawkstone Farmers Choir are set to appear.
 </p>]]></content>
@@ -69,6 +69,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cxyvv777r1rdo"/>
     <summary>In a statement, the company justified its decision by claiming Ukraine had engaged in "extensive" unauthorised drone activity.</summary>
     <published>2026-12-23T23:54:02+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c63rrxpgqpnro</id>
+    <title>Medal thieves are scum of the earth, MP Carns says</title>
+    <updated>2026-12-24T08:41:20+00:00</updated>
+    <content type="html"><![CDATA[<p>Ex-armed forces minister Al Carns hopes a £50,000 reward will make the thieves "rat each other out".
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c63rrxpgqpnro"/>
+    <summary>Ex-armed forces minister Al Carns hopes a £50,000 reward will make the thieves "rat each other out".</summary>
+    <published>2026-12-24T08:41:20+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo</id>
@@ -111,16 +121,6 @@
     <published>2026-12-24T03:38:18+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cwr55m6j35r9o</id>
-    <title>US and China agree to extend trade truce by six months</title>
-    <updated>2026-12-24T04:50:47+00:00</updated>
-    <content type="html"><![CDATA[<p>The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cwr55m6j35r9o"/>
-    <summary>The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.</summary>
-    <published>2026-12-24T04:50:47+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cm1ddpgq4vn1o</id>
     <title>Farage taxes not being investigated by HMRC, Reform UK says</title>
     <updated>2026-12-24T01:50:32+00:00</updated>
@@ -142,7 +142,7 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/ck0jj8g2wd86o</id>
-    <title>Watch: Santa takes to the skies, seas and slopes around the world</title>
+    <title>Watch: Santa takes to the slopes, seas and skies around the world</title>
     <updated>2026-12-24T02:57:57+00:00</updated>
     <content type="html"><![CDATA[<p>Skiing in Maine, surfing in Florida, swimming in Rio – Santas take on the festive season right across the world, reaching communities in their own special way.
 </p>]]></content>
@@ -183,12 +183,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm1jjr0825w9o</id>
     <title>The Papers: 'A fistful of memories and 'Have more babies'</title>
-    <updated>2026-12-24T04:18:35+00:00</updated>
+    <updated>2026-12-24T08:57:45+00:00</updated>
     <content type="html"><![CDATA[<p>A majority of papers lead with tributes to Clint Eastwood, the legendary actor and director, who has died aged 96.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cm1jjr0825w9o"/>
     <summary>A majority of papers lead with tributes to Clint Eastwood, the legendary actor and director, who has died aged 96.</summary>
-    <published>2026-12-24T04:18:35+00:00</published>
+    <published>2026-12-24T08:57:45+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmx22ln4xq17o</id>
@@ -231,16 +231,6 @@
     <published>2026-12-15T15:14:24+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cv5yy3y80l40o</id>
-    <title>£50k reward offered in hunt for ex-minister's stolen medals</title>
-    <updated>2026-12-24T06:08:43+00:00</updated>
-    <content type="html"><![CDATA[<p>Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE were taken.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cv5yy3y80l40o"/>
-    <summary>Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE were taken.</summary>
-    <published>2026-12-24T06:08:43+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/ckgjj77x61neo</id>
     <title>Severe weather sweeps across US on busiest travel day before Christmas</title>
     <updated>2026-12-24T01:46:12+00:00</updated>
@@ -251,14 +241,14 @@
     <published>2026-12-24T01:46:12+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmn44v8jndqvo</id>
-    <title>South Korea's 'divorce of the century' closes as court confirms $700m settlement</title>
-    <updated>2026-12-24T03:20:17+00:00</updated>
-    <content type="html"><![CDATA[<p>The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.
+    <id>https://www.bbc.co.uk/news/articles/cwr55m6j35r9o</id>
+    <title>US and China agree to extend trade truce by six months</title>
+    <updated>2026-12-24T04:50:47+00:00</updated>
+    <content type="html"><![CDATA[<p>The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmn44v8jndqvo"/>
-    <summary>The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.</summary>
-    <published>2026-12-24T03:20:17+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cwr55m6j35r9o"/>
+    <summary>The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.</summary>
+    <published>2026-12-24T04:50:47+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm5yy3yleev6o</id>
@@ -269,6 +259,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cm5yy3yleev6o"/>
     <summary>The broadcaster says journalists working for its Persian service and their families face escalating threats.</summary>
     <published>2026-12-23T20:17:22+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmn44v8jndqvo</id>
+    <title>South Korea's 'divorce of the century' closes as court confirms $700m settlement</title>
+    <updated>2026-12-24T03:20:17+00:00</updated>
+    <content type="html"><![CDATA[<p>The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmn44v8jndqvo"/>
+    <summary>The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.</summary>
+    <published>2026-12-24T03:20:17+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c9gkk7lg03e4o</id>
@@ -359,15 +359,5 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/cmdxx9xkz5d9o"/>
     <summary>Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?</summary>
     <published>2026-12-24T07:57:18+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o</id>
-    <title>Only eight to go... Ronaldo nears historic landmark with cup final goal</title>
-    <updated>2026-12-23T19:20:34+00:00</updated>
-    <content type="html"><![CDATA[<p>Cristiano Ronaldo scores his 992nd goal to close in on 1,000 competitive goals as Al-Nassr beat Al-Ahli 3–1 in the final of the Saudi Super Cup.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o"/>
-    <summary>Cristiano Ronaldo scores his 992nd goal to close in on 1,000 competitive goals as Al-Nassr beat Al-Ahli 3–1 in the final of the Saudi Super Cup.</summary>
-    <published>2026-12-23T19:20:34+00:00</published>
   </entry>
 </feed>

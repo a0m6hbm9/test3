@@ -1,3 +1,65 @@
+### 巫统1月9日召开特大 · 就元首谕旨作政策决定
+
+*2026-12-24 16:32｜BERNAMA*
+
+巫统1月9日召开特大 · 就元首谕旨作
+
+Left and right controls
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/188cb34f9179d20096ac1f2fd54d9dcc66bc5becb7a26?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5635405ab451ca229152e60678f502705eb7bb0925b45?w=1200&ssl=1&quality=75"></div>
+
+（吉隆坡24日马新社讯）巫统将在明年1月9日召开特别代表大会，以配合国家元首的谕旨决定党的政策方向。
+
+巫统总秘书拿督阿斯拉夫今天发文告说，作为党内最高政策决策机构，该特大将探讨后续行动，以确保政治稳定、人民福祉及国家和谐持续获得维护。
+
+国家元首苏丹依布拉欣陛下今早谕令联邦政府所有部长及副部长留任，以避免政局出现不确定性，从而确保现届政府能完成本届任期。
+
+陛下是在接获首相拿督斯里安华提呈的有意辞去联邦政府职务的部长及副部长名单后，下达上述谕令。
+
+根据国家王宫发布的文告，陛下指领导层的稳定与连贯至关重要，以便政府能全力落实各项政策、推动国家发展议程，以及应对涉及人民利益的课题。
+
+国阵兼巫统主席拿督斯里阿末扎希博士在本月21日宣布，国阵和巫统撤回对团结政府的支持与对首相拿督斯里安华的信任，国阵全体正副部长同意与他一起辞官。
+
+標籤：巫统1月9日召开特大 · 就元首谕旨作政策决定、news malaysia
+
+
+---
+### 能源部：1月1日起家庭用户优先享低成本电力
+
+*2026-12-24 16:24｜BERNAMA*
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7a93c1ad791b453eef6aaeda127613e55fe01e60b9d50?w=1200&ssl=1&quality=75"></div>
+
+（布城24日马新社讯）自2027年1月1日起，马来西亚半岛的家庭电力用户将优先享有低成本发电资源，以减轻全球燃料价格波动对家庭电费的影响，从而缓解人民的生活成本压力。
+
+能源及水务转型部今天发文告说，这项措施将通过分组自动燃料调整机制（AFA）落实，以确保发电成本分摊更加公平、透明和永续。
+
+能源部指出，新机制是在现有AFA的基础上加以改善，根据4类用户的发电成本，每月进行燃料成本分摊。
+
+上述4类用户分别为第一组（T1）家庭用户、第二组（T2）低压（LV）非家庭用户、第三组（T3）中压（MV）和高压（HV）非家庭用户，以及第四组（T4）超高压（UHV）非家庭用户。
+
+“通过新架构，第一组家庭用户将优先享有低成本发电资源，而第二至第四组非家庭用户的AFA幅度，则将反映各自用户类别所分摊的发电成本。”
+
+能源部说，政府也为家庭用户设定保护上限和额外保障措施，以降低当前全球供应危机所带来的风险，相关详情将在近期公布。
+
+该部说，落实上述机制也兼顾国内业界竞争力和投资环境，并确保电力供应安全、电网系统稳定，以及成本制定的透明度，从而支持国家经济增长和发展。
+
+能源部将联同能源委员会（ST）和国家能源公司（TNB），分阶段展开宣传和说明会，确保用户了解新的调整方式，以及对各自电费账单所带来的影响。
+
+该部指出，政府也将继续密切关注全球燃料价格走势和对电力供应成本的影响，以确保人民、业界和国家经济的利益始终受到保障。
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/188cb34f9179d20096ac1f2fd54d9dcc66bc5becb7a26-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/905d26ea7c91e5fa974cd5a603a4b9066b2cc774797a7-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7c15e546f1dd8f1a955015f18e38b1736b2cc4462a7a0-medium?w=1200&ssl=1&quality=75"></div>
+
+標籤：能源部：1月1日起家庭用户优先享低成本电力、news malaysia
+
+
+---
 ### 元旦起分阶段推多层年龄验证·四大社媒账号持有人须满16岁
 
 *2026-12-24 12:16｜BERNAMA*
@@ -20,11 +82,11 @@
 
 文告强调，保障16岁以下用户的线上安全，需要政府、平台、家长、监护人及社会各界共同努力。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/188cb34f9179d20096ac1f2fd54d9dcc66bc5becb7a26-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7a93c1ad791b453eef6aaeda127613e55fe01e60b9d50-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/905d26ea7c91e5fa974cd5a603a4b9066b2cc774797a7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7c15e546f1dd8f1a955015f18e38b1736b2cc4462a7a0-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/78222ad35aa3011ed13543adcdfddebd632fb61aa14c5-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：元旦起分阶段推多层年龄验证·四大社媒账号持有人须满16岁、news malaysia
 
@@ -54,80 +116,6 @@
 
 
 ---
-### 辞职部长可进办公室收拾物品·首相署：须遵守安全管控程序
-
-*2026-12-23 18:18｜BERNAMA*
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/267bfcc1919a8bdaeade3974a1bafe815e7c5ae2d564a?w=1200&ssl=1&quality=75"></div>
-
-（布城23日马新社讯）首相署指出，辞职的正副部长获准进入各自办公室，收拾及取回个人物品，但必须遵守政府所制定的安全管控程序。
-
-首相署发文告说，有关许可是根据《政府政权更迭及行政成员更替期间资产、文件及人员管控指南》作出。
-
-“这项指南由政府首席安全官办公室（CGSO）发布，根据1972年官方机密法令及安全指令（2017年修订版）的相关条款制定。
-
-“因此，此事必须与各自部门的行政单位协调，并严格按照既定的安全管控程序执行。”
-
-文告指出，这项举措旨在确保政府利益始终得到保障，尤其是官方文件、政府资产及机密信息的安全，同时兼顾前行政成员取回个人物品的安排。
-
-“政府始终致力确保每一项行政成员更替程序有序、透明且审慎地进行，并严格遵循现行的政府安全条例与程序。”
-
-昨日有消息声称，已辞职的正副部长尚未获得进入各自办公室整理个人物品的权限。
-
-標籤：辞职部长可进办公室收拾物品·首相署：须遵守安全管控程序、news malaysia
-
-
----
-### 卡立诺丁明日提呈辞职信·辞去防长职及拒副揆献议
-
-*2026-12-24 09:50｜BERNAMA*
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/aa370cdef296b7ce00e3eeb1fbab8a9f6b2b830deb816?w=1200&ssl=1&quality=75"></div>
-
-（吉隆坡23日马新社讯）国防部长拿督斯里卡立诺丁指出，他明日将向首相拿督斯里安华提交辞职信，以遵从巫统最高理事会周一议决退出团结政府的决定。
-
-“作为党的一分子，如果我的政党退出政府，而我继续留在政府内，显然无法有效地发挥作用。因此，我别无选择，只能遵循党的决定。因为没有政党的支持，我认为我们无法为政府贡献力量及稳定。”
-
-他今日在国防部大厦举行的国防部长特别见面会后，在记者会上这么说。
-
-卡立诺丁提到，这项决定也意味着他无法接受所献议的副首相职，因为这不符合国阵退出政府的立场。
-
-他说，首相上周曾数次联系他，商讨有关委任事宜，但他要求此事必须先与巫统主席拿督斯里阿末扎希讨论。
-
-针对安华指部分国阵部长已向国家元首苏丹依布拉欣陛下表明愿意继续为政府服务，卡立诺丁表明尊重其声明，但仍会提交辞职信。
-
-他说，自己不清楚其他国阵部长的立场，并促请媒体直接向他们了解。
-
-“重点是，我们响应党的指示，向首相提呈辞职信。接下来会发生什么就有待观察。目前局势还不明朗。”
-
-另一方面，卡立诺丁指出，我国有望全额收回此前为采购海军打击导弹（NSM）系统而支付给一家挪威公司的款项，目前双方谈判已进入最后阶段。
-
-他说，已与相关公司达成基本共识，只剩一两项事项有待解决，之后便可敲定协议文件。
-
-“通过谈判，我们已确保至少能取回此前已支付的所有款项。我相信协议签署后，我们不会蒙受损失，能够取回所有已支付的款项。”
-
-他说，待协议文件敲定后，可能由接任国防部长者公布有关协议。
-
-据此前报道，挪威政府以保护国家安全为由，撤销向马来西亚出口NSM反舰导弹及其发射系统的许可证。
-
-根据康斯伯格防务与航天公司（KDA）网站资料，大马皇家海军与KDA于2018年4月签署NSM采购合约，合约价值1亿2400万欧元（约5亿7190万令吉），旨在为马来西亚6艘新型濒海战斗舰（LCS）配备该型导弹。
-
-他说，政府此前已宣布采购土耳其Roketsan公司生产的导弹，以取代NSM，目前谈判重点是加快向大马皇家海军交付导弹。
-
-他提到，我国已要求优先供应目前为土耳其海军生产的导弹，让我国可在约一年内接收导弹，而非原定的36个月。
-
-他指出，这项采购将完善LCS的舰对舰作战能力，同时满足此前提出的相关能力需求。
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/905d26ea7c91e5fa974cd5a603a4b9066b2cc774797a7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7c15e546f1dd8f1a955015f18e38b1736b2cc4462a7a0-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/78222ad35aa3011ed13543adcdfddebd632fb61aa14c5-medium?w=1200&ssl=1&quality=75"></div>
-
-標籤：卡立诺丁明日提呈辞职信·辞去防长职及拒副揆献议、news malaysia
-
-
----
 ### 东铁通车带动丹州乘客潮·内贸部促食肆遵价格规定
 
 *2026-12-24 15:19｜BERNAMA*
@@ -154,11 +142,11 @@
 
 圣诞节主题慈悯促销活动于本月15日至24日举行，而从本月4日持续至2027年1月10日的开学慈悯促销活动，则获得39家霸市参与，以协助家长为孩子做好开学准备。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/188cb34f9179d20096ac1f2fd54d9dcc66bc5becb7a26-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7a93c1ad791b453eef6aaeda127613e55fe01e60b9d50-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7c15e546f1dd8f1a955015f18e38b1736b2cc4462a7a0-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/78222ad35aa3011ed13543adcdfddebd632fb61aa14c5-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/07deec993b917e48820d0d41d4dacb476b2cc79216594-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：东铁通车带动丹州乘客潮·内贸部促食肆遵价格规定、news malaysia
 
@@ -230,11 +218,11 @@
 
 法庭择定此案于2027年1月21日重新过堂。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/188cb34f9179d20096ac1f2fd54d9dcc66bc5becb7a26-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7a93c1ad791b453eef6aaeda127613e55fe01e60b9d50-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/905d26ea7c91e5fa974cd5a603a4b9066b2cc774797a7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7c15e546f1dd8f1a955015f18e38b1736b2cc4462a7a0-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/78222ad35aa3011ed13543adcdfddebd632fb61aa14c5-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：苏海利停职属纪律行政措施·警察总长：非被惩认定犯错、news malaysia
 
@@ -264,11 +252,11 @@
 
 专员强调，保护个人资料是维护个人权益及加强对国家数码生态系统信任的重要一环。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/188cb34f9179d20096ac1f2fd54d9dcc66bc5becb7a26-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7a93c1ad791b453eef6aaeda127613e55fe01e60b9d50-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/905d26ea7c91e5fa974cd5a603a4b9066b2cc774797a7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7c15e546f1dd8f1a955015f18e38b1736b2cc4462a7a0-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/78222ad35aa3011ed13543adcdfddebd632fb61aa14c5-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：国家网安威胁升至警戒级·公众受促防诈骗身份盗用、news malaysia
 
@@ -310,11 +298,11 @@
 
 此前，这两名警员的代表律师卡马希山说，随着苏海利于10月21日在刑事法典第323条文（蓄意伤人）之下被控，他们入禀民事诉讼。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/188cb34f9179d20096ac1f2fd54d9dcc66bc5becb7a26-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7a93c1ad791b453eef6aaeda127613e55fe01e60b9d50-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/905d26ea7c91e5fa974cd5a603a4b9066b2cc774797a7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7c15e546f1dd8f1a955015f18e38b1736b2cc4462a7a0-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/78222ad35aa3011ed13543adcdfddebd632fb61aa14c5-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：苏海利民事诉讼案：地庭2月12日审裁两项申请、news malaysia
 
@@ -342,7 +330,7 @@
 
 *2026-12-23 18:39｜BERNAMA*
 
-<div align="center"><img src="https://web14.bernama.com/storage/photos/aa1ae3877972baaa923e7cfe9ff404d26b2ba4d736744"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/aa1ae3877972baaa923e7cfe9ff404d26b2ba4d736744?w=1200&ssl=1&quality=75"></div>
 
 （布城23日马新社讯）反贪污委员会和大马半岛森林局（JPSM）在情报及执法方面加强战略合作，以遏制国家森林资源管理中的纰漏和贪污现象。
 
@@ -362,11 +350,11 @@
 
 文告提到，相关综合合作是战略举措，以加强堵住发生贪污的空间和机会，尤其是在收益管理及维护国家森林资源永续方面。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/188cb34f9179d20096ac1f2fd54d9dcc66bc5becb7a26-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7a93c1ad791b453eef6aaeda127613e55fe01e60b9d50-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/905d26ea7c91e5fa974cd5a603a4b9066b2cc774797a7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7c15e546f1dd8f1a955015f18e38b1736b2cc4462a7a0-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/78222ad35aa3011ed13543adcdfddebd632fb61aa14c5-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：反贪会与半岛森林局加强合作 · 遏制森林资源管理纰漏和贪污、news malaysia
 
@@ -420,11 +408,11 @@
 
 安华说，马来西亚作为一个拥有主权、独立、坚持原则及具尊严的国家，将不断充满信心地阔步前行，并持续扮演积极角色，为世界塑造一个更公正和更具人道精神的未来。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/188cb34f9179d20096ac1f2fd54d9dcc66bc5becb7a26-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7a93c1ad791b453eef6aaeda127613e55fe01e60b9d50-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/905d26ea7c91e5fa974cd5a603a4b9066b2cc774797a7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7c15e546f1dd8f1a955015f18e38b1736b2cc4462a7a0-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/78222ad35aa3011ed13543adcdfddebd632fb61aa14c5-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：安华回顾2026年外交成果 · 大马在国际舞台发挥作用、news malaysia
 
@@ -466,11 +454,11 @@
 
 较早前，所有被告在抵达法庭范围及庭讯期间，均受到警方的严密控制。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/188cb34f9179d20096ac1f2fd54d9dcc66bc5becb7a26-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7a93c1ad791b453eef6aaeda127613e55fe01e60b9d50-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/905d26ea7c91e5fa974cd5a603a4b9066b2cc774797a7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7c15e546f1dd8f1a955015f18e38b1736b2cc4462a7a0-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/78222ad35aa3011ed13543adcdfddebd632fb61aa14c5-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：7菲籍男子被控持械非法入境·待传通译员认罪与否明揭晓、news malaysia
 
@@ -520,11 +508,11 @@
 
 苏尤迪说，涉案警员已被安置在特别拘留所等待纪律程序；两个集团的嫌犯则根据印尼毒品法令，面对包括死刑或终身监禁在内的刑罚，另外也可能被控洗黑钱罪名。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/188cb34f9179d20096ac1f2fd54d9dcc66bc5becb7a26-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7a93c1ad791b453eef6aaeda127613e55fe01e60b9d50-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/905d26ea7c91e5fa974cd5a603a4b9066b2cc774797a7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7c15e546f1dd8f1a955015f18e38b1736b2cc4462a7a0-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/78222ad35aa3011ed13543adcdfddebd632fb61aa14c5-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：印尼警方捣毁两大贩毒集团 · 大马男涉向东爪哇供应冰毒、news malaysia
 
@@ -602,11 +590,11 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 “凭借25年的特百惠业务经验，以及连续13年创下大马最高销售额的纪录，我有信心，这项新商业模式将为各方创造更多机会。”
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/188cb34f9179d20096ac1f2fd54d9dcc66bc5becb7a26-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7a93c1ad791b453eef6aaeda127613e55fe01e60b9d50-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/905d26ea7c91e5fa974cd5a603a4b9066b2cc774797a7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7c15e546f1dd8f1a955015f18e38b1736b2cc4462a7a0-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/78222ad35aa3011ed13543adcdfddebd632fb61aa14c5-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：特百惠委任唯一经销商续留大马市场、news malaysia
 
@@ -642,53 +630,37 @@ HKC 是一家显示技术公司，专注于显示器及其他显示产品的研�
 
 SOURCE: HKC Corporation Limited
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/188cb34f9179d20096ac1f2fd54d9dcc66bc5becb7a26-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7a93c1ad791b453eef6aaeda127613e55fe01e60b9d50-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/905d26ea7c91e5fa974cd5a603a4b9066b2cc774797a7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7c15e546f1dd8f1a955015f18e38b1736b2cc4462a7a0-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/78222ad35aa3011ed13543adcdfddebd632fb61aa14c5-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：HKC、news malaysia
 
 
 ---
-### PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”，树立移动交易新标杆
+### 辞职部长可进办公室收拾物品·首相署：须遵守安全管控程序
 
-*2026-12-23 16:26｜BERNAMA*
+*2026-12-23 18:18｜BERNAMA*
 
-PU Prime 荣获 2026 年 Myfxbook“最佳移动
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/267bfcc1919a8bdaeade3974a1bafe815e7c5ae2d564a?w=1200&ssl=1&quality=75"></div>
 
-毛里求斯埃本, Dec 23 (Bernama) -- 在分秒必争的市场中，交易者需要的不仅仅是进入金融市场的渠道， 更需要清晰的信息、充分的掌控力，以及一个能够跟上自身交易节奏的平台。 正是秉持这一理念，全球差价合约 (CFD) 经纪商 PU Prime 在 2026 年 Myfxbook 大奖中获评“最佳移动交易应用奖”，标志着其在持续打造更清晰、更直观交易体验的道路上迈出了重要一步。 数月前，PU Prime 于 2026 年 9 月推出了经过全面改版的旗舰移动交易应用，以践行其品牌倡议 “A Clearer Way to Trade”（更清晰的交易方式） 。
+（布城23日马新社讯）首相署指出，辞职的正副部长获准进入各自办公室，收拾及取回个人物品，但必须遵守政府所制定的安全管控程序。
 
-Myfxbook 是成熟的在线交易分析与社区平台，截至 2026 年 8 月，其全球活跃用户已超过 500 万。 此次获奖让 PU Prime 的移动交易体验在国际交易社区中备受瞩目。 随着移动设备日益成为日常交易不可或缺的一部分，交易者对交易平台的期望也在不断变化。 具有竞争力的定价和高效的交易执行依然至关重要，但交易者能否便捷地获取信息、了解市场情况并管理自己的持仓，也变得同样重要。
+首相署发文告说，有关许可是根据《政府政权更迭及行政成员更替期间资产、文件及人员管控指南》作出。
 
-认识到这一趋势后，PU Prime 在着手改版应用时提出了一个核心问题：如何在不增加不必要复杂性的前提下，改善交易体验？
+“这项指南由政府首席安全官办公室（CGSO）发布，根据1972年官方机密法令及安全指令（2017年修订版）的相关条款制定。
 
-PU Prime 并非只是为应用换个外观，而是着重重新思考交易者与平台的交互方式。 改版后的应用在更直观的界面中，整合了跟单交易 (Copy Trading)、持仓管理 (Position Management) 和整合式市场资讯等核心功能，旨在减少交易全程中的操作摩擦。 PU Prime 提供涵盖 1,000 多种交易工具的多资产产品，应用下载量超过 4,000 万次。重新设计的移动应用为交易者提供了更简便的账户与持仓管理方式。
+“因此，此事必须与各自部门的行政单位协调，并严格按照既定的安全管控程序执行。”
 
-Myfxbook 大奖依据经核实的交易者评价、真实交易账户数据、整体客户体验，以及 Myfxbook 专家小组的评估，对经纪商进行评选。 对 PU Prime 而言，此次获奖不仅是一项行业荣誉， 更体现了围绕交易者需求开展技术研发的重要性——真正有意义的改进超出视觉设计的范畴，延伸至日常交易体验。
+文告指出，这项举措旨在确保政府利益始终得到保障，尤其是官方文件、政府资产及机密信息的安全，同时兼顾前行政成员取回个人物品的安排。
 
-“我们认为，对交易者而言，一款交易应用的真正价值体现在日常使用的点滴之中，无论是查看持仓、跟踪市场动态，还是判断是否需要采取行动，” PU Prime 董事总经理 Daniel Bruce 表示， “在着手设计用户界面和用户体验之前，我们首先明确了需要改进的环节，并重点考虑如何让交易者的交易体验更加直观、流畅。”
+“政府始终致力确保每一项行政成员更替程序有序、透明且审慎地进行，并严格遵循现行的政府安全条例与程序。”
 
-更清晰的前行之路 迈入 2027 年之际，这一奖项并非 PU Prime 努力的终点，而是朝着简化交易体验这一更宏大目标迈出的又一步。 PU Prime 将持续的技术创新与以用户为中心的优化作为发展战略的核心，始终致力于构建一个能够与现代交易者需求同步演进的交易生态系统。
+昨日有消息声称，已辞职的正副部长尚未获得进入各自办公室整理个人物品的权限。
 
-因为在日益复杂的金融世界中，更好的交易体验并不一定意味着更多功能， 而是让交易者更容易获取真正重要的信息和功能。 这正是 PU Prime 对 “A Clearer Way to Trade”（更清晰的交易方式） 的愿景。
-
-PU Prime 成立于 2015 年，是全球领先的金融科技公司，也是值得信赖的 差价合约经纪商 。 目前，公司提供的受监管金融产品涵盖外汇、大宗商品、指数、股票和债券。 PU Prime 业务遍及 100 多个国家和地区，应用下载量超过 4,000 万次；公司提供创新的交易平台和整合式跟单交易功能，助力全球交易者满怀信心地实现财务成功。
-
-本公告所附照片可通过以下链接获取： http://www.globenewswire.com/NewsRoom/AttachmentNg/68ce6a09-a442-49d5-91ae-57638393907d
-
-SOURCE: Pacific Union Seychelles Limited
-
-DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article.
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/905d26ea7c91e5fa974cd5a603a4b9066b2cc774797a7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7c15e546f1dd8f1a955015f18e38b1736b2cc4462a7a0-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/78222ad35aa3011ed13543adcdfddebd632fb61aa14c5-medium?w=1200&ssl=1&quality=75"></div>
-
-標籤：PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”、树立移动交易新标杆、news malaysia
+標籤：辞职部长可进办公室收拾物品·首相署：须遵守安全管控程序、news malaysia
 
 
 ---
@@ -732,11 +704,11 @@ DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacemen
 
 他说，有关法案的修正本质上属于行政与执法层面的调整，并非推介新税或提高税率。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/188cb34f9179d20096ac1f2fd54d9dcc66bc5becb7a26-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7a93c1ad791b453eef6aaeda127613e55fe01e60b9d50-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/905d26ea7c91e5fa974cd5a603a4b9066b2cc774797a7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7c15e546f1dd8f1a955015f18e38b1736b2cc4462a7a0-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/78222ad35aa3011ed13543adcdfddebd632fb61aa14c5-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：逾213亿令吉多缴税款已退还 · 允商家更新电子发票资料免罚、news malaysia
 
@@ -782,11 +754,11 @@ DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacemen
 
 政府也将加强债务管理，以及对负债和财政风险的监督，以提升国家财政韧性。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/188cb34f9179d20096ac1f2fd54d9dcc66bc5becb7a26-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7a93c1ad791b453eef6aaeda127613e55fe01e60b9d50-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/905d26ea7c91e5fa974cd5a603a4b9066b2cc774797a7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7c15e546f1dd8f1a955015f18e38b1736b2cc4462a7a0-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/78222ad35aa3011ed13543adcdfddebd632fb61aa14c5-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：石油收入占比降至15% · 财政逐步摆脱油价牵动、news malaysia
 
@@ -840,11 +812,11 @@ DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacemen
 
 其他重点包括本地成分要求，确保更多中小微企业参与大型计划；简化中小微企业融资、放宽融资条件和提供更多元化的融资选项，以及增强本地经济韧性，提高国内生产能力并减少对外国企业的依赖。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/188cb34f9179d20096ac1f2fd54d9dcc66bc5becb7a26-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7a93c1ad791b453eef6aaeda127613e55fe01e60b9d50-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/905d26ea7c91e5fa974cd5a603a4b9066b2cc774797a7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7c15e546f1dd8f1a955015f18e38b1736b2cc4462a7a0-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/78222ad35aa3011ed13543adcdfddebd632fb61aa14c5-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：强化中小微企业生态系统·企合部扩大融资市场准入、news malaysia
 
@@ -880,11 +852,11 @@ DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacemen
 
 “在槟城，DNB已设立447个5G基站，人口密集区覆盖率达91.9%；U Mobile则已完成411个基站的升级，覆盖率达99.6%。”
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/188cb34f9179d20096ac1f2fd54d9dcc66bc5becb7a26-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7a93c1ad791b453eef6aaeda127613e55fe01e60b9d50-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/905d26ea7c91e5fa974cd5a603a4b9066b2cc774797a7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7c15e546f1dd8f1a955015f18e38b1736b2cc4462a7a0-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/78222ad35aa3011ed13543adcdfddebd632fb61aa14c5-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：推槟城港口私人5G试点计划 · 张念群冀扩大工业领域应用【视频】、news malaysia
 
@@ -916,11 +888,11 @@ DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacemen
 
 不过，他说，若有需要进一步关注的具体诉求，可在今日的大会上提出，以便带到明日的公共服务局委员会会议上讨论。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/188cb34f9179d20096ac1f2fd54d9dcc66bc5becb7a26-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7a93c1ad791b453eef6aaeda127613e55fe01e60b9d50-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/905d26ea7c91e5fa974cd5a603a4b9066b2cc774797a7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7c15e546f1dd8f1a955015f18e38b1736b2cc4462a7a0-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/78222ad35aa3011ed13543adcdfddebd632fb61aa14c5-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：安华：年拨10亿仍不足应付债务 · 联土局完整报告料明年初呈内阁、news malaysia
 
@@ -966,11 +938,11 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 “研究的成功不能单凭专利、原型或已完成项目的数量来衡量。真正的成功在于科技获得实际应用，为人民生活带来正面改变、提升工业竞争力，以及建设国家能力。”
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/188cb34f9179d20096ac1f2fd54d9dcc66bc5becb7a26-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7a93c1ad791b453eef6aaeda127613e55fe01e60b9d50-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/905d26ea7c91e5fa974cd5a603a4b9066b2cc774797a7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7c15e546f1dd8f1a955015f18e38b1736b2cc4462a7a0-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/78222ad35aa3011ed13543adcdfddebd632fb61aa14c5-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：MIMOS研发转为市场导向 · 科技创新须解决实际问题、news malaysia
 
@@ -1004,11 +976,11 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 它指出，期限届满后仍有意委任税务代理的纳税人，须按照规定的程序，通过MyTax网站重新办理委任。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/188cb34f9179d20096ac1f2fd54d9dcc66bc5becb7a26-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7a93c1ad791b453eef6aaeda127613e55fe01e60b9d50-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/905d26ea7c91e5fa974cd5a603a4b9066b2cc774797a7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7c15e546f1dd8f1a955015f18e38b1736b2cc4462a7a0-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/78222ad35aa3011ed13543adcdfddebd632fb61aa14c5-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：税收局：停用纸本CP55表格·明年7月起MyTax委税务代理、news malaysia
 
@@ -1076,11 +1048,11 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 这是拉赫蒙第3次访马，他于2003年来马展开工作访问，并于2014年进行国事访问。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/188cb34f9179d20096ac1f2fd54d9dcc66bc5becb7a26-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7a93c1ad791b453eef6aaeda127613e55fe01e60b9d50-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/905d26ea7c91e5fa974cd5a603a4b9066b2cc774797a7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7c15e546f1dd8f1a955015f18e38b1736b2cc4462a7a0-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/78222ad35aa3011ed13543adcdfddebd632fb61aa14c5-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：拉赫蒙结束访问离马、news malaysia
 
@@ -1122,11 +1094,11 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 此外，安华赞赏拉赫蒙的领导能力和丰富经验，带领塔吉克迈向和平与经济发展，并促进贸易和投资，并向在场的拉赫蒙保证，大马将继续加强与该国的友好关系与合作。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/188cb34f9179d20096ac1f2fd54d9dcc66bc5becb7a26-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7a93c1ad791b453eef6aaeda127613e55fe01e60b9d50-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/905d26ea7c91e5fa974cd5a603a4b9066b2cc774797a7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7c15e546f1dd8f1a955015f18e38b1736b2cc4462a7a0-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/78222ad35aa3011ed13543adcdfddebd632fb61aa14c5-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：安华：大马支持塔吉克提议·参与工业园及贸易物流枢纽、news malaysia
 
@@ -1154,11 +1126,11 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 “让我们把握这个难得的机会，拉赫蒙总统在前苏联、中亚地区乃至塔吉克斯坦都拥有卓越的资历和丰富的经验。我们应借此机会分享他的经验，携手为穆斯林世界和国际社会做出贡献。”
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/188cb34f9179d20096ac1f2fd54d9dcc66bc5becb7a26-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7a93c1ad791b453eef6aaeda127613e55fe01e60b9d50-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/905d26ea7c91e5fa974cd5a603a4b9066b2cc774797a7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7c15e546f1dd8f1a955015f18e38b1736b2cc4462a7a0-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/78222ad35aa3011ed13543adcdfddebd632fb61aa14c5-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：马塔加强穆斯林世界合作 · 安华：齐推动阿富汗和平【视频】、news malaysia
 
@@ -1196,13 +1168,53 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 出席者包括外交部长拿督斯里莫哈末哈山、投资、贸易及工业部长拿督斯里佐哈里阿都干尼，以及经济部长阿克玛纳斯鲁拉。
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/188cb34f9179d20096ac1f2fd54d9dcc66bc5becb7a26-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7a93c1ad791b453eef6aaeda127613e55fe01e60b9d50-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/905d26ea7c91e5fa974cd5a603a4b9066b2cc774797a7-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7c15e546f1dd8f1a955015f18e38b1736b2cc4462a7a0-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/78222ad35aa3011ed13543adcdfddebd632fb61aa14c5-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：安华应拉赫蒙邀请明年出访 · 成大马首位首相官访塔吉克、news malaysia
+
+
+---
+### PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”，树立移动交易新标杆
+
+*2026-12-23 16:26｜BERNAMA*
+
+PU Prime 荣获 2026 年 Myfxbook“最佳移动
+
+毛里求斯埃本, Dec 23 (Bernama) -- 在分秒必争的市场中，交易者需要的不仅仅是进入金融市场的渠道， 更需要清晰的信息、充分的掌控力，以及一个能够跟上自身交易节奏的平台。 正是秉持这一理念，全球差价合约 (CFD) 经纪商 PU Prime 在 2026 年 Myfxbook 大奖中获评“最佳移动交易应用奖”，标志着其在持续打造更清晰、更直观交易体验的道路上迈出了重要一步。 数月前，PU Prime 于 2026 年 9 月推出了经过全面改版的旗舰移动交易应用，以践行其品牌倡议 “A Clearer Way to Trade”（更清晰的交易方式） 。
+
+Myfxbook 是成熟的在线交易分析与社区平台，截至 2026 年 8 月，其全球活跃用户已超过 500 万。 此次获奖让 PU Prime 的移动交易体验在国际交易社区中备受瞩目。 随着移动设备日益成为日常交易不可或缺的一部分，交易者对交易平台的期望也在不断变化。 具有竞争力的定价和高效的交易执行依然至关重要，但交易者能否便捷地获取信息、了解市场情况并管理自己的持仓，也变得同样重要。
+
+认识到这一趋势后，PU Prime 在着手改版应用时提出了一个核心问题：如何在不增加不必要复杂性的前提下，改善交易体验？
+
+PU Prime 并非只是为应用换个外观，而是着重重新思考交易者与平台的交互方式。 改版后的应用在更直观的界面中，整合了跟单交易 (Copy Trading)、持仓管理 (Position Management) 和整合式市场资讯等核心功能，旨在减少交易全程中的操作摩擦。 PU Prime 提供涵盖 1,000 多种交易工具的多资产产品，应用下载量超过 4,000 万次。重新设计的移动应用为交易者提供了更简便的账户与持仓管理方式。
+
+Myfxbook 大奖依据经核实的交易者评价、真实交易账户数据、整体客户体验，以及 Myfxbook 专家小组的评估，对经纪商进行评选。 对 PU Prime 而言，此次获奖不仅是一项行业荣誉， 更体现了围绕交易者需求开展技术研发的重要性——真正有意义的改进超出视觉设计的范畴，延伸至日常交易体验。
+
+“我们认为，对交易者而言，一款交易应用的真正价值体现在日常使用的点滴之中，无论是查看持仓、跟踪市场动态，还是判断是否需要采取行动，” PU Prime 董事总经理 Daniel Bruce 表示， “在着手设计用户界面和用户体验之前，我们首先明确了需要改进的环节，并重点考虑如何让交易者的交易体验更加直观、流畅。”
+
+更清晰的前行之路 迈入 2027 年之际，这一奖项并非 PU Prime 努力的终点，而是朝着简化交易体验这一更宏大目标迈出的又一步。 PU Prime 将持续的技术创新与以用户为中心的优化作为发展战略的核心，始终致力于构建一个能够与现代交易者需求同步演进的交易生态系统。
+
+因为在日益复杂的金融世界中，更好的交易体验并不一定意味着更多功能， 而是让交易者更容易获取真正重要的信息和功能。 这正是 PU Prime 对 “A Clearer Way to Trade”（更清晰的交易方式） 的愿景。
+
+PU Prime 成立于 2015 年，是全球领先的金融科技公司，也是值得信赖的 差价合约经纪商 。 目前，公司提供的受监管金融产品涵盖外汇、大宗商品、指数、股票和债券。 PU Prime 业务遍及 100 多个国家和地区，应用下载量超过 4,000 万次；公司提供创新的交易平台和整合式跟单交易功能，助力全球交易者满怀信心地实现财务成功。
+
+本公告所附照片可通过以下链接获取： http://www.globenewswire.com/NewsRoom/AttachmentNg/68ce6a09-a442-49d5-91ae-57638393907d
+
+SOURCE: Pacific Union Seychelles Limited
+
+DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article.
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/188cb34f9179d20096ac1f2fd54d9dcc66bc5becb7a26-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7a93c1ad791b453eef6aaeda127613e55fe01e60b9d50-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/905d26ea7c91e5fa974cd5a603a4b9066b2cc774797a7-medium?w=1200&ssl=1&quality=75"></div>
+
+標籤：PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”、树立移动交易新标杆、news malaysia
 
 
 ---
@@ -1240,11 +1252,11 @@ YYForce Inc. (NASDAQ: YFOR) 是一家 AI 赋能的劳动力解决方案与综合
 
 SOURCE: YYForce Inc.
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/188cb34f9179d20096ac1f2fd54d9dcc66bc5becb7a26-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7a93c1ad791b453eef6aaeda127613e55fe01e60b9d50-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/905d26ea7c91e5fa974cd5a603a4b9066b2cc774797a7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7c15e546f1dd8f1a955015f18e38b1736b2cc4462a7a0-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/78222ad35aa3011ed13543adcdfddebd632fb61aa14c5-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：全面加速集团 AI 转型、news malaysia
 
@@ -1300,11 +1312,11 @@ Parabilis Medicines (Nasdaq: PBLS) 是一家临床阶段生物制药公司，致
 
 SOURCE: Parabilis Medicines, Inc.
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/188cb34f9179d20096ac1f2fd54d9dcc66bc5becb7a26-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7a93c1ad791b453eef6aaeda127613e55fe01e60b9d50-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/905d26ea7c91e5fa974cd5a603a4b9066b2cc774797a7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7c15e546f1dd8f1a955015f18e38b1736b2cc4462a7a0-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/78222ad35aa3011ed13543adcdfddebd632fb61aa14c5-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：news malaysia
 
@@ -1328,11 +1340,11 @@ YYForce (NASDAQ：YFOR) 在新加坡推出 AI 无
 
 FacadeVision AI 的推出，正值新加坡对自动化建筑维护和清洁能源运维的结构性需求不断增长之际：
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/188cb34f9179d20096ac1f2fd54d9dcc66bc5becb7a26-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7a93c1ad791b453eef6aaeda127613e55fe01e60b9d50-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/905d26ea7c91e5fa974cd5a603a4b9066b2cc774797a7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7c15e546f1dd8f1a955015f18e38b1736b2cc4462a7a0-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/78222ad35aa3011ed13543adcdfddebd632fb61aa14c5-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：news malaysia
 
@@ -1390,11 +1402,11 @@ SOURCE: GTC Global Trade Capital Co. Limited
 
 DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article.
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/188cb34f9179d20096ac1f2fd54d9dcc66bc5becb7a26-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7a93c1ad791b453eef6aaeda127613e55fe01e60b9d50-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/905d26ea7c91e5fa974cd5a603a4b9066b2cc774797a7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7c15e546f1dd8f1a955015f18e38b1736b2cc4462a7a0-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/78222ad35aa3011ed13543adcdfddebd632fb61aa14c5-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：表彰年度成就、news malaysia
 
@@ -1414,11 +1426,11 @@ AWING 深耕越南十年后战略焕新，推出
 
 AWING 的生态体系由四大商业解决方案构成：
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/188cb34f9179d20096ac1f2fd54d9dcc66bc5becb7a26-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7a93c1ad791b453eef6aaeda127613e55fe01e60b9d50-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/905d26ea7c91e5fa974cd5a603a4b9066b2cc774797a7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7c15e546f1dd8f1a955015f18e38b1736b2cc4462a7a0-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/78222ad35aa3011ed13543adcdfddebd632fb61aa14c5-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：AWING 深耕越南十年后战略焕新、推出六大解决方案生态体系、驱动业务增长、news malaysia
 
@@ -1450,10 +1462,10 @@ Henley & Partners 拉丁美洲董事总经理 Michel Soler 提到，布宜诺斯
 
 SOURCE: HENLEY & PARTNERS GROUP HOLDINGS LTD
 
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/188cb34f9179d20096ac1f2fd54d9dcc66bc5becb7a26-medium?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7a93c1ad791b453eef6aaeda127613e55fe01e60b9d50-medium?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/905d26ea7c91e5fa974cd5a603a4b9066b2cc774797a7-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7c15e546f1dd8f1a955015f18e38b1736b2cc4462a7a0-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/78222ad35aa3011ed13543adcdfddebd632fb61aa14c5-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：国际关注度大幅攀升、昭示阿根廷新机遇、news malaysia

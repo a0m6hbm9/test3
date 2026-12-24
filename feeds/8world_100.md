@@ -2,6 +2,12 @@
 
 *2026-12-24 16:09｜8world*
 
+摘要：[x] 简体 繁体
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_160905.png%3Fitok%3D5bExZjCj&q=75"></div><p align="center"><em>美国军方基地。（图：路透社）</em></p>
 
 美国军方宣布在古巴附近举行军事演习，引发当地民众对军事冲突的担忧。联合国呼吁双方通过和平方式解决分歧，遵守国际法。

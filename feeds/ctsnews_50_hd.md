@@ -1,66 +1,174 @@
-### 林煒西裝照震撼萬人！帥到遭判「AI內容」　本人急喊：自己拍的 - 娛樂
+### 又是詐騙！傳士林官邸鬱金香展招工　北市公園處駁：無此事 - 生活
 
-*2026-12-24 15:53｜華視新聞網*
+*2026-12-24 17:33｜華視新聞網*
 
-林煒西裝照震撼萬人！帥到遭判「AI內容」 本人急喊：自己拍的
+又是詐騙！傳士林官邸鬱金香展招工 北市公園處駁：無此事
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/2c/6c/9e/27/2c6c9e272c4a120a22c99a14f444bce1.webp"></div><p align="center"><em>圖/翻攝林煒threads</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/55/05/21/1d/5505211d69995961ab1d6d257c190775.webp"></div><p align="center"><em>示意圖／資料照</em></p>
 
-資深男星林煒曾是「花系列」電視劇男神，日前因早期樣貌被翻出，還獲封「上古許光漢」稱號，如今令人驚豔的凍齡外貌，居然還被判定為「AI內容」，讓他實在苦笑不得，急忙喊冤「就是一個誤判的案例」，笑翻不少網友。
+又是詐騙！社群平台Threads近日出現帳號張貼士林官邸鬱金香展招工訊息，對此，台北市政府公園處今(24)日鄭重澄清，經查並無此事，請民眾切勿輕信，務必提高警覺、審慎查證。
 
-林煒開通Threads帳號後，經常發文分享日常，讓外界能一窺私下樣貌。沒想到，昨天（23日）分享2張帥照，竟然遭AI認定非真實，只見他身穿黑色西裝，內搭藍襯衫以及戴上一副黑框眼鏡，展現滿滿熟男魅力。而他也透露，這個是自己用單眼相機、打燈等設備，獨自完成的傑作。
+公園處表示，經查本處轄管士林官邸公園內配合之園藝廠商或委託行銷、經營團隊，近期並未刊登任何相關招聘啟事。
 
-怎料，貼文一出，隨即在左下角浮現「AI內容」的標記，讓他本人急忙喊話「這兩張沒有AI的內容」，引發網上熱議，今(24)日林煒更留言補充，猜測可能是照片拍攝時的燈光比例、造型、化妝、服飾、攝影技術及後期處理等等，都太過完美，才會讓AI誤判。
+公園處強調，單位所有人員招募皆正式透過台北市就業服務處辦理，不曾以私下方式進行，請民眾務必提高警覺、審慎查證，切勿輕信非官方發布之招聘訊息，以免受騙上當。
 
-目前該則貼文已累積超過11萬次瀏覽，不少網友也紛紛回應「帥到被識別成AI 內容」、「煒哥本人ㄉ臉有出現跟沒出現流量真的差超級多！」、「全身照啦！壞壞蛋」、「什麼是精品 這就是精品」、「覺得被判定成AI內容好好笑」、「好帥！斯文敗類的始祖」、「被誤認AI生成實在是太好笑太猛了」。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QRL5KtMTpYQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVw6EX5rAUc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Zqj36BCKgts/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/M-l2kw39Y9E/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612203113988.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/3e/1d/fc/79/3e1dfc798060f5d3e72e559e0214e10c.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612243115510.jpg"></div>
-
-標籤：照片、林煒、男星、AI、花系列
+標籤：詐騙、招募、北市府、公園處、花展
 
 
 ---
-### 交通部核定特斯拉TAD系統道路測試計畫　強化在地情境驗證及安全監測機制 - 生活
+### 實彈射擊！　M1A2T戰車首登「聯勇」　賴總統視導 - 綜合
 
-*2026-12-24 15:47｜華視新聞網*
+*2026-12-24 17:30｜華視新聞網*
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/51/e6/c8/74/51e6c874fb8fc5f576813f87d743e774.webp"></div><p align="center"><em>交通部核定特斯拉TAD系統道路測試計畫 強化在地情境驗證及安全監測機制</em></p>
+實彈射擊！ M1A2T戰車首登「聯勇」 賴總統視導
 
-交通部今（24）日正式核定智慧輔助駕駛系統國內道路測試計畫，要求業者完成預計 5,600 公里的實際道路測試，並納入台灣常見的複雜交通情境，同步建立獨立監測及風險管控機制，以確認系統對國內道路環境的適用性。交通部強調，本次核定範圍僅限道路測試，尚未開放一般車主使用。
+屏東恆春三軍聯訓基地今(24)日砲聲隆隆，而聯勇操演更「首次」有地表最強M1A2T戰車加入，總統賴清德也親臨視導，他強調，政府投入國防建設，就是要讓官兵有更好的裝備。而不只地面上的M1A2T戰車、雲豹甲車構築綿密火網，F-16戰機和超級眼鏡蛇直升機，也在空中以火力支援，場面精彩震撼。
 
-交通部表示，隨著智慧駕駛技術持續發展，如何因應台灣多元且複雜的交通環境，是新技術導入的重要課題。台灣特斯拉汽車有限公司於今年 6 月 15 日提出智慧輔助駕駛系統（Tesla Assisted Driving，簡稱 TAD）審查申請，經財團法人車輛安全審驗中心於 7 月及 9 月兩度邀集專家學者及相關主管機關召開技術審議會議，針對測試情境、檢核指標及風險管控等面向進行審查，並由交通部核定道路測試計畫。
+120公厘滑膛砲射出橘黃色大火球，展現「地表最強戰車」M1A2T強大火力，M1A2T一字排開，砲聲隆隆揚起巨大沙塵，攜手雲豹甲車協同作戰，形成綿密火網場面震撼，但這回三軍聯合火力實彈測考，當然還要抬頭看。
 
-交通部說明，為確保測試結果能反映國內實際用路環境，除要求業者完成預計 5,600 公里的測試里程外，亦特別要求納入多岔路口、不對稱偏移路口及無號誌路口等在地交通情境，並訂定具體檢核指標，透過比較人為駕駛與啟用系統後的行車表現，客觀評估系統在不同道路環境下的應對能力。
+IDF經國號F-16戰機以空中火力支援，接著超級眼鏡蛇發射火箭彈，在空中發出連續火光，另外還有無人機的加入，而這一頭總統賴清德時刻緊盯視導，總統賴清德說：「讓我們進一步檢驗新式裝備，與各部隊協同作戰的成效，政府投入國防建設，就是要讓官兵有更好的裝備，大家在訓練場上的，每一分實力，每一分努力，通通都是強化國防力量，保家衛國的重要基礎。」
 
-在安全監理方面，交通部同步核定車安中心提出的監測規劃書，測試期間將由受過專業訓練的監測人員隨車監測，並全程錄影，確認測試作業符合核定計畫。監測人員不介入車輛操作，以維持監測的獨立性與公正性。倘測試期間發生交通事故，監測人員須立即通報車安中心及交通部，業者並應於 24 小時內提交書面報告。
+面對敵情威脅，部隊在接近實戰的條件下檢驗成效，新式裝備M1A2T的加入，更完整國軍戰力，再感受一次他的強大火力…
 
-交通部指出，道路測試完成後，業者須提出測試報告，併同車安中心的監測報告，由車安中心邀集專家學者及道路主管機關進行技術審查，審查通過後再送交通部核定。後續是否開放使用，將依實際測試結果及專業審查意見審慎決定。
+記者楊喻晴說：「M1A2T首次加入了，聯勇操演的行列，也成功驗證三軍協同作戰能力。」
 
-交通部強調，政府支持智慧交通科技創新與發展，保障所有用路人的安全始終是政策推動的首要前提。未來將持續以台灣實際交通環境為基礎，透過在地驗證、獨立監測及專業審查，嚴謹把關新技術導入，讓智慧交通的發展兼顧科技創新與公共安全。
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YCw5dkGdEEQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Q0T97QJ5W-I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QRL5KtMTpYQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVw6EX5rAUc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Zqj36BCKgts/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612243115401.jpg"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/M-l2kw39Y9E/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202611/202611093098973.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612223114658.jpg"></div>
+標籤：屏東、射擊、賴清德、M1A2T
 
-標籤：交通部、特斯拉、智慧輔助駕駛系統
+
+---
+### 劉建國首波小內閣　謝金河愛女謝盈盈掌文觀處 - 政治
+
+*2026-12-24 17:30｜華視新聞網*
+
+劉建國首波小內閣 謝金河愛女謝盈盈掌文觀處
+
+準雲林縣長劉建國，今(24)日公布第一波小內閣名單，延攬多位年輕專業人才，其中話題度最高的，就是財經專家謝金河的愛女謝盈盈，確定接任雲林縣文化觀光處長，不過她透露，爸爸到前一天都還不支持，但為了回饋故鄉，還是擔下責任，另外新任新聞處長，則是由民進黨組織部主任劉厚承接下，新團隊展現濃濃年輕活力。
+
+準雲林縣長劉建國，就職前一天公布第一波小內閣名單，延攬陣容橫跨中央部會和縣府資深文官，其中亮眼焦點，就是策展人謝盈盈，即將正式接掌文化觀光處長。
+
+一頭俐落短髮，搭配剪裁幹練的一襲套裝，舉手投足間散發自信與知性氣息，40歲的謝盈盈，不僅是財信傳媒董事長謝金河的女兒，也是道地的西螺孫女，留美取得藝術碩士學位後，擔任當代藝術策展人以及藝博會創辦人，國際實戰經驗相當豐富，謝盈盈也透露，父親得知消息後，擔心公部門的繁重壓力不願支持，但為了回饋故鄉，她仍決定勇於承擔。
+
+準雲林縣文化觀光處長謝盈盈說：「我的家人不是很同意因為我的個性比較像藝術家，我也不是體制內的人所以他們都很擔心。」同樣展現年輕活力的，還有新任新聞處長劉厚承，38歲的他身為雲林女婿，從國會與地方幕僚一路歷練到民進黨組織部主任，選戰與驗票期間更扛下團隊發言人重任，未來將協助新縣府強化政策溝通。
+
+準雲林縣新聞處長劉厚承說：「可以回到雲林來服務對我來說是相當榮幸。」準雲林縣長劉建國說：「為我們土地為我們人民為雲林來舉才。」劉建國強調，跨領域年輕世代，要為縣府注入創新活力。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YCw5dkGdEEQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Q0T97QJ5W-I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QRL5KtMTpYQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVw6EX5rAUc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612123111360.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612073109429.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/60/be/25/25/60be2525459502e4ad9cbc92e5f12bf6.webp"></div>
+
+標籤：雲林、劉建國、小內閣、謝盈盈
+
+
+---
+### 菅野智之告別美國職棒　回鍋日職讀賣巨人隊 - 運動
+
+*2026-12-24 17:25｜華視新聞網*
+
+菅野智之告別美國職棒 回鍋日職讀賣巨人隊
+
+美國職棒看華視！大聯盟持續封館中，明年球季充滿著變數，37歲的日本強投菅野智之決定告別美國職棒，回鍋效力12年的老東家讀賣巨人隊！
+
+日本職棒巨人隊也很開心透過社群分享，正式達成簽約。菅野智之這兩年在大聯盟，先後效力巴爾的摩金鶯還有科羅拉多洛磯隊，累積22場勝投。但是受到封館、還有自由市場停擺的影響，讓他的下一站充滿不確定性。隨著松井秀喜接掌巨人隊兵符後，球團很積極補強，也對菅野智之展現十足誠意，最終讓他成功點頭、回到日本，也成為日職2027賽季，備受矚目的焦點之一。
+
+標籤：封館、大聯盟、美國職棒、巨人隊、菅野智之
+
+
+---
+### 黏假眉毛.戴假髮和鬍子　哈蘭德再扮耶老送禮 - 運動
+
+*2026-12-24 17:20｜華視新聞網*
+
+黏假眉毛.戴假髮和鬍子 哈蘭德再扮耶老送禮
+
+今(24)日是耶誕夜，NBA傳奇球星「魔術強森」，連續28年在耶誕節前夕，舉辦「耶誕魔力」活動，邀請並資助弱勢家庭或兒童，到大賣場買玩具。而英超曼城挪威球星「哈蘭德」，今年再次應景扮成耶誕老人送禮，1名曼聯小球迷完全沒有認出他，居然當著他的面，許願「哈蘭德」能夠加盟曼聯，雙方對話與互動非常有趣。
+
+挪威足球球星哈蘭德說：「今年我又要扮成耶誕老人，我會盡我所能不被認出來。」英超曼城的挪威籍前鋒哈蘭德，再度應景打扮成耶誕老人。
+
+挪威足球球星哈蘭德說：「我們走吧。」哈蘭德黏上白色假眉毛，戴上長長的白色假鬍子與假髮，穿著全套耶誕老人服裝，還戴著圓框金絲邊眼鏡，到曼徹斯特一間耶誕小屋送禮。
+
+挪威足球球星哈蘭德VS.小球迷芬利說：「你踢足球吧，對，你想為哪一支球隊踢球，曼聯或布萊頓，我猜你不喜歡曼城吧，對，我不喜歡曼城，你真的很不喜歡他們，對。」沒想到哈蘭德一開始，就遇到一位曼城的死對頭，曼聯小球迷。
+
+曼聯小球迷完全沒認出哈蘭德，甚至當著哈蘭德的面，說如果可以的話，希望哈蘭德能夠加盟曼聯，兩人的對話非常有趣，挪威足球球星哈蘭德VS.小球迷芬利說：「我該告訴你一個祕密嗎，是什麼，我不是耶誕老人，你不是嗎，對，我不是，那你是誰，你覺得我是誰，給你一個機會猜猜看，全世界所有人裡，你猜我是誰，(你看是誰扮成耶誕老人)，哈蘭德，你好啊，朋友，你好，哈蘭德。」
+
+哈蘭德摘下假鬍子，露出真面目的瞬間，小球迷驚喜之情溢於言表，並與哈蘭德擁抱，哈蘭德還說希望有朝一日，能和這位小球迷一起在曼城踢球。
+
+挪威足球球星哈蘭德VS.球迷說：「你穿著曼城上衣，你是死忠球迷嗎，(她很喜歡曼城)，是嗎，你最喜歡哪一位球員，哈蘭德，你覺得他的髮型怎麼樣，(她不太喜歡他的新髮型)，我同意你的看法，你更喜歡他留長頭髮嗎。」
+
+哈蘭德接著遇到一家子，死忠曼城球迷，一家人輪番與哈蘭德熱情擁抱，場面相當溫馨，而NBA傳奇球星魔術強森，則是連續28年在耶誕節前夕，舉辦耶誕魔力活動，資助弱勢家庭或兒童，到大賣場買玩具。
+
+奈史密斯籃球名人堂成員魔術強森說：「如果你從未經歷過貧窮或身無分文的困境，你是無法真正體會這種感受的。」魔術強森表示，他當初也是受到別人的幫助，才能有今天的成就，所以他認為自己必須回饋社會，看到別人快樂，他就能獲得滿足感。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YCw5dkGdEEQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Q0T97QJ5W-I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QRL5KtMTpYQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVw6EX5rAUc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115556.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612243115540.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/a2/76/da/81/a276da81726dda5122b5cd3867e7d8dd.webp"></div>
+
+標籤：NBA、耶誕節、美國職籃、魔術強森
+
+
+---
+### 大學長李洋頒獎！　林逸凡奪最佳新秀運動員 - 運動
+
+*2026-12-24 17:20｜華視新聞網*
+
+大學長李洋頒獎！ 林逸凡奪最佳新秀運動員
+
+被譽為「體育界最高殿堂」的運動精英獎，在昨(23)日登場！14歲滑板神童林逸凡今年在國際賽表現非常亮眼，拿下名古屋亞運銀牌，也在世界錦標賽獲得第8名，在典禮上打敗了其他體壇新星，榮獲一生只有一次機會的「最佳新秀運動員獎」！她得獎後說自己「很幸福」，想要持續跟偶像林郁婷學習！
+
+運動部部長李洋說：「最佳新秀運動員獎得獎人，林逸凡。」從體壇大前輩，現任運動部部長李洋的手中，接獲一生只有一次的獎項。14歲滑板神童林逸凡，在被譽為「體育界最高殿堂」的運動精英獎，打敗其他體壇新星，成為「最佳新秀運動員」。她今年在名古屋亞運一戰成名，抱回台灣在亞運滑板項目，第一面獎牌，隨後又在巴拉圭世錦賽闖進決賽，拿下第8名，寫下台灣最佳成績。
+
+運動精英獎最佳新秀運動員林逸凡說：「就是我覺得大家都很厲害，所以得到這個獎，就是很幸運。」在典禮現場眾星雲集，個性靦腆的林逸凡，也趁著難得機會，跟偶像見面打招呼。
+
+運動精英獎最佳新秀運動員林逸凡VS.記者說：「林郁婷，(為什麼)，她人很好然後運動也很厲害，(那你會想從郁婷姐姐身上學到什麼)，她努力的動力跟她比賽的經驗。」
+
+今年亞運，有許多不同項目的好手奪牌，運動精英獎也罕見地把「最佳運動團隊獎」頒給了兩個團體，分別是男子4X100公尺接力隊，以及軟網混雙的余凱文還有黃詩媛。
+
+運動精英獎最佳運動團隊田徑接力代表黃左軍說：「因為這個獎項對我們很多運動員來說，有點像是唱歌的那個金曲獎，其實剛剛在下面，從第一個獎開始頒的時候，我整個人都已經在發抖。」
+
+運動精英獎最佳運動團隊黃詩媛VS.余凱文說：「有來參加就很開心了，對結果又被叫上去，就非常地緊張，一開始沒有什麼準備致詞。」從14歲新秀，到田徑接力、軟網的奪牌團隊，今年的運動精英獎讓外界看見，台灣體壇源源不絕的戰力。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YCw5dkGdEEQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Q0T97QJ5W-I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QRL5KtMTpYQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVw6EX5rAUc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612133111447.jpg"></div>
+
+標籤：頒獎、滑板、運動精英獎、李洋、林逸凡
 
 
 ---
@@ -80,13 +188,13 @@
 
 應景小巧思，讓不少路過民眾會心一笑，有網友笑稱，只看過耶誕老人爬進煙囪，沒看過出現在外牆，還整隊一起出動，也有人說現在經濟不景氣，連耶誕老人也要兼差嗎，另類耶誕老人忙拆磁磚，守護通行安全，也是給居民最好的耶誕禮物。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YCw5dkGdEEQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Q0T97QJ5W-I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QRL5KtMTpYQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVw6EX5rAUc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Zqj36BCKgts/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/M-l2kw39Y9E/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114351.jpg"></div>
 
@@ -114,13 +222,13 @@
 
 紫南宮主委莊秋安說：「因為網路那些東西我一直感覺不一定是真的，如果要的話來排隊，還是我們廟有辦活動，來廟這裡拿。」紫南宮也提醒，信眾想要祈求正版羊年錢母，只要留意官方公告，元旦親自到現場排隊結緣就能免費領取，千萬別急著在網路上花冤枉錢，以免財運沒求到，反而先掉進詐騙陷阱。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YCw5dkGdEEQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Q0T97QJ5W-I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QRL5KtMTpYQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVw6EX5rAUc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Zqj36BCKgts/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/M-l2kw39Y9E/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115395.jpg"></div>
 
@@ -150,13 +258,13 @@
 
 該網友也特別點名，感謝莫莉律師、議員黃瓊慧等人的協助，以及其他網友的鼓勵，喊話「雖然只是一個普通又平凡的市民，但面對地方家族勢力，只要我們沒有做錯事、站得住腳，就不用害怕被嚇阻。這張不起訴書不是終點，而是給所有願意發聲的人，這是給你們的勇氣。」
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YCw5dkGdEEQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Q0T97QJ5W-I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QRL5KtMTpYQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVw6EX5rAUc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Zqj36BCKgts/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/M-l2kw39Y9E/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611113099981.jpg"></div>
 
@@ -186,23 +294,23 @@
 
 爭高市議長！綠營康裕成搭配張勝富 湧言會離席
 
-高雄市議會民進黨團，正副議長人選達成共識，議長由康裕成續任，新潮流與湧言會，大派系爭搶副議長，最後由新潮流的，張勝富，代表參選，協調小組的立委許智傑表示，過程中沒有聯絡李雨庭是他的疏忽，但強調未來一起打拚比較重要。
+高雄市議會民進黨團，正副議長人選達成共識，議長由康裕成續任，新潮流與湧言會，大派系爭搶副議長，最後由新潮流的張勝富代表參選，協調小組的立委許智傑表示，過程中沒有聯絡李雨庭是他的疏忽，但強調未來一起打拚比較重要。
 
-現場人員說：「議員這邊幫我簽到。」高雄市議會民進黨團，23日召開協調會，湧言會的李雨庭抵達市黨部時面帶微笑，不過會議很快在不到十分鐘後結束，李雨庭走出來時，原先的笑容明顯變了。高雄市議員(民)李雨庭說：「那副議長的部分我們也盡了很大的一個努力，今天很遺憾其實我沒有接到三位協調小組人員的諮詢，那協調過程中今天的結果是不順利的，那我們就支持大會的決定。」
+現場人員說：「議員這邊幫我簽到。」高雄市議會民進黨團，23日召開協調會，湧言會的李雨庭抵達市黨部時面帶微笑，不過會議很快在不到十分鐘後結束，李雨庭走出來時，原先的笑容明顯變了。高雄市議員(民)李雨庭說：「那副議長的部分我們也盡了很大的一個努力，今天很遺憾，其實我沒有接到三位協調小組人員的諮詢，那協調過程中，今天的結果是不順利的，那我們就支持大會的決定。」
 
-湧言會釋出很大善意所以才會決定議長支持康裕成，副議長我們盡很大努力今天很遺憾，我沒有接到三位協調小組人員諮詢，協調過程今天結果是不順利的支持大會的決定，雙方協調結果，正副議長由外界視為新系的康裕成，搭配新系張勝富參選，並未進入假投票，而順利出線的張勝富說法卻和李雨庭有極大對比。
+雙方協調結果，正副議長由外界視為新系的康裕成，搭配新系張勝富參選，並未進入假投票，而順利出線的張勝富說法卻和李雨庭有極大對比。
 
-高雄市議員(民)張勝富說：「氣氛還滿不錯的，大家都有什麼事都講出來 ， 就是協調不假投票感謝李雨庭 。」 立委(民)許智傑說：「這是我的疏忽我沒有個別跟雨庭連絡那我聯絡的，就是天麟跟曉菁所以這個部分我也跟雨庭表示抱歉。」 民進黨團正副議長協調會流程，由立委許智傑主持，各方推舉正副議長人選，新潮流和湧言會達成共識，議長由康裕成續任，但副議長寶座，新潮流、湧言會兩派系競爭激烈最後湧言會李雨庭宣布退出，其他成員也陸續離席。
+高雄市議員(民)張勝富說：「氣氛還滿不錯的，大家都有什麼事都講出來 。」 立委(民)許智傑說：「這是我的疏忽，我沒有個別跟雨庭連絡，那我聯絡的，就是天麟跟曉菁，所以這個部分我也跟雨庭表示抱歉。」 民進黨團正副議長協調會流程，由立委許智傑主持，各方推舉正副議長人選，新潮流和湧言會達成共識，議長由康裕成續任，但副議長寶座，新潮流、湧言會兩派系競爭激烈，最後湧言會李雨庭宣布退出，其他成員也陸續離席。
 
-高雄市議員(民)簡煥宗說：「我會覺得協調小組公親變事主，其實最辛苦的是許智傑委員，他兩邊陣營奔走，原則上他所接觸到的都是所謂的派系的領導人，跟幹部啦所以才會導致誤會說想參選的人沒有跟，協調小組溝通到。」許智傑昨天有說明跟誰見面，當天其實有34名議員出席，其中新潮流可掌握19票、湧言會15票，若進入假投票，新系明顯佔優勢，這回綠營協調是否造成日後嫌隙，仍有待觀察。
+高雄市議員(民)簡煥宗說：「我會覺得協調小組公親變事主，其實最辛苦的是許智傑委員，他兩邊陣營奔走，原則上他所接觸到的都是所謂的派系的領導人，跟幹部啦，所以才會導致誤會說想參選的人，沒有跟協調小組溝通到。」當天其實有34名議員出席，其中新潮流可掌握19票、湧言會15票，若進入假投票，新系明顯佔優勢，這回綠營協調是否造成日後嫌隙，仍有待觀察。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YCw5dkGdEEQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Q0T97QJ5W-I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QRL5KtMTpYQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVw6EX5rAUc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Zqj36BCKgts/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/M-l2kw39Y9E/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612233115252.jpg"></div>
 
@@ -222,29 +330,25 @@
 
 基隆市六連霸議員藍敏煌，週一(12月21日)才剛宣布退出國民黨，今(24) 日 再發文強調，除了政治理念跟國民黨分歧之外，更坦言不滿正副議長人選事先內定，也是他決定退黨的原因之一！藍敏煌進一步宣布，明(25)日會以無黨籍身分，投入議長選舉，並推動成立無黨聯盟政團。對此，國民黨基隆市黨部主委林沛祥澄清，閉門會議上，只有連恩典表態選議長，藍敏煌並沒有表達意願，對於藍敏煌的發言，表示遺憾與尊重。另外林沛祥今天上午，也帶隊拜訪民眾黨部主委邱佩琳，希望爭取支持。
 
-藍白兩黨的基隆市黨部主委，林沛祥和邱佩琳相見歡，議會正副議長改選前一天，林沛祥陪同連恩典呂美玲拜會，希望爭取民眾黨議員的支持，台灣民眾黨基隆市黨部主委邱佩琳說：「大原則跟方向，理念跟民眾黨是符合的，所以我們覺得，我們應該是互相會協助合作跟幫忙，不過我們還是要跟黨中央，國昌老師報告。」藍白合不合邱佩琳沒把話說死，林沛祥也說什麼都有可能發生。
+藍白兩黨的基隆市黨部主委，林沛祥和邱佩琳相見歡，議會正副議長改選前一天，林沛祥陪同連恩典、呂美玲拜會，希望爭取民眾黨議員的支持，台灣民眾黨基隆市黨部主委邱佩琳說：「大原則跟方向，理念跟民眾黨是符合的，所以我們覺得，我們應該是互相會協助合作跟幫忙，不過我們還是要跟黨中央，國昌老師報告。」藍白合不合邱佩琳沒把話說死，林沛祥也說什麼都有可能發生。
 
-因為基隆市議會總共32席議員，國民黨原本有13席民進黨11席，17席是過半門檻藍綠都沒達標，國民黨議會黨團九日一致通過，資深議員連恩典呂美玲，搭擋角逐正副議長。但21日當天冒出震撼彈，國民黨內大老級議員包括，前議長蔡旺璉和六連霸的藍敏煌，都在同一天退黨，國民黨剩11席藍綠打平，無黨籍變成7席，就算藍白合還差四票才過半，增添變數。
+因為基隆市議會總共32席議員，國民黨原本有13席、民進黨11席，17席是過半門檻，藍綠都沒達標，國民黨議會黨團9日一致通過，資深議員連恩典、呂美玲，搭擋角逐正副議長。但21日當天冒出震撼彈，國民黨內大老級議員包括，前議長蔡旺璉和六連霸的藍敏煌，都在同一天退黨，國民黨剩11席藍綠打平，無黨籍變成7席，就算藍白合還差四票才過半，增添變數。
 
-藍敏煌臉書，藍敏煌二十四日發出最新聲明，除了先前提到的政治理念，跟國民黨現階段發展方向分歧，他更不滿正副議長人選事先內定，是促使退黨的原因之一，同時也宣布將以無黨籍議員身分，投入議長選舉積極尋求跨黨派支持，更凝聚無黨籍議員共識，推動成立無黨聯盟政團。
+藍敏煌24日發出最新聲明，除了先前提到的政治理念，跟國民黨現階段發展方向分歧，他更不滿正副議長人選事先內定，是促使退黨的原因之一，同時也宣布將以無黨籍議員身分，投入議長選舉積極尋求跨黨派支持，更凝聚無黨籍議員共識，推動成立無黨聯盟政團。
 
 林沛祥對他的發言表示遺憾與尊重，國民黨基隆市黨部主委林沛祥說：「當初在內部的這個協調會的時候，他並沒有舉手(選議長)，那時候要說，參選議長的，就只有連恩典議座一位，那我們當初那個時候，最近這件事情，呂美玲議員在這邊，可以做證明。」
 
 林沛祥強調閉門會議內容不便透露，國民黨中央尊重地方議會黨團自主，但也要維繫政黨紀律推派參選名單，已經核定黨籍議員跑票就開除黨籍。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YCw5dkGdEEQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Q0T97QJ5W-I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QRL5KtMTpYQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVw6EX5rAUc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Zqj36BCKgts/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/M-l2kw39Y9E/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
 <div align="center"><img src="https://www.cts.com.tw/data/images/25/88/6a/ae/25886aaed0f2255d8dab55c06e589219.webp"></div>
-
-<div align="center"><img src="https://i0.wp.com/img.youtube.com/vi/vOsUBtHASAw/0.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114150.jpg"></div>
 
 標籤：退黨、議長、林沛祥、藍敏煌
 
@@ -258,21 +362,21 @@
 
 高雄市長陳其邁即將卸任，今(24) 日 是他最後一個上班日，昨(23) 日 晚間他也發布兩支告別影片，包含正片和幕後花絮，影片中透過唱歌NG、和自嘲搶不到演唱會門票等逗趣片段，分享卸任後的生活想像。面對最後上班日，陳其邁表示心情輕鬆，卸任後也不會離開高雄，未來希望能好好享受生活，繼續和這座城市保持連結。
 
-高雄市長陳其邁VS.民眾說：「我一哭，全世界...，這樣可以開演唱會了嗎，(可以啦，LIVE HOUSE)(小型演唱會)，沒有啦，什麼從LIVE HOUSE，我們一開始就巨蛋啦，對不對。」高雄市長陳其邁即將卸任，23日晚間也釋出了，正片與幕後花絮共兩支，畢業告別影片，用輕鬆逗趣的方式和市民道別。
+高雄市長陳其邁VS.民眾說：「我一哭，全世界...，這樣可以開演唱會了嗎，(可以啦，Live house)，(小型演唱會)，沒有啦，什麼從Live house，我們一開始就巨蛋啦，對不對。」高雄市長陳其邁即將卸任，23日晚間也釋出了，正片與幕後花絮共兩支，畢業告別影片，用輕鬆逗趣的方式和市民道別。
 
-高雄市長陳其邁說：「我要出去搬東西。」24日也是他最後一個上班日，一早就現身市府準備辦公，被問到卸任心情他這樣回，高雄市長陳其邁說：「今天心情很好啊，輕鬆，準備交棒，卸下重任，卸任市長，我還是在高雄，不會離開啦，所以大家以後會常常看到我。」
+高雄市長陳其邁說：「我要出去搬東西。」24日也是他最後一個上班日，一早就現身市府準備辦公，被問到卸任心情他這樣回。高雄市長陳其邁說：「今天心情很好啊，輕鬆，準備交棒，卸下重任，卸任市長，我還是在高雄，不會離開啦，所以大家以後會常常看到我。」
 
 卸下市長重任，陳其邁也說要好好享受生活，也透過影片分享不少幕後花絮，高雄市長陳其邁說：「我只是暫時失去方向...，這首歌實在是太困難了。」原本想唱代表高雄和北漂心情的長途夜車，但陳其邁笑喊這首歌太難，改唱自己的拿手歌曲紅豆，高雄市長陳其邁說：「可是我，有時候，寧願選擇留戀不放手。」
 
 除了唱歌之外，影片也透過一段自問自答，聊起卸任後想做的事，陳三歲VS.高雄市長陳其邁說：「除了當市長，你還擅長什麼。」影片中自嘲自己不擅長搶票，也希望卸任後能坐在台下聽演唱會，或是到北極亭唱歌、爬山，陳其邁也感性寫下，雖然市長任期有盡頭，但在高雄的每一個日子，都讓他留戀不放手，強調就算市長工作畫下句點，但和高雄的緣分，依舊會細水長流。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YCw5dkGdEEQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Q0T97QJ5W-I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QRL5KtMTpYQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVw6EX5rAUc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Zqj36BCKgts/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/M-l2kw39Y9E/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/62/ca/18/f4/62ca18f408ccde9fc55d16b656717988.webp"></div>
 
@@ -300,13 +404,13 @@
 
 台北市警萬華分局西門町派出所所長陳韋勲說：「已經掌握行為人所駕駛的車輛，以及確切身分，並且對於私放煙火的行為坦承不諱，雖然本案無人員受傷，亦無財務的損失，而將於訊後依違反社會秩序維護法裁處。」男子兩天後還跑出國玩，被警方通知返台後立即到案說明，當街放炮萬一波及無辜，恐怕就不是一句笑話能帶過。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YCw5dkGdEEQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Q0T97QJ5W-I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QRL5KtMTpYQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVw6EX5rAUc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Zqj36BCKgts/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/M-l2kw39Y9E/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115383.jpg"></div>
 
@@ -326,7 +430,7 @@
 
 台南殺警案凶嫌二審改判無期徒刑引發爭議，國民黨、民眾黨昨(23) 日 晚 舉辦活動上街聲援，殉職員警凃明誠的二姊，原本想獨自拿花上前致意，但一旁的國民黨團總召傅崐萁不只堅持要陪同，還一度伸手想接過她手中的花，直到中正一分局局長出面協調，才讓凃二姊能前進司法院外獻花。畫面曝光後也引發熱議，不少民眾質疑，立委與其在前線抗議，不如回到國會好好修法。
 
-{殉職員警凃明誠二姊說：「我可以，我自己去沒關係。」台南殺警案殉職員警凃明誠的二姊，23日與藍白立委一同前往司法院外陳情，凃二姊原本想親自拿花上前致意，但礙於司法院周邊為遊行禁制區，立刻遭到現場員警阻擋，殉職員警凃明誠二姊VS.立委(國)許宇甄說：「我自己去沒關係，(一起去，我們只是要獻朵花)，我自己去沒關係，(我們只是要獻朵花)。」
+殉職員警凃明誠二姊說：「我可以，我自己去沒關係。」台南殺警案殉職員警凃明誠的二姊，23日與藍白立委一同前往司法院外陳情，凃二姊原本想親自拿花上前致意，但礙於司法院周邊為遊行禁制區，立刻遭到現場員警阻擋，殉職員警凃明誠二姊VS.立委(國)許宇甄說：「我自己去沒關係，(一起去，我們只是要獻朵花)，我自己去沒關係，(我們只是要獻朵花)。」
 
 儘管凃二姊連喊好幾次「自己去」，國民黨立委許宇甄卻不斷高喊「要陪同」，一旁的國民黨團總召傅崐萁，更一度伸手想接過凃二姊手中的花，殉職員警凃明誠二姊VS.中正一分局局長陳瑞基說：「學長，學長，明誠跟瑞傑走的時候，(讓二姊去，讓二姊去)。」
 
@@ -334,19 +438,19 @@
 
 立法院內政委員會也為此進行專案報告，內政部長劉世芳也再度重申警方立場，內政部長劉世芳VS.立委(民)蘇巧慧說：「之前檢方是希望能夠對於，犯罪者具體求刑的刑責是，(死刑)。」警政署長張榮興VS.立委(民)蘇巧慧說：「署長，你的態度一樣嗎，(具體求刑死刑)。」從街頭陳情回到國會殿堂，員警家屬要的僅是一條，能真正還給基層警察公道，與安全的修法之路。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YCw5dkGdEEQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Q0T97QJ5W-I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QRL5KtMTpYQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVw6EX5rAUc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Zqj36BCKgts/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612243115422.jpg"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/M-l2kw39Y9E/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/a2/76/da/81/a276da81726dda5122b5cd3867e7d8dd.webp"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115382.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612233115260.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115381.jpg"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/04/fc/8d/bb/04fc8dbb2cfcfa2641d72d4eb6a8e23b.webp"></div>
 
 標籤：殉職、聲援、殺警案、傅崐萁
 
@@ -368,13 +472,13 @@
 
 三重分局在事故發生後說明，巡邏車駕駛詹姓員警當時接獲通報前往支援，途中均依規定開啟警示燈及鳴放警鳴器。交通分隊已完成現場勘查與採證，駕駛員警酒測值為0。三重分局強調，全案將秉持客觀、公正立場，全力配合檢察官調查，釐清事故原因及相關責任。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YCw5dkGdEEQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Q0T97QJ5W-I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QRL5KtMTpYQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVw6EX5rAUc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Zqj36BCKgts/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/M-l2kw39Y9E/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115194.jpg"></div>
 
@@ -402,13 +506,13 @@
 
 三重分局也於第一時間指派專人陪同家屬，後續將全力協助家屬處理喪葬及相關事宜。同時將持續關懷同仁身心狀況，適時提供心理支持及必要協助。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YCw5dkGdEEQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Q0T97QJ5W-I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QRL5KtMTpYQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVw6EX5rAUc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Zqj36BCKgts/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/M-l2kw39Y9E/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115308.jpg"></div>
 
@@ -442,13 +546,13 @@
 
 動物園說，位於捷運動物園站後方區域的機車停車格，目前仍維持開放提供停放機車。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YCw5dkGdEEQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Q0T97QJ5W-I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QRL5KtMTpYQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVw6EX5rAUc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Zqj36BCKgts/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/M-l2kw39Y9E/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/c1/d6/91/fa/c1d691facc5d10871b29848439f8e5d4.webp"></div>
 
@@ -478,13 +582,13 @@
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/89/46/9c/1b/89469c1b85cf18356428d5ad614c1050.webp"></div>
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YCw5dkGdEEQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Q0T97QJ5W-I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QRL5KtMTpYQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVw6EX5rAUc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Zqj36BCKgts/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/M-l2kw39Y9E/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/85/89/34/01/8589340148d3db4362077ef5fedefdef.webp"></div>
 
@@ -493,96 +597,6 @@
 <div align="center"><img src="https://www.cts.com.tw/data/images/ab/dc/5e/be/abdc5ebed0a2882cf2c6714e5dcdb831.webp"></div>
 
 標籤：寒流、跨年、天氣、冷氣團、降溫、氣象
-
-
----
-### 寒流來襲！18縣市明起低溫特報　新竹、宜蘭「探6度以下」 - 氣象
-
-*2026-12-24 16:20｜華視新聞網*
-
-寒流來襲！18縣市明起低溫特報 新竹、宜蘭「探6度以下」
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/04/fc/8d/bb/04fc8dbb2cfcfa2641d72d4eb6a8e23b.webp"></div><p align="center"><em>(圖/氣象署)</em></p>
-
-明(25)日寒流南下，中部以北及東北部天氣明顯轉冷，26日、27日寒流影響，各地天氣非常寒冷。中央氣象署也發布低溫特報，25日晚起至26日新竹縣、宜蘭縣、連江縣有6度以下氣溫發生的機率；新北市、基隆市、台北市、桃園市、新竹市、苗栗縣、台中市有持續10度左右或以下氣溫發生的機率；彰化縣、南投縣、雲林縣、嘉義市、嘉義縣、台南市、花蓮縣、金門縣有10度以下氣溫發生的機率，請注意防範。
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/d2/18/4d/58/d2184d58920eb74bbc057b34758489f6.webp"></div>
-
-氣象署表示，明日白天寒流預計抵達北台灣，因此北部、宜蘭氣溫會從一早一路下降到晚上，氣溫在12-13度之間。中部及花蓮地區白天高溫有機會來到20-22度，但到了晚上溫度將降到14-16度。高屏及台東地區中午高溫還是有24-28度之間，不過夜間之後溫度也會很快降到20度以下。
-
-而週六、週日受到寒流影響，各地天氣非常寒冷，高溫預估只有12-16度之間，各地普遍最低溫馬祖約6度；中部以北、宜蘭、金門8度；南部、花東及澎湖大約11-14度，氣象署也提醒，局部溫度可能會再更低一些。寒流預計影響到下週一(28日)清晨，白天溫度回升，要注意日夜溫差大。
-
-【橙色燈號(非常寒冷)】 新竹縣、宜蘭縣 有6度以下氣溫發生的機率； 新北市、基隆市、台北市、桃園市、新竹市、苗栗縣、台中市 有持續10度左右或以下氣溫發生的機率，請注意防範。
-
-【黃色燈號(寒冷)】 彰化縣、南投縣、雲林縣、嘉義市、嘉義縣、台南市、花蓮縣、金門縣 有10度以下氣溫發生的機率， 連江縣 有6度以下氣溫發生的機率，請注意。
-
-降雨方面，25日、26日北部地區有短暫雨，東半部地區、恆春半島及中南部山區有局部短暫雨，其他地區為多雲，而在25日晚間至26日上午中南部地區有零星短暫雨。27日起轉乾冷，僅東半部地區及恆春半島有零星短暫雨，西半部山區為零星短暫雨後多雲，其他地區為多雲到晴。
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/3b/85/1c/db/3b851cdb253aa74803e5910e8e1ee0b7.webp"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QRL5KtMTpYQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVw6EX5rAUc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Zqj36BCKgts/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/M-l2kw39Y9E/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/01/18/80/9b/0118809b851f6f9f44f1352f779e75b6.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/85/89/34/01/8589340148d3db4362077ef5fedefdef.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/2c/6c/9e/27/2c6c9e272c4a120a22c99a14f444bce1.webp"></div>
-
-標籤：寒流、天氣、低溫特報、降溫、氣象
-
-
----
-### 是否對古巴採取軍事行動？　川普：目前無迫切需要 - 國際
-
-*2026-12-24 14:50｜華視新聞網*
-
-是否對古巴採取軍事行動？ 川普：目前無迫切需要
-
-美國總統川普日前表示，古巴未來兩年內，將發生非常戲劇性且正面的變化，引發外界猜測，美國可能對古巴採取軍事行動。不過川普22日受訪時又說，目前沒有迫切狀況需要對古巴動用軍事行動。
-
-川普接受美媒「政客」電話訪問時示警，如果他認定古巴政府正在製造武器，那麼情況就有可能改變。川普近一年來曾多次聲稱，古巴政府已瀕臨崩潰。「政客」指出，目前沒有任何跡象顯示，古巴製造或擁有無人機或其他足以美國的武器。川普還說，現階段針對古巴領導階層的外交斡旋，仍在進行中。
-
-標籤：美國、古巴、川普、軍事行動
-
-
----
-### 北捷跨年42小時不打烊　「潮天團」猜歌猜舞.唱跳撫情緒 - 綜合
-
-*2026-12-24 13:20｜華視新聞網*
-
-北捷跨年42小時不打烊 「潮天團」猜歌猜舞.唱跳撫情緒
-
-迎戰跨年夜，台北捷運做足準備！今年不只維持連續42小時不打烊，捷運公司更預估將突破320萬人次搭乘。為了幫擠在車站的民眾解悶，北捷今年依然會派出由18位同仁組成的「潮天團」，跨年當晚在台北市府站等四個重點車站的出口唱歌跳舞、講笑話演短劇，希望撫平大家的等待情緒。北捷也建議，因應人潮和北市交管，在一級戰區的民眾可以改到鄰近的捷運站搭車，或步行20分鐘，到南京三民、台北小巨蛋免費搭捷運。
-
-搭配現場樂團演奏，勁歌熱舞外，還特別安排趣味短劇，再一段，樂團舞團劇團通通有，他們就是跨年夜，在北捷維持秩序的潮天團。民眾說：「還不錯吧，滿貼心的。」民眾說：「我剛剛就是有點好奇，就在這裡待了一下，然後就看他們表演，我們當然也是很支持的。」
-
-以活潑逗趣的方式，延續跨年氣氛呼籲守秩序，北捷也傳授乘車攻略，北捷站務處副處長蔡建興說：「捷運系統我們一樣，42小時不打烊，那同時我們最有活力的潮天團，也會在各個重點車站，陪大家一起跨年，天氣良好的話，預計大概會達320萬人次左右。」
-
-跨年夜當晚，潮天團18位成員，將在市政府站、台北101站、象山站，和國父紀念館站等，4個重點車站8個出口，用才藝講笑話，猜歌猜舞蹈等活動，緩解大家等候情緒，北捷也額外增派超過460人，協助疏運人潮。北捷潮天團說：「跨年搭綠線，棕紅橘藍都可通，省時超輕鬆。」
-
-跨年不只要嗨，搭捷運也要有技巧，因應人潮和北市交管，101站、市府站和國父紀念館站，部分出口會進行管制，除了可以到鄰近的象山、信義安和及永春站之外，北捷也建議，可以步行約20分鐘，到綠線的南京三民、台北小巨蛋進站搭車，並且享當趟車資免費，轉乘各線都很方便，從南京復興、松江南京，中山及西門，都能無縫接軌其他條線，聰明乘車，也能避免擠在人群中。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QRL5KtMTpYQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVw6EX5rAUc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Zqj36BCKgts/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/M-l2kw39Y9E/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/9b/84/0b/ea/9b840beabee9a319fea7dbb93f449b95.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/00/0d/78/9d/000d789dff98fbd978fef371b362f622.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/2c/6c/9e/27/2c6c9e272c4a120a22c99a14f444bce1.webp"></div>
-
-標籤：跨年、北捷、潮天團
 
 
 ---
@@ -610,13 +624,13 @@
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/5a/61/e9/18/5a61e91855291b9e7f00e378bc16f5bc.webp"></div>
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YCw5dkGdEEQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Q0T97QJ5W-I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QRL5KtMTpYQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVw6EX5rAUc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Zqj36BCKgts/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/M-l2kw39Y9E/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612103110527.jpg"></div>
 
@@ -628,35 +642,45 @@
 
 
 ---
-### C羅持續追逐「千球」里程碑　超級盃進攻欲望強 - 運動
+### 寒流來襲！18縣市明起低溫特報　新竹、宜蘭「探6度以下」 - 氣象
 
-*2026-12-24 11:50｜華視新聞網*
+*2026-12-24 16:20｜華視新聞網*
 
-C羅持續追逐「千球」里程碑 超級盃進攻欲望強
+寒流來襲！18縣市明起低溫特報 新竹、宜蘭「探6度以下」
 
-足球動態！葡萄牙足球巨星C羅在今天(24日)雙喜臨門！他先是跟著艾納斯隊，一起闖進沙烏地超級盃的決賽。同時在下半場第72分鐘，在對方禁區內製造犯規，爭取到12碼罰球後，親自操刀成功破門，不只進帳生涯第992顆進球，離「1千球里程碑」更近一步；還跟著球隊一起奪冠，捧起個人第38座冠軍。
+<div align="center"><img src="https://www.cts.com.tw/data/images/04/fc/8d/bb/04fc8dbb2cfcfa2641d72d4eb6a8e23b.webp"></div><p align="center"><em>(圖/氣象署)</em></p>
 
-頂尖運動員，可以在追逐個人紀錄、挑戰極限時，同時拉抬團隊士氣！這位葡萄牙巨星Cristiano Ronaldo，就做了最好的詮釋。艾納斯隊，在沙烏地超級盃決賽對決阿爾阿里，C羅想辦法角逐千顆進球里程碑，進攻欲望非常強烈。
+明(25)日寒流南下，中部以北及東北部天氣明顯轉冷，26日、27日寒流影響，各地天氣非常寒冷。中央氣象署也發布低溫特報，25日晚起至26日新竹縣、宜蘭縣、連江縣有6度以下氣溫發生的機率；新北市、基隆市、台北市、桃園市、新竹市、苗栗縣、台中市有持續10度左右或以下氣溫發生的機率；彰化縣、南投縣、雲林縣、嘉義市、嘉義縣、台南市、花蓮縣、金門縣有10度以下氣溫發生的機率，請注意防範。
 
-他在第46分鐘連續兩次射門，一次被門將逮個正著、一次直接踢飛，讓羅大哥超級懊惱，不過在半場結束，艾納斯因為Rakan Al Ghamdi，在第9分鐘先馳得點，有1球領先。
+<div align="center"><img src="https://www.cts.com.tw/data/images/d2/18/4d/58/d2184d58920eb74bbc057b34758489f6.webp"></div>
 
-只是阿爾阿里沒有輕易退讓，下半場Ivan Toney操刀12碼命中，1比1追平！於是又到了「羅大哥」拯救世界的時候，他在禁區內製造對方犯規，也爭取到12碼罰球的機會。瞄準球門的正中間，又來當英雄！
+氣象署表示，明日白天寒流預計抵達北台灣，因此北部、宜蘭氣溫會從一早一路下降到晚上，氣溫在12-13度之間。中部及花蓮地區白天高溫有機會來到20-22度，但到了晚上溫度將降到14-16度。高屏及台東地區中午高溫還是有24-28度之間，不過夜間之後溫度也會很快降到20度以下。
 
-Cristiano Ronaldo冷靜破門，幫助艾納斯2比1超前，生涯進球數來到992顆！他在第77分鐘功成身退後，隊友們繼續增添保險，Sadio Mane再補上一腳、攻進第3球，艾納斯隊3比1獲勝，Ronaldo也收穫個人生涯第38座冠軍。
+而週六、週日受到寒流影響，各地天氣非常寒冷，高溫預估只有12-16度之間，各地普遍最低溫馬祖約6度；中部以北、宜蘭、金門8度；南部、花東及澎湖大約11-14度，氣象署也提醒，局部溫度可能會再更低一些。寒流預計影響到下週一(28日)清晨，白天溫度回升，要注意日夜溫差大。
 
-過去始終無緣沙烏地超級盃的C羅，如今終於首度捧起這項賽事金盃，距離個人的「千球大關」也更近一步，可說是雙喜臨門。
+【橙色燈號(非常寒冷)】 新竹縣、宜蘭縣 有6度以下氣溫發生的機率； 新北市、基隆市、台北市、桃園市、新竹市、苗栗縣、台中市 有持續10度左右或以下氣溫發生的機率，請注意防範。
+
+【黃色燈號(寒冷)】 彰化縣、南投縣、雲林縣、嘉義市、嘉義縣、台南市、花蓮縣、金門縣 有10度以下氣溫發生的機率， 連江縣 有6度以下氣溫發生的機率，請注意。
+
+降雨方面，25日、26日北部地區有短暫雨，東半部地區、恆春半島及中南部山區有局部短暫雨，其他地區為多雲，而在25日晚間至26日上午中南部地區有零星短暫雨。27日起轉乾冷，僅東半部地區及恆春半島有零星短暫雨，西半部山區為零星短暫雨後多雲，其他地區為多雲到晴。
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/3b/85/1c/db/3b851cdb253aa74803e5910e8e1ee0b7.webp"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YCw5dkGdEEQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Q0T97QJ5W-I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QRL5KtMTpYQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVw6EX5rAUc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Zqj36BCKgts/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/01/18/80/9b/0118809b851f6f9f44f1352f779e75b6.webp"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/M-l2kw39Y9E/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/85/89/34/01/8589340148d3db4362077ef5fedefdef.webp"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112957.jpg"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/2c/6c/9e/27/2c6c9e272c4a120a22c99a14f444bce1.webp"></div>
 
-標籤：足球、C羅、超級盃、SNTV
+標籤：寒流、天氣、低溫特報、降溫、氣象
 
 
 ---
@@ -680,13 +704,13 @@ Cristiano Ronaldo冷靜破門，幫助艾納斯2比1超前，生涯進球數來�
 
 學生說：「有些材料的話可以和家人一起學，比較傳統希望它能傳承下去。」憑著這股堅持與巧思，將傳統春仔花加入創新，更透過校園傳承，讓這門指尖上的老工藝，繼續綻放新生命。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YCw5dkGdEEQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Q0T97QJ5W-I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QRL5KtMTpYQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVw6EX5rAUc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Zqj36BCKgts/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/M-l2kw39Y9E/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612233115260.jpg"></div>
 
@@ -716,13 +740,13 @@ Cristiano Ronaldo冷靜破門，幫助艾納斯2比1超前，生涯進球數來�
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/9c/dd/bd/bd/9cddbdbd22b3b6add211a92a895eb033.webp"></div>
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YCw5dkGdEEQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Q0T97QJ5W-I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QRL5KtMTpYQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVw6EX5rAUc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Zqj36BCKgts/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/M-l2kw39Y9E/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/08/43/d8/d7/0843d8d77eac5b29a7a20afbc211919d.webp"></div>
 
@@ -802,13 +826,13 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YCw5dkGdEEQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Q0T97QJ5W-I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QRL5KtMTpYQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVw6EX5rAUc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Zqj36BCKgts/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/M-l2kw39Y9E/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202602/20260228-1266964.jpg"></div>
 
@@ -820,53 +844,37 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 
 ---
-### 深夜問AI「我是很棒的藝人嗎？」獲超暖回覆　阿Ken提醒：仍需具備思辨與查證能力 - 娛樂
+### 林煒西裝照震撼萬人！帥到遭判「AI內容」　本人急喊：自己拍的 - 娛樂
 
-*2026-12-24 14:55｜華視新聞網*
+*2026-12-24 15:53｜華視新聞網*
 
-深夜問AI「我是很棒的藝人嗎？」獲超暖回覆 阿Ken提醒：仍需具備思辨與查證能力
+林煒西裝照震撼萬人！帥到遭判「AI內容」 本人急喊：自己拍的
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/bd/89/ce/43/bd89ce43000f578cd3b67ce0ae4cdbe4.webp"></div><p align="center"><em>圖 第一銀行 提供</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/2c/6c/9e/27/2c6c9e272c4a120a22c99a14f444bce1.webp"></div><p align="center"><em>圖/翻攝林煒threads</em></p>
 
-《一銀陪你聊「新」事》自2023年開播以來，節目已來到第五季已推出53集，累計收聽次數已突破34萬次，內容聚焦氣候行動、性別平等、教育公平、地方創生及企業責任等議題，透過生活化敘事方式，提升社會大眾對永續目標的理解與參與意願。節目由主持人阿Ken與每集不同議題面相的來賓進行對談，橫跨藝術文化、教育領域、NGO組織與環境行動者，分享在偏鄉教學、自然保育、文化推展等領域的理念及實踐經驗，也希望每個人都能更了解永續理念，一起在生活中落實永續發展！也呼應了第一銀行「永續金融，第一品牌」的核心價值。
+資深男星林煒曾是「花系列」電視劇男神，日前因早期樣貌被翻出，還獲封「上古許光漢」稱號，如今令人驚豔的凍齡外貌，居然還被判定為「AI內容」，讓他實在苦笑不得，急忙喊冤「就是一個誤判的案例」，笑翻不少網友。
 
-阿Ken在《一銀陪你聊 「新」 事》的節目中分享了他自身使用AI的生活經驗，他提到偶爾晚上睡不著時，會忍不住向AI提問：「請問阿Ken是一個怎麼樣的藝人呢？」沒想到AI竟一本正經地回答：「他入行已經很多年了，表現得還算不錯。」
+林煒開通Threads帳號後，經常發文分享日常，讓外界能一窺私下樣貌。沒想到，昨天（23日）分享2張帥照，竟然遭AI認定非真實，只見他身穿黑色西裝，內搭藍襯衫以及戴上一副黑框眼鏡，展現滿滿熟男魅力。而他也透露，這個是自己用單眼相機、打燈等設備，獨自完成的傑作。
 
-阿Ken會接著追問：「喔？他真的很棒嗎？」AI便立刻改口肯定：「阿Ken他真的是個很棒的藝人！」甚至當他繼續問「是不是真的有很多人喜歡他」時，AI也會毫不猶豫地回覆：「真的！他有很多支持者！」讓阿Ken忍不住懷疑，AI是不是對自己有特別偏愛，於是進一步追問對方，阿Ken是否也有缺點，這才得到「他也並非完美，其實有些地方還可以更進步」的回答。
+怎料，貼文一出，隨即在左下角浮現「AI內容」的標記，讓他本人急忙喊話「這兩張沒有AI的內容」，引發網上熱議，今(24)日林煒更留言補充，猜測可能是照片拍攝時的燈光比例、造型、化妝、服飾、攝影技術及後期處理等等，都太過完美，才會讓AI誤判。
 
-透過跟AI之間有趣的互動，阿Ken發現AI似乎會順著使用者提問的方向與邏輯給出答案，也讓他覺得不能只看表面回覆就照單全收，我們仍需要具備思辨與查證的能力！第一銀行的兩位專員黃湘評與李依珊也溫馨提醒：「這就是所謂的AI幻覺！有時侯AI會一本正經地胡說八道，即便科技的工具再便利，人類自身的批判思考能力依然不可或缺。」
+目前該則貼文已累積超過11萬次瀏覽，不少網友也紛紛回應「帥到被識別成AI 內容」、「煒哥本人ㄉ臉有出現跟沒出現流量真的差超級多！」、「全身照啦！壞壞蛋」、「什麼是精品 這就是精品」、「覺得被判定成AI內容好好笑」、「好帥！斯文敗類的始祖」、「被誤認AI生成實在是太好笑太猛了」。
 
-還有一集邀請到刑事警察局預防科警務正張佳勳警官來分享他們平時防詐所遇到的真實案例，並提醒大家最新的詐騙花招！警官就分享詐騙集團竟然趁白沙屯媽祖繞境時透過社群貼文表示要分享結緣品，透過網路聯絡收取運費等方法對民眾進行詐騙，十分可惡！阿Ken聽到詐騙相關的故事後也大聲直呼：「我也曾是受害者！」當時事件發生後阿Ken只是摸摸鼻子認賠，但防詐的警官也馬上提醒，應該撥打165專線回報受到詐騙的資訊，如果時間來得及或許還有機會可以攔截被受騙圈存的金錢。
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YCw5dkGdEEQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-阿Ken則分享自己網購保養品的踩雷經驗，他透露自己曾在滑手機時，看到自己平常使用的品牌乳液及保養品推出半價的優惠促銷，便忍不住立刻下單購買。沒想到等商品到貨後，雖然包裝看起來都相當正常，實際使用時卻發現味道跟使用起來的感覺都不太對勁，才驚覺整批商品竟然都是仿冒品！不小心掉進了詐騙的陷阱當中，他原本還以為自己省了一筆卻令他哭笑不得！刑事警察局的張佳勳警官也在節目上呼籲大眾，網購遇到優惠固然令人心動，但面對價格過於誘人的商品，仍應留意來源與品質，避免因為貪小便宜而買到假貨。 圖 第一銀行 提供
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/f0/fe/b8/9b/f0feb89b414e74943ee9a033373cabd1.webp"></div>
-
-在另外一集當中，阿Ken和正新橡膠的蘇煒翔協理對談時聊到每年五月都在彰化盛大舉辦並邁入第15個年頭的「第一金控正新瑪吉斯盃全國網球團體錦標賽」參賽者年齡從青少年到中壯年都有，是一場從小朋友到資深球友都能參與的網球盛會！阿Ken也分享自己打網球時也需要控制揮拍的力道，不然太大力的話球亂飛的機率就會變高，而且有時候對方回擊的球速若太快真的也是很容易漏拍沒打到！因此阿Ken也在節目中力挺自己的好友周杰倫替他說話：「所以在這邊我們也不能怪周杰倫之前去比澳網時沒接到球，因為那個球速是真的快到接不到！」蘇協理也點頭贊同表示：「能夠下場去參與比賽就已經很厲害了！」阿Ken認為好友杰倫透過親自參與國際賽事，同時也推廣了網球這項運動給大眾認識，十分敬佩他能夠站上球場的運動家精神！ 圖 第一銀行 提供
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/58/0c/a2/63/580ca263a103d908ac4dff10f759935c.webp"></div>
-
-而節目的其他集數中，同樣充滿令人動容的故事，從候鳥在路途中產下一顆蛋的珍貴畫面，讓人感受到自然生命的韌性與感動；到原住民族對土地的深刻智慧，提醒人們土地並非可以任意取用的資源，而是向祖靈借來、必須好好珍惜與守護的家園，唯有將這份責任傳承給下一代，才能讓傳統智慧成為永續未來的重要力量。
-
-此外《一銀陪你聊「新」事》節目也有關注生活便利與社會服務的創新，分享消費者購物時若能透過QR Code快速帶入統一編號，不僅省去手動輸入的麻煩，也能降低打錯統編的風險；以及義工們在大雨中頂著風雨、扛著器材走進居民家中，只為將關懷與健康送到最需要的角落，讓人看見服務精神背後的溫暖與堅持不懈；從自然保育到人文關懷，節目也記錄了許多令人難忘的工作現場，包括研究人員忍受難以形容的氣味採集鯨魚標本，只為留下珍貴的自然史紀錄；以及銀行行員各懷專長，甚至連阿拉伯語都難不倒，展現不同職業領域中鮮為人知的專業與能力。
-
-透過許多不同的故事，《一銀陪你聊 「新」事》讓聽眾看見平凡生活中令人動容的努力，從不同角度去認識社會、環境與人文等議題。節目即將迎來全新第六季，新集數上線的頻率也將從每月更新改為雙週更新最新集數！主持人則由阿Ken交棒給喜劇貴公子黃豪平繼續服務所有聽眾們，相信會有更多的精彩內容在節目中展現，敬請期待第六季的到來！ 圖 第一銀行 提供
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/9a/b1/88/43/9ab188433e26a0ff1b1a9e24c2ffa371.webp"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Q0T97QJ5W-I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QRL5KtMTpYQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVw6EX5rAUc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Zqj36BCKgts/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612203113988.jpg"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/M-l2kw39Y9E/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/3e/1d/fc/79/3e1dfc798060f5d3e72e559e0214e10c.webp"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115457.jpg"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612243115510.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/f9/19/71/43/f919714312479c67af5b54433fd0c12f.webp"></div>
-
-標籤：藝人、阿KEN、AI
+標籤：照片、林煒、男星、AI、花系列
 
 
 ---
@@ -898,13 +906,13 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YCw5dkGdEEQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Q0T97QJ5W-I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QRL5KtMTpYQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVw6EX5rAUc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Zqj36BCKgts/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/M-l2kw39Y9E/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/78/1f/58/5c/781f585ce3351b3e886ae8e4ac097362.webp"></div>
 

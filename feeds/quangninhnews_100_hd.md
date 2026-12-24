@@ -392,7 +392,7 @@
 
 （本报讯）背上行囊，远离城市的喧嚣，走进乡村和山区，闻一闻泥土的芬芳，体验农家的日常生活：种稻、摘八角、捕鱼……在越南广宁，这些新鲜而独特的体验正逐渐成为农业旅游的新风尚。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXXek7IXEYxxjjzDXU8BNLseY-qWFfNV3_GZ7BNvvSJ-9qOhe80KnFDCtAf9R4SmloUYWbDphP6fwJTMEHsmcmp_JwPrwglBeR2c4vIK_0W_J0_HXIs9lGwjY59C7DENTFcm-2-n9RbqI80YpyjRRg7s/1797094715349-1584671167053188786-5939033793570217764-ec59b376002a3e9979f920d42dda7c57.jpg.avif"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXXek7IXEYxxjjzDXU8BNLseY-qWFfNV3_GZ7BNvvSJ-9qOhe80KnFDCtAf9R4SmloUYWbDphP6fwJTMEHsmcmp_JwPrwglBeR2c4vIK_0W_J0_HXIs9lGwjY59C7DENTFcm-2-n9RbqI80YpyjRRg7s/1797094715349-1584671167053188786-5939033793570217764-ec59b376002a3e9979f920d42dda7c57.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 先安乡梯田风光。
 
@@ -1066,7 +1066,7 @@
 
 <div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZmVSKvDINvgON2kCNpaXwIRwkWo7HDDePdEdFzWUEo3RbIX0PV2liqicwxCg4uAwA/anh-hessen-6465.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZCvd-HqyL3nCFbVfIaifXe6pkIDPtIwdNS4ONiuH9iu/dc-bt.jpg.avif"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZCvd-HqyL3nCFbVfIaifXe6pkIDPtIwdNS4ONiuH9iu/dc-bt.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 越共中央委员、广宁市委书记、广宁市国会代表团团长管明强在会谈中发言。
 
@@ -1076,7 +1076,7 @@
 
 黑森州负责联邦、欧洲及国际事务的国务秘书卡琳·穆勒在会谈中发言。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXbsn0yD0hoPdHFwgmfS1rh57Ot-5LEbLa_z2HzMrdqygRbIX0PV2liqicwxCg4uAwA/tang-qua-hessen.jpg.avif"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXbsn0yD0hoPdHFwgmfS1rh57Ot-5LEbLa_z2HzMrdqygRbIX0PV2liqicwxCg4uAwA/tang-qua-hessen.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 越共中央委员、广宁市委书记、广宁市国会代表团团长管明强向黑森州负责联邦、欧洲及国际事务的国务秘书卡琳·穆勒赠送纪念品。
 
@@ -1452,7 +1452,7 @@ Con Ong－Hòn Nét港区的物流作业。
 
 （本报讯）在2027年亚太经合组织（APEC）越南年期间，广宁市将承办两场重要的部长级会议，分别为预计于2027年9月举行的APEC中小企业部长级会议，以及预计于2027年10月举行的APEC财长会。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXSEihxsuBAUK3lEiIXQkfutenZjh-dq4oGIlm2UGkg2DbDfyU0i6rcmYgRQg6gcOcA/1795157401520-apec-6766-jpg.jpg.avif"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXSEihxsuBAUK3lEiIXQkfutenZjh-dq4oGIlm2UGkg2DbDfyU0i6rcmYgRQg6gcOcA/1795157401520-apec-6766-jpg.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 代表们在广宁实地考察各场会议相关活动的举办场地。
 
@@ -1670,7 +1670,7 @@ APEC财长会预计为期4天，参会人数约500人，包括来自APEC 21个�
 
 本届橙子节将在万安二村文化馆举行，并结合万安地区各橙园的参观体验活动开展。今年的云屯橙子节以橙园、橙农、橙产品以及当地文化特色为主体，旨在搭建平台，让当地民众和游客参观、了解传统种橙技艺，亲身体验柑橘的管护、采摘过程，并在果园里品尝新鲜果实。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXWsNWpDEFKY3Aa1vC08_xun_vZPA1T8v5GsfBKw8QFQJ3i1lMVzAam65mHt46I6LIw/1000139638-3484-11zon.jpg.avif"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXWsNWpDEFKY3Aa1vC08_xun_vZPA1T8v5GsfBKw8QFQJ3i1lMVzAam65mHt46I6LIw/1000139638-3484-11zon.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 云屯橙进入收获季。
 
@@ -1856,7 +1856,7 @@ APEC财长会预计为期4天，参会人数约500人，包括来自APEC 21个�
 
 然而，由于尚处新开工阶段，上述工业园区目前大多正处于征地拆迁及场地清理阶段。为抢抓建设工期，广宁市正指导相关单位和地方集中攻坚土地征收、补偿及安置难题，明确分阶段交地时间节点；同时督促投资业主调集人力、机械设备及资金力量，做到“交地一块、开工一块”。此举不仅旨在完成投资审批手续，更致力于早日建成配套齐全的技术基础设施，具备承接二次投资项目的条件，切实把规划土地转化为现实生产力。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-8pTfvdx5W-1iEjZMvCIKf7/ht2.jpg.avif"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-8pTfvdx5W-1iEjZMvCIKf7/ht2.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 投资商正在加紧推进白藤工业园区的场地平整及完善工作。
 
@@ -1970,7 +1970,7 @@ APEC财长会预计为期4天，参会人数约500人，包括来自APEC 21个�
 
 与会代表参观展销会各展位。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXUlLTXgIQJWa6UHzhyMHK3ghL30h7dtxYy6nqPdmtCcXecTiu4mFV4_cgITw3Q_IDw/duc-7390-11zon.jpg.avif"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXUlLTXgIQJWa6UHzhyMHK3ghL30h7dtxYy6nqPdmtCcXecTiu4mFV4_cgITw3Q_IDw/duc-7390-11zon.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 与会代表参观数字化转型展位，了解通过直播推介产品的活动。
 
@@ -1994,7 +1994,7 @@ APEC财长会预计为期4天，参会人数约500人，包括来自APEC 21个�
 
 (本报讯）煤炭行业机械制造业的发展，正通过满足国外合作伙伴需求的产品逐步展现出来。在越南煤炭矿产工业集团机械制造股份公司，来自日本的订单以及与挪威合作伙伴开展的合作项目，正助力企业开拓新的市场，逐步彰显其制造能力。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-8gwpyA3_30FIX_zip0x4tFGQ1lP250l0_Tc1wW7AcXFUurkb9WPDe509O44o2mQ99S1spBSsE00GI75X0xfcU/ban-tin-tieng-trung00-02-45-10still115.jpg.avif"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-8gwpyA3_30FIX_zip0x4tFGQ1lP250l0_Tc1wW7AcXFUurkb9WPDe509O44o2mQ99S1spBSsE00GI75X0xfcU/ban-tin-tieng-trung00-02-45-10still115.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 越南煤炭矿产工业集团机械制造股份公司向日本出口的第九批产品
 
@@ -2110,7 +2110,7 @@ APEC财长会预计为期4天，参会人数约500人，包括来自APEC 21个�
 
 <div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-8gwpyA3_30FIX_zip0x4sw_YjSYVslcH-K0jWI017H/duc.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-8gwpyA3_30FIX_zip0x4uluf8811gQUXv5mTpd2-Fp/2.jpg.avif"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/BgHQboX92BreR9gRDZi8l-8gwpyA3_30FIX_zip0x4uluf8811gQUXv5mTpd2-Fp/2.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 广宁市人民委员会副主席黎文映在会议上发表讲话。
 
@@ -2636,7 +2636,7 @@ Halong Sailing Festival 2026
 
 横模队球员（浅蓝色球衣）在对阵东五队的比赛中庆祝攻入制胜球。
 
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXUSwM6jOYJ1v1eTeXtLi8-onGMOPSAN92x6x2W3eU9iH/9999-11zon.jpg.avif"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXUSwM6jOYJ1v1eTeXtLi8-onGMOPSAN92x6x2W3eU9iH/9999-11zon.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 陆魂队球员（黑色球衣）与横模队球员（蓝色球衣）在比赛中展开拼抢。
 

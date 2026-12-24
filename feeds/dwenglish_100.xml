@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-24T03:37:00+00:00</updated>
+  <updated>2026-12-24T08:36:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,28 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/india-news-dense-fog-descends-over-new-delhi/live-80290669?maca=en-rss-en-all-1573-rdf</id>
+    <title>India news: Dense fog descends over New Delhi</title>
+    <updated>2026-12-24T08:36:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Dense fog to blanket over other states like Uttar Pradesh, Bihar, Punjab and Haryana too. Plus, Sheikh Hasina has reportedly signaled that she is hoping to return to Bangladesh by December 26th night.
+</p>]]></content>
+    <link href="https://www.dw.com/en/india-news-dense-fog-descends-over-new-delhi/live-80290669?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Dense fog to blanket over other states like Uttar Pradesh, Bihar, Punjab and Haryana too. Plus, Sheikh Hasina has reportedly signaled that she is hoping to return to Bangladesh by December 26th night.</summary>
+    <category term="News"/>
+    <published>2026-12-24T08:36:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/germany-news-women-shoulder-more-work-over-christmas-holiday/live-80290454?maca=en-rss-en-all-1573-rdf</id>
+    <title>Germany news: Women shoulder more work over Christmas holiday</title>
+    <updated>2026-12-24T08:19:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Christmas is a time of gathering for friends and family, but research shows that a disproportionate amount of responsibility falls on women during the festive period. It can be a lonely time for many others too.
+</p>]]></content>
+    <link href="https://www.dw.com/en/germany-news-women-shoulder-more-work-over-christmas-holiday/live-80290454?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Christmas is a time of gathering for friends and family, but research shows that a disproportionate amount of responsibility falls on women during the festive period. It can be a lonely time for many others too.</summary>
+    <category term="News"/>
+    <published>2026-12-24T08:19:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf</id>
     <title>US, China extend trade truce by six months amid AI chip tensions</title>
@@ -207,28 +229,6 @@
     <summary>Sheikh Hasina says she will return to Bangladesh between December 25 and 27. Meanwhile, rescue operations continue in the aftermath of the coal mine blast in West Bengal.</summary>
     <category term="News"/>
     <published>2026-12-23T08:25:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/clint-eastwood-hollywood-star-and-director-dies-at-96/a-80283173?maca=en-rss-en-all-1573-rdf</id>
-    <title>Clint Eastwood, Hollywood star and director, dies at 96</title>
-    <updated>2026-12-23T07:57:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Eastwood rose to fame as a spaghetti western star. The Oscar-winning actor and filmmaker continued directing until 2024.
-</p>]]></content>
-    <link href="https://www.dw.com/en/clint-eastwood-hollywood-star-and-director-dies-at-96/a-80283173?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Eastwood rose to fame as a spaghetti western star. The Oscar-winning actor and filmmaker continued directing until 2024.</summary>
-    <category term="World"/>
-    <published>2026-12-23T07:57:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318?maca=en-rss-en-all-1573-rdf</id>
-    <title>Kenya: Ebola outbreak over, says Health Ministry</title>
-    <updated>2026-12-23T06:32:00+00:00</updated>
-    <content type="html"><![CDATA[<p>The countdown to Ebola-free status began when the last patient was discharged from the hospital on November 11. But the outbreak continues in DR Congo.
-</p>]]></content>
-    <link href="https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318?maca=en-rss-en-all-1573-rdf"/>
-    <summary>The countdown to Ebola-free status began when the last patient was discharged from the hospital on November 11. But the outbreak continues in DR Congo.</summary>
-    <category term="News"/>
-    <published>2026-12-23T06:32:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/christmas-comes-early-for-spain-s-el-gordo-lottery-winners/a-80281974?maca=en-rss-en-all-1573-rdf</id>

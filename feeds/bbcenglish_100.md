@@ -1,6 +1,6 @@
 ### Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment
 
-*2026-12-24 07:48*
+*2026-12-24 08:44*
 
 Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.
 
@@ -8,7 +8,7 @@ Ukrainians are hoping the first nationwide truce since the spring will bring som
 ---
 ### Drone restrictions introduced at over 150 UK defence sites
 
-*2026-12-24 00:00*
+*2026-12-24 09:11*
 
 The airspace restrictions follow a string of high-profile incidents at military bases in recent months.
 
@@ -30,7 +30,7 @@ The Church is facing accusations that the appointment system is gridlocked by po
 
 
 ---
-### Inside King's choice to deliver 'personal' Christmas message from Highgrove
+### Why the King's Christmas message is coming from Highgrove this year
 
 *2026-12-23 22:00*
 
@@ -43,6 +43,14 @@ The contents of the King's message is being kept under wraps, but the Hawkstone 
 *2026-12-23 23:54*
 
 In a statement, the company justified its decision by claiming Ukraine had engaged in "extensive" unauthorised drone activity.
+
+
+---
+### Medal thieves are scum of the earth, MP Carns says
+
+*2026-12-24 08:41*
+
+Ex-armed forces minister Al Carns hopes a £50,000 reward will make the thieves "rat each other out".
 
 
 ---
@@ -78,14 +86,6 @@ Heavy rains caused a landslide that destroyed homes, wiped out part of a highway
 
 
 ---
-### US and China agree to extend trade truce by six months
-
-*2026-12-24 04:50*
-
-The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.
-
-
----
 ### Farage taxes not being investigated by HMRC, Reform UK says
 
 *2026-12-24 01:50*
@@ -102,7 +102,7 @@ Restoration work at one of Christianity's holiest sites is expected to be comple
 
 
 ---
-### Watch: Santa takes to the skies, seas and slopes around the world
+### Watch: Santa takes to the slopes, seas and skies around the world
 
 *2026-12-24 02:57*
 
@@ -136,7 +136,7 @@ Christmas comes with new challenges and opportunities for young people not in em
 ---
 ### The Papers: 'A fistful of memories and 'Have more babies'
 
-*2026-12-24 04:18*
+*2026-12-24 08:57*
 
 A majority of papers lead with tributes to Clint Eastwood, the legendary actor and director, who has died aged 96.
 
@@ -174,14 +174,6 @@ As shoppers try to drive down the cost of a Christmas dinner, some are turning t
 
 
 ---
-### £50k reward offered in hunt for ex-minister's stolen medals
-
-*2026-12-24 06:08*
-
-Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE were taken.
-
-
----
 ### Severe weather sweeps across US on busiest travel day before Christmas
 
 *2026-12-24 01:46*
@@ -190,11 +182,11 @@ Blizzard warnings are in place across large parts of the central US, with the th
 
 
 ---
-### South Korea's 'divorce of the century' closes as court confirms $700m settlement
+### US and China agree to extend trade truce by six months
 
-*2026-12-24 03:20*
+*2026-12-24 04:50*
 
-The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.
+The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.
 
 
 ---
@@ -203,6 +195,14 @@ The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.
 *2026-12-23 20:17*
 
 The broadcaster says journalists working for its Persian service and their families face escalating threats.
+
+
+---
+### South Korea's 'divorce of the century' closes as court confirms $700m settlement
+
+*2026-12-24 03:20*
+
+The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.
 
 
 ---
@@ -275,11 +275,3 @@ How much attention have you paid to what's happened in the world of sport over t
 *2026-12-24 07:57*
 
 Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?
-
-
----
-### Only eight to go... Ronaldo nears historic landmark with cup final goal
-
-*2026-12-23 19:20*
-
-Cristiano Ronaldo scores his 992nd goal to close in on 1,000 competitive goals as Al-Nassr beat Al-Ahli 3–1 in the final of the Saudi Super Cup.

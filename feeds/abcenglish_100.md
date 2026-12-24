@@ -1,4 +1,14 @@
-### Supré customers' card details stolen by hackers in six-week skimming attack
+### Job provider MatchWorks hit by cyber attack affecting 25,000 clients
+
+*2026-12-24 08:27｜Kate Ashton*
+
+Employment services provider MatchWorks is the latest organisation to be caught in a data breach, with some information suggesting unauthorised access to client Centrelink payment and health information.
+
+標籤：Data Privacy
+
+
+---
+### Mass credit card skimming attack hits Australian fashion brand Supré
 
 *2026-12-24 08:12｜Ange Lavoipierre*
 
@@ -10,7 +20,7 @@ Hackers have been stealing the credit card details from online shoppers making p
 ---
 ### Vision shows police officer mown down by car before death in custody
 
-*2026-12-24 08:01｜Lucy Murray, Andrea Mayes, and Yousuf Shameel*
+*2026-12-24 08:01｜Rachel Hagan, Lucy Murray, Andrea Mayes, and Yousuf Shameel*
 
 Confronting police vision is released showing an officer being hit by a car on a street in an outback WA town, hours before the alleged driver died in police custody.
 
@@ -54,6 +64,8 @@ Although the 2027 Netball World Cup in Sydney is supposed to inspire the next ge
 
 NT Police have confirmed more people are sleeping rough in the Darwin CBD, as businesses say antisocial behaviour is impacting trade.
 
+標籤：Community and Society、Alcohol、Antisocial Behaviour、Homelessness、Crime Prevention
+
 
 ---
 ### Shoppers flock for seafood, last-minute presents on Christmas Eve
@@ -70,7 +82,7 @@ Amidst the retail chaos triggered by the hack of Woolworths, collapse of David J
 
 *2026-12-24 05:31*
 
-Rescuers have located the bodies of three children and a missing boat, with two adults still unaccounted for, in a search near Bicheno off Tasmania's east coast.
+Rescuers have located the bodies of three children and a missing boat, with two adults still unaccounted-for, in a search near Bicheno off Tasmania's east coast.
 
 標籤：Marine Incidents
 
@@ -233,13 +245,3 @@ While children across Australia wake up to toys this Christmas, three sisters fr
 Marat Ganiev, 55, has pleaded guilty to charges relating to the death of 19-year-old Melbourne woman Isla Bell, whose remains were discovered at a tip in 2024.
 
 標籤：Courts
-
-
----
-### Twelve homes destroyed in Victorian bushfires near Ballarat
-
-*2026-12-24 01:27｜Jean Bell, Coco Veldkamp, and Elisha Walker*
-
-With a dozen homes destroyed in this week's Dereel grassfires in western Victoria, residents have raised concerns about delayed emergency alerts.
-
-標籤：Bushfires、Disaster and Emergency Response、Public Emergencies

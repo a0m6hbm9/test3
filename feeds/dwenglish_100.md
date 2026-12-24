@@ -1,3 +1,23 @@
+### India news: Dense fog descends over New Delhi
+
+*2026-12-24 08:36*
+
+Dense fog to blanket over other states like Uttar Pradesh, Bihar, Punjab and Haryana too. Plus, Sheikh Hasina has reportedly signaled that she is hoping to return to Bangladesh by December 26th night.
+
+標籤：News
+
+
+---
+### Germany news: Women shoulder more work over Christmas holiday
+
+*2026-12-24 08:19*
+
+Christmas is a time of gathering for friends and family, but research shows that a disproportionate amount of responsibility falls on women during the festive period. It can be a lonely time for many others too.
+
+標籤：News
+
+
+---
 ### US, China extend trade truce by six months amid AI chip tensions
 
 *2026-12-24 03:37*
@@ -173,26 +193,6 @@ Being lonely is never easy, but it can be especially painful at Christmas. DW ha
 *2026-12-23 08:25*
 
 Sheikh Hasina says she will return to Bangladesh between December 25 and 27. Meanwhile, rescue operations continue in the aftermath of the coal mine blast in West Bengal.
-
-標籤：News
-
-
----
-### Clint Eastwood, Hollywood star and director, dies at 96
-
-*2026-12-23 07:57*
-
-Eastwood rose to fame as a spaghetti western star. The Oscar-winning actor and filmmaker continued directing until 2024.
-
-標籤：World
-
-
----
-### Kenya: Ebola outbreak over, says Health Ministry
-
-*2026-12-23 06:32*
-
-The countdown to Ebola-free status began when the last patient was discharged from the hospital on November 11. But the outbreak continues in DR Congo.
 
 標籤：News
 

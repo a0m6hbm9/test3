@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-24T07:55:00.273000+00:00</updated>
+  <updated>2026-12-24T09:05:11.531000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,53 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/12q40r1n51ah5</id>
+    <title>☕️首次加入愛．Sharing LINE官方帳號，就送中杯熱拿鐵活動已圓滿結束，感謝大家的熱情參與！</title>
+    <updated>2026-12-24T09:05:11.531000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>🎄愛．Sharing 聖誕好康再加碼
+</p>
+<p>🎁百萬OPENPOINT限時大放送！
+</p>
+<p>❤️每成功邀請1位新好友，就獲得OPENPOINT 5點，不用抽獎！
+</p>
+<p>❤️邀越多、賺越多，最高可累積500點！
+</p>
+<p>☕️受邀新好友首次加入愛．Sharing LINE官方帳號，還可免費獲得CITY CAFE中杯熱美式1杯！
+</p>
+<p>你拿點數、好友喝咖啡
+</p>
+<p>🎁百萬點數及咖啡限量贈送，送完為止！
+</p>
+<p>👇立即邀好友領雙重好禮
+</p>
+<p>🔗 https://i-sharing-holiday-2026-part3.prod.linebot-tech.com/line-auth?from=pm1223
+</p>]]></content>
+    <link href="https://cofacts.tw/article/12q40r1n51ah5"/>
+    <summary>☕️首次加入愛．Sharing LINE官方帳號，就送中杯熱拿鐵活動已圓滿結束，感謝大家的熱情參與！</summary>
+    <published>2026-12-24T09:05:11.531000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://cofacts.tw/article/tDpCp6IBEY7yIwhpwAo8</id>
+    <title>有在Line的人注意了，趕快檢查一下你的手機，不然跨完年你的Line帳號可能就不見了。Line官方呢已經公告，如果你的Line以前只有綁定臉書，到現在都還沒有綁…</title>
+    <updated>2026-12-24T08:54:59.383000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>有在Line的人注意了，趕快檢查一下你的手機，不然跨完年你的Line帳號可能就不見了。Line官方呢已經公告，如果你的Line以前只有綁定臉書，到現在都還沒有綁定手機號碼，就必須在12月31日晚上11點59分前完成設定，不然呢帳號就會被刪除，連你以前買的貼圖，重要的聊天紀錄，都救不回來了。
+</p>
+<p>那要怎麼知道自己有沒有綁定呢？很簡單，跟著我做，先打開你的Line，點左下角的主頁，再點右上角的齒輪設定，找到我的帳號，看一下電話號碼這個欄位，如果已經有顯示手機號碼，那這次的刪除規定就不會影響到你，那如果呢裡面是空白的，趕快點進去，輸入自己尚未綁定其他Line帳號的手機號碼，完成驗證。
+</p>
+<p>還有，一點要特別注意，所有的設定直接在Line裡面操作就好，千萬不要點別人傳給你的認證連結，小心被詐騙，也記得幫家裡的爸爸媽媽檢查一下，不要等到帳號不見了才來想辦法。我是台中海線膜捷座的小芳，分享更多你不知道的手機實用小知識，記得追蹤我，也把這支影片分享給你身邊的朋友，我們下期再見。
+</p>]]></content>
+    <link href="https://cofacts.tw/article/tDpCp6IBEY7yIwhpwAo8"/>
+    <summary>有在Line的人注意了，趕快檢查一下你的手機，不然跨完年你的Line帳號可能就不見了。Line官方呢已經公告，如果你的Line以前只有綁定臉書，到現在都還沒有綁定手機號碼，就必須在12月31日晚上11點59分前完成設定，不然呢帳號就會被刪除，連你以前買的貼圖，重要的聊天紀錄，都救不回來了。</summary>
+    <published>2026-12-24T08:54:59.383000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/3ecbaxlvw904m</id>
     <title>【台灣 Pay 行動支付｜境外異常申請暨疑似盜刷事項說明】</title>
@@ -1885,32 +1932,5 @@
     <link href="https://cofacts.tw/article/3svlrg69gruzg"/>
     <summary>婦女再就業計畫自主訓練獎勵</summary>
     <published>2026-12-23T05:28:20.044000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/3s7o4fw8t3d5s</id>
-    <title>第一梯次11/29已經結訓每位姊妹學員都在昨日已經協助申請補助送件成功完成一個月內勞動部就會直接撥款到個人帳戶。</title>
-    <updated>2026-12-24T03:59:24.456478+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>第二梯次12/29也已經協助送件楊梅就業站審核中，因為申請人數眾多就業站審核完成後，掛號寄出給申請者要一個月的時間。
-</p>]]></content>
-    <link href="https://cofacts.tw/article/3s7o4fw8t3d5s"/>
-    <summary>第一梯次11/29已經結訓每位姊妹學員都在昨日已經協助申請補助送件成功完成一個月內勞動部就會直接撥款到個人帳戶。</summary>
-    <published>2026-12-23T05:28:20.044000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/2m7yeqqvy39t7</id>
-    <title>本人協助郭老師辦理第三梯次，婦女自主訓練計畫，學習AI智能運用，健康管理職能培訓，預計2027年1月份上課1天8小時就可申請政府的補助2萬元，報名12月20日截…</title>
-    <updated>2026-12-23T05:28:20.043000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[<p>本人協助郭老師辦理第三梯次，婦女自主訓練計畫，學習AI智能運用，健康管理職能培訓，預計2027年1月份上課1天8小時就可申請政府的補助2萬元，報名12月20日截止，有想進一步了解可以與我聯絡填寫報名表。
-</p>]]></content>
-    <link href="https://cofacts.tw/article/2m7yeqqvy39t7"/>
-    <summary>本人協助郭老師辦理第三梯次，婦女自主訓練計畫，學習AI智能運用，健康管理職能培訓，預計2027年1月份上課1天8小時就可申請政府的補助2萬元，報名12月20日截止，有想進一步了解可以與我聯絡填寫報名表。</summary>
-    <published>2026-12-23T05:28:20.043000+00:00</published>
   </entry>
 </feed>

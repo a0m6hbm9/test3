@@ -1,3 +1,129 @@
+### 瑞士经济学家呼吁制定国家战略
+
+*2026-12-24 08:33｜SWI swissinfo.ch*
+
+人工智能提高了企业生产率，也让一些人丢了工作。研究显示，近年来 瑞士 约有两万人因此失业，拥有大学学位或高级职业资格的人也未能幸免。瑞士经济学家呼吁制定国家战略，加强职业培训，帮助劳动者适应就业市场的变化。
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/b61496bae303e0e6e023b9b24081391864ef432d-92576573.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>人工智能与失业：“我们需要一项国家战略。”</em></p>
+
+人工智能与失业：“我们需要一项国家战略。” Keystone-SDA
+
+苏黎世联邦理工学院(ETH Zurich)经济研究中心(KOF)联合主任汉斯·格斯巴赫(Hans Gersbach)在接受瑞士德语区公共广播电视台SRF采访时表示，为应对当前这场变革，瑞士需要制定一项国家战略，并大力发展职业教育。
+
+人工智能为瑞士经济带来了机遇，但也对成千上万人的就业构成了切实威胁。据 经济研究中心上周发布的一项研究(英、德) ，近年来，瑞士已有约两万人因新技术的应用而失业。
+
+“拥有大学学位或高级职业资格的人也未能幸免。尤其是在软件行业以及编程、广告和市场营销等领域，如今完成某些工作所需的时间比过去大大缩短，需要的人手也相应减少，”格斯巴赫说。
+
+在这位经济学家看来，这场变革的速度超出了预期。“人工智能的影响远比几年前人们预想的要大，”他说。
+
+尽管就业受到冲击，格斯巴赫仍认为，瑞士经济可以继续增长。事实上，全球算法技术的蓬勃发展正为经济增长注入动力，带动了对数据中心和信息技术(IT)基础设施的投资，也为工业企业带来了新的订单。随着大量日常办公事务实现自动化，办公效率也大幅提高。
+
+不过，要想抓住这些机遇，同时保持竞争力，瑞士需要制定一项国家战略。格斯巴赫提出了四项优先任务：加强基础设施建设，加大对商业数据中心的投资；制定适当的数据保护法规；推进网络安全体系现代化；支持中小企业应用人工智能。
+
+在监管方面，格斯巴赫认为，瑞士不宜照搬欧盟《人工智能法案》(AI Act)，而应对现行法规作出有针对性的调整。日益加剧的网络安全风险也令人担忧。“企业和公共部门必须尽快更新过时的安全和加密协议，”他说。
+
+职业教育也将发挥关键作用。“我们迫切需要加强技能培训，让那些就业可能受到冲击的劳动者学会在工作中运用人工智能，”格斯巴赫说。此举旨在帮助他们适应变化，掌握市场所需的新技能。
+
+这项工作应由政府牵头，高校、培训机构和企业共同参与。“总体规划和框架条件必须由联邦政府确定。相关讨论已经展开，但明年必须进一步推动这项工作，争取作出明确决策，”格斯巴赫说。不过，他认为，瑞士没有必要采取高度干预性的产业政策，动用巨额财政补贴支持本国人工智能模型的研发。
+
+“最让我有信心的是，人工智能终于如人们长期期待的那样，提高了生产率，为瑞士的经济繁荣提供了支撑，”他说：“不过，令我担忧的是，瑞士有可能在技术上落后于人。”
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=1200&ssl=1&quality=75"></div>
+
+
+---
+### 巴基斯坦西北部爆炸　官员：至少10死
+
+*2026-12-24 08:20｜更新：2026-12-24 08:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92592247.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社白夏瓦24日电） 巴基斯坦西北部开柏普赫图赫瓦省一场葬礼今天发生爆炸，紧急应变单位等官员表示，事件造成至少10人死亡、19人受伤；省政府发言人则说有13人死亡、25人受伤。
+
+开柏普赫图赫瓦省（Khyber Pakhtunkhwa）政府发言人毕鲁（Simour Bilour）公布的伤亡人数为13死25伤，高于其他官员的说法。
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
+当地紧急应变单位发言人费齐（Bilal Ahmed Faizi）指出，爆炸发生时民众正在进行葬礼祈祷，已造成10人死亡、19人受伤，部分伤者伤势危急。
+
+
+---
+### 美国晶片法案对中国与全球贸易有何影响
+
+*2026-12-24 08:05｜更新：2026-12-24 08:35｜SWI swissinfo.ch*
+
+（法新社纽约24日电） 美国国会本周通过法案，严格限制中国取得用于训练尖端人工智慧（AI）系统的美国先进晶片。
+
+这些新措施也限制美国盟友向中国出口晶片制造技术，将如何影响全球贸易与科技业？
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
+美国总统川普（Donald Trump）不排除动用否决权，并警告新法案「很可能引发大规模贸易战，甚至更糟」。
+
+不过，联邦众议院21日无异议通过这项法案，川普若要否决恐怕不容易。国会议员能以2/3多数推翻总统否决。
+
+乔治城大学（Georgetown University）安全与新兴科技中心（Center for Security and Emerging Technology）分析师费尔德盖斯（Jacob Feldgoise）说：「有鉴于国会对法案的支持程度，如果这套法案最后没有签署成为法律，我会很意外。」
+
+中国企业原本就已大多无法直接取得效能最强的美国AI晶片，未来也将无法使用海外的资料中心。
+
+欧洲议会贸易委员会主席、德国籍议员朗吉（Bernd Lange）建议预先准备好因应美国法案的措施。这项法案试图要求盟友也实施类似的出口限制。
+
+朗吉点名「阻断法」（blocking statute），该法禁止欧盟企业和法院遵守特定外国制裁法律；他也提到另一项从未动用、俗称「火箭筒」（bazooka）的工具，用意是吓阻其他国家对欧盟施加地缘政治压力。
+
+
+---
+### 闯中国驻日大使馆　自称爱国日本男子获缓刑
+
+*2026-12-24 08:05｜更新：2026-12-24 08:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92592262.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社东京24日电） 日本一名前自卫队员持刀闯入中国驻日本大使馆，并扬言会有其他爱国者杀害中国外交官，日本法院今天判他有罪，但给予缓刑。
+
+东京地方法院判处村田晃大（Kodai Murata）1年6个月徒刑，但考量他案发时的精神状态等因素，宣告缓刑。
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
+村田晃大今年3月越过大使馆的带刺铁丝网围篱，并对馆内人员说：「日本的爱国者将代替诸神，赐你们一死。」
+
+他接着要求与大使会面，坚称许多日本民众对北京当局对日态度强硬感到「愤慨」。
+
+根据判决书，他还说：「我现在来这里直接谈判，是出于爱国心。」
+
+日本首相高市早苗去年11月暗示，如果台湾遭到攻击，日本可能介入，日中关系此后持续紧张。
+
+
+---
+### 美法官暂缓川普政府索马利亚难民遣返计画
+
+*2026-12-24 07:35｜更新：2026-12-24 08:06｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92592129.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社华盛顿23日电） 美国联邦法官今天暂缓执行川普政府的一项计画，这项计画拟遣返尚未取得美国永久居留权的索马利亚难民。
+
+联邦地区法院法官明俊（Myong Joun，音译）对「索马利亚难民遣返政策」发布行政暂缓令，效期到明年1月8日，让双方有时间提出论点。这项政策将影响4440名索马利亚难民。
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
+明俊表示：「在这段期间，被告及他们的代理人不得实施或执行这项受到挑战的政策。」
+
+美国国务院上周宣布，尚未取得永久居留身分的索马利亚难民可能遭到遣返，因为他们对美国「外交政策造成严重不利后果」。
+
+国务院表示，索马利亚构成「持续的恐怖主义威胁」，索马利亚难民则是「威胁美国公共安全与国家利益的一类外籍人士」。
+
+国土安全部22日表示，尚未取得永久居留权的索马利亚难民必须在明年2月中之前离境，否则将面临遣返。
+
+国土安全部长穆林（Markwayne Mullin）在社群平台X发文说：「具难民身分的索马利亚公民可在2月15日前自行离境，领取3000美元和免费返国机票，否则将面临立即遣返和驱逐。」
+
+这是川普政府打压索马利亚移民社群的最新举措，总统川普经常贬低这个社群。
+
+国土安全部先前已撤销索马利亚人的临时保护身分（TPS）。这项身分可保障持有者免遭遣返，适用对象是因战争、自然灾害或其他特殊情况返回原籍国后可能面临危险的人士。
+
+
+---
 ### 美军古巴外海演习升高紧张　联合国吁保持冷静
 
 *2026-12-24 07:05｜更新：2026-12-24 07:40｜SWI swissinfo.ch*
@@ -7,8 +133,6 @@
 （法新社哈瓦那23日电） 美军在古巴外海展开演习，引发岛上居民恐惧、怀疑与反抗等不同反应。联合国也对双方「言辞升温」的风险表达关切，呼吁和平解决分歧。
 
 美军本周宣布将在古巴东南沿海的关达那摩湾（Guantanamo Bay）海军基地附近举行演习，但未透露演习规模及持续时间等细节。
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 这项宣布加上有报导指出美国总统川普正考虑对古巴共产党领导阶层采取军事行动，升高外界对这两个冷战时期宿敌可能在耶诞节前后爆发对抗的疑虑。
 
@@ -98,8 +222,6 @@
 
 国防部长胡斯帝尼亚诺（Ernesto Justiniano）说，「目前是25或26人」获救，但未提及有人死亡。
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
-
 他表示，从圣洛伦索德卢里亚卡尼（San Lorenzo de Luriacani）金矿撤出的矿工最终人数，仍有待警方确认。这座金矿位于拉巴斯以北约150公里的索拉塔（Sorata），官方先前通报有超过30名矿工受困。
 
 受困矿工自22日清晨起躲在矿坑内部的坑道，数小时没有食物和饮水，等待救援。
@@ -169,8 +291,6 @@
 （法新社纽约联合国总部23日电） 联合国安全理事会未能选出任期5年的新任秘书长，盖亚那外交官波拉德（Catherine Pollard）今天宣誓就任联合国临时秘书长。
 
 联合国大会（General Assembly）批准由资深联合国官员波拉德，自1月1日至2月28日代理秘书长职务。
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 她宣誓就职后表示：「我深知这项任命的特殊性。虽然本组织的领导阶层正处于交接期，但我们的工作不能因此中断。」
 
@@ -256,8 +376,6 @@ SK集团一名代表告诉法新社：「最高法院已维持下级法院的判
 
 这场两轮制大选原订于明年4月18日及5月2日举行。
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
-
 然而，多数政党对原订日期提出异议，担心若在5月1日劳动节假期隔天举行第二轮投票，可能让左翼候选人获得不公平的优势，因为法国法律规定投票前一天不得进行竞选活动。
 
 这项决定是在历经数周争议，并由内政部长努涅斯（Laurent Nunez）主导、与各政党协商后作成。
@@ -287,8 +405,6 @@ SK集团一名代表告诉法新社：「最高法院已维持下级法院的判
 （法新社棕榈滩23日电） 美国总统川普今天签署一项农业法案，延长农业计画，并延后实施共和党主导的粮食援助改革。在民主党即将掌控国会之际，两党议员罕见携手通过法案。
 
 参议院共和、民主两党上周联手，以压倒性多数通过法案，众议院则于前一周通过。
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 川普在佛罗里达州海湖俱乐部（Mar-a-Lago）签署法案时表示：「我很高兴地说，这场胜利是两党通力合作的成果。我对此感到自豪。」
 
@@ -1327,53 +1443,3 @@ SpaceX直播画面显示，这艘庞大的星舰火箭缓缓下降，稳稳停�
 黎智英依据中国于2020年在香港实施的「国家安全法」，被裁定串谋勾结外国势力，以及发布煽动刊物罪名成立，于2月遭判处20年徒刑。
 
 据报，黎智英正在港岛玛丽医院（Queen Mary Hospital）接受治疗。法新社记者在这家医院入口附近看见警车及便衣员警。 黎智英遭判的刑期，是港区国安法实施以来最重的刑罚，引发国际谴责。
-
-
----
-### 美进口无烟煤100%关税2027年初生效　台湾等国上限15%
-
-*2026-12-22 08:50｜更新：2026-12-22 09:05｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92582466.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社华盛顿21日电） 美国总统川普今天宣布，基于国家安全考量，将对进口无烟煤课徵新的100%关税，新关税将于美东时间2027年1月11日凌晨零时1分生效；台湾及日本、韩国等贸易伙伴的合计关税税率上限则为15%。
-
-川普（Donald Trump）在白宫发布的公告中表示：「无烟煤输入美国的数量及相关情况，已对美国国家安全构成威胁。」
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
-
-无烟煤又称硬煤，是一种高含碳量的化石燃料，在各类煤炭中拥有最高的能量密度，也是炼钢过程中的重要原料。
-
-公告中指出，来自台湾、日本、韩国、瑞士、列支敦斯登及欧洲联盟（European Union）成员国的进口无烟煤，合计关税税率上限为15%；来自英国的进口无烟煤则适用10%税率。这些税率与美国和上述贸易伙伴在贸易协议中议定的上限一致。
-
-美国本身也出口无烟煤。美国商务部基于国家安全理由展开调查后，美方于今天采取这项措施。商务部指控，向美国出口无烟煤的国家涉及不公平贸易及劳动行为。
-
-
----
-### 苏黎世州政府反对全面禁止智能眼镜
-
-*2026-12-22 08:30｜SWI swissinfo.ch*
-
-日益普及的 智能眼镜 引发人们对侵犯隐私等违法活动的担忧。如何在享有科技便利的同时保障公众隐私成为监管难题。苏黎世州政府认为，与其全面禁止，不如针对偷拍等滥用行为加强监管。
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/55484cfdd3e0e102eefb786253c8c01537fcdd4f-92560356.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>苏黎世州政府无意全面禁止智能眼镜的使用</em></p>
-
-苏黎世州政府无意全面禁止智能眼镜的使用 Keystone-SDA
-
-然而，苏黎世州无意对智能眼镜实施全面禁令，认为地方政府及私人场所经营者可自行制定相关使用规定。
-
-州政府认为，全面禁止配备摄像头和麦克风的智能眼镜有违比例原则(即政府或公权力采取的手段必须与要达成的目的相匹配，不能为了小目标去过度伤害个人权利)。
-
-此举不仅可能遏制创新，而且极易被规避，因为微型摄像头同样可以安装在其他设备上。此外，智能眼镜也能为视力障碍人士的日常生活提供便利。
-
-苏黎世州政府建议，由联邦层面制定符合国际标准的监管措施，而非实施全面禁令。
-
-州政府指出，问题不在于设备本身，而在于未经他人察觉的秘密摄录行为。现行数据保护法、民法及刑法已对此提供相应保障。
-
-苏黎世州政府认为，也无须在州层面禁止民众佩戴或携带智能眼镜进入体育场馆或游泳场所。这类场所通常由地方政府管理。地方政府可依据各地的内部规定或使用条款实施相关禁令，并拒绝违规者入场。
-
-州政府同时表示，在健身中心、诊所、托儿所等私人经营场所也没必要一概禁止智能眼镜。经营者可行使场所管理权，自行制定及实施相关规定。
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=1200&ssl=1&quality=75"></div>

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-24T08:12:00+00:00</updated>
+  <updated>2026-12-24T08:27:33+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -11,8 +11,22 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/matchworks-data-cyber-attack-centrelink-medical-information/107535870</id>
+    <title>Job provider MatchWorks hit by cyber attack affecting 25,000 clients</title>
+    <updated>2026-12-24T08:27:33+00:00</updated>
+    <author>
+      <name>Kate Ashton</name>
+    </author>
+    <content type="html"><![CDATA[<p>Employment services provider MatchWorks is the latest organisation to be caught in a data breach, with some information suggesting unauthorised access to client Centrelink payment and health information.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/matchworks-data-cyber-attack-centrelink-medical-information/107535870"/>
+    <summary>Employment services provider MatchWorks is the latest organisation to be caught in a data breach, with some information suggesting unauthorised access to client Centrelink payment and health information.</summary>
+    <category term="Data Privacy"/>
+    <published>2026-12-24T08:27:33+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-24/supre-card-details-skimming-attack/107535746</id>
-    <title>Supré customers' card details stolen by hackers in six-week skimming attack</title>
+    <title>Mass credit card skimming attack hits Australian fashion brand Supré</title>
     <updated>2026-12-24T08:12:00+00:00</updated>
     <author>
       <name>Ange Lavoipierre</name>
@@ -33,7 +47,7 @@
     <title>Vision shows police officer mown down by car before death in custody</title>
     <updated>2026-12-24T08:01:22+00:00</updated>
     <author>
-      <name>Lucy Murray, Andrea Mayes, and Yousuf Shameel</name>
+      <name>Rachel Hagan, Lucy Murray, Andrea Mayes, and Yousuf Shameel</name>
     </author>
     <content type="html"><![CDATA[<p>Confronting police vision is released showing an officer being hit by a car on a street in an outback WA town, hours before the alleged driver died in police custody.
 </p>]]></content>
@@ -100,6 +114,11 @@
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-24/nt-darwin-antisocial-behaviour-rough-sleeping-alcohol/107529962"/>
     <summary>NT Police have confirmed more people are sleeping rough in the Darwin CBD, as businesses say antisocial behaviour is impacting trade.</summary>
+    <category term="Community and Society"/>
+    <category term="Alcohol"/>
+    <category term="Antisocial Behaviour"/>
+    <category term="Homelessness"/>
+    <category term="Crime Prevention"/>
     <published>2026-12-24T06:21:11+00:00</published>
   </entry>
   <entry>
@@ -123,10 +142,10 @@
     <id>https://www.abc.net.au/news/2026-12-24/three-bodies-located-in-search-for-recreational-crayfish-boat/107535318</id>
     <title>Adults missing, three children found dead after 'absolute tragedy' off Tasmanian coast</title>
     <updated>2026-12-24T05:31:49+00:00</updated>
-    <content type="html"><![CDATA[<p>Rescuers have located the bodies of three children and a missing boat, with two adults still unaccounted for, in a search near Bicheno off Tasmania's east coast.
+    <content type="html"><![CDATA[<p>Rescuers have located the bodies of three children and a missing boat, with two adults still unaccounted-for, in a search near Bicheno off Tasmania's east coast.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-24/three-bodies-located-in-search-for-recreational-crayfish-boat/107535318"/>
-    <summary>Rescuers have located the bodies of three children and a missing boat, with two adults still unaccounted for, in a search near Bicheno off Tasmania's east coast.</summary>
+    <summary>Rescuers have located the bodies of three children and a missing boat, with two adults still unaccounted-for, in a search near Bicheno off Tasmania's east coast.</summary>
     <category term="Marine Incidents"/>
     <published>2026-12-24T05:31:49+00:00</published>
   </entry>
@@ -366,21 +385,5 @@
     <summary>Marat Ganiev, 55, has pleaded guilty to charges relating to the death of 19-year-old Melbourne woman Isla Bell, whose remains were discovered at a tip in 2024.</summary>
     <category term="Courts"/>
     <published>2026-12-24T01:37:36+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/dereel-community-meets-christmas-eve-after-bushfires/107534262</id>
-    <title>Twelve homes destroyed in Victorian bushfires near Ballarat</title>
-    <updated>2026-12-24T01:27:28+00:00</updated>
-    <author>
-      <name>Jean Bell, Coco Veldkamp, and Elisha Walker</name>
-    </author>
-    <content type="html"><![CDATA[<p>With a dozen homes destroyed in this week's Dereel grassfires in western Victoria, residents have raised concerns about delayed emergency alerts.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/dereel-community-meets-christmas-eve-after-bushfires/107534262"/>
-    <summary>With a dozen homes destroyed in this week's Dereel grassfires in western Victoria, residents have raised concerns about delayed emergency alerts.</summary>
-    <category term="Bushfires"/>
-    <category term="Disaster and Emergency Response"/>
-    <category term="Public Emergencies"/>
-    <published>2026-12-24T01:27:28+00:00</published>
   </entry>
 </feed>

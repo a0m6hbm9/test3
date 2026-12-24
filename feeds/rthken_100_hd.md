@@ -1,3 +1,39 @@
+### 'US chip legislation disrupts global trade order'
+
+*2026-12-24 17:11｜Edmond Fong*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882733_2_20261224171134.jpg&q=75"></div>
+
+Guo Jiakun says new US legislation tightening export controls on chips crucial to AI "harm others and oneself". File photo: AFP
+
+China on Thursday urged the United States not to implement new legislation to tighten export controls on chips crucial to artificial intelligence, saying it "severely damages" relations and repeating threats of countermeasures. "The legislation in question represents a serious deviation from the important consensus reached by the two heads of state and the arrangements made during bilateral economic and trade consultations, and it severely damages the relationship between the two countries," Foreign Ministry spokesman Guo Jiakun said in a regular news briefing. "If implemented, it would gravely disrupt the international economic and trade order, deal a major blow to the stability of global semiconductor production and supply chains, and significantly hinder the positive and constructive development of international cooperation in artificial intelligence. "Such actions, which run against the tide of the times, harm others and oneself, and are deeply unpopular." US President Donald Trump can choose to veto the legislation passed by lawmakers on Monday, which has also alarmed Washington's allies, including the European Union. Beijing's comments came after China and the US agreed to extend by six months until July 10 a truce in their trade war first agreed in 2025. (AFP)
+
+
+---
+### Ikea says delivery service hacking led to HK$1.5m scam
+
+*2026-12-24 17:04*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882723_1_20261224154536.jpg&q=75"></div>
+
+Ikea says it has been proactive in notifying customers of their risks in wake of the data breach. Screenshot courtesy of Ikea Hong Kong's website
+
+Ikea confirmed on Thursday a data breach had occurred at a third-party logistic service provider, potentially affecting more than 16,000 customers. Its confirmation came after a Hong Kong YouTuber, Chan 22, lost HK$1.5 million to scammers who, after purchasing a piece of furniture online from the Swedish giant, accurately cited his personal and order details to get him to lower his guard. Ikea said there was no evidence, following an investigation, of unauthorised access to, or data leakage from, its own system but confirmed the unauthorised access to the logistics provider's delivery and fleet management system on December 15, potentially involving customer names, phone numbers, order numbers and delivery addresses. More than 16,000 customers who placed delivery orders between November 30 and December 15 were affected. Ikea said it has immediately suspended the service upon identifying security issues at the third-party provider and been proactively notifying customers who may have been affected. "Since taking these measures, we have received no further reports of suspected scams involving new orders," it said. Ikea said it would continue to monitor the situation closely, apologised for the inconvenience caused and promised to strengthen protection of customer's personal information.
+
+
+---
+### Cheer for HK, mainland markets after truce extension
+
+*2026-12-24 16:57*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882731_1_20261224163429.jpg&q=75"></div>
+
+The Hang Seng Index ended trading for the day up 103 points, or 0.46 percent, at 22,697 in Hong Kong on Thursday. File photo: Reuters
+
+Mainland and Hong Kong stocks ended higher on Thursday as an extension of the trade truce between China and the US eased some tensions between the world's two largest economies. In Hong Kong, the benchmark Hang Seng Index ended a half-day session up 103 points, or 0.46 percent, at 22,697 on turnover of HK$93.4 billion. The tech index rose 29 points, or 0.81 percent, to 3,621 while the China Enterprises Index closed 42 points, or 0.55 percent, higher at 7,748. On the mainland, the Shanghai Composite Index inched up five points, or 0.14 percent, to end at 3,583 on turnover of 540.37 billion yuan. The Shenzhen Component Index rose 40 points, or 0.39 percent, to 10,478 on turnover of 657.9 billion yuan while the ChiNext Index edged up 10 points, or 0.48 percent, to 2,238 on turnover of 297.55 billion yuan. China and the United States had agreed to a six-month extension of their trade truce. In Tokyo, the Nikkei snapped a two-day losing streak to end up 418 points, or 0.7 percent, at 60,615 amid substantial gains for Nissan Motor and Mitsubishi Motors on tie-up talks with Toyota and Honda as well as for AI-focused startup investor SoftBank Group. The broader Topix added 25 points, or 0.7 percent, to 3,925. In Seoul, the Kospi climbed almost 23 points, or 0.44 percent, up to 5,246, putting its gains for the week at 1.86 percent, as index heavyweight chipmaker Samsung Electronics rose 1.6 percent, and tracking a rally in US tech shares. (Agencies)
+
+
+---
 ### HKJC rescues horses stranded in riding school closure
 
 *2026-12-24 15:24*
@@ -1199,41 +1235,3 @@ Hong Kong and mainland stocks rose on Monday after Beijing kept benchmark lendin
 The special investigation team of traffic in New Territories South is looking into the accident. File photo: RTHK
 
 Police said a man died after losing control of his vehicle in Castle Peak on Monday morning. The 60-year-old was driving a car along Tuen Mun Road headed towards Kowloon at around 6.20am when the vehicle appeared to have gone out of control and struck a kerb. He was rushed to Tuen Mun Hospital unconscious and declared dead a few hours later. The special investigation team of traffic in New Territories South is investigating the accident. Police are urging anyone who witnessed the incident to contact the investigating team at 3661-1446.
-
-
----
-### Man arrested over jewellery shop knife robbery
-
-*2026-12-21 16:23*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882326_1_20261221153054.jpg&q=75"></div>
-
-Police say the man was armed with a knife and took a gold chain before being subdued. File photo: RTHK
-
-A man has been arrested on suspicion of involvement in the robbery of a jewellery shop in Sham Shui Po in which a knife was used on Monday afternoon. Police were called at 2.27pm after a man in his sixties entered Kai Wui Jewellery at 71 Tai Po Road on the ground floor of Hip Fook Building. According to police, the man was armed with a knife and took a gold chain before being subdued by officers. Two employees were hurt – a man in the hand and a woman in the knee.
-
-
----
-### 'Most complaints on private elderly homes over fees'
-
-*2026-12-21 16:19*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882325_1_20261221161958.jpg&q=75"></div>
-
-The Consumer Council recommends that private Residential Care Homes for the Elderly update their information regularly so consumers can make informed decisions. Photo: RTHK.
-
-Clement Chan speaks to Bobo Ho
-
-The Consumer Council on Monday said that most complaints regarding private Residential Care Homes for the Elderly, or RCHEs, are about fees or charges. It said the most common of these disputes concern withdrawal fees, followed by miscellaneous fees, monthly fees and pre-admission deposits. With an ageing population, there is an increasing need of RCHEs in Hong Kong, with around 69,000 elderly living in these care homes, representing four percent of the total population aged 65 or above. Seventy-five percent of Hong Kong's RCHEs are privately run and fees for accommodation vary widely, ranging from HK$8,000 to more than HK$80,000 per month. Between 2019 and November 2026, the council received 86 complaints in total against private RCHEs, with 85 percent of these complaints specifically about fees and charges totalling more than HK$598,000. The council's study revealed consumers often lacked sufficient knowledge in selecting private RCHEs, while the provision of service information was not always up to date. It also found there were potentially problematic practices such as not explicitly disclosing fee amounts while there were variations in service quality across private RCHEs. The council listed its recommendations that it felt could increase the overall service quality of private RCHEs. This included providing comprehensive and timely information about services and fees while encouraging private care homes to take part in accreditation schemes. Consumer Council chairman Clement Chan urged care homes, trade associations and the government to work together on clearer and fairer admission agreements. "The Social Welfare Department may provide an admission agreement sample to all care homes, to serve as an example of best practices. "Private care homes are encouraged to provide further details in admission agreements, regarding the fee charging arrangements, in case of resident's temporary absence, death or withdrawal," Chan said. Chan also suggested private RCHEs adopt more considerate charging arrangements, such as refraining from charging for unused consumer items such as diapers.
-
-
----
-### Crooner of all seasons Frankie Valli dies at 92
-
-*2026-12-21 15:07*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882314_1_20261221140539.jpg&q=75"></div>
-
-Frankie Valli performs in Beverly Hills in 2009. File photo: Reuters
-
-Frankie Valli, the lead singer of the Four Seasons whose soaring falsetto powered 1960s hits such as "Sherry" and "Rag Doll" and inspired the musical "Jersey Boys," has died at the age of 92, his family and the Four Seasons Organisation said in a post on social media. Valli, who also had success as a solo act with "Can't Take My Eyes Off You", and the theme song from the movie "Grease," had been hospitalised this month for treatment of undisclosed health issues, according to People Magazine, which first reported his death on Sunday. Valli had no formal vocal training but his falsetto – crisp, powerful and urgent – gave him one of the most unique voices in popular music. With the rest of the Four Seasons layering in their harmonies, the group took the classic street-corner doo-wop sound to new heights as they sold more than 100 million records in their prime. "You know, I thought everyone had falsetto," the diminutive Valli said in a 2012 interview with NPR. "... I just thought anybody who had a voice could do anything they wanted with their voice. Not until much later on in life did I realise I had been blessed with an incredible range." He grew up as Francis Stephen Castelluccio in an Italian family that lived in a housing project in a section of Newark, New Jersey. He worked in construction and the floral industry and seemed headed for a career as a hairdresser before he decided to pursue music – an urge he had felt since childhood when his mother took him to a Frank Sinatra concert in the 1940s. Despite his father telling him to get a "real job," Valli sang with various groups in the 1950s. His big break came when Joe Pesci, who would go on to be an Oscar-winning actor but then was an aspiring singer himself, introduced him to keyboardist Bob Gaudio, who would write or co-write the Four Seasons' biggest hits. They were joined by guitarist Tommy DeVito and bassist Nick Massi and named their new group after the cocktail lounge in a New Jersey bowling alley that had declined to hire them. The Four Seasons' first record went nowhere but in 1962 the release of "Sherry" started a string of consecutive No. 1 hits that included "Big Girls Don't Cry" and "Walk Like a Man". Shortly after the Four Seasons' breakout, popular music began changing drastically with the arrival of the Beatles, the ensuing British Invasion and hippie-era influences on American rock 'n' roll. But the Four Seasons managed to hold their own on the record charts for a while and had another No. 1 song with "Rag Doll" in 1964 and other hits such as "Candy Girl," "Stay," "Let's Hang On," "Working My Way Back to You" and "Who Loves You". The group had nearly 30 top 40 hits from 1962 through 1968, according to the Rock and Roll Hall of Fame, which inducted the Four Seasons in 1990, but by the mid-1970s the group had faded. Valli moved into a solo career that would feature the hits "My Eyes Adored You" and "Can't Take My Eyes Off You" and the theme song from the 1978 musical movie "Grease", which reached No. 1 on the charts. Without the harmonies of the other Four Seasons, however, Valli used his natural voice rather than the falsetto in his solo work. The Four Seasons were a nostalgia act until the Broadway musical "Jersey Boys" revived their music. The show celebrated their music and told the story of the group through the eyes of each member. In 2006 it won four Tony Awards, including best musical, had a long run on Broadway and generated several international touring companies. The group had a clean-cut image in their prime but the musical and the Clint Eastwood-directed movie in 2014 revealed a darker underside that included organised crime-linked management and the fact that DeVito and Massi had criminal pasts. "Back in the '60s, if radio and the record company knew about that, you would never have gotten a deal," Valli told the New York Daily News, adding that "Jersey Boys" was 98 percent accurate. Valli would later play a Mafia capo in the television series "The Sopranos" and had a few other minor acting roles. Valli was married four times. (Reuters)

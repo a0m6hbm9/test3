@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://world.kbs.co.kr/chinese/index.htm</id>
   <title>KBS World 韓國廣播公司中文新聞</title>
-  <updated>2026-12-24T16:58:16+00:00</updated>
+  <updated>2026-12-24T17:22:46+00:00</updated>
   <author>
     <name>KBS World 韓國廣播公司中文新聞</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fworld.kbs.co.kr.ico</icon>
   <subtitle>KBS World 韓國廣播公司中文新聞 自動轉載 ─ 授權：版權屬韓國廣播公司（KBS）及公眾</subtitle>
+  <entry>
+    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91663]]></id>
+    <title>12月24日主要外汇牌价和韩国综合股价指数</title>
+    <updated>2026-12-24T17:22:46+00:00</updated>
+    <content type="html"><![CDATA[<p>韩国国际广播电台报道：顾客现钞买入价，1美元兑韩币的汇率是1比1361.00 1元人民币兑韩币的汇率是1比210.09；顾客现钞卖出价，1美元兑韩币的汇率是1比1314.20，1元人民币兑韩币的汇率是1比190.09。12月24日韩国综合股价指数（KOSPI）以5246.43点收 ...
+</p>]]></content>
+    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91663"/>
+    <summary>韩国国际广播电台报道：顾客现钞买入价，1美元兑韩币的汇率是1比1361.00 1元人民币兑韩币的汇率是1比210.09；顾客现钞卖出价，1美元兑韩币的汇率是1比1314.20，1元人民币兑韩币的汇率是1比190.09。12月24日韩国综合股价指数（KOSPI）以5246.43点收 ...</summary>
+    <published>2026-12-24T17:22:46+00:00</published>
+  </entry>
   <entry>
     <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91662]]></id>
     <title>韩国24日起正式提供远程医疗服务</title>
@@ -99,16 +109,6 @@
     <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91654"/>
     <summary>韩国国际广播电台报道：国际信用评级机构惠誉（Fitch）23日表示，维持韩国国家信用评级为“AA-”，评级展望为“稳定”。惠誉预计，韩国经济增长率今年将达到3.8%，明年为3.7%，此后随着半导体需求增速放缓，2028年将降至2.5%。惠誉还预测，韩国银行（央行）将在明年 ...</summary>
     <published>2026-12-24T11:06:52+00:00</published>
-  </entry>
-  <entry>
-    <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91653]]></id>
-    <title>SK海力士：明年将向人工智能及半导体基金出资100亿美元</title>
-    <updated>2026-12-24T10:08:42+00:00</updated>
-    <content type="html"><![CDATA[<p>韩国国际广播电台报道：SK海力士于24日发布公告称，为参与人工智能（AI）产业的长期发展并提高投资收益，公司决定向人工智能及半导体基金出资100亿美元（约合13.4万亿韩元）。出资期限为明年全年，出资方式为现金出资。SK海力士将通过设立外部基金，以间接投资的形式实施投资， ...
-</p>]]></content>
-    <link href="https://world.kbs.co.kr/service/news_view.htm?lang=c&amp;Seq_Code=91653"/>
-    <summary>韩国国际广播电台报道：SK海力士于24日发布公告称，为参与人工智能（AI）产业的长期发展并提高投资收益，公司决定向人工智能及半导体基金出资100亿美元（约合13.4万亿韩元）。出资期限为明年全年，出资方式为现金出资。SK海力士将通过设立外部基金，以间接投资的形式实施投资， ...</summary>
-    <published>2026-12-24T10:08:42+00:00</published>
   </entry>
   <entry>
     <id><![CDATA[https://world.kbs.co.kr/service/news_view.htm?lang=c&Seq_Code=91600]]></id>
