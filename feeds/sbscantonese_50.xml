@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast/sbs-cantonese</id>
   <title>SBS Cantonese（澳洲特別廣播服務粵語頻道）</title>
-  <updated>2026-12-24T10:44:00+11:00</updated>
+  <updated>2026-12-24T12:24:00+11:00</updated>
   <author>
     <name>SBS Cantonese（澳洲特別廣播服務粵語頻道）</name>
   </author>
@@ -10,6 +10,26 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.sbs.com.au.ico</icon>
   <subtitle>SBS Cantonese（澳洲特別廣播服務粵語頻道） 自動轉載 ─ 授權：版權屬澳洲特別廣播服務公司（SBS）及公眾</subtitle>
+  <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/what-is-agoraphobia/4fdzscui3</id>
+    <title>節日人潮令人不安？認識人群恐懼與廣場恐懼症</title>
+    <updated>2026-12-24T12:24:00+11:00</updated>
+    <content type="html"><![CDATA[<p>聖誕節及新年假期將至，不少人趁著這段時間與家人和朋友相聚，亦有人會相約外出，參加大型活動或聚會。近年澳洲及世界各地接連發生暴力及恐怖襲擊事件，或多或少令人對身處人多地方感到不安，甚至產生恐懼。今集邀請心理學家探討，如何克服人群恐懼，以及認識「廣場恐懼症」。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/what-is-agoraphobia/4fdzscui3"/>
+    <summary><![CDATA[聖誕節及新年假期將至，不少人趁著這段時間與家人和朋友相聚，亦有人會相約外出，參加大型活動或聚會。近年澳洲及世界各地接連發生暴力及恐怖襲擊事件，或多或少令人對身處人多地方感到不安，甚至產生恐懼。今集邀請心理學家探討，如何克服人群恐懼，以及認識「廣場恐懼症」。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
+    <published>2026-12-24T12:24:00+11:00</published>
+  </entry>
+  <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-news-24122026/xxeustl0a</id>
+    <title>SBS廣東話新聞 (2026 年 12 月 24 日)</title>
+    <updated>2026-12-24T11:10:00+11:00</updated>
+    <content type="html"><![CDATA[<p>2026 年 12 月 24 日 SBS 廣東話節目詳盡早晨新聞報道。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-news-24122026/xxeustl0a"/>
+    <summary><![CDATA[2026 年 12 月 24 日 SBS 廣東話節目詳盡早晨新聞報道。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
+    <published>2026-12-24T11:10:00+11:00</published>
+  </entry>
   <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cyber-crisis-fallout-coles-reaps-360m-extra-in-two-weeks-how-is-woolworths-fighting-back/3lsmqlx15</id>
     <title>【網絡危機餘波】Coles 兩周額外吸金 3.6 億 Woolworths 如何變陣救亡?</title>
@@ -30,11 +50,16 @@
   </entry>
   <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/mortgage-broker-explainer-bank-of-mum-and-dad-home-deposit-gift-or-loan/s01bhmyl9</id>
-    <title>【父母幫付首期】「送」與「借」都要申報？大額轉賬會被查問？</title>
+    <title>【父母付首期】「送」與「借」要申報？大額轉賬會被查問？</title>
     <updated>2026-12-24T09:00:00+11:00</updated>
+<<<<<<< HEAD
     <content type="html"><![CDATA[<p>靠「父母銀行」買第一間樓，首期是「送」還是「借」，各要準備甚麼文件，又會如何影響按揭審批？銀行何時會查問大額轉賬來源？何謂銀行認可的儲蓄？</p>]]></content>
+=======
+    <content type="html"><![CDATA[<p>靠「父母銀行」買第一間樓，首期是「送」，還是「借」，各要準備甚麼文件，又會如何影響按揭審批？銀行何時會查問大額轉賬來源？何謂銀行認可的儲蓄？<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
+</p>]]></content>
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/mortgage-broker-explainer-bank-of-mum-and-dad-home-deposit-gift-or-loan/s01bhmyl9"/>
-    <summary><![CDATA[靠「父母銀行」買第一間樓，首期是「送」還是「借」，各要準備甚麼文件，又會如何影響按揭審批？銀行何時會查問大額轉賬來源？何謂銀行認可的儲蓄？<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
+    <summary><![CDATA[靠「父母銀行」買第一間樓，首期是「送」，還是「借」，各要準備甚麼文件，又會如何影響按揭審批？銀行何時會查問大額轉賬來源？何謂銀行認可的儲蓄？<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
     <published>2026-12-24T09:00:00+11:00</published>
   </entry>
   
@@ -422,6 +447,7 @@
     <summary><![CDATA[日本人瑞多，也是全球人口老化問題嚴重的國家之一。隨著長者人口持續增加，獨居長者住屋問題日益受關注。原來單身長者想在日本租屋，不是一件容易的事。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
     <published>2026-12-17T23:09:00+11:00</published>
   </entry>
+<<<<<<< HEAD
   
   <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/do-you-think-you-have-enough-food-reserve-for-emergency-situaion/z6ahvwf0m</id>
@@ -432,4 +458,6 @@
     <summary><![CDATA[超市巨頭 Woolworths 遭受網絡攻擊後，造成部份食品及貨物供應不足，或供應鏈中斷。大家認為自己在應急儲備方面，是否準備充足？<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
     <published>2026-12-17T15:54:00+11:00</published>
   </entry>
+=======
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 </feed>

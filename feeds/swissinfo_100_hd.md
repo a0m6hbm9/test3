@@ -1,8 +1,34 @@
+### SpaceX坦承对乌克兰星链限速 防范未获协议援权活动
+
+*2026-12-23 22:35｜更新：2026-12-23 23:10｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92591291.jpg%3Fver%3D38a40fc7&q=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社华盛顿23日综合外电报导）美国太空探索科技公司（SpaceX）今天首度承认，曾对乌克兰境内「星链」终端机限速，以阻挡未经许可的无人机使用。
+
+乌克兰官员今年曾多次抱怨，「星链」（Starlink）卫星网路系统遭限速，妨碍防御俄军攻击的能力。
+
+然而，外界一直混淆乌克兰遭遇的问题，究竟是出在SpaceX的商用卫星网路「星链」，还是由美军监管的「星盾」（Starshield）。
+
+马斯克（Elon Musk）一再坚称，任何有关星盾的决定权皆在美国政府，最终拍板者是美国总统川普。
+
+这位科技巨擘11月中旬曾指控乌克兰总统泽伦斯基（Volodymyr Zelenskyy）说谎，称泽伦斯基企图利用商用星链网路对俄罗斯发动攻击。
+
+SpaceX今天亦承认，虽然星链原则禁止用于军事目的，但公司已与美国政府签订合约，「可用于经过审慎界定的非民间用途」。
+
+SpaceX将这些合约称为「星盾漫游」（Starshield Roaming），目的是在美军星盾卫星群建置期间填补缺口。
+
+声明指出，美国空军已为乌克兰签下约3500条星盾漫游线路，用途「明确仅限于陆地与海上」，也就是不得用于飞行器。
+
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+
+
+---
 ### 川普悼克林伊斯威特　盛赞保守政治立场
 
 *2026-12-23 22:20｜更新：2026-12-23 22:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92591253.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92591253.jpg%3Fver%3Df7caa587&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社巴黎23日电） 美国总统川普今天发文悼念影星克林伊斯威特（Clint Eastwood），盛赞他勇于在好莱坞为保守派思想发声，实在「棒透了」。
 
@@ -18,7 +44,13 @@
 
 *2026-12-23 21:50｜更新：2026-12-23 22:05｜SWI swissinfo.ch*
 
+<<<<<<< HEAD
 <div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92591200.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+=======
+俄罗斯耶诞停火前发动攻击 红十字会基辅总部陷火海
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92591200.jpg%3Fver%3D57c927d7&q=75"></div><p align="center"><em>afp_tickers</em></p>
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 （法新社基辅23日电） 乌克兰外交部长西比哈（Andriy Sybiga）表示，在俄乌耶诞停火预定生效前数小时，俄罗斯于今天晚间发动攻击，导致红十字国际委员会（ICRC）基辅总部起火。
 
@@ -34,7 +66,13 @@
 
 *2026-12-23 15:20｜更新：2026-12-23 15:35｜SWI swissinfo.ch*
 
+<<<<<<< HEAD
 <div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92590223.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+=======
+缅甸诈骗园区中国苏姓主嫌 日本将他引渡至美国受审
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92590223.jpg%3Fver%3D60be5a5e&q=75"></div><p align="center"><em>afp_tickers</em></p>
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 （法新社曼谷23日电） 华府方面指出，日本已经将一名遭美国通缉的中国籍苏姓男子引渡赴美。他涉嫌在东南亚经营网路诈骗中心，相关犯罪组织从美国民众手中骗取数以十亿美元。
 
@@ -50,7 +88,13 @@
 
 *2026-12-23 14:20｜更新：2026-12-23 14:35｜SWI swissinfo.ch*
 
+<<<<<<< HEAD
 <div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92589718.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+=======
+巴基斯坦：打击阿富汗东部2处塔利班据点 19人丧生
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92589718.jpg%3Fver%3D207e015d&q=75"></div><p align="center"><em>afp_tickers</em></p>
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 （法新社伊斯兰马巴德23日电） 巴基斯坦政府今天指出，已经于夜间空袭阿富汗东部2处「巴基斯坦塔利班」（Pakistani Taliban）据点，至少19人丧命。
 
@@ -188,7 +232,7 @@
 
 瑞士 投资机构Ethos基金会调研发现，多数瑞士大型上市公司未按国家披露纳税情况，使投资者难以全面评估企业的税务风险。随着欧盟新规实施，多家瑞士大型企业将在年底前首次公布国别税务报告。
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/ec1717975118cccb9a9ffa66a795c6e52866f83f-92570718.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>72%的大型企业税务信息披露不完整。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fec1717975118cccb9a9ffa66a795c6e52866f83f-92570718.jpg%3Fver%3Dbb99b5b5&q=75"></div><p align="center"><em>72%的大型企业税务信息披露不完整。</em></p>
 
 72%的大型企业税务信息披露不完整。 Keystone-SDA
 
@@ -1098,6 +1142,7 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 邱顿今天告诉纽西兰国家广播电台（RNZ），电子邮件中引述的内容「听起来很耳熟」，不过他仍认为「天鹅有它们的容身之处，但目前那个地方不是塔玛基大道（Tamaki Drive），过去也从来不是」。他也驳斥动保人士的「觉醒主义」，并称当地海滨的天鹅粪便「多得过分」。
 
+<<<<<<< HEAD
 ### 辉达风波后　美国国会通过晶片出口管制法案
 
 *2026-12-22 01:50｜更新：2026-12-22 02:05｜SWI swissinfo.ch*
@@ -1149,3 +1194,6 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 他警告，澳洲民众可能会接到电话，以为正在与真人交谈，实际上对方却是由企图发动新一波网路攻击的犯罪集团操控的AI机器人。
 
 根据澳洲网路安全公司IronSights汇整的名单，12月已有超过90个澳洲组织遭遇网路事件。1151222
+=======
+在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a

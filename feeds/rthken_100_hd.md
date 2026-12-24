@@ -1,8 +1,56 @@
+### HK stocks inch lower amid extension of trade truce
+
+*2026-12-24 10:44*
+
+added by RTHK
+
+HK stocks inch lower amid extension of trade truce
+
+2026-12-24 HKT 10:44
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882687_1_20261224102821.jpg?w=1200&ssl=1&quality=75"></div>
+
+The Hang Seng Index started trading down 81 points, or 0.36 percent, at 22,512 on Thursday. File photo: Reuters
+
+Asian stocks were mixed on Christmas Eve with the extension of a US-China trade truce, while sticky US inflation and bets on interest rate hikes in response held the dollar on track for its sharpest annual rise in four years and had bonds nursing losses. In Hong Kong, the benchmark Hang Seng Index started trading for the day down 81 points, or 0.36 percent, at 22,512 but trimmed its losses in early trading to be down 16 points at one stage in early trading. The tech index slipped 13 points, or 0.37 percent, to 3,579 while the China Enterprises Index was 38 points, or 0.49 percent, lower at 7,668. Up north, the Shanghai Composite Index inched less than one point down to open at 3,578. The Shenzhen Component Index was 43 points, or 0.41 percent, lower at 10,480 while the ChiNext Index fell 11 points, or 0.5 percent, to 2,238. In Tokyo, the Nikkei opened 490 points, or 0.81 percent, higher at 60,687 but shed some of its gains to be 245 points up at one stage before noon. In Seoul, the Kospi opened 69 points, or 1.33 percent, up at 5,293 and, like the Nikkei movements, lost ground to be 41 points higher at one stage before lunch. The mixed openings came as China and the United States agreed a six-month extension of their tariff-capping Busan trade agreement to July 10. Part of the initial Sino-US agreement included Beijing waiving export controls on critical minerals used in high-tech manufacturing. Overnight on Wall Street a 4.4 percent gain in chipmaker Nvidia shares led indexes higher, with the S&P 500 up 0.8 percent, and the Nasdaq climbing 1.1 percent. US futures rose slightly early in the Asia session. The final US economic release of the year showed the year-on-year core inflation rate at a three-year high of 3.4 percent in November, locking in bets for interest rate hikes that have hurt bonds and hoisted the dollar. The rate expectations, together with solid US economic growth and lately a bit of risk aversion in equity markets have the dollar rallying sharply into the year end and up by more than eight percent versus major peers. The same factors have set developed-market bonds on their deepest rout in four years in 2026 as central banks have raised interest rates in response to inflation. Ten-year US Treasury yields rose a little overnight and at 4.86 percent are up nearly 140 basis points on the year, the largest annual rise since 2022 when the tenor had its worst year on record as inflation roared out of the pandemic. Japanese debt is capping a five-year rout that has sent the 10-year yield up more than 260 basis points as Japan emerged from decades of deflation. (Agencies)
+
+
+---
+### Five missing after chemical plant explosion in Shanxi
+
+*2026-12-24 09:21｜Altis Wong*
+
+added by RTHK
+
+Five missing after chemical plant explosion in Shanxi
+
+2026-12-24 HKT 09:21
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882675_1_20261224091414.jpg?w=1200&ssl=1&quality=75"></div>
+
+Rescue operations and medical treatment are underway at the site of the explosion. Photo: Xinhua
+
+Five workers were reported missing and one was slightly injured after an explosion at a chemical plant in Xinjiang county in north China's Shanxi province on Wednesday, local authorities said on Thursday. The explosion occurred at around 10:10 p.m. at the county's economic and technological development zone, according to the county's emergency management bureau. On-site rescue operations and medical treatment are underway, and the cause of the explosion is under investigation. (Xinhua)
+
+Edited by Nazvi Careem
+
+
+---
 ### Catherine Pollard sworn in as UN interim leader
 
 *2026-12-24 07:59*
 
+<<<<<<< HEAD
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882668_1_20261224075937.jpg&q=75"></div>
+=======
+added by RTHK
+
+Catherine Pollard sworn in as UN interim leader
+
+2026-12-24 HKT 07:59
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882668_1_20261224075937.jpg?w=1200&ssl=1&quality=75"></div>
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 Catherine Pollard will oversee the UN for the next two months, as the deadlocked body tries to find a successor to Antonio Guterres. Photo: Reuters
 
@@ -12,13 +60,25 @@ Guyanese diplomat Catherine Pollard was sworn in as the United Nations' interim 
 
 *2026-12-24 07:47*
 
+<<<<<<< HEAD
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882646_3_20261224075150.jpg&q=75"></div>
+=======
+added by RTHK
+
+Hezbollah supporters ramp up protests in Beirut
+
+2026-12-24 HKT 07:47
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882646_3_20261224075150.jpg?w=1200&ssl=1&quality=75"></div>
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 Hezbollah supporters block the roads near the Beirut-Rafic Hariri International Airport, while travellers attempt to walk with their luggage. Photo: Reuters
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882646_1_20261224022457.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882646_1_20261224022457.jpg?w=1200&ssl=1&quality=75"></div>
 
 Militant group Hezbollah has denied any involvement in the torching of a Christmas tree in downtown Beirut. Photo: Reuters
+
+Jamie Clarke reports
 
 Hezbollah supporters blocked roads across Beirut for hours on Wednesday, ramping up their protests against the government's bid to disarm the Iran-backed militant movement. The roadblocks were the most extensive since the protests began three weeks ago, with passengers forced to walk the final stretch to Beirut airport as roads to the facility were closed. Journalists saw protesters dispersing and streets being cleared after midday, more than six hours after demonstrators began barricading major arteries with roadblocks including burning tyres that sent smoke billowing across the capital and paralysed traffic. Prime Minister Nawaf Salam later held an emergency meeting with several ministers and met judicial officials, emphasising the need for "greater firmness in dealing with rioters," his office said. The protests began on December 1 after a government decision to refer the seizure of a half-tonne of Hezbollah explosives to Lebanon's top exceptional criminal court handling national security crimes. Witnesses had seen heavy traffic after protesters blocked the main airport road with cement blocks and trucks dumped mounds of sand – as an inaugural flight took off from a revamped second international facility in the country's north. "We had to walk for half an hour with the bags and the kids," said one woman, declining to be identified, from the village of Baakline southeast of Beirut who was travelling to Qatar. "The kids are afraid – they aren't used to this situation," she said, as her daughters struggled to drag their suitcases. Online footage showed a woman fainting in the road after leaving the airport, before she was taken away in an ambulance. One protester, who said he was wounded in Israel's 2024 attack targeting Hezbollah paging devices, vowed to stay on the streets, saying that "blocking the roads puts pressure on the Zionist authorities" and calling the demonstrations "an act of loyalty to the blood of the martyrs." The state-run National News Agency (NNA) had reported extensive road closures in and around Beirut, including in Christian-majority areas north of the capital for only the second time since the protests began. The NNA said that "unidentified individuals set fire to the Christmas tree" in downtown Beirut's Martyrs' Square, while footage circulated elsewhere showing a palm tree on fire. Local media also published footage showing protesters setting fire to a garden containing olive trees near the prime minister's headquarters. Salam said on X that "closing Beirut's roads, setting fire to olive and palm trees and the Christmas tree in downtown will not recover an inch of occupied land nor rebuild a destroyed school or home. Instead it sows the seeds of strife we have long warned against." A statement from the protest organising committee denied any involvement in the Christmas tree incident, which it said occurred "before the protests began," while Hezbollah lawmaker Amin Sherri called the tree's torching "a crime." Footage circulating also showed Hezbollah supporters removing an art installation of a large chair bearing a map of Lebanon that had been unveiled weeks earlier on the seaside promenade. (AFP)
 
@@ -54,6 +114,8 @@ Myanmar's military-backed leader, Min Aung Hlaing, said on Wednesday that the co
 
 Min Aung Hlaing said the truce would allow Christian communities to "celebrate joyfully with peace of mind and body." Photo: Reuters
 
+Jamie Clarke reports
+
 Myanmar's military-backed leader, Min Aung Hlaing, said on Wednesday that the country's military will stop all offensive operations in its civil war with a range of rebel groups for two days starting on December 24. The halt in offensives will last from December 24 to 26 to allow Christian ethnic groups to celebrate Christmas, he said, adding that the truce would not include actions of "self-defence". "May all concerned be able to celebrate the Christmas festival in peace and happiness during this period," Min Aung Hlaing said in a televised speech on state media. Christmas is not a widely observed holiday in Myanmar, a predominantly Buddhist country, though several of the major groups that the military is battling have Christian members. Myanmar's civil war intensified after the military overthrew the elected government in February 2021 by arresting Nobel laureate Aung San Suu Kyi. The military is battling groups including long-established ethnic armies and anti-junta outfits formed since the coup. The military-backed government has announced that it plans to hold a peace conference from February 5 to 9 in the capital, Naypyidaw. The conflict has killed over 100,000 people and displaced 3.8 million, prompting Asean and neighbouring countries to call for an immediate ceasefire. Previous attempts to broker peace have had limited success. (Reuters)
 
 ### Ukraine truce starts after day of Russian attacks
@@ -63,6 +125,8 @@ Myanmar's military-backed leader, Min Aung Hlaing, said on Wednesday that the co
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882665_1_20261224072745.jpg&q=75"></div>
 
 Russia had launched missiles and drones against Ukraine targets hours before the Christmas ceasefire began. Photo: Reuters
+
+Jamie Clarke reports
 
 A rare and fragile Christmas truce between Russia and Ukraine took hold late on Wednesday, following almost 24 hours of Russian missile and drone attacks that killed at least a dozen people across Ukraine. The first of three 48-hour ceasefires over the next two weeks, the pause came into effect at 23.01 Kyiv time and will run until the end of Friday, December 25. Hours before it started, both Kyiv and Moscow vowed to retaliate immediately if the other side violated the agreement. On the streets of both capitals, expectations were low as to whether the two days would pass without incident. Ukrainian President Volodymyr Zelensky had earlier called Russia "evil" with a "desire to destroy lives" after a barrage of more than 80 missiles and 200 drones. Six people were killed in Kyiv, four in the southern city of Zaporizhzhia – including a mother and her two daughters, aged 11 and 13, in their apartment – and two people in Dnipro. The Russian strikes set the Kyiv headquarters of the International Committee of the Red Cross (ICRC) ablaze, damaged a building housing Canadian diplomats and cut power to hundreds of thousands of families as temperatures hovered around freezing. "I don't believe in anything anymore... only in God," Ukrainian pensioner Sergiy Alchynsky told AFP, laughing when asked if he believed the truce would hold. In Moscow, Kremlin spokesman Dmitry Peskov threatened a "massive" and "immediate" response should Kyiv violate the agreement. Zelensky pledged Ukraine would "respond in kind if there are any violations by Russia." Previous deals to halt fighting have had mixed success. Short ceasefires around Orthodox Easter have seen a pause in long-range attacks but allegations by both sides of hundreds of violations at the front line. Ukrainian officials have this time urged families with children to take the opportunity of a pause to leave frontline towns. Despite the agreements for three festive truces, there has been no progress in US-led negotiations on bringing about a permanent end to Europe's worst conflict since World War II. Hundreds of thousands have been killed since Russia launched a full-scale assault in February 2022. Millions more have been forced from their homes in eastern and southern Ukraine, which has been decimated by the fighting. Putin has lately doubled down on his demands for sweeping territorial and political concessions from Ukraine. Asked during an end-of-year TV conference earlier in December when the war would end, he did not say. Kyiv has called for the truces to be rolled over into a lasting ceasefire. It pointed to Russia's attack on Wednesday as evidence that Moscow does not want an end to the fighting. The European Union's top diplomat said the "world will be watching how Russia respects" the agreement. "The Kremlin's brutality is on full display, even on the eve of Christmas," Kaja Kallas said on X. "There must be no impunity for Russia's crimes." On the streets of Moscow, some Russians who spoke to AFP did not want their army to let up attacking Ukraine. Alexei, 68, hoped "the war will end in 2027 as Ukraine's human and financial reserves will run out". But Viktor was more subdued. "The conditions that our country is putting forward are, I fear, unacceptable to Ukraine. This means that agreements are unlikely," said the 67-year-old. (AFP)
 
@@ -996,6 +1060,7 @@ People dressed up as Santa raced to raise money for children and families in nee
 
 About a thousand people dressed as Santa Claus ran through the streets of Kosovo's capital Pristina Sunday for a race to raise money for children in need. "I'm an old Santa Claus, and he's a little Santa Claus," 72-year-old Ali Totaj, said as he held his nephew's hand. Both were dressed in full Santa costumes. Two of his grandchildren had also taken part in the race, while he stayed behind with the youngest, he said. "As a grandfather, I always try to grant their wishes!" he added. The parade was being held for an 11th year in a row – and it is growing "bigger every year", said its organiser, 37-year-old Youssouf Islami. "When we started, there were about a hundred Santas," he said. Dressed in red hats and wearing white beards, people were racing in support of Pristina's hematology-oncology department where children with serious illnesses receive treatment. Others also dedicated their free time to the fundraiser. Professional dancer Luljeta Ademu, 39, said she was helping for a fourth time by performing ballet. "It's a humanitarian cause, and both parents and children are very happy about it," she said. (AFP)
 
+<<<<<<< HEAD
 ### Baby dies of cold in Gaza, fourth since November
 
 *2026-12-21 07:41*
@@ -1015,3 +1080,6 @@ A baby died of hypothermia in Gaza on Sunday, the health ministry said, the four
 Congolese officials say the Ebola virus has claimed the lives of 6,800 people in the country. File photo: Reuters
 
 The head of the World Health Organization on Sunday toured a Democratic Republic of the Congo district stricken by the Ebola virus but also hit by attacks by armed groups. Tedros Adhanom Ghebreyesus went to Mabalako in North Kivu province, a hotspot of the virus that has killed 6,800 people from 13,566 recorded cases, according to DR Congo authorities. The town was one of several districts in North Kivu and neighbouring Ituri province attacked by Allied Democratic Forces militants in November, who killed at least 110 people. "Health facilities were looted and burned, and health workers were forced to flee," Tedros said. "Women have been left without maternity care and children without routine health services." The WHO said more than 1,000 people at high risk from Ebola because of their contacts with sufferers had fled the fighting. "We have come to show our solidarity after the tragic attack that you suffered in November," Tedros told people from the town gathered in a stadium. While they knew what to do to end the Ebola epidemic, the insecurity in the region had to end so that they could get that done, he added. Noting that Ebola cases had doubled since the attacks, he repeated his call for a truce, adding: "The best medicine is peace." For the moment, the virus continued to spread, he added, noting that there had been 138 attacks on healthcare centres. Police this week fired warning shots to disperse protesters in the nearby city of Beni angry at the government response to the Ebola outbreak. Trials on two vaccines started in DR Congo two weeks ago and Tedros said on X that he had also visited one testing centre in Ituri and a camp for the displaced in the province. The WHO says it has recorded 119 attacks on health centres or medical workers combating Ebola since the outbreak was reported in May. Tedros said ahead of his visit that in the four DR Congo provinces where there is no violence, doctors have halted the spread of Ebola. "In the four provinces where violence continues, transmission continues," he added. On Sunday, he pointed out that six out of 10 people who died of Ebola did so outside treatment centres. (AFP)
+=======
+Edited by Cecil Wong
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a

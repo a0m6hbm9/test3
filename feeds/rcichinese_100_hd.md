@@ -619,6 +619,13 @@ Same：我自己是過來人，想對新移民朋友說，在加拿大累積信�
 
 加拿大議員是如何被選舉出來的？誰可以成為候選人？誰有權投票？各政黨的經費從哪里來？瀏覽一下這些問題的答案，將有助于您理解加拿大的政治生活。
 
+<<<<<<< HEAD
+=======
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fanonymous-attack-computer-center-concept-confidential-cyber-digi.jpg&q=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
+
+
+---
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 美國以色列與伊朗戰爭
 
 *2026-03-03 23:25*
@@ -929,6 +936,13 @@ Le président Donald Trump s'adresse aux journalistes avant de monter à bord d'
 
 伊朗經濟困境引發的示威活動周四蔓延至邊遠省份，當局稱，至少有六人喪生，這是此次示威活動首次出現死亡事件。
 
+<<<<<<< HEAD
+=======
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fanonymous-attack-computer-center-concept-confidential-cyber-digi.jpg&q=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
+
+
+---
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 加拿大大選與中國滲透
 
 *2025-09-27 13:00*
@@ -2295,6 +2309,13 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 米歇爾.朱諾-卡蘇亞曾經在九零年代擔任加拿大安全情報機構（CSIS）的亞太區主任，研究中國在加拿大的影響力超過三十年。
 
+<<<<<<< HEAD
+=======
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fanonymous-attack-computer-center-concept-confidential-cyber-digi.jpg&q=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
+
+
+---
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 俄羅斯入侵烏克蘭
 
 *2024-10-29 18:04*
@@ -2713,6 +2734,13 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 這筆資金將被用于建立新的移民途徑，加快申請處理，并在新移民抵達加拿大后提供支持。
 
+<<<<<<< HEAD
+=======
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fanonymous-attack-computer-center-concept-confidential-cyber-digi.jpg&q=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
+
+
+---
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 以哈戰事
 
 *2025-08-07 20:15*
@@ -3097,6 +3125,13 @@ Le navire Concience (Photo d'archives)
 
 黎巴嫩發生傳呼機同時爆炸，造成12人死，近3000人傷的事件。傳呼機品牌、臺灣金阿波羅公司的負責人指，該型號是由總部位于匈牙利布達佩斯的BAC Consulting公司制造。
 
+<<<<<<< HEAD
+=======
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fanonymous-attack-computer-center-concept-confidential-cyber-digi.jpg&q=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
+
+
+---
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 【報道】四位麥吉爾大學生的獲獎發明：讓失聲病人重新發聲
 
 *2026-12-18 03:18*
@@ -3211,6 +3246,13 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 無聲之聲團隊賽場外留影。左一，郭大年（Frank Guo)，王樂瑄（Austin Wang）（中）、Evan Liu（右二）、以及Thai Tran（右一）。
 
+<<<<<<< HEAD
+=======
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fanonymous-attack-computer-center-concept-confidential-cyber-digi.jpg&q=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
+
+
+---
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 【評論】夏明：聲援梁杰財，爭取普世價值，避免“族裔中心”思維
 
 *2026-12-16 00:04*
@@ -3309,6 +3351,13 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 他認為，這次事件中很多華人參與進來是一間好事，說明梁杰財的命運引起了大家的共鳴，希望能夠繼續和其他族裔聯手，共同面對和解決社區的困難。
 
+<<<<<<< HEAD
+=======
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fanonymous-attack-computer-center-concept-confidential-cyber-digi.jpg&q=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
+
+
+---
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 【報道】蒙特利爾華裔聲援梁杰財大游行：人人都有安全回家的權利
 
 *2026-12-13 04:37*
@@ -3393,6 +3442,13 @@ Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并
 
 Camille Lee最后表示，她更希望大家在游行結束之后，能夠重新投入自己的學習、工作和生活。作為少數族裔，我們既有為社會作出貢獻的責任，也有獲得平等、尊嚴與安全的權利。這些權利并不取決于我們的學歷、職業或社會地位。
 
+<<<<<<< HEAD
+=======
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fanonymous-attack-computer-center-concept-confidential-cyber-digi.jpg&q=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
+
+
+---
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 【報道】聲援梁杰財：加拿大多個城市本周六舉行悼念集會
 
 *2026-12-10 20:17*
@@ -3553,6 +3609,13 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 他希望，未來五年，自己的畫廊可以保持 小而精 的狀態，不盲目擴張，繼續踏實做有意義的展覽。
 
+<<<<<<< HEAD
+=======
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fanonymous-attack-computer-center-concept-confidential-cyber-digi.jpg&q=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
+
+
+---
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 情報局長稱中國威脅持續，卡尼：兩國建伙伴關系，有助對中國擁有“談判籌碼”
 
 *2026-12-17 17:00*
@@ -3858,6 +3921,13 @@ FM 103.3電臺的特特羅（Éric Tétreault）說道： 作為一名國家元�
 
 我們失去了一位無所畏懼的人。他不遠萬里來到地球的另一端，來到這里追尋機會——這是我們每個人每天都在爭取的機會，去實現一個我們中有許多人有幸活在其中的夢想。
 
+<<<<<<< HEAD
+=======
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fanonymous-attack-computer-center-concept-confidential-cyber-digi.jpg&q=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
+
+
+---
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 梁杰財命案：17歲疑犯將在成人法庭受審
 
 *2026-12-14 18:01*
@@ -4462,6 +4532,13 @@ Des ambulances ont été dépêchées sur le lieu de l'accident à Tsawwassen Mi
 
 一份聲明指出，警員已抵達現場，正在調查。警方將其定性為 醫療相關事件 的事故，同時呼吁公眾避開該區域。
 
+<<<<<<< HEAD
+=======
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fanonymous-attack-computer-center-concept-confidential-cyber-digi.jpg&q=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
+
+
+---
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 黎智英留院治療
 
 *2026-12-22 16:12*
@@ -5093,6 +5170,21 @@ Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人，過去三�
 
 恩典食物銀行顧問、北約恩典福音堂英文堂主任牧師譚紹南就以撿海星的故事，為各種社區支援的努力作出最佳比喻。
 
+<<<<<<< HEAD
+=======
+溫哥華 ： 中僑互助會 S.U.C.C.E.S.S. （新窗口）
+
+多倫多： 家和專業輔導中心 Community Family Services of Ontario （新窗口）
+
+渥太華： 渥太華華人社區服務中心 Ottawa Chinese Community Service Centre （新窗口）
+
+卡加利： 卡城華人社區服務中心 Diversecities （新窗口）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fanonymous-attack-computer-center-concept-confidential-cyber-digi.jpg&q=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
+
+
+---
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 【評論】傳染病學家王培忠：對錯誤及虛假信息要始終保持警惕
 
 *2026-12-04 00:25*
@@ -5181,6 +5273,13 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 
 不過，我們沒有政府固定的資助，需要不斷就具體項目進行申請，希望為社區健康做更多的事情。
 
+<<<<<<< HEAD
+=======
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fanonymous-attack-computer-center-concept-confidential-cyber-digi.jpg&q=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
+
+
+---
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 【評論】最高法就世俗法案裁決 律師：但書條款解讀引發侵蝕少數族裔權利擔憂
 
 *2026-12-01 22:47*
@@ -5291,6 +5390,13 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 
 他說，只要我們能繼續抗爭，我們絕對會堅持下去。
 
+<<<<<<< HEAD
+=======
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fanonymous-attack-computer-center-concept-confidential-cyber-digi.jpg&q=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
+
+
+---
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 【報道】魁北克PEQ移民項目第二輪申請遙遙無期：倡議組織下周抗議
 
 *2026-11-28 18:00*
@@ -5369,6 +5475,13 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 照片：Radio Canada International / Samir Bendjafer
 
+<<<<<<< HEAD
+=======
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fanonymous-attack-computer-center-concept-confidential-cyber-digi.jpg&q=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
+
+
+---
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 【評論】臺北市長選舉吸睛堪比總統大選，專家：鹿死誰手難以預料
 
 *2026-11-27 03:07*
@@ -5457,6 +5570,13 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 照片：Reuters / Ann Wang
 
+<<<<<<< HEAD
+=======
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fanonymous-attack-computer-center-concept-confidential-cyber-digi.jpg&q=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
+
+
+---
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 【評論】特朗普親自施壓，黃仁勛復職，對中國AI發展是利好消息？
 
 *2026-11-24 22:33*
@@ -5543,6 +5663,13 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 他最后表示，我希望人們能看清這件事情的本質，我們移居美國，做為新移民，該如何理解這個國家，該如何以美國利益為核心，而不要讓一些舊有的觀點來傷害破壞這個國家的法律體系。
 
+<<<<<<< HEAD
+=======
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fanonymous-attack-computer-center-concept-confidential-cyber-digi.jpg&q=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
+
+
+---
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 【報道】CARI圣勞倫移民中心：為新移民提供安居的第一站
 
 *2026-11-21 00:32*
@@ -5653,6 +5780,13 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 2026年夏季的移民沙龍（SIIQ）活動上，新移民可以在這里找到與法語學習、工作機會、移民程序、社會服務、以及魁省其他地區等不同的信息。
 
+<<<<<<< HEAD
+=======
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fanonymous-attack-computer-center-concept-confidential-cyber-digi.jpg&q=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
+
+
+---
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 【評論】加拿大正試圖在美中之間尋找平衡，成效如何？
 
 *2026-11-18 01:35*
@@ -5745,6 +5879,13 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 照片：Radio-Canada / Statistics Canada/CBC
 
+<<<<<<< HEAD
+=======
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fanonymous-attack-computer-center-concept-confidential-cyber-digi.jpg&q=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
+
+
+---
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 【回顧】總理哈珀以粵語開首就人頭稅道歉，肯尼：那絕對是我的主意
 
 *2026-11-15 01:36*
@@ -5979,6 +6120,13 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 加廣感謝杰森.肯尼接收采訪，作為與平反華裔人頭稅的整個過程最為密切的政府官員代表，與我們共同回顧那段對華裔來說非常重要的歷史。
 
+<<<<<<< HEAD
+=======
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fanonymous-attack-computer-center-concept-confidential-cyber-digi.jpg&q=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
+
+
+---
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 【專訪】葉銘恒進入加拿大歐洲歌唱大賽選拔終選名單：我有信心
 
 *2026-10-28 20:30*
@@ -6059,6 +6207,13 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 來自溫哥華的華裔-烏克蘭/波蘭混血歌手葉銘恒（Tayler Shaw）。
 
+<<<<<<< HEAD
+=======
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fanonymous-attack-computer-center-concept-confidential-cyber-digi.jpg&q=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
+
+
+---
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 【專訪】石油業高管老牛：艾伯塔公投看“傳統能源業輝煌不再”
 
 *2026-10-27 20:29*
@@ -6133,6 +6288,19 @@ Steven Neu （網名：老牛）是艾省卡爾加里某石油公司付總裁，
 
 他還認為，75%的艾省人投了留在加拿大，很大一部分人有很直覺的愛國主義，對加拿大人身份的認同和自豪，理性的成分真可能比那25%的人少。
 
+<<<<<<< HEAD
+=======
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/1x1/book.png?w=1200&ssl=1&quality=75"></div>
+
+2008年，老牛出版作品《印第安悲歌》（本人提供） 照片：Radio-Canada
+
+2008年，老牛出版作品《印第安悲歌》（本人提供）
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fanonymous-attack-computer-center-concept-confidential-cyber-digi.jpg&q=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
+
+
+---
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 【評論】75%艾伯塔人選擇留在加拿大，如何解讀公投結果與未來影響？
 
 *2026-10-22 21:17*
@@ -6252,3 +6420,8 @@ CBC的報道稱，總理卡尼表示，他對憲法改革持開放態度。
 張力文與團隊從今年夏天開始呼吁華人插上加拿大國旗，反對獨立公投，支持留在加拿大。
 
 照片：Radio-Canada / 本人提供
+<<<<<<< HEAD
+=======
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fanonymous-attack-computer-center-concept-confidential-cyber-digi.jpg&q=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a

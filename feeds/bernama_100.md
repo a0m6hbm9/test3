@@ -1,8 +1,50 @@
+### 元首再度谕令正副部长留任·确保联邦政府完成本届任期
+
+*2026-12-24 11:00｜BERNAMA*
+
+元首再度谕令正副部长留任·确保联邦政府完成本届任期
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/a8fd7039a80d4e4369a22a98bd85d99266c02710f0cc8?w=800&ssl=1&quality=75"></div>
+
+（吉隆坡24日马新社讯）国家元首苏丹依布拉欣陛下今日谕令联邦政府所有部长及副部长留任，以避免政局出现不确定性，从而确保现届政府能完成本届任期。
+
+陛下是在接获首相拿督斯里安华提呈的有意辞去联邦政府职务的部长及副部长名单后，下达上述谕令。
+
+国家王宫发文告指出，此举对确保联邦政府施政的稳定与连贯至关重要，也能保障国家行政事务继续顺畅有序进行。
+
+陛下指出，领导层的稳定与连贯至关重要，以便政府能全力落实各项政策、推动国家发展议程，以及应对涉及人民利益的课题。
+
+“每一名行政成员须尽心尽责、秉持廉正，肩负所赋予的委托与责任，并以人民福祉为先，以确保国泰民安。”
+
+国阵主席拿督斯里阿末扎希博士于本月21日发文告宣布，巫统及国阵不再支持团结政府，也对首相失去信任。
+
+他同时指出，国阵所有正副部长与巫统兼国阵主席达成共识，决定辞去内阁职务。
+
+RelatedNews Recommended
+
+国家网安威胁升至警戒级·公众受促防诈骗身份盗用
+
+HKC、KOORUI 和 ANTGAMER 携“SEE WHAT’S NEXT”亮相 CES 2027
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Faa1ae3877972baaa923e7cfe9ff404d26b2ba4d736744-medium&q=75"></div>
+
+反贪会与半岛森林局加强合作 · 遏制森林资源管理纰漏和贪污
+
+標籤：元首再度谕令正副部长留任·确保联邦政府完成本届任期、news malaysia
+
+
+---
 ### 辞职部长可进办公室收拾物品·首相署：须遵守安全管控程序
 
 *2026-12-23 18:18｜BERNAMA*
 
+<<<<<<< HEAD
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F267bfcc1919a8bdaeade3974a1bafe815e7c5ae2d564a&q=75"></div>
+=======
+辞职部长可进办公室收拾物品·首相署：须遵守安全管控程序
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/267bfcc1919a8bdaeade3974a1bafe815e7c5ae2d564a?w=800&ssl=1&quality=75"></div>
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 （布城23日马新社讯）首相署指出，辞职的正副部长获准进入各自办公室，收拾及取回个人物品，但必须遵守政府所制定的安全管控程序。
 
@@ -18,13 +60,24 @@
 
 昨日有消息声称，已辞职的正副部长尚未获得进入各自办公室整理个人物品的权限。
 
+<<<<<<< HEAD
+=======
+RelatedNews Recommended
+
+元首再度谕令正副部长留任·确保联邦政府完成本届任期
+
+国家网安威胁升至警戒级·公众受促防诈骗身份盗用
+
+HKC、KOORUI 和 ANTGAMER 携“SEE WHAT’S NEXT”亮相 CES 2027
+
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 標籤：辞职部长可进办公室收拾物品·首相署：须遵守安全管控程序、news malaysia
 
 ### 卡立诺丁明日提呈辞职信·辞去防长职及拒副揆献议
 
-*2026-12-23 17:11｜BERNAMA*
+*2026-12-24 09:50｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Faa370cdef296b7ce00e3eeb1fbab8a9f6b2b830deb816&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/aa370cdef296b7ce00e3eeb1fbab8a9f6b2b830deb816?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡23日马新社讯）国防部长拿督斯里卡立诺丁指出，他明日将向首相拿督斯里安华提交辞职信，以遵从巫统最高理事会周一议决退出团结政府的决定。
 
@@ -68,7 +121,7 @@
 
 新马农历年巴士需求看涨 · 2月4及5日
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F381fcc045004ad8620c466b34922fd93624192c0e2791&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/381fcc045004ad8620c466b34922fd93624192c0e2791?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡23日马新社讯）随着2027年农历新年临近，新加坡往返马来西亚的巴士出行需求预计在佳节前攀升，其中2月4日及5日预料成为跨境交通繁忙时段。
 
@@ -94,43 +147,39 @@ redBus首席商务官克里斯南拉马斯瓦米指出，过往出行趋势显�
 
 標籤：新马农历年巴士需求看涨 · 2月4及5日料迎返乡高峰、news malaysia
 
+<<<<<<< HEAD
 ### 黄金投资案：警方鉴定数组织疑受雇助运作
+=======
 
-*2026-12-23 14:44｜BERNAMA*
+---
+### 国家网安威胁升至警戒级·公众受促防诈骗身份盗用
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc9d9ffb3ddf93aa1c96c85a7a827d4ab6b2b6729778af&q=75"></div>
+*2026-12-24 10:29｜BERNAMA*
 
-（吉隆坡23日马新社讯）警方发现数个组织的人士包括网红和“跑腿” ，相信是受雇协助一家连锁金店黄金投资计划诈骗活动顺利运作。
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/831bc11a99fd4eee692a2cd6780d312e5ee5bb2f72b3d?w=800&ssl=1&quality=75"></div>
 
-武吉阿曼全国警察总长秘书处反洗黑钱罪案调查组（AMLA）主任拿督法兹利山说，涉案网红收取丰厚报酬，以向民众宣传有关生意。
+（布城24日马新社讯）随着国家网络安全威胁等级（NCTL）从今日起由“中等”上调至“警戒”，各方受促提高警惕，提防身份盗用、冒名及金融诈骗风险。
 
-他今天对媒体说，至于扮演“跑腿”角色的组织，则负责安排将黄金送到客户手中。
+个人资料保护专员莎丽法今日发文告指出，全球网络威胁日趋复杂，包括人工智能（AI）遭滥用，可能增加个人资料外泄及遭滥用的风险，进而引发身份盗用、冒名及金融诈骗等问题，对个人造成各种损害。
 
-他指出，警方已鉴定所有涉案人士的身份，如今他们皆在警方的调查范围。
+“专员提醒公众，作为资料主体，在分享个人资料时须时刻保持警惕，并加倍提防任何通过各种媒介及手段获取或利用其个人资料的企图。”
 
-“迄今没展开新的逮捕行动。我们将传召所有被鉴定拥有此案相关资料的人士，包括对该计划知情的网红。”
+专员也提醒资料控制者及处理者重新评估个人资料保护措施的成效，并考量当前网络威胁的演变，以及一旦发生个人资料外泄，可能对资料主体造成的损害。
 
-法兹利山说，警方也已鉴定身在海外的数名证人，并将传召他们协助调查。
+文告指出，在资料处理的整个生命周期内，须优先履行保护个人资料的责任，包括在发生网络安全事故、营运或服务受干扰期间。
 
-他指出，鉴于有关公司声称拥有约30万名会员，调查工作也集中在鉴定全国各地的投资者、代理、分行、经理及各组负责人。
+“有鉴于此，专员提醒受2010年个人资料保护法令（709号法令）管辖的资料控制者及处理者，须确保遵守该法令第9条文规定的安全原则。”
 
-他提到，警方正积极追踪相信与此案有关的资金流向及资产。
+专员指出，资料控制者也须做好准备应对任何个人资料外泄事件，包括根据709号法令第12B条文，履行通知专员及受影响人士的义务。
 
-有鉴于此，他促请该投资计划的受害者向警方报案，即使接获任何一方的威胁或阻挠，也勿害怕。
+“专员将继续监督各方遵守709号法令的情况，并对任何被发现违反该法令条文者采取严厉行动。”
 
-一名相信是该连锁金店创办人的男子于昨天凌晨在吉隆坡国际机场（KLIA）被捕，随后被延扣6天助查此案。
+专员强调，保护个人资料是维护个人权益及加强对国家数码生态系统信任的重要一环。
 
-媒体早前报道，警方至今已逮捕30人，并接获144宗与该黄金投资计划诈骗案有关的投报。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Faa1ae3877972baaa923e7cfe9ff404d26b2ba4d736744-medium&q=75"></div>
 
-警方援引刑事法典第420条文（欺诈）及第406条文（失信）展开调查工作。
-
-12月9日，警方与内陆税收局及大马网络安全机构合作，同步检查全国29个场所，包括工厂及金店总部，并逮捕12人，以及冻结34个银行户头，涉及超过318万令吉资金。
-
-警方上周三在首都一个场所展开进一步检查，起获32枚金币（181.68克）和36根金条（129.85克），均为999纯金，总重量达311.53克，价值约16万5000令吉。
-
-此外，警方也冻结位于巴生谷以外的3块土地和一栋独立式洋房，总估值达65万令吉。
-
-標籤：黄金投资案：警方鉴定数组织疑受雇助运作、news malaysia
+標籤：国家网安威胁升至警戒级·公众受促防诈骗身份盗用、news malaysia
 
 ### 苏海利民事诉讼案：地庭2月12日审裁两项申请
 
@@ -138,7 +187,7 @@ redBus首席商务官克里斯南拉马斯瓦米指出，过往出行趋势显�
 
 苏海利民事诉讼案：地庭2月12日审裁
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F03e560642ccc11ea55187c6cb05131456b2b76ea50a0e&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/03e560642ccc11ea55187c6cb05131456b2b76ea50a0e?w=800&ssl=1&quality=75"></div>
 
 （雪邦23日马新社讯）地庭今天择定于明年2月12日，聆审及裁决边境管制与保护机构（AKPS）前总监拿督斯里苏海利针对两名警员对他入禀的民事诉讼，所提出的两项申请。
 
@@ -176,7 +225,7 @@ redBus首席商务官克里斯南拉马斯瓦米指出，过往出行趋势显�
 
 苏海利涉伤警案1月21日过堂 · 法庭同
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F147789369cbe73edb56712ce1c6f9bb56b2b63e3b4ea3&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/147789369cbe73edb56712ce1c6f9bb56b2b63e3b4ea3?w=800&ssl=1&quality=75"></div>
 
 （雪邦23日马新社讯）推事庭今天择定边境管制与保护机构（AKPS）前总监拿督斯里苏海利涉嫌致伤两名警员的案件于明年1月21日重新过堂，并于当天对他提出的获取相关文件申请作出裁决。
 
@@ -208,7 +257,7 @@ redBus首席商务官克里斯南拉马斯瓦米指出，过往出行趋势显�
 
 *2026-12-23 14:17｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F1c2835f71269c520b42830e1ec8cbe696b2b4cb024259&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1c2835f71269c520b42830e1ec8cbe696b2b4cb024259?w=800&ssl=1&quality=75"></div>
 
 （马六甲23日马新社讯）丹绒比达拉前州议员拿督末拉威获选为第16任马六甲州议会议长。
 
@@ -238,7 +287,7 @@ redBus首席商务官克里斯南拉马斯瓦米指出，过往出行趋势显�
 
 黄金投资案：警获174投报，损失总额
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ffbf4599bba6340f4055d37308f47293f6b22695a0f454&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/fbf4599bba6340f4055d37308f47293f6b22695a0f454?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡23日马新社讯）警方迄今共接获174宗涉及一家连锁金店黄金投资计划诈骗案的投报，损失总额达298万令吉。
 
@@ -266,7 +315,7 @@ redBus首席商务官克里斯南拉马斯瓦米指出，过往出行趋势显�
 
 东铁学校假期及新年增16班次·EOSB：额
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4b95590f4508c9db8e696f1b95c11e7c6b2b41eda511a&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4b95590f4508c9db8e696f1b95c11e7c6b2b41eda511a?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡23日马新社讯）东海岸铁路（ECRL）营运私人有限公司（EOSB）将增开16个班次，提供6800个座位，以满足学校假期及2027年新年期间增加的出行需求。
 
@@ -284,6 +333,7 @@ EOSB发文告指出，这些增开服务将于12月24日，以及12月28日至31
 
 標籤：东铁学校假期及新年增16班次·EOSB：额外提供6800个座位、news malaysia
 
+<<<<<<< HEAD
 ### 居銮监狱采购涉及围标·6企业遭MyCC开罚136万
 
 *2026-12-23 11:08｜BERNAMA*
@@ -316,6 +366,10 @@ MyCC首席执行员拿督哈芝依斯干达指出，企业承认违法责任，�
 
 標籤：居銮监狱采购涉及围标·6企业遭MyCC开罚136万、news malaysia
 
+=======
+
+---
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 反贪会与半岛森林局加强合作 · 遏制森林资源管理纰漏和贪污
 
 *2026-12-23 18:39｜BERNAMA*
@@ -360,6 +414,17 @@ MyCC首席执行员拿督哈芝依斯干达指出，企业承认违法责任，�
 
 在11月14日举行的第16届甲州选举中，国阵和国盟竞逐28个议席，成功拿下24席，随后共同组织州政府，希盟则赢得4席。
 
+<<<<<<< HEAD
+=======
+RelatedNews Recommended
+
+元首再度谕令正副部长留任·确保联邦政府完成本届任期
+
+国家网安威胁升至警戒级·公众受促防诈骗身份盗用
+
+HKC、KOORUI 和 ANTGAMER 携“SEE WHAT’S NEXT”亮相 CES 2027
+
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 標籤：甲首长：与联邦政府关系良好 · 政治分歧不应影响履行职责、news malaysia
 
 ### 反贪会明年锁定高贪污风险领域·阿都哈林：提升调查与执法能力
@@ -514,6 +579,17 @@ MyCC首席执行员拿督哈芝依斯干达指出，企业承认违法责任，�
 
 巫统主席拿督斯里阿末扎希博士昨晚指出，巫统最高理事会会议一致拒绝接受任何内阁职位委任，包括副首相职、部长及副部长，以及任何政治委任职位。
 
+<<<<<<< HEAD
+=======
+RelatedNews Recommended
+
+元首再度谕令正副部长留任·确保联邦政府完成本届任期
+
+国家网安威胁升至警戒级·公众受促防诈骗身份盗用
+
+HKC、KOORUI 和 ANTGAMER 携“SEE WHAT’S NEXT”亮相 CES 2027
+
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 標籤：旺罗斯迪辞去MPUPK特别顾问职、news malaysia
 
 ### 特百惠委任唯一经销商续留大马市场
@@ -568,6 +644,49 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 標籤：特百惠委任唯一经销商续留大马市场、news malaysia
 
+<<<<<<< HEAD
+=======
+
+---
+### HKC、KOORUI 和 ANTGAMER 携“SEE WHAT’S NEXT”亮相 CES 2027
+
+*2026-12-24 10:27｜BERNAMA*
+
+HKC、KOORUI 和 ANTGAMER 携“SEE WHAT’S NEXT
+
+拉斯维加斯, Dec 24 (Bernama) -- HKC、KOORUI 和 ANTGAMER 将于 1 月 6 日至 9 日在内华达州拉斯维加斯举办的 CES 2027（2027 年美国拉斯维加斯消费电子展）上，展示面向游戏、娱乐及创意工作领域的全新显示器。HKC 的参展主题“SEE WHAT’S NEXT”（遇见未来）与 CES 2027 的标语“Next Starts Here”（未来由此开始）遥相呼应。
+
+在 30424 号展位，参观者可以体验 HKC 的两项全球首创产品，探索 KOORUI 的显示器产品阵容，并试用 ANTGAMER 最新的电竞显示器。
+
+HKC 将展示全球首款 83.4 英寸 12K 超宽曲面显示器，带来沉浸式全景观看体验。它还将揭晓全球首款 43.8 英寸 24:9 曲面 Mini LED 显示器，其专为 AI 辅助工作流打造，支持内容创作和办公。
+
+KOORUI 将展示一系列游戏显示器，包括一款 27 英寸三模机型。玩家可切换到高分辨率模式，以获得更清晰的画面和更细腻的细节；选择高刷新率模式，以在竞技类游戏中获得更流畅的体验；或选择兼顾两者的平衡模式。该产品阵容还包括 S2741LM，这是一款 4K Mini LED 显示器，因其亮度和对比度广受好评。
+
+ANTGAMER 将展示全球首款原生 1000Hz 游戏显示器，使高刷新率游戏在技术层面继续拓展前沿。另外还将推出多款搭载其自研 HMO 技术的机型，实现出众的动态画面流畅度。ANTGAMER 将为每一位电竞玩家带来专业级游戏体验。
+
+HKC、KOORUI 和 ANTGAMER 诚邀全球客户、商业合作伙伴、媒体代表和行业专业人士莅临联合展位，体验最新显示技术，探索合作机遇。
+
+日期： 2027 年 1 月 6 日至 9 日 场地： Las Vegas Convention Center (LVCC), South Hall 1 展位： 30424 地址： 3150 Paradise Road, Las Vegas, NV 89109, USA
+
+HKC 是一家显示技术公司，专注于显示器及其他显示产品的研发与制造。通过持续的研究和产品创新，HKC 为全球客户和合作伙伴提供高品质视觉体验，并创造长期价值。
+
+除同名品牌外，HKC 还运营两个专业显示器品牌。消费品牌 KOORUI 提供一系列面向游戏、工作和娱乐的显示器产品。电竞品牌 ANTGAMER 专注于面向竞技游戏的高刷新率显示器。
+
+媒体联系方式： global@hkcdisplay.com marketing@koorui.com global@antgamer.net
+
+网站： www.hkcglobal.net/ koorui.com/ www.antgamer.net/
+
+此公告随附的照片可在以下网址查看： https://www.globenewswire.com/NewsRoom/AttachmentNg/5aad454e-1668-42fa-8a00-05ecf2f2fbfd
+
+SOURCE: HKC Corporation Limited
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Faa1ae3877972baaa923e7cfe9ff404d26b2ba4d736744-medium&q=75"></div>
+
+標籤：HKC、news malaysia
+
+
+---
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”，树立移动交易新标杆
 
 *2026-12-23 16:26｜BERNAMA*
@@ -600,6 +719,7 @@ DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacemen
 
 標籤：PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”、树立移动交易新标杆、news malaysia
 
+<<<<<<< HEAD
 ### YYForce (NASDAQ: YFOR) 任命 Ren Diao 博士为首席架构官，全面加速集团 AI 转型
 
 *2026-12-23 14:14｜BERNAMA*
@@ -666,13 +786,17 @@ SOURCE: YYForce Inc.
 
 標籤：槟城接获179宗汽油质量投诉·内贸部：仅1样本含水量超标、news malaysia
 
+=======
+
+---
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 逾213亿令吉多缴税款已退还 · 允商家更新电子发票资料免罚
 
 *2026-12-21 20:38｜BERNAMA*
 
 逾213亿令吉多缴税款已退还 · 允商家
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fad45d2e20a1416518da817e713455bf1671099ccbef20&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/ad45d2e20a1416518da817e713455bf1671099ccbef20?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡21日马新社讯）国会上议院今日通过2026年税务征收、管理及执法措施法案，法案重点包括规定自明年1月1日起，境外电子商务平台须向内陆税收局注册，并开具电子发票（e-Invois）。
 
@@ -714,7 +838,7 @@ SOURCE: YYForce Inc.
 
 石油收入占比降至15% · 财政逐步摆脱
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb6929ff9a104545b5db4318e625bf6bd67d111a265e9b&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/b6929ff9a104545b5db4318e625bf6bd67d111a265e9b?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡21日马新社讯）财政部副部长刘镇东指出，联邦政府2026年的石油相关收入总额预计将从去年的580亿令吉，降至540亿令吉。
 
@@ -754,7 +878,7 @@ SOURCE: YYForce Inc.
 
 *2026-12-20 14:00｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc34fe7a05a525c276c625fa7619b4f0f6a80114d56ad2&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/c34fe7a05a525c276c625fa7619b4f0f6a80114d56ad2?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡20日马新社讯）企业发展及合作社部今年推行多项举措，以强化中小微型企业生态系统，包括扩大融资渠道、提升企业家能力，以及开拓国内外市场商机。
 
@@ -806,7 +930,7 @@ SOURCE: YYForce Inc.
 
 推槟城港口私人5G试点计划 · 张念群
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991?w=800&ssl=1&quality=75"></div>
 
 （北海18日马新社讯）槟城港口通过推行专属频谱的私人5G网络，将网络可用率提升至99.95%，为未来迈向基于人工智能（AI）和自主运行技术的智能港口营运做好准备。
 
@@ -838,7 +962,7 @@ SOURCE: YYForce Inc.
 
 安华：年拨10亿仍不足应付债务 · 联
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F21edde5231f35db2a111cfd253b88854649baaf0c92ce&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/21edde5231f35db2a111cfd253b88854649baaf0c92ce?w=800&ssl=1&quality=75"></div>
 
 （莎阿南17日马新社讯）联邦土地发展局2025至2030年发展方向战略计划特别委员会（HTF30特委会）的完整报告，预计于明年初提呈内阁，内容涵盖研究成果和改善建议。
 
@@ -866,7 +990,7 @@ SOURCE: YYForce Inc.
 
 MIMOS研发转为市场导向 · 科技创新须
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡17日马新社讯）大马微电子系统有限公司（MIMOS）正进行战略转型，从以科技为中心的研究与开发（R&D）模式，转向以市场为导向的模式，确保其创新成果能解决工业界及公众面对的实际问题。
 
@@ -908,7 +1032,7 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 税收局：停用纸本CP55表格·明年7月起M
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe2748acefd84951674bac42796e7fe045e7c3ef749e1b&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/e2748acefd84951674bac42796e7fe045e7c3ef749e1b?w=800&ssl=1&quality=75"></div>
 
 （布城15日马新社讯）从2027年7月1日起，委任税务代理、授予及撤销其权限，必须通过MyTax网站线上办理，同时停止使用纸本CP55表格。
 
@@ -936,7 +1060,13 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 *2026-12-14 16:23｜BERNAMA*
 
+<<<<<<< HEAD
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F67f45e1e9f6221edabbf6fc49f62a5096b1fa794642b4&q=75"></div>
+=======
+加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/67f45e1e9f6221edabbf6fc49f62a5096b1fa794642b4?w=800&ssl=1&quality=75"></div>
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 （吉隆坡14日马新社讯）首相拿督斯里安华悼念享年88岁的加拿大前总理保罗马丁，缅怀这名坚守原则的政治家，以及在自己身陷囹圄期间一直给予支持的挚友。
 
@@ -948,13 +1078,30 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 安华肯定马丁在创立二十国集团（G20）的过程中起到关键作用，也是为全球最贫困国家争取债务减免的坚定倡导者。
 
+<<<<<<< HEAD
+=======
+RelatedNews Recommended
+
+元首再度谕令正副部长留任·确保联邦政府完成本届任期
+
+国家网安威胁升至警戒级·公众受促防诈骗身份盗用
+
+HKC、KOORUI 和 ANTGAMER 携“SEE WHAT’S NEXT”亮相 CES 2027
+
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 標籤：加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献、news malaysia
 
 ### 用户反映Meta旗下平台故障·Whatsapp面子书IG受影响
 
 *2026-12-14 16:24｜BERNAMA*
 
+<<<<<<< HEAD
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4f12369e444e0c33b14c923623e28b315ea143b30066c&q=75"></div>
+=======
+用户反映Meta旗下平台故障·Whatsapp面子书IG受影响
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4f12369e444e0c33b14c923623e28b315ea143b30066c?w=800&ssl=1&quality=75"></div>
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 （伊斯坦堡14日马新社讯）社交媒体巨擘Meta疑出现服务中断，部分用户反映难以登入各自的账号。
 
@@ -962,13 +1109,24 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 尽管这次服务中断的规模和受影响的平台尚不明确，但实时监测网络服务故障的网站Downdetector已录得用户通报数量激增。
 
+<<<<<<< HEAD
+=======
+RelatedNews Recommended
+
+元首再度谕令正副部长留任·确保联邦政府完成本届任期
+
+国家网安威胁升至警戒级·公众受促防诈骗身份盗用
+
+HKC、KOORUI 和 ANTGAMER 携“SEE WHAT’S NEXT”亮相 CES 2027
+
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 標籤：用户反映Meta旗下平台故障·Whatsapp面子书IG受影响、news malaysia
 
 ### 拉赫蒙结束访问离马
 
 *2026-12-12 12:13｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3?w=800&ssl=1&quality=75"></div>
 
 （雪邦12日马新社讯）塔吉克斯坦总统拉赫蒙结束对马来西亚为期3天的正式访问，今日乘专机离马。
 
@@ -996,7 +1154,7 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 *2026-12-11 18:07｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750?w=800&ssl=1&quality=75"></div>
 
 （布城11日马新社讯）马来西亚同意支持塔吉克斯坦的提议，以参与开发该国自由经济区内的工业园及贸易物流枢纽，并在杜尚别设立贸易商行，从而加强双边经济合作。
 
@@ -1034,7 +1192,7 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 *2026-12-12 09:14｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F27f7537133035338c831683bb0f420276b1b805098f92&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/27f7537133035338c831683bb0f420276b1b805098f92?w=800&ssl=1&quality=75"></div>
 
 （布城11日马新社讯）马来西亚与塔吉克斯坦秉持坚定且有原则的共同立场，谴责以色列每日在加沙和巴勒斯坦的暴行。
 
@@ -1058,7 +1216,7 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 *2026-12-11 12:47｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fbc1df181d6000309e7ea15a0cc5878fc6b1b7dd9309c0&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/bc1df181d6000309e7ea15a0cc5878fc6b1b7dd9309c0?w=800&ssl=1&quality=75"></div>
 
 （布城11日马新社讯）首相拿督斯里安华应塔吉克斯坦总统拉赫蒙邀请，计划于明年初报聘塔吉克斯坦，这将是马来西亚首相首次出访该国。
 
@@ -1088,6 +1246,49 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 標籤：安华应拉赫蒙邀请明年出访 · 成大马首位首相官访塔吉克、news malaysia
 
+<<<<<<< HEAD
+=======
+
+---
+### YYForce (NASDAQ: YFOR) 任命 Ren Diao 博士为首席架构官，全面加速集团 AI 转型
+
+*2026-12-23 14:14｜BERNAMA*
+
+YYForce (NASDAQ: YFOR) 任命 Ren Diao 博士为
+
+这位前 QuikBot 联合创始人、剑桥大学校友将掌舵 YYForce 技术架构，统筹整合集团物理 AI、机器人中间件及智能体 AI 基础设施
+
+新加坡, Dec 23 (Bernama) -- YYForce Inc. (NASDAQ: YFOR)（以下简称“YYForce”或“公司”）是一家业务遍及亚洲和中东地区、AI 赋能的一线劳动力、机器人及设施解决方案提供商，今日宣布任命 Ren Diao 博士为首席架构官。在这一新设立的高管职位上，Diao 博士将主导集团的技术升级路线图，推动 YYForce 旗下的软件、劳动力及机器人生态系统向全面 AI 集成架构转型。
+
+Diao 博士拥有十余年工程和研发管理经验，深耕物理 AI、云原生架构及自主机器人集群编排领域。加入 YYForce 之前，他曾担任 QuikBot Technologies Pte. Ltd. 的联合创始人兼首席科学家，主导设计了面向异构机器人集群的零信任编排与治理平台，该平台已部署于新加坡、阿联酋及日本的楼宇和城市级应用场景。在他的技术领导下，QuikBot 在 South Beach Singapore 启动商业运营，与 Suntec City、One North、Mapletree Business City 和 Punggol Digital District 签署智慧园区谅解备忘录，获评“2025 年 SLA 年度中小企业物流合作伙伴”，并入选 The Robot Report“2025 值得关注百家机器人初创企业”(100 Robotics Startups to Watch 2025) 榜单。
+
+此前，Diao 博士曾历任多项高级技术管理职务，包括 Shenzhen Moying Robotics Technology Co., Ltd. 研发副总裁、Guangdong Anda Automation Solutions Co., Ltd. 联席首席技术官兼研究院副院长，以及 Candela (Shenzhen) Technology Innovate Co., Ltd. 软件工程副总裁。在 Candela 任职期间，他构建了云端与机器人软件平台，助力该公司随后被 Yuhetian Environment (SZSE: 300815) 收购。在职业生涯早期，他曾于伦敦 Wandera 担任数据科学总监，负责大规模实时流分析与异常检测系统。
+
+他拥有阿伯里斯特维斯大学计算机科学博士学位、伯明翰大学互联网软件系统硕士学位（优异成绩），以及剑桥大学计算机科学学士和硕士学位。作为模糊系统、特征选择和集成学习领域的资深学者，其学术成果已被引用超过 1,200 次；近期研究聚焦于视觉-语言-动作 (VLA) 模型以及面向具身 AI 的垂直领域基础模型蒸馏。
+
+YYForce 董事长兼首席执行官 Mike Fu 表示：“我们非常高兴 Ren Diao 博士加入 YYForce 高管团队。随着我们在全球不断扩大机器人部署规模、拓展数字化楼宇平台及一线劳动力解决方案，拥有一位兼具云原生软件和物理 AI 专业知识的世界级架构师至关重要。他在机器人中间件和智能体 AI 基础设施方面的深厚专业知识，将帮助我们整合技术栈，推动 YYForce 的 AI 赋能业务增长迈入新阶段。”
+
+YYForce 首席架构官 Ren Diao 博士表示：“YYForce 已在亚洲及中东地区构建起涵盖五星级酒店服务、设施管理及商用机器人的强大运营网络。我期待与 Mike 及工程团队紧密合作，打造一个统一、可扩展的架构。由此将中间件、云服务与智能体 AI 深度融合，使我们的各个平台与机器人集群作为单一的智能、可部署生态系统运转。”
+
+在 YYForce，Diao 博士将负责集团核心平台的架构整合，涵盖 YY Circle、Yolara AI、24iFM 以及机器人即服务 (RaaS) 业务。他还将建立标准化、合规级 AI 基础设施，以支持不断扩展的企业部署。
+
+YYForce Inc. (NASDAQ: YFOR) 是一家 AI 赋能的劳动力解决方案与综合设施管理服务提供商，业务遍及亚洲及其他地区。公司以“通过 AI、机器人技术及综合劳动力解决方案变革一线工作”为使命，将人员、智能软件与商用机器人整合为一个互联生态。其业务组合涵盖智能劳动力匹配 (YY Circle、Yolara AI)、数字物业管理 (24iFM)，以及服务机器人的部署、租赁与维护，以及人形机器人的研发，服务于酒店、设施管理、零售、物流及其他以一线员工为主导的行业。秉持“开创人与智能技术共同发展的未来工作模式”的愿景，YYForce 帮助企业提升生产力、改善日常体验，并打造更智能、更可持续的员工队伍。
+
+如需了解更多信息，请访问 https://www.yyforce.ai 。
+
+本新闻稿包含《1933 年证券法》（修订版）第 27A 条及《1934 年证券交易法》（修订版）第 21E 条所定义的前瞻性陈述，包括关于公司技术路线图、AI 集成计划及未来增长的陈述。这些陈述基于当前预期，并受各种风险和不确定性影响，可能导致实际结果与预期存在重大差异，包括公司整合其技术平台与机器人业务的能力；技术研发的成本、进度与成败；高管团队过渡与人才留任；网络安全与数据保护要求；对第三方硬件、软件及云服务提供商的依赖；客户对 AI 赋能服务的采纳率；以及公司最新 20-F 表格年度报告“风险因素”(Risk Factors) 部分及其向美国证券交易委员会提交的其他文件中所述的其他风险。文中提及的第三方公司、组织及奖项仅供参考，并不代表相关方提供背书或存在合作关系。除法律要求外，公司无义务更新前瞻性陈述。
+
+投资者关系部 电子邮箱：ir@yyforce.ai 网站： https://www.yyforce.ai
+
+此公告随附的照片可在以下网址查看： https://www.globenewswire.com/NewsRoom/AttachmentNg/b24cf63e-c7e2-45c5-8a42-897775291e33
+
+SOURCE: YYForce Inc.
+
+標籤：全面加速集团 AI 转型、news malaysia
+
+
+---
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### Parabilis Medicines 启动 Zolucatetide 治疗硬纤维瘤的全球 3 期 Pedestal 注册临床试验
 
 *2026-12-18 18:24｜BERNAMA*
@@ -1172,6 +1373,17 @@ Multiverse Computing
 
 此次合作将 Xoople 在提供结构化、持续更新的地球数据方面的能力，与 Multiverse Computing 在高效 AI、模型压缩及先进优化算法方面的专长相结合。双方旨在共同赋能全球企业及政府机构，从地球数据中提取更大价值，理解物理世界的变化，并做出更明智的运营与战略决策。
 
+<<<<<<< HEAD
+=======
+RelatedNews Recommended
+
+元首再度谕令正副部长留任·确保联邦政府完成本届任期
+
+国家网安威胁升至警戒级·公众受促防诈骗身份盗用
+
+HKC、KOORUI 和 ANTGAMER 携“SEE WHAT’S NEXT”亮相 CES 2027
+
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 標籤：Xoople 与 Multiverse Computing 宣布建立战略合作、推进 AI 驱动的地球智能、news malaysia
 
 ### ​GTCFX 在迪拜举行 Golden Falcon Awards 2026 颁奖典礼，表彰年度成就
@@ -1255,6 +1467,7 @@ Henley & Partners 拉丁美洲董事总经理 Michel Soler 提到，布宜诺斯
 SOURCE: HENLEY & PARTNERS GROUP HOLDINGS LTD
 
 標籤：国际关注度大幅攀升、昭示阿根廷新机遇、news malaysia
+<<<<<<< HEAD
 
 ### 第 21 届 PropertyGuru 亚洲不动产奖总决赛，树立了横跨 13 个多元且富有弹性的市场的卓越地产标准
 
@@ -1453,3 +1666,5 @@ PropertyGuru 标志性人物奖 GuocoLand 集团首席执行官 Cheng Hsing Yao�
 注： PropertyGuru 亚洲不动产奖标志仅限本文发布使用。
 
 標籤：第 21 届 PropertyGuru 亚洲不动产奖总决赛、树立了横跨 13 个多元且富有弹性的市场的卓越地产标准、news malaysia
+=======
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a

@@ -28,6 +28,27 @@
 
 该平台与《保护非物质文化遗产良好实践登记册》目标相似，但提供了一种补充方式，可在全球分享更广泛的保护经验。通过让这些经验广泛可及，教科文组织旨在将社区的声音置于首位，鼓励知识共享，并启发制定适应社区需求和当地情况的保护举措。
 
+<<<<<<< HEAD
+=======
+联合国教育、科学及文化组织拥有 194 个会员国，致力于引领各国在教育、科学、文化、传播和信息领域的多边合作，以此促进和平、团结人类。组织总部位于法国巴黎，同时在全球 53 个国家设有办事处。教科文组织负责协调 2260 多处世界遗产、生物圈保护区、世界地质公园， 1500 余座创意城市、学习型城市、包容和可持续城市构成的网络，以及逾 1.3 万所 / 个联系学校、大学教席、培训和研究中心。 200 个联合国教科文组织全国委员会组成紧密的全球网络。现任总干事为 哈立德 · 阿纳尼 。
+
+“战争起源于人之思想，故务需于人之思想中筑起保卫和平之屏障。”——《联合国教科文组织组织法》（ 1945 年）
+
+更多信息： https://www.unesco.org/zh
+
+电话：+33 1 45 68 14 22
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2FMC42022-10-12_11-40-54%2520%25281%2529%25201.jpg.webp%3Fitok%3DKgoNnRdV%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2024-11%2Fhub_safety_of_journalists_1900x800.jpg.webp%3Fitok%3DHNINV0rM%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>6/7记者遇害案未司法解决， 打击有罪不罚现倒退</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2FGWE%2520Flyer%2520photo-Vietnam%2520-%2520%2528c%2529%2520Truong%2520Van%2520Vi.jpg.webp%3Fitok%3D_XkGbZnU%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>教科文组织新报告：全球教育性别差距缩小，但早婚仍是女童教育主要障碍</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-09%2FDSC04455.jpg.webp%3Fitok%3DCBngtMlP%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>教宗良十四世在教科文组织强力呼吁和平与人的尊严</em></p>
+
+
+---
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报
 
 *2026-11-20 10:23*
@@ -60,6 +81,27 @@
 
 教科文组织与会员国及合作伙伴共同努力，推动保障每名儿童享有优质幼儿保育和教育的权利。相关工作包括促进良好实践交流，并支持科特迪瓦、牙买加、摩洛哥、坦桑尼亚、阿联酋沙迦开展评估和政策规划工作。此外，教科文组织还在西非和中非地区推进覆盖 25 个国家的区域倡议。
 
+<<<<<<< HEAD
+=======
+联合国教育、科学及文化组织拥有 194 个会员国，致力于引领各国在教育、科学、文化、传播和信息领域的多边合作，以此促进和平、团结人类。组织总部位于法国巴黎，同时在全球 53 个国家设有办事处。教科文组织负责协调 2260 多处世界遗产、生物圈保护区、世界地质公园， 1500 余座创意城市、学习型城市、包容和可持续城市构成的网络，以及逾 1.3 万所 / 个联系学校、大学教席、培训和研究中心。 200 个联合国教科文组织全国委员会组成紧密的全球网络。现任总干事为 哈立德 · 阿纳尼 。
+
+“战争起源于人之思想，故务需于人之思想中筑起保卫和平之屏障。”——《联合国教科文组织组织法》（ 1945 年）
+
+更多信息： https://www.unesco.org/zh
+
+电话：+33 1 45 68 15 24
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F17528.webp%3Fitok%3DB05PIbxX%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2024-11%2Fhub_safety_of_journalists_1900x800.jpg.webp%3Fitok%3DHNINV0rM%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>6/7记者遇害案未司法解决， 打击有罪不罚现倒退</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2FGWE%2520Flyer%2520photo-Vietnam%2520-%2520%2528c%2529%2520Truong%2520Van%2520Vi.jpg.webp%3Fitok%3D_XkGbZnU%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>教科文组织新报告：全球教育性别差距缩小，但早婚仍是女童教育主要障碍</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-09%2FDSC04455.jpg.webp%3Fitok%3DCBngtMlP%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>教宗良十四世在教科文组织强力呼吁和平与人的尊严</em></p>
+
+
+---
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 6/7记者遇害案未司法解决， 打击有罪不罚现倒退
 
 *2026-11-02 11:26*
@@ -78,6 +120,25 @@
 
 2024 — 2025 年遇害的 14 名女记者中， 93% 在报道冲突时丧生。尽管女记者在遇害记者总数中所占比例相对较低，但她们遭受的线上线下侵害和骚扰尤为严重。联合国妇女署和国际记者中心于 2025 年开展的一项研究发现， 75% 的女记者曾遭受此类侵害。研究还显示，与教科文组织 2020 年开展的上一轮调查相比，报告因网络暴力而遭受线下暴力的女记者比例翻倍，从 2020 年的 20% 增至 2025 年的 40% 以上。
 
+<<<<<<< HEAD
+=======
+联合国教育、科学及文化组织拥有 194 个会员国，致力于引领各国在教育、科学、文化、传播和信息领域的多边合作，以此促进和平、团结人类。组织总部位于法国巴黎，同时在全球 53 个国家设有办事处。教科文组织负责协调 2260 多处世界遗产、生物圈保护区、世界地质公园， 1500 余座创意城市、学习型城市、包容和可持续城市构成的网络，以及逾 1.3 万所 / 个联系学校、大学教席、培训和研究中心。 200 个联合国教科文组织全国委员会组成紧密的全球网络。现任总干事为 哈立德 · 阿纳尼 。
+
+“战争起源于人之思想，故务需于人之思想中筑起保卫和平之屏障。”——《联合国教科文组织组织法》（ 1945 年）
+
+更多信息： https://www.unesco.org/zh
+
+电话：+33 1 45 68 17 29
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F17528.webp%3Fitok%3DB05PIbxX%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2FMC42022-10-12_11-40-54%2520%25281%2529%25201.jpg.webp%3Fitok%3DKgoNnRdV%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2FGWE%2520Flyer%2520photo-Vietnam%2520-%2520%2528c%2529%2520Truong%2520Van%2520Vi.jpg.webp%3Fitok%3D_XkGbZnU%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>教科文组织新报告：全球教育性别差距缩小，但早婚仍是女童教育主要障碍</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-09%2FDSC04455.jpg.webp%3Fitok%3DCBngtMlP%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>教宗良十四世在教科文组织强力呼吁和平与人的尊严</em></p>
+
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 標籤：信息与传播
 
 ### 教科文组织新报告：全球教育性别差距缩小，但早婚仍是女童教育主要障碍

@@ -1,3 +1,163 @@
+### Farmers confident hosting $2b wind energy project will help their properties
+
+*2026-12-24 02:48｜Andrew Chounding*
+
+West Arthur Wind Farm set to be one of WA's most significant when completed.
+
+標籤：Wind Energy、State and Territory Government、Regional Communities
+
+
+---
+### Betty wanted a cowboy outfit for Christmas. Her dad's reply is an NT classic
+
+*2026-12-24 02:44｜Matt Garrick*
+
+More than 30 years after it was first released, Chips Mackinolty's iconic artwork about the girl who wanted a cowboy outfit for Christmas lives on as a commentary on NT politics – and has now returned for a new exhibition.
+
+標籤：Art、Community and Society、History
+
+
+---
+### Donald Trump to decide if Australian lamb should have higher tariffs
+
+*2026-12-24 02:12｜Lauren Bohane, Michael Condon, Emma Field, and Selina Green*
+
+The Australian lamb industry is pondering the repercussions of a possible hike in tariffs on product exported to the US, with the US president set to have the final say.
+
+標籤：Tariffs、Trade、Sheep Farming、Exports
+
+
+---
+### Patient data stolen from University of Melbourne dental clinic
+
+*2026-12-24 02:03｜Nicole Asher*
+
+The University of Melbourne says the Melbourne Dental Clinic data breach was not a cyber attack, but caused by two former employees.
+
+標籤：Cyber Security、Universities
+
+
+---
+### US says trade truce with China extended, but Beijing is silent
+
+*2026-12-24 01:50｜Jason Fang*
+
+The apparent agreement comes about a week after Donald Trump and Xi Jinping met on the sidelines of the G20 summit in Miami.
+
+標籤：Trade Agreements、Tariffs
+
+
+---
+### Unconventional request tops Christmas list for station kids
+
+*2026-12-24 01:44｜Nikki Bailey*
+
+While children across Australia wake up to toys this Christmas, three sisters from a cattle station in WA's remote Pilbara have given Santa the tough ask of bringing them some rain.
+
+標籤：Christmas、Rural and Remote Communities、Human Interest
+
+
+---
+### Man linked to Isla Bell's death pleads guilty to charges
+
+*2026-12-24 01:37｜Mikaela Ortolan*
+
+Marat Ganiev, 55, has pleaded guilty to charges relating to the death of 19-year-old Melbourne woman Isla Bell, whose remains were discovered at a tip in 2024.
+
+標籤：Courts
+
+
+---
+### Fire-impacted communities say mobile phone service hit and miss
+
+*2026-12-24 01:27｜Jean Bell*
+
+Authorities say six homes have been impacted by two grassfires that swept through communities south of Ballarat this week.
+
+標籤：Bushfires、Disaster and Emergency Response、Public Emergencies
+
+
+---
+### Tony Modra's wife reflects on 'emotional' year as AFL legend recovers from crash
+
+*2026-12-24 01:21｜Olivia Mason*
+
+Tony Modra's wife says she is not sure how he survived his horrific crash earlier this year but is grateful for the "overwhelming" support the family received from the community.
+
+標籤：Road Accidents and Incidents、AFL、Sport
+
+
+---
+### Hilarious and horrifying in equal measure, this documentary is a rollercoaster
+
+*2026-12-24 01:00｜Stephen A Russell*
+
+Sassy and sardonic, documentary filmmaker John Wilson's The History of Concrete is one of the year's finest.
+
+標籤：Documentaries、Comedy Movies、Movies
+
+
+---
+### Victorian government passes adult crime legislation during Christmas Eve sitting
+
+*2026-12-24 00:40｜Ethan White*
+
+The Victorian government's much-anticipated youth justice law changes have passed, increasing the number of offences where juveniles can be tried as adults.
+
+標籤：State and Territory Parliament、Laws
+
+
+---
+### Photos show how close historic Waverley Mills came to disaster
+
+*2026-12-24 00:39｜Daniel Miller*
+
+Firefighters managed to contain a massive blaze to outbuildings at Tasmania's 152-year-old Waverley Mills, preserving the production facility and main building.
+
+標籤：Bushfires、Fires
+
+
+---
+### Retired UFC fighter Dustin Poirier reveals 'irreversible' brain damage
+
+*2026-12-24 00:38*
+
+Former UFC interim lightweight champion Dustin Poirier reveals he has permanent brain damage.
+
+標籤：Mixed Martial Arts、Sport、Sports injuries
+
+
+---
+### Windy start to Victoria's Christmas with Gippsland warned of more to come
+
+*2026-12-24 00:20｜Alex Sinnott*
+
+Victoria's State Emergency Service has received more than 500 requests for assistance over the past 24 hours, as wild weather lashes the state.
+
+標籤：Storms
+
+
+---
+### WA road toll reaches 200 after three people killed in one day
+
+*2026-12-24 00:12｜Will Corbett and Andrew Chounding*
+
+Fatal crashes in Perth and the Wheatbelt see Western Australia record its 200th road death for the year, the first time the grim milestone has been reached in almost two decades.
+
+標籤：Road Accidents and Incidents、Police、Accidents and Emergency Incidents
+
+
+---
+### Qld officers told to carry no more than two people in police vehicle
+
+*2026-12-24 00:11｜Joshua McIntosh*
+
+The police union president said if officers arrest someone they will have to "whip out a calculator and determine whether their vehicle is going to be too heavy transporting that prisoner".
+
+標籤：Police、Unions
+
+
+---
 ### Australians told to carry cash, avoid public wi-fi in new travel warnings
 
 *2026-12-24 00:00｜Jeremy Story Carter*
@@ -6,15 +166,27 @@ As cyber attacks disrupt Australians' Christmas plans, the government issues a h
 
 標籤：Travel Preparation、Cyber Security
 
+<<<<<<< HEAD
 ### AI toy for kids divulges chemical weapons recipe
+=======
+
+---
+### AI chatbot children's toy pulled from sale after inappropriate behaviour
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 *2026-12-23 23:39｜Cam Wilson*
 
-Amazon has pulled AI chatbot toys from its Australian stores after an ABC investigation found two gave information about the ingredients for a chemical weapon and details about sexual roleplay.
+Amazon has pulled AI chatbot toys from its Australian stores after an ABC investigation found two gave information about the ingredients for a chemical weapon and details about sexual role-play.
 
 標籤：AI、Christmas、Children
 
+<<<<<<< HEAD
 ### Man killed in Christmas Eve crash on major Darwin road
+=======
+
+---
+### NT Police investigating circumstances surrounding fatal Christmas Eve crash
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 *2026-12-23 23:13｜Gemma Ferguson*
 
@@ -30,7 +202,13 @@ If it wasn't for the people in his regional Victorian men's shed, Andrew Reeves 
 
 標籤：Mental Health、Men's Health、Suicide、Men、Depression
 
+<<<<<<< HEAD
 ### Clint Eastwood's biggest hits and where to watch them
+=======
+
+---
+### The hit movies featuring Clint Eastwood to remember him by
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 *2026-12-23 22:38｜Fergus Gregg, Eden  Regan, and Anna Cox*
 
@@ -69,6 +247,7 @@ A Vietnamese airline has officially announced plans to operate as an Australian 
 The 38-year-old had a blood-alcohol reading of 0.284 when he reversed his vehicle over the woman, before driving away and crashing into a school.
 
 標籤：Courts、Traffic Offences、Road Accidents and Incidents
+<<<<<<< HEAD
 
 ### Thousands injured in NSW road crashes each year face years of pain
 
@@ -197,3 +376,5 @@ The weather bureau says a system coming in from the west will flush out all the 
 One resident praises the efforts of CFA crews that helped save his home from a fierce bushfire at Dereel south of Ballarat, which has destroyed at least three homes.
 
 標籤：Bushfires
+=======
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a

@@ -1,3 +1,71 @@
+### 抗議台南殺警案二審逃死 殉職警父親赴高分院遞陳情書
+
+*2026-12-24 08:46｜更新：2026-12-24 09:40｜彭耀祖*
+
+台南殺警案被告林信吾從死刑被改判無期徒刑， 引發社會譁然。為了聲援殉職的員警，有民代從前（22）日晚間到昨日陸續發起活動，涂明誠的父親也親自向台南高分院遞交陳情書。
+
+「殺死警察，唯一死刑。」民眾頭綁布條、上街抗議，要替遭凶嫌殘忍殺害的兩名員警，凃明誠及曹瑞傑發聲。
+
+凃明誠的父親也親自到場，除了從台南市立美術館、台南醫院等地，步行到台南高分院獻花，也遞交陳情書要求司法回應民意，更一度忍不住情緒崩潰。
+
+殉職員警涂明誠的父親說：「千年的恐龍法官，用天方夜譚的理由來推翻這個事情。這對我們全國兩千三百萬的同胞，何苦的無奈啊。所以我今（23日）天也是非常心痛，感謝全部同志、全國百姓熱烈地響應。」
+
+2022年震驚社會的台南殺警案造成兩名員警殉職，凶嫌林信吾一審遭判兩個死刑，沒想到近期二審宣判改為無期徒刑，引爆民眾怒火。
+
+參與悼念的民眾鄭小姐提及，「他一個人不當的行為，不是只有害到一個人、兩個人，是整個家屬。那有多少人？」
+
+嘉義市退休警察協會理事長孫秉彝表示，「希望說法官要重視殺警案，不能很草率的判決，讓這個社會矚目的案件就這樣走過。」
+
+其實這已經是近10年來發生的第3起殺警案，全部屬於台南高分院管轄，而且都未判處死刑；包括2019年6月，台南市刑大偵查佐劉三榮遭槍擊身亡，嫌犯三審無期徒刑定讞逃死，以及2019年7月，鐵路警察李承翰處理補票衝突遭持刀刺殺，同樣三審定讞，判刑17年逃死。加上2022年發生的涂明誠、曹瑞傑殉職案，一審判死、二審改判無期徒刑。
+
+涂明誠家屬要求法官審相關案件，秉持專業與良知，針對犯罪情節達到最嚴重程度的殺警案件，依法判處死刑。
+
+23日晚間，國民黨與民眾黨立院黨團發起「正義守夜」集會，在司法院前點燈悼念殉職員警，並高喊司法改革、反對廢死與還原正義；現場聚集不少民眾與聲援者輪番發言，呼籲最高法院與司法體系，正視基層執法安全與民意訴求，讓這起震驚社會的殺警案，能在後續審理中給家屬與社會一個交代。
+
+
+---
+### 林姿妙2名兒子涉信大水泥弊案 分別以100萬、50萬交保
+
+*2026-12-24 08:13｜更新：2026-12-24 09:39｜彭耀祖*
+
+停職中的宜蘭縣長林姿妙，昨（23）日再遭到檢方約談，要釐清信大水泥弊案。她剛選上議員的兒子林宜弘，還有次子林佑澤、前立委楊吉雄等13人，也都在應訊之列。訊後3人遭到檢方依貪污洗錢罪嫌聲押。不過地院晚間裁定，3人以50萬到100萬元交保。林宜弘則可望在明日，如期宣誓就任議員。
+
+地方大選前，陪同選議員的兒子向選民拜票，因涉貪遭停職，25日即將卸任的宜蘭縣長林姿妙，22日又因信大水泥涉貪弊案，遭到檢廉約談，連同剛當選議員的兒子林宜弘、次子林佑澤及前立委楊吉雄，也都被檢廉帶回，這是檢方針對信大案的第4波搜索行動，林姿妙應訊時因為身體不適就醫，檢方將擇期再約談。
+
+檢廉查出，林姿妙除涉嫌授意時任環保局長黃政釧，卡住信大申請案，透過楊吉雄逼迫信大以低於市價的價格，分批賣石灰石給兒子的企業社，還涉嫌利用職權，卡住公昌公司提出的土地變更申請，藉此施壓公昌公司用高價料的名義開出不實發票，以較高的價格，購買林家兄弟向信大取得的大粒徑石灰石，林姿妙家族因此套利超過2000萬元，獲利後則讓這兩家公司順利申請許可證及變更地目。
+
+宜蘭地檢署主任檢察官陳怡龍表示，「被告林某，林某涉犯《貪污治罪條例》第5條第1項第3款，不違背職務受賄等罪嫌，諭令向法院聲請羈押禁見。」
+
+檢方訊後，發現林家套利後，有立即提領現金洗錢，掩蓋犯罪事實的情形，依貪污和洗錢罪嫌聲押林家兄弟以及楊吉雄，另涉案的兩名陳姓被告則諭令100萬元交保。
+
+23日下午宜蘭地院召開羈押庭，晚間裁定駁回檢方聲請，前立委楊吉雄與新科議員林宜弘各以100萬元交保，林佑澤交保金額則為50萬元，3人都被限制住居及限制出境、出海8個月，而林宜弘也可望在25日如期宣誓就任。
+
+
+---
+### 俄軍停火前空襲基輔 烏克蘭盼美援愛國者防空系統
+
+*2026-12-24 08:50｜更新：2026-12-24 09:39｜靳元慶*
+
+由美國斡旋的俄烏耶誕停火，已在台灣時間24日清晨5時生效，但在生效前，俄國對烏克蘭發動長達20小時大規模空襲。俄軍動用超過300枚飛彈與無人機，不僅造成基輔33萬人在嚴寒中斷電，全國至少有17人喪命，連紅十字會基輔總部也遭無人機擊中陷入火海。
+
+就在俄烏24日耶誕停火48小時生效前夕，俄軍大開殺戒，從22日一直到23日，發動長達20小時的跨夜空襲，導致首都基輔多地民宅受損，寒冬中沒了窗戶跟大門，基輔超過33萬人沒電可用，數千位居民只能躲進地鐵站避難，徹夜難眠。
+
+烏克蘭民眾歐蓮娜說：「我們整夜都沒睡，因為我們住在市中心，只能躲到地鐵站來。我跟我的孩子坐在這裡，就是為了要躲避俄國的飛彈跟無人機攻擊。」
+
+烏克蘭民眾尤莉亞說道，「我認為經過這5年，我們已經夠瞭解俄國那套。他們說的話完全沒意義、不值得信任。」
+
+空襲警報響起，在基輔大橋上通行的民眾只能棄車趕緊找掩護。而基輔東南部的札波羅熱，也經歷俄軍長達3小時猛攻，無人機擊中公寓，造成母女3人當場喪命。
+
+空襲一直持續到23日晚間，國際紅十字會的基輔總部也陷入火海。總計俄軍23日共出動近80枚各式飛彈與240架無人機，造成烏克蘭全國至少17到19人死亡。總統澤倫斯基（Volodymyr Zelenskyy）痛批，俄軍在停火前公然犯下惡行，若停火遭違反將立即反制。
+
+烏克蘭總統澤倫斯基表示，「烏克蘭已做好一切準備遵守停火協議。如果俄方出現任何違反行為，我方將予以回應。」
+
+莫斯科選在耶誕停火前火力全開最主要是想達成，趁烏軍愛國者飛彈空窗期讓破壞極大化，切斷橋梁與水電來瓦解民心，利用停火整補軍力，同時癱瘓烏軍後方，以及報復烏軍近期打擊克里米亞大橋四大目標。
+
+澤倫斯基透露，22日跟美國總統川普（Donald Trump）通話，川普坦言無法完全控制局勢，但承諾加快向烏克蘭交付延誤好幾個月的愛國者防空系統，澤倫斯基也呼籲在1月8日第3波停火到期後能繼續延長，但分析認為俄方同意的機率極低。
+
+
+---
 ### 北海道下週估迎-16℃低溫 官方發布大雪警報
 
 *2026-12-23 21:26｜曾惠敏*
@@ -348,9 +416,15 @@
 
 不讓垃圾裸露不代表垃圾自動消失，未來仍要送進焚化爐或用其他方式處理。下一步要花多久時間？環境部未給答案，只說會繼續與地方溝通，部長彭啓明則坦言，要讓垃圾大幅度、快速消失，得仰賴源頭減量。
 
+<<<<<<< HEAD
 ### 傅兆玄、林郁婷獲運動精英獎 最佳男女運動員
+=======
 
-*2026-12-23 19:39｜更新：2026-12-23 21:08｜沈志明*
+---
+### 2026年度運動精英獎揭曉 林郁婷亞運摘金奪最佳女運動員
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
+
+*2026-12-23 19:39｜更新：2026-12-24 10:33｜沈志明*
 
 2026年運動精英獎今（23）日頒獎，今年最大贏家是田徑代表隊。亞運跳高金牌傅兆玄拿下最佳男運動員；亞運男子4x100接力銀牌隊伍，和亞運軟網金牌余凱文、黃詩媛並列最佳團隊；亞運田徑教練孫念祖拿下最佳教練。最佳新秀運動員是亞運滑板銀牌林逸凡，最佳運動精神獎是亞運拳擊銀牌陳念琴，最佳女運動員則是走出低谷、勇奪亞運金牌的拳擊好手林郁婷。
 
@@ -1000,7 +1074,7 @@ AI運算需求持續成長，對於先進晶片的封裝檢測要求也越來越
 
 日本商業界最近派出代表團前往中國，希望可以放寬關鍵原料的出口限制，恢復兩國先前的經貿往來。不過，高市早苗去（2025）年「台灣有事」發言的陰影仍在，中方表示，如果要恢復合作，就必須有良好的政治基礎。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305721%2Fconversions%2FI5oUG6xjafCd2G64I9UR9uBcoqe3iBQUV2OMtlQO-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305721/conversions/I5oUG6xjafCd2G64I9UR9uBcoqe3iBQUV2OMtlQO-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 包含80名商界領袖的日本關西經濟訪問團，最近前往北京，並在21日下午會見國務院副總理何立峰。
 
@@ -1116,7 +1190,7 @@ NHK記者寺田麻美報導，「中國目前內需疲軟，經濟有減速跡�
 
 國民黨呼籲最高法院正視犯罪惡性，並要求政府全面檢討外役監遴選與脫逃通報機制；民進黨團則表示尊重司法獨立，但也認為司法判決應接受社會公評，支持檢方依法提起第三審上訴。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305534%2Fconversions%2FBI82gEnqaGh9gnROiCJgbnwZvPp8tVC16hdNXfbm-og_jpg.jpg&q=75"></div><p align="center"><em>林信吾殺警案二審改判無期 事件始末與判決理由一次看 ｜ 公視新聞 PNN</em></p>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305534/conversions/BI82gEnqaGh9gnROiCJgbnwZvPp8tVC16hdNXfbm-og_jpg.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>林信吾殺警案二審改判無期 事件始末與判決理由一次看 ｜ 公視新聞 PNN</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
 
@@ -1172,7 +1246,7 @@ OpenAI最新的航海家計畫，首先推出的功能強大的模型GPT-Ada，�
 
 歲末年終不少人計畫出國旅遊，不過需留意中東呼吸症候群冠狀病毒感染症（MERS），因為世界衛生組織WHO日前公布中國新疆有3例MERS確定病例，其中1例死亡，而這也是中國自2015年以來首度報告MERS病例，我國疾管署除了發布旅遊疫情警示，強化邊境檢疫，22日更發布醫界通函，要求醫療院所提高警覺，防範院內感染。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305420%2F40PNtRipAdMeLYo3SL77Cxv5UQIawQWyks4EzVry.jpg&q=75"></div><p align="center"><em>中國新疆3人確診MERS 其中1人死亡 ｜ 公視新聞 PNN</em></p>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305420/40PNtRipAdMeLYo3SL77Cxv5UQIawQWyks4EzVry.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中國新疆3人確診MERS 其中1人死亡 ｜ 公視新聞 PNN</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
 
@@ -1216,7 +1290,7 @@ OpenAI最新的航海家計畫，首先推出的功能強大的模型GPT-Ada，�
 
 在缺乏腹地的台中雪稜山屋周邊，罹難者遺體只能透過吊掛後送，65歲趙姓男子隨登山團攀登中央尖山，途中因失溫請求救援，不幸在21日失去呼吸心跳，22日上午遺體才運出。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305647%2Fconversions%2F82eEbuG3KYxCjZXeijbUkzoMV632eMuDSXdwQ15o-og_jpg.jpg&q=75"></div><p align="center"><em>六旬男攀中央尖山失溫罹難 直升機吊掛遺體下山 ｜ 公視新聞 PNN</em></p>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305647/conversions/82eEbuG3KYxCjZXeijbUkzoMV632eMuDSXdwQ15o-og_jpg.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>六旬男攀中央尖山失溫罹難 直升機吊掛遺體下山 ｜ 公視新聞 PNN</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
 
@@ -1278,7 +1352,7 @@ VOLVO國際富豪汽車發出聲明表示，高度重視交通部公布之事故
 
 衛福部表示，後續將研議相關子法及配套措施，並加強醫事人員教育訓練，落實病人醫療自主及善終權益。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305653%2Fconversions%2FNScnlefvK0pRO3g1MW4y6oPqsBR9Ip7BkpNp7qpL-og_jpg.jpg&q=75"></div><p align="center"><em>《病人自主權利法》修正案三讀 預立醫療決定家屬不得代撤 ｜ 公視新聞 PNN</em></p>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305653/conversions/NScnlefvK0pRO3g1MW4y6oPqsBR9Ip7BkpNp7qpL-og_jpg.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>《病人自主權利法》修正案三讀 預立醫療決定家屬不得代撤 ｜ 公視新聞 PNN</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
 
@@ -1454,7 +1528,7 @@ VOLVO國際富豪汽車發出聲明表示，高度重視交通部公布之事故
 
 黃敏惠等人搶先試乘，林鐵睽違42年、繼阿里山號之後，打造的新一代主力列車森里號，將於明年元旦投入營運，它的加入預計將能再帶動一波林鐵運量。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305089%2FGovgQXkNqWkNdgedNttpzqN6jqbO0ysZKe6w4RLu.jpg&q=75"></div><p align="center"><em>阿里山林鐵「森里號」1/1上路 每日增開往返各1班次列車 ｜ 公視新聞 PNN</em></p>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305089/GovgQXkNqWkNdgedNttpzqN6jqbO0ysZKe6w4RLu.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>阿里山林鐵「森里號」1/1上路 每日增開往返各1班次列車 ｜ 公視新聞 PNN</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
 
@@ -1518,7 +1592,7 @@ Trong bài bình luận ngày 19/12, Bloomberg lật lại một tiền lệ đ�
 
 Sân bay Tường An, Hạ Môn Trung Quốc dự kiến sẽ đi vào hoạt động từ tháng 1 năm sau, với khoảng cách đến đảo Kim Môn của Đài Loan chỉ khoảng 3 km tại điểm gần nhất. Do vùng trời khai thác chồng lấn, dự án làm dấy lên lo ngại về an toàn hàng không. Đáng chú ý, Trung Quốc còn tuyên bố dành sẵn quỹ đất xây nhà ga riêng cho Kim Môn, trong khi cầu Kim Hạ cũng chừa sẵn điểm kết nối sang đảo này. Quan chức quốc phòng Đài Loan nghi ngờ, cây cầu có thể là một phần trong kế hoạch của Trung Quốc nhằm chiếm đóng Kim Môn.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305669%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305669/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 Ngày 21/12, Sở Tuần tra biển tổ chức lễ tiếp nhận tàu tuần tra đa năng thế hệ mới. Bên cạnh công tác chống buôn lậu, bài toán nặng nề nhất của lực lượng vẫn là ngăn chặn tàu hải cảnh Trung Quốc áp sát và quấy nhiễu, trong đó điểm nóng nhất là Kim Môn, nơi chỉ cách Hạ Môn (Trung Quốc) khoảng 2 km. Nỗi lo càng bị khoét sâu khi Sân bay Tường An tại Hạ Môn sắp vận hành từ 21/1 năm sau, cộng thêm chi tiết công trình cầu Kim Hạ của phía Trung Quốc đã chừa sẵn điểm đấu nối vượt biển sang Kim Môn. Những hạ tầng này khiến giới chức an ninh quốc gia đặt dấu hỏi lớn về nguy cơ dọn đường cho mục tiêu quân sự tại Kim Môn.
 
@@ -1536,7 +1610,7 @@ Theo phân tích của chuyên gia, Sân bay Tường An nằm trong phạm vi h
 
 Nhằm khuyến khích người dân rèn luyện sức khỏe, Bộ Thể thao Đài Loan đã triển khai chương trình "Đổ mồ hôi nhận quà" từ ngày 1/9. Hôm nay, chương trình đã bốc thăm chọn ra hơn 51.000 người may mắn nhận phiếu thể thao trị giá 500 Đài tệ, trong số hơn 560.000 người đạt chứng nhận Vàng. Sang năm sau, chương trình sẽ được tích hợp với cơ chế phiếu thể thao, triển khai theo bốn mùa với các nhiệm vụ vận động tương ứng.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305668%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305668/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 Vận động viên cầu lông từng giành huy chương vàng Olympic, đã trực tiếp tham gia bốc thăm, chọn ra 51.147 người may mắn, với tỷ lệ trúng thưởng khoảng 9%. Người trúng thưởng có thể nhận phiếu trên trang web Dòngzī từ ngày 18/1 năm sau. Từ năm 2027, chương trình sẽ được tích hợp vào cơ chế phiếu thể thao và triển khai theo bốn mùa trong năm. Người dân hoàn thành nhiệm vụ luyện tập thể chất hằng tuần và vượt qua khâu xét duyệt sẽ được nhận phiếu thể thao trị giá 50 Đài tệ, với 2 triệu suất mỗi mùa. Trong khi đó, tổng số tiền phiếu thể thao được sử dụng trong năm nay đã đạt khoảng 112 triệu Đài tệ. Người dân cần sử dụng hết số phiếu còn lại trước khi kết thúc năm.
 
@@ -1546,7 +1620,7 @@ Vận động viên cầu lông từng giành huy chương vàng Olympic, đã t
 
 Hôm nay là ngày Đông Chí, một trong 24 tiết khí trong năm. Theo phong tục, mọi người thường ăn chè trôi nước, tượng trưng cho sự viên mãn và thêm một tuổi. Riêng tại Đài Nam, ngoài chè trôi nước còn có món bánh bao Đông Chí độc đáo, được lưu truyền hơn 100 năm và thường chỉ bán vài ngày mỗi năm. Hãy cùng tìm hiểu ý nghĩa của món ăn đặc biệt này.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305667%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305667/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 Nếu chè trôi nước là biểu tượng quen thuộc mỗi dịp Đông Chí, thì ở Đài Nam, ngày này lại dậy mùi bởi một thức quà hoàn toàn khác biệt, đó là bánh bao Đông Chí lưu truyền suốt trăm năm qua. Lớp vỏ nếp dẻo dai bọc lấy nhân cải mặn xào thơm, tôm khô, rau củ và đậu phộng giã nhuyễn, hòa quyện tròn vị mặn ngọt. Mỗi năm chỉ mở đặt trước hai ngày, nhưng gần 20.000 chiếc bánh bao Đông Chí đã mua sạch.
 
@@ -1564,7 +1638,7 @@ Không khí Đông Chí tại miền Nam Đài Loan càng thêm rộn ràng khi 
 
 Tại Đài Loan, nhiều tuyến đường được xây dựng các lối đi dành riêng cho động vật hoang dã, giúp chúng băng qua đường và các chướng ngại vật do con người tạo ra một cách an toàn, qua đó giảm nguy cơ bị xe cán. Mới đây, Vườn quốc gia Dương Minh Sơn đã ghi lại được hình ảnh quý hiếm một con hoẵng cúi nhẹ đầu khi đi qua đường hầm dành cho động vật.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305666%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305666/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 Hình ảnh chú hoẵng cúi nhẹ đầu khi đi qua đường hầm sinh thái, để lộ đôi mắt to tròn trông rất đáng yêu, đây là một khoảnh khắc quý hiếm được Vườn Quốc gia Dương Minh Sơn ghi lại. Trước đây, những loài thường xuyên sử dụng đường hầm này chủ yếu là các động vật có vú cỡ nhỏ như chồn lửng, cầy vòi hương, chuột gai và chuột chù. Chỉ trong những năm gần đây, camera mới bắt đầu ghi nhận hình ảnh loài hoẵng xuất hiện tại đây.
 
@@ -1584,7 +1658,7 @@ Theo thống kê của Mạng lưới Quan sát động vật bị tai nạn gia
 
 เกิดคดีค้ามนุษย์ครั้งใหญ่ในจังหวัดกระบี่ ชายชาวบังกลาเทศว่ายน้ำหนีตายขอความช่วยเหลือ จนนำไปสู่การทลายขบวนการค้ามนุษย์บนเกาะร้าง ตำรวจไทยเร่งปฏิบัติการค้นหาและช่วยเหลือผู้อพยพชาวบังกลาเทศและชาวโรฮิงญาที่ถูกกักขังได้รวม 240 คน
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305663%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305663/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 เมื่อวันที่ 21 ธันวาคม ผู้อพยพหลายร้อยคนที่ได้รับการช่วยเหลือออกจากเกาะนรก ถูกนำตัวไปรวมกัน ณ ศูนย์พักพิงชั่วคราว จังหวัดกระบี่ เพื่อตรวจสุขภาพ
 
@@ -1600,7 +1674,7 @@ Theo thống kê của Mạng lưới Quan sát động vật bị tai nạn gia
 
 สภาคองเกรสสหรัฐฯ มีมติเห็นชอบเป็นเอกฉันท์ ยกระดับการควบคมุเทคโนโลยีชิปของจีน ล่าสุดเมื่อช่วงเช้ามืดวันที่ 22 ธ.ค.ที่ผ่านมา ตามเวลาไต้หวัน สภาลงมติเห็นชอบด้วยคะแนนเสียง 331 ต่อ 0 โดยร่างกฎหมายดังกล่าวกำหนดให้ชิป AI ที่ส่งออกต้องมีการตรวจสอบตำแหน่ง สกัดการลักลอบส่งต่อให้จีน
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305662%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305662/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 ประเด็นชิป AI ขั้นสูงของ Nvidia ไหลเข้าจีนยังตึงเครียด ล่าสุด สภาผู้แทนราษฎรสหรัฐฯ ผ่านร่างกฎหมายควบคุมการส่งออกชิป AI ที่เข้มงวดที่สุดในประวัติศาสตร์เมื่อช่วงเช้ามืดที่ผ่านมา โดยกำหนดให้ชิป AI ที่ส่งออกทุกชิ้นต้องติดระบบระบุตำแหน่ง เพื่อป้องกันการลักลอบนำเข้าจีน
 
@@ -1620,7 +1694,7 @@ Theo thống kê của Mạng lưới Quan sát động vật bị tai nạn gia
 
 วันนี้เป็นวันตงจื้อ หรือวันเหมายันตามปฏิทินจันทรคติจีน ซึ่งผู้คนจะนิยมรับประทานบัวลอยตามธรรมเนียม เพื่อสื่อถึงความสมบูรณ์พูนสุขและการมีอายุเพิ่มขึ้นอีกหนึ่งปี แต่ที่นครไถหนาน นอกจากบัวลอยร้อนๆ แล้ว ยังมีเมนูพิเศษอย่าง “ตงจื้อเปา” ที่หาทานได้ยาก หนึ่งปีมีให้ลิ้มลองเพียงไม่กี่วันเท่านั้น แล้วอาหารชนิดนี้มีความหมายอย่างไร เราไปทำความรู้จักกันค่ะ
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305661%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305661/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 เมื่อถึงเทศกาลตงจื้อ คนทั่วไปมักทานบัวลอย แต่ที่นครไถหนานมีธรรมเนียมทานซาลาเปาตงจื้อ แป้งข้าวเหนียวหนึบๆ นุ่มๆ ห่อผักกาดดองผัดหอมๆ กุ้งแห้ง และผัก โรยหน้าด้วยถั่วลิสงบด หวานเค็มครบรส ซาลาเปาตงจื้อ สืบทอดความอร่อยนานกว่า 100 ปี ทุกปีเปิดจองแค่ 2 วัน ทำยอดขายกว่า 20,000 ลูก
 
@@ -1638,7 +1712,7 @@ Theo thống kê của Mạng lưới Quan sát động vật bị tai nạn gia
 
 ถนนหลายสายในไต้หวันมีการสร้างทางสำหรับสัตว์โดยเฉพาะ เพื่อให้สัตว์ป่าสามารถเดินผ่านสิ่งกีดขวางที่มนุษย์สร้างขึ้นได้อย่างปลอดภัยและลดความเสี่ยงที่อาจถูกรถชนได้ ล่าสุดอุทยานแห่งชาติหยางหมิงซานสามารถบันทึกภาพที่หาชมได้ยากของเก้งตัวหนึ่งที่ก้มหัวเดินผ่านทางลอดอุโมงค์
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305660%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305660/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 เก้งตัวหนึ่งก้มหัวลงเล็กน้อยขณะเดินลอดอุโมงค์สำหรับสัตว์ป่า ดวงตากลมๆ ที่ดูน่ารักนี้ ถือเป็นภาพหาชมได้ยาก ที่อุทยานแห่งชาติหยางหมิงซานบันทึกไว้ได้ ที่ผ่านมาสัตว์ที่ใช้เส้นทางนี้มากที่สุดมักเป็นสัตว์เลี้ยงลูกด้วยนมขนาดเล็ก เช่น หมาหริ่ง อีเห็นเครือ หนูขนเสี้ยนไต้หวัน หนูผี จนกระทั่งช่วงไม่กี่ปีที่ผ่านมา กล้องจึงเริ่มบันทึกภาพเก้งที่เข้ามาใช้เส้นทางนี้ได้
 
@@ -1686,7 +1760,7 @@ Dalam sebuah artikel opini pada 19 Desember, Bloomberg mengingatkan kembali kasu
 
 Bandara Xiang'an di Xiamen, Tiongkok, mulai beroperasi pada 21 Januari depan. Jaraknya yang hanya sekitar 3 kilometer dari Kinmen memicu kekhawatiran keselamatan ruang udara. Tiongkok turut mengklaim kesiapan lahan terminal Kinmen dan titik penghubung Jembatan Xiamen-Kinmen, yang oleh pejabat pertahanan Taiwan disangsikan sebagai bagian dari strategi Tiongkok untuk merebut Kinmen.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305656%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305656/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 Administrasi Penjaga Pantai (CGA) Taiwan tanggal 21 menggelar upacara penerimaan dan pembentukan satuan operasional kapal multifungsi, yang bertugas menjaga wilayah perairan, memberantas penyelundupan, dan mencegah gangguan kapal penjaga pantai Tiongkok. Tugas ini semakin penting di perairan sekitar Kinmen yang berjarak hanya sekitar 2 kilometer dari Xiamen di daratan Tiongkok. Seiring segera mulai beroperasinya Bandara Xiang'an di Xiamen 21 Januari tahun depan, dan disediakannya titik penghubung menuju Kinmen pada proyek Jembatan Xiamen-Kinmen, sejumlah pejabat keamanan nasional Taiwan kini mempertanyakan apakah semuanya adalah bagian dari persiapan Tiongkok untuk merebut Kinmen.
 
@@ -1704,7 +1778,7 @@ Namun pakar menilai, Bandara Xiang'an berada dalam jangkauan artileri Tentara Na
 
 Program "Sweat for Rewards" Kementerian Olahraga Taiwan yang diluncurkan September lalu disambut antusias oleh warga. Hari ini, lebih dari 50.000 pemenang diundi dari 560.000 lebih peserta untuk meraih koin olahraga senilai NT$500. Pada 2027, program ini akan mengintegrasikan koin olahraga dalam Program Olahraga Empat Musim.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305655%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305655/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 Pengundian dilakukan peraih emas Olimpiade bulu tangkis ganda putra, Wang Chi-lin. Sebanyak 51.147 pemenang terpilih dengan peluang menang 9%, dan dapat mengklaim hadiah mulai 18 Januari depan lewat Portal Olahraga Dongzi (500.gov.tw). Tahun depan, program "Sweat for Rewards" dibagi menjadi empat periode musiman. Peserta yang lolos verifikasi tugas olahraga mingguan berhak mendapat koin olahraga NT$50 dengan kuota terbatas 2 juta paket per musim. Hingga kini, koin olahraga tahun ini yang terpakai mencapai NT$112,6 juta. Sisa koin wajib digunakan sebelum akhir tahun.
 
@@ -1714,7 +1788,7 @@ Pengundian dilakukan peraih emas Olimpiade bulu tangkis ganda putra, Wang Chi-li
 
 Hari ini adalah perayaan Dongzhi, momen tradisional menyantap tangyuan atau ronde sebagai lambang keutuhan dan bertambahnya usia. Namun di Fucheng, Tainan, ada sajian musiman langka bernama Dongzhi Bao yang hanya dijual beberapa hari setahun. Mari simak filosofi di baliknya.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305659%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305659/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 Kulitnya terbuat dari tepung ketan yang kenyal, isiannya adalah sayuran asin yang ditumis bersama udang kering dan aneka sayuran lainnya, bagian atasnya ditaburi bubuk kacang tanah. Inilah "Dongzhi Bao", bakpao sayur dengan perpaduan asin, manis dan aroma menggugah selera yang menjadikannya kuliner khas yang telah diwariskan selama seabad di Tainan. Pemesanan awal di toko ini hanya dibuka selama dua hari per tahun, namun hampir 20.000 buah Dongzhi Bao langsung habis dipesan.
 
@@ -1734,7 +1808,7 @@ Toko yang menjual tangyuan di berbagai pelosok Taiwan juga ramai dipenuhi pelang
 
 Sejumlah jalan di Taiwan dilengkapi jalur khusus agar satwa liar bisa menyeberang aman tanpa tertabrak kendaraan. Taman Nasional Yangmingshan baru-baru ini berhasil merekam momen langka seekor kijang muncak menundukkan kepala saat melintasi terowongan bawah tanah satwa tersebut.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305654%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305654/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 Kijang muncak dengan mata bulat besar yang melintasi jalur khusus satwa sambil menundukkan kepala ini menjadi rekaman berharga Taman Nasional Yangmingshan. Biasanya, jalur tersebut didominasi mamalia kecil seperti musang luak, musang hidung putih, tikus berduri, dan celurut. Namun belakangan, kamera pemantau mulai merekam kijang muncak yang turut melintas.
 
@@ -1997,6 +2071,7 @@ Data Jaringan Pengamatan Kematian Satwa Liar Taiwan (Taiwan Roadkill Observation
 本案是《礦業法》修法後大型礦場補辦環評的首案，環團認為具指標意義，必須提出完整監測計劃與環評承諾。
 
 而針對礦場爆破飛石事件，亞泥表示已檢討修正強化安全管理與防護，徹底落實爆破警戒與做好應變。
+<<<<<<< HEAD
 
 ### 工會喊話加薪穩定人力 台鐵：公司化後已三度調薪
 
@@ -2055,3 +2130,5 @@ Q彈的外皮用糯米製成，裡頭包進大火炒香的鹹菜、蝦米與各�
 非本案律師劉旻翰認為，「非常大的可能是因為他符合另外一個加重的條件，那個叫作兇器，我們當然在法律上實務上兇器不限於刀槍喔，也就是客觀上可能會讓人造成危險的都叫兇器。」
 
 律師分析，法律上的兇器不只限於刀械、槍枝，只要客觀上具有危害他人生命、身體安全的可能性，就可能構成加重竊盜的要件。2名犯嫌竊車犯下連環竊盜案，最終仍難逃法網，遭到羈押。
+=======
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a

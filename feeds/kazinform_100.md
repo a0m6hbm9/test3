@@ -60,6 +60,13 @@ HelloSafe发布的繁荣指数并非单纯以经济总量或人均收入衡量�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-05-26%2Fb8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp&q=75"></div>
 
+<<<<<<< HEAD
+=======
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+
+
+---
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 单位GDP能耗降30%！哈萨克斯坦发布2026年绿色经济转型成绩单
 
 *2026-12-23 12:22*
@@ -194,6 +201,15 @@ HelloSafe发布的繁荣指数并非单纯以经济总量或人均收入衡量�
 
 与此同时，国家层面仍保留严格的监管机制。法律明确了拒签和吊销签证的法定情形，包括不符合既定标准、所申报的活动存在虚假成分以及违反哈萨克斯坦法律法规等。
 
+<<<<<<< HEAD
+=======
+达娜 努尔巴克提 编译
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+
+
+---
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 美国国务院总结G20峰会成果：深化与哈萨克斯坦多领域战略合作
 
 *2026-12-23 08:55*
@@ -356,6 +372,81 @@ HelloSafe发布的繁荣指数并非单纯以经济总量或人均收入衡量�
 
 卫生部强调，目前全国流行病学形势处于该部的持续严密监控之下。
 
+<<<<<<< HEAD
+=======
+达娜 努尔巴克提 编译
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-05-26/b8ab17c5-1bfc-40d6-b17d-792a6c15ae74.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 达娜 努尔巴克提</em></p>
+
+
+---
+### 哈通社12月24日简报：哈萨克斯坦历史上的今天
+
+*2026-12-24 07:00*
+
+07:00, 24 12月 2026
+
+（ 哈萨克国际通讯社讯 ）哈通社为各位读者总结12月24日世界各地的节日、事件以及这一天在哈萨克斯坦历史上的重要事件纪录简报。
+
+12月24日，星期四
+
+12月24日是阳历一年中的第358天，离全年的结束还有7（闰年则还有8）天。
+
+世界各国/地区节日
+
+圣诞夜 即圣诞节前夕（12月24日），中文又称«平安夜»（源自著名的圣诞歌曲《平安夜》（Stille Nacht）），在大部分基督教社会是圣诞节庆祝节日之一。圣诞夜传统上是摆设圣诞树的日子，但随着圣诞节的庆祝活动提早开始进行，例如美国在感恩节后，不少圣诞树早在圣诞节前数星期已被摆设。
+
+这一天在哈萨克斯坦历史上
+
+1944年 歌剧《阿拜》首次在哈萨克斯坦歌剧芭蕾舞剧院上演。该剧展现了哈萨克著名哲学家和诗人阿拜•库南拜吾勒的一部分生活经历。
+
+1958年 歌剧《阿拜》亮相莫斯科，随后于1986年在柏林和德累斯顿取得巨大成功。
+
+1998年 哈萨克斯坦政府颁布了《婚姻与家庭法》，确立和规范了哈萨克斯坦共和国的婚姻家庭关系，确保了对家庭权益的保护，把发展稳定的家庭关系作为哈萨克斯坦国家社会政策的重点。
+
+2004年 哈萨克斯坦共和国总统府在阿斯塔纳正式启用。总统府总建筑面积36 720平方米，使用哈萨克斯坦生产的白色大理石和花岗岩建造而成，包括尖顶在内的建筑高度为80米。
+
+2007年 哈萨克斯坦电影人协会在阿拉木图颁发了首届胡拉格尔国家电影奖。
+
+2009年 伊朗驻阿克套领事馆正式设立，旨在促进两国的经贸合作与人员往来。
+
+2012年 莫斯科地铁阿拉木图站落成，展现了浓郁的哈萨克装饰风格。
+
+2013年 哈萨克斯坦共和国高精度卫星导航系统地面基础设施的第一个站点在阿克套港口建成。
+
+2015年 阿拉木图开设独联体首个癌症病患感官室。
+
+2015年 阿特劳市为哈萨克斯坦国歌作词、诗人朱梅肯·纳吉梅德诺夫树立纪念碑。
+
+2016年 美国版《埃尔帕索时报》发布了最佳拳手排名。哈萨克斯坦拳王根纳季•戈洛夫金名列第一。
+
+2016年上合组织成员国元首理事会小范围会议在塔什干举行。哈萨克斯坦、乌兹别克斯坦、吉尔吉斯斯坦、中国、塔吉克斯坦和俄罗斯总统与会。会议签署了《塔什干宣言》。
+
+2017年 欧洲新闻电视频道拍摄了一段有关哈萨克斯坦最大、人口最多的城市之一阿拉木图的纪录片。
+
+2018年 罗马尼亚在欧洲最古老的图书馆之一开设了哈萨克斯坦文化中心。
+
+2018年 哈萨克斯坦选手莫迪尔·梅肯巴耶娃在洛杉矶柔术公开赛上获得女子55公斤级两枚金牌。
+
+2018年 在哈萨克斯坦阿克托别郊区，考古学家门发现了一座公元五至六世纪的古墓。
+
+2018年 哈萨克斯坦传奇警察阿布迪卡德尔·博尔桑别科夫的纪念碑在阿拉木图州落成。
+
+2019年 哈萨克斯坦 11 岁的阿德琳娜·穆哈梅扎诺娃 (Adelina Mukhametzhanova) 在著名的国际比赛 American Protégé 中获得大奖。她超越了来自世界50多个国家的表演者。
+
+2020年 哈萨克斯坦议会制度研究所成立，致力于法律效能分析。
+
+2020年 戈洛夫金被评为21世纪最伟大的三位拳击手之一。
+
+2021年 «Kazinform» 国际通讯社被评为 URKER 2021 国家奖最佳通讯社。
+
+2021年 纪念伟大的哈萨克诗人江布尔·扎巴耶夫175 周年纪念的特别晚会在加拿大举行。
+
+2021年 哈萨克斯坦游泳选手阿迪勒别克·穆辛在阿布扎比世锦赛两度刷新国家纪录。
+
+
+---
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 过去十年阿塞拜疆外债降至44亿美元
 
 *2026-12-23 22:55*
@@ -368,7 +459,11 @@ HelloSafe发布的繁荣指数并非单纯以经济总量或人均收入衡量�
 
 （哈萨克国际通讯社讯）据哈通社驻巴库记者报道，过去十年间，阿塞拜疆的外部公共债务已从65亿美元降至44亿美元。
 
+<<<<<<< HEAD
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-23%2F4d7f1f87-7b1d-4a7e-b237-43e0dcc12a7e.avif&q=75"></div>
+=======
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-23/4d7f1f87-7b1d-4a7e-b237-43e0dcc12a7e.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: Azerbaijan's external public debt drops to $4.4B over past decade</em></p>
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 Photo credit: Oxe.az
 
@@ -426,7 +521,11 @@ Photo credit: Oxe.az
 
 （哈萨克国际通讯社讯）据哈萨克斯坦交通部新闻处消息，哈萨克斯坦已开始实际应用国际电子eTIR系统。
 
+<<<<<<< HEAD
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2025-11-11%2Fbfd694c6-32ed-4ec8-aaa9-c9c4c563a2d1.webp&q=75"></div>
+=======
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2025-11-11/bfd694c6-32ed-4ec8-aaa9-c9c4c563a2d1.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: «Нұр жолы» өткізу пункті</em></p>
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 Фото: Мемлекеттік кірістер комитеті
 
@@ -452,7 +551,11 @@ Photo credit: Oxe.az
 
 该法律规定，在商品生产或服务提供过程中使用人工智能必须公开披露，并要求对借助人工智能创建的内容进行明确标注。
 
+<<<<<<< HEAD
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-23%2F75478cee-d2bd-4962-9136-c086a877239d.webp&q=75"></div>
+=======
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-23/75478cee-d2bd-4962-9136-c086a877239d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: Екібастұз деректерді өңдеу орталықтарының алқабы</em></p>
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 Коллаж: Kazinform/ЖИ
 
@@ -468,7 +571,11 @@ Photo credit: Oxe.az
 
 > - 一条长达380公里的海底光缆已铺设在里海海底。其设计容量超过每秒400太比特。该数字并非指当前传输的数据量，而是指为满足未来增长需求而设计的容量。-该部说。
 
+<<<<<<< HEAD
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-23%2F120f863a-580b-4e8a-a3d3-e6125db4f19d.webp&q=75"></div>
+=======
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-23/120f863a-580b-4e8a-a3d3-e6125db4f19d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 2: талшықты-оптикалық байланыс желісі</em></p>
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 专家认为，该项目为哈萨克斯坦带来了多项优势：
 
@@ -482,7 +589,11 @@ Photo credit: Oxe.az
 
 * 扩大光纤网络； * 改善移动通信； * 部署卫星技术。
 
+<<<<<<< HEAD
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-23%2F618f03b4-5114-40cf-b94e-50901064b348.webp&q=75"></div>
+=======
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-23/618f03b4-5114-40cf-b94e-50901064b348.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 3: смартфон</em></p>
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 在地面网络难以铺设的偏远地区，卫星解决方案正在开发中，旨在提供互联网接入。
 
@@ -498,7 +609,11 @@ Photo credit: Oxe.az
 
 与此同时，于2026年4月启动的国际人工智能中心“alem.ai”已成为人工智能生态系统的核心。该中心涵盖了从最初接触技术与学习，一直到项目开发及初创企业孵化的全链条环节。
 
+<<<<<<< HEAD
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-23%2F5db9d28d-136d-47d1-ad1f-228ab1da5dda.webp&q=75"></div>
+=======
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-23/5db9d28d-136d-47d1-ad1f-228ab1da5dda.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 4: ІТ мамандарды даярлау</em></p>
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 TUMO是一家面向青少年的国际科技创意教育中心，发挥着重要作用。它为年轻人提供IT和创意产业11个学科领域的培训。与此同时，Tomorrow School是一所面向成人的AI学校，采用同伴互助学习模式。
 
@@ -508,7 +623,11 @@ TUMO是一家面向青少年的国际科技创意教育中心，发挥着重要�
 
 面向企业高管的“人工智能领导者”课程由斯坦福大学人机交互研究所 (Stanford HAI) 和 OpenAI Academy 联合举办。该项目汇聚了来自 150 多个机构的 800 多名学员。他们以团队形式合作，为各自的公司和政府机构量身定制了 100 多项人工智能战略。
 
+<<<<<<< HEAD
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-02%2F9106d551-6e16-4e3c-8ad8-fa39afdeadbf.webp&q=75"></div>
+=======
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-02/9106d551-6e16-4e3c-8ad8-fa39afdeadbf.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 5: eGov Mobile</em></p>
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 Фото: Еңбек және халықты әлеуметтік қорғау министрлігі
 
@@ -544,7 +663,11 @@ TUMO是一家面向青少年的国际科技创意教育中心，发挥着重要�
 
 （哈萨克国际通讯社讯）哈萨克斯坦正在能源领域推进多项重大项目。为提升全国发电能力，相关举措已全面启动。2026年，杰特苏、克孜勒奥尔达和曼格斯套地区将有一批新发电厂投入运营，参与其中的包括来自中国、土耳其和意大利的企业。
 
+<<<<<<< HEAD
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-23%2Fa41d1be4-0143-48b3-bdad-e090a51142c6.avif&q=75"></div>
+=======
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-23/a41d1be4-0143-48b3-bdad-e090a51142c6.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: Елімізде Қытай, Түркия және Италия компаниялары жаңа электр станцияларын іске қосты</em></p>
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 Фото: ҚР СІМ
 
@@ -558,6 +681,15 @@ TUMO是一家面向青少年的国际科技创意教育中心，发挥着重要�
 
 哈萨克斯坦外交部在这一领域的对外经济活动，旨在引进先进的工程解决方案，加强区域能源安全，并为启动新的工业生产设施奠定可持续的基础设施根基。
 
+<<<<<<< HEAD
+=======
+木合塔尔 哈力木拉 编译
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
+
+
+---
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### “全民建设”规划：北哈州将落实那些基建项目
 
 *2026-12-23 20:14*
@@ -570,7 +702,11 @@ TUMO是一家面向青少年的国际科技创意教育中心，发挥着重要�
 
 （哈萨克国际通讯社讯）北哈州州长高吾孜·努尔穆罕别托夫23日在地方新闻发布会上表示，北哈萨克斯坦州正在建设一座拥有480张床位的综合性医院。此外，该地区还计划建设一个急救医疗服务站和一个国家儿童康复中心分部。
 
+<<<<<<< HEAD
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-23%2Ffd88a98d-1cc7-427c-9dd9-25fadde5ddbf.avif&q=75"></div>
+=======
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-23/fd88a98d-1cc7-427c-9dd9-25fadde5ddbf.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: «Халықтық құрылыс»: СҚО-да аурухана мен балаларды оңалту орталығы салынады</em></p>
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 Фото: ОКҚ
 
@@ -598,7 +734,11 @@ TUMO是一家面向青少年的国际科技创意教育中心，发挥着重要�
 
 （还是看国家通讯讯）据共同社报道，日本宇宙航空研究开发机构（JAXA）22日宣布，正在太空飞行的火星卫星探测器“MMX”上搭载的小型探测车已正常启动，并用摄像头拍摄到了MMX的机身。
 
+<<<<<<< HEAD
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-23%2F11ff740e-ee5b-4077-8bab-48a9e9f12eb9.avif&q=75"></div>
+=======
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-23/11ff740e-ee5b-4077-8bab-48a9e9f12eb9.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 日本火星卫星探测车正常启动并拍摄到MMX图像</em></p>
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 Фото: 共同社
 
@@ -670,7 +810,11 @@ MMX于10月20日从鹿儿岛县的种子岛宇宙中心发射升空。计划2027
 
 （哈萨克国际通讯社讯）2027年比利·简·金杯（由Gainbridge冠名赞助）女子世界团体网球锦标赛资格赛抽签结果正式揭晓。
 
+<<<<<<< HEAD
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-21%2F74e85d6c-c0b1-4d89-92e5-b67cae83f3d9.avif&q=75"></div>
+=======
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/74e85d6c-c0b1-4d89-92e5-b67cae83f3d9.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: Билли Джин Кинг кубогы: Қазақстан құрамасы Аустралия теннисшілерімен ойнайды</em></p>
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 Фото: ҚТФ
 
@@ -684,6 +828,7 @@ MMX于10月20日从鹿儿岛县的种子岛宇宙中心发射升空。计划2027
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div>
 
+<<<<<<< HEAD
 ### 北哈州正在实施总值2500亿坚戈的重大项目
 
 *2026-12-23 17:50*
@@ -716,22 +861,27 @@ MMX于10月20日从鹿儿岛县的种子岛宇宙中心发射升空。计划2027
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div>
 
+=======
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
+
+
+---
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### SpaceX“星舰”首次在同一次任务中实现“双回收”
 
 *2026-12-23 17:11*
-
-中文
-
-* 分析
 
 17:11, 23 12月 2026
 
 （哈萨克国际通讯社讯）据新华社报道，美国太空探索技术公司“星舰”飞船22日返回位于得克萨斯州的发射基地，完成第16次试飞任务。这是该公司重型运载火箭“星舰”首次在同一次试飞任务中实现飞船和助推器两级均返回发射场，并被发射塔机械臂捕获回收。整个试飞任务持续约22.5小时。
 
+<<<<<<< HEAD
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-22%2F97504193-5230-4e02-af06-ce421f7799f2.avif&q=75"></div>
 
 Фото: BBC
 
+=======
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 “星舰”于美国中部时间21日下午从得克萨斯州的发射基地升空。火箭一二级分离后，V3版本“超级重型”助推器按计划返回发射场，被发射塔机械臂捕获回收。这是该版本助推器首次返回发射场回收。
 
 随后，“星舰”飞船进入地球轨道飞行，并部署了24颗第三代“星链”卫星。太空探索技术公司说，这些卫星均已与地面建立通信联系，并开始提升轨道高度，逐步加入“星链”卫星网络。
@@ -746,8 +896,13 @@ MMX于10月20日从鹿儿岛县的种子岛宇宙中心发射升空。计划2027
 
 “星舰”火箭总长约120米，直径约9米，由两部分组成，第一级是长约70米的“超级重型”助推器，第二级是“星舰”飞船。该火箭的设计目标是将人和货物送至地球轨道、月球乃至火星。
 
+<<<<<<< HEAD
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div>
 
+=======
+
+---
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 哈萨克斯坦国家银行与中国人民银行召开金融合作分委会会议
 
 *2026-12-23 16:49*
@@ -778,6 +933,7 @@ MMX于10月20日从鹿儿岛县的种子岛宇宙中心发射升空。计划2027
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div>
 
+<<<<<<< HEAD
 ### 越野滑雪东欧杯：哈萨克斯坦运动员摘得四枚奖牌
 
 *2026-12-23 16:20*
@@ -802,6 +958,12 @@ MMX于10月20日从鹿儿岛县的种子岛宇宙中心发射升空。计划2027
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div>
 
+=======
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 11: 木合塔尔 哈力木拉</em></p>
+
+
+---
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 特朗普会见以色列新总理艾森科特
 
 *2026-12-23 15:23*
@@ -1806,7 +1968,11 @@ Astana Hub入驻企业的IT服务出口额由2020年的3400万美元增至2025�
 
 （哈萨克国际通讯社讯）在阿斯塔纳出席旨在制定哈萨克斯坦长期发展战略的首届全国前瞻论坛（National Foresight）时，副总统叶尔兰·卡林传达了国家元首的指示：在新阶段，比以往任何时候都更加紧密地团结在总统政策周围尤为重要。
 
+<<<<<<< HEAD
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-21%2F5d241de1-98b8-4681-aaf5-f8ea7fa671b3.avif&q=75"></div>
+=======
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-21/5d241de1-98b8-4681-aaf5-f8ea7fa671b3.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: Ерлан Қарин</em></p>
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 Фото: Kazinform
 
@@ -1818,6 +1984,7 @@ Astana Hub入驻企业的IT服务出口额由2020年的3400万美元增至2025�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div>
 
+<<<<<<< HEAD
 ### 特列吾别尔德同中国外长王毅举行会谈 敲定成都设总领事馆及建交35周年活动计划
 
 *2026-12-21 08:50*
@@ -1876,6 +2043,12 @@ Photo credit: The Kazakh Ministry of Foreign Affairs
 
 欧亚经济联盟现有哈萨克斯坦、亚美尼亚、白俄罗斯、吉尔吉斯斯坦和俄罗斯五个成员国，均为独联体成员国。
 
+=======
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Fa39d226e-4ede-4ddd-8666-75d8f7071021.webp&q=75"></div><p align="center"><em>Image 7: 木合塔尔 哈力木拉</em></p>
+
+
+---
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 镜头记录G20峰会：托卡耶夫总统迈阿密之行精彩回顾
 
 *2026-12-18 12:17*
@@ -1886,7 +2059,11 @@ Photo credit: The Kazakh Ministry of Foreign Affairs
 
 当地时间12月12日晚，托卡耶夫总统抵达美国迈阿密，开启G20峰会之行。
 
+<<<<<<< HEAD
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-18%2F504112d1-0f54-4cbd-9be2-ea29e13c4d9a.webp&q=75"></div>
+=======
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/504112d1-0f54-4cbd-9be2-ea29e13c4d9a.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement</em></p>
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 Photo credit: Akorda
 
@@ -1894,7 +2071,11 @@ Photo credit: Akorda
 
 托卡耶夫总统此次美国工作访问的首场会晤，是与美国空气产品公司（Air Products）副总裁瓦茨拉夫·哈兰特举行的会谈。
 
+<<<<<<< HEAD
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-18%2F25c5f270-f9a1-4431-84a6-cf1436188d8a.webp&q=75"></div>
+=======
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/25c5f270-f9a1-4431-84a6-cf1436188d8a.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 2: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement</em></p>
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 会谈期间，托卡耶夫指出，哈萨克斯坦高度重视自然资源深加工及高附加值产品生产规模的扩大。这些发展目标与美国担任G20轮值主席国期间确定的促进经济增长、保障能源供应及推动创新等优先方向相契合。
 
@@ -1902,7 +2083,11 @@ Photo credit: Akorda
 
 为进一步深化医疗卫生领域合作，托卡耶夫总统会见了通用电气医疗集团（GE HealthCare）总裁菲利普·拉克利夫。双方重点讨论了哈萨克斯坦政府与该公司就推进医疗设备本土化生产联合项目达成的协议落实情况。
 
+<<<<<<< HEAD
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-18%2F918a87d0-ebb0-4cde-b20c-840e1adfdbb3.webp&q=75"></div>
+=======
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/918a87d0-ebb0-4cde-b20c-840e1adfdbb3.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 3: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement</em></p>
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 托卡耶夫表示，哈萨克斯坦不仅希望在国内实现医疗设备组装，还重视技术转让、提高产品本地化比例以及培养自主工程技术能力。
 
@@ -1912,7 +2097,11 @@ Photo credit: Akorda
 
 托卡耶夫总统会见了美国国家航空航天局（NASA）局长贾里德·艾萨克曼，表示哈萨克斯坦高度重视加强与美国在科学、先进技术及太空探索领域的伙伴关系。
 
+<<<<<<< HEAD
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-18%2F8089e226-ba88-4473-9697-52b9f4f829da.webp&q=75"></div>
+=======
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/8089e226-ba88-4473-9697-52b9f4f829da.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 4: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement</em></p>
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 国家元首指出，哈萨克斯坦加入旨在为全人类福祉探索月球、火星及其他天体的《阿尔忒弥斯协定》（Artemis Accords），是一项重要且适时作出的决定。
 
@@ -1920,7 +2109,11 @@ Photo credit: Akorda
 
 随后，托卡耶夫总统会见了富兰克林邓普顿集团（Franklin Templeton）首席执行官珍妮·约翰逊。
 
+<<<<<<< HEAD
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-18%2Fd48600d9-15d5-4fc5-8403-9ce10aaabd3d.webp&q=75"></div>
+=======
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/d48600d9-15d5-4fc5-8403-9ce10aaabd3d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 5: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement</em></p>
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 国家元首高度评价双方已建立的合作关系，并表示愿进一步扩大合作范围。
 
@@ -1930,7 +2123,11 @@ Photo credit: Akorda
 
 托卡耶夫总统与约翰迪尔公司（John Deere）全球农业机械业务部门总裁迪安娜·科瓦尔就进一步深化合作的前景交换了意见。
 
+<<<<<<< HEAD
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-18%2Fd4d8d784-22d6-4e5e-97b8-7adb3179ade3.webp&q=75"></div>
+=======
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/d4d8d784-22d6-4e5e-97b8-7adb3179ade3.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 6: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement</em></p>
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 总统表示，哈萨克斯坦将约翰迪尔公司视为提高农业生产效率、发展高附加值产品生产以及推动本土企业融入全球供应链的重要合作伙伴。
 
@@ -1940,40 +2137,65 @@ Photo credit: Akorda
 
 托卡耶夫总统会见了OpenAI联合创始人兼首席执行官萨姆·奥尔特曼。
 
+<<<<<<< HEAD
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-18%2F17a41ef4-365e-4e9d-90f4-77ca0eda9a7d.webp&q=75"></div>
+=======
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/17a41ef4-365e-4e9d-90f4-77ca0eda9a7d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement</em></p>
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 国家元首高度重视哈萨克斯坦与OpenAI之间快速发展的合作关系，指出双方仍拥有广阔的合作空间，并邀请OpenAI成为哈萨克斯坦建设现代化数据中心的战略技术合作伙伴。
 
 数字化与人工智能领域的合作谈判随后继续展开。哈萨克斯坦与亚马逊云科技（Amazon Web Services，简称AWS）就发展混合云基础设施达成协议。相关基础设施有望成为政府及商业服务数字化转型的重要支撑。
 
+<<<<<<< HEAD
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-18%2Fc5d76f26-fa61-4d06-9497-56cf3046bdbe.webp&q=75"></div>
+=======
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/c5d76f26-fa61-4d06-9497-56cf3046bdbe.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 8: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement</em></p>
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 Photo credit: TRK LAB
 
 在当天紧凑的工作日程中，美国国务卿马尔科·鲁比奥还为托卡耶夫总统举行了正式午宴。
 
+<<<<<<< HEAD
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-18%2Fb59b23d4-5e73-457e-840b-4859296c33de.webp&q=75"></div>
+=======
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/b59b23d4-5e73-457e-840b-4859296c33de.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 9: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement</em></p>
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 美国政府多名高级官员出席活动。双方就进一步深化哈美扩大版战略伙伴关系的前景进行了讨论，并指出，两国合作已提升至前所未有的水平。
 
 G20峰会以“经济增长与减少监管”为主题的会议在迈阿密特朗普国家多拉尔度假村（Trump National Doral）举行。
 
+<<<<<<< HEAD
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-18%2F82691c8d-a32b-49b9-b2ba-0556c81be1cc.webp&q=75"></div>
 
 托卡耶夫总统在发言中首先感谢美国总统邀请其出席此次具有历史意义的峰会，并就美国独立250周年向特朗普总统表示祝贺。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-18%2Fee2de6a1-2879-446b-822b-ee6857ab8687.webp&q=75"></div>
+=======
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/82691c8d-a32b-49b9-b2ba-0556c81be1cc.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 10: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement</em></p>
+
+托卡耶夫总统在发言中首先感谢美国总统邀请其出席此次具有历史意义的峰会，并就美国独立250周年向特朗普总统表示祝贺。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/ee2de6a1-2879-446b-822b-ee6857ab8687.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 11: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement</em></p>
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 国家元首围绕协调经济增长、减少经济监管以及维护各国国家利益等问题阐述了哈萨克斯坦的立场。
 
 此外，托卡耶夫还向与会各方介绍了“全民建设”计划。
 
+<<<<<<< HEAD
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-18%2Fa3c65232-e63f-4c75-a20c-9c123f424376.webp&q=75"></div>
+=======
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/a3c65232-e63f-4c75-a20c-9c123f424376.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 12: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement</em></p>
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 根据该计划，哈萨克斯坦将汇聚公共和私人投资者的力量，在全国各地区推进基础设施建设。
 
 除出席G20峰会相关会议外，托卡耶夫总统还利用此次访问机会开展了密集的双边外交活动。
 
+<<<<<<< HEAD
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-18%2F5e1832e8-ac44-4554-ac8d-75c9ae786c53.webp&q=75"></div>
 
 在与亚美尼亚总理尼科尔·帕希尼扬举行的会晤中，双方讨论了双边合作前景及地区议程中的热点问题。
@@ -1991,11 +2213,31 @@ G20峰会以“经济增长与减少监管”为主题的会议在迈阿密特�
 在会见波兰总统卡罗尔·纳夫罗茨基时，托卡耶夫表示，哈方愿与波方进一步加强合作，共同推进人工智能、数字化、农业、能源及制药等领域的联合项目。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-18%2F0542370e-8529-43ee-835b-2ce0a63d9697.webp&q=75"></div>
+=======
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/5e1832e8-ac44-4554-ac8d-75c9ae786c53.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 13: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement</em></p>
+
+在与亚美尼亚总理尼科尔·帕希尼扬举行的会晤中，双方讨论了双边合作前景及地区议程中的热点问题。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/0ee77e69-728b-4894-a4f5-c1fa8bd11502.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 14: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement</em></p>
+
+在会见荷兰首相罗布·耶滕时，托卡耶夫指出，哈萨克斯坦将荷兰视为在欧盟的重要合作伙伴之一。双方重点讨论了经贸及投资合作。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/300e3614-3001-48d4-a307-587d4074c53b.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 15: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement</em></p>
+
+在与芬兰总统亚历山大·斯图布举行的会谈中，国家元首指出，两国已在多个领域建立合作关系，并特别强调了进一步深化经贸合作的巨大潜力。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/09543ea3-92b6-4e39-8664-3f34d6d101a9.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 16: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement</em></p>
+
+在会见波兰总统卡罗尔·纳夫罗茨基时，托卡耶夫表示，哈方愿与波方进一步加强合作，共同推进人工智能、数字化、农业、能源及制药等领域的联合项目。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/0542370e-8529-43ee-835b-2ce0a63d9697.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 17: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement</em></p>
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 此外，峰会期间，托卡耶夫总统还分别与土耳其总统雷杰普·塔伊普·埃尔多安、日本首相高市早苗、德国总理弗里德里希·默茨、阿塞拜疆总统伊利哈姆·阿利耶夫、埃及总统阿卜杜勒-法塔赫·塞西、巴西总统路易斯·伊纳西奥·卢拉·达席尔瓦、肯尼亚总统威廉·鲁托以及欧洲理事会主席安东尼奥·科斯塔进行了简短交流。
 
 此次访问期间，具有重要地缘经济意义的成果之一，是签署关于发展“特朗普国际和平与繁荣之路”（TRIPP）运输项目的宣言。
 
+<<<<<<< HEAD
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-18%2F092fcff7-e001-4705-a742-769638c2dd0c.webp&q=75"></div>
 
 哈萨克斯坦参与该项目，将有助于进一步巩固其作为欧亚大陆重要交通物流枢纽的地位，并推动跨大陆运输走廊多元化发展。
@@ -2009,29 +2251,57 @@ G20峰会以“经济增长与减少监管”为主题的会议在迈阿密特�
 有关签署UFC赛事举办协议的消息，也是此次访问期间备受关注的成果之一。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-18%2F8b7975e6-2496-48fb-8391-0646767c6308.webp&q=75"></div>
+=======
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/092fcff7-e001-4705-a742-769638c2dd0c.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 18: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement</em></p>
+
+哈萨克斯坦参与该项目，将有助于进一步巩固其作为欧亚大陆重要交通物流枢纽的地位，并推动跨大陆运输走廊多元化发展。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/8193c79d-ecc0-41fe-b5b6-6d0c866da0b0.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 19: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement</em></p>
+
+与此同时，该项目也将为哈萨克斯坦大型企业参与铁路和公路建设，以及提供铁路车辆、钢轨产品和建筑材料等创造新的机遇。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/f09935d6-388c-4f09-ba23-8240dd6ec7fd.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 20: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement</em></p>
+
+有关签署UFC赛事举办协议的消息，也是此次访问期间备受关注的成果之一。
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/8b7975e6-2496-48fb-8391-0646767c6308.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 21: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement</em></p>
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 此外，托卡耶夫总统向美国总统唐纳德·特朗普授予哈萨克斯坦最高国家荣誉——“金鹰”勋章（Алтын Қыран），成为此次访问中具有重要象征意义的时刻。
 
 在迈阿密期间，托卡耶夫总统还与欧洲机构及多个欧洲国家领导人举行了会谈。
 
+<<<<<<< HEAD
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-18%2F9abce669-e939-4344-b366-75d9bb2e0dbf.webp&q=75"></div>
+=======
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/9abce669-e939-4344-b366-75d9bb2e0dbf.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 22: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement</em></p>
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 在会见欧盟委员会主席乌尔苏拉·冯德莱恩时，双方就进一步扩大经贸、投资及交通物流领域合作交换了意见。
 
 双方强调了落实此前达成的各项协议，以及进一步深化哈萨克斯坦与欧盟伙伴关系的重要性。
 
+<<<<<<< HEAD
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-18%2F0e86714a-1010-4b1c-8f80-14b2dc55cf7b.webp&q=75"></div>
+=======
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/0e86714a-1010-4b1c-8f80-14b2dc55cf7b.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 23: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement</em></p>
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 随后，托卡耶夫总统会见了接任G20轮值主席国领导人职务的英国首相安迪·伯纳姆。
 
 国家元首对英国将人工智能监管确定为担任G20轮值主席国期间的优先方向之一表示支持。
 
+<<<<<<< HEAD
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-18%2F29c4bc91-b817-41ee-92c6-bbcd9034b6d7.webp&q=75"></div>
+=======
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/29c4bc91-b817-41ee-92c6-bbcd9034b6d7.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 24: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement</em></p>
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 托卡耶夫总统在迈阿密的一系列会晤以同法国总统埃马纽埃尔·马克龙举行会谈收官。
 
 两国元首就扩大能源、工业、农业、制药、人工智能及数字化等领域合作的可能性进行了讨论。
 
+<<<<<<< HEAD
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-18%2Fd4c987e6-e034-4a0a-8ef8-7fb2b5363db2.webp&q=75"></div>
 
 短短数日的迈阿密之行，涵盖了政治外交、经贸投资、基础设施建设及科技创新等多个领域。一系列高层会晤与务实谈判，为哈萨克斯坦拓展国际伙伴关系、推动新项目落地以及深化多领域合作开辟了新的空间。
@@ -2280,6 +2550,14 @@ G20峰会以“经济增长与减少监管”为主题的会议在迈阿密特�
 
 此外，国家元首近日在同首都各界代表座谈时，还提出建设“冬不拉宫”、“永恒之国宫”、“共和国宫”、“世代传承”桥以及“水中心”生态公园等一批新地标建筑与文化设施的规划，并重点推进新总统图书馆项目。这些项目的落地将进一步丰富阿斯塔纳的城市建筑景观，为国内外游客打造更多文化旅游新名片。
 
+=======
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-18/d4c987e6-e034-4a0a-8ef8-7fb2b5363db2.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 25: Kazakh President's visit to Miami highlights new partnerships and diplomatic engagement</em></p>
+
+短短数日的迈阿密之行，涵盖了政治外交、经贸投资、基础设施建设及科技创新等多个领域。一系列高层会晤与务实谈判，为哈萨克斯坦拓展国际伙伴关系、推动新项目落地以及深化多领域合作开辟了新的空间。
+
+
+---
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 农工综合体领跑投资项目落地数量 前11个月投产9个项目
 
 *2026-12-23 14:48*
@@ -2292,7 +2570,11 @@ G20峰会以“经济增长与减少监管”为主题的会议在迈阿密特�
 
 其中，规模最大的项目之一是由丹麦嘉士伯集团（Carlsberg Group）参与投资、在阿拉木图州建成投产的非酒精饮料生产厂。该项目投资额为3.44亿美元，所生产的产品有望出口至独联体国家市场。
 
+<<<<<<< HEAD
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-23%2F5ba8fb16-c8cc-4559-ac5f-acb94b84859f.webp&q=75"></div>
+=======
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-23/5ba8fb16-c8cc-4559-ac5f-acb94b84859f.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 1: 11 айда агроөнеркәсіп саласында 842 млн долларлық 9 жоба іске қосылды</em></p>
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 Фото: ҚР Сыртқы істер министрлігі
 
@@ -2300,7 +2582,11 @@ G20峰会以“经济增长与减少监管”为主题的会议在迈阿密特�
 
 与此同时，哈萨克斯坦与全球领先农业机械制造企业的投资合作也在不断扩大。其中，重点合作项目包括与美国约翰迪尔公司（John Deere）达成的相关合作协议。
 
+<<<<<<< HEAD
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-23%2F4698f93c-db83-4297-8de2-9a9645901f70.webp&q=75"></div>
+=======
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2026-12-23/4698f93c-db83-4297-8de2-9a9645901f70.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 2: 11 айда агроөнеркәсіп саласында 842 млн долларлық 9 жоба іске қосылды</em></p>
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 哈萨克斯坦还与欧洲农业机械制造商Dewulf NV和Väderstad Group签署了总额达5亿欧元的合作协议，计划依托位于库斯塔奈市和突厥斯坦市的AgromashHolding KZ公司生产中心，实现马铃薯收获机械和土壤耕作机械的本地化生产。
 
@@ -2334,6 +2620,7 @@ G20峰会以“经济增长与减少监管”为主题的会议在迈阿密特�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div>
 
+<<<<<<< HEAD
 ### 哈萨克斯坦国家机关部门奖项由159项缩减至124项
 
 *2026-12-22 12:48*
@@ -2364,6 +2651,10 @@ G20峰会以“经济增长与减少监管”为主题的会议在迈阿密特�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div>
 
+=======
+
+---
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 阿斯塔纳及全国14个地区发布恶劣天气预警 局地阵风可达28米/秒
 
 *2026-12-22 07:30*
@@ -2564,6 +2855,7 @@ G20峰会以“经济增长与减少监管”为主题的会议在迈阿密特�
 
 我相信，将哈萨克斯坦的资源潜力与美国企业的资金、技术及工程优势相结合，将有力推动新投资项目落地，促进本土产业发展，进一步巩固两国长期战略伙伴关系。
 
+<<<<<<< HEAD
 ### 体育摄影师：我很荣幸能见证奥运冠军的历史性时刻
 
 *2026-12-12 15:55*
@@ -2624,6 +2916,10 @@ G20峰会以“经济增长与减少监管”为主题的会议在迈阿密特�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2026-12-11%2F75b7f33d-7b9a-4ae3-8bc8-fccfcb9d0774.webp&q=45"></div>
 
+=======
+
+---
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 生态部提醒：新年前严禁在国家林地私砍新年枞树
 
 *2026-12-23 15:52*
@@ -2678,6 +2974,7 @@ G20峰会以“经济增长与减少监管”为主题的会议在迈阿密特�
 
 为此，吉尔吉斯斯坦国家电网公司呼吁居民合理用电，避免同时开启多台大功率电器，并尽可能减少每日7时至9时和17时至21时两个用电高峰时段的电力消耗。
 
+<<<<<<< HEAD
 ### 美国国会批准芯片出口限制新法案 英伟达股价下跌4.6%
 
 *2026-12-23 11:43*
@@ -2710,6 +3007,14 @@ G20峰会以“经济增长与减少监管”为主题的会议在迈阿密特�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div>
 
+=======
+木合塔尔 木拉提 编译
+
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+
+
+---
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 研究：全球生育率首次跌破人口更替水平
 
 *2026-08-31 08:33*
@@ -2774,6 +3079,13 @@ G20峰会以“经济增长与减少监管”为主题的会议在迈阿密特�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div>
 
+<<<<<<< HEAD
+=======
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+
+
+---
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 阿塞拜疆和格鲁吉亚将货运列车跨境通行时间缩短近一半
 
 *2026-08-04 09:31*
@@ -2806,6 +3118,13 @@ G20峰会以“经济增长与减少监管”为主题的会议在迈阿密特�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div>
 
+<<<<<<< HEAD
+=======
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+
+
+---
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 联合国秘书长呼吁以色列尊重叙利亚主权和领土完整
 
 *2026-07-27 08:54*
@@ -2834,6 +3153,13 @@ G20峰会以“经济增长与减少监管”为主题的会议在迈阿密特�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div>
 
+<<<<<<< HEAD
+=======
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+
+
+---
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 古特雷斯在阿萨德政权倒台后首次访问叙利亚
 
 *2026-07-26 13:23*
@@ -2906,6 +3232,13 @@ G20峰会以“经济增长与减少监管”为主题的会议在迈阿密特�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div>
 
+<<<<<<< HEAD
+=======
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+
+
+---
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 委内瑞拉发生3例汉坦病毒死亡病例
 
 *2026-07-22 14:44*
@@ -3066,6 +3399,13 @@ Photo credit: Anadolu Agency
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div>
 
+<<<<<<< HEAD
+=======
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+
+
+---
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 阿斯塔纳和阿拉木图最新外币汇率公布
 
 *2026-12-23 10:35*
@@ -3344,6 +3684,13 @@ Photo credit: Anadolu Agency
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div>
 
+<<<<<<< HEAD
+=======
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+
+
+---
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 托卡耶夫会见美国总统南亚和中亚事务特使塞尔吉奥·戈尔
 
 *2026-09-12 21:45*
@@ -3500,6 +3847,13 @@ Respublica党将竞选纲领概括为四大支柱——“富裕公民”“责�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.inform.kz%2Fkazinform-photobank%2Fmedia%2F2024-01-24%2Ffd0c59ef-7eac-4103-9749-35dcbcf3383d.webp&q=75"></div>
 
+<<<<<<< HEAD
+=======
+<div align="center"><img src="https://i0.wp.com/img.inform.kz/kazinform-photobank/media/2024-01-24/fd0c59ef-7eac-4103-9749-35dcbcf3383d.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Image 7: 木合塔尔 木拉提</em></p>
+
+
+---
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 阔谢尔巴耶夫出席上合组织外长理事会会议
 
 *2026-07-24 16:53*

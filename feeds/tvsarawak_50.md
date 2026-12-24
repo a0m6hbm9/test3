@@ -144,6 +144,7 @@
 
 他指出，东铁计划将改变大马的交通格局，进一步巩固我国作为区域互联互通枢纽的地位，并推动更广泛的区域经济一体化。
 
+<<<<<<< HEAD
 ### Pesara guru rugi RM619,040 diperdaya pelaburan saham tidak wujud
 
 *2026-12-23 00:46｜TVS*
@@ -162,6 +163,10 @@ Beliau berkata, mangsa hanya menyedari dirinya ditipu selepas gagal mengeluarkan
 
 “Kes berkenaan disiasat mengikut Seksyen 420 Kanun Keseksaan kerana menipu.-TVS
 
+=======
+
+---
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 哥打圣淘沙2民生工程竣工 40万令吉提升社区基设
 
 *2026-12-23 08:47｜更新：2026-12-23 08:56｜Siaw Yan*
@@ -190,7 +195,7 @@ Beliau berkata, mangsa hanya menyedari dirinya ditipu selepas gagal mengeluarkan
 
 *2026-12-23 09:02｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-23T160326.084.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-23T160326.084.jpg&q=75"></div>
 
 （吉隆坡23日讯）国防部长拿督斯里莫哈末卡立诺丁证实，首相拿督斯里安华曾多次致电他，表达有意委任他为副首相。
 
@@ -210,7 +215,7 @@ Beliau berkata, mangsa hanya menyedari dirinya ditipu selepas gagal mengeluarkan
 
 *2026-12-23 08:53｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-61.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-61.jpg&q=75"></div>
 
 （吉隆坡23日讯）国防部长拿督斯里莫哈末卡立诺丁证实，将于明日（24日）正式辞去国防部长职务，以遵循所属政党退出团结政府的决定。
 
@@ -236,7 +241,7 @@ Beliau berkata, mangsa hanya menyedari dirinya ditipu selepas gagal mengeluarkan
 
 *2026-12-23 08:19｜更新：2026-12-23 08:22｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-1.20.52-PM.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-23-at-1.20.52-PM.jpeg&q=75"></div>
 
 （古晋23日讯）古晋爱心书协会将于本月27日（星期日），上午9时至下午2时，在古晋富丽华购物商场底层举办第22场捐血活动，呼吁各界善心人士踊跃参与。
 
@@ -340,7 +345,7 @@ WhatsApp：019-848 8000 电邮：e-aduan@kpdn.gov.my 投诉热线：1-800-886-80
 
 *2026-12-23 04:16｜更新：2026-12-23 04:27｜Mui Chin Tay*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Screenshot-2026-12-23-121529.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-23-121529.jpg&q=75"></div>
 
 （古晋23日讯）针对社交媒体流传呼吁民众捐款，以支持乐松山国家公园及乌鲁双溪蒙央红毛猩猩保育工作的帖文，砂森林企业机构（SFC）澄清，该机构并未参与有关筹款活动。
 

@@ -1,45 +1,688 @@
-### 平安夜前夕　裝甲車進駐銅鑼灣　市民報佳音
+### 史上最熱｜《集誌社》查濕球黑球溫度　周日九站逾 32 度　日標屬危險　林超英：應發紅警
 
-*2026-12-23 22:57｜更新：2026-12-23 22:58｜集誌社記者*
+*2026-08-12 02:24*
 
-平安夜前夕，銅鑼灣崇光百貨門外，今晚（23日）有市民報佳音，送上祝福。也有人以聖誕裝扮，在街頭起舞。大時大節，狗狗也以聖誕裝行街。平均成本逾八萬元一條，在崇光門外的反恐防撞柱，經已完工。警方反恐特勤隊，及劍齒虎裝甲車，也在八時許一度進駐軒尼詩道。
+本港周日（9日）錄得破紀錄高溫，但勞工處「工作暑熱警告」仍維持最低黃色級別，處長許澤森說會檢討。天文台前台長林超英日前透露，天文台曾嘗試公布國際通用的「濕球黑球溫度」（WBGT），遭「某部門」反對，《集誌社》取得上周的最高「濕球黑球溫度」顯示，上周五至本周日的一連三日，天文台的十個監測站中，有至少九個錄得超過 32 度，若參考日本標準屬「危險」值。 林超英分析，若按照有關數據，上周至少應發紅色工作暑熱警告，籲當局檢討機制時，多參考國際標準。
 
+日標 高於 31 屬「危險」
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DVS03632-1024x683.jpeg"></div><p align="center"><em>Image 1</em></p>
+
+本港暫沒有就「濕球黑球溫度」（WBGT） 數值訂立警示級別，不過，日本環境省網頁顯示，「濕球黑球溫度」高於 28 為「高度警戒」，應避免劇烈運動或耐力跑等容易使體溫上升的運動，體力弱、不適應炎熱環境者應停止運動；「濕球黑球溫度」 高於 31 已屬「危險」，除特殊情況外應停止運動。新加坡環境局亦將 WBGT 33 度或以上定為「高熱壓力」，建議市民儘量減少戶外活動，留在陰涼地方。
+
+查上周數據 8.8 十站逾 32 度
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DVS03612-1024x683.jpeg"></div><p align="center"><em>Image 2</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/hot-2-819x1024.jpg"></div><p align="center"><em>Image 3</em></p>
+
+天文台向《集誌社》提供 8 月 3 日至 9 日，各監測站錄得的最高 60 分鐘平均「濕球黑球溫度」數值，顯示 8 月 7 日及 9 日，即上周五及本周日，十個檢測站中，有九個都曾錄得超過 32 度，8 月 8 日星期六，更是十個監測站全錄得超過 32 度，當中有四個監測站錄得「濕球黑球溫度」超過 34 度。濕地公園監測站則在周六、日分別曾錄得 35 及 34.8 度，是整個星期最高。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/%E5%A4%A9%E6%96%87%E5%8F%B0.jpg"></div><p align="center"><em>Image 4</em></p>
+
+_位於京士柏的暑熱壓力測量系統。（天文台圖片）_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/%E5%A4%A9%E6%96%87%E5%8F%B0%E4%B8%80.jpg"></div><p align="center"><em>Image 5</em></p>
+
+_放置在防太陽輻射罩內的白金電阻溫度計（天文台圖片）_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/%E5%A4%A9%E6%96%87%E5%8F%B0%E4%B8%89.jpg"></div><p align="center"><em>Image 6</em></p>
+
+_放置在黑色中空銅球內的白金電阻溫度計用以測量黑球溫度。（天文台圖片）_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/%E5%A4%A9%E6%96%87%E5%8F%B0%E4%BA%8C.jpg"></div><p align="center"><em>Image 7</em></p>
+
+_被濕布包裹著的自然濕球溫度計。（天文台圖片）_
+
+至於破紀錄酷熱的 8 月 9 日，天文台監測站錄得的最高的「濕球黑球溫度」為 33.5 度，但當日的「香港暑熱指數」仍低於 32，故僅發黃色工作暑熱警告。林超英解釋，「濕球黑球溫度」的計算公式中，反映太陽曝曬情況的「黑球溫度」比重為 20%，而在香港暑熱指數的公式中，「黑球溫度」僅佔 5%，令指數必然比「濕球黑球溫度」更低、亦無法反映戶外工作人士的苦況。
+
+林超英：8 月 8 號都要黑㗎啦
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/hot-1-819x1024.jpg"></div><p align="center"><em>Image 8</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/lam-2-1024x683.jpeg"></div><p align="center"><em>Image 9</em></p>
+
+林稱有關「濕球黑球溫度」數值，反映戶外工作者在 8 月 8 日體感上「仲辛苦」，而上星期五至日多個監測站都錄得「濕球黑球溫度」超過 33 度，參考國際標準都屬「危險」級別，認為至少應發紅色警告，笑言：「睇下你愛唔愛人民囉，如果你愛人民， 8 月 8 號都要黑㗎啦。」
+
+本港應仿效日本設上報機制
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DSC01754-1024x683.jpeg"></div><p align="center"><em>Image 10</em></p>
+
+日本當局去年亦修例，在 「濕球黑球溫度」28 度或以上、或氣溫 31 度或以上的場所，連續工作超過一小時、或一日內累積四小時，就會被視為有中暑風險的工作，僱主需為僱員建立中暑通報機制，亦要制定防止中暑惡化措施，包括讓僱員必要時離開現場。違例的僱主最高可被監禁六個月或罰款 50 萬日圓。林超英嘆在現時機制下，戶外工作者即使在工作期間中暑，亦難舉證以獲工傷賠償，認為本港亦應仿效日本設上報機制。
+
+勞工處處長許澤森昨稱當局會檢討機制，林超英籲當局多參考「濕球黑球溫度」及其他國家的實行情況，並與天文台商討如何落實，期間可先借鑒內地的《防暑降溫措施管理辦法》，以最高氣溫 35 度、37 度和 40度，列為黃色、紅色、黑色工作暑熱警告指標，避免「破紀錄都見唔到紅色」的尷尬、亦避免市民不安。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-16-at-17.40.24-4-1024x718.jpeg"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/hot-819x1024.png"></div><p align="center"><em>Image 12</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/0N5A0860-1024x768.jpeg"></div><p align="center"><em>Image 13</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png"></div><p align="center"><em>Image 14</em></p>
+
+
+---
+### 史上最熱｜深水埗風扇衫成行成市　日賣百套　最貴近千元
+
+*2026-08-11 19:55*
+
+過去幾日，香港氣溫創下有記錄以來最高溫，部分地區迫近 40 度。戶外工作沒冷氣隨身的打工仔，需攪盡腦汁降温。在鴨寮街，幾乎每間五金舖都掛起「風扇衫」作主打商品，標榜消暑降溫，由螢光工衣款，到普羅外套款式都有，索價介乎 298 到 980 元。
+
+專賣「風扇衫」的排檔檔主指，今年三月，銷情已見增長，近日甚至日賣近百套。有裝修東主指，「風扇衫」已成為開工必須品，會為員工添置；也有公園小食亭租戶特意購入，表示「慳唔到吖呢啲錢，咩辦法你都要去諗。」
+
+風扇衫成鴨寮街五金舖主打商品 最平索價 298 最貴近千元
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DVS03832-1024x683.jpeg"></div><p align="center"><em>Image 1</em></p>
+
+深水埗下午 2 時 44 分，氣温高達 35.5 度，在五金舖林立的鴨寮街，記者現場所見，不少舖面都會掛起一件件「風扇衫」，由長袖到短袖，螢光工衣款或外套款，品牌來自內地、加拿大、日本。記者行過的十多間舖頭中，好些舖頭只將外套標價，數十至百多元有找，亦有舖頭會標明全套售價，索價介乎 298 至 980 元。
+
+背部有設小型冷氣
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DVS03694-1024x683.jpeg"></div><p align="center"><em>Image 2</em></p>
+
+記者以顧客身份查詢，「風扇衫」分為風扇、電池、外套三個部分，除了外套分款式，電池會按火牛電量、發電檔位（12、24、30V），配備多少把風扇細分。其中一家舖的風扇衫要價 498 元，店員另向記者介紹一款「冷氣衫」，指該款式在背部有設小型冷氣，全套埋單需要 698 元。
+
+「我哋𠵱家返到地盤，佢哋（工人）就會好多全部著晒。」從事裝修的黃先生，今在鴨寮街一個排劏選購「風扇衫」。他說，自兩三年前，留意到日本率先推出，「嗰時要諗辦法搵啲日本代購⋯⋯連埋佢原裝電差唔多 1800 蚊。」
+
+黃先生指，以他為例，某些地盤不能開窗，只有難移動的牛角扇對流，動輒三十多度，加上工友未必留意「工作暑熱警告」休息，就會傾向自救，「啲人話『咁貴你都買？』嗰時都有淘寶，但嗰時風扇量得 5V⋯⋯你係覺得嗰樣嘢有需要。」他指，有留意勞工處的「防暑用品資助計劃」，但計劃申請繁雜，另要等待審批，倒不如自行為員工購買風扇衫。
+
+專售風扇衫排檔日賣近百套
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DVS03733-1024x683.jpeg"></div><p align="center"><em>Image 3</em></p>
+
+8 月 9 日迎來史上最熱的一天，但專賣「風扇衫」的排檔檔主鍾先生指，今年三月初起銷情已見增長；近期日賣近 100 套「風扇衫」。現時鍾先生的僱客以地盤工人為主，近來亦有外賣員幫襯，「好多時都係臨急抱佛腳⋯⋯有好多客都係，差不多中暑、頭暈過嚟買」。
+
+他指，清潔工只佔客源少數，當中又以私人物業清潔工為主，他認為與外判清潔工需要穿著標準制服有關。他說，以一套搭載 30000 mAh 容量的「風扇衫」為例，中等風速可以運行 8 小時，不少工人都直接購買最貴的款式，貪其「風位多」，可更有效降溫。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DVS04132-1024x683.jpeg"></div><p align="center"><em>Image 4</em></p>
+
+公園小食亭檔主未開爐已錄 39 度 收舖到訪深水埗購「風扇衫」
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DVS04030-1024x683.jpeg"></div><p align="center"><em>Image 5</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DVS04042-1024x683.jpeg"></div><p align="center"><em>Image 6</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DVS04000-1024x683.jpeg"></div><p align="center"><em>Image 7</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DVS03982-1024x683.jpeg"></div><p align="center"><em>Image 8</em></p>
+
+除了工人，在鍾先生檔外還有公園小食亭租戶張女士正在選購。
+
+「我今朝返去舖頭 39 度，我都未開爐，頂唔順我都係要嚟買一件試吓。」張女士指，在小食亭工作沒有冷氣，高溫下以紅外線測溫儀得出外牆 37 度，在 150 呎內的小食亭，天花板最高錄得 41 度。
+
+她笑指，只有從收音機得知工作暑熱警告生效，對她而言，警告是「無作用」，「因為我哋係租戶，你煮唔煮我哋都要開舖，唔開舖你都要交租。」來到深水埗尋寶，她亦是靠地盤工人口耳相傳得知，「慳唔到吖呢啲錢，咩辦法你都要去諗。」
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DVS03753-1024x683.jpeg"></div><p align="center"><em>Image 9</em></p>
+
+天文台自 8 月 5 日早上 6 時 45 分發出酷熱天氣警告至今，8 月 9 日更錄得破記錄的 36.9 度。勞工處則在 8 月 4 日至今，七度發出黃色工作暑熱警告，前天文台長林超英以及大眾質疑機制作用，勞工處處長許澤森今日在電台節目首次開腔回應，指機制沒如預期升至更高級別「我哋都好多問號」。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DVS03612-1024x683.jpeg"></div><p align="center"><em>Image 10</em></p>
+
+
+---
+### 工作暑熱警告｜增監測站沒觸發更高警告　勞工處長：我哋都好多問號　林超英：未掌握當年避曝曬「竅妙」
+
+*2026-08-11 13:45*
+
+本港連續多日日間極端酷熱，天文台星期日下午更錄得破百年紀錄的最高氣溫 36.9度，惟勞工處的「工作暑熱警告」仍維持最低的黃色級別，引起爭議。勞工處處長許澤森今（11日）在電台節目稱機制沒有如預期般跳至更高警告級別，當局亦有「好多問號」，正考慮調整警告觸發門檻以提升敏感度。天文台前台長林超英指，許澤森未掌握當年避開太陽曝曬的「竅妙」。但林指許樂於檢視，「令人欣慰」。
+
+指標「本地化」後較側重於濕熱情況
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260810SheungShuiWeather-38-1024x683.jpeg"></div><p align="center"><em>Image 1</em></p>
+
+天文台前台長林超英日前質疑工作暑熱警告門檻太高，未能反映戶外工作者承受的熱壓力，應採用國際上較普遍的「濕球黑球溫度」。許澤森今日在香港電台節目《千禧年代》稱，香港是「嶺南天氣」，有時温度未必高，但濕度相對高，若通風情況不良好，人散熱的能力，會有很大比例的下降，易造成中暑風險。
+
+他指天文台的現有模型，建基於有關標準，只是因應香港氣候特色做調整，認為是無可厚非，但「本地化」後較側重於濕熱情況，對直接曝曬的熱輻射計算比重則較低。他稱兩者分別並非「翻天覆地」，舉例稱計算濕度溫度、風力綜合風險比重，國際上計算佔整體 70 %、而本港標準則佔 80%。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260809Weather-25-1024x683.jpeg"></div><p align="center"><em>Image 2</em></p>
+
+考慮上調對室外工作情況敏感度
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260810SheungShuiWeather-32-1024x683.jpeg"></div><p align="center"><em>Image 3</em></p>
+
+他表示，現行的熱壓力指標，也有計及在陽光直射下的熱輻射因素，但要否上調對室外、通風良好，這種工作情況下的敏感度？他表示這是一個考慮方向。
+
+勞工處今年四月宣布調整工作暑熱警告系統，將原本只參考一個監測站數據改為參考十個監測站數據，若其他九個監測站，有四個或以上監測站數據達標便會發出警告。許澤森稱當局原本預期調整後會在今年暑假發出更高級別警告，最終沒有觸發「我地都好多問號」。
+
+指「濕球黑球」指標源自北美洲軍訓
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/0N5A0584-1024x768.jpeg"></div><p align="center"><em>Image 4</em></p>
+
+許澤森表示，「濕球黑球」的指標，來源是北美洲做軍事訓練時，在相對廣泛沒遮掩地方曝曬下，評估對受訓人員的熱壓力。他指當應用在香港這亞熱帶地方，做了一些適應化，是無可厚非，要在濕度及曝曬兩者作平衡。
+
+酷熱天氣提示 作觸發調整門檻
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260810SheungShuiWeather-05-1024x683.jpeg"></div><p align="center"><em>Image 5</em></p>
+
+暑熱工作警告有何改善方向？許澤森表示，其一是在模型的基礎上，是否要做系統性檢討？他指這個時間會較長，另一方向是，當温度若到相對高，天文台發出酷熱天氣提示，可否就一個客觀天氣狀況，將暑熱工作警告觸發的門檻作調整？至於是用數值上調整，或是用數據收集點比例做調整？他指這要跟天文台科學化地研究。
+
+考慮方向包括「多軌制」
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/wet-ball-1024x1024.jpeg"></div><p align="center"><em>Image 6</em></p>
+
+他稱會同天文台商討如何改善現有標準，以提升觸發機制的敏感度，正考慮的方向包括「多軌制」，即參考多個指標、其中一個達標就可發出警告；亦正研究會否調整數值比例、資料收集點的比例等。至於就個別地區發警告，他稱操作上有一定難度，且會令市民有「虛假嘅安全感」，導致忽略個別工作環境的風險，偏離制度原意。
+
+工作暑熱警告系統 2023 年推出，被問及當局認為實行以來是否有被遵從，許澤森稱當局每年巡查約兩萬個場所，當中發現暑熱措施有不足而發出警告或法定改善指引者有約 1000 個。
+
+林超英：許未掌握當年避曝曬的「竅妙」
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/lam-2-1024x683.jpeg"></div><p align="center"><em>Image 7</em></p>
+
+天文台前台長林超英讚賞許澤森務實面對氣溫破紀錄而工作暑熱警告沒有升級的「缺憾」。林超英指，許澤森未掌握「濕球黑球溫度」被本地化到「香港暑熱指數」的過程，及當年（有意或無意）避開太陽曝曬的「竅妙」。但林指許樂於檢視，「令人欣慰」。林超英建議先借鑒內地的《防暑降溫措施管理辦法》，以最高氣溫 35 度、37 度和 40度，列為黃色、紅色、黑色工作暑熱警告指標。當完成研究後，以濕球黑球溫度作客觀參考資料，雙軌並行。
+
+
+---
+### 史上最熱｜引「香港暑熱指數」定工作警告　林超英指技術錯誤　爆某部門反對公開數據
+
+*2026-08-10 20:00*
+
+前天文台長林超英今日（10日）在商台節目《在晴朗的一天出發》指，政府的「香港暑熱指數」，「一定不可」用於地盤、清潔工、路邊攤販，送外賣員等，露天工作人士身上，原因是這指數「好細部分講太陽曬，是技術錯誤」。
+
+「某部門」反對公開數據 改制「香港暑熱指數」
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260810SheungShuiWeather-40-1024x683.jpeg"></div><p align="center"><em>Image 1</em></p>
+
+林超英重申應使用濕球、黑球温度指標，他憶述，當年有關的公式，接近定好，天文台曾準備向香港公開這項數據，但受到「某部門」反對，有些擔憂公布濕球、黑球温度引起，會勞工界注意，所以要求天文台另制一個不適用於露天情況的指標出來，這就是今天政府引用的「香港暑熱指數」。
+
+指兩者絕對不相似
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260810SheungShuiWeather-26-1024x683.jpeg"></div><p align="center"><em>Image 2</em></p>
+
+林超英指，兩者絕對不相似。香港暑熱指數，避開了露天工作情況，沒處理露天太陽曬的情況。他指出，所有的數據，都是用三組數字，分別為氣温、黑球、濕球温度，只是比重不同。
+
+他舉例指，日本用濕球黑球温度，當達 28 度以上，工作超過一小時，一中暑就要「開 file」。他指現時「警告多咗」，反而令市民「搞亂咗」。他說，有人認為，天文台一出極端酷熱天氣提示，就轉做紅色暑熱工作警告，已能減少民間感到混亂的情況。他說：「破晒紀錄喎，仲係度賴天文台，跟住唔出紅色，呢個係離地，脫離現實。」
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260810SheungShuiWeather-45-1024x683.jpeg"></div><p align="center"><em>Image 3</em></p>
+
+勞福局：會檢討機制
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260810SheungShuiWeather-30-1024x683.jpeg"></div><p align="center"><em>Image 4</em></p>
+
+勞福局副局長何啟明今回應指，勞工處會跟天文台等不同部門檢討現有機制，做好相關工作。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/T1-819x1024.png"></div><p align="center"><em>Image 5</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/T2-819x1024.jpg"></div><p align="center"><em>Image 6</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/T3-819x1024.jpg"></div><p align="center"><em>Image 7</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/T4-819x1024.jpg"></div><p align="center"><em>Image 8</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/T5-819x1024.jpg"></div><p align="center"><em>Image 9</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/T6-819x1024.jpg"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/%E5%8B%9E%E5%B7%A5%E8%99%95%EF%BC%9A%E9%A6%99%E6%B8%AF%E6%9A%91%E7%86%B1%E6%8C%87%E6%95%B8%E5%9B%A0%E6%87%89%E6%9C%AC%E6%B8%AF%E5%A4%8F%E5%AD%A3%E8%BC%83%E6%BD%AE%E6%BF%95%EF%BC%8C%E5%A2%9E%E5%8A%A0%E4%BA%86%E6%BF%95%E5%BA%A6%E7%9B%B8%E9%97%9C%E5%8F%83%E6%95%B8%E7%9A%84%E6%AF%94%E9%87%8D%E3%80%82-819x1024.png"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/hot-819x1024.png"></div><p align="center"><em>Image 12</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png"></div><p align="center"><em>Image 13</em></p>
+
+
+---
+### 史上最熱｜勞工處反駁林超英：暑熱指數增濕度參數　林：好細部分講太陽曬
+
+*2026-08-11 00:31*
+
+在史上最熱一天，政府仍只發出最低級別的黃色暑熱工作警告，觸發天文台前台長林超英跟勞工處的多場「學術討論」。林超英透過社交媒體、電台phone in 三度發炮，轟「香港暑熱指數」「一定不可」用於露天工作人士身上，因這指數「好細部分講太陽曬，是技術錯誤」，不點名指「某部門」反對公開天文台提倡的「濕球黑球温度指數」公式。
+
+勞工處回應指，「香港暑熱指數」計算方程式考慮因素，基本與「濕球黑球溫度指數」相同，兩者分別是在環境溫度、濕度、空氣流動及太陽熱輻射水平這些氣象因素的「加權比例」「稍有分別」。勞工處指，香港暑熱指數因應本港夏季較潮濕的情況，增加了濕度相關參數的比重。
+
+林超英：香港暑熱指數沒處理露天太陽曬
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260810SheungShuiWeather-10-1024x683.jpeg"></div><p align="center"><em>Image 1</em></p>
+
+林超英指，香港暑熱指數避開了露天工作情況，沒處理露天太陽曬的情況。他指出，所有的數據，都是用三組數字，分別為氣温、黑球、濕球温度，只是比重不同。
+
+勞工處回覆查詢指，氣溫只是熱壓力的其中一項風險因素，其他因素還有濕度、風速和太陽照射等，處方提倡使用「香港暑熱指數」制定的工作暑熱警告，「不是單以氣溫」評估熱壓力風險。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/0N5A0585-1024x683.jpeg"></div><p align="center"><em>Image 2</em></p>
+
+勞工處：增加了濕度參數比重
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260810SheungShuiWeather-32-1024x683.jpeg"></div><p align="center"><em>Image 3</em></p>
+
+勞工處指，「香港暑熱指數」計算的方程式，考慮因素基本與「濕球黑球溫度指數」相同。兩者的分別是，有關環境溫度、濕度、空氣流動及太陽熱輻射水平等因素的加權比例「稍有分別」，「香港暑熱指數」因應本港夏季較潮濕，增加了濕度參數比重。
+
+勞工處又指本地學者分析了「香港暑熱指數」與急症室非意外入院數據，發現當「香港暑熱指數」達約30或以上時，市民需住院風險明顯增加。勞工處認為，「香港暑熱指數」適用於全港性的工作暑熱警告系統。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/03/DVS08991-1024x683.jpeg"></div><p align="center"><em>Image 4</em></p>
+
+勞工處指，制定工作暑熱警告臨界值時，以工人在不同情況下工作，都不會令身體核心溫度上升至超過攝氏38度為大原則。因為，當身體核心溫度超過 38 度，就可能會顯著增加中暑的風險。勞工處表示，會密切留意暑熱天氣以及「工作暑熱警告」系統的運作情況，檢視系統是否需要再作進一步優化。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260810SheungShuiWeather-36-1024x683.jpeg"></div><p align="center"><em>Image 5</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/T1-819x1024.png"></div><p align="center"><em>Image 6</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/T2-819x1024.jpg"></div><p align="center"><em>Image 7</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/T3-819x1024.jpg"></div><p align="center"><em>Image 8</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/T4-819x1024.jpg"></div><p align="center"><em>Image 9</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/T5-819x1024.jpg"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/T6-819x1024.jpg"></div><p align="center"><em>Image 11</em></p>
+
+
+---
+### 吳靄儀 818 集會罪成　專業失當投訴不成立　大律師公會司法覆核求訓誡
+
+*2026-08-10 21:10*
+
+已退休的大律師吳靄儀，在 8.18 流水式集會案涉參與未經批准集結罪成， 判監 9 個月、緩刑兩年 ，被大律師公會投訴專業失當，大律師紀律審裁組今年 6 月以大比數裁定投訴不成立。大律師公會執委會上周五（7 日）提司法覆核，要求法庭推翻判決、宣告投訴成立，並下令審裁組向吳發信訓誡、或發還由其他人組成的審裁組重新考慮。
+
+大律師公會指，審裁組指吳靄儀的行為不應受道德譴責亦並非可恥，是與原審裁決抵觸、對刑事法庭的附帶攻擊，又強調吳的行為向公眾發放錯誤訊息，在政治動盪時期，大律師也可接受公然漠視法律的行為，為港人樹立壞榜樣。《集誌社》就事件向吳靄儀查詢，她以短訊回覆指 「不予置評」（no comments） 。
+
+_2021 年，吳靄儀被裁在 8.18 流水式集會案，參與未經批准集結罪成。（資料相片）_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20210416margaret1-1024x683.jpeg"></div><p align="center"><em>Image 1</em></p>
+
+專業失當投訴不成立
+
+申請人為大律師公會執行委員會，擬答辯人為由資深大律師郭莎樂、大律師趙芷筠及施麗珊組成的大律師紀律審裁組，利害關係方為吳靄儀。
+
+根據入稟狀，吳靄儀自 1988 年成為大律師，執業至 2025 年 12 月 31 日，在 8.18 流水式集會案被裁明知而參與未經批准集結罪成，判監 9 個月、緩刑兩年。大律師公會指吳的行為可能損害大律師聲譽，或削弱公眾對大律師專業的信心，違反《行為守則》，但大律師紀律審裁組今年 6 月 8 日，以大比數裁定該投訴不成立。
+
+申請方：審裁組裁決與原審抵觸
+
+入稟狀指，審裁組裁定投訴不成立，是根本上出錯，大律師公會為履行監管職責及促進公眾信心提出司法覆核。申請方引原審法官指，眾被告蓄意藐視法律、以「疏散人群」的虛假藉口繞過禁令，有預謀挑戰警方權威、法律及秩序，在動盪時期刻意違法及挑戰公共秩序，認為涉案罪行嚴重及不可接受，尤其當行為是由被公眾期望尊重和維護法治的大律師所干犯。
+
+申請方續指，審裁組錯誤自我引導及誤解法律原則，未有集中考慮吳有否違反大律師公會的《行為守則》，而是抽象考慮有否「專業失當」；而審裁組裁定吳的犯罪行為不應受道德譴責亦並非可恥，是與原審裁決相抵觸、對刑事法庭裁決不被允許的「附帶攻擊」（collateral attack）。
+
+申請方又認為，審裁組錯誤考慮吳靄儀的政治動機，指法庭一向嚴謹應用法律、亦必須將政治排除在司法程序之外，審裁組考慮其政治動機並以此合理化其行為，已超越法律分析恰當允許的範圍。而即使按審裁組邏輯，吳靄儀相信她在做正確的事，但根據案例，對法律知情而刻意的挑戰、即使背後有值得讚揚的理由，仍會損害律師專業聲譽及構成專業失當，何況吳靄儀是選擇不依循合法途徑、按自己意願行使公義（take the law into her own hands）以推動其政治動機，令香港社會嚴重分裂。
+
+_8.18 流水式集會案中，梁國雄、黎智英、李卓人、吳靄儀、何俊仁、李柱銘及何秀蘭七人在原審，被裁定「組織未經批准集結」及「明知而參與未經批准集結」兩罪成，判囚 8 至 18 個月，其中李柱銘、吳靄儀、何俊仁獲判緩刑； 「組織未經批准集結罪」定罪其後上訴得直 。_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20210416_2-1024x683.jpeg"></div><p align="center"><em>Image 2</em></p>
+
+申請方：吳靄儀公然違法樹立壞榜樣
+
+對於審裁組指，吳靄儀的罪行與其大律師身分欠足夠關聯。申請方同認為錯誤，引原審提到案中有 3 名被告受過法律訓練、是非常有經驗的律師，無疑對《公安條例》熟悉。申請方指當中必然包括吳靄儀，而當 3 名律師被公眾目睹持橫額帶領非法遊行，向公眾發放的訊息，就是即使經驗豐富的律師，亦不認為蓄意及明知違法有任何問題，此舉會損害香港法治，監管大律師的機構亦絕不能容忍。
+
+申請方又指，審裁組似乎暗示，因吳靄儀將大部分時間投入立法會，因此其行為與其大律師專業無關。但申請方指，投訴重點並非吳靄儀將多少時間投入大律師執業，而正正因為吳是知名政治人物、公眾皆知道她具有大律師資格，因此她錯誤而不可接受、凌駕法律的行為，會向公眾發放完全錯誤的訊息，尤其在動盪及政治情緒高漲的時期，就是只要主觀上不認同法律內容，並相信在做正確的事，即使是經驗豐富的大律師及曾經的法律界議員，也可接受公然漠視法律的行為，認為這無疑為港人、尤其是支持吳政見的人樹立壞榜樣。
+
+_吳靄儀、何俊仁、李柱銘等七人就參與未經批准集會罪成上訴至終審法院，爭議檢控、定罪損害集會自由， 在 2024 年被駁回 。（資料相片）_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/HLK02029-1024x538.jpeg"></div><p align="center"><em>Image 3</em></p>
+
+要求法庭推翻判決、下令訓誡
+
+大律師公會最後指，理解吳靄儀自 2025 年底已退休，但強調糾正根本的法律錯誤對公眾利益仍然重要，以維護公眾對大律師專業的信心。公會要求法庭推翻審裁組判決，宣告針對吳靄儀的投訴成立，並下令審裁組向吳靄儀發信訓誡，或下令將投訴交由不同人士組成的審裁組重新考慮。而即使司法覆核勝訴，申請方亦不會申請訟費。
+
+翻查資料，所有大律師均受《行為守則》規管，而若大律師公會執委會因收到申訴或其他原因，而認為應對某大律師的行為操守進行研訊，便須呈交「大律師紀律審裁團」的審裁組召集人。審裁團為獨立運作，成員皆由終審法院首席法官委任，大律師公會執委會的成員沒資格獲委任或留任為審裁團成員。在投訴轉介後，審裁組召集人會從審裁團委任一名資深大律師、一名大律師及一名非法律專業人士進行研訊。若裁為專業失當，審裁組有權頒佈紀律處分，包括譴責、罰款、暫時吊銷或正式取消執業資格。
+
+
+---
+### 輸入外勞｜18 宗被行政制裁個案因何被罰？　三年收 1365 宗投訴　約一成被警告、行政制裁
+
+*2026-08-10 19:30*
+
+勞工處今（10日）公布， 華嫂冰室（太子）在申請輸入外勞時涉提供失實資料 ， 被處方實施行政制裁。補充勞工優化計劃自 2023 年 9 月推出至今三年，勞工處回覆截至今年 7 月共接獲 1365 宗投訴，其中向涉違規僱主發出 111 封警告信，另有 17 宗涉違法輸入外勞規定、31 宗涉違其他法例被定罪的行政制裁個案。
+
+連同今日剛公布裁制的華嫂冰室（太子），《集誌社》整合 18 間公司因違反輸入外勞規定被罰，其中 10 間公司屬餐飲服務和清潔業，它們因何被罰？18 間公司中，有 9 間涉無理拒絕聘用本地求職者，大部分被勞工處拒絕其後兩年的輸入外勞申請；另有兩間食肆在輸入外勞後，解僱本地員工，被即時撤銷已獲的外勞批准。
+
+_截至今日，勞工處共向 18 間違反補充勞工 \_優化\_ 計劃的僱主作行政制裁，全被停處理申請一至兩年。_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DVS03391-1024x683.jpeg"></div><p align="center"><em>Image 1</em></p>
+
+補充勞工優化計劃自 2023 年 9 月推出，但市道低迷、失業和就業不足率攀升下， 政府持續輸入外勞引起關注 。當局在 2025 年 8 月，公布首宗行政制裁個案， 涉及無合理理由拒絕本地求職者 ，即時中止公司申請、拒絕隨後一年的外勞申請。同月下旬，勞工及福利局局長孫玉菡指外勞機制不容濫用，未來會視乎個案嚴重性和因應社會關注，在可行情況下公開違規僱主名稱。
+
+《集誌社》整合勞工處曾公開的行政制裁個案。連同今日被行政制裁的華嫂冰室（太子），勞工處最少行政制裁了 18 個違反輸入外勞規定的僱主，其中有 6 間公司屬餐飲服務業、有 4 間屬清潔服務公司。有 9 間公司被制裁的原因是在無合理理由下，拒絕聘用本地求職者，包括淘多多（荃灣）有限公司、亞洲清潔服務、善衡專業護老院等；涉及的職位涵蓋普通文員、倉務員、清潔員、空調技術助理等。9 間公司中，有 8 間勞工處拒絕隨後兩年的外勞申請。
+
+_去年 8 月，尚苑被勞工處行政制裁，涉及僱用外勞後炒本地員工。（資料相片）_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2025/08/DVS06894-1-1024x683.jpeg"></div><p align="center"><em>Image 2</em></p>
+
+另外，有 5 間公司涉提供失實資料，向勞工處提供不實的申請者資料、本地僱員數目以至公開招聘結果等等，包括小女孩找換有限公司、大利凍肉、華嫂冰室（太子）等等，一律被停處理申請一年。
+
+在兩宗個案中，經營尚苑中菜廳的尚苑宴會廳有限公司、經營盈苑的展能集團有限公司，被發現在聘用外勞後解僱本地工人，被拒絕隨後兩年的申請，亦被即時撤銷已獲得的輸入勞工批准。不過，尚苑中菜廳已用的 11 個外勞配額，已上班的外勞可繼續留港工作；勞工及福利局局長孫玉菡當時指，有關懲罰對僱主夠阻嚇性。
+
+_補充勞工優化計劃推行三年，勞工處共獲 1365 宗投訴，其中約 8％ 個案被發警告信、被行政制裁約 3％。（資料相片）_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/06/coverlabour-1024x470.jpeg"></div><p align="center"><em>Image 3</em></p>
+
+去年投訴按年增十倍、今年頭 7 個月收 533 宗投訴
+
+勞工處今回覆《集誌社》查詢指，截至今年 7 月，補充勞工優化計劃共接獲 1365 宗投訴，其中 2023 年有 14 宗、2024 年有 69 宗、2025 年按年增加近十倍至 749宗。至於今年頭 7 個月亦已接獲 533 宗投訴。1365 宗投訴中，勞工處就已完成調查的個案，向涉嫌違規僱主發出 111 封警告信、佔投訴約 8％；而涉及違反優化計劃規定的個案有 17 宗，已被行政制裁，被停處理輸入外勞申請一至兩年。另外，有 31 宗僱主涉及違法被定罪，如《僱員補償條例》、職安健法例、《入境條例》等而被行政制裁。
+
+因應勞工界反映本地工人失業，當局今年 6 月中完成計劃檢討，在餐飲服務業引入兩級審批制，將本地全職僱員和外勞比例由 2 比 1 收緊至 3 比 1，而違規僱主行政制裁最長可到五年。引入兩級制後的 6 月和 7 月，計劃收到分別 94 宗和 85 宗投訴，其中餐飲業投訴仍然是重災區，在過去兩個月各有 49 宗和 53 宗，佔近 57％。
+
+<<<<<<< HEAD
 標籤：圖輯
 
 ### 資料外洩｜外洩「無止境」　勞力士影響逾 15 萬人　民政署「人為錯誤」洩 1800 人電郵
+=======
+---
 
-*2026-12-23 21:19*
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png"></div><p align="center"><em>Image 4</em></p>
+
+
+---
+### 輸入外勞｜華嫂冰室（太子）提供失實資料　勞工處行政制裁拒處理申請一年
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
+
+*2026-08-10 14:20*
+
+<<<<<<< HEAD
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png"></div>
+=======
+勞工處今（10日） 公布 ，華嫂冰室（太子）在申請輸入外勞時，在本地公開招聘期間向勞工處提供失實資料， 被處方實施行政制裁，包括即時中止公司申請，以及拒絕處理公司隨後一年的申請。
+
+相關報道： 輸入外勞｜18 宗被行政制裁個案因何被罰？ 三年收 1365 宗投訴 約一成被警告、行政制裁
+
+​_華嫂冰室（太子）因在本地公開招聘期間提供失實資料，被勞工處行政制裁。_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DVS03368-1024x683.jpeg"></div><p align="center"><em>Image 1</em></p>
+
+勞工處發言人指調查後，確定華嫂冰室（太子）在申請輸入侍應生、初級廚師及洗碗員的本地公開招聘期間，提供失實資料，違反「補充勞工優化計劃」規定，故此被施加行政制裁。處方已即時中止公司已提交的輸入外勞申請，並拒絕處理公司隨後一年在優化計劃下提交的申請。
+
+處方強調輸入外勞僱主必須嚴格遵守計劃的規定，包括優先聘用合適的本地勞工。僱主如違反勞工或入境法例、優化計劃或標準僱傭合約的規定，勞工處會作出行政制裁，包括中止僱主已提交的申請、撤銷僱主已獲得的輸入勞工批准，以及拒絕處理僱主隨後提交的申請。
+
+連同今日剛公布裁制的華嫂冰室（太子）， 《集誌社》整合 18 間公司因違反輸入外勞規定被罰 ，其中 10 間公司屬餐飲服務和清潔業，它們因何被罰？18 間公司中，有 9 間涉無理拒絕聘用本地求職者，大部分被勞工處拒絕其後兩年的輸入外勞申請；另有兩間食肆在輸入外勞後，解僱本地員工，被即時撤銷已獲的外勞批准。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png"></div><p align="center"><em>Image 3</em></p>
+
+
+---
+### 史上最熱｜直擊上水 39.3 度　球場温度計故障待修　清潔工手推車辣手
+
+*2026-08-10 18:30*
+
+酷熱天氣未見歇止，新界再高一、兩度，下午一時，天文台在上水錄得 38 度高溫、下午 2 時 54 分錄得 39.3 度。記者今午在上水一帶觀察，清潔工午飯時，連手推車也要在樹底下「抖暑」；亦有樓梯舖老闆指，高溫迫人下，要走到隔壁超市「嘆冷氣」。
+
+清潔工手推車辣手
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260810SheungShuiWeather-36-1024x683.jpeg"></div><p align="center"><em>Image 1</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260810SheungShuiWeather-43-1024x683.jpeg"></div><p align="center"><em>Image 2</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260810SheungShuiWeather-32-1024x683.jpeg"></div><p align="center"><em>Image 3</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260810SheungShuiWeather-01-1024x683.jpeg"></div><p align="center"><em>Image 4</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260810SheungShuiWeather-22-1024x683.jpeg"></div><p align="center"><em>Image 5</em></p>
+
+清潔工穿上勞工手套，每架手推車推把上又包上一層黑色垃圾袋，只為將手把儘量降溫。「你留意吓有無人唔戴手套？」清潔工李生說，上水一帶少樹蔭，對於工友而言，工作期間手推車手把相當辣手，「如果唔帶手套，成隻辣到彈起，（手套）一定有用！ 100%有用！熱到直到頭好似被火燒過嗰啲鐵咁，戴咗手套就冇事！」
+
+飲足四枝水 避開正午工作
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260810SheungShuiWeather-26-1024x683.jpeg"></div><p align="center"><em>Image 6</em></p>
+
+即使公司有提供手提風扇，但礙於力度不足，他與不少工友都會自備多一把，日常工作也要飲足四枝水。他分享，過去一個月，曾有工友在高溫下勉強工作後中暑不適，自此之後，工友會避開正午時間工作，適當時也會自行走到樹下或梯間休息，「個個都自己停㗎啦 ，冇人咁傻走仲走出去曬。」
+
+「去得到（紅色） ，執唔執行唔到呢？」
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/%E6%9D%8E%E7%94%9F-1024x683.jpeg"></div><p align="center"><em>Image 7</em></p>
+
+勞工處自創下「工作暑熱警告」以來，未曾掛過紅色、黑色，昨日被前天文台台長林超英質疑制度作用。李生笑指，「去得到（紅色警告） ，但係執唔執行唔到呢？就成問題」，他認為無人監管就難以執行，「監管冇人敢投訴咪執行唔到」。
+
+老商戶嘆沒顧慮戶外工友
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-10-at-17.46.40-1024x683.jpeg"></div><p align="center"><em>Image 8</em></p>
+
+在石湖墟開業 48 年的樓梯舖店主張生，店面只開兩把風扇。他說，在樓梯底開舖，氣溫視乎吹東風或西風，如撞正「西斜」情況會更差，他同意今年比往年更熱，舖外鐵閘亦是少見地辣手。他笑言，時代不同，往日上水高溫亦受惠於農地處處，很快可帶走熱力，如今發展是「有享受就有付出」，以他為例，如天氣太熱甚至會走到對面超級市場「嘆冷氣」。
+
+張先生有留意昨日破記錄高溫，亦質疑勞工處沒發紅色工作暑熱警告的決定，沒考慮戶外工作者的處境，「去玩都容易中暑啦咁熱！」，「行出去，親身過嘅官員、感受過室外嘅氣溫先嚟講一樣嘢，對於室外工人嚟講就會好啲咯。」
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260810SheungShuiWeather-27-1024x683.jpeg"></div><p align="center"><em>Image 9</em></p>
+
+昨錄近 40 度 石湖墟球場顯示計今故障待修
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DSCF0353-1024x683.jpeg"></div><p align="center"><em>Image 10</em></p>
+
+經常被拍到錄得高溫的石湖墟石地足球場，昨日錄得近 40 度，今午也有不少途人駐足打算一睹溫度，卻久久未有顯示，僅有時間。在場保安員稱溫度顯示計故障待修。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-10-at-17.46.21-1024x683.jpeg"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png"></div><p align="center"><em>Image 12</em></p>
+
+
+---
+### 史上最熱｜8.10 再發黃色暑熱工作警告　為何從未見紅、黑？　工權會建議「雙軌制」無爭拗
+
+*2026-08-10 12:34*
+
+8.9 破紀錄高温，勞工處只發最低級別「黃色暑熱工作警告」捱轟，令機制受質疑。熱力今日（10）持續。今早七時，天文台氣温 30.3 度，勞工處至少第 205 次發出了「黃色暑熱工作警告」。工作警告似乎未能反映實況，工業傷亡權益會總幹事蕭倩文建議，「濕球黑球指數」及「香港暑熱指數」雙軌並行。「哪一個數字更快地達到發出黃、紅、黑的警告，就先用那一個。」
+
+酷熱天氣警告生效五日
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/0N5A0639-1024x683.jpeg"></div><p align="center"><em>Image 1</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DVS03316-1024x683.jpeg"></div><p align="center"><em>Image 2</em></p>
+
+天文台表示，受帶氣旋白海豚外圍下沉氣流影響，今、明兩日，本港極端酷熱，部分地區氣温達 37 度或以上。酷熱天氣警告自 8 月 5 日生效至今，今早七時，天文台氣温 30.3 度。勞工處自 2023 年以來，發出最少 205 次暑熱工作警告，今早發出的，同樣是最低級別的黃色暑熱工作警告。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/0N5A0545-1024x683.jpeg"></div><p align="center"><em>Image 3</em></p>
+
+集誌社檔案｜ 2023 年最熱七月 同樣只發黃色暑熱工作警告
+
+截至今年 6 月 30 日，曾發出黃色暑熱工作警告的 177 日中，天文台錄得的最高氣溫介乎 30.4 至 36.1 度。在此期間曾發出的 199 次黃色暑熱工作警告中， 有 57 次警告發出當日，天文台錄得的最高氣溫超過 34 度。
+
+翻查資料，本港 2023 年 7 月尾曾同時受高空反氣旋及超強颱風杜蘇芮外圍下沉氣流影響，天氣極端酷熱，天文台同年 7 月 20 日發出的酷熱天氣警告持續逾 173 小時才除下。天文台氣溫在 2023 年 7 月 27 日下午飆升至全月最高的 36.1 度，是當時有記錄以來七月份其中一個絕對最高氣溫，惟勞工處在 20 至 27 日期間，亦僅 9 次發出黃色暑熱工作警告。
+
+「香港暑熱指數」VS 「濕球黑球溫度指數」
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DJI_20260810110534_0044_D-1024x683.jpeg"></div><p align="center"><em>Image 4</em></p>
+
+無論氣温如何破紀錄，都只發黃色警告，為何從末見「紅」、「黑」？勞工處發警告，是根據「香港暑熱指數」作決定，指數由天文台和中大醫學院研究，基於「濕球黑球溫度指數」發展出來，包含環境溫度、濕度、空氣流動及太陽熱輻射水平等數據，及整體入院數字作考量。
+
+林超英：市民大部份時間在室內活動
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DJI_20260810111100_0052_D-1024x683.jpeg"></div><p align="center"><em>Image 5</em></p>
+
+不過，前天文台台長林超英指，「香港暑熱指數」針對大眾設計的，市民大部份時間在室內活動，指數內太陽曝曬的份量很少，不適用於露天工作處境。他認為應採用國際通用的「濕球黑球溫度」作參數，才能涵蓋太陽曝露對人體加熱的因素。
+
+工權會：曾因濕度高，也發出了警告
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/LAM-1024x683.jpeg"></div><p align="center"><em>Image 6</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2024/04/%E8%95%AD%E5%80%A9%E6%96%87-1024x683.jpeg"></div><p align="center"><em>Image 7</em></p>
+
+工業傷亡權益會總幹事蕭倩文指，數位前天文台台長都認同「濕球黑球指數」。她又引述
+
+樂施會去年公布的數據指，若以「濕球黑球指數」計算，去年有數天達紅色警告級別，但勞工處採用的「香港暑熱指數」，則一天也沒有。
+
+建議採用「雙軌制」
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260807Weather-02-1024x683.jpeg"></div><p align="center"><em>Image 8</em></p>
+
+但「香港暑熱指數」也非沒反映現實，蕭倩文指指，曾有一天，温度只有 30 度，但濕度高，也發出了黃色暑熱警告。「這種情況下，此機制又似乎比濕球黑球領先。」她建議採用「雙軌」，甚至「多軌制」。「哪一個數字更快地達到發出黃、紅、黑的警告，就先用那一個。這樣，大家就無需不斷地爭拗用哪一個做指標了。」
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260809Weather-15-1024x683.jpeg"></div><p align="center"><em>Image 9</em></p>
+
+集誌社檔案｜樂施會研究 去年個別地區曾達紅色警告水平
+
+樂施會去年 8 至 9 月的 19 天期間，於油麻地、觀塘、香港仔、堅尼地城、荃灣、葵涌、大窩口道七個監測站收集暑熱指數，與勞工處據天文台京士柏監測站發出的暑熱警告比較，發現七個站平均有 14 日達黃色暑熱警告水平，是勞工處 4 日的 3.5 倍；平均發出暑熱警告時數達 95.23 小時，為勞工處 30 小時的三倍以上，荃灣站時數更比勞工處多逾 110 小時。
+
+此外，勞工處僅曾發出黃色警告，七個站則全部曾發紅色、甚至黑色警告。即使同一分區，如京士柏及油麻地、葵涌及大窩口道，數據亦有差異，反映處方依賴單一監測站發出警告，可能低估其他地區的暑熱風險。
+
+勞工處昨天指出，天文台今年四月發布更多地區的暑熱指數數據，勞工處已除沿用京士柏的「香港暑熱指數」數據，亦加入其他九個地點的數據，作考慮。九個新增地區中，若有四個或以上地點的熱壓力情況已達某個級別，即使京士柏的指數未達到該水平，勞工處仍會發出對應的「工作暑熱警告」。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png"></div><p align="center"><em>Image 10</em></p>
+
+
+---
+### 圖輯｜極端酷熱　36 度高温　遊人撐傘烈日遊橋咀島
+
+*2026-08-10 12:59*
+
+受熱帶氣旋白海豚外圍下沉氣流影響，本港一連數日極端酷熱，昨日（9日）天文台錄得破記錄的 36.9 度高温，上水更接近 40 度。今日（10）酷熱天氣持續，正午 12 時，西貢的氣温高達 36 度，仍有遊人頂著烈日，前來橋咀島遊山玩水，他們大都撐著雨傘，繼續高熱戶外之旅。
+
+相關報道：
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DJI_20260810104630_0008_D-1024x683.jpeg"></div><p align="center"><em>Image 1</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DJI_20260810110416_0036_D-1024x683.jpeg"></div><p align="center"><em>Image 2</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DJI_20260810110534_0044_D-1024x683.jpeg"></div><p align="center"><em>Image 3</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DVS03247-1024x683.jpeg"></div><p align="center"><em>Image 4</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DVS03052-1024x683.jpeg"></div><p align="center"><em>Image 5</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DVS03316-1024x683.jpeg"></div><p align="center"><em>Image 6</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DVS03047-1024x683.jpeg"></div><p align="center"><em>Image 7</em></p>
+
+史上最熱｜8.10 再發黃色暑熱工作警告 為何從未見紅、黑？ 工權會建議「雙軌制」
+
+史上最熱｜林超英一日兩轟勞工處 水深火熱 只發黃警 裝飾櫥窗？
+
+史上最熱｜142 年來最熱 為何只掛黃色警告？ 林超英：取消了也沒分別 勞工處：氣溫只是其中一因素
+
+暑熱工作｜樂施會研究揭地區暑熱壓力超全港性工作暑熱警告三倍 有外判工友被禁用冷氣背心或草帽
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png"></div><p align="center"><em>Image 8</em></p>
+
+
+---
+### Save Lily 事件｜父母為男嬰 Danny 申人身保護令　料九月底裁決
+
+*2026-08-07 14:06*
+
+「Save Lily」事件的父母早前向法庭入稟申請人身保護令，要求「釋放」正由收容所照顧的男嬰 Danny，申請今（7日）在高等法院審理。Danny 父親曾偉邦在庭外稱，社署認為他們沒有進行產檢、在家生產、沒有適時帶嬰兒求醫等，已經構成疏忽，但他稱在家分娩只是個人選擇、且不違法，政府卻往往以保護兒童為由懲罰父母；又指日後若在其他地方生產亦會積極考慮在家分娩。案件料九月底裁決。
+
+內庭聆訊處理
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-07-at-09.46.29-1024x686.jpeg"></div><p align="center"><em>Image 1</em></p>
+
+申請今由不公開的內庭聆訊處理，Danny 一方沒有法律代表。曾偉邦在步入法院前稱對申請信心不大，對過往法庭的判決是否能保障人權有很大疑問，形容懷著「戰戰兢兢」心情到場；又指若法庭拒批申請，意味香港的人權保障不能與國際接軌。
+
+父母認為 Danny 「受虐」
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-07-at-09.46.26-1-1024x767.jpeg"></div><p align="center"><em>Image 2</em></p>
+
+法庭今年六月向 Danny 頒布三年保護令，期間 Danny 由社署看管。早前在家誕下 Danny、並因拒絕驗 DNA 而被捕的曾偉邦及關佩仙，上周向法庭入稟要求「釋放」Danny，指兒子在社署照顧下健康情況每況愈下，又未能恆常飲母乳、患濕疹後自己要求為其搽橄欖油亦被拒、限制探視時間等，認為 Danny 「受虐」。
+
+指社署認為「重犯機會高」
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-07-at-09.46.28-1-1024x703.jpeg"></div><p align="center"><em>Image 3</em></p>
+
+曾偉邦今在聆訊後稱，社署認為他們沒有進行產檢、在家生產、沒有適時帶嬰兒求醫等，已經構成疏忽。曾又指社署形容兩人對醫療態度迴避、對社工等專業人士不合作；且兩人三胎都在家生產，認為「重犯機會高」。
+
+料九月底裁決
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-07-at-09.46.28-1024x699.jpeg"></div><p align="center"><em>Image 4</em></p>
+
+申請料九月底裁決，曾偉邦稱不敢評估勝算，但認為「唔覺得我哋犯左咩罪」，因在家分娩在包括香港在內的多個司法管轄區都不違法，但政府往往會懲罰父母，「因為刑事阻止唔到我哋，所以佢哋就透過所謂保護兒童法，去懲罰我哋係屋企分娩」。他強調，在家分娩只是個人選擇，不一定會構成危險，兩人亦有打算若有緊急情況會前往醫院。兩人又指日後若要生產亦會積極考慮在家分娩，但在香港則「好危險」。
+
+不會尋求眾籌或捐款
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-07-at-12.05.54-1024x794.jpeg"></div><p align="center"><em>Image 5</em></p>
+
+兩人稱，若申請被拒，會在資源許可情況下上訴。曾稱社署在庭上指其申請濫用程序，認為有關保護令申請應由少年法庭處理，故申請讓其賠償訟費。他坦言以兩人經濟狀況，要賠償訟費恐有困難，故是否上訴仍待仔細考慮，但強調不會尋求眾籌或捐款。
+
+社署不作評論
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-07-at-09.46.26-2-1024x680.jpeg"></div><p align="center"><em>Image 6</em></p>
+
+社署指案件已進入司法程序，不作評論。目前正依照少年法庭早前頒發的保護令和指示，就 Danny 的照顧和保護進行法定監管，會適時向法庭提交進度報告。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png"></div><p align="center"><em>Image 7</em></p>
+
+
+---
+### 47 人案｜11 名被告獲批准上訴至終審法院
+
+*2026-08-10 10:47*
+
+47 人案 45 名被告串謀顛覆國家政權罪成，當中 12 名被告提出上訴， 今年 2 月被上訴庭駁回 ，其中 11 人再向高院上訴庭申請，上訴至終審法院的許可證明書。上訴庭今（10日）頒下決定，同意涉案法律論點具重大而廣泛重要性，考慮到是終審法院首次就相關法律議題作裁決，批准 11 人向終審法院上訴。
+
+_47人案中，12 名被告就定罪和判刑提出上訴，在今年 2 月被駁回；其中 11 人再提出上訴至終審法院，今獲上訴庭批准。（資料相片）_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/02/20260223-YIK_8938-1024x731.jpeg"></div><p align="center"><em>Image 1</em></p>
+
+上訴人為楊雪盈、黃碧雲、鄒家成、余慧明、何桂藍、林卓廷、吳政亨、鄭達鴻、何啟明、陳志全、梁國雄。申請由首席法官潘兆初、上訴庭法官彭偉昌及法官譚耀豪處理。
+
+上訴庭今年 2 月頒下 判詞 ，認為正確詮釋下，《國安法》22 條下的「其他非法手段」，不限於「使用武力或威脅使用武力」及刑事行為；又審視特區憲制秩序、立法會憲制職能及議員維護《基本法》的責任，認為涉案謀劃旨在迫中央政府結束一國兩制，顛覆憲制秩序，屬非法手段，而涉案連串行為屬被禁行為、立法會不干預原則不適用，被告意圖觸發《基本法》第 50 至 52 條機制及其後果，具有特定顛覆意圖。至於《基本法》是否容許議員透過否決預算案逼特首問責，上訴庭指具重大憲制意義，但各方陳詞「流於表面」而不作定論。
+
+上訴庭：部分論點未顧及事實背景及法庭裁決
+
+上訴庭今歸納上訴方提出的 5 個議題，包括《國安法》22 條下「其他非法手段」的正確詮釋為何；觸發《基本法》第 50 至 52 條機制是否構成「其他非法手段」；立法會議員的憲制責任、權力及職能是什麼，及涉案「連串行為」是否「受禁行為」；立法會不干預原則是否適用；及意圖觸發《基本法》50 至 52 條機制，是否構成顛覆政權的特定意圖。上訴庭指，上述論點顯然與上訴理據大幅相似，但部分似乎未有充分顧及本案的事實背景及法庭裁決。
+
+上訴庭指，考慮雙方書面陳詞後，認為判決所涉的主要議題，具有重大而廣泛重要性，當中涉及《國安法》第 22 條的控罪元素，包括犯罪行為及犯罪意圖；以及立法會議員履行憲制職能的責任，特別是關於審核財政預算案及啟動《基本法》第 50 至 52 條機制的事宜。上訴庭指，相關爭議值得終審法院考慮，尤其這是終審法院首次就相關事宜作出裁決。
+
+就五項法律議題批終極上訴許可證明書
+
+上訴庭遂就以下 5 個議題，批出上訴至終審法院的許可證明書，包括按照國安法 22 條，何謂「其他非法手段」，是否只局限於「使用武力或威脅使用武力」或刑事行為；涉案的「謀劃」或「連串行為」是否條文所指的「非法手段」及「被禁行為」；立法會不干預原則是否適用；以及被告意圖觸發《基本法》第 50 至 52 條所訂機制及其帶來的後果，是否懷有特定的顛覆意圖。
+
+47 人案中，45 名被告串謀顛覆國家政權罪成，其中 12 人包括楊雪盈、黃碧雲、鄒家成、余慧明、何桂藍、林卓廷、吳政亨、鄭達鴻、何啟明、陳志全、梁國雄、黃子悅早前提出上訴，在今年 2 月下旬被全數駁回；律政司就劉偉聰脫罪的上訴亦同被駁回。除黃子悅外，其餘 11 名被告再申請上訴至終審法院，向上訴庭申請上訴許可證明書。而律政司則至限期屆滿前，未有對劉偉聰的無罪裁決提出上訴。
+
+_今年 2 月，上訴庭駁回律政司就劉偉聰罪脫的上訴。（資料相片）_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/02/20260223-YIK_9047-1024x683.jpeg"></div><p align="center"><em>Image 2</em></p>
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png"></div><p align="center"><em>Image 3</em></p>
+
+
+---
+### 影像紀錄．宏福苑火災｜只求安居譚先生：我要 Back to normal
+
+*2026-08-09 12:26*
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png"></div><p align="center"><em>Image 1</em></p>
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 專業傳承 在地記錄
 
 Search
 
-* 聚焦一周 * 2026-12-23 * 9:19 pm * 集誌社記者
+* 媒體聯乘 , 影像 * 2026-08-09 * 12:26 pm * 集誌社記者
 
 分享：
 
-香港人個人資料似是「無止境」外洩，由十月漏料漏到臨近聖誕，最新是勞力士香港通報個人資料私隱專員公署，可能有逾 15.7 萬人的個人資料外洩，包括財務資料。民政署也因「人為錯誤」，在招聘過程中，或外洩了 1800 人的電郵地址。
+「買一部電視、一張按摩椅、一部遊戲機，都是我的心理藥。」
 
-勞力士香港資料外洩事故通報
+大埔宏福苑五級火災，改寫了無數居民的人生。一家六口，三代同堂，居住於宏新閣的譚先生，家園在烈火中嚴重焚毀，累積幾十年的記憶、硬碟與珍藏，全在烈火中化為灰燼。
 
+<<<<<<< HEAD
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/R1-819x1024.jpg"></div>
+=======
+災後他收拾家當面對傳媒採訪，因公開言論陷入了輿論風暴，引來受災居民與公眾的強烈質疑與反駁。在嚴重焚毀的單位面前，他談經濟、談住屋、談現實，唯獨將「追究責任」排到了最後。有人不解，有人憤怒。「很多人說用錢買不到回憶，但無錢更加無回憶。 」
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
-這陣子，香港人為擔心資料外洩，「曾付出幾多心跳」？到底自己的資料有否被出賣，恐怕「連自己亦都分析不了」。當你「多買一隻錶」，「秒速捉得緊了」，個人資料卻可能「偷偷鬆了」，往日後的每一分秒，或要小心提防「精準騙案」。個人資料私隱專員公署表示，本月 16 日，接獲勞力士香港的資料外洩事故通報，指一名身分不明人士，未經授權，存取託管多個應用程式的 Microsoft Azure 雲端資料。
+什麼才是最迫切的選擇？是先求落戶安居，還是堅持追究到底？ 這是冷漠，還是精神自救？
 
-財務、僱傭資料或外洩
+相關報道：
 
-公署指出，初初步資料顯示，可能有約157,050名人士受影響。他們的個人資料，可能包括姓名、香港身份證、護照號碼、相片、出生日期、地址、電郵、電話、財務資料、僱傭資料、社交媒體帳戶資料、性別及國籍等。
+宏福苑回家．第二天｜擁兩單位戶主 自費購外骨骼上樓 「損傷又係兩間，記憶都係兩間」
 
-民政署通報「人為錯誤」漏電郵
+宏福苑回家｜「樓價唔等人」、「我嘅排序係住屋」 兩單位被焚譚生 「解說」盡快接受收購
 
+<<<<<<< HEAD
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/09/DSC09648-1024x683.jpeg"></div>
+=======
+宏福苑再回家｜受街坊所託 反駁譚生「追究係最後」論 老居民：金錢至上、非常涼薄、強烈譴責
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
-政府擬立法對洩漏資料機構罰款，對象包括政府部門，言猶在耳，即有部門洩漏資料。私隱專員公署表示，昨日（22日）接獲民政署通報，因為「人為錯誤」，約 1800名人士的電郵地址可能受影響。
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_Xmas_CWB-01-1-e1798037882405-500x263.jpeg?v=1798037888"></div><p align="center"><em>Image 4</em></p>
 
-民政署已通知受影響人士，也有採取預防措施，包括減少在「招聘群」發電郵的收件人數目，實施雙人覆核機制，提醒員工妥善處理個人資料。有市民昨在網上透露，民政事務總署發送的招聘確認電郵，顯示了其他收件人的電郵。
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/RRR-500x263.jpg"></div><p align="center"><em>Image 5</em></p>
 
+<<<<<<< HEAD
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_Xmas_CWB-01-1-e1798037882405-500x263.jpeg?v=1798037888"></div>
 
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-19-1-e1798025295776-500x263.jpeg?v=1798025301"></div>
@@ -47,257 +690,537 @@ Search
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-09-09-at-15.50.24-e1798024478261-500x263.jpeg"></div>
 
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-07-1-e1798014206535-500x263.jpeg?v=1798014211"></div>
+=======
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-19-1-e1798025295776-500x263.jpeg?v=1798025301"></div><p align="center"><em>Image 6</em></p>
 
-* 個人資料外洩
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-09-09-at-15.50.24-e1798024478261-500x263.jpeg"></div><p align="center"><em>Image 7</em></p>
 
-Prev Previous 奪命工傷｜船工疑遭船東自製鐵勾擊中亡 資深船長質疑涉事鐵勾是否合法
+Prev Previous 圖輯｜青衣公園白胸翡翠
 
-Next 平安夜前夕 裝甲車進駐銅鑼灣 市民報佳音 Next
+Next 史上最熱｜142 年來最熱 為何只掛黃色警告？ 林超英：取消了也沒分別 勞工處：氣溫只是其中一因素 Next
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
+深入瞭解
+
+香港旅遊指南
+
+香港新聞訂閱
+
+<<<<<<< HEAD
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg"></div>
+=======
+台灣選舉分析
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg"></div><p align="center"><em>Image 8</em></p>
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
 
 * 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
 
+<<<<<<< HEAD
 ### 奪命工傷｜船工疑遭船東自製鐵勾擊中亡　資深船長質疑涉事鐵勾是否合法
+=======
+---
 
-*2026-12-23 19:27*
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-上月有船工疑遭船東自製、帶鐵勾的纜繩擊中身亡，船工朋友、資深拖船船長布先生聯同船工家屬（23 日）在工業傷亡權益會陪同下今見記者。布先生強調自己從未見過用涉事鐵勾進行工作，懷疑涉事船的船長操作不當，又質疑該船長未盡責通知船員退到安全區域。
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png"></div><p align="center"><em>Image 3</em></p>
 
-布先生有 33 年在拖船工作的經驗，他表示從未見過會使用涉事款式的鐵勾，更不會用於勾起鋼纜。他表示，通常會用拖船船尾的拖勾，勾起躉船船錨鋼纜，向前駛拖行，同時由躉船配合收起船錨。
 
+---
+### 史上最熱｜林超英一日兩轟勞工處　水深火熱　只發黃警　裝飾櫥窗？
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
+
+*2026-08-10 00:36*
+
+8.9 熱力四射，破紀最高温，仍是最低級別的暑熱工作警告，周日走到街頭，地盤工人在烈日下，登上天台屋頂搭棚、清潔工在高温中，推著垃圾車清潔街道、送石油氣的伯伯，送貨的工人，頭頂包著毛巾，頂硬上開工。
+
+熱力逼人，前天文台台長林超英頂住不開冷氣，但難頂勞工到處仍只按機制，發黃色暑熱工作警告，一日內兩度發文，下午先批評「看來這個制度取消了也沒有甚麼分別」，晚上再開弓指，「在這樣的水深火熱中，工作暑熱警告只是黃色，真的令人迷茫」，「連氣溫破紀錄都出不了，豈不是只是用來裝飾櫥窗的陳列品？」
+
+<<<<<<< HEAD
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-23-1024x683.jpeg"></div>
+=======
+「如果我開冷氣，我會通知大家」
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
-質疑使用涉事鐵勾是否合法
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/lam-2-1024x683.jpeg"></div><p align="center"><em>Image 1</em></p>
 
-另一個方法是用纜索，將有合格證書的勾，繫在拖船正前方，用該勾勾起鋼纜，拖船向後駛拖行，布先生質疑，使用涉事鐵勾是否合法，「嗰個過程都唔應該係用嗰種，佢哋公司唔應該畀人用嗰種。」
+關於林超英對抗暑熱，公眾最關心的是他有不開冷氣，林超英在周日凌晨，首先公布說：「天氣熱，怎麼辦？風扇、窗簾、氣流、一級能源標籤冷氣機（備用）、27度。今年暫時未開冷氣，如果我開冷氣，我會通知大家，請不必來問。」
 
-繫於左前舷 質疑涉事船長操作不當
+林超英：取消也沒分別
 
+<<<<<<< HEAD
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-19-1024x683.jpeg"></div>
+=======
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260807Weather-11-1024x683.jpeg"></div><p align="center"><em>Image 2</em></p>
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
-船工長子郭先生早前引述船東，指涉事鐵勾事發時繫於左前舷，布先生指他從未試過將帶勾纜繩繫於這個位置，「一係（繫於）船頭正中間嘅位，唔係側邊嗰啲位，個力學都唔同啦！」他和郭先生都懷疑，涉事船長將鐵勾繫於左前舷之餘，更操作不當，向拖駛拖行，才導致纜繩索回彈發生意外。
+網民「不必來問」，但接下來的下午，香港迎來史上最熱的高温，天文台錄得36.9度，是1884 年有紀錄以來的最高氣溫。勞工處發出黃色暑熱工作警告，原因是 8.9 氣溫雖特別高，但相對濕度低於夏天平日情況，加上風速條件良好，天文台在十個地點量度的「香港熱壓力指數」，大部分介 30 至少於 32， 勞工處因此根據機制，發出黃色暑熱警告。
 
-感憤怒 「根本唔可以接受」
+不過，林超英並不認同。他下午先在 Facebook 說：「熱到這個破紀錄樣子，還只是黃色工作暑熱警告，加上中暑不列為工傷，看來這個制度取消了也沒有甚麼分別。」
 
+<<<<<<< HEAD
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-22-1024x683.jpeg"></div>
+=======
+九個監測站 四個達標會發警告
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
-布先生又強調，船長有責任在拖錨時通知船員避向纜繩的相反方向，例如繫於船頭，則要求船員到船尾躲避，然後才啟動船隻，「問題上船長有冇做咗呢樣嘢呢？未做你自己私下開車（船），就係一個適當嘅問題嚟。」
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260809Weather-11-1024x683.jpeg"></div><p align="center"><em>Image 3</em></p>
 
-作為事主朋友，布先生感到很憤怒，「我睇到呢啲咁嘅動作，根本唔可以接受，再係咁落去會令到日後都會有人傷亡。」
+勞工處晚上回覆《集誌社》查詢指，天文台今年四月發布更多地區的暑熱指數數據，勞工處已在 4 月 20 日起，進一步優化「工作暑熱警告」系統，加入更多地區的暑熱指數數據，作為發出「工作暑熱警告」準則。除了沿用京士柏量度的「香港暑熱指數」數據，也加入其他九個地點數據，作發出「工作暑熱警告」準則。
 
-工權會總幹事蕭倩文再促請海事處作公平公正調查，還完事件真相。
+勞工處指，若其他九個「香港暑熱指數」監測站，有四個或以上顯示，香港多個地點的熱壓力情況，已達某個級別，即使京士柏的指數未達到該水平，勞工處仍會發出對應的「工作暑熱警告」。勞工處指，會密切留意暑熱天氣及「工作暑熱警告」系統運作，檢視系統是否需要再作進一步優化。
 
+<<<<<<< HEAD
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-15-1024x683.jpeg"></div>
 
 ### 膳心月餅案｜官指包裝須持食物廠牌　供應子公司屬批發須存紀錄　母公司兩罪成罰 1.2 萬考慮上訴
+=======
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/0N5A0280-1024x683.jpeg"></div><p align="center"><em>Image 4</em></p>
 
-*2026-12-23 19:13｜更新：2026-12-23 19:14｜集誌社記者*
+勞工處：熱壓力致傷亡，僱主負補償責任
 
-社企「膳心小館」2024 年被食環署查封及檢走大批月餅，母公司否認「無牌食物製造廠」等兩罪受審。案件今（23 日）於九龍城法院裁決，暫委裁判官莊保兒指火，考慮環境證據整體累積，壓倒性指向現場正進行包裝工序，非辯方所言純粹貨倉用途，加上公司逾期未提交備存紀錄，裁定兩項罪名成立，共罰款 1.2 萬元。公司義務顧問表示，對結果感無奈荒謬，會考慮上訴。
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260809Weather-07-1024x683.jpeg"></div><p align="center"><em>Image 5</em></p>
 
-膳心小館母公司「香港文網有限公司」，否認「沒按獲授權人員要求提供備存紀錄以供查閱」及「無牌食物製造廠」兩罪，指在 2024 年 8 月 30 日，未有提供 2024 年 5 月 23 日至 8 月 22 日期間，所有本地獲取或進口月餅、批發的紀錄；及於 2024 年 8 月 22 日，在九龍灣臨興街 19 號同力工業中心 B 座 5 樓 15 室，並非根據和按照署長所批出的牌照而經營食物製造廠。
+林超英說中暑不當工傷，勞工處指，僱員如在受僱工作期間，因工遭遇意外以致受傷或死亡（包括因工作熱壓力意外導致的受傷或死亡），僱主須負起補償責任。一宗個案屬工傷與否及僱主須否負上僱員補償責任，需要按個別個案的事實和具體情況，及客觀環境而考慮，不能一概而論。
 
-就「無牌食物製造廠」罪，裁判官接納控方證人證供，指涉案處所內有大批不同口味散裝月餅，雖已放入透明膠袋密封，但缺乏完整食物標籤，根據法例僅屬半製成品，須裝入有食物標籤的盒才可作商業零售用途；而現場存有大量印有營養標籤及對應口味的月餅盒，有工人集中及大量地將紙卡摺成月餅盒。
+「紅色警告指標顯然定得太高」
 
-裁判官續指，雖然食環人員無親眼目睹工人將月餅入盒，但考慮環境證供整體累積，包括現場放有無標籤的散裝月餅、印有標籤的月餅盒、多名工人摺盒、附近有隨手可觸及的散裝月餅、有已入盒的月餅、有月餅送貨發票及疑似團購紀錄、同日在石硤尾「膳心小館」有標示價錢的同款月餅出售等，均壓倒性指向現場正進行包裝工序，將半製成品裝入有法定營養標籤的月餅盒。裁判官指，配製食物售給他人、包括包裝工序，須持食物製造廠牌照，不論有無爐具或封口機，凡將食品包裝或重新包裝，該處即屬食物製造廠。
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260807Weather-02-1024x683.jpeg"></div><p align="center"><em>Image 6</em></p>
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223114909im_/https://thecollectivehk.com/wp-content/uploads/2026/06/0N5A8803-1024x768.jpeg?w=800&quality=75"></div>
+晚上，氣温達 32 度，流浮山逾 34 度，林超英再度發文，批評勞工處的暑熱工作警告指，跑馬地、上水、元朗、西貢，都達 37度、上水差點 40 度，「這樣的水深火熱中，工作暑熱警告只是黃色，真的令人迷茫」。他也回應勞工處稱按「香港暑熱指數」發警告的說法指，「程序也許無誤」，「紅色警告指標顯然定得太高，連氣溫破紀錄都出不了，豈不是只是用來裝飾櫥窗的陳列品？」他又反駁勞工處指出「香港暑熱指數」的漏洞。他解釋，「市民大部份時間在室內活動，香港暑熱指數內太陽曝曬的份量很少，不適用於露天工作處境。」
 
-就辯方稱處所僅用作「貨倉」，裁判官指據膳心小館商業登記，涉案處所業務性質為包裝工場和批發中心，指不論控方證人觀察、客觀環境相片或公司自述，均明顯一致指出，處所非如辯方所言純粹貨倉用途，相關抗辯理由不成立。
+建議採用「濕球黑球溫度」為參數
 
-官：供應予另一公司已屬批發供應 須備存紀錄
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260809Weather-12-1024x683.jpeg"></div><p align="center"><em>Image 7</em></p>
 
-針對「沒按獲授權人員要求提供備存紀錄以供查閱」罪，裁判官指《食物安全條例》列明，任何人批發進口食品均須備存相關紀錄。即使公司單方面認為處所用作貨倉，只要涉及接收、儲存並分發該批月餅，便屬法例規管對象，須依法備存紀錄。
+他建議採用國際通用的「濕球黑球溫度」為參數，因這能涵蓋太陽曝露對人體加熱的因素。他又說，黃色工作暑熱警告已經發出 200 多次，紅色則一次都沒有，「是否有點奇怪」？他要求勞工處向公眾解釋，紅色警告指標的科學根據。
 
-就辯方稱涉案月餅是「自己賣畀自己」、並非分銷商，裁判官不同意，指法律上膳心小館的母公司及餐飲牌照持有公司是完全獨立實體，即使實質控制人相同也不能混為一談；而母公司將月餅供應予另一公司，已構成以批發方式供應，被告作為供應或分銷商須有相關完整紀錄。
+向勞工處分享經驗
 
-裁判官指，食環署發出通知書有法律效力，但被告逾期未提交，又指公司有責任尋求獨立法律意見了解，不能推給執法人員，因其無責任充當法律顧問。而辯方指負責人已回覆月餅來自萬昌製造廠等，亦完全不符條例要求，相關辯解不成立。
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260809Weather-28-1024x683.jpeg"></div><p align="center"><em>Image 8</em></p>
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223114909im_/https:/thecollectivehk.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-09-at-15.50.24.jpeg?w=800&quality=75"></div>
+任內發明了暴雨警告的林超英也向勞工處分享經驗指，天文台訂定暴雨警告指標時，準則是「黑色約一年一次，紅色一年三次，黃色一年十次」，「這樣就不會有永遠不發出的警告」。
 
-裁判官續指，被告公司沒作供，無證據處所多達 2349 盒月餅及 9222 個散裝月餅，均屬免費派發用途，亦無證據解釋為何安排工人在處所批量摺疊月餅紙盒，法庭不能在缺乏事實基礎下憑空推測。
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260809Weather-25-1024x683.jpeg"></div><p align="center"><em>Image 9</em></p>
 
-就兩名辯方證人供稱，膳心小館過往免費派月餅，處所內月餅非供出售。裁判官接納兩人誠實、但認為對本案無實質幫助，因兩人均非處所管理人員或現場接洽工人，對月餅來源去向沒有認知。
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223114909im_/https:/thecollectivehk.com/wp-content/uploads/2025/07/DSCF1158.jpeg?w=800&quality=75"></div>
 
-裁判官指，即使過往有慈善派月餅活動，但不能排除同時有商業銷售活動，而控方環境證據指向月餅作商業用途；又指如涉案月餅純粹慈善派發，無必要耗費人力摺疊有完整標籤的零售紙盒。就辯方稱因負責人曾向食環發律師信，因此遭針對，官認為純粹揣測，亦不能改變本案客觀事實和環境證供，裁定兩罪罪成。
+---
+### 史上最熱｜142 年來最熱　為何只掛黃色警告？　林超英：取消了也沒分別　勞工處：氣溫只是其中一因素
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223114909im_/https:/thecollectivehk.com/wp-content/uploads/2025/07/DSCF1174.jpeg?w=800&quality=75"></div>
+*2026-08-09 20:26*
 
-控方申請充公涉案逾萬個月餅產品，辯方無反對。辯方求情指，被告為社企，原本經營的食肆「膳心小館」已因種種原因結業，現時無任何實體營運。公司服務對象為弱屬社群，包括長者、單親媽媽、甚至流浪貓，昨晚冬至仍招待 240 個貧病長者過冬，當中九個為末期病患者，並曾獲香港社會服務聯會頒發證書，嘉許關懷社區，今日（23 日）亦獲發證書指其關懷社會文化九年。
+立秋（7日）過後，仍然大熱，周六、日熱上加熱，連續四日的酷熱天氣警告，今日（9日）的氣温達 36.9 度，是過去 142 年來，最高温的紀錄。上水更錄得最高 39.8 度。在大埔船灣，一名男子懷疑行山中暑，送院後不治；在太古城，有住宅的冷氣機起火，最少 11 人不適送院。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261223114909im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2025%2F06%2F0N5A8812-2.jpeg&q=75"></div>
+破紀錄高温，勞工處只發出最低級別的黃色工作警告，表示部分工作環境熱壓力頗高。天文台前台長林超英表示，熱到破紀錄，還只是黃色工作暑熱警告，加上「中暑」不列為「工傷，「看來這個制度取消了也沒有甚麼分別」。勞工處回覆查詢指，今日（9日）氣溫雖特別高，但相對濕度低於夏天平日情況，加上風速條件良好， 勞工處根據機制，發出黃色暑熱警告。
 
-辯方指，公司為良心社企，大部分開支用於社會服務，如派飯、派月餅，每月盈利僅一萬多元，經營困難。加上本案不涉食物安全問題，望法庭體諒公司財政狀況和案件背景，亦非「落手落腳」製造月餅，判處較少罰款。
+上水錄得 39.8 度
 
-裁判官表示，考慮公司屬初犯、結業前是社企，過往曾舉辦慈善性質活動，但本案乃經審訊定罪，考慮整體情況，判每張傳票罰款 6,500 元，兩張傳票合共 12,000 元，須 14 天內提交。
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260809Weather-29-1024x683.jpeg"></div><p align="center"><em>Image 1</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261223114909im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2025%2F07%2FDSCF1150.jpeg&q=75"></div>
+下午三時及四時，上水錄得 39.8 度，是 1980 年代設自動氣象站後，香港境內最高氣温。在天文台，最高錄得 36.9 度，是自 1884 年有紀錄以來，最高的氣温。元朗公園、打鼓嶺、跑馬地等錄得 37.3 度、將軍澳 36.9 度、深水埗 36.5 度。
 
-公司董事張子煒，及前區議員陳榮泰今到場旁聽。陳榮泰表示自己是公司的義務顧問，他對判決感無奈及荒謬，指大部分以環境證供入罪，會考慮上訴。他又指膳心小館一直派月餅、服務街坊，昨晚自己亦以義工身分與逾 200 名長者吃冬至飯，「今日裁決嘅時候，仲會收到社聯有一個獎頒畀佢哋，呢個係咪一個好荒謬嘅情況？」。但他認為，法官或接納膳心小館屬良心組織，因此罰款相較同類案件不算太重。
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260809Weather-03-1024x683.jpeg"></div><p align="center"><em>Image 2</em></p>
 
+按「香港暑熱指數」發工作警告
+
+根據勞工處的指引，勞工處是基於天文台在京士柏量度的「香港暑熱指數」為基礎，發出工作暑熱警告。當「香港暑熱指數」達 30 至 32 時，會發黃色工作暑熱警告，表示部分工作環境的熱壓力頗高。當達到 32 至 34 時，會發紅色警告，表示部分工作環境的熱壓力甚高。當指數達 34 才會發黑色警告，表示部分工作環境的熱壓力極高。
+
+只達黃色警告標準 雖然今日的氣温破百多年紀錄，但天文台的「香港暑熱指數」在下午三時，只是 31.3，只達黃色警告的標準。勞工處的指引也有指出，若其他監測站顯示，香港多處地點的熱壓力情況，已達某個級別，即使京士柏站的指數未達到該水平，勞工處仍會發出對應的工作暑熱警告。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260809Weather-18-1024x683.jpeg"></div><p align="center"><em>Image 3</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/0N5A9777-1024x768.jpeg"></div><p align="center"><em>Image 4</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260807Weather-07-1024x683.jpeg"></div><p align="center"><em>Image 5</em></p>
+
+什麼是香港暑熱指數？
+
+香港暑熱指數是天文台跟中大醫學院共同研究，基於濕球黑球溫度 (WBGT）指數發展出來的熱壓力指數，包含環境溫度、濕度、空氣流動及太陽熱輻射水平等氣象數據，及本港整體入院數字以考量。
+
+自推出以來 從未見紅、黑？
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260809Weather-21-1024x683.jpeg"></div><p align="center"><em>Image 6</em></p>
+
+暑熱工作警告自 2023 年推出以來，從來未發出過紅色和黑色的警告。翻查資料，自 2023 年 5 月 15 日至今年 7 月 31 日，共發出 199 次暑熱工作警告，全部都是黃色。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260809Weather-31-1024x683.jpeg"></div><p align="center"><em>Image 7</em></p>
+
+勞工處：但相對濕度低、風速條件良好
+
+勞工處回覆查詢指，今日（9日）氣溫雖特別高，但相對濕度低於夏天平日情況，加上風速條件良好，天文台今日在十個地點量度的「香港熱壓力指數」，大部分介 30 至少於 32， 勞工處因此根據機制，發出黃色暑熱警告。
+
+九個監測站 四個達標會發警告
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/0N5A0335-1024x683.jpeg"></div><p align="center"><em>Image 8</em></p>
+
+<<<<<<< HEAD
 標籤：膳心小館、食環查月餅
 
 ### 奪命工傷｜最少 101宗因工死亡過半猝死　八宗意外涉政府工程　工權會：工程外判不等於責任外判
+=======
+勞工處又指，天文台今年四月發布更多地區的暑熱指數數據，勞工處已在 4 月 20 日起，進一步優化「工作暑熱警告」系統，加入更多地區的暑熱指數數據，作為發出「工作暑熱警告」準則。除了沿用京士柏量度的「香港暑熱指數」數據，也加入其他九個地點數據，作發出「工作暑熱警告」準則。
 
-*2026-12-23 16:07｜更新：2026-12-23 20:34｜集誌社記者*
+勞工處指，若其他九個「香港暑熱指數」監測站，有四個或以上顯示，香港多個地點的熱壓力情況，已達某個級別，即使京士柏的指數未達到該水平，勞工處仍會發出對應的「工作暑熱警告」。勞工處指，會密切留意暑熱天氣及「工作暑熱警告」系統運作，檢視系統是否需要再作進一步優化。
 
-臨近年尾，工業傷亡權益會（工權會）今（23 日）公布自行統計的因工死亡數字，指今年有 100 人在工作中離世，過半人是猝死。今年夏天天氣炎熱，有宗猝死個案，懷疑與暑熱有關，工權會促政府將熱疾病納入職業病。 工權會指，最多死亡個案的行業續是建築業，有 43 宗，其中有 12 宗涉及工務工程，包括在啟德醫院、屯門簡約公屋、沙田 T4 號主幹路等地盤。工權會強調，工程外判，不等於責任外判。 工權會召開記者會後，今日下午，再多一宗奪命工傷個案，在將軍澳百勝角路一個地盤，一名男工人被困在重型機器昏迷，當場證實死亡，令致命工傷數字增至 101 宗。 另外，工權會統計修例後違反職安法例的平均罰款，由 8.2 萬元升至 21.2 萬元，但執行上見到仍有問題，亦希望可以公開意外調查報告。
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260809Weather-12-1024x683.jpeg"></div><p align="center"><em>Image 9</em></p>
 
-工權會根據傳媒報道、求助個案等自行統計，今年截止昨日（22 日）有 100 人工作期間死亡，其中超過一半、有 54 宗為猝死。與過往集中高齡人士不同，今年在職猝死個案中，60 歲以上有 17 人、50-59 歲有 15 人、40-49 歲有 13 人、40 歲以下亦有 8 人，另有一人未知年齡，反映不同年齡層均有風險、40-60 歲存在較大風險，工權會建議僱主為高風險工友做身體檢查。
+參考溫度、濕度、空氣流動、熱輻射數據
 
-猝死個案主要集中於建築，但亦有保安及物業管理業、物流倉庫、公共運輸、清潔等，普遍工時較長的行業，部分個案在晚上甚或凌晨工作期間猝死，翌日才被發現。
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/wet-ball-1024x1024.jpeg"></div><p align="center"><em>Image 10</em></p>
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223192421im_/https:/thecollectivehk.com/wp-content/uploads/2026/01/0N5A1327.jpeg?w=800&quality=65"></div>
+勞工處補充，「香港暑熱指數」，是天文台與中大醫學院共同研究，基於濕球黑球溫度指數發展出來的熱壓力指數，其計算程式，與濕球黑球溫度相類似，包含環境溫度、濕度、空氣流動及太陽熱輻射水平等氣象數據，和香港整體入院數字作考量，能適當反映香港整體市民因熱壓力構成的健康風險。
 
-今年夏天特別炎熱，天文台曾錄得 36.9 度破紀錄高溫，工權會亦接獲兩宗懷疑與暑熱相關的猝死個案。其中一宗是 7 月 4 日發生在愛秩序灣公廁，一名 58 歲清潔工工作期間暈倒，送院搶救之後不治。工權會指當日筲箕灣氣溫介乎 25.8 至 30.5 度，而事主當時進行滅蟲工作，身穿侷促的裝備。
+勞工處：氣溫只是其中一項風險因素
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223192421im_/https:/thecollectivehk.com/wp-content/uploads/2026/09/0N5A4161.jpeg?w=800&quality=70"></div>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260807Weather-01-1024x683.jpeg"></div><p align="center"><em>Image 11</em></p>
 
-另一宗是 7 月 14 日發生在東涌一個公營房屋地盤，62 歲地盤工工作期間暈倒送院不治，工權會指，黃色工作暑熱警告，在當日大部份時間生效。工權會幹事劉家樂指，家屬實際工傷索償會有困難，現時判斷是否工傷有「單一因果關係」要求，「究竟個工友嘅工傷甚至死亡，係咪必然由嗰個熱壓力引起呢，而要排除佢個人（身體）因素去計算」，建議將熱疾病納入職業病範圍，或者降低整體補償門檻。
+勞工處強調，氣溫只是熱壓力的其中一項風險因素，還有濕度、風速、太陽照射等其他因素。勞工處一直提倡使用《指引》，而不是單以氣溫作為評估熱壓力風險的準則。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223192421im_/https:/thecollectivehk.com/wp-content/uploads/2026/09/0N5A0250.jpeg?w=800&quality=75"></div>
+勞工處又指，僱員如在受僱工作期間，因工遭遇意外以致受傷或死亡（包括因工作熱壓力意外導致的受傷或死亡），僱主須負起補償責任。一宗個案屬工傷與否及僱主須否負上僱員補償責任，需要按個別個案的事實和具體情況，及客觀環境而考慮，不能一概而論。
 
-另外高處墮下死亡個案今年錄得 15 宗，較去年增加五宗，有四宗是事主從兩米以下高度墮下身亡，工權會建議加強安全教育及巡查，確保僱主提供正確梯台、工作平台使用。
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/0N5A9838-2-1-1024x683.jpeg"></div><p align="center"><em>Image 12</em></p>
 
-建築業仍然是最危險行業，今年發生 43 宗致命個案佔整體四成，撇除猝死個案有 26 宗意外死亡，11 宗涉及裝修及維修工程。工權會總幹事蕭倩文建議，長遠應就設計安全等立法，使不同持分者均有責任，在事前已做好安全計劃，使工程安全進行，亦建議將安全意識教育納入學校課程。
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260807Weather-20-1024x683.jpeg"></div><p align="center"><em>Image 13</em></p>
 
-工權會留意到，政府工程項目發生四宗猝死及八宗意外死亡個案。總幹事蕭倩文指情況令人擔憂，認為工務工程標準上應更嚴謹，「我哋重申外判工程不等於外判責任，就算嗰單工程畀咗承建商都好，佢哋都仍然有一個好重要嘅規管、監督、同承建商保持良好溝通、巡查監管角色。」她又指，公務工程資源較充足，理應投放更多資源在安全上。
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png"></div><p align="center"><em>Image 14</em></p>
 
-政府 2023 年修例加強違反職安健法例罰則，提升至最高罰款 1000 萬元及監禁兩年，或經簡易程序檢控，僱主及僱員一般責任罰款分別為 300 萬元及 15 萬元。工權會統計，平均每名持責者罰款金額由修例前的 82,826 元升至 212,207 元，但指出雖罰款有較大曾增幅，但意外未有減少，反映不能單靠罰款減少意外。
 
-其中有紀錄以來判罰最多的個案，是今年裁決的科學園男工觸電死亡案，四間被起訴承建商及分判商被罰 41.7 萬元至 90.8 萬元，但死者直接僱主「美明工程」起未被起訴。蕭倩文認為，事件反映法例有漏洞，亦指非單一事件，有其他個案因為已錄口供的證人不願上庭而撤控，她希望勞工處和律政司善用修定法例檢控。
+---
+### 圖輯｜最熱一天　最低級別暑熱工作警告
 
-蕭倩文又指 10 月有 34 歲工友，在東涌居屋裕豐苑地盤墮下身亡，房屋署最初表示懷疑工友未將安全帶繫在穩固點，會方與家屬追問下才確認他是連同工作平台墮下。她指事故反映工作流程出現問題，官方調查報告透明度會直接影響業檢討，望政府在意外早期能公布簡單的意外原因重點訊息，並在審訊後公開整份報告。
+*2026-08-09 21:12*
 
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png"></div><p align="center"><em>Image 1</em></p>
+
+專業傳承 在地記錄
+
+Search
+
+* 影像 * 2026-08-09 * 9:12 pm * 集誌社記者
+
+分享：
+
+立秋（7日）過後，仍然大熱，連續四日的酷熱天氣警告，今日（9日）的氣温達 36.9 度，是過去 142 年來，最高温的紀錄。但勞工處根據「香港暑熱指數」，仍是發出最低級別的黃色暑熱工作警告。
+
+一連數日天氣翳焗悶熱，天文台上周五（7/8）就熱帶氣旋白海豚吹襲外圍下沉氣流，提醒市民留意酷熱天氣，對身體的影響，攝影記者過去三日，走訪深水埗、西環、長沙灣、觀塘各區，紀錄在氣候變化下一年比一年酷熱，在我們如常生活期間，被遺忘的一群長時間在酷暑下工作的戶外工友。
+
+相關報道：
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/%E6%9C%AA%E5%91%BD%E5%90%8D%E8%A8%AD%E8%A8%88-1-1024x683.jpeg"></div><p align="center"><em>Image 3</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/%E6%9C%AA%E5%91%BD%E5%90%8D%E8%A8%AD%E8%A8%88-2-1024x683.jpeg"></div><p align="center"><em>Image 4</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/%E6%9C%AA%E5%91%BD%E5%90%8D%E8%A8%AD%E8%A8%88-3-1024x683.jpeg"></div><p align="center"><em>Image 5</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/%E6%9C%AA%E5%91%BD%E5%90%8D%E8%A8%AD%E8%A8%88-4-1024x683.jpeg"></div><p align="center"><em>Image 6</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/%E6%9C%AA%E5%91%BD%E5%90%8D%E8%A8%AD%E8%A8%88-5-1024x683.jpeg"></div><p align="center"><em>Image 7</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/%E6%9C%AA%E5%91%BD%E5%90%8D%E8%A8%AD%E8%A8%88-6-1024x683.jpeg"></div><p align="center"><em>Image 8</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/%E6%9C%AA%E5%91%BD%E5%90%8D%E8%A8%AD%E8%A8%88-7-1024x683.jpeg"></div><p align="center"><em>Image 9</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/%E6%9C%AA%E5%91%BD%E5%90%8D%E8%A8%AD%E8%A8%88-8-1024x683.jpeg"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/%E6%9C%AA%E5%91%BD%E5%90%8D%E8%A8%AD%E8%A8%88-9-1024x683.jpeg"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/%E6%9C%AA%E5%91%BD%E5%90%8D%E8%A8%AD%E8%A8%88-10-1024x683.jpeg"></div><p align="center"><em>Image 12</em></p>
+
+史上最熱｜36.9 度高温 破 142 年來紀錄 只發黃色暑熱工作警告 前天文台長：看來這取消也沒分別
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261210-YIK_6835-500x262.jpeg"></div><p align="center"><em>Image 14</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_Xmas_CWB-01-1-e1798037882405-500x263.jpeg?v=1798037888"></div><p align="center"><em>Image 15</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/RRR-500x263.jpg"></div><p align="center"><em>Image 16</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-19-1-e1798025295776-500x263.jpeg?v=1798025301"></div><p align="center"><em>Image 17</em></p>
+
+Prev Previous 史上最熱｜142 年來最熱 為何只掛黃色警告？ 林超英：取消了也沒分別 勞工處：氣溫只是其中一因素
+
+Next 史上最熱｜林超英一日兩轟勞工處 水深火熱 只發黃警 裝飾櫥窗？Next
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg"></div><p align="center"><em>Image 18</em></p>
+
+一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
+
+* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： [[email protected]](https://thecollectivehk.com/cdn-cgi/l/email-protection) * WhatsApp/Signal 報料：64631619
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png"></div><p align="center"><em>Image 13</em></p>
+
+
+---
+### Robot Challenge Screen
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
+
+*2026-08-09 12:16*
+
+Checking the site connection security
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcaptcha.mysitearea.com%2Floader.svg&q=75"></div><p align="center"><em>Image 1: CDN icon</em></p>
+
+
+---
+### 影像紀錄｜大城誌｜翁金驊不被控　前桂華山籃球隊長剖白被體罰經歷　質疑權力冇王管
+
+*2026-08-09 00:30*
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png"></div><p align="center"><em>Image 4</em></p>
+
+專業傳承 在地記錄
+
+Search
+
+* 媒體聯乘 , 影像 * 2026-08-09 * 12:30 am * 集誌社記者
+
+分享：
+
+籃球教練翁金驊在校園當眾掌摑學生風波，警方稱 未有足夠證據檢控 ；曾聘用他執教的中華基督教會桂華山中學，回覆查詢指 「對結果無任何看法」 。
+
+曾被翁金驊體罰的前桂華山中學籃球隊隊長陳學宇，整個中學歲月都經歷翁金驊的執教，目睹過翁金驊拍打隊友、自己也被拍腰腳踢至哭。他引述對方不斷灌輸：「打你是因為在意你，我不打你的話，代表你不重要」、「小朋友要懂得感恩」等說法。他形容翁金驊專制，不曾聆聽球員聲音，也不讓球員接觸外面的球隊和教練。對一個懵懂青春少年來說，根本不知甚麼是對是錯。
+
+今年 24 歲的他，正攻讀運動教練學位，他心中理想的運動教育，應以球員為中心，也應重視球員和教練之間的關係。但回想昔日經歷卻未有做到，因為教練一望過來、一走近就會令他害怕，未有好好享受運動，而他相信籃球本應幫助人成長，而不是讓人傷痕累累地離開。他認為：「從來都沒有一個好制度監管教練的權力，老師有學校監管，但球隊那些導師是沒有的。打罵只是一個很廉價的訓練方法，打完你會害怕、你會聽話，但我們是否只注重短期成效？」
+
+_五年校隊生涯，前桂華山中學籃球隊隊長陳學宇說球技雖然有所進步，但心理健度受到損害，之後打籃球害怕犯錯被罰。_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/P1028296.00_03_18_23.Still001-1024x576.jpeg"></div><p align="center"><em>Image 6</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/P1028296.00_00_29_09.Still006-2-1024x687.jpeg"></div><p align="center"><em>Image 7</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png"></div><p align="center"><em>Image 8</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261210-YIK_6835-500x262.jpeg"></div><p align="center"><em>Image 9</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_Xmas_CWB-01-1-e1798037882405-500x263.jpeg?v=1798037888"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/RRR-500x263.jpg"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-19-1-e1798025295776-500x263.jpeg?v=1798025301"></div><p align="center"><em>Image 12</em></p>
+
+Prev Previous 媒體聯乘｜大城誌｜翁金驊不被控 前桂華山籃球隊長剖白被體罰經歷 質疑權力冇王管
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg"></div><p align="center"><em>Image 13</em></p>
+
+一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
+
+* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： [[email protected]](https://thecollectivehk.com/cdn-cgi/l/email-protection) * WhatsApp/Signal 報料：64631619
+
+
+---
+### 圖輯｜青衣公園白胸翡翠
+
+*2026-08-09 07:10*
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png"></div><p align="center"><em>Image 10</em></p>
+
+專業傳承 在地記錄
+
+Search
+
+* 影像 * 2026-08-09 * 7:10 am * 集誌社記者
+
+分享：
+
+動作飛快，拍攝時極難觸摸，在青衣公園，白胸翡翠最近活動頻繁，吸引大批人士前來拍攝、觀鳥。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/0806-DVS02234-1024x683.jpeg"></div><p align="center"><em>Image 12</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/0806-DVS02627-1024x683.jpeg"></div><p align="center"><em>Image 13</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/0806-DVS02330-1024x683.jpeg"></div><p align="center"><em>Image 14</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/0806-DVS01737-1024x683.jpeg"></div><p align="center"><em>Image 15</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/0806-DVS02859-1024x683.jpeg"></div><p align="center"><em>Image 16</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/0806-DVS02344-1024x683.jpeg"></div><p align="center"><em>Image 17</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/0806-DVS02933-1024x683.jpeg"></div><p align="center"><em>Image 18</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260806_120054-1024x683.jpeg"></div><p align="center"><em>Image 19</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png"></div><p align="center"><em>Image 20</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261210-YIK_6835-500x262.jpeg"></div><p align="center"><em>Image 21</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_Xmas_CWB-01-1-e1798037882405-500x263.jpeg?v=1798037888"></div><p align="center"><em>Image 22</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/RRR-500x263.jpg"></div><p align="center"><em>Image 23</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-19-1-e1798025295776-500x263.jpeg?v=1798025301"></div><p align="center"><em>Image 24</em></p>
+
+* 圖輯
+
+Prev Previous 影像紀錄｜大城誌｜翁金驊不被控 前桂華山籃球隊長剖白被體罰經歷 質疑權力冇王管
+
+Next 影像紀錄．宏福苑火災｜只求安居譚先生：我要 Back to normal Next
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg"></div><p align="center"><em>Image 25</em></p>
+
+一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
+
+* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： [[email protected]](https://thecollectivehk.com/cdn-cgi/l/email-protection) * WhatsApp/Signal 報料：64631619
+
+
+---
+### 圖輯｜歷史建築生與死
+
+*2026-08-08 01:41*
+
+* 影像 * 2026-08-08 * 1:41 am * 集誌社記者
+
+分享：
+
+說到發展，有「中環價值」、「香港速度」，這個城市，一事一物都在急速消逝。曾經何時，有高官說過，城市發展過程中，要兼顧環境和文物保育，取得適當平衡，城市才能持續發展。時日風飛，說這話的高官，已退下火線，香港歷史建築保育，又做到了多少？攝影記者踏足港九新界，來一次歷史建築保育漫遊。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/%E6%AD%B7%E5%8F%B2%E5%BB%BA%E7%AF%8901-_20260709yik-YIK_9770_1-1024x717.jpeg"></div><p align="center"><em>Image 1</em></p>
+
+_在港島區，灣仔船街55號「南固臺」尤在，計劃建一幢 21 層高住院，南固臺計劃留下作保育用途。_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/%E6%AD%B7%E5%8F%B2%E5%BB%BA%E7%AF%8902-20260707yik-YIK_8415_1-1024x727.jpeg"></div><p align="center"><em>Image 2</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/%E6%AD%B7%E5%8F%B2%E5%BB%BA%E7%AF%8903-20260707yik-YIK_8451a-1024x720.jpeg"></div><p align="center"><em>Image 3</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/%E6%AD%B7%E5%8F%B2%E5%BB%BA%E7%AF%8904-20260707yik-YIK_8475_1-1024x683.jpeg"></div><p align="center"><em>Image 4</em></p>
+
+_在港島區，灣仔船街 55號「南固臺」尤在，計劃建一幢 21 層高住院，南固臺計劃留下作保育用途。_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/%E6%AD%B7%E5%8F%B2%E5%BB%BA%E7%AF%8905-20251105yik-IMG_7304a-1024x707.jpeg"></div><p align="center"><em>Image 5</em></p>
+
+_深水埗欽州街 51 號及 53 號，是 1932 年建成的戰前唐樓，是一級歷史建築，「孖公仔」唐樓也難逃衫拆命運，留下唐樓最前方的「門面」，被鐵架保護，或許會成為城內一個「大三巴式」保育「樣板」。_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/%E6%AD%B7%E5%8F%B2%E5%BB%BA%E7%AF%8906-020250807-DJI_20250807154124_0309_D_dng-1024x806.jpeg"></div><p align="center"><em>Image 6</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/%E6%AD%B7%E5%8F%B2%E5%BB%BA%E7%AF%8907-20250815yik-YIK_0254_1-1024x655.jpeg"></div><p align="center"><em>Image 7</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/%E6%AD%B7%E5%8F%B2%E5%BB%BA%E7%AF%8908-20260706yik-DJI_20260706170318_0517_D_1a-1024x771.jpeg"></div><p align="center"><em>Image 8</em></p>
+
+_沙田大涌橋路 21號的三級歷史建築「吳園」，有逾 60 年歷史，其副樓會拆，將失去約三分一的舊建築，這裏計劃改為酒店，及保留百年歷史的主樓。_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/%E6%AD%B7%E5%8F%B2%E5%BB%BA%E7%AF%8909-20260706yik-DJI_20260706164430_0435_D_1-1024x778.jpeg"></div><p align="center"><em>Image 9</em></p>
+
+_吳園建於 1920 年代，吳園位於沙田大涌橋路21號, 由老牌建築商同盛建築公司共同創辦人吳子美（1881-1939年）所建。由鋼筋混凝土和花崗石等物料建成，大宅樓高兩層，正面門廊以古典柱式作裝飾，屋頂有三角形簷牆，刻著吳園二字。吳園於日治時期 (1941-1945) 被日軍佔用，戰後仍作出租住宅用途，1970年代開始空置，吳園於 2010 年被評為三級具歷史價值之建築。同盛建築公司於上世紀初承辦不少工務工程，包括深水埗主教山配水庫。_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/%E6%AD%B7%E5%8F%B2%E5%BB%BA%E7%AF%8910-20260730yik-YIK_0029_1-1024x691.jpeg"></div><p align="center"><em>Image 10</em></p>
+
+_太子道西 179 號，在 1920 年代發展，屈指一算，有逾百年歷史。首任業主黃耀南，是中巴高層。2010年，這裏被列為三級歷史建築，經施工後，只得客廳及三層樓的部份，獲保留、復修、活化。_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/%E6%AD%B7%E5%8F%B2%E5%BB%BA%E7%AF%8911-20260730yik-YIK_0064_1-1024x696.jpeg"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/%E6%AD%B7%E5%8F%B2%E5%BB%BA%E7%AF%8912-20260730yik-YIK_0084_1-1024x730.jpeg"></div><p align="center"><em>Image 12</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/%E6%AD%B7%E5%8F%B2%E5%BB%BA%E7%AF%8913-20260611yik-YIK_1638_1-1024x724.jpeg"></div><p align="center"><em>Image 13</em></p>
+
+_ 青山道 301 及 303 號，白色牆身、緣色窗框，依馬路而建，小許弧型的外觀，曾經何時，在舊區殘破的樓宇中相當搶眼，如今發展商百利保要重建了，只保住樓宇的「門面」，近日工人正在加固，為建高樓做準備。 _
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/%E6%AD%B7%E5%8F%B2%E5%BB%BA%E7%AF%8914-20260707yik-YIK_8202_1-1024x644.jpeg"></div><p align="center"><em>Image 14</em></p>
+
+_舊灣仔街市，在歷史建築上方起新樓，有如一炷香插入香爐。這裏是華人置業及市建局聯營的住宅壹環。_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/%E6%AD%B7%E5%8F%B2%E5%BB%BA%E7%AF%8915-20260707yik-YIK_8599_1-1024x659.jpeg"></div><p align="center"><em>Image 15</em></p>
+
+_灣仔區的和昌大押，2007 年，市建局當年斥資 1500 萬元，復修附近的和昌大押，後來以餐飲主打，保得住歷史建築，平日有多少平民會無拘束的入內？_
+
+* 圖輯
+
+Prev Previous 聚焦．Podcast｜25 分鐘重溫涂謹申取回護照赴英團聚 極端天氣下清潔工之苦 性罪行修訂 黃碧嬌授權票背後關連
+
+Next 宏福苑火災｜五張互動圖 解構各大廈損毀 各方認為責任誰屬 Next
+
+<<<<<<< HEAD
 標籤：奪命工傷、工業傷亡權益會
 
 ### 聖誕文告2026｜周守仁樞機指過度強調國安造成不滿　未能平衡　人會失內心平安
+=======
+---
 
-*2026-12-23 14:57｜更新：2026-12-23 15:06｜集誌社記者*
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-天主教香港教區主教周守仁樞機發表 2026 年聖誕文告，提及國家安全，指當過度強調國家安全，已對人們心理帶來負面影響，造成了焦慮、不滿、挫敗。「當未能妥善處理「安全」與「和平」之間最穩妥的平衡點時，人便會失去內心的平安。」
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png"></div><p align="center"><em>Image 16</em></p>
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223105839im_/https:/thecollectivehk.com/wp-content/uploads/2025/04/20250422-YIK_7736.jpeg?w=800&quality=75"></div>
 
-周守仁樞機表示，香港跟許多國家和地區一樣，正準備慶祝聖誕節。他表示，在天主眼中，每一個人都同樣寶貴。他提及，當今全球局勢變幻不定，充滿張力，未來難以預測，也令人難以樂觀；面對種種沉重的生活壓力，許多人感困擾、焦慮。
+---
+### 聚焦．Podcast｜25 分鐘重溫涂謹申取回護照赴英團聚　極端天氣下清潔工之苦　性罪行修訂　黃碧嬌授權票背後關連
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
-指過度強調國全 未能平衡會失內心平安 他特別提及國家安全，指這無疑是一項嚴肅要求。但在香港這類人口稠密城市，「當過度強調國家安全，已對人們心理狀態帶來負面影響，造成焦慮、不滿、挫敗以及「習得性無助」（learned helplessness）。當未能妥善處理「安全」與「和平」之間最穩妥的平衡點時，人便會失去內心的平安。」他說，促進社會和諧關鍵，「與其說是外在的安全，不如說是人內心的平和，以及在他們重視的各種關係中得見和平」。
+*2026-08-08 01:19*
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223105839im_/https:/thecollectivehk.com/wp-content/uploads/2025/04/20250422-YIK_7634-2-e1745294601915.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png"></div><p align="center"><em>Image 2</em></p>
 
-除了國家安全，他在聖誕文告中，也提及人工智能，指人工智能的興起凸顯了「結果論」的價值觀——單憑結果便足以凌駕任何的手段。
+專業傳承 在地記錄
 
-他指人工智能缺乏意識，無法擁有經驗，沒有軀體；只能依據「來自別人經驗的數據」，進行演算法推算。他指，體驗式學習是人性化的，遠比演算法式的「學習」重要。「人工智能又怎能取代人類的學習呢？」
+Search
 
-周守仁樞機也關心年輕人，他在聖誕文告表示，注意到某些地區和國家，青少年犯罪率及自殺率上升。「為甚麼多了年輕人訴諸暴力與犯法？抑鬱與無助是背後的成因之一。」他指要正視一個誤導印象，認為「脆弱」在社會中沒有位置。他指這種印象，傷害了年輕人及許多人。
+* Podcast * 2026-08-08 * 1:19 am * 集誌社記者
 
-他指隨著人工智能變得愈來愈強大，人的脆弱便會被進一步放大，變得更加不被接納。他表示，天主子選擇擁抱人性的軟弱，在脆弱當中，韌力與智慧有所成長。「一個無法接納人性軟弱的社會，只能夠活在虛假與謊言之中。」
+分享：
 
-標籤：聖誕文告
+2021 年因為參與民主派初選，曾經被捕，未被起訴的八人，現況如何？阿妙綜合各人已取回被扣護照後情況，包括前立法議員涂謹申取回護照後，已於上月赴英會妻兒，以及社工安德里事隔六年，再到美國見家人的感受。今年暑假特別熱和多雨，阿妙訪問天氣達人胡宏俊分析立秋過後，香港仍處於高溫的原因；阿妙也訪問工會代表胡美蓮，了解食環署清潔工為何投訴，署方要求試著的新款多功能的「不能避雨褸」。另外，政府啟動修訂已沿用70年的性罪行法例諮詢，阿妙訪問關注婦女性暴力協會總幹事莊子慧，點評諮詢文件建議，有那些地方仍需改善。最後，阿妙為大家綜合政府跨部門專組，調查宏福苑大火最終報告的重點，以及訪問前區議員姚鈞豪，反駁黃碧嬌否認假授權票一事。《集誌社》追查發現，其中一張問題授權票，涉及有工聯會背景的人士。
 
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261210-YIK_6835-500x262.jpeg"></div><p align="center"><em>Image 5</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_Xmas_CWB-01-1-e1798037882405-500x263.jpeg?v=1798037888"></div><p align="center"><em>Image 6</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/RRR-500x263.jpg"></div><p align="center"><em>Image 7</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-19-1-e1798025295776-500x263.jpeg?v=1798025301"></div><p align="center"><em>Image 8</em></p>
+
+<<<<<<< HEAD
 ### 機場問卷造假｜直擊 Promoter 「代填」問卷谷排名　機管局：已暫停活動，終止與承辦商合約
+=======
+Prev Previous 聲援旺旺上「叮叮」｜動保組織電車廣告反對虐待動物 籲「生命教育，由小做起」
 
-*2026-12-23 13:45｜更新：2026-12-23 16:17｜集誌社記者*
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg"></div><p align="center"><em>Image 9</em></p>
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
-航空運輸研究機構 Skytrax，每年透過旅客填寫問卷調查，公布全球最佳機場排名。香港國際機場自 2013 年起跌出三甲，2023 年跌至第 33 位，去年回升至第四位。2027 年問卷今年 9 月起開始投票，《集誌社》直擊，有穿著機管局風褸的「Promoter」，向旅客稱簡單回答幾條問題可獲贈紀念品、「氹」得旅客提供電郵後，Promoter 會「代填」問卷、揀選香港機場做全球最佳機場，涉就投票「造假」。 記者在機場被邀做問卷，Promoter 提問兩條簡單問題後，便向記者索電郵「做 reference」和派送紀念品，又說多提供一個電郵便可多取一份紀念品。記者全程毋需填寫有 36 條問題的問卷，Promoter 直言「我會幫你填」，透露自己是外判的「機場投票活動 Promoter」，每日開工十小時、時薪 70 元，每小時至少要完成十份問卷；以當日在非禁區範圍有 3 名 Promoter 計，全日最少便有 270 份「問卷」揀香港機場做最佳機場。 Skytrax 回覆指要查看與指控相關的影片證據，「否則一切只屬臆測」，又指如香港國際機場有員工提交虛假問卷，有關資料會被過濾和刪除。機管局回覆指經招標委聘承辦商派員「提醒旅客投票」，跟進後「發現有違反局方要求的個案」，已即時終止與承辦商合約，暫停相關活動。
+一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
 
-在機場抵港層和離境層，都可見到有穿著機管局風褸的 Promoter, 手持 iPad 遊說旅客答簡單問題「做問卷」。
+* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
 
-香港機場曾跌至最低 33 位 去年回升第四名
-
-位於英國的 Skytrax 是國際航空運輸研究機構，自 1999 年起發起由全球旅客填寫網上問卷調查，根據問卷調查結果公布全球最佳機場排名、最佳航空公司排名等等，去年收到約 2500 萬份問卷回覆。
-
-香港國際機場曾八度奪全球最佳機場，但在 2013 年起跌出三甲，最初的排名作徘徊在第四、五位，直至 2021 年跌至第 10 位、2022 年跌至第 20 位、2023 年更跌至最低的 33 位，之後幾年逐步回升，去年升至第四位。
-
-Skytrax 每年公布最佳機場排名，香港國際機場排名在 2023 年一度跌至 33，去年回升至第四位；新加坡樟宜機場在過去兩年奪冠。
-
-2027 年的問卷調查 今年 9 月開始啟動，旅客要回答 36 條問題，先揀選最佳機場、列出原因，再就所揀選機場的交通配套、標示、服務質素、等候時間、娛樂設施、餐飲等細項，由一分至五分評分，評分越高代表表現越優秀。
-
-在問卷的最後部分，投寫人須填寫居住地，並確認已閱讀相關條款，同意後方能提交；問卷亦以「重要」字眼標示，每人僅限提交一次回覆，提交亦代表確認當事人未任職於所提名的機場。
-
-有市民投訴機管人派人用「小禮物」誘騙旅客交電郵，人員「代填」問卷谷排名，形容「非常荒謬」。
-
-市民投訴以小禮物、同情牌誘騙電郵後「代填」
-
-有市民向《集誌社》投訴機管局派人「代填」問卷、涉偽造全球排名。該讀者表示今年 10 月底，在接機大堂被穿著機管局風褸的人員接觸，向他送上小禮物並著他留下電郵地址「支持香港機場」，他婉拒之際對方打「同情牌」，訴苦指自己要「跑數」、每小時要交數十個電郵地址才能「交差」，否則會被解僱，他心軟收下紀念品；之後人員用 iPad 啟動 VPN 連結，再到 Skytrax 問卷網站、著他填上電郵。
-
-該名市民強調過程中，對問卷內容全不知情、亦沒機會自行填寫評分，目睹人員逐題「代填」問卷，覺得「非常荒謬，有被呃嘅感覺…完全唔知自己嘅真實 email，會被用嚟喺背後冒名代填」，形容自己猶如「墮入騙案」，批評香港機場淪落到用這種手法「跑數」谷排名。
-
-直擊 Promoter 「代填」問卷：先接觸三五成群遊客，表示簡單答問題後可獲行李牌；數十秒後遊客提交電郵，期間沒填問卷；Promoter 「代填」揀香港機場為最佳機場、多個指標評四或五分高分；每交一份問卷，Promoter 要另行填「記錄表」和輸入編號；有 Promoter 自行記下提交問卷數目，多達近 90 份。
-
-遊客稱 Promoter 問香港機場是否「Number One」
-
-記者上周到機場一號客運大樓觀察，發現連續兩日，都有最少兩至三名、穿著機管局風褸的「Promoter」在離港層、抵港層，手持 iPad 和一袋紀念品游說出入境人士做問卷。綜合兩日的觀察，Promoter 特別熱衷接觸三五成群的旅客、特別是東南亞國家遊客，一般趨前查問數十秒便向對方索取電郵，並送贈行李牌；記者多次目睹有群組遊客，以一人為代表、提供多個電郵後獲贈多個行李牌，Promoter 會把電郵記錄在手機或 iPad 的筆記程式上。
-
-其中一名來自韓國的旅客說，只需花一分鐘完成問卷和提供電郵、很容易便可獲贈紀念品，稱Promoter 問到「你是否喜歡香港機場」、香港機場是否「Number One」，又指對方不會核實電郵真確性。 有一行六人來自印尼的旅客稱，Promoter 只簡單提問兩至三個問題，如「你覺得香港機場如何？是否方便？」又說自己提供了六個電郵、故取得六個行李牌；行李牌包裝印有「香港國際機場」、「旅途愉快」及最佳機場投票連結。
-
-記者觀察到，Promoter 在索取遊客電郵後，會使用已啟動 VPN 的 iPad「代填」36 條問卷答案，揀選香港國際機場為最佳機場，繼而在多項評分中揀選五分或四分的高分，確認條款後提交。每提交一份問卷，Promoter 會另行填寫一次「記錄表」(Sample Record for Promoter)，確認使用 Promoter 裝置投票予香港機場、輸入 Promoter 編號等。
-
-Promoter 不時接觸成群旅客，向他們稱提供一個電郵可獲贈一份紀念品，一次便可取得數個電郵。
-
-Promoter 稱「我會幫你填」 稱每小時要做十份
-
-記者上周在抵港層亦被 Promoter 接觸，對方稱欲簡單問幾條問題、做份問券，先問「你覺得香港機場對比其他機場，有咩地方你係最滿意？」又問有甚麼地方可改善；記者簡單回答後，Promoter 再問記者居住地，指「是但噏 ok」，並要求留下電郵「做 reference」和送上行李牌；記者問能否多拿一個行李牌送贈朋友，Promoter 說只要提供多一個電郵便可。期間 Promoter 未有解釋問卷的目的和用途，記者追問下，始解釋是 Skytrax 舉辦、每年公布的機場排名調查。
-
-記者追問為何要索取電郵，Promoter 稱「淨係做 reference，因為機管局…你當佢驚我老作回應，規定每交一份都要連一個 email」，強調旅客不會收到機場或宣傳訊息。記者再問是否不用填寫問卷？對方直言「我會幫你填」，說「我有問你好同埋唔好」、「如果你冇乜問題我會填 4 或 5」。
-
-Skytrax 問卷設有 36 條問題，要先揀選最佳機場、列出原因，再就機場的交通配套、服務質素、餐飲等細項，由一分至五分評分，評分越高代表表現越優秀。Promoter 在多項指標全評香港機場有五分。
-
-該名 Promoter 閒談中透露，自己是外判員工，每小時要完成十份問卷，有時亦會進入禁區範圍做調查；是在人力資源代理的「炒散 group」找到兼職，受訓和試工一日後便可「報更」上班，時薪 70 元、每天工作十小時。
-
-他又向記者展示相關招聘訊息，顯示職位為「機場投票活動 Promoter」，職責為邀請遊客進行網上投票、派發紀念品。據記者觀察，Promoter 每日下午約六時下班，有機管局職員經職員通道到非禁區範圍、取回 iPad 等物資。
-
-Promoter 表示透過「炒散」群組獲聘，時薪 70 元，每小時要完成十分問卷，每日工作十小時、有 45 分鐘飯鐘。
-
-Skytrax：如提交虛交資料會被過濾刪除
-
-根據 Skytrax 網站資料 ，為確保問卷結果真實性，機構會審查投票者的 IP Address、篩走重複或不符合資格的投票表格，又強調提交者全屬自願性質、不會獲任何金錢或報酬； 機構又強調 機場只能鼓勵、不應提供任何誘因促使乘客投票。
-
-未計及候機區、單以非禁區範圍內有三名 Promoter 計算，一名 Promoter 扣除飯鐘每天工作九小時，以每小時要完成十份問卷的 KPI 計算，三人一日便可完成 270 份問卷，揀選香港機場做最佳機場。《集誌社》向 Skytrax 查詢，有關做法有否違反規則？會否就此進行調查？
-
-Skytrax 市場部主管 Peter Miller 回覆指，需要查看與指控相關的影片證據，「否則一切只屬臆測，我們基於事實而非小說行事」，又強調每個機場都知悉不得向遊客提供任何形式誘因、機場員工亦不准填寫問卷。對方又指有精密軟件識別和過濾懷疑虛假的問卷，目前每日刪除 500 至 650 份回覆，又指如香港國際機場有員工提交虛假問卷，有關資料都會被過濾和刪除。
-
-Skytrax 回覆指，如香港國際機場有員工提交虛假問卷，有關資料都會被過濾和刪除。
-
-記者亦向機管局查詢，機管局相關行為是否涉及造假？而 Skytrax 網站私隱政策列明，用戶同意條款即授權 Skytrax 使用、保存和披露其個人資料，包括向分公司或潛在買家披露資料。但Promoter 在收集旅客電郵期間，未有說明或展示私隱政策，部分人員更曾以手機記下旅客電郵，相關做法是否符合《個人資料（私隱）條例》的要求？
-
-機管局回覆指透過公開招標聘請承辦商，於今年 9 月底至明年 3 月，派出承辦商的工作人員在機場「提醒旅客投票」及在有需要時協助旅客即場投票；在活動期間，每周派員實地視察。局方指在知悉「個別」工作人員「可能有不恰當做法後」，已與承辧商跟進，「發現有違反局方要求的個案」；已即時終止與承辦商合約，而在機場的相關活動亦已暫停。據了解，涉事承辦商為 Manpower HK。
-
-局方指已檢討事件，包括對承辦商的要求、培訓及監督機制等。回覆亦強調活動展開前，承辦商按機管局要求提供培訓，包括：清楚向旅客解釋投票性質、鼓勵旅客自行完成問卷、不可以任何形式記錄旅客電郵等。而工作人員會在旅客完成問卷後送出紀念品，但不能以紀念品吸引旅客投票。
-
-Promoter 朝八晚六開工，下班時有機管局職員到非禁區範圍，收回風褸、紀念品和 iPad 等物資。
-
-翻查資料，過去廉政公署曾就虛假的問卷調查展開執法，拘捕和起訴問卷調查員。2003 年，廉署落案 起訴 12 名市場調查公司的訪問員 ，指控他們在香港旅局委託進行的離港旅客意見調查中，涉嫌偽造訪問紀錄及在問卷上填寫虛假資料，詐騙有關市場調查公司。2014 年， 廉署起訴一名市場研究公司前兼職問卷調查員 ，控告他涉嫌以載有虛假資料的廉署周年民意調查問卷，欺詐公司及騙取酬金。
-
-有 Promoter 獲旅客提供電郵，把相關資料記錄在 iPad 或手機的筆記本程式。
-
+<<<<<<< HEAD
 標籤：機場投票造假、機管局、香港國際機場
 
 ### 戶戶送工傷｜撞凹頭骨外賣員提僱員補償訴訟　戶戶送申剔除　法官拒絕：應在審訊探討
+=======
+---
 
-*2026-12-23 09:00｜更新：2026-12-23 09:30｜集誌社記者*
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-2022 年底，前戶戶送外賣員駱思俊（阿俊）騎著電動滑板車取外賣途中撞上燈柱，右邊頭部重傷，頭骨被撞凹，其後入稟區域法院提出僱員補償訴訟。戶戶送早前申請剔除案件，法官羅麗萍周二（22 日）頒下判詞拒絕申請，認為僱傭關係爭議應在審訊中處理。戶戶送須支付外賣員一方就剔除案件申請的訟費。
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png"></div><p align="center"><em>Image 4</em></p>
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223192421im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/20261027-YIK_3427.jpeg?w=800&quality=75"></div><p align="center"><em>戶戶送外賣員駱思俊（中）及太太（右），今年十月到區域法院，出席戶戶送申請剔除案件的訴訟。（資料圖片）</em></p>
 
-法官判詞中指，申請人駱思俊的訴狀所提出的僱員補償請求，足夠且清晰地陳述是基於「受僱於戶戶送期間，因工作發生意外而受人身傷害」的事實，並就受顧性質列出四頁具體細節。
+---
+### 聲援旺旺上「叮叮」｜動保組織電車廣告反對虐待動物　籲「生命教育，由小做起」
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
-內容明顯足以支持一項合理訴訟理由（reasonable cause of action），且至少具備勝訴之可能性。官拒納答辯方戶戶送指《供應商協議》本身足以否定僱傭關係存在，不認同申請人簽署協議即足以否定其主張有合理訴訟理由，即僱傭關係。
+*2026-08-07 21:00*
 
-法官亦不認同戶戶送一方主張申請人提出訴訟構成醜聞、瑣碎無理或無理纏訟，指兩者是否存在僱傭關係，實在沒有簡單答案，外賣員一方提出，在時間壓力下工作、受戶戶送所訂規則的約束、受戶戶送嚴密監控工作等重大爭議，視乎具體事實而定，應在審訊中檢視證據和充分探討。
+廣東省揭陽市未成年男童虐殺流浪狗「旺旺」案，掀起關注動保聲音。本地動保組織 Suppaw早前擬買電車廣告表達關注，但旺旺圖像未能通過審核。組織今在社交媒體分享相片，顯示有關聲援廣告已登上「叮叮」，帖文提到「人與萬物，本就同在一片天地之間，牠無法訴痛，但牠真的會痛」、「別讓生命，淪為發洩及取樂的工具，讓浪浪離開街頭，走進一個家。」
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223192421im_/https:/thecollectivehk.com/wp-content/uploads/2025/01/DVS07564.jpeg?w=800&quality=75"></div>
+_動保組織 Suppaw 在社交平台分享香港電車群組相片，顯示聲援旺旺的廣告已登上電車。（香港電車群組相片）_
 
-對於戶戶送一方引用另一戶戶送外賣員 Gurung 一案及英國戶戶送外賣員的案例，法官認為兩案只聚焦總體合約（umbrella contract）。官續指，Gurung 案並未充分考慮或者分別外賣員遇到意外時正在履行的外賣合約或僱傭工作，抑或可能會引致臨時性僱傭（casual employment）的特定外賣合約。官因此不跟從 Gurung 案的裁決。
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260807tram1-1024x576.jpeg"></div><p align="center"><em>Image 1</em></p>
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223192421im_/https:/thecollectivehk.com/wp-content/uploads/2025/01/DVS07408.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260807tram2-1-1024x576.jpeg"></div><p align="center"><em>Image 2</em></p>
 
+本地動保組織 Suppaw 早前眾籌擬買下電車作全車廣告， 之後獲電車公司告知旺旺圖像未能通過審核 ；Suppaw 其後宣布改以客貨車，將旺旺故事帶到更多人眼前，但在原定「旺旺遊車河」首日，組織指因「突發技術故障需要延後」。
+
+Suppaw 今晚（7日） 於社交媒體分享 香港電車群組的 99 號相片，以及載有廣告電車的 影片 ，顯示廣告已登上電車。根據相片，電車側面印有旺旺和三隻小狗的圖像，前方和後方亦加上其他動物的影像；電身上的標語包括「可以不愛但不要傷害」、「人與萬物，本就同在一片天地之間」、「支持領養、暫託及動物救援」、「生命教育，從小做起」、「牠無法訴痛，但牠真的會痛」以及 “Stop Animal Cruelty” （反對虐待動物）。
+
+對比早前未能通過審核的廣告，車身上的影像亦略作修改調整，沒採用網上流傳旺旺一家四犬的影像。
+
+虐殺旺旺事件發生逾一個月，香港民間繼續有自發聲援聲音 。有銅鑼灣拳館掛上橫額，負責人表示「如果呢件咁殘忍嘅事咁隨便就完結咗，恐怕同樣嘅事好快會再發生」；在尖沙咀的戶外廣告屏幕，日前亦播放「每個生命都是值得尊重和善待的」等內容，而香港科技大學的民主牆，亦張貼出了相關英文海報強調「拒絕虐待動物」，提到被虐殺的旺旺不應成為「又一個被遺忘的名字」。
+
+<<<<<<< HEAD
 戶戶送一方指，申請人曾以非僱員身份提出「團體個人意外保險」賠償，申請獲賠 90,433.82 元，再提出訴訟構成濫用法院程序（abuse of the process of the court）。法官認為，戶戶送未成功舉證本案顯而易見地（plain and obvious）不存在僱傭關係。官認同外賣員一方提出，假如戶戶送是僱主，該「團體個人意外保險」等同減輕或減免戶戶送根據《僱員補償條例》應負擔的補償責任，是無效且為條例所禁止。
 
 官拒絕申請，戶戶送須支付外賣員一方就剔除案件申請的訟費。
@@ -309,53 +1232,87 @@ Promoter 朝八晚六開工，下班時有機管局職員到非禁區範圍，�
 標籤：戶戶送工傷
 
 ### 工傷後遺｜清潔工病假紙被質疑　總監召見觸發情緒病　小童群益會否認欺凌　或追究不實指控
+=======
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/cover-1024x538.jpeg"></div><p align="center"><em>Image 3</em></p>
 
-*2026-12-23 01:30*
+---
 
-娟姐（化名）是小童群益會兒童中心職工，負責清潔工作。四年前她工傷後，獲醫生發 13 星期病假紙，被上司質疑，要求她到醫院取得醫生證明屬實，最終她放棄休假。前年再因為工作問題，被高層召見她五小時，雙方有爭論，其間娟姐提出要清潔房間及用膳被拒絕，此後娟姐會因為見到該高層，而出現恐慌症狀。
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-娟姐要求機構對她的精神創傷作道歉，協助她的勞工組織，本月曾到機構示威，有人報警求助。
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png"></div><p align="center"><em>Image 4</em></p>
 
-小童群益會發聲明回應事件指，曾建議調職，惟遭拒絕而「五小時會面」中，上司主要是澄清工作要求，並無欺凌或禁止職工離開，又指涉事職工及其夥伴，曾兩度在中心引發混亂、派發失實傳單，會對不實指控，保留追究權利。
 
-工傷後主動要求復工 同一手再受傷
+---
+### 性罪行法改｜考慮訂持續性侵兒童罪　「誤信同意」或成漏洞？　鄧炳強：列 11 項不同意情況應可應對
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
+*2026-08-07 16:56*
+
+本港性罪行法律沿用 70 年迎來改革 ，保安局就修訂性罪行法例進行公眾諮詢，諮詢期本周三（5日）結束。修例擴闊強姦罪定義，但關注組織質疑未為「誤信同意」辯解理由設限，仍存有漏洞。保安局局長鄧炳強今（7日）交代諮詢初步結果，指有留意到相關意見，但重申修例已列出 11 項受害人被視作不同意的情況，認為「應可應對」有關情況。另外，當局指有意見建議進一步 訂立持續性侵犯兒童行 ，會積極考慮。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/06/20260608-YIK_0609-1024x747.jpeg"></div><p align="center"><em>Image 1</em></p>
+
+_保安局局長鄧炳強今交代性罪行法改的初步諮詢結果，指收到 6000 份意見書。（資料相片）_
+
+積極考慮訂立「持續性侵犯兒童罪」
+
+<<<<<<< HEAD
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261209_Workplacebullying-02-1024x683.jpeg"></div>
+=======
+鄧炳強指，為期一個月的諮詢工作收到超過 6000 份意見書，整體超過九成支持修例和提出正面意見，收到的意見涵蓋未經同意、涉及兒童或精神缺損人士性罪行、加強對性罪行受害人保護等範疇，反映修例建議獲社會大部分市民和各界支持。他指將於今年內提交條例草案予立法會審議，目標是今屆政府內完成立法工作，「早一日得一日」完善香港性罪行法例。
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
-娟姐（化名）自 2008 年起於小童群益會一兒童中心擔任職工，2021年，她在工作中左手手掌受傷，之後患上情緒病，後主動向醫生提出復工。
+不少關注組織 如風雨蘭、防止虐待兒童會提出有必要設立獨立的持續性侵犯兒童罪行，鄧炳強主動提及留意到相關意見，又引述香港大律師公會提交的意見，指「經考慮綜合一籃子因素後，基本上大致同意訂立」罪行，政府會積極考慮有關建議、與持分者保持溝通。
 
-2022 年 5 月，她以「輕工」模式復工，約一星期後，中心裝修，娟姐幫忙搬櫃期間，左手手臂再度拉傷，兩次工傷令她手不時會突然發痛和手震。
+_性罪行法改諮詢期一個月， 早前有自幼被親人侵犯的受訪人表示 ，希望當局訂立持續性侵兒童罪。（資料相片）_
 
-醫生再開 13 星期假 主任質疑有誤
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/bobocover-1024x538.jpeg"></div><p align="center"><em>Image 2</em></p>
 
+<<<<<<< HEAD
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261209_Workplacebullying-06-1024x683.jpeg"></div>
+=======
+「誤信同意」未設限 鄧炳強：11 項不同意情況可應對
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
-娟姐後來變成有時會放病假、有時以輕工模式復工的情況。2023 年 11 月，娟姐放取精神科醫生建議的病假後再傷復工，同時呈交精神科和骨科醫生的醫生紙。中心林主任收到之後，質疑已事隔一年，骨科醫生同時開出 13 星期病假和建議 13 星期避免粗重工作是出錯。人事部其後要求娟姐取得醫院書面解釋，但醫院職員拒絕娟姐要求，她最終決定放棄，在未見到醫生的情況下，要求醫院更改假紙到當日完結，並在次日復工。
+修例的另一重點是建議訂立「同意」（consent）法定定義，列明「同意」的範圍和撤回權利；文件又列出 11 項受害人「無效同意」的情況，包括受害人沒有口述或透過動作給予同意；被敲詐、脅迫、勒索、恐嚇，或害怕自己或他人遭受公開羞辱或名譽損失而屈從；被非法禁錮；正睡眠或不省人事；受酒精或藥物影響等。
 
-考績評語批管理情緒不佳、推卸責任
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/%E7%84%A1%E6%95%88%E5%90%8C%E6%84%8F-965x1024.jpeg"></div><p align="center"><em>Image 3</em></p>
 
+<<<<<<< HEAD
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261209_Workplacebullying-15-1024x683.jpeg"></div>
+=======
+_諮詢文件中列出 11 項受害人無效同意的情況。_
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
-娟姐以為事件告一段落，她 2024 年 2 月收到考積，雖總分仍屬良好，但上司在評語中寫到她管理情緒不佳，又指她將病假紙事件的責任推卸給會方。娟姐形容，當刻感到很辛苦，於是申訴。
+不過有意見關注，過去有不少案件以「誤信同意」，即受害人未有反抗、衣著或以往行為在庭上作抗辯藉口，令被告罪脫；今次修例未為「誤信同意」製訂門檻或會成為隱憂和漏洞。
 
-被上司召見五小時 總監指責多投訴
+鄧炳強指留意到社會各界就此有不同意見，強調修例已列出 11 項受害人被視作不同意的情況，當有關證據存在，受害人便會被視為不同意，「初步覺得呢項修訂應可應對上述情況」，會繼續研究相關議題和意見。有傳媒追問如有性罪行個案的受害人，無法透過言語或動作表示不同意，修例如何應對？鄧炳強重申立法已列出 11 項不同意的情況，「除頭先講，冇用言語表達同意之外，例如一啲誤解性行為目的，例如性交轉運，又仲有10項，睇落覺得呢啲都應對到誤解同意嘅情況」。
 
+<<<<<<< HEAD
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261209_Workplacebullying-19-1024x683.jpeg"></div>
+=======
+有記者問到，當局會否考慮就使用 AI 技術換臉、偽造性影片納入性罪行？ 鄧炳強深偽影像不指涉及性罪行條例，亦可能違反刑事罪行條例中不誠實使用電腦罪或淫褻刊物罪；他又指律政司已設委員會討論 AI 相關罪行，會全方位打擊。
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
-同年 9 月 20 日娟姐再復工。她因為清潔安排的問題，被總監甘先生召見近五小時，雙方又就此前病假紙、考績等事爭吵。根據錄音，娟姐再向甘先生解釋，甘先生最終接受，但用相當強烈的語氣說：「我頭先唔啱！」
+_性暴力倖存者關注組織「We Are X」回應指，不同意列表非詳盡無遺。（資料相片）_
 
-其後話峰一轉，甘先生指責娟姐就中心清潔等小問題多投訴，「如果你唔係咁多投訴，做好晒各樣嘢呢，好開心㗎，我同（中心主任）都會好開心。」
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/BHC_3981-1-e1785839160674-1024x538.jpeg"></div><p align="center"><em>Image 4</em></p>
 
-其後又提及到考績時，甘先生說不是很大件事，娟姐則以強硬語氣指對自己很大件事，因自己有要求。甘先生又回應，要明白别人的看法，「有時候調整下啲諗法，去適應呢個社會囉。」
+關注組織： 應為「誤信同意」辯解設限制條文
 
-拒絕事主離開 稱想講清楚先
+性暴力倖存者關注組織「We Are X」回應指，樂見政府考慮引入「持續性侵犯兒童」罪行，強調有關聯署在兩星期內獲超過 4000 名市民、近 200 名知名人士聯署，得到社會不同界別人士支持。就當局指已列出 11 項不同意情況的列表，組織關注仍未能完全處理被告「在列表情況下」，「以真誠但錯誤相信對方同意」作為抗辯的情況，希望當局參考各地做法和公眾意見作進一步研究，在司法制度中建立客觀及有效評估「性同意」的法律框架。
 
+<<<<<<< HEAD
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261209_Workplacebullying-21-683x1024.jpeg"></div>
+=======
+關注婦女性暴力協會總幹事莊子慧指，假設有事主因酒醉無法反抗，雖屬於建議的不同情列表情況，但被告仍可以「對方無推開自己所以誤信同意」、「飲酒時有講有笑」所以誤會等作藉口開脫。她認為條文「留有後門」，容許被告繼續以「誤信同意」凌駕新修訂建議是極為可惜，不希望保障的好意功虧一簣。協會提議就被告提出「誤信同意」辯解設限制條文，例如若被告未曾以言行確認對方的性同意，便不能提出以「誤信同意」作辯解。
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
-召見接近兩小時時，娟姐提出要清潔房間然後用膳，甘先生拒絕，「我想講清楚啲先，我唔想突然間又咁樣，每一次都突然間傾唔到，傾到最後衰咗又走喇！」娟姐說：「我真係唔知點，嗰一刻係慌到，我唔夠膽去逆佢意，我好驚呀。」
+_莊子慧認為修例建議條文為「誤信同意」留有後門，又指過去採用類似寫法的澳洲新南威爾士州曾有案例，被告指自己「想過事主是否同意」從而脫罪，及後當地要再進一步修例填補漏洞。（資料相片）_
 
-兩度見到總監便恐慌
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/DVS05070-1024x683.jpeg"></div><p align="center"><em>Image 5</em></p>
 
+<<<<<<< HEAD
 <div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261209_Workplacebullying-17-1024x683.jpeg"></div>
 
 去年初完成判傷復工後，娟姐分別在二月和六月兩度見到甘先生便出現恐慌反應，最終分別召救護車到急症室及入院到精神科求診。基督教工業委員會去年初介入後，三方在四月會面。
@@ -417,3 +1374,1454 @@ Promoter 朝八晚六開工，下班時有機管局職員到非禁區範圍，�
 至於第四項議題，即不干預原則在本案是否適用，李義指要聽取陳詞後再決定。另除何啟明、梁國雄及余慧明外，其餘 8 人皆就案件涉實質及嚴重不公提上訴，包括指法律不明確、以政黨立場推論有罪、以傳聞證供裁有罪、無證據下斷言政府必不會接受五大訴求、未考慮被告真誠誤信不違法及相信「35+」不可能等。
 
 標籤：47人案、終審法院、終極上訴許可
+=======
+皇崗口岸下周進行 1000 人測試
+
+另有傳媒問及皇崗口岸演練測試情況、以及何時啟用。鄧炳強指自上月底接收口岸後已開始進行測試，下周（13日）會有較大型、由 1000 人測試交通運作，之後會再進行有 5000 人到 2 萬人不等的演練。他指皇崗口岸以往最高峰時間，一小時有 7700 人，而今次演練在一小時內有 2 萬人，較現時高峰期高一倍有多，相信如能應付此人流，運作會相對暢順。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png"></div><p align="center"><em>Image 6</em></p>
+
+
+---
+### 宏福苑授權票｜業主踢爆無授權　可疑女遭黃碧嬌拉走　記者追查揭疑為工聯會人士　涉事女：交由法律處理
+
+*2026-08-04 11:41*
+
+大埔區議員黃碧嬌，在宏福苑大火獨立委員會的書面證供曾指「假授權票」屬「道聽塗說」，又指曾受前區議員姚鈞豪「嚴密監控」不可能「洗樓」等。姚鈞豪發文回應指，曾有業主發現自己一票竟「被授權」予一名陌生的「林女士」，黃碧嬌當時為該女子「護航」。
+
+《集誌社》取得當日片段，得悉該名稱「獲授權」的「林女士」，是工聯會中人，曾任汽車交通運輸業總工會副會務主任。林當日被質疑冒充業主。記者致電林，她表示，事件交由法律程序處理，不方便回應，其後掛線。
+
+業主踢爆可疑授權票 經過重組
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/wong-1-819x1024.jpg"></div><p align="center"><em>Image 1</em></p>
+
+宏福苑其中一次特別業主大會，於 2021 年 12 月 11 日舉行，業主當日兩次投票，最終否決商討撤換當屆管委會，並決定選聘「鴻毅」為大維修顧問公司。
+
+《集誌社》取得一段開會前影片，片中有姓何的女業主發現，一名她不認識的女子，手持其單位授權票入場，何小姐質問對方：「邊個授權畀你呀？」她質疑對方所持文書真偽。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/WhatsApp-Image-2026-07-19-at-11.16.46-1-1024x683.jpeg"></div><p align="center"><em>Image 2</em></p>
+
+黃碧嬌拉開被質疑女子
+
+這時候，黃碧嬌介入調停時，拉走該聲稱「獲授權」女子，遭在場人士質疑：「報警囉」、「有人偽造文書」、「點解你處理？唔係法團處理㗎咩？」黃碧嬌之後擋在女子前，隔開業主，一度稱「人哋（獲授權女子）係業主點解唔入得嚟啫」，反問圍觀業主「你哋又入咗嚟（會議）嘅」，惹在場人士不滿。
+
+女子：你唔好嘈啦你，唔關你事
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/A2-819x1024.jpg"></div><p align="center"><em>Image 3</em></p>
+
+該女子一度不滿斥：「你唔好嘈啦你，唔關你事」，「喂，你哋咁多人，你哋個個都係19XX（單位）咩，關你乜事呢？」街坊反斥：「𠵱家係個業主話畀我哋聽，關注組，有人冒認佢攞咗票」、「你搞清楚，係你哋唔啱，你搞清楚，阿太平紳士（黃碧嬌）！」
+
+業主何小姐對黃碧嬌說：「我先係業主喎，我先係受害者喎。問題係虛假文書呀大佬，犯法㗎，你明啦。我都冇授權畀佢」。黃碧嬌回應說：「畀個機會佢了解吓，點解會有份嘢」。
+
+黃碧嬌曾稱認識獲授權女子
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/0N5A7619-3-1024x683.jpg"></div><p align="center"><em>Image 4</em></p>
+
+翻查《獨立媒體》當日的報道，黃碧嬌曾聲稱認識獲授權女子，不滿被冒認的真業主何小姐事後指控，黃碧嬌的義工曾要求其母親在授權書上簽名，即使何母表明自己不是業主，對方仍着她簽名。
+
+涉事女子疑曾任工聯會汽總主任
+
+《集誌社》得悉，當日被街坊質疑取了真業主何小姐單位授權票、獲黃碧嬌「護航」的女士姓林，有工聯會背景。她在 2012 至 2015 年，曾是工聯會轄下汽車交通運輸業總工會的副會務主任，也是汽總九龍巴士分會的財政。
+
+大火後，在政府「解說專隊」宣傳影片中，林女士亦以宏志閣業主身份面對鏡頭，表示身邊朋友都很支持出售業權的「特設銷售計劃」，有信心有 75％ 宏志業主願意售業權予政府。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/A3-819x1024.jpg"></div><p align="center"><em>Image 5</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-05-at-15.25.34-1-1024x574.jpeg"></div><p align="center"><em>Image 6</em></p>
+
+稱交法律程序處理不便回應
+
+該名林姓女子，過去曾以工聯會汽車交通運輸業總工會九龍巴士分會副主任的身份受訪。在黃碧嬌公開 Facebook 專頁裡，亦有兩張貌似林女士的照片，其中一張為黃 2023 年 12 月再度獲選為區議員時，二人在廣福邨巴士站的合照。黃碧嬌 2024 年 9 月 5 日 於宏福苑對面巴士站擺街站，協助宏福苑業主填寫大維修資助申請表格，林女士亦在街站現身，與黃碧嬌拍下兩張合照。
+
+翌日宏福苑特別業主大會，黃碧嬌協助收集處理148張授權票，自己獲 24 名業主授權。大會上，出席業主以 56.54％ 票數議決罷免當屆法團管委會，被罷免的鄧國權、法團顧問黃碧嬌及其他嘉賓隨即離場。現場業主經大埔民政事務處協調得以留場繼續會議，當晚選出新一屆管委會成員。另外，黃碧嬌所創辦組織「樂群義工聯盟」，疫情期間上載協助政府派發防疫包的影片，林女士亦在義工之列。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/B-2-1024x473.jpg"></div><p align="center"><em>Image 7</em></p>
+
+記者致電該名有工聯會背景的林姓女子，詢問對方有否閱讀黃碧嬌的書面證供。林表示「我唔回應任何嘢喇」，她又指，事件已交法律程序處理，不方便回應。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/IMG_9336-786x1024.jpg"></div><p align="center"><em>Image 8</em></p>
+
+前宏福區議員被黃點名：轉移焦點
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/%E5%AC%8C%E5%A7%90fb%EF%BC%8D2023%E5%B9%B4%E7%95%B6%E9%81%B8-1024x768.jpeg"></div><p align="center"><em>Image 9</em></p>
+
+前宏福選區區議員姚鈞豪，當日也在場，他接受《集誌社》查詢時表示，不認識該名林女士，但對有業主懷疑「被授權」一事印象深刻，質疑黃碧嬌僅是法團顧問，何以積極介入爭拗？
+
+黃碧嬌在宏福苑獨立委員會的書面證供曾提到，姚鈞豪亦曾列席業主大會，自己「受嚴密監控」，不可能肆意「洗樓」等。他曾猶疑發文回應黃碧嬌證供或變二人的「泥漿摔角」，但因無渠道發聲，決定發文公開所知事實。
+
+他形容被黃碧嬌點名「莫名其妙」，認為有人刻意「想成件事 shift focus （轉移焦點）落其他人，其中一個就係我」，強調各界討論應聚焦於黃的行為。以他所知，黃碧嬌曾在宏福苑特別業主大會前，以派發防疫物資為由上樓接觸街坊，質疑黃的供詞並非事實的全部。
+
+拒絕居民授權 姚鈞豪：避嫌
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/A4-819x1024.jpg"></div><p align="center"><em>Image 10</em></p>
+
+至於黃碧嬌的書面證供表示，收取授權票乃基於區議員身份及與街坊的長期互信，姚鈞豪表示，自己也曾獲宏福苑業主提出授權，但他認為議員應避嫌，不適合代業主出席及投票，每次都提議業主授權街坊、親友，因此出任區議員期兩年間從未接受宏福苑業主授權。
+
+黃碧嬌兩度夥「社區好友」收共 279 張授權票
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-06-at-11.49.25-1-1024x853.jpeg"></div><p align="center"><em>Image 11</em></p>
+
+大埔區議員黃碧嬌，曾任宏福苑法團顧問約十年，她未有出席宏福苑火災聽證會作供，僅兩次提交書面供詞，回應委員會提問。她在第一份證供承認，曾分別在兩次特別業主大會，親身獲約 20 位業主授權，代為出席大會，就罷免管委會委員投不贊成票。
+
+委員會的代表大律師杜淦堃在結案陳詞指出，黃兩次大會分別獲 29 張及 24 張授權票，其後，法團管理人合安管理公司在文件裡發現名為「授權黃碧嬌的單位」的 Excel 檔案，涉及總共 200 多項授權資料。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/04/DVS05106-1024x683.jpeg"></div><p align="center"><em>Image 12</em></p>
+
+不過，大部份票並非授權黃碧嬌。黃碧嬌在第二份書面回應承認，曾就兩次特別業主大會，與義工、當屆法團委員、社區好友收集投權票，分別處理 131 及 148 張投權票。杜淦堃曾表示，沒證據顯示她有參與圍標或反競爭行為，但大維修後多時候會有爭拗，一位社區人士深度加入，可能令爭議更尖銳。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-19-at-17.14.37-6-1024x718.jpeg"></div><p align="center"><em>Image 13</em></p>
+
+集誌社檔案｜黃碧嬌書面供詞 曾提及「 2024 年」會議 懷疑「冒簽」風波
+
+翻查黃碧嬌的書面供詞，曾提及一宗業主投訴授權票懷疑「冒簽」風波，但供詞所寫的日期，為 2024 年 1 月 28 日，跟記者取得片段的 2021 年 12 月 11 日會議，日子有所不同，但情節相近。
+
+根據書面供詞，黃碧嬌指，當日有業主報警，聲稱被「冒簽」，供詞指，江祥發在聽證會作供時也承認，經警方調查，證實該授權票，是由該業主的媽媽親自簽署授權，「清楚證明所謂的『假授權』或『冒簽』，純粹是業主家庭內部溝通不足引起的誤會。」
+
+記者再翻江祥發今年四月在聽證會的作供，他指在 2024 年 1 月 28 日，表決宏業當日，黃碧嬌出現，有一位街坊選票被人取去，涉及取走選票的人，被黃碧嬌拉走，說是「一場誤會，一場誤會」，當時業主報警，警方調查後，「聽返嚟講最終係因為個簽名，冒簽嗰張係佢媽咪簽嘅，所以變咗個業主就最終都冇特別去跟進囉」。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png"></div><p align="center"><em>Image 15</em></p>
+
+
+---
+### 記協換屆｜鄧炳強批記協冇認受性、劣跡斑斑　警告危國安人士：「我一定會釘死你」
+
+*2026-08-07 15:38*
+
+香港記者協會將於明日（8日）舉行換屆選舉，鄧炳強今回應《文匯報》提問時，批評記協無認性和公信力、「劣跡斑斑」，選舉不公布參選人和當選人名單是「黑箱作業」；他又警告任何人如危害國家安全，「我一定會釘死你，後果自負」。記協主席鄭嘉如回應言論指，選舉資訊已向全體會員公佈，由於近年選舉受外界嚴重滋擾恐嚇，無奈決定不向公眾發佈，但每年皆按法例向職工局提交執委名單。
+
+_保安局局長鄧炳強今（7日）再次批評記協。（資料相片）_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/pktang-1024x789.jpeg"></div><p align="center"><em>Image 1</em></p>
+
+保安局局長鄧炳強今會見傳媒，交代性罪行法例修訂諮詢結果。《文匯報》記者提問時，問及記協明日換屆選舉，有「劣跡斑斑」的外媒、「黃媒」記者，當局有何看法。
+
+鄧炳強回應時重申，「記協係一個冇認受性、冇公信力嘅團體」，又指據報參選的全部是外媒、或「所謂自由媒體」或網媒，沒有主流傳媒人士參選，質疑「咁點樣可以叫做香港記者協會呢？」他又批評記協不公布參選人和當選人的名單，質疑是「黑箱作業」沒有認受性。
+
+他繼續批評「記協劣跡斑斑」，指記協在 2019 年「黑暴」時為「暴徒」護航、立場偏頗，成員屢屢犯法； 黎智英案中，記協亦立場偏頗 ，「一直誤導公眾，聲稱黎智英為捍衛新聞自由而身陷囹圄」，但審訊顯示黎智英是勾結外國勢力危害國家安全，法官亦指出與新聞自由無關。
+
+他最後強調，有團體濫用職工會名稱，從事跟職工會無關的行為，當局「一定會依法調查、依法追究」；他又說，「喺度我想警告所有人，無論你係用乜嘢名稱、幌子，想從事危害國家安全、勾結外部勢力或顛覆國家政權嘅話，我可以話畀你聽，我一定會釘死你，後果自負」。
+
+_記協主席鄭嘉如回應鄧炳強言論指，近年執委會選舉受滋擾恐嚇，是無奈不再向公眾發佈選舉資訊。_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-09-at-10.31.07-1-1024x778.jpeg"></div><p align="center"><em>Image 2</em></p>
+
+鄭嘉如：執委會選舉受嚴重滋擾恐嚇
+
+記協目前只有臨時執委會負責舉行換屆選舉，主席鄭嘉如指記協目前無法正式表決回應，以個人身分回應鄧炳強的言論。鄭嘉如指記協是按《職工會條例》、會章要求每年舉行換屆選舉，有關資訊已向全體會員公佈；由於近年包括今屆執委會選舉受外界嚴重滋擾以至恐嚇，無奈決定不再向公眾發佈選舉資訊，但每年皆按法例要求向職工登記局提交執委名單。
+
+她強調香港法例指明，任何人不得僅因其臨時性或季節性從事有關行業，而被拒絕作為職工會會員，記協亦歡迎任何在港工作的新聞工作者參與。鄭嘉如引述政府去年修訂《職工會條例》，容許職工會修改會章後接納非通常在港居住、而從事相關行業人士成為職工會會員，顯示政策是鼓勵來自各地的勞工，透過加入職工會爭取勞工權益。她最後呼籲主流傳媒響應局長的號召，「鼓勵而非阻止」僱員參選。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png"></div><p align="center"><em>Image 3</em></p>
+
+
+---
+### 酷熱立秋｜酷熱天氣警告持續　預計周末「極端酷熱」
+
+*2026-08-07 09:01*
+
+是日（7日）立秋，但本港天氣持續炎熱，酷熱天氣警告生效至今；正午 12 時 50 分，打鼓嶺、上水錄得 34.8 及 34.9 度，元朗公園達 35 度。天文台更預計周末有「極端酷熱」天氣，部分地區氣溫達 37 度或以上。翻查資料，過去 17 年的立秋當日最高氣溫都錄得超過 30 度以上。
+
+今午12時，天文台在多區監察站錄得 31 至 35度，相對濕度百分之60。過去一小時，京士柏錄得平均紫外線指數 9，曝曬程度屬甚高 。截至今午二時，天文台錄得平均氣溫為 32.6 度，多區監察站錄得 31 至 36度，相對濕度百分之60。過去一小時，京士柏錄得平均紫外線指數 9，曝曬程度屬甚高 。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DSC01754-1024x683.jpeg"></div><p align="center"><em>Image 1</em></p>
+
+在啟德、九龍城一帶，不少地盤工人選擇在午飯時間躲到陰涼處，亦有跑友選擇赤膊頂著大太陽奔跑。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/0N5A9310-1024x768.jpeg"></div><p align="center"><em>Image 2</em></p>
+
+據天文台下午二時的數據，啟道跑道公園錄得 34 度。記者今午到啟德體育園一帶觀察，由於附近仍有不少地盤施工，到了午飯時間，在通往主場館的橋底陰涼處，便會出現工人、清潔工、打著赤膊的跑友混雜的情況。
+
+在鄰近地盤擔任釘板工人的曾先生，入行十多年，他說，已對近年極端天氣「習慣咗」。近年新增的「暑熱天氣工作警告」，曾先生說地盤內有溫度、濕度計，管工也會提醒工人多飲水，但多數是工人視乎自己狀態休息。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DSC01836-1-1024x683.jpeg"></div><p align="center"><em>Image 3</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DSC01829-1024x683.jpeg"></div><p align="center"><em>Image 4</em></p>
+
+不進商場 怕騷擾別人
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DSC01815-1024x683.jpeg"></div><p align="center"><em>Image 5</em></p>
+
+在飯後選擇到橋底抖暑，他與其他工友都有身穿近年流行的風扇工作服，「涼爽啲咯 ，如果你冇著真係成身濕晒可以。」曾生續解釋，不進商場的原因是「尷尬」，怕騷擾別人，「咁你坐喺公園呢個範圍就比較冇咁尷尬⋯⋯始終你成身汗咁樣入商場，又好似比較麻煩啲咁樣。」
+
+清潔工三扒兩撥再開工 「好熱都係咁」
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DSC01846-1024x683.jpeg"></div><p align="center"><em>Image 6</em></p>
+
+另一位在橋底解決午飯的食環署外判清潔女工分享指，因應天氣酷熱，公司早在入職時已有派發小風扇，奈何朝早六點半開工，風扇只能以最低強度運作，散熱效果有限下，到中午又要再換電「唯有慢慢開慢慢開」。
+
+暑熱難抵，她每日會自備兩枝大水，如不夠又再備一枝飲品，三扒兩撥過後，女工飲一大啖水又再起行，說是「一嚿煙頭有一粒垃圾，我哋都要執正⋯⋯好熱都係咁，都要你做都無辦法。」
+
+另一位清潔工呂先生則說，今年七月雨水不斷，天氣好轉又再出現酷熱情況，垃圾會滋生「罨味」，雨水又會蒸發上來，高溫加上惡臭，「做得耐咁咪暈暈地。」
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DSC01840-1024x683.jpeg"></div><p align="center"><em>Image 7</em></p>
+
+跑友：適應習慣 極端天氣只會越嚟越多
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DSC01789-1024x683.jpeg"></div><p align="center"><em>Image 8</em></p>
+
+除了戶外工作者，啟德海濱亦是附近跑友勝地。曬得大汗踏細汗的李先生說，體感上今年氣溫比上年更高，甚至一年比一年熱，「中秋節都可以三十幾度」，所以只能慢慢適應、習慣。然而他亦留意到今年夏季雨天較多，「（但）如果出太陽、熱嘅天氣真係熱多咗，但係冇辦法，呢啲極端天氣只會越嚟越多吖嘛。」
+
+李生又透露，每月設 150 至 200 公里的跑步目標，但天時暑熱也會「跑少啲」，是紀律迫使自己出門。「頭先我都早咗停⋯⋯今日諗住跑 15K嘅，我跑到 10K都停咗⋯⋯所以都係唔得我覺得要停，唔好話谷到個人真係中暑暈低，咁就大鑊囉。」
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DSC01800-1024x683.jpeg"></div><p align="center"><em>Image 9</em></p>
+
+天文台在 8 月 5 日早上 6 時 45 分發出酷熱天氣警告，至今早仍然生效。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DSC01865-1024x683.jpeg"></div><p align="center"><em>Image 10</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/0N5A9300-1024x768.jpeg"></div><p align="center"><em>Image 11</em></p>
+
+天文台表示，今日大致天晴。新界部分地區，在下午會極端酷熱，局部地區稍後會有雷暴及驟雨。天文台又指，強颱風白海豚的外圍下沉氣流漸影響中國東南沿岸，白海豚集結沖繩島東北偏北約110公里，預料向西移動，時速約15公里，橫過琉球群島一帶，移入東海。天文台預計，未來兩三日持續極端酷熱，部分地區氣溫達 37 度或以上，局部地區會有驟雨。
+
+立秋是廿四節氣中首個見「秋」字的節氣，象徵秋季的開始，但這個日子與秋涼則未必有關係。天文台資料顯示，自 2009 年起、即過去 17 年的立秋最高氣溫都錄得超過 30 度以上。當中 2015 年立秋當日平均氣溫有 32.4 度、最高氣溫達 36.3 度，仍是有記錄以來最高。而在過去十年間，立秋當日錄得的最低氣溫是去年的 26.8 度。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/0N5A8903-1024x768.jpeg"></div><p align="center"><em>Image 12</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/0N5A8664-1024x683.jpeg"></div><p align="center"><em>Image 13</em></p>
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png"></div><p align="center"><em>Image 14</em></p>
+
+
+---
+### 47 人案｜被捕人之一　社工安德里澄清沒移民：盡我所能為社會做出貢獻
+
+*2026-08-07 11:16*
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png"></div><p align="center"><em>Image 3</em></p>
+
+專業傳承 在地記錄
+
+Search
+
+* 聚焦一周 * 2026-08-07 * 11:16 am * 集誌社記者
+
+分享：
+
+民主派初選 47 人案，除了 45 名罪成被告，有八人涉案被捕但未被起訴，包括涂謹申、鄺俊宇、關尚義、劉凱文、袁偉傑、安德里、李國麟、前嚴李芝融。近日有傳媒報道未被起訴人士已獲發還護照，提到涂謹申已赴英、安德里赴美。安德里今（7日）澄清沒有移民海外，會繼續留港貢獻社會。
+
+47 人案中，除了 45 名罪成被告，有八人涉案被捕但未被起訴，包括前民主黨立法會議員涂謹申、鄺俊宇、律師關尚義、護士劉凱文、前護士訓練學校校長袁偉傑、社工安德里、前立法會議員李國麟、前嚴重弱智人士家長協會主席李芝融。
+
+獲釋的前民主黨立法會議員胡志偉上月赴英與家人團隊， 一度受阻引起廣泛關注 ；日前有傳媒報道多名未被起訴人士，已獲當局發還沒收的護照，點名提到涂謹申赴英與家人團聚、印度裔社工安德里（Jeffrey Andrews）赴美。
+
+_安德里早前在社交平台分享和妻子前往美國，又與當地的家人重逢，形容感覺很不真實，又指自由是上帝賜給個人的最好禮物。（安德里 IG 相片）_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/andrew1-1024x614.jpeg"></div><p align="center"><em>Image 5</em></p>
+
+安德里 今早在社交平台發文 ，澄清沒有像媒體報道所指移民到海外，仍然在重慶大廈擔任社工，「盡我所能為社會做出貢獻」。他指自己在重慶大廈和所服務機構已工作近 17 年，使命始終如一，致力於將香港打造成為在種族、文化和宗教上都具有包容性且充滿活力的國際化都市，「一個我們共同稱之為『家』的地方」。
+
+安德里早前在社交平台分享到美國的相片，指自己闊別六年飛往美國，與姊姊、姊夫和家人團聚，讓他倍感溫暖」，他指已有近五年「無法飛行」（couldn’t fly for nearly 5 years），和家人重逢感覺顯得很不真實（surreal），說「上帝賜給我自由，這是一個人所能領受的最好禮物」。
+
+據了解，涂謹申已取回護照，亦在 7 月份赴英與家人團隊。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261210-YIK_6835-500x262.jpeg"></div><p align="center"><em>Image 7</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_Xmas_CWB-01-1-e1798037882405-500x263.jpeg?v=1798037888"></div><p align="center"><em>Image 8</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/RRR-500x263.jpg"></div><p align="center"><em>Image 9</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-19-1-e1798025295776-500x263.jpeg?v=1798025301"></div><p align="center"><em>Image 10</em></p>
+
+* 47人案
+
+Prev Previous 酷熱立秋｜酷熱天氣警告持續 預計周末「極端酷熱」
+
+Next Save Lily 事件｜父母為男嬰 Danny 申人身保護令 料九月底裁決 Next
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg"></div><p align="center"><em>Image 11</em></p>
+
+一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
+
+* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： [[email protected]](https://thecollectivehk.com/cdn-cgi/l/email-protection) * WhatsApp/Signal 報料：64631619
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png"></div><p align="center"><em>Image 6</em></p>
+
+
+---
+### 宏福苑聽證會｜專家報告展示　殉職消防員何偉豪「黃金戰衣」受嚴重火損
+
+*2026-08-07 01:30*
+
+宏福苑火災後政府及獨立委員會各自委聘專家調查，當局周四晚（6日）上載兩份專家報告。消防員何偉豪在火災中殉職，政府成立的跨部門調查專組報告展示多張何當日身穿的衣物及裝備相片，指何可能曾長時間接觸高溫或燃燒中的物件，導致其俗稱「黃金戰衣」的防護衣、防火頭套及頭盔均遭受嚴重火損。
+
+身上有大面積燒傷 報告指，驗屍報告顯示何偉豪身上有大面積燒傷、氣道及肺部發現煙灰沉積物，顯示何偉豪生前曾有一段時間，在未有配戴呼吸器的情況下，暴露於火焰及濃煙中。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/IMG_9246-904x1024.jpeg"></div><p align="center"><em>Image 1</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/IMG_9247-887x1024.jpeg"></div><p align="center"><em>Image 2</em></p>
+
+「黃金戰衣」燒焦
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/IMG_9240-1024x683.jpeg"></div><p align="center"><em>Image 3</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/IMG_9243-2-678x1024.jpeg"></div><p align="center"><em>Image 4</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/IMG_9236-2-684x1024.jpeg"></div><p align="center"><em>Image 5</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/IMG_9239-2-680x1024.jpeg"></div><p align="center"><em>Image 6</em></p>
+
+報告指出，在宏泰閣 31 樓的窗邊、大堂，分別發現何的左手手套及手鎚、呼吸器、斧頭、氣體探測器。他的消防靴，在宏泰閣地下被發現，從相片所見，靴身有融掉的跡象。此外，從報告的相片可見，何偉豪的「黃金戰衣」，左手的手臂位置嚴重損毀，防火褲的左邊褲腳受損，有燒焦的㾗跡。翻查資料，「黃金戰衣」能抵禦攝氏1093度火燃燒 8 秒。
+
+168 名死者 女性長者佔 42%
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/IMG_9248-826x1024.jpeg"></div><p align="center"><em>Image 7</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/IMG_9233-1024x593.jpeg"></div><p align="center"><em>Image 8</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/IMG_9234-1024x593.jpeg"></div><p align="center"><em>Image 9</em></p>
+
+此外，報告也詳細列出 168 名死者的年齡、性別的分佈，168 名死者當中，近 68% （114人）是 64 歲以上，當中 71 人是女性、43 人是男性。六名死者年齡在 14 歲以下，全部是女性，15 至 24 歲的死者有兩人，全是女性。79 名傷者當中，25 人是吸入性損傷、22 人呼吸困難、3 人燒傷、2人熱衰竭等。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png"></div><p align="center"><em>Image 10</em></p>
+
+
+---
+### 學生會停運｜成立 59 年　嶺南大學學生會解散
+
+*2026-08-07 00:12*
+
+有 59 年歷史的嶺南大學學生會，今晚（6日）宣布早前召開聯席會議，通過解散學生會。解散聲明指，「近年校園內外形勢都出現變化」，平衡各因素下，學生會作出解散的艱難決定。
+
+學生會的 解散聲明 指「近年校園內外形勢都出現變化」，在平衡各種因素下，作出解散的艱難決定。聲明提到學生會自 1967 年成立以來，一直秉持同學間團結互助精神，積極與校方保持聯繫，多年來致力關注社會議題，以不同形式推廣會員對社會的意識與責任感，推動香港社會進步。
+
+聲明最後指「臨別之際，謹盼各位會員銘記同行歲月」，並以嶺南大學校歌的歌詞 —「群邱遠繞，恆為障護，奮前莫畏難。」作結。
+
+_ 嶺大舊有民主牆位置 ，已掛上宣傳校方的橫額。（資料相片）_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/DVS06757-1024x683.jpeg"></div><p align="center"><em>Image 1</em></p>
+
+翻查資料，嶺南大學學生會的幹事會在 2022 年起斷莊兩年； 直至 2024 年，候選內閣「昶」當選 。不過，到 2025 年 4 月，嶺大向全體學生發電郵指， 日後學生社團需經學生事務處註冊 ，並須簽署《學生領袖約章》，始能得到校方指導、資金支援、資源使用權等；「昶」當時表示對校方單方面停止協商條文做法感錯愕。
+
+_2024 年，《集誌社》曾報道嶺大學生會幹事會在兩年斷莊後，候選內閣「昶」當選。（資料相片）_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2024/11/CC26130-1024x683.jpeg"></div><p align="center"><em>Image 2</em></p>
+
+同年 6 月，嶺大學生會四現任及前任幹事， 被指涉嫌盜竊及串謀盜竊被警方拘捕 。一個月後，嶺大發聲明與學生會「割蓆」，指學生會是根據《社團條例》註冊的外部組織，未獲授權於校內進行任何活動，亦不獲校方提供任何贊助、場地或設施。
+
+到 8 月的開學禮期間 ，有學生會成員在大學門外派發迎新刊物期間被警員截查，刊物亦被校園保安沒收。學生會又指原定 8 月尾舉行的迎新營，因場地方「不可抗力因素」無法按計劃舉行；其後，有幹事會成員先後辭任。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png"></div><p align="center"><em>Image 3</em></p>
+
+
+---
+### 食環新雨裝｜資助 $88 萬元研發　承辦商須付「非獨家專利費」使用技術
+
+*2026-08-06 20:46*
+
+《集誌社》早前報道由食環署與香港紡織及成衣研發中心研發新雨裝，自 2025 年 8 月起在旺角、大埔、葵青、荃灣及離島區採用，但 前線清潔工批評新雨裝「又焗又滲水」 ，食環署至今未回覆生產或研發新雨裝所涉公帑。翻查資料，項目由創科署轄下創科基金撥款，由食環署贊助約 88 萬元研發。至於新雨裝是由甚麼機構或單位生產，署方及中心仍未回覆，不過當局提交立法會的文件，曾提及中心是「以可負責的非獨家專利費用」，讓中標承辦商使用技術。
+
+上周在紅色和黃色暴雨警告下，記者到其中已採用新雨裝的三區觀察，發現大部分前線工友未有著新雨裝開工，有清潔工指新雨褸「又焗又漏水」，下雨時穿著「唔駛五分鐘都濕晒」，亦有穿著新雨裝的工友，打底衫濕透。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/CW_1608-1024x687.jpeg"></div><p align="center"><em>Image 1</em></p>
+
+記者當時已向食環署查詢，研發新雨裝是否涉及任何公帑？中標承辦商如何提供新雨裝？是否須向食環署或香港紡織及成衣研發中心付款等？食環署回覆時未有回應，記者追問後暫時仍未有回覆。
+
+_食環署贊助約 88 萬研發「多功能制服」，項目為期兩年，在 2022 年 3 月至 2024 年 4 月進行，直至去年 8 月陸續在五區採用。（資料相片）_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/newcloth-2-1024x455.jpeg"></div><p align="center"><em>Image 2</em></p>
+
+創科基金資助 食環署贊助約 88 萬研發
+
+翻查香港紡織及成衣研發中心網站，該項目是為食環署研發「多功能制服」，提及是基於設計高性能運動服的技術及參數，研發「多功能制服」，以「具優良防水、透氣及耐久的布料製作」，製作「具能見度、防雨及透氣的制服」。項目由創新科技署管理的創新及科技基金、轄下的「公營機構試用計劃」資助，涉款 88 萬 900 元，為期兩年，由 2022 年 3 月開始至 2024 年 3 月，負責人是香港紡織及成衣研發中心項目發展總監姚磊。
+
+創科基金下的公營機構試用計劃，由創科署審批撥款，以資助製作原型或樣板，在公營機構試用，以促進和推動研發成果商品化。一般而言，資助款項不會超過原有研發項目的總金額。《集誌社》本周一向香港紡織及成衣研發中心查詢，包括 88 萬資助具體包括甚麼成本？新雨裝是由中心、中標承辦商抑或第三方負責生產或製造？仍候回覆。
+
+_被指滲水的新雨裝究竟由哪些機構生產或製造？食環署及研發中心暫未回覆，不過當局文件曾指中心會收取「非獨家專利費用」讓承辦商使用技術。（資料相片）_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/CW_1723-1024x683.jpeg"></div><p align="center"><em>Image 3</em></p>
+
+研發中心收「非獨家專利費」轉移技術予承辦商
+
+香港紡織及成衣研發中心是創新科技署轄下的研究中心，是政府五所研發中心之一，由創科署在 2006 年撥款成立，由理工大學承辦。政府去年 9 月曾向立法會工商及創新科技事務委員會， 提交五所中心的年度進度報告 。
+
+其中，在香港紡織及成衣研發中心的 2024/25 年度「詳細亮點成果」部分，提及中心與食環署為清潔工設計雨衣及工鞋，指食環署已陸續在招標合約加入新條款，要求承辦商為前線提供新款雨衣及工鞋，並於三至五年內覆蓋所有新生效合約。報告提到「中心以非獨家專利授權方式」將相關技術轉移予中標承辦商，而由於生產旨在惠受前線清潔工，中心「以可負責的非獨家專利費用」，讓中標承辦商使用該技術。
+
+《文匯報》2025 年 4 月的報道 ，訪問食環署助理署長（行動）潘炳揚及高級衞生督察，提及與紡織及成衣研發中心研發新雨衣及工鞋，指署方於 2023 年中展開試穿，又邀請 150 名前線工友分別試用新工鞋和雨衣半年，當中超過八成工友表示滿意，報道又提到「整套新裝備成本預計每名員工 600元至 800 元」。
+
+相關報道： 清潔工權益｜新雨裝滲水 外判工友批「又焗又滲水、唔駛五分鐘濕晒」 食環：持續優化
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png"></div><p align="center"><em>Image 4</em></p>
+
+
+---
+### Robot Challenge Screen
+
+*2026-08-06 06:14*
+
+Checking the site connection security
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcaptcha.mysitearea.com%2Floader.svg&q=75"></div><p align="center"><em>Image 1: CDN icon</em></p>
+
+
+---
+### 蘋果停刊｜審查逾五年　財政司指示終止調查
+
+*2026-08-05 21:58｜更新：2026-08-06 09:08｜集誌社記者*
+
+2021年 6 月，警方國安處拘捕五名前《蘋果》高層，凍結三間蘋果相關公司財產，之後《蘋果》停刊；同年 7 月，財政司司長陳茂波引用《公司條例》，委任資深會計師陳錦榮為審查員，調查壹傳媒的事務。審查逾五年， 當局今公布 已無需要繼續調查壹傳媒，已指示審查員終止調查。
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260806063753im_/https:/thecollectivehk.com/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-23-at-13.38.10-5.jpeg?w=800&quality=75"></div>
+
+當局在 2021 年委任審查員調查壹傳媒事務，審查逾五年，今公布終止調查。（資料相片）
+
+當局在 2021 年引用條例調查壹傳媒，是自 1999 年以來，財政司司再次引用條例委任審查員，調查本港企業。調查事項包括壹傳媒事務曾否不公平地損害成員利益、意圖欺詐公司債權人；高層有否按其個人利益處理公司事務，而招致公眾股東損失；管治是否健康等等。 陳錦榮原須在六個月內向財政司司長提交調查報告，但其任期之後一直被延長。
+
+事隔五年多，政府今日宣布，財政司司長根據《公司條例》第 845 條，指示審查員終止調查壹傳媒的事務，審查員任期已於 7 月 27 日屆滿。政府發言人指，財政司司長留意到壹傳媒已於 2021 年 12 月 15 日被法院頒令清盤、正在進行中，公司上市地位已被取消，壹傳媒前高層已被裁定危害國安罪名成立處以監禁，以及三間公司已從公司登記冊被剔除。財政司司長認為已沒有需要繼續對壹傳媒的事務進行調查，因此指示審查員終止有關調查。
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260806063753im_/https:/thecollectivehk.com/wp-content/uploads/2026/06/DJI_20260620164652_0370_D_2.jpeg?w=800&quality=75"></div>
+
+當局指考慮到壹傳媒已正清盤、上市地位已被取消，前高層被裁定危害國安罪名成立處以監禁，以及三間公司已從公司登記冊被剔除，認為已沒有要需要繼續調查壹傳媒事務。
+
+陳茂波表示香港公司普遍恪守良好的公司管治標準，「壹傳媒的管治及財政問題，以及其高層管理人員利用公司進行不法行為純屬個別事件」，當局會確保香港持續奉行良好企業文化及公司管治標準，維持高質素、公平及有效的市場，致力維護香港國際金融和商業中心地位。
+
+《蘋果日報》在五年前的 6 月 23 日宣布在翌日發刊最後一份報章後停運。停刊五年後，創辦人黎智英及一眾《蘋果》高層「串謀勾結外國勢力」等罪成，黎被重判 20 年、前總編輯羅偉光、前執行總編輯林文宗、前英文版執行總編輯馮偉光被判囚 10 年；前主筆楊清奇被判囚 7 年 3 個月；前副社長陳沛敏被判囚 7 年；前社長張劍虹被判囚 6 年 9 個月。
+
+今年 3 月 24 日，港府命令列《蘋果日報》 3 間公司為「受禁組織」；又於 4 月申請充公黎智英逾 1.27 億元「罪行相關財產」，包括他名下銀行戶口及相關公司資產、其助手 Mark Simon 及兒子持有的公司股權，以及就欺詐案和勾結外國勢力案各付的 500 萬元保釋金、及欺詐案獲准退還的 200 萬元罰款。
+
+相關報道： 蘋果停刊五年｜壹傳媒大樓外 「沉冤待雪」墓碑被清走 工人架起金屬支架疑似築圍網 蘋果停刊五年｜香港新聞自由有何變化？ 排名倒退 記者遭滋擾恐嚇查稅 外媒遭國安公署約談
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260806063753im_/https:/thecollectivehk.com/wp-content/uploads/2023/08/Payme.png?w=800&quality=75"></div>
+
+標籤：終止審查、蘋果停刊
+
+
+---
+### Fun Coffee 騙局｜四招利誘墮騙局　苦主：老總話益我哋、賺硬　議員接 50 人求助籲警凍結資產
+
+*2026-08-05 18:05*
+
+聲稱總部設於越南的「Fun Coffee」涉以投資咖啡生意之名，設虛擬貨幣投資騙局，警方昨拘捕六人，涉款達 9400 萬元。多名苦主今（5日）在記者會稱，最初只是在友人介紹下拍片賺取數百元，之後被人遊說投資「做任務」。有苦主稱最初曾懷疑會否受騙，但該公司多次舉辦活動，包括到新加坡「交流」、讓「會員」免費參加的馬拉松等，誤信對方已上市並投入龐大資金，故逐步放下戒心。立法會議員吳傑莊稱接獲約 50 名苦主求助，望執法機構盡快採取行動凍結有關資產。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260805-YIK_0920-1024x694.jpeg"></div><p align="center"><em>Image 1</em></p>
+
+_警方昨就 Fun Coffee 騙案拘六人，稱接獲約 225 宗報案，涉款約 9400 萬元。一眾苦主今召開記者會。_
+
+多名苦主今（5日）在立法會議員吳傑莊安排下見記者，他們表示最初都是由朋友介紹工作，只要拍攝數分鐘影片便可賺取 400 元。之後便有人步步遊說他們下載手機應用程式，存入穩定幣 USDT 「做任務」便可獲取高額回報；又設「上下線」機制，介紹別人成為「會員」可獲得獎勵。
+
+_Fun Coffee 手機應用程式內設多種投資產品，顯示存放資金時間越長回報越高，且每名用戶都設「限額」。其中一個名為「智能咖啡飲品配送機器人」的產品，應用程式顯示總利率為 296.4%。有苦主解釋，若用戶存入 16 萬元， 390 天後可以取回逾 47.4 萬元，另外還有近 15 萬元的「等級額外收益」。_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/IMG_1733-1024x682.jpeg"></div><p align="center"><em>Image 2</em></p>
+
+人搭人「團隊」達 700 人 苦主：老總話益我哋、賺硬
+
+在上、下線「人搭人」機制下，苦主 A 小姐自稱「團隊」多達 700 人，但她直言本身不懂投資、亦不認為 Fun Coffee 是投資項目。她引述公司「老總」對她稱，公司有意在三年內上市，亦已經接獲很多訂單，「老總話錢公司大把，不過發展品牌要多啲人認識，所以我女第一批人就好有福，所以呢啲任務係益我哋、賺硬。」她信以為真，更會和別人「夾錢」購買任務項目，最初亦有收益，但最終團隊中有 50 人成為無法提款的苦主，料合共損失 1400 萬元。
+
+A 小姐的「下線」 Sandy 則預計損失約 90 萬元。她稱公司每兩三個月會舉行活動，包括晚宴、交流會、馬拉松等。她指今年四月在遊說下投資了 60 多萬，獲得參加新加坡「高峰交流會」的機會。Sandy 指，當時對方聲稱該 60 多萬存放七個月後，可取回 140 萬利潤，回港後亦不停「開會」，有人更聲稱會往內地拓展市場。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260805-YIK_0900-1024x720.jpeg"></div><p align="center"><em>Image 3</em></p>
+
+_A 小姐（前排白帽）直言不懂投資，在上下線機制下，其團隊有 700 多人，有 50 人未能取回「投資」；其下線 Sandy (後排粉紅帽）便損失約 90 萬元。_
+
+被說「投資咖啡」如銀行定期 苦主貸款加碼
+
+黃先生亦在朋友介紹下完成拍片任務，數個月後下載手機應用程式開始「投資咖啡」，對方表示「好似銀行定期咁，到期就穩陣攞返本金同利息」。他最初亦順利賺取回報，於是逐步加大「投資」銀碼，最終將自己積蓄 40 多萬元全數投入；黃之後更在一名自稱公司高層的「張總」致電遊說後，兩次貸款共 19 萬元加大「投資」。但上月他的投資到期後，提款通道便顯示為關閉，約 60 萬元無法取回。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260805-YIK_0964-1024x719.jpeg"></div><p align="center"><em>Image 4</em></p>
+
+_黃先生由最初拍片，到「投資咖啡」以為到期能取回本金和利息，最後更貸款加碼，終未能取回約 60 萬元。_
+
+有不願具名的苦主稱最初曾懷疑是否墮入騙局，但指公司多次舉辦活動，包括讓會員免費參加的馬拉松，「好多人話如果佢想呃錢，搞一場馬拉松都幾百萬啦。」「（朋友說）如果公司呃你，幾時賺得返呢啲錢？」於是放下戒心。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260805-YIK_0841-1024x708.jpeg"></div><p align="center"><em>Image 5</em></p>
+
+_Fun Coffee 位於九龍灣的辦公室未有開門，門外貼有欠付租金及管理費的通知書_。
+
+議員吳傑莊籲盡快凍結相關資產
+
+證監會上月在網站發警示，將 Fun Coffee 專案列為可疑投資產品後，多人無法提款、各「老總」亦無法聯絡。香港警察昨與澳門司警採聯合行動，香港警方稱接獲約 225 宗報案，涉款約 9400 萬元，拘捕六人已獲准保釋；澳門司警則拘捕兩人，涉及 9 宗案件約 360 萬澳門元。
+
+立法會議員吳傑莊建議當局盡快採取行動凍結有關資產；又建議改善機制，當執法機構發現平台出現可疑交易時，可在發出警示的同時凍結加密貨幣資產，以增加苦主追回騙款機會，免讓騙徒及時捲走款項潛逃。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260805-YIK_0939-1024x760.jpeg"></div><p align="center"><em>Image 6</em></p>
+
+_立法會議員吳傑莊建議當局改善機制，當執法機構發現平台出現可疑交易時，可在發出警示的同時凍結加密貨幣資產。_
+
+藝人阮兆祥被指曾於去年 12 月，為一個 Fun Coffee 馬拉松活動任主持，他昨（4日）在社交平台回應指，活動性質是「一個品牌的員工馬拉松比賽」，主持稿件無涉及該公司的產品介紹及促銷，完成當日工作後沒有再與品牌合作及聯絡。警方昨指，調查期間會聯絡受害人及相關人士，以確定騙案的主腦及扮演的角色。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260805-YIK_0846-1024x724.jpeg"></div><p align="center"><em>Image 7</em></p>
+
+_Fun Coffee 被指利用舉辦大型和免費活動，增加「員工」和「投資者」信心。_
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png"></div><p align="center"><em>Image 8</em></p>
+
+
+---
+### Save Lily 事件｜父母申 Danny 人身保護令　高院 8.7 聆訊
+
+*2026-08-05 17:01*
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png"></div><p align="center"><em>Image 3</em></p>
+
+專業傳承 在地記錄
+
+Search
+
+* 聚焦一周 * 2026-08-05 * 5:01 pm * 集誌社記者
+
+分享：
+
+「Save Lily」事件的父母上周（7 月 31 日） 向法庭入稟申請人身保護令 ，要求「釋放」正由收容所照顧的男嬰 Danny。司法機構網站顯示，高等法院將於本周五（7日）處理有關申請，負責法官為歐陽桂如，預料需時 60 分鐘。Danny 的父母指男嬰遭不人道對待，社署在法庭未授權下「非法採取」最嚴苛措施，要求法院盡快處理社署非法行為。
+
+_男嬰 Danny 的父母上周向法院申請人身保護令，指 Danny 「受虐」。（資料相片）_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/CW_1249-1024x773.jpeg"></div><p align="center"><em>Image 5</em></p>
+
+早前在家誕下 Danny、 並因拒絕驗 DNA 而被捕 的 Danny 父親曾偉邦及母親關佩仙，上周向法庭入稟申請人身保護令，要求「釋放」正由收容所照顧的男嬰 Danny。父親曾偉邦當日指，兒子在社署照顧下健康情況每況愈下，又未能恆常飲母乳、患濕疹後自己要求為其搽橄欖油亦被拒等，認為 Danny 「受虐」。
+
+高等法院將於本周五（7日），由法官歐陽桂如處理有關申請，預料需時 60 分鐘。兩人今日指昨日透過電郵邀請社署會面，希望在開庭前盡最大努力，爭取為 Danny 安排合理待遇。就今年 6 月 26 日，法庭向 Danny 頒布三年保護令，二人指當日的命令旨在將 Danny 付託予保良局照顧及接受法庭監管 36 個月，命令要求社署協助安排適當住宿、醫療及探視，但並未授權社署從父母手中將 Danny 分離及下達接觸禁令。
+
+二人重申，如社署認為要將 Danny 「羈留」於保良局及限制父母接觸，應向法庭提供證據，證明其接觸對 Danny 造成傷害及必須將 Danny 分離。二人重申申請人身保護令、而非就法院命令上訴，是因 Danny 遭「不人道對待」，以及社署在法庭未授權下，「採取最嚴苛的措施」對待家庭，故要求法院盡快處理社署非法行為。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261210-YIK_6835-500x262.jpeg"></div><p align="center"><em>Image 7</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_Xmas_CWB-01-1-e1798037882405-500x263.jpeg?v=1798037888"></div><p align="center"><em>Image 8</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/RRR-500x263.jpg"></div><p align="center"><em>Image 9</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-19-1-e1798025295776-500x263.jpeg?v=1798025301"></div><p align="center"><em>Image 10</em></p>
+
+Prev Previous 華富邨重建｜58 年銀都冰室結業後 招牌已拆 街坊懷念「心靈避風港」
+
+Next Fun Coffee 騙局｜四招利誘墮騙局 苦主：老總話益我哋、賺硬 議員接 50 人求助籲警凍結資產 Next
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg"></div><p align="center"><em>Image 11</em></p>
+
+一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
+
+* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png"></div><p align="center"><em>Image 6</em></p>
+
+
+---
+### Robot Challenge Screen
+
+*2026-08-05 07:57*
+
+Checking the site connection security
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcaptcha.mysitearea.com%2Floader.svg&q=75"></div><p align="center"><em>Image 1: CDN icon</em></p>
+
+
+---
+### 華富邨重建｜58 年銀都冰室結業後　招牌已拆　街坊懷念「心靈避風港」
+
+*2026-08-05 12:13*
+
+華富邨預計 2031 年前清空，不少邨內老店近年陸續結業。其中華安樓及華樂樓最先將於明年七月底前清空，華安樓受影響的 23 個商戶，只餘約三分一仍在經營，有多少會遷到新屋邨屬未知之數。而座落華光樓 58 年的銀都冰室，上月底亦悄然宣布光榮結業，招牌昨日（4日）拆走。
+
+有相熟顧客坦言不捨，指與老闆及員工已成朋友，但「做人嘅嘢係有聚有散㗎喇，咁我哋都算好啦，聚咗咁多年」。有邨民得知銀都結業，心情難受、晚上失眠，不捨這裏的 comfort food，懷念這個在自己情緒不穩時，能感到安全、安穩的地方。
+
+_擁有 58 年歷史的銀都冰室，日前於店舖張貼「光榮結業」告示。店舖近日陸續執拾、清空，門口的招牌及雲石板已遭拆除。_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260804SilverCafe-01-1024x683.jpeg"></div><p align="center"><em>Image 1</em></p>
+
+擁有 58 年歷史的銀都冰室，日前於店舖張貼「光榮結業」告示，指 58 年風雨同路，感激多年厚愛，對未能提早道別，萬分抱歉，萬般不捨。店舖近日陸續執拾、清空，門口的招牌及雲石板已遭拆除。連日來，不少熟客及街坊經過店舖，與老闆娘及一眾員工寒喧道別、合照留念。
+
+_不少熟客及街坊經過店舖，與老闆娘及一眾員工寒喧道別。_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260803SilverCafe-05-1024x683.jpeg"></div><p align="center"><em>Image 2</em></p>
+
+八旬初代居民：係朋友、唔係人客
+
+現年 80 歲的馮婆婆，甫看見老闆即熱情地打招呼、談笑。馮婆婆自華富邨落成便入伙，一住便是近 60 年。看着銀都冰室由第一代的阮氏夫婦，傳到第二代的女兒打理，如今光榮結業，「我梗係唔捨得啦，我落嚟鬼咁開心哈哈哈，幾十年睇住佢大、睇住佢讀書、睇住佢結婚。」
+
+見伙記較忙 會幫忙執拾
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260803SilverCafe-01-1024x683.jpeg"></div><p align="center"><em>Image 3</em></p>
+
+以往偶爾光顧，至近年退休後，幾乎每天早上都來「開餐」，與一眾伙記和老闆變得熟絡，每朝看看報紙雜誌、用用手機，傾吓偈，笑一輪就走，「食到大家好似好朋友咁，入去又嘻嘻哈哈，總之係 friend 嗰隻，唔係人客嗰隻」。有時見伙記較忙，她用餐完畢後就主動幫忙執拾碗碟、抹抹枱，「咁有人嚟咪有枱坐囉」；員工用膳時，她也不介意同坐，對方知她不挑食，還慷慨贈她員工的伙食和淨餸。
+
+「做人嘅嘢係有聚有散」
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260804SilverCafe-07-1024x683.jpeg"></div><p align="center"><em>Image 4</em></p>
+
+面對離別，馮婆婆說最不捨是這份友情，但她也明白，老闆有休息的一天，重建也是無法停止的巨輪，「自己畀自己唔好咁傷心，做人嘅嘢係有聚有散㗎喇，咁我哋都算好啦，聚咗咁多年」。
+
+馮婆婆的單位向海，她坦言喜歡這個家，「如果唔好我又唔住咁耐啦，我搬入嚟住到佢拆啦」，「不過我個人睇得好化嘅，既然係咁，唔通你𨂽地？人哋個政策要咁做吖嘛，啲樓係唔係好穩陣吖嘛」。馮婆婆的單位預計 2030 年後才遷出，她笑言自己年紀這麼大，「到時先算啦⋯（回遷屋邨）起極都係咁，你起好我都唔知睇唔睇到」。
+
+_26 歲的阿程自出生起已居於華富邨，他自言很喜歡茶餐廳和冰室。阿程說，茶餐廳有很多他的「comfort food」。（受訪者阿程提供）_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/000023950032-722x1024.jpeg"></div><p align="center"><em>Image 5</em></p>
+
+華富邨長大青年：失去了一個習慣
+
+26 歲的阿程自出生起已居於華富邨，他自言很喜歡茶餐廳和冰室，不時光顧邨內的華富冰室和銀都冰室。8 月 1 日凌晨得知銀都結業，他心情難受、晚上亦失眠，坦言失去了一個令自己安穩的地方。這裡滿載阿程的回憶，像是十多年前開始，他不時與一個巴士司機朋友在此吃飯，但對方現已離世；去年他也帶過日本朋友到店，朋友驚嘆這種老店竟有不同年齡層的人光顧，亦大讚店內的紅豆冰，可惜未能再訪，銀都已結業。
+
+_ （受訪者阿程提供） _
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/aviphot200-pearlii-1187_48Bit_g2p0011-1024x682.jpeg"></div><p align="center"><em>Image 6</em></p>
+
+阿程說，茶餐廳有很多他的「comfort food」，像是多士、奶茶，而冰室內，由進店後選座位、到侍應遞上茶水、他再選餐，通通都是他情緒不穩時，讓他感到安全、安穩的地方，「佢哋可以用某一種方式令到你覺得被 take care」。他尤喜歡坐在銀都冰室窗邊，不被催趕，望着對面華富商場的平台和藍天，「咁樣望住呢個情景已經好幸福」。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/IMG_4713-2-1024x768.jpeg"></div><p align="center"><em>Image 7</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/IMG_4714-2-1024x768.jpeg"></div><p align="center"><em>Image 8</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/IMG_4721-2-1024x576.jpeg"></div><p align="center"><em>Image 9</em></p>
+
+失去銀都冰室，阿程說是失去了一種習慣、一個最後基地，「當佢哋（傳統冰室）逐一消失嘅時候，我仲可以去邊度？⋯我真係唔知我可以去邊」。隨華富重建，老店陸續離場是可預見的事，阿程形容是一種很無奈的接受，「唔通我真係話唔捨得呢個地方就會唔拆咩？唔會㗎嘛」。但他覺得，人是自由的，既然不想忘記，「你有你嘅方法，你可以選擇記住佢。」
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260803SilverCafe-20-1024x683.jpeg"></div><p align="center"><em>Image 10</em></p>
+
+華安樓商戶僅約三分一仍經營
+
+至於第一期重建分兩部分，第 1a 期的華安樓及華樂樓，住戶今個月揀樓，料 10 至 11 月開始入伙華景街單位，明年 7 月底前全部要遷走。第 1b 期的華昌、華泰、華建樓，接收屋邨華樂徑及華富北邨則預計分別 2028 及 2030 年入伙，目標 2031 年 3 月清空。
+
+作為首批受影響樓宇，華安樓的地舖大部分已落閘結業，只餘約三分一仍在經營，包括「麗華髮廊」、「華昌士多」、「金冠零食」、「百達洗衣」、「鑑記車仔麵」，均是有多年歷史的老店，料暫繼續經營至須遷出為止。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260804SilverCafe-23-1024x683.jpeg"></div><p align="center"><em>Image 11</em></p>
+
+至於會否遷到新的接收屋邨繼續經營，部分店舖稱仍在考慮。金冠零食員工表示，如房署能安排舖位，應希望繼續經營；華昌士多的七旬老闆陳先生，則憂日後要遷入商場，租金昂貴、人流減少，生意難做，料有逾 40 年歷史的士多隨華安樓拆卸結束，「退休，唔做喇」。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260804SilverCafe-27-1024x683.jpeg"></div><p align="center"><em>Image 12</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/20260804SilverCafe-28-1024x683.jpeg"></div><p align="center"><em>Image 13</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png"></div><p align="center"><em>Image 14</em></p>
+
+
+---
+### 影像紀錄｜宏福苑火災　一家七人只剩三人
+
+*2026-07-05 13:41*
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png"></div><p align="center"><em>Image 1</em></p>
+
+專業傳承 在地記錄
+
+Search
+
+* 影像 * 2026-07-05 * 1:41 pm * 集誌社記者
+
+分享：
+
+宏福苑大火，帶走宏泰閣李家的媽媽、哥哥、姪女欣欣，還有家傭的性命。原本一家七人的李家，只剩下爸爸、弟弟以及大嫂。「每逢假日，看到別人開心，我們就先躲起來一段時間，看看躲到什麼時候 」弟弟李俊豪（Jack）表示。事發逾半年，Jack 稱仍然未放下，這段痛苦「一直在腦袋裡，走不掉的」。
+
+兩次上樓，三人重臨大火現場，屋內仍定格當日的畫面，欣欣在桌面上吃剩的麵、已變酸的奶、玩具，哥哥的手機等等。談到上樓，大嫂 Ali（化名）自不然自身代入當時家人面對的情景，「讓自己去感受一下當時他們的過程，可能是一個過程和儀式，讓自己過渡。」
+
+相關報道：
+
+宏福苑火災半年｜一戶七人四命喪 活着三口 為亡者發聲
+
+宏福苑火災半年｜丈夫、歲半女兒欣欣殞命後 她以家人之名走下去
+
+宏福苑火災｜遺屬採訪手記「記錄本身，就已經是意義」
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_Xmas_CWB-01-1-e1798037882405-500x263.jpeg?v=1798037888"></div><p align="center"><em>Image 4</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/RRR-500x263.jpg"></div><p align="center"><em>Image 5</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-19-1-e1798025295776-500x263.jpeg?v=1798025301"></div><p align="center"><em>Image 6</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-09-09-at-15.50.24-e1798024478261-500x263.jpeg"></div><p align="center"><em>Image 7</em></p>
+
+深入瞭解
+
+香港旅遊指南
+
+香港新聞訂閱
+
+台灣選舉分析
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg"></div><p align="center"><em>Image 8</em></p>
+
+一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
+
+* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png"></div><p align="center"><em>Image 3</em></p>
+
+
+---
+### 世界盃 2026 ｜球迷蓮香樓飲早茶睇波　點心足球　氣氛如何？
+
+*2026-07-13 15:14*
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png"></div><p align="center"><em>Image 1</em></p>
+
+專業傳承 在地記錄
+
+Search
+
+* 影像 * 2026-07-13 * 3:14 pm * 集誌社記者
+
+分享：
+
+世界盃 2026 周日（12日）5 時進行八強賽事，香港時間早上五時，由英格蘭對挪威。賽事戲碼足夠矚目，有球迷相約三五知己，於凌晨三時半，已來到上環蓮香樓，率先入座等睇波。在轉播區，蒸籠熱煙盤繞屏幕前，球迷會為愛隊每次攻勢吶喊助威，也為每次進球歡呼。飲茶睇波睇到加時，最終英格蘭以 2:1 殺入四強。在一盅兩件、濃茶、啤酒交錯的氣氛下睇波，球迷感受如何？
+
+蓮香樓設計及市場推廣部總監王智賢指，負責人頂手蓮香樓品牌前，曾經營酒吧、夜店生意，過去亦會買入賽事轉播權響應，接手後有意做更多大眾化活動，因此買入賽事轉播權。惟據他了解，今年行內有不少酒吧，因為球賽時間難遷就，而未有買入轉播權。
+
+此外，值得留意是，酒樓的二樓有大螢幕，不過，酒樓一樓的電視螢幕，約 70 吋，，就明顯相對較細。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-07-1-e1798014206535-500x263.jpeg?v=1798014211"></div><p align="center"><em>Image 3</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20250422-YIK_7736-e1798009555195-500x263.jpeg?v=1798009566"></div><p align="center"><em>Image 4</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/COVER-1-500x263.jpeg"></div><p align="center"><em>Image 5</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/20261027-YIK_3455-1-e1793105055762-500x263.jpeg?v=1793105064"></div><p align="center"><em>Image 6</em></p>
+
+Prev Previous 酷熱天氣｜酷熱天氣警告生效 天文台：評估傍晚至周二早上或發一號戒備信號
+
+Next WriteHouse 聲演｜冼麗婷｜King Sir的戲劇課（下） 漫悲劇《風流劍客》：在黑暗角落期許光明 Next
+
+深入瞭解
+
+香港旅遊指南
+
+香港新聞訂閱
+
+台灣選舉分析
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg"></div><p align="center"><em>Image 7</em></p>
+
+一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
+
+* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
+
+
+---
+### 影像紀錄｜721 七年
+
+*2026-08-04 20:20*
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png"></div><p align="center"><em>Image 2</em></p>
+
+專業傳承 在地記錄
+
+Search
+
+* 影像 * 2026-08-04 * 8:20 pm * 集誌社記者
+
+分享：
+
+721 元朗襲擊事件七年，下午三、四時起，港鐵元朗站、地下通道有多名疑似便衣警員駐守。多名市民到元朗站、以不同形式紀念 721，有男士穿著「香港」「未完・待續」黑衣、「Uncovering the Truth」黑色上衣，有市民袋上白色滿天星紀念當日傷者；市民趙女士批評警員，指「冇 2019 嘅 721，就唔會有今日」，又展示七年前兩名軍裝警在出口掉頭走的相片；23 條被捕者之一李盈姿，攜同西瓜和懷疑是當日施襲者相片到場被截查，被搜出「搜乜撚嘢」文件夾；女長毛雷玉蓮則在身上貼上皺紋膠紙，指「721 嘅重傷令我依家立即重傷」。多人被警方截查後放行。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-07-1-e1798014206535-500x263.jpeg?v=1798014211"></div><p align="center"><em>Image 5</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20250422-YIK_7736-e1798009555195-500x263.jpeg?v=1798009566"></div><p align="center"><em>Image 6</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/COVER-1-500x263.jpeg"></div><p align="center"><em>Image 7</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/20261027-YIK_3455-1-e1793105055762-500x263.jpeg?v=1793105064"></div><p align="center"><em>Image 8</em></p>
+
+Prev Previous 47人案｜11 名被告申上訴至終審法院許可 上訴庭 8.10 頒決定
+
+Next 華富邨重建｜58 年銀都冰室結業後 招牌已拆 街坊懷念「心靈避風港」 Next
+
+深入瞭解
+
+香港旅遊指南
+
+香港新聞訂閱
+
+台灣選舉分析
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg"></div><p align="center"><em>Image 9</em></p>
+
+一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
+
+* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png"></div><p align="center"><em>Image 4</em></p>
+
+
+---
+### 性罪行法改｜強姦罪定義擴闊　「無效同意」的11 件事　性暴力倖存者促為脫罪萬能 Key「誤信同意」設限
+
+*2026-08-04 18:26*
+
+本港性罪行法律沿用 70 年終迎來改革，保安局正就修訂性罪行法例進行公眾諮詢，諮詢期至明天（5日）截止。修例重點包括把強姦罪擴闊至涵蓋不同的插入式性侵犯行為、建議訂立「同意」（consent）的法定定義等。性暴力倖存者關注組織「We Are X」接受《集誌社》訪問時指，是次修例有感倖存者聲音被聽見，但仍存有漏洞，如並未為多次成辯解理由的「誤信同意」設限、宜以中性字詞取代「強姦」罪命名等，呼籲公眾表達意見，要求政府提供更完善的保障。
+
+_性暴力倖存者關注組織「We Are X」成員 Maggie（化名、左）、Jessie（中）和 Tsz Ching（右）。_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/BHC_3981-1024x683.jpeg"></div><p align="center"><em>Image 1</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/BHC_3844-1024x683.jpeg"></div><p align="center"><em>Image 2</em></p>
+
+_本港性罪行法律沿用 70 年，保安局正就修訂性罪行法例進行公眾諮詢。_
+
+保安局「完善本港的性罪行法例」公眾諮詢，於上月 7 日起開展。諮詢文件長達 105 頁，當中涵蓋多項法律改革委員會提出的建議，惟諮詢期僅約一個月，至本月 5 日截止，目標於明年 7 月前完成立法。是次法改有多項重大改變，包括在性侵犯罪行中，「強姦」罪由目前僅限陽具插入陰道，擴闊至一系列插入式性侵犯行為。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/%E7%8F%BE%E8%A1%8C%E6%B3%95%E4%BE%8B-1024x419.jpeg"></div><p align="center"><em>Image 3</em></p>
+
+_現行強姦罪名。_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/%E6%96%B0%E5%BC%B7%E5%A7%A6%E7%BD%AA-1024x450.jpeg"></div><p align="center"><em>Image 4</em></p>
+
+_諮詢文件中建議擴闊至一系列插入式性侵犯行為。_
+
+新「強姦」罪去性別化 ****
+
+諮詢文件中提到，目前「強姦」罪只有男性才可以主犯的身分被裁定罪名，亦只有女性才能成為強姦的受害人。若男性在違背自己意願下遭受性插入、或受害人被陽具插入身體其他部位，如口腔、肛門或尿道等，均不能構成強姦罪。因此，法改會建議擴闊強姦罪範圍：如某人故意或罔顧後果地作出任何未經同意、涉及性的行為，包括以身體部份（例如陽具、手指、舌頭)或物件，插入受害人的陰道、肛門或尿道；以陽具插入受害人的口腔；強行導致上述插入行 為（包括女性強迫男性與其性交），均屬強姦罪。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/BHC_4031-1024x683.jpeg"></div><p align="center"><em>Image 5</em></p>
+
+_阿 Moon（化名）珍藏的性小眾標誌物品。_
+
+「We Are X」成員之一阿 Moon（化名）是泛性戀女生，她曾在數年前經歷一段親密關係中的性暴力，當中涉及肢體與性暴力、恐嚇等行為。然而，由於其伴侶為女性，所有行為均不涉及舊有「強姦」罪中的陽具插入行為，「原來對方長期透過暴力及威嚇手段，一直以來對我做嘅嘢，在現行法例下，都只係『猥褻侵犯』，俗稱非禮罪；但如果對方係個生理男性，其實佢已經係強姦」。阿 Moon 樂見諮詢文件中的多項建議，均嘗試去性別化和二元化，令性別小眾受害人有更充分保障。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/BHC_4017-1024x683.jpeg"></div><p align="center"><em>Image 6</em></p>
+
+_Tsz Ching 於就讀中學時曾被性侵，但當時難以定義對方行為而未有求助或報警。_
+
+「強姦」被污名化 倡改為「未經同意下的性插入」 ****
+
+不過，Moon 續指，罪行命名為「強姦」仍帶有一種污名化，組織建議改為「未經同意下的性插入」，有助公眾了解新例，精準傳遞立法原意，「由細到大我哋可能都係睇某大電視台嘅劇集，佢演示嘅強姦畫面，都係被陌生人拖去後巷或者破廟，受害人亦有激烈嘅反抗；但喺現實生活中，強姦其實好多時係發生喺認識嘅人之間，甚至係親密關係當中」。
+
+這種刻板印象，正影響另一位組織成員 Tsz Ching 了解自己的經歷。她約 10 年前就讀中學時，被人威迫和性侵，當時她不清楚此行為是否屬於強姦，「放咗喺心好耐 process（消化）唔到，覺得好似有傷害，但連點樣定義嗰個行為都唔知，其實好難去求助或者報警」。多年後，她看到新聞上有相類事件被控強姦，才意識到對方行為的嚴重程度，「如果大眾都知道你改咗（命名）嘅話，其實就係有一個教育意義」。
+
+成員 Sarah（化名）同樣經歷性侵犯，坦言「強姦」對她而言曾是一個很具壓力的標籤，「我要喺大家面前分享『我經歷過強姦』，淨係呢一句說話已經會令當時嘅我好激動、好情緒化」。她更翻查清代學者段玉裁《說文解字注》中「姦」字意思，是解作女性聚在一起，就會「容易生亂或有不正當的兒女私情」，帶有強烈的性別意味，「我好相信文字唔係淨係文字，佢都承載咗權力、文化，當佢出現喺真正嘅法律文件嘅時候，有無辦法可以真係去污名化、去標籤化呢，可以有一個再中性啲嘅表達，令我哋嘅創傷可以被公道地安放呢？」
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/BHC_4075-1024x683.jpeg"></div><p align="center"><em>Image 7</em></p>
+
+_組織建議以「未經同意下的性插入」取代「強姦」命名，擺脫污名化。_
+
+訂立「同意」法定定義 有撤回權利 ****
+
+諮詢文件中另一大重點，是建議訂立「同意」（consent）法定定義，即任何人如有行為能力對性行為給予同意；及自由地和自願地對性行為給予同意，即該人對該性行為給予同意。文件中亦有列明「同意」的範圍和撤回權利，包括某人對個別性行為給予同意，並不暗示對任何其他性行為給予同意； 及某人對性行為所給予的同意，可在該性行為開始前或進行期間的任何時間撤回；如相關性行為在同意被撤回後仍然進行，則該性行為即屬「在未經同意下進行的性罪行」 。
+
+文件中列出 11 項受害人無效同意的情況，包括受害人沒有口述或透過動作給予同意；被敲詐、脅迫、勒索、恐嚇，或害怕自己或他人遭受公開羞辱或名譽損失而屈從；被非法禁錮；正睡眠或不省人事；受酒精或藥物影響等。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/%E7%84%A1%E6%95%88%E5%90%8C%E6%84%8F-965x1024.jpeg"></div><p align="center"><em>Image 8</em></p>
+
+_諮詢文件中列出 11 項受害人無效同意的情況。_
+
+組織成員 Maggie（化名）曾面對的，是被一位信任的對象性侵，事後她有一段很長的時間責怪自己，「我自己都會覺得，其實一定係我相信咗呢個人，但其實對方從來無問過我同唔同意」。
+
+她指，大眾經常會誤以為，面對認識的人甚至伴侶，自己就失去說不的權利，「我嘗試反抗就係，我匿埋咗喺個廁所度，我已經講到明我唔想，但我最尾都覺得自己其實係無得 say no，所以我出返嚟」。
+
+她認為是次修例列明「同意」的定義，表明被告有責任尋求事主同意，「shame（羞恥）會 change side（轉向），唔再係我點樣去令件事發生，我有咩錯，我無好好保護自己，而係佢（被告）乜都無做過」。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/BHC_3989-1024x683.jpeg"></div><p align="center"><em>Image 9</em></p>
+
+_成員 Maggie（化名）認為是次修例列明「同意」的定義，表明被告有責任尋求事主同意。_
+
+「誤信同意」仍屬脫罪「萬能 Key」應設限
+
+不過，組織指出，目前文件中仍未為「誤信同意」製訂門檻，或會成一大隱憂。「誤信同意」是指辯方以受害人未有反抗、衣著或以往行為在庭上作抗辯，目前有不少案件藉此令被告罪脫，Jessie 的個案是其中之一。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/BHC_4007-1024x683.jpeg"></div><p align="center"><em>Image 10</em></p>
+
+_Jessie 的個案中，被告以「誤信同意」作抗辯理由成功脫罪。_
+
+Jessie 曾被一位男友人於公眾地方，以手指插入其性器官，事後她才得知以現行法例，此行為只屬俗稱非禮的「猥褻侵犯」罪。她憶述，在庭上的盤問過程中，只有反覆被審問當時的反應，「『點解你講咗三次唔好，之後郁唔到？』、『你又無咬佢、踢佢喎』、『你係咪著熱短褲呀？』，我就不斷配合件事回想，我以為誠實證人就要誠實，好多唔記得就答唔記得，但原來喺 court（法庭）上唔係咁嘅」。
+
+辯方最後的一條問題，卻成審訊關鍵，「你成日提起佢嘅 WhatsApp 同你 say sorry（道歉），你覺得呢個 sorry 背後嘅意思，係唔係佢誤會咗你？」她當時回答：「你問我佢背後嘅意思，你不如問返佢啦！」當時她並不知道，辯方正以此提問帶出「誤信同意」的可能性，「我當時唔知『誤信同意』係一個咁萬能嘅辯解方式，因為我一路嘅作供都係講緊佢 say sorry，所以佢係清晰知道我係唔同意」。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/BHC_3850-1024x683.jpeg"></div><p align="center"><em>Image 11</em></p>
+
+_Jessie 指，是次修例不只為性暴力倖存者，而是關乎整個社會的保障和性教育。_
+
+辯方結案陳詞指，案件中的身體接觸無疑發生過，惟有兩大可能性，包括 Jessie 是同意事件發生，或被告「真誠地錯誤相信」Jessie 是同意。最終法官信納辯方，認為 Jessie 證供不可信，「因為我雙手如同消失於空氣中，總之就係完全理解唔到 freeze（僵住），然後被告又可能真係誤會咗，因為你無郁呀嘛」，被告非禮罪脫。
+
+她認為「誤信同意」應設限制，建議如受害人屬 11 項無效同意中列明的狀況，均不能構成「誤信同意」；被告亦必須曾採取合理步驟去獲取對方同意，才可使用「誤信同意」作辯解，令法例不會存有漏洞，「因為佢前面好清晰咁解釋咩係同意、唔同意，但你寫得幾清楚都無用，佢仍然可以乜嘢情況下都聲稱『誤會』」。
+
+「法改係一整個社會嘅事」
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/BHC_3840-1024x683.jpeg"></div><p align="center"><em>Image 12</em></p>
+
+對於是次修例，有部分人質疑是否只為性暴力案件更易入罪，Jessie 強調，自己的案件早已結案，修例亦不只是為性暴力倖存者，「法改係一整個社會嘅事之餘，其實被告們、會主動做呢啲行為嘅人，你哋知唔知原來做呢樣嘢係犯法？」
+
+她認為，條例越清晰，公眾就更能了解越界的行為，成為性教育的一部分，「法例都做唔到嘅時候，我哋點樣要求性教育做到呢？我 base on（基於）啲乜嘢去話畀你知，原來呢啲嘢係唔得呢？因為其實上到庭又得㗎喎！」
+
+「我哋關注嘅點，係究竟下一個受害者。我哋經歷過，知道個制度有呢啲問題，但個世界唔知，會唔會我哋講咗出嚟，就可以有一啲改變，令到下一個受害者上嚟嘅時候，唔係告得入喎，係無咁辛苦咋喎，可唔可以係咁呢？」
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png"></div><p align="center"><em>Image 13</em></p>
+
+
+---
+### 47人案｜11 名被告申上訴至終審法院許可　上訴庭 8.10 頒決定
+
+*2026-08-04 19:44*
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png"></div><p align="center"><em>Image 3</em></p>
+
+專業傳承 在地記錄
+
+Search
+
+* 聚焦一周 * 2026-08-04 * 7:44 pm * 集誌社記者
+
+分享：
+
+47 人案中， 12 名被告提出上訴今年 2 月被上訴庭駁回 ；其中 11 人其後再向上訴庭申請，上訴至終審法院的許可證明書。上訴庭將於下周一（10日）宣布決定，預料需時五分鐘。
+
+_今年 2 月，上訴庭駁回 12 名被告的上訴。_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/02/legal-2-819x1024.jpeg"></div><p align="center"><em>Image 5</em></p>
+
+47 人案中，45 名被告串謀顛覆國家政權罪成，其中 12 人，包括楊雪盈、黃碧雲、鄒家成、余慧明、何桂藍、林卓廷、吳政亨、鄭達鴻、何啟明、陳志全、梁國雄、黃子悅早前提出上訴，在今年 2 月下旬被全數駁回；律政司就劉偉聰脫罪的上訴亦同被駁回。
+
+撇除黃子悅，11 名被告再申請上訴至終審法院，向上訴庭申請上訴許可證明書；11 人被判囚 78 個至 93 個月，其中何桂藍就定罪提上訴，其餘十人就定罪及判刑上訴。司法機構網站顯示，上訴庭將於下周一（10日）宣布決定，預期需時五分鐘。
+
+上訴庭今年 2 月駁回 12 人上訴 ，指原審法官裁定被告屬串謀一員，是「無可詬病」，但就《基本法》是否容許議員透過否決財政預算案迫使特首問題，上訴庭認為具重要憲制意義，但指各方的陳詞「流於表面」而不作定論。判刑方面，上訴庭亦指判囚七年的量刑起點並非明顯過高，認同原審的判刑。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261210-YIK_6835-500x262.jpeg"></div><p align="center"><em>Image 7</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_Xmas_CWB-01-1-e1798037882405-500x263.jpeg?v=1798037888"></div><p align="center"><em>Image 8</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/RRR-500x263.jpg"></div><p align="center"><em>Image 9</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-19-1-e1798025295776-500x263.jpeg?v=1798025301"></div><p align="center"><em>Image 10</em></p>
+
+Prev Previous 食環濫告｜管工涉重用資料誣告五人亂拋垃圾 部分「被告」「案發」時不在港
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg"></div><p align="center"><em>Image 11</em></p>
+
+一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
+
+* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： [[email protected]](https://thecollectivehk.com/cdn-cgi/l/email-protection) * WhatsApp/Signal 報料：64631619
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png"></div><p align="center"><em>Image 6</em></p>
+
+
+---
+### 食環濫告｜管工涉重用資料誣告五人亂拋垃圾　部分「被告」「案發」時不在港
+
+*2026-08-04 19:24*
+
+廉政公署今日（4日）落案起訴一名 41 歲食環署管工，五項「公職人員行為不當」，控告他涉嫌無故票控五名市民亂拋垃圾，部分人士被指違法時，根本不在港。案情又指，管工是以 2021 年至 2022 年期間發出告票時的資料，無故票控五人。五人不知被票控，沒交罰款被通緝，一人被捕需上庭。案件將於周四（6日）在西九龍裁判法院提堂，被告目前獲准保釋。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/02/13_2026%E5%B9%B42%E6%9C%8819%E6%97%A5%E5%B9%B4%E5%88%9D%E4%B8%89%E6%B8%85%E6%99%A8%EF%BC%8C%E9%B9%B9%E7%94%B0%E7%81%A3%E6%96%B0%E8%A8%AD%E7%9A%84%E5%9E%83%E5%9C%BE%E6%A1%B6%E7%88%86%E6%BB%BF%EF%BC%8C%E6%A1%B6%E5%85%A7%E5%8F%8A%E5%91%A8%E9%82%8A%E5%8F%AF%E8%A6%8B%E5%A4%A7%E9%87%8F%E9%9C%B2%E7%87%9F%E7%94%A8%E5%93%81%E5%8F%8A%E9%A3%9F%E7%89%A9%E6%AE%98%E6%B8%A3%E3%80%82-1024x683.jpeg"></div><p align="center"><em>Image 1</em></p>
+
+廉署指，早前接獲食環署轉介貪污投訴後展開調查，被告案發時為食環署深水埗區環境衞生辦事處轄下專責執法小隊管工，主要職責是根據《定額罰款(公眾地方潔淨及阻礙)條例》，向公眾地方亂拋垃圾、吐痰等違法人士，即場發出定額罰款通知書(告票)。
+
+控罪指，被告涉嫌於 2023 年 12 月至 2024 年 2 月期間，執行公職時無合理辯解或理由而故意作出不當行為，先後發出五張告票，記錄五名曾經被票控人士，涉嫌在公眾地方再次亂拋垃圾，而事實上五人並無干犯罪行，有關告票亦沒有妥為發給五人。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2025/02/%E5%A0%B4%E5%85%A7%E5%9E%83%E5%9C%BE%E6%A1%B6%E5%85%A7%E6%A3%84%E7%BD%AE%E5%A4%A7%E9%87%8F%E5%8D%B3%E6%A3%84%E9%A4%90%E5%85%B7%E5%8F%8A%E5%AE%B9%E5%99%A8%E3%80%82%EF%BC%88%E7%B6%A0%E8%89%B2%E5%92%8C%E5%B9%B3%E6%8F%90%E4%BE%9B%EF%BC%89-1024x768.jpeg"></div><p align="center"><em>Image 2</em></p>
+
+廉署調查發現，被告曾於 2021 年至 2022 年期間向該五人發告票，並涉嫌利用相關資料，在案發期間再向五人發告票。由於五人不知道被票控而未有繳交罰款，先後被法庭命令敦促繳交罰款或發出通緝令，其中一人更被拘捕及須到法庭應訊。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2025/05/DVS04980-1024x683.jpeg"></div><p align="center"><em>Image 3</em></p>
+
+廉署表示，食環署內部調查發現有關違規行為後已即時收到個案轉介，並在廉署調查期間提供全面協助。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png"></div><p align="center"><em>Image 4</em></p>
+
+
+---
+### 宏福苑聽證會｜街坊指控懷疑有「假授權票」等　黃碧嬌供詞大反駁：道聽塗說、憑空臆測、絕非事實
+
+*2026-07-29 23:20*
+
+宏福苑大火獨立委員會聽證會，多名居民在會內會外質疑大埔區議員黃碧嬌收取大量授權票、亦有居民指黃帶同義工在業主大會上恐嚇業主。委員會今（29日）晚上載黃碧嬌的兩份證人供詞，她否認多位居民的指控，包括以大維修資助綑綁收集授權票、以及隱瞞市建局資助涉審查等。
+
+沒親身出親聽證會作供的黃碧嬌，繼續以「紙上回應」，她以「道聽塗說」、「家庭誤會」、「憑空臆測」等字眼，逐一反駁江祥發等街坊，有關假授權票、被「冒簽」報警、團隊「洗樓」取票等指控。她形容自己及義工團隊與眾多宏福街坊是「相識多年的朋友」，絕不會以恐嚇、呼喝等逼使長者交出授權票，強調自己及團隊一直循規蹈矩、奉公守法。
+
+指逐戶拍門「洗樓」屬憑空臆測
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-06-at-11.49.25-1-1024x853.jpeg"></div><p align="center"><em>Image 1</em></p>
+
+獨立委員會聽證會本月中結束，委員會陸續上載證人供詞，包括多次被宏福苑居民點名的黃碧嬌的兩份供詞。她的第二份證人供詞「強烈否認」曾洗樓、或威逼利誘以獲取授權票，稱團隊收集授權票的方式主要為街站、日常社區接觸、辦事處收集、以及與少數相熟會員或長期長者服務對象的「預約家訪」，而預約家訪所涉的授權票不多於十張，形容逐戶拍門「洗樓」的指控屬「憑空臆測」。翻查資料，江祥發在今年四月，於聽證會作供時曾指，黃碧嬌收集授權票的做法是 「拍門洗樓」 。
+
+指落選期間 對手「嚴密監察」
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-19-at-17.14.37-6-1024x718.jpeg"></div><p align="center"><em>Image 2</em></p>
+
+黃碧嬌指尤其 2021 年 12 月的特別業主大會期間，自己及其他建制派議員均在區議會選舉中落選，當時的社會及政治環境下自己及團隊的一舉一動均被對手「嚴密監察」，因此團隊上門騙取或誤導長者交出授權票「絕不可能發生」；強調自己及團隊行事一直循規蹈矩、奉公守法。
+
+街坊指懷疑有「假授權票」 黃反駁道聽塗說
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-26-at-16.35.30-2-1024x701.jpeg"></div><p align="center"><em>Image 3</em></p>
+
+居民王淑蘭在今年三月的聽證會上作供指 ，曾稱聽聞黃碧嬌或其義工因大維修問題與居民爭執、有長者因怕事而提供授權、甚至懷疑有「假授權票」，有些街坊發現票已被投，但自己沒作出授權。
+
+黃碧嬌在供詞中指，自己及義工團隊與眾多宏福街坊是「相識多年的朋友」，關係融洽，絕不會以恐嚇、呼喝等逼使長者交出授權票；又形容王淑蘭稱聽聞「假授權票」一事純屬「毫無根據的道聽塗說」。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/04/20260416-YIK_5888-1024x699.jpeg"></div><p align="center"><em>Image 4</em></p>
+
+_戴自文在作供後，再講述家人被黃碧嬌取授權票的經過。_
+
+戴自文指取回授權票艱難 黃：我立即退還
+
+宏志閣居民 戴自文 曾在聽證會作供後受訪稱，曾爭論半小時、被多番刁難後才從黃碧嬌團隊街站取回其母親的授權票。黃碧嬌稱授權票是由一名法團委員的街站收取，當日戴要求取回時「我是立即退還的」；而同年12月有居民亦要求取回授權票，她亦立即退還，強調「所謂『諸多刁難』絕非事實」。
+
+戴自文亦曾稱，黃及義工以協助申請市建局資助為名擺街站，協助其母親填表後稱「不如簽埋授權票」；委員會亦收到一段錄音，顯示黃曾在罷免舊法團的大會前，向居民指如罷免舊法團會延誤工程，可能令居民損失兩成資助。
+
+黃碧嬌指就樓有關資助提供資訊，與收集授權票是「完全獨立的兩回事」，強調絕無綑綁或以資助作為誘餌，自己及團隊不可能亦無動機隱瞞審查條件。至於有關錄音，黃指自己及義工可能因處理多項資訊而混淆或口誤，強調屬「無心之失」，只是希望善意提醒居民。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/wong-1-819x1024.jpg"></div><p align="center"><em>Image 5</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/02/0N5A0394-1024x683.jpeg"></div><p align="center"><em>Image 6</em></p>
+
+「明確指名」授權她本人的只有各二十多張
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/WhatsApp-Image-2026-07-19-at-11.16.46-1-1024x683.jpeg"></div><p align="center"><em>Image 7</em></p>
+
+委員會資深大律師杜淦堃早前在結案陳詞披露，宏福苑新管理人合安翻查紀錄時發現，黃碧嬌在兩次業主大會分別取得 131 及 148 張授權票，而非她在首份證人供詞聲稱的各約 20 張。
+
+黃碧嬌在第二份證人供詞中終承認，一份由前物管公司置邦興業編制的「授權黃碧嬌的單位.xlsx」，名單上的 131 張授權票是由他本人及義工團隊、時任法團委員、「社區友好」等收集授權票後的統計；至於另一次特別業主大會則由她自己、上述人士及議員辦事處，同樣「聯合收集」及協助處理了 148 張票。
+
+她特別澄清，在兩次大會中明確授權她本人的票數仍各為 20 餘張，其他大部分是授權予時任法團委員、主席、業主，及「班組導師」等，她的辦事處僅代收及轉交，強授權者大部分都是與其相識多年的街坊、社區好友、義工等，並非陌生人。
+
+《集誌社》7 月 20 日向民政及青年事務局查詢黃碧嬌有關行為是否違反誠信、是否屬區議員履職監察制度指引中，可構成行為失當的行為。民政事務署逾兩星期後回覆，未有回應問題，僅稱區議員透過與法團、業主及居民建立聯繫，了解地區情況，協助業主和居民處理與大廈管理相關問題，當局知悉獨立委員會兩次去信黃碧嬌提問，而黃已經回覆。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/wong-2-819x1024.jpg"></div><p align="center"><em>Image 8</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/0N5A7619-4-scaled-e1784395817517-1024x538.jpg"></div><p align="center"><em>Image 9</em></p>
+
+強調從來不認識宏業、鴻毅及其董事
+
+委員會並要求黃碧嬌提供與前法團主席鄧國權、承建商宏業、顧問鴻毅，以及與她的義工、辦事處同事、政府部門、黨友有關宏福苑事宜的的通訊紀錄。黃碧嬌稱自己由於多年來從事地區工作，手機內儲存了過千聯絡人及超過六萬張相片，手機儲存空間不足，因此已於 2024 年8月設定了90日後自動刪除的功能，未能提供委員會要求的 2024 年 10 月之前的通訊紀錄。她強調自己從來不認識宏業、鴻毅及其董事，故沒有聯絡、更沒有紀錄。
+
+黃碧嬌在首份證人供詞指，自己受時任管委會主席鄧國權致電邀請其出任法團顧問，但自己在法團、管委會並無決策權，法團雖然沒有要求她填寫利益申報文件，但她確信自己「因出任顧問一職而處理的事務上無任何利益衝突」，亦從未就挑選承建商、投標或工程預算提供任何意見。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/02/IMG_5143-1024x768.jpeg"></div><p align="center"><em>Image 10</em></p>
+
+黃亦被委員會要求解釋在大火後曾聲言「這場大火不是天災，而是人禍，是多年來有人漠視安全累積的惡果」的說法。她在供詞中稱，有關聲明是火災發生後基於現場情況做出的「事後一般性評估」，當中「人禍」是指因工人吸煙所引致的意外、「有人漠視安全」是指火災發生後反應多重安全漏洞，如火種管理、物料選擇等，強調聲明並非針對任何人士，更非表示她事前已知悉風險。
+
+指對監察大維修進度「無擔任何角色」
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/03/0N5A2750-1024x683.jpeg"></div><p align="center"><em>Image 11</em></p>
+
+被問到是否有了解宏福苑大維修使用的棚網和發泡膠板等工程物料，黃稱事項屬工程技術細節，自己事前對有關用料的詳情及潛在風險「全不知情」。黃又指自己除了列席會議外，對監察大維修進度事宜「無擔任何角色」。
+
+黃碧嬌及梅少峰的供詞均稱，對招標過程中的潛在利益衝突、不合規事宜「全不知情」。黃稱自己從來沒有從法團、顧問公司或承建商收取任何報酬或利益，亦沒有人就宏福苑大維修事宜遊說她；梅少峰稱自己曾受法團邀請，以嘉賓身分列席八次會議，當中自己唯一有實質協助的是2024年8月協助尋找開會場地，但就從未參與任何有關宏福苑大維修工程的實質討論或溝通，亦無向法團提供過任何意見。
+
+梅少峰供稱他本人及辦事處同事均從未主動收取或行使授權票，只是在「個別街坊主動要求」協助代交授權票時才會受托處理及遞交，如授權票上沒有指明授權人，他和同事會明確告知將授權主席，自己和同事並非被授權人。他亦「強烈否認」關於協助居民申請資助以吸引授權票的指控，指派發及協助居民填表是履行區議員職責，當中絕無向居民要求授予授權票作為交換條件。梅又指自己面對居民查詢時，自己的立場是大維修屬政府命令故需要遵從，自己對誰擔任法團沒有特定取態，立場是支持法團工作、尊重業主的投票結果。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/03/0N5A2599-1024x683.jpeg"></div><p align="center"><em>Image 12</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/DSC03218-1024x683.jpeg"></div><p align="center"><em>Image 13</em></p>
+
+集誌社檔案｜黃碧嬌投過什麼票？
+
+黃碧嬌也在供詞提及自己曾出席的業主會議，及有否投票。較為關鍵的會議有兩個，分別是 2021 年 12 月 11 月的特別業主大會，議程包括決議是否通過 5% 業主聯署要求召開，包括換管委會等（第 2-9項）議程，黃碧嬌在供詞表示，自己收了約 20 戶授權票，投不贊成票，議程未能通過，換管委會等議程毋須投票。當日第十項議程，是決議選聘鴻毅為顧問，黃指她在該議程只列席沒投票。
+
+另一個會議是在 2024 年 1月 28 日，議程包括委任宏業建築，黃指自己及辦事處未助收集或代交任何授權票；沒投授權票。在 2024 年 9 月 6 日，表決罷免管委會，她收約 20 戶授權票，投了不贊成票。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/wong-3-819x1024.jpg"></div><p align="center"><em>Image 14</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png"></div><p align="center"><em>Image 15</em></p>
+
+
+---
+### 宏福苑聽證．第 30 日｜兩業主大會　黃碧嬌佔逾兩成授權票　獨委會代表：社區人士深度加入或令爭議更尖銳
+
+*2026-07-17 17:29*
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png"></div><p align="center"><em>Image 5</em></p>
+
+專業傳承 在地記錄
+
+Search
+
+* 聚焦一周 * 2026-07-17 * 5:29 pm * 集誌社記者
+
+分享：
+
+宏福苑火災獨立委員會，今（17日）舉行第六輪最後一日聽證會，委員會代表、資深大律師杜淦堃特別提及民建聯區議員黃碧嬌的角色，指她在兩次兩業主大會，取得逾兩成的授權票，佔第五多，沒證據顯示她有參與圍標或反競爭行為。杜指出，大維修後多時候會有爭拗，一位社區人士深度加入，可能令爭議更尖銳。
+
+杜淦堃指出，黃碧嬌有兩次提交陳述，承認在 2021 年 11 月起任法團顧問，否認有選承建商，否認火災前認識宏業董事侯華健。她最初承認有兩次收了約 20 張授權票，用來反對撤回舊的管委會。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/WhatsApp-Image-2026-07-17-at-10.41.18-1024x675.jpeg"></div><p align="center"><em>Image 7</em></p>
+
+杜淦堃表示，黃後來確認，2021 年協助收集131 張授權票、2024年收過 148張。她解釋是經過管委會成員、街坊、義工收集交給管理處，否認向陌生人索取。經她收集的授權票，分別佔會議授權票 的25% 和 20%，她本人在兩次會議，都有持授權票是第五多。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/02/0N5A0394-1024x683.jpeg"></div><p align="center"><em>Image 8</em></p>
+
+沒證據顯示有參與圍標
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/WhatsApp-Image-2026-07-17-at-17.32.42-819x1024.jpeg"></div><p align="center"><em>Image 9</em></p>
+
+杜淦堃表示，沒證據顯示她有參與圍標或反競爭行為。他表示，香港的大廈管理，尤其是維修，「好多時好多爭拗，一位社區人士深度加入，可能令爭議更加尖銳」。他又指，相信反映投票程序公正，不可靠跟居民有關的人自我克制，相關投票程序需要探討。
+
+相關報道：
+
+宏福苑聽證．第 30 日｜獨委會指鴻毅宏業要負主責 政府要承擔部分責任 批四部門講信字 遇壞份子制度瓦解
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-07-1-e1798014206535-500x263.jpeg?v=1798014211"></div><p align="center"><em>Image 11</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20250422-YIK_7736-e1798009555195-500x263.jpeg?v=1798009566"></div><p align="center"><em>Image 12</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/COVER-1-500x263.jpeg"></div><p align="center"><em>Image 13</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/20261027-YIK_3455-1-e1793105055762-500x263.jpeg?v=1793105064"></div><p align="center"><em>Image 14</em></p>
+
+* 宏福苑聽證會
+
+Prev Previous 宏福苑聽證．第 30 日｜獨委會指鴻毅宏業要負主責 政府要承擔部分責任 批四部門講信字 遇壞份子制度瓦解
+
+Next 宏福苑聽證會｜聽證 30日 遺屬怎樣看？ 葉家駒：政府陳詞近冷血 李國鴻：矛頭指宏業、鴻毅，部門卸膊 Next
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg"></div><p align="center"><em>Image 15</em></p>
+
+一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
+
+* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png"></div><p align="center"><em>Image 10</em></p>
+
+
+---
+### 暴雨七月｜信芯園太陽花海當災　信哥：半個鐘已一片汪洋
+
+*2026-08-03 14:38*
+
+今年7月，天文台錄得 790.3 毫米總雨量，創下 1884 年有記錄以來，歷史同期第二高。港人幾乎每日撐傘渡過，在新田信芯園，則有一批又一批的太陽花沒頂，花農梁日信（信哥）預料，九月會是今年最後一批太陽花，望來年收地前，爭取夏天讓花海再次綻放。
+
+「半個鐘頭呢度已經係一片汪洋」
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/1D4A0021-1024x683.jpeg"></div><p align="center"><em>Image 1</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/1D4A0071-1024x683.jpeg"></div><p align="center"><em>Image 2</em></p>
+
+「一個鐘頭都唔使，半個鐘頭呢度已經係一片汪洋。」昨日天文台於早上六時許發出黃色暴雨警告，歷時近七小時，信芯園於社交媒體上傳水浸情況，花田成為夾雜黃泥的水塘，已是五月佛誕以來第二次，最終要花上一整個晚上才把大部分灌進農花田的水抽空，目前仍有一畝需要抽走。
+
+五至七月 64 次暴雨警告
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/1D4A0890-1024x683.jpeg"></div><p align="center"><em>Image 3</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/1D4A0391-1024x683.jpeg"></div><p align="center"><em>Image 4</em></p>
+
+今年三月，信芯園開出首批太陽花，連月來不少市民入園打卡。信哥說，打從佛誕（5 月 24 日）後不斷下雨，好些時候做了防水措施仍然無效，今年已下第六次花苗。翻查數據，從五月至七月期間，天文台一共發出 64 次暴雨警告，其中只有六次發生在 5 月 21 日前；即往後的39日內，天文台發出 58 次暴雨警告，平均每日 1.48 次。
+
+暴雨不斷，但信芯園入場費仍維持 50 元，小賣部告示則寫上「黑雨後，農莊內向日葵不多，若入農莊參觀遊覽，入場費50元。多謝支持。」新一批花苗無緣長成金光閃閃的花海，信哥說，過去兩日仍有市民、外傭明知情況仍打算入園支持，「我都話『唔好意思，我唔收你錢』收唔落手。」
+
+爭取夏天再種一次太陽花
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/1D4A1172-1024x683.jpeg"></div><p align="center"><em>Image 5</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/1D4A1204-1024x683.jpeg"></div><p align="center"><em>Image 6</em></p>
+
+妻子 May 姐補充，信芯園的太陽花種籽購自美國、日本兩地，每年需訂上 30 萬粒，每次種植需要培苗一至兩萬株。太陽花花期需要約 10 周，信哥指，預料八月份是今年最後一次種太陽花，九月份會改種年花；至於來年收地，信哥指目前仍未收到明確日子，但會爭取在夏天時，再種一次太陽花，讓港人欣賞。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/1D4A0222-1024x683.jpeg"></div><p align="center"><em>Image 7</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/1D4A0067-1024x683.jpeg"></div><p align="center"><em>Image 8</em></p>
+
+集誌社檔案｜天文台：今年或現創記錄厄爾尼諾現象
+
+酷熱天氣夾雜雷雨，港人叫苦之餘，天文台《天氣隨筆》最新於7月31日，以題為「超強厄爾尼諾似乎在形成中」發文，指出赤道太平洋中部及東部海面溫度持續上升，或於今年夏天尾聲發展為「厄爾尼諾事件」。天文台料，強度將於年底11月至12月達頂峰，並至少持續至明年初，更有機會成為有記錄以來最強的厄爾尼諾現象，加上氣候暖化，令暴雨、乾旱、高溫等極端天氣可能性進一步增加。前天文台長林超英昨日出席電視節目《講清講楚》時表示，近來暴雨與西南季候風有關。他另指香港應對暴雨是世界最好，但若發生厄爾尼諾現象，認為有關當局要關注戶外工作者福利，並要防範酷熱與颱風水位上漲問題。林超英指，現象雖令襲港颱風有減少，惟進入南中國海將成超強颱風，「所以概率低咗，打中（香港）就會強咗。」
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png"></div><p align="center"><em>Image 9</em></p>
+
+
+---
+### 如一拆招牌｜接屋宇署命令拆卸招牌、地台、冷氣室外機等　負責人朱江瑋：執法力度之嚴前所未見
+
+*2026-08-03 14:23｜更新：2026-08-03 15:25｜集誌社記者*
+
+團購平台「如一」位於太子大南街的門市，早前接獲屋宇署的清拆命令，要求清拆招牌等四處，今（3 日）開始拆卸招牌工程。負責人朱江瑋指，只有招牌表面的鐵片是他們自己加設，其餘都是租舖時原有的，又指本希望在淡季處理工程，如今要在中秋前賣月餅時處理，對生意會有影響。
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260804091623im_/https:/thecollectivehk.com/wp-content/uploads/2026/08/20260803-YIK_0675.jpeg?w=800&quality=75"></div>
+
+農曆新年後接清拆令、業主七月通知上庭 朱江瑋：效率比以前認知快
+
+早上八時許，工人搭起工作平台，準備清拆招牌。工人首先將招牌的邊框拆下，再將招牌上的 CCTV、射燈移除，然後使用鐵撬將「如一」的招牌拆卸。工人之後將底下的上一手的舊招牌、雲石底板逐一拆下，再拆卸招牌的石屎結構。
+
+「如一」舖位業主去年 10 月 27 日接獲屋宇署信件，指出門面的附建照明裝置及閉路電視攝影機的承托支架、後巷庭院圍牆上附建金屬簷蓬，及附建空調機的承托支架，屬僭建，要求修復原狀；屋宇署今年 1 月 28 日正式發出清拆令。「如一」今年 3 月 24 日亦接獲屋宇署信件，指招牌包括其支承構架亦屬屬僭建，要求修復原狀。屋宇署過去亦有就舖位的地台及門面兩旁黑色木柱向業主發出過清拆令。記者目測，地台較相鄰店舖突出約 30 厘米。
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260804091623im_/https:/thecollectivehk.com/wp-content/uploads/2026/08/20260803-YIK_0733.jpeg?w=800&quality=75"></div>
+
+四處違規須拆除 「執法力度之嚴前所未見」
+
+朱江瑋當初以為可以沒那麼快處理，因為以前做區議員、社區工作處理個案，通常都歷時一、兩年，要釐清權責、需清拆部分，業主和租客亦需時商討。不過最終業主三月的時候已收到「紅紙」（考慮檢控的信件），其後屋宇署曾巡視三、四次，六月底業主已收到通知，因未遵從建築事務監督在 2019 年 3 月 20 日及 2026 年 1 月 28 日的命令，要在 12 月上庭，朱形容：「屋宇署嘅效率好快，比我以前嘅認知、做區議員嘅認知（快）。」
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260804091623im_/https:/thecollectivehk.com/wp-content/uploads/2026/08/20260803-YIK_0779-2.jpeg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260804091623im_/https:/thecollectivehk.com/wp-content/uploads/2026/08/20260803-YIK_0781.jpeg?w=800&quality=75"></div>
+
+朱又指，冷氣師傅當初安裝室外機時，跟隨上一手租客安裝的兩部的高度，結果不符合法例規定冷氣機底下需有三米淨空，笑言「咁就瀨咗嘢，𠵱家做師傅都要學法例。」他們在天井下亦放了一個凍櫃，暫時打算拆除鐵皮牆蓋後，以帆布遮蓋凍櫃防雨。
+
+據了解，同一條街亦有其他商戶接獲清拆招牌的命令。朱江瑋指，師傅和業主都認同，「執法力度之嚴係前所未見，但係就好似冇一個人走得甩咁樣。」
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260804091623im_/https:/thecollectivehk.com/wp-content/uploads/2026/08/20260803-YIK_0698.jpeg?w=800&quality=75"></div>
+
+原定中秋後處理 收上庭通知提早 影響賣月餅生意
+
+朱江瑋指他們 5 月時候已與業主相定好如何分拆款項支付，只是需時索取報價和安排時間處理工程，「好似依家呢個環境，一整就差唔多做唔到生意，所以我哋梗係想安排得詳細啲，同埋最好個時間唔係撞啱我哋嘅旺季。」他解釋目前賣月餅，這類季節性產品對他們的生意最重要， 因此都有影響，但暫未能預計影響有多大，「我哋出 post 就話照常營業，但好明顯啦，見呢度整緊都唔會有人會入嚟啦。」他們本來打算過了中秋才開展工程，但既然接獲上庭通知便盡快處理，考慮到自己和業主的時間便決定是今日拆除，預計本星期末可完成安裝新招牌結構。
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260804091623im_/https:/thecollectivehk.com/wp-content/uploads/2026/08/20260803-YIK_0589.jpeg?w=800&quality=75"></div>
+
+朱江瑋指，招牌拆除和新結構安裝、地台和天井鐵皮上蓋拆除的開支要業主負責，而五部冷氣室外機遷移至符合規例的三米高淨空、新招牌安裝，就由他們負責；地台拆除後的執修，就要再和業主商討。他暫時預計，每部冷氣室外機拆除及重新安裝要價約 3000 元，招牌如果能沿用舊有的大約要 2000、3000 元重新安裝，如要重新訂製，和地台執修一樣未能預計價錢，估計要花費約 30000 元，會同埋局部裝修處理滲水問題。
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260804091623im_/https:/thecollectivehk.com/wp-content/uploads/2026/08/20260803-YIK_0556.jpeg?w=800&quality=75"></div>
+
+朱又指業主今早到場時特別提醒，每隔一段時間完成工程，要問清楚屋宇署何謂合規格，「都係問清楚政府部門好啲，因為如果你整完，話跟返過往經驗，突然間佢話唔係喎，個法例唔係咁喎，咁你咪好大鑊？」他指之前屋宇署巡視時有詢問過應如何改善，對方只是搬出法例，暫時會參考已拆卸再裝回的旁邊足浴店，但對方其實也擔心屋宇署會否認可新裝回的招牌。
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260804091623im_/https:/thecollectivehk.com/wp-content/uploads/2026/08/20260803-YIK_0593.jpeg?w=800&quality=75"></div>
+
+朱江瑋嘆香港是商業社會，昔日一切以促進商業運作為主，現時一改，轉為嚴厲監督角度，「所以個法例執行上會唔會有唔同？我哋都要逐啲逐啲去揣摸。」他指與很多其他店舖聊天，很多都對此感到不適應，嘆由避免「搞到人」到嚴厲執行，「你一咁樣呢，商貿發展個效率同速度就會降低，呢啲位係最難適應嘅。」
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260804091623im_/https:/thecollectivehk.com/wp-content/uploads/2026/08/20260803-YIK_0812.jpeg?w=800&quality=75"></div>
+
+另外，「如一」過往不時賣季節性產品遇上政府部門巡查，朱江瑋指今次賣月餅尚未現貨，就暫時未有政府部門巡查，「總之現貨到（就會來），咁多年都係，當時以嗰個糭券（年糕）嘅經驗，佢會唔會券到都嚟呢，咁我就唔知。但係嗰啲就真係比較弱智，糭（年糕都未到就話食壞。」他補充，食環後來致電澄清，投訴人投訴的是其他貨品。
+
+相關報道： 基隆茶餐廳｜廿年招牌 屋宇署指僭建「勸」拆 負責人：今年頻有不同部門巡察
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20260804091623im_/https:/thecollectivehk.com/wp-content/uploads/2023/08/Payme.png?w=800&quality=75"></div>
+
+標籤：如一、屋宇署、招牌
+
+
+---
+### CHIIKAWA 停轉木馬｜旋轉木馬停轉限打卡　南韓情侶只留一晚感失望　機電署：即時撤銷操作許可證
+
+*2026-08-01 19:24*
+
+今（1日）至 9 月 6 日在尖沙咀 K11 Musea 舉行的「CHIIKAWA ARTIVERSE」，主辦方 AllRightsReserved（ARR）昨（7 月 31 日）宣布 CHIIKAWA 迴旋木馬裝置不會轉動，改為「靜態」拍照區。今活動首日，中午在「靜態」拍照區排隊的人數增多，有粉絲認為變成靜態拍照區方便「打卡」，有內地和海外粉絲對木馬不會轉動感失望。機電工程署表示，昨接獲主辦方通知，該旋轉木馬將不再作為機動遊戲機使用，即要求對方切斷電源，並即時撤銷使用及操作許可證。
+
+旋轉木馬變拍照區，粉絲雨中排隊打卡。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DSC09609-1024x683.jpeg"></div><p align="center"><em>Image 1</em></p>
+
+粉絲雨中排隊打卡 「CHIIKAWA ARTIVERSE」展覽首日，變成「靜態」拍照區的迴旋木馬裝置，原定上午 11 時半開放時，只有零星客人進場。中午 12 時半過後，即使下雨亦無阻粉絲興致，人流開始增多，人流開始增多，出現人龍。主辦方向入場靜態拍照區的粉絲派發 CHIIKAWA 雨衣，不少粉絲亦有自備 CHIIKAWA 的公仔和飾品打卡。
+
+買最貴飛顧客：真係有啲無奈
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DSC09684-1024x683.jpeg"></div><p align="center"><em>Image 2</em></p>
+
+蕭小姐、李小姐和 Kat 今日相約來到 CHIIKAWA 的展覽，她們都是購買了 550 元的票。蕭小姐指，昨晚準備了解入場安排時得知木馬無法轉動，「有啲好笑，因為佢上年都係落雨打風有幾日閂咗室外嗰啲，今年又係，真係有啲無奈，好似佢年年都有啲阻滯。」
+
+她們認為，如果能夠在室內找到地方辦也不錯，蕭小姐指，去年香港放戶外的裝飾，今年相約的裝飾在台灣展覽被安排到室內，「除咗打風到人出唔到街嘅情況，台灣啲人都可以照去到。」
+
+粉絲想去台觀展遇打風 港展覽木馬停轉
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DSC09397-1024x683.jpeg"></div><p align="center"><em>Image 3</em></p>
+
+同行的 Kat 正正本來上月中欲到台灣觀展，但因當地颱風吹襲未能成行，如今再遇上木馬不能轉，她坦言有點失望，但就認為現在更易拍照，「因為依家唔使轉，同埋我覺得係咪冇咗個時間限制，本身轉一圈之後就可能要（離開）。」她又指，展覽本身不俗，比想像中有更多展品。
+
+蕭小姐則補充，本來是隨機分配角色，「𠵱家就可以企喺嗰度任影，職員都好熱心幫你影相。」她說：「大家都係想同鍾意嘅角色打卡咋嘛，𠵱家你任打（卡），我覺得啲人可能會開心啲。」她們又指，下著雨又帶著隨附的特典拍照有點狼狽，如果有地方可以放下物品會更好。
+
+認為可早點公布安排
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DSC09541-1024x683.jpeg"></div><p align="center"><em>Image 4</em></p>
+
+一家大小到場的吳小姐指，丈夫購票時本來很期待可以乘坐迴旋木馬，對於最後不會轉動有點失望。她昨晚得知消息時感可惜，「始終大人都會想坐，但冇呀，冇辦法啦！都睇下，始終小朋友都鍾意睇。」她的兩個小孩則因為高度不足，本來就未能乘坐迴旋木馬。她認同主辦方為安全問題不讓裝置轉動，但認為可早點公布安排。
+
+南韓情侶只留一晚感失望
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DSC09407-1024x683.jpeg"></div><p align="center"><em>Image 5</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DSC09465-1024x683.jpeg"></div><p align="center"><em>Image 6</em></p>
+
+情侶 Lee 先生和 Tae 小姐專程為展覽早上五時從南韓而來，兩人機票酒店花了約 700 美元（約 5489.4 港元），只留一晚就會返回南韓。對於木馬不會轉動，Tae 小姐指，自己感到失望，但可以和所有角色拍照。
+
+目標是購物 「個人是不太介意」
+
+Lee 先生亦有點失望，「但我們主要目標是購買產品，這個（木馬）更像一個可選可不選的，也不至於太失望。而且他們提供了部分退款，我個人是不太介意。」他又提到，雖然本來都會選擇部分退款，但他在購票程式上看不到全額退款的選項。
+
+「它用這個當噱頭，但是我沒有坐上」
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DSC09558-1024x683.jpeg"></div><p align="center"><em>Image 7</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DSC09721-1024x683.jpeg"></div><p align="center"><em>Image 8</em></p>
+
+上海遊客 Nati 指，自己最期待迴旋木馬裝置，對於不能轉動感到有點遺憾，「它用這個當噱頭，但是我沒有坐上。」她指理解木馬因有問題不能開，但對以安全理由停用轉動有點不太相信，「就算有故障，應該早就發現了。」她認為，現時只能拍照感受一下，感覺沒甚麼特別，但對整體安排認為還可以，因為仍可觀看展覽和有 130 元退款。
+
+退款後同價 特典票粉絲不介意
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DSC09388-1024x683.jpeg"></div><p align="center"><em>Image 9</em></p>
+
+展覽本來設有三種門票，只有最貴的 550 元套票包括價值 130 元的「木馬座席券」。主辦方昨宣布因木馬有雜音，經檢查後為安全理由不會轉動後，表示會提供「特別退款安排」，550 元套票持票人可選擇全額退款取消參觀，或選擇退回 130 元「木馬座席券」的體驗價值、獲進入拍照區並坐上木馬拍照。即是與 420 元特典套裝支付相同價錢，但就多了獲進入拍照區並坐上木馬拍照，以及本來550 元套票比 420 元特典套裝多出的迴旋木馬紀念卡贈品。
+
+本身購買 420 元特典套裝的粉絲周小姐對此表示不介意，「我哋呢個價本身無得入去影㗎嘛，呢個唔係我問題啦，我係畀呢個價，本身就係擁有呢樣嘢㗎咋嘛。」
+
+來自廣州的葉小姐本身購買了一般門票，因為對特典沒有興趣，她認為木馬不會轉，與期待不一樣，「咁唔轉肯定無咁多氛圍」。她本來有意嘗試可不可以單買「木馬座席券」，但現在不會轉，就不會嘗試，「因為都唔轉，冇嗰種體驗。」
+
+粉絲木馬旁繪畫 目睹檢修：我諗佢都盡力維修
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DSC09422-1024x683.jpeg"></div><p align="center"><em>Image 10</em></p>
+
+粉絲陳先生今早在木馬旁邊寫生，繪畫 CHIIKAWA 的畫作，但他就沒有購票進場，稱要留機會給小朋友。他認為，木馬會有小朋友玩，更要安全一點，「就算佢停都係一件好事，同埋呢個停同上次熱氣球停唔同，熱氣球停，即係唔停會跌落嚟死人，呢個係佢其實照轉得嘅小朋友唔會有任何太大嘅危險，不過佢哋就顧及每一個人嘅安全咁做。」
+
+陳先生昨晚約十時半目睹工作人員檢修木馬，「我諗佢都係盡力維修，唔係話放棄去做。」他又指自己之前在啟德見過木馬在活動宣傳旋轉，認為很漂亮，「我會覺得如果佢冇得轉，係可以喺裏面嗰度好近距離咁影相，其實都係個好過癮嘅體驗，」
+
+機電署：要求主辦方切斷木馬電源
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/08/DSC09395-1024x683.jpeg"></div><p align="center"><em>Image 11</em></p>
+
+《集誌社》向消委會查詢有否接獲關於展覽的投訴，正候回覆。海關回覆查詢，暫未接獲相關舉報，會了解相關事宜，如發現違反《商品説明條例》的情况，會採取適當的執法行動。
+
+機電工程署則回覆《集誌社》的查詢指，署方昨接獲主辦方通知，表示該旋轉木馬將不再作為機動遊戲機使用，署方隨即要求主辦方切斷旋轉木馬的電源，並即時撤銷相關使用及操作許可證。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png"></div><p align="center"><em>Image 12</em></p>
+
+
+---
+### 聚焦．Podcast｜25 分鐘重溫胡志偉如何解除遣返危機　黃碧嬌紙上作供　田園書屋預告結業　再會了林榮基
+
+*2026-08-01 01:48*
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png"></div><p align="center"><em>Image 1</em></p>
+
+專業傳承 在地記錄
+
+Search
+
+* Podcast * 2026-08-01 * 1:48 am * 集誌社記者
+
+分享：
+
+民主黨前主席胡志偉到英國探妻兒，險被遣返香港一事，在港英政界連線下，最終暫時解決事件，阿妙訪問有份協助胡志偉的前民主黨主席李永達，交代事件如何轉危機為曙光關鍵，阿妙亦訪問了與「47人案」被告之一岑子杰和大律師蔡騏，跟進今次事件引發的其他問題。
+
+獨立委員會本周公開包括大埔區議員黃碧嬌等呈交的書面供詞，阿妙總結相關人士辯解指控的重點，以及綜合宏福苑街坊對黃碧嬌供詞的意見。
+
+此外，開業 50 年的田園書屋預告，繼七月中被國安搜捕後，亦預告將於租約期滿後結業。一眾讀者感到不捨，阿妙綜合讀者的心聲，以及訪問學者杜耀明，回憶田園書屋如何把台版書籍和中國「禁書」等，引入香港，讓讀者有機會接觸多元資訊。
+
+最後，林榮基告別禮在台北舉行，阿妙與大家隔空一同悼念這為愛書之一。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261210-YIK_6835-500x262.jpeg"></div><p align="center"><em>Image 4</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_Xmas_CWB-01-1-e1798037882405-500x263.jpeg?v=1798037888"></div><p align="center"><em>Image 5</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/RRR-500x263.jpg"></div><p align="center"><em>Image 6</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-19-1-e1798025295776-500x263.jpeg?v=1798025301"></div><p align="center"><em>Image 7</em></p>
+
+Next CHIIKAWA 停轉木馬｜旋轉木馬停轉限打卡 南韓情侶只留一晚感失望 機電署：即時撤銷操作許可證 Next
+
+深入瞭解
+
+香港旅遊指南
+
+香港新聞訂閱
+
+台灣選舉分析
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg"></div><p align="center"><em>Image 8</em></p>
+
+一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
+
+* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png"></div><p align="center"><em>Image 3</em></p>
+
+
+---
+### CHIIKAWA 木馬停轉｜旋轉木馬現雜聲　停轉限打卡　主辦公司致歉退款
+
+*2026-07-31 23:08*
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png"></div><p align="center"><em>Image 3</em></p>
+
+專業傳承 在地記錄
+
+Search
+
+* 聚焦一周 * 2026-07-31 * 11:08 pm * 集誌社記者
+
+分享：
+
+AllRightsReserved（ARR）原定於明日（ 8 月 1 日）至 9 月 6 日，在尖沙咀 K11 MUSEA 及海濱舉辦「CHIIKAWA ARTIVERSE」，當中包括 CHIKAWA 旋轉木馬裝置，體驗門票原價 550 元。不過 ARR 今日宣布 ，逐轉木馬裝置將不會轉動，改為靜態拍照區，會安排全額退款或部分退款、改與木馬合照。
+
+ARR 晚上發聲明及致歉，指基於安全考量， CHIIKAWA ARTIVERSE 的旋轉木馬將不會轉動，改為靜態拍照區，向受影響的市民致歉。
+
+公司指過去兩星期，香港經歷颱風及暴雨天氣挑戰，單位每日安排專業人員檢查及維護旋轉木馬；而在今日的例行檢查中，團隊發現裝置運轉時出現異常雜聲，檢查後確認結構整體安全。經審慎評估後，確認裝置要進一步修繕，決定停用旋轉功能，僅開放作為靜態拍照及打卡區。
+
+主辦單位今宣布，CHIIKAWA ARTIVERSE 的旋轉木馬將不會轉動，改為僅供靜態打卡。(AllRightsReserved 相片）
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/07/chikawa-1024x639.jpg"></div><p align="center"><em>Image 5</em></p>
+
+ARR 指為保障持票人權益，將提供特別退款安排，持票人可選擇全額退款取消參觀，或選擇退回體驗價值 130 元、獲進入拍照區並坐上木馬拍照，亦可獲木馬紀念卡，作為額外補償。根據網上售票平台，活動原設三類門票，其中 550 元套票包括價值 130 元的「木馬座席券」、參觀展覽的一般門票、紀念卡等；其餘 420 元的套票及一般門票，只包括觀賞旋轉木馬。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261210-YIK_6835-500x262.jpeg"></div><p align="center"><em>Image 7</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_Xmas_CWB-01-1-e1798037882405-500x263.jpeg?v=1798037888"></div><p align="center"><em>Image 8</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/RRR-500x263.jpg"></div><p align="center"><em>Image 9</em></p>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-19-1-e1798025295776-500x263.jpeg?v=1798025301"></div><p align="center"><em>Image 10</em></p>
+
+Prev Previous 林榮基告別禮｜「書枱不屈膝」 家屬代領總統褒揚令 骨灰葬台灣北海岸 「像在香港一樣看海」
+
+Next 彩虹邨重建｜漫畫世界 最後分店結業 笑對起跌 清貨答謝 「任何嘢都會有終結一日」Next
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg"></div><p align="center"><em>Image 11</em></p>
+
+一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
+
+* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2023/08/Payme-500x237.png"></div><p align="center"><em>Image 6</em></p>
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a

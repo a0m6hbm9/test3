@@ -1,3 +1,13 @@
+### Catherine Pollard sworn in as UN's first female interim leader
+
+*2026-12-24 00:11*
+
+The temporary appointment came after the world's most powerful nations failed to agree on a UN chief ⁠despite months ⁠of diplomatic negotiations.
+
+標籤：News
+
+
+---
 ### Steinmeier: German democracy 'stronger than some believe'
 
 *2026-12-23 23:04*
@@ -150,6 +160,7 @@ At least two people were killed in Kyiv, and Russian attacks on the southern Ukr
 
 標籤：News
 
+<<<<<<< HEAD
 ### Ukraine: IMF releases $1.6 billion, warns debt remains 'unsustainable'
 
 *2026-12-23 04:04*
@@ -158,6 +169,10 @@ The IMF approved another $1.6 billion for Kyiv but warned that public debt could
 
 標籤：News
 
+=======
+
+---
+>>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### Christmas comes early for Spain's El Gordo lottery winners
 
 *2026-12-22 20:34*
