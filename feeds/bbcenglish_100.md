@@ -14,14 +14,6 @@ Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears
 
 
 ---
-### Drone restrictions introduced at over 150 UK defence sites
-
-*2026-12-24 09:11*
-
-The airspace restrictions follow a string of high-profile incidents at military bases in recent months.
-
-
----
 ### Flu cases in hospital ease ahead of Christmas but numbers remain high
 
 *2026-12-24 12:08*
@@ -38,11 +30,11 @@ A country music superstar, a British cinema icon and a US civil rights pioneer a
 
 
 ---
-### Nasa shares image of 'Christmas Tree' star cluster
+### At least 19 people killed in suicide bombing at Pakistan funeral
 
-*2026-12-24 14:22*
+*2026-12-24 15:31*
 
-The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.
+Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.
 
 
 ---
@@ -54,11 +46,19 @@ Australians shared footage of the summer snowfall in the Snowy Mountains, home t
 
 
 ---
-### At least 19 people killed in suicide bombing at Pakistan funeral
+### Nasa shares image of 'Christmas Tree' star cluster
 
-*2026-12-24 15:31*
+*2026-12-24 14:22*
 
-Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.
+The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.
+
+
+---
+### Drone restrictions introduced at over 150 UK defence sites
+
+*2026-12-24 09:11*
+
+The airspace restrictions follow a string of high-profile incidents at military bases in recent months.
 
 
 ---
@@ -70,6 +70,14 @@ In a statement, the company justified its decision by claiming Ukraine had engag
 
 
 ---
+### Tube strike on New Year's Eve called off
+
+*2026-12-24 17:53*
+
+The day of industrial action by the TSSA union would have affected services on the Piccadilly line.
+
+
+---
 ### Medal thieves are scum of the earth, MP Carns says
 
 *2026-12-24 12:32*
@@ -78,19 +86,11 @@ Ex-armed forces minister Al Carns hopes a £50,000 reward will make the thieves 
 
 
 ---
-### Tube strike on New Year's Eve called off
+### Where's Santa? Follow his sleigh with US military's annual tracker
 
-*2026-12-24 16:51*
+*2026-12-24 18:08*
 
-The day of industrial action by the TSSA union would have affected services on the Piccadilly line.
-
-
----
-### In Pictures: Final and biggest supermoon of 2026 brightens night sky around the world
-
-*2026-12-24 02:24*
-
-December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.
+The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.
 
 
 ---
@@ -110,6 +110,14 @@ The contents of the King's message is being kept under wraps, but the Hawkstone 
 
 
 ---
+### In Pictures: Final and biggest supermoon of 2026 brightens night sky around the world
+
+*2026-12-24 02:24*
+
+December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.
+
+
+---
 ### Grotto believed to be birthplace of Jesus gets first makeover for 600 years
 
 *2026-12-24 06:01*
@@ -126,14 +134,6 @@ Zoe Sugg suddenly stopped posting in 2025 and acknowledged her millions of fans 
 
 
 ---
-### Watch: Santa takes to the slopes, seas and skies around the world
-
-*2026-12-24 02:57*
-
-Skiing in Maine, surfing in Florida, swimming in Rio – Santas take on the festive season right across the world, reaching communities in their own special way.
-
-
----
 ### 'Isolating' but 'hopeful': Making the most of Christmas without a job
 
 *2026-12-24 07:51*
@@ -142,7 +142,7 @@ Christmas comes with new challenges and opportunities for young people not in em
 
 
 ---
-### When do shops shut on Christmas Eve and will parcels be delivered today? Your essential guide to Christmas
+### Which shops are still open on Christmas Eve and when will post be delivered again? Your essential guide to Christmas
 
 *2026-12-24 01:26*
 
@@ -230,19 +230,11 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 
 
 ---
-### Barry to remain with England as Ipswich move off
+### Take on BBC Sport's Christmas crossword
 
-*2026-12-24 12:59*
+*2026-12-24 06:27*
 
-Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.
-
-
----
-### How England might reshuffle with Tribe 'in isolation' after illness
-
-*2026-12-24 13:26*
-
-Asa Tribe misses England training on Thursday and is a doubt to play in the second Test against South Africa, beginning on Boxing Day.
+All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.
 
 
 ---
@@ -262,6 +254,22 @@ BBC Sport analyses Beauden Barrett's move to Bristol - and you can have your say
 
 
 ---
+### Barry to remain with England as Ipswich move off
+
+*2026-12-24 12:59*
+
+Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.
+
+
+---
+### How England might reshuffle with Tribe 'in isolation' after illness
+
+*2026-12-24 13:26*
+
+Asa Tribe misses England training on Thursday and is a doubt to play in the second Test against South Africa, beginning on Boxing Day.
+
+
+---
 ### Sutton's predictions v Everything Everything drummer Michael Spearman
 
 *2026-12-24 13:56*
@@ -275,11 +283,3 @@ BBC Sport football expert Chris Sutton takes on Everything Everything drummer Mi
 *2026-12-24 09:29*
 
 British world champion Chantelle Cameron will swap festive traditions for a Christmas Day rematch with American Mikaela Mayer in Dubai.
-
-
----
-### Yeboah, Asprilla, Wanchope - who is your club's cult hero?
-
-*2026-12-24 06:20*
-
-Every club has a cult hero. We've remembered 10 of the Premier League's greatest, and would love to hear your stories, too.

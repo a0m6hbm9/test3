@@ -2908,7 +2908,7 @@ DW進一步蒐集整理Threads平台曾出現「紅熊沈伯洋」形象的AI政
 
 對此，政治傳播學者張賀鈞稱之為「可愛卻有毒性的東西」（kawaii toxicity）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79954182_605.jpg&q=75"></div><p align="center"><em>圖為「Pa Yu Ting」（@tingpayu）在2026年9月2日發佈的AI影片截圖，截圖日期為2026年11月10日。該帳號已因不明原因消失。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79954182_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為「Pa Yu Ting」（@tingpayu）在2026年9月2日發佈的AI影片截圖，截圖日期為2026年11月10日。該帳號已因不明原因消失。</em></p>
 
 隨著台北市長選戰成為話題焦點，Threads平台上的AI政治迷因也緊跟時事。此截圖的影片顯然是影射蔡英文在9月1日陪同沈伯洋登記參選、致贈船舵一事，隔天（9月2日）「Pa Yu Ting」（@tingpayu）便在Threads發佈此AI影片。 圖片來源： Threads/tingpayu
 

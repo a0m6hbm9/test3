@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-24T17:33:06+00:00</updated>
+  <updated>2026-12-24T18:08:52+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -31,16 +31,6 @@
     <published>2026-12-24T12:22:55+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c39wwrknqlg8o</id>
-    <title>Drone restrictions introduced at over 150 UK defence sites</title>
-    <updated>2026-12-24T09:11:03+00:00</updated>
-    <content type="html"><![CDATA[<p>The airspace restrictions follow a string of high-profile incidents at military bases in recent months.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c39wwrknqlg8o"/>
-    <summary>The airspace restrictions follow a string of high-profile incidents at military bases in recent months.</summary>
-    <published>2026-12-24T09:11:03+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o</id>
     <title>Flu cases in hospital ease ahead of Christmas but numbers remain high</title>
     <updated>2026-12-24T12:08:05+00:00</updated>
@@ -61,14 +51,14 @@
     <published>2026-12-24T00:09:06+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cr200g58l81yo</id>
-    <title>Nasa shares image of 'Christmas Tree' star cluster</title>
-    <updated>2026-12-24T14:22:48+00:00</updated>
-    <content type="html"><![CDATA[<p>The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.
+    <id>https://www.bbc.co.uk/news/articles/c3j44v14x8wzo</id>
+    <title>At least 19 people killed in suicide bombing at Pakistan funeral</title>
+    <updated>2026-12-24T15:31:12+00:00</updated>
+    <content type="html"><![CDATA[<p>Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cr200g58l81yo"/>
-    <summary>The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.</summary>
-    <published>2026-12-24T14:22:48+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c3j44v14x8wzo"/>
+    <summary>Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.</summary>
+    <published>2026-12-24T15:31:12+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/cm799zrlxxx2o</id>
@@ -81,14 +71,24 @@
     <published>2026-12-24T17:33:06+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c3j44v14x8wzo</id>
-    <title>At least 19 people killed in suicide bombing at Pakistan funeral</title>
-    <updated>2026-12-24T15:31:12+00:00</updated>
-    <content type="html"><![CDATA[<p>Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.
+    <id>https://www.bbc.co.uk/news/articles/cr200g58l81yo</id>
+    <title>Nasa shares image of 'Christmas Tree' star cluster</title>
+    <updated>2026-12-24T14:22:48+00:00</updated>
+    <content type="html"><![CDATA[<p>The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c3j44v14x8wzo"/>
-    <summary>Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.</summary>
-    <published>2026-12-24T15:31:12+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cr200g58l81yo"/>
+    <summary>The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.</summary>
+    <published>2026-12-24T14:22:48+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c39wwrknqlg8o</id>
+    <title>Drone restrictions introduced at over 150 UK defence sites</title>
+    <updated>2026-12-24T09:11:03+00:00</updated>
+    <content type="html"><![CDATA[<p>The airspace restrictions follow a string of high-profile incidents at military bases in recent months.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c39wwrknqlg8o"/>
+    <summary>The airspace restrictions follow a string of high-profile incidents at military bases in recent months.</summary>
+    <published>2026-12-24T09:11:03+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cxyvv777r1rdo</id>
@@ -101,6 +101,16 @@
     <published>2026-12-24T12:52:12+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmx22dwlgl5qo</id>
+    <title>Tube strike on New Year's Eve called off</title>
+    <updated>2026-12-24T17:53:39+00:00</updated>
+    <content type="html"><![CDATA[<p>The day of industrial action by the TSSA union would have affected services on the Piccadilly line.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmx22dwlgl5qo"/>
+    <summary>The day of industrial action by the TSSA union would have affected services on the Piccadilly line.</summary>
+    <published>2026-12-24T17:53:39+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c63rrxpgqpnro</id>
     <title>Medal thieves are scum of the earth, MP Carns says</title>
     <updated>2026-12-24T12:32:28+00:00</updated>
@@ -111,24 +121,14 @@
     <published>2026-12-24T12:32:28+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmx22dwlgl5qo</id>
-    <title>Tube strike on New Year's Eve called off</title>
-    <updated>2026-12-24T16:51:34+00:00</updated>
-    <content type="html"><![CDATA[<p>The day of industrial action by the TSSA union would have affected services on the Piccadilly line.
+    <id>https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o</id>
+    <title>Where's Santa? Follow his sleigh with US military's annual tracker</title>
+    <updated>2026-12-24T18:08:52+00:00</updated>
+    <content type="html"><![CDATA[<p>The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmx22dwlgl5qo"/>
-    <summary>The day of industrial action by the TSSA union would have affected services on the Piccadilly line.</summary>
-    <published>2026-12-24T16:51:34+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo</id>
-    <title>In Pictures: Final and biggest supermoon of 2026 brightens night sky around the world</title>
-    <updated>2026-12-24T02:24:17+00:00</updated>
-    <content type="html"><![CDATA[<p>December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo"/>
-    <summary>December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.</summary>
-    <published>2026-12-24T02:24:17+00:00</published>
+    <link href="https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o"/>
+    <summary>The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.</summary>
+    <published>2026-12-24T18:08:52+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/crz66w6djndjo</id>
@@ -151,6 +151,16 @@
     <published>2026-12-23T22:00:01+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo</id>
+    <title>In Pictures: Final and biggest supermoon of 2026 brightens night sky around the world</title>
+    <updated>2026-12-24T02:24:17+00:00</updated>
+    <content type="html"><![CDATA[<p>December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo"/>
+    <summary>December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.</summary>
+    <published>2026-12-24T02:24:17+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c5744lpv293jo</id>
     <title>Grotto believed to be birthplace of Jesus gets first makeover for 600 years</title>
     <updated>2026-12-24T06:01:20+00:00</updated>
@@ -171,16 +181,6 @@
     <published>2026-12-24T11:35:53+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/ck0jj8g2wd86o</id>
-    <title>Watch: Santa takes to the slopes, seas and skies around the world</title>
-    <updated>2026-12-24T02:57:57+00:00</updated>
-    <content type="html"><![CDATA[<p>Skiing in Maine, surfing in Florida, swimming in Rio – Santas take on the festive season right across the world, reaching communities in their own special way.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/ck0jj8g2wd86o"/>
-    <summary>Skiing in Maine, surfing in Florida, swimming in Rio – Santas take on the festive season right across the world, reaching communities in their own special way.</summary>
-    <published>2026-12-24T02:57:57+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cr62p6vgvjyxo</id>
     <title>'Isolating' but 'hopeful': Making the most of Christmas without a job</title>
     <updated>2026-12-24T07:51:44+00:00</updated>
@@ -192,7 +192,7 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6n839e57d0no</id>
-    <title>When do shops shut on Christmas Eve and will parcels be delivered today? Your essential guide to Christmas</title>
+    <title>Which shops are still open on Christmas Eve and when will post be delivered again? Your essential guide to Christmas</title>
     <updated>2026-12-24T01:26:32+00:00</updated>
     <content type="html"><![CDATA[<p>From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.
 </p>]]></content>
@@ -301,24 +301,14 @@
     <published>2026-12-21T22:01:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/c674480gm220o</id>
-    <title>Barry to remain with England as Ipswich move off</title>
-    <updated>2026-12-24T12:59:24+00:00</updated>
-    <content type="html"><![CDATA[<p>Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.
+    <id>https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo</id>
+    <title>Take on BBC Sport's Christmas crossword</title>
+    <updated>2026-12-24T06:27:38+00:00</updated>
+    <content type="html"><![CDATA[<p>All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/c674480gm220o"/>
-    <summary>Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.</summary>
-    <published>2026-12-24T12:59:24+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/ck0eenxq137jo</id>
-    <title>How England might reshuffle with Tribe 'in isolation' after illness</title>
-    <updated>2026-12-24T13:26:21+00:00</updated>
-    <content type="html"><![CDATA[<p>Asa Tribe misses England training on Thursday and is a doubt to play in the second Test against South Africa, beginning on Boxing Day.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/ck0eenxq137jo"/>
-    <summary>Asa Tribe misses England training on Thursday and is a doubt to play in the second Test against South Africa, beginning on Boxing Day.</summary>
-    <published>2026-12-24T13:26:21+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo"/>
+    <summary>All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.</summary>
+    <published>2026-12-24T06:27:38+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o</id>
@@ -341,6 +331,26 @@
     <published>2026-12-24T15:50:15+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/c674480gm220o</id>
+    <title>Barry to remain with England as Ipswich move off</title>
+    <updated>2026-12-24T12:59:24+00:00</updated>
+    <content type="html"><![CDATA[<p>Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/c674480gm220o"/>
+    <summary>Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.</summary>
+    <published>2026-12-24T12:59:24+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/cricket/articles/ck0eenxq137jo</id>
+    <title>How England might reshuffle with Tribe 'in isolation' after illness</title>
+    <updated>2026-12-24T13:26:21+00:00</updated>
+    <content type="html"><![CDATA[<p>Asa Tribe misses England training on Thursday and is a doubt to play in the second Test against South Africa, beginning on Boxing Day.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/ck0eenxq137jo"/>
+    <summary>Asa Tribe misses England training on Thursday and is a doubt to play in the second Test against South Africa, beginning on Boxing Day.</summary>
+    <published>2026-12-24T13:26:21+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo</id>
     <title>Sutton's predictions v Everything Everything drummer Michael Spearman</title>
     <updated>2026-12-24T13:56:24+00:00</updated>
@@ -359,15 +369,5 @@
     <link href="https://www.bbc.co.uk/sport/boxing/articles/cwkgr4v3kz3go"/>
     <summary>British world champion Chantelle Cameron will swap festive traditions for a Christmas Day rematch with American Mikaela Mayer in Dubai.</summary>
     <published>2026-12-24T09:29:45+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/c5vg21m8emlro</id>
-    <title>Yeboah, Asprilla, Wanchope - who is your club's cult hero?</title>
-    <updated>2026-12-24T06:20:16+00:00</updated>
-    <content type="html"><![CDATA[<p>Every club has a cult hero. We've remembered 10 of the Premier League's greatest, and would love to hear your stories, too.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/c5vg21m8emlro"/>
-    <summary>Every club has a cult hero. We've remembered 10 of the Premier League's greatest, and would love to hear your stories, too.</summary>
-    <published>2026-12-24T06:20:16+00:00</published>
   </entry>
 </feed>

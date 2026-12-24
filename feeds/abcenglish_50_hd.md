@@ -1,3 +1,93 @@
+### My friendships in the water spilled into everyday life
+
+*2026-12-24 18:30*
+
+Connection rarely arrives all at once. It starts with one nervous step into the unknown, and then simply turning up.
+
+標籤：Wellbeing、Friendship
+
+
+---
+### The long and fraught road to rebooting Harry Potter
+
+*2026-12-24 18:30｜Velvet Winter*
+
+Hogwarts is opening its doors anew for the first time in 15 years, but some fans are still grappling with the author who created The Boy Who Lived.
+
+標籤：Television、Arts, Culture and Entertainment、Movies、Books
+
+
+---
+### Friday news quiz: A Royal Christmas, truckloads of prawns and festive fruit
+
+*2026-12-24 18:30*
+
+Think you know what happened this week in the news? Test yourself and find out.
+
+標籤：Arts, Culture and Entertainment
+
+
+---
+### Friendships, fathers and sons – Caliban's Sydney-Hobart journey
+
+*2026-12-24 18:30｜Andrew McGarry*
+
+Ian Creak has made many friendships through sailing; those connections continue this year on his Hobart-bound boat Caliban, including two father-and-son duos.
+
+標籤：Sailing、Sport
+
+
+---
+### Calls to expand use of air traffic control simulator to fix shortages
+
+*2026-12-24 18:30｜Harry Frost*
+
+A string of near-collisions, flight delays and cancellations in recent months has put the pressure faced by Australian air traffic controllers in the spotlight, with industry experts calling for a simulator only used for defence trainees to be shared with other aspiring controllers.
+
+標籤：Air Transport Industry、Air Incidents
+
+
+---
+### Collapse of Victorian energy company referred to federal police
+
+*2026-12-24 18:30｜Elise Kinsella*
+
+Cyanergy, which was put into administration in March, has been referred to authorities by its creditors who are owed about $17 million.
+
+標籤：Energy Industry、Crime
+
+
+---
+### What keeps It’s a Wonderful Life sparkling, 80 years on?
+
+*2026-12-24 18:30｜Stephen A Russell*
+
+Even though it debuted on December 20, 1946, it remains one of the most-watched films of the season, and that's not just at home over a glass of sherry and mince pies.
+
+標籤：Movies、Arts, Culture and Entertainment、Directors、Actors
+
+
+---
+### Rural communities fear 'flying blind' after mobile failures during fires
+
+*2026-12-24 18:30｜Jean Bell, Laura Mayers, and Jonathon Kendall*
+
+As Victoria's bushfire season kicks off, there are concerns power blackouts could again result in mobile phone outages.
+
+標籤：Disaster Preparedness、Mobile and Internet Access、Internet、Bushfires、Regional Communities
+
+
+---
+### How to watch and follow Australia and New Zealand in the Boxing Day Test
+
+*2026-12-24 18:30*
+
+Australia and New Zealand are in Melbourne for the Boxing Day Test. Here's everything you need to know before the first ball.
+
+標籤：Sport、Cricket
+
+
+---
 ### Dutch court bans sale of Meta glasses, citing privacy concerns
 
 *2026-12-24 12:59*
@@ -155,93 +245,3 @@ The latest data shows a 51.3 per cent uptick in COVID cases from October to Nove
 A taxi driver in a Riverland crash that killed him and a passenger fell asleep with passengers in the vehicle three months before the deadly incident, an inquest has heard.
 
 標籤：Courts、Road Accidents and Incidents、Road Transport Industry
-
-
----
-### Michelin's arrival brings booking spike, extra jobs and overseas visitors to SA
-
-*2026-12-24 04:24｜Olivia Mason*
-
-After a tough start to the year, one restaurateur says its Michelin Guide recognition has transformed the business.
-
-標籤：Hospitality Industry
-
-
----
-### Police confirm human remains found near Bundaberg
-
-*2026-12-24 04:14｜Tayla Larsen and Russell Varley*
-
-A homicide investigation has been launched after body parts were found in a package along a riverbank.
-
-標籤：Police
-
-
----
-### Dreams of a white Christmas as snow blankets parts of NSW
-
-*2026-12-24 03:34｜Jacinta Counihan*
-
-The NSW Snowy Mountains are living up to their name with summer snowfalls coming just in time for Christmas.
-
-標籤：Snow
-
-
----
-### Cummins and Hazlewood pass key training session ahead of Boxing Day
-
-*2026-12-24 03:34*
-
-Pat Cummins and Josh Hazlewood both show promising signs as they look to boost an Australian side depleted by injuries for the Boxing Day Test against New Zealand.
-
-標籤：Cricket、Sport
-
-
----
-### At least 50 Qantas domestic flights cancelled on Christmas Eve
-
-*2026-12-24 03:13｜Liana Walker*
-
-Currently there are confirmed cancelled flights across Melbourne, Brisbane, Sydney, Canberra, Hobart, Adelaide, Gold Coast and the Sunshine Coast.
-
-標籤：Holidays、Travel Preparation、Industrial Relations
-
-
----
-### Green light for $2b wind farm despite concerns over 'underdone' planning
-
-*2026-12-24 02:48｜Andrew Chounding*
-
-A West Australian energy developer gets the go-ahead for a 92-turbine wind farm in the state's Wheatbelt, with farmers who have signed on to the project confident it will help their properties.
-
-標籤：Wind Energy、State and Territory Government、Regional Communities
-
-
----
-### Betty wanted a cowboy outfit for Christmas. Her dad's reply is an NT classic
-
-*2026-12-24 02:44｜Matt Garrick*
-
-More than 30 years after it was first released, Chips Mackinolty's iconic artwork about the girl who wanted a cowboy outfit for Christmas lives on as a commentary on NT politics – and has now returned for a new exhibition.
-
-標籤：Art、Community and Society、History
-
-
----
-### Donald Trump to decide if Australian lamb should have higher tariffs
-
-*2026-12-24 02:12｜Lauren Bohane, Michael Condon, Emma Field, and Selina Green*
-
-The Australian lamb industry is pondering the repercussions of a possible hike in tariffs on product exported to the US, with the US president set to have the final say.
-
-標籤：Tariffs、Trade、Sheep Farming、Exports
-
-
----
-### Patient data stolen from dental clinic linked to the University of Melbourne
-
-*2026-12-24 02:03｜Nicole Asher*
-
-The Melbourne Dental Clinic says the data breach is not a cyber attack, but caused by two former employees.
-
-標籤：Cyber Security、Universities

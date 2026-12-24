@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-24T12:59:33+00:00</updated>
+  <updated>2026-12-24T18:30:00+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,138 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-25/swimming-gave-me-a-village-perspective/107284652</id>
+    <title>My friendships in the water spilled into everyday life</title>
+    <updated>2026-12-24T18:30:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Connection rarely arrives all at once. It starts with one nervous step into the unknown, and then simply turning up.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-25/swimming-gave-me-a-village-perspective/107284652"/>
+    <summary>Connection rarely arrives all at once. It starts with one nervous step into the unknown, and then simply turning up.</summary>
+    <category term="Wellbeing"/>
+    <category term="Friendship"/>
+    <published>2026-12-24T18:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-25/the-long-road-to-rebooting-harry-potter/107527768</id>
+    <title>The long and fraught road to rebooting Harry Potter</title>
+    <updated>2026-12-24T18:30:00+00:00</updated>
+    <author>
+      <name>Velvet Winter</name>
+    </author>
+    <content type="html"><![CDATA[<p>Hogwarts is opening its doors anew for the first time in 15 years, but some fans are still grappling with the author who created The Boy Who Lived.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-25/the-long-road-to-rebooting-harry-potter/107527768"/>
+    <summary>Hogwarts is opening its doors anew for the first time in 15 years, but some fans are still grappling with the author who created The Boy Who Lived.</summary>
+    <category term="Television"/>
+    <category term="Arts, Culture and Entertainment"/>
+    <category term="Movies"/>
+    <category term="Books"/>
+    <published>2026-12-24T18:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-25/news-quiz-december-25/107534428</id>
+    <title>Friday news quiz: A Royal Christmas, truckloads of prawns and festive fruit</title>
+    <updated>2026-12-24T18:30:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Think you know what happened this week in the news? Test yourself and find out.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-25/news-quiz-december-25/107534428"/>
+    <summary>Think you know what happened this week in the news? Test yourself and find out.</summary>
+    <category term="Arts, Culture and Entertainment"/>
+    <published>2026-12-24T18:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-25/friendships-fathers-sons-caliban-sydney-hobart-journey/107458142</id>
+    <title>Friendships, fathers and sons – Caliban's Sydney-Hobart journey</title>
+    <updated>2026-12-24T18:30:00+00:00</updated>
+    <author>
+      <name>Andrew McGarry</name>
+    </author>
+    <content type="html"><![CDATA[<p>Ian Creak has made many friendships through sailing; those connections continue this year on his Hobart-bound boat Caliban, including two father-and-son duos.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-25/friendships-fathers-sons-caliban-sydney-hobart-journey/107458142"/>
+    <summary>Ian Creak has made many friendships through sailing; those connections continue this year on his Hobart-bound boat Caliban, including two father-and-son duos.</summary>
+    <category term="Sailing"/>
+    <category term="Sport"/>
+    <published>2026-12-24T18:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-25/air-traffic-control-simulator-suggested-to-fix-industry-problems/107531352</id>
+    <title>Calls to expand use of air traffic control simulator to fix shortages</title>
+    <updated>2026-12-24T18:30:00+00:00</updated>
+    <author>
+      <name>Harry Frost</name>
+    </author>
+    <content type="html"><![CDATA[<p>A string of near-collisions, flight delays and cancellations in recent months has put the pressure faced by Australian air traffic controllers in the spotlight, with industry experts calling for a simulator only used for defence trainees to be shared with other aspiring controllers.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-25/air-traffic-control-simulator-suggested-to-fix-industry-problems/107531352"/>
+    <summary>A string of near-collisions, flight delays and cancellations in recent months has put the pressure faced by Australian air traffic controllers in the spotlight, with industry experts calling for a simulator only used for defence trainees to be shared with other aspiring controllers.</summary>
+    <category term="Air Transport Industry"/>
+    <category term="Air Incidents"/>
+    <published>2026-12-24T18:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-25/victoria-cyanergy-company-collapse-creditors/107530096</id>
+    <title>Collapse of Victorian energy company referred to federal police</title>
+    <updated>2026-12-24T18:30:00+00:00</updated>
+    <author>
+      <name>Elise Kinsella</name>
+    </author>
+    <content type="html"><![CDATA[<p>Cyanergy, which was put into administration in March, has been referred to authorities by its creditors who are owed about $17 million.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-25/victoria-cyanergy-company-collapse-creditors/107530096"/>
+    <summary>Cyanergy, which was put into administration in March, has been referred to authorities by its creditors who are owed about $17 million.</summary>
+    <category term="Energy Industry"/>
+    <category term="Crime"/>
+    <published>2026-12-24T18:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-25/australians-still-love-it-s-a-wonderful-life-movie/107535418</id>
+    <title>What keeps It’s a Wonderful Life sparkling, 80 years on?</title>
+    <updated>2026-12-24T18:30:00+00:00</updated>
+    <author>
+      <name>Stephen A Russell</name>
+    </author>
+    <content type="html"><![CDATA[<p>Even though it debuted on December 20, 1946, it remains one of the most-watched films of the season, and that's not just at home over a glass of sherry and mince pies.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-25/australians-still-love-it-s-a-wonderful-life-movie/107535418"/>
+    <summary>Even though it debuted on December 20, 1946, it remains one of the most-watched films of the season, and that's not just at home over a glass of sherry and mince pies.</summary>
+    <category term="Movies"/>
+    <category term="Arts, Culture and Entertainment"/>
+    <category term="Directors"/>
+    <category term="Actors"/>
+    <published>2026-12-24T18:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-25/rural-communities-fear-summer-bushfire-power-outages/107501354</id>
+    <title>Rural communities fear 'flying blind' after mobile failures during fires</title>
+    <updated>2026-12-24T18:30:00+00:00</updated>
+    <author>
+      <name>Jean Bell, Laura Mayers, and Jonathon Kendall</name>
+    </author>
+    <content type="html"><![CDATA[<p>As Victoria's bushfire season kicks off, there are concerns power blackouts could again result in mobile phone outages.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-25/rural-communities-fear-summer-bushfire-power-outages/107501354"/>
+    <summary>As Victoria's bushfire season kicks off, there are concerns power blackouts could again result in mobile phone outages.</summary>
+    <category term="Disaster Preparedness"/>
+    <category term="Mobile and Internet Access"/>
+    <category term="Internet"/>
+    <category term="Bushfires"/>
+    <category term="Regional Communities"/>
+    <published>2026-12-24T18:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-25/australia-new-zealand-boxing-day-test-melbourne-how-to-watch/107527480</id>
+    <title>How to watch and follow Australia and New Zealand in the Boxing Day Test</title>
+    <updated>2026-12-24T18:30:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Australia and New Zealand are in Melbourne for the Boxing Day Test. Here's everything you need to know before the first ball.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-25/australia-new-zealand-boxing-day-test-melbourne-how-to-watch/107527480"/>
+    <summary>Australia and New Zealand are in Melbourne for the Boxing Day Test. Here's everything you need to know before the first ball.</summary>
+    <category term="Sport"/>
+    <category term="Cricket"/>
+    <published>2026-12-24T18:30:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-24/dutch-court-bans-sale-of-meta-glasses/107536098</id>
     <title>Dutch court bans sale of Meta glasses, citing privacy concerns</title>
@@ -243,139 +375,5 @@
     <category term="Road Accidents and Incidents"/>
     <category term="Road Transport Industry"/>
     <published>2026-12-24T04:34:47+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/michelin-arrival-brings-booking-spike-extra-jobs-tourism/107534748</id>
-    <title>Michelin's arrival brings booking spike, extra jobs and overseas visitors to SA</title>
-    <updated>2026-12-24T04:24:05+00:00</updated>
-    <author>
-      <name>Olivia Mason</name>
-    </author>
-    <content type="html"><![CDATA[<p>After a tough start to the year, one restaurateur says its Michelin Guide recognition has transformed the business.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/michelin-arrival-brings-booking-spike-extra-jobs-tourism/107534748"/>
-    <summary>After a tough start to the year, one restaurateur says its Michelin Guide recognition has transformed the business.</summary>
-    <category term="Hospitality Industry"/>
-    <published>2026-12-24T04:24:05+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/police-confirm-human-remains-found-along-bundaberg-riverbank/107534944</id>
-    <title>Police confirm human remains found near Bundaberg</title>
-    <updated>2026-12-24T04:14:42+00:00</updated>
-    <author>
-      <name>Tayla Larsen and Russell Varley</name>
-    </author>
-    <content type="html"><![CDATA[<p>A homicide investigation has been launched after body parts were found in a package along a riverbank.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/police-confirm-human-remains-found-along-bundaberg-riverbank/107534944"/>
-    <summary>A homicide investigation has been launched after body parts were found in a package along a riverbank.</summary>
-    <category term="Police"/>
-    <published>2026-12-24T04:14:42+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/nsw-christmas-snow-falls-in-snowy-mountains/107534266</id>
-    <title>Dreams of a white Christmas as snow blankets parts of NSW</title>
-    <updated>2026-12-24T03:34:16+00:00</updated>
-    <author>
-      <name>Jacinta Counihan</name>
-    </author>
-    <content type="html"><![CDATA[<p>The NSW Snowy Mountains are living up to their name with summer snowfalls coming just in time for Christmas.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/nsw-christmas-snow-falls-in-snowy-mountains/107534266"/>
-    <summary>The NSW Snowy Mountains are living up to their name with summer snowfalls coming just in time for Christmas.</summary>
-    <category term="Snow"/>
-    <published>2026-12-24T03:34:16+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/cricket-cummins-hazlewood-set-for-boxing-day-return-australia/107535142</id>
-    <title>Cummins and Hazlewood pass key training session ahead of Boxing Day</title>
-    <updated>2026-12-24T03:34:03+00:00</updated>
-    <content type="html"><![CDATA[<p>Pat Cummins and Josh Hazlewood both show promising signs as they look to boost an Australian side depleted by injuries for the Boxing Day Test against New Zealand.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/cricket-cummins-hazlewood-set-for-boxing-day-return-australia/107535142"/>
-    <summary>Pat Cummins and Josh Hazlewood both show promising signs as they look to boost an Australian side depleted by injuries for the Boxing Day Test against New Zealand.</summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-24T03:34:03+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/qantas-flights-cancelled-christmas-eve/107534958</id>
-    <title>At least 50 Qantas domestic flights cancelled on Christmas Eve</title>
-    <updated>2026-12-24T03:13:01+00:00</updated>
-    <author>
-      <name>Liana Walker</name>
-    </author>
-    <content type="html"><![CDATA[<p>Currently there are confirmed cancelled flights across Melbourne, Brisbane, Sydney, Canberra, Hobart, Adelaide, Gold Coast and the Sunshine Coast.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/qantas-flights-cancelled-christmas-eve/107534958"/>
-    <summary>Currently there are confirmed cancelled flights across Melbourne, Brisbane, Sydney, Canberra, Hobart, Adelaide, Gold Coast and the Sunshine Coast.</summary>
-    <category term="Holidays"/>
-    <category term="Travel Preparation"/>
-    <category term="Industrial Relations"/>
-    <published>2026-12-24T03:13:01+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/darkan-wind-farm-latest-wa-renewable-project-approved/107533054</id>
-    <title>Green light for $2b wind farm despite concerns over 'underdone' planning</title>
-    <updated>2026-12-24T02:48:54+00:00</updated>
-    <author>
-      <name>Andrew Chounding</name>
-    </author>
-    <content type="html"><![CDATA[<p>A West Australian energy developer gets the go-ahead for a 92-turbine wind farm in the state's Wheatbelt, with farmers who have signed on to the project confident it will help their properties.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/darkan-wind-farm-latest-wa-renewable-project-approved/107533054"/>
-    <summary>A West Australian energy developer gets the go-ahead for a 92-turbine wind farm in the state's Wheatbelt, with farmers who have signed on to the project confident it will help their properties.</summary>
-    <category term="Wind Energy"/>
-    <category term="State and Territory Government"/>
-    <category term="Regional Communities"/>
-    <published>2026-12-24T02:48:54+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/chips-mackinolty-betty-cowboy-outfit-cartoon-darwin-exhibition/107529188</id>
-    <title>Betty wanted a cowboy outfit for Christmas. Her dad's reply is an NT classic</title>
-    <updated>2026-12-24T02:44:37+00:00</updated>
-    <author>
-      <name>Matt Garrick</name>
-    </author>
-    <content type="html"><![CDATA[<p>More than 30 years after it was first released, Chips Mackinolty's iconic artwork about the girl who wanted a cowboy outfit for Christmas lives on as a commentary on NT politics – and has now returned for a new exhibition.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/chips-mackinolty-betty-cowboy-outfit-cartoon-darwin-exhibition/107529188"/>
-    <summary>More than 30 years after it was first released, Chips Mackinolty's iconic artwork about the girl who wanted a cowboy outfit for Christmas lives on as a commentary on NT politics – and has now returned for a new exhibition.</summary>
-    <category term="Art"/>
-    <category term="Community and Society"/>
-    <category term="History"/>
-    <published>2026-12-24T02:44:37+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/us-trade-panel-recommends-increasing-tariffs-on-australian-lamb/107534178</id>
-    <title>Donald Trump to decide if Australian lamb should have higher tariffs</title>
-    <updated>2026-12-24T02:12:45+00:00</updated>
-    <author>
-      <name>Lauren Bohane, Michael Condon, Emma Field, and Selina Green</name>
-    </author>
-    <content type="html"><![CDATA[<p>The Australian lamb industry is pondering the repercussions of a possible hike in tariffs on product exported to the US, with the US president set to have the final say.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/us-trade-panel-recommends-increasing-tariffs-on-australian-lamb/107534178"/>
-    <summary>The Australian lamb industry is pondering the repercussions of a possible hike in tariffs on product exported to the US, with the US president set to have the final say.</summary>
-    <category term="Tariffs"/>
-    <category term="Trade"/>
-    <category term="Sheep Farming"/>
-    <category term="Exports"/>
-    <published>2026-12-24T02:12:45+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/melbourne-dental-clinic-data-breach-victoria-university-teaching/107534284</id>
-    <title>Patient data stolen from dental clinic linked to the University of Melbourne</title>
-    <updated>2026-12-24T02:03:17+00:00</updated>
-    <author>
-      <name>Nicole Asher</name>
-    </author>
-    <content type="html"><![CDATA[<p>The Melbourne Dental Clinic says the data breach is not a cyber attack, but caused by two former employees.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/melbourne-dental-clinic-data-breach-victoria-university-teaching/107534284"/>
-    <summary>The Melbourne Dental Clinic says the data breach is not a cyber attack, but caused by two former employees.</summary>
-    <category term="Cyber Security"/>
-    <category term="Universities"/>
-    <published>2026-12-24T02:03:17+00:00</published>
   </entry>
 </feed>
