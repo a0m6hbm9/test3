@@ -1,3 +1,13 @@
+### Suicide bomber kills at least 27, injures dozens at Pakistan funeral
+
+*2026-12-24 10:19*
+
+At least 27 people have been killed and more than 20 wounded after a suicide bomber launched an attack on mourners at a funeral in Pakistan.
+
+標籤：Terrorist Attacks、Unrest, Conflict and War、Terrorist Bombings
+
+
+---
 ### Job provider MatchWorks hit by cyber attack affecting 25,000 clients
 
 *2026-12-24 08:27｜Kate Ashton*
@@ -18,11 +28,11 @@ Hackers have been stealing the credit card details from online shoppers making p
 
 
 ---
-### Vision shows police officer mown down by car before death in custody
+### Video shows police officer mown down by car before death in custody
 
 *2026-12-24 08:01｜Rachel Hagan, Lucy Murray, Andrea Mayes, and Yousuf Shameel*
 
-Confronting police vision is released showing an officer being hit by a car on a street in an outback WA town, hours before the alleged driver died in police custody.
+Confronting police video footage is released showing an officer being hit by a car on a street in an outback WA town, hours before the alleged driver died in police custody.
 
 標籤：Crime、Accidents and Emergency Incidents、Police
 
@@ -235,13 +245,3 @@ The apparent agreement comes about a week after Donald Trump and Xi Jinping met 
 While children across Australia wake up to toys this Christmas, three sisters from a cattle station in WA's remote Pilbara have given Santa the tough ask of bringing them some rain.
 
 標籤：Christmas、Rural and Remote Communities、Human Interest
-
-
----
-### Man linked to Isla Bell's death pleads guilty to charges
-
-*2026-12-24 01:37｜Mikaela Ortolan and Kristian Silva*
-
-Marat Ganiev, 55, has pleaded guilty to charges relating to the death of 19-year-old Melbourne woman Isla Bell, whose remains were discovered at a tip in 2024.
-
-標籤：Courts

@@ -64,7 +64,7 @@ Published 24 December 2026 2:16 pm
 
 Published 24 December 2026 1:05 pm
 
-Updated 6 hrs ago, 2:50 pm
+Updated 7 hrs ago, 2:50 pm
 
 澳洲聯邦警察 (AFP) 主導的澳洲反剝削兒童中心 (ACCCE) 推出「聖誕科技檢查」指引，提醒家長及照顧者檢查孩子的新舊電子產品，尤其要留意家長監護、私隱及網上通訊功能。
 
@@ -108,7 +108,7 @@ Updated 6 hrs ago, 2:50 pm
 
 Published 24 December 2026 12:49 pm
 
-Updated 6 hrs ago, 2:55 pm
+Updated 7 hrs ago, 2:55 pm
 
 美國財政部長貝森特 (Scott Bessent) 於 12 月 23 日宣布，美國與中國達成共識，同意將原定下月屆滿的貿易休戰協議 (又稱「釜山協議」) 延長六個月，由 2027 年 1 月 10 日，順延至 2027 年 7 月 10 日。
 
@@ -464,7 +464,7 @@ SBS新闻回顾了过去一年影响澳大利亚政治格局的重大事件。 S
 
 Published 23 December 2026 9:06 am
 
-Updated 1 day ago, 9:13 am
+Updated 2 days ago, 9:13 am
 
 2026年，澳大利亚联邦政坛经历了悲剧冲击、一国党（One Nation）崛起，以及围绕移民、生活成本和住房问题展开的熟悉争论。
 

@@ -4,7 +4,7 @@
 
 人工智能提高了企业生产率，也让一些人丢了工作。研究显示，近年来 瑞士 约有两万人因此失业，拥有大学学位或高级职业资格的人也未能幸免。瑞士经济学家呼吁制定国家战略，加强职业培训，帮助劳动者适应就业市场的变化。
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/b61496bae303e0e6e023b9b24081391864ef432d-92576573.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>人工智能与失业：“我们需要一项国家战略。”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fb61496bae303e0e6e023b9b24081391864ef432d-92576573.jpg%3Fver%3Dd451f214&q=75"></div><p align="center"><em>人工智能与失业：“我们需要一项国家战略。”</em></p>
 
 人工智能与失业：“我们需要一项国家战略。” Keystone-SDA
 
@@ -28,9 +28,7 @@
 
 “最让我有信心的是，人工智能终于如人们长期期待的那样，提高了生产率，为瑞士的经济繁荣提供了支撑，”他说：“不过，令我担忧的是，瑞士有可能在技术上落后于人。”
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75"></div>
 
 
 ---
@@ -38,13 +36,11 @@
 
 *2026-12-24 08:20｜更新：2026-12-24 08:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92592247.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92592247.jpg%3Fver%3D3efb1488&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社白夏瓦24日电） 巴基斯坦西北部开柏普赫图赫瓦省一场葬礼今天发生爆炸，紧急应变单位等官员表示，事件造成至少10人死亡、19人受伤；省政府发言人则说有13人死亡、25人受伤。
 
 开柏普赫图赫瓦省（Khyber Pakhtunkhwa）政府发言人毕鲁（Simour Bilour）公布的伤亡人数为13死25伤，高于其他官员的说法。
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 当地紧急应变单位发言人费齐（Bilal Ahmed Faizi）指出，爆炸发生时民众正在进行葬礼祈祷，已造成10人死亡、19人受伤，部分伤者伤势危急。
 
@@ -57,8 +53,6 @@
 （法新社纽约24日电） 美国国会本周通过法案，严格限制中国取得用于训练尖端人工智慧（AI）系统的美国先进晶片。
 
 这些新措施也限制美国盟友向中国出口晶片制造技术，将如何影响全球贸易与科技业？
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 美国总统川普（Donald Trump）不排除动用否决权，并警告新法案「很可能引发大规模贸易战，甚至更糟」。
 
@@ -78,13 +72,11 @@
 
 *2026-12-24 08:05｜更新：2026-12-24 08:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92592262.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92592262.jpg%3Fver%3D905ac52a&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社东京24日电） 日本一名前自卫队员持刀闯入中国驻日本大使馆，并扬言会有其他爱国者杀害中国外交官，日本法院今天判他有罪，但给予缓刑。
 
 东京地方法院判处村田晃大（Kodai Murata）1年6个月徒刑，但考量他案发时的精神状态等因素，宣告缓刑。
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 村田晃大今年3月越过大使馆的带刺铁丝网围篱，并对馆内人员说：「日本的爱国者将代替诸神，赐你们一死。」
 
@@ -100,13 +92,11 @@
 
 *2026-12-24 07:35｜更新：2026-12-24 08:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92592129.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92592129.jpg%3Fver%3D5a29d8dc&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿23日电） 美国联邦法官今天暂缓执行川普政府的一项计画，这项计画拟遣返尚未取得美国永久居留权的索马利亚难民。
 
 联邦地区法院法官明俊（Myong Joun，音译）对「索马利亚难民遣返政策」发布行政暂缓令，效期到明年1月8日，让双方有时间提出论点。这项政策将影响4440名索马利亚难民。
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 明俊表示：「在这段期间，被告及他们的代理人不得实施或执行这项受到挑战的政策。」
 
@@ -128,7 +118,7 @@
 
 *2026-12-24 07:05｜更新：2026-12-24 07:40｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92591931.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92591931.jpg%3Fver%3D92908f3d&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社哈瓦那23日电） 美军在古巴外海展开演习，引发岛上居民恐惧、怀疑与反抗等不同反应。联合国也对双方「言辞升温」的风险表达关切，呼吁和平解决分歧。
 
@@ -152,13 +142,11 @@
 
 *2026-12-24 06:50｜更新：2026-12-24 07:41｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92591973.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92591973.jpg%3Fver%3D541f4f60&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社基辅23日电） 乌克兰与俄罗斯为期两天的耶诞停火协议正式生效，美国总统川普今天表示，他期待俄罗斯与乌克兰「完全履行」数小时前生效的停火协议。
 
 川普本月稍早曾分别与俄乌两国领导人通话，讨论停火事宜。
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 川普在停火开始时表示：「我希望双方都能完全履行承诺，也希望我们能以这次进展为基础，透过接下来的新年及东正教耶诞节停火，最终让这场可怕的战争落幕。」
 
@@ -170,13 +158,11 @@
 
 *2026-12-24 06:50｜更新：2026-12-24 08:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92592116.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92592116.jpg%3Fver%3D55ed2019&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社纽约23日电） 暴风雪、豪雨及强风吹袭美国各地，今天打乱数百万人的假期出行计画。今天是美国机场全年最繁忙的一天，危险天候预料将持续至耶诞节当天。
 
 联邦航空官员警告，鉴于天气预报显示天候恶劣，加上实际状况持续恶化，美国中部与东部主要机场将出现航班延误。 美国国家气象局（National Weather Service）表示，爱荷华州及美国中西部北侧部分地区已遭暴风雪侵袭，部分地区每小时降雪量高达2英迹ㄔ5公分）。
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 国家气象局指出，美国东北部预料将降下豪雨。纽泽西州州长因此呼吁驾驶，若道路因淹水而无法通行，务必掉头。
 
@@ -194,13 +180,11 @@
 
 *2026-12-24 06:50｜更新：2026-12-24 07:41｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92591988.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92591988.jpg%3Fver%3Dc33d411a&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社北京24日电） 中国地方当局表示，中国北部一座化工厂发生爆炸，今天仍有5人失踪；社群媒体用户说，大范围地区都感受到冲击波。
 
 网路影片显示，昨天深夜爆炸发生后，一团火球照亮夜空，屋内碎玻璃散落一地。法新社无法立即查证这些影片的真实性。
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 中国社群平台抖音的用户表示，他们在距离山西省事发地点数十公里外都感觉到震动。
 
@@ -216,7 +200,7 @@
 
 *2026-12-24 06:50｜更新：2026-12-24 07:41｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92591945.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92591945.jpg%3Fver%3D0dd16ad8&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社拉巴斯23日电） 玻利维亚国防部长表示，军方人员今天从一座金矿救出至少25名矿工，他们先前因豪雨引发暴洪而受困。
 
@@ -238,13 +222,11 @@
 
 *2026-12-24 06:50｜更新：2026-12-24 07:41｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92591959.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92591959.jpg%3Fver%3Dfad0b150&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社日内瓦23日电） 红十字国际委员会（ICRC）位于基辅的主要办公室今天遭无人机击中，这个人道组织对此强烈谴责，主席更强调：「不能再这样下去。」
 
 法新社记者在乌克兰首都看到，这栋建筑陷入火海。
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 总部设在日内瓦的红十字国际委员会发布声明说：「一架无人机击中红十字国际委员会在基辅的主要办公室。」
 
@@ -260,13 +242,11 @@
 
 *2026-12-24 06:35｜更新：2026-12-24 07:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92591791.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92591791.jpg%3Fver%3D511af301&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社伦敦24日电） 英国政府今天宣布，将限制另155处国防相关设施上空的空域，以因应「敌对无人机」日益升高的威胁。
 
 国会议员今年通过一项涵盖多项国防事务的新法案，让这项措施得以推动；在此之前，英国敏感军事地点也接连发生疑似无人机出没事件，引发高度关注。
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 这些事件包括英国皇家空军（Royal Air Force）拉肯希斯（Lakenheath）基地上空疑似出现未经授权的无人机活动。这座基地是美军战机进驻的数座基地之一，据报导，此事促使基地连夜将军机移入机库并强化掩体。
 
@@ -286,7 +266,7 @@
 
 *2026-12-24 06:05｜更新：2026-12-24 06:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92591773.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92591773.jpg%3Fver%3Dba8daa3a&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社纽约联合国总部23日电） 联合国安全理事会未能选出任期5年的新任秘书长，盖亚那外交官波拉德（Catherine Pollard）今天宣誓就任联合国临时秘书长。
 
@@ -312,13 +292,11 @@
 
 *2026-12-24 03:50｜更新：2026-12-24 04:10｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92591636.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92591636.jpg%3Fver%3D5a9fac9e&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社首尔24日电） 韩国最高法院今天维持前总统尹锡悦违反政治资金法案件的无罪判决。
 
 尹锡悦被控在2021年至2022年间，免费接受民调服务，作为协助特定候选人取得所属政党提名、参选国会补选的交换条件。
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 韩国最高法院在声明中表示：「最高法院维持下级法院的判决，判定被告违反政治资金法的指控不成立。」
 
@@ -336,13 +314,11 @@
 
 *2026-12-24 03:50｜更新：2026-12-24 04:10｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92591622.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92591622.jpg%3Fver%3D6328ca75&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社首尔24日电） 韩国最高法院今天裁定，人工智慧（AI）晶片大亨崔泰源须支付前妻7亿600万美元，为这起历时多年的离婚财产分配官司划下句点。
 
 崔泰源（Chey Tae-won）是SK集团会长，旗下拥有全球记忆体晶片大厂SK海力士（SK hynix）。SK海力士是韩国科技导向经济的支柱，其产品是AI产业不可或缺的一环。
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 今天的裁决，为崔泰源与卢素英（Roh Soh-yeong）自2017年展开的诉讼划下句点。卢素英是韩国前总统卢泰愚（Roh Tae-woo）的女儿，卢泰愚于1988年至1993年执政。
 
@@ -370,7 +346,7 @@ SK集团一名代表告诉法新社：「最高法院已维持下级法院的判
 
 *2026-12-24 03:05｜更新：2026-12-24 03:45｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92591604.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92591604.jpg%3Fver%3Dd35c8f1e&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社巴黎23日电） 法国艾里赛宫今天宣布，2027年总统大选将提前一周于4月11日及25日举行，以避免第二轮投票日落在政治色彩浓厚的五一劳动节示威隔天。
 
@@ -400,7 +376,7 @@ SK集团一名代表告诉法新社：「最高法院已维持下级法院的判
 
 *2026-12-24 02:05｜更新：2026-12-24 02:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92591484.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92591484.jpg%3Fver%3D0029e87b&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社棕榈滩23日电） 美国总统川普今天签署一项农业法案，延长农业计画，并延后实施共和党主导的粮食援助改革。在民主党即将掌控国会之际，两党议员罕见携手通过法案。
 
@@ -428,13 +404,11 @@ SK集团一名代表告诉法新社：「最高法院已维持下级法院的判
 
 *2026-12-23 22:35｜更新：2026-12-23 23:10｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92591291.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92591291.jpg%3Fver%3D38a40fc7&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿23日综合外电报导）美国太空探索科技公司（SpaceX）今天首度承认，曾对乌克兰境内「星链」终端机限速，以阻挡未经许可的无人机使用。
 
 乌克兰官员今年曾多次抱怨，「星链」（Starlink）卫星网路系统遭限速，妨碍防御俄军攻击的能力。
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 然而，外界一直混淆乌克兰遭遇的问题，究竟是出在SpaceX的商用卫星网路「星链」，还是由美军监管的「星盾」（Starshield）。
 
@@ -454,13 +428,11 @@ SpaceX将这些合约称为「星盾漫游」（Starshield Roaming），目的�
 
 *2026-12-23 22:20｜更新：2026-12-23 22:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92591253.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92591253.jpg%3Fver%3Df7caa587&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社巴黎23日电） 美国总统川普今天发文悼念影星克林伊斯威特（Clint Eastwood），盛赞他勇于在好莱坞为保守派思想发声，实在「棒透了」。
 
 好莱坞巨星克林伊斯威特以96岁高龄辞世后，川普今天盛赞这位演员兼导演「棒透了」，尤其推崇他的保守政治立场。
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 川普在自家「真实社群」（Truth Social）平台发文表示：「克林伊斯威特棒透了！『黄昏三镖客』（The Good, the Bad, and the Ugly）是我毕生最爱电影之一。他有着独一无二的风格，在所有人当中最酷！」
 
@@ -474,13 +446,11 @@ SpaceX将这些合约称为「星盾漫游」（Starshield Roaming），目的�
 
 *2026-12-23 21:50｜更新：2026-12-23 22:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92591200.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92591200.jpg%3Fver%3D57c927d7&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社基辅23日电） 乌克兰外交部长西比哈（Andriy Sybiga）表示，在俄乌耶诞停火预定生效前数小时，俄罗斯于今天晚间发动攻击，导致红十字国际委员会（ICRC）基辅总部起火。
 
 法新社记者在基辅目击，红十字国际委员会基辅总部遭攻击后陷入火海。西比哈指出，红十字国际委员会一栋建筑物「严重受损」，目前没有传出人员伤亡。
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 红十字国际委员会对此发出强烈谴责，该组织主席艾格尔（Mirjana Spoljaric Egger）在攻击后发布声明表示：「这种情况不能再继续下去。」
 
@@ -494,13 +464,11 @@ SpaceX将这些合约称为「星盾漫游」（Starshield Roaming），目的�
 
 *2026-12-23 15:20｜更新：2026-12-23 15:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92590223.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92590223.jpg%3Fver%3D60be5a5e&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社曼谷23日电） 华府方面指出，日本已经将一名遭美国通缉的中国籍苏姓男子引渡赴美。他涉嫌在东南亚经营网路诈骗中心，相关犯罪组织从美国民众手中骗取数以十亿美元。
 
 法新社报导，美国检方表示，37岁的苏元淼（Su Yuanmiao，音译）在缅甸境内多个园区主导加密货币投资诈骗；据报这些园区内有超过1万人从事诈骗相关工作。
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 美国哥伦比亚特区联邦检察官办公室昨天发布声明称，来自中国福建省的苏元淼被控共谋电信诈欺和共谋洗钱等罪名，他已于21日引渡至美国。
 
@@ -514,13 +482,11 @@ SpaceX将这些合约称为「星盾漫游」（Starshield Roaming），目的�
 
 *2026-12-23 14:20｜更新：2026-12-23 14:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92589718.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92589718.jpg%3Fver%3D207e015d&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社伊斯兰马巴德23日电） 巴基斯坦政府今天指出，已经于夜间空袭阿富汗东部2处「巴基斯坦塔利班」（Pakistani Taliban）据点，至少19人丧命。
 
 法新社报导，巴基斯坦新闻部长塔拉（Attaullah Tarar）在社群媒体X平台发文：「目标遭到精准摧毁，初步通报显示有19人死亡。」
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 塔拉声称，这些据点是由巴基斯坦塔利班在使用。
 
@@ -530,13 +496,11 @@ SpaceX将这些合约称为「星盾漫游」（Starshield Roaming），目的�
 
 *2026-12-23 13:50｜更新：2026-12-23 14:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92589440.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92589440.jpg%3Fver%3D4eba7eb1&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社首尔23日电） 韩国政府今天公布计画，将包括中央银行在内的174个机构迁出首尔，以缩小区域发展差距，此举引发央行员工强烈反弹，宣布对政府「全面开战」。
 
 韩国长期面临区域发展失衡问题，全国5100万人口中，约有半数集中在首尔首都圈，以寻求工作及教育机会。
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 韩国中央银行韩国银行（Bank of Korea）反对搬迁计画，计画公布后，央行员工走上街头，手持写有「停止政治干预！」及「别碰韩国银行！」的标语牌。
 
@@ -556,13 +520,11 @@ SpaceX将这些合约称为「星盾漫游」（Starshield Roaming），目的�
 
 *2026-12-23 09:50｜更新：2026-12-23 10:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92588135.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92588135.jpg%3Fver%3Dd0a0c8bd&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社与那国岛23日电） 随着日本政府加强防御，因应来自中国的潜在威胁，邻近台湾的日本与那国岛近年军事部署迅速扩大，这座人口约1600人的偏远岛屿战略地位重要。
 
 日本首相高市早苗领导的政府上周推动全面检讨国家安全战略，包括大幅提高国防支出。东京也计画在与那国岛部署中程飞弹，并透过基础建设补助及增加税收回馈地方政府。
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 与那国岛以半野生原生马匹及潜水活动闻名，但随着驻军与军事设施增加，居民逐渐担忧，岛上独特的生活型态与经济发展，未来可能愈来愈依赖军方。
 
@@ -586,13 +548,11 @@ SpaceX将这些合约称为「星盾漫游」（Starshield Roaming），目的�
 
 *2026-12-23 09:20｜更新：2026-12-23 10:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92588107.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92588107.jpg%3Fver%3Df7dbf674&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社基辅23日电） 俄罗斯夜间接连朝乌克兰发射多波弹道飞弹，造成多栋公寓大楼起火，首都基辅超过33万人无电可用。这波攻击发生时，距离耶诞节停火生效只剩下数个小时。
 
 俄罗斯在这场持续数小时的攻击中，发射近30枚弹道飞弹。乌克兰总统泽伦斯基（Volodymyr Zelenskyy）痛批俄罗斯「邪恶」、「渴望摧毁人命」。
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 乌克兰紧急救援单位发布声明表示，攻击自昨天深夜展开后，救援人员在基辅两栋不同建筑的瓦砾堆中，各寻获一具遗体。
 
@@ -614,13 +574,39 @@ SpaceX将这些合约称为「星盾漫游」（Starshield Roaming），目的�
 
 
 ---
+### 日内瓦酒驾引发交通事故发生率居瑞士首位
+
+*2026-12-23 08:30｜SWI swissinfo.ch*
+
+2025年 瑞士 共发生四千余起涉酒交通事故，事故总数虽有所下降，死亡人数也几乎减半，但造成人员伤亡的事故反而增加，其中自行车、电动自行车及电动滑板车等骑行者造成的严重事故占比接近一半。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fd3844d0ca83780f7112b8d86a02ec6cf7f0d7f12-92576252.jpg%3Fver%3D9f3ff02d&q=75"></div><p align="center"><em>日内瓦在与酒精相关的道路交通事故排行榜中位居榜首</em></p>
+
+2025年，瑞士道路上共发生4151起涉及酒后驾驶的交通事故。 Keystone-SDA
+
+瑞士汽车俱乐部(TCS)根据联邦公路局的数据进行分析后，于周一(12月21日)表示，瑞士全国平均每万人发生0.47起此类事故。日内瓦之后依次是巴塞尔城市州和提契诺州，每万人分别发生0.94起和0.84起。瓦莱州排名第四，其后是汝拉州和沃州。相比之下，下瓦尔登州和上瓦尔登州均未发生过任何涉及酒驾的严重交通事故。
+
+2025年，瑞士道路上共发生4151起涉及酒后驾驶的交通事故，比上一年减少了2.3%。其中仅造成财产损失的事故减少了5.4%，但造成人员伤亡的事故增加了3.6%。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2024%2F08%2Ffoto-aus-einem-familienalbum-1960er-jahre-600x450-1.jpg%3Fver%3Dc3dba50e&q=75"></div><p align="center"><em>饮酒常常代表着宾主尽欢。上世纪60年代一个家庭的照片。</em></p>
+
+此内容发布于 2024年09月19日 酒这种饮料既能令人愉悦，也会让人上瘾，还曾被当作卫生饮品来替代水，甚至被视作清除肠道蠕虫的良药，自古以来，酒就与人类相伴。让我们从文化史角度来对这种日常有毒物质做一次浅显的了解。
+
+逾三分之二的涉酒交通事故由汽车驾驶者造成。然而在造成人员伤亡的事故中，情况有所不同：机动车驾驶者造成的事故占比略低于41%。相比之下，近49%的此类严重事故由自行车、电动自行车、电动滑板车和轻便摩托车骑行者造成。
+
+好消息是，瑞士全国涉及酒驾的致命交通事故死亡人数几乎减半。2024年有33人死于此类事故，而2025年降至17人。其中沃州死亡人数最多，为5人；其次是阿尔高州3人，弗里堡州2人。伯尔尼州、巴塞尔乡村州、圣加仑州、索洛图恩州、提契诺州、瓦莱州和苏黎世州各发生了1起致命事故。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75"></div>
+
+
+---
 ### 瑞士向德国军工企业采购防空系统
 
 *2026-12-23 08:30｜SWI swissinfo.ch*
 
 瑞士已向德国军工企业莱茵金属采购八套“天空游侠35”防空系统火力单元，每套都配备高射炮和指挥所，合同总额达数亿瑞郎。这项采购旨在加强瑞士对民用和军事关键基础设施的防空保护。
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/77801db347e5a7c9c0445b0efcb99e5cc8bc1135-92582307.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>瑞士将采购八套“天空游侠35”防空系统火力单元。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2F77801db347e5a7c9c0445b0efcb99e5cc8bc1135-92582307.jpg%3Fver%3Dd3d7235a&q=75"></div><p align="center"><em>瑞士将采购八套“天空游侠35”防空系统火力单元。</em></p>
 
 瑞士将采购八套“天空游侠35”防空系统火力单元。 Keystone-SDA
 
@@ -636,37 +622,7 @@ SpaceX将这些合约称为「星盾漫游」（Starshield Roaming），目的�
 
 信息来源： 联邦军备局新闻稿(英) 外部链接
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=1200&ssl=1&quality=75"></div>
-
-
----
-### 日内瓦酒驾引发交通事故发生率居瑞士首位
-
-*2026-12-23 08:30｜SWI swissinfo.ch*
-
-2025年 瑞士 共发生四千余起涉酒交通事故，事故总数虽有所下降，死亡人数也几乎减半，但造成人员伤亡的事故反而增加，其中自行车、电动自行车及电动滑板车等骑行者造成的严重事故占比接近一半。
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/d3844d0ca83780f7112b8d86a02ec6cf7f0d7f12-92576252.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>日内瓦在与酒精相关的道路交通事故排行榜中位居榜首</em></p>
-
-2025年，瑞士道路上共发生4151起涉及酒后驾驶的交通事故。 Keystone-SDA
-
-瑞士汽车俱乐部(TCS)根据联邦公路局的数据进行分析后，于周一(12月21日)表示，瑞士全国平均每万人发生0.47起此类事故。日内瓦之后依次是巴塞尔城市州和提契诺州，每万人分别发生0.94起和0.84起。瓦莱州排名第四，其后是汝拉州和沃州。相比之下，下瓦尔登州和上瓦尔登州均未发生过任何涉及酒驾的严重交通事故。
-
-2025年，瑞士道路上共发生4151起涉及酒后驾驶的交通事故，比上一年减少了2.3%。其中仅造成财产损失的事故减少了5.4%，但造成人员伤亡的事故增加了3.6%。
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2024/08/foto-aus-einem-familienalbum-1960er-jahre-600x450-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>饮酒常常代表着宾主尽欢。上世纪60年代一个家庭的照片。</em></p>
-
-此内容发布于 2024年09月19日 酒这种饮料既能令人愉悦，也会让人上瘾，还曾被当作卫生饮品来替代水，甚至被视作清除肠道蠕虫的良药，自古以来，酒就与人类相伴。让我们从文化史角度来对这种日常有毒物质做一次浅显的了解。
-
-逾三分之二的涉酒交通事故由汽车驾驶者造成。然而在造成人员伤亡的事故中，情况有所不同：机动车驾驶者造成的事故占比略低于41%。相比之下，近49%的此类严重事故由自行车、电动自行车、电动滑板车和轻便摩托车骑行者造成。
-
-好消息是，瑞士全国涉及酒驾的致命交通事故死亡人数几乎减半。2024年有33人死于此类事故，而2025年降至17人。其中沃州死亡人数最多，为5人；其次是阿尔高州3人，弗里堡州2人。伯尔尼州、巴塞尔乡村州、圣加仑州、索洛图恩州、提契诺州、瓦莱州和苏黎世州各发生了1起致命事故。
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75"></div>
 
 
 ---
@@ -676,7 +632,7 @@ SpaceX将这些合约称为「星盾漫游」（Starshield Roaming），目的�
 
 瑞士 投资机构Ethos基金会调研发现，多数瑞士大型上市公司未按国家披露纳税情况，使投资者难以全面评估企业的税务风险。随着欧盟新规实施，多家瑞士大型企业将在年底前首次公布国别税务报告。
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/ec1717975118cccb9a9ffa66a795c6e52866f83f-92570718.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>72%的大型企业税务信息披露不完整。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fec1717975118cccb9a9ffa66a795c6e52866f83f-92570718.jpg%3Fver%3Dbb99b5b5&q=75"></div><p align="center"><em>72%的大型企业税务信息披露不完整。</em></p>
 
 72%的大型企业税务信息披露不完整。 Keystone-SDA
 
@@ -688,9 +644,7 @@ Ethos基金会依据23项标准，对瑞士市场扩展指数(SMI Expanded Index
 
 欧盟的新规定有望提高企业的税务透明度。根据相关要求，许多瑞士大型企业必须在今年年底前首次公布按国家划分的税务报告。
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75"></div>
 
 
 ---
@@ -698,11 +652,9 @@ Ethos基金会依据23项标准，对瑞士市场扩展指数(SMI Expanded Index
 
 *2026-12-23 08:20｜更新：2026-12-23 08:40｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92587571.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92587571.jpg%3Fver%3D0ffd417b&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社巴黎22日电） 以沉默寡言硬汉闻名的影星兼导演克林伊斯威特今天辞世，享寿96岁。他2012年在共和党大会对着空椅子痛骂前总统欧巴马，成了演艺圈最令人印象深刻的政治站台演说之一。
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 身为好莱坞罕见的保守派，曾主演「荒野大镖客」（A Fistful of Dollars）与「紧急追捕令」（Dirty Harry）的冷峻枪手克林伊斯威特（Clint Eastwood），当年登上共和党全国代表大会舞台，原本预计要痛批时任民主党籍总统欧巴马（Barack Obama）。
 
@@ -760,13 +712,11 @@ Ethos基金会依据23项标准，对瑞士市场扩展指数(SMI Expanded Index
 
 *2026-12-23 08:05｜更新：2026-12-23 08:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92587554.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92587554.jpg%3Fver%3D2c697072&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社维尔纽斯22日电） 立陶宛国会今天通过法案，禁止俄罗斯与白俄罗斯公民在战略或军事设施附近购置房产，理由是担忧莫斯科与盟友明斯克带来的安全威胁。
 
 立陶宛外交部长布德里斯（Kestutis Budrys）在社群平台X上表示：「立陶宛正在堵住允许敌对政权施加影响力的漏洞。」
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 他透过声明表示：「俄罗斯与白俄罗斯持续威胁立陶宛的国家安全，不仅透过军事手段，也透过混合行动与挑衅。」他还指出：「我们不能让战略设施附近的房产被用于情报搜集。」
 
@@ -786,13 +736,11 @@ Ethos基金会依据23项标准，对瑞士市场扩展指数(SMI Expanded Index
 
 *2026-12-23 07:20｜更新：2026-12-23 07:40｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92587338.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92587338.jpg%3Fver%3Df6ad735d&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社基辅23日电） 俄罗斯加强以无人机和飞弹攻击乌克兰首都基辅，潘琴科－韦普希纳（Svitlana Panchenko-Vepshyna）一家收拾行李，离开基辅郊区的住家，搬到数百公里外、靠近罗马尼亚边界且相对安全的西部城市车尼夫契（Chernivtsi），准备在当地过耶诞假期。
 
 俄乌双方同意在耶诞节、新年和明年1月的东正教耶诞节短暂停火，但她说，这不足以说服她返家，她对莫斯科当局的任何承诺都没什么信心。
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 她在新家接受法新社访问时说：「我不会让家人冒险。」
 
@@ -808,13 +756,11 @@ Ethos基金会依据23项标准，对瑞士市场扩展指数(SMI Expanded Index
 
 *2026-12-23 07:20｜更新：2026-12-23 07:41｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92587366.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92587366.jpg%3Fver%3D225ca4ec&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社威灵顿23日电） 纽西兰最大城市奥克兰性情多变的市长，先前扬言杀害一名询问他与中国关系的记者，如今承诺不再于公开活动上饮酒，并将接受愤怒管理谘商。
 
 奥克兰市长布朗（Wayne Brown）上周在一场耶诞活动上，对记者弗菲尔（Anna Fifield）飙出一连串脏话，引发谴责。
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 弗菲尔随后表示，愿意和他聊聊他在中国的那段时间，布朗回说「来我办公室」，并称会在那里「杀了」她。他事后为这番言论道歉。
 
@@ -830,13 +776,11 @@ Ethos基金会依据23项标准，对瑞士市场扩展指数(SMI Expanded Index
 
 *2026-12-23 07:20｜更新：2026-12-23 07:41｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92587380.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92587380.jpg%3Fver%3Dbfd4aeba&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社新德里23日电） 孟加拉前总理哈希纳下台后，遭缺席判处死刑的前内政部长已订好27日从印度返国的机票，引发孟加拉恐再陷政治动荡的忧虑。
 
 法新社看到并查证的机票显示，前内政部长阿萨杜泽曼汗（Asaduzzaman Khan Kamal）和前国会议员伊斯兰（Md Saiful Islam）已订购印度廉价航空公司靛蓝航空（IndiGo）的机票，将从加尔各答飞往达卡。
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 在他们计划返国之前，流亡印度的哈希纳（Sheikh Hasina）已承诺要在12月25日至27日间返国，尽管她自己也面临死刑。
 
@@ -852,13 +796,11 @@ Ethos基金会依据23项标准，对瑞士市场扩展指数(SMI Expanded Index
 
 *2026-12-23 07:05｜更新：2026-12-23 07:41｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92587352.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92587352.jpg%3Fver%3Dd9acb8fb&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社布宜诺斯艾利斯22日电） 阿根廷足球传奇巨星马拉度纳（Diego Maradona）2020年逝世，法院今天判决他的医疗团队须为他的死负刑事责任，其中。私人医师卢克（Leopoldo Luque）判刑10年最重。
 
 精神科医师科萨霍夫（Agustina Cosachov）遭判9年徒刑，居家照护协调员佛里尼（Nancy Forlini）判刑8年，心理学家狄亚士（Carlos Diaz）判4年。护理师阿尔米隆（Ricardo Almiron）和贝洛尼（Mariano Perroni）各判3年。
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 马拉度纳的女儿达玛（Dalma Maradona）告诉媒体，这些判决让父亲得以「安息」，也让家人「试着放下至今为他寻求正义的沉重负担，继续生活」。她的妹妹贾妮娜（Gianinna Maradona）说自己「心情五味杂陈，因为无论如何，他都不可能回来了」。
 
@@ -876,13 +818,11 @@ Ethos基金会依据23项标准，对瑞士市场扩展指数(SMI Expanded Index
 
 *2026-12-23 06:50｜更新：2026-12-23 07:11｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92587203.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92587203.jpg%3Fver%3D1494a8fa&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社拉巴斯22日电） 玻利维亚政府今天表示，受与圣婴现象有关的致命暴洪影响，首都拉巴斯（La Paz）以北一座金矿共有35名矿工受困。
 
 玻利维亚民防部副部长李维罗（Roberto Rivero）表示，救援人员正全力抢救受困矿工的性命。事发地点位于马皮里镇（Mapiri），距玻利维亚政治首都拉巴斯约320公里。
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 李维罗还说，洪水已造成该地区各城镇共6人死亡。
 
@@ -902,13 +842,11 @@ Ethos基金会依据23项标准，对瑞士市场扩展指数(SMI Expanded Index
 
 *2026-12-23 06:50｜更新：2026-12-23 07:10｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92587175.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92587175.jpg%3Fver%3D202662c2&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社伦敦22日电） 英国一名男子头戴巴拉克拉瓦头套追逐前王子安德鲁，今天遭法院认定威胁行为罪名成立。这名丑闻缠身的王室成员曾为此案出庭作证。
 
 伦敦西敏区治安法庭裁定，被告詹金逊（Alex Jenkinson）以威胁行为使他人恐惧遭受暴力，两项罪名成立。
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 法官高德斯普林（Paul Goldspring）听取一天半的证词后，将39岁的詹金逊定罪，并警告说，他正「考虑」在明年2月24日下次开庭时，判他「即刻入监服刑」。
 
@@ -924,13 +862,11 @@ Ethos基金会依据23项标准，对瑞士市场扩展指数(SMI Expanded Index
 
 *2026-12-23 06:50｜更新：2026-12-23 07:10｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92587189.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92587189.jpg%3Fver%3Df180dcdb&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社雪梨23日电） 澳洲雪梨海滩每年都会举办「孤儿耶诞派对」，然而这类大型聚会现场留下堆积如山的垃圾与碎玻璃，带来严重环境负担与安全隐患，当局呼吁群众今年别再到海边狂欢。
 
 「孤儿耶诞派对」（Orphans’ Christmas）指的是在耶诞节期间无法返乡与家人团聚的海外游客、留学生、外派工作者或背包客，聚在一起共度佳节的传统活动。
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 多年来，来自世界各地的游客每逢耶诞节都会涌向雪梨周边的金色沙滩，但过去几年混乱失序的情况，促使地方当局采取行动。
 
@@ -952,13 +888,11 @@ Ethos基金会依据23项标准，对瑞士市场扩展指数(SMI Expanded Index
 
 *2026-12-23 06:35｜更新：2026-12-23 07:11｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92587217.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92587217.jpg%3Fver%3D0c933630&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿22日电） 美国总统川普今天表示，政府将把美国红十字会总部出售给他自己的总统图书馆基金会，作为白宫扩建空间。批评人士痛斥这笔交易涉及贪腐，并誓言反对。
 
 川普表示，购入这栋位于华盛顿的建筑，将为目前在白宫狭窄西厢办公的幕僚提供额外空间，并宣称此举是为了美国纳税人的利益。
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 但「华盛顿邮报」（The Washington Post）报导，美国政府将以2500万美元把这栋建筑出售给该基金会，售价仅为估值的四分之一。
 
@@ -972,13 +906,11 @@ Ethos基金会依据23项标准，对瑞士市场扩展指数(SMI Expanded Index
 
 *2026-12-23 06:05｜更新：2026-12-23 06:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92587085.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92587085.jpg%3Fver%3D47f1c5a5&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社利马22日电） 秘鲁政府今天表示，安地斯山区一条公路发生土石流，冲走多辆车辆，至少造成31人丧生。这是秘鲁5天内发生的第2起重大土石流灾害。
 
 普诺地区圣加万镇（San Gaban）昨晚发生土石流，造成超过100人受伤；当局表示，当地连日豪雨与圣婴现象（El Nino）有关。圣加万镇位于安地斯（Andes）山麓。
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 圣婴现象会使热带太平洋海水温度升高，导致全球部分地区面临严重干旱，其他地区则饱受剧烈洪患所苦。
 
@@ -1008,13 +940,11 @@ Ethos基金会依据23项标准，对瑞士市场扩展指数(SMI Expanded Index
 
 *2026-12-23 05:50｜更新：2026-12-23 06:06｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92586956.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92586956.jpg%3Fver%3D64001596&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社纽约23日电） 「纽约时报」今天报导，美国情报单位检视遭拦截的伊朗无人机时，发现内部装有辉达（Nvidia）制造的晶片。
 
 纽时指出，过去6个月，这些伊朗制无人机有些在攻击行动中遭摧毁，有些则因未爆炸，得以回收部分完好的机体，美国情报机构8月检查后，发现里头装有辉达晶片。
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 美方与盟国追查发现，这些晶片今年透过东南亚和中国大陆的中间商网络流入伊朗，包括辉达分别在2022年和2025年推出的Jetson Orin和Jetson Thor晶片。
 
@@ -1026,13 +956,11 @@ Ethos基金会依据23项标准，对瑞士市场扩展指数(SMI Expanded Index
 
 *2026-12-23 05:05｜更新：2026-12-23 05:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92586914.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92586914.jpg%3Fver%3D2b855927&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社首尔23日电） 韩国今天公布计画，将包括中央银行在内的174个机构迁出首尔，以缩小区域发展差距，尽管韩国银行（央行）强烈反对，政府仍决定推动这项计画。
 
 韩国长期面临区域发展失衡问题，5100万人口中，约有一半集中在首都圈，以寻求工作及教育机会。
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 韩国银行在政府公布计画前，已表达反对立场。
 
@@ -1046,13 +974,11 @@ Ethos基金会依据23项标准，对瑞士市场扩展指数(SMI Expanded Index
 
 *2026-12-23 04:05｜更新：2026-12-23 04:30｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92586868.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92586868.jpg%3Fver%3D387f70bc&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社基辅22日电） 当空袭警报响彻基辅，示警俄罗斯无人机即将来袭时，瓦西柳克（Roman Vasyliuk）仍在农夫市集的摊位上整理猪肉切块，头顶仅有一顶单薄的黄蓝双色帐篷遮蔽。
 
 他抬头看着帐篷，笑着说：「这不过就是块布而已。如果有东西击中这里，我就死定了，一切就结束了。」他连一步也没有移动。
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 其他的摊商和购物民众也一样，依然在冰冷的细雨中，仔细挑选着一周所需的食材。
 
@@ -1086,13 +1012,11 @@ Ethos基金会依据23项标准，对瑞士市场扩展指数(SMI Expanded Index
 
 *2026-12-23 03:50｜更新：2026-12-23 04:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92586810.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92586810.jpg%3Fver%3D3d346fbd&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社东京23日电） 日本一班列车今天上午在位于东京的京成曳舟站附近脱轨。事故车的营运商京成电铁表示，目前传出5人受伤。京成电铁将进一步调查列车出轨原因等详细情况。
 
 京成电铁表示，一班普通列车今天上午8时40分左右，在押上线的押上站与京成曳舟站之间脱轨。已知第3节车厢脱轨，目前仍在确认其他车厢的状况。
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 警方表示，约90名乘客离开车厢后，徒步沿着铁轨撤离。
 
@@ -1106,13 +1030,11 @@ Ethos基金会依据23项标准，对瑞士市场扩展指数(SMI Expanded Index
 
 *2026-12-23 01:50｜更新：2026-12-23 02:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92586645.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92586645.jpg%3Fver%3Dfc94b285&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社佛州棕榈滩22日电） 美国总统川普今天首度会晤以色列新任总理艾森科特，会后表示对伊朗「没有迫切计画」，淡化美以对伊朗发动新一波攻势的可能性，似乎暂时否决以色列前总理尼坦雅胡力推的新攻势。
 
 川普（Donald Trump）与艾森科特（Gadi Eisenkot）在佛罗里达州海湖俱乐部（Mar-a-Lago）会谈后，川普在宴会厅告诉记者：「我们看看情况如何发展，目前没有迫切计画，我们并未打算立即采取任何行动。伊朗现在的处境非常糟。」
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 外界认为尼坦雅胡（Benjamin Netanyahu）原本可能在未经华府同意下再度攻打伊朗，川普对此不以为然。他说：「我不认为他会在没有我们的情况下发动攻击。」
 
@@ -1136,13 +1058,11 @@ Ethos基金会依据23项标准，对瑞士市场扩展指数(SMI Expanded Index
 
 *2026-12-23 00:35｜更新：2026-12-23 01:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92586573.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92586573.jpg%3Fver%3D80545f2f&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社首尔23日电） 北韩官媒今天报导，平壤当局抨击日本新版安全保障战略是「鲁莽」的军事扩张，并警告日本可能因此成为攻击目标。
 
 北韩中央通信社（KCNA）引述外交部发言人表示：「针对日本鲁莽的军事动向，朝鲜民主主义人民共和国（北韩正式国名）早已警告，部署长程攻击武器的地区，势将成为我国战略武器系统的重要目标。」
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 声明接着警告，若日本执意实现「不合时宜的妄想」，并加剧区域军事紧张，整个日本列岛恐无可避免地成为北韩打击目标。
 
@@ -1160,13 +1080,11 @@ Ethos基金会依据23项标准，对瑞士市场扩展指数(SMI Expanded Index
 
 *2026-12-22 22:20｜更新：2026-12-22 22:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92586362.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92586362.jpg%3Fver%3D2063f5a4&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社华盛顿22日电） 即将出任美国联邦参议院军事委员会主席的民主党籍参议员利德（Jack Reed）今天宣布，委员会已传唤美国国防部长赫格塞斯出席1月12日举行的听证会，就伊朗战争议题作证。
 
 参院军事委员会（Armed Services Committee）在传唤赫格塞斯（Pete Hegseth）的信中写道，这场听证会的目的是要听取有关「一开始的空袭、7月战事再起、在荷莫兹海峡（Strait of Hormuz）的封锁及时至今日的护航行动」相关证词。
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 利德在声明中说，美方与伊朗交战已进入第10个月，美国国会却未曾就这场战争的理由、代价、行为或预期结果举行过任何公开听证会，委员会将以全面、严格方式检视这些事务。
 
@@ -1178,13 +1096,11 @@ Ethos基金会依据23项标准，对瑞士市场扩展指数(SMI Expanded Index
 
 *2026-12-22 22:20｜更新：2026-12-22 22:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92586376.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92586376.jpg%3Fver%3Df9dc515e&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社德州22日电） 美国太空探索科技公司（SpaceX）继昨天在德州发射塔回收「星舰」（Starship）火箭下节助推器后，今天成功回收上节太空船，朝完全可重复使用的轨道火箭迈进一大步。
 
 SpaceX直播画面显示，这艘庞大的星舰火箭缓缓下降，稳稳停靠在发射塔的机械臂中。就在不到一天前，火箭下节助推器已顺利返回发射塔。
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 亿万富豪马斯克（Elon Musk）今天在社群媒体X平台发文，祝贺旗下SpaceX的员工在单次任务中让星舰上节太空船与下节助推器双双顺利着陆，称这是迈向殖民火星的关键一步。
 
@@ -1202,13 +1118,11 @@ SpaceX直播画面显示，这艘庞大的星舰火箭缓缓下降，稳稳停�
 
 *2026-12-22 15:50｜更新：2026-12-22 16:05｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92585214.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92585214.jpg%3Fver%3Dee904d32&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社佛州棕榈滩22日电） 以色列新任总理艾森科特今天展开短暂访美行程，希望挽回日益下滑的支持度，并与美国总统川普建立友谊。川普与备受争议的以色列前总理尼坦雅胡关系密切。
 
 艾森科特（Gadi Eisenkot）本月10日扳倒长期执政的尼坦雅胡（Benjamin Netanyahu）后，首度出访便抵达美国佛罗里达州。
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 他将在川普（Donald Trump）的海湖俱乐部（Mar-a-Lago）庄园与川普会面，并于当天稍晚返回以色列。
 
@@ -1226,13 +1140,11 @@ SpaceX直播画面显示，这艘庞大的星舰火箭缓缓下降，稳稳停�
 
 *2026-12-22 15:05｜更新：2026-12-22 15:35｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92585070.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92585070.jpg%3Fver%3D69f332cb&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社贝尔格勒22日电） 塞尔维亚首都贝尔格勒附近一座炸药工厂日前发生爆炸，内政部长今天表示，死亡人数增加到至少20人。纽时报导，美方情报指俄罗斯军事情报局是幕后主使者，遭俄方驳斥。
 
 本月12日破晓之前，「第一火花」（Prva Iskra）炸药工厂发生连环爆，重创贝尔格勒西南方约30公里处的小镇巴瑞克（Baric），并造成逾1800人受伤。
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 根据红十字会（Red Cross），爆炸发生后，约有6000名居民撤离。
 
@@ -1254,13 +1166,11 @@ SpaceX直播画面显示，这艘庞大的星舰火箭缓缓下降，稳稳停�
 
 *2026-12-22 14:05｜更新：2026-12-22 14:36｜SWI swissinfo.ch*
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92584627.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92584627.jpg%3Fver%3Dfd2168b8&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
 （法新社瓜达拉哈拉21日电） 墨西哥去年9月发生一起谋杀案，犯嫌不久后即遭逮捕，但案件于本月出现意想不到的转折，检方今天指控作家罗德里格斯的吸血鬼题材小说启发犯罪，他已遭到逮捕。
 
 罗德里格斯（Sergio-Jesus Rodriguez）2013年出版的小说「以赛亚书34:14档案」（Expediente Is 34:14，暂译）描述的是一名饮血连续杀人犯专门在墨西哥西部哈里斯科州（Jalisco）首府瓜达拉哈拉（Guadalajara）攻击女高中生的故事。
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 「墨西哥文学百科全书」（Enciclopedia de la Literatura en Mexico）描述这部小说时写道，主角不是一名普通罪犯，他嗜血成性、冷酷无情，还经常在受害者心脏部位留下诡异的符号，而当局承受庞大的政治压力，否认其事，并执意审查媒体报导，试图掩盖这些震撼瓜达拉哈拉都会区的惨痛事件。
 

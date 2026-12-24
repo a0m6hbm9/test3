@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-24T08:27:33+00:00</updated>
+  <updated>2026-12-24T10:19:38+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/funeral-mourners-killed-in-suicide-bombing-in-pakistan/107536022</id>
+    <title>Suicide bomber kills at least 27, injures dozens at Pakistan funeral</title>
+    <updated>2026-12-24T10:19:38+00:00</updated>
+    <content type="html"><![CDATA[<p>At least 27 people have been killed and more than 20 wounded after a suicide bomber launched an attack on mourners at a funeral in Pakistan.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/funeral-mourners-killed-in-suicide-bombing-in-pakistan/107536022"/>
+    <summary>At least 27 people have been killed and more than 20 wounded after a suicide bomber launched an attack on mourners at a funeral in Pakistan.</summary>
+    <category term="Terrorist Attacks"/>
+    <category term="Unrest, Conflict and War"/>
+    <category term="Terrorist Bombings"/>
+    <published>2026-12-24T10:19:38+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-24/matchworks-data-cyber-attack-centrelink-medical-information/107535870</id>
     <title>Job provider MatchWorks hit by cyber attack affecting 25,000 clients</title>
@@ -44,15 +57,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-24/newman-indigenous-death-in-custody-police-vision/107534490</id>
-    <title>Vision shows police officer mown down by car before death in custody</title>
+    <title>Video shows police officer mown down by car before death in custody</title>
     <updated>2026-12-24T08:01:22+00:00</updated>
     <author>
       <name>Rachel Hagan, Lucy Murray, Andrea Mayes, and Yousuf Shameel</name>
     </author>
-    <content type="html"><![CDATA[<p>Confronting police vision is released showing an officer being hit by a car on a street in an outback WA town, hours before the alleged driver died in police custody.
+    <content type="html"><![CDATA[<p>Confronting police video footage is released showing an officer being hit by a car on a street in an outback WA town, hours before the alleged driver died in police custody.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-24/newman-indigenous-death-in-custody-police-vision/107534490"/>
-    <summary>Confronting police vision is released showing an officer being hit by a car on a street in an outback WA town, hours before the alleged driver died in police custody.</summary>
+    <summary>Confronting police video footage is released showing an officer being hit by a car on a street in an outback WA town, hours before the alleged driver died in police custody.</summary>
     <category term="Crime"/>
     <category term="Accidents and Emergency Incidents"/>
     <category term="Police"/>
@@ -371,19 +384,5 @@
     <category term="Rural and Remote Communities"/>
     <category term="Human Interest"/>
     <published>2026-12-24T01:44:42+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/marat-ganiev-guilty-plea-isla-bell-death/107534820</id>
-    <title>Man linked to Isla Bell's death pleads guilty to charges</title>
-    <updated>2026-12-24T01:37:36+00:00</updated>
-    <author>
-      <name>Mikaela Ortolan and Kristian Silva</name>
-    </author>
-    <content type="html"><![CDATA[<p>Marat Ganiev, 55, has pleaded guilty to charges relating to the death of 19-year-old Melbourne woman Isla Bell, whose remains were discovered at a tip in 2024.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/marat-ganiev-guilty-plea-isla-bell-death/107534820"/>
-    <summary>Marat Ganiev, 55, has pleaded guilty to charges relating to the death of 19-year-old Melbourne woman Isla Bell, whose remains were discovered at a tip in 2024.</summary>
-    <category term="Courts"/>
-    <published>2026-12-24T01:37:36+00:00</published>
   </entry>
 </feed>

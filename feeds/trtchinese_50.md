@@ -4,7 +4,7 @@
 
 伊朗军方表示，过去两天内，在海峡以东、阿曼湾以西的水域有11艘油轮及其他船只触发海雷后起火。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/24/6b2cb8355fb7c92fdd7eb9b6/original/df2918f6-ddeb-43bf-890d-d252ec076227-1798092853752.JPG?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F24%2F6b2cb8355fb7c92fdd7eb9b6%2Foriginal%2Fdf2918f6-ddeb-43bf-890d-d252ec076227-1798092853752.JPG&q=75"></div>
 
 伊朗军方周四表示，又有4艘油轮在霍尔木兹海峡东部触碰水雷后起火，使过去两天卷入此类事件的船只总数增至11艘。
 
@@ -34,7 +34,7 @@
 
 总统雷杰普·塔伊普·埃尔多安批评了欧盟将土耳其生产的汽车排除在针对中国竞争采取的新措施之外的提议，并强调该决定具有政治性质。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/22/6b2a7cf8fc627b401b3119d4/original/59ed5a49-f41b-47b6-88ad-c0a47ca17e4d-1797946616840.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F22%2F6b2a7cf8fc627b401b3119d4%2Foriginal%2F59ed5a49-f41b-47b6-88ad-c0a47ca17e4d-1797946616840.png&q=75"></div>
 
 1992年，12个国家签署《马斯特里赫特条约》，成立欧洲联盟。当时，这一计划被视为欧洲大陆团结的光辉典范：它是一个兼具经济和政治功能的平台，以欧元为单一货币，没有边境围墙，成员国内的居民可以自由居住和工作。
 
@@ -116,7 +116,7 @@
 
 *2026-12-24 06:44*
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/11/6b1c621cac88637915645ec1/original/f0695567-3a6a-4ce0-8f8a-9f3eda6aaaf1-1797022236853.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F11%2F6b1c621cac88637915645ec1%2Foriginal%2Ff0695567-3a6a-4ce0-8f8a-9f3eda6aaaf1-1797022236853.jpg&q=75"></div>
 
 当土耳其世界于12月15日庆祝“世界突厥语族日”之际，保护共同语言遗产的努力在技术层面迈入了新阶段。
 
@@ -182,7 +182,7 @@
 
 在人工智能领域，人们越来越担心系统的开发速度可能会超过安全与监管机制的跟进。Anthropic首席执行官达里奥·阿莫德伊（Dario Amodei）指出，人工智能若演变为一种能够推动自身发展的技术，可能会带来严重风险，并呼吁各公司采取可控的推进方式。埃隆·马斯克和萨姆·阿尔特曼等业界重要人物对此有何看法？人工智能在安全测试期间发生的未经授权访问事件，以及业界从业人员的警告，已将这一讨论从科技界推向了政治和人权领域的议程。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/21/6b28fe28fc627b401b311489/original/6c9bdef3-f0fa-45bb-abb7-8a5a7165dd00-1797848616195.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F21%2F6b28fe28fc627b401b311489%2Foriginal%2F6c9bdef3-f0fa-45bb-abb7-8a5a7165dd00-1797848616195.jpg&q=75"></div>
 
 我们在开发人工智能的过程中是否会面临失去控制的风险？
 
@@ -226,7 +226,7 @@ Meta首席执行官马克·扎克伯格认为，放缓人工智能研究可能�
 
 美国财政部长斯科特·贝森特与美国贸易代表杰米森·格里尔在联合声明中表示，该协议“避免了对经济造成不必要的冲击”。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/24/6adccf3dfd82d84a4e270440/original/a237e2ba-4c88-464b-8999-6268b49f0967-1792855869016.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F10%2F24%2F6adccf3dfd82d84a4e270440%2Foriginal%2Fa237e2ba-4c88-464b-8999-6268b49f0967-1792855869016.jpg&q=75"></div>
 
 美国财政部长斯科特·贝森特表示，美国和中国已同意将贸易休战延长六个月，至2027年7月10日。
 
@@ -252,7 +252,7 @@ Meta首席执行官马克·扎克伯格认为，放缓人工智能研究可能�
 
 城市被毁，生命被埋在废墟之下，儿童失去父母，数百万人流离失所……
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/06/20/6a36497f746ac0031055ed14/original/3a91d873-94d3-40e1-8b52-259b1e4d6ade-1781942655485.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F06%2F20%2F6a36497f746ac0031055ed14%2Foriginal%2F3a91d873-94d3-40e1-8b52-259b1e4d6ade-1781942655485.webp&q=75"></div>
 
 自2023年10月7日以来，巴勒斯坦领土上发生的一切，被记录为人类历史上最严重的悲剧之一。以色列对加沙的袭击不仅持续三年多夺走了无数生命，更摧毁了当地人民的家园、他们的过去和未来。
 
@@ -340,7 +340,7 @@ Meta首席执行官马克·扎克伯格认为，放缓人工智能研究可能�
 
 利比亚批准该海洋管辖权协议，一方面巩固了安卡拉在东地中海的地位，另一方面也动摇了希腊的外交战略。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/10/21/6ad8b02dea3042a685f51a42/original/1acbec18-e32b-49a2-afe6-9e6403f2f9e8-1792585773751.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F21%2F6ad8b02dea3042a685f51a42%2Foriginal%2F1acbec18-e32b-49a2-afe6-9e6403f2f9e8-1792585773751.webp&q=75"></div>
 
 从雅典的角度来看，使一项协议失效的途径，就是反复将其宣布为“无效”。
 
@@ -442,7 +442,7 @@ Meta首席执行官马克·扎克伯格认为，放缓人工智能研究可能�
 
 今年将在土耳其以“COP31”之名举行的《联合国气候变化框架公约》缔约方大会，在其31年的历史中，见证了全球气候斗争中的诸多转折点、未能兑现的承诺，以及许多亟待解决的气候问题。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/10/23/6adafe29b784819b951035a9/original/21af4498-32b1-4156-bbf3-935627d918cd-1792736809064.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F10%2F23%2F6adafe29b784819b951035a9%2Foriginal%2F21af4498-32b1-4156-bbf3-935627d918cd-1792736809064.jpg&q=75"></div>
 
 作为应对气候变化框架下每年在不同国家举行的《联合国气候变化框架公约》缔约方大会（COP），其第31届会议将于11月9日至20日在安塔利亚举行。
 
@@ -526,7 +526,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 *2026-10-30 07:34*
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/12/6a7cbb554f01aaf157679d56/original/053bacd5-05c8-4b6a-8ca6-61d1002b4faf-1786559317422.PNG?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F08%2F12%2F6a7cbb554f01aaf157679d56%2Foriginal%2F053bacd5-05c8-4b6a-8ca6-61d1002b4faf-1786559317422.PNG&q=75"></div>
 
 东地中海的海上管辖权问题，多年来一直是该地区国家间外交博弈的核心。
 
@@ -596,7 +596,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 人工智能有望为医疗保健带来速度和准确性，但它也会自行决定哪些症状才是重要的。而这样做的代价可能是患者对自身身体的信心下降。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/19/6ad606c02022323970b7fc3d/original/55e750d8-4474-4e32-ba33-1c0927b566f7-1792411328664.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F10%2F19%2F6ad606c02022323970b7fc3d%2Foriginal%2F55e750d8-4474-4e32-ba33-1c0927b566f7-1792411328664.jpg&q=75"></div>
 
 想象一下，你向医生描述自己的疼痛，而她的目光从你移向屏幕。屏幕上显示你是低风险。你的身体却在发出相反的信号。在两者之间，总得有人被相信。
 
@@ -672,7 +672,7 @@ COP29的主要议程是确定“新集体量化目标”（New Collective Quanti
 
 西班牙公共广播电视公司（RTVE）董事会决定，鉴于以色列参赛，西班牙也将不参加2027年欧洲歌唱大赛。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/23/6b2c00e05fb7c92fdd7eb784/original/f7a5c0ef-6806-415e-a5c4-7fbcb493c772-1798045920554.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F23%2F6b2c00e05fb7c92fdd7eb784%2Foriginal%2Ff7a5c0ef-6806-415e-a5c4-7fbcb493c772-1798045920554.jpg&q=75"></div>
 
 西班牙公共广播电视公司（RTVE）在美国社交媒体平台X的官方账号上就此发表声明。
 
@@ -702,7 +702,7 @@ TRT合拍作品入围第99届奥斯卡金像奖短名单
 
 俄罗斯外长拉夫罗夫表示，中东和北非的内部问题必须“在没有外部干涉的情况下”得到解决。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/23/6b2bbee3a24536f02a70b3a4/original/97c613bc-0f74-45e2-b7b3-6f57afc3f3f1-1798029027312.JPG?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F23%2F6b2bbee3a24536f02a70b3a4%2Foriginal%2F97c613bc-0f74-45e2-b7b3-6f57afc3f3f1-1798029027312.JPG&q=75"></div>
 
 俄罗斯表示愿意推动伊朗与海湾国家之间的对话，但同时警告，该地区存在爆发新一轮全面战争的风险。
 
@@ -734,7 +734,7 @@ TRT合拍作品入围第99届奥斯卡金像奖短名单
 
 土耳其在2024年巴黎奥运会上以8枚奖牌、位列奖牌榜第64名的成绩收官，目标是在2028年洛杉矶奥运会奖牌榜上跻身前20名。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/23/6b2b8437ec578947235a970c/original/cc4a847d-de2c-4a21-a639-80183dae24d3-1798014007886.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F23%2F6b2b8437ec578947235a970c%2Foriginal%2Fcc4a847d-de2c-4a21-a639-80183dae24d3-1798014007886.jpg&q=75"></div>
 
 土耳其青年和体育部体育服务总局局长、土耳其国家奥林匹克委员会主席韦利·奥赞·恰克尔表示，希望提高土耳其在奥运会上的成绩，充分展现该国的体育潜力。
 
@@ -768,7 +768,7 @@ TRT合拍作品入围第99届奥斯卡金像奖短名单
 
 肯尼亚有9人感染埃博拉病毒，其中2人死亡；与此同时，刚果民主共和国仍在继续抗击这场已造成数千人死亡的疫情。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/10/08/6ac7ae4ee856e3c5013f9af1/original/f844a5a2-69d8-462f-b03b-0f348797026d-1791471182550.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F10%2F08%2F6ac7ae4ee856e3c5013f9af1%2Foriginal%2Ff844a5a2-69d8-462f-b03b-0f348797026d-1791471182550.jpg&q=75"></div>
 
 肯尼亚宣布，在连续42天未出现新病例后，埃博拉疫情已结束。该疾病在刚果民主共和国（刚果（金））仍在蔓延。
 
@@ -802,7 +802,7 @@ TRT合拍作品入围第99届奥斯卡金像奖短名单
 
 总统雷杰普·塔伊普·埃尔多安在强调震区重建工作和农业生产的同时表示，预计今年农业和食品出口额将达到330亿美元，创下历史新高。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/23/6b2ba00122d40e26891c5636/original/62cb8718-30cb-43d8-9aee-316ddb118ad3-1798021121033.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F23%2F6b2ba00122d40e26891c5636%2Foriginal%2F62cb8718-30cb-43d8-9aee-316ddb118ad3-1798021121033.jpg&q=75"></div>
 
 土耳其总统雷杰普·塔伊普·埃尔多安表示，尽管面临地区冲突和全球性挑战，土耳其经济依然保持韧性，并指出地震灾后重建和农业领域取得了进展。
 
@@ -830,7 +830,7 @@ TRT合拍作品入围第99届奥斯卡金像奖短名单
 
 这片干旱的北部海岸遭受了有记录以来最强烈的厄尔尼诺现象冲击，已造成致命洪灾。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/23/6b2b5b90e59bf2a18a14a29c/original/b792a485-f440-41dc-82f9-a44fad2c4cd4-1798003600308.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F23%2F6b2b5b90e59bf2a18a14a29c%2Foriginal%2Fb792a485-f440-41dc-82f9-a44fad2c4cd4-1798003600308.jpg&q=75"></div>
 
 秘鲁政府周二表示，一场泥石流冲走了安第斯山区公路上的多辆汽车，造成至少31人死亡。这是秘鲁五天内发生的第二起此类灾害。
 
@@ -872,7 +872,7 @@ TRT合拍作品入围第99届奥斯卡金像奖短名单
 
 该金融机构警告称，与俄罗斯的持续战争将使乌克兰经济在2027年之前持续萎缩。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/09/22/6ab2be9f5c30be7f7b606b5c/original/06962712-4221-40a3-80b1-deac94ed0cdc-1790099103567.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F09%2F22%2F6ab2be9f5c30be7f7b606b5c%2Foriginal%2F06962712-4221-40a3-80b1-deac94ed0cdc-1790099103567.jpg&q=75"></div>
 
 国际货币基金组织（IMF）在完成对乌克兰四年期贷款计划的第二次和第三次审查后，批准向乌克兰追加约16亿美元融资。
 
@@ -898,7 +898,7 @@ TRT合拍作品入围第99届奥斯卡金像奖短名单
 
 克林特·伊斯特伍德执导的部分影片曾荣获最高奖项，包括《不可饶恕》和《百万美元宝贝》。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/12/23/6b2b2bd72c4728fbfbafb6c6/original/818d0330-d11b-4e78-a69b-23fb5c8bbd42-1797991383552.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F12%2F23%2F6b2b2bd72c4728fbfbafb6c6%2Foriginal%2F818d0330-d11b-4e78-a69b-23fb5c8bbd42-1797991383552.jpg&q=75"></div>
 
 美国知名演员、电影制作人克林特·伊斯特伍德在加利福尼亚州去世，享年96岁。他的职业生涯长达六十余年。
 
@@ -928,7 +928,7 @@ TRT合拍作品入围第99届奥斯卡金像奖短名单
 
 伊拉克国家安全部长级委员会重申伊拉克坚守国家主权，强调伊拉克不会允许本国领土成为“清算恩怨的战场”。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/23/6b2b605dfc627b401b311cd9/original/ab0a42b4-5df3-482f-9bf4-080ef45f0716-1798004829281.JPG?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F23%2F6b2b605dfc627b401b311cd9%2Foriginal%2Fab0a42b4-5df3-482f-9bf4-080ef45f0716-1798004829281.JPG&q=75"></div>
 
 伊拉克总理阿里·扎伊迪的军事发言人周三表示，扎伊迪已下令成立两个委员会，调查针对伊拉克油轮的袭击事件，其中一个委员会须在24小时内提交调查结果。
 
@@ -968,7 +968,7 @@ TRT合拍作品入围第99届奥斯卡金像奖短名单
 
 位于贝尔格莱德附近一家大型炸药工厂的爆炸事故摧毁了附近一座城镇，导致数千人流离失所，并引发了一场国际调查，相关方对俄罗斯是否介入各执一词。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/12/6b1d817de59bf2a18a145d46/original/7d82a70b-be22-470a-a511-c68c8fa5df64-1797095805204.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F12%2F6b1d817de59bf2a18a145d46%2Foriginal%2F7d82a70b-be22-470a-a511-c68c8fa5df64-1797095805204.jpg&q=75"></div>
 
 塞尔维亚内政部长伊维察·达契奇周二表示，首都贝尔格莱德附近一家炸药厂发生的连环爆炸已造成至少20人死亡。目前针对这场灾难的调查仍在进行，同时有指控称俄罗斯与事件有关。
 
@@ -1014,7 +1014,7 @@ TRT合拍作品入围第99届奥斯卡金像奖短名单
 
 工业部长法蒂赫·卡吉尔：不将土耳其纳入欧盟的工业政策是战略性错误，我们有能力发展自己的替代方案
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/10/09/6ac933644ea8b4d70ad3672f/original/9417ceeb-9b3d-49ee-8b4f-8d62afe3e1e5-1791570788757.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F10%2F09%2F6ac933644ea8b4d70ad3672f%2Foriginal%2F9417ceeb-9b3d-49ee-8b4f-8d62afe3e1e5-1791570788757.jpg&q=75"></div>
 
 土耳其工业部长法提赫·卡吉尔表示，欧盟制定的新产业政策若将土耳其排除在外，将是一个“极其严重”的战略错误。他说，土耳其是有助于欧洲在全球竞争中取得优势的主要因素之一，也能够为自己创造其他选择。
 
@@ -1034,7 +1034,7 @@ TRT合拍作品入围第99届奥斯卡金像奖短名单
 
 美国国会议员指责这家美国芯片制造商对客户规避制裁、向包括军事用途在内的中国机构供应芯片的行为视而不见。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/23/6b2b288ae59bf2a18a14a1fe/original/13ff5c7c-e2ef-47ed-95d7-7a6abd25ce92-1797990538085.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F23%2F6b2b288ae59bf2a18a14a1fe%2Foriginal%2F13ff5c7c-e2ef-47ed-95d7-7a6abd25ce92-1797990538085.jpg&q=75"></div>
 
 据《纽约时报》报道，美国情报部门在调查的伊朗无人机中发现了英伟达生产的芯片。
 
@@ -1064,7 +1064,7 @@ TRT合拍作品入围第99届奥斯卡金像奖短名单
 
 古巴总统米格尔·迪亚斯-卡内尔表示，古巴仍“愿意通过认真负责的对话，寻求解决部分分歧的办法”。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/05/02/69f63e9af5cf4ce3402a011d/original/69235efc-2aae-4503-b609-22895fa5796f-1777745562406.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F05%2F02%2F69f63e9af5cf4ce3402a011d%2Foriginal%2F69235efc-2aae-4503-b609-22895fa5796f-1777745562406.jpg&q=75"></div>
 
 古巴国家主席米格尔·迪亚斯-卡内尔誓言，任何攻击古巴的人都将遭遇“人间地狱”，对来自美国的威胁作出强硬回应。
 
@@ -1100,7 +1100,7 @@ TRT合拍作品入围第99届奥斯卡金像奖短名单
 
 在与韩国总统李在明会晤期间，美国总统特朗普表示，他与朝鲜领导人金正恩之间有着“非常好的关系”。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/ap/2026/12/18/6b25aea51be4763db0e35c5c/original/029a3ded-f021-4a50-8c0d-d7c94546b48a-1797631653340.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fap%2F2026%2F12%2F18%2F6b25aea51be4763db0e35c5c%2Foriginal%2F029a3ded-f021-4a50-8c0d-d7c94546b48a-1797631653340.jpg&q=75"></div>
 
 美国总统唐纳德·特朗普表示，他很可能于明年某个时候与朝鲜领导人金正恩会面。
 
@@ -1134,7 +1134,7 @@ TRT合拍作品入围第99届奥斯卡金像奖短名单
 
 *2026-12-19 07:45*
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/09/17/6aabdffcbf956558db1c2f24/original/91124162-4be2-4966-90d9-3c742dd84a87-1789648892081.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F09%2F17%2F6aabdffcbf956558db1c2f24%2Foriginal%2F91124162-4be2-4966-90d9-3c742dd84a87-1789648892081.jpg&q=75"></div>
 
 联合国安理会尚未就2026年底前接替安东尼奥·古特雷斯的继任人选达成一致。周一可能会任命一名临时联合国秘书长。
 
@@ -1168,7 +1168,7 @@ TRT合拍作品入围第99届奥斯卡金像奖短名单
 
 乌克兰总统称：“可以是瑞士、任何一个中立国家、沙特阿拉伯、阿拉伯联合酋长国（阿联酋）、卡塔尔等此前曾提出过提议的近东国家，又或者是一直表示希望担任调停者的土耳其，甚至可以是某个亚洲国家。”
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/16/6b227bccfc627b401b30f4f9/original/6b45aa7a-c873-49d6-9624-471375a7f099-1797422028531.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F16%2F6b227bccfc627b401b30f4f9%2Foriginal%2F6b45aa7a-c873-49d6-9624-471375a7f099-1797422028531.jpg&q=75"></div>
 
 乌克兰总统弗拉基米尔·泽连斯基没有接受俄罗斯总统弗拉基米尔·普京提出的在俄罗斯首都莫斯科举行和平谈判的邀请。
 
@@ -1192,7 +1192,7 @@ TRT合拍作品入围第99届奥斯卡金像奖短名单
 
 阿尔及利亚外交部称，中国公民已被扣押人质长达一年多。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/22/6b2a06b0a24536f02a70ad71/original/731c61cd-fdfd-4680-959e-db4033bbbeac-1797916336499.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F22%2F6b2a06b0a24536f02a70ad71%2Foriginal%2F731c61cd-fdfd-4680-959e-db4033bbbeac-1797916336499.jpg&q=75"></div>
 
 阿尔及利亚宣布，六名被“达伊沙”关联组织在非洲萨赫勒地区扣为人质一年多的中国公民已获释。
 
@@ -1218,7 +1218,7 @@ TRT合拍作品入围第99届奥斯卡金像奖短名单
 
 巴勒斯坦抵抗组织表示,自加迪·艾森科特(Gadi Eisenkot)上任以来,以色列的违规行为有所增加,人道主义援助物资的运送量有所下降,并敦促华盛顿确保加沙停火协议的所有阶段得到落实。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/11/21/6b01c732ff50fc723e33ed35/original/4eca0d73-12fb-451f-9e0a-34d822c0ee44-1795278642031.JPG?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F11%2F21%2F6b01c732ff50fc723e33ed35%2Foriginal%2F4eca0d73-12fb-451f-9e0a-34d822c0ee44-1795278642031.JPG&q=75"></div>
 
 哈马斯呼吁美国总统唐纳德·特朗普向以色列总理加迪·艾森科特政府施加“严肃而果断的压力”，制止违反停火协议的行为，确保加沙停火协议得到全面落实。
 
@@ -1252,7 +1252,7 @@ TRT合拍作品入围第99届奥斯卡金像奖短名单
 
 一处位于苏博蒂察附近的宗教场所遭到猪头和威胁性涂鸦的袭击，该国一家主要穆斯林宗教组织对此予以谴责。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/22/6b2a0abaa24536f02a70ad73/original/c7b96fc2-4d4b-4ac5-a274-2a35420164e2-1797917370603.JPG?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F22%2F6b2a0abaa24536f02a70ad73%2Foriginal%2Fc7b96fc2-4d4b-4ac5-a274-2a35420164e2-1797917370603.JPG&q=75"></div>
 
 塞尔维亚北部一座新开放的穆斯林礼拜堂遭人破坏，现场出现恐吓性涂鸦和猪头。塞尔维亚一个穆斯林社区组织对此表示谴责，并呼吁立即展开调查。
 
@@ -1286,7 +1286,7 @@ TRT合拍作品入围第99届奥斯卡金像奖短名单
 
 巴基斯坦方面声称，已掌握确凿证据，证明印度直接参与了对俾路支省矿区的袭击，且此次袭击是在阿富汗境内策划组织的。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/21/6b292799fc627b401b311533/original/cbb1bd85-7476-4c6a-8e28-3010401f8053-1797859225739.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F21%2F6b292799fc627b401b311533%2Foriginal%2Fcbb1bd85-7476-4c6a-8e28-3010401f8053-1797859225739.jpg&q=75"></div>
 
 巴基斯坦军方公共关系局（ISPR）局长、中将艾哈迈德·谢里夫·乔杜里在记者会上公布了对雷科迪克矿区袭击事件的调查结果。
 
@@ -1320,7 +1320,7 @@ TRT合拍作品入围第99届奥斯卡金像奖短名单
 
 朝鲜领导人发表讲话誓言加强朝鲜核武库，但就美国或韩国只字未提，而外交对话仍陷入僵局。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/22/6b29cfe6a24536f02a70acca/original/3f740656-f928-46cb-b808-13904c7affc0-1797902310177.JPG?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F22%2F6b29cfe6a24536f02a70acca%2Foriginal%2F3f740656-f928-46cb-b808-13904c7affc0-1797902310177.JPG&q=75"></div>
 
 据朝鲜官方媒体报道，朝鲜领导人金正恩在一次重要的执政党会议上表示，将加强朝鲜的核武库。
 
@@ -1356,7 +1356,7 @@ TRT合拍作品入围第99届奥斯卡金像奖短名单
 
 一名12日龄婴儿在加沙因体温过低死亡，当时严冬天气导致洪水泛滥，数千个流离失所者的临时庇护所遭到破坏，家庭成员暴露在严寒和雨水之中。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/20/6b27e6265fb7c92fdd7ea85e/original/f1d60327-a852-4485-82b6-5c311bcd6549-1797776934473.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F20%2F6b27e6265fb7c92fdd7ea85e%2Foriginal%2Ff1d60327-a852-4485-82b6-5c311bcd6549-1797776934473.jpg&q=75"></div>
 
 加沙卫生部表示，周一一名出生仅12天的巴勒斯坦婴儿在加沙因严寒死亡，使入冬以来因受冻而失去生命的儿童人数升至5人。
 
@@ -1380,7 +1380,7 @@ TRT合拍作品入围第99届奥斯卡金像奖短名单
 
 由土耳其青年基金会（TÜGVA）组织的1月1日集会，旨在展现土耳其持续与巴勒斯坦人民团结、声援巴勒斯坦人民的立场。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/21/6b292b4ba24536f02a70aa87/original/72c4f752-8d2d-4370-8ef9-4101868f64df-1797860171642.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F21%2F6b292b4ba24536f02a70aa87%2Foriginal%2F72c4f752-8d2d-4370-8ef9-4101868f64df-1797860171642.jpg&q=75"></div>
 
 1月1日上午，伊斯坦布尔将再次为加沙发声。届时，当地将举行以“即使所有人都沉默，我们也不会沉默——我们在加拉塔，为巴勒斯坦发声！”为口号的游行活动。
 
@@ -1424,7 +1424,7 @@ TRT合拍作品入围第99届奥斯卡金像奖短名单
 
 由ROKETSAN研发的SUNGUR防空导弹系统被纳入斯洛伐克的采购计划。据悉，斯洛伐克计划从土耳其采购40套便携式防空系统，采购金额约为7000万欧元。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/21/6b2990c27474d0e186023796/original/147e01a2-8166-4258-ada9-59e9ef436284-1797886146787.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F21%2F6b2990c27474d0e186023796%2Foriginal%2F147e01a2-8166-4258-ada9-59e9ef436284-1797886146787.jpg&q=75"></div>
 
 土耳其国防工业领域领先的导弹、火箭和弹药制造商ROKETSAN，正准备与斯洛伐克达成新的出口交易。
 
@@ -1450,7 +1450,7 @@ ROKETSAN研发的SUNGUR防空导弹系统有可肩射的便携式防空导弹系
 
 针对美国参议院三项针对半导体出口的法案取得进展一事，北京方面批评了华盛顿的出口限制措施。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/07/14/6a565b4091684ebec3737fea/original/a3cd7da6-9b7f-4367-a00f-173f59b96e65-1784044352416.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F07%2F14%2F6a565b4091684ebec3737fea%2Foriginal%2Fa3cd7da6-9b7f-4367-a00f-173f59b96e65-1784044352416.jpg&q=75"></div>
 
 在中国，继英伟达（Nvidia）丑闻爆发后，美国参议员通过了三项旨在加强对芯片出口监管的法案，中国警告称将采取“果断措施”以维护自身利益。
 
@@ -1478,7 +1478,7 @@ ROKETSAN研发的SUNGUR防空导弹系统有可肩射的便携式防空导弹系
 
 真主党呼吁对贝鲁特一起致命枪击事件展开调查，与此同时，黎巴嫩总理称抗议活动中有150多名安保人员受伤。
 
-<div align="center"><img src="https://d341l694dl30ad.cloudfront.net/images/cms/2026/12/21/6b286e401b0363c0a29eff37/original/2e26c329-c050-43bc-8588-b276eb6996a4-1797811776828.jpg?width=1080&format=jpg&quality=80"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F21%2F6b286e401b0363c0a29eff37%2Foriginal%2F2e26c329-c050-43bc-8588-b276eb6996a4-1797811776828.jpg%3Fwidth%3D1080%26format%3Djpg%26quality%3D80&q=75"></div>
 
 黎巴嫩真主党宣布，贝鲁特发生一起针对示威者的枪击事件，造成该组织一名支持者死亡、另有数人受伤，并呼吁将此案移交黎巴嫩司法委员会审理。
 
@@ -1514,7 +1514,7 @@ ROKETSAN研发的SUNGUR防空导弹系统有可肩射的便携式防空导弹系
 
 俄罗斯和乌克兰均加大了对关键基础设施的远程打击力度，而结束战争的谈判努力仍陷于停滞。
 
-<div align="center"><img src="https://d341l694dl30ad.cloudfront.net/images/cms/2026/12/20/6b2784651b0363c0a29efb68/original/67baae3e-dd67-4536-9d91-aa0967d12705-1797751909530.JPG?width=1080&format=jpg&quality=80"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F20%2F6b2784651b0363c0a29efb68%2Foriginal%2F67baae3e-dd67-4536-9d91-aa0967d12705-1797751909530.JPG%3Fwidth%3D1080%26format%3Djpg%26quality%3D80&q=75"></div>
 
 一名俄罗斯官员表示，乌克兰周日再次对连接俄罗斯与被其吞并的乌克兰克里米亚半岛的桥梁发动无人机和导弹袭击。这座桥此前已受损，铁路交通在两天内第二次中断。
 
@@ -1540,7 +1540,7 @@ ROKETSAN研发的SUNGUR防空导弹系统有可肩射的便携式防空导弹系
 
 叙利亚哈马一所大学宿舍楼发生火灾，引发踩踏事件，至少50人因吸入浓烟和受伤，起火原因尚不明确。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/21/6b28b68aa24536f02a70a8d5/original/0ea90446-2af8-449e-951d-af07371d88a4-1797830282517.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F21%2F6b28b68aa24536f02a70a8d5%2Foriginal%2F0ea90446-2af8-449e-951d-af07371d88a4-1797830282517.jpg&q=75"></div>
 
 据叙利亚国家媒体报道，叙利亚中部城市哈马的一所大学宿舍发生火灾，至少50人因吸入浓烟及踩踏受伤。
 
@@ -1568,7 +1568,7 @@ ROKETSAN研发的SUNGUR防空导弹系统有可肩射的便携式防空导弹系
 
 莫斯科欢迎土耳其对旅游业、基础设施和造船业的投资，并为俄罗斯远东和北极地区的相关项目提供激励措施。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/08/22/6a893355cdb3ef254eb18c00/original/7f045111-e655-491a-8877-ffee1e9d733b-1787376469418.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F08%2F22%2F6a893355cdb3ef254eb18c00%2Foriginal%2F7f045111-e655-491a-8877-ffee1e9d733b-1787376469418.jpg&q=75"></div>
 
 俄罗斯远东和北极发展部长在接受阿纳多卢通讯社采访时表示，俄罗斯认为，在旅游、造船和基础设施开发领域扩大与土耳其的经济合作具有巨大潜力。
 
@@ -1612,7 +1612,7 @@ ROKETSAN研发的SUNGUR防空导弹系统有可肩射的便携式防空导弹系
 
 外交部长哈坎·菲丹表示："我们与巴基斯坦和沙特阿拉伯共同推动建立的麦加防务联盟，对于加强我国国家安全和地区稳定具有极其重要的意义。"
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/07/11/6a5225b9fb16fc13c5c4ce98/original/9a2a9320-26f5-472b-9e06-76e5498242d0-1783768505209.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F07%2F11%2F6a5225b9fb16fc13c5c4ce98%2Foriginal%2F9a2a9320-26f5-472b-9e06-76e5498242d0-1783768505209.jpg&q=75"></div>
 
 土耳其外交部长哈坎·菲丹在第17届大使会议开幕式上发表讲话。会议昨天在安塔利亚开幕，将持续至12月23日。
 
@@ -1664,7 +1664,7 @@ ROKETSAN研发的SUNGUR防空导弹系统有可肩射的便携式防空导弹系
 
 美国人工智能公司Anthropic的联合创始人之一萨姆·麦坎德利什（Sam McCandlish）表示，该公司将限制其Claude人工智能模型在大语言模型（LLM）预训练相关研究中的使用。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/11/18/6afe21c343a87ee93b96b954/original/f86e6843-2813-44ba-8c54-b86413638a68-1795039683470.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F11%2F18%2F6afe21c343a87ee93b96b954%2Foriginal%2Ff86e6843-2813-44ba-8c54-b86413638a68-1795039683470.jpg&q=75"></div>
 
 萨姆·麦坎德利什在美国公司X旗下社交媒体平台的账号上发表文章，就此事作出评述。
 
@@ -1692,7 +1692,7 @@ Anthropic网站发表的文章称，这些限制旨在防止缺乏安全措施�
 
 科学对此已有明确结论：当世界变得过于闷热、令人难以忍受时，就需要转向绿色空间。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/12/20/6b277ce9a24536f02a70a43e/original/e0107b84-7936-471b-a9d2-654ccf227b06-1797749993667.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F12%2F20%2F6b277ce9a24536f02a70a43e%2Foriginal%2Fe0107b84-7936-471b-a9d2-654ccf227b06-1797749993667.jpg&q=75"></div>
 
 多项研究表明，在大自然中度过一段时间有助于放松身心。一项新研究发现，即使只是通过触摸与自然互动5分钟，也可能产生出人意料的显著生理影响。
 
@@ -1714,7 +1714,7 @@ Anthropic网站发表的文章称，这些限制旨在防止缺乏安全措施�
 
 教师们抗议了拒绝接受其诉求的、持右翼立场的人民党（PP）领导的马德里自治区政府。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/10/16/6ad26b875076801b57407ff5/original/54934bcf-d4eb-49ec-be39-2e9440a42c65-1792174983671.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F10%2F16%2F6ad26b875076801b57407ff5%2Foriginal%2F54934bcf-d4eb-49ec-be39-2e9440a42c65-1792174983671.jpg&q=75"></div>
 
 西班牙实行议会君主制。该国17个自治区之一的马德里，教师罢工已持续至第二个月。
 
@@ -1740,7 +1740,7 @@ Anthropic网站发表的文章称，这些限制旨在防止缺乏安全措施�
 
 泽连斯基表示：“我认为，美国政府认为，给我们赢得这场战争的机会就意味着加剧紧张局势”。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/07/28/6a68ccbc83b21bebf05a0dd3/original/064f68d4-47e6-424c-8819-5ff86a1b5d6c-1785253052066.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F07%2F28%2F6a68ccbc83b21bebf05a0dd3%2Foriginal%2F064f68d4-47e6-424c-8819-5ff86a1b5d6c-1785253052066.jpg&q=75"></div>
 
 乌克兰总统弗拉基米尔·泽连斯基表示，美国总统唐纳德·特朗普不希望乌克兰政府赢得与俄罗斯的战争。
 
@@ -1768,7 +1768,7 @@ Anthropic网站发表的文章称，这些限制旨在防止缺乏安全措施�
 
 伊朗外长阿巴斯·阿拉格齐与伊拉克议长海巴特·哈勒布西会面。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/12/09/6b18f65d12f7315ad49912ce/original/e33ab7eb-0922-40b6-8a16-96741251cea2-1796798045665.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F12%2F09%2F6b18f65d12f7315ad49912ce%2Foriginal%2Fe33ab7eb-0922-40b6-8a16-96741251cea2-1796798045665.jpg&q=75"></div>
 
 伊朗外交部长阿巴斯·阿拉格齐表示，伊拉克的稳定与安全对整个地区的安全至关重要。
 
@@ -1794,7 +1794,7 @@ Anthropic网站发表的文章称，这些限制旨在防止缺乏安全措施�
 
 爱沙尼亚国防部长马丁·黑雷姆表示，为了延缓可能发生的俄罗斯进攻，约100名英国士兵在该国与俄罗斯接壤的边境地区挖掘了战壕。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/09/17/6aabbb5363e595ae5e7052c0/original/d9d55896-1b3c-4233-a3ba-4692cb56d471-1789639507092.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F09%2F17%2F6aabbb5363e595ae5e7052c0%2Foriginal%2Fd9d55896-1b3c-4233-a3ba-4692cb56d471-1789639507092.jpg&q=75"></div>
 
 马丁·赫雷姆表示，如果欧洲不能迅速重建自身防御能力，北约与莫斯科之间发生战争的可能性或将上升。他说：“到2030年才做好准备，可能就太迟了。”
 
@@ -1822,7 +1822,7 @@ Anthropic网站发表的文章称，这些限制旨在防止缺乏安全措施�
 
 由“杀人犯”内塔尼亚胡支持的、旨在推进美以防务合作的计划已被从美国2027财年国防预算法案中删除。特朗普政府原本希望将这一旨在整合美以防务产业并加强情报共享的计划纳入国防法案。众所周知，内塔尼亚胡曾对此法案坚持不懈地施压。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/11/04/6aeb75ebd5d418d86d0c2b27/original/f738a64d-747c-434f-bfac-3e941eac37fd-1793816043577.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F11%2F04%2F6aeb75ebd5d418d86d0c2b27%2Foriginal%2Ff738a64d-747c-434f-bfac-3e941eac37fd-1793816043577.jpg&q=75"></div>
 
 由“杀人犯”以色列的种族灭绝总理本雅明·内塔尼亚胡支持的、旨在推进美以防务合作的计划，已被从美国2027财年国防预算法案中剔除。
 
@@ -1852,7 +1852,7 @@ Anthropic网站发表的文章称，这些限制旨在防止缺乏安全措施�
 
 （泽连斯基表示，如果他的辞职能够结束战争，他愿意辞去职务）那就让他这么做，让他放手去做吧。那就让他在国内举行一次选举。不能因为有战争就不举行选举。我认为泽连斯基应该进行选举。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/reuters/2026/09/22/6ab2c32f5c30be7f7b606d45/original/914dff2d-52f2-4169-9c12-c97239011857-1790100271474.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Freuters%2F2026%2F09%2F22%2F6ab2c32f5c30be7f7b606d45%2Foriginal%2F914dff2d-52f2-4169-9c12-c97239011857-1790100271474.jpg&q=75"></div>
 
 美国总统唐纳德·特朗普认为乌克兰总统弗拉基米尔·泽连斯基应该举行选举。他说：“我相信（俄罗斯总统弗拉基米尔）普京想达成协议，但我不相信泽连斯基想达成协议。”
 
@@ -1876,7 +1876,7 @@ Anthropic网站发表的文章称，这些限制旨在防止缺乏安全措施�
 
 *2026-10-09 08:49*
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/aa/2026/10/01/6abe96bfbcb1c019efe1c2f7/original/a29883a1-6db2-4bb4-b248-98591f316fa5-1790875327103.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Faa%2F2026%2F10%2F01%2F6abe96bfbcb1c019efe1c2f7%2Foriginal%2Fa29883a1-6db2-4bb4-b248-98591f316fa5-1790875327103.jpg&q=75"></div>
 
 由各突厥国家联合组建的突厥世界组织（TDT）正日益壮大，声誉日益提升。
 
@@ -1946,7 +1946,7 @@ TDT在匈牙利首都布达佩斯开设了代表处，此举旨在不仅加强�
 
 近年来，公共卫生专家在用地理位置、人群甚至动物来命名疾病时变得更加谨慎。
 
-<div align="center"><img src="https://i0.wp.com/d2udx5iz3h7s4h.cloudfront.net/2024/10/24/66def4ae70d76a8772003aa7/image/AP23144753871232.jpg?w=800&ssl=1&quality=55"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fd2udx5iz3h7s4h.cloudfront.net%2F2024%2F10%2F24%2F66def4ae70d76a8772003aa7%2Fimage%2FAP23144753871232.jpg&q=30"></div>
 
 周三，世界卫生组织（WHO）就 M痘（Mpox） 病毒感染的一种致命新变种宣布了全球公共卫生紧急状态。该病毒在刚果民主共和国及其邻近非洲国家被发现并迅速传播，世界卫生组织总干事谭德塞（Tedros Adhanom Ghebreyesus）将其形容为“非常令人担忧”。
 

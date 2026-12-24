@@ -1134,153 +1134,15 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 *2026-08-06 11:32*
 
-联合国教科文组织《信使》
-
-<div align="center"><img src="https://courier.unesco.org/themes/custom/bunesco8/assets/images/logo/logo.svg"></div>
-
-<div align="center"><img src="https://courier.unesco.org/themes/custom/bunesco8/assets/images/logo/logo-blue.svg"></div>
-
-快速链接
-
-联合国教科文组织《信使》
-
-* Who we are * About us * UNESCO in Brief * Our history * Key data * Laboratory of ideas * Visit us
-
-* Accountability * Core data portal * Budget & Strategy * Internal Oversight Service * Reform / Strategic transformation * Funding needs and Data * Financial regulations * Access to Information * Stakeholder Response Mechanism (SRM)
-
-* Global Priorities * Gender Equality * Priority Africa
-
-* Key Challenges * Futures of Education * Spirit of Mosul * Ethics of A.I * Biodiversity * All key challenges
-
-* Where we work * UNESCO lists and designations * Creative Cities * Biosphere Reserves * Memory of the World Register * Intangible Cultural Heritage * UNESCO Global Geoparks * World Heritage * Prizes
-
-* UNESCO in the World * Member States * Field Offices * Networks
-
-* For Member States * Governance * Executive Board * General Conference * Headquarters Committee * Country Profiles * Member States Portal * Strategic Management Board
-
-* Calendar of events * All Events * Statutory Meetings * Governing Bodies * Delegates Meetings * Cultural Events at Headquarters * UNESCO commemorations
-
-* Latest activities * News * Credentials * Calls
-
-* Statutory Documents * Headquarters Commitee * General Conference documents * Executive Board documents * Approved programme and budget 2024-2025 (42 C/5)
-
-* Resources * Documents * UNESDOC - Digital library * Art Collection * Multimedia archives * Archives * UNESCO Courier * Official Photo Gallery * Basic Texts
-
-* Databases and Statistics * Core data portal * key data * Observatory of killed Journalists * UNESCO Institute for Statistics * World Inequality Database on Education
-
-All UNESCO websites
-
-中文
-
-* 订阅教科文组织《信使》杂志
-
-Search
-
-<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/paragraph_full_mobile/article/2026-07/COU_3_26_ZOOM_01_OUVERTURE_WEB.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-故事
-
-图片：里斯卡·穆纳瓦拉（Riska Munawarah）
-
-6 August 2026
-
 文字： 卡特琳娜·马尔可洛娃 （ Katerina Markelova ） ，联合国教科文组织
 
-在印度尼西亚苏门答腊岛西部的亚齐省塞农村，天刚蒙蒙亮。43 岁的 阿齐扎（ Azizah）早已在自家小屋静谧的晨曦中，开始了一天里的第一班“工作”。8 点钟，她将站在布朗阿韦村小学的讲台上，为 19 名学生授课。而在骑摩托车前往这个七公里外的村庄之前，她已经去过公共浴室，做完了家务，还打点好女儿们上学的事宜。
+在印度尼西亚苏门答腊岛西部的亚齐省塞农村，天刚蒙蒙亮。 43 岁的 阿齐扎（ Azizah ）早已在自家小屋静谧的晨曦中，开始了一天里的第一班“工作”。 8 点钟，她将站在布朗阿韦村小学的讲台上，为 19 名学生授课。而在骑摩托车前往这个七公里外的村庄之前，她已经去过公共浴室，做完了家务，还打点好女儿们上学的事宜。
 
 中午放学后，阿齐扎回到塞农村，随即投入第二班“工作”。作为独自抚养两个孩子的单亲母亲，她的时间被一分为二：一半留给课堂，一半用于贴补家用的额外劳作。她每月薪水约 50 万印尼盾（约合 30 美元），仅够维持基本开销。
 
 于是，合上练习册之后，她便去打理自家附近那一小块地里种的辣椒。夜幕降临，万籁俱寂，她又重新变回教师，批改学生的作业。频繁的停电有时会让这项工作一直拖到凌晨，她只得伴着摇曳的烛光继续批改。新的一天又在等待着她：黑板、菜地、洗衣房、灶台，还有那一摞待批改的作业。
 
-透过印度尼西亚摄影师里斯卡·穆纳瓦拉（Riska Munawarah）专为联合国教科文组织《信使》杂志拍摄的这组纪实摄影作品，我们得以窥见像阿齐扎这样的教育工作者在日常生活中所展现出的坚韧——他们毕生致力于教书育人、倾听他人，并助人成长。每年 10 月 5 日的“世界教师日”，正是为了致敬这些不可或缺的引路人而设立的。
-
-* A single mother of two, Azizah gets her daughters off to school before turning her attention to the housework. ©Riska Munawarah * Azizah teaches at a school in Blang Awe, seven kilometres away from her home. ©Riska Munawarah
-
-<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_02_WEB.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_03_WEB.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-1/
-
-Previous _chevron\_left_ Next _chevron\_right_
-
-* Azizah teaches at a school in Blang Awe, seven kilometres away from her home. ©Riska Munawarah * Azizah teaches at a school in Blang Awe, seven kilometres away from her home. ©Riska Munawarah
-
-<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_04_WEB.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_05_WEB.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-* Azizah teaches a class of 19 students. ©Riska Munawarah * ©Riska Munawarah
-
-<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_06_WEB.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_07_WEB.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_08_WEB.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-Once classes are over, the teachers gather to talk.
-
-©Riska Munawarah
-
-<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_09_WEB.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-After school, Azizah tends to chilis she grows near her home. This additional source of income is essential to provide for her family.
-
-<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_10_WEB.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-Night has fallen. Soon, it will be time to make dinner for her daughters.
-
-<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_11_WEB.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-Azizah washes rice to prepare dinner.
-
-<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-07/COU_3_26_ZOOM_12_WEB.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-Once her daughters are in bed, Azizah corrects her students’ assignments, sometimes by candlelight during power outages.
-
-影像中的世界
-
-印度尼西亚布朗阿韦村教师阿齐扎的一天 6 August 2026
-
-以孩童之视角审视流亡现象 28 January 2026
-
-重拾记忆：格里特·里特韦尔德的作品演绎 31 October 2025
-
-观点 联合国教科文组织：一个大家庭 25 November 2026
-
-<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-10/Template%20Web%20DG%201.png.webp?w=800&ssl=1&quality=75"></div>
-
-观点 保护脑力，不容他人觊觎 25 November 2026
-
-<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-10/Template%20Web%20DG%201%284%29.png.webp?w=800&ssl=1&quality=75"></div>
-
-观点 的里雅斯特：理论物理正开拓新领域 25 November 2026
-
-<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-10/3_5.png.webp?w=800&ssl=1&quality=75"></div>
-
-观点 打破沉默的记者：迈·阿尔-阿尼 25 November 2026
-
-<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-10/9_1.png.webp?w=800&ssl=1&quality=75"></div>
-
-故事 图书馆的延伸 26 April 2026
-
-<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-03/COU_2_26_ZOOM_WEB_01.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-故事 以孩童之视角审视流亡现象 28 January 2026
-
-<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-01/COU-1-26-ZOOM-OUVERTURE-WEB.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-故事 走进艺术家韩枫的内心世界，看四季流转 28 July 2025
-
-<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/small_fixed/article/2025-06/COU_3_25_ZOOM_WEB_01_0.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-故事 埃尔奥拉，沙特的沙漠明珠 28 July 2025
-
-<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/small_fixed/article/2025-06/COU_3_25_GA_ALULA_WEB.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-We use cookies on this site to enhance your user experience. For more information on how we use cookies, read our privacy notice .
-
-close
+透过印度尼西亚摄影师里斯卡·穆纳瓦拉（ Riska Munawarah ）专为联合国教科文组织《信使》杂志拍摄的这组纪实摄影作品，我们得以窥见像阿齐扎这样的教育工作者在日常生活中所展现出的坚韧 —— 他们毕生致力于教书育人、倾听他人，并助人成长。每年 10 月 5 日的“世界教师日”，正是为了致敬这些不可或缺的引路人而设立的。
 
 
 ---
@@ -1768,65 +1630,13 @@ Respond to Current Global Challenges (AI, Climate Change Biodiversity…)
 ---
 ### 图书馆的延伸
 
-*2026-04-26 22:15*
-
-联合国教科文组织《信使》
-
-<div align="center"><img src="https://courier.unesco.org/themes/custom/bunesco8/assets/images/logo/logo.svg"></div>
-
-<div align="center"><img src="https://courier.unesco.org/themes/custom/bunesco8/assets/images/logo/logo-blue.svg"></div>
-
-快速链接
-
-联合国教科文组织《信使》
-
-* Who we are * About us * UNESCO in Brief * Our history * Key data * Laboratory of ideas * Visit us
-
-* Accountability * Core data portal * Budget & Strategy * Internal Oversight Service * Reform / Strategic transformation * Funding needs and Data * Financial regulations * Access to Information * Stakeholder Response Mechanism (SRM)
-
-* Global Priorities * Gender Equality * Priority Africa
-
-* Key Challenges * Futures of Education * Spirit of Mosul * Ethics of A.I * Biodiversity * All key challenges
-
-* Where we work * UNESCO lists and designations * Creative Cities * Biosphere Reserves * Memory of the World Register * Intangible Cultural Heritage * UNESCO Global Geoparks * World Heritage * Prizes
-
-* UNESCO in the World * Member States * Field Offices * Networks
-
-* For Member States * Governance * Executive Board * General Conference * Headquarters Committee * Country Profiles * Member States Portal * Strategic Management Board
-
-* Calendar of events * All Events * Statutory Meetings * Governing Bodies * Delegates Meetings * Cultural Events at Headquarters * UNESCO commemorations
-
-* Latest activities * News * Credentials * Calls
-
-* Statutory Documents * Headquarters Commitee * General Conference documents * Executive Board documents * Approved programme and budget 2024-2025 (42 C/5)
-
-* Resources * Documents * UNESDOC - Digital library * Art Collection * Multimedia archives * Archives * UNESCO Courier * Official Photo Gallery * Basic Texts
-
-* Databases and Statistics * Core data portal * key data * Observatory of killed Journalists * UNESCO Institute for Statistics * World Inequality Database on Education
-
-All UNESCO websites
-
-中文
-
-* 订阅教科文组织《信使》杂志
-
-Search
-
-<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/banner_mobile/article/2026-03/COU_2_26_ZOOM_WEB_01.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-© Camille MOIRENC / hemis.fr
-
-故事
-
-图片：hemis.fr图片社
-
-26 April 2026
+*2026-04-26 22:21*
 
 文字： 卡特琳娜·马尔可洛娃（Katerina Markelova） ，联合国教科文组织
 
 在墨西哥城，巴斯孔塞洛斯图书馆（Vasconcelos Library）宛如一座由光影筑成的艺术品拔地而起。玻璃幕墙、钢架线条、裸露的混凝土——处处流露着通透之美。馆内，悬空走廊在空间中蜿蜒延伸。书架层层叠起，相互交错，循环往复，令人目眩神迷。
 
-此情此景，不禁令人想起博尔赫斯（Borges）。这位阿根廷作家在《巴别图书馆》（_The Library of Babel_）中曾构想过无数完全相同的回廊，其中收藏着所有已然写就或尚待问世的书：那是对“全知”的承诺。曾任阿根廷国家图书馆馆长的博尔赫斯感叹地说：“我一直在暗自设想，天堂应该是图书馆的模样。”在巴斯孔塞洛斯图书馆，这一设想变为现实；每一条走廊都暗示着某处正有一本“人生之书”在静候它的读者。
+此情此景，不禁令人想起博尔赫斯（Borges）。这位阿根廷作家在《巴别图书馆》（ The Library of Babel ）中曾构想过无数完全相同的回廊，其中收藏着所有已然写就或尚待问世的书：那是对“全知”的承诺。曾任阿根廷国家图书馆馆长的博尔赫斯感叹地说：“我一直在暗自设想，天堂应该是图书馆的模样。”在巴斯孔塞洛斯图书馆，这一设想变为现实；每一条走廊都暗示着某处正有一本“人生之书”在静候它的读者。
 
 这种对包罗万象的追求，可以追溯到遥远的古代。建立于公元前3世纪的亚历山大图书馆，是人类历史上首次对“普遍知识”理想的追求。虽一度毁于火灾与战乱，但在联合国教科文组织协调的全球共同努力下，这座图书馆于2002年重获新生。
 
@@ -1835,80 +1645,6 @@ Search
 在这个屏幕攫取注意力、将时间切割成碎片的时代，图书馆却在邀请我们让时光驻足。从葡萄牙科英布拉大学若昂尼纳图书馆（Joanina Library）的巴洛克式华美，到瑞典马尔默图书馆（Malmö Library）的简洁现代，我们总能与那些全神贯注的学生、沉浸其中的学者、若有所思的读者，以及翻开人生第一篇故事的孩子们不期而遇。
 
 这里或许是我们最后能够“迷失”自我的地方之一，而“迷失”，恰是为了更好地找回自我。意大利作家翁贝托·埃科（Umberto Eco）曾说道：“图书馆的根本使命，是引领读者发现那些他们从未察觉其存在却对自身至关重要的书籍。”
-
-* The Vasconcelos Library in Mexico City, inaugurated in 2006, is named after the 20th-century Mexican author José Vasconcelos. The building is defined by a vast open space where a network of walkways connects bookshelves that appear to float across seven levels. © Alamy / hemis.fr * Close to the site of the ancient library – a great intellectual centre of Antiquity – the new Library of Alexandria was built in 2002 with the support of UNESCO. The building, shaped like a solar disc, is engraved with the scripts of 120 different languages. © Alamy / hemis.fr
-
-<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-03/COU_2_26_ZOOM_WEB_02.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-03/COU_2_26_ZOOM_WEB_03.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-1/
-
-Previous _chevron\_left_ Next _chevron\_right_
-
-* Inaugurated in 1997, the Malmö City Library in Sweden is distinguished by its contemporary extension and its striking glass facade. Known as the “Calendar of light”, this structure overlooks the surrounding park, inviting visitors to contemplate the rhythm of the seasons. © Walter BIBIKOW / hemis.fr * Left: A gem of Baroque architecture, the Biblioteka Joanina Library in Coimbra (Portugal) is home to a colony of bats that protects the woodwork and books by eating insects. Every evening, the reading tables are covered to protect them from the bats' nocturnal activity. Right: The Byeolmadang Library, located in a shopping mall in Seoul’s Gangnam business district (Republic of Korea), is a bustling hub. In this shared space, library-goers and shoppers cross paths every day. © Philippe RENAULT & © Camille MOIRENC / hemis.fr
-
-<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-03/COU_2_26_ZOOM_WEB_04.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-03/COU_2_26_ZOOM_WEB_05.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-* The Qatar National Library in Doha is defined by its vast, light-filled interior. It features creative spaces dedicated to photography, 3D printing, and a music studio, as well as a laboratory for the preservation of ancient manuscripts and documents. © Jon Arnold Images / hemis.fr * Established in 1837 by Portuguese immigrants, the Royal Portuguese Cabinet of Reading in Rio de Janeiro (Brazil) holds the largest collection of Portuguese-language works outside Portugal. Its main room is striking for its carved woodwork, coffered ceiling, glass dome, and shelves of ancient volumes. © Marc Dozier / hemis.fr
-
-<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-03/COU_2_26_ZOOM_WEB_06.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-03/COU_2_26_ZOOM_WEB_07.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-* A treasure of medieval art created in the 9th century, the Book of Kells is preserved in the library of Trinity College Dublin (Ireland), where visitors can admire the richness and meticulous detail of its illuminations. © Philippe Renault / hemis.fr * Inaugurated in 2017 in Tianjin, about a hundred kilometres southeast of Beijing (China), this library is striking for its bold architecture. Nicknamed “The Eye”, it houses a collection of 300,000 volumes. © Alamy / hemis.fr
-
-<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-03/COU_2_26_ZOOM_WEB_08.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/split_mobile/article/2026-03/COU_2_26_ZOOM_WEB_09.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-影像中的世界
-
-印度尼西亚布朗阿韦村教师阿齐扎的一天 6 August 2026
-
-以孩童之视角审视流亡现象 28 January 2026
-
-重拾记忆：格里特·里特韦尔德的作品演绎 31 October 2025
-
-走进艺术家韩枫的内心世界，看四季流转 28 July 2025
-
-观点 联合国教科文组织：一个大家庭 25 November 2026
-
-<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-10/Template%20Web%20DG%201.png.webp?w=800&ssl=1&quality=75"></div>
-
-观点 保护脑力，不容他人觊觎 25 November 2026
-
-<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-10/Template%20Web%20DG%201%284%29.png.webp?w=800&ssl=1&quality=75"></div>
-
-观点 的里雅斯特：理论物理正开拓新领域 25 November 2026
-
-<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-10/3_5.png.webp?w=800&ssl=1&quality=75"></div>
-
-观点 打破沉默的记者：迈·阿尔-阿尼 25 November 2026
-
-<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-10/9_1.png.webp?w=800&ssl=1&quality=75"></div>
-
-故事 印度尼西亚布朗阿韦村教师阿齐扎的一天 6 August 2026
-
-<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-07/COU_3_26_ZOOM_01_OUVERTURE_WEB.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-故事 以孩童之视角审视流亡现象 28 January 2026
-
-<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/small_fixed/article/2026-01/COU-1-26-ZOOM-OUVERTURE-WEB.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-故事 走进艺术家韩枫的内心世界，看四季流转 28 July 2025
-
-<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/small_fixed/article/2025-06/COU_3_25_ZOOM_WEB_01_0.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-故事 埃尔奥拉，沙特的沙漠明珠 28 July 2025
-
-<div align="center"><img src="https://i0.wp.com/courier.unesco.org/sites/default/files/styles/small_fixed/article/2025-06/COU_3_25_GA_ALULA_WEB.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-We use cookies on this site to enhance your user experience. For more information on how we use cookies, read our privacy notice .
-
-close
 
 
 ---
@@ -2082,79 +1818,41 @@ close
 ---
 ### 联合国中国残障主题组举办2026年世界提高孤独症意识日庆祝活动 “对话与迷你特奥融合运动会”推动包容理念落地实践
 
-*2026-04-01 10:56*
+*2026-04-04 10:43*
 
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2026-04/Group%20Photo.JPG?w=800&ssl=1&quality=75"></div>
+北京， 2026 年 4 月 1 日 — 为纪念世界提高孤独症意识日，由联合国教科文组织担任主席的联合国中国残障主题组携手特殊奥林匹克组织（即国际特奥会东亚区）及合作伙伴，在北京联合国大楼举办 “2026 年世界提高孤独症意识日庆祝活动 — 对话与迷你特奥融合运动会 ” 。活动将政策对话与参与式融合体育相结合，汇聚来自联合国系统、政府部门、残障社群、私营部门、学术界及媒体的约 80 名代表，共同推动孤独症融合与社会包容。
 
-Group Photo © UNESCO
-
-1 April 2026
-
-Last update:4 April 2026
-
-北京，2026 年 4 月 1 日—为纪念世界提高孤独症意识日，由联合国教科文组织担任主席的联合国中国残障主题组携手特殊奥林匹克组织（即国际特奥会东亚区）及合作伙伴，在北京联合国大楼举办 “2026 年世界提高孤独症意识日庆祝活动 — 对话与迷你特奥融合运动会 ” 。活动将政策对话与参与式融合体育相结合，汇聚来自联合国系统、政府部门、残障社群、私营部门、学术界及媒体的约 80 名代表，共同推动孤独症融合与社会包容。
-
-2026 年世界提高孤独症意识日的全球主题为 “ 孤独症与人类 – 每一个生命都弥足珍贵 ” ，中国国家主题聚焦“ 提质全生涯服务供给，聚焦孤独症家庭支持与成年服务 ” 。活动旨在增进公众对孤独症群体的理解与尊重，推动构建高质量、全生命周期支持体系，促进孤独症人士平等、有尊严地参与社会生活。
+2026 年世界提高孤独症意识日的全球主题为 “ 孤独症与人类 – 每一个生命都弥足珍贵 ” ，中国国家主题聚焦 “ 提质全生涯服务供给，聚焦孤独症家庭支持与成年服务 ” 。活动旨在增进公众对孤独症群体的理解与尊重，推动构建高质量、全生命周期支持体系，促进孤独症人士平等、有尊严地参与社会生活。
 
 活动的一大亮点是由北京市朝阳区实验小学新源里分校师生共同参与的 “ 迷你特奥融合运动会 ” 。在融合游戏类体育项目中，包含孤独症在内的智力与发展障碍与非智力与发展障碍参与者组成队伍协作完成挑战。通过互动与实践，参与者不仅加深了对孤独症的认知，也切身体验到接纳、协作与包容的重要意义，进一步促进了相互理解与社会凝聚力的提升。
 
 活动在联合国驻华机构、英国驻华大使馆及特奥运动员代表的致辞中拉开帷幕。发言嘉宾一致强调，推动神经多样性理念、保障孤独症人士的权利与尊严，并促进其充分参与社会，是实现可持续发展的重要基础。同时，各方呼吁采取更加务实的行动，营造更加包容与公平的社会环境。
 
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-04/Sarwat.JPG?w=800&ssl=1&quality=75"></div>
+“ 当我们将神经多样性视为人类共同特质的一部分时，就能够推动构建更加包容、公平和有韧性的社会。这与健康、教育、平等、减少不平等以及制度建设等多个可持续发展目标密切相关。 ” — 艾莎雯女士 ，联合国驻华协调员办公室主任
 
-© UNESCO
-
-“当我们将神经多样性视为人类共同特质的一部分时，就能够推动构建更加包容、公平和有韧性的社会。这与健康、教育、平等、减少不平等以及制度建设等多个可持续发展目标密切相关。” — 艾莎雯女士 ，联合国驻华协调员办公室主任
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-04/Shahbaz.JPG?w=800&ssl=1&quality=75"></div>
-
-“然而，认知与意识仅仅是一个起点。衡量任何社会是否成熟的真正标准，在于它是否能够以制度性设计而非事后补救的方式，将所有人纳入其中。我们的任务，是建设这样的社区、机构与体系，使孤独症人士不仅被看见与承认，更能够被全面接纳、充分尊重，并被赋予能力与机会，平等参与生活的各个层面。”
+“ 然而，认知与意识仅仅是一个起点。衡量任何社会是否成熟的真正标准，在于它是否能够以制度性设计而非事后补救的方式，将所有人纳入其中。我们的任务，是建设这样的社区、机构与体系，使孤独症人士不仅被看见与承认，更能够被全面接纳、充分尊重，并被赋予能力与机会，平等参与生活的各个层面。 ”
 
 — 夏泽翰教授， 联合国教科文组织东亚地区办事处主任兼代表；联合国中国残障主题组主席
 
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-04/UK.JPG?w=800&ssl=1&quality=75"></div>
-
-“包容从来不是偶然的结果，而是源于有意识的选择与行动。我呼吁我们每一个人都付诸切实而有意义的努力：打破刻板印象，以同理心倾听，营造包容而非排斥的环境，支持家庭与照护者，并积极推动包容性的教育与就业。”
+“ 包容从来不是偶然的结果，而是源于有意识的选择与行动。我呼吁我们每一个人都付诸切实而有意义的努力：打破刻板印象，以同理心倾听，营造包容而非排斥的环境，支持家庭与照护者，并积极推动包容性的教育与就业。 ”
 
 — 马洁茹女士， 英国驻华大使馆临时代办
 
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-04/Tian%20Zheng.JPG?w=800&ssl=1&quality=75"></div>
-
-“孤独症不是错误，也不是缺陷，它只是我们感知世界的一种不同方式。我们和所有人一样，有梦想，有力量，有权利去上学、去工作、去交朋友、去爱。我们不需要怜悯，我们需要的是机会；我们不需要被特殊对待，我们需要的是被平等看见。”
+“ 孤独症不是错误，也不是缺陷，它只是我们感知世界的一种不同方式。我们和所有人一样，有梦想，有力量，有权利去上学、去工作、去交朋友、去爱。我们不需要怜悯，我们需要的是机会；我们不需要被特殊对待，我们需要的是被平等看见。 ”
 
 — 田铮先生， 特奥运动员代表，天津市宁河区特殊教育学校
 
-活动设置两场主题对话，分别为“ 超越误解：理解孤独症，拥抱神经多样性 ”和“ 建设包容性体系：促进孤独症融合的跨部门合作 ”，共 11 位嘉宾参与讨论。
+活动设置两场主题对话，分别为 “ 超越误解：理解孤独症，拥抱神经多样性 ” 和 “ 建设包容性体系：促进孤独症融合的跨部门合作 ” ，共 11 位嘉宾参与讨论。
 
 结合孤独症青年的生活经历、家庭视角及国际专长，与会嘉宾围绕如何超越误解、建立对神经多样性的真正理解展开交流；并重点探讨中国孤独症支持体系面临的关键议题，包括全生涯服务、家庭支持、成年过渡及校企衔接等。对话还分享了借鉴国际经验和企业包容实践推进就业与社会参与的创新路径，并强调政府、国际组织、教育机构与企业开展跨部门协作，对于为孤独症人士及其家庭创造真正包容的社会环境至关重要。
 
-* Dialogue I & II © UNESCO * Dialogue I & II © UNESCO
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-04/Panel%201.JPG?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-04/Panel%202.JPG?w=800&ssl=1&quality=75"></div>
-
-1/
-
-对话结束后，所有与会者参与“ 迷你特奥融合运动会 ”环节。通过协作与互动，活动进一步打破隔阂、传递积极情感，生动诠释了“以运动促进融合”的理念。
-
-* Mini Special Olympics Unified Games Experience © UNESCO * Mini Special Olympics Unified Games Experience © UNESCO * Mini Special Olympics Unified Games Experience © UNESCO
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-04/Game%201.JPG?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-04/Game%205.JPG?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-04/Game%203.JPG?w=800&ssl=1&quality=75"></div>
+对话结束后，所有与会者参与 “ 迷你特奥融合运动会 ” 环节。通过协作与互动，活动进一步打破隔阂、传递积极情感，生动诠释了 “ 以运动促进融合 ” 的理念。
 
 在闭幕环节中，国际特奥会东亚区及国际劳工组织中国和蒙古局的代表发言，对各方的积极参与与支持表示感谢，并重申持续推动孤独症融合与包容发展的承诺。
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-04/Freda.JPG?w=800&ssl=1&quality=75"></div>
 
 “孤独症不是需要解决的‘问题’。它是人类经验非凡多样性的一部分。像所有智力与发展障碍人士一样，孤独症群体带来的创造力、才能、视角和能量，丰富着他们所在的每一个社区。然而，仍有太多人在学习、就医、工作和公共生活中面临障碍。消除这些障碍不是慈善，而是权利、尊严和平等机会的问题。”
 
 — 冯美孙女士， 国际特奥会东亚区区域总裁兼总经理
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2026-04/Changhee.JPG?w=800&ssl=1&quality=75"></div>
 
 “就业对于包括神经多样性人群在内的残障人士至关重要，因为工作能赋予人尊严、独立、人生目标以及充分参与社会生活的机会。而要获得有意义的就业，就需要建立相应的体系，支持技能发展、提供职业指导，并落实工作场所的合理便利。”
 
@@ -2168,7 +1866,7 @@ Last update:4 April 2026
 
 世界提高孤独症意识日定于每年 4 月 2 日，由联合国设立，旨在提升公众对孤独症群体的认识、理解与包容。该纪念日为重申孤独症人士的尊严、权利和社会贡献提供了重要契机，并鼓励社会各界通过对话与行动，共同推动建设更加包容的社会。
 
-Copied to clipboard
+標籤：信息与传播
 
 
 ---
@@ -2316,7 +2014,7 @@ Copied to clipboard
 ---
 ### 国际妇女节：新闻机构加强性别敏感的安全政策
 
-*2026-03-06 15:34*
+*2026-03-06 15:42*
 
 联合国教科文组织《表达自由和媒体发展的世界趋势报告》 证实，在提升女性在媒体领域的领导地位方面已取得一定进展。然而，女性记者仍持续面临性别特定的威胁，尤其是在网络空间。 由信息完整性倡议（ Information Integrity Initiative ， III ）为联合国妇女署开展、并与联合国教科文组织合作的新全球调查 显示，网络暴力正日益蔓延至现实世界。
 
@@ -2414,7 +2112,7 @@ Copied to clipboard
 ---
 ### 案例征集 | 世界遗产贡献可持续发展目标：2026年主题“知识与技能”
 
-*2026-01-29 05:11*
+*2026-01-30 03:51*
 
 从2023年开始，联合国教科文组织亚太地区世界遗产培训与研究中心上海分中心，（以下简称WHITR-AP Shanghai）以“亚太遗产实践者联盟”(HeritAP)作为平台，开展为期六年的 “世界遗产贡献可持续发展目标”项目(HeritAP Initiative on World Heritage Contribution to Sustainable Development Goals) ，现向遗产实践者征集遗产保护与管理贡献可持续发展的优秀案例。
 
@@ -2692,63 +2390,19 @@ Copied to clipboard
 ---
 ### 2025“一带一路”青年创意与遗产论坛·南京篇
 
-*2025-12-03 03:52*
+*2025-12-09 08:41*
 
-11 月 17 日至 19 日，“2025‘一带一路’青年创意与遗产论坛”（2025 IYF）南京部分成功举办。作为论坛的重要开篇，南京站聚焦“数字创新与创业：青年助力遗产保护与传承”，汇聚全球青年代表、专家学者，通过主旨演讲、青年分享会、实地考察等多元形式，搭建跨文化交流平台，为文化遗产保护注入青春活力。
+11 月 17 日至 19 日，“ 2025 ‘一带一路’青年创意与遗产论坛”（ 2025 IYF ）南京部分成功举办。作为论坛的重要开篇，南京站聚焦 “ 数字创新与创业：青年助力遗产保护与传承 ” ，汇聚全球青年代表、专家学者，通过主旨演讲、青年分享会、实地考察等多元形式，搭建跨文化交流平台，为文化遗产保护注入青春活力。
 
-开幕式上，联合国教科文组织社会人文科学部代理助理总干事莉迪亚·布里托（Lidia Brito）通过视频致辞强调：“这场论坛不只是一场活动。它体现了教科文组织对‘青年群体优先’这一理念的认可，也践行着我们助力青年成为发展核心驱动力的承诺。” 中国教育部副部长任友群亦通过视频寄语青年，期望他们成为丝路精神的弘扬者、世界发展的贡献者与技术创新的开拓者。江苏省委宣传部副部长徐宁，南京市常委、宣传部部长季铁军以及联合 国教科文组织协会世界联合会秘书长杜越分别在开幕式致欢迎辞。
+开幕式上，联合国教科文组织社会人文科学部代理助理总干事莉迪亚 · 布里托（ Lidia Brito ）通过视频致辞强调：“这场论坛不只是一场活动。它体现了教科文组织对‘青年群体优先’这一理念的认可，也践行着我们助力青年成为发展核心驱动力的承诺。” 中国教育部副部长任友群亦通过视频寄语青年，期望他们成为丝路精神的弘扬者、世界发展的贡献者与技术创新的开拓者。江苏省委宣传部副部长徐宁，南京市常委、宣传部部长季铁军以及联合 国教科文组织协会世界联合会秘书长杜越分别在开幕式致欢迎辞。
 
-* Opening Ceremony of 2025 IYF * Opening Ceremony of 2025 IYF * Opening Ceremony of 2025 IYF * Opening Ceremony of 2025 IYF * Opening Ceremony of 2025 IYF * Opening Ceremony of 2025 IYF
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2025-11/2.1%20Opening%20Ceremony.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2025-11/2.2%20Opening%20Ceremony.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2025-11/2.3%20Opening%20Ceremony.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2025-11/2.4%20Opening%20Ceremony.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2025-11/2.5%20Opening%20Ceremony.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2025-11/2.6%20Opening%20Ceremony.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-1/
-
-在南京部分的活动中，青年代表们通过一系列形式多样的互动环节，深入参与到文化遗产保护的理论学习与实践探索中。主旨演讲环节，联合国教科文组织地区教育办公室教育主管崔美英女士系统阐释了联合国及教科文组织的任务与愿景；联合国教科文组织乡村创意与可持续发展教席主持人、北京大学文化产业研究院院长向勇教授则结合前沿案例，分享了数字技术与遗产保护融合的创新路径，为青年构建起兼具理论高度与实践导向的知识体系。另外，联合国教科文组织非洲优先与对外关系部门协会和俱乐部联络官兼协调员阿塞尔·尤特盖诺娃（Assel Utegenova）女士，泰国联合国教科文组织全国委员会秘书长威拉·肯卡西堪（Wira Khaengkasikarn）先生，以及中国世界遗产青少年教育中心主任袁爱俊女士分别就主题“文化科技融合创新的青年力量”发表讲话。
-
-* Keynote Presentations * Keynote Presentations * Keynote Presentations * Keynote Presentations * Keynote Presentations
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2025-12/3.1%20Keynote%20Presentations.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2025-12/3.5%20Keynote%20Presentations.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2025-12/3.3%20Keynote%20Presentations.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2025-12/3.2%20Keynote%20Presentations.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2025-12/3.4%20Keynote%20Presentations.jpg.webp?w=800&ssl=1&quality=75"></div>
+在南京部分的活动中，青年代表们通过一系列形式多样的互动环节，深入参与到文化遗产保护的理论学习与实践探索中。主旨演讲环节，联合国教科文组织地区教育办公室教育主管崔美英女士系统阐释了联合国及教科文组织的任务与愿景；联合国教科文组织乡村创意与可持续发展教席主持人、北京大学文化产业研究院院长向勇教授则结合前沿案例，分享了数字技术与遗产保护融合的创新路径，为青年构建起兼具理论高度与实践导向的知识体系。另外，联合国教科文组织非洲优先与对外关系部门协会和俱乐部联络官兼协调员阿塞尔·尤特盖诺娃（ Assel Utegenova ）女士，泰国联合国教科文组织全国委员会秘书长威拉 · 肯卡西堪（ Wira Khaengkasikarn ）先生，以及中国世界遗产青少年教育中心主任袁爱俊女士分别就主题“文化科技融合创新的青年力量”发表讲话。
 
 活动期间，青年代表们不仅积极参与青年分享会，围绕遗产保护与科技融合等议题展开热烈交流，还走进南京大学，与专家学者面对面座谈，探讨遗产保护的前沿趋势与实践案例。在明城墙、金陵小城等文化遗产地的实地研学中，青年们亲身体验了南京在遗产保护中的技术应用与创新实践，深化了对文化遗产活化利用的理解。
 
-* Activities in Nanjing * Activities in Nanjing * Activities in Nanjing * Activities in Nanjing * Activities in Nanjing * Activities in Nanjing * Activities in Nanjing
+为进一步激发青年创意，论坛还设置了成果分享会，参会青年代表结合南京之行的观察与思考，从科技赋能与创新创业角度进行小组讨论并分享讨论成果。同时， 2025 “家乡之美”征集活动以“来自家乡的民俗故事”为主题，收集了 30 名参会青年的影像、文字与设计等多种形式的投稿作品，呈现了家乡文化的多样魅力，展现了青年一代在文化传承中的创造力与行动力。
 
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2025-12/4.1%20Activities%20in%20Nanjing.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2025-12/4.2%20Activities%20in%20Nanjing.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2025-12/4.3%20Activities%20in%20Nanjing.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2025-12/4.4%20Activities%20in%20Nanjing.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2025-12/4.5%20Activities%20in%20Nanjing.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2025-12/4.6%20Activities%20in%20Nanjing.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2025-12/4.7%20Activities%20in%20Nanjing.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-为进一步激发青年创意，论坛还设置了成果分享会，参会青年代表结合南京之行的观察与思考，从科技赋能与创新创业角度进行小组讨论并分享讨论成果。同时，2025“家乡之美”征集活动以“来自家乡的民俗故事”为主题，收集了 30 名参会青年的影像、文字与设计等多种形式的投稿作品，呈现了家乡文化的多样魅力，展现了青年一代在文化传承中的创造力与行动力。
-
-IYF 南京以“理论+实践+成果”的活动设计，为全球青年搭建了文化交流与创新实践的平台，既强化了跨文化理解，也为文化遗产保护与传承凝聚了青春力量。
+IYF 南京以“理论 + 实践 + 成果 ” 的活动设计，为全球青年搭建了文化交流与创新实践的平台，既强化了跨文化理解，也为文化遗产保护与传承凝聚了青春力量。
 
 
 ---
@@ -2860,135 +2514,21 @@ Mitra 女士还简要介绍了《联合国残障包容战略》的框架，而�
 ---
 ### 全民信息计划发布最新专题简报：赋能图书馆，共建包容性数字未来
 
-*2025-11-18 19:19*
+*2025-11-18 19:23*
 
-UNESCO
-
-<div align="center"><img src="https://www.unesco.org/themes/custom/bunesco8/assets/images/logo/logo.svg"></div>
-
-<div align="center"><img src="https://www.unesco.org/themes/custom/bunesco8/assets/images/logo/logo-blue.svg"></div>
-
-* 会员国门户
-
-中文
-
-* 我们是谁
-
-* 我们的工作
-
-* 资源
-
-* 新闻
-
-搜索
-
-新闻
-
-几个世纪以来，图书馆一直是信息获取与知识共享的重要支柱。如今，全球拥有超过280万家图书馆，由160万名工作人员和超过50万名志愿者共同支持。随着弥合数字鸿沟的紧迫性日益凸显，图书馆正处于独特的位置，能够推动全民信息与数字可及性的发展。
-
-<div align="center"><img src="https://www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2025-11/ifap_issue.jpg.webp?itok=tjHB4FJg"></div>
-
-UNESCO
-
-18 November 2025
-
-在“互联网治理论坛（IGF）数字包容性动态联盟”的框架下，联合国教科文组织信息全民获取计划（IFAP）发布了其第三份议题简报《 图书馆全球网络与地方影响：共建包容性数字未来的政策路线图》 。该简报由全民信息计划和国际图书馆协会联合会（IFLA）合作编制完成。
-
-Global network of libraries and local impact
-
-De Brasdefer, Maria
-
-McGuire, Claire
-
-International Federation of Library Associations and Institutions
-
-2025
-
-A policy roadmap to build an inclusive digital future
-
-Available in...
-
-* English
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/document_block_mobile/public/unesdoc_medias/0000396214.png.webp?w=800&ssl=1&quality=75"></div>
+在 “ 互联网治理论坛（ IGF ）数字包容性动态联盟 ” 的框架下，联合国教科文组织信息全民获取计划（ IFAP ）发布了其第三份议题简报《 图书馆全球网络与地方影响：共建包容性数字未来的政策路线图》 。该简报由全民信息计划和国际图书馆协会联合会（ IFLA ）合作编制完成。
 
 全球仍有数十亿人尚未接入互联网，无法享受信息获取的潜在益处。与此同时，还有数十亿人虽已具备连接条件，却无法充分利用网络资源。图书馆能够触达不同群体，并具有将“连接”转化为“有意义的数字包容”的独特能力，是弥合数字鸿沟的重要力量。
 
-维姬·麦克唐纳（Vicki McDonald）国际图书馆协会联合会主席（2023–2025）
-
-该专题简报已于第 43 届联合国教科文组织大会信息与传播委员会会议（CI Commission）及 2025 年 11 月 5 日 在尼日利亚举办的电子政务理论与实践国际会议（ICEGOV 2025）上发布。IFAP 临时主席萨利赫·阿卜杜拉大使（H.E. Ambassador Salih Abdullah）赞扬该成果具有前瞻性，能够应对新兴技术带来的挑战，并为会员国和利益相关方提供了促进包容与可持续知识社会的实用工具。
+该专题简报已于第 43 届联合国教科文组织大会信息与传播委员会会议（ CI Commission ） 及 2025 年 11 月 5 日 在尼日利亚举办的电子政务理论与实践国际会议（ ICEGOV 2025 ）上发布。 IFAP 临时主席萨利赫 · 阿卜杜拉大使（ H.E. Ambassador Salih Abdullah ） 赞扬该成果具有前瞻性，能够应对新兴技术带来的挑战，并为会员国和利益相关方提供了促进包容与可持续知识社会的实用工具。
 
 在当今数字化挑战日益严峻的背景下，联合国教科文组织致力于推动多方利益相关者的合作，赋能图书馆，保障信息获取作为公共产品，以实现全民受益。
 
-陶菲克·杰拉西（Tawfik Jelassi）联合国教科文组织传播与信息助理总干事
-
-为助力《全球数字契约（GDC）》的落实及 WSIS+20 回顾进程，该简报提出了六大核心政策领域，包括：有意义的接入（Meaningful Access），性别鸿沟（Gender Divide），数字素养（Digital Literacy），多方参与（Multi-stakeholder Participation），数字信任与信息完整性（Digital Trust and Information Integrity），人工智能与新兴技术（AI and Emerging Technologies）。简报共提出 56 条针对会员国与利益相关方的政策建议与行动方案，并对来自南非与突尼斯的两个案例进行研究。
+为助力《全球数字契约（ GDC ）》的落实及 WSIS+20 回顾进程，该简报提出了六大核心政策领域，包括：有意义的接入（ Meaningful Access ），性别鸿沟（ Gender Divide ），数字素养（ Digital Literacy ），多方参与（ Multi-stakeholder Participation ），数字信任与信息完整性（ Digital Trust and Information Integrity ），人工智能与新兴技术（ AI and Emerging Technologies ）。简报共提出 56 条针对会员国与利益相关方的政策建议与行动方案，并对来自南非与突尼斯的两个案例进行研究。
 
 该议题简报探讨了如何在多个层面充分利用全球图书馆网络，以推动数字包容目标的实现，包括促进数字公共产品（如开放教育资源 OER 和开放获取学术交流）的传播。它为政策制定者及政府、机构和社区等其他相关方提供了实用参考，帮助他们将图书馆置于数字政策的重要地位，确保数字化转型的成果普惠且以人为本。
 
-全球信息可及性面临的挑战
-
-Hargrave, Andrea Millwood
-
-Green, Cordel
-
-Desai, Monica
-
-Ji, Meng
-
-Souza Meyerholz, Maria Dolores
-
-Mukhedkar, Soniya
-
-Opryshko, Dariia
-
-Ray, Trisha
-
-Key Principles and Good Practices in the Digital Age
-
-* English
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/document_block_mobile/public/unesdoc_medias/0000395614.png.webp?w=800&ssl=1&quality=75"></div>
-
-以人权为中心的量子技术全球治理
-
-Ahmed, Shamira
-
-de Leusse, Constance
-
-Advancing information for all
-
-* English
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/document_block_mobile/public/unesdoc_medias/0000393402.png.webp?w=800&ssl=1&quality=75"></div>
-
-新闻 促进信息无障碍：全民信息计划专题简报在2025普遍获取信息国际日会议上发布 17 October 2025
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/square_80/article/2025-10/ifap_issue_brief.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-新闻 衡量数字包容性动态联盟在欧洲互联网治理对话会议上发布量子技术治理问题简报 27 June 2025
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/square_80/article/2025-05/digital_iclusion_0.png.webp?w=800&ssl=1&quality=75"></div>
-
-新闻 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设 17 December 2026
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/DSC02231_0.JPG?w=800&ssl=1&quality=75"></div>
-
-新闻 非遗即时尚：项目成果展览呈现非遗的当代设计新表达 17 December 2026
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/1.%20cover_1.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-新闻 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容 10 December 2026
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=800&ssl=1&quality=75"></div>
-
-新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-我们在本网站使用 cookies 以提升您的用户体验。如需了解更多关于我们如何使用 cookies 的信息，请阅读 我们的隐私声明
-
-close
+標籤：信息与传播
 
 
 ---
@@ -3198,23 +2738,11 @@ In April 2011, UNESCO launched the Portuguese edition of the GHA through a two-w
 ---
 ### 2025年世界文化政策与可持续发展会议：教科文组织呼吁强化文化政策和艺术家保障
 
-*2025-09-30 18:22*
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/banner_mobile/article/2025-09/MONDIACULT%202025%20%281%29_0.png.webp?w=800&ssl=1&quality=75"></div>
-
-© Shutterstock / basiczto
-
-故事
-
-目前，93%提交报告的联合国教科文组织会员国已在本国可持续发展规划中纳入文化维度。然而，2024年一项调查显示，62%的文化专业人员表示其经济与社会权利保障匮乏或缺失。为解决这一问题，2025年“世界文化政策与可持续发展会议”（MONDIACULT 2025）将汇集163国的120多位文化部长和代表，共塑文化政策的未来。
-
-30 September 2025
+*2025-09-30 18:35*
 
 对津巴布韦音乐家瓜库（Michelle Gamuchirai Gwaku）而言， 音乐不仅是职业 ，还是颂扬自身文化遗产的方式。通过演奏津巴布韦传统乐器姆比拉琴（Mbira），她在延续祖辈传统的同时，也赋予其当代新声。
 
 这不仅关乎音乐，还关乎修筑跨越代际与文化的桥梁，教导年轻一代文化遗产的重要性，并探索保护遗产的新途径。
-
-瓜库
 
 这种对守护文化遗产的执着，在世界各地皆有体现。在墨西哥，传统刺绣不仅是审美表达或谋生手段，更是一种鲜活的语言，承载着故事、象征、地域身份。每个纹样都映刻着与仪式、自然、社会运动相连的集体记忆。
 
@@ -3222,129 +2750,15 @@ In April 2011, UNESCO launched the Portuguese edition of the GHA through a two-w
 
 我需要专注于建立一个可持续、不只依赖个人资金发展的事业。我的艺术应惠自身，也应滋养社区。
 
-* © UNESCO ROSA * © UNESCO Mexico
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2025-09/IMG-20230704-WA0037%20%28002%29.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2025-09/54397718944_166e617123_c.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-1/
-
 教科文组织世界文化政策与可持续发展会议呼吁各国加强文化政策建设和对艺术家的保障。2025年9月29日至10月1日， 会议 在西班牙巴塞罗那汇集120多位文化部长，重申必须将文化作为社会融合和韧性的核心要素全面融入公共政策。
 
 这绝非一次常规会议，而是对紧急状况的回应。我们正面临多边主义的退潮和史无前例的地缘政治分裂。但文化正是凝聚人心、重建秩序与尊严的驱动力量。我们在会议上强调：文化，是对世界种种裂痕的一种政治回应。
 
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/square_64/public/medias/image/people/2022/07/InstallationDG22112021%20%28carr%C3%A9%29.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-奥德蕾·阿祖莱 联合国教科文组织总干事
-
-© UNESCO
-
 今天，文化遗产依然脆弱，面临气候变化、快速城镇化、武装冲突、抢劫、非法贩运等多重威胁。为此，教科文组织在2022年世界文化政策与可持续发展会议（MONDIACULT 2022）上发布了“ 被盗文化财产虚拟博物馆 ”这一开创性平台，纪录被带离其所属社区的文化财产，并提供相关教育内容。该沉浸式平台收录230余件文物，为公众提供探索、研究、欣赏的独特空间，从而提升对文化财产非法贩运问题的认识，并进一步强调在各层级开展合作与保持警觉的紧迫性。
-
-* © UNESCO * Opening ceremony of Mondiacult 2025
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2025-09/54820107648_a0e356a685_c.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2025-09/54818856457_7f50f18d82_w.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-© UNESCO * Opening ceremony of Mondiacult 2025
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2025-09/54819981855_e887717b95_w.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 教科文组织在2025年世界文化政策与可持续发展会议上的领导地位，彰显其将文化置于全球和平与可持续发展议程的核心地位的坚定承诺。为此，教科文组织积极推动将文化作为独立发展目标，纳入联合国2030年后可持续发展议程。
 
 文化不仅是经济增长的引擎，更是基本人权，在促进身份认同、社会融合、韧性方面发挥关键作用。
-
-Copied to clipboard
-
-
----
-### 敦煌论坛推动知识交流：文化遗产与创意共塑可持续发展未来
-
-*2025-09-25 06:03*
-
-UNESCO
-
-<div align="center"><img src="https://www.unesco.org/themes/custom/bunesco8/assets/images/logo/logo.svg"></div>
-
-<div align="center"><img src="https://www.unesco.org/themes/custom/bunesco8/assets/images/logo/logo-blue.svg"></div>
-
-* 会员国门户
-
-中文
-
-* 我们是谁
-
-* 我们的工作
-
-* 资源
-
-* 新闻
-
-搜索
-
-新闻
-
-来自联合国教科文组织（UNESCO）、联合国旅游组织（UN Tourism）和世界银行的专家们讨论了如何利用遗产和创造力来促进可持续发展和全球对话。
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2025-09/forum%20Group%20photo.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-© The 8th Silk Road (Dunhuang) International Cultural Expo
-
-25 September 2025
-
-2025 年 9 月 22 日，作为第八届丝绸之路（敦煌）国际文化博览会的重要分论坛之一的"人类文化遗产保护与创意产业全球知识共享论坛"在敦煌国际会展中心成功举办。本次论坛汇聚了来自多个国家的高级政府官员、国际专家、学者及文化领域从业者，共同探讨文化遗产与创意在塑造可持续、包容性未来的关键作用。
-
-该论坛由联合国教科文组织东亚地区办事处、联合国旅游组织、世界银行与甘肃省文化和旅游厅合作举办，旨在搭建一个跨学科、跨区域的对话平台。与会各方重点探讨了非物质文化遗产如何成为国际合作的催化剂，旅游业为何必须从注重数量转向提升质量，以及创意产业如何成为激发文化活力、推动经济发展的引擎。
-
-* © The 8th Silk Road (Dunhuang) International Cultural Expo * © The 8th Silk Road (Dunhuang) International Cultural Expo
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2025-09/DDG2.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2025-09/audience%202.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-1/
-
-Previous _chevron\_left_ Next _chevron\_right_
-
-论坛开幕式上，与会嘉宾强调保护遗产不仅关乎保存历史，更关乎促进不同文明间的相互理解与对话。各个机构的重要代表包括联合国教科文组织副总干事曲星，均指出非物质文化遗产——从传统音乐、传统仪式到手工艺和口头传统——不仅赋予社群认同感与归属感，也为这个日益互联的世界开辟了全球对话的路径。
-
-论坛共设十余场专题，逾四十位来自学界、政府、文化机构及私营部门的嘉宾深入探讨：探讨文化遗产与创意产业如何相辅相成， 社区主导的保护项目如何在守正的同时又能提振地方经济；文化资源叠加创新怎样驱动可持续增长；与会专家还呼吁关注旅游业转型的重要性，即从单纯追求游客数量，转向注重为游客提供高品质体验，以期为社区带来长期红利。
-
-与会专家重申，国际合作依然至关重要。来自亚洲、欧洲、中东等国家的专家分享了多个案例，展示跨国交流与协同可有效应对全球化背景下活态遗产保护的挑战，并通过过文化赋能为青年创造新的创业机会。
-
-圆桌讨论环节中，专家们以鲜活案例呈现非物质文化遗产如何架起文化之桥：从传统工艺的活化，到本土遗产与创意产品、旅游服务的深度融合，嘉宾们一致认为，文化既能激发创新，也能在尊重多样性的同时加强国际联系。
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2025-09/collage%20%281%29.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-作为“甘肃丝绸之路经济带文化传承与创新项目（GRIP）”的重要组成部分，论坛现场发布三项知识成果：《利用文化和创造力促进可持续发展：甘肃文化创意产业政策建议指南》、《世行贷款甘肃丝绸之路经济带文化传承与创新项目：甘肃省旅游人力资源发展战略》及《世行贷款甘肃丝绸之路经济带文化传承与创新项目：甘肃省国际营销战略》，为甘肃进一步盘活文化遗产与创意资源、夯实可持续旅游并带动经济社会全面发展提供实操路径。
-
-在丝绸之路历史名城、文化重镇敦煌，论坛向全球传递明确信号：文化遗产保护与创意产业战略发展这两个目标彼此赋能,相得益彰；二者协同发展，必将催生创新活力，滋养可持续旅游，并深化文明间的对话互鉴。
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2025-09/collage%20%282%29.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-Copied to clipboard
-
-新闻 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设 17 December 2026
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/DSC02231_0.JPG?w=800&ssl=1&quality=75"></div>
-
-新闻 非遗即时尚：项目成果展览呈现非遗的当代设计新表达 17 December 2026
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/1.%20cover_1.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-新闻 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容 10 December 2026
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=800&ssl=1&quality=75"></div>
-
-新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-我们在本网站使用 cookies 以提升您的用户体验。如需了解更多关于我们如何使用 cookies 的信息，请阅读 我们的隐私声明
-
-close
 
 
 ---
@@ -3442,39 +2856,7 @@ close
 ---
 ### 教科文组织助力维姆比生物圈保护区，南非河流成社区早期预警系统
 
-*2025-09-17 15:04*
-
-UNESCO
-
-<div align="center"><img src="https://www.unesco.org/themes/custom/bunesco8/assets/images/logo/logo.svg"></div>
-
-<div align="center"><img src="https://www.unesco.org/themes/custom/bunesco8/assets/images/logo/logo-blue.svg"></div>
-
-* 会员国门户
-
-中文
-
-* 我们是谁
-
-* 我们的工作
-
-* 资源
-
-* 新闻
-
-搜索
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/banner_mobile/article/2025-09/shutterstock_1158133369.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-Luvuvhu river in Pafuri, Kruger National park, South Africa © Shutterstock
-
-故事
-
-第5届世界生物圈保护区大会即将于9月22-26日在杭州召开之际，“塑造韧性”（BeResilient）等项目强调了加强人与自然的关系以及在科学基础上利用传统知识的重要性。
-
-17 September 2025
-
-Last update:18 September 2025
+*2025-09-18 17:36*
 
 维姆比（Vhembe）生物圈保护区 是南非东北部最大的生物圈保护区之一。这里的气候涵盖热带气候至稀树草原气候。与所有教科文组织生物圈保护区一样，该保护区加强了人与自然的关系。生活在这里成千上万以务农为生的居民，正由于气候变化的影响而面临生计威胁。卢武夫（Luvuvhu）河为林波波省近70%的家庭提供饮用水和灌溉用水。该地区干旱意味着一些村庄不得不忍受长达14天的断水。季节性洪水也迫使农民推迟种植。
 
@@ -3484,23 +2866,9 @@ Last update:18 September 2025
 
 塑造韧性 项目还在流域关键位置建立了实时监测站，实时追踪天气和水位，支持水灾监测和预警。
 
-* © UNESCO * © UNESCO * © UNESCO
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2025-09/Picture3_0.png.webp?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2025-09/Picture5_0.png.webp?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/image_map_tablet/article/2025-09/Picture2.png.webp?w=800&ssl=1&quality=75"></div>
-
-1/
-
-Previous _chevron\_left_ Next _chevron\_right_
-
 对来自查库玛（Tshakhuma）的农民阿道夫（Madzivhandila Adolf）来说，这些新工具将成为他日常生活中不可或缺的一部分，使他能够提高果园和产品的质量。
 
 作为农民，我们将开始收集数据，并获得可靠的天气预警。我们意识到，气候变化导致天气模式已发生变化，我们需要这样的设施来改善耕作方式。
-
-阿道夫，查库玛社区信托农户
 
 阿道夫及其社区成员收集的这些数据构成了塑造韧性项目的一部分，该项目隶属教科文组织“政府间水文计划”和“人与生物圈计划”框架。
 
@@ -3508,139 +2876,11 @@ Previous _chevron\_left_ Next _chevron\_right_
 
 通过塑造韧性等项目，生物圈保护区正在成为社区驱动的气候变化监测和适应实验室。
 
-Thumbnail _play\_arrow_
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/paragraph_full_mobile/article/oembed_thumbnails/ftv4trWvHqY1MwdelqeBPGb9yAAX_B-7_4tr2cwo898.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-© Vhembe Biosphere Reserve/ UNESCO
-
 维姆比保护区的范例展示了当地社区和自然如何共同繁荣，保护独特生物多样性，同时支持生计。这诠释了 教科文组织生物圈保护区网络 背后的理念，并展示了它们如何支持可持续发展。
 
 第5届世界生物圈保护区大会 期间，新生物圈保护区将获提名，为全球环境目标做出贡献。
 
-Copied to clipboard
-
-新闻 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设 17 December 2026
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/DSC02231_0.JPG?w=800&ssl=1&quality=75"></div>
-
-新闻 非遗即时尚：项目成果展览呈现非遗的当代设计新表达 17 December 2026
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/1.%20cover_1.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-新闻 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容 10 December 2026
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=800&ssl=1&quality=75"></div>
-
-新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-故事 在教育中选择使用科技前，需要思考的四个问题 12 November 2026
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/gem-report/sites/default/files/styles/small_fixed/public/2023-08/Scene07.jpeg.webp?w=800&ssl=1&quality=75"></div>
-
-故事 教育领导层中的性别差距有多大？ 12 November 2026
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/gem-report/sites/default/files/styles/small_fixed/public/2025-05/Untitled%20design%284%29.png.webp?w=800&ssl=1&quality=75"></div>
-
-故事 信息就是生命线：支持灾区记者 15 October 2026
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-09/Rasuwa%20flood_Shristi%20Kafle.jpeg.webp?w=800&ssl=1&quality=75"></div>
-
-故事 守护国家记忆之声 31 August 2026
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-07/DSC09513.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-我们在本网站使用 cookies 以提升您的用户体验。如需了解更多关于我们如何使用 cookies 的信息，请阅读 我们的隐私声明
-
-close
-
-
----
-### 全民信息计划研讨会探索人工智能伦理和包容性数据治理
-
-*2025-09-12 12:34*
-
-UNESCO
-
-<div align="center"><img src="https://www.unesco.org/themes/custom/bunesco8/assets/images/logo/logo.svg"></div>
-
-<div align="center"><img src="https://www.unesco.org/themes/custom/bunesco8/assets/images/logo/logo-blue.svg"></div>
-
-* 会员国门户
-
-中文
-
-* 我们是谁
-
-* 我们的工作
-
-* 资源
-
-* 新闻
-
-搜索
-
-新闻
-
-鉴于人工智能（AI）的变革力量及其带来的人权和伦理挑战日益引发关注，联合国教科文组织全民信息计划（IFAP）于2025年7月3日举办了一场国际网络研讨会，题为“人工智能数据治理：从全球战略到地方实践”。
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/article/2025-09/ifap_ethical_ai.png.webp?w=800&ssl=1&quality=75"></div>
-
-UNESCO
-
-12 September 2025
-
-该研讨会由全民信息计划信息伦理工作组举办，汇集了学者和政策专家，共同探讨国际人工智能治理框架如何适应国家和地区实际。
-
-通过分析人工智能及其影响，工作组持续关注一系列人文主义问题，诸如数字时代的个人地位、数据治理对平等的挑战，以及社会责任，并积极探讨保护人权、个人隐私和防止歧视等关键问题。
-
-罗曼纽克（Viktoriia Romaniuk）全民信息计划信息伦理工作组主席
-
-波莱（Yves Poullet）教授在其主旨演讲中强调，联合国教科文组织《 人工智能伦理建议书》 将人类尊严置于核心地位，作为自主权和平等的基础。他认为，新兴技术挑战了传统的权利，需要应对以变革性的法律和伦理规范。他强调必须抵制任何形式的操控，尤其是在人工智能与神经技术相结合的情境下，呼吁承认新的权利——例如认知自由与精神完整性。他同时指出，应当在微观与宏观层面推动包容性，特别是通过保障公众参与，并强调技术主体应当遵循源自其社会责任的问责原则。
-
-人类尊严不仅是所有个人人权的基础，也是社会正义的基石——尤其是在人工智能和神经技术时代。
-
-波莱（Yves Poullet）教授 全民信息计划信息伦理工作组前主席、那慕尔大学名誉教授
-
-摩洛哥教科文组织国家委员会的哈米杜什（Karim Hamidouche）先生介绍了摩洛哥为加强数据治理和落实联合国教科文组织《人工智能伦理建议书》所做的努力。在推进国家数字战略的同时，其国家委员会致力于推动建立统一的法律框架，并通过专门机构协调实施工作，包括法律改革、机构支持、跨学科研究和国家人工智能主权等优先领域。
-
-穆罕默德总理大学贝卢阿里（Saida Belouali）教授强调，伦理道德可以创造从个人反思到集体行动，再回到个人反思良的性循环，确保责任共担。公民、开发者、企业和监管机构在教育、伦理设计、合规和监督方面发挥着各自作用，共同促进人工智能伦理。通过介绍全球和区域层面的不同评估方法，她强调文化背景在调整全球建议适应区域发展方面的重要性。
-
-联合国教科文组织项目官 Leona Verdadero 女士介绍了最新发布的 数据治理工具包 ，该工具包由多方数据治理工作组开发，强调了区域间在政策制定和能力建设方面的现存差距，为新兴技术背景下的政策制定者提供了实用灵活的资源，以应对全球挑战。
-
-纽约大学治理实验室（Gov Lab at NYU）弗胡尔斯特（Stefaan Verhulst）教授强调，鉴于人工智能对重复使用数据的依赖，更新数据治理框架刻不容缓。他分享了自己关于 “社会许可” 概念解决方案的研究，并强调区域治理对实施“社会许可”和重建机构信任至关重要。
-
-全民信息计划致力于不断应对新兴问题。以 2025 国际量子科学技术年为契机，全民信息计划发布了《 以人权为中心的量子技术全球治理：推进全民信息化》专题简报。 秘书处项目官胡献红向与会者详细解读了简报的主要内容，包括量子生态系统的多重政策含义，以及针对利益攸关方提出的针对性政策建议。简报强调了以人权为中心的治理、意识提升、能力建设和包容性，以弥合全球鸿沟和性别鸿沟。
-
-此次网络研讨会汇集了来自全民信息计划成员和合作机构的 30 多位在线参与者。全民信息计划工作组成员龙奇（Alfredo Ronchi）教授、兰巴特拉（Siva Prasad Rambhatla）教授和詹迪亚拉（Prabhakara Rao Jandhyala）教授就社会许可、技术伦理和数字治理等话题参与了开放讨论，并建议全民信息计划继续发挥积极作用，在人工智能伦理和量子技术领域开展有意义的政策讨论。
-
-全民信息计划诚邀所有利益相关方参与其与全民信息计划工作组、国家委员会及合作伙伴合作举办的系列线上研讨会。该系列线上研讨会旨在促进知识交流，提供切实可行的解决方案和政策建议，并分享经验教训和良好实践，以助力全民信息计划六个优先领域，构建包容性知识社会。
-
-如需进一步参与全民信息计划系列网络研讨会并寻求潜在合作，请联系全民信息计划秘书处。
-
-Copied to clipboard
-
-新闻 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设 17 December 2026
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/DSC02231_0.JPG?w=800&ssl=1&quality=75"></div>
-
-新闻 非遗即时尚：项目成果展览呈现非遗的当代设计新表达 17 December 2026
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/1.%20cover_1.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-新闻 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容 10 December 2026
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-12/News%20article%20Mongolia%20IRD.png.webp?w=800&ssl=1&quality=75"></div>
-
-新闻 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来 8 December 2026
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-11/4I6A5776-opq5171329503.jpg.webp?w=800&ssl=1&quality=75"></div>
-
-我们在本网站使用 cookies 以提升您的用户体验。如需了解更多关于我们如何使用 cookies 的信息，请阅读 我们的隐私声明
-
-close
+標籤：政府间水文计划
 
 
 ---

@@ -1,174 +1,80 @@
-### 又是詐騙！傳士林官邸鬱金香展招工　北市公園處駁：無此事 - 生活
+### 路燈掛60公分鐵絲劃傷臉！　民眾路過嘴唇到臉頰破相 - 綜合
 
-*2026-12-24 17:33｜華視新聞網*
+*2026-12-24 19:00｜華視新聞網*
 
-又是詐騙！傳士林官邸鬱金香展招工 北市公園處駁：無此事
+路燈掛60公分鐵絲劃傷臉！ 民眾路過嘴唇到臉頰破相
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/55/05/21/1d/5505211d69995961ab1d6d257c190775.webp"></div><p align="center"><em>示意圖／資料照</em></p>
+走在路上要隨時留意路況，不過有些意外還真的是很難防。在新北市的鶯歌，有一位民眾走路回家時，臉部卻傳來刺痛。仔細一看，原來是一旁路燈，垂掛將近60公分的長鐵絲，因為太細，加上夜晚視線不佳，根本就看不見，讓當事人從嘴唇到臉頰都被劃傷，更可怕的是這根鐵絲的高度，身高170公分的人經過恐怕會直接傷到眼睛。對此，鶯歌區公所表示，獲報後已經立即拆除。
 
-又是詐騙！社群平台Threads近日出現帳號張貼士林官邸鬱金香展招工訊息，對此，台北市政府公園處今(24)日鄭重澄清，經查並無此事，請民眾切勿輕信，務必提高警覺、審慎查證。
+路燈佇立在馬路邊，一旁人流車流都不少，不過有人經過受傷了，當事民眾說：「就嘴唇到臉頰這裡。」當事民眾說：「它其實在路燈下，但它鐵絲很細，那其實是完全看不到的。」
 
-公園處表示，經查本處轄管士林官邸公園內配合之園藝廠商或委託行銷、經營團隊，近期並未刊登任何相關招聘啟事。
+一根將近60公分的長鐵絲，從路燈上垂掛下來，末端還彎折翹起，被形容是隱藏凶器，受傷民眾表示，昨(23)日晚上走路回家，卻在新北市鶯歌路，慘遭鐵絲劃傷臉部。
 
-公園處強調，單位所有人員招募皆正式透過台北市就業服務處辦理，不曾以私下方式進行，請民眾務必提高警覺、審慎查證，切勿輕信非官方發布之招聘訊息，以免受騙上當。
+當事民眾說：「劃過去當下就有感覺，就是有刺痛感，有東西劃到這樣子。」當事民眾說：「醫生就幫我消毒，然後打破傷風，給我藥膏，開幾個就是抗感染的藥給我吃。」
 
-標籤：詐騙、招募、北市府、公園處、花展
+不只擔心留下疤痕，更讓人捏把冷汗的是，鐵絲的高度，實際站在身高180公分的當事人身旁，記者身高157公分，看似能夠安全通過，不過透過網頁試算，若經過的人，身高約170公分，就可能被鐵絲直接，劃傷眼睛。
 
+當事民眾說：「因為那個真的是滿深的，如果眼睛可能就很嚴重了。」實際回到現場，目前翹起的鐵絲已經被移除，鶯歌區公所也表示，這根鐵絲疑似是用來綁看板的，但看板拆除後，卻沒有確實清除，才會釀成意外，獲報後已立即處理，也同步巡查附近其他燈桿，避免類似意外再度發生。
 
----
-### 實彈射擊！　M1A2T戰車首登「聯勇」　賴總統視導 - 綜合
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115619.jpg&q=75"></div>
 
-*2026-12-24 17:30｜華視新聞網*
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115618.jpg&q=75"></div>
 
-實彈射擊！ M1A2T戰車首登「聯勇」 賴總統視導
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115616.jpg&q=75"></div>
 
-屏東恆春三軍聯訓基地今(24)日砲聲隆隆，而聯勇操演更「首次」有地表最強M1A2T戰車加入，總統賴清德也親臨視導，他強調，政府投入國防建設，就是要讓官兵有更好的裝備。而不只地面上的M1A2T戰車、雲豹甲車構築綿密火網，F-16戰機和超級眼鏡蛇直升機，也在空中以火力支援，場面精彩震撼。
-
-120公厘滑膛砲射出橘黃色大火球，展現「地表最強戰車」M1A2T強大火力，M1A2T一字排開，砲聲隆隆揚起巨大沙塵，攜手雲豹甲車協同作戰，形成綿密火網場面震撼，但這回三軍聯合火力實彈測考，當然還要抬頭看。
-
-IDF經國號F-16戰機以空中火力支援，接著超級眼鏡蛇發射火箭彈，在空中發出連續火光，另外還有無人機的加入，而這一頭總統賴清德時刻緊盯視導，總統賴清德說：「讓我們進一步檢驗新式裝備，與各部隊協同作戰的成效，政府投入國防建設，就是要讓官兵有更好的裝備，大家在訓練場上的，每一分實力，每一分努力，通通都是強化國防力量，保家衛國的重要基礎。」
-
-面對敵情威脅，部隊在接近實戰的條件下檢驗成效，新式裝備M1A2T的加入，更完整國軍戰力，再感受一次他的強大火力…
-
-記者楊喻晴說：「M1A2T首次加入了，聯勇操演的行列，也成功驗證三軍協同作戰能力。」
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YCw5dkGdEEQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Q0T97QJ5W-I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QRL5KtMTpYQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVw6EX5rAUc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612243115401.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202611/202611093098973.jpg"></div>
-
-標籤：屏東、射擊、賴清德、M1A2T
+標籤：鐵絲、路燈、劃傷
 
 
 ---
-### 劉建國首波小內閣　謝金河愛女謝盈盈掌文觀處 - 政治
+### Muse疑被盜！　app遭不明人士操作　憂個資外流 - 綜合
 
-*2026-12-24 17:30｜華視新聞網*
+*2026-12-24 18:50｜華視新聞網*
 
-劉建國首波小內閣 謝金河愛女謝盈盈掌文觀處
+Muse疑被盜！ app遭不明人士操作 憂個資外流
 
-準雲林縣長劉建國，今(24)日公布第一波小內閣名單，延攬多位年輕專業人才，其中話題度最高的，就是財經專家謝金河的愛女謝盈盈，確定接任雲林縣文化觀光處長，不過她透露，爸爸到前一天都還不支持，但為了回饋故鄉，還是擔下責任，另外新任新聞處長，則是由民進黨組織部主任劉厚承接下，新團隊展現濃濃年輕活力。
+您會使用Muse嗎？它是由Meta推出人工智慧助手，不少民眾會拿來訂位，不過有人疑似被盜用！一名邱小姐表示，體驗Muse時，發現不明人士對它下指令，生成一大堆AI圖片，甚至還想叫Muse清除對話以及圖片記憶，還好沒得逞！不過邱小姐擔憂，手機內其他個資會不會外流？資安專家認為，Muse常綁定臉書帳號，會出現這樣的狀況，可能臉書早已被盜了。
 
-準雲林縣長劉建國，就職前一天公布第一波小內閣名單，延攬陣容橫跨中央部會和縣府資深文官，其中亮眼焦點，就是策展人謝盈盈，即將正式接掌文化觀光處長。
+動動手指打幾個字，不用點進餐廳連結，就能成功訂位，Meta推出人工智慧助手Muse，化身搶位好幫手，不過現在有民眾，想體驗看看卻疑似被盜，民眾邱小姐說：「我的手機就跳，跳出什麼白龍王的什麼圖片已生成，我就覺得很奇怪。」民眾邱小姐說：「直到昨天(12.23)，我想說有時間。」民眾邱小姐說：「就進去看一下發生什麼事。」
 
-一頭俐落短髮，搭配剪裁幹練的一襲套裝，舉手投足間散發自信與知性氣息，40歲的謝盈盈，不僅是財信傳媒董事長謝金河的女兒，也是道地的西螺孫女，留美取得藝術碩士學位後，擔任當代藝術策展人以及藝博會創辦人，國際實戰經驗相當豐富，謝盈盈也透露，父親得知消息後，擔心公部門的繁重壓力不願支持，但為了回饋故鄉，她仍決定勇於承擔。
+不看還好一看嚇一跳，Muse無預警自己對話不斷跳出訊息，但邱小姐根本什麼都沒傳，她先是發現Muse正在和不明人士聊天，對方還請Muse生成「西海白龍王」AI圖片，邱小姐馬上告知Muse，這些指令不是自己發的，結果兩天後不明人士又上傳，女性AI生成照還要分析外貌個性，修圖調表情等等，邱小姐發覺有異，Muse則回這些訊息都是從網頁版傳送，最後不明人士竟然叫Muse清除對話，以及圖片記憶，不過沒有得逞。
 
-準雲林縣文化觀光處長謝盈盈說：「我的家人不是很同意因為我的個性比較像藝術家，我也不是體制內的人所以他們都很擔心。」同樣展現年輕活力的，還有新任新聞處長劉厚承，38歲的他身為雲林女婿，從國會與地方幕僚一路歷練到民進黨組織部主任，選戰與驗票期間更扛下團隊發言人重任，未來將協助新縣府強化政策溝通。
+民眾邱小姐說：「滿弔詭的是，這個人她，也有傳她的照片，對，然後，再去生成其他圖片，然後我就看著他們兩個在對話，我的手機上完全查不到，任何的，有沒有異常的登入，都沒有。」
 
-準雲林縣新聞處長劉厚承說：「可以回到雲林來服務對我來說是相當榮幸。」準雲林縣長劉建國說：「為我們土地為我們人民為雲林來舉才。」劉建國強調，跨領域年輕世代，要為縣府注入創新活力。
+邱小姐透露，自己才安裝沒多久，Muse就疑似被盜，害怕手機其他個資遭到外流，資安專家陳亮宏說：「它可能依賴你，這個Facebook，或是依賴Google啊，或其他的認證方式，系統本身就已經被盜，比如說她用Google或是FB，本身它就已經被人家盜用了，她只是不知道她已經被盜了，只是剛好在Muse上發現這個情形。」
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YCw5dkGdEEQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+究竟是平台出現漏洞，還是其他帳號早就被盜，都還有待釐清，AI服務雖能帶來便利，但同時也隱藏風險。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Q0T97QJ5W-I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612113110982.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QRL5KtMTpYQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVw6EX5rAUc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612123111360.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612073109429.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/60/be/25/25/60be2525459502e4ad9cbc92e5f12bf6.webp"></div>
-
-標籤：雲林、劉建國、小內閣、謝盈盈
+標籤：盜用、個資外流、Muse、Meta
 
 
 ---
-### 菅野智之告別美國職棒　回鍋日職讀賣巨人隊 - 運動
+### 易斯達航空系統當機！　改「手寫機票」　678旅客受影響 - 綜合
 
-*2026-12-24 17:25｜華視新聞網*
+*2026-12-24 18:50｜華視新聞網*
 
-菅野智之告別美國職棒 回鍋日職讀賣巨人隊
+易斯達航空系統當機！ 改「手寫機票」 678旅客受影響
 
-美國職棒看華視！大聯盟持續封館中，明年球季充滿著變數，37歲的日本強投菅野智之決定告別美國職棒，回鍋效力12年的老東家讀賣巨人隊！
+桃園機場耶誕假期出國人潮湧現，沒想到卻碰上航空公司系統大當機！韓國廉航「易斯達航空」昨(23)日深夜傳出系統異常，被迫改採人工劃位和登機作業，導致旅客大排長龍，多個航班造成延誤。其中一架原定飛往韓國釜山的班機，不僅延誤超過6小時，起飛後竟然還降落在濟州島，旅客又在機上苦等換組員，前前後後耗時將近12小時，才終於抵達目的地。
 
-日本職棒巨人隊也很開心透過社群分享，正式達成簽約。菅野智之這兩年在大聯盟，先後效力巴爾的摩金鶯還有科羅拉多洛磯隊，累積22場勝投。但是受到封館、還有自由市場停擺的影響，讓他的下一站充滿不確定性。隨著松井秀喜接掌巨人隊兵符後，球團很積極補強，也對菅野智之展現十足誠意，最終讓他成功點頭、回到日本，也成為日職2027賽季，備受矚目的焦點之一。
+桃園機場湧入滿滿人潮，不少民眾趁著耶誕節，把握假期要出國旅遊，不過卻有航空公司系統大當機，旅客們拉著大包小包的行李，卡在桃園機場的報到櫃台，這些都是要飛往韓國釜山的旅客，沒想到卻碰上班機大誤點。
 
-標籤：封館、大聯盟、美國職棒、巨人隊、菅野智之
+受影響旅客呂小姐說：「我當下看到那麼多人的時候，我想說應該消化得很快，可是沒想到，我到一點半，兩點的時候，人還是一直都有，它是兩班剛好時間都很靠近，所以它兩班都在寫。」
 
+受影響旅客呂小姐說：「他在手寫機票，他在找人，然後安排座位，往返已經十來趟，我真的沒有坐過這麼誇張的。」昨日深夜十一點多，易斯達航空劃位系統異常，中斷登機手續，直到今(24)日凌晨12點多，緊急改為人工劃位，導致四個航班誤點，其中還有一班原定2點50分出發，飛往釜山的ZE984航班，延誤超過6小時，總計約678旅客受影響。
 
----
-### 黏假眉毛.戴假髮和鬍子　哈蘭德再扮耶老送禮 - 運動
+發下一瓶礦泉水配上一包小點心，飛機終於降落但旅客的噩夢還沒結束，易斯達航空ZE984航班，原訂清晨2點50分從桃園起飛6點05分就要抵達釜山，但延誤超過6小時直到8點58分才終於起飛，直到10點45分飛機降落，沒想到不是到達釜山而是來到濟州，疑似因機組人員工作超時，在原地等待新組員接手，旅客一路等到下午1點38分班機才又起飛，14點多才終於抵達釜山，比原訂時間晚了超過8小時。
 
-*2026-12-24 17:20｜華視新聞網*
+受影響旅客呂小姐(聲源)說：「流程全部亂了，然後你也不跟我們講說，到底是什麼原因，然後從晚上等到白天，等到免稅店關門，到早上他們開門，你要講個理由告知，但他都沒有講啊。」
 
-黏假眉毛.戴假髮和鬍子 哈蘭德再扮耶老送禮
+不只這架航班，易斯達航空還有另一架ZE988班機，也同樣遭遇烏龍狀況，旅客花了大半天時間搭機，儘管最後順利抵達目的地，但原定行程大受影響，花了將近12小時的時間，才終於結束這場搭機馬拉松。
 
-今(24)日是耶誕夜，NBA傳奇球星「魔術強森」，連續28年在耶誕節前夕，舉辦「耶誕魔力」活動，邀請並資助弱勢家庭或兒童，到大賣場買玩具。而英超曼城挪威球星「哈蘭德」，今年再次應景扮成耶誕老人送禮，1名曼聯小球迷完全沒有認出他，居然當著他的面，許願「哈蘭德」能夠加盟曼聯，雙方對話與互動非常有趣。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611233104138.jpg&q=75"></div>
 
-挪威足球球星哈蘭德說：「今年我又要扮成耶誕老人，我會盡我所能不被認出來。」英超曼城的挪威籍前鋒哈蘭德，再度應景打扮成耶誕老人。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610233093272.jpg&q=75"></div>
 
-挪威足球球星哈蘭德說：「我們走吧。」哈蘭德黏上白色假眉毛，戴上長長的白色假鬍子與假髮，穿著全套耶誕老人服裝，還戴著圓框金絲邊眼鏡，到曼徹斯特一間耶誕小屋送禮。
-
-挪威足球球星哈蘭德VS.小球迷芬利說：「你踢足球吧，對，你想為哪一支球隊踢球，曼聯或布萊頓，我猜你不喜歡曼城吧，對，我不喜歡曼城，你真的很不喜歡他們，對。」沒想到哈蘭德一開始，就遇到一位曼城的死對頭，曼聯小球迷。
-
-曼聯小球迷完全沒認出哈蘭德，甚至當著哈蘭德的面，說如果可以的話，希望哈蘭德能夠加盟曼聯，兩人的對話非常有趣，挪威足球球星哈蘭德VS.小球迷芬利說：「我該告訴你一個祕密嗎，是什麼，我不是耶誕老人，你不是嗎，對，我不是，那你是誰，你覺得我是誰，給你一個機會猜猜看，全世界所有人裡，你猜我是誰，(你看是誰扮成耶誕老人)，哈蘭德，你好啊，朋友，你好，哈蘭德。」
-
-哈蘭德摘下假鬍子，露出真面目的瞬間，小球迷驚喜之情溢於言表，並與哈蘭德擁抱，哈蘭德還說希望有朝一日，能和這位小球迷一起在曼城踢球。
-
-挪威足球球星哈蘭德VS.球迷說：「你穿著曼城上衣，你是死忠球迷嗎，(她很喜歡曼城)，是嗎，你最喜歡哪一位球員，哈蘭德，你覺得他的髮型怎麼樣，(她不太喜歡他的新髮型)，我同意你的看法，你更喜歡他留長頭髮嗎。」
-
-哈蘭德接著遇到一家子，死忠曼城球迷，一家人輪番與哈蘭德熱情擁抱，場面相當溫馨，而NBA傳奇球星魔術強森，則是連續28年在耶誕節前夕，舉辦耶誕魔力活動，資助弱勢家庭或兒童，到大賣場買玩具。
-
-奈史密斯籃球名人堂成員魔術強森說：「如果你從未經歷過貧窮或身無分文的困境，你是無法真正體會這種感受的。」魔術強森表示，他當初也是受到別人的幫助，才能有今天的成就，所以他認為自己必須回饋社會，看到別人快樂，他就能獲得滿足感。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YCw5dkGdEEQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Q0T97QJ5W-I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QRL5KtMTpYQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVw6EX5rAUc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115556.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612243115540.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/a2/76/da/81/a276da81726dda5122b5cd3867e7d8dd.webp"></div>
-
-標籤：NBA、耶誕節、美國職籃、魔術強森
-
-
----
-### 大學長李洋頒獎！　林逸凡奪最佳新秀運動員 - 運動
-
-*2026-12-24 17:20｜華視新聞網*
-
-大學長李洋頒獎！ 林逸凡奪最佳新秀運動員
-
-被譽為「體育界最高殿堂」的運動精英獎，在昨(23)日登場！14歲滑板神童林逸凡今年在國際賽表現非常亮眼，拿下名古屋亞運銀牌，也在世界錦標賽獲得第8名，在典禮上打敗了其他體壇新星，榮獲一生只有一次機會的「最佳新秀運動員獎」！她得獎後說自己「很幸福」，想要持續跟偶像林郁婷學習！
-
-運動部部長李洋說：「最佳新秀運動員獎得獎人，林逸凡。」從體壇大前輩，現任運動部部長李洋的手中，接獲一生只有一次的獎項。14歲滑板神童林逸凡，在被譽為「體育界最高殿堂」的運動精英獎，打敗其他體壇新星，成為「最佳新秀運動員」。她今年在名古屋亞運一戰成名，抱回台灣在亞運滑板項目，第一面獎牌，隨後又在巴拉圭世錦賽闖進決賽，拿下第8名，寫下台灣最佳成績。
-
-運動精英獎最佳新秀運動員林逸凡說：「就是我覺得大家都很厲害，所以得到這個獎，就是很幸運。」在典禮現場眾星雲集，個性靦腆的林逸凡，也趁著難得機會，跟偶像見面打招呼。
-
-運動精英獎最佳新秀運動員林逸凡VS.記者說：「林郁婷，(為什麼)，她人很好然後運動也很厲害，(那你會想從郁婷姐姐身上學到什麼)，她努力的動力跟她比賽的經驗。」
-
-今年亞運，有許多不同項目的好手奪牌，運動精英獎也罕見地把「最佳運動團隊獎」頒給了兩個團體，分別是男子4X100公尺接力隊，以及軟網混雙的余凱文還有黃詩媛。
-
-運動精英獎最佳運動團隊田徑接力代表黃左軍說：「因為這個獎項對我們很多運動員來說，有點像是唱歌的那個金曲獎，其實剛剛在下面，從第一個獎開始頒的時候，我整個人都已經在發抖。」
-
-運動精英獎最佳運動團隊黃詩媛VS.余凱文說：「有來參加就很開心了，對結果又被叫上去，就非常地緊張，一開始沒有什麼準備致詞。」從14歲新秀，到田徑接力、軟網的奪牌團隊，今年的運動精英獎讓外界看見，台灣體壇源源不絕的戰力。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YCw5dkGdEEQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Q0T97QJ5W-I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QRL5KtMTpYQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVw6EX5rAUc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612133111447.jpg"></div>
-
-標籤：頒獎、滑板、運動精英獎、李洋、林逸凡
+標籤：當機、航班、延誤、桃園機場
 
 
 ---
@@ -188,19 +94,11 @@ IDF經國號F-16戰機以空中火力支援，接著超級眼鏡蛇發射火箭�
 
 應景小巧思，讓不少路過民眾會心一笑，有網友笑稱，只看過耶誕老人爬進煙囪，沒看過出現在外牆，還整隊一起出動，也有人說現在經濟不景氣，連耶誕老人也要兼差嗎，另類耶誕老人忙拆磁磚，守護通行安全，也是給居民最好的耶誕禮物。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YCw5dkGdEEQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114351.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Q0T97QJ5W-I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612023107775.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QRL5KtMTpYQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVw6EX5rAUc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114351.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612023107775.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611303106720.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611303106720.jpg&q=75"></div>
 
 標籤：磁磚、工人、大樓、耶誕老人、外牆
 
@@ -222,17 +120,9 @@ IDF經國號F-16戰機以空中火力支援，接著超級眼鏡蛇發射火箭�
 
 紫南宮主委莊秋安說：「因為網路那些東西我一直感覺不一定是真的，如果要的話來排隊，還是我們廟有辦活動，來廟這裡拿。」紫南宮也提醒，信眾想要祈求正版羊年錢母，只要留意官方公告，元旦親自到現場排隊結緣就能免費領取，千萬別急著在網路上花冤枉錢，以免財運沒求到，反而先掉進詐騙陷阱。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YCw5dkGdEEQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115395.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Q0T97QJ5W-I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QRL5KtMTpYQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVw6EX5rAUc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115395.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115394.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115394.jpg&q=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115396.jpg"></div>
 
@@ -258,19 +148,11 @@ IDF經國號F-16戰機以空中火力支援，接著超級眼鏡蛇發射火箭�
 
 該網友也特別點名，感謝莫莉律師、議員黃瓊慧等人的協助，以及其他網友的鼓勵，喊話「雖然只是一個普通又平凡的市民，但面對地方家族勢力，只要我們沒有做錯事、站得住腳，就不用害怕被嚇阻。這張不起訴書不是終點，而是給所有願意發聲的人，這是給你們的勇氣。」
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YCw5dkGdEEQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611113099981.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Q0T97QJ5W-I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F7b%2Fca%2F68%2Fe0%2F7bca68e0847eabac905eafd435061d92.webp&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QRL5KtMTpYQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVw6EX5rAUc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611113099981.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/7b/ca/68/e0/7bca68e0847eabac905eafd435061d92.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611303106971.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611303106971.jpg&q=75"></div>
 
 標籤：網友、提告、不起訴、選罷法、米粉、佀廣洋
 
@@ -304,19 +186,11 @@ IDF經國號F-16戰機以空中火力支援，接著超級眼鏡蛇發射火箭�
 
 高雄市議員(民)簡煥宗說：「我會覺得協調小組公親變事主，其實最辛苦的是許智傑委員，他兩邊陣營奔走，原則上他所接觸到的都是所謂的派系的領導人，跟幹部啦，所以才會導致誤會說想參選的人，沒有跟協調小組溝通到。」當天其實有34名議員出席，其中新潮流可掌握19票、湧言會15票，若進入假投票，新系明顯佔優勢，這回綠營協調是否造成日後嫌隙，仍有待觀察。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YCw5dkGdEEQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612233115252.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Q0T97QJ5W-I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115313.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QRL5KtMTpYQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVw6EX5rAUc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612233115252.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115313.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612183113482.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612183113482.jpg&q=75"></div>
 
 標籤：民進黨、康裕成、張勝富、李雨庭
 
@@ -340,15 +214,7 @@ IDF經國號F-16戰機以空中火力支援，接著超級眼鏡蛇發射火箭�
 
 林沛祥強調閉門會議內容不便透露，國民黨中央尊重地方議會黨團自主，但也要維繫政黨紀律推派參選名單，已經核定黨籍議員跑票就開除黨籍。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YCw5dkGdEEQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Q0T97QJ5W-I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QRL5KtMTpYQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVw6EX5rAUc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/25/88/6a/ae/25886aaed0f2255d8dab55c06e589219.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F25%2F88%2F6a%2Fae%2F25886aaed0f2255d8dab55c06e589219.webp&q=1"></div>
 
 標籤：退黨、議長、林沛祥、藍敏煌
 
@@ -370,19 +236,11 @@ IDF經國號F-16戰機以空中火力支援，接著超級眼鏡蛇發射火箭�
 
 除了唱歌之外，影片也透過一段自問自答，聊起卸任後想做的事，陳三歲VS.高雄市長陳其邁說：「除了當市長，你還擅長什麼。」影片中自嘲自己不擅長搶票，也希望卸任後能坐在台下聽演唱會，或是到北極亭唱歌、爬山，陳其邁也感性寫下，雖然市長任期有盡頭，但在高雄的每一個日子，都讓他留戀不放手，強調就算市長工作畫下句點，但和高雄的緣分，依舊會細水長流。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YCw5dkGdEEQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F62%2Fca%2F18%2Ff4%2F62ca18f408ccde9fc55d16b656717988.webp&q=1"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Q0T97QJ5W-I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612183113550.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QRL5KtMTpYQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVw6EX5rAUc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/62/ca/18/f4/62ca18f408ccde9fc55d16b656717988.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612183113550.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612153112364.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612153112364.jpg&q=75"></div>
 
 標籤：陳其邁、卸任、輕鬆、上班日
 
@@ -404,19 +262,11 @@ IDF經國號F-16戰機以空中火力支援，接著超級眼鏡蛇發射火箭�
 
 台北市警萬華分局西門町派出所所長陳韋勲說：「已經掌握行為人所駕駛的車輛，以及確切身分，並且對於私放煙火的行為坦承不諱，雖然本案無人員受傷，亦無財務的損失，而將於訊後依違反社會秩序維護法裁處。」男子兩天後還跑出國玩，被警方通知返台後立即到案說明，當街放炮萬一波及無辜，恐怕就不是一句笑話能帶過。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YCw5dkGdEEQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Q0T97QJ5W-I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QRL5KtMTpYQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVw6EX5rAUc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115383.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115383.jpg&q=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115382.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115381.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115381.jpg&q=75"></div>
 
 標籤：西門町、ktv、蜂炮、巨響
 
@@ -438,19 +288,11 @@ IDF經國號F-16戰機以空中火力支援，接著超級眼鏡蛇發射火箭�
 
 立法院內政委員會也為此進行專案報告，內政部長劉世芳也再度重申警方立場，內政部長劉世芳VS.立委(民)蘇巧慧說：「之前檢方是希望能夠對於，犯罪者具體求刑的刑責是，(死刑)。」警政署長張榮興VS.立委(民)蘇巧慧說：「署長，你的態度一樣嗎，(具體求刑死刑)。」從街頭陳情回到國會殿堂，員警家屬要的僅是一條，能真正還給基層警察公道，與安全的修法之路。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YCw5dkGdEEQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612243115422.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Q0T97QJ5W-I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fa2%2F76%2Fda%2F81%2Fa276da81726dda5122b5cd3867e7d8dd.webp&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QRL5KtMTpYQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVw6EX5rAUc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612243115422.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/a2/76/da/81/a276da81726dda5122b5cd3867e7d8dd.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/04/fc/8d/bb/04fc8dbb2cfcfa2641d72d4eb6a8e23b.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F04%2Ffc%2F8d%2Fbb%2F04fc8dbb2cfcfa2641d72d4eb6a8e23b.webp&q=75"></div>
 
 標籤：殉職、聲援、殺警案、傅崐萁
 
@@ -460,7 +302,7 @@ IDF經國號F-16戰機以空中火力支援，接著超級眼鏡蛇發射火箭�
 
 *2026-12-23 16:05｜華視新聞網*
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/60/01/c9/57/6001c957a078371e9c7104604698db97.webp"></div><p align="center"><em>警車「鳴笛闖紅燈」撞死男大生 母崩潰怒控警「完全沒煞車」：下地獄</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F60%2F01%2Fc9%2F57%2F6001c957a078371e9c7104604698db97.webp&q=75"></div><p align="center"><em>警車「鳴笛闖紅燈」撞死男大生 母崩潰怒控警「完全沒煞車」：下地獄</em></p>
 
 新北市三重警分局1輛巡邏車昨(22)晚前往支援途中，鳴笛闖紅燈穿越光復路一段與興德路口時，與綠燈直行的21歲江姓騎士發生碰撞，江男傷重送醫不治。江男母親今(23)日下午到殯儀館相驗，江母悲痛控訴警察為了處理情侶吵架而鳴笛、闖紅燈，「開得飛快完全不煞車，就把我兒子撞死了！我要負責的人負責，下地獄的人下地獄。」
 
@@ -472,17 +314,9 @@ IDF經國號F-16戰機以空中火力支援，接著超級眼鏡蛇發射火箭�
 
 三重分局在事故發生後說明，巡邏車駕駛詹姓員警當時接獲通報前往支援，途中均依規定開啟警示燈及鳴放警鳴器。交通分隊已完成現場勘查與採證，駕駛員警酒測值為0。三重分局強調，全案將秉持客觀、公正立場，全力配合檢察官調查，釐清事故原因及相關責任。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YCw5dkGdEEQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Q0T97QJ5W-I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QRL5KtMTpYQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVw6EX5rAUc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115194.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611283106191.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611283106191.jpg&q=75"></div>
 
 標籤：死亡、車禍、闖紅燈、家屬、警車
 
@@ -500,25 +334,17 @@ IDF經國號F-16戰機以空中火力支援，接著超級眼鏡蛇發射火箭�
 
 事發在22日晚間11點54分，三重分局二重派出所巡邏車前往支援途中，行經光復路一段與興德路口發生交通事故。從監視器畫面可以看到，當時警車有開啟警示燈並鳴放警鳴器，當下紅燈穿越路口時，21歲江姓男大生騎乘機車自左側駛來，雙方閃避不及猛烈相撞，機車車頭幾乎全毀，江男不幸傷重不治。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/4f/3b/7b/fd/4f3b7bfd38ff81241ea88bb8fa239816.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4f%2F3b%2F7b%2Ffd%2F4f3b7bfd38ff81241ea88bb8fa239816.webp&q=75"></div>
 
 三重分局深表遺憾與哀痛，經初步了解，巡邏車駕駛詹姓員警當時接獲通報前往支援，途中均依規定開啟警示燈及鳴放警鳴器。交通分隊已完成現場勘查與採證，駕駛員警酒測值為0。三重分局強調，全案將秉持客觀、公正立場，全力配合檢察官調查，釐清事故原因及相關責任。
 
 三重分局也於第一時間指派專人陪同家屬，後續將全力協助家屬處理喪葬及相關事宜。同時將持續關懷同仁身心狀況，適時提供心理支持及必要協助。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YCw5dkGdEEQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115308.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Q0T97QJ5W-I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115307.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QRL5KtMTpYQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVw6EX5rAUc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115308.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115307.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/5c/28/0a/7e/5c280a7e9f6d6afb38869bc8cd1a47b0.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F5c%2F28%2F0a%2F7e%2F5c280a7e9f6d6afb38869bc8cd1a47b0.webp&q=75"></div>
 
 標籤：車禍、警車、騎士
 
@@ -530,11 +356,11 @@ IDF經國號F-16戰機以空中火力支援，接著超級眼鏡蛇發射火箭�
 
 捷運動物園站地下停車場 12月31日晚間7點後結束營運
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/d2/16/b6/1b/d216b61ba89bf009cb95ef2385966dc1.webp"></div><p align="center"><em>圖 / 北市動物園</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fd2%2F16%2Fb6%2F1b%2Fd216b61ba89bf009cb95ef2385966dc1.webp&q=75"></div><p align="center"><em>圖 / 北市動物園</em></p>
 
 台北市立動物園今（23）日表示，為配合捷運環狀線南環段 Y01 站及「生態主題園區及周邊停車場 BOT/OT 案」開發案的地下共構工程，位於該基地的「捷運動物園站地下停車場」 將於 2026 年 12 月 31 日晚間 7 點後 正式關閉並停止營運，以全面封閉基地進行地下共構工程施工。園方提醒，開車前來動物園的遊客們，請利用動物園站堤外停車場及捷運木柵機廠停車場，更鼓勵遊客們選擇便利、環境友善的綠色交通，搭乘捷運、公車前來動物園。 圖 / 北市動物園
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/b4/d3/96/dc/b4d396dcbbe59b3133df30cb7e270a00.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb4%2Fd3%2F96%2Fdc%2Fb4d396dcbbe59b3133df30cb7e270a00.webp&q=75"></div>
 
 動物園指出，原鄰近台北市立動物園的「園外服務中心（Zoo Mall）」於 2014 年停用拆除後，闢為保育公園及水舞廣場等公園綠地，其地下一、二層停車場仍由委託單位營運持續對外提供停車服務。今為配合捷運環狀線南環段 Y01 站及台北市政府推動該基地的「生態主題園區及周邊停車場 BOT/OT案」開發案的地下共構工程，需全面封閉基地進行下構施工，因此原位於基地內的「捷運動物園站地下停車場」（位於文山區新光路二段28號）委外廠商將自 2026 年 12 月 31 日夜間 7 點正式結束營業並於同日清空停車場不再開放。
 
@@ -546,17 +372,9 @@ IDF經國號F-16戰機以空中火力支援，接著超級眼鏡蛇發射火箭�
 
 動物園說，位於捷運動物園站後方區域的機車停車格，目前仍維持開放提供停放機車。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YCw5dkGdEEQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc1%2Fd6%2F91%2Ffa%2Fc1d691facc5d10871b29848439f8e5d4.webp&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Q0T97QJ5W-I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QRL5KtMTpYQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVw6EX5rAUc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/c1/d6/91/fa/c1d691facc5d10871b29848439f8e5d4.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/e2/20/5e/7b/e2205e7bc837dd62b6a12d5198f30d6b.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fe2%2F20%2F5e%2F7b%2Fe2205e7bc837dd62b6a12d5198f30d6b.webp&q=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115408.jpg"></div>
 
@@ -570,7 +388,7 @@ IDF經國號F-16戰機以空中火力支援，接著超級眼鏡蛇發射火箭�
 
 週五全台氣溫驟降 元旦還有一波冷空氣「北部恐有雨」
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/01/18/80/9b/0118809b851f6f9f44f1352f779e75b6.webp"></div><p align="center"><em>(圖/氣象署)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F01%2F18%2F80%2F9b%2F0118809b851f6f9f44f1352f779e75b6.webp&q=75"></div><p align="center"><em>(圖/氣象署)</em></p>
 
 本週五(25日)首波強烈大陸冷氣團南下，有機會達到寒流等級，中央氣象署表示，最冷時段落在週六(26日)晚間到週日(27日)清晨，全台各地都有可能降到10度低溫。這波冷空氣預計影響到下週一(28日)清晨，到了31日至元旦預估有另一波冷空氣報到。
 
@@ -580,23 +398,155 @@ IDF經國號F-16戰機以空中火力支援，接著超級眼鏡蛇發射火箭�
 
 到了下週一強烈大陸冷氣團或寒流減弱，各地早晚天氣仍寒冷，白天起氣溫回升。而環境持續轉乾，各地大多為多雲到晴。不過到了下週四(31日)至明年1月1日，將有另一波冷空氣南下，北部、東北部及東部天氣轉涼；北部、東半部地區及恆春半島有局部短暫雨，其他地區為多雲到晴。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/89/46/9c/1b/89469c1b85cf18356428d5ad614c1050.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F89%2F46%2F9c%2F1b%2F89469c1b85cf18356428d5ad614c1050.webp&q=1"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YCw5dkGdEEQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F85%2F89%2F34%2F01%2F8589340148d3db4362077ef5fedefdef.webp&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Q0T97QJ5W-I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F83%2F25%2Fe3%2F9f%2F8325e39fce6abf6ce6541a386a74c799.webp&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QRL5KtMTpYQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVw6EX5rAUc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/85/89/34/01/8589340148d3db4362077ef5fedefdef.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/83/25/e3/9f/8325e39fce6abf6ce6541a386a74c799.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/ab/dc/5e/be/abdc5ebed0a2882cf2c6714e5dcdb831.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fab%2Fdc%2F5e%2Fbe%2Fabdc5ebed0a2882cf2c6714e5dcdb831.webp&q=75"></div>
 
 標籤：寒流、跨年、天氣、冷氣團、降溫、氣象
+
+
+---
+### 強烈颶風侵襲美德州東南部　逾6千戶停電.150屋毀 - 國際
+
+*2026-12-24 19:05｜華視新聞網*
+
+強烈颶風侵襲美德州東南部 逾6千戶停電.150屋毀
+
+美國德州東南部，22日受到強烈颶風侵襲，超過6000戶居民無電可用，150多棟房屋遭到暴風破壞、嚴重解體，災情慘重，也讓當地居民耶誕假期蒙上沉重陰影。德州南部拉雷多市，23日則是發生倉庫倒塌意外，一座仍在興建中的倉庫，不明原因突然倒塌，造成3人不幸身亡，另有3人受傷，被送往醫院接受治療。
+
+短短幾秒鐘內，整座倉庫結構瞬間瓦解，牆面轟然倒塌在地，現場揚起漫天粉塵，美國德州南部拉雷多市，一座興建中的倉庫，23日上午突然解體崩塌，3700多平方公尺的混凝土倉庫，轉眼間就變成破碎瓦礫。
+
+目擊者Felix Ramirez說：「我當時正開著堆高機卸貨，突然間看到塵土飛揚，感覺就像龍捲風來襲。」目擊者Felix Ramirez說：「我轉頭一看，就見到建築物倒塌，到處都是建築物的殘骸碎片。」
+
+當地消防隊接獲報案後，迅速趕往現場救援，並在廢墟中發現了12名受困人員，目前倉庫倒塌的原因仍在調查中，當地警長也表示，後續將會訪談目擊者，釐清事發經過。
+
+德州韋伯郡警長Martin Cuellar說：「我的調查人員正竭盡全力，確保能妥善進行調查。」即將上任的德州州長伊諾霍薩，同天也發文慰問，表示對這起事故中的死傷者深感悲痛。
+
+德州東南部同樣不平靜，一場強烈颶風，22日侵襲東南部多個郡，造成超過6000戶居民無電可用，更有150多棟房屋受到破壞，從空拍畫面來看，也能看到大規模房屋出現嚴重解體，殘骸散落各處，當地警長辦公室表示，實際損失仍在評估中。
+
+標籤：美國、停電、暴風、颶風
+
+
+---
+### 趙少康疑金錢介入議長選舉　陳炳甫未回　蔣：沒聽說 - 政治
+
+*2026-12-24 18:30｜華視新聞網*
+
+趙少康疑金錢介入議長選舉 陳炳甫未回 蔣：沒聽說
+
+台北市議會正副議長選舉投票的最後關頭，戰鬥藍領袖趙少康在節目上爆料，有參選人用金錢綁定部分市議員，質疑是賄選買票，並喊話檢調介入調查。對此，議長參選人陳炳甫沒有正面回應；而連任失利的國民黨議員鍾小平倒是開砲反擊，痛批趙少康是在傷害黨的情感。
+
+戰鬥藍領袖趙少康說：「我是聽說，我很不願意相信，據說已經候選人綁訂了某些議員了，用什麼綁定，用情感嗎，當然是錢嘛。」在節目上爆猛料，戰鬥藍領袖趙少康質疑，台北市議會正副議長選舉，背後可能涉及金錢介入，更喊話檢調展開調查。
+
+戰鬥藍領袖趙少康說：「檢調去查嘛，檢調查了半天，檢調去查，我很反對檢調去介入選舉，但是這個事情，如果有金錢(介入)在裡面，檢調去查，誰賄選，誰花錢買票，誰期約賄選，抓出來，關起來。」
+
+儘管趙少康沒有指名道姓，但一番話在議長選舉前夕掀起波瀾，因為藍營正副議長參選人家底都相當殷實，看看議長參選人陳炳甫，他出生政商家庭，父親陳重光曾任台灣養樂多公司董事長，台視董事長、自立報系與寶島商銀，以及中華職棒會長、台北市議員與台灣省議員，在政商媒體界都很有份量。
+
+而副議長參選人葉林傳，父親葉明財早期曾在林森北路一帶經營舞廳、酒店，後來開設建設公司葉林傳也有相當持股！葉家不只在地方擁有一定人脈，且葉明財還是中山區在地黑幫牛埔幫的角頭，葉林傳也曾被外界稱為牛埔幫少主。
+
+記者VS.台北市議長參選人陳炳甫說：「市長在哪，(議員有聽說趙大哥說..)，欸，市長跑掉了嗎，欸，市長等我。」面對記者追問，陳炳甫一邊找市長一邊快步離開，沒有正面回應，不過趙少康的爆料這番話，倒是讓這回連任失利的國民黨議員鍾小平不以為然。
+
+台北市議員(國)鍾小平說：「名字也沒講出來，這個都是在傷害黨的情感，沒有這個風聲，趙少康講一下，還是他要去按鈴申告嘛，我們都尊重他嘛。」選前黨內出現雜音讓藍營茶壺風暴再起，台北市議會正副議長選舉在即，最終誰能坐上龍頭寶座結果馬上揭曉。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612243115578.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612213114348.jpg&q=1"></div>
+
+標籤：選舉、趙少康、議長、金錢、蔣萬安、陳炳甫
+
+
+---
+### 烏俄節日停火前夕　俄猛烈轟烏至少19人死亡 - 國際
+
+*2026-12-24 17:50｜華視新聞網*
+
+烏俄節日停火前夕 俄猛烈轟烏至少19人死亡
+
+在美國的斡旋下，烏克蘭與俄羅斯達成節日停火協議，在耶誕節、跨年與東正教耶誕節期間，分別實施為期48小時的停火。首波停火於23日晚上11點生效，根據BBC報導，雙方似乎都遵守了。然而，就在協議生效前一天，俄羅斯仍對基輔與札波羅熱等地猛烈轟炸，造成烏克蘭全國至少19人死亡，許多民眾也被迫帶著孩子，匆忙躲進防空洞。
+
+火光四起濃煙瀰漫，原本承載人道希望的紅十字會代表處，如今卻在戰火中遭烈焰吞噬，而這場對基輔的猛烈轟炸，就發生在烏俄停火正式生效前幾小時。烏克蘭總統澤倫斯基說：「由於俄羅斯的攻擊這一天相當艱難，俄方刻意選在耶誕節前夕，停火協議生效前犯下這樁邪惡行徑。」
+
+在美國的斡旋之下，烏克蘭與俄羅斯達成節日停火協議，首波停火於23日晚上11點生效，預計持續至25日晚間，只不過俄羅斯22日深夜起，出動逾80枚飛彈及200架無人機，持續空襲基輔與札波羅熱等地，造成全國至少19人死亡，許多民眾也被迫帶著孩子，匆忙躲進防空洞。
+
+烏克蘭民眾Olena說：「看看這就是所謂的停火，飛彈和無人機還是照樣飛過來，烏克蘭民眾難掩憤怒與無奈，不過克里姆林宮發言人，23日被問到昨夜對烏克蘭的空襲時，則是如此回應。」
+
+克里姆林宮發言人佩斯科夫說：「俄方將實施停火，若烏方也遵守停火協議，停火便會落實。」除了耶誕節的停火協議外，烏俄雙方也約定在跨年與東正教耶誕節期間，分別實施另外兩輪48小時停火。
+
+根據NBC報導，如果3次節日停火，都能順利落實，累計會有6天的停火時間，將創下戰爭爆發近5年來，節日停火時間最長的紀錄，天主教媒體23日也報導，教宗良十四世已經與澤倫斯基通過電話，表達對烏克蘭人民的聲援與長久停火的希望。
+
+另一方面，美國太空探索科技公司SpaceX，近期也首度承認對烏克蘭境內星鏈限速，以阻擋未經許可的無人機使用，不過SpaceX也表示，為協助保護平民免受俄軍攻擊，目前已解除部分連線限制。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610083087422.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F55%2F05%2F21%2F1d%2F5505211d69995961ab1d6d257c190775.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115565.jpg&q=75"></div>
+
+標籤：死亡、俄羅斯、停火、烏俄戰爭
+
+
+---
+### 「細漢達達」遭槍殺　1共犯疑協助調度車輛遭羈押 - 社會
+
+*2026-12-24 18:10｜華視新聞網*
+
+「細漢達達」遭槍殺 1共犯疑協助調度車輛遭羈押
+
+高雄知名角頭「細漢達達」林姓男子，20日遭槍殺身亡，家屬今(24)日到殯儀館陪同進行第二次相驗，經解剖及掃描，發現頭、頸、胸、背及手部有彈孔，體內有2顆彈頭及金屬碎片，另外，專案小組昨(23)日在高雄岡山逮捕一名涉嫌協助調度作案車輛的余姓白牌車司機，檢方深夜複訊後，認為涉案情節重大，聲請羈押，法院今日裁定羈押禁見。
+
+一輛黑色轎車抵達殯儀館，數十名黑衣男子撐著黑色大傘，層層保護，用幾乎0死角方式，一路護送「細漢達達」，妻子、媽媽以及哥哥，要來進行第二次遺體相驗，現場氣氛相當凝重。
+
+殯儀館工作人員說：「來來來，家屬，家屬一位就好了。」高雄知名角頭「細漢達達」林姓男子，20日下午，在私人招待所外，遭槍手開5槍，不幸身亡，警方事後組成專案小組追查。
+
+昨日在岡山逮捕一名，疑似涉嫌協助調度作案車輛的，余姓白牌車司機，由於余姓男子到案後對案情交代不清，說詞反覆，檢方深夜複訊後，認為他涉案情節重大且有串證之虞，法院已經裁定羈押禁見。
+
+高雄地方檢察署襄閱主任檢察官魏豪勇說：「目前掌握1名余姓男子涉嫌接應藏匿人犯，於昨日查緝到案，另死者經解剖相驗及掃描身體，發現頭，頸，胸，背及手部有彈孔，體內有2顆彈頭及金屬碎片。」
+
+警方目前查出，整起案件策畫縝密，背後可能至少有5人參與，分工涵蓋幕後主謀，接應調度車輛者，及實際開槍的槍手，而落網的余姓嫌犯，疑似是扮演協助角色，專案小組將以余姓男子的通聯紀錄，調度車輛的軌跡，及載送對象為線索，進一步向上溯源，全力追查背後指使者。
+
+標籤：角頭、槍殺、共犯、羈押禁見
+
+
+---
+### 《天才衝衝衝》21年來首度交換禮物！徐乃麟難得感性　主持群爆笑互虧迎聖誕 - 娛樂
+
+*2026-12-24 18:27｜華視新聞網*
+
+貝童彤玩遊戲開局就爆！曾國城崩潰吐槽「隊友像米格魯緝毒一樣！」
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9f%2Faa%2Fe2%2Fc9%2F9faae2c93dc0962c608bbf8deeaa9379.webp&q=75"></div><p align="center"><em>《天才衝衝衝》21年來首度交換禮物！徐乃麟難得感性 主持群爆笑互虧迎聖誕</em></p>
+
+華視招牌綜藝《天才衝衝衝》每週六晚間十點於華視主頻播出， 由徐乃麟、曾國城、張文綺、徐凱希、籃籃、巫苡萱聯手主持。 為陪伴觀眾歡度聖誕佳節，節目推出聖誕特別企劃「 天才抽抽抽之有『禮』說不清」，將於聖誕節前夕 12 月 24 日中午 12 點在「華視綜藝」 YouTube 頻道驚喜上架， 陪伴觀眾笑度平安夜！六位主持人各自準備一份最「貼心」 的禮物進行交換，並以一句話推銷自己的心意。 向來霸氣的徐乃麟也難得流露感性，笑說：「我們一起主持 21 年了 ，竟然還沒有玩過交換禮物！」 一句話為這場溫馨又充滿驚喜的聖誕派對揭開序幕。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F76%2Fee%2F6d%2Fb2%2F76ee6db2b53dfb131b8c93440288b2e9.webp&q=1"></div><p align="center"><em>向來霸氣的徐乃麟(右一)難得感性流露</em></p>
+
+沒想到主持群一開口推銷禮物， 現場氣氛立刻從溫馨轉為大型吐槽大會！ 巫苡萱率先介紹自己的禮物，形容它「看起來很好吃」， 話才剛說完，立刻遭其他主持人默契吐槽：「 那一定是不好吃的才會這樣說！」接著， 籃籃透露自己特地從日本扛回一份「巨大禮物」， 卻馬上被眾人調侃：「會不會其實台灣就買得到？」 最爆笑的莫過於張文綺，神祕預告自己的禮物「有錢也買不到」， 沒想到徐凱希竟瞬間神預言：「一定是鹹酥雞系列！因為只剩一間， 所以有錢也買不到！」一連串犀利吐槽讓全場笑聲不斷， 也讓禮物內容更加令人好奇。輪到徐乃麟介紹時，他更以「 伸縮自如、可長可短」八個字為禮物製造神祕感，吊足眾人胃口， 沒想到實際揭曉後，竟讓徐凱希當場露出又氣又好笑的真實反應， 意外成為全場另一大笑點！究竟乃哥準備了什麼「貼心大禮」， 竟讓凱希如此哭笑不得？
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F8f%2F1e%2F33%2F51%2F8f1e33516190400e94b25b10e5934e77.webp&q=75"></div><p align="center"><em>《天才衝衝衝》本週來賓大合照</em></p>
+
+本週六（ 26 日）節目則邀請丁寧、劉爾金、張棋惠、蔡旻佑、 貝童彤、阿布、曾瑋中、紀卜心、林可、周宇柔等來賓組隊競賽。 在遊戲單元「看你怎麼演」中，巫苡萱抽題後負責演出， 讓蔡旻佑和徐乃麟猜答案，沒想到兩人看了半天仍摸不著頭緒， 直到時間結束依舊無法猜出。這時丁寧突然自告奮勇， 表示要親自示範，只見她雙手握拳，以豪邁姿勢向前走， 嘴裡還發出「哈哈哈」的聲音，接著比出抓魚的動作， 沒想到兩位猜題者依舊一頭霧水。答案揭曉後， 眾人才知道丁寧演的是「熊」，但她模仿熊發出的「哈哈哈」 聲卻讓大家更加困惑。最後徐乃麟親自示範正確演法， 立刻獲得眾人好評，曾國城更開玩笑封他為「熊乃麟」， 逗趣互動讓現場笑聲不斷。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F48%2Fac%2F1d%2Fa7%2F48ac1da76c2e49f09c2f6c396c5c651c.webp&q=75"></div><p align="center"><em>貝童彤(左一)信心滿滿講出答案一喊就爆</em></p>
+
+隊員接連精準踩雷讓曾國城(右一)滿是無奈
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F3e%2F0a%2F0d%2Fd7%2F3e0a0dd7ba1548cb707eb5e309c0261a.webp&q=75"></div>
+
+另一單元「開索專家」則進行刺激的數字炸彈挑戰。 坐在第一棒的貝童彤一開始便信心滿滿，表示要將數字區間「砍半」 ，沒想到答案才一說出口，徐乃麟立刻大喊「中！」 讓全場瞬間笑翻。身為隊長的曾國城看著隊友一開局就踩中炸彈， 忍不住無奈吐槽：「請問在趕時間嗎？為什麼要砍半？」 沒想到接下來城城隊的隊員依舊接連精準踩雷，讓曾國城更加傻眼。 徐乃麟也趁機分享寫數字的秘訣，但曾國城聽完卻不以為然， 直言這招根本派不上用場，還忍不住自嘲：「 我們今天的隊友就像米格魯緝毒一樣！」 形容隊友彷彿自帶偵測能力，無論怎麼選都能精準命中炸彈， 讓整個單元笑料不斷。
+
+聖誕佳節歡樂不間斷！《天才衝衝衝》聖誕特別企劃「 天才抽抽抽之有『禮』說不清」將於 12 月 24 日中午 12 點在「 華視綜藝」 YouTube 頻道上架，更多爆笑遊戲與精彩互動， 敬請鎖定每週六晚間十點華視主頻《天才衝衝衝》！
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb8%2Fa2%2Fb6%2F52%2Fb8a2b652e324e704ec67f56473a162db.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F23%2F9a%2F95%2F18%2F239a9518685cabafcd609377d542b1e7.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fea%2F83%2Fbb%2Fb5%2Fea83bbb564489c59468a08b58e0de43b.webp&q=75"></div>
+
+標籤：天才衝衝衝、聖誕節
 
 
 ---
@@ -604,7 +554,7 @@ IDF經國號F-16戰機以空中火力支援，接著超級眼鏡蛇發射火箭�
 
 *2026-12-24 14:07｜華視新聞網*
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/c4/19/f8/7e/c419f87ea52fb6adeaa2a1c76622f5d5.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc4%2F19%2Ff8%2F7e%2Fc419f87ea52fb6adeaa2a1c76622f5d5.webp&q=75"></div>
 
 磊山保經2026年在企業治理、財務管理、數位創新、人才培育、品牌傳播及社會責任等領域，共獲16項獎項及認證肯定，自2010年創立以來累計達160項。來自不同領域的肯定，不僅展現磊山各部門的專業實力，也反映企業多元且均衡發展的經營成果，其中，記錄《你 我 我們音樂會》的微電影《讓愛，成為彼此的光》，於12月22日獲頒「2026第十屆台北金鵰微電影展」網路最佳人氣獎，也是本屆唯一獲獎的保經公司。
 
@@ -620,23 +570,15 @@ IDF經國號F-16戰機以空中火力支援，接著超級眼鏡蛇發射火箭�
 
 磊山持續將企業的專業與資源轉化為社會影響力，讓企業成長與社會共好相互成就。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/48/32/02/12/483202128bfa0f74ab3447eb1332f238.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F48%2F32%2F02%2F12%2F483202128bfa0f74ab3447eb1332f238.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/5a/61/e9/18/5a61e91855291b9e7f00e378bc16f5bc.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F5a%2F61%2Fe9%2F18%2F5a61e91855291b9e7f00e378bc16f5bc.webp&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YCw5dkGdEEQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612103110527.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Q0T97QJ5W-I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612093110285.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QRL5KtMTpYQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVw6EX5rAUc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612103110527.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612093110285.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612073109458.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612073109458.jpg&q=75"></div>
 
 標籤：公益
 
@@ -648,11 +590,11 @@ IDF經國號F-16戰機以空中火力支援，接著超級眼鏡蛇發射火箭�
 
 寒流來襲！18縣市明起低溫特報 新竹、宜蘭「探6度以下」
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/04/fc/8d/bb/04fc8dbb2cfcfa2641d72d4eb6a8e23b.webp"></div><p align="center"><em>(圖/氣象署)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F04%2Ffc%2F8d%2Fbb%2F04fc8dbb2cfcfa2641d72d4eb6a8e23b.webp&q=75"></div><p align="center"><em>(圖/氣象署)</em></p>
 
 明(25)日寒流南下，中部以北及東北部天氣明顯轉冷，26日、27日寒流影響，各地天氣非常寒冷。中央氣象署也發布低溫特報，25日晚起至26日新竹縣、宜蘭縣、連江縣有6度以下氣溫發生的機率；新北市、基隆市、台北市、桃園市、新竹市、苗栗縣、台中市有持續10度左右或以下氣溫發生的機率；彰化縣、南投縣、雲林縣、嘉義市、嘉義縣、台南市、花蓮縣、金門縣有10度以下氣溫發生的機率，請注意防範。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/d2/18/4d/58/d2184d58920eb74bbc057b34758489f6.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fd2%2F18%2F4d%2F58%2Fd2184d58920eb74bbc057b34758489f6.webp&q=75"></div>
 
 氣象署表示，明日白天寒流預計抵達北台灣，因此北部、宜蘭氣溫會從一早一路下降到晚上，氣溫在12-13度之間。中部及花蓮地區白天高溫有機會來到20-22度，但到了晚上溫度將降到14-16度。高屏及台東地區中午高溫還是有24-28度之間，不過夜間之後溫度也會很快降到20度以下。
 
@@ -664,23 +606,39 @@ IDF經國號F-16戰機以空中火力支援，接著超級眼鏡蛇發射火箭�
 
 降雨方面，25日、26日北部地區有短暫雨，東半部地區、恆春半島及中南部山區有局部短暫雨，其他地區為多雲，而在25日晚間至26日上午中南部地區有零星短暫雨。27日起轉乾冷，僅東半部地區及恆春半島有零星短暫雨，西半部山區為零星短暫雨後多雲，其他地區為多雲到晴。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/3b/85/1c/db/3b851cdb253aa74803e5910e8e1ee0b7.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F3b%2F85%2F1c%2Fdb%2F3b851cdb253aa74803e5910e8e1ee0b7.webp&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YCw5dkGdEEQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F01%2F18%2F80%2F9b%2F0118809b851f6f9f44f1352f779e75b6.webp&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Q0T97QJ5W-I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F85%2F89%2F34%2F01%2F8589340148d3db4362077ef5fedefdef.webp&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QRL5KtMTpYQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVw6EX5rAUc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/01/18/80/9b/0118809b851f6f9f44f1352f779e75b6.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/85/89/34/01/8589340148d3db4362077ef5fedefdef.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/2c/6c/9e/27/2c6c9e272c4a120a22c99a14f444bce1.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F2c%2F6c%2F9e%2F27%2F2c6c9e272c4a120a22c99a14f444bce1.webp&q=75"></div>
 
 標籤：寒流、天氣、低溫特報、降溫、氣象
+
+
+---
+### 傳承三代不守舊！　結合科技.食農教育翻轉養蜂業 - 地方
+
+*2026-12-24 18:10｜華視新聞網*
+
+傳承三代不守舊！ 結合科技.食農教育翻轉養蜂業
+
+桃園新屋年輕蜂農「連冠欽」，從小跟著父親走進蜂場，大學畢業後選擇返鄉，接下爺爺、父親傳承三代的養蜂事業。在養蜂場長大的他，不只將科技導入傳統養蜂，更結合食農教育與生態體驗，讓民眾近距離認識蜜蜂、了解生態與土地的關係，還發揮創意運用AI趣味照片行銷品牌，讓傳統養蜂產業注入年輕活力。
+
+站在台前手裡拿著蜂箱耐心向民眾解說，他是養蜂場第三代接班人連冠欽，從小跟著父親走進蜂場，大學畢業後選擇回到家鄉接班，成為桃園最年輕的蜂農。
+
+連冠欽說：「跟蜜蜂共存。」從爺爺那一代開始投入養蜂，一家人與蜜蜂相伴已經走過三個世代，連冠欽從小耳濡目染，大學選擇就讀智慧休閒農業學系，原本可以朝不同領域發展，但畢業後還是決定回到家鄉。
+
+大小朋友穿上養蜂服，近距離觀察蜂箱，大口品嘗著蜂蜜，透過寓教於樂的方式，讓民眾進一步了解蜜蜂與農業，生態及土地之間的密切關係。連冠欽不只想延續上一代的養蜂技術，更希望讓傳統產業有新的面貌，結合生態體驗食農教育，讓更多人走進蜂場，運用AI生成有趣的腫臉照，以吸睛的方式宣傳品牌，成功增加曝光度，也讓傳統養蜂產業打出年輕化的新形象。
+
+除了經營模式轉型，連冠欽也把大學所學帶回蜂場，運用科技與數據，改變傳統養蜂方式，透過手機就能即時掌握蜂群動態，從爺爺手中的蜂箱，到如今結合科技與教育的現代蜂場，他接下的不只是蜂場，更是整個農村的未來。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202611%2F202611113099863.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115597.jpg&q=75"></div>
+
+標籤：蜂農、桃園、AI、三代
 
 
 ---
@@ -704,19 +662,11 @@ IDF經國號F-16戰機以空中火力支援，接著超級眼鏡蛇發射火箭�
 
 學生說：「有些材料的話可以和家人一起學，比較傳統希望它能傳承下去。」憑著這股堅持與巧思，將傳統春仔花加入創新，更透過校園傳承，讓這門指尖上的老工藝，繼續綻放新生命。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YCw5dkGdEEQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612233115260.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Q0T97QJ5W-I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115247.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QRL5KtMTpYQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVw6EX5rAUc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612233115260.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115247.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612233115252.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612233115252.jpg&q=75"></div>
 
 標籤：彰化、傳承、手藝、傳統工藝、花
 
@@ -726,33 +676,25 @@ IDF經國號F-16戰機以空中火力支援，接著超級眼鏡蛇發射火箭�
 
 *2026-09-04 16:57｜華視新聞網*
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/b3/74/04/9c/b374049c4ee736dd81b9972ea131efa3.webp"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
 
 電源雙雄台達電和光寶科，近期股價表現兩樣情！台達電漲幅壓抑，光寶科卻逆勢大漲，半年來漲幅將近一倍，讓不少台達電投資人感到無奈。資深分析師蔡明翰分析，不同屬性的投資人，就會做出不一樣的選擇，以目前盤勢來看，光寶科適合短線操作，長線還是選擇台達電。
 
 蔡明翰比對台達電和光寶科優勢並指出，台達電是AI電力基礎建設龍頭，台達電護城河較深且廣，盈餘能見度高；光寶科集中於特定強勢產品，盈餘快速改善但波動較大。他進一步解釋，光寶科因為現在基期低，所以相對比較有成長空間，但波動也會因此變大。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/56/c9/a7/f7/56c9a7f7eb6f129b5b88145d3ae7c7ec.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2Fc9%2Fa7%2Ff7%2F56c9a7f7eb6f129b5b88145d3ae7c7ec.webp&q=75"></div>
 
 從未來預估獲利成長幅度來看，資料顯示，台達電去年EPS成長幅度是70%，2026年再成長77%，甚至到2027年還有58.5%的成長幅度；光寶科2025年EPS成長幅度是27%，2026年成長52%，2027年成長13.5%。以目前的預估來看，長線來看，台達電是較有成長潛力，光寶科則是反映今年營收的成長。
 
 蔡明翰建議，剛進買進台達電的投資人，若是閒錢這筆資金最好抱到年底，相對來說風險會比較低，如果只是1-2週的時間，短線較難獲利。總結而言，短線可考慮光寶科，長線則建議選擇市占率高且技術層次較佳的台達電。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/9c/dd/bd/bd/9cddbdbd22b3b6add211a92a895eb033.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YCw5dkGdEEQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Q0T97QJ5W-I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QRL5KtMTpYQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVw6EX5rAUc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/08/43/d8/d7/0843d8d77eac5b29a7a20afbc211919d.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/4a/bc/7d/19/4abc7d19a49365468cb4b9555476a3d6.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612233115241.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612233115241.jpg&q=75"></div>
 
 標籤：台達電、盧燕俐、鈔錢部署
 
@@ -826,55 +768,13 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YCw5dkGdEEQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Q0T97QJ5W-I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612233115260.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QRL5KtMTpYQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVw6EX5rAUc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202602/20260228-1266964.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612233115260.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115247.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115247.jpg&q=75"></div>
 
 標籤：宜蘭、環境、博覽會、永續
-
-
----
-### 林煒西裝照震撼萬人！帥到遭判「AI內容」　本人急喊：自己拍的 - 娛樂
-
-*2026-12-24 15:53｜華視新聞網*
-
-林煒西裝照震撼萬人！帥到遭判「AI內容」 本人急喊：自己拍的
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/2c/6c/9e/27/2c6c9e272c4a120a22c99a14f444bce1.webp"></div><p align="center"><em>圖/翻攝林煒threads</em></p>
-
-資深男星林煒曾是「花系列」電視劇男神，日前因早期樣貌被翻出，還獲封「上古許光漢」稱號，如今令人驚豔的凍齡外貌，居然還被判定為「AI內容」，讓他實在苦笑不得，急忙喊冤「就是一個誤判的案例」，笑翻不少網友。
-
-林煒開通Threads帳號後，經常發文分享日常，讓外界能一窺私下樣貌。沒想到，昨天（23日）分享2張帥照，竟然遭AI認定非真實，只見他身穿黑色西裝，內搭藍襯衫以及戴上一副黑框眼鏡，展現滿滿熟男魅力。而他也透露，這個是自己用單眼相機、打燈等設備，獨自完成的傑作。
-
-怎料，貼文一出，隨即在左下角浮現「AI內容」的標記，讓他本人急忙喊話「這兩張沒有AI的內容」，引發網上熱議，今(24)日林煒更留言補充，猜測可能是照片拍攝時的燈光比例、造型、化妝、服飾、攝影技術及後期處理等等，都太過完美，才會讓AI誤判。
-
-目前該則貼文已累積超過11萬次瀏覽，不少網友也紛紛回應「帥到被識別成AI 內容」、「煒哥本人ㄉ臉有出現跟沒出現流量真的差超級多！」、「全身照啦！壞壞蛋」、「什麼是精品 這就是精品」、「覺得被判定成AI內容好好笑」、「好帥！斯文敗類的始祖」、「被誤認AI生成實在是太好笑太猛了」。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YCw5dkGdEEQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Q0T97QJ5W-I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QRL5KtMTpYQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVw6EX5rAUc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612203113988.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/3e/1d/fc/79/3e1dfc798060f5d3e72e559e0214e10c.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612243115510.jpg"></div>
-
-標籤：照片、林煒、男星、AI、花系列
 
 
 ---
@@ -906,18 +806,10 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/YCw5dkGdEEQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Q0T97QJ5W-I/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612243115451.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/QRL5KtMTpYQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FVw6EX5rAUc/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/78/1f/58/5c/781f585ce3351b3e886ae8e4ac097362.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612243115451.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612243115448.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612243115448.jpg&q=75"></div>
 
 標籤：高雄、音樂、亞洲明星盛典AAA

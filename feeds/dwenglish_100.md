@@ -1,3 +1,23 @@
+### Afghanistan claims retaliatory strikes on Pakistan
+
+*2026-12-24 10:38*
+
+Kabul said it carried out overnight strikes on Pakistani intelligence site following deadly Pakistani airstrikes, renewing tensions between the neighbors.
+
+標籤：News
+
+
+---
+### Ukraine war: Kyiv and European allies call for extending two-day truce
+
+*2026-12-24 09:50*
+
+Ukraine and several European countries want the ceasefire to be extended for two weeks, until after Orthodox Christmas. DW has more.
+
+標籤：News
+
+
+---
 ### India news: Dense fog descends over New Delhi
 
 *2026-12-24 08:36*
@@ -43,16 +63,6 @@ The temporary appointment came after the world's most powerful nations failed to
 *2026-12-23 23:04*
 
 In his final Christmas address as German president, Frank-Walter Steinmeier expressed his gratitude to those who help others in society and said German democracy is "stronger" than some might think.
-
-標籤：News
-
-
----
-### Ukraine: Christmas holiday ceasefire goes into effect
-
-*2026-12-23 21:24*
-
-A much-awaited Christmas ceasefire has gone into effect in Ukraine. The hours leading up to the break were anything but peaceful, however, with Russia pummeling the capital, Kyiv.
 
 標籤：News
 
@@ -185,16 +195,6 @@ Felix Cassel, who hit protesters with his car in 2019, has reportedly been tappe
 Being lonely is never easy, but it can be especially painful at Christmas. DW has been finding out how loneliness affects us, and what we can do about it.
 
 標籤：Germany
-
-
----
-### India-Bangladesh ties turn icy as ​Sheikh Hasina plans return
-
-*2026-12-23 08:25*
-
-Sheikh Hasina says she will return to Bangladesh between December 25 and 27. Meanwhile, rescue operations continue in the aftermath of the coal mine blast in West Bengal.
-
-標籤：News
 
 
 ---

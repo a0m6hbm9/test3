@@ -68,7 +68,7 @@
 
 为巩固乌兹别克斯坦运动员在世界赛场上的胜利，讨论了科学研究和新战略。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/08/21/09/31/195PtjG6qZDRmS4pXvisLCDwavDZZYLH_low.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>体育：讨论新学年和独立日的准备工作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F21%2F09%2F31%2F195PtjG6qZDRmS4pXvisLCDwavDZZYLH_low.jpg&q=75"></div><p align="center"><em>体育：讨论新学年和独立日的准备工作</em></p>
 
 
 ---
@@ -78,7 +78,7 @@
 
 沙特阿拉伯超级杯决赛中，“利雅得胜利”队以3:1战胜“吉达国民”队，成为赛事冠军。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2025/12/28/17/42/MqpbRxxkOqLFC4htJltOi7lVpYWISJ4c_low.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>克里斯蒂亚诺·罗纳尔多又创下一项纪录</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F12%2F28%2F17%2F42%2FMqpbRxxkOqLFC4htJltOi7lVpYWISJ4c_low.jpg&q=75"></div><p align="center"><em>克里斯蒂亚诺·罗纳尔多又创下一项纪录</em></p>
 
 
 ---
@@ -96,7 +96,7 @@
 
 如果燃料短缺加剧，瑞士可能被迫让驾驶员减速行驶。瑞士政府正在研究将高速公路最高限速从现行的120公里/小时降至80公里/小时的可能性。该措施旨在减少燃料消耗，并为可能出现的短缺做好准备。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/09/29/18/44/3S92wVqFEAWjxW7Z51Pnb8GhaqDFgpC2_low.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>德国和其他五个国家赞成削减欧盟预算</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F29%2F18%2F44%2F3S92wVqFEAWjxW7Z51Pnb8GhaqDFgpC2_low.jpg&q=75"></div><p align="center"><em>德国和其他五个国家赞成削减欧盟预算</em></p>
 
 
 ---
@@ -106,7 +106,7 @@
 
 目前没有针对伊朗的新军事行动计划。美国总统唐纳德·特朗普在与以色列新总理加迪·艾森科特会晤后表示，近期不预计会再次对德黑兰发动打击。同时，他还就两国军事合作的未来发表了重要声明：他认为，2028年现行协议到期后，以色列将不再需要美国的财政援助。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/05/19/14/42/aZ1hKSvoNcRkOFug8M7WPODHlGxy7gcU_low.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普暂停了对伊朗的打击计划，但是……</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F05%2F19%2F14%2F42%2FaZ1hKSvoNcRkOFug8M7WPODHlGxy7gcU_low.jpg&q=75"></div><p align="center"><em>特朗普暂停了对伊朗的打击计划，但是……</em></p>
 
 
 ---
@@ -132,7 +132,7 @@
 
 美利坚合众国与巴西已就消除相互外交分歧、特别是恢复外交官签证制度达成协议。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2025/12/12/12/12/SD698WsSFGxw4qn9y5BIqiG7VIR2h0zK_low.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>讨论乌兹别克斯坦和巴西之间的合作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F12%2F12%2F12%2F12%2FSD698WsSFGxw4qn9y5BIqiG7VIR2h0zK_low.jpg&q=75"></div><p align="center"><em>讨论乌兹别克斯坦和巴西之间的合作</em></p>
 
 
 ---
@@ -174,7 +174,7 @@
 
 日本“丰田汽车”公司因可能导致发动机意外熄火的缺陷，从美国召回146,819辆“Tundra”和“Sequoia”混合动力汽车。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/files/2026/12/20/cc0c4e95901c6c607cbeb4db9bb2eeb6_low.png?w=800&ssl=1&quality=75"></div><p align="center"><em>美国参议院禁止进口中国汽车至2042年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F20%2Fcc0c4e95901c6c607cbeb4db9bb2eeb6_low.png&q=75"></div><p align="center"><em>美国参议院禁止进口中国汽车至2042年</em></p>
 
 
 ---
@@ -208,7 +208,7 @@
 
 印度煤矿爆炸后失踪矿工中陷入绝望的家属12月21日因对因洪水而中断的搜寻工作表示不满，冲破封锁救援地点的障碍物，并与警方发生冲突。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/files/2026/12/08/f5a234dad893d12bbb07f1462c50bb93_low.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F08%2Ff5a234dad893d12bbb07f1462c50bb93_low.png&q=75"></div>
 
 巴基斯坦指责印度情报部门对俾路支省金矿和铜矿的袭击负责。
 
@@ -268,7 +268,7 @@
 
 根据国家统计委员会的数据，截至2026年1月1日，乌兹别克斯坦共和国的主要人口统计指标如下：
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/08/03/20/08/qmX8p687h2DuORGW111ho3jXJIOMIR4u_low.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F03%2F20%2F08%2FqmX8p687h2DuORGW111ho3jXJIOMIR4u_low.jpg&q=75"></div>
 
 乌兹别克斯坦国内生产总值达到1072.7万亿苏姆
 
@@ -288,7 +288,7 @@
 
 6月1日夜间，俄罗斯战略航空兵的“奥列尼亚”（摩尔曼斯克州）、“别拉亚”（伊尔库茨克州）、“伊万诺沃”和“佳吉列沃”（梁赞）机场遭到大规模无人机袭击。据英国广播公司（BBC）乌克兰新闻社消息人士称，这是乌克兰安全部队（SFU）代号“Pautina”的特别行动，据初步统计，此次行动给俄罗斯造成了约20亿美元的损失。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/09/21/12/36/U1Q8y1MBDs9nV0Xb0XCgyNg4s0sUFZgE_low.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>基辅是否加大了对莫斯科的攻势？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F21%2F12%2F36%2FU1Q8y1MBDs9nV0Xb0XCgyNg4s0sUFZgE_low.jpg&q=75"></div><p align="center"><em>基辅是否加大了对莫斯科的攻势？</em></p>
 
 
 ---
@@ -312,7 +312,7 @@
 
 *2026-09-06*
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/files/2026/12/15/52e158169df595cdcf33ed1252ee3e21_low.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F15%2F52e158169df595cdcf33ed1252ee3e21_low.jpg&q=75"></div>
 
 
 ---
@@ -322,7 +322,7 @@
 
 沙夫卡特·米尔济约耶夫向首任总统塑像敬献了花圈。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2025/02/03/08/55/2FQPHJ480vIWGJJvbip8eGNCPs5J29ZK_low.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>每周摘要</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F02%2F03%2F08%2F55%2F2FQPHJ480vIWGJJvbip8eGNCPs5J29ZK_low.jpg&q=75"></div><p align="center"><em>每周摘要</em></p>
 
 
 ---
@@ -332,7 +332,7 @@
 
 独立为乌兹别克斯坦科学家融入世界科学、与外国科研中心建立联系、参与国际科研项目开辟了广阔的机遇。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/10/25/15/53/oZI6JkhCeqG1DFzdbtsh6J13iFHCXQcq_low.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F10%2F25%2F15%2F53%2FoZI6JkhCeqG1DFzdbtsh6J13iFHCXQcq_low.jpg&q=75"></div>
 
 在日内瓦联合国总部，中亚的科学和精神遗产得到了展示。
 
@@ -344,7 +344,7 @@
 
 《国际新闻》节目详细介绍了世界信息领域的最新新闻。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/08/18/13/41/3ng5BXPadqqDLfgwfspf0DZskgMO4Gg0_low.png?w=800&ssl=1&quality=75"></div><p align="center"><em>美国和日本计划建造世界上最深的海底矿井</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F18%2F13%2F41%2F3ng5BXPadqqDLfgwfspf0DZskgMO4Gg0_low.png&q=75"></div><p align="center"><em>美国和日本计划建造世界上最深的海底矿井</em></p>
 
 
 ---
@@ -426,4 +426,4 @@
 
 乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫携夫人抵达迈阿密市进行工作访问。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/02/18/09/51/jRhyUX9lmQjSvNQ03IUR4fqBeMHCtfid_low.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>乌兹别克斯坦共和国总统到达华盛顿</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F02%2F18%2F09%2F51%2FjRhyUX9lmQjSvNQ03IUR4fqBeMHCtfid_low.jpg&q=75"></div><p align="center"><em>乌兹别克斯坦共和国总统到达华盛顿</em></p>

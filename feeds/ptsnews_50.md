@@ -1,3 +1,267 @@
+### Tăng 25.000 lao động di trú ngành xây dựng, đợt đầu 10.000 người
+
+*2026-12-24 17:14｜Hải Yến*
+
+Trước tình trạng thiếu hụt nhân lực nghiêm trọng trong ngành xây dựng, Bộ Nội chính đã đề xuất Bộ Lao động tăng thêm hạn ngạch 25.000 lao động di trú cho ngành này. Bộ Lao động mới đây cho biết, việc tăng hạn ngạch sẽ được thực hiện có điều kiện và chia thành ba giai đoạn, căn cứ vào mức độ cải thiện của tình trạng lao động di trú mất liên lạc, trong đó đợt đầu tiên sẽ bổ sung thêm 10.000 lao động.
+
+Để cân bằng giữa nhu cầu bổ sung nguồn nhân lực và công tác quản lý lao động, Bộ Lao đồng đồng ý tăng thêm 25.000 lao động di trú cho ngành xây dựng kèm theo một số điều kiện nhất định. Do tỷ lệ lao động di trú mất liên lạc trong ngành xây dựng từ 6,36% vào năm 2023 xuống còn 4,42% vào năm nay, vì vậy trong thời gian tới Bộ Lao động sẽ xét duyệt và bổ sung hạn ngạch theo 3 giai đoạn, tùy theo mức độ cải thiện của tỷ lệ mất liên lạc. Đợt đầu sẽ bổ sung 10 nghìn lao động, khi tỷ lệ lao động di trú mất liên lạc giảm xuống tới 3,5% và 3%, sẽ lần lượt bổ sung thêm 8 nghìn và 7 nghìn lao động. Theo thống kê, hiện Đài Loan có tổng cộng 36 nghìn lao động di trú làm việc trong ngành xây dựng, trong đó lao động Thái Lan chiếm số lượng đông nhất với khoảng 14.800 người, Việt Nam và Indonesia lần lượt xếp thứ Hai và Ba.
+
+
+---
+### 5 lao động di trú thương vong trong vụ cháy KTX ở Đài Nam
+
+*2026-12-24 17:14｜Tố Nga*
+
+Vụ cháy nghiêm trọng xảy ra hôm qua tại một ký túc xá lợp tôn ở khu Xinying thành phố Đài Nam khiến 3 người tử vong và 6 người bị thương. Ký túc xá này có 23 phòng với 34 người thuê trọ, phần lớn là lao động di trú. Trong vòng nửa năm nay, trên toàn Đài Loan đã xảy ra 5 vụ cháy chỗ ở của lao động di trú, làm gióng lên hồi chuông về an toàn chỗ ở của lao động di trú.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305911%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Vụ hỏa hoạn tại ngôi nhà tôn ba tầng ở khu Xin-ying, Đài Nam hôm qua đã để lại hậu quả đặc biệt nghiêm trọng, khi có đến 3 người tử vong và 6 người bị thương, trong đó có 5 nạn nhân là lao động di trú. Công trình này gồm 23 phòng trọ khép kín với giá thuê 4.000 Đài tệ/tháng, là nơi sinh sống của 34 người, phần lớn là lao động nhập cư. Dù các vách ngăn bên trong đều có sử dụng tấm calcium silicate chống cháy, nhưng do công trình chưa thực hiện thủ tục khai báo an toàn công cộng, nên chính quyền thành phố sẽ vào cuộc xử phạt.
+
+==Quyền Giám đốc Vương Kiến Hùng // Cục Công trình Công cộng·thành phố Đài Nam== Qua kiểm tra, công trình này chưa thực hiện khai báo an toàn công cộng cho công trình xây dựng. Cục Công trình công cộng sẽ căn cứ quy định tại Điều 91 Luật Xây dựng xử phạt chủ sở hữu công trình số tiền từ 60.000 đến 300.000 Đài tệ, và yêu cầu khắc phục hoặc hoàn tất thủ tục trong thời hạn quy định.
+
+Tính cả vụ việc tại Xin-ying, chỉ trong gần nửa năm qua, đã ghi nhận liên tiếp 5 vụ cháy chỗ ở của lao động di trú tại nhiều địa phương. Trước đó, tháng 8 tại Tân Bắc xảy ra vụ cháy nhà xưởng kết hợp nhà ở khiến 1 người tử vong, đến tháng 9, là vụ cháy tại một ký túc xá của lao động nữ tại Cao Hùng; tháng 10, vụ cháy ký túc xá tại khu An-nan (Đài Nam) làm 4 người bị thương; và gần nhất ngày 22/12 tại Đài Trung, một vụ hỏa hoạn khiến 3 lao động di trú bị mắc kẹt bên trong nhưng may mắn thoát nạn sau đó.
+
+==Giám đốc Viên Uông Anh Đạt // Ban Chính sách Lao động nước ngoài, HH Phục vụ Quần chúng Đào Viên== (Quy định hiện hành) diện tích (sinh hoạt) bình quân mỗi người chỉ cần lớn hơn khoảng 3,3 m² một chút là có thể. Bố trí để cả chục người dùng chung một (phòng ở và nhà vệ sinh), đi vệ sinh hay tắm rửa đều thường xuyên phải xếp hàng. Quy định của chính phủ không yêu cầu tách biệt nhà xưởng và nơi ở, không tách riêng ra thì rất dễ gây hỏa hoạn lớn, một vấn đề nữa là phòng có cần thông gió hay không có cần cửa sổ hay không đều không có quy định.
+
+Theo nhận định từ các tổ chức dân sự, dù chỗ ở do chủ sử dụng lao động, đơn vị môi giới sắp xếp hay do lao động tự thuê, thì Bản kế hoạch chăm sóc đời sống cho người nước ngoài cùng các quy định hiện hành liên quan đều bộc lộ thiếu sót trong việc kiểm soát chất lượng môi trường sống và an toàn cư trú. Lỗ hổng này dễ khiến một bộ phận chủ sử dụng lao động làm việc qua loa, thiếu trách nhiệm. Trước thực tế nhân lực thanh tra còn mỏng gây khó khăn cho công tác kiểm tra, các tổ chức kêu gọi chính phủ sớm siết chặt quy định để đảm bảo quyền lợi cơ bản cho lao động di trú.
+
+
+---
+### Thứ 6 nhiệt độ hạ thấp, dự báo Đài Loan sẽ đón đợt rét đậm, rét hại
+
+*2026-12-24 17:13｜Hải Yến*
+
+Vào ngày mai, ngày đầu tiên của kỳ nghỉ Giáng Sinh kéo dài 3 ngày, thời tiết trên toàn Đài Loan sẽ chuyển lạnh rõ rệt, theo dự báo của Sở Khí tượng Trung ương, không loại trừ khả năng đợt không khí lạnh lần này sẽ đạt cấp độ rét đậm rét hại. Vào sáng sớm Chủ nhật, nhiệt độ tại khu vực Đài Bắc có thể giảm xuống 10 độ C, đợt rét này dự kiến sẽ kéo dài đến rạng sáng thứ Hai tuần tới.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305910%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Theo Sở Khí tượng Trung ương cho biết, mặc dù nhiệt độ tại miền Trung, miền Nam và Đài Đông trong ngày thứ Năm lên tới 28 độ C, nhưng từ thứ Sáu gió mùa Đông Bắc tràn về, khiến nhiệt độ các khu vực từ miền Trung trở lên phía Bắc và Nghi Lan giảm xuống còn khoảng 13 đến 15 độ C. Đợt không khí lạnh này ban đầu gây rét ẩm sau đó chuyển sang rét hanh, dự báo nhiệt độ của khu vực Đài Bắc sẽ giảm xuống chỉ còn 10 độ C, Sở Khí tượng cũng cho biết, do ảnh hưởng của hiệu ứng bức xạ tản nhiệt, nhiệt độ tại Tân Trúc và Miêu Lật cũng có thể xuống tới 6 độ C, có khả năng ghi nhận mức nhiệt thấp nhất kể từ đầu mùa đông tới nay.
+
+
+---
+### Hai đối tượng nước ngoài nuốt heroin vào bụng để qua mặt hải quan
+
+*2026-12-24 17:13｜Tố Nga*
+
+Vì khoản tiền công 150.000 Đài tệ mỗi người, hai người đàn ông quốc tịch Latvia đã bất chấp nguy hiểm, nuốt các viên nang chứa heroin nhằm vận chuyển ma túy vào Đài Loan. Sau khi nắm được nguồn tin, cảnh sát đã mai phục và bắt giữ hai nghi phạm tại khách sạn, tổng cộng thu giữ 263 viên nang ma túy với tổng trọng lượng khoảng 2 kg. Cả hai nghi phạm cùng một đồng phạm người Đài Loan phụ trách tiếp ứng đều đã bị Viện Kiểm sát khởi tố.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305909%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Ngay khi nghi phạm vừa bước chân ra khỏi phòng khách sạn, lực lượng trinh sát mật phục sẵn lập tức ập vào khống chế. Kết quả điều tra cho thấy, hai đối tượng mang quốc tịch Latvia đã lợi dụng kỳ nghỉ dài ngày để nhận vận chuyển ma túy thuê. Nhằm qua mặt lực lượng chức năng tại cửa khẩu nhập cảnh, các đối tượng đã giấu heroin vào bên trong các viên nang rồi nuốt thẳng vào bụng.
+
+Khám xét phòng khách sạn, cảnh sát phát hiện một lượng lớn viên nang heroin cất giấu trong tủ đầu giường. Nghi phạm khai nhận đây là số ma túy đã đào thải ra khỏi cơ thể từ ngày hôm trước. Tại hiện trường, lực lượng chức năng thu giữ tổng cộng 263 viên nang heroin (ma túy thuộc danh mục nhóm 1), với tổng trọng lượng khoảng 2 kg. Vì khoản tiền công 150.000 Đài tệ mỗi người, hai đối tượng đã nuốt số heroin có độ tinh khiết cao từ nước ngoài để qua mặt máy soi hành lý và chó nghiệp vụ sân bay, sau đó về khách sạn "đào thải" chờ giao hàng, đồng thời lợi dụng vỏ bọc người nước ngoài hòng gây khó khăn cho công tác điều tra.
+
+Vì hám lợi, các đối tượng đã bất chấp nguy hiểm nuốt ma túy vào cơ thể để vận chuyển. Cơ quan chức năng cảnh báo hình thức này mang tính rủi ro cao; nếu viên nang vỡ trong đường tiêu hóa, lượng heroin có độ tinh khiết cao sẽ nhanh chóng thẩm thấu vào máu, dẫn đến ngộ độc cấp tính và đe dọa đến tính mạng. Hiện cả 3 bị can, gồm 2 nghi phạm và 1 đồng phạm quốc tịch Đài Loan, đã bị khởi tố.
+
+
+---
+### Nâng ngưỡng công khai lương, hướng tới tăng mặt bằng thu nhập
+
+*2026-12-24 17:12｜Tố Nga*
+
+Từ sang năm, mức lương tháng cơ bản tại Đài Loan sẽ tăng lên 30.900 Đài tệ. Tuy nhiên, mức lương của sinh viên mới tốt nghiệp chỉ nhỉnh hơn mức này, khiến nhiều người trẻ phải làm thêm nhiều công việc để tăng thu nhập. Hôm qua, Bộ Lao động đã công bố hàng loạt biện pháp nhằm cải thiện mặt bằng tiền lương, trong đó đề xuất bắt buộc công khai mức lương khi tuyển dụng đối với các vị trí có lương tháng dưới 50.000 Đài tệ, nhằm thúc đẩy tăng lương cho người lao động.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305908%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Mức lương tối thiểu năm 2027 sẽ chính thức tăng lên 30.900 Đài tệ/tháng. Tuy nhiên, theo khảo sát của ngân hàng nhân lực, lương khởi điểm bình quân của sinh viên mới tốt nghiệp năm 2026 chỉ đạt 33.602 Đài tệ, áp lực chi phí khiến nhiều người phải làm thêm nhiều việc bán thời gian để tăng thu nhập.
+
+==Anh Trương // Người đi làm thêm== Trung bình cứ 8 tháng là (đổi việc) Lý do đổi việc chủ yếu cũng là vì tiền lương thực ra ngày càng cao, kiếm được ngày càng nhiều
+
+Mới 24 tuổi, anh Trương đã trải qua 4 nghề sau khi tốt nghiệp và hiện kiêm nhiệm quản lý tòa nhà, huấn luyện viên thể thao lẫn thợ điện nước, thu nhập trên 60.000 Đài tệ/tháng. Để nâng mặt bằng lương chung, ngày 23/12, Bộ Lao động công bố loạt chính sách thúc đẩy tăng lương, gồm đề xuất bắt buộc công khai mức lương trong thông tin tuyển dụng đối với các vị trí có thu nhập dưới 50.000 Đài tệ, ưu đãi khấu trừ thuế cho doanh nghiệp tăng lương và ban hành hướng dẫn bảo vệ quyền lợi lao động trong giai đoạn chuyển đổi AI.
+
+Chính sách tăng lương được triển khai đồng bộ trên nhiều mặt. Theo giới học giả, nâng lương tối thiểu giúp cải thiện thu nhập cho nhóm yếu thế, nhưng cũng cần chú trọng đến những nhóm lao động không nằm trong diện điều chỉnh tương ứng, tránh làm nảy sinh tâm lý bất bình đẳng.
+
+==Phó Giáo sư Tân Bỉnh Long // Viện Quản trị Nguồn nhân lực, Đại học Quốc gia Trung ương== Việc công khai mức lương không chỉ có tác dụng nâng lương cho nhân viên mới vào làm, mà quan trọng hơn là nhân viên cũ nhờ đó tiền lương cũng có thể tăng theo.
+
+Theo giới học giả, minh bạch thông tin lương và khuyến khích doanh nghiệp tăng lương tạo cơ sở để nhân viên có thâm niên đề xuất điều chỉnh thu nhập. Tuy nhiên, quá trình triển khai cần cân bằng thỏa thuận giữa lao động và chủ sử dụng, cũng như tác động thay thế nhân lực do AI, nhằm hạn chế tranh chấp cũng như bảo vệ quyền làm việc của người lao động.
+
+
+---
+### ไต้หวันเปิดรับแรงงานก่อสร้างเพิ่ม 25,000 คน นำร่องก่อน 1 หมื่นคน
+
+*2026-12-24 17:10｜จารุวรรณ สุทธิธนกูล*
+
+เพื่อแก้วิกฤติขาดแคลนแรงงานในภาคก่อสร้าง กระทรวงมหาดไทยไต้หวันจึงเสนอให้กระทรวงแรงงานพิจารณาขยายโควตาแรงงานต่างชาติภาคก่อสร้างจำนวน 25,000 คน ซึ่งกระทรวงแรงงานระบุว่า จะเปิดรับแบบมีเงื่อนไขและแบ่งเป็น 3 ระยะ โดยระยะแรกจะเริ่มที่ 10,000 คน หากมาตรการป้องกันสามารถทำให้อัตราการหลบหนีลดลงอย่างต่อเนื่อง จะทยอยจัดสรรโควตาเพิ่มในระยะถัดไป
+
+เนื่องจากอัตราการหลบหนีของแรงงานภาคก่อสร้างลดลงจาก 6.36% ในปี พ.ศ. 2566 เหลือ 4.42% ในปีนี้ กระทรวงแรงงานไต้หวันจึงมีมติเห็นชอบให้เปิดรับแรงงานต่างชาติภาคก่อสร้างเพิ่ม 25,000 คน โดยมีเงื่อนไขว่าอัตราการหลบหนีต้องลดลงอย่างต่อเนื่อง ซึ่งจะแบ่งเป็น 3 ระยะ ได้แก่ ระยะนำร่อง 10,000 คน ก่อนทยอยเปิดรับเพิ่มอีก 8,000 คน และ 7,000 คน เมื่ออัตราการหลบหนีลดลงแตะ 3.5% และ 3% ตามลำดับ ทั้งนี้ ปัจจุบันมีแรงงานต่างชาติภาคก่อสร้างในไต้หวันประมาณ 36,000 คน (รวมโครงการภาครัฐ) โดยชาวไทยมีสัดส่วนสูงสุดราว 14,800 คน รองลงมาเป็นชาวเวียดนามและอินโดนีเซีย
+
+
+---
+### ไถหนานเกิดเพลิงไหม้อาคารสังกะสี ดับ 3 บาดเจ็บอีก 6
+
+*2026-12-24 17:10｜พรญาณี งามจรัสฤทัย*
+
+เมื่อวานนี้ (23 ธ.ค. 69) เกิดเหตุเพลิงไหม้อาคารสังกะสีในเขตซินอิ๋ง นครไถหนาน ส่งผลให้มีผู้เสียชีวิต 3 ราย และบาดเจ็บ 6 ราย เบื้องต้นพบว่าอาคารแห่งนี้แบ่งเป็นห้องเช่า 23 ห้อง มีผู้เช่ารวม 34 คน ซึ่งส่วนใหญ่เป็นแรงงานต่างชาติ ซึ่งในรอบครึ่งปีที่ผ่านมา เกิดเหตุที่พักแรงงานต่างชาติไฟไหม้ถึง 5 ครั้ง จุดกระแสความกังวลต่อความปลอดภัยด้านที่อยู่อาศัยของแรงงานต่างชาติ
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305906%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+เมื่อวานนี้ (23 ธ.ค.) เกิดเหตุเพลิงไหม้อาคารพักอาศัยสังกะสีสูง 3 ชั้น ในเขตซินอิ๋ง นครไถหนาน ส่งผลให้มีผู้เสียชีวิต 3 ราย บาดเจ็บ 6 ราย ในจำนวนนี้เป็นแรงงานต่างชาติ 5 ราย อาคารแห่งนี้มีห้องเช่าทั้งหมด 23 ห้อง ค่าเช่าเดือนละ 4,000 เหรียญไต้หวัน มีผู้พักอาศัย 34 คน ส่วนใหญ่เป็นแรงงานข้ามชาติ แม้จะใช้แผ่นแคลเซียมซิลิเกตกันไฟสำหรับกั้นห้อง แต่เนื่องจากไม่ได้ยื่นรายงานตรวจสอบความปลอดภัย เทศบาลจึงเตรียมลงโทษปรับ
+
+==หวังเจี้ยนสง // รักษาการผอ.สำนักโยธาธิการนครไถหนาน== จากการตรวจสอบพบว่าอาคารดังกล่าวไม่ได้ ยื่นรายงานด้านความปลอดภัยของอาคาร สำนักโยธาธิการจะลงโทษ ตามกฎหมายอาคาร มาตรา 91 โดยปรับเจ้าของอาคารเป็นเงิน ตั้งแต่ 60,000 ถึง 300,000 เหรียญไต้หวัน พร้อมกำหนดระยะเวลาให้ปรับปรุงตามขั้นตอนให้ครบถ้วน
+
+ครึ่งปีที่ผ่านมา หากรวมเหตุที่ซินอิ๋ง เกิดเหตุไฟไหม้ที่พักแรงงานข้ามชาติแล้ว 5 ครั้ง เดือนสิงหาคม เกิดเหตุไฟไหม้หอพักโรงงานในนครนิวไทเป เสียชีวิต 1 ราย ต่อมาในเดือนกันยายน ไฟไหม้หอพักแรงงานหญิงในนครเกาสง ส่วนเดือนตุลาคม ไฟไหม้หอพักแรงงานในเขตอันหนาน นครไถหนาน บาดเจ็บ 4 ราย ส่วนวันที่ 22 ที่ผ่านมาก็เกิดเหตุไฟไหม้ในนครไถจง มีแรงงานข้ามชาติ 3 คนติดอยู่ภายในขณะเกิดเหตุ
+
+==วังอิงต๋า // ผอ.ฝ่ายนโยบายแรงงานข้ามชาติ สมาคมบริการมวลชนนครเถาหยวน== (ตามข้อกำหนดปัจจุบัน) แต่ละคนได้รับการจัดสรร พื้นที่พักอาศัยเพียง 1 ผิง (3.3 ตร.ม.) หลายคนก็สามารถใช้ห้องพักและห้องน้ำร่วมกันได้ จะเข้าห้องน้ำ อาบน้ำก็ต้องต่อคิว ข้อกำหนดของรัฐ ไม่ได้ระบุให้แยกโรงงานกับที่พัก แต่ถ้าไม่แยก ก็อาจเกิดเพลิงไหม้ได้ง่าย นอกจากนี้ ห้องพักจำเป็นต้องมีระบายอากาศไหม ต้องมีหน้าต่างไหม ก็ไม่ได้มีข้อกำหนดเช่นกัน
+
+ไม่ว่าจะเป็นที่พักที่นายจ้างจัดให้ หรือแรงงานหาเช่าเอง ภาคประชาสังคมชี้ว่าข้อกำหนดการดูแลความเป็นอยู่ของแรงงานต่างชาติยังไม่เข้มงวดทั้งในด้านสภาพแวดล้อมและความปลอดภัย ที่อาจทำให้นายจ้างดำเนินการตามความสะดวก ประกอบกับขาดแคลนเจ้าหน้าที่ตรวจสอบ จึงเรียกร้องให้รัฐเพิ่มมาตรการให้รัดกุม เพื่อคุ้มครองสิทธิพื้นฐานของแรงงานต่างชาติ
+
+
+---
+### ศุกร์นี้อุณหภูมิเริ่มลด กรมอุตุฯ ชี้เสี่ยงแตะระดับหนาวจัด
+
+*2026-12-24 17:09｜จารุวรรณ สุทธิธนกูล*
+
+วันหยุดยาวเทศกาลคริสต์มาส 3 วันกำลังจะมาถึง แต่ตั้งแต่วันพรุ่งนี้เป็นต้นไป อากาศทั่วไต้หวันจะเย็นลงอย่างชัดเจน กรมอุตุนิยมวิทยาคาดว่า มวลอากาศเย็นระลอกนี้เสี่ยงแตะระดับหนาวจัด ช่วงเช้าวันอาทิตย์อุณหภูมิในกรุงไทเปอาจต่ำกว่า 10 องศาเซลเซียส โดยอากาศจะหนาวต่อเนื่องไปจนถึงเช้าวันจันทร์หน้า
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305905%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+กรมอุตุนิยมวิทยาไต้หวันระบุว่า วันพฤหัสบดี ภาคกลาง ภาคใต้ และเมืองไถตง จะมีอุณหภูมิสูงสุดแตะ 28 องศาเซลเซียส ขณะที่ตั้งแต่วันศุกร์เป็นต้นไป มวลอากาศเย็นกำลังแรงจะเคลื่อนตัวลงมา ส่งผลให้พื้นที่ตั้งแต่ภาคกลางขึ้นไปรวมถึงอี๋หลาน อุณหภูมิอาจลดเหลือ 13–15 องศาเซลเซียส วันศุกร์และวันเสาร์ พื้นที่ภูเขาในภาคเหนือ ภาคตะวันออก และหลายพื้นที่ จะมีปริมาณฝนเพิ่มขึ้น ขณะที่ยอดเขาสูงอาจมีหิมะตกในวันเสาร์ โดยอากาศจะเริ่มจากหนาวชื้นก่อนจะเปลี่ยนเป็นหนาวแห้งในวันอาทิตย์ กรุงไทเปอุณหภูมิอาจลดลงต่ำกว่า 10 องศาเซลเซียส ทั้งนี้ ผู้เชี่ยวชาญคาดว่า พื้นราบในซินจู๋และเหมียวลี่ อุณหภูมิอาจลดลงต่ำกว่า 6 องศาเซลเซียส ทำสถิติหนาวที่สุดนับตั้งแต่เข้าสู่ฤดูหนาว
+
+
+---
+### ชายต่างชาติกลืนเฮโรอีน หวังลักลอบผ่านด่านตรวจ
+
+*2026-12-24 17:09｜พรญาณี งามจรัสฤทัย*
+
+ชาวลัตเวีย 2 ราย เสี่ยงตายกลืนเฮโรอีนหวังลักลอบนำเข้าไต้หวัน แลกค่าตอบแทนคนละ 150,000 เหรียญไต้หวัน ตำรวจซุ่มจับกุมขณะทั้งคู่เข้าพักในโรงแรม นอกจากยึดยาเสพติดที่ขับถ่ายออกมาได้แล้ว ยังพบเฮโรอีนซุกอยู่ในซอกที่นอนรวม 263 เม็ด น้ำหนักรวมราว 2 กิโลกรัม ล่าสุดอัยการสั่งฟ้อง 3 ราย รวมผู้สมรู้ร่วมคิดชาวไต้หวันที่ทำหน้าที่นกต่อด้วย
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305904%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+ทันทีที่ผู้ต้องสงสัยออกจากห้องพักในโรงแรม ตำรวจที่ซุ่มเฝ้ารออยู่ก็เข้าปิดล้อมและควบคุมตัวทันที ผู้ต้องสงสัยทั้ง 2 รายเป็นชาวลัตเวีย อาศัยช่วงวันหยุดยาวลักลอบขนยาเสพติดข้ามประเทศโดยซุกซ่อนไว้ในร่างกายด้วยการกลืนแคปซูลเฮโรอีน หวังลักลอบนำยาเสพติดเข้าไต้หวัน
+
+ตำรวจตรวจค้นห้องพัก พบแคปซูลเฮโรอีนจำนวนมากที่ตู้ข้างเตียง ผู้ต้องสงสัยยอมรับว่า ขับถ่ายออกจากร่างกายเมื่อวันก่อน ตำรวจตรวจยึดเฮโรอีนได้ทั้งหมด 263 เม็ด น้ำหนักรวมราว 2 กิโลกรัม ผู้ต้องสงสัยทั้ง 2 ราย รับจ้างลักลอบขนยาเสพติดจากต่างประเทศ แลกกับค่าตอบแทนคนละราว 150,000 เหรียญไต้หวัน โดยใช้โรงแรมเป็นจุดส่งมอบยาเสพติด และอาศัยสถานะชาวต่างชาติเพื่อให้ตำรวจตรวจสอบได้ยากขึ้น
+
+เพื่อแลกกับค่าตอบแทนคนละ 150,000 เหรียญไต้หวัน ผู้ต้องสงสัยยอมเสี่ยงกลืนยาเสพติด แต่หากแคปซูลแตกในทางเดินอาหาร เฮโรอีนความบริสุทธิ์สูงอาจเข้าสู่กระแสเลือดอย่างรวดเร็ว ทำให้เกิดภาวะพิษเฉียบพลันและอาจถึงขั้นเสียชีวิต ล่าสุด อัยการยื่นฟ้องผู้ต้องสงสัยทั้ง 3 รายแล้ว
+
+
+---
+### ก.แรงงานเพิ่มเกณฑ์บังคับเปิดเผยช่วงเงินเดือน หวังกระตุ้นค่าจ้าง
+
+*2026-12-24 17:09｜พรญาณี งามจรัสฤทัย*
+
+ปีหน้าค่าจ้างขั้นต่ำในไต้หวันจะปรับขึ้นเป็น 30,900 เหรียญไต้หวัน ขณะที่เงินเดือนเด็กจบใหม่สูงกว่าค่าจ้างขั้นต่ำเพียงเล็กน้อย ทำให้หลายคนต้องทำงานพาร์ตไทม์เพื่อหารายได้เสริม เมื่อวานนี้ (23 ธ.ค. 69) กระทรวงแรงงานไต้หวันจึงประกาศมาตรการช่วยเหลือเพื่อดันฐานเงินเดือนให้เพิ่มขึ้น อาทิ การขยายเพดานเปิดเผยตัวเลขเงินเดือนในประกาศรับสมัครงานเป็น 50,000 เหรียญไต้หวัน
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305903%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+ตั้งแต่ปี 2027 เป็นต้นไป ค่าจ้างขั้นต่ำของไต้หวันจะปรับขึ้นเป็นเดือนละ 30,900 เหรียญไต้หวัน แต่จากผลสำรวจของเว็บไซต์หางานพบว่า เงินเดือนเริ่มต้นเฉลี่ยของเด็กจบใหม่ในปี 2026 อยู่ที่เพียง 33,602 เหรียญไต้หวัน หลายคนจึงหันมารับงานเสริมเพิ่มอีกหลายงานเพื่อเพิ่มรายได้ให้ตัวเอง
+
+==คุณจาง // พนักงานพาร์ตไทม์== เฉลี่ยแล้วผมเปลี่ยนงานทุก 8 เดือน สาเหตุหลักที่เปลี่ยนงานก็เพราะ อย่างแรกเลย ค่าตอบแทนสูงขึ้น หาเงินได้มากขึ้น
+
+คุณจางวัย 24 ปี ทำงานควบทั้งผู้จัดการอาคาร เทรนเนอร์ และช่างไฟฟ้าประปา หลังเรียนจบเปลี่ยนสายงานมาแล้ว 4 ประเภท มีรายได้เดือนละกว่า 60,000 เหรียญไต้หวัน เมื่อวันที่ 23 ธ.ค. กระทรวงแรงงานได้ออกมาตรการส่งเสริมการขึ้นค่าจ้างหลายประการ อาทิ เตรียมเพิ่มเกณฑ์บังคับเปิดเผยช่วงเงินเดือนเป็น 50,000 เหรียญไต้หวัน ให้สิทธิประโยชน์ทางภาษีแก่ธุรกิจที่ขึ้นค่าจ้าง พร้อมกำหนดแนวทางคุ้มครองสิทธิในการทำงานของแรงงานในช่วงเปลี่ยนผ่านสู่ยุค AI
+
+รัฐบาลเดินหน้าหลายมาตรการเพื่อผลักดันการขึ้นค่าจ้าง นักวิชาการชี้ว่า แม้การปรับขึ้นค่าจ้างขั้นต่ำจะเป็นผลดีต่อกลุ่มผู้มีรายได้น้อย แต่ก็ไม่ควรละเลยแรงงานกลุ่มอื่นที่ไม่ได้รับการปรับขึ้นค่าจ้างตามไปด้วย เพื่อป้องกันไม่ให้เกิดความรู้สึกเสียเปรียบ
+
+==รศ. ซินปิ่งหลง // สถาบันบัณฑิตศึกษาทรัพยากรมนุษย์ มหาวิทยาลัยแห่งชาติจงยาง== การเปิดเผยข้อมูลเงินเดือน ไม่เพียงช่วยให้เงินเดือนของพนักงานใหม่สูงขึ้น แต่สิ่งที่สำคัญกว่านั้นคือพนักงานเดิม ก็อาจได้รับการปรับขึ้นเงินเดือนตามไปด้วย
+
+นักวิชาการชี้ว่า การเปิดเผยข้อมูลค่าจ้างและส่งเสริมให้ธุรกิจขึ้นเงินเดือน จะช่วยให้พนักงานเดิมต่อรองขอขึ้นค่าจ้างได้ แต่ต้องคำนึงถึงข้อตกลงระหว่างนายจ้างกับลูกจ้าง ควบคู่กับการรับมือผลกระทบจาก AI ที่เข้ามาทดแทนแรงงาน เพื่อป้องกันความขัดแย้งและผลกระทบต่อสิทธิในการทำงาน
+
+
+---
+### Suhu kembali turun mulai Jumat, berpotensi capai kategori massa udara dingin beku
+
+*2026-12-24 17:06｜Maidin Hindrawan*
+
+Pemirsa, apa kabar, saya Maidin Hindrawan, membawakan Warta Berita PTS tanggal 24 Desember. Mulai besok, suhu udara di seluruh Taiwan akan turun signifikan. Administrasi Cuaca Pusat (CWA) memperkirakan, gelombang udara dingin kali ini berpotensi mencapai kategori massa udara dingin beku. Suhu minimum di Taipei pada Minggu pagi diperkirakan bisa turun di bawah 10 derajat Celsius, dan cuaca dingin ini diperkirakan akan berlangsung hingga Senin pagi pekan depan.
+
+Menurut Administrasi Cuaca Pusat (CWA), seiring tibanya gelombang udara dingin dari utara, suhu terendah di wilayah tengah ke utara dan Yilan akan turun menjadi 13-15 derajat Celcius. Gelombang udara kali ini akan diawali dengan cuaca dingin dan lembap. Curah hujan diperkirakan meningkat di wilayah utara, timur, serta kawasan pegunungan di berbagai daerah yang bahkan berpeluang hujan salju pada Sabtu. Memasuki Minggu, cuaca berubah menjadi dingin dan kering. Suhu minimum di Taipei bisa turun di bawah 10 derajat, sementara kawasan dataran rendah Hsinchu dan Miaoli berpotensi mencatat 6 derajat ke bawah, suhu terendah sejak memasuki musim dingin tahun ini.
+
+
+---
+### Kebakaran asrama di Tainan mengakibatkan 3 tewas, 6 luka, 5 di antaranya PMA
+
+*2026-12-24 17:05｜Shantina*
+
+Sebuah kebakaran terjadi di asrama pekerja migran di Distrik Xinying, Kota Tainan, kemarin, mengakibatkan 3 meninggal, 6 luka-luka. Diketahui, bangunan milik pribadi ini memiliki 23 kamar, disewakan kepada 34 orang, mayoritas adalah PMA.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305901%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Kebakaran bangunan berdinding seng tiga lantai di Xinying, Tainan, kemarin menewaskan tiga orang dan melukai enam lainnya, termasuk lima pekerja migran. Bangunan berisi 23 kamar sewa seharga NT$4.000 per bulan ini dihuni 34 orang, mayoritas pekerja migran. Meski bersekat papan kalsium silikat tahan api, bangunan ini belum menyelesaikan pemeriksaan keselamatan publik sehingga Pemkot Tainan akan menjatuhkan denda.
+
+==Wang Chien-hsiung // Pelaksana Tugas Kepala Biro Pekerjaan Umum Kota Tainan== Dari hasil inspeksi, bangunan tersebut belum melakukan Pelaporan pemeriksaan keselamatan publik Biro Pekerjaan Umum, berdasarkan UU Bangunan Pasal 91 Akan menjatuhkan denda NT$60.000-300.000 kepada pemilik bangunan Dan memintanya melakukan perbaikan Atau melengkapi prosedur dalam batas waktu yang ditentukan
+
+Dalam enam bulan terakhir, termasuk insiden di Xinying ini, telah terjadi lima kebakaran hunian pekerja migran di Taiwan. Kebakaran di New Taipei pada Agustus menewaskan satu orang, disusul kebakaran asrama perempuan pada September di Kaohsiung, kemudian kebakaran asrama PMA di An’nan, Tainan pada Oktober yang melukai empat orang, serta kebakaran di Taichung 22 Desember yang sempat menjebak tiga pekerja.
+
+==Wang Ying-da // Direktur Serve the People Association Kota Taoyuan== (Peraturan saat ini) mengatur bahwa setiap orang rata-rata dialokasikan Sedikit lebih dari satu ping (untuk tempat tinggal), yang artinya Satu ruangan (termasuk kamar mandi) bisa digunakan puluhan orang Akibatnya, mereka harus antre ketika mau mandi atau buang air Peraturan pemerintah belum memisahkan area kerja dan tinggal Sehingga risiko terjadinya kebakaran semakin tinggi Selain itu, apakah kamarnya harus memiliki ventilasi yang baik Atau jendela juga belum diatur
+
+Organisasi masyarakat menilai regulasi saat ini belum mampu menjamin standar keselamatan hunian pekerja migran, baik dari majikan, agen, maupun sewa pribadi. Celah ini rawan dimanfaatkan sebagian majikan untuk menekan biaya, sementara jumlah pengawas ketenagakerjaan terbatas. Ormas pun mendesak pemerintah memperketat aturan guna melindungi hak dasar pekerja migran.
+
+
+---
+### 4 kapal ikan Taiwan raih penghargaan atas penyelamatan di perairan internasional
+
+*2026-12-24 17:05｜Maidin Hindrawan*
+
+Kapal penangkap ikan Taiwan beroperasi di tiga samudra dunia. Andaikata terjadi kecelakaan darurat di tengah laut, sistem penyelamatan pemerintah tidak selalu dapat memberikan bantuan dengan cepat, maka pertolongan dari kapal-kapal di sekitar lokasi menjadi sangat penting. Tahun ini, ada empat kapal penangkap ikan laut lepas Taiwan menerima panggilan darurat dan turut melakukan penyelamatan terhadap kapal lain di perairan internasional. Ditjen Perikanan tanggal 23 Desember memberikan piagam penghargaan kepada kapal-kapal tersebut sebagai bentuk apresiasi.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305900%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Kapal penangkap ikan laut lepas berbendera Taiwan "Wen Hung Dar" dari Pingtung sedang beroperasi di perairan internasional di Samudra Hindia pada 23 September saat menemukan kapal ikan Indonesia "KM Real Anson" di depannya terbakar. Tanpa ragu, awak kapal segera meninggalkan hasil tangkapan dan beraksi untuk menyelamatkan 36 awak kapal Indonesia yang berdesakan di dalam sekoci. Dalam prosesnya, nilai kerugian akibat jaring ikan yang harus dipotong, bahan bakar yang digunakan, serta waktu kerja awak kapal diperkirakan mencapai ratusan ribu dolar Taiwan, namun pemilik kapal menegaskan bahwa nyawa manusia tidak ternilai harganya. Sepanjang tahun ini, ada empat kapal penangkap ikan laut lepas Taiwan yang mengubah jalur pelayaran untuk membantu operasi penyelamatan setelah menerima laporan atau menemukan langsung kecelakaan kapal di perairan internasional. Sebagai bentuk apresiasi, Ditjen Perikanan pada 23 Desember memberikan piagam penghargaan kepada kapal-kapal yang berjasa dalam misi penyelamatan, juga menegaskan komitmen untuk menerapkan sistem penghargaan dan subsidi bagi kapal-kapal yang terlibat dalam operasi penyelamatan di laut.
+
+
+---
+### Selundupkan narkoba lewat tubuh, pria asing telan kapsul heroin
+
+*2026-12-24 17:05｜Shantina*
+
+Dua pria berkewarganegaraan Latvia berusaha menyelundupkan narkoba ke Taiwan dengan menggunakan modus penyelundupan melalui tubuh manusia, yakni menelan kapsul berisi heroin. Polisi melakukan penyergapan saat keduanya menginap di sebuah hotel, selain menemukan narkoba yang telah dikeluarkan dari tubuh, juga menyita heroin dalam jumlah besar di sela lapisan kasur.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305899%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+==Polisi vs. Tersangka== Tunggu! Jangan bergerak!
+
+Baru keluar kamar hotel, dua tersangka asal Latvia langsung dikepung polisi yang mengintai. Keduanya memanfaatkan libur panjang sebagai "body packer" atau kurir narkoba dengan menelan kapsul heroin agar lolos dari pemeriksaan masuk ke Taiwan.
+
+==Polisi vs. Tersangka== (Oh, sudah keluar. Tunggu, tunggu!) (Ini apa?) Ini kami keluarkan kemarin
+
+Polisi menggeledah kamar hotel dan menyita 263 kapsul heroin golongan satu seberat 2 kilogram di meja samping tempat tidur, yang diakui tersangka telah dikeluarkan dari tubuh sehari sebelumnya. Demi imbalan NT$150.000 per orang, mereka menelan heroin berkadar tinggi itu di luar negeri guna mengelabui sinar-X bagasi dan anjing pelacak bandara. Rencananya kapsul ini akan diserahkan kepada penerima setelah dikeluarkan. Status warga negara asing turut dimanfaatkan untuk mempersulit penindakan polisi.
+
+Tergiur imbalan NT$150.000 per orang, tersangka nekat menelan narkoba. Padahal, jika kapsul pecah di pencernaan, heroin berkadar tinggi bisa memicu keracunan akut hingga mengancam nyawa. Kini, tersangka telah resmi dituntut oleh jaksa penuntut umum.
+
+
+---
+### Dorong kenaikan gaji, MOL naikkan ambang batas transparansi informasi gaji
+
+*2026-12-24 17:04｜Shantina*
+
+Upah bulanan minimum Taiwan akan dinaikkan menjadi NT$30.900 mulai tahun depan, sementara gaji awal pendatang baru hanya sedikit lebih tinggi darinya. Untuk mendorong kenaikan upah, Kementerian Ketenagakerjaan (MOL) meluncurkan sejumlah langkah pendukung, termasuk meningkatkan ambang batas transparansi informasi gaji menjadi NT$50.000.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305898%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
+
+Upah minimum Taiwan naik menjadi NT$30.900 per bulan pada 2027, sementara survei mencatat rata-rata gaji awal lulusan baru tahun 2026 hanya NT$33.602. Banyak warga pun memilih menjalani beberapa pekerjaan sampingan untuk menambah gaji buat diri sendiri.
+
+==Bapak Chang // Pekerja paruh waktu== Rata-rata delapan bulan (ganti pekerjaan) Alasan utama ganti pekerjaan Yang pertama adalah gaji yang semakin tinggi
+
+Bapak Chang, 24 tahun, telah ganti empat pekerjaan sejak tamat sekolah, kini bekerja rangkap sebagai pengelola apartemen, pelatih olahraga, serta teknisi listrik dan air dengan penghasilan di atas NT$60.000 per bulan. Pada 23 Desember, Kementerian Ketenagakerjaan (MOL) meluncurkan sejumlah kebijakan peningkatan gaji, termasuk menaikkan batas wajib mencantumkan gaji lowongan menjadi NT$50.000, memberi intensif pajak, dan menyusun pedoman perlindungan pekerja terkait AI.
+
+Akademisi menilai kenaikan upah minimum akan membantu pekerja berpenghasilan rendah. Namun, pemerintah juga perlu memerhatikan pekerja yang gajinya stagnan agar tidak memicu rasa ketidakadilan.
+
+==Hsin Ping-lung // Dosen Tamu Institut Manajemen SDM, National Central University== Transparansi informasi gaji Tidak hanya berdampak pada kenaikan gaji karyawan baru Yang lebih penting lagi adalah karyawan lama Gaji mereka juga berpeluang ikut naik
+
+Transparansi gaji dinilai membantu karyawan senior menuntut kenaikan upah. Namun, pemerintah harus menjaga keseimbangan pengusaha-pekerja dan mengantisipasi dampak AI agar tidak memicu konflik industrial.
+
+
+---
+### 號稱能讓失明者重見光明 「盲視」裝置等待FDA核准人體植入
+
+*2026-12-24 16:22｜更新：2026-12-24 16:22｜吳思嬋*
+
+全球富豪馬斯克昨（23）日宣布，旗下神經科技公司Neuralink的裝置「盲視」，號稱能幫助完全失明者恢復視力，目前已經準備好進行首次人體植入，正在等待美國食品暨藥物管理局（FDA）核准。馬斯克並提到，該裝置已經在猴子身上成功運作長達5年。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305896%2Fconversions%2FLmuUR1EjqPzePalWEZbVgppT1RYdfGme5KILimyR-cover_lg.webp&q=75"></div><p align="center"><em>馬斯克宣布，旗下Neuralink公司研發的「盲視」裝置，已準備好進行首次人體植入，正在等待FDA核准。（圖／法新社資料照）</em></p>
+
+全球富豪馬斯克在23日於個人社群媒體宣布，旗下神經科技公司Neuralink研發出的「盲視」（Blindsight）裝置，已準備好進行首次人體植入，正等待美國食品暨藥物管理局（FDA）批准。馬斯克並宣稱，該裝置能幫助完全失明的人恢復視力，且先前已在猴子身上成功運作5年。
+
+Neuralink Blindsight is ready for the first human implant, just awaiting FDA approval. It is capable of restoring sight to people who are completely blind and has already been working for 5 years in monkeys.
+
+根據Neuralink官網介紹，該公司 主要研發可以植入腦部的各項裝置 ，而「盲視」的技術是先用攝影機捕捉周圍環境影像，再透過特殊的植入式裝置，繞過自然眼腦通路，將影像無線傳輸至大腦中負責視覺功能的區域，刺激其產生視覺感知。
+
+2024年時，「盲視」獲得FDA突破性醫療器材標章認定 ，該標章是授予用於特定治療或診斷危及生命疾病的醫療器材，目的是加速研發中醫材的開發與審查流程。馬斯克當時曾為此發文表示， 「盲視」可以讓視神經毀損的失明者重見光明 ，而且如果視覺皮層完好無損，甚至能讓先天失明者第一次看到東西。
+
+馬斯克解釋，「盲視」裝置最初產生的視覺影像解析度會較低，大概相當於雅達利（Atari）遊戲主機的畫面；但長遠來看，該裝置擁有可能超越自然視覺的潛力，甚至能像《星際爭霸戰》（Star Trek）的角色喬迪（Geordi La Forge）一樣，能看到肉眼看不見的紅外線、紫外線甚至雷達波段。
+
+
+---
 ### 特斯拉無人車首度交車私人買家 車內無方向盤、剎車踏板設計
 
 *2026-12-24 12:54｜更新：2026-12-24 15:52｜許庭瑋*
@@ -186,23 +450,27 @@ First Cybercab delivery to an external customer
 ---
 ### 教召明年改為每年1召 國防部提補貼高鐵等5補償措施
 
-*2026-12-24 13:47｜更新：2026-12-24 14:15｜孟昭權*
+*2026-12-24 13:47｜更新：2026-12-24 17:55｜孟昭權*
 
-共軍連續兩天在台海周邊發動「聯合戰備警巡」，國防部長顧立雄回應，中國對台軍事恫嚇沒有看到任何放鬆跡象。另外，國軍教召明（2027）年調整為「1年1次、每次14天」，國防部研擬5項補償措施，顧立雄強調，教召可領戰鬥部隊加給已送行政院審議，交通費包含高鐵採實報實銷，力拚明年元旦上路。
+國軍教召明（2027）年調整為「1年1次、每次14天」，國防部研擬5項補償措施，國防部長顧立雄強調，教召可領戰鬥部隊加給已送行政院審議，交通費包含高鐵採實報實銷，力拚明年元旦上路。同時中方再宣稱，在台灣東部海域，啟動第2度「海上交通專項執法」，海巡署調派3艘巡防艇併航監控外，也強調中國在我國海域沒有主權權利，呼籲周邊船舶、遇到中船無線電呼叫，都不必理會。
 
-國軍教召明年開始調整為「1年1次、每次14天」，為了降低對個人跟企業的影響，國防部研擬5項補償措施，包含教召期間可領戰鬥部隊加給、提高洗滌費為300元、交通費實報實銷並包含高鐵等，以及符合條件的自營業者、養育未滿2歲子女者可以免除召集。
+國軍教召明年開始調整為「1年1次、每次14天」，不過新制引發擾民爭議，國防部研擬5項補償措施，包含教召期間可領戰鬥部隊加給、提高洗滌費為300元、交通費實報實銷並包含高鐵，以及符合條件的自營業者、養育未滿兩歲子女者或家庭照顧需求者，可以申請免除召集；但朝野立委仍緊盯選員公平性和重複召集問題。
 
-國防部長顧立雄表示，「可以支領戰鬥部隊加給的部分，這個我們已經送行政院審議中，待行政院審議下來就可以實施。有關交通費的部分，會盡快在2027年是不是就能夠上路。」
+民進黨立委羅美玲指出，「不能上去查詢，一查詢馬上就中獎了。」
 
-顧立雄表示，不同職業型態的工作補貼、育兒以及長輩長期照顧等補助措施，涉及修改《後備軍人召集優待條例》相關規定，會盡快提出研議版本，提送行政院後還要經過立法院審議，暫無確切時程。
+顧立雄回應，「次一年的所有的教召，它的一個流路，都已經事先公告，所以並不是說查了才會中。」
 
-國軍強化後備軍人訓練，不過共軍卻加大軍事施壓，22日、23日罕見連續兩天在台海周邊發動「聯合戰備警巡」。
+國民黨立委牛煦庭詢問，「推出的這個1萬塊獎勵之後，就有多少勇士願意再一次志願教召，這個國防部有沒有預估的數字啊。」
+
+顧立雄則回答，「目前的人數是並沒有很多，大概5百多個人。」
+
+國軍強化訓練的同時，中國交通運輸部再宣稱，在台灣東部海域啟動第2度「海上交通專項執法」，派出海警與公務船侵擾，海巡署調派3艘巡防艇併航監控外，也強調中國在我國海域沒有主權權利，呼籲周邊船舶，遇到中船無線電呼叫，都不必理會；共軍也罕見在22、23日連兩天發動聯合戰備警巡。
 
 顧立雄指出，「中國對我們灰色地帶的侵擾、襲擾，以及軍事恫嚇一直都存在，而且沒有看到有任何放鬆的跡象。」
 
 國防院中共政軍所副研究員舒孝煌分析，「在22號它是有殲-10、殲-16，然後有運9電偵機，表示它可能有電子偵察或電子支援在旁邊協調，可能未來它也許會搭配例如說遼寧號或者福建號航空母艦等等，對我們東部的空域施壓。」
 
-面對共軍威脅，台灣首艘國造潛艦海鯤號持續有進度，24日進行第27次海測、第21次潛航測試，不過台船先前表態，海鯤號還沒進入深水潛航階段，今年交艦恐怕落空。台灣安全發展協會理事長紀東昀分析，如果進度順利，明年初交艦的可能性將大幅提高。
+面對共軍威脅，台灣首艘國造潛艦海鯤號持續有進度，24日進行第27次海測、第21次潛航測試，不過台船先前表態，海鯤號還沒進入深水潛航階段，今年交艦恐怕落空。
 
 
 ---
@@ -691,351 +959,3 @@ Những toa tàu mới tinh được cẩu lên đường ray, lần lượt l�
 這波冷空氣先濕冷、後乾冷，週五、週六北部、東半部及各地山區降雨增加，週六全台海拔3000公尺以上，以及北部、東北部海拔2000公尺以上高山，都有機會降雪。
 
 而週日轉為乾冷，不僅台北低溫恐跌破10℃，氣象專家更預估，受輻射冷卻影響，新竹、苗栗平地低溫，甚至可能跌破6℃，挑戰入冬新低。
-
-
----
-### 黃國昌提北市議長藍正白副 陳炳甫曝藍營多數議員反對
-
-*2026-12-23 19:39｜更新：2026-12-23 20:30｜張國樑*
-
-九合一選舉過後，藍白該怎麼延續合作，外界持續關注。民眾黨主席黃國昌再度抨擊國民黨主席鄭麗文，鄭麗文今（23）日則是到新竹市，同框連任成功的市長高虹安，並喊話敗選不要互相指責、情緒發言。另外北市正副議長選舉，台北市長蔣萬安昨日出面協調「藍白配」，不過國民黨多數議員仍反對禮讓副議長給民眾黨。
-
-國民黨主席鄭麗文選後，持續聽取第一線想法，23日來到新竹市，合體成功連任的新竹市長高虹安，鄭麗文強調在新竹市展現高度團結，但也喊話敗選的地方，不要互相指責。
-
-國民黨主席鄭麗文指出，「也沒有因為市長並非國民黨的候選人，所以我們就只自顧自的，敗選也不可以就開始互相指責、情緒發言。」
-
-民眾黨主席黃國昌質疑，「只有派他們的發言人出來，嗆我少說兩句，說話算話，這件事很重要，你如果說話不算話的話，我們浪費那麼多時間在談，有什麼意義？」
-
-然而民眾黨主席黃國昌再度把砲口對準鄭麗文，讓國民黨文傳會主委陳以信再喊話，對藍白合作，秉持誠意跟善意。同時台北市議會正副議長選舉，藍白溝通也有變數，黃國昌重申「藍正白副」的底線，不然會自行推出正副議長候選人，因為前一天蔣萬安找國民黨議長人選陳炳甫跟民眾黨副議長人選張志豪會面，仍難以整合。
-
-台北市長蔣萬安指出，「我們都一直持續努力在溝通跟協調，我們希望有圓滿的結果。」
-
-國民黨台北市議員陳炳甫表示，「22個反對，但是有3個是支持的、贊成的，然後有2個是不表意見。」
-
-民眾黨台北市議員張志豪指出，「我們當然希望這種善意能夠繼續的堆疊，但如果說真的是沒有辦法的話，我們應該還是會不排除，我們還是要提出我們自己的議長或副議長的人選。」
-
-不過在新北市，準市長李四川先前才延攬民眾黨周榆修擔任副市長，展現聯合治理的默契，而即將卸任雲林縣長的張麗善，也確定轉任新北市副市長。
-
-準新北市副市長張麗善表示，「發揮我們的專業跟經驗，我一定全力以赴，最重要其實就是擴大來服務我們雲林旅外同鄉。」
-
-張麗善透露，雲林旅居新北市的人口超過80萬，比雲林縣本身還多，才會點頭北上就任，到新北也能接觸不同市政環境，未來會把經驗帶回雲林。
-
-
----
-### 最低工資明年將調升至30900元 勞動部擬提高薪資揭露門檻
-
-*2026-12-23 20:28｜更新：2026-12-23 20:55｜吳嘉堡*
-
-最低工資明（2027）年將調升至3萬900元，但今年社會新鮮人平均起薪也只有3萬3602元，不少人選擇斜槓兼職增加收入。為了讓全民加薪有感，勞動部今（23）日推出2027年「加薪組合拳」，包括提高薪資揭露門檻等政策，希望帶動整體薪資成長。不過學者提醒，除了照顧低薪族群，也要避免資深員工薪資停滯，並兼顧AI轉型下的勞工工作權。
-
-最低工資2027年將正式調升到每個月3萬900元，不過根據人力銀行調查，2026年的新鮮人第一份全職工作平均月薪，卻也只有3萬3602元。許多新鮮人不滿意薪資，乾脆斜槓，用多份兼職工作設法幫自己加薪。
-
-兼職工作者張先生指出，「平均都是8個月換工作，會換的原因主要也是，第1個薪資其實越來越高，賺越來越多。」
-
-24歲的張先生就身兼大樓總幹事、運動教練，甚至做水電工作，高職畢業後就轉換過4個不同的跑道，月收入突破6萬元。
-
-為了拉抬薪資，勞動部23日宣布多項政策，除了調升最低薪資，還研擬將薪資揭露門檻提高至5萬元以上，另外有增加企業加薪誘因，未來企業可透過加薪抵稅、提高信保額度。也提出保障指引，確保在AI數位轉型過程中，保障勞工的工作權，並同時為技能加值。
-
-勞動部長洪申翰表示，「最低工資，它其實在整體的薪資政策裡面，它扮演的角色，就像我之前說的，它比較像是一個托底這樣子的角色，可是現在大家也越來越關注，尤其是到包括薪資中位數，能不能夠再更多的提升跟成長。」
-
-政府加薪政策多管齊下，學者坦言，調升最低工資確實能有效幫助所得較低的族群；但也要注意原本比最低工資高的族群，因為薪水沒有跟著調升，而有相對剝奪感。
-
-中央大學人力資源管理研究所兼任副教授辛炳隆指出，「3萬900元到5萬元的這群人，你就可以透過薪資揭露的這個方式來解決他的低薪問題，所以就適用對象來講，它是一個互補的，做薪資的揭露，不但對新進員工他的薪資有加薪的效果，更重要的是原來的員工，因此他的薪資也可能水漲船高。」
-
-學者表示，薪資範圍與資訊透明化，再搭配上鼓勵企業調薪，有助於讓相對資深的員工，在了解新進員工薪資逐漸升高後，進而為自己爭取加薪。只是在勞資協議，以及勞工與AI的相互替補上，還是要取得平衡點，避免勞資的衝突，或者衝擊勞工工作權。
-
-
----
-### 墨西哥擬將對美順差轉嫁台灣 經部：未必符美原產地認定標準
-
-*2026-12-23 20:33｜更新：2026-12-24 11:49｜許家瑞*
-
-台美301關稅談判有新進展，國發會主委葉俊顯今（23）日證實，雙方已完成談判，就等美方明（2027）年1月20日舉行公聽會。不過，彭博社報導，墨西哥政府已與台灣官員及多家電子大廠展開會談，希望改變晶片及零組件的報關方式，將部分對美貿易順差轉移到台灣。經濟部表示，墨方做法未必符合美國原產地認定標準，學者也認為提案難以成功，但一旦成真，恐加重台灣對美貿易談判壓力。
-
-2018年美中貿易戰開打，不少台廠為了避開美國對中國加徵的高額關稅，陸續轉往鄰近美國的墨西哥設廠，如今卻面臨新的挑戰。彭博社報導，墨西哥政府已與台灣官員及多家電子製造商舉行會談，希望改變晶片及零組件的報關方式，將部分對美貿易順差轉移到台灣。
-
-雲報政經產業研究院副社長柴煥欣表示，「以所謂的零組件，然後進口到墨西哥去，然後在墨西哥組裝完，變成了一個人工智慧伺服器之後，再透過港口或者是部分陸運，然後移到所謂的美國境內。所以這個部分的話，就是整機組，然後其實是價格最高的成品。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305807%2Fconversions%2F01MAHE8WGN7F14G6YZX3VS5PH1-webp.webp&q=75"></div>
-
-統計2026年1月至10月，墨西哥對美國貿易順差達2144億美元，位居全球第2，台灣以1980億美元緊追其後。墨西哥打算如何轉移順差？專家以AI伺服器為例，假設整機價值90%來自台灣輸入的零組件，墨西哥的組裝加工費僅占10%，但依現行方式，整機貨值都計入墨西哥對美出口額。墨方希望將零組件價值改列為台灣對美出口額。
-
-學者分析，墨西哥急著降低對美貿易順差，背後也有《美墨加貿易協定》的談判壓力。
-
-中經院區域發展研究中心研究員兼主任劉大年指出，「因為美國跟墨西哥、加拿大有個叫做《美墨加貿易協定》，每年要談怎麼樣加強在美國地區的附加價值，也要降低貿易失衡。將來如果說墨西哥真的成功之後呢，假設說，這基本上這應該不會成功；成功之後，那基本上我們對美國的貿易順差可能會變高一點，美國也許就會說，那你變高一點，我們台灣有什麼改善，或是一些調整的方案。」
-
-經濟部表示，墨方提出的做法未必符合美國原產地認定標準，仍應以美方官方資訊為準。至於被點名的台廠，緯穎表示，目前營運正常。
-
-國發會主委葉俊顯23日透露，台美301關稅談判已完成，就等美方明年1月20日舉行公聽會。但在關稅尚未正式定案前，墨方提案若成真，將進一步擴大台灣對美貿易順差，恐讓台灣面臨新一輪貿易談判壓力。
-
-
----
-### 星艦與助推器首度皆成功回收 SpaceX創新紀錄
-
-*2026-12-23 19:39｜更新：2026-12-23 21:10｜沈祿珮*
-
-美國SpaceX公司的星艦火箭，在前一日完成推進器回收後，又在台灣時間今（23）日凌晨3時許順利完成太空船回收任務，創下人類首次完整回收軌道火箭的新紀錄。火箭回收再利用可望大幅降低太空發射成本，也是億萬富豪馬斯克實現火星殖民夢想的關鍵。
-
-星艦現場轉播人員表示，「就是這一刻，夢寐以求的目標。發射塔成功接住星艦了。」
-
-工作人員興奮地高舉雙手、鼓掌歡呼。美國太空探索科技公司22日寫下歷史，首度在同一次飛行任務中，完成軌道級運載火箭的全箭回收。高達17層樓的星艦太空船重新進入地球大氣層後，在半空中翻轉船身，調整為直立姿態，靠著引擎推力緩緩下降，精準落入發射塔的巨型機械手臂之間。
-
-全球推力最強的星艦火箭21日從美國德州升空，展開第16次試飛。升空幾分鐘後，第一節超重型助推器就成功返回發射塔。第二節星艦太空船則將24枚星鏈衛星送入軌道，在22小時內繞行地球14圈後，隔日順利返回發射基地。
-
-創辦人馬斯克在社群平台X發文，盛讚整個團隊是「史上最棒的火箭工程師」，並表示星艦太空船和助推器狀況良好，未來將再次升空。
-
-另一方面，星際基地距離墨西哥邊境僅約4.5公里。鄰近的墨西哥巴格達海灘，有漁民抱怨，火箭發射時傳出的爆炸聲嚇跑魚群，過去3、4年來，即使到了捕魚旺季，漁獲也相當有限。
-
-墨西哥漁民卡里歐指出，「如果他們把星艦撤掉，不再發射那些東西就好多了。這對我們一點好處也沒有，反而嚴重影響我們的工作。」
-
-墨西哥環保當局指出，上個月星艦試飛後，部分火箭殘骸漂上巴格達海灘，當局已清理約6公斤殘骸，並持續監測火箭發射及爆炸可能造成的環境影響。
-
-自2023年以來，星艦16次試飛全都從德州星際基地升空，下一次試飛則可能移師佛羅里達州。當地的甘迺迪太空中心已於12月中旬接收首枚星艦超重型助推器，太空探索科技公司力拚明（2027）年1月底前發射。為了提高發射頻率，該公司也正在路易斯安那州興建星艦發射及回收基地。
-
-馬斯克曾表示，希望在2027年上半年達到每週發射一次的目標。
-
-
----
-### 好萊塢巨星克林伊斯威特逝世 自導自演《殺無赦》奪奧斯卡獎
-
-*2026-12-23 21:01｜更新：2026-12-23 21:09｜張淑芬*
-
-好萊塢傳奇影星克林伊斯威特，22日在加州卡梅爾家中辭世，享壽96歲。他從義大利式西部片《荒野大鏢客》崛起，以孤傲硬漢形象風靡全球，隨後轉型為導演，發展出內斂深刻的電影作者風格。從《殺無赦》、《神秘河流》、《美國狙擊手》，到展現細膩情感的《麥迪遜之橋》，無論執導或演出，直到90多歲高齡仍持續挑戰不同題材。除了電影，他也深諳爵士樂，兼具作曲與鋼琴演奏才華，留下跨越影壇與音樂的藝術遺產。
-
-1992年克林伊斯威特自導自演《殺無赦》，透過昔日殺手重返江湖的故事，反思傳統西部片的善惡界線，為他拿下首座金像獎最佳導演獎，以及最佳影片等4項大獎。
-
-克林伊斯威特表示，「我一直認為當年讀到這劇本《殺無赦》，大概是25年前，我就覺得這會是我最後一部西部片，而它確實成了我的最後一部西部片。」
-
-克林伊斯威特在1960年代的《荒野大鏢客》，塑造出美國西部片經典的孤獨硬漢形象。1971年的《緊急追捕令》，他飾演的哈利警探同樣冷峻強硬，其中這句經典台詞更是深入人心。
-
-《緊急追捕令》電影片段中，角色說，「你今日運氣好不好，小子。」
-
-當外界將他定型為西部牛仔硬漢，克林伊斯威特卻出人意料地執導演出愛情片，和梅莉史翠普搭檔的《麥迪遜之橋》，擦出中年愛的火花，透過婚姻外的禁忌戀情，刻畫愛情與人生抉擇。
-
-《麥迪遜之橋》電影片段提到，「我幫你摘了一些花。」
-
-進入21世紀，克林伊斯威特迎來導演生涯的另一個高峰。《神秘河流》為西恩潘和提姆羅賓斯分別拿下奧斯卡最佳男主角、男配角獎；《登峰造擊》更一舉拿下最佳影片、最佳導演等4項奧斯卡大獎。之後，他將創作視野延伸至戰爭題材，《美國狙擊手》刻畫戰爭對軍人及家庭造成的衝擊；《硫磺島的英雄們》與《來自硫磺島的信》，則分別從美日雙方視角呈現硫磺島戰役。
-
-克林伊斯威特指出，「優秀的演員，你都能看出其中的差別，無論使用什麼語言。」
-
-音樂也是克林伊斯威特在電影事業之外，始終不曾放下的熱情。年輕時曾在酒吧演奏鋼琴的克林伊斯威特熱愛爵士樂，還自嘲轉行當演員，反而斷送音樂夢想。他多次為電影創作配樂，將對音樂的熱愛融入作品。即使年過九旬，仍不斷探索新的題材與創作形式。
-
-克林伊斯威特補充，「我認為人一直都在學習，事實上這也是為什麼到了我這個年紀，我還在繼續拍電影，因為這件事對我來說依然很有趣。」
-
-從銀幕硬漢到奧斯卡名導，甚至投入公共事務，克林伊斯威特96年的人生，最終在他曾擔任鎮長的加州卡梅爾落幕。終其一生挑戰不同領域，創造無數經典作品，也為好萊塢寫下不凡篇章。
-
-
----
-### 外媒：黎智英急性肝衰竭送醫 港府稱不透露個資狀況
-
-*2026-12-23 19:39｜更新：2026-12-23 21:10｜葉霈萱*
-
-英國金融時報、法新社與多家港媒報導，被控觸犯《香港國安法》、在今（2026）年2月遭判處20年刑期的壹傳媒集團創辦人黎智英，本週一（21日）傳出因急性肝衰竭被送醫治療。對於傳聞，香港政府只表示，不能透露個別受刑人資訊，尚未對外證實此事。
-
-不過現年79歲的黎智英送醫消息傳出後，大批媒體拍到醫院急診室外停放著香港懲教署的警備車及數輛警車，甚至還有搭載港警機動部隊的「戰術巴士」。
-
-對此，英國外交部發言人指出，持續呼籲「立即釋放」具有英國公民身分的黎智英；美國國務院也強調，美方敦促當局准許黎智英人道假釋。其實美國總統川普先前透露，他曾要求習近平釋放黎智英，但習近平回應「不太可能實現」。
-
-
----
-### 居家醫療申請長照擬試辦新制 改由居家醫師直接開立意見書
-
-*2026-12-23 20:38｜更新：2026-12-23 20:53｜郭俊麟*
-
-目前全台約有8萬人接受健保居家醫療服務，但如果要申請長照，必須另外安排醫師到家訪視、開立意見書。衛福部長石崇良今（23）日表示，明（2027）年第一季將試辦新制，改由原本照護病人的居家醫師直接開立意見書，再由照管專員評估、核定，減少重複評估，讓民眾更快獲得長照服務、減少空窗期。
-
-居家醫療團隊醫師前往個案家中，進行定期診察和開藥。根據衛福部統計，像這樣的居家整合醫療，目前全台共收案8萬人。為了加速居家醫療和長照服務銜接，衛福部將從明年第一季試辦，整合居家醫療和長照服務。
-
-台北市民表示，「不方便吧，那我是聽你的還是聽他的？兩個醫生的講法、診斷得不一樣，那我不知道要聽哪一個。」
-
-台北市民指出，「因為家裡有人要照顧，又要應付外面的人來，其實是一個負擔。」
-
-過去，居家醫療個案如果要申請長照服務，得透過照顧管理專員另外派案，請長照特約醫師到家訪視後，開立長照醫師意見書。明年第一季試辦，將改為由居家醫療個案的健保居家醫療團隊醫師到宅訪視後，就能直接開立長照醫師意見書。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305810%2Fconversions%2F01MAHEJ2W7YVMWNM37SZMKNC63-webp.webp&q=75"></div>
-
-台灣在宅醫療學會理事長陳英詔認為，「這一群從事居家醫療醫師，是最知道在家現場的醫療狀況，甚至他的長照的資源。由這個來開是合理的，就不會拆成2個醫師。」
-
-老人福利推動聯盟秘書長張淑卿說明，「減少民眾的困擾，降低這些行政的繁複，一般的需求的家庭可以更快速，來縮短取得長照支援的時間。」
-
-衛福部長石崇良指出，過去居家醫療與長照分屬2套制度，透過整合，可降低民眾等待長照服務的時間。
-
-衛福部長石崇良解釋，「居家醫療的家庭醫師不見得是做這個，我們說的醫師意見書的這個評估醫師，所以就會有兩邊的不一致，或者是時間上就要來來回回比較久。」
-
-民間團體認為，台灣邁入超高齡社會，65歲以上長者大幅增加，長照需求也在擴大，透過簡化申請流程，就能為申請者減少一層障礙。衛福部表示，明年第一季試辦同時，將同步傾聽各界意見，精進整合制度。
-
-
----
-### 63歲男太平山拍照失足墜谷 獲救已無生命徵象
-
-*2026-12-23 20:41｜更新：2026-12-23 20:53｜沈志明*
-
-宜蘭知名景點太平山國家森林遊樂區「見晴懷古步道」，23日下午發生跌落山谷意外。63歲呂姓男子不慎踩空跌落山谷，深度約150公尺，警消獲報後立即上山救援，下午4時5分接觸到男子時，已無生命徵象。
-
-警消攜帶軟式擔架與繩索，設法將人救出，但現場緊鄰陡峭山坡，地面也有不少碎石，加上林木等植物密布、地形險峻，大增救援難度。
-
-這起意外是和呂姓男子一起登山健行的家人通報，呂男妻子表示，先生進入步道約700公尺處，拍照時不慎踩空才跌落山谷。
-
-
----
-### 10縣市已執行9成裸露垃圾覆土 南投仍有10萬8千噸待處理
-
-*2026-12-23 20:47｜更新：2026-12-23 20:53｜邱福財*
-
-環團曾把國內垃圾山形容成「台灣新百岳」，為此環境部加強處理裸露垃圾，先暫時以覆土與覆網等工作改善，預計今（2026）年底完成。目前除了雲林和南投，其他有堆置垃圾的縣市已執行90%以上，不過後續要如何徹底改善垃圾堆置問題，目前尚無時間表。
-
-垃圾山竄出濃煙持續悶燒，2023年7月中，新竹新豐垃圾掩埋場自燃，污染周遭居民。
-
-而在今年底，這處掩埋場已經完成覆土，垃圾不再裸露。即將卸任的縣長楊文科表示，樂見10至20年的問題獲得改善。
-
-新竹縣長楊文科表示，「單一打包把它覆蓋，等到我們焚化爐好了以後，我們才一一地來解決這個堆置的問題。」
-
-今年年初新竹縣新的焚化爐正式營運，未來可望陸續消化這些暫時覆土的垃圾，解決堆置問題。
-
-而2年前，垃圾堆置被環團譏諷為「台灣新百岳」，當時才剛上任不久的環境部長彭啓明宣示，今年底前要解決裸露問題，目前包括台中、台南市與新竹縣已完成進度。
-
-環境部長彭啓明指出，「我們的垃圾去化，還是要靠焚化爐做最終的處理，這個量能當時還沒起來，但是我們要答應給民眾一個更好的一個環境。」
-
-發生過好幾次掩埋垃圾自燃的台南市，也如期完成覆土作業，但也深知工作還沒結束。
-
-台南市環保局長許仁澤說明，「覆土避免短時間再發生火災，但長期來講，這個還是要處理。我們應該還是要把它篩分之後，還是要把它處理掉，這才是一塊乾淨可活化的土地。」
-
-根據環境部統計，10個有裸露垃圾堆置的縣市，幾乎都已執行90%以上，剩下雲林縣與南投縣仍有裸露垃圾，南投縣甚至還有10萬8000噸。環境部表示，全力協助應可達標。
-
-環境部環管署代理署長林健三解釋，「覆網是比較快的動作啦，如果單純以覆網來講的話，只要能夠完成這個發包程序，加速進行的話應該可以完工啦。」
-
-不讓垃圾裸露不代表垃圾自動消失，未來仍要送進焚化爐或用其他方式處理。下一步要花多久時間？環境部未給答案，只說會繼續與地方溝通，部長彭啓明則坦言，要讓垃圾大幅度、快速消失，得仰賴源頭減量。
-
-
----
-### 2026年度運動精英獎揭曉 林郁婷亞運摘金奪最佳女運動員
-
-*2026-12-23 19:39｜更新：2026-12-24 10:33｜沈志明*
-
-2026年運動精英獎今（23）日頒獎，今年最大贏家是田徑代表隊。亞運跳高金牌傅兆玄拿下最佳男運動員；亞運男子4x100接力銀牌隊伍，和亞運軟網金牌余凱文、黃詩媛並列最佳團隊；亞運田徑教練孫念祖拿下最佳教練。最佳新秀運動員是亞運滑板銀牌林逸凡，最佳運動精神獎是亞運拳擊銀牌陳念琴，最佳女運動員則是走出低谷、勇奪亞運金牌的拳擊好手林郁婷。
-
-第3度獲得運動精英獎最佳女運動員，林郁婷看似平靜，但她坦言，走進典禮舉行的圓山大飯店時，腳有點抖，感覺很複雜，因為從回歸國際賽場到拿下亞運金牌，這198日看似順利，其實充滿痛苦與自我懷疑。
-
-林郁婷表示，「充滿挑戰、痛苦，然後又很未知，自己真的是不知道，自己到底是怎麼樣挺過來的。還好有我的教練，有我的團隊，就希望第4次獲獎的時候，是可以在2028了。」
-
-林郁婷喊話，期盼2028年洛杉磯奧運再有佳績，到時能第4度獲獎。而林郁婷拳擊隊的隊友、亞運銀牌陳念琴，則是拿下最佳運動精神獎。
-
-陳念琴說明，「我很喜歡這個獎項，因為我覺得最佳精神展現給大家的，是一個運動員在場上的努力。」
-
-今年最大贏家是亞運田徑隊，跳高好手傅兆玄首次入圍就奪下最佳男運動員，加上男子4x100接力銀牌抱走最佳運動團隊、總教練孫念祖獲得最佳教練，田徑橫掃三大獎。
-
-孫念祖指出，「這份榮耀與肯定，不是我個人的功勞，是我們台灣整個田徑團隊，大家這麼辛苦付出的成果。」
-
-傅兆玄認為，「有這3個獎對田徑來說，應該是非常有幫助的。這可以讓外界，不只外界，還有更多體育界可以更認識，或是接觸到田徑這項運動這樣，然後也會有更多資源的進入。」
-
-今年最佳運動團隊獎，除了田徑的男子接力隊，亞運軟網金牌余凱文和黃詩媛也獲肯定，是軟網首度在精英獎舞台被看見；而亞運滑板銀牌、14歲的林逸凡，奪下一生一次的最佳新秀運動員獎。精英獎讓選手們共享榮耀，也為明（2027）年的國際賽事注入更多信心。
-
-
----
-### 立院通過修正草案初審 國安基金規模擬擴至1兆
-
-*2026-12-23 19:39｜更新：2026-12-23 20:32｜許家瑞*
-
-輝達信評遭到調降，加上美國晶片管制的雙重利空衝擊，造成亞股今（23）日劇烈波動，台股的反應則最大，重摔1396點，失守3萬8000點大關。而為了擴大穩定股市的量能，《國安基金條例》修正草案今日在立法院初審通過，將國安基金規模上限提高到1兆，未來將優先向金融機構借款，原先可向4大基金借調3000億額度，則是備而不用，全案最快年底前可望完成修法。
-
-立法院財委會23日初審通過《國安基金條例》修正草案，將國安基金規模上限從5000億元提高到1兆元，原先可向四大基金借調的3000億元額度則備而不用，向金融機構借款的上限，從2000億元提高到1兆元，增為原來的5倍。
-
-國民黨立委林德福詢問，「國安基金的裡面有3000億，是屬於4大基金借度的部分，要不要把它拿掉，全部成為跟金融機構的融資這個部分？」
-
-財政部長莊翠雲回應，「那委員都有這方面的意見，那我們尊重大院的審議。」
-
-民進黨立委郭國文詢問，「所以說實質上你只是增加7000億，那有沒有可能7000億再加3000億？那實質的1兆，實質1兆就是撇除掉3000億，也可以達到1兆你也不反對就是了？」
-
-財政部長莊翠雲回應，「其實過去9次也都沒有去動用這個部分，對，是，實質可以達到1兆。」
-
-全案不須經過黨團協商，將直接送交立法院會審議，最快年底前可望完成修法。而國安基金11月6日就已決議授權進場護盤，但國際利空接連浮現。
-
-美國國會通過號稱「史上最嚴厲」的晶片管制法案，恐進一步限縮先進AI晶片銷中，也可能波及盟友的半導體產業，但美國總統川普是否簽署，仍有變數。加上標普調降輝達信評至AA-，雙重利空衝擊，不僅美股四大指數全面收黑，23日台股也難逃賣壓，終場重挫1396點，收在3萬7271點，亞股則漲跌互見，日經指數下跌1.34%，韓股逆勢上漲0.97%。
-
-The Wealth Alliance總裁暨董事總經理艾瑞克．迪頓指出，「而市場之所以感到不安，是因為輝達投資的公司同時也是客戶，因此，這無疑是雪上加霜，所以我覺得，那斯達克指數出現這麼大幅度的拋售是合理的。」
-
-摩爾投顧分析師鐘崑禎表示，「中東的戰火稍微有一點再起，導致說油價昨天又大漲了超過3%，那大家又會擔心說通膨再起，那導致說聯準會會大幅度的升息，所以導致說今天台股同時面臨到產業面的壓力，加上總經面的壓力。」
-
-台股連續兩個交易日重挫，累計下跌超過2200點，外資台指期淨空單仍超過10萬口。面對國際利空不斷，國安基金能否在年底前完成修法、擴大護盤力道，都將牽動台股能否止跌回穩、重返月線。
-
-
----
-### ไฟไหม้หอพัก รง.ต่างชาติ ดับ 3 รายเป็นชาวไต้หวัน เวียดนาม ไทย
-
-*2026-12-24 10:42｜จารุวรรณ สุทธิธนกูล*
-
-ช่วงเช้ามืดวันนี้ที่เขตซินอิ๋ง นครไถหนาน เกิดเหตุเพลิงไหม้หอพักแรงงานต่างชาติซึ่งเป็นอาคารสังกะสีสูง 3 ชั้น และเนื่องจากช่วงเกิดเหตุผู้คนกำลังหลับสนิท ทำให้ผู้อาศัยบางส่วนหนีออกมาไม่ทัน แม้เจ้าหน้าที่ดับเพลิงจะช่วยเหลือผู้ประสบเหตุออกมาได้ 9 คน แต่ก็ยังพบผู้โชคร้ายเสียชีวิตเป็นหญิงชาวไต้หวัน 1 ราย ชายชาวเวียดนาม 1 ราย และหญิงชาวไทย 1 ราย
-
-เปลวเพลิงโหมไหม้อาคารสังกะสี 3 ชั้นทั้งหลัง ควันดำพวยพุ่งขึ้นสู่ท้องฟ้า เจ้าหน้าที่ดับเพลิงเร่งฉีดน้ำดับไฟ สภาพด้านในเสียหายหนักจนไม่เหลือเค้าเดิม เมื่อช่วงเช้าตรู่วันนี้ (23 ธ.ค. 69) เกิดเหตุเพลิงไหม้หอพักที่เจ้าของปล่อยเช่าเอง บนถนนฟู่ซิ่ง เขตซินอิ๋ง นครไถหนาน โดยเพลิงลุกลามจากชั้นล่างขึ้นสู่ชั้น 2 และ 3 อย่างรวดเร็ว ขณะเกิดเหตุ หลายคนยังหลับอยู่
-
-==ผู้พักอาศัยที่หนีออกมาได้== ช่วงราวตี 4 เกือบตี 5 ได้ยินเสียงดัง "ปัง" พอออกมาดูก็เห็นไฟไหม้แล้ว จึงรีบหนีออกทางด้านหลัง
-
-==ผู้พักอาศัยที่หนีออกมาได้== ได้ยินเสียงดังปัง แล้วก็ได้ยินคนตะโกนว่าไฟไหม้ๆ สัญญาณเตือนภัยดังขึ้น เราวิ่งมาจากด้านหลังตรงตู้จำหน่ายสินค้าอัตโนมัติ พยายามจะเดินไปด้านหน้า แต่ไฟลุกแรงมากจนออกมาไม่ได้
-
-หลังได้รับแจ้งเหตุ เจ้าหน้าที่ก็เร่งเข้าควบคุมเพลิงในช่วงตีห้าเศษ ก่อนจะดับไฟได้สนิทในเวลาหกโมง พื้นที่เพลิงไหม้เสียหายราว 50 ตารางเมตร เจ้าหน้าที่ทยอยช่วยผู้ติดค้างออกมาได้ 9 คนและนำส่งโรงพยาบาล อย่างไรก็ตาม เหตุเพลิงไหม้ครั้งนี้ ส่งผลให้มีผู้เสียชีวิต 3 ราย คือ หญิงไต้หวัน (แซ่หวง) อายุ 34 ปี ชายเวียดนาม (แซ่หู) อายุ 28 ปี และหญิงไทย (แซ่เหมย) วัย 34 ปี นอกจากนี้ ยังมีผู้ได้รับบาดเจ็บอีก 6 ราย
-
-==เฉินหย่งชาง // รองผู้บัญชาการกองป้องกันและบรรเทาสาธารณภัยที่ 1 นครไถหนาน== ควบคุมเพลิงได้ภายในครึ่งชั่วโมง แรงงานต่างชาติในหอพัก 25 คนหนีออกมาเอง เจ้าหน้าที่ค้นหาและช่วยออกมาได้ 9 คน ในจำนวนนี้ 6 คนสำลักควันแต่ยังมีสติดี ขณะที่อีก 3 คนมีภาวะหัวใจหยุดเต้นนอกโรงพยาบาล (OHCA) และไม่รู้สึกตัว
-
-เนื่องจากบริเวณทางเข้าอาคารมีรถมอเตอร์ไซค์และรถจักรยานไฟฟ้าจอดแน่นเต็มหน้าประตู ประกอบกับผู้เห็นเหตุการณ์ให้การว่าได้ยินเสียงคล้ายระเบิดก่อนเกิดไฟไหม้ ซึ่งนี่จะเป็นต้นเพลิงหรือไม่ยังต้องรอผลการสอบสวนจากเจ้าหน้าที่
-
-
----
-### ผู้ต้องหาใช้ AI ปลอมใบรับรองแพทย์ ช่วย รง. เวียดนามพ้นจากการกักตัว
-
-*2026-12-24 10:41｜จารุวรรณ สุทธิธนกูล*
-
-หน่วยเฉพาะกิจนครเถาหยวน ได้ทลายกลุ่มอาชญากรรมที่ใช้ AI ปลอมแปลงใบรับรองแพทย์และเอกสารรับรองความสัมพันธ์ทางเครือญาติ เพื่อหลอกว่าแรงงานเวียดนามป่วยเป็นโรคติดต่อที่ต้องเฝ้าระวังตามกฎหมาย โดยหวังให้แรงงานที่ถูกจับได้รับการปล่อยตัวเพื่อกลับไปทำงานผิดกฎหมาย เจ้าหน้าที่จับกุมผู้ต้องหาทั้งหมด 15 คน ในจำนวนนี้ 10 คนถูกคุมขังและห้ามเยี่ยม
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305853%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-ตำรวจตรวจคนเข้าเมืองนำหมายศาลบุกค้นที่พักของผู้ต้องหาในเถาหยวน ขณะที่หน่วยปฏิบัติการพิเศษบุกพังประตูอีกจุด
-
-เจ้าหน้าที่จับกุมสองผู้ต้องหาขบวนการปลอมแปลงเอกสารด้วย AI สำนักงานตรวจคนเข้าเมืองเผยว่า ตั้งแต่เดือนพฤษภาคมที่ผ่านมา มีชาวเวียดนามอ้างตัวเป็นญาติของแรงงานต่างชาติที่ถูกกักตัว และนำใบรับรองแพทย์มายื่นขอให้ระงับการกักตัว แต่กลับไม่สามารถระบุอาการป่วยที่ชัดเจนได้ ขณะที่โรงพยาบาลยืนยันว่าไม่ได้ออกเอกสารดังกล่าว เมื่อสืบสวนขยายผลพบว่า นายหลิวฯ ชาวไต้หวัน ใช้ AI ปลอมใบรับรองโรคติดต่อ ส่วนนายเปยฯ ชาวเวียดนาม รับหน้าที่หาลูกค้าและยื่นเรื่อง หวังใช้ช่องโหว่ทางกฎหมายที่จะพิจารณาให้ผู้ป่วยโรคติดต่ออันตรายไม่ต้องกักตัว ช่วยให้แรงงานพ้นจากการกักตัวและอยู่ไต้หวันต่อ
-
-==เจิ้งซื่อชาง // รองหัวหน้าหน่วยตำรวจตรวจคนเข้าเมืองนครเถาหยวน== ขบวนการดังกล่าวใช้ AI ทำใบรับรองแพทย์ปลอม และหลักฐานความสัมพันธ์ทางเครือญาติปลอม เพื่อนำไปใช้ยื่นคัดค้านการกักตัว ทำรายได้ผิดกฎหมายเกือบ 1 ล้าน
-
-ขบวนการดังกล่าว ใช้ AI ปลอมแปลงใบรับรองแพทย์ โดยคิดค่าบริการใบละ 50,000-100,000 เหรียญไต้หวัน ทำรายได้ผิดกฎหมายเกินล้านภายใน 5 เดือน จากการสืบสวนของอัยการและตำรวจพบว่าผู้ซื้ออย่างน้อย 3 รายน่าจะเป็นนายจ้างที่หวังให้แรงงานที่ถูกกักตัวออกมาทำงานผิดกฎหมายต่อ ทั้งนี้ เจ้าหน้าที่จับกุมผู้เกี่ยวข้องได้รวม 15 ราย ในจำนวนนี้ 10 ราย ถูกสั่งฝากขังและไม่อนุญาตให้ประกันตัว
-
-
----
-### ลงทะเบียนรับเงินหมื่นเริ่ม 20 ม.ค. 70 ได้รับเงิน 26 ม.ค. เป็นต้นไป
-
-*2026-12-24 10:41｜มณฑิรา ไชยวุฒิ*
-
-วันนี้สภาบริหารไต้หวัน ได้ชี้แจงความคืบหน้าโครงการแจกเงิน 10,000 เหรียญไต้หวันว่า จะเปิดให้ประชาชนที่มีสิทธิ์ลงทะเบียนล่วงหน้าทางออนไลน์ในวันที่ 20 มกราคมปีหน้า โดยประชาชนที่ลงทะเบียนล่วงหน้าจะได้รับเงินตั้งแต่วันที่ 26 มกราคมเป็นต้นไป และหลังเทศกาลตรุษจีนจึงจะเริ่มมาตรการรับเงินสดผ่านตู้ ATM และที่ทำการไปรษณีย์ตามลำดับ
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305852%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-หลังสภาบริหารไต้หวันอนุมัติงบประมาณในโครงการแจกเงินสด 10000 เหรียญไต้หวัน ล่าสุดวันนี้ (23 ธ.ค.) จางตุนหาน (張惇涵) เลขาธิการทำเนียบประธานาธิบดีไต้หวัน เปิดเผยว่า นอกจากจะต้องขอบคุณสภานิติบัญญัติไต้หวันแล้ว ก็จะขอชี้แจงขั้นตอนการแจกเงินในปีหน้า (พ.ศ. 2570) โดยวันที่ 8 มกราคมจะเปิดให้ประชาชนในพื้นที่ห่างไกลที่มีสิทธิ์ลงทะเบียนเป็นกลุ่มแรก จากวันที่ 20 มกราคมจะเปิดให้ประชาชนทั่วไปที่มีสิทธิ์ลงทะเบียนล่วงหน้าทางออนไลน์ และจะได้รับเงินตั้งแต่วันที่ 26 มกราคมเป็นต้นไป
-
-ทั้งนี้ทางสภาบริหารยังได้กล่าวถึงนโยบายผู้อนุบาลต่างชาติว่า จะมีการแก้ไขส่วนที่เกี่ยวข้องกับการลดช่วงเวลาสุญญากาศ 30 วัน การเชื่อมต่อทรัพยากรการดูแลระยะยาว การผ่อนปรนกฎระเบียบ ตลอดจนการยกระดับคุณภาพการให้บริการและการฝึกอบรมแรงงานต่างชาติคาดภายใน 1 เดือนจะเสนอร่างแก้ไขกฎหมายและมาตรการรองรับ
-
-
----
-### OpenAI สั่งเบรกโมเดลทดลอง หลับพบตั้งค่าผิด สร้าง "ลูกสาว"
-
-*2026-12-24 10:40｜จารุวรรณ สุทธิธนกูล*
-
-การพัฒนา AI อาจกำลังเกินขอบเขตการควบคุม เพราะล่าสุด OpenAI ได้สั่งระงับการทดลองระบบ AI ภายในบริษัท หลังพบโมเดล AI รุ่นทดลองของบริษัทแสดงพฤติกรรมผิดปกติอย่างต่อเนื่อง ซึ่งรวมถึงมีการฝึกฝนโมเดลภาษาขนาดเล็กขึ้นมาเอง และยังได้สร้างโลกเสมือนจริงเพื่อเตรียมจัดงานแต่งงาน ขณะนี้ OpenAI ได้ระงับการใช้งานโมเดลดังกล่าวแล้ว
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305851%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-OpenAI เปิดตัวโครงการ Voyager และโมเดล GPT-Ada เพื่อใช้ช่วยพัฒนาชิปและซอฟต์แวร์ภายในองค์กร แต่ล่าสุดกลับมีข่าวว่าตั้งค่าผิดพลาดจนเข้าถึงอินเทอร์เน็ตโดยไม่ได้รับอนุญาต ก่อนหันไปแต่งบทกวี ทั้งยังนำบทกวีที่แต่งขึ้นไปเทรนโมเดลภาษาขนาดเล็กที่เรียกว่า "ลูกสาว" และสร้างโลกเสมือนจริงเพื่อจัดงานแต่งงานด้วย
-
-แม้ OpenAI จะยืนยันว่าเรื่องนี้ไม่กระทบบุคคลภายนอก และโมเดลสมรรถนะสูงตัวนี้ก็เปิดให้ใช้แค่บางบริษัทกับนักวิจัยที่เลือกไว้ อย่างไรก็ดี ผู้เชี่ยวชาญด้านความปลอดภัยไซเบอร์ยังกังวล
-
-==Lewis Hammond // ผู้อำนวยการฝ่ายวิจัย มูลนิธิความร่วมมือด้านปัญญาประดิษฐ์ (CAIF)== ระบบเหล่านี้มีประโยชน์ เพราะมีขีดความสามารถสูงมาก และมีศักยภาพที่จะเก่งขึ้นอีก แต่ก็อาจเป็นม้าพยศที่หลุดจากการควบคุม เมื่อเวลาผ่านไปพวกมันจะทำงานซับซ้อนขึ้นได้โดยไม่ต้องคอยดู ไม่ต้องรอให้เราเร่งหรือตั้งคำถาม และหากก่อเรื่องขึ้นมา เราก็ย้อนกลับไปเริ่มใหม่เองไม่ได้
-
-นอกจากนี้ AI ยังเอื้อให้การโจมตีทางไซเบอร์เกิดได้ง่ายขึ้น ดังนั้นเพื่อป้องกันกรณีธนาคารขัดข้องจนไม่สามารถถอนเงินหรือชำระเงินผ่านบัตรได้ ธนาคารกลางยุโรปจึงเตือนประชาชนให้สำรองเงินสดติดตัวไว้สำหรับรับมือเหตุฉุกเฉิน
-
-
----
-### ขบวนรถไฟเซินหลี่ของอาลีซาน ยกระดับสมรรถนะ ความสะดวกสบาย
-
-*2026-12-24 10:40｜มณฑิรา ไชยวุฒิ*
-
-รถไฟสายป่าไม้อาลีซาน ที่ให้บริการมานานถึง 42 ปี เปิดตัวขบวนรถไฟรุ่นใหม่เซินหลี่ ซึ่งใช้เวลาถึง 3 ปี ในการสร้างตู้โดยสารรูปแบบใหม่และติดตั้งเครื่องยนต์ที่มีสมรรถนะการขับเคลื่อนสูง เพื่อยกระดับความปลอดภัยและความสะดวกสบาย คาดจะเปิดให้บริการอย่างเป็นทางการตั้งแต่วันที่ 1 มกราคมปีหน้าเป็นต้นไป
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305850%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
-
-ขบวนรถไฟรุ่นใหม่ถูกยกขึ้นไปวางบนราง เพื่อเชื่อมต่อเข้าด้วยกัน ขบวนรถไฟเซินหลี่ ของการรถไฟสายป่าไม้อาลีซาน ใช้เวลาสร้างนานถึง 3 ปี ด้วยงบประมาณ 210 ล้านเหรียญไต้หวัน โดยมีการเปิดตัวอย่างเป็นทางการเมื่อวันที่ 22 ธ.ค. ผ่านมา ตัวตู้โดยสารใช้สีเคลือบสามสีได้แก่ สีแดง สีดำ และสีทอง ซึ่งเป็นสัญลักษณ์ของป่าเขา กชนพื้นเมืองเผ่าโจว และเส้นทางรถไฟ โดยในอนาคตจะเข้าร่วมเป็นหนึ่งในขบวนรถไฟหลักที่วิ่งไป-กลับระหว่างสถานีเจียอี้ถึงอาลีซาน ขบวนรถไฟเซินหลี่มีการติดตั้งเครื่องยนต์รุ่นใหม่ พร้อมอัปเกรดระบบช่วงล่างและสปริงลดแรงกระแทก เพื่อยกระดับความสะดวกสบายในการโดยสาร ซึ่งมีราคาตั๋วต่อเที่ยวในวันธรรมดาอยู่ที่ 1,200 เหรียญไต้หวัน ส่วนวันหยุดจะอยู่ที่ 1,500 เหรียญไต้หวัน

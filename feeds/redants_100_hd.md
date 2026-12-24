@@ -4440,7 +4440,7 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 多年后，他多次提起这件事，坦言如果可以重来，希望能让脚踏车更早成为城市交通的一部分。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/d514d7d1236544c4cda913cf0868e88962523fa8dcbcf17aaec72667463adfb3?w=1200&ssl=1&quality=75"></div><p align="center"><em>武吉班让新增的8.5公里脚踏车道于2023年2月18日正式启用，结合公园连道总长近16公里。陆交局与学校和机构合作，改建原属学校和机构的道路，让脚踏车道更宽，而且仍可有人行道。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fd514d7d1236544c4cda913cf0868e88962523fa8dcbcf17aaec72667463adfb3&q=75"></div><p align="center"><em>武吉班让新增的8.5公里脚踏车道于2023年2月18日正式启用，结合公园连道总长近16公里。陆交局与学校和机构合作，改建原属学校和机构的道路，让脚踏车道更宽，而且仍可有人行道。</em></p>
 
 武吉班让新增的8.5公里脚踏车道于2023年2月18日正式启用，结合公园连道总长近16公里。陆交局与学校和机构合作，改建原属学校和机构的道路，让脚踏车道更宽，而且仍可有人行道。（联合早报）
 
@@ -4922,7 +4922,7 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 
 *2026-01-12 12:57*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/1661b105f093d5b468538dfd8c01895bc487e7ccdba5372a9c6d1babd07aafc5?w=1200&ssl=1&quality=75"></div><p align="center"><em>新山关卡的自动通关系统故障，导致不少趁着周末前往新山度假的新加坡游客在入境大厅“罚站”。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F1661b105f093d5b468538dfd8c01895bc487e7ccdba5372a9c6d1babd07aafc5&q=75"></div><p align="center"><em>新山关卡的自动通关系统故障，导致不少趁着周末前往新山度假的新加坡游客在入境大厅“罚站”。</em></p>
 
 新山关卡的自动通关系统故障，导致不少趁着周末前往新山度假的新加坡游客在入境大厅“罚站”。（受访者提供）
 
@@ -4950,7 +4950,7 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 
 新加坡关卡也曾在2023年发生过大型系统故障，当时兀兰及大士关卡因系统测试发生技术故障，一度出现长达4个半小时的阻滞。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/3d511eacee1216e1b28f562639a5eb3bd92de7e35a9b70ea0d8b41b03fe7de38?w=1200&ssl=1&quality=75"></div><p align="center"><em>新柔两地关卡已大幅采用自动化科技。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F3d511eacee1216e1b28f562639a5eb3bd92de7e35a9b70ea0d8b41b03fe7de38&q=75"></div><p align="center"><em>新柔两地关卡已大幅采用自动化科技。</em></p>
 
 新柔两地关卡已大幅采用自动化科技。（联合早报）
 
@@ -4968,7 +4968,7 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 
 另一值得思考的问题是，类似的故障，是一次都嫌多，还是偶尔为之尚在人们的耐受范围以内？
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/5551efddc15837e34d72973cfffa99257cabba1fa78163386f7557434b505ec8?w=1200&ssl=1&quality=75"></div><p align="center"><em>新柔地铁预计将在今年底通车。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F5551efddc15837e34d72973cfffa99257cabba1fa78163386f7557434b505ec8&q=75"></div><p align="center"><em>新柔地铁预计将在今年底通车。</em></p>
 
 新柔地铁预计将在今年底通车。（RTSO脸书）
 
@@ -5228,7 +5228,7 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 
 *2026-01-07 14:51｜许耀泉*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/3209a8232a9f6d519b95d95adfb030c105d756fef50252e6a13ee77eec7765a8?w=1200&ssl=1&quality=75"></div><p align="center"><em>华侨中学一款新的预制餐盒遭网民狠批。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F3209a8232a9f6d519b95d95adfb030c105d756fef50252e6a13ee77eec7765a8&q=75"></div><p align="center"><em>华侨中学一款新的预制餐盒遭网民狠批。</em></p>
 
 华侨中学一款新的预制餐盒遭网民狠批。（取自Reddit论坛）
 
@@ -5244,7 +5244,7 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 
 但是，当事人本身，也就是华中的学生，到底怎么想？
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/8b71969234c62d177483e1d65e7ee0ca9b319536c0c6d46e5e4c96347da3ae40?w=1200&ssl=1&quality=75"></div><p align="center"><em>华中从2026年起和新翔集团（SATS）合作，推出餐食预购系统，旨在减少用餐等候时间。图为2025年10月17日，学生在华中初中部食堂排队买食物。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F8b71969234c62d177483e1d65e7ee0ca9b319536c0c6d46e5e4c96347da3ae40&q=75"></div><p align="center"><em>华中从2026年起和新翔集团（SATS）合作，推出餐食预购系统，旨在减少用餐等候时间。图为2025年10月17日，学生在华中初中部食堂排队买食物。</em></p>
 
 华中从2026年起和新翔集团（SATS）合作，推出餐食预购系统，旨在减少用餐等候时间。图为2025年10月17日，学生在华中初中部食堂排队买食物。（海峡时报）
 
@@ -5274,7 +5274,7 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 
 “反馈显示，餐食分量充足、温热供应，价格合理。参与者也对餐食口味较清淡、菜单轮换及食堂依旧设有摊位表示欢迎。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/928f40d2fecf2b8c24ded4ca9f54984894f41246cb99bb08121d069adf447633?w=1200&ssl=1&quality=75"></div><p align="center"><em>家长1月5日试吃的部分餐食。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F928f40d2fecf2b8c24ded4ca9f54984894f41246cb99bb08121d069adf447633&q=75"></div><p align="center"><em>家长1月5日试吃的部分餐食。</em></p>
 
 家长1月5日试吃的部分餐食。（取自华侨中学脸书）
 
@@ -5290,7 +5290,7 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 
 从不科学的角度来看，说不定是餐盒的设计跟以下这张图太像了，因此令新加坡人（尤其是服过兵役的男性）大倒胃口：
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/7f165513e84e3e38d941ed68b1914a5abf82ee7e2560d64d0c5c022cd141a639?w=1200&ssl=1&quality=75"></div><p align="center"><em>一代阿兵哥都用过的不锈钢餐盘和塑料水杯，有没有勾起你的回忆？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F7f165513e84e3e38d941ed68b1914a5abf82ee7e2560d64d0c5c022cd141a639&q=75"></div><p align="center"><em>一代阿兵哥都用过的不锈钢餐盘和塑料水杯，有没有勾起你的回忆？</em></p>
 
 一代阿兵哥都用过的不锈钢餐盘和塑料水杯，有没有勾起你的回忆？（取自脸书）
 
@@ -5554,7 +5554,7 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 
 *2026-01-06 13:30｜陈慧婷*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/8dc8a0c4f70b06bf87695726b0e4049a4c2cf1dc71b626fd8bc93514902299ea?w=1200&ssl=1&quality=75"></div><p align="center"><em>男性也可能成为家暴受害者。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F8dc8a0c4f70b06bf87695726b0e4049a4c2cf1dc71b626fd8bc93514902299ea&q=75"></div><p align="center"><em>男性也可能成为家暴受害者。</em></p>
 
 男性也可能成为家暴受害者。（ALAMY）
 
@@ -5586,7 +5586,7 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 
 长期遭遇冷暴力和精神打压，会让受害者逐渐变得自卑、自责，甚至认为问题出在自己身上。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/6369dabed36ae53be8954bd100a87387c30adad302ecfb0e4f71a09d8f0fe50f?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名遭受家庭暴力的男性受害者正在与信义社区关怀服务的辅导员交谈。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F6369dabed36ae53be8954bd100a87387c30adad302ecfb0e4f71a09d8f0fe50f&q=75"></div><p align="center"><em>一名遭受家庭暴力的男性受害者正在与信义社区关怀服务的辅导员交谈。</em></p>
 
 一名遭受家庭暴力的男性受害者正在与信义社区关怀服务的辅导员交谈。（海峡时报）
 
@@ -5788,7 +5788,7 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 
 *2026-01-02 15:10｜李国豪*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/cc98c1e852e44b921a7c9ba015c374241e9f2f7448a4b658c0bc0ab3269c883e?w=1200&ssl=1&quality=75"></div><p align="center"><em>人力部数据显示，教育与培训专业人员是2025年人力需求最高的职业。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fcc98c1e852e44b921a7c9ba015c374241e9f2f7448a4b658c0bc0ab3269c883e&q=75"></div><p align="center"><em>人力部数据显示，教育与培训专业人员是2025年人力需求最高的职业。</em></p>
 
 人力部数据显示，教育与培训专业人员是2025年人力需求最高的职业。（海峡时报）
 
@@ -5874,7 +5874,7 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 
 *2025-12-31 10:43｜李国豪*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/a7763a2fe79eab2fd02dde051a1879b93d45c5a34984a5b80e190c56cad891b5?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国榴梿价格跳水引起大批榴梿爱好者追捧。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fa7763a2fe79eab2fd02dde051a1879b93d45c5a34984a5b80e190c56cad891b5&q=75"></div><p align="center"><em>马国榴梿价格跳水引起大批榴梿爱好者追捧。</em></p>
 
 马国榴梿价格跳水引起大批榴梿爱好者追捧。（星洲日报）
 
@@ -5890,7 +5890,7 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 
 马国此次爆发“榴梿大海啸”的原因，或许能提供一些眉目。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/ee5cf145baf337bb015e9abc8bf45cc8644eb23efea137b54b6c4a4166152420?w=1200&ssl=1&quality=75"></div><p align="center"><em>马国榴梿收购价跳水，新加坡榴梿商贩也趁机推出许多超低价榴梿。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fee5cf145baf337bb015e9abc8bf45cc8644eb23efea137b54b6c4a4166152420&q=75"></div><p align="center"><em>马国榴梿收购价跳水，新加坡榴梿商贩也趁机推出许多超低价榴梿。</em></p>
 
 马国榴梿收购价跳水，新加坡榴梿商贩也趁机推出许多超低价榴梿。（新明日报）
 
@@ -5908,7 +5908,7 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 
 中国近年来经济状况不佳，民间消费欲望不高，连带使当地人对榴梿需求减少，尤其对价格偏高的猫山王，更不再像过去那样轻易买单。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/5667eca3a72f219dd6ce978712252a2e21fb24348b7ba690807dcd33ac98d084?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国消费者对名种榴梿的需求不再如过往强劲。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F5667eca3a72f219dd6ce978712252a2e21fb24348b7ba690807dcd33ac98d084&q=75"></div><p align="center"><em>中国消费者对名种榴梿的需求不再如过往强劲。</em></p>
 
 中国消费者对名种榴梿的需求不再如过往强劲。（互联网）
 
@@ -5928,7 +5928,7 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 
 据相关专家及业者估计，马国这一季的榴梿产季将在接下来一两周结束，随着产量减少，猫山王等榴梿品种的价格预料将回扬。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/6e80344cdfc73f1a1a570be20e4470c52b63e3b7840b50257de810c029af2497?w=1200&ssl=1&quality=75"></div><p align="center"><em>猫山王便宜卖的盛况还能维持多久？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F6e80344cdfc73f1a1a570be20e4470c52b63e3b7840b50257de810c029af2497&q=75"></div><p align="center"><em>猫山王便宜卖的盛况还能维持多久？</em></p>
 
 猫山王便宜卖的盛况还能维持多久？（互联网）
 
@@ -6094,7 +6094,7 @@ GUSTO于2009年启动，对本地孕妇的健康状况及产后子女的发育�
 
 *2025-12-23 12:36｜李国豪*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/e460e19c6db960c2f49551d32c304f4e8a4323fa0ef658b76bd3382dc6333888?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普宣布美国海军的下一代战列舰将以他的姓名命名为“特朗普级”。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fe460e19c6db960c2f49551d32c304f4e8a4323fa0ef658b76bd3382dc6333888&q=75"></div><p align="center"><em>特朗普宣布美国海军的下一代战列舰将以他的姓名命名为“特朗普级”。</em></p>
 
 特朗普宣布美国海军的下一代战列舰将以他的姓名命名为“特朗普级”。（路透社）
 
@@ -6118,7 +6118,7 @@ GUSTO于2009年启动，对本地孕妇的健康状况及产后子女的发育�
 
 前总统拜登今年1月也曾宣布，未来的航母将以另两位卸任已久的前总统克林顿及小布什的名字命名 （拜登可没像特朗普那样，在位期间便急着用自己名字命名航母或战舰） 。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/5745d97938af41a962e7e382d1c7377141a39739a693f499c14cd0d706e2efb5?w=1200&ssl=1&quality=75"></div><p align="center"><em>福特号航空母舰在2009年才开始进行主体建造的龙骨铺设工程，美国前总统福特则在2006年过世。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F5745d97938af41a962e7e382d1c7377141a39739a693f499c14cd0d706e2efb5&q=75"></div><p align="center"><em>福特号航空母舰在2009年才开始进行主体建造的龙骨铺设工程，美国前总统福特则在2006年过世。</em></p>
 
 福特号航空母舰在2009年才开始进行主体建造的龙骨铺设工程，美国前总统福特则在2006年过世。（路透社）
 
@@ -6140,7 +6140,7 @@ GUSTO于2009年启动，对本地孕妇的健康状况及产后子女的发育�
 
 （难不成这位白宫发言人还会通灵？肯尼迪若泉下有知，对自己和特朗普并列，甚至名字被挤到后头，不知又会作何感想？）
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/32b9330c26f4e11c889677dc88d4dbc87b51edc22c3336ff522d7e80a0d0d0e8?w=1200&ssl=1&quality=75"></div><p align="center"><em>肯尼迪表演中心被更名为特朗普—肯尼迪中心。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F32b9330c26f4e11c889677dc88d4dbc87b51edc22c3336ff522d7e80a0d0d0e8&q=75"></div><p align="center"><em>肯尼迪表演中心被更名为特朗普—肯尼迪中心。</em></p>
 
 肯尼迪表演中心被更名为特朗普—肯尼迪中心。（路透社）
 
@@ -6148,7 +6148,7 @@ GUSTO于2009年启动，对本地孕妇的健康状况及产后子女的发育�
 
 这项签证计划于12月10日推出，申请者缴纳1万5000美元（约1万9276新元）费用，捐赠100万美元，“证明自己能为美国带来实质贡献”，即可在美国居留生活及工作。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/343e8670beefbb962498264aabfa9f4b36bda8f1d34db6bae52478953eeb95ce?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普早前展示“特朗普金卡”的模型。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F343e8670beefbb962498264aabfa9f4b36bda8f1d34db6bae52478953eeb95ce&q=75"></div><p align="center"><em>特朗普早前展示“特朗普金卡”的模型。</em></p>
 
 特朗普早前展示“特朗普金卡”的模型。（法新社）
 
@@ -6176,7 +6176,7 @@ GUSTO于2009年启动，对本地孕妇的健康状况及产后子女的发育�
 
 *2025-12-20 02:01｜许耀泉*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/b114a24ae244a5f6c44e1ae86ae6b68cd495e64f1f8a4edab8470e7827fa08c8?w=1200&ssl=1&quality=75"></div><p align="center"><em>白宫总统星光大道的历任总统肖像之下，添加了一些铭牌，评论历任总统的功过。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fb114a24ae244a5f6c44e1ae86ae6b68cd495e64f1f8a4edab8470e7827fa08c8&q=75"></div><p align="center"><em>白宫总统星光大道的历任总统肖像之下，添加了一些铭牌，评论历任总统的功过。</em></p>
 
 白宫总统星光大道的历任总统肖像之下，添加了一些铭牌，评论历任总统的功过。（路透社）
 
@@ -6194,7 +6194,7 @@ GUSTO于2009年启动，对本地孕妇的健康状况及产后子女的发育�
 
 奥巴马的简介可就没那么友善，除了称他为“美国史上最具争议的政治人物之一”，还包括了特朗普常用来称呼他的中间名“侯赛因”（Hussein）。值得一提的是，特朗普曾挑起奥巴马不在美国出生的阴谋论。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/429ffaa17ed134e42565ef7c94e061fe3090c3d6d58bf7de03d6c4ffa9c8e44e?w=1200&ssl=1&quality=75"></div><p align="center"><em>奥巴马肖像下的铭文称，美国经济在奥巴马任内“停滞不前”，奥巴马还“批准了差劲之极的伊朗核子协议，签署了单方面的巴黎气候协定，两者后来被特朗普总统终结”。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F429ffaa17ed134e42565ef7c94e061fe3090c3d6d58bf7de03d6c4ffa9c8e44e&q=75"></div><p align="center"><em>奥巴马肖像下的铭文称，美国经济在奥巴马任内“停滞不前”，奥巴马还“批准了差劲之极的伊朗核子协议，签署了单方面的巴黎气候协定，两者后来被特朗普总统终结”。</em></p>
 
 奥巴马肖像下的铭文称，美国经济在奥巴马任内“停滞不前”，奥巴马还“批准了差劲之极的伊朗核子协议，签署了单方面的巴黎气候协定，两者后来被特朗普总统终结”。（路透社）
 
@@ -6202,13 +6202,13 @@ GUSTO于2009年启动，对本地孕妇的健康状况及产后子女的发育�
 
 此前，特朗普在原应放置拜登肖像的位置，挂上一支自动签名笔的照片，暗指今年1月卸任时已82岁的拜登，已年老体衰得搞不清自己签署的文件内容。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/4e69fcb9038fee35f27e6d96521cb4092fc048ec4352046750faef5128335c18?w=1200&ssl=1&quality=75"></div><p align="center"><em>拜登肖像被一支自动签名笔取代，下方的铭文也对他极尽嘲讽和抨击之能事。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F4e69fcb9038fee35f27e6d96521cb4092fc048ec4352046750faef5128335c18&q=75"></div><p align="center"><em>拜登肖像被一支自动签名笔取代，下方的铭文也对他极尽嘲讽和抨击之能事。</em></p>
 
 拜登肖像被一支自动签名笔取代，下方的铭文也对他极尽嘲讽和抨击之能事。（路透社）
 
 特朗普本人的铭牌则将其称赞得天上有、地下无，说他在八个月内结束了八场冲突，还吸引了数万亿美元的投资，甚至“击败”了通胀。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/b7e7530f06929c1d2ed08f7102deef399efa69db5a344b1d8b923b8972b1850e?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普铭牌满是褒扬、溢美之词。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fb7e7530f06929c1d2ed08f7102deef399efa69db5a344b1d8b923b8972b1850e&q=75"></div><p align="center"><em>特朗普铭牌满是褒扬、溢美之词。</em></p>
 
 特朗普铭牌满是褒扬、溢美之词。（路透社）
 
@@ -6246,7 +6246,7 @@ GUSTO于2009年启动，对本地孕妇的健康状况及产后子女的发育�
 
 这类逾期卡债金额，从2021年第二季度的51.9亿新元攀升至如今的90多亿新元。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/035695644a003125998bb098bb9a20e510953fb3076a9a95edee6691a5399a81?w=1200&ssl=1&quality=75"></div><p align="center"><em>逾期卡债金额，从2021年第二季度开始攀升。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F035695644a003125998bb098bb9a20e510953fb3076a9a95edee6691a5399a81&q=75"></div><p align="center"><em>逾期卡债金额，从2021年第二季度开始攀升。</em></p>
 
 逾期卡债金额，从2021年第二季度开始攀升。（新加坡统计局官网截图）
 
@@ -6418,7 +6418,7 @@ GUSTO于2009年启动，对本地孕妇的健康状况及产后子女的发育�
 
 *2025-12-16 14:47｜李国豪*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/43f17367464bdbcd090668ed7e66566c49149503db7468326caaaaa0a61d925a?w=1200&ssl=1&quality=75"></div><p align="center"><em>出国旅游似乎是不少新加坡人每年的“例行公事”。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F43f17367464bdbcd090668ed7e66566c49149503db7468326caaaaa0a61d925a&q=75"></div><p align="center"><em>出国旅游似乎是不少新加坡人每年的“例行公事”。</em></p>
 
 出国旅游似乎是不少新加坡人每年的“例行公事”。（联合早报）
 
@@ -6438,7 +6438,7 @@ GUSTO于2009年启动，对本地孕妇的健康状况及产后子女的发育�
 
 整体而言，有近三分之二（65%）本地受访者认为，旅游费用的增加影响了他们的旅游计划。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/4f7d38564ec47d5dcdf92424dafbc1d2cfe3ed71f4b1b3c1a1c1895849086114?w=1200&ssl=1&quality=75"></div><p align="center"><em>旅游费用也在“通胀”，就连廉价航空的机票价格也让人“体感”增加不少。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F4f7d38564ec47d5dcdf92424dafbc1d2cfe3ed71f4b1b3c1a1c1895849086114&q=75"></div><p align="center"><em>旅游费用也在“通胀”，就连廉价航空的机票价格也让人“体感”增加不少。</em></p>
 
 旅游费用也在“通胀”，就连廉价航空的机票价格也让人“体感”增加不少。（联合早报）
 
@@ -6462,7 +6462,7 @@ YouGov调查显示，新加坡人旅游的省钱妙招依次为 在非旅游旺�
 
 如果情况延续，说不定马国的性价比在明年的调查会因此滑落不少？
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/5cad709dfce4580a3ecae8382e72a7016d27977febe414563fac88afae442c08?w=1200&ssl=1&quality=75"></div><p align="center"><em>随着马国连接新山及吉隆坡的双轨电动火车开跑，前往马国探索更多旅游景点的新加坡人会不会随之增加，值得进一步观察。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F5cad709dfce4580a3ecae8382e72a7016d27977febe414563fac88afae442c08&q=75"></div><p align="center"><em>随着马国连接新山及吉隆坡的双轨电动火车开跑，前往马国探索更多旅游景点的新加坡人会不会随之增加，值得进一步观察。</em></p>
 
 随着马国连接新山及吉隆坡的双轨电动火车开跑，前往马国探索更多旅游景点的新加坡人会不会随之增加，值得进一步观察。（联合早报）
 
@@ -6482,7 +6482,7 @@ YouGov调查显示，新加坡人旅游的省钱妙招依次为 在非旅游旺�
 
 上述原因，相信是中国及马国在新加坡人旅游印象分中大进补的关键。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/bd69cee7787eb40597aa013517b29eee9f3313fa37ea059449f90f11cb3ab0ad?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国如今已成为不少新加坡人青睐的旅游目的地。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fbd69cee7787eb40597aa013517b29eee9f3313fa37ea059449f90f11cb3ab0ad&q=75"></div><p align="center"><em>中国如今已成为不少新加坡人青睐的旅游目的地。</em></p>
 
 中国如今已成为不少新加坡人青睐的旅游目的地。（路透社）
 
@@ -6506,13 +6506,13 @@ YouGov的这项调查于今年10月20日至11月11日进行，一共有1006名�
 
 *2025-12-12 15:00｜张丽苹*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/69ddddd5b75c7f31797b1edafffe9c2edc6e542222da4ec35d7a8f114bddf7d6?w=1200&ssl=1&quality=75"></div><p align="center"><em>新加坡快递员在租屋楼下整理包裹。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F69ddddd5b75c7f31797b1edafffe9c2edc6e542222da4ec35d7a8f114bddf7d6&q=75"></div><p align="center"><em>新加坡快递员在租屋楼下整理包裹。</em></p>
 
 新加坡快递员在租屋楼下整理包裹。（SPH Media Limited）
 
 12月12日（双12）是2025年最后一个“双日促销”购物狂欢节。在这样一个快递员忙着派送包裹的日子，亚洲新闻台却刊登了一则题为 “快捷低廉快递背后的隐形代价：新加坡包裹递送员为何纷纷不干了” 的新闻。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/938172516a4b8745e41a976bf9cb7699c0bb20029c1af38bfe7d280ffd80aea6?w=1200&ssl=1&quality=75"></div><p align="center"><em>（亚洲新闻台截图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F938172516a4b8745e41a976bf9cb7699c0bb20029c1af38bfe7d280ffd80aea6&q=75"></div><p align="center"><em>（亚洲新闻台截图）</em></p>
 
 从他们访问到的快递员口中，得以一窥这群在新加坡统称为平台员工（platform workers）鲜为人知的收入情况。
 
@@ -6534,7 +6534,7 @@ YouGov的这项调查于今年10月20日至11月11日进行，一共有1006名�
 
 还有一家警告快递员在派送“特殊取件”（special handling parcels）时，一定要另外发短信通知顾客，一旦忘记就 必须支付1000新元罚金 ，而且是强制要求，没有商量的余地，也无法驳斥。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/7255c95d03cbce4b8f3d69ce600c0b99b83f643bd5fb8ff732742bcab9e82255?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年11月9日，一名快递员在兀兰递送包裹。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F7255c95d03cbce4b8f3d69ce600c0b99b83f643bd5fb8ff732742bcab9e82255&q=75"></div><p align="center"><em>2025年11月9日，一名快递员在兀兰递送包裹。</em></p>
 
 2025年11月9日，一名快递员在兀兰递送包裹。（联合早报）
 
@@ -6566,7 +6566,7 @@ Talya则希望新加坡人能够尽快改变“顾客为王”的观念，不要
 
 “我觉得很不幸的是，有些顾客瞧不起快递员，认为他们的身份与工作低贱，完全没有意识到他们的重要性。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/65ae6bdb3ee202a74dec5a510a8d54d6dbd727366913b95e5937b1cf14d5eede?w=1200&ssl=1&quality=75"></div><p align="center"><em>政府组屋底层摆放一地，等着派送的包裹。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F65ae6bdb3ee202a74dec5a510a8d54d6dbd727366913b95e5937b1cf14d5eede&q=75"></div><p align="center"><em>政府组屋底层摆放一地，等着派送的包裹。</em></p>
 
 政府组屋底层摆放一地，等着派送的包裹。（STOMP）
 
@@ -6580,7 +6580,7 @@ Talya则希望新加坡人能够尽快改变“顾客为王”的观念，不要
 
 一旦有外籍客工被发现非法从事平台工作，他们将面对最高2万新元罚款，或最长2年监禁，或两者兼施，并可能被禁止入境新加坡。教唆怂恿他们这么做的新加坡人，也必须面对同样刑罚。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/c26736eb9a4139601c6acfec266f45c8ad24988d4259427270c3d84478b72fdf?w=1200&ssl=1&quality=75"></div><p align="center"><em>有网民在脸书上传2025年农历新年期间，组屋楼下的“包裹山”。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fc26736eb9a4139601c6acfec266f45c8ad24988d4259427270c3d84478b72fdf&q=75"></div><p align="center"><em>有网民在脸书上传2025年农历新年期间，组屋楼下的“包裹山”。</em></p>
 
 有网民在脸书上传2025年农历新年期间，组屋楼下的“包裹山”。（Andrews Xavier ）
 
@@ -6814,7 +6814,7 @@ Daniel Tan没有对此表态，但刘温川表示，只要业主不涨租金，�
 
 *2025-12-10 15:14｜李国豪*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/af79d77b7a44181e05862cbcf82f45222af8e3a1ab25d366e9d2d30dc02a6d76?w=1200&ssl=1&quality=75"></div><p align="center"><em>澳洲成为首个禁止16岁以下青少年使用社媒的国家，新加坡会跟进吗？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Faf79d77b7a44181e05862cbcf82f45222af8e3a1ab25d366e9d2d30dc02a6d76&q=75"></div><p align="center"><em>澳洲成为首个禁止16岁以下青少年使用社媒的国家，新加坡会跟进吗？</em></p>
 
 澳洲成为首个禁止16岁以下青少年使用社媒的国家，新加坡会跟进吗？（联合早报）
 
@@ -6844,7 +6844,7 @@ Meta则将采用英国公司Yoti的脸部辨识技术，Yoti的人工智能据�
 
 此外，社媒平台也可能根据使用者浏览内容的习惯来“揪出”可能在当地未达合法使用社媒服务年龄的用户。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/0196044feec500ae26d6e64a9799ce5752b00b085dfd97dd37dbc9ae21491014?w=1200&ssl=1&quality=75"></div><p align="center"><em>社媒平台必须在澳洲针对用户年龄以合理步骤进行验证。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F0196044feec500ae26d6e64a9799ce5752b00b085dfd97dd37dbc9ae21491014&q=75"></div><p align="center"><em>社媒平台必须在澳洲针对用户年龄以合理步骤进行验证。</em></p>
 
 社媒平台必须在澳洲针对用户年龄以合理步骤进行验证。（路透社）
 
@@ -6856,7 +6856,7 @@ Meta则将采用英国公司Yoti的脸部辨识技术，Yoti的人工智能据�
 
 同时，反对者也指出，禁令或导致青少年被剥夺言论表达自由及社交渠道，进而陷入更深层的心理及社交压力。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/2f58470213d919403a3416757ee3f82c30d7e5e250183cc27d20b5e24110fdd8?w=1200&ssl=1&quality=75"></div><p align="center"><em>关于禁止16岁以下青少年使用社媒的利弊，澳洲社会及全球各地目前仍未有较大共识。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F2f58470213d919403a3416757ee3f82c30d7e5e250183cc27d20b5e24110fdd8&q=75"></div><p align="center"><em>关于禁止16岁以下青少年使用社媒的利弊，澳洲社会及全球各地目前仍未有较大共识。</em></p>
 
 关于禁止16岁以下青少年使用社媒的利弊，澳洲社会及全球各地目前仍未有较大共识。（路透社）
 
@@ -6872,7 +6872,7 @@ Meta则将采用英国公司Yoti的脸部辨识技术，Yoti的人工智能据�
 
 大多数本地家长都会尝试引导孩子使用电子设备，但只有37%的家长对自己引导孩子的能力有信心。因此，有超过半数的家长希望政府给予更多支持，以协助他们管理孩子的数码活动。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/1070d1dd2fdf64ac96d0221e33a15dce540a49709f123446ae28e3bbacdfb982?w=1200&ssl=1&quality=75"></div><p align="center"><em>如何防止青少年被网络上的有害内容荼毒，是各国政府都很头痛的问题。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F1070d1dd2fdf64ac96d0221e33a15dce540a49709f123446ae28e3bbacdfb982&q=75"></div><p align="center"><em>如何防止青少年被网络上的有害内容荼毒，是各国政府都很头痛的问题。</em></p>
 
 如何防止青少年被网络上的有害内容荼毒，是各国政府都很头痛的问题。（海峡时报）
 
@@ -6888,7 +6888,7 @@ Meta则将采用英国公司Yoti的脸部辨识技术，Yoti的人工智能据�
 
 *2025-12-09 11:30｜红蚂蚁团队*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/b153b91ef3ef4afdecccd7eb3d74e42d1f207574aec445d6123fc96e38f23bff?w=1200&ssl=1&quality=75"></div><p align="center"><em>缅甸当局在今年11月的执法行动中缴获近一万个手机和电子设备。诈骗园区内的办公室墙上还贴有“拼搏上进、实现梦想”的激励标语。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fb153b91ef3ef4afdecccd7eb3d74e42d1f207574aec445d6123fc96e38f23bff&q=75"></div><p align="center"><em>缅甸当局在今年11月的执法行动中缴获近一万个手机和电子设备。诈骗园区内的办公室墙上还贴有“拼搏上进、实现梦想”的激励标语。</em></p>
 
 缅甸当局在今年11月的执法行动中缴获近一万个手机和电子设备。诈骗园区内的办公室墙上还贴有“拼搏上进、实现梦想”的激励标语。（脸书截图）
 
@@ -6898,7 +6898,7 @@ Meta则将采用英国公司Yoti的脸部辨识技术，Yoti的人工智能据�
 
 杰森说，这一大批人返回中国后，因为有案底难以找到正当职业。但是在犯罪集团眼里，他们的案底却是最佳“简历”，双方皆有所求，一拍即合，于是多数都重操旧业。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/8fb5f6a67b411ba4adb122cf640243f7c3daea08530703a5907f52933e805cf7?w=1200&ssl=1&quality=75"></div><p align="center"><em>“全球打击跨国有组织犯罪倡议”（Global Initiative Against Transnational Organized Crime，简称GIATOC）高级专家杰森·托尔（Jason Tower）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F8fb5f6a67b411ba4adb122cf640243f7c3daea08530703a5907f52933e805cf7&q=75"></div><p align="center"><em>“全球打击跨国有组织犯罪倡议”（Global Initiative Against Transnational Organized Crime，简称GIATOC）高级专家杰森·托尔（Jason Tower）。</em></p>
 
 “全球打击跨国有组织犯罪倡议”（Global Initiative Against Transnational Organized Crime，简称GIATOC）高级专家杰森·托尔（Jason Tower）。（美国之声）
 
@@ -6914,7 +6914,7 @@ Meta则将采用英国公司Yoti的脸部辨识技术，Yoti的人工智能据�
 
 公安部强调，这些犯罪嫌疑人 在境外势力庇护下 ，组织招募人员， 长期实施针对中国公民 的电信网络诈骗犯罪活动，诈骗数额巨大，性质极其恶劣。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/c870fb764a2a0999035579c42907ea9dab7519fa32912588bf526f04dd4b4e27?w=1200&ssl=1&quality=75"></div><p align="center"><em>（微信公众号：公安部）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fc870fb764a2a0999035579c42907ea9dab7519fa32912588bf526f04dd4b4e27&q=75"></div><p align="center"><em>（微信公众号：公安部）</em></p>
 
 联合国报告的数据显示，2023年在东南亚和东亚地区被诈骗的受害者，受骗金额高达到370亿美元。
 
@@ -6922,7 +6922,7 @@ Meta则将采用英国公司Yoti的脸部辨识技术，Yoti的人工智能据�
 
 “我当时也是鬼迷心窍了， 以为中国人不骗中国人，只骗外国人就没人管 ，然后就想试试，没想到这么快就被警察抓住了，现在也是非常后悔。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/b182cbe355d63b6254f0adf8d8d05c7cce28e23fae518785167e6f060cf19d38?w=1200&ssl=1&quality=75"></div><p align="center"><em>《缅甸环球新光报》称，持柬埔寨护照的中国公民佘智江名下的“亚太新城”，是运营水沟谷地区诈骗园区的“涉案公司”。图为缅军政府11月18日到水沟谷的诈骗园区展开突袭行动后，现场一片狼藉。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fb182cbe355d63b6254f0adf8d8d05c7cce28e23fae518785167e6f060cf19d38&q=75"></div><p align="center"><em>《缅甸环球新光报》称，持柬埔寨护照的中国公民佘智江名下的“亚太新城”，是运营水沟谷地区诈骗园区的“涉案公司”。图为缅军政府11月18日到水沟谷的诈骗园区展开突袭行动后，现场一片狼藉。</em></p>
 
 《缅甸环球新光报》称，持柬埔寨护照的中国公民佘智江名下的“亚太新城”，是运营水沟谷地区诈骗园区的“涉案公司”。图为缅军政府11月18日到水沟谷的诈骗园区展开突袭行动后，现场一片狼藉。（脸书截图）
 
@@ -6938,7 +6938,7 @@ Meta则将采用英国公司Yoti的脸部辨识技术，Yoti的人工智能据�
 
 美国官员预测，美国人在2024年被诈骗了约100亿美元，金额比2023年增加了66%。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/5cf224070077eb930226039ef6825cf06c6ad492aab9f8557797710b704c2698?w=1200&ssl=1&quality=75"></div><p align="center"><em>今年5月在新加坡被冒充“中国官员”的人骗走4万新元的男子受访时透露，对方告诉他，他的银行卡涉嫌洗钱，必须提交7万新元的保释费，情急之下他就转了4万元给骗子。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F5cf224070077eb930226039ef6825cf06c6ad492aab9f8557797710b704c2698&q=75"></div><p align="center"><em>今年5月在新加坡被冒充“中国官员”的人骗走4万新元的男子受访时透露，对方告诉他，他的银行卡涉嫌洗钱，必须提交7万新元的保释费，情急之下他就转了4万元给骗子。</em></p>
 
 今年5月在新加坡被冒充“中国官员”的人骗走4万新元的男子受访时透露，对方告诉他，他的银行卡涉嫌洗钱，必须提交7万新元的保释费，情急之下他就转了4万元给骗子。（海峡时报）
 
@@ -7030,7 +7030,7 @@ HIP必须获得75%合格屋主投赞成票，才能进行。
 
 *2025-12-08 12:48｜李国豪*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/3bde3ec552325861196cc529723459753c0e8fed00a5d95e2fb17388cd71be9e?w=1200&ssl=1&quality=75"></div><p align="center"><em>新柔地铁预计将在明年底正式通车。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F3bde3ec552325861196cc529723459753c0e8fed00a5d95e2fb17388cd71be9e&q=75"></div><p align="center"><em>新柔地铁预计将在明年底正式通车。</em></p>
 
 新柔地铁预计将在明年底正式通车。（联合早报）
 
@@ -7052,7 +7052,7 @@ HIP必须获得75%合格屋主投赞成票，才能进行。
 
 现行制度下，新马跨境德士只能在自己国家任何地点接载顾客，过了关卡后，只能到固定载客点放乘客下车。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/3ab41f6ef4c09a543ceb111e5d70cd50d79029212c5179e96512ef3bc2e78663?w=1200&ssl=1&quality=75"></div><p align="center"><em>新措施落实后，马国德士入境新加坡后，也将能在万山街德士站以外的地点让乘客下车。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F3ab41f6ef4c09a543ceb111e5d70cd50d79029212c5179e96512ef3bc2e78663&q=75"></div><p align="center"><em>新措施落实后，马国德士入境新加坡后，也将能在万山街德士站以外的地点让乘客下车。</em></p>
 
 新措施落实后，马国德士入境新加坡后，也将能在万山街德士站以外的地点让乘客下车。（联合早报）
 
@@ -7082,7 +7082,7 @@ HIP必须获得75%合格屋主投赞成票，才能进行。
 
 否则，若欲提高司机在高峰时间载客的意愿，当局或许也可考虑引入类似私召车平台Grab的系统，根据交通情况及供需状况调整价格，如此一来，至少能确保定价过程透明化，而非任司机漫天开价，予取予求。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/a5a492beae87d4856a50fe4879097e445c4e79810c9b1f04050d59d2ea8eb6db?w=1200&ssl=1&quality=75"></div><p align="center"><em>过去已有不少民众分享在新山拉庆中央车站搭乘跨境德士的不愉快经验，包括司机故意不在特定时段开车，或要求高于固定费率的车价。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fa5a492beae87d4856a50fe4879097e445c4e79810c9b1f04050d59d2ea8eb6db&q=75"></div><p align="center"><em>过去已有不少民众分享在新山拉庆中央车站搭乘跨境德士的不愉快经验，包括司机故意不在特定时段开车，或要求高于固定费率的车价。</em></p>
 
 过去已有不少民众分享在新山拉庆中央车站搭乘跨境德士的不愉快经验，包括司机故意不在特定时段开车，或要求高于固定费率的车价。（星报）
 
@@ -7100,7 +7100,7 @@ HIP必须获得75%合格屋主投赞成票，才能进行。
 
 但如此一来，突然多出的人潮及车流，势必会加剧交通拥堵的情况。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/bfedbc6b6bd96b8c3bd93507f9e9e5ef90e7d2b2b5428e15d4b868944718a253?w=1200&ssl=1&quality=75"></div><p align="center"><em>交通堵塞已是新山的常年沉疴。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fbfedbc6b6bd96b8c3bd93507f9e9e5ef90e7d2b2b5428e15d4b868944718a253&q=75"></div><p align="center"><em>交通堵塞已是新山的常年沉疴。</em></p>
 
 交通堵塞已是新山的常年沉疴。（商业时报）
 
@@ -7118,7 +7118,7 @@ HIP必须获得75%合格屋主投赞成票，才能进行。
 
 *2025-12-05 15:45｜李国豪*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/dea51db9ee4a98f448385239d4d2976cb7df55f4a2f93d71fd20761c4b52da54?w=1200&ssl=1&quality=75"></div><p align="center"><em>香港日前发生数十年来最严重的火患。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fdea51db9ee4a98f448385239d4d2976cb7df55f4a2f93d71fd20761c4b52da54&q=75"></div><p align="center"><em>香港日前发生数十年来最严重的火患。</em></p>
 
 香港日前发生数十年来最严重的火患。（路透社）
 
@@ -7134,7 +7134,7 @@ HIP必须获得75%合格屋主投赞成票，才能进行。
 
 针对民间要求究责、追查真相、检讨制度缺失的声音，港府的回应，是以国安为由，逮捕追责人士、打击质疑。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/b7b59858e26aab36c8ccce3cee45cb78f0c675465e2f18947bf12175d74d36a1?w=1200&ssl=1&quality=75"></div><p align="center"><em>宏福苑大火引发香港社会对建筑安全及监管缺失的担忧。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fb7b59858e26aab36c8ccce3cee45cb78f0c675465e2f18947bf12175d74d36a1&q=75"></div><p align="center"><em>宏福苑大火引发香港社会对建筑安全及监管缺失的担忧。</em></p>
 
 宏福苑大火引发香港社会对建筑安全及监管缺失的担忧。（路透社）
 
@@ -7152,7 +7152,7 @@ HIP必须获得75%合格屋主投赞成票，才能进行。
 
 浸大校方更于昨日（4日）宣布无限期暂停学生会运作，并接管学生会管理的设施。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/15de0bf750471a74c46a830557da3280e02c2f9d16d31fdfa39859ba6828c495?w=1200&ssl=1&quality=75"></div><p align="center"><em>浸会大学学生会悼念死者及要求伸张公义标语的告示板已被校方使用俗称“水马”的路障封堵。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F15de0bf750471a74c46a830557da3280e02c2f9d16d31fdfa39859ba6828c495&q=75"></div><p align="center"><em>浸会大学学生会悼念死者及要求伸张公义标语的告示板已被校方使用俗称“水马”的路障封堵。</em></p>
 
 浸会大学学生会悼念死者及要求伸张公义标语的告示板已被校方使用俗称“水马”的路障封堵。（法新社）
 
@@ -7166,7 +7166,7 @@ HIP必须获得75%合格屋主投赞成票，才能进行。
 
 一些评论指出，这处处是中国大陆式灾情管理的斧凿痕迹，“稳定压倒一切”的意味不言而喻。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/0b8297328c6c2ad1773d16b255977c4695f39ef9ec4f20dc5f4d7ec3b1e35145?w=1200&ssl=1&quality=75"></div><p align="center"><em>香港当局火速压制民间诉求，显示其维稳大于一切的思路。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F0b8297328c6c2ad1773d16b255977c4695f39ef9ec4f20dc5f4d7ec3b1e35145&q=75"></div><p align="center"><em>香港当局火速压制民间诉求，显示其维稳大于一切的思路。</em></p>
 
 香港当局火速压制民间诉求，显示其维稳大于一切的思路。（路透社）
 
@@ -7282,7 +7282,7 @@ HIP必须获得75%合格屋主投赞成票，才能进行。
 
 *2025-12-04｜张丽苹*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/0698612b29b580909c41fb272a58d75cea3331030737d06e2e0f9e038a44c7ff?w=1200&ssl=1&quality=75"></div><p align="center"><em>（示意图）樟宜机场第四搭客大厦的行李传送带。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F0698612b29b580909c41fb272a58d75cea3331030737d06e2e0f9e038a44c7ff&q=75"></div><p align="center"><em>（示意图）樟宜机场第四搭客大厦的行李传送带。</em></p>
 
 （示意图）樟宜机场第四搭客大厦的行李传送带。（联合早报）
 
@@ -7290,7 +7290,7 @@ HIP必须获得75%合格屋主投赞成票，才能进行。
 
 Cheong Kah Wai 11月21日致函《海峡时报》称自己乘坐新航SQ11航班在11月17日凌晨12时37分抵达新加坡樟宜机场后，入境手续非常迅速，但是直至凌晨1时12分，仍有多名机上乘客站在行李传送带旁一脸不耐烦地等待行李传送出来。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/5ac110a40c491db8f34cdf2715561bc63fa8b85605e66bda2ebc04e744708a13?w=1200&ssl=1&quality=75"></div><p align="center"><em>读者 Cheong Kah Wai 投函《海峡时报》申诉樟宜机场“出行李”的速度需得到重视。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F5ac110a40c491db8f34cdf2715561bc63fa8b85605e66bda2ebc04e744708a13&q=75"></div><p align="center"><em>读者 Cheong Kah Wai 投函《海峡时报》申诉樟宜机场“出行李”的速度需得到重视。</em></p>
 
 读者 Cheong Kah Wai 投函《海峡时报》申诉樟宜机场“出行李”的速度需得到重视。（海峡时报截图）
 
@@ -7306,13 +7306,13 @@ Cheong Kah Wai 11月21日致函《海峡时报》称自己乘坐新航SQ11航班
 
 樟宜机场集团机场运营控制中心高级副总裁奥利弗·基瑟韦特（Oliver Kiesewetter）昨天（12月3日）在《海峡时报》回复 Cheong Kah Wai 时道歉并解释说，机场展开调查后发现，11月17日凌晨，在第一批托运行李抵达行李传送带后，行李处理团队出现了一次人为失误，导致第二批行李延迟送达。不过，他没有进一步说明人为失误是什么。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/d99d2b8e36cebc4d5aebb78d064ab89b4d06219ea88d06d29a797a3eb51bd088?w=1200&ssl=1&quality=75"></div><p align="center"><em>樟宜机场集团机场运营控制中心高级副总裁奥利弗·基瑟韦特（Oliver Kiesewetter）答复Cheong Kah Wai 时道歉。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fd99d2b8e36cebc4d5aebb78d064ab89b4d06219ea88d06d29a797a3eb51bd088&q=75"></div><p align="center"><em>樟宜机场集团机场运营控制中心高级副总裁奥利弗·基瑟韦特（Oliver Kiesewetter）答复Cheong Kah Wai 时道歉。</em></p>
 
 “当航班抵达樟宜机场时，地面工作人员会立即从机上卸下行李，并运送至行李传送带供乘客领取。然而，这个过程所需的时间可能会受到诸如运作上的临时紧急情况、恶劣天气以及雷击风险等因素的影响而出现延迟。”
 
 他指出，樟宜机场一直都在监控所有到达航班的行李交付情况，并将与机场合作伙伴密切合作，持续改进行李操作流程，确保为所有旅客提供顺畅的体验。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/5324d0465f20c53a941f8ef2905ecb2b49d6f62bef9956fc430c2a39120f6c76?w=1200&ssl=1&quality=75"></div><p align="center"><em>樟宜机场。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F5324d0465f20c53a941f8ef2905ecb2b49d6f62bef9956fc430c2a39120f6c76&q=75"></div><p align="center"><em>樟宜机场。</em></p>
 
 樟宜机场。（海峡时报）
 
@@ -7328,19 +7328,19 @@ Cheong Kah Wai 11月21日致函《海峡时报》称自己乘坐新航SQ11航班
 
 “行李在飞机停靠后的40分钟才全部出现。考虑到他们需要卸货再运送过来，实际上已经很快了！”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/aac89d72757e60e818c772e00d901ce9c329e331094ee582c9cb0424718f7267?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Faac89d72757e60e818c772e00d901ce9c329e331094ee582c9cb0424718f7267&q=75"></div>
 
 “不是行李出来的速度变慢了，是办理入境手续的时间变快了。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/c250b9d10d951ea06e001414e5ecf6ff27aaafcbfae566c9fa361d7fc1157cb8?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fc250b9d10d951ea06e001414e5ecf6ff27aaafcbfae566c9fa361d7fc1157cb8&q=75"></div>
 
 “这根本不慢啊……樟宜机场的整个入境通关流程快得惊人。从我下飞机的那一刻起，如果我有行李的话，通常40分钟内就能坐上德士。羽田机场要花我60到90分钟，成田机场则要90分钟。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/58676714c68d1c03b034df310f3aeff277550994ba2bea165ddc2b77a77e605f?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F58676714c68d1c03b034df310f3aeff277550994ba2bea165ddc2b77a77e605f&q=75"></div>
 
 “哈哈，几个月前我飞到羽田机场的时候，光是入境通关手续就花了大约一个半小时，因为他们几乎没有开放多少柜台。所以看到我们的行李已经在传送带上整齐地摆放着，我一点也不惊讶。在樟宜机场，从下飞机到完成通关手续只需大概15分钟，其中大部分时间还是从登机口走到入境大厅的路程。我宁愿坐下来等我的行李，也不愿站着排长龙等待过关。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/639faea1562c8fb16a1982dc68ce6ee41d0f25725e885b0ead753521cc5f6f0f?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F639faea1562c8fb16a1982dc68ce6ee41d0f25725e885b0ead753521cc5f6f0f&q=75"></div>
 
 看来，我们心里觉得樟宜机场行李出得慢，但在大多数外国游客眼里，速度已经算快了。
 
@@ -7422,7 +7422,7 @@ SMRT脸书等官方渠道若“无声无息”，乘客就只有在抵达地铁�
 
 *2025-12-02 14:49｜李国豪*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/751c66a8b368d2675b1486a45e057f9d97617751a73176024681a289451dcfe5?w=1200&ssl=1&quality=75"></div><p align="center"><em>每年12月是新加坡的旅游旺季之一。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F751c66a8b368d2675b1486a45e057f9d97617751a73176024681a289451dcfe5&q=75"></div><p align="center"><em>每年12月是新加坡的旅游旺季之一。</em></p>
 
 每年12月是新加坡的旅游旺季之一。（联合早报）
 
@@ -7438,13 +7438,13 @@ SMRT脸书等官方渠道若“无声无息”，乘客就只有在抵达地铁�
 
 此消彼长，“外国游客比本地人还多”虽是夸张比喻，却也非无的放矢。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/ebdecc0b588efcbc204b081cac77029bfc114702c3ca4bbb1d8e48599b0cfe9c?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Febdecc0b588efcbc204b081cac77029bfc114702c3ca4bbb1d8e48599b0cfe9c&q=75"></div>
 
 一年将尽，作为传统旅游旺季，12月的游客人数将决定新加坡旅游业的全年成绩单是否足够亮眼。
 
 本地旅游相关产业，包括酒店、零售及餐饮业者也都已摩拳擦掌，希望在12月上演业绩大爆发的“传统好戏”，好好冲刺一番。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/0133020cd2e34769e938659bc7a05558e5029c75c5cc46e879149b88558c296a?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F0133020cd2e34769e938659bc7a05558e5029c75c5cc46e879149b88558c296a&q=75"></div>
 
 每年12月是新加坡的旅游旺季之一。（海峡时报）
 
@@ -7462,7 +7462,7 @@ SMRT脸书等官方渠道若“无声无息”，乘客就只有在抵达地铁�
 
 星展集团上周发布的一份分析报告就指出，新加坡或将渔翁得利，不去日本的部分中国游客，可能转而前来本地旅游。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/7a2877e64c63322297494248c1415e5734dc2872c6b43616fc4539a568e17c89?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国日前对日本祭出旅游警告。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F7a2877e64c63322297494248c1415e5734dc2872c6b43616fc4539a568e17c89&q=75"></div><p align="center"><em>中国日前对日本祭出旅游警告。</em></p>
 
 中国日前对日本祭出旅游警告。（路透社）
 
@@ -7476,11 +7476,11 @@ SMRT脸书等官方渠道若“无声无息”，乘客就只有在抵达地铁�
 
 “新加坡人赚到了，现在我们去日本可以享受难得清静了哈哈！”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/e8931ba6331cdc12c545cdc1359ebc21d7aefcb4b0b34d7df5f819757dfccf6e?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fe8931ba6331cdc12c545cdc1359ebc21d7aefcb4b0b34d7df5f819757dfccf6e&q=75"></div>
 
 还有网民建议中国游客不妨考虑去马国，旅游花费低，性价比高。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/7cd7322f110fef48447b8e04d12bf80223ef6ecf21d0ee9c0e0758d382f3f244?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F7cd7322f110fef48447b8e04d12bf80223ef6ecf21d0ee9c0e0758d382f3f244&q=75"></div>
 
 无论如何，调侃归调侃，相信大多数人反感的都是各别旅客的不文明行为，而非国籍本身。
 

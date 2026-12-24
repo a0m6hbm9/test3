@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-24T08:36:00+00:00</updated>
+  <updated>2026-12-24T10:38:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,28 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/afghanistan-claims-retaliatory-strikes-on-pakistan/a-80290910?maca=en-rss-en-all-1573-rdf</id>
+    <title>Afghanistan claims retaliatory strikes on Pakistan</title>
+    <updated>2026-12-24T10:38:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Kabul said it carried out overnight strikes on Pakistani intelligence site following deadly Pakistani airstrikes, renewing tensions between the neighbors.
+</p>]]></content>
+    <link href="https://www.dw.com/en/afghanistan-claims-retaliatory-strikes-on-pakistan/a-80290910?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Kabul said it carried out overnight strikes on Pakistani intelligence site following deadly Pakistani airstrikes, renewing tensions between the neighbors.</summary>
+    <category term="News"/>
+    <published>2026-12-24T10:38:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dw.com/en/ukraine-war-kyiv-and-european-allies-call-for-extending-two-day-truce/live-80289926?maca=en-rss-en-all-1573-rdf</id>
+    <title>Ukraine war: Kyiv and European allies call for extending two-day truce</title>
+    <updated>2026-12-24T09:50:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Ukraine and several European countries want the ceasefire to be extended for two weeks, until after Orthodox Christmas. DW has more.
+</p>]]></content>
+    <link href="https://www.dw.com/en/ukraine-war-kyiv-and-european-allies-call-for-extending-two-day-truce/live-80289926?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Ukraine and several European countries want the ceasefire to be extended for two weeks, until after Orthodox Christmas. DW has more.</summary>
+    <category term="News"/>
+    <published>2026-12-24T09:50:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/india-news-dense-fog-descends-over-new-delhi/live-80290669?maca=en-rss-en-all-1573-rdf</id>
     <title>India news: Dense fog descends over New Delhi</title>
@@ -64,17 +86,6 @@
     <summary>In his final Christmas address as German president, Frank-Walter Steinmeier expressed his gratitude to those who help others in society and said German democracy is "stronger" than some might think.</summary>
     <category term="News"/>
     <published>2026-12-23T23:04:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/ukraine-christmas-holiday-ceasefire-goes-into-effect/live-80289926?maca=en-rss-en-all-1573-rdf</id>
-    <title>Ukraine: Christmas holiday ceasefire goes into effect</title>
-    <updated>2026-12-23T21:24:00+00:00</updated>
-    <content type="html"><![CDATA[<p>A much-awaited Christmas ceasefire has gone into effect in Ukraine. The hours leading up to the break were anything but peaceful, however, with Russia pummeling the capital, Kyiv.
-</p>]]></content>
-    <link href="https://www.dw.com/en/ukraine-christmas-holiday-ceasefire-goes-into-effect/live-80289926?maca=en-rss-en-all-1573-rdf"/>
-    <summary>A much-awaited Christmas ceasefire has gone into effect in Ukraine. The hours leading up to the break were anything but peaceful, however, with Russia pummeling the capital, Kyiv.</summary>
-    <category term="News"/>
-    <published>2026-12-23T21:24:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/el-nino-fueled-mudslides-kill-dozens-in-peru/a-80289829?maca=en-rss-en-all-1573-rdf</id>
@@ -218,17 +229,6 @@
     <summary>Being lonely is never easy, but it can be especially painful at Christmas. DW has been finding out how loneliness affects us, and what we can do about it.</summary>
     <category term="Germany"/>
     <published>2026-12-23T08:37:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/india-bangladesh-ties-turn-icy-as-​sheikh-hasina-plans-return/live-80283622?maca=en-rss-en-all-1573-rdf</id>
-    <title>India-Bangladesh ties turn icy as ​Sheikh Hasina plans return</title>
-    <updated>2026-12-23T08:25:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Sheikh Hasina says she will return to Bangladesh between December 25 and 27. Meanwhile, rescue operations continue in the aftermath of the coal mine blast in West Bengal.
-</p>]]></content>
-    <link href="https://www.dw.com/en/india-bangladesh-ties-turn-icy-as-​sheikh-hasina-plans-return/live-80283622?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Sheikh Hasina says she will return to Bangladesh between December 25 and 27. Meanwhile, rescue operations continue in the aftermath of the coal mine blast in West Bengal.</summary>
-    <category term="News"/>
-    <published>2026-12-23T08:25:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/christmas-comes-early-for-spain-s-el-gordo-lottery-winners/a-80281974?maca=en-rss-en-all-1573-rdf</id>

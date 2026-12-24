@@ -10,13 +10,11 @@
 ---
 ### 資料外洩｜IKEA 物流供應商系統被入侵　逾 1.6 萬名顧客受影響
 
-*2026-12-24 13:42*
+*2026-12-24 13:42｜更新：2026-12-24 13:53｜集誌社記者*
 
 香港人個人資料外洩「無止境」，平安夜再添一宗，今次是家品零售企業 IKEA。 香港 IKEA 今（24日） 在網站發「重要通知」 ，提醒顧客小心冒充 IKEA 職員的來電及訊息，指公司物流服務供應商系統遭入侵，事件影響逾 1.6 萬名在 11 月底至 12 月中下單並安排送貨顧問，外洩資料或涉及顧客姓名、電話、地址、訂單編號等。
 
-_香港 IKEA 今在網站發重要通知，指物流供應商系統被入侵，逾 1.6 萬名顧客資料或外洩。（網站截圖）_
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/ikea-1024x608.jpeg"></div>
+香港 IKEA 今在網站發重要通知，指物流供應商系統被入侵，逾 1.6 萬名顧客資料或外洩。（網站截圖）
 
 香港 IKEA 指近日收到顧客反映，有人在可疑來電或訊息中提及顧客訂單資料，調查後發現香港 IKEA 系統沒被入侵證據；但在 12 月 15 日確認，第三方物流服務供應商的送貨及車隊管理系統遭未經授權存取，涉及資料或包括顧客姓名、電話號碼、送貨地址、訂單編號及購買產品資料，但不涉及銀行帳戶或信用卡資料。
 
@@ -28,47 +26,113 @@ _香港 IKEA 今在網站發重要通知，指物流供應商系統被入侵，�
 
 陳兩儀又指，涉事機構未有聯絡提供協助；翻查資料，他曾在網上透露該傢俬店為 IKEA。
 
-
----
-### 圖輯｜燈光夢裡人
-
-*2026-12-24 13:12｜集誌社記者*
-
-燈裏面有人，在中區古蹟大館，有多項具節日氣氛的活動，其中《燈光夢裡人》，約 30 分鐘的演出，表演者踏上高蹺，燈光閃閃，為觀眾帶來結合高蹺、雜耍、街頭劇場的演出。
-
-標籤：圖輯、聖誕節
+標籤：IKEA、資料外洩
 
 
 ---
 ### 香港索償協會請願　要求日本兌換軍票　還港人公道
 
-*2026-12-24 11:36｜更新：2026-12-24 11:39｜集誌社記者*
+*2026-12-24 11:36*
 
-香港索償協會，今（24日）早上，到日本駐港總領事館的地下指定示威區集會，協會指今年是日本侵佔香港 85 周年，要求日本政府盡快兌換軍票，還港人公道，並指強烈反對日本新軍國主義復辟。協會指，日本軍政府在 1941 年 12 月 25 日佔領香港，在1 942 年 1 月發行軍票，強迫全港市民兑换，最初兌換率為兩元港幣兌一元軍票，及後兑换率調整為四元港幣兌換一元軍票。協會指，日本政府戰敗投降後，至今仍迴避軍票問題，又指日本政府最近放寬修改安保三文件，積極復辟新軍國主義，協會表示堅決反對。
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png"></div>
 
-標籤：圖輯
+專業傳承 在地記錄
 
+Search
 
----
-### 47人案｜11 名被告申終極上訴　終院批上訴許可　排期 2027.4.7 聆訊
+* 影像 * 2026-12-24 * 11:36 am * 集誌社記者
 
-*2026-12-24 10:40｜更新：2026-12-24 10:49｜集誌社記者*
+分享：
 
-47 人案 45 名被告串謀顛覆國家政權罪成，其中 11 人申請終極上訴許可，終審法院今（24 日）不開庭，頒下書面判詞，各被告未有到庭，多國駐港領事館則派代表到法院。終院就四項法律議題批出上訴許可，排期 2027 年 4 月 7 日聆訊，至於就「不干預原則」是否適用的問題則拒絕。另就 8 名被告爭議案件涉實質及嚴重不公，終院認為沒有任何申請顯示可合理爭辯，拒絕所有申請；亦拒絕兩項有關刑期上訴的申請。終院又指，不會容許與訟人士僅因寄望法院有不同看法而重開或容許案件重新爭辯。
+香港索償協會，今（24日）早上，到日本駐港總領事館的地下指定示威區集會，協會指今年是日本侵佔香港 85 周年，要求日本政府盡快兌換軍票，還港人公道，並指強烈反對日本新軍國主義復辟。
 
-終院今頒下書面判詞，未有開庭，多名被告亦未有到庭，多國駐港領事館則派代表到法院。
+協會指，日本軍政府在 1941 年 12 月 25 日佔領香港，在1 942 年 1 月發行軍票，強迫全港市民兑换，最初兌換率為兩元港幣兌一元軍票，及後兑换率調整為四元港幣兌換一元軍票。
 
-標籤：47人案、終審法院、終極上訴
+協會指，日本政府戰敗投降後，至今仍迴避軍票問題，又指日本政府最近放寬修改安保三文件，積極復辟新軍國主義，協會表示堅決反對。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261224-YIK_0524-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261224-YIK_0535-1024x800.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261224-YIK_0595-690x1024.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261224-YIK_0571-1024x732.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261224-YIK_0579-1024x749.jpeg"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261224_Airport-26-1-e1798096676949-500x263.jpeg?v=1798096682"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_9970-500x263.png"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_TaiKwun-1-1-e1798089124480-500x263.jpeg?v=1798089130"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261210-YIK_6835-500x262.jpeg"></div>
+
+* 圖輯
+
+Prev Previous 47人案｜11 名被告申終極上訴 終院批上訴許可 排期 2027.4.7 聆訊
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg"></div>
+
+一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
+
+* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
 
 
 ---
 ### 平安夜前夕　裝甲車進駐銅鑼灣　市民報佳音
 
-*2026-12-23 22:57｜更新：2026-12-23 22:58｜集誌社記者*
+*2026-12-23 22:57*
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png"></div>
+
+專業傳承 在地記錄
+
+Search
+
+* 影像 * 2026-12-23 * 10:57 pm * 集誌社記者
+
+分享：
 
 平安夜前夕，銅鑼灣崇光百貨門外，今晚（23日）有市民報佳音，送上祝福。也有人以聖誕裝扮，在街頭起舞。大時大節，狗狗也以聖誕裝行街。平均成本逾八萬元一條，在崇光門外的反恐防撞柱，經已完工。警方反恐特勤隊，及劍齒虎裝甲車，也在八時許一度進駐軒尼詩道。
 
-標籤：圖輯
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_Xmas_CWB-01-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_Xmas_CWB-27-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_Xmas_CWB-15-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_Xmas_CWB-07-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_Xmas_CWB-19-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_Xmas_CWB-22-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_Xmas_CWB-21-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261224_Airport-26-1-e1798096676949-500x263.jpeg?v=1798096682"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_9970-500x263.png"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_TaiKwun-1-1-e1798089124480-500x263.jpeg?v=1798089130"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261224-YIK_0524-1-e1798083430543-500x263.jpeg?v=1798083438"></div>
+
+* 圖輯
+
+Prev Previous 資料外洩｜外洩「無止境」 勞力士影響逾 15 萬人 民政署「人為錯誤」洩 1800 人電郵
+
+Next 47人案｜11 名被告申終極上訴 終院批上訴許可 排期 2027.4.7 聆訊 Next
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg"></div>
+
+一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
+
+* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
 
 
 ---
@@ -82,7 +146,7 @@ _香港 IKEA 今在網站發重要通知，指物流供應商系統被入侵，�
 
 公署指出，初初步資料顯示，可能有約157,050名人士受影響。他們的個人資料，可能包括姓名、香港身份證、護照號碼、相片、出生日期、地址、電郵、電話、財務資料、僱傭資料、社交媒體帳戶資料、性別及國籍等。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223192421im_/https:/thecollectivehk.com/wp-content/uploads/2026/09/DSC09648.jpeg?w=800&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261223192421im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F09%2FDSC09648.jpeg&q=75"></div>
 
 政府擬立法對洩漏資料機構罰款，對象包括政府部門，言猶在耳，即有部門洩漏資料。私隱專員公署表示，昨日（22日）接獲民政署通報，因為「人為錯誤」，約 1800名人士的電郵地址可能受影響。
 
@@ -130,31 +194,17 @@ _香港 IKEA 今在網站發重要通知，指物流供應商系統被入侵，�
 ---
 ### 膳心月餅案｜官指包裝須持食物廠牌　供應子公司屬批發須存紀錄　母公司兩罪成罰 1.2 萬考慮上訴
 
-*2026-12-23 19:13*
+*2026-12-23 19:13｜更新：2026-12-23 19:14｜集誌社記者*
 
 社企「膳心小館」2024 年被食環署查封及檢走大批月餅，母公司否認「無牌食物製造廠」等兩罪受審。案件今（23 日）於九龍城法院裁決，暫委裁判官莊保兒指火，考慮環境證據整體累積，壓倒性指向現場正進行包裝工序，非辯方所言純粹貨倉用途，加上公司逾期未提交備存紀錄，裁定兩項罪名成立，共罰款 1.2 萬元。公司義務顧問表示，對結果感無奈荒謬，會考慮上訴。
 
-遭票控「無牌食物製造廠」等兩罪
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-09-at-13.46.12-1-1024x768.jpeg"></div>
-
 膳心小館母公司「香港文網有限公司」，否認「沒按獲授權人員要求提供備存紀錄以供查閱」及「無牌食物製造廠」兩罪，指在 2024 年 8 月 30 日，未有提供 2024 年 5 月 23 日至 8 月 22 日期間，所有本地獲取或進口月餅、批發的紀錄；及於 2024 年 8 月 22 日，在九龍灣臨興街 19 號同力工業中心 B 座 5 樓 15 室，並非根據和按照署長所批出的牌照而經營食物製造廠。
-
-官：壓倒性指向現場包裝
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/09/image-7-1024x768.jpeg"></div>
 
 就「無牌食物製造廠」罪，裁判官接納控方證人證供，指涉案處所內有大批不同口味散裝月餅，雖已放入透明膠袋密封，但缺乏完整食物標籤，根據法例僅屬半製成品，須裝入有食物標籤的盒才可作商業零售用途；而現場存有大量印有營養標籤及對應口味的月餅盒，有工人集中及大量地將紙卡摺成月餅盒。
 
-包裝工序須持食物製造廠牌照
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/PHOTO-2025-09-18-05-24-15.jpg"></div>
-
 裁判官續指，雖然食環人員無親眼目睹工人將月餅入盒，但考慮環境證供整體累積，包括現場放有無標籤的散裝月餅、印有標籤的月餅盒、多名工人摺盒、附近有隨手可觸及的散裝月餅、有已入盒的月餅、有月餅送貨發票及疑似團購紀錄、同日在石硤尾「膳心小館」有標示價錢的同款月餅出售等，均壓倒性指向現場正進行包裝工序，將半製成品裝入有法定營養標籤的月餅盒。裁判官指，配製食物售給他人、包括包裝工序，須持食物製造廠牌照，不論有無爐具或封口機，凡將食品包裝或重新包裝，該處即屬食物製造廠。
 
-處所非純粹貨倉用途
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/06/0N5A8803-1024x768.jpeg"></div>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223114909im_/https://thecollectivehk.com/wp-content/uploads/2026/06/0N5A8803-1024x768.jpeg?w=800&quality=75"></div>
 
 就辯方稱處所僅用作「貨倉」，裁判官指據膳心小館商業登記，涉案處所業務性質為包裝工場和批發中心，指不論控方證人觀察、客觀環境相片或公司自述，均明顯一致指出，處所非如辯方所言純粹貨倉用途，相關抗辯理由不成立。
 
@@ -164,74 +214,94 @@ _香港 IKEA 今在網站發重要通知，指物流供應商系統被入侵，�
 
 就辯方稱涉案月餅是「自己賣畀自己」、並非分銷商，裁判官不同意，指法律上膳心小館的母公司及餐飲牌照持有公司是完全獨立實體，即使實質控制人相同也不能混為一談；而母公司將月餅供應予另一公司，已構成以批發方式供應，被告作為供應或分銷商須有相關完整紀錄。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-09-at-15.50.22-1024x768.jpeg"></div>
-
 裁判官指，食環署發出通知書有法律效力，但被告逾期未提交，又指公司有責任尋求獨立法律意見了解，不能推給執法人員，因其無責任充當法律顧問。而辯方指負責人已回覆月餅來自萬昌製造廠等，亦完全不符條例要求，相關辯解不成立。
 
-公司無作供 無證據過萬月餅屬免費派發
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-09-at-15.50.24-1024x768.jpeg"></div>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223114909im_/https:/thecollectivehk.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-09-at-15.50.24.jpeg?w=800&quality=75"></div>
 
 裁判官續指，被告公司沒作供，無證據處所多達 2349 盒月餅及 9222 個散裝月餅，均屬免費派發用途，亦無證據解釋為何安排工人在處所批量摺疊月餅紙盒，法庭不能在缺乏事實基礎下憑空推測。
 
 就兩名辯方證人供稱，膳心小館過往免費派月餅，處所內月餅非供出售。裁判官接納兩人誠實、但認為對本案無實質幫助，因兩人均非處所管理人員或現場接洽工人，對月餅來源去向沒有認知。
 
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223114909im_/https:/thecollectivehk.com/wp-content/uploads/2025/07/DSCF1158.jpeg?w=800&quality=75"></div>
+
 裁判官指，即使過往有慈善派月餅活動，但不能排除同時有商業銷售活動，而控方環境證據指向月餅作商業用途；又指如涉案月餅純粹慈善派發，無必要耗費人力摺疊有完整標籤的零售紙盒。就辯方稱因負責人曾向食環發律師信，因此遭針對，官認為純粹揣測，亦不能改變本案客觀事實和環境證供，裁定兩罪罪成。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2025/07/DSCF1158-1024x683.jpeg"></div>
-
-求情指實體食肆已結業、經營困難
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2025/07/DSCF1174-1024x683.jpeg"></div>
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223114909im_/https:/thecollectivehk.com/wp-content/uploads/2025/07/DSCF1174.jpeg?w=800&quality=75"></div>
 
 控方申請充公涉案逾萬個月餅產品，辯方無反對。辯方求情指，被告為社企，原本經營的食肆「膳心小館」已因種種原因結業，現時無任何實體營運。公司服務對象為弱屬社群，包括長者、單親媽媽、甚至流浪貓，昨晚冬至仍招待 240 個貧病長者過冬，當中九個為末期病患者，並曾獲香港社會服務聯會頒發證書，嘉許關懷社區，今日（23 日）亦獲發證書指其關懷社會文化九年。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261223114909im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2025%2F06%2F0N5A8812-2.jpeg&q=75"></div>
+
 辯方指，公司為良心社企，大部分開支用於社會服務，如派飯、派月餅，每月盈利僅一萬多元，經營困難。加上本案不涉食物安全問題，望法庭體諒公司財政狀況和案件背景，亦非「落手落腳」製造月餅，判處較少罰款。
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2025/06/0N5A8812-2-1024x768.jpeg"></div>
-
-判罰款 1.2 萬元
 
 裁判官表示，考慮公司屬初犯、結業前是社企，過往曾舉辦慈善性質活動，但本案乃經審訊定罪，考慮整體情況，判每張傳票罰款 6,500 元，兩張傳票合共 12,000 元，須 14 天內提交。
 
-公司義務顧問：無奈荒謬、考慮上訴
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2025/07/DSCF1150-1024x683.jpeg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261223114909im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2025%2F07%2FDSCF1150.jpeg&q=75"></div>
 
 公司董事張子煒，及前區議員陳榮泰今到場旁聽。陳榮泰表示自己是公司的義務顧問，他對判決感無奈及荒謬，指大部分以環境證供入罪，會考慮上訴。他又指膳心小館一直派月餅、服務街坊，昨晚自己亦以義工身分與逾 200 名長者吃冬至飯，「今日裁決嘅時候，仲會收到社聯有一個獎頒畀佢哋，呢個係咪一個好荒謬嘅情況？」。但他認為，法官或接納膳心小館屬良心組織，因此罰款相較同類案件不算太重。
+
+標籤：膳心小館、食環查月餅
 
 
 ---
 ### 奪命工傷｜最少 101宗因工死亡過半猝死　八宗意外涉政府工程　工權會：工程外判不等於責任外判
 
-*2026-12-23 16:07｜更新：2026-12-23 20:34｜集誌社記者*
+*2026-12-23 16:07*
 
-臨近年尾，工業傷亡權益會（工權會）今（23 日）公布自行統計的因工死亡數字，指今年有 100 人在工作中離世，過半人是猝死。今年夏天天氣炎熱，有宗猝死個案，懷疑與暑熱有關，工權會促政府將熱疾病納入職業病。 工權會指，最多死亡個案的行業續是建築業，有 43 宗，其中有 12 宗涉及工務工程，包括在啟德醫院、屯門簡約公屋、沙田 T4 號主幹路等地盤。工權會強調，工程外判，不等於責任外判。 工權會召開記者會後，今日下午，再多一宗奪命工傷個案，在將軍澳百勝角路一個地盤，一名男工人被困在重型機器昏迷，當場證實死亡，令致命工傷數字增至 101 宗。 另外，工權會統計修例後違反職安法例的平均罰款，由 8.2 萬元升至 21.2 萬元，但執行上見到仍有問題，亦希望可以公開意外調查報告。
+臨近年尾，工業傷亡權益會（工權會）今（23 日）公布自行統計的因工死亡數字，指今年有 100 人在工作中離世，過半人是猝死。今年夏天天氣炎熱，有宗猝死個案，懷疑與暑熱有關，工權會促政府將熱疾病納入職業病。
+
+工權會指，最多死亡個案的行業續是建築業，有 43 宗，其中有 12 宗涉及工務工程，包括在啟德醫院、屯門簡約公屋、沙田 T4 號主幹路等地盤。工權會強調，工程外判，不等於責任外判。
+
+工權會召開記者會後，今日下午，再多一宗奪命工傷個案，在將軍澳百勝角路一個地盤，一名男工人被困在重型機器昏迷，當場證實死亡，令致命工傷數字增至 101 宗。
+
+另外，工權會統計修例後違反職安法例的平均罰款，由 8.2 萬元升至 21.2 萬元，但執行上見到仍有問題，亦希望可以公開意外調查報告。
+
+過半猝死 40 至 60 歲屬高危
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-05-1024x683.jpeg"></div>
 
 工權會根據傳媒報道、求助個案等自行統計，今年截止昨日（22 日）有 100 人工作期間死亡，其中超過一半、有 54 宗為猝死。與過往集中高齡人士不同，今年在職猝死個案中，60 歲以上有 17 人、50-59 歲有 15 人、40-49 歲有 13 人、40 歲以下亦有 8 人，另有一人未知年齡，反映不同年齡層均有風險、40-60 歲存在較大風險，工權會建議僱主為高風險工友做身體檢查。
 
 猝死個案主要集中於建築，但亦有保安及物業管理業、物流倉庫、公共運輸、清潔等，普遍工時較長的行業，部分個案在晚上甚或凌晨工作期間猝死，翌日才被發現。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223192421im_/https:/thecollectivehk.com/wp-content/uploads/2026/01/0N5A1327.jpeg?w=800&quality=65"></div>
+兩宗猝死疑與暑熱相關
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/01/0N5A1327-1024x768.jpeg"></div>
 
 今年夏天特別炎熱，天文台曾錄得 36.9 度破紀錄高溫，工權會亦接獲兩宗懷疑與暑熱相關的猝死個案。其中一宗是 7 月 4 日發生在愛秩序灣公廁，一名 58 歲清潔工工作期間暈倒，送院搶救之後不治。工權會指當日筲箕灣氣溫介乎 25.8 至 30.5 度，而事主當時進行滅蟲工作，身穿侷促的裝備。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223192421im_/https:/thecollectivehk.com/wp-content/uploads/2026/09/0N5A4161.jpeg?w=800&quality=70"></div>
+建議將熱疾病納入職業病範圍
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/09/0N5A4161-1024x1024.jpeg"></div>
 
 另一宗是 7 月 14 日發生在東涌一個公營房屋地盤，62 歲地盤工工作期間暈倒送院不治，工權會指，黃色工作暑熱警告，在當日大部份時間生效。工權會幹事劉家樂指，家屬實際工傷索償會有困難，現時判斷是否工傷有「單一因果關係」要求，「究竟個工友嘅工傷甚至死亡，係咪必然由嗰個熱壓力引起呢，而要排除佢個人（身體）因素去計算」，建議將熱疾病納入職業病範圍，或者降低整體補償門檻。
 
-<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223192421im_/https:/thecollectivehk.com/wp-content/uploads/2026/09/0N5A0250.jpeg?w=800&quality=75"></div>
-
 另外高處墮下死亡個案今年錄得 15 宗，較去年增加五宗，有四宗是事主從兩米以下高度墮下身亡，工權會建議加強安全教育及巡查，確保僱主提供正確梯台、工作平台使用。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/09/0N5A0250-1024x683.jpeg"></div>
+
+建築業續最危險 八宗意外涉政府工程項目
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/10/DJI_0016-1024x576.jpeg"></div>
 
 建築業仍然是最危險行業，今年發生 43 宗致命個案佔整體四成，撇除猝死個案有 26 宗意外死亡，11 宗涉及裝修及維修工程。工權會總幹事蕭倩文建議，長遠應就設計安全等立法，使不同持分者均有責任，在事前已做好安全計劃，使工程安全進行，亦建議將安全意識教育納入學校課程。
 
 工權會留意到，政府工程項目發生四宗猝死及八宗意外死亡個案。總幹事蕭倩文指情況令人擔憂，認為工務工程標準上應更嚴謹，「我哋重申外判工程不等於外判責任，就算嗰單工程畀咗承建商都好，佢哋都仍然有一個好重要嘅規管、監督、同承建商保持良好溝通、巡查監管角色。」她又指，公務工程資源較充足，理應投放更多資源在安全上。
 
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/08433B32-AF0B-4672-A7C0-7E67723DD19A-2-1-1024x683.jpeg"></div>
+
+加強違反職安健罰則未減意外
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-07-1024x683.jpeg"></div>
+
 政府 2023 年修例加強違反職安健法例罰則，提升至最高罰款 1000 萬元及監禁兩年，或經簡易程序檢控，僱主及僱員一般責任罰款分別為 300 萬元及 15 萬元。工權會統計，平均每名持責者罰款金額由修例前的 82,826 元升至 212,207 元，但指出雖罰款有較大曾增幅，但意外未有減少，反映不能單靠罰款減少意外。
 
 其中有紀錄以來判罰最多的個案，是今年裁決的科學園男工觸電死亡案，四間被起訴承建商及分判商被罰 41.7 萬元至 90.8 萬元，但死者直接僱主「美明工程」起未被起訴。蕭倩文認為，事件反映法例有漏洞，亦指非單一事件，有其他個案因為已錄口供的證人不願上庭而撤控，她希望勞工處和律政司善用修定法例檢控。
 
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-09-1024x683.jpeg"></div>
+
 蕭倩文又指 10 月有 34 歲工友，在東涌居屋裕豐苑地盤墮下身亡，房屋署最初表示懷疑工友未將安全帶繫在穩固點，會方與家屬追問下才確認他是連同工作平台墮下。她指事故反映工作流程出現問題，官方調查報告透明度會直接影響業檢討，望政府在意外早期能公布簡單的意外原因重點訊息，並在審訊後公開整份報告。
 
-標籤：奪命工傷、工業傷亡權益會
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/11/0N5A9884-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>

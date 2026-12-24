@@ -1,8 +1,8 @@
-### Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment
+### Ukraine and European allies call for 48-hour truce to be extended
 
-*2026-12-24 08:44*
+*2026-12-24 10:53*
 
-Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.
+Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.
 
 
 ---
@@ -48,7 +48,7 @@ In a statement, the company justified its decision by claiming Ukraine had engag
 ---
 ### Medal thieves are scum of the earth, MP Carns says
 
-*2026-12-24 08:41*
+*2026-12-24 10:45*
 
 Ex-armed forces minister Al Carns hopes a £50,000 reward will make the thieves "rat each other out".
 
@@ -62,11 +62,19 @@ December's supermoon, known as the Cold Moon, was the biggest of the year and th
 
 
 ---
-### The complicated politics of Clint Eastwood
+### Mum of boy, 6, with childhood dementia targeted by scammers raising money in her name
 
-*2026-12-23 22:56*
+*2026-12-24 09:11*
 
-The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.
+Tate McDaid has Sanfilippo syndrome, and his story appeared online in an unauthorised fundraiser.
+
+
+---
+### UK could see one of its warmest Christmas Days on record
+
+*2026-12-24 10:01*
+
+The Met Office says temperatures could potentially reach up to 16C. The current Christmas Day temperature record stands at 15.6C, set in 1920.
 
 
 ---
@@ -86,14 +94,6 @@ Heavy rains caused a landslide that destroyed homes, wiped out part of a highway
 
 
 ---
-### Farage taxes not being investigated by HMRC, Reform UK says
-
-*2026-12-24 01:50*
-
-The clarification comes after Nigel Farage tells an interviewer tax authorities are "all over" him.
-
-
----
 ### Grotto believed to be birthplace of Jesus gets first makeover for 600 years
 
 *2026-12-24 06:01*
@@ -102,11 +102,11 @@ Restoration work at one of Christianity's holiest sites is expected to be comple
 
 
 ---
-### Watch: Santa takes to the slopes, seas and skies around the world
+### Chris Mason: How a chart about disposable income helps explain politics now
 
-*2026-12-24 02:57*
+*2026-12-24 10:01*
 
-Skiing in Maine, surfing in Florida, swimming in Rio – Santas take on the festive season right across the world, reaching communities in their own special way.
+A chart from the Institute for Fiscal Studies (IFS) depicting disposable income over the past seven decades has lessons for politics in the coming years.
 
 
 ---
@@ -118,6 +118,14 @@ Just 16 of SportsPro's annual list of 50 most marketable athletes were women - B
 
 
 ---
+### Watch: Santa takes to the slopes, seas and skies around the world
+
+*2026-12-24 02:57*
+
+Skiing in Maine, surfing in Florida, swimming in Rio – Santas take on the festive season right across the world, reaching communities in their own special way.
+
+
+---
 ### Fried chicken, strawberry cake and a date: Christmas, Japanese style
 
 *2026-12-23 23:00*
@@ -126,27 +134,19 @@ Japan has its version of Christmas - with lights, cake and, often, a date
 
 
 ---
+### The complicated politics of Clint Eastwood
+
+*2026-12-23 22:56*
+
+The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.
+
+
+---
 ### 'Isolating' but 'hopeful': Making the most of Christmas without a job
 
 *2026-12-24 07:51*
 
 Christmas comes with new challenges and opportunities for young people not in employment or education.
-
-
----
-### The Papers: 'A fistful of memories and 'Have more babies'
-
-*2026-12-24 08:57*
-
-A majority of papers lead with tributes to Clint Eastwood, the legendary actor and director, who has died aged 96.
-
-
----
-### 'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover
-
-*2026-12-23 19:55*
-
-Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.
 
 
 ---
@@ -179,6 +179,22 @@ As shoppers try to drive down the cost of a Christmas dinner, some are turning t
 *2026-12-24 01:46*
 
 Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.
+
+
+---
+### Anger over HS2 construction work on Christmas Day
+
+*2026-12-24 06:03*
+
+Residents living next to an HS2 construction site in west London say they are angry work will continue on Christmas Day.
+
+
+---
+### Farage taxes not being investigated by HMRC, Reform UK says
+
+*2026-12-24 01:50*
+
+The clarification comes after Nigel Farage tells an interviewer tax authorities are "all over" him.
 
 
 ---
@@ -222,27 +238,35 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 
 
 ---
-### RAYE performs her Mercury Prize-winning album with a live orchestra
+### Hilarious skulduggery in this Oscar-winning claymation
 
-*2026-12-23 00:52*
+*2026-02-11 06:00*
 
-RAYE live at the Royal Albert Hall with the Heritage Orchestra and Flames Collective choir
-
-
----
-### Famous fans celebrate 50 years of Aardman's animation magic
-
-*2026-12-21 22:01*
-
-50 years of making a scene. Celebrating the creativity, characters and craft of Aardman
+Don't trust that penguin… A new housemate unwittingly draws the duo into a daring heist
 
 
 ---
-### Premier League cult heroes - tell us your stories
+### A Christmas musical comedy starring Bing Crosby
 
-*2026-12-24 06:20*
+*2026-11-29 12:59*
 
-Every club has a cult hero. We've remembered 10 of the Premier League's greatest, and would love to hear your stories, too.
+May your days be merry and bright. A classic Christmas cracker starring Bing Crosby
+
+
+---
+### Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season
+
+*2026-12-24 07:57*
+
+Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?
+
+
+---
+### Norwich to appoint Tomasson as interim head coach
+
+*2026-12-24 10:36*
+
+Norwich City will appoint Jon Dahl Tomasson as interim head coach while Philippe Clement undergoes treatment for cancer, the BBC understands.
 
 
 ---
@@ -254,11 +278,11 @@ Three-time winner Michael van Gerwen produces a clinical display to move into th
 
 
 ---
-### West Brom 'great escape' hero Hoult dies aged 54
+### 'Fighting on Christmas Day' - Cameron on Mayer rematch
 
-*2026-12-23 21:14*
+*2026-12-24 09:29*
 
-West Bromwich Albion confirm that former goalkeeper Russell Hoult - who starred in their 'great escape' season - has died at the age of 54.
+British world champion Chantelle Cameron will swap festive traditions for a Christmas Day rematch with American Mikaela Mayer in Dubai.
 
 
 ---
@@ -270,8 +294,16 @@ How much attention have you paid to what's happened in the world of sport over t
 
 
 ---
-### Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season
+### Premier League cult heroes - tell us your stories
 
-*2026-12-24 07:57*
+*2026-12-24 06:20*
 
-Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?
+Every club has a cult hero. We've remembered 10 of the Premier League's greatest, and would love to hear your stories, too.
+
+
+---
+### West Brom 'great escape' hero Hoult dies aged 54
+
+*2026-12-23 21:14*
+
+West Bromwich Albion confirm that former goalkeeper Russell Hoult - who starred in their 'great escape' season - has died at the age of 54.
