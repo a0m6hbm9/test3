@@ -1,3 +1,15 @@
+### Trump says he will not veto chip export control bill
+
+*2026-12-25 06:10*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882782_1_20261225054045.jpg&q=75"></div>
+
+US President Donald Trump told NBC News he would sign the bill. File photo: Reuters
+
+US President Donald Trump on Thursday said he would not veto a bill passed by Congress imposing strict new export controls on semiconductor chips, despite having reservations about a measure that could invite retaliation from Beijing. "I think it's a bill that can cause lots of problems but I'm going to sign it," Trump told US broadcaster NBC News. "I'm not going to do a veto." Congress this week passed the comprehensive bill, which tightens export controls for semiconductor chips that are vital to the development of artificial intelligence technology. The bill passed with broad bipartisan support in both the House and the Senate, and any veto by Trump – which he had earlier hinted he might use – would likely not have stood for long. China has strongly opposed the new curbs, with foreign ministry spokesman Guo Jiakun saying on Thursday that the new bill "severely damages" relations. (AFP)
+
+
+---
 ### Bethlehem marks Christmas with hopes for better future
 
 *2026-12-24 22:24*
@@ -599,17 +611,3 @@ Health officials have seized a range of suspected unregistered pharmaceutical pr
 Workers attend to a Keisei Oshiage Line train that derailed near Keisei-Hikifune Station in Tokyo. Photo: Reuters
 
 A train derailed in Tokyo on Wednesday, local media said, with rescue workers helping passengers clamber from carriages. Aerial footage from Japan's public broadcaster NHK showed a red train derailed. Xinhua, citing Japanese media, reported that five people were injured, one seriously. The derailment happened between Oshiage and Keisei-Yahiro stations in eastern Tokyo, Keisei Electric Railway said. "Currently, we are (focusing) on rescue work," a spokesman for the Tokyo Fire Department told AFP. Fatal accidents from collisions or derailments are extremely rare in Japan. (AFP/Xinhua)
-
-
----
-### Yemen's Houthis say at least 19 killed in Saudi strike
-
-*2026-12-23 11:11*
-
-Yemen's Houthi rebels said on Tuesday that a strike killed at least 19 people and wounded dozens at an impoverished...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882514_1_20261223024515.jpg&q=75"></div>
-
-Young Yemenis wait outside a hospital where some of the dead and wounded were taken. Photo: Reuters
-
-Yemen's Houthi rebels said on Tuesday that a strike killed at least 19 people and wounded dozens at an impoverished minority group's encampment outside Sanaa, blaming Saudi Arabia for the attack and announcing three retaliatory strikes on the kingdom. The Houthis and Riyadh, which supports Yemen's internationally recognised government, have been exchanging near-daily strikes since a four-year truce in Yemen's civil war collapsed in July. "The strike resulted in the deaths of 19 civilians, including 12 children, three women, and an elderly woman," Houthi health ministry spokesman Anees Alasbahi said, adding that 35 people were wounded. Members of the minority group of black Yemenis known as "Muhamasheen" – literally the "Marginalised" – live in dismal conditions in densely populated slums. The site of the alleged attack is a shanty town in the desert where the community lives in makeshift houses of tin, mud and concrete, some of them crumbling and with broken roofs. The Houthis' Almasirah television said dead and injured people were pouring into hospitals in the capital. In response Houthi military spokesperson Yahya Sarea said the group had carried out "three targeted military operations" inside Saudi Arabia. The first "targeted the Uthmaniyah gas facility" in Saudi Arabia's Eastern Province, he said, adding that "the strike was precise and direct... causing a major fire." The second "targeted the Aramco company in Riyadh," while the third "targeted the port of Jizan. The strike... caused significant damage to port facilities," he added. The broadcaster also shared footage of what appeared to be lifeless bodies, many of them children, covered in blood inside a hospital room. It also showed bodies wrapped in blankets and white sheets transported in the back of a truck. The Muhamasheen are among the poorest people in one of the world's most impoverished countries, which has been blighted by more than a decade of war. Black Yemenis have long struggled to survive, confined as they are to low-paying jobs like street sweeping or collecting garbage. Almasirah also reported that another strike in Sanaa killed one person. A journalist shared footage from the city of a building with a blackened impact hole. Since the truce fell apart in July, the Houthis have seized Yemen's entire Red Sea coast and encircled the city of Taiz, causing a humanitarian crisis. They have also launched near-daily strikes on Saudi Arabia, targeting tankers, energy facilities, airports and even Riyadh's landmark skyscrapers. In response, the Saudi-led coalition has launched air strikes on areas under Houthi control with the group reporting near-daily deadly attacks. The Houthis took control of Sanaa in 2014 and captured swathes of the country, prompting a Saudi-led coalition to intervene in 2015 in support of the internationally recognised government. (AFP)

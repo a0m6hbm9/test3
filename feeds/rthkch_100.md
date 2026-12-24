@@ -1,8 +1,18 @@
+### 天文台料氣溫將降至晚上市區最低約14度　新界部分地區寒冷
+
+*2026-12-25 06:16*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882785_1_20261225061643.jpg&q=75"></div>
+
+天文台表示，一道冷鋒正橫過廣東沿岸，受隨後的強烈冬季季候風影響，本港北風增強，今日氣溫由初時的大約20度，逐步下降至晚上市區最低約14度，新界部分地區寒冷。 天文台預測，周末天氣轉冷，星期日市區最低氣溫9度左右，新界及高地嚴寒。星期一早上輻射冷卻較明顯，天氣仍然寒冷，提醒市民注意保暖，並關顧長者及慢性病患者。 天文台說，由於風勢頗大，空曠地方、特別是高地的風寒效應明顯，星期六稍後至星期日，高地氣溫更有機會接近冰點，市民尤其是計劃進行戶外活動的人士應留意天氣變化，做足禦寒準備。
+
+
+---
 ### 道指高收432點　晶片股多數下跌
 
 *2026-12-25 05:43*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882781_1_20261225053054.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882781_1_20261225053054.jpg&q=75"></div>
 
 道瓊斯指數收市報50539點，升432點，升幅近0.9%。（法新社資料圖片）
 
@@ -14,7 +24,7 @@
 
 *2026-12-25 04:35*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882780_1_20261225053252.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882780_1_20261225053252.jpg&q=75"></div>
 
 Meta表明上訴，指裁決是基於對旗下產品及私隱保護方式的錯誤評估。（法新社資料圖片）
 
@@ -26,7 +36,7 @@ Meta表明上訴，指裁決是基於對旗下產品及私隱保護方式的錯�
 
 *2026-12-25 04:17*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882779_1_20261225052859.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>剛果民主共和國暴雨成災造成過百人遇難</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882779_1_20261225052859.jpg&q=75"></div><p align="center"><em>剛果民主共和國暴雨成災造成過百人遇難</em></p>
 
 剛果民主共和國首都金沙薩近日因強降雨引發洪災，已造成最少115人死亡。 金沙薩省省長本巴說災情仍在發展，相關數據只屬初步統計，又指建築物倒塌及洪水泛濫是今次災害損失嚴重的主要原因。 自當地過去的星期一起，金沙薩連續遭遇強降雨。在星期三晚，暴雨更導致多個社區的道路被淹浸，有車輛被洪水沖走，部分住宅入水。氣象部門指受厄爾尼諾氣候現象影響，金沙薩及剛果民主共和國南部地區的降雨量高於正常水平，情況可能持續至明年3月。
 
@@ -36,7 +46,7 @@ Meta表明上訴，指裁決是基於對旗下產品及私隱保護方式的錯�
 
 *2026-12-25 02:39*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882776_1_20261225025114.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882776_1_20261225025114.jpg&q=75"></div>
 
 特朗普指有關法案可能會引發許多問題，但他不會行使否決權。（路透社資料圖片）
 
@@ -48,7 +58,7 @@ Meta表明上訴，指裁決是基於對旗下產品及私隱保護方式的錯�
 
 *2026-12-25 01:39*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882774_1_20261225024847.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882774_1_20261225024847.jpg&q=75"></div>
 
 澤連斯基說自星期四停火以來，前線多地局勢平穩。（路透社資料圖片）
 
@@ -60,7 +70,7 @@ Meta表明上訴，指裁決是基於對旗下產品及私隱保護方式的錯�
 
 *2026-12-25 01:30*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882773_1_20261225024645.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882773_1_20261225024645.jpg&q=75"></div>
 
 俄方通報停火時間為莫斯科時間本月24日零時1分至26日零時1分。（路透社資料圖片）
 
@@ -72,7 +82,7 @@ Meta表明上訴，指裁決是基於對旗下產品及私隱保護方式的錯�
 
 *2026-12-25 01:20*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882772_1_20261225024334.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882772_1_20261225024334.jpg&q=75"></div>
 
 扎哈羅娃說俄方將繼續以政治和經濟手段，回應歐盟的不友好行為。（路透社資料圖片）
 
@@ -1143,15 +1153,3 @@ C朗贏得職業生涯第38座冠軍獎盃。（路透社）
 貝森特說美方將繼續與中方合作。（路透社資料圖片）
 
 美國財長貝森特表示，美國與中國已同意將釜山協議延長6個月，至明年7月10日。他說美方將繼續與中方合作，在維護美國國家安全的同時，推動建立能夠讓更多生產活動回流美國的貿易關係。 在北京，商務部上星期表示，中美經貿團隊以兩國元首重要共識為引領，繼續加強溝通，尊重彼此核心利益及重大關切，落實吉隆坡經貿磋商聯合安排進一步延期，為雙方企業提供穩定預期和良好環境。 發言人當時回應關於中美關稅休戰協議是否延長的提問時又說，兩國加強分歧管控、擴大互利合作，找到妥善解決雙方關切的辦法，不斷豐富基於尊重、公平、對等的建設性戰略穩定關係的內涵。
-
-
----
-### 美國中部大片地區處於暴風雪警告之下　東岸嚴陣以待強風暴雨
-
-*2026-12-24 04:37*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882650_1_20261224053543.jpg&q=75"></div>
-
-在科羅拉多州博爾德，車輛在風雪及大霧中行駛。（路透社）
-
-暴風雪警告在美國中部大片地區生效，南部就面對山洪暴發及龍捲風威脅，東岸地區亦嚴陣以待，應對強風及暴雨。 明尼蘇達州落大雪。氣象部門預料，艾奧瓦州亦將迎來更多降雪，當地兩條主要州際公路因惡劣天氣封閉。美國聯邦航空管理局預計，星期三是聖誕假期期間最繁忙的航空出行日，預料航班將大受影響。

@@ -1,8 +1,18 @@
+### 天文台料氣溫將降至晚上市區最低約14度　新界部分地區寒冷
+
+*2026-12-25 06:16*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882785_1_20261225061643.jpg&q=75"></div>
+
+天文台表示，一道冷鋒正橫過廣東沿岸，受隨後的強烈冬季季候風影響，本港北風增強，今日氣溫由初時的大約20度，逐步下降至晚上市區最低約14度，新界部分地區寒冷。 天文台預測，周末天氣轉冷，星期日市區最低氣溫9度左右，新界及高地嚴寒。星期一早上輻射冷卻較明顯，天氣仍然寒冷，提醒市民注意保暖，並關顧長者及慢性病患者。 天文台說，由於風勢頗大，空曠地方、特別是高地的風寒效應明顯，星期六稍後至星期日，高地氣溫更有機會接近冰點，市民尤其是計劃進行戶外活動的人士應留意天氣變化，做足禦寒準備。
+
+
+---
 ### 道指高收432點　晶片股多數下跌
 
 *2026-12-25 05:43*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882781_1_20261225053054.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882781_1_20261225053054.jpg&q=75"></div>
 
 道瓊斯指數收市報50539點，升432點，升幅近0.9%。（法新社資料圖片）
 
@@ -14,7 +24,7 @@
 
 *2026-12-25 04:35*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882780_1_20261225053252.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882780_1_20261225053252.jpg&q=75"></div>
 
 Meta表明上訴，指裁決是基於對旗下產品及私隱保護方式的錯誤評估。（法新社資料圖片）
 
@@ -26,7 +36,7 @@ Meta表明上訴，指裁決是基於對旗下產品及私隱保護方式的錯�
 
 *2026-12-25 04:17*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882779_1_20261225052859.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>剛果民主共和國暴雨成災造成過百人遇難</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882779_1_20261225052859.jpg&q=75"></div><p align="center"><em>剛果民主共和國暴雨成災造成過百人遇難</em></p>
 
 剛果民主共和國首都金沙薩近日因強降雨引發洪災，已造成最少115人死亡。 金沙薩省省長本巴說災情仍在發展，相關數據只屬初步統計，又指建築物倒塌及洪水泛濫是今次災害損失嚴重的主要原因。 自當地過去的星期一起，金沙薩連續遭遇強降雨。在星期三晚，暴雨更導致多個社區的道路被淹浸，有車輛被洪水沖走，部分住宅入水。氣象部門指受厄爾尼諾氣候現象影響，金沙薩及剛果民主共和國南部地區的降雨量高於正常水平，情況可能持續至明年3月。
 
@@ -36,7 +46,7 @@ Meta表明上訴，指裁決是基於對旗下產品及私隱保護方式的錯�
 
 *2026-12-25 02:39*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882776_1_20261225025114.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882776_1_20261225025114.jpg&q=75"></div>
 
 特朗普指有關法案可能會引發許多問題，但他不會行使否決權。（路透社資料圖片）
 
@@ -48,7 +58,7 @@ Meta表明上訴，指裁決是基於對旗下產品及私隱保護方式的錯�
 
 *2026-12-25 01:39*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882774_1_20261225024847.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882774_1_20261225024847.jpg&q=75"></div>
 
 澤連斯基說自星期四停火以來，前線多地局勢平穩。（路透社資料圖片）
 
@@ -60,7 +70,7 @@ Meta表明上訴，指裁決是基於對旗下產品及私隱保護方式的錯�
 
 *2026-12-25 01:30*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882773_1_20261225024645.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882773_1_20261225024645.jpg&q=75"></div>
 
 俄方通報停火時間為莫斯科時間本月24日零時1分至26日零時1分。（路透社資料圖片）
 
@@ -72,7 +82,7 @@ Meta表明上訴，指裁決是基於對旗下產品及私隱保護方式的錯�
 
 *2026-12-25 01:20*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882772_1_20261225024334.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882772_1_20261225024334.jpg&q=75"></div>
 
 扎哈羅娃說俄方將繼續以政治和經濟手段，回應歐盟的不友好行為。（路透社資料圖片）
 
@@ -567,15 +577,3 @@ SpaceX首次承認，曾經在10月對烏克蘭使用星鏈衛星互聯網服務
 漁護署進行共42次捕捉行動，捕捉45隻無人看管狗隻，當中6隻植有晶片。（港台圖片）
 
 漁護署表示，自今年10月8日展開為期4個月的特別行動，在各高風險地點，持續加強捕捉無人看管狗隻。截至昨日，在元朗、北區、大嶼山、觀塘、大埔及長洲的高風險地點進行共42次捕捉行動，捕捉45隻無人看管狗隻，當中6隻植有晶片。所有捕捉的狗隻已送往動物管理中心扣留及觀察。 漁護署說，會核對報失紀錄，確定狗隻是否有畜養人。如有足夠證據證明有畜養人違反法例，漁護署會提出檢控。至於未能尋回畜養人的狗隻，一般情況下，經動物管理中心人員及獸醫師耐心觀察，並確認身體健康及性情溫馴後，會轉交夥伴動物福利機構接受絕育手術，並安排供市民領養。
-
-
----
-### 韓股高收逾0.4%　本周累計升近2%
-
-*2026-12-24 15:07*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882714_1_20261224144523.jpg&q=75"></div>
-
-首爾綜合指數收市報5246點，升幅0.44%，本周升近1.9%。（法新社資料圖片）
-
-韓股靠穩收市。首爾綜合指數收市報5246點，升22點，升幅0.44%。 韓股明日假期休市，本周累計升近1.9%，連升兩星期。

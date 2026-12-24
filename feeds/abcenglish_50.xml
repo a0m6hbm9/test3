@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-24T21:18:02+00:00</updated>
+  <updated>2026-12-24T22:30:10+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-25/christmas-weather-wrap/107536434</id>
+    <title>What the weather looks like for Christmas across Australia</title>
+    <updated>2026-12-24T22:30:10+00:00</updated>
+    <content type="html"><![CDATA[<p>Santa has failed to bring summery weather to much of Australia this Christmas Day, with cool conditions forecast across much of the country and rain expected along the east coast.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-25/christmas-weather-wrap/107536434"/>
+    <summary>Santa has failed to bring summery weather to much of Australia this Christmas Day, with cool conditions forecast across much of the country and rain expected along the east coast.</summary>
+    <category term="Weather"/>
+    <published>2026-12-24T22:30:10+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-25/young-people-embrace-alcohol-free-celebrations/107425030</id>
     <title>Why young Australians are drinking less</title>
@@ -152,21 +163,6 @@
     <published>2026-12-24T18:55:23+00:00</published>
   </entry>
   <entry>
-    <id>https://www.abc.net.au/news/2026-12-25/victoria-cyanergy-company-collapse-creditors/107530096</id>
-    <title>Collapse of Victorian energy company referred to federal police</title>
-    <updated>2026-12-24T18:30:00+00:00</updated>
-    <author>
-      <name>Elise Kinsella</name>
-    </author>
-    <content type="html"><![CDATA[<p>Cyanergy, which was put into administration in March, has been referred to authorities by its creditors, who are owed about $17 million.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-25/victoria-cyanergy-company-collapse-creditors/107530096"/>
-    <summary>Cyanergy, which was put into administration in March, has been referred to authorities by its creditors, who are owed about $17 million.</summary>
-    <category term="Energy Industry"/>
-    <category term="Crime"/>
-    <published>2026-12-24T18:30:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.abc.net.au/news/2026-12-25/friendships-fathers-sons-caliban-sydney-hobart-journey/107458142</id>
     <title>Friendships, fathers and sons – Caliban's Sydney-Hobart journey</title>
     <updated>2026-12-24T18:30:00+00:00</updated>
@@ -269,6 +265,21 @@
     <published>2026-12-24T18:30:00+00:00</published>
   </entry>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-25/victoria-cyanergy-company-collapse-creditors/107530096</id>
+    <title>Collapse of Victorian energy company referred to federal police</title>
+    <updated>2026-12-24T18:30:00+00:00</updated>
+    <author>
+      <name>Elise Kinsella</name>
+    </author>
+    <content type="html"><![CDATA[<p>Cyanergy, which was put into administration in March, has been referred to authorities by its creditors, who are owed about $17 million.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-25/victoria-cyanergy-company-collapse-creditors/107530096"/>
+    <summary>Cyanergy, which was put into administration in March, has been referred to authorities by its creditors, who are owed about $17 million.</summary>
+    <category term="Energy Industry"/>
+    <category term="Crime"/>
+    <published>2026-12-24T18:30:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-25/air-traffic-control-simulator-suggested-to-fix-industry-problems/107531352</id>
     <title>Calls to expand use of air traffic control simulator to fix shortages</title>
     <updated>2026-12-24T18:30:00+00:00</updated>
@@ -336,7 +347,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-24/supre-card-details-skimming-attack/107535746</id>
-    <title>Mass credit card skimming attack hits Australian fashion brand Supré</title>
+    <title>Supré reveals 32,000 credit card details may have been stolen by hackers</title>
     <updated>2026-12-24T08:12:00+00:00</updated>
     <author>
       <name>Ange Lavoipierre</name>
@@ -351,21 +362,5 @@
     <category term="Business, Economics and Finance"/>
     <category term="Retail Industry"/>
     <published>2026-12-24T08:12:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/newman-indigenous-death-in-custody-police-vision/107534490</id>
-    <title>Video shows police officer mown down by car before death in custody</title>
-    <updated>2026-12-24T08:01:22+00:00</updated>
-    <author>
-      <name>Rachel Hagan, Lucy Murray, Andrea Mayes, and Yousuf Shameel</name>
-    </author>
-    <content type="html"><![CDATA[<p>Confronting police video footage is released showing an officer being hit by a car on a street in an outback WA town, hours before the alleged driver died in police custody.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/newman-indigenous-death-in-custody-police-vision/107534490"/>
-    <summary>Confronting police video footage is released showing an officer being hit by a car on a street in an outback WA town, hours before the alleged driver died in police custody.</summary>
-    <category term="Crime"/>
-    <category term="Accidents and Emergency Incidents"/>
-    <category term="Police"/>
-    <published>2026-12-24T08:01:22+00:00</published>
   </entry>
 </feed>

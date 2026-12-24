@@ -1,3 +1,13 @@
+### What the weather looks like for Christmas across Australia
+
+*2026-12-24 22:30*
+
+Santa has failed to bring summery weather to much of Australia this Christmas Day, with cool conditions forecast across much of the country and rain expected along the east coast.
+
+標籤：Weather
+
+
+---
 ### Why young Australians are drinking less
 
 *2026-12-24 21:18｜Shari Hams*
@@ -98,16 +108,6 @@ Ukraine and Russia have accused each other of breaking a holiday ceasefire just 
 
 
 ---
-### Collapse of Victorian energy company referred to federal police
-
-*2026-12-24 18:30｜Elise Kinsella*
-
-Cyanergy, which was put into administration in March, has been referred to authorities by its creditors, who are owed about $17 million.
-
-標籤：Energy Industry、Crime
-
-
----
 ### Friendships, fathers and sons – Caliban's Sydney-Hobart journey
 
 *2026-12-24 18:30｜Andrew McGarry*
@@ -178,6 +178,16 @@ Hogwarts is opening its doors anew for the first time in 15 years, but some fans
 
 
 ---
+### Collapse of Victorian energy company referred to federal police
+
+*2026-12-24 18:30｜Elise Kinsella*
+
+Cyanergy, which was put into administration in March, has been referred to authorities by its creditors, who are owed about $17 million.
+
+標籤：Energy Industry、Crime
+
+
+---
 ### Calls to expand use of air traffic control simulator to fix shortages
 
 *2026-12-24 18:30｜Harry Frost*
@@ -228,20 +238,10 @@ Employment services provider MatchWorks is the latest organisation to be caught 
 
 
 ---
-### Mass credit card skimming attack hits Australian fashion brand Supré
+### Supré reveals 32,000 credit card details may have been stolen by hackers
 
 *2026-12-24 08:12｜Ange Lavoipierre*
 
 Hackers have been stealing the credit card details from online shoppers making purchases on the website of Australian fashion brand Supré for more than six weeks, the ABC can reveal.
 
 標籤：Cyber Crime、Cyber Security、Technology、Business, Economics and Finance、Retail Industry
-
-
----
-### Video shows police officer mown down by car before death in custody
-
-*2026-12-24 08:01｜Rachel Hagan, Lucy Murray, Andrea Mayes, and Yousuf Shameel*
-
-Confronting police video footage is released showing an officer being hit by a car on a street in an outback WA town, hours before the alleged driver died in police custody.
-
-標籤：Crime、Accidents and Emergency Incidents、Police

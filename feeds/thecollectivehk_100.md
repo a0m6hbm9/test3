@@ -10,7 +10,7 @@
 ---
 ### 聖誕節｜子夜彌撒　周守仁樞機主禮　「上主正義建基於慈悲，不是復仇」
 
-*2026-12-25 01:25*
+*2026-12-25 01:25｜更新：2026-12-25 01:42｜集誌社記者*
 
 天主教香港教區，在平安夜至聖誕節，凌晨舉行耶穌聖誕節子夜彌撒，由周守仁樞機主禮。周守仁樞機在講道時提及，要節制、公平、公正，對主虔敬，需要以謙虛態度，祈求公平公正。他又提到，如濫用人工智能，最後受害的會是人性的尊嚴。他又指，追求公正公義，包括關係上的修補，他指，上主的正義，是建基於慈悲之上，而不是復仇之上，「係共鳴之後一齊行會更好」，也要不時檢討。
 
@@ -18,37 +18,17 @@
 
 周守仁樞機日前發表 2026 年聖誕文告，提及國家安全，指當過度強調國家安全，已對人們心理帶來負面影響，造成了焦慮、不滿、挫敗。「當未能妥善處理「安全」與「和平」之間最穩妥的平衡點時，人便會失去內心的平安。」政府發言人回應指，特區有維護國家安全憲制責任，《香港國安法》及《維護國家安全條例》只針對極少數危害國家安全犯罪分子，不影響市民依法享有的各項權利和自由。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09758-1024x683.jpeg"></div>
+標籤：周守仁、天主教香港教區、聖誕節
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09708-1024x683.jpeg"></div>
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS00198-1024x683.jpeg"></div>
+---
+### 温暖的平安夜　團體深水埗派飯向基層送暖
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS00135-1024x683.jpeg"></div>
+*2026-12-24 23:18｜更新：2026-12-24 23:20｜集誌社記者*
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09854-1024x683.jpeg"></div>
+平安夜氣溫回暖，深水埗舊區入夜後依然人潮擁擠。福榮街一帶，玩具店及排檔燈火通明，掛滿聖誕飾物，吸引不少街坊及市民前來感受節日氣氛；另一邊，有教會義工走上街頭報佳音，亦有關心基層嘅團體於公園一帶派發熱飯與物資。在節日繁華與社區日常交織下，一曲詩歌、一盒飯菜，為這個不冷的冬夜添上幾分人情味。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09960-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09535-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09508-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09338-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09622-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS00359-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS08833-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09839-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09203-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09101-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS09131-1024x683.jpeg"></div>
+標籤：圖輯、平安夜、聖誕節
 
 
 ---
@@ -128,8 +108,8 @@
 ---
 ### 平安夜前夕　裝甲車進駐銅鑼灣　市民報佳音
 
-*2026-12-23 22:57*
+*2026-12-23 22:57｜更新：2026-12-23 22:58｜集誌社記者*
 
 平安夜前夕，銅鑼灣崇光百貨門外，今晚（23日）有市民報佳音，送上祝福。也有人以聖誕裝扮，在街頭起舞。大時大節，狗狗也以聖誕裝行街。平均成本逾八萬元一條，在崇光門外的反恐防撞柱，經已完工。警方反恐特勤隊，及劍齒虎裝甲車，也在八時許一度進駐軒尼詩道。
 
-相關報道：
+標籤：圖輯

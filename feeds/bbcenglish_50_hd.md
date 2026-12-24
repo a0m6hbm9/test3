@@ -14,6 +14,14 @@ Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appea
 
 
 ---
+### 'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling
+
+*2026-12-24 22:28*
+
+Alex Millington-Cotes describes the "very emotional" moment he sees the explorer during a visit on Wednesday.
+
+
+---
 ### Christmas Eve storms bring flight chaos and flood warnings to US
 
 *2026-12-24 21:22*
@@ -67,14 +75,6 @@ Just over 5,300 people were in hospital with flu last week and another 2,000 adm
 *2026-12-24 15:31*
 
 Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.
-
-
----
-### Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare
-
-*2026-12-24 12:52*
-
-In a statement, the company justified its decision by claiming Ukraine had engaged in "extensive" unauthorised drone activity.
 
 
 ---
@@ -198,6 +198,14 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 
 
 ---
+### Briton Cameron outpoints Mayer in enthralling title rematch
+
+*2026-12-24 22:41*
+
+Britain's Chantelle Cameron outpoints American rival Mikaela Mayer for a second time in an enthralling contest in Dubai to retain her unified light-middleweight world titles.
+
+
+---
 ### 'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal
 
 *2026-12-24 16:25*
@@ -214,14 +222,6 @@ Anthony Barry will remain as England assistant manager after talks for him to be
 
 
 ---
-### How England might reshuffle with Tribe 'in isolation' after illness
-
-*2026-12-24 13:26*
-
-Asa Tribe misses England training on Thursday and is a doubt to play in the second Test against South Africa, beginning on Boxing Day.
-
-
----
 ### Arsenal back in for Vinicius Jr - Friday's gossip
 
 *2026-12-24 18:59*
@@ -230,16 +230,16 @@ Arsenal targeting January move for Vinicius Jr after failed summer deal, Roma in
 
 
 ---
+### How England might reshuffle with Tribe 'in isolation' after illness
+
+*2026-12-24 13:26*
+
+Asa Tribe misses England training on Thursday and is a doubt to play in the second Test against South Africa, beginning on Boxing Day.
+
+
+---
 ### Draper won't make injury comeback in Australia
 
 *2026-12-24 18:41*
 
 Jack Draper decides against making a January comeback from injury at Australian Open.
-
-
----
-### 'Fighting on Christmas Day' - Cameron on Mayer rematch
-
-*2026-12-24 09:29*
-
-British world champion Chantelle Cameron will swap festive traditions for a Christmas Day rematch with American Mikaela Mayer in Dubai.

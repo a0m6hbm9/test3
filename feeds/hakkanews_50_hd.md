@@ -1,8 +1,50 @@
+### 【錯誤】網傳西門町大批印度移工載歌載舞影片？誤導描述！實為奎師那學會壇車節活動
+
+*2026-12-25 04:00｜MyGoPen事實查證網站*
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1798121417712.webp?w=1200&ssl=1&quality=75"></div>
+
+編按：《客新聞》與《MyGoPen》合作反詐騙，將提供「事實查核」、「詐騙破解」等相關新聞訊息，本篇文章由《MyGoPen》提供，若疑似遭到詐騙，仍有疑問可撥打「165」反詐騙專線。
+
+（1）網傳影片是 2026 年 12 月 6 日，由台北奎師那意識學會舉辦的「壇車節」活動，與印度移工議題無關。
+
+（2）根據勞動部統計，截至 2026 年 11 月，印度移工來台數量仍為 0 人。
+
+<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjR9g6bRdJhLMVPof3bmORean0PfCVSNJrddNdoOwnpItf1hztPKPws9MRkheD879J9cdw5gUHg5jbR2XK3m_qRxaacLVGsNXY3blX1tXYxr5wqHHzydLXBR9pZTmeWLklHgN5F5gI-9r7-AVluhJTVEGgSPbYAjjAaDi8w2wmtN3UNlGj1TdxzylsfKOY/s1600/social-cover-1798121417712.png?w=1200&ssl=1&quality=75"></div>
+
+民進黨可惡，詐騙集團在10月就已經從印度引進印度勞工了！ 台灣人不答應他們也是照做！ 可惡的萬惡民進黨要怎麼做他就怎麼做不管台灣人民的考慮與安全！
+
+剛下飛機回到熟悉的街頭，眼前熱鬧的景象讓人差點以為還在國外！近期移工、簽證與國門管理的討論越來越多，大家出門走走時有感受到什麼變化嗎？歡迎理性分享你的看法。#西門町 #國門管理 #移工議題 #時事觀察 #社會現象
+
+<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtwE2TMGMUy1FSeOSlI63RjIiukllaUOIWFvNw6frGklBJtSZrVt4nJzEl8HMKNodwJ7I3iusE-2jawWhzNyWNi6JyiIk1qeoKdNRtVZWIQl7eoR2k2yhqpLC7g-MeXX_Ez-AmSnq5g_p_T3u-MOQ4SuYPvyFJzo5_ykp-80H69Ty7qp7S5JzwocvC1Yg/s1600/image%20%283%29-stamped.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>社群流傳的西門町影片截圖，已標註錯誤</em></p>
+
+MyGoPen 檢視網傳訊息所附連結，可以找到 Facebook 粉專「雜質爆料社」於 2026 年 12 月 12 日的貼文，畫面顯示在西門町入口處，有一群穿著印度傳統服飾的婦女隨著音樂起舞，暗示這些人都是政府引進的印度勞工。
+
+利用圖片反搜工具「Google Lens」進行搜索，發現 Threads、X、TikTok 等社群平台皆有流傳類似的影片，其中 TikTok 用戶「 sohaghossain18 」自 12 月 6 日到 11 日間，發布多支與網傳影片相同場景的短片，可以得知這場活動是在 12 月初舉辦。
+
+以「西門町、印度慶祝活動」等關鍵字搜索，可以找到台北一個名為「 Taipei ISKCON 」（奎師那意識學會）的 Instagram 帳號，11 月 29 日的 貼文 提到將於 12 月 6 日下午 3 點半至 6 點半，在西門町 6 號出口舉辦「Ratha Yatra」（壇車節）活動。
+
+根據活動海報簡介，當天可以看到載著札格納特神（Lord Jagannath）、大力羅摩神（Lord Baladeva）與蘇跋德拉女神（Subhadra Devi）的宏偉戰車，參與活動的民眾，除了一起唱誦聖歌，也慶祝印度的靈性文化。
+
+以「Ratha Yatra、Taipei」進行搜索，可以找到 YouTube 頻道「 Dejavu Lin 」有發布多部活動現場的影片， 畫面顯示參加群眾除了印度面孔，也有不少台灣人與外國人，但現場人數估計並未超過千人 。
+
+檢視勞動部「 勞動統計查詢網 」的資料，截至 2026 年 11 月為止，台灣引進的外籍移工，仍是以印尼、越南、菲律賓、泰國、馬來西亞為主， 有效聘僱移工加上聘僱許可失效的移工，總計 935,213 人，其中「蒙古」與「其他」皆為 0 人，「其他」即包括印度 。
+
+<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgvIdiZKZFUCpkbAFBB26YT9xz0O90HfnK3ywxkrDmMhJe1stNt-Qpw4eH1bfMNxPIBrCHbJkf0p0RvUvUFA1TK9WArsBtpJa8EUgCMP87NJ8mxJxEy5aGMDDcdD2G3GvAuYjumU6-7mqnoggAwCSXiiSXZ0xwZdtroNcKRqVFJxl7e8UDZ6SDXjUdrXTc/s1600/image1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>勞動部 2026 年 10 月及 11 月底在臺移工國籍統計</em></p>
+
+由此可知， 目前台灣引進印度移工的數量仍為 0 人，傳言聲稱「10 月開始引進印度勞工」的說法，與實際情況不符 。
+
+總結來說，網傳影片是台北奎師那意識學會於 12 月 6 日舉辦「壇車節」的活動畫面，與政府有無引進印度移工毫無關聯；截至 2026 年 11 月為止，台灣引進印度移工的數量為 0 人，傳言將兩起不相關的事件連結，容易造成民眾誤解。
+
+TikTok – sohaghossain18 Instagram – hare_krishna_taipei 、 壇車節活動宣傳海報 YouTube – C0006｜A91｜遊行跳舞｜20261206_Ratha Yatra｜Chariot Parade in Taipei Taiwan｜Hare Krishna Taipei｜壇車節｜ISKCON｜ 勞動部統計網 – 引進移工在臺人數－按開放項目及國籍分
+
+
+---
 ### 巨大魟魚游入台東美術館！「潮脊之嶼」地景藝術吸晶亮相
 
 *2026-12-24 19:29｜廖文琪*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-24-file-1798078601.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-file-1798078601.webp?w=1200&ssl=1&quality=75"></div>
 
 【生活中心／台東報導】 台東 美術館 推出「潮脊之嶼」裝置藝術近日正式亮相，以深海鬼蝠魟為靈感，結合光影與環保打造城市景觀新亮點，藝術作品重現 南島 古老的跳島遷徙，領航者隨優雅魟魚穿越暗礁水道的傳說，邀請觀眾到現場體驗日夜變幻的獨特藝術氛圍。
 
@@ -10,7 +52,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-2026-1-1.webp&q=75"></div><p align="center"><em>北埔圖書館煥新增設客家藏書區 古秀妃：盼學子讀龍瑛宗認識家鄉</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-24-isle-of-the-pelagic-ridge222027322.webp&q=75"></div><p align="center"><em>「潮脊之嶼」（Isle of the Pelagic Ridge），22日於台東美術館戶外展區正式亮相，將展2027年3月22日。台東縣政府提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-isle-of-the-pelagic-ridge222027322.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>「潮脊之嶼」（Isle of the Pelagic Ridge），22日於台東美術館戶外展區正式亮相，將展2027年3月22日。台東縣政府提供</em></p>
 
 台東縣政府文化處推出藝術裝置「潮脊之嶼」（Isle of the Pelagic Ridge），22日傍晚於美術館戶外展區正式亮相，將深海中的鬼蝠魟（Manta）轉化為起伏的地質板塊，打造出一座兼具「生態綠化」與「節慶點燈」雙重面貌的移動森林，預計展至2027年3月22日。
 
@@ -30,7 +72,7 @@
 
 高鐵新車假期線上開賣 預購2027年暑假享60天前優先劃位 【洪藝晅／雲林崙背詔安腔】台灣高鐵今天宣布，推出新車假期「暑期尊享」及「暑期樂享」，首次開放線上預購，結合N700ST來回車票及住宿，即日起至明年2月28日，預購明年暑假行程享60天前優先劃位。 高鐵預計到2030年底24組新車將全數抵台，高鐵車隊規模上看58...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-24-96c300f9d516b57541634a21f872229e.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-96c300f9d516b57541634a21f872229e.webp?w=1200&ssl=1&quality=75"></div>
 
 【洪藝晅／雲林崙背詔安腔】台灣高鐵今天宣布，推出新車假期「暑期尊享」及「暑期樂享」，首次開放線上預購，結合N700ST來回車票及住宿，即日起至明年2月28日，預購明年暑假行程享60天前優先劃位。
 
@@ -62,7 +104,7 @@ AI伺服器、高速網通需求足強，帶動台灣PCB產業成長，台灣電
 
 耶誕跨年健康不缺席 疾管署推愛滋自篩試劑買一送一 【黃盛源／新竹關西四縣腔】耶誕跨年浪漫狂歡，健康可別落單，疾管署今天宣布，即起至2027年1月5日期間，推出愛滋自我篩檢「買一送一」限時優惠，衛生福利部疾病管制署今天表示，自24日起至2027年1月5日止，展開歲末年初期間限定活動。民眾只要在「愛滋自我篩檢官方網站」下單...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-24-450913bec6d6bb7b28987dd85230be02.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-450913bec6d6bb7b28987dd85230be02.webp?w=1200&ssl=1&quality=75"></div>
 
 【黃盛源／新竹關西四縣腔】耶誕跨年浪漫狂歡，健康可別落單，疾管署今天宣布，即起至2027年1月5日期間，推出愛滋自我篩檢「買一送一」限時優惠，衛生福利部疾病管制署今天表示，自24日起至2027年1月5日止，展開歲末年初期間限定活動。民眾只要在「愛滋自我篩檢官方網站」下單，並選擇超商取貨，支付1組試劑加物流費合計新台幣245元，就能一口氣帶回2組檢測試劑。民眾驗完只要上網登錄結果，還能額外領取1張免費試劑電子兌換券，可自用或轉贈親友。「若初篩結果不幸呈現陽性也不必慌張」，疾管署指出，只要盡速前往指定醫療院所進一步複驗，當次的就醫掛號費及部分負擔將由公費全額補助。疾管署呼籲，現今愛滋治療技術進步，只要感染者穩定接受治療，體內病毒量即可有效控制在測不到狀態，除可有效控制疾病外，科學亦已證實「愛滋病毒量測不到即不會透過性行為傳染（中央社）
 
@@ -96,7 +138,7 @@ AI伺服器、高速網通需求足強，帶動台灣PCB產業成長，台灣電
 
 吳德榮預估，依最新模式模擬顯示，週六（26日）台北上空的大氣、氣溫零度的高度降至1千公尺，意謂太平山、拉拉山及中部大山（合歡山、雪山…）降雪機率高，大屯、七星山頂雖也降至零度，但水氣已由濕轉乾，有霧淞、結霜發生的機率，飄雪則可遇不可求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-file-1797993495.webp&q=75"></div><p align="center"><em>聖誕元旦連假掀返鄉跨年潮 高鐵尖峰自由座恐等逾1小時</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-file-1797993495.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>聖誕元旦連假掀返鄉跨年潮 高鐵尖峰自由座恐等逾1小時</em></p>
 
 至於未來一週天氣走向，吳德榮則說明，下週一白天起至週二（29日）冷空氣減弱，氣溫回升，下週三（30日）水氣增多、有零星少量降雨的機率，下週四至週六（31至2日）另一波緩降型冷空氣逐漸南下，週六（2日）可降至大陸冷氣團或更強，模式調整中。
 
@@ -162,7 +204,7 @@ AI伺服器、高速網通需求足強，帶動台灣PCB產業成長，台灣電
 
 美中貿易休戰晶片戰未歇 學者：AI供應鏈迎接新挑戰 【黃盛源／新竹關西四縣腔】美國與中國同意將貿易休戰再延長6個月，不過晶片戰仍在持續，且監管觸角深入供應鏈。台經院景氣預測中心主任孫明德表示，這波晶片管制升級並非由川普發動，而是由美國國會主導，不過總統握有否決權，川普可能考量一旦簽署晶片管制法案，恐再度引發股市重挫，進...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-24-70795032309c3d3149987e24a577b298-scaled.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-70795032309c3d3149987e24a577b298-scaled.webp?w=1200&ssl=1&quality=75"></div>
 
 【黃盛源／新竹關西四縣腔】美國與中國同意將貿易休戰再延長6個月，不過晶片戰仍在持續，且監管觸角深入供應鏈。台經院景氣預測中心主任孫明德表示，這波晶片管制升級並非由川普發動，而是由美國國會主導，不過總統握有否決權，川普可能考量一旦簽署晶片管制法案，恐再度引發股市重挫，進一步分析美國加大管制力道對於台灣供應鏈的影響，專家認為可分為兩層面，半導體產業方面，合規與否是其次，赴美投資壓力將增加；至於AI伺服器、組裝代工方面，專家表示，未來將面對合規成本上升、嚴格的客戶審查，一線大廠有能力應付繁雜的行政程序與成本。（中央社）
 
@@ -182,7 +224,7 @@ AI伺服器、高速網通需求足強，帶動台灣PCB產業成長，台灣電
 
 家事移工納勞基法？洪申翰：現階段有困難 【江芮敏／苗栗市四縣腔】外籍看護工近日上街爭取納勞基法保障，勞動部長洪申翰今天說，「現階段有困難」，應先讓公共長照資源更大程度進入家庭，才有空間進一步討論勞動權益保障。台灣照顧勞動產業工會與聲援團體逾百人，日前走上街頭並提出5大訴求，包含將家事移工納入「勞動基準法」保障、訂定明確...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-24-41dfb58badde7f44766cee50ffb28487.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-41dfb58badde7f44766cee50ffb28487.webp?w=1200&ssl=1&quality=75"></div>
 
 【江芮敏／苗栗市四縣腔】外籍看護工近日上街爭取納勞基法保障，勞動部長洪申翰今天說，「現階段有困難」，應先讓公共長照資源更大程度進入家庭，才有空間進一步討論勞動權益保障。台灣照顧勞動產業工會與聲援團體逾百人，日前走上街頭並提出5大訴求，包含將家事移工納入「勞動基準法」保障、訂定明確的工時上限與休息時間、將移工照顧者納入長照體系並提供替代人力等。洪申翰表示，勞動部現階段最優先的工作，是針對家庭雇主的照顧需求進行制度改善及資源投入，明年1月中也將提修法免除家庭雇主移工轉換的30天法定空窗期，後續將與衛生福利部研議，針對重症家庭照顧人力銜接強化資源投入，以及加強外籍看護照顧技巧等。洪申翰說，現階段須先朝這個方向努力，當家庭既有外籍看護提供勞動力協助，同時也有長照資源支撐照顧需求，未來才比較有空間進一步討論家事移工權利規範及保障強化。(中央社)
 
@@ -200,21 +242,21 @@ AI伺服器、高速網通需求足強，帶動台灣PCB產業成長，台灣電
 
 *2026-12-24 11:57｜李台源*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-24-2026-11.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-2026-11.webp?w=1200&ssl=1&quality=75"></div>
 
 【李台源／綜合報導】胡瓜領軍的客庄實境節目《胡來旅行社》拜訪家政班媽媽，順便學做客家點心，在得知這群媽媽平時也會在親友家中有喜事時，幫忙製作客家點心，瓜哥立刻轉頭問胡釋安：「要不要來花蓮結婚？」接著又詢問媽媽們，如果安安將來結婚，願不願意幫忙製作點心？沒想到她們二話不說立刻答應。瓜哥開心地向胡釋安宣布：「她們答應了！」安安無奈回應：「我還沒答應耶！」父子倆一來一往的逗趣互動，讓現場笑聲不斷。
 
 胡瓜外孫女Emma也再度擔任特派員，沒想到瓜哥一看到她就忍不住開玩笑：「怎麼又來當特派員？18歲不是應該還在學校唸書嗎？妳爸媽怎麼這麼無能，讓妳出來打工？」Emma立刻反擊吐槽：「對啊！你要不要轉頭問她（小禎）一下？」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-24-file-1798084142.webp&q=75"></div><p align="center"><em>左起小禎、瓜哥、胡釋安向家政班媽媽學做客家點心。客家電視台提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-file-1798084142.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>左起小禎、瓜哥、胡釋安向家政班媽媽學做客家點心。客家電視台提供</em></p>
 
 瓜哥接著自豪表示，當年自己的小孩18歲時都在國外唸書，還不忘炫耀：「爸爸有能力就是可以這樣，有沒有很羨慕？」Emma 則順勢反將一軍：「有啊，蠻羨慕的，還是現在開始你養我好了？」
 
 為了讓平時總是忙著張羅他人飲食的媽媽們能夠好好放鬆，「胡來旅行社」特別安排一系列療癒行程。首先來到鯉魚潭搭乘快艇遊湖，沿岸山巒與湖光美景相互映襯，讓瓜哥忍不住讚嘆，彷彿置身瑞士般美麗。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-24-emma.webp&q=75"></div><p align="center"><em>Emma（右）再度擔任特派員，被瓜哥笑這麼小就出來打工。客家電視台提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-emma.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>Emma（右）再度擔任特派員，被瓜哥笑這麼小就出來打工。客家電視台提供</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-24-file-1798084140.webp&q=75"></div><p align="center"><em>胡瓜（中）搭快艇遊鯉魚潭，大讚像是在瑞士。客家電視台提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-file-1798084140.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡瓜（中）搭快艇遊鯉魚潭，大讚像是在瑞士。客家電視台提供</em></p>
 
 接著一行人前往太魯閣族文化藝術基地，欣賞充滿原民特色的音樂與舞蹈表演。看著老師演奏傳統樂器，瓜哥也一時技癢親自下場，沒想到接連幾次都抓不準節奏，一旁的Emma忍不住想出手幫忙，所幸在老師耐心指導下，瓜哥最後總算順利完成挑戰。
 
@@ -230,11 +272,11 @@ AI伺服器、高速網通需求足強，帶動台灣PCB產業成長，台灣電
 
 *2026-12-24 11:28｜更新：2026-12-24 11:29｜李台源*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-24-20261-120-126-1.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-20261-120-126-1.webp?w=1200&ssl=1&quality=75"></div>
 
 【李台源／綜合報導】行政院「AI紅利全民共享」 普發1萬元現金 ，規劃從2027年1月20日至24日開放「登記入帳」網路預登記，並依身分證字號及居留證號尾數分流，最快1月26日入帳。其餘領取方式還包括「直接入帳」、「造冊發放」。「ATM領現」及「郵局領現」則將於農曆春節後，分別於2月15日及2月22日陸續開放，民眾可依個人意願選擇領取方式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-24-file-1798082176.webp&q=75"></div><p align="center"><em>普發現金1萬元五大領取管道。財政部提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-file-1798082176.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>普發現金1萬元五大領取管道。財政部提供</em></p>
 
 立法院於12月18日通過決議，同意116年度中央政府總預算案中「普發現金預算先行動支」，行政院23日接獲立法院同意函，各相關部會已提前進行前置作業，民眾可順利於農曆春節前開始領取普發現金。
 
@@ -257,50 +299,6 @@ AI伺服器、高速網通需求足強，帶動台灣PCB產業成長，台灣電
 財政部提醒，普發現金目前尚未開放領取，相關細節及登記網站啟動事宜，行政院將於明年1月上旬另召開記者會對外詳細說明，請民眾留意假訊息，避免受騙上當。如遇可疑網站或訊息，立即撥打165反詐騙專線，全民共同防堵詐騙事件。
 
 標籤：165反詐騙專線、AI紅利全民共享、ATM領現、普發現金、登記入帳、直接入帳、立法院、行政院、詐騙、財政部
-
-
----
-### ​​​​​​​​​​​​​​吳德榮：明轉冷至28日清晨　竹苗平地探6度以下
-
-*2026-12-24 11:05｜王于郡*
-
-吳德榮：明轉冷至28日清晨 竹苗平地探6度以下 【王于郡／南投四縣腔】氣象專家吳德榮表示，明天鋒面挾強冷空氣南下，北、東部及中南部山區先後轉雨，氣溫驟降，26日寒冷，27日至28日清晨轉晴冷，台南以北平地最低溫探10度以下，竹苗探6度以下。 吳德榮表示，12月31日至明年1月2日另一波緩降型冷空氣逐漸南下，至於1月2日...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-24-8b386120337c9f7de44d73f351ec3ebb.webp&q=75"></div>
-
-【王于郡／南投四縣腔】氣象專家吳德榮表示，明天鋒面挾強冷空氣南下，北、東部及中南部山區先後轉雨，氣溫驟降，26日寒冷，27日至28日清晨轉晴冷，台南以北平地最低溫探10度以下，竹苗探6度以下。
-
-吳德榮表示，12月31日至明年1月2日另一波緩降型冷空氣逐漸南下，至於1月2日可降至「大陸冷氣團」或更強，模式調整中，他提到，12月31日跨年夜冷空氣還不多，但東北風增強，迎風面雲量多，有局部短暫降雨的機會，不過模式末期的模擬，不確定性較大，需再觀察。（中央社）
-
-普發現金時程出爐，財政部表示，明年1月20日至1月24日開放登記網站預登記，依身分證字號及居留證號尾數分流，1月25日起全面開放「登記入帳」，1月26日為首批入帳日；ATM領現與郵局領現分別在2月15日及2月22日陸續開放，民眾可依意願選擇管道。
-
-財政部補充說明，116年度「AI紅利全民共享」普發現金目前尚未開放領取，相關細節及登記網站啟動事宜，行政院將於116年1月上旬另召開記者會對外詳細說明，請民眾留意假訊息，避免受騙上當。如遇可疑網站或訊息，立即撥打165反詐騙專線，全民共同防堵詐騙事件。（中央社）
-
-法國總統府宣布，2027年總統大選將提前一週於4月11日及25日舉行，以避免第二輪投票日落在政治色彩濃厚的五一勞動節示威隔天。
-
-憲法專家貝吉納（Anne-Charlene Bezzina）向法新社表示：「這是第五共和體制下，首度以這種方式更改總統大選日期。」法國現行的第五共和體制建立於1958年。
-
-她補充說，這項變動「顯然會影響選務安排」，並指出候選人連署截止日期也必須提前至3月5日。
-
-法國內政部表示，依據選舉法規，選民登記截止日期也同步提前至3月5日。（中央社）
-
-氣象專家吳德榮表示，天光日鋒面會帶等強冷空氣下南，北部、東部摎中南部山區會接等來變有雨，氣溫會降當遽，26號當寒，27號到28號打早會變好天毋過也會冷，台南以北平地最低溫會來到10度以下，竹苗來到6度以下。
-
-吳德榮表示，12月31號到明年1月2號另外一陣緩降型冷空氣漸漸仔下南，有關1月2號會降到「大陸冷氣團」抑還較強，模式還在調整當中，佢講著，12月31號跨年夜冷空氣還無罅多，毋過東北風增強，迎風面雲量多，有局部短暫落雨个機會，毋過模式末期个模擬，無確定性較大，需要過觀察。
-
-普發現金時程出來了，財政部表示，明年1月20號到1月24號開放登記網站注文登記，照身分證字號摎居留證號最尾該隻數來分流，1月25號起勢全面開放「登記入帳」，1月26號係第一批入帳日；ATM領現金摎郵局領現金分別在2月15號摎2月22號陸續開放，民眾做得照意願選擇管道。
-
-財政部補充說明，116年度「AI紅利全民共享」普發現金目前吂有開放領取，相關細節摎登記網站啟動个事項，行政院會在116年1月上半個月另外召開記者會對外詳細說明，請民眾留意假訊息，避免分人騙。係講有奇怪个網站抑訊息，請煞煞打165反詐騙專線，全民共同來預防詐騙事件。
-
-法國總統府宣布，2027年總統大選會提前一禮拜在4月11號到25號舉行，好來避免第二輪投票日落到醹醹政治色彩个五一勞動節抗議間日。
-
-憲法專家貝吉納（Anne-Charlene Bezzina）向法新社表示：「這係第五共和體制之下，第一擺用這種方式來換總統大選个日期。」法國現行个第五共和體制係1958年建立。
-
-佢補充講，這項變動「顯明會影響選務安排」，也指出候選人連署截止日期也定著愛提前到3月5號。
-
-法國內政部表示，依據選舉法規，選民登記截止日期也同步提前到3月5號。
-
-標籤：天氣、普發現金、法國
 
 
 ---
@@ -588,51 +586,11 @@ AI伺服器、高速網通需求足強，帶動台灣PCB產業成長，台灣電
 
 
 ---
-### 【錯誤】網傳西門町大批印度移工載歌載舞影片？誤導描述！實為奎師那學會壇車節活動
-
-*2026-12-25 04:00｜MyGoPen事實查證網站*
-
-編按：《客新聞》與《MyGoPen》合作反詐騙，將提供「事實查核」、「詐騙破解」等相關新聞訊息，本篇文章由《MyGoPen》提供，若疑似遭到詐騙，仍有疑問可撥打「165」反詐騙專線。
-
-（1）網傳影片是 2026 年 12 月 6 日，由台北奎師那意識學會舉辦的「壇車節」活動，與印度移工議題無關。
-
-（2）根據勞動部統計，截至 2026 年 11 月，印度移工來台數量仍為 0 人。
-
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjR9g6bRdJhLMVPof3bmORean0PfCVSNJrddNdoOwnpItf1hztPKPws9MRkheD879J9cdw5gUHg5jbR2XK3m_qRxaacLVGsNXY3blX1tXYxr5wqHHzydLXBR9pZTmeWLklHgN5F5gI-9r7-AVluhJTVEGgSPbYAjjAaDi8w2wmtN3UNlGj1TdxzylsfKOY/s1600/social-cover-1798121417712.png?w=1200&ssl=1&quality=75"></div>
-
-民進黨可惡，詐騙集團在10月就已經從印度引進印度勞工了！ 台灣人不答應他們也是照做！ 可惡的萬惡民進黨要怎麼做他就怎麼做不管台灣人民的考慮與安全！
-
-剛下飛機回到熟悉的街頭，眼前熱鬧的景象讓人差點以為還在國外！近期移工、簽證與國門管理的討論越來越多，大家出門走走時有感受到什麼變化嗎？歡迎理性分享你的看法。#西門町 #國門管理 #移工議題 #時事觀察 #社會現象
-
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtwE2TMGMUy1FSeOSlI63RjIiukllaUOIWFvNw6frGklBJtSZrVt4nJzEl8HMKNodwJ7I3iusE-2jawWhzNyWNi6JyiIk1qeoKdNRtVZWIQl7eoR2k2yhqpLC7g-MeXX_Ez-AmSnq5g_p_T3u-MOQ4SuYPvyFJzo5_ykp-80H69Ty7qp7S5JzwocvC1Yg/s1600/image%20%283%29-stamped.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>社群流傳的西門町影片截圖，已標註錯誤</em></p>
-
-MyGoPen 檢視網傳訊息所附連結，可以找到 Facebook 粉專「雜質爆料社」於 2026 年 12 月 12 日的貼文，畫面顯示在西門町入口處，有一群穿著印度傳統服飾的婦女隨著音樂起舞，暗示這些人都是政府引進的印度勞工。
-
-利用圖片反搜工具「Google Lens」進行搜索，發現 Threads、X、TikTok 等社群平台皆有流傳類似的影片，其中 TikTok 用戶「 sohaghossain18 」自 12 月 6 日到 11 日間，發布多支與網傳影片相同場景的短片，可以得知這場活動是在 12 月初舉辦。
-
-以「西門町、印度慶祝活動」等關鍵字搜索，可以找到台北一個名為「 Taipei ISKCON 」（奎師那意識學會）的 Instagram 帳號，11 月 29 日的 貼文 提到將於 12 月 6 日下午 3 點半至 6 點半，在西門町 6 號出口舉辦「Ratha Yatra」（壇車節）活動。
-
-根據活動海報簡介，當天可以看到載著札格納特神（Lord Jagannath）、大力羅摩神（Lord Baladeva）與蘇跋德拉女神（Subhadra Devi）的宏偉戰車，參與活動的民眾，除了一起唱誦聖歌，也慶祝印度的靈性文化。
-
-以「Ratha Yatra、Taipei」進行搜索，可以找到 YouTube 頻道「 Dejavu Lin 」有發布多部活動現場的影片， 畫面顯示參加群眾除了印度面孔，也有不少台灣人與外國人，但現場人數估計並未超過千人 。
-
-檢視勞動部「 勞動統計查詢網 」的資料，截至 2026 年 11 月為止，台灣引進的外籍移工，仍是以印尼、越南、菲律賓、泰國、馬來西亞為主， 有效聘僱移工加上聘僱許可失效的移工，總計 935,213 人，其中「蒙古」與「其他」皆為 0 人，「其他」即包括印度 。
-
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgvIdiZKZFUCpkbAFBB26YT9xz0O90HfnK3ywxkrDmMhJe1stNt-Qpw4eH1bfMNxPIBrCHbJkf0p0RvUvUFA1TK9WArsBtpJa8EUgCMP87NJ8mxJxEy5aGMDDcdD2G3GvAuYjumU6-7mqnoggAwCSXiiSXZ0xwZdtroNcKRqVFJxl7e8UDZ6SDXjUdrXTc/s1600/image1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>勞動部 2026 年 10 月及 11 月底在臺移工國籍統計</em></p>
-
-由此可知， 目前台灣引進印度移工的數量仍為 0 人，傳言聲稱「10 月開始引進印度勞工」的說法，與實際情況不符 。
-
-總結來說，網傳影片是台北奎師那意識學會於 12 月 6 日舉辦「壇車節」的活動畫面，與政府有無引進印度移工毫無關聯；截至 2026 年 11 月為止，台灣引進印度移工的數量為 0 人，傳言將兩起不相關的事件連結，容易造成民眾誤解。
-
-TikTok – sohaghossain18 Instagram – hare_krishna_taipei 、 壇車節活動宣傳海報 YouTube – C0006｜A91｜遊行跳舞｜20261206_Ratha Yatra｜Chariot Parade in Taipei Taiwan｜Hare Krishna Taipei｜壇車節｜ISKCON｜ 勞動部統計網 – 引進移工在臺人數－按開放項目及國籍分
-
-
----
 ### 【易誤解】網傳影片：臺灣沐浴乳甲醛標準是歐盟100倍？混淆總量上限與警語門檻
 
 *2026-12-24 04:00｜MyGoPen事實查證網站*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1798016809155.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1798016809155.webp&q=75"></div>
 
 編按：《客新聞》與《MyGoPen》合作反詐騙，將提供「事實查核」、「詐騙破解」等相關新聞訊息，本篇文章由《MyGoPen》提供，若疑似遭到詐騙，仍有疑問可撥打「165」反詐騙專線。
 
@@ -640,11 +598,11 @@ TikTok – sohaghossain18 Instagram – hare_krishna_taipei 、 壇車節活動�
 
 （2）傳言將上述游離甲醛總限量 1000 ppm，與歐盟「加註警語」的門檻 10 ppm 混為一談。
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh-fNpTZN4bKgC4L35wAYzeLQ810jNZzy1uBeVGmsvkRr6E-ph6vBQUeXQPHYNjshF_PxQXWrun1Uo3vTmbv6k6oj1BQ-Y9-Q8OsJ6Us0JObfLJVqEoP4puoBcldRstZPE3EzDEvutqAg_7PJV-B7_y9LavNFW7hcsM8cCvjynCKwP-WnHz7MsH3ZWrPq8/s1600/social-cover-1798016809155.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEh-fNpTZN4bKgC4L35wAYzeLQ810jNZzy1uBeVGmsvkRr6E-ph6vBQUeXQPHYNjshF_PxQXWrun1Uo3vTmbv6k6oj1BQ-Y9-Q8OsJ6Us0JObfLJVqEoP4puoBcldRstZPE3EzDEvutqAg_7PJV-B7_y9LavNFW7hcsM8cCvjynCKwP-WnHz7MsH3ZWrPq8%2Fs1600%2Fsocial-cover-1798016809155.png&q=75"></div>
 
 洗澡恐接觸一級致癌物？13款洗沐品驗出甲醛，你家那瓶中了嗎？ #洗沐品 #甲醛 #歐盟 #消基會
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgi2RIU5aXVd9nuA_G5LqRqOg6u_Z05YFq3CPLt2LCTU54DJVZjVXxRKN81j2-aFcBaRXmAzI-u7rB9J2XVaOjMOBaPzkEzlb7QWXuzLjM1BWSXQqzaZdAHxWlm_qjiwm7uFaWSfytmLLPT33G8rM5wNqM6X0E4dqh4Sc-_GdFd2-cIfTYCAbQh8OeDFQM/s1600/image%20%281%29-stamped.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgi2RIU5aXVd9nuA_G5LqRqOg6u_Z05YFq3CPLt2LCTU54DJVZjVXxRKN81j2-aFcBaRXmAzI-u7rB9J2XVaOjMOBaPzkEzlb7QWXuzLjM1BWSXQqzaZdAHxWlm_qjiwm7uFaWSfytmLLPT33G8rM5wNqM6X0E4dqh4Sc-_GdFd2-cIfTYCAbQh8OeDFQM%2Fs1600%2Fimage%2B%281%29-stamped.png&q=75"></div>
 
 傳言提到「食藥署規定，總釋出游離甲醛不得超過 1000 ppm，因此他們全數都能過關」、「不過對比歐盟在 2022 年從 500 ppm 大幅下修到 10 ppm，兩者相差甚遠」。由於傳言提到「消基會抽樣 19 件商品，有 13 件檢出游離甲醛」，MyGoPen 查詢消基會官網，消基會確實於 12 月 3 日 發布新聞 ，重點包括：
 
@@ -670,7 +628,7 @@ DMDM hydantoin 上限為 0.6%（6000 ppm，附錄五第 33 項） Imidazolidinyl
 
 *2026-12-23 11:01｜李宥妍*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-5.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-5.webp&q=75"></div>
 
 【生活中心／綜合報導】運動部「揮汗有禮延續活動」抽籤直播，抽出超過5萬名「500元運動幣」得主，同時公布明（2027）年全新運動任務方案，鼓勵國人持續規律運動。
 
@@ -678,15 +636,15 @@ DMDM hydantoin 上限為 0.6%（6000 ppm，附錄五第 33 項） Imidazolidinyl
 
 「揮汗有禮延續活動」22日舉辦抽獎直播，抽籤嘉賓由奧運羽球雙金得主王齊麟擔任，從取得金級證書的民眾中抽出5萬1147名的2027年「500元運動幣」得主，只要取得金級證書且身分證字號末兩碼為「07、09、13、29、41、47、55、75、80」者，可於2027年1月18日上午10時起至 活動官網 領取，並至合作店家消費抵用。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-1638x2048-wmkn-653858697292-0.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-1638x2048-wmkn-653858697292-0.webp&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-070913294147557580.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>運動部邀請臺灣羽球國手王齊麟擔任「揮汗有禮」抽籤嘉賓。運動部提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-070913294147557580.webp&q=75"></div><p align="center"><em>運動部邀請臺灣羽球國手王齊麟擔任「揮汗有禮」抽籤嘉賓。運動部提供</em></p>
 
 運動部也公布明年揮汗有禮方案，從1月18日起跑，全年劃分為4季、每季12週，完成每週任務即可領取50元運動幣（每季限量200萬份，發完為止）。每週任務可從「單次運動30分鐘以上」、「單日累積8000步以上」、「單次健走或跑步5公里以上」、「單次騎自行車15公里以上」中擇一完成並上傳紀錄。
 
 此外，為鼓勵高齡者運動，2027年特別針對65歲以上長者調降部分任務門檻，單日步數調整為6000步以上、單次健走或跑步3公里以上、單次騎自行車10公里以上，而單次運動時間維持30分鐘以上。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-2026-12-22-163153.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-2026-12-22-163153.webp&q=75"></div>
 
 2027年同步推出不限名額的分級數位榮譽證書，依每週運動頻率分為「一般組」（每週至少上傳1次）及「專業組」（每週至少上傳3次）。各季期滿後獨立結算，累計通過審查達5週、7週及9週者，分別核發銅級、銀級及金級證書。累積四季收集之證書可拼組成一張完整的專屬圖樣。憑證書可至合作店家享有「做運動」、「看比賽」及「添裝備」等分級專屬優惠，實際優惠依各季及店家公告為準。
 
@@ -698,23 +656,23 @@ DMDM hydantoin 上限為 0.6%（6000 ppm，附錄五第 33 項） Imidazolidinyl
 
 *2026-12-23 10:17｜李宥妍*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-file-1797930231.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-file-1797930231.webp&q=75"></div>
 
 【生活中心／綜合報導】看見・齊柏林基金會推動「環境台灣」校園環境教育推廣計畫，繼雲林、嘉義、苗栗、彰化及台南後，進一步推展至東部，10月分別在花蓮、台東舉辦開幕活動，邀集兩地10所國小展現環境教育成果。參與學生運用AI工具輔助撰寫導覽稿、認識在地農產，也透過戲劇、桌遊及繪本探索自然生態與地方歷史，將課堂所學轉化為多元創作，分享自己對環境的觀察與對家鄉的認識。
 
 康博集團永續長李森斌於台東場開幕活動致詞時表示，花蓮與台東擁有豐富且珍貴的自然環境，當地孩子的生活也與土地、自然有著深厚連結。他期盼透過環境台灣計畫，讓孩子學習與自然生態共存，同時將更多元的教育資源帶入偏鄉，活化在地學習機會。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-file-1797930227.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在「環境台灣」花蓮開幕式中，小朋友向康博集團永續長李森斌展示學習成果。看見·齊柏林基金會提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-file-1797930227.webp&q=75"></div><p align="center"><em>在「環境台灣」花蓮開幕式中，小朋友向康博集團永續長李森斌展示學習成果。看見·齊柏林基金會提供</em></p>
 
 花蓮佳民國小學生透過資料蒐集，並運用AI輔助整理導覽內容，從展覽中挑選印象深刻的語句，練習向來賓分享所學；卓溪國小將山林保育融入校園生活，透過校園半戶外廊道的主題展覽，讓環境教育成為日常的一部分。
 
 嘉里國小透過「穿越時空」的創意構想，設計海洋探索導覽，讓環境解說更具趣味；月眉國小學生跟著地方長輩認識特色農產「火蔥」，從家鄉文化與食農教育認識土地；西寶國小則從校園落葉去化問題出發，將落葉轉化為堆肥與清潔酵素，尋找環境議題的實踐方式。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-file-1797930225.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在「環境台灣」花蓮開幕式中，小導覽員向大家呼籲來自台灣海洋的警訊。看見·齊柏林基金會提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-file-1797930225.webp&q=75"></div><p align="center"><em>在「環境台灣」花蓮開幕式中，小導覽員向大家呼籲來自台灣海洋的警訊。看見·齊柏林基金會提供</em></p>
 
 台東海端國小從山林觀察出發，製作動物避寒習性主題小書、手作森林鳥窩、3D列印獨角仙，並繪製植物分布圖；泰源國小透過四張主題海報介紹家鄉馬武窟溪的自然生態；興隆國小以戲劇呈現漁業廢棄物對海洋生物的危害。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-file-1797930229.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>在「環境台灣」台東開幕式中，興隆國小以戲劇呈現漁業廢棄物對海洋生物的危害。看見·齊柏林基金會提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-file-1797930229.webp&q=75"></div><p align="center"><em>在「環境台灣」台東開幕式中，興隆國小以戲劇呈現漁業廢棄物對海洋生物的危害。看見·齊柏林基金會提供</em></p>
 
 三仙國小將城鄉發展議題融入自製桌遊，讓環境知識轉化為互動體驗；光明國小則透過表演及中、英語繪本朗讀，介紹台東糖廠的產業歷史，重溫鳳梨盛產、加工外銷的地方記憶，讓孩子從創作中認識家鄉的發展。
 
@@ -728,17 +686,17 @@ DMDM hydantoin 上限為 0.6%（6000 ppm，附錄五第 33 項） Imidazolidinyl
 
 *2026-12-23 10:16｜洪藝晅*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-20261-1-0.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-20261-1-0.webp&q=75"></div>
 
 【生活中心／綜合報導】2027學科能力測驗（學測，2027年1月22日至1月24日）正式倒數一個月，不僅應試的高三生緊張，許多家長也面臨焦慮。心理師建議，家長現階段應「少問、多理解和陪伴」，與其頻繁追問成績，不如煮頓好吃的、陪伴孩子一起散步抒壓，協助維持生活節奏，至於家長的自身壓力紓解，則可向同為家長的同儕傾訴，千萬不要把情緒轉嫁給孩子。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/07/2026-07-08-00586f43399032cf5e194299809bbc4f.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027學科能力測驗（學測，2027年1月22日至1月24日）正式倒數一個月。新北教育局提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-08-00586f43399032cf5e194299809bbc4f.webp&q=75"></div><p align="center"><em>2027學科能力測驗（學測，2027年1月22日至1月24日）正式倒數一個月。新北教育局提供</em></p>
 
 象家園心理諮商所諮商心理師謝昀融指出，考前最後階段，家長往往壓力也很大，看到孩子多看了幾分鐘電視，就忍不住脫口而出：「怎麼還不去讀書。」其實學生還是需要休息和調適，看電視時也會有罪惡感，家長此時看似關心的一句話，可能適得其反。
 
 謝昀融表示，考試只剩一個月，成績往往已成定局，家長追問功課幫助有限，反而容易疊加罪惡感與衝突。她建議家長，可以煮頓好吃的、關心保暖、陪孩子在空檔散步、運動，或買份小點心、冰淇淋創造「小確幸」，都比不斷「追問功課」有更正面的效果。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-woman-feeling-stressed-with-a-man-arguing-2026-09-22-23-32-05-utc.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>心理師表示，學生還是需要休息和調適，家長此時看似關心的一句話，可能適得其反。資料圖源envato</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-woman-feeling-stressed-with-a-man-arguing-2026-09-22-23-32-05-utc.webp&q=75"></div><p align="center"><em>心理師表示，學生還是需要休息和調適，家長此時看似關心的一句話，可能適得其反。資料圖源envato</em></p>
 
 謝昀融指出，近來接到一些案例，有學生在高壓下出現砸門等發洩行為；建議家長「冷處理」，避免把焦慮直接丟回孩子身上，如果憋著不說很痛苦，可以找自己的「同溫層」、同是家長的同儕傾訴。
 
@@ -756,7 +714,7 @@ DMDM hydantoin 上限為 0.6%（6000 ppm，附錄五第 33 項） Imidazolidinyl
 
 *2026-12-23 04:00｜MyGoPen事實查證網站*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/social-cover-1797925997928.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2Fsocial-cover-1797925997928.webp&q=75"></div>
 
 編按：《客新聞》與《MyGoPen》合作反詐騙，將提供「事實查核」、「詐騙破解」等相關新聞訊息，本篇文章由《MyGoPen》提供，若疑似遭到詐騙，仍有疑問可撥打「165」反詐騙專線。
 
@@ -764,11 +722,11 @@ DMDM hydantoin 上限為 0.6%（6000 ppm，附錄五第 33 項） Imidazolidinyl
 
 （2）市府擴大的是既有培訓計畫，不是只招外籍生。畢業僑外生仍須符合語言、駕照年資及職業大客車考照等要求，免工作許可不等於免考照。
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTCDXb93R_uUyoM6CvTRaJMkrmXZDcNtJ3j__Q0GePTNZJxtv5A3Heuu16lvqi3jSlNabzNBUdjp8-0FEMYTNHeXUom0fCsSrMSbi1uKzjyJlyFxBTDAsmJhP2n9dZq47FekNAkpxJGixogTUJYBSV5oZpHlIppwKtqObt8mb1Rc5yb0qzePr0XgdLbW4/s1600/social-cover-1797925997928.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjTCDXb93R_uUyoM6CvTRaJMkrmXZDcNtJ3j__Q0GePTNZJxtv5A3Heuu16lvqi3jSlNabzNBUdjp8-0FEMYTNHeXUom0fCsSrMSbi1uKzjyJlyFxBTDAsmJhP2n9dZq47FekNAkpxJGixogTUJYBSV5oZpHlIppwKtqObt8mb1Rc5yb0qzePr0XgdLbW4%2Fs1600%2Fsocial-cover-1797925997928.png&q=75"></div>
 
 每人補助33萬，司機缺工卻還沒解決？政策資源怎麼分配引發討論，大家覺得這樣安排合理嗎？👇#移工 #司機缺工 #33萬補助 #政府政策 #台灣時事
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhmmldjZF5ObuaWtgGG0yKcA9Phl-iZheUN_-2UwzwzR5DIXzZ2RbkL7TJkzaYIyHvuXYNnNLd7yeRscUit6ueafnEoPpjvGKEh3SY7PQyF9M8xoh6B3z4ru9Jas81LTsJpJEY9yu0xyFlNzEn7XcHAqO1XDnEQk9MAYQ5IQcMcoloW4cLWmUSBkKdI43w/s1600/%E6%88%AA%E5%9C%96%202026-12-22%20%E4%B8%8B%E5%8D%883.40.31-stamped.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhmmldjZF5ObuaWtgGG0yKcA9Phl-iZheUN_-2UwzwzR5DIXzZ2RbkL7TJkzaYIyHvuXYNnNLd7yeRscUit6ueafnEoPpjvGKEh3SY7PQyF9M8xoh6B3z4ru9Jas81LTsJpJEY9yu0xyFlNzEn7XcHAqO1XDnEQk9MAYQ5IQcMcoloW4cLWmUSBkKdI43w%2Fs1600%2F%E6%88%AA%E5%9C%96%2B2026-12-22%2B%E4%B8%8B%E5%8D%883.40.31-stamped.png&q=75"></div>
 
 Facebook 短片以「移工補助33萬」為題，轉載中天新聞畫面；新聞字幕寫「每人補助33萬」，但片中出現的方案海報寫的是每人最高補助。 短片把招募對象泛稱為「移工」，實際上這次擴大招募的對象是在台畢業、符合資格的僑外生 。
 
@@ -794,13 +752,13 @@ Facebook 短片以「移工補助33萬」為題，轉載中天新聞畫面；新
 
 *2026-12-22 18:36｜蔡依璇*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-49a2ca256bcb46aeb7e6820d5187812f.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-49a2ca256bcb46aeb7e6820d5187812f.webp&q=75"></div>
 
 【生活中心／綜合報導】 阿里山林鐵 新世代列車亮相！農業部林保署阿里山林鐵及文資處今（22）日發表全新列車「森里號」，以山林、鄒族及鐵道元素塗裝，並首度導入自動門、旅客資訊顯示系統及車間走道等設備，宣告森里號列車將於2027年1月1日正式上線載客。
 
 「森里號」發表活動今天在阿里山林鐵北門車站舉辦，會中特別安排列車進場，包括21號蒸汽火車、阿里山號列車及主角森里號列車，3款列車象徵林鐵列車演進史，也代表遊客到訪阿里山可選擇多元觀光運具。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-f97902e9ae324ac4aa3d8ac3cbe166c8.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>阿里山林鐵新舊世代列車同台亮相，包括21號蒸汽火車、阿里山號及全新森里號，展現林鐵不同時期的列車風貌。農業部林保署提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-f97902e9ae324ac4aa3d8ac3cbe166c8.webp&q=75"></div><p align="center"><em>阿里山林鐵新舊世代列車同台亮相，包括21號蒸汽火車、阿里山號及全新森里號，展現林鐵不同時期的列車風貌。農業部林保署提供</em></p>
 
 林保署表示，森里號列車為林鐵睽違42年、繼「阿里山號」之後打造的新一代客運主力列車，相較既有列車，新車導入多項林鐵首見設備，包括自動門、自動化旅客資訊顯示系統、車間走道及密著式連結器，並升級列車引擎與轉向架，提升行車安全及乘坐舒適性。
 
@@ -812,9 +770,9 @@ Facebook 短片以「移工補助33萬」為題，轉載中天新聞畫面；新
 
 王昭堡表示，森里號未來將與阿里山號列車共同營運，等更多新列車到位後將會開行區間列車，讓旅客有更多元的旅遊路線選擇，歡迎旅客前來阿里山，體驗搭乘列車沉浸於登山鐵道的獨特氛圍。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-c7f6458dfb6a46daad878b151bfd6cca.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>阿里山林鐵全新森里號元旦上路，12/25搶先開放參觀內裝。圖為發表會貴賓試乘體驗，農業部林保署提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-c7f6458dfb6a46daad878b151bfd6cca.webp&q=75"></div><p align="center"><em>阿里山林鐵全新森里號元旦上路，12/25搶先開放參觀內裝。圖為發表會貴賓試乘體驗，農業部林保署提供</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-4bf899f1b3654bdbaabf1bab8ab1a658.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>阿里山林鐵全新列車「森里號」將於2027年元旦正式上線，各界嘉賓蒞臨發表會。農業部林保署提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-4bf899f1b3654bdbaabf1bab8ab1a658.webp&q=75"></div><p align="center"><em>阿里山林鐵全新列車「森里號」將於2027年元旦正式上線，各界嘉賓蒞臨發表會。農業部林保署提供</em></p>
 
 今天發表活動由農業部常務次長杜文珍、交通部鐵道局長楊正君、林業及自然保育署長林華慶、交通部觀光署阿里山風景區管理處長龔峰祥、嘉義市長黃敏惠、印度台北協會會長德寧瀚會長、鄒族長老高德生、鄒族達邦社頭目汪啟德、民進黨籍立委王美惠、國民黨籍立委林倩綺等人共襄盛舉。
 
@@ -1051,6 +1009,50 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 台中分署表示，保育除維護森林、自然棲地，也需要農地、社區及民間力量共同參與，未來將持續透過友善石虎農作標章、保育共生地及企業合作等方式，陪伴農友深化友善經營，並串聯更多在地農業與保育夥伴，讓保育融入日常生產與生活中；同時也邀請社會民眾透過消費支持友善農友，選購友善石虎農作標章產品。
 
 標籤：保育共生地、友善石滬、友善石虎農作標章、台中
+
+
+---
+### ​​​​​​​​​​​​​​吳德榮：明轉冷至28日清晨　竹苗平地探6度以下
+
+*2026-12-24 11:05｜王于郡*
+
+吳德榮：明轉冷至28日清晨 竹苗平地探6度以下 【王于郡／南投四縣腔】氣象專家吳德榮表示，明天鋒面挾強冷空氣南下，北、東部及中南部山區先後轉雨，氣溫驟降，26日寒冷，27日至28日清晨轉晴冷，台南以北平地最低溫探10度以下，竹苗探6度以下。 吳德榮表示，12月31日至明年1月2日另一波緩降型冷空氣逐漸南下，至於1月2日...
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-8b386120337c9f7de44d73f351ec3ebb.webp?w=1200&ssl=1&quality=75"></div>
+
+【王于郡／南投四縣腔】氣象專家吳德榮表示，明天鋒面挾強冷空氣南下，北、東部及中南部山區先後轉雨，氣溫驟降，26日寒冷，27日至28日清晨轉晴冷，台南以北平地最低溫探10度以下，竹苗探6度以下。
+
+吳德榮表示，12月31日至明年1月2日另一波緩降型冷空氣逐漸南下，至於1月2日可降至「大陸冷氣團」或更強，模式調整中，他提到，12月31日跨年夜冷空氣還不多，但東北風增強，迎風面雲量多，有局部短暫降雨的機會，不過模式末期的模擬，不確定性較大，需再觀察。（中央社）
+
+普發現金時程出爐，財政部表示，明年1月20日至1月24日開放登記網站預登記，依身分證字號及居留證號尾數分流，1月25日起全面開放「登記入帳」，1月26日為首批入帳日；ATM領現與郵局領現分別在2月15日及2月22日陸續開放，民眾可依意願選擇管道。
+
+財政部補充說明，116年度「AI紅利全民共享」普發現金目前尚未開放領取，相關細節及登記網站啟動事宜，行政院將於116年1月上旬另召開記者會對外詳細說明，請民眾留意假訊息，避免受騙上當。如遇可疑網站或訊息，立即撥打165反詐騙專線，全民共同防堵詐騙事件。（中央社）
+
+法國總統府宣布，2027年總統大選將提前一週於4月11日及25日舉行，以避免第二輪投票日落在政治色彩濃厚的五一勞動節示威隔天。
+
+憲法專家貝吉納（Anne-Charlene Bezzina）向法新社表示：「這是第五共和體制下，首度以這種方式更改總統大選日期。」法國現行的第五共和體制建立於1958年。
+
+她補充說，這項變動「顯然會影響選務安排」，並指出候選人連署截止日期也必須提前至3月5日。
+
+法國內政部表示，依據選舉法規，選民登記截止日期也同步提前至3月5日。（中央社）
+
+氣象專家吳德榮表示，天光日鋒面會帶等強冷空氣下南，北部、東部摎中南部山區會接等來變有雨，氣溫會降當遽，26號當寒，27號到28號打早會變好天毋過也會冷，台南以北平地最低溫會來到10度以下，竹苗來到6度以下。
+
+吳德榮表示，12月31號到明年1月2號另外一陣緩降型冷空氣漸漸仔下南，有關1月2號會降到「大陸冷氣團」抑還較強，模式還在調整當中，佢講著，12月31號跨年夜冷空氣還無罅多，毋過東北風增強，迎風面雲量多，有局部短暫落雨个機會，毋過模式末期个模擬，無確定性較大，需要過觀察。
+
+普發現金時程出來了，財政部表示，明年1月20號到1月24號開放登記網站注文登記，照身分證字號摎居留證號最尾該隻數來分流，1月25號起勢全面開放「登記入帳」，1月26號係第一批入帳日；ATM領現金摎郵局領現金分別在2月15號摎2月22號陸續開放，民眾做得照意願選擇管道。
+
+財政部補充說明，116年度「AI紅利全民共享」普發現金目前吂有開放領取，相關細節摎登記網站啟動个事項，行政院會在116年1月上半個月另外召開記者會對外詳細說明，請民眾留意假訊息，避免分人騙。係講有奇怪个網站抑訊息，請煞煞打165反詐騙專線，全民共同來預防詐騙事件。
+
+法國總統府宣布，2027年總統大選會提前一禮拜在4月11號到25號舉行，好來避免第二輪投票日落到醹醹政治色彩个五一勞動節抗議間日。
+
+憲法專家貝吉納（Anne-Charlene Bezzina）向法新社表示：「這係第五共和體制之下，第一擺用這種方式來換總統大選个日期。」法國現行个第五共和體制係1958年建立。
+
+佢補充講，這項變動「顯明會影響選務安排」，也指出候選人連署截止日期也定著愛提前到3月5號。
+
+法國內政部表示，依據選舉法規，選民登記截止日期也同步提前到3月5號。
+
+標籤：天氣、普發現金、法國
 
 
 ---
@@ -1382,29 +1384,25 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 
 ---
-### 高雄眷村齊點燈！醒村12公尺耶誕樹　黃埔新村推星空電影院
+### 山邊媽祖12/12淡水老街遶境開放鑽轎腳　交通管制一次看
 
-*2026-12-09 18:05｜蔡依璇*
+*2026-12-10 18:04｜蔡依璇*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-bpyiua29nvpulxv.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-file-1796897054.webp&q=75"></div>
 
-【客庄中心／綜合報導】迎接耶誕節，高雄三軍眷村今年串聯推出耶誕景觀，鳳山 黃埔新村 的耶誕樹融入紅磚老屋元素、左營建業新村以海洋意象為設計主軸、岡山醒村12公尺高巨型耶誕樹則結合空軍飛機環繞裝置與岡山三寶，展現眷村歷史及地方產業特色。
+【生活中心／綜合報導】苗栗縣山邊媽祖宮將於本週六（12日）前往新北淡水，舉辦「大台北懷古贊境之旅」遶境參香活動。隊伍將以徒步方式行經淡水老街及周邊道路，全程約2.1公里，並前往參拜龍山寺、清水巖及福佑宮3間宮廟，活動期間部分路段也將開放信眾鑽轎腳。適逢假日預期將吸引大批信眾及遊客前往，淡水警分局宣布，當日下午1時至晚間7時將實施彈性交通管制，呼籲用路人提前改道，並多加利用大眾運輸工具。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-juc0w18atuits4v.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>鳳山黃埔新村6公尺聖誕樹搭配暖黃色系燈串點綴老樹與紅磚牆面，展現沉穩溫馨的懷舊光影。高雄市政府文化局提供</em></p>
+此次山邊媽遶境採徒步方式進行，沿途行經淡水老街及周邊道路，並將依序前往龍山寺、清水巖及福佑宮駐駕，供信眾參拜，廟方也規劃於清水街及中正路老街部分路段開放民眾鑽轎腳。
 
-隨著耶誕樹點亮園區，岡山醒村「眾神聖誕」活動將於12月19日至20日登場，集結耶誕主題及信仰文化特色攤商，並串聯岡山在地店家，推出節慶限定手作體驗及多款集章活動，現場也將重現早期醒村公共生活空間的熱鬧景象，連續兩日安排露天電影院放映經典動畫《魔法阿媽》，帶領民眾重溫昔日看戲的懷舊風景。
+考量遶境期間人潮與車流交織，警方將在中正路、文化路、中山路及清水街等周邊路口部署警力與義交，依現場人潮及交通狀況，彈性管制汽機車通行。
 
-交通方面，「眾神聖誕」活動期間未設置汽車停車場，將規劃岡山火車站及捷運岡山高醫站2站點往返免費接駁車；另周邊道路配合活動人潮實施交通管制及封路措施。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-10-927708452-1454795403500667-8148040196767470774-n.webp&q=75"></div><p align="center"><em>山邊媽祖宮將於12日到淡水徒步遶境，行經淡水老街及周邊道路，全程約2.1公里，部分路段也將開放信眾鑽轎腳。資料照，圖取自財團法人苗栗縣山邊媽祖宮FB</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-huuab3imgyl616r.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>醒村規畫專屬復古音樂派對、聖誕老人驚喜現身及限定飄雪聖誕樹，邀請民眾一同到醒村過聖誕。高雄市政府文化局提供</em></p>
+淡水警分局指出，當日下午1時至晚間7時，將針對中正路老街、中山路、清水街、中山路129巷及三民街等路段實施交通管制，並於中正路與文化路口、文化路與三民街口、文化路與重建街口、中山路與文化路口、中山路與中山路129巷口、中山路與原德路口、中山路與中山路95巷口、中山路與清水街口，以及中山路與中正路口等9處路口設崗疏導，必要時實施改道措施。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-doaohw8dwr1vbcn.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>左營建業新村6公尺白色聖誕樹融入海洋文化與眷村庭園景致，在夜色中散發迷人魅力。高雄市政府文化局提供</em></p>
+警方提醒，信眾排隊鑽轎腳時務必依序前進，切勿推擠或跨越管制線，以免與一般逛街遊客發生碰撞；用路人則應盡量避開遶境路線及管制路段，車輛可停放周邊停車場後再步行進入，並以搭乘大眾運輸工具為主，節省時間。
 
-另外，鳳山黃埔新村則將於12月25日至26日推出耶誕星空電影院，現場架設大型布幕，播放溫馨經典節慶電影，讓民眾在微風與星光陪伴下與親友共享電影之夜。
-
-高雄市文化局代理局長王文翠表示，高雄作為全國最大的眷村城市從鳳山黃埔、左營海軍到岡山醒村，形成一道由南到北的文化眷村軸線，這幾年眷村的逐步修復與開放，展現高雄多元文化發展的成果，藉著年末聖誕節的到來，高雄眷村用聖誕燈飾與精采系列活動迎接2027，也邀民眾年末到高雄眷村走走，欣賞獨特的眷村耶誕風情。
-
-標籤：12公尺巨型耶誕樹、免費接駁車、岡山醒村、左營建業新村、眾神聖誕、耶誕市集、耶誕星空電影院、耶誕景觀、高雄三軍眷村、高雄耶誕活動
+標籤：交通管制、大台北懷古贊境之旅、媽祖、山邊媽、山邊媽祖、徒步遶境、新北、淡水交通管制、淡水繞境、淡水老街
 
 
 ---
@@ -1504,6 +1502,30 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 
 ---
+### 普發1萬最快1/26入帳！當心詐騙假訊息　財政部：勿點不明連結
+
+*2026-12-21 17:32｜更新：2026-12-22 10:35｜簡琬真*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-1126-1.webp&q=75"></div>
+
+【生活中心／綜合報導】行政院力拚春節前普發現金1萬元，當心紅包錢還沒領到，詐騙先來攪局！財政部示警，普發1萬的官方網站尚未公布，也還沒開始發放，已有詐騙集團已蠢蠢欲動設下陷阱，提醒民眾提高警覺，政府不會發簡訊或電子郵件通知領錢及登錄，也不會用電話通知到ATM或網銀操作轉帳。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-18-twqr-1.webp&q=75"></div><p align="center"><em>客家幣導入TWQR數位支付 串聯客語生活與地方經濟</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-2026-1-1.webp&q=75"></div><p align="center"><em>客傳會年會首度南下六堆舉辦 宋廷棟：公共媒體需要公民參與</em></p>
+
+立法院上週表決通過普發現金預算提前動支案，同意將明年度中央政府總預算編列的2357億1727萬元先行撥用，代表全民普發1萬元的經費可提前動支。行政院說明，財政部已依相關程序積極進行準備作業，並加速行政效率，讓民眾能在農曆年前領取1萬元。
+
+若依先前財政部規劃時程預估，最快1月20日開放預登記、1月25日正式登記，符合資格者自1月26日起入帳。不過，目前財政部仍尚未公布普發現金相關執行細節，但網路社群平台卻已出現通知領取普發1萬元假訊息。
+
+財政部表示，詐騙集團已蠢蠢欲動設下陷阱，網路上也開始流傳相關資訊圖卡，請大家提高警覺，「目前普發現金1萬元尚未開始發放」，具體時程須等行政院指定發放日後，會再正式對外說明。 ⠀⠀ 財政部也強調，政府「不會主動」發簡訊或電子郵件通知領錢、登錄，或電話通知民眾到ATM或網銀操作轉帳；若看到可疑訊息「牢記三不」要點，不點擊來路不明的連結、不提供個人或金融資料、不依指示操作ATM或網銀，如有接獲可疑網站或訊息，立即撥打165反詐騙專線。
+
+財政部示警，呼籲民眾提高警覺，目前普發現金1萬元尚未開始發放，具體時程須等行政院指定發放日後，會再正式對外說明，敬請鎖定行政院或財政部官網及社群粉專。
+
+標籤：1萬、ATM、普發一萬、普發現金、登錄、簡訊、網銀、詐騙、財政部、轉帳
+
+
+---
 ### 中選會公布　8席立委補選明年3月13日投票
 
 *2026-12-18 17:13｜更新：2026-12-18 17:42｜李台源*
@@ -1523,62 +1545,6 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 3月2日公告候選人名單；3月3日至3月12日舉辦公辦政見發表會；3月9日前公告選舉人人數；3月13日投票、開票；3月19日前審定當選人名單；3月19日公告當選人名單；3月24日前發給當選證書；4月18日前通知候選人領取補貼之競選費用。
 
 標籤：中央選舉委員會、中選會、何欣純、內政部戶政司、內政部民政司、內政部警政署、內政部資訊服務司、劉建國、台中、台中市
-
-
----
-### 解析藍綠白客家政見　學者王保鍵：「三跤㧣」讓客家成為關鍵少數
-
-*2024-01-05 17:13｜更新：2024-01-05 18:13｜李台源*
-
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/01/%E5%AE%A2%E5%B0%81%E9%9D%A2_%E8%A7%A3%E6%9E%90%E8%97%8D%E7%B6%A0%E7%99%BD%E5%AE%A2%E5%AE%B6%E6%94%BF%E8%A6%8B_1-jpg.webp?w=1200&ssl=1&quality=75"></div>
-
-【李台源、張凱清／桃園報導】2024總統大選倒數！客家政策大解析，藍、綠、白3政黨總統候選人，皆在不同時機推出客家政策搶攻客家選票。綜觀3位總統候選人目前提出的客家政見，紛紛對青年與客庄產業發展提出主張，並主張讓台灣成為世界客家的中心。《客新聞》也訪問長期研究客家政策的中央大學客家語文暨社會科學學系教授王保鍵，分析各黨提出的客家政策關鍵，他認為藍綠各有政見發展的脈絡，最主要應避免淪為口號。王保鍵更指出：「三跤㧣」（sann-kha-tu、河洛語，又稱三腳督，意思為三方對抗與競逐）選舉競爭下，讓客家族群成為「關鍵少數」，成為各政黨積極拉攏的對象，進而高度重視且推動客家政策，盼在緊張的選情中有獲得選民青睞。
-
-早在去年10月中旬，總統大選正式登記前，民進黨總統候選人賴清德、國民黨候選人侯友宜，以及民眾黨候選人柯文哲便已接連發表未來當選將推動的客家政策。隨著投票日逼近，賴清德近日在全國客家日提出「客家新6大行動方案」、侯友宜也勤跑客庄，柯文哲則持續回防新竹與桃園，顯見3黨候選人對客家選票之重視。
-
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/01/%E8%97%8D%E7%B6%A0%E7%99%BD%E5%AE%A2%E5%AE%B6%E6%94%BF%E7%AD%96%E6%AF%94%E8%BC%832-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>藍綠白客家政策比較。客新聞整理</em></p>
-
-攤開3黨候選人政見，賴清德競選官網提出7大項政策，包括深化客語傳承；建立跨部會支持體系；打造客家飲食文化為國際性的客食（Ha-Food）品牌；擴大支持客家青年參與公共事務；擴大「客庄創生環境營造計畫」；加深、加廣「伯公照護站」，以及持續推動「客庄369幸福計畫」等。
-
-柯文哲則在官網政策共論專區提出「珍惜客家、鏈結全球」主張，包括落實客家基本法；推動客語生活化、現代化；客家傳產文創化，強化客家產業聚落發展；打造客家獨特節慶、全面提升客庄競爭力；以國際和平使者為目標，建立台灣成為全球客家中心。
-
-儘管侯友宜在官網上並未看見任何「客家」字眼，不過早在10月中便已提出「70客庄閃閃發光、客家按靚 台灣慶」6項客家政策，包括：大力發展全台70客庄、擦亮客家招牌；編列100億客家文化產業發展基金支持客家文化產業；打造在地客青人才產業聚落；培養國家級客家文藝人才；每4年舉辦世界客家博覽會，以及增訂「客家語言發展法」。
-
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2023/11/991077c8-dc2e-4631-ab53-ad820547206b-1-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>賴清德（右二）投入選戰後勤跑客庄，參與義民廟重要祭典。資料畫面</em></p>
-
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/10/310443226_466225328879757_3416421742430328627_n.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>侯友宜也勤跑客庄，關注客家票。資料畫面</em></p>
-
-王保鍵對此三人政見，從脈絡開始分析，他指出，綜觀歷任總統上台後的客家政策可以發現，民進黨政策比較偏重在文化，特別是客語及人權部分，而國民黨政策則比較偏重客庄經濟，兩邊的軸線不太一樣，「把這個大的格局抓出來，你就會發現兩黨的客家政策的基調上，本質上其實是不同的脈絡」，王保鍵說。
-
-王保鍵分析，賴清德的政見延續從陳水扁時代到蔡英文的基本論述，「在政策的方向上，怎麼把語言更進一步強化」，他表示，賴清德提出的客語成為國家語言，讓客語為教學語言等政策，大概都是把語言的發展更加細緻化，「從大的政策慢慢一路下來」。
-
-而對侯友宜提出的發展客庄經濟為主，也是在國民黨長期以「經濟走向」概念發展，而較少論述到細緻化的語言、文化政策，王保鍵說：「國民黨有時候接受客語很重要，但是他不會特別著墨，不會當成招牌來打」，此外王保鍵也表示，對於一般的選民來說，很難理解「客家文化重點發展區」、「客家語言發展法」等生硬的議題。
-
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/01/A0003779-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中央大學客家學院教授王保鍵解析三檔的客家政見發展。洪俊傑攝</em></p>
-
-對於侯友宜的政見來分析，王保鍵認為，國民黨陣營很單純的講一件事情就是「一百億給你」，這個大家聽了很開心，但其實比較偏向庶民性的語言，因為還要考慮到部會編制跟預算」，他表示：「若多了一百億，那客家事務到底有什麼東西可以用一百億，組織編制能不能隨著這個預算去執行這件事情，若未來不編一百億了，能不能持續？都需要去考慮的。」
-
-「客委會的成立很單純因為一件事情：選舉的競爭性。」對於各黨候選人紛紛端出客家政策牛肉，長期研究客家政策、法制的教授王保鍵向《客新聞》談起政府機關推動客家政策的脈絡，他認為不管政見如何發展，選舉的競爭性才是促成歷年來客家政策推動的動力。
-
-王保鍵認為：「一場社會運動對政策的影響往往是立即性的。」政府面對一個社會運動有壓力的時候，他要即刻的回應，但他以1988年的還我母語運動為例，雖然當時民意高漲，但直到13年後，在民進黨的陳水扁與宋楚瑜、連戰三強爭霸下，2001年客家委員會才正式成立，客家電視台則再等2年，2003年才正式開播。
-
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2023/05/DSC09292-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客家族群在三強爭霸中成為關鍵少數。資料畫面</em></p>
-
-「可以說還我母語運動雖奠基客家意識，但實際上與客家專責機構的成立、電視台開播，並未有『直接性』的關聯。」王保鍵也提到了30年前的台北市長大選。1994年，陳水扁與趙少康（時為新黨）、黃大洲（國民黨）3人競爭市長寶座，「陳水扁知道關鍵少數的客家票一定要拿到」，最終以43.6%得票率勝出，當選後也推動許多客家政策，包括成立台北市客家文化基金會、舉辦客家文化節、編輯出版國小客語教材、捷運播音服務加播客語等。
-
-而後2000年總統大選宋楚瑜、連戰與陳水扁競爭，最終陳水扁再度以39.3%得票率險勝其他兩位候選人，顯見選戰過程之激烈，候選人「任何一票都不能放過」，也進而有後續客家政策之推動。
-
-王保鍵分享他的觀察，這次選舉又剛好有3個人，「關鍵少數這時候就相當重要，候選人各個族群都要顧到，客家政策也被高度提出與討論。」如同賴清德勤學客語，便是希望拉攏客家選票，因為賴清德清楚桃竹苗地區一直是綠營較弱的區域，選票上若能維持平盤不輸，甚至翻轉，那在這場競爭激烈的選舉當中會有相當大的助益。
-
-<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2024/01/%E5%AE%A2%E5%B0%81%E9%9D%A2_%E8%A7%A3%E6%9E%90%E8%97%8D%E7%B6%A0%E7%99%BD%E5%AE%A2%E5%AE%B6%E6%94%BF%E8%A6%8B_0-jpg.webp?w=1200&ssl=1&quality=75"></div>
-
-不過王保鍵提醒，客委會政策目標還是語言文化傳承，儘管有語言文化與客庄經濟兩大路線，但透過經濟發展讓年輕人回到客庄，同樣可以做到文化傳承，如民進黨近年也推動地方創生活絡地方經濟，兩個方向都沒有不對。
-
-王保鍵也說，從早期民主轉型的陳水扁、蔡英文再到現在賴清德，客家政策基調沒有太大改變，未來政策方向就是怎麼把語言政策進一步強化與細緻化；對於藍營客家政策，王保鍵分析，傳統國民黨立場而言仍是偏向「原鄉論」，當選後仍會推動「客語文化」政策，不過應該會偏重「文化」層面，避免走入綠營政策脈絡。
-
-王保鍵建議未來的候選人在推動客家政策時，需更嚴謹定義客庄是什麼，他舉例：「南部的六堆是傳統的客家聚落，但用現有人為行政劃分，就會有屏東、高雄之分。此外，台北都會客跟美濃的客庄樣貌又不一樣，他說：「要回到客庄的概念是什麼，才能有助於客家政策的訂定。」
-
-標籤：侯友宜、國民黨、客家政見、客家文化重點發展區、客家語言發展法、柯文哲、民進黨、總統大選、賴清德
 
 
 ---
@@ -1618,24 +1584,26 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 
 ---
-### 普發1萬最快1/26入帳！當心詐騙假訊息　財政部：勿點不明連結
+### 2024年不分區立委名單出爐　藍綠白囊括34席次
 
-*2026-12-21 17:32｜更新：2026-12-22 10:35｜簡琬真*
+*2024-01-16 18:39｜更新：2024-01-17 17:07｜蘇佑昇*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-1126-1.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F01%2F%25E5%25AE%25A2%25E5%25B0%2581%25E9%259D%25A2-%25E8%2597%258D%25E7%25B6%25A0%25E7%2599%25BD%25E5%259B%258A%25E6%258B%25AC34%25E5%25B8%25AD%25E6%25AC%25A1-jpg.webp&q=75"></div>
 
-【生活中心／綜合報導】行政院力拚春節前普發現金1萬元，當心紅包錢還沒領到，詐騙先來攪局！財政部示警，普發1萬的官方網站尚未公布，也還沒開始發放，已有詐騙集團已蠢蠢欲動設下陷阱，提醒民眾提高警覺，政府不會發簡訊或電子郵件通知領錢及登錄，也不會用電話通知到ATM或網銀操作轉帳。
+【蘇佑昇／綜合報導】第十六任總統副總統與第十一屆立法委員選舉結果於1月13日晚間出爐，中央選舉委員會公布，本次共選出113立委席次，分別是79位區域立委，以及34位不分區立委，其中政黨票34席不分區立委席次，分別由國民黨拿下13席、民進黨13席、台灣民眾黨8席；本次政黨票三足鼎立，其他小黨全因政黨票未過5％門檻，全軍覆沒，未取得任何席次。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-18-twqr-1.webp&q=75"></div><p align="center"><em>客家幣導入TWQR數位支付 串聯客語生活與地方經濟</em></p>
+民進黨不分區立委當選人，分別是第一順位的林月琴、第二順位的沈伯洋，接續是張雅琳、洪申翰、羅美玲、游錫堃、范雲、柯建銘、沈發惠、莊瑞雄、林楚茵、郭昱晴；而選前民進黨喊出的「搶救王義川」（排序不分區第14），因為婦女的保障名額須達1/2，因此依法律規定，排名第13的王正旭（男性）、排名第14的王義川（男性）被直接跳過，接續排名第12的郭昱晴之後，最後一席民進黨不分區席次，由排名第15的現任不分區陳培瑜（女性）順位當選，陳培瑜的位置，是2023年遞補出任海委會主委管碧玲的缺額，接下來未來4年陳培瑜將續留國會殿堂。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-2026-1-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客傳會年會首度南下六堆舉辦 宋廷棟：公共媒體需要公民參與</em></p>
+國民黨不分區立委，共取得13席次，分別是第一順位的韓國瑜、第二順位的柯志恩、接續是葛如鈞、翁曉玲、陳菁徽、吳宗憲、林倩綺、陳永康、許宇甄、謝龍介、蘇清泉、張嘉郡、王育敏。
 
-立法院上週表決通過普發現金預算提前動支案，同意將明年度中央政府總預算編列的2357億1727萬元先行撥用，代表全民普發1萬元的經費可提前動支。行政院說明，財政部已依相關程序積極進行準備作業，並加速行政效率，讓民眾能在農曆年前領取1萬元。
+台灣民眾黨不分區立委名單，共取得8席次，分別是第一順位的黃珊珊、第二順位的黃國昌、接續是陳昭姿、吳春城、麥玉珍、林國成、林憶君、張啓楷。
 
-若依先前財政部規劃時程預估，最快1月20日開放預登記、1月25日正式登記，符合資格者自1月26日起入帳。不過，目前財政部仍尚未公布普發現金相關執行細節，但網路社群平台卻已出現通知領取普發1萬元假訊息。
+本屆不分區立委共34席次，全由民進黨、國民黨、台灣民眾黨全數拿下，民進黨政黨票獲得4,981,060票，得票率 36.16 ％（扣除其他未達5％得票率後，得票率自動進位成38.96%）、國民黨政黨票獲得4,764,293票 ，得票率34.58％（扣除其他未達5％得票率後，得票率自動進位成37.26 %）、台灣民眾黨政黨票獲得3,040,334票 ，得票率22.07％（扣除其他未達5％得票率後，得票率自動進位成23.78%）。
 
-財政部表示，詐騙集團已蠢蠢欲動設下陷阱，網路上也開始流傳相關資訊圖卡，請大家提高警覺，「目前普發現金1萬元尚未開始發放」，具體時程須等行政院指定發放日後，會再正式對外說明。 ⠀⠀ 財政部也強調，政府「不會主動」發簡訊或電子郵件通知領錢、登錄，或電話通知民眾到ATM或網銀操作轉帳；若看到可疑訊息「牢記三不」要點，不點擊來路不明的連結、不提供個人或金融資料、不依指示操作ATM或網銀，如有接獲可疑網站或訊息，立即撥打165反詐騙專線。
+民進黨不分區委員當選名單（共13位）： （紅色標註為當選者）
 
-財政部示警，呼籲民眾提高警覺，目前普發現金1萬元尚未開始發放，具體時程須等行政院指定發放日後，會再正式對外說明，敬請鎖定行政院或財政部官網及社群粉專。
+國民黨不分區委員當選名單（共13位）： （紅色標註為當選者）
 
-標籤：1萬、ATM、普發一萬、普發現金、登錄、簡訊、網銀、詐騙、財政部、轉帳
+台灣民眾黨不分區委員當選名單（共8位）： （紅色標註為當選者）
+
+標籤：2024年不分區立委名單、2024立委當選名單、不分區立委名單、台灣民眾黨、吳宗憲、吳春城、國民黨、張啓楷、張嘉郡、張雅琳

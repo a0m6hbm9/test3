@@ -262,6 +262,176 @@
 
 
 ---
+### 东盟重申打击非法武器贸易的承诺，并支持东盟排雷行动区域中心（ARMAC）
+
+*2026-10-22｜Agence Kampuchea Presse - AKP*
+
+东盟重申，将致力于加强区域和国际合作，预防和打击小型武器和轻武器的非法贸易，同时支持相关工作，以应对地雷及战争遗留爆炸物造成的人道主义影响。
+
+10月21日，柬埔寨常驻联合国代表兼大使谢乔（Keo Chhea）在美国纽约联合国总部举行的联合国大会第一委员会（裁军与国际安全委员会）关于“常规武器”议题的讨论中，代表东盟发表声明，强调了上述承诺。
+
+谢乔大使在声明中强调，加强信息交流与能力建设至关重要，有助于凝聚各方力量，共同预防和打击小型武器和轻武器的非法贸易。
+
+他还强调，东盟支持东盟排雷行动区域中心（ARMAC）的相关工作，以应对地雷及战争遗留爆炸物所造成的人道主义后果。
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+
+
+---
+### 柬埔寨首相呼吁民众相信政府维护国家领土完整的努力
+
+*2026-10-22｜Agence Kampuchea Presse - AKP*
+
+柬埔寨首相洪玛奈亲王呼吁柬埔寨人民给予王国政府时间，并信任政府为解决柬泰边境问题所作出的努力。他强调，在维护国家领土完整方面，必须保持冷静，并采取审慎细致的处理方式。
+
+洪玛奈亲王于今日上午在金边索卡酒店（Sokha Phnom Penh Hotel）出席《2026—2030年微型、小型和中型企业发展国家战略》正式启动仪式时发表上述讲话。
+
+他强调，领土问题和维护国家主权是每个人都高度重视和关切的重大事项，并重申王国政府从未放弃捍卫国家领土的责任。
+
+洪玛奈亲王批评反对派政治人物翁森安（Um Sam An）在缺乏明确证据、仅凭传闻的情况下，对52号至59号界碑之间的边境地区提出指控。他表示，此类言论可能误导公众，并在柬埔寨人民之间制造猜疑与分歧。
+
+首相还提醒公众，不要轻信缺乏事实依据的信息，以免造成误解。他呼吁民众给予政府充分时间，让政府以审慎的方式继续开展工作，维护柬埔寨的领土完整。
+
+他进一步批评反对派团体，特别是在选举临近之际，指责他们通过提出指控和设置条件来谋取政治利益，并试图逃避责任，而非真正展现爱国精神。
+
+洪玛奈亲王还针对翁森安有关边境问题的言论提出质疑，询问对方为何不愿返回柬埔寨，就这一问题展开直接、面对面的辩论。
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261024045920im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/22/5zhtd6lEDUTcwpRy6tDi1fsIjchT5vXIKdkWkcoH.jpg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261024045920im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/22/zsao6VGfz8I3CchjSEwozft1d4LNarBEShkklsS6.jpg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261024045920im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/21/qUzV7TZgtLSZTz0AEsqx0t90yqEQw5MPzFvD1Zya.jpg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261024045920im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/21/MWlF3OakbWsMLqjaG4RRQVKPC6LUbr4h2rzIenoC.jpg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261024045920im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/20/siqx7Dsf23yZqeAmqgLJNxNLaVhsxab3IhhynEKE.jpg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261024045920im_/https:/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=800&quality=75"></div>
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+
+
+---
+### 联合国海洋法公约调解委员会同意将柬埔寨提出的建议纳入建立信任措施一揽子方案
+
+*2026-10-21｜Agence Kampuchea Presse - AKP*
+
+柬新社 金边， 2026 年 10 月 21 日
+
+根据《联合国海洋法公约》（UNCLOS）设立的调解委员会已同意将柬埔寨提出的四项关键建议纳入建立信任措施一揽子方案，旨在缓解紧张局势，为和平解决柬埔寨与泰国之间的海上边界争端创造有利环境。
+
+柬埔寨副首相兼外交与国际合作部大臣普拉索昆阁下于2026年10月20日在柬埔寨国家电视台（TVK）播出的特别专访中宣布了这一成果。此前，调解委员会已在荷兰海牙举行第二次会议。
+
+这四项建议涵盖：开展建设性公共沟通、避免威胁或使用武力、将外交代表级别恢复至适当水平，以及全面落实现有协议。
+
+双方预计将避免发表可能损害谈判进程的煽动性言论，并承诺不在有关海域进行军事威胁或使用武力，以确保航行安全并保护沿海渔业社区的生计。
+
+在外交代表级别方面，柬埔寨提议将双方关系恢复至适当水平，包括让双方外交使团副团长返回各自岗位。此前，两国外交代表级别均已降至二等秘书级别。这项措施旨在维持两国政府之间的直接沟通，特别是两国总理和外交部长之间的沟通，以便通过外交途径而非军事手段解决问题。
+
+第四项建议要求双方忠实落实现有协议，尤其是停火协议以及2025年12月27日发表的《联合声明》。普拉索昆副首相强调，陆地上的紧张局势可能对海上调解进程产生负面影响。因此，尽管调解委员会的职责范围涉及海洋事务，双方仍有必要遵守与陆地问题相关的协议。
+
+双方还同意在两国海军指挥官之间建立直接热线，以便在谈判期间及时处理紧急海上事件。此外，调解委员会承认柬埔寨有权在国际舞台上发表声明，以澄清事实、维护其合法权利并纠正不实信息。
+
+针对泰国此前指责柬埔寨将自己塑造成受害者的说法，普拉索昆副首相表示：“柬埔寨没有必要扮演受害者的角色，因为我们本来就是受害者。”
+
+他强调，这些建立信任措施具有重要的法律、政治和道义意义，因为相关措施是在海牙和平宫内开展的。和平宫是国际法院（ICJ）和常设仲裁法院（PCA）的所在地。
+
+他将各方在这些国际机构面前作出的承诺，比作在佛塔内佛教僧侣面前立誓，以此强调遵守国际法和履行外交承诺的重要性。
+
+普拉索昆阁下表示，调解委员会第三次会议将于2026年11月23日至27日在马来西亚吉隆坡举行，第四次会议则计划于2027年1月下旬在海牙举行。
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261024045920im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/22/5zhtd6lEDUTcwpRy6tDi1fsIjchT5vXIKdkWkcoH.jpg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261024045920im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/22/zsao6VGfz8I3CchjSEwozft1d4LNarBEShkklsS6.jpg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261024045920im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/21/qUzV7TZgtLSZTz0AEsqx0t90yqEQw5MPzFvD1Zya.jpg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261024045920im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/21/MWlF3OakbWsMLqjaG4RRQVKPC6LUbr4h2rzIenoC.jpg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261024045920im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/20/siqx7Dsf23yZqeAmqgLJNxNLaVhsxab3IhhynEKE.jpg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261024045920im_/https:/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=800&quality=75"></div>
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+
+
+---
+### 普拉索昆副首相：恢复外交关系是和平解决争端的关键
+
+*2026-10-21｜Agence Kampuchea Presse - AKP*
+
+柬新社 金边， 2026 年 10 月 21 日
+
+柬埔寨副首相兼外交与国际合作部大臣普拉索昆阁下强调，恢复柬埔寨与泰国之间的外交关系至关重要。他表示，加强外交代表级别将有助于两国和平解决争端、防止误解，并加强双边合作。
+
+在周二晚间由柬埔寨国家电视台（TVK）播出的特别专访中，普拉索昆阁下谈及了柬埔寨与泰国根据《联合国海洋法公约》（UNCLOS）设立的调解委员会第二次会议的成果。
+
+他表示，加强外交代表级别对两国都十分重要，因为这有助于促进两国人民之间的相互尊重与友谊。在紧张局势和冲突期间，外交关系更显重要，因为外交渠道能够帮助双方维持和平关系，通过对话而非军事手段解决争端，维护和平并防止误解。
+
+他指出，目前，柬埔寨与泰国之间的外交关系已降至二等秘书级别，这是两国之间最低级别的外交代表关系。
+
+普拉索昆阁下解释说，恢复外交关系并非一项新的倡议。去年，两国总理在吉隆坡达成一致，同意将外交关系恢复至适当级别，并责成双方外交部长共同努力，落实这一协议。
+
+经过多轮磋商，双方就各自外交使团副团长返回驻在国外交机构的日期达成一致。然而，随着紧张局势持续升级，该安排的落实工作随后受到阻碍。
+
+他补充说，今年5月，两国总理再次同意采取建立信任的措施，以恢复双边关系，其中包括让双方外交使团副团长返回各自岗位。尽管会后双方互换了外交照会，但这一安排至今仍未落实。
+
+普拉索昆阁下表示，柬埔寨始终坚信，恢复外交关系对于建立有效的沟通渠道至关重要，使两国能够通过外交手段而非军事手段解决彼此之间的问题。
+
+他表示，希望泰国既然已表明致力于外交与对话，就能将这些承诺转化为实际行动，落实两国此前达成的各项协议。
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261024045920im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/22/5zhtd6lEDUTcwpRy6tDi1fsIjchT5vXIKdkWkcoH.jpg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261024045920im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/22/zsao6VGfz8I3CchjSEwozft1d4LNarBEShkklsS6.jpg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261024045920im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/21/qUzV7TZgtLSZTz0AEsqx0t90yqEQw5MPzFvD1Zya.jpg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261024045920im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/21/MWlF3OakbWsMLqjaG4RRQVKPC6LUbr4h2rzIenoC.jpg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261024045920im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/20/siqx7Dsf23yZqeAmqgLJNxNLaVhsxab3IhhynEKE.jpg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261024045920im_/https:/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=800&quality=75"></div>
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+
+
+---
+### 柬埔寨与法国重申贸易合作承诺
+
+*2026-10-20｜Agence Kampuchea Presse - AKP*
+
+柬新社 金边， 2026 年 10 月 20 日
+
+2026年10月19日，柬埔寨王国商业部部长占尼莫尔阁下在巴黎与法兰西共和国负责对外贸易和经济吸引力事务的部长级代表尼古拉·福里西耶阁下举行双边会晤。双方重申，将进一步深化双边经济关系，加强贸易合作。
+
+会晤在柬埔寨国家展馆举行。占尼莫尔阁下高度评价柬埔寨与法国之间的良好关系。
+
+她表示，这是柬埔寨商业部首次组织设立柬埔寨国家展馆，并促成约30家柬埔寨企业参展，展示本国产品并寻求新的商业合作伙伴。此外，柬埔寨稻米联合会展馆也组织了12家大米出口企业参加2026年巴黎国际食品展（SIAL Paris 2026）。
+
+占尼莫尔部长确认，柬埔寨将继续参加未来几届巴黎国际食品展，以便展示更多具有发展潜力的柬埔寨产品，并在国际舞台上进一步推广柬埔寨商品。
+
+尼古拉·福里西耶阁下对占尼莫尔阁下及柬埔寨代表团出席2026年巴黎国际食品展表示热烈欢迎，并对双方在其他具有潜力的领域加强贸易合作表达了乐观态度。
+
+他还对法国与柬埔寨之间卓有成效的合作及密切关系表示感谢。
+
+巴黎国际食品展凭借其独特的展会优势，持续吸引来自全球130多个国家的约8,000家参展商、285,000名参观者以及众多潜在采购商。
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261024045920im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/22/5zhtd6lEDUTcwpRy6tDi1fsIjchT5vXIKdkWkcoH.jpg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261024045920im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/22/zsao6VGfz8I3CchjSEwozft1d4LNarBEShkklsS6.jpg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261024045920im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/21/qUzV7TZgtLSZTz0AEsqx0t90yqEQw5MPzFvD1Zya.jpg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261024045920im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/21/MWlF3OakbWsMLqjaG4RRQVKPC6LUbr4h2rzIenoC.jpg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261024045920im_/https:/cn.akp.gov.kh/uploads/posts/2026/10/20/siqx7Dsf23yZqeAmqgLJNxNLaVhsxab3IhhynEKE.jpg?w=800&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261024045920im_/https:/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=800&quality=75"></div>
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+
+
+---
 ### 汪文斌大使向2108户流离失所家庭提供援助物资
 
 *2026-04-12｜Agence Kampuchea Presse - AKP*
@@ -276,19 +446,19 @@
 
 *2026-04-01｜Agence Kampuchea Presse - AKP*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_21.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/Aprial/1/M_21.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_22.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/Aprial/1/M_22.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_23.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/Aprial/1/M_23.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_24.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/Aprial/1/M_24.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_25.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/Aprial/1/M_25.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_26.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/Aprial/1/M_26.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_27.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/Aprial/1/M_27.jpg?w=800&ssl=1&quality=75"></div>
 
 柬埔寨首相于年4月1日上午在和平大厦会见亚洲基础设施投资银行（AIIB）行长兼董事会主席邹加怡，双方进行了礼节性拜会并就相关工作交换意见。
 
@@ -300,23 +470,23 @@
 
 *2026-03-27｜Agence Kampuchea Presse - AKP*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/27/f_5_1.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_2.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/27/f_5_2.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_3.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/27/f_5_3.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/27/f_5_4.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_5.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/27/f_5_5.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_6.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/27/f_5_6.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_7.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/27/f_5_7.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_8.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/27/f_5_8.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_9.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/27/f_5_9.jpg?w=800&ssl=1&quality=75"></div>
 
 驻柬埔寨的各国大使及多个国际组织代表于3月27日前往菩萨省威荣县特摩达乡，实地视察泰军侵犯柬埔寨主权的行为。该视察活动由柬埔寨副首相兼外交与国际合作部部长巴速坤率团出席。
 
@@ -328,6 +498,8 @@
 
 *2026-03-09｜Agence Kampuchea Presse - AKP*
 
+<div align="center"><img src="https://cloud.vdootech.com/cn/2026/March/9/M_29.jpg"></div>
+
 柬埔寨第一夫人碧占莫妮前往磅清扬省，向为保卫国家领土而牺牲的烈士家属移交新居。此次移交的新居是由洪玛奈首相与碧占莫妮夫人共同捐赠，同时移交的物资包括慰问金、生活用品和食品等物资。
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
@@ -338,17 +510,17 @@
 
 *2026-03-02｜Agence Kampuchea Presse - AKP*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_4.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_5.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_5.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_6.jpg&q=70"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_6.jpg?w=800&ssl=1&quality=70"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_7.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_7.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_8.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_8.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_9.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_9.jpg?w=800&ssl=1&quality=75"></div>
 
 今日上午，柬埔寨代国家元首洪森亲王在金边团结大楼会见法语国家国际组织（OIF）秘书长路易丝·穆希基瓦博（Louise Mushikiwabo）女士，双方进行了礼节性拜会并就相关工作交换意见。
 
@@ -360,17 +532,17 @@
 
 *2026-03-02｜Agence Kampuchea Presse - AKP*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_10.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_10.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_11.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_11.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_12.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_12.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_13.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_13.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_14.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_14.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_15.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_15.jpg?w=800&ssl=1&quality=75"></div>
 
 今日上午，柬埔寨首相洪玛奈在金边和平大厦会见新任联合国驻柬埔寨协调员瓦当卡·安瓦尔（Vladanka Andreeva）女士，双方进行了礼节性拜会并就相关工作交换意见。
 
@@ -384,19 +556,19 @@
 
 柬新社华盛顿，2026年2月20日 --
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/20/f_8_1.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_2.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/20/f_8_2.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_3.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/20/f_8_3.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/20/f_8_4.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_5.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/20/f_8_5.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_6.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/20/f_8_6.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F20%2Ff_8_7.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/20/f_8_7.jpg?w=800&ssl=1&quality=75"></div>
 
 2月19日上午（美国时间），柬埔寨首相洪玛奈在美国华盛顿出席美国和平研究所（USIP）举行的“和平委员会”（Board of Peace）会议。该委员会由美国总统特朗普倡议设立。
 
@@ -408,21 +580,21 @@
 
 *2026-02-18｜Agence Kampuchea Presse - AKP*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv2.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/18/v2.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/18/v4.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv6.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/18/v6.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv7.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/18/v7.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv8.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/18/v8.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv9.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/18/v9.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv10.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/18/v10.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv3.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/18/v3.jpg?w=800&ssl=1&quality=75"></div>
 
 2月18日上午，柬埔寨外交与国际合作部代理部长Eat Sophea，以及国务部长兼打击网络诈骗委员会秘书长Chhay Sinarith，在金边外交与国际合作部共同主持召开专题通报会，向各国驻柬使节介绍柬埔寨政府近期开展打击网络犯罪行动的有关情况。
 

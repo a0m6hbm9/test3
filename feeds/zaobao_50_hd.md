@@ -710,11 +710,41 @@ Grab星期二（22日） 发电邮通知用户 ，从1月1日起调高平台与�
 
 
 ---
+### 特朗普拟签收紧对华AI晶片法案 北京警告将坚决反制
+
+*2026-12-25 06:12｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/162771afa1ef031dfebb0c4cdccb4dc28a02f06e0d498cb3e3ca9ed85df48a48?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普（图）表态将签署收紧对华人工智能（AI）晶片出口的法案后，中美贸易休战虽获延长至2027年7月10日，但科技与稀土博弈仍存变数。 （法新社档案照片）</em></p>
+
+美国总统特朗普星期四（12月24日）表态将签署一项旨在限制中国获取美国先进人工智能（AI）晶片的法案，令中美经贸关系再添变数。
+
+中国驻美大使馆随即发出警告，称若美方不停止推进相关立法，中方将采取坚决反制措施。路透社此前也披露，若法案生效，北京正评估扩大稀土出口管制，甚至全面禁止出口的可能性。
+
+特朗普在接受美国全国广播公司（NBC）电话采访时说：“我认为这是一部可能引发很多麻烦的法案，但我还是会签署它。”白宫尚未说明具体签署时间。
+
+这项立法在国会参众两院获一致通过。此前两党议员对特朗普政府处理英伟达对华晶片销售的方式表达不满，反映跨党派倾向以更强硬的共识巩固美国在AI领域的领先地位。
+
+法案条文显示，新规将收紧先进晶片及制造设备的出口管制，要求企业追踪晶片流向以防走私，扩大国会在相关出口上的审批与监督权限，并推动美国盟友对华实施更严厉的设备限制。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a35e5ca09bbf66f6afe39074e51622013b21007803fd765b86d143b1f9d63b77?w=1200&ssl=1&quality=75"></div><p align="center"><em>中美贸易休战再延半年 晶片稀土角力未歇</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3e105e8f2a998dd86492cf34b49ce1335560ef75e710b5a1f8821ffa6ad4a716?w=1200&ssl=1&quality=75"></div><p align="center"><em>忧中国切断稀土供应 美国制造商加紧寻找替代来源</em></p>
+
+分析人士普遍认为，新规将冲击业者海外营收。Moor Insights and Strategy首席分析师萨格（Anshel Sag）指出，法案势必拖累美国AI晶片出口，使本土数据中心需求更显关键。Seaport Research Partners分析师戈德堡（Jay Goldberg）则认为，晶片业者未来势必在合规与游说限缩适用范围之间博弈。
+
+超威半导体（AMD）、博通（Broadcom）及荷兰光刻机巨头阿斯麦（ASML）等供应链企业皆面临销售与估值压力，日本与荷兰驻美大使馆暂未就此事置评。
+
+值得注意的是，就在特朗普释放签署信号前，中美刚确认将贸易休战延长六个月，至2027年7月10日。美方高官称晶片法案并非延期考量，相关协议范围有限、不涵盖出口管制。中国商务部则表示，双方将在适当时候各自公布落实安排。
+
+標籤：特朗普、中美贸易、晶片
+
+
+---
 ### 指威胁隐私 荷兰法院叫停Meta智能眼镜销售
 
 *2026-12-24 23:19｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe0c78cfe76af393fe6377eceefc3d4cdeae7defc8fedbd6661462662009229c2%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>荷兰法院指出，由于Meta智能眼镜设计隐蔽，人们更容易在不知情的情况下被拍摄。图为Meta首席执行官扎克伯格9月23日在美国加州总部佩戴自家的智能眼镜。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e0c78cfe76af393fe6377eceefc3d4cdeae7defc8fedbd6661462662009229c2?w=1200&ssl=1&quality=75"></div><p align="center"><em>荷兰法院指出，由于Meta智能眼镜设计隐蔽，人们更容易在不知情的情况下被拍摄。图为Meta首席执行官扎克伯格9月23日在美国加州总部佩戴自家的智能眼镜。 （路透社档案照片）</em></p>
 
 荷兰法院裁定美国科技巨头Meta生产的智能眼镜对隐私构成不可接受的威胁，必须立即停止在荷兰销售这款产品。
 
@@ -726,9 +756,9 @@ Grab星期二（22日） 发电邮通知用户 ，从1月1日起调高平台与�
 
 Meta在一份声明中说，坚决不同意荷兰法院的这项决定，并称这是对Meta产品运作方式和隐私保护机制的错误评估。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F65396c8c5e1c16a09049a45b21ca1f8bd7c974fb5ef2d484696e9ff79aa55422&q=75"></div><p align="center"><em>智能眼镜存隐私忧虑 新加坡将随科技发展检讨监管框架</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/65396c8c5e1c16a09049a45b21ca1f8bd7c974fb5ef2d484696e9ff79aa55422?w=1200&ssl=1&quality=75"></div><p align="center"><em>智能眼镜存隐私忧虑 新加坡将随科技发展检讨监管框架</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6edfe9e3474d0504a262ca694890f9d3986e804c8a08ebc74b7e74624502c5f7&q=75"></div><p align="center"><em>智能眼镜成“隐蔽监控风险” 澳洲新州明年起禁用</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6edfe9e3474d0504a262ca694890f9d3986e804c8a08ebc74b7e74624502c5f7?w=1200&ssl=1&quality=75"></div><p align="center"><em>智能眼镜成“隐蔽监控风险” 澳洲新州明年起禁用</em></p>
 
 智能眼镜正在全球范围面临抵制。法国已就针对女性的隐蔽拍摄行为展开调查；美国得克萨斯州和加利福尼亚州也对智能眼镜进行审查；巴基斯坦旁遮普省则实施临时禁令。
 
@@ -768,7 +798,7 @@ Meta智能眼镜在荷兰受到的民事诉讼，由荷兰消费者协会（Cons
 
 *2026-12-24 22:10｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa698588ab91df0c9d03a33923c64d72c172ed714a62daabb7ed880b640d22e8e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>法国连锁超市近期遭到网络攻击，欧盟12月对多名伊朗相关个人和实体实施制裁。图为巴黎超市冷藏设施10月12日遭网袭后，次日街边摆放的货品。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a698588ab91df0c9d03a33923c64d72c172ed714a62daabb7ed880b640d22e8e?w=1200&ssl=1&quality=75"></div><p align="center"><em>法国连锁超市近期遭到网络攻击，欧盟12月对多名伊朗相关个人和实体实施制裁。图为巴黎超市冷藏设施10月12日遭网袭后，次日街边摆放的货品。 （路透社档案照片）</em></p>
 
 法国总统马克龙与伊朗总统佩泽希齐扬通电话，谴责伊朗针对法国的敌对行为。
 
@@ -782,9 +812,9 @@ Je me suis entretenu avec le Président iranien Massoud Pezeshkian. Je lui ai fa
 
 “这一解决方案必须重点确保霍尔木兹海峡航行自由得到全面恢复；国际原子能机构（IAEA）的核查工作得以重启，以确保伊朗永远不会拥有核武器；以及建立一个旨在保障各方和平与安全的地区安全框架。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5377e2de71ba6377857341c4e250dee17e1f75113ecdb165594635757743fd2d&q=75"></div><p align="center"><em>法外长与以新外长会晤 促以停止扩建定居点并从黎撤军</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5377e2de71ba6377857341c4e250dee17e1f75113ecdb165594635757743fd2d?w=1200&ssl=1&quality=75"></div><p align="center"><em>法外长与以新外长会晤 促以停止扩建定居点并从黎撤军</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1c9673f6f9bbef3c092c055d7da163ad0d4ea1aece3727f07a0548bb324525da&q=75"></div><p align="center"><em>指网袭欧洲冷藏设施 欧盟制裁伊朗革命卫队部队</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1c9673f6f9bbef3c092c055d7da163ad0d4ea1aece3727f07a0548bb324525da?w=1200&ssl=1&quality=75"></div><p align="center"><em>指网袭欧洲冷藏设施 欧盟制裁伊朗革命卫队部队</em></p>
 
 標籤：法国、马克龙、伊朗、美伊冲突、网络攻击
 
@@ -804,9 +834,9 @@ Je me suis entretenu avec le Président iranien Massoud Pezeshkian. Je lui ai fa
 
 他补充说：“我们已为各旅配备多种型号的FPV无人机。我们认为，在现代战争中，FPV无人机能发挥重要作用，实施精确打击、确保目标彻底摧毁，并降低作战成本。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0df0aae4dd2b5fa9b81cc253b3e07e680c51047b0857e2a3d6b25857b59c6baf&q=75"></div><p align="center"><em>分析：军事优势难化为政治成果 2027或成“未竟战争之年”</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0df0aae4dd2b5fa9b81cc253b3e07e680c51047b0857e2a3d6b25857b59c6baf?w=1200&ssl=1&quality=75"></div><p align="center"><em>分析：军事优势难化为政治成果 2027或成“未竟战争之年”</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5a403e6fd7b8adbda574bec9d43d8039f84c0ac133f1370208df039c01e9d532&q=75"></div><p align="center"><em>伊朗首开先例 向女性发电单车驾照</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5a403e6fd7b8adbda574bec9d43d8039f84c0ac133f1370208df039c01e9d532?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗首开先例 向女性发电单车驾照</em></p>
 
 报道称，这些FPV无人机具备隐身性能，能够规避探测，最高时速可达300公里。
 
@@ -824,7 +854,7 @@ Je me suis entretenu avec le Président iranien Massoud Pezeshkian. Je lui ai fa
 
 *2026-12-24 20:20｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F74f0b2317260a31d94725da8f36c718596d8eef98d10c5624aa4ed4ed12b2e1c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/74f0b2317260a31d94725da8f36c718596d8eef98d10c5624aa4ed4ed12b2e1c?w=1200&ssl=1&quality=75"></div>
 
 包括法国国家网络安全机构在内的有关部门正在努力查明这起网络攻击的来源和范围。法国内政部说，巴黎检察官办公室也在展开调查。 （路透社档案照片）
 
@@ -846,7 +876,7 @@ Je me suis entretenu avec le Président iranien Massoud Pezeshkian. Je lui ai fa
 
 *2026-12-24 19:08｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F49412bb11a767885e9f6d19424d6ea2b63e31428cd7d7905bb41350d191cb3bc%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>俄罗斯和乌克兰的圣诞停火周三（12月23日）深夜生效至周五，期间是否平静仍有待观望。图为周三晚乌克兰首都基辅的独立广场一带一切平静。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/49412bb11a767885e9f6d19424d6ea2b63e31428cd7d7905bb41350d191cb3bc?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯和乌克兰的圣诞停火周三（12月23日）深夜生效至周五，期间是否平静仍有待观望。图为周三晚乌克兰首都基辅的独立广场一带一切平静。 （路透社）</em></p>
 
 （基辅／莫斯科综合电）俄罗斯和乌克兰的圣诞停火周三（12月23日）深夜开始生效，并将持续至周五。但俄国防部周四指责乌方违反协议，持续对俄军阵地进行炮击和无人机空袭，并称已记录到346起违反停火的行为。
 
@@ -858,9 +888,9 @@ Je me suis entretenu avec le Président iranien Massoud Pezeshkian. Je lui ai fa
 
 乌克兰总统泽连斯基周四提议，将原定48小时的节日停火延长，直至明年1月8日。他在社媒平台X上发文说：“停火对许多人意义重大，能够挽救生命。我们提议从圣诞节开始，一直持续到1月份按旧历庆祝的圣诞节，在这两周期间保持停火。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F05cee55ba41a899e8d4f05d79b26527a698569a95723dbc0a494726705cc7d49&q=75"></div><p align="center"><em>开源情报显示朝鲜几乎停止向俄罗斯供应武器炮弹</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/05cee55ba41a899e8d4f05d79b26527a698569a95723dbc0a494726705cc7d49?w=1200&ssl=1&quality=75"></div><p align="center"><em>开源情报显示朝鲜几乎停止向俄罗斯供应武器炮弹</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F82a75308de0e9688e79751e4dd4d3e085157583adb3e8a5dc9097fa6a7c6046d&q=75"></div><p align="center"><em>泰男为俄作战阵亡 儿称父亲“可能别无选择”</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/82a75308de0e9688e79751e4dd4d3e085157583adb3e8a5dc9097fa6a7c6046d?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰男为俄作战阵亡 儿称父亲“可能别无选择”</em></p>
 
 他又说：“如果停火结束后，不再重燃战火，那就更好了。”
 
@@ -920,7 +950,7 @@ ICRC谴责俄军的袭击，要求各方遵守国际人道法。它在乌克兰�
 
 *2026-12-24 19:01｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F270e1f40f431a3786c0707caff1aa6d837b2aa768a79244da39223ba628cab19%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/270e1f40f431a3786c0707caff1aa6d837b2aa768a79244da39223ba628cab19?w=1200&ssl=1&quality=75"></div>
 
 俄乌在西方圣诞节实施48小时临时停火，俄军在停火开始前猛烈空袭乌克兰。当地时间12月23日晚间，基辅红十字国际委员会大楼在遭俄空袭后燃起熊熊烈火。 （法新社）
 
@@ -936,11 +966,11 @@ ICRC谴责俄军的袭击，要求各方遵守国际人道法。它在乌克兰�
 
 开源情报显示朝鲜几乎停止向俄罗斯供应武器炮弹
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F05cee55ba41a899e8d4f05d79b26527a698569a95723dbc0a494726705cc7d49&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/05cee55ba41a899e8d4f05d79b26527a698569a95723dbc0a494726705cc7d49?w=1200&ssl=1&quality=75"></div>
 
 36名泰国人疑被招募赴俄参战 泰外长促俄方查明下落
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F48b1e2624e8722effb0ee5ec8b40d234c52480e10e8494ddf06d5c782c340fc0&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/48b1e2624e8722effb0ee5ec8b40d234c52480e10e8494ddf06d5c782c340fc0?w=1200&ssl=1&quality=75"></div>
 
 乌克兰总统泽连斯基在首轮临时停火生效后说，停火意义重大，能够挽救生命；乌克兰希望能延长停火整整两周，直到明年1月8日。
 
@@ -952,7 +982,7 @@ ICRC谴责俄军的袭击，要求各方遵守国际人道法。它在乌克兰�
 
 *2026-12-24 17:44｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F184ec7485537aad8d5eaad69e105941b0b63e8c9de773441618adcc98293665d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>日本高市早苗政府打算通过向人工智能、半导体以及对于经济安全至关重要的领域引导投资，促进经济增长。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/184ec7485537aad8d5eaad69e105941b0b63e8c9de773441618adcc98293665d?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本高市早苗政府打算通过向人工智能、半导体以及对于经济安全至关重要的领域引导投资，促进经济增长。 （路透社）</em></p>
 
 日本高市早苗政府计划从2027年4月起，五年内投入约2350亿美元（约3054亿新元），以此推动经济增长。
 
@@ -964,41 +994,13 @@ ICRC谴责俄军的袭击，要求各方遵守国际人道法。它在乌克兰�
 
 为提供可预期的多年期资金支持，政府计划设立一个“特别账户”，在五年内筹集约20万亿日元（约1605亿新元）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F72f35a2cd6d03b9d6fcc71372cca1be96ba32cd2f01ebcd9b05109d12daa58c3&q=75"></div><p align="center"><em>环时社评：中日关系不存在政经分离 日商界应向政府施压</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/72f35a2cd6d03b9d6fcc71372cca1be96ba32cd2f01ebcd9b05109d12daa58c3?w=1200&ssl=1&quality=75"></div><p align="center"><em>环时社评：中日关系不存在政经分离 日商界应向政府施压</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb929a78bf19658b0f434701bff57029048b9335258d1f1a30c889030136c5e15&q=75"></div><p align="center"><em>日央行加息后日元维持涨势 年内加息次数创1989年来新高</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b929a78bf19658b0f434701bff57029048b9335258d1f1a30c889030136c5e15?w=1200&ssl=1&quality=75"></div><p align="center"><em>日央行加息后日元维持涨势 年内加息次数创1989年来新高</em></p>
 
 这个账户的部分资金将通过发行“过渡债券”（bridge bonds）筹集；日本央行出售交易所交易基金（ETF）所获收益，也将成为偿还资金的重要来源。
 
 標籤：日本、日本经济、高市早苗
-
-
----
-### 开源情报显示朝鲜几乎停止向俄罗斯供应武器炮弹
-
-*2026-12-24 17:02｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F20b05d45f1436a6c01995ea52e4097cd9c35ec5f43806e19e2418bf7beda0ed8%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>英国智库的监测发现，朝鲜过去一年已几乎停止向俄罗斯输送武器，俄船停靠朝鲜的次数比2023年至2024年期间的高峰期大大减少。图为俄罗斯总统普京（背向镜头）在2025年与朝鲜最高领袖金正恩在北京碰头的档案照片。 （法新社）</em></p>
-
-（伦敦彭博电）卫星图像显示，朝鲜这一年来几乎已完全停止向俄罗斯运送炮弹武器，用于俄乌战场。分析指，这可能是因为俄军在战场上的武器需求已经不同，也可能是莫斯科与首尔的经贸往来有回暖迹象，使俄朝关系变得复杂。
-
-总部位于伦敦的开源中心（Open Source Centre）自2023年9月起持续监测俄朝之间的武器运输活动。它发现过去四个月里，只有两艘参与武器转运的俄船只在朝鲜的罗津港停靠。而在2023年底至2024年初俄军消耗大量炮弹的高峰时期，俄船靠港次数曾高达每月约八次。
-
-开源中心分析师阿尔门佐尼（Alessio Armenzoni）指出，俄船到访朝鲜的次数在2026年急剧减少，“截至2025年底，我们统计到111次运输，但自2026年1月以来只进行了五次，而且节奏不规律”。
-
-虽然俄朝也可能通过其他方式继续进行武器贸易，但分析认为，两国此前并未掩饰船只靠港的情况，而边境海关检查站也没有出现活动增加的迹象，显示运输并未转向公路或铁路。
-
-伦敦智库国际战略研究所（IISS）朝鲜问题研究主管拉米·金（Lami Kim）分析，朝鲜对俄运输武器减少若属实，原因可能是无人机在俄乌战争中的作用日益上升，降低了俄军对朝鲜火炮和弹药的依赖。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F994aa34656918369cb47f09301ce7087d13ed6a3535383bd6c681362e84348a9&q=75"></div><p align="center"><em>美国制裁效果大减 反促对手抱团应对</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F520d652c9d3ab3087779e1f0a5f4a308a4285374ed2e79002c8ad02f9cbce4ef&q=75"></div><p align="center"><em>朝鲜抨击日本新安保战略 警告日本全境恐成打击目标</em></p>
-
-另据英国《卫报》早前报道，受制裁的油轮正从韩国运送燃油到俄罗斯。莫斯科与首尔重启经济往来的迹象，可能使它与平壤的关系变得复杂。
-
-拉米·金说：“尽管俄罗斯在冲突期间高度依赖朝鲜的军事援助，但战争结束后，平壤对莫斯科的重要性可能下降。俄罗斯与朝鲜的经济互补性相对有限，而韩国能为俄罗斯提供更多贸易和投资机会。”
-
-標籤：俄乌战争、朝鲜半岛、俄罗斯、朝鲜、韩国、乌克兰
 
 
 ---
@@ -1372,7 +1374,7 @@ Tmap运营着韩国月活跃用户数最多的导航服务。除了核心业务�
 
 4月底，伊沙拉传给儿子一张自己身处军营的照片，告知即将接受作战训练，家人才知道他加入了俄军。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F48b1e2624e8722effb0ee5ec8b40d234c52480e10e8494ddf06d5c782c340fc0&q=75"></div><p align="center"><em>36名泰国人疑被招募赴俄参战 泰外长促俄方查明下落</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/48b1e2624e8722effb0ee5ec8b40d234c52480e10e8494ddf06d5c782c340fc0?w=1200&ssl=1&quality=75"></div><p align="center"><em>36名泰国人疑被招募赴俄参战 泰外长促俄方查明下落</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8b2d6e400216e322e4689af78b3c7b65b574d83225d8a9a5ee5ca8ed74755dc2&q=75"></div><p align="center"><em>涉嫌高薪诱人加入俄军赴乌参战 泰国男子被控</em></p>
 

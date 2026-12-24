@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-24T21:22:33+00:00</updated>
+  <updated>2026-12-24T22:41:12+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -29,6 +29,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cmd77n2q87qno"/>
     <summary>Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.</summary>
     <published>2026-12-24T20:56:02+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmkggzp653n9o</id>
+    <title>'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling</title>
+    <updated>2026-12-24T22:28:24+00:00</updated>
+    <content type="html"><![CDATA[<p>Alex Millington-Cotes describes the "very emotional" moment he sees the explorer during a visit on Wednesday.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmkggzp653n9o"/>
+    <summary>Alex Millington-Cotes describes the "very emotional" moment he sees the explorer during a visit on Wednesday.</summary>
+    <published>2026-12-24T22:28:24+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6n88g99jy72o</id>
@@ -99,16 +109,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c3j44v14x8wzo"/>
     <summary>Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.</summary>
     <published>2026-12-24T15:31:12+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cxyvv777r1rdo</id>
-    <title>Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare</title>
-    <updated>2026-12-24T12:52:12+00:00</updated>
-    <content type="html"><![CDATA[<p>In a statement, the company justified its decision by claiming Ukraine had engaged in "extensive" unauthorised drone activity.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cxyvv777r1rdo"/>
-    <summary>In a statement, the company justified its decision by claiming Ukraine had engaged in "extensive" unauthorised drone activity.</summary>
-    <published>2026-12-24T12:52:12+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cq5yy013x02jo</id>
@@ -261,6 +261,16 @@
     <published>2026-12-21T22:01:00+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/boxing/articles/cmdxxvdy1l2vo</id>
+    <title>Briton Cameron outpoints Mayer in enthralling title rematch</title>
+    <updated>2026-12-24T22:41:12+00:00</updated>
+    <content type="html"><![CDATA[<p>Britain's Chantelle Cameron outpoints American rival Mikaela Mayer for a second time in an enthralling contest in Dubai to retain her unified light-middleweight world titles.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/boxing/articles/cmdxxvdy1l2vo"/>
+    <summary>Britain's Chantelle Cameron outpoints American rival Mikaela Mayer for a second time in an enthralling contest in Dubai to retain her unified light-middleweight world titles.</summary>
+    <published>2026-12-24T22:41:12+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o</id>
     <title>'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal</title>
     <updated>2026-12-24T16:25:39+00:00</updated>
@@ -281,16 +291,6 @@
     <published>2026-12-24T12:59:24+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/ck0eenxq137jo</id>
-    <title>How England might reshuffle with Tribe 'in isolation' after illness</title>
-    <updated>2026-12-24T13:26:21+00:00</updated>
-    <content type="html"><![CDATA[<p>Asa Tribe misses England training on Thursday and is a doubt to play in the second Test against South Africa, beginning on Boxing Day.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/ck0eenxq137jo"/>
-    <summary>Asa Tribe misses England training on Thursday and is a doubt to play in the second Test against South Africa, beginning on Boxing Day.</summary>
-    <published>2026-12-24T13:26:21+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o</id>
     <title>Arsenal back in for Vinicius Jr - Friday's gossip</title>
     <updated>2026-12-24T18:59:18+00:00</updated>
@@ -301,6 +301,16 @@
     <published>2026-12-24T18:59:18+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/cricket/articles/ck0eenxq137jo</id>
+    <title>How England might reshuffle with Tribe 'in isolation' after illness</title>
+    <updated>2026-12-24T13:26:21+00:00</updated>
+    <content type="html"><![CDATA[<p>Asa Tribe misses England training on Thursday and is a doubt to play in the second Test against South Africa, beginning on Boxing Day.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/ck0eenxq137jo"/>
+    <summary>Asa Tribe misses England training on Thursday and is a doubt to play in the second Test against South Africa, beginning on Boxing Day.</summary>
+    <published>2026-12-24T13:26:21+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/tennis/articles/cqj66kwld70do</id>
     <title>Draper won't make injury comeback in Australia</title>
     <updated>2026-12-24T18:41:07+00:00</updated>
@@ -309,15 +319,5 @@
     <link href="https://www.bbc.co.uk/sport/tennis/articles/cqj66kwld70do"/>
     <summary>Jack Draper decides against making a January comeback from injury at Australian Open.</summary>
     <published>2026-12-24T18:41:07+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/boxing/articles/cwkgr4v3kz3go</id>
-    <title>'Fighting on Christmas Day' - Cameron on Mayer rematch</title>
-    <updated>2026-12-24T09:29:45+00:00</updated>
-    <content type="html"><![CDATA[<p>British world champion Chantelle Cameron will swap festive traditions for a Christmas Day rematch with American Mikaela Mayer in Dubai.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/boxing/articles/cwkgr4v3kz3go"/>
-    <summary>British world champion Chantelle Cameron will swap festive traditions for a Christmas Day rematch with American Mikaela Mayer in Dubai.</summary>
-    <published>2026-12-24T09:29:45+00:00</published>
   </entry>
 </feed>

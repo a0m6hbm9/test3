@@ -1,3 +1,15 @@
+### Trump says he will not veto chip export control bill
+
+*2026-12-25 06:10*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882782_1_20261225054045.jpg&q=75"></div>
+
+US President Donald Trump told NBC News he would sign the bill. File photo: Reuters
+
+US President Donald Trump on Thursday said he would not veto a bill passed by Congress imposing strict new export controls on semiconductor chips, despite having reservations about a measure that could invite retaliation from Beijing. "I think it's a bill that can cause lots of problems but I'm going to sign it," Trump told US broadcaster NBC News. "I'm not going to do a veto." Congress this week passed the comprehensive bill, which tightens export controls for semiconductor chips that are vital to the development of artificial intelligence technology. The bill passed with broad bipartisan support in both the House and the Senate, and any veto by Trump – which he had earlier hinted he might use – would likely not have stood for long. China has strongly opposed the new curbs, with foreign ministry spokesman Guo Jiakun saying on Thursday that the new bill "severely damages" relations. (AFP)
+
+
+---
 ### Bethlehem marks Christmas with hopes for better future
 
 *2026-12-24 22:24*
@@ -1217,15 +1229,3 @@ John Lee has told President Xi Jinping that the SAR government continues to prov
 Chief Executive John Lee on Monday said President Xi Jinping has asked his administration to devote efforts to implement the raft of reforms that were rolled out following the Wang Fuk Court fire. Speaking to the press following his annual duty visit in Zhongnanhai, Lee said the reforms were part of the conversation he had with Xi. “I reported to President Xi that the government continues to provide full support to affected residents for their financial and livelihood needs, and has introduced long-term housing arrangements to help them resume normal life as soon as possible," he said. “We have taken action to pursue accountability.” While the administration has amended a number of laws aimed at combatting bid-rigging and corruption, and to step up the fire safety control regime after the release of the Tai Po fire report, the CE stressed that it would continue to eliminate risks and hidden dangers, and improve governance. He also expressed gratitude to Xi for his full affirmation to the SAR government's work over the past year. Lee noted that he also reported the city’s inaugural five-year plan to Xi. “Because it is an important initiative of the Hong Kong SAR to proactively align with strategies in the national 15th Five-Year plan, and it will lay a solid foundation for Hong Kong to better integrate into and serve the overall national development, and it will help enhance Hong Kong's economic development, competitiveness, and also promote people's livelihood in the long run.” Meanwhile, as next year marks the 30th anniversary of the city’s return to the motherland, Lee revealed that celebrations to mark the occasion will be unprecedented. More than a thousand celebratory events have already been planned, running throughout the year. “It is a historic moment. The government is devoted to making full preparations for the celebration. My team and I will spare no effort to make it a success.”
 
 標籤：enca_taipofire
-
-
----
-### Falling TV screen injures worker in Kai Tak
-
-*2026-12-21 21:43*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882369_1_20261221212111.jpg&q=75"></div>
-
-Kai Tak Sports Park says it attaches great importance to the incident. File photo: RTHK
-
-Police said a male worker in his 20s was injured at Kai Tak Sports Park on Monday when a television screen fell on him during dismantling work. Officers were told that a screen fell from a height of about two metres and struck the worker at around 2pm. He was taken to Queen Elizabeth Hospital for treatment. The force has classified the case as an industrial accident involving injury. In response to enquiries, Kai Tak Sports Park said a contractor hired by the event organiser was injured at about 1.30pm while carrying out dismantling work in the main stadium. It is known that the worker was wearing a safety helmet at the time and he was conscious on the way to the hospital. The park said it attaches great importance to the incident and immediately required the contractor to suspend the relevant works to ensure site safety. The cause of the accident is still under investigation. The park added that it would fully cooperate with police and other relevant departments, and that work may resume only after the site has been confirmed to be safe.

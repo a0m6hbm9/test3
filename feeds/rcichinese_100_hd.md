@@ -98,6 +98,76 @@
 
 面對批評，卡尼本月表示，視中國為戰略伙伴而非停止對話， 可令加拿大對中國擁有一定”談判籌碼” 。
 
+Radio Canada International.
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/hiver-vent-pere-noel-decorations-vents-tempete-meteo.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>一處住宅前，一個充氣圣誕老人被強風吹倒在地。</em></p>
+
+
+---
+### 惡劣圣誕天氣襲擊加拿大局部地區
+
+*2026-12-24 22:16*
+
+航班追蹤網站FlightAware顯示，周四美國有超過3000架次航班延誤和近500架次取消，尤其是紐約和波士頓的機場。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/hiver-vent-pere-noel-decorations-vents-tempete-meteo.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>一處住宅前，一個充氣圣誕老人被強風吹倒在地。</em></p>
+
+加拿大各地正迎來混亂的圣誕天氣。不同地區將面臨大雨、強風和危險雪暴。 照片：Reuters / Carlos Osorio
+
+加拿大各地正迎來混亂的圣誕天氣。不同地區將面臨大雨、強風和危險雪暴。
+
+照片：Reuters / Carlos Osorio
+
+加拿大各地正迎來混亂的圣誕天氣。不同地區將面臨大雨、強風和危險雪暴；同時惡劣天氣已導致美國逾千架次航班受阻。
+
+在遠高于平均水平的氣溫導致融雪，加上雷暴及高降雨量，引發渥太華地區的洪水威脅。
+
+加拿大環境部氣象學家鄭捷華（譯自 Gerald Cheng）表示，預計氣溫達到15℃，比正常高出20度，原因與厄爾尼諾現象（El Niño）以及日常大氣條件有關。
+
+加拿大環境部周四表示，渥太華地區周四晚可能出現 氣溫驟降和結冰情況 。
+
+在安大略省其他地區，多倫多今天有大風和凍雨；尼亞加拉地區（Niagara Region）東南部已發布可造成重大破壞的雪暴惡劣天氣警報。
+
+滑鐵盧（Waterloo）地區預計將迎來高達30毫米的降雨和時速80公里的陣風，晚間氣溫預計降至冰點以下，令路面結冰風險增加。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/noel-decorations-pluie-meteo-boules-arbre.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>雨天里，一處住宅前，色彩繽紛的圣誕球掛在光禿禿的樹枝上。</em></p>
+
+加拿大不少地區今年的圣誕節非但無雪，還連場大雨。 照片：getty images/room rf / Darren_Sutherland
+
+加拿大不少地區今年的圣誕節非但無雪，還連場大雨。
+
+照片：getty images/room rf / Darren_Sutherland
+
+在東海岸，環境部警告稱由于預計圣誕節當天將有強風，愛德華王子島可能出現停電，而新不倫瑞克省和新斯科舍省預計將有大雨及大風。
+
+在西面，由于全省范圍發布大風和降雪警報，周三部分卑詩渡輪（B.C. Ferries）航班已被取消。北海岸和海達瓜依（Haida Gwaii）部分地區預計陣風時速可達120公里，公用事業面臨中斷威脅。
+
+環境部又警告溫哥華島將有強降雨；同時，在平安夜、圣誕節前后直至下周初，南海岸沿海社區可能因天文大潮疊加造風浪的強風而面臨洪水風險。
+
+連接霍普（Hope）和梅里特（Merritt）的科基哈拉公路（Coquihalla Highway）已發布橙色降雪警報，預計高達40厘米的降雪將影響假期出行，周四上午還伴有凍雨。
+
+卑詩省 海天公路 （Sea-to-Sky）地區警方在周三發生多起碰撞事故后，已要求公眾遠離該公路。斯闊米什（Squamish）和惠斯勒（Whistler）之間的走廊周四清晨已發布黃色降雪警報，降雪量可能高達40厘米。
+
+落基山脈在圣誕假期期間也發布了公共雪崩警報。該警報于周三生效，并持續至12月28日，涵蓋卡納納斯基斯地區（Kananaskis Country）、班夫（Banff）、庫特尼（Kootenay）、優鶴（Yoho）和賈斯珀（Jasper）等山地國家公園以及卑詩省內陸地區。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/avalanche-risques-pancarte-danger.jpg?w=1200&ssl=1&quality=75"></div>
+
+加拿大布萊克科姆（Blackcomb）的雪崩警示牌。 照片：Cascadian
+
+加拿大布萊克科姆（Blackcomb）的雪崩警示牌。
+
+周四，美國各地旅客面臨航班延誤以及道路被積雪覆蓋或被水淹沒的困境。在最繁忙的出行日周三，全美超過一萬架次航班延誤，400架次取消。
+
+周四干擾仍在繼續，航班追蹤網站FlightAware顯示，有超過3000架次航班延誤和近500架次取消，尤其是紐約和波士頓的機場。
+
+美國聯邦航空管理局稱，周四上午，強風還導致新澤西州紐瓦克（Newark）機場的飛機停飛。
+
+周三艾奧瓦州（Iowa）中部和明尼蘇達州（Minnesota）南部的暴風雪天氣導致司機被困，并引發了數十起撞車事故。
+
+五大湖（Great Lakes）地區的吹雪預計也將限制能見度。強風和強雷暴預計將從五大湖下游地區一直延伸至卡羅來納州和佛羅里達州，而周四夜間開始的大雨，預計將在紐約至緬因州一線引發洪水。
+
+紐約市應急管理局（New York City Emergency Management）報告稱，周四上午高潮期間低洼地區出現沿海洪水，警告居民前往地勢較高處。該機構稱部分地區可能迎來高達10厘米的降雨和時速高達80公里的陣風。
+
 
 ---
 ### 【分析】加拿大安全專家建議：如何應對可能的網絡攻擊？
@@ -308,6 +378,8 @@
 
 照片：(Evan Vucci/Reuters)
 
+美國國會日前一致通過芯片出口管制法案，令美國總統特朗普面臨兩難：若簽署法案使其生效，他或面臨與中國之間高科技材料貿易戰升級的風險；但不簽署，他則可能再次遭到國會的跨黨派斥責。
+
 眾議院周一以331票贊成、0票反對的結果通過法案，進一步收緊中國獲取半導體材料的限制。參議院早前也已一致通過法案。
 
 兩黨政治人物都擔心，先進芯片可能讓中國這個超級大國競爭對手，在人工智能和軍事發展方面占據優勢。
@@ -433,74 +505,6 @@
 俄羅斯國防部周三表示，已在俄羅斯西部多個地區以及克里米亞上空攔截了852架烏克蘭無人機。
 
 烏克蘭和俄羅斯雙方均否認在軍事行動中以平民為目標。
-
-
----
-### Clint Eastwood逝世 ：享年96歲，作品逾百
-
-*2026-12-23 16:26*
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-premiere/16x9/pluson-western-clint-eastwood.png?w=1200&ssl=1&quality=75"></div>
-
-Clint Eastwood 在 1967年電影《黃金三鏢客》（或譯 獨行俠決斗地獄門, The Good, the Bad and the Ugly）中的經典演出。 照片：Capture d'écran
-
-Clint Eastwood 在 1967年電影《黃金三鏢客》（或譯 獨行俠決斗地獄門, The Good, the Bad and the Ugly）中的經典演出。
-
-以牛仔、悍警以及看似厭世老人形象聞名的好萊塢傳奇演員兼電影人克林特·伊斯特伍德（亦稱奇連伊士活或克林伊斯威特, Clint Eastwood）周二去世，享年96歲。
-
-其家族代表表示，他在位于加州卡梅爾（Carmel）的牧場安詳離世，周圍是連綿起伏的山丘以及百年歷史的橡樹、草莓樹和松樹。
-
-2024年，94歲高齡的他仍執導了《二號陪審員》（Juror #2），這成為他執導的第41部也是最后一部長片。
-
-Clint Eastwood演戲言簡意賅，執導無數，一生參與了超過一百部影片的制作，包括1993年的《不可饒恕》（或譯 豪情蓋天 或 殺無赦, Unforgiven） 獲奧斯卡最佳導演獎，及2005年贏得奧斯卡最佳影片的《百萬寶貝》(或譯 登峰造擊 或 擊情 ，Million Dollar Baby ） 。
-
-除了多年來制作無間外，這位好萊塢元老從無道德制約的西部牛仔、到哲學寓言、再到歷史史詩，始終以美國的暴力歷史為背景，不斷審視和拷問 美國英雄 的形象。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/clint-eastwood-mort-oscars.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>Clint Eastwood獲獎。</em></p>
-
-2005年，Clint Eastwood在第77屆奧斯卡金像獎頒獎典禮上，憑借電影《百萬寶貝》(或譯 登峰造擊 或 擊情 ，Million Dollar Baby ） 榮獲奧斯卡最佳導演獎。 照片：Reuters / Gary Hershorn
-
-2005年，Clint Eastwood在第77屆奧斯卡金像獎頒獎典禮上，憑借電影《百萬寶貝》(或譯 登峰造擊 或 擊情 ，Million Dollar Baby ） 榮獲奧斯卡最佳導演獎。
-
-照片：Reuters / Gary Hershorn
-
-無論是《荒野浪子》（或譯 獨行俠紅屋殲霸 , High Plains Drifter 中實施強暴的牛仔、《天涯父子情》（或譯 流浪歌手, Honkytonk Man） 中患肺結核的歌手、《蒼白騎士》（或譯 單槍匹馬闖龍潭 , Pale Rider）中挺身救毀容妓女的前殺手，還是《老爺車》（或譯 驅·逐, 經典老爺車 , Gran Torino）中滿腹怨憤的朝鮮戰爭老兵，陽剛氣質的Clint Eastwood，總是熱衷于打破美國白人英雄的固有模式。
-
-許源于本人早年寒微的出身，Clint Eastwood的電影偏愛社會底層人物，常將鏡頭對準邊緣群體，如獨臂人、頭腦簡單的胖男孩、破產的淘金者以及黑人異裝癖者。
-
-Clint Eastwood 1930年出生在經濟大蕭條時期的舊金山。父親先后做過加油站工人和冰箱推銷員，并從小就教導他，生活中沒有不勞而獲的事情。
-
-13歲起Clint Eastwood便開始打零工。學業表現平平的他，并未有完成高中。1954年24歲時他偶然被環球影業錄用，在新興的電視行業以及西部片風靡下，他開始嶄露頭角，繼承了尊榮（John Wayne）的硬漢正義衣缽。
-
-20世紀60年代，他在導演萊昂內（Sergio Leone）的經典鏢客三部曲（亦稱獨行俠三部曲）中聲名鵲起：《荒野大鏢客》（或譯 獨行俠連環奪命槍, A Fistful of Dollars） 《黃昏雙鏢客》（或譯 獨行俠江湖伏霸, For a Few Dollars More） 和《黃金三鏢客》（或譯 獨行俠決斗地獄門, The Good, the Bad and the Ugly）。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/clint-eastwood-cannes-cinema-presse.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Clint Eastwood爬在桌上。</em></p>
-
-1985年，Clint Eastwood帶著執導電影 Pale Rider參加戛納電影節（亦稱康城電影節, Cannes Film Festival）。 照片：Getty Images / AFP / RAPH GATTI ET DOMINIQUE FAGET
-
-1985年，Clint Eastwood帶著執導電影 Pale Rider參加戛納電影節（亦稱康城電影節, Cannes Film Festival）。
-
-照片：Getty Images / AFP / RAPH GATTI ET DOMINIQUE FAGET
-
-他以極簡的表演風格從容駕馭漫長的沉默，泛著冷峻藍光的眼神以及6尺4寸清瘦挺拔的身軀，充滿魅力。
-
-成名后，1967年他創立了制片公司立志轉戰幕后，并于1971年初次執導驚悚片《迷霧追魂》（或譯 飛來艷福閻王帖, Play Misty for Me）實現了導演首秀。此后，他涉足了好萊塢的幾乎所有電影型別：包括1995年的《廊橋遺夢》（亦譯 麥迪遜之橋, The Bridges of Madison County）以及戰爭片《硫磺島家書》（亦譯 硫磺島戰書, 。Letters from Iwo Jima）及2014年的《美國狙擊手》（ American Sniper）。
-
-Clint Eastwood的作品總是圍繞他所珍視的主題：個體對抗集體的孤獨、碾碎人性的體制、忠誠、謊言與真相。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/clint-eastwood-deces-cinema-hollywood.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Clint Eastwood。</em></p>
-
-Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢不同，但無阻他獲圈內人的尊敬。 照片：Getty Images / ROBYN BECK
-
-Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢不同，但無阻他獲圈內人的尊敬。
-
-照片：Getty Images / ROBYN BECK
-
-電影以外，Clint Eastwood結婚三次，育有八名子女。他是一名立場保守、親近共和黨的人士，但平日練習冥想靜坐，亦支援同性婚姻。
-
-他支援典型崇尚個人自由的美國傳統，亦因此對槍支懷有濃厚的興趣。但他作品的內在述說的，并非簡單開槍解決一切，而是反戰與好和平的。
-
-即使來到暮年，Clint Eastwood依然保持著 一年一部電影 的節奏。2021年，他在接受《洛杉磯時報》（Los Angeles Times）訪問時說： 為什么我90多歲了還在工作？我已經到了會問自己‘夠了嗎’的階段，但還沒有到達覺得‘夠了’的地步。
 
 
 ---
@@ -958,7 +962,7 @@ Le président Donald Trump s'adresse aux journalistes avant de monter à bord d'
 
 伊朗經濟困境引發的示威活動周四蔓延至邊遠省份，當局稱，至少有六人喪生，這是此次示威活動首次出現死亡事件。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/anonymous-attack-computer-center-concept-confidential-cyber-digi.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/drapeaux-chine-canada.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>加拿大及中國旗幟。</em></p>
 
 
 ---
@@ -3446,7 +3450,7 @@ Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并
 
 Camille Lee最后表示，她更希望大家在游行結束之后，能夠重新投入自己的學習、工作和生活。作為少數族裔，我們既有為社會作出貢獻的責任，也有獲得平等、尊嚴與安全的權利。這些權利并不取決于我們的學歷、職業或社會地位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fanonymous-attack-computer-center-concept-confidential-cyber-digi.jpg&q=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/drapeaux-chine-canada.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>加拿大及中國旗幟。</em></p>
 
 
 ---
@@ -3789,6 +3793,8 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 根據2021年人口普查，基督教是加拿大最普遍的宗教信仰，占總人口的53.3%，但基督教徒報告因宗教受歧視的比例較低（2.3%）。
 
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/drapeaux-chine-canada.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>加拿大及中國旗幟。</em></p>
+
+航班追蹤網站FlightAware顯示，周四美國有超過3000架次航班延誤和近500架次取消，尤其是紐約和波士頓的機場。
 
 
 ---
@@ -4682,97 +4688,71 @@ AI公司和政府官員一直在警告，目前技術快要破解現代加密系
 
 
 ---
-### 加拿大殿堂級藝術家科恩逝世十周年：兒子與孫子等攜手致敬
+### Clint Eastwood逝世 ：享年96歲，作品逾百
 
-*2026-11-03 23:59*
+*2026-12-23 16:26*
 
-由科恩家族策劃的致敬演出“人人都知道萊昂納德·科恩，Everybody Knows Leonard Cohen”本月在加拿大各地舞臺上出現，還計劃在2027年初前往歐洲巡演。
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-premiere/16x9/pluson-western-clint-eastwood.png?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fcohen.jpg&q=75"></div>
+Clint Eastwood 在 1967年電影《黃金三鏢客》（或譯 獨行俠決斗地獄門, The Good, the Bad and the Ugly）中的經典演出。 照片：Capture d'écran
 
-Leonard Cohen sits for a portrait in Toronto on February 4, 2006. When it comes to getting permission to use Leonard Cohen's music, Ubisoft's bloody Assassin's Creed trailer gets an enthusiastic green light, while ads, pornography and even the Montreal Symphony Orchestra don't fare as well. Since his death in 2016, the late Canadian singer's gravelly baritone has been popping up everywhere from highbrow Montreal art exhibits to the end credits of the hit American TV shows "Billions" and "The Am
+Clint Eastwood 在 1967年電影《黃金三鏢客》（或譯 獨行俠決斗地獄門, The Good, the Bad and the Ugly）中的經典演出。
 
-2007年，萊納德.科恩。 照片：The Canadian Press / Aaron Harris
+以牛仔、悍警以及看似厭世老人形象聞名的好萊塢傳奇演員兼電影人克林特·伊斯特伍德（亦稱奇連伊士活或克林伊斯威特, Clint Eastwood）周二去世，享年96歲。
 
-照片：The Canadian Press / Aaron Harris
+其家族代表表示，他在位于加州卡梅爾（Carmel）的牧場安詳離世，周圍是連綿起伏的山丘以及百年歷史的橡樹、草莓樹和松樹。
 
-在父親萊昂納德去世十年后，亞當·科恩（Adam Cohen）發現父親的身影無處不在。
+2024年，94歲高齡的他仍執導了《二號陪審員》（Juror #2），這成為他執導的第41部也是最后一部長片。
 
-今年54歲的亞當表示，我恰好繼承了他的體格和嗓音，每當我照鏡子時，仿佛又看到了他。
+Clint Eastwood演戲言簡意賅，執導無數，一生參與了超過一百部影片的制作，包括1993年的《不可饒恕》（或譯 豪情蓋天 或 殺無赦, Unforgiven） 獲奧斯卡最佳導演獎，及2005年贏得奧斯卡最佳影片的《百萬寶貝》(或譯 登峰造擊 或 擊情 ，Million Dollar Baby ） 。
 
-周圍的世界也總是在提醒他想起父親：出租車和餐館里播放著他的歌，街頭藝人在路角吟唱著他的作品，甚至在婚禮和葬禮的視頻里，也常能聽到他父親的音樂。
+除了多年來制作無間外，這位好萊塢元老從無道德制約的西部牛仔、到哲學寓言、再到歷史史詩，始終以美國的暴力歷史為背景，不斷審視和拷問 美國英雄 的形象。
 
-如今，他希望建立一種更具儀式感的聯結，于是召集了自己的兒子以及其他藝術家，共同舉辦一場音樂會，以紀念父親逝世十周年。
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/clint-eastwood-mort-oscars.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>Clint Eastwood獲獎。</em></p>
 
-萊納德.科恩于2016年11月7日在睡夢中離世，享年82歲。
+2005年，Clint Eastwood在第77屆奧斯卡金像獎頒獎典禮上，憑借電影《百萬寶貝》(或譯 登峰造擊 或 擊情 ，Million Dollar Baby ） 榮獲奧斯卡最佳導演獎。 照片：Reuters / Gary Hershorn
 
-由科恩家族策劃的致敬演出 每個人都知道萊昂納德·科恩 （Everybody Knows Leonard Cohen）本月在加拿大各地的舞臺上上演，希望重現了這位蒙特利爾詩人的音樂。他們還計劃在2027年初前往歐洲巡演。
+2005年，Clint Eastwood在第77屆奧斯卡金像獎頒獎典禮上，憑借電影《百萬寶貝》(或譯 登峰造擊 或 擊情 ，Million Dollar Baby ） 榮獲奧斯卡最佳導演獎。
 
-這場演出由亞當·科恩策劃并執導，將現場表演與珍貴的檔案影像巧妙融合。
+照片：Reuters / Gary Hershorn
 
-周三，于蒙特利爾圣丹尼斯劇院（Théâtre Saint-Denis）舉行的演出中，瑪莎·溫萊特（Martha Wainwright）、魯弗斯·溫萊特（Rufus Wainwright）和阿里爾·波森（Ariel Posen）等藝人將登臺獻藝；周四，萊夫·沃勒貝克（Leif Vollebekk）也將加入演出陣容；周六，即萊昂納德·科恩逝世整整十年之際，亞當·科恩將與菲斯特（Feist）、魯弗斯·溫萊特以及塞雷娜·萊德（Serena Ryder）一同在多倫多的梅里迪安音樂廳（Meridian Hall）登臺。
+無論是《荒野浪子》（或譯 獨行俠紅屋殲霸 , High Plains Drifter 中實施強暴的牛仔、《天涯父子情》（或譯 流浪歌手, Honkytonk Man） 中患肺結核的歌手、《蒼白騎士》（或譯 單槍匹馬闖龍潭 , Pale Rider）中挺身救毀容妓女的前殺手，還是《老爺車》（或譯 驅·逐, 經典老爺車 , Gran Torino）中滿腹怨憤的朝鮮戰爭老兵，陽剛氣質的Clint Eastwood，總是熱衷于打破美國白人英雄的固有模式。
 
-在長達五十年的職業生涯中，萊昂納德·科恩一直是加拿大最受推崇的藝術家之一。他以詩意的敏銳觸覺和獨特的男中音，創作出了《哈利路亞》（Hallelujah）和《蘇珊》（Suzanne）等傳世經典之作。
+許源于本人早年寒微的出身，Clint Eastwood的電影偏愛社會底層人物，常將鏡頭對準邊緣群體，如獨臂人、頭腦簡單的胖男孩、破產的淘金者以及黑人異裝癖者。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fadam-cassius-leonard-cohen.jpg&q=75"></div><p align="center"><em>Un jeune garçon et son père sur scène pendant un gala.</em></p>
+Clint Eastwood 1930年出生在經濟大蕭條時期的舊金山。父親先后做過加油站工人和冰箱推銷員，并從小就教導他，生活中沒有不勞而獲的事情。
 
-2017 年，亞當·科恩和他的兒子卡修斯在渥太華舉行的朱諾獎頒獎典禮上，萊昂納德·科恩的專輯《You Want It Darker》被評為年度最佳專輯。 照片：afp via getty images / LARS HAGBERG
+13歲起Clint Eastwood便開始打零工。學業表現平平的他，并未有完成高中。1954年24歲時他偶然被環球影業錄用，在新興的電視行業以及西部片風靡下，他開始嶄露頭角，繼承了尊榮（John Wayne）的硬漢正義衣缽。
 
-2017 年，亞當·科恩和他的兒子卡修斯在渥太華舉行的朱諾獎頒獎典禮上，萊昂納德·科恩的專輯《You Want It Darker》被評為年度最佳專輯。
+20世紀60年代，他在導演萊昂內（Sergio Leone）的經典鏢客三部曲（亦稱獨行俠三部曲）中聲名鵲起：《荒野大鏢客》（或譯 獨行俠連環奪命槍, A Fistful of Dollars） 《黃昏雙鏢客》（或譯 獨行俠江湖伏霸, For a Few Dollars More） 和《黃金三鏢客》（或譯 獨行俠決斗地獄門, The Good, the Bad and the Ugly）。
 
-照片：afp via getty images / LARS HAGBERG
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/clint-eastwood-cannes-cinema-presse.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Clint Eastwood爬在桌上。</em></p>
 
-父子間的音樂傳承 亞當·科恩（Adam Cohen）與他19歲的兒子卡修斯（Cassius）正在蒙特利爾的家中潛心鉆研萊昂納德·科恩（Leonard Cohen）的歌曲。
+1985年，Clint Eastwood帶著執導電影 Pale Rider參加戛納電影節（亦稱康城電影節, Cannes Film Festival）。 照片：Getty Images / AFP / RAPH GATTI ET DOMINIQUE FAGET
 
-對于亞當而言，這既是一種重溫與這位已故歌手情感聯結的方式，也伴隨著苦澀的思念。
+1985年，Clint Eastwood帶著執導電影 Pale Rider參加戛納電影節（亦稱康城電影節, Cannes Film Festival）。
 
-亞當在接受采訪時表示，彈奏他的歌，逐字逐句、逐個和弦地去鉆研，這讓我能最真切地觸碰到失去他時的那種悲慟。
+照片：Getty Images / AFP / RAPH GATTI ET DOMINIQUE FAGET
 
-采訪地點就在他們曾共同享用過無數頓餐食的廚房里。
+他以極簡的表演風格從容駕馭漫長的沉默，泛著冷峻藍光的眼神以及6尺4寸清瘦挺拔的身軀，充滿魅力。
 
-與此同時，這種鉆研也帶來了一種愉悅感，以及對萊昂納德·科恩深深的敬仰——這種情感，唯有在演繹他人的作品時方能體會。
+成名后，1967年他創立了制片公司立志轉戰幕后，并于1971年初次執導驚悚片《迷霧追魂》（或譯 飛來艷福閻王帖, Play Misty for Me）實現了導演首秀。此后，他涉足了好萊塢的幾乎所有電影型別：包括1995年的《廊橋遺夢》（亦譯 麥迪遜之橋, The Bridges of Madison County）以及戰爭片《硫磺島家書》（亦譯 硫磺島戰書, 。Letters from Iwo Jima）及2014年的《美國狙擊手》（ American Sniper）。
 
-這一創作過程也解決了一個更為現實的 家長式 擔憂：如何讓兒子有事可做。
+Clint Eastwood的作品總是圍繞他所珍視的主題：個體對抗集體的孤獨、碾碎人性的體制、忠誠、謊言與真相。
 
-卡修斯·科恩去年夏天從大學退學，并表達了投身音樂事業的愿望。于是，父親聘請他擔任貝斯手，參與在德國和希臘舉辦的音樂會。
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/clint-eastwood-deces-cinema-hollywood.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Clint Eastwood。</em></p>
 
-亞當解釋說，既然不去上大學，那就得在音樂領域展現出學校所要求的進取心與自律精神。
+Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢不同，但無阻他獲圈內人的尊敬。 照片：Getty Images / ROBYN BECK
 
-如今，聽著兒子演繹祖父的歌曲，不禁讓人回想起祖孫三代圍坐在餐桌旁的時光。
+Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢不同，但無阻他獲圈內人的尊敬。
 
-他稱，這一切既美好又動人，令人感慨萬千，雖然這種情境很容易流于感傷。
+照片：Getty Images / ROBYN BECK
 
-但亞當也表示，卡修斯的音樂天賦讓他有更多理由感到自豪。 在技術層面，他比我出色得多。
+電影以外，Clint Eastwood結婚三次，育有八名子女。他是一名立場保守、親近共和黨的人士，但平日練習冥想靜坐，亦支援同性婚姻。
 
-You Want It Darker：父子間的最后一次合作
+他支援典型崇尚個人自由的美國傳統，亦因此對槍支懷有濃厚的興趣。但他作品的內在述說的，并非簡單開槍解決一切，而是反戰與好和平的。
 
-亞當·科恩深知，通過音樂尋求父親的認可意味著什么。
-
-他記得這位詩人曾說，希望兒子將來能成為社會上有分量的人物。
-
-亞當.科恩回憶說，父親常開玩笑，希望我能當上加拿大總理，還把音樂圈形容成一團‘亂麻’、一個‘泥潭’，對于我追隨他腳步進入這一行，他流露出過一絲失望。
-
-然而，當亞當受邀擔任萊昂納德·科恩生前最后一張專輯——2016年發行的《You Want It Darker》——的制作人時，他終于有了證明自己的機會。
-
-他表示，在父親生命的最后階段，我陪伴在他身邊，在如此親密的氛圍中度過了漫長的時光——當時我正在負責他專輯的創作與制作。這對我而言是一種榮幸，因為我得以向他展示并傳遞我畢生經驗的結晶。
-
-如今重溫這些作品，亞當·科恩感嘆于其中所蘊含的精益求精——每一個和弦、每一個用詞，還有每一處韻律，都經過了極其審慎的考量。
-
-他認為，人們常說，如今我們做事的方式已與過去大不相同，父親的作品之所以能經久不衰，是因為其中傾注了極其專注的心血。它所追求的那種卓越，足以超越‘人為設定的所謂 過時 。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fadam-cohen-3.jpg&q=75"></div><p align="center"><em>Le chanteur Adam Cohen</em></p>
-
-藝術家亞當.科恩。 照片：Radio-Canada / Charles Contant
-
-照片：Radio-Canada / Charles Contant
-
-這場向萊昂納德·科恩致敬的演出，希望能重現他的風采，包括他那伴隨著智慧的幽默感。
-
-亞當·科恩解釋說，這并非為了揭示他父親鮮為人知的一面，而是為了喚起人們心中本就珍視的那些特質。
-
-他解釋道，即便是在他表現得極其風趣、俏皮或歡快的時候，其本質也始終如一。
-
-最后，他表示，我們將竭盡所能，全方位地呈現出這個人。
+即使來到暮年，Clint Eastwood依然保持著 一年一部電影 的節奏。2021年，他在接受《洛杉磯時報》（Los Angeles Times）訪問時說： 為什么我90多歲了還在工作？我已經到了會問自己‘夠了嗎’的階段，但還沒有到達覺得‘夠了’的地步。
 
 
 ---
@@ -5660,7 +5640,7 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 他最后表示，我希望人們能看清這件事情的本質，我們移居美國，做為新移民，該如何理解這個國家，該如何以美國利益為核心，而不要讓一些舊有的觀點來傷害破壞這個國家的法律體系。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/anonymous-attack-computer-center-concept-confidential-cyber-digi.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/drapeaux-chine-canada.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>加拿大及中國旗幟。</em></p>
 
 
 ---

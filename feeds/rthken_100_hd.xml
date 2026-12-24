@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/en/</id>
   <title>RTHK English News (Hong Kong public broadcaster)</title>
-  <updated>2026-12-24T22:24:00+08:00</updated>
+  <updated>2026-12-25T06:10:00+08:00</updated>
   <author>
     <name>RTHK English News (Hong Kong public broadcaster)</name>
   </author>
@@ -10,6 +10,20 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>RTHK English News (Hong Kong public broadcaster) 自動轉載 ─ 授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾</subtitle>
+  <entry>
+    <id>https://news.rthk.hk/rthk/en/component/k2/1882782-20261225.htm</id>
+    <title>Trump says he will not veto chip export control bill</title>
+    <updated>2026-12-25T06:10:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882782_1_20261225054045.jpg&q=75"/>
+</p>
+<p>US President Donald Trump told NBC News he would sign the bill. File photo: Reuters
+</p>
+<p>US President Donald Trump on Thursday said he would not veto a bill passed by Congress imposing strict new export controls on semiconductor chips, despite having reservations about a measure that could invite retaliation from Beijing. "I think it's a bill that can cause lots of problems but I'm going to sign it," Trump told US broadcaster NBC News. "I'm not going to do a veto." Congress this week passed the comprehensive bill, which tightens export controls for semiconductor chips that are vital to the development of artificial intelligence technology. The bill passed with broad bipartisan support in both the House and the Senate, and any veto by Trump – which he had earlier hinted he might use – would likely not have stood for long. China has strongly opposed the new curbs, with foreign ministry spokesman Guo Jiakun saying on Thursday that the new bill "severely damages" relations. (AFP)
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/en/component/k2/1882782-20261225.htm"/>
+    <summary>US President Donald Trump on Thursday said he would not veto a bill passed by Congress imposing strict new export contro...</summary>
+    <published>2026-12-25T06:10:00+08:00</published>
+  </entry>
   <entry>
     <id>https://news.rthk.hk/rthk/en/component/k2/1882762-20261224.htm</id>
     <title>Bethlehem marks Christmas with hopes for better future</title>
@@ -1470,19 +1484,5 @@
     <summary>Chief Executive John Lee on Monday said President Xi Jinping has asked his administration to devote efforts to implement...</summary>
     <category term="enca_taipofire"/>
     <published>2026-12-21T22:35:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/en/component/k2/1882369-20261221.htm</id>
-    <title>Falling TV screen injures worker in Kai Tak</title>
-    <updated>2026-12-24T07:34:58.853273+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882369_1_20261221212111.jpg&q=75"/>
-</p>
-<p>Kai Tak Sports Park says it attaches great importance to the incident. File photo: RTHK
-</p>
-<p>Police said a male worker in his 20s was injured at Kai Tak Sports Park on Monday when a television screen fell on him during dismantling work. Officers were told that a screen fell from a height of about two metres and struck the worker at around 2pm. He was taken to Queen Elizabeth Hospital for treatment. The force has classified the case as an industrial accident involving injury. In response to enquiries, Kai Tak Sports Park said a contractor hired by the event organiser was injured at about 1.30pm while carrying out dismantling work in the main stadium. It is known that the worker was wearing a safety helmet at the time and he was conscious on the way to the hospital. The park said it attaches great importance to the incident and immediately required the contractor to suspend the relevant works to ensure site safety. The cause of the accident is still under investigation. The park added that it would fully cooperate with police and other relevant departments, and that work may resume only after the site has been confirmed to be safe.
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/en/component/k2/1882369-20261221.htm"/>
-    <summary>Police said a male worker in his 20s was injured at Kai Tak Sports Park on Monday when a television screen fell on him d...</summary>
-    <published>2026-12-21T21:43:00+08:00</published>
   </entry>
 </feed>

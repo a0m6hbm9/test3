@@ -1,3 +1,15 @@
+### 美国华尔街股市圣诞前夕全面上扬
+
+*2026-12-25 06:35｜8world*
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/s--75D3OtiM--/c_fill,g_auto,h_780,w_1390/f_auto,q_auto/v1/8world/images/2026/07/02/w_3.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国华尔街股市。（图：路透社）</em></p>
+
+美国华尔街股市在圣诞节前夕，全面上扬。美国股市提早收市。道琼斯工商指数起433点，报5万零539点；标准与普尔500指数升高52点，报7431点；反映科技股走势的纳斯达克指数则上扬158点，报2万5187点。交易员说，美中双方同意把贸易休战期延长六个月，提振了市场信心。另外，大型科技股表现强劲也带动股市上扬。
+
+標籤：美国华尔街股市、美国、United States、道琼斯工商指数、标准与普尔500指数、纳斯达克指数
+
+
+---
 ### 脚车店每年变身圣诞乐园 老板坚守近百年家族生意
 
 *2026-12-24 23:42｜8world*
@@ -12,7 +24,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Funtitled_design_3_0.jpg%3Fitok%3DmB2gbMHa&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/untitled_design_3_0.jpg?w=800&ssl=1&quality=75"></div>
 
 63岁的店主 Derrick Tan每年到了圣诞节前夕，会将店铺变成摆满各式圣诞装饰品的店铺。（图：亚洲新闻台/Lim Li Ting）
 
@@ -26,7 +38,7 @@
 
 Derrick说，他希望顾客走进店里时能感受到圣诞气氛，而不是像走进超市一样。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fllt_3574_0.jpg%3Fitok%3DgJdP0hUw&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/llt_3574_0.jpg?w=800&ssl=1&quality=70"></div>
 
 店铺的圣诞装饰品。(图：亚洲新闻台/Lim Li Ting)
 
@@ -44,7 +56,7 @@ Derrick从青少年时期便开始与朋友庆祝圣诞节，喜欢交换礼物�
 
 这个决定起初并没有获得父亲的支持。由于布置店铺需要使用大量灯饰，电费也随之增加，父亲曾多次责备他。不过，顾客反应良好，父亲后来也逐渐接受了他的经营方式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fllt_3462_0.jpg%3Fitok%3D7oD23ciM&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/llt_3462_0.jpg?w=800&ssl=1&quality=75"></div>
 
 店铺今年的圣诞装饰品。(图：亚洲新闻台/Lim Li Ting)
 
@@ -70,6 +82,68 @@ Derrick从青少年时期便开始与朋友庆祝圣诞节，喜欢交换礼物�
 
 
 ---
+### 荷兰法院下令禁售Meta智能眼镜 理由：偷拍风险不可接受
+
+*2026-12-24 23:30｜8world*
+
+摘要：荷兰法院24日临时裁定Meta智能眼镜威胁隐私，须立即停止在荷兰销售。
+
+法院认为产品外观隐蔽、拍摄指示灯提醒不足，可能助长他人不知情下被拍摄。
+
+Meta将上诉；若明年1月18日起不遵守裁决，将面对每日10万欧元罚款。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_233022.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Meta生产的智能眼镜。（图：路透社）</em></p>
+
+荷兰法院裁定美国科技巨头Meta生产的智能眼镜对隐私构成不可接受的威胁，必须立即停止在荷兰销售这款产品。Meta表示会提出上诉。
+
+路透社报道，荷兰阿姆斯特丹地方法院今天（24日）作出这项临时裁决，理由是这类设备让大规模偷拍成为可能，对个人隐私构成不可接受的威胁。
+
+根据法院的裁决摘要，Meta智能眼镜的外观设计较为隐蔽，而且拍摄指示灯未能发挥有效的提醒作用，使得佩戴者更容易在他人不知情的情况下进行拍摄。
+
+尽管这项临时禁令仅适用于荷兰，但它已成为迄今全球针对配备摄像头的智能眼镜最严厉的限制措施之一，也可能促使欧洲进一步加强对Meta及其竞争对手的隐私监管。
+
+自明年1月18日起，如果Meta未遵守裁决，将面临每天10万欧元的罚款，累计罚款上限为1000万欧元。
+
+同时，法院也驳回了Meta有关产品滥用责任应由用户承担的辩解。Meta表示会提出上诉。
+
+標籤：智能眼镜、Smart Glasses、Meta
+
+
+---
+### 洛曼：佐哈利违党意留任部长 已自动丧失党籍
+
+*2026-12-24 23:00｜8world*
+
+马来西亚国民阵线最大成员党巫统的最高理事洛曼声称，党副主席佐哈利违反党意，宣布留任部长，因此已自动丧失党籍。洛曼在社交网站Facebook贴文表示，巫统最高理事会在最近的特别会议上，一致赞同党主席阿末扎希的立场，也就是巫统与国阵撤回对首相安华的支持，巫统的所有正副部长将辞去内阁职务。洛曼表示，所有最高理事当时都同意，凡是接受安华政府官职者，一律自动丧失党籍，且无需交由纪律委员会处理。马国国家元首苏丹依布拉欣今早谕令全体巫统正副部长继续留任，以确保国家政务得以继续推进。担任投资、贸易及工业部长的佐哈利随后率先回应，表明会尊重元首指示，继续履行职务，直到本届政府任期届满为止。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_230426.png?w=800&ssl=1&quality=75"></div><p align="center"><em>佐哈利。（图：马新社）</em></p>
+
+Lokman: Johari automatically lost party membership by defying UMNO and staying on as Minister
+
+UMNO supreme council member Lokman claimed that vice-president and Minister Johari had automatically lost his party membership by announcing that he would remain in his post.
+
+Lokman said the UMNO supreme council had agreed to withdraw its support for Prime Minister Anwar Ibrahim, and that all Ministers and deputy ministers must resign from the Cabinet.
+
+Malaysia's King instructed UMNO Ministers and deputy ministers this morning to remain in their posts; Johari said he would respect the directive and continue serving until the government's term ends.
+
+马来西亚国民阵线最大成员党巫统的最高理事洛曼声称，，因此已自动丧失党籍。
+
+洛曼在社交网站Facebook贴文表示，巫统最高理事会在最近的特别会议上，一致赞同党主席阿末扎希的立场，也就是巫统与国阵撤回对首相安华的支持，巫统的所有正副部长将辞去内阁职务。
+
+洛曼表示，所有最高理事当时都同意，凡是接受安华政府官职者，一律自动丧失党籍，且无需交由纪律委员会处理。
+
+马国国家元首苏丹依布拉欣今早谕令全体巫统正副部长继续留任，以确保国家政务得以继续推进。
+
+担任投资、贸易及工业部长的佐哈利随后率先回应，表明会尊重元首指示，继续履行职务，直到本届政府任期届满为止。
+
+標籤：马国国阵退出团结政府、UMNO、巫统
+
+
+---
 ### 乌节路平安夜派对人山人海 海内外访客齐迎圣诞
 
 *2026-12-24 22:30｜8world*
@@ -90,9 +164,9 @@ Derrick从青少年时期便开始与朋友庆祝圣诞节，喜欢交换礼物�
 
 乌节路部分路段从24日傍晚6点开始封路，公众可以在这个路段步行。主舞台也从晚上9点起歌声不断，海内外街头艺人纷纷施展才艺，吸引大批公众驻足观赏。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fxmas_2.jpeg%3Fitok%3DtMloDH3I&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/xmas_2.jpeg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fxmas_3.jpeg%3Fitok%3DWCid9yOc&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/xmas_3.jpeg?w=800&ssl=1&quality=75"></div>
 
 不少公众携家带眷、结伴而来，还有访客带着心爱的宠物前来同欢，共度这个热闹又温馨的平安夜。
 
@@ -100,7 +174,7 @@ Derrick从青少年时期便开始与朋友庆祝圣诞节，喜欢交换礼物�
 
 也有家长趁着学校假期，带孩子到乌节路走走。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fxmas_1.jpeg%3Fitok%3DySyyeo9h&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/xmas_1.jpeg?w=800&ssl=1&quality=75"></div>
 
 乌节路平安夜圣诞派对热闹登场，吸引大批海内外访客到场同欢共乐。（图：李怡桦）
 
@@ -134,7 +208,7 @@ Derrick从青少年时期便开始与朋友庆祝圣诞节，喜欢交换礼物�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Funtitled_design_2.jpg%3Fitok%3DCvmnkEkp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/untitled_design_2.jpg?w=800&ssl=1&quality=75"></div>
 
 一名男子在裕廊西一座组屋底层携带攻击性武器，最终被警方逮捕。（图：小红书/波妞）
 
@@ -157,6 +231,98 @@ Derrick从青少年时期便开始与朋友庆祝圣诞节，喜欢交换礼物�
 一些网民也把今天这起发生在裕廊西的案件形容为GTA6戏码再度上演。
 
 標籤：新加坡警察部队、裕廊西、jurong west、GTA6、持刀
+
+
+---
+### 伊朗公开多地无人机生产画面
+
+*2026-12-24 22:25｜8world*
+
+伊朗国家电视台展示多个生产各类无人机的车间。法新社报道，伊朗国家电视台今天（24日）播放全国各地车间画面，可见工作人员正在制造“第一人称视角”（FPV）无人机。这类无人机由操作员通过实时摄像头画面进行远程操控。报道称，这些FPV无人机具备隐身性能，能够规避探测，最高时速可达300公里。伊朗陆军司令贾汉沙希在电视报道中说：“伊朗陆军目前正在生产各类微型无人机和FPV无人机，包括侦察型、作战型，以及自杀式（神风特攻型）无人机。”他还表示，FPV无人机能发挥重要作用，实施精确打击、确保目标彻底摧毁，并降低作战成本。
+
+摘要：伊朗国家电视台24日展示全国多个车间生产各类无人机的画面。
+
+画面显示工作人员制造FPV无人机，伊朗陆军称包括侦察型、作战型和自杀式无人机。
+
+报道指FPV无人机具隐身性能、可规避探测，最高时速达300公里。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_225103.png?w=800&ssl=1&quality=75"></div><p align="center"><em>导弹与无人机展览。（图：法新社）</em></p>
+
+伊朗国家电视台展示多个生产各类无人机的车间。
+
+法新社报道，伊朗国家电视台今天（24日）播放全国各地车间画面，可见工作人员正在制造“第一人称视角”（FPV）无人机。
+
+这类无人机由操作员通过实时摄像头画面进行远程操控。
+
+报道称，这些FPV无人机具备隐身性能，能够规避探测，最高时速可达300公里。
+
+伊朗陆军司令贾汉沙希在电视报道中说：“伊朗陆军目前正在生产各类微型无人机和FPV无人机，包括侦察型、作战型，以及自杀式（神风特攻型）无人机。”
+
+他还表示，FPV无人机能发挥重要作用，实施精确打击、确保目标彻底摧毁，并降低作战成本。
+
+標籤：无人机、drone、远程操控
+
+
+---
+### 【一文看懂】网络攻击威胁日益加剧 现金会否“王者归来”？
+
+*2026-12-24 22:37｜8world*
+
+摘要：欧洲央行再呼吁民众在家中保留现金，以防支付系统因网络攻击、停电或通讯故障中断。
+
+欧盟危机策略建议家庭能在无外援下维持72小时；奥地利、荷兰和芬兰建议每人备70至100欧元现金。
+
+欧洲央行称今年银行通报的网络攻击事件倍增；法国金融监管机构警告AI发展加剧金融网络风险。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/08/21/istock-121306620.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>欧元。（图：iStock）</em></p>
+
+随着银行卡、手机支付及加密货币日益普及，现金的使用率多年来持续下降。不过，破坏性极强的网络攻击所带来的威胁，能否扭转这一趋势？
+
+法新社报道，就连积极推动数码欧元的欧洲中央银行，近期也再次呼吁民众在家中保留一些现金，以备不时之需。
+
+欧洲央行去年发表题为《保持冷静，备妥现金》（Keep calm and carry cash）的报告，建议欧盟民众在家中存放现金，以防银行卡支付系统出现故障。
+
+欧洲央行监管委员会成员图奥米宁（Anneli Tuominen）周一（21日）接受德国财经日报《商报》（Handelsblatt）访问时指出，网络攻击可能导致银行电脑系统瘫痪，这也是民众有必要保留现金的另一个原因。
+
+一旦通讯或电力基础设施发生故障，导致支付网络无法正常运作，现金就显得尤为重要。
+
+近年来，欧洲多个地区曾发生类似情况，包括2024年12月热带气旋奇多（Chido）重创法国海外属地马约特岛，以及去年西班牙和葡萄牙发生大规模停电事故。
+
+欧洲央行指出，去年4月28日伊比利亚半岛发生的大规模停电事故，凸显了数码基础设施瘫痪时，实体现金（physical cash）所发挥的重要作用。
+
+图奥米宁表示，即使银行遭到网络攻击，民众也无需担心存款会凭空消失，但必须做好应对服务延误及中断的准备。
+
+因此，民众应保留一些现金，以便在紧急情况下购买几天的生活必需品。
+
+法国巴黎造币厂负责人施瓦茨（Marc Schwartz）则以摩天大楼比喻现金的重要性。
+
+他说，有电时，搭乘电梯上下楼十分方便，但一旦停电，楼梯就变得至关重要。
+
+根据欧盟委员会制定的危机应对策略，欧洲家庭应做好准备，在危机发生后的72小时内，即使没有外界援助，也能维持基本生活。
+
+欧盟委员会也建议民众准备装有生活必需品的应急包，以便能随时携带撤离，并备有一些现金。
+
+根据欧洲央行，奥地利、荷兰和芬兰当局建议，每个家庭成员应保留约70至100欧元（约97至139新元）的现金，或足以应付三天基本生活开销的金额。
+
+英国首相伯纳姆（Andy Burnham）近期也在电台节目中表示，他认为英国民众应该在手边保留几十甚至几百英镑现金。
+
+不过，欧洲各国使用现金的情况存在明显差异。欧洲央行上个月公布的数据显示，荷兰只有18%的交易使用现金，斯洛文尼亚的比率则高达58%。
+
+图奥米宁透露，今年银行向欧洲央行通报的网络攻击事件数量增加了一倍，下半年的增幅尤其显著。
+
+葡萄牙最大银行Caixa Geral de Depositos（CGD）周二（22日）也证实遭到网络攻击，导致银行网站及手机应用程序的运作受到影响。
+
+由法国经济部和法国央行共同组成的法国金融稳定高级委员会也警告，随着人工智能技术不断发展，网络威胁对金融体系构成的风险日益严峻。
+
+標籤：网络攻击、电子付款、现金
 
 
 ---
@@ -218,7 +384,7 @@ Zig表示，平台费上涨是为了应付增加的公积金缴交额及工伤�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F595001783_859960903082756_5825174477106457440_n.jpg%3Fitok%3D76cTrEE4&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/595001783_859960903082756_5825174477106457440_n.jpg?w=800&ssl=1&quality=75"></div>
 
 Zig明年也调高平台费。（图：Facebook/Zig）
 
@@ -230,7 +396,7 @@ Zig新加坡点对点交通业务主管Michael Huang表示，调整平台费有�
 
 “我们将继续致力于为乘客提供安全可靠的乘车服务，同时保障司机的长期福祉，为双方打造一个可持续发展的平台。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fwhatsapp_image_2026-12-24_at_4.57.51_pm.jpeg%3Fitok%3DTT-dYDkk&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/whatsapp_image_2026-12-24_at_4.57.51_pm.jpeg?w=800&ssl=1&quality=75"></div>
 
 继Grab之后，康福德高旗下的召车平台Zig将从明年1月1日起调高平台费，从目前每趟订单的1元至1.30元，上调至1.30元至1.70元。(图：Facebook/全国私人出租车司机协会)
 
@@ -562,7 +728,7 @@ Prakash Mathivanan后来因多项罪行被判坐牢。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fimage_-_2026-12-24t153131.823_0.jpeg%3Fitok%3DD4Qdy9aQ&q=75"></div><p align="center"><em>肉类专卖店Butcher Box今天早上9点一开门就门庭若市。（图：曾琬瑜）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fimage_-_2026-12-24t153117.442.jpeg%3Fitok%3DaIJZ5gvb&q=55"></div><p align="center"><em>Butcher Box老板肖恩。（图：曾琬瑜）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/image_-_2026-12-24t153117.442.jpeg?w=800&ssl=1&quality=40"></div><p align="center"><em>Butcher Box老板肖恩。（图：曾琬瑜）</em></p>
 
 为了应付节庆需求，业者今年额外聘请了六名临时员工，也从其他部门调派人手，协助处理订单和招呼顾客。 肖恩说：“负责送货上门和批发业务的员工今天都到门市帮忙，就连市场营销经理也加入行列，大家都动员起来了。” 门市平时有六名员工，今天则增加到十人。 肖恩指出，除了前来领取预购食品的顾客，也有不少人临时上门购买火鸡、火腿和意式烤猪肉。为此，店家也提前准备已解冻和腌制好的火鸡，满足临时上门顾客的需求。 店内部分商品也已售罄，其中用于涂抹火腿的酱料昨天（23日）下午2点左右就已卖完。
 
@@ -579,36 +745,6 @@ Prakash Mathivanan后来因多项罪行被判坐牢。
 糕点业者同样接到不少临时订单。糕点店Dona Manis今年提早开放圣诞糕点预购，需求比去年增加约5%。 糕点店老板沈斐琳透露，店家在售出超过1000个姜饼人后，原本计划停止制作。不过，上星期四（17日）又陆续接到个人和企业顾客的询问，要订购约600个姜饼人。 为了满足顾客的需求，店家最终决定额外制作800个姜饼人，除了应付临时订单，也让上门的顾客有货可买。 沈斐琳说，店家今年除了增聘兼职员工，也延长现有员工的工作时间，并灵活调配人手。 “我们主要还是依靠现有的人手，延长工作时间。员工也必须身兼数职，平时负责前台工作的员工，现在也得学习如何到厨房帮忙，以完成订单。” 店家今年也接到不少网上订单，部分送货工作由店家自行负责，就连沈斐琳也亲自参与送货。 对于消费习惯，沈斐琳指出，部分企业顾客今年倾向购买较小份的糕点，不过个人顾客的消费习惯没有明显改变。 随着圣诞销售档期接近尾声，店家也将着手制作农历新年糕点，为下一波节庆需求做准备。
 
 標籤：christmas、圣诞节、圣诞夜、圣诞食品、Christmas food、turkey、火腿、pastry
-
-
----
-### 洛曼：佐哈利违党意留任部长 已自动丧失党籍
-
-*2026-12-24 23:00｜8world*
-
-马来西亚国民阵线最大成员党巫统的最高理事洛曼声称，党副主席佐哈利违反党意，宣布留任部长，因此已自动丧失党籍。洛曼在社交网站Facebook贴文表示，巫统最高理事会在最近的特别会议上，一致赞同党主席阿末扎希的立场，也就是巫统与国阵撤回对首相安华的支持，巫统的所有正副部长将辞去内阁职务。洛曼表示，所有最高理事当时都同意，凡是接受安华政府官职者，一律自动丧失党籍，且无需交由纪律委员会处理。马国国家元首苏丹依布拉欣今早谕令全体巫统正副部长继续留任，以确保国家政务得以继续推进。担任投资、贸易及工业部长的佐哈利随后率先回应，表明会尊重元首指示，继续履行职务，直到本届政府任期届满为止。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_230426.png%3Fitok%3D2-rJdczI&q=75"></div><p align="center"><em>佐哈利。（图：马新社）</em></p>
-
-Lokman: Johari automatically lost party membership by defying UMNO and staying on as Minister
-
-UMNO supreme council member Lokman claimed that vice-president and Minister Johari had automatically lost his party membership by announcing that he would remain in his post.
-
-Lokman said the UMNO supreme council had agreed to withdraw its support for Prime Minister Anwar Ibrahim, and that all Ministers and deputy ministers must resign from the Cabinet.
-
-Malaysia's King instructed UMNO Ministers and deputy ministers this morning to remain in their posts; Johari said he would respect the directive and continue serving until the government's term ends.
-
-马来西亚国民阵线最大成员党巫统的最高理事洛曼声称，，因此已自动丧失党籍。
-
-洛曼在社交网站Facebook贴文表示，巫统最高理事会在最近的特别会议上，一致赞同党主席阿末扎希的立场，也就是巫统与国阵撤回对首相安华的支持，巫统的所有正副部长将辞去内阁职务。
-
-洛曼表示，所有最高理事当时都同意，凡是接受安华政府官职者，一律自动丧失党籍，且无需交由纪律委员会处理。
-
-马国国家元首苏丹依布拉欣今早谕令全体巫统正副部长继续留任，以确保国家政务得以继续推进。
-
-担任投资、贸易及工业部长的佐哈利随后率先回应，表明会尊重元首指示，继续履行职务，直到本届政府任期届满为止。
-
-標籤：马国国阵退出团结政府、UMNO、巫统
 
 
 ---
@@ -1007,130 +1143,6 @@ Malaysia's King instructed UMNO Ministers and deputy ministers this morning to r
 另一方面，蓝志锋指出，伊斯兰党在这场政治风波中相对低调，没有高调表态支持或力挺扎希。 虽然巫统总秘书阿斯拉夫今早（24日）在社媒Facebook发布照片，显示伊党主席哈迪阿旺到访扎希位于雪兰莪加影的住家，但他认为，哈迪的言论并没有展现政治盟友之间应有的支持姿态。 他形容，这次会面看起来更像是探访一名遭遇政治挫折的朋友，而非明确表达政治立场。 阿斯拉夫在贴文中指出，两党领袖已决定不再翻旧账或陷入过去无休止的争论，转而推动马来人及伊斯兰事业。 蓝志锋认为，伊党与巫统之间的接触，主要围绕马来人团结及伊斯兰事务，而伊党在这起风波所持的态度，显示该党不要介入巫统与希盟之间的政治纠纷。
 
 標籤：马国国阵退出团结政府、阿末扎希、巫统、安华、马国国家元首苏丹依布拉欣
-
-
----
-### 荷兰法院下令禁售Meta智能眼镜 理由：偷拍风险不可接受
-
-*2026-12-24 23:30｜8world*
-
-摘要：荷兰法院24日临时裁定Meta智能眼镜威胁隐私，须立即停止在荷兰销售。
-
-法院认为产品外观隐蔽、拍摄指示灯提醒不足，可能助长他人不知情下被拍摄。
-
-Meta将上诉；若明年1月18日起不遵守裁决，将面对每日10万欧元罚款。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_233022.png%3Fitok%3Dx1gjc254&q=75"></div><p align="center"><em>Meta生产的智能眼镜。（图：路透社）</em></p>
-
-荷兰法院裁定美国科技巨头Meta生产的智能眼镜对隐私构成不可接受的威胁，必须立即停止在荷兰销售这款产品。Meta表示会提出上诉。
-
-路透社报道，荷兰阿姆斯特丹地方法院今天（24日）作出这项临时裁决，理由是这类设备让大规模偷拍成为可能，对个人隐私构成不可接受的威胁。
-
-根据法院的裁决摘要，Meta智能眼镜的外观设计较为隐蔽，而且拍摄指示灯未能发挥有效的提醒作用，使得佩戴者更容易在他人不知情的情况下进行拍摄。
-
-尽管这项临时禁令仅适用于荷兰，但它已成为迄今全球针对配备摄像头的智能眼镜最严厉的限制措施之一，也可能促使欧洲进一步加强对Meta及其竞争对手的隐私监管。
-
-自明年1月18日起，如果Meta未遵守裁决，将面临每天10万欧元的罚款，累计罚款上限为1000万欧元。
-
-同时，法院也驳回了Meta有关产品滥用责任应由用户承担的辩解。Meta表示会提出上诉。
-
-標籤：智能眼镜、Smart Glasses、Meta
-
-
----
-### 伊朗公开多地无人机生产画面
-
-*2026-12-24 22:25｜8world*
-
-伊朗国家电视台展示多个生产各类无人机的车间。法新社报道，伊朗国家电视台今天（24日）播放全国各地车间画面，可见工作人员正在制造“第一人称视角”（FPV）无人机。这类无人机由操作员通过实时摄像头画面进行远程操控。报道称，这些FPV无人机具备隐身性能，能够规避探测，最高时速可达300公里。伊朗陆军司令贾汉沙希在电视报道中说：“伊朗陆军目前正在生产各类微型无人机和FPV无人机，包括侦察型、作战型，以及自杀式（神风特攻型）无人机。”他还表示，FPV无人机能发挥重要作用，实施精确打击、确保目标彻底摧毁，并降低作战成本。
-
-摘要：伊朗国家电视台24日展示全国多个车间生产各类无人机的画面。
-
-画面显示工作人员制造FPV无人机，伊朗陆军称包括侦察型、作战型和自杀式无人机。
-
-报道指FPV无人机具隐身性能、可规避探测，最高时速达300公里。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_225103.png%3Fitok%3D1ZHueC5I&q=75"></div><p align="center"><em>导弹与无人机展览。（图：法新社）</em></p>
-
-伊朗国家电视台展示多个生产各类无人机的车间。
-
-法新社报道，伊朗国家电视台今天（24日）播放全国各地车间画面，可见工作人员正在制造“第一人称视角”（FPV）无人机。
-
-这类无人机由操作员通过实时摄像头画面进行远程操控。
-
-报道称，这些FPV无人机具备隐身性能，能够规避探测，最高时速可达300公里。
-
-伊朗陆军司令贾汉沙希在电视报道中说：“伊朗陆军目前正在生产各类微型无人机和FPV无人机，包括侦察型、作战型，以及自杀式（神风特攻型）无人机。”
-
-他还表示，FPV无人机能发挥重要作用，实施精确打击、确保目标彻底摧毁，并降低作战成本。
-
-標籤：无人机、drone、远程操控
-
-
----
-### 【一文看懂】网络攻击威胁日益加剧 现金会否“王者归来”？
-
-*2026-12-24 22:37｜8world*
-
-摘要：欧洲央行再呼吁民众在家中保留现金，以防支付系统因网络攻击、停电或通讯故障中断。
-
-欧盟危机策略建议家庭能在无外援下维持72小时；奥地利、荷兰和芬兰建议每人备70至100欧元现金。
-
-欧洲央行称今年银行通报的网络攻击事件倍增；法国金融监管机构警告AI发展加剧金融网络风险。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F21%2Fistock-121306620.jpg%3Fitok%3D4IBe1Yuu&q=75"></div><p align="center"><em>欧元。（图：iStock）</em></p>
-
-随着银行卡、手机支付及加密货币日益普及，现金的使用率多年来持续下降。不过，破坏性极强的网络攻击所带来的威胁，能否扭转这一趋势？
-
-法新社报道，就连积极推动数码欧元的欧洲中央银行，近期也再次呼吁民众在家中保留一些现金，以备不时之需。
-
-欧洲央行去年发表题为《保持冷静，备妥现金》（Keep calm and carry cash）的报告，建议欧盟民众在家中存放现金，以防银行卡支付系统出现故障。
-
-欧洲央行监管委员会成员图奥米宁（Anneli Tuominen）周一（21日）接受德国财经日报《商报》（Handelsblatt）访问时指出，网络攻击可能导致银行电脑系统瘫痪，这也是民众有必要保留现金的另一个原因。
-
-一旦通讯或电力基础设施发生故障，导致支付网络无法正常运作，现金就显得尤为重要。
-
-近年来，欧洲多个地区曾发生类似情况，包括2024年12月热带气旋奇多（Chido）重创法国海外属地马约特岛，以及去年西班牙和葡萄牙发生大规模停电事故。
-
-欧洲央行指出，去年4月28日伊比利亚半岛发生的大规模停电事故，凸显了数码基础设施瘫痪时，实体现金（physical cash）所发挥的重要作用。
-
-图奥米宁表示，即使银行遭到网络攻击，民众也无需担心存款会凭空消失，但必须做好应对服务延误及中断的准备。
-
-因此，民众应保留一些现金，以便在紧急情况下购买几天的生活必需品。
-
-法国巴黎造币厂负责人施瓦茨（Marc Schwartz）则以摩天大楼比喻现金的重要性。
-
-他说，有电时，搭乘电梯上下楼十分方便，但一旦停电，楼梯就变得至关重要。
-
-根据欧盟委员会制定的危机应对策略，欧洲家庭应做好准备，在危机发生后的72小时内，即使没有外界援助，也能维持基本生活。
-
-欧盟委员会也建议民众准备装有生活必需品的应急包，以便能随时携带撤离，并备有一些现金。
-
-根据欧洲央行，奥地利、荷兰和芬兰当局建议，每个家庭成员应保留约70至100欧元（约97至139新元）的现金，或足以应付三天基本生活开销的金额。
-
-英国首相伯纳姆（Andy Burnham）近期也在电台节目中表示，他认为英国民众应该在手边保留几十甚至几百英镑现金。
-
-不过，欧洲各国使用现金的情况存在明显差异。欧洲央行上个月公布的数据显示，荷兰只有18%的交易使用现金，斯洛文尼亚的比率则高达58%。
-
-图奥米宁透露，今年银行向欧洲央行通报的网络攻击事件数量增加了一倍，下半年的增幅尤其显著。
-
-葡萄牙最大银行Caixa Geral de Depositos（CGD）周二（22日）也证实遭到网络攻击，导致银行网站及手机应用程序的运作受到影响。
-
-由法国经济部和法国央行共同组成的法国金融稳定高级委员会也警告，随着人工智能技术不断发展，网络威胁对金融体系构成的风险日益严峻。
-
-標籤：网络攻击、电子付款、现金
 
 
 ---
@@ -1847,39 +1859,3 @@ SpaceX指出，这些活动很大一部分涉及从零售商店购买的商用�
 交易员说，晶片类股上扬带动股市走高，其中，晶片巨头英伟达的股价上扬4.4%。不过，最新的通货膨胀数据进一步强化了市场对联邦储备局明年将进一步收紧货币政策的预期，导致股市走势反复。
 
 標籤：全球股市、华尔街股市、stock market、America wall street stock
-
-
----
-### 标普下调英伟达信用评级 股价收跌4.6%
-
-*2026-12-23 07:35｜8world*
-
-国际信评机构标普全球（S&P Global）下调晶片巨头英伟达的信用评级。标普全球表示，英伟达首席执行官黄仁勋的婚外情丑闻暴露了公司的治理缺失。这起风波也让外界重新关注英伟达先进晶片被走私到中国的问题，并引发对公司高层监督、管理层问责及风险管理方面存在不足的质疑。机构因此将英伟达的长期发行人信用评级从“AA”下调到“AA-”，评级展望为负面。机构指出，负面展望反映了近期的事态发展，如果后续的评估、调查结果或相关揭露的资讯，显示英伟达的声誉及业务前景已受到重大损害，公司便可能面临进一步降级的风险。标普全球是首家下调英伟达信用评级的主要评级机构。机构上个月底曾以英伟达管理层存在“弱点”为由，将公司列入负面信用观察名单。消息公布后，之前已受晶片出口管制法案打击的英伟达股价一度大幅下挫，随后收复部分失地，闭市时下跌4.6%。
-
-摘要：标普全球下调英伟达长期发行人信用评级，从“AA”降至“AA-”，展望为负面。
-
-标普指黄仁勋婚外情丑闻暴露治理缺失，并重新引发外界关注英伟达先进晶片被走私到中国的问题。
-
-标普称若后续调查显示声誉和业务前景受重大损害，英伟达可能再遭降级；消息后股价收跌4.6%。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F0712nvidia.jpg%3Fitok%3DWeMg-_KU&q=75"></div>
-
-纽约州检察长将对英伟达展开调查。（图：法新社）
-
-国际信评机构标普全球（S&P Global）下调晶片巨头英伟达的信用评级。
-
-标普全球表示，英伟达首席执行官黄仁勋的婚外情丑闻暴露了公司的治理缺失。这起风波也让外界重新关注英伟达先进晶片被走私到中国的问题，并引发对公司高层监督、管理层问责及风险管理方面存在不足的质疑。
-
-机构因此将英伟达的长期发行人信用评级从“AA”下调到“AA-”，评级展望为负面。
-
-机构指出，负面展望反映了近期的事态发展，如果后续的评估、调查结果或相关揭露的资讯，显示英伟达的声誉及业务前景已受到重大损害，公司便可能面临进一步降级的风险。
-
-标普全球是首家下调英伟达信用评级的主要评级机构。机构上个月底曾以英伟达管理层存在“弱点”为由，将公司列入负面信用观察名单。
-
-消息公布后，之前已受晶片出口管制法案打击的英伟达股价一度大幅下挫，随后收复部分失地，闭市时下跌4.6%。
-
-標籤：黄仁勋、Jensen Huang、英伟达、NVIDIA、S&P Global、标普全球、信用评级

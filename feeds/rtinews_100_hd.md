@@ -1,8 +1,36 @@
+### 川普將簽晶片出口管制法案、北京揚言反制 美中貿易恐掀波瀾
+
+*2026-12-25 06:28｜鄭景懋*
+
+[Rti央廣新聞] 美國總統川普（Donald Trump）24日表態將簽署法案，以加強限制中國取得美國的先進人工智慧（AI）晶片，...
+
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/12186c09-83ea-4880-963e-9312c63a8616.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國總統川普24日表態將簽署法案，以加強限制中國取得美國的先進AI晶片，引來北京警告將採取反制措施。示意圖。</em></p>
+
+美國總統川普（Donald Trump）24日表態將簽署法案，以加強限制中國取得美國的先進人工智慧（AI）晶片，引來北京警告將採取反制措施。全球兩大經濟體的貿易緊張情勢恐再度升溫。
+
+路透社報導，川普接受美國國家廣播公司新聞網（NBC News）電話訪問時表示：「我認為這項法案可能引發許多問題，但我會簽署。」
+
+在AI晶片龍頭輝達（Nvidia）與中國的往來爆發醜聞後，美國國會通過這項法案，擬進一步強化美國對先進晶片與晶片製造設備的出口管制。
+
+中國駐美大使館在聲明中表示，中方再次敦促美方停止將經貿和科技問題政治化、武器化，並停止立法進程，否則中方將堅決反制。
+
+美方這項法案也可能導致美國與盟邦日本、荷蘭的關係緊繃，兩國均有主要晶片製造設備供應商。
+
+法案還可能衝擊超微（Advanced Micro Devices）、博通（Broadcom）及艾司摩爾（ASML）等公司的銷售。
+
+近幾個月來，隨著這項晶片管制法案及其各項內容在華府累積更多支持，主要晶片設備製造商的股價已下跌。
+
+標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
+
+
+---
 ### 川普接受NBC訪問　稱數週內決定是否對古巴動武
 
 *2026-12-25 05:49｜吳寧康*
 
 [Rti央廣新聞] 美國總統川普（Donald Trump）24日表示，他將在「未來幾週內」決定是否對古巴採取軍事行動。這番說法顯...
+
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/6821fc7a-1672-443a-a791-dd0c6d6efd7e.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國總統川普24日表示，他將在「未來幾週內」決定是否對古巴採取軍事行動。(檔案照)</em></p>
 
 美國總統川普（Donald Trump）24日表示，他將在「未來幾週內」決定是否對古巴採取軍事行動。這番說法顯示，川普預期不會在年底前對古巴發動軍事干預。
 
@@ -30,9 +58,11 @@
 
 [Rti央廣新聞] 全球股市24日在耶誕夜的清淡交易中走揚，華爾街股市因應假期而縮短交易時間，終場多半收高。儘管美國與...
 
-全球股市24日在耶誕夜的清淡交易中走揚，華爾街股市因應假期而縮短交易時間，終場多半收高。儘管美國與中國在晶片出口問題的緊張情勢仍未緩解，雙方延長貿易休兵仍提振市場。道瓊工業指數上漲432.69點或0.86%，收報50539.15點。標普500指數揚升52.49點或0.71%，收在7430.93點。那斯達克綜合指數上漲158.19點或0.63%，收25187.15點。費城半導體指數下跌88.01點或0.90%，收9743.25點。
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/36a90c8d-d488-4b4b-9d00-78ade4302f64.jpg?w=1200&ssl=1&quality=75"></div>
 
-美國總統川普24日告訴國家廣播公司新聞網（NBC News），他將批准加強管制中國取得美國的敏感晶片技術，並將一項全面改革美國出口管制的法案簽署成法。 這項針對人工智慧（AI）晶片與晶片製造設備的美國新出口限制一旦簽署生效，預料將加劇華府與北京之間的緊張關係。北京已揚言報復。 這項法案也將影響美國盟邦，包括...
+美中延長貿易休兵提振市場，美股耶誕夜多收高。圖為紐約證交所交易員。
+
+全球股市24日在耶誕夜的清淡交易中走揚，華爾街股市因應假期而縮短交易時間，終場多半收高。儘管美國與中國在晶片出口問題的緊張情勢仍未緩解，雙方延長貿易休兵仍提振市場。道瓊工業指數上漲432.69點或0.86%，收報50539.15點。標普500指數揚升52.49點或0.71%，收在7430.93點。那斯達克綜合指數上漲158.19點或0.63%，收25187.15點。費城半導體指數下跌88.01點或0.90%，收9743.25點。
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -46,21 +76,11 @@
 
 2026-12-25 05:45(12-25 05:45更新)
 
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/7128bcd6-0753-4a46-bf83-a941b38225ae.jpg?w=1200&ssl=1&quality=75"></div>
+
+國際油價24日終場大致持平，但全年漲幅仍可能達到至少40%。(圖：Pixabay)
+
 美國總統川普（Donald Trump）排除立即對伊朗採取軍事行動，緩解市場對中東原油供應進一步中斷的疑慮，國際油價24日終場大致持平，但全年漲幅仍可能達到至少40%。路透社報導，布倫特原油期貨上漲15美分或0.17%，收在每桶90.80美元。美國西德州中級原油期貨下跌36美分或0.44%，收在每桶80.93美元。兩大基準原油期貨23日均下跌逾3%。
-
-標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
-
-
----
-### Meta智慧眼鏡易用於偷拍　荷蘭法院禁售
-
-*2026-12-25 05:43｜吳寧康*
-
-[Rti央廣新聞] 荷蘭法院24日禁止在荷蘭境內販售Meta智慧眼鏡，理由是這類裝置太容易讓使用者在他人不知情的情況下進行...
-
-荷蘭法院24日禁止在荷蘭境內販售Meta智慧眼鏡，理由是這類裝置太容易讓使用者在他人不知情的情況下進行拍攝。 法新社報導，若Meta未遵守禁令，自明年1月18日起將面臨每日10萬歐元（約新台幣353.27萬元）的罰款，最高可罰1000萬歐元。 智慧眼鏡可用來拍照、錄影，也能讓配戴者聽音樂、打電話、翻譯文字，或與人工智慧（AI）助理互動。但多個國家日益擔憂這類科技裝置可能被濫用。 荷蘭當地團體主張這類裝置違反「歐盟通用資料保護規則」（GDPR），並提起訴訟。 位於阿姆斯特丹的法院在判決中表示：「有充分理由相信，這類眼鏡也會被用來在第三人不知情的情況下拍攝他們，可能導致他們的隱私遭到非法、系統性且大規模的侵害。」
-
-法院指出，儘管眼鏡正面的小燈在錄影時會閃爍，但裝置「設計不引人注意」及「指示燈效果有限」，讓使用者更容易在他人未察覺的情況下拍攝。 法院援引報導指出，已有數百名女性在不知情的情況下遭到拍攝，相關影片隨後還被分享到社群媒體上。 這類裝置也在歐洲其他國家引發反彈。德國消費者保護協會日前表示，基於AI智慧眼鏡所涉及的資料隱私疑慮，將對Meta及製造商雷朋（Ray-Ban）採取法律行動。
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -2042,11 +2062,29 @@ TrendForce預期，2027年及2028年AI伺服器出貨仍將成長，但受高基
 
 
 ---
+### Meta智慧眼鏡易用於偷拍　荷蘭法院禁售
+
+*2026-12-25 05:43｜吳寧康*
+
+[Rti央廣新聞] 荷蘭法院24日禁止在荷蘭境內販售Meta智慧眼鏡，理由是這類裝置太容易讓使用者在他人不知情的情況下進行...
+
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/8077ce2a-346b-463b-9f9f-ffb1957c5bd3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>M荷蘭法院24日禁止在荷蘭境內販售Meta智慧眼鏡。 (示意圖)</em></p>
+
+荷蘭法院24日禁止在荷蘭境內販售Meta智慧眼鏡，理由是這類裝置太容易讓使用者在他人不知情的情況下進行拍攝。 法新社報導，若Meta未遵守禁令，自明年1月18日起將面臨每日10萬歐元（約新台幣353.27萬元）的罰款，最高可罰1000萬歐元。 智慧眼鏡可用來拍照、錄影，也能讓配戴者聽音樂、打電話、翻譯文字，或與人工智慧（AI）助理互動。但多個國家日益擔憂這類科技裝置可能被濫用。 荷蘭當地團體主張這類裝置違反「歐盟通用資料保護規則」（GDPR），並提起訴訟。 位於阿姆斯特丹的法院在判決中表示：「有充分理由相信，這類眼鏡也會被用來在第三人不知情的情況下拍攝他們，可能導致他們的隱私遭到非法、系統性且大規模的侵害。」
+
+法院指出，儘管眼鏡正面的小燈在錄影時會閃爍，但裝置「設計不引人注意」及「指示燈效果有限」，讓使用者更容易在他人未察覺的情況下拍攝。 法院援引報導指出，已有數百名女性在不知情的情況下遭到拍攝，相關影片隨後還被分享到社群媒體上。 這類裝置也在歐洲其他國家引發反彈。德國消費者保護協會日前表示，基於AI智慧眼鏡所涉及的資料隱私疑慮，將對Meta及製造商雷朋（Ray-Ban）採取法律行動。
+
+標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
+
+
+---
 ### 川普：很快會簽署晶片出口管制法案
 
 *2026-12-25 05:41｜吳寧康*
 
 [Rti央廣新聞] 美國總統川普24日告訴國家廣播公司新聞網（NBC News），他將批准加強管制中國取得美國的敏感晶片技術，...
+
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/ff1df1ff-8ef1-41e0-9e58-bc160f01f78f.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美國總統川普表示，將一項全面改革美國出口管制的法案簽署生效。</em></p>
 
 美國總統川普24日告訴國家廣播公司新聞網（NBC News），他將批准加強管制中國取得美國的敏感晶片技術，並將一項全面改革美國出口管制的法案簽署成法。 這項針對人工智慧（AI）晶片與晶片製造設備的美國新出口限制一旦簽署生效，預料將加劇華府與北京之間的緊張關係。北京已揚言報復。 這項法案也將影響美國盟邦，包括主要晶片製造設備供應商所在的荷蘭與日本。 路透社23日報導，中國政府正在考慮，若這項法案成為法律，將對稀土出口實施廣泛的新限制，包括可能全面禁止出口。 川普（Donald Trump）24日接受NBC News電話訪問時說：「我認為這項法案可能引發許多問題，但我會簽署。」
 
@@ -2061,6 +2099,8 @@ TrendForce預期，2027年及2028年AI伺服器出貨仍將成長，但受高基
 *2026-12-25 05:39｜吳寧康*
 
 [Rti央廣新聞] 烏克蘭與俄羅斯展開3次假期停火中的首次停火，24日未傳出重大攻勢或襲擊，但雙方互控違規。烏克蘭當...
+
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/32fb5852-9afb-4273-8fcb-5b69d72e8d94.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>烏克蘭與俄羅斯展開3次假期停火中的首次停火，24日未傳出重大攻勢或襲擊，但雙方互控違規。(max pixel 圖庫)</em></p>
 
 烏克蘭與俄羅斯展開3次假期停火中的首次停火，24日未傳出重大攻勢或襲擊，但雙方互控違規。烏克蘭當局通報俄軍發動砲擊、輕兵器射擊及無人機攻擊。 英國廣播公司（BBC）報導，俄烏首輪48小時臨時停火已於23日晚間11時（台灣時間24日清晨5時）生效，預計持續至25日晚間，此外，雙方也同意在新年及明年1月6、7日東正教耶誕節期間各停火48小時。 路透社報導，烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）表示，多數戰場仍維持「平靜」，但俄軍在前線發動的攻擊造成數名平民死亡。他並未進一步說明傷亡細節。 澤倫斯基說，俄方的違規行動包括砲擊以及用第一人稱視角（FPV）無人機發動攻擊，但俄軍並未發射飛彈、發動轟炸或大規模無人機攻擊。 俄羅斯國際傳真社（Interfax）報導，俄國國防部表示，俄軍「嚴格遵守」停火協議，但記錄到烏方346起違規事件。俄方並未說明事件內容。 烏克蘭參謀總部未直接回應上述說法，但表示記錄到俄方逾100起違規事件，並稱烏軍正在確保自身陣地的安全。 烏克蘭開源地圖團隊DeepState經常透過烏軍前線通報等資訊來監測戰況。DeepState表示，俄羅斯「系統性地」違規，攻擊軍事及平民目標；違規事件以南部最多，但東部也出現襲擊及試圖發動攻勢的情況。 烏克蘭東部城市克拉莫托斯克（Kramatorsk）的市長24日表示，俄軍新一波襲擊導致全市天然氣供應中斷，讓原已停電、停水的情況雪上加霜。 路透社無法獨立查證上述通報。
 
@@ -2114,7 +2154,7 @@ Synapxe表示，在12月22日進行資安威脅檢查時，發現8至9月間共�
 
 [Rti央廣新聞] 烏克蘭政府機構表示，在與俄羅斯的交換行動中接收251具推定為軍人的遺體，並移交22具給俄方。這是交戰...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F053aa987-4529-4183-a464-a4ebfd855ef9.jpg&q=75"></div><p align="center"><em>烏克蘭政府機構表示，在與俄羅斯的交換行動中接收251具推定為軍人的遺體，並移交22具給俄方。(AFP)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/053aa987-4529-4183-a464-a4ebfd855ef9.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>烏克蘭政府機構表示，在與俄羅斯的交換行動中接收251具推定為軍人的遺體，並移交22具給俄方。(AFP)</em></p>
 
 烏克蘭政府機構表示，在與俄羅斯的交換行動中接收251具推定為軍人的遺體，並移交22具給俄方。這是交戰雙方少數維持合作的領域，俄烏已展開為期2天耶誕停火。 法新社報導，俄羅斯戰地記者寇茨（Alexander Kots）在通訊軟體Telegram發文說，莫斯科在這次交換行動接收22具俄軍遺體。 俄羅斯2022年2月全面入侵烏克蘭以來，雙方已交換數以千計戰俘和陣亡軍人遺體。 俄烏首輪48小時臨時停火於當地時間23日晚間11時（台灣時間24日清晨5時）生效，預計持續至25日晚間。 烏克蘭「戰俘待遇協調總部」（Coordination Headquarters for the Treatment of Prisoners of War）表示：「今天（24日）進行遺體歸還作業後，251名陣亡軍人遺體已運返烏克蘭。根據俄方說法，他們皆為烏克蘭現役軍人。」 該部門補充說：「執法單位調查人員將會同專業鑑定機構代表，採取一切必要措施確認這批遺體的身分。」
 
@@ -2128,7 +2168,7 @@ Synapxe表示，在12月22日進行資安威脅檢查時，發現8至9月間共�
 
 [Rti央廣新聞] 聯合國人權事務主管今天（24日）表示，美國政府宣布在美居住但未取得永久居留權的索馬利亞難民須在2月...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F0a40d3b0-2b17-412a-bcc1-cda352e3e547.jpg&q=75"></div><p align="center"><em>聯合國人權事務高級專員圖克(Volker Turk)(圖)認為，美國若遣返索馬利亞難民，恐違反「不遣返原則」。資料照片</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/0a40d3b0-2b17-412a-bcc1-cda352e3e547.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>聯合國人權事務高級專員圖克(Volker Turk)(圖)認為，美國若遣返索馬利亞難民，恐違反「不遣返原則」。資料照片</em></p>
 
 聯合國人權事務主管今天（24日）表示，美國政府宣布在美居住但 未取得永久居留權的索馬利亞難民須在2月15日前離境，否則將被遣返，這令他感到震驚。
 
@@ -2164,7 +2204,7 @@ Synapxe表示，在12月22日進行資安威脅檢查時，發現8至9月間共�
 
 [Rti央廣新聞] 荷蘭法院今天（24日）下令美國科技巨擘Meta立即停止在荷蘭銷售智慧眼鏡，並裁定該裝置助長大範圍偷拍，...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F9315fb80-62d7-42dc-a65e-ca8768254f95.jpg&q=75"></div><p align="center"><em>荷蘭法院今天（24日）下令美國科技巨擘Meta立即停止在荷蘭銷售智慧眼鏡，並裁定該裝置助長大範圍偷拍，對隱私構成無法接受的威脅。示意圖。(AFP)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/9315fb80-62d7-42dc-a65e-ca8768254f95.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>荷蘭法院今天（24日）下令美國科技巨擘Meta立即停止在荷蘭銷售智慧眼鏡，並裁定該裝置助長大範圍偷拍，對隱私構成無法接受的威脅。示意圖。(AFP)</em></p>
 
 荷蘭法院今天（24日）下令美國科技巨擘Meta立即停止在荷蘭銷售智慧眼鏡，並裁定該裝置助長大範圍偷拍，對隱私構成無法接受的威脅。
 
@@ -2190,7 +2230,7 @@ Synapxe表示，在12月22日進行資安威脅檢查時，發現8至9月間共�
 
 2026-12-24 19:43(12-24 19:47更新)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F69b97428-1bb1-4be4-b0ea-11030e642f19.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/69b97428-1bb1-4be4-b0ea-11030e642f19.jpg?w=1200&ssl=1&quality=75"></div>
 
 克里姆林宮發言人培斯科夫(Dmitry Peskov)表示，並未討論延長停火一事。資料照片(圖:克宮)
 
@@ -2220,7 +2260,7 @@ Synapxe表示，在12月22日進行資安威脅檢查時，發現8至9月間共�
 
 2026-12-24 19:14(12-24 19:16更新)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fdb3a8af2-2d84-4d6b-b2db-88affdcc446c.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/db3a8af2-2d84-4d6b-b2db-88affdcc446c.jpg?w=1200&ssl=1&quality=75"></div>
 
 韓國文化體育觀光部今天(24日)公布資料顯示，今年前11個月累計訪韓的外國遊客超過2100萬人次，其中台灣遊客有224萬人次，僅次於中國與日本。圖為韓國首爾景福宮光化門。(AFP)
 
@@ -2242,7 +2282,7 @@ Synapxe表示，在12月22日進行資安威脅檢查時，發現8至9月間共�
 
 [Rti央廣新聞] 馬來西亞執政聯盟的前盟友巫統（UMNO）今天（24日）拒絕馬來西亞國王要求其內閣成員留任的呼籲。分析師...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Ff4e61421-5b54-4cb1-ae0b-4be4834926c7.jpg&q=75"></div><p align="center"><em>馬來西亞執政聯盟的前盟友巫統（UMNO）今天（24日）拒絕馬來西亞國王要求其內閣成員留任的呼籲。(示意圖/Unsplash)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/f4e61421-5b54-4cb1-ae0b-4be4834926c7.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>馬來西亞執政聯盟的前盟友巫統（UMNO）今天（24日）拒絕馬來西亞國王要求其內閣成員留任的呼籲。(示意圖/Unsplash)</em></p>
 
 馬來西亞執政聯盟的前盟友巫統（UMNO）今天（24日）拒絕馬來西亞國王要求其內閣成員留任的呼籲。分析師警告，首相安華（Anwar Ibrahim）面臨的風險正在升高。
 
@@ -2282,7 +2322,7 @@ Synapxe表示，在12月22日進行資安威脅檢查時，發現8至9月間共�
 
 [Rti央廣新聞] 日本政府近期將訂定未來5年官方與民間在17項戰略領域投資總額約160兆日圓(約新台幣32兆元)的目標，並打...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fd20cc952-76e5-4d45-a206-7a253f01b291.jpg&q=75"></div><p align="center"><em>日本政府近期將訂定未來5年官方與民間在17項戰略領域投資總額約160兆日圓(約新台幣32兆元)的目標，以推動AI等17個領域的執行計畫。(AI生成)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/d20cc952-76e5-4d45-a206-7a253f01b291.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本政府近期將訂定未來5年官方與民間在17項戰略領域投資總額約160兆日圓(約新台幣32兆元)的目標，以推動AI等17個領域的執行計畫。(AI生成)</em></p>
 
 日本政府近期將訂定未來5年官方與民間在17項戰略領域投資總額約160兆日圓(約新台幣32兆元)的目標，並打算在下月向國會提交13項相關法案，以推動AI等17個領域的執行計畫。 「日本經濟新聞」報導，日本政府今天(24日)在首相官邸召開「日本成長戰略會議」，主席為首相高市早苗。 日本政府將2027年至2031年度定位為「集中投資期間」，力拚在2040年度前，達成官方與民間投資超過370兆日圓(約新台幣74兆元)的目標。 日本政府將取消先進技術相關管制，以及建立新的支援制度，打造有利於企業投資成長的環境。 日本政府計劃訂定「防衛產業強化法」，以成立新的獨立行政法人「防衛產業基礎整備機構」，推動擴大轉移防衛裝備以及強化日本國內的生產基礎。 另外，日本政府也打算立法支援在國內製造因應傳染病的相關產品。 推動上述領域的法案分別為「防衛產業強化法」、「傳染病危機因應醫藥品支援制度化法」，這2項法案為新法案，其餘11項法案均為修正法案。 針對專門應用於特定領域或產業的「垂直型AI」(Vertical AI)，日本政府將修訂AI推動法，以要求提供高效能AI的業者負起防止不良影響的義務；在內容產業方面，日本政府將修訂內容產業促進法，以成立支援動畫、遊戲等作品拓展海外市場的新法人。 此外，日本政府則會提出8項跨領域課題的配套措施，其中包含成長戰略內訂定的新創振興、金融等。 日本政府也將修訂貸款業法，放寬對業者放款的限制，以促進海外金融機構與基金進入日本市場。 高市政府欲向國會提交的13項法案，也包含中小企業信用保險法修正法案。這項法案希望擴大由公家機構提供保證人、協助中小企業取得貸款的信用保證制度，並促進企業併購。
 
@@ -2296,7 +2336,7 @@ Synapxe表示，在12月22日進行資安威脅檢查時，發現8至9月間共�
 
 [Rti央廣新聞] 多年來，輝達（Nvidia）執行長黃仁勳一直將中國視為不容失去的重要市場。如今問題是，他所領導的這家人...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F12246c3f-c485-45eb-a5e6-8280cb4dea45.jpg&q=75"></div><p align="center"><em>輝達撤出中國市場的跡象，在晶片出貨方面最為明顯。 (示意圖)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/12246c3f-c485-45eb-a5e6-8280cb4dea45.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>輝達撤出中國市場的跡象，在晶片出貨方面最為明顯。 (示意圖)</em></p>
 
 多年來，輝達（Nvidia）執行長黃仁勳一直將中國視為不容失去的重要市場。如今問題是，他所領導的這家人工智慧（AI）晶片大廠是否還能繼續向這個全球第二大經濟體銷售產品。
 
@@ -2362,7 +2402,7 @@ Synapxe表示，在12月22日進行資安威脅檢查時，發現8至9月間共�
 
 [Rti央廣新聞] 美國聯邦法官23日暫時擋下川普政府的計畫，禁止將超過4400名以難民身分獲准入境的索馬利亞移民列為遣返...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F369e7682-a992-44f2-a2b1-dacb922dd68d.jpg&q=75"></div><p align="center"><em>索馬利亞難民。圖攝2023.03。(AFP)</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/369e7682-a992-44f2-a2b1-dacb922dd68d.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>索馬利亞難民。圖攝2023.03。(AFP)</em></p>
 
 美國聯邦法官23日暫時擋下川普政府的計畫，禁止將超過4400名以難民身分獲准入境的索馬利亞移民列為遣返對象。
 
@@ -2390,7 +2430,7 @@ Synapxe表示，在12月22日進行資安威脅檢查時，發現8至9月間共�
 
 2026-12-24 18:00(12-24 18:07更新)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fdecae696-a487-4635-9da1-7e6bf6dd2690.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/decae696-a487-4635-9da1-7e6bf6dd2690.jpg?w=1200&ssl=1&quality=75"></div>
 
 土耳其不滿被歐盟排除在外，稱有損防務合作。示意圖。(Unsplash圖庫)
 
@@ -2442,7 +2482,7 @@ Synapxe表示，在12月22日進行資安威脅檢查時，發現8至9月間共�
 
 2026-12-24 17:19(12-24 17:24更新)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F6657c8db-fdb3-4dd1-b24a-a57904a647ed.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/6657c8db-fdb3-4dd1-b24a-a57904a647ed.jpg?w=1200&ssl=1&quality=75"></div>
 
 沙烏地阿拉伯國防部長哈立德24日抵達北京進行正式訪問。資料照。
 
@@ -2468,7 +2508,7 @@ Synapxe表示，在12月22日進行資安威脅檢查時，發現8至9月間共�
 
 2026-12-24 17:00(12-24 17:05更新)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fb75a2de7-0e46-471d-bd23-d4314f04345b.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/b75a2de7-0e46-471d-bd23-d4314f04345b.jpg?w=1200&ssl=1&quality=75"></div>
 
 日本職業棒球讀賣巨人隊前總教練阿部慎之助歷經家暴風波後，將回歸巨人隊。(中央社)
 
@@ -2492,7 +2532,7 @@ Synapxe表示，在12月22日進行資安威脅檢查時，發現8至9月間共�
 
 2026-12-24 16:46(12-24 16:50更新)
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F9ec01a1b-1e49-453b-b776-d6c2e7772c78.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/9ec01a1b-1e49-453b-b776-d6c2e7772c78.jpg?w=1200&ssl=1&quality=75"></div>
 
 俄羅斯、烏克蘭48小時耶誕停火協議，烏克蘭總統澤倫斯基(Volodymyr Zelenskyy)盼延長至兩週。
 
@@ -2512,7 +2552,7 @@ Synapxe表示，在12月22日進行資安威脅檢查時，發現8至9月間共�
 
 [Rti央廣新聞] 韓聯社報導，首爾高等法院24日判處統一教領袖韓鶴子28個月有期徒刑，地方法院先前判處她兩年有期徒刑。...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fc29ad8a6-12c6-4221-a725-eee17f7fb592.jpg&q=75"></div><p align="center"><em>韓國統一教領袖韓鶴子因涉政教勾結，二審遭判刑28個月。</em></p>
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/c29ad8a6-12c6-4221-a725-eee17f7fb592.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韓國統一教領袖韓鶴子因涉政教勾結，二審遭判刑28個月。</em></p>
 
 韓聯社報導，首爾高等法院24日判處統一教領袖韓鶴子28個月有期徒刑，地方法院先前判處她兩年有期徒刑。韓鶴子被指控試圖對前總統尹錫悅政府施加影響力。
 
@@ -2529,37 +2569,5 @@ Synapxe表示，在12月22日進行資安威脅檢查時，發現8至9月間共�
 韓鶴子提出上訴，否認不當行為，稱自己對政治毫無興趣，且前教會高層的行徑是出於個人野心；檢方亦提起上訴，並於11月要求判處韓鶴子13年有期徒刑。
 
 韓鶴子的信徒稱她為「真母」，在丈夫文鮮明2012年去世後接掌該教會，文鮮明於1954年創立統一教。
-
-標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
-
-
----
-### 日本艦隊與海自將縮編 擬「大膽」運用無人機
-
-*2026-12-24 16:13｜許嘉芫*
-
-[Rti央廣新聞] 日本政府計劃未來10年把海上自衛隊的規模縮減約15%，並把部分防衛預算用於海空無人載具。日本防衛省...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F602557ad-897e-492b-8dfa-e0fc4c461588.jpg&q=75"></div><p align="center"><em>日本海上自衛隊目前有54艘現役艦艇，依新規劃，未來10年將縮減至46艘。圖為金剛級護衛艦(DDG-173)。(圖:維基百科)</em></p>
-
-日本政府計劃未來10年把海上自衛隊的規模縮減約15%，並把部分防衛預算用於海空無人載具。日本防衛省今天（24日）就此解釋，人力短缺迫使艦隊縮編之際，必須愈來愈仰賴無人機因應。
-
-路透社報導，日本上週所公布的全面性新版戰略文件，計劃未來10年縮減海上自衛隊規模約15%，並把部分國防預算（防衛費）用在海空無人機。
-
-在部分日本與美國國防官員向路透社表示這項戰略具有風險後，路透社詢問防衛省（相當於國防部）評論。
-
-防衛省透過聲明答覆，「若不大膽地結合無人載具與有人操作的裝備，將難確保有效的嚇阻力與應變能力」。
-
-防衛省也補充，「我們打算大規模導入無人化系統及縮減人力，建立以無人裝備為核心的新防衛態勢」。
-
-日本推動這些計劃之際正逢中國海軍快速發展與擴張，不過日本在無人艦等研發與部署的經驗仍相當有限。
-
-防衛省也告訴路透社，將提前讓部分老舊的軍艦退役，包括村雨型護衛艦、朝霧型護衛艦、阿武隈級巡防艦，同時投入需要較少人力操作的新型護衛艦。
-
-防衛省表示，這些無人系統將補充或取代現有由人員操作的裝備所執行的任務，同時確保人員安全。
-
-日本目前在前線有54艘艦艇，而且正在打造2艘配備神盾防空飛彈系統（Aegis Air Defense Missile System）的驅逐艦。
-
-根據新的規劃，海上自衛隊艦隊規模將在未來10年內縮減至46艘。整體自衛隊人數則預期在2045年減少近40%。
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台

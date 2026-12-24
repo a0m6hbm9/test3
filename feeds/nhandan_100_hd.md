@@ -1434,6 +1434,10 @@ RCEP 经贸合作促进中心主席强调，越南积极参与地区和国际事
 
 *2026-12-24 21:45｜更新：2026-12-24 22:56｜Nhan Dan Online*
 
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD1CVvbLe5KQ9WliJQE_UWbEhuEtuYnuPLhfy1sm0NkwRQ/1-7505.jpg.webp?w=1200&ssl=1&quality=75"></div>
+
+2026年12月24日星期四 21:45
+
 越南政府总理就泰国前总理差瓦立·永猜裕逝世致唁电。
 
 標籤：越南政府总理黎明兴、泰国前总理差瓦立·永猜裕、逝世、致唁电、'越南政府总理黎明兴、致唁电'
