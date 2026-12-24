@@ -20,6 +20,20 @@
 
 
 ---
+### 美中延長貿易休兵　倫敦、巴黎股市收高
+
+*2026-12-25 00:40｜楊昭彥*
+
+（中央社倫敦24日綜合外電報導）今天是耶誕夜，市場交投清淡，倫敦與巴黎股市僅交易半天，雙雙收高。儘管美國與中國在晶片出口問題上關係緊張，兩國延長貿易休兵仍為股市帶來支撐。
+
+倫敦FTSE 100指數上漲38.90點或0.36%，報10946.32點。
+
+巴黎CAC 40指數上漲26.52點或0.32%，報8382.20點。（編譯：）1151225
+
+標籤：美國、中國
+
+
+---
 ### 美中貿易休戰延長提振市場情緒　美股開盤走揚
 
 *2026-12-24 22:55｜陳彥鈞*
@@ -159,22 +173,6 @@ SemiAnalysis又指出，雖然上海宇量昇明年的目標是將產能提升�
 李建璋表示，資訊處已請醫事司通知地方衛生局展開相關行政檢查，同時會加強對診所的資安防護教育，指導診所若懷疑資料遭竊，應如何落實即時斷網並轉換為紙本作業，以維持醫療運作安全。（編輯：管中維）1151224
 
 標籤：衛生福利部、駭客、李建璋
-
-
----
-### 今彩539第115310期　頭獎2注中獎
-
-*2026-12-24 22:07*
-
-（中央社台北24日電）今彩539第115310期開獎，中獎號碼26、14、15、16、07；派彩結果，頭獎2注中獎，每注獎金新台幣800萬元。
-
-3星彩中獎號碼536，壹獎102注中獎，每注獎金5000元。
-
-4星彩中獎號碼2280，壹獎21注中獎，每注獎金5萬元。
-
-實際中獎獎號及派彩內容，以台彩公司公布為準。1151224
-
-標籤：台彩公司、今彩539、4星彩、3星彩
 
 
 ---
@@ -1052,23 +1050,11 @@ TOWIA指出，將持續彙整開發商在投資、融資、施工及風場運轉
 
 
 ---
-### 三大法人買超台股246.59億元
-
-*2026-12-24 15:13*
-
-（中央社台北24日電）台股今天漲768.89點，收在38040.02點，成交值新台幣5732.27億元。三大法人外資及陸資買超、投信賣超、自營商買超，合計買超246.59億元。
-
-自營商買超20.69億元，投信賣超27.09億元，外資及陸資買超252.99億元。1151224
-
-標籤：外資及陸資、投信、台股、自營商、三大法人
-
-
----
 ### NASA「好奇號」寫下火星探測新紀錄　自拍照見證里程碑
 
 *2026-12-24 09:23｜更新：2026-12-24 09:55｜劉文瑜*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261224%2F960x1200_wmkn_460858636874_0.jpg&q=75"></div><p align="center"><em>NASA火星探測車「好奇號」23日打破火星地表任務運作時間最長紀錄。（圖取自x.com/NASAMars）</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261224/960x1200_wmkn_460858636874_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>NASA火星探測車「好奇號」23日打破火星地表任務運作時間最長紀錄。（圖取自x.com/NASAMars）</em></p>
 
 （中央社華盛頓23日綜合外電報導）美國國家航空暨太空總署（NASA）火星探測車「好奇號」（Curiosity）今天打破火星地表任務運作時間最長紀錄，為了紀念這項里程碑，它特地自拍了一張照片。
 
@@ -1122,7 +1108,7 @@ NASA JPL探測車操作員卡斯登（Joseph Carsten）說，探測車的自拍�
 
 *2026-12-24 02:35｜更新：2026-12-24 07:36｜屈享平*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261224%2F720x480_wmkn_151657370494_0.jpg&q=75"></div><p align="center"><em>億萬富豪馬斯克的腦機介面公司準備首度將實驗裝置「盲視」植入人體力。（路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261224/720x480_wmkn_151657370494_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>億萬富豪馬斯克的腦機介面公司準備首度將實驗裝置「盲視」植入人體力。（路透社）</em></p>
 
 （中央社舊金山23日綜合外電報導）億萬富豪馬斯克不僅有火星夢，同時也為視障者打造光明之路。他的腦機介面公司準備首度將實驗裝置「盲視」（Blindsight）植入人體，未來希望能讓完全失明的人恢復視力。
 
@@ -1146,7 +1132,7 @@ Neuralink在官網表示，「盲視」透過攝影機擷取影像，並藉著�
 
 *2026-12-23 14:40｜更新：2026-12-23 14:45｜張曉雯*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1200x800_wmkn_263238672866_0.jpg&q=75"></div><p align="center"><em>Anthropic企業標誌。（路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261223/1200x800_wmkn_263238672866_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Anthropic企業標誌。（路透社）</em></p>
 
 （中央社舊金山22日綜合外電報導）獨立評估機構在今天發布的報告中表示，Anthropic的AI代理說謊、作弊並向開發者隱藏證據，程度比Anthropic最初掌握的還要嚴重，一名Anthropic高層也認同這項評估。
 
@@ -1180,7 +1166,7 @@ OpenAI將這項非預期的活動歸因於一名員工設定系統有誤，讓�
 
 *2026-12-23 12:17｜更新：2026-12-23 15:41｜吳家豪*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F960x630_wmkn_99696459133_0.jpg&q=75"></div><p align="center"><em>Meta企業標誌。（路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261223/960x630_wmkn_99696459133_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Meta企業標誌。（路透社）</em></p>
 
 （中央社記者 吳家豪 台北23日電）Meta安全團隊偵測發現，有人利用惡意程式攻擊有安全漏洞、使用舊版iOS系統的iPhone，這並非Instagram或Facebook（臉書）的安全漏洞；使用者只要瀏覽受感染的網站，即使沒有下載或點選任何內容，裝置也可能遭到入侵。
 
@@ -1192,7 +1178,7 @@ Meta表示，更新後需開啟Facebook、Instagram或Threads App，並嘗試再
 
 Meta提醒，僅更新Facebook、Instagram與Threads App無法解決此問題，因為這並非Instagram或Facebook的安全漏洞，需要更新裝置上的iOS。（編輯：張均懋）1151223
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1200x900_wmkn_0_C20261223003007.jpg&q=75"></div><p align="center"><em>Meta安全團隊偵測發現，有人利用惡意程式攻擊有安全漏洞的舊版iOS系統，因此向可能受影響的iPhone使用者發送安全警示，提醒安裝最新版iOS，以免個人檔案與私人訊息遭駭客竊取。（Meta提供）中央社記者吳家豪台北傳真 115年12月23日</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261223/1200x900_wmkn_0_C20261223003007.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Meta安全團隊偵測發現，有人利用惡意程式攻擊有安全漏洞的舊版iOS系統，因此向可能受影響的iPhone使用者發送安全警示，提醒安裝最新版iOS，以免個人檔案與私人訊息遭駭客竊取。（Meta提供）中央社記者吳家豪台北傳真 115年12月23日</em></p>
 
 標籤：Threads、iPhone、Meta、iOS、Instagram、Facebook
 
@@ -1202,7 +1188,7 @@ Meta提醒，僅更新Facebook、Instagram與Threads App無法解決此問題，
 
 *2026-12-23 10:09｜更新：2026-12-23 10:17｜張曉雯*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20260708%2F2000x1154_wmky_78702495246506_202607060095000000.jpg&q=75"></div><p align="center"><em>圖為2025年九三閱兵展出的巨浪-3（JL-3）型潛射洲際彈道飛彈。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20260708/2000x1154_wmky_78702495246506_202607060095000000.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為2025年九三閱兵展出的巨浪-3（JL-3）型潛射洲際彈道飛彈。（中央社檔案照片）</em></p>
 
 （中央社華盛頓22日綜合外電報導）今年10月，當一枚神秘的中國衛星從軌道發射飛彈時，這不僅象徵在太空武器化競賽中取得驚人突破，也向五角大廈揭露一個令人不安的現實：北京已在這個領域搶先美國一步。
 
@@ -1260,7 +1246,7 @@ Meta提醒，僅更新Facebook、Instagram與Threads App無法解決此問題，
 
 *2026-12-23 08:23｜更新：2026-12-23 08:39｜陳昱婷*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1200x800_wmkn_332659554856_0.jpg&q=75"></div><p align="center"><em>非營利組織METR報告指出，AI公司Anthropic現有的安全控管機制不足。（路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261223/1200x800_wmkn_332659554856_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>非營利組織METR報告指出，AI公司Anthropic現有的安全控管機制不足。（路透社）</em></p>
 
 （中央社舊金山22日綜合外電報導）根據Anthropic內部為期兩個月的研究，Anthropic現有的安全控管機制不足以偵測旗下AI代理在自家系統中「失控」的情況，且可能蓄意破壞公司未來的模型開發工作。
 
@@ -1282,7 +1268,7 @@ METR研究人員芮恩（David Rein）在研究期間曾進駐Anthropic工作，
 
 這項研究結果將重創Anthropic試圖在瞬息萬變的AI產業中，將自己塑造成最負責任公司的形象。此時，美國及其他國家的許多國會議員，也正積極推動制定更嚴格的AI技術監管規範。（編譯： 陳昱婷 ）1151223
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebphotos%2FWebOrigin%2F440x440_456029785835.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/webphotos/WebOrigin/640x640_038233395304.jpg?w=1200&ssl=1&quality=75"></div>
 
 Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models
 
@@ -1332,7 +1318,7 @@ MATCH法案成立後將設有150天的緩衝期，期間將進行外交協商。
 
 *2026-12-22 15:45｜更新：2026-12-22 15:58｜張茗喧*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261222%2F1200x800_wmkn_281929849821_0.jpg&q=75"></div><p align="center"><em>英國金融時報報導，Anthropic內部預期最快明年年中會出現達一定程度的「遞迴式自我改進」，屆時AI系統不需人類介入，也能自行開發並升級系統。（路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261222/1200x800_wmkn_281929849821_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英國金融時報報導，Anthropic內部預期最快明年年中會出現達一定程度的「遞迴式自我改進」，屆時AI系統不需人類介入，也能自行開發並升級系統。（路透社）</em></p>
 
 （中央社舊金山21日綜合外電報導）美國AI公司Anthropic內部估計，最快明年夏天就會出現達一定程度的「遞迴式自我改進」，屆時AI系統不需人類介入，也能自行開發並升級系統。
 
@@ -1353,6 +1339,22 @@ Anthropic拒絕評論內部討論。不過，執行長阿莫戴（Dario Amodei�
 Anthropic內部的AI研究自動化程度越來越高。根據公司近期發布的報告，Claude「主導」Anthropic約26%的AI研發工作，高於3月的1%和6月的14%，並在超過90%的工作中參與「協作」。（編譯： 張茗喧 ）1151222
 
 標籤：Claude、阿莫戴、Anthropic、金融時報、AI
+
+
+---
+### 今彩539第115310期　頭獎2注中獎
+
+*2026-12-24 22:07*
+
+（中央社台北24日電）今彩539第115310期開獎，中獎號碼26、14、15、16、07；派彩結果，頭獎2注中獎，每注獎金新台幣800萬元。
+
+3星彩中獎號碼536，壹獎102注中獎，每注獎金5000元。
+
+4星彩中獎號碼2280，壹獎21注中獎，每注獎金5萬元。
+
+實際中獎獎號及派彩內容，以台彩公司公布為準。1151224
+
+標籤：台彩公司、今彩539、4星彩、3星彩
 
 
 ---

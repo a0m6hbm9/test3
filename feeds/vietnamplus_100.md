@@ -934,7 +934,7 @@
 ---
 ### 广义省芒登将举办2027年新年文化旅游周
 
-*2026-12-23 09:28｜更新：2026-12-23 09:49｜Vietnam+ (VietnamPlus)*
+*2026-12-23 09:28｜更新：2026-12-23 09:49*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYH_KbTGUbmhGFCyUWhFhrflU0R28IAk2gg_7pcr_VU4nAg00RVz_M10RCX23hUHxIQfjCyjizweEREZsgH76BHPflMIZ2Q84OqzfiuuTJYFeg%2Fvnanet_potal-quang-ngai-hang-nghin-du-khach-xong-dat-mang-den-8507944.jpg.webp&q=75"></div>
 
@@ -946,7 +946,7 @@
 ---
 ### 越新文化社会合作迎来务实新契机
 
-*2026-12-23 03:00｜Vietnam+ (VietnamPlus)*
+*2026-12-23 03:00*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQtyLXwPcIPx6B9ziN4Mb90D8UgTi3dfsWtSr9e751c64ET22VIBTE6HJgjiTzqy_nyT0alw1Cpb8KNF6pbLoorMtN_lMiybryQFQXjisa21lU4xOIedIh63jGmTkX3yHWML99g6KzvqftQvTX18y4z1JBmeCR3GoztfmRLMRDSRV4UyyehcTtgCH0d1BWDE-qzk1D66zbXgQb1uilQolT4FE%2Fvnanet_potal-phu-nhan-tong-bi-thu-chu-tich-nuoc-tham-trung-tam-uom-mam-tai-nang-danh-cho-tre-tu-ky-tre-khuyet-tat-tai-singapore-9235002.jpg.webp&q=75"></div>
 
@@ -958,7 +958,7 @@
 ---
 ### 阿根廷学者加斯顿·菲奥尔达荣获越南全国对外传播奖图书类二等奖
 
-*2026-12-22 11:24｜更新：2026-12-22 11:31｜Vietnam+ (VietnamPlus)*
+*2026-12-22 11:24｜更新：2026-12-22 11:31*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQtyLXwPcIPx6B9ziN4Mb90D_c1B1IFCnkS9MR63zT8x_weRft9xn04DewPFStmyx7s__4Zj1o9sz86oWEPdGmoogcGNJwcFgmo265NiJ1kJwn9KHGkTkCM2l7-eR78KXFWI1mnIcabO2iynyiCh65QoVwTwFotLYNHnWCwlMw-6Nhn6U_4ht1Y9fvyv__XMh1UKFwXBnJYLgzc2pvtOMH7yc%2Fvnanet_potal-truyen-thong-argentina-danh-gia-cao-nhung-thanh-tuu-phat-trien-va-vi-the-quoc-te-cua-viet-nam-065029312-9175248.jpg.webp&q=75"></div>
 
@@ -974,7 +974,7 @@
 ---
 ### 从文化资源到越南IP：文学宝库蕴藏巨大潜力
 
-*2026-12-22 03:00｜Vietnam+ (VietnamPlus)*
+*2026-12-22 03:00*
 
 从一部诞生于80多年前的儿童文学作品，“蟋蟀”如今已借助音乐、投影技术与现代舞台表演语汇登上多媒体舞台。这一剧目为将越南文学宝库打造成“文化IP”开辟了新思路，正如国际上成功开发《哈利·波特》、《夏洛克·福尔摩斯》或《花木兰》等经典IP的模式。
 
@@ -1000,7 +1000,7 @@
 ---
 ### APEC 2027两大建筑地标从设计图纸蜕变为现实
 
-*2026-12-21 15:59｜更新：2026-12-21 16:23｜Vietnam+ (VietnamPlus)*
+*2026-12-21 15:59｜更新：2026-12-21 16:23*
 
 越通社河内——经过一年多的施工，安江省富国特区APEC会览中心和多功能演艺中心已逐渐呈现出标志性建筑线条。不仅外观面貌发生变化，内部大型室内空间也日渐成形，为2027年亚太经合组织（APEC）领导人会议周做好准备。 从建筑效果图到海滨建筑地标 如果说APEC会展中心以如海浪般起伏的层叠屋顶给人留下深刻印象，那么多功能演艺中心则以圆形建筑体量和环绕四周的高耸柱体引人注目。该项目由太阳集团（Sun Group）投资建设，总投资额为21.86万亿越盾。截至12月初，两座建筑的施工量已完成近80%。
 
@@ -1028,7 +1028,7 @@ APEC多功能演艺中心效果图。图自thanhnien.vn
 ---
 ### 越南国会主席陈青敏出席：林同省花色绚丽，在新发展征程上强劲腾飞
 
-*2026-12-20 22:14｜更新：2026-12-20 22:18｜Vietnam+ (VietnamPlus)*
+*2026-12-20 22:14｜更新：2026-12-20 22:18*
 
 越通社河内 ——12月20日晚，2026年第十一届大叻花卉节开幕式在林同省大叻市林园广场热闹举行，主题为“大叻——花色与音乐的交响”。越共中央政治局委员、国会主席陈青敏出席并发表讲话。 国会主席指出，林同省正强劲发展，成为全国领先的高科技农业生产中心以及绿色旅游和智慧旅游目的地。大自然赋予的优势、多样文化特色与创新创意精神的和谐结合，造就了独特吸引力，使大叻花卉品牌远播地区和世界。 为促进快速、可持续发展，国会主席建议林同省同步落实中央各项重大决议中的突破性、战略性任务，与区域发展实践相结合，有效开发潜力和优势，建设大叻真正成为遗产城市、智慧城市，是对国内外游客安全、文明、有吸引力的目的地。
 
@@ -1044,7 +1044,7 @@ APEC多功能演艺中心效果图。图自thanhnien.vn
 ---
 ### 2026年大叻花卉节：千辆鲜花自行车游行创越南纪录
 
-*2026-12-20 16:50｜更新：2026-12-20 21:32｜Vietnam+ (VietnamPlus)*
+*2026-12-20 16:50｜更新：2026-12-20 21:32*
 
 越通社林同 ——12月20日，在林同省大叻市春香坊，数千名学生、教师和游客参加“千花之爱——伴你上学”活动，以1000辆鲜花自行车游行迎接2026年第十一届大叻花卉节。 花车游行活动以“大叻——花色与音乐的交响”为主题。学生们从大叻高等专科学校出发，绕春香湖、大叻花园游行，在山城街头形成绚丽的“移动花园”形象，传递保护环境、绿色交通以及在学习和成长旅程中与年轻一代并行的信息。 林同省人民委员会副主席丁文俊表示，大叻花卉节是典型文化、旅游活动，致敬花农和种花业，宣传林同自然和人民之美，并肯定大叻千花城市、联合国教科文组织音乐领域创意城市品牌。
 
@@ -1060,7 +1060,7 @@ APEC多功能演艺中心效果图。图自thanhnien.vn
 ---
 ### 越共中央总书记、国家主席苏林参观纪念画家苏玉云的专题陈列空间
 
-*2026-12-19 18:48｜更新：2026-12-19 18:51｜Vietnam+ (VietnamPlus)*
+*2026-12-19 18:48｜更新：2026-12-19 18:51*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYEZMHGZau8de99EpIvMATZc%2Fto-lam.jpg.webp&q=75"></div>
 
@@ -1072,7 +1072,7 @@ APEC多功能演艺中心效果图。图自thanhnien.vn
 ---
 ### 红瑶族坚持守护与传承传统手工艺
 
-*2026-12-19 12:00｜Vietnam+ (VietnamPlus)*
+*2026-12-19 12:00*
 
 越通社高平省——银雕手工艺品是红瑶族同胞文化和信仰生活中不可或缺的组成部分。目前，高平省原平乡那昆（Nà Gọn）村的红瑶族同胞依然坚持守护与传承着这一独具特色的文化瑰宝——传统银雕技艺。
 
@@ -1106,7 +1106,7 @@ APEC多功能演艺中心效果图。图自thanhnien.vn
 ---
 ### 越南将在新加坡和泰国举办系列文化交流活动
 
-*2026-12-18 19:37｜更新：2026-12-18 20:17｜Vietnam+ (VietnamPlus)*
+*2026-12-18 19:37｜更新：2026-12-18 20:17*
 
 越通社河内——据越南外交部消息，2026年12月20日至23日，越南将与新加坡、泰国联合举办系列文化外交活动，通过美术、时装和美食展示越南文化特色，促进人文交流，增进双边友好关系。 在新加坡，南洋艺术学院将举办“越南美术：革新40年（1986—2026）”展览，展出40件绘画和雕塑作品，汇集不同世代越南艺术家的创作，展现越南革新40年来的社会变迁、民族文化特色和艺术创新成果。
 
@@ -1140,7 +1140,7 @@ APEC多功能演艺中心效果图。图自thanhnien.vn
 ---
 ### 格鲁吉亚“越南文化日”活动留下深刻印象
 
-*2026-12-18 11:17｜更新：2026-12-18 11:27｜Vietnam+ (VietnamPlus)*
+*2026-12-18 11:17｜更新：2026-12-18 11:27*
 
 越通社河内——越南驻哈萨克斯坦兼驻格鲁吉亚大使馆日前在格鲁吉亚首都第比利斯举办了主题为“第比利斯的越南色彩与风味”的“越南文化日”活动，吸引了约120名代表出席。 越通社驻东欧记者报道，越南驻格鲁吉亚大使阮成黎在开幕致辞中邀请每位代表挑选一张最能激发他们前往越南旅游的照片，并设想一旁应配展哪张格鲁吉亚照片。他提议，若这些配对照片能在明年共同亮相河内的某个展厅，将成为纪念越格建交35周年（1992年6月30日—2027年6月30日）的别样方式。 格鲁吉亚外交部副部长亚历山大·赫夫蒂西亚什维利（Khvtisiashvili）发表讲话时表示，尽管两国地理相距遥远，但两国民族在珍视历史、传统、文化特色以及热情好客方面拥有诸多相似之处。格鲁吉亚重视同越南的友好及互利合作关系，双方在经济、贸易、投资、旅游、教育和民间交流等领域仍有广阔合作空间。格鲁吉亚尽早在河内开设大使馆将成为重要里程碑，有助于加强两国机构间的对接，为企业提供便利并开辟新的合作机遇。
 
@@ -1156,7 +1156,7 @@ APEC多功能演艺中心效果图。图自thanhnien.vn
 ---
 ### 越南五道美食入选2027年全球百大美食榜单
 
-*2026-12-17 10:10｜更新：2026-12-17 10:55｜Vietnam+ (VietnamPlus)*
+*2026-12-17 10:10｜更新：2026-12-17 10:55*
 
 越南牛肉河粉、南部牛肉米线、河内烤肉米线等五道特色美食入选Taste Atlas评选的2027年全球百大美食榜单，凭借丰富的食材搭配和独特的风味，再次展现越南饮食文化的魅力。
 
@@ -1196,7 +1196,7 @@ APEC多功能演艺中心效果图。图自thanhnien.vn
 ---
 ### 2026年“越南—欧盟日”：弘扬遗产价值 促进可持续发展
 
-*2026-12-15 16:49｜更新：2026-12-15 16:52｜Vietnam+ (VietnamPlus)*
+*2026-12-15 16:49｜更新：2026-12-15 16:52*
 
 越通社河内——12月15日，越南外交部同欧盟驻越南代表团在河内共同举办题为“弘扬遗产价值 促进可持续发展”的2026年“越南—欧盟日”活动。 继2024年在下龙举办的“越南—欧盟日：携手共建清洁环境”以及2025年在安子举办的“越南—欧盟日：通向可持续未来的文化桥梁”取得圆满成功后，今年的活动选址在拥有悠久手工制陶传统的钵场陶瓷村举行。 越南外交部副部长黎氏秋姮在开幕式致辞中强调，2026年是具有特殊意义的一年，标志着越南与欧盟关系实现了突破性发展——双方已于2026年1月正式将双边关系提升为全面战略伙伴关系。欧洲理事会主席安东尼奥·科斯塔（António Costa）今年对越南的访问，以及越共中央总书记、国家主席苏林对欧盟的访问，为双边关系注入了强劲动力，进一步巩固了政治基础，并明确了双方在新阶段的战略合作方向。 黎氏秋姮副部长指出，文化在这一进程中始终占据着特殊地位，是增进双方民众深入了解彼此历史、民族特色、传统价值及人文风貌的重要桥梁。围绕今年活动的主题，“越南—欧盟日”再次彰显了双方的共同认知，即保护和弘扬文化遗产必须与经济发展、环境保护及提升人民生活质量置于和谐统一的关系之中加以统筹推进。 黎氏秋姮副部长强调，保护和弘扬遗产不仅在于留存过去的珍贵价值，更是一项肩负使命、面向未来创造新价值的时代机遇。遗产保护也是越南与欧洲开展合作的潜在领域，双方可进一步加强经验交流，在遗产保护、可持续旅游发展、文化产业、绿色转型以及科技赋能遗产管理与推广等方面推动更多务实倡议落地见效。
 
@@ -1212,7 +1212,7 @@ APEC多功能演艺中心效果图。图自thanhnien.vn
 ---
 ### 2027 APEC“越南年”：推广国家形象 提升越南国际地位的良机
 
-*2026-12-15 16:15｜更新：2026-12-15 16:49｜Vietnam+ (VietnamPlus)*
+*2026-12-15 16:15｜更新：2026-12-15 16:49*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0JkfL4B4pKAgBOSGRTc5Ofk_5DfyyDG_ajLgjhDJ1QmoUQoLT_EYStf3NTazKoAH9nbeCLqGAojVso5erlxp9Maj%2Fz7848673711418-d5cf265f34c71e47c1e2e7037ddfd97c.jpg.webp&q=75"></div>
 
@@ -1242,7 +1242,7 @@ APEC多功能演艺中心效果图。图自thanhnien.vn
 ---
 ### 《至2035年、展望2045年文化外交战略》获批
 
-*2026-12-15 01:00｜Vietnam+ (VietnamPlus)*
+*2026-12-15 01:00*
 
 越通社河内——越南政府副总理范氏清茶于2026年12月11日签发关于批准《至2035年、展望2045年文化外交战略》的第2429/QĐ-TTg号决定。 该战略旨在推动文化外交朝着专业化、有重点、高实效方向发展；充分发挥越南文化与人民的独特力量，进而增进相互理解、巩固政治互信、深化同各合作伙伴的关系，并不断扩大同越南建立长期紧密联系的国际友人网络；积极借力国际知识、先进技术与各方资源，服务于文化遗产保护弘扬及国家经济社会发展；为维护国家主权与民族利益、保护文化遗产、文化产品及国家形象作出积极贡献，全面提升越南软实力、国际地位与声誉。 提高文化外交活动质量 该战略提出到2030年提升跨部门协同效能以及文化外交项目质量，做到目标明确、资源清晰；越南驻外代表机构积极落实年度计划，并协同处理影响对外关系的各类文化问题。 战略注重将文化内容融入高层外交，扩大国际友人网络，并在至少20个重点地区建立常态化联络枢纽。在双边合作方面，越南力争与每一个全面战略伙伴至少建立1项长期文化合作项目；新签或升级至少5项文化产业协定与协议，以拓展市场并为各地方和企业吸引国际资源。 在多边层面上，越南设定了推动至少3项文化倡议和决议获得通过的目标；充分发挥“文化促进可持续发展国际十年”倡议国的引领作用，并主动参加联合国教科文组织（UNESCO）各执行机构席位竞选。与此同时，扩大打击非法贩运、追索原属越南文化财产的国际合作，并为发展中国家提供文化遗产保护技术援助。 拓展国际合作伙伴，携手宣传推广越南国家形象与风土人情
 
@@ -1262,7 +1262,7 @@ APEC多功能演艺中心效果图。图自thanhnien.vn
 ---
 ### 越南河粉荟萃 南北风味开启香飘世界新征程
 
-*2026-12-12 22:00｜更新：2026-12-13 06:15｜Vietnam+ (VietnamPlus)*
+*2026-12-12 22:00｜更新：2026-12-13 06:15*
 
 越通社河内—— 从街头巷尾的百年老店到不断创新的现代餐饮品牌，从越南本土的寻常餐桌到遍布海外的越南餐厅，一碗越南河粉承载着越南人的饮食记忆，也传递着越南的文化与民族风情。2026年越南河粉日不仅将为胡志明市带来一场美食盛宴，也将成为向世界推介越南特色美食、提升越南河粉国际影响力的重要契机。 南北风味齐聚 一碗河粉尝遍越南 以“风味相连——扬帆远航”为主题的2026年越南河粉日于12月12日至13日在胡志明市新定坊黎文八公园举行，汇集约60个展位。其中，42个展位集中展示30个国内外河粉品牌、餐厅和酒店。 活动每天7时至21时向公众开放，预计将供应2万多碗河粉，接待食客约12万人次。来自不同地区的河粉汇聚一堂，让食客不必远行，便能一站式品尝越南各地风味。各展位不仅展示特色河粉，还将呈现不同地区的饮食文化、食材选择、河粉制作工艺以及熬制高汤的独门技艺。 与单纯品尝成品不同，部分品牌还将在现场展示河粉制作、食材处理和高汤熬制全过程。食客不仅能品尝地道风味，还能近距离了解一碗看似简单的河粉背后所蕴含的精湛技艺、丰富经验和独家秘方。 美食体验之外，活动还设有农产品、食品、OCOP“一乡一品”产品、“绿色认证”产品、旅游服务及数字支付解决方案展示区，进一步推动美食文化与生产、消费及旅游服务相融合。 数字化寻味 打造全球河粉地图
 
@@ -1282,7 +1282,7 @@ APEC多功能演艺中心效果图。图自thanhnien.vn
 ---
 ### 越共中央总书记、国家主席苏林出席《山河誓言》特别文艺晚会
 
-*2026-12-06 10:38｜更新：2026-12-06 11:05｜Vietnam+ (VietnamPlus)*
+*2026-12-06 10:38｜更新：2026-12-06 11:05*
 
 值此越南全国抗战日80周年、越南人民军建军82周年暨全民国防日37周年之际，12月5日晚，《山河誓言》特别文艺晚会在河内美亭国家体育场举行。越共中央总书记、国家主席、中央军委书记苏林出席活动。
 
@@ -1312,7 +1312,7 @@ APEC多功能演艺中心效果图。图自thanhnien.vn
 ---
 ### 越南茶香飘首尔：莲花茶、山雪茶亮相韩国2026茗园世界茶博览会
 
-*2026-12-05 15:38｜更新：2026-12-05 17:00｜Vietnam+ (VietnamPlus)*
+*2026-12-05 15:38｜更新：2026-12-05 17:00*
 
 越通社首尔——越南山雪茶清雅的莲香、醇和的乌龙茶味及甘甜的回韵，在首尔举行的2026茗园世界茶博览会上吸引了韩国民众的关注。越南驻韩国大使馆、商务处与越南茶叶生产企业通过向来宾奉茶，展示越南人的品茶文化之美，并拓展与当地合作伙伴的联系。 据越通社驻韩国记者报道，2026茗园世界茶博览会于12月3日至6日在首尔COEX Magok会议展览中心举行。越南大使馆公使衔参赞阮氏太平，以及越南驻韩国商务处代表、阿木松（A Mú Sung）合作社和太原Vgreen公司代表参加活动。 茗园世界茶博览会自2014年起举办，是介绍韩国茶文化和世界各茶文化之间交流的平台。 在世界茶村，参观者受邀品尝越南莲花茶、乌龙茶、山雪茶和果汁。韩国人对这些茶品的喜爱，也引发了他们对越南茶叶种植产区、冲泡方式以及越南人日常生活中待客敬茶习俗的兴趣和交流。
 
@@ -1328,7 +1328,7 @@ APEC多功能演艺中心效果图。图自thanhnien.vn
 ---
 ### 2026年越南国际防务展：当军人用艺术“讲述国家故事”
 
-*2026-12-04 11:05｜更新：2026-12-04 11:31｜Vietnam+ (VietnamPlus)*
+*2026-12-04 11:05｜更新：2026-12-04 11:31*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt-FhXHXstNnxdL4AeFGPMIavN42K5DHJ6X2VzEmqSRU6G6qX2ZAJarSfKr61v8dbdA%2Fvnanet-nghe-thuat-tlqp.jpg.webp&q=75"></div>
 
@@ -1340,7 +1340,7 @@ APEC多功能演艺中心效果图。图自thanhnien.vn
 ---
 ### 越南与2027年APEC的新纪元连接使命
 
-*2026-12-14 06:00｜Vietnam+ (VietnamPlus)*
+*2026-12-14 06:00*
 
 第33届APEC领导人会议周落下帷幕，亚太经合组织的协调火炬正式移交给越南。这不仅是越南第三次承担这一重大使命，更标志着经过近三十年融入国际社会后，越南对外地位实现强劲转变。
 
@@ -1452,7 +1452,7 @@ APEC多功能演艺中心效果图。图自thanhnien.vn
 ---
 ### 越南政府副总理胡国勇圣诞节期间在顺化市开展节前走访慰问活动
 
-*2026-12-23 15:52｜更新：2026-12-23 18:17｜Vietnam+ (VietnamPlus)*
+*2026-12-23 15:52｜更新：2026-12-23 18:17*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt50b0okSoBdS1LA06cZo2GxagYFBsruFkT_GqIuGTn9d1tGo6e2thCIxOtD5gjyng76hFbLVqGRq2DuyD4fvY_kk4H4XbSFnlUpRRB4Dn0P2m2qGD1Xv65R5ehXZGKwUHpdYRLi9JehvCYK3G-oPRb8%2Fvnanet_potal-pho-thu-tuong-ho-quoc-dung-tham-chuc-mung-giang-sinh-tai-hue-9240445.jpg.webp&q=75"></div>
 
@@ -1464,7 +1464,7 @@ APEC多功能演艺中心效果图。图自thanhnien.vn
 ---
 ### 越南与匈牙利加强安全和公民保护等方面的合作
 
-*2026-12-23 10:20｜更新：2026-12-23 10:27｜Vietnam+ (VietnamPlus)*
+*2026-12-23 10:20｜更新：2026-12-23 10:27*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQty4hwU6bJxWz-IHlElZErYGanC10IEihyUQR-6i8HkCKLiXfHbRxufGXP8ehg7Hmk224Ci7jHGcx5lsAxK5DSLXK5BAmWjbHceyzSiyEFQQpSsWWzcB7xkEPGY7e5Dr1O-wTxvDn0BN44gLqLBGVdSo%2Fvnanet_vna-potal-viet-nam-va-hungary-thuc-day-hop-tac-an-ninh-bao-ho-cong-dan-9240103.jpg.webp&q=75"></div>
 
@@ -1476,7 +1476,7 @@ APEC多功能演艺中心效果图。图自thanhnien.vn
 ---
 ### 联合国妇女署：2027年APEC是推动女性经济赋权的契机
 
-*2026-12-23 09:20｜更新：2026-12-23 09:33｜Vietnam+ (VietnamPlus)*
+*2026-12-23 09:20｜更新：2026-12-23 09:33*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8gjlVBkxvIsdirH8D05CgVT2fUeGukWiPc50uGYZqzguzhhxrUS8h-GKiHfuLNblU8_kjczV2_yo3l0lePKC1N1WeCaHcmsp5KGp9xsp5shjtRayfZTUb0j8Kf3nNiz32BB4nYBe2VcmYbb0AVqsVrw%2Fvnanet_potal-le-trao-giai-bao-chi-toan-quoc-ve-binh-dang-gioi-lan-thu-ii-nam-2026-8888831.jpg.webp&q=75"></div>
 
@@ -1492,7 +1492,7 @@ APEC多功能演艺中心效果图。图自thanhnien.vn
 ---
 ### 越共中央总书记、国家主席苏林会见越南天主教会代表
 
-*2026-12-22 16:42｜更新：2026-12-22 18:01｜Vietnam+ (VietnamPlus)*
+*2026-12-22 16:42｜更新：2026-12-22 18:01*
 
 越通社河内——12月22日下午，越共中央总书记、国家主席苏林在河内会见越南天主教会代表。苏林强调，党和国家始终尊重并保障人民的宗教信仰自由，高度评价天主教同胞为民族解放、国家统一以及建设和保卫祖国作出的贡献，希望越南天主教会继续弘扬“敬主爱国”精神，为国家发展和全民大团结作出积极贡献。 苏林总书记、国家主席表示，为落实越共第十四次全国代表大会决议，越南将制定《至2035年全民大团结战略，展望2045年》，并建议越南主教团、神职人员、修士及国内外天主教同胞积极参与建言献策。他要求越南祖国阵线中央委员会组织征求意见，认真研究、吸收采纳，并及时反馈；国家主席办公厅负责跟踪相关建议的办理情况。 苏林强调，巩固民族团结和宗教团结，必须充分发挥人民当家作主的作用。党和国家要真正信任人民，倾听并尊重民意，各级领导要与天主教同胞保持经常性交流，听取他们对家乡发展、党的建设和政府工作的意见，充分信任和使用有能力、有热忱的人才。 关于宗教信仰自由，苏林重申，每个人都有信教或不信教的权利，各宗教在法律面前一律平等。《信仰宗教法》将于2027年1月1日起施行，各级政府要为民众依法开展宗教活动提供便利，不得增设法律规定之外的条件和手续，并保障新迁入居民平等开展宗教活动的权利。
 
@@ -1508,7 +1508,7 @@ APEC多功能演艺中心效果图。图自thanhnien.vn
 ---
 ### 巩固天主教同胞与党、国家及越南祖国阵线的信任与联系
 
-*2026-12-22 16:14｜更新：2026-12-22 16:18｜Vietnam+ (VietnamPlus)*
+*2026-12-22 16:14｜更新：2026-12-22 16:18*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt-FhXHXstNnxdL4AeFGPMIby87lgCCq2FFDD4GLhwDmbMe94d805jY_jyO6gBr_v_A%2Fvnanet-cong-giao.jpg.webp&q=75"></div>
 
@@ -1520,7 +1520,7 @@ APEC多功能演艺中心效果图。图自thanhnien.vn
 ---
 ### 模范党支部书记：向年轻一代传承革命火种的历程
 
-*2026-12-22 16:12｜更新：2026-12-22 16:16｜Vietnam+ (VietnamPlus)*
+*2026-12-22 16:12｜更新：2026-12-22 16:16*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt-FhXHXstNnxdL4AeFGPMIYWqQa7vKtUz3MOiNGwd8488i0-aeI7lVcfnL64OX0c5UelEGjrMP5QTyNA1KtpEOcf81jw1sHgso0LsdDdK0kSgtBSOsoa2_Qz7bTasv7iahfEMLVx0GcDhbeHynyw_cw1OFAp_aMW5ZBc4lbmrcwymhESvRzKRuLe9GanJZF9mA%2Fvnanet_potal-bi-thu-chi-bo-bao-tang-chien-si-cach-mang-bi-dich-bat-tu-day-va-hanh-trinh-tiep-lua-cach-mang-9236218.jpg.webp&q=75"></div>
 
@@ -1532,7 +1532,7 @@ APEC多功能演艺中心效果图。图自thanhnien.vn
 ---
 ### 胡志明市破获特大毒品专案 依法处置逾1000名涉案人员
 
-*2026-12-22 11:23｜更新：2026-12-22 11:30｜Vietnam+ (VietnamPlus)*
+*2026-12-22 11:23｜更新：2026-12-22 11:30*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8gmUZ9stzQQysNMnjm-vUUJYTQaSKXAsr4jk_T7mmcnNVIc-mhjE2vglxmZyi2cdwDLn-ptFHSgzALColVWEwg_47HWKq08z4jUQZBLQMIVvSMJMMrfrltuRkZO__gV1gQ%2Fvnanet_potal-tp-ho-chi-minh-triet-pha-chuyen-an-ma-tuy-xu-ly-hon-1000-doi-tuong-9237188.jpg.webp&q=75"></div>
 
@@ -1544,7 +1544,7 @@ APEC多功能演艺中心效果图。图自thanhnien.vn
 ---
 ### 俄罗斯旅游经营者协会：越南首次在俄罗斯游客跟团游预订量上超过泰国
 
-*2026-12-22 09:28｜更新：2026-12-22 09:45｜Vietnam+ (VietnamPlus)*
+*2026-12-22 09:28｜更新：2026-12-22 09:45*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8isADXyffink2mzjRHnyNQamObDdYddPUVzPAEQHhU1YmSSVD-ExynmOzyOsFf8qm9lcgePsQ8Su49geZq_fjuD%2Fvnanet-potal-du-lich-an-giang-but-pha-ngoan-muc-8849576.jpg.webp&q=75"></div>
 

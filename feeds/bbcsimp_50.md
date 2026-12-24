@@ -2,8 +2,6 @@
 
 *2026-12-24 11:11｜鄭佩珊*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4a69%2Flive%2F1a25b760-ff97-11f1-9dfe-497ae87e6995.jpg.webp&q=75"></div><p align="center"><em>中國四川省成都市，一塊標示牌上，寫有中文字及其拼音，內容為「我在成都好想你」（WO ZAI CHENG DU HEN XIANG NI）。</em></p>
-
 中國官媒《人民日報》週三（23日） 發表文章 ，批評「我在某某地很想你」、「想你的風吹到了某某地」等讓人審美疲勞的「萬能」文旅宣傳句式。
 
 文章指出，這類推廣標語隨便替換城市或景區名字即可套用，「等你、想你、愛你」等雷同句式充斥全國。
@@ -19,6 +17,8 @@
 當時輿論集中關注 管理問題 ，至2024年，已有網絡文章直言，「路牌，我忍你很久了」，形容風向已變化，「想你」已由無數排隊打卡，成為人人嫌棄的「土味路牌」。
 
 惟類似宣傳方式並未消失， 去年初 ，香港亦有立法會議員建議政府增設類似打卡路牌。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5d3a%2Flive%2F79c24000-fe23-11f1-8a12-ff4890b186c7.jpg.webp&q=75"></div><p align="center"><em>設計圖片：一隻戴着白色手套的手拿着一支裝有血液樣本的試管，試管標籤顯示樣本已確診感染中東呼吸綜合徵病毒</em></p>
 
 香港理工大學酒店與旅遊業管理學院副教授李恒云向BBC中文表示，相關標語打卡現象由來已久，難以確定何時開始流行。
 
@@ -416,7 +416,7 @@ PA Media
 
 此外，美國以外的所有國家如今都受到限制，不得向中國企業出租提供運算能力的高階設備。這項措施預定於2月中旬生效，而超大規模雲端服務供應商（hyperscalers）仍不確定該如何處理與中國企業簽訂的合約。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4a69%2Flive%2F1a25b760-ff97-11f1-9dfe-497ae87e6995.jpg.webp&q=75"></div><p align="center"><em>中國四川省成都市，一塊標示牌上，寫有中文字及其拼音，內容為「我在成都好想你」（WO ZAI CHENG DU HEN XIANG NI）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5d3a%2Flive%2F79c24000-fe23-11f1-8a12-ff4890b186c7.jpg.webp&q=75"></div><p align="center"><em>設計圖片：一隻戴着白色手套的手拿着一支裝有血液樣本的試管，試管標籤顯示樣本已確診感染中東呼吸綜合徵病毒</em></p>
 
 馬來西亞政府已承諾與美國合作執行出口管制，極力避免得罪美國總統唐納德·特朗普（Donald Trump；川普）。馬來西亞和新加坡均表示，不希望危及與這個全球最大經濟體的關係。
 
@@ -482,7 +482,7 @@ PA Media
 
 河南洛陽，有15名機關幹部「臥底」送餐，排查食品安全隱患，同時聽取外賣員的訴求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4a69%2Flive%2F1a25b760-ff97-11f1-9dfe-497ae87e6995.jpg.webp&q=75"></div><p align="center"><em>中國四川省成都市，一塊標示牌上，寫有中文字及其拼音，內容為「我在成都好想你」（WO ZAI CHENG DU HEN XIANG NI）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5d3a%2Flive%2F79c24000-fe23-11f1-8a12-ff4890b186c7.jpg.webp&q=75"></div><p align="center"><em>設計圖片：一隻戴着白色手套的手拿着一支裝有血液樣本的試管，試管標籤顯示樣本已確診感染中東呼吸綜合徵病毒</em></p>
 
 浙江杭州一名區級街道幹部為了摸清騎手對休息驛站的實際需求，利用業餘時間當了60天外賣騎手。
 
@@ -996,6 +996,8 @@ DNA檢測證實，這份現已由英國自然歷史博物館收藏的樣本，�
 
 目前尚未發現感染者之間有任何關聯，科學家因此表示，必須謹慎應對這次疫情。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5d3a%2Flive%2F79c24000-fe23-11f1-8a12-ff4890b186c7.jpg.webp&q=75"></div><p align="center"><em>設計圖片：一隻戴着白色手套的手拿着一支裝有血液樣本的試管，試管標籤顯示樣本已確診感染中東呼吸綜合徵病毒</em></p>
+
 圖像加註文字， 新疆三例 MERS 病例目前仍不清楚其感染源頭。
 
 科學家警告，查明中國三宗中東呼吸綜合徵（MERS）病例的感染源頭是當務之急。這三宗由呼吸道病毒引起的病例中，有一人死亡。
@@ -1013,8 +1015,6 @@ DNA檢測證實，這份現已由英國自然歷史博物館收藏的樣本，�
 世衛在提供有關這次疫情的資料中表示 ：「目前感染源頭仍未確定，亦尚未發現各病例之間有直接的流行病學關聯。」
 
 新西蘭梅西大學（Massey University）傳染病專家戴維·海曼教授（Prof David Hayman）表示，這種病毒通常在駱駝之間傳播，而駱駝在當地十分普遍，但中國這幾宗病例的感染源頭仍然是個謎。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4a69%2Flive%2F1a25b760-ff97-11f1-9dfe-497ae87e6995.jpg.webp&q=75"></div><p align="center"><em>中國四川省成都市，一塊標示牌上，寫有中文字及其拼音，內容為「我在成都好想你」（WO ZAI CHENG DU HEN XIANG NI）。</em></p>
 
 他說：「尤其令人擔憂的是，這三宗病例似乎沒有關聯，而且據報所有感染者都沒有接觸過駱駝或駱駝產品。」
 

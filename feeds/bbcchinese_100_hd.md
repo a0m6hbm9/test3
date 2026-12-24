@@ -2,8 +2,6 @@
 
 *2026-12-24 11:11｜鄭佩珊*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4a69%2Flive%2F1a25b760-ff97-11f1-9dfe-497ae87e6995.jpg.webp&q=75"></div><p align="center"><em>中國四川省成都市，一塊標示牌上，寫有中文字及其拼音，內容為「我在成都好想你」（WO ZAI CHENG DU HEN XIANG NI）。</em></p>
-
 中國官媒《人民日報》週三（23日） 發表文章 ，批評「我在某某地很想你」、「想你的風吹到了某某地」等讓人審美疲勞的「萬能」文旅宣傳句式。
 
 文章指出，這類推廣標語隨便替換城市或景區名字即可套用，「等你、想你、愛你」等雷同句式充斥全國。
@@ -416,8 +414,6 @@ PA Media
 
 此外，美國以外的所有國家如今都受到限制，不得向中國企業出租提供運算能力的高階設備。這項措施預定於2月中旬生效，而超大規模雲端服務供應商（hyperscalers）仍不確定該如何處理與中國企業簽訂的合約。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4a69%2Flive%2F1a25b760-ff97-11f1-9dfe-497ae87e6995.jpg.webp&q=75"></div><p align="center"><em>中國四川省成都市，一塊標示牌上，寫有中文字及其拼音，內容為「我在成都好想你」（WO ZAI CHENG DU HEN XIANG NI）。</em></p>
-
 馬來西亞政府已承諾與美國合作執行出口管制，極力避免得罪美國總統唐納德·特朗普（Donald Trump；川普）。馬來西亞和新加坡均表示，不希望危及與這個全球最大經濟體的關係。
 
 但專家警告，要執行美國的規定，並確保東南亞不會成為繞過這些規定、向中國走私芯片的途徑，幾乎是不可能的。
@@ -481,8 +477,6 @@ PA Media
 例如，在山東濱州市，市場監管部門曾安排10名青年業務骨幹，以外賣騎手身份參與配送。他們分別在美團、京東秒送及淘寶閃購等平台擔任外賣騎手，為期兩週。
 
 河南洛陽，有15名機關幹部「臥底」送餐，排查食品安全隱患，同時聽取外賣員的訴求。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4a69%2Flive%2F1a25b760-ff97-11f1-9dfe-497ae87e6995.jpg.webp&q=75"></div><p align="center"><em>中國四川省成都市，一塊標示牌上，寫有中文字及其拼音，內容為「我在成都好想你」（WO ZAI CHENG DU HEN XIANG NI）。</em></p>
 
 浙江杭州一名區級街道幹部為了摸清騎手對休息驛站的實際需求，利用業餘時間當了60天外賣騎手。
 
@@ -1013,8 +1007,6 @@ DNA檢測證實，這份現已由英國自然歷史博物館收藏的樣本，�
 世衛在提供有關這次疫情的資料中表示 ：「目前感染源頭仍未確定，亦尚未發現各病例之間有直接的流行病學關聯。」
 
 新西蘭梅西大學（Massey University）傳染病專家戴維·海曼教授（Prof David Hayman）表示，這種病毒通常在駱駝之間傳播，而駱駝在當地十分普遍，但中國這幾宗病例的感染源頭仍然是個謎。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4a69%2Flive%2F1a25b760-ff97-11f1-9dfe-497ae87e6995.jpg.webp&q=75"></div><p align="center"><em>中國四川省成都市，一塊標示牌上，寫有中文字及其拼音，內容為「我在成都好想你」（WO ZAI CHENG DU HEN XIANG NI）。</em></p>
 
 他說：「尤其令人擔憂的是，這三宗病例似乎沒有關聯，而且據報所有感染者都沒有接觸過駱駝或駱駝產品。」
 

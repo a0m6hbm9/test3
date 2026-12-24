@@ -1818,7 +1818,7 @@ AI、高效運算等應用需求暢旺，半導體產業投資動能續強，帶
 
 [Rti央廣新聞] 市場目前已完全消化台灣央行在2027年底前再次升息的預期；這與上週央行公布利率決策前的市場看法不同，...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261217000151.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>在台灣央行將2026年經濟成長率預測上調至13.5%，並將2027年通膨率預測微幅調高至2.02%後，市場也預期台灣明年底前再升半碼。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261217000151.jpg&q=75"></div><p align="center"><em>在台灣央行將2026年經濟成長率預測上調至13.5%，並將2027年通膨率預測微幅調高至2.02%後，市場也預期台灣明年底前再升半碼。</em></p>
 
 市場目前已完全消化台灣央行在2027年底前再次升息的預期；這與上週央行公布利率決策前的市場看法不同，當時市場普遍預期僅會升息一次。
 

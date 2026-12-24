@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-24T15:56:56+00:00</updated>
+  <updated>2026-12-24T16:58:08+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -61,14 +61,14 @@
     <published>2026-12-24T00:09:06+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm200pv5kye5o</id>
-    <title>Scammers target mum of six-year-old with childhood dementia by fundraising in her name</title>
-    <updated>2026-12-24T09:11:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Tate McDaid has Sanfilippo syndrome, and his story appeared online in an unauthorised fundraiser.
+    <id>https://www.bbc.co.uk/news/articles/cr200g58l81yo</id>
+    <title>Nasa shares image of 'Christmas Tree' star cluster</title>
+    <updated>2026-12-24T14:22:48+00:00</updated>
+    <content type="html"><![CDATA[<p>The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm200pv5kye5o"/>
-    <summary>Tate McDaid has Sanfilippo syndrome, and his story appeared online in an unauthorised fundraiser.</summary>
-    <published>2026-12-24T09:11:00+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cr200g58l81yo"/>
+    <summary>The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.</summary>
+    <published>2026-12-24T14:22:48+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c3j44v14x8wzo</id>
@@ -79,16 +79,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c3j44v14x8wzo"/>
     <summary>Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.</summary>
     <published>2026-12-24T15:31:12+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cq399ndx0wwzo</id>
-    <title>Australian mainland set for first white Christmas in 20 years</title>
-    <updated>2026-12-24T11:29:05+00:00</updated>
-    <content type="html"><![CDATA[<p>Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cq399ndx0wwzo"/>
-    <summary>Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.</summary>
-    <published>2026-12-24T11:29:05+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cxyvv777r1rdo</id>
@@ -111,14 +101,24 @@
     <published>2026-12-24T12:32:28+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqdrrd642v36o</id>
-    <title>Sale of Meta smart glasses banned in Netherlands</title>
-    <updated>2026-12-24T12:32:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Meta said it would appeal, saying the decision was based on "an incorrect assessment" of its products and privacy protections.
+    <id>https://www.bbc.co.uk/news/articles/cmx22dwlgl5qo</id>
+    <title>Tube strike on New Year's Eve called off</title>
+    <updated>2026-12-24T16:51:34+00:00</updated>
+    <content type="html"><![CDATA[<p>The day of industrial action by the TSSA union would have affected services on the Piccadilly line.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqdrrd642v36o"/>
-    <summary>Meta said it would appeal, saying the decision was based on "an incorrect assessment" of its products and privacy protections.</summary>
-    <published>2026-12-24T12:32:00+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cmx22dwlgl5qo"/>
+    <summary>The day of industrial action by the TSSA union would have affected services on the Piccadilly line.</summary>
+    <published>2026-12-24T16:51:34+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cq399ndx0wwzo</id>
+    <title>Australian mainland set for first white Christmas in 20 years</title>
+    <updated>2026-12-24T11:29:05+00:00</updated>
+    <content type="html"><![CDATA[<p>Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cq399ndx0wwzo"/>
+    <summary>Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.</summary>
+    <published>2026-12-24T11:29:05+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo</id>
@@ -161,14 +161,14 @@
     <published>2026-12-24T06:01:20+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/tennis/articles/c61k9lmw8m38o</id>
-    <title>Are female athletes being left behind in battle for brand power?</title>
-    <updated>2026-12-24T06:15:01+00:00</updated>
-    <content type="html"><![CDATA[<p>Just 16 of SportsPro's annual list of 50 most marketable athletes were women - BBC Sport looks at why that is and what can be done to close the gap.
+    <id>https://www.bbc.co.uk/news/articles/cmvgg59z9x9wo</id>
+    <title>'I feel like an alien' says Zoella as she returns to YouTube</title>
+    <updated>2026-12-24T11:35:53+00:00</updated>
+    <content type="html"><![CDATA[<p>Zoe Sugg suddenly stopped posting in 2025 and acknowledged her millions of fans will "have questions".
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/tennis/articles/c61k9lmw8m38o"/>
-    <summary>Just 16 of SportsPro's annual list of 50 most marketable athletes were women - BBC Sport looks at why that is and what can be done to close the gap.</summary>
-    <published>2026-12-24T06:15:01+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cmvgg59z9x9wo"/>
+    <summary>Zoe Sugg suddenly stopped posting in 2025 and acknowledged her millions of fans will "have questions".</summary>
+    <published>2026-12-24T11:35:53+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/ck0jj8g2wd86o</id>
@@ -201,14 +201,14 @@
     <published>2026-12-24T01:26:32+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm174zrx7dweo</id>
-    <title>Meet the supermarket bargain hunters doing Christmas dinner for under £20</title>
-    <updated>2026-12-15T15:14:24+00:00</updated>
-    <content type="html"><![CDATA[<p>As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.
+    <id>https://www.bbc.co.uk/news/articles/c6200j57zdqxo</id>
+    <title>One in four Church of England senior bishop posts vacant at Christmas</title>
+    <updated>2026-12-24T06:00:04+00:00</updated>
+    <content type="html"><![CDATA[<p>The Church is facing accusations that the appointment system is gridlocked by political differences.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm174zrx7dweo"/>
-    <summary>As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.</summary>
-    <published>2026-12-15T15:14:24+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c6200j57zdqxo"/>
+    <summary>The Church is facing accusations that the appointment system is gridlocked by political differences.</summary>
+    <published>2026-12-24T06:00:04+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c3x22lpx1v9do</id>
@@ -221,6 +221,36 @@
     <published>2026-12-24T15:56:56+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c65yyrjn18vno</id>
+    <title>Belgium's king uses Christmas message to call for end to political crisis</title>
+    <updated>2026-12-24T16:58:08+00:00</updated>
+    <content type="html"><![CDATA[<p>King Philippe accuses "partisan interests" of prevailing over "the common good" in his speech following the resignation of the prime minister.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c65yyrjn18vno"/>
+    <summary>King Philippe accuses "partisan interests" of prevailing over "the common good" in his speech following the resignation of the prime minister.</summary>
+    <published>2026-12-24T16:58:08+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm200pv5kye5o</id>
+    <title>Scammers target mum of six-year-old with childhood dementia by fundraising in her name</title>
+    <updated>2026-12-24T09:11:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Tate McDaid has Sanfilippo syndrome, and his story appeared online in an unauthorised fundraiser.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm200pv5kye5o"/>
+    <summary>Tate McDaid has Sanfilippo syndrome, and his story appeared online in an unauthorised fundraiser.</summary>
+    <published>2026-12-24T09:11:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmd66vw04228o</id>
+    <title>Man arrested after teenager found fatally stabbed at car accident scene</title>
+    <updated>2026-12-24T16:28:41+00:00</updated>
+    <content type="html"><![CDATA[<p>Police and the London Ambulance Service were called to reports of a car accident in Greenwich on Tuesday.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmd66vw04228o"/>
+    <summary>Police and the London Ambulance Service were called to reports of a car accident in Greenwich on Tuesday.</summary>
+    <published>2026-12-24T16:28:41+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/weather/articles/cknvvj7e4g8jo</id>
     <title>UK could see one of its warmest Christmas Days on record</title>
     <updated>2026-12-24T13:22:02+00:00</updated>
@@ -231,6 +261,16 @@
     <published>2026-12-24T13:22:02+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cqdrrd642v36o</id>
+    <title>Sale of Meta smart glasses banned in Netherlands</title>
+    <updated>2026-12-24T16:40:54+00:00</updated>
+    <content type="html"><![CDATA[<p>Meta said it would appeal, saying the decision was based on "an incorrect assessment" of its products and privacy protections.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cqdrrd642v36o"/>
+    <summary>Meta said it would appeal, saying the decision was based on "an incorrect assessment" of its products and privacy protections.</summary>
+    <published>2026-12-24T16:40:54+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/crpddvjpyx50o</id>
     <title>Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover</title>
     <updated>2026-12-24T15:28:06+00:00</updated>
@@ -239,46 +279,6 @@
     <link href="https://www.bbc.co.uk/news/articles/crpddvjpyx50o"/>
     <summary>Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.</summary>
     <published>2026-12-24T15:28:06+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cr200g58l81yo</id>
-    <title>Nasa shares image of 'Christmas Tree' star cluster</title>
-    <updated>2026-12-24T14:22:48+00:00</updated>
-    <content type="html"><![CDATA[<p>The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cr200g58l81yo"/>
-    <summary>The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.</summary>
-    <published>2026-12-24T14:22:48+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmvgg59z9x9wo</id>
-    <title>'I feel like an alien' says Zoella as she returns to YouTube</title>
-    <updated>2026-12-24T11:35:53+00:00</updated>
-    <content type="html"><![CDATA[<p>Zoe Sugg suddenly stopped posting in 2025 and acknowledged her millions of fans will "have questions".
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmvgg59z9x9wo"/>
-    <summary>Zoe Sugg suddenly stopped posting in 2025 and acknowledged her millions of fans will "have questions".</summary>
-    <published>2026-12-24T11:35:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmlyygxd8w3go</id>
-    <title>Boys, 15, face attempted murder charges over shooting</title>
-    <updated>2026-12-24T15:13:45+00:00</updated>
-    <content type="html"><![CDATA[<p>The pair are also accused of several other crimes following the shooting in Alum Rock.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmlyygxd8w3go"/>
-    <summary>The pair are also accused of several other crimes following the shooting in Alum Rock.</summary>
-    <published>2026-12-24T15:13:45+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6200j57zdqxo</id>
-    <title>One in four Church of England senior bishop posts vacant at Christmas</title>
-    <updated>2026-12-24T06:00:04+00:00</updated>
-    <content type="html"><![CDATA[<p>The Church is facing accusations that the appointment system is gridlocked by political differences.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6200j57zdqxo"/>
-    <summary>The Church is facing accusations that the appointment system is gridlocked by political differences.</summary>
-    <published>2026-12-24T06:00:04+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo</id>
@@ -321,6 +321,16 @@
     <published>2026-12-24T13:26:21+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o</id>
+    <title>'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal</title>
+    <updated>2026-12-24T16:25:39+00:00</updated>
+    <content type="html"><![CDATA[<p>Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to £10m on 1 January.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o"/>
+    <summary>Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to £10m on 1 January.</summary>
+    <published>2026-12-24T16:25:39+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/rugby-union/articles/cvx2x3x2pkyro</id>
     <title>Is Barrett the biggest signing in Prem history?</title>
     <updated>2026-12-24T15:50:15+00:00</updated>
@@ -329,16 +339,6 @@
     <link href="https://www.bbc.co.uk/sport/rugby-union/articles/cvx2x3x2pkyro"/>
     <summary>BBC Sport analyses Beauden Barrett's move to Bristol - and you can have your say on the biggest signings down the years.</summary>
     <published>2026-12-24T15:50:15+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do</id>
-    <title>Norwich name Tomasson head coach in Clement's absence</title>
-    <updated>2026-12-24T12:00:35+00:00</updated>
-    <content type="html"><![CDATA[<p>Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement undergoes treatment for cancer.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do"/>
-    <summary>Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement undergoes treatment for cancer.</summary>
-    <published>2026-12-24T12:00:35+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo</id>

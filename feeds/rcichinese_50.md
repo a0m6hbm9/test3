@@ -88,6 +88,66 @@
 
 
 ---
+### 有加拿大銀行出現短暫現金短缺，專家稱勿杞人憂天
+
+*2026-12-24 16:44*
+
+加拿大央行（Bank of Canada）表示："央行手頭有充足的現金，以應對需求增加，或在緊急情況及大規模中斷時提供保障。"
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/canadian-banks-cash.png?w=800&ssl=1&quality=75"></div><p align="center"><em>一名市民在使用自動取款機。</em></p>
+
+周三，一名市民在多倫多伊頓中心（Eaton Centre）使用自動取款機。 照片：(Alex Lupul/CBC)
+
+周三，一名市民在多倫多伊頓中心（Eaton Centre）使用自動取款機。
+
+在聯邦政府建議民眾儲備足夠維持72小時基本生活所需的現金后，本周有銀行出現提取現金困難。有市民指銀行限制提款額，甚至有個別銀行取款機出現暫時無現金可取的情況。
+
+加鼎集團（Desjardins Group）證實現金需求有所增加，魁北克部分自動取款機于周日和周一晚間無法取款。
+
+周一晚，魁北克市一家加鼎集團分行在門口張貼告示指暫不提供現金提取服務，但情況已于周二上午恢復正常。
+
+有市民稱在其他地區的銀行和自動取款機也遇到了類似問題。
+
+儲備三天生活所需現金一直是聯邦政府的長期建議，但渥太華上周在一份 應對網絡攻擊的應急清單中，再次作出提醒 。
+
+專家表示，對近期網絡攻擊的關注，加上假日購物季的需求，或因此令部分銀行的現金供應受壓。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/commerce-noel-fetes.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>女子在購物。</em></p>
+
+專家表示，假日購物季的需求，也是令部分銀行現金供應受壓的原因。 照片：Getty Images / Olga Rolenko
+
+專家表示，假日購物季的需求，也是令部分銀行現金供應受壓的原因。
+
+照片：Getty Images / Olga Rolenko
+
+安大略省滑鐵盧大學（University of Waterloo）金融學副教授、計算與金融管理項目聯合主任湯普森（James Thompson）估計，隨著政府建議民眾持有現金，可能有人反應過度而提取了大量現金。
+
+他說，銀行通常只保留有限現金。即使平日沒有需求激增，客戶若計劃提取大額現金，也應提前致電預約，尤其是小型銀行。
+
+湯普森說，銀行平日根據取款量來補鈔。當政府官員呼吁加拿大民眾持有現金，確可能令眾人前往取錢，令機器被取空。
+
+他解釋，補鈔通常需時不長，在人口較多的地區，一般24小時內即可完成。事實上，銀行也會盡快補鈔，以免招致負面報道。
+
+加拿大央行（Bank of Canada）追蹤流通中的紙幣數量，發現本月紙幣流通量略有增加，不過發言人指出， 圣誕節前夕購物季繁忙 ，屬正常現象。
+
+發言人以電郵回應表示： 加拿大人可以放心，我們的紙幣分發系統旨在確保金融機構能夠獲得所需的現金。央行手頭有充足的現金，以應對需求增加，或在緊急情況及大規模中斷時提供保障。
+
+湯普森表示，另一因素是隨著加拿大向數字經濟轉型，銀行手頭保留的現金比過去少得多。
+
+他說： 如果警告發生在15年前，情況就會完全不同。
+
+加拿大銀行家協會（Canadian Bankers Association）表示，銀行會定期預測客戶的現金需求，并努力確保分行和自動取款機的現金儲備充足且得到定期補充。
+
+多倫多賀維學會（C.D. Howe Institute）經濟學家兼駐會研究員德拉蒙德（Don Drummond）表示，他對加拿大金融機構及其過往表現充滿信心。
+
+金融專家普遍認為，加拿大銀行比美國銀行更不容易倒閉，原因包括市場集中度更高、資本緩沖要求更嚴格，以及由單一的聯邦銀行監管機構——金融機構監管辦公室進行監管。
+
+在《全球金融》（Global Finance）2026年北美最安全銀行排行榜中，加拿大銀行包攬了前七名中的五個席位。
+
+德拉蒙德說： 加拿大銀行的歷史表明，它們資本充足，經營非常穩健。
+
+
+---
 ### 加拿大及英美兩國敦促以人道理由釋放黎智英
 
 *2026-12-24 16:05*
@@ -109,8 +169,6 @@
 自由黨議員斯格羅（Judy Sgro） 周二在社交媒體Instagram上發文，指在圣誕節這個傳揚同理心，和平和家人關愛的時節，她想起黎智英和他的家人。
 
 她指黎已被囚六年，目前身體狀況已轉壞至令人關注的地步，呼吁中國及香港當局以人道理由釋放黎。
-
-去年12月，黎智英的女兒黎采表示父親體重顯著下降，并患有心臟問題、牙齒腐壞以及背部和腰部疼痛。
 
 美國國務院周三亦作出同類呼吁。國務院發言人表示： 黎智英及其家人已經承受了太多痛苦。美國敦促當局批準以人道主義理由假釋黎智英。
 
@@ -286,6 +344,8 @@ Clint Eastwood 在 1967年電影《黃金三鏢客》（或譯 獨行俠決斗�
 
 Clint Eastwood 在 1967年電影《黃金三鏢客》（或譯 獨行俠決斗地獄門, The Good, the Bad and the Ugly）中的經典演出。
 
+以牛仔、悍警以及看似厭世老人形象聞名的好萊塢傳奇演員兼電影人克林特·伊斯特伍德（亦稱奇連伊士活或克林伊斯威特, Clint Eastwood）周二去世，享年96歲。
+
 其家族代表表示，他在位于加州卡梅爾（Carmel）的牧場安詳離世，周圍是連綿起伏的山丘以及百年歷史的橡樹、草莓樹和松樹。
 
 2024年，94歲高齡的他仍執導了《二號陪審員》（Juror #2），這成為他執導的第41部也是最后一部長片。
@@ -358,6 +418,8 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 統計局進行的《加拿大人安全調查》（Survey on Canadians' Safety），揭示了大眾自述的歧視經歷，當中涵蓋了可能未有向當局報告或未構成刑事犯罪的事件。
 
+調查顯示約五分之一的加拿大人（18.9%）在過去12個月內經歷過歧視或不公平對待。當中最主要原因是種族或膚色（40.2%），其次是族裔或文化（24.2%）。
+
 族裔少數群體、原住民和非族裔少數群體且非原住民人士表示遭受歧視和不公平對待的比例，分別為31.4%，為22.8%，為18.6%。
 
 【評論】最高法就世俗法案裁決 律師：但書條款解讀引發侵蝕少數族裔權利擔憂
@@ -374,113 +436,7 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 根據2021年人口普查，基督教是加拿大最普遍的宗教信仰，占總人口的53.3%，但基督教徒報告因宗教受歧視的比例較低（2.3%）。
 
-去年12月，黎智英的女兒黎采表示父親體重顯著下降，并患有心臟問題、牙齒腐壞以及背部和腰部疼痛。
-
-
----
-### 2026年與加拿大原住民息息相關的五大事件
-
-*2026-12-22 19:53*
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/manif-autochtone-c-39.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>示威者游行。</em></p>
-
-12月8日，示威者在渥太華游行，要求聯邦政府放棄C-39法案。惟法案最終獲得參眾兩院通過。 照片：La Presse canadienne / Justin Tang
-
-12月8日，示威者在渥太華游行，要求聯邦政府放棄C-39法案。惟法案最終獲得參眾兩院通過。
-
-照片：La Presse canadienne / Justin Tang
-
-從渥太華街頭到議會大廳，再到艾伯塔省和魁北克省的投票站，2026年的新聞中，不少均與加拿大原住民相關。
-
-歷史性原住民峰會、《印第安人法》修訂討論、抵制大型經濟項目的浪潮，以及省級政治轉向——第一民族（First Nations）在各個戰線上捍衛自身權利，并爭取更大自治權。以下是2026年五個重大事件的回顧。
-
-今年10月26日，渥太華舉行了一場罕見第一民族峰會。總理卡尼、各省及地區省長，以及近200名第一民族酋長與領袖聚集，討論原住民參與大型經濟項目、財政收益共享，以及可能設立原住民主權基金等議題。會議還宣布政府承諾投入資金用于應急管理及警務服務。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/mark-carney-cindy-woodhouse-nepinak-7486.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>總理卡尼與第一民族大會（Assembly of First Nations）全國酋長內皮納克（Cindy Woodhouse Nepinak）。</em></p>
-
-總理卡尼與第一民族大會（Assembly of First Nations）全國酋長內皮納克（Cindy Woodhouse Nepinak），連周各省及地區領導人與第一民族酋長，今年10月在渥太華舉行第一民族峰會。 照片：La Presse canadienne / Justin Tang
-
-總理卡尼與第一民族大會（Assembly of First Nations）全國酋長內皮納克（Cindy Woodhouse Nepinak），連周各省及地區領導人與第一民族酋長，今年10月在渥太華舉行第一民族峰會。
-
-然而，一切討論及撥款金額，都不及 卡尼對廢除并取代《印第安人法》持開放態度的言論 成為峰會焦點。
-
-一直以來，自150多年前已立的《印第安人法》長期受第一民族領袖和成員的嚴厲批評，但它也為保留地土地提供了保護。而且按法也授予原住民享有特定醫療及社會服務的權利。
-
-因此，卡尼的表態并非人人贊賞。部分傾向維持現狀的社區認為，總理只是在回避真正問題而轉移視線而已。
-
-無論如何，卡尼的表態仍重新燃起渥太華與第一民族就未來關系、自決權以及承認原住民政府地位等議題的全國對話。
-
-2025年，聯邦政府提出S-2法案，旨在糾正歷史上《印第安人法》的不公現象，例如強制脫離原住民身份或已婚女性被迫變更部族隸屬關系的后果。然而，參議院大幅擴大了法案的適用范圍，引發激烈辯論。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/certificat-statut-indien-canada-certificat-statut-autochtone-cpac-64307.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>一張印第安人身份證明書。</em></p>
-
-一張印第安人身份證明書。 照片：Radio-Canada
-
-參議院對文本進行深度修改，提議廢除極具爭議的 第二代排除規則 ——該規則導致部分人因血統代數而被剝奪原住民身份。根據參議院提出的修正案，今后只需父母中有一方為登記在冊的原住民，印第安人身份即可繼續延續到后代。
-
-盡管部分原住民組織支持改革，希望有助遏制原住民人口下降問題，但其他組織卻擔心數萬名新成員涌入社區，而渥太華并未提供額外資金來支持基本公共服務。
-
-原住民服務部長古爾-馬斯蒂（Mandy Gull-Masty）對參議院新增的 單親延續規則 持謹慎態度，盡管她也承認，第二代排除規則具有歧視性。
-
-今年12月10日，古爾-馬斯蒂宣布即將提出新的獨立法案，以承認第一民族毋須在聯邦干預下，擁有決定自身公民身份和社區成員資格的專屬管轄權。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/mani-c39-attawapiskat.png?w=800&ssl=1&quality=75"></div><p align="center"><em>原住民示威反對C-39法案。</em></p>
-
-內斯坎塔加（Neskantaga）與阿塔瓦皮斯卡特（Attawapiskat）的原住民代表在渥太華示威，反對C-39法案。 照片：Radio-Canada / Dominique Degré
-
-內斯坎塔加（Neskantaga）與阿塔瓦皮斯卡特（Attawapiskat）的原住民代表在渥太華示威，反對C-39法案。
-
-照片：Radio-Canada / Dominique Degré
-
-卡尼政府隆重推出的C-39法案，希望加快符合國家利益的大型基礎設施、能源和礦業項目的過程，但 法案在全國原住民群體中引發了強烈反對 。
-
-對許多原住民而言，該法案直接威脅到環境保護，并可能損害他們在憲法下享有的 自由、事先和知情同意權 。他們也駁斥了該法案背后所謂 應對特朗普關稅戰 的論點。
-
-另一方面，也有少數原住民群體將其視為推動社區發展和原住民創業的真正經濟機遇。
-
-圍繞C-39法案的緊張局勢，在12月10日于渥太華達到頂峰。當天，數百名抗議者與前來參加第一民族大會的酋長聚集在一起反對法案。
-
-街頭的憤怒也得到參議院的呼應。多名原住民參議員威脅稱，除非增加更多保障措施以保護第一民族的權利，否則將阻止該法案通過。
-
-只是，法案在獲得眾議院批準后，最終仍在未經修改的情況下，獲得參議院通過。
-
-10月19日，艾伯塔省舉行關乎該省政治未來的全民公投。這場不具約束力的民意咨詢包含10個問題，包括艾省在加拿大聯邦中的地位。
-
-反對艾省脫離聯邦的第6、7、8號條約領土的第一民族，為此進行了大規模動員。
-
-這些社區的酋長譴責自己被排除在辯論之外，并堅定指出，條約是在艾省還未成為艾省前，由社區與王室簽署，任何分離主義企圖，都將違反《憲法》第35條。
-
-法院最終亦站在原住民一方， 裁定省政府未有履行咨詢原住民的責任 。
-
-即使在投票日，部分票站在籌備上出現失誤甚至選票不足，第一民族的動員亦起到決定性作用。最終， 分離主義選項遭到74.9%的選民壓倒性否決 。原住民發出了一個明確無誤的信號：沒有他們的參與，任何人都無法決定艾伯塔省的未來。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/trevor-mercredi-alberta.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>一群人聚集在艾伯塔省議會前。</em></p>
-
-艾伯塔省第一民族的多名代表在省議會大廈前舉行示威，要求省長叫停獨立請愿運動“保持自由艾伯塔”（Stay Free Alberta）的簽名收集活動。 照片：La Presse canadienne / Jason Franson
-
-艾伯塔省第一民族的多名代表在省議會大廈前舉行示威，要求省長叫停獨立請愿運動“保持自由艾伯塔”（Stay Free Alberta）的簽名收集活動。
-
-照片：La Presse canadienne / Jason Franson
-
-雖然在十月省選中遭遇慘敗，魁北克未來聯盟黨（Coalition avenir Québec, CAQ）在魁省執政八年，與第一民族的關系可謂相當艱難。
-
-林業制度改革的97號法案被指欠缺咨詢、關于文化安全的32號法案被指力度不足，以及引發激烈爭議而最終在議會內擱淺的憲法改革。這些舉措加劇了原住民對CAQ政府的不信任感。
-
-十月大選后， 魁人黨（Parti québécois, PQ）黨領圣皮埃爾·普拉蒙東 （Paul St-Pierre Plamondon）上臺 。他表示希望翻過過去幾年緊張局勢的一頁，倡導尊重、對話與共同建設的原則。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/transit/16x9/soiree-electorale-avec-les-partisans-du-parti-quebecois-le-chef-du-parti-quebecois-paul-saint-pierre-plamondon-sest-adresse-aux-partisans-du-parti-en-fin-de-soiree-sur-la-photo-arrivee-de-paul-s-99307.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>魁人黨（Parti québécois, PQ）黨領圣皮埃爾·普拉蒙東 （Paul St-Pierre Plamondon）。</em></p>
-
-10月5日，魁人黨（Parti québécois）黨領圣皮埃爾·普拉蒙東 （Paul St-Pierre Plamondon）與支持者一同慶祝勝選。 照片：Radio-Canada / Ivanoh Demers
-
-10月5日，魁人黨（Parti québécois）黨領圣皮埃爾·普拉蒙東 （Paul St-Pierre Plamondon）與支持者一同慶祝勝選。
-
-照片：Radio-Canada / Ivanoh Demers
-
-當選后，魁人黨立即對原住民語言的活力作出承諾，并任命帕拉迪斯（Pascal Paradis）為負責原住民事務的談判代表。此外，新政府還宣布將建立與原住民的常設預先咨詢機制。
-
-在沒有盲目陷入樂觀下，多位第一民族代表表示看到與新任省政府重建橋梁的機會。
-
-魁人黨的主權獨立項目、林業制度改革、祖傳領土保護、預先咨詢以及權利承認，都將成為考驗新政府與第一民族關系的試金石。
+加拿大央行（Bank of Canada）表示："央行手頭有充足的現金，以應對需求增加，或在緊急情況及大規模中斷時提供保障。"
 
 
 ---
@@ -4178,6 +4134,112 @@ PEQ項目曾于2025年11月被叫停，取而代之的是 技術工人甄選項�
 
 
 ---
+### 2026年與加拿大原住民息息相關的五大事件
+
+*2026-12-22 19:53*
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/manif-autochtone-c-39.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>示威者游行。</em></p>
+
+12月8日，示威者在渥太華游行，要求聯邦政府放棄C-39法案。惟法案最終獲得參眾兩院通過。 照片：La Presse canadienne / Justin Tang
+
+12月8日，示威者在渥太華游行，要求聯邦政府放棄C-39法案。惟法案最終獲得參眾兩院通過。
+
+照片：La Presse canadienne / Justin Tang
+
+從渥太華街頭到議會大廳，再到艾伯塔省和魁北克省的投票站，2026年的新聞中，不少均與加拿大原住民相關。
+
+歷史性原住民峰會、《印第安人法》修訂討論、抵制大型經濟項目的浪潮，以及省級政治轉向——第一民族（First Nations）在各個戰線上捍衛自身權利，并爭取更大自治權。以下是2026年五個重大事件的回顧。
+
+今年10月26日，渥太華舉行了一場罕見第一民族峰會。總理卡尼、各省及地區省長，以及近200名第一民族酋長與領袖聚集，討論原住民參與大型經濟項目、財政收益共享，以及可能設立原住民主權基金等議題。會議還宣布政府承諾投入資金用于應急管理及警務服務。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/mark-carney-cindy-woodhouse-nepinak-7486.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>總理卡尼與第一民族大會（Assembly of First Nations）全國酋長內皮納克（Cindy Woodhouse Nepinak）。</em></p>
+
+總理卡尼與第一民族大會（Assembly of First Nations）全國酋長內皮納克（Cindy Woodhouse Nepinak），連周各省及地區領導人與第一民族酋長，今年10月在渥太華舉行第一民族峰會。 照片：La Presse canadienne / Justin Tang
+
+總理卡尼與第一民族大會（Assembly of First Nations）全國酋長內皮納克（Cindy Woodhouse Nepinak），連周各省及地區領導人與第一民族酋長，今年10月在渥太華舉行第一民族峰會。
+
+然而，一切討論及撥款金額，都不及 卡尼對廢除并取代《印第安人法》持開放態度的言論 成為峰會焦點。
+
+一直以來，自150多年前已立的《印第安人法》長期受第一民族領袖和成員的嚴厲批評，但它也為保留地土地提供了保護。而且按法也授予原住民享有特定醫療及社會服務的權利。
+
+因此，卡尼的表態并非人人贊賞。部分傾向維持現狀的社區認為，總理只是在回避真正問題而轉移視線而已。
+
+無論如何，卡尼的表態仍重新燃起渥太華與第一民族就未來關系、自決權以及承認原住民政府地位等議題的全國對話。
+
+2025年，聯邦政府提出S-2法案，旨在糾正歷史上《印第安人法》的不公現象，例如強制脫離原住民身份或已婚女性被迫變更部族隸屬關系的后果。然而，參議院大幅擴大了法案的適用范圍，引發激烈辯論。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/certificat-statut-indien-canada-certificat-statut-autochtone-cpac-64307.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>一張印第安人身份證明書。</em></p>
+
+一張印第安人身份證明書。 照片：Radio-Canada
+
+參議院對文本進行深度修改，提議廢除極具爭議的 第二代排除規則 ——該規則導致部分人因血統代數而被剝奪原住民身份。根據參議院提出的修正案，今后只需父母中有一方為登記在冊的原住民，印第安人身份即可繼續延續到后代。
+
+盡管部分原住民組織支持改革，希望有助遏制原住民人口下降問題，但其他組織卻擔心數萬名新成員涌入社區，而渥太華并未提供額外資金來支持基本公共服務。
+
+原住民服務部長古爾-馬斯蒂（Mandy Gull-Masty）對參議院新增的 單親延續規則 持謹慎態度，盡管她也承認，第二代排除規則具有歧視性。
+
+今年12月10日，古爾-馬斯蒂宣布即將提出新的獨立法案，以承認第一民族毋須在聯邦干預下，擁有決定自身公民身份和社區成員資格的專屬管轄權。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/mani-c39-attawapiskat.png?w=800&ssl=1&quality=75"></div><p align="center"><em>原住民示威反對C-39法案。</em></p>
+
+內斯坎塔加（Neskantaga）與阿塔瓦皮斯卡特（Attawapiskat）的原住民代表在渥太華示威，反對C-39法案。 照片：Radio-Canada / Dominique Degré
+
+內斯坎塔加（Neskantaga）與阿塔瓦皮斯卡特（Attawapiskat）的原住民代表在渥太華示威，反對C-39法案。
+
+照片：Radio-Canada / Dominique Degré
+
+卡尼政府隆重推出的C-39法案，希望加快符合國家利益的大型基礎設施、能源和礦業項目的過程，但 法案在全國原住民群體中引發了強烈反對 。
+
+對許多原住民而言，該法案直接威脅到環境保護，并可能損害他們在憲法下享有的 自由、事先和知情同意權 。他們也駁斥了該法案背后所謂 應對特朗普關稅戰 的論點。
+
+另一方面，也有少數原住民群體將其視為推動社區發展和原住民創業的真正經濟機遇。
+
+圍繞C-39法案的緊張局勢，在12月10日于渥太華達到頂峰。當天，數百名抗議者與前來參加第一民族大會的酋長聚集在一起反對法案。
+
+街頭的憤怒也得到參議院的呼應。多名原住民參議員威脅稱，除非增加更多保障措施以保護第一民族的權利，否則將阻止該法案通過。
+
+只是，法案在獲得眾議院批準后，最終仍在未經修改的情況下，獲得參議院通過。
+
+10月19日，艾伯塔省舉行關乎該省政治未來的全民公投。這場不具約束力的民意咨詢包含10個問題，包括艾省在加拿大聯邦中的地位。
+
+反對艾省脫離聯邦的第6、7、8號條約領土的第一民族，為此進行了大規模動員。
+
+這些社區的酋長譴責自己被排除在辯論之外，并堅定指出，條約是在艾省還未成為艾省前，由社區與王室簽署，任何分離主義企圖，都將違反《憲法》第35條。
+
+法院最終亦站在原住民一方， 裁定省政府未有履行咨詢原住民的責任 。
+
+即使在投票日，部分票站在籌備上出現失誤甚至選票不足，第一民族的動員亦起到決定性作用。最終， 分離主義選項遭到74.9%的選民壓倒性否決 。原住民發出了一個明確無誤的信號：沒有他們的參與，任何人都無法決定艾伯塔省的未來。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/trevor-mercredi-alberta.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>一群人聚集在艾伯塔省議會前。</em></p>
+
+艾伯塔省第一民族的多名代表在省議會大廈前舉行示威，要求省長叫停獨立請愿運動“保持自由艾伯塔”（Stay Free Alberta）的簽名收集活動。 照片：La Presse canadienne / Jason Franson
+
+艾伯塔省第一民族的多名代表在省議會大廈前舉行示威，要求省長叫停獨立請愿運動“保持自由艾伯塔”（Stay Free Alberta）的簽名收集活動。
+
+照片：La Presse canadienne / Jason Franson
+
+雖然在十月省選中遭遇慘敗，魁北克未來聯盟黨（Coalition avenir Québec, CAQ）在魁省執政八年，與第一民族的關系可謂相當艱難。
+
+林業制度改革的97號法案被指欠缺咨詢、關于文化安全的32號法案被指力度不足，以及引發激烈爭議而最終在議會內擱淺的憲法改革。這些舉措加劇了原住民對CAQ政府的不信任感。
+
+十月大選后， 魁人黨（Parti québécois, PQ）黨領圣皮埃爾·普拉蒙東 （Paul St-Pierre Plamondon）上臺 。他表示希望翻過過去幾年緊張局勢的一頁，倡導尊重、對話與共同建設的原則。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/transit/16x9/soiree-electorale-avec-les-partisans-du-parti-quebecois-le-chef-du-parti-quebecois-paul-saint-pierre-plamondon-sest-adresse-aux-partisans-du-parti-en-fin-de-soiree-sur-la-photo-arrivee-de-paul-s-99307.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>魁人黨（Parti québécois, PQ）黨領圣皮埃爾·普拉蒙東 （Paul St-Pierre Plamondon）。</em></p>
+
+10月5日，魁人黨（Parti québécois）黨領圣皮埃爾·普拉蒙東 （Paul St-Pierre Plamondon）與支持者一同慶祝勝選。 照片：Radio-Canada / Ivanoh Demers
+
+10月5日，魁人黨（Parti québécois）黨領圣皮埃爾·普拉蒙東 （Paul St-Pierre Plamondon）與支持者一同慶祝勝選。
+
+照片：Radio-Canada / Ivanoh Demers
+
+當選后，魁人黨立即對原住民語言的活力作出承諾，并任命帕拉迪斯（Pascal Paradis）為負責原住民事務的談判代表。此外，新政府還宣布將建立與原住民的常設預先咨詢機制。
+
+在沒有盲目陷入樂觀下，多位第一民族代表表示看到與新任省政府重建橋梁的機會。
+
+魁人黨的主權獨立項目、林業制度改革、祖傳領土保護、預先咨詢以及權利承認，都將成為考驗新政府與第一民族關系的試金石。
+
+
+---
 ### 美國中期選舉中，原住民女性創造歷史
 
 *2026-11-05 20:45*
@@ -4437,70 +4499,6 @@ PEQ項目曾于2025年11月被叫停，取而代之的是 技術工人甄選項�
 在真解委報告發布11年后的今天，其提出的94項 行動呼吁 中，僅有15項得到了落實。
 
 卡尼也在聲明中表示，他的政府欠幸存者的 不僅是緬懷 。
-
-
----
-### 2死2傷：BC原住民保留地發生汽車沖撞行人，真相與和解紀念活動取消
-
-*2026-09-30 20:13*
-
-警方稱，司機”可能發生緊急醫療狀況“，呼吁民眾避開相關區域。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/morts-accident-journee-verite-tsawwassen-mills.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>Des premiers répondants sortent des civières sur un stationnement.</em></p>
-
-真相與和解日，BC查瓦森原住民部落發生汽車撞死撞傷行人事故，紀念活動立即取消。 照片：La Presse canadienne / Rich Lam
-
-真相與和解日，BC查瓦森原住民部落發生汽車撞死撞傷行人事故，紀念活動立即取消。
-
-照片：La Presse canadienne / Rich Lam
-
-BC省一則警報顯示，察瓦森原住民部族（Tsawwassen First Nation）發生突發事件，提前結束了紀念 全國真相與和解日 的活動。
-
-警方表示，有四名行人遭汽車沖撞，并將該事件描述為一起 醫療緊急事件 ，導致2死2傷；
-
-三角洲（City of Delta）呼吁公眾避開位于溫哥華以南的察瓦森米爾斯購物中心周邊區域。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/ambulances-tsawwassen-mills.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Deux ambulances sont garées dans un parc de stationnement.</em></p>
-
-Des ambulances ont été dépêchées sur le lieu de l'accident à Tsawwassen Mills. 照片：Radio-Canada / Johna Baylon
-
-Des ambulances ont été dépêchées sur le lieu de l'accident à Tsawwassen Mills.
-
-照片：Radio-Canada / Johna Baylon
-
-加拿大廣播公司三位記者一早趕赴現場，發回最新動態
-
-記者Stephanie Hungerford在東部時間下午三點寫道：十多輛救護車已趕赴現場
-
-太平洋時間上午10點45分，我駕車駛離察瓦森渡輪碼頭，看到察瓦森米爾斯購物中心南側停著約15到20輛救護車，另外約15輛應急車輛（包括警車和消防車）。頭頂上還有兩架直升機在盤旋。購物中心南端也拉起了黃色警戒線。
-
-約100名察瓦森部族成員聚集在購物中心東側，有人正躺在地上。
-
-警方要求公眾避開的區域包括通往卑詩渡輪（B.C. Ferries）察瓦森碼頭道路；該碼頭是連接大陸與溫哥華島的兩個主要樞紐之一。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/tsawwassen-mills-map.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>map</em></p>
-
-察瓦森（Tsawwassen Mills)原住民社區位置。 照片：Radio-Canada / cbc
-
-察瓦森（Tsawwassen Mills)原住民社區位置。
-
-照片：Radio-Canada / cbc
-
-另一位記者Lauren Vanderdeen在東部時間下午兩點報道稱，據察瓦森原住民部族（TFN）的臉書頁面顯示，該部族正在 全國真相與和解日 當天舉辦一場社區徒步活動，起點設在TFN娛樂中心。
-
-臉書帖文中寫道： 這一天是我們社區齊聚一堂、緬懷并紀念那些孩子們的時刻。
-
-原定于太平洋時間上午10點15分在附近的察瓦森米爾斯購物中心入口處舉行 房屋柱 （house post，一種傳統原住民木雕柱）的揭幕儀式。
-
-活動方鼓勵來賓身穿橙色服裝，以表達對和解的支持并作出相關承諾。
-
-聯邦能源與自然資源部長蒂姆·霍奇森​​（Tim Hodgson）也參加了此次活動。其發言人夏洛特·鮑爾（Charlotte Power）表示，部長及其團隊成員均未受傷，且當時并不知曉發生了什么事。
-
-她說他們當時正在參加一場徒步活動，活動突然中止，且事發地點并不在他們所在群體的附近。
-
-記者Michelle Gomez最早報道此事，三角洲（Delta）警察局表示，察瓦森原住民（Tsawwassen First Nation）領地發生的一起碰撞事故中，有四名行人被撞。
-
-一份聲明指出，警員已抵達現場，正在調查。警方將其定性為 醫療相關事件 的事故，同時呼吁公眾避開該區域。
 
 
 ---

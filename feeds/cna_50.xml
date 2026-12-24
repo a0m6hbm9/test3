@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.cna.com.tw/</id>
   <title>中央社 CNA 全球書面語新聞</title>
-  <updated>2026-12-24T22:55:00+08:00</updated>
+  <updated>2026-12-25T00:40:00+08:00</updated>
   <author>
     <name>中央社 CNA 全球書面語新聞</name>
   </author>
@@ -39,6 +39,26 @@
     <category term="耶誕老人"/>
     <category term="北美航太防衛司令部"/>
     <published>2026-12-24T22:46:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cna.com.tw/news/afe/202612250002.aspx</id>
+    <title>美中延長貿易休兵　倫敦、巴黎股市收高</title>
+    <updated>2026-12-25T00:40:00+08:00</updated>
+    <author>
+      <name>楊昭彥</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>（中央社倫敦24日綜合外電報導）今天是耶誕夜，市場交投清淡，倫敦與巴黎股市僅交易半天，雙雙收高。儘管美國與中國在晶片出口問題上關係緊張，兩國延長貿易休兵仍為股市帶來支撐。
+</p>
+<p>倫敦FTSE 100指數上漲38.90點或0.36%，報10946.32點。
+</p>
+<p>巴黎CAC 40指數上漲26.52點或0.32%，報8382.20點。（編譯：）1151225
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/afe/202612250002.aspx"/>
+    <summary>今天是耶誕夜，市場交投清淡，倫敦與巴黎股市僅交易半天，雙雙收高。儘管美國與中國在晶片出口問題上關係緊張，兩國延長貿易休兵仍為股市帶來支撐。</summary>
+    <category term="美國"/>
+    <category term="中國"/>
+    <published>2026-12-25T00:40:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/afe/202612240367.aspx</id>
@@ -241,27 +261,6 @@
     <category term="駭客"/>
     <category term="李建璋"/>
     <published>2026-12-24T22:17:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/ahel/202612240360.aspx</id>
-    <title>今彩539第115310期　頭獎2注中獎</title>
-    <updated>2026-12-24T14:07:00+00:00</updated>
-    <content type="html"><![CDATA[
-<p>（中央社台北24日電）今彩539第115310期開獎，中獎號碼26、14、15、16、07；派彩結果，頭獎2注中獎，每注獎金新台幣800萬元。
-</p>
-<p>3星彩中獎號碼536，壹獎102注中獎，每注獎金5000元。
-</p>
-<p>4星彩中獎號碼2280，壹獎21注中獎，每注獎金5萬元。
-</p>
-<p>實際中獎獎號及派彩內容，以台彩公司公布為準。1151224
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/ahel/202612240360.aspx"/>
-    <summary>今彩539第115310期開獎，中獎號碼26、14、15、16、07；派彩結果，頭獎2注中獎，每注獎金新台幣800萬元。</summary>
-    <category term="台彩公司"/>
-    <category term="今彩539"/>
-    <category term="4星彩"/>
-    <category term="3星彩"/>
-    <published>2026-12-24T22:07:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/aipl/202612240346.aspx</id>
@@ -1515,31 +1514,13 @@
     <published>2026-12-24T16:15:00+08:00</published>
   </entry>
   <entry>
-    <id>https://www.cna.com.tw/news/afe/202612240187.aspx</id>
-    <title>三大法人買超台股246.59億元</title>
-    <updated>2026-12-24T11:05:35.921878+00:00</updated>
-    <content type="html"><![CDATA[
-<p>（中央社台北24日電）台股今天漲768.89點，收在38040.02點，成交值新台幣5732.27億元。三大法人外資及陸資買超、投信賣超、自營商買超，合計買超246.59億元。
-</p>
-<p>自營商買超20.69億元，投信賣超27.09億元，外資及陸資買超252.99億元。1151224
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/afe/202612240187.aspx"/>
-    <summary>台股今天漲768.89點，收在38040.02點，成交值新台幣5732.27億元。三大法人外資及陸資買超、投信賣超、自營商買超，合計買超246.59億元。</summary>
-    <category term="外資及陸資"/>
-    <category term="投信"/>
-    <category term="台股"/>
-    <category term="自營商"/>
-    <category term="三大法人"/>
-    <published>2026-12-24T15:13:00+08:00</published>
-  </entry>
-  <entry>
     <id>https://www.cna.com.tw/news/ait/202612240033.aspx</id>
     <title>NASA「好奇號」寫下火星探測新紀錄　自拍照見證里程碑</title>
-    <updated>2026-12-24T08:20:02.390576+00:00</updated>
+    <updated>2026-12-24T17:10:08.563924+00:00</updated>
     <author>
       <name>劉文瑜</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261224%2F960x1200_wmkn_460858636874_0.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261224/960x1200_wmkn_460858636874_0.jpg?w=800&ssl=1&quality=65"/>
 </p>
 <p align="center"><em>NASA火星探測車「好奇號」23日打破火星地表任務運作時間最長紀錄。（圖取自x.com/NASAMars）</em>
 </p>
@@ -1597,5 +1578,37 @@
     <category term="美國國家航空暨太空總署"/>
     <category term="美國有線電視新聞網"/>
     <published>2026-12-24T12:57:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cna.com.tw/news/ait/202612240008.aspx</id>
+    <title>馬斯克打造光明之路　「盲視」首植人體只待核准</title>
+    <updated>2026-12-24T17:10:08.563924+00:00</updated>
+    <author>
+      <name>屈享平</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261224/720x480_wmkn_151657370494_0.jpg?w=800&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>億萬富豪馬斯克的腦機介面公司準備首度將實驗裝置「盲視」植入人體力。（路透社）</em>
+</p>
+<p>（中央社舊金山23日綜合外電報導）億萬富豪馬斯克不僅有火星夢，同時也為視障者打造光明之路。他的腦機介面公司準備首度將實驗裝置「盲視」（Blindsight）植入人體，未來希望能讓完全失明的人恢復視力。
+</p>
+<p>Benzinga報導，美國科技業億萬富豪馬斯克（Elon Musk）今天表示，在猴子身上進行5年測試後，他的腦機介面公司Neuralink已完成準備，實驗性裝置「盲視」（Blindsight）將首度植入人體。
+</p>
+<p>馬斯克在社群平台X寫道：「『盲視』已準備好進行首次人體植入，只待美國食品暨藥物管理局（FDA）核准。它能讓完全失明的人恢復視力，且已在猴子身上運作5年。」
+</p>
+<p>馬斯克10月曾表示，「盲視」從工程角度而言已經就緒。他今天在另一則貼文強調Neuralink的植入設計相當隱蔽，形容此裝置「隱形、與頭骨切齊且採無線感應充電」。
+</p>
+<p>Neuralink在官網表示，「盲視」透過攝影機擷取影像，並藉著刺激大腦的植入物，以無線方式傳送視覺資訊，繞過受損的眼睛與視神經。
+</p>
+<p>「盲視」早在2024年9月便獲得美國食品暨藥物管理局「突破性醫療器材資格」（Breakthrough Device Designation）資格，可在未核准商用情況下加速審查程序。
+</p>
+<p>馬斯克先前預期，這項裝置初期將提供低解析度視覺，最終可望超越人類自然視力。（編譯： 屈享平 ）1151224
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/ait/202612240008.aspx"/>
+    <summary>億萬富豪馬斯克不僅有火星夢，同時也為視障者打造光明之路。他的腦機介面公司準備首度將實驗裝置「盲視」（Blindsight）植入人體，未來希望能讓完全失明的人恢復視力。</summary>
+    <category term="美國食品暨藥物管理局"/>
+    <category term="馬斯克"/>
+    <category term="Neuralink"/>
+    <published>2026-12-24T02:35:00+08:00</published>
   </entry>
 </feed>

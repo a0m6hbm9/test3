@@ -50,91 +50,27 @@
 
 
 ---
-### 三重警車趕支援「鳴笛闖紅燈」　21歲騎士撞上傷重不治 - 社會
+### 花蓮丼飯店遭棄單500份便當！　店家急降價出售 - 社會
 
-*2026-12-23 09:50｜華視新聞網*
+*2026-12-23 17:25｜華視新聞網*
 
-三重警車趕支援「鳴笛闖紅燈」 21歲騎士撞上傷重不治
+花蓮丼飯店遭棄單500份便當！ 店家急降價出售
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F18%2Fe5%2F54%2F71%2F18e5547137c9c553d933d1fcf103441e.webp&q=75"></div><p align="center"><em>(圖/資料照片)</em></p>
+花蓮美崙一間丼飯店，原本接獲大量便當訂單，客人預計從今(23)日開始，連續5天，每天購買100個雞排便當，一共500個，沒想到前一天店家向客人確認時，卻被臨時通知「全都不要了」，讓業者氣得在臉書上發文控訴，為了減少損失，店家也緊急推出雞排便當降價促銷，每份降價10元，一個便當120元，貼文曝光後，大批民眾義氣相挺到店購買，不到1小時內就全數售完。
 
-新北市三重分局二重派出所巡邏車昨（22）日晚間11時許前往支援途中，行經光復路一段與興德路口時，與21歲江姓男大生騎乘的機車發生碰撞，江男傷重送醫不治。經初步了解，巡邏車駕駛27歲詹姓員警酒測值為0，途中均依規定開啟警示燈及鳴放警鳴器，詳細肇事原因及責任歸屬，警方將配合檢察官調查釐清。
+民眾說：「這雞排也滿大的。」金黃酥脆的雞排香氣四溢，放在白飯上，搭配一旁4樣小菜，一盒盒便當準備出貨，想不到老闆卻遭到顧客棄單，而且一口氣還是500個，當事店家說：「他說他們沒有跟我們訂，但是我們的那個LINE上面都有聯絡資訊，5天都棄(單)啊。」
 
-事發在22日晚間11點54分，三重分局二重派出所巡邏車前往支援途中，行經光復路一段與興德路口發生交通事故。從監視器畫面可以看到，當時警車有開啟警示燈並鳴放警鳴器，當下紅燈穿越路口時，21歲江姓男大生騎乘機車自左側駛來，雙方閃避不及猛烈相撞，機車車頭幾乎全毀，江男不幸傷重不治。
+事發在花蓮這間，在地經營超過十年的丼飯店，23日早上，老闆娘在臉書上發文控訴，她不久前接獲訂單，顧客原本說，從23日開始連續5天每天訂購100個，總計500個便當，想不到22號下午，老闆娘再次向對方確認時，卻被告知全都不要了當場遭到棄單，只能緊急促銷，降價10元以一個便當120元價格出售，沒想到網友們紛紛踴躍支持，便當在1小時內就全部賣光光。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4f%2F3b%2F7b%2Ffd%2F4f3b7bfd38ff81241ea88bb8fa239816.webp&q=75"></div>
+當事店家說：「我們人都排好啦，誰這樣子，所以我們就今天把它整個都促銷掉。」民眾說：「店家滿無辜的啊，所以想說發揮點愛心幫他們買2個便當回去。」老闆娘表示，店裡平常只做半天，下午原本是休息時間，為了500個便當，安排大量人力加班，損失全得店家自己吞，因此貼文曝光也引發熱議，不少民眾看到消息，特地到店裡買便當相挺，希望多少能幫店家分擔損失。
 
-三重分局深表遺憾與哀痛，經初步了解，巡邏車駕駛詹姓員警當時接獲通報前往支援，途中均依規定開啟警示燈及鳴放警鳴器。交通分隊已完成現場勘查與採證，駕駛員警酒測值為0。三重分局強調，全案將秉持客觀、公正立場，全力配合檢察官調查，釐清事故原因及相關責任。
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612113111142.jpg"></div>
 
-三重分局也於第一時間指派專人陪同家屬，後續將全力協助家屬處理喪葬及相關事宜。同時將持續關懷同仁身心狀況，適時提供心理支持及必要協助。
+<div align="center"><img src="https://www.cts.com.tw/data/images/78/4c/49/3d/784c493d743ff7aa7823ef9c97d81527.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115308.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612243115491.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115307.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F5c%2F28%2F0a%2F7e%2F5c280a7e9f6d6afb38869bc8cd1a47b0.webp&q=75"></div>
-
-標籤：車禍、警車、騎士
-
-
----
-### 捷運動物園站地下停車場　12月31日晚間7點後結束營運 - 生活
-
-*2026-12-23 11:15｜華視新聞網*
-
-捷運動物園站地下停車場 12月31日晚間7點後結束營運
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fd2%2F16%2Fb6%2F1b%2Fd216b61ba89bf009cb95ef2385966dc1.webp&q=75"></div><p align="center"><em>圖 / 北市動物園</em></p>
-
-台北市立動物園今（23）日表示，為配合捷運環狀線南環段 Y01 站及「生態主題園區及周邊停車場 BOT/OT 案」開發案的地下共構工程，位於該基地的「捷運動物園站地下停車場」 將於 2026 年 12 月 31 日晚間 7 點後 正式關閉並停止營運，以全面封閉基地進行地下共構工程施工。園方提醒，開車前來動物園的遊客們，請利用動物園站堤外停車場及捷運木柵機廠停車場，更鼓勵遊客們選擇便利、環境友善的綠色交通，搭乘捷運、公車前來動物園。 圖 / 北市動物園
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb4%2Fd3%2F96%2Fdc%2Fb4d396dcbbe59b3133df30cb7e270a00.webp&q=75"></div>
-
-動物園指出，原鄰近台北市立動物園的「園外服務中心（Zoo Mall）」於 2014 年停用拆除後，闢為保育公園及水舞廣場等公園綠地，其地下一、二層停車場仍由委託單位營運持續對外提供停車服務。今為配合捷運環狀線南環段 Y01 站及台北市政府推動該基地的「生態主題園區及周邊停車場 BOT/OT案」開發案的地下共構工程，需全面封閉基地進行下構施工，因此原位於基地內的「捷運動物園站地下停車場」（位於文山區新光路二段28號）委外廠商將自 2026 年 12 月 31 日夜間 7 點正式結束營業並於同日清空停車場不再開放。
-
-動物園說，遊客如需開車前來動物園或搭乘貓空纜車，可利用鄰近停車場：位於新光路二段捷運動物園站堤外停車場（河川高灘地），為目前最近的平面大型停車空間，平假日皆有開放。
-
-動物園提到，捷運木柵機廠停車場，位於萬福橋頭附近，僅限例假日開放（採計次收費），步行至動物園約 8 至 10 分鐘。
-
-動物園提醒，開車前來動物園的遊客，乘客可下車的位置地點也改至動物園大門出口處，捷運動物園站下方因施工車道縮減、改道無法臨停，還請開車前來的駕駛朋友記得放慢速度、停看聽。
-
-動物園說，位於捷運動物園站後方區域的機車停車格，目前仍維持開放提供停放機車。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc1%2Fd6%2F91%2Ffa%2Fc1d691facc5d10871b29848439f8e5d4.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fe2%2F20%2F5e%2F7b%2Fe2205e7bc837dd62b6a12d5198f30d6b.webp&q=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115408.jpg"></div>
-
-標籤：動物園、台北、停車場、北市動物園
-
-
----
-### 週五全台氣溫驟降　元旦還有一波冷空氣「北部恐有雨」 - 氣象
-
-*2026-12-23 11:50｜華視新聞網*
-
-週五全台氣溫驟降 元旦還有一波冷空氣「北部恐有雨」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F01%2F18%2F80%2F9b%2F0118809b851f6f9f44f1352f779e75b6.webp&q=75"></div><p align="center"><em>(圖/氣象署)</em></p>
-
-本週五(25日)首波強烈大陸冷氣團南下，有機會達到寒流等級，中央氣象署表示，最冷時段落在週六(26日)晚間到週日(27日)清晨，全台各地都有可能降到10度低溫。這波冷空氣預計影響到下週一(28日)清晨，到了31日至元旦預估有另一波冷空氣報到。
-
-氣象署表示，週五強烈大陸冷氣團或寒流南下，中部以北及東北部氣溫下降，其他地區入夜後氣溫明顯下降，這波冷空氣最冷時段落在週六晚間到週日清晨，中部以北及宜蘭低溫9至11度，南部及花東12至14度，澎湖15至16度，金門10至11度，馬祖8至9度。氣象署提醒，南部及台東局部地區也可能出現10度低溫。
-
-降雨方面，週五、週六水氣偏多，北部、東半部地區及恆春半島有局部短暫雨，中南部山區亦有零星短暫雨。週日轉為乾冷天氣，東半部地區及恆春半島有零星短暫雨，其他地區為多雲到晴。
-
-到了下週一強烈大陸冷氣團或寒流減弱，各地早晚天氣仍寒冷，白天起氣溫回升。而環境持續轉乾，各地大多為多雲到晴。不過到了下週四(31日)至明年1月1日，將有另一波冷空氣南下，北部、東北部及東部天氣轉涼；北部、東半部地區及恆春半島有局部短暫雨，其他地區為多雲到晴。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F89%2F46%2F9c%2F1b%2F89469c1b85cf18356428d5ad614c1050.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F85%2F89%2F34%2F01%2F8589340148d3db4362077ef5fedefdef.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F83%2F25%2Fe3%2F9f%2F8325e39fce6abf6ce6541a386a74c799.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fab%2Fdc%2F5e%2Fbe%2Fabdc5ebed0a2882cf2c6714e5dcdb831.webp&q=75"></div>
-
-標籤：寒流、跨年、天氣、冷氣團、降溫、氣象
+標籤：便當、花蓮、丼飯、棄單
 
 
 ---
@@ -178,7 +114,7 @@
 
 *2026-12-24 20:05｜華視新聞網*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115679.jpg&q=75"></div><p align="center"><em>大S信義區豪宅3.4億賣出 持有約10年.賠售2020萬</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115679.jpg"></div><p align="center"><em>大S信義區豪宅3.4億賣出 持有約10年.賠售2020萬</em></p>
 
 已故藝人大S徐熙媛，在生前2016年，購入位在信義計劃區的豪宅台北信義，以3億4168萬元轉售了，與購入價格相比，賠售2千多萬元。對此專家也分析，有些屋主繼承取得房產，為了避免家產、遺產等爭議，可能會急於拋售，這樣的物件，通常價格上也會比較有議價空間。
 
@@ -188,11 +124,11 @@
 
 房產專家賴志昶說：「在繼承取得這樣子的物件之後呢，有可能會有一些家產啊，或者說遺產的爭議，那在這種情況之下呢，他如果急於脫手，他就可能會在價格上面，會有相當大的議價空間。」明星動向外界關注，生前持有的豪宅如今賠價轉售，背後原因也引發粉絲好奇。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610063086706.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610063086706.jpg"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115656.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115657.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115657.jpg"></div>
 
 標籤：豪宅、大s、賠售
 
@@ -202,7 +138,7 @@
 
 *2026-12-24 14:07｜華視新聞網*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc4%2F19%2Ff8%2F7e%2Fc419f87ea52fb6adeaa2a1c76622f5d5.webp&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc4%2F19%2Ff8%2F7e%2Fc419f87ea52fb6adeaa2a1c76622f5d5.webp&q=75"></div>
 
 磊山保經2026年在企業治理、財務管理、數位創新、人才培育、品牌傳播及社會責任等領域，共獲16項獎項及認證肯定，自2010年創立以來累計達160項。來自不同領域的肯定，不僅展現磊山各部門的專業實力，也反映企業多元且均衡發展的經營成果，其中，記錄《你 我 我們音樂會》的微電影《讓愛，成為彼此的光》，於12月22日獲頒「2026第十屆台北金鵰微電影展」網路最佳人氣獎，也是本屆唯一獲獎的保經公司。
 
@@ -226,7 +162,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612093110285.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612073109458.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612073109458.jpg&q=75"></div>
 
 標籤：公益
 
@@ -264,7 +200,7 @@
 
 學生說：「有些材料的話可以和家人一起學，比較傳統希望它能傳承下去。」憑著這股堅持與巧思，將傳統春仔花加入創新，更透過校園傳承，讓這門指尖上的老工藝，繼續綻放新生命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612243115712.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612243115712.jpg"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115703.jpg"></div>
 
@@ -278,25 +214,25 @@
 
 *2026-09-04 16:57｜華視新聞網*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/b3/74/04/9c/b374049c4ee736dd81b9972ea131efa3.webp"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
 
 電源雙雄台達電和光寶科，近期股價表現兩樣情！台達電漲幅壓抑，光寶科卻逆勢大漲，半年來漲幅將近一倍，讓不少台達電投資人感到無奈。資深分析師蔡明翰分析，不同屬性的投資人，就會做出不一樣的選擇，以目前盤勢來看，光寶科適合短線操作，長線還是選擇台達電。
 
 蔡明翰比對台達電和光寶科優勢並指出，台達電是AI電力基礎建設龍頭，台達電護城河較深且廣，盈餘能見度高；光寶科集中於特定強勢產品，盈餘快速改善但波動較大。他進一步解釋，光寶科因為現在基期低，所以相對比較有成長空間，但波動也會因此變大。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2Fc9%2Fa7%2Ff7%2F56c9a7f7eb6f129b5b88145d3ae7c7ec.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/56/c9/a7/f7/56c9a7f7eb6f129b5b88145d3ae7c7ec.webp"></div>
 
 從未來預估獲利成長幅度來看，資料顯示，台達電去年EPS成長幅度是70%，2026年再成長77%，甚至到2027年還有58.5%的成長幅度；光寶科2025年EPS成長幅度是27%，2026年成長52%，2027年成長13.5%。以目前的預估來看，長線來看，台達電是較有成長潛力，光寶科則是反映今年營收的成長。
 
 蔡明翰建議，剛進買進台達電的投資人，若是閒錢這筆資金最好抱到年底，相對來說風險會比較低，如果只是1-2週的時間，短線較難獲利。總結而言，短線可考慮光寶科，長線則建議選擇市占率高且技術層次較佳的台達電。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/9c/dd/bd/bd/9cddbdbd22b3b6add211a92a895eb033.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/08/43/d8/d7/0843d8d77eac5b29a7a20afbc211919d.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/4a/bc/7d/19/4abc7d19a49365468cb4b9555476a3d6.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115679.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115679.jpg"></div>
 
 標籤：台達電、盧燕俐、鈔錢部署
 
@@ -370,11 +306,11 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202602/20260228-1266964.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612233115260.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612233115260.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115247.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115247.jpg"></div>
 
 標籤：宜蘭、環境、博覽會、永續
 

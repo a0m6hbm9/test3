@@ -162,6 +162,10 @@ Malaysia's King instructed UMNO Ministers and deputy ministers this morning to r
 
 也有家长趁着学校假期，带孩子到乌节路走走。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/xmas_1.jpeg?w=1200&ssl=1&quality=75"></div>
+
+乌节路平安夜圣诞派对热闹登场，吸引大批海内外访客到场同欢共乐。（图：李怡桦）
+
 一名带着爱犬到场的公众说：“这里的气氛很好，人潮又多，我的狗狗也开心。带我的狗狗拍拍照，然后逛逛、看看。”
 
 来自文莱的访客则表示，相较于文莱，新加坡的圣诞气氛更为热闹，他们特地前来欣赏漂亮的灯饰，感受这里的佳节气氛。
@@ -354,7 +358,7 @@ ACRES发布的视频显示 ，这只八哥双脚被绳子绑住，倒挂在吊�
 
 
 ---
-### Zig明年也调高平台费 从每趟最高1.30元增至1.70元
+### Zig明年也调高平台费 每趟最高1.30元增至1.70元
 
 *2026-12-24 16:54｜8world*
 
@@ -368,9 +372,9 @@ Zig表示，平台费上涨是为了应付增加的公积金缴交额及工伤�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fwhatsapp_image_2026-12-24_at_4.57.51_pm.jpeg%3Fitok%3DAQH9cUUQ&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/595001783_859960903082756_5825174477106457440_n.jpg?w=1200&ssl=1&quality=75"></div>
 
-继Grab之后，康福德高旗下的召车平台Zig将从明年1月1日起调高平台费，从目前每趟订单的1元至1.30元，上调至1.30元至1.70元。(图：Facebook/全国私人出租车司机协会)
+Zig明年也调高平台费。（图：Facebook/Zig）
 
 继Grab之后，康福德高旗下的召车平台Zig将从明年1月1日起调高平台费，从目前每趟订单的1元至1.30元，上调至1.30元至1.70元。
 
@@ -379,6 +383,10 @@ Zig说，调高平台费是为了应付《平台人员法令》下增加的公�
 Zig新加坡点对点交通业务主管Michael Huang表示，调整平台费有助于确保乘客所依赖的司机在工作时获得更完善的保障，并为退休做好准备。
 
 “我们将继续致力于为乘客提供安全可靠的乘车服务，同时保障司机的长期福祉，为双方打造一个可持续发展的平台。”
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/whatsapp_image_2026-12-24_at_4.57.51_pm.jpeg?w=1200&ssl=1&quality=75"></div>
+
+继Grab之后，康福德高旗下的召车平台Zig将从明年1月1日起调高平台费，从目前每趟订单的1元至1.30元，上调至1.30元至1.70元。(图：Facebook/全国私人出租车司机协会)
 
 《8视界新闻网》早前报道 ，Grab已宣布将从明年1月1日起调高平台与合作伙伴费（Platform and Partner Fee），其中召车服务的平台与合作伙伴费将从1.20元增至1.40元，配送服务则从0.60元增至0.70元。
 

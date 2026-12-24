@@ -38,11 +38,11 @@ A country music superstar, a British cinema icon and a US civil rights pioneer a
 
 
 ---
-### Scammers target mum of six-year-old with childhood dementia by fundraising in her name
+### Nasa shares image of 'Christmas Tree' star cluster
 
-*2026-12-24 09:11*
+*2026-12-24 14:22*
 
-Tate McDaid has Sanfilippo syndrome, and his story appeared online in an unauthorised fundraiser.
+The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.
 
 
 ---
@@ -51,14 +51,6 @@ Tate McDaid has Sanfilippo syndrome, and his story appeared online in an unautho
 *2026-12-24 15:31*
 
 Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.
-
-
----
-### Australian mainland set for first white Christmas in 20 years
-
-*2026-12-24 11:29*
-
-Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.
 
 
 ---
@@ -78,11 +70,19 @@ Ex-armed forces minister Al Carns hopes a £50,000 reward will make the thieves 
 
 
 ---
-### Sale of Meta smart glasses banned in Netherlands
+### Tube strike on New Year's Eve called off
 
-*2026-12-24 12:32*
+*2026-12-24 16:51*
 
-Meta said it would appeal, saying the decision was based on "an incorrect assessment" of its products and privacy protections.
+The day of industrial action by the TSSA union would have affected services on the Piccadilly line.
+
+
+---
+### Australian mainland set for first white Christmas in 20 years
+
+*2026-12-24 11:29*
+
+Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.
 
 
 ---
@@ -118,11 +118,11 @@ Restoration work at one of Christianity's holiest sites is expected to be comple
 
 
 ---
-### Are female athletes being left behind in battle for brand power?
+### 'I feel like an alien' says Zoella as she returns to YouTube
 
-*2026-12-24 06:15*
+*2026-12-24 11:35*
 
-Just 16 of SportsPro's annual list of 50 most marketable athletes were women - BBC Sport looks at why that is and what can be done to close the gap.
+Zoe Sugg suddenly stopped posting in 2025 and acknowledged her millions of fans will "have questions".
 
 
 ---
@@ -150,11 +150,11 @@ From roads and supermarkets to GPs and dentists, here's all you need to know abo
 
 
 ---
-### Meet the supermarket bargain hunters doing Christmas dinner for under £20
+### One in four Church of England senior bishop posts vacant at Christmas
 
-*2026-12-15 15:14*
+*2026-12-24 06:00*
 
-As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.
+The Church is facing accusations that the appointment system is gridlocked by political differences.
 
 
 ---
@@ -166,6 +166,30 @@ The traditional meat auction draws hundreds of people every year hoping to bag a
 
 
 ---
+### Belgium's king uses Christmas message to call for end to political crisis
+
+*2026-12-24 16:58*
+
+King Philippe accuses "partisan interests" of prevailing over "the common good" in his speech following the resignation of the prime minister.
+
+
+---
+### Scammers target mum of six-year-old with childhood dementia by fundraising in her name
+
+*2026-12-24 09:11*
+
+Tate McDaid has Sanfilippo syndrome, and his story appeared online in an unauthorised fundraiser.
+
+
+---
+### Man arrested after teenager found fatally stabbed at car accident scene
+
+*2026-12-24 16:28*
+
+Police and the London Ambulance Service were called to reports of a car accident in Greenwich on Tuesday.
+
+
+---
 ### UK could see one of its warmest Christmas Days on record
 
 *2026-12-24 13:22*
@@ -174,43 +198,19 @@ Exceptionally mild weather could see temperature records broken in parts of the 
 
 
 ---
+### Sale of Meta smart glasses banned in Netherlands
+
+*2026-12-24 16:40*
+
+Meta said it would appeal, saying the decision was based on "an incorrect assessment" of its products and privacy protections.
+
+
+---
 ### Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover
 
 *2026-12-24 15:28*
 
 Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.
-
-
----
-### Nasa shares image of 'Christmas Tree' star cluster
-
-*2026-12-24 14:22*
-
-The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.
-
-
----
-### 'I feel like an alien' says Zoella as she returns to YouTube
-
-*2026-12-24 11:35*
-
-Zoe Sugg suddenly stopped posting in 2025 and acknowledged her millions of fans will "have questions".
-
-
----
-### Boys, 15, face attempted murder charges over shooting
-
-*2026-12-24 15:13*
-
-The pair are also accused of several other crimes following the shooting in Alum Rock.
-
-
----
-### One in four Church of England senior bishop posts vacant at Christmas
-
-*2026-12-24 06:00*
-
-The Church is facing accusations that the appointment system is gridlocked by political differences.
 
 
 ---
@@ -246,19 +246,19 @@ Asa Tribe misses England training on Thursday and is a doubt to play in the seco
 
 
 ---
+### 'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal
+
+*2026-12-24 16:25*
+
+Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to £10m on 1 January.
+
+
+---
 ### Is Barrett the biggest signing in Prem history?
 
 *2026-12-24 15:50*
 
 BBC Sport analyses Beauden Barrett's move to Bristol - and you can have your say on the biggest signings down the years.
-
-
----
-### Norwich name Tomasson head coach in Clement's absence
-
-*2026-12-24 12:00*
-
-Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement undergoes treatment for cancer.
 
 
 ---
