@@ -154,50 +154,6 @@
 
 
 ---
-### Tiga mangsa bot karam ditemui di perairan Tanjung Sepang
-
-*2026-12-23 14:17｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-23T204834.336.jpg&q=75"></div>
-
-KUCHING, 23 Dis: Tiga mangsa bot karam di perairan Tanjung Sepang, Santubong di sini, berjaya ditemui menerusi operasi mencari dan menyelamat (SAR) yang diaktifkan hari ini.
-
-Ketua Polis Daerah Kuching, ACP Alexson Naga anak Chabu berkata, operasi SAR itu dilaksanakan dengan kerjasama pelbagai agensi termasuk Jabatan Bomba dan Penyelamat Malaysia (JBPM), Angkatan Pertahanan Awam Malaysia (APM), Polis Diraja Malaysia (PDRM), Pasukan Gerakan Marin, Pasukan Gerakan Udara dan Agensi Penguatkuasaan Maritim Malaysia (APMM), selain bantuan orang awam.
-
-“Ketiga-tiga mangsa berjaya ditemui kira-kira jam 8.25 pagi hasil bantuan serta maklumat yang disalurkan orang awam.
-
-“Usaha membawa pulang mangsa ke jeti berhampiran sedang giat dijalankan,” katanya dalam kenyataan hari ini.
-
-Dalam pada itu, beliau menasihatkan orang ramai supaya sentiasa berwaspada dan mengutamakan keselamatan diri serta keluarga ketika menghadapi musim tengkujuh dan Monsun Timur Laut.
-
-“Orang ramai turut dinasihatkan mengelakkan aktiviti di kawasan pantai ketika laut bergelora, ombak besar dan arus deras serta sentiasa mematuhi arahan pihak berkuasa,” ujarnya.
-
-Individu yang mempunyai maklumat berkaitan kejadian diminta menghubungi Ketua Polis Balai Santubong, Sub Inspektor Steward Albert menerusi talian 013-7595095 atau hadir ke balai polis berhampiran.-TVS
-
-
----
-### Ops Krismas: JPJ pantau kesiapsiagaan kenderaan perdagangan
-
-*2026-12-23 13:14｜TVS*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-19.31.53.jpeg?w=800&ssl=1&quality=75"></div>
-
-SRI AMAN, 23 Dis: Jabatan Pengangkutan Jalan (JPJ) Cawangan Sri Aman mengadakan pemeriksaan dan pemantauan di PUSPAKOM Cawangan Sri Aman bagi memastikan bas ekspres dan lori mematuhi piawaian keselamatan teknikal sempena Ops Krismas 2026.
-
-Menurut kenyataan JPJ Sarawak, pemeriksaan itu bertujuan memastikan kesiapsiagaan serta kelancaran pemeriksaan teknikal kenderaan menjelang cuti sekolah dan sambutan perayaan Krismas.
-
-“Selain itu, lawatan berkenaan turut menjadi platform mempererat kerjasama strategik serta jaringan komunikasi antara JPJ Sri Aman dengan PUSPAKOM dalam aspek keselamatan jalan raya.
-
-“Tumpuan utama diberikan kepada pemeriksaan teknikal kenderaan perkhidmatan awam, khususnya bas ekspres serta kenderaan barangan seperti lori bagi memastikan semua kenderaan yang beroperasi berada dalam keadaan selamat dan mematuhi piawaian ditetapkan,” kata kenyataan itu.
-
-Lawatan itu turut dihadiri Raja Khairi Afizan Raja Zainal Abidin yang mewakili JPJ Sri Aman dan Pengurus Cawangan PUSPAKOM Sri Aman, Au Kuok Seng.
-
-JPJ Sarawak menegaskan komitmen untuk terus meningkatkan kerjasama dengan agensi berkaitan bagi memastikan kenderaan yang menggunakan jalan raya sentiasa berada dalam keadaan selamat serta mematuhi peraturan.
-
-Usaha itu diharap dapat membantu mengurangkan risiko kemalangan jalan raya sepanjang musim perayaan, khususnya ketika peningkatan pergerakan pengguna jalan raya sempena sambutan Krismas.-TVS
-
-
----
 ### The Cats sasar tambah empat pemain baharu
 
 *2026-12-23 23:37｜Amirah Shawel*
@@ -228,81 +184,105 @@ Bagaimanapun tuan rumah tidak berputus asa untuk bangkit dengan kemenangan berga
 
 
 ---
-### Enam disabit bersalah atas kematian Maradona
+### Kesilapan mudah punca The Cats kecundang
 
-*2026-12-23 13:52｜Bernama*
+*2026-12-24 00:30｜Amirah Shawel*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-23T215136.475.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-FB-KUCHINGCITY-AIDILSHARINSAHAK.jpg?w=800&ssl=1&quality=75"></div>
 
-BUENOS AIRES, 23 Dis: Sebuah mahkamah Argentina mendapati enam petugas kesihatan bertanggungjawab secara jenayah atas kematian ikon bola sepak Diego Maradona pada 2020, serta menjatuhkan hukuman penjara sehingga 10 tahun, pada Selasa, lapor Xinhua.
+KUCHING, 24 Dis: Ketua Jurulatih Kuching City FC, Aidil Sharin Sahak meluahkan kekecewaan selepas pasukannya mensia-siakan kelebihan dua gol sebelum tewas 3-2 kepada Terengganu FC (TFC) dalam aksi Liga Super, malam tadi.
 
-Keputusan sebulat suara di San Isidro, utara Buenos Aires itu menamatkan perbicaraan yang berlangsung selama lapan bulan.
+Beliau menyifatkan tiga jaringan yang dilepaskan kepada pasukan lawan sebagai kesilapan yang sepatutnya boleh dielakkan.
 
-Perbicaraan terdahulu yang bermula pada Mac 2025 telah dibatalkan selepas Hakim Julieta Makintach melanggar peraturan mahkamah kerana terlibat dalam sebuah dokumentari tanpa kebenaran.
+Menurutnya, dua gol yang dibolosi berpunca daripada kegagalan pemain mengawal bola muntah penjaga gol, manakala satu lagi jaringan hadir menerusi sepakan penalti.
 
-Maradona, kapten pasukan Argentina yang menjuarai Piala Dunia 1986, meninggal dunia pada 25 Nov 2020 pada usia 60 tahun.
+“Dua jaringan mudah dan satu sepakan penalti tidak sepatutnya berlaku kerana apabila saya melihat semula rakaman video, bola sudah keluar.
 
-Beliau mengalami kegagalan jantung di sebuah rumah sewa di Tigre, dua minggu selepas dibenarkan keluar dari hospital susulan pembedahan membuang darah beku di otaknya.
+“Jika dilihat pada dua gol yang kita bolosi, ia berpunca daripada bola muntah penjaga gol,” katanya.
 
-Panel tiga hakim mensabitkan pakar bedah saraf Leopoldo Luque, 45, pakar psikiatri Agustina Cosachov, 41, dan penyelaras penjagaan kesihatan swasta Nancy Forlini atas kesalahan membunuh dengan niat bersyarat.
+Beliau berkata demikian pada sidang media selepas aksi Liga Super antara TFC dan Kuching City FC di Stadium Sultan Mizan Zainal Abidin, Gong Badak, malam tadi.
 
-Di bawah undang-undang Argentina, kesalahan itu terpakai apabila defendan dapat menjangkakan bahawa tindakan atau kecuaian mereka boleh menyebabkan kematian, namun tetap menerima risiko berkenaan.
+Aidil turut membangkitkan kemungkinan faktor keletihan dan kehilangan konsentrasi dalam kalangan pemain susulan jadual perlawanan yang padat serta aksi berturut-turut.
 
-Luque, yang merupakan doktor peribadi Maradona, dijatuhi hukuman penjara 10 tahun, Cosachov sembilan tahun dan Forlini lapan tahun.
+Bagaimanapun, beliau menegaskan keputusan 3-2 itu tidak mencerminkan prestasi sebenar pasukannya dan berpendapat Kuching City sepatutnya mampu memperoleh keputusan lebih baik.
 
-Ketiga-tiga mereka turut dilarang daripada mengamalkan perubatan dan menjalankan tugas profesional berkaitan sepanjang tempoh hukuman berkenaan.
+“Saya tidak tahu jika mereka penat atau hilang tumpuan, saya kasihan melihat mereka. Keputusan itu tidak mencerminkan prestasi dan saya rasa perlawanan ini tidak sepatutnya berakhir begitu,” katanya.
 
-Mahkamah turut mensabitkan tiga lagi tertuduh atas kesalahan lebih ringan iaitu menyebabkan pematian orang tanpa niat.
-
-Pakar psikologi ketagihan Carlos Diaz menerima hukuman penjara empat tahun, manakala penyelia kejururawatan Mariano Perroni, 45, dan jururawat syif malam Ricardo Almiron masing-masing dijatuhi hukuman penjara tiga tahun yang ditangguhkan.
-
-Kesemua enam tertuduh kekal bebas sementara menunggu proses rayuan.
-
-Seorang lagi doktor, Pedro Di Spagna, dibebaskan pada Oktober lepas selepas pihak pendakwaan dan peguam keluarga menggugurkan pertuduhan terhadapnya.
-
-Tertuduh kelapan, bekas jururawat Dahiana Gisela Madrid, berdepan perbicaraan juri secara berasingan.
-
-Berdasarkan keterangan daripada lebih 70 saksi, pihak pendakwaan mendakwa rumah berkenaan tidak dilengkapi peralatan perubatan asas termasuk defibrilator, yang dikatakan boleh menyelamatkan nyawa Maradona.
-
-“Ia sepatutnya seperti sebuah wad hospital yang disediakan di dalam rumah,” kata Pendakwa Raya Patricio Ferrari dalam hujah penutupnya. Sebaliknya, beliau berhujah Maradona terpaksa menanggung “pengurusan penjagaan perubatan yang paling tidak memadai dan melulu dalam sejarah”.
-
-Anak-anak perempuan Maradona memberi keterangan bahawa para doktor telah berjanji akan menyediakan sokongan perubatan penuh daripada pihak penanggung insurans, termasuk sebuah ambulans. “Tiada satu pun perkara itu berlaku,” kata anak sulungnya, Dalma, kepada mahkamah.
-
-Kesemua tertuduh menafikan tanggungjawab dengan saling menyalahkan antara satu sama lain serta menyifatkan bintang bola sepak itu sebagai pesakit yang sukar dikendalikan. Francisco Oneto, seorang daripada peguam Luque, menyifatkan keputusan itu sebagai “tidak masuk akal”.
-
-Ketika keputusan dibacakan, Dalma dan Gianinna Maradona menangis serta memeluk ibu mereka, Claudia Villafañe.
-
-“Kami merasakan keputusan ini juga membolehkan beliau bersemadi dengan tenang, dan membolehkan kami cuba meneruskan kehidupan tanpa beban berat yang dipikul sehingga hari ini bagi menuntut keadilan untuknya,” kata Dalma kepada pemberita di luar mahkamah.
-
-Adiknya, Gianinna, meluahkan rasa lega bercampur sedih. “Tiada apa yang dapat mengembalikannya; hidup tanpa beliau adalah satu kesedihan yang amat mendalam,” katanya.
-
-Verónica Ojeda, ibu kepada anak lelaki bongsu Maradona, Diego Fernando Maradona, berkata keadilan telah ditegakkan. “Para hakim telah melaksanakan tugas yang hebat,” katanya kepada pemberita.
-
-Mario Baudry, peguam yang mewakili seorang daripada anak Maradona, turut menyambut baik keputusan itu. “Kami benar sejak hari pertama, apabila saya katakan Diego telah dibunuh. Saya berpuas hati,” katanya.
-
-Di luar mahkamah, orang ramai bersorak di bawah kain rentang bertulis “Justice for Diego” dengan kebanyakannya memakai jersi Argentina dan Boca Juniors. -TVS
+Dalam aksi berkenaan, Kuching City mendahului 2-0 pada babak kedua sebelum TFC bangkit meledak tiga gol untuk memastikan kemenangan 3-2 di hadapan penyokong sendiri. – TVS
 
 
 ---
-### IPD Mukah perkukuh budaya kerja dedikasi
+### Polis siasat kes rumah di Bau diroboh tanpa kebenaran
 
-*2026-12-23 14:01｜TVS*
+*2026-12-24 03:12｜TVS*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-19.31.55-1.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-BAU-POLIS-RUMAH.jpg?w=800&ssl=1&quality=75"></div>
 
-MUKAH, 23 Dis: Budaya kerja penuh dedikasi perlu difahami dan dihayati seluruh warga Ibu Pejabat Polis Daerah (IPD) Mukah bagi memastikan penyampaian perkhidmatan kepolisan lebih berkesan.
+BAU, 24 Dis: Seorang pemilik rumah mengalami kerugian kira-kira RM100,000 selepas kediamannya di Jalan Dahan Estate, Bau, dirobohkan sepenuhnya tanpa pengetahuan dan kebenarannya, petang semalam.
 
-Ketua Polis Daerah Mukah, Superintendan Jame Reis berkata, setiap bahagian perlu menyahut arahan Pesuruhjaya Polis Sarawak dengan mengamalkan budaya kerja berkenaan dalam melaksanakan tanggungjawab masing-masing.
+Kejadian disedari pengadu kira-kira jam 3.20 petang ketika tiba di rumah miliknya sebelum mendapati kediaman berkenaan telah dirobohkan.
 
-“Fahami dan patuhi setiap arahan semasa yang ditetapkan bagi memastikan kelancaran pentadbiran serta keberkesanan operasi kepolisan,” katanya.
+Ketua Polis Daerah Bau, Superintendan Mohd Haide A. Rahman berkata, rumah berkenaan dibeli pengadu pada 2019 bersama sebidang tanah berkeluasan kira-kira 6.25 ekar.
 
-Beliau berkata demikian ketika sesi perjumpaan dan amanat bersama Ketua Bahagian serta Ketua Polis Balai IPD Mukah yang berlangsung di Bilik Mesyuarat IPD Mukah, hari ini.
+Menurutnya, siasatan awal mendapati rumah tersebut tidak didiami dan pengadu hanya mengunjunginya sekali-sekala.
 
-Program berkenaan turut dihadiri Timbalan Ketua Polis Daerah Mukah, DSP Pricha Azin, enam pegawai kanan polis serta tujuh pegawai rendah polis.
+“Pihak polis telah menjalankan pemeriksaan di tempat kejadian, mengambil gambar serta menyediakan rajah kasar bagi membantu siasatan.
 
-Beliau berkata, sesi itu turut menjadi platform untuk meningkatkan komunikasi, mengeratkan hubungan kerja serta menyelaraskan hala tuju pengurusan dan pentadbiran antara bahagian serta balai polis di bawah IPD Mukah.
+“Kes disiasat mengikut Seksyen 427 dan Seksyen 447 Kanun Keseksaan,” katanya dalam kenyataan hari ini.
 
-Terdahulu, program dimulakan dengan sesi pengenalan bersama Ketua Bahagian dan Ketua Polis Balai, laporan anggota Balai Polis Mukah serta lawatan ke pejabat IPD Mukah.-TVS
+Sehubungan itu, katanya, pihak polis mengingatkan orang ramai supaya menghormati hak milik harta benda pihak lain kerana sebarang tindakan menceroboh tanah, merosakkan atau merobohkan harta tanpa kebenaran boleh dikenakan tindakan undang-undang.
+
+“Pemilik tanah dan rumah yang tidak didiami turut dinasihatkan supaya melakukan pemantauan berkala serta memastikan dokumen berkaitan pemilikan harta disimpan dengan baik.
+
+“Orang ramai yang mempunyai maklumat berhubung kejadian itu diminta tampil membantu siasatan dengan menghubungi IPD Bau atau mana-mana balai polis berhampiran,” ujarnya. – TVS
+
+
+---
+### Mayat reput ditemukan dalam rumah di Jalan Matang
+
+*2026-12-24 06:53｜TVS*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-KUCHING-JBPM-MAYATREPUT.jpg?w=800&ssl=1&quality=75"></div>
+
+KUCHING, 24 Dis: Seorang individu ditemukan meninggal dunia dalam keadaan mayat telah reput di sebuah rumah di Inspire Villa, Jalan Matang, di sini, pagi tadi.
+
+Penemuan itu dibuat selepas pasukan bomba membantu pihak polis membuka pintu rumah berkenaan yang didapati berkunci bagi membolehkan pemeriksaan dan pencarian dilakukan.
+
+Menurut Pusat Gerakan Operasi (PGO) Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak, pihaknya menerima panggilan bantuan daripada polis pada jam 10.44 pagi.
+
+“Seramai tujuh anggota dari Balai Bomba dan Penyelamat (BBP) Padungan bersama sebuah jentera Fire Rescue Tender (FRT) dan sebuah Emergency Medical Rescue Services (EMRS) digerakkan ke lokasi.
+
+“Pasukan bomba tiba di lokasi pada jam 11 pagi dan berjaya membuka pintu rumah berkenaan bagi membolehkan pihak polis menjalankan pemeriksaan lanjut,” kata kenyataan itu.
+
+Hasil pemeriksaan bersama pihak polis menemukan seorang mangsa yang telah meninggal dunia dengan keadaan mayat dilaporkan sudah reput.
+
+Bagaimanapun, pihak bomba tidak menjalankan kerja-kerja mengangkat atau mengalihkan mangsa kerana bantuan operasi hanya melibatkan pembukaan pintu rumah.
+
+Operasi yang diketuai PBK I Muhammad Nuruddin Mohd Yunus itu dikawal pada jam 11.20 pagi sebelum ditamatkan sepenuhnya pada jam 11.42 pagi.
+
+Kes seterusnya diserahkan kepada pihak polis untuk tindakan dan siasatan lanjut. – TVS
+
+
+---
+### AirBorneo kendali penerbangan 11 negara ke Sukan SEA 2027
+
+*2026-12-24 05:33｜更新：2026-12-24 05:46｜Izzah Kamilah Yunus*
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Xw8BMQT0vo0/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+
+KUCHING, 24 Dis: Syarikat penerbangan milik Kerajaan Sarawak, AirBorneo dipilih sebagai syarikat penerbangan rasmi bagi Sukan SEA ke-34 yang bakal berlangsung pada 2027.
+
+Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, pelantikan itu menyaksikan AirBorneo akan menguruskan penerbangan atlet dari 11 negara yang mengambil bahagian dalam temasya sukan serantau berkenaan.
+
+“Saya amat berbangga kerana syarikat penerbangan AirBorneo milik Kerajaan Sarawak telah dipilih sebagai “Official Airline” bagi Sukan SEA ke-34 yang bermakna AirBorneo akan menguruskan pernerbangan ahli-ahli sukan daripada 11 negara yang bertanding kelak.
+
+“Peluasan rangkaian ini membuka ruang kepada peningkatan mobiliti rakyat, pelancongan, perdagangan, pelaburan dan hubungan perniagaan serantau yang dijangka akan membawa impak tambahan kepada ekonomi Sarawak pada masa hadapan,” kata beliau menerusi perutusan sempena Hari Krismas 2026 dan Tahun Baharu 2027 hari ini.
+
+Sarawak diberi kepercayaan sebagai tuan rumah bersama Sukan SEA ke-34 dan bakal menganjurkan 18 daripada 43 jenis sukan yang dipertandingkan, termasuk upacara pembukaan rasmi di Stadium Sarawak.
+
+Untuk rekod, AirBorneo memulakan penerbangan komersial antara Kuching dan Kuala Lumpur pada 20 Julai, disusuli penerbangan sulung ke Singapura pada 22 Julai 2026, bersempena sambutan Hari Sarawak 2026.
+
+Pada 13 November 2026, AirBorneo memperluas rangkaian penerbangannya ke Jakarta dan dijangka seterusnya ke Bangkok. – TVS
 
 
 ---
@@ -432,49 +412,11 @@ Terdahulu, program dimulakan dengan sesi pengenalan bersama Ketua Bahagian dan K
 
 
 ---
-### Hafizh buru hatrik, sedia guna jentera baharu musim 2027
-
-*2026-12-23 13:46｜Bernama*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/BER1574239_JB20_23122026_JDT_RACING-mpr.jpg?w=800&ssl=1&quality=75"></div>
-
-ISKANDAR PUTERI, 23 Dis: Pelumba JDT Racing Team, Hafizh Syahrin Abdullah bertekad mengekalkan rentak cemerlangnya bagi memburu gelaran hatrik pada saingan musim 2027 yang bakal membuka tirai di Litar Antarabangsa Chang, Buriram, Thailand pada April tahun depan.
-
-Juara keseluruhan individu dua musim berturut-turut (2025 dan 2026) itu berkata kejayaan merangkul gelaran individu serta kejuaraan berpasukan tahun ini menjadi pemangkin semangat utama buat dirinya dan pasukan untuk terus mendominasi pentas Asia.
-
-“Atas sokongan Pemangku Sultan Johor Tunku Mahkota Ismail, saya berjaya meraih gelaran juara keseluruhan individu dua tahun berturut-turut dan tahun pertama untuk kejuaraan berpasukan.
-
-“Walaupun apa sahaja boleh berlaku dalam perlumbaan, kita akan cuba merendah diri dan bekerja lebih keras kerana pasukan lain juga pasti akan melakukan penambahbaikan,” katanya.
-
-Beliau berkata demikian pada Majlis Sambutan Kejayaan JDT Racing Team dan Hafizh Syahrin Dalam Kejuaraan Asia Road Racing 2026 (ARRC) di Tangga Agung Stadium Sultan Ibrahim di sini, hari ini.
-
-Mengulas tentang persiapan musim baharu, Hafizh berkata pasukannya akan menggunakan jentera baharu, iaitu Ducati Panigale V4R 7G selepas tiga tahun menggunakan jentera sedia ada, yang turut dipamerkan ketika sesi perarakan di stadium.
-
-Beliau berkata pasukan itu dijadualkan menjalani ujian rasmi selama dua hari pada Februari depan, yang dijangka berlangsung sebelum bermulanya Ramadan, bagi menyesuaikan diri dengan jentera baharu dan memperkemas prestasi sebelum pusingan pertama di Buriram.
-
-“Struktur pasukan kita yang kukuh menyebabkan pihak Ducati memandang serius untuk memberikan sokongan kepada JDT Racing Team walaupun kita berstatus pasukan satelit.
-
-“Saya juga berterima kasih kepada kru teknikal, pihak pengurusan, prinsipal pasukan dan pengurus pasukan yang bekerja keras memastikan jalan kita lebih mudah,” katanya.
-
-Dalam pada itu, Hafizh tidak memandang ringan cabaran daripada pesaing lain, terutamanya pelumba daripada pengeluar berbeza, Honda, iaitu Nakarin Atiratphuvapat dan Kaito Toba, selain rakan sepasukannya sendiri, Andi Farid Izdihar.
-
-Beliau berkata Andi yang berjaya meraih dua podium tempat ketiga pada pusingan pertama musim ini memberikan persaingan yang sangat positif dalam pasukan.
-
-Sementara itu, Andi yang hanya sempat beraksi dalam enam pusingan musim ini akibat kecederaan menyifatkan kehadiran jentera baharu serta pengalaman luas Hafizh sebagai motivasi tambahan buat dirinya.
-
-“Untuk musim hadapan, saya dan Hafizh mempunyai ‘senjata’ baharu. Saya banyak belajar daripada pengalaman Hafizh dan pencapaian tahun ini menjadikan kami lebih bermotivasi untuk melakukan yang lebih baik,” kata Andi.
-
-Pengurus pasukan Steven Tan berkata kejayaan musim ini juga disumbangkan oleh Andi sebelum pelumba itu mengalami kecederaan selepas enam perlumbaan dan digantikan oleh juara Australia, Josh Walters.
-
-“Hal ini telah dirancang sejak tahun lepas dengan sasaran menjadi pasukan terbaik di Asia dan kami berjaya mencapainya pada 2026. Dengan disiplin dan pemahaman terhadap budaya JDT, kami yakin musim depan akan lebih baik,” katanya. -TVS
-
-
----
 ### 小型龙卷风突袭民都鲁 风速达每小时60公里
 
 *2026-12-24 08:27｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-RIBUT.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-RIBUT.jpg?w=800&ssl=1&quality=75"></div>
 
 （民都鲁24日讯）民都鲁昨午遭强风吹袭，相关视频在社交媒体广泛流传。大马气象局证实，这是由局部雷雨引发的小型龙卷风现象。
 
@@ -502,7 +444,7 @@ Pengurus pasukan Steven Tan berkata kejayaan musim ini juga disumbangkan oleh An
 
 *2026-12-24 08:22｜Jeeridyne*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-24T145858.595.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-24T145858.595.jpg?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡24日讯）巫统副主席拿督斯里佐哈里阿都甘尼率先表态，宣布将遵从国家元首苏丹依布拉欣陛下的谕令，继续留在联邦政府任职。
 
@@ -528,7 +470,7 @@ Pengurus pasukan Steven Tan berkata kejayaan musim ini juga disumbangkan oleh An
 
 *2026-12-24 05:12｜Wee Sing Chia*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-KUCHING-JBPM-MAYAT.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-KUCHING-JBPM-MAYAT.jpg?w=800&ssl=1&quality=75"></div>
 
 （古晋24日讯）在山都望丹绒瑟邦水域发生的沉船事故中，最后一名遇难者，34岁的哈菲兹证实身亡。其遗体于今早约10时成功从丹绒瑟邦附近的一处洞穴中移出。
 
@@ -560,7 +502,7 @@ Pengurus pasukan Steven Tan berkata kejayaan musim ini juga disumbangkan oleh An
 
 *2026-12-24 04:00｜Jeeridyne*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-FB-SULTANIBRAHIM-TITAH-02.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-FB-SULTANIBRAHIM-TITAH-02.jpg?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡24日讯）国家元首苏丹依布拉欣陛下谕令联邦政府全体部长和副部长继续留任，以确保国家政局稳定，维持政府正常运作。
 
@@ -588,7 +530,7 @@ Pengurus pasukan Steven Tan berkata kejayaan musim ini juga disumbangkan oleh An
 
 *2026-12-23 12:51｜Mui Chin Tay*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-60.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-60.jpg&q=75"></div>
 
 （美里23日讯）美里埔奕区候任议员俞小珊在成功捍卫该议席后，陆续重返第13届砂选举竞选期间曾走访的地点，亲自向居民及选民谢票。
 

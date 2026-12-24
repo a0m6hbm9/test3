@@ -1,10 +1,36 @@
+### 巨大魟魚游入台東美術館！「潮脊之嶼」地景藝術吸晶亮相
+
+*2026-12-24 19:29｜廖文琪*
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-file-1798078601.webp?w=800&ssl=1&quality=75"></div>
+
+【生活中心／台東報導】 台東 美術館 推出「潮脊之嶼」裝置藝術近日正式亮相，以深海鬼蝠魟為靈感，結合光影與環保打造城市景觀新亮點，藝術作品重現 南島 古老的跳島遷徙，領航者隨優雅魟魚穿越暗礁水道的傳說，邀請觀眾到現場體驗日夜變幻的獨特藝術氛圍。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-4-1.webp&q=50"></div><p align="center"><em>桃竹苗4千公頃金黃花海 油菜、向日葵接力迎新春</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-2026-1-1.webp&q=75"></div><p align="center"><em>北埔圖書館煥新增設客家藏書區 古秀妃：盼學子讀龍瑛宗認識家鄉</em></p>
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-isle-of-the-pelagic-ridge222027322.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>「潮脊之嶼」（Isle of the Pelagic Ridge），22日於台東美術館戶外展區正式亮相，將展2027年3月22日。台東縣政府提供</em></p>
+
+台東縣政府文化處推出藝術裝置「潮脊之嶼」（Isle of the Pelagic Ridge），22日傍晚於美術館戶外展區正式亮相，將深海中的鬼蝠魟（Manta）轉化為起伏的地質板塊，打造出一座兼具「生態綠化」與「節慶點燈」雙重面貌的移動森林，預計展至2027年3月22日。
+
+文化處表示，設置在草坪上造型流線的巨大藝術體，取自數千年泛南島領航者沿黑潮隨魟魚跳島遷徙的敘事，透過作品回溯台灣為大洋擴散起點海洋基因，並將魟魚胸鰭化為破浪而起的洋流山脊，展現承載生態基因、跨洋擴散與祖源記憶的航行方舟，為市區注入嶄新城市美化活水外，也展現南島文化的海洋基因，牽起土地、植物、光影與觀者之間的空間對話。
+
+《潮脊之嶼》白天是一座與自然共生環保裝置，魟魚背脊如島嶼土讓滋養生命與植物，選用耐旱植栽將自然編織進作品中；夜幕低垂時，巨大魟魚緩緩發亮，宛如歲末「節慶點燈」般的夢幻氛圍，《潮脊之嶼》化身為一件充滿詩意的地景光體，成為園區夜間溫柔指引，參觀民眾彷彿潛入一片發光的海域。
+
+文化處指出，「潮」代表海洋的動能與時間的節奏，「脊」是支撐生命的骨幹，「嶼」是我們立足的這片土地；《潮脊之嶼》將山海意象揉合於魟魚的雙翼之中，以此隨時間與自然環境持續流動的有機體向自然生態致敬，邀請在地人、旅人造訪停留，在日夜交替間深刻感受城市獨有的藝術氛圍，感受與島嶼呼吸頻率的全新體驗。
+
+標籤：Isle of the Pelagic Ridge、Manta、南島敘事、台東縣、地景藝術、城市夜景、戶外展區、潮脊之嶼、當代藝術、美術館
+
+
+---
 ### 高鐵新車假期線上開賣　預購2027年暑假享60天前優先劃位
 
 *2026-12-24 17:05｜洪藝晅*
 
 高鐵新車假期線上開賣 預購2027年暑假享60天前優先劃位 【洪藝晅／雲林崙背詔安腔】台灣高鐵今天宣布，推出新車假期「暑期尊享」及「暑期樂享」，首次開放線上預購，結合N700ST來回車票及住宿，即日起至明年2月28日，預購明年暑假行程享60天前優先劃位。 高鐵預計到2030年底24組新車將全數抵台，高鐵車隊規模上看58...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-24-96c300f9d516b57541634a21f872229e.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-96c300f9d516b57541634a21f872229e.webp?w=800&ssl=1&quality=75"></div>
 
 【洪藝晅／雲林崙背詔安腔】台灣高鐵今天宣布，推出新車假期「暑期尊享」及「暑期樂享」，首次開放線上預購，結合N700ST來回車票及住宿，即日起至明年2月28日，預購明年暑假行程享60天前優先劃位。
 
@@ -36,7 +62,7 @@ AI伺服器、高速網通需求足強，帶動台灣PCB產業成長，台灣電
 
 耶誕跨年健康不缺席 疾管署推愛滋自篩試劑買一送一 【黃盛源／新竹關西四縣腔】耶誕跨年浪漫狂歡，健康可別落單，疾管署今天宣布，即起至2027年1月5日期間，推出愛滋自我篩檢「買一送一」限時優惠，衛生福利部疾病管制署今天表示，自24日起至2027年1月5日止，展開歲末年初期間限定活動。民眾只要在「愛滋自我篩檢官方網站」下單...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-24-450913bec6d6bb7b28987dd85230be02.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-450913bec6d6bb7b28987dd85230be02.webp?w=800&ssl=1&quality=75"></div>
 
 【黃盛源／新竹關西四縣腔】耶誕跨年浪漫狂歡，健康可別落單，疾管署今天宣布，即起至2027年1月5日期間，推出愛滋自我篩檢「買一送一」限時優惠，衛生福利部疾病管制署今天表示，自24日起至2027年1月5日止，展開歲末年初期間限定活動。民眾只要在「愛滋自我篩檢官方網站」下單，並選擇超商取貨，支付1組試劑加物流費合計新台幣245元，就能一口氣帶回2組檢測試劑。民眾驗完只要上網登錄結果，還能額外領取1張免費試劑電子兌換券，可自用或轉贈親友。「若初篩結果不幸呈現陽性也不必慌張」，疾管署指出，只要盡速前往指定醫療院所進一步複驗，當次的就醫掛號費及部分負擔將由公費全額補助。疾管署呼籲，現今愛滋治療技術進步，只要感染者穩定接受治療，體內病毒量即可有效控制在測不到狀態，除可有效控制疾病外，科學亦已證實「愛滋病毒量測不到即不會透過性行為傳染（中央社）
 
@@ -54,13 +80,13 @@ AI伺服器、高速網通需求足強，帶動台灣PCB產業成長，台灣電
 
 *2026-12-24 15:27｜更新：2026-12-24 15:27｜簡琬真*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F01%2FB0004622_0.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/01/B0004622_0.jpg?w=800&ssl=1&quality=75"></div>
 
 【生活中心／綜合報導】追雪族預備！耶誕節將迎入冬以來最強大陸冷氣團，氣象專家吳德榮預估，明起各地氣溫驟降、越晚越冷，週末氣溫持續驟降，台南以北多個縣市最低10度以下，竹苗平地甚至降至6度以下，將創入冬低溫紀錄；太平山、拉拉山、合歡山、雪山等高山降雪機率高，反觀台北的大屯、七星山則是可遇不可求。
 
 中央大學大氣科學系兼任副教授吳德榮在氣象應用推廣基金會的「洩天機教室」專欄表示，最新歐洲（ECMWF）模式模擬顯示，明（25）天鋒面挾強冷空氣南下，北部、東半部地區及中南部山區先後轉有局部雨，各地氣溫驟降、越晚越冷。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-24-fb.webp&q=75"></div><p align="center"><em>本週連假前夕將結束溫暖日子，明天將迎耶誕節，預計更強冷空氣報到。翻攝報天氣 – 中央氣象署FB</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-fb.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>本週連假前夕將結束溫暖日子，明天將迎耶誕節，預計更強冷空氣報到。翻攝報天氣 – 中央氣象署FB</em></p>
 
 吳德榮指出，週六（26日）氣溫續降，各地整天寒冷，由北而南漸轉乾、西半部平地雨後多雲，山區及東半部仍有局部短暫雨；週日（27）至下週一（28日）清晨、各地轉晴冷。
 
@@ -70,7 +96,7 @@ AI伺服器、高速網通需求足強，帶動台灣PCB產業成長，台灣電
 
 吳德榮預估，依最新模式模擬顯示，週六（26日）台北上空的大氣、氣溫零度的高度降至1千公尺，意謂太平山、拉拉山及中部大山（合歡山、雪山…）降雪機率高，大屯、七星山頂雖也降至零度，但水氣已由濕轉乾，有霧淞、結霜發生的機率，飄雪則可遇不可求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-file-1797993495.webp&q=75"></div><p align="center"><em>聖誕元旦連假掀返鄉跨年潮 高鐵尖峰自由座恐等逾1小時</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-file-1797993495.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>聖誕元旦連假掀返鄉跨年潮 高鐵尖峰自由座恐等逾1小時</em></p>
 
 至於未來一週天氣走向，吳德榮則說明，下週一白天起至週二（29日）冷空氣減弱，氣溫回升，下週三（30日）水氣增多、有零星少量降雨的機率，下週四至週六（31至2日）另一波緩降型冷空氣逐漸南下，週六（2日）可降至大陸冷氣團或更強，模式調整中。
 
@@ -136,7 +162,7 @@ AI伺服器、高速網通需求足強，帶動台灣PCB產業成長，台灣電
 
 美中貿易休戰晶片戰未歇 學者：AI供應鏈迎接新挑戰 【黃盛源／新竹關西四縣腔】美國與中國同意將貿易休戰再延長6個月，不過晶片戰仍在持續，且監管觸角深入供應鏈。台經院景氣預測中心主任孫明德表示，這波晶片管制升級並非由川普發動，而是由美國國會主導，不過總統握有否決權，川普可能考量一旦簽署晶片管制法案，恐再度引發股市重挫，進...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-24-70795032309c3d3149987e24a577b298-scaled.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-70795032309c3d3149987e24a577b298-scaled.webp?w=800&ssl=1&quality=75"></div>
 
 【黃盛源／新竹關西四縣腔】美國與中國同意將貿易休戰再延長6個月，不過晶片戰仍在持續，且監管觸角深入供應鏈。台經院景氣預測中心主任孫明德表示，這波晶片管制升級並非由川普發動，而是由美國國會主導，不過總統握有否決權，川普可能考量一旦簽署晶片管制法案，恐再度引發股市重挫，進一步分析美國加大管制力道對於台灣供應鏈的影響，專家認為可分為兩層面，半導體產業方面，合規與否是其次，赴美投資壓力將增加；至於AI伺服器、組裝代工方面，專家表示，未來將面對合規成本上升、嚴格的客戶審查，一線大廠有能力應付繁雜的行政程序與成本。（中央社）
 
@@ -275,96 +301,6 @@ AI伺服器、高速網通需求足強，帶動台灣PCB產業成長，台灣電
 法國內政部表示，依據選舉法規，選民登記截止日期也同步提前到3月5號。
 
 標籤：天氣、普發現金、法國
-
-
----
-### 動保組織替馴鹿爭取「退休」　籲聖誕老人追蹤系統改用電動雪橇
-
-*2026-12-24 10:26｜於慶中*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-24-2026-1.webp&q=75"></div>
-
-【於慶中／綜合報導】美國動物保護組織「動物倫理待遇促進會」（PETA，即「善待動物組織」）上周二（15日）致函北美洲航空太空防衛司令部（NORAD）公共事務主任、美國空軍赫恩登上校（Col. David R. Herndon），要求該司令部在每年聖誕夜進行的「 NORAD追蹤聖誕老人 」（NORAD Tracks Santa）活動中，將傳統由馴鹿拉動的雪橇改為電動雪橇，讓「魯道夫」（Rudolph）等馴鹿「退休」。
-
-Hey @NoradSanta, take PETA’s advice: Give Santa’s sleigh a high-tech upgrade & retire the reindeer! 🦌🎅
-
-Reindeer are timid animals, not holiday props, & this kind switch could help steer kids away from cruel live-reindeer events.
-
-Reindeer deserve a magical Christmas, too! ✨ https://t.co/xcYJww2lzf
-
-— PETA (@peta) December 17, 2026
-
-PETA並在新聞稿中喊出「釋放魯道夫」（Release Rudolph）的口號，同時公開一張近未來風格的電動雪橇示意圖，圖中描繪藍色發光推進裝置、金色滑板與數位儀表板。
-
-綜合《euronews》與《Fox News》報導，PETA創辦人紐柯克（Ingrid Newkirk）在信中寫道：「請考慮將聖誕老人的雪橇推進到21世紀，為這個備受喜愛的聖誕老人追蹤活動進行一次歡樂改造，描繪聖誕老人駕駛一輛最先進的電動雪橇在天空中巡遊，而非由馴鹿拉動」。
-
-紐柯克指出，馴鹿是社會性群居動物，每年在苔原遷移可達一千英里以上，但在聖誕活動中被使用的真實馴鹿卻被綁綁、受到喧鬧人群騷擾，並被剝奪自由移動、覓食與與族群社交的機會，「為魯道夫加油的孩子們如果發現聖誕活動中使用的馴鹿被綁、受到喧鬧人群騷擾，並被剝奪自由移動、覓食與與族群社交的權利，將會心碎的」。
-
-紐柯克強調：「時代在變，傳統也應隨我們對與我們共享世界的動物理解加深而演進。將聖誕老人的交通工具更新為電動雪橇，既能讓聖誕魔法繼續翱翔，也能給魯道夫以及聖誕活動中常被使用的真實馴鹿一個應有的退休機會」，這項「微小但富有同情心的改變」可引導未來世代遠離支持涉及活體動物的有害節日活動，轉向「地球和平與對所有有感知生命的善意」。
-
-ONE MORE SLEEP! SANTA TAKES FLIGHT TOMORROW! 🎅🚨
-
-The countdown is almost over, and the day we’ve been waiting for all month is nearly here!
-
-Tomorrow, Santa will embark on his annual journey around the world, and NORAD will once again be tracking his travels as we celebrate our 71st year of this beloved holiday tradition.
-
-Over the past several weeks, we’ve taken you behind the scenes, challenged your knowledge with trivia, introduced you to the people who help make this tradition possible and explored the technology NORAD uses to track Santa.
-
-Above all, we’ve shared the Mission Behind the Magic — NORAD, defending North America 24 hours a day, seven days a week, 365 days a year.
-
-Now, it’s almost time for another unforgettable Christmas Eve!
-
-From first-time Santa trackers to families who have been joining us for generations, we can’t wait to share tomorrow with you.
-
-Share this post with your friends and family so everyone knows how to track Santa this Christmas Eve! 🎄❤️
-
-Track Santa with us TOMORROW, December 24!
-
-🌐 Visit https://t.co/Ytk25oNoYz
-
-📱 Download the NORAD Tracks Santa Claus app, available on the Apple App Store and Google Play.
-
-☎️ Call 1-877-HI-NORAD (1-877-446-6723) on Christmas Eve!
-
-For year-round information on NORAD’s mission, follow @NORADCommand
-
-— NORAD Tracks Santa (@NoradSanta) December 23, 2026
-
-PETA媒體關係協調人佩恩（Alex Payne）指出：「聖誕老人的馴鹿是虛構的，但聖誕活動中使用的真實馴鹿所受的痛苦卻是確鑿的現實。今年聖誕節能送給馴鹿的最佳禮物，就是讓牠們不必被當成活動道具，而是能自由地像馴鹿一樣生活」。
-
-PETA認為，NORAD追蹤系統中的馴鹿形象，會讓孩子們認為使用真實馴鹿的聖誕活動是可接受的，進而助長對動物的不當對待。PETA並在官方社群呼籲：「馴鹿是膽小的動物，不是節日道具，這項善良的轉變可幫助引導孩子遠離殘忍的活體馴鹿活動。馴鹿也應得一個神奇的聖誕節！」
-
-該組織今年11月24日也曾抗議紐約無線電城音樂廳（Radio City Music Hall）的聖誕表演使用活駱駝、羊與驢，3名活動志工因此被控干擾演出。
-
-Reindeer belong in nature with their herds, not penned or tethered for crowded Christmas displays. At these attractions, they can be denied proper nutrition, adequate space, and exercise 💔 Take action: https://t.co/lkxdQPXEVO https://t.co/1WJZC9DKKW
-
-— PETA (@peta) December 19, 2026
-
-NORAD公共事務主任赫恩登上校回應表示，該司令部無法控制聖誕老人的故事，這個故事遠早於NORAD於1958年成立之前就已存在。他強調：「我們仍致力於展現『魔法背後的任務』（Mission Behind the Magic），追蹤聖誕老人環遊全球的旅程。關於聖誕老人馴鹿的進一步問題，我們建議您向北極（North Pole）詢問」。
-
-NORAD在官方社群上也發布類似聲明，確認將繼續進行追蹤，並未表示會改變傳統形象。事實查核網站《Snopes》確認PETA確實提出此要求，評級為「真實」。
-
-NORAD的聖誕老人追蹤傳統始於1955年。當時稱為大陸防空司令部（CONAD）的單位接到一通孩子打來的電話，孩子原本想聯絡聖誕老人，卻因西爾斯百貨（Sears）廣告的電話號碼錯誤或撥錯，而打到司令部的緊急專線。值勤的舒普上校（Col. Harry Shoup）起初以為是惡作劇，後來決定配合，指示部屬告訴孩子們聖誕老人的位置。
-
-此後每年聖誕夜，NORAD都會追蹤聖誕老人。2024年有975名志工接聽約38萬通來電，追蹤網站瀏覽次數達3200萬次；一般年份平均約有超過一千名志工接聽近40萬通來電。
-
-國際媒體如《今日美國》（USA Today）與《獨立報》（The Independent）等皆報導此事，多數以事實陳述為主，並提及NORAD的回應。社群平台上則出現大量嘲諷聲音，許多用戶質疑PETA為何針對虛構或電腦動畫的馴鹿，例如有人留言：「當你們為了假馴鹿生氣時，你們怎麼能期望被認真對待？」
-
-PETA則回應：「聖誕傳統應激發對動物的善意，而非正常化牠們的剝削」。另有用戶表示這已「超越諷刺」，或質疑「你知道這只是動畫嗎？」整體而言，社群反應以不以為然與戲謔為主，而NORAD維持傳統的立場也獲得不少支持。
-
-PETA wants NORAD to give Rudolph and the rest of Santa’s reindeer an early retirement this Christmas.
-
-The animal rights group sent a letter to the military command asking it to overhaul its beloved Santa tracker by replacing the flying reindeer with an electric sleigh.
-
-In the Dec. 15 letter, PETA founder Ingrid Newkirk wrote: “Updating Santa’s vehicle to an electric sleigh would keep the Christmas magic soaring while giving Rudolph, and the real-world reindeer often used in holiday events, a well-deserved retirement.”
-
-The group even sent over a rendering of the proposed upgrade, featuring glowing blue propulsion systems, gold runners, and a digital dashboard.
-
-Why PETA wants NORAD to retire Rudolph and put Santa in an electric sleigh this Christmas: https://t.co/7WSSgogeYs
-
-— Fox News (@FoxNews) December 20, 2026
-
-標籤：北美洲航空太空防衛司令部、善待動物組織、聖誕節、追蹤聖誕老人、退休、釋放魯道夫、電動雪橇、馴鹿、魯道夫
 
 
 ---
@@ -1200,7 +1136,7 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-4-1.webp&q=50"></div><p align="center"><em>桃竹苗4千公頃金黃花海 油菜、向日葵接力迎新春</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-1-1.webp&q=55"></div><p align="center"><em>保存葉金萬派木工藝與蘇派交趾陶 苗栗「西湖天福宮」登錄歷史建築</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-1-1.webp?w=800&ssl=1&quality=60"></div><p align="center"><em>保存葉金萬派木工藝與蘇派交趾陶 苗栗「西湖天福宮」登錄歷史建築</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-6-e1798008657865.webp&q=75"></div><p align="center"><em>今日頒發友善石虎農作標章予新通過認證的6位農友，肯定農友採行友善耕作方式，為石虎及其他野生動物營造安全的生活環境。林保署台中分署提供</em></p>
 
@@ -1352,7 +1288,7 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 【生活中心／新竹報導】記錄下新竹文史研究與人物訪談的三本新書《細說 峨眉 歷史人物故事》、《薪火竹光－新竹縣百年人物訪談錄III》及《從田園到 晶圓 ：竹縣與竹科的共生和變遷》正式亮相，三本書透過訪談、田調與資料蒐集，記錄下新竹縣從農田到半導體產業變遷的在地人物生命記憶。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-17-file-1797505027.webp&q=75"></div><p align="center"><em>全國客家日結合聖誕狂歡 羅時豐、黃子軒與山平快12/19新竹開唱</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-17-file-1797505027.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>全國客家日結合聖誕狂歡 羅時豐、黃子軒與山平快12/19新竹開唱</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-file-1797830127.webp&q=75"></div><p align="center"><em>跨越濁水溪的文化守護！龍潭三坑永福宮迎回「一甲子門神」</em></p>
 
@@ -1394,7 +1330,7 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 最新模式模擬顯示，下週一白天起冷空氣減弱，氣溫回升；下週二（29日）晚起水氣漸增；下週三（30日）鋒面醞釀並快速通過，有局部降雨的機率；下週四（31日）另一波東北季風南下。不過，吳德榮也補充，模式末期的模擬、已近科技極限，不確定性較大，需再觀察模式調整。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-17-file-1797505027.webp&q=75"></div><p align="center"><em>全國客家日結合聖誕狂歡 羅時豐、黃子軒與山平快12/19新竹開唱</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-17-file-1797505027.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>全國客家日結合聖誕狂歡 羅時豐、黃子軒與山平快12/19新竹開唱</em></p>
 
 中央氣象署指出，今起大陸冷氣團減弱，但各地清晨仍偏冷，台南以北及宜蘭低溫12到15度，高屏及花東約16到17度，尤其西半部及金門局部地區有9至11度低溫。
 
@@ -1552,36 +1488,6 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 
 ---
-### 聖誕、元旦連假倒數　台鐵加開10列新自強號、明0時開放訂票
-
-*2026-12-21 11:49｜更新：2026-12-21 11:49｜洪藝晅*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F02%2F2025-02-05-dsc09982.webp&q=75"></div>
-
-【生活中心／綜合報導】行憲紀念日（聖誕節）連假與元旦連假皆放三天，旅運需求大增，台鐵今天（21）宣布，兩連假全線再加開EMU 3000型新自強號10列次，從明天凌晨0時起開放旅客訂票。
-
-台鐵表示，因應旅運需求增加，東線及西線再加開EMU 3000型新自強號10列次疏運旅客，其中12月24日至28日加開6列次，12月31日起至2027年1月4日加開4列次。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-2713362.webp&q=75"></div><p align="center"><em>聖誕、元旦連假到來，台鐵加開10列新自強號、明0時起開放訂票。台鐵提供</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-2713360.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-2713361.webp&q=75"></div>
-
-今年行憲紀念日與元旦假期皆為3天連假，根據台鐵規劃12月24日起至28日共5天，全線已加開各級列車計111列次（西線39列次、東線72列次）；12月31日起至2027年1月4日共5天，全線加開各級列車共計139列次（西線65列次、東線74列次）。
-
-台鐵表示，再加開班次訂於2026年12月22日凌晨0時起同步開放網路、訂票APP「台鐵e訂通」、超商及電話語音訂票。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-15-20260915-091925.webp&q=75"></div><p align="center"><em>台鐵預估兩連假旅運需求增，各加開破百列次。朱愷元攝</em></p>
-
-同樣面臨旅運需求高峰的高鐵表示，因應接續的兩連假，再加上週末南北各地常有大型活動，從12月19日至2027年1月30日的週六，將加開3班行駛南港與台中間半程車，以滿足桃園、新竹旅客週末旅運需求。
-
-台灣高鐵表示，此次增開包括2班北上（上午9時4分、上午11時4分台中發車）、1班南下（晚間9時55分南港發車），行駛日為12月19日、2027年1月9日、1月16日、1月23日及1月30日。
-
-標籤：EMU 3000、元旦、列車、加開列車、新自強號、旅客、旅運需求、東線、班次、疏運
-
-
----
 ### 徐佩鈴任客委會副主委盼深耕文化觀光　「客家文化已刻入身體」
 
 *2026-12-04 20:02｜更新：2026-12-05 20:02｜簡琬真*
@@ -1671,6 +1577,36 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 台灣民眾黨不分區委員當選名單（共8位）： （紅色標註為當選者）
 
 標籤：2024年不分區立委名單、2024立委當選名單、不分區立委名單、台灣民眾黨、吳宗憲、吳春城、國民黨、張啓楷、張嘉郡、張雅琳
+
+
+---
+### 雲林縣長今驗票！查驗35萬張選票　160名警力戒備、估一週出爐
+
+*2026-12-07 14:07｜洪藝晅*
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-2026-35-160-0.webp?w=800&ssl=1&quality=65"></div>
+
+【生活中心／綜合報導】雲林地方法院今（7）天派出13組人力，展開雲林縣長選舉重新計票，總共638個票匭、逾35萬張選票，藍綠陣營也紛紛派出驗票小組輪班，確保過程公平公正公開，雲林縣警察局也派出逾160名警力戒備，以維護現場秩序；驗票須在法定20日期限內完成，最終雲林縣長「花落誰家」，預估結果出爐需一週的時間。
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-754b9a9b4186bf8553f68de5e646de63m.webp?w=800&ssl=1&quality=65"></div><p align="center"><em>雲林地方法院7日派出13組人力，展開雲林縣長選舉重新計票，總共638個票匭、逾35萬張選票，藍綠陣營也派出驗票小組輪班，確保過程公平公正公開，逐張確認選票；雲林縣警察局為維護現場秩序，派出警力戒備。中央社</em></p>
+
+根據中央選舉委員會統計，雲林縣長候選人得票數分別為，吳炳輝（無黨）3103票、張嘉郡（國民黨）17萬8184票、劉建國（民進黨）17萬8357票、林佳瑜（無黨）2829票；張嘉郡以173票之差，敗給當選人劉建國，張嘉郡隨後依法向法院提出驗票聲請，主張全面重新驗票。
+
+雲林地方法院工作人員和藍綠陣營驗票小組成員今天早上依序進入雲林縣選委會，經身分查驗後，展開驗票作業。
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/11/2026-11-03-1-3.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>雲林縣長候選人得票數張嘉郡（國民黨）17萬8184票、劉建國（民進黨）17萬8357票；張嘉郡以173票之差，敗給當選人劉建國，張嘉郡隨後依法向法院提出驗票聲請驗票。范修語攝</em></p>
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/11/2026-11-24-913243609-29527406226863055-2881958744001621836-n.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>雲林縣長候選人得票數張嘉郡（國民黨）17萬8184票、劉建國（民進黨）17萬8357票；張嘉郡以173票之差，敗給當選人劉建國，張嘉郡隨後依法向法院提出驗票聲請驗票。資料照，翻攝自張嘉郡臉書</em></p>
+
+雲林地方法院庭長兼發言人王子榮說，法院從今天起針對雲林縣長選舉啟動行政驗票作業，逾35萬張選票需逐一清點，因此規劃調配13組人力，由13名法官主責，各搭配2名法院人員協助，加上藍綠雙方可各派13名代表，每桌共5人核對。
+
+王子榮表示，驗票時程分為上、下午兩時段密集進行，整體作業將依選罷法規定，在20日法定期限內完成，預估作業時間至少需耗時一週，要求雙方理性平和、遵守法官裁示，並嚴禁使用手機側錄，且逐張確認選票。
+
+民進黨中央組織部主任劉厚承指出，由15名律師、30名熟悉選務的人員及5名黨部人員組成驗票小組，劉建國本人則全力專注於縣政規劃與發展，並期盼驗票迅速、公正、公開落幕，讓雲林縣大步向前。
+
+張嘉郡陣營驗票小組由20名律師、30名有經驗的非現職選務人員、服務處人員組成，張嘉郡委任律師朱啓人強調，張嘉郡提出行政驗票是法律賦予候選人正當權利，除了釐清最終正確投票結果外，更重要的是對支持張嘉郡的17萬多名選民負責，將全力配合法院，確保每張選票均獲正確計算。
+
+標籤：中央選舉委員會、劉建國、吳炳輝、張嘉郡、得票、票匭、藍綠、警力、選票、選舉
 
 
 ---

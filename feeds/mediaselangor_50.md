@@ -368,7 +368,7 @@ ECRL投入运作带动吉兰丹访客增加，内贸部提醒食肆遵守价格�
 
 *2026-12-24 08:47｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/30b0b35940869db1ab9ec21d5f7f4ef2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>甲洞卫星市工厂大火浓烟冲天 9辆消防车到场灌救</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/30b0b35940869db1ab9ec21d5f7f4ef2.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>甲洞卫星市工厂大火浓烟冲天 9辆消防车到场灌救</em></p>
 
 （莎阿南24日讯）吉隆坡甲洞卫星市一间工厂今日下午约2时发生火患，现场冒出大量黑色浓烟，远至吉隆坡市中心也能清楚看见。
 

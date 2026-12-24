@@ -1,8 +1,34 @@
+### 平安夜乌节路部分路段人潮非常拥挤 警方劝请公众避免涌入
+
+*2026-12-24 22:40｜许翔宇*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bdac9f006185fc58969e94ca310348e3013f0231eb81d9332930504b5b1d5a74?w=800&ssl=1&quality=70"></div><p align="center"><em>公共交通业者SMRT星期四上午也在社媒平台X发文提醒，由于乌节地铁站在平安夜估计会很拥堵，吁请公众避开这一站，改用其他如多美歌或索美塞等地铁站。 （吴先邦摄）</em></p>
+
+平安夜晚上10时许， 乌节路 部分道路与人行道人潮非常拥堵，警方的实时人流监控网站吁请公众避免继续涌入这一带。
+
+实时通报人流情况的网页Crowd@OrchardRoad显示，星期四（12月24日）晚上10时许，从乌节连路与乌节路交界处，以至乌节路与巴德申路（Paterson Road）交界处一带的路段，以及义安城、威士马广场（Wisma Atria）至爱雍·乌节（ION Orchard）的行人道，都已用橘色标示，意味这一带人潮非常拥挤，网站以此颜色标记劝请公众转移往别处。
+
+至于对面的百利宫（Paragon）至诗家董（Tang Plaza）的人行道，则仍以绿色标示，显示当前人潮并不拥挤。
+
+公共交通业者 SMRT 星期四上午也在社媒平台X发文提醒，由于乌节地铁站在平安夜估计会很拥堵，吁请公众避开这一站，改用其他如多美歌（Dhoby Ghaut）或索美塞（Somerset）等地铁站。
+
+警方星期一（21日）在脸书贴文公布，为配合在乌节路举行的平安夜圣诞派对，乌节路部分道路于星期四傍晚6时至星期五（25日）凌晨2时封闭，禁止车辆通行。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3285621990a4df41b2ebbddb6f7cf14e5d05a6aa4099a4b136df241883111396?w=800&ssl=1&quality=75"></div><p align="center"><em>新潮杂耍传统颂歌轮番登场 乌节路平安夜派对玩转街头</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F46f314731003b72b7d4ac321ad28f39571fc975f5a47bfbe1b3b22265d4e077e&q=75"></div><p align="center"><em>聚餐与节庆带动客流增约两成 餐饮业者：料将旺至元旦</em></p>
+
+受影响路段包括乌节路（史各士路与必德福路（Bideford Road）之间）；从史各士路转入乌节路的支路；伊丽莎白山通往乌节路方向的车行道（纳麦路（Nutmeg Road）与乌节路之间）。
+
+標籤：圣诞节、乌节路、SMRT
+
+
+---
 ### 新潮杂耍传统颂歌轮番登场 乌节路平安夜派对玩转街头
 
 *2026-12-24 18:51｜吴佳芸*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb00915d412a407f6ac3e6dd35cb1c0e44481b21abbfefd2e298fa881caf1e209%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>来自香港的马戏表演者丽儿首次在平安夜来到新加坡表演，为本地观众带来他的拿手绝技——水晶球杂耍。 （陈渊庄摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b00915d412a407f6ac3e6dd35cb1c0e44481b21abbfefd2e298fa881caf1e209?w=800&ssl=1&quality=75"></div><p align="center"><em>来自香港的马戏表演者丽儿首次在平安夜来到新加坡表演，为本地观众带来他的拿手绝技——水晶球杂耍。 （陈渊庄摄）</em></p>
 
 街头艺人 在快速旋转的金属大环里找平衡点、水晶球顺着手臂滚动到掌心与指尖……11年前，来自香港的马戏表演者通过网络视频发现马戏表演的“新世界”；如今他带着用了两年精心编排的节目，首次在 圣诞节 前夕踏上新加坡的街头。
 
@@ -12,19 +38,19 @@
 
 今年的乌节路 平安夜 派对不但保留了传统的圣诞灯饰与歌声，还融入更多街头与青年文化元素。从穿梭人群的杂耍艺人，到多名艺术工作者在涂鸦墙上挥洒创意，*SCAPE首次举办“圣诞街头酷玩”（Sleigh the Streets）活动，为购物街注入青春活力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F78dfc3f603a43a322cd0dc10a49ed4844a2167c38433a87b03dd12da68bcef09&q=75"></div><p align="center"><em>配合今年的乌节路平安夜派对，*SCAPE首次举办“圣诞街头酷玩”活动，本地涂鸦艺人陈颖天将联手其他艺人一起在涂鸦墙上作画。（陈渊庄摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/78dfc3f603a43a322cd0dc10a49ed4844a2167c38433a87b03dd12da68bcef09?w=800&ssl=1&quality=75"></div><p align="center"><em>配合今年的乌节路平安夜派对，*SCAPE首次举办“圣诞街头酷玩”活动，本地涂鸦艺人陈颖天将联手其他艺人一起在涂鸦墙上作画。（陈渊庄摄）</em></p>
 
 参与街头涂鸦的本地涂鸦艺人陈颖天（艺名Wing，28岁）从玛丽亚凯里（Mariah Carey）圣诞名曲“All I Want For Christmas Is You”（《圣诞节我只要你》）汲取作画灵感，准备在涂鸦墙上用喷漆复刻这首歌的经典专辑封面，并加入自己的巧思。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F46f314731003b72b7d4ac321ad28f39571fc975f5a47bfbe1b3b22265d4e077e&q=75"></div><p align="center"><em>聚餐与节庆带动客流增约两成 餐饮业者：料将旺至元旦</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F386181c9b40eb5ed9a8f47add6f42a9c2a25d991f213e6da4173a3a20d85abdc&q=70"></div><p align="center"><em>乌节路平安夜派对 部分道路傍晚起封闭</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/386181c9b40eb5ed9a8f47add6f42a9c2a25d991f213e6da4173a3a20d85abdc?w=800&ssl=1&quality=70"></div><p align="center"><em>乌节路平安夜派对 部分道路傍晚起封闭</em></p>
 
 他说：“画面中，凯里身穿红衣，背后是一片雪景。我还会加入一些街头服饰，将她的圣诞装扮与街头艺术风格结合起来。”
 
 街头表演固然吸睛，但平安夜始终少不了圣诞颂歌。无伴奏合唱（阿卡贝拉）团体The Acapella Society的10名成员，首次在义安城外演唱自己改编的经典圣诞曲目。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3394703de3bd64a8c15df98a6eddb4ab10d5a94ef88fde3f78c8c3a78e4af82b&q=75"></div><p align="center"><em>合唱团The Acapella Society的七名成员戴上圣诞帽，提前在爱雍·乌节商场外排练，余音绕梁的歌声吸引周围公众驻足。（邬福梁摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3394703de3bd64a8c15df98a6eddb4ab10d5a94ef88fde3f78c8c3a78e4af82b?w=800&ssl=1&quality=75"></div><p align="center"><em>合唱团The Acapella Society的七名成员戴上圣诞帽，提前在爱雍·乌节商场外排练，余音绕梁的歌声吸引周围公众驻足。（邬福梁摄）</em></p>
 
 领队朱淑玲（51岁）说，成员们从10月就开始为圣诞演出排练。“有些成员很紧张，有的人很兴奋……演出结束后，我们全员都会留下来参加倒数，也会参加神秘圣诞老人交换礼物游戏。”
 
@@ -54,7 +80,7 @@
 
 *2026-12-24 18:49｜何家炜*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5075f0f604e3719e2fcdc514d211326bbf5720e7b0932857abba5a814ccbecf1%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>（左起）刑事侦查局副局长许美弦高级助理警察总监、交通警局局长周利玲高级助理警察总监，以及特别行动指挥处副司令许智明助理警察总监星期四凌晨主持了记者会。 （唐家鸿摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5075f0f604e3719e2fcdc514d211326bbf5720e7b0932857abba5a814ccbecf1?w=800&ssl=1&quality=75"></div><p align="center"><em>（左起）刑事侦查局副局长许美弦高级助理警察总监、交通警局局长周利玲高级助理警察总监，以及特别行动指挥处副司令许智明助理警察总监星期四凌晨主持了记者会。 （唐家鸿摄）</em></p>
 
 40岁涉事私人巴士司机 平日负责驾驶巴士接送工人，在新加坡工作已有约16年，他两年前曾因一起妨害公众秩序事件接获警方劝诫，他平日的工作安排也将纳入警方本次的调查范围。
 
@@ -64,9 +90,9 @@
 
 警方至今尚未公布男子的姓名，但透露男子并非首次与警方接触。男子曾在2024年涉及一起妨害公众秩序事件，当时接获警方劝诫。这也是此次巴士危险驾驶事件前，警方唯一一次接触过该名男子。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6cac838c7e3718e55de48229eae3bda370acfbab9c91cb91f75dad918e7d5eae&q=75"></div><p align="center"><em>出事私人巴士司机从开车到被射倒过程</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6cac838c7e3718e55de48229eae3bda370acfbab9c91cb91f75dad918e7d5eae?w=800&ssl=1&quality=75"></div><p align="center"><em>警追狂飙司机 全程追截过程时间线</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F40dafc4edd7a50f2df7bacafe8fbd729beb4f2c5bf66670a4c5f3d2621ccb512&q=75"></div><p align="center"><em>为何不先射轮胎？私人巴士冲撞事故五大疑问</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/40dafc4edd7a50f2df7bacafe8fbd729beb4f2c5bf66670a4c5f3d2621ccb512?w=800&ssl=1&quality=75"></div><p align="center"><em>为何不先射轮胎？私人巴士冲撞事故五大疑问</em></p>
 
 男子事发当天的工作安排，以及雇主是否知晓他的健康状况，也成为记者会关注的焦点。
 
@@ -96,7 +122,7 @@
 
 *2026-12-24 18:13｜林伟杰*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6e6cb9cb8d9b159dc72ede5d21f40771dc538e3183a8bf01b85afcb25f683c20%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>全国私人出租车司机协会（NPHVA）星期四（12月24日）下午在脸书发文指出，召车和配送平台Grab和康福德高旗下出行应用“劲”（Zig），会从1月1日起调整乘客平台费，以应对公积金缴款增加和更高的劳工保障成本。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6e6cb9cb8d9b159dc72ede5d21f40771dc538e3183a8bf01b85afcb25f683c20?w=800&ssl=1&quality=75"></div><p align="center"><em>全国私人出租车司机协会（NPHVA）星期四（12月24日）下午在脸书发文指出，召车和配送平台Grab和康福德高旗下出行应用“劲”（Zig），会从1月1日起调整乘客平台费，以应对公积金缴款增加和更高的劳工保障成本。 （档案照片）</em></p>
 
 继 Grab 后， 康福德高 也将从明年1月1日起调高平台与合作伙伴费用，增幅比Grab还大，上调3角至4角。
 
@@ -106,9 +132,9 @@
 
 根据随贴文上载的图表，乘客从1月1日起通过康福德高的“劲”应用电召德士和私召车，须为每趟行程多付3角至4角。平台费从原来的1元至1元3角，调涨到1元3角至1元7角。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbeff8338e47d42e03131695c50d33931b29447dbf586f39e1288b91e2b3b8c88&q=75"></div><p align="center"><em>Grab明年1月起调高平台费 召车涨2角送餐超市快递起1角</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/beff8338e47d42e03131695c50d33931b29447dbf586f39e1288b91e2b3b8c88?w=800&ssl=1&quality=75"></div><p align="center"><em>Grab明年1月起调高平台费 召车涨2角送餐超市快递起1角</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3ca72d0363e86894098dc077ba36eed48f8466f7d5dcb2feef06c2e4147c7b8d&q=75"></div><p align="center"><em>油价续上涨 多家德士和私召车平台临时加价措施延至明年2月底</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3ca72d0363e86894098dc077ba36eed48f8466f7d5dcb2feef06c2e4147c7b8d?w=800&ssl=1&quality=75"></div><p align="center"><em>油价续上涨 多家德士和私召车平台临时加价措施延至明年2月底</em></p>
 
 Grab星期二（22日） 发电邮通知用户 ，从1月1日起调高平台与合作伙伴费用；交通服务上调2角，配送服务则上调1角。
 
@@ -124,11 +150,11 @@ Grab星期二（22日） 发电邮通知用户 ，从1月1日起调高平台与�
 
 
 ---
-### 出事私人巴士司机从开车到被射倒过程
+### 警追狂飙司机 全程追截过程时间线
 
 *2026-12-24 17:57｜郭培贤*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F262a696573d30a8468c601bd099443c9482e276753d912fd2edf7d7c7c37461a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>特别行动指挥处人员开枪击中司机并截停巴士，在首起碰撞发生后30分钟内控制住局面。警员之后为上半身中弹的男子急救并送院，但他伤重不治。 （海峡时报）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/262a696573d30a8468c601bd099443c9482e276753d912fd2edf7d7c7c37461a?w=800&ssl=1&quality=75"></div><p align="center"><em>特别行动指挥处人员开枪击中司机并截停巴士，在首起碰撞发生后30分钟内控制住局面。警员之后为上半身中弹的男子急救并送院，但他伤重不治。 （海峡时报）</em></p>
 
 星期三（12月23日）傍晚6时52分至晚上9时10分，肇事男子在警方追截下驾驶私人 巴士 逾两小时，途经七条快速公路，全程超过100公里，最后不到半小时内接连撞损45辆车，造成21人送院治疗。以下是事发关键时间点。
 
@@ -158,7 +184,7 @@ Grab星期二（22日） 发电邮通知用户 ，从1月1日起调高平台与�
 
 *2026-12-24 17:54｜郭培贤*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc1bf5b253d138b127b52c0dc4a72e1403f57bfa6ec12b7dad440f653ad2a1454%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>涉事私人巴士星期三（12月23日）晚上在武吉知马快速公路靠近万礼出口处被截停，整起事件导致45辆车受损、21人送院，伤势均不危及生命。警方表明，警员受训瞄准人身目标而非车辆等物件，以尽快制止威胁。 （海峡时报）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c1bf5b253d138b127b52c0dc4a72e1403f57bfa6ec12b7dad440f653ad2a1454?w=800&ssl=1&quality=75"></div><p align="center"><em>涉事私人巴士星期三（12月23日）晚上在武吉知马快速公路靠近万礼出口处被截停，整起事件导致45辆车受损、21人送院，伤势均不危及生命。警方表明，警员受训瞄准人身目标而非车辆等物件，以尽快制止威胁。 （海峡时报）</em></p>
 
 警员在武吉知马快速公路 开枪击毙失控巴士的司机 后，不少公众追问：为何不先射轮胎，而须朝司机开枪？
 
@@ -170,9 +196,9 @@ Grab星期二（22日） 发电邮通知用户 ，从1月1日起调高平台与�
 
 直到晚上8时46分，司机行为升级，开始冲撞其他车辆；警方公布的路线图显示，碰撞发生于中央快速公路（CTE）介于摩绵路与惹兰峇合宜亚之间。 警方随即调派特别行动指挥处（SOC）警员介入；在首次碰撞发生后的30分钟内（晚上9时10分前），SOC警员开枪击中司机并将巴士截停，控制住局势，巴士最终停在武吉知马快速公路（BKE）靠近万礼出口处。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6cac838c7e3718e55de48229eae3bda370acfbab9c91cb91f75dad918e7d5eae&q=75"></div><p align="center"><em>出事私人巴士司机从开车到被射倒过程</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6cac838c7e3718e55de48229eae3bda370acfbab9c91cb91f75dad918e7d5eae&q=75"></div><p align="center"><em>警追狂飙司机 全程追截过程时间线</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5916c02a52cda7bfad156f9074354de8cd1a52a3ff29f65f3ee6353c5b705a79&q=75"></div><p align="center"><em>巴士撞45车 保险经纪：受害车主可先向自身保险索赔</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5916c02a52cda7bfad156f9074354de8cd1a52a3ff29f65f3ee6353c5b705a79?w=800&ssl=1&quality=75"></div><p align="center"><em>巴士撞45车 保险经纪：受害车主可先向自身保险索赔</em></p>
 
 警方也解释，处理本案须在截停行驶中巴士与降低其他公路使用者风险之间取得平衡；干预一辆拒不停车的行驶中巴士存在重大风险，可能对公众造成进一步危险。至于为何不铺路钉或设路障，受访退休警官说，这场追逐突发且路线不断变化，警方很有可能来不及提前部署固定拦截设施，只能临场应对。
 
@@ -208,7 +234,7 @@ Grab星期二（22日） 发电邮通知用户 ，从1月1日起调高平台与�
 
 *2026-12-24 17:24｜林伟杰*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd346572e0340f9fb5d38eaeb40f6bf8b1d3d6d6459493c8becd2bbf8b74bd472%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>回理会星期四（12月24日）发文告说，2026年发放的额外回教救济金（zakat）总额为990万元，而2025年则为738万元。 （王彦燕摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d346572e0340f9fb5d38eaeb40f6bf8b1d3d6d6459493c8becd2bbf8b74bd472?w=800&ssl=1&quality=75"></div><p align="center"><em>回理会星期四（12月24日）发文告说，2026年发放的额外回教救济金（zakat）总额为990万元，而2025年则为738万元。 （王彦燕摄）</em></p>
 
 由于领取年末额外现金补助的家庭总数增加，以及提供一次过发放的生活费补助， 新加坡回教理事会 今年发放的额外回教救济金达到990万元，比去年多34%。
 
@@ -220,9 +246,9 @@ Grab星期二（22日） 发电邮通知用户 ，从1月1日起调高平台与�
 
 年末额外现金补助于2012年推出，回理会今年发放的金额为420万元。今年符合条件领取这项补助的低收入家庭有超过6200个，比去年多3%；视经济压力而定，每个家庭可领取高达560元。这项补助为年末开支增加的家庭提供额外经济援助，帮助他们应付家庭账单和日常必需品等相关开销。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F13e73288a8159e0389ef2124be80b92a158fcf3ef37601d605ce7b41d6432ec6&q=75"></div><p align="center"><em>回教社理会拨款500万元 助逾2万2000名学生减轻开学负担</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/13e73288a8159e0389ef2124be80b92a158fcf3ef37601d605ce7b41d6432ec6?w=800&ssl=1&quality=75"></div><p align="center"><em>回教社理会拨款500万元 助逾2万2000名学生减轻开学负担</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F41c3e35838f3d0b98ea9a25e1e44f83751b8ab9c1413ecca8fc4d1f6a9aa07cf&q=75"></div><p align="center"><em>430万元斋月援助金 受益者包括回教大专生和宗教师</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/41c3e35838f3d0b98ea9a25e1e44f83751b8ab9c1413ecca8fc4d1f6a9aa07cf?w=800&ssl=1&quality=75"></div><p align="center"><em>430万元斋月援助金 受益者包括回教大专生和宗教师</em></p>
 
 文告指出，若接受援助的家庭有符合条件的学童，每人还可获得150元学费补助。回理会今年发放的学费补助金额逾130万元，惠及超过8700名18岁及以下的学童。
 
@@ -240,7 +266,7 @@ Grab星期二（22日） 发电邮通知用户 ，从1月1日起调高平台与�
 
 *2026-12-24 17:21｜黎康*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcd3b60535a2110905870a88c444f15618401dd001f9ff0bc4e071defb0b406c7%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>一张显示“肇事司机”向车窗外比出剪刀手的图片，星期四（12月24日）在社交媒体上流传，疑似经过AI加工。（图中人物的面部已作模糊处理）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cd3b60535a2110905870a88c444f15618401dd001f9ff0bc4e071defb0b406c7?w=800&ssl=1&quality=75"></div><p align="center"><em>一张显示“肇事司机”向车窗外比出剪刀手的图片，星期四（12月24日）在社交媒体上流传，疑似经过AI加工。（图中人物的面部已作模糊处理）</em></p>
 
 罕见的巴士高速公路撞车事件发生不到24小时，网络上已出现许多人工智能（AI）生成或加工的图片，在Telegram等社媒平台流传，看似还原“事故现场”，却容易误导人，可能在不知不觉间影响公众对真实事件的理解。
 
@@ -254,7 +280,7 @@ Grab星期二（22日） 发电邮通知用户 ，从1月1日起调高平台与�
 
 另一组图片则将事故中被撞的车辆，用AI换成古董车、木头车、殡葬车，甚至还有Hello Kitty玩具车和《海绵宝宝》里的汉堡车。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa26604c192af3edc16a5980aaa45162a07a30f6da75088d358820805297797e9&q=75"></div><p align="center"><em>另一组被撞车辆，被用AI替换成殡葬车、Hello Kitty车和《海绵宝宝》里的汉堡车。（互联网）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a26604c192af3edc16a5980aaa45162a07a30f6da75088d358820805297797e9?w=800&ssl=1&quality=75"></div><p align="center"><em>另一组被撞车辆，被用AI替换成殡葬车、Hello Kitty车和《海绵宝宝》里的汉堡车。（互联网）</em></p>
 
 对比这些图片可见，尽管画面中的车辆各不相同，但道路护栏、前方车辆的尾灯和地面上的碎片都十分相似，且真实度很高。若不仔细分辨，很可能会误以为是现场照片。
 
@@ -276,7 +302,7 @@ Grab星期二（22日） 发电邮通知用户 ，从1月1日起调高平台与�
 
 *2026-12-24 16:59｜陆佳丽*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb2fb724194d5b291af440689057c2d2397ea32e6d85e4e5843da8a39a90cd0f8%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>保险经纪说，车辆受损及自己受伤的车主可先向自己的汽车保险公司申报索赔，再由保险公司向肇事巴士公司的保险公司追讨赔偿 （新华社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b2fb724194d5b291af440689057c2d2397ea32e6d85e4e5843da8a39a90cd0f8?w=800&ssl=1&quality=75"></div><p align="center"><em>保险经纪说，车辆受损及自己受伤的车主可先向自己的汽车保险公司申报索赔，再由保险公司向肇事巴士公司的保险公司追讨赔偿 （新华社）</em></p>
 
 在 私人巴士危险驾驶连撞45车的车祸 中，车辆受损的车主可先向自己的汽车 保险公司 申报 索赔 ，再由保险公司向肇事巴士公司的保险公司追讨赔偿。
 
@@ -284,23 +310,23 @@ Grab星期二（22日） 发电邮通知用户 ，从1月1日起调高平台与�
 
 他说，受影响车主也可直接向肇事巴士所属公司的保险公司提出第三方索赔（third-party claim），但涉及多辆车的复杂事故，处理时间可能较长，维修也可能须待索赔获批准后才能展开。若车主先向自己的保险公司索赔，保险公司之后可通过代位求偿（subrogation），向肇事方追讨赔偿。若事故责任不在受害者，向自己的保险公司索赔一般不会影响保费。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2ae667e07995501aa9b7cb0daab26aa38067e712c0fbab5a30a958ea61bb6f26&q=75"></div><p align="center"><em>私人巴士司机危险驾驶连撞45车。（取自网络）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2ae667e07995501aa9b7cb0daab26aa38067e712c0fbab5a30a958ea61bb6f26?w=800&ssl=1&quality=75"></div><p align="center"><em>私人巴士司机危险驾驶连撞45车。（取自网络）</em></p>
 
 傅联城指出，保险公司可能将这起事故视为多起独立碰撞，逐一评估责任及赔偿，每起事故也可能分别计算自付额（excess）。由于车队保险的自付额可能相当高，巴士公司最终或须自行承担一笔可观的费用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F120d0adbae28d12f12d7559bcaa2a0a1eb8b632b7848995fdd841f8338d2c045&q=75"></div><p align="center"><em>保险经纪说，司机是否曾向雇主透露健康状况，公司是否知情，以及知情后是否采取适当措施让司机继续驾驶，都会是厘清公司责任的关键事项。（取自网络）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/120d0adbae28d12f12d7559bcaa2a0a1eb8b632b7848995fdd841f8338d2c045?w=800&ssl=1&quality=75"></div><p align="center"><em>保险经纪说，司机是否曾向雇主透露健康状况，公司是否知情，以及知情后是否采取适当措施让司机继续驾驶，都会是厘清公司责任的关键事项。（取自网络）</em></p>
 
 他也指出，若司机是在酒精或毒品影响下驾驶，或涉及其他违法行为，相关行为可能不受车队保险保障，具体须视保单条款及事故详情而定。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F7fa5c743ba44bb6193728e0f6bedf57ff148c08da93552224a0a4f10c383a1fa&q=75"></div><p align="center"><em>巴士连环撞酿45车损害 受访驾驶员：无妄之灾</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7fd1741ed29d4ac1cfcc529ada0b6d8b6cecbc83df99cca9802b96cacace0c1f&q=75"></div><p align="center"><em>赏“雪”返家途中遇狂飙巴士 一家三口两秒之差逃过一劫</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7fd1741ed29d4ac1cfcc529ada0b6d8b6cecbc83df99cca9802b96cacace0c1f?w=800&ssl=1&quality=75"></div><p align="center"><em>赏“雪”返家途中遇狂飙巴士 一家三口两秒之差逃过一劫</em></p>
 
 针对肇事司机是否有精神病史、事发时精神状态是否异常等疑问，傅联城说，不能单凭精神病史就断定保险失效，仍须视他的病情性质、严重程度及对驾驶能力的影响。一般车队保险未必要求司机接受体检，但司机必须持有有效驾驶执照。
 
 他认为，若司机曾向雇主透露健康状况，公司是否知情，以及知情后是否采取适当措施，或仍让司机继续驾驶，是厘清公司责任时值得调查的关键事项。严重事故也可能促使保险公司在续保时重新评估风险，调高保费甚至拒绝续保。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5c9674f6e8efd92fbd42f95200eddf003ecd9c8b19bb18dd59c267446a01553c&q=65"></div><p align="center"><em>保险经纪说，受影响车主可先向自己的车险公司申报索赔，再由保险公司向肇事巴士公司的保险公司追讨赔偿。（档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5c9674f6e8efd92fbd42f95200eddf003ecd9c8b19bb18dd59c267446a01553c?w=800&ssl=1&quality=50"></div><p align="center"><em>保险经纪说，受影响车主可先向自己的车险公司申报索赔，再由保险公司向肇事巴士公司的保险公司追讨赔偿。（档案照片）</em></p>
 
 律师指出，司机身亡不代表受害者无法索赔。伤者及车主原则上仍可向自身投保的保险公司，或司机的遗产委托人或巴士公司追讨赔偿，但司机的遗产是否足以支付众多受害者的索偿，仍是未知数。
 
@@ -318,7 +344,7 @@ Intrepid Legal LLC董事戴境恩律师说，若要追究巴士公司的代受�
 
 *2026-12-24 16:14｜李庚洧*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe9c27531ab199afd7128251ffbeecd9bfdfcf5f372689b52af21c877c89d20d4%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>为落实明年1月1日生效的新规定，医疗服务业者正检讨工作流程、更新标准作业程序，并培训前线人员。业者也将为不熟悉数码工具的病患，尤其是年长者，提供额外协助。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e9c27531ab199afd7128251ffbeecd9bfdfcf5f372689b52af21c877c89d20d4?w=800&ssl=1&quality=75"></div><p align="center"><em>为落实明年1月1日生效的新规定，医疗服务业者正检讨工作流程、更新标准作业程序，并培训前线人员。业者也将为不熟悉数码工具的病患，尤其是年长者，提供额外协助。 （档案照片）</em></p>
 
 明年1月1日起，本地医疗机构不得再单凭病患的完整或部分身份证号码核实病患身份。不过，病患首次到诊所登记、通过电话查询医疗资料，以及委托家属领取医疗报告时，仍须接受额外身份验证。
 
@@ -330,9 +356,9 @@ Intrepid Legal LLC董事戴境恩律师说，若要追究巴士公司的代受�
 
 远程问诊时，病患可能会收到专属链接或受密码保护的会议编号，也可能须在视讯通话中出示实体或电子身份证。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F01388b6e468352041d89293a774473a9e665ed9d1465f5d0e9018ce4e587ed3f&q=75"></div><p align="center"><em>12月1日起 移民局将发出显示完整身份证号码住址贴纸</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/01388b6e468352041d89293a774473a9e665ed9d1465f5d0e9018ce4e587ed3f?w=800&ssl=1&quality=75"></div><p align="center"><em>12月1日起 移民局将发出显示完整身份证号码住址贴纸</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F27b14db40c9e75d3b1dd1750ecfa0df2324fac20288ca9186daacf64c06df5cf&q=75"></div><p align="center"><em>政府机构为何将停用部分身份证号码</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/27b14db40c9e75d3b1dd1750ecfa0df2324fac20288ca9186daacf64c06df5cf?w=800&ssl=1&quality=75"></div><p align="center"><em>政府机构为何将停用部分身份证号码</em></p>
 
 健卫部发言人指出，若病患无法出示身份证，并不会因此被延误或拒绝获得必要的医疗服务。在适当情况下，医疗服务提供者可先提供必要的服务，在实际可行的情况下尽快验证病患身份，并核对病历。
 
@@ -362,47 +388,89 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 
 ---
-### 国立健保集团系统遭未经授权访问 约110万人个人资料恐外泄
+### 台海基会赴日办经贸论坛 罗文嘉：助台商布局全球
 
-*2026-12-24 16:00｜许翔宇*
+*2026-12-24 22:24｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d0ae301ec0b7f179194bce9e631de0e969860bf72b5e3034d269ce62a9ca40c2?w=800&ssl=1&quality=75"></div><p align="center"><em>国立健保集团客户关系管理系统今年8月和9月间，三度遭未经授权访问。社会政策统筹部长兼保健卫生部长王乙康就这起事件道歉，强调尚无证据显示，有关数据被窜改、损坏、下载或窃取外传。 （吴先邦摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e2d7b9591292b48a46c9c7b3d19cb10754e04729625c5b8881f0ed8c757f481e?w=800&ssl=1&quality=75"></div><p align="center"><em>台湾海基会秘书长罗文嘉（左二）星期一（12月21日）在日本大阪举行的经贸论坛上致开幕辞。 （台湾海基会官网）</em></p>
 
-国立健保集团 客户关系管理系统遭入侵，约110万人的个人资料恐外泄。社会政策统筹部长兼保健卫生部长 王乙康 ，以及相关机构就此事件道歉。
+台湾海峡交流基金会赴日本主办经贸论坛，秘书长罗文嘉在会上致辞时说，海基会将持续主办这样的活动，协助台商布局全球。
 
-王乙康星期四（12月24日）在 脸书发文 指出，目前尚无证据显示，遭未经授权访问的数据被窜改、损坏、下载或窃取外传，而当局也未收到任何勒索要求。他指出，这表示事件可能又是一起利用 人工智能 （AI）工具，钻漏洞的伺机攻击。
+根据台湾海基会星期四（12月24日）在官网发布的新闻稿，台海基会配合亚洲台湾商会联合总会会议，星期一（12月21日）在日本大阪举办“场边经贸论坛：地缘政治下的机会与风险”，邀集台湾、日本专家学者、大陆台商、来自马来西亚、泰国、越南、菲律宾、印尼等亚洲国家，以及北美洲、大洋洲等地的台商代表与会，透过专题座谈及分组交流，探讨当前地缘政治变化对两岸经贸、全球供应链及台商国际布局所带来的机会与挑战。海基会董事长苏嘉全也参与交流，和台商及学者专家交换意见。
 
-国立健保集团（NHG）和 保健卫生部 属下的全国医疗科技机构新联科技（Synapxe）星期四发联合文告说，当局于星期二（22日）开展 网络安全 威胁排查时，发现系统出现异常访问情况。
+星期一上午专题座谈以“全球供应链的共轨与分轨”为题，分别从中国大陆政经社会发展、台商经营环境、全球供应链及东亚区域情势等角度，分享观察与分析，探讨地缘政治变动下企业面临的机会与风险。
 
-国立健保集团和新联科技也就此事件道歉。目前，有关调查在进行中，两机构强调在进一步检查所有面向互联网系统的同时，也会加强防护措施。
+同日下午则采分组换桌交流形式进行，规划政治与经济两大领域，设置八个分组交流议题，深入探讨“变动中的台海与地缘政治”、“全球重新布局：中国大陆还是不是台商的选项？”以及“从交流风险到下一代的选择”等议题。
 
-初步调查显示，国立健保集团客户关系管理系统在8月和9月间三度遭未经授权访问。这些活动涉及一个应用程序漏洞，此漏洞与供应商为开展客户体验调查所提供的支持服务有关。
+罗文嘉在总结时指出，当天的论坛呈现了四个重要的交流面向：首先是知识界与产业界的交流，让专家学者的研究观察与企业经营的实务经验相互对话；其次是大陆台商与世界各地台商的交流，促进不同市场及区域的经验分享。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffdf4bddf5dfd95762bf16029d16bc322613286ae25285edbdb334390e199d98c&q=75"></div><p align="center"><em>我国提高网安警戒并加强个资执法 商会：中小企业资源最匮乏持续受冲击</em></p>
+第三是台湾与日本的交流，借由双方专家学者及产业界人士的参与，深化彼此对区域情势与经贸发展的理解；第四则是政治与经济的交流，让政治局势与经济发展不再分开讨论，而能从更全面的角度思考台商未来的布局与选择。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3d9cb17276fedb85c69f29983038b38ee081adf2b57d6d45876e5d8ad264de3c&q=75"></div><p align="center"><em>【红蚂蚁】享受数码生活便利 不应以个资外泄为代价</em></p>
+標籤：台湾、日本、台商、贸易、全球
 
-王乙康在脸书贴文指出，有关应用程序于6月启用，从10月例常更新至揭发这起网安事件，并没有发现任何入侵情况 。涉及这起事件的供应商包括NTT、埃维诺（Avanade）、微软、Sitecore和Vercel等。
 
-遭未经授权访问的个资用于日常运作和行政管理，包括姓名、联系方式、身份证号码、年龄和慢性病的行政编码。
+---
+### 孟加拉成为中国歼-10CE战机最新买家
 
-国立健保集团和新联科技强调，病人的病历、信用卡资料和银行资料存放在不同的系统，因此未受影响。文告也指出，受影响的客户关系管理系统托管于外部云端环境中，与关键医疗系统及病历系统相互隔离。
+*2026-12-24 22:13｜联合早报*
 
-就这起事件，两个机构已通报 新加坡网络安全局 （CSA）和 个人资料保护委员会 （PDPC），并且已报警。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/972c84ad5ea5c6bfed7c99213f128288f485ccbe7d2ee57413b22c52fb5f5618?w=800&ssl=1&quality=75"></div><p align="center"><em>孟加拉总理国防顾问沙姆苏尔（左三）和中国驻孟加拉临时代办刘玉印（右二）等出席星期四（12月24日）在达卡举行的孟加拉从中国采购20架歼-10CE战机协议的签署仪式。 （孟加拉三军公共关系局官方脸书）</em></p>
 
-王乙康强调，初步调查显示， 新保集团 （Singhealth）和新加坡国立大学医学组织（NUHS）的客户关系管理系统并未遭到类似入侵。
+南亚国家孟加拉宣布，向中国采购20架歼-10CE战机，在该国空军现代化进程迈出重要的一步。
 
-“我一直担心的事始终发生了。医疗保健领域与许多公共服务领域一样，有许多相互连接的资讯科技系统。随着攻击者借助人工智能（AI）以机器速度发动攻击，攻防两方的实力悬殊已非常明显。多方耗时数月建立的网络防线，可由一个攻击者凭借一款易获取但功能强大的AI工具攻破。我们的资讯科技系统变得更容易遭到入侵。”
+据孟加拉三军公共关系局（ISPR）官方脸书消息，孟加拉空军与中国中航技进出口有限责任公司（CATIC）星期四（12月24日）在达卡孟加拉空军总部签署关于采购歼-10CE多用途战斗机（MRCA）的协议。
 
-王乙康指出，过去几个月，保健卫生部已采取措施，加强系统的网络安全和设置有关的设备和防护措施，以及提高安装补丁的频率。当局也开始利用AI进行渗透测试。
+除孟加拉总理国防顾问沙姆苏尔、中国驻孟加拉临时代办刘玉印外，孟加拉空军和其他军方人员，以及中航技总裁也出席协议签署仪式。
 
-他说，AI驱动的网络安全新环境已形成，若只对服务供应商、开发商等提出新要求和分配有关责任，并不足够。
+沙姆苏尔星期四在ISPR脸书上传的视频中说：“签署采购20架歼-10CE多用途战斗机的政府间协议，标志着孟加空军现代化进程中的历史性里程碑。”
 
-“我们须为网络安全投入实实在在的资源。整个资讯科技生态系统的参与者须齐心协力。我们须在数码化与网络安全之间、在加强医疗护理协调与保护数据之间，取得新的平衡。许多服务，包括血液储存等关键服务，无须连接互联网，而实际上也没有连接网络。”
+孟加拉军方在ISPR脸书发布的新闻稿中写道，这批采用现代技术的战斗机的加入，将提升孟加拉空军的防空能力、空中行动管理能力，以及多军种联合作战能力。
 
-王乙康对在佳节期间发布这个消息表示遗憾，但强调不宜延迟公布。“我们承诺并将竭力在不影响医疗服务的前提下，采取更多措施保护我们的系统。然而，现实情况是，无论是医疗保健系统还是其他系统，这类事件都不会是最后一起。”
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/222241c1538e3b59a6d322f2af848258d7c6fef6f9c8e6fbac3387d3ab55ccb5?w=800&ssl=1&quality=75"></div><p align="center"><em>乌兹别克斯坦成为歼-10CE第二个海外用户</em></p>
 
-標籤：资料外泄、国立健保集团、网络安全
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c241081de11d70cbf61c6d789f07a4eb2b151866ed74b750251c2ae0af13d9e6?w=800&ssl=1&quality=75"></div><p align="center"><em>中国首批歼-10CE战机交付巴基斯坦空军</em></p>
+
+上述协议将在提高现代战斗机管理与维护效率、推进孟加拉空军长期现代化计划的实施，以及捍卫国家领空主权方面，发挥至关重要的作用。协议将进一步巩固孟中两国的友好关系及双边防务合作。
+
+沙姆苏尔和孟加拉军方均未透露上述采购协议的金额。
+
+据孟加拉《商业标准报》报道，采购20架歼-10CE多用途战机总预算约为23亿美元（29亿新元），包括战机、人员培训和后勤保障等费用。
+
+中国军事专家张军社此前接受《环球时报》采访时说示，歼-10CE性价比高，与孟加拉体系兼容，孟加拉可依托歼-10CE优秀的超视距打击能力形成有效威慑，以此提升自身战略话语权。
+
+最先向中国采购上述战机的是另一南亚国家巴基斯坦。中国2022年3月向巴基斯坦空军交付首批六架歼-10CE战机。去年5月，巴基斯坦声称在边境空战中以中国制造战机击落五架印度战机，中国央视新闻之后证实此事。
+
+今年9月，乌兹别克斯坦证实，成为继巴基斯坦之后，第二个装备中国国产歼-10CE战斗机的国家。
+
+標籤：孟加拉、中国、战机
+
+
+---
+### 四川一中学生课堂吃馒头被停课一个月 官方：处理不符规定
+
+*2026-12-24 21:36｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
+
+针对有报道指四川一名中学生在课堂上吃馒头后被罚停课一个月，官方通报，有关处理与规定不符，涉事学校已道歉，该学生也已返校上课。
+
+据“雁江之声”微信公众号消息，四川资阳雁江区教育和体育局星期三（12月23日）通报，针对网传“课堂吃个馒头被停课一个月”情况，该局第一时间成立工作组开展核查。
+
+经核查，茶花九年义务教育学校一名八年级学生星期二（12月22日）上午将从学校食堂带回的七个馒头，在课堂上与同学分发食用。该班班主任认为上述学生行为扰乱正常课堂秩序，出具了停学一个月的告知单。
+
+这一处理措施不符合教育部《中小学教育惩戒规则（试行）》相关规定，教体局深感愧疚和自责，将依规依纪开展调查处理。学校目前已向学生和家长诚恳道歉，该学生已返校正常上课。
+
+据《新京报》报道，四川资阳有家长星期二反映，有学生因从学校食堂带馒头到教室食用被停学。班主任回应称，当事学生两次从食堂带馒头到教室分给同学食用，在课堂上吃馒头影响课堂秩序，请家长接回家教育两天。
+
+班主任说，停学告知单是学生自行填写，自己未细看属处理不当。上述家长称因沟通不畅说了“不让娃娃读书”的气话。
+
+校方表示是班主任对停课单与请假条区分不清导致填错，已要求联系家长更正，并称按惩戒规则不会要求停学超过一周。
+
+澎湃新闻星期三发布的评论写道，教育惩戒不能越界。文章提到，2021年3月起施行的教育部《中小学教育惩戒规则（试行）》，以及四川省教育厅随后出台的《四川省中小学教育惩戒规则实施细则（试行）》，已为学校和教师划定了教育惩戒的边界。
+
+按上述规定，停课、停学只适用于小学高年级、初中和高中阶段，违规违纪情节严重或者影响恶劣的学生，且不得超过一周。以此对照，“停课一个月”的惩戒，显然突破了规定上限。
+
+標籤：四川、学生
 
 
 ---
@@ -576,21 +644,29 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 
 ---
-### 青海省人大常委会原副主任鸟成云被查
+### 青海省人大常委会原副主任鸟成云卸任近四年后被查
 
 *2026-12-24 18:22｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c2ef5f2a76dab9b632a8e53d8032b410719557c973b80751c43125e951b16319?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc2ef5f2a76dab9b632a8e53d8032b410719557c973b80751c43125e951b16319%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
-中国官方通报，青海省人大常委会原副主任鸟成云被查。 （互联网）
+中国官方通报，青海省人大常委会原副主任鸟成云卸任近四年后被查。 （互联网）
 
-中国官方通报，青海省人大常委会原副主任鸟成云被查。
+中国官方通报，青海省人大常委会原副主任鸟成云卸任近四年后被查。
 
 据中共中央纪委国家监委星期四（12月24日）官网消息，青海省人大常委会原党组成员、副主任鸟成云涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调查。
 
 公开信息显示，鸟成云，回族，1963年11月出生，青海湟中人，1985年7月参加工作，研究生学历，经济学博士。
 
 他曾任青海省商务厅党组书记、厅长，海东市市长，海东市委书记等职，2018年1月至2023年1月任青海省人大常委会副主任。
+
+财新网报道，至此，2026年中央纪委国家监委已公布67名中管干部落马的消息，数量超越2025年的65人。在鸟成云之前，已有66人被查。
+
+下午察：中共打虎再破纪录 “还有很多人等着处理”
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/37ae3d56af6c886aa3a5dce8cf34ed54197f4669ca79380b3b56ea1c4fbae792?w=800&ssl=1&quality=75"></div>
+
+中管干部指的是由中共中央组织部管理的干部，大多数为副部级以上官员。
 
 標籤：中共反腐、中国政坛人事、青海
 
@@ -600,7 +676,7 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 *2026-12-24 18:13｜察客*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/90728f04560c40fab57971790920299ed4ec75b2415e4fcccf972f618a8a4602?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F90728f04560c40fab57971790920299ed4ec75b2415e4fcccf972f618a8a4602%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 今年6月25日，一名员工在上海一家追觅门店向顾客演示扫地机器人的用法。 （路透社）
 
@@ -614,77 +690,29 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 
 ---
-### 中国央企资产总额首次突破百万亿人民币
+### 法国伊朗领导人通话 马克龙谴责伊对法敌对行为
 
-*2026-12-24 18:08｜联合早报*
+*2026-12-24 22:10｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a698588ab91df0c9d03a33923c64d72c172ed714a62daabb7ed880b640d22e8e?w=800&ssl=1&quality=75"></div><p align="center"><em>法国连锁超市近期遭到网络攻击，欧盟12月对多名伊朗相关个人和实体实施制裁。图为巴黎超市冷藏设施10月12日遭网袭后，次日街边摆放的货品。 （路透社档案照片）</em></p>
 
-中国公布，中央企业资产总额首次突破百万亿元（人民币，下同，19亿新元）。
+法国总统马克龙与伊朗总统佩泽希齐扬通电话，谴责伊朗针对法国的敌对行为。
 
-综合央视新闻和新华社报道，中国国务院国资委主任程福波在本周举行的中央企业负责人会议上说，今年1至11月，中央企业实现增加值9.9万亿元，利润总额2.4万亿元。中央企业资产总额首次突破百万亿元。
+马克龙星期四（12月24日）在社媒平台X发文说，他当天与佩泽希齐扬通话时，强烈谴责伊朗针对法国采取的敌对行为；这些行为违反国与国关系中最基本的准则，必须立即停止。
 
-这场会议在星期三至四（12月23日至24日）举行。程福波称，2026年在中共中央坚强领导下，国资央企积极应对内外部困难挑战，全力抓好改革发展和党的建设，各项工作取得积极进展和明显成效，实现“十五五”（2026年至2030年）良好开局。
+欧盟本月对三名与伊朗伊斯兰革命卫队有关联的伊朗人，以及一个实体实施制裁，此举源于一起针对法国连锁超市的网络攻击事件。
 
-程福波说，科技自立自强水平持续提高，并指出1至11月中央企业研发经费投入8935.5亿元、同比增长0.6%；其中，基础研究投入823.2亿元、同比增长6.5%。此外，1至11月中央企业完成新兴产业投资1.9万亿元。
+Je me suis entretenu avec le Président iranien Massoud Pezeshkian. Je lui ai fait part de notre condamnation la plus ferme des actions hostiles de l’Iran à l’encontre de la France, qui contreviennent aux règles les plus élémentaires des relations entre États et doivent…
 
-程福波也说，2027年中央企业要坚持稳中求进、以进促稳。着力推动营业收现率、净资产收益率、研发投入强度等指标持续优化。牵头承担更多国家科技重大专项和重点任务，积极落实制造业重点产业链高质量发展行动。加强与高校院所等创新合作，推动创新联合体更好形成攻关合力。
+马克龙还在通话中重申，法国致力于冲突方在地区调解方的斡旋下继续进行谈判，从而为中东危机寻求持久的解决方案，造福地区所有人民，包括伊朗人民。
 
-標籤：中国国企
+“这一解决方案必须重点确保霍尔木兹海峡航行自由得到全面恢复；国际原子能机构（IAEA）的核查工作得以重启，以确保伊朗永远不会拥有核武器；以及建立一个旨在保障各方和平与安全的地区安全框架。”
 
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5377e2de71ba6377857341c4e250dee17e1f75113ecdb165594635757743fd2d?w=800&ssl=1&quality=75"></div><p align="center"><em>法外长与以新外长会晤 促以停止扩建定居点并从黎撤军</em></p>
 
----
-### 中国国家宗教事务局发圣诞贺信 吁增进对中共认同
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1c9673f6f9bbef3c092c055d7da163ad0d4ea1aece3727f07a0548bb324525da?w=800&ssl=1&quality=75"></div><p align="center"><em>指网袭欧洲冷藏设施 欧盟制裁伊朗革命卫队部队</em></p>
 
-*2026-12-24 17:29｜联合早报*
-
-圣诞节前夕，中国国家宗教事务局向天主教和基督教界发出贺信，呼吁宗教界高举爱国主义旗帜，系统推进天主教和基督教中国化，不断增进对中共和中国特色社会主义的认同。
-
-据中国国家宗教事务局官网，这封落款日期为星期三（12月23日）的圣诞贺信中，向天主教和基督教界致以诚挚问候和良好祝愿。
-
-贺信称，过去一年，天主教和基督教界全面贯彻新时代中共宗教工作理论和方针政策，坚持宗教中国化方向、独立自主自办原则和依法依规治教，巩固拓展“学法规、守戒律、重修为、树形象”教育活动成果。
-
-贺信也肯定天主教和基督教界弘扬爱国爱教优良传统，积极推动天主教和基督教与社会主义社会相适应，各方面工作取得明显成效。
-
-展望2027年，贺信说，中国国家宗教事务局希望天主教和基督教界深入学习贯彻中共总书记习近平的新时代中国特色社会主义思想，始终高举爱国主义旗帜，牢牢坚持独立自主自办原则，积极践行社会主义核心价值观。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4dff659d49446f15b420754a1f5edfce5bcaff98cec510dd7cf7366c9ccc704c&q=75"></div><p align="center"><em>中国官媒平安夜纪念长津湖战役 央视称多款手机日历已标注</em></p>
-
-贺信也呼吁宗教界持续深化中华优秀传统文化浸润，系统推进天主教和基督教中国化，切实提升依法依规治教水平，“不断增进对伟大祖国、中华民族、中华文化、中国共产党、中国特色社会主义的认同”。
-
-贺信最后祝愿天主教和基督教界人士“节日快乐、平安喜乐”。
-
-中国国家宗教事务局去年发表的圣诞贺信也要求天主教和基督教界高举爱国主义、社会主义旗帜，系统推进宗教中国化，并“不断增进‘五个认同’”。今年的贺信则逐一列明“五个认同”的具体内容。
-
-中国多地统战部门及官方基督教组织也通过微信公众号转发了今年的圣诞贺信。
-
-標籤：中国、天主教、基督教、宗教
-
-
----
-### 韩正会见沙特国防大臣：中国愿同沙特持续增进战略互信
-
-*2026-12-24 17:15｜联合早报*
-
-中国国家副主席韩正会见沙特阿拉伯国王特使、国防大臣哈立德时说，中国愿同沙特持续增进战略互信，推动中沙关系不断向前发展。
-
-据新华社报道，韩正星期四（12月24日）在北京会见哈立德。韩正称，在两国最高领导人战略引领下，中沙全面战略伙伴关系稳步发展。
-
-韩正说，今年以来，中国国家主席习近平同沙特领导人保持沟通，充分体现了两国领导人之间的互信和友谊。
-
-他表示，中国愿同沙特持续增进战略互信，深化务实合作，密切多边协作，推动中沙关系不断向前发展。
-
-中国国防部长董军也在当天会见哈立德。董军说，近年来中沙两国关系的广度深度持续拓展。双方应以中沙建立全面战略伙伴关系10周年为契机，推动两军关系提质增效。
-
-也门胡塞武装袭击不断 中国驻沙特大使馆发布安全提醒
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc12dd74ba2d4eb6291e6dda6c3d9883d430cde6f8de11224f49a0c8d56f45d9a&q=75"></div>
-
-董军称，中国将秉持习近平提出的一系列倡议主张，继续为恢复中东地区和平安宁发挥建设性作用。
-
-据路透社报道，哈立德此次访问正值沙特阿拉伯遭到与伊朗结盟的也门胡塞武装袭击，袭击目标包括能源基础设施。
-
-標籤：沙特阿拉伯、韩正
+標籤：法国、马克龙、伊朗、美伊冲突、网络攻击
 
 
 ---
@@ -786,7 +814,7 @@ ICRC谴责俄军的袭击，要求各方遵守国际人道法。它在乌克兰�
 
 *2026-12-24 19:05｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
 
 印度航空公司计划从明年4月起，把从印度金融中心孟买出发的国际航班数量增加一倍以上，以便削减成本，应对邻国巴基斯坦关闭领空带来的冲击。
 
@@ -818,7 +846,7 @@ ICRC谴责俄军的袭击，要求各方遵守国际人道法。它在乌克兰�
 
 *2026-12-24 19:01｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/270e1f40f431a3786c0707caff1aa6d837b2aa768a79244da39223ba628cab19?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F270e1f40f431a3786c0707caff1aa6d837b2aa768a79244da39223ba628cab19%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 俄乌在西方圣诞节实施48小时临时停火，俄军在停火开始前猛烈空袭乌克兰。当地时间12月23日晚间，基辅红十字国际委员会大楼在遭俄空袭后燃起熊熊烈火。 （法新社）
 
@@ -834,11 +862,11 @@ ICRC谴责俄军的袭击，要求各方遵守国际人道法。它在乌克兰�
 
 开源情报显示朝鲜几乎停止向俄罗斯供应武器炮弹
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/05cee55ba41a899e8d4f05d79b26527a698569a95723dbc0a494726705cc7d49?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F05cee55ba41a899e8d4f05d79b26527a698569a95723dbc0a494726705cc7d49&q=75"></div>
 
 36名泰国人疑被招募赴俄参战 泰外长促俄方查明下落
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/48b1e2624e8722effb0ee5ec8b40d234c52480e10e8494ddf06d5c782c340fc0?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F48b1e2624e8722effb0ee5ec8b40d234c52480e10e8494ddf06d5c782c340fc0&q=75"></div>
 
 乌克兰总统泽连斯基在首轮临时停火生效后说，停火意义重大，能够挽救生命；乌克兰希望能延长停火整整两周，直到明年1月8日。
 
@@ -850,7 +878,7 @@ ICRC谴责俄军的袭击，要求各方遵守国际人道法。它在乌克兰�
 
 *2026-12-24 17:44｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/184ec7485537aad8d5eaad69e105941b0b63e8c9de773441618adcc98293665d?w=800&ssl=1&quality=75"></div><p align="center"><em>日本高市早苗政府打算通过向人工智能、半导体以及对于经济安全至关重要的领域引导投资，促进经济增长。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F184ec7485537aad8d5eaad69e105941b0b63e8c9de773441618adcc98293665d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>日本高市早苗政府打算通过向人工智能、半导体以及对于经济安全至关重要的领域引导投资，促进经济增长。 （路透社）</em></p>
 
 日本高市早苗政府计划从2027年4月起，五年内投入约2350亿美元（约3054亿新元），以此推动经济增长。
 
@@ -862,9 +890,9 @@ ICRC谴责俄军的袭击，要求各方遵守国际人道法。它在乌克兰�
 
 为提供可预期的多年期资金支持，政府计划设立一个“特别账户”，在五年内筹集约20万亿日元（约1605亿新元）。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/72f35a2cd6d03b9d6fcc71372cca1be96ba32cd2f01ebcd9b05109d12daa58c3?w=800&ssl=1&quality=75"></div><p align="center"><em>环时社评：中日关系不存在政经分离 日商界应向政府施压</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F72f35a2cd6d03b9d6fcc71372cca1be96ba32cd2f01ebcd9b05109d12daa58c3&q=75"></div><p align="center"><em>环时社评：中日关系不存在政经分离 日商界应向政府施压</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b929a78bf19658b0f434701bff57029048b9335258d1f1a30c889030136c5e15?w=800&ssl=1&quality=75"></div><p align="center"><em>日央行加息后日元维持涨势 年内加息次数创1989年来新高</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb929a78bf19658b0f434701bff57029048b9335258d1f1a30c889030136c5e15&q=75"></div><p align="center"><em>日央行加息后日元维持涨势 年内加息次数创1989年来新高</em></p>
 
 这个账户的部分资金将通过发行“过渡债券”（bridge bonds）筹集；日本央行出售交易所交易基金（ETF）所获收益，也将成为偿还资金的重要来源。
 
@@ -876,7 +904,7 @@ ICRC谴责俄军的袭击，要求各方遵守国际人道法。它在乌克兰�
 
 *2026-12-24 17:02｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/20b05d45f1436a6c01995ea52e4097cd9c35ec5f43806e19e2418bf7beda0ed8?w=800&ssl=1&quality=75"></div><p align="center"><em>英国智库的监测发现，朝鲜过去一年已几乎停止向俄罗斯输送武器，俄船停靠朝鲜的次数比2023年至2024年期间的高峰期大大减少。图为俄罗斯总统普京（背向镜头）在2025年与朝鲜最高领袖金正恩在北京碰头的档案照片。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F20b05d45f1436a6c01995ea52e4097cd9c35ec5f43806e19e2418bf7beda0ed8%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>英国智库的监测发现，朝鲜过去一年已几乎停止向俄罗斯输送武器，俄船停靠朝鲜的次数比2023年至2024年期间的高峰期大大减少。图为俄罗斯总统普京（背向镜头）在2025年与朝鲜最高领袖金正恩在北京碰头的档案照片。 （法新社）</em></p>
 
 （伦敦彭博电）卫星图像显示，朝鲜这一年来几乎已完全停止向俄罗斯运送炮弹武器，用于俄乌战场。分析指，这可能是因为俄军在战场上的武器需求已经不同，也可能是莫斯科与首尔的经贸往来有回暖迹象，使俄朝关系变得复杂。
 
@@ -888,9 +916,9 @@ ICRC谴责俄军的袭击，要求各方遵守国际人道法。它在乌克兰�
 
 伦敦智库国际战略研究所（IISS）朝鲜问题研究主管拉米·金（Lami Kim）分析，朝鲜对俄运输武器减少若属实，原因可能是无人机在俄乌战争中的作用日益上升，降低了俄军对朝鲜火炮和弹药的依赖。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/994aa34656918369cb47f09301ce7087d13ed6a3535383bd6c681362e84348a9?w=800&ssl=1&quality=75"></div><p align="center"><em>美国制裁效果大减 反促对手抱团应对</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F994aa34656918369cb47f09301ce7087d13ed6a3535383bd6c681362e84348a9&q=75"></div><p align="center"><em>美国制裁效果大减 反促对手抱团应对</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/520d652c9d3ab3087779e1f0a5f4a308a4285374ed2e79002c8ad02f9cbce4ef?w=800&ssl=1&quality=75"></div><p align="center"><em>朝鲜抨击日本新安保战略 警告日本全境恐成打击目标</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F520d652c9d3ab3087779e1f0a5f4a308a4285374ed2e79002c8ad02f9cbce4ef&q=75"></div><p align="center"><em>朝鲜抨击日本新安保战略 警告日本全境恐成打击目标</em></p>
 
 另据英国《卫报》早前报道，受制裁的油轮正从韩国运送燃油到俄罗斯。莫斯科与首尔重启经济往来的迹象，可能使它与平壤的关系变得复杂。
 
@@ -904,7 +932,7 @@ ICRC谴责俄军的袭击，要求各方遵守国际人道法。它在乌克兰�
 
 *2026-12-24 16:33｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3bd388115ff2b129f0fdd6e2d45750de199f9ef4c7048dec6c93fbe54396938a?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯12月23日对乌克兰首都基辅的能源设施实施空袭，导致当地部分区域断电。当晚，基辅独立广场区域灯光黯淡。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3bd388115ff2b129f0fdd6e2d45750de199f9ef4c7048dec6c93fbe54396938a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>俄罗斯12月23日对乌克兰首都基辅的能源设施实施空袭，导致当地部分区域断电。当晚，基辅独立广场区域灯光黯淡。 （法新社）</em></p>
 
 俄罗斯与乌克兰在圣诞节临时停火48小时，乌克兰希望能延长停火时间，直到明年1月8日。
 
@@ -918,9 +946,9 @@ We are grateful for this step. A ceasefire matters to many people and saves live
 
 双方还计划在新年及东正教圣诞节期间（截至明年1月7日），各实施一次48小时停火。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/36ea7e3d0f1fcdfa5eafb9d4d800c5503ea483207ed5e426d882d726b33ca787?w=800&ssl=1&quality=75"></div><p align="center"><em>俄乌开启首轮48小时停火</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F36ea7e3d0f1fcdfa5eafb9d4d800c5503ea483207ed5e426d882d726b33ca787&q=75"></div><p align="center"><em>俄乌开启首轮48小时停火</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/44617e71a692621ab8cfac67c5e0bbfd11ad6385ad46bc154921ba6c2afec155?w=800&ssl=1&quality=75"></div><p align="center"><em>俄节日停火前猛攻乌军工和能源设施</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F44617e71a692621ab8cfac67c5e0bbfd11ad6385ad46bc154921ba6c2afec155&q=75"></div><p align="center"><em>俄节日停火前猛攻乌军工和能源设施</em></p>
 
 特朗普在社媒文章中将此次节日停火归功于自己，并称这是近五年战争期间，俄乌首次为圣诞节实施临时停火。
 
@@ -968,29 +996,39 @@ We are grateful for this step. A ceasefire matters to many people and saves live
 
 
 ---
-### 与尹锡悦政教合谋 韩统一教会领袖被判两年多监禁
+### 新加坡石油产品库存持稳在4300万桶
 
-*2026-12-24 16:01｜联合早报*
+*2026-12-24 22:35｜联合早报*
 
-韩国统一教会会长韩鹤子因与尹锡悦前政府“政教合谋”，被判处两年多监禁，比一审刑期长四个月。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2a385cf891cf21abf44ecd2c2f11c25c879d95e85fbf58a9f7f323a303171ee4?w=800&ssl=1&quality=75"></div><p align="center"><em>路透社报道，在截至12月23日的一周内，新加坡这个亚洲主要燃料贸易枢纽的岸上石油产品库存总量为4316万桶，而前一周为4364万桶。 （档案照片）</em></p>
 
-韩联社报道，首尔高等法院星期四（12月24日）以违反政治资金法、违反反腐败法和挪用公款等罪名，判处83岁的韩鹤子28个月监禁。
+新加坡企业发展局 （Enterprise Singapore）星期四（12月24日）发布的数据显示，新加坡 石油 产品库存本周环比基本持平。
 
-法院称，韩鹤子等人利用统一教会的财力，借总统选举之机扩大教会影响力，增强自身政治权力，这种行为破坏民主和政教分离等宪法价值观。
+路透社星期四报道，在截至12月23日的一周内，新加坡这个亚洲主要燃料贸易枢纽的岸上石油产品库存总量为4316万桶，而前一周为4364万桶。残渣燃料油（residual fuel）库存的下降，抵消了中馏分油（middle distillate）库存的增长。
 
-法院强烈指责韩鹤子作为教会领袖推诿责任、逃避自身过错，并且违反保释条件。
+原油提炼后大致分成轻质、中质和重质三类。轻馏分油（light distillate）或轻质油，主要用于汽车和石化工业；中馏分油或中质油，用于运输及航空业；残渣燃料油又称重质燃料油或重油，主要供船舶、发电和工业使用。
 
-不过，由于韩鹤子似乎已偿还自己挪用的所有教会资金，统一教会也不希望她受惩罚，且她年事已高、无犯罪记录，法院也将这些因素纳入量刑考量。
+在经历此前几周的增长后，新加坡岸上残渣燃料油库存出现回落，较前一周（环比）下降了4.9%，降至2097万桶（330万公吨），为五周以来的最低水平。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2f4bc6519a96ebea5d461fcb9567bab20c16c6c4b37243673c710972a4ae7ac1&q=75"></div><p align="center"><em>韩国前第一夫人金建希贪腐案终审获刑四年</em></p>
+尽管柴油（diesel）和航空燃油（jet fuel）的净出口量有所增加，但中馏分油库存进一步增长，达到956万桶，创下两个多月以来的新高。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3261a8ee1e69fef8879d3573565fc470ab10265b776b341908b62e16f30e4750&q=75"></div><p align="center"><em>涉向尹锡悦阵营献金 韩统一教会总裁一审获刑两年</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/670fd09d1978a2ba871a986140b4907a8390af8bfaae65b74c062a8db89fc773?w=800&ssl=1&quality=75"></div><p align="center"><em>中东供应回升 分析料2027年油市明显过剩</em></p>
 
-韩鹤子涉嫌于2022年向金建希转交奢侈礼品（含名牌手袋及钻石项链），意图讨好金建希丈夫尹锡悦，后者同年当选总统。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/252115e5f475d221ce3f32b815a8e9552e46c4b48076e360a53cf2e836e1e88f?w=800&ssl=1&quality=75"></div><p align="center"><em>悉看大势：炼油石化业暖流回涌 启航向远方还须减碳</em></p>
 
-韩鹤子也涉嫌与统一教前世界本部长尹某合谋，于2022年1月向最大在野党国民力量党前党鞭权性东提供1亿韩元（约9万2300新元）贿赂，请求尹锡悦政府为教团活动提供支援。
+柴油和轻柴油（gasoil）的净出口量环比增长近64%，与此同时，进口总量也环比增长了67%。出口量环比增长65%，其中流向印度尼西亚和马来西亚的货量最大。进口主要来自文莱、中国、韩国和俄罗斯。受出口供应增加影响，来自东北亚的进口量有所上升。
 
-標籤：韩国、宗教、韩国总统选举、尹锡悦
+航空燃油和煤油（kerosene，俗称火水）的净出口量较前一周增长了一倍多，主要运往菲律宾和澳大利亚。此外，本月首次出现了来自中国的进口记录。
+
+轻馏分油与前一周相比变化不大，维持在约1260万桶的水平。轻馏分油包括汽油（gasoline）和石脑油（naphtha）。
+
+汽油进口量增至约27万3000公吨（230万桶），高于前一周的26万7840公吨。
+
+汽油主要来自中国大陆、韩国、台湾和印度。汽油出口量基本持平，约为37万公吨。
+
+本周石脑油进口主要来自马来西亚和俄罗斯，进口总量较上周增长近两倍，达到约18万公吨（160万桶）。
+
+標籤：新加坡企业发展局、石油
 
 
 ---
@@ -1246,38 +1284,6 @@ Tmap运营着韩国月活跃用户数最多的导航服务。除了核心业务�
 
 
 ---
-### 美元涨势停滞带动金价反弹 今年迄今跌逾15%恐创2013年来最差
-
-*2026-12-24 16:24｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b0742affe0071c2fd52438ce7396e46a2afd59311999e29065f3f01059bd68fc?w=800&ssl=1&quality=75"></div><p align="center"><em>现货黄金价格星期四在亚洲交易时段一路上涨，截至下午3时49分涨幅达1.43%，报每安士3655.81美元。 （路透社）</em></p>
-
-因 美元 涨势出现停滞，现货 黄金价格 在星期四（12月24日）小幅上涨。但美国通胀仍未显著降温，市场预期 美国联邦储备局 明年将进一步加息，给金价前景蒙上阴影。
-
-现货黄金价格星期四在亚洲交易时段一路上涨，截至下午3时49分涨幅达1.43%，报每安士3655.81美元（约4741新元）。
-
-路透社报道指出，美元指数星期四小幅走低，跌近0.1%，令以美元计价的贵金属对海外买家而言更为便宜。
-
-不过，Naga.com市场分析师沃尔鲍姆（Frank Walbaum）指出，美国11月份的个人消费支出价格数据，并没有显示出足以支撑美联储暂停加息的信号，因此 黄金 仍面临美元走强的压力。
-
-沃尔鲍姆进一步说，黄金2027年上半年或继续承压，下半年前景则取决于各国央行何时停止加息。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e6841d5bd0957f13afcf105ab9d3ad50e999c9767603824de8de3a4ce49d480b?w=800&ssl=1&quality=75"></div><p align="center"><em>腹背受敌比特币再迎考验 约90亿美元期权圣诞节到期</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7e0e264a6f6a1154a51e0421a80f35c70f871ae90038244b39310d35c0184d82?w=800&ssl=1&quality=75"></div><p align="center"><em>国际金价上周再跌近2% 今年累挫15%势创2013年来最差表现</em></p>
-
-黄金作为一种无息资产，并不能直接产生收益，虽然常被作为对冲通货膨胀的工具，但在利率上升时期吸引力会显著降低。
-
-随着中东战事引发的 通货膨胀 居高不下，全球多国央行纷纷提高利率，导致金价走低，今年迄今已跌超15%，并可能会成为2013年以来表现最差的年份。
-
-华侨银行外汇策略师黄经隆认为，市场已基本消化了美联储2027年1月加息的预期，鹰派情绪推动金价重估的阻力可能会越来越大。
-
-其他贵金属方面，现货白银价格上涨1.1%至每安士42.51美元，铂金起2.6%至每安士1386.88美元，钯金涨2.4%至每安士946.2美元。
-
-標籤：黄金、金价、美元、美国联邦储备局、加息
-
-
----
 ### 马国元首谕令国阵正副部长留任 佐哈里宣布遵从 巫统官方重申已退出政府
 
 *2026-12-24 19:12｜萧郡瑜*
@@ -1346,7 +1352,7 @@ Tmap运营着韩国月活跃用户数最多的导航服务。除了核心业务�
 
 4月底，伊沙拉传给儿子一张自己身处军营的照片，告知即将接受作战训练，家人才知道他加入了俄军。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/48b1e2624e8722effb0ee5ec8b40d234c52480e10e8494ddf06d5c782c340fc0?w=800&ssl=1&quality=75"></div><p align="center"><em>36名泰国人疑被招募赴俄参战 泰外长促俄方查明下落</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F48b1e2624e8722effb0ee5ec8b40d234c52480e10e8494ddf06d5c782c340fc0&q=75"></div><p align="center"><em>36名泰国人疑被招募赴俄参战 泰外长促俄方查明下落</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8b2d6e400216e322e4689af78b3c7b65b574d83225d8a9a5ee5ca8ed74755dc2?w=800&ssl=1&quality=75"></div><p align="center"><em>涉嫌高薪诱人加入俄军赴乌参战 泰国男子被控</em></p>
 

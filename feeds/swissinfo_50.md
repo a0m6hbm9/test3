@@ -1,17 +1,3 @@
-### 美国会通过晶片出口管制法案 中国外交部：损害中美关系
-
-*2026-12-24 12:05｜更新：2026-12-24 12:35｜SWI swissinfo.ch*
-
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92593386.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
-
-（法新社北京24日电） 美国国会参众两院近日通过晶片出口管制法案并送交总统川普签署，中国外交部发言人郭嘉昆今天在例行记者会表示，相关法案严重损害中美两国关系。 郭嘉昆指称，「中方已经多次阐明在美国输华芯片问题上的立场，有关法案严重背离两国元首重要共识和双方经贸磋商安排，严重损害两国关系」。
-
-他还说：「一旦落地实施，将严重破坏国际经贸秩序，严重冲击全球半导体产供链稳定，严重影响国际人工智能合作向上向善发展。」
-
-郭嘉昆更指出：「中方再次敦促美方停止将经贸和科技问题政治化、武器化，不得推动法案落地实施，否则中方必将坚决反制。」
-
-
----
 ### 巴基斯坦自杀炸弹攻击增至27死　另37人受伤
 
 *2026-12-24 11:35｜更新：2026-12-24 12:05｜SWI swissinfo.ch*
@@ -56,6 +42,8 @@
 
 “最让我有信心的是，人工智能终于如人们长期期待的那样，提高了生产率，为瑞士的经济繁荣提供了支撑，”他说：“不过，令我担忧的是，瑞士有可能在技术上落后于人。”
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+
 <div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/chi/wp-content/themes/swissinfo-theme/assets/jti-certification.png?w=800&ssl=1&quality=75"></div>
 
 
@@ -69,8 +57,6 @@
 （法新社白夏瓦24日电） 巴基斯坦西北部开柏普赫图赫瓦省一场葬礼今天发生爆炸，紧急应变单位等官员表示，事件造成至少10人死亡、19人受伤；省政府发言人则说有13人死亡、25人受伤。
 
 开柏普赫图赫瓦省（Khyber Pakhtunkhwa）政府发言人毕鲁（Simour Bilour）公布的伤亡人数为13死25伤，高于其他官员的说法。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 当地紧急应变单位发言人费齐（Bilal Ahmed Faizi）指出，爆炸发生时民众正在进行葬礼祈祷，已造成10人死亡、19人受伤，部分伤者伤势危急。
 
@@ -110,8 +96,6 @@
 
 东京地方法院判处村田晃大（Kodai Murata）1年6个月徒刑，但考量他案发时的精神状态等因素，宣告缓刑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
-
 村田晃大今年3月越过大使馆的带刺铁丝网围篱，并对馆内人员说：「日本的爱国者将代替诸神，赐你们一死。」
 
 他接着要求与大使会面，坚称许多日本民众对北京当局对日态度强硬感到「愤慨」。
@@ -131,8 +115,6 @@
 （法新社华盛顿23日电） 美国联邦法官今天暂缓执行川普政府的一项计画，这项计画拟遣返尚未取得美国永久居留权的索马利亚难民。
 
 联邦地区法院法官明俊（Myong Joun，音译）对「索马利亚难民遣返政策」发布行政暂缓令，效期到明年1月8日，让双方有时间提出论点。这项政策将影响4440名索马利亚难民。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 明俊表示：「在这段期间，被告及他们的代理人不得实施或执行这项受到挑战的政策。」
 
@@ -159,8 +141,6 @@
 （法新社哈瓦那23日电） 美军在古巴外海展开演习，引发岛上居民恐惧、怀疑与反抗等不同反应。联合国也对双方「言辞升温」的风险表达关切，呼吁和平解决分歧。
 
 美军本周宣布将在古巴东南沿海的关达那摩湾（Guantanamo Bay）海军基地附近举行演习，但未透露演习规模及持续时间等细节。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 这项宣布加上有报导指出美国总统川普正考虑对古巴共产党领导阶层采取军事行动，升高外界对这两个冷战时期宿敌可能在耶诞节前后爆发对抗的疑虑。
 
@@ -204,8 +184,6 @@
 
 联邦航空官员警告，鉴于天气预报显示天候恶劣，加上实际状况持续恶化，美国中部与东部主要机场将出现航班延误。 美国国家气象局（National Weather Service）表示，爱荷华州及美国中西部北侧部分地区已遭暴风雪侵袭，部分地区每小时降雪量高达2英迹ㄔ5公分）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
-
 国家气象局指出，美国东北部预料将降下豪雨。纽泽西州州长因此呼吁驾驶，若道路因淹水而无法通行，务必掉头。
 
 美国国家海洋暨大气总署（National Oceanic and Atmospheric Administration）表示：「一场规模庞大、威力极强的冬季风暴将于本周中通过美国中部，带来危险低温、大雪及强烈雷雨等多种天候威胁。」 美国联邦航空总署（Federal Aviation Administration）在社群平台X警告，这个风暴系统「本周将影响全国大部分地区」，并呼吁旅客向航空公司确认航班状态。 运输部长达菲（Sean Duffy）表示，美国航空运输即将迎来20年来最繁忙的假期旺季，光是今天就预定有近5万架次航班，创下纪录。他说，12月21日至27日期间，总计安排超过30万5000架次航班。
@@ -227,8 +205,6 @@
 （法新社北京24日电） 中国地方当局表示，中国北部一座化工厂发生爆炸，今天仍有5人失踪；社群媒体用户说，大范围地区都感受到冲击波。
 
 网路影片显示，昨天深夜爆炸发生后，一团火球照亮夜空，屋内碎玻璃散落一地。法新社无法立即查证这些影片的真实性。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 中国社群平台抖音的用户表示，他们在距离山西省事发地点数十公里外都感觉到震动。
 
@@ -296,8 +272,6 @@
 
 国会议员今年通过一项涵盖多项国防事务的新法案，让这项措施得以推动；在此之前，英国敏感军事地点也接连发生疑似无人机出没事件，引发高度关注。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
-
 这些事件包括英国皇家空军（Royal Air Force）拉肯希斯（Lakenheath）基地上空疑似出现未经授权的无人机活动。这座基地是美军战机进驻的数座基地之一，据报导，此事促使基地连夜将军机移入机库并强化掩体。
 
 英国国防部表示，根据新的限制措施，任何人未经许可将无人机飞入所谓的「反无人机区」都将触法，相关人员也将获准采取「立即行动」，可能包括「以武力摧毁无人机」。 国防部指出，新增的155处地点涵盖国防部与产业据点，包括英国皇家空军、海军与陆军基地，以及军事研究中心，这意味着国防部所有「最敏感地点」如今都已实施空域管制。
@@ -321,8 +295,6 @@
 （法新社纽约联合国总部23日电） 联合国安全理事会未能选出任期5年的新任秘书长，盖亚那外交官波拉德（Catherine Pollard）今天宣誓就任联合国临时秘书长。
 
 联合国大会（General Assembly）批准由资深联合国官员波拉德，自1月1日至2月28日代理秘书长职务。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 她宣誓就职后表示：「我深知这项任命的特殊性。虽然本组织的领导阶层正处于交接期，但我们的工作不能因此中断。」
 
@@ -349,8 +321,6 @@
 （法新社首尔24日电） 韩国最高法院今天维持前总统尹锡悦违反政治资金法案件的无罪判决。
 
 尹锡悦被控在2021年至2022年间，免费接受民调服务，作为协助特定候选人取得所属政党提名、参选国会补选的交换条件。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 韩国最高法院在声明中表示：「最高法院维持下级法院的判决，判定被告违反政治资金法的指控不成立。」
 
@@ -634,7 +604,7 @@ SpaceX将这些合约称为「星盾漫游」（Starshield Roaming），目的�
 
 瑞士已向德国军工企业莱茵金属采购八套“天空游侠35”防空系统火力单元，每套都配备高射炮和指挥所，合同总额达数亿瑞郎。这项采购旨在加强瑞士对民用和军事关键基础设施的防空保护。
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/77801db347e5a7c9c0445b0efcb99e5cc8bc1135-92582307.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>瑞士将采购八套“天空游侠35”防空系统火力单元。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2F77801db347e5a7c9c0445b0efcb99e5cc8bc1135-92582307.jpg%3Fver%3Dd3d7235a&q=75"></div><p align="center"><em>瑞士将采购八套“天空游侠35”防空系统火力单元。</em></p>
 
 瑞士将采购八套“天空游侠35”防空系统火力单元。 Keystone-SDA
 
@@ -1187,3 +1157,29 @@ SpaceX直播画面显示，这艘庞大的星舰火箭缓缓下降，稳稳停�
 艾森科特离开以色列前表示：「我数十年来绝不妥协的立场是，伊朗不得拥有核武。我们将竭尽所能，阻止伊朗取得核武与非常规武器。」
 
 「这是我们的首要目标，理由很简单：伊朗的目标之一就是摧毁以色列国。因此，在这件事上，我们绝不妥协。」
+
+
+---
+### 塞尔维亚大爆炸增至20死　俄驳涉案指控
+
+*2026-12-22 15:05｜更新：2026-12-22 15:35｜SWI swissinfo.ch*
+
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92585070.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
+
+（法新社贝尔格勒22日电） 塞尔维亚首都贝尔格勒附近一座炸药工厂日前发生爆炸，内政部长今天表示，死亡人数增加到至少20人。纽时报导，美方情报指俄罗斯军事情报局是幕后主使者，遭俄方驳斥。
+
+本月12日破晓之前，「第一火花」（Prva Iskra）炸药工厂发生连环爆，重创贝尔格勒西南方约30公里处的小镇巴瑞克（Baric），并造成逾1800人受伤。
+
+根据红十字会（Red Cross），爆炸发生后，约有6000名居民撤离。
+
+看守政府的内政部长达契奇（Ivica Dacic）表示，根据最新通报，官方统计死亡人数已从16人增至20人。
+
+「纽约时报」（The New York Times）19日报导，美国情报单位认为俄罗斯军事情报局（GRU）应为这起爆炸负责，使贝尔格勒成为俄国与西方紧张关系的焦点。
+
+俄罗斯昨天驳斥「影射」俄方涉案的说法，指控西方媒体对俄塞关系发动「资讯攻击」；欧洲联盟则表示，对相关报导「深感关切」。
+
+专家迄今勘查发现，近200栋住宅全毁，逾2200栋建筑受损。约100名土木工程师分成30多组，还在巴瑞克镇评估建筑物状况。
+
+塞尔维亚当局尚未公布爆炸原因。最后几处火势扑灭后，检方已于上周展开调查。
+
+塞尔维亚也寻求国际协助，欧盟司法合作机构「欧洲检察署」（Eurojust）已派遣专家赴当地执行任务。

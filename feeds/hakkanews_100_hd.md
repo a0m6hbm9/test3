@@ -1,10 +1,36 @@
+### 巨大魟魚游入台東美術館！「潮脊之嶼」地景藝術吸晶亮相
+
+*2026-12-24 19:29｜廖文琪*
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-file-1798078601.webp?w=1200&ssl=1&quality=75"></div>
+
+【生活中心／台東報導】 台東 美術館 推出「潮脊之嶼」裝置藝術近日正式亮相，以深海鬼蝠魟為靈感，結合光影與環保打造城市景觀新亮點，藝術作品重現 南島 古老的跳島遷徙，領航者隨優雅魟魚穿越暗礁水道的傳說，邀請觀眾到現場體驗日夜變幻的獨特藝術氛圍。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-4-1.webp&q=75"></div><p align="center"><em>桃竹苗4千公頃金黃花海 油菜、向日葵接力迎新春</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-2026-1-1.webp&q=75"></div><p align="center"><em>北埔圖書館煥新增設客家藏書區 古秀妃：盼學子讀龍瑛宗認識家鄉</em></p>
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-isle-of-the-pelagic-ridge222027322.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>「潮脊之嶼」（Isle of the Pelagic Ridge），22日於台東美術館戶外展區正式亮相，將展2027年3月22日。台東縣政府提供</em></p>
+
+台東縣政府文化處推出藝術裝置「潮脊之嶼」（Isle of the Pelagic Ridge），22日傍晚於美術館戶外展區正式亮相，將深海中的鬼蝠魟（Manta）轉化為起伏的地質板塊，打造出一座兼具「生態綠化」與「節慶點燈」雙重面貌的移動森林，預計展至2027年3月22日。
+
+文化處表示，設置在草坪上造型流線的巨大藝術體，取自數千年泛南島領航者沿黑潮隨魟魚跳島遷徙的敘事，透過作品回溯台灣為大洋擴散起點海洋基因，並將魟魚胸鰭化為破浪而起的洋流山脊，展現承載生態基因、跨洋擴散與祖源記憶的航行方舟，為市區注入嶄新城市美化活水外，也展現南島文化的海洋基因，牽起土地、植物、光影與觀者之間的空間對話。
+
+《潮脊之嶼》白天是一座與自然共生環保裝置，魟魚背脊如島嶼土讓滋養生命與植物，選用耐旱植栽將自然編織進作品中；夜幕低垂時，巨大魟魚緩緩發亮，宛如歲末「節慶點燈」般的夢幻氛圍，《潮脊之嶼》化身為一件充滿詩意的地景光體，成為園區夜間溫柔指引，參觀民眾彷彿潛入一片發光的海域。
+
+文化處指出，「潮」代表海洋的動能與時間的節奏，「脊」是支撐生命的骨幹，「嶼」是我們立足的這片土地；《潮脊之嶼》將山海意象揉合於魟魚的雙翼之中，以此隨時間與自然環境持續流動的有機體向自然生態致敬，邀請在地人、旅人造訪停留，在日夜交替間深刻感受城市獨有的藝術氛圍，感受與島嶼呼吸頻率的全新體驗。
+
+標籤：Isle of the Pelagic Ridge、Manta、南島敘事、台東縣、地景藝術、城市夜景、戶外展區、潮脊之嶼、當代藝術、美術館
+
+
+---
 ### 高鐵新車假期線上開賣　預購2027年暑假享60天前優先劃位
 
 *2026-12-24 17:05｜洪藝晅*
 
 高鐵新車假期線上開賣 預購2027年暑假享60天前優先劃位 【洪藝晅／雲林崙背詔安腔】台灣高鐵今天宣布，推出新車假期「暑期尊享」及「暑期樂享」，首次開放線上預購，結合N700ST來回車票及住宿，即日起至明年2月28日，預購明年暑假行程享60天前優先劃位。 高鐵預計到2030年底24組新車將全數抵台，高鐵車隊規模上看58...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-24-96c300f9d516b57541634a21f872229e.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-96c300f9d516b57541634a21f872229e.webp?w=1200&ssl=1&quality=75"></div>
 
 【洪藝晅／雲林崙背詔安腔】台灣高鐵今天宣布，推出新車假期「暑期尊享」及「暑期樂享」，首次開放線上預購，結合N700ST來回車票及住宿，即日起至明年2月28日，預購明年暑假行程享60天前優先劃位。
 
@@ -36,7 +62,7 @@ AI伺服器、高速網通需求足強，帶動台灣PCB產業成長，台灣電
 
 耶誕跨年健康不缺席 疾管署推愛滋自篩試劑買一送一 【黃盛源／新竹關西四縣腔】耶誕跨年浪漫狂歡，健康可別落單，疾管署今天宣布，即起至2027年1月5日期間，推出愛滋自我篩檢「買一送一」限時優惠，衛生福利部疾病管制署今天表示，自24日起至2027年1月5日止，展開歲末年初期間限定活動。民眾只要在「愛滋自我篩檢官方網站」下單...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-24-450913bec6d6bb7b28987dd85230be02.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-450913bec6d6bb7b28987dd85230be02.webp?w=1200&ssl=1&quality=75"></div>
 
 【黃盛源／新竹關西四縣腔】耶誕跨年浪漫狂歡，健康可別落單，疾管署今天宣布，即起至2027年1月5日期間，推出愛滋自我篩檢「買一送一」限時優惠，衛生福利部疾病管制署今天表示，自24日起至2027年1月5日止，展開歲末年初期間限定活動。民眾只要在「愛滋自我篩檢官方網站」下單，並選擇超商取貨，支付1組試劑加物流費合計新台幣245元，就能一口氣帶回2組檢測試劑。民眾驗完只要上網登錄結果，還能額外領取1張免費試劑電子兌換券，可自用或轉贈親友。「若初篩結果不幸呈現陽性也不必慌張」，疾管署指出，只要盡速前往指定醫療院所進一步複驗，當次的就醫掛號費及部分負擔將由公費全額補助。疾管署呼籲，現今愛滋治療技術進步，只要感染者穩定接受治療，體內病毒量即可有效控制在測不到狀態，除可有效控制疾病外，科學亦已證實「愛滋病毒量測不到即不會透過性行為傳染（中央社）
 
@@ -54,13 +80,13 @@ AI伺服器、高速網通需求足強，帶動台灣PCB產業成長，台灣電
 
 *2026-12-24 15:27｜更新：2026-12-24 15:27｜簡琬真*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F01%2FB0004622_0.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/01/B0004622_0.jpg?w=1200&ssl=1&quality=75"></div>
 
 【生活中心／綜合報導】追雪族預備！耶誕節將迎入冬以來最強大陸冷氣團，氣象專家吳德榮預估，明起各地氣溫驟降、越晚越冷，週末氣溫持續驟降，台南以北多個縣市最低10度以下，竹苗平地甚至降至6度以下，將創入冬低溫紀錄；太平山、拉拉山、合歡山、雪山等高山降雪機率高，反觀台北的大屯、七星山則是可遇不可求。
 
 中央大學大氣科學系兼任副教授吳德榮在氣象應用推廣基金會的「洩天機教室」專欄表示，最新歐洲（ECMWF）模式模擬顯示，明（25）天鋒面挾強冷空氣南下，北部、東半部地區及中南部山區先後轉有局部雨，各地氣溫驟降、越晚越冷。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-24-fb.webp&q=75"></div><p align="center"><em>本週連假前夕將結束溫暖日子，明天將迎耶誕節，預計更強冷空氣報到。翻攝報天氣 – 中央氣象署FB</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-fb.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>本週連假前夕將結束溫暖日子，明天將迎耶誕節，預計更強冷空氣報到。翻攝報天氣 – 中央氣象署FB</em></p>
 
 吳德榮指出，週六（26日）氣溫續降，各地整天寒冷，由北而南漸轉乾、西半部平地雨後多雲，山區及東半部仍有局部短暫雨；週日（27）至下週一（28日）清晨、各地轉晴冷。
 
@@ -136,7 +162,7 @@ AI伺服器、高速網通需求足強，帶動台灣PCB產業成長，台灣電
 
 美中貿易休戰晶片戰未歇 學者：AI供應鏈迎接新挑戰 【黃盛源／新竹關西四縣腔】美國與中國同意將貿易休戰再延長6個月，不過晶片戰仍在持續，且監管觸角深入供應鏈。台經院景氣預測中心主任孫明德表示，這波晶片管制升級並非由川普發動，而是由美國國會主導，不過總統握有否決權，川普可能考量一旦簽署晶片管制法案，恐再度引發股市重挫，進...
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-24-70795032309c3d3149987e24a577b298-scaled.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-24-70795032309c3d3149987e24a577b298-scaled.webp?w=1200&ssl=1&quality=75"></div>
 
 【黃盛源／新竹關西四縣腔】美國與中國同意將貿易休戰再延長6個月，不過晶片戰仍在持續，且監管觸角深入供應鏈。台經院景氣預測中心主任孫明德表示，這波晶片管制升級並非由川普發動，而是由美國國會主導，不過總統握有否決權，川普可能考量一旦簽署晶片管制法案，恐再度引發股市重挫，進一步分析美國加大管制力道對於台灣供應鏈的影響，專家認為可分為兩層面，半導體產業方面，合規與否是其次，赴美投資壓力將增加；至於AI伺服器、組裝代工方面，專家表示，未來將面對合規成本上升、嚴格的客戶審查，一線大廠有能力應付繁雜的行政程序與成本。（中央社）
 
@@ -275,96 +301,6 @@ AI伺服器、高速網通需求足強，帶動台灣PCB產業成長，台灣電
 法國內政部表示，依據選舉法規，選民登記截止日期也同步提前到3月5號。
 
 標籤：天氣、普發現金、法國
-
-
----
-### 動保組織替馴鹿爭取「退休」　籲聖誕老人追蹤系統改用電動雪橇
-
-*2026-12-24 10:26｜於慶中*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-24-2026-1.webp&q=75"></div>
-
-【於慶中／綜合報導】美國動物保護組織「動物倫理待遇促進會」（PETA，即「善待動物組織」）上周二（15日）致函北美洲航空太空防衛司令部（NORAD）公共事務主任、美國空軍赫恩登上校（Col. David R. Herndon），要求該司令部在每年聖誕夜進行的「 NORAD追蹤聖誕老人 」（NORAD Tracks Santa）活動中，將傳統由馴鹿拉動的雪橇改為電動雪橇，讓「魯道夫」（Rudolph）等馴鹿「退休」。
-
-Hey @NoradSanta, take PETA’s advice: Give Santa’s sleigh a high-tech upgrade & retire the reindeer! 🦌🎅
-
-Reindeer are timid animals, not holiday props, & this kind switch could help steer kids away from cruel live-reindeer events.
-
-Reindeer deserve a magical Christmas, too! ✨ https://t.co/xcYJww2lzf
-
-— PETA (@peta) December 17, 2026
-
-PETA並在新聞稿中喊出「釋放魯道夫」（Release Rudolph）的口號，同時公開一張近未來風格的電動雪橇示意圖，圖中描繪藍色發光推進裝置、金色滑板與數位儀表板。
-
-綜合《euronews》與《Fox News》報導，PETA創辦人紐柯克（Ingrid Newkirk）在信中寫道：「請考慮將聖誕老人的雪橇推進到21世紀，為這個備受喜愛的聖誕老人追蹤活動進行一次歡樂改造，描繪聖誕老人駕駛一輛最先進的電動雪橇在天空中巡遊，而非由馴鹿拉動」。
-
-紐柯克指出，馴鹿是社會性群居動物，每年在苔原遷移可達一千英里以上，但在聖誕活動中被使用的真實馴鹿卻被綁綁、受到喧鬧人群騷擾，並被剝奪自由移動、覓食與與族群社交的機會，「為魯道夫加油的孩子們如果發現聖誕活動中使用的馴鹿被綁、受到喧鬧人群騷擾，並被剝奪自由移動、覓食與與族群社交的權利，將會心碎的」。
-
-紐柯克強調：「時代在變，傳統也應隨我們對與我們共享世界的動物理解加深而演進。將聖誕老人的交通工具更新為電動雪橇，既能讓聖誕魔法繼續翱翔，也能給魯道夫以及聖誕活動中常被使用的真實馴鹿一個應有的退休機會」，這項「微小但富有同情心的改變」可引導未來世代遠離支持涉及活體動物的有害節日活動，轉向「地球和平與對所有有感知生命的善意」。
-
-ONE MORE SLEEP! SANTA TAKES FLIGHT TOMORROW! 🎅🚨
-
-The countdown is almost over, and the day we’ve been waiting for all month is nearly here!
-
-Tomorrow, Santa will embark on his annual journey around the world, and NORAD will once again be tracking his travels as we celebrate our 71st year of this beloved holiday tradition.
-
-Over the past several weeks, we’ve taken you behind the scenes, challenged your knowledge with trivia, introduced you to the people who help make this tradition possible and explored the technology NORAD uses to track Santa.
-
-Above all, we’ve shared the Mission Behind the Magic — NORAD, defending North America 24 hours a day, seven days a week, 365 days a year.
-
-Now, it’s almost time for another unforgettable Christmas Eve!
-
-From first-time Santa trackers to families who have been joining us for generations, we can’t wait to share tomorrow with you.
-
-Share this post with your friends and family so everyone knows how to track Santa this Christmas Eve! 🎄❤️
-
-Track Santa with us TOMORROW, December 24!
-
-🌐 Visit https://t.co/Ytk25oNoYz
-
-📱 Download the NORAD Tracks Santa Claus app, available on the Apple App Store and Google Play.
-
-☎️ Call 1-877-HI-NORAD (1-877-446-6723) on Christmas Eve!
-
-For year-round information on NORAD’s mission, follow @NORADCommand
-
-— NORAD Tracks Santa (@NoradSanta) December 23, 2026
-
-PETA媒體關係協調人佩恩（Alex Payne）指出：「聖誕老人的馴鹿是虛構的，但聖誕活動中使用的真實馴鹿所受的痛苦卻是確鑿的現實。今年聖誕節能送給馴鹿的最佳禮物，就是讓牠們不必被當成活動道具，而是能自由地像馴鹿一樣生活」。
-
-PETA認為，NORAD追蹤系統中的馴鹿形象，會讓孩子們認為使用真實馴鹿的聖誕活動是可接受的，進而助長對動物的不當對待。PETA並在官方社群呼籲：「馴鹿是膽小的動物，不是節日道具，這項善良的轉變可幫助引導孩子遠離殘忍的活體馴鹿活動。馴鹿也應得一個神奇的聖誕節！」
-
-該組織今年11月24日也曾抗議紐約無線電城音樂廳（Radio City Music Hall）的聖誕表演使用活駱駝、羊與驢，3名活動志工因此被控干擾演出。
-
-Reindeer belong in nature with their herds, not penned or tethered for crowded Christmas displays. At these attractions, they can be denied proper nutrition, adequate space, and exercise 💔 Take action: https://t.co/lkxdQPXEVO https://t.co/1WJZC9DKKW
-
-— PETA (@peta) December 19, 2026
-
-NORAD公共事務主任赫恩登上校回應表示，該司令部無法控制聖誕老人的故事，這個故事遠早於NORAD於1958年成立之前就已存在。他強調：「我們仍致力於展現『魔法背後的任務』（Mission Behind the Magic），追蹤聖誕老人環遊全球的旅程。關於聖誕老人馴鹿的進一步問題，我們建議您向北極（North Pole）詢問」。
-
-NORAD在官方社群上也發布類似聲明，確認將繼續進行追蹤，並未表示會改變傳統形象。事實查核網站《Snopes》確認PETA確實提出此要求，評級為「真實」。
-
-NORAD的聖誕老人追蹤傳統始於1955年。當時稱為大陸防空司令部（CONAD）的單位接到一通孩子打來的電話，孩子原本想聯絡聖誕老人，卻因西爾斯百貨（Sears）廣告的電話號碼錯誤或撥錯，而打到司令部的緊急專線。值勤的舒普上校（Col. Harry Shoup）起初以為是惡作劇，後來決定配合，指示部屬告訴孩子們聖誕老人的位置。
-
-此後每年聖誕夜，NORAD都會追蹤聖誕老人。2024年有975名志工接聽約38萬通來電，追蹤網站瀏覽次數達3200萬次；一般年份平均約有超過一千名志工接聽近40萬通來電。
-
-國際媒體如《今日美國》（USA Today）與《獨立報》（The Independent）等皆報導此事，多數以事實陳述為主，並提及NORAD的回應。社群平台上則出現大量嘲諷聲音，許多用戶質疑PETA為何針對虛構或電腦動畫的馴鹿，例如有人留言：「當你們為了假馴鹿生氣時，你們怎麼能期望被認真對待？」
-
-PETA則回應：「聖誕傳統應激發對動物的善意，而非正常化牠們的剝削」。另有用戶表示這已「超越諷刺」，或質疑「你知道這只是動畫嗎？」整體而言，社群反應以不以為然與戲謔為主，而NORAD維持傳統的立場也獲得不少支持。
-
-PETA wants NORAD to give Rudolph and the rest of Santa’s reindeer an early retirement this Christmas.
-
-The animal rights group sent a letter to the military command asking it to overhaul its beloved Santa tracker by replacing the flying reindeer with an electric sleigh.
-
-In the Dec. 15 letter, PETA founder Ingrid Newkirk wrote: “Updating Santa’s vehicle to an electric sleigh would keep the Christmas magic soaring while giving Rudolph, and the real-world reindeer often used in holiday events, a well-deserved retirement.”
-
-The group even sent over a rendering of the proposed upgrade, featuring glowing blue propulsion systems, gold runners, and a digital dashboard.
-
-Why PETA wants NORAD to retire Rudolph and put Santa in an electric sleigh this Christmas: https://t.co/7WSSgogeYs
-
-— Fox News (@FoxNews) December 20, 2026
-
-標籤：北美洲航空太空防衛司令部、善待動物組織、聖誕節、追蹤聖誕老人、退休、釋放魯道夫、電動雪橇、馴鹿、魯道夫
 
 
 ---
@@ -1552,36 +1488,6 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 
 ---
-### 聖誕、元旦連假倒數　台鐵加開10列新自強號、明0時開放訂票
-
-*2026-12-21 11:49｜更新：2026-12-21 11:49｜洪藝晅*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F02%2F2025-02-05-dsc09982.webp&q=75"></div>
-
-【生活中心／綜合報導】行憲紀念日（聖誕節）連假與元旦連假皆放三天，旅運需求大增，台鐵今天（21）宣布，兩連假全線再加開EMU 3000型新自強號10列次，從明天凌晨0時起開放旅客訂票。
-
-台鐵表示，因應旅運需求增加，東線及西線再加開EMU 3000型新自強號10列次疏運旅客，其中12月24日至28日加開6列次，12月31日起至2027年1月4日加開4列次。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-2713362.webp&q=75"></div><p align="center"><em>聖誕、元旦連假到來，台鐵加開10列新自強號、明0時起開放訂票。台鐵提供</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-2713360.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-2713361.webp&q=75"></div>
-
-今年行憲紀念日與元旦假期皆為3天連假，根據台鐵規劃12月24日起至28日共5天，全線已加開各級列車計111列次（西線39列次、東線72列次）；12月31日起至2027年1月4日共5天，全線加開各級列車共計139列次（西線65列次、東線74列次）。
-
-台鐵表示，再加開班次訂於2026年12月22日凌晨0時起同步開放網路、訂票APP「台鐵e訂通」、超商及電話語音訂票。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-15-20260915-091925.webp&q=75"></div><p align="center"><em>台鐵預估兩連假旅運需求增，各加開破百列次。朱愷元攝</em></p>
-
-同樣面臨旅運需求高峰的高鐵表示，因應接續的兩連假，再加上週末南北各地常有大型活動，從12月19日至2027年1月30日的週六，將加開3班行駛南港與台中間半程車，以滿足桃園、新竹旅客週末旅運需求。
-
-台灣高鐵表示，此次增開包括2班北上（上午9時4分、上午11時4分台中發車）、1班南下（晚間9時55分南港發車），行駛日為12月19日、2027年1月9日、1月16日、1月23日及1月30日。
-
-標籤：EMU 3000、元旦、列車、加開列車、新自強號、旅客、旅運需求、東線、班次、疏運
-
-
----
 ### 徐佩鈴任客委會副主委盼深耕文化觀光　「客家文化已刻入身體」
 
 *2026-12-04 20:02｜更新：2026-12-05 20:02｜簡琬真*
@@ -1674,6 +1580,36 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 
 ---
+### 雲林縣長今驗票！查驗35萬張選票　160名警力戒備、估一週出爐
+
+*2026-12-07 14:07｜洪藝晅*
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-2026-35-160-0.webp?w=1200&ssl=1&quality=75"></div>
+
+【生活中心／綜合報導】雲林地方法院今（7）天派出13組人力，展開雲林縣長選舉重新計票，總共638個票匭、逾35萬張選票，藍綠陣營也紛紛派出驗票小組輪班，確保過程公平公正公開，雲林縣警察局也派出逾160名警力戒備，以維護現場秩序；驗票須在法定20日期限內完成，最終雲林縣長「花落誰家」，預估結果出爐需一週的時間。
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-07-754b9a9b4186bf8553f68de5e646de63m.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>雲林地方法院7日派出13組人力，展開雲林縣長選舉重新計票，總共638個票匭、逾35萬張選票，藍綠陣營也派出驗票小組輪班，確保過程公平公正公開，逐張確認選票；雲林縣警察局為維護現場秩序，派出警力戒備。中央社</em></p>
+
+根據中央選舉委員會統計，雲林縣長候選人得票數分別為，吳炳輝（無黨）3103票、張嘉郡（國民黨）17萬8184票、劉建國（民進黨）17萬8357票、林佳瑜（無黨）2829票；張嘉郡以173票之差，敗給當選人劉建國，張嘉郡隨後依法向法院提出驗票聲請，主張全面重新驗票。
+
+雲林地方法院工作人員和藍綠陣營驗票小組成員今天早上依序進入雲林縣選委會，經身分查驗後，展開驗票作業。
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/11/2026-11-03-1-3.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>雲林縣長候選人得票數張嘉郡（國民黨）17萬8184票、劉建國（民進黨）17萬8357票；張嘉郡以173票之差，敗給當選人劉建國，張嘉郡隨後依法向法院提出驗票聲請驗票。范修語攝</em></p>
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/11/2026-11-24-913243609-29527406226863055-2881958744001621836-n.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>雲林縣長候選人得票數張嘉郡（國民黨）17萬8184票、劉建國（民進黨）17萬8357票；張嘉郡以173票之差，敗給當選人劉建國，張嘉郡隨後依法向法院提出驗票聲請驗票。資料照，翻攝自張嘉郡臉書</em></p>
+
+雲林地方法院庭長兼發言人王子榮說，法院從今天起針對雲林縣長選舉啟動行政驗票作業，逾35萬張選票需逐一清點，因此規劃調配13組人力，由13名法官主責，各搭配2名法院人員協助，加上藍綠雙方可各派13名代表，每桌共5人核對。
+
+王子榮表示，驗票時程分為上、下午兩時段密集進行，整體作業將依選罷法規定，在20日法定期限內完成，預估作業時間至少需耗時一週，要求雙方理性平和、遵守法官裁示，並嚴禁使用手機側錄，且逐張確認選票。
+
+民進黨中央組織部主任劉厚承指出，由15名律師、30名熟悉選務的人員及5名黨部人員組成驗票小組，劉建國本人則全力專注於縣政規劃與發展，並期盼驗票迅速、公正、公開落幕，讓雲林縣大步向前。
+
+張嘉郡陣營驗票小組由20名律師、30名有經驗的非現職選務人員、服務處人員組成，張嘉郡委任律師朱啓人強調，張嘉郡提出行政驗票是法律賦予候選人正當權利，除了釐清最終正確投票結果外，更重要的是對支持張嘉郡的17萬多名選民負責，將全力配合法院，確保每張選票均獲正確計算。
+
+標籤：中央選舉委員會、劉建國、吳炳輝、張嘉郡、得票、票匭、藍綠、警力、選票、選舉
+
+
+---
 ### 台灣11月新生兒7923人　總人口連35個月負成長
 
 *2026-12-10 15:31｜蔡依璇*
@@ -1706,41 +1642,11 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 
 ---
-### 雲林縣長今驗票！查驗35萬張選票　160名警力戒備、估一週出爐
-
-*2026-12-07 14:07｜洪藝晅*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-2026-35-160-0.webp&q=75"></div>
-
-【生活中心／綜合報導】雲林地方法院今（7）天派出13組人力，展開雲林縣長選舉重新計票，總共638個票匭、逾35萬張選票，藍綠陣營也紛紛派出驗票小組輪班，確保過程公平公正公開，雲林縣警察局也派出逾160名警力戒備，以維護現場秩序；驗票須在法定20日期限內完成，最終雲林縣長「花落誰家」，預估結果出爐需一週的時間。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-07-754b9a9b4186bf8553f68de5e646de63m.webp&q=75"></div><p align="center"><em>雲林地方法院7日派出13組人力，展開雲林縣長選舉重新計票，總共638個票匭、逾35萬張選票，藍綠陣營也派出驗票小組輪班，確保過程公平公正公開，逐張確認選票；雲林縣警察局為維護現場秩序，派出警力戒備。中央社</em></p>
-
-根據中央選舉委員會統計，雲林縣長候選人得票數分別為，吳炳輝（無黨）3103票、張嘉郡（國民黨）17萬8184票、劉建國（民進黨）17萬8357票、林佳瑜（無黨）2829票；張嘉郡以173票之差，敗給當選人劉建國，張嘉郡隨後依法向法院提出驗票聲請，主張全面重新驗票。
-
-雲林地方法院工作人員和藍綠陣營驗票小組成員今天早上依序進入雲林縣選委會，經身分查驗後，展開驗票作業。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-03-1-3.webp&q=75"></div><p align="center"><em>雲林縣長候選人得票數張嘉郡（國民黨）17萬8184票、劉建國（民進黨）17萬8357票；張嘉郡以173票之差，敗給當選人劉建國，張嘉郡隨後依法向法院提出驗票聲請驗票。范修語攝</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-24-913243609-29527406226863055-2881958744001621836-n.webp&q=75"></div><p align="center"><em>雲林縣長候選人得票數張嘉郡（國民黨）17萬8184票、劉建國（民進黨）17萬8357票；張嘉郡以173票之差，敗給當選人劉建國，張嘉郡隨後依法向法院提出驗票聲請驗票。資料照，翻攝自張嘉郡臉書</em></p>
-
-雲林地方法院庭長兼發言人王子榮說，法院從今天起針對雲林縣長選舉啟動行政驗票作業，逾35萬張選票需逐一清點，因此規劃調配13組人力，由13名法官主責，各搭配2名法院人員協助，加上藍綠雙方可各派13名代表，每桌共5人核對。
-
-王子榮表示，驗票時程分為上、下午兩時段密集進行，整體作業將依選罷法規定，在20日法定期限內完成，預估作業時間至少需耗時一週，要求雙方理性平和、遵守法官裁示，並嚴禁使用手機側錄，且逐張確認選票。
-
-民進黨中央組織部主任劉厚承指出，由15名律師、30名熟悉選務的人員及5名黨部人員組成驗票小組，劉建國本人則全力專注於縣政規劃與發展，並期盼驗票迅速、公正、公開落幕，讓雲林縣大步向前。
-
-張嘉郡陣營驗票小組由20名律師、30名有經驗的非現職選務人員、服務處人員組成，張嘉郡委任律師朱啓人強調，張嘉郡提出行政驗票是法律賦予候選人正當權利，除了釐清最終正確投票結果外，更重要的是對支持張嘉郡的17萬多名選民負責，將全力配合法院，確保每張選票均獲正確計算。
-
-標籤：中央選舉委員會、劉建國、吳炳輝、張嘉郡、得票、票匭、藍綠、警力、選票、選舉
-
-
----
 ### 中選會公布　8席立委補選明年3月13日投票
 
 *2026-12-18 17:13｜更新：2026-12-18 17:42｜李台源*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-18-313-1.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-18-313-1.webp?w=1200&ssl=1&quality=75"></div>
 
 【李台源／綜合報導】九合一大選後共有8席區域 立委 因當選縣市長而須補選， 中央選舉委員會 今天會議討論通過，第11屆立法委員缺額補選投票日期，定於明年年3月13日（星期六）舉行投票。
 
@@ -2130,6 +2036,68 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 
 ---
+### 六堆客家美食／不是豆腐的「花生豆腐」　只要銅板價
+
+*2025-03-20 10:47｜更新：2025-03-20 11:00｜章倩萍*
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2025/03/2025-03-19-1.webp?w=1200&ssl=1&quality=75"></div>
+
+【洪藝晅、蔡依璇、章倩萍／美濃報導】「花生豆腐」是台灣高屏地區客庄六堆相當知名的一道菜，但「花生豆腐」其實不是豆腐，是一種粄。
+
+從高雄左營往美濃的車上，司機一聽《客新聞》記者是從北部來的，就開始不斷推薦南部客庄美食，美濃粄條就不用說了，幾乎每一家小吃店的粄條都好吃，但一聽到司機推薦「花生豆腐」，《客新聞》記者以為是一道甜品，躍躍欲試。晚餐在當地一家粄條店牆上的菜單上，看到司機大力推薦的「花生豆腐」，當然得來上一份。
+
+「花生豆腐」上桌時，《客新聞》記者發現，它不是一般的豆腐。首先，顏色不是一般豆腐的白色，灰階色調的花生豆腐上，淋上了醬油膏、花生粉、香菜末；其次，筷子一戳下去，嗯，比豆腐硬得多，豆腐組織帶有相當的Q度；夾起一筷入口，花生香味瞬間散發開來，但就是沒有一點豆腐的黃豆味，這是有豆腐之名、但沒有豆腐之實的「花生豆腐」。
+
+詢問美濃在地人、左營高鐵站司機，哪裡可以買到道地的「花生豆腐」？所有人的答案都一樣，饕客遙指美濃國中校門口斜對面，店門口掛著一塊寫著「花生豆腐」帆布的店家。
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2025/02/2025-02-19-errrrr-1116.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>高雄美濃 花生豆腐 高雄美濃一店面，就是專賣花生豆腐。洪藝晅攝</em></p>
+
+高雄美濃一店面，就是專賣花生豆腐。洪藝晅攝
+
+《客新聞》記者這天約早上11點左右抵達這家「花生豆腐」，店門口放著一疊製作「花生豆腐」的木棧板，這些木棧板就和一般傳統豆腐店製作擺放豆腐的棧板一樣。
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2025/02/2025-02-19-errrrr-1120.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>花生豆腐 花生豆腐的原料雖然簡單，但製作過程相當繁瑣。洪藝晅攝</em></p>
+
+花生豆腐的原料雖然簡單，但製作過程相當繁瑣。洪藝晅攝
+
+走進店裡的左手邊，有兩個深約1.5公尺的大鍋，其中一個鍋子裡面裝滿濃稠的花生米漿，有個機械攪拌棒正不停地攪拌，鍋底的瓦斯不斷加熱中。店裡面謙稱不是老闆的一位工作人員表示，「花生豆腐」是用花生和在來米磨成漿，再添加一些地瓜粉、糖、鹽，調和再一起煮，鍋子在大火煮開的狀況下，必須不停地攪拌，小火慢滾5、6個小時。
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2025/02/2025-02-19-errrrr-1117.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>花生豆腐 米漿 花生豆腐流傳超過90年，主要集中在屏東縣六堆客家庄地區。洪藝晅攝</em></p>
+
+花生豆腐流傳超過90年，主要集中在屏東縣六堆客家庄地區。洪藝晅攝
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2025/02/2025-02-19-errrrr-1119.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>花生豆腐 店員表示，花生豆腐都是每天現做現賣，賣完為止。洪藝晅攝</em></p>
+
+店員表示，花生豆腐都是每天現做現賣，賣完為止。洪藝晅攝
+
+美濃花生豆腐店家表示，一大鍋的花生豆腐漿，約要用上60斤的去殼花生米、30斤的在來米，其中花生米要先浸泡3小時，浸泡接近完成時，在來米也要洗水，分別磨成花生漿、米漿，還要濾出花生渣，濾出來的花生渣，可以用做堆肥、飼料，免費供鎮上人家拿取。
+
+不同於一般豆腐需要添加鹽滷之類成分，讓漿汁成型，花生豆腐添加一些地瓜粉、糖、鹽，調和好再加入大鍋裡攪煮。處於滾火的狀況，還必須不停地攪拌、慢滾5、6個小時，待煮至濃稠，舀出來放置在約莫5公分高的木模板裡，一板板的放好，靜置。
+
+「一鍋可以做12、13板，一板可以切35塊，」店家表示，平日都只煮一鍋，賣完為止；假日因應觀光人潮煮兩鍋，同樣是賣完為止，價格是實惠的「一塊35元、三塊100元」。
+
+平日凌晨3點、假日凌晨1點就要起床開始工作，這還不包括前一天的準備工作。
+
+農業部農糧署指出，花生豆腐流傳90餘年，主要集中在屏東縣六堆客家庄地區，有別於一般豆腐以黃豆為原料，花生豆腐是以花生、地瓜粉及在來米粉製成的粄類，口感Q彈、扎實綿密，還帶有濃濃的花生香氣。
+
+花生豆腐常選用香氣較足的臺農11號、臺農9號或黑金剛花生，製作過程中，因花生膜遇高溫會產生天然且獨特的紫色，色澤有別於一般白色的豆腐，食用時，可以醬油膏搭配香菜、花生粉，也有淋上蜂蜜食用的口味。
+
+營養師則提醒，花生豆腐不是豆腐而是「粄」、「粿」，吃了就不能吃麵飯類，以免醣類和熱量過量！
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2025/03/2025-03-10-a0000786.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>花生豆腐 屏東內埔阿英麵店的花生豆腐相當有彈性。李台源攝</em></p>
+
+屏東內埔阿英麵店的花生豆腐相當有彈性。李台源攝
+
+<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2025/03/2025-03-10-a0000691.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>花生豆腐 屏東內埔阿英麵店的花生豆腐。李台源攝</em></p>
+
+帶皮生花生仁2米杯、地瓜粉1米杯、在來米粉1米杯、水850c.c.
+
+泡：花生仁泡5小時後取出、瀝乾。 打：把花生仁和850c.c.水加在一起，用果汁機打成漿後，用布把花生仁渣過濾掉，只留汁。 煮：把花生汁煮滾後，轉小火後慢慢加入地瓜粉和在來米粉後攪拌成糊狀。 裝：放入容器後放涼即可食用，不吃的要冰起來，沒有防腐劑很容易酸掉、壞掉。冷藏的花生豆腐也要盡快吃完，最多約可放2～3天。
+
+標籤：先鋒堆、內埔、六堆、前堆、右堆、在來米、客家美食、左堆、後堆、粄
+
+
+---
 ### 吃喝台三線／香Ｑ滑！跨國客家菜系經典「算盤子」
 
 *2023-10-20 10:39｜客新聞*
@@ -2160,77 +2128,15 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 
 ---
-### 六堆客家美食／不是豆腐的「花生豆腐」　只要銅板價
-
-*2025-03-20 10:47｜更新：2025-03-20 11:00｜章倩萍*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F03%2F2025-03-19-1.webp&q=75"></div>
-
-【洪藝晅、蔡依璇、章倩萍／美濃報導】「花生豆腐」是台灣高屏地區客庄六堆相當知名的一道菜，但「花生豆腐」其實不是豆腐，是一種粄。
-
-從高雄左營往美濃的車上，司機一聽《客新聞》記者是從北部來的，就開始不斷推薦南部客庄美食，美濃粄條就不用說了，幾乎每一家小吃店的粄條都好吃，但一聽到司機推薦「花生豆腐」，《客新聞》記者以為是一道甜品，躍躍欲試。晚餐在當地一家粄條店牆上的菜單上，看到司機大力推薦的「花生豆腐」，當然得來上一份。
-
-「花生豆腐」上桌時，《客新聞》記者發現，它不是一般的豆腐。首先，顏色不是一般豆腐的白色，灰階色調的花生豆腐上，淋上了醬油膏、花生粉、香菜末；其次，筷子一戳下去，嗯，比豆腐硬得多，豆腐組織帶有相當的Q度；夾起一筷入口，花生香味瞬間散發開來，但就是沒有一點豆腐的黃豆味，這是有豆腐之名、但沒有豆腐之實的「花生豆腐」。
-
-詢問美濃在地人、左營高鐵站司機，哪裡可以買到道地的「花生豆腐」？所有人的答案都一樣，饕客遙指美濃國中校門口斜對面，店門口掛著一塊寫著「花生豆腐」帆布的店家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F02%2F2025-02-19-errrrr-1116.webp&q=75"></div><p align="center"><em>高雄美濃 花生豆腐 高雄美濃一店面，就是專賣花生豆腐。洪藝晅攝</em></p>
-
-高雄美濃一店面，就是專賣花生豆腐。洪藝晅攝
-
-《客新聞》記者這天約早上11點左右抵達這家「花生豆腐」，店門口放著一疊製作「花生豆腐」的木棧板，這些木棧板就和一般傳統豆腐店製作擺放豆腐的棧板一樣。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F02%2F2025-02-19-errrrr-1120.webp&q=75"></div><p align="center"><em>花生豆腐 花生豆腐的原料雖然簡單，但製作過程相當繁瑣。洪藝晅攝</em></p>
-
-花生豆腐的原料雖然簡單，但製作過程相當繁瑣。洪藝晅攝
-
-走進店裡的左手邊，有兩個深約1.5公尺的大鍋，其中一個鍋子裡面裝滿濃稠的花生米漿，有個機械攪拌棒正不停地攪拌，鍋底的瓦斯不斷加熱中。店裡面謙稱不是老闆的一位工作人員表示，「花生豆腐」是用花生和在來米磨成漿，再添加一些地瓜粉、糖、鹽，調和再一起煮，鍋子在大火煮開的狀況下，必須不停地攪拌，小火慢滾5、6個小時。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F02%2F2025-02-19-errrrr-1117.webp&q=75"></div><p align="center"><em>花生豆腐 米漿 花生豆腐流傳超過90年，主要集中在屏東縣六堆客家庄地區。洪藝晅攝</em></p>
-
-花生豆腐流傳超過90年，主要集中在屏東縣六堆客家庄地區。洪藝晅攝
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F02%2F2025-02-19-errrrr-1119.webp&q=75"></div><p align="center"><em>花生豆腐 店員表示，花生豆腐都是每天現做現賣，賣完為止。洪藝晅攝</em></p>
-
-店員表示，花生豆腐都是每天現做現賣，賣完為止。洪藝晅攝
-
-美濃花生豆腐店家表示，一大鍋的花生豆腐漿，約要用上60斤的去殼花生米、30斤的在來米，其中花生米要先浸泡3小時，浸泡接近完成時，在來米也要洗水，分別磨成花生漿、米漿，還要濾出花生渣，濾出來的花生渣，可以用做堆肥、飼料，免費供鎮上人家拿取。
-
-不同於一般豆腐需要添加鹽滷之類成分，讓漿汁成型，花生豆腐添加一些地瓜粉、糖、鹽，調和好再加入大鍋裡攪煮。處於滾火的狀況，還必須不停地攪拌、慢滾5、6個小時，待煮至濃稠，舀出來放置在約莫5公分高的木模板裡，一板板的放好，靜置。
-
-「一鍋可以做12、13板，一板可以切35塊，」店家表示，平日都只煮一鍋，賣完為止；假日因應觀光人潮煮兩鍋，同樣是賣完為止，價格是實惠的「一塊35元、三塊100元」。
-
-平日凌晨3點、假日凌晨1點就要起床開始工作，這還不包括前一天的準備工作。
-
-農業部農糧署指出，花生豆腐流傳90餘年，主要集中在屏東縣六堆客家庄地區，有別於一般豆腐以黃豆為原料，花生豆腐是以花生、地瓜粉及在來米粉製成的粄類，口感Q彈、扎實綿密，還帶有濃濃的花生香氣。
-
-花生豆腐常選用香氣較足的臺農11號、臺農9號或黑金剛花生，製作過程中，因花生膜遇高溫會產生天然且獨特的紫色，色澤有別於一般白色的豆腐，食用時，可以醬油膏搭配香菜、花生粉，也有淋上蜂蜜食用的口味。
-
-營養師則提醒，花生豆腐不是豆腐而是「粄」、「粿」，吃了就不能吃麵飯類，以免醣類和熱量過量！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F03%2F2025-03-10-a0000786.webp&q=75"></div><p align="center"><em>花生豆腐 屏東內埔阿英麵店的花生豆腐相當有彈性。李台源攝</em></p>
-
-屏東內埔阿英麵店的花生豆腐相當有彈性。李台源攝
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2025%2F03%2F2025-03-10-a0000691.webp&q=75"></div><p align="center"><em>花生豆腐 屏東內埔阿英麵店的花生豆腐。李台源攝</em></p>
-
-帶皮生花生仁2米杯、地瓜粉1米杯、在來米粉1米杯、水850c.c.
-
-泡：花生仁泡5小時後取出、瀝乾。 打：把花生仁和850c.c.水加在一起，用果汁機打成漿後，用布把花生仁渣過濾掉，只留汁。 煮：把花生汁煮滾後，轉小火後慢慢加入地瓜粉和在來米粉後攪拌成糊狀。 裝：放入容器後放涼即可食用，不吃的要冰起來，沒有防腐劑很容易酸掉、壞掉。冷藏的花生豆腐也要盡快吃完，最多約可放2～3天。
-
-標籤：先鋒堆、內埔、六堆、前堆、右堆、在來米、客家美食、左堆、後堆、粄
-
-
----
 ### 客家粽隊／端午吃什麼粽？米粽、粄粽、鹼粽風味特色一次看
 
 *2024-06-07 15:29｜更新：2026-06-03 14:27｜生活中心*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/06/hakkanews.tw-2024-06-07_14-44-28_854086-jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F06%2Fhakkanews.tw-2024-06-07_14-44-28_854086-jpg.webp&q=75"></div>
 
 【特約記者王湘仁／桃園報導】端午佳節前夕，許多家庭動起來採買或是包粽子，龍潭客庄經營超過20年的客家米食專賣店負責人葉群芳指出，客家人在端午節最常包的粽子，不外乎就是米粽、粄粽和鹼粽3種，這3種粽子風味和特色各有不同：客家米粽在糯米的烹煮方法上有兩種，但都是講究粒粒分明；粄粽是由粄的外皮包裹配料，再包入粽葉。對客家人而言，米粽和粄粽都會包入靈魂配料「菜脯」；鹼粽則是由糯米和鹼油攪拌後，包入粽葉並水煮，有不包餡沾糖吃的原味，還有加入蜜紅豆等的變化口味。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/06/hakkanews.tw-2024-06-07_15-21-30_101235-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客家人在端午節最常包的粽子，不外乎就是米粽、粄粽和鹼粽3種。圖為米粽。朱愷元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F06%2Fhakkanews.tw-2024-06-07_15-21-30_101235-jpg.webp&q=75"></div><p align="center"><em>客家人在端午節最常包的粽子，不外乎就是米粽、粄粽和鹼粽3種。圖為米粽。朱愷元攝</em></p>
 
 每年這個時候網路上戰南北粽哪個比較好吃？已快變成一項習俗，但你知道客家人的米粽（四縣腔：miˋ zung，又稱糯飯粽「no fan zung」、鹹粽「hamˇzung」）對糯米烹煮方式也不太一樣嗎？
 
@@ -2238,17 +2144,17 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 第二種做法同樣先把配料爆香後裝起來備用，接著把浸泡好的生米加入炒鍋中，並放入適量的清水，適度的拌炒讓糯米吸飽水份，把香料的美味帶入粽子裡面。糯米炒至七、八分熟，水份收乾後，便可以把糯米飯和香料依適當的比例包入粽葉中，再用粽索（四縣腔：zung sogˋ，粽繩）綁起來。可以用水煮或是蒸煮，兩者的差別在於水煮的速度會比用蒸的快一些，但用蒸的粽子比較不會軟爛，也比較能保存久一些。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/06/hakkanews.tw-2024-06-07_15-26-38_611747.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>米粽有不同做法，但同樣講求粒粒分明。洪俊傑攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F06%2Fhakkanews.tw-2024-06-07_15-26-38_611747.jpg&q=75"></div><p align="center"><em>米粽有不同做法，但同樣講求粒粒分明。洪俊傑攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/06/hakkanews.tw-2024-06-07_15-26-43_908457.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>米粽可用水煮或是蒸煮，水煮的速度比較快，但粽子用蒸的比較不會軟爛，也較能保存。洪俊傑攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F06%2Fhakkanews.tw-2024-06-07_15-26-43_908457.jpg&q=75"></div><p align="center"><em>米粽可用水煮或是蒸煮，水煮的速度比較快，但粽子用蒸的比較不會軟爛，也較能保存。洪俊傑攝</em></p>
 
 鹼粽，客語稱為焿粽（四縣腔：giˊ zung），吃起來口感Q彈，外觀呈現半透明，製作過程以糯米加上焿油（四縣腔：giˊ iuˇ，鹼油）攪拌，以粽葉包裹綁上粽繩之後，滾水烹煮4小時。傳統的鹼粽不加任何配料，煮好放涼後，可以放入冰箱冰鎮，再沾砂糖、黑糖或是蜂蜜等沾料品嘗。後也有加入蜜紅豆的口味，紅豆的香甜味搭配下，不用另外沾料就能夠享受軟Q好吃的鹼粽。
 
 多年打粄經驗的粄食師傅葉群芳說，鹼粽看似材料簡單，但卻是最不容易包的，因為糯米在水煮的時候會膨脹，所以粽葉裡面需要預留適當的空間，水煮的時候粽體才不會漏出來，也因為要預留空間，摺粽葉、包粽子有技巧，粽繩也不宜綁太緊。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/06/hakkanews.tw-2024-06-07_15-20-59_782276-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>晶瑩剔透的鹼粽，備料容易，但包起來卻相當講究技巧。朱愷元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F06%2Fhakkanews.tw-2024-06-07_15-20-59_782276-jpg.webp&q=75"></div><p align="center"><em>晶瑩剔透的鹼粽，備料容易，但包起來卻相當講究技巧。朱愷元攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/06/hakkanews.tw-2024-06-07_15-21-07_494368-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>鹼粽也可以包入紅豆等餡料增加風味。朱愷元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F06%2Fhakkanews.tw-2024-06-07_15-21-07_494368-jpg.webp&q=75"></div><p align="center"><em>鹼粽也可以包入紅豆等餡料增加風味。朱愷元攝</em></p>
 
 南粽、北粽哪種好吃，每年端午節網路總是掀起論戰。其實，大家忽略的板粽絕對有資格雄霸一方。粄粽和北部粽的粒粒分明，以及南部粽的軟嫩不同，粄的Q彈外皮配上好吃且香氣十足配料，加上粽葉香氣，一次滿足吃粄和吃粽的雙重享受。
 
@@ -2256,15 +2162,15 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 粽葉的部分，不論哪一種粽子，都可以使用月桃葉、竹葉或是竹殼。採買時要留意粽葉顏色是否自然，要有天然粽葉香氣者，而非顏色過於鮮綠。一般粽葉可以合法使用添加物亞硫酸鹽類避免粽葉變色，但若添加過量可能會導致二氧化硫殘留。若有殘留疑慮，包粽子前記得將粽葉泡水、以刷子刷洗，再用滾水煮過，可以有效減少可能的二氧化硫殘留。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/06/hakkanews.tw-2024-06-07_15-21-20_339114-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>粄粽是最富客家特色的粽子。朱愷元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F06%2Fhakkanews.tw-2024-06-07_15-21-20_339114-jpg.webp&q=75"></div><p align="center"><em>粄粽是最富客家特色的粽子。朱愷元攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/06/hakkanews.tw-2024-06-07_15-21-14_307766-jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F06%2Fhakkanews.tw-2024-06-07_15-21-14_307766-jpg.webp&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/06/hakkanews.tw-2024-06-07_11-56-58_870685-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>粄粽前置作業，將蓬萊米和糯米磨成汁。宋佩遙攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F06%2Fhakkanews.tw-2024-06-07_11-56-58_870685-jpg.webp&q=75"></div><p align="center"><em>粄粽前置作業，將蓬萊米和糯米磨成汁。宋佩遙攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/06/hakkanews.tw-2024-06-07_11-58-29_247924-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>把炒好的配料包入粄團之中。宋佩遙攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F06%2Fhakkanews.tw-2024-06-07_11-58-29_247924-jpg.webp&q=75"></div><p align="center"><em>把炒好的配料包入粄團之中。宋佩遙攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/06/hakkanews.tw-2024-06-07_11-58-23_748401-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>將餡料包入粄團內。宋佩遙攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F06%2Fhakkanews.tw-2024-06-07_11-58-23_748401-jpg.webp&q=75"></div><p align="center"><em>將餡料包入粄團內。宋佩遙攝</em></p>
 
 看更多《客新聞》： https://hakkanews.tw/
 
@@ -2404,7 +2310,7 @@ Marcus特別感謝太太的支持，在國外做事業大起大落，依舊陪�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-06-fan09638.webp&q=75"></div><p align="center"><em>記者會特別安排交陪奉茶對談，金鐘廣播主持人陳明珠主持（左）擔任座談主持，與荒野基金會創辦人徐仁修（中）、遠流出版公司董事長王榮文（右）分享諺語及個人經驗。范修語攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/08/2026-08-04-0-5.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>聽到哪句，你就可秒辨識他是客家人？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-04-0-5.webp&q=75"></div><p align="center"><em>聽到哪句，你就可秒辨識他是客家人？</em></p>
 
 除了對談活動，現場更邀請今年榮獲第14屆世界合唱大賽三面金牌的「尼布恩合唱團」，到場演繹《布農組曲》，以世界級的多聲部和聲，展現原鄉與自然共生的生命力。
 
@@ -2764,7 +2670,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-17-15.webp&q=75"></div><p align="center"><em>特別前來觀賞的萬能科技大學教授蔡元謙表示，掏空並不影響觀賞，仍是目前為止最精彩的作品。朱愷元攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/08/2026-08-04-0-5.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>聽到哪句，你就可秒辨識他是客家人？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-04-0-5.webp&q=75"></div><p align="center"><em>聽到哪句，你就可秒辨識他是客家人？</em></p>
 
 文化局強調，該作品本身很堅固，會發生基座遭掏空應是受到年度大潮影響，海沙被大潮帶走的效果加劇；另文化局也表示，因作品本身結構很穩定，若運用人工填沙補填，會較為耗時、耗能。文化局也於官網公告表示，經主辦單位與藝術團隊現場評估，目前作品整體結構仍屬穩固，暫無傾倒疑慮，並提醒旅客保持安全距離、留意通行路況，及注意潮汐及海象變化。
 
@@ -2948,7 +2854,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 【簡琬真／綜合報導】 九合一選舉 倒數不到2天，選前之夜一夕之間成為熱門話題，國民黨桃園市長候選人張善政於臉書公告，不辦選前之夜，雖未特別說明原因，但確認明將以12小時不斷電直播替代；對手民進黨候選人黃世杰也將在中壢展開「翻轉桃園前夜祭」，邀請歌手輪番演出。《客新聞》另整理六都各縣市候選人的選前之夜時間、地點一次看。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/11/2026-11-26-1-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>選戰倒數！沈伯洋取消選前之夜 蔣萬安說願讓市府路</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-1-1.webp&q=75"></div><p align="center"><em>選戰倒數！沈伯洋取消選前之夜 蔣萬安說願讓市府路</em></p>
 
 在民進黨台北市長候選人沈伯洋急轉彎取消選前之夜後，26日晚間與前總統蔡英文合體直播，創下最高27萬人次觀看紀錄。沈伯洋預告，選前之夜活動改成白天全市大車掃、晚間線上直播舉行。
 
@@ -2982,9 +2888,9 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 國民黨台中市長候選人江啟臣以「旗艦台中・勝利啟程」為口號，27日18時30分在南區大慶車站旁空地舉行，相約選民一起為台中的未來加油；民進黨候選人何欣純也於同時間27日18時30分，選在文心森林公園圓滿劇場登場，喊話團結一心、迎向「欣台中」選前之夜。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/11/2026-11-26-fb-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>國民黨台中市長候選人江啟臣以「旗艦台中・勝利啟程」為口號，27日18時30分在南區大慶車站旁空地舉行造勢。翻攝江啟臣FB</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-fb-1.webp&q=75"></div><p align="center"><em>國民黨台中市長候選人江啟臣以「旗艦台中・勝利啟程」為口號，27日18時30分在南區大慶車站旁空地舉行造勢。翻攝江啟臣FB</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/11/2026-11-26-fb-2.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>民進黨候選人何欣純的選前之夜，也於同時間27日18時30分，選在文心森林公園圓滿劇場登場。翻攝何欣純FB</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-fb-2.webp&q=75"></div><p align="center"><em>民進黨候選人何欣純的選前之夜，也於同時間27日18時30分，選在文心森林公園圓滿劇場登場。翻攝何欣純FB</em></p>
 
 ●台南：陳亭妃新營蔡英文助講、謝龍介今造勢＋大遊行
 
@@ -2992,9 +2898,9 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 國民黨候選人謝龍介的選前之夜「翻轉大台南，人民贏一次」今晚18時20分就開辦，在南區新興路498號，邀請藍白大咖包括國民黨主席鄭麗文、民眾黨主席黃國昌、國民黨最高顧問王金平、資深媒體人趙少康、多名立委王鴻薇、廖偉翔、黃健豪、羅廷瑋等，以及館長陳之漢；並於20時起，以南區新興路498號為起點，開啟團結大遊行。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/11/2026-11-26-fb-5.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>民進黨台南市長候選人陳亭妃27日下午將在台南新營長勝營區衝刺最後造勢，並邀前總統蔡英文助講。翻攝陳亭妃FB</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-fb-5.webp&q=75"></div><p align="center"><em>民進黨台南市長候選人陳亭妃27日下午將在台南新營長勝營區衝刺最後造勢，並邀前總統蔡英文助講。翻攝陳亭妃FB</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/11/2026-11-26-fb-9.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>國民黨台南市長候選人謝龍介的選前之夜「翻轉大台南，人民贏一次」今晚18時20分就開辦。翻攝謝龍介FB</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-fb-9.webp&q=75"></div><p align="center"><em>國民黨台南市長候選人謝龍介的選前之夜「翻轉大台南，人民贏一次」今晚18時20分就開辦。翻攝謝龍介FB</em></p>
 
 ●高雄：柯志恩夢時代、賴瑞隆鳳山辦「隆洋之夜」
 
@@ -3038,11 +2944,11 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 *2026-11-26 15:56｜簡琬真*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/11/2026-11-26-1-1.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-26-1-1.webp&q=75"></div>
 
 【簡琬真／綜合報導】選前之夜成台北市長選舉最新攻防戰！民進黨沈伯洋昨天深夜宣告原定仁愛路上「市民之夜」取消舉行，以市民交通為重，他今天再次強調「醫療通道、事前彩排都很重要，選前之夜就是需要3至4天」；喊話讓出市府路權的國民黨蔣萬安也說，尊重沈委員團隊的規劃，造勢封路在所難免，但一次要封4天確實比較少見，可能要說明提前的原因，不過願意降低交通衝突，可以肯定。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-1-6.webp&q=75"></div><p align="center"><em>桃園最終戰！黃世杰26日中壢造勢 張善政27日觀音晚會</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/11/2026-11-25-1-6.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>桃園最終戰！黃世杰26日中壢造勢 張善政27日觀音晚會</em></p>
 
 沈伯洋25日深夜發文震撼宣布取消選前之夜，一夕間掀熱議，原先規劃於市議會前仁愛路，因搭台衝擊周邊交通車流，改以「市民交通最重要」為由連夜拆下造勢台，並緊急在發布影片向選民說明。網路上也因此瘋傳有支持者「小水滴」半夜趕赴現場不捨看拆台過程的影片，短短一夜吸引逾4萬人點讚。
 
@@ -3078,7 +2984,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 *2026-11-25 19:26｜簡琬真*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-25-1-6.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/11/2026-11-25-1-6.webp?w=1200&ssl=1&quality=75"></div>
 
 【簡琬真／綜合報導】選戰倒數3天！桃園市雙方陣營今（25）天針對埤塘光電、吸毒除罪化等議題交戰，國民黨候選人張善政質疑，「個人任內拒絕了六口埤塘光電，黃世杰先生，你拒絕過哪一口？」民進黨候選人黃世杰強調，「再次重申『絕不推動』埤塘光電！」此外，黃世杰將於明（26）晚在中壢舉辦「南桃園大團杰！」造勢晚會；張善政則是27日選在觀音進行聯合大團結晚會。
 
@@ -3454,17 +3360,17 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 *2026-11-06 20:57｜李宥妍*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/11/2026-11-06-0.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-06-0.webp&q=75"></div>
 
 【李宥妍、廖文琪／台北報導】2026 ITF 台灣國際旅展 今（6）天在台北南港展覽館一館開幕，《客新聞》前進客家主題館，挖掘高雄美濃芝麻、屏東內埔可可、南投國姓木鱉果等21家攤位特色，其中，美濃芝麻業者傳承四代找到食農教育新出路；屏東可可業者一家人從種植加工到銷售一條龍；南投木鱉果青農費時七年才找到結果訣竅，累積如今亮眼成果。
 
 客家委員會以「遊台灣。尞客庄」主題打造客家主題館，並與新竹縣、南投縣、高雄市及屏東縣等地方政府合作，內容涵蓋絹印、粄食、農特產品、食農教育、遊程體驗等。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/11/2026-11-06-7-0.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>旅展首日湧7萬人！華航、長榮、星宇全航線促銷、五星自助餐4.1折起</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-06-7-0.webp&q=75"></div><p align="center"><em>旅展首日湧7萬人！華航、長榮、星宇全航線促銷、五星自助餐4.1折起</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/11/2026-11-06-mom04160.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客家館絹印攤位展示版型。李宥妍攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-06-mom04160.webp&q=75"></div><p align="center"><em>客家館絹印攤位展示版型。李宥妍攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/11/2026-11-06-mom04110.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>獲得米其林肯定的晌午粄食。李宥妍攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-06-mom04110.webp&q=75"></div><p align="center"><em>獲得米其林肯定的晌午粄食。李宥妍攝</em></p>
 
 來自 美濃 傳承百年的南頭河麻油工房，傳到第四代吳政賢，在旅展客家館現場介紹自家打的油、不添加其他油和香料的純正芝麻醬。吳政賢從小看著阿爸除了要打油、很努力做工、做農事，想辦法養大五個小孩，後來阿爸年紀大了，他認為「這麼好的油、手藝，怎可就這樣放掉」，因此回家接手事業。
 
@@ -3472,19 +3378,19 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 疫情期間，吳政賢開始思考做油、打油之外的出路，兩三年前導入食農教育，帶著芝麻油的生產、加工、烹調的教案，向學校自我推薦，慢慢發展出從認識芝麻、田間觀察、農事體驗與傳統麻油料理的食農教育遊程，讓原來的一級產業、食品加工，轉向到百年油廠製油歷史解說服務，也讓油品銷售闖出一條新的道路。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/11/2026-11-06-mom04170.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>南頭河麻油工房第四代吳政賢對芝麻衍伸的產品深感驕傲。李宥妍攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-06-mom04170.webp&q=75"></div><p align="center"><em>南頭河麻油工房第四代吳政賢對芝麻衍伸的產品深感驕傲。李宥妍攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/11/2026-11-06-mom04185.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>南頭河麻油工房的產品包括麻油、純芝麻醬、香油等。李宥妍攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-06-mom04185.webp&q=75"></div><p align="center"><em>南頭河麻油工房的產品包括麻油、純芝麻醬、香油等。李宥妍攝</em></p>
 
 因結婚從屏東竹田遷居到內埔的李沛姍，在「TC巧舖-台灣屏東可可」攤位向來往人潮介紹純度從100%至75%巧克力風味特色、口感，「高純度可可會有莓果香甚至帶點酒香」；其中100%的可可巧克力在市面上少見，她表示是因為對原料品質要求較高的緣故。
 
 李沛姍表示，十多年前她結婚時，地方政府正在推廣種植可可樹，夫家農地上的檳榔樹正可提供適合幼苗生長的環境。李沛姍在第一線負責銷售，與從事栽植可可的夫家合作無間，除了開發消費者喜愛的風味巧克力外，為了穩定原物料的供應、管控加工品質，也透過合作社與30多位可可農契作。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/11/2026-11-05-2026-1-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>鳳林芳草古樹民宿、屏東可可園區濃濃客家味 獲創意生活產業獎</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-05-2026-1-1.webp&q=75"></div><p align="center"><em>鳳林芳草古樹民宿、屏東可可園區濃濃客家味 獲創意生活產業獎</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/11/2026-11-06-mom04168.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>TC巧舖的李沛姍從事可可銷售十餘年。李宥妍攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-06-mom04168.webp&q=75"></div><p align="center"><em>TC巧舖的李沛姍從事可可銷售十餘年。李宥妍攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/11/2026-11-06-mom03990.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>來自屏東內埔的TC巧舖所販售的高純度巧克力。李宥妍攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-06-mom03990.webp&q=75"></div><p align="center"><em>來自屏東內埔的TC巧舖所販售的高純度巧克力。李宥妍攝</em></p>
 
 另一個在館內陳列色澤鮮明、表面略有小突刺木鱉果系列產品的，來自南投國姓福龜休閒農業區的詠升農產行，現場由劉小妹妹口條清晰、認真地解說木鱉子的特性與多種用途。
 
@@ -3628,7 +3534,7 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 【簡琬真／綜合報導】 客家幣 2.0預計在9月上路，發放對象包括18歲以下參與客語課程學生、通過客語認證及客語家庭成員等。近期 客家委員會 延長特約店家報名時間至8月31日，店家所在地點不限客庄，只要符合「具稅籍或具營業事實」、「TWQR使用店家」與「外場人員皆能提供指定客語服務」3大條件即可申請。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/06/2026-06-03-20531ri831rifb.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>「客家幣2.0特約店家」招募自5月31日延至8月31日止。翻攝客委會FB</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F06%2F2026-06-03-20531ri831rifb.webp&q=75"></div><p align="center"><em>「客家幣2.0特約店家」招募自5月31日延至8月31日止。翻攝客委會FB</em></p>
 
 客委會指出，店家須滿足「具稅籍或具營業事實之自然人」、「成為TWQR使用店家或攤位，並設有行動裝置及網路訊號」、「外場人員皆能提供指定客語服務」3大條件，待通過現地評核，即可成為客家幣2.0特約店家，原申請截止日為5月31日，近日公告延至8月31日止。
 
@@ -3640,7 +3546,7 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 客委會主委古秀妃先前在立法院備詢時提及，「客家幣2.0」預計於9月推出，本次合作特約店家將擴大至全台，不再限於客家文化重點發展區；對象為國小、國中、高中有參與客語課程學生都不需抽籤，可直接領用，以及納入通過客語認證及客語家庭成員等。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/04/2026-04-01-2026211.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客家幣2.0全台可用 古秀妃：18歲以下學生修客語直接領</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F04%2F2026-04-01-2026211.webp&q=75"></div><p align="center"><em>客家幣2.0全台可用 古秀妃：18歲以下學生修客語直接領</em></p>
 
 客委會表示，此次招商延長是希望更多店家有充裕時間準備資料，參與「客家幣2.0」的特約店家將有機會增加曝光率、擴大族群客源、提升品牌形象等優勢，呼籲有意願的店家可至 活動官網 或洽詢專線02-2358 4548、電子信箱 [email protected] ，或加LINE@客服帳號「@hakkacoin2.0」詢問及申請。
 
@@ -3829,3 +3735,75 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 林保璋嚴肅地說，常有客人看到剛出爐熱騰騰的粄就想買，他只能抱歉拒絕，因為「堅持冷卻」才能給客人最好的Q彈口感。冷卻後的九層粄，黑白粄皮緊緊相黏，大口咬下淡淡黑糖香氣在口中散開，這道沒有現代精緻裝飾的甜點，入口的不只是米香，而是客家傳統中最真實的味覺記憶。
 
 標籤：九層粄、北埔、娘惹糕、客家米食、年糕、彭家粄糕、新埔、新埔市場、新埔鎮、新竹縣
+
+
+---
+### 彰化員林／遊子最愛客家粢粑、在地早餐「米篩目＋肉速尾」
+
+*2026-02-21 13:00｜洪藝晅*
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/02/2026-02-12-20262-1.webp?w=1200&ssl=1&quality=75"></div>
+
+編按：根據客家委員會2021年「全國客家人口基礎資料調查研究」，彰化縣設籍人口約126萬人，推估客家人口占比7.84%、約有9萬9千餘人。這些客家族群主要分布於「南彰化」地區，包括員林、永靖、二林、埔心、溪湖等13個鄉鎮，形塑獨特且低調的客底文化，然而隨著世代更迭與閩客族群融合，曾經鮮明的語言、生活記憶與文化印跡，也逐漸模糊……
+
+【洪藝晅、朱愷元／彰化報導】實地走訪擁有客底色彩的彰化員林，試圖捕捉「客家」在地方留下的痕跡。來自市場街邊的「阿嬤客家麻糬」，有多種包餡口味跟經典客家粢粑，許多網友看地圖導航慕名前來，北上前的思鄉遊子也會特意買上一盒；市場轉角一過，即是米篩目一條街，有在地人大推的早餐組合「米篩目＋肉速尾」。
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-27-1-2.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>實地走訪擁有客底色彩的彰化員林，試圖捕捉「客家」在地方留下的痕跡。朱愷元攝</em></p>
+
+週六一早，緩步走向彰化員林第一市場，位於民生路與中正路的交叉口及延伸的博愛路，當地人都稱它「一市仔」，空氣中混合蒸氣與米香，還有專屬早市的喧鬧聲，攤販們忙著備料，機車與行人穿梭其間。
+
+員林第一市場中，擺著一張矮桌、架起一把陽傘，82歲阿嬤包著麻糬動作相當俐落，不到5秒就能完成一顆，位在小攤斜左方的落地招牌寫著「客家麻糬」，我們好奇地詢問店名由來，阿嬤用河洛話笑喊：「是我自己想的，然後大家都說『讚啦！對啦！簡單明瞭』。」
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-27-0.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>剛開始在市場賣水果25年，如今賣麻糬也過了25年，在這個市場度過半百時光。朱愷元攝</em></p>
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-27-3.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>每日現做的糍粑。朱愷元攝</em></p>
+
+最開始在市場賣水果25年，如今賣麻糬也過了25年，待在這個市場已有半百時光。她說：「以前會把土芭樂切一切，用成一包一包賣，賣到後面啊就有水果行，我這個比較小攤就比較沒人買。」由於女婿是苗栗客家人，因緣際會下轉而賣起麻糬。
+
+被問到哪個口味最受歡迎，阿嬤笑說：「大家都喜歡啦，所以我這邊也有賣綜合的，四種口味（芝麻、花生、紅豆、菜脯米）。」但她首選口味是「芝麻」，直呼「長輩都比較愛傳統口味」。
+
+攤面左側擺放著不包餡的傳統客家粢粑，阿嬤分享，傳統的也很多人喜歡，因為要吃多少就自己捏出來，直言「就是趣味啦（台語，就是好玩啦）」，也有不少客人準備返程回北部，順道來買麻糬，「有包餡的比較方便吃，他們就在車上吃掉。」
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-27-4.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>阿嬤分享，傳統的也很多人喜歡，因為要吃多少就自己捏出來，直言「就是趣味啦（就是好玩啦）」。朱愷元攝</em></p>
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-27-7.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>阿婆首選口味是「芝麻」，直呼「長輩都比較愛傳統口味」。朱愷元攝</em></p>
+
+我們好奇賣麻糬是否也有淡旺季之說，她點頭說：「因為夏天大家都愛喝飲料、吃冰，所以反而冬天麻糬比較受歡迎。」不過過年前幾天，阿嬤會暫停販售麻糬，改賣甜粄（甜粿），因為大家要拜天公，直到大年初一才會再恢復賣麻糬。
+
+她笑談，自己已有許多回頭客，甚至有從台中清水的客人專程來訪，車窗一搖下就大聲喊「阿嬤，我又來了！我又來了！」談起工作的辛苦，阿嬤只是輕笑：「做任何工作，沒有一件事輕鬆的，大家都辛苦啦。」她一邊包著麻糬，一邊說：「做佮意就好矣（台語，做喜歡就好了）」
+
+訪問最後，我們詢問阿嬤的姓名，她害羞喊道「大家都叫我阿嬤啦，賣麻糬的、阿婆也可以。」
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-27-6.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>82歲阿嬤包著糍粑動作相當俐落，不到5秒就能完成一顆，攝影記者甚至無法跟上阿嬤。朱愷元攝</em></p>
+
+麻糬外皮軟糯細緻，入口咀嚼不黏牙，還能吃出濃郁米香，紅豆內餡保有顆粒感、香甜綿密，但外層花生粉僅有純粹香氣，使整體甜而不膩；花生內餡與外粉風味、層次都不同，糖粉比例恰到好處；芝麻內餡香氣迷人，是經典傳統味的第一首選；菜脯一咬下，帶著脆口與鹹香，在甜味之餘增添一份獨特。
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/02/2026-02-02-1-5.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>麻糬外皮軟糯細緻，入口咀嚼不黏牙，還能吃出濃郁米香，紅豆內餡保有顆粒感、香甜綿密，但外層花生粉僅有純粹香氣，使整體甜而不膩。朱愷元攝</em></p>
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-27-8.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>麻糬外皮軟糯細緻，入口咀嚼不黏牙，還能吃出濃郁米香。朱愷元攝</em></p>
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-27-10.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>自己已有許多回頭客，甚至有從台中清水的客人專程來訪。朱愷元攝</em></p>
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-27-11.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>談起工作的辛苦，阿嬤只是輕笑：「做任何工作，沒有一件事輕鬆的，大家都辛苦啦。」、「做佮意就好矣（做喜歡就好了）」阿嬤說。朱愷元攝</em></p>
+
+轉進博愛路，短短一百公尺內就有6間店有賣米篩目。《客新聞》記者好奇詢問菜攤大哥源由，他笑稱，像南部是吃滷肉飯、炒麵，員林就是賣米苔目、拉仔麵，然後口味鹹甜適中。他補充，自已從小就是這樣吃，要說它是「員林人早餐」一點也不為過。
+
+臨走前，大哥吩咐道，點了米苔目後一定要再點「肉速尾」，直呼「沒有搭肉速尾，吃起來就不對味了。」正當我們疑惑這3字拼揍起來的陌生詞語，大哥二話不說熱情帶路，帶我們到對面老店代點：「老闆，幫兩位記者來兩碗米苔目跟肉速尾。」
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-27-15.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>轉進博愛路，短短一百公尺內就有6間店有賣米篩目。朱愷元攝</em></p>
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-27-21.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>「肉速尾」汆燙後切片，再淋上醬油膏、蒜末與薑絲。朱愷元攝</em></p>
+
+豬隻里肌尾端部位，一頭豬僅有兩片，數量稀少。簡單川燙後，肉質軟嫩Q彈，咀嚼久後會有鮮甜肉香。根據網路上資訊，其名稱可能源自日語「ロース」（Roosu），傳入台灣後音譯為「Lòo-suh」，再加上「尾」形容邊角部位。
+
+已有70年歷史的老店，簡潔明瞭的招牌寫著單字「火」，一眼望去以陶盤盛裝的白胖米篩目特別討喜，內用與外帶人潮接踵而來，但老闆們的手腳相當流利，不到5分鐘美味全上桌，一口咬下主角——米篩目，口感不同於南部客庄的Q彈口感，員林的米篩目「米感更重」，輕輕用舌尖一推，就能感受到濃厚米香，搭配的高湯清澈爽口，少許韭菜和油蔥則是點綴提味，坐在對桌的大哥熱情推薦「蒜泥要加爆」，讓湯頭層次瞬間鮮明、濃厚。
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-27-27.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>高湯清澈爽口，搭上少許韭菜和油蔥點綴提味。朱愷元攝</em></p>
+
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-27-23.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>員林的米篩目「米感更重」，輕輕用舌尖一推，就能感受到濃厚米香。朱愷元攝</em></p>
+
+汆燙後切片，再淋上醬油膏、蒜末與薑絲，外表看似簡單的「肉速尾」，一口咬下Q彈柔嫩、尾韻甘甜，正當記者細細品味時，老闆喊道「肉速尾攏無啊」，早上10點不到限量美味已售罄。
+
+老闆表示，每天早上8點營業到下午14點半，但是過年都不會賣，會跟著年假休，若是想品嚐員林人的日常美味，切記要注意時段。
+
+標籤：三山國王、南彰化、員林、在地故事、地方文化、客家人口、客家委員會、客家風情、客庄旅行、客底文化

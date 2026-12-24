@@ -4,7 +4,7 @@
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/23/423-14-2-48.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/23/1423-14-3-12.jpg?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/23/1423-14-3-12.jpg?w=800&ssl=1&quality=60"></div>
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/23/01-khong-khi-giang-sinh-tphcm23-14-4-47.jpg?w=800&ssl=1&quality=75"></div>
 
@@ -12,29 +12,29 @@
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/23/12-khong-khi-giang-sinh-tphcm23-14-6-4.jpg?w=800&ssl=1&quality=75"></div>
 
-12月下旬，圣诞氛围在越南最大的两座城市——河内与胡志明市蔚然弥漫。尽管气候与文化风韵各异，两地却同样换上华美盛装，成为凝聚社区情谊、吸引八方游客的文化聚会之地。
+12月下旬，圣诞氛围在越南最大的两座城市——河内与胡志明市持续升温。尽管气候与文化风韵各异，两地却同样换上华美盛装，成为凝聚社区情感、吸引八方游客的文化活动场所。
 
-在首都河内，节庆色彩带来清新气息，在街头巷尾勾勒出欧洲冬日般的浪漫意境。行马街比以往任何时候都更加熙攘热闹，沿街摊位摆满红、绿、金、白各色彩球、金葱彩带、圣诞花环、圣诞帽及雪人模型，满足市民选购和装饰房间的需求。河内大教堂与咸龙教堂这两处标志性宗教建筑吸引了大批游客前来观光。白昼时分，这里以圣诞树与节庆微景观格外抢眼；夜幕降临后，灯光系统更映衬出教堂建筑古朴、温暖而璀璨的迷人风采。
+在首都河内，五彩缤纷的节日装饰为城市增添了清新气息，营造出仿佛置身欧洲冬日的浪漫氛围。行马街比以往任何时候都更加熙攘热闹，沿街商铺摆满色彩缤纷的圣诞彩球、金葱彩带、圣诞花环、圣诞帽及雪人模型，满足市民购买圣诞装饰品、装点家居的需求。河内大教堂与咸龙教堂这两处著名宗教场所吸引了众多游客前来参观。白天，圣诞树和各种节日装饰景观格外引人注目；夜幕降临后，灯光交相辉映，更凸显出教堂建筑古朴典雅、温馨而璀璨的独特魅力。
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/23/1623-14-8-57.jpg?w=800&ssl=1&quality=60"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/23/1623-14-8-57.jpg?w=800&ssl=1&quality=55"></div>
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/23/223-14-7-31.jpg?w=800&ssl=1&quality=30"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/23/1123-14-8-28.jpg?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/23/1123-14-8-28.jpg?w=800&ssl=1&quality=60"></div>
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/23/723-14-7-57.jpg?w=800&ssl=1&quality=75"></div>
 
-此外，河内众多咖啡馆也精心打造拍照打卡角，布置礼盒、驯鹿与冬日窗景。尤为吸睛的是，一些咖啡馆推出人工降雪效果，带来新奇体验，吸引大批身着白、红、绿三色服饰的年轻人前来拍照留念，定格岁末美好瞬间。
+此外，河内众多咖啡馆也精心布置拍照打卡区，摆放礼品盒、驯鹿模型，并营造冬日主题场景。尤为是，一些咖啡馆推出人工造雪营造出雪花飘落的效果，带来新奇体验，吸引大批身着红白绿主色服装的年轻人前来拍照留念，记录岁末美好瞬间。
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/23/123-14-11-13.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/23/923-14-11-57.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/23/2423-14-12-35.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/23/2423-14-12-35.jpg?w=800&ssl=1&quality=65"></div>
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/23/1823-14-10-42.jpg?w=800&ssl=1&quality=75"></div>
 
-与此同时，虽没有飘雪与凛冽寒风，胡志明市依然凭借微凉宜人的天气以及开放热情的城市节奏独具魅力。今年圣诞季的焦点依然是西贡圣母大教堂。尽管正处于修缮阶段，现代灯光艺术仍将其装点成一座极具创意的“光影城堡”。继2024年约500公里LED灯串、2025年近1000公里暖黄色灯串之后，2026年圣诞季继续保持约100万米灯串的宏大规模，并转为以蓝色为主调、融合缤纷多彩光影的璀璨风格。
+与此同时，尽管没有飘雪，也没有凛冽的寒意，胡志明市依然凭借凉爽宜人的天气以及开放、热情的城市氛围散发着独特魅力。今年圣诞季的焦点依然是西贡圣母大教堂。尽管正处于修缮阶段，现代灯光艺术仍将其装点成一座极具创意的“光影城堡”。继2024年使用约500公里LED灯串、2025年使用近1000公里暖黄色灯串之后，2026年圣诞季使用总长约100万米的灯串，并改以蓝色为主色调，搭配多种绚丽色彩，营造出璀璨夺目的视觉效果。
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/23/04-khong-khi-giang-sinh-tphcm23-14-14-3.jpg?w=800&ssl=1&quality=75"></div>
 
@@ -44,7 +44,7 @@
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/23/13-khong-khi-giang-sinh-tphcm23-14-16-18.jpg?w=800&ssl=1&quality=75"></div>
 
-从圣母大教堂出发，绚丽多彩的节庆景观一路延伸至黎笋街、同起街、南圻起义街、阮惠步行街等中心街道，并串联起钻石广场（Diamond Plaza）及西贡大陆酒店（Continental Saigon）、雷克斯酒店（Rex）、西贡拉维拉酒店（La Vela Saigon）等知名地标与酒店。今年的一大新意在于空间布置更加协调统一、互动性更强，沿途设有木屋造型景观、活泼可爱的吉祥物以及街头即时拍照亭。
+从圣母大教堂开始，节日装饰的绚丽色彩一路延伸至黎笋街、同起街、南圻起义街、阮惠步行街等市中心街道，以及钻石广场（Diamond Plaza）及西贡大陆酒店（Continental Saigon）、雷克斯酒店（Rex）、西贡拉维拉酒店（La Vela Saigon）等知名地标与酒店。今年的一大亮点是节日装饰更加协调统一，互动性也更强，现场设置了木屋造型景观、可爱的吉祥物以及街头即时拍照设备。
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/23/08-khong-khi-giang-sinh-tphcm23-14-17-59.jpg?w=800&ssl=1&quality=40"></div>
 
@@ -52,7 +52,7 @@
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/23/14-khong-khi-giang-sinh-tphcm23-14-18-58.jpg?w=800&ssl=1&quality=75"></div>
 
-无论在南方还是北方，圣诞节早已不再局限于宗教节日的范畴，成为岁末人们喜闻乐见的文化娱乐活动。手握发光气球、满脸欢喜的孩童，欢声笑语不断的年轻人，以及被当地人的热情好客深深打动的外国游客，共同绘就了一幅璀璨祥和、暖意融融的2026年圣诞画卷。
+无论在南方还是北方，圣诞节早已不再局限于宗教节日的范畴，成为岁末人们喜闻乐见的文化娱乐活动。从手持发光气球、满脸喜悦的孩子，到欢声笑语不断的年轻人，再到对当地人的热情好客印象深刻的外国游客，共同构成了2026年圣诞节一道绚丽多彩、祥和温馨的风景。
 
 標籤：越南南北两地圣诞节装饰绚丽多彩
 
@@ -638,7 +638,7 @@
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/24/624-7-53-37.png?w=800&ssl=1&quality=45"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/24/224-16-52-14.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/24/224-16-52-14.png?w=800&ssl=1&quality=70"></div>
 
 標籤：安江省：集中资源推进服务APEC 2027的项目
 
@@ -652,7 +652,7 @@
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/24/524-7-53-34.png?w=800&ssl=1&quality=25"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/24/224-16-52-14.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/24/224-16-52-14.png?w=800&ssl=1&quality=70"></div>
 
 標籤：河内：多项优惠扶持政策助力基层文化体育设施发展
 
@@ -792,7 +792,7 @@
 
 对于出境前检测结果未呈阴性的人员：从入境口岸到居住地的过程中，尽可能减少沿途停车；避免与周围的人密切接触。
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/24/224-16-52-14.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/24/224-16-52-14.png?w=800&ssl=1&quality=70"></div>
 
 標籤：越南入境人员防疫规定
 
@@ -1648,7 +1648,7 @@ TTU–VWAI代表向515国家指导委员会代表团移交了与烈士埋葬地�
 
 关于创新教育和建设人力资源服务可持续发展的亚欧会议3月30日和31日在顺化市举行。本次会议是由越南倡议，芬兰、印度、印度尼西亚、日本、韩国共同协办。建设服务可持续发展的人力资源是越南经济社会发展战略的重点内容之一。通过倡议举办本次会议，越南希望交流两大洲的经验和实践，服务融入国际与可持续发展目标。 这是在亚欧会议框架内、越南今年承办的最重要跨地区会议，以落实各国政府总理在第11届亚欧首脑会议上通过的倡议，该倡议也是亚欧会议有关第3个十年教育和人力资源开发的首个倡议。 会议是在各国推动创新教育，发展21世纪技能，以建设高质量人力资源，满足第四次工业革命新需求的背景下召开的。会议有助于推动亚欧合作解决教育、劳动、就业等有关问题，提出亚欧会议教育和人力资源开发愿景、亚欧会议新技能计划，为2030年可持续发展议程的开展做出有效贡献。 教育和人力资源在数字和信息技术纪元发挥的作用 越南融入国际进程正深广推进并取得无可置疑的巨大成就。在教育培训领域，除了帮助越南新科技和先进管理技能，融入国际进程还有助于越南培训专业和管理技能兼备的高水平人才队伍。 但融入国际也给教育带来巨大压力，即不断提高培训质量，以建设具有强大竞争力的人力资源。在培训标准符合国际和地区共同标准的背景下，接受培训的越南劳动力不仅能参与国外劳动市场竞争，也能参与国内竞争。 原越南教育培训部副部长陈文绒表示：“在融入国际的目前背景下，全球公民需要两个技能，即英语和信息技术。这是时代性工具。信息技术融入了我国社会生活的方方面面。尽管越南平均收入不高，但目前计算机的普及、应用和一些公司着手开发并向国外销售软件是可喜迹象”。 认识到这一点，近年来，越南出台了多项涉及提高人力资源质量，满足融入国际要求的政策。 越南教育科学院高等与职业教育研究中心主任黎东方强调：“政府颁布了全国和各部门、各地方人力资源开发规划。上述规划的目的是如何使我国教育培训系统与新阶段人力需求相适应。此外，教育培训部也积极向政府制定教育发展战略提出建议。国会也颁布《高等教育法》，其中强调要投资、提高教育培训质量，达到国际标准”。 加强人力资源开发国际合作 参考并借鉴亚洲和欧洲发达国家及亚欧两大洲在推动创新教育和发展高质量人力资源，特别是在信息技术应用领域的合作典范的实践经验、跨国教育、职业培训、高校自主办学等成为越南的优先方向，以服务提高人力资源质量目标。因此，通过承办本次会议，越南希望传递关于主动、积极融入国际，参与制定亚欧会议在教育和发展人力资源方面的合作方向，同时争取成员国的支持和协助，推动实施越南关心的革新、创新、教育与发展人力资源等领域主张的信息。（来源：越南之声）
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/24/224-16-52-14.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/24/224-16-52-14.png?w=800&ssl=1&quality=70"></div>
 
 標籤：促进创新教育 建设人力资源服务可持续发展
 
@@ -1672,7 +1672,7 @@ TTU–VWAI代表向515国家指导委员会代表团移交了与烈士埋葬地�
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/Upload/2019/5/15/15052019104921971-24xichlodl.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/24/224-16-52-14.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/24/224-16-52-14.png?w=800&ssl=1&quality=70"></div>
 
 標籤：带有越南文化特色的交通工具
 
@@ -1712,7 +1712,7 @@ TTU–VWAI代表向515国家指导委员会代表团移交了与烈士埋葬地�
 
 这几天，河内首都大街小巷张灯结彩，庆祝八月革命胜利（1945.8.19~2025.8.19）和九·二国庆80周年（1945.9.2~2025.9.2）。市民沉浸在喜悦和兴奋之中，喜迎这个盛大节日。
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/24/224-16-52-14.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Thumb/2026/12/24/224-16-52-14.png?w=800&ssl=1&quality=70"></div>
 
 標籤：河内市张灯结彩庆祝八月革命和九·二国庆
 
@@ -1778,7 +1778,7 @@ CT Group Hi-Tech董事长陈金忠认为，该地区经济发展仍较分散，�
 
 胡志明市自动化协会副主席黎氏红鸾表示，2026年10月，该协会已就《胡志明市2026—2030年重点及潜力工业产品类别标准和目录（草案）》提交书面意见，同时提出发展工业机器人、协作机器人、AGV/AMR自动导引运输系统、控制设备、传感器、工业人工智能、数控机床（CNC）、自动化生产线以及智能工厂解决方案等领域的措施。
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/03/133-23-55-14.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/03/133-23-55-14.png?w=800&ssl=1&quality=70"></div>
 
 自动化机器人参与兴安2号Spectre服装厂的生产流程。图自越通社
 
@@ -2008,7 +2008,7 @@ CT Group Hi-Tech董事长陈金忠认为，该地区经济发展仍较分散，�
 
 越共军队第十一次代表大会（2020-2025年任期）是军队乃至国家一个充满挑战但也具有历史意义的重要阶段。在世界和地区形势快速、复杂变化的背景下，国内遭受新冠肺炎疫情、自然灾害和气候变化的严重影响，同时还在大力推进机构精简、调整的革命，实施地方两级政府的新模式，重组社会经济发展空间。 在建设和保卫祖国的任务要求越来越高的情况下，军队党委和全军始终坚持党对军队绝对、直接领导的一切原则，发扬英雄传统，同时展现新时代“胡伯伯部队”的坚强意志、智慧和高尚品质。 严格和有效贯彻落实党的军事和国防路线，军队在组织力量方面进行了有力调整。军队党委和全军坚决推进精简、精干、强大、机动、灵活的建制，紧密结合建设现役部队与建设强大广泛的民兵自卫力量和雄厚的预备役力量。许多机关、单位得到健全，质量和效能得到提升；编制调整符合国防战略、军事战略和现代作战艺术。这些及时、坚决、系统的调整，为人民军建设革命化、正规化、精锐化、现代化的力量奠定了坚实基础，足以胜利完成所有任务。 军队继续彰显为党、国家和人民忠诚可靠战斗队伍的地位。在军队党委的领导下，全军严格保持战备制度，不断提高训练质量，坚持“基本、实用、稳固”的方针。大规模实弹演习、民事防御演练、区域防御演练得到全面开展，在组织、指挥和协同作战水平上取得了显著进步。掌握态势、战略预测和为党、国家提供国防安全应对方案的能力日益主动、灵活，为维护独立和主权作出重要贡献，确保在任何情况下都不陷入被动状态。
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2024/12/22/vna-potal-quan-doi-nhan-dan-viet-nam-luon-phat-huy-tinh-than-quoc-te-trong-sang-776481722-20-12-32.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2024/12/22/vna-potal-quan-doi-nhan-dan-viet-nam-luon-phat-huy-tinh-than-quoc-te-trong-sang-776481722-20-12-32.jpg?w=800&ssl=1&quality=70"></div>
 
 人民军不仅圆满完成战斗队伍的职能，还充分发挥了工作队伍的作用。在疫情与严重自然灾害的岁月里，军人们奋勇冲锋在抗疫一线，在洪水灾区坚守，抢救群众于洪流之中，扑灭山火，抗击森林火灾，帮助人民克服山体滑坡等灾害的形象已留下了深刻的印象，赢得了人民特殊的感情。部队真正成为群众在最艰险时刻的坚强依靠和信念支柱。“为人民忘我，为人民牺牲”的精神不仅在军队中广泛传播，而且深入到整个社会生活中。 与此同时，人民军还很好地履行了生产劳动队伍的职能。各单位积极参与经济建设，在偏远地区、边境和海岛地区发展基础设施；高效开发国防—经济项目；为消除贫困、改善人民生活、巩固“民心阵势”作出贡献。许多结合国防的生产模式取得双重效益：既增强经济潜力，又提升全民国防力量。同时，国防工业实现了强劲转型，逐步掌握技术，成功研制和生产多种新型现代化武器和装备，满足了全军在新形势下的训练与战备要求。不仅局限于制造特殊的军事产品，许多服务于国防和民用的两用产品也已研发生产，在经济社会与国防安全方面带来双重价值。
 
@@ -2086,7 +2086,7 @@ CT Group Hi-Tech董事长陈金忠认为，该地区经济发展仍较分散，�
 
 作为东南亚最大的传统节日，泼水节是吸引许多世界各国游客眼球的事件，体现社区的团结凝聚，人们聚集在一起，边歌边舞，互相泼水，尽情享受戏水带来的欢乐，祈求新年好运。
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2024/05/20/te-nuoc20-15-24-42.jpg?w=800&ssl=1&quality=50"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2024/05/20/te-nuoc20-15-24-42.jpg?w=800&ssl=1&quality=45"></div>
 
 每年4月中旬，泼水节在东南亚各国举行。泼水节在东南亚每个国家都有不同的名称称呼：老挝称呼为“宋干节”，柬埔寨的“新年节”，泰国的“宋干节”和缅甸的“达降节”。
 
@@ -2552,7 +2552,7 @@ CT Group Hi-Tech董事长陈金忠认为，该地区经济发展仍较分散，�
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/24/hoilim24-15-46-15.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/24/taynguyen24-15-46-12.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/24/taynguyen24-15-46-12.jpg?w=800&ssl=1&quality=70"></div>
 
 <div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/11/24/kate24-15-46-8.jpg?w=800&ssl=1&quality=75"></div>
 
@@ -2654,7 +2654,7 @@ CT Group Hi-Tech董事长陈金忠认为，该地区经济发展仍较分散，�
 
 据史书记载，1070年，李圣宗皇帝在升龙京城建立文庙，供奉孔子和各位先贤。六年后，即1076年，李朝在文庙旁建立国子监——国家第一所大学。从1076年到1779年，这里为国家培养了数千名人才，如李圣宗、李仁宗、黎圣宗等皇帝以及著名教育家朱文安。
 
-<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/10/29/vanmieu.jpg?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/10/29/vanmieu.jpg?w=800&ssl=1&quality=60"></div>
 
 文庙-国子监的奎文阁（1960年拍摄）。图自越通社
 
@@ -2768,7 +2768,7 @@ Các hoạt động trình diễn của các nghệ nhân làm nón, đan cói, 
 
 <div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/10/30/lanhdaotham-vm.jpg?w=800&ssl=1&quality=70"></div>
 
-<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/10/30/lanhdaotham-van-mieu1.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/10/30/lanhdaotham-van-mieu1.jpg?w=800&ssl=1&quality=65"></div>
 
 <div align="center"><img src="https://i0.wp.com/vnp.1cdn.vn/2026/10/30/thamvammieu.jpg?w=800&ssl=1&quality=75"></div>
 

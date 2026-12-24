@@ -62,7 +62,7 @@ Primero El Sur联合创始人伊格纳西奥·克拉克认为，越美协议表�
 
 *2026-12-24 19:12｜更新：2026-12-24 20:19｜Nhan Dan Online*
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw2qEHY8YHmxC1W4XQv_izHFMZc-v8w4SJUMU-QZGGNmig/8x0a6069.jpg.webp"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw2qEHY8YHmxC1W4XQv_izHFMZc-v8w4SJUMU-QZGGNmig/8x0a6069.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 著名舞蹈诗剧《只此青绿》（The Journey of a Legendary Landscape Painting）将首次亮相越南，于2027年1月12日至15日在河内还剑湖剧院演出5场。
 
@@ -122,7 +122,7 @@ Primero El Sur联合创始人伊格纳西奥·克拉克认为，越美协议表�
 
 与会代表在座谈会上围绕加强研究合作、技术应用与转让、深加工、采后保鲜、物流和市场开发、有效利用农业副产品、发展循环经济、减少排放和研究从碳信用中创造价值的模式等问题展开讨论。通过本次座谈会，各方进一步了解各自国家的需求、优势和技术应用能力，并初步掌握拥有对接潜力的领域。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zA0cqdjmKJKTB5CQFRWXhGKM2OY3hu96tNm_cpToSJrJ/261224a02.png.avif?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zA0cqdjmKJKTB5CQFRWXhGKM2OY3hu96tNm_cpToSJrJ/261224a02.png.avif"></div>
 
 与会代表在越南驻大阪总领事馆合影。
 
@@ -434,7 +434,7 @@ Primero El Sur联合创始人伊格纳西奥·克拉克认为，越美协议表�
 
 *2026-12-24 17:47｜更新：2026-12-24 20:18｜Nhan Dan Online*
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw25tzwT0p76cqW7sq5quV4-brDF928BF77wYgdz2usrSw/1-5114.jpg.webp"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw25tzwT0p76cqW7sq5quV4-brDF928BF77wYgdz2usrSw/1-5114.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 从河内熙熙攘攘的街道，到传统手工艺村以及长安山水如画的景致，在欧洲新闻台（Euronews）的镜头下，越南北部展现出迷人的魅力，将自然之美、文化底蕴与现代生活节奏融为一体。
 
@@ -666,7 +666,7 @@ Primero El Sur联合创始人伊格纳西奥·克拉克认为，越美协议表�
 
 *2026-12-24 17:43｜更新：2026-12-24 20:18｜Nhan Dan Online*
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw1VoujOsXKGjOhLvMIG9WeiYEVul8YGS1O3r7KKQqajCg/1-8338.jpg.webp"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw1VoujOsXKGjOhLvMIG9WeiYEVul8YGS1O3r7KKQqajCg/1-8338.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 根据工贸部与财政部的联合决定，自12月24日15时起，汽油和柴油价格同步下调。本次调价不对成品油价格平稳基金（国家财政预算预支资金）进行计提和动用。
 
@@ -1260,7 +1260,7 @@ VJITCO广治办事处代表阮英达表示，2023年至2026年，该企业已帮
 
 慈山地处首都河内东北部门户地带，在各个历史时期都具有重要的政治和军事地位。全坊共有55处历史文化遗迹，其中包括2处国家级特殊遗迹、14处国家级遗迹和17处省（市）级遗迹。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/B0XykLHbGRDSW7rD2aHIKACkA90QSaag0ZEYBvU97bsxk42g99jHfz_8Rk8tT0mb/2412ts3.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/B0XykLHbGRDSW7rD2aHIKACkA90QSaag0ZEYBvU97bsxk42g99jHfz_8Rk8tT0mb/2412ts3.jpg.avif"></div>
 
 公布决定仪式上的文艺演出。
 
@@ -1318,7 +1318,7 @@ VJITCO广治办事处代表阮英达表示，2023年至2026年，该企业已帮
 
 讨论内容将重点聚焦以下方面：智慧口岸模式试点，与中国共享双边通关数据，推动谅山—太原高速公路和河内—同登标准轨铁路等战略项目建设；研究在同登—谅山口岸经济区建设自由贸易区或跨境经济合作区的特殊机制。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/J9VsVgwRvkDDy9TaCL49HCK5ifXJi5eCcmZRm8kl1zP04DoDfzBUrUlibb6Bb96XVWIUFg3nAvv98o2Vaui3UWQumNZCztyVT8G9QxAOXmZeU0qaxtVuetB7GYh8-aQRp3H_rUbysFL1JVY1aowVhPdbus26im0VvKGEz5s4Nns/1797230527596-1557408045573084210-3034490148474989235-f23d27f4141b016df5cd596be0cd3bd8.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>谅山省领导检查各工业园区建设进度。（国达 摄）</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/J9VsVgwRvkDDy9TaCL49HCK5ifXJi5eCcmZRm8kl1zP04DoDfzBUrUlibb6Bb96XVWIUFg3nAvv98o2Vaui3UWQumNZCztyVT8G9QxAOXmZeU0qaxtVuetB7GYh8-aQRp3H_rUbysFL1JVY1aowVhPdbus26im0VvKGEz5s4Nns/1797230527596-1557408045573084210-3034490148474989235-f23d27f4141b016df5cd596be0cd3bd8.jpg.avif"></div><p align="center"><em>谅山省领导检查各工业园区建设进度。（国达 摄）</em></p>
 
 预计论坛还将为国内外各集团的9个项目颁发投资主张批准决定和投资登记证书，并签署合作谅解备忘录，项目注册总投资额高达24.3万亿越盾。
 
@@ -1370,7 +1370,7 @@ VJITCO广治办事处代表阮英达表示，2023年至2026年，该企业已帮
 
 12月23日，越南科学技术新闻工作者俱乐部公布了2026年十大科学技术事件评选结果。河内市人民委员会副主席张越勇出席活动并发表讲话。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTrEMdMhCF9Lv4fHHnvKDsyjwjRwgcmEuPk663kD3UAIkA/dung111.jpg.webp"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTrEMdMhCF9Lv4fHHnvKDsyjwjRwgcmEuPk663kD3UAIkA/dung111.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 这是越南科学技术新闻工作者俱乐部连续第21年举办这一评选活动，来自中央和地方新闻媒体机构、负责科学技术领域报道的记者和编辑参加评选。评选领域包括机制政策、自然科学、社会科学与人文科学、应用科学、推崇科学家以及国际合作。
 

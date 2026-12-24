@@ -114,7 +114,7 @@ The temporary appointment came after the world's most powerful nations failed to
 
 In his final Christmas address as German president, Frank-Walter Steinmeier expressed his gratitude to those who help others in society and said German democracy is "stronger" than some might think.
 
-標籤：News
+標籤：TOP STORIES
 
 
 ---

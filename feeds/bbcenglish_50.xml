@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-24T13:27:00+00:00</updated>
+  <updated>2026-12-24T13:56:24+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -91,6 +91,16 @@
     <published>2026-12-24T12:32:00+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/weather/articles/cknvvj7e4g8jo</id>
+    <title>UK could see one of its warmest Christmas Days on record</title>
+    <updated>2026-12-24T13:22:02+00:00</updated>
+    <content type="html"><![CDATA[<p>Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/weather/articles/cknvvj7e4g8jo"/>
+    <summary>Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.</summary>
+    <published>2026-12-24T13:22:02+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c3x22ller1dno</id>
     <title>Why the King's Christmas message is coming from Highgrove this year</title>
     <updated>2026-12-23T22:00:01+00:00</updated>
@@ -119,18 +129,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c63rrxpgqpnro"/>
     <summary>Ex-armed forces minister Al Carns hopes a £50,000 reward will make the thieves "rat each other out".</summary>
     <published>2026-12-24T12:32:28+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/weather/articles/c6eqqngr533po</id>
-    <title>Warning for Christmas Day swims as large waves and high tides forecast</title>
-    <updated>2026-12-24T09:54:32+00:00</updated>
-    <content type="html"><![CDATA[<p>The RNLI has issued a warning to swimmers, with potentially difficult conditions expected for some of this year's organised festive swims. 
-Many people take to the waters in mass organised swims.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/weather/articles/c6eqqngr533po"/>
-    <summary>The RNLI has issued a warning to swimmers, with potentially difficult conditions expected for some of this year's organised festive swims. 
-Many people take to the waters in mass organised swims.</summary>
-    <published>2026-12-24T09:54:32+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo</id>
@@ -223,34 +221,36 @@ Many people take to the waters in mass organised swims.</summary>
     <published>2026-12-15T15:14:24+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/resources/idt-9f3c4c4c-6276-459f-adf2-d5f6cbeb6124</id>
-    <title>O Come All Ye Faithfuls: How to play The Traitors this Christmas</title>
-    <updated>2026-12-23T00:00:00+00:00</updated>
-    <content type="html"><![CDATA[<p>It may be the season for peace on Earth and goodwill to all, but there are worse things you can do this Christmas than teach your family how to play The Traitors.
+    <id>https://www.bbc.co.uk/weather/articles/c6eqqngr533po</id>
+    <title>Warning for Christmas Day swims as large waves and high tides forecast</title>
+    <updated>2026-12-24T09:54:32+00:00</updated>
+    <content type="html"><![CDATA[<p>The RNLI has issued a warning to swimmers, with potentially difficult conditions expected for some of this year's organised festive swims. 
+Many people take to the waters in mass organised swims.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/resources/idt-9f3c4c4c-6276-459f-adf2-d5f6cbeb6124"/>
-    <summary>It may be the season for peace on Earth and goodwill to all, but there are worse things you can do this Christmas than teach your family how to play The Traitors.</summary>
-    <published>2026-12-23T00:00:00+00:00</published>
+    <link href="https://www.bbc.co.uk/weather/articles/c6eqqngr533po"/>
+    <summary>The RNLI has issued a warning to swimmers, with potentially difficult conditions expected for some of this year's organised festive swims. 
+Many people take to the waters in mass organised swims.</summary>
+    <published>2026-12-24T09:54:32+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/c3wyy5175qjro</id>
-    <title>UK could see one of its warmest Christmas Days on record</title>
-    <updated>2026-12-24T10:01:05+00:00</updated>
-    <content type="html"><![CDATA[<p>The Met Office says temperatures could potentially reach up to 16C. The current Christmas Day temperature record stands at 15.6C, set in 1920.
+    <id>https://www.bbc.co.uk/news/articles/crpddvjpyx50o</id>
+    <title>Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover</title>
+    <updated>2026-12-24T11:59:46+00:00</updated>
+    <content type="html"><![CDATA[<p>Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/c3wyy5175qjro"/>
-    <summary>The Met Office says temperatures could potentially reach up to 16C. The current Christmas Day temperature record stands at 15.6C, set in 1920.</summary>
-    <published>2026-12-24T10:01:05+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/crpddvjpyx50o"/>
+    <summary>Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.</summary>
+    <published>2026-12-24T11:59:46+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6200j57zdqxo</id>
-    <title>One in four Church of England senior bishop posts vacant at Christmas</title>
-    <updated>2026-12-24T06:00:04+00:00</updated>
-    <content type="html"><![CDATA[<p>The Church is facing accusations that the appointment system is gridlocked by political differences.
+    <id>https://www.bbc.co.uk/news/articles/cmvgg59z9x9wo</id>
+    <title>'I feel like an alien' says Zoella as she returns to YouTube</title>
+    <updated>2026-12-24T11:35:53+00:00</updated>
+    <content type="html"><![CDATA[<p>Zoe Sugg suddenly stopped posting in 2025 and acknowledged her millions of fans will "have questions".
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6200j57zdqxo"/>
-    <summary>The Church is facing accusations that the appointment system is gridlocked by political differences.</summary>
-    <published>2026-12-24T06:00:04+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cmvgg59z9x9wo"/>
+    <summary>Zoe Sugg suddenly stopped posting in 2025 and acknowledged her millions of fans will "have questions".</summary>
+    <published>2026-12-24T11:35:53+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckgjj77x61neo</id>
@@ -263,24 +263,14 @@ Many people take to the waters in mass organised swims.</summary>
     <published>2026-12-24T11:15:33+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo</id>
-    <title>Peru landslide death toll jumps as rescue efforts continue</title>
-    <updated>2026-12-24T13:07:54+00:00</updated>
-    <content type="html"><![CDATA[<p>Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.
+    <id>https://www.bbc.co.uk/news/articles/c6200j57zdqxo</id>
+    <title>One in four Church of England senior bishop posts vacant at Christmas</title>
+    <updated>2026-12-24T06:00:04+00:00</updated>
+    <content type="html"><![CDATA[<p>The Church is facing accusations that the appointment system is gridlocked by political differences.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo"/>
-    <summary>Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.</summary>
-    <published>2026-12-24T13:07:54+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o</id>
-    <title>Singapore bus driver 'looking for aliens' shot by police after dramatic expressway chase</title>
-    <updated>2026-12-24T04:06:39+00:00</updated>
-    <content type="html"><![CDATA[<p>Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o"/>
-    <summary>Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.</summary>
-    <published>2026-12-24T04:06:39+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c6200j57zdqxo"/>
+    <summary>The Church is facing accusations that the appointment system is gridlocked by political differences.</summary>
+    <published>2026-12-24T06:00:04+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo</id>
@@ -293,28 +283,28 @@ Many people take to the waters in mass organised swims.</summary>
     <published>2025-04-30T14:04:28+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/iplayer/episode/b08nfjwt</id>
-    <title>Hilarious skulduggery in this Oscar-winning claymation</title>
-    <updated>2026-02-11T06:00:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Don't trust that penguin… A new housemate unwittingly draws the duo into a daring heist
+    <id>https://www.bbc.co.uk/iplayer/episode/m0033hjn</id>
+    <title>Famous fans celebrate 50 years of Aardman's animation magic</title>
+    <updated>2026-12-21T22:01:00+00:00</updated>
+    <content type="html"><![CDATA[<p>50 years of making a scene. Celebrating the creativity, characters and craft of Aardman
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/iplayer/episode/b08nfjwt"/>
-    <summary>Don't trust that penguin… A new housemate unwittingly draws the duo into a daring heist</summary>
-    <published>2026-02-11T06:00:00+00:00</published>
+    <link href="https://www.bbc.co.uk/iplayer/episode/m0033hjn"/>
+    <summary>50 years of making a scene. Celebrating the creativity, characters and craft of Aardman</summary>
+    <published>2026-12-21T22:01:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/iplayer/episode/b0078951/white-christmas</id>
-    <title>A Christmas musical comedy starring Bing Crosby</title>
-    <updated>2026-11-29T12:59:00+00:00</updated>
-    <content type="html"><![CDATA[<p>May your days be merry and bright. A classic Christmas cracker starring Bing Crosby
+    <id>https://www.bbc.co.uk/sport/football/articles/c674480gm220o</id>
+    <title>Barry to remain with England as Ipswich move off</title>
+    <updated>2026-12-24T12:59:24+00:00</updated>
+    <content type="html"><![CDATA[<p>Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/iplayer/episode/b0078951/white-christmas"/>
-    <summary>May your days be merry and bright. A classic Christmas cracker starring Bing Crosby</summary>
-    <published>2026-11-29T12:59:00+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/c674480gm220o"/>
+    <summary>Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.</summary>
+    <published>2026-12-24T12:59:24+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/cricket/articles/ck0eenxq137jo</id>
-    <title>Tribe doubtful for Test after missing training</title>
+    <title>How England might reshuffle with Tribe 'in isolation' after illness</title>
     <updated>2026-12-24T13:26:21+00:00</updated>
     <content type="html"><![CDATA[<p>Asa Tribe misses England training on Thursday and is a doubt to play in the second Test against South Africa, beginning on Boxing Day.
 </p>]]></content>
@@ -333,16 +323,6 @@ Many people take to the waters in mass organised swims.</summary>
     <published>2026-12-24T11:18:37+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/c674480gm220o</id>
-    <title>Barry to remain with England as Ipswich move off</title>
-    <updated>2026-12-24T12:59:24+00:00</updated>
-    <content type="html"><![CDATA[<p>Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/c674480gm220o"/>
-    <summary>Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.</summary>
-    <published>2026-12-24T12:59:24+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do</id>
     <title>Norwich name Tomasson head coach in Clement's absence</title>
     <updated>2026-12-24T12:00:35+00:00</updated>
@@ -353,6 +333,16 @@ Many people take to the waters in mass organised swims.</summary>
     <published>2026-12-24T12:00:35+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo</id>
+    <title>Sutton's predictions v Everything Everything drummer Michael Spearman</title>
+    <updated>2026-12-24T13:56:24+00:00</updated>
+    <content type="html"><![CDATA[<p>BBC Sport football expert Chris Sutton takes on Everything Everything drummer Michael Spearman, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo"/>
+    <summary>BBC Sport football expert Chris Sutton takes on Everything Everything drummer Michael Spearman, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.</summary>
+    <published>2026-12-24T13:56:24+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/boxing/articles/cwkgr4v3kz3go</id>
     <title>'Fighting on Christmas Day' - Cameron on Mayer rematch</title>
     <updated>2026-12-24T09:29:45+00:00</updated>
@@ -361,16 +351,6 @@ Many people take to the waters in mass organised swims.</summary>
     <link href="https://www.bbc.co.uk/sport/boxing/articles/cwkgr4v3kz3go"/>
     <summary>British world champion Chantelle Cameron will swap festive traditions for a Christmas Day rematch with American Mikaela Mayer in Dubai.</summary>
     <published>2026-12-24T09:29:45+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo</id>
-    <title>Liverpool favour Fajardo as new technical director</title>
-    <updated>2026-12-24T12:01:03+00:00</updated>
-    <content type="html"><![CDATA[<p>Real Betis sporting director Manu Fajardo is expected to become Liverpool's technical director after the January transfer window.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo"/>
-    <summary>Real Betis sporting director Manu Fajardo is expected to become Liverpool's technical director after the January transfer window.</summary>
-    <published>2026-12-24T12:01:03+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/rugby-union/articles/cqvggxk33k30o</id>

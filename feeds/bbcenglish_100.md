@@ -62,6 +62,14 @@ Meta said it would appeal, saying the decision was based on "an incorrect assess
 
 
 ---
+### UK could see one of its warmest Christmas Days on record
+
+*2026-12-24 13:22*
+
+Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.
+
+
+---
 ### Why the King's Christmas message is coming from Highgrove this year
 
 *2026-12-23 22:00*
@@ -83,14 +91,6 @@ In a statement, the company justified its decision by claiming Ukraine had engag
 *2026-12-24 12:32*
 
 Ex-armed forces minister Al Carns hopes a £50,000 reward will make the thieves "rat each other out".
-
-
----
-### Warning for Christmas Day swims as large waves and high tides forecast
-
-*2026-12-24 09:54*
-
-The RNLI has issued a warning to swimmers, with potentially difficult conditions expected for some of this year's organised festive swims. Many people take to the waters in mass organised swims.
 
 
 ---
@@ -166,27 +166,27 @@ As shoppers try to drive down the cost of a Christmas dinner, some are turning t
 
 
 ---
-### O Come All Ye Faithfuls: How to play The Traitors this Christmas
+### Warning for Christmas Day swims as large waves and high tides forecast
 
-*2026-12-23*
+*2026-12-24 09:54*
 
-It may be the season for peace on Earth and goodwill to all, but there are worse things you can do this Christmas than teach your family how to play The Traitors.
-
-
----
-### UK could see one of its warmest Christmas Days on record
-
-*2026-12-24 10:01*
-
-The Met Office says temperatures could potentially reach up to 16C. The current Christmas Day temperature record stands at 15.6C, set in 1920.
+The RNLI has issued a warning to swimmers, with potentially difficult conditions expected for some of this year's organised festive swims. Many people take to the waters in mass organised swims.
 
 
 ---
-### One in four Church of England senior bishop posts vacant at Christmas
+### Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover
 
-*2026-12-24 06:00*
+*2026-12-24 11:59*
 
-The Church is facing accusations that the appointment system is gridlocked by political differences.
+Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.
+
+
+---
+### 'I feel like an alien' says Zoella as she returns to YouTube
+
+*2026-12-24 11:35*
+
+Zoe Sugg suddenly stopped posting in 2025 and acknowledged her millions of fans will "have questions".
 
 
 ---
@@ -198,19 +198,11 @@ The US North East and North West will wake up to heavy rain and flood warnings a
 
 
 ---
-### Peru landslide death toll jumps as rescue efforts continue
+### One in four Church of England senior bishop posts vacant at Christmas
 
-*2026-12-24 13:07*
+*2026-12-24 06:00*
 
-Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.
-
-
----
-### Singapore bus driver 'looking for aliens' shot by police after dramatic expressway chase
-
-*2026-12-24 04:06*
-
-Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.
+The Church is facing accusations that the appointment system is gridlocked by political differences.
 
 
 ---
@@ -222,23 +214,23 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 
 
 ---
-### Hilarious skulduggery in this Oscar-winning claymation
+### Famous fans celebrate 50 years of Aardman's animation magic
 
-*2026-02-11 06:00*
+*2026-12-21 22:01*
 
-Don't trust that penguin… A new housemate unwittingly draws the duo into a daring heist
-
-
----
-### A Christmas musical comedy starring Bing Crosby
-
-*2026-11-29 12:59*
-
-May your days be merry and bright. A classic Christmas cracker starring Bing Crosby
+50 years of making a scene. Celebrating the creativity, characters and craft of Aardman
 
 
 ---
-### Tribe doubtful for Test after missing training
+### Barry to remain with England as Ipswich move off
+
+*2026-12-24 12:59*
+
+Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.
+
+
+---
+### How England might reshuffle with Tribe 'in isolation' after illness
 
 *2026-12-24 13:26*
 
@@ -254,14 +246,6 @@ Has a focus on the team ethic held back rugby union as a sport? And is the power
 
 
 ---
-### Barry to remain with England as Ipswich move off
-
-*2026-12-24 12:59*
-
-Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.
-
-
----
 ### Norwich name Tomasson head coach in Clement's absence
 
 *2026-12-24 12:00*
@@ -270,19 +254,19 @@ Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement unde
 
 
 ---
+### Sutton's predictions v Everything Everything drummer Michael Spearman
+
+*2026-12-24 13:56*
+
+BBC Sport football expert Chris Sutton takes on Everything Everything drummer Michael Spearman, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.
+
+
+---
 ### 'Fighting on Christmas Day' - Cameron on Mayer rematch
 
 *2026-12-24 09:29*
 
 British world champion Chantelle Cameron will swap festive traditions for a Christmas Day rematch with American Mikaela Mayer in Dubai.
-
-
----
-### Liverpool favour Fajardo as new technical director
-
-*2026-12-24 12:01*
-
-Real Betis sporting director Manu Fajardo is expected to become Liverpool's technical director after the January transfer window.
 
 
 ---

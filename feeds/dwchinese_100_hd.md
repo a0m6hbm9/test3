@@ -118,13 +118,39 @@
 
 
 ---
+### 荷蘭法院以侵犯隱私風險為由禁止銷售Meta智慧型眼鏡
+
+*2026-12-24 13:52｜德才*
+
+荷蘭一家法院裁定，Meta旗下配備攝影頭的智慧型眼鏡可能導致大規模、系統性侵犯個人隱私，下令立即停止在荷蘭銷售這款產品。Meta表示將提起上訴。
+
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/77152393_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>西班牙巴塞隆納 2026 | 世界移動通信大會 | Ray-Ban Meta Wayfarer 智慧型眼鏡</em></p>
+
+阿姆斯特丹法院在公佈的裁決摘要中指出，有充分理由相信，用戶也會利用這款眼鏡在他人不知情的情況下進行拍攝，從而可能造成大規模、系統性的非法侵犯個人隱私行為 圖片來源： Joan Cros/NurPhoto/picture alliance
+
+（德國之聲中文網）荷蘭一家法院周四（12月24日）下令，立即禁止 Meta 在荷蘭銷售其智慧型眼鏡。法院認為，這款內置攝影頭的眼鏡可能導致大規模、系統性侵犯個人隱私。
+
+這起訴訟由荷蘭隱私保護和消費者權益組織提起。阿姆斯特丹法院在公佈的裁決摘要中指出，有充分理由相信，用戶也會利用這款眼鏡在他人不知情的情況下進行拍攝，從而可能造成大規模、系統性的非法侵犯個人隱私行為。
+
+除了禁止銷售，法院還要求Meta停止為訓練 人工智慧 模型而處理或使用涉及荷蘭居民的影像及錄音資料。
+
+如果Meta不遵守裁決，從明年1月18日起將面臨每天10萬歐元的罰款，最高可達1000萬歐元。
+
+Meta表示，完全不認同法院的裁決，並將提起上訴。該公司在回復美聯社的電子郵件中稱，法院對其產品及隱私保護機制的運作方式作出了錯誤判斷。
+
+Meta還稱，其智慧型眼鏡的隱私保護措施遠超智慧型手機，並符合包括歐盟《通用數據保護條例》（GDPR）在內的相關法規。
+
+參與提起訴訟的組織Offlimits負責人霍溫（Robbert Hoving）對裁決表示歡迎。他說：「法院非常明確地表明，科技公司不能凌駕於法律之上。」
+
+
+---
 ### 孟加拉國向中國採購20架殲-10CE戰機
 
 *2026-12-24 12:12｜德正*
 
 孟加拉國軍方周四宣佈，已與中方簽署採購20架殲-10CE戰機的協議。自前總理哈西娜2024年下台以來，孟加拉國與印度關係趨緊，中國則不斷擴大在該國的經濟和軍事影響力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F72490060_605.jpg&q=75"></div><p align="center"><em>China Zhuhai 2021 | J-10 CE Düsenjäger</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/72490060_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>China Zhuhai 2021 | J-10 CE Düsenjäger</em></p>
 
 圖片來源： Costfoto/picture alliance
 
@@ -152,7 +178,7 @@
 
 烏克蘭總統日前喊話北京，利用對莫斯科的影響力推動結束俄烏戰爭。澤倫斯基還設定了中資企業參與烏克蘭戰後重建的前提條件：中方必須也為重建工作出錢。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79927396_605.jpg&q=75"></div><p align="center"><em>澤倫斯基：北京有能力結束這場戰爭 這也符合中國利益</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79927396_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>澤倫斯基：北京有能力結束這場戰爭 這也符合中國利益</em></p>
 
 烏克蘭總統澤倫斯基 圖片來源： Niall Carson/PA Wire/dpa/picture alliance
 
@@ -176,7 +202,7 @@
 
 隨著人工智慧技術助長網路犯罪，歐洲中央銀行（ECB）12月21日罕見呼籲民眾在家中儲備適量現金，以備電子支付系統中斷時使用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80234913_605.jpg&q=75"></div><p align="center"><em>歐元新紙幣</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80234913_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>歐元新紙幣</em></p>
 
 歐元未來新紙幣 圖片來源： Kirill Kudryavtsev/AFP
 
@@ -234,13 +260,53 @@
 
 
 ---
+### 烏克蘭無人機賴以運作的星鏈服務遭限速：SpaceX稱違反合同，基輔稱合同明確涵蓋此類用途
+
+*2026-12-24 13:34｜德正*
+
+SpaceX公司周三詳細解釋了為何限制烏克蘭用於對抗俄羅斯的無人機系統的網速。該公司表示，基輔從未獲准將關鍵的Starlink和軍用級Starshield服務用於無人機作戰。
+
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79753299_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>烏克蘭影片使用星鏈通訊</em></p>
+
+烏克蘭官員表示，SpaceX的衛星網路服務是該國無人機行動的支柱。 圖片來源： REUTERS
+
+（德國之聲中文網）這家總部位於美國德克薩斯州的公司表示，在得知烏克蘭正將這些系統用於無人機後，公司採取了限制措施，並稱 SpaceX 的合同條款並不允許此類用途。
+
+對於烏克蘭為何無法再全面使用這一關鍵通信網路，SpaceX和川普政府此前給出過一系列相互矛盾的解釋。SpaceX此次聲明是最新的解釋。
+
+烏克蘭政府周三（12月23日）則堅稱，SpaceX合同涵蓋烏方無人機的使用，基輔從未收到過任何有關其濫用該公司服務的通知。
+
+雙方還在其他問題上存在分歧。SpaceX表示，除俄羅斯控制的烏克蘭領土外，該公司已解除限速，目的是「防止利用 星鏈 網路發動進攻性無人機行動」。烏克蘭官員則反駁稱：「在烏克蘭被俄羅斯臨時佔領的地區開展的行動，本質上是防禦性的。」
+
+無人機已成為這場持續近五年衝突的核心。烏克蘭官員表示，SpaceX的衛星網路服務是該國無人機行動的支柱。限速出現在10月中旬，當時烏克蘭無人機因速度過慢而難以攔截俄羅斯噴氣式無人機，而其飛行速度較慢的攻擊型無人機也更容易成為俄羅斯防空系統的目標。
+
+這些限制出現的同時，烏克蘭稱其沒有像往常一樣從夥伴方那裡提前收到有關導彈襲擊的預警。美國總統川普表示，美國並未停止與烏克蘭共享情報，但這些事態發展令烏克蘭軍方感到沮喪，並使基輔與華盛頓的關係跌至新低。
+
+關於究竟是誰下令實施了這些限制，外界眾說紛紜。川普坚稱不是他作出的決定，同時還表示不應責怪馬斯克。副總統萬斯暗示白宮與馬斯克進行過協調，而國務卿盧比奧和國防部長赫格塞思則否認政府參與其中。
+
+馬斯克 是共和黨最大的捐助者之一，也是川普的盟友。他於10月下旬承認，SpaceX曾在烏克蘭限制星鏈服務的速度。
+
+馬斯克當時在社交平台X上寫道：「從來不允許，也不應該允許利用星鏈這種民用商業服務發動旨在致人死亡的進攻性無人機襲擊。烏克蘭軍方違反了 星鏈服務條款 ，將其用於這類襲擊。這個漏洞上周已經堵上了。」
+
+SpaceX周三給出了類似解釋。該公司表示，民用星鏈網路禁止用於軍事用途，軍用星盾則為烏克蘭的陸上和海上行動提供支持。SpaceX強調，相關合同明確規定，不得在航空器上使用衛星通信服務。
+
+該公司表示：「此類無人機作戰，或將通過合同外渠道獲取的民用終端用於軍事目的，均不符合合同條款。」
+
+烏克蘭外交官傑尼斯‧西耶尼克（Denys Sienik）在一份聲明中予以反駁，稱「低速空中平台」已被納入合同範圍。他還表示，烏克蘭曾多次接觸美國軍方和SpaceX，「提議討論此事並尋求澄清」。
+
+烏克蘭駐華盛頓大使館臨時代辦西耶尼克表示：「自 Starshield 服務最初部署以來，烏克蘭一直擁有不間斷的訪問權限。這些能力對於烏克蘭國防軍探測並攔截俄羅斯無人機至關重要，其中包括近期出現的噴氣式無人機。這些無人機被用於攻擊烏克蘭的關鍵基礎設施和民用設施，並造成了平民傷亡。」
+
+西耶尼克補充說：「在SpaceX實施與速度相關的限制之前，烏方從未收到過任何關於Starlink通信在烏克蘭境內被濫用的通知。」
+
+
+---
 ### 施泰因邁爾最後一次聖誕致辭
 
 *2026-12-24 10:26｜德聞*
 
 即將卸任的德國總統施泰因邁爾在任內最後一次聖誕致辭中警告，仇恨和憤怒正在毒化社會氣氛。不過，他對德國民主依然充滿信心。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80287758_605.jpg&q=75"></div><p align="center"><em>德國柏林，2026年 | 德國聯邦總統施泰因邁爾在錄製聖誕致辭後</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80287758_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>德國柏林，2026年 | 德國聯邦總統施泰因邁爾在錄製聖誕致辭後</em></p>
 
 國家元首施泰因邁爾：「多樣性並非負擔，而是我們的力量。」 圖片來源： John Macdougall/AFP/dpa/picture alliance
 
@@ -264,7 +330,7 @@
 
 「真正心懷感恩的人，也會感到自己有責任做些什麼。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80287733_605.jpg&q=75"></div><p align="center"><em>德國柏林，2026年 | 德國總統弗蘭克-瓦爾特‧施泰因邁爾在聖誕樹上點燃蠟燭</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80287733_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>德國柏林，2026年 | 德國總統弗蘭克-瓦爾特‧施泰因邁爾在聖誕樹上點燃蠟燭</em></p>
 
 聯邦總統施泰因邁爾身處裝飾一新的官邸中：「難得的休憩」 圖片來源： John Macdougall/AFP/dpa/picture alliance
 
@@ -286,7 +352,7 @@
 
 德國文化與媒體事務國務部長魏默（Wolfram Weimer）要求TikTok在2027年第一季度前明確表態，是否願意商討將其歐洲業務的多數控制權移交給歐洲投資者的事宜。他同時警告稱，如果TikTok拒絕，將面臨承擔政治後果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F70973431_605.jpg&q=75"></div><p align="center"><em>tiktok</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/70973431_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>tiktok</em></p>
 
 魏默提出這一建議，距離歐盟監管機構對TikTok處以創紀錄的19.1億歐元罰款，並要求其整改被認定具有「有害成癮性」的設計僅一周。 圖片來源： Jakub Porzycki/NurPhoto/picture alliance
 
@@ -294,7 +360,7 @@
 
 他並未明確指出可能產生的「政治後果」具體為何，僅表示TikTok在歐洲的業務可能會變得更加困難。他補充道：「不過，我更希望在不久的將來能進行公開的討論。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F75479027_605.jpg&q=75"></div><p align="center"><em>魏默</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/75479027_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>魏默</em></p>
 
 魏默設想建立一家合資企業，其中歐洲投資者持有至少51%的股份。 圖片來源： Bernd Elmenthaler/IMAGO
 
@@ -322,7 +388,7 @@ TikTok發言人在一份電子郵件評論中表示：「這些無稽之談毫�
 
 法新社等媒體機構報導，79歲的香港媒體大亨黎智英從獄中被送往醫院。美國和英國呼籲出於人道主義，立即釋放黎智英。黎智英被判處20年監禁，是國安法下迄今最嚴厲的判罰案例。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F76129718_605.jpg&q=75"></div><p align="center"><em>圖為2015年黎智英接受法新社採訪</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/76129718_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為2015年黎智英接受法新社採訪</em></p>
 
 （資料圖片）媒體報導，黎智英被送往醫院 圖片來源： Philippe Lopez/AFP
 
@@ -368,7 +434,7 @@ TikTok發言人在一份電子郵件評論中表示：「這些無稽之談毫�
 
 中國外長王毅與歐盟外交與安全政策高級代表卡拉斯通話，雙方討論中歐關係、黑海局勢及烏克蘭危機。通話背景下，中歐在貿易、烏克蘭戰爭、人權制裁及等議題上的分歧仍在加劇。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F61306037_605.jpg&q=75"></div><p align="center"><em>中歐關係</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/61306037_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中歐關係</em></p>
 
 此次通話發生之際，中歐關係正面臨多重壓力。 圖片來源： Rainer Unkel/IMAGO
 
@@ -408,7 +474,7 @@ Eunews分析認為，歐盟希望借助北京對莫斯科的外交影響力，�
 
 據美國《紐約時報》報導，美國情報機構評估認為俄羅斯軍事情報機構格魯烏是塞爾維亞首都貝爾格萊德附近巴裡奇炸藥工廠爆炸事件的幕後黑手。但這一懷疑依據何在，目前尚不清楚。塞爾維亞未來新政府將面臨重大考驗。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80208878_605.jpg&q=75"></div><p align="center"><em>圖為無人機拍攝的現場畫面，一炸藥廠發生爆炸後起火</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80208878_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為無人機拍攝的現場畫面，一炸藥廠發生爆炸後起火</em></p>
 
 發生爆炸的普爾瓦伊斯克拉（Prva Iskra）工廠生產軍用和民用炸藥，是歐洲最大的三硝基甲苯（TNT）生產商之一 圖片來源： Marko Djurica/REUTERS
 
@@ -422,7 +488,7 @@ Eunews分析認為，歐盟希望借助北京對莫斯科的外交影響力，�
 
 貝爾格萊德安全政策中心研究主任佩特羅維奇（Predrag Petrovic）對德國之聲表示，莫斯科確實有理由希望這家工廠停止生產。俄羅斯情報部門在塞爾維亞具備相應的後勤能力，也曾在歐洲其他地方開展破壞活動。但這還不足以構成證據。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80207435_605.jpg&q=75"></div><p align="center"><em>圖為炸藥廠在發生一系列劇烈爆炸後的現場狀況</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80207435_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為炸藥廠在發生一系列劇烈爆炸後的現場狀況</em></p>
 
 前總統武契奇在Instagram上形容這起事件是一次「沉重的打擊」，並稱爆炸「非常可疑」。 圖片來源： Ministry of the Interior of Serbia/AFP
 
@@ -472,7 +538,7 @@ Eunews分析認為，歐盟希望借助北京對莫斯科的外交影響力，�
 
 立陶宛總統日前表示，台灣對該國的投資低於預期。台灣予以回應，表示人均來看，台灣對立陶宛的投資排名印太第三。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F59893000_605.jpg&q=75"></div><p align="center"><em>圖為2021年11月28日拍攝的駐立陶宛台灣代表處</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/59893000_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為2021年11月28日拍攝的駐立陶宛台灣代表處</em></p>
 
 2021年11月，駐立陶宛台灣代表處開館 圖片來源： Petras Malukas/AFP/Getty Images
 
@@ -758,7 +824,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 《新蘇黎世報》評論指出，技術官僚曾是中國經濟快速發展的重要推手，但習近平曠日持久的政治清洗運動，卻令黨政官員膽戰心驚，已大都不敢作為。這對疲軟的國民經濟來說，無疑是一針毒劑。《商報》評論稱，一些西方企業高管對中國經濟模式贊不絕口之際，中國企業家們卻怨聲載道。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80034136_605.jpg&q=75"></div><p align="center"><em>前中共上海市委書記陳吉寧</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80034136_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>前中共上海市委書記陳吉寧</em></p>
 
 德語媒體：政治清洗癱瘓了中國經濟 圖片來源： Ng Han Guan/AP Photo/picture alliance
 
@@ -772,7 +838,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 馬興瑞和陳吉寧都是由24人組成的中共中央政治局的成員。去年一月和十月， 習近平 就已經罷免了另外兩名政治局委員。政治局出現四個空缺的情形，此前只有在1976年文革末期的動蕩時期出現過。這也說明了當前政治氣氛的緊張程度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F70905002_605.jpg&q=75"></div><p align="center"><em>2023年3月，新一屆中央軍委宣誓就職。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/70905002_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2023年3月，新一屆中央軍委宣誓就職。</em></p>
 
 新蘇黎世報：政治局中出現四個空缺的情況文革後從未有過。 圖片來源： Yue YueweiXinhua//picture alliance
 
@@ -794,7 +860,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 這種說法本身並沒有錯， 中國 按照計畫打造關鍵產業的能力確實令人贊嘆。然而，這一模式也暴露出了其嚴重的弊端。僅汽車行業，目前就有上百家企業在相互競爭。殘酷無情的價格戰不僅吞噬了利潤，也將嚴重的過剩產能推向了世界市場。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80236377_605.jpg&q=75"></div><p align="center"><em>等待裝船出口的中國商品。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80236377_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>等待裝船出口的中國商品。</em></p>
 
 商報：中國企業家只能想方設法進入利潤更多的市場 圖片來源： DW
 
@@ -810,7 +876,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 《法蘭克福匯報》評論稱，儘管美國在算力和模型方面仍佔據明顯優勢，但憑借成本和規模優勢，中國有望在人工智慧的商業應有領域領先美國。《南德意志報》評論指出，在制定對華政策問題上，美國總統川普的權限已經大大折扣。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79428023_605.jpg&q=75"></div><p align="center"><em>中美競爭愈演愈烈</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79428023_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中美競爭愈演愈烈</em></p>
 
 德語媒體：誰將是人工智慧博弈的最後贏家？ 圖片來源： Valerio Rosati/Zoonar/picture alliance
 
@@ -830,7 +896,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 「這並不意味著中國已經在人工智慧領域超過了美國。美國在晶片、算力基礎設施、高端模型方面仍佔據優勢，而出口限制也仍在阻礙著中國人工智慧技術的發展。但投資者並不需要將全部籌碼押在唯一的贏家身上：美國仍將是最先進人工智慧的全球領跑者，而中國則是人工智慧實際應用的先行者。 歐洲和德國 也同樣有機會參與人工智慧領域的第二場革命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79894268_605.jpg&q=75"></div><p align="center"><em>英偉達出產的晶片。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79894268_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英偉達出產的晶片。</em></p>
 
 法蘭克福匯報：美國在晶片、算力基礎設施、高端模型方面仍佔據優勢。 圖片來源： Dado Ruvic/REUTERS
 
@@ -872,7 +938,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 德國駐華商會前主席伍德克在《焦點》雜誌發表客座評論指出，儘管房地產危機、巨額債務以及日益嚴峻的人口老齡化問題，確實給中國經濟帶來了重重挑戰。但如果因此而認為中國已進入不可逆轉的衰退進程，那將是戰略性的誤判：
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F75102015_605.jpg&q=75"></div><p align="center"><em>2025年，北京在建的一處樓盤。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/75102015_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年，北京在建的一處樓盤。</em></p>
 
 焦點周刊：不應誤判中國經濟 圖片來源： Jiang Qiming/VCG/IMAGO
 
@@ -888,7 +954,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 九合一選舉結束兩天後，國民黨副主席張榮恭便率團赴北京。有評論指出，北京為這場選舉設了類似「選對會」的工作小組；選後中台辦報上去的是「選得不錯」，王滬寧一通盤檢視便判定不滿意。九合一隻是2028的預演。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F65300138_605.jpg&q=75"></div><p align="center"><em>中國及台灣國旗圖案。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/65300138_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國及台灣國旗圖案。</em></p>
 
 有評論指出，中國為台灣這次九合一選舉投入大量資源介入對台輿論，力道堪稱歷年之最。資料圖片 圖片來源： Jakub Porzycki/NurPhoto/picture alliance
 
@@ -898,7 +964,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 文章引述北京消息指出，針對今年的九合一，中國也成立類似台灣「選對會」（選舉對策委員會）的工作小組，由全國政協主席王滬寧親自主持，宋濤負責對接執行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F76687108_605.jpg&q=75"></div><p align="center"><em>圖為國民黨黨主席鄭麗文4月7日抵達上海與國台辦主任宋濤握手</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/76687108_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為國民黨黨主席鄭麗文4月7日抵達上海與國台辦主任宋濤握手</em></p>
 
 有評論稱，選後當晚及隔天，中台辦向王滬寧及中共高層交出的報告是「選得不錯」，次日王滬寧通盤檢視選舉結果，一眼判定選舉結果不滿意。圖為國民黨黨主席鄭麗文4月7日抵達上海與國台辦主任宋濤握手 圖片來源： Lu Chia-jung/Central News Agency/AFP
 
@@ -912,7 +978,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 文章說，12月14日領袖合照前，美國總統川普单獨邀高市參觀他的辦公室，還向美方官員介紹「這位就是了不起、受到大家尊敬的日本首相」；高市是唯一獲此禮遇者，「實際上也是做給習近平看的」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80229722_605.jpg&q=75"></div><p align="center"><em>高市早苗在G20會場主動與習近平握手，雙方短暫交談</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80229722_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>高市早苗在G20會場主動與習近平握手，雙方短暫交談</em></p>
 
 針對邁阿密G20峰會，《新頭殼》刊出林保華的評論，認為表現最出色的是日本首相高市早苗。圖為高市早苗在G20會場主動與習近平握手，雙方短暫交談 圖片來源： Kaname Yoneyama/AP Photo/picture alliance
 
@@ -928,7 +994,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 《新蘇黎世報》評論稱，剛剛結束的G20峰會，未能就當今世界的各類緊要問題找到任何解決方案，而中美兩大國應為此承擔主要責任。《商報》評論，一些中國企業被迫以「白菜價」戰略在海外市場尋求生路，只會加劇了各國同中國的貿易摩擦。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80238149_605.jpg&q=75"></div><p align="center"><em>G20峰會上，正在閉目養神的美國總統川普。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80238149_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>G20峰會上，正在閉目養神的美國總統川普。</em></p>
 
 德語媒體：川普错失良機 圖片來源： Kay Nietfeld/dpa/picture alliance
 
@@ -940,7 +1006,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 現在，歐盟內部主張採取貿易保護主義措施的呼聲也越來越高。歐洲越來越擔心遭到中國現代化工業實力的碾壓。布魯塞爾希望今後能夠動用關稅和配額等手段，應對單方面依賴的問題。此外，歐盟委員會還希望能夠迅速採取行動，應對外國低價傾銷和補貼所帶來的市場扭曲。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F77752911_605.png&q=75"></div><p align="center"><em>歐盟是中國商品的最大買家。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/77752911_605.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>歐盟是中國商品的最大買家。</em></p>
 
 新蘇黎世報：一旦使用貿易工具，就會引發一場曠日持久、代價高昂的貿易衝突。 圖片來源： DW
 
@@ -964,7 +1030,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 黎智英在香港獄中度過79歲生日一周後，川普在邁阿密的晚宴上稱習近平是「偉大的領導人」。中美雙方都沒有在峰會上公開提到黎智英。兩位被中國羈押的美國學者也未獲釋。時事評論作家長平指出，從「百分之百把他弄出來」到「很難辦」，人權已經從元首外交中退場，而這正是全球自由倒退的一個縮影。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80247296_605.jpg&q=75"></div><p align="center"><em>G20-Gipfel 2026 | Donald Trump begrüßt Xi Jinping vor dem Abendessen in Doral</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80247296_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>G20-Gipfel 2026 | Donald Trump begrüßt Xi Jinping vor dem Abendessen in Doral</em></p>
 
 12月15日晚上，川普在邁阿密的多拉爾莊園宴請習近平，稱習近平是「偉大的領導人」。時事評論作家長平指出，人權已經從元首外交中退場 圖片來源： Julia Demaree Nikhinson/AP Photo/dpa/picture alliance
 
@@ -1010,7 +1076,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 因緊抱紅毛猩猩玩偶而萌翻全球的日本小獼猴Punch，12月11日不幸病逝，年僅1歲多。從出生後遭母猴遺棄，到逐漸融入猴群，Punchi的成長故事牽動著無數網友的心。如今，曾給予它溫暖與安全感的玩偶「媽媽」，也陪伴它走完了生命的最後一程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80199086_605.jpg&q=75"></div><p align="center"><em>日本小獼猴Punch與猩猩玩偶</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80199086_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本小獼猴Punch與猩猩玩偶</em></p>
 
 日本小獼猴Punch被母親遺棄後抱著玩偶長大，虜獲了全球粉絲的心 圖片來源： JIJI PRESS/AFP
 
@@ -1022,7 +1088,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 田中甲表示：「那個一直扮演Punch母親角色的絨毛玩偶，被輕輕地放在它的遺體旁。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80199219_605.jpg&q=75"></div><p align="center"><em>飼育員與Punch</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80199219_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>飼育員與Punch</em></p>
 
 Punch出生後遭到母猴遺棄，由飼育員以人工方式喂養 圖片來源： Kim Kyung-Hoon/REUTERS
 
@@ -1030,7 +1096,7 @@ Punch於2025年7月出生後遭母親遺棄，由園方人工照料。為了訓�
 
 今年2月，園方開始在社群網站發布Punchi努力融入猴群的影片。它緊抱玩偶的模樣及成長故事打動全球無數網友，也吸引大批海內外遊客前往動物園。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80199100_605.jpg&q=75"></div><p align="center"><em>大批遊客參觀動物園</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80199100_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大批遊客參觀動物園</em></p>
 
 Punch的故事打動許多民眾，吸引大批遊客前往動物園 圖片來源： Hiro Komae/AP Photo/dpa/picture alliance
 
@@ -1256,7 +1322,7 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 
 法國攝影師吉爾布（Gaëlle Girbes）憑借一組記錄烏克蘭戰爭中身受重傷兒童的攝影報導，榮獲聯合國兒童基金會（UNICEF）德國分會2026年年度照片大獎。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80283463_605.jpg&q=75"></div><p align="center"><em>一名臉部嚴重燒傷的烏克蘭兒童</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80283463_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名臉部嚴重燒傷的烏克蘭兒童</em></p>
 
 獲獎作品之一：2022年7月，俄軍轟炸烏克蘭文尼察市一所醫院，造成羅曼全身燒傷，他的母親也在襲擊中喪生 圖片來源： Gaëlle Girbes/UNICEF/dpa/picture alliance
 
@@ -1286,7 +1352,7 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 
 在香港服刑的民主派傳媒大亨黎智英近日傳出被緊急送醫。在此背景下，來自反對派陣營的英國保守黨議員敦促英國政府，取消中國總理李強的訪英行程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F75871026_605.jpg&q=75"></div><p align="center"><em>數名警員將抓捕了一名男子</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/75871026_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>數名警員將抓捕了一名男子</em></p>
 
 黎智英2020年4月被港警帶走 圖片來源： Vincent Yu/AP Photo/picture alliance
 
@@ -1304,7 +1370,7 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 
 「黎智英所遭遇的就是酷刑，中國共產黨對此心知肚明。」 卡恩斯表示，她及其同事曾要求香港當局允許其探視黎智英，但遭到了拒絕。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F63961162_605.jpg&q=75"></div><p align="center"><em>時任台灣總統的蔡英文會見英國議會代表團（2022年12月）</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/63961162_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>時任台灣總統的蔡英文會見英國議會代表團（2022年12月）</em></p>
 
 英國保守黨議員卡恩斯2022年12月率團訪問台灣 圖片來源： via REUTERS
 
@@ -1322,7 +1388,7 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 
 古特雷斯的聯合國秘書長任期將於今年底結束，但繼任人選尚未確定。12月21日，安理會提議圭亞那的女性外交官波拉德為任期兩個月的聯合國臨時秘書長。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80273211_605.jpg&q=75"></div><p align="center"><em>圖為2023年波拉德在聯合國一次新聞發布會上</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80273211_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為2023年波拉德在聯合國一次新聞發布會上</em></p>
 
 安理會提議任命波拉德為聯合國臨時秘書長 圖片來源： John Lamparski/NurPhoto/picture alliance
 
@@ -1346,7 +1412,7 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 
 德國聯邦參議院日前以壓倒性多數支持成立聯合工作組，審查取締極右翼政黨德國選擇黨（AfD）的可能性。總理梅爾茨明確拒絕這一提議，稱聯邦政府現階段不會展開相關審查。不過，梅爾茨強調，不會與選擇黨展開政治合作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80170728_605.jpg&q=75"></div><p align="center"><em>圖為德國總理梅爾茨</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80170728_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為德國總理梅爾茨</em></p>
 
 梅爾茨稱各州已經掌握足夠訊息，可自行研究取締選擇黨的可能性。聯邦政府現階段不會開展此類評估 圖片來源： Michael Kappeler/dpa/picture alliance
 
@@ -1362,7 +1428,7 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 
 德國國內情報機構已將選擇黨的部分地方組織認定為「確鑿的右翼極端主義」組織。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80209848_605.jpg&q=75"></div><p align="center"><em>圖為斯圖加特示威者</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80209848_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為斯圖加特示威者</em></p>
 
 12月12日，在斯圖加特舉行的一場示威活動中，參與者手持寫有政治訴求的標語牌，要求對取締「德國選擇黨」（AfD）的可能性進行評估 圖片來源： Franziska Kraufmann/dpa/picture alliance
 
@@ -1378,7 +1444,7 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 
 20日至21日，美國參眾兩院先後無異議通過了更嚴格的出口管制新法案，內容關切了晶片遠端存取和非法轉運至中國等問題，並尋求美國盟友也配合設備出口的管制。中國商務部22日批評美方「長臂管轄」，敦促其「立即停止錯誤做法」，否則中國將會反制。歐盟則希望能對其網開一面。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F74722890_605.jpg&q=75"></div><p align="center"><em>圖為輝達公司在加州聖塔克拉拉的總部外觀。（資料照）</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/74722890_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為輝達公司在加州聖塔克拉拉的總部外觀。（資料照）</em></p>
 
 輝達（NVIDIA，又稱英偉達）執行長黃仁勳跟被美國情報機構認定為中國間諜的女子黃樂爆發婚外情，在美國掀起一系列國安爭議。 圖片來源： Justin Sullivan/Getty Images/AFP
 
@@ -1392,7 +1458,7 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 
 美國商務部長盧特尼克（Howard Lutnick）是否對企業「放水」，也面臨質疑。盧特尼克上週出席參院銀行委員聽證會，會議上兩黨議員都批評他太晚把涉嫌走私、非法轉運輝達晶片的新加坡公司Megaspeed納入實體清單。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80260281_605.jpg&q=75"></div><p align="center"><em>圖為12月17日，美國商務部長盧特尼克出席參院銀行委員會聽證會。（資料照）</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80260281_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為12月17日，美國商務部長盧特尼克出席參院銀行委員會聽證會。（資料照）</em></p>
 
 美國參議員班克斯（Jim Banks）認為，美國商務部長盧特尼克（圖中站立者）本可阻止美國高階晶片流入中國，但他卻太晚把Megaspeed公司列入實體清單。 圖片來源： Win McNamee/AP Photo/Getty Images/dpa/picture alliance
 
@@ -1416,7 +1482,7 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 
 在輝達與Megaspeed的爭議之中，最受質疑的問題之一就是海外資料中心。過去幾年，美國政府主要管控半導體設備和高階AI晶片出口，為的是防止中國將之用於解放軍發展，不利於美國國安。儘管如此，還是時有媒體消息稱中企透過各種管道取得發展AI所需的資源，例如在東南亞租用資料中心，藉此獲取美國先進AI算力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80136336_605.jpg&q=75"></div><p align="center"><em>圖為12月3日，輝達執行長黃仁勳出席參院聽證會。（資料照）</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80136336_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為12月3日，輝達執行長黃仁勳出席參院聽證會。（資料照）</em></p>
 
 12月以來，黃仁勳多次赴華府參加國會聽證會，但許多議員認為他對敏感提問都表現出不知情、不瞭解的態度，因此對他是否足夠坦白，打上問號。 圖片來源： Michael Brochstein/Sipa USA/picture alliance
 
@@ -1620,7 +1686,7 @@ Scott 指出，那些認可亞裔美國人運動進步遺產的人，正極力�
 
 台灣九合一選舉結束兩天後，國民黨副主席張榮恭赴北京會見國台辦主任宋濤。有評論指出，這是國共的默契：臨近選舉，國民黨收起親中言行；選戰激烈時以認知作戰醜化對手；投完票，再回到「統一大勢不可阻擋」的主旋律。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F76687108_605.jpg&q=75"></div><p align="center"><em>圖為國民黨黨主席鄭麗文4月7日抵達上海與國台辦主任宋濤握手</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/76687108_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為國民黨黨主席鄭麗文4月7日抵達上海與國台辦主任宋濤握手</em></p>
 
 台灣《鏡報》論壇一篇專欄文章稱，國民黨這張兩岸牌「打得越來越謹慎，算計得更細致」，手法則很簡單——「只要遇到選舉，國民黨就『暫時』不訪中也不表態親中，投完票後，再肆無忌憚的前往北京」。圖為國民黨黨主席鄭麗文4月7日抵達上海與國台辦主任宋濤握手 圖片來源： Lu Chia-jung/Central News Agency/AFP
 
@@ -3226,7 +3292,7 @@ DW：講到嘻哈饒舌，你自己心中出現的關鍵字是什麼？它是什
 
 宏福苑大火奪走168條人命，整整一年後，沒有官員現身，沒有官方儀式——只有普通市民，默默手執白花，自發聚集在最近的公園悼念。然而悼念活動兩度遭民安隊清走鮮花，引發在場市民激烈抗議。入夜後人群仍未散去，悼念漏夜持續。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80068092_605.jpg&q=75"></div><p align="center"><em>圖上可見香港宏福苑火災一周年悼念現場的大量鮮花和零食等</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80068092_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖上可見香港宏福苑火災一周年悼念現場的大量鮮花和零食等</em></p>
 
 168枝鮮花，悼念168名遇難者。祭品中，有不少零食，因為宏福苑中離世的有小孩，也有老人家。 圖片來源： Wesley Yip/DW
 
@@ -3234,7 +3300,7 @@ DW：講到嘻哈饒舌，你自己心中出現的關鍵字是什麼？它是什
 
 在廣福休憩公園－最接近宏福苑的地方－下午1時起已圍了一圈普通香港市民以及數十名傳媒工作者。在不顯眼的、宏福苑入口處的帳篷內，警察身影不斷閃現，偶爾也會有穿著制服的「民安隊」（香港民防組織，英文名稱Civil Aid Service，官方定義為 「輔助紀律部隊」）巡邏廣福休憩處，但是警力和保安明顯較約一個月前寬鬆。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80068116_605.jpg&q=75"></div><p align="center"><em>圖片上可見三位身穿制服的香港民安隊成員</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80068116_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖片上可見三位身穿制服的香港民安隊成員</em></p>
 
 下午時份，只有「民安隊」在悼念現場的公園巡邏，不見有大批警力現身。 圖片來源： Wesley Yip/DW
 
@@ -3252,7 +3318,7 @@ DW：講到嘻哈饒舌，你自己心中出現的關鍵字是什麼？它是什
 
 另一位受火災影響的何女士則攜了168枝鮮花到場，悼念遇難者，雖然她說沒有刻意在下午2:30到場，但她悼念的時候，正正就是一年前起火的時間，她說：「168個死者的公義到現在都沒有。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80068239_605.jpg&q=75"></div><p align="center"><em>畫面上為一對男女相擁而泣，背景是一座燒毀住宅樓的一角</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80068239_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>畫面上為一對男女相擁而泣，背景是一座燒毀住宅樓的一角</em></p>
 
 歐太在獻花離開的一刻忍不住與先生相擁而哭 圖片來源： Wesley Yip/DW
 
@@ -3282,7 +3348,7 @@ DW：講到嘻哈饒舌，你自己心中出現的關鍵字是什麼？它是什
 
 前香港眾志秘書長黃之鋒被控涉嫌違反《國安法》的「串謀勾結外國勢力罪」，週四（11月5日）被判處10年監禁。這意味著，剛滿30歲的黃之鋒須服刑至2036年，出獄時或已40歲。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79859881_605.jpg&q=75"></div><p align="center"><em>2019年8月30日，香港民主派社運人士黃之鋒與周庭因涉嫌組織非法示威遭到逮捕後，搭乘警方押送車輛抵達香港東區裁判法院。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79859881_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2019年8月30日，香港民主派社運人士黃之鋒與周庭因涉嫌組織非法示威遭到逮捕後，搭乘警方押送車輛抵達香港東區裁判法院。</em></p>
 
 黃之鋒上月在獄中度過30歲生日。自2020年11月起，他已因不同案件在獄中還押超過2100天。 圖片來源： Tyrone Siu/REUTERS
 
@@ -3314,7 +3380,7 @@ DW：講到嘻哈饒舌，你自己心中出現的關鍵字是什麼？它是什
 
 中國國台辦隨即回應賴清德的雙十國慶演說。台灣立法院長韓國瑜的脫稿致詞亦引發關注。此外，在野國民黨今年首度將國慶升旗活動移師高雄。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79625978_605.jpg&q=75"></div><p align="center"><em>2026年10月10日，賴清德發表雙十國慶演說。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79625978_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年10月10日，賴清德發表雙十國慶演說。</em></p>
 
 賴清德發表題為「台灣，山巔之城，地上的鹽，世上的光」的演講。 圖片來源： Ann Wang/REUTERS
 
@@ -3338,7 +3404,7 @@ DW：講到嘻哈饒舌，你自己心中出現的關鍵字是什麼？它是什
 
 在賴清德發表講話之前，國慶籌備委員會主任委員、立法院長韓國瑜的脫稿致詞亦引發討論。韓國瑜許下「國家安全、人民有錢、民主萬歲」三個願望。他呼籲台灣人民全力捍衛、保護中華民國；保護民主自由；維護好美台關係以及維護兩岸和平。他表示：「不管我們喜歡不喜歡，我們兩邊同文同種，我們有千個萬個理由維護好兩岸和平，我們沒有理由去破壞和平。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79625929_605.jpg&q=75"></div><p align="center"><em>韓國瑜、賴清德、台灣第一夫人吳玫如向人群揮手致意。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79625929_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韓國瑜、賴清德、台灣第一夫人吳玫如向人群揮手致意。</em></p>
 
 在賴清德發表講話之前，台灣立法院長韓國瑜（左）的脫稿致詞亦引發討論。 圖片來源： Chiang Ying-ying/AP Photo/picture alliance
 
@@ -3362,7 +3428,7 @@ DW：講到嘻哈饒舌，你自己心中出現的關鍵字是什麼？它是什
 
 香港宏福苑大火過去8個月，DW訪問2位災民，他們各有自己的故事，但都對聽證會與業主大會之後能夠為災民討回多少公道沒有信心，很大原因是災後感到被逼賣業權，以及目前為止仍沒有任何港官被問責受罰。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78139140_605.jpg&q=75"></div><p align="center"><em>宏福苑災民何女士（左）與 Brian（右），回到他們曾經的家園，接受DW採訪，談大火以來他們的心路歷程。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78139140_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>宏福苑災民何女士（左）與 Brian（右），回到他們曾經的家園，接受DW採訪，談大火以來他們的心路歷程。</em></p>
 
 61歲的何女士（左）表示會堅持不出售業權，直到港府立法收回；36歲的 Brian（右）由出生起就住在宏福苑。去年底透過 DNA 檢測，確認了他的媽媽在11月大火中去世。 圖片來源： Wesley Yip/DW
 
@@ -3378,11 +3444,11 @@ DW：講到嘻哈饒舌，你自己心中出現的關鍵字是什麼？它是什
 
 Brian 的母親是法律上的業主，如今業權得靠遺囑執行人—— Brian 的哥哥——來處理。繁複的法律程序下，他們遇到的第一個關卡就是大維修的餘額退款。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78141027_605.jpg&q=75"></div><p align="center"><em>Brian 手機的桌面也還是與媽媽的合照。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78141027_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Brian 手機的桌面也還是與媽媽的合照。</em></p>
 
 36歲的 Brian 由出生起就和媽媽住在宏福苑的宏泰閣中層。 圖片來源： Wesley Yip/DW
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78141074_605.jpg&q=75"></div><p align="center"><em>圖為 Brian 提供的屋內照片，可見房屋基本上都被燒燬。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78141074_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為 Brian 提供的屋內照片，可見房屋基本上都被燒燬。</em></p>
 
 Brian 的單位燒剩一些鐵支架和少量瓷器外，基本上全都化成焦碳。 圖片來源： Privat
 
@@ -3410,7 +3476,7 @@ Brian 的單位燒剩一些鐵支架和少量瓷器外，基本上全都化成�
 
 「我們都已經知道會有干預，但沒想過干預程度這麼嚴重……但是整間屋（房子）是我的，不知為甚麼他可以不準。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78141105_605.jpg&q=75"></div><p align="center"><em>圖為從戶外看向何女士的房屋，可看見窗邊掛著「我愛宏福」布條。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78141105_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為從戶外看向何女士的房屋，可看見窗邊掛著「我愛宏福」布條。</em></p>
 
 何女士說，第二輪上樓收拾單位時，她帶了字條「我愛宏福」上樓，並掛在廁所窗口位置，但另幅字條「原址重建」卻不準掛出。 圖片來源： Wesley Yip/DW
 
@@ -3426,7 +3492,7 @@ Brian 的單位燒剩一些鐵支架和少量瓷器外，基本上全都化成�
 
 「除了（維修）退款安排那些普通議程，最重要的議程（原址重建方案）又被他們刪減了。最重要的議程是我們居民未來的住宿去向等等，（議程） 完全 Cut 掉、漠視我們的意願。真的是為了做場『大龍鳳』（做秀），叫做有做過給你看。」Brian 說。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78141058_605.jpg&q=75"></div><p align="center"><em>「合安管理」安排業主大會在4個不同場地，以視訊形式同步舉行，圖為其中一個會議場地－大埔社區中心。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78141058_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>「合安管理」安排業主大會在4個不同場地，以視訊形式同步舉行，圖為其中一個會議場地－大埔社區中心。</em></p>
 
 這場業主大會不只剔除了多項災民特別關注的議程，還安排大會在4個散落的不同場地舉行，再以視訊方式同步開會。 圖片來源： Wesley Yip/DW
 
@@ -3448,7 +3514,7 @@ Brian 的單位燒剩一些鐵支架和少量瓷器外，基本上全都化成�
 
 黃偉綸又明言，不排除明年立法收回餘下業權。何女士則堅持不會出售業權，直至被法律強制收回：「我辛辛苦苦自己供完了樓（還完房貸），我怎能在完全沒有解釋時，強硬要收，還要說到：你不賣我，最後就立法去收樓……而且收樓價格怎可能買到我們宏福苑 400 多呎（40多平米）實用面積？現在你是強行地去搶，我叫做『搶』啦！我覺得完全是不合理的，我不覺得要甘心給你。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78140998_605.jpg&q=75"></div><p align="center"><em>圖為何女士在業主大會後接受傳媒圍訪。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78140998_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為何女士在業主大會後接受傳媒圍訪。</em></p>
 
 大火調查報告預計9月發表。但在6月30日前，業主已被要求籤署初授業權的「意向書」，並要在8月31日前交回「接受收購建議信」，正式決定是否出售業權。 圖片來源： Wesley Yip/DW
 
@@ -3468,7 +3534,7 @@ Brian 則說：「作為一個小市民，真的沒甚麼可做得到，基本�
 
 林榮基的告別式週五在台北舉行，門口的連儂牆上，許多港人寫下給「Uncle Lam」最後的道別。DW與林榮基的幾名舊識好友聊了聊他們記憶裡的林榮基與銅鑼灣書店——有人在他的書店「找回在香港的感覺」，有人崇敬他對閱讀的熱愛以及反抗精神。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78189114_605.jpg&q=75"></div><p align="center"><em>圖為7月31日，林榮基的告別式現場擺放的遺照。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78189114_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為7月31日，林榮基的告別式現場擺放的遺照。</em></p>
 
 林榮基的告別式7月31日在濟南教會舉辦，許多香港人和台灣朋友到場致哀。 圖片來源： DW
 
@@ -3480,11 +3546,11 @@ Brian 則說：「作為一個小市民，真的沒甚麼可做得到，基本�
 
 「他曾告訴我，如果他不做書店老闆，就要去拍電影，還寫了劇本。」這位不願具名的港人說，林榮基曾想以他自己的故事為基礎，拍愛情和政治題材的電影。「但如果真的拍，我想他大概會NG很多次吧。」這位港人笑著回憶他所認識的「Uncle Lam」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78189038_605.jpg&q=75"></div><p align="center"><em>圖為濟南教會門口的連儂牆上，港人留下的小卡片。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78189038_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為濟南教會門口的連儂牆上，港人留下的小卡片。</em></p>
 
 一位不願具名的在台港人在林榮基告別式現場，留下一張他自製的小卡片。 圖片來源： DW
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78189061_605.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78189061_605.jpg?w=1200&ssl=1&quality=75"></div>
 
 一位不願具名的在台港人在自製的小卡片背後，寫下了要給林榮基的話。 圖片來源： DW
 
@@ -3506,7 +3572,7 @@ Brian 則說：「作為一個小市民，真的沒甚麼可做得到，基本�
 
 一直到兩人逐漸熟識，湯偉雄才摸清林榮基的為人，「我很尊敬他，他的性格跟我有點像，嘴巴很不饒人，脾氣也很臭」。至於兩人初次見面為何不歡而散，林榮基後來解答了湯偉雄的疑惑：「因為你不看書啊！每一個進來不看書的，我就把他罵走，你不看書為什麼來書店？」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78189331_605.jpg&q=75"></div><p align="center"><em>圖為7月31日，林榮基的告別式在台灣基督長老教會濟南教會舉行。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78189331_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為7月31日，林榮基的告別式在台灣基督長老教會濟南教會舉行。</em></p>
 
 林榮基的告別式由台灣基督長老教會濟南教會的牧師黃春生主辦。 圖片來源： DW
 
@@ -3528,7 +3594,7 @@ Brian 則說：「作為一個小市民，真的沒甚麼可做得到，基本�
 
 「他本人就是活生生的例子，給我們台灣做了一個很好的示範。」張慧如說。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78189087_605.jpg&q=75"></div><p align="center"><em>圖為林榮基告別式上的手冊。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78189087_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為林榮基告別式上的手冊。</em></p>
 
 牧師黃春生在林榮基告別式上講道，提到林榮基曾說：「我不恐懼死亡，我恐懼的是失去自由的恐懼。」 圖片來源： DW
 
@@ -3550,7 +3616,7 @@ Brian 則說：「作為一個小市民，真的沒甚麼可做得到，基本�
 
 銅鑼灣書店的未來尚不明朗，是否由他人接手或以其他形式經營，林榮基的友人仍在商討當中。台灣的書店同業張慧如則表示，雖然林榮基已不在世上，但「他留下來的東西會不斷被討論、強調跟記得，所以我覺得他就好好休息吧，他終於可以好好休息了」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78189540_605.jpg&q=75"></div><p align="center"><em>圖為台北金門街的銅鑼灣書店。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78189540_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為台北金門街的銅鑼灣書店。</em></p>
 
 林榮基過世後，銅鑼灣書店門口擺著花束、台啤和香菸。 圖片來源： DW
 
@@ -3562,7 +3628,7 @@ Brian 則說：「作為一個小市民，真的沒甚麼可做得到，基本�
 
 像Josephine跟Liam這樣的跨性別伴侶，在香港始終是法律上最親密的陌生人。依照法院裁決，港府最遲須在今年10月底前為同性伴侶關係確立替代框架。眼看大限將至，他們不抱希望，但正試圖重塑「婚姻」想像。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F74477662_605.jpg&q=75"></div><p align="center"><em>Josephine跟Liam在香港一家傢俱店。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/74477662_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Josephine跟Liam在香港一家傢俱店。</em></p>
 
 「我告訴她，我是跨性別者。她只是回答『喔』，沒有驚訝，也沒有誇讚，就這樣。」Liam笑著說。 圖片來源： May James/DW
 
@@ -3574,7 +3640,7 @@ Brian 則說：「作為一個小市民，真的沒甚麼可做得到，基本�
 
 Josephine知道父母難以接受Liam的身份，對父母隱瞞了婚訊；Liam的母親曾對他的性別轉換有所疑慮，儘管後來逐漸接受、甚至願意給予支持，但母子之間仍有隔閡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F74477712_605.jpg&q=75"></div><p align="center"><em>交往數年後Josephine與Liam決定結婚。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/74477712_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>交往數年後Josephine與Liam決定結婚。</em></p>
 
 交往數年後Josephine與Liam決定結婚，但並不是出於對傳統婚姻的信仰，而是想用自己的方式重新定義「承諾」。 圖片來源： May James/DW
 
@@ -3590,7 +3656,7 @@ Liam記得兩人第一次在海邊散步。「我告訴她，我是跨性別者�
 
 對Liam來說，「不需要假裝——只要做自己。無論好或壞、醜或漂亮，都是我。這樣的相處比較不累，也更有助於心理健康。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F74465203_605.jpg&q=75"></div><p align="center"><em>Josephine跟Liam在一家傢飾店。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/74465203_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Josephine跟Liam在一家傢飾店。</em></p>
 
 「有時她像我的姊姊，有時我們就像孩子。」Liam說。 圖片來源： May James/DW
 
@@ -3604,7 +3670,7 @@ Liam記得兩人第一次在海邊散步。「我告訴她，我是跨性別者�
 
 2023年， 香港終審法院裁定 ，政府須在2025年10月底前建立一個替代框架，以承認同性伴侶的關係。儘管這被認為還不是完整的婚姻平權，但至少是一個起點。隨著期限逼近，香港政府曾提出草案，允許海外結婚的同性伴侶在港登記，並享有有限權益——例如醫院探視權、醫療決策權，以及遺體處理權——但 該法案在今年9月被立法會否決 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F74465185_605.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/74465185_605.jpg?w=1200&ssl=1&quality=75"></div>
 
 不同於英國、德國、台灣等地，多元性別婚姻或伴侶制度早已獲得法律承認——香港至今沒有任何相應的法律框架。 圖片來源： May James/DW
 
@@ -3620,156 +3686,6 @@ Liam記得兩人第一次在海邊散步。「我告訴她，我是跨性別者�
 
 在被這個社會承認之前，他們的愛本身成了一種安靜的抵抗。Josephine與Liam仍打算以自己的方式繼續「婚姻」生活——有愛無名，依然真實。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F74477686_605.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/74477686_605.jpg?w=1200&ssl=1&quality=75"></div>
 
 像Josephine與Liam這樣的跨性別伴侶，仍被困在法律的灰色地帶——既非同性伴侶，也未被正式承認。 圖片來源： May James/DW
-
-
----
-### 越南死刑罪名從44項減至4項，專家：這是改革死刑，而非廢除死刑
-
-*2026-11-28 13:04｜David Hutt*
-
-越南國會通過刑法修正案，廢除販毒、強姦未滿16歲者等六項罪名的死刑，屆時僅保留叛國、謀殺、恐怖主義和非法製毒四項死罪。專家認為，越南是在改革而非廢除死刑。歐盟對此表示歡迎，但人權組織指出，和中國一樣，越南的死刑執行數據仍屬國家機密。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F68793763_605.jpg&q=75"></div><p align="center"><em>2024年4月11日，越南房地產大亨張美蘭（Truong My Lan，前排左三）在胡志明市一家法院出庭。</em></p>
-
-2024年4月11日，越南房地產大亨張美蘭（Truong My Lan，前排左三）在胡志明市一家法院出庭。當日，她因貪污等罪一審被判處死刑，同年12月二審維持原判。越南2025年修訂刑法廢除貪污罪死刑後，她的死刑依法不再執行，轉為無期徒刑。 圖片來源： AFP
-
-（德國之聲中文網）越南曾被視為世界上執行死刑最多的國家之一，如今正在穩步減少死刑罪名。11月20日，越南國會通過修訂後的刑法，廢除販毒、強姦未滿16歲者、反人類罪等六項罪名的死刑。新法明年3月生效後，只有叛國、謀殺、恐怖主義和非法製造毒品四項罪名仍可判處死刑，相比1997年的44項死刑罪名，已大幅縮減。
-
-就在一年多前，越南國會剛剛廢除了貪污、受賄、間諜罪和非法運輸毒品等八項罪名的死刑。新法還規定，對不再適用死刑的罪名，已判處的死刑將減為無期徒刑。
-
-據越南通訊社報導，公安部長梁三光說，這些改動體現了人道主義考量和量刑相稱的需要，同時仍保持對犯罪的嚴厲態度。值得注意的是，與此同時，越南共產黨正在加大對政治異見和獨立公民社會的打壓。
-
-澳洲格里菲斯大學犯罪學講師梁海（音，Hai Luong）對德國之聲說，越南採取的是「保留但減少」的做法：「越南是在改革死刑，而不是廢除死刑。」他認為，國際上越來越多人認識到死刑幾乎沒有額外的威懾作用，而越南日益融入國際社會， 也更有動力向國際標準靠攏。
-
-歐盟一名發言人對德國之聲表示，歡迎越南「最近進一步減少可判處死刑的罪名」，稱這「顯示出越南願意考慮漸進式改革，先暫停執行死刑，最終廢除死刑」。
-
-不過，越南的改革仍未達到國際人權標準，不涉及故意殺人的毒品犯罪仍可判處死刑。 和中國政府一樣 ，越南當局把處決統計數據列為國家機密，國際特赦組織也無法提供可靠的年度數據。
-
-香港城市大學法學副教授帕斯科（Daniel Pascoe）對德國之聲說，越南一方面繼續通過處決實現政治和公共安全目標，一方面「通過高調宣傳的『減少』式改革，來管理或者說粉飾其國際形象」。他還擔心，當局可能轉而以仍可判處死刑的製毒罪起訴更多嫌疑人。
-
-柬埔寨、菲律賓和東帝汶已徹底廢除死刑，馬來西亞2023年廢除了強制性 死刑 ，印度尼西亞今年生效的新刑法允許死刑犯在10年考驗期後減刑。但新加坡近年加大了死刑的使用，緬甸軍方則在2022年恢復執行死刑。
-
-帕斯科說：「如果像越南這樣的一黨制國家都能縮小死刑的適用範圍，新加坡、印度尼西亞、泰國、馬來西亞、寮國、汶萊和緬甸為什麼不能？」據國際特赦組織統計，2025年全球有17個國家執行了死刑，其中包括中國、沙烏地阿拉伯、葉門和 美國 。
-
-
----
-### 專訪錫安教會創辦人金明日：登上赴美航班後，我才知道自己獲釋
-
-*2026-08-15 07:41｜許東爀*
-
-被羈押266天後，中國錫安教會創辦人金明日突然被送上飛往洛杉磯的航班。他接受德國之聲專訪，講述獲釋經過、看守所生活，以及仍遭羈押的8名教會成員。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F77836009_605.jpg&q=75"></div><p align="center"><em>圖為金明日接受訪問資料照</em></p>
-
-北京錫安教會創辦人金明日今年7月在中國獲釋返美（資料照） 圖片來源： Ng Han Guan/AP Photo/dpa/picture alliance
-
-（德國之聲中文網）中國籍牧師 金明日 ，去年10月10日於中國境內進行牧會工作時，以涉嫌「 非法利用訊息網路 」的罪名遭逮捕。直至今年7月3日，他於廣州突獲釋放，並立即被遣送至居住於美國的家屬處。
-
-在此之前，美國總統川普已於今年5月，在與中國國家主席 習近平的會晤中 ，直接呼籲中方釋放金明日。美國國會參眾兩院亦曾通過相關決議案，要求釋放金明日，顯示美方持續向北京施壓。
-
-金明日牧師於1968年出生於中國黑龍江省哈爾濱市郊一個北韓族家庭，畢業於北京大學地球物理系。在1989年「六四事件」後，他皈依基督教，並於2002年前往美國加州帕薩迪納的福樂神學院（Fuller Theological Seminary）進修。2007年，他榮獲教牧學博士學位，同年返回中國創立錫安教會。
-
-本月7日，德國之聲透過網路專訪身處美國的金明日牧師，深入瞭解其創建錫安教會的歷程、教會的各項事工、被捕及獄中的經歷、此次意外獲釋的經過，以及抵達美國後的生活狀態與內心感受。以下內容經由編輯潤飾，在不影響原意的情況下刊出。
-
-德國之聲： 您是在什麼時候得知自己獲釋的？請談談獲釋前後的經過及當時的心情。
-
-金明日：7月3日，我在不知道自己已經獲釋的情況下，被從廣西北海押上高鐵，前往廣州。當局清空了高鐵的一節車廂，車廂內只有我和公安人員。當時我隱約覺得自己或許有可能獲釋，但並不知道高鐵要開往哪裡，車廂內的公安人員也沒有對我說什麼。
-
-抵達廣州後，我被帶到廣州白雲機場，隨後登上一架中國南方航空公司的客機。我在機上坐下後見到一名美國領事官員，直到聽完他的說明，才知道自己已經獲釋。得知消息的一瞬間，非常突然，有些不知所措。
-
-我乘坐的是一班飛往洛杉磯的航班。後來聽說，機票是用我女兒的信用卡購買的。獲釋時，中國公安並未要求我接受任何條件，例如保守秘密、停止宗教活動，或者承諾不得再次進入中國等。
-
-我坐在經濟艙，腦中一片空白，幾乎無法正常思考。那名美國領事官員很快便睡著了，但我在整個航程中完全無法入睡。由於這個結果完全出乎意料，我既難以置信，又非常激動。一方面，想到終於能夠與八年未見的家人團聚，我感到十分喜悅；另一方面，想到仍被羈押的教會同工和信徒，心情又非常複雜。
-
-金明日：這是一次奇跡般、極不尋常的獲釋。我是中國公民，並非美國公民，但美國總統川普曾要求中國國家主席習近平釋放我，而習近平接受了這項要求，因此我才得以獲釋並被送往美國。我對川普总統以及所有為我的獲釋付出努力的美國官員深表感謝。
-
-一般而言，在中國被羈押的人若要獲准前往外國，通常必須先在審判中認罪，撰寫「悔過書」，之後再經由第三國前往希望定居的國家。然而，我並未經歷這些程序。
-
-該領事官員向我說明了國務卿魯比奧發表聲明、要求中國釋放我的情況，也介紹了44名美國國會議員為促成我獲釋所進行的活動。後來，我訪問華盛頓時，一名參議員還交給我一份曾呈交川普总統的文檔副本。
-
-我也曾前往白宮並與相關官員見面，但我沒有見到川普总統，也沒有直接收到他的祝賀訊息。不過，我的獲釋也可能是中方為習近平主席預計於9月訪問美國、營造有利對話氣氛而採取的一項措施。
-
-德國之聲：您抵達美國已經一個月。請談談獲釋後的生活和近況。重新適應美國生活是否遇到困難？
-
-金明日：7月3日抵達美國洛杉磯後，我與家人團聚。我過去曾在美國生活大約六年，家人也一直居住在美國，因此在適應日常生活方面並沒有遇到太大困難。我的家人都是美國公民。
-
-不過，我抵達美國後至今仍未能真正休息。我一直與媒體、教會人士及政界人士見面，繼續為那些在中國遭受迫害的教會領袖，以及仍在獄中的教會同工爭取獲釋。我也在思考，未來可以如何幫助中國境內的教會和信徒。
-
-德國之聲：據瞭解，您的母親目前居住在韓國。
-
-金明日：我的母親今年94歲。獲釋後，我至今仍未能前往韓國探望她，因為我尚未取得入境韓國所需的簽證。我希望能夠盡快訪韓與母親見面。
-
-德國之聲：您是如何皈依基督教的？也請介紹一下錫安教會的活動。
-
-金明日：我在一個沒有基督教背景的家庭中長大。1986年，我考入北京大學，主修地球物理學。1989年經歷天安門事件後，我原有的理想徹底崩塌，精神上也陷入了一段徬徨期。
-
-就在那段時期，我感受到教會信徒所展現的愛。尤其是在一名年長信徒的葬禮上，我看到基督徒所展現的盼望與信心，從中得到很大的力量。
-
-1989年秋天，我開始正式走進基督教的信仰世界。1990年大學畢業後，我曾在北京工作，但當時教會缺少講道人和事奉人員，因此我應教會的要求，決定投身教會工作。從1992年起，我在三自教會的神學院學習，其後一面教學，一面從事牧會工作。
-
-2002年，我前往美國富勒神學院留學，完成為期五年的教牧學博士課程。2007年，我返回中國，與大約20名信徒共同創立錫安教會。教會後來迅速發展，到2018年時，聚會人數已達約1500人，成為北京具有代表性的家庭教會之一。
-
-2018年3月，當局試圖在錫安教會的禮拜場所內安裝24台監控攝影機，遭教會拒絕。此後，當局出動約千名警察，關閉該教會的禮拜場所。儘管如此，錫安教會仍繼續在飯店會議室、辦公室等場所舉行聚會。
-
-當時，我曾與家人一起前往美國，但只有我在2018年7月返回中國。其後，我遭到限制出境，大約八年未能與家人見面。由於我是錫安教會的創辦人和主任牧師，我認為自己應該留在中國，繼續服事教會。
-
-2020年新冠疫情暴發後，我們開始舉行網上禮拜。參加人數最多時，約有3300個賬戶登入。為了幫助居住在沒有教會的城市裡的信徒，我們還在大約40座城市成立了約100個新的聚會點。
-
-在新冠疫情期間的兩至三年間，中國約有三成的教會關閉。在這樣的背景下，錫安教會的發展可說是一次令人驚訝的復興。然而，這似乎也 激怒了中國政府 。
-
-德國之聲： 請描述您被捕時的情況。調查期間，當局是否曾要求您放棄信仰？
-
-金明日：中國公安部於2024年7月2日成立了一個專門調查錫安教會的機構。在對教會進行大約一年的調查後，當局於2025年10月9日拘捕了包括王林牧師在內的主要教會成員。翌日，即10月10日，我在廣西壯族自治區北海市的住所內被捕。當時我正在與一名客人用餐，大批公安人員突然闖入並將我帶走。
-
-從2021年離開北京後，我一直前往不同城市建立教會並照顧當地信徒。自2023年起，由於糖尿病等健康問題，我留在北海，同時繼續從事牧會活動。
-
-公安在拘捕我時告知，我涉嫌「非法利用訊息網路」。其後，2026年5月25日，案件從公安機關移交檢察署時，當局開始針對教會奉獻及牧師所得的事奉津貼提出質疑，並把我的涉嫌罪名改為「非法經營」和「詐騙」。
-
-在調查過程中，當局並未要求我放棄信仰，但一直強迫我承認自己犯了罪。我反駁說，中華人民共和國憲法第三十六條承認公民享有宗教信仰自由，而基督教擁有《聖經》及兩千年的信仰傳統，是一種合法宗教。因此，實踐基督教信仰並不構成犯罪。
-
-檢察署還曾向我提出，「倘若認罪，可能把刑期從15年減至3年，」但我拒絕接受這項提議。
-
-德國之聲：調查期間，您是否能夠充分獲得律師協助？
-
-金明日：最初，我無法正常獲得律師的協助。我的第一名辯護律師張凱，是一名以代理中國人權案件聞名的律師。然而，在為我辯護後，他失去了律師事務所和執業資格。其後接手案件的律師，也因受到壓力和阻撓，無法繼續進行辯護工作。
-
-因此，我從6月3日晚間開始絕食，一直持續到6月5日下午5時。這次絕食取得了很好的效果。看守所的管教人員對我的絕食感到震驚，最終允許我與律師見面。
-
-德國之聲：九個月的羈押生活如何？您在看守所內能否繼續信仰生活？
-
-金明日：與我一同被捕的九名男性教會成員，被羈押在北海市第二看守所；另外九名女性教會成員，則被羈押在北海市第一看守所。
-
-每個監室內大約關押30人，空間非常狹窄，所有人睡覺時必須彼此緊貼。冬天寒冷，夏天炎熱。廁所和洗澡的地方也設在同一個狹小空間內，因此衞生條件惡劣，幾乎沒有任何隱私。被羈押者幾乎沒有自由活動和運動的時間，所有日常生活都受到嚴格控制。不過，當局並未刻意剝奪我的睡眠。
-
-看守所內的膳食品質非常差，而且相當單調。即使到了節日，也只能購買少量餅乾或其他零食。我患有糖尿病已超過十年，但在羈押期間未能獲得充分治療，導致健康狀況惡化。不過，管教人員對我的個人態度大致上並不惡劣。
-
-另一方面，與其他被羈押者不同，我不能透過書信與外界聯絡，起初也不獲准取得《聖經》。在牧師、律師及外媒提出這個問題後，我大約在被羈押一至兩個月後才獲准取得一本《聖經》。雖然我無法舉行正式禮拜，也沒有充分時間禱告，但我仍會默禱、閱讀《聖經》，並且每星期從周四晚上禁食至周五晚上。
-
-這些信仰實踐對我維持信仰有很大幫助。我在接受治療或出庭時，偶爾會遇到其他錫安教會成員，但彼此之間不獲准交談。
-
-德國之聲：目前是否仍有尚未獲釋的錫安教會成員？
-
-金明日：去年共有28名錫 安教會成員被捕 。其中10人首先獲得取保候審，2026年6月又有9人獲得取保候審。
-
-即使在我抵達美國後，仍有8名 教會成員被羈押 。他們目前正在北海等待審判。現在最重要的工作，就是讓更多人瞭解他們的處境，並協助他們盡快獲釋。
-
-金明日：中國教會仍在繼續發展，但信徒面對許多困難。以錫安教會為例，目前仍在繼續舉行結合網上和實體形式的禮拜及小組活動。美國也有一些從中國避難而來的錫安教會信徒及其家屬，他們同樣會在當地舉行聚會。
-
-德國之聲：中國是否真正存在宗教自由？您如何評價中國的宗教政策？
-
-金明日：向中國政府登記並接受政府管理的教會被稱為「三自教會」--自治（自己管理）、自養（自己出錢）、自傳（自己傳教），反對政府直接控制教會的信徒則成立「 家庭教會 」。我最初也是在三自教會開始信仰生活，但後來帶領了一間獨立的家庭教會。
-
-共產黨否定神的存在，而中共奉行的更是一種「戰鬥式無神論」：不僅否定神，也將有神論者視為落後，甚至是需要消滅的對象。中共若堅持其嚴格的意識形態，教會便會面臨壓迫；反之，若其推行較為靈活或寬松的政策，教會才有望得以發展。
-
-中國憲法第三十六條規定公民享有宗教信仰自由，基督教也被承認為合法宗教。然而在現實中，宗教活動能否進行以及所受到的限制程度，很大程度上取決於是否接受國家的控制。
-
-德國之聲：您現在是否正在做羈押期間想做的事情？請談談未來的活動計畫。
-
-金明日：我過去在中國的生活，與如今身處美國並接受媒體採訪的生活截然不同。未來，我將繼續向外界介紹中國教會的處境，呼籲國際社會關注受迫害的基督徒。
-
-我想再次強調，當務之急，是促成仍遭羈押的8名錫安教會成員獲釋，他們是王林、王聰、尹會彬、高穎佳、劉楨彬、琳書鋮、吳秋雨及汪中。
-
-德國之聲致力於為您提供調查中立的新聞報導，以及進行多個角度的評論分析。文中評論及分析僅代表作者或專家個人立場。
