@@ -24,8 +24,6 @@
 
 標籤：广治省、数字平台、溪山百年咖啡遗产、溪山咖啡、'广治省、溪山咖啡'
 
-
----
 ### 历时6个月在黎氏莲公园归集1313具烈士遗骸
 
 *2026-12-23 22:24｜更新：2026-12-23 22:48｜Nhan Dan Online*
@@ -44,8 +42,6 @@
 
 標籤：黎氏莲公园、烈士遗骸、英雄烈士、'黎氏莲公园、英雄烈士'
 
-
----
 ### 在经济增长新周期中发挥企业力量
 
 *2026-12-23 22:21｜Nhan Dan Online*
@@ -68,8 +64,6 @@ FinSuccess投资股份公司总经理阮成忠认为，越南正迈向高增长�
 
 標籤：经济增长、企业、投资、'经济增长、投资'
 
-
----
 ### 日本支持越南成功举办2027越南APEC年
 
 *2026-12-23 22:12｜更新：2026-12-23 22:48｜Nhan Dan Online*
@@ -94,8 +88,6 @@ FinSuccess投资股份公司总经理阮成忠认为，越南正迈向高增长�
 
 標籤：日本、2027 APEC、科技、国防安全、政治、'日本、政治'
 
-
----
 ### 以文化交流活动培育越泰友谊
 
 *2026-12-23 22:08｜Nhan Dan Online*
@@ -108,7 +100,7 @@ FinSuccess投资股份公司总经理阮成忠认为，越南正迈向高增长�
 
 此次时装秀的亮点是一个包含21款设计作品的联合系列，两国设计师在创作中互换使用对方国家的面料。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyW67wEbRUW_mZzHW0EN6PTO8XG8fCSmVKghKMP9LMzuzQ/ngophuongly2.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>ngophuongly2.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyW67wEbRUW_mZzHW0EN6PTO8XG8fCSmVKghKMP9LMzuzQ/ngophuongly2.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 越共中央总书记、国家主席苏林夫人吴芳璃和泰国总理阿努廷·参威拉军夫人塔纳农·参威拉军在泰国出席“越南河粉——遗产之旅”美食节。
 
@@ -118,8 +110,6 @@ FinSuccess投资股份公司总经理阮成忠认为，越南正迈向高增长�
 
 標籤：越南、泰国、文化、美食街、'越南、美食街'
 
-
----
 ### 越共中央总书记、国家主席苏林主持召开越共中央完善法律制度指导委员会第二次会议【组图】
 
 *2026-12-23 19:00｜更新：2026-12-24 06:44｜Nhan Dan Online*
@@ -132,8 +122,6 @@ FinSuccess投资股份公司总经理阮成忠认为，越南正迈向高增长�
 
 標籤：越共中央总书记、国家主席、苏林、完善法律制度、'越共中央总书记、完善法律制度'
 
-
----
 ### 越南政府常务副总理范嘉足：以实质成效作为商务活动的衡量标准
 
 *2026-12-23 21:52｜更新：2026-12-23 22:25｜Nhan Dan Online*
@@ -170,8 +158,6 @@ FinSuccess投资股份公司总经理阮成忠认为，越南正迈向高增长�
 
 標籤：常务副总理、范嘉足、商务活动、'常务副总理、商务活动'
 
-
----
 ### 越共中央宣教部部长郑文决会见中国广东省委宣传部部长胡劲军
 
 *2026-12-23 21:40｜更新：2026-12-23 22:24｜Nhan Dan Online*
@@ -194,8 +180,6 @@ FinSuccess投资股份公司总经理阮成忠认为，越南正迈向高增长�
 
 標籤：中央宣教部部长、郑文决、中国广东省委、胡劲军、'中央宣教部部长、胡劲军'
 
-
----
 ### 越共中央总书记、国家主席苏林主持召开越共中央完善法律制度指导委员会第二次会议
 
 *2026-12-23 20:15｜更新：2026-12-23 22:11｜Nhan Dan Online*
@@ -210,7 +194,7 @@ FinSuccess投资股份公司总经理阮成忠认为，越南正迈向高增长�
 
 关于法律规范性文件体系全面梳理结果及总体处理方案，指导委员会要求抓紧落实梳理结果，强化主要负责人责任；大力创新思维，坚决摒弃“管不了就禁”的思维。梳理结果必须进行标准化。对相互矛盾、重叠、存在不足及不符合实际情况的规定的处理工作必须在2027年内基本完成。推动从被动接收反映向主动早发现、及时疏通法律堵点转变；加强数字技术应用并严格执行《法律规范性文件颁布法》。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfFxsivtmeVl2vUNb1Zv3wS_Nd_AnrNUQ0-356t9l05fmVVdoioNL55h0oYjmmUuHjyQbvGcm2qnu1jJntEE_ye0/2aoborlvcwwjfj0iz2ymzay7os8hmjztzvjkasq0.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>2aoborlvcwwjfj0iz2ymzay7os8hmjztzvjkasq0.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfFxsivtmeVl2vUNb1Zv3wS_Nd_AnrNUQ0-356t9l05fmVVdoioNL55h0oYjmmUuHjyQbvGcm2qnu1jJntEE_ye0/2aoborlvcwwjfj0iz2ymzay7os8hmjztzvjkasq0.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 关于《新时代越南法律体系完善战略》方案草案，指导委员会一致同意草案中的指导观点、目标以及各项任务和解决方案。该战略必须明确体现新发展阶段法律体系革新的愿景，全面涵盖政策和法律的全生命周期；从政策制定阶段起就将立法与执法紧密结合起来。
 
@@ -224,26 +208,15 @@ FinSuccess投资股份公司总经理阮成忠认为，越南正迈向高增长�
 
 標籤：法律完善指委会、苏林总书记、管不了就禁、2027清堵点、三级政府、审判监督、行政判决执行、'法律完善指委会、行政判决执行'
 
-
----
 ### 越南政府总理黎明兴将赴中国出席湄公河—澜沧江合作第五次领导人会议
 
 *2026-12-23 21:14｜更新：2026-12-23 22:10｜Nhan Dan Online*
 
 应中华人民共和国国务院总理李强的邀请，越南社会主义共和国政府总理黎明兴将于2026年12月27日至28日率领越南高级代表团赴中国出席湄公河—澜沧江合作第五次领导人会议。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUI3VYEdKk0FZfApprVLni_jJ_qCQ0WvAxDacU64z4HPug/dsc-982.jpg.webp?w=1200&ssl=1&quality=75"></div>
-
-2026年12月20日星期日 11:17
-
-中国人民政治协商会议全国委员会主席王沪宁对越南进行工作访问
-
-中共中央政治局常委、中国人民政治协商会议全国委员会主席王沪宁率领中国共产党代表团于2026年12月20日至22日对越南进行工作访问。
 
 標籤：越南政府总理黎明兴、中华人民共和国国务院总理李强、湄公河—澜沧江合作、'越南政府总理黎明兴、湄公河—澜沧江合作'
 
-
----
 ### 促进投资，拓展新的发展空间，推动边境地区物流业发展
 
 *2026-12-17 19:06｜更新：2026-12-23 22:10｜Nhan Dan Online*
@@ -252,35 +225,35 @@ FinSuccess投资股份公司总经理阮成忠认为，越南正迈向高增长�
 
 本次论坛以“促进投资，拓展新的发展空间，推动边境地区物流业发展”为主题。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyVUL8GrPA_w3XuQj1NA8cJY/ls2.jpg.avif"></div><p align="center"><em>ls2.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyVUL8GrPA_w3XuQj1NA8cJY/ls2.jpg.avif"></div>
 
 越共中央书记处书记、政府副总理范氏清茶与谅山省人民委员会领导交谈。（国达 摄）
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyUn2uxxTPwN0DfJLqeyo8zi/ls3.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>ls3.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyUn2uxxTPwN0DfJLqeyo8zi/ls3.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 中央各部门领导出席论坛。（国达 摄）
 
 谅山省委副书记、省人民委员会主席阮景全在论坛开幕致辞中强调，谅山省承办今天这一意义重大的活动是一个巨大荣誉，同时也体现了中央和企业界对该省发展潜力、优势及发展愿景的关心与信任。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyV0jus7gQMfKJ8E1MQuzEt9/ls4.jpg.avif"></div><p align="center"><em>ls4.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyV0jus7gQMfKJ8E1MQuzEt9/ls4.jpg.avif"></div>
 
 谅山省委副书记、省人民委员会主席阮景全致开幕辞。（国达 摄）
 
 谅山省的发展渴望不止于成为货物中转地或过境通道，而是着力建设现代化的口岸经济、贸易和物流中心，重点发展三个相互衔接的空间：口岸经济与物流空间，工业园区、工业集群内的加工制造业空间，以及城市、服务业和绿色能源发展空间。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyVy_pp3SILyXCsff608RV0J/ls5.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>ls5.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyVy_pp3SILyXCsff608RV0J/ls5.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 中央各集团、企业代表出席论坛。（国达 摄）
 
 越共中央委员、中央政策与战略部副部长阮黄江在论坛上发表讲话时表示，越共中央政治局关于新阶段区域发展和国家发展空间布局的第27号决议要求，朝着多层次、多极化、区域互联的方向重新布局发展空间，有效开发行政单位调整后的新空间。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyUmYQf21BiodBqW7biNcigk/ls6.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>ls6.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyUmYQf21BiodBqW7biNcigk/ls6.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 越共中央委员、中央政策与战略部副部长阮黄江在论坛上发表讲话。（国达 摄）
 
 与此同时，关于建设海洋强国的第20号决议提出，到2030年将全国物流成本降至占国内生产总值（GDP）的12%以下。《2025—2035年越南物流服务发展战略和展望至2050年》明确将谅山—河内经济走廊及北部边境各经济走廊列为重点发展区域。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXL59Cy-49bY3iyHacj-cy4/ls7.jpg.avif"></div><p align="center"><em>ls7.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXL59Cy-49bY3iyHacj-cy4/ls7.jpg.avif"></div>
 
 谅山省委常委会各位委员。（国达 摄）
 
@@ -288,37 +261,37 @@ FinSuccess投资股份公司总经理阮成忠认为，越南正迈向高增长�
 
 越南工商联合会副主席黄光防重申，VCCI愿与谅山省及边境地区各地方携手合作，共同制定政策、改善营商环境，同时汇总本届论坛提出的建议，并向政府及各部委反映。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyU5cfNYtK-ndN3mgslB1sJ8/ls8.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>ls8.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyU5cfNYtK-ndN3mgslB1sJ8/ls8.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 越南工商联合会副主席黄光防在论坛上发言。（国达 摄）
 
 第八次边境地区物流论坛重点围绕两个主题展开讨论：完善供应链以吸引投资促进区域经济发展，以及发展战略物流基础设施以服务进出口贸易。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWk7uMzLCJMdFE2ChJV_dEK/ls9.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>ls9.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWk7uMzLCJMdFE2ChJV_dEK/ls9.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 论坛讨论环节。（国达 摄）
 
 GFS集团总经理阮红幸在论坛上交流时表示，集团关注在谅山省投资公路和铁路交通基础设施、社会住房、农产品和药材深加工以及发展医疗基础设施的机会。该企业代表认为，谅山省需充分利用商贸往来优势并推动其转化，吸引更多生产、加工、分销和服务活动，从而增强投资吸引力，在当地创造更多就业机会和经济价值。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWPibRsjYcwpFCH3RAqQJC-/ls10.jpg.avif"></div><p align="center"><em>ls10.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWPibRsjYcwpFCH3RAqQJC-/ls10.jpg.avif"></div>
 
 谅山省向各集团、投资者颁发投资主张批准决定和投资登记证书。（国达 摄）
 
 论坛上，谅山省向国内外集团、投资者颁发投资主张批准决定和投资登记证书，并签署合作协议和投资备忘录，共涉及33个项目，注册资本总额达63.045万亿越南盾。 越共中央书记处书记、政府副总理范氏清茶在论坛上发表指导性讲话时强调，在2026年经济社会发展图景中，谅山省作为中国—越南—东盟贸易轴线上的战略枢纽的地位日益凸显。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWzPcKvVQ7mSY8uojwIDi18/ls12.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>ls12.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyWzPcKvVQ7mSY8uojwIDi18/ls12.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 越共中央书记处书记、政府副总理范氏清茶发表指导性讲话。（国达 摄）
 
 她指出，必须从单纯利用口岸优势和发展物流服务的思维大力转向建设国家物流能力，并与《2025—2035年越南物流服务发展战略和展望至2050年》、越共中央总书记、国家主席苏林的指导精神，以及关于建设海洋强国的第20号决议等重大方向相结合，形成跨区域联动的共振效应。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXeXw7464kQRVTX39utH1pR/ls13.jpg.avif"></div><p align="center"><em>ls13.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXeXw7464kQRVTX39utH1pR/ls13.jpg.avif"></div>
 
 政府副总理范氏清茶在论坛上发表指导性讲话。（国达 摄）
 
 她要求，谅山省需集中同步落实六大重点任务：完善经济空间，在六条向心经济走廊和横向经济走廊上加强区域内、跨区域和跨境互联互通；推动战略基础设施和多式联运物流实现突破，与友谊—芝陵、同登—茶岭高速公路以及两条标准轨铁路走廊相衔接，并调动民间资本和外国投资。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyX5k3fKbO4410aI9zVZH0aL/ls14.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>ls14.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyX5k3fKbO4410aI9zVZH0aL/ls14.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 越共中央委员、谅山省委书记黄国庆致答辞。（国达 摄）
 
@@ -330,8 +303,6 @@ GFS集团总经理阮红幸在论坛上交流时表示，集团关注在谅山�
 
 標籤：谅山省、促进投资、边境地区、物流业、'谅山省、物流业'
 
-
----
 ### 越老边界合作：深化务实合作 维护边境稳定
 
 *2026-12-23 20:06｜更新：2026-12-23 22:09｜Nhan Dan Online*
@@ -354,8 +325,6 @@ GFS集团总经理阮红幸在论坛上交流时表示，集团关注在谅山�
 
 標籤：越老边境代表团第35次年度会议、越老、边境地区、边界线、老挝、融入国际、'越老边境代表团第35次年度会议、融入国际'
 
-
----
 ### 银行活动成果新闻发布：信贷增长超过15%
 
 *2026-12-23 18:48｜更新：2026-12-23 19:11｜Nhan Dan Online*
@@ -380,8 +349,6 @@ GFS集团总经理阮红幸在论坛上交流时表示，集团关注在谅山�
 
 標籤：银行活动、信贷、实体经济、信贷余额、越南国家银行、'银行活动、越南国家银行'
 
-
----
 ### 吴芳璃夫人访问泰国 促进文化交流、增进越泰友谊
 
 *2026-12-23 18:33｜更新：2026-12-23 19:10｜Nhan Dan Online*
@@ -432,8 +399,6 @@ GFS集团总经理阮红幸在论坛上交流时表示，集团关注在谅山�
 
 標籤：吴芳璃夫人、访问泰国、文化交流、越泰友谊、“越南河粉、美食节、建交、越南文化日、奥黛、文化外交
 
-
----
 ### 越南政府副总理胡国勇圣诞节期间在顺化市开展节前走访慰问活动
 
 *2026-12-23 17:49｜更新：2026-12-23 19:09｜Nhan Dan Online*
@@ -454,8 +419,6 @@ GFS集团总经理阮红幸在论坛上交流时表示，集团关注在谅山�
 
 標籤：政府副总理、圣诞节、顺化市、走访慰问、'政府副总理、走访慰问'
 
-
----
 ### 第十二届越南新闻工作者协会执行委员会亮相【组图】
 
 *2026-12-23 19:01｜Nhan Dan Online*
@@ -464,62 +427,60 @@ GFS集团总经理阮红幸在论坛上交流时表示，集团关注在谅山�
 
 越共中央政治局委员、中央书记处书记、中央宣教部部长郑文决出席大会并发表指导性讲话。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG_0J3US_1HgUYDX8C5D6juPpCk1RNfCdzf9gd5gFU7d6Q/261223hnb02.png.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>261223hnb02.png</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG_0J3US_1HgUYDX8C5D6juPpCk1RNfCdzf9gd5gFU7d6Q/261223hnb02.png.avif?w=1200&ssl=1&quality=75"></div>
 
 越南新闻工作者协会第十二次全国代表大会现场。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG-YMfHBf7vNWcap0EzKakJTpCk1RNfCdzf9gd5gFU7d6Q/261223hnb03.png.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>261223hnb03.png</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG-YMfHBf7vNWcap0EzKakJTpCk1RNfCdzf9gd5gFU7d6Q/261223hnb03.png.avif?w=1200&ssl=1&quality=75"></div>
 
 党、国家领导人和与会代表出席大会。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG_T06vvvb9DdFYIs_MUnRnFpCk1RNfCdzf9gd5gFU7d6Q/261223hnb04.png.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>261223hnb04.png</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG_T06vvvb9DdFYIs_MUnRnFpCk1RNfCdzf9gd5gFU7d6Q/261223hnb04.png.avif?w=1200&ssl=1&quality=75"></div>
 
 各位老新闻工作者出席大会。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG8Lg_nlufg2SL1SyNn3bMpYpCk1RNfCdzf9gd5gFU7d6Q/261223hnb05.png.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>261223hnb05.png</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG8Lg_nlufg2SL1SyNn3bMpYpCk1RNfCdzf9gd5gFU7d6Q/261223hnb05.png.avif?w=1200&ssl=1&quality=75"></div>
 
 与会代表面向国旗庄严敬礼。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG-tKDLdTC7-jnXUCI4cs_zQpCk1RNfCdzf9gd5gFU7d6Q/261223hnb06.png.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>261223hnb06.png</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG-tKDLdTC7-jnXUCI4cs_zQpCk1RNfCdzf9gd5gFU7d6Q/261223hnb06.png.avif?w=1200&ssl=1&quality=75"></div>
 
 越共中央委员、《人民报》社总编辑、中央宣教部副部长、越南新闻工作者协会主席黎国明致开幕辞。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG8yhr7e66XZdmDhzHUW00x3pCk1RNfCdzf9gd5gFU7d6Q/261223hnb07.png.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>261223hnb07.png</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG8yhr7e66XZdmDhzHUW00x3pCk1RNfCdzf9gd5gFU7d6Q/261223hnb07.png.avif?w=1200&ssl=1&quality=75"></div>
 
 越南新闻工作者协会常务副主席阮德利在会上作报告。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG9VVs0j5E_B5gwubNLHOEHwpCk1RNfCdzf9gd5gFU7d6Q/261223hnb08.png.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>261223hnb08.png</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG9VVs0j5E_B5gwubNLHOEHwpCk1RNfCdzf9gd5gFU7d6Q/261223hnb08.png.avif?w=1200&ssl=1&quality=75"></div>
 
 各位代表出席大会。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG8yGU3UpPKR3I2eFVu82ba3pCk1RNfCdzf9gd5gFU7d6Q/261223hnb09.png.avif"></div><p align="center"><em>261223hnb09.png</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG8yGU3UpPKR3I2eFVu82ba3pCk1RNfCdzf9gd5gFU7d6Q/261223hnb09.png.avif"></div>
 
 越共中央政治局委员、中央书记处书记、中央宣教部部长郑文决在会上发表指导性讲话。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG8gctx30ODnwcpg3F_d-SxQpCk1RNfCdzf9gd5gFU7d6Q/261223hnb10.png.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>261223hnb10.png</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG8gctx30ODnwcpg3F_d-SxQpCk1RNfCdzf9gd5gFU7d6Q/261223hnb10.png.avif?w=1200&ssl=1&quality=75"></div>
 
 越共中央政治局委员、中央书记处书记、中央宣教部部长郑文决向第十二届越南新闻工作者协会执行委员会赠送鲜花。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG8HqpNiVkyJheyO6E8xUeI-pCk1RNfCdzf9gd5gFU7d6Q/261223hnb11.png.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>261223hnb11.png</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG8HqpNiVkyJheyO6E8xUeI-pCk1RNfCdzf9gd5gFU7d6Q/261223hnb11.png.avif?w=1200&ssl=1&quality=75"></div>
 
 越共中央委员、《人民报》社总编辑、中央宣教部副部长、越南新闻工作者协会主席黎国明向不再参加选举的第十一届越南新闻工作者协会委员赠送鲜花。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG_ypWry_19Ck6zfp_9JjCBqpCk1RNfCdzf9gd5gFU7d6Q/261223hnb12.png.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>261223hnb12.png</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG_ypWry_19Ck6zfp_9JjCBqpCk1RNfCdzf9gd5gFU7d6Q/261223hnb12.png.avif?w=1200&ssl=1&quality=75"></div>
 
 大会表决通过大会决议。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG-KWOPEllOT_xycrXLqHp1JpCk1RNfCdzf9gd5gFU7d6Q/261223hnb13.png.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>261223hnb13.png</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG-KWOPEllOT_xycrXLqHp1JpCk1RNfCdzf9gd5gFU7d6Q/261223hnb13.png.avif?w=1200&ssl=1&quality=75"></div>
 
 新一届越南新闻工作者协会主席黎国明同与会代表合影。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG8rz5V7Ik9H6UB6_ieKNmKZpCk1RNfCdzf9gd5gFU7d6Q/261223hnb14.png.avif"></div><p align="center"><em>261223hnb14.png</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG8rz5V7Ik9H6UB6_ieKNmKZpCk1RNfCdzf9gd5gFU7d6Q/261223hnb14.png.avif"></div>
 
 新一届越南新闻工作者协会主席黎国明同与会代表合影。
 
 標籤：越南新闻工作者协会、全国代表大会、'越南新闻工作者协会、全国代表大会'
 
-
----
 ### 越南与日本第十二次国防政策对话在胡志明市举行
 
 *2026-12-23 19:59｜更新：2026-12-23 22:09｜Nhan Dan Online*
@@ -542,8 +503,6 @@ GFS集团总经理阮红幸在论坛上交流时表示，集团关注在谅山�
 
 標籤：越南与日本第十二次国防政策对话、胡志明市、防务合作、国防政策、越日、日本、融入国际、国防安全、'越南与日本第十二次国防政策对话、国防安全'
 
-
----
 ### 2026年胡志明市国际音乐节启幕 预计吸引逾20万人次
 
 *2026-12-23 18:27｜更新：2026-12-23 19:10｜Nhan Dan Online*
@@ -568,8 +527,6 @@ GFS集团总经理阮红幸在论坛上交流时表示，集团关注在谅山�
 
 標籤：胡志明市、国际音乐节、第六届胡志明市国际音乐节、HOZO、世界音乐之城、'胡志明市、世界音乐之城'
 
-
----
 ### 2027年U17女足亚洲杯决赛圈：越南与日本、澳大利亚和印度尼西亚同组
 
 *2026-12-23 18:01｜更新：2026-12-23 19:10｜Nhan Dan Online*
@@ -588,8 +545,6 @@ GFS集团总经理阮红幸在论坛上交流时表示，集团关注在谅山�
 
 標籤：越南足协、'越南足协'
 
-
----
 ### 越南政府总理黎明兴会见中国全国政协主席王沪宁【组图】
 
 *2026-12-21 11:23｜更新：2026-12-21 11:58｜Nhan Dan Online*
@@ -598,26 +553,16 @@ GFS集团总经理阮红幸在论坛上交流时表示，集团关注在谅山�
 
 <div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/4yZlAlrMy2Gm6Qo2izIyx9kREVdR9JUWXkcP5chg7czyQCf_TSWn4CQ4lo2lCz5F/01-5584.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>越共中央总书记、国家主席苏林主持召开越共中央完善法律制度指导委员会第二次会议。</em></p>
 
-越共中央总书记、国家主席苏林主持召开越共中央完善法律制度指导委员会第二次会议【组图】
-
 標籤：越南、中国、越中友谊、越南政府总理、黎明兴、中国全国政协主席、王沪宁、'越南、王沪宁'
 
-
----
 ### 越共中央总书记、国家主席苏林会见中国全国政协主席王沪宁【组图】
 
 *2026-12-21 19:56｜更新：2026-12-21 20:32｜Nhan Dan Online*
 
 12月21日下午，越共中央总书记、国家主席苏林在党中央总部会见了率领中国共产党代表团对越南进行工作访问的中共中央政治局常委、中国人民政治协商会议全国委员会主席王沪宁。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FOgLxTpbmDf3udri1H4m_KusuzfmdVZRfdo72FCpJI0VApAZYnIjqhU5x7kUxKAuS%2F1-6844.jpg.avif&q=75"></div>
-
-越共中央政治局委员、中央书记处常务书记陈锦秀出席胡志明国家政治学院2027年工作任务部署会议【组图】
-
 標籤：越南、中国、越中关系、越共中央总书记、越南国家主席、苏林、中国全国政协主席、王沪宁、'越南、王沪宁'
 
-
----
 ### 题为“山水同鸣”的越中友好音乐会在河内举行
 
 *2026-12-22 06:06｜Nhan Dan Online*
@@ -626,29 +571,29 @@ GFS集团总经理阮红幸在论坛上交流时表示，集团关注在谅山�
 
 越共中央政治局委员、中央书记处书记、越南祖国阵线中央委员会主席裴氏明怀，越共中央政治局委员、国会常务副主席杜文战，越共中央政治局委员、公安部部长梁三光大将，越共中央政治局委员、外交部部长黎怀忠，越共中央政治局委员、河内市委书记陈德胜，中共中央政治局常委、中国全国政协主席王沪宁，中国全国政协党组成员、副主席兼秘书长王东峰，中国驻越南大使何炜观看本次音乐会。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zP07_ZT3SHnFE1wj4l5T_m8rPAXd6CzYOo636Dkp8lwT/261221a00.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>261221a00.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zP07_ZT3SHnFE1wj4l5T_m8rPAXd6CzYOo636Dkp8lwT/261221a00.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 越中两国领导人观看音乐会。（图片来源：越通社）
 
 本次音乐会以越中两国风土人情、历史传统和文化特色为灵感，在融合西方古典音乐精髓与东方传统艺术价值的基础上打造而成。本次音乐会通过多种演出形式介绍器乐、声乐和合唱作品，两国许多著名艺术家分别以民族乐器、小提琴、钢琴独奏或管弦合奏。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zP07_ZT3SHnFE1wj4l5T_m8ilfl_C5GiIEpiWzdSzwp_/003a.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>003a.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zP07_ZT3SHnFE1wj4l5T_m8ilfl_C5GiIEpiWzdSzwp_/003a.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 《升龙之流》节目演奏。（耀玉 摄）
 
 来自越南剑湖剧院、越南国家音乐学院、中国国家大剧院的艺术家共同演出。《升龙之流》、《故乡的情怀》、《河内人》、《百年荣光》、《你来我往有情缘》、《我的祖国》、《我和我的祖国》、《越南—中国》等作品已刻画了两国山清水秀、对祖国的热爱以及两个民族的独特文化价值。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zP07_ZT3SHnFE1wj4l5T_m8-CjUMkA7PRzY9QuQNVCDq/261221a03.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>261221a03.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zP07_ZT3SHnFE1wj4l5T_m8-CjUMkA7PRzY9QuQNVCDq/261221a03.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 月琴协奏曲《故乡的情怀》。（耀玉 摄）
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zP07_ZT3SHnFE1wj4l5T_m9_wKggS7JVKWgAdRq1m80Q/261221a04.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>261221a04.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zP07_ZT3SHnFE1wj4l5T_m9_wKggS7JVKWgAdRq1m80Q/261221a04.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 二胡协奏曲《红梅随想曲》。（耀玉 摄）
 
 传统乐器与交响乐团的结合已营造出艺术交融的空间，两国各自音乐特色通过富有表现力的表演语言得以展现。艺术家独奏、交响乐团演奏和两国艺术家合唱之间的配合演出，是本次音乐会在规模和专业水平方面的亮点，体现了越南和中国艺术团之间的对接。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zP07_ZT3SHnFE1wj4l5T_m_IkuDOkeLk_tYizDcVSatz/261221a05.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>261221a05.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zP07_ZT3SHnFE1wj4l5T_m_IkuDOkeLk_tYizDcVSatz/261221a05.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 越南艺术家范庆玉演唱《河内人》歌曲。（耀玉 摄）
 
@@ -656,60 +601,56 @@ GFS集团总经理阮红幸在论坛上交流时表示，集团关注在谅山�
 
 標籤：越中友谊、越中关系、友好音乐会、'越中友谊、友好音乐会'
 
-
----
 ### 越南国会主席陈青敏会见中国全国政协主席王沪宁【组图】
 
 *2026-12-21 12:50｜更新：2026-12-21 14:19｜Nhan Dan Online*
 
 12月21日上午，越南国会主席陈青敏在国会大厦会见了正在对越南进行工作访问的中国全国政协主席王沪宁。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW5YvU_p219Lwnxpp-choIMZmCXdWLTv6dVAwMfUh2mkr%2F2-1172.jpg.avif&q=75"></div><p align="center"><em>2-1172.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW5YvU_p219Lwnxpp-choIMZmCXdWLTv6dVAwMfUh2mkr%2F2-1172.jpg.avif&q=75"></div>
 
 越南国会主席陈青敏会见中国全国政协主席王沪宁。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWxoVaoRzwQE7fbrbZWpETrwBNcldPOSVtaQq_cPhW3Km%2F3-3373.jpg.avif&q=75"></div><p align="center"><em>3-3373.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWxoVaoRzwQE7fbrbZWpETrwBNcldPOSVtaQq_cPhW3Km%2F3-3373.jpg.avif&q=75"></div>
 
 越南国会主席陈青敏向中国全国政协主席王沪宁介绍越南代表团成员。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW7WmY_zf9SA3tRiOHadtal3g_baYoeSDkythq3irp1VO%2F4-1001.jpg.avif&q=75"></div><p align="center"><em>4-1001.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW7WmY_zf9SA3tRiOHadtal3g_baYoeSDkythq3irp1VO%2F4-1001.jpg.avif&q=75"></div>
 
 越南国会主席陈青敏和中国全国政协主席王沪宁合影留念。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW6epgKYLY5GlRskrxXHM64eoC9K3X6gOwNBne1GIclQ1%2F5-5766.jpg.avif&q=75"></div><p align="center"><em>5-5766.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW6epgKYLY5GlRskrxXHM64eoC9K3X6gOwNBne1GIclQ1%2F5-5766.jpg.avif&q=75"></div>
 
 越南国会主席陈青敏与中国全国政协主席王沪宁参观两国关系图片展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWwmieqIRId_WP5DKHEuueahvNY-OySz1syYQ9rOA_dpz%2F6-2639.jpg.avif&q=75"></div><p align="center"><em>6-2639.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOWwmieqIRId_WP5DKHEuueahvNY-OySz1syYQ9rOA_dpz%2F6-2639.jpg.avif&q=75"></div>
 
 越南国会主席陈青敏和中国全国政协主席王沪宁合影留念。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW2TUtnfTAFNNph77oAQoEcb5oYUta4lG0rw-RqjFqsvv%2F7-1731.jpg.avif&q=75"></div><p align="center"><em>7-1731.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW2TUtnfTAFNNph77oAQoEcb5oYUta4lG0rw-RqjFqsvv%2F7-1731.jpg.avif&q=75"></div>
 
 越南国会主席陈青敏在会见中发表讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW2CIG8ooPlxQgHS94ag7HVrQ7zs6SLS-SG67VheaKkbx%2F8-1350.jpg.avif&q=75"></div><p align="center"><em>8-1350.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW2CIG8ooPlxQgHS94ag7HVrQ7zs6SLS-SG67VheaKkbx%2F8-1350.jpg.avif&q=75"></div>
 
 中国全国政协主席王沪宁在会见中发表讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW9bLRIU4cVBp9X53J-UiJDl03Uonhw6YP3ho-ANT8cpc%2F9-5475.jpg.avif&q=75"></div><p align="center"><em>9-5475.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW9bLRIU4cVBp9X53J-UiJDl03Uonhw6YP3ho-ANT8cpc%2F9-5475.jpg.avif&q=75"></div>
 
 出席会见的越南代表。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW7dauJFKzNNFTfgquBCxX8MFLPfimjrr-xy8RdbWnM7D%2F10-8237.jpg.avif&q=75"></div><p align="center"><em>10-8237.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW7dauJFKzNNFTfgquBCxX8MFLPfimjrr-xy8RdbWnM7D%2F10-8237.jpg.avif&q=75"></div>
 
 出席会见的越南代表。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW7dauJFKzNNFTfgquBCxX8MPJla36Bj8VsvGHp2jipWr%2F11-2303.jpg.avif&q=75"></div><p align="center"><em>11-2303.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW7dauJFKzNNFTfgquBCxX8MPJla36Bj8VsvGHp2jipWr%2F11-2303.jpg.avif&q=75"></div>
 
 出席会见的中国代表。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW7dauJFKzNNFTfgquBCxX8M5UC0BrejDpfJm4_nOuv3q%2F12-9792.jpg.avif&q=75"></div><p align="center"><em>12-9792.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FYuNGaVIm8U_xlQMeyrmOW7dauJFKzNNFTfgquBCxX8M5UC0BrejDpfJm4_nOuv3q%2F12-9792.jpg.avif&q=75"></div>
 
 標籤：越南、中国、越中友谊、越南国会主席、陈青敏、中国全国政协主席、王沪宁、'越南、王沪宁'
 
-
----
 ### 越共中央总书记、国家主席苏林会见中国全国政协主席王沪宁
 
 *2026-12-21 20:14｜更新：2026-12-21 20:30｜Nhan Dan Online*
@@ -736,8 +677,6 @@ GFS集团总经理阮红幸在论坛上交流时表示，集团关注在谅山�
 
 標籤：越南、中国、越中友谊、越共中央总书记、越南国家主席、苏林、中国全国政协主席、王沪宁、'越南、王沪宁'
 
-
----
 ### 国际合作：为越南8·19医院开展放射性药物癌症治疗铺平道路
 
 *2026-12-23 15:59｜更新：2026-12-23 19:09｜Nhan Dan Online*
@@ -758,8 +697,6 @@ GFS集团总经理阮红幸在论坛上交流时表示，集团关注在谅山�
 
 標籤：国际合作、8·19医院、放射性药物、癌症治疗、鲁汶大学医院、比利时、比利时核能研究中心、'国际合作、比利时核能研究中心'
 
-
----
 ### 年轻一代越南侨胞促进越捷文化交流交融
 
 *2026-12-23 19:02｜Nhan Dan Online*
@@ -808,8 +745,6 @@ Olymp School于2014年在捷克成立，主要以捷克语、越南语和英语�
 
 標籤：侨胞、连心圣诞、捷克、民族文化、'侨胞、民族文化'
 
-
----
 ### 500个昼夜行动：DPAA承诺加大对越搜寻烈士遗骸支持力度
 
 *2026-12-23 15:56｜更新：2026-12-23 18:59｜Nhan Dan Online*
@@ -828,8 +763,6 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 標籤：500个昼夜行动、DPAA、烈士遗骸、'500个昼夜行动、烈士遗骸'
 
-
----
 ### 河内圣诞色彩绚丽，传递欢乐与团聚
 
 *2026-12-23 14:21｜更新：2026-12-23 15:48｜Nhan Dan Online*
@@ -856,8 +789,6 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 標籤：河内圣诞、圣诞、色彩绚丽、圣诞节、'河内圣诞、'
 
-
----
 ### 气田上的能源短缺
 
 *2026-12-23 11:18｜更新：2026-12-23 13:11｜Nhan Dan Online*
@@ -882,8 +813,6 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 標籤：伊朗、能源危机、德黑兰、'伊朗、德黑兰'
 
-
----
 ### 越南—匈牙利推动安全与公民保护合作
 
 *2026-12-23 11:09｜更新：2026-12-23 13:11｜Nhan Dan Online*
@@ -908,8 +837,6 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 標籤：匈牙利、越南驻匈牙利大使、越南驻匈牙利大使裴黎泰、匈牙利内政部长外交顾问、打击人口贩运、非法移民、在匈越南公民、'匈牙利、在匈越南公民'
 
-
----
 ### 胡志明市：发展物流业 充分发挥新经济空间效能
 
 *2026-12-23 11:29｜更新：2026-12-23 13:10｜Nhan Dan Online*
@@ -954,8 +881,6 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 標籤：胡志明市、物流业、经济空间、海港、'胡志明市、海港'
 
-
----
 ### Vinafis Expo 2027预计吸引250多家参展商
 
 *2026-12-23 10:59｜更新：2026-12-23 13:10｜Nhan Dan Online*
@@ -986,8 +911,6 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 標籤：第二届越南国际水产科技展、Vinafis Expo 2027、水产种苗、水产营养与病害防治、养殖技术与工艺、捕捞机械、'第二届越南国际水产科技展、捕捞机械'
 
-
----
 ### 黎明兴总理：提升政府治理能力 推动实现两位数增长
 
 *2026-12-23 15:37｜更新：2026-12-23 18:59｜Nhan Dan Online*
@@ -1016,8 +939,6 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 標籤：黎明兴总理、治理能力、两位数增长、政府、政府总理、'黎明兴总理、政府总理'
 
-
----
 ### 越南政府总理黎明兴：建设廉洁、有担当、专业的监察队伍
 
 *2026-12-23 08:13｜Nhan Dan Online*
@@ -1044,8 +965,6 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 標籤：政府总理黎明兴、'政府总理黎明兴'
 
-
----
 ### 解除IUU'黄牌'警告：海防市实现全部渔船数据标准化
 
 *2026-11-03 11:25｜更新：2026-11-04 04:15｜Nhan Dan Online*
@@ -1070,8 +989,6 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 標籤：解除IUU“黄牌”警告、IUU、海防市渔业、渔船数据标准化、渔船、'解除IUU“黄牌”警告、'
 
-
----
 ### 解除IUU“黄牌”警告: 广义省要求限期完成eCDT应用程序安装
 
 *2026-10-28 10:14｜更新：2026-10-28 11:34｜Nhan Dan Online*
@@ -1094,8 +1011,6 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 標籤：广义省、IUU、黄牌、eCDT应用程序、'广义省、eCDT应用程序'
 
-
----
 ### 第68号决议为经济增长释放新空间
 
 *2026-05-08 09:22｜更新：2026-05-08 10:35｜Nhan Dan Online*
@@ -1126,8 +1041,6 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 標籤：第68号决议、经济增长、空间、私营经济、'第68号决议、私营经济'
 
-
----
 ### 越南外交部例行记者会：越南始终尊重各国在东海上的航海与航空自由
 
 *2026-06-04 18:55｜更新：2026-06-04 19:19｜Nhan Dan Online*
@@ -1150,8 +1063,6 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 標籤：越南、东海、航空、航海、自由、越南外交部发言人、'越南、越南外交部发言人'
 
-
----
 ### 莱州省力争到2030年无特困乡村
 
 *2026-05-06 10:26｜更新：2026-05-06 10:42｜Nhan Dan Online*
@@ -1172,8 +1083,6 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 標籤：莱州省、贫困、特困乡、'莱州省、特困乡'
 
-
----
 ### 越南新闻工作者协会第十二次全国代表大会拉开序幕【组图】
 
 *2026-12-23 14:12｜更新：2026-12-23 15:40｜Nhan Dan Online*
@@ -1182,92 +1091,88 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 越共中央政治局委员、中央书记处书记、中央宣教部部长郑文决，越共中央委员、《人民报》社总编辑、中央宣教部副部长、越南新闻工作者协会主席黎国明，中央各部委、行业和地方领导以及代表新闻工作者队伍的540名正式代表一同出席。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p03pAJgu5aru3Trm3uz6QZg%2F02-3581.jpg.avif&q=75"></div><p align="center"><em>02-3581.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p03pAJgu5aru3Trm3uz6QZg%2F02-3581.jpg.avif&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p2s6Z2ouq2RmsFnC0G15AEI%2F03-8195.jpg.avif&q=75"></div><p align="center"><em>03-8195.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p2s6Z2ouq2RmsFnC0G15AEI%2F03-8195.jpg.avif&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p33zeY_zF5C9xuoJ4WfgILH%2F04-6263.jpg.avif&q=75"></div><p align="center"><em>04-6263.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p33zeY_zF5C9xuoJ4WfgILH%2F04-6263.jpg.avif&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1joqfxtjQSaDn5yi7hh4t4%2F05-202.jpg.avif&q=75"></div><p align="center"><em>05-202.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1joqfxtjQSaDn5yi7hh4t4%2F05-202.jpg.avif&q=75"></div>
 
 越共中央委员、《人民报》社总编辑、中央宣教部副部长、越南新闻工作者协会主席黎国明（右二）和各位代表。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p2ebgO5V4i8eA3DL_oen9E6%2F06-9351.jpg.avif&q=75"></div><p align="center"><em>06-9351.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p2ebgO5V4i8eA3DL_oen9E6%2F06-9351.jpg.avif&q=75"></div>
 
 越共中央政治局委员、中央书记处书记、中央宣教部部长郑文决出席会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p0GaVAmOw4u7JqfBW41mrSH%2F07-4064.jpg.avif&q=75"></div><p align="center"><em>07-4064.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p0GaVAmOw4u7JqfBW41mrSH%2F07-4064.jpg.avif&q=75"></div>
 
 与会代表向国旗敬礼。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1iLEy4GlVb8OHTg4DXFG3y%2F08-9825.jpg.avif&q=75"></div><p align="center"><em>08-9825.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1iLEy4GlVb8OHTg4DXFG3y%2F08-9825.jpg.avif&q=75"></div>
 
 与会代表向国旗敬礼。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p2tnUaQT2q80T3eVH8FvaDb%2F09-2062.jpg.avif&q=75"></div><p align="center"><em>09-2062.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p2tnUaQT2q80T3eVH8FvaDb%2F09-2062.jpg.avif&q=75"></div>
 
 主席团指引会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrHb0_n52xFJlBU7PtqBZcBB1ol5tXFHffP6QafuEkaQB%2F10.jpg.avif&q=75"></div><p align="center"><em>10.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrHb0_n52xFJlBU7PtqBZcBB1ol5tXFHffP6QafuEkaQB%2F10.jpg.avif&q=75"></div>
 
 越共中央委员、《人民报》社总编辑、中央宣教部副部长、越南新闻工作者协会主席黎国明致开幕辞。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrHb0_n52xFJlBU7PtqBZcBBcq6Pv3esbPzkxLvT8dBWs%2F11.jpg.avif&q=75"></div><p align="center"><em>11.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrHb0_n52xFJlBU7PtqBZcBBcq6Pv3esbPzkxLvT8dBWs%2F11.jpg.avif&q=75"></div>
 
 《人民报》社代表出席大会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrHb0_n52xFJlBU7PtqBZcBBkpO7TDRR6PxT9F2Vf6fH0%2F12.jpg.avif&q=75"></div><p align="center"><em>12.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrHb0_n52xFJlBU7PtqBZcBBkpO7TDRR6PxT9F2Vf6fH0%2F12.jpg.avif&q=75"></div>
 
 《人民报》社代表出席大会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrHb0_n52xFJlBU7PtqBZcBBsrt8-TLMTbAeDPYM-cMI-%2F13.jpg.avif&q=75"></div><p align="center"><em>13.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrHb0_n52xFJlBU7PtqBZcBBsrt8-TLMTbAeDPYM-cMI-%2F13.jpg.avif&q=75"></div>
 
 標籤：越南新闻工作者协会、全国代表大会、'越南新闻工作者协会、全国代表大会'
 
-
----
 ### 越南新闻工作者协会代表团入陵瞻仰胡志明主席遗容【组图】
 
 *2026-12-23 13:30｜更新：2026-12-23 15:39｜Nhan Dan Online*
 
 12月23日上午，由越共中央委员、《人民报》社总编辑、中央宣教部副部长、越南新闻工作者协会主席黎国明率领的越南新闻工作者协会代表团入陵瞻仰胡志明主席遗容。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1kpO7TDRR6PxT9F2Vf6fH0%2F02.jpg.avif&q=75"></div><p align="center"><em>02.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1kpO7TDRR6PxT9F2Vf6fH0%2F02.jpg.avif&q=75"></div>
 
 越南新闻工作者协会党委常委会委员、党部执委会、常务委员会、越南新闻工作者协会执委会委员和540名代表一同参加。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1srt8-TLMTbAeDPYM-cMI-%2F03.jpg.avif&q=75"></div><p align="center"><em>03.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1srt8-TLMTbAeDPYM-cMI-%2F03.jpg.avif&q=75"></div>
 
 越南新闻工作者协会代表团入陵瞻仰胡志明主席遗容。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1usMX3bwEXvvBiB3Pa6ytL%2F04.jpg.avif&q=75"></div><p align="center"><em>04.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1usMX3bwEXvvBiB3Pa6ytL%2F04.jpg.avif&q=75"></div>
 
 越南新闻工作者协会代表团入陵瞻仰胡志明主席遗容。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p2x2FQK_DtZ-1ROPZ6611jV%2F05.jpg.avif&q=75"></div><p align="center"><em>05.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p2x2FQK_DtZ-1ROPZ6611jV%2F05.jpg.avif&q=75"></div>
 
 在庄严肃穆的气氛中，在胡志明主席灵前，各位代表对这位深受爱戴的民族领袖、越南革命新闻业的创始人——他老人家的巨大功劳表示无限感激之情。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1hd1LK2UN6OalP0WdfKXe3%2F06.jpg.avif&q=75"></div><p align="center"><em>06.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1hd1LK2UN6OalP0WdfKXe3%2F06.jpg.avif&q=75"></div>
 
 越南新闻工作者协会代表团入陵瞻仰胡志明主席遗容。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1nwqcPFn_BjXMwCowAGzrc%2F07.jpg.avif&q=75"></div><p align="center"><em>07.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1nwqcPFn_BjXMwCowAGzrc%2F07.jpg.avif&q=75"></div>
 
 越南新闻工作者协会代表团入陵瞻仰胡志明主席遗容。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1gRW6XxgZLU7evsopCpqMK%2F08.jpg.avif&q=75"></div><p align="center"><em>08.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p1gRW6XxgZLU7evsopCpqMK%2F08.jpg.avif&q=75"></div>
 
 越南新闻工作者协会代表团入陵瞻仰胡志明主席遗容。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p0DtA8fUJSR4x6jt0xjMAwL%2F09.jpg.avif&q=75"></div><p align="center"><em>09.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FSDriOsmwT34PVF6PoULwrKxVFqBd0sjwQHSQXhFp0p0DtA8fUJSR4x6jt0xjMAwL%2F09.jpg.avif&q=75"></div>
 
 越南新闻工作者协会代表团入陵瞻仰胡志明主席遗容。
 
 標籤：越南新闻工作者协会、黎国明、胡志明主席、'越南新闻工作者协会、胡志明主席'
 
-
----
 ### 越共中央总书记、国家主席苏林会见越南天主教会代表【组图】
 
 *2026-12-22 22:56｜更新：2026-12-23 05:04｜Nhan Dan Online*
@@ -1276,12 +1181,8 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 <div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/4yZlAlrMy2Gm6Qo2izIyx9kREVdR9JUWXkcP5chg7czyQCf_TSWn4CQ4lo2lCz5F/01-5584.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>越共中央总书记、国家主席苏林主持召开越共中央完善法律制度指导委员会第二次会议。</em></p>
 
-越共中央总书记、国家主席苏林主持召开越共中央完善法律制度指导委员会第二次会议【组图】
-
 標籤：越共中央总书记、国家主席苏林、越南天主教会、'越共中央总书记、越南天主教会'
 
-
----
 ### 2026年出口额有望达到6000亿美元【视频】
 
 *2026-12-18 21:58｜更新：2026-12-19 00:01｜Nhan Dan Online*
@@ -1302,8 +1203,6 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 標籤：2026年前11个月、进出口、越南货物进出口总额、进出口贸易方案、进出口税收、'2026年前11个月、进出口税收'
 
-
----
 ### 2027年APEC会议为富国岛房地产市场带来新机遇【视频】
 
 *2026-12-16 09:17｜Nhan Dan Online*
@@ -1324,8 +1223,6 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 標籤：APEC 2027、富国岛、房地产、经济增长、'APEC 2027、经济增长'
 
-
----
 ### 2026年越南国际防务展接待观众近70万人次【视频】
 
 *2026-12-14 20:04｜更新：2026-12-14 22:23｜Nhan Dan Online*
@@ -1342,8 +1239,6 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 標籤：国际防务展、嘉林机场、武器装备、军事技术、'国际防务展、军事技术'
 
-
----
 ### 2027年亚太经合组织标志彰显越南发展愿景【视频】
 
 *2026-12-11 14:51｜更新：2026-12-14 22:16｜Nhan Dan Online*
@@ -1364,8 +1259,6 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 標籤：APEC、亚太经合组织、亚太经合组织标志、'APEC、亚太经合组织标志'
 
-
----
 ### 越南跻身基建明显改善国家行列【视频】
 
 *2026-11-17 22:30｜Nhan Dan Online*
@@ -1380,8 +1273,6 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 標籤：基建、越南、联合国工业发展组织、可持续发展、'基建、可持续发展'
 
-
----
 ### ART协定谈判结束：服务于国家利益与发展目标的全面成果
 
 *2026-12-23 20:32｜更新：2026-12-23 22:09｜Nhan Dan Online*
@@ -1410,8 +1301,6 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 標籤：越美ART协定、范光荣、评估标准、0%对等关税、供应链稳定、BTA、TIFA、原产地、产权、'越美ART协定
 
-
----
 ### 北宁市：构建诊疗数据互联互通模式
 
 *2026-12-13 17:08｜更新：2026-12-24 06:45｜Nhan Dan Online*
@@ -1434,8 +1323,6 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 標籤：北宁市、陶春基副部长、越南卫生部、'北宁市、越南卫生部'
 
-
----
 ### 北宁市：温情满满的“2026年百年之约”集体婚礼
 
 *2026-12-15 19:06｜更新：2026-12-23 22:10｜Nhan Dan Online*
@@ -1446,7 +1333,7 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 新郎郑贵龙和新娘将氏姮在云中工业园区的同一家企业工作，两人偶然在一次公司活动中相识。初次相遇后，双方逐渐有了更多见面和相互了解的机会，在家人和同事的支持下，最终决定组建家庭。新娘将氏姮表示：“我们夫妻俩能够与其他新人一起在温馨而庄重的氛围中举行婚礼感到非常荣幸和幸福。这是一次特别的回忆，让我们更加珍惜一路走来的历程，也为我们携手开启新生活增添了动力。”
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/dKaI-aTn3OQ-53S3BhdByTnJKQ96Jlk8a6PiAWcL0XUeQ7eLTZ5qgOcH71XJjh1u/2.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>2.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/dKaI-aTn3OQ-53S3BhdByTnJKQ96Jlk8a6PiAWcL0XUeQ7eLTZ5qgOcH71XJjh1u/2.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 新人们在恒顺礼（佛化婚礼）上接受祝福。（TT 摄）
 
@@ -1456,7 +1343,7 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 该活动不仅为新人们带来了一个意义非凡的幸福日子，也体现了共青团、青年联合会组织和企业对青年团员，特别是当地青年工人和劳动者的关心与支持。同时，活动还倡导文明、节俭的婚礼方式，弘扬人文关怀精神，彰显家庭幸福是构建团结友爱、充满温情的社区的重要基础。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/dKaI-aTn3OQ-53S3BhdByQnefXxKEnQEzAu_zGUJFgUeQ7eLTZ5qgOcH71XJjh1u/3.jpg.avif"></div><p align="center"><em>3.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/dKaI-aTn3OQ-53S3BhdByQnefXxKEnQEzAu_zGUJFgUeQ7eLTZ5qgOcH71XJjh1u/3.jpg.avif"></div>
 
 新人们共同为幸福之树举行浇水仪式。（AT 摄）
 
@@ -1466,7 +1353,7 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 新郎郑贵龙分享道：“今天对我们来说真的是非常特别的一天。能够身着庄重的婚礼奥黛，牵着心爱之人的手步入婚礼殿堂，更重要的是能够收到大家的美好祝福，这份幸福将永远铭记在我们心中。生活中，每对新人都有各自的故事、计划和困难。但在今天，我们所有人都拥有同一种喜悦，那就是自己的爱情得到珍视和祝福。”
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/dKaI-aTn3OQ-53S3BhdBybhKcgNvewMUBdc9VFH_IOgeQ7eLTZ5qgOcH71XJjh1u/4.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>4.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/dKaI-aTn3OQ-53S3BhdBybhKcgNvewMUBdc9VFH_IOgeQ7eLTZ5qgOcH71XJjh1u/4.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 幸福的喜悦。（AT 摄）
 

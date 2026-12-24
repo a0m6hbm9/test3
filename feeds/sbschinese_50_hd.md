@@ -30,18 +30,6 @@ ABC 和 SBS 沒有對報告和上述訪問作出回應。
 
 另外，西格爾認同報告整體上「非常重要且具有權威性」，但當局落實建議時，需要在網上平台監管、槍支回購等方面加強。有部份自由黨政界人士批評報告「存在嚴重缺陷」，形容為「粉飾太平」。
 
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-
----
 ### 海恩斯遇襲引發安全憂慮 聯邦議員將獲配求救警報器
 
 *2026-12-23 11:45*
@@ -108,18 +96,6 @@ Updated 20 hrs ago, 2:47 pm
 
 聯邦特別事務部長費雷爾 (Don Farrell) 表示，澳洲人應享有健全的民主制度，民選代表應繼續與社區保持聯繫，同時願意服務社區的民選代表及職員，理應享有安全的工作環境。
 
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-
----
 ### 【聖誕旺季】澳航機師罷工持續 再有多班航班取消
 
 *2026-12-23 11:13*
@@ -176,18 +152,6 @@ QantasLink 行政總裁 Mark Dal Pra 表示，航空公司已安排超過 1,000 
 
 澳航表示，受影響航班的乘客可選擇改乘其他機型，或捷星航空同日航班、將行程改至其他日子，亦可申請退款。航空公司呼籲乘客提早抵達機場，並留意航班最新消息。
 
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-
----
 ### 澳洲南部林火威脅未除 昆州聖誕或有熱帶氣旋
 
 *2026-12-23 10:34*
@@ -256,18 +220,6 @@ Updated 21 hrs ago, 2:04 pm
 
 不過預料聖誕節過後，昆州各地的驟雨及雷暴將再度增多。
 
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-
----
 ### 【上訴失敗】涉培訓中國軍機師 澳籍前美軍機師已引渡美國受審
 
 *2026-12-21 16:59*
@@ -302,18 +254,6 @@ Published 21 December 2026 4:59 pm
 
 兩人分別涉嫌未經授權向中國軍方機師提供軍事訓練，其中雷耶斯昆卡亦面對洗黑錢相關控罪，目前未有資料顯示案件已審結。
 
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
-SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-
----
 ### 艾巴尼斯料明年初赴歐簽署澳歐自貿協定
 
 *2026-12-17 12:07｜Anna Henderson*
@@ -346,18 +286,6 @@ SBS 新聞獲一名高級消息人士透露，當局目前考慮多個出訪日�
 
 費雷爾說：「不少人私下向我表示，希望利用這份協定帶來的新機遇，進入歐洲市場。你們不一定要透過這份協定出口，但請不要阻撓那些有能力及有意出口的人。」
 
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-
----
 ### 經濟變化無阻澳洲人旅行 明年哪些旅遊目的地較划算？
 
 *2026-12-19 12:09｜Alexandra Koster*
@@ -422,18 +350,6 @@ Expedia 數據反映出類似行為轉變，使用「經濟型住宿」篩選器
 
 他總結：「歸根結底，從假期中獲得好價值，不只尋找便宜選項，而是花錢後，真正能體驗甚麼。」
 
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SB 中文。
-
-
----
 ### 聖誕假期現金供應或受干擾 專家籲民眾預留現金
 
 *2026-12-21 16:02｜Mikele Syron*
@@ -492,18 +408,6 @@ Updated 21 December 2026 5:27 pm
 
 單純發生網絡攻擊或銀行服務暫時中斷，不會觸發計劃啟動。這項計劃目的，是在金融機構倒閉時保障用戶。
 
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-
----
 ### 【維州選舉】綠黨再下一城 19歲大學生創澳洲政壇紀錄
 
 *2026-12-14 11:10*
@@ -556,18 +460,6 @@ Published 14 December 2026 11:10 am
 
 她表示對於如此重大的法例，在維州居民甚至未有機會了解具體內容前，議會急於推動議會通過，綠黨對此無法接受。
 
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
-SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-
----
 ### 澳洲華裔男子被控外國干預罪 涉為中國國安監視港人
 
 *2026-12-08 17:26*
@@ -602,25 +494,13 @@ Published 8 December 2026 5:26 pm
 
 自 2018 年以來，澳洲聯邦警察已對八人提出外國干預罪名起訴，其中兩人被定罪，四人仍在候審，一人刑滿獲釋。
 
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-
----
 ### 向澳官員贈茶葉藏賄款 中企高管判監禁緩刑獲釋
 
 *2026-08-20 15:04*
 
 一名中國太陽能公司經理涉嫌將現金藏在茶葉禮盒內，企圖賄賂聯邦公職人員，被判囚 12 個月，刑期獲暫緩執行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F74%2Fd6%2F1a05218b497e921f1500b783a623%2Funtitled.jpg&q=75"></div><p align="center"><em>Untitled.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F74%2Fd6%2F1a05218b497e921f1500b783a623%2Funtitled.jpg&q=75"></div>
 
 被告在雪梨國際機場準備離境時被捕，之後被引渡到昆州。 Credit: AFP/Queensland Police
 
@@ -646,18 +526,6 @@ Published 20 August 2026 3:04 pm
 
 裁判官判處被告監禁 12 個月，但刑期立即全部暫緩執行；早前被羈押的 26 天獲認定為已服刑時間。他立即獲釋，將被澳洲驅逐出境，並盡快遣返回中國。
 
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-
----
 ### 2026年澳洲政坛回顾：移民争议、一国党崛起与邦迪恐袭余波
 
 *2026-12-23 09:06｜Miles Proust*
@@ -826,16 +694,6 @@ Updated 1 day ago, 9:13 am
 
 而在泰勒宣布竞逐自由党党魁时，网民也迅速翻出他2019年在社交媒体上发表的一句自我赞扬式评论：“Fantastic. Great move. Well done Angus.”（太棒了。这步棋走得好。干得漂亮，安格斯。）
 
-欢迎下载应用程序SBS Audio，订阅Mandarin。您也可以通过YouTube、Apple Podcasts、Spotify等平台随时收听SBS普通话音频内容。请在 YouTube、 X、 Instagram、 微博 和微信平台关注SBS中文，了解更多澳洲新闻。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-
----
 ### 反對黨宣布改組影子內閣 三人協助網絡安全
 
 *2026-12-22 18:32｜Jack Revell*
@@ -860,23 +718,9 @@ Published 22 December 2026 6:32 pm
 
 泰勒要求總理與美國達成協議，保證澳洲盡早獲得先進人工智能工具，並向北京施壓，確保中國開源模型的安全保障。
 
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-
----
 ### 我們的團隊 - Meet the Cantonese team
 
 *2014-09-26 14:09*
-
-我們的團隊 - Meet the Cantonese team
 
 SBS 廣東話節目報道澳洲各大城市、中、港、台及全球新聞，並在各地設有廣東話通訊員，搜羅當地人文時事與趣聞。
 
@@ -890,14 +734,6 @@ Skip to article content
 
 廣東話節目周一至周日，早上 9 至 11 時；周二至周五早上 10 時半至 11 時，邀請嘉賓與聽眾及網上朋友互動交流。
 
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-
----
 ### 【聖誕假期】急症室求診人數增 醫生籲提防節日陷阱及出遊風險
 
 *2026-12-22 10:35｜Mikele Syron*
@@ -980,18 +816,6 @@ Published 22 December 2026 10:35 am
 
 節日期間醫院面對額外壓力，賈德金斯強調，任何需要緊急醫療援助人士，都不應猶豫，應致電緊急求助熱線 000。
 
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-
----
 ### 新州多個公共機構遭網絡攻擊 涉警方及TAFE
 
 *2026-12-16 09:46*
@@ -1032,18 +856,6 @@ Bunnings、澳洲國民銀行 (National Australia Bank)、澳洲郵政 (Australi
 
 當局提醒澳洲民眾保持警覺，小心提防詐騙電話、可疑短訊、來歷不明連結，以及其他企圖套取更多個人資料的手法。
 
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-
----
 ### 日本知名藝術家草間彌生逝世 享年97歲
 
 *2026-08-27 13:41*
@@ -1082,18 +894,6 @@ Updated 27 August 2026 1:47 pm
 
 「我們將繼承藝術家遺志，希望透過藝術，將希望及邁向未來的力量傳遞給全世界人士。」
 
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-
----
 ### 「穿越海洋與火焰的旅程」：澳洲各界悼念羅伯茨的文化貢獻
 
 *2026-03-22 13:25｜Niv Sadrolodabaee*
@@ -1144,18 +944,6 @@ By Niv Sadrolodabaee
 
 羅伯茨的家人已授權 SBS / NITV 播出其影像及片段，以紀念並表揚她的一生及其長遠影響。
 
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-
----
 ### 羅伯茨 Rhoda Roberts：改變國家的文化先鋒
 
 *2026-03-22 09:28｜John-Paul Janke*
@@ -1312,16 +1100,6 @@ SBS 原住民事務總監、Guugu Yimithirr 及 Birri Gubba 女性 Tanya Denning
 
 在訪問結尾，她分享了父親 Frank Roberts 牧師傳承下來的一句話：「你要知道你是誰。我們已經存在了數千年。這是多麼非凡。所以，永遠要慷慨與善良。」
 
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-
----
 ### 澳洲華人公益金宣布完成商標註冊
 
 *2026-03-03 10:54*
@@ -1346,18 +1124,6 @@ Updated 3 March 2026 11:45 am
 
 出席晚宴的，還包括代表澳洲總理艾巴尼斯 Bennelong 選區聯邦議員 Jerome Laxale；代表新州州長柯民思的新州勞資關係、工作健康及安全事務以及多元文化事務秘書長 Mark Buttigieg、代表新州反對黨領袖 Kellie Sloane 的新州公平交易、工作健康及安全及建築事務發言人 Tim James，以及組織榮譽副會長， 前聯邦移民及多元文化事務部長盧迪 (Philip Ruddock)。
 
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-
----
 ### 農曆新年遇上齋戒月 華人穆斯林家庭的節日意義
 
 *2026-03-02 15:55｜Molina Liu*
@@ -1428,18 +1194,6 @@ By Molina Liu , Kat Siu
 
 齋戒月是伊斯蘭曆的第九個月，在這月份，穆斯林從黎明到日落進行禁食，避免進食、飲水及其他生理需求。期間穆斯林會進行心靈反思、增加祈禱、閱讀《古蘭經》、行善及鍛鍊自律。2026 年齋戒月於 2 月 19 日開始。
 
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
-SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-
----
 ### “穿越海洋与火焰的旅程”：澳大利亚缅怀罗达·罗伯茨
 
 *2026-03-22 10:00｜Niv Sadrolodabaee*
@@ -1492,16 +1246,6 @@ By Niv Sadrolodabaee
 
 罗伯茨的家人已授权SBS和国家原住民电视台（NITV）播出其影像资料，以纪念并致敬她的一生与不朽遗产。
 
-欢迎下载应用程序SBS Audio，订阅Mandarin。您也可以通过YouTube、Apple Podcasts、Spotify等平台随时收听SBS普通话播客，在 YouTube , X , Instagram，微博和微信平台关注SBS中文，了解更多澳洲新闻。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-
----
 ### 一文睇清聖誕新年假期商舖營業時間
 
 *2026-12-22 13:18*
@@ -1580,18 +1324,6 @@ Bunnings 全澳洲各分店營業時間有所不同。 Source: AAP
 
 Bunnings 全澳洲各分店營業時間可能有所不同，消費者應先到 Bunnings 網站 查詢所屬分店最新安排。
 
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-
----
 ### 【全球網絡安全危機】澳洲再有大型企業中招 多國政府及企業受波及
 
 *2026-12-13 13:03*
@@ -1656,18 +1388,6 @@ KitKat 朱古力生產商雀巢 (Nestlé) 周四確認，黑客取得部份資�
 
 茲維爾發表網誌文章後，尼日利亞政府確認，該國出入境資料庫去年曾發生大規模資料外洩事件。
 
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-
----
 ### 總理赴美出席G20峰會 將與科技巨頭商討網絡安全
 
 *2026-12-12 12:26*
@@ -1712,18 +1432,6 @@ Updated 12 December 2026 1:53 pm
 
 尼日利亞當局表示，有關網絡攻擊發生於去年系統升級期間，目前所有漏洞已被發現及修復，今年亦沒有再發生新的資料外洩事故。
 
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-
----
 ### Nvidia晶片流向中國再受關注 美起訴涉案中國商人
 
 *2026-12-09 09:31*
@@ -1762,18 +1470,6 @@ Published 9 December 2026 9:31 am
 
 他強調這些非法轉運計劃，對美國國家安全構成重大威脅，必須予以制止。
 
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
-SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-
----
 ### 美國投資大師「股神」巴菲特逝世 終年96歲
 
 *2026-12-02 11:23*
@@ -1802,18 +1498,6 @@ Source : AFP, Reuters
 
 據悉，巴菲特生前累積約 1,600 億美元，早在 2006 年承諾將 99% 個人財富捐作慈善用途。
 
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
-SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-
----
 ### 財長警告明年經濟恐更差 專家教路慳錢應對2027年挑戰
 
 *2026-11-25 10:15｜Jack Revell*
@@ -1896,20 +1580,6 @@ Canstar 研究發現，家庭只要針對五項最大宗開支，嘗試轉換服
 
 她說大家可能會發現，朋友和家人其實也很感激有人提出這建議，只是自己一直不好意思開口而已。
 
-*以上內容為一般資訊、並非具體建議。如果想進一步了解與個人相關的財務資訊請尋找專業意見，或向理財顧問查詢。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
-SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-
----
 ### 難民權益組織批評政府年中經濟報告 削減移民權益如同「打劫」
 
 *2026-12-12 13:32｜Jack Revell*
@@ -1968,18 +1638,6 @@ SBSB 已就事件聯絡內政部，要求作出回應。
 
 今次的年中經濟及財政展望報告其他措施，包括限制國際學生延長居留期限，或增加隨行親屬；亦會針對第二及第三年工作假期簽證 (Working Holiday Maker visas)，分別設定 45,000 及 25,000 的上限。根據自由貿易協定，英國公民則可獲豁免。
 
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-
----
 ### 中國再延長對澳洲等49國免簽安排至2028年底
 
 *2026-12-02 19:28*
@@ -2002,18 +1660,6 @@ Published 2 December 2026 7:28 pm
 
 根據中國國家移民管理局的數據，2026 年 1 月至 8 月，各口岸入境外國人近 6,129 萬人次，較去年同期增長 19.5%。透過免簽政策入境的外國人達 2,372 萬人次，佔入境外國人總數近四成。
 
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-
----
 ### 再有本地公司受網絡攻擊影響 客戶護照資料或外洩
 
 *2026-11-27 08:00*
@@ -2042,18 +1688,6 @@ Flight Centre 表示，調查仍在進行，會聯絡受影響客戶。而已預
 
 公司表示，明白這類事件會令客戶不安，提醒大家要提高警覺，如收到涉及預訂行程的可疑電郵、電話或短訊，不要隨意點擊連結、開啟附件，亦不要提供個人資料。
 
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
-SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-
----
 ### 【工作假期簽證改革】政府讓步放寬三簽 調整二簽申請資格
 
 *2026-11-17 13:00｜Anna Henderson*
@@ -2088,18 +1722,6 @@ Published 17 November 2026 1:00 pm
 
 另外，聯邦政府仍然與英國商討修改自由貿易協定。現行協定豁免英國工作假期旅客在偏遠地區工作的要求。博克透露，雙方正商討新安排，令英國背包客未來可能承擔與目前不同的工作要求，形容談判進展令人鼓舞。
 
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
-SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-
----
 ### 申領養老金須知講座
 
 *2026-11-06 10:34*
@@ -2116,18 +1738,6 @@ Published 6 November 2026 10:34 am
 
 報名方法：在線報名，請用以下連結 (因座位有限，參加者必須先報名)： https://forms.gle/2R92gmhj7aw4Mb2f6
 
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-
----
 ### 雪梨書法藝術展 - 剎境端毫
 
 *2026-11-04 17:00*
@@ -2156,20 +1766,6 @@ Credit: Celine Zhou
 
 Credit: Celine Zhou
 
-*SBS 只負責轉載有關資訊，並無參與籌辦。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-
----
 ### 維省新生會舉辦免費【防患於未然·慢性疾病資訊日 2026】
 
 *2026-10-19 23:02*
@@ -2210,18 +1806,6 @@ Presented by Aaron Wan
 
 大家可於辦公時間內 (星期一至五上午 9:30 至下午 5:30) 致電 (03) 9898 9575 維省新生會報名。
 
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-
----
 ### 華裔女子涉冒認醫生提供私人美容服務 當局發公開警告
 
 *2026-10-08 16:52*
@@ -2266,18 +1850,6 @@ Updated 8 October 2026 6:24 pm
 
 若事件令你困擾，需要心理健康支援，可致電熱線 1800 011 511。居於新州、來自不同文化及語言背景人士，亦可致電跨文化心理健康熱線 1800 648 911 尋求協助。
 
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-
----
 ### 更生會舉辦「面對癌症」資訊講座及步行活動
 
 *2026-09-30 13:08*
@@ -2324,20 +1896,6 @@ Nelune 綜合癌症中心不但提供講座場地，更安排該中心內的多�
 
 參加者必須預先報名，名額有限，額滿即止。如欲了解更多活動詳情，歡迎聯絡更生會南雪梨服務中心。
 
-*SBS 只負責轉載有關資訊，並無參與籌辦。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
-SBS 中文堅守 《SBS 行為守則》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-
----
 ### 雪梨舉辦2026移民資訊日
 
 *2026-09-23 17:36*
@@ -2356,18 +1914,6 @@ Published 23 September 2026 5:36 pm
 
 註：SBS 只分享有關活動，並不負責籌辦。
 
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 MeWe 專頁 、 Twitter 專頁 ，或訂閱 Telegram 頻道 。
-
-SBS 中文堅守 《SBS 行為守則》及《SBS 編採指引》 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-
----
 ### 「入籍須知」講座 助新移民了解澳洲公民申請
 
 *2026-09-08 12:12*
@@ -2396,25 +1942,13 @@ Suite 231 Level 3, Building 2, 7-11 The Avenue, Hurstville
 
 註: SBS 只分享有關活動，並不負責籌辦。
 
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 MeWe 專頁 、 Twitter 專頁 ，或訂閱 Telegram 頻道 。
-
-SBS 中文堅守 《SBS 行為守則》及《SBS 編採指引》 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-
----
 ### 2026天恩繽紛同樂日 新朋友將免費獲咖啡
 
 *2026-09-01 12:36*
 
 2026年天恩繽紛同樂日邀請雪梨華人一同品嚐美食、享受音樂、參與精彩活動，並結識更多新朋友。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fa5%2Fd4%2F80d32cdc43cb99fd438bee381ee3%2Fimage001.jpg&q=75"></div><p align="center"><em>image001.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fa5%2Fd4%2F80d32cdc43cb99fd438bee381ee3%2Fimage001.jpg&q=75"></div>
 
 Published 1 September 2026 12:36 pm
 
@@ -2428,18 +1962,6 @@ Published 1 September 2026 12:36 pm
 
 無論是一家大小、三五知己，還是初次到訪的新朋友，都歡迎一同參與這場充滿歡樂與溫暖的社區盛會！天恩繽紛同樂日見！
 
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends
-
-瀏覽更多最新時事資訊，請登上 SBS 廣東話 Facebook 專頁 、 X 專頁 、 Instagram 專頁 ，或訂閱 Telegram 頻道 。
-
-SBS 中文堅守 《SBS 行為守則 》等政策 ，以繁體中文及簡體中文提供公平、公正、準確的新聞報道及時事資訊。SBS 廣東話及 SBS 普通話均已為大眾服務超過 40 年。歡迎在每天早上 9 至 11 時透過 SBS Radio 1 收聽廣東話節目及在每天早上 7 至 9 時收聽普通話節目，或透過 SBS Audio App 手機應用程式 收聽直播、節目重溫及其他語音內容。 按此進一步了解 SBS 中文。
-
-
----
 ### 【SBS学英语】夏日特别系列之日常时刻
 
 *2026-12-18 18:00｜Kate Onomichi*
@@ -2465,11 +1987,3 @@ Updated 19 December 2026 12:20 pm
 走路的方式能反映出我们的感受和当下状态。无论是“漫步”（strolling）沙滩、享受阳光，还是在忙碌一天的工作后，“拖着疲惫的脚步”（trudging）回家，选用合适的词语能够帮助我们传达每走一步背后的感受。一起来了解一下这些表达吧。
 
 想学习更多实用英语吗？别忘了收听我们的《夏日特别系列之节庆时刻》（Festive moments）系列。
-
-欢迎下载应用程序SBS Audio，订阅Mandarin。您也可以通过YouTube、Apple Podcasts、Spotify等平台随时收听SBS普通话音频内容。请在 YouTube、 X、 Instagram、 微博 和微信平台关注SBS中文，了解更多澳洲新闻。
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-Share this with family and friends

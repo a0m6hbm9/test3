@@ -126,62 +126,6 @@
 
 當募款成為一門可以計算成本、追蹤績效、追求投資報酬率的生意，商業市場的介入，或許能為公益團體帶來更多資源，卻也讓公益與營利之間的界線愈來愈難以辨識。從街頭募款員的勞動條件，到善款在公益團體與商業公司之間如何分配，這些過程不應因為一紙委外契約，而成為捐款人看不見的環節。孫天牧強調：
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260526222140-639133775d00c1de7404d6a03a1b5ae9-w400.png&q=75"></div><p align="center"><em>當「台灣」被抹去：台灣公民團體面對新地緣政治現實的考驗</em></p>
-
-【涉己新聞】5月初，包括報導者文化基金會在內的22個台灣非營利組織，陸續收到註冊於英美的國際公益募資平台GlobalGiving通知，平台上的Taiwan稱謂將被改為Chinese Taipei⋯⋯
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20230202211249-5904fb1d9ca5f04a34c806e93545c93d-w400.jpg&q=75"></div><p align="center"><em>「我的愛心被駭客利用了！」 個資外洩層出不窮，公益團體也遭殃</em></p>
-
-不只電商，近來公益團體也被駭客盯上，捐款個資屢屢外洩，重創捐款人與組織間的信任，不少人更因此停捐。營運倚賴捐款的公益團體，該如何在有限預算下建立穩固的資安防護網？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20210901134234-f79fd56ca4d46558a0d75257d74fec9b-w400.png&q=75"></div><p align="center"><em>糾紛暴增、原創退位，群眾募資平台能否從爭議中再出發？</em></p>
-
-2011年，台灣首間群眾募資平台成立，集資產業發展至今進入第十年，坐擁上億商機，然而隨著爭議暴增與代理型提案變多，實則暗潮洶湧，挑戰劇增。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20200301135943-128354c3bd4a13fd090e6419bb50fa33-w400.jpg&q=75"></div><p align="center"><em>歐洲年度新創失速記：破募資紀錄的瑞士新媒體，3年後為何關門倒數？</em></p>
-
-瑞士新媒體「Republik」崛起與衰落，點出了經營新媒體的殘酷事實：要迎接新聞復興的那天，讀者需要付出更多；新聞工作者，也得面對跑好新聞以外的眾多考驗。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20160818172358-d440f3247343e461a560e1da9d421921-mobile.jpg&q=75"></div><p align="center"><em>群眾募資不只是籌錢 台灣群募「轉大人」_cover</em></p>
-
-幾年來，從《看見台灣》戶外首映會到台灣本土字體「金萱」，群眾募資（Crowdfunding，又稱群眾集資）向台灣社會證明，只要有創意、有夢想，便有機會獲得大眾支持而實現。但今年以來，台灣群募顯得安靜無波，掀起漣漪的甚至是負面案例，讓人懷疑，台灣的群眾募資是否進入產業停滯？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20231128231751-e7dda0af132e09daa13f8c77b6f1884f-w400.jpg&q=75"></div><p align="center"><em>陳映妤／讓「良心犯」不被忘記──從全球寫信救援李明哲展開的反思</em></p>
-
-即使這些聲援對象看似與我們遙遠，但他們為了台灣人共同珍惜的民主、自由和人權價值，仍在自己的社區裡不懈地爭取，甚至犧牲生命，這些都值得我們為這些人留一分心。
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75"></div><p align="center"><em>有你才有報導者</em></p>
-
-這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
-
-邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
-
-這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
-
-台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
-
-衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75"></div><p align="center"><em>報導者學院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-
----
 ### 【編輯室報告】直到閃閃發光的那天到來為止
 
 *2026-12-21 16:00*
@@ -228,62 +172,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261221105239-73ee6f38c97bb7a4423913724180b9b9-desktop.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261222153720-de339d41620ef6185ad5522639c48146-w400.png&q=75"></div><p align="center"><em>吹響應援之聲-cover-desktop</em></p>
-
-從簡陋球場時代的喊聲、汽笛激情草根應援，到如今曲風華麗、多元、甚至組織化年代，每一首應援歌曲與口號，都是台灣人對棒球唱出的情歌。跟著漫畫，走進這些音符、口號背後最動人的「人情」故事。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261019192820-f479c8dd28ddc4cf47834a5c84e6b6dc-w400.jpg&q=75"></div><p align="center"><em>理工男逆擊的棒球夢：用進階數據掀起台灣野球革命新浪潮</em></p>
-
-「有一次我們被某一支職業球隊找去開數據會議，當我們兩個踏進球團會議室時，坐在台下的是一、二軍所有的教練團成員，全部都要聽我們兩個講解進階數據。那一刻突然有點想哭，我們這種非科班也能成為『棒球人』。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261013195827-58780f56f4aaf5df4eb7f8b8519c70ef-w400.jpg&q=75"></div><p align="center"><em>那些癡心絕對的中職球迷：虎迷的藍眼淚，與龍迷的紅色夢</em></p>
-
-球隊解散26年、台灣政黨輪替了三輪、LINE和Facebook取代了ICQ，還有球迷癡心絕對，含淚接納「叛將」球員，忍痛擁抱「負心」老闆，20年來，稍息不解散，虎迷和龍迷堅貞不移的姿態，是中華職棒最淒美、也最苦澀的愛情神話。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260306103218-63bb0cbfb6f9c114851f691352b05968-w400.png&q=75"></div><p align="center"><em>從Team Taiwan「聽台灣」：以世界音樂資料庫鑑定台灣棒球音樂DNA</em></p>
-
-「來到棒球場上，我們總是希望自己支持的球隊和別人不同，逐漸發展出各隊特色，接著又希望自己的國家隊和別人不同，所以我們會引用台灣的既有元素，或者從零開始建立台灣的模樣。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260302052623-a99f7f2656c0bff099505fa8c7f56be1-w400.jpg&q=75"></div><p align="center"><em>台式應援文化如何煉成？從激情棒球迷的汽笛、喊聲，到專業音樂人的Team Taiwan</em></p>
-
-在〈台灣尚勇〉成為全民金曲的當下，我們採訪多位塑造球場聲響的關鍵人物，討論寶島如何在美日韓影響下，從「便當便當」吼唱出Team Taiwan的台式棒球應援之路⋯⋯
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260304091450-60b3139579e8cc90af1b557d32d56d42-w400.png&q=75"></div><p align="center"><em>大數據揭開全壘打的祕密</em></p>
-
-台灣12強「冠軍之路」，可說是靠著全壘打打下。借助運科儀器設備的檢測，在2026 WBC開打前，《報導者》以科學數據與多媒體呈現，揭開全壘打「揮擊配方」的祕密。
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75"></div><p align="center"><em>有你才有報導者</em></p>
-
-這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
-
-邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
-
-這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
-
-台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
-
-衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75"></div><p align="center"><em>報導者學院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-
----
 ### 視覺退位，讓身體感受舞蹈──衛武營《永動城市》的障礙藝術實驗
 
 *2026-12-20 16:00*
@@ -458,62 +346,6 @@ Kinetic Light也批判新聞媒體中隱含「身體健全」才是高人一等�
 
 這支舞裡有很多我們自己絕對不會編出來的動作，那些動作質地都會留在我們的身體裡，那是一件極度私密且具有轉化力量的事，需要時間慢慢沉澱。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20230602202351-fd35ee24f863e30c287b99227af439b1-w400.jpg&q=75"></div><p align="center"><em>只有自己能欣賞的世界中，視障者如何用耳朵觀影、賞劇、逛展覽</em></p>
-
-「世界不只有一種觀看角度，我們可以換個方法理解世界。」為了讓視障同學能一起看電影，一群年輕人和老師開啟了台灣的口述影像服務之路。在「共融」之前，從產業到個人，還有哪些障礙需要打破？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260421192815-7d9e56992e85968eb3ae7afc9d8708c7-w400.png&q=75"></div><p align="center"><em>寂靜中的共鳴：德國聽障音樂教育的多感官覺醒</em></p>
-
-音樂課不該從聽障學生的課表中消失。德國聽障音樂教育的實踐經驗解構了傳統音樂教育裡的霸權，找回人人都有的身體節奏與全感官的聆聽能力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260423220753-d2a8a0f4f7b08157da5adb2bda4410f2-w400.jpg&q=75"></div><p align="center"><em>當制度聽不見：充滿休止符的啟聰音樂教育，能否迎來平權樂章？</em></p>
-
-「聽損何必上音樂課？」這種長期的偏見，讓啟聰校園音樂教育空白多年。當民間正努力打破「聾人與音樂絕緣」的刻板印象時，校園內第一線特教老師只能自行摸索、跨域進修，在破碎的資源中為聽損學童譜寫新的樂章。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20230407194858-fa66c6bd4c0b06725d748e34fe7e4ac2-w400.jpg&q=75"></div><p align="center"><em>以愛之名的錯待？我們需要更具障礙平權意識的音樂祭</em></p>
-
-台灣的音樂祭如何繼續往前進？若能在活動規劃時納入障礙平權意識，將「障礙」視為人類多樣性之一，而非「需要愛心付出的少數群體」，看見不同樂迷的需求，無障礙設計不只為了障礙者，而是Music for All精神的體現。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20181015121806-a04598753762d957dd00b47c2d46f797-w400.jpg&q=75"></div><p align="center"><em>【讀者投書】遙遠的音樂會：台南身障者二天一夜的文化之路_(照片/林淑卿提供)</em></p>
-
-離家4.1公里的音樂會，卻得規劃二天一夜、近20小時才能來回。換個角度，才知「正常」背後還有多少無視？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20231124145435-8d8294e6123e22744540add8e476afcc-w400.png&q=75"></div><p align="center"><em>CODA</em></p>
-
-2018年，立法院將手語列為國家語言之一，5年後的現在，有何不同？這集，兩位聾人的小孩，將分享小時候曾走過的彆扭及認同掙扎，長大後又如何透過倡議舉辦「聾人演唱會」、以「手語名」為主題的展覽，讓更多聽人認識聾人文化，也鼓勵聾人父母從小教孩子屬於他們的語言。
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75"></div><p align="center"><em>有你才有報導者</em></p>
-
-這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
-
-邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
-
-這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
-
-台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
-
-衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75"></div><p align="center"><em>報導者學院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-
----
 ### 外籍看護、雇主團體北車隔街抗議，政府該如何改善雙方矛盾困境？
 
 *2026-12-19 16:00*
@@ -606,62 +438,6 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261220194114-8e75f38bd5eeae28a45ecd91395d1441-mobile.jpg&q=75"></div><p align="center"><em>台灣照顧勞動產業工會的遊行主布條。（攝影／楊子磊）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20220910202806-5e761671dfce0ce63b85e0e0bc50c16e-w400.jpg&q=75"></div><p align="center"><em>懷孕後，她的老闆怎麼做──哪些改變才能扭轉雇主與移工弱弱相殘？</em></p>
-
-面對各國搶工潮，落實懷孕移工的權利，已不只是基於人道關懷，更是盤點台灣勞動力、促進產業與長照政策革新升級的一次機會。一位雇主嘆，如果政府有生產照顧中心，好的移工就不用回去了。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20251122181158-11e09d259cb70fef5f8d6f9117862dcc-w400.jpg&q=75"></div><p align="center"><em>大缺工時代下，靠誰撐起長照3.0？</em></p>
-
-「以後我們的長照，只能靠兩種人──外國人和機器人！」對照《報導者》採訪所見，這「玩笑話」倒有幾分警世的真實，因為「找不到人」是長照體系各種服務單位及各種層級人力的痛點。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240116143608-8fb984cdfa08412461ab91fe800eb43a-w400.jpg&q=75"></div><p align="center"><em>7成移工陷入壓力困境，公私能否合力築起多語的心理諮商網？</em></p>
-
-勵馨基金會調查，近7成移工處於壓力環境；台大醫學院精神科醫師也發現逾4成看護工有睡眠困擾。移工的心理健康，漸成人權團體與心理學界關注的新目標，希望能減少因「失語」衍生的憾事⋯⋯
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260519200124-7456fa16e41f6affc784580f4432dd8a-w400.jpg&q=75"></div><p align="center"><em>張慧慈／少子化及超高齡社會夾擊的當代，我們需要重讀《跨國灰姑娘》</em></p>
-
-「當我們明白『跨國灰姑娘們』為什麼來，怎麼留下，以及在當代政策轉變及社群媒體的使用下，她們的行為產生了怎樣的改變，才有機會在這場搶人大賽中脫穎而出，找到更多攜手合作的夥伴。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250408140030-172b506c7384bdc370b5b10234322807-w400.jpeg&q=75"></div><p align="center"><em>照護黑洞，誰為芻狗──《白衣蒼狗》映照的失聯移工與超高齡社會困境</em></p>
-
-看到悟姆前往老婆婆家幫忙看護，離開前卻要被搜身時，身為審判者的直覺反應，我以為是警察抓到他了，但其實是雇主對他的不信任，基於「防賊」的心態，每次結束工作離開前必須加以搜身⋯⋯眾多情節都來自導演的親身經驗改編而成。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250409220308-d9b98f3d3a1d222cc5129a9571cedf5a-w400.jpg&q=75"></div><p align="center"><em>梁莉芳等／受監管的勞動身體，也想望情感牽絆──看見家務移工的多重身分</em></p>
-
-長期與家人分隔兩地的家庭看護移工，24小時與雇主同住、必須時時回應雇主對「理想工人」的期待，也因此常得嚴格管理情感。台灣社會往往忘了她們其實也是有喜怒哀樂、情感牽絆和情慾想望的完整的人。
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75"></div><p align="center"><em>有你才有報導者</em></p>
-
-這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
-
-邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
-
-這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
-
-台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
-
-衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75"></div><p align="center"><em>報導者學院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-
----
 ### 【法律人追劇】林孟皇／跨海而來的紙青蛙：從《再見1987》看台韓威權連動、去殖民正義與「處理過去」的法治借鏡
 
 *2026-12-18 16:00*
@@ -792,50 +568,6 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 電影《罪人的控訴》、《謊言迷宮》呈現不同世代的德國人，如何打破表面和諧，挖掘納粹迫害歷史傷口。探究真相、不斷反省，才是人類避免集體罪惡的疫苗。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250328202340-43bdae4f79096ab4949c124b256c9305-w400.jpg&q=75"></div><p align="center"><em>機智醫生的綠島白恐生活：《星空下的黑潮島嶼》怎麼衡量歷史重量與戲劇張力</em></p>
-
-有些人抱怨台灣拍戲沒有好題材，但這些人卻找到了「台灣大學醫學院綠島分院」在荒島開出一朵花的故事。不過，從歷史劇變複合醫療劇怎麼拍？如何面對「加害者洗白」的自我質疑？甚至在上映前迎來立委以此劇為由凍刪預算的壓力⋯⋯
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20170225130308-971530a2141f49e095b8c9570c1116ad-mobile.png&q=75"></div><p align="center"><em>政治創傷主圖2</em></p>
-
-二二八事件、白色恐怖的歷史，是一個時代的集體創傷，數十年的時光都難以撫平傷痕。受難者與家屬得承擔那些未被處理的政治創傷，而整個社會也失去同情的能力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20170224174625-06b684789543041e2fd8638a1a82cfec-mobile.png&q=75"></div><p align="center"><em>尋找政治隱傷者──父親影子下的女兒們</em></p>
-
-在父親「被消失」以及「回來後」不順遂的歲月中，永遠是母親撐起家的重擔，與母親之間的拉扯，橫亙在女兒們最重要的成長階段。
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75"></div><p align="center"><em>有你才有報導者</em></p>
-
-這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
-
-邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
-
-這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
-
-台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
-
-衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75"></div><p align="center"><em>報導者學院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-
----
 ### 以正向支持陪孩子走過情緒風暴：「情支教師」如何與親師合作、接住學生？
 
 *2026-12-17 16:00*
@@ -948,46 +680,6 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 儘管日復一日面臨來自不同教學現場的挑戰，他們仍堅信：「學校應該營造不論普生、特生都可以安全學習的環境。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261206215652-a4c9465abafef60ab95a07ba3db73f80-w400.jpg&q=75"></div><p align="center"><em>台灣融合教育比率全球名列前茅，為何一再發生特教生衝突事件？</em></p>
-
-「融合教育」是國際間對於特殊教育的共識，台灣雖已達到高融合率，但因師資人力和支持配套不足，普特融合反而加深更多衝突。理想與實務的落差下，一般生、特教生與教師只能陷入各自承受困境的「三輸」局面？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261217130029-a65cb90a06cee6b395341bcdcb68e53e-w400.jpg&q=75"></div><p align="center"><em>從小規模實驗到自主發聲倡議，看見跨世代特教生的融合軌跡</em></p>
-
-從30年前的融合教育實驗班到現在的普特融合班級，普師、特師、普生、特生，每個身處教育現場的人，都希望自己的觀點，能被聽見。不同需求的孩子，彼此支持、真心理解與接納，就是融合教育難以被取代的核心價值。
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75"></div><p align="center"><em>有你才有報導者</em></p>
-
-這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
-
-邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
-
-這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
-
-台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
-
-衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75"></div><p align="center"><em>報導者學院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-
----
 ### 從小規模實驗到自主發聲倡議，看見跨世代特教生的融合軌跡
 
 *2026-12-17 16:00*
@@ -1108,46 +800,6 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 不論從普師、特師、普通生、特教生，每個身處融合教育現場的人，都希望自己的立場和觀點，能被聽見和看見。如同黃亮齊說的，「每一個特教生，他都有需要協助的地方。」不同需求的孩子要共同生活，找到彼此支持方式，真心理解與接納，就是融合教育難以被取代的核心價值。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261206215652-a4c9465abafef60ab95a07ba3db73f80-w400.jpg&q=75"></div><p align="center"><em>台灣融合教育比率全球名列前茅，為何一再發生特教生衝突事件？</em></p>
-
-「融合教育」是國際間對於特殊教育的共識，台灣雖已達到高融合率，但因師資人力和支持配套不足，普特融合反而加深更多衝突。理想與實務的落差下，一般生、特教生與教師只能陷入各自承受困境的「三輸」局面？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261217121014-903302f8e84f9b2b51d74edbe03e3ef5-w400.jpg&q=75"></div><p align="center"><em>以正向支持陪孩子走過情緒風暴：「情支教師」如何調整大人、接住學生？</em></p>
-
-教育現場中的課堂衝突，是許多親師共同面臨的棘手難題。不少特教老師為了更理解行為問題背後的需求，選擇進修成為情支教師，跨校服務嚴重個案。他們如何與親師及孩子合作，重新找到方向？過程中遇到哪些考驗？
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75"></div><p align="center"><em>有你才有報導者</em></p>
-
-這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
-
-邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
-
-這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
-
-台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
-
-衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75"></div><p align="center"><em>報導者學院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-
----
 ### 校事會議2027年退場，國會將掀《教師法》納入管教權等修法角力
 
 *2026-12-16 16:00*
@@ -1206,62 +858,6 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 目前在教育部的折衝下，勉強維持現行全外聘的做法，雖然教育部與執政黨立委傾向以小修的方式處理，據了解，也會有立委提出對案，屆時將併案審查，甚至動用表決。校事會議所產生的爭議，恐怕不會因退場而消失，而是將進入立法院在掀起朝野攻防。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261008110614-38a8f209a6f7b2bace73053d7237048d-w400.jpg&q=75"></div><p align="center"><em>從保護學生到成為教師噩夢？校事會議制度修法，如何走出信任危機</em></p>
-
-《報導者》實際取得校事會議調查報告，訪談多位被調查老師與調查委員，發現新版法案仍未處理「校事會議調查委員專業度不足」以及「校長與主管機關不願扛責」兩大制度問題。三年內三度修法，還預告10月底有配套出爐，是否真能減少校園內親師衝突？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240105211944-6632ee3c55f1ca307740fead079e5bcd-w400.jpg&q=75"></div><p align="center"><em>【新北國三生殺人案】深入教育與司法現場，看「管」與「教」權利拔河</em></p>
-
-30年來，台灣校園走向開放，重視兒少主體權，對遊走法律邊緣的少年採「行政輔導先行，司法為後盾」處遇模式。立意雖好，配套卻尚未確實跟上。新北國中生殺人案，逼社會再次面對司法、教學和家庭功能的震盪和不足之處。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260724105534-a1ff00f7183c1e1d0a18d088c1a791f4-w400.jpg&q=75"></div><p align="center"><em>王子榮／《鐵拳教育》的「痛快」後，以制度回應緊張師生關係下的管教衝突</em></p>
-
-社會對《鐵拳教育》的渴望，反映教學現場緊張的師生關係，以及由此衍伸的、教師管教如走鋼索的壓抑與無助。法官王子榮從學生權利演進的歷史，談及教師能依循哪些法條，為管教劃定界線，並指出看劇之餘仍應反思權力的節制。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240416143540-0b6483fafbc053e68b4e5daadadfd9a6-w400.jpg&q=75"></div><p align="center"><em>林孟皇／老師可以搜學生書包嗎？從《失控教室》談管與教的界線拿捏</em></p>
-
-為了逮到校園竊盜犯，學校竟要求學生告密、到教室搜查學生書包，而當真相揭發，卻引發教師與學生間的信任風暴⋯⋯這是德國電影《失控教室》的劇情，林孟皇法官則從中談起台灣在管教過嚴與不敢管教間的擺盪。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20230424124519-e3eadfde8925fc38f0dbf5f6aeb5bd2b-w400.jpg&q=75"></div><p align="center"><em>專訪豐原高中高二生父親，控訴學校學務輔導制度全失能</em></p>
-
-「入學後都配合豐原高中的教學與管教，配合到孩子都死了⋯⋯現在我只希望有個公正調查結果，對霸凌孩子的老師教官給予嚴厲的處分。」但為何初份調查報告只能建議涉案人士記過？而從國中就持續有輔導紀錄的案主，為什麼仍被高壓的方式對待？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20230803115020-ab3031c6373ddca951ef6056fc440ae0-w400.jpg&q=75"></div><p align="center"><em>當韓國老師投保被告責任險：教室裡的怪獸，首爾明星小學班導之死</em></p>
-
-5年來，韓國已至少100名老師結束生命，壓力的最大來源，來自對學生暴力的無可奈何、家長濫訴老師「虐待學生」的惡意檢舉。但答案是「學生人權的提升是否侵犯了老師人權」的辯論嗎？制度哪裡可增援？
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75"></div><p align="center"><em>有你才有報導者</em></p>
-
-這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
-
-邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
-
-這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
-
-台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
-
-衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75"></div><p align="center"><em>報導者學院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-
----
 ### 【投書】診斷是釐清原因，而非放棄規範：兒童精神科醫師看「校園管教與過度醫療化」迷思
 
 *2026-12-16 16:00*
@@ -1314,46 +910,6 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 在「廢墟少年二部曲」系列 Podcast 的最後一集，我們走入兒少心理工作者的現場，聽見他們從診間「出走」之後的「野戰」經驗：診間裡的說詞和現場狀況究竟會有哪些落差？近十年的概念「創傷知情治療」，如何幫助第一線的助人工作者面對脆家少年？當孩子辨識危機的警鈴隨時都在響起時，又該如何建立一個新的「開關」呢？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250711185521-422a8cc6efd6c35ee498b26fe26fb989-w400.jpg&q=75"></div><p align="center"><em>走進脆家兒少心理廢墟：用創傷知情，療癒家庭帶來的傷</em></p>
-
-近10年，「家庭會傷人」的觀念被更多人理解。除了社工，有醫師、心理師試著踏進脆弱家庭、安置機構、矯正學校，探向兒少與家長的心理狀態，帶入醫療資源。改變未必能立刻發生，他們的願望，是讓傷害到此為止。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20241008141354-f0d398259c02fc72d6778aa3df641d5e-w400.jpg&q=75"></div><p align="center"><em>成長的路上，卻走向死亡──國小生自殺通報與死亡率連年增加的警示</em></p>
-
-根據統計，自殺已成為台灣6～12歲學齡兒童第六大死因，6年來國小生自殺通報數更飆升逾10倍。本該無憂的童年，為何籠罩死亡暗影？記者訪談第一線教師、爬梳國內外研究報告，全面檢視正在浮現的小學生心靈危機。
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75"></div><p align="center"><em>有你才有報導者</em></p>
-
-這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
-
-邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
-
-這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
-
-台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
-
-衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75"></div><p align="center"><em>報導者學院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-
----
 ### 【Hello World】困在同一節地鐵車廂裡的紐約悲劇：中國移民梁傑財之死與包夾美國亞裔社群的複雜正義
 
 *2026-12-15 16:00*
@@ -1478,62 +1034,6 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 「所以，如果你希望自己過得安全，就也該希望這個社會願意投入資源，幫助別人過上好日子，讓他們能跟其他人建立連結、找到人生目標，不至於抱著『反正我已經沒什麼好失去的』心態，什麼都無所謂了。」吉瑞達拉達斯表示：「但不幸的是，梁傑財死後的種種反應，讓我們看到自己的思維究竟僵化到了什麼地步。如今有這麼多美國人，只要碰上跟自己原有認知不完全相符的事實與經驗，就已經消化不了。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240106203542-cb8d688948fd7ba5262238b547188195-w400.jpg&q=75"></div><p align="center"><em>少年兇惡犯該不該用重刑？日本愛的法律、韓國刑責年齡、美國「超級掠奪者」的難題</em></p>
-
-隨著時代變遷，未成年犯罪是否低齡化、殘酷化？是否要加重刑責？如影集《少年法庭》與《黑暗榮耀》所示，台灣周遭的韓國、日本現實上同樣面臨巨大的社會討論和反省。而多年前為了壓制少年犯罪而祭出嚴刑峻法的美國，如今又有何苦果警示？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20210325152447-4a6e616ba4b339089bef8da1842cd940-w400.jpg&q=75"></div><p align="center"><em>杜曜霖／亞特蘭大槍擊案背後的種族、性別和階級──那些亞裔女性面對的騷擾和恐懼</em></p>
-
-亞特蘭大槍擊案是一起交織著種族、性別和階級的悲劇。站在亞裔、女性和媒體工作者的身分交叉口，我聽見身旁因種族因素被打壓之人的怒吼，我看見媒體為了小心拿捏報導的分寸而造成他人的苦痛...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240220185904-4972711a62208b2b407092b4ccb9af2f-w400.jpg&q=75"></div><p align="center"><em>養不教誰之過？美國牛津高中少年槍擊案，「兇手媽媽也有罪」過失刑責爭議</em></p>
-
-美國司法史上，第一次出現對校園槍擊事件中「未成年兇手的父母」，追究刑事責任、起訴並判以重罪。這在法界引起哪些爭論？除了槍枝管制，對於親職教養、心理醫療資源等議題也將帶來重大影響嗎？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20171202212024-b392a01b57b8880a639f0d4cf380adee-mobile.JPG&q=75"></div><p align="center"><em>走過沈寂的年少 在美亞裔無證青年的告白。</em></p>
-
-「亞洲移民的聲音太微弱了。」同為社運份子的伊恩明白這道理。「我們必須站出來，因為如果不這麼做，誰會為我們發聲？沒有人。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20210830170934-fe040619b37741c0240c0019b6960170-w400.jpg&q=75"></div><p align="center"><em>陳昭如／這裡人人皆平等──戰爭下的美國「集中營」</em></p>
-
-珍珠港事變後，美國裡超過11萬名日裔被視為國家之敵，被送到各地拘留營。移民第二代的是松豐三郎（Fred Korematsu）起身反抗，以他為名的判決，終成美國法律史上記錄種族壓迫的重要一頁。類似日裔移民的故事，由大塚茱麗（Julie Otsuka）寫為小說《天皇蒙塵》。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20220406145218-d3877631ab28d8dc87e6806f28dc7c6a-w400.jpeg&q=75"></div><p align="center"><em>阿潑／韓劇《少年法庭》的法官群像：是審判少年犯還是審判社會？</em></p>
-
-《少年法庭》表面上透過少年刑事法庭的審判，與沈恩錫對少年犯的「厭惡」，傳達一種「應報主義」的觀點；實際上，所有案件卻也清楚呈現這個意旨：法庭上站的是少年，但該受審判的是他們身邊的大人，乃至於這個社會。
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75"></div><p align="center"><em>有你才有報導者</em></p>
-
-這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
-
-邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
-
-這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
-
-台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
-
-衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75"></div><p align="center"><em>報導者學院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-
----
 ### 【漫畫】吹響應援之聲：唱出台灣人對棒球的情歌──出自《報導者事件簿006》
 
 *2026-12-23 16:00*
@@ -1614,62 +1114,6 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 2006年以《帶我去球場》系列漫畫發表出道。2013年至2023年出版《異人茶跡》系列，共5集完結，並以此系列分別獲得金漫獎漫畫新人獎、第15屆日本國際漫畫大賞入賞（銅賞）及金漫獎年度漫畫獎。2023年集結出道連載作品出版短篇集《帶我去球場》。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261215164507-59919ca821d772cccdc0af3c32e63340-w400.jpg&q=75"></div><p align="center"><em>直到閃閃發光的那天到來為止</em></p>
-
-《報導者事件簿006》出版的心意，想呈現台灣棒球場上的球迷眾生相，他們、或許也包括你我，是台灣棒球文化和歷史共同的書寫者。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260306103218-63bb0cbfb6f9c114851f691352b05968-w400.png&q=75"></div><p align="center"><em>從Team Taiwan「聽台灣」：以世界音樂資料庫鑑定台灣棒球音樂DNA</em></p>
-
-「來到棒球場上，我們總是希望自己支持的球隊和別人不同，逐漸發展出各隊特色，接著又希望自己的國家隊和別人不同，所以我們會引用台灣的既有元素，或者從零開始建立台灣的模樣。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260302052623-a99f7f2656c0bff099505fa8c7f56be1-w400.jpg&q=75"></div><p align="center"><em>台式應援文化如何煉成？從激情棒球迷的汽笛、喊聲，到專業音樂人的Team Taiwan</em></p>
-
-在〈台灣尚勇〉成為全民金曲的當下，我們採訪多位塑造球場聲響的關鍵人物，討論寶島如何在美日韓影響下，從「便當便當」吼唱出Team Taiwan的台式棒球應援之路⋯⋯
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260304091450-60b3139579e8cc90af1b557d32d56d42-w400.png&q=75"></div><p align="center"><em>大數據揭開全壘打的祕密</em></p>
-
-台灣12強「冠軍之路」，可說是靠著全壘打打下。借助運科儀器設備的檢測，在2026 WBC開打前，《報導者》以科學數據與多媒體呈現，揭開全壘打「揮擊配方」的祕密。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260305082428-a66d93bbdbfcff36ba0ab6efa933edd9-w400.png&q=75"></div><p align="center"><em>跪下來接，更容易「偷好球」？WBC台灣三大捕手解析「單膝蹲捕」革命</em></p>
-
-被球迷封為「心靈捕手」的林家正，球場上示範在MLB掀起浪潮的單膝跪地姿勢，引起不少人好奇。我們採訪林家正、蔣少宏與吉力吉撈・鞏冠（Giljegiljaw Kungkuan），解析從雙腳蹲到跪姿的現代捕手蹲捕革命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260309182503-270be8b49d4fa311c35a4a2f58ff26f2-w400.jpg&q=75"></div><p align="center"><em>跌倒，再戰，台灣隊超越勝負的純粹瞬間</em></p>
-
-從跌落深淵、奮力爬起再戰，靠自己拒絕被淘汰，台灣隊直到最後一刻才扼腕失去晉級機會，無法繼2013年之後再次打進八強。不過，本屆台韓之戰打破20年來無法在WBC贏韓國的困局，為台灣國家隊寫下新的篇章，也開啟對未來棒球世代的想像。
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75"></div><p align="center"><em>有你才有報導者</em></p>
-
-這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
-
-邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
-
-這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
-
-台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
-
-衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75"></div><p align="center"><em>報導者學院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-
----
 ### 我們該怕誰──直播、街拍、間諜？從國安疑雲到群眾焦慮的台灣當代現場
 
 *2025-07-08 16:00*
@@ -1802,62 +1246,6 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250708214613-9354fbdf61a69726172625684df9c711-mobile.jpg&q=75"></div><p align="center"><em>黃瑜萍希望，守護「民主自由」的過程，應是珍惜這股價值觀，不能因為恐懼而改變標準。（攝影／陳曉威）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250322180951-48a846a24b04762e378e635249de8be1-w400.jpg&q=75"></div><p align="center"><em>改革或倒退？修法解凍軍事審判之前，12年未解的難題與斷層</em></p>
-
-軍審制度曾留下眾多冤案，如今賴清德總統宣布「因應統戰」措施包含修法重啟軍審，引發討論。政府提出的修法方向是否合理？軍法體系又該如何重拾全民信任？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240124171926-a0f7e2c5d4cef4685251b2a6fd15f8eb-w400.jpg&q=75"></div><p align="center"><em>下班後的「社區守護者」──民防訓練團如何由下而上參與全民國防</em></p>
-
-「中國衛星飛越台灣南部上空」國家警報發布後的週五晚上，台中中央公園集結20個人，背著10至20公斤重的求生物資，步行超過一小時⋯⋯下班後繼續民防訓練的人們說：我住在這裡，自然想守護它。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20231117110659-c044e8bf859350de5a8a31f621093ca5-w400.jpeg&q=75"></div><p align="center"><em>王子榮／從《異能》裡虛實交錯的國安議題，看台灣法制的待補強之處</em></p>
-
-以超能力者穿梭於南北韓的緊張局勢為背景，文武戲皆精彩的韓劇《異能》收獲高收視與討論，王子榮法官則藉此談及台灣司法守護國家安全的待補強之處。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20230825163040-08829279595f79b1ba8340d7e4aaec78-w400.jpg&q=75"></div><p align="center"><em>紅色網戰：中國駭客組織發起網路攻擊鏈，台灣百處基礎設施如何防備？</em></p>
-
-記得裴洛西來台期間台灣受到的駭客攻擊嗎？中國支持的駭客組織，正將箭頭指向全台100多處包含軍校、能源公司、水資源處理設施、電信公司、金融單位的「關鍵基礎設施」。我們的資安防護夠嗎？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20230627162143-2587d5f5acb67a10b00e3ced069d7907-w400.jpg&q=75"></div><p align="center"><em>林明昕等／強化國家關鍵基礎設施防護，加重刑罰就夠了嗎？</em></p>
-
-海纜斷纜、全台停電、總統府網站遭駭客入侵⋯⋯我國關鍵基礎設施事故頻傳，衝擊社會與國家安全。為嚇阻不法，立法院近日修法提高破壞設施者的刑責，但7位法律專家參照歐美先例，指出法案的4大缺失。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250507145308-a7c57ee8428f44d52d014098541f9c74-w400.JPG&q=75"></div><p align="center"><em>毀其心志從網戰開始：面對俄軍滲透升級、永不停火的資訊戰，烏克蘭怎麼轉守為攻？</em></p>
-
-由守轉攻是民主對抗極權政府認知戰必要踏出的一步，無論是面對國內社會的信任維繫、對敵國民眾的真相傳遞、回擊極權的官宣，還是在國際輿論舞台爭取支持，三條資訊戰線缺一不可，也都不能失守。
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75"></div><p align="center"><em>有你才有報導者</em></p>
-
-這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
-
-邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
-
-這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
-
-台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
-
-衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75"></div><p align="center"><em>報導者學院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-
----
 ### 【Data Reporter】都市樹蔭流失中？衛星影像下的台北、台中、高雄都會區樹冠覆蓋率
 
 *2026-12-14 16:00*
@@ -1976,46 +1364,6 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 這個分析方法存在兩項限制，第一項在於衛星影像解析度僅10公尺，且每一格的面積比大多數的樹冠還大，所以較容易偵測大面積的減少，而零星移除或樹冠修剪情形，較不容易偵測，這導致低估樹冠減少值；第二項限制是模型可判斷天數不足3天的區域，會被排除不列入計算，以及衛星影像還存在雲層干擾與高樓陰影等情形，這導致可分析的面積減少。因此最終分析結果的樹冠減少數值為低估值，但2024到2026年的數值變化仍顯示城市樹冠減少。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261214095223-a99389d00fc43bd35adca04899844b01-w400.jpg&q=75"></div><p align="center"><em>砍樹爭議頻傳，行道樹移除前如何好好說再見？</em></p>
-
-「如果一棵樹在森林裡倒下，沒有人聽見的話，那它有發出聲音嗎？」近來北市砍樹風波不斷，護樹人士批評市府僅張貼一紙施工公告，缺乏資訊說明與公民參與。樹木倒伏將對人車造成威脅，但在移除之前，如何跟樹好好說再見？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261213223817-933764161224f0c17d30ceb0754fb1a0-w400.jpg&q=75"></div><p align="center"><em>前人種樹後人未必乘涼？都市造林如何避免種下未來風險</em></p>
-
-一棵樹死亡、倒下，是結果而不是原因。當政府提出「都市綠蔭倍增計畫」，專家提醒，若管理制度、專業人才、預算沒有跟上，種錯樹種、欠缺養護，都可能讓看似正常的都市樹木，在多年後成為安全風險。
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75"></div><p align="center"><em>有你才有報導者</em></p>
-
-這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
-
-邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
-
-這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
-
-台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
-
-衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75"></div><p align="center"><em>報導者學院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-
----
 ### 一場未完成的公投後，賽鴿海翔300公里長征的賽制能否開啟討論空間？
 
 *2025-01-06 16:00*
@@ -2087,8 +1435,6 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 天未亮，鴿車在各大交流道定點收鴿，掌握鴿車行蹤的擄鴿集團在仁武、大樹、高雄壽山一帶山頭現蹤，一面開路，一面清除足跡。當掃網大隊空拍機升空巡邏，5、6名歹徒已在隘口定點蓄勢待發。
 
 太陽升起，山下的把風者透過無線電回報賽鴿現身。轉眼間，山坡上豎起兩根碗口粗竹竿，拉開200公尺長鳥網，賽鴿逼近那刻，擄鴿人發射紅彩帶，鴿群受驚俯衝，一隻隻自投羅網。
-
-★延伸閱讀：擄鴿現場直擊 〈鴿賽另一章：擄鴿歹徒、跑鴿同盟，天降「鳥財」的離島特殊生態〉
 
 長期偵辦擄鴿勒贖的警員阿昌（化名）表示，賽季前期，歹徒採分銷模式，擄鴿人專職捕鴿，賣給專做勒贖的人馬。當進入正式海翔賽，鴿數愈來愈少，擄鴿人便會親自出馬勒索，畢竟若被捕賽鴿是鴿友重金下注的「大組頭」，即便獅子大開口，鴿友仍會毫不遲疑匯款，一季獲利百萬不成問題。
 
@@ -2196,54 +1542,6 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 他認為，公投原可讓多元議題形成公民運動、推動改革，卻可能受到既得利益與政治動員阻礙。若只有政黨動員的議題能夠突圍，公投便容易加劇社會撕裂；讓不同議題都能進入公共討論，人們才有機會在不同議題上形成各異的立場與合作關係，讓民主社會更有韌性。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250102130330-bf0ed28884c116c56d7f021603fe4bde-w400.jpg&q=75"></div><p align="center"><em>人間鴿劇：空戰、策略戰、心理戰，與那些被賽鴿養活的人</em></p>
-
-每年春、夏、冬，都有逾10萬羽賽鴿掠過台灣的天空。這是鴿子的空戰，也是賽鴿手的策略與心理戰，人人有機會的發財夢是最大驅力，捲動每年200～300億元產業規模，及難以計量的周邊經濟效益⋯⋯
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20241227202723-7bd8b9ec61e00ab23f019d5e02251de7-w400.jpg&q=75"></div><p align="center"><em>擄鴿歹徒或跑鴿同盟？離島鴿賽特殊生態</em></p>
-
-是眾鴿友的彩金冀望，也是離島捕鴿人的外快來源，賽鴿的命運，在離島也飄搖。我們來到小琉球，直擊民眾手持鳥網，用百般招式追捕賽鴿，成為當地隨鴿賽節奏流轉的離島特殊眾生相。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20241226130305-724ebfd2e550bd093196f762e363fa41-w400.jpg&q=75"></div><p align="center"><em>菁英戰將成鳥害源頭：賽鴿變野鴿，如何與人類共存？</em></p>
-
-賽鴿被比擬為「天上飛的鈔票」，成為野鴿後便被稱作「天上飛的老鼠」，成為除之而後快的外來種，卻也不少人愛好餵鴿。當野鴿融入台灣都市、鄉村、學校甚至寺廟地景，人鴿共存有解嗎？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20241228142003-d3db4c7d1aa50f3b97503f739847b65f-w400.jpg&q=75"></div><p align="center"><em>賽鴿圖輯</em></p>
-
-從鴿舍、賽場、天空到人間，攝影鏡頭記錄鴿群的起落，而海洋上空拚盡全力回家的賽鴿沒空回答；在人類建物間盤旋覓食的野鴿，也沒有。
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75"></div><p align="center"><em>有你才有報導者</em></p>
-
-這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
-
-邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
-
-這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
-
-台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
-
-衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75"></div><p align="center"><em>報導者學院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-
----
 ### 【POV遊戲】通學路上：體驗孩童上學考驗
 
 *2026-11-12 16:00*
@@ -2276,62 +1574,6 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 礙於瀏覽器與行動裝置顯示限制，〈通學路上〉遊戲會自動根據效能顯示約100～1,800萬組降解析度後的高斯點，部分街道與場景細節可能有所缺失。《報導者》盡可能還原現場通學狀況與障礙物，然場景僅捕捉清晨現況，且模型訓練過程中經重建與後製處理，僅作為通學體驗現況參考。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261006204517-0b080f668021e4deef890fd7c7b53b26-w400.png&q=75"></div><p align="center"><em>你的孩子上學安全嗎？</em></p>
-
-《報導者》以民團檢核的基礎安全項目，擴大分析至全台3,396筆國中小學校地周邊行路環境，發現在建議通學區範圍內，近7成道路兩側都沒有人行道，速限在30公里以下學校也僅5成多；即使設有人行道，也常因寬度不足或障礙物阻擋，無法讓學童安全通行。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261006204046-e9645ec4d27844654848aa9cd95bb886-w400.png&q=75"></div>
-
-台北市外的學校，校園一周20公尺範圍內竟有超過65％的道路不是沒有人行道、就是人行道未符合寬度規定；行道樹、變電箱、停車格內的汽機車，這些在學童過馬路時容易擋住視線影響視距的障礙物，雙北的中小學附近路口有3成都被障礙物阻擋。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261006155854-635fecb758f113b17e8ac6d6d0a2f513-w400.jpg&q=75"></div><p align="center"><em>無法安心行走的通學區：交通安全如何跨出圍牆、連結社區和居民？</em></p>
-
-趕工壓力、居民或里長反對、學校人員不懂交通專業怎麼提案⋯⋯要增加人行道、改變道路或號誌規劃，做出真正安全的通學區有多難？日韓都因重大學童車禍開啟通學區的改革，台灣社會要如何不再固步自封？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250523122744-2083726c5ce349b60913f8b5b4fc7a76-w400.jpg&q=75"></div><p align="center"><em>三峽重大車禍後</em></p>
-
-三峽車禍讓社會輿論沸騰，但需要評估回訓的高風險駕駛只有高齡者嗎？還有哪些改革也很重要？台灣的駕照監理制度到底有哪些最關鍵的問題？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20230104003957-a0c7c84e556b4fcf16b19839a2177ec2-w400.jpg&q=75"></div><p align="center"><em>行人地獄</em></p>
-
-台灣的行人交通安全問題經國際媒體披露，以及如台中母子過馬路死亡等嚴重事故一再發生，從地方到中央，政府不得不正視，許多關注交通安全的民間團體提出，規劃合理明確的行人動線，改造馬路設計才是提升行人安全的關鍵。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20230104122632-f1698651ea47406f96755eab35dcc732-w400.jpg&q=75"></div><p align="center"><em>馬路醫生</em></p>
-
-25歲的劉冠頡、35歲的莊哲維，兩人因「畫馬路」的狂熱而在網路社群認識。他們除了親身推動馬路改造，也正著手於一本「完全道路設計」，希望成為台灣所有道路設計的規範藍圖。
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75"></div><p align="center"><em>有你才有報導者</em></p>
-
-這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
-
-邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
-
-這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
-
-台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
-
-衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75"></div><p align="center"><em>報導者學院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-
----
 ### 從黑海到台海：烏克蘭智庫首度為台灣提出防衛藍圖，實戰經驗能複製嗎？
 
 *2026-11-08 16:00*
@@ -2450,62 +1692,6 @@ SCIS在報告中特別強調，團隊並非印太地區的專家，無意對台�
 
 但作為有別於官方的獨立智庫，布查茨基期待可以打破外交困境，做想做的研究。她也希望告訴台灣的讀者：
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260504182737-6d4c4fdb9745d819052ab1b379a4a41e-w400.jpg&q=75"></div><p align="center"><em>一個烏克蘭軍人的工作清單，和他們在前線建立的「無人機長城」</em></p>
-
-在俄軍日夜攻擊的前線城市，我們見證一條24小時運作、橫亙上千公里戰線的「無人機長城」：操作員數量已超過步兵，戰場上的生死節點，正由這些前線部隊自行「客製化」的無人載具接手⋯⋯
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250421171659-f0d49ccb35deb7fb7477ed6246904da6-w400.jpg&q=75"></div><p align="center"><em>走進烏克蘭無人機生產線（上）：軍民合作救國的產業動員，面對哪些供應鏈困境？</em></p>
-
-幾乎是從無到有，烏克蘭的無人機如今不只是前線進攻主力，更是歐盟取經、加強合作的原因。群眾募資、三班制、還能客製化，記者走進烏克蘭無人機「家庭工廠」，看見年產450萬背後的全民一心與中國供應鏈隱憂。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250421203905-8868223f5a1c28974293d26b1efc046a-w400.jpg&q=75"></div><p align="center"><em>走進烏克蘭無人機生產線（下）：不能只靠政府，從公寓到新創聚落的「國防自主」革命</em></p>
-
-「我認為最大的推動力，不是市場，而是真實的需求與威脅。這場戰爭影響了每一個烏克蘭人的生活。我們要建立這個（無人機國防自主）產業，要建立我們自己的防衛能力，我們不想再依賴他人。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250317105824-766f236885c0259e0e26cbfd5b1f7490-w400.jpg&q=75"></div><p align="center"><em>專訪烏克蘭國際軍援操盤手：在列強間突圍，烏克蘭絕境求生的第一線觀點</em></p>
-
-哪個國家能在敵方電子系統的壓力下，於戰場同時測試數以萬計的無人機與其他先進技術？「我相信未來5年內，每個國家都會爭相招攬烏克蘭的軍事專家、工程師、軍工產業的研發經驗與技術人才。這些經驗，我認為對台灣也極具價值。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260413120546-015975661d9cced4c90af23a49acc6b4-w400.jpg&q=75"></div><p align="center"><em>1.25兆的拔河：全球「再武裝」浪潮下，台灣軍購現況、預算僵局卡在哪？</em></p>
-
-全球因動盪掀起「再武裝」浪潮，但美國軍工產能衰退，各國軍購都面臨供不應求。台灣身處多重窘境的夾攻下，如何發展以小搏大的不對稱戰力，並尋求有社會共識的生存之道？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20221226101436-cb16dbb7e65acd7a7ceebe4154e873a9-w400.jpg&q=75"></div><p align="center"><em>百萬架無人機保台的想像背後，「平戰轉換」如何化為現實？</em></p>
-
-受烏克蘭經驗啟發， 前聯電董事長曹興誠率先提出「百萬無人機保台」計畫，也有民間組織將操作無人機納入民防訓練項目，期待強化台灣國防的韌性。只是，理想化為現實需要突破那些難關？
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75"></div><p align="center"><em>有你才有報導者</em></p>
-
-這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
-
-邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
-
-這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
-
-台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
-
-衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75"></div><p align="center"><em>報導者學院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-
----
 ### 【投書】再見Punch！從實驗室到動物園，那些小猴子們教會人類的愛與勇氣
 
 *2026-12-13 16:00*
@@ -2562,62 +1748,6 @@ SCIS在報告中特別強調，團隊並非印太地區的專家，無意對台�
 
 謝謝Punch來到這個世界，用生命教會人類這麼多事，也療癒我們心裡的小孩。Punch再見，希望你已經到了能被媽媽溫柔擁抱的地方，做一隻最自在快樂的猴子。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20241022145037-161daf6bfc26839d9857119454cb8467-w400.jpg&q=75"></div><p align="center"><em>阿潑／我是福寶的雲端飼養員</em></p>
-
-原本以為一部「外國熊貓的紀錄片」不太可能有好票房，《再見，福寶》卻在上映首週就創下1,300萬元的成績，台灣也成為此片海外票房最高的國家，飼養員「姜爺爺」更在來台兩天內開了9場見面會。這個數字來自哪裡？我不免好奇。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20190520175450-4e1ca1daf5fdbea0f648660a5e626835-w400.png&q=75"></div><p align="center"><em>真的假的？有奶不一定就是娘？</em></p>
-
-孩子依戀父母，是因為對食物的需求、還是對撫慰的渴望？美國心理學家哈洛用一群猴子做實驗，帶我們看見了「母愛的本質」...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20190110113157-dd02bf401c3ee60a77704aa30bef33c5-w400.jpg&q=75"></div><p align="center"><em>培理／遍體鱗傷長大的孩子能復原嗎？關鍵在於「打造療癒社群」。（路透社）</em></p>
-
-遭遇虐待與創傷的兒童，最需要健康的社群以緩解幼年時期的痛苦。有些精神科醫師雖然出於好意，但若急著在孩子遭遇創傷後立刻強迫他們「敞開心胸」或「宣洩怒氣」，只會造成反效果。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20160817181548-8be7dd224e6a75630b352ba9819ce562-mobile.jpg&q=75"></div><p align="center"><em>科學觀點：負面的童年經驗如何影響我們_FB_插畫╱詹喬棻</em></p>
-
-童年時期的負面經歷，也預告了乖舛的成年人生：在社交生活、或身心狀態面臨較高的健康風險，甚至過早死亡。從臨床研究來看，童年創傷會讓成年容易陷入危害身心的癮症，主因是，一般人視為殘害身心的習慣，卻是許多人面對痛苦時的唯一解答，麻痺那些羞於啟齒的感覺與回憶。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20230816100757-98095e6386281a936ec89af38c138b72-w400.jpg&q=75"></div><p align="center"><em>與「水豚君」互動的誘人商機背後──逾4成展演場所不合法，動物福利難把關</em></p>
-
-可以餵食、合照，甚至抱抱水豚君，主打零距離互動的動物展演熱潮近年蔓延全台。然而據調查至少4成展演場所未取得許可，動物福利水準堪憂。對此，公部門的執法困境是什麼？消費者可以怎麼做？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20230329161749-cea04f4c9ecc2d6ec062d0428a9af95b-w400.jpg&q=75"></div><p align="center"><em>螢幕前的狒狒之死，與暗影下的野保業務</em></p>
-
-狒狒之死的情節曲折荒謬，引發民眾怒火。這起羅生門凸顯出官員對野生動物的漫不經心，圍捕過程缺乏專業帶隊者，指揮系統混亂，而問題背後是地方政府長期偏重流浪犬業務、經濟動物，人力不足，野生動物業務遭邊緣化⋯⋯
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75"></div><p align="center"><em>有你才有報導者</em></p>
-
-這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
-
-邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
-
-這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
-
-台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
-
-衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75"></div><p align="center"><em>報導者學院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-
----
 ### 18張圖表，帶你看2026九合一大選關鍵結果
 
 *2026-11-28 16:00*
@@ -2694,8 +1824,6 @@ SCIS在報告中特別強調，團隊並非印太地區的專家，無意對台�
 
 民眾黨2020年成立，2022在地方選舉初試啼聲，取得14席（包含台北4席），今年則斬獲34席，整體當選率53.1%，較2022年當選14位、整體當選率16.3%倍增不少。其中台北提名6席全上，自行宣布「6席全到位，台北全壘打」。台北市、新北市、台中市、新竹縣、新竹市、彰化縣民眾黨都獲選3席以上，未來有望在新北、台中、新竹縣市及彰化縣等地方議會組成黨團。
 
-★延伸閱讀： 〈卞中佩：蔣萬安成為白營議員母雞，民進黨全國議員得票數超越藍營值得觀察〉
-
 至於此次選舉首度出現的 四合一「台灣前進」陣線（時代力量、小民參政歐巴桑聯盟、台灣基進、台灣綠黨） ，在全台14縣市推出29席議員候選人，本屆共5席當選，都是時代力量的候選人。當選者包括3位現任的新竹市議員蔡惠婷、林彥甫和廖子齊，首次當選的則有新竹縣議員李雅芬及張育慈。
 
 台灣前進選舉當日晚間召開記者會，時代力量黨主席王婉諭表示，4個政黨合作很不容易，但多元意見仍相當重要。這次結果不如預期，後續台灣前進的規劃，會在討論後再跟外界報告。
@@ -2722,64 +1850,6 @@ SCIS在報告中特別強調，團隊並非印太地區的專家，無意對台�
 
 全國廢核平台在公投結果出爐後提出3點聲明：主文模糊難有法律效力，核電重啟仍需遵循法定程序；別讓「核電振興經濟」變成「經濟振興核電」；核廢與核安紅線不退讓，政府與朝野均應負起責任。平台強調，公投結果不能取代科學專業，更不能免除政府責任，感謝所有投下不同意票的民眾，將持續監督核電。
 
-★延伸閱讀： 〈8年第4次核能公投：核電振興經濟？6大爭點看「廢除非核家園」公投〉
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129172525-927b8b9cc29432ec373a56b52a284ce7-w400.jpg&q=75"></div><p align="center"><em>小笠原欣幸：國民黨2028將面臨政黨路線、總統候選人提名與藍白合三大難題</em></p>
-
-日本學者小笠原欣幸認為，蔣萬安陣營充分認知，拉到多少民眾黨的票將是連任關鍵，從結果來看也驗證民眾黨仍有一定支持度。「但這也是國民黨的矛盾與困境」，未來藍白合的影響力是否維持、在其他縣市是否也加分，是國民黨必須思考的問題。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129114349-6ba141ca4a03a6fa05de35f9ec932990-w400.jpg&q=75"></div><p align="center"><em>卞中佩：蔣萬安成為白營議員母雞，民進黨全國議員得票數首次超越藍營值得觀察</em></p>
-
-本次台北市長選戰中最後階段的「藍白合」，對於市長、市議員席次的影響是什麼？上屆黃珊珊票源分流到哪能辨識嗎？《報導者》訪問長期研究政治社會學與台灣選舉的政治大學創新國際學院助理教授卞中佩，試圖從數據分析。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129010627-ad35175efd370e08368919fe5be421c0-w400.jpg&q=75"></div><p align="center"><em>王奕婷：藍訴諸保守立場有效，綠傾向進步價值也有斬獲</em></p>
-
-成大政治系教授王奕婷觀察，洋流吸引的是傾向進步價值的選民，國民黨在選戰中打毒品、光電議題是訴求保守的選民，而台北市不僅藍營基本盤穩固、又是較高齡化的都市，從結果來看，保守價值勝過進步訴求。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129002310-4ebb49c2a1a8257f049fdb32f227afea-w400.jpg&q=75"></div><p align="center"><em>張登及：民進黨小勝，國民黨勉強過關，民眾黨穩住陣腳</em></p>
-
-台大政治系教授張登及分析，民進黨全國整體得票數提升，雙北雖沒有成功翻轉，但「洋流」確實有外溢到其他縣市，綠營小勝；國民黨最後只能算是勉強過關；民眾黨全國議員席次大有斬獲，成功穩住腳步，避免泡沫化。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129001120-8338aba90ed45b0622609ba7f061ec84-w400.jpg&q=75"></div><p align="center"><em>野島剛：當「推」文化進入台灣政治，鐘擺卻停在中央</em></p>
-
-一方面「推」的文化已經進入政治，「洋流」為民進黨注入新能量，使年輕人重新把政治參與當成可以投入、分享甚至享受的事情；實際結果卻又反映基本盤的穩固和參政經歷的多元仍是不可忽視的關鍵⋯⋯
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123184524-7908b66c04240e25f0e9dad04c7ad5ca-w400.jpg&q=75"></div><p align="center"><em>【總論篇】檢視六都市長候選人政見</em></p>
-
-面對候選人洋洋灑灑的各類政見，究竟要如何全面了解並評比？我們請12位六都市長主要候選人，填寫生養住育、社會安全網、交通安全與綠運輸、都市韌性與產業政策四大面向，再由專業團體檢視與解讀。
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75"></div><p align="center"><em>有你才有報導者</em></p>
-
-這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
-
-邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
-
-這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
-
-台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
-
-衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75"></div><p align="center"><em>報導者學院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-
----
 ### 線上收聽：《報導者》Podcast節目The Real Story、路邊攤計畫列表
 
 *2021-12-22 16:00*
@@ -2820,54 +1890,6 @@ EP11、EP12｜ 最熱門的蝸居、最奇葩的裝潢：台灣租屋市場的�
 
 如果你支持我們、想要聽到Podcast做出更多好內容，歡迎 「點擊此處」 成為報導者贊助夥伴。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20201022160015-f5ea2955cbc5ea7c70d99d7dd5ef314d-w400.jpg&q=75"></div><p align="center"><em>《報導者》Podcast專區：如何訂閱我們？</em></p>
-
-在SoundOn、Spotify、Apple Podcast、Google Podcast、KKBOX各大平台上訂閱我們，可以更早接收到節目更新喔！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20180813113921-290be71d8fc6e824646e5c9598c148ec-w400.png&q=75"></div><p align="center"><em>常見問題</em></p>
-
-《報導者》是一個什麼樣的媒體？營運經費來自哪裡？未來目標又是什麼？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20200212172443-e31445bfccae7dd3bfec5cd3aebeec06-w400.jpg&q=75"></div><p align="center"><em>五個方法掌握報導者</em></p>
-
-想知道《報導者》今天發布了什麼報導嗎？總是因各式演算法而漏接《報導者》的最新消息嗎？別擔心，我們整理支持方案、Web App與Podcast等訂閱方法，讓你成為第一時間掌握《報導者》的人！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20191219171039-fc73619ec35625e291329bf349e93304-w400.jpg&q=75"></div><p align="center"><em>《報導者》影響力報告：看見深度追蹤報導，對社會的實質改變</em></p>
-
-《報導者》影響力報告用「擴大能見度、主動發聲、產生回應、促成改變」 四大指標，追蹤調查報導的影響力視覺化，邀您在看見新聞促成的改變後，加入贊助《報導者》的行列。
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75"></div><p align="center"><em>有你才有報導者</em></p>
-
-這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
-
-邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
-
-這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
-
-台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
-
-衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75"></div><p align="center"><em>報導者學院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-
----
 ### 蔡旻螢／走進風景之後：《雲在兩千米》與沉浸式影像的觀看邊界
 
 *2026-12-12 16:00*
@@ -2932,38 +1954,6 @@ VR看似取消了景框與距離，看似讓人擺脫取景、丈量、占有世
 
 近年來，台灣東南部的藝術能量正不斷積累。我們如何想像南方？我們又要如何重新認知藝術的可能？
 
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75"></div><p align="center"><em>有你才有報導者</em></p>
-
-這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
-
-邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
-
-這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
-
-台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
-
-衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75"></div><p align="center"><em>報導者學院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-
----
 ### 【圖文故事】祭歌未歇──賽夏族paSta'ay十年大祭
 
 *2026-12-11 16:00*
@@ -3038,62 +2028,6 @@ VR看似取消了景框與距離，看似讓人擺脫取景、丈量、占有世
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210113029-e7bc9be854e755cc66b2051af1c0a316-mobile.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210003908-44fda0deeaf0ad4fba584596dec26650-w400.jpg&q=75"></div><p align="center"><em>走進賽夏族心靈宇宙──在paSta'ay十年大祭與矮靈的約定</em></p>
-
-記者隨著《矮人祭之歌》數位修復版放映，走進位於新竹縣五峰鄉原拍攝地的賽夏矮靈祭場。恰逢十年大祭，我們從祭典的準備期、河邊會議、練歌現場、祭場，最後隨著族人抵達溪邊完成河邊送靈儀式，感受到矮人與賽夏人的約定，百年來根深蒂固。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261210104200-d6a14c9b5ce48ecbae590e266b13d4f4-w400.jpg&q=75"></div><p align="center"><em>40年後重返記錄現場──隨《矮人祭之歌》唱進賽夏文化</em></p>
-
-今年適逢賽夏族矮靈祭十年大祭，影視聽中心帶著數位修復版的《矮人祭之歌》，回到當年拍攝地放映。群山環繞的祭場依然是北賽夏群的集會中心，看完紀錄片的耆老也激動地說：「40年後，我們還是唱一樣的歌、跳一樣的舞。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20230131144600-af3379e30de71062ab6252de3fad4d36-w400.jpg&q=75"></div><p align="center"><em>重新伐下族人親手種的樹──賽夏族重返山林的漫漫回家路</em></p>
-
-2022年，苗栗南庄首度出現賽夏族人組成的林業合作社，承包林務局伐木業務，寫下台灣林業史新頁──其中還包含曾參與盜伐的山老鼠。歷經近80年與林務局的對立、和解，原住民終以主角身分抬頭挺胸走進森林。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240828151927-e4700943d84a05b0de8d5af24980ee29-w400.jpg&q=75"></div><p align="center"><em>走入日常祭儀的「土坂時間」：擺脫觀光凝視的部落文化展現，如何成為可能？</em></p>
-
-在東部振興觀光的討論聲中，位處南迴、沒有大山大水的土坂部落，試著跳脫觀光客的凝視，讓族人在小米收穫祭述說自己的故事。觀光客不再只是遙遠的他者，而是日常祭儀的一分子、部落文化傳播的生力軍。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240828150637-03bc5bb88811d9c1158e6a3d6c5ab559-w400.jpg&q=75"></div>
-
-有別於許多地方導覽員都是地方耆老，土坂部落見學之旅團隊大膽讓部落高中生、大學生成為引路人，介紹偷跑去喝酒睡覺的小角落，分享自己的夢想、失落和驕傲。這樣的交流讓部落新生代能被看見、也看見更多未來可能⋯⋯
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240813145910-855e7f89906c41d79ca1845d92d87869-w400.JPG&q=75"></div><p align="center"><em>林潤華／重返人間的鬼魅──讀《噤聲之界：北臺灣客庄與原民的百年纏結和對話》</em></p>
-
-《噤聲之界》作者梁廷毓梳理自身家族、乃至北台灣許多漢人／客家移民開墾史的佚失片段，其中，「無頭祖先」便是帶領讀者進入家族史乃至於族群衝突歷史的楔子，「靈異傳說」讓歷史小人物也能藉魂發聲⋯⋯
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75"></div><p align="center"><em>有你才有報導者</em></p>
-
-這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
-
-邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
-
-這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
-
-台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
-
-衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75"></div><p align="center"><em>報導者學院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-
----
 ### 劉千鈺、鄭宇辰／當影像成為有機的物質總和：2026巴塞隆納實驗攝影節
 
 *2026-12-05 16:00*
@@ -3250,62 +2184,6 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261111113446-12cc2631f1aea9131f76f4dd68610571-mobile.jpg&q=75"></div><p align="center"><em>巴塞隆納的海邊，一個身影踏入水中，光線隨著漣漪散開，短暫形成的影像又在下一道浪潮中消逝。或許影像從來不是一個靜止的終點，而是在時間與物質的交會之間，不斷生成、改變，再次開始。（攝影／鄭宇辰）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250918113409-5cd6a140c551d05086f3b326c6269f0f-w400.jpg&q=75"></div><p align="center"><em>黃世澤／相機可以民主嗎？首屆台灣國際攝影節的影像權力思辨</em></p>
-
-技術賦予每個人按下快門的權力，我們是否真正理解了影像的民主意涵？或者，我們只是在社群媒體的演算法中，被決定該看見什麼？首屆台灣國際攝影節以「民主的相機」為名，提供一個與他人共同在場的觀看與反思空間。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260521210404-b30ffa740895c051ddd745de20103d55-w400.jpg&q=75"></div><p align="center"><em>黃世澤／在影像與現實邊緣——2026京都國際攝影節「EDGE」的當代詰問</em></p>
-
-在現實備受考驗的時代邊緣，影像究竟能做什麼？又是為了什麼而存在？5月中旬甫落幕的京都國際攝影節，在古都建築與氛圍間，展出各國創作者選在物理現場或歷史現場消失之前，透過相機為當代社會留下的實存見證。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250718191233-463b028312482002b06f4f25ad1d5b45-w400.jpg&q=75"></div><p align="center"><em>黃世澤／不服從的影像：2025亞爾國際攝影節現場觀察與省思</em></p>
-
-一個文化節慶的靈魂，在於一個強而有力的核心哲學。「不羈」是年度主題，但亞爾國際攝影節歷年主題和展覽內容都與「不服從」、「批判性」、「回應時代危機」等概念相呼應，超越了單純的展覽拼湊，成為一個持續提問的思想場域⋯⋯
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20230727211535-9b6660160dd0e9262a0bd2600b074268-w400.jpg&q=75"></div><p align="center"><em>許震唐／當古城成為影像展館，2023法國亞爾國際攝影節紀行</em></p>
-
-已有50年歷史的亞爾國際攝影節，是歐洲最盛大的攝影展，集中世紀歷史與現代繪畫藝術於一身的亞爾古城，成為為期3個月的展場，讓世界各地的各種影像在此匯集，攝影師許震唐帶來一手觀察。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240215163942-4f69bbb78c3ace8e588e1225374bbd64-w400.jpg&q=75"></div><p align="center"><em>劉姿蘭／以攝影為媒：第十四屆金邊攝影節中，臺灣作為貴賓國的跨文化對話與觀察</em></p>
-
-金邊攝影節已有15年歷史，除了以獨特的形式展現法國文化的影響，將影像藝術帶入非傳統的展覽空間，2023年更將台灣列為首個亞洲貴賓國，透過影像交流，展現台灣當代攝影的獨特風貌，也連結彼此的共同關懷。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20190429150356-fb62ee608d96e7c7d518fb58518100b4-w400.JPG&q=75"></div><p align="center"><em>Chris van Laak／以群眾為中心的吳哥攝影節_(攝影/Chris van Laak)</em></p>
-
-即將邁入第15屆的吳哥攝影節和工作坊，亞洲攝影師不只在此交流，面對愈多的政經壓力，更形成「我們有彼此作為後盾」的連結。
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75"></div><p align="center"><em>有你才有報導者</em></p>
-
-這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
-
-邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
-
-這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
-
-台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
-
-衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75"></div><p align="center"><em>報導者學院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-
----
 ### 【圖輯】金馬63：把艱難化為永恆的光
 
 *2026-11-22 16:00*
@@ -3362,62 +2240,6 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261123011349-11c84c017cf31a96b0ad1090be8c046f-mobile.jpg&q=75"></div><p align="center"><em>第63屆金馬獎頒獎典禮會場外，以「再見江湖」為題的主視覺設計。（攝影／陳曉威）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261119023559-900dd0e3347025cbdd6e71bd34a9a332-w400.jpg&q=75"></div><p align="center"><em>李屏賓交棒，張震接力──金馬主席的精神象徵與全新江湖</em></p>
-
-「張震就是我的不二人選，」金馬執委會前任主席李屏賓斬釘截鐵地說。從台灣電影的舊時代走來，張震扛下了大旗朝著新世代前去，在那條承先啟後的路上，金馬的下一局江湖儼然成形。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261122223200-08801184dec1a4de6b5bf0241ea21e29-w400.jpg&q=75"></div><p align="center"><em>女孩舒淇</em></p>
-
-舒淇《女孩》裡貫穿全片的基隆中山陸橋，呼喚著侯孝賢《千禧曼波》；許承傑《雙囍》裡的圓山大飯店意象，令人聯想到楊德昌《一一》與李安《囍宴》。綜觀台灣新電影過去40餘年，是承先並同時啟後，無論其精神是反抗、冒險還是情義，仍在今年的金馬獎遍地開花。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261117202608-1edc676c0b85a03df91c2420796562ff-w400.jpeg&q=75"></div><p align="center"><em>幸福背後的烏雲──《雙囍》導演許承傑、編劇謝沛如拼湊笑淚悲喜劇</em></p>
-
-「結一次婚、辦兩場婚禮，聽起來很荒唐，但我真的就辦了兩場婚禮。」許承傑的父母在他3歲的時候離婚，電影裡面童年的高庭生獨自一人搭飛機、往返在父母之間，時而掙扎、時而糾結的心境，很多就是導演自己的心路歷程。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261121000800-d60d4d57aca35c1b32313e60b3844a82-w400.jpeg&q=75"></div><p align="center"><em>吃盤乾炒牛河，找到善惡背後的理解──《善男信女》楊兩全的香港浮世繪</em></p>
-
-相信與理解，是楊兩全想透過《善男信女》傳遞給所有觀眾的核心意義：兩名主角從一開始彼此的無法理解，最終發現有些苦痛和困境是相通的，然後就會在某個意想不到的瞬間，接住彼此，成為黑暗中的一點微光。吃飽了最後那盤「乾炒牛河」，就有力氣往下走了。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261122144522-e36067bdd4ff349321d514ba087b6ae3-w400.jpg&q=75"></div><p align="center"><em>痛苦而美麗，寫給新加坡的國族情書──《我們不是陌生人》陳哲藝、楊雁雁三部曲最終章</em></p>
-
-三部曲系列如同一場陳哲藝對新加坡和解的漫長旅程。從《爸媽不在家》、《熱帶雨》到《我們不是陌生人》，他與老班底演員楊雁雁、許家樂歷經長達14年的旅程；體驗的成長苦痛、回看的家鄉情感，那些變與不變竟是如此美麗的事。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261116125311-55f9bc212775759ad436c11c7cfbd844-w400.jpg&q=75"></div><p align="center"><em>在電影中長成大人──《女孩》白小櫻、林品彤的青春映像</em></p>
-
-《女孩》是舒淇導演半自傳處女作，片中兩位「女孩」一靜一動彷彿雙生火焰，用不同的方式面對複雜的世界；她們透過電影學習壓抑情緒、理解倔強、擁抱自己，提早懂得那些長大成人的難題⋯⋯
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75"></div><p align="center"><em>有你才有報導者</em></p>
-
-這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
-
-邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
-
-這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
-
-台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
-
-衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75"></div><p align="center"><em>報導者學院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-
----
 ### 家人缺席之後：陪伴陌生人走完最後一程的有緣人
 
 *2026-09-16 16:00*
@@ -3512,62 +2334,6 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260909163902-7762dda657ff257cd4aba00448975e64-desktop.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260914193637-44315304b996badf037906a315cdb2ad-w400.jpg&q=75"></div><p align="center"><em>消失以前：家人變少、關係變遠的「無緣時代」來臨，人生歸途終究孤獨？</em></p>
-
-在孤獨死案件及政府的「有名無主」死亡公告裡，我們看見愈來愈多「無人知曉的死亡」。曾經大眾所熟悉、以家庭為核心的支持網絡，正在弱化。那些過去由家人承擔的照顧、陪伴與人生最後的安排，未來又會由誰承接？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260914110740-93bb219801183e6b73a8e03ec99176b9-w400.jpg&q=75"></div><p align="center"><em>消失以後：當制度仍以血緣優先，5年3千位「有名無主」者留下的死亡圖譜</em></p>
-
-台灣5年有近3,000名已知身分卻無親屬認領的死者。里長、基層公務員說，在目前以血緣優先的法律制度下，亡者即便有朋友、鄰居、同事惦記並想送別最後一程，難上加難；他們遺留下的遺物、遺產，處置起來也充滿矛盾與困難。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260915141541-c776d740245fe96f7f7230819d7830cf-w400.jpg&q=75"></div><p align="center"><em>他們從何時開始慢慢「消失」？一名女兒與友人看見的「孤立」與「無緣」</em></p>
-
-一個人不是到了獨自死亡那一刻，才突然變得孤立。離家、失聯、失去住處，在疾病與貧窮中接連受挫，都可能讓他與親友的距離愈來愈遠。我們試著從遺族與友人的視角了解：兩個獨居猝逝的人，生前遇上哪些維繫關係的難？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260914155615-c31478f5b687d5bf4ba9e4d58eecd1c9-w400.jpg&q=75"></div><p align="center"><em>高齡海嘯第一排：卸下照顧重擔後，他們如何預習自己的老？專訪郭強生、鄭秋豫</em></p>
-
-人生壯年大把時間，他們傾盡全力照顧父母、子女；等到自己也走入六、七旬，身旁卻不一定有人能照顧自己。62歲的作家郭強生、76歲的語言學者鄭秋豫，從高齡「海嘯第一排」回頭向尚未走到這一步的人們「通風報信」。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260915145505-17c6b0d07a2a24ff11432196c028c7a0-w400.jpg&q=75"></div><p align="center"><em>敲開孤立的家門：台北、新北、嘉義3個社區，如何嘗試重新連結高齡鄰里？</em></p>
-
-超高齡與獨居人口的激增，是台灣社區裡的普遍情況。當孤獨生活已逐漸成為常態，但如何不讓孤獨變成孤立？當政府的名冊找不到所有需要幫助的孤立者，地方社區又如何找到他們、敲開他們的家門？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260915161412-717d7c33d076ceb0e67d7c1076ab80aa-w400.jpg&q=75"></div><p align="center"><em>給「獨活者」的養老準備7問：如何立遺囑？我的遺物、遺產會怎麼處理？</em></p>
-
-不只是高齡者，現在有許多年輕人也以獨居、單身、不生育且沒有朋友的方式生活。無論你已是獨活者，或預期未來可能一個人老去，走向終點前可能都得面對緊急救援、醫療決定，以及最後的身後事；這些事，可以提早做好哪些準備？
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75"></div><p align="center"><em>有你才有報導者</em></p>
-
-這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
-
-邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
-
-這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
-
-台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
-
-衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75"></div><p align="center"><em>報導者學院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-
----
 ### 【Hello World】從天而降的「高山海嘯」：冰河退縮、救災矛盾和沉默的跨境預警，如何加劇尼泊爾世紀洪災？
 
 *2026-08-30 16:00*
@@ -3662,38 +2428,6 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 「從燃燒化石燃料、累積溫室氣體所導致的冰河融化，到在喜馬拉雅山脈的跨境河流上興建昂貴的水力發電廠，再到沿河修築高速公路、發展聚落，以及背後的腐敗、貪婪與治理失靈，」社論指出，「從這些角度來看， 這場災難的每一個層面，都不能以『天災』作結 。」
 
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75"></div><p align="center"><em>有你才有報導者</em></p>
-
-這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
-
-邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
-
-這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
-
-台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
-
-衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75"></div><p align="center"><em>報導者學院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-
----
 ### 「高深」莫測，三度發布紅色警戒又解除：花蓮萬里溪堰塞湖穩定溢流，互動地圖看災防過程
 
 *2026-07-21 16:00*
@@ -3804,38 +2538,6 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 王价巨說，過去長期以來台灣政府的防災決策一直承擔過大的風險管理責任，而弱化了民眾自己的風險管控責任，「以颱風為例，即使目前的預報及監測資訊都非常精細，大家每次只關注政府最後宣布颱風放不放假，而沒有關注雨量、風速、影響的範圍。」他說，其實現在民眾已經有高度的資訊整合能力，政府應該把整個決策過程、原因、氣象條件都告訴民眾，因為決策者也不是憑空做出決策，而是把氣象預測、防災需求等多元條件納入考量。防災風險，不是政府或政治人物一個人承擔，而是每個人、組織、單位都要承擔的責任。
 
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75"></div><p align="center"><em>有你才有報導者</em></p>
-
-這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
-
-邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
-
-這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
-
-台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
-
-衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75"></div><p align="center"><em>報導者學院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-
----
 ### 【Data Reporter】獨家圖解：橋梁機車道實體分隔島拆除後，交通事故降低多少？
 
 *2026-06-10 16:00*
@@ -3932,62 +2634,6 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 陽明交大運輸與物流管理學系教授吳昆峯表示，員警在處理橋梁事故時的最優先任務往往是恢復車流通行而不是處理事故，出現大量隨意填寫GPS點位的情形並不令人意外。但員警填寫的文字資訊相對可靠，可初步作為事故位置的依據。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260608154703-eb0bf017a3d881b1a9def7bb2284a910-w400.jpg&q=75"></div><p align="center"><em>從淡江大橋機車道過窄爭議，看長期被忽視的機車安全規範</em></p>
-
-從規劃到動工歷時數十年的淡江大橋，2026年5月終於正式通車，卻爆出實體分隔機車道「車道寬太窄」的爭議。到底車道寬怎麼計算？工程師的真心話是？機車在台灣交通法規裡的定位為何長期處於灰色地帶？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260512134832-2aa191e6631c1c44f8faa0f6c8b74c9e-w400.jpg&q=75"></div><p align="center"><em>淡江大橋測試</em></p>
-
-橋是答案，還是下一個問題的開始？淡水河口的天際線、新市鎮的擴張極限、河口兩岸往後的生活樣貌，都還在大橋的影子裡，繼續被牽動。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20220707014212-c5e89b96bb83954200650c23abcd9ca6-w400.jpg&q=75"></div><p align="center"><em>機車解嚴革命：年輕騎士爭路權，他們點燃哪些交通安全論爭？</em></p>
-
-你騎機車嗎？有感受到道路設計「奇怪」嗎？近年一群年輕白牌機車騎士上街爭路權，發動一場道路規劃的交通革命。在台灣實施長達40多年的現行規範後，終於敲開與公部門對話、改變的可能。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20251223220806-267cc56d6b4e859805ff72eea7ef6f3e-w400.png&q=75"></div><p align="center"><em>全台圓環大體檢（上篇）首圖</em></p>
-
-《報導者》根據警政署開放資料，盤點發生在全台119個圓環的4,696筆不重複傷亡事故數據，並依照圓環的大小、車道配置、常發生的事故類型分析，整理出台灣大車流量圓環設計的三大潛在安全問題。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20251223213014-ea8a43ce6f6c0a33690e68ddb802f93e-w400.png&q=75"></div><p align="center"><em>2025圓環體檢_設計_新</em></p>
-
-翻開台灣圓環改造年表，從2022年台南歸仁圓環以來，全台共有11個新設置、或舊圓環大幅度更新標誌標線、或從正交改為圓環⋯⋯本文分析這些變革的成效，也作為其他路口改造的參考。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20230104122632-f1698651ea47406f96755eab35dcc732-w400.jpg&q=75"></div><p align="center"><em>馬路醫生</em></p>
-
-25歲的劉冠頡、35歲的莊哲維，兩人因「畫馬路」的狂熱而在網路社群認識。他們除了親身推動馬路改造，也正著手於一本「完全道路設計」，希望成為台灣所有道路設計的規範藍圖。
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75"></div><p align="center"><em>有你才有報導者</em></p>
-
-這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
-
-邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
-
-這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
-
-台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
-
-衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75"></div><p align="center"><em>報導者學院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-
----
 ### 《報導者》常見問題 Q&A
 
 *2018-07-31 16:00｜所撰寫的*
@@ -4080,45 +2726,11 @@ Podcast節目以聲音建立起「關係」，把「真實」直接送給閱聽�
 
 SoundOn｜ https://bit.ly/39XGpdy
 
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75"></div><p align="center"><em>有你才有報導者</em></p>
-
-這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
-
-邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
-
-這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
-
-台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
-
-衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75"></div><p align="center"><em>報導者學院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-
----
 ### 《報導者》影響力報告：看見深度追蹤報導對社會的實質改變
 
 *2021-02-08 16:00*
 
-《報導者》影響力報告用「擴大能見度、主動發聲、產生回應、促成改變」 四大指標，追蹤調查報導的影響力視覺化，邀您在看見新聞促成的改變後，加入贊助《報導者》的行列。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20191219171039-fc73619ec35625e291329bf349e93304-mobile.jpg&q=75"></div><p align="center"><em>《報導者》影響力報告：看見深度追蹤報導，對社會的實質改變</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20191219171039-fc73619ec35625e291329bf349e93304-mobile.jpg&q=75"></div>
 
 自2019年底報導者文化基金會推出首本「影響力報告」以來，透過整理過往報導與工作成果，提供給贊助者了解每一筆捐款促成了什麼樣的實質改變，並放上網站免費開放所有讀者線上閱讀。
 
@@ -4144,50 +2756,6 @@ SoundOn｜ https://bit.ly/39XGpdy
 
 2025年是帶著感謝的一年。感謝讀者的支持與受訪者的信任，讓我們能堅守獨立精神走過10年。這一年，我們的多項報導在社會發揮關鍵影響力，在10歲之際，我們也舉辦一系列活動和讀者分享這項里程碑。這份影響力報告，記錄了我們與無數讀者、支持夥伴共同成就的旅程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20200212172443-e31445bfccae7dd3bfec5cd3aebeec06-w400.jpg&q=75"></div><p align="center"><em>五個方法掌握報導者</em></p>
-
-想知道《報導者》今天發布了什麼報導嗎？總是因各式演算法而漏接《報導者》的最新消息嗎？別擔心，我們整理支持方案、Web App與Podcast等訂閱方法，讓你成為第一時間掌握《報導者》的人！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20180813113921-290be71d8fc6e824646e5c9598c148ec-w400.png&q=75"></div><p align="center"><em>常見問題</em></p>
-
-《報導者》是一個什麼樣的媒體？營運經費來自哪裡？未來目標又是什麼？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20211021185119-71ab98202fe4ea4be3c3287df20c5b1f-w400.jpg&q=75"></div><p align="center"><em>報導者六週年大合照-6</em></p>
-
-成立6年的《報導者》，獲得卓越新聞獎「社會公器獎」殊榮，評審召集人、中正大學傳播系胡元輝肯定《報導者》追求公共社會價值的調查報導，在新聞業面臨信任危機與轉型挑戰的此刻，以非營利方式與獨立報導風格，在當代深具啟示價值。
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75"></div><p align="center"><em>有你才有報導者</em></p>
-
-這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
-
-邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
-
-這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
-
-台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
-
-衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75"></div><p align="center"><em>報導者學院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-
----
 ### 《報導者》公益合作
 
 *2024-06-27 07:43*
@@ -4224,38 +2792,6 @@ SoundOn｜ https://bit.ly/39XGpdy
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240731095640-60e4653f4475aa042302c200572e64f9-mobile.png&q=75"></div>
 
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75"></div><p align="center"><em>有你才有報導者</em></p>
-
-這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
-
-邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
-
-這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
-
-台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
-
-衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75"></div><p align="center"><em>報導者學院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-
----
 ### 5個方法讓你第一時間掌握《報導者》最新消息
 
 *2020-02-08 16:00*
@@ -4290,38 +2826,6 @@ SoundOn｜ https://bit.ly/39XGpdy
 
 是真的，《報導者》可以用聽的了！由《報導者》製播的 Podcast頻道《The Real Story》by 報導者 正式開台，在各大Podcast平台搜尋「報導者」，就能聽到我們推出的所有節目。每個星期，記者和來賓將在節目上透過訪談、對話、第一人稱敘事，帶你一起走進現場，看見我們發現的故事、採訪的幕後、遇見的人物。
 
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75"></div><p align="center"><em>有你才有報導者</em></p>
-
-這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
-
-邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
-
-這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
-
-台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
-
-衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75"></div><p align="center"><em>報導者學院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-
----
 ### 授權許可
 
 *2015-12-14 16:00*
@@ -4338,38 +2842,6 @@ SoundOn｜ https://bit.ly/39XGpdy
 
 若您不確定某篇內容是否適用CC授權，或希望進行商業使用、改作或其他未包含於授權範圍之利用方式，請與本基金會聯繫： [email protected]
 
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75"></div><p align="center"><em>有你才有報導者</em></p>
-
-這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
-
-邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
-
-這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
-
-台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
-
-衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75"></div><p align="center"><em>報導者學院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-
----
 ### 報導者－隱私權保護
 
 *2015-12-14 16:00*
@@ -4405,33 +2877,3 @@ SoundOn｜ https://bit.ly/39XGpdy
 《報導者》可不時修訂本政策。當我們在個人資料的處理上有重大變更時，會將通知在我們的網站上張貼告示。
 
 如果您有任何問題或建議，請填寫 意見反應表，或透過《報導者》電子信箱與我們聯繫。
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75"></div><p align="center"><em>有你才有報導者</em></p>
-
-這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
-
-邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
-
-這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
-
-台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
-
-衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75"></div><p align="center"><em>報導者學院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75"></div><p align="center"><em>即時追蹤最新報導</em></p>

@@ -28,8 +28,6 @@ Pureverse聯合創辦人兼主席莊婉華表示，AI熱線旨在聆聽及陪伴
 
 被問到DSE升學AI熱線平均僅約5分鐘通話時間，以及與真人服務的分別。陳偉良指5至6分鐘通話大致可協助服務對象梳理問題，有初步理解後再向社工尋求幫忙。他強調AI只是小助理，有助減省前線工作壓力，但真人輔導中的眼神、身體接觸、說話語氣，成效及溫度較大，故無法取代真人。
 
-
----
 ### 富豪酒店預訂系統遭入侵 就住客資料或外洩致歉
 
 *2026-12-23 04:48｜獨媒報導*
@@ -50,8 +48,6 @@ Pureverse聯合創辦人兼主席莊婉華表示，AI熱線旨在聆聽及陪伴
 
 集團在公告中強調高度重視資訊安全，就事件對受影響客戶造成任何不便致以誠摯歉意，稱將繼續加強內部安全監控措施，以防日後發生同類事件。
 
-
----
 ### 【圖輯】聖誕節
 
 *2026-12-22 10:19｜獨媒報導*
@@ -76,8 +72,6 @@ Pureverse聯合創辦人兼主席莊婉華表示，AI熱線旨在聆聽及陪伴
 
 至於尖東，今年仍有不少商廈外牆設聖誕燈飾。警務處則續在尖東市政局百週年紀念花園，設主題為「提子 Bling Bling 星際漫遊」聖誕及節日裝置，包括掛上「提子」的聖誕樹等。
 
-
----
 ### 【專訪】中國女足名將退役後來港讀碩士 課餘踢丙組深水埗
 
 *2026-12-22 08:39｜獨媒報導*
@@ -196,8 +190,6 @@ Pureverse聯合創辦人兼主席莊婉華表示，AI熱線旨在聆聽及陪伴
 
 在明年畢業後，任桂辛將會回到內蒙，她有一個目標，希望成為「國字號」球隊教練。她寄語有興趣踢足球的女孩子，要相信足球既能夠帶來快樂，亦可以減壓、鍛鍊身體：「我覺得這不僅僅是一個運動，足球這兩個字，可能更多的是教會你怎麼做人。」
 
-
----
 ### 傳黎智英留醫瑪麗醫院 政府：不予透露
 
 *2026-12-22 06:50｜獨媒報導*
@@ -214,8 +206,6 @@ Pureverse聯合創辦人兼主席莊婉華表示，AI熱線旨在聆聽及陪伴
 
 控方則稱，黎智英曾在獄中就看牙醫、指甲及腳甲問題作投訴，另有聽力問題，不過經診療後已沒再投訴，檢查亦發現聽力正常，其現時體重與2023年底還柙時相若。
 
-
----
 ### 【公務員優質服務獎】被問醜聞會否削公眾信心 得獎者無回應
 
 *2026-12-22 05:24｜獨媒報導*
@@ -254,8 +244,6 @@ Pureverse聯合創辦人兼主席莊婉華表示，AI熱線旨在聆聽及陪伴
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55719407867_2485c82cc4_b.jpg&q=75"></div>
 
-
----
 ### 政府推強制通報資料外洩 邵家輝指教育最重要：呃你唔到攞你資料無意思
 
 *2026-12-22 04:02｜獨媒報導*
@@ -298,8 +286,6 @@ Pureverse聯合創辦人兼主席莊婉華表示，AI熱線旨在聆聽及陪伴
 
 修例同時建議直接規管資料處理者，即第三方服務供應商，日後公署可要求資料處理者遵從《條例》的資料保障原則規定。但若服務供應商身在海外，在香港沒有公司，可以如何處理？謝小華指議題涉及「非常複雜」的法律問題，目前希望與當地私隱機構合作，至於跨境執法或域外執法則尚在研究。
 
-
----
 ### 何俊仁8.18流水式集會罪成 再被吊銷律師執業資格12個月
 
 *2026-12-22 04:00｜獨媒報導*
@@ -326,8 +312,6 @@ Pureverse聯合創辦人兼主席莊婉華表示，AI熱線旨在聆聽及陪伴
 
 除此之外，身為前支聯會副主席的何俊仁在2021年9月被控一項「煽動他人顛覆國家政權」罪還柙，及後在2022年8月以健康為由申請保釋獲批，國安處其後在2023年3月以「妨礙司法公正」罪名拘捕何俊仁，並撤銷其保釋再次還柙。何俊仁就案件認罪，在今年9月被判入獄5年2個月，預計在2028年4月刑滿出獄。
 
-
----
 ### 李家超獲習近平充分肯定工作 被問是否意味連任稱「多謝關心」
 
 *2026-12-22 03:16｜獨媒報導*
@@ -370,8 +354,6 @@ Pureverse聯合創辦人兼主席莊婉華表示，AI熱線旨在聆聽及陪伴
 
 不過，李家超最後稱，明年是香港回歸30周年的大日子，特區政府正進行大量籌備工作，其和團隊必將全力以赴，辦好該項意義重大的盛事，「呢啲大量工作都係我目前聚精會神嘅事情，多謝關心」。
 
-
----
 ### 樂富格仔山變道德經碣石園 地政總署：諮詢期未有反對意見
 
 *2026-12-21 07:31｜獨媒報導*
@@ -436,8 +418,6 @@ Pureverse聯合創辦人兼主席莊婉華表示，AI熱線旨在聆聽及陪伴
 
 翻查立法會文件 ，地政總署曾回覆立法會議員查詢，指在2024年透過「可供短期使用的政府用地」計劃，向省善真堂批租該地，租約於翌年生效，用作道德經碑林弘揚道教文化。
 
-
----
 ### 中學文憑試禁戴智能眼鏡防作弊 鄧飛指防範於未然
 
 *2026-12-21 05:32｜獨媒報導*
@@ -470,8 +450,6 @@ Pureverse聯合創辦人兼主席莊婉華表示，AI熱線旨在聆聽及陪伴
 
 另外，考生應在第一節筆試開考前45分鐘到達試場學校，在進入試場後毋須自行簽到，監考員會於開考後核實考生身份，並記錄出席情況。鄧飛稱或會對考生造成不便，但認為考生會習慣。
 
-
----
 ### 遊走世界Jazz結他手莊軒偉 盼立足香港：我想擁抱呢個地方
 
 *2026-12-21 03:01｜獨媒報導*
@@ -490,7 +468,7 @@ Pureverse聯合創辦人兼主席莊婉華表示，AI熱線旨在聆聽及陪伴
 
 Eric 表示，如果想了解他，與其跟他聊天一小時，還不如看他演出一小時。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720301284_9b11d3e8be_c.jpg&q=75"></div><p align="center"><em>DSCF7698</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720301284_9b11d3e8be_c.jpg&q=75"></div>
 
 Eric 喜愛爵士樂可即興表達。他解釋，音樂很多時候都講求「彈得啱」，但在爵士樂裏，同一首歌由不同人、甚至只是抱不同心情去彈，都可以不一樣。只要樂手之間有共同認知便可以在基礎上合奏，一起自由創作：「嗰種即興嘅感覺好符合我個人個性格，即係比較 free 少少，比較唔需要畀啲嘢框住咗。」
 
@@ -506,7 +484,7 @@ Eric 認為一個地方的聲音與城市特質息息相關。在香港成長、
 
 他坦言偏好荷蘭及北京爵士樂較含蓄的風格，亦與國內樂手在音樂上溝通得很好，但身處異地時，卻總是感到格格不入。除了語言不同，他亦不習慣內地「飲啤酒食烤串」的交際應酬。雖然音樂上的交流令他很滿足，卻難有交心好友。他直言就算能「一落機場就即刻轉到（講普通話）」，跟着說「牛逼」，但感覺像逢場作戲：「你始終你都係戲子⋯⋯唔係 from your heart 囉」。唯有回到香港用廣東話溝通才最舒服：「我攞支咪講嘢可以搞吓 gag ，喺大陸我點搞 gag 呀？普通話都講得唔係話⋯⋯（好地道）」更直言：「我擁抱香港粗口，擁抱香港嘢，擁抱香港文化，擁抱香港女仔！」隨即又笑着改口：「即係擁抱成個地方嘅 community 呀！」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720508940_b14fa315c3_c.jpg&q=75"></div><p align="center"><em>DSCF7750</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720508940_b14fa315c3_c.jpg&q=75"></div>
 
 重編經典廣東歌 望拉近與觀眾距離
 
@@ -520,7 +498,7 @@ Eric 認為同行在普及入門層面已做得很好，但要真正培養出一
 
 即使 Eric 自覺暫未被香港的主流聽眾理解，仍決定要在香港發展，望以自身經歷，為香港帶來新的聲音：「我依家嘅睇法就係我擁抱呢一種獨特，亦都希望帶住呢種獨特去⋯⋯我唔話改變啦，起碼可以影響到更加多香港人對 jazz guitar 嘅睇法。」長遠，他亦希望可慢慢擴闊大家對結他的想像，讓大家知道結他不一定只有像「Guitar Hero」一樣的炫技演出，或只附屬於樂隊的伴奏，而是可以像鋼琴一樣，能自己撐起整場演出的獨奏樂器。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55719128767_d7cc8e30be_c.jpg&q=75"></div><p align="center"><em>DSCF7773</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55719128767_d7cc8e30be_c.jpg&q=75"></div>
 
 《莊軒偉爵士結他獨奏》 場次：1月17日 4:00pm 地點：香港藝穗會奶庫 票價：$250 購票： https://www.art-mate.net/doc/102628
 
@@ -528,12 +506,10 @@ Eric 認為同行在普及入門層面已做得很好，但要真正培養出一
 
 記者：Iris Wong
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720508975_59b9884e3f_c.jpg&q=75"></div><p align="center"><em>DSCF7730</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55720508975_59b9884e3f_c.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55719129122_a3648f6ed4_c.jpg&q=75"></div><p align="center"><em>DSCF7693</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55719129122_a3648f6ed4_c.jpg&q=75"></div>
 
-
----
 ### 德國12邦份支持、2邦份反對 啟動極端右翼組織「另類選擇黨」違憲調查
 
 *2026-12-21 01:42｜蘇菲亞*
@@ -588,10 +564,6 @@ AfD 成功佔領 Saxony-Anhalt 邦只是啟動禁制程序的觸發點，自2013
 
 以中間派為主體的力量，仍希望能以主流政黨防火牆阻止 AfD 成為執政黨，然而因為以色列於加沙種族滅絕的暴行，德國的主流政治越趨分化，戰後德國以致歐洲作為猶太人加害者的史觀和外交政策，不論從右翼還是左翼的角度均受到挑戰。Saxony-Anhalt 恐怕只是第一度失守的防火牆。
 
-本網歡迎各界投稿，文章內容為作者個人意見，並不代表本網立場。
-
-
----
 ### 排練前成員突離世 《秒跳熟女》四缺一合力完成約定
 
 *2026-12-18 03:24｜獨媒報導*
@@ -604,7 +576,7 @@ AfD 成功佔領 Saxony-Anhalt 邦只是啟動禁制程序的觸發點，自2013
 
 《秒跳熟女》演出形式多樣，除戲劇外，還有舞蹈、觀眾互動及獨白等，內容涵蓋多個少女長大成人後要面對的人生課題，如生育、家庭、愛情、友情、夢想、生死及容貌焦慮等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713194536_ab7b8da3cc_b.jpg&q=75"></div><p align="center"><em>DSCF8069</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713194536_ab7b8da3cc_b.jpg&q=75"></div>
 
 ICU病房外延續與故友約定 合力籌備演出
 
@@ -620,29 +592,29 @@ ICU病房外延續與故友約定 合力籌備演出
 
 阿妹長大後，發現沒有甚麼比所愛的人可以健康的陪在身邊更重要。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713194636_a4bd14495c_b.jpg&q=75"></div><p align="center"><em>DSCF7945</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713194636_a4bd14495c_b.jpg&q=75"></div>
 
 長大沒有清單 拒被「中女」定義
 
 劇名《秒跳熟女》意思是由少女一秒跳轉成為熟女的瞬間。但至於是哪一秒才變得成熟，三人認為沒有一條明確界線，而是可能由很多個驚覺「啊，我大個咗」的瞬間累積而成。Fannie是她們當中最擁抱女性身份的人。她把女性描述得像藝術品一樣，又指女人是世界上最美麗的生物，富有層次和質感，不同年齡的女性均有其獨特之美。在她的描述中，30多歲的女性未完全褪去少女特質，同時添上少許大人的成熟，格外珍貴美麗。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713194606_babd6db075_b.jpg&q=75"></div><p align="center"><em>DSCF7956</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713194606_babd6db075_b.jpg&q=75"></div>
 
 Fannie指出社會對男女存在雙重標準：「男人老係冇嘢，女人老少少、多條紋都畀人放大。」她坦言雖會受社會氛圍影響，但最重要是聽從自己內心：「我仍然都可以在意我自己條紋，但我在意我條紋係因為我自己本人在意啫，我自己想靚，但唔係因為你覺得我需要搞條紋。」
 
 Fannie認為最重要是聽從自己內心：「我在意我條紋係因為我自己本人在意啫，我自己想靚，但唔係因為你覺得我需要搞條紋。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713606440_cd9b279410_b.jpg&q=75"></div><p align="center"><em>DSCF7797</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713606440_cd9b279410_b.jpg&q=75"></div>
 
 身處其中，三人都不願以中女定義自己，Buber表示自己甚至講不出「我是女人」，更認同自己是一個「大人、成年人」。長大對她來說並不是完成項目清單，而是不知不覺由一個狀態變成另一個狀態。Buber自言童年是「唔係好叻、蠢蠢哋、匿埋喺後邊自己同自己玩」的小孩，在長洲長大，每次出市區去陌生地方總會蕩失路，更曾因此錯過試鏡而「喊足兩個鐘」。
 
 後來她開始不再蕩失路，就算獨遊外地走錯路也不會再哭，甚至懂得享受行錯路的風景時，她就知道自己不再是「細路女」，正慢慢變成大人。現在，她是兒童戲劇導師，工作需要接觸很多不同性格的小朋友，令她想起小時候不被看見、無助的自己。課後，她會花很多時間與家長溝通，希望每個小朋友都能夠被看見、被欣賞。Buber享受現時的工作，希望能成為自己「細個需要嘅嗰個大人」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713395034_ce84b74c14_b.jpg&q=75"></div><p align="center"><em>DSCF8023</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713395034_ce84b74c14_b.jpg&q=75"></div>
 
 Buber記得小時候「蠢蠢哋、匿埋」的自己，因此希望能幫助小朋友都被看見，成為自己「細個需要嘅嗰個大人」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713194691_c0bd2fe5d4_b.jpg&q=75"></div><p align="center"><em>DSCF7839</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713194691_c0bd2fe5d4_b.jpg&q=75"></div>
 
 寄語同路人 勇敢為自己作選擇
 
@@ -652,7 +624,7 @@ Buber記得小時候「蠢蠢哋、匿埋」的自己，因此希望能幫助小
 
 她們希望透過這個作品可以陪伴那些正感到迷失的人，並向年紀相若的女性傳遞「You are not alone」的訊息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713194551_3a3d82ea00_b.jpg&q=75"></div><p align="center"><em>DSCF8057</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713194551_3a3d82ea00_b.jpg&q=75"></div>
 
 小Mag曾在劇目宣傳文案裡寫下「離卦」、「九運」，還按四人的生肖留下「赤馬紅羊金猴，中女必紅」的祝福。對於未來會否真的大紅大紫，三人並無很大執着，只盼隨着當下的節奏，繼續走自己的路。Buber指出，相比過去女性常處於被動位置，隨着社會開放、資訊流通，現代女性除了結婚生子外，還能看到更多可能，不再被困於社會對自己的期望之中，她鼓勵大家勇敢為自己作選擇：「除咗所謂最傳統結婚生仔嗰條路，我可唔可以揀我去working holiday、我去旅居、我去環遊世界，定係我要再讀多個 master，我去唔知邊度做啲咩？」她相信，只要「敢揀、敢做」，未來便充滿可能。
 
@@ -660,18 +632,16 @@ Buber記得小時候「蠢蠢哋、匿埋」的自己，因此希望能幫助小
 
 場地支援：香港演藝人協會 記者：Iris Wong
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713860697_528c7fc292_c.jpg&q=75"></div><p align="center"><em>20261202_175154_PLhxoJFq12_p</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713860697_528c7fc292_c.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55712212552_3facb087d4_b.jpg&q=75"></div><p align="center"><em>DSCF7813</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55712212552_3facb087d4_b.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713395089_68066eac37_b.jpg&q=75"></div><p align="center"><em>DSCF7843</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713395089_68066eac37_b.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713322498_7800b03bd3_b.jpg&q=75"></div><p align="center"><em>DSCF8051</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713322498_7800b03bd3_b.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713394954_c3184d9ab7_b.jpg&q=75"></div><p align="center"><em>DSCF8066</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713394954_c3184d9ab7_b.jpg&q=75"></div>
 
-
----
 ### 霍啟剛接替父親霍震霆 出任港協暨奧委會會長
 
 *2026-12-18 01:17｜獨媒報導*
@@ -688,7 +658,7 @@ Buber記得小時候「蠢蠢哋、匿埋」的自己，因此希望能幫助小
 
 另外，霍震霆亦曾出任中國香港足球總會會長達26年，在2023年卸任，現為足總名譽會長。在霍震霆卸任後，原任主席貝鈞奇接任足總會長一職，原任副主席兼霍震霆的二子霍啟山則出任主席。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713994558_5bb11d9e53_b.jpg&q=75"></div><p align="center"><em>005</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713994558_5bb11d9e53_b.jpg&q=75"></div>
 
 王敏超、邱達根等任副會長 黃寶基成義務秘書長
 
@@ -696,7 +666,7 @@ Buber記得小時候「蠢蠢哋、匿埋」的自己，因此希望能幫助小
 
 在卸任會長後，霍震霆改任港協暨奧委會永遠名譽會長。港協暨奧委會形容，霍震霆自1998年起擔任港協暨奧委會會長，多年來積極推動香港體育發展及維護中國香港在國際體壇的參賽地位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713870956_099383f80e_b.jpg&q=75"></div><p align="center"><em>001</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55713870956_099383f80e_b.jpg&q=75"></div>
 
 霍啟剛：加強體育界與其他界別跨界合作
 
@@ -704,4 +674,4 @@ Buber記得小時候「蠢蠢哋、匿埋」的自己，因此希望能幫助小
 
 在新聞稿中，港協暨奧委會稱根據《組織章程細則》，委員選舉以投票方式進行，所有正式個人會員和正式屬會會員均擁有表決權。港協暨奧委會董事會亦為選舉委員成立選舉委員會，負責監督提名及選舉過程。港協暨奧委會感謝選舉委員會提供專業意見，並感謝所有會員及候選人的積極支持和合作，令是次選舉得以在公平、公正及公開的情況下順利進行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55714283260_d14ea4d783_b.jpg&q=75"></div><p align="center"><em>006</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Flive.staticflickr.com%2F65535%2F55714283260_d14ea4d783_b.jpg&q=75"></div>

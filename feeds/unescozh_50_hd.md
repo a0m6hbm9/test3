@@ -28,24 +28,6 @@
 
 该平台与《保护非物质文化遗产良好实践登记册》目标相似，但提供了一种补充方式，可在全球分享更广泛的保护经验。通过让这些经验广泛可及，教科文组织旨在将社区的声音置于首位，鼓励知识共享，并启发制定适应社区需求和当地情况的保护举措。
 
-联合国教育、科学及文化组织拥有 194 个会员国，致力于引领各国在教育、科学、文化、传播和信息领域的多边合作，以此促进和平、团结人类。组织总部位于法国巴黎，同时在全球 53 个国家设有办事处。教科文组织负责协调 2260 多处世界遗产、生物圈保护区、世界地质公园， 1500 余座创意城市、学习型城市、包容和可持续城市构成的网络，以及逾 1.3 万所 / 个联系学校、大学教席、培训和研究中心。 200 个联合国教科文组织全国委员会组成紧密的全球网络。现任总干事为 哈立德 · 阿纳尼 。
-
-“战争起源于人之思想，故务需于人之思想中筑起保卫和平之屏障。”——《联合国教科文组织组织法》（ 1945 年）
-
-更多信息： https://www.unesco.org/zh
-
-电话：+33 1 45 68 14 22
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2FMC42022-10-12_11-40-54%2520%25281%2529%25201.jpg.webp%3Fitok%3DKgoNnRdV%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2024-11%2Fhub_safety_of_journalists_1900x800.jpg.webp%3Fitok%3DHNINV0rM%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>6/7记者遇害案未司法解决， 打击有罪不罚现倒退</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2FGWE%2520Flyer%2520photo-Vietnam%2520-%2520%2528c%2529%2520Truong%2520Van%2520Vi.jpg.webp%3Fitok%3D_XkGbZnU%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>教科文组织新报告：全球教育性别差距缩小，但早婚仍是女童教育主要障碍</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-09/DSC04455.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>教宗良十四世在教科文组织强力呼吁和平与人的尊严</em></p>
-
-
----
 ### 教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报
 
 *2026-11-20 10:23*
@@ -78,24 +60,6 @@
 
 教科文组织与会员国及合作伙伴共同努力，推动保障每名儿童享有优质幼儿保育和教育的权利。相关工作包括促进良好实践交流，并支持科特迪瓦、牙买加、摩洛哥、坦桑尼亚、阿联酋沙迦开展评估和政策规划工作。此外，教科文组织还在西非和中非地区推进覆盖 25 个国家的区域倡议。
 
-联合国教育、科学及文化组织拥有 194 个会员国，致力于引领各国在教育、科学、文化、传播和信息领域的多边合作，以此促进和平、团结人类。组织总部位于法国巴黎，同时在全球 53 个国家设有办事处。教科文组织负责协调 2260 多处世界遗产、生物圈保护区、世界地质公园， 1500 余座创意城市、学习型城市、包容和可持续城市构成的网络，以及逾 1.3 万所 / 个联系学校、大学教席、培训和研究中心。 200 个联合国教科文组织全国委员会组成紧密的全球网络。现任总干事为 哈立德 · 阿纳尼 。
-
-“战争起源于人之思想，故务需于人之思想中筑起保卫和平之屏障。”——《联合国教科文组织组织法》（ 1945 年）
-
-更多信息： https://www.unesco.org/zh
-
-电话：+33 1 45 68 15 24
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F17528.webp%3Fitok%3DB05PIbxX%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2024-11%2Fhub_safety_of_journalists_1900x800.jpg.webp%3Fitok%3DHNINV0rM%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>6/7记者遇害案未司法解决， 打击有罪不罚现倒退</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2FGWE%2520Flyer%2520photo-Vietnam%2520-%2520%2528c%2529%2520Truong%2520Van%2520Vi.jpg.webp%3Fitok%3D_XkGbZnU%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>教科文组织新报告：全球教育性别差距缩小，但早婚仍是女童教育主要障碍</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-09/DSC04455.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>教宗良十四世在教科文组织强力呼吁和平与人的尊严</em></p>
-
-
----
 ### 6/7记者遇害案未司法解决， 打击有罪不罚现倒退
 
 *2026-11-02 11:26*
@@ -114,26 +78,8 @@
 
 2024 — 2025 年遇害的 14 名女记者中， 93% 在报道冲突时丧生。尽管女记者在遇害记者总数中所占比例相对较低，但她们遭受的线上线下侵害和骚扰尤为严重。联合国妇女署和国际记者中心于 2025 年开展的一项研究发现， 75% 的女记者曾遭受此类侵害。研究还显示，与教科文组织 2020 年开展的上一轮调查相比，报告因网络暴力而遭受线下暴力的女记者比例翻倍，从 2020 年的 20% 增至 2025 年的 40% 以上。
 
-联合国教育、科学及文化组织拥有 194 个会员国，致力于引领各国在教育、科学、文化、传播和信息领域的多边合作，以此促进和平、团结人类。组织总部位于法国巴黎，同时在全球 53 个国家设有办事处。教科文组织负责协调 2260 多处世界遗产、生物圈保护区、世界地质公园， 1500 余座创意城市、学习型城市、包容和可持续城市构成的网络，以及逾 1.3 万所 / 个联系学校、大学教席、培训和研究中心。 200 个联合国教科文组织全国委员会组成紧密的全球网络。现任总干事为 哈立德 · 阿纳尼 。
-
-“战争起源于人之思想，故务需于人之思想中筑起保卫和平之屏障。”——《联合国教科文组织组织法》（ 1945 年）
-
-更多信息： https://www.unesco.org/zh
-
-电话：+33 1 45 68 17 29
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F17528.webp%3Fitok%3DB05PIbxX%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2FMC42022-10-12_11-40-54%2520%25281%2529%25201.jpg.webp%3Fitok%3DKgoNnRdV%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2FGWE%2520Flyer%2520photo-Vietnam%2520-%2520%2528c%2529%2520Truong%2520Van%2520Vi.jpg.webp%3Fitok%3D_XkGbZnU%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>教科文组织新报告：全球教育性别差距缩小，但早婚仍是女童教育主要障碍</em></p>
-
-<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-09/DSC04455.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>教宗良十四世在教科文组织强力呼吁和平与人的尊严</em></p>
-
 標籤：信息与传播
 
-
----
 ### 教科文组织新报告：全球教育性别差距缩小，但早婚仍是女童教育主要障碍
 
 *2026-10-08 18:28*
@@ -166,24 +112,6 @@
 
 为纪念 2026 年国际女童日，教科文组织将于 10 月 9 日在巴黎总部举行 2026 年度“联合国教科文组织女童和妇女教育奖” 颁奖典礼，表彰 2 个为推动女童和妇女教育作出创新贡献的项目。该奖项设立于 2015 年，由中华人民共和国政府资助，每年 2 个名额，奖金额度为各 5 万美元，用于支持其进一步开展相关工作。
 
-联合国教育、科学及文化组织拥有 194 个会员国，致力于引领各国在教育、科学、文化、传播和信息领域的多边合作，以此促进和平、团结人类。组织总部位于法国巴黎，同时在全球 53 个国家设有办事处。教科文组织负责协调 2260 多处世界遗产、生物圈保护区、世界地质公园， 1500 余座创意城市、学习型城市、包容和可持续城市构成的网络，以及逾 1.3 万所 / 个联系学校、大学教席、培训和研究中心。 200 个联合国教科文组织全国委员会组成紧密的全球网络。现任总干事为 哈立德 · 阿纳尼 。
-
-“战争起源于人之思想，故务需于人之思想中筑起保卫和平之屏障。”——《联合国教科文组织组织法》（ 1945 年）
-
-更多信息： https://www.unesco.org/zh
-
-电话：+33 1 45 68 15 24
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F17528.webp%3Fitok%3DB05PIbxX%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2FMC42022-10-12_11-40-54%2520%25281%2529%25201.jpg.webp%3Fitok%3DKgoNnRdV%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2024-11%2Fhub_safety_of_journalists_1900x800.jpg.webp%3Fitok%3DHNINV0rM%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>6/7记者遇害案未司法解决， 打击有罪不罚现倒退</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-09%2FDSC04455.jpg.webp%3Fitok%3DCBngtMlP%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>教宗良十四世在教科文组织强力呼吁和平与人的尊严</em></p>
-
-
----
 ### 教科文组织报告揭露，70%环境新闻记者曾因工作遭受攻击
 
 *2024-05-03 23:08*
@@ -206,26 +134,8 @@
 
 大会开幕式由总干事和智利总统博里奇共同主持。总干事将宣布启动一项捐赠计划，为500多名面临迫害的环境新闻记者提供法律和技术援助。此外，她还将根据教科文组织于去年11月发布的 《数字平台治理准则》 提出多项新倡议，从而促进对气候虚假信息的批判性思考，改善数字平台监管。
 
-联合国教育、科学及文化组织拥有 194个会员国，致力于引领各国在教育、科学、文化、传播和信息领域的多边合作，以此促进和平与安全。组织总部位于法国巴黎，同时在全球54个国家设有办事处，雇员共2300余人。教科文组织负责协调2000多处世界遗产、生物圈保护区、世界地质公园，创意城市、学习型城市、包容和可持续城市网络，以及1.3万余所联系学校、大学教席、培训和研究中心。现任总干事为奥德蕾·阿祖莱。
-
-“战争起源于人之思想，故务需于人之思想中筑起保卫和平之屏障。”—— 《联合国教科文组织组织法》（1945年）
-
-更多信息： www.unesco.org /zh
-
-电话：+33 1 45 68 17 29
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F17528.webp%3Fitok%3DB05PIbxX%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2FMC42022-10-12_11-40-54%2520%25281%2529%25201.jpg.webp%3Fitok%3DKgoNnRdV%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2024-11%2Fhub_safety_of_journalists_1900x800.jpg.webp%3Fitok%3DHNINV0rM%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>6/7记者遇害案未司法解决， 打击有罪不罚现倒退</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2FGWE%2520Flyer%2520photo-Vietnam%2520-%2520%2528c%2529%2520Truong%2520Van%2520Vi.jpg.webp%3Fitok%3D_XkGbZnU%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>教科文组织新报告：全球教育性别差距缩小，但早婚仍是女童教育主要障碍</em></p>
-
 標籤：信息与传播
 
-
----
 ### 报道加沙局势的巴勒斯坦记者获2024年教科文组织－吉列尔莫·卡诺世界新闻自由奖
 
 *2024-05-02 22:07*
@@ -246,26 +156,8 @@
 
 奖项以哥伦比亚记者吉列尔莫·卡诺·伊萨扎（Guillermo Cano Isaza）的名字命名。1986年12月17日，卡诺在其工作的哥伦比亚波哥大《观察者报》报社前遭暗杀身亡。奖项由吉列尔莫·卡诺·伊萨扎基金会（哥伦比亚）、赫尔辛基新闻基金会（芬兰）、纳米比亚媒体信托基金、民主与媒体基金会（荷兰）、汤姆路透基金会资助。
 
-联合国教育、科学及文化组织拥有 194个会员国，致力于引领各国在教育、科学、文化、传播和信息领域的多边合作，以此促进和平与安全。组织总部位于法国巴黎，同时在全球54个国家设有办事处，雇员共2300余人。教科文组织负责协调2000多处世界遗产、生物圈保护区、世界地质公园，创意城市、学习型城市、包容和可持续城市网络，以及1.3万余所联系学校、大学教席、培训和研究中心。现任总干事为奥德蕾·阿祖莱。
-
-“战争起源于人之思想，故务需于人之思想中筑起保卫和平之屏障。”—— 《联合国教科文组织组织法》（1945年）
-
-更多信息： www.unesco.org /zh
-
-电话：+33 1 45 68 17 29
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F17528.webp%3Fitok%3DB05PIbxX%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>教科文组织《非物质文化遗产名录》新添60项非遗</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-11%2FMC42022-10-12_11-40-54%2520%25281%2529%25201.jpg.webp%3Fitok%3DKgoNnRdV%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>教科文组织报告呼吁加大学前教育投资：每投入1美元，到2035年可获近4美元回报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2024-11%2Fhub_safety_of_journalists_1900x800.jpg.webp%3Fitok%3DHNINV0rM%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>6/7记者遇害案未司法解决， 打击有罪不罚现倒退</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2FGWE%2520Flyer%2520photo-Vietnam%2520-%2520%2528c%2529%2520Truong%2520Van%2520Vi.jpg.webp%3Fitok%3D_XkGbZnU%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>教科文组织新报告：全球教育性别差距缩小，但早婚仍是女童教育主要障碍</em></p>
-
 標籤：信息与传播
 
-
----
 ### 信息就是生命线：支持灾区记者
 
 *2026-10-15 19:20*
@@ -290,18 +182,8 @@
 
 保障记者安全，增强其抗灾韧性，就是帮助他们在社区最需要的时刻，持续提供及时、经核实的信息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2023-08%2FScene07.jpeg.webp%3Fitok%3DkvfB1ctr%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>在教育中选择使用科技前，需要思考的四个问题</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2025-05%2FUntitled%2520design%25284%2529.png.webp%3Fitok%3DAevcgCb1%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>教育领导层中的性别差距有多大？</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-07%2FDSC09513.jpg.webp%3Fitok%3DI4J686fY%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>守护国家记忆之声</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-07%2FCOU_3_26_ZOOM_01_OUVERTURE_WEB.jpg.webp%3Fitok%3DkXZscnnp%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>印度尼西亚布朗阿韦村教师阿齐扎的一天</em></p>
-
 標籤：信息与传播
 
-
----
 ### 守护国家记忆之声
 
 *2026-08-31 18:26*
@@ -344,18 +226,8 @@
 
 全球各地项目和倡议顺利开展，得益于日本文部科学省（ MEXT ）通过日本信托基金提供的慷慨支持。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2023-08%2FScene07.jpeg.webp%3Fitok%3DkvfB1ctr%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>在教育中选择使用科技前，需要思考的四个问题</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2025-05%2FUntitled%2520design%25284%2529.png.webp%3Fitok%3DAevcgCb1%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>教育领导层中的性别差距有多大？</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-09%2FRasuwa%2520flood_Shristi%2520Kafle.jpeg.webp%3Fitok%3DF7MsoXK7%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>信息就是生命线：支持灾区记者</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-07%2FCOU_3_26_ZOOM_01_OUVERTURE_WEB.jpg.webp%3Fitok%3DkXZscnnp%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>印度尼西亚布朗阿韦村教师阿齐扎的一天</em></p>
-
 標籤：信息与传播
 
-
----
 ### 联合国教科文组织汇聚国际专家，共同探索全球残障包容知识枢纽建设
 
 *2026-12-17 15:40*
@@ -410,14 +282,8 @@
 
 此次北京国际专家会议为建设一个无障碍、开放协作、可持续发展的全球残障包容知识枢纽奠定了初步基础。未来，知识枢纽将致力于促进知识共享和实践交流，推动各国和社区将残障包容承诺转化为切实行动，为改善残障人士的生活和促进其平等参与发挥积极作用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2F41_0.jpg.webp%3Fitok%3DMIE-7zdb%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FMembers%2520of%2520LeYi%2520Troupe%2520after%2520a%2520performance%2520at%2520the%2520China%2520Braille%2520Library%252C%2520Beijing.%2520%25C2%25A9%2520Sun%2520Yaoyao_0.png.webp%3Fitok%3DuH70b6kH%26width%3D289%26height%3D192&q=75"></div>
-
 標籤：信息与传播
 
-
----
 ### 非遗即时尚：项目成果展览呈现非遗的当代设计新表达
 
 *2026-12-17 15:39*
@@ -436,12 +302,6 @@
 
 展览将持续面向公众开放至 2027 年 2 月 21 日。诚邀公众走进展厅，欣赏创意作品，了解其背后的文化故事与传统技艺，在当代设计的多元表达中感受非物质文化遗产的丰富内涵与独特魅力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2F41_0.jpg.webp%3Fitok%3DMIE-7zdb%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FMembers%2520of%2520LeYi%2520Troupe%2520after%2520a%2520performance%2520at%2520the%2520China%2520Braille%2520Library%252C%2520Beijing.%2520%25C2%25A9%2520Sun%2520Yaoyao_0.png.webp%3Fitok%3DuH70b6kH%26width%3D289%26height%3D192&q=75"></div>
-
-
----
 ### 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容
 
 *2026-12-10 11:47*
@@ -462,12 +322,6 @@
 
 2026 年 12 月 7 日至 8 日，教科文组织将在北京召开国际专家磋商会，为拟设立的 “ 联合国教科文组织全球残障知识库 ” 提供建议。会议将探讨知识库如何帮助残障人士组织、政策制定者和实践工作者分享研究证据与实践经验，推动政策和公共服务的改善。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2F41_0.jpg.webp%3Fitok%3DMIE-7zdb%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FMembers%2520of%2520LeYi%2520Troupe%2520after%2520a%2520performance%2520at%2520the%2520China%2520Braille%2520Library%252C%2520Beijing.%2520%25C2%25A9%2520Sun%2520Yaoyao_0.png.webp%3Fitok%3DuH70b6kH%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容</em></p>
-
-
----
 ### 联合国教科文组织在中国庆祝“全民信息计划”成立25周年：呼吁构建包容的人工智能未来
 
 *2026-12-08 17:12*
@@ -500,14 +354,8 @@
 
 随着全民信息计划进入新时代，杭州对话表明，包容的数字未来有赖于实用工具、知识共享与伙伴合作，让每个社群都能在塑造影响自身生活的技术方面拥有发言权。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2F41_0.jpg.webp%3Fitok%3DMIE-7zdb%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>2026IYF南京篇——青年主导的文化遗产与人工智能创新</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-12%2FMembers%2520of%2520LeYi%2520Troupe%2520after%2520a%2520performance%2520at%2520the%2520China%2520Braille%2520Library%252C%2520Beijing.%2520%25C2%25A9%2520Sun%2520Yaoyao_0.png.webp%3Fitok%3DuH70b6kH%26width%3D289%26height%3D192&q=75"></div>
-
 標籤：信息与传播
 
-
----
 ### 联合国教科文组织遴选十个社群主导项目，推进中国和蒙古国残障包容
 
 *2026-12-02 03:56*
@@ -530,8 +378,6 @@
 
 標籤：信息与传播
 
-
----
 ### 推动饮食传统的活态传承：“忘不了的味道”训练营在泉州举办
 
 *2026-11-19 04:11*
@@ -554,8 +400,6 @@
 
 五天里，学员们向资深传承人学手艺，也彼此分享经验、分工合作。来自不同代际、不同文化背景的人们在交流中相互学习。正如联合国教科文组织 2003 年《保护非物质文化遗产公约》所指出的，非物质文化遗产 “ 世代相传 ” ，并在社区和群体与自然、历史的互动中 “ 被不断地再创造 ” 。对 “ 忘不了的味道 ” 项目而言，这次训练营将饮食记忆的记录与分享延伸到了传统技艺的学习与实践。饮食故事所承载的记忆，也由此与延续这些传统的人、知识和技艺联系起来。人们在日常生活中不断实践、传授这些技艺，让饮食传统得以延续，也让它随着一代代人的生活不断丰富和发展。
 
-
----
 ### 第三届让文化遗产“活”起来微视频征集公告
 
 *2026-11-10 04:33*
@@ -672,8 +516,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 3、邮箱： living_heritage@126.com
 
-
----
 ### 科技赋能生态保护，青年共创可持续未来 ——联合国教科文组织—比亚迪“追光者计划第三季”首站活动在黑龙江成功举办
 
 *2026-11-09 07:42*
@@ -744,8 +586,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 展望未来，联合国教科文组织将继续携手各方合作伙伴，充分发挥科学、教育与技术创新的协同作用，促进生态保护知识传播与青年能力建设，鼓励更多青年从科学认知走向实际行动，共同推动生物多样性保护与人与自然和谐共生。让科技成为守护自然的力量，让青年成为可持续未来的创造者。
 
-
----
 ### 教科文组织—赤道几内亚国际生命科学研究奖授予中国、西班牙、摩洛哥3位科学家
 
 *2026-11-03 13:44*
@@ -774,8 +614,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 標籤：科学、技术、工程、数学、妇女与科学
 
-
----
 ### 古典园林的活态保护——2026亚太地区世界遗产青年营造师国际交流活动侧记
 
 *2026-10-27 09:16*
@@ -808,8 +646,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 本活动旨在推动跨学科、跨国界、跨代际的持续合作， 其意义和价值，将随着与会青年回到各自家乡并投入工作而渐渐凸显出来。我们希望这些青年专家能够带着实用的知识和更坚定的信心回到各自国家，为当地和社区发展持续做出贡献。
 
-
----
 ### 艺术走向行动：教科文组织在2026年香港文化与可持续发展会议上推动气候创意与文化遗产交流
 
 *2026-10-26 08:20*
@@ -842,8 +678,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 展望未来，联合国教科文组织期待与香港及亚太地区的艺术家、博物馆与画廊、文化机构、学术与研究界、民间社会、政策制定者及其他潜在合作伙伴继续开展交流。通过经验分享、共同创作与跨领域合作，持续推动区域合作网络建设，探索文化与创意如何为气候行动及可持续发展目标的实现作出贡献。
 
-
----
 ### 教科文组织非遗大会：审议64项提名，多国携手守护跨境活态遗产
 
 *2026-10-22 11:40*
@@ -858,14 +692,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 以下是部分拟审议的申遗项目（点击查看完整 待审议提名清单 ）：
 
-点击 此处 加入 WhatsApp 媒体群组（如希望加入微信群，请发送电子邮件至 pressoffice@unesco.org 。）
-
-教科文组织不持有各项非遗提名材料中所含照片 / 视频的相关权利。如需使用素材，请向相应申遗文件中注明的联系人申请授权。
-
-电话：+33 1 45 68 14 22
-
-
----
 ### 联合国教科文组织“创意城市”设计论坛在上海探讨以人为本的人工智能与设计实践
 
 *2026-10-19 08:41*
@@ -886,8 +712,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 2026 年是这项多年期案例征集活动的第一年，相关征集活动也由此开启了长期的知识积累和国际合作进程。在今年交流成果的基础上，联合国教科文组织及其合作伙伴将继续记录新兴实践、扩大参与范围，并推动形成日益壮大的实践社群，共同探索负责任、包容且立足文化语境的人工智能与设计路径。
 
-
----
 ### 以社区为中心的AI创新助力非遗保护与传承
 
 *2026-10-19 08:12*
@@ -900,8 +724,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 本次研讨会再次重申了一个核心信息： 人工智能应当协助社区按照自身的意愿让遗产保持生机，而不是取代作为遗产核心的人、知识与社会关系 。推动这一路径需要遗产实践者、传承社区、研究人员、技术开发人员以及公共机构之间的紧密合作，以确保科技创新能够为活态遗产的保护作出积极而有意义的贡献。
 
-
----
 ### 教科文组织携手编程猫开展“青少年AI中国行”，深化亚非人工智能教育合作
 
 *2026-10-16 19:42*
@@ -924,8 +746,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 標籤：信息与传播
 
-
----
 ### 第二十一届联合国教科文组织孔子教育奖颁奖仪式举行
 
 *2026-10-09 06:20*
@@ -950,8 +770,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 联合国教科文组织孔子教育奖将来自世界不同地区的创新实践带入国际视野，为促进知识分享和国际合作、推动全民读写能力发展以及为所有人创造终身学习机会作出贡献。
 
-
----
 ### 教科文组织：全新联合国数据平台创始合作伙伴
 
 *2026-10-05 16:55*
@@ -978,8 +796,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 已发布54个数据集 — 下载量达10.4万次 — API调用量达650万次（ API即应用程序编程接口，是一种技术接口，可供其他网站、应用程序或工具自动从数据中心获取数据）
 
-
----
 ### 2026中国－东南亚国家校长与教师能力建设工作坊顺利举办
 
 *2026-10-05 10:53*
@@ -1044,8 +860,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 为期五天的工作坊涵盖开幕研讨、主题论坛、互动工作坊及学校企业参访等多元环节，构建了政策对话、实践分享与人文交流深度融合的研修平台。代表们在课堂观摩与产业考察中真切感受了 AI 与数字化重塑教育生态的鲜活实践，也在跨文化互动中增进理解、深化互信。农教中心也将以此次工作坊为契机，通过教师互访、课程共建与知识共享，持续拓展区域教育合作网络，携手各方构建人工智能时代的跨国学习社区，为推动包容普惠的教育数字化转型、助力联合国 2030 年可持续发展目标贡献教育力量。
 
-
----
 ### 联合国教科文组织东亚地区办事处与中国水科院在吐鲁番成功举办第六届水文化国际研讨会
 
 *2026-10-02 10:05*
@@ -1072,8 +886,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 “水文化国际研讨会”是中国水利水电科学研究院倡议并与联合国教科文组织东亚地区办事处联合主办的水文化领域学术交流活动， 2021 年至今已连续举办六届，成为具有全球影响力的水文化学术交流品牌活动。会议的成功举办是贯彻落实习近平文化思想以及关于治水重要论述的具体实践，是积极推动构建人类命运共同体的务实举措。会议将进一步推动全球水文化交流与合作，展现新时代中国水利事业以文化塑魂、以文明立基的战略担当，为推进全球水文化共建共享、促进人水和谐共生注入新动能。
 
-
----
 ### 从釜山到安溪—加强物质和非物质遗产协同
 
 *2026-09-30 09:46*
@@ -1100,8 +912,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 釜山和安溪的活动彰显了将区域研究、国际政策对话与在地学习衔接起来的价值。“联合守护与提升框架”（ FUSE ）在下一阶段实施中将继续把研究证据转化为实践指南。接下来，亚太地区世界遗产培训与研究中心上海分中心计划在中国周庄举办 2026 年亚太遗产实践者联盟（ HeritAP ）年会，并计划与中国金华的亚太地区非物质文化遗产国际培训中心（ CRIHAP ）合作举办专家工作坊。上述活动将延续这一对话，并协助制定用于综合识别、规划和守护的实践工具。这些经验将为更广泛的区域指南和未来试点活动提供参考，推动形成协同性更强的方法，以加强人、地与实践之间的关系。
 
-
----
 ### 第八届“丝绸之路青年之眼”摄影大赛获奖者揭晓
 
 *2026-09-21 10:36*
@@ -1136,10 +946,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 联合国教科文组织向获奖者表示热烈祝贺，并感谢所有参赛者为本届大赛付出的创意与努力！
 
-联系方式：SilkRoadsPhotoContest@unesco.org
-
-
----
 ### 2026年“丝绸之路青年之眼”国际摄影大赛获奖者揭晓
 
 *2026-09-18 18:28*
@@ -1158,8 +964,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 中国北京和平花园博物馆 中国北京市朝阳区霄云路 18 号
 
-
----
 ### 联合国教科文组织数字学习周，教育部长呼吁：人工智能时代仍须坚持将教育作为公共利益
 
 *2026-09-09 13:11*
@@ -1192,8 +996,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 联合国教科文组织还发布了一份工作文件 —— 《在人工智能时代维护教育这一共同利益：协商治理的必要性》，以及由专家撰写的 6 份背景文件，主题涵盖人工智能安全、年龄适宜性、采购和主权等。这些文件将在数字学习周期间及其后公开，供公众评论和参与咨询。所收到的意见将汇总形成一系列政策简报，并计划于 2027 年 3 月举行的下一届数字学习周期间发布。
 
-
----
 ### 关于终止教育中的暴力及通过教育终止暴力，您需要了解这些
 
 *2026-08-15 16:45*
@@ -1246,8 +1048,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 標籤：暴力
 
-
----
 ### 5年：教科文组织呼吁全面恢复阿富汗女童和妇女受教育权
 
 *2026-08-11 15:47*
@@ -1264,10 +1064,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 阿富汗女童和妇女有权学习、工作、自由出行，并决定自己的未来。在其人权得到恢复之前，国际社会必须持续予以关注。性别平等是教科文组织的战略优先事项。教科文组织再次谴责针对女童和妇女的歧视，呼吁立即、无条件恢复其受教育权。我们将继续与社区和可信赖的合作伙伴一道，为所有人守护一切可能通往学习、尊严、机会的途径。
 
-电话：+33 1 45 68 15 24
-
-
----
 ### 印度尼西亚布朗阿韦村教师阿齐扎的一天
 
 *2026-08-06 11:32*
@@ -1282,24 +1078,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 透过印度尼西亚摄影师里斯卡·穆纳瓦拉（ Riska Munawarah ）专为联合国教科文组织《信使》杂志拍摄的这组纪实摄影作品，我们得以窥见像阿齐扎这样的教育工作者在日常生活中所展现出的坚韧 —— 他们毕生致力于教书育人、倾听他人，并助人成长。每年 10 月 5 日的“世界教师日”，正是为了致敬这些不可或缺的引路人而设立的。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2FTemplate%2520Web%2520DG%25201.png.webp%3Fitok%3DQqTxKwQb%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>联合国教科文组织：一个大家庭</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2FTemplate%2520Web%2520DG%25201%25284%2529.png.webp%3Fitok%3D_521sSND%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>保护脑力，不容他人觊觎</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F3_5.png.webp%3Fitok%3DpLWtQCOH%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>的里雅斯特：理论物理正开拓新领域</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2F9_1.png.webp%3Fitok%3D5q_P8DG0%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>打破沉默的记者：迈·阿尔-阿尼</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-03%2FCOU_2_26_ZOOM_WEB_01.jpg.webp%3Fitok%3DAkqivZ9Q%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>图书馆的延伸</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-01%2FCOU-1-26-ZOOM-OUVERTURE-WEB.jpg.webp%3Fitok%3DSjt33foP%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>以孩童之视角审视流亡现象</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2025-06%2FCOU_3_25_ZOOM_WEB_01_0.jpg.webp%3Fitok%3DCdnvJwRp%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>走进艺术家韩枫的内心世界，看四季流转</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcourier.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2025-06%2FCOU_3_25_GA_ALULA_WEB.jpg.webp%3Fitok%3DtbUmeS7w%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>埃尔奥拉，沙特的沙漠明珠</em></p>
-
-
----
 ### 科学十年在行动：教科文组织如何弥合全球科学差距
 
 *2026-08-05 17:48*
@@ -1330,18 +1108,8 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 我们面临的挑战，是确保科学包容、开放、值得信赖，并转化为造福全人类和地球的切实行动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2023-08%2FScene07.jpeg.webp%3Fitok%3DkvfB1ctr%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>在教育中选择使用科技前，需要思考的四个问题</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2025-05%2FUntitled%2520design%25284%2529.png.webp%3Fitok%3DAevcgCb1%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>教育领导层中的性别差距有多大？</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-09%2FRasuwa%2520flood_Shristi%2520Kafle.jpeg.webp%3Fitok%3DF7MsoXK7%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>信息就是生命线：支持灾区记者</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-07%2FDSC09513.jpg.webp%3Fitok%3DI4J686fY%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>守护国家记忆之声</em></p>
-
 標籤：科学、技术、工程、数学、年国际量子科技年 2025
 
-
----
 ### 北京被指定为2029年教科文组织-国际建协世界建筑之都
 
 *2026-08-03 11:36*
@@ -1364,8 +1132,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 每 3 年，指定城市在举办世界建筑师大会的同时，开展为期一年的文化、教育和专业活动，推动公众参与建筑事务，促进国际合作，支持建设更包容、更具韧性、更可持续的城市。
 
-
----
 ### 技能引领我们：技术培训如何点亮青年人生
 
 *2026-07-28 13:15*
@@ -1386,16 +1152,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 “技能引领我们”不仅是一句口号，而是一条从培训到就业、从就业到收入的完整链条。随着科特迪瓦、加纳、尼日利亚、塞拉利昂境内越来越多的教育机构加入这一行列，更多年轻人将掌握实用技能，不仅为自己创造事业，也能惠及家人和社区。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2023-08%2FScene07.jpeg.webp%3Fitok%3DkvfB1ctr%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>在教育中选择使用科技前，需要思考的四个问题</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2025-05%2FUntitled%2520design%25284%2529.png.webp%3Fitok%3DAevcgCb1%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>教育领导层中的性别差距有多大？</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-09%2FRasuwa%2520flood_Shristi%2520Kafle.jpeg.webp%3Fitok%3DF7MsoXK7%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>信息就是生命线：支持灾区记者</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-07%2FDSC09513.jpg.webp%3Fitok%3DI4J686fY%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>守护国家记忆之声</em></p>
-
-
----
 ### 联合国教科文组织与特殊奥林匹克组织深化合作，共同推进残障包容与青年领导力发展
 
 *2026-07-28 10:31*
@@ -1412,8 +1168,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 標籤：信息与传播
 
-
----
 ### 预告｜亚太地区“世界遗产管理：从理论到实践”能力建设活动
 
 *2026-07-27 10:37*
@@ -1452,16 +1206,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 请将全部申请材料以电子邮件形式提交，邮件主题请注明“2026 MWH”。
 
-中国上海四平路1239号同济大学文远楼3楼
-
-联合国教科文组织亚太地区世界遗产培训与研究中心上海分中心
-
-电话：+86 21 65987687 转 8010
-
-电子邮箱：training@whitr-ap.org
-
-
----
 ### 让共有遗产走进课堂：东亚三年行动在南京圆满收官
 
 *2026-07-17 09:29*
@@ -1476,8 +1220,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 自 2024 年项目启动以来，该项目在中国、日本、蒙古国和韩国开展了系统性的能力建设活动，覆盖 20 余所学校，超过 300 名学生参与了基于遗产的实践性学习。反馈表明，通过非遗体验式学习，学生展现出更强的文化意识，教学质量亦有所提升。作为该项目的重要成果之一，《 非遗进课堂：教师指南 》为教师提供了将非遗融入日常教学的实用指导和参考资料。
 
-
----
 ### 第三届联合国教科文组织—俄罗斯门捷列夫国际基础科学奖颁奖典礼
 
 *2026-07-09 18:01*
@@ -1494,8 +1236,6 @@ AI技术包括但不限于：文生视频、图生视频、AI数字人生成、A
 
 “ 联合国教科文组织 — 俄罗斯门捷列夫国际基础科学奖 ” 于 2019 年根据 联合国教科文组织执行局的一项决定设立 ，旨在延续 “ 化学元素周期表国际年 ” 的成果，致力于促进科学进步、科学普及和国际合作。该奖项旨在纪念 “ 元素周期表之父 ” 德米特里 · 伊万诺维奇 · 门捷列夫的卓越贡献，他的研究成果为现代化学、物理学及其他学科奠定了基础。该奖项每年授予两人，以表彰其具有变革性社会经济影响的突破性发现或杰出创新。获奖者由七位杰出科学家组成的国际评审团提名。
 
-
----
 ### 中国-东南亚职业技术教育管理者能力建设研讨会顺利举办
 
 *2026-07-03 12:30*
@@ -1530,8 +1270,6 @@ Songheang Ai 强调，科技迭代重塑行业业态与就业岗位，倒逼劳�
 
 本次研讨会致力于搭建中国与东南亚职业技术教育管理者常态化对话和国际合作平台，以政策互通、案例互鉴、合作倡议落地为抓手，持续深化数字技能培育、产教融合、终身学习、乡村发展等主题领域区域协同，为落实联合国 2030 可持续发展目标，构建中国—东盟职业教育共同体提供坚实支撑。
 
-
----
 ### 学习型城市建设背景下社区善治研讨暨城市社区学习中心（CLC）能力建设第三期项目推进会在巴中顺利举行
 
 *2026-07-01 10:34*
@@ -1550,8 +1288,6 @@ Songheang Ai 强调，科技迭代重塑行业业态与就业岗位，倒逼劳�
 
 会议期间，全体与会人员前往川陕苏区将帅碑林、恩阳科普大视界开展项目点研学，实地考察巴中红色教育资源与社区科普阵地建设，探索红色文化赋能社区终身教育新路径。
 
-
----
 ### 联合国教科文组织在济州论坛上倡导非遗与艺术赋能可持续发展
 
 *2026-07-01 05:43*
@@ -1566,8 +1302,6 @@ Songheang Ai 强调，科技迭代重塑行业业态与就业岗位，倒逼劳�
 
 通过开展上述活动，教科文组织继续将文化置于推动可持续发展议程的核心 ，通过促进非遗教育和艺术实践应对气候变化，赋能青年人群共创可持续未来。
 
-
----
 ### 联合国中国残障包容发展联合项目举行结项与前瞻对话，呼吁持续推进残障包容发展
 
 *2026-06-23 14:30*
@@ -1614,16 +1348,8 @@ Songheang Ai 强调，科技迭代重塑行业业态与就业岗位，倒逼劳�
 
 联合国中国残障包容发展联合项目由联合国教科文组织、联合国人口基金和国际劳工组织共同实施，在联合国驻华协调员办公室支持下，由全球残障基金提供资助。项目于 2024 年至 2026 年实施，聚焦无障碍博物馆与文化参与、数字素养与包容、性与生殖健康及权利以及融合就业四大领域，通过协调行动、创新实践和跨部门伙伴合作，促进残障人士平等参与社会生活，推动更加包容、公平和可持续的发展。
 
-联合国教科文组织东亚地区办事处 曾庆怡，信息与传播处国家项目官员 q.zeng@unesco.org
-
-联合国人口基金驻华代表处 刘书君，传播官员
-
-国际劳工组织中国和蒙古局 郑传琦，新闻传播官员 zhengg@ilo.org
-
 標籤：信息与传播
 
-
----
 ### 庆祝首个“植物园教育国际日”，东亚植物园与树木园研讨会圆满落幕
 
 *2026-06-22 09:24*
@@ -1634,8 +1360,6 @@ Songheang Ai 强调，科技迭代重塑行业业态与就业岗位，倒逼劳�
 
 注：“植物园教育国际日”是在 2025 年于首尔举行的国际植物园教育大会（ ICEBG ）上，由韩国国立树木园与国际植物园保护联盟（ BGCI ）共同发起设立的。该纪念日旨在确认植物园教育在全球范围内的核心重要性，并推动其在全球范围内提升环保意识与促成环保行动。
 
-
----
 ### 联合国教科文组织启动儿童艺术倡议及展览：“时间的笔触——孩子们眼中的美丽中国”
 
 *2026-06-17 10:54*
@@ -1654,8 +1378,6 @@ Songheang Ai 强调，科技迭代重塑行业业态与就业岗位，倒逼劳�
 
 展览于 2026 年 6 月 12 日至 28 日在北京 798CUBE 免费向公众开放。
 
-
----
 ### 教科文组织开辟人与自然和谐共生新路径
 
 *2026-06-05 16:44*
@@ -1676,18 +1398,8 @@ Songheang Ai 强调，科技迭代重塑行业业态与就业岗位，倒逼劳�
 
 "伊泰普保护项目"（Itaipu Preserva Project）更进一步，积极重建失去的森林。该项目覆盖近3000公顷，是巴拉圭规模最大的本土森林恢复工程。已种植400万株树木，涵盖约100种本土和果树物种，其中许多是受威胁物种。树苗主要来自伊泰普双边水电站自有苗圃——该地区最大的同类设施，每年培育120万株本地植物，并供应给全国各地的土著社区和环境教育项目。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2023-08%2FScene07.jpeg.webp%3Fitok%3DkvfB1ctr%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>在教育中选择使用科技前，需要思考的四个问题</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2025-05%2FUntitled%2520design%25284%2529.png.webp%3Fitok%3DAevcgCb1%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>教育领导层中的性别差距有多大？</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-09%2FRasuwa%2520flood_Shristi%2520Kafle.jpeg.webp%3Fitok%3DF7MsoXK7%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>信息就是生命线：支持灾区记者</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-07%2FDSC09513.jpg.webp%3Fitok%3DI4J686fY%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>守护国家记忆之声</em></p>
-
 標籤：生物多样性
 
-
----
 ### “忘不了的味道”：关于美食、记忆与非遗的故事
 
 *2026-06-01 10:15*
@@ -1722,8 +1434,6 @@ Songheang Ai 强调，科技迭代重塑行业业态与就业岗位，倒逼劳�
 
 饮食遗产从来不是静止不变的，而是每天在世界各地的厨房和餐厅里通过一道菜、一个故事、一张共享的餐桌被不断创造与重塑。
 
-
----
 ### 教科文组织支持女性养蜂，守护生物多样性未来
 
 *2026-05-28 12:26*
@@ -1755,13 +1465,5 @@ Songheang Ai 强调，科技迭代重塑行业业态与就业岗位，倒逼劳�
 2026年5月27日，教科文组织总干事阿纳尼和娇兰首席执行官圣热尼（Gabrielle Saint-Genis）女士在教科文组织巴黎总部签署了“女性为蜜蜂”合作伙伴关系的3年续约协议。签约仪式同期还举办了一场摄影展，展出来自印度、中国、卢旺达生物圈保护区参与者的肖像。此次续约重申了双方在更广泛的路威酩轩集团 — 教科文组织合作框架下，对生物多样性保护和女性赋权的共同承诺。
 
 推动“女性养蜂人”社群之间的协作，并将农业生态理念融入当地养蜂实践，是该项目重点应对的挑战之一。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2023-08%2FScene07.jpeg.webp%3Fitok%3DkvfB1ctr%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>在教育中选择使用科技前，需要思考的四个问题</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fgem-report%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Fpublic%2F2025-05%2FUntitled%2520design%25284%2529.png.webp%3Fitok%3DAevcgCb1%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>教育领导层中的性别差距有多大？</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-09%2FRasuwa%2520flood_Shristi%2520Kafle.jpeg.webp%3Fitok%3DF7MsoXK7%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>信息就是生命线：支持灾区记者</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-07%2FDSC09513.jpg.webp%3Fitok%3DI4J686fY%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>守护国家记忆之声</em></p>
 
 標籤：生物多样性

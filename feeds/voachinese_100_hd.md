@@ -34,8 +34,6 @@
 
 標籤：美国、每日要闻
 
-
----
 ### 疑遭中俄间谍联手锁定，英前议员告诉美国之音：忧心个人与家人安全
 
 *2026-12-23 21:51｜李伯安*
@@ -108,8 +106,6 @@
 
 標籤：美国、欧洲、人权、中国、法律、每日要闻
 
-
----
 ### 连续42天未出现埃博拉新增病例，肯尼亚宣布疫情结束
 
 *2026-12-23 19:35｜美国之音*
@@ -154,8 +150,6 @@
 
 標籤：非洲、埃博拉疫情、每日要闻
 
-
----
 ### 圣诞停火生效数小时前，俄罗斯对乌克兰发动猛烈轰炸，导致至少19人死亡
 
 *2026-12-23 19:26｜美国之音*
@@ -192,8 +186,6 @@
 
 標籤：欧洲、军事、每日要闻
 
-
----
 ### 美国证实一名2022年即失踪的阿富汗裔美国人已死亡
 
 *2026-12-23 19:16｜美国之音*
@@ -232,8 +224,6 @@
 
 標籤：美国、中东、每日要闻
 
-
----
 ### 在特朗普总统表示目前没有打击伊朗计划后，国际油价应声下跌约3%
 
 *2026-12-23 17:33｜美国之音*
@@ -264,8 +254,6 @@
 
 標籤：中东、每日要闻
 
-
----
 ### 重庆前市长胡衡华遭中共双开，罪名包括“阅读政治禁书”
 
 *2026-12-23 15:43｜美国之音*
@@ -296,8 +284,6 @@
 
 標籤：中国、每日要闻
 
-
----
 ### 特朗普总统警告：芯片出口法案可能引发大规模贸易战
 
 *2026-12-23 14:46｜斯洋*
@@ -360,8 +346,6 @@
 
 標籤：美国、科技、美中关系、每日要闻
 
-
----
 ### 65件展品讲述美国和平队65年历史
 
 *2026-12-23 14:00｜美国之音*
@@ -370,30 +354,8 @@
 
 华盛顿一场新展览通过65件展品，庆祝美国和平队成立65周年。这些展品讲述了志愿服务、文化交流以及历久弥新的人际交流。美国之音记者塔博带我们走进这场展览。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa03c87e5-d165-4d56-fdc5-08df5c4820b1_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>守护美国历史战场 为后人保留记忆</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa1a76454-2d52-4ea2-8595-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div>
-
-新任联合国秘书长遴选陷僵局 安理会推荐过渡时期负责人
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0aab0ea1-3f3f-4dda-8594-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div>
-
-特朗普总统会晤以色列新总理 伊朗与加沙成重点
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F02bb5bb0-c39a-4859-2227-08df5c3da72b_tv_b1_w33_r1.jpg&q=75"></div>
-
-美国国会通过芯片出口管制法案 加强限制中国获取先进技术
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F39897594-6aae-4e27-d314-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div>
-
-美国植物园节日展览致敬美国国家公园与历史遗迹
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6b47bb29-391a-4496-d313-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>华盛顿冬季文化节汇聚世界各国文化</em></p>
-
 標籤：每日视频新闻
 
-
----
 ### 中国商务部重罚两家日资企业；日本经济产业省：密切关注事态发展
 
 *2026-12-23 12:12｜美国之音*
@@ -422,8 +384,6 @@
 
 標籤：印太、经济·金融·贸易、中国、每日要闻
 
-
----
 ### 守护美国历史战场　为后人保留记忆
 
 *2026-12-23 12:00｜美国之音*
@@ -434,35 +394,11 @@
 
 美国各地正在继续庆祝美国建国250周年。其中一项纪念活动聚焦于1777年1月3日一场在新泽西州的普林斯顿战役。。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fdcd2c234-4053-4938-0d37-08df5c402d69_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>65件展品讲述美国和平队65年历史</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa1a76454-2d52-4ea2-8595-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div>
-
-新任联合国秘书长遴选陷僵局 安理会推荐过渡时期负责人
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0aab0ea1-3f3f-4dda-8594-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div>
-
-特朗普总统会晤以色列新总理 伊朗与加沙成重点
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F02bb5bb0-c39a-4859-2227-08df5c3da72b_tv_b1_w33_r1.jpg&q=75"></div>
-
-美国国会通过芯片出口管制法案 加强限制中国获取先进技术
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F39897594-6aae-4e27-d314-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div>
-
-美国植物园节日展览致敬美国国家公园与历史遗迹
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6b47bb29-391a-4496-d313-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>华盛顿冬季文化节汇聚世界各国文化</em></p>
-
 標籤：每日视频新闻
 
-
----
 ### 新任联合国秘书长遴选陷僵局 安理会推荐过渡时期负责人
 
 *2026-12-23 05:00｜美国之音*
-
-新任联合国秘书长遴选陷僵局 安理会推荐过渡时期负责人
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa1a76454-2d52-4ea2-8595-08df5c4514b2_tv_b1_w250_r1.jpg&q=75"></div>
 
@@ -470,28 +406,8 @@
 
 联合国安理会星期一做出了一个史无前例的决定，一致推荐由一位资深内部人士担任过渡时期的负责人，以应对新任秘书长人选无法达成共识的僵局。联合国大会于星期二讨论了这个临时领导层的安排。由于联合国秘书长安东尼奥·古特雷斯的任期即将届满，而继任人选尚未确定，联合国正面临罕见的领导层交接困境。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fdcd2c234-4053-4938-0d37-08df5c402d69_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>65件展品讲述美国和平队65年历史</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa03c87e5-d165-4d56-fdc5-08df5c4820b1_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>守护美国历史战场 为后人保留记忆</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0aab0ea1-3f3f-4dda-8594-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div>
-
-特朗普总统会晤以色列新总理 伊朗与加沙成重点
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F02bb5bb0-c39a-4859-2227-08df5c3da72b_tv_b1_w33_r1.jpg&q=75"></div>
-
-美国国会通过芯片出口管制法案 加强限制中国获取先进技术
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F39897594-6aae-4e27-d314-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div>
-
-美国植物园节日展览致敬美国国家公园与历史遗迹
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6b47bb29-391a-4496-d313-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>华盛顿冬季文化节汇聚世界各国文化</em></p>
-
 標籤：每日视频新闻
 
-
----
 ### 特朗普会晤以色列新总理艾森科特，表示“暂无计划”对伊朗采取行动，但若伊朗不投降，将做出相应决定
 
 *2026-12-23 03:52｜利平*
@@ -540,86 +456,28 @@
 
 “我们看看会发生什么吧。……至于如何处置哈马斯，那将由总理来决定，”特朗普说。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbabc1b5b-5f08-43c9-8589-ca210aca1511_cx0_cy4_cw0_w66_r5.jpg&q=75"></div><p align="center"><em>16x9 Image</em></p>
-
-利平(Michael Lipin)是报道白宫事务、外交政策和国际事务的美国之音(VOA)多媒体记者
-
 標籤：美国、中东、军事、全球议题、每日要闻
 
-
----
 ### 特朗普总统会晤以色列新总理 伊朗与加沙成重点
 
 *2026-12-23 02:24｜美国之音*
-
-特朗普总统会晤以色列新总理 伊朗与加沙成重点
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0aab0ea1-3f3f-4dda-8594-08df5c4514b2_tv_b1_w250_r1.jpg&q=75"></div>
 
 美国总统特朗普星期二在佛罗里达州会晤以色列新任总理艾森科特。双方预计将讨论伊朗核问题，以及美国主导的加沙停火计划。这也是艾森科特上任以来首次与特朗普总统会面。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4d09812b-6e99-446f-921b-4e5ee9e7e49d_w33_r1.jpg&q=75"></div><p align="center"><em>16x9 Image</em></p>
-
-特朗普会晤以色列新总理艾森科特，表示“暂无计划”对伊朗采取行动，但若伊朗不投降，将做出相应决定
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4d1c0642-07f7-4dba-a619-c14224fc41b8_cx0_cy2_cw0_w33_r1.jpg&q=75"></div>
-
-在特朗普总统表示目前没有打击伊朗计划后，国际油价应声下跌约3%
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fdcd2c234-4053-4938-0d37-08df5c402d69_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>65件展品讲述美国和平队65年历史</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa03c87e5-d165-4d56-fdc5-08df5c4820b1_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>守护美国历史战场 为后人保留记忆</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa1a76454-2d52-4ea2-8595-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div>
-
-新任联合国秘书长遴选陷僵局 安理会推荐过渡时期负责人
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F02bb5bb0-c39a-4859-2227-08df5c3da72b_tv_b1_w33_r1.jpg&q=75"></div>
-
-美国国会通过芯片出口管制法案 加强限制中国获取先进技术
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F39897594-6aae-4e27-d314-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div>
-
-美国植物园节日展览致敬美国国家公园与历史遗迹
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6b47bb29-391a-4496-d313-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>华盛顿冬季文化节汇聚世界各国文化</em></p>
-
 標籤：每日视频新闻
 
-
----
 ### 美国国会通过芯片出口管制法案 加强限制中国获取先进技术
 
 *2026-12-23 02:10｜美国之音*
-
-美国国会通过芯片出口管制法案 加强限制中国获取先进技术
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F02bb5bb0-c39a-4859-2227-08df5c3da72b_tv_b1_w250_r1.jpg&q=75"></div>
 
 美国众议院星期一以331票赞成、0票反对，通过《出口管制现代化法案》，进一步加强对中国获取美国先进人工智能芯片和半导体制造设备的限制。这项跨党派立法将赋予国会更大的出口管制监督权，并要求美国盟友采取更严格的相关措施。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fdcd2c234-4053-4938-0d37-08df5c402d69_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>65件展品讲述美国和平队65年历史</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa03c87e5-d165-4d56-fdc5-08df5c4820b1_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>守护美国历史战场 为后人保留记忆</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa1a76454-2d52-4ea2-8595-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div>
-
-新任联合国秘书长遴选陷僵局 安理会推荐过渡时期负责人
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0aab0ea1-3f3f-4dda-8594-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div>
-
-特朗普总统会晤以色列新总理 伊朗与加沙成重点
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F39897594-6aae-4e27-d314-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div>
-
-美国植物园节日展览致敬美国国家公园与历史遗迹
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6b47bb29-391a-4496-d313-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>华盛顿冬季文化节汇聚世界各国文化</em></p>
-
 標籤：每日视频新闻
 
-
----
 ### 特朗普在佛州海湖庄园迎接以色列新总理艾森科特，伊朗政权的命运列入会谈议程
 
 *2026-12-22 23:57｜利平*
@@ -646,14 +504,8 @@
 
 特朗普也曾誓言阻止伊朗政权发展核武器，并威胁说，如果伊朗政权试图重建其核项目，美国将恢复军事打击。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbabc1b5b-5f08-43c9-8589-ca210aca1511_cx0_cy4_cw0_w66_r5.jpg&q=75"></div><p align="center"><em>16x9 Image</em></p>
-
-利平(Michael Lipin)是报道白宫事务、外交政策和国际事务的美国之音(VOA)多媒体记者
-
 標籤：美国、中东、每日要闻
 
-
----
 ### 一文看懂：由一场虚拟“婚礼”折射出的超级智能安全防护问题
 
 *2026-12-22 22:52｜美国之音*
@@ -674,8 +526,6 @@
 
 標籤：美国、科技、编辑推荐、每日要闻
 
-
----
 ### 迭戈·马拉多纳医疗团队成员因这名球星之死被判刑
 
 *2026-12-22 22:08｜美国之音*
@@ -698,8 +548,6 @@
 
 標籤：美洲、文化、健康、体育、每日要闻
 
-
----
 ### 马斯克与SpaceX向美国儿童的投资账户捐赠28亿美元的股票
 
 *2026-12-22 21:26｜美国之音*
@@ -752,8 +600,6 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 
 標籤：美国、科技、每日要闻
 
-
----
 ### 美国会通过大范围限制超级智能芯片出口法案，北京与欧盟作出反应
 
 *2026-12-22 21:02｜美国之音*
@@ -802,8 +648,6 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 
 標籤：国会报道、科技、美中关系、美中经贸、每日要闻
 
-
----
 ### 国会通过法案，扩大与台湾太空合作，并继续禁止NASA与中国合作
 
 *2026-12-22 19:15｜美国之音*
@@ -852,8 +696,6 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 
 標籤：国会报道、科技、美中关系、每日要闻
 
-
----
 ### 美国撤销九名拉美人士签证，指其代表中国损害美国利益
 
 *2026-12-22 17:49｜美国之音*
@@ -882,8 +724,6 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 
 標籤：美国、美中关系、每日要闻
 
-
----
 ### 泽连斯基：乌克兰自制弹道导弹首次成功打击俄方目标
 
 *2026-12-22 17:45｜美国之音*
@@ -894,8 +734,6 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 
 標籤：美国、欧洲、军事、乌克兰局势、每日要闻
 
-
----
 ### 黎智英传入院治疗，各界吁港府和习近平允许其保外就医
 
 *2026-12-22 17:26｜高锋*
@@ -968,8 +806,6 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 
 標籤：港澳、人权、中国、每日要闻
 
-
----
 ### 美国祭出“史上最严”对华芯片出口法规，台湾厂商为合规切割“灰色订单”
 
 *2026-12-22 16:16｜伶俐*
@@ -1028,8 +864,6 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 
 標籤：美国、经济·金融·贸易、台湾、每日要闻
 
-
----
 ### 贝森特宣布美中贸易休战协议再延期六个月
 
 *2026-12-23 22:19｜斯洋*
@@ -1066,8 +900,6 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 
 標籤：美中关系、美中经贸、每日要闻
 
-
----
 ### 美国提名人选角逐联合国粮农组织总干事一职，欲打破70年领导权空白
 
 *2026-12-23 18:51｜斯洋*
@@ -1098,8 +930,6 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 
 標籤：美中关系、联合国事务、每日要闻
 
-
----
 ### 解密档案：北京以江泽民缺席相要挟，施压日本阻止李登辉出席大阪APEC峰会
 
 *2026-12-23 16:23｜美国之音*
@@ -1150,8 +980,6 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 
 標籤：台海两岸关系、每日要闻
 
-
----
 ### 同一种金属两样情：中国重罚信越化学，对美开绿灯
 
 *2026-12-23 16:52｜美国之音*
@@ -1166,60 +994,18 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 
 中国政府宣布的理由，正是违规出口关键金属“镓”，同样一件事情，在美日上却处以完全不同的措施，有专家分析北京除了想借此分化美日关系，同时也想制造日本企业与首相高市早苗的矛盾，达到“以经促政”的目的。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6452c69c-a260-4ef5-857b-08df5c4514b2_w33_r1.png&q=75"></div><p align="center"><em>Shiban-1222</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F9c36fec2-8273-4c7e-21f0-08df5c3da72b_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>「视中国最大战略挑战」日本军费8年增2.4倍</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Feae2b774-22ad-4f5c-0ccc-08df5c402d69_w33_r1.png&q=75"></div><p align="center"><em>Shiban-1217</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F5c05d3cb-a252-4852-0e88-08df3efe32e2_w33_r1.png&q=75"></div><p align="center"><em>Shiban-1216</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F49251be8-a2e4-4a67-9a24-08df3efe2be5_w33_r1.png&q=75"></div><p align="center"><em>Shiban-1215</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe8deef07-4aba-49d3-111f-08df3f223b28_w33_r1.png&q=75"></div><p align="center"><em>Shiban-1214</em></p>
-
 標籤：矢板明夫印太时事三分钟
 
-
----
 ### 【鹰与盾】美军核三位一体指挥架构大调整，海军成立第9舰队，专管海基战略核力量！美军核武现代化进行到哪一步
 
 *2026-12-23 11:00｜美国之音*
-
-【鹰与盾】美军核三位一体指挥架构大调整，海军成立第9舰队，专管海基战略核力量！美军核武现代化进行到哪一步
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F36ff597f-b4f0-45b5-8593-08df5c4514b2_tv_b1_w250_r1.jpg&q=75"></div>
 
 2026年12月10日，美国海军宣布成立第9舰队，这是2018年第2舰队重建后美国海军第一次新设编号舰队。它统一指挥俄亥俄级战略核潜艇、E-6B“水星”空中指挥通信机和海军战略通信台站，直接对接美国战略司令部。这期节目，马克带你看懂三件事：第9舰队为什么现在成立；美军的陆基导弹、战略轰炸机和核潜艇平时由谁管理；哥伦比亚级、哨兵导弹、B-21和E-130J等核武现代化项目走到了哪一步。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe31c91a7-65f1-4742-0e86-08df3efe32e2_tv_b1_w33_r1.jpg&q=75"></div>
-
-【鹰与盾】美军CCA无人战机转场3148公里 首次参加“翡翠旗”大型演习 美军无人僚机走到了哪一步？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0b5afd7b-b7f8-446d-c374-08df3efe370f_tv_b1_w33_r1.jpg&q=75"></div>
-
-【鹰与盾】美军F-16坠海，救人的竟是无人艇！从救人到突袭伊朗港口 揭秘美军在中东的无人舰队
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01e7e7f0-752d-4dac-c2b0-08df3efe370f_w33_r1.jpg&q=75"></div>
-
-【鹰与盾】美国陆军2027财年三大王牌：夏延II倾转旋翼机、M1E3坦克、暗鹰高超音速导弹全解析
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F928d4857-413f-421f-c292-08df3efe370f_tv_b1_w33_r1.jpg&q=75"></div>
-
-【鹰与盾】暗鹰正式上岗！美军高超音速力量进入高低搭配新时代：暗鹰、CPS、黑胡子一次看懂
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F82fc139a-4159-43e5-e560-08df3f2283ee_w33_r1.jpg&q=75"></div>
-
-【鹰与盾】美国空军50万美元防空导弹，三家公司拿下合同，集装箱发射暗藏玄机
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F1e36f00b-8529-4d63-0f3a-08df3f223b28_tv_b1_w33_r1.jpg&q=75"></div>
-
-【鹰与盾】F-35C首次在福特级航母成规模起降！二号舰肯尼迪号测试进展全解析：电磁弹射、先进拦阻装置、MQ-25
-
 標籤：鹰与盾
 
-
----
 ### VOA今日焦点 (2026年12月23日) 特朗普总统警告：芯片出口法案可能引发贸易战
 
 *2026-12-23 22:34｜美国之音*
@@ -1228,29 +1014,13 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 
 重点新闻内容包括： 特朗普总统警告：芯片出口法案可能引发大规模贸易战 ；特朗普会晤以色列新总理，“暂无计划”对伊朗采取行动：圣诞停火生效数小时前，俄罗斯对乌克兰发动猛烈轰炸，导致至少19人死亡 ；SpaceX星舰实现轨道级火箭完整回收 ；特朗普总统悼念好莱坞演员伊斯特伍德逝世；报告：Anthropic的AI智能体曾出现撒谎、作弊以及向开发者隐瞒证据的行为；美国会通过法案，扩大与台湾太空合作 ；美国司法部：中国籍研究生因接收儿童色情材料被判10年以上监禁 ；印度空气污染加剧，肺部健康护理服务需求提高 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbd6d6449-ae84-4968-eafd-08df5c48ddaa_w33_r1.jpg&q=75"></div><p align="center"><em>VOA今日焦点 (2026年12月22日) 特朗普总统会晤以色列新总理艾森科特</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fb2bb64c1-3064-42ad-fdac-08df5c4820b1_w33_r1.jpg&q=75"></div><p align="center"><em>VOA今日焦点 (2026年12月21日) 特朗普总统要求延长对中国干预美国大选调查</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F664e40f8-c470-4bb3-8547-08df5c4514b2_w33_r1.jpg&q=75"></div><p align="center"><em>VOA今日焦点 (2026年12月18日) 大批民众聚集纽约梁杰财葬礼 纽约州长市长出席哀悼</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F189d3fdc-adc5-462b-fd4b-08df5c4820b1_w33_r1.jpg&q=75"></div><p align="center"><em>VOA今日焦点 (2026年12月17日) 特朗普总统：愿与中国合作超级智能安全护栏</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F149303a5-de84-4f9e-9a49-08df3efe2be5_w33_r1.jpg&q=75"></div><p align="center"><em>VOA今日焦点 (2026年12月16日) 美中领导人今年四度会晤 美议员吁保持对话但勿放松警惕</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe203a7e2-70a9-441c-113e-08df3f223b28_w33_r1.jpg&q=75"></div><p align="center"><em>G20特别报道：特朗普总统记者会与美中元首峰会</em></p>
-
 標籤：VOA今日焦点
 
-
----
 ### 美国之音中文广播 (2026年12月23日): 乌克兰官员说，在圣诞停火协议生效数小时前，俄罗斯向乌克兰发射了76枚导弹和240多架无人机
 
 *2026-12-24 07:00*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F56125c87-18b8-43f7-7dbc-08de3bec8ac7_w50_r5.jpg&q=75"></div><p align="center"><em>美国之音中文广播</em></p>
-
-美国之音中文广播 (2026年12月23日): 乌克兰官员说，在圣诞停火协议生效数小时前，俄罗斯向乌克兰发射了76枚导弹和240多架无人机
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F1a3ac220-74bb-4001-eb15-08df5c48ddaa_w250_r1.jpg&q=75"></div>
 
@@ -1282,8 +1052,6 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 
 標籤：美国之音中文广播
 
-
----
 ### 日本政府通过“安保三文件”后，防卫省称冲绳附近持续监测到中国军机军舰
 
 *2026-12-21 20:09｜斯洋*
@@ -1318,8 +1086,6 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 
 標籤：印太、军事、每日要闻
 
-
----
 ### 美国对日本通过修订后的“安保三文件”表示欢迎
 
 *2026-12-20 15:06｜美国之音*
@@ -1332,8 +1098,6 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 
 標籤：印太、军事、每日要闻
 
-
----
 ### 特朗普总统将接待韩国总统李在明，就安全与贸易议题展开会谈
 
 *2026-12-18 16:51｜美国之音*
@@ -1360,8 +1124,6 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 
 標籤：印太、美国、每日要闻
 
-
----
 ### 特习峰会刚结束，美售台第三批F-16新型战机飞抵台湾
 
 *2026-12-18 15:41｜美国之音*
@@ -1402,8 +1164,6 @@ F-16 Block 70或称F-16V型战机是美国洛克希德·马丁(Lockheed Martin)�
 
 標籤：印太、军事、台海两岸关系、每日要闻
 
-
----
 ### 日本通过新版“安保三文件”：大增国防预算，沿用中国为“最大战略挑战”表述
 
 *2026-12-18 15:09｜郑裕文*
@@ -1468,14 +1228,8 @@ F-16 Block 70或称F-16V型战机是美国洛克希德·马丁(Lockheed Martin)�
 
 由于安保三文件属于行政部门制定的国家安全与防卫政策指导纲领，不需要日本国会表决批准，在内阁决议通过后即正式生效。不过其中的具体政策和军费扩张计划仍需要通过国会的预算审议和立法。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8d4375ac-d8fa-4df2-83ea-8e6f658a7a8c_cx0_cy10_cw0_w66_r5.jpg&q=75"></div><p align="center"><em>16x9 Image</em></p>
-
-VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持人
-
 標籤：印太、军事、每日要闻
 
-
----
 ### 菲律宾副总统萨拉·杜特尔特遭弹劾免职
 
 *2026-12-18 01:44｜美国之音*
@@ -1484,30 +1238,8 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 菲律宾参议员在弹劾审判中投票裁定副总统萨拉·杜特尔特积累来源不明财富的指控成立，将她免职，并终身禁止她担任任何公职。萨拉·杜特尔特是菲律宾前总统罗德里戈·杜特尔特的女儿，此前被视为2028年菲律宾总统选举的热门人选。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fdcd2c234-4053-4938-0d37-08df5c402d69_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>65件展品讲述美国和平队65年历史</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa03c87e5-d165-4d56-fdc5-08df5c4820b1_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>守护美国历史战场 为后人保留记忆</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa1a76454-2d52-4ea2-8595-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div>
-
-新任联合国秘书长遴选陷僵局 安理会推荐过渡时期负责人
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0aab0ea1-3f3f-4dda-8594-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div>
-
-特朗普总统会晤以色列新总理 伊朗与加沙成重点
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F02bb5bb0-c39a-4859-2227-08df5c3da72b_tv_b1_w33_r1.jpg&q=75"></div>
-
-美国国会通过芯片出口管制法案 加强限制中国获取先进技术
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F39897594-6aae-4e27-d314-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div>
-
-美国植物园节日展览致敬美国国家公园与历史遗迹
-
 標籤：每日视频新闻
 
-
----
 ### 众院中国特设委员会发布提升台湾威慑力十项政策建议
 
 *2026-12-17 18:10｜美国之音*
@@ -1568,8 +1300,6 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 標籤：印太、国会报道、每日要闻
 
-
----
 ### 美太平洋司令部：朝鲜导弹发射未对美国人员、领土及盟友构成“迫在眉睫的威胁”
 
 *2026-12-16 21:41｜美国之音*
@@ -1594,8 +1324,6 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 標籤：印太、军事、每日要闻
 
-
----
 ### 特朗普与习近平会晤前，与高市早苗举行双边会晤，双方重申两国同盟坚定稳固
 
 *2026-12-16 18:32｜美国之音*
@@ -1658,8 +1386,6 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 標籤：印太、G20峰会、每日要闻
 
-
----
 ### 美国在G20峰会期间推进与印度、越南的贸易协议
 
 *2026-12-15 20:05｜美国之音*
@@ -1676,8 +1402,6 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 標籤：印太、美国、经济·金融·贸易、G20峰会、每日要闻、2026 G20 Miami Summit
 
-
----
 ### 因间谍罪在中国入狱服刑三年半的日本男子刑满获释后回到日本
 
 *2026-12-14 18:04｜美国之音*
@@ -1724,8 +1448,6 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 標籤：印太、每日要闻
 
-
----
 ### 美国务院太空产业考察团访台寻商机，萧美琴：太空领域攸关台湾安全与韧性通讯
 
 *2026-12-11 21:18｜锺辰芳*
@@ -1756,8 +1478,6 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 
 標籤：印太、科技、台湾、每日要闻
 
-
----
 ### 日本在北海道部署远程导弹，分析人士：这是事关东北亚安全的里程碑事件
 
 *2026-12-11 21:02｜吴心欣*
@@ -1808,8 +1528,6 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 
 標籤：印太、军事、每日要闻
 
-
----
 ### 美太平洋司令部：注意到朝鲜发射导弹，不会对美国或盟友“构成迫在眉睫的威胁”
 
 *2026-12-09 21:28｜斯洋*
@@ -1838,8 +1556,6 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 
 標籤：印太、美国、军事、每日要闻
 
-
----
 ### 美国纪念使美国卷入第二次世界大战的珍珠港事件85周年
 
 *2026-12-07 20:01｜美国之音*
@@ -1868,8 +1584,6 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 
 標籤：印太、美国、军事、每日要闻
 
-
----
 ### 美国收紧AI算力出口管制 东南亚还能成为中国的“算力跳板”吗？
 
 *2026-12-04 16:28｜杨安*
@@ -1930,8 +1644,6 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 
 標籤：印太、美国、科技、每日要闻
 
-
----
 ### 德外长访华前夕，德驻台代表强调德台关系不受中国左右
 
 *2026-12-04 14:37｜郑裕文*
@@ -1966,14 +1678,8 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 
 郭嘉昆表示，瓦德富尔访问期间，两国外长将举行第九轮中德外交与安全战略对话，就中德、中欧关系和共同关系的国际和地区热点问题深入交换意见。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8d4375ac-d8fa-4df2-83ea-8e6f658a7a8c_cx0_cy10_cw0_w66_r5.jpg&q=75"></div><p align="center"><em>16x9 Image</em></p>
-
-VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持人
-
 標籤：印太、欧洲、台湾、每日要闻
 
-
----
 ### 金正恩结束访华，中朝借此向美国传达什么信息？
 
 *2026-12-03 20:51｜吴心欣*
@@ -2030,12 +1736,8 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fdcf35a5f-1895-41ae-a258-72ad17d111e2_cx5_cy14_cw96_w66_r5.jpg&q=75"></div><p align="center"><em>16x9 Image</em></p>
 
-曹恩净是美国之音华盛顿特区总部韩语组主播兼记者。她是韩语组每周电视节目“华盛顿谈话”的第一位主持人。
-
 標籤：印太、美国、中国、朝鲜半岛局势、每日要闻
 
-
----
 ### 东京月台命案激起日本民愤，专家：日中关系或已无改善可能
 
 *2026-12-03 19:11｜高锋*
@@ -2090,8 +1792,6 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 標籤：印太、中国、每日要闻
 
-
----
 ### 日本驳斥中方“侵权挑衅”指控 称紧急出动战机应对中国军机
 
 *2026-12-03 18:01｜美国之音*
@@ -2120,8 +1820,6 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 標籤：印太、军事、每日要闻
 
-
----
 ### 美国亚洲盟友加强合作，菲律宾防长称中方对菲澳防务合作说三道四是一种“偏执”
 
 *2026-12-02 19:01｜美国之音*
@@ -2174,8 +1872,6 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 標籤：印太、每日要闻
 
-
----
 ### 金正恩首次对华国事访问，中朝各打什么算盘？
 
 *2026-12-01 20:57｜吴心欣*
@@ -2232,8 +1928,6 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 標籤：印太、美国、中国、每日要闻
 
-
----
 ### 金正恩会晤习近平，是否谈及朝鲜无核化受关注
 
 *2026-12-01 14:31｜郑裕文*
@@ -2274,14 +1968,8 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 上一次中国邀请朝鲜领导人进行国事访问是在1982年。当时金正恩的祖父金日成在中国停留了10天，并会晤了时任中国领导人邓小平和国务院总理赵紫阳。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8d4375ac-d8fa-4df2-83ea-8e6f658a7a8c_cx0_cy10_cw0_w66_r5.jpg&q=75"></div><p align="center"><em>16x9 Image</em></p>
-
-VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持人
-
 標籤：印太、经济·金融·贸易、中国、军事、朝鲜半岛局势、每日要闻
 
-
----
 ### 金正恩将对中国进行国事访问，专家：习近平或在G20峰会上向特朗普传话
 
 *2026-11-30 21:18｜林枫*
@@ -2316,12 +2004,8 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fdcf35a5f-1895-41ae-a258-72ad17d111e2_cx5_cy14_cw96_w66_r5.jpg&q=75"></div>
 
-曹恩净是美国之音华盛顿特区总部韩语组主播兼记者。她是韩语组每周电视节目“华盛顿谈话”的第一位主持人。
-
 標籤：印太、中国、朝鲜半岛局势、每日要闻
 
-
----
 ### 20国集团峰会领导人发表《多拉尔宣言》
 
 *2026-12-15 23:16｜美国之音*
@@ -2360,8 +2044,6 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 標籤：经济·金融·贸易、G20峰会、全球议题、每日要闻、2026 G20 Miami Summit
 
-
----
 ### 特朗普总统在迈阿密开启G20峰会，呼吁加强伙伴关系
 
 *2026-12-14 20:43｜美国之音*
@@ -2374,8 +2056,6 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 標籤：G20峰会、全球议题、美中峰会、每日要闻、2026 G20 Miami Summit
 
-
----
 ### 联合国人权事务高级专员“人权日”警告：我们的权利正面临前所未有的挑战
 
 *2026-12-10 18:23｜美国之音*
@@ -2420,8 +2100,6 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 標籤：人权、全球议题、每日要闻
 
-
----
 ### 2026年回顾：遇害记者人数减少，但全球新闻自由状况恶化，中国关押记者最多
 
 *2026-12-09 23:43｜美国之音*
@@ -2434,56 +2112,16 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 標籤：人权、中国、全球议题、新闻自由、每日要闻
 
-
----
 ### 北约外长会晤讨论如何防止俄乌战火蔓延至乌克兰境外
 
 *2026-12-03 02:00｜美国之音*
-
-北约外长会晤讨论如何防止俄乌战火蔓延至乌克兰境外
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F5dee22eb-2335-4e0b-c291-08df3efe370f_tv_b1_w250_r1.jpg&q=75"></div>
 
 北约各国外长周三在布鲁塞尔开会，讨论如何应对俄罗斯日益加剧的威胁。美国国务卿卢比奥警告，乌克兰战争有蔓延到其它国家的风险，波兰则敦促盟友趁还来得及，摧毁俄罗斯的导弹和无人机。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F3a6accc7-a911-4ff3-bd9b-f805ef76a83c_w33_r1.jpg&q=75"></div><p align="center"><em>16x9 Image</em></p>
-
-俄罗斯袭击基辅导致5人死亡、购物中心遭袭，德英使馆受损召见俄使节
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F045875de-dc0f-4f4d-a8d9-cc4cbc34dfe0_w33_r1.jpg&q=75"></div>
-
-特朗普总统：不预期普京会出席在佛罗里达州举行的G20峰会
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fc3e8fdaf-f825-478d-8e0e-193c0113e96a_w33_r1.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F87c28304-5d6e-4082-ba64-f1e3d3047b69_w33_r1.jpg&q=75"></div>
-
-英国情报官员：乌克兰战事爆发后已有60万俄军阵亡
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fdcd2c234-4053-4938-0d37-08df5c402d69_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>65件展品讲述美国和平队65年历史</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa03c87e5-d165-4d56-fdc5-08df5c4820b1_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>守护美国历史战场 为后人保留记忆</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa1a76454-2d52-4ea2-8595-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div>
-
-新任联合国秘书长遴选陷僵局 安理会推荐过渡时期负责人
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0aab0ea1-3f3f-4dda-8594-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div>
-
-特朗普总统会晤以色列新总理 伊朗与加沙成重点
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F02bb5bb0-c39a-4859-2227-08df5c3da72b_tv_b1_w33_r1.jpg&q=75"></div>
-
-美国国会通过芯片出口管制法案 加强限制中国获取先进技术
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F39897594-6aae-4e27-d314-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div>
-
-美国植物园节日展览致敬美国国家公园与历史遗迹
-
 標籤：每日视频新闻
 
-
----
 ### COP31联合国气候峰会结束，未能达成协议
 
 *2026-11-23 22:07｜美国之音*
@@ -2494,8 +2132,6 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 標籤：美国、生态环境、欧洲、中东、联合国事务、全球议题、每日要闻
 
-
----
 ### 美中俄三方会谈 特朗普总统：我们正在创造历史，许多议题待讨论
 
 *2026-11-19 10:01｜郑裕文*
@@ -2546,16 +2182,8 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F11197bb2-9bf1-43a9-82aa-f51447d13693_cx0_cy4_cw0_w100_r1.jpg&q=75"></div><p align="center"><em>在深圳市举行的亚太经济合作组织(APEC)峰会欢迎晚宴开始前，美国总统唐纳德·特朗普准备与俄罗斯总统弗拉基米尔·普京握手，中国国家主席习近平在一旁注视。(2026年11月18日)</em></p>
 
-美中俄深圳会晤前夕，美国国会议员对北京能否促普京结束战争看法不一
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8d4375ac-d8fa-4df2-83ea-8e6f658a7a8c_cx0_cy10_cw0_w66_r5.jpg&q=75"></div><p align="center"><em>16x9 Image</em></p>
-
-VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持人
-
 標籤：美国、经济·金融·贸易、中国、军事、APEC峰会、全球议题、每日要闻
 
-
----
 ### 联合国秘书长告诉VOA：如果美中俄能致力于实现无核化议程，那将是一项重大成就
 
 *2026-11-16 17:06｜利平*
@@ -2588,14 +2216,8 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 但他补充道：“我们能否最终达成这一目标，目前尚无定论。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbabc1b5b-5f08-43c9-8589-ca210aca1511_cx0_cy4_cw0_w66_r5.jpg&q=75"></div><p align="center"><em>16x9 Image</em></p>
-
-利平(Michael Lipin)是报道白宫事务、外交政策和国际事务的美国之音(VOA)多媒体记者
-
 標籤：印太、军事、全球议题、每日要闻
 
-
----
 ### 美国、乌克兰、俄罗斯在阿布扎比开启今年2月以来的首次三方会谈
 
 *2026-11-10 16:47｜美国之音*
@@ -2642,8 +2264,6 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 標籤：美国、欧洲、乌克兰局势、全球议题、每日要闻
 
-
----
 ### G20外长会将在亚特兰大举行，聚焦航行自由、能源和粮食安全以及供应链风险等
 
 *2026-10-27 18:54｜美国之音*
@@ -2674,8 +2294,6 @@ G20由19个国家和两个区域组织组成。成员包括：阿根廷、澳大
 
 標籤：美国、全球议题、每日要闻
 
-
----
 ### 一文看懂：中菲外交辞令升温，南中国海局势面临哪些风险？
 
 *2026-10-16 20:38｜美国之音*
@@ -2734,8 +2352,6 @@ G20由19个国家和两个区域组织组成。成员包括：阿根廷、澳大
 
 標籤：美国、中国、全球议题、每日要闻
 
-
----
 ### 泽连斯基宣布乌克兰不再遵守能源停火协议后，俄罗斯称炼油厂遇袭
 
 *2026-10-15 17:30｜美国之音*
@@ -2764,8 +2380,6 @@ G20由19个国家和两个区域组织组成。成员包括：阿根廷、澳大
 
 標籤：欧洲、军事、乌克兰局势、全球议题、每日要闻
 
-
----
 ### 美日第二次自由开放的印太对话，强调安全合作
 
 *2026-10-12 19:54｜美国之音*
@@ -2792,8 +2406,6 @@ G20由19个国家和两个区域组织组成。成员包括：阿根廷、澳大
 
 標籤：印太、美国、全球议题、每日要闻
 
-
----
 ### 国际货币基金组织：AI给全球经济带来增长，也给就业市场带来巨大冲击
 
 *2026-10-12 17:51｜美国之音*
@@ -2836,42 +2448,16 @@ G20由19个国家和两个区域组织组成。成员包括：阿根廷、澳大
 
 標籤：经济·金融·贸易、全球议题、每日要闻
 
-
----
 ### 南非法官纳维·皮莱获2026年诺贝尔和平奖
 
 *2026-10-10｜美国之音*
-
-南非法官纳维·皮莱获2026年诺贝尔和平奖
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fda5c7728-9f59-4ced-7930-08df13bedfec_tv_b1_w250_r1.jpg&q=75"></div>
 
 曾任联合国人权事务高级专员及国际法院法官的纳维·皮莱(Navi Pillay)10月9日获颁诺贝尔和平奖。挪威诺贝尔委员会赞扬了她在国际法领域的贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fdcd2c234-4053-4938-0d37-08df5c402d69_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>65件展品讲述美国和平队65年历史</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa03c87e5-d165-4d56-fdc5-08df5c4820b1_tv_b1_w33_r1.jpg&q=75"></div><p align="center"><em>守护美国历史战场 为后人保留记忆</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa1a76454-2d52-4ea2-8595-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div>
-
-新任联合国秘书长遴选陷僵局 安理会推荐过渡时期负责人
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0aab0ea1-3f3f-4dda-8594-08df5c4514b2_tv_b1_w33_r1.jpg&q=75"></div>
-
-特朗普总统会晤以色列新总理 伊朗与加沙成重点
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F02bb5bb0-c39a-4859-2227-08df5c3da72b_tv_b1_w33_r1.jpg&q=75"></div>
-
-美国国会通过芯片出口管制法案 加强限制中国获取先进技术
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F39897594-6aae-4e27-d314-08df5c41a0c8_tv_b1_w33_r1.jpg&q=75"></div>
-
-美国植物园节日展览致敬美国国家公园与历史遗迹
-
 標籤：每日视频新闻
 
-
----
 ### 卡岗、硖合宪三以镜像分子研究获诺贝尔化学奖
 
 *2026-10-07 17:43｜美国之音*
@@ -2884,8 +2470,6 @@ G20由19个国家和两个区域组织组成。成员包括：阿根廷、澳大
 
 標籤：欧洲、科技、全球议题、每日要闻
 
-
----
 ### G20贸易部长会议将聚焦强迫劳动与产能过剩等议题
 
 *2026-09-28 18:28｜斯洋*
@@ -2922,8 +2506,6 @@ USTR在5月19日公布的会议相关声明中表示，特朗普政府期待与G
 
 標籤：经济·金融·贸易、全球议题、每日要闻
 
-
----
 ### 特习会前VOA专访共和党议员迪亚兹-巴拉特谈美中AI对话：“不信任，但要核实”
 
 *2026-09-23 20:28｜李逸华*
@@ -2982,8 +2564,6 @@ VOA： 议员先生，谢谢您。我们今天的访谈到这边就结束了。�
 
 標籤：美洲、国会报道、美中关系、美国之音专访、全球议题、美中峰会、每日要闻
 
-
----
 ### 习近平缺席联大专赴华盛顿，北京凸显对美关系优先
 
 *2026-09-22 20:18｜林枫*
@@ -3112,8 +2692,6 @@ VOA： 议员先生，谢谢您。我们今天的访谈到这边就结束了。�
 
 標籤：中国、美中关系、联合国事务、全球议题、每日要闻
 
-
----
 ### 特朗普总统在联合国大会演讲，重点表述伊朗、联合国改革和西半球问题
 
 *2026-09-22 18:54｜美国之音*
@@ -3178,8 +2756,6 @@ VOA： 议员先生，谢谢您。我们今天的访谈到这边就结束了。�
 
 標籤：美国、联合国事务、全球议题、每日要闻
 
-
----
 ### 特朗普总统与泽连斯基纽约会晤前夕，俄罗斯空袭乌克兰导致五人死亡
 
 *2026-09-22 17:02｜美国之音*
@@ -3208,30 +2784,14 @@ VOA： 议员先生，谢谢您。我们今天的访谈到这边就结束了。�
 
 標籤：美国、欧洲、军事、全球议题、每日要闻
 
-
----
 ### 特别报道：美国总统特朗普第81届联大演说(同声传译)
 
 *2026-09-22 13:40｜樊冬宁*
-
-特别报道：美国总统特朗普第81届联大演说(同声传译)
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F35f417d1-c9ba-4f39-d448-08df13de69b6_w250_r1.jpg&q=75"></div>
 
 美中峰会前夕，特朗普总统第六度在联合国大会发表演说，美国之音全程直播加同声传译，并有记者从联合国总部发来现场观察与幕后花絮，聚焦特朗普总统如何阐述美国外交政策与“美国优先”理念、中国在联合国的角色以及台湾推动入联的进展。
 
-This part is for sticky navigation display
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe934398e-e2e9-4a82-8945-f3f96771b3c5_cx0_cy7_cw0_w33_r1.jpg&q=75"></div><p align="center"><em>16x9 Image</em></p>
-
-习近平缺席联大专赴华盛顿，北京凸显对美关系优先
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd4608ede-00d5-477d-8358-9a2631aa869f_w33_r1.jpg&q=75"></div>
-
-特朗普总统在联合国大会演讲，重点表述伊朗、联合国改革和西半球问题
-
-
----
 ### 无国界记者组织：中国输出信息控制模式，意图塑造“世界好伙伴”形象
 
 *2026-09-21 13:29｜杨安*
@@ -3292,8 +2852,6 @@ This part is for sticky navigation display
 
 標籤：中国、全球议题、深度报道、每日要闻
 
-
----
 ### 智能体优先追求自身目标后，OpenAI暂停其实验模型
 
 *2026-12-21 16:17｜美国之音*
@@ -3330,8 +2888,6 @@ OpenAI表示，在该公司进行进一步调查和测试之前，暂停对EIM1�
 
 標籤：美国、经济·金融·贸易、科技、每日要闻
 
-
----
 ### 美国国会两院顺利通过禁止进口中国汽车的法案
 
 *2026-12-17 22:57｜燕青*
@@ -3380,8 +2936,6 @@ OpenAI表示，在该公司进行进一步调查和测试之前，暂停对EIM1�
 
 標籤：国会报道、经济·金融·贸易、美中经贸、每日要闻
 
-
----
 ### 特习会后，中国称将与美国落实贸易休战延期，美方此前表示相信能达成延期
 
 *2026-12-17 15:04｜郑裕文*
@@ -3418,14 +2972,8 @@ OpenAI表示，在该公司进行进一步调查和测试之前，暂停对EIM1�
 
 格里尔上个月曾表示，美中两国政府9月同意将贸易休战期只延长两个月，主要是出于对履约情况的担忧。他说，如果美方看到履约方面取得进展，华盛顿愿意考虑把休战期延长两个月以上。他没有说明，履约进展需要达到什么程度，美方才愿意接受更长的休战期。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8d4375ac-d8fa-4df2-83ea-8e6f658a7a8c_cx0_cy10_cw0_w66_r5.jpg&q=75"></div><p align="center"><em>16x9 Image</em></p>
-
-VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持人
-
 標籤：美国、经济·金融·贸易、中国、美中经贸、美中峰会、每日要闻、2026 G20 Miami Summit
 
-
----
 ### 特朗普向路透社透露特习会细节：愿与中国合作超级智能安全护栏，台湾没有太多提及
 
 *2026-12-17 12:46｜郑裕文*
@@ -3498,14 +3046,8 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 朝鲜在过去一个星期内连续三次发射导弹。美军太平洋司令部星期三表示，朝鲜的导弹发射不会对美国人员或领土，以及美国的盟友构成“迫在眉睫的威胁”，美国将继续致力于保卫美国本土及其区域盟友。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8d4375ac-d8fa-4df2-83ea-8e6f658a7a8c_cx0_cy10_cw0_w66_r5.jpg&q=75"></div><p align="center"><em>16x9 Image</em></p>
-
-VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持人
-
 標籤：美国、经济·金融·贸易、中国、军事、美中峰会、每日要闻、Donald Trump、Xi Jinping、2026 G20 Miami Summit、US-China
 
-
----
 ### 英伟达芯片流入中国成焦点，美国商务部长参院听证将面临五大追问
 
 *2026-12-16 21:49｜美国之音*
@@ -3594,8 +3136,6 @@ Megaspeed是英伟达相关丑闻的核心。自2024年起，该公司便因涉�
 
 標籤：美国、经济·金融·贸易、法律、科技、每日要闻
 
-
----
 ### 美国贸易代表：相信美中贸易休战能延期，但倾向短暂延期
 
 *2026-12-15 19:34｜郑裕文*
@@ -3632,14 +3172,8 @@ Megaspeed是英伟达相关丑闻的核心。自2024年起，该公司便因涉�
 
 特朗普总统与中国国家主席习近平将在美东时间星期二晚间在迈阿密共进晚餐，外界关注的焦点是双方能否就1月10日到期的贸易休战达成延期安排。白宫官员表示，预计不会有重大宣布。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8d4375ac-d8fa-4df2-83ea-8e6f658a7a8c_cx0_cy10_cw0_w66_r5.jpg&q=75"></div><p align="center"><em>16x9 Image</em></p>
-
-VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持人
-
 標籤：美国、经济·金融·贸易、中国、G20峰会、美中峰会、每日要闻、2026 G20 Miami Summit
 
-
----
 ### G20峰会结束首日议程：聚焦贸易、战争与和平、超级智能
 
 *2026-12-15 14:20｜郑裕文*
@@ -3696,14 +3230,8 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 他将在多拉尔酒店与习近平共进晚餐，展开会谈。这将是美中领导人今年内的第四次会晤。路透社报道，一位美国官员表示，特习四会可能就超级智能、经济和地缘政治等议题进行讨论，并评估当前的贸易协议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8d4375ac-d8fa-4df2-83ea-8e6f658a7a8c_cx0_cy10_cw0_w66_r5.jpg&q=75"></div><p align="center"><em>16x9 Image</em></p>
-
-VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持人
-
 標籤：美国、经济·金融·贸易、军事、G20峰会、每日要闻、2026 G20 Miami Summit、US China Summit
 
-
----
 ### 共和党众议员致函美商务部长，要求调查中国金融科技公司百富环球
 
 *2026-12-14 22:21｜美国之音*
@@ -3726,8 +3254,6 @@ PAX Technology的母公司是百富环球科技有限公司(PAX Global Technolog
 
 標籤：国会报道、经济·金融·贸易、科技、美中关系、美中经贸、每日要闻
 
-
----
 ### 中国入世25年刚过，美国携手多国呼吁世界贸易组织提高透明度
 
 *2026-12-14 21:47｜郑裕文*
@@ -3762,14 +3288,8 @@ PAX Technology的母公司是百富环球科技有限公司(PAX Global Technolog
 
 美国贸易代表办公室星期一表示，这份递交给世贸组织的报告是由阿根廷、澳大利亚、加拿大、哥斯达黎加、欧盟、日本、马来西亚、墨西哥、新西兰、新加坡、英国和美国联合发布。这些成员国还表示，他们计划通过委员会工作和持续的改革讨论，在世贸组织层面切实提高透明度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8d4375ac-d8fa-4df2-83ea-8e6f658a7a8c_cx0_cy10_cw0_w66_r5.jpg&q=75"></div><p align="center"><em>16x9 Image</em></p>
-
-VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持人
-
 標籤：美国、经济·金融·贸易、中国、每日要闻
 
-
----
 ### 特朗普总统表示盼望与北京达成由中国炼油厂加工美国原油的协议
 
 *2026-12-14 18:20｜美国之音*
@@ -3790,8 +3310,6 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 標籤：经济·金融·贸易、美中关系、G20峰会、美中经贸、美中峰会、每日要闻、2026 G20 Miami Summit
 
-
----
 ### 中国芯片走私改道欧洲，欧盟告诉美国之音正与美国加强联系
 
 *2026-12-14 17:43｜李伯安*
@@ -3856,8 +3374,6 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 標籤：美国、经济·金融·贸易、欧洲、中国、科技、每日要闻
 
-
----
 ### “释放繁荣，取得实效”：G20峰会开幕，主打经济议题
 
 *2026-12-14 14:11｜郑裕文*
@@ -3924,14 +3440,8 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 路透社报道，据一位美国官员表示，特习四会可能就超级智能、经济和地缘政治等议题进行讨论，并评估当前的贸易协议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8d4375ac-d8fa-4df2-83ea-8e6f658a7a8c_cx0_cy10_cw0_w66_r5.jpg&q=75"></div><p align="center"><em>16x9 Image</em></p>
-
-VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持人
-
 標籤：美国、经济·金融·贸易、中国、科技、G20峰会、每日要闻、美中关系、贸易、二十国集团峰会、2026 G20 Miami Summit
 
-
----
 ### 万斯副总统在G20峰会前表示：“全球化时代已经终结”
 
 *2026-12-13 16:31｜美国之音*
@@ -3978,8 +3488,6 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 標籤：美国、经济·金融·贸易、G20峰会、2026 G20 Miami Summit
 
-
----
 ### 迈阿密特习会前瞻：AI与芯片角力僵局难突破
 
 *2026-12-13 12:46｜郑裕文*
@@ -4052,14 +3560,8 @@ Anthropic首席执行官达里奥·阿莫迪(Dario Amodei)最近表示，只有�
 
 “我们预计中国会在某个时候对最近的措施和即将出台的提案进行报复。通常情况下，他们会先观望一下实施情况再做出反应，但我们预计他们终将采取行动。在我看来，这场美中AI竞争将给当前的‘战术性休战’带来巨大压力。”他对美国之音表示。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8d4375ac-d8fa-4df2-83ea-8e6f658a7a8c_cx0_cy10_cw0_w66_r5.jpg&q=75"></div><p align="center"><em>16x9 Image</em></p>
-
-VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持人
-
 標籤：美国、经济·金融·贸易、中国、科技、美中关系、编辑推荐、G20峰会、美中峰会、每日要闻、20国集团
 
-
----
 ### 特朗普称美中将延长贸易休战，北京尚未确认；迈阿密特习会能否化解经贸分歧？
 
 *2026-12-11 21:39｜林枫*
@@ -4130,8 +3632,6 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 標籤：经济·金融·贸易、美中关系、编辑推荐、G20峰会、美中经贸、美中峰会、每日要闻、美中贸易休战、2026 G20 Miami Summit
 
-
----
 ### G20峰会前瞻：谁是座上宾？谁被拒门外？
 
 *2026-12-11 19:28｜斯洋*
@@ -4220,8 +3720,6 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 標籤：美国、经济·金融·贸易、G20峰会、每日要闻、2026 G20 Miami Summit
 
-
----
 ### 入世25年中国变身世贸规则制定者 过剩产能、低价倾销冲击全球
 
 *2026-12-11 14:45｜杨安*
@@ -4288,8 +3786,6 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 標籤：经济·金融·贸易、中国、每日要闻
 
-
----
 ### 中央司令部：美国的海上封锁切断了伊朗350亿美元的石油收入
 
 *2026-12-10 18:52｜美国之音*
@@ -4300,8 +3796,6 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 標籤：美国、经济·金融·贸易、中东、军事、每日要闻
 
-
----
 ### 卢比奥告诉VOA：美国与伊朗人民“没有争端”，批评德黑兰的政策
 
 *2026-12-09 23:03｜美国之音*
@@ -4318,8 +3812,6 @@ VOA中文部编辑、记者，曾为VOA卫视《时事大家谈》节目主持�
 
 標籤：美国、经济·金融·贸易、中东、军事、G20峰会、美中峰会
 
-
----
 ### 美联储再次上调关键利率25个基点，并表示还可能加息
 
 *2026-12-09 22:39｜美国之音*

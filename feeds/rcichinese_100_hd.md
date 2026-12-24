@@ -88,8 +88,6 @@
 
 歷史性原住民峰會、《印第安人法》修訂討論、抵制大型經濟項目的浪潮，以及省級政治轉向——第一民族（First Nations）在各個戰線上捍衛自身權利，并爭取更大自治權。
 
-
----
 ### 芯片管制法案令特朗普陷入兩難
 
 *2026-12-23 21:45*
@@ -164,10 +162,6 @@
 
 她說： 如果總統不簽署這項立法，我懷疑我們可能會看到一個更嚴厲、規定更具體的法案版本。
 
-Jason Markusoff de CBC News, adaptation en chinois par Donna Chan.
-
-
----
 ### 俄羅斯無人機擊中加拿大駐基輔外交人員住所
 
 *2026-12-23 17:12*
@@ -228,10 +222,6 @@ Jason Markusoff de CBC News, adaptation en chinois par Donna Chan.
 
 烏克蘭和俄羅斯雙方均否認在軍事行動中以平民為目標。
 
-Benjamin Lopez Steven de CBC News, avec les informations de Reuters. adaptation en chinois par Donna Chan.
-
-
----
 ### Clint Eastwood逝世 ：享年96歲，作品逾百
 
 *2026-12-23 16:26*
@@ -296,10 +286,6 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 即使來到暮年，Clint Eastwood依然保持著 一年一部電影 的節奏。2021年，他在接受《洛杉磯時報》（Los Angeles Times）訪問時說： 為什么我90多歲了還在工作？我已經到了會問自己‘夠了嗎’的階段，但還沒有到達覺得‘夠了’的地步。
 
-Agence France-Presse, adaptation en chinois par Donna Chan.
-
-
----
 ### 統計局：每五個加拿大人就有一個曾遭歧視
 
 *2026-12-22 21:43*
@@ -332,12 +318,8 @@ Agence France-Presse, adaptation en chinois par Donna Chan.
 
 根據2021年人口普查，基督教是加拿大最普遍的宗教信仰，占總人口的53.3%，但基督教徒報告因宗教受歧視的比例較低（2.3%）。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/anonymous-attack-computer-center-concept-confidential-cyber-digi.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
-
 歷史性原住民峰會、《印第安人法》修訂討論、抵制大型經濟項目的浪潮，以及省級政治轉向——第一民族（First Nations）在各個戰線上捍衛自身權利，并爭取更大自治權。
 
-
----
 ### 2026年與加拿大原住民息息相關的五大事件
 
 *2026-12-22 19:53*
@@ -442,10 +424,7 @@ Agence France-Presse, adaptation en chinois par Donna Chan.
 
 魁人黨的主權獨立項目、林業制度改革、祖傳領土保護、預先咨詢以及權利承認，都將成為考驗新政府與第一民族關系的試金石。
 
-Ahmed Kouaou et Espaces autochtones de Radio-Canada, avec les informations de la Presse canadienne. Adaptation en chinois par Donna Chan.
 
-
----
 ### 節日期間，新冠與流感病例上升
 
 *2026-12-22 17:13*
@@ -500,10 +479,6 @@ Ahmed Kouaou et Espaces autochtones de Radio-Canada, avec les informations de la
 
 現時年滿六個月的艾省居民均可接種新冠疫苗。部分省民如老年人、有基礎疾病者、孕婦和醫護人員，可以免費接種該疫苗。
 
-La Presse canadienne, adaptation en chinois par Donna Chan. Nicholas Frew de CBC News, adaptation en chinois par Donna Chan.
-
-
----
 ### 歡迎來到加拿大！
 
 *2025-08-17 00:33*
@@ -644,10 +619,6 @@ Same：我自己是過來人，想對新移民朋友說，在加拿大累積信�
 
 加拿大議員是如何被選舉出來的？誰可以成為候選人？誰有權投票？各政黨的經費從哪里來？瀏覽一下這些問題的答案，將有助于您理解加拿大的政治生活。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/anonymous-attack-computer-center-concept-confidential-cyber-digi.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
-
-
----
 ### 美國以色列與伊朗戰爭
 
 *2026-03-03 23:25*
@@ -958,10 +929,6 @@ Le président Donald Trump s'adresse aux journalistes avant de monter à bord d'
 
 伊朗經濟困境引發的示威活動周四蔓延至邊遠省份，當局稱，至少有六人喪生，這是此次示威活動首次出現死亡事件。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/anonymous-attack-computer-center-concept-confidential-cyber-digi.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
-
-
----
 ### 加拿大大選與中國滲透
 
 *2025-09-27 13:00*
@@ -2328,10 +2295,6 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 米歇爾.朱諾-卡蘇亞曾經在九零年代擔任加拿大安全情報機構（CSIS）的亞太區主任，研究中國在加拿大的影響力超過三十年。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/anonymous-attack-computer-center-concept-confidential-cyber-digi.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
-
-
----
 ### 俄羅斯入侵烏克蘭
 
 *2024-10-29 18:04*
@@ -2750,10 +2713,6 @@ CBC確認威廉.邁克爾在領英上的圖片。他被指控協助中國政府�
 
 這筆資金將被用于建立新的移民途徑，加快申請處理，并在新移民抵達加拿大后提供支持。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/anonymous-attack-computer-center-concept-confidential-cyber-digi.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
-
-
----
 ### 以哈戰事
 
 *2025-08-07 20:15*
@@ -3138,10 +3097,6 @@ Le navire Concience (Photo d'archives)
 
 黎巴嫩發生傳呼機同時爆炸，造成12人死，近3000人傷的事件。傳呼機品牌、臺灣金阿波羅公司的負責人指，該型號是由總部位于匈牙利布達佩斯的BAC Consulting公司制造。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/anonymous-attack-computer-center-concept-confidential-cyber-digi.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
-
-
----
 ### 【報道】四位麥吉爾大學生的獲獎發明：讓失聲病人重新發聲
 
 *2026-12-18 03:18*
@@ -3256,10 +3211,6 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 無聲之聲團隊賽場外留影。左一，郭大年（Frank Guo)，王樂瑄（Austin Wang）（中）、Evan Liu（右二）、以及Thai Tran（右一）。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/anonymous-attack-computer-center-concept-confidential-cyber-digi.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
-
-
----
 ### 【評論】夏明：聲援梁杰財，爭取普世價值，避免“族裔中心”思維
 
 *2026-12-16 00:04*
@@ -3358,10 +3309,6 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 他認為，這次事件中很多華人參與進來是一間好事，說明梁杰財的命運引起了大家的共鳴，希望能夠繼續和其他族裔聯手，共同面對和解決社區的困難。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/anonymous-attack-computer-center-concept-confidential-cyber-digi.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
-
-
----
 ### 【報道】蒙特利爾華裔聲援梁杰財大游行：人人都有安全回家的權利
 
 *2026-12-13 04:37*
@@ -3446,10 +3393,6 @@ Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并
 
 Camille Lee最后表示，她更希望大家在游行結束之后，能夠重新投入自己的學習、工作和生活。作為少數族裔，我們既有為社會作出貢獻的責任，也有獲得平等、尊嚴與安全的權利。這些權利并不取決于我們的學歷、職業或社會地位。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/anonymous-attack-computer-center-concept-confidential-cyber-digi.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
-
-
----
 ### 【報道】聲援梁杰財：加拿大多個城市本周六舉行悼念集會
 
 *2026-12-10 20:17*
@@ -3536,10 +3479,6 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 照片：Radio-Canada / WeChat
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/anonymous-attack-computer-center-concept-confidential-cyber-digi.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
-
-
----
 ### 【報道】經濟下行，加拿大藝術家如何面對沖擊？
 
 *2026-12-08 22:08*
@@ -3614,10 +3553,6 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 他希望，未來五年，自己的畫廊可以保持 小而精 的狀態，不盲目擴張，繼續踏實做有意義的展覽。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/anonymous-attack-computer-center-concept-confidential-cyber-digi.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
-
-
----
 ### 情報局長稱中國威脅持續，卡尼：兩國建伙伴關系，有助對中國擁有“談判籌碼”
 
 *2026-12-17 17:00*
@@ -3658,10 +3593,7 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 卡尼列舉了在關鍵礦產方面過度依賴中國，以及在太空探索技術公司（SpaceX）的星鏈（Starlink）和星盾（Starshield）衛星互聯網網絡接入方面過度依賴美國，作為戰略自主面臨威脅的例子。
 
-Reuters et la Presse canadienne. Adaptation en chinois par Donna Chan.
 
-
----
 ### 四大機場工人抗議加拿大機場私有化
 
 *2026-12-21 20:41*
@@ -3698,10 +3630,6 @@ Reuters et la Presse canadienne. Adaptation en chinois par Donna Chan.
 
 根據一個研究澳大利亞機場私有化影響的委員會的報告，雖然旅客面臨成本上升，但大多數主要機場在旅客滿意度調查中，仍保持 良好 評級。
 
-The Canadian Press, adaptation en chinois par Donna Chan.
-
-
----
 ### 加拿大多個城市面臨氟化物短缺
 
 *2026-12-09 19:00*
@@ -3764,10 +3692,6 @@ The Canadian Press, adaptation en chinois par Donna Chan.
 
 麥克拉倫呼吁民眾積極發聲。以免市議員們遺忘。
 
-Philip Drost de CBC News, adaptation en chinois par Donna Chan.
-
-
----
 ### 卡尼蟬聯加拿大年度新聞人物
 
 *2026-12-21 22:33*
@@ -3858,10 +3782,6 @@ FM 103.3電臺的特特羅（Éric Tétreault）說道： 作為一名國家元�
 
 其他被提及的人物，包括由魁北克媒體成員提及的新任魁省省長圣皮埃爾-普拉蒙東（Paul St-Pierre Plamondon）。英語媒體提及的人物，包括太空員漢森（Jeremy Hansen），曼尼托巴省省長基紐（Wab Kinew）和艾伯塔省省長戴思敏（Danielle Smith）等。
 
-La Presse canadienne, adaptation en chinois par Donna Chan.
-
-
----
 ### 梁杰財今天舉殯
 
 *2026-12-18 17:03*
@@ -3938,10 +3858,6 @@ La Presse canadienne, adaptation en chinois par Donna Chan.
 
 我們失去了一位無所畏懼的人。他不遠萬里來到地球的另一端，來到這里追尋機會——這是我們每個人每天都在爭取的機會，去實現一個我們中有許多人有幸活在其中的夢想。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/anonymous-attack-computer-center-concept-confidential-cyber-digi.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
-
-
----
 ### 梁杰財命案：17歲疑犯將在成人法庭受審
 
 *2026-12-14 18:01*
@@ -3986,10 +3902,6 @@ La Presse canadienne, adaptation en chinois par Donna Chan.
 
 梁杰財在中國的家人，包括其11歲兒子獲批美國緊急簽證，并出席了在他遇襲地鐵站舉行的守夜活動。期間他須由親人攙扶。據悉親友是在他到達美國後，才告訴他父親的惡耗。
 
-The Associated Press, adaptation en chinois par Donna Chan.
-
-
----
 ### 魁北克省不再開放PEQ項目申請
 
 *2026-12-10 22:00*
@@ -4032,10 +3944,6 @@ PEQ項目曾于2025年11月被叫停，取而代之的是 技術工人甄選項�
 
 讓蒂爾科爾補充說，移民計劃的完整細節將于2027年2月2日正式提交，表示 特別是在臨時移民方面，還需要多一點時間 。
 
-CBC News, adaptation en chinois par Donna Chan.
-
-
----
 ### 華裔廚師紐約地鐵被襲命案，13歲男童控罪或上升至謀殺
 
 *2026-12-07 21:54*
@@ -4124,10 +4032,6 @@ CBC News, adaptation en chinois par Donna Chan.
 
 她寫道： 他的生命并不廉價，我們的生命也不廉價。
 
-Natalie Stechyson de CBC News, adaptation en chinois par Donna Chan.
-
-
----
 ### 多倫多唐人街社區土地信托：永續社區傳統的種子發芽
 
 *2026-12-07 22:53*
@@ -4240,10 +4144,6 @@ Natalie Stechyson de CBC News, adaptation en chinois par Donna Chan.
 
 我希望等我八九十歲的時候，還能來到這里和奇一閑話家常。我真切地希望自己能一直在這片街區走動、流連，并且永遠能在這里找到一個讓我有歸屬感的家。
 
-Jessica Chen de Radio-Canada, adaptation en chinois par Donna Chan.
-
-
----
 ### 美國中期選舉中，原住民女性創造歷史
 
 *2026-11-05 20:45*
@@ -4330,10 +4230,6 @@ Jessica Chen de Radio-Canada, adaptation en chinois par Donna Chan.
 
 相比之下，此前在 25 個州共有 268 名原住民候選人參選。
 
-Sis'moqon · CBC News， adaptation en chinois par Yan Liang
-
-
----
 ### 卡尼指《印第安人法》是種族主義，對廢除持開放態度
 
 *2026-10-26 21:49*
@@ -4396,10 +4292,7 @@ Sis'moqon · CBC News， adaptation en chinois par Yan Liang
 
 對于選擇不出席的魁省新任省長圣皮埃爾· 普拉蒙東（Paul St-Pierre Plamondon），卡尼間接指： 依我的經驗，如果想要執政，就必須出席。必須到場，必須參與，必須傾聽。
 
-Radio-Canada et CBC News, avec les informations de Canadian Press. Adaptation en chinois par Donna Chan.
 
-
----
 ### 曼省省長反對寄宿學校否認主義刑事化，原住民組織指極度失望
 
 *2026-10-13 17:31*
@@ -4452,10 +4345,7 @@ Radio-Canada et CBC News, avec les informations de Canadian Press. Adaptation en
 
 國家真相與和解中心已確認有超過4100名在就讀這些學校期間死亡的兒童姓名或信息，其中大多數是因為營養不良或疾病。
 
-Radio-Canada, avec des informations de Karen Pauls de CBC News. Adaptation en chinois par Donna Chan.
 
-
----
 ### 加拿大真相與和解日：總督阿爾布稱“直面令人不安的過去至關重要”
 
 *2026-09-30 16:15*
@@ -4510,10 +4400,6 @@ Radio-Canada, avec des informations de Karen Pauls de CBC News. Adaptation en ch
 
 卡尼也在聲明中表示，他的政府欠幸存者的 不僅是緬懷 。
 
-CBC News, Peter Zimonjic， adaptation en chinois par Yan Liang.
-
-
----
 ### 2死2傷：BC原住民保留地發生汽車沖撞行人，真相與和解紀念活動取消
 
 *2026-09-30 20:13*
@@ -4576,10 +4462,6 @@ Des ambulances ont été dépêchées sur le lieu de l'accident à Tsawwassen Mi
 
 一份聲明指出，警員已抵達現場，正在調查。警方將其定性為 醫療相關事件 的事故，同時呼吁公眾避開該區域。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/anonymous-attack-computer-center-concept-confidential-cyber-digi.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
-
-
----
 ### 黎智英留院治療
 
 *2026-12-22 16:12*
@@ -4620,10 +4502,6 @@ Des ambulances ont été dépêchées sur le lieu de l'accident à Tsawwassen Mi
 
 香港特區政府早前向法院 申請充公其超過1.2億港元（約合1822萬加元） 的資產 ，法院目前尚未作出裁決。
 
-Agence France-presse, adaptation en chinois par Donna Chan.
-
-
----
 ### 加強密碼，怎樣做？
 
 *2026-12-17 22:49*
@@ -4684,10 +4562,6 @@ AI公司和政府官員一直在警告，目前技術快要破解現代加密系
 
 這取決于每個人對個人信息有多謹慎 、是否喜歡這樣做以及其個人面對的特定威脅。
 
-Kevin Maimann de CBC News, adaptation en chinois par Donna Chan.
-
-
----
 ### 百年首次：加拿大宣布一種本土鳥類滅絕
 
 *2026-12-14 17:02*
@@ -4730,10 +4604,6 @@ Kevin Maimann de CBC News, adaptation en chinois par Donna Chan.
 
 此外，報告建議將四個物種列為受威脅物種，包括棕煌蜂鳥（rufous hummingbird）、北部鮑魚（northern abalone）和大西洋鯖魚（Atlantic mackerel）；并建議將三個物種列為特別關注物種，其中包括兩個弓頭鯨種群（bowhead whale）。
 
-Emily Chung de CBC News, adaptation en chinois par Donna Chan.
-
-
----
 ### 加拿大殿堂級藝術家科恩逝世十周年：兒子與孫子等攜手致敬
 
 *2026-11-03 23:59*
@@ -4826,10 +4696,6 @@ You Want It Darker：父子間的最后一次合作
 
 最后，他表示，我們將竭盡所能，全方位地呈現出這個人。
 
-La Presse canadienne，adaptation en chinois par Yan Liang
-
-
----
 ### 美國限制先進芯片出口中國，中國誓言堅決回應
 
 *2026-12-21 17:36*
@@ -4882,10 +4748,6 @@ La Presse canadienne，adaptation en chinois par Yan Liang
 
 根據這些文件，該公司2025年的營收達到8.4912億元，而2024年為1.0645億元，2023年則為零。
 
-Agence France-Presse, adaptation en chinois par Donna Chan.
-
-
----
 ### 網絡攻擊金融機構風險致人心惶惶，財長派定心丸
 
 *2026-12-21 16:50*
@@ -4926,10 +4788,7 @@ Agence France-Presse, adaptation en chinois par Donna Chan.
 
 國防部長麥堅迪（David McGuinty）表示： 我們在銀行業已經做好了準備。我們在許多大型關鍵基礎設施（如水電）方面也做好了準備，但我們仍在不斷改進。
 
-Benjamin Lopez Steven de CBC News, avec les informations d’Alec Castonguay et de La Presse canadienne. Adaptation en chinois par Donna Chan.
 
-
----
 ### 《沙丘3》涉達賴喇嘛言論，中國官方首映禮取消
 
 *2026-12-19 15:00*
@@ -5006,10 +4865,6 @@ Benjamin Lopez Steven de CBC News, avec les informations d’Alec Castonguay et 
 
 盡管這位法國前鋒隨后道歉，仍有多家中國品牌與他解除了代言合同。
 
-Agence France-Presse et The Associated Press, adaptation en chinois par Donna Chan.
-
-
----
 ### 紐約街頭槍殺醫療保險高層，被告被判監35年
 
 *2026-12-18 23:11*
@@ -5046,10 +4901,7 @@ Agence France-Presse et The Associated Press, adaptation en chinois par Donna Ch
 
 曼吉奧內的司法訴訟尚未結束。明年二月，他還必須在紐約州法院出庭面臨分開起訴的謀殺罪指控。他仍然可能面臨終身監禁的命運。
 
-Radio-Canada, avec les informations de l'Agence France-Presse, de Reuters, du New York Times et de CNN. Adaptation en chinois par Donna Chan.
 
-
----
 ### 英偉達芯片流入中國，美國商務部長被斥失職，參議員：是無能，還是腐敗？
 
 *2026-12-17 21:21*
@@ -5128,10 +4980,7 @@ Radio-Canada, avec les informations de l'Agence France-Presse, de Reuters, du Ne
 
 她說： 理性的人可能會問，這怎么可能發生？是無能，還是腐敗？
 
-Sarah Petz, Jeff Lagerquist et Mark Gollom de CBC News. Adaptation en chinois par Donna Chan.
 
-
----
 ### 【報道】加拿大生活成本上漲，華人亦無法獨善其身
 
 *2026-12-05 01:46*
@@ -5244,18 +5093,6 @@ Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人，過去三�
 
 恩典食物銀行顧問、北約恩典福音堂英文堂主任牧師譚紹南就以撿海星的故事，為各種社區支援的努力作出最佳比喻。
 
-溫哥華 ： 中僑互助會 S.U.C.C.E.S.S. （新窗口）
-
-多倫多： 家和專業輔導中心 Community Family Services of Ontario （新窗口）
-
-渥太華： 渥太華華人社區服務中心 Ottawa Chinese Community Service Centre （新窗口）
-
-卡加利： 卡城華人社區服務中心 Diversecities （新窗口）
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/anonymous-attack-computer-center-concept-confidential-cyber-digi.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
-
-
----
 ### 【評論】傳染病學家王培忠：對錯誤及虛假信息要始終保持警惕
 
 *2026-12-04 00:25*
@@ -5344,10 +5181,6 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 
 不過，我們沒有政府固定的資助，需要不斷就具體項目進行申請，希望為社區健康做更多的事情。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/anonymous-attack-computer-center-concept-confidential-cyber-digi.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
-
-
----
 ### 【評論】最高法就世俗法案裁決 律師：但書條款解讀引發侵蝕少數族裔權利擔憂
 
 *2026-12-01 22:47*
@@ -5458,10 +5291,6 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 
 他說，只要我們能繼續抗爭，我們絕對會堅持下去。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/anonymous-attack-computer-center-concept-confidential-cyber-digi.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
-
-
----
 ### 【報道】魁北克PEQ移民項目第二輪申請遙遙無期：倡議組織下周抗議
 
 *2026-11-28 18:00*
@@ -5540,10 +5369,6 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 照片：Radio Canada International / Samir Bendjafer
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/anonymous-attack-computer-center-concept-confidential-cyber-digi.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
-
-
----
 ### 【評論】臺北市長選舉吸睛堪比總統大選，專家：鹿死誰手難以預料
 
 *2026-11-27 03:07*
@@ -5632,10 +5457,6 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 照片：Reuters / Ann Wang
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/anonymous-attack-computer-center-concept-confidential-cyber-digi.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
-
-
----
 ### 【評論】特朗普親自施壓，黃仁勛復職，對中國AI發展是利好消息？
 
 *2026-11-24 22:33*
@@ -5722,10 +5543,6 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 他最后表示，我希望人們能看清這件事情的本質，我們移居美國，做為新移民，該如何理解這個國家，該如何以美國利益為核心，而不要讓一些舊有的觀點來傷害破壞這個國家的法律體系。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/anonymous-attack-computer-center-concept-confidential-cyber-digi.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
-
-
----
 ### 【報道】CARI圣勞倫移民中心：為新移民提供安居的第一站
 
 *2026-11-21 00:32*
@@ -5836,10 +5653,6 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 2026年夏季的移民沙龍（SIIQ）活動上，新移民可以在這里找到與法語學習、工作機會、移民程序、社會服務、以及魁省其他地區等不同的信息。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/anonymous-attack-computer-center-concept-confidential-cyber-digi.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
-
-
----
 ### 【評論】加拿大正試圖在美中之間尋找平衡，成效如何？
 
 *2026-11-18 01:35*
@@ -5932,10 +5745,6 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 照片：Radio-Canada / Statistics Canada/CBC
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/anonymous-attack-computer-center-concept-confidential-cyber-digi.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
-
-
----
 ### 【回顧】總理哈珀以粵語開首就人頭稅道歉，肯尼：那絕對是我的主意
 
 *2026-11-15 01:36*
@@ -6170,10 +5979,6 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 加廣感謝杰森.肯尼接收采訪，作為與平反華裔人頭稅的整個過程最為密切的政府官員代表，與我們共同回顧那段對華裔來說非常重要的歷史。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/anonymous-attack-computer-center-concept-confidential-cyber-digi.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
-
-
----
 ### 【專訪】葉銘恒進入加拿大歐洲歌唱大賽選拔終選名單：我有信心
 
 *2026-10-28 20:30*
@@ -6254,10 +6059,6 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 來自溫哥華的華裔-烏克蘭/波蘭混血歌手葉銘恒（Tayler Shaw）。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/anonymous-attack-computer-center-concept-confidential-cyber-digi.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
-
-
----
 ### 【專訪】石油業高管老牛：艾伯塔公投看“傳統能源業輝煌不再”
 
 *2026-10-27 20:29*
@@ -6332,16 +6133,6 @@ Steven Neu （網名：老牛）是艾省卡爾加里某石油公司付總裁，
 
 他還認為，75%的艾省人投了留在加拿大，很大一部分人有很直覺的愛國主義，對加拿大人身份的認同和自豪，理性的成分真可能比那25%的人少。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/1x1/book.png?w=1200&ssl=1&quality=75"></div>
-
-2008年，老牛出版作品《印第安悲歌》（本人提供） 照片：Radio-Canada
-
-2008年，老牛出版作品《印第安悲歌》（本人提供）
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/anonymous-attack-computer-center-concept-confidential-cyber-digi.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
-
-
----
 ### 【評論】75%艾伯塔人選擇留在加拿大，如何解讀公投結果與未來影響？
 
 *2026-10-22 21:17*
@@ -6461,5 +6252,3 @@ CBC的報道稱，總理卡尼表示，他對憲法改革持開放態度。
 張力文與團隊從今年夏天開始呼吁華人插上加拿大國旗，反對獨立公投，支持留在加拿大。
 
 照片：Radio-Canada / 本人提供
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/anonymous-attack-computer-center-concept-confidential-cyber-digi.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>

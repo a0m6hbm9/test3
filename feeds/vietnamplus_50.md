@@ -4,7 +4,7 @@
 
 越通社河内——越南2026年前11个月出口额接近5650亿美元，全年出口额达到6000亿美元的目标有望实现。随着出口订单增加、年底进口需求回暖，加之企业积极扩大产能、提高产品质量以满足国际标准，越南出口有望在最后阶段进一步提速。 据越南工贸部统计，2026年11月越南货物出口额超过650亿美元，同比增长66.1%。前11个月累计出口额达5647亿美元，同比增长31%。据此，在今年最后一个月，越南距离6000亿美元的目标仅差约353亿美元。 增长的主要动力仍来自加工制造业产品，前11个月出口额达5130亿美元。其中，计算机、电子产品及零部件继续成为亮点，出口额突破1620亿美元。 在关于2026—2030年阶段贸易顺差及国际贸易风险管理计划的第403号决议中，越南政府明确了在扩大出口的同时增加生产用机械设备、技术和原材料进口，实现供应来源多元化，并提高本地化率和国内附加值的导向。 农林水产品方面，前11个月出口额达701亿美元，同比增长9.5%。值得注意的是，前11个月蔬果出口额达近92亿美元，同比增长18.4%。预计全年有望达到或超过100亿美元，其中，榴莲继续发挥主力作用。据越南咖啡与可可协会预计，2026年越南咖啡出口量约180万吨，创汇超80亿美元。今年最后一个月水产品出口额有望保持在10亿美元左右，推动全年出口额达到约125亿美元，较2025年增长近11%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoLEkzPrlN42noGehH_8OVKHQn4t5ylpvYnhJcgAXPvsfDvQT_QVHB8Ku497eNp_JDcYyL6mGmc-G_pSx9ljLQjOIGtiPAhvuEPZj3tIwAOvensSLdVn3wUJXjpTyon-0uiqTr3_-Dcvi_yoWzaY4QbKEXzz7gMiYt-KvJdiSFXU%2Fvnanet_potal-tay-ninh-tao-gia-tri-gia-tang-cao-tu-6-nhom-nganh-cong-nghiep-chu-yeu-9073558.jpg.avif&q=75"></div><p align="center"><em>vnanet_potal-tay-ninh-tao-gia-tri-gia-tang-cao-tu-6-nhom-nganh-cong-nghiep-chu-yeu-9073558.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoLEkzPrlN42noGehH_8OVKHQn4t5ylpvYnhJcgAXPvsfDvQT_QVHB8Ku497eNp_JDcYyL6mGmc-G_pSx9ljLQjOIGtiPAhvuEPZj3tIwAOvensSLdVn3wUJXjpTyon-0uiqTr3_-Dcvi_yoWzaY4QbKEXzz7gMiYt-KvJdiSFXU%2Fvnanet_potal-tay-ninh-tao-gia-tri-gia-tang-cao-tu-6-nhom-nganh-cong-nghiep-chu-yeu-9073558.jpg.avif&q=75"></div>
 
 纺织服装业预计2026年出口额将达480亿美元。图自越通社
 
@@ -12,15 +12,13 @@
 
 標籤：出口额、企业、农林水产品、进口市场、CPTPP、NQ 59、HNNG 33_2、NQ10
 
-
----
 ### 越共中央总书记、国家主席苏林：推动数字扫盲从普及知识转向提升人的能力
 
 *2026-12-23 10:55｜更新：2026-12-23 11:17｜Vietnam+ (VietnamPlus)*
 
 越通社河内——越共中央总书记、国家主席苏林强调，要将数字扫盲运动提升为新时代越南人的能力建设任务，推动工作重点从普及知识转向提升人的能力、从学习成果转向实际价值，切实提高国家劳动生产率，帮助民众掌握数字技术和人工智能（AI）的应用能力。苏林总书记、国家主席23日在国会大厦举行的全国数字扫盲模式推广会议上发表指导讲话时指出，数字扫盲不仅要提高民众使用技术的能力，更要通过技术提高民智，培养科学思维、创新能力和自主学习能力，全面提升新时代越南人的综合素质。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FO5BReVH7NCsaZPGDEgQwp45RGIngnnvAxi9H0y3JNghMOMhCkWEvBnMTrwucXoyUzv5A3m_2fs7BRAgCQ-6Ga1UgJdx48NGcXkd9jv6eobUqMKd_o_2CsInoh-i-Fs4bI9p1RkGD9oby4DE9zk3fPA%2Fvnanet-potal-hoi-nghi-toan-quoc-nhan-rong-mo-hinh-binh-dan-hoc-vu-so-9240269.jpg.avif&q=75"></div><p align="center"><em>vnanet-potal-hoi-nghi-toan-quoc-nhan-rong-mo-hinh-binh-dan-hoc-vu-so-9240269.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FO5BReVH7NCsaZPGDEgQwp45RGIngnnvAxi9H0y3JNghMOMhCkWEvBnMTrwucXoyUzv5A3m_2fs7BRAgCQ-6Ga1UgJdx48NGcXkd9jv6eobUqMKd_o_2CsInoh-i-Fs4bI9p1RkGD9oby4DE9zk3fPA%2Fvnanet-potal-hoi-nghi-toan-quoc-nhan-rong-mo-hinh-binh-dan-hoc-vu-so-9240269.jpg.avif&q=75"></div>
 
 国会主席陈青敏在开幕致辞 图自越通社
 
@@ -38,7 +36,7 @@
 
 他建议各级党委和党组织推动数字扫盲运动覆盖各阶层群众。干部、党员特别是各单位主要负责人必须率先学习、以身作则，并对本单位的实施成效负责；人民群众是这项运动最广泛的主体。 苏林要求，在做好政治体系内部学习工作的同时，为生产经营领域、工人、农民、个体经营户和中小企业提供必要支持，特别关注因技术发展面临失业风险、需要转岗就业的群体，协助他们掌握适应新岗位所需的知识和技能。同时，要关心老年人、残疾人、偏远地区群众以及技术应用困难群体，根据实际需求提供指导和帮助，让技术更加易用、更符合群众需要。 在组织实施方面，各部门要密切配合，统筹建设学习课程、教材和数字平台。各项计划应统一基本技能要求，同时丰富学习资料和方式；已经获得认可的学习成果不应重复认证。必要的知识和技能应免费向民众提供，并创造条件推动经常性学习、终身学习，使学习融入工作和生活。 苏林建议，中央第57号决议指导委员会在2027年内全面检查全国数字扫盲运动实施情况，推动各项计划和模式协调开展；完善国家数字学习平台，彻底解决学习成果互联互通和认证问题，建立科学的评估机制，衡量运动对劳动生产率、工作效率和生活质量的实际影响，特别注重提升企业、劳动者和各阶层群众的技术应用能力。 国会党委要继续发挥带头作用，完善和共享学习资料，推广实践经验，配合开展政治体系知识和技能更新计划，开发服务于国会及各级人民议会工作的专业内容，并采取适当方式将运动推广至广大选民。 中央组织部牵头落实新颁布的知识和技能更新计划，将提高干部科技能力与创新领导、管理方式及履职成效相结合。 各级党委、政府、祖国阵线和政治社会组织要制定具体计划，将数字扫盲运动落实到各个社区和不同群体，推动基层取得实际成效；定期检查、总结，及时解决困难，推广有效做法，纠正形式主义和浪费现象。 此前，在听取会议报告和讨论意见后，苏林高度评价第57号决议实施工作及数字扫盲运动取得的成果，同时指出，国会党委已明确相关模式尚未全面推广至各级人民议会和广大选民，学习成果互联互通及认证工作仍存在障碍。目前，工作主要统计完成学习的人数，尚未衡量学习后工作效率和服务群众质量的实际变化。他要求在2027年集中解决这些问题。 此次会议由国会党委、国会常务委员会与中央科学技术、创新和数字化转型发展指导委员会联合举行，在国会大厦延鸿会议厅设主会场，并与34个省市及乡、坊、特区分会场进行视频连线。 越共中央总书记、国家主席苏林出席会议并发表指导讲话。越共中央政治局委员、国会党委书记、国会主席陈青敏主持会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FO5BReVH7NCsaZPGDEgQwp45RGIngnnvAxi9H0y3JNghMOMhCkWEvBnMTrwucXoyUzv5A3m_2fs7BRAgCQ-6Ga1UgJdx48NGcXkd9jv6eobUqMKd_o_2CsInoh-i-Fs4bv9_L81ftqNissBFKzYOkQw%2Fvnanet-potal-hoi-nghi-toan-quoc-nhan-rong-mo-hinh-binh-dan-hoc-vu-so-9240608.jpg.avif&q=75"></div><p align="center"><em>vnanet-potal-hoi-nghi-toan-quoc-nhan-rong-mo-hinh-binh-dan-hoc-vu-so-9240608.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FO5BReVH7NCsaZPGDEgQwp45RGIngnnvAxi9H0y3JNghMOMhCkWEvBnMTrwucXoyUzv5A3m_2fs7BRAgCQ-6Ga1UgJdx48NGcXkd9jv6eobUqMKd_o_2CsInoh-i-Fs4bv9_L81ftqNissBFKzYOkQw%2Fvnanet-potal-hoi-nghi-toan-quoc-nhan-rong-mo-hinh-binh-dan-hoc-vu-so-9240608.jpg.avif&q=75"></div>
 
 苏林与出席主会场的越共中央政治局委员、书记处书记共同举行仪式，启动将国会数字扫盲模式推广至整个政治体系的活动 图自越通社
 
@@ -46,8 +44,6 @@
 
 標籤：苏林、数字扫盲运动、数字扫盲、第57号决议、数字化转型、人工智能、数字技术、国家数字学习平台、劳动生产率、终身学习
 
-
----
 ### 河内市自2027年起扩大低排放区 燃油网约车不得在适用区域内通行
 
 *2026-12-23 09:33｜更新：2026-12-23 10:22｜Vietnam+ (VietnamPlus)*
@@ -62,15 +58,13 @@
 
 標籤：低排放区、燃油、网约车、摩托车、低排放、Chuyển đổi xanh - Kinh tế tuần hoàn、CDX
 
-
----
 ### 越共中央总书记、国家主席苏林主持召开越共中央完善法律制度指导委员会第二次会议
 
 *2026-12-23 19:32｜更新：2026-12-23 19:34｜Vietnam+ (VietnamPlus)*
 
 越通社河内——越共中央完善法律制度指导委员会（指导委员会）12月23日下午在河内召开第二次会议。越共中央总书记、国家主席、指导委员会主任苏林主持会议。 越南政府总理黎明兴、国会主席陈青敏、中央书记处常务书记陈锦秀等领导人与会。 会议听取、讨论并就6项报告和方案提出意见，重点聚焦以下内容：越南法律规范性文件体系全面梳理结果及总体处理方案；《新时代越南法律体系完善战略》方案；为确保按三级政府模式运行的国家机构具备配套法律依据而由国会、国会常务委员会权限内修订、补充、新颁布法律规范性文件的结果；《完善人民法院审判监督和再审程序政策与法律》方案；《加强党对当前行政判决执行工作的领导》方案；以及指导委员会2027年工作计划草案。 越共中央总书记、国家主席苏林在会议总结讲话中充分肯定了指导委员会常设机构及相关单位严肃、负责任的筹备工作；同时强调贯穿始终的要求是将立法与执法紧密结合起来；立法工作必须真正走在前列、开路引领，主动构建疏通和解放一切发展资源的制度框架。 关于法律规范性文件体系全面梳理结果及总体处理方案，指导委员会要求抓紧落实梳理结果，强化主要负责人责任；大力创新思维，坚决摒弃“管不了就禁”的思维。梳理结果必须进行标准化。对相互矛盾、重叠、存在不足及不符合实际情况的规定的处理工作必须在2027年内基本完成。推动从被动接收反映向主动早发现、及时疏通法律堵点转变；加强数字技术应用并严格执行《法律规范性文件颁布法》。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5vlJ0Awh4HCqhXb2DeUX4kon95vlFEx9uZrms4UvDdiduwT6JwMA0_AwgKIa3PlMzVhWH5f8UZJfcNI-4g0PI7PcO2j-SYn1HbxgdcEcDXD_wIvwO0qreEIj-V1jw68jd63Ebn2CsZn3wBM1BkUIlSMaA_zD2XRZNCvmmZWOdE9zkXs5ate2LYe_Czc0I7uMc4yH0-8fv0MlBzW4SCiIcCJB4nYBe2VcmYbb0AVqsVrw%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-to-lam-chu-tri-phien-hop-thu-hai-ban-chi-dao-trung-uong-ve-hoan-thien-the-che-va-thuc-thi-phap-luat-9241737-1.jpg.avif&q=75"></div><p align="center"><em>vnanet_potal-tong-bi-thu-chu-tich-nuoc-to-lam-chu-tri-phien-hop-thu-hai-ban-chi-dao-trung-uong-ve-hoan-thien-the-che-va-thuc-thi-phap-luat-9241737-1.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5vlJ0Awh4HCqhXb2DeUX4kon95vlFEx9uZrms4UvDdiduwT6JwMA0_AwgKIa3PlMzVhWH5f8UZJfcNI-4g0PI7PcO2j-SYn1HbxgdcEcDXD_wIvwO0qreEIj-V1jw68jd63Ebn2CsZn3wBM1BkUIlSMaA_zD2XRZNCvmmZWOdE9zkXs5ate2LYe_Czc0I7uMc4yH0-8fv0MlBzW4SCiIcCJB4nYBe2VcmYbb0AVqsVrw%2Fvnanet_potal-tong-bi-thu-chu-tich-nuoc-to-lam-chu-tri-phien-hop-thu-hai-ban-chi-dao-trung-uong-ve-hoan-thien-the-che-va-thuc-thi-phap-luat-9241737-1.jpg.avif&q=75"></div>
 
 会议现场。图自越通社
 
@@ -78,8 +72,6 @@
 
 標籤：法律完善指委会、苏林总书记、管不了就禁、2027清堵点、三级政府、审判监督、行政判决执行、新纪元
 
-
----
 ### 1946年宪法的永恒价值——越南立宪和完善法律体系的基础
 
 *2026-11-05 18:47｜更新：2026-11-05 19:15｜Vietnam+ (VietnamPlus)*
@@ -90,15 +82,13 @@
 
 標籤：1946年宪法、越南、立宪、法律体系、立法、体制、第66号决议、越南第十六届国会第二次会议、国会、Nghị quyết 66
 
-
----
 ### 苏林总书记主持召开越共中央完善法律制度指导委员会会议
 
 *2026-03-11 21:07｜更新：2026-03-11 21:09｜Vietnam+ (VietnamPlus)*
 
 越通社河内——3月11日下午，越共中央总书记、中央完善法律制度指导委员会主任苏林主持召开了指委会常设机构2026年第一季度会议。 越南政府总理、指导委员会副主任范明政，越南国会主席、指导委员会副主任陈青敏，以及中央政治局委员、中央书记处书记、中央委员、政府及国会领导、指导委员会成员及各中央部委领导代表等出席会议。 会上，与会代表对第十六届国会任期立法方向方案草案，新纪元中完善越南法律体系战略方案大纲草案，关于根据政治局第68号决议将越共关于发展民营经济的主张和方向制度化的重大机制、政策和方案专题报告，关于将越共关于食品安全的主张制度化的重大机制、政策和方案专题报告，以及过去一段时间完善体制和法律的工作结果报告和未来一段时间的重点方向与任务等提出意见。 苏林总书记在发表总结讲话中，高度评价了各相关机关在准备提交会议的各项报告和方案过程中的责任精神、主动性和所付出的努力。苏林总书记要求各机关继续研究并充分吸纳指导委员会常设机构成员及与会代表的意见，对报告内容进行修订和完善，确保按要求保质保量、按时完成。 关于第十六届国会任期立法方向方案草案，苏林总书记要求在完善方案的过程中，必须特别注重在 2026 年内立即将越共第十四次全国代表大会文件中的核心及重要内容制度化；同时，确保与政治局关于完善越南法律体系结构、以满足新纪元国家发展要求的结论相契合。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5plWuWEXgzsOpTa2nxSjiOZZjhORVvvUA1Xdp1_b9tuD%2Fphap-luat2.jpg.avif&q=75"></div><p align="center"><em>phap-luat2.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5plWuWEXgzsOpTa2nxSjiOZZjhORVvvUA1Xdp1_b9tuD%2Fphap-luat2.jpg.avif&q=75"></div>
 
 越南政府总理范明政与会。图自越通社
 
@@ -106,15 +96,13 @@
 
 標籤：党建、法律建设、越共中央总书记、指委会常设机构、第一季度会议、苏林、专题报告、危害人民健康、建国纲领、新纪元
 
-
----
 ### 2026年胡志明市国际音乐节启幕 预计吸引逾20万人次
 
 *2026-12-23 16:01｜更新：2026-12-23 16:15｜Vietnam+ (VietnamPlus)*
 
 越通社胡志明市——2026年第六届胡志明市国际音乐节——Hò dô（HOZO）于12月22日起启动系列活动，并于12月25日至26日在黎利大道和阮惠步行街举行为期两晚的免费大型音乐会。本届音乐节以“世界音乐之城”（City of World Music）为主题，预计将吸引超过20万人次观众。 据组委会介绍，2026年HOZO音乐节围绕知识互联、人才培养和艺术展演三大支柱展开。位于市中心的两大艺术空间将同步运行：设在黎利大道的HOZO Super Fest舞台汇聚越南及国际艺人；阮惠步行街则用于举办社区互动活动以及面向青年艺人的HOZO国际灵感新星舞台（HIIT）。 12月25日晚的演出主题为“爱之城”（City of Love），通过将当代音乐与本土文化元素相结合来礼赞爱，黄垂玲、光雄MasterD、高伯兴、清瑞等艺人参演。 12月26日晚以“世界音乐之城”（City of World Music）为主题，汇聚了美心、竹仁、光雄MasterD、登魁、郑升平、14 Casper以及DJ Vinjaz。演出还将推介韩国乐队GUGU、THE FIX、Yangbans以及韩国男团TEMPEST成员Hanbin（吴玉兴）。Hanbin将迎来在家乡的首次个人独唱舞台，献唱歌曲《No Fear》。 在阮惠步行街的国际灵感新星舞台上，韩国独立乐队Frankly、THE FIX将与越南青年艺人同台演出。总导演、音乐人辉俊表示，艺人之间的交流有助于进一步丰富城市的音乐生活。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fbm_Gc5-34oNJAjY-Fe6D24r2nyn-OO8V8L5msuSXVxbxcvTHzoQd5DQchN-Tjbck5d2iW_A2m-_NpcpEuzn8Sw%2Fgugu-3086-1409jpg.jpg.avif&q=75"></div><p align="center"><em>gugu-3086-1409jpg.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fbm_Gc5-34oNJAjY-Fe6D24r2nyn-OO8V8L5msuSXVxbxcvTHzoQd5DQchN-Tjbck5d2iW_A2m-_NpcpEuzn8Sw%2Fgugu-3086-1409jpg.jpg.avif&q=75"></div>
 
 韩国乐队GUGU。图自组委会
 
@@ -122,15 +110,13 @@
 
 標籤：胡志明市、国际音乐节、HOZO、Văn hóa soi đường、NQ 80、Hệ giá trị Việt_ 1
 
-
----
 ### 黎明兴总理：提升政府治理能力 推动实现两位数增长
 
 *2026-12-23 14:54｜更新：2026-12-23 15:07｜Vietnam+ (VietnamPlus)*
 
 越通社河内——越南政府总理黎明兴12月23日强调，提升政府治理能力是实现两位数增长、推动国家快速可持续发展的迫切要求。政府将重点提升战略分析与政策应对、体制建设、组织执行、资源配置、数据技术应用、社会共识凝聚以及执行评估监督七大方面的能力。 当天上午，黎明兴在胡志明国家政治学院向第十四届中央委员会候补委员知识更新培训班作主题为《提升政府治理能力，为快速可持续发展和两位数增长创造强劲突破》的专题报告。 黎明兴总理指出，越共十四大开启了越南民族发展的新纪元。2026—2030年是实现两个百年战略目标的关键阶段，经济必须实现突破，力争达到两位数增长。为此，除党和国家提出重大方针政策外，还必须切实提升政府治理能力和各级、各部门及地方的执行效能。 他表示，政府治理能力主要体现在七个方面：战略分析预测和政策应对，体制政策建设与完善，组织实施和协调，资源动员与配置，数据和技术应用，凝聚社会共识与履行问责责任以及执行评估和监督。 围绕这七个方面，政府将采取一系列措施：提高对全球经济、技术转型和地缘政治变化的分析预测能力，增强政策应对的及时性和灵活性；提高法律法规质量，解决规定之间相互重叠、矛盾等问题；完善部门间及中央与地方的协调机制，明确公务执行责任，及时调整不称职、未完成任务的干部，同时保护敢想敢干、为共同利益担当的干部。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FO5BReVH7NCsaZPGDEgQwpy7xlRikCGJAMwuK70P2HQl6S76R1ETUJ-ISZTd4yJLMZn-2qyYzBIz0uxnqFttc_E0E4sCFGHHn_tLfJaJ7exlTaf7trmHbNqc6g_PI0bCYjNmpyqlXDujngbywYW_n1bC9UFc-YN8ONBT-t0976pY3sK14MwGPR-U3XGnE5hKFNa1FBmFvq79oLVoy60f5ZUJ2noTfQma-QYJD08hmWcE%2Fvnanet_potal-thu-tuong-trao-doi-chuyen-de-ve-nang-cao-nang-luc-dieu-hanh-cua-chinh-phu-cho-uy-vien-du-khuyet-trung-uong-khoa-xiv-9240255.jpg.avif&q=75"></div><p align="center"><em>vnanet_potal-thu-tuong-trao-doi-chuyen-de-ve-nang-cao-nang-luc-dieu-hanh-cua-chinh-phu-cho-uy-vien-du-khuyet-trung-uong-khoa-xiv-9240255.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FO5BReVH7NCsaZPGDEgQwpy7xlRikCGJAMwuK70P2HQl6S76R1ETUJ-ISZTd4yJLMZn-2qyYzBIz0uxnqFttc_E0E4sCFGHHn_tLfJaJ7exlTaf7trmHbNqc6g_PI0bCYjNmpyqlXDujngbywYW_n1bC9UFc-YN8ONBT-t0976pY3sK14MwGPR-U3XGnE5hKFNa1FBmFvq79oLVoy60f5ZUJ2noTfQma-QYJD08hmWcE%2Fvnanet_potal-thu-tuong-trao-doi-chuyen-de-ve-nang-cao-nang-luc-dieu-hanh-cua-chinh-phu-cho-uy-vien-du-khuyet-trung-uong-khoa-xiv-9240255.jpg.avif&q=75"></div>
 
 越南政府总理黎明兴在会议上发表讲话 图自越通社
 
@@ -138,8 +124,6 @@
 
 標籤：黎明兴、政府治理能力、两位数增长、越共十四大、2026—2030年、体制改革、资源配置、数字化治理、人工智能、可持续发展
 
-
----
 ### 两条直飞中国重庆航线开通
 
 *2026-12-24 05:18｜Vietnam+ (VietnamPlus)*
@@ -150,8 +134,6 @@
 
 標籤：中国重庆、航线、开通、VietPhoenixAir、越凤凰航空、Nghị quyết 79、Kinh tế nhà nước、NQ79
 
-
----
 ### 激活医疗旅游“十亿美元引擎”
 
 *2026-12-24 03:01｜Vietnam+ (VietnamPlus)*
@@ -166,15 +148,13 @@
 
 標籤：医疗旅游、旅游市场、越南、健康越南、旅游业、国际游客、第72号决议、医疗卫生、Nghị quyết 72、Sức khỏe
 
-
----
 ### 广治省通过数字平台推广溪山百年咖啡遗产
 
 *2026-12-23 21:36｜更新：2026-12-23 21:39｜Vietnam+ (VietnamPlus)*
 
 越通社河内——为推广溪山咖啡品牌及其百年形成与发展的历史故事，广治省溪山乡打造了名为“溪山百年咖啡——和平之味”的礼品套装。 该礼品套装的一大亮点是溪山咖啡遗产网站（网址：https://disancaphekhesanh.vn），该网站上线后即吸引了众多关注者的目光。 12月22日，溪山乡人民委员会主席蔡氏娥表示，建设咖啡遗产网站被视为一种新做法，旨在保护、促进数字化并传播与溪山土地上的咖啡树紧密相连的历史与文化价值。 据历史资料记载，1926年，法国植物学家欧仁·普瓦兰（Eugène Poilane）将利比里卡（Liberica）咖啡品种引入溪山种植，逐步在这片土地上形成了最早的咖啡种植园。历经整整100年的形成与发展，咖啡树已成为当地居民经济和文化生活的重要组成部分，同时也造就了带有溪山品牌的特色产品。 溪山咖啡的品质日益得到肯定，该产品在国际咖啡品质学会（CQI）世界精品咖啡排行榜上取得了突出成绩，同时在地区和国内也名列前茅。 蔡氏娥表示：“溪山咖啡面临着新的要求，即必须从每一粒咖啡豆中创造更大的价值。从省领导的构想出发，我们通过数字化方式保存咖啡遗产数据，旨在通过传播关于咖啡的精彩故事来弘扬遗产价值。目前，档案中已记录了277棵利比里卡咖啡树（波罗蜜咖啡树）的生长档案。”
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5ppAc-bXM2acVHKVziQdjrUWiW5-7pTyl-gxhzo1yZDY/ca-phe-3047.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>ca-phe-3047.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5ppAc-bXM2acVHKVziQdjrUWiW5-7pTyl-gxhzo1yZDY/ca-phe-3047.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 广治省通过数字平台推广溪山百年咖啡遗产。图自人民报
 
@@ -182,8 +162,6 @@
 
 標籤：咖啡出口、广治省、历史故事、咖啡遗产、Nông nghiệp
 
-
----
 ### 历时6个月在黎氏莲公园归集1313具烈士遗骸
 
 *2026-12-23 21:18｜更新：2026-12-23 21:26｜Vietnam+ (VietnamPlus)*
@@ -194,8 +172,6 @@
 
 標籤：黎氏莲公园、归集、烈士遗骸、500个昼夜、胡志明市、500 ngày đêm、Liệt sĩ
 
-
----
 ### 日本支持越南成功举办2027 APEC“越南年”
 
 *2026-12-23 21:15｜更新：2026-12-23 21:26｜Vietnam+ (VietnamPlus)*
@@ -206,8 +182,6 @@
 
 標籤：越南外交部常务副部长阮明羽、日本外务省外务审议官鯰博行、APEC、越南年、亚太经合组织、越日、第二次越日外交和国防副部长级对话、防务合作、CPTPP、NQ 59
 
-
----
 ### 📝时评：莫让网络空间沦为散布恐惧与谎言之地
 
 *2026-12-21 11:11｜更新：2026-12-21 11:22｜Vietnam+ (VietnamPlus)*
@@ -244,7 +218,7 @@
 
 政府党委副书记、35号指导委员会常务副主任赖春林在会上发表讲话时要求，政府直属机关党委35号指导委员会、指导委员会常设机构以及直接参与捍卫党的思想基础工作的参谋与执行干部队伍要就新形势下任务要求的认识达成一致，更加主动地掌握、识别和研判形势。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FsdbOU5XlTcfm_3vSOhU2tKGL6htotdVRhVPMl6ZrQRlneO1rDXCUSZzuVZpK09JiiDhKsHp980GXQwRKBdvEcTzO3t0Ij1JBRpG31jMqg4cREzi_MwVg0mb04RNHM_7AULiz2xdXR2en_DPjgVRacztgPYmY7PbdcFGDryvlRGDK7MnBmv3Nr31vDLMkZA43%2Fvnanet_potal-ban-chi-dao-35-dang-uy-chinh-phu-nang-cao-nang-luc-nhan-dien-xu-ly-thong-tin-xau-doc-9210385.jpg.avif&q=75"></div><p align="center"><em>vnanet_potal-ban-chi-dao-35-dang-uy-chinh-phu-nang-cao-nang-luc-nhan-dien-xu-ly-thong-tin-xau-doc-9210385.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FsdbOU5XlTcfm_3vSOhU2tKGL6htotdVRhVPMl6ZrQRlneO1rDXCUSZzuVZpK09JiiDhKsHp980GXQwRKBdvEcTzO3t0Ij1JBRpG31jMqg4cREzi_MwVg0mb04RNHM_7AULiz2xdXR2en_DPjgVRacztgPYmY7PbdcFGDryvlRGDK7MnBmv3Nr31vDLMkZA43%2Fvnanet_potal-ban-chi-dao-35-dang-uy-chinh-phu-nang-cao-nang-luc-nhan-dien-xu-ly-thong-tin-xau-doc-9210385.jpg.avif&q=75"></div>
 
 政府党委副书记、35号指导委员会常务副主任赖春林在会上发表讲话。图自越通社
 
@@ -272,8 +246,6 @@
 
 標籤：网络空间、散布恐惧、谎言、虚假信息、非传统安全、社交媒体、新闻、网络安全、ANPTT
 
-
----
 ### 河内：多项优惠扶持政策助力基层文化体育设施发展
 
 *2026-12-23 07:30｜Vietnam+ (VietnamPlus)*
@@ -288,8 +260,6 @@
 
 標籤：优惠扶持政策、文化体育设施、首都法、国家预算资金、文化体育事业
 
-
----
 ### 越南加快法律体系全面梳理 力争2027年基本完成矛盾重叠规定处理
 
 *2026-12-23 21:07｜Vietnam+ (VietnamPlus)*
@@ -312,8 +282,6 @@
 
 標籤：越南、法律体系、越共中央完善法律制度指导委员会、第二次会议、苏林总书记
 
-
----
 ### APEC 2027——越南搭建桥梁，共创亚太合作未来
 
 *2026-12-21 06:00｜Vietnam+ (VietnamPlus)*
@@ -332,8 +300,6 @@
 
 標籤：亚太经合组织、世界贸易组织、开放市场
 
-
----
 ### 一周要闻: 越南与美国签署联合声明 宣布结束对等贸易协定谈判
 
 *2026-12-18 06:00｜更新：2026-12-18 14:18｜Vietnam+ (VietnamPlus)*
@@ -348,8 +314,6 @@
 
 標籤：一周要闻、美国、贸易协定谈判
 
-
----
 ### 越南政府常务副总理范家足：以实质成效作为商务活动的衡量标准
 
 *2026-12-23 20:44｜更新：2026-12-23 21:15｜Vietnam+ (VietnamPlus)*
@@ -364,8 +328,6 @@
 
 標籤：范家足、工贸部、驻外商务机构、开拓新市场、商务机构、商务活动、融入国际、CPTPP、NQ 59、HNNG 33_2
 
-
----
 ### 越共中央宣教部部长郑文决会见中国广东省委宣传部部长胡劲军
 
 *2026-12-23 20:32｜更新：2026-12-23 20:54｜Vietnam+ (VietnamPlus)*
@@ -376,8 +338,6 @@
 
 標籤：越中媒体合作、郑文决、胡劲军、2027年APEC、从深圳到富国、青年友好交流、应对虚假信息、CPTPP、NQ 59、HNNG 33_2
 
-
----
 ### 越南政府总理黎明兴将赴中国出席湄公河—澜沧江合作第五次领导人会议
 
 *2026-12-23 20:47｜更新：2026-12-23 20:48｜Vietnam+ (VietnamPlus)*
@@ -392,8 +352,6 @@ APEC 2027：数字化体验提升富国岛旅游价值
 
 標籤：越南政府总理黎明兴、中华人民共和国国务院总理李强、湄公河—澜沧江合作、CPTPP、NQ 59、HNNG 33_2、NQ10
 
-
----
 ### 在经济增长新周期中发挥企业力量
 
 *2026-12-23 19:50｜更新：2026-12-23 20:32｜Vietnam+ (VietnamPlus)*
@@ -410,8 +368,6 @@ FinSuccess投资股份公司总经理阮诚忠认为，越南正迈向高增长�
 
 標籤：投资、贸易、体制变革、越南经济、新增长周期、可持续发展、企业、民营、国有、Nghị quyết 79
 
-
----
 ### 越南与泰国以文化纽带深化全面战略伙伴关系
 
 *2026-12-23 20:20｜Vietnam+ (VietnamPlus)*
@@ -440,8 +396,6 @@ Nutrada Malila - 泰国CPF公司员工：“我以前去越南吃过河粉。今
 
 標籤：越泰建交50周年、吴芳璃夫人、越泰关系、文化
 
-
----
 ### ART协定谈判结束：服务于国家利益与发展目标的全面成果
 
 *2026-12-23 20:08｜更新：2026-12-23 20:11｜Vietnam+ (VietnamPlus)*
@@ -456,8 +410,6 @@ Nutrada Malila - 泰国CPF公司员工：“我以前去越南吃过河粉。今
 
 標籤：越美ART协定、范光荣、评估标准、0%对等关税、供应链稳定、BTA、TIFA、原产地、产权、CPTPP
 
-
----
 ### 越老边界合作：深化务实合作 维护边境稳定
 
 *2026-12-23 19:04｜更新：2026-12-23 19:35｜Vietnam+ (VietnamPlus)*
@@ -470,8 +422,6 @@ Nutrada Malila - 泰国CPF公司员工：“我以前去越南吃过河粉。今
 
 標籤：越老边境代表团第35次年度会议、越老、边境地区、边界线、老挝、融入国际、CPTPP、NQ 59、HNNG 33_2、NQ10
 
-
----
 ### 越南与美国签署联合声明 宣布结束对等贸易协定谈判
 
 *2026-12-15 06:18｜更新：2026-12-15 06:27｜Vietnam+ (VietnamPlus)*
@@ -482,8 +432,6 @@ Nutrada Malila - 泰国CPF公司员工：“我以前去越南吃过河粉。今
 
 標籤：越南、美国、越美关系、对等贸易协定、ART协定、苏林、唐纳德·特朗普、G20峰会、经贸合作、CPTPP
 
-
----
 ### 越南建议加强东盟—中国人工智能合作
 
 *2026-11-24 14:32｜更新：2026-11-24 15:25｜Vietnam+ (VietnamPlus)*
@@ -494,8 +442,6 @@ Nutrada Malila - 泰国CPF公司员工：“我以前去越南吃过河粉。今
 
 標籤：越南、东盟—中国、人工智能、阮孟强、数字化转型、绿色转型、科技创新、重庆、陆海新通道、Nghị quyết 57
 
-
----
 ### 越南外交部：建议美国客观、平衡评价越南所作努力及取得的成果
 
 *2026-11-26 18:00｜更新：2026-11-26 18:17｜Vietnam+ (VietnamPlus)*
@@ -506,8 +452,6 @@ Nutrada Malila - 泰国CPF公司员工：“我以前去越南吃过河粉。今
 
 標籤：越南、美国、越南外交部、贸易关税、美国贸易代表办公室、知识产权保护、贸易调查、越美贸易谈判、互惠贸易、投资营商环境
 
-
----
 ### 越南出台外籍人士在越学前教育和普通教育机构工作新规
 
 *2026-11-26 09:33｜更新：2026-11-26 16:25｜Vietnam+ (VietnamPlus)*
@@ -518,15 +462,13 @@ Nutrada Malila - 泰国CPF公司员工：“我以前去越南吃过河粉。今
 
 標籤：第411/2026/NĐ-CP号法令、黎进珠、外籍教师、教育机构、教师法、Nghị quyết 71、Giáo Dục、Đào Tạo、NQ 71
 
-
----
 ### 河内近7.6万亿越盾人工智能技术综合体动工建设
 
 *2026-12-21 16:26｜更新：2026-12-21 16:33｜Vietnam+ (VietnamPlus)*
 
 越通社河内——12月21日上午，高科技研发中心与人工智能数据中心综合体（G-Campus）在河内市和乐高新技术园区正式动工。该项目总投资额近7.6万亿越盾，被确定为技术研发及商业化生态系统中的关键一环。 河内市人民委员会副主席张越勇在仪式上发表讲话强调，面对人工智能的迅猛发展，越南全国特别是河内市需要主动投资于三大战略资源：数据、人才和算力基础设施。 张越勇表示，河内市承诺为投资者创造有利条件，确保项目按期推进，同时期待工程能够务实落地，而非止步于开工仪式。根据仪式上公布的计划，两栋建筑的施工期约为12个月，整个项目预计在约2年内竣工并投入运营。 G-Campus占地面积近4公顷，总建筑面积约6.8万平方米，由两座研发楼和两座服务于人工智能及高性能计算的数据中心组成。项目瞄准Tier 3国际标准，设计信息技术电力容量为20兆瓦（MW），并可扩展至30兆瓦。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/bm_Gc5-34oNJAjY-Fe6D25sVW35-8Uamg0JHIMqKIHShcFwZyWC4M3Nqb7TjB-8n/dsc.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>dsc.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/bm_Gc5-34oNJAjY-Fe6D25sVW35-8Uamg0JHIMqKIHShcFwZyWC4M3Nqb7TjB-8n/dsc.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 河内市人民委员会副主席张越勇在仪式上发表讲话。图自Vietnam+
 
@@ -534,15 +476,13 @@ Nutrada Malila - 泰国CPF公司员工：“我以前去越南吃过河粉。今
 
 標籤：河内、人工智能、技术综合体、动工建设、Kỷ nguyên mới、KNM、Hệ giá trị Việt _2、HNNG 33_2
 
-
----
 ### 河内圣诞色彩绚丽，传递欢乐与团聚
 
 *2026-12-23 11:06｜更新：2026-12-23 11:22｜Vietnam+ (VietnamPlus)*
 
 越通社河内 ——经历数日严寒后，2026年圣诞节前夕河内天气放晴、气温回升，为民众和游客上街、融入首都各处正在不断升温的圣诞气氛创造了有利条件。 色彩绚丽，传递欢乐 临近圣诞节，河内仿佛披上新衣，色彩绚丽。圣诞树、圣诞老人模型、驯鹿、雪屋以及装饰灯光系统出现在多条街道、建筑工程和公共空间，吸引众多民众和游客参观拍照。 在河内乐天中心区域，约15米高的圣诞树以科技风格设计引人注目。与此同时，西湖乐天购物中心以冬季为主题装饰，设有雪屋模型和松树。场钱广场的圣诞树、灯光系统和多彩礼盒为中心区域增添亮点。 各教堂的节庆空间也热闹非凡。河内大教堂、咸龙圣安多尼教堂及许多其他教堂装饰圣诞树、马槽、灯系统和重现耶稣诞生故事的小景。这不仅是天主教社群的宗教活动场所，也是众多民众和游客参观、体验之地。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FxX4FBcBlAcyvhgPS0_UDaejTUhrNPTgEeRqoSGpUu47e9YOzblZWr6gTnodLjtsiesQ_EwLFw6zguaINxU9ubt_6mqN7cpf1t_Zks7wKTvMMV0lDA6_Bu_gaQd86iAcC%2Fvnanet_potal-ron-rang-khong-khi-don-giang-sinh-tai-ha-noi-9236980.jpg.avif&q=75"></div><p align="center"><em>vnanet_potal-ron-rang-khong-khi-don-giang-sinh-tai-ha-noi-9236980.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FxX4FBcBlAcyvhgPS0_UDaejTUhrNPTgEeRqoSGpUu47e9YOzblZWr6gTnodLjtsiesQ_EwLFw6zguaINxU9ubt_6mqN7cpf1t_Zks7wKTvMMV0lDA6_Bu_gaQd86iAcC%2Fvnanet_potal-ron-rang-khong-khi-don-giang-sinh-tai-ha-noi-9236980.jpg.avif&q=75"></div>
 
 河内行马街（还剑坊）充满圣诞和新年色彩。这是每个节庆季众多民众和游客选择购物和拍照的重点目的地。图自越通社
 
@@ -550,8 +490,6 @@ Nutrada Malila - 泰国CPF公司员工：“我以前去越南吃过河粉。今
 
 標籤：河内圣诞、圣诞、色彩绚丽、圣诞节、Văn hóa soi đường、NQ 80、Hệ giá trị Việt_ 1
 
-
----
 ### 河内计划将古街区、还剑湖及旧街区人口减少36%以上
 
 *2026-12-20 19:41｜更新：2026-12-20 20:41｜Vietnam+ (VietnamPlus)*
@@ -562,15 +500,13 @@ Nutrada Malila - 泰国CPF公司员工：“我以前去越南吃过河粉。今
 
 標籤：河内、古街区、还剑湖、旧街区、Kỷ nguyên mới、KNM、Hệ giá trị Việt _2、HNNG 33_2
 
-
----
 ### Vinafis Expo 2027预计吸引250多家参展商
 
 *2026-12-23 10:03｜更新：2026-12-23 10:24｜Vietnam+ (VietnamPlus)*
 
 越通社胡志明市——第二届越南国际水产科技展（Vinafis Expo 2027）预计于2027年3月31日至4月2日在胡志明市举行，展览规模达9000平方米，预计将有250多家单位参展，并吸引约2万人次的贸易观众、专家和水产养殖户到场。 12月22日下午，越南水产协会在河内举行新闻发布会，介绍第二届越南国际水产科技展的相关信息。 在新闻发布会上，越南水产协会秘书长阮有勇表示，展览预计展出面积为9000平方米，吸引国内外250多家单位参展，并迎来约2万人次的贸易观众、专家和水产养殖户；同时，展览还将联结50多个国际组织和行业协会。 展会展示的产品、技术和解决方案主要集中在六大领域：水产种苗；水产营养与病害防治；养殖技术与工艺；捕捞机械、设备及渔具；水产科技成果；物流及渔业后勤服务。 除展览活动外，Vinafis Expo 2027还计划举办多场专业会议和研讨会。3月31日将举行关于越南水产科技关键问题的研讨会，以及结合颁发Vinafis Expo 2027奖项的晚宴活动。 4月1日举行的会议和研讨会将重点围绕以下议题展开交流：应用科学技术提高水产品捕捞和保鲜效率；水产养殖营养；各方在推动九龙江三角洲水产业可持续发展中的作用；海洋养殖发展解决方案；优质水产种苗资源开发；活鲜水产品对中国出口的现状与解决方案。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwban9G-KGeHSo2rVBB9d4C1r9Cdp6E30JmvkGCQ9PIZlnB%2Fhop-bao.jpg.avif&q=75"></div><p align="center"><em>hop-bao.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwban9G-KGeHSo2rVBB9d4C1r9Cdp6E30JmvkGCQ9PIZlnB%2Fhop-bao.jpg.avif&q=75"></div>
 
 新闻发布会现场。图自nhandan.vn
 
@@ -578,71 +514,45 @@ Nutrada Malila - 泰国CPF公司员工：“我以前去越南吃过河粉。今
 
 標籤：第二届越南国际水产科技展、Vinafis Expo 2027、水产种苗、水产营养与病害防治、养殖技术与工艺、捕捞机械、Nông nghiệp
 
-
----
 ### 顺化清全瓦桥：古迹中的宁静乡村
 
 *2026-12-23 08:00｜Vietnam+ (VietnamPlus)*
 
 在现代生活节奏中，位于顺化市清水坊清水正村的国家级建筑艺术遗迹清全瓦桥依然保留着一份原始而温柔的静谧。来到这里，游客不仅能欣赏国家级建筑艺术遗迹，还能感受古都顺化宁静而深沉的乡村气息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fkq-r0hqTrT8ZUQM7fQ-9lIfBn4D2HQ191L05-NqLOGrQ68JnY0Cu6yoDUIMM272D7SX9eEgO7MQkVmye2K5JXc5laC0qwhikOxr7Kq6Qvwc%2Fvnanet_03-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75"></div>
-
-全民抗战80周年（1946年12月19日—2026年12月19日）：从争取民族独立到奋进国家发展新征程
-
 標籤：清全瓦桥、顺化旅游、建筑艺术遗迹、顺化乡村、越南文化遗产、古都顺化、乡村体验
 
-
----
 ### 越南人民军：为独立、和平与发展而战的军队
 
 *2026-12-22 08:00｜Vietnam+ (VietnamPlus)*
 
 越南人民军（前身为越南宣传解放军）成立于1944年12月22日，是在党领导下保卫独立、主权、统一和领土完整的核心军事力量，同时既战斗又生产，参与抢险救灾、经济社会发展、国防外交和维护和平。进入新时代，越南人民军发扬民族光荣传统、气魄与智慧，自主迈向正规化、精锐化、现代化，确立地区与世界稳定发展中为独立、和平而战的军队地位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fkq-r0hqTrT8ZUQM7fQ-9lIfBn4D2HQ191L05-NqLOGrQ68JnY0Cu6yoDUIMM272D7SX9eEgO7MQkVmye2K5JXc5laC0qwhikOxr7Kq6Qvwc%2Fvnanet_03-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75"></div>
-
-全民抗战80周年（1946年12月19日—2026年12月19日）：从争取民族独立到奋进国家发展新征程
-
 標籤：越南人民军、越南宣传解放军、奠边府胜利、胡志明、联合国维和、越南海军、长山导弹、越南国防
 
-
----
 ### 首都河内处处洋溢着圣诞的氛围
 
 *2026-12-21 08:00｜Vietnam+ (VietnamPlus)*
 
 2026年12月中旬，圣诞氛围已悄然弥漫城市各处。从大教堂到街头巷尾，再到古街区的咖啡馆和商铺，节日装饰随处可见，吸引众多民众和游客前来游览。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fkq-r0hqTrT8ZUQM7fQ-9lIfBn4D2HQ191L05-NqLOGrQ68JnY0Cu6yoDUIMM272D7SX9eEgO7MQkVmye2K5JXc5laC0qwhikOxr7Kq6Qvwc%2Fvnanet_03-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75"></div>
-
-全民抗战80周年（1946年12月19日—2026年12月19日）：从争取民族独立到奋进国家发展新征程
-
 標籤：圣诞节、宗教信仰
 
-
----
 ### 探访奠边省芒峰乡 领略历史文化与自然风光之美
 
 *2026-12-20 08:30｜Vietnam+ (VietnamPlus)*
 
 越南奠边省芒峰乡不仅是与奠边府战役密切相关的历史地名，还拥有泰族、赫蒙族等少数民族特色鲜明的传统村寨。历史遗迹、秀美的山林风光与丰富多彩的民族文化在这里交相辉映，形成了独特的旅游吸引力，也为当地发展生态旅游、文化旅游和体验式旅游展现出广阔前景
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fkq-r0hqTrT8ZUQM7fQ-9lIfBn4D2HQ191L05-NqLOGrQ68JnY0Cu6yoDUIMM272D7SX9eEgO7MQkVmye2K5JXc5laC0qwhikOxr7Kq6Qvwc%2Fvnanet_03-80-nam-ngay-toan-quoc-khang-chien.jpg.avif&q=75"></div>
-
-全民抗战80周年（1946年12月19日—2026年12月19日）：从争取民族独立到奋进国家发展新征程
-
 標籤：奠边省、旅游、山区
 
-
----
 ### 发展会奖旅游：打造越南旅游目的地的独特标识
 
 *2026-12-23 09:27｜更新：2026-12-23 09:35｜Vietnam+ (VietnamPlus)*
 
 越通社河内——越南正迎来依托基础设施同步建设、质量标准化和公私合作（PPP）三大支柱发展会奖旅游（MICE）的良好机遇。签证政策放宽与航线网络拓展，为开拓包括俄罗斯在内的潜力市场创造了广阔前景。 依托三大战略支柱打造越南会奖旅游目的地 在全球各旅游目的地竞争日趋激烈的背景下，发展会奖旅游、打造富有吸引力的旅游产品，是越南旅游业的重要发展方向之一。 会奖旅游是将组织、公司和企业举办的研讨会、会议、奖励旅游、商务会晤和展览活动，与员工、合作伙伴及贵宾前往选定举办地观光旅游、休闲体验相结合的一种旅游形式。 越南国家旅游局副局长阮氏花梅认为，发展会奖旅游需要同步投资基础设施、提升质量标准并推进公私合作。河内、胡志明市、岘港、下龙、庆和以及富国岛均具备将活动场馆与海滨、文化、遗产、美食和度假体验相结合的独特优势。2025年，岘港接待了约250个会奖旅游团，游客总数超过8.2万人次。 在质量标准方面，越南国家标准TCVN 13186:2020明确了酒店内会奖旅游活动场所应满足的要求。越南注重完善硬件设施、活动组织能力、人力资源、外语水平、数字技术、安全保障、无障碍通达性以及环境责任，致力于提供专业、智慧、绿色的服务。目前，越南多处场地已在东盟层面获得三大类别认可：会议室、活动举办地以及展览场地。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fbm_Gc5-34oNJAjY-Fe6D2_Wc1ONxN_3BRxrGHuvt_U_PvHs-CGzRRjrO8KmBuRAXYGnacKjnwjbhBUWdjsnip-obkpQyJIZ5zo3k6AS1LmCki8MJm5JWgOnQ6AG9Uc1C5IE9874HyX-P_IpzMNkzxJ0XAkcy3v9In5sQXG-1zjM%2Fvnanet_potal-du-lich-mice-tu-dia-diem-sang-trai-nghiem-gia-tang-gia-tri-kinh-te-9070814.jpg.avif&q=75"></div><p align="center"><em>vnanet_potal-du-lich-mice-tu-dia-diem-sang-trai-nghiem-gia-tang-gia-tri-kinh-te-9070814.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fbm_Gc5-34oNJAjY-Fe6D2_Wc1ONxN_3BRxrGHuvt_U_PvHs-CGzRRjrO8KmBuRAXYGnacKjnwjbhBUWdjsnip-obkpQyJIZ5zo3k6AS1LmCki8MJm5JWgOnQ6AG9Uc1C5IE9874HyX-P_IpzMNkzxJ0XAkcy3v9In5sQXG-1zjM%2Fvnanet_potal-du-lich-mice-tu-dia-diem-sang-trai-nghiem-gia-tang-gia-tri-kinh-te-9070814.jpg.avif&q=75"></div>
 
 位于胡志明市的明龙陶瓷博物馆是服务会奖旅游（MICE）游客的目的地之一。图自越通社
 
@@ -650,8 +560,6 @@ Nutrada Malila - 泰国CPF公司员工：“我以前去越南吃过河粉。今
 
 標籤：会奖旅游、越南旅游目的地、独特标识、Chuyển đổi xanh - Kinh tế tuần hoàn、CDX
 
-
----
 ### 广宁市加速消除下龙湾10处景点信号盲区 2027年力争全覆盖
 
 *2026-12-24 01:12｜Vietnam+ (VietnamPlus)*
@@ -662,8 +570,6 @@ Nutrada Malila - 泰国CPF公司员工：“我以前去越南吃过河粉。今
 
 標籤：广宁市、下龙湾、信号盲区、Nghị quyết 57、NQ 57
 
-
----
 ### 俄罗斯旅游经营者协会：越南首次在俄罗斯游客跟团游预订量上超过泰国
 
 *2026-12-22 09:28｜更新：2026-12-22 09:45｜Vietnam+ (VietnamPlus)*
@@ -676,8 +582,6 @@ Nutrada Malila - 泰国CPF公司员工：“我以前去越南吃过河粉。今
 
 標籤：俄罗斯旅游经营者协会、越南、俄罗斯游客、泰国、Chuyển đổi xanh - Kinh tế tuần hoàn、CDX
 
-
----
 ### 2027年起，每年11月23日和24日下龙湾将免门票
 
 *2026-12-21 16:30｜更新：2026-12-21 16:33｜Vietnam+ (VietnamPlus)*
@@ -688,8 +592,6 @@ Nutrada Malila - 泰国CPF公司员工：“我以前去越南吃过河粉。今
 
 標籤：下龙湾、拜子龙湾、广宁博物馆、文化双日、安子免票、2027启行、CPTPP、NQ 59、HNNG 33_2、NQ10
 
-
----
 ### 六部法律将于2027年1月1日起生效：简化程序、提升管理效能
 
 *2026-12-23 16:10｜更新：2026-12-23 16:53｜Vietnam+ (VietnamPlus)*
@@ -700,8 +602,6 @@ Nutrada Malila - 泰国CPF公司员工：“我以前去越南吃过河粉。今
 
 標籤：法律、生效、国家法律法规、Nghị quyết 66、pháp luật、đột phá thể chế、NQ 66
 
-
----
 ### 国际合作：为越南8·19医院开展放射性药物癌症治疗铺平道路
 
 *2026-12-23 15:26｜更新：2026-12-23 15:37｜Vietnam+ (VietnamPlus)*
@@ -710,7 +610,7 @@ Nutrada Malila - 泰国CPF公司员工：“我以前去越南吃过河粉。今
 
 越通社布鲁塞尔——12月21日至22日，由公安部8·19医院副院长阮泰兴率领的工作代表团访问鲁汶大学医院（UZ Leuven）和比利时核能研究中心(SCK-CEN)，旨在推动放射性药物癌症治疗合作。各方一致同意推动签署合作谅解备忘录，现阶段首先聚焦前列腺癌治疗方案。 据越通社驻布鲁塞尔记者报道，在12月21日的工作会议上，鲁汶大学医院（UZ Leuven）的专家分享了采用靶向放射性药物治疗前列腺癌和神经内分泌肿瘤的研究成果。双方还就组织为期1至2个月的医院短期培训课程的可能性进行了交流。 12月22日，代表团在比利时核能研究中心开展工作。代表团团长阮泰兴介绍说，8·19医院目前设有39个科室，拥有1000张床位。肿瘤中心每天平均收治150至160名住院患者。医院正计划将床位规模扩大至1500张，力争于2030年成为特级综合医院，并成立一所拥有250张床位的肿瘤与核医学研究院。越方表示，希望与比利时核能研究中心合作，发展放射性配体靶向治疗（RLT）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbavlJ0Awh4HCqhXb2DeUX4kp6FLIBN3f-hqOnUaiGTHtTKfiYVjb51Mc4X1BPEv4I9x2uEwIukpnYssATdDDaiO47rC0c75L2YgKCvoEhwRZ1ogBOPwEOvZeLra2FwZgSHQ%2Fvnanet_potal-benh-vien-19-8-hop-tac-voi-bi-trong-dieu-tri-ung-thu-9241011.jpg.avif&q=75"></div><p align="center"><em>vnanet_potal-benh-vien-19-8-hop-tac-voi-bi-trong-dieu-tri-ung-thu-9241011.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbavlJ0Awh4HCqhXb2DeUX4kp6FLIBN3f-hqOnUaiGTHtTKfiYVjb51Mc4X1BPEv4I9x2uEwIukpnYssATdDDaiO47rC0c75L2YgKCvoEhwRZ1ogBOPwEOvZeLra2FwZgSHQ%2Fvnanet_potal-benh-vien-19-8-hop-tac-voi-bi-trong-dieu-tri-ung-thu-9241011.jpg.avif&q=75"></div>
 
 8·19医院医生们在SCK CEN了解放射性药物的研究流程。图自越通社
 
@@ -718,8 +618,6 @@ Nutrada Malila - 泰国CPF公司员工：“我以前去越南吃过河粉。今
 
 標籤：公安部、8·19医院、副院长阮泰兴、鲁汶大学医院、UZ Leuven、比利时核能研究中心、SCK-CEN、放射性药物癌症治疗、Nghị quyết 72、Sức khỏe
 
-
----
 ### 500个昼夜行动：DPAA承诺加大对越搜寻烈士遗骸支持力度
 
 *2026-12-23 14:52｜更新：2026-12-23 15:12｜Vietnam+ (VietnamPlus)*
@@ -732,8 +630,6 @@ Nutrada Malila - 泰国CPF公司员工：“我以前去越南吃过河粉。今
 
 標籤：500个昼夜行动、DPAA、搜寻烈士遗骸、战争失踪军人、500 ngày đêm、Liệt sĩ
 
-
----
 ### 2027年U17女足亚洲杯决赛圈：越南与日本、澳大利亚和印度尼西亚同组
 
 *2026-12-23 15:05｜更新：2026-12-23 15:56｜Vietnam+ (VietnamPlus)*
@@ -746,15 +642,13 @@ Nutrada Malila - 泰国CPF公司员工：“我以前去越南吃过河粉。今
 
 標籤：U17、女足亚洲杯决赛圈、越南足球、Nghị quyết 72、Sức khỏe、NQ 72
 
-
----
 ### 越南老街—中国红河国际自行车赛：深化双方友谊与合作
 
 *2026-12-21 18:36｜更新：2026-12-21 18:56｜Vietnam+ (VietnamPlus)*
 
 越通社河内——12月20日下午，题为“两国一赛道”的越南老街—中国红河国际自行车赛闭幕式在越南老街省老街坊举行。 老街省文化、体育与旅游厅领导代表在闭幕式上表示，本届赛事留下的不仅是成绩、奖牌和名次，更是越南老街与中国红河两地运动员、体育代表团及人民之间结下的深厚情谊与互助精神。赛事有助于促进老街省与红河州在体育、文化和旅游领域的交流，进一步深化双方友好合作，为建设和平、友好、稳定与发展的边境地区作出积极贡献。 本届国际自行车赛于12月18日至20日在老街省举行，为期三天。该赛事创办于2017年，今年是第七届。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoLEkzPrlN42noGehH_8OVAQ1fyir6C69zqU6UlupzuGirQVSyNYFcp-d7Xv6iR1lJOZmQ0O10bfzmkzCZ_tEvIKaXk4XxuyPp13Y6DON-Zv_O3FlFFVvvqg79-rvNvtfi6U09JthB8g-GIQ6J0Sa_mUCamOTyUBrdzVEPhk_eGGPicOjOW6ENKo0UzV0ZMDAVK744Mi1mRWEasfFQYcR8lyynohtu2wBg5NgkP0A9EI%2Fvnanet_potal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-1.jpg.avif&q=75"></div><p align="center"><em>vnanet_potal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-1.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoLEkzPrlN42noGehH_8OVAQ1fyir6C69zqU6UlupzuGirQVSyNYFcp-d7Xv6iR1lJOZmQ0O10bfzmkzCZ_tEvIKaXk4XxuyPp13Y6DON-Zv_O3FlFFVvvqg79-rvNvtfi6U09JthB8g-GIQ6J0Sa_mUCamOTyUBrdzVEPhk_eGGPicOjOW6ENKo0UzV0ZMDAVK744Mi1mRWEasfFQYcR8lyynohtu2wBg5NgkP0A9EI%2Fvnanet_potal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-1.jpg.avif&q=75"></div>
 
 颁奖典礼。图自越通社
 
@@ -762,8 +656,6 @@ Nutrada Malila - 泰国CPF公司员工：“我以前去越南吃过河粉。今
 
 標籤：越南老街、中国红河、自行车赛、友谊与合作、Nghị quyết 72、Sức khỏe、NQ 72
 
-
----
 ### 宁平迎来数千名体育舞蹈选手参赛
 
 *2026-12-14 16:30｜更新：2026-12-14 16:37｜Vietnam+ (VietnamPlus)*
@@ -774,8 +666,6 @@ Nutrada Malila - 泰国CPF公司员工：“我以前去越南吃过河粉。今
 
 標籤：宁平省、体育舞蹈、亚洲世界级赛事、Văn hóa soi đường、NQ 80、Hệ giá trị Việt_ 1
 
-
----
 ### 数百名运动员报名参加2026年“两国一赛道”老街（越南）—河口（中国）国际自行车赛
 
 *2026-12-11 15:40｜更新：2026-12-11 15:46｜Vietnam+ (VietnamPlus)*
@@ -786,8 +676,6 @@ Nutrada Malila - 泰国CPF公司员工：“我以前去越南吃过河粉。今
 
 標籤：运动员、报名参加、两国一赛道、河口、国际自行车赛、越中、CPTPP、NQ 59、HNNG 33_2、NQ10
 
-
----
 ### 越南车手在国际拉力短道赛中表现亮眼
 
 *2026-12-07 11:25｜更新：2026-12-07 11:39｜Vietnam+ (VietnamPlus)*
@@ -798,8 +686,6 @@ Nutrada Malila - 泰国CPF公司员工：“我以前去越南吃过河粉。今
 
 標籤：越南车手、国际拉力短道赛、2026年越南长山国际越野拉力短道赛、Nghị quyết 72、Sức khỏe、NQ 72
 
-
----
 ### “2026年幸福越南”奖颁奖典礼在河内举行
 
 *2026-12-23 17:29｜更新：2026-12-23 18:18｜Vietnam+ (VietnamPlus)*

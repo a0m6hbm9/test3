@@ -14,15 +14,9 @@
 
 以政治口号「让美国再次伟大」（Make America Great Again）行销自己的川普表示：「他是独一无二的典范，许多人会跟随。最重要的是，克林伊斯威特热爱美国，希望看到美国再次伟大，而他如愿以偿了！」
 
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
 ### 俄罗斯耶诞停火前发动攻击　红十字会基辅总部陷火海
 
 *2026-12-23 21:50｜更新：2026-12-23 22:05｜SWI swissinfo.ch*
-
-俄罗斯耶诞停火前发动攻击 红十字会基辅总部陷火海
 
 <div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92591200.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
@@ -36,17 +30,9 @@
 
 乌克兰总统泽伦斯基（Volodymyr Zelenskyy）今天誓言，俄罗斯若违反为期48小时的耶诞停火，乌方将予以「回应」。
 
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-
----
 ### 缅甸诈骗园区中国苏姓主嫌　日本将他引渡至美国受审
 
 *2026-12-23 15:20｜更新：2026-12-23 15:35｜SWI swissinfo.ch*
-
-缅甸诈骗园区中国苏姓主嫌 日本将他引渡至美国受审
 
 <div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92590223.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
@@ -60,17 +46,9 @@
 
 日本法务省今天透过声明指出，在美国要求下，苏元淼今年10月于东京被逮捕。
 
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-
----
 ### 巴基斯坦：打击阿富汗东部2处塔利班据点　19人丧生
 
 *2026-12-23 14:20｜更新：2026-12-23 14:35｜SWI swissinfo.ch*
-
-巴基斯坦：打击阿富汗东部2处塔利班据点 19人丧生
 
 <div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92589718.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>afp_tickers</em></p>
 
@@ -80,12 +58,6 @@
 
 塔拉声称，这些据点是由巴基斯坦塔利班在使用。
 
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-
----
 ### 韩国174个公共机构将迁往地方　央行员工走上街头抗议
 
 *2026-12-23 13:50｜更新：2026-12-23 14:05｜SWI swissinfo.ch*
@@ -108,10 +80,6 @@
 
 韩国总统李在明则驳斥央行的反对意见。他在社群平台X发文表示：「韩国银行长期以来主张，公共及行政机构有必要迁出首都圈，但如今若说『除了我以外，其他机构都该搬』，民众恐怕会觉得奇怪。」
 
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
 ### 与那国岛邻近台湾战略地位重要　日本加强防卫部署增
 
 *2026-12-23 09:50｜更新：2026-12-23 10:06｜SWI swissinfo.ch*
@@ -138,10 +106,6 @@
 
 部分居民主张，与那国岛应利用邻近台湾及中国的地理优势发展海事贸易，振兴地方经济，降低战争风险，而非过度依赖军事部署。
 
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
 ### 俄军耶诞停火前猛轰乌克兰　狂射近30枚弹道飞弹
 
 *2026-12-23 09:20｜更新：2026-12-23 10:06｜SWI swissinfo.ch*
@@ -170,10 +134,6 @@
 
 首次停火预定于基辅时间今晚11时1分（格林威治时间21时1分）生效。 过去的停火协议成效不一。泽伦斯基昨天与美国总统川普（Donald Trump）通话，强调必须确保这次停火成功。
 
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
 ### 瑞士向德国军工企业采购防空系统
 
 *2026-12-23 08:30｜SWI swissinfo.ch*
@@ -196,16 +156,8 @@
 
 信息来源： 联邦军备局新闻稿(英) 外部链接
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75"></div><p align="center"><em>符合JTI标准</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75"></div>
 
-相关内容: 瑞士资讯SWI swissinfo.ch得到新闻信任计划的认证
-
-您可以在这里找到读者与我们记者团队 正在讨论 交流的话题。
-
-请加入我们！如果您想就本文涉及的话题展开新的讨论，或者想向我们反映您发现的事实错误，请发邮件给我们： chinese@swissinfo.ch 。
-
-
----
 ### 日内瓦酒驾引发交通事故发生率居瑞士首位
 
 *2026-12-23 08:30｜SWI swissinfo.ch*
@@ -228,16 +180,8 @@
 
 好消息是，瑞士全国涉及酒驾的致命交通事故死亡人数几乎减半。2024年有33人死于此类事故，而2025年降至17人。其中沃州死亡人数最多，为5人；其次是阿尔高州3人，弗里堡州2人。伯尔尼州、巴塞尔乡村州、圣加仑州、索洛图恩州、提契诺州、瓦莱州和苏黎世州各发生了1起致命事故。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75"></div><p align="center"><em>符合JTI标准</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75"></div>
 
-相关内容: 瑞士资讯SWI swissinfo.ch得到新闻信任计划的认证
-
-您可以在这里找到读者与我们记者团队 正在讨论 交流的话题。
-
-请加入我们！如果您想就本文涉及的话题展开新的讨论，或者想向我们反映您发现的事实错误，请发邮件给我们： chinese@swissinfo.ch 。
-
-
----
 ### 多数瑞士大型企业未公开在各国纳税情况
 
 *2026-12-23 08:30｜更新：2026-12-23 16:03｜SWI swissinfo.ch*
@@ -256,18 +200,8 @@ Ethos基金会依据23项标准，对瑞士市场扩展指数(SMI Expanded Index
 
 欧盟的新规定有望提高企业的税务透明度。根据相关要求，许多瑞士大型企业必须在今年年底前首次公布按国家划分的税务报告。
 
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75"></div><p align="center"><em>符合JTI标准</em></p>
-
-相关内容: 瑞士资讯SWI swissinfo.ch得到新闻信任计划的认证
-
-您可以在这里找到读者与我们记者团队 正在讨论 交流的话题。
-
-请加入我们！如果您想就本文涉及的话题展开新的讨论，或者想向我们反映您发现的事实错误，请发邮件给我们： chinese@swissinfo.ch 。
-
-
----
 ### 对空椅子骂欧巴马成名场面 硬汉克林伊斯威特挺同婚也反战
 
 *2026-12-23 08:20｜更新：2026-12-23 08:40｜SWI swissinfo.ch*
@@ -326,10 +260,6 @@ Ethos基金会依据23项标准，对瑞士市场扩展指数(SMI Expanded Index
 
 不过，他分别从美国与日本双重视角，拍摄1945年第二次世界大战硫磺岛战役的两部电影计画，几乎获得了外界一致好评。
 
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
 ### 立陶宛防国安威胁 禁俄国与白俄公民军事设施附近置产
 
 *2026-12-23 08:05｜更新：2026-12-23 08:35｜SWI swissinfo.ch*
@@ -352,10 +282,6 @@ Ethos基金会依据23项标准，对瑞士市场扩展指数(SMI Expanded Index
 
 这项法案也限制与镇压行动或俄国侵乌有关的俄国与白俄个人及公司，在立陶宛进行文化与教育活动。
 
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
 ### 远离基辅　乌克兰家庭寻得安全感
 
 *2026-12-23 07:20｜更新：2026-12-23 07:40｜SWI swissinfo.ch*
@@ -374,10 +300,6 @@ Ethos基金会依据23项标准，对瑞士市场扩展指数(SMI Expanded Index
 
 基辅市当局提供给法新社的数据显示，今年已有248人在基辅遇袭身亡；俄罗斯2022年入侵以来，基辅累计593人丧生。
 
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
 ### 纽西兰市长威胁记者　承诺活动上不再饮酒
 
 *2026-12-23 07:20｜更新：2026-12-23 07:41｜SWI swissinfo.ch*
@@ -396,12 +318,6 @@ Ethos基金会依据23项标准，对瑞士市场扩展指数(SMI Expanded Index
 
 他说不会辞职，但誓言努力自我改进，并将请假到明年2月。
 
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-
----
 ### 孟加拉前部长遭判死刑　仍订机票返国
 
 *2026-12-23 07:20｜更新：2026-12-23 07:41｜SWI swissinfo.ch*
@@ -420,10 +336,6 @@ Ethos基金会依据23项标准，对瑞士市场扩展指数(SMI Expanded Index
 
 79岁的哈希纳2024年8月在示威者冲入她的官邸时，搭乘直升机逃往印度，结束15年的统治。
 
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
 ### 马拉度纳医疗团队6人有罪　最重判刑10年
 
 *2026-12-23 07:05｜更新：2026-12-23 07:41｜SWI swissinfo.ch*
@@ -444,10 +356,6 @@ Ethos基金会依据23项标准，对瑞士市场扩展指数(SMI Expanded Index
 
 所有被告都否认有不法行为，他们的律师主张，马拉度纳之死并非医疗疏失所致。6名被告都表示将提出上诉。
 
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
 ### 圣婴现象带来豪雨　玻利维亚洪灾酿35矿工受困
 
 *2026-12-23 06:50｜更新：2026-12-23 07:11｜SWI swissinfo.ch*
@@ -470,10 +378,6 @@ Ethos基金会依据23项标准，对瑞士市场扩展指数(SMI Expanded Index
 
 李维罗表示，这波豪雨是由「圣婴现象开始发展」所致，目前圣婴现象的强度尚未达到高峰。
 
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
 ### 英男对前王子安德鲁做出威胁行为　遭法院定罪
 
 *2026-12-23 06:50｜更新：2026-12-23 07:10｜SWI swissinfo.ch*
@@ -492,10 +396,6 @@ Ethos基金会依据23项标准，对瑞士市场扩展指数(SMI Expanded Index
 
 安德鲁描述，詹金逊在他位于英格兰东部的住处附近，先后徒步和开车追赶他的座车，看来构成「带有敌意的威胁」。安德鲁的住处位于英王的山均汉姆堡（Sandringham Estate）庄园内。
 
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
 ### 雪梨「孤儿耶诞派对」垃圾成堆　当局吁群众今年别在海滩狂欢
 
 *2026-12-23 06:50｜更新：2026-12-23 07:10｜SWI swissinfo.ch*
@@ -520,10 +420,6 @@ Ethos基金会依据23项标准，对瑞士市场扩展指数(SMI Expanded Index
 
 兰德威克市议会说，前来的人应该「把酒留在家里、使用公共厕所，并将垃圾丢进垃圾桶或自行带走」。
 
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
 ### 川普基金会购红十字会总部　拟扩白宫惹议
 
 *2026-12-23 06:35｜更新：2026-12-23 07:11｜SWI swissinfo.ch*
@@ -540,12 +436,6 @@ Ethos基金会依据23项标准，对瑞士市场扩展指数(SMI Expanded Index
 
 「这项收购的主要目的，是将这栋大楼纳入毗邻的白宫建筑群与设施，因为白宫，尤其是西厢，空间极为狭小，迫切需要大幅增加空间。」
 
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-
----
 ### 秘鲁连日豪雨　5天内第2起土石流酿31死逾百伤
 
 *2026-12-23 06:05｜更新：2026-12-23 06:35｜SWI swissinfo.ch*
@@ -578,15 +468,9 @@ Ethos基金会依据23项标准，对瑞士市场扩展指数(SMI Expanded Index
 
 秘鲁气象当局已发布警报，提醒中南部高地地区还会持续降雨。
 
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
 ### 纽时：伊朗无人机内惊见辉达晶片　美管制漏洞浮上台面
 
 *2026-12-23 05:50｜更新：2026-12-23 06:06｜SWI swissinfo.ch*
-
-纽时：伊朗无人机内惊见辉达晶片 美管制漏洞浮上台面
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92586956.jpg%3Fver%3D64001596&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
@@ -598,17 +482,9 @@ Ethos基金会依据23项标准，对瑞士市场扩展指数(SMI Expanded Index
 
 媒体先前报导，即使面临美国禁运，俄罗斯和中国军方仍取得了美国制晶片，凸显晶片走私问题日益严峻。
 
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-
----
 ### 韩国宣布迁出首尔计画　央行等174个机构将搬迁
 
 *2026-12-23 05:05｜更新：2026-12-23 05:35｜SWI swissinfo.ch*
-
-韩国宣布迁出首尔计画 央行等174个机构将搬迁
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92586914.jpg%3Fver%3D2b855927&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
@@ -622,12 +498,6 @@ Ethos基金会依据23项标准，对瑞士市场扩展指数(SMI Expanded Index
 
 这项计画涉及174个机构，将分别迁往全国各地城市，包括世宗市及沿海城市釜山。
 
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-
----
 ### 乌克兰人习惯空袭警报　战火下仍努力维持日常生活
 
 *2026-12-23 04:05｜更新：2026-12-23 04:30｜SWI swissinfo.ch*
@@ -664,15 +534,9 @@ Ethos基金会依据23项标准，对瑞士市场扩展指数(SMI Expanded Index
 
 她笑着说：「这是一个思考不太正常的人才会有的想法，但现在我们这些留在基辅的人，全都是这样。」
 
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
 ### 日本东京电车脱轨5伤　乘客沿铁轨徒步撤离
 
 *2026-12-23 03:50｜更新：2026-12-23 04:05｜SWI swissinfo.ch*
-
-日本东京电车脱轨5伤 乘客沿铁轨徒步撤离
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92586810.jpg%3Fver%3D3d346fbd&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
@@ -686,12 +550,6 @@ Ethos基金会依据23项标准，对瑞士市场扩展指数(SMI Expanded Index
 
 受到这起事故影响，截至上午10时45分，首都圈部分铁路仍暂停行驶，包含京成电铁押上线押上站至八广站区间、东京都营地下铁浅草线全线、京急线泉岳寺站至品川站区间。
 
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-
----
 ### 与以色列新总理会谈后　川普称无对伊朗动武计画
 
 *2026-12-23 01:50｜更新：2026-12-23 02:05｜SWI swissinfo.ch*
@@ -718,10 +576,6 @@ Ethos基金会依据23项标准，对瑞士市场扩展指数(SMI Expanded Index
 
 谈到以色列与叙利亚的紧张关系，川普说：「他们希望看到以色列撤出他们的土地…以色列会和叙利亚处得很好，我相当确定，而且…我相信以色列会将土地归还回去。」
 
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
 ### 日本调整安保战略　北韩警告恐成攻击目标
 
 *2026-12-23 00:35｜更新：2026-12-23 01:05｜SWI swissinfo.ch*
@@ -742,10 +596,6 @@ Ethos基金会依据23项标准，对瑞士市场扩展指数(SMI Expanded Index
 
 针对日本新版安全保障战略，北韩外交部发言人批评，日方企图将自身打造成军事大国，再次暴露对外侵略的危险野心。
 
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
 ### 美参院传唤防长赫格塞斯就伊朗战争作证
 
 *2026-12-22 22:20｜更新：2026-12-22 22:35｜SWI swissinfo.ch*
@@ -760,10 +610,6 @@ Ethos基金会依据23项标准，对瑞士市场扩展指数(SMI Expanded Index
 
 传唤信还提醒赫格塞斯「应准备说明，为何美国国防部未能针对一系列广泛的可预期状况拟定应变计画，包括伊朗对荷莫兹海峡的封锁，及对美国和盟邦与伙伴的设施采取报复」。
 
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
 ### SpaceX顺利回收星舰上节太空船
 
 *2026-12-22 22:20｜更新：2026-12-22 22:35｜SWI swissinfo.ch*
@@ -784,10 +630,6 @@ SpaceX直播画面显示，这艘庞大的星舰火箭缓缓下降，稳稳停�
 
 多年以来，使用一次性及部分重复使用的火箭是这个产业的常态。
 
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
 ### 以色列新总理艾森科特访美　寻求与川普交好并挽回支持度
 
 *2026-12-22 15:50｜更新：2026-12-22 16:05｜SWI swissinfo.ch*
@@ -808,10 +650,6 @@ SpaceX直播画面显示，这艘庞大的星舰火箭缓缓下降，稳稳停�
 
 「这是我们的首要目标，理由很简单：伊朗的目标之一就是摧毁以色列国。因此，在这件事上，我们绝不妥协。」
 
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
 ### 塞尔维亚大爆炸增至20死　俄驳涉案指控
 
 *2026-12-22 15:05｜更新：2026-12-22 15:35｜SWI swissinfo.ch*
@@ -836,10 +674,6 @@ SpaceX直播画面显示，这艘庞大的星舰火箭缓缓下降，稳稳停�
 
 塞尔维亚也寻求国际协助，欧盟司法合作机构「欧洲检察署」（Eurojust）已派遣专家赴当地执行任务。
 
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
 ### 墨小说家罗德里格斯写饮血杀人魔　被控启发犯罪遭逮
 
 *2026-12-22 14:05｜更新：2026-12-22 14:36｜SWI swissinfo.ch*
@@ -864,10 +698,6 @@ SpaceX直播画面显示，这艘庞大的星舰火箭缓缓下降，稳稳停�
 
 根据墨西哥当局资料，今年1月至10月，墨西哥共有1826名女性遭谋杀，其中79人是在哈里斯科州遇害。
 
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
 ### 马来西亚首相安华拒绝解散国会呼吁
 
 *2026-12-22 13:50｜更新：2026-12-22 14:10｜SWI swissinfo.ch*
@@ -884,12 +714,6 @@ SpaceX直播画面显示，这艘庞大的星舰火箭缓缓下降，稳稳停�
 
 安华在脸书（Facebook）发文表示：「国会任期在届满前不会提前解散，政府也将完整执政5年。」
 
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-
----
 ### 伊朗控美无人机攻击酿4死　德黑兰附近传科学家命丧汽车爆炸案
 
 *2026-12-22 11:50｜更新：2026-12-22 12:06｜SWI swissinfo.ch*
@@ -920,15 +744,9 @@ SpaceX直播画面显示，这艘庞大的星舰火箭缓缓下降，稳稳停�
 
 近几个月来，美国与以色列指控伊朗正在研发所谓的「脏弹」，也就是掺有化学或放射性物质的传统爆裂物。
 
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
 ### 叶门青年运动：沙乌地空袭营地　酿13死18伤
 
 *2026-12-22 11:20｜更新：2026-12-22 11:36｜SWI swissinfo.ch*
-
-叶门青年运动：沙乌地空袭营地 酿13死18伤
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92583591.jpg%3Fver%3D50d73032&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
@@ -936,17 +754,9 @@ SpaceX直播画面显示，这艘庞大的星舰火箭缓缓下降，稳稳停�
 
 青年运动卫生部发言人阿拉斯巴希（Anees Alasbahi）说：「沙乌地敌机对阿法德比拉尔（Ahfad Bilal）营地发动空袭…造成13名国民丧生，另有18人受伤，伤者包括妇女和儿童。」
 
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-
----
 ### 海事机构：天然气运输船在阿联外海遭不明物击中
 
 *2026-12-22 10:35｜更新：2026-12-22 11:05｜SWI swissinfo.ch*
-
-海事机构：天然气运输船在阿联外海遭不明物击中
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92583343.jpg%3Fver%3D77d778dc&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
@@ -958,12 +768,6 @@ SpaceX直播画面显示，这艘庞大的星舰火箭缓缓下降，稳稳停�
 
 伊朗一直试图限制船舶通行这条战略水道，并锁定在美国保护下、行经伊朗认定未经授权航线的船只发动攻击。
 
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-
----
 ### 美通过立法收紧晶片出口管制　中国扬言反制
 
 *2026-12-22 09:35｜更新：2026-12-22 10:05｜SWI swissinfo.ch*
@@ -1006,15 +810,9 @@ SpaceX直播画面显示，这艘庞大的星舰火箭缓缓下降，稳稳停�
 
 荷兰半导体设备巨头艾司摩尔（ASML）是全球晶片生产的关键要角，势必将受到这项立法的重大冲击。
 
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
 ### 消息人士：在伊拉克遇害伊朗人是革命卫队成员
 
 *2026-12-22 09:35｜更新：2026-12-22 10:06｜SWI swissinfo.ch*
-
-消息人士：在伊拉克遇害伊朗人是革命卫队成员
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92582862.jpg%3Fver%3D1c2dc47d&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
@@ -1026,17 +824,9 @@ SpaceX直播画面显示，这艘庞大的星舰火箭缓缓下降，稳稳停�
 
 另有一名伊拉克安全消息人士及一名政界消息人士也向法新社表示，这些伊朗人是伊朗革命卫队成员。
 
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-
----
 ### 港媒：苹果日报创办人黎智英因病住院　情况不明
 
 *2026-12-22 09:20｜更新：2026-12-22 09:35｜SWI swissinfo.ch*
-
-港媒：苹果日报创办人黎智英因病住院 情况不明
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92582632.jpg%3Fver%3Dc6f47d5b&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
@@ -1048,12 +838,6 @@ SpaceX直播画面显示，这艘庞大的星舰火箭缓缓下降，稳稳停�
 
 据报，黎智英正在港岛玛丽医院（Queen Mary Hospital）接受治疗。法新社记者在这家医院入口附近看见警车及便衣员警。 黎智英遭判的刑期，是港区国安法实施以来最重的刑罚，引发国际谴责。
 
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-
----
 ### 美进口无烟煤100%关税2027年初生效　台湾等国上限15%
 
 *2026-12-22 08:50｜更新：2026-12-22 09:05｜SWI swissinfo.ch*
@@ -1070,10 +854,6 @@ SpaceX直播画面显示，这艘庞大的星舰火箭缓缓下降，稳稳停�
 
 美国本身也出口无烟煤。美国商务部基于国家安全理由展开调查后，美方于今天采取这项措施。商务部指控，向美国出口无烟煤的国家涉及不公平贸易及劳动行为。
 
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
 ### 苏黎世州政府反对全面禁止智能眼镜
 
 *2026-12-22 08:30｜SWI swissinfo.ch*
@@ -1098,16 +878,8 @@ SpaceX直播画面显示，这艘庞大的星舰火箭缓缓下降，稳稳停�
 
 州政府同时表示，在健身中心、诊所、托儿所等私人经营场所也没必要一概禁止智能眼镜。经营者可行使场所管理权，自行制定及实施相关规定。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75"></div><p align="center"><em>符合JTI标准</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fchi%2Fwp-content%2Fthemes%2Fswissinfo-theme%2Fassets%2Fjti-certification.png&q=75"></div>
 
-相关内容: 瑞士资讯SWI swissinfo.ch得到新闻信任计划的认证
-
-您可以在这里找到读者与我们记者团队 正在讨论 交流的话题。
-
-请加入我们！如果您想就本文涉及的话题展开新的讨论，或者想向我们反映您发现的事实错误，请发邮件给我们： chinese@swissinfo.ch 。
-
-
----
 ### 传美要韩国撤换公平交易委员会主席换美韩峰会　首尔驳斥
 
 *2026-12-22 07:20｜更新：2026-12-22 07:36｜SWI swissinfo.ch*
@@ -1130,10 +902,6 @@ SpaceX直播画面显示，这艘庞大的星舰火箭缓缓下降，稳稳停�
 
 美国国会议员先前在信函中指控韩国歧视酷澎，引发近百名韩国议员发声，谴责美国政界人士施加「不当压力」。
 
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
 ### 澳洲连遭骇客攻击 情报官员称境外犯罪分子犯案
 
 *2026-12-22 07:20｜更新：2026-12-22 07:36｜SWI swissinfo.ch*
@@ -1166,10 +934,6 @@ SpaceX直播画面显示，这艘庞大的星舰火箭缓缓下降，稳稳停�
 
 布莱德夏说：「银行并未被骇。」她并补充，先前导致澳洲国民银行（National Australia Bank）网路服务停摆数小时的阻断服务攻击，并未造成资料外泄。
 
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
 ### 马斯克送耶诞礼 920万美国儿童收到2股SpaceX股票
 
 *2026-12-22 07:05｜更新：2026-12-22 07:35｜SWI swissinfo.ch*
@@ -1198,10 +962,6 @@ SpaceX股价今天收在每股151.77美元。
 
 马斯克表示，随着更多家长为子女启用帐户，SpaceX与他个人每月将持续分批发放股票。
 
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
 ### 英男下药妻子邀网友性侵 判刑至少24年
 
 *2026-12-22 07:05｜更新：2026-12-22 07:36｜SWI swissinfo.ch*
@@ -1222,10 +982,6 @@ SpaceX股价今天收在每股151.77美元。
 
 这起案件与法国毕立可案相似。法国女子吉赛尔．毕立可（Gisele Pelicot）的丈夫多明尼克．毕立可（Dominique Pelicot）也是下药后邀请其他男子性侵她，相关被告后来遭判有罪。
 
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
 ### 格陵兰总理一度忧遭美军逮捕 曾拟应变计画保政府运作
 
 *2026-12-22 07:05｜更新：2026-12-22 07:36｜SWI swissinfo.ch*
@@ -1254,10 +1010,6 @@ SpaceX股价今天收在每股151.77美元。
 
 根据协议，美国获准在格陵兰兴建两座军事基地，同时禁止欧盟与北约以外的国家涉足当地战略领域，藉此阻止中国或俄罗斯透过投资在格陵兰建立经济据点。
 
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
 ### 北韩劳动党年终会议落幕 金正恩矢言强化核武力量
 
 *2026-12-22 07:05｜更新：2026-12-22 07:36｜SWI swissinfo.ch*
@@ -1292,10 +1044,6 @@ SpaceX股价今天收在每股151.77美元。
 
 国际原子能总署（IAEA）署长葛罗西（Rafael Grossi）本月表示，北韩核弹头数量估计已接近100枚。平壤先前曾对此提出异议，称这项评估并不准确，但未透露其核武库的实际规模。
 
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
 ### 伊朗异议人士 斯德哥尔摩郊区遇枪击未受伤
 
 *2026-12-22 06:50｜更新：2026-12-22 07:05｜SWI swissinfo.ch*
@@ -1314,15 +1062,9 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 瑞典国内情报机构「瑞典安全局」（Swedish Security Service）新闻发言人史文森（Jonathan Svensson）表示获悉此事，但案件正由警方侦办。
 
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多
-
-
----
 ### 美指控中共代理人扩大影响力　对拉美及加勒比海9人祭签证限制
 
 *2026-12-22 06:05｜更新：2026-12-22 06:36｜SWI swissinfo.ch*
-
-美指控中共代理人扩大影响力 对拉美及加勒比海9人祭签证限制
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92581720.jpg%3Fver%3Dec1bf1f3&q=75"></div><p align="center"><em>afp_tickers</em></p>
 
@@ -1334,12 +1076,6 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 
 海因兹今天在记者会上否认相关指控，称这些说法是「诽谤」，并要求美方提出证据。他表示，自己从政以来从未收受任何贿赂，并要求卢比欧及其他官员公开指出他涉嫌的不法行为。
 
-在 Google 上优先显示 Swissinfo
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。
-
-
----
 ### 纽西兰城市官员提议大规模屠杀天鹅　引发众怒
 
 *2026-12-22 05:35｜更新：2026-12-22 06:05｜SWI swissinfo.ch*
@@ -1361,5 +1097,3 @@ NCRI的代表指出，当时这名支持者正坐在房间内，有人隔着窗�
 韦雷塔表示：「这些天鹅是有知觉的个体，拥有自己的生命、家庭与社会连结。」
 
 邱顿今天告诉纽西兰国家广播电台（RNZ），电子邮件中引述的内容「听起来很耳熟」，不过他仍认为「天鹅有它们的容身之处，但目前那个地方不是塔玛基大道（Tamaki Drive），过去也从来不是」。他也驳斥动保人士的「觉醒主义」，并称当地海滨的天鹅粪便「多得过分」。
-
-在 Google 搜索结果中查看更多 Swissinfo 报道。 了解更多

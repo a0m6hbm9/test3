@@ -8,24 +8,8 @@ fatfooter Start fatfooter End footer Start footer End
 
 ►﻿天之桂貢糖誠徵學徒、地點（西浦頭） 有意者請洽：082-320204 月薪32,000元起、享有勞健保﻿﻿►自助餐要徵炒菜人員，薪四萬起 082-338606、0930-114-320﻿﻿►旺達鴻沙美加油站計時工作人員數名 時薪196元起， 意者請親洽金沙鎮環島北路四段569號， 355678莊小姐
 
-正義教學參觀《Show Time》 多元情境展現學習力
-
-全國語文競賽再傳捷報 城中台語讀者劇場特優三連霸
-
-陳玉珍公布第二位副縣長人選 許慧婷獲延攬入團隊
-
-技術支援金門農業40餘年 張定霖獲頒榮譽縣民證
-
-金門縣五合一地方公職人員選舉結果 陳玉珍當選縣長 19席議員中10人順利連任 新任議員9位
-
-持金門縣身分證掛三總門診 掛號費降至10元
-
-20年經典不朽 金酒推出4.5公升紅標金箔高粱酒
-
 標籤：金城幼兒園踩街有模有樣
 
-
----
 ### -光之路線串聯沙美商圈 以視覺設計營造夜遊風貌
 
 *2026-12-18*
@@ -36,8 +20,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：金城幼兒園踩街有模有樣
 
-
----
 ### -藝術轉化戰地史蹟 城中范佳莉全民國防教案四連莊
 
 *2026-12-18*
@@ -50,8 +32,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：金城幼兒園踩街有模有樣
 
-
----
 ### -湖小足球隊首戰八人制賽事 勇奪全國殿軍創隊史佳績
 
 *2026-12-18*
@@ -64,8 +44,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：金城幼兒園踩街有模有樣
 
-
----
 ### -國際木球賽13國齊聚推桿 羅傑奪冠、雙蕭摘銀金門爭光
 
 *2026-12-17*
@@ -78,8 +56,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：金城幼兒園踩街有模有樣
 
-
----
 ### -保警許燕鈞、義警洪天榮列全國績優 獲警政署表揚
 
 *2026-12-13*
@@ -92,8 +68,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：金城幼兒園踩街有模有樣
 
-
----
 ### -消防局建構高齡安全防護網 獲頒無礙獎殊榮
 
 *2026-12-12*
@@ -106,8 +80,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：金城幼兒園踩街有模有樣
 
-
----
 ### -守護交通安全有功　楊閎宇、吳再發獲頒金安獎
 
 *2026-12-12*
@@ -120,8 +92,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：金城幼兒園踩街有模有樣
 
-
----
 ### -交通部金安獎頒獎 本縣獲緊急醫療救護分組第一
 
 *2026-12-11*
@@ -134,8 +104,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：金城幼兒園踩街有模有樣
 
-
----
 ### -獅藝精湛！　中正國小舞獅隊全國民俗匯演奪特優
 
 *2026-12-11*
@@ -150,8 +118,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：金城幼兒園踩街有模有樣
 
-
----
 ### -至高榮譽 金門酒廠獲IWSC中式白酒年度最佳蒸餾廠
 
 *2026-12-03*
@@ -164,8 +130,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：金城幼兒園踩街有模有樣
 
-
----
 ### -全縣國中英語演說 城中洪沛歆第一
 
 *2026-12-01*
@@ -180,8 +144,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：金城幼兒園踩街有模有樣
 
-
----
 ### -正義教學參觀《Show Time》 多元情境展現學習力
 
 *2026-12-24*
@@ -194,8 +156,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：花蛤季今晚歌唱決賽
 
-
----
 ### -全國語文競賽再傳捷報 城中台語讀者劇場特優三連霸
 
 *2026-12-24*
@@ -208,8 +168,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：花蛤季今晚歌唱決賽
 
-
----
 ### -《金門瞭望》新人新氣象 期待新金門
 
 *2026-12-24*
@@ -222,8 +180,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：花蛤季今晚歌唱決賽
 
-
----
 ### -陳玉珍公布第二位副縣長人選　許慧婷獲延攬入團隊
 
 *2026-12-24*
@@ -236,8 +192,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：花蛤季今晚歌唱決賽
 
-
----
 ### -技術支援金門農業40餘年 張定霖獲頒榮譽縣民證
 
 *2026-12-24*
@@ -250,8 +204,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：花蛤季今晚歌唱決賽
 
-
----
 ### -金門縣五合一地方公職人員選舉結果 陳玉珍當選縣長 19席議員中10人順利連任 新任議員9位
 
 *2026-11-29*
@@ -262,8 +214,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：花蛤季今晚歌唱決賽
 
-
----
 ### -持金門縣身分證掛三總門診 掛號費降至10元
 
 *2026-11-25*
@@ -276,8 +226,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：金城幼兒園踩街有模有樣
 
-
----
 ### -20年經典不朽 金酒推出4.5公升紅標金箔高粱酒
 
 *2026-11-26*
@@ -292,8 +240,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：金城幼兒園踩街有模有樣
 
-
----
 ### -縣府推動跨島交通互惠 打造離島新生活 金澎馬三縣116年元旦起相互免費搭公車 提升交通便利性並促進觀光交流
 
 *2026-12-24*
@@ -308,8 +254,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：花蛤季今晚歌唱決賽
 
-
----
 ### -老兵返金帶動冬季觀光　金門召集令創造2.54億觀光產值
 
 *2026-12-24*
@@ -322,8 +266,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：花蛤季今晚歌唱決賽
 
-
----
 ### -雙北金同會送暖加菜金　中正鼓吹隊赴臺演出獲鼓勵
 
 *2026-12-24*
@@ -336,8 +278,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：花蛤季今晚歌唱決賽
 
-
----
 ### -獎勵生育 金沙鎮每名新生兒可申領5萬元
 
 *2026-12-24*
@@ -352,8 +292,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：花蛤季今晚歌唱決賽
 
-
----
 ### -金大聖誕點燈 吉羊燈飾、8公尺聖誕樹繽紛校園
 
 *2026-12-24*
@@ -366,8 +304,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：花蛤季今晚歌唱決賽
 
-
----
 ### -機車免費健檢本月底截止　監理站籲車主把握時間
 
 *2026-12-24*
@@ -376,8 +312,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：花蛤季今晚歌唱決賽
 
-
----
 ### -長青會搓紫米湯圓 以諧音祝福子孫滿堂
 
 *2026-12-24*
@@ -390,8 +324,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：花蛤季今晚歌唱決賽
 
-
----
 ### -承先啟後 期待珍愛金門打造幸福島嶼
 
 *2026-12-24*
@@ -400,8 +332,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：論閩南建築專用區陽明地區案
 
-
----
 ### -以「前瞻科技、大健康與友善招商」開創金門新未來
 
 *2026-12-23*
@@ -410,8 +340,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：論閩南建築專用區陽明地區案
 
-
----
 ### -金門、花蓮農特產合作的新希望
 
 *2026-12-22*
@@ -420,8 +348,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：論閩南建築專用區陽明地區案
 
-
----
 ### -金門醫療在地化走向醫療平權
 
 *2026-12-21*
@@ -430,8 +356,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：論閩南建築專用區陽明地區案
 
-
----
 ### -制度走偏侵蝕國教 廢校事會議此其時
 
 *2026-12-20*
@@ -440,8 +364,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：論閩南建築專用區陽明地區案
 
-
----
 ### -開創國家文化資產氣候調適的金門典範
 
 *2026-12-19*
@@ -450,8 +372,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：論閩南建築專用區陽明地區案
 
-
----
 ### -時屆冬日須防火
 
 *2026-12-18*
@@ -460,8 +380,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：論閩南建築專用區陽明地區案
 
-
----
 ### -歲末天寒 金門年長榮民更需送暖關懷
 
 *2026-12-17*
@@ -470,8 +388,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：論閩南建築專用區陽明地區案
 
-
----
 ### -金門應借助台商資源打造兩岸經濟新平台
 
 *2026-12-16*
@@ -480,8 +396,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：論閩南建築專用區陽明地區案
 
-
----
 ### -響應「綠時尚」少買幾件衣服
 
 *2026-12-15*
@@ -490,8 +404,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：論閩南建築專用區陽明地區案
 
-
----
 ### -續修地方史志 為金門留下時代記憶
 
 *2026-12-14*
@@ -500,8 +412,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：論閩南建築專用區陽明地區案
 
-
----
 ### -喜見政府建立地方永續旅宿分級認證制度
 
 *2026-12-13*
@@ -510,8 +420,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：論閩南建築專用區陽明地區案
 
-
----
 ### -《聖經》中的女子 〈創世紀〉Eve厄娃、Sarah撒辣、Rebecca黎貝加、Rachel辣黑耳
 
 *2026-12-24*
@@ -520,8 +428,6 @@ Eve 厄娃 天主說：「人單獨不好，我要給他造個與他相稱的助
 
 標籤：那幢大樓
 
-
----
 ### -髮祭
 
 *2026-12-24*
@@ -532,24 +438,8 @@ fatfooter Start fatfooter End footer Start footer End
 
 滾滾紅塵，風乾成詩在青絲上演著風花、雪月……髮，無心不識紅塵哀喜心，有情滿泊紅塵滄桑似無心，卻有情回首，紅塵依舊滾滾剪斷紅塵塵封青絲的，夢夢中，吟唱歲月奼紫嫣紅而夢，猶酩酊叩問天涯，海角是否依然追尋一片雲或者流浪，天涯？（稿費贈金門家扶）
 
-正義教學參觀《Show Time》 多元情境展現學習力
-
-全國語文競賽再傳捷報 城中台語讀者劇場特優三連霸
-
-陳玉珍公布第二位副縣長人選 許慧婷獲延攬入團隊
-
-技術支援金門農業40餘年 張定霖獲頒榮譽縣民證
-
-金門縣五合一地方公職人員選舉結果 陳玉珍當選縣長 19席議員中10人順利連任 新任議員9位
-
-持金門縣身分證掛三總門診 掛號費降至10元
-
-20年經典不朽 金酒推出4.5公升紅標金箔高粱酒
-
 標籤：那幢大樓
 
-
----
 ### -【小說連載】胭脂與泥土
 
 *2026-12-24*
@@ -558,8 +448,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：那幢大樓
 
-
----
 ### -起床囉
 
 *2026-12-24*
@@ -568,8 +456,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：那幢大樓
 
-
----
 ### -【武俠小說篇】酷斯拉門派 絕世高手的傳奇
 
 *2026-12-23*
@@ -578,8 +464,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：那幢大樓
 
-
----
 ### -【小說連載】 胭脂與泥土
 
 *2026-12-23*
@@ -588,8 +472,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：那幢大樓
 
-
----
 ### -急診室的奇蹟
 
 *2026-12-23*
@@ -598,8 +480,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：那幢大樓
 
-
----
 ### -東歐漫行：布拉格與布達佩斯的日子
 
 *2026-12-22*
@@ -608,8 +488,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：那幢大樓
 
-
----
 ### -【小說連載】胭脂與泥土
 
 *2026-12-22*
@@ -618,8 +496,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：那幢大樓
 
-
----
 ### -回首軍醫過往與同鄉情
 
 *2026-12-22*
@@ -628,8 +504,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：那幢大樓
 
-
----
 ### -回首軍醫過往與同鄉情
 
 *2026-12-21*
@@ -638,8 +512,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：那幢大樓
 
-
----
 ### -都市母鳩親力親為育雛鳥
 
 *2026-12-21*
@@ -648,8 +520,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：那幢大樓
 
-
----
 ### -啟建「千臂千缽文殊菩薩聖像」無量殊勝功德
 
 *2026-12-15*
@@ -658,8 +528,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：親情喚起81歲高齡老母親堅韌的生命力之我見
 
-
----
 ### -火刺木 生態獨特性別具一格
 
 *2026-12-11*
@@ -668,8 +536,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：親情喚起81歲高齡老母親堅韌的生命力之我見
 
-
----
 ### -金門的自然生態還能承受多少開發？
 
 *2026-12-01*
@@ -678,8 +544,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：親情喚起81歲高齡老母親堅韌的生命力之我見
 
-
----
 ### -安石榴 所羅門王的王冠
 
 *2026-11-27*
@@ -688,8 +552,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：親情喚起81歲高齡老母親堅韌的生命力之我見
 
-
----
 ### -松山寸土寸金 離島分秒是命─一個金門人看松山機場遷建
 
 *2026-11-17*
@@ -698,8 +560,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：親情喚起81歲高齡老母親堅韌的生命力之我見
 
-
----
 ### -美人樹 滿樹嬌艷令人酩酊
 
 *2026-11-13*
@@ -708,8 +568,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：親情喚起81歲高齡老母親堅韌的生命力之我見
 
-
----
 ### -松山機場遷建，不能沒有金門人的聲音
 
 *2026-11-03*
@@ -718,8 +576,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：親情喚起81歲高齡老母親堅韌的生命力之我見
 
-
----
 ### -親師生間要和諧首重敬師
 
 *2026-11-03*
@@ -728,8 +584,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：親情喚起81歲高齡老母親堅韌的生命力之我見
 
-
----
 ### -烏桕 豔紅冬葉赤於楓
 
 *2026-10-23*
@@ -738,8 +592,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：親情喚起81歲高齡老母親堅韌的生命力之我見
 
-
----
 ### -探索閩南文化與金門觀光結合的新方向
 
 *2026-10-20*
@@ -748,8 +600,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：親情喚起81歲高齡老母親堅韌的生命力之我見
 
-
----
 ### -台灣欒樹 秋季賞樹正當時
 
 *2026-10-09*
@@ -758,8 +608,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：親情喚起81歲高齡老母親堅韌的生命力之我見
 
-
----
 ### -談分享
 
 *2026-10-06*
@@ -768,8 +616,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：親情喚起81歲高齡老母親堅韌的生命力之我見
 
-
----
 ### -柔佛八縣攜手搓湯圓　逾六十萬粒凝聚南洋鄉情 金同廈會館婦女組熱情響應
 
 *2026-12-24*
@@ -782,8 +628,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：遠見雜誌「2015縣市長施政滿意度調查」金門縣長陳福海獲評為「五星縣長」
 
-
----
 ### -【南洋文化小百科】馬來西亞華人如何過冬至？
 
 *2026-12-24*
@@ -792,8 +636,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：遠見雜誌「2015縣市長施政滿意度調查」金門縣長陳福海獲評為「五星縣長」
 
-
----
 ### -《僑鄉青年》馬來西亞26名青年赴臺觀摩　展開14天文化與教育探索之旅
 
 *2026-12-24*
@@ -804,8 +646,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：遠見雜誌「2015縣市長施政滿意度調查」金門縣長陳福海獲評為「五星縣長」
 
-
----
 ### -雪蘭莪金門會館歡慶創會80週年　逾1600名海內外鄉親齊聚傳承金門情
 
 *2026-12-17*
@@ -816,8 +656,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：遠見雜誌「2015縣市長施政滿意度調查」金門縣長陳福海獲評為「五星縣長」
 
-
----
 ### -雪蘭莪金門會館歡慶80週年 連玉蘋大使致贈賀軸祝福鄉誼長青
 
 *2026-12-17*
@@ -830,8 +668,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：遠見雜誌「2015縣市長施政滿意度調查」金門縣長陳福海獲評為「五星縣長」
 
-
----
 ### -馬來西亞35名華文獨中教師赴臺研習 深化臺馬教育交流
 
 *2026-12-10*
@@ -844,8 +680,6 @@ fatfooter Start fatfooter End footer Start footer End
 
 標籤：遠見雜誌「2015縣市長施政滿意度調查」金門縣長陳福海獲評為「五星縣長」
 
-
----
 ### -《僑鄉僑情》北市進出口公會與越南臺商總會締盟 攜手拓展東協市場 全球第200個姐妹會　深化海外臺商產業交流與合作
 
 *2026-12-10*
@@ -858,8 +692,6 @@ IEAT黃文榮秘書長（左二)率團赴越南締盟，與越南台商總會鄧
 
 標籤：遠見雜誌「2015縣市長施政滿意度調查」金門縣長陳福海獲評為「五星縣長」
 
-
----
 ### -新加坡浯江公會慶祝李府王爺千秋 虔誠上香祈願鄉親安康
 
 *2026-12-10*
@@ -872,8 +704,6 @@ IEAT黃文榮秘書長（左二)率團赴越南締盟，與越南台商總會鄧
 
 標籤：遠見雜誌「2015縣市長施政滿意度調查」金門縣長陳福海獲評為「五星縣長」
 
-
----
 ### -《僑鄉僑情》世界閩南文化節首登新加坡 從百年會館看見金門僑鄉文化的傳承
 
 *2026-12-03*
@@ -886,8 +716,6 @@ IEAT黃文榮秘書長（左二)率團赴越南締盟，與越南台商總會鄧
 
 標籤：遠見雜誌「2015縣市長施政滿意度調查」金門縣長陳福海獲評為「五星縣長」
 
-
----
 ### -柔佛州金同廈會館推動文史館永續經營 為下一代留下跨越海洋的僑鄉記憶
 
 *2026-12-03*
@@ -900,8 +728,6 @@ IEAT黃文榮秘書長（左二)率團赴越南締盟，與越南台商總會鄧
 
 標籤：遠見雜誌「2015縣市長施政滿意度調查」金門縣長陳福海獲評為「五星縣長」
 
-
----
 ### -從1937年離鄉到2026年攜孫尋根 新加坡作家李寧強三代返金祭祖傳承家族記憶
 
 *2026-11-26*
@@ -914,8 +740,6 @@ IEAT黃文榮秘書長（左二)率團赴越南締盟，與越南台商總會鄧
 
 標籤：遠見雜誌「2015縣市長施政滿意度調查」金門縣長陳福海獲評為「五星縣長」
 
-
----
 ### -新加坡金門會館攜手白橋社區舉辦樂齡午餐聯誼 青年義工參與服務傳遞溫情
 
 *2026-11-26*

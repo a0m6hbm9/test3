@@ -18,13 +18,9 @@
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
-
----
 ### 柬埔寨与中国承诺深化全面战略合作伙伴关系
 
 *2026-12-23｜Agence Kampuchea Presse - AKP*
-
-柬埔寨与中国承诺深化全面战略合作伙伴关系
 
 柬埔寨和中国重申，双方将进一步深化双边合作，加强两国长期友好关系，并承诺在各重点领域扩大务实合作。 这一承诺是在2026年12月22日下午，柬埔寨王国首相洪玛奈亲王（Samdech Moha Borvor Thipadei Hun Manet）与中共中央政治局常委、全国政协主席王沪宁阁下在和平大厦举行会晤时作出的。
 
@@ -42,17 +38,11 @@
 
 关于柬埔寨与泰国边境局势，洪玛奈亲王重申，柬埔寨致力于通过和平方式解决相关问题，并以国际法为基础，遵循两国现有协议。
 
-中文编译：英淑萍 (IM SOPHEAP)
-
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
-
----
 ### 洪森亲王与王沪宁阁下对柬中经贸合作持续增长表示欢迎
 
 *2026-12-23｜Agence Kampuchea Presse - AKP*
-
-洪森亲王与王沪宁阁下对柬中经贸合作持续增长表示欢迎
 
 柬埔寨和中国对两国经贸合作持续稳步增长表示满意。2026年前11个月，双边贸易额已超过200亿美元。 周二晚间，柬埔寨参议院主席兼柬埔寨人民党（CPP）主席洪森亲王（Samdech Akka Moha Sena Padei Techo Hun Sen）与中共中央政治局常委、全国政协主席王沪宁阁下在金边参议院大厦举行双边会晤，双方就两国关系发展取得的进展进行了讨论。
 
@@ -66,17 +56,11 @@
 
 此次访问预计将为两国立法机构和政治协商机构之间的合作注入新的动力，进一步深化两国全面战略合作伙伴关系和议会交往，同时有助于推动柬埔寨议会外交，并为促进地区及世界的和平、稳定与可持续发展作出贡献。
 
-中文编译：英淑萍 (IM SOPHEAP)
-
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
-
----
 ### 柬埔寨与中国立法机构领导人重申两国牢不可破的铁杆友谊
 
 *2026-12-23｜Agence Kampuchea Presse - AKP*
-
-柬埔寨与中国立法机构领导人重申两国牢不可破的铁杆友谊
 
 柬埔寨和中国立法机构领导人重申，无论国际形势如何变化，两国之间的铁杆友谊始终牢固，在任何情况下都不会被破坏。 这一共识是在周二举行的工作会晤中达成的。柬埔寨国会主席、尊贵的昆索达丽亲王阁下（Samdech Moha Rathsapheathika Thipadei Khuon Sudary）会见了中共中央政治局常委、全国政协主席王沪宁阁下。 应柬埔寨参议院主席、尊贵的洪森亲王（Samdech Akka Moha Sena Padei Techo Hun Sen）邀请，王沪宁阁下正在柬埔寨进行为期两天的正式友好访问。
 
@@ -90,17 +74,11 @@
 
 关于柬埔寨与泰国边境问题，昆索达丽亲王阁下感谢中国为柬泰双方达成停火协议所作出的斡旋努力。该协议于2025年12月通过《抚仙共识》达成，结束了武装冲突，并恢复了边境地区的和平。 王沪宁阁下重申，中国将继续发挥斡旋作用，帮助柬埔寨和泰国通过和平方式解决分歧，推动边境地区恢复正常秩序。
 
-中文编译：英淑萍 (IM SOPHEAP)
-
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
-
----
 ### 柬埔寨重申依据国际法维护柬泰边界的坚定承诺
 
 *2026-12-21｜Agence Kampuchea Presse - AKP*
-
-柬埔寨重申依据国际法维护柬泰边界的坚定承诺
 
 柬新社 金边， 2026 年 12 月 21 日
 
@@ -116,17 +94,11 @@
 
 她补充说，柬埔寨政府将继续主张通过对话和双边机制，以和平方式解决边界争端，并遵循国际法及联合边界委员会（JBC）的职权范围。
 
-中文编译 : 英淑萍 （ Im Sopheap ）
-
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
-
----
 ### 参议院主席呼吁柬埔寨女性企业家助力维护政治和宏观经济稳定
 
 *2026-12-21｜Agence Kampuchea Presse - AKP*
-
-参议院主席呼吁柬埔寨女性企业家助力维护政治和宏观经济稳定
 
 柬新社 金边， 2026 年 12 月 21 日
 
@@ -158,12 +130,8 @@
 
 第四，洪森亲王表示，掌握权力的人必须努力维护和巩固权力。他进一步解释说，这种权力来源于人民的支持，而领导人只有通过为人民做好事、切实服务人民，才能赢得人民的支持。
 
-中文编译 : 英淑萍 （ Im Sopheap ）
-
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
-
----
 ### 柬埔寨安排东盟观察团视察64号边界界碑
 
 *2026-12-21｜Agence Kampuchea Presse - AKP*
@@ -186,12 +154,8 @@
 
 该发言人表示，柬埔寨的目标是尽快改善当前局势，恢复正常秩序、和平与持久稳定。
 
-中文编译 : 英淑萍 （ Im Sopheap ）
-
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
-
----
 ### “柬埔寨制造”的这一年
 
 *2026-12-18｜Agence Kampuchea Presse - AKP*
@@ -218,13 +182,9 @@
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
-
----
 ### 中国最高政治顾问将于下周对柬埔寨进行正式友好访问
 
 *2026-12-18｜Agence Kampuchea Presse - AKP*
-
-中国最高政治顾问将于下周对柬埔寨进行正式友好访问
 
 柬新社 金边，2026年12月18日 -- 中共中央政治局常委、全国政协主席王沪宁阁下将率领高级别代表团，于2026年12月22日至23日对柬埔寨进行正式友好访问。
 
@@ -238,17 +198,11 @@
 
 此次访问还将有助于深化两国牢不可破的友谊、全面战略伙伴关系及议会合作，同时推动柬埔寨议会外交发展，并促进地区及世界的和平、稳定与可持续发展。
 
-中文编译: 英淑萍（Im Sopheap）
-
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
-
----
 ### 柬埔寨抗议泰国军方在格纳寺（K’nar Temple）的活动，要求立即停止
 
 *2026-12-18｜Agence Kampuchea Presse - AKP*
-
-柬埔寨抗议泰国军方在格纳寺（K’nar Temple）的活动，要求立即停止
 
 柬新社 金边，2026年12月18日 -- 柬埔寨文化艺术部强烈抗议泰国军方于12月17日在格纳寺（K’nar Temple）单方面开展的活动。该部指出，据报道，泰方组织并安排学生在该地点种植竹树，此举侵犯了柬埔寨的主权和领土完整。
 
@@ -260,17 +214,11 @@
 
 声明最后补充说，柬埔寨始终致力于通过对话、相互尊重、国际法以及既定的双边机制，以和平方式解决争端。
 
-中文编译: 英淑萍（Im Sopheap）
-
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
-
----
 ### 柬中高度评价排雷合作成果 续深化民生与安全领域协作
 
 *2026-02-12｜Agence Kampuchea Presse - AKP*
-
-柬中高度评价排雷合作成果 续深化民生与安全领域协作
 
 柬新社金边，2026年2月12日—— 柬埔寨扫雷行动与受害者援助机构（CMAA）与中国驻柬埔寨大使馆高度评价双方在排雷领域取得的积极成果，并重申将继续深化合作，携手减少事故风险、改善民生福祉。
 
@@ -288,35 +236,17 @@
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
-
----
 ### 汪文斌大使向2108户流离失所家庭提供援助物资
 
 *2026-04-12｜Agence Kampuchea Presse - AKP*
 
-Single Featured Post
-
-汪文斌大使向2108户流离失所家庭提供援助物资
-
 中国驻柬埔寨大使汪文斌于4月12日前往卜迭棉芷省与奥多棉芷省临时安置点，慰问当地流离失所民众，并向共计2108户家庭提供人道主义援助物资。其中，卜迭棉芷省共计1700户，奥多棉芷省408户。
-
-柬埔寨与中国承诺深化全面战略合作伙伴关系
-
-洪森亲王与王沪宁阁下对柬中经贸合作持续增长表示欢迎
-
-柬埔寨与中国立法机构领导人重申两国牢不可破的铁杆友谊
-
-柬埔寨重申依据国际法维护柬泰边界的坚定承诺
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
-
----
 ### 洪玛奈首相会见亚投行行长兼董事会主席
 
 *2026-04-01｜Agence Kampuchea Presse - AKP*
-
-Single Featured Post
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FAprial%2F1%2FM_21.jpg&q=75"></div>
 
@@ -334,25 +264,11 @@ Single Featured Post
 
 柬埔寨首相于年4月1日上午在和平大厦会见亚洲基础设施投资银行（AIIB）行长兼董事会主席邹加怡，双方进行了礼节性拜会并就相关工作交换意见。
 
-柬埔寨与中国承诺深化全面战略合作伙伴关系
-
-洪森亲王与王沪宁阁下对柬中经贸合作持续增长表示欢迎
-
-柬埔寨与中国立法机构领导人重申两国牢不可破的铁杆友谊
-
-柬埔寨重申依据国际法维护柬泰边界的坚定承诺
-
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
-
----
 ### 驻柬外交使节及国际组织代表赴菩萨省实地视察泰军侵犯行为
 
 *2026-03-27｜Agence Kampuchea Presse - AKP*
-
-Single Featured Post
-
-驻柬外交使节及国际组织代表赴菩萨省实地视察泰军侵犯行为
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F27%2Ff_5_1.jpg&q=75"></div>
 
@@ -374,43 +290,19 @@ Single Featured Post
 
 驻柬埔寨的各国大使及多个国际组织代表于3月27日前往菩萨省威荣县特摩达乡，实地视察泰军侵犯柬埔寨主权的行为。该视察活动由柬埔寨副首相兼外交与国际合作部部长巴速坤率团出席。
 
-柬埔寨与中国承诺深化全面战略合作伙伴关系
-
-洪森亲王与王沪宁阁下对柬中经贸合作持续增长表示欢迎
-
-柬埔寨与中国立法机构领导人重申两国牢不可破的铁杆友谊
-
-柬埔寨重申依据国际法维护柬泰边界的坚定承诺
-
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
-
----
 ### 碧占莫妮夫人向磅清扬省烈士家属移交新居
 
 *2026-03-09｜Agence Kampuchea Presse - AKP*
 
-Single Featured Post
-
 柬埔寨第一夫人碧占莫妮前往磅清扬省，向为保卫国家领土而牺牲的烈士家属移交新居。此次移交的新居是由洪玛奈首相与碧占莫妮夫人共同捐赠，同时移交的物资包括慰问金、生活用品和食品等物资。
-
-柬埔寨与中国承诺深化全面战略合作伙伴关系
-
-洪森亲王与王沪宁阁下对柬中经贸合作持续增长表示欢迎
-
-柬埔寨与中国立法机构领导人重申两国牢不可破的铁杆友谊
-
-柬埔寨重申依据国际法维护柬泰边界的坚定承诺
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
-
----
 ### 洪森亲王会见法语国家国际组织秘书长
 
 *2026-03-02｜Agence Kampuchea Presse - AKP*
-
-Single Featured Post
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_4.jpg&q=75"></div>
 
@@ -426,25 +318,11 @@ Single Featured Post
 
 今日上午，柬埔寨代国家元首洪森亲王在金边团结大楼会见法语国家国际组织（OIF）秘书长路易丝·穆希基瓦博（Louise Mushikiwabo）女士，双方进行了礼节性拜会并就相关工作交换意见。
 
-图片：Hun Yuthkun & Kok Ky
-
-柬埔寨与中国承诺深化全面战略合作伙伴关系
-
-洪森亲王与王沪宁阁下对柬中经贸合作持续增长表示欢迎
-
-柬埔寨与中国立法机构领导人重申两国牢不可破的铁杆友谊
-
-柬埔寨重申依据国际法维护柬泰边界的坚定承诺
-
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
-
----
 ### 洪玛奈首相会见新任联合国驻柬协调员
 
 *2026-03-02｜Agence Kampuchea Presse - AKP*
-
-Single Featured Post
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_10.jpg&q=75"></div>
 
@@ -460,23 +338,11 @@ Single Featured Post
 
 今日上午，柬埔寨首相洪玛奈在金边和平大厦会见新任联合国驻柬埔寨协调员瓦当卡·安瓦尔（Vladanka Andreeva）女士，双方进行了礼节性拜会并就相关工作交换意见。
 
-柬埔寨与中国承诺深化全面战略合作伙伴关系
-
-洪森亲王与王沪宁阁下对柬中经贸合作持续增长表示欢迎
-
-柬埔寨与中国立法机构领导人重申两国牢不可破的铁杆友谊
-
-柬埔寨重申依据国际法维护柬泰边界的坚定承诺
-
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
-
----
 ### 洪玛奈首相出席和平委员会会议
 
 *2026-02-20｜Agence Kampuchea Presse - AKP*
-
-Single Featured Post
 
 柬新社华盛顿，2026年2月20日 --
 
@@ -496,25 +362,11 @@ Single Featured Post
 
 2月19日上午（美国时间），柬埔寨首相洪玛奈在美国华盛顿出席美国和平研究所（USIP）举行的“和平委员会”（Board of Peace）会议。该委员会由美国总统特朗普倡议设立。
 
-柬埔寨与中国承诺深化全面战略合作伙伴关系
-
-洪森亲王与王沪宁阁下对柬中经贸合作持续增长表示欢迎
-
-柬埔寨与中国立法机构领导人重申两国牢不可破的铁杆友谊
-
-柬埔寨重申依据国际法维护柬泰边界的坚定承诺
-
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
-
----
 ### 外交部向外国使节通报打击网络犯罪行动情况
 
 *2026-02-18｜Agence Kampuchea Presse - AKP*
-
-Single Featured Post
-
-外交部向外国使节通报打击网络犯罪行动情况
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv2.jpg&q=75"></div>
 
@@ -533,13 +385,5 @@ Single Featured Post
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv3.jpg&q=75"></div>
 
 2月18日上午，柬埔寨外交与国际合作部代理部长Eat Sophea，以及国务部长兼打击网络诈骗委员会秘书长Chhay Sinarith，在金边外交与国际合作部共同主持召开专题通报会，向各国驻柬使节介绍柬埔寨政府近期开展打击网络犯罪行动的有关情况。
-
-柬埔寨与中国承诺深化全面战略合作伙伴关系
-
-洪森亲王与王沪宁阁下对柬中经贸合作持续增长表示欢迎
-
-柬埔寨与中国立法机构领导人重申两国牢不可破的铁杆友谊
-
-柬埔寨重申依据国际法维护柬泰边界的坚定承诺
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website

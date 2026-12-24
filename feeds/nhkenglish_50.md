@@ -24,8 +24,6 @@
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
-
----
 ### Japan issues guidelines on election disinformation, AI
 
 *2026-12-18 19:26｜NHK (Japan Broadcasting Corporation)*
@@ -58,8 +56,6 @@ As social media plays an increasingly important role in how voters obtain inform
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
-
----
 ### Reviving Thailand's traditional rice wine 'sato'
 
 *2026-12-16 19:14｜NHK (Japan Broadcasting Corporation)*
@@ -94,8 +90,6 @@ Mitsui Shoko NHK World Correspondent
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
-
----
 ### Aid crisis leaves Sudan's displaced staring into abyss
 
 *2026-12-15 17:55｜NHK (Japan Broadcasting Corporation)*
@@ -120,8 +114,6 @@ Takemura Tomomasa NHK World Correspondent
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
-
----
 ### All hands on cyberdeck!
 
 *2026-12-14 19:32｜NHK (Japan Broadcasting Corporation)*
@@ -168,8 +160,6 @@ Miyuki Omori NHK World Producer
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
-
----
 ### Foreign accounts posing as Japanese flood social media
 
 *2026-12-14 12:24｜NHK (Japan Broadcasting Corporation)*
@@ -196,8 +186,6 @@ Taira says posts about foreigners may spread more easily because many are design
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
-
----
 ### From battlefield to summit: Ukrainian soldiers heal wounds
 
 *2026-12-11 20:26｜NHK (Japan Broadcasting Corporation)*
@@ -240,8 +228,6 @@ Miyamoto Rikuya NHK World Correspondent
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
-
----
 ### Tokyo teacher helps 'Shodo' get on UNESCO list
 
 *2026-12-09 18:04｜NHK (Japan Broadcasting Corporation)*
@@ -268,8 +254,6 @@ Tashiro Kyoko Anchor NHK World
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
-
----
 ### Widening the safety net for Japan’s school absentees
 
 *2026-12-08 18:37｜NHK (Japan Broadcasting Corporation)*
@@ -300,8 +284,6 @@ Katsumata Chieko NHK World Correspondent
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
-
----
 ### 94-year-old A-bomb survivor vows to keep fighting nukes
 
 *2026-12-04 22:02｜NHK (Japan Broadcasting Corporation)*
@@ -342,8 +324,6 @@ Migita Chiyo NHK World Executive Producer
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
-
----
 ### Eye-popping mural marks 60 years of Japan-Singapore ties
 
 *2026-12-01 19:33｜NHK (Japan Broadcasting Corporation)*
@@ -370,8 +350,6 @@ Hirata Miyu NHK World Correspondent
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
-
----
 ### Heavy snow: What to do before driving
 
 *2026-12-01｜NHK (Japan Broadcasting Corporation)*
@@ -384,8 +362,6 @@ Winter tires have deeper tread that provide better traction in slippery conditio
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
-
----
 ### Japan's defense revamp: Will its non-nuclear policy hold?
 
 *2026-11-27 18:57｜NHK (Japan Broadcasting Corporation)*
@@ -428,8 +404,6 @@ Oikawa Jun NHK World Senior Political Correspondent
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
-
----
 ### Heisei-era nostalgia drives spending among women
 
 *2026-11-25 18:21｜NHK (Japan Broadcasting Corporation)*
@@ -462,8 +436,6 @@ Moritani Hinako NHK World Correspondent
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
-
----
 ### Shuri Castle's main hall reopens in Okinawa
 
 *2026-11-24 18:18｜NHK (Japan Broadcasting Corporation)*
@@ -492,8 +464,6 @@ Video: Shuri Castle: Rebuilding the symbol of Okinawa https://www3.nhk.or.jp/nhk
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
-
----
 ### Ceremony marks restoration of Shuri Castle's main hall
 
 *2026-11-22 17:45｜NHK (Japan Broadcasting Corporation)*
@@ -516,8 +486,6 @@ Gold coins depicting the main hall of Shuri Castle went on sale on Sunday to mar
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
-
----
 ### Breakthrough trilateral summit raises questions for Japan
 
 *2026-11-20 18:55｜NHK (Japan Broadcasting Corporation)*
@@ -568,8 +536,6 @@ For Trump, Xi and Putin, the summit provided a chance to project strength abroad
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
-
----
 ### Trump, Xi, Putin hold historic summit
 
 *2026-11-19 22:53｜NHK (Japan Broadcasting Corporation)*
@@ -582,8 +548,6 @@ President Trump said: "The historic summit offers us the chance to seek out new 
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
-
----
 ### Former Japanese diplomat on US-China-Russia talks
 
 *2026-11-19 19:28｜NHK (Japan Broadcasting Corporation)*
@@ -606,8 +570,6 @@ Endo Yuka NHK World Correspondent
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
-
----
 ### Takaichi gets different welcome at APEC in China
 
 *2026-11-19 10:08｜NHK (Japan Broadcasting Corporation)*
@@ -620,8 +582,6 @@ Chinese President Xi Jinping personally greeted his US counterpart Donald Trump 
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
-
----
 ### Ukrainian minister issues warning ahead of 3-way summit
 
 *2026-11-19 10:05｜NHK (Japan Broadcasting Corporation)*
@@ -634,8 +594,6 @@ The talks are expected to take place on the sidelines of the APEC forum in Shenz
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
-
----
 ### Tokyo doctor helping Gaza track its health crisis
 
 *2026-11-18 18:58｜NHK (Japan Broadcasting Corporation)*

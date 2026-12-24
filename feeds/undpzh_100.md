@@ -20,8 +20,6 @@
 
 標籤：China、Goal 17: Partnerships for the goals、Partnerships
 
-
----
 ### 联合国开发计划署庆祝成立60周年｜开启在华可持续发展合作新篇章
 
 *2025-11-13*
@@ -52,8 +50,6 @@
 
 標籤：China、Goal 17: Partnerships for the goals、Partnerships、Sustainable Development Goals、Sustainable development
 
-
----
 ### 联合国开发计划署与中国签署意向声明，共同建立全球可持续发展中心
 
 *2025-09-26*
@@ -76,15 +72,11 @@
 
 標籤：China、Goal 17: Partnerships for the goals、Partnerships、Sustainable Development Goals
 
-
----
 ### Re:Think 2025在成都开幕：创意引领可持续未来
 
 *2025-07-09*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.undp.org%2Fsites%2Fg%2Ffiles%2Fzskgke326%2Ffiles%2F2025-07%2Fwechatimg690.jpg%3Fitok%3DVqPBfdCy&q=75"></div>
-
-Re:Think 2025在成都开幕：创意引领可持续未来
 
 中国成都，7月9日 ——创意如何改变世界？联合国开发计划署（UNDP）主办的“Re:Think 2025创意周”今日在成都高新区中国—欧洲中心盛大开幕。活动围绕这一核心议题，汇聚了全球变革推动者、文化创意人才及政策制定者，共同探讨创意产业如何助力打造一个更具包容性和可持续性的未来。
 

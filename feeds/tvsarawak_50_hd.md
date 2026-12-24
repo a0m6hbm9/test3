@@ -16,8 +16,6 @@
 
 埔奕区共有4万5072名合格选民，投票率为41.68%。
 
-
----
 ### 苏海里被令停职 伤警案明年过堂
 
 *2026-12-23 12:47｜Mui Chin Tay*
@@ -42,8 +40,6 @@
 
 两项控状皆援引刑事法典第323条文（蓄意伤人）提控，一旦罪成，可被判监禁最长1年，或罚款最高2000令吉，或两者兼施。
 
-
----
 ### 罗冰花园增建涵管 分流雨水缓解水患
 
 *2026-12-23 10:28｜Jeeridyne*
@@ -70,8 +66,6 @@
 
 他说，有关工程目前已获批准，招标预计于2027年1月截止，并计划于同年6月左右动工，以进一步完善当地排水系统，降低住宅区发生水患风险。
 
-
----
 ### 【甲州议会】莫哈末拉威玛末宣誓就任议长
 
 *2026-12-23 10:06｜Siaw Yan*
@@ -92,8 +86,6 @@
 
 身为退休教师的莫哈末拉威玛末，曾在第13届及第14届全国大选中赢得丹绒比达拉州议席，连续两届担任该区州议员。
 
-
----
 ### 清晨骑车外出酿悲剧 六旬老翁倒毙沟渠
 
 *2026-12-23 10:02｜Siaw Yan*
@@ -110,8 +102,6 @@
 
 此次救援行动共出动一辆消防车及一辆紧急医疗救援车，并于上午9时09分结束。
 
-
----
 ### 砂政府24日起暂停电子付款 系统升级加强网络安全
 
 *2026-12-23 08:37｜更新：2026-12-23 10:13｜Siaw Yan*
@@ -134,8 +124,6 @@
 
 砂政府感谢民众在系统升级期间给予的耐心、体谅与配合，并强调将继续致力于提供高效、安全及可靠的公共服务，以保障人民的利益与福祉。
 
-
----
 ### 中国促大马增加榴梿产量 鲜果进口首九月增330%
 
 *2026-12-23 04:25｜更新：2026-12-23 04:27｜Mui Chin Tay*
@@ -156,8 +144,6 @@
 
 他指出，东铁计划将改变大马的交通格局，进一步巩固我国作为区域互联互通枢纽的地位，并推动更广泛的区域经济一体化。
 
-
----
 ### Pesara guru rugi RM619,040 diperdaya pelaburan saham tidak wujud
 
 *2026-12-23 00:46｜TVS*
@@ -176,8 +162,6 @@ Beliau berkata, mangsa hanya menyedari dirinya ditipu selepas gagal mengeluarkan
 
 “Kes berkenaan disiasat mengikut Seksyen 420 Kanun Keseksaan kerana menipu.-TVS
 
-
----
 ### 哥打圣淘沙2民生工程竣工 40万令吉提升社区基设
 
 *2026-12-23 08:47｜更新：2026-12-23 08:56｜Siaw Yan*
@@ -202,8 +186,6 @@ Beliau berkata, mangsa hanya menyedari dirinya ditipu selepas gagal mengeluarkan
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-23-at-4.28.41-PM.jpeg&q=75"></div><p align="center"><em>哥打圣淘沙政府诊疗所第二阶段停车场建设工程已竣工。</em></p>
 
-
----
 ### 卡立诺丁证实获邀任副揆 惟促安华先与扎希商讨
 
 *2026-12-23 09:02｜Siaw Yan*
@@ -224,8 +206,6 @@ Beliau berkata, mangsa hanya menyedari dirinya ditipu selepas gagal mengeluarkan
 
 他解释，之所以向阿末扎希汇报此事，是因为他不愿在未获得巫统主席同意之前，接受任何委任。
 
-
----
 ### 卡立诺丁明辞防长职 遵循国阵撤回支持决定
 
 *2026-12-23 08:53｜Siaw Yan*
@@ -252,8 +232,6 @@ Beliau berkata, mangsa hanya menyedari dirinya ditipu selepas gagal mengeluarkan
 
 巫统主席拿督斯里阿末扎希于周一宣布，巫统及国阵因对安华失去信心，决定撤回对团结政府的支持。
 
-
----
 ### 古晋爱心书协会27日办捐血活动 携手献血挽救生命
 
 *2026-12-23 08:19｜更新：2026-12-23 08:22｜Siaw Yan*
@@ -282,8 +260,6 @@ Beliau berkata, mangsa hanya menyedari dirinya ditipu selepas gagal mengeluarkan
 
 此次活动的赞助商包括Laundry Lounge、Supreme Consolidated Resources Sdn Bhd、中街老店、Harrisons Sarawak Sdn Bhd、Everrise Departmental Store Sdn Bhd、Nutrigold、Dahfa、Eyesight Optic、台湾小粥、QL Eggs、Munchy’s、Lai Lee Beauty & Slimming Centre Sdn Bhd、Asprime Sdn Bhd、Assuccess Sdn Bhd及Wecare Bakery。
 
-
----
 ### 圣诞顶价统制今开跑 砂8种商品顶价下调
 
 *2026-12-23 07:30｜Jeeridyne*
@@ -342,8 +318,6 @@ WhatsApp：019-848 8000 电邮：e-aduan@kpdn.gov.my 投诉热线：1-800-886-80
 
 当局希望通过商家、消费者及执法单位共同配合，确保圣诞佳节期间商品供应充足、价格合理，并切实保障消费者权益。
 
-
----
 ### 古晋再传投资诈骗案 退休教师被骗近62万
 
 *2026-12-23 04:20｜更新：2026-12-23 04:27｜Mui Chin Tay*
@@ -362,8 +336,6 @@ WhatsApp：019-848 8000 电邮：e-aduan@kpdn.gov.my 投诉热线：1-800-886-80
 
 警方目前援引刑事法典第420条文（欺骗）调查此案。
 
-
----
 ### 砂森林企业机构澄清 无涉及红毛猩猩保育筹款
 
 *2026-12-23 04:16｜更新：2026-12-23 04:27｜Mui Chin Tay*
@@ -386,8 +358,6 @@ SFC也强调，任何筹款活动即使提及砂红毛猩猩保育工作或相�
 
 同时，民众受促在捐款前，先核实筹款主办单位的真实性，并了解筹款目的及善款用途，以免受误导。
 
-
----
 ### 国阵撤回支持团结政府 安华保证政府运作如常
 
 *2026-12-23 04:11｜更新：2026-12-23 04:27｜Mui Chin Tay*

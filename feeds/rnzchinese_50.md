@@ -62,17 +62,9 @@ NEMA还建议在家中准备充满电的移动电源、可换电池的收音机�
 
 最后该局还建议，让自己的交通工具保持满油满电的状态，"做好回家、接孩子或帮助他人的替代计划。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--PxQffFkz--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JENXFO_261124_RNZ_generics_15_jpg&q=75"></div><p align="center"><em>RNZ</em></p>
-
----
-
 ### 邻里战争：邻居家的狗太吵，我该怎么办？
 
 *2026-12-16 13:24｜RNZ | Te Reo Irirangi o Aotearoa*
-
-RNZ / News / 中文 / 精选新闻
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--QlR6LaFZ--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JMUDN7_nik_dirga_profile_photo_june_2026_png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Y5vBGyRH--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JE01H2_dogs_final_png&q=75"></div><p align="center"><em>Composite graphic</em></p>
 
@@ -138,15 +130,9 @@ Photo credit: RNZ / Quin Tauetau
 
 不过，有些地方议会确实制定了控制猫科种群数量的地方性法规，具体请查询你当地的相关信息。公民咨询局建议，民众使用气味驱猫剂或动作感应喷水装置等人道驱猫措施是可以的。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--ND-rbK5j--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KWXSM9_AI_robot_jpg&q=75"></div><p align="center"><em>3D robot rendering, sleek and minimalist style</em></p>
-
----
-
 ### 数据预测南岛将在未来几十年间出现人口多样性大幅增长
 
 *2026-12-16 09:47｜RNZ | Te Reo Irirangi o Aotearoa*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--NSuAkL-Q--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JQECDT_morning_report_internal_cover_2026_png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--HmeeovbK--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4KPH1FV_census02_jpg&q=75"></div><p align="center"><em>Stylised illustration of different people standing on a map of Aotearoa.</em></p>
 
@@ -192,15 +178,9 @@ Eaqub表示，任何族群中都存在歧视或排外的情况，但追其原因
 
 "我们的政治生态很大程度上是在放大分歧，而不是强调共同之处。我认为最大的挑战在于，我们感觉我们的很多行为都是对一个更加团结的社会的阻碍。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--PxQffFkz--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JENXFO_261124_RNZ_generics_15_jpg&q=75"></div><p align="center"><em>RNZ</em></p>
-
----
-
 ### 钓友们看过来：做完这份中文测试，你的水上安全意识将大幅提高
 
 *2026-12-15 16:01｜RNZ | Te Reo Irirangi o Aotearoa*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Uo36QUZo--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4K4SLBM_Duoya_Lu_4F0A0366_jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--fWt5e_MX--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4KJELZQ_DPA_Land_Base_Fishing_Workshop_for_Asian_Community_1_jpg&q=75"></div><p align="center"><em>Drowning Prevention Auckland is holding a crab fishing workshop for the Asian community to raise awareness about water safety in New Zealand.</em></p>
 
@@ -286,19 +266,11 @@ Scanlon说："如果你对自己的游泳能力没有信心，或者无法仰面
 
 "每个人都可以尽自己的一份力量，保护自己和他人在水中的安全。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--PxQffFkz--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JENXFO_261124_RNZ_generics_15_jpg&q=75"></div><p align="center"><em>RNZ</em></p>
-
----
-
 ### 因涉嫌向外国政府泄露敏感信息，华裔前公务员经四年调查后被解职
 
 *2026-12-15 15:59｜RNZ | Te Reo Irirangi o Aotearoa*
 
 在经历长达四年的全薪停职调查后，一名受新西兰安全情报局（NZSIS）指控"对新西兰国家安全构成持续威胁"的高级公务员现已被解职，不再受雇于公共服务委员会（PSC）。该委员会向RNZ证实，与前雇员Yuan Zhao（Jason Zhao）的雇佣关系已经解除，目前他已不再为该委员会工作。
-
-RNZ / News / 中文 / 精选新闻
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Lm5nmqjM--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JMUGM4_sam_sherwood_profile_photo_june_2026_png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--ZjUN42L6--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JDSOBP_Zhao_png&q=75"></div><p align="center"><em>Yuan Zhao, also known as Jason Zhao, is no longer employed by the Public Service Commission.</em></p>
 
@@ -442,17 +414,9 @@ Holden法官在权衡双方利益以及可能带来的潜在影响后，驳回�
 
 法官最终认为，公共服务委员会继续推进纪律处分程序合理，对Zhao的禁令诉求不予支持。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--ND-rbK5j--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KWXSM9_AI_robot_jpg&q=75"></div><p align="center"><em>3D robot rendering, sleek and minimalist style</em></p>
-
----
-
 ### 明年3月起，机动车不再被强制要求张贴纸质路税标签
 
 *2026-12-15 10:41｜RNZ | Te Reo Irirangi o Aotearoa*
-
-RNZ / News / 中文 / 精选新闻
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--PxIzviKT--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JLOMOY_susan_edmunds_profile_tight_2026_png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--YpM83ZL_--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4N788F4_image_crop_85903&q=75"></div><p align="center"><em>white blank display monitor car video camera on windscreen</em></p>
 
@@ -474,17 +438,9 @@ Caption: 新西兰车主很快将不再需要张贴纸质路税标签。 Photo c
 
 目前，汽油车的路税标准为每12个月181.45纽元，柴油车、电动车为每12个月241.59纽元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--ND-rbK5j--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KWXSM9_AI_robot_jpg&q=75"></div><p align="center"><em>3D robot rendering, sleek and minimalist style</em></p>
-
----
-
 ### “百万银针”：基督城展览向针灸师致敬
 
 *2026-12-14 18:26｜RNZ | Te Reo Irirangi o Aotearoa*
-
-RNZ / News / 中文 / 精选新闻
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--XeKCmgiG--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JLOXF2_liu_chen_profile_tight_2026_png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--ytg_YmKM--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JDMRP8_Thomas_Lin_jpg&q=75"></div><p align="center"><em>Thomas Lin</em></p>
 
@@ -526,19 +482,11 @@ Wright说："这些珍贵的物品并不是我们与华人社区联系所留下�
 
 由于位于Rolleston Avenue的坎特伯雷博物馆主楼正在重建，博物馆在Gloucester Street设立了临时展馆。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--ND-rbK5j--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4KWXSM9_AI_robot_jpg&q=75"></div><p align="center"><em>3D robot rendering, sleek and minimalist style</em></p>
-
----
-
 ### 年假期间赶上生病，可以要求雇主年假改病假吗？
 
 *2026-12-08 10:46｜RNZ | Te Reo Irirangi o Aotearoa*
 
 年底大假近在眼前，但关于在"假期期间请假"的规定，你了解多少？
-
-RNZ / News / 中文 / 精选新闻
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--PxIzviKT--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JLOMOY_susan_edmunds_profile_tight_2026_png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--aCVXvFcB--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4L4WSGY_212276860_l_jpg&q=75"></div><p align="center"><em>Salesperson in a Santa Claus hat takes an order by laptop computer while sitting in warehouse with boxes for Christmas. Shopping and delivery. Small business concept.</em></p>
 
@@ -581,8 +529,6 @@ Maelzer、Sheehan表示，对于12个月以内固定期合同的员工来说，�
 "兼职雇员与全职雇员享有一样的假期权利，连续工作满12个月后，兼职雇员也有权享受4周年假。"
 
 "所谓'一周'指的是你正常工作的一周。比如你每周工作3天，那么4周年假就相当于12个工作日。"
-
----
 
 ### 天气预报分级：新西兰的气象预警体系是如何运作的？
 
@@ -668,8 +614,6 @@ Leonard Powell
 
 RNZ（Radio New Zealand）是新西兰法定的民防应急广播电台，当紧急情况发生时，RNZ会提供重要信息和最新动态。
 
----
-
 ### RNZ中文与印度版块已经上线，为新西兰亚裔社区提供新闻与相关资讯
 
 *2023-07-28 14:03｜RNZ | Te Reo Irirangi o Aotearoa*
@@ -708,8 +652,6 @@ RNZ亚裔社区版块所发布的内容，也提供给新西兰全国各地和�
 
 2018年，亚裔占新西兰总人口的15%。其中最大两个族裔群体为新西兰华人社区和印度社区，分别拥有约 25 万人口。
 
----
-
 ### 警方暂停华裔失踪老人搜救，称将根据已有信息判断下一步搜救方向
 
 *2026-12-15 11:00｜RNZ | Te Reo Irirangi o Aotearoa*
@@ -738,19 +680,13 @@ Turner表示，警方正竭尽全力争取最好结果，但恶劣的天气状�
 
 "我们呼吁任何有线索的人，包括监控录像、或看到过Junlin的车的线索，请大家拨打105报警电话，并引用案件号261208/9249向警方提供线索。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--PxQffFkz--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JENXFO_261124_RNZ_generics_15_jpg&q=75"></div><p align="center"><em>RNZ</em></p>
-
----
-
 ### 为避免法律纠纷，RNZ叫停包括亚洲团队在内四个部门的裁员计划
 
 *2026-12-14 16:20｜RNZ | Te Reo Irirangi o Aotearoa*
 
 为避免与工会陷入法律程序带来的"损失和延误"，RNZ决定放弃首轮裁员计划，但不排除在明年开始新一轮裁员。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--f9Kktafz--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JM8EXH_craig_mcculloch_2_profile_tight_2026_png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--AhqnQu5t--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JENXFO_261124_RNZ_generics_15_jpg&q=75"></div><p align="center"><em>RNZ</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--AhqnQu5t--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JENXFO_261124_RNZ_generics_15_jpg&q=75"></div>
 
 Photo credit: RNZ / Samuel Rillstone
 
@@ -788,8 +724,6 @@ Etū工会总监Amy Hansen呼吁下届政府妥善处理RNZ的预算问题。
 
 上周五，RNZ选择普华永道作为审计方来查明其赤字产生的原因，以及为什么管理层、董事会和主管部长没能及时发现问题。
 
----
-
 ### 华裔老人外出钓鱼两周未归，警方呼吁公众提供线索
 
 *2026-12-14 11:57｜RNZ | Te Reo Irirangi o Aotearoa*
@@ -822,13 +756,9 @@ Supplied / Police
 
 警方呼吁任何知情人士拨打105报警电话，向警方提供包括监控录像或车辆目击信息在内的各类线索。
 
----
-
 ### 美中科技战扩展至人形机器人领域 中国企业主导全球市场
 
 *2026-12-14 13:32｜RNZ | Te Reo Irirangi o Aotearoa*
-
-RNZ / News / 中文 / 精选新闻
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--jFdBk92c--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4KWXSM9_AI_robot_jpg&q=75"></div><p align="center"><em>3D robot rendering, sleek and minimalist style</em></p>
 
@@ -928,15 +858,9 @@ MERICS发现，中国的人形机器人产业在开发机器人智能方面严�
 
 "这些优势既不是排他的，也不是一成不变的，"她说。
 
----
-
 ### 又到了孩子在海边玩沙的季节，家长请注意洗衣机维护
 
 *2026-12-11 10:48｜RNZ | Te Reo Irirangi o Aotearoa*
-
-RNZ / News / 中文 / 精选新闻
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--soOurxfA--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JMUAYH_Serena_solomon_profile_tight_2026_png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--rZpER316--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JE7GLR_derek_owens_iVTZEkBSJ5U_unsplash_jpg&q=75"></div><p align="center"><em>Child with sand on his face.</em></p>
 
@@ -984,13 +908,9 @@ Jang建议保持过滤装置的清洁，清除棉絮和沙粒至关重要。无�
 
 "一旦沙子进入排水管，除非用高水压将其冲走，否则你很难彻底清除。"
 
----
-
 ### 网络攻击日趋频繁，防御部门主管呼吁民众注意基本安全常识
 
 *2026-12-11 16:54｜RNZ | Te Reo Irirangi o Aotearoa*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Je9x_ftB--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JGBAY4_nine_to_noon_internal_cover_Jul_2026_png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--gboJ3ZqQ--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4LUL087_copyright_image_289541&q=75"></div><p align="center"><em>cybercrime, hacking and technology concept - hands of hacker in dark room writing code or using computer virus program for cyber attack</em></p>
 
@@ -1030,8 +950,6 @@ Robinson相信，像亚马逊、微软和谷歌这样的大企业正在全力应
 
 Robinson还建议人们不要点击钓鱼链接，使用身份验证程序以及更复杂的密码，同时考虑在其他银行开设额外的银行账户以保万全。
 
----
-
 ### 【实时更新】风助火势引发多起次生灾害，南岛多地处于强风警报中
 
 *2026-12-11 09:13｜RNZ | Te Reo Irirangi o Aotearoa*
@@ -1054,15 +972,9 @@ RNZ是新西兰法定的民防应急广播电台，当紧急情况发生时，RN
 
 国家应急管理局（National Emergency Management Agency，NEMA）建议，在发生危机或民防紧急情况时如果遭遇停电或其他形式的通讯中断的情况，应使用以电池供电的收音机或车载广播以保持了解和掌握紧急资讯。
 
----
-
 ### 奥克兰居民近5000纽元不翼而飞：购物旺季，警惕银行卡侧录盗刷
 
 *2026-12-10 11:41｜RNZ | Te Reo Irirangi o Aotearoa*
-
-RNZ / News / 中文 / 精选新闻
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--XeKCmgiG--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JLOXF2_liu_chen_profile_tight_2026_png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--woTsN9m7--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4NMTL7M_image_crop_67792&q=75"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
 
@@ -1142,15 +1054,11 @@ Qi在中文社交媒体平台小红书上分享了自己的经历后，一些网
 
 Beaumont鼓励消费者浏览新西兰银行业协会的网站，了解更多银行安全 建议 。
 
----
-
 ### Card-skimming warning amid busy shopping season
 
 *2026-12-10 11:41｜RNZ | Te Reo Irirangi o Aotearoa*
 
 RNZ / News / 中文 / 英语新闻
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--XeKCmgiG--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JLOXF2_liu_chen_profile_tight_2026_png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--woTsN9m7--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4NMTL7M_image_crop_67792&q=75"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
 
@@ -1230,12 +1138,6 @@ For online shopping fraud, a hacker might have accessed a retailer's online cust
 
 Consumers were encouraged to check the association's website for more tips on banking safety, Beaumont said.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--OD0MzJum--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDW455_c3d483b557f5d808553356f2ac28f93e_avif&q=75"></div><p align="center"><em>Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75"></div>
-
----
-
 ### 机遇党与国家党已举行“多次”会谈，Wong对进展感到满意
 
 *2026-12-10 12:28｜RNZ | Te Reo Irirangi o Aotearoa*
@@ -1267,8 +1169,6 @@ Luxon和资深议员Simeon Brown昨天（周三）上午抵达惠灵顿进行会
 优先党党魁Winston Peters也于周三与该党的国会议员共同参加了圣诞派对，不过目前还不清楚他是否开展了任何会谈。与此同时，行动党党魁David Seymour仍留在奥克兰。
 
 Seymour昨天（周三）证实，自谈判开始以来，他只与国家党和新西兰优先党进行过交谈。
-
----
 
 ### 澳籍华人沈易欣被控为中国从事间谍活动 其在澳商业背景浮出水面
 
@@ -1341,8 +1241,6 @@ ABC了解到，沈易欣还涉嫌收钱监视澳大利亚高级政府官员、�
 代表联邦政府出庭的检察官玛拉·多兹森（Mara Dodson）表示，澳大利亚联邦警察局长和外交贸易部将申请对案件部分信息发布保密令（suppression orders），限制相关信息公开。
 
 案件被押后至2月再审。不过，沈易欣的律师约翰·卡恩（John Kahn）表示，他将申请安排下周开庭，以替当事人申请保释。
-
----
 
 ### Who is Shen Yixin, the alleged lone wolf spy for China charged with foreign interference?
 
@@ -1418,17 +1316,9 @@ Deputy Commissioner Sirec suggested Shen was acting as a lone wolf rather than o
 
 * This article first appeared in the ABC .
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs---tmT7lJJ--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NMTL7M_image_crop_67792&q=75"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--s6dHURS3--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75"></div>
-
----
-
 ### 政治学者呼吁接触机密信息的人远离社交媒体，避免外国势力干预
 
 *2026-12-09 12:37｜RNZ | Te Reo Irirangi o Aotearoa*
-
-RNZ / News / 中文 / 精选新闻
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--fgaqBv7T--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4NZF3U9_copyright_image_141749&q=75"></div><p align="center"><em>Canterbury academic Anne-Marie Brady has been burgled and received a written threat in the mail</em></p>
 
@@ -1457,8 +1347,6 @@ RNZ已向外交部求证该案中是否有身在澳大利亚或新西兰本土�
 发言人称，鉴于本案已移交至澳大利亚司法部门审理，目前无法提供进一步评论。
 
 不过正如此前新西兰情报部门NZSIS发布的年度国家安全报告中所强调的一样，发言人再次提醒，新西兰人有可能成为外国干预行动的目标，并且"如果不加以防范，可能会瓦解我们的民主制度"。
-
----
 
 ### 央行加息25个基点，OCR升至3%；明年或将继续加息
 
@@ -1498,15 +1386,9 @@ ANZ银行高级经济师Miles Workman认为，央行明年可能还会有两次�
 
 "我们以前经历过这种情况。"理事会主席Sandra Grey说，"央行在2023年和2024年时把OCR维持在过高的水平，付出代价的是那些失业的工薪阶层。今天再次加息还会产生同样的后果。"
 
----
-
 ### Ellerslie谋杀案主犯被判终身监禁，至少监内服刑26年
 
 *2026-12-09 17:01｜RNZ | Te Reo Irirangi o Aotearoa*
-
-RNZ / News / 中文 / 精选新闻
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--4_7F3GUp--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JLQFOI_amy_williams_profile_tight_2026_png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--1HzN9fqV--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JJ0EDM_Lok_Fung_Lorrence_Li_jpg&q=75"></div><p align="center"><em>Ellerslie double-murder trial begins</em></p>
 
@@ -1578,15 +1460,9 @@ Ricky对RNZ表示，他的父母善良体贴、广受欢迎，他希望人们记
 
 "Ricky全家终于等来了正义的裁决。"Beard说。
 
----
-
 ### 奥克兰南区一商会前任会长或涉嫌职务犯罪，警方已立案调查
 
 *2026-12-08 16:40｜RNZ | Te Reo Irirangi o Aotearoa*
-
-RNZ / News / 中文 / 精选新闻
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--xOA4dybR--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JMUAYH_Blessen_Tom_profile_tight_2026_png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--H1Oa2Z02--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75"></div><p align="center"><em>Papatoetoe.</em></p>
 
@@ -1670,15 +1546,11 @@ PCMSS是代表在当地商业改善区内经营的企业的商业协会组织。
 
 Lim曾在2022年11月至2025年10月间担任奥克兰Ōtara-Papatoetoe地方委员会委员。今年4月，他曾以独立候选人身份竞选Ōtara-Papatoetoe地方委员会Papatoetoe选区的议席，但未能当选。
 
----
-
 ### Police assess alleged financial irregularities at Papatoetoe business society
 
 *2026-12-08 10:31｜RNZ | Te Reo Irirangi o Aotearoa*
 
 RNZ / News / 中文 / 英语新闻
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--xOA4dybR--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JMUAYH_Blessen_Tom_profile_tight_2026_png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--H1Oa2Z02--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JE8WQI_papatoetoe_png&q=75"></div><p align="center"><em>Papatoetoe.</em></p>
 
@@ -1782,17 +1654,9 @@ Lim is a former member of Auckland’s Ōtara-Papatoetoe Local Board, serving fr
 
 He unsuccessfully contested the Papatoetoe subdivision election for the Ōtara-Papatoetoe Local Board under the Independently Papatoetoe ticket in April.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs---tmT7lJJ--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4NMTL7M_image_crop_67792&q=75"></div><p align="center"><em>Credit card payment EFTPOS</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--OD0MzJum--%2Ft_kt-crop-16x10%2Fw_250%2Ff_auto%2Fq_auto%3Aeco%2F4JDW455_c3d483b557f5d808553356f2ac28f93e_avif&q=75"></div><p align="center"><em>Shen Yixin is charged with intentional foreign interference and knowingly supporting a foreign intelligence agency. (LinkedIn: Yixin Shen)</em></p>
-
----
-
 ### 2027年拼假指南及公共假期提醒
 
 *2026-12-07 11:45｜RNZ | Te Reo Irirangi o Aotearoa*
-
-RNZ / News / 中文 / 精选新闻
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--6Sek4RuL--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4M30NTL_copyright_image_276925&q=75"></div><p align="center"><em>Delicious picnic spread with fresh fruit, bread, spicy sausage and cheese spread out on a red and white checkered cloth in a lush spring park</em></p>
 
@@ -1846,17 +1710,11 @@ Westland 纪念日：11月29日周一；
 
 第四学期假期（暑假）最迟不晚于10月18日开始，从学校放假日开始算起直至2027年开学，总时长5周到6周不等。
 
----
-
 ### 移民局增补投资移民细则，黄金签证“卡住”许多中国投资者？
 
 *2026-12-07 14:39｜RNZ | Te Reo Irirangi o Aotearoa*
 
 新西兰移民局正在填补其黄金签证规则中的一个"小疏漏"，以确保面临国际制裁的人无法获得居留权。细则调整中包括严重刑事指控、或与倡导或实施严重犯罪的政府或政权有关联的任何人。
-
-RNZ / News / 中文 / 精选新闻
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--4_7F3GUp--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JLQFOI_amy_williams_profile_tight_2026_png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--jsExG5Kw--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JHUHES_policy_guide_hero_immigration_png&q=75"></div><p align="center"><em>Clearcut photos of a New Zealand Residence Application form, an Air New Zealand plane and an airport International arrivals sign sit on a pastel blue to pink background.</em></p>
 
@@ -1934,15 +1792,9 @@ Cooper介绍，他们公司每周都会收到一些希望移民新西兰的高�
 
 政府还引入了一个通过管理基金统筹的租转售房产开发政策，该政策于12月7日生效。
 
----
-
 ### 解释性报道：在新西兰旅行，如何才能避免吃停车罚单？
 
 *2026-12-03 17:26｜RNZ | Te Reo Irirangi o Aotearoa*
-
-RNZ / News / 中文 / 精选新闻
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--XeKCmgiG--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JLOXF2_liu_chen_profile_tight_2026_png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--eo09tCft--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4NJA642_gallery_image_55531&q=75"></div><p align="center"><em>Caption: 到访Leigh附近热门浮潜胜地山羊岛（Goat Island）的游客将需要支付每半小时2.5纽元的停车费。</em></p>
 
@@ -2032,15 +1884,9 @@ RNZ / News / 中文 / 精选新闻
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4MAX985_copyright_image_262909&q=75"></div>
 
----
-
 ### 下届国会中华裔议员数量减少引发代表性不足担忧
 
 *2026-12-04 17:34｜RNZ | Te Reo Irirangi o Aotearoa*
-
-RNZ / News / 中文 / 精选新闻
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Uo36QUZo--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4K4SLBM_Duoya_Lu_4F0A0366_jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--tEsSMk2W--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JE7FQQ_Xu_Nan_Wong_jpg&q=75"></div><p align="center"><em>Green Party list MP Lawrence Xu-Nan (left) and Opportunity leader Qiulae Wong will represent the Chinese community in the next parliamentary term.</em></p>
 
@@ -2176,15 +2022,9 @@ Wong表示，自己在竞选期间与多个华人团体进行过接触，以深�
 
 "在我呼吁构建一个更具包容性、生产力和可持续性的经济体系--让所有人都能从中受益--的过程中，这些都将是我重点考量的事项。"Wong说，"更重要的是，我将倡导多元文化与多元视角所带来的益处--正是这些元素构成了现代新西兰。我相信，这是我们国家最伟大的优势之一。"
 
----
-
 ### 你会给孩子的老师送圣诞礼物吗？别有压力，它不是强制性的
 
 *2026-12-03 15:02｜RNZ | Te Reo Irirangi o Aotearoa*
-
-RNZ / News / 中文 / 精选新闻
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--soOurxfA--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JMUAYH_Serena_solomon_profile_tight_2026_png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--ATe7aase--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JWML60_emma_leigh_JHzJcpVLgfA_unsplash_jpg&q=75"></div><p align="center"><em>Christmas cards from kids.</em></p>
 
@@ -2254,15 +2094,9 @@ Bridget说，高中老师很少能受到礼物跟卡片，因为他们每周要�
 
 "我想很多人会觉得这是一个强制性的事情，但其实并不是。"
 
----
-
 ### 每个党都有自己的重点政策，四党谈判会有阻力吗？
 
 *2026-12-02 10:18｜RNZ | Te Reo Irirangi o Aotearoa*
-
-RNZ / News / 中文 / 精选新闻
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--vNI-ipjA--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JM8EXH_lauren_crimpl_profile_tight_2026_png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--zNgz3Wpa--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JEDC2D_Luxon_Wong_Peters_Seymour_jpg&q=75"></div><p align="center"><em>Winston Peters, Christopher Luxon, David Seymour and Qiulae Wong.</em></p>
 
@@ -2360,15 +2194,9 @@ Luxon热衷于公共部门改革，并且不太可能遭到优先党的反对（
 
 机遇党赞同缩减公务员规模，但该党更希望改革之前经过精心规划，而不是"随意"裁员。
 
----
-
 ### 新政府、国会组建时间线：换届过渡期什么时候才算结束？
 
 *2026-12-01 09:57｜RNZ | Te Reo Irirangi o Aotearoa*
-
-RNZ / News / 中文 / 精选新闻
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--vNI-ipjA--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JM8EXH_lauren_crimpl_profile_tight_2026_png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--9MElZ-Uw--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JJPARX_IMG_6241_jpeg&q=75"></div><p align="center"><em>Wellington Beehive</em></p>
 
@@ -2416,15 +2244,9 @@ Luxon办公室表示，总理有意将相关职务交由现任其他部长担任
 
 2023年大选时，最终结果公布后又花了三周时间才达成联合执政协议。不过今年由于有机遇党的加入，四个党派的谈判可能会耗时更久。
 
----
-
 ### 分析：优先党有可能倒向左翼阵营吗？这可能是Luxon和Seymour的噩梦
 
 *2026-12-01 12:38｜RNZ | Te Reo Irirangi o Aotearoa*
-
-RNZ / News / 中文 / 精选新闻
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--a8JwdH3_--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JM8EXH_Jo_Moir_2_profile_tight_2026_png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--IOeF-4qt--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JHSYZB_election_2026_nz_first_leaders_jpg&q=75"></div><p align="center"><em>Election 2026: Composite of NZ First leaders</em></p>
 
@@ -2510,15 +2332,11 @@ Peters应该会很想看到自己这两位执政联盟搭档如何回应部落�
 
 如果工党和绿党真的认真考虑与优先党合作，这可能是自Luxon排除与机遇党合作可能性以来，迄今为止本届大选中最大的政治翻盘。
 
----
-
 ### 财务危机持续发酵，RNZ Asia 、商业新闻及技术团队或面临裁员
 
 *2026-11-27 12:25｜RNZ | Te Reo Irirangi o Aotearoa*
 
-RNZ / News / 中文 / 精选新闻
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--U4kfIzz1--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JENXC0_261124_RNZ_generics_16_jpg&q=75"></div><p align="center"><em>RNZ</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--U4kfIzz1--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JENXC0_261124_RNZ_generics_16_jpg&q=75"></div>
 
 Photo credit: RNZ / Samuel Rillstone
 
@@ -2554,15 +2372,9 @@ RNZ进一步解释称："RNZ提议不再继续提供常规的新闻报道翻译�
 
 "这项提案一方面平衡了RNZ削减成本的需要，一方面继续专注于为亚裔社区提供原创英文新闻报道，这体现了对这些社群对奥克兰乃至整个新西兰的重要性的认可。"
 
----
-
 ### 遭肯德基反对，亚裔少年再次放弃注册“YFC”商标
 
 *2026-11-27 11:37｜RNZ | Te Reo Irirangi o Aotearoa*
-
-RNZ / News / 中文 / 精选新闻
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--XeKCmgiG--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JLOXF2_liu_chen_profile_tight_2026_png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--ttIUerO8--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JEM1U6_Ben_Yang_and_his_logos_jpg&q=75"></div><p align="center"><em>Christchurch teenager entrepreneur Ben Yang. On the left is his old logo and the right is his new logo.</em></p>
 
@@ -2648,15 +2460,9 @@ Lai还表示，由于费用问题，小企业往往会放弃商标争议。
 
 “法律费用可能相当高昂，尤其是对小型企业而言，而且任何形式的法律程序都可能带来很大压力。”她说。
 
----
-
 ### Luxon的“办公室保卫战”：复杂的四党谈判是必经之路
 
 *2026-11-27 19:56｜RNZ | Te Reo Irirangi o Aotearoa*
-
-RNZ / News / 中文 / 精选新闻
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--a8JwdH3_--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JM8EXH_Jo_Moir_2_profile_tight_2026_png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--2Pw8G99s--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JEHYM8_Image_10_jfif&q=75"></div><p align="center"><em>National leader Christopher Luxon speaks after the final results for the 2026 election were announced.</em></p>
 
@@ -2714,15 +2520,9 @@ RNZ / Samuel Rillstone
 
 漫长的计票流程终于结束，但接下来数周的日日夜夜里，各党派之间反复周旋、议价、让步和还价的工作才刚刚开始。
 
----
-
 ### 活到老学到老，华人长者通过学英语开启新生活
 
 *2026-11-26 16:21｜RNZ | Te Reo Irirangi o Aotearoa*
-
-RNZ / News / 中文 / 精选新闻
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Uo36QUZo--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4K4SLBM_Duoya_Lu_4F0A0366_jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--p84Eyqse--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JF04G7_20261117_0S8A9097_jpg&q=75"></div><p align="center"><em>Browns Bay Senior Citizens Association English class senior Chinese</em></p>
 
@@ -2860,13 +2660,9 @@ Dudgeon表示，自2025年初以来，已有超过1000名65岁及以上的华人
 
 华人长者在奥克兰北岸Browns Bay的老年活动中心内上英文课。
 
----
-
 ### 违规赶海处罚新规今起实施，违反者可处250纽元罚金
 
 *2026-11-26 12:25｜RNZ | Te Reo Irirangi o Aotearoa*
-
-RNZ / News / 中文 / 精选新闻
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--NLcH8L00--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JN1TX1_PXL_20260613_231835620_MP_1_jpg&q=75"></div><p align="center"><em>Fisheries are currently reviewing Auckland’s shellfish harvesting rules.</em></p>
 
@@ -2890,15 +2686,9 @@ Shane Jones表示，作为一项广泛的宣传活动的一部分，渔政部门
 
 不过他强调，任何计划赶海的人都应该熟悉相关规定，包括任何现有的特定区域规定。
 
----
-
 ### 坎特伯雷数百件碧玉珍宝前往中国参展
 
 *2026-11-27 11:25｜RNZ | Te Reo Irirangi o Aotearoa*
-
-RNZ / News / 中文 / 精选新闻
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--NSuAkL-Q--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JQECDT_morning_report_internal_cover_2026_png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--QsNliTPr--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4JFYEM1_POU_2601028_0004_jpg&q=75"></div><p align="center"><em>A selection of tiki ready for their journey to China.</em></p>
 
@@ -2946,15 +2736,9 @@ Murray表示，他们希望在完成博物馆主楼的重建后将展览带回�
 
 她表示，即使整个国际展览不能回到新西兰，展览中的绿玉也将成为坎特伯雷博物馆全新绿玉体验的一部分。
 
----
-
 ### 是厌倦政治还是厌倦政客？时政专家：传统大党如不反思，选民将进一步流失
 
 *2026-11-25 16:55｜RNZ | Te Reo Irirangi o Aotearoa*
-
-RNZ / News / 中文 / 精选新闻
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--udIlBEn9--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4JMUGM4_lillian_hanly_profile_photo_june_2026_png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2F4JEUYWH_FOCUS_ON_POLITICS_november_png&q=75"></div><p align="center"><em>Chris Hipkins and Christopher Luxon on election night in front of a flag, in the corner is the Focus on Politics logo.</em></p>
 
@@ -3108,15 +2892,9 @@ Tawhai认为，红蓝两党支持率下跌的主要原因在于短时思维和"�
 
 他认为中间党派需要"对他们的行为以及吸引选民的方式进行真正的深度反思"。
 
----
-
 ### 解释性报道：老师碰触学生身体是否合法，新西兰法律有相应规定
 
 *2026-11-23 12:52｜RNZ | Te Reo Irirangi o Aotearoa*
-
-RNZ / News / 中文 / 精选新闻
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--Uo36QUZo--%2Fw_32%2Ff_auto%2Fq_auto%3Aeco%2F4K4SLBM_Duoya_Lu_4F0A0366_jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmedia.rnztools.nz%2Frnz%2Fimage%2Fupload%2Fs--92A6iRp0--%2Ft_kt-crop-16x10%2Fw_800%2Ff_auto%2Fq_auto%3Aeco%2F4NGCMQB_image_crop_75112&q=75"></div><p align="center"><em>An empty primary school classroom.</em></p>
 

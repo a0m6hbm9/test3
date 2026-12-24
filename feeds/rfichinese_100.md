@@ -2,7 +2,7 @@
 
 *2026-12-23 20:36｜肖曼*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75"></div>
 
 发表时间： 23/12/2026 - 21:36
 
@@ -40,8 +40,6 @@
 
 標籤：人工智能、科技、中美关系、特朗普、稀土、政治、要闻分析
 
-
----
 ### 美中两国将把互惠关税休战期延长至7月10日
 
 *2026-12-23 21:53*
@@ -70,8 +68,6 @@ Le Premier ministre britannique Andy Burnham, à gauche, s'exprime aux côtés d
 
 標籤：美国、中国
 
-
----
 ### 德国《经济周刊》：美国国会通过芯片出口管制法案 —— 可能搬起石头砸自己的脚
 
 *2026-12-23 18:25｜柏林特约记者 丹兰*
@@ -106,8 +102,6 @@ Centro de dados de inteligência artificial da Amazon Web Services, em New Carli
 
 標籤：人工智能、德国、美国、媒体、国际
 
-
----
 ### 女数学家王虹获2027年露丝·利特尔·萨特奖
 
 *2026-12-23 20:59｜肖曼*
@@ -134,8 +128,6 @@ Centro de dados de inteligência artificial da Amazon Web Services, em New Carli
 
 標籤：科学发现、中国、法国、美国、国际
 
-
----
 ### 比亚迪匈牙利工厂暂时停产至1月11日
 
 *2026-12-23 18:34*
@@ -168,8 +160,6 @@ Vizitatorii urmăresc un BYD ATT08 expus la Salonul Auto de la Paris, 12 octombr
 
 標籤：中国、欧洲
 
-
----
 ### 法总统言辞谴责俄空袭红十字会在基辅的办事处
 
 *2026-12-23 21:06*
@@ -194,8 +184,6 @@ Des pompiers ukrainiens interviennent près du bâtiment en feu du Comité inter
 
 標籤：乌克兰战争、欧洲
 
-
----
 ### 特朗普：没有立即对伊采取新军事行动的计划
 
 *2026-12-23 20:59*
@@ -228,8 +216,6 @@ Le président Donald Trump a rencontré le Premier ministre israélien Gadi Eise
 
 標籤：以色列、中东
 
-
----
 ### SpaceX坦承对乌克兰星链限速 防范未获协议援权活动
 
 *2026-12-23 23:02｜RFI - 法国国际广播电台*
@@ -254,8 +240,6 @@ SpaceX将这些合约称为「星盾漫游」（Starshield Roaming），目的�
 
 声明指出，美国空军已为乌克兰签下约3500条星盾漫游线路，用途「明确仅限于陆地与海上」，也就是不得用于飞行器。
 
-
----
 ### 川普悼克林伊斯威特　盛赞保守政治立场
 
 *2026-12-23 22:32｜RFI - 法国国际广播电台*
@@ -274,15 +258,11 @@ SpaceX将这些合约称为「星盾漫游」（Starshield Roaming），目的�
 
 以政治口号「让美国再次伟大」（Make America Great Again）行销自己的川普表示：「他是独一无二的典范，许多人会跟随。最重要的是，克林伊斯威特热爱美国，希望看到美国再次伟大，而他如愿以偿了！」
 
-
----
 ### 缅甸诈骗园区中国苏姓主嫌　日本将他引渡至美国受审
 
 *2026-12-23 15:34｜RFI - 法国国际广播电台*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-缅甸诈骗园区中国苏姓主嫌 日本将他引渡至美国受审
 
 （法新社曼谷23日电） 华府方面指出，日本已经将一名遭美国通缉的中国籍苏姓男子引渡赴美。他涉嫌在东南亚经营网路诈骗中心，相关犯罪组织从美国民众手中骗取数以十亿美元。
 
@@ -298,15 +278,11 @@ SpaceX将这些合约称为「星盾漫游」（Starshield Roaming），目的�
 
 日本法务省今天透过声明指出，在美国要求下，苏元淼今年10月于东京被逮捕。
 
-
----
 ### 巴基斯坦：打击阿富汗东部2处塔利班据点　19人丧生
 
 *2026-12-23 14:34｜RFI - 法国国际广播电台*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
-
-巴基斯坦：打击阿富汗东部2处塔利班据点 19人丧生
 
 （法新社伊斯兰马巴德23日电） 巴基斯坦政府今天指出，已经于夜间空袭阿富汗东部2处「巴基斯坦塔利班」（Pakistani Taliban）据点，至少19人丧命。
 
@@ -318,8 +294,6 @@ SpaceX将这些合约称为「星盾漫游」（Starshield Roaming），目的�
 
 塔拉声称，这些据点是由巴基斯坦塔利班在使用。
 
-
----
 ### 韩国174个公共机构将迁往地方　央行员工走上街头抗议
 
 *2026-12-23 14:02｜RFI - 法国国际广播电台*
@@ -344,8 +318,6 @@ SpaceX将这些合约称为「星盾漫游」（Starshield Roaming），目的�
 
 韩国总统李在明则驳斥央行的反对意见。他在社群平台X发文表示：「韩国银行长期以来主张，公共及行政机构有必要迁出首都圈，但如今若说『除了我以外，其他机构都该搬』，民众恐怕会觉得奇怪。」
 
-
----
 ### 美一名法官暂停特朗普政府驱逐索马里难民的计划
 
 *2026-12-23 20:29*
@@ -372,8 +344,6 @@ SpaceX将这些合约称为「星盾漫游」（Starshield Roaming），目的�
 
 標籤：美国、美洲
 
-
----
 ### 圣诞季最繁忙出行日 风暴致美交通混乱 多处停电
 
 *2026-12-23 20:42*
@@ -408,8 +378,6 @@ FAA表示：“该系统正在向东移动，本周将影响美国大部分地�
 
 標籤：美国、美洲
 
-
----
 ### 巴黎东京宫将于明年夏季关闭两年 需大规模翻修
 
 *2026-12-23 20:50*
@@ -432,8 +400,6 @@ Le Palais de Tokyo fermera ses portes l'été prochain, pour une réouverture au
 
 標籤：社会、法国
 
-
----
 ### 黎巴嫩启用第二座国际机场
 
 *2026-12-23 20:46*
@@ -458,8 +424,6 @@ L'aéroport de Qlayaat, dans l'une des régions les plus pauvres du Liban, a ser
 
 標籤：黎巴嫩、中东
 
-
----
 ### BBC就伊朗相关定性与骚扰升级向联合国提交申诉
 
 *2026-12-23 20:55*
@@ -486,8 +450,6 @@ BBC新闻部副主任乔纳森·芒罗（Jonathan Munro）在声明中表示：�
 
 標籤：英国、欧洲
 
-
----
 ### 美确认失踪的阿富汗裔美国人已死亡
 
 *2026-12-23 20:34*
@@ -520,8 +482,6 @@ Washington confirme la mort d'un Américain détenu en Afghanistan © mediapart
 
 標籤：阿富汗、美洲
 
-
----
 ### 塞尔维亚学生运动提名前央行行长绍什基奇任总理
 
 *2026-12-23 16:14｜更新：2026-12-23 16:15｜呢喃*
@@ -550,8 +510,6 @@ Washington confirme la mort d'un Américain détenu en Afghanistan © mediapart
 
 標籤：塞尔维亚、欧洲、国际
 
-
----
 ### 法国2027总统选举提前一周举行
 
 *2026-12-23 15:14｜更新：2026-12-23 15:22｜娜塔莎*
@@ -572,8 +530,6 @@ Washington confirme la mort d'un Américain détenu en Afghanistan © mediapart
 
 標籤：法国、法国总统大选
 
-
----
 ### 重庆前市长胡衡华落马 遭开除党籍公职
 
 *2026-12-23 13:47｜更新：2026-12-23 13:47｜娜塔莎*
@@ -598,13 +554,11 @@ Washington confirme la mort d'un Américain détenu en Afghanistan © mediapart
 
 標籤：中国
 
-
----
 ### 法国报纸摘要 - “走着瞧”：特朗普暗示否决限制芯片出口的法案，避免激化北京的话术？
 
 *2026-12-23 10:53｜更新：2026-12-23 11:10｜夏榕*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75"></div>
 
 发表时间： 23/12/2026 - 11:53
 
@@ -646,8 +600,6 @@ Clint Eastwood, réalisateur et acteur principal de « Gran Torino », arrive à
 
 標籤：电影、中国、芯片、法国报纸摘要
 
-
----
 ### 厄尔尼诺引发洪灾 巴拉圭宣布全国气候灾难
 
 *2026-12-23 15:01｜娜塔莎*
@@ -672,41 +624,23 @@ Clint Eastwood, réalisateur et acteur principal de « Gran Torino », arrive à
 
 標籤：巴拉圭、气候变化、美洲
 
-
----
 ### 第一次播音 06:00 - 07:00（北京时间） - 法广2026年12月24日第一次播音 北京时间6点至7点
 
 *2026-12-23 23:15*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F92c66816-7000-11ed-9f79-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25B8%2580%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-premierediffusion.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
-
-第一次播音 06:00 - 07:00（北京时间）
-
-法广2026年12月24日第一次播音 北京时间6点至7点
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F92c66816-7000-11ed-9f79-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25B8%2580%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-premierediffusion.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F914f6a8c-4506-11ea-bf0b-005056a917b9%2Fw%3A1024%2Fp%3A16x9%2Fdi_yi_ci_bo_yin_wb161909-rfi-cn-20150122_cartouche.jpg&q=75"></div><p align="center"><em>第一次播音 北京时间 06:00-07:00</em></p>
 
 第一次播音 北京时间 06:00-07:00 RFI
 
-法广2026年12月23日第一次播音 北京时间6点至7点
-
-法广2026年12月22日第一次播音 北京时间6点至7点
-
-法广2026年12月19日第一次播音北京时间6点至7点
-
-法广2026年12月18日第一次播音北京时间6点至7点
-
-法广2026年12月17日第一次播音北京时间6点至7点
-
 標籤：第一次播音、首页、第一次播音 06:00 - 07:00（北京时间）
 
-
----
 ### 法国世界报 - 从姆巴佩风波到电影沙丘：对华犯错的代价，让中国式审查走向世界
 
 *2026-12-23 16:53｜呢喃*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa091f66a-6ffe-11ed-be36-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-30000-%25E6%25B3%2595%25E5%259B%25BD%25E4%25B8%2596%25E7%2595%258C%25E6%258A%25A5-journallemonde.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa091f66a-6ffe-11ed-be36-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-30000-%25E6%25B3%2595%25E5%259B%25BD%25E4%25B8%2596%25E7%2595%258C%25E6%258A%25A5-journallemonde.jpg&q=75"></div>
 
 发表时间： 23/12/2026 - 17:53
 
@@ -748,13 +682,11 @@ Clint Eastwood, réalisateur et acteur principal de « Gran Torino », arrive à
 
 標籤：中国、法国世界报
 
-
----
 ### 要闻解说 - 圣诞节停火协议即将生效 俄乌战火继续
 
 *2026-12-23 14:21｜艾米*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75"></div>
 
 发表时间： 23/12/2026 - 15:21
 
@@ -798,15 +730,11 @@ Clint Eastwood, réalisateur et acteur principal de « Gran Torino », arrive à
 
 標籤：乌克兰、俄罗斯、乌克兰战争、国际、要闻解说
 
-
----
 ### 第二次播音 19:00 - 20:00（北京时间） - 第二次播音 2026年12月23日 北京时间19点-20点
 
 *2026-12-23 14:17｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc3968476-7000-11ed-8449-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25BA%258C%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-deuxiemediffusion.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
-
-第二次播音 19:00 - 20:00（北京时间）
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc3968476-7000-11ed-8449-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25BA%258C%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-deuxiemediffusion.jpg&q=75"></div>
 
 第二次播音 2026年12月23日 北京时间19点-20点
 
@@ -818,16 +746,8 @@ Studio phát thanh RFI. © RFI/Sébastien Bonijol
 
 第二次播音 2026年12月20日 北京时间19点-20点
 
-法广2026年12月19日第二次播音 北京时间19-20点
-
-法广2026年12月17日第二次播音 北京时间19-20点
-
-法广2026年12月16日第二次播音 北京时间19至20点
-
 標籤：第二次播音、首页、第二次播音 19:00 - 20:00（北京时间）
 
-
----
 ### 曾为古巴充当间谍的前美国大使同意被剥夺美国国籍
 
 *2026-12-23 15:00｜艾米*
@@ -868,8 +788,6 @@ Studio phát thanh RFI. © RFI/Sébastien Bonijol
 
 標籤：美国、古巴、美洲
 
-
----
 ### 局势高度紧张之际 美国在古巴附近举行军演
 
 *2026-12-23 14:32｜更新：2026-12-23 15:08｜艾米*
@@ -906,8 +824,6 @@ Studio phát thanh RFI. © RFI/Sébastien Bonijol
 
 標籤：美国、古巴、国际
 
-
----
 ### 欧洲车市低迷 Stellantis将暂停法国工厂生产
 
 *2026-12-23 12:17｜更新：2026-12-23 15:11｜娜塔莎*
@@ -930,8 +846,6 @@ Studio phát thanh RFI. © RFI/Sébastien Bonijol
 
 標籤：法国、汽车
 
-
----
 ### 美英再促释放黎智英 中方批借机炒作
 
 *2026-12-23 09:17｜更新：2026-12-23 09:18｜娜塔莎*
@@ -958,8 +872,6 @@ Studio phát thanh RFI. © RFI/Sébastien Bonijol
 
 標籤：香港、人权、港台
 
-
----
 ### 泰国称部分公民被骗加入俄军 另有人自愿参战
 
 *2026-12-23 10:33｜娜塔莎*
@@ -984,8 +896,6 @@ Studio phát thanh RFI. © RFI/Sébastien Bonijol
 
 標籤：泰国、俄罗斯、乌克兰战争、国际
 
-
----
 ### 法国协助43名巴勒斯坦人撤离加沙
 
 *2026-12-23 10:25｜更新：2026-12-23 15:28｜娜塔莎*
@@ -1008,8 +918,6 @@ Studio phát thanh RFI. © RFI/Sébastien Bonijol
 
 標籤：加沙地带、法国、中东
 
-
----
 ### 聚焦台海 - 台湾政党对于“司法能否作为司法武器”的争论
 
 *2026-12-23 14:23｜台北特约记者 陈筱涵*
@@ -1042,13 +950,11 @@ Studio phát thanh RFI. © RFI/Sébastien Bonijol
 
 標籤：台湾、司法、政治、港台、聚焦台海
 
-
----
 ### 柏林飞鸿 - 德国2026年回顾：经济步履蹒跚，默茨民众支持率大跌
 
 *2026-12-22 12:30｜柏林特约记者 丹兰*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F62c6aefc-6ffe-11ed-9b7a-005056bf30b7%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%259F%258F%25E6%259E%2597%25E9%25A3%259E%25E9%25B8%25BF-berlinpsd.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F62c6aefc-6ffe-11ed-9b7a-005056bf30b7%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%259F%258F%25E6%259E%2597%25E9%25A3%259E%25E9%25B8%25BF-berlinpsd.jpg&q=75"></div>
 
 发表时间： 22/12/2026 - 13:30
 
@@ -1078,13 +984,11 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 標籤：德国、政治、欧洲、柏林飞鸿
 
-
----
 ### 东京专栏 - 从20国集团峰会看日本面对日中关系的外交困境
 
 *2026-12-21 15:45｜东京特约记者 楚良一*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2c48bb24-6fe8-11ed-8e84-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E4%25B8%259C%25E4%25BA%25AC%25E4%25B8%2593%25E6%25A0%258F-relationssinojaponaises.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2c48bb24-6fe8-11ed-8e84-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E4%25B8%259C%25E4%25BA%25AC%25E4%25B8%2593%25E6%25A0%258F-relationssinojaponaises.jpg&q=75"></div>
 
 发表时间： 21/12/2026 - 16:45
 
@@ -1144,13 +1048,11 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 標籤：中国、日本、国际、东京专栏
 
-
----
 ### 特别节目 - 【专访】从中国媒体变迁到跨境镇压：成蕾谈自由报道的代价
 
 *2026-12-21 10:20｜更新：2026-12-21 11:36｜娜塔莎*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcb393878-6fff-11ed-bdaa-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%2589%25B9%25E5%2588%25AB%25E8%258A%2582%25E7%259B%25AE-programmespecial.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcb393878-6fff-11ed-bdaa-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%2589%25B9%25E5%2588%25AB%25E8%258A%2582%25E7%259B%25AE-programmespecial.jpg&q=75"></div>
 
 发表时间： 21/12/2026 - 11:20
 
@@ -1232,13 +1134,11 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 標籤：中国、司法、特别节目
 
-
----
 ### 微言微语 - 中国2026年应届毕业生创新高1,270万人 高等教育不再保证美好未来
 
 *2026-12-19 10:49｜台北特约记者 陈筱涵*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1931358e-6ff2-11ed-95fe-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E5%25BE%25AE%25E8%25A8%2580%25E5%25BE%25AE%25E8%25AF%25AD-microconversations.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1931358e-6ff2-11ed-95fe-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E5%25BE%25AE%25E8%25A8%2580%25E5%25BE%25AE%25E8%25AF%25AD-microconversations.jpg&q=75"></div>
 
 发表时间： 19/12/2026 - 11:49
 
@@ -1294,8 +1194,6 @@ Des parents prennent des photos de leurs enfants à leur sortie de l'examen nati
 
 標籤：中国、教育、就业、微言微语
 
-
----
 ### 今日经济 - 2027年展望：法国经济在总统选举前继续下滑
 
 *2026-12-18 14:28｜艾米*
@@ -1338,8 +1236,6 @@ Des parents prennent des photos de leurs enfants à leur sortie de l'examen nati
 
 標籤：经济、政治、法国、今日经济
 
-
----
 ### 美国收紧芯片出口后 黄仁勋重申AI领先战略
 
 *2026-12-23 08:51｜更新：2026-12-23 10:39｜娜塔莎*
@@ -1364,8 +1260,6 @@ Des parents prennent des photos de leurs enfants à leur sortie de l'examen nati
 
 標籤：英伟达、芯片、美国、中国、美洲
 
-
----
 ### 韩国拟迁174机构出首尔 央行员工抗议
 
 *2026-12-23 10:12｜更新：2026-12-23 10:12｜娜塔莎*
@@ -1392,8 +1286,6 @@ Des parents prennent des photos de leurs enfants à leur sortie de l'examen nati
 
 標籤：韩国、亚洲
 
-
----
 ### 香港主教批香港过度强调国安已生负面影响 须以慈悲公义建社会和谐
 
 *2026-12-23 09:58｜香港特约记者 麦燕庭*
@@ -1424,8 +1316,6 @@ Des parents prennent des photos de leurs enfants à leur sortie de l'examen nati
 
 標籤：香港、天主教、国安法、港台
 
-
----
 ### 日本引渡中国籍诈骗集团首脑赴美受审
 
 *2026-12-23 09:47｜更新：2026-12-23 09:48｜娜塔莎*
@@ -1448,8 +1338,6 @@ Des parents prennent des photos de leurs enfants à leur sortie de l'examen nati
 
 標籤：美国、中国、国际司法、国际
 
-
----
 ### 日本关西访华团在北京举行记者会 强调访华使日中经济关系登上新台阶
 
 *2026-12-23 09:39｜更新：2026-12-23 09:40｜东京特约记者 楚良一*
@@ -1476,8 +1364,6 @@ Des parents prennent des photos de leurs enfants à leur sortie de l'examen nati
 
 標籤：日本、中国、经济、亚洲
 
-
----
 ### 中国重罚两家日资企业违规出口镓
 
 *2026-12-23 08:38｜更新：2026-12-23 10:40｜娜塔莎*
@@ -1502,13 +1388,9 @@ Des parents prennent des photos de leurs enfants à leur sortie de l'examen nati
 
 標籤：中国、日本、稀土
 
-
----
 ### 好莱坞巨星克林特·伊斯特伍德辞世 享年九十六岁
 
 *2026-12-23 08:25｜更新：2026-12-23 08:39｜娜塔莎*
-
-好莱坞巨星克林特·伊斯特伍德辞世 享年九十六岁
 
 好莱坞传奇影星兼导演克林特·伊斯特伍德（Clint Eastwood）逝世，享年九十六岁。
 
@@ -1528,8 +1410,6 @@ Des parents prennent des photos de leurs enfants à leur sortie de l'examen nati
 
 標籤：美国、美洲
 
-
----
 ### 黎智英送院惹关注 英国据报再促港府放人
 
 *2026-12-23 07:34｜香港特约记者 麦燕庭*
@@ -1554,8 +1434,6 @@ Des parents prennent des photos de leurs enfants à leur sortie de l'examen nati
 
 標籤：香港、政治、人权、港台
 
-
----
 ### 中国商务部称中美将进一步延长贸易休战协议，但未透露具体期限
 
 *2026-12-17 10:01｜更新：2026-12-17 10:02｜左依*
@@ -1578,13 +1456,11 @@ Des parents prennent des photos de leurs enfants à leur sortie de l'examen nati
 
 標籤：中美关系、政治
 
-
----
 ### 曼谷专栏 - 中美斗而不破，东南亚分化突围
 
 *2026-12-17 12:28｜曼谷特约记者 江枫*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/3c695e30-6ffe-11ed-adec-005056a97e36/w:480/p:1x1/carre-3000-%E6%9B%BC%E8%B0%B7%E4%B8%93%E6%A0%8F-bankok.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/3c695e30-6ffe-11ed-adec-005056a97e36/w:480/p:1x1/carre-3000-%E6%9B%BC%E8%B0%B7%E4%B8%93%E6%A0%8F-bankok.jpg?w=800&ssl=1&quality=75"></div>
 
 发表时间： 17/12/2026 - 13:28
 
@@ -1614,8 +1490,6 @@ G20峰会成员国首脑合影。 © REUTERS - Jonathan Ernst摄影
 
 標籤：中国、亚洲、国际、曼谷专栏
 
-
----
 ### 中商务部：对欧盟乳制品征反补贴税符合世贸规则
 
 *2026-12-22 20:57*
@@ -1646,8 +1520,6 @@ Beijing imposed the duties in the wake of a trade spat with Brussels that saw th
 
 標籤：欧洲、中国
 
-
----
 ### 中国AI企业“月之暗面”推出新模型 称可适配国产芯片
 
 *2026-12-22 17:03｜林兰*
@@ -1670,13 +1542,11 @@ The logo of Chinese company Moonshot AI is displayed alongside its Kimi app on a
 
 標籤：中国、人工智能、芯片
 
-
----
 ### 法国报纸摘要 - 国会不再容忍白宫与北京谈判以芯片为筹码，替对华“鹰派”注入新动力
 
 *2026-12-22 10:16｜夏榕*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75"></div>
 
 发表时间： 22/12/2026 - 11:16
 
@@ -1740,8 +1610,6 @@ The logo of Chinese company Moonshot AI is displayed alongside its Kimi app on a
 
 標籤：中国、美国、芯片、法国报纸摘要
 
-
----
 ### DeepSeek擬向普通用户收费 网络安全议题持续受关注
 
 *2026-12-22 09:53｜更新：2026-12-22 09:55｜娜塔莎*
@@ -1766,8 +1634,6 @@ The logo of Chinese company Moonshot AI is displayed alongside its Kimi app on a
 
 標籤：人工智能、中国
 
-
----
 ### 美研究指西藏就业政策涉强制劳动 中方斥为谣言
 
 *2026-12-22 09:13｜更新：2026-12-22 09:14｜娜塔莎*
@@ -1792,8 +1658,6 @@ The logo of Chinese company Moonshot AI is displayed alongside its Kimi app on a
 
 標籤：西藏、中国
 
-
----
 ### 中国向世卫通报中东呼吸综合征病例
 
 *2026-12-21 21:15*
@@ -1820,8 +1684,6 @@ MERS冠状病毒于2012年在沙特阿拉伯出现，毒性更强但传染性更
 
 標籤：医疗卫生、中国
 
-
----
 ### C919新开上海至澳门航线
 
 *2026-12-21 21:11｜更新：2026-12-21 21:11*
@@ -1844,8 +1706,6 @@ Le C919, avion de fabrication chinoise, effectue son premier service passager r�
 
 標籤：经济、中国
 
-
----
 ### 新加坡新调查：针对Megaspeed和另外三家公司
 
 *2026-12-21 21:06｜更新：2026-12-21 21:08｜肖曼*
@@ -1880,13 +1740,11 @@ Le C919, avion de fabrication chinoise, effectue son premier service passager r�
 
 標籤：美国、人工智能、司法、中国
 
-
----
 ### 法国世界报 - 《沙丘3》触中国政治红线？北京容忍门槛越来越低
 
 *2026-12-21 21:00｜林兰*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa091f66a-6ffe-11ed-be36-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-30000-%25E6%25B3%2595%25E5%259B%25BD%25E4%25B8%2596%25E7%2595%258C%25E6%258A%25A5-journallemonde.jpg&q=75"></div><p align="center"><em>Image carrée</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa091f66a-6ffe-11ed-be36-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-30000-%25E6%25B3%2595%25E5%259B%25BD%25E4%25B8%2596%25E7%2595%258C%25E6%258A%25A5-journallemonde.jpg&q=75"></div>
 
 发表时间： 21/12/2026 - 22:00
 
@@ -1914,8 +1772,6 @@ Le C919, avion de fabrication chinoise, effectue son premier service passager r�
 
 標籤：中国、法国世界报
 
-
----
 ### “辽宁舰”航母完成两个多月远海战备训练返航 创中国海军海上部署纪录
 
 *2026-12-21 17:04｜更新：2026-12-21 17:04｜林兰*
@@ -1940,8 +1796,6 @@ Le C919, avion de fabrication chinoise, effectue son premier service passager r�
 
 標籤：中国、军备
 
-
----
 ### 习近平充分肯定港澳特首及政府工作  望香港落实好"一五"规划
 
 *2026-12-21 14:37｜香港特约记者 麦燕庭*
@@ -1976,8 +1830,6 @@ Le C919, avion de fabrication chinoise, effectue son premier service passager r�
 
 標籤：香港、中国
 
-
----
 ### 法新社盘点习近平在2027年面临的挑战 :第四个任期、经济、 美国的敌意、与欧盟摊牌
 
 *2026-12-21 10:48｜艾米*
@@ -2030,8 +1882,6 @@ Le C919, avion de fabrication chinoise, effectue son premier service passager r�
 
 標籤：习近平、中国、政治、中美关系、中欧关系
 
-
----
 ### 美参院推进AI芯片出口管制 中方称将采取坚决措施
 
 *2026-12-21 08:55｜更新：2026-12-21 08:56｜娜塔莎*
@@ -2054,8 +1904,6 @@ Le C919, avion de fabrication chinoise, effectue son premier service passager r�
 
 標籤：中国、美国、芯片
 
-
----
 ### 《沙丘3》中国首映取消 北京批达赖喇嘛从事“反华分裂活动”
 
 *2026-12-21 08:35｜娜塔莎*
@@ -2082,8 +1930,6 @@ Le C919, avion de fabrication chinoise, effectue son premier service passager r�
 
 標籤：中国
 
-
----
 ### 社科院料中国明年GDP基本增长4.5%至4.6% 世银维持4.3%预期
 
 *2026-12-21 08:26｜更新：2026-12-21 08:32｜香港特约记者 麦燕庭*
@@ -2110,8 +1956,6 @@ Le C919, avion de fabrication chinoise, effectue son premier service passager r�
 
 標籤：香港、中国
 
-
----
 ### 美国国会能否堵死中国获取尖端芯片之路
 
 *2026-12-20 22:27｜更新：2026-12-20 22:30｜安德烈*
@@ -2152,8 +1996,6 @@ Le C919, avion de fabrication chinoise, effectue son premier service passager r�
 
 標籤：中国、美国、芯片、特朗普、习近平
 
-
----
 ### 日本关西经济团体时隔两年20日赴北京访问
 
 *2026-12-20 21:27｜东京特约记者 楚良一*
@@ -2176,8 +2018,6 @@ Le C919, avion de fabrication chinoise, effectue son premier service passager r�
 
 標籤：日本、中国
 
-
----
 ### 中国高校推出“官方翻墙”服务 师生可实名访问谷歌学术和维基百科
 
 *2026-12-20 21:22｜安娜*
@@ -2212,8 +2052,6 @@ Chine © 网络
 
 標籤：中国、教育、网控
 
-
----
 ### 世卫组织：中国发现3例中东呼吸综合征病例 1人死亡
 
 *2026-12-20 21:14｜安娜*
@@ -2254,8 +2092,6 @@ Chine © 网络
 
 標籤：中国、医疗卫生、世卫组织
 
-
----
 ### 乌克兰再次空袭克里米亚大桥导致交通中断
 
 *2026-12-20 20:59｜安德烈*
@@ -2288,8 +2124,6 @@ Chine © 网络
 
 標籤：乌克兰、俄罗斯、中国
 
-
----
 ### 中国工厂的灯正在熄灭——机器人不需要灯光
 
 *2026-12-20 20:53｜柏林特约记者 丹兰*
@@ -2338,8 +2172,6 @@ Chine © 网络
 
 標籤：中国、科技、人工智能
 
-
----
 ### 在中国的帮助下，老挝正着力发展其钾矿产业
 
 *2026-12-20 09:10｜更新：2026-12-20 11:54｜夏榕*
@@ -2392,8 +2224,6 @@ Chine © 网络
 
 標籤：老挝、中国、自然资源
 
-
----
 ### 三艘商船黑海遇袭 罗马尼亚谴责俄罗斯
 
 *2026-12-19 22:52｜安德烈*
@@ -2430,8 +2260,6 @@ Chine © 网络
 
 標籤：罗马尼亚、俄罗斯、乌克兰、中国
 
-
----
 ### 一件长袍能气死中国？——『沙丘3』首映被取消引爆热议
 
 *2026-12-19 22:38｜更新：2026-12-19 22:41｜安德烈*
@@ -2468,8 +2296,6 @@ Chine © 网络
 
 標籤：中国、电影、言论自由
 
-
----
 ### 拥有170年历史的巴黎巴诗威BHV百货即将破产清算
 
 *2026-12-18 21:39｜安娜*
@@ -2500,8 +2326,6 @@ BHV（Bazar de l'Hôtel de Ville），1856年开业，坐落于距离巴黎市�
 
 標籤：法国、贸易、经济
 
-
----
 ### 12月20日巴黎游行：纪念梁杰财，亚洲面孔的年轻人表达公民参政意识
 
 *2026-12-21 01:36｜更新：2026-12-21 17:01｜安东尼*
@@ -2526,20 +2350,8 @@ BHV（Bazar de l'Hôtel de Ville），1856年开业，坐落于距离巴黎市�
 
 呼吁维护包括亚裔人群的所有人的安全，反对种族主义；陈家辉是在法国政治的大语境里看亚裔人群的定向诉求。 Agir les Asiatiques 希望以平常心参与政治生活，注重亚洲人群的安全；他们有一种朴素的精准聚焦的力量。中国学生 Mallory 张，把眼光放到超出安全议题，走向更宏大的公民政治参与；谁参与？ 当然是亚裔人群，这是以 Stop Asian Hate 作为出发点发展过来的前提。三个视角，你一言我一语，各说各话；当这些观点与亚洲人在斗争 （ Asian en Lutte）, 法国华裔青年协会 ( ACJF ) 等共同参加示威的团体碰撞在一起，当观点与组织整合在一起，解释了这些亚洲面孔的青年们从巴士底到共和国广场这一段路上小试锋芒的兴𡘊：以公民身份更多地参与法国的政治生活。
 
------------------------------------------------
-
-12月20日巴黎游行：纪念梁杰财，亚洲面孔的年轻人表达公民参政意识
-
-X 法广简体中文 : https://x.com/RFI_Cn/status/2134767428412359047?s=20
-
-X 法廣繁體中文 : https://x.com/RFI_TradCn/status/2134769634368995482?s=20
-
-Tiktok : https://www.tiktok.com/@rfi_cn/video/7721517416945126678?is_from_webapp=1&sender_device=pc
-
 標籤：法国、政治
 
-
----
 ### 法国2027年借债创新高 达3400亿欧元
 
 *2026-12-22 16:09｜娜塔莎*
@@ -2562,8 +2374,6 @@ Tiktok : https://www.tiktok.com/@rfi_cn/video/7721517416945126678?is_from_webapp
 
 標籤：法国
 
-
----
 ### 法国缉毒创纪录 2025年查获可卡因84.3吨
 
 *2026-12-22 14:33｜更新：2026-12-22 15:29｜娜塔莎*
@@ -2588,8 +2398,6 @@ Tiktok : https://www.tiktok.com/@rfi_cn/video/7721517416945126678?is_from_webapp
 
 標籤：法国、毒品
 
-
----
 ### 法国两少年涉恐遭起诉 “不屈法国”批未获袭击预警
 
 *2026-12-21 09:30｜更新：2026-12-21 09:33｜娜塔莎*
@@ -2614,8 +2422,6 @@ Tiktok : https://www.tiktok.com/@rfi_cn/video/7721517416945126678?is_from_webapp
 
 標籤：法国
 
-
----
 ### 法国外长进入加沙 呼吁持续开放人道通道
 
 *2026-12-21 09:08｜更新：2026-12-21 09:10｜娜塔莎*
@@ -2638,8 +2444,6 @@ Tiktok : https://www.tiktok.com/@rfi_cn/video/7721517416945126678?is_from_webapp
 
 標籤：加沙地带、法国、以色列
 
-
----
 ### 马克龙将赴黎巴嫩与法国维和官兵共度圣诞节
 
 *2026-12-20 21:17｜更新：2026-12-20 21:18｜安娜*
@@ -2680,8 +2484,6 @@ EU leaders meet in Brussels REUTERS - Christian Hartmann
 
 標籤：马克龙、黎巴嫩、军事、法国
 
-
----
 ### 法国多地再度爆发抗议生活成本高涨示威活动 662人被捕 内政部称安保部署成效显著
 
 *2026-12-19 21:22｜更新：2026-12-19 21:22｜安娜*
@@ -2724,8 +2526,6 @@ Protest against the high cost of living and austerity in France REUTERS - Stepha
 
 標籤：法国、社会冲突
 
-
----
 ### 流感疫情在大巴黎地区和上法兰西大区两地进入流行阶段 法国另有8地区处于警戒状态
 
 *2026-12-19 13:21｜珍妮特*
@@ -2760,8 +2560,6 @@ Protest against the high cost of living and austerity in France REUTERS - Stepha
 
 標籤：医疗卫生、法国
 
-
----
 ### 法国酝酿新法案，计划禁止15岁以下未成年人使用部分社交媒体
 
 *2026-12-17 23:42｜更新：2026-12-17 23:42｜阿曼亭*
@@ -2792,8 +2590,6 @@ Protest against the high cost of living and austerity in France REUTERS - Stepha
 
 標籤：社会、网络、法国
 
-
----
 ### 旅法大熊猫双胞胎即将回国 新一对明年1月抵法
 
 *2026-12-16 21:47｜安娜*
@@ -2838,8 +2634,6 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 標籤：法国、中国、外交
 
-
----
 ### 法国人口出生率的下降速度开始放缓
 
 *2026-12-15 19:58｜更新：2026-12-15 23:43｜阿曼亭*
@@ -2868,8 +2662,6 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 標籤：人口、法国
 
-
----
 ### 法国预算案过关在望 政府再避倒阁危机
 
 *2026-12-14 19:17｜娜塔莎*
@@ -2892,8 +2684,6 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 標籤：法国
 
-
----
 ### 法国媒体CNews涉偏颇报道及煽动仇恨言论 遭创纪录罚款
 
 *2026-12-14 18:17｜更新：2026-12-14 18:22｜娜塔莎*
@@ -2914,8 +2704,6 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 標籤：法国
 
-
----
 ### 法国生活 - Z世代VS婴儿潮世代：如今在法国做年轻人更难吗？
 
 *2026-12-14 14:32｜艾米*
@@ -2958,8 +2746,6 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 標籤：法国、社会、经济、法国生活
 
-
----
 ### 法国总统选举：法国绿党批准与梅朗雄阵营结盟
 
 *2026-12-13 19:13｜更新：2026-12-13 19:13｜娜塔莎*
@@ -2986,8 +2772,6 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 標籤：法国、2027法国总统选举
 
-
----
 ### 法国总统选战升温：右翼候选人利斯纳集会吸引约一万多人
 
 *2026-12-13 18:13｜更新：2026-12-13 20:42｜娜塔莎*
@@ -3010,8 +2794,6 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 標籤：法国、政治、2027法国总统选举
 
-
----
 ### 法国多个政府部门遭黑客入侵
 
 *2026-12-12 20:46｜更新：2026-12-12 20:47｜娜塔莎*
@@ -3034,8 +2816,6 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 標籤：法国、网络袭击
 
-
----
 ### 法国7名警察涉暴力案 检方求处18个月缓刑
 
 *2026-12-11 20:43｜娜塔莎*
@@ -3060,8 +2840,6 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 標籤：法国
 
-
----
 ### 马克龙宣布加强打击加勒比地区毒品走私
 
 *2026-12-11 20:32｜更新：2026-12-11 20:33｜娜塔莎*
@@ -3086,8 +2864,6 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 標籤：马克龙、法国、毒品
 
-
----
 ### 法国：总理勒科尔尼暂时松了一口气，躲过两项不信任动议
 
 *2026-12-11 16:55｜阿曼亭*
@@ -3112,8 +2888,6 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 標籤：政治、法国
 
-
----
 ### 法国外长访华 呼吁北京对中法贸易进行“实质性再平衡”
 
 *2026-12-11 16:09｜更新：2026-12-11 16:09｜艾米*
@@ -3160,8 +2934,6 @@ France's Beauval Zoo bids final goodbye to giant panda twins REUTERS - Tom Nicho
 
 標籤：法国、中国
 
-
----
 ### 法国海军在大西洋查获逾7吨可卡因 马克龙称重创贩毒集团
 
 *2026-12-10 21:53｜安娜*
@@ -3188,8 +2960,6 @@ French President Macron attends Ecole de Guerre anniversary in Paris via REUTERS
 
 標籤：马克龙、法国、毒品
 
-
----
 ### 马克龙吁欧洲合力支持法国人工智能公司Mistral 称其为“欧洲公共产品”
 
 *2026-12-10 21:44｜安娜*
@@ -3218,8 +2988,6 @@ French President Macron attends Ecole de Guerre anniversary in Paris via REUTERS
 
 標籤：马克龙、法国、欧洲、科技、人工智能
 
-
----
 ### 马克龙与泽连斯基巴黎会晤推迟 法方称预计近期举行
 
 *2026-12-09 21:25｜安娜*
@@ -3250,8 +3018,6 @@ France/Ukraine © REUTERS - Alice Sacco
 
 標籤：法国、马克龙、乌克兰、泽连斯基、军事
 
-
----
 ### 2027社会保障预算案：法国政府宣布使用宪法第49.3条款，启动政府责任程序
 
 *2026-12-08 23:19｜阿曼亭*
@@ -3298,8 +3064,6 @@ France/Ukraine © REUTERS - Alice Sacco
 
 標籤：政治、法国
 
-
----
 ### 法国启动大规模核电计划 拟新建最多20座反应堆
 
 *2026-12-08 21:29｜安娜*

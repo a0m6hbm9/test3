@@ -580,24 +580,39 @@ def _trim_md_tail(lines, own_title, all_titles, slug=""):
             if _am:
                 alt = " ".join(html_mod.unescape(_am.group(1)).split())
             _em = re.search(r"<em>(.*?)</em>", s, re.S)
-            cap = alt or (" ".join(re.sub(r"<[^>]+>", " ", _em.group(1)).split()) if _em else "")
+            cap_em = " ".join(re.sub(r"<[^>]+>", " ", _em.group(1)).split()) if _em else ""
+            cap = alt or cap_em
             key = norm_title_key(cap)
             if key and key in title_keys:
                 matched = True
                 matched_cut = i
                 img_h += 1
                 cut = i
+                if slug in _TAIL_TRIM_SLUGS or slug in _STRONG_TAIL_SLUGS:
+                    continue
+                break
+            if cap_em:
+                # 一行「圖＋<em> 圖說」等同 XML 嘅「圖 block」＋「em caption block」兩塊：
+                # em 圖說 ≤120 字一律算尾候選；已有標題群時先加 text_h／img_h
+                if len(cap_em) > 120:
+                    break
+                if _is_tail_headline(cap_em) or text_h or img_h:
+                    text_h += 1
+                cut = i
+                if text_h:
+                    img_h += 1
                 continue
             if cap and _is_tail_headline(cap):
                 img_h += 1
                 cut = i
                 continue
             if not cap:
+                cut = i
                 if text_h:
                     img_h += 1
-                    cut = i
                 continue
-            break
+            cut = i
+            continue
         text = clean_text_line(s)
         if not text:
             cut = i

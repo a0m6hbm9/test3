@@ -8,10 +8,6 @@
 
 州政府称措施为加强网上付款系统安全；民众可在指定柜台以现金或支票付款。
 
-本摘要由AI辅助生成，仅供参考
-
----
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_075134.png%3Fitok%3DNVc-76qm&q=75"></div>
 
 砂拉越政府暂停政府服务的电子付款设施。（图：Sarawak Tribune）
@@ -26,8 +22,6 @@
 
 標籤：网络攻击、cyberattack、cybersecurity、砂拉越、Sarawak
 
-
----
 ### 中国山西化工厂爆炸起火 至少两人死亡
 
 *2026-12-24 07:26｜8world*
@@ -39,10 +33,6 @@
 爆炸造成浓烟冲天，附近建筑窗户被震碎；紧急部门从附近城镇增派人员救援。
 
 网传视频称数十公里外也有震感，但法新社无法证实相关视频真伪。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_072652.png%3Fitok%3Dxvq8EQIm&q=75"></div>
 
@@ -62,8 +52,6 @@
 
 標籤：大爆炸、explosion、大火、死亡、china 中国
 
-
----
 ### 美中同意延长贸易休战期半年 至明年7月10日
 
 *2026-12-24 07:15｜8world*
@@ -73,10 +61,6 @@
 原本下月10日到期的休战协议获延长，双方称可避免经济受不必要干扰。
 
 美方表示将继续同中方建立贸易关系，同时推动生产回流美国并维护国家安全。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F2026-12-08t150725z_2133149924_rc2q3palmsnu_rtrmadp_3_iran-crisis-usa-sanctions.jpg%3Fitok%3DpRtwIlu5&q=75"></div>
 
@@ -94,8 +78,6 @@
 
 標籤：中美贸易休战协议、trade agreement、贸易战、美国、China
 
-
----
 ### CTE巴士撞多车 警现场开多枪 40岁司机身亡
 
 *2026-12-24 00:46｜8world*
@@ -144,12 +126,8 @@
 
 他说：“我已告诉警方，公众安全是首要考量。如果有人对公众安全构成威胁，警方应在必要且符合法律规定的情况下，使用致命武力。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fimage_title_4.jpg%3Fitok%3DvH76fE7y&q=75"></div><p align="center"><em>巴士在中央快速公路接连撞上多辆车 警方已截停巴士</em></p>
-
 標籤：巴士意外、Central Expressway、CTE、CTE巴士撞多车
 
-
----
 ### CapitaStar应用程序遭未经授权访问 部分会员个人资料可能外泄
 
 *2026-12-23 23:18｜8world*
@@ -159,10 +137,6 @@
 部分会员账户的电子购物礼券被擅自兑换，公司正联系受影响的会员，并着手恢复他们的账户余额。
 
 CapitaStar应用程序已恢复运作，公司已报警并向个人资料保护委员会通报此事，同时呼吁会员提高警惕，留意账户及交易记录。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2FUntitled%2520Design%2520%285%29.jpg%3Fitok%3DqgXK0mEE&q=75"></div>
 
@@ -198,8 +172,6 @@ CapitaStar是本地的生活与购物奖励计划，会员可在参与计划的�
 
 標籤：凯德集团、CapitaLand、capitastar
 
-
----
 ### 处理情侣纠纷途中酿祸 台警车闯红灯撞死男大生
 
 *2026-12-24 00:02｜8world*
@@ -209,10 +181,6 @@ CapitaStar是本地的生活与购物奖励计划，会员可在参与计划的�
 三重警分局长23日向死者家属致歉，称涉案警员未停等并留意左右来车，警员承认疏失。
 
 台湾规定警车执行紧急任务可优先通行，但仍须注意安全；涉案警员已移送新北地检署讯问。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F2312twn2.jpg%3Fitok%3DDyvth5q0&q=75"></div>
 
@@ -226,8 +194,6 @@ CapitaStar是本地的生活与购物奖励计划，会员可在参与计划的�
 
 標籤：致命车祸、不治身亡、警车
 
-
----
 ### 警证实司机有精神病史 目击者：现场听到枪声
 
 *2026-12-23 23:51｜8world*
@@ -237,10 +203,6 @@ CapitaStar是本地的生活与购物奖励计划，会员可在参与计划的�
 警方已在武吉知马快速公路靠近万礼立交桥前截停巴士，司机已被控制。
 
 目击者称至少8辆车沿约1公里路段受损；有人称现场听到枪声，司机情况不详。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fscreenshot_2026-12-23_235136.png%3Fitok%3DW8BZT-xC&q=75"></div>
 
@@ -260,12 +222,8 @@ CapitaStar是本地的生活与购物奖励计划，会员可在参与计划的�
 
 警方晚上10点20分左右也在Facebook发文表示，受这起事件影响，中央快速公路往实里达快速公路方向、过了摩绵路出口的路段，以及武吉知马快速公路往实里达快速公路方向、万礼路出口前的路段，交通严重拥堵。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fimage_title_4.jpg%3Fitok%3DvH76fE7y&q=75"></div><p align="center"><em>巴士在中央快速公路接连撞上多辆车 警方已截停巴士</em></p>
-
 標籤：accident、严重车祸、连环车祸、CTE巴士撞多车
 
-
----
 ### 五天未获物流公司上门取件 商家暂关Lazada网店
 
 *2026-12-23 23:16｜8world*
@@ -275,10 +233,6 @@ CapitaStar是本地的生活与购物奖励计划，会员可在参与计划的�
 Lazada表示，受物流服务调整影响的商家将从本月29日起改用Lazada Logistics，平台也正检讨和改善客服流程。
 
 受影响商家不会因买家或系统取消订单而受罚，若订单履约表现因物流延误受到影响，也可在适用情况下申请豁免。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_lazada_pickup.jpg%3Fitok%3DhPBUatUM&q=75"></div>
 
@@ -292,8 +246,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：物流公司、Ninja Van、Lazada、网购平台
 
-
----
 ### 日本名古屋疑发生街头抢劫案 一名男子被抢走逾1亿日元
 
 *2026-12-23 23:03｜8world*
@@ -303,10 +255,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 男子在名古屋市东区街头遭棒状物击打头部，可能也被喷洒喷雾剂；无生命危险。
 
 爱知县警方相信有3名嫌犯乘白色休旅车逃离，正追查下落。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fscreenshot_2026-12-23_230630.png%3Fitok%3Df7F-tRSy&q=75"></div>
 
@@ -324,8 +272,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：日本、Japan、街头抢劫、robbery
 
-
----
 ### 韩国越多人改买现成泡菜 传统习俗逐渐式微
 
 *2026-12-23 22:45｜林妍叔*
@@ -335,10 +281,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 调查显示，购买现成泡菜的韩国家庭比率从2020年不到三成升至逾四成。
 
 韩国泡菜去年出口额创1亿6400万美元新高，但业者仍面对低价中国进口泡菜竞争。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 韩国泡菜出口到全球100多个国家，但这道韩国国民美食的前景却隐忧重重。越来越多当地人因腌制泡菜费时费力，改而购买现成泡菜，传统的越冬泡菜制作习俗逐渐式微。
 
@@ -352,8 +294,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：韩国、泡菜、South Korea、Kimchi
 
-
----
 ### 文庆路住宅单位遭破门行窃 涉案六旬男子三小时内落网
 
 *2026-12-23 21:32｜8world*
@@ -364,18 +304,12 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 男子明天（24日）将被控上法庭，一旦罪成，可被判坐牢最长十年及罚款。
 
-本摘要由AI辅助生成，仅供参考
-
----
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2FB43268EF-318F-46B4-BE28-D7FB3D7B0F91.jpeg%3Fitok%3D4kyd5nVf&q=75"></div><p align="center"><em>示意图。（图：TODAY）</em></p>
 
 文庆路上段一个住宅单位发生破门行窃案，警方在接获报案后三小时内，逮捕一名涉嫌干案的60岁男子。警方今天（23日）发表文告说，昨天中午12点左右接获报案，指文庆路上段一个住宅单位发生破门行窃案。勿洛警署的警员展开后续调查，并借助警方电眼和闭路电视拍下的画面，确认男子的身份，在接获报案后三小时内将他逮捕。男子将在明天（24日）被控上法庭。他涉嫌触犯《刑事法典》第451条文，即破门入屋以干下可判监禁的罪行。一旦罪成，可被判坐牢最长十年及罚款。警方提醒公众，即使只是短暂外出，也应确保门窗和其他出入口锁好，同时避免在屋内存放大量现金和贵重物品。公众也可在出入口安装防盗警报器、感应灯或闭路电视，并定期检查，确保设备运作正常。
 
 標籤：housebreaking、破门行窃、文庆路
 
-
----
 ### 巴士在中央快速公路接连撞上多辆车 警方已截停巴士
 
 *2026-12-23 21:40｜8world*
@@ -385,10 +319,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 事发时巴士上没有乘客；司机已被控制。
 
 警方称司机相信有精神疾病病史，目前没有证据显示事件涉及恐袭。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 一辆失控的巴士在中央快速公路与多辆车辆发生碰撞。警方已在武吉知马快速公路、靠近万礼立交桥前截停巴士，司机也已被控制。警方在Facebook发文表示，事发时巴士上没有乘客，并呼吁公众避开有关路段。
 
@@ -412,8 +342,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：CTE巴士撞多车、中央快速公路、accident、交通意外、CTE
 
-
----
 ### 企业用AI提效却可能留下漏洞 商会盼明确防护指标
 
 *2026-12-23 21:42｜黄秋怡*
@@ -423,10 +351,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 中小企业商会希望当局在加强执法的同时，明确列出企业须落实的防护措施，并提供更具针对性的援助。
 
 受访专家指出，当前网络威胁情况严峻，企业除了添购防护工具，也须投入足够的人力和资源，不应等到下一个预算周期才采取行动。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 越来越多企业利用人工智能提高营运效率，却可能在不知情的情况下留下网络安全漏洞，甚至不知道如何修补。新加坡中小企业商会希望，当局在加强执法的同时，明确列出企业须落实的防护措施，并提供更具针对性的援助。 个人资料保护委员会今天（23日）宣布，将加强执法，对未履行个人资料保护义务的机构采取行动。新加坡网络安全局也将为中小企业提供更多援助。 新加坡科技设计大学信息系统科技与设计实务副教授龚君文认为，目前全球网络威胁情况严峻，他引述勒索软件追踪网站的数据指出，今年被列为“受害者”的新加坡机构已超过85家，比去年全年还多。加上目前正值年底假期，不少企业员工休假，也可能让攻击者有机可乘。 龚君文说：“一些企业为了节省开支而忽略网络安全，也有企业虽然购买了不少防护工具，却没有足够的人手和预算进行管理”。他呼吁企业立即检讨资源分配，不要等到下一个预算周期才采取行动。
 
@@ -442,8 +366,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：网络攻击、网安事故、网络安全、个人资料保护、中小企业
 
-
----
 ### 我国网安进入高度戒备状态 专家呼吁企业和机构立即行动
 
 *2026-12-23 20:31｜8world*
@@ -454,18 +376,12 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 受访学者指出，区域多国近几周也提高警戒；企业须同时投入工具、人手和预算，才能有效防护。
 
-本摘要由AI辅助生成，仅供参考
-
----
-
 我国网安进入高度戒备状态，受访专家呼吁企业和机构立即行动，将网络安全列为首要任务。专家建议商家减少暴露在网上的资料，并主动、定期检查系统弱点，比攻击者先行一步解决疏漏，才能有效提高防护。
 
 新加坡科技设计大学信息系统科技与设计实务副教授龚君文表示：“不只是新加坡，我们的邻国马来西亚、印度、印尼、日本过去几个星期也先后提高了警戒那个成效就需要（商家）把那个网络安全看成必要，因为很多公司都能省就省，也有的企业买了很多防护工具，却没有足够的人手跟预算去设置和管理，一定要双双管齐下。”
 
 標籤：网络安全、cybersecurity
 
-
----
 ### 新柔地铁票价敲定 跨境德士及巴士业者不担心生意受冲击
 
 *2026-12-23 19:40｜吕思娴*
@@ -477,10 +393,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 汉达英达计划在明年初推出加强版会员优惠计划，让乘客享有更多车资优惠。
 
 新柔德士同业协会荣誉秘书长阿都阿兹（Abdul Aziz）则认为，新柔地铁开通初期，可能吸引不少公众尝鲜，短期内或影响跨境德士的需求。不过，长远来看，他相信跨境德士凭借点对点接送服务的优势，仍能保有一定的客群。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 新柔地铁敲定票价 ，面对新的竞争，受访跨境德士和巴士业者认为，他们提供的服务仍有一定的市场需求，因此不担心生意受到冲击。
 
@@ -516,8 +428,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：新柔地铁系统、RTS
 
-
----
 ### 实龙岗路商业大楼 四名中年妇涉嫌从事色情活动被捕
 
 *2026-12-23 18:40｜8world*
@@ -529,10 +439,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 四名女子因涉嫌触犯《妇女宪章》被捕，警方也在调查她们是否违反《按摩院法令》。
 
 警方呼吁业主主动查核租户的经营活动，并强调将严厉对付纵容租户从事卖淫活动或无照提供按摩服务的业主。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Ffour_women_arrested.png%3Fitok%3D6XKrT9rN&q=75"></div>
 
@@ -556,8 +462,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：实龙岗路上段、upper serangoon road、扫黄、卖淫活动、按摩院、妇女宪章、SPF
 
-
----
 ### 聚会规模缩小 圣诞蛋糕掀“小巧风”
 
 *2026-12-23 16:03｜蔡可涵*
@@ -592,8 +496,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：Christmas、logcakes、树桐蛋糕、圣诞蛋糕
 
-
----
 ### 当局一个月内扣押174辆注销车辆 今年累计扣押639辆
 
 *2026-12-23 16:03｜张慧仙*
@@ -603,10 +505,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 截至11月底，约7万8224辆注销车辆中，有975辆未在规定期限内妥善处理，占1.2%，高于去年的0.7%和前年的0.9%。
 
 从本月1日起，因未妥善处理注销车辆而被定罪后仍不处理车辆者，每天最高可被罚款500元。陆交局也将在明年底前落实授权出口商计划，收紧车辆出口管制。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 陆路交通管理局和警方加强打击非法持有和使用注销车辆的行为，在为期一个月的联合执法行动中，共扣押174辆未妥善处理的注销车辆，以展开进一步调查。
 
@@ -650,8 +548,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：已注销车辆、deregistered vehicle、陆路交通管理局、Land Transport Authority、新加坡警察部队、Singapore Police Force
 
-
----
 ### 马国柔佛有望实现今年吸引1200万名过夜游客的目标
 
 *2026-12-23 22:34｜8world*
@@ -663,10 +559,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 州政府拨出约500万令吉改善自然公园等景点设施，生态旅游将继续是吸引游客的重点。
 
 甘榜双溪马来由渔村今年首10个月迎来约3万2000名游客，是去年全年的3倍多；当地也面对兼顾旅游、保育和村民利益的挑战。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 马来西亚柔佛州有望实现今年吸引1200万名过夜游客的目标。
 
@@ -680,8 +572,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：马来西亚、柔佛州、Malaysia、Johor
 
-
----
 ### 巫统总秘书：国阵所有内阁成员已提辞呈
 
 *2026-12-23 22:19｜8world*
@@ -691,10 +581,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 巫统副主席卡立诺丁已呈辞国防部长职，预计24日正式卸任。
 
 部分消息称仍有数名内阁成员未辞职；天然资源及环境永续部长亚瑟古律是否呈辞仍待确认。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2312umno.jpg%3Fitok%3DUSjuikA9&q=75"></div>
 
@@ -706,8 +592,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：马国国阵退出团结政府、巫统、辞职、阿末扎希、安华
 
-
----
 ### 泰国将迎来冷空气 东北部地区气温可能下降7摄氏度
 
 *2026-12-23 21:33｜8world*
@@ -717,10 +601,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 冷空气预计26日至27日影响泰国北半部及南中国海；东北部降3到7摄氏度，其他北半部地区降2到5摄氏度。
 
 23日至24日北半部粉尘和烟霾浓度可能上升；泰国湾南部浪高可逾3米，小型船只受促暂勿出海。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fjhasbwf.png%3Fitok%3DBVgYLqWt&q=75"></div><p align="center"><em>示意图。（图：曼谷邮报）</em></p>
 
@@ -740,8 +620,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：曼谷、Bangkok、降温
 
-
----
 ### 1月1日起入境马国游客须填写数码入境卡 包括新加坡护照持有者
 
 *2026-12-23 20:15｜8world*
@@ -751,10 +629,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 新加坡旅客经新山苏丹依斯干达大厦或其他指定关卡入境，也须预先提交，以便通关更顺畅。
 
 新版入境卡涵盖行程资料和健康申报；永久居民、长期准证持有者和外交人员可豁免入境卡，但仍须做健康申报。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F980986981_1173768212019805_2241531941750097001_n.jpeg%3Fitok%3DiExELbeb&q=75"></div>
 
@@ -774,8 +648,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：马来西亚、入境卡、Malaysia、arrival card
 
-
----
 ### 赶时间搭地铁 平时搭巴士？马国民众谈越堤新选择
 
 *2026-12-23 19:55｜叶衍娴*
@@ -785,10 +657,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 多名受访马国民众认为9令吉可接受、9新元偏贵，平时仍倾向搭巴士，赶时间或关卡拥堵才考虑搭地铁。
 
 外国车辆入境准证收费明年调高后，部分车主考虑转向公共交通，但转乘便利、行李和购物需求仍影响选择。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fcanva_68.png%3Fitok%3DmWKDzyiC&q=75"></div>
 
@@ -824,8 +692,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：新柔地铁、RTS Link、马来西亚、Malaysia
 
-
----
 ### 印尼17岁女生疑遭霸凌致死 四青少年被控谋杀
 
 *2026-12-23 19:51｜8world*
@@ -835,10 +701,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 警方称，死者上月在玛琅遭人从摩托车上拉下并拳打脚踢；据报她长期遭霸凌。
 
 案件曾引发骚乱，聆讯闭门并移师泗水举行；法院预计明年1月7日裁决。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2312indo.jpg%3Fitok%3DknshuzkQ&q=75"></div>
 
@@ -852,8 +714,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：霸凌、控谋杀罪、致死、青少年、东爪哇省
 
-
----
 ### 厄尔尼诺现象引发严重旱情 印尼白米产量或大幅下滑
 
 *2026-12-23 18:33｜8world*
@@ -863,10 +723,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 官方预计今年11月至明年1月白米产量年比减25%至372万吨；明年1月料锐减近五成至89万吨。
 
 供应紧张可能使米价维持近历史高位，加剧食品通胀和民众生活负担。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fscreenshot_2026-12-23_183330.png%3Fitok%3DiQlQWkd5&q=75"></div><p align="center"><em>示意图。（图：法新社）</em></p>
 
@@ -886,8 +742,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：印度尼西亚、Indonesia、白米、rice、El Niño、厄尔尼诺
 
-
----
 ### 卡立诺丁：安华曾多次致电 建议委任他为副首相
 
 *2026-12-23 18:10｜8world*
@@ -897,10 +751,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 卡立诺丁说，他要求安华先同巫统主席阿末扎希商讨，后因怀疑未沟通而主动告知阿末扎希。
 
 巫统认为卡立诺丁出任副首相不合适；他将服从党决定，24日向安华递交辞呈。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 据报道，马来西亚国防部长兼巫统副主席卡立诺丁透露，首相安华曾多次致电他，建议委任他为副首相，他也有将此事告知国民阵线兼巫统主席阿末扎希。
 
@@ -912,18 +762,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 马国国防部今天（23日）为他举办欢送仪式。他在仪式结束后召开新闻发布会，说明获邀出任副首相，以及党决定退出团结政府的缘由。
 
-卡立诺丁：安华曾多次致电 建议委任他为副首相
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_172820.png%3Fitok%3DexJISGCG&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fkhalid.jpg%3Fitok%3Dpggnipf2&q=75"></div><p align="center"><em>马来西亚国防部长卡立诺丁宣布辞职</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_razlan_rafii.jpeg%3Fitok%3Djw1OkjBE&q=75"></div><p align="center"><em>传阿末扎希求见元首遭拒 前政治秘书否认</em></p>
-
 標籤：马国国阵退出团结政府、马来西亚、malaysia、卡立诺丁、Khaled Nordin
 
-
----
 ### 旋风袭砂拉越民都鲁 轿车被吹翻工厂屋顶受损
 
 *2026-12-23 17:40｜8world*
@@ -933,10 +773,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 附近工厂屋顶、支架和围篱等设施受损，现场一片凌乱。
 
 涉事车辆数量、财物损失和是否有人受伤仍待确认；吉隆坡国际机场周边同日也出现疑似龙卷风现象。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fscreenshot_2026-12-23_174218.png%3Fitok%3D979T05lt&q=75"></div>
 
@@ -960,8 +796,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：马来西亚、Malaysia、砂拉越、Sarawak
 
-
----
 ### 新柔地铁票价高于预期 商会：越堤族落户新山热潮或减缓
 
 *2026-12-23 16:05｜周依琳*
@@ -971,10 +805,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 赖君杰认为，高票价可能削弱在新山置业、落户并往返新加坡工作的吸引力。
 
 他盼客流增加后票价可下调，并看好新柔地铁带动新山旅游、零售和夜间经济。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_rts_jeffrey_lai.jpg%3Fitok%3DU64bRJmn&q=75"></div>
 
@@ -1010,8 +840,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：新柔地铁、RTS Link、马来西亚、Malaysia、新加坡、Singapore、赖君杰、Jeffrey Lai、票价、Ticket prices
 
-
----
 ### 马来西亚国防部长卡立诺丁宣布辞职
 
 *2026-12-23 16:03｜8world*
@@ -1021,10 +849,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 巫统决定退出政府，并要求全体正副部长集体辞职；卡立说辞职是巫统决定。
 
 首相安华曾宣布委任卡立接任副首相，但巫统最高理事会拒绝接受新委任。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fkhalid.jpg%3Fitok%3DSgzwLXbB&q=75"></div><p align="center"><em>卡立诺丁。（图：星报）</em></p>
 
@@ -1044,8 +868,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：马来西亚、Malaysia、卡立诺丁、Khaled Nordin、马国国阵退出团结政府
 
-
----
 ### 涉在缅甸经营诈骗园区 中国男子被日本引渡赴美面控
 
 *2026-12-23 22:20｜8world*
@@ -1055,10 +877,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 美国检方指37岁的苏元淼在缅甸园区管理加密货币投资诈骗，园区据报有逾1万名诈骗人员。
 
 苏元淼被控串谋实施电信诈骗和洗钱；另外两名涉案男子目前被扣押在泰国。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F07%2Fistock-1056779176_handcuff_arrest.png%3Fitok%3DtiurrWJJ&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
@@ -1078,8 +896,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：诈骗园区、scam centre、缅甸
 
-
----
 ### 芬兰领空发生涉嫌侵犯领空事件 相关部门展开调查
 
 *2026-12-23 21:56｜8world*
@@ -1091,10 +907,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 芬兰军方较早前在西海岸展开反无人机行动，但未说明被击落飞行器是否从西面进入领空。
 
 今年多架军用无人机误入芬兰和波罗的海国家领空，引发俄乌战争外溢至北约成员国的担忧。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fscreenshot_2026-12-23_215549.png%3Fitok%3DvZtMcXoR&q=75"></div><p align="center"><em>芬兰空军。（图：美联社）</em></p>
 
@@ -1108,8 +920,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：芬兰、Finland、侵犯领空、airspace
 
-
----
 ### 圣诞节停火协议生效前夕 俄罗斯向乌克兰发动袭击
 
 *2026-12-23 21:14｜8world*
@@ -1119,10 +929,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 基辅2死20伤，能源设施受损约33万人断电；扎波罗热9人死亡，东南部另有3人遇难。
 
 泽连斯基谴责俄方停火前持续攻击；首轮48小时停火将于新加坡时间24日清晨5点生效。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fscreenshot_2026-12-23_211511.png%3Fitok%3D7DKacirN&q=75"></div><p align="center"><em>俄罗斯军队。（图：路透社）</em></p>
 
@@ -1144,8 +950,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：俄罗斯、Russia、Ukraine、乌克兰
 
-
----
 ### 梁杰财遇害掀安全忧虑 纽约亚裔还安全吗？
 
 *2026-12-23 19:38｜8world*
@@ -1155,10 +959,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 纽约警方将在地铁增派300名警员并获国民警卫队支援；亚裔社群对加强保安和扩大监控风险看法不一。
 
 当局称暂无证据显示袭击涉及种族动机，但今年纽约反亚裔仇恨犯罪案件总数已超过去年全年。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2312newyork.jpg%3Fitok%3DLUMhGVYz&q=75"></div>
 
@@ -1172,8 +972,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：华裔厨师遇袭、梁杰财、Jacky Liang Jie Cai、地铁遇袭、Subway Attack、亚裔、纽约市
 
-
----
 ### 玻利维亚暴雨成灾 至少六人死亡 35名矿工受困
 
 *2026-12-23 15:48｜8world*
@@ -1183,10 +981,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 拉巴斯以北马皮里镇一座金矿被河水灌入，35名矿工受困地下。
 
 矿工已爬到通风井高处待援；救援人员需专门机械设备展开营救。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fscreenshot_2026-12-23_154740.png%3Fitok%3DRvoZK0xU&q=75"></div>
 
@@ -1206,8 +1000,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：厄尔尼诺、El Nino、玻利维亚、Bolivia
 
-
----
 ### 老板用AI写电邮派工作 员工抱怨：感觉被AI骚扰
 
 *2026-12-23 15:39｜8world*
@@ -1217,10 +1009,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 法国调查显示，55%管理人员每周至少使用一次AI工具处理报告、数据分析和同事沟通。
 
 专家提醒，AI可协助生产和组织工作，但团队沟通不应只为省时间而交给AI，管理仍须以人为本。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261204_ls_ai-tools-chatgpt.jpg%3Fitok%3DeOPgcEOp&q=75"></div><p align="center"><em>示意图。（图：Pexels）</em></p>
 
@@ -1248,8 +1036,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：职场、老板、boss、人工智能、Artificial Intelligence
 
-
----
 ### 秘鲁山区发生泥石流 至少31人死亡
 
 *2026-12-23 15:31｜8world*
@@ -1259,10 +1045,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 受灾车辆包括两辆载有数十名乘客的巴士，部分乘客逃生，另一些人被河水冲走。
 
 秘鲁5天内发生第二起泥石流；气象部门预警中南部高原强降雨将持续至23日。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fafp_e39c7t4.jpg%3Fitok%3Dsgdn8DPJ&q=15"></div>
 
@@ -1286,8 +1068,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：秘鲁、Peru、泥石流、avalanche
 
-
----
 ### 巫统霹雳州联委会传寻求解散州议会 州政局走向引关注
 
 *2026-12-23 15:19｜8world*
@@ -1316,8 +1096,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：巫统、UMNO、马来西亚、Malaysia、霹雳州、Perak
 
-
----
 ### 特斯拉遭控未及时刹车或警告 致命车祸死者家属提告
 
 *2026-12-23 12:46｜8world*
@@ -1327,10 +1105,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 44岁医生赛义德去年5月驾驶Model 3并启动自动驾驶仪，最终在伊利诺州与拖车相撞身亡。
 
 诉状称车辆摄像系统事前11.2秒已侦测到拖车会横穿行驶路线，却未刹车、转向或警告。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-23t021943z_2_lynxmpembm04g_rtroptp_4_tesla-lawsuit-autopilot.jpg%3Fitok%3DeaDahk0O&q=75"></div>
 
@@ -1346,8 +1120,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：特斯拉、tesla、United States、美国
 
-
----
 ### 香港流感活跃度再次快速回升 已连续四个星期上升
 
 *2026-12-23 21:22｜8world*
@@ -1357,10 +1129,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 截至19日一周，呼吸道样本阳性率升至9.18%，公立医院流感相关入院率也高于基线。
 
 当局预计流感活跃度未来数周进一步上升，可能持续至明年农历新年；本季已通报1126起重症或死亡病例。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F08%2Fw.jpg%3Fitok%3DsfbsUI0t&q=75"></div><p align="center"><em>香港。（图：iStock）</em></p>
 
@@ -1376,8 +1144,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：香港、Hong Kong、流感、influenza
 
-
----
 ### 中国考虑进一步收紧稀土出口限制 以反制美国通过晶片管制法案
 
 *2026-12-23 21:05｜8world*
@@ -1387,10 +1153,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 限制或扩大至含中国稀土材料的外国制造晶片设备，可能影响全球半导体制造商。
 
 北京是否已决定实施新限制仍不确定；现有暂停措施明年1月10日届满，中美正商讨延长。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F10%2Fscreenshot_2026-06-10_142833.png%3Fitok%3D9O3bm-vl&q=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
@@ -1412,8 +1174,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：中美关系、中国、China、稀土
 
-
----
 ### 新疆MERS病例感染源不明 专家促查传播途径
 
 *2026-12-23 20:11｜8world*
@@ -1438,8 +1198,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：中东呼吸综合征、MERS、中国新疆、病源、传播途径
 
-
----
 ### 顾客带狗进餐厅引争议 中国火锅店永久关闭分店
 
 *2026-12-23 16:23｜8world*
@@ -1449,10 +1207,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 品牌称狗未接触餐具，但仍决定永久关闭涉事分店，并处分管理团队。
 
 类似宠物入店争议在中国多地出现；多个协会呼吁商家明确规则、划分区域，宠物主人也须管理宠物。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fscreenshot_2026-12-23_163016.png%3Fitok%3DYB7opL2t&q=75"></div>
 
@@ -1478,8 +1232,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：中国、China、宠物、pet dog
 
-
----
 ### 广东抽检食品及餐饮具 广式腊肠被验出含禁用抗生素
 
 *2026-12-23 16:16｜8world*
@@ -1489,10 +1241,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 一款广式腊肠检出禁用于食用动物养殖的抗生素氯霉素，每公斤含1微克。
 
 鸡肉、长豆角、辣椒等也不合格，涉及农兽药残留和重金属超标。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fistock-924131924.jpg%3Fitok%3D95Fk1BTy&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
@@ -1508,8 +1256,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：中国、China、chinese sausage、腊肠
 
-
----
 ### 湖南独居翁离世尸水渗漏 楼下住户要求赔偿一套房
 
 *2026-12-23 14:47｜8world*
@@ -1519,10 +1265,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 楼下住户事后搬离，要求死者家属置换同小区同面积房屋或买下受影响单位；双方协商6次仍无共识。
 
 死者女儿称愿承担维修、消毒、家具更换、合理租金及额外3000元；律师指强制购房获法院支持可能性低。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fimage_2.png%3Fitok%3DMYt1LXZQ&q=75"></div><p align="center"><em>王先生的家。（图：红星新闻）</em></p>
 
@@ -1552,8 +1294,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：独居老人、elderly man、湖南、China、中国
 
-
----
 ### 黎智英据报入院治疗 美国呼吁香港当局准许假释
 
 *2026-12-23 14:23｜8world*
@@ -1563,10 +1303,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 法新社称黎智英被送入香港玛丽医院；《星岛日报》报道一名囚犯因肝脏发炎入院、情况稳定，但未确认身份。
 
 香港惩教署拒绝透露黎智英下落和健康状况；79岁的黎智英今年2月被判坐牢20年。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F26%2F93ee2d3f173f8cc9e702a4cd22eaccd1.jpg%3Fitok%3DjTo1ZFNS&q=75"></div>
 
@@ -1586,8 +1322,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：Jimmy Lai、黎智英、Hong Kong、香港
 
-
----
 ### 订99朵玫瑰求婚后嫌贵 长春男要求退货退款引议
 
 *2026-12-23 14:00｜8world*
@@ -1597,10 +1331,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 花店店主称花束已用于求婚，退回时已冻坏、无法再售，因此拒绝退款。
 
 事件引发网民热议；中国消费者权益保护法一般不支持鲜花等易腐商品七日无理由退货。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fistock-2208277878.jpg%3Fitok%3DMHDLIiBa&q=75"></div><p align="center"><em>99朵玫瑰示意图。（图：iStock）</em></p>
 
@@ -1622,8 +1352,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：中国、China、长春、玫瑰
 
-
----
 ### 中国严打人工智能滥用乱象 删除逾30万条短视频
 
 *2026-12-23 11:34｜8world*
@@ -1633,10 +1361,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 整治重点包括短视频平台虚构人设、伪造专业身份、炫富、宣扬迷信，以及编造冲突剧情吸流量。
 
 中国网信办将加强平台监管和AI应用规范，督促平台履行内容审核责任。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F06%2F11%2Fistock-2153478836.jpg%3Fitok%3DAL4AccUv&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
@@ -1654,8 +1378,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：中国、China、人工智能、Artificial intelligence、短视频、shorts、博取流量、网络乱象
 
-
----
 ### 中国对马国榴梿需求旺盛 驻马大使呼吁扩大出口
 
 *2026-12-23 10:52｜8world*
@@ -1665,10 +1387,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 中国驻马来西亚大使姚文呼吁马国增产，并扩大对华出口以满足需求。
 
 姚文看好中马经济合作潜力，并希望东海岸铁路未来连接中国铁路网络，便利马国产品进入中国。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fphoto-2026-12-20-07-25-39.jpg%3Fitok%3DdujcC2hu&q=70"></div><p align="center"><em>柔佛榴梿果园。（图：韩新根）</em></p>
 
@@ -1684,8 +1402,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：榴梿、durian
 
-
----
 ### 标普下调英伟达信用评级 股价收跌4.6%
 
 *2026-12-23 07:35｜8world*
@@ -1697,10 +1413,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 标普指黄仁勋婚外情丑闻暴露治理缺失，并重新引发外界关注英伟达先进晶片被走私到中国的问题。
 
 标普称若后续调查显示声誉和业务前景受重大损害，英伟达可能再遭降级；消息后股价收跌4.6%。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F0712nvidia.jpg%3Fitok%3DWeMg-_KU&q=75"></div>
 
@@ -1720,8 +1432,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：黄仁勋、Jensen Huang、英伟达、NVIDIA、S&P Global、标普全球、信用评级
 
-
----
 ### 美股结束四连涨 华尔街三大股指全面下滑
 
 *2026-12-23 06:44｜8world*
@@ -1734,10 +1444,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 交易员说，美国众议院通过晶片出口管制法案，重燃AI相关贸易担忧，半导体股承压。
 
-本摘要由AI辅助生成，仅供参考
-
----
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F06%2F14%2F063_1401745675.jpg%3Fitok%3DTqxIYBje&q=75"></div><p align="center"><em>示意图。（图：法新社）</em></p>
 
 道琼斯工商指数下跌19点，报4万9781点；标准与普尔500指数跌31点，报7318点；反映科技股走势的纳斯达克指数下滑271点，报2万4746点。
@@ -1746,8 +1452,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：华尔街股市、道琼斯工商指数、标准与普尔500指数、纳斯达克指数、美国
 
-
----
 ### 美股连续四个交易日上涨 大型科技股领涨
 
 *2026-12-22 06:47｜8world*
@@ -1758,18 +1462,12 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
-本摘要由AI辅助生成，仅供参考
-
----
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F06%2F14%2F063_1401745675.jpg%3Fitok%3DTqxIYBje&q=75"></div><p align="center"><em>示意图。（图：法新社）</em></p>
 
 美国华尔街股市连续四个交易日上涨。道琼斯工商指数涨225点，报4万9800点；标准与普尔500指数起48点，报7349点；反映科技股走势的纳斯达克指数升高129点，报2万5017点。交易员说，股市在Alphabet、微软等高市值股的领涨下走高。不过，半导体类股的疲弱表现，抵消了部分涨幅。市场预期，经过两个月的剧烈波动后，人工智能类股会在年底回弹。
 
 標籤：华尔街股市、道琼斯工商指数、标准与普尔500指数、纳斯达克指数
 
-
----
 ### 马国国阵退出团结政府 令吉兑美元跌至逾一年新低
 
 *2026-12-21 11:02｜8world*
@@ -1779,10 +1477,6 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 令吉21日上午跌至1美元兑4.194令吉，为2025年11月以来最低。
 
 国阵退出后，安华在国会仅握微弱多数；他曾称不排除提前大选。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F28%2Fistock-1218420840.jpg%3Fitok%3DS78nMDjv&q=75"></div><p align="center"><em>令吉。（图：iStock）</em></p>
 
@@ -1796,8 +1490,6 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 標籤：马来西亚、令吉、ringgit、美元、USD、Malaysia、马国国阵退出团结政府
 
-
----
 ### 华尔街股市连续三个交易日上扬 三股指涨幅逾1%
 
 *2026-12-19 06:39｜8world*
@@ -1807,10 +1499,6 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 道指涨1.23%，标普500指数升1.46%，纳指涨1.92%。
 
 美光科技警告晶片需求或受出口管制、中国需求疲弱等影响，股价跌6.2%，拖累半导体类股涨幅。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F11%2F12%2Fistock-1451753827.jpg%3Fitok%3DRdx8DXjF&q=75"></div><p align="center"><em>美国华尔街。（图：iStock）</em></p>
 
@@ -1824,8 +1512,6 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 標籤：华尔街股市
 
-
----
 ### 受美国限晶措施冲击 本地三大银行市值蒸发570亿元
 
 *2026-12-18 23:18｜8world*
@@ -1835,10 +1521,6 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 银行股大幅下挫，导致海峡时报指数濒临熊市，有分析师认为抛售压力可能持续到明年初。
 
 不过，也有分析师认为，相关贷款风险仍在可控范围内，银行股下跌反而带来投资机会。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F08%2Fscreenshot_2026-10-08_230848.png%3Fitok%3DWnWIlk-v&q=75"></div>
 
@@ -1868,8 +1550,6 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 
 標籤：星展银行、DBS、大华银行、UOB、华侨银行、OCBC、市值蒸发
 
-
----
 ### 斥逾5亿买丹戎巴葛43间店屋 8M创最大宗受保留店屋交易
 
 *2026-12-18 18:57｜8world*
@@ -1879,10 +1559,6 @@ Alphabet、微软等高市值股领涨；半导体股疲弱抵消部分涨幅。
 公司计划与现有和新租户合作，在保留历史建筑特色的同时，引进新的商业和文化活动，为街区注入新活力。
 
 配合明年的新加坡艺术周，公司也计划与本地创意团队合作，通过艺术装置、壁画和互动体验等活动，将后巷打造成创意空间。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fscreenshot_2026-12-18_185645.png%3Fitok%3DYEfg7x-Q&q=75"></div>
 
@@ -1902,8 +1578,6 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 標籤：丹戎巴葛、tanjong pagar、受保留店屋、conservation shophouses、达士敦、duxton
 
-
----
 ### 外资撤出旅游业放缓 泰铢跌至20个月新低
 
 *2026-12-18 20:33｜8world*
@@ -1914,10 +1588,6 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 美联储预计继续加息、泰国央行倾向维持利率，利差可能扩大，进一步压抑泰铢表现。
 
-本摘要由AI辅助生成，仅供参考
-
----
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2Fistock-2300345891.jpg%3Fitok%3DrRW1897L&q=55"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 外资撤出泰国股市，加上旅游业放缓，导致泰铢汇率承压，跌至20个月新低。 中国游客减少、外国资金撤离泰国股市，加上美泰货币政策走向不同，泰铢兑美元汇率持续承压，创下20个月新低。 彭博社报道，泰铢近期跌势加剧，今天（18日）一度下滑0.3%，至1美元兑34.159泰铢，刷新2025年4月以来的20个月最低纪录，在亚洲主要货币中表现垫底。 今年迄今，泰铢累计跌幅已超过7%。 新元兑泰铢今天也走强，从早盘26.14一路探高到26.27泰铢，目前约处于26.26水平。
@@ -1926,8 +1596,6 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 標籤：泰铢、Thai Baht、currency、下跌、旅游业、美元
 
-
----
 ### 日本央行加息25个基点 政策利率创31年来新高
 
 *2026-12-18 13:20｜8world*
@@ -1940,10 +1608,6 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 加息主要为防止通胀率超过2%目标；央行行长植田和男将召开记者会说明。
 
-本摘要由AI辅助生成，仅供参考
-
----
-
 日本中央银行宣布加息25个基点，把政策利率调高到1.5%，创下31年来的新高。
 
 《路透社》报道，日本央行结束为期两天的货币政策会议后，以七票赞成、两票反对，通过加息决定。这符合市场预期。
@@ -1954,8 +1618,6 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 標籤：raise interest、加息、日本央行、japan central bank
 
-
----
 ### 人工智能及科技股走强 美国纳斯达克指数大涨逾4%
 
 *2026-12-18 07:29｜8world*
@@ -1968,10 +1630,6 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 道琼斯工商指数涨1057点，报近4万8974点；标普500指数涨223点，报近7197点。
 
-本摘要由AI辅助生成，仅供参考
-
----
-
 人工智能相关股和科技股连续两个交易日上涨，带动美国纳斯达克指数猛涨超过4%，闭市报2万4420点，全天涨幅将近972点。
 
 其中，英伟达的股价飙涨11.7%，这是上个月23日公司首席执行官黄仁勋复职以来的最大涨幅。
@@ -1980,8 +1638,6 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 標籤：华尔街股市、Wall Street stock、stock market、美国
 
-
----
 ### 本地三大银行股跌逾2% 星展半年多来首跌破60元
 
 *2026-12-17 18:45｜8world*
@@ -1992,18 +1648,12 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 本地股市整体走低，海峡时报指数闭市报4687.85点，下跌66.95点或1.41%。
 
-本摘要由AI辅助生成，仅供参考
-
----
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fistock-502642453.jpg%3Fitok%3Dyv_S-zzS&q=75"></div><p align="center"><em>本地三大银行。（图：iStock）</em></p>
 
 本地三大银行股今天（17日）齐齐走低，全日跌幅均超过2%，其中星展集团股价更是七个月来，首次跌破60元关口。本地三大银行股自11月以来均明显回落，今天进一步下跌。星展集团股价早盘一度跌至58.90元，午后跌幅有所收窄，最终收报59.56元，全日下跌1.24元或2.04%。华侨银行股价早盘一度跌至24.14元，午后有所回升，但随后再次走低，最终收报24.18元，下跌0.57元或2.30%，是三家本地银行中跌幅最大的。大华银行股价早盘一度低见33.10元左右，随后小幅回升，闭市报33.25元，下跌0.75元或2.21%。本地股市今天也整体走低，海峡时报指数闭市报4687.85点，下跌66.95点，跌幅达1.41%。
 
 標籤：大华银行、UOB、华侨银行、OCBC、星展银行、DBS
 
-
----
 ### 油价下跌拖累美国零售销售 消费开支仍具韧性
 
 *2026-12-17 09:36｜8world*
@@ -2015,10 +1665,6 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 核心零售销售额增长加快至0.7%，高于市场预期，显示消费开支仍稳健。
 
 同期制造业产出意外下跌0.2%；分析认为AI投资相关不确定性可能削弱制造业动能。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_093859.png%3Fitok%3DhekqokRi&q=75"></div>
 
@@ -2034,21 +1680,13 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 分析认为，制造业一直受到人工智能相关投资支撑，但随着围绕人工智能融资和数据中心建设的不确定性日益增加，制造业的增长势头可能开始减弱。
 
-international oil price
-
 標籤：油价下跌、international oil price、consumer spending、US .消费开支
 
-
----
 ### 西甲：毕尔巴鄂2比1击败贝迪斯
 
 *2026-12-22 06:43｜8world*
 
 摘要：西甲联赛：毕尔巴鄂以2比1击败贝迪斯。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2FiStock-992892836_0.jpg%3Fitok%3DOO_7WsRK&q=75"></div><p align="center"><em>足球。（图：iStock）</em></p>
 
@@ -2056,17 +1694,11 @@ international oil price
 
 標籤：西班牙甲组足球联赛、La Liga
 
-
----
 ### 英超：切尔西0比2不敌十人埃斯顿维拉
 
 *2026-12-22 06:40｜8world*
 
 摘要：英超：切尔西0比2不敌十人作战的埃斯顿维拉。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F2026-12-21t221132z_999562718_up1emcl1pn7jj_rtrmadp_3_soccer-england-che-avl.jpg%3Fitok%3DS32J1mf7&q=75"></div>
 
@@ -2076,8 +1708,6 @@ international oil price
 
 標籤：英格兰超级足球联赛、EPL
 
-
----
 ### 西甲：巴列卡诺3比2击退马拉加
 
 *2026-12-21 07:16｜8world*
@@ -2090,8 +1720,6 @@ international oil price
 
 標籤：西班牙甲组足球联赛、巴列卡诺、马拉加、La Liga
 
-
----
 ### 意甲：菲奥伦蒂那1比3输给博洛尼亚
 
 *2026-12-21 07:12｜8world*
@@ -2104,8 +1732,6 @@ international oil price
 
 標籤：意大利甲组足球联赛、菲奥伦蒂那、Italy Serie A、博洛尼亚、Fiorentina、Bologna
 
-
----
 ### 德甲： 柏林联盟1比5惨败给霍芬海姆
 
 *2026-12-21 07:06｜8world*
@@ -2118,8 +1744,6 @@ international oil price
 
 標籤：德国甲组足球联赛、Bundesliga、柏林联盟、霍芬海姆、Union Berlin、Hoffenheim
 
-
----
 ### 英超： 阿申纳击退曼联 继续高居积分榜榜首
 
 *2026-12-21 07:03｜8world*
@@ -2130,12 +1754,8 @@ international oil price
 
 英格兰超级足球联赛消息：阿申纳以3比2，击退曼彻斯特联队，继续高居积分榜榜首，曼联继续忝陪末席。诺丁汉森林以2比1，击败埃弗顿。桑德兰以2比2，踢和水晶宫。布莱顿以4比0，轻取伊普斯维奇。
 
-English Premier League
-
 標籤：英格兰超级足球联赛、English Premier League、阿申纳、曼彻斯特联队、Arsenal、Manchester United
 
-
----
 ### 我国体育健儿今年屡创佳绩 新生代蓄势待发再攀高峰
 
 *2026-12-20 18:34｜8world*
@@ -2145,10 +1765,6 @@ English Premier League
 年仅16岁的武术小将黄喆𪥰在青年奥运会上勇夺金牌，结束我国长达12年的青奥运金牌荒。
 
 随着新一代选手逐渐崭露头角，我国体坛未来将着重培养年轻人才，推动我国体育事业再攀高峰。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 无论是亚洲最高水平的体育赛事，还是世界级的青年赛事，我国体育健儿今年都屡屡取得突破，赢得历史性的胜利。随着新一代选手逐渐崭露头角，未来的重点已经转向培养年轻人才，以便他们更好地接过接力棒，推动我国体坛再攀高峰。
 
@@ -2164,8 +1780,6 @@ English Premier League
 
 標籤：珊蒂、Shanti Pereira、黄颉歆、Maxine Wong、黄喆𪥰、Ng Zhe Nin、运动员
 
-
----
 ### 英超：曼市击败赫尔市暂居积分榜第二 利物浦力挫托特纳姆
 
 *2026-12-20 11:48｜8world*
@@ -2178,8 +1792,6 @@ English Premier League
 
 標籤：英格兰超级足球联赛
 
-
----
 ### 皇马因姆巴佩涉华言论被封杀 西甲主席：有信心年底前解决
 
 *2026-12-18 18:49｜8world*
@@ -2189,10 +1801,6 @@ English Premier League
 皇马赛事自10月以来未在中国电视台播出；争议源于姆巴佩称毛泽东为“独裁者”。
 
 皇马代表已赴香港会见中国企业和北京政府代表，消息人士称相关讨论令关系有所改善。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F1812soccer.jpeg%3Fitok%3DobDFHkLp&q=75"></div>
 
@@ -2204,22 +1812,8 @@ English Premier League
 
 特巴斯说，目前仍有一家中国付费电视运营商转播不涉及皇马的西甲赛事。他也预计，西甲联赛很快就能恢复在中国中央电视台（CCTV）的转播。他说：“我相信西甲很快就能重返央视，央视每周播出两场比赛。”不过，特巴斯强调，皇马的转播问题仍须另外解决。他也指出，若中国方面停止播出其他西甲赛事，或不愿支付相应的转播权费用，西甲联赛旗下的各支球队都将受到影响。这场风波源于姆巴佩早前谈及一张、将他的脸合成在中国前领导人毛泽东肖像上的网络梗图，并形容毛泽东为“独裁者“，有关言论在中国引发广泛争议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F02%2F9082eebf-5276-4ef0-b356-4a53cb5cbf7c.png%3Fitok%3DhFI5a5_p&q=75"></div><p align="center"><em>姆巴佩言论惹议后 中国央视未播皇马赛事</em></p>
-
-姆巴佩言论在华掀波 专家：多方道歉声誉也难在短期内修复
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F29%2F2026-10-29_22h47_38.png%3Fitok%3DDLxUi9H9&q=75"></div>
-
-姆巴佩就涉华不当言论道歉 中国央视：听其言 观其行
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F27%2F2026-10-27_21h16_16.png%3Fitok%3DV9QZmi7Y&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F28%2F2026-10-27t134401z_1_lop348627102026rp1_rtrmadp_baseimage-960x540_soccer-china-mbappe.jpg%3Fitok%3DPqg6afh4&q=75"></div><p align="center"><em>西甲联盟就姆巴佩涉华言论向中国球迷致歉</em></p>
-
 標籤：姆巴佩、皇家马德里队、西甲、中国、停播
 
-
----
 ### 英超： 水晶宫1比0击败桑德兰 打进半决赛
 
 *2026-12-17 09:27｜8world*
@@ -2236,8 +1830,6 @@ English Premier League
 
 標籤：English League Cup、英格兰足球联赛杯、Crystal Palace、Sunderland A.F.C.
 
-
----
 ### 西甲： 西班牙人和塞尔塔1比1打和
 
 *2026-12-15 09:57｜8world*
@@ -2250,8 +1842,6 @@ English Premier League
 
 標籤：西班牙甲组足球联赛、Spanish La Liga、Espanyol
 
-
----
 ### 意甲：亚特兰大3比0轻取热那亚
 
 *2026-12-15 08:52｜8world*
@@ -2264,8 +1854,6 @@ English Premier League
 
 標籤：Atalanta、意大利甲组足球联赛、Italian Serie A
 
-
----
 ### 不舍《双节坤佳》拆伙，钟坤华期待师徒联手再创高峰！
 
 *2026-12-23 18:11｜林家豪*
@@ -2275,10 +1863,6 @@ English Premier League
 钟坤华、张颖双、陈启佳曾在2025年凭节目拿下《红星大奖》“最佳电台节目”，如今拆伙虽让人不舍，但也为节目注入新鲜感。
 
 钟坤华曾是陈廷丰在《寻找星声音》的导师，师徒早有默契；他看好双男组合潜力，盼听众尽快接受，并再把广播推向高峰。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_warabimochi-kamakura.jpg%3Fitok%3DyNet1P8D&q=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
 
@@ -2316,32 +1900,8 @@ English Premier League
 
 至于能否再度问鼎“最佳电台节目”奖，他抱持顺其自然的心态，现阶段最大的目标是让听众尽快接受并喜欢新组合。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F30%2F20261130_ent_dj-peifen-jiahui.jpg%3Fitok%3DFxU34kKa&q=75"></div><p align="center"><em>新传媒3大中文电台大洗牌！林佩芬、吕霖轩加入LOVE 972、萧嘉蕙过档CAPITAL 958</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F06%2F20260406_ent_kunhua_01.jpg%3Fitok%3DQVrMB1bW&q=75"></div><p align="center"><em>配音邀约竟是诈骗圈套，YES 933 DJ钟坤华差点中招！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F03%2F20260303_ent_sa2026_kunhua_1.jpg%3Fitok%3D9BvrFIPq&q=75"></div><p align="center"><em>《红星大奖2026》若蝉联奖项，钟坤华将变身“帮佣”？</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F08%2F20260208_ent_kunhua_meigui_01.png%3Fitok%3D3k04fdsR&q=75"></div><p align="center"><em>和高美贵自费制作本地电视剧歌曲MV完结篇，钟坤华：差点难产！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F07%2F20250707_ent_kunhua_02.jpg%3Fitok%3Djhf5VW2j&q=75"></div><p align="center"><em>【红星30】连中双元！钟坤华夺“最佳主持人（广播/播客类）”，感谢总理黄循财！</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
 標籤：YES 933、钟坤华、Zhong Kun Hua、陈廷丰、Tan Ting Fong
 
-
----
 ### 涉嫌闯红灯撞伤老伯，本地知名电影人云晖翔被控危险驾驶！
 
 *2026-12-23 15:56｜vibes by 8world*
@@ -2353,10 +1913,6 @@ English Premier League
 控方表示，若云晖翔认罪，将申请罚款8000元至9000元，并吊销各级驾照21个月至24个月；罪成最高可罚1万元、监禁最长两年，或两者兼施。
 
 云晖翔是本地资深电影人，曾监制《小孩不笨》《881》等作品，2015年联合执导《1965》，其后创办Blue3Asia继续制作影视作品。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_warabimochi-kamakura.jpg%3Fitok%3DyNet1P8D&q=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
 
@@ -2376,22 +1932,8 @@ English Premier League
 
 他于2015年联合执导电影“1965”，之后自立门户创办Blue3Asia，陆续制作多部短片及微电影作品。
 
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
 標籤：云晖翔、daniel yun
 
-
----
 ### 曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！
 
 *2026-12-23 08:26｜vibes by 8world*
@@ -2401,10 +1943,6 @@ English Premier League
 品牌于2024年2月在One Holland Village开出本地首店，曾掀起排队潮；Jem分店已于12月10日被收回，Takashimaya与Waterway Point等店也已关闭。
 
 记者22日走访时，One Holland Village仍短暂营业，但店员表示当天是最后营业日。Warabimochi Kamakura创立于2019年，在日本约有50家分店。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
 
@@ -2424,30 +1962,8 @@ Warabimochi Kamakura是在2024年2月于One Holland Village开设本地首家分
 
 Warabimochi Kamakura 于2019年创立于日本新潟县，目前在日本拥有约50家分店。除了招牌蕨饼，加入蕨饼小颗粒的Strawberry Yoghurt、抹茶及咖啡牛奶等甜品饮料，也深受食客喜爱。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_warabimochi-kamakura3.jpg%3Fitok%3DGMWAPlWl&q=75"></div>
-
-（图：Warabimochi Kamakura）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F17%2F20241017_ls_warabimochi-kamakura.jpg%3Fitok%3DGFvDmY7Z&q=75"></div><p align="center"><em>#sgdeals Warabimochi Kamakura榜鹅开首家咖啡座 开业有买1送1优惠！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F03%2F07%2F20240307_ls_warabimochi-kamakura_02.jpg%3Fitok%3Del3Cerqv&q=75"></div><p align="center"><em>Warabimochi Kamakura有新品 柠檬与抹茶原来很搭！</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
 標籤：Warabimochi Kamakura、镰仓蕨饼
 
-
----
 ### BTS狮城行踪全记录：V到Exploria、J-Hope、V、Jungkook逛金沙、新加坡环球影城
 
 *2026-12-22 10:28｜吴淑慧*
@@ -2459,10 +1975,6 @@ Warabimochi Kamakura 于2019年创立于日本新潟县，目前在日本拥有�
 V的IG照片被粉丝认出拍于万态野生动物世界Exploria；J-Hope随后也晒出与V、Jungkook同游新加坡环球影城的照片与视频。
 
 BTS此趟狮城行除了开唱，也走访多处热门地点，行程横跨餐饮、购物和景点，之后将转往雅加达。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_warabimochi-kamakura.jpg%3Fitok%3DyNet1P8D&q=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
 
@@ -2486,30 +1998,8 @@ BTS 结束吉隆坡周末演唱会后，12月14日抵达樟宜机场，为4场Ar
 
 从韩国餐厅、国家美术馆、滨海湾金沙到老巴刹、Exploria和环球影城，BTS这趟狮城行不只唱歌，也把新加坡玩了一圈。最后一场演唱会就在今天（22日），粉丝如果还想偶遇，或许可以留意这些地点，但记得保持礼貌，给他们一点私人空间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F1000107330.jpg%3Fitok%3DAxEh0KNk&q=75"></div><p align="center"><em>1000107330</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_bts_v_01.jpg%3Fitok%3DyuicYxuj&q=75"></div><p align="center"><em>ARMY超羡慕她！BTS开唱V走到身旁，The Kallang 工作人员忆“梦幻瞬间”</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ent_rebecca_lim_bts_02.jpg%3Fitok%3DMHFrHQ7Z&q=75"></div><p align="center"><em>林慧玲暖心送惊喜，安排帮佣母女团聚、一起看BTS演唱会！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bts.png%3Fitok%3DDfgc4cdB&q=75"></div><p align="center"><em>梁杰财举殡，BTS全员齐发声！RM哀悼：愿你安息</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
 標籤：BTS、BTS热浪
 
-
----
 ### TWG Tea推火羊年红茶与菠萝国王饼 2026年12月28日开卖，买茶送红包封套
 
 *2026-12-22 08:57｜吴淑慧*
@@ -2521,10 +2011,6 @@ BTS 结束吉隆坡周末演唱会后，12月14日抵达樟宜机场，为4场Ar
 TWG Tea同步推荐1.2ℓ宜兴紫砂茶壶，售价$188，并推出传统杏仁茶口味和菠萝椰香口味两款《Galette des Rois》。
 
 国王饼切片堂食每片$14，配冰淇淋$18；20cm整份售价$56，可供6至8人享用，2027年1月3日至31日发售。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
 
@@ -2556,28 +2042,8 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 国王饼切片堂食每片$14，配冰淇淋$18；整个20cm国王饼可供6至8人享用，售价$56，2027年1月3日至31日在全岛TWG Tea沙龙与精品店发售。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F06%2F20261106_ls_twg-tea-2026-twelfth-night-advent-calendar.jpg%3Fitok%3DWhDLVqq2&q=75"></div><p align="center"><em>TWG Tea佳节日历送礼添惊喜！茶香从圣诞飘到新年</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F01%2F202601001_ls_twg-tea-gallery.jpg%3Fitok%3Dhh2LiJpN&q=75"></div><p align="center"><em>茶迷出国前来这里！全球最大TWG Tea门店进驻樟宜机场，首设茶博物馆还有限定茶品</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F11%2F20260811_ls_twg-tea-miss-tea-mooncake-collection6.jpg%3Fitok%3DW0LXzzbt&q=75"></div><p align="center"><em>Miss Tea中秋初登场！领衔TWG Tea茶香月饼挑逗味蕾</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
 標籤：TWG Tea、2027新春攻略
 
-
----
 ### 圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！
 
 *2026-12-16 17:57｜陈诗雨*
@@ -2589,10 +2055,6 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 多个地点加入飘雪、泡泡派对、列车、嘉年华和水上乐园元素；部分活动免费，部分需购票或报名，亲子可按兴趣选择。
 
 另有Christmas Wonderland、Mandai Wildlife、IKEA等提供手作、动物挑战和沉浸式任务体验，让孩子边玩边学，增添节庆气氛。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
 
@@ -2894,38 +2356,8 @@ orchardgateway今年推出“Buttery Christmas with Butterbear”圣诞主题活
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_great-christmas-village-guide.jpg%3Fitok%3DmVialJ83&q=70"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261215_ls_12-best-christmas-markets-and-festive-attractions-in-singapore-2026-1.gif%3Fitok%3DQQqYGi1C&q=1"></div><p align="center"><em>2026圣诞节去哪玩？新加坡12大圣诞市集与梦幻打卡景点，免费市集、飘雪、巨型Mario一次看！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F29%2F20261129_ls_world-christmas-market-6.png%3Fitok%3D6hc7iVrD&q=55"></div><p align="center"><em>福康宁公园变身梦幻圣诞市集 约12m高圣诞树、巨型胡桃夹子、圣诞老人等你打卡</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ls_ikea-christmas-vinterland_market2.jpg%3Fitok%3DEQ3vrBmI&q=75"></div><p align="center"><em>IKEA首办圣诞市集！边吃边逛玩飘雪，热带也能欢度北欧圣诞</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2F20261125_ls_rws-4.jpg%3Fitok%3DpYrvsflF&q=75"></div><p align="center"><em>圣淘沙名胜世界圣诞庆典11月27日登场！10m高糖果圣诞树、韩流派对、Hello Kitty和Kuromi陪你欢庆佳节</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F04%2F20261103_ls_pokemon-11.jpg%3Fitok%3Dv14ovMcm&q=75"></div><p align="center"><em>Pokémon 30周年“攻占”樟宜机场！Pikachu EDM派对、27只御三家巡游、30多个打卡装置等你解锁</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F25%2F20261125_ls_suntec-city-_5.jpg%3Fitok%3DaEWIvQ6s&q=75"></div><p align="center"><em>新达城圣诞变身游乐场！The Powerpuff Girls和We Bare Bears陪你玩到12月底</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F21%2F20261121_ls_travel_ralphlauren_mbs_christmas.jpg%3Fitok%3DTINEWFgU&q=75"></div><p align="center"><em>Ralph Lauren滨海湾金沙打造冬日小镇！溜冰、制作圣诞花环感受圣诞氛围</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F18%2F20261118_ls_dior-beauty-jeanette-aw-chantalle-ng-carrie-wong_0.jpg%3Fitok%3DbRHGfqHa&q=75"></div><p align="center"><em>Dior在滨海湾金沙打造本地最甜圣诞树！欧萱、黄思恬、黄暄婷抢先来打卡</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
 標籤：圣诞2026、亲子攻略、圣淘沙名胜世界、万态野生动物世界、乌节路、飘雪、The Woodleigh Mall、樟宜机场
 
-
----
 ### 天生自然卷，4大优势别人求都求不来！
 
 *2026-12-23 22:28｜高明*
@@ -2937,10 +2369,6 @@ orchardgateway今年推出“Buttery Christmas with Butterbear”圣诞主题活
 相较常见直发，自然卷更有个人辨识度，自带随性氛围，长短发都能呈现不同风格。
 
 自然卷造型弹性高，顺着卷度整理可打造层次感，也能拉直切换造型，变化空间较大。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_warabimochi-kamakura.jpg%3Fitok%3DyNet1P8D&q=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
 
@@ -2972,26 +2400,8 @@ orchardgateway今年推出“Buttery Christmas with Butterbear”圣诞主题活
 
 拥有自然卷相当于省下了一半的烫发成本，造型发挥空间也更大。顺着原生卷度稍加润发定型，就是充满层次感的慵懒卷发；若想换种风格，用吹风机或直板夹拉顺也能秒变干练直发，在“随性”与“精致”之间切换自如。
 
-自带蓬松感与故事感的自然卷，正是别人求之不得的时尚利器！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F03%2F20260303_ls_fashion_why-faye-wongs-bun-looks-so-good_01.jpeg%3Fitok%3DrevfMoVk&q=75"></div><p align="center"><em>也想梳个王菲式丸子头？你要先具备这些条件！</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
 標籤：发型、头发、自然卷、造型、形象
 
-
----
 ### 李炳宪、金高银所属经纪公司惹争议！遭质疑“捆绑式选角”，14部作品被点名
 
 *2026-12-23 18:26｜vibes by 8world*
@@ -3001,10 +2411,6 @@ orchardgateway今年推出“Buttery Christmas with Butterbear”圣诞主题活
 朴珍荣因接连与金高银、朴宝英、全昭映合作成为讨论焦点，部分观众担心类似搭配过于频繁，减少新鲜感。
 
 不过，韩国演艺圈同门合作并不少见，这类安排可提升选角效率、带动新人曝光，但不一定等同“捆绑销售”。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_warabimochi-kamakura.jpg%3Fitok%3DyNet1P8D&q=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
 
@@ -3032,30 +2438,8 @@ orchardgateway今年推出“Buttery Christmas with Butterbear”圣诞主题活
 
 对观众而言，熟悉的演员组合或许是追剧动力，但看多了也可能少了新鲜感。你更期待默契十足的老搭档再度合作，还是希望看到更多新鲜的演员组合？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F19%2F20260219_ent_lee-min-jung-lee-byung-hun_01.png%3Fitok%3DeAJo7RHf&q=75"></div><p align="center"><em>新婚初期因“共餐节奏”产生摩擦！李珉廷：李秉宪5分钟内吃光所有菜</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_park-jinyoung-kim-you-jung.jpg%3Fitok%3DBNTcYJVA&q=75"></div><p align="center"><em>《百日谎言》拍出感触！金裕贞、朴珍荣合捐近15万元助韩国独立功臣后代</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F31%2F20260731_ent_bluedragonseriesawards_01_0.jpg%3Fitok%3DYqlA5K8K&q=75"></div><p align="center"><em>青龙系列大奖完整得奖名单出炉，金高银夺大赏泪洒现场！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F11%2F07%2F20241107_ent_got7.jpeg%3Fitok%3Di-w-pm9K&q=75"></div><p align="center"><em>GOT7成员朴珍荣退伍，未来工作已敲定！</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
 標籤：金高银、李秉宪、朴珍荣、韩孝周、BH娱乐、BH Entertainment
 
-
----
 ### 为什么新加坡海南鸡饭特别好吃？4个原因证明我们不是“先入为主”！
 
 *2026-12-23 18:24｜高明*
@@ -3065,10 +2449,6 @@ orchardgateway今年推出“Buttery Christmas with Butterbear”圣诞主题活
 其风味关键在4环：鸡肉讲究浸煮与冰镇，口感嫩滑；鸡饭以鸡油、蒜姜和鸡汤烹煮；酱料靠辣椒酱、姜蓉和黑酱油提味。
 
 蔡笃翠认为本地鸡饭胜在软嫩和酱料对味，但海南文昌鸡也有鲜香嚼劲；钱翰群则指出，真正让本地鸡饭出众的是数十年的持续改良。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_warabimochi-kamakura.jpg%3Fitok%3DyNet1P8D&q=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
 
@@ -3104,28 +2484,8 @@ orchardgateway今年推出“Buttery Christmas with Butterbear”圣诞主题活
 
 新 加坡海南鸡饭之所以让人牵肠挂肚，既是因为它承载了我们的成长记忆，也归功于一代代摊贩对鸡、饭、酱的极致打磨。对许多新加坡人而言，它早已不只是一顿温饱，更是刻在舌尖上的城市印记。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_food_wenchang-chicken-coming-to-singapore_01.jpeg%3Fitok%3DIX9UXqQ1&q=75"></div><p align="center"><em>来到新加坡餐桌 海南文昌鸡怎么吃才最美味？</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F29%2F20260529_ls_lifetips_patenting-chicken-rice_01.jpeg%3Fitok%3Ds86MoauR&q=75"></div><p align="center"><em>什么情况下可以申请“专利”？新加坡能拥有海南鸡饭的专利权吗？</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F23%2F20250923_ls_food_is-wen-chang-chicken-good_01.jpg%3Fitok%3DYiB4bhMg&q=75"></div><p align="center"><em>海南文昌鸡挑战本地白斩鸡 肉眼难辨，让味蕾裁决！</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
 標籤：鸡饭、海南鸡饭、本地美食、新加坡美食、小贩美食、平民美食、文昌鸡
 
-
----
 ### Tom Felton、Rupert Grint重演“Harry Potter”角色，Daniel Radcliffe直言无意回归！
 
 *2026-12-23 17:38｜vibes by 8world*
@@ -3137,10 +2497,6 @@ Daniel Radcliffe透露自己至今没看过该舞台剧，虽然知道评价不�
 Rupert Grint将于2027年2月加盟纽约百老汇版演出17周，Tom Felton则继续饰演“Draco”，演至2027年1月3日。
 
 虽然不回归，Daniel Radcliffe仍亲笔写信鼓励HBO新版“Harry Potter”演员Dominic McLaughlin，提醒他享受过程并善待剧组人员。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
 
@@ -3168,34 +2524,8 @@ Daniel Radcliffe在信中鼓励他：“好好享受这个过程、玩得开心�
 
 HBO全新“Harry Potter”剧集将改编自系列首部小说“Harry Potter and the Philosopher's Stone”，圣诞节首播，备受影迷期待。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ls_singapore-cable-car-_1.jpg%3Fitok%3DwWi8VAFO&q=75"></div><p align="center"><em>新加坡缆车2027年3月变Hogwarts “Harry Potter”主题车厢、打卡装置一路玩到2028</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_harry-potter_01.jpg%3Fitok%3DZA6iod9u&q=75"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F16%2F20261116_ls_travel_christmas_orchard_avengers.jpg%3Fitok%3D6juxp5ES&q=75"></div><p align="center"><em>电影迷集合！齐聚乌节路，穿梭Harry Potter、Disney与Marvel宇宙，欢庆奇幻圣诞</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F26%2F20260326_ent_harry-potter3.jpg%3Fitok%3DMCDIAN0y&q=75"></div><p align="center"><em>“Harry Potter”电视剧预告片曝光，圣诞节就要开播！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F09%2F20260909_ent_harrypotter.jpg%3Fitok%3DCYT4Ofv6&q=75"></div><p align="center"><em>剧集版“Harry Potter”男主角撞脸谭咏麟，引网民热烈讨论！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F07%2F20260307_ent_e-news_tom-felton-and-daniel_radcliffe_02.jpg%3Fitok%3DJx_jHA82&q=75"></div><p align="center"><em>魔法不散！“Harry Potter”和“Draco Malfoy”后台上演世纪大拥抱</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
 標籤：Harry Potter、Daniel Radcliffe、Harry Potter and the Cursed Child、Tom Felton、Rupert Grint、Dominic McLaughlin、Harry Potter and the Philosopher's Stone
 
-
----
 ### 订了餐厅却临时变卦，你会通知店家吗？答案，解码你的处世性格
 
 *2026-12-23 17:08｜高明*
@@ -3209,10 +2539,6 @@ HBO全新“Harry Potter”剧集将改编自系列首部小说“Harry Potter a
 选择B的人多半较随性、怕麻烦，重视自由与省事，不过可能忽视店家安排，让人觉得不够细心。
 
 临时改主意时主动通知餐厅，不仅能减少店家损失，也是基本礼貌与尊重。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_warabimochi-kamakura.jpg%3Fitok%3DyNet1P8D&q=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
 
@@ -3242,22 +2568,8 @@ A. 主动通知餐厅取消，避免店家白白留位。 B. 不通知，反正�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ls_lifetips_quiz_will-you_queue-for-a-newly-open-restaurant_01.jpg%3Fitok%3DcJOl7lQt&q=75"></div><p align="center"><em>一家人气新餐厅开张了，你会……</em></p>
 
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
 標籤：quiz、心理测验、性格分析、心理、心理学、社交礼仪
 
-
----
 ### 琼荣记海鲜把镬气酿进啤酒，2027年1月登场！
 
 *2026-12-23 16:46｜陈诗雨*
@@ -3269,10 +2581,6 @@ A. 主动通知餐厅取消，避免店家白白留位。 B. 不通知，反正�
 啤酒原料加入以炒锅炒制的米饭，首批本地酿制500L；Dave Pynt与刘健文、刘健伟已于12月3日启动酿制，预计2027年1月24日面市。
 
 配合新品上市，双方将于2027年1月24日5pm起在People People Brewing Co.举办一夜限定煮炒派对，菜单$48，啤酒试饮份量$3、半品脱$5、一品脱$10。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_warabimochi-kamakura.jpg%3Fitok%3DyNet1P8D&q=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
 
@@ -3302,22 +2610,8 @@ Wok Hei Lager推介派对 日期： 2027年1月24日（星期日） 时间： 5p
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F21%2F20260521_ls_people-people-brewing-co-nick-dave.jpg%3Fitok%3D6y_G1UwT&q=70"></div><p align="center"><em>Weave藏着一家酿酒厂！现打精酿＋Burnt Ends团队原木烧烤，圣淘沙夜生活升级</em></p>
 
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
 標籤：People People Brewing Co.、KEK Seafood、琼荣记海鲜
 
-
----
 ### 澳门猪扒包变新加坡味！Cloudfields携手Champion Bolo Bun， 咖啡排骨夹菠萝包2027年1月11日开卖
 
 *2026-12-22 09:41｜吴淑慧*
@@ -3329,10 +2623,6 @@ Wok Hei Lager推介派对 日期： 2027年1月24日（星期日） 时间： 5p
 配合开幕1周年，Cloudfields把10道新菜纳入全天候菜单，包括Kaya French Toast、Mooping Benny、多款Pancake，以及Khao Soi Carbonara和Mapo Udon。
 
 Cloudfields位于Tan Boon Liat Building，营业时间为10am - 10pm；农历新年期间2月5日营业至2pm，2月6日休息，2月7日恢复正常。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
 
@@ -3362,22 +2652,8 @@ Cloudfields在2025年11月开幕，主打把熟悉的comfort food玩出新方向
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F18%2F20260518_ls_cloudfields-alfresco-dining.jpg%3Fitok%3DSOzttzfY&q=75"></div><p align="center"><em>藏在陈文烈大厦的宝藏餐厅！Cloudfields推出米其林主厨限定菜单</em></p>
 
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
 標籤：Cloudfields、Champion Bolo Bun、2027新春攻略
 
-
----
 ### 麦当劳福气汉堡回归！伯爵薰衣草甜点、McDonaldland盲盒、福字门贴……哪天开卖看这里！
 
 *2026-12-21 15:44｜吴淑慧*
@@ -3389,10 +2665,6 @@ Cloudfields在2025年11月开幕，主打把熟悉的comfort food玩出新方向
 2027年1月7日起，Sweet 'N Sour酱、Spicy Chicken McNuggets和伯爵薰衣草甜点回归；1月21日起另售Prosperity Huat Bundle，并推出McDonaldland盲盒和“福”字装饰。
 
 麦当劳连续第2年为每份福气汉堡套餐捐出1角钱给Ronald McDonald House Singapore，顾客也可通过自助点餐机或MyMcDonald's奖励积分参与捐款。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
 
@@ -3444,30 +2716,8 @@ Cloudfields在2025年11月开幕，主打把熟悉的comfort food玩出新方向
 
 更暖的是，今年每卖出一份福气汉堡套餐，麦当劳就会捐出1角钱给Ronald McDonald House Singapore，用于支持那些需要帮助的家庭。这个传统已经连续第2年进行，你也可以在自助点餐机把零钱凑整捐出，或用MyMcDonald's奖励积分捐款。吃汉堡之余还能做善事，这个新年过得更有意义。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F19%2F20261119_ls_mcdonalds-cover.jpg%3Fitok%3DXuHegRNn&q=75"></div><p align="center"><em>麦乐鸡蘸四川风味酱！枫糖烧烤汉堡、樱花汽水也来了，麦当劳带你展开舌尖上的环球旅行</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F02%2F20261102_ls_germany-mcd_01.png%3Fitok%3DB7c0JLBk&q=75"></div><p align="center"><em>30秒回到青春！德国麦当劳迷你收音机真的会唱歌</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F29%2F20260929_ls_lifetips_quiz-choice_between-macdonalds-and-kfc_01.jpeg%3Fitok%3DR7KDUhnc&q=75"></div><p align="center"><em>麦当劳还是KFC？一个选择，测出你的性格倾向！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F09%2F24%2F20260924_ls_mcdonalds-gdragon_01.jpg%3Fitok%3DdBPeIHTZ&q=75"></div><p align="center"><em>麦当劳 × G-DRAGON破天荒联名，小雏菊风暴正式席卷狮城！</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
 標籤：麦当劳、McDonald's、福气汉堡、Prosperity Burger、2027新春攻略
 
-
----
 ### 日本歌姬中岛美嘉声带生茧，歌唱活动喊卡！
 
 *2026-12-23 15:34｜vibes by 8world*
@@ -3477,10 +2727,6 @@ Cloudfields在2025年11月开幕，主打把熟悉的comfort food玩出新方向
 官方表示，不涉及演唱的工作将照常进行，团队也正以2027年3月恢复音乐活动为目标调整安排。
 
 中岛美嘉今年已数度出现喉咙不适，台北、东京演出都受影响；如今病因确认，再度引发外界关注她的健康状况。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 不舍《双节坤佳》拆伙，钟坤华期待师徒联手再创高峰！
 
@@ -3502,32 +2748,8 @@ Cloudfields在2025年11月开幕，主打把熟悉的comfort food玩出新方向
 
 11月16日，她出席香港演唱会记者会时，还曾向外界报平安，表示自己已无大碍，并为让歌迷担心而致歉。如今证实患上声带息肉，再度引起外界对她健康状况的关注。
 
-阅文音乐节首波阵容揭晓 Billkin、徐佳莹、中岛美嘉等齐聚狮城！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F21%2F20241021_ent_yuewenmusicfestival.jpg%3Fitok%3DvkrVRJA5&q=75"></div>
-
-【JB吃喝玩乐】新山Sutera Mall圣诞+跨年活动 出动100架无人机灯光秀
-
-准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！
-
-圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
 標籤：中岛美嘉、Mika Nakashima
 
-
----
 ### 郑斌辉参演网络短剧大反派，理财投资只信自己
 
 *2026-12-22 08:18｜陈祎婷*
@@ -3539,10 +2761,6 @@ Cloudfields在2025年11月开幕，主打把熟悉的comfort food玩出新方向
 受访时，Ruru称与郑斌辉对戏压力不大，黄豪则因多场激烈戏份感到紧张；郑斌辉赞两位新人准备充足，也会私下给建议。
 
 谈到理财，Ruru和郑斌辉都更相信自己，黄豪则倾向交给有经验的人。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
 
@@ -3584,30 +2802,8 @@ Viu 与金刚媒体携手打造 30 集华语短剧《遗产》（The Inheritance
 
 《遗产》（ The Inheritance ）已经在 viu 及金刚媒体平台上线。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ent_tay_pinghui_01.png%3Fitok%3DDcP1Y4R0&q=75"></div><p align="center"><em>短短4个月接连痛失双亲，郑斌辉悲痛悼念父亲、忆父母恩爱点滴</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F13%2F20260813_ent_taypinghui.jpg%3Fitok%3D9G6rKRJn&q=75"></div><p align="center"><em>“她用尽所有力量与病魔搏斗”……郑斌辉悲曝母亲癌逝</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F02%2F20250902_ent_kopitiamdays.jpg%3Fitok%3DEo4E7Urd&q=75"></div><p align="center"><em>杨修华想拍狮城武侠片，郑斌辉建议取景地需低于20 °C</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F05%2F23%2F20250523_ent_taypinghui_01.jpg%3Fitok%3DhLSrZElK&q=75"></div><p align="center"><em>曝港星程东私下“真面目”，郑斌辉海外拍戏把“身段”放一边！</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
 標籤：郑斌辉、Tay Ping Hui、David Eung Hao、黄豪、Rurusama
 
-
----
 ### 岛的岁月，故人的情谊 梁文福和许南盛再续新谣情缘
 
 *2026-12-18 08:54｜高明*
@@ -3619,10 +2815,6 @@ Viu 与金刚媒体携手打造 30 集华语短剧《遗产》（The Inheritance
 许南盛结合旅居美国、台湾及走访乌敏岛的经验，感受到离开后更懂珍惜新加坡；他也因纪录片看见海洋研究人员与岛民故事，盼观众放慢脚步认识离岛。
 
 6集《星期二特写：海岛岁月》将于2027年1月5日启播；主题曲《海·岛·岁月》已于12月18日9.50am在CAPITAL 958首播，MV同步上线。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
 
@@ -3710,22 +2902,8 @@ Viu 与金刚媒体携手打造 30 集华语短剧《遗产》（The Inheritance
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261211_ent_tv_tr-tides-of-our-islands_theme-song_03.jpeg%3Fitok%3D8qvIxhby&q=75"></div><p align="center"><em>时隔40年再联手！梁文福、许南盛为《星期二特写：海岛岁月》打造主题曲</em></p>
 
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
 標籤：星期二特写、星期二特写：海岛岁月、Liang Wern Fook、梁文福、许南盛、Koh Nam Seng、海·岛·岁月
 
-
----
 ### 节目表（12月21日至12月27日）
 
 *2026-12-18 08:35｜vibes by 8world*
@@ -3774,22 +2952,8 @@ HBO原创影集“Harry Potter and the Philosopher's Stone”将于圣诞节全�
 
 12月26日，星期六，Disney+上线。
 
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
 標籤：节目表、TV Highlights
 
-
----
 ### 窦靖童翻唱五月天《拥抱》，大安森林公园拍MV，收工乐吃炒饭！
 
 *2026-12-23 12:19｜vibes by 8world*
@@ -3801,10 +2965,6 @@ HBO原创影集“Harry Potter and the Philosopher's Stone”将于圣诞节全�
 《拥抱》MV由余静萍执导，在五月天首次登台的台北大安森林公园拍摄，以一镜到底呈现户外即兴感。
 
 窦靖童透露，自己最早熟悉的五月天歌曲其实是《温柔》；拍摄结束后，她还与团队到热炒店吃炒饭庆功。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
 
@@ -3826,30 +2986,8 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 
 学生时期，她曾与几位好友趁暑假到台中游玩，当时大家反复播放的正是这首歌，也成为她对五月天最早的音乐记忆。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_sunshine-womens-choir-new-ending2.png%3Fitok%3DgAu3pJwY&q=75"></div><p align="center"><em>《阳光女子合唱团》全新结局惊喜上线，影迷终于释怀！A-Lin献唱泪崩</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_mayday-ashin-1.jpg%3Fitok%3DPUjgsD4V&q=75"></div><p align="center"><em>五月天阿信3年唱了200场，不喊累还越唱越上瘾 传2027年2月展开个人巡演</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F26%2F20261126_ent_ashin.jpg%3Fitok%3D7rjpD0y9&q=75"></div><p align="center"><em>五月天阿信生日开个唱门票秒杀！粉丝敲碗加场，相信音乐回应了</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F18%2F20261118_ent_ashin_01.png%3Fitok%3D1xSXEYCH&q=75"></div><p align="center"><em>五月天休团中，主唱阿信发布个人新歌《棠棣赋》</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
 標籤：窦靖童、Leah Dou、拥抱、五月天、女也 Herstory 2 with Mayday
 
-
----
 ### SEVENTEEN文俊辉把6张投票卡全投给它！新马5人共创《吞吞吐吐爱》登中国综艺《音乐缘计划》
 
 *2026-12-22 17:19｜vibes by 8world*
@@ -3862,10 +3000,6 @@ SEVENTEEN成员文俊辉在节目中把6张投票卡全投给《吞吞吐吐爱�
 
 《音乐缘计划》第3季集结薛之谦、容祖儿、周深、刘宇宁、黄弘凡等嘉宾，节目每逢星期五8pm在爱奇艺上线。
 
-本摘要由AI辅助生成，仅供参考
-
----
-
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ent_seventeen-jun-backs-a-spore-msia-track-on-variety-1.jpg%3Fitok%3DDTLewEnF&q=75"></div>
@@ -3876,32 +3010,8 @@ SEVENTEEN成员文俊辉在节目中把6张投票卡全投给《吞吞吐吐爱�
 
 《音乐缘计划》第3季汇聚薛之谦、容祖儿、周深、刘宇宁、黄弘凡等歌手嘉宾，节目给予幕后创作者与重量级歌手一同打磨歌曲与同台演出的机会，每逢星期五8pm上线爱奇艺。
 
-A post shared by 江苏卫视官方频道 (@jstv_official)
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ent_seventeen-hoshi_01.jpg%3Fitok%3DZ5f-zfHK&q=75"></div><p align="center"><em>军中“十字韧带完全断裂”，SEVENTEEN Hoshi提前退伍！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F10%2F20260810_ent_seventeen-dino-seungkwan-mingyu_01.jpg%3Fitok%3DBP4RxHeT&q=75"></div><p align="center"><em>SEVENTEEN再有成员确定入伍！胜宽、Dino同日进军乐队</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F05%2F20260805_ent_kang-ho-dong-great-escape_01.jpg%3Fitok%3D9fnOhyOv&q=75"></div><p align="center"><em>姜虎东退出8年节目《大逃脱》! SEVENTEEN胜宽加入阵容</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F28%2F20260728_ent_seventeen-dk-vernon-1.jpg%3Fitok%3DOKEHOumh&q=75"></div><p align="center"><em>SEVENTEEN再2成员入伍！DK 9月、VERNON 8月服役 PLEDIS：将暂停团体活动</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
 標籤：SEVENTEEN、文俊辉、音乐缘计划、Melody Journey、Whylucas
 
-
----
 ### 理想混蛋提前与狮城“小混蛋”欢庆圣诞、新年，鸡丁爆料建廷将推出写真集！
 
 *2026-12-19 10:50｜林家豪*
@@ -3911,10 +3021,6 @@ A post shared by 江苏卫视官方频道 (@jstv_official)
 新加坡是理想混蛋2022年首次海外演出地，这次适逢成军9周年，也是2026年最后一场专场，乐团特别献唱新加坡限定《平衡木》圣诞版。
 
 理想混蛋全场妙语连珠，点歌、合唱、录视频样样配合，还提前带观众倒数迎接2027年；乐团也表示期待明年10周年再度来新开唱。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
 
@@ -3974,34 +3080,8 @@ A post shared by 江苏卫视官方频道 (@jstv_official)
 
 演唱会接近尾声，理想混蛋感谢歌迷一路以来的支持，并期待明年迎来成军10周年之际，再度来新开唱。虽然这次的歌单难免有遗珠之憾，但理想混蛋用音乐带来感动，以幽默互动带来欢笑，让这个夜晚格外难忘。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_02.jpg%3Fitok%3D8_EpnIt2&q=75"></div>
-
-（图：CK Star Entertainment ）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261216_ent_bestards.jpg%3Fitok%3DLX2MO2ha&q=75"></div><p align="center"><em>理想混蛋10年来相爱相杀，新加坡演出要拿榴梿当惩罚！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F07%2F20261007_ent_bestards_01.jpg%3Fitok%3D97rWi3Wb&q=75"></div><p align="center"><em>“不是因为天气晴朗才见面”，台湾乐团理想混蛋12月来新开唱！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F16%2F20250716_ent_groovedriver_01.jpg%3Fitok%3DmuheiB99&q=75"></div><p align="center"><em>GrooveDriver音乐节回归，Henry Moodie、理想混蛋、Karencici等海内外歌手接力开唱！</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F24%2F20250324_ent_bestards_01.jpg%3Fitok%3DVBeqmvii&q=75"></div><p align="center"><em>一开场就出状况！理想混蛋惊喜翻唱孙燕姿、方大同歌曲</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
 標籤：理想混蛋、bestards、可沛、鸡丁、建廷、阿哲
 
-
----
 ### 食谱：南乳炸排骨
 
 *2026-12-23 15:39｜vibes by 8world*
@@ -4030,22 +3110,8 @@ A post shared by 江苏卫视官方频道 (@jstv_official)
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F08%2F12%2F20240812_ls_food_pepper-salt-pork-ribs.jpg%3Fitok%3DFtfPzcsq&q=75"></div><p align="center"><em>食谱：椒盐排骨</em></p>
 
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
 標籤：食谱大全、食谱、猪肉、排骨、南乳
 
-
----
 ### 你是固定菜色派，还是尝鲜派？吃杂菜饭看出你的本性！
 
 *2026-12-22 14:05｜高明*
@@ -4055,10 +3121,6 @@ A post shared by 江苏卫视官方频道 (@jstv_official)
 “固定菜色派”通常较实际、有主见，偏好熟悉、稳定和有规律的安排，优点是稳重可靠，但也可能较少尝试新事物。
 
 “尝鲜探索派”则较开放灵活，喜欢变化与新体验，容易从生活小变化中找到乐趣，但偶尔会因选择太多而拿不定主意。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
 
@@ -4094,22 +3156,8 @@ A post shared by 江苏卫视官方频道 (@jstv_official)
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F04%2F20261204_ls_lifetips_quiz_will-you_queue-for-a-newly-open-restaurant_01.jpg%3Fitok%3DcJOl7lQt&q=75"></div><p align="center"><em>一家人气新餐厅开张了，你会……</em></p>
 
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
 標籤：quiz、心理测验、性格分析
 
-
----
 ### 6年前曾逃过结业命运，Marks & Spencer莱佛士城分店这次真的要告别了！
 
 *2026-12-21 17:27｜vibes by 8world*
@@ -4121,10 +3169,6 @@ A post shared by 江苏卫视官方频道 (@jstv_official)
 这家分店曾在2020年宣布结业，后因与CapitaLand的长期合作于2021年续营，如今最终确定谢幕。
 
 结业后，Marks & Spencer在本地仍保留6家实体店，消费者也可继续通过手机应用程序和官方网店购物。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
 
@@ -4146,22 +3190,8 @@ Marks & Spencer自1986年莱佛士城购物中心正式开幕以来便进驻该�
 
 Marks & Spencer近年也陆续调整本地零售版图，旗下位于Parkway Parade、经营超过20年的分店已于2025年2月结束营业。
 
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
 標籤：Marks & Spencer
 
-
----
 ### 新柔RTS Link票价出炉！新加坡到新山$9 、反方向RM9 ，车程约5分钟
 
 *2026-12-22 17:54｜吴淑慧*
@@ -4171,10 +3201,6 @@ Marks & Spencer近年也陆续调整本地零售版图，旗下位于Parkway Par
 车费按出发国家的货币收取，标准单程票价依据乘客量研究、财务模型和预估需求制定。
 
 RTS每天6am至12am运行，单程约5分钟，无需提前订票或划位，可经闸门直接付费，也能用应用程式、网站或售票机购票。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑
 
@@ -4194,28 +3220,8 @@ RTS Operations今天（22日）发文告说，票价按出发国家的货币收�
 
 RTS每天从6am运行至12am，往返武吉查卡站和兀兰北站，车程约5分钟，不需要提前订票或划位。你可以选择在自动闸门直接付费，或通过RTS Link应用程式和网站购票，也可以在车站的售票机买票。
 
-【JB吃喝玩乐】新山Sutera Mall圣诞+跨年活动 出动100架无人机灯光秀
-
-准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！
-
-圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
 標籤：新柔地铁、RTS Link
 
-
----
 ### 2027跨年倒数活动攻略：看烟花、追韩星、享美食！
 
 *2026-12-16 14:52｜陈秋如*
@@ -4227,10 +3233,6 @@ RTS每天从6am运行至12am，往返武吉查卡站和兀兰北站，车程约5
 餐饮选择丰富，包括亲子自助餐、酒店晚宴、米其林料理与居家外送套餐；部分活动须提前购票或订位。
 
 跨年夜热门地点将实施人流管控，公众受促提早规划行程，尽量乘搭公共交通，并查询Crowd@MarinaBay实时人潮。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
 
@@ -4490,20 +3492,6 @@ Madison’s推出四道式跨年晚宴，菜色包括炙烤山羊奶酪、法式
 
 有意参加收费派对或享用跨年晚宴的公众，建议提前订票或预订座位，以免向隅。
 
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
-
----
 ### 【JB吃喝玩乐】新山Sutera Mall圣诞+跨年活动 出动100架无人机灯光秀
 
 *2026-12-20 21:07｜李宛纹*
@@ -4515,10 +3503,6 @@ Madison’s推出四道式跨年晚宴，菜色包括炙烤山羊奶酪、法式
 12月31日“Sutera Together - MUSICHELLA 2027”邀来DIOR大颖、EMI萧洳晶、KOPI林国伟等登台，由暴牙菇 Jaspers和Say Say陈晰晰主持。
 
 商场跨年夜首次加入100架无人机灯光秀与大型烟火倒数；“哈CHILL市集”则从即日至12月31日开放，集结超过80个餐饮摊位和多项表演。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_warabimochi-kamakura.jpg%3Fitok%3DyNet1P8D&q=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
 
@@ -4570,22 +3554,8 @@ Madison’s推出四道式跨年晚宴，菜色包括炙烤山羊奶酪、法式
 
 跨年期间还有长达14天的户外市集（5pm-12am），超过80个餐饮摊位，各种美食和饮料可以慢慢逛、慢慢吃。这里也是新山最大型的倒数市集，期间有Live Band、街头小丑、街舞比赛、火焰表演，以及 DJ Otak-otak 演出。
 
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
 標籤：新山、Sutera Mall、圣诞2026
 
-
----
 ### 歌手艾薇想当打女，霸气喊话：钱少没关系，我一定接！
 
 *2026-12-18 10:46｜林家豪*
@@ -4597,10 +3567,6 @@ Madison’s推出四道式跨年晚宴，菜色包括炙烤山羊奶酪、法式
 艾薇与小3岁的吳霏感情稳定，并组成“iF”一起发展音乐；两人经历磨合后合作更顺，也暂时不急着结婚。
 
 谈到老板邱锋泽，艾薇形容对方私下比荧幕上更放得开，像哥哥般没有距离感，也很愿意支持和倾听旗下艺人。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
 
@@ -4641,25 +3607,5 @@ Madison’s推出四道式跨年晚宴，菜色包括炙烤山羊奶酪、法式
 她更爆料：“他私底下比在荧幕上疯很多，是一个很疯狂的人，但可能一般人看不出来。他要跟你非常熟悉、关系很亲近，才会展现自己幼稚的一面。”
 
 艾薇也大赞邱锋泽是个十分支持旗下艺人的老板，不仅给予艺人支持，也愿意认真聆听大家的想法和需求。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F01%2F20261101_ent_singlang.jpg%3Fitok%3DnG8T790z&q=75"></div><p align="center"><em>20261101 ent singlang</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F04%2F21%2F20250421_ent_ivylee.jpg%3Fitok%3DA2W2oFrt&q=75"></div><p align="center"><em>“唱跳歌姬”重返舞台，艾薇推出第3张专辑《当大人》</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F30%2F20241030_ent_ivy-lee-1.jpg%3Fitok%3D1V6_q_7P&q=75"></div><p align="center"><em>艾薇台上滑倒摔破头</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F11%2F20240911_ent_e-news_ivy-lee.jpg%3Fitok%3DvWFGxiOS&q=75"></div><p align="center"><em>阿公过世 马国歌手艾薇悲痛不舍</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：艾薇、Ivy Lee

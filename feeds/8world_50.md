@@ -8,10 +8,6 @@
 
 州政府称措施为加强网上付款系统安全；民众可在指定柜台以现金或支票付款。
 
-本摘要由AI辅助生成，仅供参考
-
----
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_075134.png%3Fitok%3DNVc-76qm&q=75"></div>
 
 砂拉越政府暂停政府服务的电子付款设施。（图：Sarawak Tribune）
@@ -26,8 +22,6 @@
 
 標籤：网络攻击、cyberattack、cybersecurity、砂拉越、Sarawak
 
-
----
 ### 中国山西化工厂爆炸起火 至少两人死亡
 
 *2026-12-24 07:26｜8world*
@@ -39,10 +33,6 @@
 爆炸造成浓烟冲天，附近建筑窗户被震碎；紧急部门从附近城镇增派人员救援。
 
 网传视频称数十公里外也有震感，但法新社无法证实相关视频真伪。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_072652.png%3Fitok%3Dxvq8EQIm&q=75"></div>
 
@@ -62,8 +52,6 @@
 
 標籤：大爆炸、explosion、大火、死亡、china 中国
 
-
----
 ### 美中同意延长贸易休战期半年 至明年7月10日
 
 *2026-12-24 07:15｜8world*
@@ -73,10 +61,6 @@
 原本下月10日到期的休战协议获延长，双方称可避免经济受不必要干扰。
 
 美方表示将继续同中方建立贸易关系，同时推动生产回流美国并维护国家安全。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F2026-12-08t150725z_2133149924_rc2q3palmsnu_rtrmadp_3_iran-crisis-usa-sanctions.jpg%3Fitok%3DpRtwIlu5&q=75"></div>
 
@@ -94,8 +78,6 @@
 
 標籤：中美贸易休战协议、trade agreement、贸易战、美国、China
 
-
----
 ### CTE巴士撞多车 警现场开多枪 40岁司机身亡
 
 *2026-12-24 00:46｜8world*
@@ -144,12 +126,8 @@
 
 他说：“我已告诉警方，公众安全是首要考量。如果有人对公众安全构成威胁，警方应在必要且符合法律规定的情况下，使用致命武力。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fimage_title_4.jpg%3Fitok%3DvH76fE7y&q=75"></div><p align="center"><em>巴士在中央快速公路接连撞上多辆车 警方已截停巴士</em></p>
-
 標籤：巴士意外、Central Expressway、CTE、CTE巴士撞多车
 
-
----
 ### CapitaStar应用程序遭未经授权访问 部分会员个人资料可能外泄
 
 *2026-12-23 23:18｜8world*
@@ -159,10 +137,6 @@
 部分会员账户的电子购物礼券被擅自兑换，公司正联系受影响的会员，并着手恢复他们的账户余额。
 
 CapitaStar应用程序已恢复运作，公司已报警并向个人资料保护委员会通报此事，同时呼吁会员提高警惕，留意账户及交易记录。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2FUntitled%2520Design%2520%285%29.jpg%3Fitok%3DqgXK0mEE&q=75"></div>
 
@@ -198,8 +172,6 @@ CapitaStar是本地的生活与购物奖励计划，会员可在参与计划的�
 
 標籤：凯德集团、CapitaLand、capitastar
 
-
----
 ### 处理情侣纠纷途中酿祸 台警车闯红灯撞死男大生
 
 *2026-12-24 00:02｜8world*
@@ -209,10 +181,6 @@ CapitaStar是本地的生活与购物奖励计划，会员可在参与计划的�
 三重警分局长23日向死者家属致歉，称涉案警员未停等并留意左右来车，警员承认疏失。
 
 台湾规定警车执行紧急任务可优先通行，但仍须注意安全；涉案警员已移送新北地检署讯问。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F2312twn2.jpg%3Fitok%3DDyvth5q0&q=75"></div>
 
@@ -226,8 +194,6 @@ CapitaStar是本地的生活与购物奖励计划，会员可在参与计划的�
 
 標籤：致命车祸、不治身亡、警车
 
-
----
 ### 警证实司机有精神病史 目击者：现场听到枪声
 
 *2026-12-23 23:51｜8world*
@@ -237,10 +203,6 @@ CapitaStar是本地的生活与购物奖励计划，会员可在参与计划的�
 警方已在武吉知马快速公路靠近万礼立交桥前截停巴士，司机已被控制。
 
 目击者称至少8辆车沿约1公里路段受损；有人称现场听到枪声，司机情况不详。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fscreenshot_2026-12-23_235136.png%3Fitok%3DW8BZT-xC&q=75"></div>
 
@@ -260,12 +222,8 @@ CapitaStar是本地的生活与购物奖励计划，会员可在参与计划的�
 
 警方晚上10点20分左右也在Facebook发文表示，受这起事件影响，中央快速公路往实里达快速公路方向、过了摩绵路出口的路段，以及武吉知马快速公路往实里达快速公路方向、万礼路出口前的路段，交通严重拥堵。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fimage_title_4.jpg%3Fitok%3DvH76fE7y&q=75"></div><p align="center"><em>巴士在中央快速公路接连撞上多辆车 警方已截停巴士</em></p>
-
 標籤：accident、严重车祸、连环车祸、CTE巴士撞多车
 
-
----
 ### 五天未获物流公司上门取件 商家暂关Lazada网店
 
 *2026-12-23 23:16｜8world*
@@ -275,10 +233,6 @@ CapitaStar是本地的生活与购物奖励计划，会员可在参与计划的�
 Lazada表示，受物流服务调整影响的商家将从本月29日起改用Lazada Logistics，平台也正检讨和改善客服流程。
 
 受影响商家不会因买家或系统取消订单而受罚，若订单履约表现因物流延误受到影响，也可在适用情况下申请豁免。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_lazada_pickup.jpg%3Fitok%3DhPBUatUM&q=75"></div>
 
@@ -292,8 +246,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：物流公司、Ninja Van、Lazada、网购平台
 
-
----
 ### 日本名古屋疑发生街头抢劫案 一名男子被抢走逾1亿日元
 
 *2026-12-23 23:03｜8world*
@@ -303,10 +255,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 男子在名古屋市东区街头遭棒状物击打头部，可能也被喷洒喷雾剂；无生命危险。
 
 爱知县警方相信有3名嫌犯乘白色休旅车逃离，正追查下落。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fscreenshot_2026-12-23_230630.png%3Fitok%3Df7F-tRSy&q=75"></div>
 
@@ -324,8 +272,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：日本、Japan、街头抢劫、robbery
 
-
----
 ### 韩国越多人改买现成泡菜 传统习俗逐渐式微
 
 *2026-12-23 22:45｜林妍叔*
@@ -335,10 +281,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 调查显示，购买现成泡菜的韩国家庭比率从2020年不到三成升至逾四成。
 
 韩国泡菜去年出口额创1亿6400万美元新高，但业者仍面对低价中国进口泡菜竞争。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 韩国泡菜出口到全球100多个国家，但这道韩国国民美食的前景却隐忧重重。越来越多当地人因腌制泡菜费时费力，改而购买现成泡菜，传统的越冬泡菜制作习俗逐渐式微。
 
@@ -352,8 +294,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：韩国、泡菜、South Korea、Kimchi
 
-
----
 ### 文庆路住宅单位遭破门行窃 涉案六旬男子三小时内落网
 
 *2026-12-23 21:32｜8world*
@@ -364,18 +304,12 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 男子明天（24日）将被控上法庭，一旦罪成，可被判坐牢最长十年及罚款。
 
-本摘要由AI辅助生成，仅供参考
-
----
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2FB43268EF-318F-46B4-BE28-D7FB3D7B0F91.jpeg%3Fitok%3D4kyd5nVf&q=75"></div><p align="center"><em>示意图。（图：TODAY）</em></p>
 
 文庆路上段一个住宅单位发生破门行窃案，警方在接获报案后三小时内，逮捕一名涉嫌干案的60岁男子。警方今天（23日）发表文告说，昨天中午12点左右接获报案，指文庆路上段一个住宅单位发生破门行窃案。勿洛警署的警员展开后续调查，并借助警方电眼和闭路电视拍下的画面，确认男子的身份，在接获报案后三小时内将他逮捕。男子将在明天（24日）被控上法庭。他涉嫌触犯《刑事法典》第451条文，即破门入屋以干下可判监禁的罪行。一旦罪成，可被判坐牢最长十年及罚款。警方提醒公众，即使只是短暂外出，也应确保门窗和其他出入口锁好，同时避免在屋内存放大量现金和贵重物品。公众也可在出入口安装防盗警报器、感应灯或闭路电视，并定期检查，确保设备运作正常。
 
 標籤：housebreaking、破门行窃、文庆路
 
-
----
 ### 巴士在中央快速公路接连撞上多辆车 警方已截停巴士
 
 *2026-12-23 21:40｜8world*
@@ -385,10 +319,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 事发时巴士上没有乘客；司机已被控制。
 
 警方称司机相信有精神疾病病史，目前没有证据显示事件涉及恐袭。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 一辆失控的巴士在中央快速公路与多辆车辆发生碰撞。警方已在武吉知马快速公路、靠近万礼立交桥前截停巴士，司机也已被控制。警方在Facebook发文表示，事发时巴士上没有乘客，并呼吁公众避开有关路段。
 
@@ -412,8 +342,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：CTE巴士撞多车、中央快速公路、accident、交通意外、CTE
 
-
----
 ### 企业用AI提效却可能留下漏洞 商会盼明确防护指标
 
 *2026-12-23 21:42｜黄秋怡*
@@ -423,10 +351,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 中小企业商会希望当局在加强执法的同时，明确列出企业须落实的防护措施，并提供更具针对性的援助。
 
 受访专家指出，当前网络威胁情况严峻，企业除了添购防护工具，也须投入足够的人力和资源，不应等到下一个预算周期才采取行动。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 越来越多企业利用人工智能提高营运效率，却可能在不知情的情况下留下网络安全漏洞，甚至不知道如何修补。新加坡中小企业商会希望，当局在加强执法的同时，明确列出企业须落实的防护措施，并提供更具针对性的援助。 个人资料保护委员会今天（23日）宣布，将加强执法，对未履行个人资料保护义务的机构采取行动。新加坡网络安全局也将为中小企业提供更多援助。 新加坡科技设计大学信息系统科技与设计实务副教授龚君文认为，目前全球网络威胁情况严峻，他引述勒索软件追踪网站的数据指出，今年被列为“受害者”的新加坡机构已超过85家，比去年全年还多。加上目前正值年底假期，不少企业员工休假，也可能让攻击者有机可乘。 龚君文说：“一些企业为了节省开支而忽略网络安全，也有企业虽然购买了不少防护工具，却没有足够的人手和预算进行管理”。他呼吁企业立即检讨资源分配，不要等到下一个预算周期才采取行动。
 
@@ -442,8 +366,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：网络攻击、网安事故、网络安全、个人资料保护、中小企业
 
-
----
 ### 我国网安进入高度戒备状态 专家呼吁企业和机构立即行动
 
 *2026-12-23 20:31｜8world*
@@ -454,18 +376,12 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 受访学者指出，区域多国近几周也提高警戒；企业须同时投入工具、人手和预算，才能有效防护。
 
-本摘要由AI辅助生成，仅供参考
-
----
-
 我国网安进入高度戒备状态，受访专家呼吁企业和机构立即行动，将网络安全列为首要任务。专家建议商家减少暴露在网上的资料，并主动、定期检查系统弱点，比攻击者先行一步解决疏漏，才能有效提高防护。
 
 新加坡科技设计大学信息系统科技与设计实务副教授龚君文表示：“不只是新加坡，我们的邻国马来西亚、印度、印尼、日本过去几个星期也先后提高了警戒那个成效就需要（商家）把那个网络安全看成必要，因为很多公司都能省就省，也有的企业买了很多防护工具，却没有足够的人手跟预算去设置和管理，一定要双双管齐下。”
 
 標籤：网络安全、cybersecurity
 
-
----
 ### 新柔地铁票价敲定 跨境德士及巴士业者不担心生意受冲击
 
 *2026-12-23 19:40｜吕思娴*
@@ -477,10 +393,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 汉达英达计划在明年初推出加强版会员优惠计划，让乘客享有更多车资优惠。
 
 新柔德士同业协会荣誉秘书长阿都阿兹（Abdul Aziz）则认为，新柔地铁开通初期，可能吸引不少公众尝鲜，短期内或影响跨境德士的需求。不过，长远来看，他相信跨境德士凭借点对点接送服务的优势，仍能保有一定的客群。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 新柔地铁敲定票价 ，面对新的竞争，受访跨境德士和巴士业者认为，他们提供的服务仍有一定的市场需求，因此不担心生意受到冲击。
 
@@ -516,8 +428,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：新柔地铁系统、RTS
 
-
----
 ### 实龙岗路商业大楼 四名中年妇涉嫌从事色情活动被捕
 
 *2026-12-23 18:40｜8world*
@@ -529,10 +439,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 四名女子因涉嫌触犯《妇女宪章》被捕，警方也在调查她们是否违反《按摩院法令》。
 
 警方呼吁业主主动查核租户的经营活动，并强调将严厉对付纵容租户从事卖淫活动或无照提供按摩服务的业主。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Ffour_women_arrested.png%3Fitok%3D6XKrT9rN&q=75"></div>
 
@@ -556,8 +462,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：实龙岗路上段、upper serangoon road、扫黄、卖淫活动、按摩院、妇女宪章、SPF
 
-
----
 ### 聚会规模缩小 圣诞蛋糕掀“小巧风”
 
 *2026-12-23 16:03｜蔡可涵*
@@ -592,8 +496,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：Christmas、logcakes、树桐蛋糕、圣诞蛋糕
 
-
----
 ### 当局一个月内扣押174辆注销车辆 今年累计扣押639辆
 
 *2026-12-23 16:03｜张慧仙*
@@ -603,10 +505,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 截至11月底，约7万8224辆注销车辆中，有975辆未在规定期限内妥善处理，占1.2%，高于去年的0.7%和前年的0.9%。
 
 从本月1日起，因未妥善处理注销车辆而被定罪后仍不处理车辆者，每天最高可被罚款500元。陆交局也将在明年底前落实授权出口商计划，收紧车辆出口管制。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 陆路交通管理局和警方加强打击非法持有和使用注销车辆的行为，在为期一个月的联合执法行动中，共扣押174辆未妥善处理的注销车辆，以展开进一步调查。
 
@@ -650,8 +548,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：已注销车辆、deregistered vehicle、陆路交通管理局、Land Transport Authority、新加坡警察部队、Singapore Police Force
 
-
----
 ### 马国柔佛有望实现今年吸引1200万名过夜游客的目标
 
 *2026-12-23 22:34｜8world*
@@ -663,10 +559,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 州政府拨出约500万令吉改善自然公园等景点设施，生态旅游将继续是吸引游客的重点。
 
 甘榜双溪马来由渔村今年首10个月迎来约3万2000名游客，是去年全年的3倍多；当地也面对兼顾旅游、保育和村民利益的挑战。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 马来西亚柔佛州有望实现今年吸引1200万名过夜游客的目标。
 
@@ -680,8 +572,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：马来西亚、柔佛州、Malaysia、Johor
 
-
----
 ### 巫统总秘书：国阵所有内阁成员已提辞呈
 
 *2026-12-23 22:19｜8world*
@@ -691,10 +581,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 巫统副主席卡立诺丁已呈辞国防部长职，预计24日正式卸任。
 
 部分消息称仍有数名内阁成员未辞职；天然资源及环境永续部长亚瑟古律是否呈辞仍待确认。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2312umno.jpg%3Fitok%3DUSjuikA9&q=75"></div>
 
@@ -706,8 +592,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：马国国阵退出团结政府、巫统、辞职、阿末扎希、安华
 
-
----
 ### 泰国将迎来冷空气 东北部地区气温可能下降7摄氏度
 
 *2026-12-23 21:33｜8world*
@@ -717,10 +601,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 冷空气预计26日至27日影响泰国北半部及南中国海；东北部降3到7摄氏度，其他北半部地区降2到5摄氏度。
 
 23日至24日北半部粉尘和烟霾浓度可能上升；泰国湾南部浪高可逾3米，小型船只受促暂勿出海。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fjhasbwf.png%3Fitok%3DBVgYLqWt&q=75"></div><p align="center"><em>示意图。（图：曼谷邮报）</em></p>
 
@@ -740,8 +620,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：曼谷、Bangkok、降温
 
-
----
 ### 1月1日起入境马国游客须填写数码入境卡 包括新加坡护照持有者
 
 *2026-12-23 20:15｜8world*
@@ -751,10 +629,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 新加坡旅客经新山苏丹依斯干达大厦或其他指定关卡入境，也须预先提交，以便通关更顺畅。
 
 新版入境卡涵盖行程资料和健康申报；永久居民、长期准证持有者和外交人员可豁免入境卡，但仍须做健康申报。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F980986981_1173768212019805_2241531941750097001_n.jpeg%3Fitok%3DiExELbeb&q=75"></div>
 
@@ -774,8 +648,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：马来西亚、入境卡、Malaysia、arrival card
 
-
----
 ### 赶时间搭地铁 平时搭巴士？马国民众谈越堤新选择
 
 *2026-12-23 19:55｜叶衍娴*
@@ -785,10 +657,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 多名受访马国民众认为9令吉可接受、9新元偏贵，平时仍倾向搭巴士，赶时间或关卡拥堵才考虑搭地铁。
 
 外国车辆入境准证收费明年调高后，部分车主考虑转向公共交通，但转乘便利、行李和购物需求仍影响选择。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fcanva_68.png%3Fitok%3DmWKDzyiC&q=75"></div>
 
@@ -824,8 +692,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：新柔地铁、RTS Link、马来西亚、Malaysia
 
-
----
 ### 印尼17岁女生疑遭霸凌致死 四青少年被控谋杀
 
 *2026-12-23 19:51｜8world*
@@ -835,10 +701,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 警方称，死者上月在玛琅遭人从摩托车上拉下并拳打脚踢；据报她长期遭霸凌。
 
 案件曾引发骚乱，聆讯闭门并移师泗水举行；法院预计明年1月7日裁决。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2312indo.jpg%3Fitok%3DknshuzkQ&q=75"></div>
 
@@ -852,8 +714,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：霸凌、控谋杀罪、致死、青少年、东爪哇省
 
-
----
 ### 厄尔尼诺现象引发严重旱情 印尼白米产量或大幅下滑
 
 *2026-12-23 18:33｜8world*
@@ -863,10 +723,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 官方预计今年11月至明年1月白米产量年比减25%至372万吨；明年1月料锐减近五成至89万吨。
 
 供应紧张可能使米价维持近历史高位，加剧食品通胀和民众生活负担。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fscreenshot_2026-12-23_183330.png%3Fitok%3DiQlQWkd5&q=75"></div><p align="center"><em>示意图。（图：法新社）</em></p>
 
@@ -886,8 +742,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：印度尼西亚、Indonesia、白米、rice、El Niño、厄尔尼诺
 
-
----
 ### 卡立诺丁：安华曾多次致电 建议委任他为副首相
 
 *2026-12-23 18:10｜8world*
@@ -897,10 +751,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 卡立诺丁说，他要求安华先同巫统主席阿末扎希商讨，后因怀疑未沟通而主动告知阿末扎希。
 
 巫统认为卡立诺丁出任副首相不合适；他将服从党决定，24日向安华递交辞呈。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 据报道，马来西亚国防部长兼巫统副主席卡立诺丁透露，首相安华曾多次致电他，建议委任他为副首相，他也有将此事告知国民阵线兼巫统主席阿末扎希。
 
@@ -912,18 +762,8 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 马国国防部今天（23日）为他举办欢送仪式。他在仪式结束后召开新闻发布会，说明获邀出任副首相，以及党决定退出团结政府的缘由。
 
-卡立诺丁：安华曾多次致电 建议委任他为副首相
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_172820.png%3Fitok%3DexJISGCG&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fkhalid.jpg%3Fitok%3Dpggnipf2&q=75"></div><p align="center"><em>马来西亚国防部长卡立诺丁宣布辞职</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_razlan_rafii.jpeg%3Fitok%3Djw1OkjBE&q=75"></div><p align="center"><em>传阿末扎希求见元首遭拒 前政治秘书否认</em></p>
-
 標籤：马国国阵退出团结政府、马来西亚、malaysia、卡立诺丁、Khaled Nordin
 
-
----
 ### 旋风袭砂拉越民都鲁 轿车被吹翻工厂屋顶受损
 
 *2026-12-23 17:40｜8world*
@@ -933,10 +773,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 附近工厂屋顶、支架和围篱等设施受损，现场一片凌乱。
 
 涉事车辆数量、财物损失和是否有人受伤仍待确认；吉隆坡国际机场周边同日也出现疑似龙卷风现象。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fscreenshot_2026-12-23_174218.png%3Fitok%3D979T05lt&q=75"></div>
 
@@ -960,8 +796,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：马来西亚、Malaysia、砂拉越、Sarawak
 
-
----
 ### 新柔地铁票价高于预期 商会：越堤族落户新山热潮或减缓
 
 *2026-12-23 16:05｜周依琳*
@@ -971,10 +805,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 赖君杰认为，高票价可能削弱在新山置业、落户并往返新加坡工作的吸引力。
 
 他盼客流增加后票价可下调，并看好新柔地铁带动新山旅游、零售和夜间经济。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_rts_jeffrey_lai.jpg%3Fitok%3DU64bRJmn&q=75"></div>
 
@@ -1010,8 +840,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：新柔地铁、RTS Link、马来西亚、Malaysia、新加坡、Singapore、赖君杰、Jeffrey Lai、票价、Ticket prices
 
-
----
 ### 马来西亚国防部长卡立诺丁宣布辞职
 
 *2026-12-23 16:03｜8world*
@@ -1021,10 +849,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 巫统决定退出政府，并要求全体正副部长集体辞职；卡立说辞职是巫统决定。
 
 首相安华曾宣布委任卡立接任副首相，但巫统最高理事会拒绝接受新委任。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2Fkhalid.jpg%3Fitok%3DSgzwLXbB&q=75"></div><p align="center"><em>卡立诺丁。（图：星报）</em></p>
 
@@ -1044,8 +868,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：马来西亚、Malaysia、卡立诺丁、Khaled Nordin、马国国阵退出团结政府
 
-
----
 ### 涉在缅甸经营诈骗园区 中国男子被日本引渡赴美面控
 
 *2026-12-23 22:20｜8world*
@@ -1055,10 +877,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 美国检方指37岁的苏元淼在缅甸园区管理加密货币投资诈骗，园区据报有逾1万名诈骗人员。
 
 苏元淼被控串谋实施电信诈骗和洗钱；另外两名涉案男子目前被扣押在泰国。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F07%2Fistock-1056779176_handcuff_arrest.png%3Fitok%3DtiurrWJJ&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
@@ -1078,8 +896,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：诈骗园区、scam centre、缅甸
 
-
----
 ### 芬兰领空发生涉嫌侵犯领空事件 相关部门展开调查
 
 *2026-12-23 21:56｜8world*
@@ -1091,10 +907,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 芬兰军方较早前在西海岸展开反无人机行动，但未说明被击落飞行器是否从西面进入领空。
 
 今年多架军用无人机误入芬兰和波罗的海国家领空，引发俄乌战争外溢至北约成员国的担忧。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fscreenshot_2026-12-23_215549.png%3Fitok%3DvZtMcXoR&q=75"></div><p align="center"><em>芬兰空军。（图：美联社）</em></p>
 
@@ -1108,8 +920,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：芬兰、Finland、侵犯领空、airspace
 
-
----
 ### 圣诞节停火协议生效前夕 俄罗斯向乌克兰发动袭击
 
 *2026-12-23 21:14｜8world*
@@ -1119,10 +929,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 基辅2死20伤，能源设施受损约33万人断电；扎波罗热9人死亡，东南部另有3人遇难。
 
 泽连斯基谴责俄方停火前持续攻击；首轮48小时停火将于新加坡时间24日清晨5点生效。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fscreenshot_2026-12-23_211511.png%3Fitok%3D7DKacirN&q=75"></div><p align="center"><em>俄罗斯军队。（图：路透社）</em></p>
 
@@ -1144,8 +950,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：俄罗斯、Russia、Ukraine、乌克兰
 
-
----
 ### 梁杰财遇害掀安全忧虑 纽约亚裔还安全吗？
 
 *2026-12-23 19:38｜8world*
@@ -1155,10 +959,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 纽约警方将在地铁增派300名警员并获国民警卫队支援；亚裔社群对加强保安和扩大监控风险看法不一。
 
 当局称暂无证据显示袭击涉及种族动机，但今年纽约反亚裔仇恨犯罪案件总数已超过去年全年。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2312newyork.jpg%3Fitok%3DLUMhGVYz&q=75"></div>
 
@@ -1172,8 +972,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：华裔厨师遇袭、梁杰财、Jacky Liang Jie Cai、地铁遇袭、Subway Attack、亚裔、纽约市
 
-
----
 ### 玻利维亚暴雨成灾 至少六人死亡 35名矿工受困
 
 *2026-12-23 15:48｜8world*
@@ -1183,10 +981,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 拉巴斯以北马皮里镇一座金矿被河水灌入，35名矿工受困地下。
 
 矿工已爬到通风井高处待援；救援人员需专门机械设备展开营救。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fscreenshot_2026-12-23_154740.png%3Fitok%3DRvoZK0xU&q=75"></div>
 
@@ -1206,8 +1000,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：厄尔尼诺、El Nino、玻利维亚、Bolivia
 
-
----
 ### 老板用AI写电邮派工作 员工抱怨：感觉被AI骚扰
 
 *2026-12-23 15:39｜8world*
@@ -1217,10 +1009,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 法国调查显示，55%管理人员每周至少使用一次AI工具处理报告、数据分析和同事沟通。
 
 专家提醒，AI可协助生产和组织工作，但团队沟通不应只为省时间而交给AI，管理仍须以人为本。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261204_ls_ai-tools-chatgpt.jpg%3Fitok%3DeOPgcEOp&q=75"></div><p align="center"><em>示意图。（图：Pexels）</em></p>
 
@@ -1248,8 +1036,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：职场、老板、boss、人工智能、Artificial Intelligence
 
-
----
 ### 秘鲁山区发生泥石流 至少31人死亡
 
 *2026-12-23 15:31｜8world*
@@ -1259,10 +1045,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 受灾车辆包括两辆载有数十名乘客的巴士，部分乘客逃生，另一些人被河水冲走。
 
 秘鲁5天内发生第二起泥石流；气象部门预警中南部高原强降雨将持续至23日。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fafp_e39c7t4.jpg%3Fitok%3Dsgdn8DPJ&q=15"></div>
 
@@ -1286,8 +1068,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：秘鲁、Peru、泥石流、avalanche
 
-
----
 ### 巫统霹雳州联委会传寻求解散州议会 州政局走向引关注
 
 *2026-12-23 15:19｜8world*
@@ -1316,8 +1096,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：巫统、UMNO、马来西亚、Malaysia、霹雳州、Perak
 
-
----
 ### 特斯拉遭控未及时刹车或警告 致命车祸死者家属提告
 
 *2026-12-23 12:46｜8world*
@@ -1327,10 +1105,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 44岁医生赛义德去年5月驾驶Model 3并启动自动驾驶仪，最终在伊利诺州与拖车相撞身亡。
 
 诉状称车辆摄像系统事前11.2秒已侦测到拖车会横穿行驶路线，却未刹车、转向或警告。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2026-12-23t021943z_2_lynxmpembm04g_rtroptp_4_tesla-lawsuit-autopilot.jpg%3Fitok%3DeaDahk0O&q=75"></div>
 
@@ -1346,8 +1120,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：特斯拉、tesla、United States、美国
 
-
----
 ### 香港流感活跃度再次快速回升 已连续四个星期上升
 
 *2026-12-23 21:22｜8world*
@@ -1357,10 +1129,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 截至19日一周，呼吸道样本阳性率升至9.18%，公立医院流感相关入院率也高于基线。
 
 当局预计流感活跃度未来数周进一步上升，可能持续至明年农历新年；本季已通报1126起重症或死亡病例。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F08%2Fw.jpg%3Fitok%3DsfbsUI0t&q=75"></div><p align="center"><em>香港。（图：iStock）</em></p>
 
@@ -1376,8 +1144,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：香港、Hong Kong、流感、influenza
 
-
----
 ### 中国考虑进一步收紧稀土出口限制 以反制美国通过晶片管制法案
 
 *2026-12-23 21:05｜8world*
@@ -1387,10 +1153,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 限制或扩大至含中国稀土材料的外国制造晶片设备，可能影响全球半导体制造商。
 
 北京是否已决定实施新限制仍不确定；现有暂停措施明年1月10日届满，中美正商讨延长。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F10%2Fscreenshot_2026-06-10_142833.png%3Fitok%3D9O3bm-vl&q=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
@@ -1412,8 +1174,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：中美关系、中国、China、稀土
 
-
----
 ### 新疆MERS病例感染源不明 专家促查传播途径
 
 *2026-12-23 20:11｜8world*
@@ -1438,8 +1198,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：中东呼吸综合征、MERS、中国新疆、病源、传播途径
 
-
----
 ### 顾客带狗进餐厅引争议 中国火锅店永久关闭分店
 
 *2026-12-23 16:23｜8world*
@@ -1449,10 +1207,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 品牌称狗未接触餐具，但仍决定永久关闭涉事分店，并处分管理团队。
 
 类似宠物入店争议在中国多地出现；多个协会呼吁商家明确规则、划分区域，宠物主人也须管理宠物。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fscreenshot_2026-12-23_163016.png%3Fitok%3DYB7opL2t&q=75"></div>
 
@@ -1478,8 +1232,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：中国、China、宠物、pet dog
 
-
----
 ### 广东抽检食品及餐饮具 广式腊肠被验出含禁用抗生素
 
 *2026-12-23 16:16｜8world*
@@ -1489,10 +1241,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 一款广式腊肠检出禁用于食用动物养殖的抗生素氯霉素，每公斤含1微克。
 
 鸡肉、长豆角、辣椒等也不合格，涉及农兽药残留和重金属超标。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fistock-924131924.jpg%3Fitok%3D95Fk1BTy&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
@@ -1508,8 +1256,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：中国、China、chinese sausage、腊肠
 
-
----
 ### 湖南独居翁离世尸水渗漏 楼下住户要求赔偿一套房
 
 *2026-12-23 14:47｜8world*
@@ -1519,10 +1265,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 楼下住户事后搬离，要求死者家属置换同小区同面积房屋或买下受影响单位；双方协商6次仍无共识。
 
 死者女儿称愿承担维修、消毒、家具更换、合理租金及额外3000元；律师指强制购房获法院支持可能性低。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fimage_2.png%3Fitok%3DMYt1LXZQ&q=75"></div><p align="center"><em>王先生的家。（图：红星新闻）</em></p>
 
@@ -1552,8 +1294,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：独居老人、elderly man、湖南、China、中国
 
-
----
 ### 黎智英据报入院治疗 美国呼吁香港当局准许假释
 
 *2026-12-23 14:23｜8world*
@@ -1563,10 +1303,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 法新社称黎智英被送入香港玛丽医院；《星岛日报》报道一名囚犯因肝脏发炎入院、情况稳定，但未确认身份。
 
 香港惩教署拒绝透露黎智英下落和健康状况；79岁的黎智英今年2月被判坐牢20年。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F26%2F93ee2d3f173f8cc9e702a4cd22eaccd1.jpg%3Fitok%3DjTo1ZFNS&q=75"></div>
 
@@ -1586,8 +1322,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：Jimmy Lai、黎智英、Hong Kong、香港
 
-
----
 ### 订99朵玫瑰求婚后嫌贵 长春男要求退货退款引议
 
 *2026-12-23 14:00｜8world*
@@ -1597,10 +1331,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 花店店主称花束已用于求婚，退回时已冻坏、无法再售，因此拒绝退款。
 
 事件引发网民热议；中国消费者权益保护法一般不支持鲜花等易腐商品七日无理由退货。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fistock-2208277878.jpg%3Fitok%3DMHDLIiBa&q=75"></div><p align="center"><em>99朵玫瑰示意图。（图：iStock）</em></p>
 
@@ -1622,8 +1352,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：中国、China、长春、玫瑰
 
-
----
 ### 中国严打人工智能滥用乱象 删除逾30万条短视频
 
 *2026-12-23 11:34｜8world*
@@ -1633,10 +1361,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 整治重点包括短视频平台虚构人设、伪造专业身份、炫富、宣扬迷信，以及编造冲突剧情吸流量。
 
 中国网信办将加强平台监管和AI应用规范，督促平台履行内容审核责任。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F06%2F11%2Fistock-2153478836.jpg%3Fitok%3DAL4AccUv&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
@@ -1654,8 +1378,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：中国、China、人工智能、Artificial intelligence、短视频、shorts、博取流量、网络乱象
 
-
----
 ### 中国对马国榴梿需求旺盛 驻马大使呼吁扩大出口
 
 *2026-12-23 10:52｜8world*
@@ -1665,10 +1387,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 中国驻马来西亚大使姚文呼吁马国增产，并扩大对华出口以满足需求。
 
 姚文看好中马经济合作潜力，并希望东海岸铁路未来连接中国铁路网络，便利马国产品进入中国。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2Fphoto-2026-12-20-07-25-39.jpg%3Fitok%3DdujcC2hu&q=70"></div><p align="center"><em>柔佛榴梿果园。（图：韩新根）</em></p>
 
@@ -1684,8 +1402,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：榴梿、durian
 
-
----
 ### 标普下调英伟达信用评级 股价收跌4.6%
 
 *2026-12-23 07:35｜8world*
@@ -1697,10 +1413,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 标普指黄仁勋婚外情丑闻暴露治理缺失，并重新引发外界关注英伟达先进晶片被走私到中国的问题。
 
 标普称若后续调查显示声誉和业务前景受重大损害，英伟达可能再遭降级；消息后股价收跌4.6%。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F0712nvidia.jpg%3Fitok%3DWeMg-_KU&q=75"></div>
 
@@ -1720,8 +1432,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 標籤：黄仁勋、Jensen Huang、英伟达、NVIDIA、S&P Global、标普全球、信用评级
 
-
----
 ### 美股结束四连涨 华尔街三大股指全面下滑
 
 *2026-12-23 06:44｜8world*
@@ -1733,10 +1443,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 道琼斯指数跌19点，标普500指数跌31点，纳斯达克指数跌271点。
 
 交易员说，美国众议院通过晶片出口管制法案，重燃AI相关贸易担忧，半导体股承压。
-
-本摘要由AI辅助生成，仅供参考
-
----
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F06%2F14%2F063_1401745675.jpg%3Fitok%3DTqxIYBje&q=75"></div><p align="center"><em>示意图。（图：法新社）</em></p>
 

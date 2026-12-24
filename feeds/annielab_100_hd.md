@@ -66,8 +66,6 @@ The department reported seven major fires, involving factories, a banquet hall, 
 
 The Independent also reported firework-related incidents in other Indian states, including Tamil Nadu, Madhya Pradesh, and Rajasthan, where people were killed. Hundreds more were treated for burn injuries nationwide.
 
-
----
 ### Japanese speech contest winner’s remarks taken out of context, portrayed as provocative
 
 *2026-11-27 04:13｜更新：2026-11-27 04:14｜Hyewon Lee*
@@ -118,8 +116,6 @@ A Threads post in Chinese, for example, uses a screenshot of Nepali on stage wit
 
 Nepali himself also posted on his TikTok page an excerpt from the contest and later shared the link to it on his Facebook (archived here ) on Nov. 10. Some of the circulating versions of the clip featuring his opening recollection has a watermark of his TikTok account. While his account remains active, the clip has been removed.
 
-
----
 ### Japan did not introduce visa-free entry for Chinese citizens 65 and older
 
 *2026-11-19 11:41｜更新：2026-11-19 11:48｜Varvara Rodchenko*
@@ -170,8 +166,6 @@ We contacted the Embassy of Japan in China via email to clarify the current visa
 
 Meanwhile, the embassy’s guidance lists pension certificates and other financial documents, such as property ownership certificate, and credit card records, as alternatives to an employment certificate for certain tourist visa applications.
 
-
----
 ### False: Video of Sara Duterte’s Hong Kong event altered with unrelated chanting
 
 *2026-11-17 10:55｜更新：2026-11-17 10:55｜Sarah Jody Castañeto*
@@ -228,8 +222,6 @@ The protest was livestreamed through BAYAN Hongkong & Macau’s Facebook page on
 
 Philippine media outlet Rappler also fact-checked the same claim and concluded that unrelated audio was added to the video.
 
-
----
 ### No evidence suggests French police joined Oct. 24 protest march
 
 *2026-11-13 22:34｜更新：2026-11-13 22:37｜Sarah Jody Castañeto*
@@ -310,8 +302,6 @@ Euronews reported that on Sept. 4, Nunez met with three police unions that compl
 
 Alliance Police Nationale posted a compilation of photographs on Facebook on Sept. 15. In another Facebook post, the union expressed support in French for colleagues deployed during the Oct. 24 protests.
 
-
----
 ### False: Images of Paris shops hanging ham outside are manipulated using AI
 
 *2026-11-04 11:18｜更新：2026-11-04 11:45｜Grace Wai*
@@ -374,8 +364,6 @@ Reported reasons for the protests include high living costs, economic pressures,
 
 Full Fact examined several viral claims about the protests involving AI-generated images and videos, edited photographs, or footage from unrelated events. The fact-checking organization found that some material shared as evidence of the unrest was fabricated or presented without proper context.
 
-
----
 ### 2024 Montreal demonstration clip misleadingly shown as recent unrest linked to France riots
 
 *2026-11-03 09:51｜更新：2026-11-03 11:07｜Hoshika Gupta*
@@ -412,8 +400,6 @@ Organizers called for greater police accountability and an end to what they desc
 
 AFP Canada recently fact-checked the same claim and added further information regarding the current situation in Canada.
 
-
----
 ### Misleading: Idol immersion clip was filmed in India, not Lake Ontario; no threat to salmon
 
 *2026-10-22 05:02｜更新：2026-11-03 09:52｜Hyewon Lee*
@@ -490,8 +476,6 @@ Based on the social media posts from the temple, the Ganpati Visarjan procession
 
 Such immersions generally require permission from authorities. A member of a Hindu temple in Toronto told Annie Lab that organizers there must contact the port authority, and that idols must be made of materials that dissolve naturally in water.
 
-
----
 ### Misleading: Most Irish visas granted to Indians are for short-term stays, not migration
 
 *2026-10-12 03:28｜更新：2026-10-12 06:10｜Hoshika Gupta*
@@ -562,8 +546,6 @@ In January 2025, The Journal reported that O’Keeffe had been charged in connec
 
 In February 2025, The Irish Times reported that Musk had engaged with and amplified O’Keeffe’s posts on X, exposing them to a much wider audience and helping him gain more followers.
 
-
----
 ### Misleading: Dated protest video from Athens falsely shared as recent unrest
 
 *2026-10-12 06:14｜更新：2026-10-12 06:42｜Grace Wai*
@@ -612,8 +594,6 @@ We found no news coverage of clashes of a similar scale around the time of the p
 
 Other clips from February 2025 protests have also been shared misleadingly as recent unrest in Athens. Full Fact , Euronews , Reuters , and Lead Stories have published fact-checks on similar claims.
 
-
----
 ### Misleading: Old pro-Palestinian march video in Scotland presented as recent
 
 *2026-09-23 08:37｜更新：2026-09-29 06:30｜Sarah Jody Castañeto*
@@ -668,8 +648,6 @@ On Sept. 21, the Scottish Trades Union Congress released a statement (archived h
 
 The STUC cited CAF’s role in expanding the Jerusalem Light Rail system into illegal Israeli settlements in the occupied West Bank, and noted that the company is listed in the UN database of businesses involved in such activity.
 
-
----
 ### Verified: Cairo billboard to welcome Xi Jinping initially omitted ‘People’s’ from China’s name
 
 *2026-09-07 10:27｜更新：2026-09-14 08:13｜Annie Lab Team*
@@ -708,10 +686,8 @@ Another video taken by Russian news agency Sputnik on Sept. 1 and a photo publis
 
 Annie Lab reviewed Egyptian news reporting and formal communication material discussing the visit, and they all referred to Xi with the full official title, “رئيس جمهورية الصين الشعبية (president of the People’s Republic of China).”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2020%2F10%2Fcropped-screenshot-2020-01-16-13.04.43-1.png&q=75"></div><p align="center"><em>Annie Lab Team icon</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2020%2F10%2Fcropped-screenshot-2020-01-16-13.04.43-1.png&q=75"></div>
 
-
----
 ### False: Video does not show a real plane crash in the US state of Georgia
 
 *2026-09-03 05:32｜Ednah Lee 李謙靜*
@@ -784,8 +760,6 @@ A review of news reports and aviation records found no confirmation of a jetline
 
 The same video has also been fact-checked by Lead Stories and Polígrafo .
 
-
----
 ### 虚假：网传军服男子与李雪主自拍视频疑似AI生成
 
 *2026-08-25 03:44｜Syrena Jin 金琳沁*
@@ -840,8 +814,6 @@ The same video has also been fact-checked by Lead Stories and Polígrafo .
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2Fimage9.png&q=75"></div><p align="center"><em>这名男子出现在2015、2017和2018年访问的新闻照片中。</em></p>
 
-
----
 ### Dated AI video used to falsely claim Iran struck Israeli airport
 
 *2026-08-24 09:50｜更新：2026-10-22 05:04｜Mustafa Awan*
@@ -926,8 +898,6 @@ The vest shown in the viral video does not resemble those examples, although Ann
 
 The Ben Gurion Airport website is accessible only from Israeli or U.S. IP addresses. We have linked to an archived version of the site on the Wayback Machine for reference.
 
-
----
 ### Analysis: Video falsely links metal experiment to vaccine ingredients
 
 *2026-08-17 05:48｜更新：2026-08-19 02:52｜Crystal Chow 周澄*
@@ -1020,8 +990,6 @@ Some of the related claims have also been examined by Chinese-language fact-chec
 
 In October 2022, MyGoPen published a fact-check addressing claims about thimerosal and aluminum hydroxide in seasonal vaccines.
 
-
----
 ### False: Video of man taking a selfie with Ri Sol Ju is manipulated, likely AI-generated
 
 *2026-08-14 09:21｜更新：2026-08-25 07:50｜Syrena Jin 金琳沁*
@@ -1092,8 +1060,6 @@ The same man appeared in news photographs from each visit, although he was not i
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F08%2F20260806_image8.png&q=75"></div><p align="center"><em>The man shown in news photos from the 2015, 2017, and 2018 visits</em></p>
 
-
----
 ### Viral cat photo ID guide is a meme, not a Japanese pet license requirement
 
 *2026-08-13 05:49｜Mustafa Awan*
@@ -1156,8 +1122,6 @@ Meanwhile, in Kanagawa prefecture (神奈川県), digital photo pet ID cards wer
 
 Sample of the Dog Citizen Card and Cat Citizen Card once issued in the Kanagawa Prefecture for promotion (Source: SoraNews24 )
 
-
----
 ### 誤導：網傳三峽大壩衛星圖現裂痕 實為樓梯
 
 *2026-08-07 05:33｜更新：2026-08-12 09:39｜Ednah Lee 李謙靜*
@@ -1214,8 +1178,6 @@ Annie Lab進一步分析抖音片段的畫面，相信該階梯可能與大壩�
 
 網上多次流傳有關三峽大壩裂縫或變形的不實說法，Annie Lab曾於2020年 3月 和 6月 先後進行事實查核。
 
-
----
 ### 没有证据表明杭州警方就“旺旺”大屏事件发布警情通报
 
 *2026-08-06 04:05｜Syrena Jin 金琳沁*
@@ -1250,8 +1212,6 @@ Annie Lab進一步分析抖音片段的畫面，相信該階梯可能與大壩�
 
 风传媒 报道，中国各大社交媒体平台也屏蔽了包括“揭阳旺旺”、“揭阳虐狗”在内的关键词，有关支持动物权益的帖子也已被下架。
 
-
----
 ### Misleading: Satellite image does not show crack in Three Gorges Dam
 
 *2026-08-05 05:00｜更新：2026-08-07 05:34｜Anson Lam 林文旭*
@@ -1324,8 +1284,6 @@ Remote-sensing examinations (archived here ) done by Taiwan’s National Central
 
 Annie Lab previously debunked similar misleading claims in March and June 2020.
 
-
----
 ### 虛假：網傳陳穎欣立會蹲坐發言圖片實經AI篡改
 
 *2026-08-05 01:30｜Cherry Lai 黎芷欣*
@@ -1358,8 +1316,6 @@ SynthID是由Google DeepMind研發的AI生成內容標識技術。它能將肉�
 
 文匯報 7月17日報道，陳穎欣發聲明嚴厲譴責不法之徒冒充其身分發表抹黑國安處執法行動的言論，批評是借發布虛假資訊搞「軟對抗」（ 網頁存檔 ）。
 
-
----
 ### Old footage and CGI clips used to spread false claim of Iranian retaliation against Ukraine
 
 *2026-08-04 05:50｜更新：2026-08-05 04:31｜Mustafa Awan*
@@ -1404,8 +1360,6 @@ It found that the original upload was posted on March 2 by a Facebook account of
 
 The footage was described as a digitally rendered hypothetical scenario showing Iran striking Israel. The Facebook account regularly publishes CGI videos portraying military scenarios.
 
-
----
 ### AI-generated image falsely shows Hong Kong lawmaker Joephy Chan crouching on desk
 
 *2026-08-03 08:21｜更新：2026-08-05 03:26｜Cherry Lai 黎芷欣*
@@ -1448,8 +1402,6 @@ In the AI-generated version, the Chinese character “秒 (seconds)” in the sp
 
 In a statement, Chan denied the previously circulated fabricated quote and condemned the creation of fake images impersonating her to smear law enforcement, calling it an act of “soft resistance,” Wen Wei Po reported on July 17 (archived here ).
 
-
----
 ### No evidence of Hangzhou police issuing notice linking Wang Wang billboard to ‘subversion’
 
 *2026-08-01 03:42｜更新：2026-08-06 06:27｜Syrena Jin 金琳沁*
@@ -1506,8 +1458,6 @@ As the images spread across Chinese and overseas platforms, many users condemned
 
 Chinese platforms have since censored relevant keywords including “Jieyang Wang Wang” and “Jieyang dog abuse,” and posts supporting animal rights have been taken down.
 
-
----
 ### False: US Supreme Court did not strip Trump of immunity in Epstein-related case
 
 *2026-07-29 04:56｜Mustafa Awan*
@@ -1562,8 +1512,6 @@ Its profile describes itself as a provider of “curated content and insights co
 
 Its posts often use expressions like “BREAKING” or “JUST IN” in all capitalized letters, but they do not usually provide evidence or sources.
 
-
----
 ### Misleading: Viral Tehran strike video shows old footage and misidentifies man in image
 
 *2026-07-28 05:27｜更新：2026-07-28 08:21｜Syrena Jin 金琳沁*
@@ -1626,8 +1574,6 @@ The same video also circulated on Facebook and through another X account in rece
 
 Taiwanese media outlet NewTalk also used the image of the video in its report, misidentifying the man. The report later appeared on news portals such as Yahoo News and LINE .
 
-
----
 ### Misleading claim misuses US heat wave index to downplay worsening heat waves
 
 *2026-07-21 07:37｜更新：2026-08-17 05:50｜Anson Lam 林文旭*
@@ -1718,8 +1664,6 @@ Fact-checks by USA Today , Climate Fact Checks , Reuters , AFP , and others have
 
 Climate change denier Justin Haskins is affiliated with the Heartland Institute, a Chicago-based conservative think tank that has long questioned climate science . In October 2021, PolitiFact fact-checked the Institute’s claim that U.S. wildfires burn far fewer acres today than in the early 20th century and rated it “Mostly False,” noting that it relied on flawed pre-1983 federal data that double-counted some fires and included intentional burns as wildfires.
 
-
----
 ### Misleading: Egypt’s football team did not curse ‘infidels’ in viral locker-room video
 
 *2026-07-17 13:21｜更新：2026-07-21 06:43｜Mustafa Awan*
@@ -1796,8 +1740,6 @@ Similarly, on June 24, Al-Jazeera’s Arabic service fact-checked claims portray
 
 The news outlet found that they were based on a misrepresentation of a video showing players reciting common Quranic prayers before a match and concluded some social media accounts misleadingly amplified the footage as “religious incitement.”
 
-
----
 ### Analysis: Viral post misleadingly links sunscreen use to higher cancer risk
 
 *2026-07-08 02:46｜更新：2026-07-08 03:08｜Syrena Jin 金琳沁*
@@ -1888,8 +1830,6 @@ Other claims promote alternatives to sunscreen, such as antioxidant-rich foods o
 
 Some online posts recommended homemade or “natural” sunscreen. In a July 2024 fact-check article, AFP included expert warnings that homemade products may not provide reliable SPF, water resistance or stability, and may leave users inadequately protected from UV radiation.
 
-
----
 ### Just in case: No, Harry Kane did not compare Mexico fans to UK closing-time pub crowds
 
 *2026-07-08 05:43｜更新：2026-11-23 10:04｜Crystal Chow 周澄*
@@ -1944,8 +1884,6 @@ Finally, a SynthID watermark was detected in the viral image using OpenAI’s ve
 
 Since May of this year, OpenAI has incorporated Google DeepMind’s SynthID invisible watermark into images generated with its models. SynthIDs are imperceptible to the human eye and are designed to withstand modifications such as cropping or application of image filters, according to Google DeepMind .
 
-
----
 ### Misleading: Video does not show Suzhou dragon boat event blocking views to sell tickets
 
 *2026-07-02 07:51｜Syrena Jin 金琳沁*
@@ -2024,8 +1962,6 @@ All information we gathered indicates that the festival’s water parade along t
 
 Annie Lab found no evidence that authorities blocked views to force visitors to buy tickets, nor that the temporary barriers were related to ticketed entry rather than crowd control.
 
-
----
 ### Misleading: Sand sculpture vandalism video falsely linked to Israeli tourists in Hawaii
 
 *2026-06-26 00:45｜更新：2026-06-29 01:52｜Mustafa Awan*
@@ -2068,8 +2004,6 @@ In November 2024, on the day before a football match in Amsterdam, Israeli footb
 
 Another incident was reported in Siargao, Philippines, in May 2026. Several media outlets including Arab News and Bilyonaryo (archived here and here ) reported that two Israeli tourists assaulted the owners of a cafe after seeing items that expressed support for Palestine, such as a Palestinian flag. Some influencers in the Philippines also posted videos on Facebook and Instagram (archived here and here ) criticizing the alleged behavior of the Israeli tourists in Siargao and calling for stricter enforcement of local laws.
 
-
----
 ### Misleading: Viral WEF clip does not show proposal to ‘monetize’ air or breathing
 
 *2026-06-25 02:39｜更新：2026-07-02 08:07｜Anson Lam 林文旭*
@@ -2142,8 +2076,6 @@ But I think it’s important to note that simply bringing it into accounting and
 
 If they take action and bear the costs of transition that their competitors aren’t, they risk being punished in the markets for absorbing those costs, so they need markets to be tilted, so they’re no longer having to take a trade-off between short-term commerciality and protecting themselves against long-term nature risks. There’s a need for action by government and by financial markets, alongside business, so that capital is directed to activity that’s good for nature, and away from business that’s fundamentally damaging the planet.
 
-
----
 ### Misleading: Viral video compilation largely unrelated to recent extreme weather in Harbin
 
 *2026-06-11 08:46｜Syrena Jin 金琳沁*
@@ -2232,8 +2164,6 @@ We found identical footage used in an advertising video posted on Dec. 21, 2025,
 
 The advertisement is accessible only via WeChat. We obtained and reviewed a screen recording of it for this fact check.
 
-
----
 ### Misleading: Video of PLA soldiers pushing armored vehicles shows drill, not malfunction
 
 *2026-06-09 05:21｜更新：2026-06-09 05:21｜Cherry Lai 黎芷欣*
@@ -2278,8 +2208,6 @@ Soldiers are competing to push the vehicle 30 meters to a designated safe zone b
 
 This original report can only be viewed on WeChat, but Annie Lab obtained and reviewed a screen recording for this fact check.
 
-
----
 ### Analysis: Overlapping EU regulations fueled confusion over smartphone batteries
 
 *2026-06-08 03:42｜Cherry Lai 黎芷欣*
@@ -2334,8 +2262,6 @@ The service declined to reply and referred us to the Europe Direct contact cente
 
 In its written response, Europe Direct said it cannot interpret EU law or assess compliance of specific models, and referred us to general EU guidance.
 
-
----
 ### Explainer: Viral posts misrepresent decades‑long hantavirus vaccine research
 
 *2026-05-27 09:46｜更新：2026-06-08 03:43｜Crystal Chow 周澄*
@@ -2440,8 +2366,6 @@ Academics and the media have also scrutinized McCullough’s work. For instance,
 
 Note : Perplexity’s Deep Research tool was used during the initial phase of this investigation to identify academic references, relevant media coverage, and experts in the field. Annie Lab reporters and editors independently verified all information and original sources before finalizing this story.
 
-
----
 ### Misleading: Video of ‘fake shrimp’ in China shows food replicas, seafood processing
 
 *2026-04-28 09:54｜更新：2026-05-27 09:50｜Melody Xue 薛凱晴*
@@ -2544,8 +2468,6 @@ While past reporting has documented cases of food fraud in China (see Global Tim
 
 We also debunked another video compilation falsely claiming that counterfeit sea cucumbers are manufactured in China.
 
-
----
 ### Misleading: Viral video does not show scenes from recent earthquake in Japan
 
 *2026-04-27 03:39｜Seren Yinuo Chen*
@@ -2580,8 +2502,6 @@ The third clip showing a train station departure board shaking violently matches
 
 The final segment (from 1:06 to 2:05) shows prolonged shaking inside an office. It corresponds to footage broadcast by ANN News (archived here ) on Jan. 4, 2024. It identified the location as Toyama City during the Noto earthquake. This footage also appeared in Forbes’ breaking news coverage on Jan. 1, 2024.
 
-
----
 ### False: Old UK drink-spiking case resurfaces with misleading claims about suspect and injury
 
 *2026-04-24 01:30｜更新：2026-04-24 03:54｜Shuai Zhang*
@@ -2612,8 +2532,6 @@ There is no credible evidence that she suffered permanent paralysis or long-term
 
 The segment of This Morning show in which she recounts the incident and confirms her full recovery is available on YouTube .
 
-
----
 ### Explainer: China requires real-name registration online, but not public ‘face reveals’ for VTubers
 
 *2026-04-23 08:07｜更新：2026-04-27 03:32｜Eleanor Jinxiu Hu*
@@ -2684,8 +2602,6 @@ Since 2017, users in China have been required to register with their real names 
 
 Last November, Annie Lab investigated a viral claim about a “new law” requiring influencers to prove their qualifications in medicine, law, finance, and education. We found the claim to be misleading because it conflated this 2022 regulation for livestreamers.
 
-
----
 ### 虚假：郑丽文在“中华民国”石碑前大笑合照为AI生成
 
 *2026-04-16 08:52｜Shuai Zhang*
@@ -2726,8 +2642,6 @@ AI图中郑丽文旁边的 石碑 虽然的确存在，但它距离郑丽文已�
 
 台湾的事实核查机构，包括 台湾事实核查中心 与 MyGoPen ，也核查了此图。
 
-
----
 ### 虛假：網傳香港永久性居民申請設「加分制」說法不實
 
 *2026-04-14 02:43｜Chau King Hin 周璟軒*
@@ -2766,8 +2680,6 @@ Annie Lab曾就上述傳聞向入境處查詢。處方僅引用公開資訊，�
 
 部分帖文亦疑似刻意混淆視聽，把 「優秀人才入境計劃」 的計分制度與永久性居民身份的審批程序混爲一談。然而兩者循完全不同的法律要求，後者跟任何計分審批制度無關。
 
-
----
 ### False: Image of Taiwan KMT leader at ‘1949’ monument in Nanjing is AI-made
 
 *2026-04-13 08:00｜更新：2026-04-16 08:53｜Shuai Zhang*
@@ -2816,8 +2728,6 @@ Moreover, the inscription is engraved high above ground level, making it physica
 
 MyGoPen and Taiwan FactCheck Center , two Taiwanese fact-checking outlets, also looked into the AI image and concluded that it was fabricated.
 
-
----
 ### False: No recent data shows ‘half of Chinese men die before 68’
 
 *2026-04-10 08:08｜Shuai Zhang*
@@ -2868,8 +2778,6 @@ The term “excess mortality (超额死亡)” appears in the social media posts
 
 But this is a misuse of the term. In fact, “ excess mortality ” refers to deaths from all causes above an expected baseline during a defined period, such as a pandemic or an extreme weather event. Describing routine deaths from diseases or accidents as “excessive” without any baseline for comparison is a misrepresentation of the concept.
 
-
----
 ### False: Video showing Iran’s capture of US and Israeli soldiers is AI-generated
 
 *2026-04-09 07:19｜Chau King Hin 周璟軒*
@@ -2918,8 +2826,6 @@ Similar false videos and claims have circulated on social media since the escala
 
 In early March , a senior Iranian security official claimed several U.S. soldiers had been captured and imprisoned. The U.S. Central Command denied the claim. To date, no U.S. or Israeli soldiers have been confirmed captured by Iran.
 
-
----
 ### False: Viral ‘new car on fire’ video during firecrackers celebration is made by AI
 
 *2026-03-31 03:28｜Vishesh Singh*
@@ -2974,8 +2880,6 @@ We reached out to the Douyin account and asked what specific AI tools were used 
 
 Newsmobile , an Indian fact-checking organization, also concluded that the same clip is AI-generated.
 
-
----
 ### Misleading: Viral video does not show US troops awaiting evacuation in UAE
 
 *2026-03-30 06:19｜更新：2026-03-30 06:33｜Vishesh Singh*
@@ -3012,8 +2916,6 @@ Additional uploads from the same account feature the same corridor layout and id
 
 Versions of the clip circulating on social media omit the original location tag and include misleading captions, falsely suggesting it was filmed in a different location in the Gulf.
 
-
----
 ### False: Viral videos falsely claim Israeli nuclear facility attacked
 
 *2026-03-27 02:41｜更新：2026-03-27 02:45｜Yining Chen*
@@ -3060,8 +2962,6 @@ Israel and the United States carried out airstrikes against Iran on Feb. 28 “t
 
 Tzofar recorded 2,170 alerts in Israel during this period, with 1,664 marked in red color indicating rocket or missile attacks, as well as 503 for intrusions by hostile aircraft, and 3 for suspected terrorist infiltrations.
 
-
----
 ### Misleading: ‘Hiroshima Romance’ fireball clip shows pyrotechnic display in US, not China
 
 *2026-03-25 03:09｜Yining Chen*
@@ -3096,8 +2996,6 @@ The viral versions of the video were edited in ways that removed the original co
 
 The reference to Hiroshima may also allude to rising diplomatic tensions between China and Japan in recent months, marked by Chinese restrictions on certain exports to Japanese entities and the cancellation of several scheduled performances by Japanese artists in China.
 
-
----
 ### Taiwan media share outdated AI-generated ‘Maduro in detention’ image as real
 
 *2026-03-19 02:47｜Annie Lab Team*
@@ -3124,10 +3022,8 @@ The Taiwanese media, citing the falsified image, also quoted unnamed sources to 
 
 Annie Lab cannot independently verify whether Maduro has shown “extreme anxiety,” suffered an “emotional breakdown,” or screamed in his cell at night. What we can confirm is that the image is not authentic. It does not support the claims made in those articles.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2020%2F10%2Fcropped-screenshot-2020-01-16-13.04.43-1.png&q=75"></div><p align="center"><em>Annie Lab Team icon</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2020%2F10%2Fcropped-screenshot-2020-01-16-13.04.43-1.png&q=75"></div>
 
-
----
 ### False: HK permanent residency rules remain unchanged despite claims of ‘bonus’ criteria
 
 *2026-03-09 08:43｜更新：2026-04-15 02:17｜Chau King Hin 周璟軒*
@@ -3192,8 +3088,6 @@ The permanent residency process, however, follows entirely different legal requi
 
 Immigration-related scams have been on the rise in recent years, according to local media reports.
 
-
----
 ### Misleading: Media used unrelated old images to illustrate USS Gerald R. Ford sewage woes
 
 *2026-03-07 06:57｜Eleanor Jinxiu Hu*
@@ -3250,8 +3144,6 @@ The fourth clip, showing liquid spraying from pipes on what looks like a naval v
 
 The video is labeled only as a sewage problem on a warship, with no verifiable details about the ship’s identity or location.
 
-
----
 ### Analysis: Viral video’s ‘human leg’ meat likely shows beef or other hoofed animal flesh
 
 *2026-03-05 07:18｜Seren Yinuo Chen*
@@ -3308,8 +3200,6 @@ Lee said the overall size, proportions, and form of the distal limb are “consi
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F03%2F20260303_human-leg_5-1.png&q=75"></div><p align="center"><em>The ‘foot’ end of the meat (circled in yellow) shows hoof-like features.</em></p>
 
-
----
 ### Misleading: Rocket landing video shows a model built in US; no ‘Chinese team’ involved
 
 *2026-02-20 04:33｜更新：2026-02-20 04:34｜Melody Xue 薛凱晴*
@@ -3368,8 +3258,6 @@ Private firms in China have also reported their own technical milestones in reus
 
 These advances have been widely covered by Chinese state and commercial media including Xinhua News Agency , The Paper , and The Beijing News ( here , here and here ).
 
-
----
 ### Misleading: Old Trump quote about 2019 protests misused after Jimmy Lai sentencing
 
 *2026-02-16 03:48｜更新：2026-02-20 04:40｜Annie Lab Team*
@@ -3398,10 +3286,8 @@ While the Trump quote in the Threads post is misleading, other statements attrib
 
 The Hong Kong government issued a statement on Feb. 10 condemning “the Western countries, anti-China media, organisations and politicians” for questioning the “court’s independent judgement and sentence handed down in accordance with the law.”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2020%2F10%2Fcropped-screenshot-2020-01-16-13.04.43-1.png&q=75"></div><p align="center"><em>Annie Lab Team icon</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2020%2F10%2Fcropped-screenshot-2020-01-16-13.04.43-1.png&q=75"></div>
 
-
----
 ### Just in case: No, ‘hip hop geek’ Troy did not run or win a seat in Japan’s general election
 
 *2026-02-13 04:53｜更新：2026-03-25 03:11｜Vishesh Singh*
@@ -3434,8 +3320,6 @@ A comparison between the doctored image and Nikkei’s website shows Troy’s po
 
 The fabricated version is also missing Troy’s age, which should be displayed next to the name as seen in other candidates’ names.
 
-
----
 ### False: Viral video of bridge collapse in Jiangsu province likely AI-generated
 
 *2026-02-12 07:53｜Shuai Zhang*
@@ -3482,8 +3366,6 @@ The video shows bright daylight just like the still image from the construction 
 
 The Douyin account that uploaded the video has not responded to our inquiries about the source of the footage.
 
-
----
 ### 虛假：網傳殘疾作家張海迪站立影片實為人工智能生成
 
 *2026-01-28 10:24｜更新：2026-02-23 04:12｜Seren Yinuo Chen*
@@ -3528,8 +3410,6 @@ Annie Lab以電郵聯繫了ESCAP查詢該活動的錄影片段，但對方回覆
 
 在2025年10月底，亦即在針對其殘疾身份的影片開始流傳後不久，張海迪在其個人微博帳號 發帖回應 （ 備份連結 ），批評有人利用各種照片編造故事，形容「留言詆毀程度從政治層面到我個人的生活都到了極限」。
 
-
----
 ### 分析：網傳「斷腿村」影片與偏鄉婚姻習俗無關 挪用身障女子籌款片段
 
 *2026-01-22 03:42｜Cheryl Xinxi Xie*
@@ -3650,8 +3530,6 @@ Annie Lab曾聯繫上述兩個YouTube頻道，以詢問更多資訊，惟截稿�
 
 這些事實查核案例顯示一個共通的虛假敘述手段：部份影片素材被反覆挪用並重新包裝，透過竄改人物的地點、病史或致殘原因等細節，製作成針對異國文化的聳動虛假敘述，藉此博取流量。
 
-
----
 ### False: Video of Zhang Haidi standing from a wheelchair is AI-generated
 
 *2026-01-20 04:30｜更新：2026-02-23 04:13｜Seren Yinuo Chen*
@@ -3704,8 +3582,6 @@ The user said many images used to question Zhang’s disability had been altered
 
 In late October 2025, shortly after the viral video began circulating with claims doubting her disability, Zhang addressed her followers on Weibo , calling those posts “attacks” and “slander” against her character.
 
-
----
 ### Analysis: Viral ‘broken-leg women’ video falsely links charity footage to fake ‘marriage custom’
 
 *2026-01-14 04:31｜更新：2026-02-20 04:53｜Cheryl Xinxi Xie*
@@ -3844,8 +3720,6 @@ The HKBU investigation noted that the viral version of the video used deceptive 
 
 These fact-checking stories revealed a pattern. Some footage gets repeatedly misappropriated and repackaged by altering the subjects’ location, medical history, personal background (such as the nature of their disabilities), and other details to build shocking false narratives about foreign cultures.
 
-
----
 ### Misleading: ‘Fake Chinese sea cucumber’ videos actually show vegan food and chocolate dessert
 
 *2025-12-30 09:48｜Alice Kong*
@@ -3918,8 +3792,6 @@ Confusion and deception have nevertheless been reported in the market. In 2016, 
 
 The report also outlined ways to tell genuine sea cucumbers from synthetic ones. Real sea cucumbers are typically brown or dark brown, with uneven, elastic spines and fibrous traces inside after gutting. Synthetic versions tend to be glossy black, lose color when soaked, have uniform and brittle spines, and a smooth, sealed interior.
 
-
----
 ### 誤導：網傳「港話通」人工智能對話片段 實為字節跳動工具「豆包」
 
 *2025-12-03 02:40｜更新：2025-12-30 06:52｜Renee Law*
@@ -3976,8 +3848,6 @@ Annie Lab未能在該用戶的小紅書主頁找到同一段影片，但用戶�
 
 我們亦測試了「豆包」目前的粵語語音聊天功能（見以下影片），發現該工具未能完全按用戶要求以粵語回覆提問，主要以普通話生成語音回覆。
 
-
----
 ### Explainer: Pet ID cards in HK aren’t official but fun; We got our own, too
 
 *2025-11-27 23:24｜更新：2025-11-28 00:56｜Alice Kong*
@@ -4058,8 +3928,6 @@ These regulations aim to tighten control and safeguard public health and animal 
 
 Both dog and cat owners must apply for a special permit from the AFCD before bringing animals into Hong Kong. Quarantine and import requirements vary by place of origin, with current arrangements also covering pets from mainland China.
 
-
----
 ### Analysis: No new Chinese law on influencers; livestream regulations took effect in 2022
 
 *2025-11-26 12:53｜更新：2025-12-30 07:23｜Skye Tang*
@@ -4132,8 +4000,6 @@ WeChat and Bilibili’s requirements for legal-themed accounts differ slightly b
 
 WeChat and Bilibili’s requirements for accounts producing legal content differ slightly, but neither includes a university degree as a mandatory credential.
 
-
----
 ### 分析：2025德國聖誕市集大多如期舉行 未如傳聞大規模因保安成本取消
 
 *2025-11-21 06:45｜Wai Ching Chan*
@@ -4204,8 +4070,6 @@ Duna Press於10月30日更新了其 文章 ，提及德國之聲的事實查核�
 
 歐洲新聞台 （Euronews）亦查核了一張聲稱顯示德國聖誕市集受嚴密警力保護的網傳圖片（ 備份連結 ），證實該圖實由人工智能生成。歐洲新聞台並確認，只有少數聖誕市集因維修或財務原因而遭取消。
 
-
----
 ### Analysis: Most German Christmas markets to open as planned in 2025
 
 *2025-11-14 08:38｜更新：2025-11-27 23:31｜Wai Ching Chan*
@@ -4280,8 +4144,6 @@ Duna Press updated its article on Oct. 30 mentioning the fact-check by DW and pu
 
 Euronews (archived here ) also debunked a widespread image purportedly showing a German Christmas market under heavy police protection, confirming the image was AI-generated. The media outlet reiterated that only a few markets were canceled because of repairs or financial reasons.
 
-
----
 ### False: Image claiming polar bear escape in Kazakhstan likely AI-generated
 
 *2025-11-07 00:45｜Huang Shixian*
@@ -4340,8 +4202,6 @@ The Shymkent Zoo did experience a bear-related incident in May 2021, when a brow
 
 The animal was safely contained without any escape or police search, according to local news outlets Stan , Otyrar and Sputnik . No polar bears were involved.
 
-
----
 ### Analysis: Narratives on ‘botched’ suicide prevention messages at Seoul’s Mapo Bridge
 
 *2025-11-06 03:35｜更新：2025-11-27 23:30｜Celine Seo*
@@ -4420,8 +4280,6 @@ Joong Ang News quoted the Department of Fire and Disaster as saying, “Because 
 
 Shin said, “Physical barriers have consistently proven to be the most effective method for preventing suicides.”
 
-
----
 ### False: Screenshots tampered to claim human organs are state property in China
 
 *2025-11-05 00:45｜更新：2025-12-30 09:56｜Floria Cui Yi*
@@ -4480,8 +4338,6 @@ Although the layout differs slightly from the old viral image, the produced imag
 
 A closer analysis indicates that the pixels around the “organs belong to the state” text are noticeably sharper and more defined than the background, suggesting these Chinese characters were digitally added.
 
-
----
 ### Misleading: Video shows ByteDance’s Doubao, not HK government’s new AI chatbot
 
 *2025-11-04 05:01｜更新：2025-12-30 06:46｜Renee Law*
@@ -4552,8 +4408,6 @@ We watched other videos featuring Doubao’s functionalities online, such as her
 
 We also tested Doubao’s current ability to speak Cantonese (video below). In our testing, the chatbot performed poorly and spoke mostly in Mandarin.
 
-
----
 ### Misleading: Video of roadside tents shows concertgoers, not poor tourists in China
 
 *2025-10-31 15:43｜Wai Ching Chan*
@@ -4622,8 +4476,6 @@ According to the paper, tickets for the music festival were free seating, prompt
 
 It also reported that security personnel guided the setup of more than 100 tents, instructing people to follow the numbered slips distributed on a first-come, first-served basis.
 
-
----
 ### 误导：影片声称波兰拆毁中欧铁路 实为瑞士车轨翻修工程
 
 *2025-10-30 04:00｜更新：2025-10-31 02:29｜Floria Cui Yi*
@@ -4678,8 +4530,6 @@ Marti 的 工程网页 包含展示该工地施工过程的影片，此内容也
 
 据 财新 、 界面新闻 与 自由欧洲电台 （备份链接 1 、 2 、 3 ）报道，波兰已于 9 月 25 日上午重开边境。Annie Lab 未发现任何证据表明波兰境内发生实体铁路拆毁的记录。
 
-
----
 ### Misleading: Video shows track work in Switzerland, not Poland destroying China-EU corridor
 
 *2025-10-14 11:44｜更新：2025-10-30 04:02｜Floria Cui Yi*
@@ -4738,8 +4588,6 @@ On Sept. 19, Poland closed its border with Belarus, leading to a temporary halt 
 
 According to Caixin Global and Radio Free Europe (archived here and here ), Poland reopened the border on the morning of Sept. 25. Annie Lab found no evidence that suggests physical railway destruction in the country.
 
-
----
 ### HKU Business School not yet accepting bitcoin payments, but exploring options
 
 *2025-10-02 10:20｜更新：2025-10-03 03:18｜Huang Shixian*
@@ -4772,8 +4620,6 @@ Bitcoin or other cryptocurrencies are not included.
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F10%2F20250923_HKU-Bitcoin-3.jpg&q=75"></div><p align="center"><em>Screenshot of payment instructions (Source: HKU Finance and Enterprises Office).</em></p>
 
-
----
 ### False: This image used in news reports on London protest likely AI-generated
 
 *2025-09-26 12:11｜Celine Seo*
@@ -4814,8 +4660,6 @@ According to BBC, between 110,000 and 150,000 people attended the “Unite the K
 
 Lead Stories also investigated the same image and concluded that it was AI-generated (archived here ).
 
-
----
 ### False: Image claiming 100-yuan deposit for lifebuoy access is doctored
 
 *2025-09-25 10:34｜更新：2025-09-26 12:13｜Skye Tang*
@@ -4878,8 +4722,6 @@ Based on the evidence gathered, Annie Lab cannot categorically state that no lif
 
 News report about the “Emergency Water Rescue Equipment”
 
-
----
 ### 六年回顧：Annie Lab事實查核報告分析
 
 *2025-07-16 09:52｜更新：2025-09-25 10:44｜Annie Lab Team*
@@ -4924,10 +4766,8 @@ Annie Lab源自於一套香港大學於2012年為新聞課程設計的新聞素�
 
 我們以培育下一代具備辨識與查證不實信息的能力為核心教育使命，期望具備文化意識的事實查核人員為守護資訊完整性作出貢獻。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2020%2F10%2Fcropped-screenshot-2020-01-16-13.04.43-1.png&q=75"></div><p align="center"><em>Annie Lab Team icon</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2020%2F10%2Fcropped-screenshot-2020-01-16-13.04.43-1.png&q=75"></div>
 
-
----
 ### Six years on: Our stories so far
 
 *2025-07-07 08:30｜更新：2025-09-25 10:45｜Annie Lab Team*
@@ -4970,10 +4810,8 @@ The rise of artificial intelligence-generated content, as evidenced by our recen
 
 Equipping the next generation of our global society with sophisticated skills to identify and investigate false narratives plays a vital role in our educational endeavor. We believe culturally-informed fact-checkers are crucial in maintaining information integrity.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2020%2F10%2Fcropped-screenshot-2020-01-16-13.04.43-1.png&q=75"></div><p align="center"><em>Annie Lab Team icon</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2020%2F10%2Fcropped-screenshot-2020-01-16-13.04.43-1.png&q=75"></div>
 
-
----
 ### Announcement: Three-month suspension of our daily fact-checking operation
 
 *2025-06-24 12:00｜更新：2026-02-20 04:49｜Annie Lab Team*
@@ -4998,10 +4836,8 @@ We look forward to returning in October 2025, reinvigorated and ready to bring y
 
 Thank you for standing with us.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2020%2F10%2Fcropped-screenshot-2020-01-16-13.04.43-1.png&q=75"></div><p align="center"><em>Annie Lab Team icon</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2020%2F10%2Fcropped-screenshot-2020-01-16-13.04.43-1.png&q=75"></div>
 
-
----
 ### 虛假：Google人工智能生成影片被誤當真實電視新聞
 
 *2025-06-20 02:56｜Cherry Lai 黎芷欣*
@@ -5046,8 +4882,6 @@ Annie Lab是SynthID偵測工具的早期測試者之一；偵測工具在涉事�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250616_mexico5.png&q=75"></div><p align="center"><em>AI影片中咪高峰和雨衣上疑似新聞機構的標誌。</em></p>
 
-
----
 ### False: AI video made with Google model confused internet users as real TV news
 
 *2025-06-17 02:14｜更新：2025-06-20 02:58｜Cherry Lai 黎芷欣*
@@ -5104,8 +4938,6 @@ In the case of this weather report video, while the movements of the characters 
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250616_mexico5.png&q=75"></div><p align="center"><em>A screenshot of logos seen in the video.</em></p>
 
-
----
 ### 誤導：網傳山東洗衣店爆炸影片 與機洗羽絨無關
 
 *2025-06-12 07:05｜Riley Zhang*
@@ -5148,8 +4980,6 @@ In the case of this weather report video, while the movements of the characters 
 
 台灣事實查核組織 MyGoPen 曾查核一則類似的謠言，聲稱羽絨脫水時會因累積靜電而引起爆炸，並引述雲林科技大學的 專家 表示，由於滾筒內濕度較高，發生爆炸的可能性低。
 
-
----
 ### Misleading: Bangkok building’s twisted columns are design feature, not earthquake damage
 
 *2025-06-10 04:15｜更新：2025-06-10 06:43｜Priscilla Chan 陳琬琳*
@@ -5200,8 +5030,6 @@ Annie Lab also checked the Traffy Fondue, a local complaint platform managed by 
 
 On May 25, a citizen submitted a report regarding the appearance of the hotel construction site (archived here ). The Civil Engineering Department of the Watthana district responded a day later, stating that the columns are a design feature of the hotel project.
 
-
----
 ### Misleading: Irrelevant video misrepresented as Taiwanese supporting unification
 
 *2025-06-03 08:02｜Alisha Wong*
@@ -5342,8 +5170,6 @@ Strait Daobao (archived here ) and a YouTube video (archived here ) reported on 
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2025%2F06%2F20250408_TaiwanUnification17.png&q=75"></div><p align="center"><em>Comparison between the viral video (left) and the news coverage of the Taipei rally celebrating the founding of the PRC in 2023 (right).</em></p>
 
-
----
 ### 误导：网传视频显示中国孤儿院扯头发虐童 事发地点实为俄罗斯一医院
 
 *2025-05-28 08:30｜Riley Zhang*
@@ -5376,8 +5202,6 @@ Strait Daobao (archived here ) and a YouTube video (archived here ) reported on 
 
 根据最终记录，法院判处被告人一年劳动教养（correctional labor）。
 
-
----
 ### Misleading: Video shows driving contest in China, not license exam
 
 *2025-05-26 09:42｜更新：2025-06-20 07:16｜Riley Zhang*
@@ -5444,8 +5268,6 @@ The World Health Organization’s 2021 estimate for Japan was 2.7 per 100,000, w
 
 The estimated figure for China stands at 17.4 per 100,000.
 
-
----
 ### Misinformation spreads as WHO member states adopt pandemic agreement
 
 *2025-05-22 10:11｜更新：2025-06-18 08:22｜Annie Lab Team*
@@ -5490,10 +5312,8 @@ It is not true that all European nations adopted the agreement, or that China di
 
 The United States was absent from the assembly, as the country is in the process of withdrawing from the WHO.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2020%2F10%2Fcropped-screenshot-2020-01-16-13.04.43-1.png&q=75"></div><p align="center"><em>Annie Lab Team icon</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2020%2F10%2Fcropped-screenshot-2020-01-16-13.04.43-1.png&q=75"></div>
 
-
----
 ### Misleading: Video shows explosion caused by a lighter refill in Spain, not a down jacket in China
 
 *2025-05-09 09:54｜更新：2025-06-12 08:34｜Riley Zhang*
@@ -5550,8 +5370,6 @@ MyGoPen, a fact-checking organization in Taiwan, debunked a similar claim about 
 
 Experts from the National Yunlin University of Science and Technology said it is unlikely for static electricity to accumulate inside down jackets during spinning due to the high humidity inside the drum.
 
-
----
 ### Misleading: Viral video does not show nine-year-old child bride in Iraq; she is his niece
 
 *2025-05-02 04:19｜Hanna Vanharanta*
@@ -5602,8 +5420,6 @@ Recent amendments to Iraq’s Personal Status Law have raised concerns among hum
 
 Alt News , an Indian fact-checking organization, has also fact-checked this claim.
 
-
----
 ### Misleading: This video shows child abuse at a Russian hospital, not in China
 
 *2025-04-28 06:57｜更新：2025-05-28 08:32｜Miya Shen*
@@ -5642,8 +5458,6 @@ These documents detailing the investigation, legal proceedings, and the final ve
 
 According to the final record, the court sentenced the defendant to one year of correctional labor.
 
-
----
 ### 误导：美国驻沈阳总领事馆拍卖属例行操作 并非闭馆迹象
 
 *2025-04-17 04:10｜Sarah LU Yiting*
@@ -5678,8 +5492,6 @@ Annie Lab还发现，美国国务院设有一个专门用于驻外大使馆跟�
 
 2020 年中美局势紧张时，网上也出现过类似的谣言，已被內地的事实核查计划 有据 核查。
 
-
----
 ### 没有证据证明陈启宗指控中国某理工大学挪用其捐款
 
 *2025-04-15 04:02｜Riley Zhang*
@@ -5718,8 +5530,6 @@ Annie Lab追溯到相似的文案最早出现在阿波罗网评论2023年的一�
 
 香港《 文汇报 》引述《信报》专访，陈启宗对此回应：“在海外，捐钱就是赚钱。但在内地就复杂很多，牵涉很多麻烦，最要命的花费精神和心血，等于自讨苦吃，自找麻烦”。报道引述陈启宗的补充，指近年内地情况已有改善，亦并未因麻烦而放弃在内地做慈善。此外，据 香港科技大学 和《 香港经济日报 》报道，陈启宗也曾公开表示，避免子女争夺家产，“最好方法是捐给社会做慈善。”
 
-
----
 ### Misleading: US Consulate General’s auction is routine, not a sign of closure
 
 *2025-04-14 08:50｜更新：2025-06-03 08:04｜Sarah LU Yiting*
@@ -5760,8 +5570,6 @@ The screenshot of the Foreign Affairs Manual from the U.S. Department of State.
 
 Similar rumors surfaced online in 2020 during heightened U.S.-China tensions but were debunked by China Factcheck .
 
-
----
 ### No record shows Ronnie Chan accused a Chinese university of misusing his donations
 
 *2025-04-10 09:04｜更新：2025-04-17 02:52｜Riley Zhang*
@@ -5820,8 +5628,6 @@ In response to such criticism, BBC quoted Chan saying that donating in mainland 
 
 He has also publicly stated that donating to charity is preferable to passing wealth to family members to avoid internal conflicts, according to a report by the Hong Kong University of Science and Technology and a news article by the Hong Kong Economic Times .
 
-
----
 ### False: No arrest at CK Hutchison has been reported over Panama ports deal
 
 *2025-04-03 05:02｜更新：2025-04-03 05:03｜Jessie Lok Lam Tam*
@@ -5856,8 +5662,6 @@ On March 28, China’s State Administration for Market Regulation stated it woul
 
 While April 2 was initially suggested as a possible signing date, no new developments have been announced.
 
-
----
 ### Misleading: Image of a girl with scaly skin has nothing to do with Israel-Hamas war
 
 *2025-03-30 09:02｜Freya Mao*
@@ -5904,8 +5708,6 @@ The mother’s Facebook profile (archived here ) lists Tata, Morocco, as her hom
 
 While the child’s mother didn’t respond to Annie Lab’s messages, she posted on Facebook (archived here ) that “Someone took our photos and posted them on a page claiming we’re from Gaza and that we have died. Tomorrow, we will report the page” shortly after we reached out.
 
-
----
 ### Analysis: No evidence supports viral story of US soldier’s assault in South Korea
 
 *2025-03-21 09:14｜Sarah LU Yiting*

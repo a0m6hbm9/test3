@@ -42,10 +42,6 @@
 
 在讲话的最后，她表示，通过对话、机构合作和民间交流加强巴中友谊是两国的共同责任。她重申，巴基斯坦和中国之间历久弥新的友谊仍然是地区稳定和经济合作的坚实支柱，并在讲话结束时强调了这一点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-70.jpg&q=75"></div>
-
-
----
 ### 国际会议探讨中巴经济走廊2.0框架下青年机遇与数字化转型
 
 *2026-12-11*
@@ -76,10 +72,6 @@
 
 发言嘉宾包括Muhammad Asim Khan Nyazee、Zarmina Baloch博士、Sidra Jalil、Junaid Ahmed、Kamran Khan以及巴赫里亚大学学生Laiba Farid。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-70.jpg&q=75"></div>
-
-
----
 ### 大使：中巴联合航天任务标志着双边战略合作的历史性里程碑
 
 *2026-12-04*
@@ -114,10 +106,6 @@
 
 大使表示，自2012年中共十八大以来，习近平主席高度重视提升中国航天实力。习近平主席明确指出，“中国愿同国际社会加强合作，和平探索、开发和利用外层空间，使太空探索及其技术进步为建设更加美好的未来做出贡献。”
 
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
-
-
----
 ### 中国驻巴基斯坦大使: 中巴联合航天任务标志着双边战略合作取得历史性里程碑
 
 *2026-11-30*
@@ -160,10 +148,6 @@
 
 他表示，截至本月，中国已与50多个国家和国际组织签署了200多项航天合作协议。随着中巴宇航员成功执行联合航天任务，习主席 再次强调，中国愿同包括巴基斯坦在内的世界各国一道，高举和平利用外层空间的旗帜，深化空间探索国际合作，完善外层空间全球治理，确保空间探索成果更好地造福全人类。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-70.jpg&q=75"></div>
-
-
----
 ### 巴基斯坦驻华大使：中巴航天合作将拓展至科技新领域
 
 *2026-11-27*
@@ -198,10 +182,6 @@
 
 他鼓励学习汉语的学生坚持学习，并指出汉语在国际科学合作和太空探索中具有了新的意义。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-70.jpg&q=75"></div>
-
-
----
 ### 巴基斯坦驻华大使：中巴经济走廊是“全球南方”国家合作的典范
 
 *2026-11-06*
@@ -224,10 +204,6 @@
 
 中巴双方一致同意，当前务实合作的重点是推进中巴经济走廊高质量发展，打造“中巴经济走廊2.0”版本，将其建设成为增长、民生、创新、绿色和开放的走廊。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-70.jpg&q=75"></div>
-
-
----
 ### 巴基斯坦与中国高校在第六届中巴经济走廊（CPEC）高校联盟会议上深化学术联系
 
 *2026-10-19*
@@ -248,10 +224,6 @@
 
 此外，会议还举办了四个平行论坛，分别聚焦海洋信息、人工智能、先进材料与智能制造，以及青年合作。这些交流活动再次彰显了双方在中巴经济走廊框架下推进学术合作与创新的坚定决心。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-70.jpg&q=75"></div>
-
-
----
 ### 阿赫桑·伊克巴尔：中巴经济走廊2.0版已成为富有成效的伙伴关系
 
 *2026-10-12*
@@ -270,10 +242,6 @@
 
 中巴经济走廊2.0版并非从零起步，其第一阶段已取得了丰硕成果。总价值约250亿美元的43个项目已顺利完工。其中，17个能源项目为巴基斯坦新增了约8900兆瓦的发电能力，此外还包括两个煤矿项目以及具有里程碑意义的默蒂亚里-拉合尔（Matiari-Lahore）高压输电线路。重大交通基础设施项目改善了互联互通状况，同时为巴基斯坦创造了约20万个直接就业岗位。部长指出，对于2013年当时面临严重电力短缺和基础设施匮乏困境的国家而言，中国挺身而出，展现了真诚友谊。电力供应保障了工厂的正常运转，而交通网络的贯通则为投资开辟了新的机遇。 这一新阶段的显著特征在于“中巴经济走廊2.0版”（CPEC 2.0）与“URAAN Pakistan”（意为“崛起巴基斯坦”）的深度融合。后者是我们国家的转型发展框架，其优先事项与中巴经济走廊的五大发展方向——即增长、创新、绿色发展、民生改善以及开放与区域互联互通——高度契合。 中巴经济走廊2.0版为加速推进“URAAN Pakistan”提供了国际合作平台，而“URAAN”则赋予了走廊项目明确的国家发展目标。这两大框架的结合，将注入技能提升、企业发展、创新驱动及高效体制机制等“软件”要素，从而实现协同增效。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-70.jpg&q=75"></div>
-
-
----
 ### 总理夏巴兹重申巴基斯坦深化对华关系的承诺
 
 *2026-10-01*
@@ -320,10 +288,6 @@
 
 他指出，中方将进一步加强与巴方在卫生、教育、气候变化等领域的合作，并扩大高校、智库、青年及妇女间的交流。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-70.jpg&q=75"></div>
-
-
----
 ### 中巴联合公益行动惠及萨戈达学生
 
 *2026-09-29*
@@ -332,10 +296,6 @@
 
 巴通社北京9月28日电山东同善儿童福利与公益发展中心、中巴医学会（CPMA）与巴基斯坦希法医疗集团（Shifa Healthcare Group）联合在巴基斯坦旁遮普省萨戈达市的一所公立女子高中和一所公立小学举办了两场学生公益活动，向100名学生捐赠了教育和体育用品。 的物资包括书包、填色画册、记号笔、绘图工具盒、足球及其他学习用品。活动还赠送了由中国儿童创作的画作，为此次公益行动增添了文化交流与民心相通的色彩。 据中国经济网（CEN）报道，项目不仅旨在提供切实的物资支持，更致力于鼓励学生满怀信心与决心追求学业，特别是在那些学习资源相对匮乏的社区。 活动期间，学生们表演了展现两国友谊的精彩节目，营造了喜庆的氛围，也彰显了对来访主办方的热烈欢迎。 此外，希法医疗集团首席执行官拉纳·奥马尔·法鲁克（Rana Umar Farooq）宣布，将对Chak No. 91 NB公立女子高中的计算机实验室进行升级改造，为学生提升数字与信息技术技能创造更好的条件。此举有望帮助缩小数字鸿沟，并让学生为适应技术驱动型经济做好更充分的准备。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-70.jpg&q=75"></div>
-
-
----
 ### 巴基斯坦驻巴黎使馆向侨民介绍“Pasban汇款奖励计划”
 
 *2026-12-21*
@@ -350,27 +310,9 @@
 
 她同时表示，巴基斯坦驻法国大使馆将继续致力于为当地侨民提供服务和支持。
 
-巴基斯坦呼吁全球合作防止非国家行为体获取大规模杀伤性武器
-
-专家：气候预测必须指导基础设施设计和可持续水资源解决方案
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-70.jpg&q=75"></div>
-
-六位吉尔吉斯斯坦科学家入选全球顶尖2%科学家
-
-总理对巴基斯坦科学与工业研究委员会（PCSIR）表现表示不满，下令进行全面改革
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-17-at-1.52.30-PM-1.jpeg&q=75"></div>
-
-校长:真纳大学：迷你巴基斯坦；人工智能有效运用是学术卓越的必要条件
-
-
----
 ### 六位吉尔吉斯斯坦科学家入选全球顶尖2%科学家
 
 *2026-12-17*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-70.jpg&q=75"></div>
 
 巴通社阿斯塔纳12月17日电据哈通社援引卡巴尔通讯社报道，六位来自吉尔吉斯斯坦大学和研究机构的科学家入选2026年全球顶尖2%科学家榜单。该榜单每年根据科学家的研究影响力及其论文在特定年度的引用频率进行排名。
 
@@ -384,8 +326,6 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-17-at-1.52.30-PM-1.jpeg&q=75"></div>
 
-
----
 ### 总理宣布将在阿扎德查谟和克什米尔设立免费寄宿式Daanish Schools
 
 *2026-12-16*
@@ -412,10 +352,6 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 
 他表示，在Erdogan总统访问其所称的“第二故乡”时，对方提出了在阿扎德克什米尔再建一所学校的构想。他还感谢当地政府及行政部门为该项目提供支持和便利。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-70.jpg&q=75"></div>
-
-
----
 ### 习近平将出席12月13日至16日在美国迈阿密举行的二十国集团峰会
 
 *2026-12-15*
@@ -430,24 +366,6 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 
 预计此次峰会将为世界各国领导人就国际合作和应对共同的全球挑战交换意见提供一个重要平台。
 
-阿赫桑强调及时改革以适应不断变化的国家挑战
-
-总理谴责巴斯尼恐怖袭击未遂后针对平民的无端枪击事件
-
-巴基斯坦驻巴黎使馆向侨民介绍“Pasban汇款奖励计划”
-
-巴基斯坦呼吁全球合作防止非国家行为体获取大规模杀伤性武器
-
-专家：气候预测必须指导基础设施设计和可持续水资源解决方案
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-70.jpg&q=75"></div>
-
-六位吉尔吉斯斯坦科学家入选全球顶尖2%科学家
-
-总理对巴基斯坦科学与工业研究委员会（PCSIR）表现表示不满，下令进行全面改革
-
-
----
 ### 金砖国家论坛在厦门举行，聚焦合作与共同发展
 
 *2026-12-10*
@@ -468,10 +386,6 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 
 他指出，金砖国家机制可以帮助各国共同应对人工智能、就业和青年发展等方面的挑战，并表示希望中国在即将担任轮值主席国期间能够提出更多富有启发性的想法。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-70.jpg&q=75"></div>
-
-
----
 ### 总统扎尔达里祝贺坦桑尼亚独立日
 
 *2026-12-09*
@@ -484,22 +398,6 @@ Shehbaz Sharif感谢土耳其总统Erdogan，并称其为“我非常亲爱的�
 
 他表示相信，未来两国之间现有的友谊和互利合作关系将在各个领域进一步深化和拓展。
 
-巴基斯坦与波兰同意加强能源和矿产领域的合作
-
-巴基斯坦驻巴黎使馆向侨民介绍“Pasban汇款奖励计划”
-
-巴基斯坦呼吁全球合作防止非国家行为体获取大规模杀伤性武器
-
-专家：气候预测必须指导基础设施设计和可持续水资源解决方案
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-70.jpg&q=75"></div>
-
-六位吉尔吉斯斯坦科学家入选全球顶尖2%科学家
-
-总理对巴基斯坦科学与工业研究委员会（PCSIR）表现表示不满，下令进行全面改革
-
-
----
 ### 巴基斯坦总理向澳大利亚总理保证将全力保障外国公民及投资项目安全
 
 *2026-12-08*
@@ -524,10 +422,6 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 
 他强调，此类懦弱的恐怖主义行径不会动摇巴基斯坦追求和平、稳定与经济发展的决心，尤其是在俾路支省。
 
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
-
-
----
 ### 巴基斯坦副总理兼外交部长达尔与埃及外长重申加强双边关系的承诺
 
 *2026-12-07*
@@ -538,24 +432,6 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 
 外交部发言人在一份新闻稿中表示，两国领导人对巴基斯坦与埃及关系的积极发展势头表示满意，并重申致力于进一步加强双边合作。
 
-中国强烈谴责Reko Diq矿区恐怖袭击，重申支持巴基斯坦打击恐怖主义
-
-巴基斯坦总统对中国福建省福鼎隧道火灾遇难者表示深切哀悼
-
-巴基斯坦驻巴黎使馆向侨民介绍“Pasban汇款奖励计划”
-
-巴基斯坦呼吁全球合作防止非国家行为体获取大规模杀伤性武器
-
-专家：气候预测必须指导基础设施设计和可持续水资源解决方案
-
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
-
-六位吉尔吉斯斯坦科学家入选全球顶尖2%科学家
-
-总理对巴基斯坦科学与工业研究委员会（PCSIR）表现表示不满，下令进行全面改革
-
-
----
 ### 阿萨迪：巴基斯坦、俄罗斯、伊朗三国经济合作可促进区域贸易和互联互通
 
 *2026-12-04*
@@ -576,10 +452,6 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 
 他指出，巴基斯坦凭借其战略地理位置，有潜力在加强南亚、中亚和西亚之间的贸易联系方面发挥重要作用。
 
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
-
-
----
 ### 巴基斯坦敦促联合国安理会团结一致，制止胡塞武装跨境袭击，拯救也门于危机之中
 
 *2026-12-03*
@@ -602,10 +474,6 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 
 巴基斯坦特使指出，流离失所问题严重，资金严重短缺，他支持救援物资进入该地区的呼吁，并要求解除胡塞武装对塔伊兹的封锁。
 
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
-
-
----
 ### 总统对土耳其地震表示哀悼
 
 *2026-12-21*
@@ -614,24 +482,6 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 
 “我对土耳其东部发生的地震深感悲痛。我向总统雷杰普·塔伊普·埃尔多安和受灾家庭致以最诚挚的慰问。祝愿伤者早日康复。”他在社交媒体X上发文表示。
 
-巴基斯坦呼吁全球合作防止非国家行为体获取大规模杀伤性武器
-
-巴基斯坦驻巴黎使馆向侨民介绍“Pasban汇款奖励计划”
-
-专家：气候预测必须指导基础设施设计和可持续水资源解决方案
-
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
-
-六位吉尔吉斯斯坦科学家入选全球顶尖2%科学家
-
-总理对巴基斯坦科学与工业研究委员会（PCSIR）表现表示不满，下令进行全面改革
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-17-at-1.52.30-PM-1.jpeg&q=75"></div>
-
-校长:真纳大学：迷你巴基斯坦；人工智能有效运用是学术卓越的必要条件
-
-
----
 ### 总理对巴基斯坦科学与工业研究委员会（PCSIR）表现表示不满，下令进行全面改革
 
 *2026-12-17*
@@ -650,12 +500,8 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 
 他还指示制定一项针对小型出口商的专项财政援助计划，帮助他们根据全球标准，从国际认可的机构获得产品检测、认证和认可。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-70.jpg&q=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-17-at-1.52.30-PM-1.jpeg&q=75"></div>
 
-
----
 ### 校长:真纳大学：迷你巴基斯坦；人工智能有效运用是学术卓越的必要条件
 
 *2026-12-17*
@@ -678,10 +524,6 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 
 他指出，大学需要适应技术进步，并使学生和研究人员具备在日益数字化和知识驱动的全球环境中竞争所需的技能。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2Fimages-70.jpg&q=75"></div>
-
-
----
 ### 总统赞扬安全部队挫败帕斯尼恐怖袭击
 
 *2026-12-16*
@@ -704,24 +546,6 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 
 扎尔达里总统重申了政府的决心，并表示彻底铲除在该国活动的外部恐怖网络仍然是首要任务。
 
-从中国走向世界：中国新能源汽车为何受到消费者青睐
-
-总理宣布将在阿扎德查谟和克什米尔设立免费寄宿式Daanish Schools
-
-巴基斯坦驻巴黎使馆向侨民介绍“Pasban汇款奖励计划”
-
-巴基斯坦呼吁全球合作防止非国家行为体获取大规模杀伤性武器
-
-专家：气候预测必须指导基础设施设计和可持续水资源解决方案
-
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
-
-六位吉尔吉斯斯坦科学家入选全球顶尖2%科学家
-
-总理对巴基斯坦科学与工业研究委员会（PCSIR）表现表示不满，下令进行全面改革
-
-
----
 ### 总理谴责巴斯尼恐怖袭击未遂后针对平民的无端枪击事件
 
 *2026-12-16*
@@ -744,10 +568,6 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 
 他强调：“巴基斯坦绝不容忍恐怖主义及其外部支持者的存在。”并誓言，巴基斯坦将继续开展反恐斗争，直至彻底铲除境内恐怖主义。
 
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
-
-
----
 ### 总理对海尔布尔警察局爆炸案遇难者表示哀悼并下令展开调查
 
 *2026-12-15*
@@ -760,24 +580,6 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 
 总理指示有关部门对事件进行彻底调查，并依法追究肇事者的责任。
 
-中国大使拜会巴基斯坦副总理达尔讨论双边关系及地区局势
-
-阿赫桑强调及时改革以适应不断变化的国家挑战
-
-巴基斯坦驻巴黎使馆向侨民介绍“Pasban汇款奖励计划”
-
-巴基斯坦呼吁全球合作防止非国家行为体获取大规模杀伤性武器
-
-专家：气候预测必须指导基础设施设计和可持续水资源解决方案
-
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
-
-六位吉尔吉斯斯坦科学家入选全球顶尖2%科学家
-
-总理对巴基斯坦科学与工业研究委员会（PCSIR）表现表示不满，下令进行全面改革
-
-
----
 ### 中国大使拜会巴基斯坦副总理达尔讨论双边关系及地区局势
 
 *2026-12-15*
@@ -794,24 +596,6 @@ Shehbaz Sharif向澳大利亚总理介绍了巴基斯坦安全部队迅速开展
 
 双方对高层交往的势头和双边对话机制的工作表示满意。他们重申致力于深化相互战略互信，推进构建新时代巴基斯坦—中国命运共同体。
 
-Sherry Rehman：巴中友谊是互信与战略合作的典范
-
-总理对海尔布尔警察局爆炸案遇难者表示哀悼并下令展开调查
-
-巴基斯坦驻巴黎使馆向侨民介绍“Pasban汇款奖励计划”
-
-巴基斯坦呼吁全球合作防止非国家行为体获取大规模杀伤性武器
-
-专家：气候预测必须指导基础设施设计和可持续水资源解决方案
-
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
-
-六位吉尔吉斯斯坦科学家入选全球顶尖2%科学家
-
-总理对巴基斯坦科学与工业研究委员会（PCSIR）表现表示不满，下令进行全面改革
-
-
----
 ### 总统对中国地震造成的伤亡和破坏表示哀悼
 
 *2026-12-14*
@@ -826,22 +610,6 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 总统表示，他与受灾家庭同在，并祝愿中国救援队在救援工作中取得成功，尽快抵达灾区，为幸存者提供援助。
 
-中国电动汽车制造商助力东南亚构建本地供应链
-
-巴基斯坦驻巴黎使馆向侨民介绍“Pasban汇款奖励计划”
-
-巴基斯坦呼吁全球合作防止非国家行为体获取大规模杀伤性武器
-
-专家：气候预测必须指导基础设施设计和可持续水资源解决方案
-
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
-
-六位吉尔吉斯斯坦科学家入选全球顶尖2%科学家
-
-总理对巴基斯坦科学与工业研究委员会（PCSIR）表现表示不满，下令进行全面改革
-
-
----
 ### 总理向商界保证全力支持解决贸易壁垒
 
 *2026-12-11*
@@ -862,24 +630,6 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 总理指示有关部门立即解决来访商务代表团提出的有关航运、认证和其他贸易问题。
 
-北京—上海高铁将再次提速，所有列车将采用时速350公里的“复兴号”动车组
-
-技术部长与华为代表团探讨人工智能网络安全和数字基础设施领域的合作
-
-巴基斯坦驻巴黎使馆向侨民介绍“Pasban汇款奖励计划”
-
-巴基斯坦呼吁全球合作防止非国家行为体获取大规模杀伤性武器
-
-专家：气候预测必须指导基础设施设计和可持续水资源解决方案
-
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
-
-六位吉尔吉斯斯坦科学家入选全球顶尖2%科学家
-
-总理对巴基斯坦科学与工业研究委员会（PCSIR）表现表示不满，下令进行全面改革
-
-
----
 ### 总统在国际人权日重申巴基斯坦对人权的承诺
 
 *2026-12-10*
@@ -900,10 +650,6 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 他强调，任何权利受到侵犯的人都必须获得司法救济和公平对待。
 
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
-
-
----
 ### 巴基斯坦呼吁全球合作防止非国家行为体获取大规模杀伤性武器
 
 *2026-12-21*
@@ -916,22 +662,6 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 巴基斯坦代表表示：“非国家行为体和恐怖主义活动的性质不断变化，凸显了加强国际合作和协作努力以实现有效执行第1540号决议这一共同目标的重要性。”
 
-巴基斯坦驻巴黎使馆向侨民介绍“Pasban汇款奖励计划”
-
-专家：气候预测必须指导基础设施设计和可持续水资源解决方案
-
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
-
-六位吉尔吉斯斯坦科学家入选全球顶尖2%科学家
-
-总理对巴基斯坦科学与工业研究委员会（PCSIR）表现表示不满，下令进行全面改革
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-17-at-1.52.30-PM-1.jpeg&q=75"></div>
-
-校长:真纳大学：迷你巴基斯坦；人工智能有效运用是学术卓越的必要条件
-
-
----
 ### 专家：气候预测必须指导基础设施设计和可持续水资源解决方案
 
 *2026-12-17*
@@ -948,12 +678,8 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 戈希尔强调，为应对巴基斯坦日益严峻的气候挑战，必须加强联邦与省级之间的协调，采用创新的气候融资方式，推进技术本土化和科学驱动的治理。
 
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fchinese.app.com.pk%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-17-at-1.52.30-PM-1.jpeg&q=75"></div>
 
-
----
 ### 黄金价格每托拉下跌2500卢比
 
 *2026-12-16*
@@ -970,24 +696,6 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 协会补充说，国际市场白银价格也下跌0.37美元至每盎司42.36美元。
 
-总理宣布将在阿扎德查谟和克什米尔设立免费寄宿式Daanish Schools
-
-副总理达尔会见伊斯兰大会党代表团，强调对话与救济民众
-
-巴基斯坦驻巴黎使馆向侨民介绍“Pasban汇款奖励计划”
-
-巴基斯坦呼吁全球合作防止非国家行为体获取大规模杀伤性武器
-
-专家：气候预测必须指导基础设施设计和可持续水资源解决方案
-
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
-
-六位吉尔吉斯斯坦科学家入选全球顶尖2%科学家
-
-总理对巴基斯坦科学与工业研究委员会（PCSIR）表现表示不满，下令进行全面改革
-
-
----
 ### 从中国走向世界：中国新能源汽车为何受到消费者青睐
 
 *2026-12-16*
@@ -1014,10 +722,6 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 一名参观京津冀国际汽车展的观众笑着说道：“几乎每隔几天就有新的电动汽车车型推出。我现在甚至很难判断哪一款才是最好的。”
 
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
-
-
----
 ### 阿赫桑强调及时改革以适应不断变化的国家挑战
 
 *2026-12-15*
@@ -1042,10 +746,6 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 他以农业为例，指出如果没有合适的土壤、水分、有利的条件和稳定的环境，种子就无法发芽结果。
 
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
-
-
----
 ### 技术部长与华为代表团探讨人工智能网络安全和数字基础设施领域的合作
 
 *2026-12-11*
@@ -1074,10 +774,6 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 双方探讨了与华为合作建立国家人工智能中心的可能性，旨在为初创企业、开发者、专业人士和学生提供价格合理的计算资源。双方还探讨了人工智能代币和本地人工智能基础设施投资的相关机遇。
 
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
-
-
----
 ### 巴基斯坦商务部长：巴基斯坦崛起为贸易枢纽和投资目的地
 
 *2026-12-10*
@@ -1094,10 +790,6 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 一些关注酒店业、培训技能和妇女经济赋权的商界人士也参加了会议。部长在开场白中感谢英国巴基斯坦工商会自1979年以来为促进英巴两国企业与两国政府之间的联系所做出的努力。他表示，巴基斯坦的地理位置、年轻且技术娴熟的劳动力以及正在进行的经济改革，使其成为英国企业拓展供应链、进军海湾地区、中亚和中国市场的天然合作伙伴。
 
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
-
-
----
 ### Mushahid Hussain Sayed呼吁加强巴中工程合作，称工程师是中国崛起的关键
 
 *2026-12-09*
@@ -1122,10 +814,6 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 他回忆说，巴基斯坦曾经是中国寻求技术和制度指导的国家之一，尤其是在基础设施建设、工程技术和可行性研究方面。
 
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
-
-
----
 ### 达尔与澳大利亚外长通电话对雷科迪克袭击事件中澳大利亚公民遇难表示哀悼
 
 *2026-12-08*
@@ -1140,24 +828,6 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 她感谢巴基斯坦总理夏巴兹·谢里夫（Shehbaz Sharif）和副总理达尔前往澳大利亚驻伊斯兰堡高级专员公署表达慰问。
 
-将标题改得更加准确简洁统一达尔和黄的姓名译法润色中文新闻稿的官方语气
-
-巴基斯坦总理向澳大利亚总理保证将全力保障外国公民及投资项目安全
-
-巴基斯坦驻巴黎使馆向侨民介绍“Pasban汇款奖励计划”
-
-巴基斯坦呼吁全球合作防止非国家行为体获取大规模杀伤性武器
-
-专家：气候预测必须指导基础设施设计和可持续水资源解决方案
-
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
-
-六位吉尔吉斯斯坦科学家入选全球顶尖2%科学家
-
-总理对巴基斯坦科学与工业研究委员会（PCSIR）表现表示不满，下令进行全面改革
-
-
----
 ### 总理呼吁加强巴基斯坦与俄罗斯的双边贸易
 
 *2026-12-03*
@@ -1172,24 +842,6 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 谢里夫总理赞扬了普京总统提出的国际南北走廊倡议，并表示巴基斯坦完全支持这一愿景，同时希望两国能够为尽快启动铁路连接做出不懈努力。
 
-巴基斯坦敦促联合国安理会团结一致，制止胡塞武装跨境袭击，拯救也门于危机之中
-
-阿萨迪：巴基斯坦、俄罗斯、伊朗三国经济合作可促进区域贸易和互联互通
-
-巴基斯坦驻巴黎使馆向侨民介绍“Pasban汇款奖励计划”
-
-巴基斯坦呼吁全球合作防止非国家行为体获取大规模杀伤性武器
-
-专家：气候预测必须指导基础设施设计和可持续水资源解决方案
-
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
-
-六位吉尔吉斯斯坦科学家入选全球顶尖2%科学家
-
-总理对巴基斯坦科学与工业研究委员会（PCSIR）表现表示不满，下令进行全面改革
-
-
----
 ### 中国电动汽车制造商助力东南亚构建本地供应链
 
 *2026-12-14*
@@ -1226,10 +878,6 @@ Sherry Rehman：巴中友谊是互信与战略合作的典范
 
 其中一项举措是奇瑞汽车与马来西亚投资局于2025年5月合作开展的，该举措汇集了奇瑞的12家中国供应商和23家马来西亚供应商，并就零部件、技术转让和合资投资签署了四份备忘录。今年11月，马来西亚零部件制造商沙布拉工业（Sapura Industrial）表示，其子公司赢得了其中两项合作备忘录。
 
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
-
-
----
 ### 总理强调巴基斯坦经济复苏，敦促巴基斯坦学生推动国家进步
 
 *2026-12-02*
@@ -1260,10 +908,6 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 
 他告诉学生们，周二与 President Putin 举行的会谈取得了积极成果，双方将在农业、农业机械、能源、制药、畜牧业、人工智能、信息技术和航天等领域加强双边合作。
 
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
-
-
----
 ### 2026年巴基斯坦文化节盛大开幕，展现巴基斯坦丰富的文化多样性
 
 *2026-12-01*
@@ -1298,10 +942,6 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 
 开幕式的一大亮点是表彰了对传统艺术和工艺做出杰出贡献的人士。
 
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
-
-
----
 ### 金价每托拉（tola）上涨1300卢比
 
 *2026-11-24*
@@ -1312,24 +952,6 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 
 协会报告称，在国际市场上，金价每盎司上涨13美元，达到3629美元。 此外，白银价格有所回落：每托拉白银价格下跌49卢比，降至4687卢比；10克白银价格下跌41卢比，降至4018卢比。 该协会补充道，国际银价也出现下跌，每盎司下调0.48美元，至42.09美元。
 
-总理下令加快机场海关清关出入境及其他相关业务流程
-
-中国成功发射“神舟二十四号”，巴基斯坦首位航天员进入太空
-
-巴基斯坦驻巴黎使馆向侨民介绍“Pasban汇款奖励计划”
-
-巴基斯坦呼吁全球合作防止非国家行为体获取大规模杀伤性武器
-
-专家：气候预测必须指导基础设施设计和可持续水资源解决方案
-
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
-
-六位吉尔吉斯斯坦科学家入选全球顶尖2%科学家
-
-总理对巴基斯坦科学与工业研究委员会（PCSIR）表现表示不满，下令进行全面改革
-
-
----
 ### 跨越时代的巴基斯坦”展览在德黑兰呈现丰富的文化遗产
 
 *2026-10-21*
@@ -1352,10 +974,6 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 
 随后，这位副部长与大使共同为展览揭幕。来宾们观看了纪录片并参观了展出的文物，深入了解了巴基斯坦多元的历史遗产，及其对该地区共同文化积淀所作出的贡献。此次展览凸显了文化外交在加强巴基斯坦与伊朗关系，以及促进这两个邻国之间持续开展交流、对话和人员往来方面的重要性。
 
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
-
-
----
 ### 巴基斯坦总理夏巴兹指示将Daanish IT园区打造为世界级科技中心
 
 *2026-10-13*
@@ -1376,10 +994,6 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 
 出席会议的人员包括联邦部长沙扎·法蒂玛·赫瓦贾（Shaza Fatima Khawaja）、穆萨迪克·马苏德·马利克（Musadik Masood Malik）、阿哈德·汗·奇马（Ahad Khan Cheema）和阿塔乌拉·塔拉尔（Attaullah Tarar），以及国务部长比拉尔·阿兹哈尔·基亚尼（Bilal Azhar Kiyani）和政府高级官员。
 
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>
-
-
----
 ### 内政部长祝贺中国国庆77周年向中国领导层及人民致以美好祝愿
 
 *2026-10-01*
@@ -1407,5 +1021,3 @@ Prime Minister Shehbaz 表示，时隔42年再次来到莫斯科，这座城市�
 这位内政部长进一步表示，无论是在危机时刻、地区局势紧张期间，还是面对内部挑战时，中国始终坚定地与巴基斯坦站在一起。他对中国在关键时刻给予巴基斯坦的持续支持表示感谢，并重申两国伙伴关系依然稳固。
 
 值此中国国庆之际，纳克维向展现出辛勤努力、创新精神与奉献精神的中国人民致以敬意。他向中国领导人和人民祝贺中华人民共和国成立77周年，并对中国继续取得进步与繁荣致以美好祝愿。
-
-<div align="center"><img src="https://i0.wp.com/chinese.app.com.pk/wp-content/uploads/2026/12/images-70.jpg?w=1200&ssl=1&quality=75"></div>

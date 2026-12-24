@@ -1,16 +1,6 @@
-### https://youtube.com/shorts/RJgZAJH89l8?si=37-RbuePt-IiXHlh
-
-*2026-12-23 23:51｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/RJgZAJH89l8?si=37-RbuePt-IiXHlh
-
-
----
 ### 美國這麼急著搬走晶片背後到底在打什麼算盤？
 
 *2026-12-23 23:42｜Cofacts 真的假的（社群查核資料）*
-
-美國這麼急著搬走晶片背後到底在打什麼算盤？
 
 But do you all know that we don't make them, and they don't make them?
 
@@ -24,8 +14,6 @@ But do you all know that we don't make them, and they don't make them?
 
 這就是川普政府定義的晶片安全。
 
-
----
 ### 我們發現您的健保卡於 2026/12/23 15:10 在區域醫院有申報紀錄。當時該紀錄顯示已完成多項檢查與治療，累計費用達 NT$124,800，目前已進入核…
 
 *2026-12-23 23:32｜Cofacts 真的假的（社群查核資料）*
@@ -38,8 +26,6 @@ But do you all know that we don't make them, and they don't make them?
 
 請加入LINE客服：@928mxdvk
 
-
----
 ### 4:31
 
 *2026-12-23 23:24｜Cofacts 真的假的（社群查核資料）*
@@ -86,13 +72,9 @@ Mr.柯學先生 @
 
 344
 
-
----
 ### 廢死源頭,
 
 *2026-12-23 23:22｜Cofacts 真的假的（社群查核資料）*
-
-廢死源頭,
 
 1967
 
@@ -158,11 +140,7 @@ Mr.柯學先生 @
 
 不敢廢兩公約、不敢修法,只喊正義
 
-=
-
 國內法效力
-
-52
 
 B
 
@@ -174,13 +152,9 @@ B
 
 成言
 
-
----
 ### 【自己搞廢死，現在演正義，藍白前後不一到無恥】
 
 *2026-12-23 23:22｜Cofacts 真的假的（社群查核資料）*
-
-【自己搞廢死，現在演正義，藍白前後不一到無恥】
 
 殺警55刀，二審改判無期徒刑，人民氣炸了。
 
@@ -216,29 +190,9 @@ B
 
 詳細請看留言板
 
-
----
-### https://youtube.com/shorts/RJgZAJH89l8?si=xFhuVkzZ0MRMWoIY
-
-*2026-12-23 23:20｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/RJgZAJH89l8?si=xFhuVkzZ0MRMWoIY
-
-
----
-### https://x.com/world_affairs11/status/2135594417746805095?a=ARqklE5uRoMTK-BL1JQ&s…
-
-*2026-12-23 22:57｜Cofacts 真的假的（社群查核資料）*
-
-https://x.com/world_affairs11/status/2135594417746805095?a=ARqklE5uRoMTK-BL1JQ&s=53
-
-
----
 ### 最新快訊
 
 *2026-12-23 22:55｜Cofacts 真的假的（社群查核資料）*
-
-最新快訊：
 
 義大利再次面臨 COVID-19 疫情擴散，全國通報 889 例確診。
 
@@ -254,13 +208,9 @@ https://x.com/world_affairs11/status/2135594417746805095?a=ARqklE5uRoMTK-BL1JQ&s
 
 目前已有 3 人因感染此病毒而死亡，但病毒的源頭尚不明朗。
 
-
----
 ### 當年提案死刑減刑
 
 *2026-12-23 18:49｜Cofacts 真的假的（社群查核資料）*
-
-當年提案死刑減刑
 
 現在高喊反對廢死
 
@@ -322,13 +272,9 @@ G
 
 王育敏
 
-
----
 ### 是誰把國民黨趕來台灣
 
 *2026-12-23 18:46｜Cofacts 真的假的（社群查核資料）*
-
-是誰把國民黨趕來台灣
 
 共產黨
 
@@ -348,13 +294,9 @@ G
 
 民進黨
 
-
----
 ### 減少死刑，到底是誰說的？
 
 *2026-12-23 18:28｜Cofacts 真的假的（社群查核資料）*
-
-減少死刑，到底是誰說的？
 
 12月21日，國民黨團開記者會，喊出「拒絕實質廢死」。
 
@@ -478,13 +420,9 @@ G
 
 但是把被害人家屬的眼淚，變成打擊對手、讓人民懷疑司法的工具，在我看來，這才是真正可怕的事。
 
-
----
 ### 就請提案廢止《兩公約施行法》！藍白人數強勢一定會通過！
 
 *2026-12-23 18:27｜Cofacts 真的假的（社群查核資料）*
-
-就請提案廢止《兩公約施行法》！藍白人數強勢一定會通過！
 
 憲判8號並沒有廢死！但《兩公約施行法》不廢止，國家就會朝全面廢除死刑的方向發展！
 
@@ -500,13 +438,9 @@ G
 
 所以，《兩公約施行法》不廢止，國家就會朝全面廢除死刑的方向發展！
 
-
----
 ### 您好 想要詢問
 
 *2026-12-23 16:59｜Cofacts 真的假的（社群查核資料）*
-
-您好 想要詢問
 
 是否有收 三星 S26+ 12 512版本
 
@@ -514,25 +448,17 @@ G
 
 今天三月購買
 
-
----
 ### "我最遺憾的事、是義姐被嘉義基督教醫院插管治療慘死後才知道1.醫生插管不是為救人而是插管後醫院有一大筆重症治療收入。2.老年病患插管後絕對100%死亡。3.當醫…
 
 *2026-12-23 15:48｜Cofacts 真的假的（社群查核資料）*
 
 "我最遺憾的事、是義姐被嘉義基督教醫院插管治療慘死後才知道1.醫生插管不是為救人而是插管後醫院有一大筆重症治療收入。2.老年病患插管後絕對100%死亡。3.當醫生說要插管時家屬要立馬堅定說不並且馬上簽署不同意急救、如果你說再考慮看看醫生有權利插管、因為要救人於免断氣。4.病人被插管後必須重度麻醉昏死、如有50%清醒病人會痛不欲生！光是痛病人會希望早點死。這些重點都是每人必備知識！再講一次插管治療是醫院要向健保局領重症醫療費而插！病患必死！不是很快死而是被折磨30天以上才死！"
 
-
----
 ### e
 
 *2026-12-23 15:45｜Cofacts 真的假的（社群查核資料）*
 
-e
-
 arabi.arabii245@icloud.com >
-
-iMessage
 
 今天 下午 10:42
 
@@ -568,13 +494,9 @@ ID 安全以防鎖定 ID,
 
 Apple 發出重要提醒。
 
-
----
 ### 若您本人正常購買,
 
 *2026-12-23 15:45｜Cofacts 真的假的（社群查核資料）*
-
-若您本人正常購買,
 
 請勿繼續手動嘗試付
 
@@ -608,13 +530,9 @@ Apple 發出重要提醒。
 
 寄件人不在你的聯絡人列表中。
 
-
----
 ### 嗨！Apple 提醒您，您的 Apple ID 帳戶有一筆尚未完成的購買紀錄。
 
 *2026-12-23 15:20｜Cofacts 真的假的（社群查核資料）*
-
-嗨！Apple 提醒您，您的 Apple ID 帳戶有一筆尚未完成的購買紀錄。
 
 系統偵測到您的帳號出現異常購買行為：於 2026/12/23 提交的 Apple Store 禮品卡 3000元 (30張)，總計金額 NT$ 90,000，目前狀態為等待付款，但因付款失敗未能成功交易。
 
@@ -628,21 +546,9 @@ Apple 發出重要提醒。
 
 支援中心 Line ID：@233lmdoi
 
-
----
-### https://www.facebook.com/share/r/1FiqxnAADr/?mibextid=wwXIfr
-
-*2026-12-23 15:14｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/1FiqxnAADr/?mibextid=wwXIfr
-
-
----
 ### 【低溫提醒】
 
 *2026-12-23 14:47｜Cofacts 真的假的（社群查核資料）*
-
-【低溫提醒】
 
 明(19)日晚間起強烈大陸冷氣團南下，氣溫明顯下降，20日濕冷，21日起水氣逐漸減少。
 
@@ -650,13 +556,9 @@ https://www.facebook.com/share/r/1FiqxnAADr/?mibextid=wwXIfr
 
 臺大天氣團隊
 
-
----
 ### 勞動部自主訓練計畫，12/31最後申請倒數！訓練獎勵2萬元，姊妹們，別讓自己的權益白白錯過！
 
 *2026-12-23 14:46｜Cofacts 真的假的（社群查核資料）*
-
-勞動部自主訓練計畫，12/31最後申請倒數！訓練獎勵2萬元，姊妹們，別讓自己的權益白白錯過！
 
 姊妹，勞動部自主訓練計畫，12月31日就是最後送審期限，錯過了，就失去這次申請的機會囉。
 
@@ -674,21 +576,9 @@ https://www.facebook.com/share/r/1FiqxnAADr/?mibextid=wwXIfr
 
 報名諮詢：0910-666-677，LINE ID：linda677。學會AI，讓未來多一種可能！
 
-
----
-### https://www.threads.com/share/GmmrzQ65l
-
-*2026-12-23 14:42｜Cofacts 真的假的（社群查核資料）*
-
-https://www.threads.com/share/GmmrzQ65l
-
-
----
 ### 請你喝咖啡，邀你一起分享聖誕好康！
 
 *2026-12-23 14:41｜Cofacts 真的假的（社群查核資料）*
-
-請你喝咖啡，邀你一起分享聖誕好康！
 
 ☕只要你是首次加入愛．Sharing LINE官方帳號，還可以免費獲得CITY CAFE中杯熱美式1杯！
 
@@ -700,37 +590,21 @@ https://www.threads.com/share/GmmrzQ65l
 
 🔗https://i-sharing-holiday-2026-part3.prod.linebot-tech.com/line-auth?_target_url=/?custom_data=invite_code@9L91I9T4Xd
 
-
----
-### https://youtube.com/shorts/1-L0UkDVFnU?si=6XQB9XjbQJaXZ1u1
-
-*2026-12-23 14:32｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/1-L0UkDVFnU?si=6XQB9XjbQJaXZ1u1
-
-
----
 ### 謝謝你基浩，感情都是雙向奔赴的，我們都要好好珍惜彼此，都付出真心才會有好的結果，我不想要只有我一個人在努力，也不想要單方面的堅持。我所期盼的，是我們兩個人並肩，…
 
 *2026-12-23 14:20｜Cofacts 真的假的（社群查核資料）*
 
 謝謝你基浩，感情都是雙向奔赴的，我們都要好好珍惜彼此，都付出真心才會有好的結果，我不想要只有我一個人在努力，也不想要單方面的堅持。我所期盼的，是我們兩個人並肩，一步一步慢慢地往前走，互相體諒、互相心疼，一起守護這份得來不易的溫柔哦
 
-
----
 ### 不客氣，緣分既然安排我們相遇肯定是有它的道理的，我們就好好相處就好了，這段時間有你陪伴，我也感覺自己的生活重新亮了起來，我想你應該會是那個讓我感到安心的男人，如…
 
 *2026-12-23 13:58｜Cofacts 真的假的（社群查核資料）*
 
 不客氣，緣分既然安排我們相遇肯定是有它的道理的，我們就好好相處就好了，這段時間有你陪伴，我也感覺自己的生活重新亮了起來，我想你應該會是那個讓我感到安心的男人，如果可以，我也想在一個可以依靠的懷抱里做一個撒嬌的小女人，其他都與我無關只享受與你的甜蜜就好，也希望我們可以陪伴彼此很久很久哦(red heart)
 
-
----
 ### 有胰臟癌末期患者住南加州Diamond Bar , 發現時已經是晩期癌症，醫生說生命只剩下三個月。
 
 *2026-12-23 13:56｜Cofacts 真的假的（社群查核資料）*
-
-有胰臟癌末期患者住南加州Diamond Bar , 發現時已經是晩期癌症，醫生說生命只剩下三個月。
 
 這中年男子就放棄治療，認真服用構樹茶，其他什麼藥物都沒有用。
 
@@ -742,21 +616,9 @@ https://youtube.com/shorts/1-L0UkDVFnU?si=6XQB9XjbQJaXZ1u1
 
 陰陽平衡，癌細胞不能生存，百病自癒。
 
-
----
-### https://www.facebook.com/share/r/1J9L92Q8rB/
-
-*2026-12-23 13:54｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/1J9L92Q8rB/
-
-
----
 ### vip-foadpanda-tw.wdw0.shop
 
 *2026-12-23 12:44｜Cofacts 真的假的（社群查核資料）*
-
-vip-foadpanda-tw.wdw0.shop
 
 Messenger
 
@@ -776,13 +638,9 @@ foodpanda
 
 聯絡線上客服
 
-
----
 ### 中共77年來為何不敢對臺灣動武，你想過嗎？
 
 *2026-12-23 12:34｜Cofacts 真的假的（社群查核資料）*
-
-中共77年來為何不敢對臺灣動武，你想過嗎？
 
 因爲
 
@@ -804,21 +662,9 @@ foodpanda
 
 四、請點開下列視頻https://www.facebook.com/share/v/1dPKCqhPzG/?mibextid=wwXIfr
 
-
----
-### https://www.facebook.com/share/r/1HwCrYt7Ha/
-
-*2026-12-23 12:09｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/1HwCrYt7Ha/
-
-
----
 ### 剛看新聞，深感每次科技的進步，人類就是未蒙其利先受其害，從第一次工業革命後冷兵器變成熱兵器，後來演變成兩次世界大戰的歷史中，這種事能反覆印證。
 
 *2026-12-23 12:05｜Cofacts 真的假的（社群查核資料）*
-
-剛看新聞，深感每次科技的進步，人類就是未蒙其利先受其害，從第一次工業革命後冷兵器變成熱兵器，後來演變成兩次世界大戰的歷史中，這種事能反覆印證。
 
 前陣子不是爆發很多手機中毒被盜轉的新聞嗎？
 
@@ -866,61 +712,9 @@ https://www.facebook.com/share/r/1HwCrYt7Ha/
 
 \#都要越來越強大🙏
 
-
----
-### https://www.youtube.com/watch?v=skdaQSLzbAA
-
-*2026-12-23 11:52｜Cofacts 真的假的（社群查核資料）*
-
-https://www.youtube.com/watch?v=skdaQSLzbAA
-
-
----
-### https://www.facebook.com/share/v/1JWNtYUuB2/
-
-*2026-12-23 11:43｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1JWNtYUuB2/
-
-
----
-### https://youtu.be/tGG5XU5qd9c?si=22UQC89fOcMDMVjP
-
-*2026-12-23 10:59｜Cofacts 真的假的（社群查核資料）*
-
-https://youtu.be/tGG5XU5qd9c?si=22UQC89fOcMDMVjP
-
-
----
-### https://www.facebook.com/share/r/1FyNdFC7De/
-
-*2026-12-23 10:54｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/1FyNdFC7De/
-
-
----
-### https://www.facebook.com/share/v/1CgLpiJVg4/
-
-*2026-12-23 10:10｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1CgLpiJVg4/
-
-
----
-### https://www.facebook.com/share/r/1CpagXA3vP/
-
-*2026-12-23 09:09｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/1CpagXA3vP/
-
-
----
 ### 【Apple ID 安全通知】
 
 *2026-12-23 09:06｜Cofacts 真的假的（社群查核資料）*
-
-【Apple ID 安全通知】
 
 您的帳號偵測到疑似未經授權的購買嘗試，交易狀態目前為待確認（已被系統攔截）。
 
@@ -948,15 +742,9 @@ Apple 支援中心Line：https://line.me/ti/p/~@739flnjp
 
 支援中心Line ID: @739flnjp
 
-
----
 ### 16:40 1
 
 *2026-12-23 08:41｜Cofacts 真的假的（社群查核資料）*
-
-16:40 1
-
-edilepifani@inwind.it
 
 今天 16:33
 
@@ -1006,21 +794,9 @@ edilepifani@inwind.it
 
 刪除。
 
-
----
-### https://www.facebook.com/share/v/1ANRdWLGhK/
-
-*2026-12-23 08:25｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1ANRdWLGhK/
-
-
----
 ### 朋友的心聲～
 
 *2026-12-23 08:24｜Cofacts 真的假的（社群查核資料）*
-
-朋友的心聲～
 
 看到電視上，洪申翰聲稱儘快要給抗議遊行的外勞回應⋯⋯！那怎麼回應失能雇主的呼聲？真當萬應公？他真的跟外勞蟑螂裡應外合通吃？枉顧失能雇主及老人聲嘶力竭的呼求？
 
@@ -1074,21 +850,9 @@ https://www.facebook.com/share/v/1ANRdWLGhK/
 
 會不會有一天？外籍工請本勞做事。老闆換人。也許這一天會到來，只是沒有想到會這麼快！
 
-
----
-### https://youtube.com/shorts/NrWu9Q1bz7A?si=1fPgoF7_UXNrXf3z
-
-*2026-12-23 08:24｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/NrWu9Q1bz7A?si=1fPgoF7_UXNrXf3z
-
-
----
 ### 【Apple 帳戶安全通知】
 
 *2026-12-23 07:45｜Cofacts 真的假的（社群查核資料）*
-
-【Apple 帳戶安全通知】
 
 偵測到異常購買行為，請核對資訊：
 
@@ -1114,13 +878,9 @@ https://youtube.com/shorts/NrWu9Q1bz7A?si=1fPgoF7_UXNrXf3z
 
 支援中心客服Line：https://line.me/ti/p/~@100dtumh
 
-
----
 ### 台南人在光榮什麼⁉️
 
 *2026-12-23 07:42｜Cofacts 真的假的（社群查核資料）*
-
-台南人在光榮什麼⁉️
 
 日據時代，日本人強抓台灣婦女給日本兵洩慾，這些婦女可都是這一代台灣人的奶奶、阿嬤啊！
 
@@ -1162,8 +922,6 @@ https://youtube.com/shorts/NrWu9Q1bz7A?si=1fPgoF7_UXNrXf3z
 
 綠色執政掏空台灣，這是鐵的歷史！詐騙台灣就是有那種最不要臉的綠色🤬🤬🤬💩💩💩
 
-
----
 ### 14:32
 
 *2026-12-23 07:07｜Cofacts 真的假的（社群查核資料）*
@@ -1204,14 +962,10 @@ ozturkneyfel1@i... 》
 
 可能外洩。請盡快更新
 
-+
-
 訊息・SMS
 
 50
 
-
----
 ### 14:35
 
 *2026-12-23 07:07｜Cofacts 真的假的（社群查核資料）*
@@ -1244,18 +998,12 @@ ozturkneyfel1@i... 》
 
 Apple 支援官方客服
 
-LINE
-
 ID:@011hqywi
-
-+
 
 訊息・SMS
 
 50
 
-
----
 ### 14:31
 
 *2026-12-23 07:07｜Cofacts 真的假的（社群查核資料）*
@@ -1294,27 +1042,13 @@ NT$3,000 (35張)
 
 標記原因:消費模式落
 
-+
-
 訊息・SMS
 
 50
 
-
----
-### 青年一路與忠孝二路的國民市場，目前登革熱疫情非常嚴重，請避免到該區消費喔！
-
-*2026-12-23 07:02｜Cofacts 真的假的（社群查核資料）*
-
-青年一路與忠孝二路的國民市場，目前登革熱疫情非常嚴重，請避免到該區消費喔！
-
-
----
 ### 為什麼玻璃會被塑膠取代？科學家已在人類大腦與血液中，驗出「瓶裝水」的驚人殘留
 
 *2026-12-23 06:58｜Cofacts 真的假的（社群查核資料）*
-
-為什麼玻璃會被塑膠取代？科學家已在人類大腦與血液中，驗出「瓶裝水」的驚人殘留
 
 你有沒有想過兩個細思極恐的問題：為什麼安全無毒的玻璃容器，會在一夕之間全面被塑膠取代？
 
@@ -1346,21 +1080,9 @@ NT$3,000 (35張)
 
 \#微塑膠 #奈米塑膠 #瓶裝水真相 #玻璃與塑膠 #日常毒素 #大腦微塑膠 #血液污染 #拉曼光譜 #塑膠騙局 #石化工業 #食安真相 #健康警訊 #環境污染
 
-
----
-### https://www.facebook.com/share/r/1AQr4uMasg/
-
-*2026-12-23 06:53｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/1AQr4uMasg/
-
-
----
 ### 請注意，您必須在 2026/12/23 23:59 前聯絡 Apple 支援中心，以避免您的帳號ID遭到鎖定。
 
 *2026-12-23 06:02｜Cofacts 真的假的（社群查核資料）*
-
-請注意，您必須在 2026/12/23 23:59 前聯絡 Apple 支援中心，以避免您的帳號ID遭到鎖定。
 
 系統偵測到一筆疑似未經授權的購買行為，交易已被攔截，目前狀態為待確認。
 
@@ -1382,45 +1104,9 @@ https://www.facebook.com/share/r/1AQr4uMasg/
 
 【🚨 Apple ID 安全通知 🚨】
 
-
----
-### 請幫我看看這是真的還是假的：https://cofacts.tw/article/2hkrdb00g28qm
-
-*2026-12-23 05:56｜Cofacts 真的假的（社群查核資料）*
-
-請幫我看看這是真的還是假的：https://cofacts.tw/article/2hkrdb00g28qm
-
-
----
-### https://youtube.com/shorts/KZEMUD_1uMw?si=XeSCYGwzzOLCAhQ5
-
-*2026-12-23 05:52｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/KZEMUD_1uMw?si=XeSCYGwzzOLCAhQ5
-
-
----
-### https://www.facebook.com/share/v/1EKcV6ANxf/
-
-*2026-12-23 05:48｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1EKcV6ANxf/
-
-
----
-### https://www.facebook.com/share/v/1A6MdqerPG/
-
-*2026-12-23 05:47｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1A6MdqerPG/
-
-
----
 ### 幾十年前，兒童自閉症的發病率僅為萬分之一，如今卻驚人地飆升至每 31 名兒童中就有一位 。這背後的隱形殺手究竟是誰？
 
 *2026-12-23 05:39｜Cofacts 真的假的（社群查核資料）*
-
-幾十年前，兒童自閉症的發病率僅為萬分之一，如今卻驚人地飆升至每 31 名兒童中就有一位 。這背後的隱形殺手究竟是誰？
 
 2020 年《Springer Nature》報告指出，已有明確證據顯示人工食用色素危害兒童健康。
 
@@ -1430,21 +1116,9 @@ https://www.facebook.com/share/v/1A6MdqerPG/
 
 為了保護大腦發育，建議家長應避免讓孩子攝取藍色 1 號、紅色 40 號及黃色 5 號等人工色素 。￼
 
-
----
-### https://www.facebook.com/share/r/1N2jy6HktS/
-
-*2026-12-23 05:33｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/1N2jy6HktS/
-
-
----
 ### 婦女再就業計畫自主訓練獎勵
 
 *2026-12-23 05:28｜Cofacts 真的假的（社群查核資料）*
-
-婦女再就業計畫自主訓練獎勵
 
 上課116/1/23
 
@@ -1454,47 +1128,21 @@ https://www.facebook.com/share/r/1N2jy6HktS/
 
 報名115/12/16截止，報名要身分證影本及預繳3000，審核通過收到公文上課當天補繳7000，結訓證明後第一次獎勵政府補助2萬。
 
-
----
 ### 第一梯次11/29已經結訓每位姊妹學員都在昨日已經協助申請補助送件成功完成一個月內勞動部就會直接撥款到個人帳戶。
 
 *2026-12-23 05:28｜Cofacts 真的假的（社群查核資料）*
 
-第一梯次11/29已經結訓每位姊妹學員都在昨日已經協助申請補助送件成功完成一個月內勞動部就會直接撥款到個人帳戶。
-
 第二梯次12/29也已經協助送件楊梅就業站審核中，因為申請人數眾多就業站審核完成後，掛號寄出給申請者要一個月的時間。
 
-
----
 ### 本人協助郭老師辦理第三梯次，婦女自主訓練計畫，學習AI智能運用，健康管理職能培訓，預計2027年1月份上課1天8小時就可申請政府的補助2萬元，報名12月20日截…
 
 *2026-12-23 05:28｜Cofacts 真的假的（社群查核資料）*
 
 本人協助郭老師辦理第三梯次，婦女自主訓練計畫，學習AI智能運用，健康管理職能培訓，預計2027年1月份上課1天8小時就可申請政府的補助2萬元，報名12月20日截止，有想進一步了解可以與我聯絡填寫報名表。
 
-
----
-### 條件不限年齡學歷，只要離開職場180天沒有勞保的都可以申請，就算目前領、公、勞保月退的都有資格報名學習，不要錯失學習AI機會，政府預算用完就沒有補助。
-
-*2026-12-23 05:28｜Cofacts 真的假的（社群查核資料）*
-
-條件不限年齡學歷，只要離開職場180天沒有勞保的都可以申請，就算目前領、公、勞保月退的都有資格報名學習，不要錯失學習AI機會，政府預算用完就沒有補助。
-
-
----
-### https://twudeservit.online/?product_id=735&media_type=image&utm_placement=Facebo…
-
-*2026-12-23 05:05｜Cofacts 真的假的（社群查核資料）*
-
-https://twudeservit.online/?product_id=735&media_type=image&utm_placement=Facebook_Mobile_Reels&ad_id=120256531279290140&adset_id=120256531278500140&socname=CL26/1222-29&ad_name=735&utm_campaign=TW+WL
-
-
----
 ### @All恭喜今日完成企劃：奇奇の小天地同學
 
 *2026-12-23 04:55｜Cofacts 真的假的（社群查核資料）*
-
-@All恭喜今日完成企劃：奇奇の小天地同學
 
 善行年末企劃最新進度：
 
@@ -1512,29 +1160,15 @@ https://twudeservit.online/?product_id=735&media_type=image&utm_placement=Facebo
 
 歡迎想報名企劃或了解企劃的同學歡迎私訊執行長我，點擊下方添加執行長LINE好友報名卡位：
 
-
----
 ### 這是這次參加企劃獲利900萬，真的很謝謝執行長這次的幫忙，讓我有機會把一直放在心裡的事，慢慢變成可以開始做的事☺️如果你也對未來有所期待，有想實現的心願，有些事…
 
 *2026-12-23 04:52｜Cofacts 真的假的（社群查核資料）*
 
 這是這次參加企劃獲利900萬，真的很謝謝執行長這次的幫忙，讓我有機會把一直放在心裡的事，慢慢變成可以開始做的事☺️如果你也對未來有所期待，有想實現的心願，有些事還不知道從哪裡開始，真的很推薦找執行長聊聊😊以我自己的經驗，執行長是很願意傾聽，也會給一些很實在的建議😊真的非常感謝這個難得的圓夢機會，讓我更清楚接下來可以怎麼走，這次有機會往自己的夢想再靠近一步，我真的很珍惜，由衷謝謝執行長🙏
 
-
----
-### 新／要發1萬了！ 政院：明年1/20全民登記、1/26開領｜東森新聞 https://news.ebc.net.tw/news/politics/587083
-
-*2026-12-23 04:24｜Cofacts 真的假的（社群查核資料）*
-
-新／要發1萬了！ 政院：明年1/20全民登記、1/26開領｜東森新聞 https://news.ebc.net.tw/news/politics/587083
-
-
----
 ### 未滿 18 歲，
 
 *2026-12-23 04:22｜Cofacts 真的假的（社群查核資料）*
-
-未滿 18 歲，
 
 每個月領 5,000。
 
@@ -1622,13 +1256,9 @@ https://twudeservit.online/?product_id=735&media_type=image&utm_placement=Facebo
 
 是讓年輕人敢生。
 
-
----
 ### 《民進黨自殘式執政 讓台灣不斷陷入內耗》
 
 *2026-12-23 04:19｜Cofacts 真的假的（社群查核資料）*
-
-《民進黨自殘式執政 讓台灣不斷陷入內耗》
 
 德國總理梅爾茨十五日在G20談德國廢核，說全面退出核電是「和平時期相當罕見、對經濟資產的驚人摧毀」，風光電還撐不起工業基載，德國只好回頭蓋燃氣電廠，但三十七座核設施已經拆除，政策錯誤已難以逆轉。梅爾茨批評的是德國，沒有點名蔡英文，但台灣人聽來格外有感，因為民進黨執政十年，所做「自殘」之舉，何止非核家園一樁。
 
@@ -1646,13 +1276,9 @@ https://twudeservit.online/?product_id=735&media_type=image&utm_placement=Facebo
 
 德國至少願意承認廢核政策對國家資產造成的傷害；台灣的執政者卻習慣將政策錯誤包裝成改革，把施政失敗說成進步。台灣並非缺乏發展實力，而是不斷被自己的政策拆台。政府若連檢討自己的勇氣都沒有，繼續揮刀自殘，流失的將是國家競爭力，付出代價的則是全體人民。
 
-
----
 ### 立法院今天（12/22）
 
 *2026-12-23 04:08｜Cofacts 真的假的（社群查核資料）*
-
-立法院今天（12/22）
 
 三讀通過《病人自主權利法》2.0 了！🏥
 
@@ -1686,45 +1312,21 @@ https://twudeservit.online/?product_id=735&media_type=image&utm_placement=Facebo
 
 電子簽章上路進度。雖然新法開放以符合《電子簽章法》的電子文件存記預立醫療決定，但相關的身分驗證、簽署程序與資安規範仍授權衛福部另行訂定，實際線上申請入口需等衛福部發布配套後才會正式啟用￼
 
-
----
 ### 哎，也能理解行員的職責啦，我前兩年也被騙了一百多萬，那時候想學習股票，認識了一個老師，跟著她買進以後就后就石沉大海了，都怪我太笨了(sad Cony)不過沒事啦…
 
 *2026-12-23 03:55｜Cofacts 真的假的（社群查核資料）*
 
 哎，也能理解行員的職責啦，我前兩年也被騙了一百多萬，那時候想學習股票，認識了一個老師，跟著她買進以後就后就石沉大海了，都怪我太笨了(sad Cony)不過沒事啦，事情已經解決了，我跟櫃檯人員和警察說了是個誤會，事情經過是這樣子的，我不是前幾天參加古董行業交流會要買齊明博山刀幣嘛，然後今天過來領貨款給古董商，結果櫃檯人員問我領錢幹嘛，我說買刀幣，還問我認不認識對方什麽七七八八的，不讓我領，後面我就說是家裡裝潢，買家具，還要給工人薪水，需要現金，才同意給我辦理(panic)其實刀幣我們都去大盤商倉庫親眼看過了，而且古董收藏家、也是合作了好久的熟人，完全沒問題我才入手的！現在銀行辦理業務還是比較麻煩的，但是我還是有好好配合他們的，畢竟他們也是為了我好，你說對不對(joy Cony)
 
-
----
-### https://youtube.com/shorts/SB088zZgri0?si=DoxYNWtk_1ieY5Gm
-
-*2026-12-23 03:52｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/SB088zZgri0?si=DoxYNWtk_1ieY5Gm
-
-
----
 ### 【全鋒道路救援】邀您填1分鐘滿意度問卷https://tms.tw/s/kr3mg8uc 有機會獲得機場接送$500折抵券。也歡迎您加入全鋒道路救援LINE好友…
 
 *2026-12-23 03:38｜Cofacts 真的假的（社群查核資料）*
 
 【全鋒道路救援】邀您填1分鐘滿意度問卷https://tms.tw/s/kr3mg8uc 有機會獲得機場接送$500折抵券。也歡迎您加入全鋒道路救援LINE好友bsms.tw/QCvVGd
 
-
----
-### https://www.facebook.com/share/v/1N1aQCgiXu/
-
-*2026-12-23 03:15｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1N1aQCgiXu/
-
-
----
 ### 只是把家裡的食鹽換一罐，全球每年竟然能挽救近三百萬人的生命。
 
 *2026-12-23 02:16｜Cofacts 真的假的（社群查核資料）*
-
-只是把家裡的食鹽換一罐，全球每年竟然能挽救近三百萬人的生命。
 
 現代人鈉吃太多，鉀卻太少，血管就像長期高壓的水管，超載運轉。
 
@@ -1740,103 +1342,9 @@ https://www.facebook.com/share/v/1N1aQCgiXu/
 
 台灣癌症臨床研究發展基金會
 
-www.tccf.org.tw
-
-
----
-### https://www.facebook.com/share/r/1QMmoxgqQy/
-
-*2026-12-23 01:50｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/1QMmoxgqQy/
-
-
----
-### https://www.threads.com/share/IpOFA606j
-
-*2026-12-23 01:26｜Cofacts 真的假的（社群查核資料）*
-
-https://www.threads.com/share/IpOFA606j
-
-
----
-### 提醒大家自己檢查一下LINE當初設定是否有綁定電話號碼？否則12月31號起LINE帳號就會被刪除，會比較麻煩。
-
-*2026-12-23 01:17｜Cofacts 真的假的（社群查核資料）*
-
-提醒大家自己檢查一下LINE當初設定是否有綁定電話號碼？否則12月31號起LINE帳號就會被刪除，會比較麻煩。
-
-
----
-### https://www.facebook.com/share/v/1MMfUTEHBG/
-
-*2026-12-23 00:51｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1MMfUTEHBG/
-
-
----
-### https://youtube.com/shorts/18ojsbHwdPc?si=0u_7g2Df1ksg7vCz
-
-*2026-12-23 00:48｜Cofacts 真的假的（社群查核資料）*
-
-https://youtube.com/shorts/18ojsbHwdPc?si=0u_7g2Df1ksg7vCz
-
-
----
-### https://www.facebook.com/share/1HMGdpXzSm/
-
-*2026-12-23 00:43｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/1HMGdpXzSm/
-
-
----
-### https://www.facebook.com/share/v/1FVfuXPYX5/
-
-*2026-12-23 00:38｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/v/1FVfuXPYX5/
-
-
----
-### https://allnewsspotter.com/search?chid=79825&click_id=default&pb=0&sid=599884657…
-
-*2026-12-23 00:29｜Cofacts 真的假的（社群查核資料）*
-
-https://allnewsspotter.com/search?chid=79825&click_id=default&pb=0&sid=5998846576&pixel_id=1017227290063993&from_block=1&ref_article_title=%E5%9C%8B%E7%AB%8B%E7%A9%BA%E4%B8%AD%E5%A4%A7%E5%AD%B8%E5%B0%
-
-
----
-### https://allnewsspotter.com/ak-twzh-1b2c0d32512c4a4199fd6f946c289b73-950da584?cam…
-
-*2026-12-23 00:29｜Cofacts 真的假的（社群查核資料）*
-
-https://allnewsspotter.com/ak-twzh-1b2c0d32512c4a4199fd6f946c289b73-950da584?campaign_id=120248011940240088&adset_id=120248011940860088&ad_id=120248011945340088&campaign_name=AK-flw-TW-29040-guoli-kon
-
-
----
-### https://www.youtube.com/shorts/ta21JyRswaE?is=mmERY1DOdxYAGBg
-
-*2026-12-23 00:05｜Cofacts 真的假的（社群查核資料）*
-
-https://www.youtube.com/shorts/ta21JyRswaE?is=mmERY1DOdxYAGBg-
-
-
----
-### https://www.facebook.com/share/r/1AKLEjrDw9/?mibextid=wwXIfr
-
-*2026-12-23 00:05｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/1AKLEjrDw9/?mibextid=wwXIfr
-
-
----
 ### sodapowder2810小時
 
 *2026-12-22 23:44｜Cofacts 真的假的（社群查核資料）*
-
-sodapowder2810小時
 
 追蹤
 
@@ -1876,13 +1384,9 @@ sodapowder2810小時
 
 趨勢話題 衛福部研議事後避孕藥雙軌制·2千則貼文>
 
-
----
 ### 各位同學大家好！
 
 *2026-12-22 23:44｜Cofacts 真的假的（社群查核資料）*
-
-各位同學大家好！
 
 本人蘇麗華
 
@@ -1916,8 +1420,6 @@ sodapowder2810小時
 
 謝謝大家！
 
-
----
 ### 7:38
 
 *2026-12-22 23:39｜Cofacts 真的假的（社群查核資料）*
@@ -1974,23 +1476,9 @@ $
 
 = ww2a.wwwi1.top è
 
-
----
-### https://www.ey.gov.tw/Page/9277F759E41CCD91/cfd7eebe-758c-414a-a412-84dec2262cd6
-
-*2026-12-22 22:40｜Cofacts 真的假的（社群查核資料）*
-
-https://www.ey.gov.tw/Page/9277F759E41CCD91/cfd7eebe-758c-414a-a412-84dec2262cd6
-
-
----
 ### 06:02
 
 *2026-12-22 22:04｜Cofacts 真的假的（社群查核資料）*
-
-LINE
-
-+
 
 ③threads
 
@@ -2014,17 +1502,9 @@ AI 內容
 
 Ө
 
-+
-
-☑
-
-
----
 ### 2013.12.06 | 立法院第8屆第4會期議案
 
 *2026-12-22 18:02｜Cofacts 真的假的（社群查核資料）*
-
-2013.12.06 | 立法院第8屆第4會期議案
 
 「死刑減為無期徒刑」草案
 
@@ -2148,13 +1628,9 @@ AI 內容
 
 註:(國)為中國國民黨、(親)為親民黨,均依2013年12月提案當時之立法院黨籍標示;該草案最終未三讀通過。
 
-
----
 ### “当年因𤔡覚得⾹港𣎴⾃甶, ⽽離䦕⾹港的廃靑, 第⼀惨的是去⿁島”
 
 *2026-12-22 16:20｜Cofacts 真的假的（社群查核資料）*
-
-“当年因𤔡覚得⾹港𣎴⾃甶, ⽽離䦕⾹港的廃靑, 第⼀惨的是去⿁島”
 
 觧釋⼀下𤔡什麽第⼀惨
 
@@ -2184,13 +1660,9 @@ AI 內容
 
 好吧, 你就說, 惨𣎴惨 😂
 
-
----
 ### 《法淨水》
 
 *2026-12-22 15:44｜Cofacts 真的假的（社群查核資料）*
-
-《法淨水》
 
 去農藥蔬果潔淨乳
 
@@ -2206,16 +1678,6 @@ AI 內容
 
 商品詳情及訂購連結
 
-
----
-### https://line.me/ti/g2/hqA0kJ_RWMis5Kf41kndMQ5xLdLBL9FGilRRHg?utm_source=invitati…
-
-*2026-12-22 14:08｜Cofacts 真的假的（社群查核資料）*
-
-https://line.me/ti/g2/hqA0kJ_RWMis5Kf41kndMQ5xLdLBL9FGilRRHg?utm_source=invitation&utm_medium=link_copy&utm_campaign=default
-
-
----
 ### 22:03
 
 *2026-12-22 14:06｜Cofacts 真的假的（社群查核資料）*
@@ -2269,5 +1731,3 @@ N
 獎勵
 
 我的
-
-=

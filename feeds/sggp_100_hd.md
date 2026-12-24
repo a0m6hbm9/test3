@@ -18,8 +18,6 @@
 
 標籤：陈锦秀、王沪宁、越南党中央书记处常务书记、中国全国政协主席、越中关系、整党建党、精简机构、越南党十四大、二十届五中全会、越南共产党博物馆
 
-
----
 ### 党中央宣教部部长郑文决会见中国广东省委宣传部部长胡劲军
 
 *2026-12-24 06:56*
@@ -42,8 +40,6 @@
 
 標籤：郑文决、胡劲军、越中、中国广东、APEC
 
-
----
 ### 党中央总书记、国家主席苏林主持召开党中央完善法律制度指委会第二次会议
 
 *2026-12-23 20:31*
@@ -60,7 +56,7 @@
 
 关于法律规范性文件体系全面梳理结果及总体处理方案，指委会要求抓紧落实梳理结果，强化主要负责人责任；大力创新思维，坚决摒弃“管不了就禁”的思维。梳理结果必须进行标准化。对相互矛盾、重叠、存在不足及不符合实际情况的规定的处理工作必须在2027年内基本完成。推动从被动接收反映向主动早发现、及时疏通法律堵点转变；加强数字技术应用并严格执行《法律规范性文件颁布法》。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/potal-tong-bi-thu-chu-tich-nuoc-to-lam-chu-tri-phien-hop-thu-hai-ban-chi-dao-trung-uong-ve-hoan-thien-the-che-va-thuc-thi-phap-luat-1-5175-9241.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>potal-tong-bi-thu-chu-tich-nuoc-to-lam-chu-tri-phien-hop-thu-hai-ban-chi-dao-trung-uong-ve-hoan-thien-the-che-va-thuc-thi-phap-luat-1.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/potal-tong-bi-thu-chu-tich-nuoc-to-lam-chu-tri-phien-hop-thu-hai-ban-chi-dao-trung-uong-ve-hoan-thien-the-che-va-thuc-thi-phap-luat-1-5175-9241.jpg?w=1200&ssl=1&quality=75"></div>
 
 会议现场。图自越通社
 
@@ -76,8 +72,6 @@
 
 標籤：越南、党中央总书记、国家主席、苏林、党中央完善法律制度指委会（指委会）、法律规范性文件颁布法、政府总理、黎明兴、国会主席、陈青敏
 
-
----
 ### 胡志明主席首次踏上法国土地115周年纪念活动在法国马赛举行
 
 *2026-12-24 06:00｜据《越通社》*
@@ -96,7 +90,7 @@
 
 越裔法国人金·戈蒂埃： “我真的非常高兴，看到一段历史重新焕发生机。我原以为人们已经忘记了这些历史，因为在法国，人们很少提及这些故事。我身上承载着两种文化，始终与越南保持着深厚的联系。我的母系祖先曾在那里生活。我正在办理申请越南国籍的手续，并希望未来能够回到越南长期生活。”
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bwvvopqi/2026_12_23/chu-tich-ho-chi-minh-tai-phap-2-1359-1958.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>chu_tich_ho_chi_minh_tai_phap_2.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bwvvopqi/2026_12_23/chu-tich-ho-chi-minh-tai-phap-2-1359-1958.jpg?w=1200&ssl=1&quality=75"></div>
 
 越南驻法国大使郑德海（左）与《马赛报》社长莱奥·皮尔盖特在《马赛报》日报社门前举行的胡志明主席献花纪念仪式上（图：越通社）
 
@@ -108,8 +102,6 @@
 
 標籤：胡志明主席、法国马赛、阮必成、马赛报、La Marseillaise、革命生涯、胡志明、越法友谊
 
-
----
 ### 六部法律将于2027年1月1日起生效：简化程序、提升管理效能
 
 *2026-12-23 23:00*
@@ -132,8 +124,6 @@
 
 標籤：越南法律、2027年1月1日起生效法律、分权授权、简化行政审批程序、国家管理、公证法、法律援助法、宗教信仰法、企业所得税法、非农业用地使用税法
 
-
----
 ### 胡志明市为从泰国接收12只赤颈鹤创造便利
 
 *2026-12-23 20:00｜瑞宇—光荣*
@@ -148,7 +138,7 @@
 
 胡志明市高度重视此次接收12只赤颈鹤，并期待此举为越南与泰国此前共同开展的赤颈鹤保护计划注入新动力，推动该计划迈上新台阶。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Ftiep-nhan-seu-dau-do-1-4239-5017.jpg&q=75"></div><p align="center"><em>tiep-nhan-seu-dau-do-1.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Ftiep-nhan-seu-dau-do-1-4239-5017.jpg&q=75"></div>
 
 胡志明市人委会主席黎国峰向泰国国防部部长助理沃拉蓬·胶威集中将赠送纪念品。图：越勇
 
@@ -158,7 +148,7 @@
 
 “胡志明市将继续密切配合并扶助同塔省照料这12只赤颈鹤，逐步将禽鸟白千层国家公园打造成为九龙江平原地区自然保护参观与学习基地。”胡志明市人委会主席黎国峰强调。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Ftiep-nhan-seu-dau-do-2-7736-6404.jpg&q=75"></div><p align="center"><em>tiep-nhan-seu-dau-do-2.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Ftiep-nhan-seu-dau-do-2-7736-6404.jpg&q=75"></div>
 
 胡志明市领导与泰国代表团合影留念。图：越勇
 
@@ -170,8 +160,6 @@
 
 標籤：胡志明市人委会主席、黎国峰、泰国国防部部长助理、沃拉蓬·胶威集、同塔省人委会副主席、阮福善、赤颈鹤、越泰建交50周年、泰国国防部代表团访越、同塔省禽鸟白千层国家公园
 
-
----
 ### 26队参加堤岸HTV国际龙狮锦标赛
 
 *2026-12-22 13:49｜更新：2026-12-22 17:13｜心雨*
@@ -184,20 +172,18 @@
 
 堤岸HTV国际龙狮锦标赛已逐渐发展成为规模较大、影响广泛的传统体育文化活动。赛事旨在迎接新春佳节，同时为各地龙狮队伍提供交流经验、切磋技艺的平台。今年赛事竞争预计更加激烈，经过两天的初赛角逐后，将选出表现优秀的队伍晋级决赛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_22%2F1000074863-4661-7709.jpg&q=75"></div><p align="center"><em>1000074863.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_22%2F1000074863-4661-7709.jpg&q=75"></div>
 
 市龙狮协会主席、穗城会馆理事长卢耀南鼓励各队。图：心雨
 
 据悉，决赛阶段还将邀请3支外国龙狮队伍前来参赛，与国内优秀队伍同场竞技，为观众呈现一场精彩纷呈的国际龙狮文化盛会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_22%2F1000074864-7365-9768.jpg&q=75"></div><p align="center"><em>1000074864.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_22%2F1000074864-7365-9768.jpg&q=75"></div>
 
 各队参加初赛抽签。图：心雨
 
 標籤：市龙狮协会、穗城会馆理事长卢耀南、梅花桩、龙狮艺术、26队、初赛、堤岸HTV国际龙狮锦标赛、胡志明市体育师范大学、胡志明市、林同
 
-
----
 ### 企业加速冲刺，越南2026年出口额有望达到6000亿美元
 
 *2026-12-24 04:14*
@@ -214,7 +200,7 @@
 
 农林水产品方面，前11个月出口额达701亿美元，同比增长9.5%。值得注意的是，前11个月蔬果出口额达近92亿美元，同比增长18.4%。预计全年有望达到或超过100亿美元，其中，榴莲继续发挥主力作用。据越南咖啡与可可协会预计，2026年越南咖啡出口量约180万吨，创汇超80亿美元。今年最后一个月水产品出口额有望保持在10亿美元左右，推动全年出口额达到约125亿美元，较2025年增长近11%。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_23/1000075012-878-8958.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1000075012.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_23/1000075012-878-8958.jpg?w=1200&ssl=1&quality=75"></div>
 
 纺织服装业预计2026年出口额将达480亿美元。图自越通社
 
@@ -228,8 +214,6 @@
 
 標籤：东盟市场、越南出口、进出口贸易、出口额、国际贸易、水产品出口、美国市场、欧盟市场、中国市场、越南工贸部
 
-
----
 ### APEC 2027：数字化体验提升富国岛旅游价值
 
 *2026-12-24 02:10*
@@ -258,7 +242,7 @@ Visit Vietnam打造数字旅游入口
 
 在APEC 2027期间，Visit Vietnam有望成为服务国际代表和游客的数字入口，提供从信息查询、行程规划到服务预订的全流程支持。游客可查询越南和富国的旅游信息，通过官方系统了解电子签证办理指南，并利用多语言人工智能助手获取个性化建议。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_23/1000075006-3753-4164.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1000075006.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_23/1000075006-3753-4164.jpg?w=1200&ssl=1&quality=75"></div>
 
 富国岛跻身2026年十大热门度假岛屿 图自越通社
 
@@ -274,8 +258,6 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 標籤：越南旅游业、国际游客、旅游支柱产业、富国岛、亚太经合组织、旅游基础设施、旅游产品、文化体验、民族特色、旅游发展
 
-
----
 ### 美国总统警报芯片出口法案或引发严重后果
 
 *2026-12-23 21:21｜明珠*
@@ -294,8 +276,6 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 標籤：美国、总统、中国、人工智能、芯片、英伟达（Nvidia）、特朗普、农产品、华盛顿
 
-
----
 ### 逾4000条档案信息助力搜寻烈士遗骸
 
 *2026-12-23 20:40｜永春*
@@ -320,8 +300,6 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 標籤：各国家储存中心、胡志明市、黎氏莲公园、国家文书与储存局、邓青松、烈士遗骸、搜寻、归集和身份鉴定工作、烈士集体墓、广治省
 
-
----
 ### 越南与日本第十二次国防政策对话在胡志明市举行
 
 *2026-12-23 20:20*
@@ -344,8 +322,6 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 標籤：越南、日本、越日第十二次国防政策对话、越日全面战略伙伴关系、国防部、阮长胜上将、日本防卫审议官安藤敦史（Ando Atsushi）、2027—2030年周期东盟防长扩大会议（ADMM+）、第二次越日外交和国防副部长级对话（2+2对话）、胡志明市
 
-
----
 ### 越南TCL向“点亮信念、刻苦上学”计划捐赠30台55英寸电视
 
 *2026-12-23 20:15｜更新：2026-12-23 20:15｜越娥*
@@ -380,8 +356,6 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 標籤：胡志明市、《西贡解放报》、裴氏红霜、越南TCL智能电子有限责任公司（简称越南TCL）、“点亮信念、刻苦上学”计划、55英寸电视、陈玲（Chen Ling）、教室、电子图书馆
 
-
----
 ### 泽连斯基总统：俄军对乌克兰发动大规模袭击
 
 *2026-12-23 19:47｜王晋燕*
@@ -390,12 +364,8 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 <div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_20/metfone-2405-6647.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
 
-越南军队电信集团柬埔寨公司动工建设超6000万美元数据中心
-
 標籤：泽连斯基、总统、乌克兰、俄罗斯、俄军、基辅市、第聂伯罗彼得罗夫斯克州、波尔塔瓦州、切尔卡瑟州、袭击
 
-
----
 ### 工商部为企业纾解原产地证书（C/O）签发堵点
 
 *2026-12-23 19:19｜福厚*
@@ -416,8 +386,6 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 標籤：工商部、越南、原产地证书（C/O）、政府的第449号《议定》、外贸管理法、反倾销税、反补贴税、关税配额、海关机构、欺诈行为
 
-
----
 ### 阮仲义大将：建设坚强、现代化的全民国防
 
 *2026-12-23 17:00｜更新：2026-12-23 21:19｜文明、孟胜*
@@ -430,7 +398,7 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 第七军区党委书记、政委陈荣玉中将主持会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2F1-img-0382-2584-8818-5613-8627.jpg&q=75"></div><p align="center"><em>1-img-0382-2584-8818.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2F1-img-0382-2584-8818-5613-8627.jpg&q=75"></div>
 
 阮仲义大将在会上发表指导讲话。图：孟胜
 
@@ -456,7 +424,7 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 胡志明市市委书记陈留光在会上发言时建议，第七军区党委领导和指导乡级军事党委进一步加强与地方党委、政府的协调配合，积极参与落实地方各项工作任务，为构建高效能、强效力、高效率的两级地方政府作出贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2F3-dvd-4443-3277-1554-8481-9317.jpg&q=75"></div><p align="center"><em>3-dvd-4443-3277-1554.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2F3-dvd-4443-3277-1554-8481-9317.jpg&q=75"></div>
 
 胡志明市市委书记陈留光在会上发言。图：文明
 
@@ -468,8 +436,6 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 標籤：胡志明市、市委书记、陈留光、阮仲义大将、第七军区党委、越南人民军总政治局、黎春世中将、林同省、省委书记、依·清河·尼埃·克（Y Thanh Hà Niê Kđăm）
 
-
----
 ### 黎国明同志蝉联越南新闻工作者协会主席
 
 *2026-12-23 10:48｜更新：2026-12-23 16:23｜杜忠-阮享*
@@ -486,8 +452,6 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 標籤：黎国明、越南新闻工作者协会、全国代表大会、执委会、检查委员会、中央宣教部、人民报、劳动报
 
-
----
 ### 金条价格下跌100万元后维持在每两1亿3450万元
 
 *2026-12-23 11:19｜更新：2026-12-23 17:08｜海燕*
@@ -500,7 +464,7 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 对于金条，开盘前，DOJI、PNJ和宝信孟海的挂牌价均为每两1亿3050万至1亿3450万元，宝信明珠和富贵的买入价则低50万元，为每两1亿3000万元。在胡志明市，媚红金店昨日收盘价为每两1亿3270万至1亿3420万元，买卖价格各下调100万元；该店买入价仍比SJC高220万元，卖出价低30万元，买卖价差仅为每两150万元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_23%2F2312giavangsjc-2832-865.jpeg&q=75"></div><p align="center"><em>2312giavangsjc.jpeg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_23%2F2312giavangsjc-2832-865.jpeg&q=75"></div>
 
 西贡金银宝石公司（SJC）公布的黄金价格牌。截图
 
@@ -508,8 +472,6 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 標籤：金条价格、西贡金银宝石公司、买入价、卖出价、金戒指、宝信明珠、富贵集团、媚红金店、国际市场、现货金价
 
-
----
 ### 美元汇率今日（12月23日）全面下跌
 
 *2026-12-23 09:45｜更新：2026-12-23 18:02*
@@ -530,8 +492,6 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 標籤：汇率、美元、人民币、越南盾、越南国家银行、美元汇率、人民币汇率、BIVD、商业银行
 
-
----
 ### 南部炎热，北部转冷
 
 *2026-12-23 09:02｜更新：2026-12-23 14:28｜富文*
@@ -556,8 +516,6 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 標籤：南部天气、胡志明市、北部严寒、东北季风、季节性、气温回升、强降雨、雷雨、霜冻
 
-
----
 ### 2027年越南预计有822.9万吨商品大米可供出口
 
 *2026-12-23 07:00｜更新：2026-12-23 10:59*
@@ -582,8 +540,6 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 標籤：商品大米、出口、农业与环境部、工商部、九龙江平原、水稻、国内消费、优质米、香米、糯米
 
-
----
 ### 胡志明市领导向困难劳动工人赠送春节慰问品
 
 *2026-12-22 13:29｜更新：2026-12-23 09:42｜文明、秋怀*
@@ -622,8 +578,6 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 標籤：胡志明市、市委书记、陈留光、市人委会、黎国峰、劳动工人、春节慰问品、裴氏秋莱、杜忠辉、慰问金
 
-
----
 ### 胡志明市市委副书记文氏白雪颁授干部任免《决定》
 
 *2026-12-23 18:38｜锦雪*
@@ -648,8 +602,6 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 標籤：胡志明市、文氏白雪、阮玉忠、胡志明市各大学、高等院校、干部工作《决定》、胡志明市发展研究委员会、市委办公厅
 
-
----
 ### 2026年胡志明市国际音乐节启幕 预计吸引逾20万人次
 
 *2026-12-23 18:18*
@@ -666,7 +618,7 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 在阮惠步行街的国际灵感新星舞台上，韩国独立乐队Frankly、THE FIX将与越南青年艺人同台演出。总导演、音乐人辉俊表示，艺人之间的交流有助于进一步丰富城市的音乐生活。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_23/ban-nhac-han-quoc-9576-8877.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>ban-nhac-han-quoc.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_23/ban-nhac-han-quoc-9576-8877.jpg?w=1200&ssl=1&quality=75"></div>
 
 韩国乐队GUGU。图自组委会
 
@@ -678,8 +630,6 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 標籤：胡志明市第六届国际音乐节、2026年HOZO音乐节、世界音乐之城、文化艺术活动、免费大型音乐会、黎利大道、阮惠步行街、国际艺人、韩国乐队、越韩音乐文化合作
 
-
----
 ### 越南与奥地利加强科技创新合作
 
 *2026-12-23 17:37*
@@ -700,8 +650,6 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 標籤：双边关系、科技外交、越奥科技论坛、人工智能、半导体、网络安全、量子技术、科研机构、技术转让
 
-
----
 ### 500个昼夜行动：DPAA承诺加大对越搜寻烈士遗骸支持力度
 
 *2026-12-23 17:18*
@@ -720,8 +668,6 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 標籤：越南、500个昼夜行动、美国国防部战俘与失踪人员统计署（DPAA）、美国、越美全面战略伙伴关系、凯利·麦基格、华盛顿、搜寻战争失踪军人、国防部、潘文江
 
-
----
 ### 韩国公布公共机构迁移计划：174家机构将迁离首尔
 
 *2026-12-23 16:36*
@@ -730,12 +676,8 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 <div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_20/metfone-2405-6647.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
 
-越南军队电信集团柬埔寨公司动工建设超6000万美元数据中心
-
 標籤：韩国银行、韩国、韩国政府、就业岗位、迁址、世宗市、大韩贸易投资振兴公社(KOTRA)、首尔、大田市、釜山市
 
-
----
 ### 铁路部门推出最高80%春节火车票优惠并增投2万7000个席位
 
 *2026-12-23 16:16｜碧娟*
@@ -752,7 +694,7 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 具体是，节前的编号TN3、TN5列车及节后的编号TN4、TN6列车的河内—西贡全程及往返票价大幅下调，座票每张仅为49万4000元，4人包厢卧铺票每张仅为77万7000元，较对应高峰方向票价低约77%至80%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2F1-ve-tau-7030-5428-7695-8539.jpg&q=75"></div><p align="center"><em>1-ve-tau-7030-5428.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2F1-ve-tau-7030-5428-7695-8539.jpg&q=75"></div>
 
 乘客在河内火车站购买火车票。图：红绒
 
@@ -772,8 +714,6 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 標籤：2027丁未年春节、铁路部门、越南国家铁路集团表、优惠政策、票价、西贡—芽庄列车、西贡—三圻列车、河内—荣市列车、河內至西贡列车、售罄
 
-
----
 ### 胡志明市迈向发展绿色、可持续农业生产
 
 *2026-12-23 15:59｜德忠*
@@ -786,7 +726,7 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 胡志明市人委会副主席裴明盛在会上发表时，表扬胡志明市农民协会2026年取得的突出成果。他强调，必须将农业、农民和农村纳入全市总体规划及发展战略。应正确认识农业空间在经济、生态、环境、文化及保障粮食安全等方面的作用和价值。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Fhoi-nong-nghiep-1-1891-3912.jpg&q=75"></div><p align="center"><em>hoi-nong-nghiep-1.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Fhoi-nong-nghiep-1-1891-3912.jpg&q=75"></div>
 
 胡志明市人委会副主席裴明盛表扬胡志明市农民协会2026年取得的突出成果。图：德忠
 
@@ -798,8 +738,6 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 標籤：胡志明市、胡志明市农民协会、工作总结会议、绿色农业、农村发展、农业生态环境、现代化农业生产、合作社、农民生计转型
 
-
----
 ### 2027 APEC“越南年：南非专家高度评价越南增长动力与东道主作用
 
 *2026-12-23 15:03*
@@ -822,8 +760,6 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 標籤：越南、亚太经合组织、APEC、经济增长、国内生产总值、购买力平价、基础设施、劳动生产率、制造业、电子产业
 
-
----
 ### TikTok账号“三煌（封杀）”运营者被起诉与暂拘
 
 *2026-12-23 19:44｜阮新*
@@ -832,7 +768,7 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 12月23日，胡志明市公安厅通报称，该厅调查警察机构已对犯下“非法提供或使用计算机网络、电信网络信息”罪名的TikTok账号“三煌（封杀）” (“Tam Hoàng (Phong Sát)”）运营者范鸿峰（1979年出生，常住在西宁省隆干乡，现居住在胡志明市茉莉园坊）作出嫌犯起诉《决定》并执行暂拘令。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2F1-cong-an-tphcm-bat-chu-tai-khoan-tiktok-tam-hoang-phong-sat-1-7196-5809-9354-9100-5271-163.jpg&q=75"></div><p align="center"><em>1-cong-an-tphcm-bat-chu-tai-khoan-tiktok-tam-hoang-phong-sat-1-7196-5809-9354-9100.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2F1-cong-an-tphcm-bat-chu-tai-khoan-tiktok-tam-hoang-phong-sat-1-7196-5809-9354-9100-5271-163.jpg&q=75"></div>
 
 胡志明市公安厅依法对范鸿峰作出起诉并暂拘。图：胡志明市公安厅提供
 
@@ -842,7 +778,7 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 警方调查核实，自2024年起，范鸿峰建立并运营上述账号，陆续发布多条视频打造“江湖老大”形象，企图令他人产生畏惧心理。截至警方核查时，该账号已积累逾2万2400名粉丝，累计有22万3200次点赞。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2F2-cong-an-tphcm-bat-chu-tai-khoan-tiktok-tam-hoang-phong-sat-3-3118-5668-3064-421.jpg&q=75"></div><p align="center"><em>2-cong-an-tphcm-bat-chu-tai-khoan-tiktok-tam-hoang-phong-sat-3-3118-5668.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2F2-cong-an-tphcm-bat-chu-tai-khoan-tiktok-tam-hoang-phong-sat-3-3118-5668-3064-421.jpg&q=75"></div>
 
 公安正对范鸿峰录取口供，为调查工作服务。图：胡志明市公安厅提供
 
@@ -852,8 +788,6 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 標籤：胡志明市、公安部、胡志明市公安厅、刑警科、网络空间、违法犯罪活动、网络黑帮、网络巡查、排查整治、严厉打击
 
-
----
 ### 涉嫌受贿逾1220亿元及50万美元，原春和坊人委会副主席被起诉并拘押
 
 *2026-12-23 10:59｜阮新*
@@ -878,8 +812,6 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 標籤：陈氏蓉、范明俊、胡志明市公安厅、刑事警察、胡志明市、春和坊、黎明俊英、原坊人委会副主席、行政手续
 
-
----
 ### 从受理犯罪线索环节起严格监督 防止冤假错案
 
 *2026-12-21 15:10｜锦娘-双梅*
@@ -892,7 +824,7 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 胡志明市市委常务副书记阮文得在会上致辞时表示，在工作量大、辖区广、组织架构有多项调整的条件下，本市检察部门团结一心，主动创新领导和调度方式，取得了诸多积极成果。其中最为突出的是，完成全部139项工作指标，行使公诉权、监督侦查、起诉、审判的工作得到加强，对100%的刑事案件自立案起即开展检察监督；追诉阶段结案率达97.16%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2F2aoborl1jbe2x7eiamxrktydyfhppyrmxea7uqa8-4895-124.jpg&q=75"></div><p align="center"><em>pho-bi-thu-thuong-truc-thanh-uy-tphcm-nguyen-van-duoc-trao-bang-khen.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2F2aoborl1jbe2x7eiamxrktydyfhppyrmxea7uqa8-4895-124.jpg&q=75"></div>
 
 ﻿胡志明市市委常务副书记阮文得向市人民检察院院长黎文东颁发政府总理奖状。图：越勇
 
@@ -900,7 +832,7 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 阮文得副书记建议市检察部门继续加强党对检察工作的领导，贯彻并具体化各项主张与决议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2F2aoborl1jmej8agek7nlbfjkfhafpomo3usj4zyw-8048-1030.jpg&q=75"></div><p align="center"><em>-anh-viet-dung.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2F2aoborl1jmej8agek7nlbfjkfhafpomo3usj4zyw-8048-1030.jpg&q=75"></div>
 
 与会代表。图：越勇。
 
@@ -912,8 +844,6 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 標籤：胡志明市人民检察院、检察工作、工作指标、公诉权、刑事案件、起诉阶段、社会发展目标、法律环境、司法活动、犯罪线索
 
-
----
 ### 西贡银庭——打造难忘的年终聚餐空间
 
 *2026-12-17 09:55*
@@ -946,8 +876,6 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 標籤：西贡银庭、中华餐厅、传统粤菜、手工点心及潮州手切鲜牛肉火锅闻名、手工点心、潮州手切鲜牛肉、鲜牛肉火锅、火锅闻名、预订生日宴、寿包寓意吉祥
 
-
----
 ### 越捷航空荣膺“2026年全球增长最快的航空公司品牌”
 
 *2026-12-15 16:34*
@@ -962,13 +890,13 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 目前，越捷航空正持续拓展国际航线版图，不断加大在运营能力、技术创新及多元化服务方面的投入。公司接连斩获多项国际权威大奖，包括世界旅游大奖（World Travel Awards）颁发的“2026年亚洲领先航空品牌”、亚太航空中心（CAPA）授予的“亚洲年度低成本/混合型航空公司”，以及《世界商业展望》（World Business Outlook）颁发的2026年投资者关系与企业财务战略双料全球大奖。此外，越捷航空还连续多年获评“全球最安全航空公司”之一。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_15%2Fvvvvvv3-9401-1900.jpg&q=75"></div><p align="center"><em>vvvvvv3.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_15%2Fvvvvvv3-9401-1900.jpg&q=75"></div>
 
 越捷航空的可持续发展战略再次获得国际认可，在台湾地区举办的 “ESG交通可持续发展奖” 评选中荣膺金奖
 
 谈及越捷航空在国际市场的发展战略及品牌价值提升路径，越捷航空首席执行官阮青山表示：“越捷航空正致力于转型成为一家全球化的混合型航空公司（Hybrid Airline），将高性价比优势与多元化、高品质的飞行体验有机结合。我们坚定推进国际航线网络拓展、现代化机队投资及数字化转型战略，并持续提升服务品质。这不仅是推动业务增长的坚实基础，更有助于构建可持续的品牌价值，赢得全球旅客及合作伙伴的信赖。凭借累计服务逾3亿人次旅客所积累的信任，越捷航空将继续在世界范围内连接各地目的地，承载机遇、梦想与未来。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_15%2Fvvvvvv1-3921-9566.jpg&q=75"></div><p align="center"><em>VVVVVV1.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_15%2Fvvvvvv1-3921-9566.jpg&q=75"></div>
 
 越捷航空现代化机队
 
@@ -976,8 +904,6 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 標籤：越捷航空、2026年全球增长最快的航空公司品牌、Vietjet、中荣膺金奖、ESG交通可持续发展奖、ESG Transport Sustainability Award、亚洲领先航空品牌、Hybrid Airline
 
-
----
 ### 节庆美馔 —— 在 Noi 特选菜单跨年盛宴尽享节庆风味
 
 *2026-12-03 10:01*
@@ -994,14 +920,12 @@ The Grand Festive Menu 节庆菜单专为新年晚宴设计，以鸡尾酒配无
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_03%2Fscreenshot-2026-12-01-165422-7689-2733.png&q=75"></div><p align="center"><em>Screenshot 2026-12-01 165422.png</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_03%2Fdocument2-page-0001-1964-1601.jpg&q=75"></div><p align="center"><em>Document2_page-0001.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_03%2Fdocument2-page-0001-1964-1601.jpg&q=75"></div>
 
 Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适的节庆用餐环境，适合庆祝佳绩、接待合作伙伴，以及与家人朋友欢聚，共度岁末及新年时光。
 
 標籤：特选菜单跨年盛宴尽享节庆风味、特选菜单、节庆风味、跨年盛宴、特选节庆风味、跨年、Union Square、The Grand Festive Menu、圣诞、朋友欢聚
 
-
----
 ### 胡志明市汤圆飘香迎冬至
 
 *2026-12-22 08:31｜更新：2026-12-22 16:43｜趣儿*
@@ -1034,8 +958,6 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 標籤：冬至、汤圆、胡志明市、鸣凤坊、陈贵街、杜玉石街、平泰坊、森德街、白铁街市、华人习俗
 
-
----
 ### 胡志明市民族与宗教工作推动数字化转型
 
 *2026-12-21 19:08｜更新：2026-12-21 20:23｜趣儿*
@@ -1080,8 +1002,6 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 標籤：胡志明市、民族与宗教厅、民族工作、宗教工作、民族政策、宗教活动、数字转型、HCM-ISERA、数字信息系统、医疗保险
 
-
----
 ### 升级扩建平和2小学
 
 *2026-12-22 19:00｜维陈*
@@ -1094,7 +1014,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 在动工仪式上，平和坊人委会副主席阮进林表示，面对人口增长和都市化带来的压力，扩建学校及增加教室已成为迫切需求，对地方经济社会发展具有长远意义。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_22%2Ftieu-hoc-binh-hoa2-1-3048-2637.jpg&q=75"></div><p align="center"><em>tieu-hoc-binh-hoa2-1.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_22%2Ftieu-hoc-binh-hoa2-1-3048-2637.jpg&q=75"></div>
 
 各位代表参加项目动工仪式。图：维陈
 
@@ -1104,8 +1024,6 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 標籤：胡志明市、平和坊、学校升级扩建、教育基础设施、教学条件改善、人口增长、平和2小学、都市化压力
 
-
----
 ### 胡志明市：五、九、十二年级学生完成全市统一命题的首场考试
 
 *2026-12-21 11:38｜秋心*
@@ -1126,8 +1044,6 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 標籤：胡志明市、第五九十二年级、全市统一命题、2026—2027学年、第一学期期末考试、教育与培训厅、语文科考试、阅读理解与写作、数学科考试
 
-
----
 ### 胡志明市在新形势下落实免费教科书政策
 
 *2026-12-18 16:56｜邓贞*
@@ -1148,8 +1064,6 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 標籤：胡志明市、教育培训厅、免费课本、教科书、课本借阅、重复使用、旧书捐赠、教育政策、普通教育、继续教育
 
-
----
 ### 越南老街—中国红河国际自行车赛：深化双方友谊与合作
 
 *2026-12-21 20:42*
@@ -1170,8 +1084,6 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 標籤：越南老街—中国红河国际自行车赛、两国一赛道、老街省、红河州、老街坊、甘塘坊、河口、山地越野自行车赛、公路自行车赛、西贡解放日报
 
-
----
 ### 宁平迎来数千名体育舞蹈选手参赛
 
 *2026-12-14 22:02*
@@ -1192,56 +1104,52 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 標籤：国际体育舞蹈赛事、宁平、世界体育舞蹈联合会（WDSF）、WDSF拉丁秀舞世界锦标赛、拉丁舞与标准舞青年亚洲锦标赛、体育舞蹈选手、潘显、邓秋香、越南体育舞蹈、华闾古都文化推广
 
-
----
 ### 纪念越南荣军烈士节：赓续民族“饮水思源、报恩答义”优良传统
 
 *2026-07-27 09:26*
 
 值越南荣军烈士节79周年（1947.7.27－2026.7.27）之际，全国人民共同缅怀和深切追思为捍卫革命成果、建设和平、独立、民主、繁荣、文明、幸福的越南而奉献青春、英勇战斗、壮烈牺牲的优秀儿女。当前，全国正如火如荼地开展“500昼夜加快推进烈士遗骸搜寻、归集和身份确认行动”。这是一项发自内心的使命，是在和平年代寻找和平缔造者的特殊征程，也是越南民族“饮水思源”、“报恩答义”优良传统的延续。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F1-7675-3629.jpg&q=75"></div><p align="center"><em>1.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F1-7675-3629.jpg&q=75"></div>
 
 在胡志明市黎氏莲文化公园开展烈士遗骸搜寻、发掘和迁葬工作。图：越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F2-3016-388.jpg&q=75"></div><p align="center"><em>2.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F2-3016-388.jpg&q=75"></div>
 
 2026年7月17日，党中央总书记、国家主席苏林前往胡志明市黎氏莲文化公园，看望并检查执行烈士遗骸搜寻、迁葬任务的有关力量。图：越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F3-8604-6031.jpg&q=75"></div><p align="center"><em>3.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F3-8604-6031.jpg&q=75"></div>
 
 越南政府总理黎明兴与各有关力量在胡志明市和兴坊黎氏莲文化公园参加烈士遗骸迁葬工作。图：越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F4-5493-6719.jpg&q=75"></div><p align="center"><em>4.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F4-5493-6719.jpg&q=75"></div>
 
 党中央书记处书记，政府副总理，国家烈士遗骸搜寻、归集和身份确认指委会主任范氏青茶查看现场初步发现的烈士遗物。图：越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F5-4403-4380.jpg&q=75"></div><p align="center"><em>5.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F5-4403-4380.jpg&q=75"></div>
 
 香溪乡烈士陵园安葬逾750位烈士，其中84座烈士墓尚未确认身份信息。图：越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F6-6894-3655.jpg&q=75"></div><p align="center"><em>6.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F6-6894-3655.jpg&q=75"></div>
 
 使用探测设备对烈士遗骸搜寻、归集区域内遗留的地雷、爆炸物等危险物进行探测和清除。图：越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F7-3600-4569.jpg&q=75"></div><p align="center"><em>7.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F7-3600-4569.jpg&q=75"></div>
 
 协助年迈、身体虚弱的烈士亲属前往DNA生物样本采集点采集样本。图：越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F8-800-9508.jpg&q=75"></div><p align="center"><em>8.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F8-800-9508.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F9-348-6610.jpg&q=75"></div><p align="center"><em>9.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F9-348-6610.jpg&q=75"></div>
 
 广治古城是越南重要的历史遗迹，也是缅怀为祖国英勇牺牲的英雄烈士的重要红色教育基地。图：越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F10-1106-6906.jpg&q=75"></div><p align="center"><em>10.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F10-1106-6906.jpg&q=75"></div>
 
 “500昼夜行动”是一项发自内心的使命，是在和平年代寻找和平缔造者的特殊征程，也是越南民族“饮水思源”“报恩答义”优良传统的延续。图：越通社
 
 標籤：烈士亲属、DNA生物样本、广治古城、500昼夜行动、知恩图报、饮水思源、范氏青茶、香溪乡、胡志明市黎氏莲文化公园
 
-
----
 ### 为河涌换新颜
 
 *2026-07-12 10:00｜更新：2026-07-12 12:25*
@@ -1250,34 +1158,32 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 这是都市发展战略中的核心任务，有助实现中央和党中央政治局关于建设文明、现代、情义城市的导向。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong2-7798-6928.jpg&q=75"></div><p align="center"><em>song2.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong2-7798-6928.jpg&q=75"></div>
 
 在政兴坊阮维街沿线的双涌进行打桩、筑护堤（属于双涌北岸疏浚、基础设施建设、环境整饬项目，总投资超过7万3000亿元）。
 
 从曾经严重污染的河涌，至今穿心涌、双涌、环术河等整饬项目正加快进度，延续饶禄-氏艺涌的“重生”历程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong3-930-6748.jpg&q=75"></div><p align="center"><em>song3.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong3-930-6748.jpg&q=75"></div>
 
 阮维街支线上的协恩桥正在完善中，连接政兴坊和富定坊（属于双涌北岸疏浚、基础设施建设及环境整饬项目）。
 
 未来，这些河涌将成为绿色空间、景观亮点，服务水路旅游、体育和社群活动。这些天工地上紧张的施工氛围，反映了政府的决心和民众在恢复河涌系统活力、迈向绿色、清洁、现代的胡志明市进程中的同行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong4-511-2188.jpg&q=75"></div><p align="center"><em>song4.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong4-511-2188.jpg&q=75"></div>
 
 在安仁坊穿心涌整饬项目中的桩基连接焊接。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong5-3597-3033.jpg&q=75"></div><p align="center"><em>song5.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong5-3597-3033.jpg&q=75"></div>
 
 穿心涌改造项目投资总额约17万2290亿元，有望改善生活环境和胡志明市的容貌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong6-8674-9893.jpg&q=75"></div><p align="center"><em>song6.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong6-8674-9893.jpg&q=75"></div>
 
 整饬后，饶禄-氏艺涌不仅有助改善环境，还成为胡志明市文化、体育与旅游空间。
 
 標籤：都市整饬、河涌、迁移住房、穿心涌、双涌、环术河、饶禄-氏艺涌、绿色空间、胡志明市
 
-
----
 ### 公安部救援队已抵达15名被困人员所在区域
 
 *2026-07-01 11:27*
@@ -1288,7 +1194,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 由于当地气温超过30摄氏度、灾区全面停电且通信受限，救援工作面临诸多困难。此外，现场存在较高的二次坍塌风险，救援人员必须周密制定救援方案，谨慎实施救援行动，以确保被困人员和执行任务人员的安全。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_07_01%2Fz7994849360553-264eff5b0697d7f9d7bf18fedb58cd12-6180-9989.jpg&q=75"></div><p align="center"><em>z7994849360553_264eff5b0697d7f9d7bf18fedb58cd12.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_07_01%2Fz7994849360553-264eff5b0697d7f9d7bf18fedb58cd12-6180-9989.jpg&q=75"></div>
 
 搜救人员进入倒塌楼房展开搜救。
 
@@ -1296,20 +1202,18 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 越南公安部干部、战士在委内瑞拉拉瓜伊拉州一栋倒塌居民楼现场展开搜救行动。图片由越南公安部提供。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_07_01%2Fz7994848771513-803f5bb380906742a9cbb7983423a986-7060-4498.jpg&q=75"></div><p align="center"><em>z7994848771513_803f5bb380906742a9cbb7983423a986.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_07_01%2Fz7994848771513-803f5bb380906742a9cbb7983423a986-7060-4498.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_07_01%2Fz7994847565464-1ad20b8e5f9d1b801cd9e29dd531b669-3156-4813.jpg&q=75"></div><p align="center"><em>z7994847565464_1ad20b8e5f9d1b801cd9e29dd531b669.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_07_01%2Fz7994847565464-1ad20b8e5f9d1b801cd9e29dd531b669-3156-4813.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_07_01%2Fz7994846980062-b2e0b51b6487dbea7a28c957eb06a141-4534-2606.jpg&q=75"></div><p align="center"><em>z7994846980062_b2e0b51b6487dbea7a28c957eb06a141.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_07_01%2Fz7994846980062-b2e0b51b6487dbea7a28c957eb06a141-4534-2606.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_07_01%2Fz7994846361584-9e25cbc05969aa874a090fbfb9f74e50-2484-5393.jpg&q=75"></div><p align="center"><em>z7994846361584_9e25cbc05969aa874a090fbfb9f74e50.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_07_01%2Fz7994846361584-9e25cbc05969aa874a090fbfb9f74e50-2484-5393.jpg&q=75"></div>
 
 参与搜救行动的干部战士在工作间隙短暂休息、用餐。
 
 標籤：公安部救援队、15名被困人员、所在区域、灾区、救援工作、执行任务人员、越南公安部、一栋倒塌居民楼、委内瑞拉拉瓜伊拉州
 
-
----
 ### 越南批准《至2035年国家水资源战略和2075年展望》
 
 *2026-12-23 07:26*
@@ -1332,8 +1236,6 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 標籤：第2495号决定、至2035年国家水资源战略、越南政府副总理、胡国勇、水资源规划、国家水资源信息系统、智能化水资源管理、水源保护
 
-
----
 ### 整治“响一声”骚扰电话：彻查幕后黑手
 
 *2026-12-22 09:24｜伯新*
@@ -1396,8 +1298,6 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 標籤：响一声、骚扰电话、虚拟总机、SIP Trunk、Bkav集团、黎进盛、电信诈骗、AI伪造声音、156举报热线、公安部网络安全局
 
-
----
 ### 推动文化产业和旅游业发展的数字平台和创新举措
 
 *2026-12-21 09:31*
@@ -1410,8 +1310,6 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 標籤：文化、旅游、数字平台、创新举措、数字生态体系、产业价值、越南国家形象、越南人民风貌
 
-
----
 ### 激活医疗旅游“十亿美元引擎”
 
 *2026-12-23 08:31*
@@ -1458,8 +1356,6 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 標籤：医疗旅游、国际医疗游客、口腔牙科、辅助生殖、康复理疗
 
-
----
 ### 社群健康照护队模式启动
 
 *2026-12-22 18:00｜阮南*
@@ -1484,8 +1380,6 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 標籤：健康照护队、医疗站、患者、慢性病、医生、护士、医务人员、疾病预防、高危人群
 
-
----
 ### 55人疑似食物中毒 一面包店被暂停营业
 
 *2026-12-21 20:08｜德海*
@@ -1508,8 +1402,6 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 標籤：德明乡人委会、河靖省、德明乡、腹痛、呕吐、腹泻、发烧、长春村、T. Q. 2面包店、鸿岭全科医院
 
-
----
 ### 胡志明市西贡—嘉定别动队烈士纪念空间落成
 
 *2026-12-22 20:00｜天平*
@@ -1526,7 +1418,7 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 此次活动表达了对为祖国独立与自由而牺牲的烈士们的深切感恩之情。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_22%2F2-5360-6626.jpg&q=75"></div><p align="center"><em>thap-huong-tri-an.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_22%2F2-5360-6626.jpg&q=75"></div>
 
 纪念空间有望成为一处“红色地址”，供烈士家属、战友及公众前来敬香缅怀，并延续每年农历正月初六为烈士举行集体忌辰仪式的惯例。
 
@@ -1544,8 +1436,6 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 標籤：西贡—嘉定别动队、英雄烈士、纪念空间、抗战传统、越南人民军、全民国防日、烈士遗骸、历史见证人、专题展览、军服
 
-
----
 ### 《山水同鸣》中越友好音乐会颂扬越中友谊
 
 *2026-12-22 10:28*
@@ -1560,8 +1450,6 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 標籤：《山水同鸣》、中越友好音乐会、越中友谊、还剑湖剧院、裴氏明怀、杜文战、梁三光、黎怀忠、王沪宁、何炜
 
-
----
 ### 老夫妇病患缠身盼社会伸援手
 
 *2026-12-23 06:00｜本报社会慈善工作组*
@@ -1590,8 +1478,6 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 標籤：阮氏波、阮氏鸾、洗肾、7A军医医院、伸出援手、西贡解放报、阮氏明开街、棋盘坊、社会慈善工作组、隆安省
 
-
----
 ### 人人为大家 (自2026.12.14至2026.12.18)
 
 *2026-12-23 07:00｜本报社会慈善工作组*
@@ -1626,8 +1512,6 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 標籤：社会慈善工作组、人人为大家、本报社会慈善工作、热心读者、捐赠善款、热心人士、慈善活动、大家为人人、捐款献爱心、西贡解放日报
 
-
----
 ### 培德精舍12月份为77名白内障患者免费治疗
 
 *2026-12-20 09:44｜更新：2026-12-20 09:45｜亦友*
@@ -1650,8 +1534,6 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 標籤：培德精舍、白内障患者、免费治疗、免费治疗手术、徴王眼科中心、金瓯省、永美乡南兴村、培德、陪德桥
 
-
----
 ### 俄罗斯旅游经营者协会：越南首次在俄罗斯游客跟团游预订量上超过泰国
 
 *2026-12-22 12:32*
@@ -1670,8 +1552,6 @@ WDSF拉丁秀舞世界锦标赛共有来自12个国家和地区的15对选手参
 
 標籤：越南、俄罗斯、俄罗斯旅游经营者协会（ATOR）、塔拉斯·科比什恰诺夫（Taras Kobishchanov）、游客、泰国、芭堤雅、藩切、避风角、富国岛
 
-
----
 ### 華文西貢解放日報—31/07/2025
 
 *2025-07-31 07:26｜更新：2026-07-06 16:14*
@@ -1720,8 +1600,6 @@ quangcaohoavan09@gmail.com;
 
 標籤：華文西貢解放日報—31/07/2025
 
-
----
 ### 華文西貢解放日報—30/07/2025
 
 *2025-07-30 07:12*
@@ -1770,8 +1648,6 @@ quangcaohoavan09@gmail.com;
 
 標籤：華文西貢解放日報—30/07/2025
 
-
----
 ### 華文西貢解放日報—29/07/2025
 
 *2025-07-29 07:53*
@@ -1820,8 +1696,6 @@ quangcaohoavan09@gmail.com;
 
 標籤：華文西貢解放日報—29/07/2025
 
-
----
 ### 瑞典汽车传奇品牌将核心工厂转让给中国企业
 
 *2026-12-23 13:22*
@@ -1850,8 +1724,6 @@ quangcaohoavan09@gmail.com;
 
 標籤：沃尔沃、瑞典汽车制造商、吉利集团、吉利汽车、汽车出口、全球汽车市场、合资企业、成都工厂、根特工厂、工厂转让
 
-
----
 ### 特朗普会见以色列新总理艾森科特
 
 *2026-12-23 12:18*
@@ -1872,8 +1744,6 @@ quangcaohoavan09@gmail.com;
 
 標籤：特朗普、艾森科特、以色列、海湖庄园、美国、以色列新政府、以色列安全、国际形象、外交政策、巴以冲突
 
-
----
 ### 美军宣布：在阿曼湾打击一艘试图突破封锁的商船
 
 *2026-12-23 10:20*
@@ -1882,12 +1752,8 @@ quangcaohoavan09@gmail.com;
 
 <div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_20/metfone-2405-6647.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
 
-越南军队电信集团柬埔寨公司动工建设超6000万美元数据中心
-
 標籤：美国中央司令部、地区水域、美军、商船、巴拿马国旗、阿曼湾、伊朗、海上封锁、航行能力
 
-
----
 ### 法国企业拟利用机器人在太空组装数据中心
 
 *2026-12-22 19:02｜罗毓*
@@ -1910,8 +1776,6 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 
 標籤：太空模块化数据中心、机器人在轨自主组装、人工智能算力、三机械臂组装机器人、“太空乐高”模块化技术、太空数据中心、法国云计算企业斯凯尔韦、法国初创企业Alatyr
 
-
----
 ### 安理会向联大推荐联合国副秘书长波拉德为代理秘书长
 
 *2026-12-22 14:44｜更新：2026-12-22 14:51｜尚绪谦*
@@ -1924,14 +1788,12 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 
 现年66岁的波拉德副秘书长来自圭亚那，1989年加入联合国系统，2019年起担任现职。此前，她担任主管联大和会议管理事务的副秘书长。波拉德副秘书长担任联合国代理秘书长期间，安理会将继续推进秘书长遴选工作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fsenugt%2F2026_12_22%2Fpollard-4370-1855jpg-6957-6783.jpg&q=75"></div><p align="center"><em>pollard-4370-1855.jpg.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fsenugt%2F2026_12_22%2Fpollard-4370-1855jpg-6957-6783.jpg&q=75"></div>
 
 波拉德副秘书长被任命为联合国代理秘书长。 联合国供图
 
 標籤：联合国、秘书长、副秘书长、代理秘书长、联合国副秘书长、凯瑟琳·波拉德、安理会、利比里亚常驻联合国、布朗二世、中国常驻联合国代表傅聪
 
-
----
 ### 美国众议院通过芯片出口管制法案
 
 *2026-12-22 08:37｜庆明*
@@ -1952,8 +1814,6 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 
 標籤：美国众议院、芯片出口管制法案、半导体技术、美国参议院、唐纳德·特朗普、布莱恩·马斯特、英伟达（Nvidia）、黄仁勋、中国外交部、西贡解放日报
 
-
----
 ### 塞尔维亚军工厂爆炸事故遇难人数升至17人
 
 *2026-12-21 21:56*
@@ -1962,12 +1822,8 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 
 <div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_20/metfone-2405-6647.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
 
-越南军队电信集团柬埔寨公司动工建设超6000万美元数据中心
-
 標籤：塞尔维亚、军工厂爆炸、遇难人数、贝尔格莱德、巴里奇地区、“第一火花”军工厂、西贡解放日报
 
-
----
 ### 严寒天气笼罩中国和日本
 
 *2026-12-21 18:17｜映云*
@@ -1996,8 +1852,6 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 
 標籤：严寒天气、中国、日本、强冷空气、低温、东京、降雪、长野县上田市、栃木县日光市、群马县草津町
 
-
----
 ### 越老拓展太阳能可再生能源合作
 
 *2026-12-21 07:15*
@@ -2022,8 +1876,6 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 
 標籤：越南、老挝、老挝中央投资促进与管理委员会、越老电力股份公司（VIETLAOPOWER）、阿速坡省、太阳能发电项目、储能电池系统（BESS）、输电线路、水电站、可再生能源项目
 
-
----
 ### 越南军队电信集团柬埔寨公司动工建设超6000万美元数据中心
 
 *2026-12-20 21:26*
@@ -2042,7 +1894,7 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 
 柬埔寨国务大臣兼国家灾害管理委员会第一副主席官金（Kun Kim）在活动现场接受越通社记者采访时，高度评价Metfone 为柬埔寨发展作出的贡献。他表示，Metfone已成为值得信赖的合作伙伴以及柬埔寨人民的同行挚友。该企业业务覆盖柬埔寨全国所有省市，率先将电信光缆基础设施铺设至众多地区，提供广泛的网络连接服务，为缩小城乡差距、便利偏远地区民众通信和获取信息作出了积极贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fmetfon-1-7244-3441.jpg&q=75"></div><p align="center"><em>metfon-1.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fmetfon-1-7244-3441.jpg&q=75"></div>
 
 柬埔寨国务大臣兼国家灾害管理委员会第一副主席官金。图自越通社
 
@@ -2056,8 +1908,6 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 標籤：越南、柬埔寨、柬埔寨国务大臣兼国家灾害管理委员会第一副主席、官金（Kun Kim）、越南军队电信工业集团）（Viettel）、柬埔寨电信公司（Metfone）、干丹省、大金欧市（Ta Khmau）、大金欧数据中心
 
-
----
 ### 澳大利亚内政部遭网络攻击，该国接连发生网络安全事件
 
 *2026-12-20 15:59｜辉国*
@@ -2078,8 +1928,6 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 標籤：澳大利亚、澳大利亚外交和贸易部助理部长、马特·蒂斯特尔思韦特（Matt Thistlethwaite）、连锁超市凯马特（Kmart）、折扣连锁超市阿尔迪（Aldi）、网络安全、澳大利亚内政部、网络攻击
 
-
----
 ### 世卫组织：印度尼帕病毒疫情全球公共卫生风险低
 
 *2026-12-20 14:56*
@@ -2100,8 +1948,6 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 標籤：世卫组织、印度、尼帕病毒疫情、特伦甘纳邦、喀拉拉邦、西孟加拉邦、流行病学、全球公共卫生
 
-
----
 ### 以色列：数千人示威反对总理加迪·艾森科特政府
 
 *2026-12-20 11:46｜幸芝*
@@ -2126,8 +1972,6 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 標籤：以色列、特拉维夫、卡普兰路口、示威、加迪·艾森科特、本雅明·内塔尼亚胡、西贡解放日报
 
-
----
 ### 土耳其东部发生5.7级地震 已展开大规模搜救
 
 *2026-12-20 08:44*
@@ -2136,12 +1980,8 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 <div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_20/metfone-2405-6647.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
 
-越南军队电信集团柬埔寨公司动工建设超6000万美元数据中心
-
 標籤：土耳其、东部、地震、凡省穆拉迪耶县
 
-
----
 ### 俄罗斯南部大型炼油厂发生火灾 疑似遭无人机袭击
 
 *2026-12-19 16:45*
@@ -2164,8 +2004,6 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 標籤：俄罗斯、乌克兰、克拉斯诺达尔边疆区、伊利斯基炼油厂、火灾、无人机、袭击、能源基础设施、石油加工、原油
 
-
----
 ### 朝鲜劳动党第九届中央委员会第三次扩大全会召开 金正恩主持
 
 *2026-12-19 12:32*
@@ -2174,12 +2012,8 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 <div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_20/metfone-2405-6647.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
 
-越南军队电信集团柬埔寨公司动工建设超6000万美元数据中心
-
 標籤：朝鲜、朝鲜劳动党、第九届中央委员会、第三次扩大全会、平壤、金正恩、朝鲜劳动党总书记、国务委员长、全会召开、会议议程
 
-
----
 ### 欧盟追加340万欧元援助应对非洲埃博拉疫情
 
 *2026-12-19 11:32｜德永健*
@@ -2198,8 +2032,6 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 標籤：欧盟、欧盟追加援助、非洲埃博拉疫情、世界卫生组织、本迪布焦型埃博拉病毒、刚果埃博拉疫情、乌干达疫情、突发公共卫生事件、非洲应急医疗物资、达喀尔
 
-
----
 ### 美国总统威胁从韩国撤军
 
 *2026-12-19 09:59｜明珠*
@@ -2222,8 +2054,6 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 標籤：美国、韩国、特朗普、李在明、美韩首脑会晤、美韩贸易争议、驻韩美军、美韩安全合作、韩国核潜艇采购计划
 
-
----
 ### 美国商务部长承认人工智能芯片仍被走私至中国
 
 *2026-12-18 08:50｜辉国*
@@ -2244,8 +2074,6 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 標籤：美国参议院银行委员会、美国、美国商务部长、霍华德·卢特尼克（Howard Lutnick）、人工智能（AI）、走私、中国、新加坡、Megaspeed公司、“实体清单”（Entity List）
 
-
----
 ### TikTok因“成瘾性设计”遭逾20亿美元的天价罚款
 
 *2026-12-18 08:28｜明珠*
@@ -2264,8 +2092,6 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 標籤：欧盟委员会、成瘾性设计、TikTok、短视频平台、老虎机、欧盟、《数字服务法》（DSA）
 
-
----
 ### 印度东部矿难遇难人数升至18人
 
 *2026-12-16 13:51*
@@ -2280,8 +2106,6 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 標籤：印度、东部、矿难、西孟加拉邦、煤矿爆炸
 
-
----
 ### 尼日利亚拉沙热疫情已致283人死亡
 
 *2026-12-16 10:00*
@@ -2290,12 +2114,8 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 <div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_20/metfone-2405-6647.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
 
-越南军队电信集团柬埔寨公司动工建设超6000万美元数据中心
-
 標籤：尼日利亚、拉沙热疫情、疾病预防控制中心、确诊病例、病死率、翁多州、包奇州、塔拉巴州、埃多州、贝努埃州
 
-
----
 ### 受多地暴雪天气影响 中国取消逾830架次航班
 
 *2026-12-15 16:56｜映云*
@@ -2318,8 +2138,6 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 標籤：中国、暴雪天气、取消、航班、武汉天河国际机场、郑州新郑国际机场、中央气象台、冰冻、西贡解放日报
 
-
----
 ### 新加坡樟宜机场集团网络安全事件致百万护照信息外泄
 
 *2026-12-10 21:52*
@@ -2338,8 +2156,6 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 標籤：樟宜机场集团、网络安全事件、个人资料、航班预订、护照信息、云端计算环境、未经授权访问、辅助系统、机场关键系统、信用卡
 
-
----
 ### 沙特地标建筑王国中心大厦遭袭
 
 *2026-12-09 10:38｜方南*
@@ -2360,8 +2176,6 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 標籤：王国中心大厦、沙特阿拉伯、利雅得、胡塞武装、也门、爆炸、导弹、安全警报、疏散警告、天然气设施
 
-
----
 ### 美国中期选举：民主党夺回参众两院控制权
 
 *2026-11-04 15:16｜幸芝*
@@ -2374,7 +2188,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 这一结果标志着华盛顿权力格局发生重大变化，民主党终结了共和党在国会的多数地位。这将使民主党在唐纳德·特朗普总统任期最后两年，对白宫议程施加更大监督压力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_11_04%2F2-6356-6313.jpg&q=75"></div><p align="center"><em>cnn-xac-nhan-dang-dan-chu-da-gianh-chien-thang-tai-thuong-vien.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_11_04%2F2-6356-6313.jpg&q=75"></div>
 
 美国有线电视新闻网（CNN）确认民主党赢得参议院。
 
@@ -2382,7 +2196,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 在得克萨斯州，州议员詹姆斯·塔拉里科击败共和党州总检察长肯·帕克斯顿。在俄亥俄州，民主党原参议员谢罗德·布朗击败共和党籍参议员乔恩·赫斯特德，重新夺回此前曾属于副总统JD·万斯的席位——赫斯特德此前被任命完成该任期。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_11_04%2F3-7207-6402.jpg&q=75"></div><p align="center"><em>muc-su-adam-hamilton-anh-getty-images.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_11_04%2F3-7207-6402.jpg&q=75"></div>
 
 牧师亚当·汉密尔顿。图：Getty Images
 
@@ -2392,7 +2206,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 在众议院，民主党重新夺回多数，获得207席，共和党为124席，其中包括北卡罗来纳州、肯塔基州、新泽西州、宾夕法尼亚州和科罗拉多州的选区。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_11_04%2F4-1376-7667.jpg&q=75"></div><p align="center"><em>cuu-thi-truong-atlanta-keisha-lance-bottoms-tro-thanh-phu-nu-da-mau-dau-tien-duoc-bau-lam-thong-doc-trong-lich-su-hoa-ky-anh-aa.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_11_04%2F4-1376-7667.jpg&q=75"></div>
 
 亚特兰大原市长基莎·兰斯·博顿斯成为美国历史上首位当选州长的有色人种女性。图：AA
 
@@ -2406,8 +2220,6 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 標籤：美国中期选举、民主党、共和党、参议院、众议院、多数席位、唐纳德·特朗普、白宫、选民调查、总统任期
 
-
----
 ### 特朗普总统提出接受美国中期选举结果的条件
 
 *2026-10-28 09:41｜越奎*
@@ -2424,8 +2236,6 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 標籤：唐纳德·特朗普、美国中期选举、选举结果、佛罗里达州、西棕榈滩、安德鲁斯联合基地、民主党、选举舞弊、联邦法官、美国司法部
 
-
----
 ### 俄罗斯愿与美国谈判 但肯定不会作出政治让步
 
 *2026-10-21 09:42｜明珠*
@@ -2442,8 +2252,6 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 標籤：俄罗斯、美国、谈判、政治让步、莫斯科、华盛顿、经济、财政、乌克兰、穿梭外交
 
-
----
 ### 美国公布接待中国国家主席习近平的日程
 
 *2026-09-19 17:20｜方南*
@@ -2464,8 +2272,6 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 標籤：特朗普、习近平、美国、中国、白宫、峰会会谈、双边会谈、正式迎接仪式、国宴、茶叙
 
-
----
 ### 俄美总统通电话商讨解决乌克兰冲突
 
 *2026-09-09 09:51｜方南*
@@ -2490,8 +2296,6 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 標籤：弗拉基米尔·普京、唐纳德·特朗普、俄美总统、乌克兰冲突、双边关系、外交接触渠道、史蒂夫·维特科夫、贾里德·库什纳、斡旋努力、人道问题
 
-
----
 ### 全国抗战80周年国家级纪念仪式
 
 *2026-12-19 11:46｜更新：2026-12-19 16:48｜越通社报道*
@@ -2528,8 +2332,6 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 標籤：全国抗战80周年、国家级纪念仪式、河内国家会议中心、党中央总书记、国家主席、苏林、党中央执委会、国会、政府、越南祖国阵线中央委员会
 
-
----
 ### 胡志明市领导探访富强教区主教座堂并致以圣诞祝福
 
 *2026-12-23 19:00｜维陈—草阮*
@@ -2542,7 +2344,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 尽管仍面临诸多困难，但本市已取得重要成就，维护政治安全、社会秩序治安。在这些共同成果中，也有天主教教众的共同努力与贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Fgiao-phan-phu-cuong-1-4451-5140.jpg&q=75"></div><p align="center"><em>giao-phan-phu-cuong-1.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Fgiao-phan-phu-cuong-1-4451-5140.jpg&q=75"></div>
 
 胡志明市人委会主席黎国峰向若瑟阮晋爵主教致以圣诞祝福。图：维陈
 
@@ -2552,13 +2354,13 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 感谢胡志明市领导的关心，若瑟阮晋爵主教表示，富强教区各位司铎、修士始终积极动员天主教教众遵守党的主张、政策和法律，积极响应爱国竞赛运动，为本市发展作出贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Fgiao-phan-phu-cuong-2-908-9450.jpg&q=75"></div><p align="center"><em>giao-phan-phu-cuong-2.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Fgiao-phan-phu-cuong-2-908-9450.jpg&q=75"></div>
 
 代表团探访富强教区主教座堂并致以圣诞祝福。图：维陈
 
 2026年，富强教区所属各堂区和修会为基础设施建设捐助逾193亿元，并拨出近235亿元用于慈善活动。其中，112.6亿元用于扶助贫困边缘户及爱心餐食活动；97.4亿元用于照料孤寡老年人和孤儿；24.8亿元用于颁发奖学金。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Fgiao-phan-phu-cuong-3-8973-7571.jpg&q=75"></div><p align="center"><em>giao-phan-phu-cuong-3.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Fgiao-phan-phu-cuong-3-8973-7571.jpg&q=75"></div>
 
 黎国峰同志探访并向原富强教区主教伯多禄陈廷四主教致以圣诞祝福。图：维陈
 
@@ -2566,22 +2368,14 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 標籤：胡志明市、胡志明市人委会主席、黎国峰、富强教区、天主教、爱国竞赛、慈善活动、贫困边缘户、爱心餐食、全民大团结
 
-
----
 ### 河内：多项优惠扶持政策助力基层文化体育设施发展
 
 *2026-12-23 13:40*
 
-河内：多项优惠扶持政策助力基层文化体育设施发展
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Frgshuo%2F2026_12_23%2F1000075004-2727-8066.jpg&q=75"></div><p align="center"><em>图：胡志明市公安厅对俊英、明俊及陈氏蓉（从左至右）作出起诉决定。图：胡志明市公安厅供图</em></p>
-
-涉嫌受贿逾1220亿元及50万美元，原春和坊人委会副主席被起诉并拘押
 
 標籤：优惠扶持政策、文化体育设施、首都法、河内市人民议会、第31号《决议》、社会资源、文化体育事业、国家财政预算资金
 
-
----
 ### 河内市自2027年起扩大低排放区 燃油网约车不得在适用区域内通行
 
 *2026-12-23 12:01*
@@ -2616,8 +2410,6 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 標籤：低排放区、还剑坊、南门坊、燃油摩托车、网约车、交通运输、电动车、公交线路、绿色能源、空气质量
 
-
----
 ### 南部地区12月23日和24日可能出现逆季雨
 
 *2026-12-22 20:02｜福文*
@@ -2638,8 +2430,6 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 標籤：逆季雨、南部气象水文台、晴朗天气、高温天气、降雨量、空气湿度、潮汛、国家气象水文预报中心、潮峰、季风
 
-
----
 ### 朱笃—芹苴—滀臻高速公路途经安江省路段将在2027年丁未春节前通车
 
 *2026-12-22 19:42｜晋泰*
@@ -2652,7 +2442,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 至于在91号国道交通枢纽区域（位于永济坊0+314公里处），承包商正进行路面收尾施工，车道标线及指示牌等设施也已接近安装完毕。车辆目前可从该路段通行，驶向安江省盛美西乡ĐT 945号路交通枢纽。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_22%2F2-thi-cong-cao-toc-5566-153.jpg&q=75"></div><p align="center"><em>2-thi-cong-cao-toc.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_22%2F2-thi-cong-cao-toc-5566-153.jpg&q=75"></div>
 
 压路机正在施工高速公路路面。
 
@@ -2662,8 +2452,6 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 標籤：安江省、朱笃—芹苴—滀臻高速公路、2027年丁未春节前通车、高速公路建设、45号发包、44号发包、43号发包、42号发包
 
-
----
 ### 巩固天主教同胞与党、国家及越南祖国阵线的信任与联系
 
 *2026-12-22 17:34*
@@ -2682,8 +2470,6 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 標籤：天主教同胞、越南祖国阵线、赵才荣、越南天主教团结委员会、约瑟·陈春孟、圣诞节、宗教组织、宗教信仰自由权、民族大团结、人道主义活动
 
-
----
 ### 棋盘坊加强KPI考核，提升公务履责意识
 
 *2026-12-22 17:00｜泰芳*
@@ -2694,7 +2480,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 胡志明市市委常务处委员、市委组织处主任范成坚出席会议并发表指导讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_22%2Fphuong-ban-co-1-9016-9273.jpg&q=75"></div><p align="center"><em>phuong-ban-co-1.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_22%2Fphuong-ban-co-1-9016-9273.jpg&q=75"></div>
 
 棋盘坊党委书记阮成南在会议上发表讲话。图：泰芳
 
@@ -2702,7 +2488,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 在取得上述成果的同时，棋盘坊党委书记也坦率指出，国家财政预算收入仅达获责成的预算额的88.3%；居民参加医保和社保的比例尚未达到要求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_22%2Fphuong-ban-co-2-2586-9488.jpg&q=75"></div><p align="center"><em>phuong-ban-co-2.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_22%2Fphuong-ban-co-2-2586-9488.jpg&q=75"></div>
 
 胡志明市市委组织处主任范成坚在会议上发表指导讲话。图：泰芳
 
@@ -2714,8 +2500,6 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 標籤：胡志明市、棋盘坊、棋盘坊党部第15次会议、党建工作、党员发展、街巷整饬、PI干部考核体系、公务履责
 
-
----
 ### 林同省叉车货叉坠落事故致1名工人死亡、1人重伤
 
 *2026-12-22 16:59｜进胜*
