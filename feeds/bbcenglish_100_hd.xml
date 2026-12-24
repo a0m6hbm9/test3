@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-24T00:00:08+00:00</updated>
+  <updated>2026-12-24T01:04:46+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -13,12 +13,12 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c9m228j70d4go</id>
     <title>Two-day Christmas ceasefire between Ukraine and Russia begins</title>
-    <updated>2026-12-23T23:27:13+00:00</updated>
+    <updated>2026-12-24T01:04:46+00:00</updated>
     <content type="html"><![CDATA[<p>Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c9m228j70d4go"/>
     <summary>Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.</summary>
-    <published>2026-12-23T23:27:13+00:00</published>
+    <published>2026-12-24T01:04:46+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c39wwrknqlg8o</id>
@@ -41,24 +41,24 @@
     <published>2026-12-23T16:02:19+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o</id>
-    <title>The complicated politics of Clint Eastwood</title>
-    <updated>2026-12-23T22:56:45+00:00</updated>
-    <content type="html"><![CDATA[<p>The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.
+    <id>https://www.bbc.co.uk/news/articles/cm1j6e1w00pko</id>
+    <title>Who died in 2026? Notable deaths of the year</title>
+    <updated>2026-12-24T00:09:06+00:00</updated>
+    <content type="html"><![CDATA[<p>A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o"/>
-    <summary>The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.</summary>
-    <published>2026-12-23T22:56:45+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cm1j6e1w00pko"/>
+    <summary>A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026.</summary>
+    <published>2026-12-24T00:09:06+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cwr55m6j35r9o</id>
-    <title>US-China trade truce extended by six months, Bessent says</title>
-    <updated>2026-12-23T23:38:51+00:00</updated>
+    <title>US-China trade truce extended by six months</title>
+    <updated>2026-12-24T00:39:29+00:00</updated>
     <content type="html"><![CDATA[<p>The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cwr55m6j35r9o"/>
     <summary>The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.</summary>
-    <published>2026-12-23T23:38:51+00:00</published>
+    <published>2026-12-24T00:39:29+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cv5yy3y80l40o</id>
@@ -131,6 +131,16 @@
     <published>2026-12-23T20:17:22+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o</id>
+    <title>The complicated politics of Clint Eastwood</title>
+    <updated>2026-12-23T22:56:45+00:00</updated>
+    <content type="html"><![CDATA[<p>The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o"/>
+    <summary>The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.</summary>
+    <published>2026-12-23T22:56:45+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cle0xl2xxx7o</id>
     <title>The Man With No Name who became a giant of American cinema</title>
     <updated>2026-12-23T02:27:39+00:00</updated>
@@ -149,16 +159,6 @@
     <link href="https://www.bbc.co.uk/news/videos/c8e33z3yg1d4o"/>
     <summary>Presenter Michael Parkinson asked Clint Eastwood about his introverted personality in 2003.</summary>
     <published>2026-12-23T15:16:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c3177l7el8peo</id>
-    <title>How Hollywood gunslinger Clint Eastwood turned his sights on local politics</title>
-    <updated>2026-12-23T21:08:04+00:00</updated>
-    <content type="html"><![CDATA[<p>Clint Eastwood spent two years as mayor of Carmel-by-the-Sea, California, in the late 1980's, reforming zoning laws in the small coastal city.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c3177l7el8peo"/>
-    <summary>Clint Eastwood spent two years as mayor of Carmel-by-the-Sea, California, in the late 1980's, reforming zoning laws in the small coastal city.</summary>
-    <published>2026-12-23T21:08:04+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego</id>
@@ -221,6 +221,16 @@
     <published>2026-12-23T00:44:43+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm1jjr0825w9o</id>
+    <title>The Papers: 'A fistful of memories and 'Have more babies'</title>
+    <updated>2026-12-24T00:56:26+00:00</updated>
+    <content type="html"><![CDATA[<p>A majority of papers lead with tributes to Clint Eastwood, the legendary actor and director, who has died aged 96.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm1jjr0825w9o"/>
+    <summary>A majority of papers lead with tributes to Clint Eastwood, the legendary actor and director, who has died aged 96.</summary>
+    <published>2026-12-24T00:56:26+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cq1j6j01yn0po</id>
     <title>Trump's latest plans to revamp Washington could hinge on special New Year's Eve meeting</title>
     <updated>2026-12-23T06:08:17+00:00</updated>
@@ -239,16 +249,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cm200p74pq3eo"/>
     <summary>Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.</summary>
     <published>2026-12-23T09:57:01+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqrkg3pj5157o</id>
-    <title>Lily Collins hints Emily in Paris could return after final series</title>
-    <updated>2026-12-23T04:06:40+00:00</updated>
-    <content type="html"><![CDATA[<p>After six years of berets, pastries and selfies, Emily in Paris is sashaying into its last season.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqrkg3pj5157o"/>
-    <summary>After six years of berets, pastries and selfies, Emily in Paris is sashaying into its last season.</summary>
-    <published>2026-12-23T04:06:40+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c9m228z88rgdo</id>

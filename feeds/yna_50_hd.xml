@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cn.yna.co.kr/news</id>
   <title>韓聯社中文網 Yonhap News（韓國國家通訊社）</title>
-  <updated>2026-12-24T09:01:26+09:00</updated>
+  <updated>2026-12-24T10:05:54+09:00</updated>
   <author>
     <name>韓聯社中文網 Yonhap News（韓國國家通訊社）</name>
   </author>
@@ -11,17 +11,44 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcn.yna.co.kr.ico</icon>
   <subtitle>韓聯社中文網 Yonhap News（韓國國家通訊社） 自動轉載 ─ 授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有</subtitle>
   <entry>
+    <id>https://cn.yna.co.kr/view/ACK20261224000600881</id>
+    <title>SK海力士将向AI及半导体基金出资100亿美元</title>
+    <updated>2026-12-24T10:05:54+09:00</updated>
+    <author>
+      <name>尹洪京</name>
+    </author>
+    <content type="html"><![CDATA[<p>韩联社首尔12月24日电 韩国存储巨头SK海力士24日发布公示称，公司决定明年为人工智能（AI）及半导体基金出资100亿美元，以确保AI产业中长期发展带来的投资机遇，提升投资回报。
+</p>
+<p>“AI及半导体基金”主要投资于AI、半导体及相关产业链中具有发展潜力的企业。SK海力士将通过设立外部基金的方式间接进行投资，并计划在基金成立后一年内，分季度以现金形式缴付出资。但出资规模和出资期限可根据投资进程、经营环境变化等因素而调整。
+</p>
+<p>据悉，SK海力士还将按计划推进设备投资，以扩大中长期生产能力，同时维持既有股东回报政策，即将自由现金流（FCF）的五成以上用于回报股东。
+</p>
+<p>SK海力士认为，随着AI应用领域迅速扩大，除半导体、数据中心等现有AI基础设施外，机器人、自动驾驶等各种产业也不断出现新的投资机会，公司据此作出上述决定。SK海力士相关人士表示，公司将持续推进投资、落实既有的股东回报政策，推动投资成果转化为中长期企业价值提升。（完）
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/10/28/PYH2026102808720006100_P4.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>资料图片：SK海力士总部大楼 韩联社</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223017800038_P1.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>韩国大学生反对弹劾最高院长集会游行和平结束</em>
+</p>]]></content>
+    <link href="https://cn.yna.co.kr/view/ACK20261224000600881"/>
+    <summary>韩联社首尔12月24日电 韩国存储巨头SK海力士24日发布公示称，公司决定明年为人工智能（AI）及半导体基金出资100亿美元，以确保AI产业中长期发展带来的投资机遇，提升投资回报。...</summary>
+    <published>2026-12-24T10:05:54+09:00</published>
+  </entry>
+  <entry>
     <id>https://cn.yna.co.kr/view/ACK20261224000500881</id>
     <title>股市开盘:KOSPI▲69.88</title>
-    <updated>2026-12-24T09:01:26+09:00</updated>
+    <updated>2026-12-24T01:23:45.771104+00:00</updated>
     <author>
       <name>中文新闻组</name>
     </author>
     <content type="html"><![CDATA[<p>KOSPI开盘报5293.32点，较前一交易日上升69.88点。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223005500038_P1.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223017800038_P1.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p>韩公布公共机构地方迁移计划 174家机构将迁出首都圈
+<p>韩国大学生反对弹劾最高院长集会游行和平结束
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261224000500881"/>
     <summary>KOSPI开盘报5293.32点，较前一交易日上升69.88点。</summary>
@@ -30,15 +57,15 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261224000400881</id>
     <title>股市开盘:KOSDAQ▲6.03</title>
-    <updated>2026-12-24T09:01:17+09:00</updated>
+    <updated>2026-12-24T01:23:45.771104+00:00</updated>
     <author>
       <name>中文新闻组</name>
     </author>
     <content type="html"><![CDATA[<p>KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223005500038_P1.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223017800038_P1.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p>韩公布公共机构地方迁移计划 174家机构将迁出首都圈
+<p>韩国大学生反对弹劾最高院长集会游行和平结束
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261224000400881"/>
     <summary>KOSDAQ开盘报746.56点，较前一交易日上升6.03点。</summary>
@@ -47,7 +74,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261224000100881</id>
     <title>2026年12月24日韩国主要报纸头条新闻</title>
-    <updated>2026-12-24T08:50:13+09:00</updated>
+    <updated>2026-12-24T01:23:45.771104+00:00</updated>
     <author>
       <name>尹洪京</name>
     </author>
@@ -73,9 +100,9 @@
 </p>
 <p>2026年12月18日韩国主要报纸头条新闻
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223005500038_P1.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223017800038_P1.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p>韩公布公共机构地方迁移计划 174家机构将迁出首都圈
+<p>韩国大学生反对弹劾最高院长集会游行和平结束
 </p>
 <p>2026年12月24日韩国主要报纸头条新闻
 </p>]]></content>
@@ -86,7 +113,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261224000200881</id>
     <title>韩国大学生反对弹劾最高院长集会游行和平结束</title>
-    <updated>2026-12-23T23:40:33+00:00</updated>
+    <updated>2026-12-24T01:23:45.771104+00:00</updated>
     <author>
       <name>张黎莉</name>
     </author>
@@ -112,9 +139,9 @@
 </p>
 <p>zhanglili456@yna.co.kr
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223005500038_P1.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223017800038_P1.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><em>韩公布公共机构地方迁移计划 174家机构将迁出首都圈</em>
+<p align="center"><em>韩国大学生反对弹劾最高院长集会游行和平结束</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261224000200881"/>
     <summary>韩联社首尔12月24日电 韩国多所高校学生23日举行大规模集会，谴责国会弹劾大法院（最高法院）院长曹喜大。学生们当天下午从首尔新村出发，游行至国会前，并于晚间结束集会。在历时约6小...</summary>
@@ -123,7 +150,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261216004000881</id>
     <title>韩联社评选2026年韩国十大新闻</title>
-    <updated>2026-12-23T23:00:08+00:00</updated>
+    <updated>2026-12-24T01:23:45.771104+00:00</updated>
     <content type="html"><![CDATA[<p>韩联社首尔12月24日电 韩联社评出2026年韩国十大新闻如下：一、法院认定“12·3紧急戒严”为内乱行为韩国大法院（最高法院）于12月14日就前行政安全部长官李祥敏参与内乱案作出...
 </p>
 <p>韩联社首尔12月24日电 韩联社评出2026年韩国十大新闻如下：
@@ -246,9 +273,9 @@
 </p>
 <p>lizhengyun@yna.co.kr
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223005500038_P1.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223017800038_P1.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><em>韩公布公共机构地方迁移计划 174家机构将迁出首都圈</em>
+<p align="center"><em>韩国大学生反对弹劾最高院长集会游行和平结束</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261216004000881"/>
     <summary>韩联社首尔12月24日电 韩联社评出2026年韩国十大新闻如下：一、法院认定“12·3紧急戒严”为内乱行为韩国大法院（最高法院）于12月14日就前行政安全部长官李祥敏参与内乱案作出...</summary>
@@ -257,7 +284,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261118004200881</id>
     <title>2026年12月24日韩国历史上的今天</title>
-    <updated>2026-12-23T23:47:43.726488+00:00</updated>
+    <updated>2026-12-24T01:23:45.771104+00:00</updated>
     <author>
       <name>尹洪京</name>
     </author>
@@ -295,9 +322,9 @@
 </p>
 <p>2019年 韩国总统文在寅在成都与中国国务院总理李克强、日本首相安倍晋三共同出席第八次韩中日领导人会议。三方一致认为，韩半岛实现完全无核化和永久和平符合三国利益，并将为此继续紧密合作。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223005500038_P1.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223017800038_P1.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><em>韩公布公共机构地方迁移计划 174家机构将迁出首都圈</em>
+<p align="center"><em>韩国大学生反对弹劾最高院长集会游行和平结束</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261118004200881"/>
     <summary>1906年 歌唱家李寅善（1906—1961）出生。1907年 抗日独立运动家、教育家李昇薰创建五山学校。1915年 朝鲜总督府颁布《朝鲜矿业令》，为日本掠夺韩国矿产铺平道路，并指...</summary>
@@ -306,7 +333,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261223003700881</id>
     <title>惠誉维持韩国主权信用评级AA-不变</title>
-    <updated>2026-12-23T23:47:43.726488+00:00</updated>
+    <updated>2026-12-24T01:23:45.771104+00:00</updated>
     <author>
       <name>朴慧润</name>
     </author>
@@ -320,9 +347,9 @@
 </p>
 <p align="center"><em>资料图片 韩联社</em>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223005500038_P1.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223017800038_P1.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p>韩公布公共机构地方迁移计划 174家机构将迁出首都圈
+<p>韩国大学生反对弹劾最高院长集会游行和平结束
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261223003700881"/>
     <summary>韩联社首尔12月23日电 国际信用评级机构惠誉23日宣布，维持韩国主权信用评级为“AA-”不变，评级展望也维持“稳定”（Stable）。惠誉预测，韩国国内生产总值（GDP）增速今明...</summary>
@@ -331,7 +358,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261223003500881</id>
     <title>详讯：韩32高校联合发声 5000余人游行反对弹劾最高院院长</title>
-    <updated>2026-12-24T00:06:49.929050+00:00</updated>
+    <updated>2026-12-24T01:23:45.771104+00:00</updated>
     <author>
       <name>李政芸</name>
     </author>
@@ -355,9 +382,9 @@
 </p>
 <p>lizhengyun@yna.co.kr
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223005500038_P1.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223017800038_P1.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><em>韩公布公共机构地方迁移计划 174家机构将迁出首都圈</em>
+<p align="center"><em>韩国大学生反对弹劾最高院长集会游行和平结束</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261223003500881"/>
     <summary>韩联社首尔12月23日电 韩国32所高校学生会23日发表联合声明，谴责国会通过大法院（最高法院）院长曹喜大弹劾案，称此举是因不服判决而对司法机关实施的政治报复，呼吁捍卫司法独立和三...</summary>
@@ -366,13 +393,13 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261223003600881</id>
     <title>韩国约5000名学生和市民集会抗议弹劾大法院院长</title>
-    <updated>2026-12-23T23:47:43.726488+00:00</updated>
+    <updated>2026-12-24T01:23:45.771104+00:00</updated>
     <author>
       <name>李政芸</name>
     </author>
     <content type="html"><![CDATA[<p>韩联社首尔12月23日电 韩国约5000名学生和市民23日在首尔新村举行大规模集会，抗议国会通过大法院（最高法院）院长曹喜大弹劾案，呼吁捍卫司法独立与三权分立原则。集会结束后，参加者向国会方向游行。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F23%2FACK20261223003600881_07_i_P4.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/23/ACK20261223003600881_07_i_P4.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>12月23日，在首尔新村，韩国学生和市民举行大规模集会，抗议国会通过大法院（最高法院）院长曹喜大弹劾案。 韩联社
 </p>
@@ -382,15 +409,15 @@
 </p>
 <p>自本月10日韩国国会通过曹喜大弹劾案以来，高丽大学、中央大学、釜山大学、延世大学、首尔大学、梨花女子大学等多所高校学生会相继通过决议，谴责曹喜大被弹劾。（完）
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F23%2FACK20261223003600881_05_i_P4.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/23/ACK20261223003600881_05_i_P4.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>12月23日，韩国学生和市民行进，抗议国会通过大法院（最高法院）院长曹喜大弹劾案。 韩联社
 </p>
 <p>lizhengyun@yna.co.kr
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223005500038_P1.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223017800038_P1.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><em>韩公布公共机构地方迁移计划 174家机构将迁出首都圈</em>
+<p align="center"><em>韩国大学生反对弹劾最高院长集会游行和平结束</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261223003600881"/>
     <summary>韩联社首尔12月23日电 韩国约5000名学生和市民23日在首尔新村举行大规模集会，抗议国会通过大法院（最高法院）院长曹喜大弹劾案，呼吁捍卫司法独立与三权分立原则。集会结束后，参加...</summary>
@@ -399,7 +426,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261223003400881</id>
     <title>2027韩国购物季开幕 1800多家企业参加</title>
-    <updated>2026-12-23T23:47:43.726488+00:00</updated>
+    <updated>2026-12-24T01:23:45.771104+00:00</updated>
     <author>
       <name>朴慧润</name>
     </author>
@@ -411,13 +438,13 @@
 </p>
 <p>饮食方面，以“K-Tasting”为主题的丰富多彩的体验互动将在大田和釜山等地举行，积极吸引外国人游客；体验方面，将举行爬山、跑步和桑拿等展现韩国人日常生活的体验活动。（完）
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122312440001300_P4.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122312440001300_P4.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>12月23日，在首尔明洞，“2027韩国购物季”活动开幕式举行。图为韩国文化体育观光部长官姜由祯（左三）和韩国访韩年委员会委员长、新罗酒店社长李富真（右三）等人士合影留念。 韩联社
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223005500038_P1.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223017800038_P1.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><em>韩公布公共机构地方迁移计划 174家机构将迁出首都圈</em>
+<p align="center"><em>韩国大学生反对弹劾最高院长集会游行和平结束</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261223003400881"/>
     <summary>韩联社首尔12月23日电 韩国最大规模购物庆典——“2027韩国购物季”（KOREA GRAND SALE）活动将于23日至明年2月13日举行，为期53天。韩国购物季始于2011年...</summary>
@@ -426,7 +453,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261223002500881</id>
     <title>2026年12月23日韩联社要闻简报</title>
-    <updated>2026-12-23T23:47:43.726488+00:00</updated>
+    <updated>2026-12-24T01:23:45.771104+00:00</updated>
     <author>
       <name>尹洪京</name>
     </author>
@@ -450,9 +477,9 @@
 </p>
 <p>资料图片：由上到下依次为韩国银行、NH农协银行、KOTRA标志 韩联社
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223005500038_P1.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223017800038_P1.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><em>韩公布公共机构地方迁移计划 174家机构将迁出首都圈</em>
+<p align="center"><em>韩国大学生反对弹劾最高院长集会游行和平结束</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261223002500881"/>
     <summary>▲韩公布公共机构地方迁移计划 174家机构将迁出首尔韩国政府23日公布第二轮公共机构地方迁移计划。韩国银行（央行）、农协中央会、大韩贸易投资振兴公社（KOTRA）等174家机构将从...</summary>
@@ -461,7 +488,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261223002400881</id>
     <title>韩国三养食品首座海外工厂在浙江嘉兴建成</title>
-    <updated>2026-12-23T23:47:43.726488+00:00</updated>
+    <updated>2026-12-24T01:23:45.771104+00:00</updated>
     <author>
       <name>刘羽安</name>
     </author>
@@ -479,9 +506,9 @@
 </p>
 <p>三养食品嘉兴工厂 三养食品供图（图片严禁转载复制）
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223005500038_P1.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223017800038_P1.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><em>韩公布公共机构地方迁移计划 174家机构将迁出首都圈</em>
+<p align="center"><em>韩国大学生反对弹劾最高院长集会游行和平结束</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261223002400881"/>
     <summary>韩联社首尔12月23日电 韩国食品公司三养食品23日表示，当天在中国浙江省嘉兴市经济技术开发区举行嘉兴工厂竣工仪式。这是三养食品首座海外工厂。工厂将于明年1月正式投产，生产的产品将...</summary>
@@ -490,7 +517,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261223002300881</id>
     <title>首尔中央地方法院开全体法官会议讨论曹喜大弹劾案</title>
-    <updated>2026-12-23T23:47:43.726488+00:00</updated>
+    <updated>2026-12-24T01:23:45.771104+00:00</updated>
     <author>
       <name>朴慧润</name>
     </author>
@@ -514,9 +541,9 @@
 </p>
 <p>韩大学生团体今晚将游行至国会 反对弹劾最高院长
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223005500038_P1.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223017800038_P1.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p>韩公布公共机构地方迁移计划 174家机构将迁出首都圈
+<p>韩国大学生反对弹劾最高院长集会游行和平结束
 </p>
 <p>首尔中央地方法院开全体法官会议讨论曹喜大弹劾案
 </p>]]></content>
@@ -527,7 +554,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261223001900881</id>
     <title>调查：今年弃朝投韩劳动者月均收入同比增3.9%</title>
-    <updated>2026-12-23T23:47:43.726488+00:00</updated>
+    <updated>2026-12-24T01:23:45.771104+00:00</updated>
     <author>
       <name>朴慧润</name>
     </author>
@@ -541,9 +568,9 @@
 </p>
 <p>资料图片：离朝人员支援财团发布的2026北乡民相关数据 韩联社/离朝人员支援财团供图
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223005500038_P1.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223017800038_P1.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p>韩公布公共机构地方迁移计划 174家机构将迁出首都圈
+<p>韩国大学生反对弹劾最高院长集会游行和平结束
 </p>
 <p>调查：今年弃朝投韩劳动者月均收入同比增3.9%
 </p>]]></content>
@@ -554,15 +581,15 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261223002200881</id>
     <title>股市收盘:KOSDAQ▼3.74</title>
-    <updated>2026-12-23T23:47:43.726488+00:00</updated>
+    <updated>2026-12-24T01:23:45.771104+00:00</updated>
     <author>
       <name>中文新闻组</name>
     </author>
     <content type="html"><![CDATA[<p>KOSDAQ收盘报740.53点，较前一交易日下跌3.74点。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223005500038_P1.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223017800038_P1.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p>韩公布公共机构地方迁移计划 174家机构将迁出首都圈
+<p>韩国大学生反对弹劾最高院长集会游行和平结束
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261223002200881"/>
     <summary>KOSDAQ收盘报740.53点，较前一交易日下跌3.74点。</summary>
@@ -571,15 +598,15 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261223002100881</id>
     <title>股市收盘:KOSPI▲50.03</title>
-    <updated>2026-12-23T23:47:43.726488+00:00</updated>
+    <updated>2026-12-24T01:23:45.771104+00:00</updated>
     <author>
       <name>中文新闻组</name>
     </author>
     <content type="html"><![CDATA[<p>KOSPI收盘报5223.44点，较前一交易日上升50.03点。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223005500038_P1.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223017800038_P1.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p>韩公布公共机构地方迁移计划 174家机构将迁出首都圈
+<p>韩国大学生反对弹劾最高院长集会游行和平结束
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261223002100881"/>
     <summary>KOSPI收盘报5223.44点，较前一交易日上升50.03点。</summary>
@@ -588,15 +615,15 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261223002000881</id>
     <title>15：30外汇汇率:1美元=1338.9韩元</title>
-    <updated>2026-12-23T23:47:43.726488+00:00</updated>
+    <updated>2026-12-24T01:23:45.771104+00:00</updated>
     <author>
       <name>中文新闻组</name>
     </author>
     <content type="html"><![CDATA[<p>韩元对美元汇率报1338.9，较前一交易日上升0.4韩元。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223005500038_P1.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223017800038_P1.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p>韩公布公共机构地方迁移计划 174家机构将迁出首都圈
+<p>韩国大学生反对弹劾最高院长集会游行和平结束
 </p>
 <p>15：30外汇汇率:1美元=1338.9韩元
 </p>]]></content>
@@ -607,7 +634,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261223001800881</id>
     <title>韩今年前10月出生人口同比增13.9% 增幅创新高</title>
-    <updated>2026-12-24T00:06:49.929050+00:00</updated>
+    <updated>2026-12-24T01:23:45.771104+00:00</updated>
     <author>
       <name>刘羽安</name>
     </author>
@@ -617,13 +644,13 @@
 </p>
 <p>另外，10月总和生育率为0.9，同比增加0.08；结婚登记量为1.7万对，同比减少12.9%，已连续3个月下降；离婚登记量为7426对，同比减少0.7%。尽管出生人口有所增加，但死亡人口仍多于出生人口，韩国10月人口自然减少7077人。（完）
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F25%2FPYH2026112509450001300_P4.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/25/PYH2026112509450001300_P4.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>资料图片：儿童用品卖场 韩联社</em>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223005500038_P1.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223017800038_P1.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><em>韩公布公共机构地方迁移计划 174家机构将迁出首都圈</em>
+<p align="center"><em>韩国大学生反对弹劾最高院长集会游行和平结束</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261223001800881"/>
     <summary>韩联社世宗12月23日电 韩国国家数据处23日发布的“2026年10月人口动向”资料显示，今年前10个月出生人口达到24.3万人，同比增加13.9%，出生人口规模创2019年以来同...</summary>
@@ -632,7 +659,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261223001700881</id>
     <title>BTS智旻《Like Crazy》Spotify播放量破15亿</title>
-    <updated>2026-12-23T23:47:43.726488+00:00</updated>
+    <updated>2026-12-24T01:23:45.771104+00:00</updated>
     <author>
       <name>尹洪京</name>
     </author>
@@ -652,9 +679,9 @@
 </p>
 <p>防弹智旻《Who》Spotify播放量破25亿
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223005500038_P1.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223017800038_P1.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p>韩公布公共机构地方迁移计划 174家机构将迁出首都圈
+<p>韩国大学生反对弹劾最高院长集会游行和平结束
 </p>
 <p>BTS智旻《Like Crazy》Spotify播放量破15亿
 </p>]]></content>
@@ -663,9 +690,9 @@
     <published>2026-12-23T14:40:42+09:00</published>
   </entry>
   <entry>
-    <id>https://cn.yna.co.kr/view/ACK20261223001600881</id>
+    <id>https://cn.yna.co.kr/view/ACK20261223001600881?section=politics/index</id>
     <title>韩公布公共机构地方迁移计划 174家机构将迁出首都圈</title>
-    <updated>2026-12-23T23:47:43.726488+00:00</updated>
+    <updated>2026-12-24T07:44:19+09:00</updated>
     <author>
       <name>刘羽安</name>
     </author>
@@ -679,22 +706,30 @@
 </p>
 <p>政府表示，174家机构迁址后，预计约3.5万名从业人员将迁往地方，连同家属及相关产业，人口分散规模有望达到约7.5万人。未来十年，地方还将新增约5万个就业岗位。（完）
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/23/ACK20261223001600881_02_i_P4.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F23%2FACK20261223001600881_02_i_P4.jpg&q=75"/>
 </p>
 <p>资料图片：由上到下依次为韩国银行、NH农协银行、KOTRA标志 韩联社
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223005500038_P1.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122404430088100_P2.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><em>韩公布公共机构地方迁移计划 174家机构将迁出首都圈</em>
+<p align="center"><em>兴高采烈迎寒假</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122403420088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>春川大雾弥漫</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122402940088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>青瓦台贺年卡</em>
 </p>]]></content>
-    <link href="https://cn.yna.co.kr/view/ACK20261223001600881"/>
+    <link href="https://cn.yna.co.kr/view/ACK20261223001600881?section=politics/index"/>
     <summary>韩联社首尔12月23日电 韩国政府23日在首尔办公楼举行记者会，公布第二轮公共机构地方迁移计划。韩国银行（央行）、农协中央会、大韩贸易投资振兴公社（KOTRA）等174家机构将从首...</summary>
     <published>2026-12-23T14:14:26+09:00</published>
   </entry>
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261223000800881?section=politics/index</id>
     <title>韩美或在战权移交完成后更新作战计划</title>
-    <updated>2026-12-23T11:00:10+09:00</updated>
+    <updated>2026-12-23T02:00:10+00:00</updated>
     <content type="html"><![CDATA[<p>韩联社首尔12月23日电 韩美将在战时作战指挥权（战权）移交完成之后更新联合作战计划。
 </p>
 <p>韩国国防部长官姜信哲23日向韩联社记者表示，韩美一致认为，战权移交完成后，作战计划也应该随之更新。他说，作战计划本身需要不断更新，因此要由韩美双方协商作出决定，并非只由美方提出要求而予以修改。被问及明年初举行的第58次韩美安保会议（SCM）是否会讨论相关问题时，姜信哲回答，该会议不是讨论作战计划的场合。
@@ -710,6 +745,18 @@
 <p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122216990001300_P4.jpg&q=75"/>
 </p>
 <p align="center"><em>资料图片：韩国防长姜信哲 韩联社</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122404430088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>兴高采烈迎寒假</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122403420088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>春川大雾弥漫</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122402940088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>青瓦台贺年卡</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261223000800881?section=politics/index"/>
     <summary>韩联社首尔12月23日电 韩美将在战时作战指挥权（战权）移交完成之后更新联合作战计划。韩国国防部长官姜信哲23日向韩联社记者表示，韩美一致认为，战权移交完成后，作战计划也应该随之更...</summary>
@@ -733,6 +780,18 @@
 <p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122216150001300_P4.jpg&q=75"/>
 </p>
 <p>12月22日，在首尔汝矣岛国会大楼，国会弹劾检控团与媒体记者座谈。 韩联社
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122404430088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>兴高采烈迎寒假</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122403420088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>春川大雾弥漫</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122402940088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>青瓦台贺年卡</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261222003500881?section=politics/index"/>
     <summary>韩联社首尔12月22日电 韩国国会弹劾检控团22日就大法院（最高法院）院长曹喜大弹劾案向宪法裁判所（宪法法院）提交举证计划书及证据清单，表明将申请把多名大法院法官们列为证人。宪法法...</summary>
@@ -741,7 +800,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261222003300881?section=politics/index</id>
     <title>韩总统府：韩美元首会谈推动双边关系获进展</title>
-    <updated>2026-12-22T09:46:51+00:00</updated>
+    <updated>2026-12-24T01:23:45.771104+00:00</updated>
     <author>
       <name>全寅庆</name>
     </author>
@@ -756,6 +815,18 @@
 <p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2025%2F12%2F24%2F48%2FPCM20251224000048990_P4.jpg&q=75"/>
 </p>
 <p align="center"><em>资料图片：青瓦台 韩联社</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122403420088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>春川大雾弥漫</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122402940088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>青瓦台贺年卡</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122324620088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>大学生游行反对弹劾最高法院长</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261222003300881?section=politics/index"/>
     <summary>韩联社首尔12月22日电 韩国总统府青瓦台22日表示，美国总统特朗普在日前举行的韩美领导人会谈上提及从韩半岛撤离驻韩美军可能性只不过是一个“小插曲”，从大局来看，此次会谈推动双边关...</summary>
@@ -779,6 +850,18 @@
 <p>资料图片：中共中央政治局委员、外交部长王毅 韩联社/联合采访团
 </p>
 <p>lizhengyun@yna.co.kr
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122404430088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>兴高采烈迎寒假</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122403420088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>春川大雾弥漫</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122402940088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>青瓦台贺年卡</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261222003200881?section=politics/index"/>
     <summary>韩联社北京12月22日电 中国外交部发言人郭嘉昆22日在例行记者会上回答韩联社记者提问时证实，中共中央政治局委员、外交部长王毅向韩国新任外交部长官任雄淳致电表示祝贺。郭嘉昆表示，中...</summary>
@@ -806,6 +889,18 @@
 <p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F17%2FPYH2026121700030001300_P4.jpg&q=75"/>
 </p>
 <p>当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左二）和美国战争部（国防部）部长赫格塞思（右二）举行会晤。 韩联社/国防部供图（图片严禁转载复制）
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122404430088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>兴高采烈迎寒假</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122403420088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>春川大雾弥漫</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122402940088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>青瓦台贺年卡</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261222001600881?section=politics/index"/>
     <summary>韩联社首尔12月22日电 韩国国防部22日表示，韩美两国国防部门已就战时作战指挥权（以下简称“战权”）移交目标年份形成共识，计划在明年初举行的第58次韩美安保会议（SCM）上正式公...</summary>
@@ -829,6 +924,18 @@
 <p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122203640001300_P4.jpg&q=75"/>
 </p>
 <p>12月22日，在国会，金民锡就多所高校将联合举行集会谴责大法院院长曹喜大弹劾案表明立场。 韩联社
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122404430088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>兴高采烈迎寒假</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122403420088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>春川大雾弥漫</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122402940088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>青瓦台贺年卡</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261222001200881?section=politics/index"/>
     <summary>韩联社首尔12月22日电 韩国执政党共同民主党党首金民锡22日就多所高校总学生会将联合举行集会谴责国会通过大法院（最高法院）院长曹喜大弹劾案一事表示，民主党希望随时随地与大学生开展...</summary>
@@ -852,6 +959,18 @@
 <p>12月21日，在国会，崔民熙出席共同民主党伦理审判院复审。 韩联社
 </p>
 <p>lizhengyun@yna.co.kr
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122404430088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>兴高采烈迎寒假</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122403420088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>春川大雾弥漫</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122402940088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>青瓦台贺年卡</em>
 </p>
 <p>韩执政党最高委员崔民熙被中止党员权利两年
 </p>]]></content>
@@ -881,6 +1000,18 @@
 <p>对于特朗普提及从韩半岛撤离驻韩美军可能性一事，任雄淳说，这并非特朗普第一次进行相关发言。安全问题事关国家存亡，应该严肃对待。但如今我国经济、军事实力较前大幅提升，无需持有过于悲观的态度，而应以冷静、理性的态度作出应对。（完）
 </p>
 <p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122115710001300_P4.jpg&q=75"/>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122404430088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>兴高采烈迎寒假</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122403420088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>春川大雾弥漫</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122402940088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>青瓦台贺年卡</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261221003100881?section=politics/index"/>
     <summary>韩联社首尔12月21日电 韩国新任外交部长官任雄淳21日表示，将致力于韩美落实领导人共识不受美国对韩贸易逆差问题影响。任雄淳当天首次到位于首尔钟路区的外交部大楼上班，并在上班路上接...</summary>
@@ -911,6 +1042,18 @@
 </p>
 <p>韩执政党党首：倾听大学生对弹劾最高院长的意见
 </p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122404430088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>兴高采烈迎寒假</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122403420088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>春川大雾弥漫</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122402940088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>青瓦台贺年卡</em>
+</p>
 <p>韩总统府对最高院长遭弹劾引发舆情表示严重关切
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261221001700881?section=politics/index"/>
@@ -939,6 +1082,18 @@
 <p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F08%2F10%2FPYH2026081006000001300_P4.jpg&q=75"/>
 </p>
 <p align="center"><em>资料图片：郑缤娜 韩联社</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122404430088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>兴高采烈迎寒假</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122403420088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>春川大雾弥漫</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122402940088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>青瓦台贺年卡</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261221001600881?section=politics/index"/>
     <summary>韩联社首尔12月21日电 韩国国防部发言人郑缤娜（音）21日在例行记者会上表示，韩美国防部门从未讨论过驻韩美军撤离或裁员等事宜。郑缤娜表示，不管是上周举行的韩美防长会谈，还是其间举...</summary>
@@ -947,7 +1102,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261221000600881?section=politics/index</id>
     <title>民调：李在明施政好评率首次跌破30%</title>
-    <updated>2026-12-23T08:22:03.775052+00:00</updated>
+    <updated>2026-12-24T01:23:45.771104+00:00</updated>
     <author>
       <name>边龙珠</name>
     </author>
@@ -964,6 +1119,18 @@
 <p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122100860001300_P4.jpg&q=75"/>
 </p>
 <p>资料图片：12月21日，在京畿道城南市的首尔机场，韩国总统李在明（右二）和夫人金惠景结束美国、秘鲁之行后回国，同前来迎接的人士握手交谈。 韩联社
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122402940088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>青瓦台贺年卡</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122324620088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>大学生游行反对弹劾最高法院长</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122318920088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>雪中送炭暖人心</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261221000600881?section=politics/index"/>
     <summary>韩联社首尔12月21日电 韩国民调机构Realmeter21日发布的民调结果显示，总统李在明的施政好评率降至29.3%，首次跌破30%。受日刊《亚洲经济》委托，Realmeter于...</summary>
@@ -989,6 +1156,18 @@
 <p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F20%2FACK20261220001300881_02_i_P4.jpg&q=75"/>
 </p>
 <p>12月21日，在京畿道城南市的首尔机场，李在明（左）和夫人金惠景结束美国、秘鲁之行后回国。 韩联社
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122404430088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>兴高采烈迎寒假</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122403420088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>春川大雾弥漫</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122402940088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>青瓦台贺年卡</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261220001300881?section=politics/index"/>
     <summary>韩联社首尔12月21日电 韩国总统李在明结束为期9天的美国、秘鲁之行，于21日上午回国。预计李在明将盘点此次出访成果，并谋划后续举措，推动相关成果落地。在韩美领导人已就重启安全磋商...</summary>
@@ -997,7 +1176,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261220001000881?section=politics/index</id>
     <title>韩执政党党首：倾听大学生对弹劾最高院长的意见</title>
-    <updated>2026-12-23T08:22:03.775052+00:00</updated>
+    <updated>2026-12-24T01:23:45.771104+00:00</updated>
     <author>
       <name>全寅庆</name>
     </author>
@@ -1014,6 +1193,18 @@
 <p>金民锡强调，近两年来，解决司法机关违法、违宪问题的呼声持续不断，其中包括弹劾大法院长，但国会其间始终保持了克制。国会认为，若继续对有关情况放任不管，将无法挽救民主秩序与司法部门的未来，而且这也是一种渎职行为，故作出弹劾决定。
 </p>
 <p>金民锡认为，在弹劾审判过程中，国民将能了解到更多争点和事实真相，舆情会随之发生变化。（完）
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122403420088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>春川大雾弥漫</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122402940088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>青瓦台贺年卡</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122324620088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>大学生游行反对弹劾最高法院长</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261220001000881?section=politics/index"/>
     <summary>韩联社首尔12月20日电 韩国执政党共同民主党党首金民锡20日就各大院校学生纷纷发表声明反对弹劾大法院（最高法院）院长曹喜大一事表示，民主党正对相关情况高度关切，并倾听学生们的各种...</summary>
@@ -1037,6 +1228,18 @@
 <p>当地时间12月19日，在美国佛罗里达州迈阿密国际机场，韩国总统李在明（右）和夫人金惠景在总统专机“空军一号”舷梯上向送行人群致意。 韩联社
 </p>
 <p>韩青瓦台：韩美元首暂无计划借会谈之机打高球
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122404430088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>兴高采烈迎寒假</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122403420088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>春川大雾弥漫</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122402940088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>青瓦台贺年卡</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261220000300881?section=politics/index"/>
     <summary>韩联社迈阿密12月19日电 韩国总统李在明19日结束对美国和秘鲁的访问行程，从迈阿密启程回国。李在明13日抵达美国，出席二十国集团（G20）领导人第二十一次峰会，并借机与加拿大、英...</summary>
@@ -1045,7 +1248,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261220000400881?section=politics/index</id>
     <title>李在明批准国情院院长、统一部长任命案</title>
-    <updated>2026-12-23T08:22:03.775052+00:00</updated>
+    <updated>2026-12-24T01:23:45.771104+00:00</updated>
     <author>
       <name>刘羽安</name>
     </author>
@@ -1064,6 +1267,18 @@
 <p>韩情报机构首长被提名人回应在华任职经历争议
 </p>
 <p>韩国情报首长人选：推动中方为缓和半岛紧张局势发挥作用
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122403420088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>春川大雾弥漫</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122402940088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>青瓦台贺年卡</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122324620088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>大学生游行反对弹劾最高法院长</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261220000400881?section=politics/index"/>
     <summary>韩联社迈阿密12月19日电 韩国总统府青瓦台19日发布消息称，李在明当天在美国迈阿密正式批准了国家情报院（国情院）院长被提名人康锦实、统一部长官被提名人洪翼杓的人事任命案。此前，由...</summary>
@@ -1072,7 +1287,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261220000100881?section=politics/index</id>
     <title>韩美元首商定推动安全磋商提速</title>
-    <updated>2026-12-23T08:22:03.775052+00:00</updated>
+    <updated>2026-12-24T01:23:45.771104+00:00</updated>
     <content type="html"><![CDATA[<p>韩联社迈阿密12月19日电 韩国总统李在明和美国总统特朗普18日举行会谈，就核动力潜艇建造等安全事宜、造船合作等议题交换意见，并商定正式讨论相关安全问题。
 </p>
 <p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fap%2F2026%2F12%2F19%2FPAP20261219062101009_P4.jpg&q=75"/>
@@ -1096,6 +1311,18 @@
 <p>魏圣洛表示，双方通过此次会谈检查韩美同盟面临的问题，并就互利发展方案进行坦诚交流，具有重要意义。政府将与美方保持沟通，致力于推动韩美同盟发展，维护韩半岛和平。（完）
 </p>
 <p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121902200001300_P4.jpg&q=75"/>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122402940088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>青瓦台贺年卡</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122324620088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>大学生游行反对弹劾最高法院长</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122318920088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>雪中送炭暖人心</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261220000100881?section=politics/index"/>
     <summary>韩联社迈阿密12月19日电 韩国总统李在明和美国总统特朗普18日举行会谈，就核动力潜艇建造等安全事宜、造船合作等议题交换意见，并商定正式讨论相关安全问题。据韩国总统府青瓦台国家安保...</summary>
@@ -1139,6 +1366,18 @@
 <p>两国元首还在开场发言中互相表达了赞赏。李在明表示，我最近看了经济增长率数据，看到在特朗普总统的卓越领导下，美国经济重新焕发生机，感到非常高兴。特朗普表示，我们一直与韩国保持着良好关系。李在明总统就职以来，我一直把他当作朋友。（完）
 </p>
 <p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121902230001300_P4.jpg&q=75"/>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122404430088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>兴高采烈迎寒假</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122403420088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>春川大雾弥漫</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122402940088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>青瓦台贺年卡</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261219000300881?section=politics/index"/>
     <summary>韩联社华盛顿、棕榈滩12月18日电 韩国总统李在明18日在位于美国佛罗里达州棕榈滩的海湖庄园同美国总统特朗普举行会谈，双方就重要安全问题之一的战时作战指挥权（战权）及驻韩美军问题交...</summary>
@@ -1166,6 +1405,18 @@
 <p>李在明结束秘鲁访问行程 将再赴美会晤特朗普
 </p>
 <p>韩美元首将实现近一年半四度会晤 或主谈安全
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122404430088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>兴高采烈迎寒假</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122403420088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>春川大雾弥漫</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122402940088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>青瓦台贺年卡</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261219000100881?section=politics/index"/>
     <summary>韩联社棕榈滩12月18日电 韩国总统李在明18日在位于美国佛罗里达州棕榈滩的海湖庄园同美国总统特朗普举行会谈。两位领导人在现场接受媒体记者采访。被问及“是否会在此次会谈上与特朗普总...</summary>
@@ -1193,6 +1444,18 @@
 <p>粮食产量同比增长2.3%，为489万吨，较韩国多出75万吨。其中大米产量同比增长4.5%，达225万吨，为韩国的63.5%水平。
 </p>
 <p>人口方面，朝鲜总人口为2594万人，约为韩国（5182万人）的一半。韩朝人口总量为7776万人。朝鲜总和生育率为1.59，较韩国高出0.79。朝鲜男女预期寿命分别为72.8岁和79.1岁，较韩国分别短8.4岁和7.8岁。（完）
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122404430088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>兴高采烈迎寒假</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122403420088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>春川大雾弥漫</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122402940088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>青瓦台贺年卡</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261222001700881?section=nk/index"/>
     <summary>韩联社世宗12月22日电 据韩国国家数据处22日发布的“2026年朝鲜主要统计指标”资料，朝鲜2025年经济增长率连续第三年保持在3%以上，人均国民总收入（GNI）增速达9%，但韩...</summary>
@@ -1201,7 +1464,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261222000200881?section=nk/index</id>
     <title>朝鲜劳动党九届三中全会闭幕 金正恩强调增强核力量</title>
-    <updated>2026-12-22T13:47:12.855881+00:00</updated>
+    <updated>2026-12-24T01:23:45.771104+00:00</updated>
     <author>
       <name>刘羽安</name>
     </author>
@@ -1224,6 +1487,18 @@
 <p>全会还讨论了2026年党和国家政策执行情况及2027年工作计划、劳动党中央检查委员会2026年度工作、改善残疾人保护工作、加强执法机关职能及作用、2026年国家预算执行情况及2027年国家预算案、组织问题等。（完）
 </p>
 <p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122201230004200_P4.jpg&q=75"/>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122403420088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>春川大雾弥漫</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122402940088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>青瓦台贺年卡</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122324620088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>大学生游行反对弹劾最高法院长</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261222000200881?section=nk/index"/>
     <summary>韩联社首尔12月22日电 朝鲜国务委员会委员长金正恩在劳动党九届三中全会上再次强调加强核武力，并表示不容忍“敌对势力”单方面改变现状的企图，明确表达谋求拥核国家地位获得认可的意图。...</summary>
@@ -1251,6 +1526,18 @@
 <p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2024%2F01%2F01%2F16%2FPCM20240101000016990_P4.jpg&q=75"/>
 </p>
 <p>资料图片：朴正天 韩联社/朝中社（图片仅限韩国国内使用，严禁转载复制）
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122404430088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>兴高采烈迎寒假</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122403420088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>春川大雾弥漫</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122402940088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>青瓦台贺年卡</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261222000600881?section=nk/index"/>
     <summary>韩联社首尔12月22日电 据朝中社22日发布的公报，在前一天闭幕的劳动党第九届中央委员会第三次全会上，朝鲜对党政军核心领导班子实施人事任免，劳动党中央委员会书记朱昌日被提名为最高人...</summary>
@@ -1273,6 +1560,18 @@
 </p>
 <p align="center"><em>资料图片：中国白酒 韩联社</em>
 </p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122404430088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>兴高采烈迎寒假</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122403420088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>春川大雾弥漫</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122402940088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>青瓦台贺年卡</em>
+</p>
 <p>韩国高粱酒进口额创26年新高 价格走高成主因
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261222000700881?section=economy/index"/>
@@ -1287,6 +1586,18 @@
       <name>中文新闻组</name>
     </author>
     <content type="html"><![CDATA[<p>KOSPI开盘报5200.64点，较前一交易日上升27.23点。
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122404430088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>兴高采烈迎寒假</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122403420088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>春川大雾弥漫</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122402940088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>青瓦台贺年卡</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261223000500881?section=economy/index"/>
     <summary>KOSPI开盘报5200.64点，较前一交易日上升27.23点。</summary>
@@ -1300,6 +1611,18 @@
       <name>中文新闻组</name>
     </author>
     <content type="html"><![CDATA[<p>KOSDAQ开盘报745.65点，较前一交易日上升1.38点。
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122404430088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>兴高采烈迎寒假</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122403420088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>春川大雾弥漫</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122402940088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>青瓦台贺年卡</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261223000400881?section=economy/index"/>
     <summary>KOSDAQ开盘报745.65点，较前一交易日上升1.38点。</summary>
@@ -1331,6 +1654,18 @@
 <p>详讯：SK海力士二季度营业利润创历史新高
 </p>
 <p>SK海力士二季度营业利润同比增557.2%再创新高
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122404430088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>兴高采烈迎寒假</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122403420088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>春川大雾弥漫</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122402940088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>青瓦台贺年卡</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261222003600881?section=economy/index"/>
     <summary>韩联社首尔12月22日电 据韩国半导体行业22日消息，SK海力士将在美国硅谷建立用于测试人工智能（AI）内存的数据中心。据介绍，SK海力士正为在美国加州圣何塞南部建立上述数据中心开...</summary>
@@ -1339,7 +1674,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261222002100881?section=economy/index</id>
     <title>韩青年年均收入近16万元 约为中老年人群体七成</title>
-    <updated>2026-12-23T08:22:03.775052+00:00</updated>
+    <updated>2026-12-24T01:23:45.771104+00:00</updated>
     <author>
       <name>朴慧润</name>
     </author>
@@ -1352,6 +1687,18 @@
 <p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F16%2FPYH2026121612750001300_P4.jpg&q=75"/>
 </p>
 <p>资料图片：一名求职者观看招聘信息公告栏。 韩联社
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122403420088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>春川大雾弥漫</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122402940088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>青瓦台贺年卡</em>
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122324620088100_P2.jpg&q=75"/>
+</p>
+<p align="center"><em>大学生游行反对弹劾最高法院长</em>
 </p>
 <p>韩青年年均收入近16万元 约为中老年人群体七成
 </p>]]></content>
@@ -1367,6 +1714,18 @@
       <name>中文新闻组</name>
     </author>
     <content type="html"><![CDATA[<p>KOSDAQ收盘报744.27点，较前一交易日下跌14.92点。
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122404430088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>兴高采烈迎寒假</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122403420088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>春川大雾弥漫</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122402940088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>青瓦台贺年卡</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261222002000881?section=economy/index"/>
     <summary>KOSDAQ收盘报744.27点，较前一交易日下跌14.92点。</summary>
@@ -1380,6 +1739,18 @@
       <name>中文新闻组</name>
     </author>
     <content type="html"><![CDATA[<p>KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122404430088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>兴高采烈迎寒假</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122403420088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>春川大雾弥漫</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122402940088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>青瓦台贺年卡</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261222001900881?section=economy/index"/>
     <summary>KOSPI收盘报5173.41点，较前一交易日下跌116.93点。</summary>
@@ -1394,32 +1765,22 @@
     </author>
     <content type="html"><![CDATA[<p>韩元对美元汇率报1339.3，较前一交易日下跌6.9韩元。
 </p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122404430088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>兴高采烈迎寒假</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122403420088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>春川大雾弥漫</em>
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122402940088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>青瓦台贺年卡</em>
+</p>
 <p>15：30外汇汇率:1美元=1339.3韩元
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261222001800881?section=economy/index"/>
     <summary>韩元对美元汇率报1339.3，较前一交易日下跌6.9韩元。</summary>
     <published>2026-12-22T15:31:40+09:00</published>
-  </entry>
-  <entry>
-    <id>https://cn.yna.co.kr/view/ACK20261222001500881?section=economy/index</id>
-    <title>韩政府预测明年GDP增长3.9% 将大力扶持芯片AI产业</title>
-    <updated>2026-12-23T11:12:33.128239+00:00</updated>
-    <content type="html"><![CDATA[<p>韩联社世宗12月22日电 韩国政府22日预测，明年国内生产总值（GDP）增幅将达3.9%，并计划重点发展半导体和人工智能（AI）等核心产业。
-</p>
-<p>副总理兼财政经济部长官李炯日当天在总统府青瓦台出席国务会议，向总统李在明汇报包含上述内容的“2027年度经济政策方向”等。
-</p>
-<p>财政部预测，今明两年的实际GDP增速将分别为3.8%和3.9%。得益于出口、投资势头良好和内需改善等，明年经济增速将同比上升0.1个百分点。若预测成为现实，明年经济增速将是自2021年（4.7%）以来的最高值。
-</p>
-<p>出口方面，考虑到韩国今年前11个月累计出口额突破1万亿美元大关，预计韩国今年有望赶超荷兰，成为继中国、美国和德国之后的全球第四大出口国。政府同时预测，今年人均国民总收入（GNI）有望达到4.5万美元左右。
-</p>
-<p>财政部预测，半导体热潮有望延续到明年，据此认为，明年可能实现潜在GDP增幅3%、出口跻身全球第4、人均国民总收入5万美元的“3·4·5远景”。（完）
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122214600001300_P4.jpg&q=75"/>
-</p>
-<p>12月22日，在中央政府首尔办公楼，李炯日（左三）介绍“2027年度经济政策方向”等。 韩联社
-</p>]]></content>
-    <link href="https://cn.yna.co.kr/view/ACK20261222001500881?section=economy/index"/>
-    <summary>韩联社世宗12月22日电 韩国政府22日预测，明年国内生产总值（GDP）增幅将达3.9%，并计划重点发展半导体和人工智能（AI）等核心产业。副总理兼财政经济部长官李炯日当天在总统府...</summary>
-    <published>2026-12-22T14:51:12+09:00</published>
   </entry>
 </feed>

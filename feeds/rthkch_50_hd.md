@@ -1,3 +1,53 @@
+### 台股初段升近2%
+
+*2026-12-24 09:08*
+
+added by RTHK
+
+2026-12-24 HKT 09:08
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882674_1_20261224090648.jpg?w=1200&ssl=1&quality=75"></div>
+
+台灣加權指數較早時報37927點，升656點，升幅1.76%。（港台圖片）
+
+台灣股市開市初段上升，加權指數較早時報37927點，升656點，升幅1.76%。 編輯：方嘉莉
+
+
+---
+### 韓國首爾8500人集會遊行　反對彈劾最高法院院長曹喜大
+
+*2026-12-24 08:47*
+
+added by RTHK
+
+韓國首爾8500人集會遊行 反對彈劾最高法院院長曹喜大
+
+2026-12-24 HKT 08:47
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882673_1_20261224084756.jpg?w=1200&ssl=1&quality=75"></div>
+
+參加者先在首爾西部的延世大學附近集合。（路透社）
+
+韓國首爾昨晚有大約8500人集會遊行，反對彈劾最高法院院長曹喜大，呼籲捍衛司法獨立和三權分立原則。 參加者先在首爾西部的延世大學附近集合，隨後在多間大學學生會組成的聯盟號召下，遊行前往位於汝矣島的國會。 學生會發表聯合聲明，指兩年前的冬天，他們曾經為捍衛民主憲政秩序，挺身反對時任總統尹錫悅發動內亂。但國會本月10日通過曹喜大彈劾案，讓他們不得不再次追問，韓國民主是否朝著正確的方向發展。 聲明強調，國會行使彈劾權是憲法和法律賦予制衡司法機關的手段，但若果因為對個案審理過程和結果，心存政治不滿而彈劾法官，任何作出不符合執政陣營意願判決的法官，都可能面臨彈劾壓力。 編輯：許敬軒
+
+
+---
+### 日韓股市初段上升
+
+*2026-12-24 08:20*
+
+added by RTHK
+
+2026-12-24 HKT 08:20
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882670_1_20261224081912.jpg?w=1200&ssl=1&quality=75"></div>
+
+日經平均指數較早時報60817點，升620點，升幅1.03%。（交易所圖片）
+
+日本和韓國股市在開市初段上升。 日經平均指數較早時報60817點，升620點，升幅1.03%。 首爾綜合指數報5261點，升38點，升幅0.73%。 編輯：張詩民
+
+
+---
 ### 《環看天下》：奇連伊士活離世　「演而優則導」載譽影壇
 
 *2026-12-24 07:59*
@@ -8,7 +58,7 @@ added by RTHK
 
 2026-12-24 HKT 07:59
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882669_1_20261224075956.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882669_1_20261224075956.jpg?w=1200&ssl=1&quality=75"></div>
 
 奇連伊士活在加州的莊園安詳離世，享年96歲。（路透社資料圖片）
 
@@ -28,7 +78,7 @@ added by RTHK
 
 2026-12-24 HKT 07:55
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882667_1_20261224075528.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882667_1_20261224075528.jpg?w=1200&ssl=1&quality=75"></div>
 
 特朗普指出，協議歸功於他與習近平之間穩固的關係。（路透社資料圖片）
 
@@ -44,7 +94,7 @@ added by RTHK
 
 2026-12-24 HKT 07:31
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882666_1_20261224073138.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882666_1_20261224073138.jpg?w=1200&ssl=1&quality=75"></div>
 
 俄烏雙方在聖誕節停火，圖為烏克蘭首都基輔。（路透社）
 
@@ -62,7 +112,7 @@ added by RTHK
 
 2026-12-24 HKT 07:18
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882663_1_20261224071618.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882663_1_20261224071618.jpg?w=1200&ssl=1&quality=75"></div>
 
 加拿大央行議息會議紀錄顯示，決策官員本月就加息達成明確共識，認為可降低能源價格上升的影響，向整體經濟擴大的風險。（法新社資料圖片）
 
@@ -80,7 +130,7 @@ added by RTHK
 
 2026-12-24 HKT 07:17
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882664_1_20261224071734.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882664_1_20261224071734.jpg?w=1200&ssl=1&quality=75"></div>
 
 66歲的波拉德來自圭亞那，1989年加入聯合國系統。（路透社資料圖片）
 
@@ -98,7 +148,7 @@ C朗入球助艾納斯奪沙特超級盃 距離千球大關差八球
 
 2026-12-24 HKT 07:14
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882662_1_20261224063909.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882662_1_20261224063909.jpg?w=1200&ssl=1&quality=75"></div>
 
 C朗贏得職業生涯第38座冠軍獎盃。（路透社）
 
@@ -114,7 +164,7 @@ added by RTHK
 
 2026-12-24 HKT 06:40
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882660_1_20261224062323.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882660_1_20261224062323.jpg?w=1200&ssl=1&quality=75"></div>
 
 滙控ADR較本港收市跌約0.5%。（港台圖片）
 
@@ -132,7 +182,7 @@ added by RTHK
 
 2026-12-24 HKT 06:40
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882658_1_20261224061345.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882658_1_20261224061345.jpg?w=1200&ssl=1&quality=75"></div>
 
 美元指數在紐約尾市升逾0.2%，報106.32。（港台圖片）
 
@@ -150,7 +200,7 @@ added by RTHK
 
 2026-12-24 HKT 06:34
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882657_1_20261224055309.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882657_1_20261224055309.jpg?w=1200&ssl=1&quality=75"></div>
 
 道瓊斯指數重上5萬點以上，收市報50106點，升325點，升幅近0.7%。（法新社資料圖片）
 
@@ -168,7 +218,7 @@ added by RTHK
 
 2026-12-24 HKT 06:33
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882655_1_20261224053725.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882655_1_20261224053725.jpg?w=1200&ssl=1&quality=75"></div>
 
 現貨金在每盎司3600美元水平上落，較早時報3619.68美元，升幅逾0.6%。（法新社資料圖片）
 
@@ -186,7 +236,7 @@ added by RTHK
 
 2026-12-24 HKT 05:26
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882654_1_20261224052550.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882654_1_20261224052550.jpg?w=1200&ssl=1&quality=75"></div>
 
 倫敦布蘭特期油收市跌近3.5%，紐約期油跌3.6%。（法新社資料圖片）
 
@@ -202,7 +252,7 @@ added by RTHK
 
 2026-12-24 HKT 05:23
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882651_1_20261224051638.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882651_1_20261224051638.jpg?w=1200&ssl=1&quality=75"></div>
 
 德國DAX指數一度創5星期高位，收市報26305點，升365點，升幅1.4%。（法新社資料圖片）
 
@@ -220,7 +270,7 @@ added by RTHK
 
 2026-12-24 HKT 05:23
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882653_1_20261224052613.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882653_1_20261224052613.jpg?w=1200&ssl=1&quality=75"></div>
 
 貝森特說美方將繼續與中方合作。（路透社資料圖片）
 
@@ -238,7 +288,7 @@ added by RTHK
 
 2026-12-24 HKT 04:37
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882650_1_20261224053543.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882650_1_20261224053543.jpg?w=1200&ssl=1&quality=75"></div>
 
 在科羅拉多州博爾德，車輛在風雪及大霧中行駛。（路透社）
 
@@ -256,7 +306,7 @@ added by RTHK
 
 2026-12-24 HKT 04:27
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882649_1_20261224053122.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882649_1_20261224053122.jpg?w=1200&ssl=1&quality=75"></div>
 
 在新澤西州，有人在河道支流垂釣。（路透社）
 
@@ -348,7 +398,7 @@ added by RTHK
 
 署方強調重視道路及車輛安全。（港台圖片）
 
-運輸署表示，一向會恆常向各的士營辦商，包括車隊發出通知，有關提示旨在提醒司機駕駛安全事宜。 署方強調重視道路及車輛安全，所有車輛必須通過嚴格的登記前檢驗，以確保車輛設計、構造及安全設備，符合《道路交通條例》及其附屬法例的要求，方可在道路上行駛。 署方指每部用作的士的車輛，在首次登記領牌前必須通過運輸署的車輛檢驗，以及每年需要通過運輸署的車輛年檢，方可續領車輛牌照。 編輯：羅宇光
+港島半山日前發生電動車飛墮的致命意外，涉事的是MIFA 7型號電動七人車。運輸署表示，有關事件仍有調查中，署方會密切留意警方的調查結果及成因 運輸署表示，一向會恆常向各的士營辦商，包括車隊發出通知，有關提示旨在提醒司機駕駛安全事宜。署方強調重視道路及車輛安全，所有車輛必須通過嚴格的登記前檢驗，以確保車輛設計、構造及安全設備，符合《道路交通條例》及其附屬法例的要求，方可在道路上行駛。 署方指每部用作的士的車輛，在首次登記領牌前必須通過運輸署的車輛檢驗，以及每年需要通過運輸署的車輛年檢，方可續領車輛牌照。 編輯：羅宇光
 
 
 ---
@@ -799,51 +849,3 @@ added by RTHK
 黎家盈表示，看著麥穗生根、發言、茁壯成長、親手收穫，感到十分難忘。（黃維波攝）
 
 神舟二十三號飛行任務乘組航天員黎家盈表示，從天宮空間站帶回來的禮物是太空菜園的麥穗，自己想起了小時候學的一句古詩「誰知盤中飧，粒粒皆辛苦」，因為在空間站參與種小麥整個過程，包含她和隊友的辛勤與汗水。 黎家盈在國新辦出席記者交流會時表示，看著麥穗生根、發言、茁壯成長、親手收穫，感到十分難忘，就像自己實現飛天夢的縮影。一顆夢想的種子從播種到成熟，圓夢的過程辛苦，但圓夢的滋味美妙。麥穗的寓意亦特別好，具有歲歲平安、五穀豐登的美好寓意。 她說，明年是香港回歸祖國30周年，這份禮物充滿著對香港繁榮發展、市民幸福平安的祝福。不久之後，她就要回去香港，回到自己的崗位，繼續為香港美好的未來貢獻綿薄之力，會把麥穗帶回去，把歲歲平安的祝福帶回去，為香港繁榮和平安加油。 黎家盈離開交流會時被問到何時返港、回港後是否繼續擔任警察，她向記者微笑揮手。 編輯：任順熙
-
-
----
-### 港股高收362點　科技及金融股支持大市
-
-*2026-12-23 16:46*
-
-added by RTHK
-
-2026-12-23 HKT 16:46
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882603_1_20261223164628.jpg&q=75"></div>
-
-恒指一度升逾600點，收市報22593點，高收362點，升幅1.63%。（港台圖片）
-
-港股連升4日，恒生指數一度升逾600點，高見22858點。收市報22593點，高收362點，升幅1.63%。 大市成交額近1826億元。 科技指數收報3592點，升1.32%。ATMXJ升近1%至近5%，騰訊升幅最顯著。網易升逾5%，是表現最好藍籌股。 手機設備股逆市偏軟，舜宇跌近4%，比亞迪電子、瑞聲科技跌近3%。AI概念股個別發展，MiniMax先跌後升，高收逾6%，智譜急挫近7%。 重磅股滙控同友邦升近2%，港交所升逾1%。內銀及內險股亦強勢。三桶油升近1%至逾2%。 編輯：宋家樑
-
-
----
-### 聖公會大主教陳謳明聖誕文告　稱人工智能考驗對真假與信任判斷
-
-*2026-12-23 16:26*
-
-added by RTHK
-
-聖公會大主教陳謳明聖誕文告 稱人工智能考驗對真假與信任判斷
-
-2026-12-23 HKT 16:26
-
-香港聖公會大主教陳謳明發表聖誕文告，表示本港科技與人工智能急速發展，正改變人們生活與工作，亦考驗對真假與信任的判斷。同時社會上種種隱憂，令人越來越容易被困在無奈、焦慮與對立的氛圍。 陳謳明說，人與人之間依然存在猜忌與暴戾，國際間仍然充滿仇恨與衝突，無辜的人繼續受苦。他勉勵大家以愛，主動關懷有需要的人，更好地珍重自己，亦成為別人的祝福。當面對破碎關係時，帶著愛與體諒溫暖人心。 編輯：譚佩貞
-
-
----
-### 市建局引入「預防性維修」理念　建立長遠、自主樓宇保養文化
-
-*2026-12-23 16:23*
-
-added by RTHK
-
-市建局引入「預防性維修」理念 建立長遠、自主樓宇保養文化
-
-2026-12-23 HKT 16:23
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882600_1_20261223162549.jpg&q=75"></div>
-
-蔡宏興（中）期望先導計劃成為香港推動「預防性維修」文化重要新起點。（羅煒皓攝）
-
-紅磡「煥然懿居」第三座落成，正展開業主收樓及入伙程序，合共提供260個住宅單位，是市區重建局全港首個在規劃建造階段起融入「預防性維修」理念的新建住宅項目，會免費為業主制定首個10年維修保養計劃、編制預防性維修保養手冊、協助業主及早建立維修儲備等。 市建局行政總監蔡宏興表示，期望今次項目成為香港推動「預防性維修」文化的重要新起點，並延伸至更多住宅項目。 他指出，期望透過「預防性維修」建立長遠、自主的樓宇保養文化，包括在樓宇設計時選用耐用建築材料、使用防滲漏設施等，並教導業主自行驗樓，透過及早發現問題以節省龐大支出。 他表示，今期項目亦進一步完善大廈公契條文，更清晰界定私人和公用地方維修權責；針對常見問題新訂條款，授權管理公司在懷疑有滲漏或者其他樓宇保養問題時，可以招聘獨立專業人士檢測跟進，理順權責，減少將來爭議及延誤維修的情況。 編輯：宋家樑

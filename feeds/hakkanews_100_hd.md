@@ -246,7 +246,7 @@ DMDM hydantoin 上限為 0.6%（6000 ppm，附錄五第 33 項） Imidazolidinyl
 
 <div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-2026-35ai-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>桃園草莓季開跑！35家草莓農場地圖AI即時看果況</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-2026-1-0.webp&q=75"></div><p align="center"><em>記錄人物故事與產業變遷 新竹縣《細說峨眉》等3本新書亮相</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-2026-1-0.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>記錄人物故事與產業變遷 新竹縣《細說峨眉》等3本新書亮相</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-file-1797996938.webp&q=75"></div><p align="center"><em>農業部農糧署鼓勵農民善用冬季農田休耕期間栽培綠肥作物，目前北部桃竹苗地區種植的向日葵陸續形成金黃色花海，成為冬季農田美景。農糧署提供</em></p>
 
@@ -1182,7 +1182,7 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 *2026-12-23 10:16｜廖文琪*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-2026-1-0.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-2026-1-0.webp?w=1200&ssl=1&quality=75"></div>
 
 【生活中心／新竹報導】記錄下新竹文史研究與人物訪談的三本新書《細說 峨眉 歷史人物故事》、《薪火竹光－新竹縣百年人物訪談錄III》及《從田園到 晶圓 ：竹縣與竹科的共生和變遷》正式亮相，三本書透過訪談、田調與資料蒐集，記錄下新竹縣從農田到半導體產業變遷的在地人物生命記憶。
 
@@ -1212,39 +1212,15 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 
 ---
-### 新埔失智樂齡長輩搓湯圓迎冬至　天然色素五色小湯圓好看又好食
-
-*2026-12-22 17:30｜李宥妍*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-9f157a64-08d5-4f16-a401-4c8fb4231ed0.webp&q=75"></div>
-
-【客庄中心／綜合報導】冬至到來，新竹縣政府委託社團法人臺灣愛的萌芽福利協會，昨（21）天於新埔延緩失智樂齡學堂舉辦搓湯圓活動，邀請20多位失智據點長者齊聚一堂，親手製作使用天然色素的五色湯圓，提前感受冬至團圓幸福氣息。
-
-新竹縣政府指出，活動特別選用火龍果、菠菜、芝麻及薑黃粉等天然食材取代人工色素，帶領長者手作五色健康小湯圓。從調色、揉麵到搓湯圓，長者們全神貫注地投入，邊做邊聊起過往在家製作湯圓的節慶記憶。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-1.webp&q=75"></div><p align="center"><em>冬至「湯圓大戰」開打！對你來說，正統冬至湯圓要吃甜的還是鹹的？</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-2f1cba67-1cdf-4545-a129-5dda6bc09cdd.webp&q=75"></div><p align="center"><em>新埔延緩失智樂齡學堂長輩重拾挑菜、切菜樂趣。新竹縣政府提供</em></p>
-
-新竹縣政府高齡長照處與據點工作人員全程以海陸腔客語與長者交流，切磋製作湯圓及煮湯圓的技巧；長輩們更發揮創意，用彩色湯圓排出「2027」字樣，象徵喜迎嶄新的一年。熱騰騰的湯圓分為甜、鹹兩種風味，眾人圍坐共享，現場笑聲與暖意不斷，長者們更意猶未盡地相約，下次要一起重溫客家菜包、菜頭粄等傳統米食手藝，讓珍貴的節慶文化延續下去。
-
-高齡長照處長許瑜庭表示，失智症照護除了醫療與日常協助，更關鍵的是在生活中營造友善、包容的環境，讓長者持續參與社區、保有自我價值與尊嚴。搓湯圓融合了手部精細操作、感官刺激及人際互動，引導長者分享生命經驗；過程中不必追求湯圓大小一致或形狀完美，最重要的是讓每位長者都能依自身能力安心投入，享受動手做的樂趣與相互陪伴的幸福。
-
-高齡長照處肯定臺灣愛的萌芽福利協會長期深耕失智關懷與延緩失智服務，透過多元活動讓長者在熟悉的社區裡持續學習與互動。未來縣府也將持續結合民間團體與在地資源，推動失智友善服務，讓長者安心走入社區、自在參與生活。
-
-標籤：DIY、五色湯圓、五色粄、天然色素、失智、客家湯圓、客家鹹湯圓、手作、新竹、新竹縣
-
-
----
 ### 沒有虎頭柑也能體驗！苗栗「養茶三味」改用檸檬做酸柑茶
 
 *2026-12-22 16:50｜更新：2026-12-22 16:55｜張鈺昀*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-2026-1-1.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-2026-1-1.webp?w=1200&ssl=1&quality=75"></div>
 
 【張鈺昀 / 苗栗報導】非虎頭柑產季走進苗栗頭屋的「養茶三味」，檸檬香氣飄散在店內空間中，木桌上，學員手持開洞器切開鮮綠檸檬頂蓋、挖出果肉，再將混合茶葉與草藥的茶料填入果皮中。這個以檸檬取代虎頭柑的酸柑茶「酸檸茶DIY」，讓傳統酸柑茶的手作體驗不再受限於季節，也讓參與者有機會親近客家傳統工藝。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-file-1797922046.webp&q=75"></div><p align="center"><em>苗栗老茶廠二代返鄉敲茶磚 讓遊客從手作認識酸柑茶</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-file-1797922046.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>苗栗老茶廠二代返鄉敲茶磚 讓遊客從手作認識酸柑茶</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-1000013864-scaled-1.webp&q=75"></div><p align="center"><em>酸檸茶製作之放進蒸籠進行蒸的過程。張鈺昀攝</em></p>
 
@@ -1318,7 +1294,7 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 *2026-12-21 18:02｜廖文琪*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-file-1797839828-e1797840196602.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-file-1797839828-e1797840196602.webp&q=75"></div>
 
 【生活中心／綜合報導】 台東縣 政府近日舉辦「托育人員職前訓練市區B班」結業典禮，26名學員順利完成126小時專業課程及實務訓練，並推出考照及就業雙重獎勵措施，學員結訓後2年內取得托育人員技術士證照，可獲得3000元獎勵金，實際投入托育職場服務，再加碼3000元就業獎勵金，實質鼓勵學員取得專業證照、進一步投入 托育 服務，為地方注入新力量。
 
@@ -1326,7 +1302,7 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 <div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-17-1-3.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>大湖草莓季甜蜜登場 推果凍、米香新品搶攻冬季觀光商機</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-file-1797839829-e1797840175433.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>台東縣政府委託台東大學辦理「115年度托育人員職前訓練市區B班」，為在地培育托育服務的人才。台東縣政府提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-file-1797839829-e1797840175433.webp&q=75"></div><p align="center"><em>台東縣政府委託台東大學辦理「115年度托育人員職前訓練市區B班」，為在地培育托育服務的人才。台東縣政府提供</em></p>
 
 台東縣府表示，訓練自8月29日起，共有30名學員參訓，歷經126小時的專業課程及實務操作訓練後有26名順利結訓，並透過考照輔導及就業獎勵措施，協助學員將專業技能轉化為就業力，為台東在地托育服務注入新力量。
 
@@ -1350,57 +1326,57 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 【洪藝晅、范修語／屏東報導】客家公共傳播基金會2025年報暨諮詢座談會首度走訪北、中、南、東四地，透過會議聆聽全台客家鄉親的心聲與建議。今天（20日）於屏東內埔的六堆客家文化園區舉行最終場，客傳會董事長宋廷棟表示：「客傳會是公共媒體，所以需要有公民參與和意見。」他指出，過去南部等地的鄉親對客傳會的運作較為陌生，今年首度將年會移師六堆舉辦，期盼能透過舉辦多元活動及講客廣播電臺節目，提升客傳會的能見度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-20-fan06239.webp&q=75"></div><p align="center"><em>客家公共傳播基金會（客傳會）2025年報暨諮詢座談會今天（20日）於六堆客家文化園區舉行最終場。范修語攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-20-fan06239.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客家公共傳播基金會（客傳會）2025年報暨諮詢座談會今天（20日）於六堆客家文化園區舉行最終場。范修語攝</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-20-fan05880.webp&q=75"></div><p align="center"><em>客傳會董事長宋廷棟指出，過去南部等地的鄉親對客傳會的運作較為陌生，因此今年首度將年會移師南部舉辦。范修語攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-20-fan05880.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客傳會董事長宋廷棟指出，過去南部等地的鄉親對客傳會的運作較為陌生，因此今年首度將年會移師南部舉辦。范修語攝</em></p>
 
 今年會議以「公眾共議－起造客家公民社會的公共傳播中心」為主題，由客傳會總經理曾盈勲向民眾報告基金會年度成果，展示2025年各部門的產出與成效。並邀請客家文化發展中心主任謝勝信、國立陽明交通大學副教授羅烈師、山狗大樂團創辦人顏志文及講客廣播電臺主持人陳雙進行與談，吸引來自各地的客家民眾參與，包括獨立書店業者、退休教師及屏東科技大學研究生等，分享對客傳會及客家事務的建議回饋。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-20-fan06133.webp&q=75"></div><p align="center"><em>本次年會邀請山狗大樂團創辦人顏志文、客家文化發展中心主任謝勝信、國立陽明交通大學副教授羅烈師及講客廣播電臺主持人陳雙（由右至左）進行與談。范修語攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-20-fan06133.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>本次年會邀請山狗大樂團創辦人顏志文、客家文化發展中心主任謝勝信、國立陽明交通大學副教授羅烈師及講客廣播電臺主持人陳雙（由右至左）進行與談。范修語攝</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-20-fan06189.webp&q=75"></div><p align="center"><em>現場吸引各行各業民眾參與，包括獨立書店業者、退休教師及屏東科技大學研究生等，齊聚分享對客家事務的建議與回饋。范修語攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-20-fan06189.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>現場吸引各行各業民眾參與，包括獨立書店業者、退休教師及屏東科技大學研究生等，齊聚分享對客家事務的建議與回饋。范修語攝</em></p>
 
 電臺節目部方面，以華客語及年輕流行形式製播的《音樂大亂鬥》奪下3座廣播金鐘獎，加上《阿希米亞狂想曲》主持人劉劭希獲音樂節目主持人獎，講客廣播電臺共獲4座金鐘肯定。此外，持續深耕Podcast、推動「講客 Live Studio 錄音室行走計畫」，並透過客播營、客聲獎拓展不同世代的客語交流。
 
 影視部推出《那張照片裡的我們》及《丟包阿公到我家》兩部國片，分別登上金馬影展觀眾票選排行榜第2、第3名，後者也獲日本東京國際影展邀請舉行世界首映。此外，透過客傳會影視創作獎鼓勵多元議題與語言融入影視作品，並為經典國片《原鄉人》客語配音及畫質修復。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-20-fan05926.webp&q=75"></div><p align="center"><em>客傳會總經理曾盈勲向民眾報告基金會年度成果，展示2025年各部門的產出與成效。范修語攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-20-fan05926.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客傳會總經理曾盈勲向民眾報告基金會年度成果，展示2025年各部門的產出與成效。范修語攝</em></p>
 
 全國唯一國家級兒童合唱團「國立客家兒童合唱團」2025年則舉辦5場招生活動，招收13位新成員，除持續舉辦售票專場，也首度赴海外演出。曾盈勲透露，今年7月正式成立南部六堆團，期盼培育更多新聲。
 
 網路媒體部則持續推出原創專題、客家專欄及民眾投稿，並提供AI客語語音播報，獲選Google新聞倡議（GNI）獎助，同時培育「校園特派員記者」，串聯大專院校呈現客家後生觀點；公共服務部則以資源連結與政策溝通、藝文閱讀與出版推廣、公共參與與事務推動三大主軸，透過出版補助、書展及市集等活動，讓民眾接觸客家政策、母語倡議與文化。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-20-fan05932.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-20-fan05932.webp?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-20-fan05936.webp&q=75"></div><p align="center"><em>2025年會現場，吸引各行各業民眾、專家學者參與聆聽。范修語攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-20-fan05936.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年會現場，吸引各行各業民眾、專家學者參與聆聽。范修語攝</em></p>
 
 除了報告客傳會各部門事宜，本次年會邀請在各個領域深耕客家的與談人，和民眾分享主題「地方聲音與公共討論」以及「科技、世代與國際傳播」，與談人跨足公部門、廣電、公民、媒體監督團體及學者專家，針對基金會發展規劃與公共資源運用進行對話。
 
 客家文化發展中心主任謝勝信表示，身為六堆子弟，對於文化延續十分重視，強調「客家文化要傳承，客庄是很重要的場域。」他提出地方要有發展、青年要有就業機會，像是以前六堆多種植稻子、檳榔，現在面臨到農業轉型，近年來有更多農民投入百香果種植，他認為這是有機會可以發展的。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-20-fan05965.webp&q=75"></div><p align="center"><em>客家文化發展中心主任謝勝信表示，身為六堆子弟，對於文化延續十分重視，強調客家文化要傳承，客家莊是很重要的場域。范修語攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-20-fan05965.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客家文化發展中心主任謝勝信表示，身為六堆子弟，對於文化延續十分重視，強調客家文化要傳承，客家莊是很重要的場域。范修語攝</em></p>
 
 國立陽明交通大學副教授羅烈師則肯定《客新聞》產製內容「主流電視台、媒體會引述」。他認為這代表其內容有一定的深度與公信力，也感覺到客傳會跟客家鄉親站在一起。此外，羅烈師點出語言傳承問題，除了學校、家庭、社區，當然還有公部門推行通行語的重要性，強調主政者的想法與態度，是否會改變客語生存空間，值得大家深究。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-20-fan05990.webp&q=75"></div><p align="center"><em>國立陽明交通大學副教授羅烈師點出了語言傳承的問題，除了學校、家庭、社區，當然還有公部門推行通行語的重要性。范修語攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-20-fan05990.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>國立陽明交通大學副教授羅烈師點出了語言傳承的問題，除了學校、家庭、社區，當然還有公部門推行通行語的重要性。范修語攝</em></p>
 
 山狗大樂團創辦人顏志文以自身經歷分享，「近幾年我感受到屏東各個學校跟客語的連結很少。」期盼客傳會等公部門可以提供一個平台，讓青年們有發揮的空間；此外，顏志文也點出當今客語家庭的現象，他說：「阿公阿婆為了要和小孩子溝通，反而去學華語 。」直言真的是「嚇著了（hagˋ doˋ／四縣腔）」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-20-fan06021.webp&q=75"></div><p align="center"><em>山狗大樂團創辦人顏志文則是以自身經歷分享，「近幾年我在屏東感受到的，各個學校跟客語的連結很少。」范修語攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-20-fan06021.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>山狗大樂團創辦人顏志文則是以自身經歷分享，「近幾年我在屏東感受到的，各個學校跟客語的連結很少。」范修語攝</em></p>
 
 講客廣播電臺主持人陳雙則是期盼能建立聽眾的意見回饋制度，「像是我們邀請在地文化工作者、音樂人等上節目，都會詢問他們對於客委會、客傳會的希望與建議。」希望透過定期的意見回饋，讓客家鄉親都可以發聲。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-20-fan06033.webp&q=75"></div><p align="center"><em>講客廣播電臺主持人陳雙則是期盼能建立聽眾的意見回饋制度。范修語攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-20-fan06033.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>講客廣播電臺主持人陳雙則是期盼能建立聽眾的意見回饋制度。范修語攝</em></p>
 
 客傳會董事長宋廷棟針補充說明，曾接到民眾致電反應，為何「講客廣播電臺沒有百分之百講客？」他表示，現在的客家傳播要服務的是各個世代的客家人，「在以前的農業時代，可以百分之百使用純客語產製節目，但現在不同了」。
 
 他向台下民眾拋出問題，30歲到40歲的父母可以很流利地說客語嗎？20歲以下的後生呢？「如果我們100%的用客語來製播，我們的受眾會太少。」宋廷棟強調，現階段的目標需要建立「認同感」，當無法吸引更多的人聆聽節目、觀看文章，那麼更多的後生就不會去關心客家。他也感謝羅烈師教授看見《客新聞》的存在價值跟定位，在點閱反應、文章發酵上有一定的影響力與受眾。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-20-fan06224.webp&q=75"></div><p align="center"><em>客傳會董事長宋廷棟針則回應，有接收過民眾致電建議，為何「講客電臺沒有講客。」范修語攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-20-fan06224.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客傳會董事長宋廷棟針則回應，有接收過民眾致電建議，為何「講客電臺沒有講客。」范修語攝</em></p>
 
 此次諮詢座談會議吸引許多民眾現場交流，有民眾期待文章與節目內容可以從「客家美食」下手，能更貼近年輕世代的目光，也有人希望內容可以從「市場」延伸，可以挖掘出更多北客、南客生活的痕跡。也有來自美濃的退休教師則希望，各行各業的職人故事要多報導，像是台電、台鐵、電信業都有客家人的身影。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-20-fan06181.webp&q=75"></div><p align="center"><em>此次南部諮詢座談會議，也吸引許多民眾進行現場交流。范修語攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-20-fan06181.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>此次南部諮詢座談會議，也吸引許多民眾進行現場交流。范修語攝</em></p>
 
 也有獨立書店的老闆發聲，強調除了影音、文章等，獨立書店的是傳播媒體的管道之一，「我是都市客家人，不太會說客家話，但對客家有認同，是不是可以透過獨立書店這個空間，讓更多和我相同的人，在這個地方共同提起倡議、培養客家認同。」強調獨立書店就如同是里長一般的與社區有緊密連結。
 
@@ -1416,23 +1392,23 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 *2026-12-21 11:49｜更新：2026-12-21 11:49｜洪藝晅*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F02%2F2025-02-05-dsc09982.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2025/02/2025-02-05-dsc09982.webp?w=1200&ssl=1&quality=75"></div>
 
 【生活中心／綜合報導】行憲紀念日（聖誕節）連假與元旦連假皆放三天，旅運需求大增，台鐵今天（21）宣布，兩連假全線再加開EMU 3000型新自強號10列次，從明天凌晨0時起開放旅客訂票。
 
 台鐵表示，因應旅運需求增加，東線及西線再加開EMU 3000型新自強號10列次疏運旅客，其中12月24日至28日加開6列次，12月31日起至2027年1月4日加開4列次。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-2713362.webp&q=75"></div><p align="center"><em>聖誕、元旦連假到來，台鐵加開10列新自強號、明0時起開放訂票。台鐵提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-2713362.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>聖誕、元旦連假到來，台鐵加開10列新自強號、明0時起開放訂票。台鐵提供</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-2713360.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-2713360.webp?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-21-2713361.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-21-2713361.webp?w=1200&ssl=1&quality=75"></div>
 
 今年行憲紀念日與元旦假期皆為3天連假，根據台鐵規劃12月24日起至28日共5天，全線已加開各級列車計111列次（西線39列次、東線72列次）；12月31日起至2027年1月4日共5天，全線加開各級列車共計139列次（西線65列次、東線74列次）。
 
 台鐵表示，再加開班次訂於2026年12月22日凌晨0時起同步開放網路、訂票APP「台鐵e訂通」、超商及電話語音訂票。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-15-20260915-091925.webp&q=75"></div><p align="center"><em>台鐵預估兩連假旅運需求增，各加開破百列次。朱愷元攝</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/09/2026-09-15-20260915-091925.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>台鐵預估兩連假旅運需求增，各加開破百列次。朱愷元攝</em></p>
 
 同樣面臨旅運需求高峰的高鐵表示，因應接續的兩連假，再加上週末南北各地常有大型活動，從12月19日至2027年1月30日的週六，將加開3班行駛南港與台中間半程車，以滿足桃園、新竹旅客週末旅運需求。
 
@@ -1446,7 +1422,7 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 *2024-01-16 18:39｜更新：2024-01-17 17:07｜蘇佑昇*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F01%2F%25E5%25AE%25A2%25E5%25B0%2581%25E9%259D%25A2-%25E8%2597%258D%25E7%25B6%25A0%25E7%2599%25BD%25E5%259B%258A%25E6%258B%25AC34%25E5%25B8%25AD%25E6%25AC%25A1-jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/01/%E5%AE%A2%E5%B0%81%E9%9D%A2-%E8%97%8D%E7%B6%A0%E7%99%BD%E5%9B%8A%E6%8B%AC34%E5%B8%AD%E6%AC%A1-jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 【蘇佑昇／綜合報導】第十六任總統副總統與第十一屆立法委員選舉結果於1月13日晚間出爐，中央選舉委員會公布，本次共選出113立委席次，分別是79位區域立委，以及34位不分區立委，其中政黨票34席不分區立委席次，分別由國民黨拿下13席、民進黨13席、台灣民眾黨8席；本次政黨票三足鼎立，其他小黨全因政黨票未過5％門檻，全軍覆沒，未取得任何席次。
 
@@ -1664,9 +1640,9 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 【要聞中心／綜合報導】國軍明年教召名單出爐，近期掀起新一波資格查詢熱潮。國防部今（11）天表示，在維持現行召訓天數、召訓次數及召集年限不變前提下，將每2年施訓1次，調整為為1年1次「固定編組、連訓4年、每次14天」，強化常、後備部隊戰力銜接。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-20-814fb.webp&q=75"></div><p align="center"><em>國防部宣布，明年起，國軍教召新制將調整為1年1次、每次14天。資料照，翻攝中華民國陸軍臉書</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/07/2026-07-20-814fb.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>國防部宣布，明年起，國軍教召新制將調整為1年1次、每次14天。資料照，翻攝中華民國陸軍臉書</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-2026-1-1.webp&q=75"></div><p align="center"><em>網傳新病毒爆發？疾管署澄清「未偵測到」勿過度恐慌</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-2026-1-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>網傳新病毒爆發？疾管署澄清「未偵測到」勿過度恐慌</em></p>
 
 日前公告國軍教育召集（教召）訓練將調整為1年1次、每次14天後，國防部今再強調，後備戰力為國家整體防衛戰力重要一環，因應敵情威脅、戰爭型態轉變及新式武器裝備陸續換裝，國軍應持續精進後備部隊實戰化訓練。
 
@@ -2754,6 +2730,30 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 
 ---
+### 新埔失智樂齡長輩搓湯圓迎冬至　天然色素五色小湯圓好看又好食
+
+*2026-12-22 17:30｜李宥妍*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-9f157a64-08d5-4f16-a401-4c8fb4231ed0.webp&q=75"></div>
+
+【客庄中心／綜合報導】冬至到來，新竹縣政府委託社團法人臺灣愛的萌芽福利協會，昨（21）天於新埔延緩失智樂齡學堂舉辦搓湯圓活動，邀請20多位失智據點長者齊聚一堂，親手製作使用天然色素的五色湯圓，提前感受冬至團圓幸福氣息。
+
+新竹縣政府指出，活動特別選用火龍果、菠菜、芝麻及薑黃粉等天然食材取代人工色素，帶領長者手作五色健康小湯圓。從調色、揉麵到搓湯圓，長者們全神貫注地投入，邊做邊聊起過往在家製作湯圓的節慶記憶。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-1.webp&q=75"></div><p align="center"><em>冬至「湯圓大戰」開打！對你來說，正統冬至湯圓要吃甜的還是鹹的？</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-2f1cba67-1cdf-4545-a129-5dda6bc09cdd.webp&q=75"></div><p align="center"><em>新埔延緩失智樂齡學堂長輩重拾挑菜、切菜樂趣。新竹縣政府提供</em></p>
+
+新竹縣政府高齡長照處與據點工作人員全程以海陸腔客語與長者交流，切磋製作湯圓及煮湯圓的技巧；長輩們更發揮創意，用彩色湯圓排出「2027」字樣，象徵喜迎嶄新的一年。熱騰騰的湯圓分為甜、鹹兩種風味，眾人圍坐共享，現場笑聲與暖意不斷，長者們更意猶未盡地相約，下次要一起重溫客家菜包、菜頭粄等傳統米食手藝，讓珍貴的節慶文化延續下去。
+
+高齡長照處長許瑜庭表示，失智症照護除了醫療與日常協助，更關鍵的是在生活中營造友善、包容的環境，讓長者持續參與社區、保有自我價值與尊嚴。搓湯圓融合了手部精細操作、感官刺激及人際互動，引導長者分享生命經驗；過程中不必追求湯圓大小一致或形狀完美，最重要的是讓每位長者都能依自身能力安心投入，享受動手做的樂趣與相互陪伴的幸福。
+
+高齡長照處肯定臺灣愛的萌芽福利協會長期深耕失智關懷與延緩失智服務，透過多元活動讓長者在熟悉的社區裡持續學習與互動。未來縣府也將持續結合民間團體與在地資源，推動失智友善服務，讓長者安心走入社區、自在參與生活。
+
+標籤：DIY、五色湯圓、五色粄、天然色素、失智、客家湯圓、客家鹹湯圓、手作、新竹、新竹縣
+
+
+---
 ### 教召新制1年1次14天　卓榮泰：機制應公平隨機、不偏頗
 
 *2026-12-15 12:15｜更新：2026-12-15 12:19｜李台源*
@@ -3138,7 +3138,7 @@ ngaiˇ tonˇ nˇ xiongˋ oi kon
 
 桃機暑假旅運量860萬人次創新高 中秋連假估再迎高峰
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-17-20264-1.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/08/2026-08-17-20264-1.webp?w=1200&ssl=1&quality=75"></div>
 
 倒數4天！《客新聞》校園特派培訓台北場將額滿 高雄、台中、新竹仍有名額
 
@@ -3154,7 +3154,7 @@ ngaiˇ tonˇ nˇ xiongˋ oi kon
 
 花木蘭、家庭輕喜劇搬上舞台 北市客家藝文巡演8月開跑
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F07%2F2026-07-24-2026-1-1.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/07/2026-07-24-2026-1-1.webp?w=1200&ssl=1&quality=75"></div>
 
 首度！《客新聞》校園特派員招募中 超狂夢幻導師親授、最高月領萬元稿費
 
@@ -3576,7 +3576,7 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 【簡琬真／綜合報導】 客語家庭 在哪裡？客家委員會新一年度的客語家庭表揚活動開跑，只要是經審查符合資格的客語家庭成員，皆能上台獲得公開表揚，每人還可領到1000元 客家幣 ，報名至7月31日止。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/06/2026-06-03-20.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客家幣2.0全台招商延至8/31 滿足3要件店家快搶商機</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F06%2F2026-06-03-20.webp&q=75"></div><p align="center"><em>客家幣2.0全台招商延至8/31 滿足3要件店家快搶商機</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F12%2F2025-12-01-1-2.webp&q=75"></div><p align="center"><em>客語家庭影片投稿破2萬支 記錄客語真實生命力奪萬元大獎</em></p>
 
@@ -3600,7 +3600,7 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 *2026-06-03 18:44｜更新：2026-08-28 19:24｜簡琬真*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/06/2026-06-03-20.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F06%2F2026-06-03-20.webp&q=75"></div>
 
 【簡琬真／綜合報導】 客家幣 2.0預計在9月上路，發放對象包括18歲以下參與客語課程學生、通過客語認證及客語家庭成員等。近期 客家委員會 延長特約店家報名時間至8月31日，店家所在地點不限客庄，只要符合「具稅籍或具營業事實」、「TWQR使用店家」與「外場人員皆能提供指定客語服務」3大條件即可申請。
 

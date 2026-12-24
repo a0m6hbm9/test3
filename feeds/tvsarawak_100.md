@@ -158,26 +158,6 @@
 
 
 ---
-### Pesara guru rugi RM619,040 diperdaya pelaburan saham tidak wujud
-
-*2026-12-23 00:46｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2025%2F06%2FWATERMARK-TVS-DO-NOT-DELETE-28-1.png&q=75"></div>
-
-KUCHING, 23 Dis: Seorang pesara guru wanita berusia 62 tahun mengalami kerugian RM619,040 selepas terpedaya dengan tawaran pelaburan saham tidak wujud yang dipromosikan menerusi aplikasi dalam talian.
-
-Ketua Polis Daerah Kuching, ACP Alexson Naga Chabu berkata, mangsa menerima mesej WhatsApp daripada nombor tidak dikenali yang menawarkan pelaburan perniagaan Jinsha International menerusi aplikasi SANDS kira-kira jam 9.05 malam pada 18 September 2026.
-
-“Mangsa kemudian berurusan dengan individu terbabit sebelum mempercayai tawaran pelaburan berkenaan dan bersetuju membuat beberapa pemindahan wang.
-
-“Bermula 27 November hingga 19 Disember 2026, mangsa melakukan 14 transaksi pemindahan wang ke enam akaun bank berbeza dengan jumlah keseluruhan RM619,040,” katanya dalam kenyataan hari ini.
-
-Beliau berkata, mangsa hanya menyedari dirinya ditipu selepas gagal mengeluarkan wang pelaburan berserta keuntungan yang dijanjikan, malah masih diminta membuat bayaran tambahan bagi tujuan berkenaan.
-
-“Kes berkenaan disiasat mengikut Seksyen 420 Kanun Keseksaan kerana menipu.-TVS
-
-
----
 ### 哥打圣淘沙2民生工程竣工 40万令吉提升社区基设
 
 *2026-12-23 08:47｜更新：2026-12-23 08:56｜Siaw Yan*
@@ -200,7 +180,7 @@ Beliau berkata, mangsa hanya menyedari dirinya ditipu selepas gagal mengeluarkan
 
 叶耀星重申，他将继续与相关政府机构及工程执行单位紧密合作，监督工程落实进度，满足当地居民的基础设施需求，确保发展成果持续惠及哥打圣淘沙选区民众。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-23-at-4.28.41-PM.jpeg&q=75"></div><p align="center"><em>哥打圣淘沙政府诊疗所第二阶段停车场建设工程已竣工。</em></p>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-4.28.41-PM.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>哥打圣淘沙政府诊疗所第二阶段停车场建设工程已竣工。</em></p>
 
 
 ---
@@ -258,7 +238,7 @@ Beliau berkata, mangsa hanya menyedari dirinya ditipu selepas gagal mengeluarkan
 
 *2026-12-23 08:19｜更新：2026-12-23 08:22｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-1.20.52-PM.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-23-at-1.20.52-PM.jpeg&q=75"></div>
 
 （古晋23日讯）古晋爱心书协会将于本月27日（星期日），上午9时至下午2时，在古晋富丽华购物商场底层举办第22场捐血活动，呼吁各界善心人士踊跃参与。
 
@@ -368,7 +348,7 @@ WhatsApp：019-848 8000 电邮：e-aduan@kpdn.gov.my 投诉热线：1-800-886-80
 
 *2026-12-23 04:16｜更新：2026-12-23 04:27｜Mui Chin Tay*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Screenshot-2026-12-23-121529.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-23-121529.jpg&q=75"></div>
 
 （古晋23日讯）针对社交媒体流传呼吁民众捐款，以支持乐松山国家公园及乌鲁双溪蒙央红毛猩猩保育工作的帖文，砂森林企业机构（SFC）澄清，该机构并未参与有关筹款活动。
 

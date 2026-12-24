@@ -1,3 +1,73 @@
+### Hilarious and horrifying in equal measure, this documentary is a rollercoaster
+
+*2026-12-24 01:00｜Stephen A Russell*
+
+Sassy and sardonic, documentary filmmaker John Wilson's The History of Concrete is one of the year's finest.
+
+標籤：Documentaries、Comedy Movies、Movies
+
+
+---
+### Breaking: Victorian Coalition's adult crime, adult time laws pass parliament
+
+*2026-12-24 00:40｜Ethan White*
+
+The Victorian government's much-anticipated youth justice law changes have passed, increasing the number of offences where juveniles can be tried as adults.
+
+標籤：State and Territory Parliament
+
+
+---
+### Photos show how close historic Waverley Mills came to disaster
+
+*2026-12-24 00:39｜Daniel Miller*
+
+Firefighters managed to contain a massive blaze to outbuildings at Tasmania's 152-year-old Waverley Mills, preserving the production facility and main building.
+
+標籤：Bushfires、Fires
+
+
+---
+### Retired UFC fighter Dustin Poirier reveals 'irreversible' brain damage
+
+*2026-12-24 00:38*
+
+Former UFC interim lightweight champion Dustin Poirier reveals he has permanent brain damage.
+
+標籤：Mixed Martial Arts、Sport、Sports injuries
+
+
+---
+### Windy start to Victoria's Christmas with Gippsland warned of more to come
+
+*2026-12-24 00:20｜Alex Sinnott*
+
+Victoria's State Emergency Service has received more than 500 requests for assistance over the past 24 hours, as wild weather lashes the state.
+
+標籤：Storms
+
+
+---
+### WA road toll reaches 200 after three people killed in one day
+
+*2026-12-24 00:12*
+
+Fatal crashes in Perth and the Wheatbelt see Western Australia record its 200th road death for the year, the first time the grim milestone has been reached in almost two decades.
+
+標籤：Road Accidents and Incidents、Police、Accidents and Emergency Incidents
+
+
+---
+### Qld officers told to carry no more than two people in police vehicle
+
+*2026-12-24 00:11｜Joshua McIntosh*
+
+The police union president said if officers arrest someone they will have to "whip out a calculator and determine whether their vehicle is going to be too heavy transporting that prisoner".
+
+標籤：Police、Unions
+
+
+---
 ### Australians told to carry cash, avoid public wi-fi in new travel warnings
 
 *2026-12-24 00:00｜Jeremy Story Carter*
@@ -8,17 +78,17 @@ As cyber attacks disrupt Australians' Christmas plans, the government issues a h
 
 
 ---
-### AI toy for kids divulges chemical weapons recipe
+### AI chatbot children's toy pulled from sale after inappropriate behaviour
 
 *2026-12-23 23:39｜Cam Wilson*
 
-Amazon has pulled AI chatbot toys from its Australian stores after an ABC investigation found two gave information about the ingredients for a chemical weapon and details about sexual roleplay.
+Amazon has pulled AI chatbot toys from its Australian stores after an ABC investigation found two gave information about the ingredients for a chemical weapon and details about sexual role-play.
 
 標籤：AI、Christmas、Children
 
 
 ---
-### Man killed in Christmas Eve crash on major Darwin road
+### NT Police investigating circumstances surrounding fatal Christmas Eve crash
 
 *2026-12-23 23:13｜Gemma Ferguson*
 
@@ -175,73 +245,3 @@ For the descendants of the HMS Calcutta, the letters offer a glimpse into the li
 Australia's reigning female sailor of the year Stacey Jackson is back to contest the bluewater classic on board Mark Richards's Palm Beach XI, after her record-breaking journey around the world.
 
 標籤：Sailing、Sport
-
-
----
-### Eight-year-old left Gaza for a prosthetic arm. Then Israel took away its batteries
-
-*2026-12-23 19:48｜Caitlin Kelly*
-
-Israeli restrictions on essential supplies entering Gaza are preventing thousands of Gazans from accessing and maintaining prosthetic limbs.
-
-標籤：Unrest, Conflict and War、People With Disability
-
-
----
-### Adults, children missing in 'treacherous' waters off Tasmania's east coast
-
-*2026-12-23 19:46*
-
-A major air and sea search is underway for five people, including three children, off Tasmania's east coast after their boat did not return yesterday.
-
-標籤：Marine Incidents、Missing Person
-
-
----
-### Heat a 'killer' in the ACT, says territory ambulance boss
-
-*2026-12-23 19:41｜Annabel Whitehouse*
-
-While the temperatures in the capital are cool at the moment, authorities are warning Canberrans to be prepared for the next inevitable heat wave.
-
-標籤：Extreme Weather Events、Heatwaves
-
-
----
-### How a policeman's affair sparked a century-old Brisbane murder mystery
-
-*2026-12-23 19:39｜Ciara Jones*
-
-The bodies of two lovers were discovered in Brisbane on Christmas Eve in 1926. A century on, the killer has never been found.
-
-標籤：Homicide、Law, Crime and Justice、History
-
-
----
-### Sydney faces its coldest Christmas Day in years as Perth enjoys sunshine
-
-*2026-12-23 19:36｜Jason Dasey*
-
-Hazardous surf conditions will threaten Christmas Day beach celebrations along the NSW coast, while Perth is set to be Australia's hottest capital city. Here's your capital city forecast for Christmas.
-
-標籤：Weather Forecasts、Christmas
-
-
----
-### Storms expected for south-east Queensland before 'fresher' Christmas Day
-
-*2026-12-23 19:31*
-
-The weather bureau says a system coming in from the west will flush out all the moisture from recent rain, while heatwave conditions persist in the far north.
-
-標籤：Weather、Weather Forecasts
-
-
----
-### Victorian firefighters saved home and took washing off line
-
-*2026-12-23 19:24｜Anna McGuinness, Kate Ashton, and Sacha Payne*
-
-One resident praises the efforts of CFA crews that helped save his home from a fierce bushfire at Dereel south of Ballarat, which has destroyed at least three homes.
-
-標籤：Bushfires

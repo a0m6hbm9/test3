@@ -1,3 +1,11 @@
+### SBS廣東話新聞 (2026 年 12 月 24 日)
+
+*2026-12-24 11:10*
+
+2026 年 12 月 24 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 【網絡危機餘波】Coles 兩周額外吸金 3.6 億 Woolworths 如何變陣救亡?
 
 *2026-12-24 10:44*
@@ -387,11 +395,3 @@ Practise speaking the dialogue from episode #125 Returning or exchanging an item
 *2026-12-17 18:30*
 
 請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 家中應急物資儲備充足嗎？
-
-*2026-12-17 15:54*
-
-超市巨頭 Woolworths 遭受網絡攻擊後，造成部份食品及貨物供應不足，或供應鏈中斷。大家認為自己在應急儲備方面，是否準備充足？ #sbsaudiopodcast #sbscantonese #cantonese

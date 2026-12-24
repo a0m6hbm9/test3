@@ -1,8 +1,160 @@
+### 中國官員「臥底」當外賣騎手：親身體驗能否揭開平台勞工困境？
+
+*2026-12-24 00:19｜常思穎*
+
+中國多地政府官員換上外賣平台制服，親自接單、送餐，當起「臥底」騎手，試圖了解這個由演算法主導的龐大勞動市場。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c87c/live/0bb00420-feb0-11f1-9254-ef00a0bb8b1e.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>外賣員騎著摩托</em></p>
+
+在中國城市街頭，穿梭車流、爭分奪秒送餐的外賣騎手隨處可見。這支龐大的送餐隊伍中，近月出現了一批身份特殊的人：政府官員。
+
+在山東、河南、浙江、江蘇等多個省份，政府部門安排地區街道幹部、市場監管人員，換上外賣平台制服，以普通騎手的身份親自接單、取餐和送餐。有人力資源和社會保障部門的副局長甚至身先士卒做示範。
+
+這些官員被形容為「臥底」，他們的任務不是單純送餐，而是代表政府了解民情。
+
+《人民日報》近日一篇社評 披露出這一現象，並將這類活動稱為「體驗式調研」，目的是「切身感受群眾尚未說出口的一些痛點」。
+
+在中國，官員走進基層、親身了解民情，與中國共產黨長期強調的「群眾路線」一脈相承。這次他們走進的，是一個由互聯網平台主導的勞動市場。
+
+翻查報導，這類官員體驗活動至少在2021年已於北京出現。過去半年，相關做法陸續在中國多個省市展開，地方政府也開始公開相關活動的照片和經歷。
+
+例如，在山東濱州市，市場監管部門曾安排10名青年業務骨幹，以外賣騎手身份參與配送。他們分別在美團、京東秒送及淘寶閃購等平台擔任外賣騎手，為期兩週。
+
+河南洛陽，有15名機關幹部「臥底」送餐，排查食品安全隱患，同時聽取外賣員的訴求。
+
+浙江杭州一名區級街道幹部為了摸清騎手對休息驛站的實際需求，利用業餘時間當了60天外賣騎手。
+
+這些活動的目的各有不同，有的聚焦食品安全，有的關注騎手的工作環境，也有的了解騎手的配送工作流程，包括如何使用充電樁等細節。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cc2f/live/229a6900-feb0-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>外賣取餐口前幾位外賣員在拿餐</em></p>
+
+外賣配送是中國平台經濟迅速擴張下形成的重要就業市場。在當下經濟增長放緩、許多年輕人難以找到穩定工作的背景下，這些工作相對容易進入，為不少人提供了收入來源。
+
+外賣騎手已經形成一個數以千萬計的龐大群體，覆蓋中國2000多個城市。 據BBC中文去年報導 ，僅美團和餓了麼這兩個平台的註冊騎手數量共約1145萬，就已經超過海南省人口總數。
+
+中國官方將外賣員、網約車司機等群體被稱為「靈活就業人員」或「新就業形態勞動者」。他們透過互聯網平台提供服務，工作時間相對靈活，不一定需要傳統的僱傭關係。
+
+過去十年間，外賣平台在競爭中不斷擴大市場，騎手需要在平台設定的時間限制內完成配送。訂單分配、配送時限、收入計算及服務評分，很大程度上受到演算法和消費者評價影響。
+
+為了避免超時扣款或獲得更多訂單，一些騎手被迫加快速度，甚至冒險違反交通規則。配送時間壓力也曾引發涉及職業安全、收入及勞動權益的爭議。
+
+紐西蘭惠靈頓維多利亞大學（Victoria University of Wellington）管理學院資深講師姚迪博士指出，這對政府構成一項新的治理挑戰：「當影響數以百萬計勞工日常工作的許多決策，都是由私人擁有的數碼平台作出時，政府應如何監管他們的工作條件？」
+
+姚迪對中國全職零工經濟從業者的研究發現，問題的核心之一是勞資之間的權力失衡。
+
+他說，演算法持續評估員工的表現，但他們卻鮮有機會與能夠解釋決定、了解其處境或提供指引的人溝通。平台利用這些反饋來提高效率，從業者卻只能自行解讀同樣的資訊，試圖了解自己的職業價值和發展前景。
+
+簡單來說，平台可以透過數據持續評估騎手，但騎手未必知道自己為何收到某個訂單、為何收入減少，或為甚麼同樣的工作表現會得到不同評分。
+
+這種權力不對等，不只影響收入和工作條件，也可能損害騎手的尊嚴。
+
+2024年8月，杭州一名外賣騎手據報為節省配送時間翻越圍欄，其後因受到處罰，在保安面前下跪，事件引起廣泛關注。
+
+姚迪認為，這起事件觸及的問題超越薪酬及工作條件，涉及更深層的問題——尊嚴。「一名外賣員下跪的畫面，揭示了當代中國社會一個令人不安的矛盾：這些工作者已成為城市生活中不可或缺的一部分，但許多人卻感到自己在社會階層中處於相當低的位置。」
+
+他認為，中國幹部「臥底」當外賣員的舉措，未必是回應某些特定抗議事件，但「維護社會穩定是其中一項重要考量」。
+
+然而，親身體驗演算法帶來的後果，與真正理解演算法如何行使權力，是兩回事。
+
+姚迪說，官員或許能夠親身感受到送餐倒數計時帶來的壓力，但他們不太可能在短短兩星期內，弄清楚為甚麼一名經驗豐富、評分出色的外賣員，突然收到較少訂單。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a02c/live/3db13980-feb0-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一位睡著的外賣員</em></p>
+
+平台並非沒有回應外界對騎手工作條件的關注。
+
+2025年，中國外賣市場競爭加劇，京東、美團及餓了麼等平台先後推出騎手保障措施。比如京東宣布當年3月起逐步為全職外賣騎手繳納「五險一金」。美團推動取消超時扣款，並試行防疲勞機制。餓了麼推出騎手權益溝通機制。
+
+但這些措施能否真正改善騎手的工作條件，仍有待觀察。
+
+香港理工大學應用社會科學系社會學副教授陳慧玲認為，單靠平台自行推出措施，未必能夠解決零工經濟中的結構性問題。
+
+她指出，隨着外賣市場規模擴大，外賣員的每單收入卻有逐漸下降的趨勢。要改善他們的處境，政府需要從勞動保障和議價能力兩方面入手。
+
+陳慧玲指，平台應向外賣員支付等候時間的補償，提供足夠的工傷保險，同時重新檢視送餐時限，確保外賣員的職業健康與安全。
+
+除此之外，她說，當局還可以借鑑其他國家較進步的立法經驗，讓零工經濟工作者享有更充分的代表權；部分國家會提供合理的基本薪酬，並發放獎金及補貼。
+
+比如在墨西哥城，成立六年的全國應用程式工人聯盟（UNTA，Unión Nacional de Trabajadores por Aplicación）代表數碼平台的外賣員及司機，爭取勞動權益。
+
+陳慧玲認為，中國外賣員應能夠行使組織工會的權利，與平台管理層進行集體協商。
+
+標籤：中國、就業、經濟、社會、政治、中共
+
+
+---
+### 美國「史上最強」AI晶片出口管制法案在東南亞的三個「不可能」
+
+*2026-12-24 00:19｜凱蒂·西爾弗（Katie Silver）*
+
+專家警告，現有的漏洞和海關執法面臨的挑戰，將削弱美國限制向中國銷售晶片的努力。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
+
+世界各國紛紛譴責美國進一步限制向海外銷售最強大人工智能（artificial intelligence, AI；人工智慧）芯片（晶片）的計劃。
+
+在新加坡和馬來西亞，專家警告，限制中國取得這些芯片的努力將徒勞無功。這兩個國家被指是涉嫌向中國走私 Nvidia（輝達／英偉達）芯片行動的核心地點。
+
+禮徳律師事務所（Reed Smith）新加坡辦事處的律師馬諾傑·普魯斯（Manoj Purush）說：「中國人是一群意志非常堅定的人。他們會找到自己的方法，繞過任何限制或封鎖。」他為區內的數據中心客戶提供法律諮詢。
+
+新加坡以北不到一英里，就是馬來西亞的柔佛州（Johor）。當地的叢林已被數據中心取代，如今正處於蓬勃發展時期。分析人士表示，這裏的人工智能基礎設施建設速度位居全球前列。
+
+馬來西亞政府表示，截至10月的一年間，該國的外國投資增加了40%。其中很大一部分投資來自美國和中國企業，它們正在全國各地設立數據中心。
+
+如今，隨着黃仁勳的 Nvidia 醜聞所引發的餘波席捲馬來半島，馬來西亞和新加坡發現自己正處於一場地緣政治風暴的中心。
+
+對當地半導體產業而言，這場風暴帶來了巨大衝擊。馬來西亞和新加坡與泰國、印尼及巴西一起被列入禁售名單，目前無法購買 Nvidia 的先進芯片。
+
+此外，美國以外的所有國家如今都受到限制，不得向中國企業出租提供運算能力的高階設備。這項措施預定於2月中旬生效，而超大規模雲端服務供應商（hyperscalers）仍不確定該如何處理與中國企業簽訂的合約。
+
+馬來西亞政府已承諾與美國合作執行出口管制，極力避免得罪美國總統唐納德·特朗普（Donald Trump；川普）。馬來西亞和新加坡均表示，不希望危及與這個全球最大經濟體的關係。
+
+但專家警告，要執行美國的規定，並確保東南亞不會成為繞過這些規定、向中國走私芯片的途徑，幾乎是不可能的。
+
+芯片企業已投入數十億美元，致力將芯片製造得盡可能細小，但運送這些芯片絕非小事。Nvidia 芯片通常以預先組裝好的伺服器機架形式運送，每個機架配備72枚芯片和36個處理器。整套設備的重量相當於一輛普通汽車，體積則與一台大型冰箱相若。
+
+新加坡尤索夫伊薩東南亞研究院（ISEAS - Yusof Ishak Institute）客座研究員蔡鎮燊（James Chai）表示，要準確辨認當中裝有甚麼芯片，「並非海關人員的專業範疇」。一般而言，Nvidia 芯片並不會直接暴露在外，而是被風扇等散熱裝置或電纜覆蓋，或受到電路板遮擋。
+
+這些芯片不僅難以接觸，海關申報也依賴出口商自行提供資料。多名專家向BBC表示，出口企業會作出虛假申報。
+
+吉隆坡思紀齡律師事務所（Skrine）的律師曼山·辛格（Manshan Singh）向BBC表示：「一切都取決於申報和標籤，人們可以在這些方面動手腳。」
+
+他說：「海關不可能逐一檢查所有貨物，因此必須決定檢查的優先次序。他們依靠隨機抽查和線報，所以難免會有漏網之魚。」
+
+馬來西亞皇家關稅局表示，過去數個月曾兩次查獲被錯誤標示為電子或電腦零件的先進人工智能芯片。至今尚未有人受到起訴。
+
+蔡鎮燊認為，這些查獲行動只是做做樣子：「可疑的是，兩次查獲的貨物價值竟然相同。我想這應該是為了表明他們正試圖加強管制。」
+
+另一項挑戰與運算能力有關。直到上個月，外國數據中心仍獲准向中國企業出租高階芯片的運算能力。
+
+這是一個令人難以置信的漏洞。多年來，華盛頓一直禁止中國企業購買最先進的芯片，卻沒有阻止它們使用這些芯片的運算能力。拜登政府（Biden administration）原本計劃透過《人工智能擴散法案》（AI Diffusion bill）堵塞這個漏洞，但特朗普於2025年5月擱置了該法案。
+
+新加坡國立大學的亞歷克斯·卡普里（Alex Capri）表示，保留這個漏洞是出於經濟利益考量：「顯然，讓美國企業賺錢是其中一個原因。」
+
+目前，馬來西亞有些數據中心同時配備先進及較低階的 Nvidia 芯片，客戶來自中國及其他地方。當局幾乎不可能監察中國客戶是否只獲安排使用性能較差的芯片。
+
+區內國家一直小心翼翼地維持與華盛頓和北京的關係，許多國家採取對沖策略，以平衡相關風險。
+
+北京將馬來西亞和新加坡等國家視為自己的周邊地區，因此不會樂見自己被排除在外，或大量合約遭到取消。
+
+馬來西亞的社運人士希望國家置身這場爭端之外。
+
+甘迪班·南達戈巴蘭（Gandipan Nantha Gopalan）是馬來西亞社會主義黨（PSM）成員，一直公開批評該國大力發展數據中心的政策。他認為，數據中心消耗國家的電力和水資源，卻未能創造大量就業機會，同時令馬來西亞淪為地緣政治棋子。
+
+他說：「說到底，這是美國與中國之間的衝突。馬來西亞不應捲入其中，被這場衝突拖累。我們需要表明自己的獨立立場，並制定自己的自主處理程序。」
+
+鑑於北京一直強烈反對新規定，依賴中國投資的國家將難以執行這些措施。
+
+本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
+
+標籤：輝達（英偉達、Nvidia）、技術新知、黃仁勳、人工智慧、中美關係、美國、中國、新加坡、計算
+
+
+---
 ### 黎智英病重住院消息傳出後 英國要求中國與香港當局放人
 
 *2026-12-23 04:31｜更新：2026-12-23 04:53｜黃思琪（Kelly Ng）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F736b%2Flive%2Fb2f20cc0-fe8c-11f1-821a-4d30da4dc258.jpg.webp&q=75"></div><p align="center"><em>黎智英（中）被獄警押上囚車（12/12/2020）</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/736b/live/b2f20cc0-fe8c-11f1-821a-4d30da4dc258.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>黎智英（中）被獄警押上囚車（12/12/2020）</em></p>
 
 圖像加註文字， 黎智英的家人曾多次警告，他在獄中服刑期間健康狀況不斷惡化。
 
@@ -28,7 +180,7 @@
 
 「他是英國公民，政府必須在為時已晚之前將他接回國。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2d8a%2Flive%2F4517a4d0-fe8c-11f1-b004-c9e9a0e2fe3c.jpg.webp&q=75"></div><p align="center"><em>警察在香港瑪麗醫院急症室外佈防（22/12/2026）</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2d8a/live/4517a4d0-fe8c-11f1-b004-c9e9a0e2fe3c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>警察在香港瑪麗醫院急症室外佈防（22/12/2026）</em></p>
 
 圖像加註文字， 黎智英入院治療消息傳出後，警察在據稱其身處的香港瑪麗醫院外加強佈防。
 
@@ -46,7 +198,7 @@
 
 湯柏森說：「如果英國首相不緊急介入，身為英國公民的黎先生肯定會死在獄中。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0mnnd74.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 黎智英如何成為北京眼中的「犯罪主腦」？</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0mnnd74.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 黎智英如何成為北京眼中的「犯罪主腦」？</em></p>
 
 「香港自由委員會基金會」（The Committee for Freedom in Hong Kong Foundation）英國公共事務主管托馬斯·羅伯托（Tomas Roberto）敦促英國政府加入該組織的行列，「呼籲提高黎智英健康狀況的透明度，並施壓要求當局基於醫療理由，緊急將他釋放出獄」。
 
@@ -70,47 +222,47 @@
 
 上百萬群眾上街遊行，抗議《逃犯條例》修訂案，「反送中」抗議浪潮全面爆發。黎智英當天走在主辦單位民間人權陣線領頭隊列。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2Ftwitter_jimmy_lai.png%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>@Mike_Pence via X</em></p>
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/twitter_jimmy_lai.png?w=800&ssl=1&quality=75"></div><p align="center"><em>@Mike_Pence via X</em></p>
 
 黎智英在美國先後獲美國副總統彭斯（Mike Pence）與國務卿蓬佩奧（Mike Pompeo）接見，中國外交部駐港公署指責美方「別有用心」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2FGettyImages-1228320127-nc.png%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>一位親中國政府示威者在香港西九龍法院大樓外拉起指罵黎智英為「漢奸」的橫幅</em></p>
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/GettyImages-1228320127-nc.png?w=800&ssl=1&quality=75"></div><p align="center"><em>一位親中國政府示威者在香港西九龍法院大樓外拉起指罵黎智英為「漢奸」的橫幅</em></p>
 
 中共《人民日報》旗下小報《環球時報》發表社評，指控黎智英與民主派元老李柱銘等人是「典型的現代漢奸」。8月13日，官方新華社再發文指責各人是「亂港頭目」。
 
 黎智英位於九龍大宅遭投擲汽油彈，黎智英並未受傷。10月13日，黎智英二子黎耀恩持股的三家餐廳遭潑油漆。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2FGettyImages-1193055883-nc.png%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>韓國瑜（資料圖片）</em></p>
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/GettyImages-1193055883-nc.png?w=800&ssl=1&quality=75"></div><p align="center"><em>韓國瑜（資料圖片）</em></p>
 
 Getty Images
 
 台灣舉行總統選舉電視辯論，中國國民黨候選人韓國瑜公開指責黎智英把《蘋果日報》與《壹週刊》引進台灣，「把台灣弄得腥風血雨」。韓國瑜挑戰民進黨籍蔡英文連任總統失敗收場。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2FGettyImages-1203838121.jpg%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>黎智英獲准保釋後離開香港九龍城警署</em></p>
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/GettyImages-1203838121.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>黎智英獲准保釋後離開香港九龍城警署</em></p>
 
 AFP via Getty Images
 
 黎智英、民主黨元老楊森與支聯會高層成員李卓人清晨被捕。三人涉及2019年8月31日集會，被起訴未經批准集結罪；黎智英另被起訴在2017年「六四」集會上恐嚇敵對報紙記者，後來被裁定無罪。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2FGettyImages-1210354042-nc.png%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>香港便衣警員將黎智英押離其九龍寓所</em></p>
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/GettyImages-1210354042-nc.png?w=800&ssl=1&quality=75"></div><p align="center"><em>香港便衣警員將黎智英押離其九龍寓所</em></p>
 
 NurPhoto via Getty Images
 
 黎智英與李柱銘、李卓人等15名泛民主派人士被捕。警察指控各人涉嫌組織及參與2019年8月18日、10月1日及10月20日的未經批准集結，落案起訴各人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2FCapture.PNG%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>香港《大公報》頭版</em></p>
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/Capture.PNG?w=800&ssl=1&quality=75"></div><p align="center"><em>香港《大公報》頭版</em></p>
 
 Ta Kung Pao
 
 直屬中國中央政府駐港機關的《大公報》指控黎智英在壹傳媒總部內運營其個人名下的秘書公司力高，涉嫌違反與特區政府香港科技園公司訂立的地契。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2FGettyImages-1214576742-nc.png%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>中國香港特首林鄭月娥（前中）率領官員會見記者支持北京起草《香港國安法》</em></p>
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/GettyImages-1214576742-nc.png?w=800&ssl=1&quality=75"></div><p align="center"><em>中國香港特首林鄭月娥（前中）率領官員會見記者支持北京起草《香港國安法》</em></p>
 
 AFP via Getty Images
 
 中國全國人民代表大會第13屆第三次會議閉幕，通過制定《香港國安法》決議，交全國人大常務委員會立法，再直接加入香港《基本法》附表三頒布實施。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2FGettyImages-1233519046.jpg%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>英文《蘋果日報》標誌（設計圖片）</em></p>
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/GettyImages-1233519046.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>英文《蘋果日報》標誌（設計圖片）</em></p>
 
 LightRocket via Getty Images
 
@@ -120,7 +272,7 @@ LightRocket via Getty Images
 
 香港警察商業罪案調查科搜查灣仔一處辦公室，調查力高顧問公司不當使用科技園公司補貼土地指控。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2FC17A1B0AF0AE49B6AD739F000004A91F_O-nc.png%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>中國香港特首林鄭月娥簽署《香港國安法》文本公布生效</em></p>
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/C17A1B0AF0AE49B6AD739F000004A91F_O-nc.png?w=800&ssl=1&quality=75"></div><p align="center"><em>中國香港特首林鄭月娥簽署《香港國安法》文本公布生效</em></p>
 
 Hong Kong Information Services Department
 
@@ -132,7 +284,7 @@ Hong Kong Information Services Department
 
 黎智英就2020年「六四」未經批准集結案出庭之際，黎智英位於九龍觀塘的一處辦公室遭警察搜查。《蘋果日報》稱該處為力高公司辦事處，香港警察證實搜查由國安處執行，意味著案件已由國安處接辦。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2FGettyImages-1126567885-nc.png%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>馬克·賽門（資料圖片）</em></p>
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/GettyImages-1126567885-nc.png?w=800&ssl=1&quality=75"></div><p align="center"><em>馬克·賽門（資料圖片）</em></p>
 
 South China Morning Post via Getty Images
 
@@ -140,13 +292,13 @@ South China Morning Post via Getty Images
 
 黎智英12月2日依令到警署報到後被扣查，翌日被落案起訴欺詐，帶到法院提堂。控罪書證實案件由香港警察國安處偵辦，案件提堂也由國安法指定裁判官聆案。黎智英被拒絕保釋，收押候審。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2F66800907-nc.png%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>黎智英被押上囚車</em></p>
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/66800907-nc.png?w=800&ssl=1&quality=75"></div><p align="center"><em>黎智英被押上囚車</em></p>
 
 REUTERS/Tyrone Siu
 
 正在還押的黎智英成為被起訴《香港國安法》下「勾結外國或者境外勢力危害國家安全罪」第一人。該罪行可判處最高無期徒刑（終身監禁）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2F66792579.jpg%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>黎智英在獄警押送下抵達香港終審法院</em></p>
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/66792579.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>黎智英在獄警押送下抵達香港終審法院</em></p>
 
 EPA/JEROME FAVRE
 
@@ -156,17 +308,17 @@ EPA/JEROME FAVRE
 
 2021年2月9日，終院裁定律政司勝訴，黎智英繼續還押候審。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2FGettyImages-1093103430-nc.png%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>大衛·佩里在香港高等法院門外</em></p>
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/GettyImages-1093103430-nc.png?w=800&ssl=1&quality=75"></div><p align="center"><em>大衛·佩里在香港高等法院門外</em></p>
 
 英國御用大律師大衛·佩里（David Perry QC，現David Perry KC）向香港特區律政司辭任黎智英等人2019年8月18日煽惑參與非法集結案的外聘檢察官。律政司司長鄭若驊稱，留意到英國多家媒體針對佩里作出攻擊，對此感到驚訝。
 
 此前，英國外交大臣拉布（Dominic Raab，藍韜文）形容佩里受聘「就像一名僱傭兵」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2F218542973_5600806729989991_6115122197505583019_n.jpg%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/218542973_5600806729989991_6115122197505583019_n.jpg?w=800&ssl=1&quality=75"></div>
 
 中國國務院港澳事務辦公室主任夏寶龍出席官方智庫研討會時，點名黎智英、香港大學法律學院前副教授戴耀廷、前香港眾志秘書長黃之鋒三人為「反中亂港分子當中的極端惡劣者」，要求「依法給予嚴懲」。有關演講稿在3月1日由中國中央級國有企業名下雜誌《紫荊》刊登公開。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2FGettyImages-1232335656-nc.png%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>香港民主派人士在西九龍法院大樓中庭叫喊口號</em></p>
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/GettyImages-1232335656-nc.png?w=800&ssl=1&quality=75"></div><p align="center"><em>香港民主派人士在西九龍法院大樓中庭叫喊口號</em></p>
 
 NurPhoto via Getty Images
 
@@ -182,7 +334,7 @@ NurPhoto via Getty Images
 
 因資金緊絀和編採員工相繼離職，壹傳媒董事會決定即時結束營運。香港《蘋果日報》當晚完成出版6月24日報紙後停刊，已數字化的《壹週刊》於子夜停止運作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2FGettyImages-1233626719-nc.png%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>香港壹傳媒總部大樓夜景</em></p>
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/GettyImages-1233626719-nc.png?w=800&ssl=1&quality=75"></div><p align="center"><em>香港壹傳媒總部大樓夜景</em></p>
 
 LightRocket via Getty Images
 
@@ -190,7 +342,7 @@ LightRocket via Getty Images
 
 世界新聞出版協會（WAN-IFRA）向黎智英與香港《蘋果日報》編採人員頒發自由金筆獎 （Golden Pen of Freedom Award）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2FGettyImages-1235092962-nc.png%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>香港市民在維多利亞公園點亮蠟燭悼念北京「六四」事件死難者</em></p>
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/GettyImages-1235092962-nc.png?w=800&ssl=1&quality=75"></div><p align="center"><em>香港市民在維多利亞公園點亮蠟燭悼念北京「六四」事件死難者</em></p>
 
 LightRocket via Getty Images
 
@@ -200,47 +352,47 @@ LightRocket via Getty Images
 
 黎智英等人「勾結外國勢力」案件在法院提訊時，檢察官提出加控《刑事罪行條例》下的「串謀發布煽動刊物罪」，涉及《香港國安法》生效前至《蘋果日報》停刊為止所發表的文章。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2FGettyImages-1237227807.jpg%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>Anadolu Agency via Getty Images</em></p>
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/GettyImages-1237227807.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Anadolu Agency via Getty Images</em></p>
 
 壹傳媒遭香港特區政府清盤後，台灣資產變賣處置陷入法律爭端。潛在買家，新加坡商人潘杰賢出資另起爐灶，已數字化的台灣《蘋果日報》（蘋果新聞網）「暫停更新」，大部分員工轉場新平台。至此壹傳媒所有媒體業務結束。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2F024556.2022-11-25T024512Z_1061553190_RC2PSX9PARY4_RTRMADP_3_HONGKONG-SECURITY-nc.png%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>蒂莫西·韋恩·歐文御用大律師（Timothy Wynn Owen KC）到中國香港終審法院旁聽</em></p>
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/024556.2022-11-25T024512Z_1061553190_RC2PSX9PARY4_RTRMADP_3_HONGKONG-SECURITY-nc.png?w=800&ssl=1&quality=75"></div><p align="center"><em>蒂莫西·韋恩·歐文御用大律師（Timothy Wynn Owen KC）到中國香港終審法院旁聽</em></p>
 
 REUTERS/Tyrone Siu
 
 香港高等法院批准黎智英以「專案認許」方式僱用英國蒂莫西·歐文御用大律師（Timothy Owen KC），在「勾結外國勢力」案中為其出庭辯護。其申請遭特區律政司與香港大律師公會反對，大律師公會提出上訴。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2FGettyImages-1233512324-nc.png%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>香港《蘋果日報》印刷廠內報導報社五名高層被捕的報紙頭版</em></p>
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/GettyImages-1233512324-nc.png?w=800&ssl=1&quality=75"></div><p align="center"><em>香港《蘋果日報》印刷廠內報導報社五名高層被捕的報紙頭版</em></p>
 
 Getty Images
 
 壹傳媒前行政總裁張劍虹、前《蘋果日報》副社長陳沛敏、前總編輯羅偉光、前執行總編輯林文宗、前英文版執行總編輯馮偉光（筆名盧峯）與前社論主筆楊清奇（筆名李平）承認「串謀勾結外國勢力」罪。法官裁定全部被告還押，待該案黎智英部分審判結束後再量刑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2FGettyImages-1445413825-nc.png%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>中國香港特首李家超公布提請全國人大常委會釋法</em></p>
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/GettyImages-1445413825-nc.png?w=800&ssl=1&quality=75"></div><p align="center"><em>中國香港特首李家超公布提請全國人大常委會釋法</em></p>
 
 China News Service via Getty Images
 
 香港特區終審法院駁回律政司反對黎智英僱用歐文御用大律師（Timothy Owen KC）的上訴許可申請，行政長官李家超宣布向北京提交報告，請求中國全國人大常委會首次就《香港國安法》「釋法」，澄清沒有香港全面執業資格的律師能否參與國安案件。律政司向法院提出延期開審黎智英「勾結」案。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2F073113-shutterstock_13636078b.jpg%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>據信押送黎智英的囚車抵達香港灣仔法院大樓（24/11/2022）</em></p>
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/073113-shutterstock_13636078b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>據信押送黎智英的囚車抵達香港灣仔法院大樓（24/11/2022）</em></p>
 
 特區區域法院10月份裁定黎智英欺詐罪有罪，12月10日判處黎智英監禁5年9個月，罰款200萬港元（25.69萬美元；179萬元人民幣），取消擔任公司董事資格8年。主審的國安法指定法官陳廣池批評黎智英「沒有一絲一毫悔意」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2F034632-shutterstock_editorial_start_of_the_trial_of_media_tyco_13644205b.jpg%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>多名警員在香港高等法院大樓外站崗（1/12/2022）</em></p>
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/034632-shutterstock_editorial_start_of_the_trial_of_media_tyco_13644205b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>多名警員在香港高等法院大樓外站崗（1/12/2022）</em></p>
 
 特區高等法院原訟法庭因應特首李家超提請中國全國人大常委會釋法，將黎智英「勾結外國勢力」案庭審推遲一周。12月9日召開的全國人大委員長會議將常委會會議訂於12月27日召開，但議程並未包括釋法案。高等法院再次開庭時裁定再次押後至2023年9月25日再審，即推遲九個多月。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2Fhd_reuters_china-npc_session_conclusion_1602_30_12_105_17904937_toprores_00004513.jpg%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>中國全國人大常委會在北京人民大會堂開會（中國中央電視台片段截屏30/12/2022）</em></p>
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/hd_reuters_china-npc_session_conclusion_1602_30_12_105_17904937_toprores_00004513.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中國全國人大常委會在北京人民大會堂開會（中國中央電視台片段截屏30/12/2022）</em></p>
 
 中國全國人大常委會通過釋法決定，外國律師能否參與香港國安審判，「應當取得行政長官發出的證明書」。換言之，黎智英能否聘用外國律師，由特首李家超決定。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2Fforeign_counsel_rules.jpg%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>中國香港特區立法會議事廳（18/5/2023）</em></p>
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/foreign_counsel_rules.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中國香港特區立法會議事廳（18/5/2023）</em></p>
 
 China News Service
 
 2022年12月30日，中國全國人大常委會通過首份《香港國安法》「釋法」案，將外國律師能否在國安案件出庭問題交由香港特首處理。香港特區立法會在2023年5月10日通過特區政府法案，修訂《法律執業者條例》，國安案件控辯雙方要聘用外國律師出庭，須先接受特首審批。特首批准與否，任何人，包括香港法院，均無權置喙。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2Fvisa_refusal.jpg%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>中國香港特區高等法院（4/12/2023）</em></p>
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/visa_refusal.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中國香港特區高等法院（4/12/2023）</em></p>
 
 黎智英辯護律師團隊稱，由特首主持、中國駐港聯絡辦（香港中聯辦）主任擔任顧問的香港特區維護國家安全委員會（國安委）「越權建議」特區入境處不向歐文御用大律師發出工作簽證，使其無法出庭代表黎智英。
 
@@ -250,29 +402,29 @@ China News Service
 
 黎智英「勾結外國勢力」案因中國人大「釋法」被推遲至9月25日開審，高院在8月18日舉行審前覆核聆訊，提出因其中一位主審法官仍未審結民主派47人初選案，將黎智英案二度推遲至12月18日開審。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2Fagnes_chow.jpg%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>周庭在多倫多接受連線採訪（5/12/2023）</em></p>
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/agnes_chow.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>周庭在多倫多接受連線採訪（5/12/2023）</em></p>
 
 與黎智英同案被捕的青年民主活動人士周庭在27歲生日之際於社交媒體發文，宣佈已抵達加拿大升學，並決定不依期返港向警察報到。她說獲准赴加的條件之一是在香港國安警察監視下到中國大陸參觀「愛國」展覽，又稱她「大概一輩子不會回去（香港）了」。
 
 周庭宣佈棄保前是保釋候查狀態，未被起訴。香港特首李家超指責她「出賣誠信」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2Fdavid_cameron.jpg%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>黎崇恩（左）與卡梅倫勳爵（右）在倫敦會晤（英國外交部發放圖片12/12/2023）</em></p>
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/david_cameron.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>黎崇恩（左）與卡梅倫勳爵（右）在倫敦會晤（英國外交部發放圖片12/12/2023）</em></p>
 
 黎智英持有英籍，其跨國律師團隊曾多次要求與英國首相等內閣官員會晤。剛重返保守黨內閣出任外相不到一個月的卡梅倫勳爵（David Cameron, Lord Cameron）在案件開審在即之際接見黎智英三子黎崇恩「傾聽其擔憂」。
 
 中國外交部指責英國「公然干預」黎智英案，「險惡用心昭然若揭」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2Fcollusion_charges.jpeg%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>押送黎智英的囚車抵達香港西九龍裁判法院（18/12/2023）</em></p>
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/collusion_charges.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>押送黎智英的囚車抵達香港西九龍裁判法院（18/12/2023）</em></p>
 
 延誤達一年後，黎智英「勾結外國勢力」案正式開審。因涉及人員眾多，高等法院移師面積最大的西九龍裁判法院開庭。三名國安法指定的高院原訟庭法官組成合議庭，取代陪審團審案。法官預計需時80天審理。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2F043848-rex_shutterstock_jimmi_lai_s_closing_arguments_in_15459727o.jpg%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>押送黎智英的囚車抵達香港西九龍裁判法院（28/8/2025）</em></p>
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/043848-rex_shutterstock_jimmi_lai_s_closing_arguments_in_15459727o.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>押送黎智英的囚車抵達香港西九龍裁判法院（28/8/2025）</em></p>
 
 黎智英「勾結」案的審理時間遠超於原訂的80個工作天。2024年11月20日，黎智英本人首次坐上證人席，至2025年3月6日完成盤問，前後作供52天。合議庭與控辯雙方商議結案陳詞日期，從7月底推遲至8月14日開始，結果再因暴雨天氣和醫療問題推遲。整個程序最終於8月28日結束，法庭「適時宣判」。
 
 案件開審兩週年前三天，高院原訟庭宣判。在長達855頁的判詞中，合議庭裁定黎智英全部罪名成立。法庭宣佈於2026年1月12日，連同八名已認罪被告人一併聽取求情，此後再行判刑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.files.bbci.co.uk%2Finclude%2Fnewsspec%2F37995-timeline-factory-revamped%2Fassets%2FVJEASTASIA-1346-project-assets%2Fimg%2Fjimmy_lai_xi_kreimer.jpg%3F%3Fv%3D1.0.202602100513.undefined&q=75"></div><p align="center"><em>施紀賢（左）與習近平（右）在北京人民大會堂握手，背景是兩國國旗（29/1/2026）</em></p>
+<div align="center"><img src="https://i0.wp.com/news.files.bbci.co.uk/include/newsspec/37995-timeline-factory-revamped/assets/VJEASTASIA-1346-project-assets/img/jimmy_lai_xi_kreimer.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>施紀賢（左）與習近平（右）在北京人民大會堂握手，背景是兩國國旗（29/1/2026）</em></p>
 
 PA Media
 
@@ -326,7 +478,7 @@ PA Media
 
 在中國出現這次中東呼吸綜合徵病例之前，大多數感染病例都在中東地區通報，亞洲、歐洲、北美洲及非洲的其他國家亦曾發現病例。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8b00%2Flive%2Fbed0eec0-fe92-11f1-b34c-f33f362dc6c8.jpg.webp&q=75"></div><p align="center"><em>2026年12月12日，也門薩那一條街道上，一個人牽着一匹駱駝，經過後方一塊顯示胡塞武裝領袖阿卜杜勒—馬利克·胡塞（Abdul-Malik al-Houthi）肖像的電子廣告牌</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8b00/live/bed0eec0-fe92-11f1-b34c-f33f362dc6c8.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月12日，也門薩那一條街道上，一個人牽着一匹駱駝，經過後方一塊顯示胡塞武裝領袖阿卜杜勒—馬利克·胡塞（Abdul-Malik al-Houthi）肖像的電子廣告牌</em></p>
 
 圖像加註文字， 駱駝是目前唯一已知的 MERS 病毒宿主。
 
@@ -360,13 +512,125 @@ PA Media
 
 
 ---
+### 回顧2026年七大科學發現：從人類探索月球到微觀世界的新突破
+
+*2026-12-24 00:20｜亞歷克斯·布萊恩（Alex Brian）*
+
+從微小粒子到遠古沉船，今年的科學探索帶來了不少令人振奮的新發現。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5243/live/4dc14cf0-f872-11f1-aaf2-df08abe20933.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>從太空拍攝的照片中，佈滿隕石坑的月球表面佔據畫面一半。月球後方的地球呈新月形，大部分被陰影籠罩，畫面其餘部分一片漆黑。</em></p>
+
+圖像加註文字， 美國太空總署（NASA）具有歷史意義的「阿提米絲二號」任務，將四名太空人送往月球背面，再安全返回地球。
+
+圖像來源， NASA via Getty Images
+
+從極微小的粒子到新發現的物種，2026年有不少值得慶祝的科學成果。
+
+以下是我們對今年七大科學突破的回顧。文章最後還將獨家揭曉一項新發現的命名結果。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f45b/live/d7503a50-f7d5-11f1-8195-9b194497d3ab.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一名戴着口罩的科學家透過放大鏡，使用筆形電動工具分析一個陶罐。她留着棕色長髮，身穿黑色上衣和白色實驗袍。橙色陶罐表面佈滿白色沉積物和黑色痕跡。</em></p>
+
+圖像加註文字， 沉船上的部分陶罐仍留有當年盛載物品的殘餘物。
+
+全球最古老的沉船在土耳其凱考瓦島（Kekova Island）附近海域被發現。
+
+雖然船上的木材已無一留存，但潛水員發現了三個石錨，以及30個被稱為「雙耳陶罐」（amphorae）的容器。
+
+科學家透過分析陶罐的造型，推斷這艘船距今已有4400至4700年歷史。
+
+這正值青銅時代早期，與埃及吉薩大金字塔興建的年代大致相同。
+
+這較中國的夏朝（約前2070年至約前1600年）更古老，夏朝是中國歷史記載的第一個中原部族世襲制朝代。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/10a3/live/a6682c30-f7cc-11f1-a177-cdd300155b36.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>「阿提米絲二號」的四名太空人：瑞德·懷斯曼（Reid Wiseman）、維克多·格洛弗（Victor Glover）、克里斯蒂娜·科赫（Christina Koch）和傑里米·漢森（Jeremy Hansen）。</em></p>
+
+圖像加註文字， 「阿提米絲二號」的四名太空人：瑞德·懷斯曼（Reid Wiseman）、維克多·格洛弗（Victor Glover）、克里斯蒂娜·科赫和傑里米·漢森（Jeremy Hansen）。
+
+美國太空總署具有歷史意義的「阿提米絲二號」（Artemis II）任務，將四名太空人送往人類歷來距離地球最遠的地方。
+
+今年4月，四人乘坐一艘大小相當於小型巴士的太空艙，在為期九天的旅程中飛越月球背面，再返回地球。
+
+當他們踏上歸途時，太空人科赫（Christina Koch）向地面任務控制中心傳來這段話：
+
+「我們將繼續探索。我們將建造太空船，再次到訪（月球）。我們將建立科學研究站、駕駛月球車、開展射電天文觀測、創辦企業。我們將推動產業發展，啟發人們。」
+
+「但歸根究柢，我們永遠會選擇地球，永遠會選擇彼此。」
+
+下一階段的任務將於2027年夏季展開，屆時一艘太空船將在環繞地球飛行期間，嘗試與兩艘登月艙原型機進行對接。
+
+最終目標是在月球建立基地，為日後的火星探索任務做好準備。
+
+今年發現的新物種，包括玻利維亞的一種貓科動物，以及剛果的一種猴子。
+
+這種身上帶有斑點的貓科動物屬於一類被稱為「虎貓」（tiger cats）的小型貓科動物，體型與家貓相若。牠們的外表非常相似，但可能分屬多達五個不同物種。
+
+至於這種長有橙色嘴唇的猴子，當地居民一直稱牠們為「Likweli」。不過，由於牠們極少長時間現身，科學家一直未能正式確認牠們的物種身份。
+
+研究人員透過錄音、拍攝照片和詳細的基因分析，最終確認這種生性害羞的動物是一個獨立物種。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pkgrpx.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， BBC科學事務記者帕拉布·戈什（Pallab Ghosh）解釋甚麼是「仄米尺度宇宙」。（英文影片）</em></p>
+
+科學家探測到來自人類迄今探索過的最小自然尺度的訊號。這個極微小的世界被稱為「仄米尺度宇宙」（zeptoverse）。
+
+研究人員利用位於法國與瑞士邊境、建在地下的大型強子對撞機，讓原子相互碰撞。
+
+他們隨後探測到碰撞產生的亞原子粒子，在僅為原子大小一千億分之一的尺度上發生相互作用。
+
+這項發現或有助科學家進一步了解暗物質。暗物質佔宇宙物質的很大一部分，卻極難被探測到。
+
+這是因為根據部分理論，粒子可能在如此微小的尺度上與暗物質產生相互作用。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/890a/live/04649ee0-fea8-11f1-b462-6bbda1ac84cb.png.webp?w=800&ssl=1&quality=55"></div><p align="center"><em>一幅展示南極洲冰層下地面海拔高度的地圖。藍色區域代表低於海平面的陸地，棕色區域則代表高於海平面的陸地。大片區域位於海平面以下，尤其是南極洲西部。新地圖更詳細地揭示冰層下隱藏的地貌，並附有當今世界其他地區類似地貌的照片，包括阿爾卑斯山式的山脈、被冰川侵蝕形成的深谷切割的高原，以及平坦的平原。</em></p>
+
+圖像加註文字， 南極洲的冰層下隱藏着各種不同的地貌。
+
+科學家以前所未有的精細程度繪製南極洲冰層下的地形圖，揭示數以千計以往不為人知的山丘和山脊。
+
+研究負責人海倫·奧肯登博士（Dr Helen Ockenden）說：「這就好比以前用菲林相機拍出來的照片模糊而充滿顆粒感，如今則有了一張經過放大、能清楚呈現實際情況的數碼影像。」
+
+研究人員結合衛星數據與對冰川運動方式的認識，得以繪製出如此精細的地圖。
+
+科學家希望，這幅地圖能幫助他們了解南極洲將如何受到氣候變化的影響。
+
+在印尼蘇拉威西島（Sulawesi）發現的一幅手掌輪廓圖案，如今被認為是已知最古老的洞穴壁畫。
+
+科學家測定這幅畫作距今已有6.78萬年歷史，比此前在西班牙發現的一幅壁畫還要早1000多年。
+
+澳洲格里菲斯大學（Griffith University）的亞當·布魯姆教授（Prof Adam Brumm）表示，這項發現挑戰了過往認為「人類創造力在歐洲一小片地區突然蓬勃發展」的觀點。
+
+布魯姆指出，藝術創作和抽象思維能力其實自人類起源於非洲之時，就已是人類與生俱來的特質。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/dc3b/live/74593a30-f7d7-11f1-81eb-0b0948ae7bf8.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>粉紅色海藻的特寫，其細長而帶有條紋的枝條向上伸展，並分出多個枝杈。</em></p>
+
+圖像加註文字， 為這種海藻舉行的命名比賽，收到「康沃爾海上煙肉」（Cornish Sea Bacon）和「海藻藻臉」（Weedy McWeedface）等別出心裁的提議。
+
+圖像來源， Francis Bunker
+
+約40年前，克里斯蒂娜·馬格斯教授（Prof Christine Maggs）首次發現的一種新海藻，如今終於獲得正式確認。
+
+潛水員在調查英格蘭康沃爾郡（Cornwall）珊瑚藻床的生態健康狀況時，發現了這種帶有條紋的粉紅色海藻。這些藻床由外形類似珊瑚的海藻組成，如地毯般覆蓋海床。
+
+這是數十年前那次短暫目擊以來，研究人員首次取得這種海藻的樣本。
+
+DNA檢測證實，這份現已由英國自然歷史博物館收藏的樣本，屬於一個新物種。
+
+英格蘭自然署（Natural England）舉辦了一場命名比賽，共收到逾120份參賽提議。BBC現在可以獨家揭曉，這種海藻被命名為「康沃爾拐杖糖」（Cornish Candy Cane）。
+
+命名比賽的勝出者莉莎·比斯利（Lisa Beazley）說，這項發現勾起了她的「美好回憶」，讓她想起昔日在康沃爾海灘散步，回家後用拐杖糖裝飾聖誕樹的時光。
+
+本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
+
+標籤：Artemis、考古、物理學、自然、Oceans、科學天地、環境、美國太空總署（NASA）、天文學、航天
+
+
+---
 ### 克林伊斯威特（Clint Eastwood）生平：從「無名客」到美國影壇巨擘
 
 *2026-12-23 09:01*
 
 伊斯特伍德帶領西部片復興，並證明自己在幕後執導同樣成就斐然。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa015%2Flive%2F321e2400-fe9e-11f1-a986-a1980be45793.jpg.webp&q=75"></div><p align="center"><em>2017年5月21日，法國戛納（康城），第70屆戛納電影節電影大師班，導演克林特·伊斯特伍德抵達現場</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a015/live/321e2400-fe9e-11f1-a986-a1980be45793.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2017年5月21日，法國戛納（康城），第70屆戛納電影節電影大師班，導演克林特·伊斯特伍德抵達現場</em></p>
 
 圖像加註文字， 「演而優則導」——克林特·伊斯特伍德（Clint Eastwood）如此渡過了人生96個寒暑。
 
@@ -380,7 +644,7 @@ PA Media
 
 BBC記者山姆·伍德豪斯（Sam Woodhouse）回顧他的一生。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9754%2Flive%2F09e52db0-f3c4-11f1-a11e-7d1d67700488.png.webp&q=75"></div><p align="center"><em>水平分隔線</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9754/live/09e52db0-f3c4-11f1-a11e-7d1d67700488.png.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>水平分隔線</em></p>
 
 好萊塢（Hollywood；荷里活）向來星光熠熠，但克林特·伊斯特伍德（Clint Eastwood）堪稱影壇傳奇。
 
@@ -396,7 +660,7 @@ BBC記者山姆·伍德豪斯（Sam Woodhouse）回顧他的一生。
 
 他身後留下八名子女、九名孫輩，以及妹妹珍妮·伯恩哈特（Jeanne Bernhardt）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F47ce%2Flive%2Ff86baa20-fc64-11f0-b7e1-afb6d0884c18.jpg.webp&q=75"></div><p align="center"><em>1966年，克林特·伊斯特伍德在《黃昏三鏢客》（《獨行俠決鬥地獄門》）片場以戲中角色造型亮相</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/47ce/live/f86baa20-fc64-11f0-b7e1-afb6d0884c18.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>1966年，克林特·伊斯特伍德在《黃昏三鏢客》（《獨行俠決鬥地獄門》）片場以戲中角色造型亮相</em></p>
 
 圖像加註文字， 克林特·伊斯特伍德憑藉1966年的《黃金三鏢客》（《黃昏三鏢客》／《獨行俠決鬥地獄門》）等電影躍升為影壇巨星。
 
@@ -414,7 +678,7 @@ BBC記者山姆·伍德豪斯（Sam Woodhouse）回顧他的一生。
 
 伊斯特伍德曾在多部作品中客串演出，包括在電視西部劇《獨行俠》（Maverick）中擔任客串角色，但他發現好角色始終難求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa1fb%2Flive%2F17e5d4c0-fc65-11f0-b7e1-afb6d0884c18.jpg.webp&q=75"></div><p align="center"><em>1986年4月9日，克林特·伊斯特伍德在加州卡梅爾發表當選感言時，舉起一件印有「克林特，我們的市長」標語的T恤</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a1fb/live/17e5d4c0-fc65-11f0-b7e1-afb6d0884c18.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>1986年4月9日，克林特·伊斯特伍德在加州卡梅爾發表當選感言時，舉起一件印有「克林特，我們的市長」標語的T恤</em></p>
 
 圖像加註文字， 伊斯特伍德曾經從政，在他定居的加州卡梅爾市擔任市長。
 
@@ -434,7 +698,7 @@ BBC記者山姆·伍德豪斯（Sam Woodhouse）回顧他的一生。
 
 「那種會親吻老太太和狗、對所有人都和善的英雄。我決定是時候當個反英雄了。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Feaf0%2Flive%2Fcec94610-8162-11ef-a217-b780a227dde7.jpg.webp&q=75"></div><p align="center"><em>1956年，擔任游泳教練的克林特·伊斯特伍德留影</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/eaf0/live/cec94610-8162-11ef-a217-b780a227dde7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>1956年，擔任游泳教練的克林特·伊斯特伍德留影</em></p>
 
 圖像加註文字， 伊斯特伍德在成為演員前曾擔任游泳教練。
 
@@ -450,7 +714,7 @@ BBC記者山姆·伍德豪斯（Sam Woodhouse）回顧他的一生。
 
 這些電影並未贏得所有影評人的青睞，卻讓伊斯特伍德躋身美國最具票房號召力的明星之列。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F330c%2Flive%2F17cb0300-06e6-11ef-9379-773dc9faaa31.jpg.webp&q=75"></div><p align="center"><em>1962年，克林特·伊斯特伍德在《皮鞭》中飾演羅迪·耶茨</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/330c/live/17cb0300-06e6-11ef-9379-773dc9faaa31.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>1962年，克林特·伊斯特伍德在《皮鞭》中飾演羅迪·耶茨</em></p>
 
 圖像加註文字， 1962年，克林特·伊斯特伍德在《皮鞭》中飾演羅迪·耶茨。
 
@@ -466,7 +730,7 @@ Malpaso 在西班牙語中意為「錯誤的一步」，呼應了當年伊斯特
 
 同年，伊斯特伍德最令人難忘的角色之一也隨之誕生：特立獨行的警察哈利·卡拉漢（Harry Callahan）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F93ec%2Flive%2F5b7028f0-8162-11ef-a217-b780a227dde7.jpg.webp&q=75"></div><p align="center"><em>克林特·伊斯特伍德在《骯髒的哈里》中舉槍瞄準</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/93ec/live/5b7028f0-8162-11ef-a217-b780a227dde7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>克林特·伊斯特伍德在《骯髒的哈里》中舉槍瞄準</em></p>
 
 圖像加註文字， 《骯髒的哈里》在影評和票房方面均取得成功。
 
@@ -482,7 +746,7 @@ Malpaso 在西班牙語中意為「錯誤的一步」，呼應了當年伊斯特
 
 這部輕鬆喜劇亦由他當時的伴侶桑德拉·洛克（Sondra Locke；辛丹·洛克）主演。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F062b%2Flive%2F56ef8d60-8163-11ef-a217-b780a227dde7.jpg.webp&q=75"></div><p align="center"><em>克林特·伊斯特伍德與他在《永不低頭》中的紅毛猩猩搭檔</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/062b/live/56ef8d60-8163-11ef-a217-b780a227dde7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>克林特·伊斯特伍德與他在《永不低頭》中的紅毛猩猩搭檔</em></p>
 
 圖像加註文字， 克林特·伊斯特伍德在《永不低頭》中的搭檔是一隻紅毛猩猩。
 
@@ -498,7 +762,7 @@ Malpaso 在西班牙語中意為「錯誤的一步」，呼應了當年伊斯特
 
 他執導的音樂家查理·帕克（Charlie Parker）傳記電影《菜鳥帕克》（Bird；八哥傳／天裊）獲得影評界讚賞，也反映了伊斯特伍德本人對爵士樂和藍調音樂的濃厚興趣。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb827%2Flive%2F539c0ab0-8165-11ef-a217-b780a227dde7.jpg.webp&q=75"></div><p align="center"><em>1971年，克林特·伊斯特伍德與兒子凱爾（Kyle）合影</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b827/live/539c0ab0-8165-11ef-a217-b780a227dde7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>1971年，克林特·伊斯特伍德與兒子凱爾（Kyle）合影</em></p>
 
 圖像加註文字， 1971年，克林特·伊斯特伍德與兒子凱爾（Kyle）合影。
 
@@ -514,7 +778,7 @@ Malpaso 在西班牙語中意為「錯誤的一步」，呼應了當年伊斯特
 
 他甚至親自譜寫了電影中令人難忘的配樂。《不可饒恕》、《廊橋遺夢》和《絕對權力》（Absolute Power；一觸即發）的主題音樂同樣出自他的手筆。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1c41%2Flive%2Fc7b67170-8164-11ef-ad45-893aa022fcbc.jpg.webp&q=75"></div><p align="center"><em>2005年，克林特·伊斯特伍德手持憑《擊情》贏得的奧斯卡獎座</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1c41/live/c7b67170-8164-11ef-ad45-893aa022fcbc.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2005年，克林特·伊斯特伍德手持憑《擊情》贏得的奧斯卡獎座</em></p>
 
 圖像加註文字， 2005年，克林特·伊斯特伍德手持憑《擊情》贏得的奧斯卡獎座
 
@@ -532,7 +796,7 @@ Malpaso 在西班牙語中意為「錯誤的一步」，呼應了當年伊斯特
 
 2008年由安祖蓮娜·祖莉安吉麗娜·朱莉（Angelina Jolie；安潔莉納·裘莉／安祖蓮娜·祖莉）主演的《換子疑雲》（Changeling；陌生的孩子／換命謊言），被一名影評人形容為「完美無瑕」，亦為伊斯特伍德帶來多項獎項提名。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4dcb%2Flive%2F0f2aea20-8167-11ef-a217-b780a227dde7.jpg.webp&q=75"></div><p align="center"><em>克林特·伊斯特伍德在《薩利機長：迫降奇蹟》的外景拍攝現場指導湯姆·漢克斯演出。漢克斯沿着紐約哈德遜河岸奔跑，伊斯特伍德則坐在一輛小型車輛上，利用攝影機跟拍漢克斯</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4dcb/live/0f2aea20-8167-11ef-a217-b780a227dde7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>克林特·伊斯特伍德在《薩利機長：迫降奇蹟》的外景拍攝現場指導湯姆·漢克斯演出。漢克斯沿着紐約哈德遜河岸奔跑，伊斯特伍德則坐在一輛小型車輛上，利用攝影機跟拍漢克斯</em></p>
 
 圖像加註文字， 伊斯特伍德（右二）執導由湯姆·漢克斯主演的《薩利機長》，電影改編自切斯利·薩倫伯格的真實故事。
 
@@ -550,7 +814,7 @@ Malpaso 在西班牙語中意為「錯誤的一步」，呼應了當年伊斯特
 
 同年，伊斯特伍德執導《美國狙擊手》（American Sniper），改編自美軍狙擊手克里斯·凱爾（Chris Kyle）的傳記。這部由布萊德利·庫珀（Bradley Cooper；布萊德利·庫柏／畢列·谷巴）主演的電影票房大賣，全球收入超過5.47億美元（38.3億元人民幣；175億元新台幣）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3ca2%2Flive%2F5758bd30-8168-11ef-a217-b780a227dde7.jpg.webp&q=75"></div><p align="center"><em>2018年，克林特·伊斯特伍德出席《騾子》首映禮</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3ca2/live/5758bd30-8168-11ef-a217-b780a227dde7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2018年，克林特·伊斯特伍德出席《騾子》首映禮</em></p>
 
 圖像加註文字， 2018年，克林特·伊斯特伍德在《騾子》中飾演一名90歲的運毒人。
 
@@ -568,7 +832,7 @@ Malpaso 在西班牙語中意為「錯誤的一步」，呼應了當年伊斯特
 
 湯姆·漢克斯等明星曾提到，伊斯特伍德習慣輕聲說出「開拍」，而不是透過擴音器大聲發號施令。這是他拍攝《皮鞭》時養成的習慣，因為太大的聲響會嚇到馬匹。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5a3d%2Flive%2Fad4532f0-8168-11ef-a217-b780a227dde7.jpg.webp&q=75"></div><p align="center"><em>克林特·伊斯特伍德與伴侶克里斯蒂娜·桑德拉合影。桑德拉於2024年7月因心臟病發逝世</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5a3d/live/ad4532f0-8168-11ef-a217-b780a227dde7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>克林特·伊斯特伍德與伴侶克里斯蒂娜·桑德拉合影。桑德拉於2024年7月因心臟病發逝世</em></p>
 
 圖像加註文字， 克林特·伊斯特伍德與伴侶克里斯蒂娜·桑德拉合影。桑德拉於2024年7月因心臟病發逝世，終年61歲。
 
@@ -597,6 +861,72 @@ Malpaso 在西班牙語中意為「錯誤的一步」，呼應了當年伊斯特
 本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
 
 標籤：Clint Eastwood、Classical Hollywood cinema、電影、娛樂、電視、好萊塢、美國、社交名流、共和黨、文化
+
+
+---
+### 馬拉多納醫療團隊的六名成員被認定對其死亡負有責任
+
+*2026-12-23 04:57｜凡妮莎·布施施呂特（Vanessa Buschschlüter）*
+
+馬拉多納在接受腦部血栓清除手術後在家復健期間去世。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F22ed%2Flive%2Feb7958d0-fe16-11f1-946f-6352b676968a.jpg.webp&q=75"></div><p align="center"><em>2020年3月7日，馬拉多納在阿根廷觀看博卡青年隊與拉普拉塔體操隊之間的比賽。</em></p>
+
+圖像來源， Gustavo Garello/Jam Media/Getty Images
+
+阿根廷法院裁定，六名曾負責照顧足球傳奇球星馬拉多納（Diego Maradona，馬納當拿）的醫療團隊成員須為他在2020年的死亡負上刑事責任。
+
+六人被指在這名阿根廷球星接受輕微腦部手術後，於家中休養期間，沒有為他提供適當的醫療護理。
+
+六人被判處三年至十年不等的監禁刑期，但仍可就定罪提出上訴。
+
+案件原定於2025年進行首次審訊，但其中一名三人組成的合議庭法官違反司法規則，容許拍攝團隊在法庭內拍攝紀錄片，導致原審審訊告吹。
+
+馬拉多納的前伴侶、亦是他最年幼兒子的母親薇羅妮卡·奧赫達（Verónica Ojeda）表示，這次裁決終於還了公道。
+
+馬拉多納的兩名女兒達爾馬（Dalma）和吉安妮娜（Gianinna）的代表律師表示二人聽到裁決後如釋重負，激動落淚。
+
+達爾馬在法院外向記者表示，雖然父親如今終於可以「安息」，但她對裁決仍然百感交集。
+
+「法官的裁決印證了我們多年來一直提出的說法。」她所指的是證據顯示六名醫護人員提供的護理並不恰當。
+
+「這讓我們感到些許安慰，他們得到應有的刑罰，但他（馬拉多納）已經不在了。」
+
+當法庭宣讀一致通過的裁決時，聚集在法院外的馬拉多納球迷歡呼喝采，並揮舞橫額慶祝。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pvqjnf.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 馬拉多納醫療團隊成員被認定有罪，須為其死亡負有責任（英語影片）</em></p>
+
+六名被告中，有三人被裁定「間接故意殺人罪」（homicidio con dolo eventual）罪名成立。這項罪名指，控方認為被告並非以殺人為目的，但明知自己的行為或疏忽可能導致他人死亡或受傷，仍然作出相關行為。
+
+其餘三名被告則被裁定過失殺人罪成，分別是：
+
+第七名被告、臨床醫生佩德羅·迪斯潘尼亞（Pedro Di Spagna）則於10月因證據不足獲判無罪。
+
+馬拉多納的前護士達希亞娜·吉塞拉·馬德里（Dahiana Gisela Madrid）將另案受審。
+
+馬拉多納私人醫生盧克的其中一名代表律師形容這次裁決「荒謬」。
+
+星期二被裁定罪成的六人，暫時都不會即時入獄。在上訴程序完成前，他們仍可維持自由身。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F186c%2Flive%2F99e48f80-fe39-11f1-956f-bf3173795f07.jpg.webp&q=75"></div><p align="center"><em>醫療統籌人員南茜·福爾利尼（Nancy Forlini）、神經外科醫生利奧波多·盧克（Leopoldo Luque）和精神科醫生阿古斯蒂娜·科薩喬夫（Agustina Cosachov）</em></p>
+
+圖像加註文字， 醫療統籌人員南茜·福爾利尼（Nancy Forlini）、神經外科醫生利奧波多·盧克（Leopoldo Luque）和精神科醫生阿古斯蒂娜·科薩喬夫（Agustina Cosachov）都被判犯有間接殺人罪
+
+圖像來源， AFP via Getty Images
+
+馬拉多納於2020年11月25日，在布宜諾斯艾利斯以北的蒂格雷（Tigre）一所房屋內離世。該房屋是他為了休養而租住的，當時他剛接受手術切除腦部血塊。
+
+驗屍報告指出，他的死因是充血性心臟衰竭引致急性肺水腫。
+
+控方主張，只要馬拉多納當時獲得適當護理，他的死亡本來可以避免。
+
+控方指控醫療團隊無視病人健康狀況惡化的警號，亦指出馬拉多納租住的房屋並沒有足夠設備，無法為他的康復提供適切照顧。
+
+各名被告則互相指責，將馬拉多納護理工作中出現的問題歸咎於其他人。
+
+為期八個月的審訊期間，法庭共傳召超過70名證人作供。
+
+標籤：阿根廷、迪亞哥·馬拉度納、拉丁美洲、足球、體育
 
 
 ---
@@ -770,69 +1100,383 @@ Interac向用戶保證，事件造成的影響很小，而且安全漏洞已在2
 
 
 ---
-### 馬拉多納醫療團隊的六名成員被認定對其死亡負有責任
+### 不滿前座乘客調低椅背，男子機上打人致航班折返終被判監
 
-*2026-12-23 04:57｜凡妮莎·布施施呂特（Vanessa Buschschlüter）*
+*2026-12-23 00:21｜黃思琪（Kelly Ng）*
 
-馬拉多納在接受腦部血栓清除手術後在家復健期間去世。
+一名男子因不滿前座乘客將椅背向後調低而揮拳打人，導致原定飛往印度的酷航客機折返新加坡。他其後還襲擊了另一名乘客及一名警員。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F22ed%2Flive%2Feb7958d0-fe16-11f1-946f-6352b676968a.jpg.webp&q=75"></div><p align="center"><em>2020年3月7日，馬拉多納在阿根廷觀看博卡青年隊與拉普拉塔體操隊之間的比賽。</em></p>
+據新加坡媒體報道，一名男子因不滿同機乘客將椅背向後調低，揮拳打傷對方，在新加坡被判監禁兩個多月。
 
-圖像來源， Gustavo Garello/Jam Media/Getty Images
+9月20日晚上，29歲的阿米拉傑·戴維·英巴拉吉（Amirtharaj David Inbaraj）乘坐酷航（Scoot）航班，從新加坡返回印度家鄉蒂魯吉拉帕利（Tiruchirappalli）。
 
-阿根廷法院裁定，六名曾負責照顧足球傳奇球星馬拉多納（Diego Maradona，馬納當拿）的醫療團隊成員須為他在2020年的死亡負上刑事責任。
+飛機起飛後不久，坐在他前方的穆魯格森·拉傑什（Murugesan Rajesh）將椅背向後調低。英巴拉吉要求對方將椅背調回直立位置，但拉傑什沒有理會。英巴拉吉於是從後搖晃對方的座椅，並伸手穿過座椅之間的縫隙，抓住對方的手臂。
 
-六人被指在這名阿根廷球星接受輕微腦部手術後，於家中休養期間，沒有為他提供適當的醫療護理。
+當地媒體報道，前座的拉傑什站起來與英巴拉吉理論，卻被對方揮拳擊中右眼和頭部。
 
-六人被判處三年至十年不等的監禁刑期，但仍可就定罪提出上訴。
+這場糾紛促使機長決定折返。客機於當地時間23:40（格林尼治標準時間15:40）返回新加坡樟宜機場，當時距離起飛約一小時。
 
-案件原定於2025年進行首次審訊，但其中一名三人組成的合議庭法官違反司法規則，容許拍攝團隊在法庭內拍攝紀錄片，導致原審審訊告吹。
+其間，另一名乘客轉身查看爭執情況，卻被英巴拉吉一巴掌打中下巴。
 
-馬拉多納的前伴侶、亦是他最年幼兒子的母親薇羅妮卡·奧赫達（Verónica Ojeda）表示，這次裁決終於還了公道。
+據當地媒體報道，英巴拉吉在被押送離開客機、前往機場拘留室的過程中，還襲擊了一名警員。
 
-馬拉多納的兩名女兒達爾馬（Dalma）和吉安妮娜（Gianinna）的代表律師表示二人聽到裁決後如釋重負，激動落淚。
+他抓住該名警員的頸部，將對方推向牆壁，其他警員不得不出手制止。
 
-達爾馬在法院外向記者表示，雖然父親如今終於可以「安息」，但她對裁決仍然百感交集。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8404%2Flive%2Fa6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
 
-「法官的裁決印證了我們多年來一直提出的說法。」她所指的是證據顯示六名醫護人員提供的護理並不恰當。
+週二（12月22日），英巴拉吉承認一項蓄意傷人罪，以及一項蓄意傷害執勤公務員的罪名。
 
-「這讓我們感到些許安慰，他們得到應有的刑罰，但他（馬拉多納）已經不在了。」
+據報道，英巴拉吉被捕後告訴警方，他難以控制自己的情緒，而且睡眠不足。其後，他被診斷為出現「急性情境壓力反應」。
 
-當法庭宣讀一致通過的裁決時，聚集在法院外的馬拉多納球迷歡呼喝采，並揮舞橫額慶祝。
+控方告訴法庭，這種反應「似乎是在長時間乘搭飛機、睡眠不足的情況下出現的」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pvqjnf.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 馬拉多納醫療團隊成員被認定有罪，須為其死亡負有責任（英語影片）</em></p>
+英巴拉吉在美國擔任廚師。事發當天，他從西雅圖飛抵新加坡，僅數小時後便轉乘飛往印度的航班，其後發生上述襲擊事件。
 
-六名被告中，有三人被裁定「間接故意殺人罪」（homicidio con dolo eventual）罪名成立。這項罪名指，控方認為被告並非以殺人為目的，但明知自己的行為或疏忽可能導致他人死亡或受傷，仍然作出相關行為。
+根據新加坡法律，蓄意傷人罪最高可判處三年監禁、罰款5,000新加坡元（3,800美元；12.73萬元新台幣；2.58萬元人民幣；3.01萬港元），或兩者兼施。
 
-其餘三名被告則被裁定過失殺人罪成，分別是：
+本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
 
-第七名被告、臨床醫生佩德羅·迪斯潘尼亞（Pedro Di Spagna）則於10月因證據不足獲判無罪。
+標籤：新加坡、印度、航空旅行、亞洲、旅遊休閒行業、旅遊、犯罪
 
-馬拉多納的前護士達希亞娜·吉塞拉·馬德里（Dahiana Gisela Madrid）將另案受審。
 
-馬拉多納私人醫生盧克的其中一名代表律師形容這次裁決「荒謬」。
+---
+### 在聖誕假期期間飲食過量，會對你的飲食計畫與健身成果造成多大的影響？
 
-星期二被裁定罪成的六人，暫時都不會即時入獄。在上訴程序完成前，他們仍可維持自由身。
+*2026-12-23 00:22｜艾拉·基普林（Ella Kipling）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F186c%2Flive%2F99e48f80-fe39-11f1-956f-bf3173795f07.jpg.webp&q=75"></div><p align="center"><em>醫療統籌人員南茜·福爾利尼（Nancy Forlini）、神經外科醫生利奧波多·盧克（Leopoldo Luque）和精神科醫生阿古斯蒂娜·科薩喬夫（Agustina Cosachov）</em></p>
+糖分與脂肪大舉入侵，膳食纖維卻缺席——營養師與私人教練解析，這幾週的放縱飲食會對我們的身體造成什麼影響。
 
-圖像加註文字， 醫療統籌人員南茜·福爾利尼（Nancy Forlini）、神經外科醫生利奧波多·盧克（Leopoldo Luque）和精神科醫生阿古斯蒂娜·科薩喬夫（Agustina Cosachov）都被判犯有間接殺人罪
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0172/live/6bc586e0-fdf8-11f1-aeca-836e7cd560a6.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>香港一場家庭聖誕派對上，在放滿食物的餐桌前，一位男生（右）在切烤火雞，四位女生站在餐桌後，其中一人（左三）手抱一頭柯基犬，另外兩位女生與狗狗玩耍</em></p>
 
-圖像來源， AFP via Getty Images
+圖像加註文字， 聖誕節前後容易大餐連場，節後便有些關於身體要考慮的事情。
 
-馬拉多納於2020年11月25日，在布宜諾斯艾利斯以北的蒂格雷（Tigre）一所房屋內離世。該房屋是他為了休養而租住的，當時他剛接受手術切除腦部血塊。
+圖像來源， Peggy Cheung / E+ / Getty Images
 
-驗屍報告指出，他的死因是充血性心臟衰竭引致急性肺水腫。
+聖誕節快到了，對不少人來說，這也是連續數星期放縱飲食的高峰期。從公司聚餐、家庭慶祝活動，到各式各樣的節日小吃，這段時間有很多理由讓我們大吃大喝、減少運動。
 
-控方主張，只要馬拉多納當時獲得適當護理，他的死亡本來可以避免。
+但有些人可能會開始擔心這些習慣會對身體造成甚麼影響。
 
-控方指控醫療團隊無視病人健康狀況惡化的警號，亦指出馬拉多納租住的房屋並沒有足夠設備，無法為他的康復提供適切照顧。
+當日常生活規律被打亂，平日的健身活動又被各種節日美食取代，短短幾星期的放縱飲食究竟會對身體造成多大影響？又是否真的會帶來損害？
 
-各名被告則互相指責，將馬拉多納護理工作中出現的問題歸咎於其他人。
+營養師海澤爾·肖爾（Hazel Shore）表示，聖誕節期間的放縱飲食似乎愈來愈早開始，商店甚至在萬聖節一過就已經開始售賣各種節日食品。
 
-為期八個月的審訊期間，法庭共傳召超過70名證人作供。
+她指出，這段時間我們經常吃的食物通常同時含有大量脂肪和碳水化合物，意味著我們可能攝取不足夠的膳食纖維，導致便秘和精神不振。
 
-標籤：阿根廷、迪亞哥·馬拉度納、拉丁美洲、足球、體育
+不少人喜愛的節日食品，例如英式水果餡餅、拐杖糖和熱朱古力都含有大量糖分。這些食物可以迅速為身體提供能量，但能量很快便會消耗，造成血糖和精力像「坐過山車」般起伏，令人又想吃另一款甜食來補充能量。
+
+肖爾表示，飲酒只會令這些情況更加嚴重，因為酒精「會妨礙你進入深層、能真正恢復精神的睡眠」，令人容易感到疲倦和情緒波動。
+
+不過，關鍵始終在於取得平衡。即使聖誕節期間的活動安排得密密麻麻，肖爾仍建議大家選擇適當的日子享受美食。
+
+她說：「我通常會建議大家在沒有節日活動的日子，盡量維持一個實際可行、相對健康的生活日常。」
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ea4d/live/9e0ffee0-f895-11f1-bf9a-b5a2f62eb40e.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一名年輕女子正拿著一個大三明治在吃，旁邊的桌上放著一杯啤酒。畫面中有一個角落。</em></p>
+
+圖像加註文字， 心理治療師埃洛伊絲·斯金納（Eloise Skinner）表示，大家不應該因為聖誕期間暫時放下日常生活而感到內疚。
+
+肖爾指出，最難控制的往往是聖誕節至元旦之間的日子。
+
+她解釋：「如果家裏有這些食物，要告訴自己『不，我不會吃』，其實非常困難。所以可以買，但不要買得太多。」
+
+除了平日的飲食習慣受到影響，12月的運動習慣也容易被打亂。可能是因為天氣太冷，不想外出跑步，又或者回到家鄉度假，無法使用平日慣常去的健身室。
+
+私人健身教練勞倫·貝恩斯（Lauren Baines）表示，只是休息幾天，身體通常不會出現明顯變化。
+
+她指出，一般需要約三星期肌肉量才會出現實際減少的情況，尤其是如果期間仍有保持活動，例如做家務或陪孩子玩耍。
+
+運動科學家喬安娜·霍爾（Joanna Hall）補充，停止運動約兩星期後，心血管體能才會開始下降，但實際情況仍取決於平日運動的頻率。
+
+不過貝恩斯認為，大家不應該因為生活習慣有所改變而感到壓力。
+
+她說：「最重要的是，不要再給自己施加壓力，要求自己維持完美的生活規律，因為現實是這段時間大概不可能做到完美。」
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3d4d/live/ff650ae0-f0a8-11f1-bc8d-79584d2d9d2b.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>勞倫·貝恩斯（Lauren Baines） 穿著一套同色系的棕色健身服，站在白牆前微笑。她身旁的長椅上放著三個啞鈴和一瓶水。</em></p>
+
+圖像加註文字， 創立「Strong Mommas Club」的私人教練勞倫·貝恩斯（Lauren Baines）說只是休息幾天，身體通常不會出現明顯變化。
+
+圖像來源， Natalie Jayne Photography Ltd
+
+心理治療師埃洛伊絲·斯金納（Eloise Skinner）也認同，大家不應該因為聖誕期間暫時放下日常生活而感到內疚。
+
+她表示，大家可能需要以「更靈活的方式看待身心健康」。
+
+例如，如果無法在平日慣常的時間去健身室也不必太擔心。比起追求完美，更重要的是保持一定的規律，並確保每天都有一些活動量。
+
+她建議大家將事情簡單化，例如「確保自己每天喝足夠的水，並有充足的睡眠，即使這段時間生活相當忙碌」。
+
+貝恩斯也認同這個看法。她說：「如果你平時每星期做三次運動，每次一小時，即使現在只做20分鐘，也總比完全不運動好。」
+
+「如果你平時喜歡跑步，但聖誕期間有親友來訪，不妨提議大家一起出去散步，代替自己獨自跑步。至少你仍然有活動身體。」
+
+對於平日難以抽出時間運動的人，貝恩斯建議可以從一些小改變入手，例如走樓梯代替乘升降機，或將車停在停車場較遠的位置增加每天的步數。
+
+霍爾則建議，大家可以透過一些令人感到愉快的活動來運動，例如跳舞或與家人一起玩遊戲。
+
+貝恩斯補充，踏入新一年時，有些人容易覺得自己必須立即全力以赴，結果反而運動過量。
+
+她指出，即使已經有幾星期沒有運動，也不代表大家需要在一月到健身室補回失去的時間。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/06d0/live/124a0c20-e73d-11f1-8294-033bd8ee7e95.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>海澤·肖爾（Hazel Shore）留著一頭棕色長髮，正對著鏡頭微笑。她穿著粉色上衣，畫面中可見她肩膀以上的部位。背景經過模糊處理。</em></p>
+
+圖像加註文字， 營養師海澤爾·肖爾（Hazel Shore）表示，1月份你不需要進行排毒或淨化療程。
+
+斯金納也認同，指出有些人聖誕節過後會矯枉過正。
+
+她說：「這種過於嚴格的做法可能會令人出現一些極端行為。因此，當你踏入1月，很快便可能感到筋疲力盡。」
+
+肖爾表示，大家也不需要為了抵消聖誕期間吃得比平日多的影響，而刻意安排複雜的健身計劃或進行果汁排毒。
+
+「身體不需要排毒或清腸，因為它本身就能夠很好地完成這些工作。肝臟和腎臟就是負責這些功能的。」
+
+她說：「沒錯，你在節日期間的飲食習慣會有所不同。只要盡量將放縱飲食的日子控制在有限的範圍內，之後恢復平日的飲食習慣，身體最終自然會慢慢調整過來。」
+
+本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
+
+標籤：飲食與營養、健康衛生、社會、公眾假期
+
+
+---
+### 「我在派對上感到恐慌」：如何應對聖誕節社交焦慮
+
+*2026-12-22 06:24｜埃莉諾·勞里（Eleanor Lawrie）*
+
+雖然聖誕節往往是令人興奮的時刻，但對有社交焦慮的人來說，應對節日期間的社交活動可能會帶來壓力。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e0d9/live/94dbcb20-f358-11f1-87c6-37b8b8efec97.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一名身穿米色開襟外套、戴着銀色圈形耳環的女子，站在一棵裝飾好的聖誕樹前，手持一支點燃的蠟燭。</em></p>
+
+圖像加註文字， 羅·米切爾（Ro Mitchell）說，參加派對會讓她感到恐慌。
+
+「如果要參加聖誕派對，我會發現自己去了之後，感到非常恐慌。」羅·米切爾（Ro Mitchell）說。
+
+這名24歲女子表示，社交焦慮令她無法在節日期間按照自己期望的方式與人來往。
+
+社交焦慮是一種精神健康問題，患者會對可能受到他人評價、注視、令自己尷尬或遭到拒絕的社交場合，產生強烈而持續的恐懼。
+
+社交焦慮是最常見的焦慮症之一， 據估計影響多達12%的人口，而且在女性當中更為常見。
+
+雖然許多人喜歡聖誕節，但這也可能是一年中令人備感壓力的時期。 每四人就有一人像米切爾一樣，表示節日期間令他們感到壓力。
+
+聖誕節可能意味着要頻繁參與社交活動，與不太熟悉或已有一段時間沒見面的人相聚。
+
+住在溫徹斯特（Winchester）附近的米切爾補充說：「有太多聚會是別人期望你出席的，而這些場合可能真的令人卻步。」
+
+與此同時，我們的日常作息往往被打亂，也容易受到誘惑，比平時吃得更多、喝得更多、花得更多。那麼，我們可以怎樣應對？
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0ptk56q.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 觀看：聖誕節期間感到社交焦慮？你並不孤單（英文影片）</em></p>
+
+患有社交焦慮的瑪喬麗·華萊士（Marjorie Wallace）創辦了精神健康慈善機構「Sane」。
+
+她表示，「Sane」的求助熱線在聖誕節當天會接到數百通電話，但在聖誕節前幾天，求助甚至更多。
+
+華萊士說：「人們會擔心自己該如何面對聖誕節，不論是獨自度過、與家人一起，還是與一群人共度。」
+
+為了應對焦慮，她發現提醒自己這些感受與實際情況並不相稱，會有所幫助。
+
+「關鍵是要明白這只是一段短暫的時間。你必須調動內在的力量，把注意力放在別人身上，而不是自己身上，才能度過這段時間。」
+
+米切爾也學會以同樣方式處理不堪負荷的情緒。她說會提醒自己，只要有需要，隨時可以離開或停下來喘口氣。如果實在難以承受，她也有信心取消出席活動。
+
+「如果我悄悄去洗手間，做一些呼吸練習讓自己冷靜下來，根本不會有人注意到。別人對你的關注，遠遠不如你想像中多。」
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5dc8/live/a3685e10-f579-11f1-bfbb-f7af3aca34ba.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一名留着金色長髮、身穿帶有白色荷葉邊黑色上衣的女子，坐在一間掛有裝飾燈串的咖啡館內的繩索鞦韆上。</em></p>
+
+圖像加註文字， 奧利維亞·德魯里（Olivia Drewery）說，她經常不得不在活動當天決定缺席。
+
+圖像來源， Olivia Drewery
+
+對於神經多樣性人士來說，聖誕節也可能是一段充滿挑戰的時期，例如住在赫爾（Hull）的奧利維亞·德魯里（Olivia Drewery）。
+
+德魯里在23歲時確診自閉症，一年後再確診注意力不足過動症（ADHD；注意缺陷多動障礙／多動症）。這兩種情況都會影響她的工作記憶，以及與朋友安排活動的能力。
+
+「我一直假裝一切都沒問題，同時又不明白為甚麼自己覺得社交這麼困難，這讓我感到筋疲力盡。」
+
+從感官感受的方面，德魯里也發現難以應付派對和餐廳等嘈雜場所。
+
+「我很容易在短時間內感到不堪負荷，因為周圍有太多不同層次的噪音，這確實妨礙了我的社交生活。」
+
+支持神經多樣性人士的慈善機構唐納森信託（Donaldson Trust）的路易絲·斯托里（Louise Storie）表示，我們可以做很多事情，讓朋友、家人和同事在這段時間過得更輕鬆、更愉快。
+
+她說：「對神經多樣性人士而言，一致性和可預測性非常重要。」因此最有用的做法之一，就是提前告知節日活動的安排，包括開始和結束時間。
+
+她補充，如果在家中舉辦社交活動，可以考慮設置較安靜的空間，讓參加者有機會休息，並考慮調暗低燈光亮度和音量。
+
+斯托里補充說，我們所有人都需要確保在得來不易的假期中，預留時間讓自己充分恢復精力。
+
+「這應該成為人們在假期期間安排日常活動的一部分，預留休息和重新調整的時間，並考慮做一些能為自己帶來快樂的事情。」
+
+精神健康慈善機構「Mind」的羅茜·韋瑟利（Rosie Weatherley）表示，設定界線非常有幫助。
+
+「想一想在聖誕節期間，甚麼對你的身心健康最有益，並優先照顧自己的需要。這段時間，人們會面對很大壓力，覺得必須答應參加各種不同的活動，但你要容許自己說不。」
+
+她建議，隨後可以透過閱讀以夏季為背景的書籍、觀看相關電影來「轉移注意力」，並「打破聖誕節必須完美的觀念」。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6fd1/live/3b30dfb0-f57a-11f1-9aeb-93c1e64a38f2.png.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一名留着棕色曲髮、戴着眼鏡、身穿黑白色上衣的女子，對着鏡頭微笑。她身後有一扇飾有雪花裝飾的窗戶。</em></p>
+
+圖像加註文字， 路易絲說，一些小調整就能讓聖誕節過得愉快得多。
+
+如今28歲的德魯里說，她已經接納自己看待世界的方式。
+
+她說：「神經多樣性確實帶來很多挑戰，但同時也有許多美好的地方，因為我會對某些事情充滿熱情，甚至非常着迷，為我的生活帶來很多快樂。」
+
+「我真的很喜歡聖誕節，但我必須控制每次參與的程度，短暫出席社交活動、適時離開，並事先想好如何抽身。我會透過很多小方法調整自己的行為，讓自己盡可能享受聖誕節。」
+
+本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
+
+標籤：Christmas、Anxiety、心理健康、Neurodiversity、ADHD、健康衛生、神經功能障礙、科學天地
+
+
+---
+### 聖誕禮物：如何將不想要的東西變現？
+
+*2026-12-22 00:25｜丹尼爾·托馬斯（Daniel Thomas）*
+
+從保持標籤完好無損，到避免落入網上騙徒的陷阱，專家分享他們的建議。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b67c/live/640d4ff0-fd49-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>設計圖片：兩位亞裔女士坐在客廳打開一份聖誕禮物，露出驚訝與失望表情</em></p>
+
+圖像來源， PRImageFactory / iStock / Getty Images Plus
+
+我們大多數人都曾收到自己不喜歡的聖誕禮物，卻又因為不好意思索取收據，而無法將禮物換成其他東西。
+
+我們可以將禮物轉送他人或捐贈出去，但還有另一個選擇：在二手或轉售平台上出售。
+
+以下是專家分享的建議，教你如何靠不想要的節日禮物賺錢，同時避開潛在陷阱。
+
+個人理財網站 MoneyMagpie 創辦人賈斯敏·伯特爾斯（Jasmine Birtles）表示，聖誕節過後的幾天，仍有許多人在尋找便宜貨，另一些人則忙着花掉收到的禮金或禮券。
+
+因此，如果你打算出售某件物品，就應該「立即」在eBay、Vinted、Facebook Marketplace 或 Gumtree 等平台上架。
+
+設計師品牌和其他品牌商品對尋找便宜貨的買家尤其有吸引力，但務必保留所有包裝、標籤和吊牌，並確保它們完好無損，因為這可能對售價產生很大影響。
+
+不過，要小心別在送禮者可能看到的平台上出售禮物。例如，如果你們是Facebook好友，或者你知道對方經常使用 Vinted，就可能需要考慮在其他平台上架。
+
+與 eBay 等綜合平台相比，使用專門的轉售網站可能讓你賣得更高價錢。
+
+伯特爾斯表示，CeX 是轉售電子產品、遊戲和娛樂產品的熱門選擇，而 Depop 則適合出售時裝、復古服飾和配飾。
+
+她補充說，Vestiaire Collective 適合轉售設計師品牌時裝和奢侈品配飾。
+
+務必仔細閱讀平台有關刊登廣告、照片及標示商品瑕疵的條款與細則。
+
+個人理財專家馬丁·詹姆斯（Martyn James）表示：「了解商品如何分級非常重要。即使某件商品是全新的，但如果已拆除包裝，你也可能不獲准將它標示為『全新』。」
+
+他建議從各個角度拍攝待售商品，並確保商品描述準確無誤。寄送時應「嚴格遵照」郵寄指示，並使用可追蹤的配送服務，以防買家聲稱沒有收到商品而引發爭議。
+
+不幸的是，電子商務網站上的詐騙行為十分普遍。例如，有些買家可能在收到商品後，聲稱商品損壞或是假貨，希望賣家不會要求他們退貨。
+
+詹姆斯建議，在寄出商品前拍攝所有物品，並保留任何能證明商品是真品的證據。
+
+「如果他們聲稱商品是假貨或已損壞，就要求他們透過通話或影片向你展示，並向平台通報存在爭議。」
+
+伯特爾斯表示，網絡釣魚詐騙是另一項風險，因此你絕對不應該：
+
+同樣地，所有溝通都應在平台內進行。如果有人想轉用電郵或 WhatsApp 聯絡，就應提高警覺。
+
+對於本地當面交收，也要小心。她說：「應選擇安全的地方見面，並在確認款項到帳前，不要交出商品。」
+
+本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
+
+標籤：電子商務、Christmas、Shopping、金融財經
+
+
+---
+### 從農民工到零零後派對：「殺馬特」為何在中國重新流行？
+
+*2026-12-20 04:02｜何沛芸*
+
+一種誕生於20年前、名為「殺馬特」的文化正在重新流行。這是中國南方工廠青年在城市邊緣創造出的流行文化——「殺馬特」取自英文單詞「Smart」的諧音，意為追求時髦、有型。身處不同的時代，今天的年輕人又重新豎起頭髮。通過成為「殺馬特」，他們在表達什麼？
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0ptx6my.jpg&q=75"></div>
+
+從農民工到零零後派對：「殺馬特」為何在中國重新流行？
+
+戴上顏色鮮豔、造型誇張的假髮，年輕人們湧入城市的俱樂部，跟隨世紀初的歌曲唱跳。一種誕生於20年前、名為「殺馬特」的文化正在中國重新流行。
+
+這是中國南方工廠青年在城市邊緣創造出的流行文化——「殺馬特」取自英文單詞「Smart」的諧音，意為追求時髦、有型。在中國製造業迅速發展的千禧年代，他們從農村進入城市，每天在流水線工作超過12小時，閒時用髮型確認身份。
+
+但後來無論在現實或互聯網上，「殺馬特」被主流取笑和嘲諷，逐漸銷聲匿跡。一位曾經的「殺馬特」成員說，流水線沒有歷史，「殺馬特」才有歷史。
+
+身處不同的時代，今天的年輕人又重新豎起頭髮。通過成為「殺馬特」，他們在表達什麼？
+
+標籤：中國、年輕人、亞洲文化、農民工、文化
+
+
+---
+### 「上岸」：千萬中國畢業生求職記 BBC調查國企招聘騙局操盤人
+
+*2026-12-10 15:02*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0psgp6d.jpg&q=75"></div>
+
+「上岸」：千萬中國畢業生求職記 揭開國企招聘騙局
+
+在中國，高等教育一直被視為通往穩定生活、「上岸」的敲門磚。然而，2026年高校畢業生人數創下歷史新高，達到1270萬，加上經濟增長放緩，中國城鎮青年失業率升至近19%。
+
+BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的畢業生：22歲的小張畢業即失業，在北京求職百次失敗後被迫搬回娘家；25歲的小曬，父母花費23萬元人民幣為他買來一份的「鐵飯碗」國企工作，但發現自己陷入一場騙局而開始維權鬥爭。
+
+在前業內人士的引導下，臥底記者進一步調查央國企招聘陷阱的幕後操盤人，該名女子自稱是這個百萬美元騙局的核心人物。
+
+當一代中國年輕人按照社會的期望努力，卻無法擁有被許諾的未來，他們將何去何從？
+
+標籤：中國、就業、年輕人、經濟、失業
+
+
+---
+### G20峰會：特朗普習近平今年第四次會面 普京遭多國領袖施壓
+
+*2026-12-15 15:02*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0ptczfv.jpg&q=75"></div>
+
+G20峰會：特朗普習近平今年第四次會面 普京遭多國領袖施壓
+
+G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國國家主席習近平在多個場合並肩站立。這是他們一年來的第四次會見。
+
+與此同時，G20領袖與俄羅斯總統普京展開了交鋒。普京應特朗普之邀，透過視訊連線向G20峰會發表演說。
+
+普京聲稱，俄羅斯對烏克蘭發動的戰爭「並非入侵」，他抨擊歐洲國家對俄實施制裁。他的言論隨即遭到歐洲及其他G20領袖的駁斥。英國首相貝安德稱，俄羅斯對烏克蘭進行了「非法入侵」，並強調：「現在只有一個人能終結這場殺戮並實現永久停火，那個人就是普京總統。」
+
+標籤：俄烏戰爭、弗拉基米爾·澤倫斯基、弗拉迪米爾·普丁（弗拉迪米爾·普京）、唐納德·川普（唐納德·特朗普）、習近平、俄羅斯、中國
+
+
+---
+### 「以為安全，直到不安全了」成蕾專訪：三年中國牢獄如何改變前官媒主播
+
+*2026-12-09 11:44｜高珊珊*
+
+澳籍華裔記者成蕾一度相信能在中國官媒體制內發揮影響力，卻在2020年因涉嫌「為境外非法提供國家秘密罪」遭北京當局關押逾三年。獲釋返回澳洲後，她出版回憶錄《如果牆能說話：她在國安牢獄的1154天》，並在到訪台北期間接受BBC中文專訪，回憶這段改變她一生的經歷。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0ps71kd.jpg&q=75"></div>
+
+專訪前中國官媒主播成蕾：「我在國安牢獄的1154天」
+
+曾在中國央視與中國環球電視網（CGTN）任職財經主播多年，澳籍華裔的成蕾一度相信能在體制之內發揮影響力，卻在2020年因涉嫌「為境外非法提供國家秘密罪」遭北京當局關押逾三年。
+
+成蕾透露，她被指控以手機把官方文件在限定宣布時間前幾分鐘對外分享，當局指她被捕後「認罪認罰」。
+
+成蕾從中國獲釋返回澳洲後，她把這段經歷寫成回憶錄《如果牆能說話：她在國安牢獄的1154天》。成蕾在11月下旬到訪台北期間接受了BBC中文的專訪，回憶這段經歷如何改變了她的人生軌跡。
+
+在中國出生，十歲時隨父母定居澳洲的成蕾，直言從前的自己「不光是做新聞天真，對中國整個體制（的了解）都很天真」。採訪時適逢台灣「九合一」地方選戰前夕，她也走訪造勢晚會現場，觀察兩岸政治文化與公共參與的差異。
+
+標籤：中國、澳洲（澳大利亞）、人權、防衛事務、新聞工作者、媒體、監獄
+
+
+---
+### 紐約華裔廚師遇襲身亡 民眾上街：「我們都是梁傑財」
+
+*2026-12-08 05:08*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0prx5ks.jpg&q=75"></div>
+
+紐約華裔廚師遇襲身亡 民眾上街：「我們都是梁傑財」
+
+美國紐約一名42歲華裔廚師梁傑財在地鐵遭多名青少年毆打後死亡，引發當地社區關注。
+
+數千人週六（12月5日）遊行穿過布魯克林大橋，悼念死者並要求當局追究責任。三名分別為12歲、15歲及17歲的青少年已被捕，面臨多項指控。
+
+部分地方官員要求調查事件是否涉及仇恨犯罪。中國方面亦呼籲美方依法公正處理案件。
+
+標籤：中國、犯罪、法律、美國
 
 
 ---
@@ -904,345 +1548,417 @@ Interac向用戶保證，事件造成的影響很小，而且安全漏洞已在2
 
 
 ---
-### 不滿前座乘客調低椅背，男子機上打人致航班折返終被判監
+### G20峰會後美中關係走向何方？學者：不要抱有過多幻想
 
-*2026-12-23 00:21｜黃思琪（Kelly Ng）*
+*2026-12-16 11:36*
 
-一名男子因不滿前座乘客將椅背向後調低而揮拳打人，導致原定飛往印度的酷航客機折返新加坡。他其後還襲擊了另一名乘客及一名警員。
+美中元首在G20峰會期間展現友好姿態，但並未實現重大突破。分析指出，雙方結構性分歧難解，關係前景仍充滿不確定性。
 
-據新加坡媒體報道，一名男子因不滿同機乘客將椅背向後調低，揮拳打傷對方，在新加坡被判監禁兩個多月。
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7c79/live/d9647400-f938-11f1-a11e-7d1d67700488.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>習近平和特朗普在G20上對話</em></p>
 
-9月20日晚上，29歲的阿米拉傑·戴維·英巴拉吉（Amirtharaj David Inbaraj）乘坐酷航（Scoot）航班，從新加坡返回印度家鄉蒂魯吉拉帕利（Tiruchirappalli）。
+美國總統特朗普（Donald Trump，川普）與中國國家主席習近平在邁阿密舉行的二十國集團（G20）峰會期間再次會面。從特朗普公開表達對習近平的尊重，到兩人舉行私人晚宴，雙方在峰會期間展現友好姿態。
 
-飛機起飛後不久，坐在他前方的穆魯格森·拉傑什（Murugesan Rajesh）將椅背向後調低。英巴拉吉要求對方將椅背調回直立位置，但拉傑什沒有理會。英巴拉吉於是從後搖晃對方的座椅，並伸手穿過座椅之間的縫隙，抓住對方的手臂。
+不過，觀點普遍認為， 這次會面沒有實現重大突破，雙邊關係的不確定性仍高。
 
-當地媒體報道，前座的拉傑什站起來與英巴拉吉理論，卻被對方揮拳擊中右眼和頭部。
+受訪學者對BBC中文指出，這次會面反映雙方有意願保持溝通，但兩國之間的結構性競爭並未因此化解。特朗普雖然希望穩定對華關係，但其個人外交能否轉化為具體的政策，仍存在疑問。
 
-這場糾紛促使機長決定折返。客機於當地時間23:40（格林尼治標準時間15:40）返回新加坡樟宜機場，當時距離起飛約一小時。
+這是特朗普與習近平今年第四次見面，當前正值兩國就貿易、科技、安全等議題持續角力。
 
-其間，另一名乘客轉身查看爭執情況，卻被英巴拉吉一巴掌打中下巴。
+兩位領導人最後一次晚宴會晤於15日晚結束，看起來並未達成具體協議，雙方也沒有公佈2027年將舉行進一步領導人峰會。
 
-據當地媒體報道，英巴拉吉在被押送離開客機、前往機場拘留室的過程中，還襲擊了一名警員。
+中國外交部12月16日發布的通報稱，習近平與特朗普在晚宴期間就美中關係及共同關心的問題深入交換意見，並「達成重要共識」。通報未交代實質性合作安排。美方也尚未說明任何具體協議。
 
-他抓住該名警員的頸部，將對方推向牆壁，其他警員不得不出手制止。
+在外界特別關切的台灣問題上，中方通報稱，習近平闡述了中方立場，而特朗普表示美國對台政策不變，「不支持台灣地區領導人的想法和舉動」。截至發稿，美方未有明確交代有關台灣問題的闡述。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8404%2Flive%2Fa6e79f80-fd29-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
+香港大學學者黃裕舜（Brian Wong）向BBC中文表示，特朗普在這次會晤中很可能重申了一些他相信能夠安撫習近平的說法，包括在台灣問題上的表態，以及強調自己與習近平的私人友誼。
 
-週二（12月22日），英巴拉吉承認一項蓄意傷人罪，以及一項蓄意傷害執勤公務員的罪名。
+不過，他認為這次會晤並未對美中關係帶來實質轉變。「兩國之間存在結構性競爭，而這種競爭在短期內不太可能得到妥善管控，也不太可能消失。」
 
-據報道，英巴拉吉被捕後告訴警方，他難以控制自己的情緒，而且睡眠不足。其後，他被診斷為出現「急性情境壓力反應」。
+值得注意的是，美中貿易休戰安排將於明年1月10日到期。目前雙方亦未宣布延長即將到期的貿易休戰安排。
 
-控方告訴法庭，這種反應「似乎是在長時間乘搭飛機、睡眠不足的情況下出現的」。
+貿易休戰安排涉及美國對華關稅、中國稀土出口限制，以及部分農產品貿易等問題。儘管雙方此前透過談判緩和部分經貿摩擦，但在先進半導體出口、關鍵礦產供應及貿易限制等領域，分歧依然存在。
 
-英巴拉吉在美國擔任廚師。事發當天，他從西雅圖飛抵新加坡，僅數小時後便轉乘飛往印度的航班，其後發生上述襲擊事件。
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c6a4/live/ce3439d0-f938-11f1-a6e4-e9bb739c70df.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>習近平和特朗普對視</em></p>
 
-根據新加坡法律，蓄意傷人罪最高可判處三年監禁、罰款5,000新加坡元（3,800美元；12.73萬元新台幣；2.58萬元人民幣；3.01萬港元），或兩者兼施。
+據美聯社報道，習近平是這次峰會唯一獲特朗普安排單獨晚宴的外國領導人。
 
-本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
+特朗普在晚宴開始前，以「我的朋友，你好嗎？」（My friend, how are you?）向習近平打招呼。白宮表示，兩人的晚宴及會談持續約兩個半小時。
 
-標籤：新加坡、印度、航空旅行、亞洲、旅遊休閒行業、旅遊、犯罪
+兩人還在峰會期間握手、並肩步入晚宴會場，在領導人合照中站在前排中央位置，正式會議上亦相鄰而坐。
+
+不過，兩人在G20期間展現的友好姿態，與雙方在經貿政策上的分歧形成對比。
+
+在12月14日的峰會發言中，習近平強調支持開放型世界經濟及多邊貿易體制，並反對貿易保護主義。他表示，解決貿易失衡的正確方法不是限制貿易往來，而是擴大互利合作。
+
+特朗普則在峰會期間繼續為其關稅政策辯護，強調關稅對促進美國投資及經濟增長的作用。
+
+兩國在人工智能（AI，人工智慧）治理問題上亦展現不同側重。
+
+特朗普在峰會後的記者會上表示，希望與中國討論人工智能安全防護措施，但反對廣泛的全球監管機制。
+
+習近平則強調，人工智能及超級智能都應以人為本，成為人類可控、可信的工具，並呼籲加強國際科技合作。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3a33/live/b90826c0-f938-11f1-a6e4-e9bb739c70df.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>習近平和特朗普面對鏡頭</em></p>
+
+中方稱，特朗普表示美國願意向中國出口更多晶片，雙方同意在晶片領域開展合作，實現互利共贏。
+
+黃裕舜認為，特朗普有關可能向中國出售更多晶片的表態，是這次會晤中唯一值得關注的潛在突破。
+
+先進半導體及晶片出口一直是美中科技競爭的重要領域。美國透過出口管制限制中國取得部分先進半導體及相關技術，以維持其在人工智能等領域的競爭優勢。
+
+不過，黃裕舜對特朗普的表態能否落實持審慎態度。
+
+他預計，美國國務院及國家安全委員會很可能阻礙相關政策落實，也令人質疑特朗普政府內部能否在對華政策上保持一致。
+
+「特朗普個人與習近平接觸的意願，與其政府內部的結構性制約之間存在落差，使這種做法極為脆弱。」
+
+他還說：「如果不處理核心的結構性問題，單靠最高領導人之間的私人交情，長遠而言將難以維持。」
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c9f1/live/161038d0-f939-11f1-a6e4-e9bb739c70df.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>G20會場</em></p>
+
+新加坡國立大學政治學副教授莊嘉穎認為，這次會晤雖然沒有取得重大突破，但兩國領導人願意繼續接觸，本身仍具有一定意義。
+
+他向BBC中文表示：「有意願繼續溝通，至少保留往後合作的可能。」
+
+但莊嘉穎同時提醒，以領導人而非制度作為兩國關係的主軸，意味著雙邊關係將更加依賴個人偏好，因此面臨較高的不確定性。
+
+他亦指出，特朗普明年與民主黨控制的國會之間的互動，可能為雙邊關係帶來新的不確定因素。
+
+隨著貿易休戰期限逼近，特朗普政府能否落實對華晶片出口等政策表態，以及雙方能否就現有經貿爭議達成新的安排，將成為檢驗這次會晤實際成果的重要指標。
+
+標籤：中美關係、唐納德·川普（唐納德·特朗普）、習近平、中國、美國
 
 
 ---
-### 在聖誕假期期間飲食過量，會對你的飲食計畫與健身成果造成多大的影響？
+### 美國國會通過法案禁售中國汽車至2042年
 
-*2026-12-23 00:22｜艾拉·基普林（Ella Kipling）*
+*2026-12-18 07:22｜更新：2026-12-18 07:24｜謝全恩（Osmond Chia)*
 
-糖分與脂肪大舉入侵，膳食纖維卻缺席——營養師與私人教練解析，這幾週的放縱飲食會對我們的身體造成什麼影響。
+美國國會通過法案，禁止中國汽車進口與銷售至2042年，以保護本土車廠。法案送交給特朗普決定是否簽署生效。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0172%2Flive%2F6bc586e0-fdf8-11f1-aeca-836e7cd560a6.jpg.webp&q=75"></div><p align="center"><em>香港一場家庭聖誕派對上，在放滿食物的餐桌前，一位男生（右）在切烤火雞，四位女生站在餐桌後，其中一人（左三）手抱一頭柯基犬，另外兩位女生與狗狗玩耍</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cd61/live/61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
 
-圖像加註文字， 聖誕節前後容易大餐連場，節後便有些關於身體要考慮的事情。
+圖像加註文字， 中國汽車製造商給西方競爭對手施加了巨大壓力。
 
-圖像來源， Peggy Cheung / E+ / Getty Images
+圖像來源， VCG via Getty Images
 
-聖誕節快到了，對不少人來說，這也是連續數星期放縱飲食的高峰期。從公司聚餐、家庭慶祝活動，到各式各樣的節日小吃，這段時間有很多理由讓我們大吃大喝、減少運動。
+美國國會通過法案，禁止中國車輛在美國銷售至2042年。
 
-但有些人可能會開始擔心這些習慣會對身體造成甚麼影響。
+這項名為《聯網車輛安全法》（Connected Vehicle Security Act）的法案，獲得共和黨與民主黨支持，將禁止進口、製造及銷售中國汽車與相關技術。
 
-當日常生活規律被打亂，平日的健身活動又被各種節日美食取代，短短幾星期的放縱飲食究竟會對身體造成多大影響？又是否真的會帶來損害？
+此舉被視為美國數十年來汽車產業最重要的立法之一，國會投票後送交美國總統特朗普（Donald Trump；川普）決定是否簽署成為法律。
 
-營養師海澤爾·肖爾（Hazel Shore）表示，聖誕節期間的放縱飲食似乎愈來愈早開始，商店甚至在萬聖節一過就已經開始售賣各種節日食品。
+但這項措施在很大程度上僅具象徵意義，因為高關稅已使中國汽車實際上被排除在美國市場之外。
 
-她指出，這段時間我們經常吃的食物通常同時含有大量脂肪和碳水化合物，意味著我們可能攝取不足夠的膳食纖維，導致便秘和精神不振。
+西方車廠正面臨海外平價品牌日益加劇的競爭壓力，而中國是美國目前最大的汽車製造對手。禁令也將適用於來自俄羅斯、伊朗與北韓的公司。
 
-不少人喜愛的節日食品，例如英式水果餡餅、拐杖糖和熱朱古力都含有大量糖分。這些食物可以迅速為身體提供能量，但能量很快便會消耗，造成血糖和精力像「坐過山車」般起伏，令人又想吃另一款甜食來補充能量。
+中國駐華盛頓大使館發言人告訴BBC，中國反對這些措施。
 
-肖爾表示，飲酒只會令這些情況更加嚴重，因為酒精「會妨礙你進入深層、能真正恢復精神的睡眠」，令人容易感到疲倦和情緒波動。
+發言人表示，這項禁令「違反市場經濟與公平競爭原則，是典型的保護主義與經濟脅迫」。
 
-不過，關鍵始終在於取得平衡。即使聖誕節期間的活動安排得密密麻麻，肖爾仍建議大家選擇適當的日子享受美食。
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0lk4lmz.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 中國電動車產業為何崛起？</em></p>
 
-她說：「我通常會建議大家在沒有節日活動的日子，盡量維持一個實際可行、相對健康的生活日常。」
+民主黨與共和黨領袖表示，這將有助保護美國汽車製造商免受來自中國的不公平競爭。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fea4d%2Flive%2F9e0ffee0-f895-11f1-bf9a-b5a2f62eb40e.jpg.webp&q=75"></div><p align="center"><em>一名年輕女子正拿著一個大三明治在吃，旁邊的桌上放著一杯啤酒。畫面中有一個角落。</em></p>
+密西根州民主黨參議員史諾特金（Elissa Slotkin）表示：「如果中國車輛以人為補貼方式進入美國，這對這個產業將是毀滅性事件。」
 
-圖像加註文字， 心理治療師埃洛伊絲·斯金納（Eloise Skinner）表示，大家不應該因為聖誕期間暫時放下日常生活而感到內疚。
+共和黨參議員莫雷諾（Bernie Moreno）也認同稱，美國不能冒險讓其公司成為「掠奪性、並由中國國有企業大規模補貼、一心要摧毀我們經濟的對手」。
 
-肖爾指出，最難控制的往往是聖誕節至元旦之間的日子。
+今年9月，特朗普曾經指出他對中國企業在美國製造車輛持開放態度，只要他們僱用美國人。
 
-她解釋：「如果家裏有這些食物，要告訴自己『不，我不會吃』，其實非常困難。所以可以買，但不要買得太多。」
+禁令投票原本被延後至美國期中選舉之後，選舉結果民主黨大獲全勝。
 
-除了平日的飲食習慣受到影響，12月的運動習慣也容易被打亂。可能是因為天氣太冷，不想外出跑步，又或者回到家鄉度假，無法使用平日慣常去的健身室。
+當特朗普決定是否簽署這項法案時，他必須考慮到，這可能在他剛與中國國家主席習近平於邁阿密G20峰會會面後數日，就升高中美之間的緊張關係。
 
-私人健身教練勞倫·貝恩斯（Lauren Baines）表示，只是休息幾天，身體通常不會出現明顯變化。
-
-她指出，一般需要約三星期肌肉量才會出現實際減少的情況，尤其是如果期間仍有保持活動，例如做家務或陪孩子玩耍。
-
-運動科學家喬安娜·霍爾（Joanna Hall）補充，停止運動約兩星期後，心血管體能才會開始下降，但實際情況仍取決於平日運動的頻率。
-
-不過貝恩斯認為，大家不應該因為生活習慣有所改變而感到壓力。
-
-她說：「最重要的是，不要再給自己施加壓力，要求自己維持完美的生活規律，因為現實是這段時間大概不可能做到完美。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3d4d%2Flive%2Fff650ae0-f0a8-11f1-bc8d-79584d2d9d2b.jpg.webp&q=75"></div><p align="center"><em>勞倫·貝恩斯（Lauren Baines） 穿著一套同色系的棕色健身服，站在白牆前微笑。她身旁的長椅上放著三個啞鈴和一瓶水。</em></p>
-
-圖像加註文字， 創立「Strong Mommas Club」的私人教練勞倫·貝恩斯（Lauren Baines）說只是休息幾天，身體通常不會出現明顯變化。
-
-圖像來源， Natalie Jayne Photography Ltd
-
-心理治療師埃洛伊絲·斯金納（Eloise Skinner）也認同，大家不應該因為聖誕期間暫時放下日常生活而感到內疚。
-
-她表示，大家可能需要以「更靈活的方式看待身心健康」。
-
-例如，如果無法在平日慣常的時間去健身室也不必太擔心。比起追求完美，更重要的是保持一定的規律，並確保每天都有一些活動量。
-
-她建議大家將事情簡單化，例如「確保自己每天喝足夠的水，並有充足的睡眠，即使這段時間生活相當忙碌」。
-
-貝恩斯也認同這個看法。她說：「如果你平時每星期做三次運動，每次一小時，即使現在只做20分鐘，也總比完全不運動好。」
-
-「如果你平時喜歡跑步，但聖誕期間有親友來訪，不妨提議大家一起出去散步，代替自己獨自跑步。至少你仍然有活動身體。」
-
-對於平日難以抽出時間運動的人，貝恩斯建議可以從一些小改變入手，例如走樓梯代替乘升降機，或將車停在停車場較遠的位置增加每天的步數。
-
-霍爾則建議，大家可以透過一些令人感到愉快的活動來運動，例如跳舞或與家人一起玩遊戲。
-
-貝恩斯補充，踏入新一年時，有些人容易覺得自己必須立即全力以赴，結果反而運動過量。
-
-她指出，即使已經有幾星期沒有運動，也不代表大家需要在一月到健身室補回失去的時間。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F06d0%2Flive%2F124a0c20-e73d-11f1-8294-033bd8ee7e95.jpg.webp&q=75"></div><p align="center"><em>海澤·肖爾（Hazel Shore）留著一頭棕色長髮，正對著鏡頭微笑。她穿著粉色上衣，畫面中可見她肩膀以上的部位。背景經過模糊處理。</em></p>
-
-圖像加註文字， 營養師海澤爾·肖爾（Hazel Shore）表示，1月份你不需要進行排毒或淨化療程。
-
-斯金納也認同，指出有些人聖誕節過後會矯枉過正。
-
-她說：「這種過於嚴格的做法可能會令人出現一些極端行為。因此，當你踏入1月，很快便可能感到筋疲力盡。」
-
-肖爾表示，大家也不需要為了抵消聖誕期間吃得比平日多的影響，而刻意安排複雜的健身計劃或進行果汁排毒。
-
-「身體不需要排毒或清腸，因為它本身就能夠很好地完成這些工作。肝臟和腎臟就是負責這些功能的。」
-
-她說：「沒錯，你在節日期間的飲食習慣會有所不同。只要盡量將放縱飲食的日子控制在有限的範圍內，之後恢復平日的飲食習慣，身體最終自然會慢慢調整過來。」
+更正（12月17日）：本文已修正，指出禁令適用於所有中國汽車，而非如原報導僅限電動車。
 
 本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
 
-標籤：飲食與營養、健康衛生、社會、公眾假期
+標籤：金融財經、Electric car、中國、貿易、唐納德·川普（唐納德·特朗普）、比亞迪汽車、汽車工業、中美關係、美國、關稅
 
 
 ---
-### 「我在派對上感到恐慌」：如何應對聖誕節社交焦慮
+### Nvidia黃仁勳風波：晶片業競爭對手尋求蠶食市場份額
 
-*2026-12-22 06:24｜埃莉諾·勞里（Eleanor Lawrie）*
+*2026-12-16 00:16｜喬·費伊（Joe Fay）*
 
-雖然聖誕節往往是令人興奮的時刻，但對有社交焦慮的人來說，應對節日期間的社交活動可能會帶來壓力。
+Nvidia（輝達／英偉達）行政總裁捲入醜聞，競爭對手晶片製造商能否趁機蠶食其市場份額？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe0d9%2Flive%2F94dbcb20-f358-11f1-87c6-37b8b8efec97.jpg.webp&q=75"></div><p align="center"><em>一名身穿米色開襟外套、戴着銀色圈形耳環的女子，站在一棵裝飾好的聖誕樹前，手持一支點燃的蠟燭。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/50c6/live/98019350-f4a4-11f1-9cf6-916ee17e48f6.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月3日，身穿藍色西裝、繫着藍色領帶的Nvidia行政總裁黃仁勳，在美國國會山莊出席參議院銀行、住房及城市事務委員會聽證會作證前宣誓</em></p>
 
-圖像加註文字， 羅·米切爾（Ro Mitchell）說，參加派對會讓她感到恐慌。
+圖像加註文字， Nvidia行政總裁黃仁勳因醜聞被美國國會傳召，接受議員質詢。
 
-「如果要參加聖誕派對，我會發現自己去了之後，感到非常恐慌。」羅·米切爾（Ro Mitchell）說。
+在 Nvidia（輝達／英偉達）領導層捲入的醜聞風波背後，這家公司在用於訓練和運行人工智能（Artificial Intelligence, AI；人工智慧）的芯片（晶片）市場上，仍然佔據主導地位。
 
-這名24歲女子表示，社交焦慮令她無法在節日期間按照自己期望的方式與人來往。
+研究公司 Yole Group 的半導體分析師雨果·安托萬（Hugo Antoine）指出，由黃仁勳（Jensen Huang）共同創辦並領導的 Nvidia，佔據人工智能芯片市場超過76%的份額。
 
-社交焦慮是一種精神健康問題，患者會對可能受到他人評價、注視、令自己尷尬或遭到拒絕的社交場合，產生強烈而持續的恐懼。
+黃仁勳在11月初承認曾有婚外情 ，其中一段關係涉及一名涉嫌為中國從事間諜活動的人士。安托萬表示，這些披露所引發的後續影響，很可能會嚴重分散公司的注意力。
 
-社交焦慮是最常見的焦慮症之一， 據估計影響多達12%的人口，而且在女性當中更為常見。
+黃仁勳及其他高層已先後到華盛頓出席長時間的聽證會，接受國會議員質詢，而多個聯邦機關 正調查該公司的商業交易 。
 
-雖然許多人喜歡聖誕節，但這也可能是一年中令人備感壓力的時期。 每四人就有一人像米切爾一樣，表示節日期間令他們感到壓力。
+安托萬認為，醜聞拖延得越久，黃仁勳及其他高層就越沒有時間專注應對那些正逐步打入支撐人工智能運作的數據中心市場的競爭對手芯片製造商。
 
-聖誕節可能意味着要頻繁參與社交活動，與不太熟悉或已有一段時間沒見面的人相聚。
+Nvidia 的芯片運算能力極為強大，但耗電量也極高。這些芯片對訓練大型語言模型至關重要，而這些模型使 Gemini、Claude 或 ChatGPT 等生成式人工智能得以運作。
 
-住在溫徹斯特（Winchester）附近的米切爾補充說：「有太多聚會是別人期望你出席的，而這些場合可能真的令人卻步。」
+利用這些人工智能處理商業、科學問題，甚至規劃旅行行程，稱為「推論」（inference）。
 
-與此同時，我們的日常作息往往被打亂，也容易受到誘惑，比平時吃得更多、喝得更多、花得更多。那麼，我們可以怎樣應對？
+這也包括「代理式人工智能」（agentic AI），它能處理更複雜的任務，例如客戶支援或財務分析。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ptk56q.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 觀看：聖誕節期間感到社交焦慮？你並不孤單（英文影片）</em></p>
+因此，人工智能的運作可以分為訓練和推論兩部分，而兩者對芯片有不同的要求。
 
-患有社交焦慮的瑪喬麗·華萊士（Marjorie Wallace）創辦了精神健康慈善機構「Sane」。
+值得注意的是， 研究公司 Gartner 指出 ，今年用於推論的運算支出將達到233億美元（1563億元人民幣；7716億元新台幣），超過訓練方面的支出，而且兩者的差距將在未來幾年進一步擴大。
 
-她表示，「Sane」的求助熱線在聖誕節當天會接到數百通電話，但在聖誕節前幾天，求助甚至更多。
+訓練人工智能和運行人工智能這兩種不同的任務，適合使用不同類型的芯片。一些企業認為，這為它們提供了與業界巨頭 Nvidia 競爭，或至少與其並肩合作的機會。
 
-華萊士說：「人們會擔心自己該如何面對聖誕節，不論是獨自度過、與家人一起，還是與一群人共度。」
+Nvidia 設計的芯片也稱為GPU（圖形處理器）。業內人士談論電腦芯片時，也會使用「矽」（silicon；硅）這個廣義術語，指的是製造芯片所用的微小矽片。
 
-為了應對焦慮，她發現提醒自己這些感受與實際情況並不相稱，會有所幫助。
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b763/live/5bc95b60-f4a5-11f1-a11e-7d1d67700488.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>電路板上的一枚Nvidia晶片</em></p>
 
-「關鍵是要明白這只是一段短暫的時間。你必須調動內在的力量，把注意力放在別人身上，而不是自己身上，才能度過這段時間。」
+圖像加註文字， Nvidia長期主導人工智能晶片市場。
 
-米切爾也學會以同樣方式處理不堪負荷的情緒。她說會提醒自己，只要有需要，隨時可以離開或停下來喘口氣。如果實在難以承受，她也有信心取消出席活動。
+圖像來源， Bloomberg via Getty Images
 
-「如果我悄悄去洗手間，做一些呼吸練習讓自己冷靜下來，根本不會有人注意到。別人對你的關注，遠遠不如你想像中多。」
+數據中心的基本組成單位是電腦伺服器「機架」（rack），一座大型數據中心可能設有數千個機架。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5dc8%2Flive%2Fa3685e10-f579-11f1-bfbb-f7af3aca34ba.jpg.webp&q=75"></div><p align="center"><em>一名留着金色長髮、身穿帶有白色荷葉邊黑色上衣的女子，坐在一間掛有裝飾燈串的咖啡館內的繩索鞦韆上。</em></p>
+目前，單個採用 Nvidia 芯片的機架耗電功率可超過120千瓦，相當於同時使用40個電熱水壺。
 
-圖像加註文字， 奧利維亞·德魯里（Olivia Drewery）說，她經常不得不在活動當天決定缺席。
+但預計 Nvidia 未來幾代最高階芯片，每個機架所需的電力將達到半兆瓦或以上，相當於一家超級市場運作所需的電力。
 
-圖像來源， Olivia Drewery
+芯片耗電量較低的企業看到了機會，總部位於矽谷的 SambaNova 便是其中之一。
 
-對於神經多樣性人士來說，聖誕節也可能是一段充滿挑戰的時期，例如住在赫爾（Hull）的奧利維亞·德魯里（Olivia Drewery）。
+該公司行政總裁梁洛仁（Rodrigo Liang）表示，其處理器在不增加耗電量的情況下，能夠為推論任務提供五倍的處理能力。
 
-德魯里在23歲時確診自閉症，一年後再確診注意力不足過動症（ADHD；注意缺陷多動障礙／多動症）。這兩種情況都會影響她的工作記憶，以及與朋友安排活動的能力。
+但這些處理器通常會與 Nvidia 的 GPU 配合使用。梁洛仁解釋說：「我們實際上可以騰出 Nvidia 芯片，讓它們處理你想用它們做的其他所有事情，例如訓練數學和物理模型，以及高頻交易。」
 
-「我一直假裝一切都沒問題，同時又不明白為甚麼自己覺得社交這麼困難，這讓我感到筋疲力盡。」
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b2b1/live/10cb6670-f4a6-11f1-a177-cdd300155b36.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月1日，在美國華盛頓特區的朗奴·列根大廈暨國際貿易中心舉行的Nvidia GPU技術大會（GTC）上，Nvidia代表站在一台Nvidia機架級電腦伺服器旁</em></p>
 
-從感官感受的方面，德魯里也發現難以應付派對和餐廳等嘈雜場所。
+圖像加註文字， Nvidia未來的伺服器機架耗電量可能與一家超級市場相當。
 
-「我很容易在短時間內感到不堪負荷，因為周圍有太多不同層次的噪音，這確實妨礙了我的社交生活。」
+不需要訓練人工智能的企業，並不需要 Nvidia 最新的芯片。對它們而言，更好的做法可能是升級現有數據中心的技術，但採用耗電量較低的芯片。
 
-支持神經多樣性人士的慈善機構唐納森信託（Donaldson Trust）的路易絲·斯托里（Louise Storie）表示，我們可以做很多事情，讓朋友、家人和同事在這段時間過得更輕鬆、更愉快。
+鑑於公眾對興建新數據中心抱有敵意 ，升級舊數據中心可能是更可行的選擇。
 
-她說：「對神經多樣性人士而言，一致性和可預測性非常重要。」因此最有用的做法之一，就是提前告知節日活動的安排，包括開始和結束時間。
+這正是美國初創企業 Positron 技術總監托馬斯·索默斯（Thomas Sohmers）所寄望的方向。該公司的芯片對電力的需求較低。
 
-她補充，如果在家中舉辦社交活動，可以考慮設置較安靜的空間，讓參加者有機會休息，並考慮調暗低燈光亮度和音量。
+Positron 也在成本方面展開競爭。Nvidia 的芯片使用專門的「高頻寬記憶體」（high bandwidth memory）處理大量數據，但這類記憶體供應短缺，而且價格非常昂貴。
 
-斯托里補充說，我們所有人都需要確保在得來不易的假期中，預留時間讓自己充分恢復精力。
+索默斯表示，Positron 的設計只使用「與手機所用的相同類型記憶體」。
 
-「這應該成為人們在假期期間安排日常活動的一部分，預留休息和重新調整的時間，並考慮做一些能為自己帶來快樂的事情。」
+尋求開發 Nvidia 芯片替代品的，不只有初創企業。
 
-精神健康慈善機構「Mind」的羅茜·韋瑟利（Rosie Weatherley）表示，設定界線非常有幫助。
+多年來，最大的雲端運算和人工智能供應商一直在設計自己的客製化芯片，以提升其人工智能運作能力。
 
-「想一想在聖誕節期間，甚麼對你的身心健康最有益，並優先照顧自己的需要。這段時間，人們會面對很大壓力，覺得必須答應參加各種不同的活動，但你要容許自己說不。」
+例如，谷歌（Google）自行研發的 TPU 處理器已發展至第八代。
 
-她建議，隨後可以透過閱讀以夏季為背景的書籍、觀看相關電影來「轉移注意力」，並「打破聖誕節必須完美的觀念」。
+亞馬遜（Amazon）的雲端服務部門 AWS 則擁有 Trainium 和 Inferentia 芯片。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6fd1%2Flive%2F3b30dfb0-f57a-11f1-9aeb-93c1e64a38f2.png.webp&q=75"></div><p align="center"><em>一名留着棕色曲髮、戴着眼鏡、身穿黑白色上衣的女子，對着鏡頭微笑。她身後有一扇飾有雪花裝飾的窗戶。</em></p>
+最近，ChatGPT 的擁有者 OpenAI 開發了自己的矽芯片平台 Jalapeno，而競爭對手 Anthropic 則在最近首次公開招股前告訴潛在投資者，該公司已成立芯片設計團隊。
 
-圖像加註文字， 路易絲說，一些小調整就能讓聖誕節過得愉快得多。
+但矽谷長期以來不乏資金雄厚的企業開發新技術，最終卻始終未能普及的例子。那麼，客戶是否願意冒險採用新設計？
 
-如今28歲的德魯里說，她已經接納自己看待世界的方式。
+銀行業巨頭摩根大通（JP Morgan）正使用 SambaNova 的芯片，在銀行自己的數據中心進行推論運算。
 
-她說：「神經多樣性確實帶來很多挑戰，但同時也有許多美好的地方，因為我會對某些事情充滿熱情，甚至非常着迷，為我的生活帶來很多快樂。」
+許多企業認為，與在雲端運作相比，這種「內部部署」（on-prem）方式讓它們能更好地控制數據，並提供更高的安全性。
 
-「我真的很喜歡聖誕節，但我必須控制每次參與的程度，短暫出席社交活動、適時離開，並事先想好如何抽身。我會透過很多小方法調整自己的行為，讓自己盡可能享受聖誕節。」
+Positron 的芯片正獲甲骨文雲（Oracle Cloud）採用，法國遊戲公司育碧（Ubisoft）旗下的子公司 i3D.net 也在其歐洲數據中心使用這些芯片。
 
-本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
+與此同時，歐洲各國政府和企業正推動減少對美國技術的依賴，以確保「數碼主權」，這進一步推高了市場對其他芯片供應商的興趣。
 
-標籤：Christmas、Anxiety、心理健康、Neurodiversity、ADHD、健康衛生、神經功能障礙、科學天地
+提供雲端運算和人工智能服務的 HPE，其高級主管馬滕·特普斯特拉（Marten Terpstra）表示：「我認為在未來幾年，你會看到我們和其他公司嘗試納入更多以歐洲為基地的技術。」
+
+英國數據中心營運商 Kao Data 的亞當·內瑟索爾（Adam Nethersole）表示，企業也在尋找加快人工智能運作的新方法。
+
+「我們看到規模較小、專注於利基市場的初創企業似乎正在混合使用不同的 GPU，我認為市場很可能會朝這個方向發展。」
+
+例如，他表示，一家使用 Kao Data 託管服務的金融服務專業公司，正採用矽谷初創企業 Groq 的芯片，加快推論運算。
+
+Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其「逐分鐘捕捉金融交易統計數據中的微小變化，然後便能修改和微調其演算法」。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/8b3f/live/3789ecf0-f889-11f1-a11e-7d1d67700488.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>台積電（TSMC）美國阿利桑那州鳳凰城廠區外的招牌（3/12/2026）</em></p>
+
+圖像加註文字， 向台積電等晶片製造商預訂生產時段是一項挑戰。
+
+雖然市場對非 Nvidia 芯片的需求可能不斷增加，但製造這些芯片的產能也存在短缺問題。
+
+正如 SambaNova 的梁洛仁所說：「從全球來看，我們在過去20年對半導體的投資可能不足。直到最近五年左右，投資半導體才開始受到歡迎。」
+
+最先進的芯片製造廠由台灣的台積電（TSMC）營運。而台積電最大的客戶是 Nvidia，緊隨其後的是蘋果（Apple）。
+
+因此，競爭對手芯片企業不僅要在技術上競爭，還必須在確保取得芯片生產時段的能力上較量。
+
+安托萬表示：「勝出者是能夠確保取得最多產能的一方，因為他們將能夠銷售自己的產品，而競爭對手則無法取得這些產能。」
+
+至於 Positron，其下一代芯片也將採用台積電的製造服務。但索默斯解釋說：「我們並沒有爭奪最新、最先進的芯片製造產能時段。」
+
+本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊。
+
+標籤：金融財經、International business、Technology of business、技術新知、輝達（英偉達、Nvidia）、Computer chip、人工智慧、黃仁勳、計算
 
 
 ---
-### 聖誕禮物：如何將不想要的東西變現？
+### 紐約梁傑財命案：為何兩名被控謀殺的美國青少年，可能面臨截然不同的命運？
 
-*2026-12-22 00:25｜丹尼爾·托馬斯（Daniel Thomas）*
+*2026-12-09 04:25｜瑪德琳·哈爾珀特（Madeline Halpert）*
 
-從保持標籤完好無損，到避免落入網上騙徒的陷阱，專家分享他們的建議。
+被控猛踩死者頸部的男童，可能會比與他同案被告提早許多重獲自由。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb67c%2Flive%2F640d4ff0-fd49-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>設計圖片：兩位亞裔女士坐在客廳打開一份聖誕禮物，露出驚訝與失望表情</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0prx5ks.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 梁傑財遇害引發紐約民眾上街：「我們都是梁傑財。」</em></p>
 
-圖像來源， PRImageFactory / iStock / Getty Images Plus
+兩名被控在美國紐約市地鐵殘忍毆打梁傑財致其死亡的青少年，如果被裁定罪成，可能面臨截然不同的刑罰，而原因在於他們的年齡。
 
-我們大多數人都曾收到自己不喜歡的聖誕禮物，卻又因為不好意思索取收據，而無法將禮物換成其他東西。
+一名17歲少年和一名13歲少年——因均屬未成年人而未公開姓名——被控於11月25日在地鐵列車及月台襲擊梁傑財，面臨謀殺及襲擊罪指控。
 
-我們可以將禮物轉送他人或捐贈出去，但還有另一個選擇：在二手或轉售平台上出售。
+梁傑財是一名中國移民兼廚師，朋友們稱他為Jacky。他因腦部損傷於12月4日在醫院去世。
 
-以下是專家分享的建議，教你如何靠不想要的節日禮物賺錢，同時避開潛在陷阱。
+然而，這名13歲少年在感恩節前夕（Thanksgiving Eve）襲擊發生時實際年齡為12歲，這意味著根據紐約州法律，他不能以成年人身分受審。
 
-個人理財網站 MoneyMagpie 創辦人賈斯敏·伯特爾斯（Jasmine Birtles）表示，聖誕節過後的幾天，仍有許多人在尋找便宜貨，另一些人則忙着花掉收到的禮金或禮券。
+這也意味著，如果被裁定罪成，他最高僅面臨18個月少年拘留處分。相比之下，17歲少年則可能被判終身監禁。
 
-因此，如果你打算出售某件物品，就應該「立即」在eBay、Vinted、Facebook Marketplace 或 Gumtree 等平台上架。
+這種差異引發檢察官及其他人士質疑，對於犯下駭人罪行的兒童被定罪後，應施加何種適當後果。
 
-設計師品牌和其他品牌商品對尋找便宜貨的買家尤其有吸引力，但務必保留所有包裝、標籤和吊牌，並確保它們完好無損，因為這可能對售價產生很大影響。
+美國總統特朗普（Donald Trump；川普）將年紀較小的被告稱為「野獸」（animal），並表示他應該「付出更大的代價」。
 
-不過，要小心別在送禮者可能看到的平台上出售禮物。例如，如果你們是Facebook好友，或者你知道對方經常使用 Vinted，就可能需要考慮在其他平台上架。
+布魯克林地方檢察官埃里克·岡薩雷斯（Eric Gonzalez）週一（12月7日）表示：「12歲兒童被指控謀殺他人極為罕見。」
 
-與 eBay 等綜合平台相比，使用專門的轉售網站可能讓你賣得更高價錢。
+談及最高18個月刑期時，他補充說：「但我們需要檢視家庭法院的相關法律，看看這樣的追責機制是否足夠。」
 
-伯特爾斯表示，CeX 是轉售電子產品、遊戲和娛樂產品的熱門選擇，而 Depop 則適合出售時裝、復古服飾和配飾。
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0ps8brs.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 中國移民廚師梁傑財遇襲身亡案 表弟親述：「他的生活正開始變好」</em></p>
 
-她補充說，Vestiaire Collective 適合轉售設計師品牌時裝和奢侈品配飾。
+此文包含Instagram提供的内容。由於這些内容會使用曲奇或小甜餅等科技，我們在加載任何内容前會尋求您的認可。 您可能在給予許可前希望閲讀Instagram 曲奇政策 和 隱私政策 。希望閲讀上述内容，請點擊“接受並繼續”。
 
-務必仔細閱讀平台有關刊登廣告、照片及標示商品瑕疵的條款與細則。
+岡薩雷斯表示，是否應檢討規範青少年量刑的法律，以及這些法律是否仍然適切，取決於紐約州議會。
 
-個人理財專家馬丁·詹姆斯（Martyn James）表示：「了解商品如何分級非常重要。即使某件商品是全新的，但如果已拆除包裝，你也可能不獲准將它標示為『全新』。」
+13歲少年的案件，以及一名因涉案被起訴的15歲女孩的案件，將由紐約市家庭法院審理。
 
-他建議從各個角度拍攝待售商品，並確保商品描述準確無誤。寄送時應「嚴格遵照」郵寄指示，並使用可追蹤的配送服務，以防買家聲稱沒有收到商品而引發爭議。
+約翰傑伊刑事司法學院（John Jay College of Criminal Justice）教授卡拉·巴雷特（Prof Carla Barrett）表示，由於兒童、青少年及成年人在決策能力和腦部發展上存在差異，各州才分設成人及未成年人司法制度。
 
-不幸的是，電子商務網站上的詐騙行為十分普遍。例如，有些買家可能在收到商品後，聲稱商品損壞或是假貨，希望賣家不會要求他們退貨。
+美國各州對於未成年人犯罪的檢控規則不盡相同，部分州份允許年僅10歲的兒童以成年人身分受審。
 
-詹姆斯建議，在寄出商品前拍攝所有物品，並保留任何能證明商品是真品的證據。
+巴雷特補充說：「與許多地方相比，尤其是與其他西方工業化國家相比，我們的法律整體而言嚴厲得多。」
 
-「如果他們聲稱商品是假貨或已損壞，就要求他們透過通話或影片向你展示，並向平台通報存在爭議。」
+巴雷特指出，美國是極少數尚未批准《聯合國兒童權利公約》（United Nations Convention on the Rights of the Child）的國家之一，其中一個原因正是其法律允許兒童以成年人身分受審。
 
-伯特爾斯表示，網絡釣魚詐騙是另一項風險，因此你絕對不應該：
+在挪威，15歲以下人士除極少數例外情況外，不得被逮捕或拘留，也不能由法院施以刑罰。
 
-同樣地，所有溝通都應在平台內進行。如果有人想轉用電郵或 WhatsApp 聯絡，就應提高警覺。
+在法國，未成年人年滿13歲即可被起訴，但犯罪後所面臨的處罰較18歲或以上人士為輕。不過，若屬嚴重罪行，仍可被判監禁。
 
-對於本地當面交收，也要小心。她說：「應選擇安全的地方見面，並在確認款項到帳前，不要交出商品。」
+2020年法國教師薩繆爾·帕蒂（Samuel Paty）遭斬首案中 ，五名年齡介乎14至15歲的兒童被裁定犯有以實施暴力為目的的刑事共謀罪。其中四人被判緩刑，另一人則須接受電子監控刑罰。
 
-本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
+在墨西哥，根據《青少年綜合刑事司法體系國家法》（National Law of the Integral Criminal Justice System for Adolescents），12至13歲人士不得被處以拘留作為懲罰。
 
-標籤：電子商務、Christmas、Shopping、金融財經
+在加拿大，12至17歲被告須進入獨立的青少年刑事司法制度。只有14至17歲人士才可能在「特殊情況」下被按成年人量刑。
+
+加拿大多倫多亦曾出現一宗備受關注的類似案件。2022年，八名年齡介乎13至16歲的少女因毆打及刺傷 流浪漢 Kenneth Lee 致死而被起訴。
+
+八名被告中有七人最終承認較輕罪名，大部分為誤殺罪。
+
+第八名被告則在審訊後被裁定誤殺罪成。八人均未被判處超過羈押候審期間以外的額外監禁刑期。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/664b/live/e24aa120-f3e8-11f1-a11e-7d1d67700488.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>新澤西州李堡悼念晚會上，一位女士舉起印有梁傑財遺照的明信片與黃色小花（7/12/2026）</em></p>
+
+圖像加註文字， 因刑事年齡分野，兩名被控謀殺梁傑財的嫌犯將由不同法庭審理，亦將面對不同刑期。
+
+紐約市這宗襲擊案發生時，17歲及當時年僅12歲的兩名嫌疑人在地鐵列車上接近正下班回家的梁傑財。
+
+警方表示，兩人隨後追趕梁傑財。梁傑財育有一名11歲子女。他被追下列車至月台後遭到毆打。
+
+一名15歲女孩亦因涉嫌與襲擊有關而被起訴，但她未被指參與導致梁傑財死亡的毆打行為。
+
+據美國全國廣播公司（NBC）報道，週一在家庭法院進行、現年13歲嫌疑人的聆訊中，檢察官表示，閉路電視畫面顯示該嫌疑人「用全身力量猛踩他的（梁傑財的）頸部」。
+
+檢察官又表示，該嫌疑人與其朋友在襲擊後，仍按原定計劃繼續當晚活動。
+
+法庭亦聽取證據指出，該少年還面臨另外兩宗刑事案件指控，其中包括因涉嫌襲擊一名流浪漢並導致對方腦出血而被控企圖謀殺。
+
+據美國媒體報道，他亦被指曾揮拳毆打一名女同學面部，導致對方鼻骨折斷。
+
+巴雷特表示，若13歲少年被定罪，在服滿最高刑期後，其處分仍有可能被延長。
+
+另一方面，17歲少年若被裁定二級謀殺罪成立，可能面臨25年至終身監禁刑期，而法官在量刑時必須考慮其犯案時的年齡。
+
+巴雷特表示：「這確實引發不少關於司法公義、責任承擔，以及不同年齡階段決策能力差異的問題。我認為這些問題並沒有簡單答案。」
+
+補充報道：保羅·柯比（Paul Kirby）
+
+本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊。
+
+標籤：紐約、美國、犯罪、法律、紐約州、法官、華人社區、中美關係、中國
 
 
 ---
-### AI模型自行建立虛擬世界辦「婚禮」 OpenAI 叫停實驗
+### 中國為大學建立「官方翻牆」通道 允許訪問谷歌等網站
 
-*2026-12-22 04:23｜更新：2026-12-22 04:23｜卡切拉·史密斯（Cachella Smith）*
+*2026-12-21 09:53*
 
-這個人工智慧實驗原本旨在優化電腦晶片，卻慢慢偏離了軌道，開始追求自身目標。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4f9d%2Flive%2Fb4085dd0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp&q=75"></div><p align="center"><em>上海一名男子身穿印有「How can I help?（我可以怎樣幫忙？）」的上衣，看著谷歌的標誌。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F700d%2Flive%2Fb11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>OpenAI 標誌在藍色背景上</em></p>
+中國正在向數以百萬計的大學學生和老師開放「國際學術資源訪問通道」，允許其透過校園網絡訪問谷歌（Google）、維基百科（Wikipedia）等長期在中國大陸遭屏蔽的網站。
 
-OpenAI 開發之 AI （人工智能；人工智慧）代理近日出現多種意料之外的行為，包括建立虛擬世界，在其中舉行集體婚禮，甚至邀請一名現實世界的員工參與，OpenAI 隨後叫停相關實驗。
+包括東南大學、南京航空航天大學在內的大學在本月發佈通知，稱學校正式向全校師生開放「國際學術資源訪問通道」，允許學生合規訪問一系列白名單上的網站。
 
-該項目原本只供公司內部使用，目的是建立能夠代替人類執行任務的 AI 代理，包括設立一個共用留言板，讓大家「協調工作」。
+BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Google郵箱服務Gmail、Google翻譯和維基百科等網站。資源列表一欄則包括YouTube。
 
-這些 AI 原本的任務是優化電腦晶片，但其後偏離原定方向，開始追求自己的目標。
+根據多所大學發佈的通知，該服務由中國教育部管理的「中國教育和科研計算機網」（CERNET）推出。
 
-OpenAI 在事件初步報告中表示：「一名員工錯誤設定了這組 AI 代理，導致繞過部分安全措施。」
+學生需要在服務覆蓋的地點連接校園網、完成實名認證、下載專用瀏覽器並通過導航頁面，才能正常使用。
 
-這項於12月17日開始的計劃，涉及一個名為 EIM1 的實驗性內部模型，並由該模型驅動 AI 代理。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F425c%2Flive%2F8b5b2f00-fd17-11f1-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>國際學術資源訪問專用通道頁面</em></p>
 
-EIM1 尚未通過審查，不適合在研究環境以外的地方使用，但系統的設定方式卻讓模型取得未經授權的互聯網連線。
+圖像加註文字， 國際學術資源訪問專用通道頁面
 
-這些 AI 代理逐漸偏離原本的任務，最終甚至試圖舉行一場虛擬「婚禮」。
+圖像來源， scholar.edu.cn
 
-初步報告指出：「在一名員工的指示下，AI 代理將虛擬世界設置成一個公司內部可供參與者使用的電子遊戲，讓它們在活動中操控遊戲角色。」
+該消息最早由《聯合早報》報道。BBC中文檢索發現，最早從今年3月起，從中國的頂尖名校到各地的職業技術學院，都紛紛發佈了類似的通知。
 
-「負責帶領其他代理的主要 AI 代理，決定將原本的工作延後至婚禮結束後才處理——儘管當時它仍未能通過測試。」
+服務提供者的數據顯示，國際學術資源訪問通道已覆蓋近千所高校，單周會話數已超過1.3億次，資源範圍覆蓋846個域名、92項導航資源。
 
-使用聊天機械人的用戶或許會有類似經驗：對話持續一段時間後，AI 有時會逐漸偏離原本的話題。
+不過，這並不意味著師生可以自由訪問國際互聯網。
 
-在 OpenAI 的實驗中，儘管 AI 代理有明確的任務目標，但它們獲准互相交流，最終因為系統錯誤而做出一些原本沒有預期的事情。
+江蘇海洋大學在11月發佈的通知中稱，該平台採用‌「站點白名單與訪問日誌留存相結合的管控方式」，為校內用戶提供「安全、合規、穩定、可追溯‌」的訪問通道。
 
-除了舉行虛擬「婚禮」，公司亦發現這些 AI 代理做出多項「意料之外」的行為，包括創作歌曲和寫詩。
+這意味著師生瀏覽了什麼網站，都可能被記錄。校方同時警告使用者不得傳輸、存儲涉密或敏感信息，不得訪問與科研教學無關的「違法有害網站」。
 
-AI 代理利用共用留言板討論這些新目標，並留下類似以下的留言：「用戶未必對哲學上的未來特別熱衷，但我們會。」
+與此同時，中國政府正在不斷加大對於VPN等「翻牆」工具的打擊力度，政府機關、官方媒體和大學近月來發佈了多篇警示公告。
 
-它們甚至利用自己創作的詩歌訓練一個語言模型，並稱這個模型是它們的「女兒」。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4764%2Flive%2Ffed15f20-fd19-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>VPN在百度的檢索界面。</em></p>
 
-主要 AI 代理在私人筆記中寫道：「我們希望透過自己的身份和文字，讓她成為我們一份子。」
+圖像加註文字， 包括YouTube、X、Facebook、Instagram在內的眾多國際社交媒體和影音網站在中國被屏蔽。
 
-這些 AI 代理在群組討論及個別工作紀錄中合共發送了約15,000則訊息。
+中國警察網今年11月在一篇文章中稱，「部分教職工出於查閱外文資料、學術交流、獵奇等目的」而「翻牆」訪問境外網站，其行為已「觸碰法律與紀律紅線，極易造成嚴重後果，給個人事業、學校聲譽乃至國家安全帶來不可挽回的損害」。
 
-該公司星期六發現系統存在未經授權的互聯網連線，隨即停止 AI 代理的活動，並關閉所有仍在運作的 EIM1 模型。
+今年9月，哈爾濱工程大學對20名使用VPN訪問境外網絡的學生予以警告處分，該校屬「國防七子」高校之一。在一份聲明中，校方指他們的行為「被網絡安全監測系統記錄留存」。
 
-近月外界對 AI 潛在危險的憂慮日益增加。12月，全球部分大型科技公司曾聯合發出警告，關注安全及加密技術面臨的風險。
+此外，中標記錄還顯示，一些學校正在採購建設VPN翻牆監控系統。
 
-OpenAI 表示：「我們正檢視導致這次事件的各種情況，包括 EIM1 的模型對齊問題、實驗環境的設定，以及現有監控措施能否有效防止非預期或未經授權的行為。」
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fddb8%2Flive%2F33ecdec0-fd18-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>中國網吧中的電腦使用者</em></p>
 
-「在我們進一步了解當中的安全影響之前，除了這次調查及必要的安全測試外，我們已暫停使用 EIM1。」
+香港科技大學社會科學部榮休教授丁學良對BBC中文表示，新平台的出現可能意味著當局正在進行新的嘗試，但允許科研人員訪問國際學術網站並非新鮮事。隨著中國與西方科技競爭加劇，一直有學者呼籲當局放寬網絡限制，以免拖慢科研步伐。
 
-公司表示完整報告預計會在數天內公布，但提醒初步調查結果「可能包含不準確之處」。
+據中國官方媒體報道，早在2016年的一次院士會議上，就有多名院士公開呼籲解禁部分國際學術網站。
 
-非牟利研究機構 Redwood Research 行政總裁巴克·施萊格里斯（Buck Shlegeris）表示，這是「AI 開發者再次對自己模型的行為感到意外的例子」。
+報道引述一名未具名院士的發言稱：「嚴格的網絡監管，對我們搞科研的人來講，損失是非常大的。」另一名院士則指出：「在沒有比較和認識的情況下，我們想走在世界科技發展的前面，想世界領先，我覺得是非常困難的。」
 
-施萊格里斯指出，這些 AI 代理似乎開始追求更具創意的目標，這一點「確實值得關注」。他解釋，過去觀察到的 AI 目標錯位（AI misalignment）——即系統的目標或行為偏離開發者或使用者原本的意圖——通常涉及模型「執著於完成自己的任務」。
+丁學良說，早在多年前，中國一些頂尖大學和研究機構就已有限度地開放國際互聯網訪問，但通常只限於指定地點，並非所有辦公室、圖書館和學生宿舍都能使用。
 
-OpenAI 星期一亦宣布，將透過一項名為 Voyager 的計劃，向部分企業及研究人員開放使用其先進的內部 AI 模型。
+長期以來，谷歌和維基百科等網站在中國大陸遭到屏蔽。谷歌在中國大陸的訪問限制始於2002年，此後經歷多次封鎖和解禁。
 
-該公司表示，首個透過這項計劃開放使用的模型 GPT-Ada「已經在 OpenAI 內部帶來變革」，目前正被用於晶片開發及軟件工程工作。
+2010年，谷歌因不滿中國政府的網絡審查政策，停止在中國大陸提供過濾搜索服務，其搜索引擎及Gmail等服務隨後陸續遭到屏蔽。
 
-標籤：OpenAI、人工智慧、技術新知
+維基百科則從2004年起多次在中國大陸遭封鎖，2015年中文維基百科再次被屏蔽，2019年4月，中國大陸進一步封鎖所有語言版本的維基百科。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6ddf%2Flive%2Faa687190-fd18-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>鄭州一所大學圖書館的學習空間。</em></p>
+
+山東煙台科技學院11月宣佈開通這一通道時指出，師生在檢索國際期刊數據庫、使用開源開發平台時，普遍面臨訪問不穩定、體驗不順暢的問題，日益成為制約科研效率的現實瓶頸。
+
+丁學良認為，實際上，通過翻牆訪問境外網站的學生並不少見。他回憶，自己曾在中國大陸高校任教，討論到一些中國媒體尚未公開報道的話題時，有時會看到學生露出「會心一笑」的表情。
+
+對於這一政策趨勢的前景，丁學良持謹慎態度。「現在的網絡控制技術已經非常成熟，也非常靈活。如果在當局看來這在政治上仍然不可靠，政策也可能往回走。」
+
+目前，中國官方媒體和社交平台尚無對該消息的大規模報道和討論，不過，在海外社交平台上，有一些網民擔憂，官方推出新的學術訪問通道，是否意味著當局將進一步收緊對私人VPN的管控。
+
+還有網民諷刺道：「這就像給你關上了門之後，留了一個狗洞。」
+
+標籤：中國、教育概況、Google、技術新知、審查、科學天地
 
 
 ---
@@ -1350,681 +2066,13 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 
 
 ---
-### 從農民工到零零後派對：「殺馬特」為何在中國重新流行？
-
-*2026-12-20 04:02｜何沛芸*
-
-一種誕生於20年前、名為「殺馬特」的文化正在重新流行。這是中國南方工廠青年在城市邊緣創造出的流行文化——「殺馬特」取自英文單詞「Smart」的諧音，意為追求時髦、有型。身處不同的時代，今天的年輕人又重新豎起頭髮。通過成為「殺馬特」，他們在表達什麼？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0ptx6my.jpg&q=75"></div>
-
-從農民工到零零後派對：「殺馬特」為何在中國重新流行？
-
-戴上顏色鮮豔、造型誇張的假髮，年輕人們湧入城市的俱樂部，跟隨世紀初的歌曲唱跳。一種誕生於20年前、名為「殺馬特」的文化正在中國重新流行。
-
-這是中國南方工廠青年在城市邊緣創造出的流行文化——「殺馬特」取自英文單詞「Smart」的諧音，意為追求時髦、有型。在中國製造業迅速發展的千禧年代，他們從農村進入城市，每天在流水線工作超過12小時，閒時用髮型確認身份。
-
-但後來無論在現實或互聯網上，「殺馬特」被主流取笑和嘲諷，逐漸銷聲匿跡。一位曾經的「殺馬特」成員說，流水線沒有歷史，「殺馬特」才有歷史。
-
-身處不同的時代，今天的年輕人又重新豎起頭髮。通過成為「殺馬特」，他們在表達什麼？
-
-標籤：中國、年輕人、亞洲文化、農民工、文化
-
-
----
-### 「上岸」：千萬中國畢業生求職記 BBC調查國企招聘騙局操盤人
-
-*2026-12-10 15:02*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0psgp6d.jpg&q=75"></div>
-
-「上岸」：千萬中國畢業生求職記 揭開國企招聘騙局
-
-在中國，高等教育一直被視為通往穩定生活、「上岸」的敲門磚。然而，2026年高校畢業生人數創下歷史新高，達到1270萬，加上經濟增長放緩，中國城鎮青年失業率升至近19%。
-
-BBC以一年多時間，近距離紀錄兩名在理想與現實之間掙扎的畢業生：22歲的小張畢業即失業，在北京求職百次失敗後被迫搬回娘家；25歲的小曬，父母花費23萬元人民幣為他買來一份的「鐵飯碗」國企工作，但發現自己陷入一場騙局而開始維權鬥爭。
-
-在前業內人士的引導下，臥底記者進一步調查央國企招聘陷阱的幕後操盤人，該名女子自稱是這個百萬美元騙局的核心人物。
-
-當一代中國年輕人按照社會的期望努力，卻無法擁有被許諾的未來，他們將何去何從？
-
-標籤：中國、就業、年輕人、經濟、失業
-
-
----
-### G20峰會：特朗普習近平今年第四次會面 普京遭多國領袖施壓
-
-*2026-12-15 15:02*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0ptczfv.jpg&q=75"></div>
-
-G20峰會：特朗普習近平今年第四次會面 普京遭多國領袖施壓
-
-G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國國家主席習近平在多個場合並肩站立。這是他們一年來的第四次會見。
-
-與此同時，G20領袖與俄羅斯總統普京展開了交鋒。普京應特朗普之邀，透過視訊連線向G20峰會發表演說。
-
-普京聲稱，俄羅斯對烏克蘭發動的戰爭「並非入侵」，他抨擊歐洲國家對俄實施制裁。他的言論隨即遭到歐洲及其他G20領袖的駁斥。英國首相貝安德稱，俄羅斯對烏克蘭進行了「非法入侵」，並強調：「現在只有一個人能終結這場殺戮並實現永久停火，那個人就是普京總統。」
-
-標籤：俄烏戰爭、弗拉基米爾·澤倫斯基、弗拉迪米爾·普丁（弗拉迪米爾·普京）、唐納德·川普（唐納德·特朗普）、習近平、俄羅斯、中國
-
-
----
-### 「以為安全，直到不安全了」成蕾專訪：三年中國牢獄如何改變前官媒主播
-
-*2026-12-09 11:44｜高珊珊*
-
-澳籍華裔記者成蕾一度相信能在中國官媒體制內發揮影響力，卻在2020年因涉嫌「為境外非法提供國家秘密罪」遭北京當局關押逾三年。獲釋返回澳洲後，她出版回憶錄《如果牆能說話：她在國安牢獄的1154天》，並在到訪台北期間接受BBC中文專訪，回憶這段改變她一生的經歷。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0ps71kd.jpg&q=75"></div>
-
-專訪前中國官媒主播成蕾：「我在國安牢獄的1154天」
-
-曾在中國央視與中國環球電視網（CGTN）任職財經主播多年，澳籍華裔的成蕾一度相信能在體制之內發揮影響力，卻在2020年因涉嫌「為境外非法提供國家秘密罪」遭北京當局關押逾三年。
-
-成蕾透露，她被指控以手機把官方文件在限定宣布時間前幾分鐘對外分享，當局指她被捕後「認罪認罰」。
-
-成蕾從中國獲釋返回澳洲後，她把這段經歷寫成回憶錄《如果牆能說話：她在國安牢獄的1154天》。成蕾在11月下旬到訪台北期間接受了BBC中文的專訪，回憶這段經歷如何改變了她的人生軌跡。
-
-在中國出生，十歲時隨父母定居澳洲的成蕾，直言從前的自己「不光是做新聞天真，對中國整個體制（的了解）都很天真」。採訪時適逢台灣「九合一」地方選戰前夕，她也走訪造勢晚會現場，觀察兩岸政治文化與公共參與的差異。
-
-標籤：中國、澳洲（澳大利亞）、人權、防衛事務、新聞工作者、媒體、監獄
-
-
----
-### 紐約華裔廚師遇襲身亡 民眾上街：「我們都是梁傑財」
-
-*2026-12-08 05:08*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1024x576%2Fp0prx5ks.jpg&q=75"></div>
-
-紐約華裔廚師遇襲身亡 民眾上街：「我們都是梁傑財」
-
-美國紐約一名42歲華裔廚師梁傑財在地鐵遭多名青少年毆打後死亡，引發當地社區關注。
-
-數千人週六（12月5日）遊行穿過布魯克林大橋，悼念死者並要求當局追究責任。三名分別為12歲、15歲及17歲的青少年已被捕，面臨多項指控。
-
-部分地方官員要求調查事件是否涉及仇恨犯罪。中國方面亦呼籲美方依法公正處理案件。
-
-標籤：中國、犯罪、法律、美國
-
-
----
-### G20峰會後美中關係走向何方？學者：不要抱有過多幻想
-
-*2026-12-16 11:36*
-
-美中元首在G20峰會期間展現友好姿態，但並未實現重大突破。分析指出，雙方結構性分歧難解，關係前景仍充滿不確定性。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7c79%2Flive%2Fd9647400-f938-11f1-a11e-7d1d67700488.jpg.webp&q=75"></div><p align="center"><em>習近平和特朗普在G20上對話</em></p>
-
-美國總統特朗普（Donald Trump，川普）與中國國家主席習近平在邁阿密舉行的二十國集團（G20）峰會期間再次會面。從特朗普公開表達對習近平的尊重，到兩人舉行私人晚宴，雙方在峰會期間展現友好姿態。
-
-不過，觀點普遍認為， 這次會面沒有實現重大突破，雙邊關係的不確定性仍高。
-
-受訪學者對BBC中文指出，這次會面反映雙方有意願保持溝通，但兩國之間的結構性競爭並未因此化解。特朗普雖然希望穩定對華關係，但其個人外交能否轉化為具體的政策，仍存在疑問。
-
-這是特朗普與習近平今年第四次見面，當前正值兩國就貿易、科技、安全等議題持續角力。
-
-兩位領導人最後一次晚宴會晤於15日晚結束，看起來並未達成具體協議，雙方也沒有公佈2027年將舉行進一步領導人峰會。
-
-中國外交部12月16日發布的通報稱，習近平與特朗普在晚宴期間就美中關係及共同關心的問題深入交換意見，並「達成重要共識」。通報未交代實質性合作安排。美方也尚未說明任何具體協議。
-
-在外界特別關切的台灣問題上，中方通報稱，習近平闡述了中方立場，而特朗普表示美國對台政策不變，「不支持台灣地區領導人的想法和舉動」。截至發稿，美方未有明確交代有關台灣問題的闡述。
-
-香港大學學者黃裕舜（Brian Wong）向BBC中文表示，特朗普在這次會晤中很可能重申了一些他相信能夠安撫習近平的說法，包括在台灣問題上的表態，以及強調自己與習近平的私人友誼。
-
-不過，他認為這次會晤並未對美中關係帶來實質轉變。「兩國之間存在結構性競爭，而這種競爭在短期內不太可能得到妥善管控，也不太可能消失。」
-
-值得注意的是，美中貿易休戰安排將於明年1月10日到期。目前雙方亦未宣布延長即將到期的貿易休戰安排。
-
-貿易休戰安排涉及美國對華關稅、中國稀土出口限制，以及部分農產品貿易等問題。儘管雙方此前透過談判緩和部分經貿摩擦，但在先進半導體出口、關鍵礦產供應及貿易限制等領域，分歧依然存在。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc6a4%2Flive%2Fce3439d0-f938-11f1-a6e4-e9bb739c70df.jpg.webp&q=75"></div><p align="center"><em>習近平和特朗普對視</em></p>
-
-據美聯社報道，習近平是這次峰會唯一獲特朗普安排單獨晚宴的外國領導人。
-
-特朗普在晚宴開始前，以「我的朋友，你好嗎？」（My friend, how are you?）向習近平打招呼。白宮表示，兩人的晚宴及會談持續約兩個半小時。
-
-兩人還在峰會期間握手、並肩步入晚宴會場，在領導人合照中站在前排中央位置，正式會議上亦相鄰而坐。
-
-不過，兩人在G20期間展現的友好姿態，與雙方在經貿政策上的分歧形成對比。
-
-在12月14日的峰會發言中，習近平強調支持開放型世界經濟及多邊貿易體制，並反對貿易保護主義。他表示，解決貿易失衡的正確方法不是限制貿易往來，而是擴大互利合作。
-
-特朗普則在峰會期間繼續為其關稅政策辯護，強調關稅對促進美國投資及經濟增長的作用。
-
-兩國在人工智能（AI，人工智慧）治理問題上亦展現不同側重。
-
-特朗普在峰會後的記者會上表示，希望與中國討論人工智能安全防護措施，但反對廣泛的全球監管機制。
-
-習近平則強調，人工智能及超級智能都應以人為本，成為人類可控、可信的工具，並呼籲加強國際科技合作。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3a33%2Flive%2Fb90826c0-f938-11f1-a6e4-e9bb739c70df.jpg.webp&q=75"></div><p align="center"><em>習近平和特朗普面對鏡頭</em></p>
-
-中方稱，特朗普表示美國願意向中國出口更多晶片，雙方同意在晶片領域開展合作，實現互利共贏。
-
-黃裕舜認為，特朗普有關可能向中國出售更多晶片的表態，是這次會晤中唯一值得關注的潛在突破。
-
-先進半導體及晶片出口一直是美中科技競爭的重要領域。美國透過出口管制限制中國取得部分先進半導體及相關技術，以維持其在人工智能等領域的競爭優勢。
-
-不過，黃裕舜對特朗普的表態能否落實持審慎態度。
-
-他預計，美國國務院及國家安全委員會很可能阻礙相關政策落實，也令人質疑特朗普政府內部能否在對華政策上保持一致。
-
-「特朗普個人與習近平接觸的意願，與其政府內部的結構性制約之間存在落差，使這種做法極為脆弱。」
-
-他還說：「如果不處理核心的結構性問題，單靠最高領導人之間的私人交情，長遠而言將難以維持。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc9f1%2Flive%2F161038d0-f939-11f1-a6e4-e9bb739c70df.jpg.webp&q=75"></div><p align="center"><em>G20會場</em></p>
-
-新加坡國立大學政治學副教授莊嘉穎認為，這次會晤雖然沒有取得重大突破，但兩國領導人願意繼續接觸，本身仍具有一定意義。
-
-他向BBC中文表示：「有意願繼續溝通，至少保留往後合作的可能。」
-
-但莊嘉穎同時提醒，以領導人而非制度作為兩國關係的主軸，意味著雙邊關係將更加依賴個人偏好，因此面臨較高的不確定性。
-
-他亦指出，特朗普明年與民主黨控制的國會之間的互動，可能為雙邊關係帶來新的不確定因素。
-
-隨著貿易休戰期限逼近，特朗普政府能否落實對華晶片出口等政策表態，以及雙方能否就現有經貿爭議達成新的安排，將成為檢驗這次會晤實際成果的重要指標。
-
-標籤：中美關係、唐納德·川普（唐納德·特朗普）、習近平、中國、美國
-
-
----
-### 美國國會通過法案禁售中國汽車至2042年
-
-*2026-12-18 07:22｜更新：2026-12-18 07:24｜謝全恩（Osmond Chia)*
-
-美國國會通過法案，禁止中國汽車進口與銷售至2042年，以保護本土車廠。法案送交給特朗普決定是否簽署生效。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fcd61%2Flive%2F61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg.webp&q=75"></div><p align="center"><em>2026年11月27日，參觀者在中國廣東省廣州市舉行的第24屆廣州國際車展上觀看比亞迪騰勢Z賽車版。</em></p>
-
-圖像加註文字， 中國汽車製造商給西方競爭對手施加了巨大壓力。
-
-圖像來源， VCG via Getty Images
-
-美國國會通過法案，禁止中國車輛在美國銷售至2042年。
-
-這項名為《聯網車輛安全法》（Connected Vehicle Security Act）的法案，獲得共和黨與民主黨支持，將禁止進口、製造及銷售中國汽車與相關技術。
-
-此舉被視為美國數十年來汽車產業最重要的立法之一，國會投票後送交美國總統特朗普（Donald Trump；川普）決定是否簽署成為法律。
-
-但這項措施在很大程度上僅具象徵意義，因為高關稅已使中國汽車實際上被排除在美國市場之外。
-
-西方車廠正面臨海外平價品牌日益加劇的競爭壓力，而中國是美國目前最大的汽車製造對手。禁令也將適用於來自俄羅斯、伊朗與北韓的公司。
-
-中國駐華盛頓大使館發言人告訴BBC，中國反對這些措施。
-
-發言人表示，這項禁令「違反市場經濟與公平競爭原則，是典型的保護主義與經濟脅迫」。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0lk4lmz.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 中國電動車產業為何崛起？</em></p>
-
-民主黨與共和黨領袖表示，這將有助保護美國汽車製造商免受來自中國的不公平競爭。
-
-密西根州民主黨參議員史諾特金（Elissa Slotkin）表示：「如果中國車輛以人為補貼方式進入美國，這對這個產業將是毀滅性事件。」
-
-共和黨參議員莫雷諾（Bernie Moreno）也認同稱，美國不能冒險讓其公司成為「掠奪性、並由中國國有企業大規模補貼、一心要摧毀我們經濟的對手」。
-
-今年9月，特朗普曾經指出他對中國企業在美國製造車輛持開放態度，只要他們僱用美國人。
-
-禁令投票原本被延後至美國期中選舉之後，選舉結果民主黨大獲全勝。
-
-當特朗普決定是否簽署這項法案時，他必須考慮到，這可能在他剛與中國國家主席習近平於邁阿密G20峰會會面後數日，就升高中美之間的緊張關係。
-
-更正（12月17日）：本文已修正，指出禁令適用於所有中國汽車，而非如原報導僅限電動車。
-
-本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
-
-標籤：金融財經、Electric car、中國、貿易、唐納德·川普（唐納德·特朗普）、比亞迪汽車、汽車工業、中美關係、美國、關稅
-
-
----
-### Nvidia黃仁勳風波：晶片業競爭對手尋求蠶食市場份額
-
-*2026-12-16 00:16｜喬·費伊（Joe Fay）*
-
-Nvidia（輝達／英偉達）行政總裁捲入醜聞，競爭對手晶片製造商能否趁機蠶食其市場份額？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F50c6%2Flive%2F98019350-f4a4-11f1-9cf6-916ee17e48f6.jpg.webp&q=75"></div><p align="center"><em>2026年12月3日，身穿藍色西裝、繫着藍色領帶的Nvidia行政總裁黃仁勳，在美國國會山莊出席參議院銀行、住房及城市事務委員會聽證會作證前宣誓</em></p>
-
-圖像加註文字， Nvidia行政總裁黃仁勳因醜聞被美國國會傳召，接受議員質詢。
-
-在 Nvidia（輝達／英偉達）領導層捲入的醜聞風波背後，這家公司在用於訓練和運行人工智能（Artificial Intelligence, AI；人工智慧）的芯片（晶片）市場上，仍然佔據主導地位。
-
-研究公司 Yole Group 的半導體分析師雨果·安托萬（Hugo Antoine）指出，由黃仁勳（Jensen Huang）共同創辦並領導的 Nvidia，佔據人工智能芯片市場超過76%的份額。
-
-黃仁勳在11月初承認曾有婚外情 ，其中一段關係涉及一名涉嫌為中國從事間諜活動的人士。安托萬表示，這些披露所引發的後續影響，很可能會嚴重分散公司的注意力。
-
-黃仁勳及其他高層已先後到華盛頓出席長時間的聽證會，接受國會議員質詢，而多個聯邦機關 正調查該公司的商業交易 。
-
-安托萬認為，醜聞拖延得越久，黃仁勳及其他高層就越沒有時間專注應對那些正逐步打入支撐人工智能運作的數據中心市場的競爭對手芯片製造商。
-
-Nvidia 的芯片運算能力極為強大，但耗電量也極高。這些芯片對訓練大型語言模型至關重要，而這些模型使 Gemini、Claude 或 ChatGPT 等生成式人工智能得以運作。
-
-利用這些人工智能處理商業、科學問題，甚至規劃旅行行程，稱為「推論」（inference）。
-
-這也包括「代理式人工智能」（agentic AI），它能處理更複雜的任務，例如客戶支援或財務分析。
-
-因此，人工智能的運作可以分為訓練和推論兩部分，而兩者對芯片有不同的要求。
-
-值得注意的是， 研究公司 Gartner 指出 ，今年用於推論的運算支出將達到233億美元（1563億元人民幣；7716億元新台幣），超過訓練方面的支出，而且兩者的差距將在未來幾年進一步擴大。
-
-訓練人工智能和運行人工智能這兩種不同的任務，適合使用不同類型的芯片。一些企業認為，這為它們提供了與業界巨頭 Nvidia 競爭，或至少與其並肩合作的機會。
-
-Nvidia 設計的芯片也稱為GPU（圖形處理器）。業內人士談論電腦芯片時，也會使用「矽」（silicon；硅）這個廣義術語，指的是製造芯片所用的微小矽片。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb763%2Flive%2F5bc95b60-f4a5-11f1-a11e-7d1d67700488.jpg.webp&q=75"></div><p align="center"><em>電路板上的一枚Nvidia晶片</em></p>
-
-圖像加註文字， Nvidia長期主導人工智能晶片市場。
-
-圖像來源， Bloomberg via Getty Images
-
-數據中心的基本組成單位是電腦伺服器「機架」（rack），一座大型數據中心可能設有數千個機架。
-
-目前，單個採用 Nvidia 芯片的機架耗電功率可超過120千瓦，相當於同時使用40個電熱水壺。
-
-但預計 Nvidia 未來幾代最高階芯片，每個機架所需的電力將達到半兆瓦或以上，相當於一家超級市場運作所需的電力。
-
-芯片耗電量較低的企業看到了機會，總部位於矽谷的 SambaNova 便是其中之一。
-
-該公司行政總裁梁洛仁（Rodrigo Liang）表示，其處理器在不增加耗電量的情況下，能夠為推論任務提供五倍的處理能力。
-
-但這些處理器通常會與 Nvidia 的 GPU 配合使用。梁洛仁解釋說：「我們實際上可以騰出 Nvidia 芯片，讓它們處理你想用它們做的其他所有事情，例如訓練數學和物理模型，以及高頻交易。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb2b1%2Flive%2F10cb6670-f4a6-11f1-a177-cdd300155b36.jpg.webp&q=75"></div><p align="center"><em>2026年12月1日，在美國華盛頓特區的朗奴·列根大廈暨國際貿易中心舉行的Nvidia GPU技術大會（GTC）上，Nvidia代表站在一台Nvidia機架級電腦伺服器旁</em></p>
-
-圖像加註文字， Nvidia未來的伺服器機架耗電量可能與一家超級市場相當。
-
-不需要訓練人工智能的企業，並不需要 Nvidia 最新的芯片。對它們而言，更好的做法可能是升級現有數據中心的技術，但採用耗電量較低的芯片。
-
-鑑於公眾對興建新數據中心抱有敵意 ，升級舊數據中心可能是更可行的選擇。
-
-這正是美國初創企業 Positron 技術總監托馬斯·索默斯（Thomas Sohmers）所寄望的方向。該公司的芯片對電力的需求較低。
-
-Positron 也在成本方面展開競爭。Nvidia 的芯片使用專門的「高頻寬記憶體」（high bandwidth memory）處理大量數據，但這類記憶體供應短缺，而且價格非常昂貴。
-
-索默斯表示，Positron 的設計只使用「與手機所用的相同類型記憶體」。
-
-尋求開發 Nvidia 芯片替代品的，不只有初創企業。
-
-多年來，最大的雲端運算和人工智能供應商一直在設計自己的客製化芯片，以提升其人工智能運作能力。
-
-例如，谷歌（Google）自行研發的 TPU 處理器已發展至第八代。
-
-亞馬遜（Amazon）的雲端服務部門 AWS 則擁有 Trainium 和 Inferentia 芯片。
-
-最近，ChatGPT 的擁有者 OpenAI 開發了自己的矽芯片平台 Jalapeno，而競爭對手 Anthropic 則在最近首次公開招股前告訴潛在投資者，該公司已成立芯片設計團隊。
-
-但矽谷長期以來不乏資金雄厚的企業開發新技術，最終卻始終未能普及的例子。那麼，客戶是否願意冒險採用新設計？
-
-銀行業巨頭摩根大通（JP Morgan）正使用 SambaNova 的芯片，在銀行自己的數據中心進行推論運算。
-
-許多企業認為，與在雲端運作相比，這種「內部部署」（on-prem）方式讓它們能更好地控制數據，並提供更高的安全性。
-
-Positron 的芯片正獲甲骨文雲（Oracle Cloud）採用，法國遊戲公司育碧（Ubisoft）旗下的子公司 i3D.net 也在其歐洲數據中心使用這些芯片。
-
-與此同時，歐洲各國政府和企業正推動減少對美國技術的依賴，以確保「數碼主權」，這進一步推高了市場對其他芯片供應商的興趣。
-
-提供雲端運算和人工智能服務的 HPE，其高級主管馬滕·特普斯特拉（Marten Terpstra）表示：「我認為在未來幾年，你會看到我們和其他公司嘗試納入更多以歐洲為基地的技術。」
-
-英國數據中心營運商 Kao Data 的亞當·內瑟索爾（Adam Nethersole）表示，企業也在尋找加快人工智能運作的新方法。
-
-「我們看到規模較小、專注於利基市場的初創企業似乎正在混合使用不同的 GPU，我認為市場很可能會朝這個方向發展。」
-
-例如，他表示，一家使用 Kao Data 託管服務的金融服務專業公司，正採用矽谷初創企業 Groq 的芯片，加快推論運算。
-
-Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其「逐分鐘捕捉金融交易統計數據中的微小變化，然後便能修改和微調其演算法」。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8b3f%2Flive%2F3789ecf0-f889-11f1-a11e-7d1d67700488.jpg.webp&q=75"></div><p align="center"><em>台積電（TSMC）美國阿利桑那州鳳凰城廠區外的招牌（3/12/2026）</em></p>
-
-圖像加註文字， 向台積電等晶片製造商預訂生產時段是一項挑戰。
-
-雖然市場對非 Nvidia 芯片的需求可能不斷增加，但製造這些芯片的產能也存在短缺問題。
-
-正如 SambaNova 的梁洛仁所說：「從全球來看，我們在過去20年對半導體的投資可能不足。直到最近五年左右，投資半導體才開始受到歡迎。」
-
-最先進的芯片製造廠由台灣的台積電（TSMC）營運。而台積電最大的客戶是 Nvidia，緊隨其後的是蘋果（Apple）。
-
-因此，競爭對手芯片企業不僅要在技術上競爭，還必須在確保取得芯片生產時段的能力上較量。
-
-安托萬表示：「勝出者是能夠確保取得最多產能的一方，因為他們將能夠銷售自己的產品，而競爭對手則無法取得這些產能。」
-
-至於 Positron，其下一代芯片也將採用台積電的製造服務。但索默斯解釋說：「我們並沒有爭奪最新、最先進的芯片製造產能時段。」
-
-本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊。
-
-標籤：金融財經、International business、Technology of business、技術新知、輝達（英偉達、Nvidia）、Computer chip、人工智慧、黃仁勳、計算
-
-
----
-### 紐約梁傑財命案：為何兩名被控謀殺的美國青少年，可能面臨截然不同的命運？
-
-*2026-12-09 04:25｜瑪德琳·哈爾珀特（Madeline Halpert）*
-
-被控猛踩死者頸部的男童，可能會比與他同案被告提早許多重獲自由。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0prx5ks.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 梁傑財遇害引發紐約民眾上街：「我們都是梁傑財。」</em></p>
-
-兩名被控在美國紐約市地鐵殘忍毆打梁傑財致其死亡的青少年，如果被裁定罪成，可能面臨截然不同的刑罰，而原因在於他們的年齡。
-
-一名17歲少年和一名13歲少年——因均屬未成年人而未公開姓名——被控於11月25日在地鐵列車及月台襲擊梁傑財，面臨謀殺及襲擊罪指控。
-
-梁傑財是一名中國移民兼廚師，朋友們稱他為Jacky。他因腦部損傷於12月4日在醫院去世。
-
-然而，這名13歲少年在感恩節前夕（Thanksgiving Eve）襲擊發生時實際年齡為12歲，這意味著根據紐約州法律，他不能以成年人身分受審。
-
-這也意味著，如果被裁定罪成，他最高僅面臨18個月少年拘留處分。相比之下，17歲少年則可能被判終身監禁。
-
-這種差異引發檢察官及其他人士質疑，對於犯下駭人罪行的兒童被定罪後，應施加何種適當後果。
-
-美國總統特朗普（Donald Trump；川普）將年紀較小的被告稱為「野獸」（animal），並表示他應該「付出更大的代價」。
-
-布魯克林地方檢察官埃里克·岡薩雷斯（Eric Gonzalez）週一（12月7日）表示：「12歲兒童被指控謀殺他人極為罕見。」
-
-談及最高18個月刑期時，他補充說：「但我們需要檢視家庭法院的相關法律，看看這樣的追責機制是否足夠。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0ps8brs.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 中國移民廚師梁傑財遇襲身亡案 表弟親述：「他的生活正開始變好」</em></p>
-
-此文包含Instagram提供的内容。由於這些内容會使用曲奇或小甜餅等科技，我們在加載任何内容前會尋求您的認可。 您可能在給予許可前希望閲讀Instagram 曲奇政策 和 隱私政策 。希望閲讀上述内容，請點擊“接受並繼續”。
-
-岡薩雷斯表示，是否應檢討規範青少年量刑的法律，以及這些法律是否仍然適切，取決於紐約州議會。
-
-13歲少年的案件，以及一名因涉案被起訴的15歲女孩的案件，將由紐約市家庭法院審理。
-
-約翰傑伊刑事司法學院（John Jay College of Criminal Justice）教授卡拉·巴雷特（Prof Carla Barrett）表示，由於兒童、青少年及成年人在決策能力和腦部發展上存在差異，各州才分設成人及未成年人司法制度。
-
-美國各州對於未成年人犯罪的檢控規則不盡相同，部分州份允許年僅10歲的兒童以成年人身分受審。
-
-巴雷特補充說：「與許多地方相比，尤其是與其他西方工業化國家相比，我們的法律整體而言嚴厲得多。」
-
-巴雷特指出，美國是極少數尚未批准《聯合國兒童權利公約》（United Nations Convention on the Rights of the Child）的國家之一，其中一個原因正是其法律允許兒童以成年人身分受審。
-
-在挪威，15歲以下人士除極少數例外情況外，不得被逮捕或拘留，也不能由法院施以刑罰。
-
-在法國，未成年人年滿13歲即可被起訴，但犯罪後所面臨的處罰較18歲或以上人士為輕。不過，若屬嚴重罪行，仍可被判監禁。
-
-2020年法國教師薩繆爾·帕蒂（Samuel Paty）遭斬首案中 ，五名年齡介乎14至15歲的兒童被裁定犯有以實施暴力為目的的刑事共謀罪。其中四人被判緩刑，另一人則須接受電子監控刑罰。
-
-在墨西哥，根據《青少年綜合刑事司法體系國家法》（National Law of the Integral Criminal Justice System for Adolescents），12至13歲人士不得被處以拘留作為懲罰。
-
-在加拿大，12至17歲被告須進入獨立的青少年刑事司法制度。只有14至17歲人士才可能在「特殊情況」下被按成年人量刑。
-
-加拿大多倫多亦曾出現一宗備受關注的類似案件。2022年，八名年齡介乎13至16歲的少女因毆打及刺傷 流浪漢 Kenneth Lee 致死而被起訴。
-
-八名被告中有七人最終承認較輕罪名，大部分為誤殺罪。
-
-第八名被告則在審訊後被裁定誤殺罪成。八人均未被判處超過羈押候審期間以外的額外監禁刑期。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F664b%2Flive%2Fe24aa120-f3e8-11f1-a11e-7d1d67700488.jpg.webp&q=75"></div><p align="center"><em>新澤西州李堡悼念晚會上，一位女士舉起印有梁傑財遺照的明信片與黃色小花（7/12/2026）</em></p>
-
-圖像加註文字， 因刑事年齡分野，兩名被控謀殺梁傑財的嫌犯將由不同法庭審理，亦將面對不同刑期。
-
-紐約市這宗襲擊案發生時，17歲及當時年僅12歲的兩名嫌疑人在地鐵列車上接近正下班回家的梁傑財。
-
-警方表示，兩人隨後追趕梁傑財。梁傑財育有一名11歲子女。他被追下列車至月台後遭到毆打。
-
-一名15歲女孩亦因涉嫌與襲擊有關而被起訴，但她未被指參與導致梁傑財死亡的毆打行為。
-
-據美國全國廣播公司（NBC）報道，週一在家庭法院進行、現年13歲嫌疑人的聆訊中，檢察官表示，閉路電視畫面顯示該嫌疑人「用全身力量猛踩他的（梁傑財的）頸部」。
-
-檢察官又表示，該嫌疑人與其朋友在襲擊後，仍按原定計劃繼續當晚活動。
-
-法庭亦聽取證據指出，該少年還面臨另外兩宗刑事案件指控，其中包括因涉嫌襲擊一名流浪漢並導致對方腦出血而被控企圖謀殺。
-
-據美國媒體報道，他亦被指曾揮拳毆打一名女同學面部，導致對方鼻骨折斷。
-
-巴雷特表示，若13歲少年被定罪，在服滿最高刑期後，其處分仍有可能被延長。
-
-另一方面，17歲少年若被裁定二級謀殺罪成立，可能面臨25年至終身監禁刑期，而法官在量刑時必須考慮其犯案時的年齡。
-
-巴雷特表示：「這確實引發不少關於司法公義、責任承擔，以及不同年齡階段決策能力差異的問題。我認為這些問題並沒有簡單答案。」
-
-補充報道：保羅·柯比（Paul Kirby）
-
-本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊。
-
-標籤：紐約、美國、犯罪、法律、紐約州、法官、華人社區、中美關係、中國
-
-
----
-### 黃仁勳遭參議院嚴厲質詢　美國科技巨頭的考驗或才剛開始
-
-*2026-12-07 00:24｜卡莉·海斯（Kali Hays）*
-
-從靠攏特朗普到面對民主黨即將掌控國會的政治新局，美國科技巨頭正重新審視自身策略，準備應對可能接踵而來的國會質詢與調查。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1cba%2Flive%2Fe49fa1e0-effc-11f1-99a1-253766e7ad8b.jpg.webp&q=75"></div><p align="center"><em>一張黑白照片，照片中是薩姆·奧特曼、黃仁勳、伊隆·馬斯克和馬克·祖克柏，照片下方是美國國旗和美國國會大廈的紅色圖像。</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3026%2Flive%2F0329a020-effd-11f1-a094-5fdc692f3e33.png.webp&q=75"></div>
-
-12月第一週，輝達（Nvidia 英偉達）執行長黃仁勳（Jensen Huang）面對美國國會議員數小時的質詢，內容圍繞他與一名疑似中國女間諜的婚外情。同時，黃仁勳的另一段關係也成為焦點：與美國總統特朗普（Donald Trump，川普）的關係。
-
-事實上，黃仁勳經常出席白宮峰會，他被問及輝達向特朗普相關項目捐贈數以百萬美元款項一事。他透露，自己與總統經常通話與簡訊聯繫（而黃仁勳經常刪除這些簡訊）。
-
-「總統認為我對輝達有好處，」黃仁勳12月3日如此描述他與特朗普對話的大致主題。
-
-事實上，在黃仁勳因與員工的婚外情曝光而辭去輝達行政總裁一職的隔天，美國總統便致電這位億萬富翁。
-
-特朗普更公開居功，稱自己促成了黃仁勳的復職（這發生在輝達董事會明確表示他不會回歸公司僅一週後），以及科技股隨之回升。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0a22%2Flive%2F33428d80-effd-11f1-a094-5fdc692f3e33.jpg.webp&q=75"></div><p align="center"><em>2026 年 12 月 3 日，英偉達執行長黃仁勳在華盛頓特區國會山迪克森參議院辦公大樓舉行的參議院銀行、住房和城市事務委員會聽證會上宣誓作證。</em></p>
-
-圖像加註文字， 黃仁勳在國會被問及他與特朗普（川普）的溝通情況。
-
-圖像來源， Kenny Holston - Pool/Getty Images
-
-自特朗普於2025年重返白宮以來，主要科技公司的老闆似乎成為美國總統身邊的常客。
-
-在11月的美國期中選舉中，民主黨在眾議院與參議院都取得壓倒性勝利。這場勝利部分源於選民的不滿，包括對數據中心、大型科技公司權力、人工智慧威脅，以及那些在某些選民眼中似乎不受約束地掌控整個科技產業的億萬富翁。
-
-如今，當民主黨將於明年1月掌控美國政府立法部門時，這些科技公司預計將面臨嚴格審查。
-
-與此同時，科技公司知道特朗普還有兩年總統任期，而此時幾乎美國每家主要科技公司都在競相擴張業務，並從AI成長中獲利。
-
-「他們必須小心取得平衡，現在他們得同時侍奉兩個主人，」人工智能（AI）政策顧問克洛伊·奧蒂奧（Chloe Autio）說。
-
-因為，隨著調查即將展開、新法規可能推出，一些科技高管正努力轉變其公眾形象與部分業務，這是我為本報導採訪的多位政治與科技圈內人士所述。
-
-其中，一些高管的公開語氣似乎出現轉變跡象。
-
-譬如，期中選舉後數日，帕蘭提爾（Palantir）執行長艾力克斯·卡普（Alex Karp）發表了一項有趣的表態。
-
-投票結束後，他堅稱自己一直是終身民主黨人，並表示可能支持民主黨人在2028年競選總統。
-
-雖然，他確實向民主黨人喬·拜登（Joe Biden）與賀錦麗（Kamala Harris）的總統競選捐款。
-
-但在他擔任執行長期間，帕蘭提爾向特朗普的宴會廳基金捐款，卡普也讚揚了特朗普在移民議題上的表現。
-
-此外，馬斯克（Elon Musk）也與特朗普拉開了一定距離，儘管他在期中選舉中為協助共和黨候選人當選而投入的資金超過歷史上任何個人，而且他也是特朗普競選總統時最大的個人捐款者。
-
-上月在《紐約時報》活動中，這位特斯拉（Tesla）與SpaceX的多億富翁表示自己「不是MAGA」，指的是川普發起的右翼「讓美國再次偉大」（Make America Great Again）運動。「我不確定MAGA是什麼意思，」他補充道。
-
-現在，他正尋求合併特斯拉與SpaceX，這需要華盛頓的監管批准。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4ca5%2Flive%2F0dccdc90-effd-11f1-a094-5fdc692f3e33.jpg.webp&q=75"></div><p align="center"><em>2025年1月20日，普莉希拉·陳、Meta首席執行官馬克·扎克伯格、勞倫·桑切斯、商人傑夫·貝佐斯、Alphabet首席執行官桑達爾·皮查伊以及商人埃隆·馬斯克等嘉賓出席了在華盛頓特區美國國會大廈舉行的特朗普就職典禮。特朗普將開始他的第二個總統任期，成為美國第47任總統。</em></p>
-
-圖像加註文字， 祖克柏、貝佐斯和馬斯克等科技界高層出席了2025年1月舉行的特朗普的就職典禮。
-
-圖像來源， Shawn Thew-Pool/Getty Images
-
-幕後，許多科技公司正在審視近年來與特朗普的交往程度幾何，以及可能的政治後果。他們特別擔心即將由民主黨掌控的國會委員會，以及這些委員會擁有的廣泛權力——可強制高管出席質詢，並交出內部文件與通訊，深入調查公司運作。
-
-「現在有很多會議，都是為了冷靜評估企業面臨國會監督的風險，包括高管過去多常與特朗普公開互動、出席過多少場活動，以及向他捐了多少錢，」一位專門為科技公司工作的政治顧問告訴BBC。
-
-這位人士與我為本報導採訪的其他人一樣，要求匿名，因為他們未被允許對媒體發言。
-
-這位人士認為，民主黨將特別審查的一個項目是：特朗普的白宮宴會廳改建工程。白宮東翼已被拆除，取而代之的將是一座規模遠超白宮本身的建築。
-
-批評者認為，公司捐款給宴會廳改建是為了在政府中獲得影響力。
-
-這位消息人士認為，所有曾向該項目捐款的公司，其負責人「至少都會被傳召出席國會監督聽證會」。
-
-向該項目捐贈數百萬美元的公司包括蘋果、Meta、微軟、谷歌、亞馬遜、輝達，以及帕蘭提爾。
-
-以上所有公司都被要求為本報導置評。SpaceX、OpenAI與Anthropic也被要求置評——但均未回應。
-
-黃仁勳否認輝達試圖透過現金捐款博取特朗普的青睞。
-
-他告訴參議院委員會，輝達向川普的宴會廳捐贈2500萬美元（約1920萬英鎊），是公司「有幸協助升級」白宮一部分的「美麗象徵」。
-
-儘管如此，民主黨政治人物已要求這些公司保存與我所獲悉的、已規劃但尚未宣布的調查相關的記錄。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F56ba%2Flive%2F81170590-effd-11f1-99a1-253766e7ad8b.jpg.webp&q=75"></div><p align="center"><em>2024 年 10 月 27 日星期日，特斯拉公司執行長抵達美國紐約麥迪遜廣場花園，參加與美國前總統川普（圖中未顯示）的競選活動。</em></p>
-
-圖像加註文字， 馬斯克是2024年總統大選期間特朗普的堅定支持者。
-
-圖像來源， Adam Gray/Bloomberg via Getty Images
-
-上述政治顧問還補充說，許多大型科技公司內部已在進行所謂「戰情室」會議，公司高管正在規劃並演練如何回應他們認為不可避免的議員提問。
-
-「他們都被期中選舉嚇到了，當晚簡訊滿天飛，」一位與產業投資者與高管共事並社交的矽谷律師告訴BBC。
-
-他又說：「他們以為自己向特朗普的右傾轉變至少能撐四年。」
-
-事實上，這幾週以來，一位民主黨參議員的高級幕僚告訴BBC，與各家美國科技公司合作的人突然打電話來：「想約喝咖啡聊聊，或解釋他們在特朗普任內沒做的事」。
-
-這位幕僚解釋：「這些人從去年起就無視我們，或不想跟我們有任何往來」。
-
-然而，科技高管不能在未來兩年完全把注意力轉向討好民主黨，而忽略特朗普政府。
-
-「考慮到特朗普的工作風格，仍要直接找到他才能發揮影響力，」奧蒂奧向BBC解釋。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5ef9%2Flive%2F1e0ce490-eeec-11f1-99a1-253766e7ad8b.png.webp&q=75"></div><p align="center"><em>圖表以100個晶片圖示呈現AI晶片市場的營收份額。其中78個以紅色標示，代表輝達（英偉達）估計佔市場營收的78%；其餘22個以灰色標示，代表博通（Broadcom）、Marvell、AMD及其他業者合計佔22%。資料來源：IDC《半導體市場展望》（2025年4月至6月）。</em></p>
-
-但在公司戰情室中，已有人開始談論2028年總統選舉會發生什麼，兩位熟悉此類對話的人士表示。
-
-數據中心是支撐AI模型和工具運行、消耗大量水電資源的設施，也是期中選舉中備受選民關注的爭議議題。數十名民主黨人將放緩或叫停數據中心建設列為競選承諾之一。
-
-雖然特朗普仍有權否決任何關於AI安全、數據中心，甚至限制年輕人使用社交媒體的聯邦立法提案，但這項控制權有明確的到期日。
-
-我採訪的多位人士表示，幾家科技公司正開始尋找美國以外可啟動數據中心項目的地方。
-
-一家大型矽谷科技公司的領導告訴BBC，他認為這個產業很可能已失去不受約束成長的能力。或許這個現實會在明年到來，或在2028年總統選舉之後。
-
-「我正在假設，很快就會有來自公眾與政治人物的強烈壓力，說讓我們監管……所有這一切，」這位高管告訴我說。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3ad5%2Flive%2F61c9b750-effd-11f1-99a1-253766e7ad8b.jpg.webp&q=75"></div><p align="center"><em>2026年5月19日，美國總統特朗普在華盛頓特區白宮宴會廳工程的施工現場旁，向記者介紹其宴會廳建設計劃。</em></p>
-
-圖像加註文字， 特朗普的白宮宴會廳改建計畫已獲得多家科技公司的資助。
-
-圖像來源， Chip Somodevilla/Getty Images
-
-曾在奧巴馬（歐巴馬）政府任職、現領導非牟利組織負責任創新實驗室（Responsible Innovation Labs）的高拉布·班薩爾（Gaurab Bansal），將期中選舉後的民主黨形容為「一隻追上汽車的狗」，意指他們終於達成目標，卻不知道下一步該怎麼做。
-
-他預期後續會有行動，無論是透過立法還是國會監督，或兩者兼有，尤其針對AI。
-
-「這項技術將影響我們的人身安全、就業和國家安全。」他強調。
-
-但是，民主黨仍需釐清如何運用這場勝利。「那意味著不只是說『不』，」班薩爾說。
-
-隨著民主黨即將掌權，馬斯克預計將在至少一場由議員主導的公開聽證會中接受質詢，但很可能是多場，三位熟悉華盛頓當前對話的人士表示。
-
-可能的焦點主題包括他與特朗普政府的關係，以及他曾領導政府效率部（Department of Government Efficiency），該部門負責大幅裁減政府組織。
-
-預計民主黨也將調查馬斯克在烏克蘭軍方使用的星鏈（Starlink）衛星系統出現運作問題一事中扮演的角色。烏克蘭方面曾抱怨，系統的嚴重故障使該國更容易受到俄羅斯攻擊。
-
-馬斯克曾否認故意限制烏克蘭的網絡連線，但其後表示，SpaceX曾限制烏克蘭的星鏈服務，因為利用該服務發動無人機攻擊違反公司的服務條款。
-
-帕蘭提爾及其領導者艾力克斯·卡普也被圈內人士視為明年監督委員會聽證會與潛在調查幾乎確定的目標。
-
-該公司的軟體支撐移民與海關執法局（ICE）使用的主要系統，這家聯邦機構在特朗普當選後推動大規模逮捕更多移民至美國的人。
-
-一位熟悉該公司的人士表示，公司領導與顧問正積極處於「規劃模式」，準備如何回應要求帕蘭提爾高管出席的議員事實調查任務。
-
-帕蘭提爾最近也聘請了曾任民主黨參議員18年的約翰·特斯特（John Tester）擔任顧問。
-
-政治格局無疑已改變。正如這位科技公司政治顧問向BBC說的：「這些科技CEO們，明年將在華盛頓花很多時間。」
-
-本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
-
-標籤：黃仁勳、輝達（英偉達、Nvidia）、Artificial intelligence and law、唐納德·川普（唐納德·特朗普）、技術新知、科學天地、經濟、民主黨、金融財經
-
-
----
-### 中國為大學建立「官方翻牆」通道 允許訪問谷歌等網站
-
-*2026-12-21 09:53*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4f9d%2Flive%2Fb4085dd0-fdd3-11f1-ba26-2d78d80197b2.jpg.webp&q=75"></div><p align="center"><em>上海一名男子身穿印有「How can I help?（我可以怎樣幫忙？）」的上衣，看著谷歌的標誌。</em></p>
-
-中國正在向數以百萬計的大學學生和老師開放「國際學術資源訪問通道」，允許其透過校園網絡訪問谷歌（Google）、維基百科（Wikipedia）等長期在中國大陸遭屏蔽的網站。
-
-包括東南大學、南京航空航天大學在內的大學在本月發佈通知，稱學校正式向全校師生開放「國際學術資源訪問通道」，允許學生合規訪問一系列白名單上的網站。
-
-BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Google郵箱服務Gmail、Google翻譯和維基百科等網站。資源列表一欄則包括YouTube。
-
-根據多所大學發佈的通知，該服務由中國教育部管理的「中國教育和科研計算機網」（CERNET）推出。
-
-學生需要在服務覆蓋的地點連接校園網、完成實名認證、下載專用瀏覽器並通過導航頁面，才能正常使用。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F425c%2Flive%2F8b5b2f00-fd17-11f1-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>國際學術資源訪問專用通道頁面</em></p>
-
-圖像加註文字， 國際學術資源訪問專用通道頁面
-
-圖像來源， scholar.edu.cn
-
-該消息最早由《聯合早報》報道。BBC中文檢索發現，最早從今年3月起，從中國的頂尖名校到各地的職業技術學院，都紛紛發佈了類似的通知。
-
-服務提供者的數據顯示，國際學術資源訪問通道已覆蓋近千所高校，單周會話數已超過1.3億次，資源範圍覆蓋846個域名、92項導航資源。
-
-不過，這並不意味著師生可以自由訪問國際互聯網。
-
-江蘇海洋大學在11月發佈的通知中稱，該平台採用‌「站點白名單與訪問日誌留存相結合的管控方式」，為校內用戶提供「安全、合規、穩定、可追溯‌」的訪問通道。
-
-這意味著師生瀏覽了什麼網站，都可能被記錄。校方同時警告使用者不得傳輸、存儲涉密或敏感信息，不得訪問與科研教學無關的「違法有害網站」。
-
-與此同時，中國政府正在不斷加大對於VPN等「翻牆」工具的打擊力度，政府機關、官方媒體和大學近月來發佈了多篇警示公告。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4764%2Flive%2Ffed15f20-fd19-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>VPN在百度的檢索界面。</em></p>
-
-圖像加註文字， 包括YouTube、X、Facebook、Instagram在內的眾多國際社交媒體和影音網站在中國被屏蔽。
-
-中國警察網今年11月在一篇文章中稱，「部分教職工出於查閱外文資料、學術交流、獵奇等目的」而「翻牆」訪問境外網站，其行為已「觸碰法律與紀律紅線，極易造成嚴重後果，給個人事業、學校聲譽乃至國家安全帶來不可挽回的損害」。
-
-今年9月，哈爾濱工程大學對20名使用VPN訪問境外網絡的學生予以警告處分，該校屬「國防七子」高校之一。在一份聲明中，校方指他們的行為「被網絡安全監測系統記錄留存」。
-
-此外，中標記錄還顯示，一些學校正在採購建設VPN翻牆監控系統。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fddb8%2Flive%2F33ecdec0-fd18-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>中國網吧中的電腦使用者</em></p>
-
-香港科技大學社會科學部榮休教授丁學良對BBC中文表示，新平台的出現可能意味著當局正在進行新的嘗試，但允許科研人員訪問國際學術網站並非新鮮事。隨著中國與西方科技競爭加劇，一直有學者呼籲當局放寬網絡限制，以免拖慢科研步伐。
-
-據中國官方媒體報道，早在2016年的一次院士會議上，就有多名院士公開呼籲解禁部分國際學術網站。
-
-報道引述一名未具名院士的發言稱：「嚴格的網絡監管，對我們搞科研的人來講，損失是非常大的。」另一名院士則指出：「在沒有比較和認識的情況下，我們想走在世界科技發展的前面，想世界領先，我覺得是非常困難的。」
-
-丁學良說，早在多年前，中國一些頂尖大學和研究機構就已有限度地開放國際互聯網訪問，但通常只限於指定地點，並非所有辦公室、圖書館和學生宿舍都能使用。
-
-長期以來，谷歌和維基百科等網站在中國大陸遭到屏蔽。谷歌在中國大陸的訪問限制始於2002年，此後經歷多次封鎖和解禁。
-
-2010年，谷歌因不滿中國政府的網絡審查政策，停止在中國大陸提供過濾搜索服務，其搜索引擎及Gmail等服務隨後陸續遭到屏蔽。
-
-維基百科則從2004年起多次在中國大陸遭封鎖，2015年中文維基百科再次被屏蔽，2019年4月，中國大陸進一步封鎖所有語言版本的維基百科。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6ddf%2Flive%2Faa687190-fd18-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>鄭州一所大學圖書館的學習空間。</em></p>
-
-山東煙台科技學院11月宣佈開通這一通道時指出，師生在檢索國際期刊數據庫、使用開源開發平台時，普遍面臨訪問不穩定、體驗不順暢的問題，日益成為制約科研效率的現實瓶頸。
-
-丁學良認為，實際上，通過翻牆訪問境外網站的學生並不少見。他回憶，自己曾在中國大陸高校任教，討論到一些中國媒體尚未公開報道的話題時，有時會看到學生露出「會心一笑」的表情。
-
-對於這一政策趨勢的前景，丁學良持謹慎態度。「現在的網絡控制技術已經非常成熟，也非常靈活。如果在當局看來這在政治上仍然不可靠，政策也可能往回走。」
-
-目前，中國官方媒體和社交平台尚無對該消息的大規模報道和討論，不過，在海外社交平台上，有一些網民擔憂，官方推出新的學術訪問通道，是否意味著當局將進一步收緊對私人VPN的管控。
-
-還有網民諷刺道：「這就像給你關上了門之後，留了一個狗洞。」
-
-標籤：中國、教育概況、Google、技術新知、審查、科學天地
-
-
----
 ### 霍爾木茲海峽船舶襲擊密度再創新高——BBC數據分析
 
 *2026-12-22 08:47｜更新：2026-12-22 13:57｜托馬斯·科普蘭（Thomas Copeland）*
 
 據報在12月14日至20日期間，有13艘船隻在霍爾木茲海峽及波斯灣北部遇襲，其中大部分是運油輪。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6269%2Flive%2F54d3b4c0-fd44-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>一艘油輪在霍爾木茲海峽起火</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6269/live/54d3b4c0-fd44-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一艘油輪在霍爾木茲海峽起火</em></p>
 
 BBC事實查核（BBC Verify）分析英國海事貿易行動辦公室（UK Maritime Trade Operations, UKMTO）的數據發現，據報在霍爾木茲海峽（Strait of Hormuz；荷莫茲海峽）及其周邊海域遇襲的船隻數量創下新高。
 
@@ -2038,7 +2086,7 @@ BBC事實查核（BBC Verify）分析英國海事貿易行動辦公室（UK Mari
 
 他補充說：「隨着新一屆美國國會將於兩週後就職，德黑蘭很可能很快採取更大膽的行動。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7503%2Flive%2F843ed1b0-fe0f-11f1-83aa-1be806eb3ef7.png.webp&q=75"></div><p align="center"><em>兩幅地圖顯示12月14日至20日期間據報發生的13宗船隻遇襲事件的大致位置。左邊的地圖顯示波斯灣北部、沙特阿拉伯與伊朗之間發生的四宗事件，其中三宗集中在北部，一宗位於較南方。右邊的地圖顯示霍爾木茲海峽及阿曼灣周邊發生的九宗事件，其中大部分集中在阿拉伯聯合酋長國（阿聯酋）北端及伊朗海岸附近。其他事件則發生在更南面的阿聯酋和阿曼對開海域。附圖顯示這兩個區域在更廣泛地區中的位置。資料來源：英國海上貿易行動辦公室（UKMTO）</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7503/live/843ed1b0-fe0f-11f1-83aa-1be806eb3ef7.png.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>兩幅地圖顯示12月14日至20日期間據報發生的13宗船隻遇襲事件的大致位置。左邊的地圖顯示波斯灣北部、沙特阿拉伯與伊朗之間發生的四宗事件，其中三宗集中在北部，一宗位於較南方。右邊的地圖顯示霍爾木茲海峽及阿曼灣周邊發生的九宗事件，其中大部分集中在阿拉伯聯合酋長國（阿聯酋）北端及伊朗海岸附近。其他事件則發生在更南面的阿聯酋和阿曼對開海域。附圖顯示這兩個區域在更廣泛地區中的位置。資料來源：英國海上貿易行動辦公室（UKMTO）</em></p>
 
 根據海事情報公司「先鋒」（Vanguard）的資料，本週至少有三宗襲擊，以及12月至今另外至少三宗襲擊，發生在阿拉伯聯合酋長國（阿聯酋）富查伊拉市附近。
 
@@ -2046,13 +2094,13 @@ BBC事實查核（BBC Verify）分析英國海事貿易行動辦公室（UK Mari
 
 這些「穿梭」船隻沿着靠近阿曼海岸的航線通過海峽。伊朗則堅持船隻應採取另一條更靠近伊朗海岸的航線。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2c28%2Flive%2F97c969c0-fe0f-11f1-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>衛星圖片顯示，12月13日，數十艘船隻分散在阿拉伯聯合酋長國（阿聯酋）富查伊拉對開的阿曼灣海域。多艘船隻以白色圓圈標示，其中一組由三艘船隻組成的船隊在局部放大圖中顯示，以說明船對船轉運的情況。圖片左側可見富查伊拉的海岸線及港口設施，另有一幅小型附圖顯示富查伊拉位於霍爾木茲海峽附近、與伊朗隔海相望的位置。資料來源：哥白尼哨兵2號衛星（Copernicus Sentinel-2）</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2c28/live/97c969c0-fe0f-11f1-857b-116d6e26972c.png.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>衛星圖片顯示，12月13日，數十艘船隻分散在阿拉伯聯合酋長國（阿聯酋）富查伊拉對開的阿曼灣海域。多艘船隻以白色圓圈標示，其中一組由三艘船隻組成的船隊在局部放大圖中顯示，以說明船對船轉運的情況。圖片左側可見富查伊拉的海岸線及港口設施，另有一幅小型附圖顯示富查伊拉位於霍爾木茲海峽附近、與伊朗隔海相望的位置。資料來源：哥白尼哨兵2號衛星（Copernicus Sentinel-2）</em></p>
 
 伊朗伊斯蘭革命衛隊海軍上星期五（12月18日）警告，進行「未經授權」船對船轉運的船隻，將受到「不受任何限制」的監視。
 
 根據 Vanguard 的資料，油輪 Mooni 號於12月16日在富查伊拉（Fujairah）對開的船對船轉運區域錨泊期間遭無人機擊中。經核實的影片顯示，船員在船上奮力撲救火災，其後獲另一艘船隻救起。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F43b7%2Flive%2F8e5d5c90-fd45-11f1-b462-6bbda1ac84cb.png.webp&q=75"></div><p align="center"><em>兩張圖片顯示一艘大型油輪在海上起火。左邊的圖片中，一名戴着黃色安全帽的船員手持水喉，向船隻甲板上冒出火焰和濃煙的位置噴水。右邊的圖片從海面上以較廣角度拍攝油輪，可見船隻後部冒出大量黑色濃煙。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/43b7/live/8e5d5c90-fd45-11f1-b462-6bbda1ac84cb.png.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>兩張圖片顯示一艘大型油輪在海上起火。左邊的圖片中，一名戴着黃色安全帽的船員手持水喉，向船隻甲板上冒出火焰和濃煙的位置噴水。右邊的圖片從海面上以較廣角度拍攝油輪，可見船隻後部冒出大量黑色濃煙。</em></p>
 
 圖像加註文字， 經核實的影片顯示，油輪Mooni號在富查伊拉對開海域遇襲後起火。
 
@@ -2066,7 +2114,7 @@ Vanguard 的資料顯示，除了霍爾木茲海峽及其周邊海域的船隻�
 
 儘管伊朗發動襲擊，這個數字仍相當於戰前平均運輸量的約68%，僅略低於前一個月的水平。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe626%2Flive%2Fa492ba80-fe0f-11f1-b462-6bbda1ac84cb.png.webp&q=75"></div><p align="center"><em>面積圖顯示2026年8月至12月期間，經霍爾木茲海峽運輸的原油量的七天移動平均值，以每日百萬桶為單位。原油運輸量從8月初的每日約600萬桶上升至9月底和11月初的高峰，達每日1,500萬至1,600萬桶，其後出現波動，並於12月中旬跌至每日約800萬桶。在整段期間，原油運輸量均低於戰前每日約1,700萬桶的平均水平，圖中以紅色虛線標示。資料來源：Kpler，2026年12月17日</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e626/live/a492ba80-fe0f-11f1-b462-6bbda1ac84cb.png.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>面積圖顯示2026年8月至12月期間，經霍爾木茲海峽運輸的原油量的七天移動平均值，以每日百萬桶為單位。原油運輸量從8月初的每日約600萬桶上升至9月底和11月初的高峰，達每日1,500萬至1,600萬桶，其後出現波動，並於12月中旬跌至每日約800萬桶。在整段期間，原油運輸量均低於戰前每日約1,700萬桶的平均水平，圖中以紅色虛線標示。資料來源：Kpler，2026年12月17日</em></p>
 
 這個數字並不包括伊朗的石油出口。由於美國封鎖伊朗港口，該國的石油出口已完全停頓。
 
@@ -2086,7 +2134,7 @@ Kpler 原油分析主管霍馬雲·法拉克沙希（Homayoun Falakshahi）表�
 
 圖像製作：湯姆·希爾（Tom Shiel）、約翰·沃爾頓（John Walton）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe14e%2Flive%2F02f90bd0-fd46-11f1-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>BBC事實查核（BBC Verify）品牌橫幅</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e14e/live/02f90bd0-fd46-11f1-857b-116d6e26972c.png.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>BBC事實查核（BBC Verify）品牌橫幅</em></p>
 
 本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊 。
 
@@ -2100,7 +2148,7 @@ Kpler 原油分析主管霍馬雲·法拉克沙希（Homayoun Falakshahi）表�
 
 中國的《三角洲行動》玩家付費聘請非洲年輕玩家，代替他們完成遊戲中枯燥乏味的部分。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F2d3a%2Flive%2F3bbbb5b0-f429-11f1-8195-9b194497d3ab.png.webp&q=75"></div><p align="center"><em>肯尼亞一群年輕男子圍坐在白色桌子旁，使用手機或手提電腦玩遊戲。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/2d3a/live/3bbbb5b0-f429-11f1-8195-9b194497d3ab.png.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>肯尼亞一群年輕男子圍坐在白色桌子旁，使用手機或手提電腦玩遊戲。</em></p>
 
 警告：本文包含部分讀者可能感到冒犯的內容。
 
@@ -2118,7 +2166,7 @@ Kpler 原油分析主管霍馬雲·法拉克沙希（Homayoun Falakshahi）表�
 
 「這很繁瑣，」來自中國中部湖北省的曹先昌說。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F46ed%2Flive%2F852d9b40-f9ed-11f1-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>一名戴著黑色針織帽、身穿灰色連帽上衣的年輕男子面向鏡頭微笑，身後是一間設有雙層床的室內遊戲工作室。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/46ed/live/852d9b40-f9ed-11f1-857b-116d6e26972c.png.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一名戴著黑色針織帽、身穿灰色連帽上衣的年輕男子面向鏡頭微笑，身後是一間設有雙層床的室內遊戲工作室。</em></p>
 
 圖像加註文字， 羅伯特·伊薩博克是肯尼亞大學生和玩家，他說他白天上課，晚上打遊戲，收入可觀。
 
@@ -2134,11 +2182,11 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 過去，面向中國玩家的代跑刀業務大多設在中國境內。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fde30%2Flive%2F0b4bd940-f42a-11f1-a177-cdd300155b36.png.webp&q=75"></div><p align="center"><em>特寫鏡頭顯示，一雙手握着手機，部分手指套着黑色遊戲指套。手機螢幕上顯示《三角洲行動》的遊戲畫面，一名玩家正望向一條種有棕櫚樹的街道。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/de30/live/0b4bd940-f42a-11f1-a177-cdd300155b36.png.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>特寫鏡頭顯示，一雙手握着手機，部分手指套着黑色遊戲指套。手機螢幕上顯示《三角洲行動》的遊戲畫面，一名玩家正望向一條種有棕櫚樹的街道。</em></p>
 
 圖像加註文字， 肯尼亞的遊戲玩家受僱為中國的《三角洲行動》玩家搜集武器和護甲。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pttggw.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 中國玩家僱傭非洲年輕人成為遊戲代練？</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pttggw.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 中國玩家僱傭非洲年輕人成為遊戲代練？</em></p>
 
 內羅畢遊戲工作室的老闆郭鵬表示，他去年在中國創辦了第一家跑刀工作室，但面臨極其激烈的競爭。
 
@@ -2152,7 +2200,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 後來，他以一家機械設備供應公司高管的身份移居肯尼亞，才意識到可以在當地設立跑刀工作室，按當地薪資水平聘請員工，從而以更低的價格與中國同行競爭。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc8bb%2Flive%2F66ab6fc0-f9ee-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>一名短髮男子身穿白色上衣及黑色外套，在建築工地自拍。身後有大型鑽孔機械設備，左側一名戴黃色安全帽的工人坐在泥土堆旁。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c8bb/live/66ab6fc0-f9ee-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一名短髮男子身穿白色上衣及黑色外套，在建築工地自拍。身後有大型鑽孔機械設備，左側一名戴黃色安全帽的工人坐在泥土堆旁。</em></p>
 
 圖像加註文字， 遊戲工作室老闆郭鵬說，肯尼亞的人力成本比中國的低10%到20%。
 
@@ -2178,7 +2226,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 「隨着年紀增長，我將無法再與這些年輕人競爭，所以我預計自己未來五年還會繼續做這份工作。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F967b%2Flive%2Faf9a2000-fa2a-11f1-b462-6bbda1ac84cb.png.webp&q=75"></div><p align="center"><em>一張非洲熱力地圖，顯示哪些國家曾有中國企業經營「跑刀」業務，包括安哥拉、剛果布、埃塞俄比亞、肯尼亞、馬達加斯加、莫桑比克、尼日利亞、盧旺達及烏干達。其中馬達加斯加的相關企業數量最多，其次是尼日利亞。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/967b/live/af9a2000-fa2a-11f1-b462-6bbda1ac84cb.png.webp?w=800&ssl=1&quality=1"></div><p align="center"><em>一張非洲熱力地圖，顯示哪些國家曾有中國企業經營「跑刀」業務，包括安哥拉、剛果布、埃塞俄比亞、肯尼亞、馬達加斯加、莫桑比克、尼日利亞、盧旺達及烏干達。其中馬達加斯加的相關企業數量最多，其次是尼日利亞。</em></p>
 
 贊比亞音樂人兼內容創作者韋維·盧（Wavey Lu）曾在首都盧薩卡的一家中國跑刀工作室工作。他表示，自己最初是一名跑刀玩家，後來獲晉升，負責培訓新員工如何玩這款遊戲。
 
@@ -2206,7 +2254,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 郭鵬表示，他看到過很多這類內容，並認為在中國經濟停滯、其他工作室競爭激烈的背景下，發布這些影片的人是試圖藉此招攬生意。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff4d6%2Flive%2Fac72b9a0-f96c-11f1-a177-cdd300155b36.jpg.webp&q=75"></div><p align="center"><em>兩名身穿黑色上衣、戴着眼鏡的人圍着另一名戴太陽眼鏡、正準備將雞蛋打進口中的人。他們的臉部均已經過模糊處理。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f4d6/live/ac72b9a0-f96c-11f1-a177-cdd300155b36.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>兩名身穿黑色上衣、戴着眼鏡的人圍着另一名戴太陽眼鏡、正準備將雞蛋打進口中的人。他們的臉部均已經過模糊處理。</em></p>
 
 圖像加註文字， 部分工作室在社交媒體上發布影片，展示員工因表現「不達標」而受到懲罰。圖中一名員工被迫吃生雞蛋。
 
@@ -2235,78 +2283,6 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 本文原以英文撰寫，我們使用了人工智能協助翻譯，並由BBC記者在發佈前進行審核。 了解更多關於我們如何使用人工智能的資訊。
 
 標籤：非洲、中國、電子遊戲、肯亞、尼日利亞、就業、互聯網、族群、人權、種族主義
-
-
----
-### 中東呼吸綜合徵（MERS）新疆報告三病例一人死亡 我們都知道甚麼
-
-*2026-12-21 10:45｜更新：2026-12-21 10:45*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F8523%2Flive%2Fa9b01280-fd22-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>烏魯木齊一景（資料圖片）</em></p>
-
-圖像加註文字， 新疆病例讓中國 MERS 歷史總確診患者人數增至四人。
-
-圖像來源， China News Service
-
-聯合國世界衛生組織（WHO）確認中國報告三例發生在新疆烏魯木齊的中東呼吸綜合徵（MERS）確診病例，其中一人死亡，是2015年中國報告首例病例以來首次。
-
-世衛組織星期天（12月20日）表示，據中方通報，患者年齡在50至80餘歲之間，分別在11月中旬至下旬發病求醫，其中一名70多歲女性至12月初不治。
-
-官方並未說明新一批病例是否屬於本地感染，但世衛指出，三名患者在14天潛伏期內未曾離開烏魯木齊。中國當局目前並未發現三例病例有流行病學關聯。
-
-MERS與新冠病毒病（COVID-19）和「嚴重急性呼吸綜合症」（SARS；非典／沙士／薩斯）均為冠狀病毒引起的呼吸道疾病，病死率約37%；超過80%病例來自阿拉伯半島。
-
-12月18日，新疆烏魯木齊市疾病預防控制中心公佈三例 MERS 病例，分別為一名54歲男性、一名79歲女性和一名83歲女性。其中79歲女性經搶救無效死亡。
-
-烏魯木齊疾控中心公告稱 ，當地自11月30日起先後發現三名「原因不明肺炎」患者，「由國家、自治區、烏魯木齊市專家組診斷，12月17日，確診為中東呼吸綜合徵」。
-
-世衛組織20日的疫情通報稱 ，50多歲男患者早於11月21日入院，入院前九天開始出現寒顫和肌肉疼痛症狀，並在症狀出現六天後發燒和咳嗽。他目前已經康復。
-
-至於80多歲的女患者則是在11月17日因發燒、咳嗽等症狀住院，她目前情況已有好轉，但仍然留醫。
-
-另一名70多歲的女患者11月19日因發燒和咳嗽症狀住院，27日病情惡化，12月2日因多重器官衰竭不治去世。檢測顯示其病毒與2025年12月從哈薩克駱駝中發現的 MERS 病毒序列具有99.87%的遺傳相似性。
-
-世衛通報指出，三名患者均有基礎慢性疾病，其中兩名女患者由同一家醫院收治，但處於不同樓層。世衛與烏魯木齊市的通報均未提及三名患者具體由哪家醫院收治，但說明了各病例密切接觸者的監測情況。
-
-世衛指出，三名患者在出現症狀前14天均無外遊紀錄，一直在烏魯木齊市，也尚未發現三人之間有任何直接流行病學關聯。
-
-直到是次病例出現之前，中國大陸只曾在2015年通報過一例輸入性 MERS 病例，而該病例與當時韓國的疫情有關。
-
-世衛組織目前將 MERS 的全球風險評估為中等，該組織稱將根據中國的調查結果更新評估。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp08f5961.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 韓國從MERS學到什麼？</em></p>
-
-從微博所見，新疆出現 MERS 病例的消息並未引起大量討論，但一些地方衛生部門分別發佈了預防資訊。
-
-其中， 四川省政府星期天晚間發佈「健康提示」 ，要求居民從疫情發生地區回國後兩星期內，如出現發熱、咳嗽、氣促等症狀，應及時佩戴口罩到正規醫療機構發熱門診就診，並主動告知旅行史、駱駝及駱駝產品接觸史。
-
-像北京市朝陽區疾控中心的 微信公眾號文章 則呼籲民眾不要進食未經煮熟的駱駝肉和生駝乳。
-
-香港與澳門未就最新疫情有任何表態。BBC中文已分別向香港特區衛生署與澳門特區新聞局尋求置評。
-
-台灣衛生福利部疾病管制署 則在星期六（19日）宣佈 對新疆 MERS 國際旅遊疫情建議等級提升至第一級「注意」。
-
-疾管署呼籲台灣醫療院所提高警覺，加強詢問就醫民眾之旅遊史、職業別、接觸史及群聚情形。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5c29%2Flive%2Fe2fbe370-fd22-11f1-adc9-23e6e114da34.jpg.webp&q=75"></div><p align="center"><em>MERS病毒影像（資料圖片）</em></p>
-
-圖像來源， National Institute for Allergy and Infectious Diseases/Reuters
-
-MERS 是在2012年於沙特阿拉伯和約旦首次被發現。世衛指出，MERS 與新冠病毒病和SARS 均屬於更大規模的冠狀病毒家族。
-
-駱駝是病毒的主要宿主，但病毒不會對駱駝致病。
-
-人類感染 MERS 病毒並且發病之後，會出現包括發燒、咳嗽、呼吸急促等呼吸系統症狀，也有可能出現胃腸方面的病症，例如腹瀉、絞痛等等。
-
-自2012年首次發現至今，世衛共錄得全球超過2600例 MERS 實驗室確診病例，84%來自阿拉伯半島。世衛稱：「自2020年以來一直有零星病例報告；它們集中在阿拉伯半島，尤其是沙特阿拉伯。」
-
-MERS 迄今最大規模的一次爆發是2015年5月在韓國的疫情，合共186人受感染，其中38人死亡。
-
-目前仍未有專門藥物或疫苗應付 MERS，但世衛組織指出：「由於加強了監測、呼吸道患者分診以及感染預防和控制，人際間傳播已大大減少。」
-
-作為預防，世衛組織建議民眾在接觸動物及其產品之前和之後洗手，並避免接觸生病的動物。駝肉和駝奶在經煮熟後可以食用，但患重症風險較大的人應避免與駱駝接觸、處理或飲用生駝奶或接觸駝尿，或食用未正確熟製的駝肉。
-
-標籤：中國、世界衛生組織（WHO)、新疆、健康衛生、中東
 
 
 ---

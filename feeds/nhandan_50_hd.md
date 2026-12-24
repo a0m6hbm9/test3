@@ -74,7 +74,7 @@ FinSuccess投资股份公司总经理阮成忠认为，越南正迈向高增长�
 
 *2026-12-23 22:12｜更新：2026-12-23 22:48｜Nhan Dan Online*
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo0KIkHwiMdrCxdPgiUjXA79HkO3i02eaoDnB-9VyY4dbg/01-8761.jpg.webp"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo0KIkHwiMdrCxdPgiUjXA79HkO3i02eaoDnB-9VyY4dbg/01-8761.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 日本强调将积极配合并支持越南成功举办2027越南APEC年。日方在12月23日下午于胡志明市举行的第二次越日外交和国防副部长级对话（2+2对话）上作出上述表态。
 
@@ -126,7 +126,7 @@ FinSuccess投资股份公司总经理阮成忠认为，越南正迈向高增长�
 
 12月23日下午，越共中央总书记、国家主席苏林在河内主持召开越共中央完善法律制度指导委员会第二次会议。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/4yZlAlrMy2Gm6Qo2izIyx31hDci16TexqttdXuCfSXkFeecdR-7f9ozPls6mHZSrJ_qCQ0WvAxDacU64z4HPug/dsc-7946.jpg.avif"></div><p align="center"><em>越南政府总理黎明兴和各位代表出席会议。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/4yZlAlrMy2Gm6Qo2izIyx31hDci16TexqttdXuCfSXkFeecdR-7f9ozPls6mHZSrJ_qCQ0WvAxDacU64z4HPug/dsc-7946.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴和各位代表出席会议。</em></p>
 
 越南政府总理黎明兴出席监察部门2026年工作总结暨2027年任务部署会议【组图】
 
@@ -280,7 +280,7 @@ FinSuccess投资股份公司总经理阮成忠认为，越南正迈向高增长�
 
 与此同时，关于建设海洋强国的第20号决议提出，到2030年将全国物流成本降至占国内生产总值（GDP）的12%以下。《2025—2035年越南物流服务发展战略和展望至2050年》明确将谅山—河内经济走廊及北部边境各经济走廊列为重点发展区域。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXL59Cy-49bY3iyHacj-cy4/ls7.jpg.avif"></div><p align="center"><em>ls7.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXL59Cy-49bY3iyHacj-cy4/ls7.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>ls7.jpg</em></p>
 
 谅山省委常委会各位委员。（国达 摄）
 
@@ -312,7 +312,7 @@ GFS集团总经理阮红幸在论坛上交流时表示，集团关注在谅山�
 
 她指出，必须从单纯利用口岸优势和发展物流服务的思维大力转向建设国家物流能力，并与《2025—2035年越南物流服务发展战略和展望至2050年》、越共中央总书记、国家主席苏林的指导精神，以及关于建设海洋强国的第20号决议等重大方向相结合，形成跨区域联动的共振效应。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXeXw7464kQRVTX39utH1pR/ls13.jpg.avif"></div><p align="center"><em>ls13.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXeXw7464kQRVTX39utH1pR/ls13.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>ls13.jpg</em></p>
 
 政府副总理范氏清茶在论坛上发表指导性讲话。（国达 摄）
 
@@ -388,7 +388,7 @@ GFS集团总经理阮红幸在论坛上交流时表示，集团关注在谅山�
 
 应泰国总理阿努廷·参威拉军邀请，越共中央总书记、国家主席苏林夫人吴芳璃于2026年12月21日至23日作为泰国皇家政府贵宾访问泰国，适逢越泰建交50周年（1976—2026年）。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo0g907am_roIwdUrsm8BwOxHkO3i02eaoDnB-9VyY4dbg/01-1363.jpg.webp"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo0g907am_roIwdUrsm8BwOxHkO3i02eaoDnB-9VyY4dbg/01-1363.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 据越通社驻曼谷记者报道，访问期间，吴芳璃夫人与泰国总理夫人塔纳农·参威拉军共同出席“遗产之丝：编织友谊”时装展演和“越南河粉：遗产之旅”美食节，并于12月21日晚出席“越南文化日”活动开幕式，12月23日共同参观泰国国家博物馆。一系列文化交流活动增进了两国人民的相互了解和友好情谊，推动越泰全面战略伙伴关系不断深化。
 
@@ -492,7 +492,7 @@ GFS集团总经理阮红幸在论坛上交流时表示，集团关注在谅山�
 
 各位代表出席大会。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG8yGU3UpPKR3I2eFVu82ba3pCk1RNfCdzf9gd5gFU7d6Q/261223hnb09.png.avif"></div><p align="center"><em>261223hnb09.png</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG8yGU3UpPKR3I2eFVu82ba3pCk1RNfCdzf9gd5gFU7d6Q/261223hnb09.png.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>261223hnb09.png</em></p>
 
 越共中央政治局委员、中央书记处书记、中央宣教部部长郑文决在会上发表指导性讲话。
 
@@ -512,7 +512,7 @@ GFS集团总经理阮红幸在论坛上交流时表示，集团关注在谅山�
 
 新一届越南新闻工作者协会主席黎国明同与会代表合影。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG8rz5V7Ik9H6UB6_ieKNmKZpCk1RNfCdzf9gd5gFU7d6Q/261223hnb14.png.avif"></div><p align="center"><em>261223hnb14.png</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG8rz5V7Ik9H6UB6_ieKNmKZpCk1RNfCdzf9gd5gFU7d6Q/261223hnb14.png.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>261223hnb14.png</em></p>
 
 新一届越南新闻工作者协会主席黎国明同与会代表合影。
 
@@ -610,9 +610,9 @@ GFS集团总经理阮红幸在论坛上交流时表示，集团关注在谅山�
 
 12月21日下午，越共中央总书记、国家主席苏林在党中央总部会见了率领中国共产党代表团对越南进行工作访问的中共中央政治局常委、中国人民政治协商会议全国委员会主席王沪宁。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FOgLxTpbmDf3udri1H4m_KusuzfmdVZRfdo72FCpJI0VApAZYnIjqhU5x7kUxKAuS%2F1-6844.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/4yZlAlrMy2Gm6Qo2izIyx9kREVdR9JUWXkcP5chg7czyQCf_TSWn4CQ4lo2lCz5F/01-5584.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>越共中央总书记、国家主席苏林主持召开越共中央完善法律制度指导委员会第二次会议。</em></p>
 
-越共中央政治局委员、中央书记处常务书记陈锦秀出席胡志明国家政治学院2027年工作任务部署会议【组图】
+越共中央总书记、国家主席苏林主持召开越共中央完善法律制度指导委员会第二次会议【组图】
 
 標籤：越南、中国、越中关系、越共中央总书记、越南国家主席、苏林、中国全国政协主席、王沪宁、'越南、王沪宁'
 
@@ -778,7 +778,7 @@ GFS集团总经理阮红幸在论坛上交流时表示，集团关注在谅山�
 
 参与活动的阮海燕小朋友表示，她喜欢所有活动，尤其是儿童游戏。她认为，此次活动为越南和捷克儿童创造了相聚交流的机会，让他们相互了解捷克的圣诞节文化和越南文化。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/jlPS-3Jkkj99Rrn0wfWCeF_Ksr8-i4gQkgBauu9hxNDxcbx8JKZUqCEow_0szO7N/6.jpg.avif"></div><p align="center"><em>越南儿童在文艺演出中展示才艺。（主办方 供图）</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/jlPS-3Jkkj99Rrn0wfWCeF_Ksr8-i4gQkgBauu9hxNDxcbx8JKZUqCEow_0szO7N/6.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南儿童在文艺演出中展示才艺。（主办方 供图）</em></p>
 
 Phương Phan Spa企业代表潘氏明芳女士也表达了相同的感受。她认为，活动营造了亲切友好的氛围，儿童与成年人、越南人与捷克人之间没有隔阂，是一项适合不同年龄群体参与、具有积极意义的交流活动。
 

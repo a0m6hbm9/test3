@@ -1,3 +1,55 @@
+### 雪州29地点列溢流高风险区 水利局备妥砂袋水泵迎战大潮
+
+*2026-12-24 01:20｜Nadhirah Fattah*
+
+雪州水利灌溉局备妥砂袋、重型机械与移动水泵，应对24至27日大潮期间29个高风险地点的溢流风险。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/1a1eb945a28ef66aea51f87a2083e3ab.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州29地点列溢流高风险区 水利局备妥砂袋水泵迎战大潮</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/3f51d058030cc4f512b1b669e35456b8.png?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ff2c0c51e2b12042ba4d138f7b67abad.png?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/10/c9a41b83371c6f9b4afffcd69769e307.jpg?w=800&ssl=1&quality=75"></div>
+
+（莎阿南24日讯）雪兰莪水利灌溉局（JPS）已备妥砂袋、重型机械及移动水泵，以应对本月24日至27日大潮期间可能发生的溢流或 防潮堤 损坏。
+
+该局根据各县报告指出，雪州目前仍有29个地点被列为溢流或水灾高风险区，分布在沙白安南、瓜拉雪兰莪、巴生、瓜拉冷岳及雪邦5个县。
+
+一旦 防潮堤 或河堤发生溢流或受损，该局将立即展开临时抢修，防止水流向周边地区扩散。
+
+当局向《雪兰莪媒体》表示，抢修措施包括铺设砂袋作为临时屏障，并出动机械封堵及填补受损堤段，随后再开展永久修复工程。
+
+这些砂袋为土工织物制成的大型袋体，通常填装沙土，用作临时挡水设施，有助于减缓侵蚀并保护 防潮堤 结构。
+
+当局也已调派移动水泵，协助排走溢流造成的积水。所有水泵均定期保养，确保处于良好状态，随时可投入使用。
+
+整体而言，雪州沿海地区的 防潮堤 与河堤状况目前仍受控。
+
+各县水利灌溉局已指派负责官员巡查及定期检查 防潮堤 ，以便及早发现结构损坏或潜在隐患。
+
+除了例行巡查，官员也会与当地居民保持联系，及时掌握 防潮堤 状况变化或初期损坏的第一手信息。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/8918e871738e2d6546727b969aca9d2f.jpg?w=800&ssl=1&quality=75"></div>
+
+当局指出，一旦发现损坏，官员便会即时通报，以便根据受损程度展开抢修或采取缓解措施。当局补充，将根据评估确认的结构弱点，决定采取修复或加固措施，并按技术需求优先处理风险较高的地段。
+
+雪兰莪州务大臣 阿米鲁丁 本月18日曾透露，当局将加强监测雪州水利灌溉局于2023年观测确认的35个沿海淹水高风险点，为大潮做好准备。
+
+另一方面， 巴生县灾难管理委员会 指出，巴生港口站的海平面预计于25日达到5.1米的峰值，26日及27日则料维持在4.9米至5米的高位。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/10/8761fa09a63545f805d57acab1ddd357.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>巴生明日起迎新一波大涨潮 最高水位达5.1米</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/fec35b61f58177b0936527a230f3ca3d.png?w=800&ssl=1&quality=75"></div><p align="center"><em>专家预警：满月叠加豪雨 恐引发复合型洪灾</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/c2ff1984737cb14d7e6a8aab7d32ab72.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>巴生水灾热点减至13处 当局加强清沟防范大涨潮</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e19d52bad688ec1430f4a5a63c99ab55.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>大涨潮24日来袭 雪州加强监控35个沿海高风险区</em></p>
+
+標籤：大涨潮、堤坝、水利灌溉局
+
+
+---
 ### 奥尔河上游河道须拓宽加深 古纳拉促水利局尽快行动
 
 *2026-12-24 00:00｜Amni Harith Badrul Hisyam*
@@ -162,7 +214,7 @@ MPKL通过脸书发文指出，该系统涵盖根据1984年统一建筑条例（
 
 以为没人看到？瓜冷市会追查非法倾倒垃圾至住家
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fa53ffc69a6384363baadbe619829b1ef.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/a53ffc69a6384363baadbe619829b1ef.jpg?w=800&ssl=1&quality=75"></div>
 
 绍嘉娜太子城道路下沉 市议会封锁受影响区域保安全
 
@@ -222,7 +274,7 @@ Siti Rohaizah Zainal
 
 以为没人看到？瓜冷市会追查非法倾倒垃圾至住家
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fa53ffc69a6384363baadbe619829b1ef.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/a53ffc69a6384363baadbe619829b1ef.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：士都河、瓜拉冷岳、水灾
 
@@ -232,7 +284,7 @@ Siti Rohaizah Zainal
 
 *2026-12-23 11:48｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2Fd51160190a84d4c5051f8121a7eb7f83.jpg&q=75"></div><p align="center"><em>雪州4县雷雨警报 持续至晚上9时</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/d51160190a84d4c5051f8121a7eb7f83.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州4县雷雨警报 持续至晚上9时</em></p>
 
 （莎阿南23日讯）雪兰莪四个县区预计将出现雷雨及强风，警报持续至今晚9时。
 
@@ -300,7 +352,7 @@ BUDI Diesel方面，政府承担每公升2.12令吉补贴，相当于无补贴�
 
 *2026-12-23 11:34｜马新社*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/02/b63297026bc7de3f950a798f65519090.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>反贪会与半岛森林局加强合作 遏制森林资源管理纰漏和贪污</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F02%2Fb63297026bc7de3f950a798f65519090.jpg&q=75"></div><p align="center"><em>反贪会与半岛森林局加强合作 遏制森林资源管理纰漏和贪污</em></p>
 
 （布城23日讯）反贪污委员会和大马半岛森林局（JPSM）在情报及执法方面加强战略合作，以遏制国家森林资源管理中的纰漏和贪污现象。
 
@@ -322,7 +374,7 @@ BUDI Diesel方面，政府承担每公升2.12令吉补贴，相当于无补贴�
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/384520f0f4dbcfb404a07ac1959c1b9c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>依斯迈沙比里被控未申报资产 辩方将入禀高庭申请撤销控状</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/77813324a80255bb85d7a12627a92032.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>税收局贪污案报告完成 查KWAP投资资金在印尼的流向</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F77813324a80255bb85d7a12627a92032.jpg&q=75"></div><p align="center"><em>税收局贪污案报告完成 查KWAP投资资金在印尼的流向</em></p>
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/53b0f05a7b952ee5822ad4521944f216.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>隆雪华堂千元更新地契案 反贪会查无滥权证据列NFA</em></p>
 
@@ -336,7 +388,7 @@ BUDI Diesel方面，政府承担每公升2.12令吉补贴，相当于无补贴�
 
 *2026-12-23 11:19｜马新社*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2018%2F11%2F6e96300679add9f91f1db65880d8a4ce.jpg&q=75"></div><p align="center"><em>辞职部长可进办公室收拾物品 首相署：须遵守安全管控程序</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2018/11/6e96300679add9f91f1db65880d8a4ce.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>辞职部长可进办公室收拾物品 首相署：须遵守安全管控程序</em></p>
 
 （布城23日讯）首相署指出，辞职的正副部长获准进入各自办公室，收拾及取回个人物品，但必须遵守政府所制定的安全管控程序。
 
@@ -354,19 +406,19 @@ BUDI Diesel方面，政府承担每公升2.12令吉补贴，相当于无补贴�
 
 全国网络安全事件5918宗 超越去年全年5837宗
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F8a0d5fa3070a83ed55077b25873395a9.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/8a0d5fa3070a83ed55077b25873395a9.png?w=800&ssl=1&quality=75"></div>
 
 公共投诉局解决逾2万宗投诉 总监：投诉处理不超过90天
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fa1b72bad3e52212107baf95fb15b6807.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/a1b72bad3e52212107baf95fb15b6807.png?w=800&ssl=1&quality=75"></div>
 
 慕斯达法：不分朝野按需拨款 反对党66选区获批4.51亿
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F48daca428863fb39ecd8a7a5beb0e37c.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/48daca428863fb39ecd8a7a5beb0e37c.png?w=800&ssl=1&quality=75"></div>
 
 律检分权需修宪修订21法律 阿莎丽娜：或需一年才落实
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2Fd5fe5114181040e6d77f2d3c5bd18655.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/d5fe5114181040e6d77f2d3c5bd18655.webp?w=800&ssl=1&quality=75"></div>
 
 標籤：首相署、辞职、国阵总辞
 
@@ -378,9 +430,9 @@ BUDI Diesel方面，政府承担每公升2.12令吉补贴，相当于无补贴�
 
 卡立诺丁指大马有望全额取回NSM采购款项，谈判进入最后阶段；他也将于明日向首相呈辞。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F9d5a8872c9c4e8f51c1b41d407bca624.jpg&q=75"></div><p align="center"><em>NSM采购款有望全数收回 卡立诺丁：谈判近尾声</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/9d5a8872c9c4e8f51c1b41d407bca624.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>NSM采购款有望全数收回 卡立诺丁：谈判近尾声</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F78fea3e165661c5db2f9054b97f890f3.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/78fea3e165661c5db2f9054b97f890f3.png?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡23日讯）国防部长卡立诺丁指出，我国有望全额收回此前为采购海军打击导弹（NSM）系统而支付给一家挪威公司的款项，目前双方谈判已进入最后阶段。
 
@@ -412,11 +464,11 @@ BUDI Diesel方面，政府承担每公升2.12令吉补贴，相当于无补贴�
 
 卡立诺丁说，重点是国阵部长响应党的指示，向首相提呈辞职信。接下来会发生什么，就有待观察，目前局势还不明朗。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F06%2F45e7ec1e0a5a6a9deabf1a6fb565a467.jpg&q=75"></div><p align="center"><em>传召国防部解说挪威撤证风波 公账会：机场报告622呈国会</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2023/06/45e7ec1e0a5a6a9deabf1a6fb565a467.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>传召国防部解说挪威撤证风波 公账会：机场报告622呈国会</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2Ff3dab06b63a61e1f54ffb3cfa1fc9bd3.jpg&q=75"></div><p align="center"><em>挪威防长就撤销大马导弹出口准证致歉</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/f3dab06b63a61e1f54ffb3cfa1fc9bd3.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>挪威防长就撤销大马导弹出口准证致歉</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2Fa7ef560c90140ac086671e45df24c933.webp&q=75"></div><p align="center"><em>NSM导弹出口准证被撤销 国防部向挪威公司追讨10亿</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/a7ef560c90140ac086671e45df24c933.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>NSM导弹出口准证被撤销 国防部向挪威公司追讨10亿</em></p>
 
 標籤：卡立诺丁、NSM、挪威、导弹
 
@@ -428,9 +480,9 @@ BUDI Diesel方面，政府承担每公升2.12令吉补贴，相当于无补贴�
 
 教育总监莫哈末阿占指出，教育部开发的时间表编排系统将免费供学校选用，作为商业软件替代方案，系统已进入试点筹备阶段。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F3efb778793719f27bd0008cc1689e630.jpg&q=75"></div><p align="center"><em>教育部开发时间表编排系统 免费供学校选用替代商业软件</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/3efb778793719f27bd0008cc1689e630.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>教育部开发时间表编排系统 免费供学校选用替代商业软件</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F9f3cc7a411f479e8900ffbf56a39147f.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/9f3cc7a411f479e8900ffbf56a39147f.png?w=800&ssl=1&quality=75"></div>
 
 （莎阿南23日讯）全国学校未来将增添一项免费选择，可采用教育部正在开发的时间表编排系统，作为商业软件的替代方案。
 
@@ -454,13 +506,13 @@ BUDI Diesel方面，政府承担每公升2.12令吉补贴，相当于无补贴�
 
 他指出，系统虽能协助生成时间表，校方仍须进行复核，确保编排符合课程纲要要求，且不会影响各科目的教学时数分配。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F11%2F295010f769edac985a14453df8fcbc04.jpg&q=75"></div><p align="center"><em>万宜选区增建4所学校 各项目进展不一</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2023/11/295010f769edac985a14453df8fcbc04.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>万宜选区增建4所学校 各项目进展不一</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F3766a5a87879cceddd4e2e805989cdd2.jpg&q=75"></div><p align="center"><em>99.5%教育部旗下学校获4G网络覆盖</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/3766a5a87879cceddd4e2e805989cdd2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>99.5%教育部旗下学校获4G网络覆盖</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F4639443f83b4572d0b50798ea369e35c.webp&q=75"></div><p align="center"><em>网传招聘2万新教师海报 教育部澄清伪造勿扫二维码</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/4639443f83b4572d0b50798ea369e35c.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>网传招聘2万新教师海报 教育部澄清伪造勿扫二维码</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F7aedb590004107ea97c6e105a7fc86c6.jpg&q=75"></div><p align="center"><em>明年增聘400教师助理 派驻小学减轻教师负担</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/7aedb590004107ea97c6e105a7fc86c6.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>明年增聘400教师助理 派驻小学减轻教师负担</em></p>
 
 標籤：教育部、时间表、学校
 
@@ -472,7 +524,7 @@ BUDI Diesel方面，政府承担每公升2.12令吉补贴，相当于无补贴�
 
 登嘉楼警方在马江、士兆及龙运沿海发现3批疑似大麻花包裹，总重约46.3公斤，不排除与国际海上毒品走私活动有关。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fb4861bc7a4db60f2bbfc5ec0bf509ec1.jpg&q=75"></div><p align="center"><em>登州沿海发现3批疑似大麻花包裹 警不排除国际走私</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/b4861bc7a4db60f2bbfc5ec0bf509ec1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>登州沿海发现3批疑似大麻花包裹 警不排除国际走私</em></p>
 
 （莎阿南23日讯）登嘉楼州警方近日在马江、士兆及龙运三县的沿海地区，先后发现3批疑似装有大麻花的包裹，总重量约46.3公斤，不排除与国际海上毒品走私活动有关。
 
@@ -492,13 +544,13 @@ BUDI Diesel方面，政府承担每公升2.12令吉补贴，相当于无补贴�
 
 他重申，登州警方绝不姑息任何涉及毒品贩运或走私活动的人士。执法机构之间的战略合作，以及民众的支持，对防止登州沦为国际毒品走私集团的转运路线或行动基地至关重要。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F803b928afab7fad88f933dc2d07962c1.webp&q=75"></div><p align="center"><em>KLIA毒案翻倍 7个月108宗起获1.35吨毒品</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/803b928afab7fad88f933dc2d07962c1.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>KLIA毒案翻倍 7个月108宗起获1.35吨毒品</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F383f2369d163bc2f902455ba573aca66.jpg&q=75"></div><p align="center"><em>今年破61宗涉大马出发毒品案 起获逾1927公斤毒品捕85人</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/383f2369d163bc2f902455ba573aca66.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>今年破61宗涉大马出发毒品案 起获逾1927公斤毒品捕85人</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F31dd45e17d88e3aa451af7becfe219c3.jpg&q=75"></div><p align="center"><em>捣破走私大麻花集团 警方：价值3340万令吉</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/31dd45e17d88e3aa451af7becfe219c3.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>捣破走私大麻花集团 警方：价值3340万令吉</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F62d1e95c5e7accea863e5f73e6bf4bb8.jpg&q=75"></div><p align="center"><em>假地址寄毒行李箱弃机场 关税局起获逾60公斤大麻花</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/62d1e95c5e7accea863e5f73e6bf4bb8.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>假地址寄毒行李箱弃机场 关税局起获逾60公斤大麻花</em></p>
 
 標籤：大麻花、登嘉楼、走私、毒品
 
@@ -510,7 +562,7 @@ BUDI Diesel方面，政府承担每公升2.12令吉补贴，相当于无补贴�
 
 宪法专家旺阿末法乌兹指出，等待国阵部长及副部长正式提交辞职信有助厘清政局，元首谕令体现维护行政秩序的审慎态度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F3033ba4fb4cb3dd24f67917b28be5bc5.jpg&q=75"></div><p align="center"><em>政局未明等待辞职信 宪法专家：暂缓决定合理</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/3033ba4fb4cb3dd24f67917b28be5bc5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>政局未明等待辞职信 宪法专家：暂缓决定合理</em></p>
 
 （莎阿南23日讯）在当前政局尚未明朗之际，等待国阵部长及副部长正式提交辞职信，被认为是合情合理的做法，有助于厘清实际情况。
 
@@ -524,7 +576,7 @@ BUDI Diesel方面，政府承担每公升2.12令吉补贴，相当于无补贴�
 
 他指出，若事态演变为不信任动议，而首相最终确实失去多数支持，便不再具备维持现有内阁的基础。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F3de1f84842a42aef12b485bf1703577f.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/3de1f84842a42aef12b485bf1703577f.jpg?w=800&ssl=1&quality=75"></div>
 
 不过，他认为，首相拿督斯里安华目前看来仍获下议院多数议员支持。因此，从行政角度来看，在等待正式文件期间暂缓作出决定，是合理的处理方式。
 
@@ -540,11 +592,11 @@ BUDI Diesel方面，政府承担每公升2.12令吉补贴，相当于无补贴�
 
 他表示，宪法已明文规定，国家元首在处理国家行政事务时，须依据首相的建议行事。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F8c45d432d84ee44c048f7a743b978167.jpg&q=75"></div><p align="center"><em>质疑动机是争权或政策分歧 安华：策动政变应到此为止</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/8c45d432d84ee44c048f7a743b978167.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>质疑动机是争权或政策分歧 安华：策动政变应到此为止</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F8245ac112713e91f8104de227da8b843.jpg&q=75"></div><p align="center"><em>元首谕令陆兆福复职 续推国家交通发展议程</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/8245ac112713e91f8104de227da8b843.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>元首谕令陆兆福复职 续推国家交通发展议程</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff014ed1842e06392b1b89d8cb0c8715a.jpg&q=75"></div><p align="center"><em>218名议员中获126人支持 安华：行政事务照常运作</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/f014ed1842e06392b1b89d8cb0c8715a.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>218名议员中获126人支持 安华：行政事务照常运作</em></p>
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/72c39ec8e9b037a30c1fcf1cd0a0dfdb.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>沙和谐党及2独立议员表态 支持安华政府至任期届满</em></p>
 
@@ -558,7 +610,7 @@ BUDI Diesel方面，政府承担每公升2.12令吉补贴，相当于无补贴�
 
 地庭择定明年2月12日聆审苏海利就两名警员民事诉讼提出的展延审讯及封口令申请，起诉方反对称民事与刑事诉讼可同步审理。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Fca482615551e57c582eebcd74a9ad8e0.jpg&q=75"></div><p align="center"><em>苏海利民事诉讼两项申请 地庭择定明年2月12日裁决</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/ca482615551e57c582eebcd74a9ad8e0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>苏海利民事诉讼两项申请 地庭择定明年2月12日裁决</em></p>
 
 地庭今天择定于明年2月12日，聆审及裁决边境管制与保护机构（AKPS）前总监拿督斯里苏海利针对两名警员对他入禀的民事诉讼所提出的两项申请。
 
@@ -586,13 +638,13 @@ BUDI Diesel方面，政府承担每公升2.12令吉补贴，相当于无补贴�
 
 此前，这两名警员的代表律师卡马希山说，随着苏海利于10月21日在刑事法典第323条文（蓄意伤人）之下被控，他们入禀民事诉讼。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F08%2Faf423c4518db4f03614618fe5cd38bfa.jpg&q=75"></div><p align="center"><em>苏海利申请获取AKPS文件 法庭谕令1月1日前呈答复宣誓书</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/08/af423c4518db4f03614618fe5cd38bfa.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>苏海利申请获取AKPS文件 法庭谕令1月1日前呈答复宣誓书</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Faf6a36acda1e7423852fa0b25f10dd44.jpg&q=75"></div><p align="center"><em>苏海利被控致伤两名警员 律师揭报到当天即遭停职</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/af6a36acda1e7423852fa0b25f10dd44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>苏海利被控致伤两名警员 律师揭报到当天即遭停职</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F8b8fff99490a92dbd28478ea3766c427.webp&q=75"></div><p align="center"><em>涉助外籍人士非法入境 AKPS官员与航司职员被控</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/8b8fff99490a92dbd28478ea3766c427.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>涉助外籍人士非法入境 AKPS官员与航司职员被控</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F02%2Faeb9824f3cfa0033fb48356fe6ff2581.png&q=75"></div><p align="center"><em>传AKPS总监苏海里 调回警队服务</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/02/aeb9824f3cfa0033fb48356fe6ff2581.png?w=800&ssl=1&quality=75"></div><p align="center"><em>传AKPS总监苏海里 调回警队服务</em></p>
 
 標籤：AKPS、苏海利
 
@@ -604,7 +656,7 @@ BUDI Diesel方面，政府承担每公升2.12令吉补贴，相当于无补贴�
 
 气象局发布雷暴警报，登嘉楼、雪兰莪、吉隆坡、森美兰、马六甲、柔佛及砂拉越多地预计出现雷雨豪雨强风，有效至23日晚8时。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F1764bbfdf5c5a966a1314db22353f19b.png&q=75"></div><p align="center"><em>7州多地雷雨豪雨强风 气象警报有效至今晚8时</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/1764bbfdf5c5a966a1314db22353f19b.png?w=800&ssl=1&quality=75"></div><p align="center"><em>7州多地雷雨豪雨强风 气象警报有效至今晚8时</em></p>
 
 （莎阿南23日讯）登嘉楼、雪兰莪、吉隆坡、森美兰、马六甲、柔佛及砂拉越多个地区预计将出现雷雨、豪雨和强风，相关气象警报有效至今天（23日）晚上8时。
 
@@ -618,11 +670,11 @@ BUDI Diesel方面，政府承担每公升2.12令吉补贴，相当于无补贴�
 
 民众受促浏览气象局 官方网站 、关注其社交媒体，或下载myCuaca应用程式，以掌握最新、准确的天气资讯。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fscontent.fkul15-1.fna.fbcdn.net%2Fv%2Ft39.99422-6%2F938936044_2433387920738671_4670158281681772364_n.png%3Fstp%3Ddst-jpg_tt6%26cstp%3Dmx1100x732%26ctp%3Ds1100x732%26_nc_cat%3D100%26_nc_map%3Durlgen_bucketless%26ccb%3D1-7%26_nc_sid%3D127cfc%26_nc_ohc%3DTAKsovc6VjwQ7kNvwGgJAUO%26_nc_oc%3DAdq3k8cVCEKjfinhCDNaz8n7l-Luehxmsl1lajJjjJVih2XrTUIwFkOTiS32MwZmBmoKtkK1CzEb_96bcjYFDln_%26_nc_zt%3D14%26_nc_ht%3Dscontent.fkul15-1.fna%26_nc_gid%3DcTG3zo3vbmXOPZg-keBa5w%26_nc_ss%3D7b3a8%26oh%3D00_AQWayjiLeEB1595WYNtNPkZ-Y4EB41sX-zpLi88EGAvUzQ%26oe%3D6B316AE4&q=75"></div><p align="center"><em>可能是包含下列内容的涂鸦：地图和文字</em></p>
+<div align="center"><img src="https://scontent.fkul15-1.fna.fbcdn.net/v/t39.99422-6/938936044_2433387920738671_4670158281681772364_n.png?stp=dst-jpg_tt6&cstp=mx1100x732&ctp=s1100x732&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=TAKsovc6VjwQ7kNvwGgJAUO&_nc_oc=Adq3k8cVCEKjfinhCDNaz8n7l-Luehxmsl1lajJjjJVih2XrTUIwFkOTiS32MwZmBmoKtkK1CzEb_96bcjYFDln_&_nc_zt=14&_nc_ht=scontent.fkul15-1.fna&_nc_gid=cTG3zo3vbmXOPZg-keBa5w&_nc_ss=7b3a8&oh=00_AQWayjiLeEB1595WYNtNPkZ-Y4EB41sX-zpLi88EGAvUzQ&oe=6B316AE4"></div><p align="center"><em>可能是包含下列内容的涂鸦：地图和文字</em></p>
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/d51160190a84d4c5051f8121a7eb7f83.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州4县雷雨警报 持续至晚上9时</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F9ce14779c0e1a36a8eefc170e79bae27.png&q=75"></div><p align="center"><em>雷雨豪雨强风来袭 登彭砂多地警报至下午5时</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/9ce14779c0e1a36a8eefc170e79bae27.png?w=800&ssl=1&quality=75"></div><p align="center"><em>雷雨豪雨强风来袭 登彭砂多地警报至下午5时</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F443809559236872b0fdd03c6bae53fdd.png&q=75"></div><p align="center"><em>气象局发雷雨预告 雪州沙白安南等4州受影响</em></p>
 
@@ -638,7 +690,7 @@ BUDI Diesel方面，政府承担每公升2.12令吉补贴，相当于无补贴�
 
 甲州首席部长阿都拉勿夫指出，尽管巫统和国阵不再支持团结政府，甲州政府与联邦政府将继续维持良好关系，政治分歧不影响施政。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F0cd5ff620c205b3f95222e4157a2146c.jpg&q=75"></div><p align="center"><em>巫统国阵不再支持团结政府 甲州政府与联邦维持良好关系</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/0cd5ff620c205b3f95222e4157a2146c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>巫统国阵不再支持团结政府 甲州政府与联邦维持良好关系</em></p>
 
 （马六甲23日讯）尽管巫统和国阵表明立场，但马六甲州政府和联邦政府将继续维持良好关系。
 
@@ -654,19 +706,19 @@ BUDI Diesel方面，政府承担每公升2.12令吉补贴，相当于无补贴�
 
 副首相职务涉及政府协调与稳定 安华政秘：评估以国家利益为先
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F828a2bad84f198ac00d3abd9ae445a1a.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/828a2bad84f198ac00d3abd9ae445a1a.jpg?w=800&ssl=1&quality=75"></div>
 
 沙和谐党及2独立议员表态 支持安华政府至任期届满
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F72c39ec8e9b037a30c1fcf1cd0a0dfdb.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/72c39ec8e9b037a30c1fcf1cd0a0dfdb.jpg?w=800&ssl=1&quality=75"></div>
 
 彭公正党表明续留州政府 行动党议员照常履职应变
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fecc043f66122a75747855583f5eeccad.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ecc043f66122a75747855583f5eeccad.png?w=800&ssl=1&quality=75"></div>
 
 GRS续挺团结政府至任期届满 马希迪：确保政治稳定
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F12%2Fc155e8a53b06d92b5031b30f74440317.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2023/12/c155e8a53b06d92b5031b30f74440317.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：阿都拉勿夫、团结政府、国阵、巫统
 
@@ -676,7 +728,7 @@ GRS续挺团结政府至任期届满 马希迪：确保政治稳定
 
 *2026-12-23 09:00｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fea45832543edee5f1fe73be028c73dde.jpg&q=75"></div><p align="center"><em>冒用雪州王储名义行骗 男子再认罪判监及鞭笞</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/ea45832543edee5f1fe73be028c73dde.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>冒用雪州王储名义行骗 男子再认罪判监及鞭笞</em></p>
 
 （巴生23日讯）一名40岁男子因涉及5项诈骗罪，谎称能够安排购买补贴房屋及二手车，导致3名受害者损失共13万3170令吉，今日在巴生两间推事庭认罪后，被判监禁及鞭笞。
 
@@ -698,11 +750,11 @@ GRS续挺团结政府至任期届满 马希迪：确保政治稳定
 
 被告此前也曾在巴生谷 多间法庭 ，因涉及车辆及产业 交易诈骗案 ，被 判监禁及鞭笞 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fee6a506e0ec07065472c586eef935a21.jpg&q=75"></div><p align="center"><em>冒充雪州王储随扈行骗 男子判监7年及鞭笞6下</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ee6a506e0ec07065472c586eef935a21.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>冒充雪州王储随扈行骗 男子判监7年及鞭笞6下</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2F0970ae3bfedd2539f4e385ad5d865858.webp&q=75"></div><p align="center"><em>网红与跑腿涉金店诈骗 警方鉴定数组织疑受雇助运作</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/03/0970ae3bfedd2539f4e385ad5d865858.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>网红与跑腿涉金店诈骗 警方鉴定数组织疑受雇助运作</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2Fd310822813ec25185c94be592e417b10.jpg&q=75"></div><p align="center"><em>连锁金店涉黄金投资诈骗 警方接174宗投报涉近300万</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/03/d310822813ec25185c94be592e417b10.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>连锁金店涉黄金投资诈骗 警方接174宗投报涉近300万</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F8554de01ca4b5b36708a1b0377c884a5.webp&q=75"></div><p align="center"><em>商人坠ANMREX假投资骗局 60次转账损失1210万令吉</em></p>
 
@@ -714,11 +766,11 @@ GRS续挺团结政府至任期届满 马希迪：确保政治稳定
 
 *2026-12-23 08:47｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F208734e038a19bc83f976f04c3603616.jpg&q=75"></div><p align="center"><em>EKVE安邦至尤景柏兰岭路段 明日起免费通行一个月</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/208734e038a19bc83f976f04c3603616.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>EKVE安邦至尤景柏兰岭路段 明日起免费通行一个月</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F78cdd23b8d3b4c20c44fdc37e791e98a.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/78cdd23b8d3b4c20c44fdc37e791e98a.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F02%2Ff42bec27b01441bb27e2f5aef59964af.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/02/f42bec27b01441bb27e2f5aef59964af.jpg?w=800&ssl=1&quality=75"></div>
 
 （莎阿南23日讯）东巴生谷大道（EKVE）安邦至 尤景柏兰岭 （Ukay Perdana）路段将于明日正式通车，公众可享有一个月免费通行优惠，直至2027年1月23日。
 
@@ -746,13 +798,13 @@ GRS续挺团结政府至任期届满 马希迪：确保政治稳定
 
 他指出，EKVE第二路段开通，体现政府持续提供优质基础设施的承诺，以便利人民出行，并支持经济增长。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F8633f96f91f37e26e99541352687a3a5.jpg&q=75"></div><p align="center"><em>社媒流传EKVE斜坡旧照 MPAJ澄清：加固工程进行中</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/8633f96f91f37e26e99541352687a3a5.jpg?w=800&ssl=1&quality=65"></div><p align="center"><em>社媒流传EKVE斜坡旧照 MPAJ澄清：加固工程进行中</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2Ff8e8d739de88d6432277413c32089864.jpg&q=75"></div><p align="center"><em>EKVE融资受阻工程暂时停工 居民忧山坡安全与塞车</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/f8e8d739de88d6432277413c32089864.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>EKVE融资受阻工程暂时停工 居民忧山坡安全与塞车</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Ffe8a4c36078dabfa62c0bc0a0e052c57.jpg&q=75"></div><p align="center"><em>异常降雨致Twin Palm隧道严重水灾 陈狄源：加影市会将召开会议跟进</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/fe8a4c36078dabfa62c0bc0a0e052c57.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>异常降雨致Twin Palm隧道严重水灾 陈狄源：加影市会将召开会议跟进</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F216934410ddbb74aeb2f805286eae357.jpg&q=75"></div><p align="center"><em>EKVE大道首阶段 今午夜起征收过路费</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/216934410ddbb74aeb2f805286eae357.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>EKVE大道首阶段 今午夜起征收过路费</em></p>
 
 標籤：EKVE、安邦、尤景柏兰岭
 
@@ -762,7 +814,7 @@ GRS续挺团结政府至任期届满 马希迪：确保政治稳定
 
 *2026-12-23 08:36｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2Ff4f632fc7a65d1874cdf0db5edaa1f00.webp&q=75"></div><p align="center"><em>7名缅甸难民涉支持恐怖组织ARSA 面对8项控状不得保释</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/f4f632fc7a65d1874cdf0db5edaa1f00.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>7名缅甸难民涉支持恐怖组织ARSA 面对8项控状不得保释</em></p>
 
 （莎阿南23日讯）7名缅甸难民今日在哥打峇鲁地庭面对8项涉及恐怖主义的控状，包括支持、宣传及为若开罗兴亚救世军（ARSA）筹募资金。
 
@@ -798,63 +850,15 @@ GRS续挺团结政府至任期届满 马希迪：确保政治稳定
 
 法庭不准7名被告保释，并择定明年1月18日过堂及提呈法证报告。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2F4fb9e1ba35e3ee47be978eb1b953d07b.jpg&q=75"></div><p align="center"><em>3524名难民同意遣返 法米：待缅政府通知日期</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/4fb9e1ba35e3ee47be978eb1b953d07b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3524名难民同意遣返 法米：待缅政府通知日期</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F16ca83f3d1088ab6925b4c2007718de2.jpg&q=75"></div><p align="center"><em>254孟加拉缅甸人疑遭禁锢 泰国甲米查是否涉人口贩运</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/16ca83f3d1088ab6925b4c2007718de2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>254孟加拉缅甸人疑遭禁锢 泰国甲米查是否涉人口贩运</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fdf7a7fddb0b5e038744fb32bf503966e.jpg&q=75"></div><p align="center"><em>两艘油轮疑非法拖带 执法单位扣船调查</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/df7a7fddb0b5e038744fb32bf503966e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>两艘油轮疑非法拖带 执法单位扣船调查</em></p>
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2023/06/2d29c5c266fd3b0b71c950f1e0b44723.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>缅籍男子疑从公寓16楼坠下身亡 警方：暂未发现刑事成分</em></p>
 
 標籤：缅甸、难民、缅甸难民、恐怖组织、法庭
-
-
----
-### 95万令吉升级万挠公共设施 蔡伟杰视察成果收集小贩意见
-
-*2026-12-23 08:16｜雪兰莪媒体团队*
-
-万挠三项公共设施升级工程竣工，拨款95万4395令吉改善Seri Selera美食中心、公共厕所及敦蒂惹花园市议会摊位，打造更舒适营业与用餐环境。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe221b7cf630359ed42408537a75879b8.jpg&q=75"></div><p align="center"><em>95万令吉升级万挠公共设施 蔡伟杰视察成果收集小贩意见</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F20c2d739f09afd3930bb175415528876.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff2d29ce7bc6a0fc511c05e223b57d9a7.jpg&q=70"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F05ac634e0281109ebb867fdf57c40996.jpg&q=75"></div>
-
-（莎阿南23日讯）万挠（Rawang）三项公共设施升级工程已竣工，为当地小贩及访客打造更整洁、舒适的营业与用餐环境。
-
-万挠州议员蔡伟杰在脸书发文指出，当局共拨款95万4395令吉，提升万挠综合发展区（Rawang Integrated）的Seri Selera美食中心及公共厕所，以及万挠敦蒂惹花园（Taman Tun Teja）的市议会摊位。
-
-他说，工程涵盖改善用餐区、维修屋顶、提升照明与排水系统、更换桌椅，以及翻新公共厕所。
-
-蔡伟杰强调，良好的公共设施不能只着重外观，更须兼顾舒适、清洁与实用，切实满足民众的使用需求。
-
-他今日与士拉央市议会主席沙曼加拉鲁丁一同走访上述三处地点，视察升级成果，并与现场小贩交流，收集他们对新设施的意见与反馈。
-
-根据项目资料，万挠敦蒂惹花园市议会摊位的用餐区提升工程，包括铺设地砖、改善照明及增添桌椅，已于8月12日竣工。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F972d7ea411a795dbae19a188cb62d717.jpg&q=75"></div>
-
-至于Seri Selera美食中心及万挠综合发展区公共厕所的维修与提升工程，则于5月4日动工，并于9月7日完成。
-
-蔡伟杰希望，设施改善后，小贩能在更舒适的环境中营业，也能吸引更多访客前来用餐，支持本地商家。
-
-他指出，公共设施并非建成后就算完成任务，更重要的是是否实用、便利，以及能否真正满足居民的需要。
-
-他也感谢士拉央市议会及所有参与工程的单位，并期盼此次提升能为小贩经营带来便利，让民众享有更舒适的用餐环境。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F272ae70dbaad74fbd1536eb121d4676f.jpg&q=75"></div><p align="center"><em>蔡伟杰走访雪州大学 盼整合资源惠及万挠居民</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2F073418d1907bfc740525ba5f64e9d097.jpg&q=70"></div><p align="center"><em>万挠甘榜双溪峇高沟渠堵塞获清理 道路同步修复</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F88f737439ef8c0e18405205756db46a4.jpg&q=75"></div><p align="center"><em>蔡伟杰促10至12月生日会员 24日前申领SMUE购物券</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F45893bbd89ec4343ace3772377e00442.jpg&q=75"></div><p align="center"><em>接连发生破门行窃案 万挠新村受促成立治安小组防范</em></p>
-
-標籤：蔡伟杰、万挠、小贩
 
 
 ---
@@ -950,13 +954,13 @@ GRS续挺团结政府至任期届满 马希迪：确保政治稳定
 
 他补充，必须关注关键领域的后备官员培养，以确保反贪会专业能力得以传承与延续。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/02/b63297026bc7de3f950a798f65519090.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>廉正是经济发展基石而非障碍 反贪会：建立负责任商业生态</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F02%2Fb63297026bc7de3f950a798f65519090.jpg&q=75"></div><p align="center"><em>廉正是经济发展基石而非障碍 反贪会：建立负责任商业生态</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F0af58f858586bfbd2b521e272aab5158.webp&q=75"></div><p align="center"><em>反贪会：前部长涉嫌贪污 明日面控</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F812c16d8c7e9982afbecb9252b843adb.jpg&q=75"></div><p align="center"><em>阿都哈林受委公共服务总监</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/77813324a80255bb85d7a12627a92032.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>反贪会证实昨赴TuJu总部获取资料</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F77813324a80255bb85d7a12627a92032.jpg&q=75"></div><p align="center"><em>反贪会证实昨赴TuJu总部获取资料</em></p>
 
 標籤：反弹会、阿都哈林、公共利益
 
@@ -1008,7 +1012,7 @@ redBus首席商务官克里斯南拉马斯瓦米指出，过往出行趋势显�
 
 警方发现网红及跑腿受雇协助连锁金店黄金投资诈骗，已鉴定涉案人士身份并将传召录供，创办人延扣6天助查。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2F0970ae3bfedd2539f4e385ad5d865858.webp&q=75"></div><p align="center"><em>网红与跑腿涉金店诈骗 警方鉴定数组织疑受雇助运作</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/03/0970ae3bfedd2539f4e385ad5d865858.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>网红与跑腿涉金店诈骗 警方鉴定数组织疑受雇助运作</em></p>
 
 （吉隆坡23日讯）警方发现数个组织的人士，包括网红和“跑腿”，相信是受雇协助一家 连锁金店 黄金投资计划诈骗活动顺利运作。
 
@@ -1034,7 +1038,7 @@ redBus首席商务官克里斯南拉马斯瓦米指出，过往出行趋势显�
 
 警方上周三在首都一个场所展开进一步检查，起获32枚金币（181.68克）和36根金条（129.85克），均为999纯金，总重量达311.53克，价值约16万5000令吉。此外，警方也冻结位于巴生谷以外的3块土地和一栋独立式洋房，总估值达65万令吉。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2Fd310822813ec25185c94be592e417b10.jpg&q=75"></div><p align="center"><em>连锁金店涉黄金投资诈骗 警方接174宗投报涉近300万</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/03/d310822813ec25185c94be592e417b10.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>连锁金店涉黄金投资诈骗 警方接174宗投报涉近300万</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F8554de01ca4b5b36708a1b0377c884a5.webp&q=75"></div><p align="center"><em>经营模式令人起疑 警方证实昨查涉案金店</em></p>
 
@@ -1052,7 +1056,7 @@ redBus首席商务官克里斯南拉马斯瓦米指出，过往出行趋势显�
 
 马来西亚气象局发布天气警报，登嘉楼、彭亨及砂拉越多地预计出现雷雨豪雨强风，警报持续至23日下午5时。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F9ce14779c0e1a36a8eefc170e79bae27.png&q=75"></div><p align="center"><em>雷雨豪雨强风来袭 登彭砂多地警报至下午5时</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/9ce14779c0e1a36a8eefc170e79bae27.png?w=800&ssl=1&quality=75"></div><p align="center"><em>雷雨豪雨强风来袭 登彭砂多地警报至下午5时</em></p>
 
 （莎阿南23日讯） 登嘉楼、彭亨及砂拉越多个地区预计将出现雷雨、豪雨和强风，相关天气警报将持续至今天（23日）下午5时。
 
@@ -1068,13 +1072,13 @@ redBus首席商务官克里斯南拉马斯瓦米指出，过往出行趋势显�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fscontent.fkul10-2.fna.fbcdn.net%2Fv%2Ft39.99422-6%2F982485219_1688959739436402_2938961266646647079_n.png%3Fstp%3Ddst-jpg_tt6%26cstp%3Dmx1100x732%26ctp%3Ds1100x732%26_nc_cat%3D101%26_nc_map%3Durlgen_bucketless%26ccb%3D1-7%26_nc_sid%3D127cfc%26_nc_ohc%3DFk55tefYbG4Q7kNvwHkloqM%26_nc_oc%3DAdqifBb2beXn3aB7sp-3jcy7cHCJE5Lv2GaGqeHD8-hph1X-v5LUpomaUNHl15LJIs6fuB0zRPBtebDgVOTzPHQl%26_nc_zt%3D14%26_nc_ht%3Dscontent.fkul10-2.fna%26_nc_gid%3DREOub2VxQUdPPrTc71otSQ%26_nc_ss%3D7b3a8%26oh%3D00_AQVhyiVh2c_4UpN2oRD2iFGg-YYKuKDoEnZrdOhWQJV28A%26oe%3D6B314E44&q=75"></div><p align="center"><em>可能是包含下列内容的涂鸦：地图和文字</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2Fd51160190a84d4c5051f8121a7eb7f83.jpg&q=75"></div><p align="center"><em>雪州4县雷雨警报 持续至晚上9时</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/d51160190a84d4c5051f8121a7eb7f83.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州4县雷雨警报 持续至晚上9时</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F443809559236872b0fdd03c6bae53fdd.png&q=75"></div><p align="center"><em>气象局发雷雨预告 雪州沙白安南等4州受影响</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F01396a5312e4d2a344fa7774ed725a48.png&q=75"></div><p align="center"><em>雪隆与6州属料迎雷雨至9pm</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F1764bbfdf5c5a966a1314db22353f19b.png&q=75"></div><p align="center"><em>7州多地雷雨豪雨强风 气象警报有效至今晚8时</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/1764bbfdf5c5a966a1314db22353f19b.png?w=800&ssl=1&quality=75"></div><p align="center"><em>7州多地雷雨豪雨强风 气象警报有效至今晚8时</em></p>
 
 標籤：气象局、雷雨、强风、天气预报
 
@@ -1124,7 +1128,7 @@ redBus首席商务官克里斯南拉马斯瓦米指出，过往出行趋势显�
 
 苏海利致伤两名警员案推事庭择定明年1月21日重新过堂，当天裁决获取AKPS文件申请，保释期延长。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F08%2Faf423c4518db4f03614618fe5cd38bfa.jpg&q=75"></div><p align="center"><em>苏海利申请获取AKPS文件 法庭谕令1月1日前呈答复宣誓书</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/08/af423c4518db4f03614618fe5cd38bfa.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>苏海利申请获取AKPS文件 法庭谕令1月1日前呈答复宣誓书</em></p>
 
 （雪邦23日讯）推事庭今天择定边境管制与保护机构（AKPS）前总监拿督斯里苏海利，涉嫌致伤两名警员的案件于明年1月21日重新过堂，并于当天对他提出的获取相关文件申请作出裁决。
 
@@ -1150,15 +1154,63 @@ redBus首席商务官克里斯南拉马斯瓦米指出，过往出行趋势显�
 
 苏海利代表律师包括拿督罗沙阿兹敏、拿督雅谷莫哈末、拿督峇吉星、拿督阿克伯丁、拿督阿末再迪、莫哈末尤诺斯、莫哈末拉菲克及冯吉祥。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Fca482615551e57c582eebcd74a9ad8e0.jpg&q=75"></div><p align="center"><em>苏海利民事诉讼两项申请 地庭择定明年2月12日裁决</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/ca482615551e57c582eebcd74a9ad8e0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>苏海利民事诉讼两项申请 地庭择定明年2月12日裁决</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Faf6a36acda1e7423852fa0b25f10dd44.jpg&q=75"></div><p align="center"><em>苏海利被控致伤两名警员 律师揭报到当天即遭停职</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/af6a36acda1e7423852fa0b25f10dd44.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>苏海利被控致伤两名警员 律师揭报到当天即遭停职</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F8b8fff99490a92dbd28478ea3766c427.webp&q=75"></div><p align="center"><em>涉助外籍人士非法入境 AKPS官员与航司职员被控</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/8b8fff99490a92dbd28478ea3766c427.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>涉助外籍人士非法入境 AKPS官员与航司职员被控</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F02%2Faeb9824f3cfa0033fb48356fe6ff2581.png&q=75"></div><p align="center"><em>传AKPS总监苏海里 调回警队服务</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/02/aeb9824f3cfa0033fb48356fe6ff2581.png?w=800&ssl=1&quality=75"></div><p align="center"><em>传AKPS总监苏海里 调回警队服务</em></p>
 
 標籤：AKPS、苏海利、伤警
+
+
+---
+### 95万令吉升级万挠公共设施 蔡伟杰视察成果收集小贩意见
+
+*2026-12-23 08:16｜雪兰莪媒体团队*
+
+万挠三项公共设施升级工程竣工，拨款95万4395令吉改善Seri Selera美食中心、公共厕所及敦蒂惹花园市议会摊位，打造更舒适营业与用餐环境。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e221b7cf630359ed42408537a75879b8.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>95万令吉升级万挠公共设施 蔡伟杰视察成果收集小贩意见</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/20c2d739f09afd3930bb175415528876.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/f2d29ce7bc6a0fc511c05e223b57d9a7.jpg?w=800&ssl=1&quality=65"></div>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/05ac634e0281109ebb867fdf57c40996.jpg?w=800&ssl=1&quality=75"></div>
+
+（莎阿南23日讯）万挠（Rawang）三项公共设施升级工程已竣工，为当地小贩及访客打造更整洁、舒适的营业与用餐环境。
+
+万挠州议员蔡伟杰在脸书发文指出，当局共拨款95万4395令吉，提升万挠综合发展区（Rawang Integrated）的Seri Selera美食中心及公共厕所，以及万挠敦蒂惹花园（Taman Tun Teja）的市议会摊位。
+
+他说，工程涵盖改善用餐区、维修屋顶、提升照明与排水系统、更换桌椅，以及翻新公共厕所。
+
+蔡伟杰强调，良好的公共设施不能只着重外观，更须兼顾舒适、清洁与实用，切实满足民众的使用需求。
+
+他今日与士拉央市议会主席沙曼加拉鲁丁一同走访上述三处地点，视察升级成果，并与现场小贩交流，收集他们对新设施的意见与反馈。
+
+根据项目资料，万挠敦蒂惹花园市议会摊位的用餐区提升工程，包括铺设地砖、改善照明及增添桌椅，已于8月12日竣工。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/972d7ea411a795dbae19a188cb62d717.jpg?w=800&ssl=1&quality=75"></div>
+
+至于Seri Selera美食中心及万挠综合发展区公共厕所的维修与提升工程，则于5月4日动工，并于9月7日完成。
+
+蔡伟杰希望，设施改善后，小贩能在更舒适的环境中营业，也能吸引更多访客前来用餐，支持本地商家。
+
+他指出，公共设施并非建成后就算完成任务，更重要的是是否实用、便利，以及能否真正满足居民的需要。
+
+他也感谢士拉央市议会及所有参与工程的单位，并期盼此次提升能为小贩经营带来便利，让民众享有更舒适的用餐环境。
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/272ae70dbaad74fbd1536eb121d4676f.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>蔡伟杰走访雪州大学 盼整合资源惠及万挠居民</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/073418d1907bfc740525ba5f64e9d097.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>万挠甘榜双溪峇高沟渠堵塞获清理 道路同步修复</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/88f737439ef8c0e18405205756db46a4.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>蔡伟杰促10至12月生日会员 24日前申领SMUE购物券</em></p>
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/45893bbd89ec4343ace3772377e00442.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>接连发生破门行窃案 万挠新村受促成立治安小组防范</em></p>
+
+標籤：蔡伟杰、万挠、小贩
 
 
 ---
@@ -1168,7 +1220,7 @@ redBus首席商务官克里斯南拉马斯瓦米指出，过往出行趋势显�
 
 巴生沙巴都旧路轿车与罗里迎面相撞，轿车司机当场死亡，妻子与1岁幼儿送院后相继不治，一家三口命丧公路。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fb9cd3d360068bf9ee02e3b3747270779.jpg&q=75"></div><p align="center"><em>巴生沙巴都旧路致命车祸 一家三口先后丧命</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/b9cd3d360068bf9ee02e3b3747270779.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>巴生沙巴都旧路致命车祸 一家三口先后丧命</em></p>
 
 （莎阿南23日讯）巴生北区沙巴都旧路（Jalan Shahpadu Lama）昨午发生轿车与油槽罗里迎面相撞的严重惨剧，造成轿车司机一家三口先后伤重不治，包括一名仅1岁的幼儿。
 
@@ -1190,11 +1242,11 @@ redBus首席商务官克里斯南拉马斯瓦米指出，过往出行趋势显�
 
 他补充，女伤者与一岁男童在事故中遭到抛出车外，他们脑部与手脚受伤，陷入昏迷状态，事后被紧急送院治疗。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F008a1e6a9fdd88af0ad67aade29df8d7.webp&q=75"></div><p align="center"><em>新山致命撞后逃事故 47岁巴士司机落网延扣4天</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/008a1e6a9fdd88af0ad67aade29df8d7.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>新山致命撞后逃事故 47岁巴士司机落网延扣4天</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2Fa4e849300e1dbf3560e02428af742c0a.jpg&q=75"></div><p align="center"><em>泗里街泛婆罗洲大道夺命车祸 2男子当场丧命1人受伤</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Fb6527b551342d71ee2375438a237fddf.png&q=75"></div><p align="center"><em>南北大道休旅车撞罗里尾部 51岁男子当场身亡</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/b6527b551342d71ee2375438a237fddf.png?w=800&ssl=1&quality=75"></div><p align="center"><em>南北大道休旅车撞罗里尾部 51岁男子当场身亡</em></p>
 
 標籤：车祸、巴生
 
@@ -1206,11 +1258,11 @@ redBus首席商务官克里斯南拉马斯瓦米指出，过往出行趋势显�
 
 雪州义工队启动灾区厨房计划，为水灾灾民及志工提供膳食援助，12月1日展开，覆盖杜顺大、中路、龙溪及依约选区。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/b69717439411fb0e9cbc7a41cb7fc85e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州义工队启动灾区厨房 为水灾灾民提供膳食援助</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fb69717439411fb0e9cbc7a41cb7fc85e.jpg&q=75"></div><p align="center"><em>雪州义工队启动灾区厨房 为水灾灾民提供膳食援助</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/0e9060e8d2e9011adb55b364b6cdf1bf.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F0e9060e8d2e9011adb55b364b6cdf1bf.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ea43d9e83d6026df4785a717d174a26f.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fea43d9e83d6026df4785a717d174a26f.jpg&q=75"></div>
 
 （莎阿南23日讯）雪州义工队（Team Selangor）自本月初启动灾区厨房（Dapur Bencana）计划，为水灾灾民提供膳食援助，减轻受灾民众的负担，同时支援参与灾后清理工作的志工。
 
@@ -1228,13 +1280,13 @@ redBus首席商务官克里斯南拉马斯瓦米指出，过往出行趋势显�
 
 哈里斯也呼吁更多年轻人挺身而出，积极参与志愿服务，因为每一份付出，都能为社会带来有意义的改变。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/e744b47f58f1c399c4e7d8aefe1126b4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州义工队分阶段清理灾区 50志愿者助梳邦灾民</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fe744b47f58f1c399c4e7d8aefe1126b4.jpg&q=75"></div><p align="center"><em>雪州义工队分阶段清理灾区 50志愿者助梳邦灾民</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2021/12/9bdf96cbbc87b41b8cb00b54d74c4d7d.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>热带风暴“Senyar”袭雪州 逾200雪州义工待命灾后救援</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2021%2F12%2F9bdf96cbbc87b41b8cb00b54d74c4d7d.jpg&q=75"></div><p align="center"><em>热带风暴“Senyar”袭雪州 逾200雪州义工待命灾后救援</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/c232d1d0a61d3fd77b2b1aa3108c4f40.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>MBI发放水灾援助金 助灾民重购家居用品</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fc232d1d0a61d3fd77b2b1aa3108c4f40.jpg&q=75"></div><p align="center"><em>MBI发放水灾援助金 助灾民重购家居用品</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/edac2d24908c1b0e77460cbdd25e79e6.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州水灾人数维持129人 霹雳343灾民最多</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fedac2d24908c1b0e77460cbdd25e79e6.jpg&q=75"></div><p align="center"><em>雪州水灾人数维持129人 霹雳343灾民最多</em></p>
 
 標籤：雪州义工队、灾区厨房、灾民
 
@@ -1246,7 +1298,7 @@ redBus首席商务官克里斯南拉马斯瓦米指出，过往出行趋势显�
 
 42岁前军人因不诚实收藏失窃电脑与名表，在斗湖推事庭被判监3年，辩方将上诉并获暂缓刑罚。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F8b8fff99490a92dbd28478ea3766c427.webp&q=75"></div><p align="center"><em>收藏失窃电脑与名表罪成 前军人罪成判监3年</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/8b8fff99490a92dbd28478ea3766c427.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>收藏失窃电脑与名表罪成 前军人罪成判监3年</em></p>
 
 一名42岁前军人因不诚实收藏失窃财物，包括苹果MacBook Air手提电脑及瑞士奢华品牌泰格豪雅腕表，今日（23日）被斗湖推事庭裁定罪名成立，判处监禁3年。
 
@@ -1324,7 +1376,7 @@ KTM及ETS受路轨问题影响 部分列车延误逾1小时
 
 安邦再也市议会等待淡江高峰塔地主承诺拆除剩余建筑结构并修复地区，旧址计划改为休闲及绿化空间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F9c4ed3175a9f3436776cd4aaf0d34789.webp&q=75"></div><p align="center"><em>淡江高峰塔旧址荒废逾30年 MPAJ：仍待地主承诺拆除</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/9c4ed3175a9f3436776cd4aaf0d34789.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>淡江高峰塔旧址荒废逾30年 MPAJ：仍待地主承诺拆除</em></p>
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2018/06/4fa57d46783f1869b4110088d2584519.jpg?w=800&ssl=1&quality=75"></div>
 
@@ -1336,7 +1388,7 @@ KTM及ETS受路轨问题影响 部分列车延误逾1小时
 
 “从技术及法律层面而言，我们实际上已做好准备，允许有关地点展开修复工程，包括拆除现有建筑结构，并根据当前的情况修复地区。然而，相关工程能否落实，仍取决于负责管理该地点的相关方面是否作出承诺。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F6c52a6896c03bfecf0eddcc5dff9fb7d.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/6c52a6896c03bfecf0eddcc5dff9fb7d.jpg?w=800&ssl=1&quality=75"></div>
 
 他昨日（22日）出席社区、策略伙伴及媒体感谢宴后，向媒体发表上述谈话。
 
@@ -1344,9 +1396,9 @@ KTM及ETS受路轨问题影响 部分列车延误逾1小时
 
 根据记录，淡江高峰塔第一座大楼于1993年12月11日因山体滑坡而倒塌，造成48人罹难，包括前副首相敦慕沙希淡的儿子。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F9ba53f31cea8919e31c071de760efc56.jpg&q=75"></div><p align="center"><em>MPAJ鉴定7个水灾风险区 明年斥资400万令吉改善排水</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/9ba53f31cea8919e31c071de760efc56.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>MPAJ鉴定7个水灾风险区 明年斥资400万令吉改善排水</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F8633f96f91f37e26e99541352687a3a5.jpg&q=75"></div><p align="center"><em>社媒流传EKVE斜坡旧照 MPAJ澄清：加固工程进行中</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/8633f96f91f37e26e99541352687a3a5.jpg?w=800&ssl=1&quality=65"></div><p align="center"><em>社媒流传EKVE斜坡旧照 MPAJ澄清：加固工程进行中</em></p>
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/1c4ad2b3157f9e9f5fb498a6555a99d3.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>安邦再也市议会耗资近28万令吉 班登再也增设匹克球场</em></p>
 
@@ -1394,9 +1446,9 @@ KTM及ETS受路轨问题影响 部分列车延误逾1小时
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/1fb8206401d9d0a11112fc58d20be46f.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>安邦市会拟扩大预警系统安装区 预防土崩风险</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F07%2F9c4ed3175a9f3436776cd4aaf0d34789.webp&q=75"></div><p align="center"><em>淡江高峰塔旧址荒废逾30年 MPAJ：仍待地主承诺拆除</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/07/9c4ed3175a9f3436776cd4aaf0d34789.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>淡江高峰塔旧址荒废逾30年 MPAJ：仍待地主承诺拆除</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F8633f96f91f37e26e99541352687a3a5.jpg&q=75"></div><p align="center"><em>社媒流传EKVE斜坡旧照 MPAJ澄清：加固工程进行中</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/8633f96f91f37e26e99541352687a3a5.jpg?w=800&ssl=1&quality=65"></div><p align="center"><em>社媒流传EKVE斜坡旧照 MPAJ澄清：加固工程进行中</em></p>
 
 標籤：MPAJ、水灾风险、哈斯罗尼占、提升工程
 
@@ -1534,7 +1586,7 @@ KTM及ETS受路轨问题影响 部分列车延误逾1小时
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/bac99affa174d9f96aae60903162f277.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪兰莪媒体与UNISEL签署合作备忘录 加强传播与媒体领域发展</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fed4376813a6dc11117995689cca15f9e.jpg&q=75"></div><p align="center"><em>MBDK表彰媒体贡献 雪兰莪媒体斩获3大奖</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ed4376813a6dc11117995689cca15f9e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>MBDK表彰媒体贡献 雪兰莪媒体斩获3大奖</em></p>
 
 標籤：雪兰莪媒体、媒体从业员、AI
 
@@ -1548,7 +1600,7 @@ KTM及ETS受路轨问题影响 部分列车延误逾1小时
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ec65ebddeecc14af1e64a78d90a61f0b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>安邦再也市议会引入AI监控 600万令吉升级指挥中心</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F9ba53f31cea8919e31c071de760efc56.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/9ba53f31cea8919e31c071de760efc56.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/8fc5e8650c4c05e2d982542c6248e9cc.jpg?w=800&ssl=1&quality=75"></div>
 
@@ -1562,7 +1614,7 @@ KTM及ETS受路轨问题影响 部分列车延误逾1小时
 
 此外，市议会也设下目标，分阶段在辖区内安装500台高科技闭路电视，优先覆盖监控需求较高的地点，包括公共聚集场所、停车场及微型商业活动区域。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F6c52a6896c03bfecf0eddcc5dff9fb7d.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/6c52a6896c03bfecf0eddcc5dff9fb7d.jpg?w=800&ssl=1&quality=75"></div>
 
 哈斯罗尼占表示，安邦再也辖区拥有近70万名居民，善用科技是推动高效、反应迅速的城市管理的关键。
 
@@ -1665,72 +1717,6 @@ KTM及ETS受路轨问题影响 部分列车延误逾1小时
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/06/3386c62297ac991640771403a05b6daf.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>赛夫丁促巫统退出雪州政府 辞去所有政治委任官职</em></p>
 
 標籤：青年、雪州大臣、阿米鲁丁、国阵总辞
-
-
----
-### 雪州放眼公交使用率达六成  专家：须同步减少私人车辆使用
-
-*2026-12-23 02:15｜Adam Azman*
-
-雪州放眼公交使用率提高至60%，交通专家建议分阶段取消燃油补贴、征收拥堵费，减少民众对私人交通工具的依赖。
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/7bae431716e0fd930328770d9dfc4f8e.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州放眼公交使用率达六成 专家：须同步减少私人车辆使用</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/06/7f0e51bfae1cbe2de9fa56324a731265.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/11/a66bc93b9741da1fdc05dc7bca0f45fd.jpg?w=800&ssl=1&quality=75"></div>
-
-（莎阿南22日讯） 雪兰莪州放眼将公共交通使用率提高至至少60%，交通专家认为目标可以实现，但政府必须有系统地调整政策，减少民众对私人交通工具的依赖。
-
-他们建议，政府除了提供更多奖励措施鼓励民众搭乘公共交通，也应逐步落实减少私人车辆使用的措施，包括分阶段取消燃油补贴，以及在交通繁忙时段征收拥堵费。
-
-雪州大臣拿督斯里阿米鲁丁今年8月提呈 第二雪兰莪计划 （RS-2） 时宣布上述60%目标，并指出莎阿南轻快铁第三路线（LRT3）启用，为雪州减少私人车辆依赖提供契机。
-
-阿米鲁丁于11月13日提呈2027年雪州财政预算案时也宣布， 州政府将拨款2400万 令吉推动这项目标，包括提升雪州精明巴士（现称我们的雪兰莪巴士）服务、通过SEL 30计划提供每月30令吉 公共交通补贴 ， 以及在全州兴建总长35公里的行人步道。
-
-马来西亚公共交通使用者协会（4PAM）主席阿吉特佐尔指出，相关努力不能只着重于投资铁路和巴士服务，也不能仅依赖My50无限次公交月票及MyKOMUTER50电动火车无限次乘搭月票等交通补贴月票计划。
-
-他接受《雪兰莪媒体》访问时说，鼓励民众使用公共交通的政策，必须与减少私人车辆依赖的措施同步落实。
-
-阿吉特指出，尽管政府已投入数十亿令吉建设公共交通基础设施，但拥有私人交通工具对许多大马人而言，仍是一个具吸引力、甚至不可或缺的选择。
-
-他举例，乘用车销量在今年7月按年增加7%，达到6万8900辆。
-
-“这并不只是因为大马人喜欢买车。许多时候，他们购车是因为觉得没有其他实际可行的通勤选择，无论是上班、接送孩子上学，还是处理日常事务。”
-
-他建议，政府制定为期5至10年的全国转型计划，逐步让拥有私人汽车成为一种选择，而非生活所需，尤其是在公共交通网络较完善的大都会地区。
-
-他说，政府应先提升巴士和铁路服务、交通衔接、行人设施及票价整合，再逐步落实拥堵收费、按需求调整停车费、针对性燃油补贴，以及提高拥有多辆汽车家庭的相关收费等措施。
-
-阿吉特认为，马来西亚可以参考新加坡的车辆拥有政策，逐步提高私人车辆的拥有及使用成本，同时确保公共交通服务维持可负担及便利，但具体措施仍须根据本地情况调整。
-
-不过，他提醒，若突然限制车辆融资，可能对依赖私人交通工具的乡区及低收入家庭造成影响。因此，他建议，缩短贷款期限及降低融资比例等措施，应仅针对购买第二辆及第三辆汽车的消费者。
-
-他也强调，公共交通必须在行程时间方面优于私人车辆，尤其是在交通高峰时段，并建议设立巴士专用道、赋予巴士交通灯优先通行权，以及改善停车管理。
-
-“不要强迫民众放弃汽车，而是提供足够完善的公共交通系统，让他们愿意把汽车留在家中。”
-
-阿吉特补充，公共交通改善工作不应只着重扩大铁路及巴士网络，也必须加强首末哩交通衔接，让乘客更方便往返车站及目的地。
-
-另一方面，MDS交通规划与顾问公司董事经理罗斯里阿扎德指出，以目前的情况来看，雪州将公共交通使用率提高至60%是一项目标远大的计划，目前使用率约为20%。
-
-他说，尽管LRT3有望增加公共交通乘客量，但雪州其他许多地区仍高度依赖私人交通工具。
-
-“汽车和摩托车销量持续增加，加上汽油及柴油补贴，继续鼓励民众使用私人交通工具。公共交通转型仍然有限，目前只有少部分驾驶人士将车辆停放在LRT3、MRT第一及第二路线车站附近的转乘停车场（Park and Ride），再转乘公共交通。”
-
-罗斯里建议，政府提供免费公共交通服务，同时取消燃油补贴，并通过管制私人车辆的使用来减少依赖，而不是限制民众拥有车辆。
-
-不过，他提醒，提高汽车售价并非长远解决方案，因为只要车辆融资仍然容易取得，即使汽车价格上涨，民众仍可能继续购车。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fc98bdf7656da47b8714911aeb5319ca5.jpg&q=75"></div><p align="center"><em>目标式燃油补贴不带动物价 内贸部：公交车资维持稳定</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/9f52cc1ae82bf8f8ece09b7aabd6f836.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>【雪州议会】雪州培训交通事务官 提升公交系统协调效率</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/8afd41bb26979e700989da907f0923ad.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>【雪州议会】水灾·垃圾与公共交通 成本届议会焦点议题</em></p>
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/f32b0cadbed4a14c34ac0697ccd725c1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>【2027雪州财案】拨2400万改善公交 黄思汉：4大措施提升便利</em></p>
-
-標籤：公共交通、燃油补贴
 
 
 ---
@@ -2216,7 +2202,7 @@ KTM及ETS受路轨问题影响 部分列车延误逾1小时
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F9d17bb6a570afe1b37bc281d259f9e5c.jpg&q=75"></div><p align="center"><em>【驶向世界的巴生港2/3】加厘岛第三港口料2028年动工 启用后年处理量达3000万标准箱</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fca8f95b4fdb68b7d79777c9d662675aa.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/ca8f95b4fdb68b7d79777c9d662675aa.png?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F4f26e7c3c8c1ad3c8846bb1db8e61c1b.jpg&q=75"></div>
 
@@ -2268,7 +2254,7 @@ KTM及ETS受路轨问题影响 部分列车延误逾1小时
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F7a92c656cbb6092d73b84c003da2387d.png&q=75"></div><p align="center"><em>巴生港口全球十大 真正的考验，才刚开始！</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2Ffc62501b40817cd577e1e493c8c50917.png&q=75"></div><p align="center"><em>🚢 未受中东局势影响！巴生港首季吞吐量逆势增长5.2%📈</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/fc62501b40817cd577e1e493c8c50917.png?w=800&ssl=1&quality=75"></div><p align="center"><em>🚢 未受中东局势影响！巴生港首季吞吐量逆势增长5.2%📈</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F5a8d080dc3261a827d6de3de849fe1dc.png&q=75"></div><p align="center"><em>📦 PKFZ拟推海运电商一站式清关</em></p>
 
@@ -2280,7 +2266,7 @@ KTM及ETS受路轨问题影响 部分列车延误逾1小时
 
 *2025-12-09 00:30｜张语萱*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fca8f95b4fdb68b7d79777c9d662675aa.png&q=75"></div><p align="center"><em>【驶向世界的巴生港1/3】政策、地理与效率齐发力 巴生港口驶向世界级舞台</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/ca8f95b4fdb68b7d79777c9d662675aa.png?w=800&ssl=1&quality=75"></div><p align="center"><em>【驶向世界的巴生港1/3】政策、地理与效率齐发力 巴生港口驶向世界级舞台</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F3931e6b7f05bba6e983738bdf853113a.png&q=75"></div>
 
@@ -2342,7 +2328,7 @@ KTM及ETS受路轨问题影响 部分列车延误逾1小时
 
 在巴生港跻身全球前十的同时，港口扩张的下一步也已悄然展开。位于雪州加厘岛的“巴生第三港口”计划，被视为支撑未来货柜增长的关键布局。下一篇报道将聚焦这项备受瞩目的新港计划，解析它将如何改写巴生港的未来版图。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2Ffc62501b40817cd577e1e493c8c50917.png&q=75"></div><p align="center"><em>🚢 未受中东局势影响！巴生港首季吞吐量逆势增长5.2%📈</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/fc62501b40817cd577e1e493c8c50917.png?w=800&ssl=1&quality=75"></div><p align="center"><em>🚢 未受中东局势影响！巴生港首季吞吐量逆势增长5.2%📈</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2F5a8d080dc3261a827d6de3de849fe1dc.png&q=75"></div><p align="center"><em>📦 PKFZ拟推海运电商一站式清关</em></p>
 
@@ -2402,7 +2388,7 @@ KTM及ETS受路轨问题影响 部分列车延误逾1小时
 
 “废车拖走只是第一步，更大的问题在后面：很多车主根本不来认领，导致车库愈堆愈满，管理成本不断增加，这对地方政府是一大负担。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F09%2Fdf2d8719d73bf8fd0d01b855d699e155.jpg&q=75"></div><p align="center"><em>3管道加速废弃车处置程序 房政部新指南料明年2月落实</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/09/df2d8719d73bf8fd0d01b855d699e155.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>3管道加速废弃车处置程序 房政部新指南料明年2月落实</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F6c1347021ac8a431a0f6eecd66ccb11c.jpg&q=70"></div><p align="center"><em>法米：内阁同意修订弃置车管理指南</em></p>
 

@@ -1,6 +1,6 @@
 ### Two-day Christmas ceasefire between Ukraine and Russia begins
 
-*2026-12-23 23:27*
+*2026-12-24 01:04*
 
 Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.
 
@@ -22,17 +22,17 @@ Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor a
 
 
 ---
-### The complicated politics of Clint Eastwood
+### Who died in 2026? Notable deaths of the year
 
-*2026-12-23 22:56*
+*2026-12-24 00:09*
 
-The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.
+A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026.
 
 
 ---
-### US-China trade truce extended by six months, Bessent says
+### US-China trade truce extended by six months
 
-*2026-12-23 23:38*
+*2026-12-24 00:39*
 
 The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.
 
@@ -94,6 +94,14 @@ The broadcaster says journalists working for its Persian service and their famil
 
 
 ---
+### The complicated politics of Clint Eastwood
+
+*2026-12-23 22:56*
+
+The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.
+
+
+---
 ### The Man With No Name who became a giant of American cinema
 
 *2026-12-23 02:27*
@@ -107,14 +115,6 @@ Eastwood led the revival of the western genre and proved himself just as success
 *2026-12-23 15:16*
 
 Presenter Michael Parkinson asked Clint Eastwood about his introverted personality in 2003.
-
-
----
-### How Hollywood gunslinger Clint Eastwood turned his sights on local politics
-
-*2026-12-23 21:08*
-
-Clint Eastwood spent two years as mayor of Carmel-by-the-Sea, California, in the late 1980's, reforming zoning laws in the small coastal city.
 
 
 ---
@@ -166,6 +166,14 @@ Psychologists and board game experts share their tips for keeping the peace at C
 
 
 ---
+### The Papers: 'A fistful of memories and 'Have more babies'
+
+*2026-12-24 00:56*
+
+A majority of papers lead with tributes to Clint Eastwood, the legendary actor and director, who has died aged 96.
+
+
+---
 ### Trump's latest plans to revamp Washington could hinge on special New Year's Eve meeting
 
 *2026-12-23 06:08*
@@ -179,14 +187,6 @@ With Republicans losing control of Congress in January, Trump is hoping that a k
 *2026-12-23 09:57*
 
 Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.
-
-
----
-### Lily Collins hints Emily in Paris could return after final series
-
-*2026-12-23 04:06*
-
-After six years of berets, pastries and selfies, Emily in Paris is sashaying into its last season.
 
 
 ---

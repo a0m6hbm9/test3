@@ -1,3 +1,11 @@
+### SBS廣東話新聞 (2026 年 12 月 24 日)
+
+*2026-12-24 11:10*
+
+2026 年 12 月 24 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 【網絡危機餘波】Coles 兩周額外吸金 3.6 億 Woolworths 如何變陣救亡?
 
 *2026-12-24 10:44*
@@ -787,11 +795,3 @@ Learn everyday English useful for taking an item back to a shop. Practise explai
 *2026-12-12 10:23*
 
 2026 年 12 月 12 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast
-
-
----
-### SBS晚間新聞 (2026 年 12 月 11 日)
-
-*2026-12-11 18:30*
-
-請收聽本台為大家準備的每日重點新聞簡報。 #sbsaudiopodcast #sbscantonese #cantonese

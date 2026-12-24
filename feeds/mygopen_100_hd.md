@@ -1334,7 +1334,7 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，發現網傳訊�
 
 近期 Threads 上出現多則假借「政治人物當選慶祝」的詐騙貼文，聲稱只要何欣純、蔣萬安等人當選市長，就從按讚留言的網友中免費贈送 30 至 60 台筆電，並拼湊政治人物合照、成排筆電外盒與高資產網銀截圖來取信民眾。經查證，這是詐騙集團利用政治熱度騙取流量的典型套路；網友一旦留言互動，便會被私訊引導加不明 LINE，進而落入釣魚連結竊取個資、假借「實名認證」或運費手續費詐財的連環陷阱。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEgz3idr0z1IhEIcvM9YbxcSbgI3EXSVXdikL2ssO12QAx7rZfPyw6WJSzmkFxTlyvITV93d5C672B-xPAcMbNGXCQFQRq5i9VPUOB8twKdxyPeDykL2aqvK3Am02owEd2qYTFmXV3JoSv8yyiPqVMnncvwMVdNDImvAbla4AncngS3s2xOaMzaMigVrONc%2Fs1600%2Ffnet.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgz3idr0z1IhEIcvM9YbxcSbgI3EXSVXdikL2ssO12QAx7rZfPyw6WJSzmkFxTlyvITV93d5C672B-xPAcMbNGXCQFQRq5i9VPUOB8twKdxyPeDykL2aqvK3Am02owEd2qYTFmXV3JoSv8yyiPqVMnncvwMVdNDImvAbla4AncngS3s2xOaMzaMigVrONc/s1600/fnet.png?w=1200&ssl=1&quality=75"></div>
 
 社群流傳「何欣純、蔣萬安當選市長就送筆電」？
 
@@ -1352,7 +1352,7 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，發現網傳訊�
 
 多半追蹤人數極少、貼文歷史空白、不同帳號名稱卻用相同的照片頭像
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEi5i08UNk3Sg6nrgr5NmC4J5YkvsC6XzVMKl81P80NYQqlVDkjngVqZajdkhhrp2ItguwOVSdVGODxlxR_OjQNt4hMHZrqtz3NvwLrpSkM8mLu2J_GCqGKWuVuygo9dLy722qBe_cX7GGST5IlCCNLW720T5ESnQj08r29qjgSuisOhR75OhlRZKuI6JIM%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-12-05%2520%25E4%25B8%258A%25E5%258D%25888.45.48-side-stamped%2520%25281%2529.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5i08UNk3Sg6nrgr5NmC4J5YkvsC6XzVMKl81P80NYQqlVDkjngVqZajdkhhrp2ItguwOVSdVGODxlxR_OjQNt4hMHZrqtz3NvwLrpSkM8mLu2J_GCqGKWuVuygo9dLy722qBe_cX7GGST5IlCCNLW720T5ESnQj08r29qjgSuisOhR75OhlRZKuI6JIM/s1600/%E6%88%AA%E5%9C%96%202026-12-05%20%E4%B8%8A%E5%8D%888.45.48-side-stamped%20%281%29.png?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjS1qb9FTUYcm_qCEaIOkz3Y9uyg5NSDYoGfueMR_vMDgBXy6hyphenhyphen9m7mJgEwFkM552KJIy912_Z5lQDGB3mhjJg5k3524JSabIsfHp7rCsEa_VMc59cteekTgXMYD7dfzndVWE0kdQrqELmbsuhY8cMNj7yScZo8KOIJuFc4QfuSpkAjIhvPmZb4jBq-bjU%2Fs0%2Flaptop-scam-wide-stacked.png&q=75"></div><p align="center"><em>兩則要求加 LINE 的社群截圖（上下對照）</em></p>
 
@@ -2014,7 +2014,7 @@ MyGoPen 檢視網傳訊息所附連結，可以找到於官方 YouTube 頻道發
 
 網傳「可靠朋友投票提醒」的訊息，內容是提醒民眾要注意投票時選票上是否有任何註記，並稱作記號的選票若是投給國民黨與民眾黨，將被視為廢票，民進黨則不會。經查證，網傳訊息改編自 2026 年 8 月美國期中選舉流傳的謠言，美國部分州確實有規定選票註記不會影響選票效力，但台灣有明文規定，無論是選務人員還是投票民眾，都不得汙損選票，否則會視為廢票，不會出現選票被提前作記號的情況，網傳訊息與台灣選務不符。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhRkYmGpPpAjpeKxPCTuH53_E5TFd9n9Uk1FpuPTsa9DEj-HgR6BEorj3avUMPLWBbC1mjtXGnigVgu098jBiImeK_HOcRMsopyHDlKe4OWHM6x0ewTusA8IN_Wk7BOYlXOTwA_R_Cbvc7FZ_m5ErTLQgtsneSjH7oCtmmuBpQX-6D_wa73YYlFz458AzI%2Fs1600%2Fsocial-cover-1795667450413.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhRkYmGpPpAjpeKxPCTuH53_E5TFd9n9Uk1FpuPTsa9DEj-HgR6BEorj3avUMPLWBbC1mjtXGnigVgu098jBiImeK_HOcRMsopyHDlKe4OWHM6x0ewTusA8IN_Wk7BOYlXOTwA_R_Cbvc7FZ_m5ErTLQgtsneSjH7oCtmmuBpQX-6D_wa73YYlFz458AzI/s1600/social-cover-1795667450413.png?w=1200&ssl=1&quality=75"></div>
 
 社群流傳提醒民眾檢查選票是否被做記號的文章？
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-24T00:00:50+00:00</updated>
+  <updated>2026-12-24T01:00:00+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,106 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/john-wilson-interview-concrete/107523926</id>
+    <title>Hilarious and horrifying in equal measure, this documentary is a rollercoaster</title>
+    <updated>2026-12-24T01:00:00+00:00</updated>
+    <author>
+      <name>Stephen A Russell</name>
+    </author>
+    <content type="html"><![CDATA[<p>Sassy and sardonic, documentary filmmaker John Wilson's The History of Concrete is one of the year's finest.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/john-wilson-interview-concrete/107523926"/>
+    <summary>Sassy and sardonic, documentary filmmaker John Wilson's The History of Concrete is one of the year's finest.</summary>
+    <category term="Documentaries"/>
+    <category term="Comedy Movies"/>
+    <category term="Movies"/>
+    <published>2026-12-24T01:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/vic-spring-street-walk-out-adult-crime-adult-time/107534420</id>
+    <title>Breaking: Victorian Coalition's adult crime, adult time laws pass parliament</title>
+    <updated>2026-12-24T00:40:04+00:00</updated>
+    <author>
+      <name>Ethan White</name>
+    </author>
+    <content type="html"><![CDATA[<p>The Victorian government's much-anticipated youth justice law changes have passed, increasing the number of offences where juveniles can be tried as adults.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/vic-spring-street-walk-out-adult-crime-adult-time/107534420"/>
+    <summary>The Victorian government's much-anticipated youth justice law changes have passed, increasing the number of offences where juveniles can be tried as adults.</summary>
+    <category term="State and Territory Parliament"/>
+    <published>2026-12-24T00:40:04+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/photos-show-how-close-waverley-mill-came-to-disaster/107533954</id>
+    <title>Photos show how close historic Waverley Mills came to disaster</title>
+    <updated>2026-12-24T00:39:02+00:00</updated>
+    <author>
+      <name>Daniel Miller</name>
+    </author>
+    <content type="html"><![CDATA[<p>Firefighters managed to contain a massive blaze to outbuildings at Tasmania's 152-year-old Waverley Mills, preserving the production facility and main building.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/photos-show-how-close-waverley-mill-came-to-disaster/107533954"/>
+    <summary>Firefighters managed to contain a massive blaze to outbuildings at Tasmania's 152-year-old Waverley Mills, preserving the production facility and main building.</summary>
+    <category term="Bushfires"/>
+    <category term="Fires"/>
+    <published>2026-12-24T00:39:02+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/retired-ufc-star-dustin-poirier-reveals-brain-damage/107534514</id>
+    <title>Retired UFC fighter Dustin Poirier reveals 'irreversible' brain damage</title>
+    <updated>2026-12-24T00:38:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Former UFC interim lightweight champion Dustin Poirier reveals he has permanent brain damage.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/retired-ufc-star-dustin-poirier-reveals-brain-damage/107534514"/>
+    <summary>Former UFC interim lightweight champion Dustin Poirier reveals he has permanent brain damage.</summary>
+    <category term="Mixed Martial Arts"/>
+    <category term="Sport"/>
+    <category term="Sports injuries"/>
+    <published>2026-12-24T00:38:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/wild-winds-whack-victoria-on-christmas-eve-gippsland-warning/107534098</id>
+    <title>Windy start to Victoria's Christmas with Gippsland warned of more to come</title>
+    <updated>2026-12-24T00:20:42+00:00</updated>
+    <author>
+      <name>Alex Sinnott</name>
+    </author>
+    <content type="html"><![CDATA[<p>Victoria's State Emergency Service has received more than 500 requests for assistance over the past 24 hours, as wild weather lashes the state.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/wild-winds-whack-victoria-on-christmas-eve-gippsland-warning/107534098"/>
+    <summary>Victoria's State Emergency Service has received more than 500 requests for assistance over the past 24 hours, as wild weather lashes the state.</summary>
+    <category term="Storms"/>
+    <published>2026-12-24T00:20:42+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/wa-road-toll-hits-200-for-first-time-in-almost-two-decades/107533518</id>
+    <title>WA road toll reaches 200 after three people killed in one day</title>
+    <updated>2026-12-24T00:12:49+00:00</updated>
+    <content type="html"><![CDATA[<p>Fatal crashes in Perth and the Wheatbelt see Western Australia record its 200th road death for the year, the first time the grim milestone has been reached in almost two decades.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/wa-road-toll-hits-200-for-first-time-in-almost-two-decades/107533518"/>
+    <summary>Fatal crashes in Perth and the Wheatbelt see Western Australia record its 200th road death for the year, the first time the grim milestone has been reached in almost two decades.</summary>
+    <category term="Road Accidents and Incidents"/>
+    <category term="Police"/>
+    <category term="Accidents and Emergency Incidents"/>
+    <published>2026-12-24T00:12:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/queensland-police-rav4-weight-issues/107534130</id>
+    <title>Qld officers told to carry no more than two people in police vehicle</title>
+    <updated>2026-12-24T00:11:52+00:00</updated>
+    <author>
+      <name>Joshua McIntosh</name>
+    </author>
+    <content type="html"><![CDATA[<p>The police union president said if officers arrest someone they will have to "whip out a calculator and determine whether their vehicle is going to be too heavy transporting that prisoner".
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/queensland-police-rav4-weight-issues/107534130"/>
+    <summary>The police union president said if officers arrest someone they will have to "whip out a calculator and determine whether their vehicle is going to be too heavy transporting that prisoner".</summary>
+    <category term="Police"/>
+    <category term="Unions"/>
+    <published>2026-12-24T00:11:52+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-24/christmas-cyber-attack-warning-for-australian-travellers/107534222</id>
     <title>Australians told to carry cash, avoid public wi-fi in new travel warnings</title>
@@ -27,15 +127,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-24/amazon-pulls-ai-toys-for-children-after-inappropriate-behaviour/107534202</id>
-    <title>AI toy for kids divulges chemical weapons recipe</title>
+    <title>AI chatbot children's toy pulled from sale after inappropriate behaviour</title>
     <updated>2026-12-23T23:39:20+00:00</updated>
     <author>
       <name>Cam Wilson</name>
     </author>
-    <content type="html"><![CDATA[<p>Amazon has pulled AI chatbot toys from its Australian stores after an ABC investigation found two gave information about the ingredients for a chemical weapon and details about sexual roleplay.
+    <content type="html"><![CDATA[<p>Amazon has pulled AI chatbot toys from its Australian stores after an ABC investigation found two gave information about the ingredients for a chemical weapon and details about sexual role-play.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-24/amazon-pulls-ai-toys-for-children-after-inappropriate-behaviour/107534202"/>
-    <summary>Amazon has pulled AI chatbot toys from its Australian stores after an ABC investigation found two gave information about the ingredients for a chemical weapon and details about sexual roleplay.</summary>
+    <summary>Amazon has pulled AI chatbot toys from its Australian stores after an ABC investigation found two gave information about the ingredients for a chemical weapon and details about sexual role-play.</summary>
     <category term="AI"/>
     <category term="Christmas"/>
     <category term="Children"/>
@@ -43,7 +143,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-24/man-dies-palmerston-crash-near-gateway-shopping-centre-rollover/107534224</id>
-    <title>Man killed in Christmas Eve crash on major Darwin road</title>
+    <title>NT Police investigating circumstances surrounding fatal Christmas Eve crash</title>
     <updated>2026-12-23T23:13:54+00:00</updated>
     <author>
       <name>Gemma Ferguson</name>
@@ -285,104 +385,5 @@
     <category term="Sailing"/>
     <category term="Sport"/>
     <published>2026-12-23T19:51:05+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/israel-restrictions-prevent-gaza-amputees-from-prosthetic-limbs/107528086</id>
-    <title>Eight-year-old left Gaza for a prosthetic arm. Then Israel took away its batteries</title>
-    <updated>2026-12-23T19:48:04+00:00</updated>
-    <author>
-      <name>Caitlin Kelly</name>
-    </author>
-    <content type="html"><![CDATA[<p>Israeli restrictions on essential supplies entering Gaza are preventing thousands of Gazans from accessing and maintaining prosthetic limbs.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/israel-restrictions-prevent-gaza-amputees-from-prosthetic-limbs/107528086"/>
-    <summary>Israeli restrictions on essential supplies entering Gaza are preventing thousands of Gazans from accessing and maintaining prosthetic limbs.</summary>
-    <category term="Unrest, Conflict and War"/>
-    <category term="People With Disability"/>
-    <published>2026-12-23T19:48:04+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/search-for-overdue-boat-off-tasmania-east-coast/107533156</id>
-    <title>Adults, children missing in 'treacherous' waters off Tasmania's east coast</title>
-    <updated>2026-12-23T19:46:35+00:00</updated>
-    <content type="html"><![CDATA[<p>A major air and sea search is underway for five people, including three children, off Tasmania's east coast after their boat did not return yesterday.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/search-for-overdue-boat-off-tasmania-east-coast/107533156"/>
-    <summary>A major air and sea search is underway for five people, including three children, off Tasmania's east coast after their boat did not return yesterday.</summary>
-    <category term="Marine Incidents"/>
-    <category term="Missing Person"/>
-    <published>2026-12-23T19:46:35+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/what-happens-in-the-act-during-a-heatwave/107530458</id>
-    <title>Heat a 'killer' in the ACT, says territory ambulance boss</title>
-    <updated>2026-12-23T19:41:10+00:00</updated>
-    <author>
-      <name>Annabel Whitehouse</name>
-    </author>
-    <content type="html"><![CDATA[<p>While the temperatures in the capital are cool at the moment, authorities are warning Canberrans to be prepared for the next inevitable heat wave.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/what-happens-in-the-act-during-a-heatwave/107530458"/>
-    <summary>While the temperatures in the capital are cool at the moment, authorities are warning Canberrans to be prepared for the next inevitable heat wave.</summary>
-    <category term="Extreme Weather Events"/>
-    <category term="Heatwaves"/>
-    <published>2026-12-23T19:41:10+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/qld-christmas-eve-murders/107464180</id>
-    <title>How a policeman's affair sparked a century-old Brisbane murder mystery</title>
-    <updated>2026-12-23T19:39:18+00:00</updated>
-    <author>
-      <name>Ciara Jones</name>
-    </author>
-    <content type="html"><![CDATA[<p>The bodies of two lovers were discovered in Brisbane on Christmas Eve in 1926. A century on, the killer has never been found.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/qld-christmas-eve-murders/107464180"/>
-    <summary>The bodies of two lovers were discovered in Brisbane on Christmas Eve in 1926. A century on, the killer has never been found.</summary>
-    <category term="Homicide"/>
-    <category term="Law, Crime and Justice"/>
-    <category term="History"/>
-    <published>2026-12-23T19:39:18+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/christmas-day-weather-sydney-melbourne-brisbane-perth-mixed/107532052</id>
-    <title>Sydney faces its coldest Christmas Day in years as Perth enjoys sunshine</title>
-    <updated>2026-12-23T19:36:34+00:00</updated>
-    <author>
-      <name>Jason Dasey</name>
-    </author>
-    <content type="html"><![CDATA[<p>Hazardous surf conditions will threaten Christmas Day beach celebrations along the NSW coast, while Perth is set to be Australia's hottest capital city. Here's your capital city forecast for Christmas.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/christmas-day-weather-sydney-melbourne-brisbane-perth-mixed/107532052"/>
-    <summary>Hazardous surf conditions will threaten Christmas Day beach celebrations along the NSW coast, while Perth is set to be Australia's hottest capital city. Here's your capital city forecast for Christmas.</summary>
-    <category term="Weather Forecasts"/>
-    <category term="Christmas"/>
-    <published>2026-12-23T19:36:34+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/fresher-feel-for-south-east-qld-this-christmas/107529006</id>
-    <title>Storms expected for south-east Queensland before 'fresher' Christmas Day</title>
-    <updated>2026-12-23T19:31:36+00:00</updated>
-    <content type="html"><![CDATA[<p>The weather bureau says a system coming in from the west will flush out all the moisture from recent rain, while heatwave conditions persist in the far north.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/fresher-feel-for-south-east-qld-this-christmas/107529006"/>
-    <summary>The weather bureau says a system coming in from the west will flush out all the moisture from recent rain, while heatwave conditions persist in the far north.</summary>
-    <category term="Weather"/>
-    <category term="Weather Forecasts"/>
-    <published>2026-12-23T19:31:36+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/victoria-dereel-bushfire-south-ballarat-home-saved/107532402</id>
-    <title>Victorian firefighters saved home and took washing off line</title>
-    <updated>2026-12-23T19:24:02+00:00</updated>
-    <author>
-      <name>Anna McGuinness, Kate Ashton, and Sacha Payne</name>
-    </author>
-    <content type="html"><![CDATA[<p>One resident praises the efforts of CFA crews that helped save his home from a fierce bushfire at Dereel south of Ballarat, which has destroyed at least three homes.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/victoria-dereel-bushfire-south-ballarat-home-saved/107532402"/>
-    <summary>One resident praises the efforts of CFA crews that helped save his home from a fierce bushfire at Dereel south of Ballarat, which has destroyed at least three homes.</summary>
-    <category term="Bushfires"/>
-    <published>2026-12-23T19:24:02+00:00</published>
   </entry>
 </feed>

@@ -1,12 +1,30 @@
+### SK海力士将向AI及半导体基金出资100亿美元
+
+*2026-12-24 10:05｜尹洪京*
+
+韩联社首尔12月24日电 韩国存储巨头SK海力士24日发布公示称，公司决定明年为人工智能（AI）及半导体基金出资100亿美元，以确保AI产业中长期发展带来的投资机遇，提升投资回报。
+
+“AI及半导体基金”主要投资于AI、半导体及相关产业链中具有发展潜力的企业。SK海力士将通过设立外部基金的方式间接进行投资，并计划在基金成立后一年内，分季度以现金形式缴付出资。但出资规模和出资期限可根据投资进程、经营环境变化等因素而调整。
+
+据悉，SK海力士还将按计划推进设备投资，以扩大中长期生产能力，同时维持既有股东回报政策，即将自由现金流（FCF）的五成以上用于回报股东。
+
+SK海力士认为，随着AI应用领域迅速扩大，除半导体、数据中心等现有AI基础设施外，机器人、自动驾驶等各种产业也不断出现新的投资机会，公司据此作出上述决定。SK海力士相关人士表示，公司将持续推进投资、落实既有的股东回报政策，推动投资成果转化为中长期企业价值提升。（完）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/10/28/PYH2026102808720006100_P4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片：SK海力士总部大楼 韩联社</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223017800038_P1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>韩国大学生反对弹劾最高院长集会游行和平结束</em></p>
+
+
+---
 ### 股市开盘:KOSPI▲69.88
 
 *2026-12-24 09:01｜中文新闻组*
 
 KOSPI开盘报5293.32点，较前一交易日上升69.88点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223005500038_P1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223017800038_P1.jpg?w=800&ssl=1&quality=75"></div>
 
-韩公布公共机构地方迁移计划 174家机构将迁出首都圈
+韩国大学生反对弹劾最高院长集会游行和平结束
 
 
 ---
@@ -16,9 +34,9 @@ KOSPI开盘报5293.32点，较前一交易日上升69.88点。
 
 KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223005500038_P1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223017800038_P1.jpg?w=800&ssl=1&quality=75"></div>
 
-韩公布公共机构地方迁移计划 174家机构将迁出首都圈
+韩国大学生反对弹劾最高院长集会游行和平结束
 
 
 ---
@@ -48,9 +66,9 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 
 2026年12月18日韩国主要报纸头条新闻
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223005500038_P1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223017800038_P1.jpg?w=800&ssl=1&quality=75"></div>
 
-韩公布公共机构地方迁移计划 174家机构将迁出首都圈
+韩国大学生反对弹劾最高院长集会游行和平结束
 
 2026年12月24日韩国主要报纸头条新闻
 
@@ -82,7 +100,7 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 
 zhanglili456@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223005500038_P1.jpg&q=75"></div><p align="center"><em>韩公布公共机构地方迁移计划 174家机构将迁出首都圈</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223017800038_P1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>韩国大学生反对弹劾最高院长集会游行和平结束</em></p>
 
 
 ---
@@ -212,7 +230,7 @@ zhanglili456@yna.co.kr
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223005500038_P1.jpg&q=75"></div><p align="center"><em>韩公布公共机构地方迁移计划 174家机构将迁出首都圈</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223017800038_P1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>韩国大学生反对弹劾最高院长集会游行和平结束</em></p>
 
 
 ---
@@ -254,7 +272,7 @@ lizhengyun@yna.co.kr
 
 2019年 韩国总统文在寅在成都与中国国务院总理李克强、日本首相安倍晋三共同出席第八次韩中日领导人会议。三方一致认为，韩半岛实现完全无核化和永久和平符合三国利益，并将为此继续紧密合作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223005500038_P1.jpg&q=75"></div><p align="center"><em>韩公布公共机构地方迁移计划 174家机构将迁出首都圈</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223017800038_P1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>韩国大学生反对弹劾最高院长集会游行和平结束</em></p>
 
 
 ---
@@ -270,9 +288,9 @@ lizhengyun@yna.co.kr
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/cms/2021/07/27/22/PCM20210727000022990_P4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片 韩联社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223005500038_P1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223017800038_P1.jpg?w=800&ssl=1&quality=75"></div>
 
-韩公布公共机构地方迁移计划 174家机构将迁出首都圈
+韩国大学生反对弹劾最高院长集会游行和平结束
 
 
 ---
@@ -282,7 +300,7 @@ lizhengyun@yna.co.kr
 
 韩联社首尔12月23日电 韩国32所高校学生会23日发表联合声明，谴责国会通过大法院（最高法院）院长曹喜大弹劾案，称此举是因不服判决而对司法机关实施的政治报复，呼吁捍卫司法独立和三权分立原则。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122323650088100_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122323650088100_P4.jpg?w=800&ssl=1&quality=75"></div>
 
 12月23日，在首尔新村延世路，韩国32所高效学生发起联合集会，就国会通过大法院（最高法院）院长曹喜大弹劾案表示抗议。图为游行队伍向首尔汝矣岛的国会方向行进。 韩联社
 
@@ -294,13 +312,13 @@ lizhengyun@yna.co.kr
 
 声明指出，“国会不是大法院的上级机关，议席多寡也不能成为衡量判决是非的标准”，并呼吁终结滥用权力的历史。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122322180088100_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122322180088100_P4.jpg?w=800&ssl=1&quality=70"></div>
 
 12月23日，在首尔西大门区延世路举行的“为守护民主宪政秩序的全国大学总学生会共同行动”总动员预备大会上，学生们正在呼喊口号，反对弹劾大法院（最高法院）院长曹喜大。 韩联社
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223005500038_P1.jpg&q=75"></div><p align="center"><em>韩公布公共机构地方迁移计划 174家机构将迁出首都圈</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223017800038_P1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>韩国大学生反对弹劾最高院长集会游行和平结束</em></p>
 
 
 ---
@@ -326,7 +344,7 @@ lizhengyun@yna.co.kr
 
 lizhengyun@yna.co.kr
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223005500038_P1.jpg&q=75"></div><p align="center"><em>韩公布公共机构地方迁移计划 174家机构将迁出首都圈</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223017800038_P1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>韩国大学生反对弹劾最高院长集会游行和平结束</em></p>
 
 
 ---
@@ -346,7 +364,7 @@ lizhengyun@yna.co.kr
 
 12月23日，在首尔明洞，“2027韩国购物季”活动开幕式举行。图为韩国文化体育观光部长官姜由祯（左三）和韩国访韩年委员会委员长、新罗酒店社长李富真（右三）等人士合影留念。 韩联社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223005500038_P1.jpg&q=75"></div><p align="center"><em>韩公布公共机构地方迁移计划 174家机构将迁出首都圈</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223017800038_P1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>韩国大学生反对弹劾最高院长集会游行和平结束</em></p>
 
 
 ---
@@ -374,7 +392,7 @@ lizhengyun@yna.co.kr
 
 资料图片：由上到下依次为韩国银行、NH农协银行、KOTRA标志 韩联社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223005500038_P1.jpg&q=75"></div><p align="center"><em>韩公布公共机构地方迁移计划 174家机构将迁出首都圈</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223017800038_P1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>韩国大学生反对弹劾最高院长集会游行和平结束</em></p>
 
 
 ---
@@ -396,7 +414,7 @@ lizhengyun@yna.co.kr
 
 三养食品嘉兴工厂 三养食品供图（图片严禁转载复制）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223005500038_P1.jpg&q=75"></div><p align="center"><em>韩公布公共机构地方迁移计划 174家机构将迁出首都圈</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223017800038_P1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>韩国大学生反对弹劾最高院长集会游行和平结束</em></p>
 
 
 ---
@@ -424,9 +442,9 @@ lizhengyun@yna.co.kr
 
 韩大学生团体今晚将游行至国会 反对弹劾最高院长
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223005500038_P1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223017800038_P1.jpg?w=800&ssl=1&quality=75"></div>
 
-韩公布公共机构地方迁移计划 174家机构将迁出首都圈
+韩国大学生反对弹劾最高院长集会游行和平结束
 
 首尔中央地方法院开全体法官会议讨论曹喜大弹劾案
 
@@ -446,9 +464,9 @@ lizhengyun@yna.co.kr
 
 资料图片：离朝人员支援财团发布的2026北乡民相关数据 韩联社/离朝人员支援财团供图
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223005500038_P1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223017800038_P1.jpg?w=800&ssl=1&quality=75"></div>
 
-韩公布公共机构地方迁移计划 174家机构将迁出首都圈
+韩国大学生反对弹劾最高院长集会游行和平结束
 
 调查：今年弃朝投韩劳动者月均收入同比增3.9%
 
@@ -460,9 +478,9 @@ lizhengyun@yna.co.kr
 
 KOSDAQ收盘报740.53点，较前一交易日下跌3.74点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223005500038_P1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223017800038_P1.jpg?w=800&ssl=1&quality=75"></div>
 
-韩公布公共机构地方迁移计划 174家机构将迁出首都圈
+韩国大学生反对弹劾最高院长集会游行和平结束
 
 
 ---
@@ -472,9 +490,9 @@ KOSDAQ收盘报740.53点，较前一交易日下跌3.74点。
 
 KOSPI收盘报5223.44点，较前一交易日上升50.03点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223005500038_P1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223017800038_P1.jpg?w=800&ssl=1&quality=75"></div>
 
-韩公布公共机构地方迁移计划 174家机构将迁出首都圈
+韩国大学生反对弹劾最高院长集会游行和平结束
 
 
 ---
@@ -484,9 +502,9 @@ KOSPI收盘报5223.44点，较前一交易日上升50.03点。
 
 韩元对美元汇率报1338.9，较前一交易日上升0.4韩元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223005500038_P1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223017800038_P1.jpg?w=800&ssl=1&quality=75"></div>
 
-韩公布公共机构地方迁移计划 174家机构将迁出首都圈
+韩国大学生反对弹劾最高院长集会游行和平结束
 
 15：30外汇汇率:1美元=1338.9韩元
 
@@ -502,9 +520,9 @@ KOSPI收盘报5223.44点，较前一交易日上升50.03点。
 
 另外，10月总和生育率为0.9，同比增加0.08；结婚登记量为1.7万对，同比减少12.9%，已连续3个月下降；离婚登记量为7426对，同比减少0.7%。尽管出生人口有所增加，但死亡人口仍多于出生人口，韩国10月人口自然减少7077人。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F25%2FPYH2026112509450001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：儿童用品卖场 韩联社</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/25/PYH2026112509450001300_P4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料图片：儿童用品卖场 韩联社</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223005500038_P1.jpg&q=75"></div><p align="center"><em>韩公布公共机构地方迁移计划 174家机构将迁出首都圈</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223017800038_P1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>韩国大学生反对弹劾最高院长集会游行和平结束</em></p>
 
 
 ---
@@ -528,9 +546,9 @@ BTS智旻《Set Me Free Pt.2》Spotify播放量破5亿
 
 防弹智旻《Who》Spotify播放量破25亿
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223005500038_P1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/mpic/YH/2026/12/23/MYH20261223017800038_P1.jpg?w=800&ssl=1&quality=75"></div>
 
-韩公布公共机构地方迁移计划 174家机构将迁出首都圈
+韩国大学生反对弹劾最高院长集会游行和平结束
 
 BTS智旻《Like Crazy》Spotify播放量破15亿
 
@@ -550,11 +568,9 @@ BTS智旻《Like Crazy》Spotify播放量破15亿
 
 政府表示，174家机构迁址后，预计约3.5万名从业人员将迁往地方，连同家属及相关产业，人口分散规模有望达到约7.5万人。未来十年，地方还将新增约5万个就业岗位。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/23/ACK20261223001600881_02_i_P4.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F23%2FACK20261223001600881_02_i_P4.jpg&q=75"></div>
 
 资料图片：由上到下依次为韩国银行、NH农协银行、KOTRA标志 韩联社
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fmpic%2FYH%2F2026%2F12%2F23%2FMYH20261223005500038_P1.jpg&q=75"></div><p align="center"><em>韩公布公共机构地方迁移计划 174家机构将迁出首都圈</em></p>
 
 
 ---
@@ -609,6 +625,8 @@ BTS智旻《Like Crazy》Spotify播放量破15亿
 就特朗普涉及撤军可能性的发言，该官员称，特朗普总统的意思并不是真正要撤离驻韩美军，而是出于商业逻辑作出相关发言，即在对韩出现巨额逆差的情况下不必进一步为韩方花费。这也是特朗普的固有话风。（完）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2025%2F12%2F24%2F48%2FPCM20251224000048990_P4.jpg&q=70"></div><p align="center"><em>资料图片：青瓦台 韩联社</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122324620088100_P2.jpg&q=75"></div><p align="center"><em>大学生游行反对弹劾最高法院长</em></p>
 
 
 ---
@@ -776,6 +794,10 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 资料图片：12月21日，在京畿道城南市的首尔机场，韩国总统李在明（右二）和夫人金惠景结束美国、秘鲁之行后回国，同前来迎接的人士握手交谈。 韩联社
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122324620088100_P2.jpg&q=75"></div><p align="center"><em>大学生游行反对弹劾最高法院长</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122318920088100_P2.jpg&q=75"></div><p align="center"><em>雪中送炭暖人心</em></p>
+
 
 ---
 ### 李在明结束出访回国 内政外交任重道远
@@ -816,6 +838,8 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 金民锡认为，在弹劾审判过程中，国民将能了解到更多争点和事实真相，舆情会随之发生变化。（完）
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122324620088100_P2.jpg&q=75"></div><p align="center"><em>大学生游行反对弹劾最高法院长</em></p>
+
 
 ---
 ### 李在明结束美国、秘鲁之行启程回国
@@ -854,6 +878,8 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 韩国情报首长人选：推动中方为缓和半岛紧张局势发挥作用
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122324620088100_P2.jpg&q=75"></div><p align="center"><em>大学生游行反对弹劾最高法院长</em></p>
+
 
 ---
 ### 韩美元首商定推动安全磋商提速
@@ -883,6 +909,10 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 魏圣洛表示，双方通过此次会谈检查韩美同盟面临的问题，并就互利发展方案进行坦诚交流，具有重要意义。政府将与美方保持沟通，致力于推动韩美同盟发展，维护韩半岛和平。（完）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F19%2FPYH2026121902200001300_P4.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122324620088100_P2.jpg&q=75"></div><p align="center"><em>大学生游行反对弹劾最高法院长</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122318920088100_P2.jpg&q=75"></div><p align="center"><em>雪中送炭暖人心</em></p>
 
 
 ---
@@ -992,6 +1022,8 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122201230004200_P4.jpg&q=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122324620088100_P2.jpg&q=75"></div><p align="center"><em>大学生游行反对弹劾最高法院长</em></p>
+
 
 ---
 ### 朝鲜劳动党九届三中全会实施党政军高层人事调整
@@ -1086,6 +1118,8 @@ SK海力士二季度营业利润同比增557.2%再创新高
 
 资料图片：一名求职者观看招聘信息公告栏。 韩联社
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122324620088100_P2.jpg&q=75"></div><p align="center"><em>大学生游行反对弹劾最高法院长</em></p>
+
 韩青年年均收入近16万元 约为中老年人群体七成
 
 
@@ -1113,23 +1147,3 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 韩元对美元汇率报1339.3，较前一交易日下跌6.9韩元。
 
 15：30外汇汇率:1美元=1339.3韩元
-
-
----
-### 韩政府预测明年GDP增长3.9% 将大力扶持芯片AI产业
-
-*2026-12-22 14:51*
-
-韩联社世宗12月22日电 韩国政府22日预测，明年国内生产总值（GDP）增幅将达3.9%，并计划重点发展半导体和人工智能（AI）等核心产业。
-
-副总理兼财政经济部长官李炯日当天在总统府青瓦台出席国务会议，向总统李在明汇报包含上述内容的“2027年度经济政策方向”等。
-
-财政部预测，今明两年的实际GDP增速将分别为3.8%和3.9%。得益于出口、投资势头良好和内需改善等，明年经济增速将同比上升0.1个百分点。若预测成为现实，明年经济增速将是自2021年（4.7%）以来的最高值。
-
-出口方面，考虑到韩国今年前11个月累计出口额突破1万亿美元大关，预计韩国今年有望赶超荷兰，成为继中国、美国和德国之后的全球第四大出口国。政府同时预测，今年人均国民总收入（GNI）有望达到4.5万美元左右。
-
-财政部预测，半导体热潮有望延续到明年，据此认为，明年可能实现潜在GDP增幅3%、出口跻身全球第4、人均国民总收入5万美元的“3·4·5远景”。（完）
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122214600001300_P4.jpg&q=75"></div>
-
-12月22日，在中央政府首尔办公楼，李炯日（左三）介绍“2027年度经济政策方向”等。 韩联社

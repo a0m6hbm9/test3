@@ -1,3 +1,261 @@
+### 美中同意貿易休戰延長6個月　美財長：到明年7/10 - 國際
+
+*2026-12-24 08:45｜華視新聞網*
+
+美中同意貿易休戰延長6個月 美財長：到明年7/10
+
+美國總統川普與中國國家主席習近平，上週進行今年第4次會晤之後，美國財政部長貝森特23日宣布，延長美中貿易休戰時間。
+
+原本貿易休戰將在2027年1月10日到期，美中雙方同意延長6個月至7月10日，貝森特的聲明中提到，這能避免對經濟造成不必要的干擾。不過美國媒體指出，休戰協議包含美國同意不實施新的科技管制，換取中國不封鎖稀土元素出口。然而美國國會21日通過的限制AI晶片出口至中國的法案，雖然川普還沒有簽署，法案也還沒上路，但已為兩國貿易停戰增添新的變數。
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+日本沖繩將舉行大規模居民撤離演練 日媒：以台灣有事為前提
+
+耶誕休戰前俄羅斯空襲烏克蘭 教宗致電澤倫斯基聲援
+
+美財長：美中同意貿易休戰延長至明年7月10日
+
+秘魯山崩已54死！ 洪災.高溫襲 全國進入緊急狀態
+
+SpaceX坦承對烏克蘭星鏈限速 為保護平民已局部解除
+
+俄耶誕停火前轟炸基輔總部 紅十字會譴責違反國際法
+
+韓國大學生寒冬上街發聲 盼成為不畏任何權力的世代
+
+報復美國晶片法案 中國考慮擴大稀土出口限制
+
+美議員警告：美若對古巴動武 恐給中國犯台理由
+
+俄軍耶誕停火前發動攻擊 紅十字會基輔總部陷火海
+
+沙丘3中國宣傳接連喊卡 央視原定週末重播前作也遭撤換
+
+英媒：中俄聯手監控英國國會政要 鎖定批評中國者
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115294.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115291.jpg"></div>
+
+今舒適溫暖早晚稍涼 耶誕節恐迎寒流全台凍
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115292.jpg"></div>
+
+標籤：貿易、延長、休戰
+
+
+---
+### 俄耶誕停火前轟炸基輔總部　紅十字會譴責違反國際法 - 國際
+
+*2026-12-24 08:45｜華視新聞網*
+
+俄耶誕停火前轟炸基輔總部 紅十字會譴責違反國際法
+
+烏克蘭總統澤倫斯基23日批評，俄羅斯總統普丁在耶誕節停火前對能源設施、橋樑，甚至是紅十字會辦公室進行攻擊，呼籲國際社會不要忽視節慶期間的攻擊事件。
+
+紅十字會國際委員會也發出強烈譴責，指出國際人道法明確規定，平民與民用物體，包括人道救援設施在內，任何時候都必須免於攻擊，紅十字會認為，這次事件正反映了烏克蘭人民多年來經歷的危機，並直言這種情況不能繼續下去。
+
+烏克蘭總統 澤倫斯基說：「因俄羅斯襲擊這是艱難的一天，俄羅斯人故意選在耶誕節前，和我們商定的停火前做出這種，公然的邪惡行為，超過80枚飛彈，其中許多是彈道飛彈，對我們的能源設施橋樑進行攻擊。」
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+日本沖繩將舉行大規模居民撤離演練 日媒：以台灣有事為前提
+
+報復美國晶片法案 中國考慮擴大稀土出口限制
+
+川普將買美紅十字會總部 當作擴建白宮園區空間
+
+英媒：中俄聯手監控英國國會政要 鎖定批評中國者
+
+美財長：美中同意貿易休戰延長至明年7月10日
+
+美議員警告：美若對古巴動武 恐給中國犯台理由
+
+SpaceX坦承對烏克蘭星鏈限速 為保護平民已局部解除
+
+耶誕休戰前俄羅斯空襲烏克蘭 教宗致電澤倫斯基聲援
+
+俄軍耶誕停火前發動攻擊 紅十字會基輔總部陷火海
+
+韓國大學生寒冬上街發聲 盼成為不畏任何權力的世代
+
+沙丘3中國宣傳接連喊卡 央視原定週末重播前作也遭撤換
+
+秘魯山崩已54死！ 洪災.高溫襲 全國進入緊急狀態
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233114892.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115293.jpg"></div>
+
+標籤：紅十字會、違反、譴責、國際法、轟炸
+
+
+---
+### 秘魯山崩已54死！　洪災.高溫襲　全國進入緊急狀態 - 國際
+
+*2026-12-24 08:40｜華視新聞網*
+
+秘魯山崩已54死！ 洪災.高溫襲 全國進入緊急狀態
+
+秘魯發生山崩，公路遭到掩埋，已經造成至少54人死亡，當地官員表示，還有超過60人失蹤。
+
+包括公車在內,不少車輛被困在泥漿跟水中，這也是秘魯一週內第二次重大土石流災害。路透社指出，這是從1950年有現代紀錄以來，最嚴重的洪水跟異常高溫，祕魯當局已經宣布，全國進入緊急狀態。
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+沙丘3中國宣傳接連喊卡 央視原定週末重播前作也遭撤換
+
+報復美國晶片法案 中國考慮擴大稀土出口限制
+
+美財長：美中同意貿易休戰延長至明年7月10日
+
+求職詐騙囚禁泰3孤島 240人遭斷糧虐打幸獲救
+
+耶誕休戰前俄羅斯空襲烏克蘭 教宗致電澤倫斯基聲援
+
+瑞士名錶勞力士系統被駭 個資外流急向客戶示警
+
+韓國大學生寒冬上街發聲 盼成為不畏任何權力的世代
+
+俄軍耶誕停火前發動攻擊 紅十字會基輔總部陷火海
+
+SpaceX坦承對烏克蘭星鏈限速 為保護平民已局部解除
+
+英媒：中俄聯手監控英國國會政要 鎖定批評中國者
+
+美議員警告：美若對古巴動武 恐給中國犯台理由
+
+日本沖繩將舉行大規模居民撤離演練 日媒：以台灣有事為前提
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115291.jpg"></div>
+
+今舒適溫暖早晚稍涼 耶誕節恐迎寒流全台凍
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115292.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115290.jpg"></div>
+
+林姿妙新科議員長子林宜弘 涉信大案100萬交保
+
+標籤：山崩、秘魯、掩埋、緊急
+
+
+---
+### 報復美國晶片法案　中國考慮擴大稀土出口限制 - 國際
+
+*2026-12-24 08:40｜華視新聞網*
+
+報復美國晶片法案 中國考慮擴大稀土出口限制
+
+路透社報導，中國正考慮擴大稀土出口管制、甚至不排除全面禁運，以反制美國國會通過的晶片出口管制法案。
+
+北京2025年10月曾宣布，規定部份外國產品，即便中國稀土原料價值只占產品總值的0.1%，也要申請出口許可，以加強對晶片製造與相關設備的審查，現在更考慮再擴大管制。
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+俄軍耶誕停火前發動攻擊 紅十字會基輔總部陷火海
+
+耶誕休戰前俄羅斯空襲烏克蘭 教宗致電澤倫斯基聲援
+
+美議員警告：美若對古巴動武 恐給中國犯台理由
+
+求職詐騙囚禁泰3孤島 240人遭斷糧虐打幸獲救
+
+韓國大學生寒冬上街發聲 盼成為不畏任何權力的世代
+
+大摩經濟學家：中美科技博弈 北京「稀土牌」有用
+
+沙丘3中國宣傳接連喊卡 央視原定週末重播前作也遭撤換
+
+瑞士名錶勞力士系統被駭 個資外流急向客戶示警
+
+美財長：美中同意貿易休戰延長至明年7月10日
+
+SpaceX坦承對烏克蘭星鏈限速 為保護平民已局部解除
+
+日本沖繩將舉行大規模居民撤離演練 日媒：以台灣有事為前提
+
+英媒：中俄聯手監控英國國會政要 鎖定批評中國者
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115291.jpg"></div>
+
+今舒適溫暖早晚稍涼 耶誕節恐迎寒流全台凍
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115290.jpg"></div>
+
+林姿妙新科議員長子林宜弘 涉信大案100萬交保
+
+標籤：中國、晶片、出口、稀土
+
+
+---
+### 今舒適溫暖早晚稍涼　耶誕節恐迎寒流全台凍 - 氣象
+
+*2026-12-24 08:40｜華視新聞網*
+
+今舒適溫暖早晚稍涼 耶誕節恐迎寒流全台凍
+
+今(24)日水氣減少，臺灣附近吹著偏東到東北風，迎風面基隆北海岸、東半部地區、大臺北山區及恆春半島仍有局部短暫雨，其他地區為多雲到晴，清晨中南部山區亦有零星降雨；白天依舊舒適溫暖，桃園以北及宜蘭、花蓮高溫約23至25度，新竹以南及臺東可以來到26至29度，早晚稍涼，各地低溫約18至21度，早出晚歸請多添加衣物。
+
+[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
+
+下波冷氣團可能更強！ 氣象署曝聖誕節降溫「北部探10度」
+
+今「冬至」冷氣團續影響 白天回溫迎風面有雨
+
+週五全台氣溫驟降 元旦還有一波冷空氣「北部恐有雨」
+
+今水氣增北東局部雨 耶誕恐迎寒流全台急凍
+
+入冬最低溫！耶誕連假冷空氣到 「先濕後乾」下探10度
+
+連假恐挑戰今年首波寒流！台北僅剩10°C、高雄12°C 今起一路冷到明年初
+
+水氣稍增加 東半部局部雨 其他地區有零星降雨機率
+
+強冷空氣週五來襲「挑戰寒流」！ 氣象署曝「最冷時段」：低溫探9度
+
+今晚探10度！ 明起3天回暖 耶誕恐有強烈冷氣團
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115290.jpg"></div>
+
+林姿妙新科議員長子林宜弘 涉信大案100萬交保
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612243115271.jpg"></div>
+
+韓國大學生寒冬上街發聲 盼成為不畏任何權力的世代
+
+標籤：天氣、氣象、華視生活氣象
+
+
+---
+### 林姿妙新科議員長子林宜弘　涉信大案100萬交保 - 政治
+
+*2026-12-24 08:30｜華視新聞網*
+
+林姿妙新科議員長子林宜弘 涉信大案100萬交保
+
+涉嫌貪污被停職的宜蘭縣長林姿妙，她的長子林宜弘，雖然這次選上議員，明天即將就職，卻捲入媽媽擔任縣長期間的信大水泥非常規交易弊案！檢調懷疑林宜弘經營的礦業公司，涉嫌透過政商關係，向縣府疏通，不法獲利數千萬元；而且不只林宜弘，林姿妙的次子林佑澤，也疑似扮演不同角色！法院昨晚裁定,林宜弘和林佑澤兄弟倆，分別以五十萬和一百萬交保，前立委楊吉雄也以一百萬元交保，三人都被限制出境、出海。
+
+走出地檢署先整理儀容，看到媒體守候勉強擠出笑容的，是宜蘭縣新科議員林宜弘，他的媽媽是涉貪被停職中的，宜蘭縣長林姿妙，記者VS.宜蘭縣議員當選人林宜弘(林姿妙長子)說：「(會覺得很無辜嗎)，小心，謝謝謝謝。」
+
+不發一語快步離開，身為林姿妙長子這次選上議員，但二十五日就職前先被檢調約談，以一百萬元交保而且家人之中不只他，林姿妙次子林佑澤親友說：「謝謝謝謝，你們也辛苦了。」林姿妙的次子林宜弘的弟弟林佑澤，也以五十萬元交保。同案被約談的，還有前立委楊吉雄，記者VS.前立委楊吉雄說：「覺得檢方這樣，(辛苦辛苦辛苦)。」
+
+「刁難」核發空氣污染操作許可證，還有減排標準，迫使信大水泥低價出售石灰石，她的次子林佑澤疑似找朋友掛名，成立人頭企業社洽購原料，向信大水泥低價買原料，再以較高價格轉售，不法獲利疑似超過兩千萬元，選舉期間母子常同框拜票，宜蘭縣長林姿妙，兩年前因案被停職，長子林宜弘今年參選議員，吊車尾進縣議會。
+
+不過檢調卻發現，林宜弘經營的礦業公司，涉嫌透過政商關係關說，疑似向縣府單位疏通，提供行政便利，不法獲利數百萬到數千萬元涉嫌貪污，宜蘭地檢署主任檢察官陳怡龍(聲源)說：「被告林某，林某涉犯貪污治罪條例，第5條第1項第3款，不違背職務受賄等罪嫌。」林宜弘在就職前夕涉嫌貪污，雖然獲得法院裁定交保，但檢方也可能火速抗告，會不會影響二十五號的宣誓就職，還是未知數但可以確定的是，林姿妙幾乎全家都捲進司法風暴，林宜弘未來的政治生涯備受檢視。
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115170.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/f2/f1/fa/30/f2f1fa3052b73872565b0b42ee26e293.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/84/72/19/8d/8472198de72629e0d48c85adb324583f.webp"></div>
+
+標籤：議員、弊案、貪污、交保、林姿妙、林宜弘
+
+
+---
 ### 求職詐騙囚禁泰3孤島　240人遭斷糧虐打幸獲救 - 國際
 
 *2026-12-23 21:45｜華視新聞網*
@@ -100,7 +358,7 @@ CNN記者蒙哥馬利說：「當局指出，獲救的240人目前正在泰國�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611283106191.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115085.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115085.jpg&q=1"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612233115079.jpg&q=75"></div>
 
@@ -142,11 +400,11 @@ CNN記者蒙哥馬利說：「當局指出，獲救的240人目前正在泰國�
 
 捷運動物園站地下停車場 12月31日晚間7點後結束營運
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fd2%2F16%2Fb6%2F1b%2Fd216b61ba89bf009cb95ef2385966dc1.webp&q=75"></div><p align="center"><em>圖 / 北市動物園</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/d2/16/b6/1b/d216b61ba89bf009cb95ef2385966dc1.webp"></div><p align="center"><em>圖 / 北市動物園</em></p>
 
 台北市立動物園今（23）日表示，為配合捷運環狀線南環段 Y01 站及「生態主題園區及周邊停車場 BOT/OT 案」開發案的地下共構工程，位於該基地的「捷運動物園站地下停車場」 將於 2026 年 12 月 31 日晚間 7 點後 正式關閉並停止營運，以全面封閉基地進行地下共構工程施工。園方提醒，開車前來動物園的遊客們，請利用動物園站堤外停車場及捷運木柵機廠停車場，更鼓勵遊客們選擇便利、環境友善的綠色交通，搭乘捷運、公車前來動物園。 圖 / 北市動物園
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb4%2Fd3%2F96%2Fdc%2Fb4d396dcbbe59b3133df30cb7e270a00.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/b4/d3/96/dc/b4d396dcbbe59b3133df30cb7e270a00.webp"></div>
 
 動物園指出，原鄰近台北市立動物園的「園外服務中心（Zoo Mall）」於 2014 年停用拆除後，闢為保育公園及水舞廣場等公園綠地，其地下一、二層停車場仍由委託單位營運持續對外提供停車服務。今為配合捷運環狀線南環段 Y01 站及台北市政府推動該基地的「生態主題園區及周邊停車場 BOT/OT案」開發案的地下共構工程，需全面封閉基地進行下構施工，因此原位於基地內的「捷運動物園站地下停車場」（位於文山區新光路二段28號）委外廠商將自 2026 年 12 月 31 日夜間 7 點正式結束營業並於同日清空停車場不再開放。
 
@@ -158,11 +416,11 @@ CNN記者蒙哥馬利說：「當局指出，獲救的240人目前正在泰國�
 
 動物園說，位於捷運動物園站後方區域的機車停車格，目前仍維持開放提供停放機車。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc1%2Fd6%2F91%2Ffa%2Fc1d691facc5d10871b29848439f8e5d4.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/c1/d6/91/fa/c1d691facc5d10871b29848439f8e5d4.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fe2%2F20%2F5e%2F7b%2Fe2205e7bc837dd62b6a12d5198f30d6b.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/e2/20/5e/7b/e2205e7bc837dd62b6a12d5198f30d6b.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fdd%2F2f%2F15%2F82%2Fdd2f158225c09de6ab81335a260f02df.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/dd/2f/15/82/dd2f158225c09de6ab81335a260f02df.webp"></div>
 
 標籤：動物園、台北、停車場、北市動物園
 
@@ -174,7 +432,7 @@ CNN記者蒙哥馬利說：「當局指出，獲救的240人目前正在泰國�
 
 週五全台氣溫驟降 元旦還有一波冷空氣「北部恐有雨」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F01%2F18%2F80%2F9b%2F0118809b851f6f9f44f1352f779e75b6.webp&q=1"></div><p align="center"><em>(圖/氣象署)</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/01/18/80/9b/0118809b851f6f9f44f1352f779e75b6.webp"></div><p align="center"><em>(圖/氣象署)</em></p>
 
 本週五(25日)首波強烈大陸冷氣團南下，有機會達到寒流等級，中央氣象署表示，最冷時段落在週六(26日)晚間到週日(27日)清晨，全台各地都有可能降到10度低溫。這波冷空氣預計影響到下週一(28日)清晨，到了31日至元旦預估有另一波冷空氣報到。
 
@@ -186,11 +444,11 @@ CNN記者蒙哥馬利說：「當局指出，獲救的240人目前正在泰國�
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/89/46/9c/1b/89469c1b85cf18356428d5ad614c1050.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F85%2F89%2F34%2F01%2F8589340148d3db4362077ef5fedefdef.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/85/89/34/01/8589340148d3db4362077ef5fedefdef.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F83%2F25%2Fe3%2F9f%2F8325e39fce6abf6ce6541a386a74c799.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/83/25/e3/9f/8325e39fce6abf6ce6541a386a74c799.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fab%2Fdc%2F5e%2Fbe%2Fabdc5ebed0a2882cf2c6714e5dcdb831.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/ab/dc/5e/be/abdc5ebed0a2882cf2c6714e5dcdb831.webp"></div>
 
 標籤：寒流、跨年、天氣、冷氣團、降溫、氣象
 
@@ -248,50 +506,6 @@ CNN記者蒙哥馬利說：「當局指出，獲救的240人目前正在泰國�
 
 
 ---
-### 舒適溫暖早晚稍涼　中南部留意局部霧 - 氣象
-
-*2026-12-23 19:27｜華視新聞網*
-
-今(23)日受中層水氣移入影響，除迎風面東半部及恆春半島有短暫雨，其他地區也有局部、零星的降雨；白天舒適溫暖，東半部高溫22至24度，西半部26至28度，早晚稍涼，中部以北及東北部低溫約15至17度，其他地區18至20度。明(24)日水氣減少，臺灣附近吹著偏東到東北風，迎風面基隆北海岸、東半部地區、大臺北山區及恆春半島仍有局部短暫雨，其他地區為多雲到晴；白天依舊舒適溫暖，桃園以北及宜蘭、花蓮高溫約23至25度，新竹以南及臺東可以來到26至29度，早晚稍涼，各地低溫約28至21度，早出晚歸請多添加衣物。離島天氣，澎湖多雲，20至23度；金門晴時多雲，17至21度；馬祖陰短暫雨，15至16度。
-
-[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
-
-連假恐挑戰今年首波寒流！台北僅剩10°C、高雄12°C 今起一路冷到明年初
-
-入冬最低溫！耶誕連假冷空氣到 「先濕後乾」下探10度
-
-下波冷氣團可能更強！ 氣象署曝聖誕節降溫「北部探10度」
-
-今晚探10度！ 明起3天回暖 耶誕恐有強烈冷氣團
-
-強冷空氣週五來襲「挑戰寒流」！ 氣象署曝「最冷時段」：低溫探9度
-
-今「冬至」冷氣團續影響 白天回溫迎風面有雨
-
-週五全台氣溫驟降 元旦還有一波冷空氣「北部恐有雨」
-
-水氣稍增加 東半部局部雨 其他地區有零星降雨機率
-
-今北部.宜蘭整日冷 中部以北.宜花低溫12度
-
-今水氣增北東局部雨 耶誕恐迎寒流全台急凍
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115219.jpg&q=75"></div>
-
-秦慧珠開箱蔣萬安桌前電腦 揭幕僚提示內容
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115217.jpg&q=75"></div>
-
-季節限定天丼！ 當季海味「廣島牡蠣」成碗中主角
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115218.jpg&q=75"></div>
-
-歷史創舉！ SpaceX「星艦」第16次試飛 成功完整回收
-
-標籤：天氣、氣象、華視生活氣象
-
-
----
 ### 「春仔花」不只妝點新娘　巧手匠轉戰成神明造型師 - 藝文
 
 *2026-12-15 18:00｜華視新聞網*
@@ -316,7 +530,7 @@ CNN記者蒙哥馬利說：「當局指出，獲救的240人目前正在泰國�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115247.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612233115252.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612233115252.jpg"></div>
 
 標籤：彰化、傳承、手藝、傳統工藝、花
 
@@ -326,23 +540,23 @@ CNN記者蒙哥馬利說：「當局指出，獲救的240人目前正在泰國�
 
 *2026-09-04 16:57｜華視新聞網*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/b3/74/04/9c/b374049c4ee736dd81b9972ea131efa3.webp"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
 
 電源雙雄台達電和光寶科，近期股價表現兩樣情！台達電漲幅壓抑，光寶科卻逆勢大漲，半年來漲幅將近一倍，讓不少台達電投資人感到無奈。資深分析師蔡明翰分析，不同屬性的投資人，就會做出不一樣的選擇，以目前盤勢來看，光寶科適合短線操作，長線還是選擇台達電。
 
 蔡明翰比對台達電和光寶科優勢並指出，台達電是AI電力基礎建設龍頭，台達電護城河較深且廣，盈餘能見度高；光寶科集中於特定強勢產品，盈餘快速改善但波動較大。他進一步解釋，光寶科因為現在基期低，所以相對比較有成長空間，但波動也會因此變大。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2Fc9%2Fa7%2Ff7%2F56c9a7f7eb6f129b5b88145d3ae7c7ec.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/56/c9/a7/f7/56c9a7f7eb6f129b5b88145d3ae7c7ec.webp"></div>
 
 從未來預估獲利成長幅度來看，資料顯示，台達電去年EPS成長幅度是70%，2026年再成長77%，甚至到2027年還有58.5%的成長幅度；光寶科2025年EPS成長幅度是27%，2026年成長52%，2027年成長13.5%。以目前的預估來看，長線來看，台達電是較有成長潛力，光寶科則是反映今年營收的成長。
 
 蔡明翰建議，剛進買進台達電的投資人，若是閒錢這筆資金最好抱到年底，相對來說風險會比較低，如果只是1-2週的時間，短線較難獲利。總結而言，短線可考慮光寶科，長線則建議選擇市占率高且技術層次較佳的台達電。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/9c/dd/bd/bd/9cddbdbd22b3b6add211a92a895eb033.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/08/43/d8/d7/0843d8d77eac5b29a7a20afbc211919d.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/4a/bc/7d/19/4abc7d19a49365468cb4b9555476a3d6.webp"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612233115241.jpg&q=75"></div>
 
@@ -426,13 +640,13 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 外來種綠鬣蜥肆虐農田！南台灣最強獵龍部隊出動｜華視新聞雜誌
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fbe%2F6a%2F22%2Fc6%2Fbe6a22c6595e8a99e68790c061a55ca6.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/be/6a/22/c6/be6a22c6595e8a99e68790c061a55ca6.webp"></div>
 
 深耕在地母語教育 翁章梁：要讓孩子們聽懂台語俗諺
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611073098709.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611073098709.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611073098708.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611073098708.jpg"></div>
 
 標籤：配音、教育、文化、華視新聞雜誌、台語、影片、水電、訊息
 
@@ -452,7 +666,7 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202602/20260228-1266964.jpg"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612233115260.jpg&q=75"></div>
 
@@ -498,15 +712,15 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 張勝德.陳美玲4宜蘭老將未登記參選！ 藍黨部急開會討論
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202607%2F202607083053289.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202607/202607083053289.jpg"></div>
 
 藍白推經部主責「無人機」遭綠批 藍委：國防部仍監督機密
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fac%2Fec%2F8c%2Faf%2Facec8caf5fcbfb87fb794643f8d80fae.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/ac/ec/8c/af/acec8caf5fcbfb87fb794643f8d80fae.webp"></div>
 
 痛批翁曉玲「一稿13用」亂砍13部會預算 吳思瑤：無差別預算恐攻
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202606%2F202606163044611.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202606/202606163044611.jpg"></div>
 
 會期中！ 立委現身印尼台商晚宴 政院籲速審預算
 
@@ -528,10 +742,10 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/78/1f/58/5c/781f585ce3351b3e886ae8e4ac097362.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1c%2F11%2F73%2F0d%2F1c11730d47ff24cb985cbca528365ef2.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/1c/11/73/0d/1c11730d47ff24cb985cbca528365ef2.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9d%2F97%2F32%2F1e%2F9d97321e8d548bdaf81af89df4710fd8.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/9d/97/32/1e/9d97321e8d548bdaf81af89df4710fd8.webp"></div>
 
 標籤：高雄、音樂、亞洲明星盛典AAA

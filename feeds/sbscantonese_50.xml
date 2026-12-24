@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast/sbs-cantonese</id>
   <title>SBS Cantonese（澳洲特別廣播服務粵語頻道）</title>
-  <updated>2026-12-24T10:44:00+11:00</updated>
+  <updated>2026-12-24T11:10:00+11:00</updated>
   <author>
     <name>SBS Cantonese（澳洲特別廣播服務粵語頻道）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.sbs.com.au.ico</icon>
   <subtitle>SBS Cantonese（澳洲特別廣播服務粵語頻道） 自動轉載 ─ 授權：版權屬澳洲特別廣播服務公司（SBS）及公眾</subtitle>
+  <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-news-24122026/xxeustl0a</id>
+    <title>SBS廣東話新聞 (2026 年 12 月 24 日)</title>
+    <updated>2026-12-24T11:10:00+11:00</updated>
+    <content type="html"><![CDATA[<p>2026 年 12 月 24 日 SBS 廣東話節目詳盡早晨新聞報道。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-news-24122026/xxeustl0a"/>
+    <summary><![CDATA[2026 年 12 月 24 日 SBS 廣東話節目詳盡早晨新聞報道。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
+    <published>2026-12-24T11:10:00+11:00</published>
+  </entry>
   <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cyber-crisis-fallout-coles-reaps-360m-extra-in-two-weeks-how-is-woolworths-fighting-back/3lsmqlx15</id>
     <title>【網絡危機餘波】Coles 兩周額外吸金 3.6 億 Woolworths 如何變陣救亡?</title>
@@ -499,15 +509,5 @@
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/20261217-sbscantonese-nightly-news/332e72du7"/>
     <summary><![CDATA[請收聽本台為大家準備的每日重點新聞簡報。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
     <published>2026-12-17T18:30:00+11:00</published>
-  </entry>
-  <entry>
-    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/do-you-think-you-have-enough-food-reserve-for-emergency-situaion/z6ahvwf0m</id>
-    <title>家中應急物資儲備充足嗎？</title>
-    <updated>2026-12-17T15:54:00+11:00</updated>
-    <content type="html"><![CDATA[<p>超市巨頭 Woolworths 遭受網絡攻擊後，造成部份食品及貨物供應不足，或供應鏈中斷。大家認為自己在應急儲備方面，是否準備充足？<br /><br />#sbsaudiopodcast #sbscantonese #cantonese
-</p>]]></content>
-    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/do-you-think-you-have-enough-food-reserve-for-emergency-situaion/z6ahvwf0m"/>
-    <summary><![CDATA[超市巨頭 Woolworths 遭受網絡攻擊後，造成部份食品及貨物供應不足，或供應鏈中斷。大家認為自己在應急儲備方面，是否準備充足？<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
-    <published>2026-12-17T15:54:00+11:00</published>
   </entry>
 </feed>
