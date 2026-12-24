@@ -1,3 +1,109 @@
+### 金边市将连续四天开放四臂湾步行街，迎接2027年新年
+
+*2026-12-24｜Agence Kampuchea Presse - AKP*
+
+柬新社 金边， 2026 年 12 月 24 日
+
+金边市政府将于2026年12月31日至2027年1月3日连续四天开放四臂湾 步行街，以庆祝2027年新年的到来，并促进旅游业发展、推动地方经济增长及弘扬柬埔寨文化。
+
+步行街每天开放时间为下午6时至晚上11时，期间将举办丰富多彩的柬埔寨传统艺术与文化表演、娱乐活动、本地产品展览，并设有提供各种美食的摊位。
+
+根据金边市政府于周四发布的通告，此次活动旨在为当地居民以及国内外游客提供愉快的体验，同时展示柬埔寨的艺术、文化和传统。
+
+金边市政府邀请社会各界人士前往 四臂湾 步行街，共同参与新年庆祝活动。
+
+四臂湾 步行街于2025年6月21日正式启用，此前已进行了近五个月的试运行。目前，该步行街已成为金边市中心最具活力的夜间旅游目的地之一。
+
+该步行街沿西索瓦码头延伸，从柬埔寨邮政总局一直延伸至王宫。平时每逢星期六和星期日开放，时间为下午6时至晚上11时。
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/24/CxMWyeArrzUHLwtRQByGaX9z7tAwPuIN9iFyrALU.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/24/3AYfUDNAITYLqJHSPQOayW1gdCOwZdWRmzQMO9fP.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/24/YENvfoJvG60N870HDRreULkMQ1049YLL2z4siQnW.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/VdRE6gx8DRP9OhupJPLv33qBiUII10czRvaZdBzs.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/TRxluX20RRl4BEMjXn1CABt3cHmfoMJ9NMF0bbY9.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+
+
+---
+### 柬埔寨加强司法与执法部门合作，严厉打击网络诈骗
+
+*2026-12-24｜Agence Kampuchea Presse - AKP*
+
+柬新社 金边， 2026 年 12 月 24 日
+
+柬埔寨司法官员与执法部门负责人举行会议，以加强各部门之间的协调配合，推动该国持续开展打击网络诈骗行动。
+
+柬埔寨副首相兼司法部长高乐（H.E. Koeut Rith）与负责特别任务的高级部长、打击网络诈骗委员会秘书处负责人蔡西纳里（H.E. Santibinbit Chhay Sinarith）于周三下午共同主持了此次会议。
+
+会议在柬埔寨皇家司法学院举行，出席人员包括司法部领导、委员会秘书处成员、金边及各地区上诉法院院长和检察总长，以及全国各市、各省法院的审判长和检察官。
+
+此次会议旨在提高工作效率，确保司法部门与执法机构，特别是与皇家政府打击网络诈骗委员会之间采取统一协调的行动，以解决当前执法工作中面临的各种挑战，并进一步加强执法力度。
+
+会上，高乐副首相敦促各级法院和检察官继续将网络诈骗案件列为优先处理事项，严格依法审理案件，并与相关部门保持密切合作。
+
+他还呼吁司法部门加快案件审理进度，并妥善做好被查封资产的临时管理工作，以配合法院审理程序，同时维护相关资产的经济价值。
+
+此外，高乐副首相指示各级法院和检察官采取更加积极主动的工作方式，确保打击利用科技手段实施诈骗活动的专项行动取得实效。
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/24/CxMWyeArrzUHLwtRQByGaX9z7tAwPuIN9iFyrALU.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/24/3AYfUDNAITYLqJHSPQOayW1gdCOwZdWRmzQMO9fP.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/24/YENvfoJvG60N870HDRreULkMQ1049YLL2z4siQnW.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/VdRE6gx8DRP9OhupJPLv33qBiUII10czRvaZdBzs.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/TRxluX20RRl4BEMjXn1CABt3cHmfoMJ9NMF0bbY9.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+
+
+---
+### 柬埔寨国家银行实施为期两周的紧急数字转账限制措施
+
+*2026-12-24｜Agence Kampuchea Presse - AKP*
+
+柬新社 金边， 2026 年 12 月 24 日
+
+据一份新闻通告称，鉴于网络安全威胁日益增加，柬埔寨国家银行（NBC）已临时限制银行间转账及跨机构 KHQR 二维码支付，限制措施为期两周。
+
+该临时限制措施将于2026年12月25日起生效，旨在采取预防性措施，加强网络安全，保护客户资金及个人信息，以应对日益严峻的网络攻击威胁。
+
+根据央行于12月23日发布的正式公告，所有在柬埔寨运营的银行及金融机构，须将银行间转账及跨机构 KHQR 二维码支付的单笔交易金额限制在200万柬币（KHR）以内，约合500美元。
+
+该指令同时授权各银行及金融机构，在认为有必要确保自身业务运营安全的情况下，可临时全面暂停跨机构交易。
+
+对于需要办理超过上述临时限额交易的客户，仍可前往所属银行或金融机构的实体柜台办理。
+
+柬埔寨国家银行指出，部分金融机构已率先采取预防措施，包括加强安全防护、临时暂停部分数字银行服务、增加额外身份验证程序、调整业务运营限额以及降低交易额度等。
+
+央行同时强调，此次临时限制措施属于预防性措施，是针对当前本地、区域及全球金融体系面临的网络安全风险上升而采取的应对行动，并不意味着柬埔寨银行及金融机构目前正遭受直接网络攻击或发生网络安全入侵事件。
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/24/CxMWyeArrzUHLwtRQByGaX9z7tAwPuIN9iFyrALU.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/24/3AYfUDNAITYLqJHSPQOayW1gdCOwZdWRmzQMO9fP.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/24/YENvfoJvG60N870HDRreULkMQ1049YLL2z4siQnW.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/VdRE6gx8DRP9OhupJPLv33qBiUII10czRvaZdBzs.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/TRxluX20RRl4BEMjXn1CABt3cHmfoMJ9NMF0bbY9.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+
+
+---
 ### “柬中治党治国研究中心”在金边正式揭牌
 
 *2026-12-23｜Agence Kampuchea Presse - AKP*
@@ -16,15 +122,15 @@
 
 ——文/柬埔寨国家通讯社（AKP）特约记者 宋姝君
 
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/24/CxMWyeArrzUHLwtRQByGaX9z7tAwPuIN9iFyrALU.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/24/3AYfUDNAITYLqJHSPQOayW1gdCOwZdWRmzQMO9fP.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/24/YENvfoJvG60N870HDRreULkMQ1049YLL2z4siQnW.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/VdRE6gx8DRP9OhupJPLv33qBiUII10czRvaZdBzs.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/TRxluX20RRl4BEMjXn1CABt3cHmfoMJ9NMF0bbY9.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/qGb6G4v804xz8Sc4MrnjgMSYFN9umUYsRjfeMbOI.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/7MGn8XiClWvHMudNtsYndSy8hnI7L9ssPWmQx7ZB.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/21/z1peFZNBqMwXXGCo1flJSZo0drctMAv8zItwNkSM.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
 
@@ -52,15 +158,15 @@
 
 关于柬埔寨与泰国边境局势，洪玛奈亲王重申，柬埔寨致力于通过和平方式解决相关问题，并以国际法为基础，遵循两国现有协议。
 
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/24/CxMWyeArrzUHLwtRQByGaX9z7tAwPuIN9iFyrALU.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/24/3AYfUDNAITYLqJHSPQOayW1gdCOwZdWRmzQMO9fP.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/24/YENvfoJvG60N870HDRreULkMQ1049YLL2z4siQnW.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/VdRE6gx8DRP9OhupJPLv33qBiUII10czRvaZdBzs.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/TRxluX20RRl4BEMjXn1CABt3cHmfoMJ9NMF0bbY9.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/qGb6G4v804xz8Sc4MrnjgMSYFN9umUYsRjfeMbOI.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/7MGn8XiClWvHMudNtsYndSy8hnI7L9ssPWmQx7ZB.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/21/z1peFZNBqMwXXGCo1flJSZo0drctMAv8zItwNkSM.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
 
@@ -84,15 +190,15 @@
 
 此次访问预计将为两国立法机构和政治协商机构之间的合作注入新的动力，进一步深化两国全面战略合作伙伴关系和议会交往，同时有助于推动柬埔寨议会外交，并为促进地区及世界的和平、稳定与可持续发展作出贡献。
 
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/24/CxMWyeArrzUHLwtRQByGaX9z7tAwPuIN9iFyrALU.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/24/3AYfUDNAITYLqJHSPQOayW1gdCOwZdWRmzQMO9fP.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/24/YENvfoJvG60N870HDRreULkMQ1049YLL2z4siQnW.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/VdRE6gx8DRP9OhupJPLv33qBiUII10czRvaZdBzs.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/TRxluX20RRl4BEMjXn1CABt3cHmfoMJ9NMF0bbY9.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/qGb6G4v804xz8Sc4MrnjgMSYFN9umUYsRjfeMbOI.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/7MGn8XiClWvHMudNtsYndSy8hnI7L9ssPWmQx7ZB.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/21/z1peFZNBqMwXXGCo1flJSZo0drctMAv8zItwNkSM.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
 
@@ -116,15 +222,15 @@
 
 关于柬埔寨与泰国边境问题，昆索达丽亲王阁下感谢中国为柬泰双方达成停火协议所作出的斡旋努力。该协议于2025年12月通过《抚仙共识》达成，结束了武装冲突，并恢复了边境地区的和平。 王沪宁阁下重申，中国将继续发挥斡旋作用，帮助柬埔寨和泰国通过和平方式解决分歧，推动边境地区恢复正常秩序。
 
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/24/CxMWyeArrzUHLwtRQByGaX9z7tAwPuIN9iFyrALU.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/24/3AYfUDNAITYLqJHSPQOayW1gdCOwZdWRmzQMO9fP.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/24/YENvfoJvG60N870HDRreULkMQ1049YLL2z4siQnW.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/VdRE6gx8DRP9OhupJPLv33qBiUII10czRvaZdBzs.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/TRxluX20RRl4BEMjXn1CABt3cHmfoMJ9NMF0bbY9.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/qGb6G4v804xz8Sc4MrnjgMSYFN9umUYsRjfeMbOI.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/7MGn8XiClWvHMudNtsYndSy8hnI7L9ssPWmQx7ZB.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/21/z1peFZNBqMwXXGCo1flJSZo0drctMAv8zItwNkSM.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
 
@@ -150,15 +256,15 @@
 
 她补充说，柬埔寨政府将继续主张通过对话和双边机制，以和平方式解决边界争端，并遵循国际法及联合边界委员会（JBC）的职权范围。
 
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/24/CxMWyeArrzUHLwtRQByGaX9z7tAwPuIN9iFyrALU.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/24/3AYfUDNAITYLqJHSPQOayW1gdCOwZdWRmzQMO9fP.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/24/YENvfoJvG60N870HDRreULkMQ1049YLL2z4siQnW.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/VdRE6gx8DRP9OhupJPLv33qBiUII10czRvaZdBzs.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/TRxluX20RRl4BEMjXn1CABt3cHmfoMJ9NMF0bbY9.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/qGb6G4v804xz8Sc4MrnjgMSYFN9umUYsRjfeMbOI.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/7MGn8XiClWvHMudNtsYndSy8hnI7L9ssPWmQx7ZB.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/21/z1peFZNBqMwXXGCo1flJSZo0drctMAv8zItwNkSM.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
 
@@ -200,15 +306,15 @@
 
 第四，洪森亲王表示，掌握权力的人必须努力维护和巩固权力。他进一步解释说，这种权力来源于人民的支持，而领导人只有通过为人民做好事、切实服务人民，才能赢得人民的支持。
 
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/24/CxMWyeArrzUHLwtRQByGaX9z7tAwPuIN9iFyrALU.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/24/3AYfUDNAITYLqJHSPQOayW1gdCOwZdWRmzQMO9fP.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/24/YENvfoJvG60N870HDRreULkMQ1049YLL2z4siQnW.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/VdRE6gx8DRP9OhupJPLv33qBiUII10czRvaZdBzs.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/TRxluX20RRl4BEMjXn1CABt3cHmfoMJ9NMF0bbY9.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/qGb6G4v804xz8Sc4MrnjgMSYFN9umUYsRjfeMbOI.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/7MGn8XiClWvHMudNtsYndSy8hnI7L9ssPWmQx7ZB.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/21/z1peFZNBqMwXXGCo1flJSZo0drctMAv8zItwNkSM.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
 
@@ -238,117 +344,15 @@
 
 该发言人表示，柬埔寨的目标是尽快改善当前局势，恢复正常秩序、和平与持久稳定。
 
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/VdRE6gx8DRP9OhupJPLv33qBiUII10czRvaZdBzs.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/24/CxMWyeArrzUHLwtRQByGaX9z7tAwPuIN9iFyrALU.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/TRxluX20RRl4BEMjXn1CABt3cHmfoMJ9NMF0bbY9.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/24/3AYfUDNAITYLqJHSPQOayW1gdCOwZdWRmzQMO9fP.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/qGb6G4v804xz8Sc4MrnjgMSYFN9umUYsRjfeMbOI.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/7MGn8XiClWvHMudNtsYndSy8hnI7L9ssPWmQx7ZB.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/21/z1peFZNBqMwXXGCo1flJSZo0drctMAv8zItwNkSM.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
-
-標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
-
-
----
-### “柬埔寨制造”的这一年
-
-*2026-12-18｜Agence Kampuchea Presse - AKP*
-
-柬新社 金边，2026年12月18日 一批柬埔寨鲜榴莲从产地出发，经公路运抵老挝，再转乘中老铁路进入中国，全程最快约5天。走海运，这段路需要15至20天。今年6月，柬埔寨农产品经老挝转运中国的通道正式开通。
-
-这一年，柬埔寨产品加快走向海外，也在国内市场扩大份额。今年2月，商业部启动“#MadeInCambodia”国货运动，参与超市每月拿出一周集中推广本土产品。截至8月，参与门店已超过700家。据行业代表估计，国货目前约占国内市场的30%，而20年前仅为2%。
-
-泰柬边境冲突也加速了这一变化。冲突激发了民众的民族认同感和本土消费意识，带动支持国货的风潮。据柬埔寨海关官员年初介绍，泰国消费品进口下降约六成，被禁商品进口降至零，部分泰国品牌饮料、牛奶也因消费者抵制而面临销售困难。
-
-洪玛奈首相提出，希望未来10年柬埔寨本土产品占超市商品的80%，进口商品降至20%。他同时呼吁发展日用品制造和农工业加工，让更多本土原料在国内加工后再出口。
-
-农业出口继续扩大。今年1至11月，柬埔寨大米出口约120万吨，创历史新高。2025年，柬埔寨“Phka Rumduol”香米第七次获得“世界最佳大米”称号。今年1至7月，柬埔寨对华鲜榴莲出口5738吨，接近2025年全年的40倍。香蕉、腰果等农产品出口也保持增长。
-
-制造业正向更多领域延伸。柬埔寨目前共有15个汽车组装项目，其中10家已投产，累计投资近2.48亿美元，创造2774个就业岗位。丰田Fortuner和Hilux已在柬组装生产；今年9月，广汽集团与本地合作伙伴TH汽车制造公司在磅清扬省的组装工厂正式投产，设计年产能约1万辆。12月，雪佛兰生产线也在同一工厂启用，在柬组装的汽车品牌更加多样。这些工厂主要面向国内市场，逐步替代部分整车进口。洪玛奈首相还敦促组装厂与本土企业合作生产零部件，减少对进口零件的依赖。
-
-轮胎、电子元件、自行车等工业产品出口持续增长。江苏通用科技、万力轮胎等中资企业已在柬投资设厂。其中，万力轮胎位于新巴域经济特区的工厂今年1月落成，是该公司海外扩张的重要一步。传统服装、鞋类产业继续发挥出口支撑作用，新兴制造业则进一步丰富了出口产品种类。
-
-2026年前11个月，柬埔寨国际贸易总额达到695.4亿美元，同比增长20.3%，已超过2025年全年；出口额为329.4亿美元，同比增长20.6%。
-
-过去很长一段时间，“Made in Cambodia”多是缝在衣服内侧的一个标签。这一年，它出现在国内超市的货架上，出现在发往中国、菲律宾、欧美的集装箱里，也出现在本地组装下线的汽车上。2029年，柬埔寨将告别最不发达国家身份，“柬埔寨制造”正在成为这个国家新的名片。
-
-——文/柬埔寨国家通讯社（AKP）特约记者 宋姝君
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/24/YENvfoJvG60N870HDRreULkMQ1049YLL2z4siQnW.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/VdRE6gx8DRP9OhupJPLv33qBiUII10czRvaZdBzs.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/TRxluX20RRl4BEMjXn1CABt3cHmfoMJ9NMF0bbY9.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/qGb6G4v804xz8Sc4MrnjgMSYFN9umUYsRjfeMbOI.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/7MGn8XiClWvHMudNtsYndSy8hnI7L9ssPWmQx7ZB.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/21/z1peFZNBqMwXXGCo1flJSZo0drctMAv8zItwNkSM.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
-
-標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
-
-
----
-### 中国最高政治顾问将于下周对柬埔寨进行正式友好访问
-
-*2026-12-18｜Agence Kampuchea Presse - AKP*
-
-柬新社 金边，2026年12月18日 -- 中共中央政治局常委、全国政协主席王沪宁阁下将率领高级别代表团，于2026年12月22日至23日对柬埔寨进行正式友好访问。
-
-此次访问应柬埔寨参议院主席、柬埔寨人民党主席洪森亲王（Samdech Akka Moha Sena Padei Techo Hun Sen）的邀请进行。
-
-根据柬埔寨参议院秘书处发布的新闻稿，访问期间，王沪宁阁下将觐见柬埔寨国王诺罗敦·西哈莫尼陛下，并与参议院主席洪森亲王举行双边会谈。此外，他还将礼节性拜会国民议会议长昆索达莉亲王（Samdech Maha Rathsapheathika Thipadei Khuon Sudary），以及柬埔寨王国政府首相洪玛奈亲王（Samdech Moha Borvor Thipadei Hun Manet）。
-
-中国领导人还计划向独立纪念碑及已故国父诺罗敦·西哈努克国王纪念碑敬献花圈，并参观柬埔寨国家博物馆。
-
-此次访问预计将成为柬中关系发展历程中的又一重要里程碑，进一步加强两国立法机构及政治协商机构之间的合作。
-
-此次访问还将有助于深化两国牢不可破的友谊、全面战略伙伴关系及议会合作，同时推动柬埔寨议会外交发展，并促进地区及世界的和平、稳定与可持续发展。
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/VdRE6gx8DRP9OhupJPLv33qBiUII10czRvaZdBzs.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/TRxluX20RRl4BEMjXn1CABt3cHmfoMJ9NMF0bbY9.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/qGb6G4v804xz8Sc4MrnjgMSYFN9umUYsRjfeMbOI.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/7MGn8XiClWvHMudNtsYndSy8hnI7L9ssPWmQx7ZB.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/21/z1peFZNBqMwXXGCo1flJSZo0drctMAv8zItwNkSM.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
-
-標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
-
-
----
-### 柬埔寨抗议泰国军方在格纳寺（K’nar Temple）的活动，要求立即停止
-
-*2026-12-18｜Agence Kampuchea Presse - AKP*
-
-柬新社 金边，2026年12月18日 -- 柬埔寨文化艺术部强烈抗议泰国军方于12月17日在格纳寺（K’nar Temple）单方面开展的活动。该部指出，据报道，泰方组织并安排学生在该地点种植竹树，此举侵犯了柬埔寨的主权和领土完整。
-
-文化艺术部于12月18日发表声明指出，上述活动发生在柬埔寨主权领土范围内的寺庙区域，可能构成企图在当地制造既成事实并巩固占领的行为。该部同时警告，此类干预行为可能对寺庙的实体状况、考古完整性、真实性及文化价值造成损害。
-
-该部强调，凡是在柬埔寨文化遗产地开展的活动，包括植树、景观美化、建筑施工及修复工程，若未经柬埔寨主管当局同意，均属非法行为，必须依据国际法，特别是1954年《海牙公约》，立即无条件停止。
-
-文化艺术部呼吁泰国军方及有关当局立即停止所有未经授权的活动，不得进一步进行任何干预，并充分尊重柬埔寨的国家主权、领土完整及文化遗产。
-
-声明最后补充说，柬埔寨始终致力于通过对话、相互尊重、国际法以及既定的双边机制，以和平方式解决争端。
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/VdRE6gx8DRP9OhupJPLv33qBiUII10czRvaZdBzs.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/TRxluX20RRl4BEMjXn1CABt3cHmfoMJ9NMF0bbY9.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/qGb6G4v804xz8Sc4MrnjgMSYFN9umUYsRjfeMbOI.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/7MGn8XiClWvHMudNtsYndSy8hnI7L9ssPWmQx7ZB.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/21/z1peFZNBqMwXXGCo1flJSZo0drctMAv8zItwNkSM.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
 
@@ -374,15 +378,15 @@
 
 <div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/12/3.jpg?w=1200&ssl=1&quality=75"></div>
 
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/24/CxMWyeArrzUHLwtRQByGaX9z7tAwPuIN9iFyrALU.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/24/3AYfUDNAITYLqJHSPQOayW1gdCOwZdWRmzQMO9fP.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/24/YENvfoJvG60N870HDRreULkMQ1049YLL2z4siQnW.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/VdRE6gx8DRP9OhupJPLv33qBiUII10czRvaZdBzs.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/TRxluX20RRl4BEMjXn1CABt3cHmfoMJ9NMF0bbY9.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/qGb6G4v804xz8Sc4MrnjgMSYFN9umUYsRjfeMbOI.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/7MGn8XiClWvHMudNtsYndSy8hnI7L9ssPWmQx7ZB.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/21/z1peFZNBqMwXXGCo1flJSZo0drctMAv8zItwNkSM.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
 

@@ -8,7 +8,7 @@
 
 近日有人在網上翻看Google地圖街景歷史，發現這個空間，十幾年來經歷了一場耐人尋味的變形記。原本是一個藍色花槽，2019年花槽不見了，變成斜路，並被圍欄封起；2020年又變成鐵馬圍封；2023年再改成樓梯；2024年仍一度處於圍封狀態，其後才正式開放。
 
-<div align="center"><img src="https://live.staticflickr.com/65535/55724423327_c927a6c0b9_h.jpg"></div><p align="center"><em>2009年利東邨道Google 地圖街景</em></p>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55724423327_c927a6c0b9_h.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2009年利東邨道Google 地圖街景</em></p>
 
 2009年利東邨道（Google地圖街景截圖）
 
@@ -16,7 +16,7 @@
 
 2017年利東邨道（Google地圖街景截圖）
 
-<div align="center"><img src="https://live.staticflickr.com/65535/55724423322_a220416d82_h.jpg"></div><p align="center"><em>2019年利東邨道Google 地圖街景</em></p>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55724423322_a220416d82_h.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2019年利東邨道Google 地圖街景</em></p>
 
 2019年利東邨道（Google地圖街景截圖）
 
@@ -24,11 +24,11 @@
 
 2020年利東邨道（Google地圖街景截圖）
 
-<div align="center"><img src="https://live.staticflickr.com/65535/55725544473_cb31ad8cef_h.jpg"></div><p align="center"><em>2022年利東邨道Google 地圖街景</em></p>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55725544473_cb31ad8cef_h.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2022年利東邨道Google 地圖街景</em></p>
 
 2022年利東邨道（Google地圖街景截圖）
 
-<div align="center"><img src="https://live.staticflickr.com/65535/55724423292_07e356e074_h.jpg"></div><p align="center"><em>2023年利東邨道Google 地圖街景</em></p>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55724423292_07e356e074_h.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2023年利東邨道Google 地圖街景</em></p>
 
 2023年利東邨道（Google地圖街景截圖）
 
@@ -72,11 +72,11 @@
 
 如今這幾級樓梯挨著斜路，新舊修補痕跡頗為明顯。每到放學時間，總有家長及外傭會站在樓梯間接送放學，學生則會走原有的斜路。它不完美，轉角局促。但每一部分，都對應一個年代的規矩。
 
-<div align="center"><img src="https://live.staticflickr.com/65535/55725603939_175275e24f_h.jpg"></div><p align="center"><em>2024年利東邨道Google 地圖街景</em></p>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55725603939_175275e24f_h.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2024年利東邨道Google 地圖街景</em></p>
 
 2024年利東邨道（Google地圖街景截圖）
 
-<div align="center"><img src="https://live.staticflickr.com/65535/55725603959_33a1efbd3f_h.jpg"></div><p align="center"><em>利東邨道的樓梯1</em></p>
+<div align="center"><img src="https://i0.wp.com/live.staticflickr.com/65535/55725603959_33a1efbd3f_h.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>利東邨道的樓梯1</em></p>
 
 利東邨道的樓梯
 

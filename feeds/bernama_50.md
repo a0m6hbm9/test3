@@ -20,8 +20,6 @@
 
 文告强调，保障16岁以下用户的线上安全，需要政府、平台、家长、监护人及社会各界共同努力。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/831bc11a99fd4eee692a2cd6780d312e5ee5bb2f72b3d-medium?w=800&ssl=1&quality=75"></div>
-
 標籤：元旦起分阶段推多层年龄验证·四大社媒账号持有人须满16岁、news malaysia
 
 
@@ -118,6 +116,48 @@
 
 
 ---
+### 佐哈里遵从元首谕旨 · 继续服务至任期届满
+
+*2026-12-24 15:05｜BERNAMA*
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/7c15e546f1dd8f1a955015f18e38b1736b2cc4462a7a0?w=800&ssl=1&quality=75"></div>
+
+（吉隆坡24日马新社讯）投资、贸易及工业部长拿督斯里佐哈里将遵从国家元首苏丹依布拉欣陛下的谕旨，继续在内阁服务直至本届政府任期届满。
+
+他今天发文告说，他作出这项决定是为了遵从陛下的谕旨，即所有正副部长继续履行职务，以确保联邦政府行政运作稳定且不中断。
+
+佐哈里也对陛下期望国家行政事务继续顺畅有序运行的意愿，表示支持。
+
+国阵兼巫统主席拿督斯里阿末扎希博士在本月21日宣布，国阵和巫统撤回对团结政府的支持与对首相拿督斯里安华的信任。
+
+当天他发文告说，国阵的所有正副部长已决定与他一同辞官。
+
+標籤：佐哈里遵从元首谕旨 · 继续服务至任期届满、news malaysia
+
+
+---
+### 去年农产品进口额至927亿 · 末沙布：减少进口依赖处正轨
+
+*2026-12-24 14:43｜BERNAMA*
+
+去年农产品进口额至927亿 · 末沙布：
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/78222ad35aa3011ed13543adcdfddebd632fb61aa14c5?w=800&ssl=1&quality=75"></div>
+
+（吉隆坡24日马新社讯）农业及粮食安全部长拿督斯里莫哈末沙布说，我国去年的农产品进口额与前一年的937亿令吉相比，下降1.1%至927亿令吉。
+
+他在面子书发文说，这项正面进展证明，我国在增强减少对外部资源依赖的能力方面处于正轨，惟仍需持续加强提高国内产量的举措。
+
+他说：“我们能自行生产的粮食越多，国家在面对全球市场不确定性时的韧性就越强。”
+
+末沙布提到，虽然该降幅仍处于初始阶段，但巩固本地农产品领域的势头必须持续保持。
+
+他说：“我们不可能在一夜之间消除对进口的依赖，但我们可持续加强国家的能力，通过自行生产满足人民更多的食品需求。”
+
+標籤：去年农产品进口额至927亿 · 末沙布：减少进口依赖处正轨、news malaysia
+
+
+---
 ### 苏海利停职属纪律行政措施·警察总长：非被惩认定犯错
 
 *2026-12-24 12:37｜BERNAMA*
@@ -142,9 +182,35 @@
 
 法庭择定此案于2027年1月21日重新过堂。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/831bc11a99fd4eee692a2cd6780d312e5ee5bb2f72b3d-medium?w=800&ssl=1&quality=75"></div>
-
 標籤：苏海利停职属纪律行政措施·警察总长：非被惩认定犯错、news malaysia
+
+
+---
+### 国家网安威胁升至警戒级·公众受促防诈骗身份盗用
+
+*2026-12-24 10:29｜BERNAMA*
+
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/831bc11a99fd4eee692a2cd6780d312e5ee5bb2f72b3d?w=800&ssl=1&quality=75"></div>
+
+（布城24日马新社讯）随着国家网络安全威胁等级（NCTL）从今日起由“中等”上调至“警戒”，各方受促提高警惕，提防身份盗用、冒名及金融诈骗风险。
+
+个人资料保护专员莎丽法今日发文告指出，全球网络威胁日趋复杂，包括人工智能（AI）遭滥用，可能增加个人资料外泄及遭滥用的风险，进而引发身份盗用、冒名及金融诈骗等问题，对个人造成各种损害。
+
+“专员提醒公众，作为资料主体，在分享个人资料时须时刻保持警惕，并加倍提防任何通过各种媒介及手段获取或利用其个人资料的企图。”
+
+专员也提醒资料控制者及处理者重新评估个人资料保护措施的成效，并考量当前网络威胁的演变，以及一旦发生个人资料外泄，可能对资料主体造成的损害。
+
+文告指出，在资料处理的整个生命周期内，须优先履行保护个人资料的责任，包括在发生网络安全事故、营运或服务受干扰期间。
+
+“有鉴于此，专员提醒受2010年个人资料保护法令（709号法令）管辖的资料控制者及处理者，须确保遵守该法令第9条文规定的安全原则。”
+
+专员指出，资料控制者也须做好准备应对任何个人资料外泄事件，包括根据709号法令第12B条文，履行通知专员及受影响人士的义务。
+
+“专员将继续监督各方遵守709号法令的情况，并对任何被发现违反该法令条文者采取严厉行动。”
+
+专员强调，保护个人资料是维护个人权益及加强对国家数码生态系统信任的重要一环。
+
+標籤：国家网安威胁升至警戒级·公众受促防诈骗身份盗用、news malaysia
 
 
 ---
@@ -224,63 +290,21 @@
 
 
 ---
-### 甲州议会：末拉威获选出任议长
+### 外劳体检收费案：涉收贿外交官延扣3天助查
 
-*2026-12-23 14:17｜BERNAMA*
+*2026-12-24 15:06｜BERNAMA*
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/1c2835f71269c520b42830e1ec8cbe696b2b4cb024259?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/0265080d7e3200b6e36c709ee43d28e36b2cc48eb102c?w=800&ssl=1&quality=75"></div>
 
-（马六甲23日马新社讯）丹绒比达拉前州议员拿督末拉威获选为第16任马六甲州议会议长。
+（吉隆坡24日马新社讯）一名在尼泊尔任职的大马外交官被延长扣留3天，以助查其涉嫌向两家公司收取贿金，作为允许有关公司继续向有意来马工作的尼泊尔劳工征收生物医药系统（BMS）体检费用的酬劳。
 
-甲州首席部长拿督斯里阿都拉勿夫今天在甲州第16届第一季第一次（特别）会议，提名唯一人选末拉威（73岁）出任议长，并获得掌管乡区发展、科学、科技、创新及数码通讯食物的行政议员拿督阿克玛附议。
+反贪污委员会今天向布城推事庭申请延扣，推事依兹琳予以批准，所发出的延扣令将在本月26日届满。
 
-在今早进行的投票环节中，上述提名获得24名州议员支持，其余4名州议员则弃权。
+消息人士说，该名40余岁男子于昨天下午约4时，在布城反贪会总部录供时被捕。
 
-末拉威接替第15任甲州议会议长拿督依布拉欣，后者自2021年12月担任该职，直到今年9月23日州议会解散。
+另一方面，反贪会主席拿督斯里阿都哈林受询时说，反贪会援引2009年反贪会法令第16条文（索贿）调查此案。
 
-末拉威是一名退休教师，他曾在第13届和第14届全国大选成功拿下丹绒比达拉州议席，担任两届州议员。
-
-他在获选为议长后致词时说，这项任命对他而言不仅是一份殊荣，更是一项需要他秉持奉献精神、智慧、果断及诚信来履行的重大委托。
-
-他指出，这是为了确保甲州议会继续受到尊重，其威望得以维护，并依循甲州宪法及州议会常规的规定运作。
-
-他也向掌管甲州旅游、遗产、文化及团结事务行政议员拿督法鲁尼占致哀，后者的母亲莎丽花玛兹娜在星期一逝世，享年67岁。
-
-另外，阿都拉勿夫提名国盟国家宏愿党望万州议员莫哈末亚兹出任副议长，并获得掌管宗教、企业家发展、合作社及生活成本事务行政议员拿督莱士雅欣附议，同样获得24名州议员支持及4人弃权。
-
-在第16届甲州选举中选的28名州议员今天宣誓就职，其中21人来自国阵，希盟和国盟各4人及3人。
-
-標籤：甲州议会：末拉威获选出任议长、news malaysia
-
-
----
-### 黄金投资案：警获174投报，损失总额约三百万
-
-*2026-12-23 12:20｜BERNAMA*
-
-黄金投资案：警获174投报，损失总额
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/fbf4599bba6340f4055d37308f47293f6b22695a0f454?w=800&ssl=1&quality=75"></div>
-
-（吉隆坡23日马新社讯）警方迄今共接获174宗涉及一家连锁金店黄金投资计划诈骗案的投报，损失总额达298万令吉。
-
-武吉阿曼商业罪案调查局总监拿督鲁斯迪说，警方也已开启30份调查档案，当中4份关于电子贸易，其余26份则与投资有关，涉及的损失超过67万令吉。
-
-他今天出席商业罪案调查局常月集会后对媒体说，迄今已有7人被捕助查此案，而涉及这7人的调查有别于武吉阿曼反洗黑钱罪案调查组（AMLA）针对有关连锁金店展开的调查。
-
-一名相信是该连锁金店创办人的男子于昨天凌晨在吉隆坡国际机场（KLIA）被捕，随后被延扣6天助查此案。
-
-媒体早前报道，警方至今已逮捕30人，并接获144宗与该黄金投资计划诈骗案有关的投报。
-
-警方援引刑事法典第420条文（欺诈）及第406条文（失信）展开调查工作。
-
-12月9日，警方与内陆税收局及大马网络安全机构合作，同步检查全国29个场所，包括工厂及金店总部，并逮捕12人，以及冻结34个银行户头，涉及超过318万令吉资金。
-
-警方上周三在首都一个场所展开进一步检查，起获32枚金币（181.68克）和36根金条（129.85克），均为999纯金，总重量达311.53克，价值约16万5000令吉。
-
-此外，警方也冻结位于巴生谷以外的3块土地和一栋独立式洋房，总估值达65万令吉。
-
-標籤：黄金投资案：警获174投报、损失总额约三百万、news malaysia
+標籤：外劳体检收费案：涉收贿外交官延扣3天助查、news malaysia
 
 
 ---
@@ -288,7 +312,7 @@
 
 *2026-12-23 18:39｜BERNAMA*
 
-<div align="center"><img src="https://web14.bernama.com/storage/photos/aa1ae3877972baaa923e7cfe9ff404d26b2ba4d736744"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/aa1ae3877972baaa923e7cfe9ff404d26b2ba4d736744?w=800&ssl=1&quality=70"></div>
 
 （布城23日马新社讯）反贪污委员会和大马半岛森林局（JPSM）在情报及执法方面加强战略合作，以遏制国家森林资源管理中的纰漏和贪污现象。
 
@@ -334,43 +358,11 @@
 
 
 ---
-### 反贪会明年锁定高贪污风险领域·阿都哈林：提升调查与执法能力
-
-*2026-12-23 14:44｜BERNAMA*
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9fbb70d95789b0c54e9fb699e65cd69d6b2b6dbd71734?w=800&ssl=1&quality=75"></div>
-
-（布城23日马新社讯）大马反贪污委员会将把资源与专业集中在高贪污风险领域，尤其是涉及公共利益的领域，作为该机构明年的战略重点。
-
-反贪会主席拿督斯里阿都哈林指出，此举旨在加强预防与执法能力，包括利用情报、调查结果及数据分析，及早识别贪污风险。
-
-他在反贪会面子书发文说，如果调查揭露某项程序存在弱点，必须确保针对调查结果采取预防措施，并评估其成效。
-
-阿都哈林昨日主持2027年反贪会方向制定会议，讨论该机构的战略方向，并考量2026年至2030年反贪会战略计划、反贪会主席2027年关键绩效指标目标，以及2026年取得的成果与挑战，同时也听取该机构3个部门提出的建议。
-
-此外，阿都哈林也强调，必须提升调查报告的质量，确保在规定期限内完成调查，并加强相关机构落实反贪会建议的工作。
-
-他说，在提升机构运作及管理方面，也必须加强科技应用，兼顾机密性与数据安全；同时应通过专业交流及引进最佳实践，持续加强国际合作。
-
-他补充，必须关注关键领域的后备官员培养，以确保反贪会专业能力得以传承与延续。
-
-標籤：反贪会明年锁定高贪污风险领域·阿都哈林：提升调查与执法能力、news malaysia
-
-
----
 ### 安华回顾2026年外交成果 · 大马在国际舞台发挥作用
 
-*2026-12-21 18:19*
+*2026-12-21 18:19｜BERNAMA*
 
-|
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=800&ssl=1&quality=75"></div>
-
-国际
-
-21/12/2026 06:19 PM
+安华回顾2026年外交成果 · 大马在国际
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/41dea0de9f0efee85dfd49ac963cd5716ab2504475b13?w=800&ssl=1&quality=75"></div>
 
@@ -392,57 +384,7 @@
 
 安华说，马来西亚作为一个拥有主权、独立、坚持原则及具尊严的国家，将不断充满信心地阔步前行，并持续扮演积极角色，为世界塑造一个更公正和更具人道精神的未来。
 
-KEYWORDS
-
-7m ago
-
-28m ago
-
-1h ago
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/en/assets/img/kerjaya.png?w=800&ssl=1&quality=75"></div>
-
-BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
-
-Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
-
-PORTAL KERJAYA BERNAMA
-
-BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
-
-Close
-
-Para Pelanggan Yang Dihormati,
-
-Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
-
-Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
-
-Maklum balas yang diberikan adalah SULIT.
-
-Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
-
-Sila klik pautan berikut:
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/en/assets/img/bnr-hubungi-kami.jpg?w=800&ssl=1&quality=75"></div>
-
-General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
-
-<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/fotoBERNAMA-eng.png?w=800&ssl=1&quality=75"></div>
-
-Malaysian National News Agency
-
-Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
-
-[[click here]](https://bernama.com/man/news.php?id=2650453#) helpdesk[at]bernama.com
-
-Post
-
-<div align="center"><img src="https://platform-cdn.sharethis.com/img/twitter.svg"></div>
-
-<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_left.svg"></div>
-
-<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_right.svg"></div>
+標籤：安华回顾2026年外交成果 · 大马在国际舞台发挥作用、news malaysia
 
 
 ---

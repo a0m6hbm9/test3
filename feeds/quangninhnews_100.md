@@ -1,3 +1,87 @@
+### 万安亭、庙大祈福庙会开幕
+
+*2026-12-23 22:36｜新闻 - 广宁报纸*
+
+12月22日上午，广宁市越兴坊举办2026年万安亭、庙历史遗迹群大祈福庙会开幕仪式。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcG3ff4le_mekDwTddEkGM2qxSno6bXJ3o-FNf3guHc3mQ/dinh-6052.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+迎神队伍从万安庙出发前往万安亭。
+
+大祈福庙会是当地居民精神生活中具有重要意义的民间文化节庆活动，旨在缅怀先辈功德，同时保护并弘扬家乡优秀的传统文化价值。
+
+祭礼部分举行了多项重要仪式，包括上香、祭神、敲钟、宣读神谱、从万安庙迎神至万安亭，以及击鼓鸣锣宣布开会。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFN6YQoPfAjBlA5T0Dp41Q9xSno6bXJ3o-FNf3guHc3mQ/dinh-9702.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+身着传统服饰的仪仗队伍、绚丽多彩的旗幡华盖以及震耳欲聋的锣鼓声，共同营造出庄严神圣、富有文化底蕴的氛围，吸引了众多当地群众和游客的关注。
+
+庄重的祭礼过后，庙会文体活动热闹展开，包括拔河、推棍、象棋、击鼓、斗鸡、乒乓球等独具特色的民间文化体育项目。这些活动不仅营造了欢乐祥和的节庆气氛，还增进了社区各阶层群众之间的团结与交流。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFn_urloadxufeAliOhmEZe/dinh.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+亭院内举行祭神仪式。
+
+参加庙会的游客还可欣赏富有传统文化特色的文艺节目，并在25个“一乡一品”、农产品、特产及地域美食展位前参观、体验和选购，展位集中推介了越兴坊及周边地区的代表性产品。
+
+万安亭、庙庙会是越兴坊人民回顾历史传统、教育年轻一代饮水思源的重要契机，同时也有助于推介家乡风貌与当地人文形象。
+
+这也是保护和弘扬历史文化遗产价值与传统信仰习俗的重要活动，为增强社区凝聚力、丰富当地群众精神文化生活作出了积极贡献。
+
+標籤：万安亭庙会
+
+
+---
+### 中国-越南： 以艺术语言连接文化
+
+*2026-12-23 22:35｜新闻 - 广宁报纸*
+
+近日，在广宁市规划、会展宫举行的“广宁—广西：齐聚一堂—共放异彩”文艺演出，营造了热烈而洋溢着友好情谊的交流氛围，增进了两国两地之间的互动。
+
+近日，在广宁市规划、会展宫举行的“广宁—广西：齐聚一堂—共放异彩”文艺晚会，营造了热烈而洋溢着友好情谊的交流氛围，增进了两国两地之间的互动。
+
+广宁市人民委员会副主席武氏梅英表示，近年来，越南广宁与中国广西密切配合，在经贸、旅游、文化及人文交流等领域取得了务实的合作成效。在这一合作关系中，文化、艺术与旅游发挥着尤为重要的作用，是连接民心与民心的桥梁。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGxlvzQngRIEJ0EyVlM__Ri/vt1.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+由音乐家德郑作曲、黎自明填越南语词、梁天宇填中文词的歌曲《友谊之河》，在歌手玉河、乔明的深情演绎以及小提琴独奏和舞蹈团的配合下，拉开了晚会的帷幕。
+
+通过民歌小调、曼妙舞姿、悠扬旋律以及绚丽的传统艺术色彩，两地人民有了更多机会增进对彼此国家、人民及文化价值的了解。正是这些相似之处，为广宁市与广西壮族自治区进一步拓展合作、发挥各自优势、共同创造新价值奠定了良好基础。
+
+此次演出汇聚了越南与广西庞大的演艺阵容，包括来自广宁市艺术剧院、越南国家歌舞剧院、河城杂技团的歌手与艺术家，以及约30至40名广西的艺术家、民间艺人、歌手、舞蹈演员和乐手。此外，还有约50名专业舞蹈及杂技演员、25名乐手、20名合唱团成员、20组少年儿童歌舞表演队伍以及20名时装模特共同参演。
+
+广宁艺术家带来了舞蹈《东北色彩》，生动刻画了平辽地区的山间晨曦与芦苇花海，以及山只族的节庆活动和推棍、拔河、足球等传统体育项目。歌曲《圣境》（杜和安作曲）展现了安子山云雾缭绕的奇幻意境。歌舞表演《海上定情》再现了下龙湾畔熙熙攘攘、充满活力的撒网捕鱼劳动场景。穿插其间的广西艺术家节目同样精彩纷呈：舞蹈《春江水》重现了春日采茶的优美画面，器乐合奏《火之舞》《马骨胡天歌弦乐》《天曲》则充分汲取了壮族民歌的艺术精髓。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGAN4sY_UeyV3WX0mm2PINS/vt2.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+两国模特同台展示民族服饰。
+
+唢呐独奏《百鸟朝凤》（任同祥编曲、王福建配器）惟妙惟肖地模仿了百鸟齐鸣的动听乐章。串烧《你好，广宁市——广宁迈入新时代》将现代舞编排与高空吊环杂技巧妙融合。歌曲《广宁—广西友谊之歌》以宏大的合唱、舞蹈、儿童演出、彩旗鲜花以及璀璨的电子烟花将气氛推向高潮。
+
+这场文艺演出是一场文化色彩与艺术心灵的盛会，成为一座稳固的文化桥梁，助力两地友好合作关系不断向纵深发展。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcEuCG0ogHfunHKzGkwkBVkQ/vt3.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+文艺演出在两国歌手共同唱响的《广宁—广西友谊之歌》中圆满落幕。
+
+越南国家歌舞剧院歌手郭梅诗表示：“这场演出对两国艺术家之间的文化艺术交流具有重要意义。通过这个舞台，我们每一位艺术家都能向中国朋友充分展示越南民族丰富多彩的文化底蕴，尤其是居住在广宁地区的各少数民族的独特风采。”
+
+標籤：中越文艺演出
+
+
+---
+### 广宁酒店入选“无烟典范酒店”榜单
+
+*2026-12-23 22:34｜新闻 - 广宁报纸*
+
+在全国37家入围2026年第二届“无烟典范酒店”评选及表彰名单的酒店中，广宁市有一家酒店入选，即广宁芒青酒店。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKQKJ26OWiGJoY7Xqe2KURRoMRU6idB56jpqJXZthFZuc9V81r3jV5k-dilhmRFwh3USIEG_gMDE4c2dLBFZg2MF/2389654-wtm-b31d27cdd71664d4fba5521db460c05e.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+標籤：无烟典范酒店
+
+
+---
 ### 广宁市鸿基教区为迎接一个平安、温馨的圣诞节做准备
 
 *2026-12-23 12:07｜新闻 - 广宁报纸*
@@ -27,6 +111,90 @@
 这一结果反映了当地电子商务的应用水平，同时也表明其电子商务发展仍具有较大潜力。该指数主要从三个方面进行评估，包括企业与消费者之间的电子商务交易、企业间电子商务交易，以及人力资源和信息技术基础设施。为进一步提升排名，广宁需要继续加大对企业和个体经营户的支持力度，推动数字技术应用，拓展线上经营渠道，不断提升电子商务基础设施水平。在排行榜中，胡志明市以91.1分位居榜首，河内以87.5分紧随其后，位列第二。
 
 標籤：2026年全国电子商务
+
+
+---
+### 接收并移交10套星链卫星互联网终端设备及服务
+
+*2026-12-24 11:56｜新闻 - 广宁报纸*
+
+12月22日，越南广宁市科学技术厅举行仪式，接收并向全市5个地方和单位移交10套星链卫星互联网终端设备及服务。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcEFeLSc_Jisyv6QuTuinjKSC9S5UaWBbq9u5DH5-zbUhAF__i8WKjxiIgnVjQeEAwxf9C5hqR3zqmJFXsPl271rQX92u1HVu9dNiycfruMiwklW7EhfMwp_tTCWRXTGw5JuwpsQsojW0L6x4Ax7KuWM/1797907424124-8528775477721344166-8528775477721344166-a384023fae6cff70c54848da1d7ff006-20261223.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+代表领导签署了10套“星链”卫星互联网终端设备及服务移交接收纪要。
+
+据悉，总价值2.048亿越盾的10套星链Standard 4X终端设备及6个月免费服务套餐已移交给盖煎乡、横模乡、下龙湾—安子世界遗产管理委员会、云屯特区和姑苏特区。这是为信号覆盖盲区、网络覆盖不稳定地区提供的补充互联网接入方案，以满足当地网络连接需求，同时为地面电信基础设施的投资建设和完善争取时间。科学技术厅将协调相关单位开展设备安装、激活和检测工作，确保设备于12月30日前投入使用。
+
+標籤：星链卫星互联网终端设备
+
+
+---
+### 安子山打造四季皆宜的旅游目的地
+
+*2026-12-24 11:56｜新闻 - 广宁报纸*
+
+从以往主要在春季庙会期间吸引游客的朝圣地，安子山正通过丰富产品供给、举办系列文体活动以及深度挖掘遗产价值，逐步将旅游吸引力拓展至全年四季。
+
+过去，安子山旅游主要集中在春季庙会期间，夏、秋、冬三季客流量明显减少。为克服季节性瓶颈，安子坊联合相关企业及单位构建了多样化的产品与活动体系，着力增强旅游淡季的吸引力。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHqTBkk6NNLDxsmMX967trw/yt11.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+12月6日清晨，逾1.4万名代表、僧尼、信众、当地群众及游客齐聚铜寺山顶，共同迎接圣山安子山的日出。
+
+2026年的一大亮点是与遗产空间相结合的系列文化活动。12月6日，“铜寺山顶迎接日出”活动吸引1.4068万人参与，创下“越南在安子山铜寺山顶参与升旗及唱国歌人数最多的活动”越南纪录。
+
+此前，在9月2日国庆节之际，也有超过4,000人在铜寺山顶共同升旗、齐唱国歌。仅11月24日“越南文化日”当天，安子山便接待了近3万人次游客前来参观朝拜。
+
+体验式体育活动也为不同游客群体开辟了走近遗产的新途径。“安子山徒步——征服浮云峰”登山赛吸引了1,680名运动员参与；“探索遗产——弘扬精华”超级越野赛汇聚了来自12个国家的近2,000名运动员。2026年“安子世界遗产最佳推介人”大赛共有33名选手参赛，吸引逾2,000名观众助威，有效传播了遗产价值并提升了目的地推介质量。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFEF-oDUz-nBpawitplupC8/yt112.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+运动员参加2026年安子山超级越野赛。
+
+安子山的吸引力还通过禅修、心灵、体育、康养以及社区文化体验等旅游产品得到了充分彰显。山脚下的娘村文化空间为游客提供了了解传统手工艺、选购特产及探索当地文化生活的机会。《圣山安子——千年气魄》《安子妙音》等大型文艺节目也让竹林佛教的历史文化价值与思想精髓更加贴近公众。
+
+2026年，安子坊累计接待游客逾235万人次，其中安子遗产区接待逾160万人次，旅游收入达4.7万亿越盾。这些数据不仅体现了目的地的强大吸引力，也表明春季庙会之外的旅游发展空间依然十分广阔。
+
+与此同时，当地还登记实施了融合人工智能及虚拟助手的“YT-Heritage”数字平台建设任务，该任务隶属“新时代服务广宁市快速可持续发展的人文社科与教育培训领域科技研究、应用及创新计划”。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcH36gb7tnEixnRww_j9S3nB/yt113.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+国际游客团在安子遗产区惠光金塔禅修。
+
+围绕“安子——四季遗产旅游”的发展定位，以及与之对应的四大体验特色——春朝圣、夏安乐、秋禅修、冬相聚，安子坊正在不断拓展旅游开发的时间与空间维度。其目标不仅是增加客流量，更在于充分发挥世界遗产价值，为当地社区创造更多就业机会、生计来源和稳定收入。
+
+標籤：安子山、禅意秋色
+
+
+---
+### 广宁正式获颁“广宁生蚝”商标注册证
+
+*2026-12-24 11:56｜新闻 - 广宁报纸*
+
+12月23日，广宁市农业与环境厅联合云屯特区人民委员会举办2026年广宁生蚝产品生产、销售与出口对接会。
+
+2026年，全市各类生蚝养殖面积达约4,000公顷。其中主要养殖区包括：云屯约2,820公顷、潭河463.48公顷、广安391公顷等。
+
+依托上述养殖区，乳蚝、太平洋生蚝及河口生蚝等产品形成了稳定的原料供应，源源不断输送至市内外的初加工及深加工企业。2026年1月至11月底，广宁生蚝产品出口量超过5,235吨。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGegHMIo-hx3eUxR1nA-ongFAAdN8Mh3t8XDYYAtbLACw/5o7a1965-20261224.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+2026年广宁生蚝产品生产、销售与出口对接会现场。
+
+会上，各加工、出口企业代表、养殖单位及地方管理部门就推动生蚝产业可持续发展需重点关注的问题建言献策。
+
+其中，与会代表建议市政府进一步重视产业发展，支持提升初加工、深加工、保鲜及物流能力；加强质量安全、食品安全及溯源管理；加大贸易促进力度，拓宽销售渠道并大力发展电子商务等。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcEUvifgXQ_90ISP7925t0noFAAdN8Mh3t8XDYYAtbLACw/img-4310-20261224.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+越南科学技术部知识产权局向广宁市农业与环境厅颁发“广宁生蚝”商标注册证。
+
+越南科学技术部知识产权局还向广宁市农业与环境厅颁发了“广宁生蚝”商标注册证。该商标受保护的商品及服务类别包括：海生蚝肉、河口生蚝肉；鲜活带壳海生蚝及河口生蚝；以及生蚝产品经营与广告推广服务。
+
+会议期间还举行了全市生蚝生产、加工企业与采购、销售单位合作备忘录签署仪式。
+
+標籤：广宁生蚝
 
 
 ---
@@ -112,112 +280,6 @@
 
 
 ---
-### 万安亭、庙大祈福庙会开幕
-
-*2026-12-23 22:36｜新闻 - 广宁报纸*
-
-12月22日上午，广宁市越兴坊举办2026年万安亭、庙历史遗迹群大祈福庙会开幕仪式。
-
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcG3ff4le_mekDwTddEkGM2qxSno6bXJ3o-FNf3guHc3mQ/dinh-6052.jpg.avif"></div>
-
-迎神队伍从万安庙出发前往万安亭。
-
-大祈福庙会是当地居民精神生活中具有重要意义的民间文化节庆活动，旨在缅怀先辈功德，同时保护并弘扬家乡优秀的传统文化价值。
-
-祭礼部分举行了多项重要仪式，包括上香、祭神、敲钟、宣读神谱、从万安庙迎神至万安亭，以及击鼓鸣锣宣布开会。
-
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFN6YQoPfAjBlA5T0Dp41Q9xSno6bXJ3o-FNf3guHc3mQ/dinh-9702.jpg.avif"></div>
-
-身着传统服饰的仪仗队伍、绚丽多彩的旗幡华盖以及震耳欲聋的锣鼓声，共同营造出庄严神圣、富有文化底蕴的氛围，吸引了众多当地群众和游客的关注。
-
-庄重的祭礼过后，庙会文体活动热闹展开，包括拔河、推棍、象棋、击鼓、斗鸡、乒乓球等独具特色的民间文化体育项目。这些活动不仅营造了欢乐祥和的节庆气氛，还增进了社区各阶层群众之间的团结与交流。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcFn_urloadxufeAliOhmEZe/dinh.jpg.avif?w=800&ssl=1&quality=75"></div>
-
-亭院内举行祭神仪式。
-
-参加庙会的游客还可欣赏富有传统文化特色的文艺节目，并在25个“一乡一品”、农产品、特产及地域美食展位前参观、体验和选购，展位集中推介了越兴坊及周边地区的代表性产品。
-
-万安亭、庙庙会是越兴坊人民回顾历史传统、教育年轻一代饮水思源的重要契机，同时也有助于推介家乡风貌与当地人文形象。
-
-这也是保护和弘扬历史文化遗产价值与传统信仰习俗的重要活动，为增强社区凝聚力、丰富当地群众精神文化生活作出了积极贡献。
-
-標籤：万安亭庙会
-
-
----
-### 中国-越南： 以艺术语言连接文化
-
-*2026-12-23 22:35｜新闻 - 广宁报纸*
-
-近日，在广宁市规划、会展宫举行的“广宁—广西：齐聚一堂—共放异彩”文艺演出，营造了热烈而洋溢着友好情谊的交流氛围，增进了两国两地之间的互动。
-
-近日，在广宁市规划、会展宫举行的“广宁—广西：齐聚一堂—共放异彩”文艺晚会，营造了热烈而洋溢着友好情谊的交流氛围，增进了两国两地之间的互动。
-
-广宁市人民委员会副主席武氏梅英表示，近年来，越南广宁与中国广西密切配合，在经贸、旅游、文化及人文交流等领域取得了务实的合作成效。在这一合作关系中，文化、艺术与旅游发挥着尤为重要的作用，是连接民心与民心的桥梁。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGxlvzQngRIEJ0EyVlM__Ri/vt1.jpg.avif?w=800&ssl=1&quality=75"></div>
-
-由音乐家德郑作曲、黎自明填越南语词、梁天宇填中文词的歌曲《友谊之河》，在歌手玉河、乔明的深情演绎以及小提琴独奏和舞蹈团的配合下，拉开了晚会的帷幕。
-
-通过民歌小调、曼妙舞姿、悠扬旋律以及绚丽的传统艺术色彩，两地人民有了更多机会增进对彼此国家、人民及文化价值的了解。正是这些相似之处，为广宁市与广西壮族自治区进一步拓展合作、发挥各自优势、共同创造新价值奠定了良好基础。
-
-此次演出汇聚了越南与广西庞大的演艺阵容，包括来自广宁市艺术剧院、越南国家歌舞剧院、河城杂技团的歌手与艺术家，以及约30至40名广西的艺术家、民间艺人、歌手、舞蹈演员和乐手。此外，还有约50名专业舞蹈及杂技演员、25名乐手、20名合唱团成员、20组少年儿童歌舞表演队伍以及20名时装模特共同参演。
-
-广宁艺术家带来了舞蹈《东北色彩》，生动刻画了平辽地区的山间晨曦与芦苇花海，以及山只族的节庆活动和推棍、拔河、足球等传统体育项目。歌曲《圣境》（杜和安作曲）展现了安子山云雾缭绕的奇幻意境。歌舞表演《海上定情》再现了下龙湾畔熙熙攘攘、充满活力的撒网捕鱼劳动场景。穿插其间的广西艺术家节目同样精彩纷呈：舞蹈《春江水》重现了春日采茶的优美画面，器乐合奏《火之舞》《马骨胡天歌弦乐》《天曲》则充分汲取了壮族民歌的艺术精髓。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcGAN4sY_UeyV3WX0mm2PINS/vt2.jpg.avif?w=800&ssl=1&quality=75"></div>
-
-两国模特同台展示民族服饰。
-
-唢呐独奏《百鸟朝凤》（任同祥编曲、王福建配器）惟妙惟肖地模仿了百鸟齐鸣的动听乐章。串烧《你好，广宁市——广宁迈入新时代》将现代舞编排与高空吊环杂技巧妙融合。歌曲《广宁—广西友谊之歌》以宏大的合唱、舞蹈、儿童演出、彩旗鲜花以及璀璨的电子烟花将气氛推向高潮。
-
-这场文艺演出是一场文化色彩与艺术心灵的盛会，成为一座稳固的文化桥梁，助力两地友好合作关系不断向纵深发展。
-
-<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcEuCG0ogHfunHKzGkwkBVkQ/vt3.jpg.avif"></div>
-
-文艺演出在两国歌手共同唱响的《广宁—广西友谊之歌》中圆满落幕。
-
-越南国家歌舞剧院歌手郭梅诗表示：“这场演出对两国艺术家之间的文化艺术交流具有重要意义。通过这个舞台，我们每一位艺术家都能向中国朋友充分展示越南民族丰富多彩的文化底蕴，尤其是居住在广宁地区的各少数民族的独特风采。”
-
-標籤：中越文艺演出
-
-
----
-### 广宁酒店入选“无烟典范酒店”榜单
-
-*2026-12-23 22:34｜新闻 - 广宁报纸*
-
-在全国37家入围2026年第二届“无烟典范酒店”评选及表彰名单的酒店中，广宁市有一家酒店入选，即广宁芒青酒店。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/feE4KU4icr8HcL-QpEN3-Xv26p1FcWE8n8nP8TIwjKQKJ26OWiGJoY7Xqe2KURRoMRU6idB56jpqJXZthFZuc9V81r3jV5k-dilhmRFwh3USIEG_gMDE4c2dLBFZg2MF/2389654-wtm-b31d27cdd71664d4fba5521db460c05e.jpg.avif?w=800&ssl=1&quality=75"></div>
-
-標籤：无烟典范酒店
-
-
----
-### 越中双方就共同推进芒街—东兴智慧国际口岸建设举行会谈
-
-*2026-12-21 08:51｜新闻 - 广宁报纸*
-
-（本报讯）12月18日，越南广宁市边防部队指挥部代表团与中国广西出入境边防检查总站代表团在芒街一坊举行会谈，就如何协同推进越南芒街与中国东兴智慧国际口岸建设交换意见。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXTdUFOXFBTzk5knkuZUJugXbjySqY5FAHn46h2KyO4Ou/1.jpg.avif?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXduNCWMSbDlq7XUPXgku0R3bjySqY5FAHn46h2KyO4Ou/3.jpg.avif?w=800&ssl=1&quality=75"></div>
-
-会谈中，广宁市边防部队代表建议双方就自助通道查验机制达成一致，并依据有关法律规定，结合生物识别数据和电子身份信息，明确外国人出入境条件。广宁方面还建议双方通过热线电话、往来公函和会谈等渠道，定期或根据需要随时互通信息，内容包括智慧口岸建设进展、打击犯罪和追捕犯罪嫌疑人、经口岸接收和移交人员，以及出入境和进出口政策等。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdPxk4AwgpfTZbPsy0qkWGfbjySqY5FAHn46h2KyO4Ou/6.jpg.avif?w=800&ssl=1&quality=75"></div>
-
-会谈结束后，双方代表合影留念。
-
-广宁方面还请中方进一步介绍东兴智慧口岸建设进展及现行口岸查验流程，以便双方加强工作衔接，为民众和企业提供更多便利。
-
-標籤：芒街—东兴
-
-
----
 ### 广宁拓展对捷合作
 
 *2026-12-21 08:50｜新闻 - 广宁报纸*
@@ -239,42 +301,6 @@
 管明强诚挚邀请巴尔塔到广宁访问，就广宁市与捷方合作伙伴的合作机遇作进一步交流，推动双方将合作意向落到实处。越共中央委员、广宁市委书记、市国会代表团团长管明强率团走访越南驻捷克大使馆，并与使馆方面举行工作会谈。
 
 標籤：捷克
-
-
----
-### 印度Bharat Hello队夺得2026年下龙国际帆船赛冠军
-
-*2026-12-21 08:50｜新闻 - 广宁报纸*
-
-（本报讯）12月19日，2026年下龙国际帆船赛（Halong Sailing Festival 2026）进入第三个比赛日，各支船队在下龙湾展开激烈角逐。冠军归属直到最后一轮才见分晓，夺冠热门之一的印度Bharat Hello队凭借出色表现后来居上，一举夺冠。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfuG2Pwt3q4h0gmxx9ssI-R4ETEZxyrM05tEa3UBHews/33.jpg.avif?w=800&ssl=1&quality=75"></div>
-
-12月19日上午，各支船队迎来最后一个比赛日，争夺本届赛事总冠军。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfuG2Pwt3q4h0gmxx9ssI-Rj8xKevyqKw9pbbfbOuX12/32.jpg.avif?w=800&ssl=1&quality=75"></div>
-
-良好的天气条件为各队施展操船技艺创造了有利条件。选手们灵活调整帆面角度，在赛道上展开战术较量。
-
-凭借在最后一个比赛日的出色表现，Bharat Hello队反超马来西亚UMT帆船队（UMT Sailing Team），跃居总成绩榜首。根据赛事组委会公布的最终排名，经过9轮角逐，印度Bharat Hello队以15分夺得总冠军，马来西亚UMT帆船队以19分获得亚军。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfuG2Pwt3q4h0gmxx9ssI-RzXseyo5EixEQqWyqbLc3s/31.jpg.avif?w=800&ssl=1&quality=75"></div>
-
-各支帆船队在下龙湾海面上首尾相接，加速竞逐。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXbs5VxYD_lo3Czwtq8XHZabKRoXUncxrIvGn8aETmZdH/5999.jpg.avif?w=800&ssl=1&quality=75"></div>
-
-组委会为在最后一个比赛日（12月19日）表现出色的船队颁奖。
-
-在参赛的3支越南船队中，VietYacht Club队成绩最好，以66分位列第八。巡洲队和VPS队同积73分，并列第九。Seanata RU队以80分位列第十一。本届赛事为越南选手积累比赛经验、提升帆船运动技能、加强与国际船队交流提供了良好机会。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXbs5VxYD_lo3Czwtq8XHZaavDnYBUrfGuEcdWa_OPaCG/58.jpg.avif?w=800&ssl=1&quality=75"></div>
-
-组委会向印度Bharat Hello队颁发总冠军奖杯。该队经过9轮比赛，以15分的成绩夺得冠军。
-
-本届下龙国际帆船赛于12月16日至19日举行，由巡洲游艇码头与Seanata联合主办，共有来自7个国家和地区的11支船队、47名选手参赛。经过3天、9轮激烈角逐，各支船队在世界遗产海域展开精彩对决，为下龙市旅游业和海上体育活动增添了新的亮点。
-
-標籤：国际帆船赛
 
 
 ---
@@ -333,34 +359,6 @@
 莱迪丝·玛丽亚·拉布拉多·埃雷拉对市领导的热情、隆重接待表示衷心感谢，并强调，古巴和越南两国人民之间的团结与深厚情谊是宝贵财富，需要继续加以维护和培育；同时希望通过此次访问，代表团将有更多机会了解广宁的风土人情以及当地在经济社会发展方面的经验。
 
 標籤：古巴
-
-
----
-### 广宁市与德国黑森州加强交流、拓展合作
-
-*2026-12-16 21:10｜新闻 - 广宁报纸*
-
-（本报讯）继续在德国开展工作访问期间，12月15日下午，越共中央委员、广宁市委书记、广宁市国会代表团团长管明强率领的工作代表团在黑森州政府办公厅与黑森州政府举行工作会谈，就两地发展经验及进一步拓展合作的机遇交换意见。黑森州负责联邦、欧洲及国际事务的国务秘书卡琳·穆勒（Karin Müller）会见了代表团并出席会谈。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZmVSKvDINvgON2kCNpaXwIRwkWo7HDDePdEdFzWUEo3RbIX0PV2liqicwxCg4uAwA/anh-hessen-6465.jpg.avif?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZCvd-HqyL3nCFbVfIaifXe6pkIDPtIwdNS4ONiuH9iu/dc-bt.jpg.avif?w=800&ssl=1&quality=75"></div>
-
-越共中央委员、广宁市委书记、广宁市国会代表团团长管明强在会谈中发言。
-
-越共中央委员、广宁市委书记、广宁市国会代表团团长管明强在会谈中感谢黑森州政府的热情接待和周到安排，并简要介绍了广宁的发展潜力、优势及未来发展方向。他表示，广宁地处对外开放和互联互通的重要门户，拥有多种运输方式相互衔接的交通基础设施，在工业、旅游、口岸经济、物流和海运等领域具有优势。这些条件为广宁加强与国外地方及国际合作伙伴的交流合作奠定了良好基础。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZmVSKvDINvgON2kCNpaXwIKJYsQUI5UhafXWnsE0WGP/anh-hessen.jpg.avif?w=800&ssl=1&quality=75"></div>
-
-黑森州负责联邦、欧洲及国际事务的国务秘书卡琳·穆勒在会谈中发言。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXbsn0yD0hoPdHFwgmfS1rh57Ot-5LEbLa_z2HzMrdqygRbIX0PV2liqicwxCg4uAwA/tang-qua-hessen.jpg.avif?w=800&ssl=1&quality=75"></div>
-
-越共中央委员、广宁市委书记、广宁市国会代表团团长管明强向黑森州负责联邦、欧洲及国际事务的国务秘书卡琳·穆勒赠送纪念品。
-
-管明强表示相信，在越德战略伙伴关系的基础上，加之双方领导人均有加强合作的诚意，此次会谈将为广宁与黑森州开展长期务实合作创造机遇，为两地人民和企业带来实实在在的利益。他诚挚邀请卡琳·穆勒及黑森州其他领导人访问广宁，开展交流与合作。会谈结束后，管明强一行前往黑森州首府威斯巴登市，实地考察当地部分经济社会机构。
-
-標籤：德国
 
 
 ---
@@ -435,28 +433,6 @@
 位于团结片区的广宁云屯工业集聚区已投入运营。依托现有水产养殖基础，云屯特区正会同有关方面引进投资者，完善水产品精深加工产业链。在此基础上，云屯可投资建设水产品精深加工厂，并明确渔业科技创新和数字化转型方面的具体任务。云屯特区还将根据养殖区规划，继续鼓励企业和合作社在水产养殖中推广应用科技成果，进一步提升当地水产品的附加值。
 
 標籤：云屯
-
-
----
-### 2026年云屯橙子节将于12月13日举行
-
-*2026-12-12 08:13｜更新：2026-12-12 09:37｜新闻 - 广宁报纸*
-
-（本报讯）12月13日，越南广宁市云屯特区人民委员会将举办以“云屯橙香”为主题的2026年云屯橙子节。这项文化旅游活动旨在宣传推广云屯橙子，提升其品牌价值，向橙农致敬，同时推动农业生产与当地旅游业融合发展。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXWsNWpDEFKY3Aa1vC08_xulQWpfEKgts2hjFTusUyRWi3i1lMVzAam65mHt46I6LIw/1000139634-1311-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
-
-游客在展位参观、品尝云屯橙子。
-
-本届橙子节将在万安二村文化馆举行，并结合万安地区各橙园的参观体验活动开展。今年的云屯橙子节以橙园、橙农、橙产品以及当地文化特色为主体，旨在搭建平台，让当地民众和游客参观、了解传统种橙技艺，亲身体验柑橘的管护、采摘过程，并在果园里品尝新鲜果实。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXWsNWpDEFKY3Aa1vC08_xun_vZPA1T8v5GsfBKw8QFQJ3i1lMVzAam65mHt46I6LIw/1000139638-3484-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
-
-云屯橙进入收获季。
-
-橙子节期间将开展丰富多彩的活动，包括文艺交流、体育比赛、民间游戏、橙产品创意设计大赛，以及云屯橙子、OCOP产品、当地农产品和特产展示推介等。此外，现场预计设置20至25个展位，展示推介云屯橙子、OCOP产品、当地特色农产品、海鲜产品、手工艺品以及传统美食。
-
-標籤：云屯橙
 
 
 ---
@@ -550,35 +526,39 @@
 
 
 ---
-### 万安橙熟时
+### 印度Bharat Hello队夺得2026年下龙国际帆船赛冠军
 
-*2026-12-14 08:57｜新闻 - 广宁报纸*
+*2026-12-21 08:50｜新闻 - 广宁报纸*
 
-(本报讯）年底这几天，越南广宁市云屯特区万安的橙园满园金黄，吸引着游客前来。漫步在果实累累的橙树间，亲手摘下鲜橙，品尝当地风味，在山野间放松身心，都是这个时节值得体验的乐趣。
+（本报讯）12月19日，2026年下龙国际帆船赛（Halong Sailing Festival 2026）进入第三个比赛日，各支船队在下龙湾展开激烈角逐。冠军归属直到最后一轮才见分晓，夺冠热门之一的印度Bharat Hello队凭借出色表现后来居上，一举夺冠。
 
-其中，最受游客欢迎的打卡点之一是位于万安二村陈文厚先生家的“68号橙园”。这片果园占地11公顷多，成片的橙树沿着山坡铺展开来，其间点缀着天然溪流和瀑布，非常适合游客周末与家人、朋友一同前来游玩散心。
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfuG2Pwt3q4h0gmxx9ssI-R4ETEZxyrM05tEa3UBHews/33.jpg.avif?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXSmwGaDGTvb8pPc0sKn3HSFwRYWO5jFli7sIadO1ZtI3ecTiu4mFV4_cgITw3Q_IDw/888-5829-11zon.jpg.avif?w=800&ssl=1&quality=40"></div>
+12月19日上午，各支船队迎来最后一个比赛日，争夺本届赛事总冠军。
 
-68号橙园里，成片的老橙树硕果累累，枝头挂满了金黄色的成熟果实，格外悦目。
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfuG2Pwt3q4h0gmxx9ssI-Rj8xKevyqKw9pbbfbOuX12/32.jpg.avif?w=800&ssl=1&quality=75"></div>
 
-沿着溪边的小径漫步，游客可以尽情欣赏压弯枝头的累累硕果，在树荫下寻找绝佳的拍照角度，或是极目远眺，将点缀着金黄色泽的整片山丘尽收眼底。本季果园采收的是云屯本地纸皮橙，其特点是皮薄、瓣小、多汁，味道清甜，并带有独特的果香。
+良好的天气条件为各队施展操船技艺创造了有利条件。选手们灵活调整帆面角度，在赛道上展开战术较量。
 
-要品尝这份独特的风味，最有趣的莫过于亲自挑选、采摘。穿行在一行行橙树之间，游客可以挑选饱满的果实，亲手摘下后直接在果园里品尝。对于带孩子出游的家庭来说，这也是一次亲近自然的好机会。孩子们既能观察橙树的生长特点，了解果农日常如何照料果树，也能亲身体验采摘的乐趣，感受丰收的喜悦。
+凭借在最后一个比赛日的出色表现，Bharat Hello队反超马来西亚UMT帆船队（UMT Sailing Team），跃居总成绩榜首。根据赛事组委会公布的最终排名，经过9轮角逐，印度Bharat Hello队以15分夺得总冠军，马来西亚UMT帆船队以19分获得亚军。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXQR1YY2GK35-jfptAzEqLIy00FXX_aP9Pwim-XLaAXut/588-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfuG2Pwt3q4h0gmxx9ssI-RzXseyo5EixEQqWyqbLc3s/31.jpg.avif?w=800&ssl=1&quality=75"></div>
 
-游客一家人在橙园里露营，享受悠闲时光。
+各支帆船队在下龙湾海面上首尾相接，加速竞逐。
 
-对于想暂时放慢都市生活节奏的人来说，只需在园中悠闲漫步，聆听溪水潺潺，闻闻林间果香，便能让身心得到放松。游览完68号橙园后，游客还可以前往万安二村10-10片区的其他果园，继续探访万安橙产区。每到一处，都可以欣赏橙熟时节的美景，了解橙子的种植过程，与当地居民聊聊天，还可以挑选一些新鲜美味的橙子带回去馈赠亲友。
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXbs5VxYD_lo3Czwtq8XHZabKRoXUncxrIvGn8aETmZdH/5999.jpg.avif?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXbi8P83P_DFuASC8nLheLphFkfACEcKfcbBcjjKFQP76/999-11zon-1.jpg.avif?w=800&ssl=1&quality=20"></div>
+组委会为在最后一个比赛日（12月19日）表现出色的船队颁奖。
 
-探访橙园，体验采摘之乐
+在参赛的3支越南船队中，VietYacht Club队成绩最好，以66分位列第八。巡洲队和VPS队同积73分，并列第九。Seanata RU队以80分位列第十一。本届赛事为越南选手积累比赛经验、提升帆船运动技能、加强与国际船队交流提供了良好机会。
 
-无需安排繁琐的行程，只需花上一天时间，漫步在硕果累累的橙园中，尽情感受大自然的美好，品尝丰收季节的甘甜，便是在岁末之际放松身心、换一种生活方式的好选择。
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXbs5VxYD_lo3Czwtq8XHZaavDnYBUrfGuEcdWa_OPaCG/58.jpg.avif?w=800&ssl=1&quality=75"></div>
 
-標籤：橙子
+组委会向印度Bharat Hello队颁发总冠军奖杯。该队经过9轮比赛，以15分的成绩夺得冠军。
+
+本届下龙国际帆船赛于12月16日至19日举行，由巡洲游艇码头与Seanata联合主办，共有来自7个国家和地区的11支船队、47名选手参赛。经过3天、9轮激烈角逐，各支船队在世界遗产海域展开精彩对决，为下龙市旅游业和海上体育活动增添了新的亮点。
+
+標籤：国际帆船赛
 
 
 ---
@@ -611,6 +591,28 @@
 本届赛事的成功举办，有助于推动跑步运动普及和群众体育发展，也丰富了当地的体育旅游活动和产品，进一步提升了茶古乃至整个芒街的旅游吸引力。
 
 標籤：马拉松
+
+
+---
+### 越中双方就共同推进芒街—东兴智慧国际口岸建设举行会谈
+
+*2026-12-21 08:51｜新闻 - 广宁报纸*
+
+（本报讯）12月18日，越南广宁市边防部队指挥部代表团与中国广西出入境边防检查总站代表团在芒街一坊举行会谈，就如何协同推进越南芒街与中国东兴智慧国际口岸建设交换意见。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXTdUFOXFBTzk5knkuZUJugXbjySqY5FAHn46h2KyO4Ou/1.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXduNCWMSbDlq7XUPXgku0R3bjySqY5FAHn46h2KyO4Ou/3.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+会谈中，广宁市边防部队代表建议双方就自助通道查验机制达成一致，并依据有关法律规定，结合生物识别数据和电子身份信息，明确外国人出入境条件。广宁方面还建议双方通过热线电话、往来公函和会谈等渠道，定期或根据需要随时互通信息，内容包括智慧口岸建设进展、打击犯罪和追捕犯罪嫌疑人、经口岸接收和移交人员，以及出入境和进出口政策等。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXdPxk4AwgpfTZbPsy0qkWGfbjySqY5FAHn46h2KyO4Ou/6.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+会谈结束后，双方代表合影留念。
+
+广宁方面还请中方进一步介绍东兴智慧口岸建设进展及现行口岸查验流程，以便双方加强工作衔接，为民众和企业提供更多便利。
+
+標籤：芒街—东兴
 
 
 ---
@@ -656,7 +658,7 @@
 
 此次演出为展示广宁和广西独具特色的文化艺术、自然风光和人文风貌提供了契机，也为双方艺术家交流经验、共同创作和同台演出创造了条件。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXTdUFOXFBTzk5knkuZUJugVoay9UKcwgTpoBRdBPAqLhWiflWO1AVanvzcdz6nnpIy4MyXiSpGwvjUxTGohxdUz5Sel_ETClcQNQiLE9gx_T2wNuZH-U1CnwLXDWh71nxv5gBUkKmnsubOw5yHH4S8c/1797607239990-1075973786979892553-1075973786979892553-10491e64ad842c046c29391270d058fb-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXTdUFOXFBTzk5knkuZUJugVoay9UKcwgTpoBRdBPAqLhWiflWO1AVanvzcdz6nnpIy4MyXiSpGwvjUxTGohxdUz5Sel_ETClcQNQiLE9gx_T2wNuZH-U1CnwLXDWh71nxv5gBUkKmnsubOw5yHH4S8c/1797607239990-1075973786979892553-1075973786979892553-10491e64ad842c046c29391270d058fb-11zon.jpg.avif?w=800&ssl=1&quality=70"></div>
 
 两地代表和艺术家共同高歌《广宁—广西友谊之歌》。
 
@@ -1056,6 +1058,34 @@
 
 
 ---
+### 广宁市与德国黑森州加强交流、拓展合作
+
+*2026-12-16 21:10｜新闻 - 广宁报纸*
+
+（本报讯）继续在德国开展工作访问期间，12月15日下午，越共中央委员、广宁市委书记、广宁市国会代表团团长管明强率领的工作代表团在黑森州政府办公厅与黑森州政府举行工作会谈，就两地发展经验及进一步拓展合作的机遇交换意见。黑森州负责联邦、欧洲及国际事务的国务秘书卡琳·穆勒（Karin Müller）会见了代表团并出席会谈。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZmVSKvDINvgON2kCNpaXwIRwkWo7HDDePdEdFzWUEo3RbIX0PV2liqicwxCg4uAwA/anh-hessen-6465.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZCvd-HqyL3nCFbVfIaifXe6pkIDPtIwdNS4ONiuH9iu/dc-bt.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+越共中央委员、广宁市委书记、广宁市国会代表团团长管明强在会谈中发言。
+
+越共中央委员、广宁市委书记、广宁市国会代表团团长管明强在会谈中感谢黑森州政府的热情接待和周到安排，并简要介绍了广宁的发展潜力、优势及未来发展方向。他表示，广宁地处对外开放和互联互通的重要门户，拥有多种运输方式相互衔接的交通基础设施，在工业、旅游、口岸经济、物流和海运等领域具有优势。这些条件为广宁加强与国外地方及国际合作伙伴的交流合作奠定了良好基础。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXZmVSKvDINvgON2kCNpaXwIKJYsQUI5UhafXWnsE0WGP/anh-hessen.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+黑森州负责联邦、欧洲及国际事务的国务秘书卡琳·穆勒在会谈中发言。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXbsn0yD0hoPdHFwgmfS1rh57Ot-5LEbLa_z2HzMrdqygRbIX0PV2liqicwxCg4uAwA/tang-qua-hessen.jpg.avif?w=800&ssl=1&quality=75"></div>
+
+越共中央委员、广宁市委书记、广宁市国会代表团团长管明强向黑森州负责联邦、欧洲及国际事务的国务秘书卡琳·穆勒赠送纪念品。
+
+管明强表示相信，在越德战略伙伴关系的基础上，加之双方领导人均有加强合作的诚意，此次会谈将为广宁与黑森州开展长期务实合作创造机遇，为两地人民和企业带来实实在在的利益。他诚挚邀请卡琳·穆勒及黑森州其他领导人访问广宁，开展交流与合作。会谈结束后，管明强一行前往黑森州首府威斯巴登市，实地考察当地部分经济社会机构。
+
+標籤：德国
+
+
+---
 ### 广宁市工作代表团赴德国法兰克福交流城市交通发展经验
 
 *2026-12-16 15:04｜新闻 - 广宁报纸*
@@ -1304,7 +1334,7 @@
 
 广宁地处国际贸易通道，拥有250多公里海岸线、约6100平方公里海域和数千座岛屿，具有得天独厚的地缘经济优势。这片海域不仅将广宁与越南北部重点经济区紧密相连，也为广宁加强与区域及世界各地的联系创造了有利条件。海港、公路、内河航道、国际机场和口岸等基础设施，为构建大规模供应链、服务网络和贸易网络奠定了坚实基础。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfHOfu2H9_zryYkipRy8Jtu6QUyHmDtQPXvuylpQXpxWLDLQBJwkwAxuhtx4FXqNartD0Ijfvyy7hBEbs77KO1o/boc-xep-hang-hoa-tai-cang-cai-lan-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfHOfu2H9_zryYkipRy8Jtu6QUyHmDtQPXvuylpQXpxWLDLQBJwkwAxuhtx4FXqNartD0Ijfvyy7hBEbs77KO1o/boc-xep-hang-hoa-tai-cang-cai-lan-11zon.jpg.avif?w=800&ssl=1&quality=70"></div>
 
 钙麟国际集装箱码头一角。
 
@@ -1628,29 +1658,25 @@ APEC财长会预计为期4天，参会人数约500人，包括来自APEC 21个�
 
 
 ---
-### 越南广宁高压氧治疗中心正式启用
+### 2026年云屯橙子节将于12月13日举行
 
-*2026-11-04 21:20｜新闻 - 广宁报纸*
+*2026-12-12 08:13｜更新：2026-12-12 09:37｜新闻 - 广宁报纸*
 
-（本报讯）11月3日，广宁老年病与康复医院高压氧治疗与康复训练中心正式启用。该中心旨在打造成为广宁医疗领域重点专科之一。
+（本报讯）12月13日，越南广宁市云屯特区人民委员会将举办以“云屯橙香”为主题的2026年云屯橙子节。这项文化旅游活动旨在宣传推广云屯橙子，提升其品牌价值，向橙农致敬，同时推动农业生产与当地旅游业融合发展。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXQkELH0O5Yiz73v_hAXCDaZfx_1Evy6-RceUJOnWGXGdj3KUxKwxFZz-J0raujhh_uvIk-y6ACiz1EQtgQwWtUTuMebO3QzV4L-tcCmctYAzhd33cyyEuc0MlpfJDi8iE4rsTzECy-b0iNrpurEMOe0/1793704197947-5707271941080787528-5707271941080787528-62e4fea4ecf2d733c34fc8a5e67a84f8-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXWsNWpDEFKY3Aa1vC08_xulQWpfEKgts2hjFTusUyRWi3i1lMVzAam65mHt46I6LIw/1000139634-1311-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
-广宁老年病与康复医院高压氧治疗与康复训练中心正式投入运营。
+游客在展位参观、品尝云屯橙子。
 
-高压氧疗法已获世界卫生组织（WHO）、水下与高压氧医学会（UHMS）及越南卫生部认可，是一种安全、有效的辅助治疗方法，可用于脑卒中及颅脑损伤后遗症、长期头痛和失眠、部分自身免疫性疾病、脊柱及关节疾病，以及伤口、溃疡愈合迟缓等多种病症的辅助治疗。自2019年在广宁老年病与康复医院应用于临床以来，高压氧疗法已累计为数万名患者提供辅助治疗。
+本届橙子节将在万安二村文化馆举行，并结合万安地区各橙园的参观体验活动开展。今年的云屯橙子节以橙园、橙农、橙产品以及当地文化特色为主体，旨在搭建平台，让当地民众和游客参观、了解传统种橙技艺，亲身体验柑橘的管护、采摘过程，并在果园里品尝新鲜果实。
 
-高压氧治疗区面积为212平方米，配备2套单人高压氧舱系统和1套双舱室、8人位高压氧舱系统，日接诊能力约为50人次。近年来，患者对高压氧治疗的需求持续增长，2025年治疗量约为6500人次，2026年初至今已超过6000人次。
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXWsNWpDEFKY3Aa1vC08_xun_vZPA1T8v5GsfBKw8QFQJ3i1lMVzAam65mHt46I6LIw/1000139638-3484-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXQkELH0O5Yiz73v_hAXCDaYpkzN-z8yo3rn7PLsGPKrYj3KUxKwxFZz-J0raujhh_uvIk-y6ACiz1EQtgQwWtURj3kXSNSYHGJho9Ti57rHDBLLBQlxpMSLWqn9R2ZwvQxKzvDSHOVlV_JqF0fyxjZE/1793704197951-5707271941080787528-5707271941080787528-ecbce3baee32d40a8d4ec90b23cc7ec7-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
+云屯橙进入收获季。
 
-患者在单人高压氧舱内接受治疗。
+橙子节期间将开展丰富多彩的活动，包括文艺交流、体育比赛、民间游戏、橙产品创意设计大赛，以及云屯橙子、OCOP产品、当地农产品和特产展示推介等。此外，现场预计设置20至25个展位，展示推介云屯橙子、OCOP产品、当地特色农产品、海鲜产品、手工艺品以及传统美食。
 
-为满足患者需求，落实广宁市卫生事业发展战略中关于投资发展现代医学、推动现代医学与康复医学相结合、重点服务老年人和慢性病患者的部署，高压氧治疗中心应运而生，旨在建设成为广宁医疗领域重点专科中心之一。中心在直接为患者提供诊疗服务的同时，还将持续开展相关研究与临床应用，不断完善治疗方案，并向其他医疗机构推广和转让相关技术。
-
-下一步，中心将继续增配高压氧舱，以满足患者的治疗需求。同时，医院还将进一步拓展高压氧疗法在康复治疗、急诊急救、创伤骨科、内科、神经科及皮肤科等领域的应用，为推动广宁市及周边地区康复医学发展作出贡献。
-
-標籤：康复医院
+標籤：云屯橙
 
 
 ---
@@ -2096,31 +2122,35 @@ APEC财长会预计为期4天，参会人数约500人，包括来自APEC 21个�
 
 
 ---
-### 六星级豪华游轮Athena Premium盛大开业：引领越南康养游轮( Wellness Cruise)旅游新风尚
+### 万安橙熟时
 
-*2026-11-03 21:23｜新闻 - 广宁报纸*
+*2026-12-14 08:57｜新闻 - 广宁报纸*
 
-（本报讯）2026年10月31日至11月1日，以“Sail into Exceptional”（驶向非凡）为主题的Athena Premium Cruise盛大开业庆典在广宁市下龙国际客运港举行。活动期间，主办方精心安排了文艺演出、海湾晚宴，以及面向受邀嘉宾、合作伙伴和代理商的登船参观与体验活动。凭借高端客房设施、船载日式温泉（Onsen）体验及13项休闲度假与健康养生配套设施，Athena Premium率先在高端旅游领域引入“康养游轮”（Wellness Cruise）模式，同时为下龙湾旅游产品的多元化发展注入新活力。
+(本报讯）年底这几天，越南广宁市云屯特区万安的橙园满园金黄，吸引着游客前来。漫步在果实累累的橙树间，亲手摘下鲜橙，品尝当地风味，在山野间放松身心，都是这个时节值得体验的乐趣。
 
-Athena Premium是Athena Group布局高端旅游市场的重要举措，也是该集团在挖掘广宁海洋及海岛旅游潜力方面迈出的新一步。对企业而言，推出并运营一款全新旅游产品，不仅是对硬件设施的投资，更是一个不断打造客户体验、完善服务标准、塑造独特客户价值的过程。
+其中，最受游客欢迎的打卡点之一是位于万安二村陈文厚先生家的“68号橙园”。这片果园占地11公顷多，成片的橙树沿着山坡铺展开来，其间点缀着天然溪流和瀑布，非常适合游客周末与家人、朋友一同前来游玩散心。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXY2-z-TRclS6Ut2mMOt01e5JEAm0mv1-los2Ko7Xzc-F1ebHD_LTYTFQi_lbwTZ5aaBl4RBKZqQ9JTWx44_yajHo6EMYtdSUUKZ68EbgOZCxXoito-ts3byUtDfuJQVnbdF6Fy9cYGrKj18HrGy9Zl4/1793597189353-708821638287091494-708821638287091494-16332ba10dd771191fd1ef995cb6ea20.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXSmwGaDGTvb8pPc0sKn3HSFwRYWO5jFli7sIadO1ZtI3ecTiu4mFV4_cgITw3Q_IDw/888-5829-11zon.jpg.avif?w=800&ssl=1&quality=35"></div>
 
-目前，Athena Premium是下龙湾唯一一艘配备船载日式温泉（Onsen）系统的游轮。
+68号橙园里，成片的老橙树硕果累累，枝头挂满了金黄色的成熟果实，格外悦目。
 
-Athena Premium游轮全长110米，总面积达1万平方米，设有标准客舱及5间VIP套房，致力于打造集住宿、餐饮、休闲和娱乐于一体的水上度假综合体，让游客在同一航程中享受一站式高品质度假体验。其产品定位的一大亮点是“康养游轮”（Wellness Cruise）模式，注重休憩、放松与恢复活力之间的平衡。值得一提的 市 Athena Premium作为下龙湾过夜游轮中唯一配备船载日式温泉（Onsen）系统的游轮，将日式温泉浴体验融入海上度假场景。结合水疗、桑拿、健身房、3D模拟高尔夫、冥想室、卡拉OK、瑜伽、室外游泳池、天文观测台等13项以上休闲度假与深度康养设施，Athena Premium推动游客体验从单纯观光赏景向度假休养及“身、心、灵”全方位调养转变，同时有助于延长游客停留时间，带动配套服务消费。
+沿着溪边的小径漫步，游客可以尽情欣赏压弯枝头的累累硕果，在树荫下寻找绝佳的拍照角度，或是极目远眺，将点缀着金黄色泽的整片山丘尽收眼底。本季果园采收的是云屯本地纸皮橙，其特点是皮薄、瓣小、多汁，味道清甜，并带有独特的果香。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXY2-z-TRclS6Ut2mMOt01e7Fiifs38u8d1C3fSXh3CON1ebHD_LTYTFQi_lbwTZ5aaBl4RBKZqQ9JTWx44_yajEqPHjtQWWlIPfOYtQF9PHra29Z2_0V6RGqiA5aOdV1Yf1Nfd031NrpXbsdBZFkTQU/1793597189357-708821638287091494-708821638287091494-cdb76aeca9cc7803221896e8afbda898.jpg.avif?w=800&ssl=1&quality=75"></div>
+要品尝这份独特的风味，最有趣的莫过于亲自挑选、采摘。穿行在一行行橙树之间，游客可以挑选饱满的果实，亲手摘下后直接在果园里品尝。对于带孩子出游的家庭来说，这也是一次亲近自然的好机会。孩子们既能观察橙树的生长特点，了解果农日常如何照料果树，也能亲身体验采摘的乐趣，感受丰收的喜悦。
 
-游轮配备豪华客房及5间高端VIP客房，为宾客提供独具特色的专属礼遇与尊贵度假体验。
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXQR1YY2GK35-jfptAzEqLIy00FXX_aP9Pwim-XLaAXut/588-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
-高品质的住宿环境也是吸引游客选择Athena Premium的重要因素。下龙湾的自然风光成为贯穿游轮整体设计的灵感源泉。取意于山岩与海浪的设计线条、汲取渔网及海洋世界元素的装饰纹样，辅以色彩、材质与光影的巧妙搭配，使游轮内部空间与外部自然景观相互呼应、浑然一体。其中，面积超过300平方米的Athena Imperial Suite套房堪称奢华住宿空间的典范。该套房以海上“私人别墅”为定位，提供高端私人管家服务，坐拥全景海景，并配备独立起居空间、户外日式温泉浴池及私密专属的高端休闲会客区，充分满足高端客群对品质与私密性的严苛要求。凭借这一独具匠心的设计，Athena Premium在Asia Hospitality Awards颁奖典礼上荣获“2026年度亚洲最佳概念游轮”（Asia’s Finest Concept Cruise 2026）奖项。
+游客一家人在橙园里露营，享受悠闲时光。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXY2-z-TRclS6Ut2mMOt01e6XCzYXot0Rwtynm0g9i9pJ1ebHD_LTYTFQi_lbwTZ5aaBl4RBKZqQ9JTWx44_yajGR0YEZQvmle7uWVgzND_JWhQjVjMR8YNpDkxPgSOMzQw3aLyGCQIkRRLN6lsO8DGE/1793597189346-708821638287091494-708821638287091494-51ce0722016b9fdf5c5cc295793facd7.jpg.avif?w=800&ssl=1&quality=75"></div>
+对于想暂时放慢都市生活节奏的人来说，只需在园中悠闲漫步，聆听溪水潺潺，闻闻林间果香，便能让身心得到放松。游览完68号橙园后，游客还可以前往万安二村10-10片区的其他果园，继续探访万安橙产区。每到一处，都可以欣赏橙熟时节的美景，了解橙子的种植过程，与当地居民聊聊天，还可以挑选一些新鲜美味的橙子带回去馈赠亲友。
 
-随着广宁市旅游业持续推进旅游产品多元化、提升服务质量、增强旅游目的地吸引力，融合高端住宿、健康养生、休闲娱乐及活动举办等多种功能的旅游新业态，有望为游客提供更加丰富的选择。依托得天独厚的遗产景观资源，下龙湾具备发展高品质旅游产品的良好条件，不仅能够满足游客观光游览的需求，也能顺应旅游消费日益注重体验与度假品质的发展趋势。
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXbi8P83P_DFuASC8nLheLphFkfACEcKfcbBcjjKFQP76/999-11zon-1.jpg.avif?w=800&ssl=1&quality=20"></div>
 
-標籤：游轮
+探访橙园，体验采摘之乐
+
+无需安排繁琐的行程，只需花上一天时间，漫步在硕果累累的橙园中，尽情感受大自然的美好，品尝丰收季节的甘甜，便是在岁末之际放松身心、换一种生活方式的好选择。
+
+標籤：橙子
 
 
 ---
@@ -2576,30 +2606,6 @@ ITM旅游集团代表亚历山大•舒什科夫分享道：“我的内心充�
 
 
 ---
-### 越南广宁迎来俄罗斯旅游考察团
-
-*2026-11-22 20:31｜新闻 - 广宁报纸*
-
-11月21日至28日，广宁迎来俄罗斯旅游考察团。考察团由41名代表组成，成员来自俄罗斯联邦各大旅游协会、旅行社及主流媒体机构，此行旨在实地考察广宁的旅游产品。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-_NoefmvsH4CknsbdKvwePaFA-tUhFlh5LWr5BFryQPLkEPecRfljwFLfIgFX7SgY6kKELpudPxiQg6IqtRX_vkxSno6bXJ3o-FNf3guHc3mQ/41-dai-bieu-dai-dien-cho-32-doanh-nghiep-du-lich-20261122.jpg.avif?w=800&ssl=1&quality=75"></div>
-
-俄罗斯联邦旅游考察团由41名代表组成，分别代表来自俄罗斯联邦9个省市的32家旅游企业、媒体机构及投资商。
-
-在为期7天的考察行程中，俄罗斯企业代表团重点考察了下龙湾、巡洲、安子、云屯特区及拜子龙湾的高端度假旅游产品。昨天，代表团前往巡洲，实地考察了巡洲客运港以及当地由酒店、海水浴场、高尔夫球场和金刚主题公园等组成的旅游产品体系。此外，代表团还在下龙国际客运港考察了日间和夜间高端游船旅游产品，并体验了游船餐厅。今天，代表团将继续考察拜斋地区的住宿设施，并前往安子体验文化旅游及高端旅游项目。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg--NxpGG0JZ89nmdo9ChV8zPy8NjEkL8znL49qaRi2NQ7EWyF9D1dpYqonMMQoOLgMA/cong-vien-kingkong-20261122.jpg.avif?w=800&ssl=1&quality=75"></div>
-
-旅游考察团实地调研并体验巡洲旅游区的观光及休闲娱乐产品。
-
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACU_MV3iFrR6q-luTnHtfg-9wdGJSk6Z1rAzkRxhxjuDs-DVYtOhUifWQAbcnv5Yc3rp66rgIyTYO-wx64Q96vJU/tham-tau-tham-quan-tren-vinh-20261122.jpg.avif?w=800&ssl=1&quality=75"></div>
-
-旅游考察团体验游轮并考察下龙湾旅游服务。
-
-標籤：俄罗斯旅游考察团
-
-
----
 ### 下龙国际帆船赛正式开幕
 
 *2026-12-19 09:24｜新闻 - 广宁报纸*
@@ -2646,7 +2652,7 @@ Halong Sailing Festival 2026
 
 赛后，组委会为获奖球队和球员举行颁奖仪式。蒙阳坊队、陆魂乡队和平辽队分获冠、亚、季军。此外，组委会还颁发了多项个人奖项。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXRkdjWiiB4Aa_XhBBU66BiInGMOPSAN92x6x2W3eU9iH/8999-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXRkdjWiiB4Aa_XhBBU66BiInGMOPSAN92x6x2W3eU9iH/8999-11zon.jpg.avif?w=800&ssl=1&quality=70"></div>
 
 东道主陆魂队表现出色，夺得亚军。
 

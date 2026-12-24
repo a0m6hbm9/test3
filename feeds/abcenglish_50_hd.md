@@ -1,8 +1,66 @@
-### Health authorities urge public not to be alarmed amid summer COVID uptick
+### World Cup timeslot too late for young Diamonds fans
+
+*2026-12-24 06:44｜Brittany Carter*
+
+Although the 2027 Netball World Cup in Sydney is supposed to inspire the next generation of Aussie kids, the home team are playing beyond their bedtime.
+
+標籤：Netball、Sport
+
+
+---
+### Antisocial behaviour 'terrifying' Darwin business owners
+
+*2026-12-24 06:21｜Jack Hislop*
+
+NT Police have confirmed more people are sleeping rough in the Darwin CBD, as businesses say antisocial behaviour is impacting trade.
+
+
+---
+### Shoppers flock for seafood, last-minute presents on Christmas Eve
+
+*2026-12-24 06:03｜Jake Sturmer*
+
+Amidst the retail chaos triggered by the hack of Woolworths, collapse of David Jones and rising interest rates, Australians are racing to pick up their last-minute prawns and presents.
+
+標籤：Christmas、Charities、Retail Industry、Cost of Living
+
+
+---
+### Adults missing, three children's bodies found after 'absolute tragedy' off Tasmanian coast
+
+*2026-12-24 05:31*
+
+Rescuers have located the bodies of three children and a missing boat, with two adults still unaccounted for, in a search near Bicheno off Tasmania's east coast.
+
+標籤：Marine Incidents
+
+
+---
+### PM and Opposition leader wish Australians a Merry Christmas
+
+*2026-12-24 05:11｜Sara Tomevska*
+
+Prime Minister Anthony Albanese and Opposition Leader Angus Taylor have wished the nation a Merry Christmas.
+
+標籤：Government and Politics
+
+
+---
+### LeBron says nothing is changing in Nike relationship after Durant split
+
+*2026-12-24 04:47*
+
+LeBron James says he will retain his lifetime deal with Nike just days after Kevin Durant was axed by the company for investing in a youth basketball league.
+
+標籤：Basketball、Sport
+
+
+---
+### New COVID variant 'a little more transmissable'
 
 *2026-12-24 04:41｜Kathleen Calderwood*
 
-One expert says the new PJ.2.1 appears "a little bit more transmissible" than other COVID variants.
+The latest data shows a 51.3 per cent uptick in COVID cases from October to November, but health authorities say there is no need to be alarmed.
 
 標籤：COVID-19、Infectious Diseases、Health
 
@@ -138,11 +196,11 @@ Marat Ganiev, 55, has pleaded guilty to charges relating to the death of 19-year
 
 
 ---
-### Fire-impacted communities say mobile phone service hit and miss
+### Twelve homes destroyed in Victorian bushfires near Ballarat
 
-*2026-12-24 01:27｜Jean Bell*
+*2026-12-24 01:27｜Jean Bell, Coco Veldkamp, and Elisha Walker*
 
-Authorities say six homes have been impacted by two grassfires that swept through communities south of Ballarat this week.
+With a dozen homes destroyed in this week's Dereel grassfires in western Victoria, residents have raised concerns about delayed emergency alerts.
 
 標籤：Bushfires、Disaster and Emergency Response、Public Emergencies
 
@@ -168,11 +226,11 @@ Sassy and sardonic, documentary filmmaker John Wilson's The History of Concrete 
 
 
 ---
-### Victoria passes adult crime legislation during Christmas Eve sitting
+### One Nation, Greens and Labor delay Jess Wilson's Christmas reform rush
 
 *2026-12-24 00:40｜Ethan White*
 
-The Victorian government's much-anticipated youth justice law changes have passed, increasing the number of offences where juveniles can be tried as adults.
+The Victorian government's much-anticipated youth justice law changes have passed, but efforts from the Greens, Labor and One Nation have delayed multiple bills the Coalition had hoped to pass before Christmas.
 
 標籤：State and Territory Parliament、Laws
 
@@ -185,63 +243,3 @@ The Victorian government's much-anticipated youth justice law changes have passe
 Firefighters managed to contain a massive blaze to outbuildings at Tasmania's 152-year-old Waverley Mills, preserving the production facility and main building.
 
 標籤：Bushfires、Fires
-
-
----
-### Retired UFC fighter Dustin Poirier reveals 'irreversible' brain damage
-
-*2026-12-24 00:38*
-
-Former UFC interim lightweight champion Dustin Poirier reveals he has permanent brain damage.
-
-標籤：Mixed Martial Arts、Sport、Sports injuries
-
-
----
-### Windy start to Victoria's Christmas with Gippsland warned of more to come
-
-*2026-12-24 00:20｜Alex Sinnott*
-
-Victoria's State Emergency Service has received more than 500 requests for assistance over the past 24 hours, as wild weather lashes the state.
-
-標籤：Storms
-
-
----
-### WA road toll reaches 200 after three people killed in one day
-
-*2026-12-24 00:12｜Will Corbett and Andrew Chounding*
-
-Fatal crashes in Perth and the Wheatbelt see Western Australia record its 200th road death for the year, the first time the grim milestone has been reached in almost two decades.
-
-標籤：Road Accidents and Incidents、Police、Accidents and Emergency Incidents
-
-
----
-### Qld officers told to carry no more than two people in police vehicle
-
-*2026-12-24 00:11｜Joshua McIntosh*
-
-The police union president said if officers arrest someone they will have to "whip out a calculator and determine whether their vehicle is going to be too heavy transporting that prisoner".
-
-標籤：Police、Unions
-
-
----
-### Australians told to carry cash, avoid public wi-fi in new travel warnings
-
-*2026-12-24 00:00｜Jeremy Story Carter*
-
-As cyber attacks disrupt Australians' Christmas plans, the government issues a host of new travel warnings for the festive season.
-
-標籤：Travel Preparation、Cyber Security
-
-
----
-### AI chatbot children's toy pulled from sale after inappropriate behaviour
-
-*2026-12-23 23:39｜Cam Wilson*
-
-Amazon has pulled AI chatbot toys from its Australian stores after an ABC investigation found two gave information about the ingredients for a chemical weapon and details about sexual role-play.
-
-標籤：AI、Christmas、Children

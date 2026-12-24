@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-24T04:18:35+00:00</updated>
+  <updated>2026-12-24T06:20:16+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -12,13 +12,13 @@
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c9m228j70d4go</id>
-    <title>Two-day Christmas ceasefire between Ukraine and Russia begins</title>
-    <updated>2026-12-24T01:04:46+00:00</updated>
+    <title>Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment</title>
+    <updated>2026-12-24T05:21:40+00:00</updated>
     <content type="html"><![CDATA[<p>Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c9m228j70d4go"/>
     <summary>Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.</summary>
-    <published>2026-12-24T01:04:46+00:00</published>
+    <published>2026-12-24T05:21:40+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c39wwrknqlg8o</id>
@@ -41,24 +41,14 @@
     <published>2026-12-24T00:09:06+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o</id>
-    <title>The complicated politics of Clint Eastwood</title>
-    <updated>2026-12-23T22:56:45+00:00</updated>
-    <content type="html"><![CDATA[<p>The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.
+    <id>https://www.bbc.co.uk/news/articles/c6200j57zdqxo</id>
+    <title>One in four Church of England senior bishop posts vacant at Christmas</title>
+    <updated>2026-12-24T06:00:04+00:00</updated>
+    <content type="html"><![CDATA[<p>The Church is facing accusations that the appointment system is gridlocked by political differences.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o"/>
-    <summary>The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.</summary>
-    <published>2026-12-23T22:56:45+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cwr55m6j35r9o</id>
-    <title>US and China agree to extend trade truce by six months</title>
-    <updated>2026-12-24T00:39:29+00:00</updated>
-    <content type="html"><![CDATA[<p>The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cwr55m6j35r9o"/>
-    <summary>The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.</summary>
-    <published>2026-12-24T00:39:29+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c6200j57zdqxo"/>
+    <summary>The Church is facing accusations that the appointment system is gridlocked by political differences.</summary>
+    <published>2026-12-24T06:00:04+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c3x22ller1dno</id>
@@ -81,6 +71,26 @@
     <published>2026-12-24T02:24:17+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o</id>
+    <title>The complicated politics of Clint Eastwood</title>
+    <updated>2026-12-23T22:56:45+00:00</updated>
+    <content type="html"><![CDATA[<p>The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o"/>
+    <summary>The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.</summary>
+    <published>2026-12-23T22:56:45+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cxyvv777r1rdo</id>
+    <title>Musk's SpaceX says it restricted Starlink in Ukraine over drone use</title>
+    <updated>2026-12-23T23:54:02+00:00</updated>
+    <content type="html"><![CDATA[<p>In a statement, the company justified its decision by claiming Ukraine had engaged in "extensive" unauthorised drone activity.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cxyvv777r1rdo"/>
+    <summary>In a statement, the company justified its decision by claiming Ukraine had engaged in "extensive" unauthorised drone activity.</summary>
+    <published>2026-12-23T23:54:02+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o</id>
     <title>Singapore bus driver 'looking for aliens' shot by police after dramatic expressway chase</title>
     <updated>2026-12-24T04:06:39+00:00</updated>
@@ -101,6 +111,16 @@
     <published>2026-12-24T03:38:18+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cwr55m6j35r9o</id>
+    <title>US and China agree to extend trade truce by six months</title>
+    <updated>2026-12-24T04:50:47+00:00</updated>
+    <content type="html"><![CDATA[<p>The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cwr55m6j35r9o"/>
+    <summary>The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.</summary>
+    <published>2026-12-24T04:50:47+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cm1ddpgq4vn1o</id>
     <title>Farage taxes not being investigated by HMRC, Reform UK says</title>
     <updated>2026-12-24T01:50:32+00:00</updated>
@@ -111,114 +131,14 @@
     <published>2026-12-24T01:50:32+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/crn44yd9q1d5o</id>
-    <title>Why Sheikh Hasina's vow to return is dividing Bangladesh</title>
-    <updated>2026-12-23T23:00:48+00:00</updated>
-    <content type="html"><![CDATA[<p>What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.
+    <id>https://www.bbc.co.uk/news/articles/c5744lpv293jo</id>
+    <title>Grotto believed to be birthplace of Jesus gets first makeover for 600 years</title>
+    <updated>2026-12-24T06:01:20+00:00</updated>
+    <content type="html"><![CDATA[<p>Restoration work at one of Christianity's holiest sites is expected to be completed by mid-2027.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/crn44yd9q1d5o"/>
-    <summary>What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.</summary>
-    <published>2026-12-23T23:00:48+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cxyvv777r1rdo</id>
-    <title>Musk's SpaceX says it restricted Starlink in Ukraine over drone use</title>
-    <updated>2026-12-23T23:54:02+00:00</updated>
-    <content type="html"><![CDATA[<p>In a statement, the company justified its decision by claiming Ukraine had engaged in "extensive" unauthorised drone activity.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cxyvv777r1rdo"/>
-    <summary>In a statement, the company justified its decision by claiming Ukraine had engaged in "extensive" unauthorised drone activity.</summary>
-    <published>2026-12-23T23:54:02+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno</id>
-    <title>Fried chicken, strawberry cake and a date: Christmas, Japanese style</title>
-    <updated>2026-12-23T23:00:52+00:00</updated>
-    <content type="html"><![CDATA[<p>Japan has its version of Christmas - with lights, cake and, often, a date
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno"/>
-    <summary>Japan has its version of Christmas - with lights, cake and, often, a date</summary>
-    <published>2026-12-23T23:00:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmx22ln4xq17o</id>
-    <title>'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover</title>
-    <updated>2026-12-23T19:55:03+00:00</updated>
-    <content type="html"><![CDATA[<p>Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmx22ln4xq17o"/>
-    <summary>Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.</summary>
-    <published>2026-12-23T19:55:03+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c64ggdnn21peo</id>
-    <title>Five of Clint Eastwood's essential films and how to watch them</title>
-    <updated>2026-12-23T17:53:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Eastwood was responsible for a number of classic Hollywood movies as both an actor and director.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c64ggdnn21peo"/>
-    <summary>Eastwood was responsible for a number of classic Hollywood movies as both an actor and director.</summary>
-    <published>2026-12-23T17:53:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego</id>
-    <title>Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career</title>
-    <updated>2026-12-23T05:21:15+00:00</updated>
-    <content type="html"><![CDATA[<p>After starting out as 6'4" Californian cowboy, Clint Eastwood took on a variety of roles and self-directed movies that won Oscar after Oscar.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego"/>
-    <summary>After starting out as 6'4" Californian cowboy, Clint Eastwood took on a variety of roles and self-directed movies that won Oscar after Oscar.</summary>
-    <published>2026-12-23T05:21:15+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm1jjr0825w9o</id>
-    <title>The Papers: 'A fistful of memories and 'Have more babies'</title>
-    <updated>2026-12-24T04:18:35+00:00</updated>
-    <content type="html"><![CDATA[<p>A majority of papers lead with tributes to Clint Eastwood, the legendary actor and director, who has died aged 96.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm1jjr0825w9o"/>
-    <summary>A majority of papers lead with tributes to Clint Eastwood, the legendary actor and director, who has died aged 96.</summary>
-    <published>2026-12-24T04:18:35+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cq1kk74exxmdo</id>
-    <title>An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?</title>
-    <updated>2026-12-23T00:36:26+00:00</updated>
-    <content type="html"><![CDATA[<p>The emergence of one of Brazil's uncontacted tribes has raised questions over  national policy
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cq1kk74exxmdo"/>
-    <summary>The emergence of one of Brazil's uncontacted tribes has raised questions over  national policy</summary>
-    <published>2026-12-23T00:36:26+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cq1j6j01yn0po</id>
-    <title>Trump's latest plans to revamp Washington could hinge on special New Year's Eve meeting</title>
-    <updated>2026-12-23T06:08:17+00:00</updated>
-    <content type="html"><![CDATA[<p>With Republicans losing control of Congress in January, Trump is hoping that a key end of year meeting will secure his construction ambitions.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cq1j6j01yn0po"/>
-    <summary>With Republicans losing control of Congress in January, Trump is hoping that a key end of year meeting will secure his construction ambitions.</summary>
-    <published>2026-12-23T06:08:17+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6n839e57d0no</id>
-    <title>When do shops shut on Christmas Eve and will parcels be delivered today? Your essential guide to Christmas</title>
-    <updated>2026-12-24T01:26:32+00:00</updated>
-    <content type="html"><![CDATA[<p>From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6n839e57d0no"/>
-    <summary>From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.</summary>
-    <published>2026-12-24T01:26:32+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm174zrx7dweo</id>
-    <title>Meet the supermarket bargain hunters doing Christmas dinner for under £20</title>
-    <updated>2026-12-15T15:14:24+00:00</updated>
-    <content type="html"><![CDATA[<p>As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm174zrx7dweo"/>
-    <summary>As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.</summary>
-    <published>2026-12-15T15:14:24+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c5744lpv293jo"/>
+    <summary>Restoration work at one of Christianity's holiest sites is expected to be completed by mid-2027.</summary>
+    <published>2026-12-24T06:01:20+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/ck0jj8g2wd86o</id>
@@ -231,14 +151,94 @@
     <published>2026-12-24T02:57:57+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/tennis/articles/c61k9lmw8m38o</id>
+    <title>Are female athletes being left behind in battle for brand power?</title>
+    <updated>2026-12-24T06:15:01+00:00</updated>
+    <content type="html"><![CDATA[<p>Just 16 of SportsPro's annual list of 50 most marketable athletes were women - BBC Sport looks at why that is and what can be done to close the gap.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/tennis/articles/c61k9lmw8m38o"/>
+    <summary>Just 16 of SportsPro's annual list of 50 most marketable athletes were women - BBC Sport looks at why that is and what can be done to close the gap.</summary>
+    <published>2026-12-24T06:15:01+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno</id>
+    <title>Fried chicken, strawberry cake and a date: Christmas, Japanese style</title>
+    <updated>2026-12-23T23:00:52+00:00</updated>
+    <content type="html"><![CDATA[<p>Japan has its version of Christmas - with lights, cake and, often, a date
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno"/>
+    <summary>Japan has its version of Christmas - with lights, cake and, often, a date</summary>
+    <published>2026-12-23T23:00:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c64ggdnn21peo</id>
+    <title>Five of Clint Eastwood's essential films and how to watch them</title>
+    <updated>2026-12-23T17:53:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Eastwood was responsible for a number of classic Hollywood movies as both an actor and director.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c64ggdnn21peo"/>
+    <summary>Eastwood was responsible for a number of classic Hollywood movies as both an actor and director.</summary>
+    <published>2026-12-23T17:53:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmx22ln4xq17o</id>
+    <title>'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover</title>
+    <updated>2026-12-23T19:55:03+00:00</updated>
+    <content type="html"><![CDATA[<p>Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmx22ln4xq17o"/>
+    <summary>Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.</summary>
+    <published>2026-12-23T19:55:03+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm1jjr0825w9o</id>
+    <title>The Papers: 'A fistful of memories and 'Have more babies'</title>
+    <updated>2026-12-24T04:18:35+00:00</updated>
+    <content type="html"><![CDATA[<p>A majority of papers lead with tributes to Clint Eastwood, the legendary actor and director, who has died aged 96.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm1jjr0825w9o"/>
+    <summary>A majority of papers lead with tributes to Clint Eastwood, the legendary actor and director, who has died aged 96.</summary>
+    <published>2026-12-24T04:18:35+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6n839e57d0no</id>
+    <title>When do shops shut on Christmas Eve and will parcels be delivered today? Your essential guide to Christmas</title>
+    <updated>2026-12-24T01:26:32+00:00</updated>
+    <content type="html"><![CDATA[<p>From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6n839e57d0no"/>
+    <summary>From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.</summary>
+    <published>2026-12-24T01:26:32+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/resources/idt-9f3c4c4c-6276-459f-adf2-d5f6cbeb6124</id>
+    <title>O Come All Ye Faithfuls: How to play The Traitors this Christmas</title>
+    <updated>2026-12-23T00:00:00+00:00</updated>
+    <content type="html"><![CDATA[<p>It may be the season for peace on Earth and goodwill to all, but there are worse things you can do this Christmas than teach your family how to play The Traitors.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/resources/idt-9f3c4c4c-6276-459f-adf2-d5f6cbeb6124"/>
+    <summary>It may be the season for peace on Earth and goodwill to all, but there are worse things you can do this Christmas than teach your family how to play The Traitors.</summary>
+    <published>2026-12-23T00:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm174zrx7dweo</id>
+    <title>Meet the supermarket bargain hunters doing Christmas dinner for under £20</title>
+    <updated>2026-12-15T15:14:24+00:00</updated>
+    <content type="html"><![CDATA[<p>As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm174zrx7dweo"/>
+    <summary>As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.</summary>
+    <published>2026-12-15T15:14:24+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cv5yy3y80l40o</id>
-    <title>Lord offers £50k for ex-minister's stolen medals</title>
-    <updated>2026-12-23T20:04:41+00:00</updated>
+    <title>£50k reward offered in hunt for ex-minister's stolen medals</title>
+    <updated>2026-12-24T06:08:43+00:00</updated>
     <content type="html"><![CDATA[<p>Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE were taken.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cv5yy3y80l40o"/>
     <summary>Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE were taken.</summary>
-    <published>2026-12-23T20:04:41+00:00</published>
+    <published>2026-12-24T06:08:43+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckgjj77x61neo</id>
@@ -261,16 +261,6 @@
     <published>2026-12-24T03:20:17+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c9m228z88rgdo</id>
-    <title>Girl, 12, finds 700,000-year-old mammoth tooth</title>
-    <updated>2026-12-23T05:57:57+00:00</updated>
-    <content type="html"><![CDATA[<p>University of East Anglia experts confirm Jess's discovery belonged to a prehistoric animal.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c9m228z88rgdo"/>
-    <summary>University of East Anglia experts confirm Jess's discovery belonged to a prehistoric animal.</summary>
-    <published>2026-12-23T05:57:57+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/cm5yy3yleev6o</id>
     <title>BBC appeals to UN against Iran after being called 'military target'</title>
     <updated>2026-12-23T20:17:22+00:00</updated>
@@ -289,16 +279,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c9gkk7lg03e4o"/>
     <summary>Georgiev controlled the woman's life, even telling her how much shampoo to use, a court was told.</summary>
     <published>2026-12-23T16:06:58+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cq622mjrxxrdo</id>
-    <title>Anthropic's internal AI agents could cheat safety controls, report says</title>
-    <updated>2026-12-23T12:36:17+00:00</updated>
-    <content type="html"><![CDATA[<p>Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future "catastrophic" AI risks.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cq622mjrxxrdo"/>
-    <summary>Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future "catastrophic" AI risks.</summary>
-    <published>2026-12-23T12:36:17+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo</id>
@@ -331,6 +311,16 @@
     <published>2026-12-21T22:01:00+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/c5vg21m8emlro</id>
+    <title>Premier League cult heroes - tell us your stories</title>
+    <updated>2026-12-24T06:20:16+00:00</updated>
+    <content type="html"><![CDATA[<p>Every club has a cult hero. We've remembered 10 of the Premier League's greatest, and would love to hear your stories, too.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/c5vg21m8emlro"/>
+    <summary>Every club has a cult hero. We've remembered 10 of the Premier League's greatest, and would love to hear your stories, too.</summary>
+    <published>2026-12-24T06:20:16+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/darts/articles/c6wyyevvn0weo</id>
     <title>Van Gerwen through but seeds tumble at Ally Pally</title>
     <updated>2026-12-23T21:57:25+00:00</updated>
@@ -361,16 +351,6 @@
     <published>2026-12-23T21:25:13+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro</id>
-    <title>Who is in Ballon d'Or contention at halfway point?</title>
-    <updated>2026-12-23T17:45:27+00:00</updated>
-    <content type="html"><![CDATA[<p>We are only halfway through the season but some are wondering who might be in the running for the 2027 Ballon d'Or. BBC Sport looks at the contenders.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro"/>
-    <summary>We are only halfway through the season but some are wondering who might be in the running for the 2027 Ballon d'Or. BBC Sport looks at the contenders.</summary>
-    <published>2026-12-23T17:45:27+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/boxing/articles/c8933y353ygxo</id>
     <title>Doumbe charges Paul at chaotic weigh-in</title>
     <updated>2026-12-23T17:53:47+00:00</updated>
@@ -389,15 +369,5 @@
     <link href="https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o"/>
     <summary>Cristiano Ronaldo scores his 992nd goal to close in on 1,000 competitive goals as Al-Nassr beat Al-Ahli 3–1 in the final of the Saudi Super Cup.</summary>
     <published>2026-12-23T19:20:34+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o</id>
-    <title>Arsenal must 'minimise risk' to Saka - Arteta</title>
-    <updated>2026-12-23T15:59:43+00:00</updated>
-    <content type="html"><![CDATA[<p>Mikel Arteta says Arsenal have to "minimise every risk" as Bukayo Saka gets closer to a return to first team action.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o"/>
-    <summary>Mikel Arteta says Arsenal have to "minimise every risk" as Bukayo Saka gets closer to a return to first team action.</summary>
-    <published>2026-12-23T15:59:43+00:00</published>
   </entry>
 </feed>

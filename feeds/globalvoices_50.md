@@ -36,7 +36,7 @@
 
 現在，全球之聲想邀請各位讀者，親眼來看看這場天災究竟對尼泊爾當地的居民帶來了什麼樣的影響。以下所有照片都是由作者本人 在 2026 年 10 月 7 日，拍攝於怒瓦闊特縣的 比德爾 市。
 
-<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2026/10/Tara-Devi-Tamang.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Tara Devi Tamang 和其他人在怒瓦闊特縣比德爾市政府辦公室等待領取救濟物資和日用品（照片由作者提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2026/10/Tara-Devi-Tamang-1200x675.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>Tara Devi Tamang 和其他人在怒瓦闊特縣比德爾市政府辦公室等待領取救濟物資和日用品（照片由作者提供）</em></p>
 
 怒瓦闊特縣比德爾市／Tara Devi Tamang 和其他災民正在市政府的辦公室等待領取救濟物資和日常用品（照片由作者提供；經授權使用）
 
@@ -48,7 +48,7 @@
 
 怒瓦闊特縣比德爾市／半毀的避難所，這裡曾是溫暖的家（照片由作者提供；經授權使用）
 
-<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2026/10/Once-a-whole-world-of-somebody.webp?w=800&ssl=1&quality=70"></div><p align="center"><em>某人曾經的一切只剩下瓦礫堆／怒瓦闊特縣比德爾市（照片由作者提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2026/10/Once-a-whole-world-of-somebody-1200x675.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>某人曾經的一切只剩下瓦礫堆／怒瓦闊特縣比德爾市（照片由作者提供）</em></p>
 
 怒瓦闊特縣比德爾市／某人曾經的一切如今都成了瓦礫（照片由作者提供；經授權使用）
 
@@ -56,11 +56,11 @@
 
 怒瓦闊特縣比德爾市／破損的玻璃窗被用於緊急逃生的這張照片，引發各界關注（照片由作者提供；經授權使用）
 
-<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2026/10/Nothing-is-literally-left-.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>蕩然無存／怒瓦闊特縣比德爾市（照片由作者提供）</em></p>
+<div align="center"><img src="https://globalvoices.org/wp-content/uploads/2026/10/Nothing-is-literally-left--1200x675.webp"></div><p align="center"><em>蕩然無存／怒瓦闊特縣比德爾市（照片由作者提供）</em></p>
 
 怒瓦闊特縣比德爾市／災區的一處河畔，房屋已蕩然無存（照片由作者提供；經授權使用）
 
-<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2026/10/IMG_8586.webp?w=800&ssl=1&quality=50"></div><p align="center"><em>一頂安全帽孤零零地留在原地，騎士再也不見蹤影 / 怒瓦闊特縣比德爾市（照片由作者提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2026/10/IMG_8586-1200x675.webp?w=800&ssl=1&quality=70"></div><p align="center"><em>一頂安全帽孤零零地留在原地，騎士再也不見蹤影 / 怒瓦闊特縣比德爾市（照片由作者提供）</em></p>
 
 怒瓦闊特縣比德爾市／一頂安全帽孤零零地留在原地，等待主人（照片由作者提供；經授權使用）
 
@@ -664,7 +664,7 @@ OC： 強化社群媒體上的族語曝光，應該是最容易可以提升年�
 
 *2025-01-11 22:24｜更新：2025-02-11 22:32｜Stephanie Wild*
 
-<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2023/01/An-aerial-view-of-the-Amazon-forest.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2023/01/An-aerial-view-of-the-Amazon-forest.jpg?w=800&ssl=1&quality=65"></div>
 
 亞馬遜雨林的鳥瞰景色。2019年，巴西前總統波索納洛否認亞馬遜雨林正面臨存亡危機並即將釀成氣候災難的明顯事實，直接掐斷了國際欲投入巴西氣候政策來阻止浩劫的金援。影像來源： Neil Palmer/CIAT 。授權條款：需標示原作者姓名，禁止應用於商業用途，不可修改著作內容。（CC BY-NC-ND 2.0）
 
@@ -826,7 +826,7 @@ Elena 說：「我從 2005 年開始就一直嘗試給自己申請〔身分〕�
 
 其中最為挑釁的，要算是 TikTok 匿名用戶 user74220974543408 所製作的一系列短片了；而這些煽動意味濃厚的短片，也為他帶來許多流量。我們可以從他的影片中看到：衣索比亞的地圖被踩在腳下、四周還圍繞著埃及國旗；它所使用的背景音樂，也明顯讓人感受到威脅。
 
-<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2024/09/Egypt-vs-Ethiopia-Screenshot_20240922_074502_TikTok.jpg?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2024/09/Egypt-vs-Ethiopia-Screenshot_20240922_074502_TikTok-280x600.jpg?w=800&ssl=1&quality=75"></div>
 
 圖片截取自 user74220974543408 所發布的 TikTok 短片 （合理使用）
 
@@ -932,7 +932,7 @@ RK： 雖然在尼泊爾，以鄉村為題材的電影是不少，但這個國�
 
 許多國際品牌因人權問題而停止使用中國新疆生產的棉花，但是一些替代的生產國，包括烏茲別克，卻有其自身的環境和勞工權利問題。
 
-<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2024/06/Cotton_cultivation_in_Uzbekistan_01.jpg?w=800&ssl=1&quality=60"></div>
+<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2024/06/Cotton_cultivation_in_Uzbekistan_01.jpg?w=800&ssl=1&quality=55"></div>
 
 烏茲別克的棉花採摘工人。圖片來自 Wikipedia 。 創用CC授權 CC0 1.0
 
@@ -1770,7 +1770,7 @@ Firi Rahman：我現在還住在奴隸島。這個專案已經停了一陣子，
 
 人口外移之所以會發生，不外乎是出於幾個原因：工作機會、躲避徵召以及 宗派 暴力；而中東移民來到〔墨西哥〕，也帶來了他們的食物。《 塔可星球 》一書的作者──歷史學家 Jeffrey Pilcher──告訴我們：「早在三〇年代，就已經有供應沙威瑪的餐廳了。」
 
-<div align="center"><img src="https://i0.wp.com/globalvoicesonline.org/wp-content/uploads/2015/05/CROPshawarma.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>A shawarma sandwich in Jerusalem. Swap in pork for lamb, and a tortilla for a pita, and you've got the Mexican classic, Taco al Pastor. Credit: Daniel Estrin. Published with PRI's permission</em></p>
+<div align="center"><img src="https://i0.wp.com/globalvoicesonline.org/wp-content/uploads/2015/05/CROPshawarma-800x450.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>A shawarma sandwich in Jerusalem. Swap in pork for lamb, and a tortilla for a pita, and you've got the Mexican classic, Taco al Pastor. Credit: Daniel Estrin. Published with PRI's permission</em></p>
 
 這是耶路撒冷的沙威瑪三明治──只消將羊肉換成豬肉、將皮塔餅換成玉米餅，就成了墨西哥經典美食──醃豬肉塔可餅（圖片來自：Daniel Estrin／經 PRI 授權使用）
 
@@ -1794,7 +1794,7 @@ Firi Rahman：我現在還住在奴隸島。這個專案已經停了一陣子，
 
 隨著真主黨和以色列之間的衝突不斷升溫，中東北非地區的情勢如今是一觸即發，隨時可能將黎巴嫩和周邊國家捲入戰火。
 
-<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2024/01/Screen-Shot-2024-01-14-at-22.04.34-1.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://globalvoices.org/wp-content/uploads/2024/01/Screen-Shot-2024-01-14-at-22.04.34-1.png"></div>
 
 以軍空襲過後，硝煙在黎巴嫩南部冉冉升起（法新社 影片 截圖／合理使用）
 
@@ -1968,7 +1968,7 @@ Our favorite fossils for #FossilFriday ! The Fighting #dinosaurs , protoceratops
 
 而這組化石的故事背後所揭露的，正是蒙古古生物學界所面臨到的最大挑戰：恐龍化石的走私行為──這組勇士特暴龍化石當初差點在 2012 年一場紐約的拍賣會上被賣掉，後來才在 2013 年被 歸還 給蒙古。而在 2016 年，更有超過 30 組化石是在美國的拍賣會上被找回來的；現如今，這些化石都各自被陳列在蒙古恐龍中央博物館的 不同展廳 之中。 據說 ，在當初被尋回的恐龍化石之中，有一組正是由好萊塢演員 尼可拉斯凱吉 所買下的。
 
-<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2023/07/1690445180345.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2023/07/1690445180345-scaled.jpg?w=800&ssl=1&quality=75"></div>
 
 勇士特暴龍 化石／烏蘭巴托蒙古恐龍中央博物館（照片由作者提供／經授權使用）
 
@@ -2418,7 +2418,7 @@ Omer Faruk 叔叔曾經在卡赫拉曼馬拉什這裡擔任過宗教領袖。我
 
 透過一場「命案導覽」來探討「生命意義」、認識「香港現狀」。
 
-<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2019/01/2800345688_f802bee3e6_b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2019/01/2800345688_f802bee3e6_b-800x532.jpg?w=800&ssl=1&quality=70"></div>
 
 香港油麻地廟街（照片：David Yan／CC BY 2.0）
 
@@ -2712,7 +2712,7 @@ Why do we have to see this poster [Editor's note: the poster reads “we want br
 
 國家都已經發展到了如今這個階段，為什麼我們還會看到這樣的海報？（編按：海報上寫的是「每日工資三百塔卡，餐餐都有麵包米飯」）就算將 每日最低工資調漲到 170 塔卡（1.80 美元），茶工們每月也只能拿到 5100 塔卡（54 美元）。 一家子只有 這麼點錢，不要說肉和菜了， 只怕連米飯和麵包都不一定吃得上！
 
-<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2022/09/Tea_Garden_in_Malini_chora_Sylhet_Bangladesh_3.jpg?w=800&ssl=1&quality=55"></div><p align="center"><em>Malinichara Tea Garden in Sylhet. Image via Wikipedia by Shahnoor Habib Munmun. CC BY 3.0.</em></p>
+<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2022/09/Tea_Garden_in_Malini_chora_Sylhet_Bangladesh_3.jpg?w=800&ssl=1&quality=50"></div><p align="center"><em>Malinichara Tea Garden in Sylhet. Image via Wikipedia by Shahnoor Habib Munmun. CC BY 3.0.</em></p>
 
 孟加拉 錫爾赫特縣 的一處茶園（圖片： Shahnoor Habib Munmun ／維基百科／ CC BY 3.0 ）
 
@@ -2758,7 +2758,7 @@ Why do we have to see this poster [Editor's note: the poster reads “we want br
 
 「公民科學」的概念，就是鼓勵未經訓練的社會大眾〔一起投入科學活動〕，來協助專業團隊達成他們的研究目標；這些民眾可以參與的任務也是相當多元，比方說：在美國航太總署的「 特徵獵人 」計畫中，他們就在資料分析方面幫了大忙；在「 看見鬣蜥 」的計畫裡，他們也在瀕危物種的數量統計中起到了作用；有時候，他們也會協助收集樣本 ── 收集塑膠碎片的活動，便是這樣的例子。我總認為，如果可以從宏觀的角度去看事情、再搭配生活中的在地實踐，那麼便可以期待最好的結果 ── 因為你在拯救地球的同時，也可以造福鄉里。我在我任職的科學中心負責推動這項有關塑膠碎片的公民科學計畫時，也是這樣想的。
 
-<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2022/07/Fot.-Michal-Karmelita-4.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2022/07/Fot.-Michal-Karmelita-4.jpg?w=800&ssl=1&quality=65"></div>
 
 公民科學的參與者是尋找塑膠碎片的重要助力（攝影：Michał Karmelita／經許可使用）
 

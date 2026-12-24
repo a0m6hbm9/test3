@@ -64,7 +64,7 @@ Published 24 December 2026 2:16 pm
 
 Published 24 December 2026 1:05 pm
 
-Updated 53 min ago, 2:50 pm
+Updated 3 hrs ago, 2:50 pm
 
 澳洲聯邦警察 (AFP) 主導的澳洲反剝削兒童中心 (ACCCE) 推出「聖誕科技檢查」指引，提醒家長及照顧者檢查孩子的新舊電子產品，尤其要留意家長監護、私隱及網上通訊功能。
 
@@ -108,7 +108,7 @@ Updated 53 min ago, 2:50 pm
 
 Published 24 December 2026 12:49 pm
 
-Updated 49 min ago, 2:55 pm
+Updated 3 hrs ago, 2:55 pm
 
 美國財政部長貝森特 (Scott Bessent) 於 12 月 23 日宣布，美國與中國達成共識，同意將原定下月屆滿的貿易休戰協議 (又稱「釜山協議」) 延長六個月，由 2027 年 1 月 10 日，順延至 2027 年 7 月 10 日。
 
@@ -144,7 +144,7 @@ Updated 49 min ago, 2:55 pm
 
 Published 23 December 2026 4:13 pm
 
-Updated 22 hrs ago, 6:03 pm
+Updated 1 day ago, 6:03 pm
 
 針對去年雪梨邦迪海灘恐擊事件展開調查的皇家委員會，經過一年調查後，12 月 18 日最終報告，提出 74 項建議。
 
@@ -163,74 +163,6 @@ Updated 22 hrs ago, 6:03 pm
 ABC 和 SBS 沒有對報告和上述訪問作出回應。
 
 另外，西格爾認同報告整體上「非常重要且具有權威性」，但當局落實建議時，需要在網上平台監管、槍支回購等方面加強。有部份自由黨政界人士批評報告「存在嚴重缺陷」，形容為「粉飾太平」。
-
-
----
-### 海恩斯遇襲引發安全憂慮 聯邦議員將獲配求救警報器
-
-*2026-12-23 11:45*
-
-聯邦政府宣布全面加強國會議員的保安措施，所有聯邦眾議員及參議員將獲配備個人緊急求救警報器。
-
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/1a/9b/1afb5d9043bbb7dd9cc64221481f/screenshot-2026-11-24-145223.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Screenshot 2026-11-24 145223.png</em></p>
-
-10 月 26 日聯邦眾議院全體議員起立，向獨立議員海恩斯 (Helen Haines) 致意。 Credit: Hilary Wardhaugh/Getty Images
-
-Published 23 December 2026 11:45 am
-
-Updated 1 day ago, 2:47 pm
-
-維州獨立聯邦議員海恩斯 (Helen Haines) 今年 10 月遭人襲擊，重傷後須接受雙腿截肢手術。事件引起政界對議員、家屬及辦事處職員人身安全的關注。
-
-艾巴尼斯政府已原則上接納一項獨立檢討，提出的全部 12 項建議，以改善國會議員及職員的保安安排。
-
-除了所有聯邦眾議員及參議員將獲配備個人緊急求救警報器外，政府亦將資助議員提升家居保安，以及加強選區辦事處的保安設施，以應對日益增加的暴力威脅。
-
-根據新措施，所有聯邦議員及其伴侶，以及選區辦事處，均將獲配備具備全球定位系統 (GPS) 功能、並在 000 緊急求助服務系統登記的流動求救警報器。
-
-政府亦將資助議員提升主要住所的基本保安設施，措施在適用情況下，亦涵蓋議員位於坎培拉的住所。
-
-當局將全面檢查各選區辦事處的保安設施，考慮為部份議員提供額外具保安保障的辦公空間，以及為職員提供安全泊車設施及流動電話等支援。
-
-其他建議，包括：加強保障議員及職員的住址等私人資料、容許議員基於保安理由更靈活地使用交通津貼及政府專車服務。
-
-政府亦將協助各議員辦事處，處理帶有侮辱或恐嚇成份的電郵、社交媒體訊息、電話及郵件，並加強警方與保安機構之間的協調，以識別及應對針對議員的威脅。
-
-相關措施撥款已納入本月較早時公布的年中財政預算更新報告，但政府未有披露具體金額。
-
-近年澳洲政界面對的恐嚇、滋擾及暴力威脅問題日益嚴重。
-
-澳洲聯邦警察 (AFP) 總監巴雷特 (Krissy Barrett) 表示，針對聯邦政界人士的威脅顯著增加，相關威脅數目自 2020 年以來增至四倍。
-
-她表示當局平均每星期起訴一名，涉嫌針對聯邦國會議員或高級公職人員作出違法行為的人士。
-
-澳洲聯邦警察數據顯示，過去一年共有 41 人因涉嫌威脅國會議員而被起訴。
-
-今年首六個月，警方共錄得 785 宗涉及針對聯邦議員的不當內容的保安報告。
-
-多名聯邦議員表示，自海恩斯涉嫌遇襲後，更關注自身及辦事處職員安全。
-
-據澳洲《衛報》報道，工黨聯邦議員弗朗斯 (Ali France) 表示，當選後收到的網絡辱罵及死亡恐嚇持續增加，海恩斯涉嫌遇襲後，情況更顯著惡化。
-
-她透露過去五個月，一套社交媒體內容審查工具已篩查近 10 萬則，涉及辱罵或暴力的留言。
-
-部份議員亦因安全考慮而調整與選民接觸的安排，並接受緩和衝突的相關培訓。
-
-聯邦社會服務部長普莉貝絲 (Tanya Plibersek) 警告，針對女性從政者的滋擾及辱罵，可能令她們在發表意見時有所顧慮，甚至打擊其他女性的參政意欲。
-
-65 歲海恩斯是維州鄉郊選區 Indi 獨立聯邦議員。
-
-今年 10 月，在 Wangaratta 選區辦事處外遭人駕車撞傷，其後因傷勢嚴重，須接受雙腿截肢手術。
-
-海恩斯於 11 月中旬出院，轉往墨爾本一間康復治療中心，繼續接受治療。
-
-她近日向支持者發表聖誕節訊息，表示康復進度良好，形容這是人生中最艱難的一場挑戰，她慶幸自己仍然活著，並決心以希望及樂觀態度面對康復過程。
-
-總理艾巴尼斯當時形容事件是澳洲政界一個轉捩點，承認議員、家屬及職員面對的安全威脅日益增加。
-
-聯邦政府早於今年 4 月已委託進行國會支援服務的全面檢討，海恩斯涉嫌遇襲後，政府要求加快完成涉及保安措施的部份。
-
-聯邦特別事務部長費雷爾 (Don Farrell) 表示，澳洲人應享有健全的民主制度，民選代表應繼續與社區保持聯繫，同時願意服務社區的民選代表及職員，理應享有安全的工作環境。
 
 
 ---
@@ -690,95 +622,83 @@ Updated 1 day ago, 9:13 am
 
 
 ---
-### 【聖誕旺季】澳航機師罷工持續 再有多班航班取消
+### 一文睇清聖誕新年假期商舖營業時間
 
-*2026-12-23 11:13*
+*2026-12-22 13:18*
 
-澳洲航空 (Qantas) 機師為爭取加薪發起罷工，截至星期三 (12 月 23 日) 罷工行動仍然持續。
+澳洲主要零售商已公布 2026 年聖誕節及新年期間營業時間。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/drupal/yourlanguage/public/quantas_1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>QANTAS</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/2a/d8/800490fd458b8aa4de2ce039b07b/20231224001881622757-original.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>CHRISTMAS SHOPPING RUSH</em></p>
 
-澳洲航空 (Qantas) 機師為爭取加薪發起罷工。 Credit: World Today News
+2026 年聖誕節及新年假期，主要零售商營業時間。 Credit: AAPIMAGE
 
-Published 23 December 2026 11:13 am
+Published 22 December 2026 1:18 pm
 
-Updated 1 day ago, 2:59 pm
+Updated 22 December 2026 5:03 pm
 
-今次罷工涉及約 250 名受僱於澳航旗下子公司 National Jet Systems 機師，公司負責營運澳航旗下的支線航空公司 QantasLink。
+部份零售商及購物中心在聖誕節前，延長營業時間，甚至營業至午夜或通宵；亦有商戶縮短營業時間，提早關門。
 
-參與罷工的三個工會，包括澳洲飛機師聯會 (AFAP)、澳洲及國際飛行師協會 (AIPA) 及運輸工人工會 (TWU)，代表約 250 名機師，負責操作空中巴士 A220 客機。
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/08/13/55a05a6c40d7bebace1b633694cc/20230120001754572442-originalwoolworths.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>WOOLWORTHS STOCK</em></p>
 
-機師星期日開始為期八天的工業行動，預計持續至 12 月 27 日。
+Woolworths 部份分店聖誕節前，延長營業時間。 Source: AAP / GLENN CAMPBELL
 
-根據媒體統計，受影響的 QantasLink 航班由星期一近 60 班，增加至星期二接近 100 班，當中布里斯本受影響最嚴重，其次是墨爾本及雪梨。
+Woolworths 官方網站在網絡攻擊事件後，仍未能恢復運作。以下營業時間適用於全澳洲大部份分店。部份聖誕節前延長營業時間。Woolworths 建議消費者直接聯絡所屬分店，確認實際營業時間。
 
-澳航發言人表示，預計星期三淨取消航班約為 20 班，與罷工開始以來前數天的情況相若。不過澳洲各地機場的航班資訊顯示屏上，出現更多航班取消通知。
+昆州、新州、維州、澳洲首都領地、塔州、西澳及北領地
 
-根據媒體 NewsWire 統計，星期三取消的航班大部份來自布里斯本，包括：
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/62/9d/af76f4e041309d93fff282ea9585/coles-faces-the-accc-in-court-aap.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>COLES SUPERMARKET STOCK</em></p>
 
-此外，漢密爾頓島返回布里斯本的航班亦已取消，令布里斯本、雪梨、墨爾本及漢密爾頓島之間取消的航班總數，增至 30 班。
+Coles 部份分店可能調整營業時間。 Source: AAP / JOEL CARRETT/AAPIMAGE
 
-墨爾本機場方面，三班由墨爾本飛往雪梨的 QantasLink 航班取消，分別是 QF1500、QF1502 及 QF1510。
+部份 Coles 分店可能調整營業時間。消費者可透過 Coles 網站 查詢分店最新營業時間。
 
-另外，七班由墨爾本返回布里斯本的航班亦取消，分別是 QF1250、QF1252、QF1254、QF1256、QF1258、QF1588 及 QF1264。
+昆州、新州、維州、首都領地、塔州、西澳及北領地
 
-由墨爾本前往黃金海岸的 QF1570，以及由墨爾本飛往坎培拉的 QF1562 航班乘客，亦需要另作安排。
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/be966810-b6bc-4efc-bc71-516a2fd764fc_1618443704.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>An Aldi supermarket sign</em></p>
 
-至於雪梨機場，清晨時份澳航及捷星航空 (Jetstar) 前往墨爾本的航班已取消。
+聖誕及新年期間，Aldi 營業時間因地區而異。 Source: AAP
 
-另有六班 QantasLink 航班取消，包括：
+Aldi 在聖誕及新年期間，營業時間因地區而異，消費者應預先查詢所屬分店的營業安排。
 
-機師與澳航就薪酬及工作條件的爭議，持續超過一年。
+北領地、塔州及首都領地沒有 Aldi 分店。
 
-工會指，A220 機師是澳航旗下薪酬最低的一群，工作與生活平衡較差，職業發展機會有限。工會要求四年內加薪約六成。
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/hanif_rahimi_iga_-4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Hanif Rahimi</em></p>
 
-澳洲飛機師聯會已指示會員拒絕執行雪梨、墨爾本及布里斯本之間的航班，這航線網絡又稱為「黃金三角」。運輸工人工會會員拒絕執行原定工作時間以外的額外職務；澳洲及國際機師協會會員亦拒絕駕駛任何存在機件故障的航班離開所屬基地，即使只是輕微、不涉及飛行安全問題亦包括在內。
+IGA 全澳洲各分店營業時間不同。 Source: Supplied / Supplied/Hanif Rahimi
 
-澳洲飛機師聯會代表 Chris Aikens 表示，機師對於不得不採取工業行動感到遺憾，但與澳航管理層談判一年半仍未取得成果，令他們別無選擇。又指機師願意繼續駕駛區域航線，但澳航管理層卻安排機師停工，不允許他們接載乘客。
+IGA 屬於獨立經營的家庭式雜貨店，全澳洲各分店營業時間有所不同。
 
-澳洲及國際機師協會代理主席 Steve Cornell 表示，澳航只要提出合理方案，就可以結束航班受阻的情況。
+部份維持正常營業，部份可能縮短營業時間，亦有分店全面休息。消費者應預先查詢所屬 IGA 網站 營業安排。
 
-澳航批評工會選擇在全年最繁忙的旅遊時段，升級工業行動，影響乘客聖誕節回家與親友團聚的安排。
+不少分店在聖誕節 (12 月 25 日) 營業，但縮短營業時間。其他分店休息。
 
-QantasLink 行政總裁 Mark Dal Pra 表示，航空公司已安排超過 1,000 名原定乘搭 A220 客機乘客轉乘其他航班，並制定措施減低罷工影響。強調航空公司每日營運約 650 班航班，實際取消的是少數。
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/3209827b-577b-4e2c-869e-74e8a9e23f3a_1571807650.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>A shoppers leaves a Kmart store in Sydney on Thursday, Oct. 22, 2015. Wesfarmers total sales for the quarter were up 11.6 per cent to $2.5 billion compared to the same period last year. (AAP Image/Paul Miller) NO ARCHIVING</em></p>
 
-又表示，澳航無法接受機師要求四年內加薪約六成，認為這幅度不切實際，亦會對機票價格造成上調壓力。但航空公司仍然致力尋求公平協議。
+Kmart 聖誕節及新年假期營業時間。 Source: AAP
 
-澳航表示，受影響航班的乘客可選擇改乘其他機型，或捷星航空同日航班、將行程改至其他日子，亦可申請退款。航空公司呼籲乘客提早抵達機場，並留意航班最新消息。
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/news/public/target.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Target will be restructured</em></p>
 
+Target 分店營業時間各有不同。 Source: AAP
 
----
-### 艾巴尼斯料明年初赴歐簽署澳歐自貿協定
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/bigw.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>General view of a BIG W department store in Brisbane</em></p>
 
-*2026-12-17 12:07｜Anna Henderson*
+消費者可暫時透過 Big W 臨時資訊網站，查詢分店營業時間。 Source: AAP / AAP Image/Dave Hunt
 
-總理外訪行程或與新州州選於同一個月進行。
+Big W 官方網站 同樣在網絡攻擊事件中受影響，至今仍未恢復運作。消費者可暫時透過臨時資訊網站，查詢分店營業時間。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/5d/c3/1e9e632140f99ae2e001aadcbcf9/anthony-albanese-eu-trade-deal.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>A man wearing glasses looks on with a stern face.</em></p>
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/myer_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Retail is one of slow growth sector</em></p>
 
-Albanese revealed his plans at the G20 summit in Florida. Source: AAP / Lukas Coch
+Myer 假期調整分店營業時間。 Source: AAP
 
-Published 17 December 2026 12:07 pm
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/21763235-648a-4ec0-8e90-37caeb8b7ba8_1513143053.jpeg?w=800&ssl=1&quality=70"></div><p align="center"><em>Westfield Corporation has agreed to a takeover by European property company Unibail-Rodamco in a deal that values the shopping centre giant at $32.7 billion.</em></p>
 
-二十國集團 (G20) 峰會在邁阿密結束，總理艾巴尼斯 (Anthony Albanese) 確認，計劃明年初前往比利時布魯塞爾，正式簽署與歐盟的自由貿易協定。
+Westfield 分店於聖誕節全部休息。 Source: AAP
 
-SBS 新聞獲一名高級消息人士透露，當局目前考慮多個出訪日期，明年 3 月的可能性最高。
+<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/nsw_campbelltown_bunnings_has_a_covid_infected_case.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Bunnings store</em></p>
 
-澳洲與歐盟的自由貿易協定醞釀多年，今年較早時終於達成協議，其後在國會上議院獲得綠黨支持，確保協定取得大多數議員支持。
+Bunnings 全澳洲各分店營業時間有所不同。 Source: AAP
 
-艾巴尼斯在邁阿密表示，很快公布出訪日期。他有信心取得多數支持，預料順利簽署這項協定。
-
-但兩黨聯盟部份資深議員強烈批評協定中涉及的氣候變遷條款，認為對牛肉和乳製品產業帶來重大影響。
-
-國家黨黨魁加納文 (Matt Canavan) 表示：「總理遠赴地球另一端會見歐盟主席，結果唯一談妥的是下一次外訪行程。」他表示根據協定澳洲將取消對歐洲芝士徵稅，但歐洲仍然可對行業進行農業補貼。
-
-他指歐盟對乳製品業提供高額補貼，當地奶農平均近三成收入來自政府，而本地奶農要靠自己，未獲得同樣的政府補貼。
-
-全國農民聯會 (National Farmers Federation) 一直公開反對協議。
-
-聯邦貿易部長費雷爾向聯會表示，政府已為農業界爭取能夠達成的最佳協議，業界應該停止公開反對。希望農民支持協議，如果無法支持政府，至少不要全面反對。
-
-費雷爾說：「不少人私下向我表示，希望利用這份協定帶來的新機遇，進入歐洲市場。你們不一定要透過這份協定出口，但請不要阻撓那些有能力及有意出口的人。」
+Bunnings 全澳洲各分店營業時間可能有所不同，消費者應先到 Bunnings 網站 查詢所屬分店最新安排。
 
 
 ---
@@ -1354,6 +1274,132 @@ By Niv Sadrolodabaee
 
 
 ---
+### 海恩斯遇襲引發安全憂慮 聯邦議員將獲配求救警報器
+
+*2026-12-23 11:45*
+
+聯邦政府宣布全面加強國會議員的保安措施，所有聯邦眾議員及參議員將獲配備個人緊急求救警報器。
+
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/1a/9b/1afb5d9043bbb7dd9cc64221481f/screenshot-2026-11-24-145223.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Screenshot 2026-11-24 145223.png</em></p>
+
+10 月 26 日聯邦眾議院全體議員起立，向獨立議員海恩斯 (Helen Haines) 致意。 Credit: Hilary Wardhaugh/Getty Images
+
+Published 23 December 2026 11:45 am
+
+Updated 1 day ago, 2:47 pm
+
+維州獨立聯邦議員海恩斯 (Helen Haines) 今年 10 月遭人襲擊，重傷後須接受雙腿截肢手術。事件引起政界對議員、家屬及辦事處職員人身安全的關注。
+
+艾巴尼斯政府已原則上接納一項獨立檢討，提出的全部 12 項建議，以改善國會議員及職員的保安安排。
+
+除了所有聯邦眾議員及參議員將獲配備個人緊急求救警報器外，政府亦將資助議員提升家居保安，以及加強選區辦事處的保安設施，以應對日益增加的暴力威脅。
+
+根據新措施，所有聯邦議員及其伴侶，以及選區辦事處，均將獲配備具備全球定位系統 (GPS) 功能、並在 000 緊急求助服務系統登記的流動求救警報器。
+
+政府亦將資助議員提升主要住所的基本保安設施，措施在適用情況下，亦涵蓋議員位於坎培拉的住所。
+
+當局將全面檢查各選區辦事處的保安設施，考慮為部份議員提供額外具保安保障的辦公空間，以及為職員提供安全泊車設施及流動電話等支援。
+
+其他建議，包括：加強保障議員及職員的住址等私人資料、容許議員基於保安理由更靈活地使用交通津貼及政府專車服務。
+
+政府亦將協助各議員辦事處，處理帶有侮辱或恐嚇成份的電郵、社交媒體訊息、電話及郵件，並加強警方與保安機構之間的協調，以識別及應對針對議員的威脅。
+
+相關措施撥款已納入本月較早時公布的年中財政預算更新報告，但政府未有披露具體金額。
+
+近年澳洲政界面對的恐嚇、滋擾及暴力威脅問題日益嚴重。
+
+澳洲聯邦警察 (AFP) 總監巴雷特 (Krissy Barrett) 表示，針對聯邦政界人士的威脅顯著增加，相關威脅數目自 2020 年以來增至四倍。
+
+她表示當局平均每星期起訴一名，涉嫌針對聯邦國會議員或高級公職人員作出違法行為的人士。
+
+澳洲聯邦警察數據顯示，過去一年共有 41 人因涉嫌威脅國會議員而被起訴。
+
+今年首六個月，警方共錄得 785 宗涉及針對聯邦議員的不當內容的保安報告。
+
+多名聯邦議員表示，自海恩斯涉嫌遇襲後，更關注自身及辦事處職員安全。
+
+據澳洲《衛報》報道，工黨聯邦議員弗朗斯 (Ali France) 表示，當選後收到的網絡辱罵及死亡恐嚇持續增加，海恩斯涉嫌遇襲後，情況更顯著惡化。
+
+她透露過去五個月，一套社交媒體內容審查工具已篩查近 10 萬則，涉及辱罵或暴力的留言。
+
+部份議員亦因安全考慮而調整與選民接觸的安排，並接受緩和衝突的相關培訓。
+
+聯邦社會服務部長普莉貝絲 (Tanya Plibersek) 警告，針對女性從政者的滋擾及辱罵，可能令她們在發表意見時有所顧慮，甚至打擊其他女性的參政意欲。
+
+65 歲海恩斯是維州鄉郊選區 Indi 獨立聯邦議員。
+
+今年 10 月，在 Wangaratta 選區辦事處外遭人駕車撞傷，其後因傷勢嚴重，須接受雙腿截肢手術。
+
+海恩斯於 11 月中旬出院，轉往墨爾本一間康復治療中心，繼續接受治療。
+
+她近日向支持者發表聖誕節訊息，表示康復進度良好，形容這是人生中最艱難的一場挑戰，她慶幸自己仍然活著，並決心以希望及樂觀態度面對康復過程。
+
+總理艾巴尼斯當時形容事件是澳洲政界一個轉捩點，承認議員、家屬及職員面對的安全威脅日益增加。
+
+聯邦政府早於今年 4 月已委託進行國會支援服務的全面檢討，海恩斯涉嫌遇襲後，政府要求加快完成涉及保安措施的部份。
+
+聯邦特別事務部長費雷爾 (Don Farrell) 表示，澳洲人應享有健全的民主制度，民選代表應繼續與社區保持聯繫，同時願意服務社區的民選代表及職員，理應享有安全的工作環境。
+
+
+---
+### 【聖誕旺季】澳航機師罷工持續 再有多班航班取消
+
+*2026-12-23 11:13*
+
+澳洲航空 (Qantas) 機師為爭取加薪發起罷工，截至星期三 (12 月 23 日) 罷工行動仍然持續。
+
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/drupal/yourlanguage/public/quantas_1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>QANTAS</em></p>
+
+澳洲航空 (Qantas) 機師為爭取加薪發起罷工。 Credit: World Today News
+
+Published 23 December 2026 11:13 am
+
+Updated 1 day ago, 2:59 pm
+
+今次罷工涉及約 250 名受僱於澳航旗下子公司 National Jet Systems 機師，公司負責營運澳航旗下的支線航空公司 QantasLink。
+
+參與罷工的三個工會，包括澳洲飛機師聯會 (AFAP)、澳洲及國際飛行師協會 (AIPA) 及運輸工人工會 (TWU)，代表約 250 名機師，負責操作空中巴士 A220 客機。
+
+機師星期日開始為期八天的工業行動，預計持續至 12 月 27 日。
+
+根據媒體統計，受影響的 QantasLink 航班由星期一近 60 班，增加至星期二接近 100 班，當中布里斯本受影響最嚴重，其次是墨爾本及雪梨。
+
+澳航發言人表示，預計星期三淨取消航班約為 20 班，與罷工開始以來前數天的情況相若。不過澳洲各地機場的航班資訊顯示屏上，出現更多航班取消通知。
+
+根據媒體 NewsWire 統計，星期三取消的航班大部份來自布里斯本，包括：
+
+此外，漢密爾頓島返回布里斯本的航班亦已取消，令布里斯本、雪梨、墨爾本及漢密爾頓島之間取消的航班總數，增至 30 班。
+
+墨爾本機場方面，三班由墨爾本飛往雪梨的 QantasLink 航班取消，分別是 QF1500、QF1502 及 QF1510。
+
+另外，七班由墨爾本返回布里斯本的航班亦取消，分別是 QF1250、QF1252、QF1254、QF1256、QF1258、QF1588 及 QF1264。
+
+由墨爾本前往黃金海岸的 QF1570，以及由墨爾本飛往坎培拉的 QF1562 航班乘客，亦需要另作安排。
+
+至於雪梨機場，清晨時份澳航及捷星航空 (Jetstar) 前往墨爾本的航班已取消。
+
+另有六班 QantasLink 航班取消，包括：
+
+機師與澳航就薪酬及工作條件的爭議，持續超過一年。
+
+工會指，A220 機師是澳航旗下薪酬最低的一群，工作與生活平衡較差，職業發展機會有限。工會要求四年內加薪約六成。
+
+澳洲飛機師聯會已指示會員拒絕執行雪梨、墨爾本及布里斯本之間的航班，這航線網絡又稱為「黃金三角」。運輸工人工會會員拒絕執行原定工作時間以外的額外職務；澳洲及國際機師協會會員亦拒絕駕駛任何存在機件故障的航班離開所屬基地，即使只是輕微、不涉及飛行安全問題亦包括在內。
+
+澳洲飛機師聯會代表 Chris Aikens 表示，機師對於不得不採取工業行動感到遺憾，但與澳航管理層談判一年半仍未取得成果，令他們別無選擇。又指機師願意繼續駕駛區域航線，但澳航管理層卻安排機師停工，不允許他們接載乘客。
+
+澳洲及國際機師協會代理主席 Steve Cornell 表示，澳航只要提出合理方案，就可以結束航班受阻的情況。
+
+澳航批評工會選擇在全年最繁忙的旅遊時段，升級工業行動，影響乘客聖誕節回家與親友團聚的安排。
+
+QantasLink 行政總裁 Mark Dal Pra 表示，航空公司已安排超過 1,000 名原定乘搭 A220 客機乘客轉乘其他航班，並制定措施減低罷工影響。強調航空公司每日營運約 650 班航班，實際取消的是少數。
+
+又表示，澳航無法接受機師要求四年內加薪約六成，認為這幅度不切實際，亦會對機票價格造成上調壓力。但航空公司仍然致力尋求公平協議。
+
+澳航表示，受影響航班的乘客可選擇改乘其他機型，或捷星航空同日航班、將行程改至其他日子，亦可申請退款。航空公司呼籲乘客提早抵達機場，並留意航班最新消息。
+
+
+---
 ### 澳洲南部林火威脅未除 昆州聖誕或有熱帶氣旋
 
 *2026-12-23 10:34*
@@ -1424,83 +1470,37 @@ Updated 1 day ago, 2:04 pm
 
 
 ---
-### 一文睇清聖誕新年假期商舖營業時間
+### 艾巴尼斯料明年初赴歐簽署澳歐自貿協定
 
-*2026-12-22 13:18*
+*2026-12-17 12:07｜Anna Henderson*
 
-澳洲主要零售商已公布 2026 年聖誕節及新年期間營業時間。
+總理外訪行程或與新州州選於同一個月進行。
 
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/2a/d8/800490fd458b8aa4de2ce039b07b/20231224001881622757-original.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>CHRISTMAS SHOPPING RUSH</em></p>
+<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/5d/c3/1e9e632140f99ae2e001aadcbcf9/anthony-albanese-eu-trade-deal.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>A man wearing glasses looks on with a stern face.</em></p>
 
-2026 年聖誕節及新年假期，主要零售商營業時間。 Credit: AAPIMAGE
+Albanese revealed his plans at the G20 summit in Florida. Source: AAP / Lukas Coch
 
-Published 22 December 2026 1:18 pm
+Published 17 December 2026 12:07 pm
 
-Updated 2 days ago, 5:03 pm
+二十國集團 (G20) 峰會在邁阿密結束，總理艾巴尼斯 (Anthony Albanese) 確認，計劃明年初前往比利時布魯塞爾，正式簽署與歐盟的自由貿易協定。
 
-部份零售商及購物中心在聖誕節前，延長營業時間，甚至營業至午夜或通宵；亦有商戶縮短營業時間，提早關門。
+SBS 新聞獲一名高級消息人士透露，當局目前考慮多個出訪日期，明年 3 月的可能性最高。
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/08/13/55a05a6c40d7bebace1b633694cc/20230120001754572442-originalwoolworths.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>WOOLWORTHS STOCK</em></p>
+澳洲與歐盟的自由貿易協定醞釀多年，今年較早時終於達成協議，其後在國會上議院獲得綠黨支持，確保協定取得大多數議員支持。
 
-Woolworths 部份分店聖誕節前，延長營業時間。 Source: AAP / GLENN CAMPBELL
+艾巴尼斯在邁阿密表示，很快公布出訪日期。他有信心取得多數支持，預料順利簽署這項協定。
 
-Woolworths 官方網站在網絡攻擊事件後，仍未能恢復運作。以下營業時間適用於全澳洲大部份分店。部份聖誕節前延長營業時間。Woolworths 建議消費者直接聯絡所屬分店，確認實際營業時間。
+但兩黨聯盟部份資深議員強烈批評協定中涉及的氣候變遷條款，認為對牛肉和乳製品產業帶來重大影響。
 
-昆州、新州、維州、澳洲首都領地、塔州、西澳及北領地
+國家黨黨魁加納文 (Matt Canavan) 表示：「總理遠赴地球另一端會見歐盟主席，結果唯一談妥的是下一次外訪行程。」他表示根據協定澳洲將取消對歐洲芝士徵稅，但歐洲仍然可對行業進行農業補貼。
 
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/62/9d/af76f4e041309d93fff282ea9585/coles-faces-the-accc-in-court-aap.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>COLES SUPERMARKET STOCK</em></p>
+他指歐盟對乳製品業提供高額補貼，當地奶農平均近三成收入來自政府，而本地奶農要靠自己，未獲得同樣的政府補貼。
 
-Coles 部份分店可能調整營業時間。 Source: AAP / JOEL CARRETT/AAPIMAGE
+全國農民聯會 (National Farmers Federation) 一直公開反對協議。
 
-部份 Coles 分店可能調整營業時間。消費者可透過 Coles 網站 查詢分店最新營業時間。
+聯邦貿易部長費雷爾向聯會表示，政府已為農業界爭取能夠達成的最佳協議，業界應該停止公開反對。希望農民支持協議，如果無法支持政府，至少不要全面反對。
 
-昆州、新州、維州、首都領地、塔州、西澳及北領地
-
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/be966810-b6bc-4efc-bc71-516a2fd764fc_1618443704.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>An Aldi supermarket sign</em></p>
-
-聖誕及新年期間，Aldi 營業時間因地區而異。 Source: AAP
-
-Aldi 在聖誕及新年期間，營業時間因地區而異，消費者應預先查詢所屬分店的營業安排。
-
-北領地、塔州及首都領地沒有 Aldi 分店。
-
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/hanif_rahimi_iga_-4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Hanif Rahimi</em></p>
-
-IGA 全澳洲各分店營業時間不同。 Source: Supplied / Supplied/Hanif Rahimi
-
-IGA 屬於獨立經營的家庭式雜貨店，全澳洲各分店營業時間有所不同。
-
-部份維持正常營業，部份可能縮短營業時間，亦有分店全面休息。消費者應預先查詢所屬 IGA 網站 營業安排。
-
-不少分店在聖誕節 (12 月 25 日) 營業，但縮短營業時間。其他分店休息。
-
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/3209827b-577b-4e2c-869e-74e8a9e23f3a_1571807650.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>A shoppers leaves a Kmart store in Sydney on Thursday, Oct. 22, 2015. Wesfarmers total sales for the quarter were up 11.6 per cent to $2.5 billion compared to the same period last year. (AAP Image/Paul Miller) NO ARCHIVING</em></p>
-
-Kmart 聖誕節及新年假期營業時間。 Source: AAP
-
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/news/public/target.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Target will be restructured</em></p>
-
-Target 分店營業時間各有不同。 Source: AAP
-
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/bigw.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>General view of a BIG W department store in Brisbane</em></p>
-
-消費者可暫時透過 Big W 臨時資訊網站，查詢分店營業時間。 Source: AAP / AAP Image/Dave Hunt
-
-Big W 官方網站 同樣在網絡攻擊事件中受影響，至今仍未恢復運作。消費者可暫時透過臨時資訊網站，查詢分店營業時間。
-
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/myer_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Retail is one of slow growth sector</em></p>
-
-Myer 假期調整分店營業時間。 Source: AAP
-
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/21763235-648a-4ec0-8e90-37caeb8b7ba8_1513143053.jpeg?w=800&ssl=1&quality=70"></div><p align="center"><em>Westfield Corporation has agreed to a takeover by European property company Unibail-Rodamco in a deal that values the shopping centre giant at $32.7 billion.</em></p>
-
-Westfield 分店於聖誕節全部休息。 Source: AAP
-
-<div align="center"><img src="https://i0.wp.com/assets.sbs.com.au/drupal/yourlanguage/public/nsw_campbelltown_bunnings_has_a_covid_infected_case.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Bunnings store</em></p>
-
-Bunnings 全澳洲各分店營業時間有所不同。 Source: AAP
-
-Bunnings 全澳洲各分店營業時間可能有所不同，消費者應先到 Bunnings 網站 查詢所屬分店最新安排。
+費雷爾說：「不少人私下向我表示，希望利用這份協定帶來的新機遇，進入歐洲市場。你們不一定要透過這份協定出口，但請不要阻撓那些有能力及有意出口的人。」
 
 
 ---
@@ -1613,46 +1613,6 @@ Updated 12 December 2026 1:53 pm
 其中，尼日利亞系統的漏洞最為嚴重，未經授權的使用者不但可以盜取資料，甚至能夠核准或拒絕簽證申請。
 
 尼日利亞當局表示，有關網絡攻擊發生於去年系統升級期間，目前所有漏洞已被發現及修復，今年亦沒有再發生新的資料外洩事故。
-
-
----
-### Nvidia晶片流向中國再受關注 美起訴涉案中國商人
-
-*2026-12-09 09:31*
-
-美國司法部指控一名中國籍人士，涉嫌透過多間空殼公司，協助將受出口管制的 Nvidia 人工智能晶片非法運往中國，再次引起外界關注中國取得美國高端人工智能 AI 晶片的途徑。
-
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/00/bc/7f9546044753b45f502e32d1764e/20261109168639324952-original.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>The top of a building with a logo for Nvidia</em></p>
-
-全球主要晶片設計商 Nvidia，是美國在全球人工智能競賽中維持領先地位的重要企業。 Source: AAP / Ritchie B Tongo
-
-Published 9 December 2026 9:31 am
-
-美國司法部宣布，已向中國公民邵樹偉 (Shuwei "Sam" Shao) 提出起訴，指他涉嫌透過 Megaspeed 及其他中國公司，協調將 Nvidia 晶片非法出口到中國。
-
-被告邵樹偉被列入一宗今年 3 月已提出的案件更新起訴書。案件涉及美國電腦伺服器製造商「超微電腦」(Super Micro Computer) 員工，涉嫌合謀將最先進人工智能晶片轉運中國，包括供中國軍方使用。
-
-起訴書指，涉案人士利用「假伺服器」蒙混美國當局的檢查，並以仿製伺服器作掩飾，將內藏高價值晶片的真正伺服器預先運往中國。
-
-檢控方表示，被告邵樹偉有時被稱為 Megaspeed 財務總監。2025 年 2 月，「超微電腦」因合規問題暫停與 Megaspeed 交易後，被告涉嫌與其他同謀人士合作，向供應商提供虛假的伺服器安裝地址，繼續安排有關交易，並逃避監管。
-
-最新起訴文件聚焦新加坡公司 Megaspeed 的角色。公司在 2025 年前，由黃樂 (Alice Huang) 領導。黃樂早前被指涉嫌從事中國間諜活動，與 Nvidia 行政總裁黃仁勳 (Jensen Huang) 有婚外情，事件曾引起外界關注。
-
-司法部形容被告邵樹偉目前在逃。指他涉嫌協調將 Nvidia 圖像處理器 (GPU) 運往中國，利用自己控制的公司作掩護，隱瞞相關伺服器訂單實際是為 Megaspeed 及中國客戶下達。
-
-當局又指，被告邵樹偉擁有及經營多間公司，其中一間負責為中國導彈及雷達系統研發零部件。
-
-今次修訂起訴書亦點名另外兩名人士，分別是廖益賢 (Yih-Shyan "Wally" Liaw) 及張瑞倉 (Ruei-Tsang "Steven" Chang)。兩人早前已被起訴，涉嫌合謀在未獲出口許可下，將價值約 25 億美元、即約 38 億澳元、配備 Nvidia 晶片的伺服器轉運到中國。據悉，廖益賢為美國「超微電腦」共同創辦人，張瑞倉為「超微電腦」台灣總經理。
-
-其中美國公民廖益賢正等候審訊；台灣公民張瑞倉目前仍然在逃。
-
-起訴書沒有提及黃樂名字，但文件披露，廖益賢在 2025 年 4 月曾以短訊要求邵樹偉，提供「漂亮女老闆」照片。邵樹偉其後傳送一張多人合照。
-
-起訴書引述，廖益賢收到照片後回覆：「嘩…… 這就是 Megaspeed 那位漂亮女老闆的家嗎？」邵樹偉回答：「嗯。」
-
-美國檢察官占美麥當勞 (Jamie McDonald) 表示，被告涉嫌取得整合敏感 Nvidia 技術的伺服器，並代表 Megaspeed 及客戶將產品轉運中國，部份客戶更與中國軍方有聯繫。
-
-他強調這些非法轉運計劃，對美國國家安全構成重大威脅，必須予以制止。
 
 
 ---
@@ -2173,31 +2133,3 @@ Published 1 September 2026 12:36 pm
 📅 日期： 2026年9月5日（星期六） ⏰時間 ：上午10點半至下午2點半 📍 地點： 天恩華人長老會 GracePoint Chinese Presbyterian Church 🏠 地址： 36–40 James Street, Lidcombe, NSW 🚆 交通： 從 Lidcombe 火車站（Railway Street 出口）步行約 10 分鐘即可到達
 
 無論是一家大小、三五知己，還是初次到訪的新朋友，都歡迎一同參與這場充滿歡樂與溫暖的社區盛會！天恩繽紛同樂日見！
-
-
----
-### 【SBS学英语】夏日特别系列之日常时刻
-
-*2026-12-18 18:00｜Kate Onomichi*
-
-《夏日特别系列之日常时刻》是我们推出的学英语夏季系列节目，包含一系列轻松有趣、引人入胜的内容，帮助您在这个假期享受用英语交流的乐趣。
-
-<div align="center"><img src="https://i0.wp.com/sbs-au-brightspot.s3.ap-southeast-2.amazonaws.com/b6/86/5c40e8204796b7f5db2e651ccdf0/gettyimages-1331541560.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Chasing a good time</em></p>
-
-Two pretty women laughing while walking down the beach with a watermelon slices in their hands Credit: mihailomilovanovic/Getty Images
-
-Published 18 December 2026 6:00 pm
-
-Updated 19 December 2026 12:20 pm
-
-《夏日特别系列之日常时刻》是一系列生动有趣、易于跟学的学习英语节目，帮助您在感受夏日氛围的同时学习日常英语。
-
-加入我们，一起回顾描述日常活动的实用表达，比如吃东西、呼吸和走路。
-
-在第一集，我们将学习如何用不同的动词描述吃喝的方式。无论是在海滩上“大口大口地喝着”（gulping）冰镇啤酒，还是在烧烤派对上“津津有味地啃着”（munching）多汁的牛排，这个夏天，我们总会有很多机会用上这些英语！
-
-现在，让我们暂时屏住呼吸，准备收听这集有趣的节目，主题就是关于呼吸。从“气喘吁吁”（panting）到“打鼾”（snoring），我们将一起探讨描述不同呼吸方式的实用表达。
-
-走路的方式能反映出我们的感受和当下状态。无论是“漫步”（strolling）沙滩、享受阳光，还是在忙碌一天的工作后，“拖着疲惫的脚步”（trudging）回家，选用合适的词语能够帮助我们传达每走一步背后的感受。一起来了解一下这些表达吧。
-
-想学习更多实用英语吗？别忘了收听我们的《夏日特别系列之节庆时刻》（Festive moments）系列。

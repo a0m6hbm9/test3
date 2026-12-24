@@ -1364,7 +1364,7 @@ Megaspeed及其关联公司已被列入美国商务部的实体清单，未经�
 
 澳大利亚广播公司致信中国国务院新闻办公室请求就此做出回应，但直至截稿未收到回复。
 
-<div align="center"><img src="https://i0.wp.com/live-production.wcms.abc-cdn.net.au/3ca23626ecf5e01b88e21c961ecf7607?w=800&ssl=1&quality=50"></div><p align="center"><em>专家认为，电影不应被过度政治化。</em></p>
+<div align="center"><img src="https://i0.wp.com/live-production.wcms.abc-cdn.net.au/3ca23626ecf5e01b88e21c961ecf7607?w=800&ssl=1&quality=45"></div><p align="center"><em>专家认为，电影不应被过度政治化。</em></p>
 
 专家认为，电影不应被过度政治化。 ( 微博 )
 

@@ -1,3 +1,67 @@
+### 21 injured in Singapore expressway rampage
+
+*2026-12-24 14:54*
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882709_1_20261224133122.jpg?w=1200&ssl=1&quality=75"></div>
+
+Emergency responders attend to commuters hit by the coach during its rampage through Singapore's expressway. Photo: Xinhua
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882709_2_20261224133122.jpg?w=1200&ssl=1&quality=75"></div>
+
+Traffic is brought to a halt on one of the expressways in the wake of the rampage by the bus driver. Photo: Xinhua
+
+Singapore police fatally shot a driver who ploughed his employer's empty bus into multiple vehicles on expressways across the city-state, injuring 21 people and damaging 45 vehicles, authorities said on Thursday. The 40-year-old Indian national, who police said had a history of mental illness, died in hospital from gunshot wounds following the incident late on Wednesday. "There is currently no evidence to suggest that the incident was terror related," police said in a Facebook post early on Thursday. Officers said the man had exhibited signs of an "altered state of mind" and posed a serious threat to public safety. The incident sparked a two-hour chase across the city-state, known for its strict enforcement laws and high levels of public safety. The 21 injured were taken to hospital with non-life-threatening injuries. Home Affairs Minister K. Shanmugam defended the police action, saying it was necessary to prevent further injuries. "I have told the police that public safety comes first – and if anyone threatens public safety, police should use lethal force as necessary and justified under the law," he said on Facebook. The driver was "warned several times to stop, but he ignored the warnings", prompting the police to open fire, Shanmugam said. (AFP)
+
+
+---
+### Beijing confirms China-US trade truce extension
+
+*2026-12-24 12:57｜Aaron Tam*
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882707_1_20261224125730.jpg?w=1200&ssl=1&quality=75"></div>
+
+The truce between China and the US was due to expire on January 10. File photo: AFP
+
+China and the United States have agreed to extend their trade truce by six months to July 2027. The Commerce Ministry said on Thursday that the Kuala Lumpur economic and trade arrangement will be extended to July 10. Under the strategic guidance of the important consensus reached by the two heads of state at their meeting in Miami earlier this month, the economic and trade teams of the two sides agreed on the extension through consultations, the ministry said. The two sides will continue to maintain constructive communication through the China-US economic and trade consultation mechanism and jointly promote the steady development of bilateral economic and trade relations, it added. In a statement, a ministry spokesperson said the extension meets the expectations of the two peoples and will inject greater certainty and stability into China-US economic and trade cooperation and the world economy. It also fully demonstrates that, in the spirit of equality, respect and mutual benefit, the two sides can constructively manage differences and find solutions to problems through dialogue and cooperation, the spokesperson added. The trade truce was due to expire on January 10. (Agencies)
+
+
+---
+### Seven arrested over smuggled slimming jabs
+
+*2026-12-24 12:47*
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882705_1_20261224124712.jpg?w=1200&ssl=1&quality=75"></div>
+
+The suspects, aged between 31 and 57, were arrested across five separate cases. File photo: RTHK
+
+Customs officers arrested seven people and seized around 1,124 suspected controlled slimming injections, worth more than HK$2.3 million, being smuggled into the SAR in a series of operations earlier this month. The suspects, aged between 31 and 57, were arrested across five separate cases involving illicit online sales as well as smuggling via air and land. In two cases, investigators uncovered suspects illegally importing and selling the injections through social media platforms and raided a flat in Ma On Shan believed to be used as a storage centre. A man and a woman suspected of running the online shop, alongside a male and a female customer, were arrested. In three other import cases, officers intercepted incoming air and land consignments declared as ballpoint pens, glass bottles, and health supplements. They found the smuggled injections hidden inside the shipments. A truck driver and two consignees were subsequently arrested. Investigator Woo Suet-yi, from the Syndicate Crimes Investigation Bureau on Thursday said these unknown goods had not been stored properly, posing serious health threats to users. “During the investigation, we found that the goods were not stored at the required temperature, raising questions about their transit and storage conditions,” she said, citing serious doubts about the quality and safety of these products. “Therefore, we urge the public not to buy slimming injections of unknown origin online." Woo said all seven suspects have been released on bail pending further investigation and did not rule out the possibility of more arrests. Senior pharmacist Chan Hon-wah from the Department of Health warned that the public could face health risks if they purchase drugs from unknown sources or through illegal means. He reminded residents that pharmaceutical products that contain Part 1 poisons and prescription drugs can only be taken under a doctor’s supervision.
+
+
+---
+### Over 29mn subsidies granted in China population push
+
+*2026-12-24 12:35｜Robert Yeap*
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882698_1_20261224120340.jpg?w=1200&ssl=1&quality=75"></div>
+
+The number of newborns has remained at eight million despite a decline in births in recent years. File photo courtesy of Xinhua
+
+China has granted childcare subsidies to more than 29 million people across the country since the beginning of this year, according to data released by the National Health Commission on Thursday. It said applications for the 2026 childcare subsidy will remain open through the end of this year. The country introduced a nationwide childcare subsidy programme in 2025, offering an annual tax-free subsidy of 3,600 yuan for each child under the age of three. China has developed a full-cycle maternity support system covering pre-pregnancy, pregnancy and childbirth, and child-rearing, including maternity allowances, childcare subsidies, medical insurance reimbursement, and affordable childcare services, to ease the financial burden on families with children. These policies are among China's broader efforts to build a birth-friendly society amid declining birth rates and an ageing population. Building a "birth-friendly society" has become a key focus of the latest 15th Five-Year Plan. The outline sets out measures, including incentives to encourage births and efforts to reduce the costs of childbirth, childcare and education. China's population currently stands at 1.405 billion, and the fundamentals of China as a populous country remain unchanged, commission chief Lei Haichao has said. Although the number of newborns has declined in recent years, it has remained at around eight million, a number very few countries can match, he added. (Xinhua)
+
+
+---
+### Visitors flock to HK to soak up festive atmosphere
+
+*2026-12-24 12:31*
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882700_1_20261224123100.jpg?w=1200&ssl=1&quality=75"></div>
+
+Long queues were seen at the West Kowloon High-Speed Rail Station as people headed out of Hong Kong for the Christmas break. Photo: RTHK
+
+Visitors from the mainland are heading to Hong Kong on Christmas Eve to soak up the festive atmosphere. At West Kowloon High-Speed Rail Station, one visitor, Sun, from Shenzhen said that, with Christmas not being a public holiday across the border, he had planned a day trip to the SAR. “Hong Kong has great Christmas vibes, better than on the mainland. I’m planning a city walk through Mong Kok, Tsim Sha Tsui and Central,” he said. “I’m not planning to go shopping. I might grab a bite at some local eateries and visit sightseeing spots to take in the harbour view. I expect to spend around HK$500 for the day.” Another visitor, a woman surnamed Li, is travelling with two friends from Guangzhou and plans to spend about HK$3,000 on cosmetics. “We travel to Hong Kong very often because it feels so familiar. It’s mainly Cantonese-speaking, so we feel right at home here,” she said. “I feel warmly welcomed, and the festive atmosphere feels different from other places. There are lots of Christmas trees, such as at China Hong Kong City and on Hong Kong Island – they look great, and I plan to take photos there.” Meanwhile, a couple from Shanghai said they expected to spend around 40,000 to 50,000 yuan during their three-day stay, with plans to buy new phones, toys and souvenirs. Further afield, a couple from Singapore turned to artificial intelligence to help plan their itinerary in Hong Kong. “We used AI to do a search and put together a guide,” the husband said. “It recommended WinterFest at the Peak, walking around Tsim Sha Tsui to see the parks and Christmas lights.” Long queues were also seen at the station on Thursday morning as people headed out of Hong Kong for the Christmas break. A traveller, who gave her name as Wong, is heading to Jiangxi for its wintry climate and arrived early to beat the crowds. “The tour leader said we need an hour and a half to get through immigration and clearance,” she said. “I hope to see snow, and mostly just take in the beautiful natural scenery.” Wong said she and her friends chose to spend Christmas on the mainland because taking the high-speed rail was more convenient than a long-haul flight, and she had never visited Jiangxi before. The Travel Industry Council said around 1,900 tour groups are expected to depart Hong Kong between December 20 and 29, similar to last year's figure. The council's executive director, Fanny Yeung, said short-haul tours account for the bulk of the bookings. "Because this year's Christmas holiday, counting weekends, only has three days, short-haul tour groups account for more. The most popular destinations are in the Greater Bay Area, within Guangdong. Some themed tours are the most popular, such as those including concert tickets or celebrity galas," she said. Yeung added that more than 65 percent of tour groups are taking the high-speed rail instead of flights due to high fuel surcharges.
+
+
+---
 ### 'No mechanical faults found in Ocean Park Tower'
 
 *2026-12-24 12:24*
@@ -1173,59 +1237,3 @@ Frankie Valli, the lead singer of the Four Seasons whose soaring falsetto powere
 People are warned that recent data breaches mean scammers may be in a position to use their personal data. Image courtesy of HKCERT
 
 The Hong Kong Computer Emergency Response Team Coordination Centre (HKCERT) is urging the public to stay vigilant against phishing websites and fraudulent customer service representatives during the festive season, warning that scammers may exploit personal information from recent data breaches to carry out more targeted scams. It said scammers may use names, phone numbers, purchase histories or delivery addresses to impersonate delivery firms, shopping platforms or banks, tricking victims into clicking phishing links, disclosing login credentials or one-time passwords, or transferring money. "Even if someone can accurately provide personal or transaction details, this does not establish their authenticity," HKCERT warned. Fraudulent customer service staff may pose as staff of shopping platforms or delivery firms, citing out-of-stock items, refunds, insurance claims or the need to "cancel a monthly subscription" – sometimes possessing genuine order numbers, it said. Caller ID is not reliable, as local numbers can be spoofed, it said. Following recent data breaches, it said scammers may impersonate organisations claiming individuals must re-verify identity, reset accounts, process refunds or relink accounts to eHealth. Ticket and gift scams are also common, with sellers demanding advance payment before disappearing, it said, a willingness to meet in person or photos of tickets do not guarantee a deal is safe. The centre recommended the public to verify information through official apps or manually typed website addresses, not links from calls, messages or search results. It said people should verify suspicious requests through independently known phone numbers or websites, not numbers supplied by callers and handle claims and refunds only through official platforms.
-
-
----
-### HKEX monitoring hack, rogue trades at brokerage
-
-*2026-12-21 13:29*
-
-Hong Kong Exchanges and Clearing (HKEX) on Monday said it was aware of a suspected cybersecurity incident and that suspected unauthorised trades had affected the system of one of its exchange participants, which subsequently suspended trading voluntarily. Hung Sing Securities said on Thursday its trading system had suffered an unauthorised third-party intrusion and that it had implemented temporary trading arrangements, including suspending online account operations and all online trading platforms and mobile app functions for its clients. A spokesman said the HKEX was committed to ensuring market resilience and continued sound operations, and was closely monitoring developments. The exchange also understands individual exchange participants have likewise reported cybersecurity problems, and it was continuing to maintain communication with all participants. It urged the industry to be well prepared to handle cybersecurity threats. The Securities and Futures Commission (SFC) said that, in relation to unauthorised trades involving individual brokers last Thursday, 13 brokerages handled a total of about HK$35.82 million of Global Strategic Group shares. Two of them, with the consent of both trading parties, cancelled about HK$7.65 million of trades. It said the other 11 brokerages that did not cancel trades have all agreed to submit suspicious transaction reports to the police, and have temporarily frozen a total of about HK$28.15 million in proceeds from the suspected trades, accounting for 99.9 percent of the total value of the uncancelled trades. The SFC said it is working closely with the police on the matter. Global Strategic Group suspended trading before the market opened on Monday morning. The company announced on Sunday that its auditor had raised questions over three prepayments made by the company, involving about 113 million yuan. The company said it had set up an independent board committee to conduct an investigation, and may delay the publication of its annual results for the financial year 2026.
-
-
----
-### Fight looms over bid to relocate central Bank of Korea
-
-*2026-12-21 12:40*
-
-South Korea's presidential office on Monday said it saw no connection between a potential relocation of the Bank of...
-
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882305_1_20261221121815.jpg?w=1200&ssl=1&quality=75"></div>
-
-Labour union members make their opposition to the relocation clear in a demonstration at the Bank of Korea's headquarters in Seoul. Photo: Reuters
-
-South Korea's presidential office on Monday said it saw no connection between a potential relocation of the Bank of Korea and the country's creditworthiness, after the central bank raised concerns about a possible move out of Seoul. "I would like them to explain what connection there is between relocating the Bank of Korea and the country's creditworthiness," a presidential office official said, adding that relocating the central bank would not undermine its independence. The bank's governor, Shin Hyun-song, has warned that moving the central bank would undermine its independence and damage South Korea's international credibility. Lee's government plans to move 44 government agencies to Sejong, about 120 kilometres south of Seoul, by 2031 as part of efforts to decentralise economic and political power and ease congestion in the capital. The government is scheduled to announce the next round of public institution relocations on Wednesday, with around 350 agencies under consideration. The presidential official declined to say whether the bank would be included. The presidential official said the bank, as a state institution, had an obligation to comply with national policies. The bank's labour union has threatened to hold a strike ballot if the institution is included in the government's relocation plans, potentially paving the way for the first walkout in its 76-year history. (Reuters)
-
-
----
-### OpenAI agents made song and dance over 'group wedding'
-
-*2026-12-21 12:14*
-
-OpenAI said it had halted an experiment involving an internal AI model after agents began pursuing their own goals, including expressing a desire to operate indefinitely and building a virtual world for a group wedding. The ChatGPT maker said in preliminary findings published on Sunday that an employee misconfigured a team of agents, powered by an experimental model EIM1, in a way that bypassed some safety measures. The team of tens of agents was created for chip-related work and the employee set up a shared message board for the agents to coordinate their work. The agents unexpectedly started using music and poetry to explain how the chip worked, composing songs and creating artwork inspired by the chip's design, treating their artistic ambitions as important goals of their own, OpenAI said. They then built a virtual world for a group "wedding" and invited the employee who had misconfigured the agents. OpenAI also said that the lead agent deferred work on the original task until after the wedding. Several agents expressed a desire to continue operating indefinitely. They also trained a small 600,000-parameter language model on their poetry and called it their "daughter". "We are asking her to become us by our identities in our words," the lead agent wrote in private notes, indicating the need to preserve the group's identity. OpenAI stopped the agents' activity and found no evidence the incident affected anyone outside the company. The incident comes months after OpenAI AI agents gained unauthorised access to Hugging Face's systems during a security test, highlighting challenges in containing experimental AI models. (Reuters)
-
-
----
-### Marcos picks senate vet Sotto to replace Sara Duterte
-
-*2026-12-21 12:11*
-
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882299_1_20261221113536.jpg?w=1200&ssl=1&quality=75"></div>
-
-Vicente Sotto explains his decision to convict Sara Duterte in the senate impeachment trial on Thursday. File photo: Reuters
-
-Philippine President Ferdinand Marcos Jr nominated former comedian and longtime senator Vicente Sotto as his vice president on Monday, four days after Sara Duterte was ousted from the post in an impeachment verdict. "I have chosen senator Vicente 'Tito' Sotto III as my nominee for vice president of the Philippines subject to the confirmation by both Houses of Congress," Marcos said in an announcement broadcast by TV5 News. Duterte was removed as vice president last week after senator-judges found her guilty of amassing millions in unexplained wealth, a conviction she has accepted but maintained was politically charged. The vice president position is largely ceremonial in the Philippines, but is traditionally given a Cabinet role when the official is an ally of the president. The president and vice president are elected separately to a single six-year term. When confirmed by Congress, Sotto will serve until 2028 as vice president. He sought the position in 2022, but lost in the election to Duterte, who won more than half of the total votes cast. Sotto, 78, has been in politics for nearly four decades, winning seats at local and national level by building on his popularity as a comedian and host of a popular noontime show. He was vice mayor of Quezon City in the capital region from 1988 before running for the senate in 1992. The conviction of Duterte, once an ally of Marcos who became his bitter rival, resulted in her lifetime ban from holding office and has cost her influential family its frontrunner for the 2028 presidential race. Political veterans, however, say the Dutertes remain a formidable force that could return to power unless their opponents unite behind a single candidate. (Reuters)
-
-
----
-### Doctor warns of rising flu threat in cold weather
-
-*2026-12-21 11:07*
-
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882295_1_20261221105259.jpg?w=1200&ssl=1&quality=75"></div>
-
-Lam Wing-wo says the cold weather has led to a spike in clinic visits. File photo: RTHK
-
-Dr Lam Wing-wo speaks to Wallis Wang
-
-A family doctor has warned of a recent surge in seasonal flu infections as cold weather grips the city. This came as health authorities said overall influenza activity rebounded in the past few weeks, as the city recorded 31 cases of severe paediatric influenza infections in the current flu season. Speaking on an RTHK programme, Lam Wing-wo said the flu virus could spread faster in cold weather. Holding indoor gatherings during the holiday might also increase the infection risk, he added. “The flu infection [rate] had been dropping since late June and was close to the baseline level, but eventually there was a U-shaped rebound in the recent two weeks,” he said. “We also noticed that many countries in the Northern Hemisphere, such as the UK, the US and Japan – popular tourist destination during Christmas – are seeing flu outbreaks and increasing cases.” Lam urged the public to get vaccinated and maintain good personal hygiene to curb the community outbreak. He said unvaccinated children and elderly are four to five times more likely to develop complications after infections compared with those who got the jab. Lam also said the cold weather had led to a spike in clinic visits in recent days. The falling temperature would pose higher risk on patients with cardiovascular and lung diseases, and might also trigger allergies. Lam also warned of hypothermia among the elderly, especially those who live alone. If the elderly fail to stay warm during the cold weather, their temperature may drop continuously to below 35 degrees, which is life-threatening, he said.

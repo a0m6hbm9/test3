@@ -1,6 +1,6 @@
-### Two-day Christmas ceasefire between Ukraine and Russia begins
+### Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment
 
-*2026-12-24 01:04*
+*2026-12-24 05:21*
 
 Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.
 
@@ -22,19 +22,11 @@ A country music superstar, a British cinema icon and a US civil rights pioneer a
 
 
 ---
-### The complicated politics of Clint Eastwood
+### One in four Church of England senior bishop posts vacant at Christmas
 
-*2026-12-23 22:56*
+*2026-12-24 06:00*
 
-The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.
-
-
----
-### US and China agree to extend trade truce by six months
-
-*2026-12-24 00:39*
-
-The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.
+The Church is facing accusations that the appointment system is gridlocked by political differences.
 
 
 ---
@@ -54,6 +46,22 @@ December's supermoon, known as the Cold Moon, was the biggest of the year and th
 
 
 ---
+### The complicated politics of Clint Eastwood
+
+*2026-12-23 22:56*
+
+The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.
+
+
+---
+### Musk's SpaceX says it restricted Starlink in Ukraine over drone use
+
+*2026-12-23 23:54*
+
+In a statement, the company justified its decision by claiming Ukraine had engaged in "extensive" unauthorised drone activity.
+
+
+---
 ### Singapore bus driver 'looking for aliens' shot by police after dramatic expressway chase
 
 *2026-12-24 04:06*
@@ -70,6 +78,14 @@ Heavy rains linked to El Niño caused a landslide that destroyed homes, wiped ou
 
 
 ---
+### US and China agree to extend trade truce by six months
+
+*2026-12-24 04:50*
+
+The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.
+
+
+---
 ### Farage taxes not being investigated by HMRC, Reform UK says
 
 *2026-12-24 01:50*
@@ -78,91 +94,11 @@ The clarification comes after Nigel Farage tells an interviewer tax authorities 
 
 
 ---
-### Why Sheikh Hasina's vow to return is dividing Bangladesh
+### Grotto believed to be birthplace of Jesus gets first makeover for 600 years
 
-*2026-12-23 23:00*
+*2026-12-24 06:01*
 
-What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.
-
-
----
-### Musk's SpaceX says it restricted Starlink in Ukraine over drone use
-
-*2026-12-23 23:54*
-
-In a statement, the company justified its decision by claiming Ukraine had engaged in "extensive" unauthorised drone activity.
-
-
----
-### Fried chicken, strawberry cake and a date: Christmas, Japanese style
-
-*2026-12-23 23:00*
-
-Japan has its version of Christmas - with lights, cake and, often, a date
-
-
----
-### 'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover
-
-*2026-12-23 19:55*
-
-Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.
-
-
----
-### Five of Clint Eastwood's essential films and how to watch them
-
-*2026-12-23 17:53*
-
-Eastwood was responsible for a number of classic Hollywood movies as both an actor and director.
-
-
----
-### Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career
-
-*2026-12-23 05:21*
-
-After starting out as 6'4" Californian cowboy, Clint Eastwood took on a variety of roles and self-directed movies that won Oscar after Oscar.
-
-
----
-### The Papers: 'A fistful of memories and 'Have more babies'
-
-*2026-12-24 04:18*
-
-A majority of papers lead with tributes to Clint Eastwood, the legendary actor and director, who has died aged 96.
-
-
----
-### An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?
-
-*2026-12-23 00:36*
-
-The emergence of one of Brazil's uncontacted tribes has raised questions over national policy
-
-
----
-### Trump's latest plans to revamp Washington could hinge on special New Year's Eve meeting
-
-*2026-12-23 06:08*
-
-With Republicans losing control of Congress in January, Trump is hoping that a key end of year meeting will secure his construction ambitions.
-
-
----
-### When do shops shut on Christmas Eve and will parcels be delivered today? Your essential guide to Christmas
-
-*2026-12-24 01:26*
-
-From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.
-
-
----
-### Meet the supermarket bargain hunters doing Christmas dinner for under £20
-
-*2026-12-15 15:14*
-
-As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.
+Restoration work at one of Christianity's holiest sites is expected to be completed by mid-2027.
 
 
 ---
@@ -174,9 +110,73 @@ Skiing in Maine, surfing in Florida, swimming in Rio – Santas take on the fest
 
 
 ---
-### Lord offers £50k for ex-minister's stolen medals
+### Are female athletes being left behind in battle for brand power?
 
-*2026-12-23 20:04*
+*2026-12-24 06:15*
+
+Just 16 of SportsPro's annual list of 50 most marketable athletes were women - BBC Sport looks at why that is and what can be done to close the gap.
+
+
+---
+### Fried chicken, strawberry cake and a date: Christmas, Japanese style
+
+*2026-12-23 23:00*
+
+Japan has its version of Christmas - with lights, cake and, often, a date
+
+
+---
+### Five of Clint Eastwood's essential films and how to watch them
+
+*2026-12-23 17:53*
+
+Eastwood was responsible for a number of classic Hollywood movies as both an actor and director.
+
+
+---
+### 'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover
+
+*2026-12-23 19:55*
+
+Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.
+
+
+---
+### The Papers: 'A fistful of memories and 'Have more babies'
+
+*2026-12-24 04:18*
+
+A majority of papers lead with tributes to Clint Eastwood, the legendary actor and director, who has died aged 96.
+
+
+---
+### When do shops shut on Christmas Eve and will parcels be delivered today? Your essential guide to Christmas
+
+*2026-12-24 01:26*
+
+From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.
+
+
+---
+### O Come All Ye Faithfuls: How to play The Traitors this Christmas
+
+*2026-12-23*
+
+It may be the season for peace on Earth and goodwill to all, but there are worse things you can do this Christmas than teach your family how to play The Traitors.
+
+
+---
+### Meet the supermarket bargain hunters doing Christmas dinner for under £20
+
+*2026-12-15 15:14*
+
+As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.
+
+
+---
+### £50k reward offered in hunt for ex-minister's stolen medals
+
+*2026-12-24 06:08*
 
 Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE were taken.
 
@@ -198,14 +198,6 @@ The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.
 
 
 ---
-### Girl, 12, finds 700,000-year-old mammoth tooth
-
-*2026-12-23 05:57*
-
-University of East Anglia experts confirm Jess's discovery belonged to a prehistoric animal.
-
-
----
 ### BBC appeals to UN against Iran after being called 'military target'
 
 *2026-12-23 20:17*
@@ -219,14 +211,6 @@ The broadcaster says journalists working for its Persian service and their famil
 *2026-12-23 16:06*
 
 Georgiev controlled the woman's life, even telling her how much shampoo to use, a court was told.
-
-
----
-### Anthropic's internal AI agents could cheat safety controls, report says
-
-*2026-12-23 12:36*
-
-Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future "catastrophic" AI risks.
 
 
 ---
@@ -254,6 +238,14 @@ RAYE live at the Royal Albert Hall with the Heritage Orchestra and Flames Collec
 
 
 ---
+### Premier League cult heroes - tell us your stories
+
+*2026-12-24 06:20*
+
+Every club has a cult hero. We've remembered 10 of the Premier League's greatest, and would love to hear your stories, too.
+
+
+---
 ### Van Gerwen through but seeds tumble at Ally Pally
 
 *2026-12-23 21:57*
@@ -278,14 +270,6 @@ Tiger Woods choses to activate his top-25 career money list exemption to compete
 
 
 ---
-### Who is in Ballon d'Or contention at halfway point?
-
-*2026-12-23 17:45*
-
-We are only halfway through the season but some are wondering who might be in the running for the 2027 Ballon d'Or. BBC Sport looks at the contenders.
-
-
----
 ### Doumbe charges Paul at chaotic weigh-in
 
 *2026-12-23 17:53*
@@ -299,11 +283,3 @@ Cedric Doumbe charges Jake Paul during a heated weigh-in before their cruiserwei
 *2026-12-23 19:20*
 
 Cristiano Ronaldo scores his 992nd goal to close in on 1,000 competitive goals as Al-Nassr beat Al-Ahli 3–1 in the final of the Saudi Super Cup.
-
-
----
-### Arsenal must 'minimise risk' to Saka - Arteta
-
-*2026-12-23 15:59*
-
-Mikel Arteta says Arsenal have to "minimise every risk" as Bukayo Saka gets closer to a return to first team action.

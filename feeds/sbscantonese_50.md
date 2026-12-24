@@ -1,3 +1,51 @@
+### 【環球薈報】財來自有方 英國每戶每年課金睇BBC
+
+*2026-12-24 17:26*
+
+英國近年面對財政壓力，同時亦要應對青年失業問題，以及數碼時代帶來的各種挑戰。有見及此，英國政府計劃改革兩項影響深遠的制度。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### 【無咖啡也精彩】島國飲食文化衝擊港人咖啡師
+
+*2026-12-24 16:52*
+
+太平洋島國幾乎沒有咖啡室，餐廳一般不提供咖啡。獨遊女生兼咖啡師李越芙 (Mavis) 在當地長時間旅遊期間，如何止癮？當地哪款傳統菜式，令她覺得味蕾大受衝擊？ #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### 七成澳人減價才買禮物 聖誕銷情難救中小企度年關？
+
+*2026-12-24 16:35*
+
+今年全澳聖誕禮物總消費微升，但有研究指，大部份澳洲人要減價才買禮物，業界正憂慮澳洲零售業未必能順利捱過年關。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### Have we reached the tipping point for Australians' privacy? - 【SBS Examines】數據外洩到智能眼鏡：澳洲人私隱何去何從？
+
+*2026-12-24 16:30*
+
+Do you ever feel like you're being watched — through CCTV cameras, smart glasses, or data breaches? Experts say Australians have typically been pretty relaxed about their privacy, but new surveillance technology is sparking concern. - 你有沒有曾覺得自己被監視？無論透過閉路電視、智能眼鏡，還是資料外洩？專家表示，澳洲人向來對私隱問題持相對寬鬆的態度，但創新監控技術正引發大家的擔憂。 #sbsaudiopodcast #sbsexamines - #sbsaudiopodcast #sbscantonese #cantonese #sbsexamines
+
+
+---
+### 2027代表色「水漾藍」登場 「人山人海」獲牛津詞典收錄
+
+*2026-12-24 16:08*
+
+Pantone 公布 2027 年代表色「水漾藍 (Aqua Splash)」，象徵科技、自然與情緒健康，反映現代人對生活平衡的追求。另外，熟悉的成語「人山人海」，港式直譯英文「People Mountain People Sea」獲《牛津英語詞典 》收錄。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### 澳洲護照再加價 十年期成人護照439元貴絕全球
+
+*2026-12-24 15:56*
+
+澳洲護照是全球申請費最昂貴，2027 年 1 月 1 日起再次加價。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 節日人潮令人不安？認識人群恐懼與廣場恐懼症
 
 *2026-12-24 12:24*
@@ -347,51 +395,3 @@ Practise speaking the dialogue from episode #125 Returning or exchanging an item
 *2026-12-18 14:14*
 
 超市集團遭網絡攻擊後，五日內錄得近 1.8 億元銷售額虧損，有分析指，問題將為超市帶來持續衝擊，食品市場加價風險是否在所難免？ #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 多州假期實施雙倍扣分 一地改例加強道路安全
-
-*2026-12-18 13:13*
-
-聖誕新年假期來臨，多地對交通違例實施雙倍扣分。另外昆州放寬「死火燈」使用規定，以提高道路安全。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS廣東話新聞 (2026 年 12 月 18 日)
-
-*2026-12-18 10:58*
-
-2026 年 12 月 18 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 三工會聯手向澳航施壓 聖誕航班或受影響
-
-*2026-12-18 10:58*
-
-部份前往東岸及偏遠地區機場的旅客，行程可能受今次工業行動影響。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 調查反猶太主義及社會凝聚力皇家委員會最終報告出爐
-
-*2026-12-18 10:02*
-
-針對去年雪梨邦迪海灘恐擊事件展開調查的皇家委員會，經過一年調查後，今日 (12 月 18 日) 提交最終報告與建議。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS九點半新聞 (2026 年 12 月 18 日)
-
-*2026-12-18 09:44*
-
-2026 年 12 月 18 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【環球薈報】日本獨居長者租屋難 男女對咖啡價值存差異
-
-*2026-12-17 23:09*
-
-日本人瑞多，也是全球人口老化問題嚴重的國家之一。隨著長者人口持續增加，獨居長者住屋問題日益受關注。原來單身長者想在日本租屋，不是一件容易的事。 #sbsaudiopodcast #sbscantonese #cantonese

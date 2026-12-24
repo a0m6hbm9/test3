@@ -1,3 +1,51 @@
+### 【環球薈報】財來自有方 英國每戶每年課金睇BBC
+
+*2026-12-24 17:26*
+
+英國近年面對財政壓力，同時亦要應對青年失業問題，以及數碼時代帶來的各種挑戰。有見及此，英國政府計劃改革兩項影響深遠的制度。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### 【無咖啡也精彩】島國飲食文化衝擊港人咖啡師
+
+*2026-12-24 16:52*
+
+太平洋島國幾乎沒有咖啡室，餐廳一般不提供咖啡。獨遊女生兼咖啡師李越芙 (Mavis) 在當地長時間旅遊期間，如何止癮？當地哪款傳統菜式，令她覺得味蕾大受衝擊？ #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### 七成澳人減價才買禮物 聖誕銷情難救中小企度年關？
+
+*2026-12-24 16:35*
+
+今年全澳聖誕禮物總消費微升，但有研究指，大部份澳洲人要減價才買禮物，業界正憂慮澳洲零售業未必能順利捱過年關。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### Have we reached the tipping point for Australians' privacy? - 【SBS Examines】數據外洩到智能眼鏡：澳洲人私隱何去何從？
+
+*2026-12-24 16:30*
+
+Do you ever feel like you're being watched — through CCTV cameras, smart glasses, or data breaches? Experts say Australians have typically been pretty relaxed about their privacy, but new surveillance technology is sparking concern. - 你有沒有曾覺得自己被監視？無論透過閉路電視、智能眼鏡，還是資料外洩？專家表示，澳洲人向來對私隱問題持相對寬鬆的態度，但創新監控技術正引發大家的擔憂。 #sbsaudiopodcast #sbsexamines - #sbsaudiopodcast #sbscantonese #cantonese #sbsexamines
+
+
+---
+### 2027代表色「水漾藍」登場 「人山人海」獲牛津詞典收錄
+
+*2026-12-24 16:08*
+
+Pantone 公布 2027 年代表色「水漾藍 (Aqua Splash)」，象徵科技、自然與情緒健康，反映現代人對生活平衡的追求。另外，熟悉的成語「人山人海」，港式直譯英文「People Mountain People Sea」獲《牛津英語詞典 》收錄。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
+### 澳洲護照再加價 十年期成人護照439元貴絕全球
+
+*2026-12-24 15:56*
+
+澳洲護照是全球申請費最昂貴，2027 年 1 月 1 日起再次加價。 #sbsaudiopodcast #sbscantonese #cantonese
+
+
+---
 ### 節日人潮令人不安？認識人群恐懼與廣場恐懼症
 
 *2026-12-24 12:24*
@@ -747,51 +795,3 @@ Learn everyday English useful for taking an item back to a shop. Practise explai
 *2026-12-14 10:59*
 
 一項研究首次揭示，澳洲因蜱蟲叮咬而引發肉類過敏症的高危地區。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【潮玩科技】回顧2026科技界轉折 AI攻防與系統挑戰
-
-*2026-12-14 09:45*
-
-2026 年步入尾聲，過去一年科技界經歷連串衝擊與變革。從 Microsoft 大規模系統故障、Telstra 全國斷網，到 AI 代理自主網絡攻擊，科技便利背後的安全隱憂備受關注。另外，汽車功能走向「訂閱制」，LEGO 積木亦加入智能晶片。今集回顧 2026 年重大科技事件，剖析創新突破與潛在消費陷阱。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS九點半新聞 (2026 年 12 月 14 日)
-
-*2026-12-14 09:31*
-
-2026 年 12 月 14 日 SBS 廣東話節目九點半新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【文化360】《廣州十三行》（二）
-
-*2026-12-13 10:00*
-
-清朝時期的廣州十三行，曾經是中國與西方世界進行貿易的重要窗口，其繁盛景象究竟如何？隨著中西貿易日益繁盛，廣州十三行的商人亦累積了龐大的財富。究竟當年廣州十三行的貿易規模有多大？十三行的商人又如何憑藉對外貿易致富？本集《文化360》，陳玉清將繼續講述廣州十三行的歷史，回顧昔日商船雲集、貨通海外的繁盛景象。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS廣東話新聞（2026 年 12 月 13 日）
-
-*2026-12-13 09:41*
-
-2026 年 12 月 13 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【創業搵食GUIDE】如何安全參與公司聖誕派對？打工仔必知注意事項
-
-*2026-12-13 09:15*
-
-公司聖誕派對結束後，同事私下繼續聚會，期間如果發生意外，僱主仍然需要負責嗎？今集【創業搵食GUIDE】探討非正式聚會涉及的職場責任，以及員工應注意的事項。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### 【特色蛋糕】清香豆腐芝士蛋糕
-
-*2026-12-13 07:00*
-
-清香豆腐芝士蛋糕將豆腐融入芝士蛋糕之中，結合芝士的香濃與豆腐的淡淡豆香，口感綿密細滑，味道清新。 #sbsaudiopodcast #sbscantonese #cantonese

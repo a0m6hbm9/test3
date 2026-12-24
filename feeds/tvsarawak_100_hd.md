@@ -1,3 +1,35 @@
+### 【山都望船难】一遇险者证实罹难
+
+*2026-12-24 05:12｜Wee Sing Chia*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-KUCHING-JBPM-MAYAT.jpg?w=1200&ssl=1&quality=75"></div>
+
+（古晋24日讯）在山都望丹绒瑟邦水域发生的沉船事故中，最后一名遇难者，34岁的哈菲兹证实身亡。其遗体于今早约10时成功从丹绒瑟邦附近的一处洞穴中移出。
+
+砂消拯局局长占里马斯兰表示，由于水流湍急、海浪汹涌以及礁石密布，搜救行动面临重重困难，救援队难以接近遇难者所在位置。
+
+他说，水上救援队的潜水员必须等待合适的水流条件才能接近洞穴，并借助合适的船只，用担架将遇难者救出。
+
+“当时我们的唯一目标，就是在水流较为平缓时将遇难者移出，因为我们也不希望危及救援人员的安全。”
+
+占里马斯兰今日在古晋南市市政局出席一项活动后接受媒体访问时，如是表示。
+
+哈菲兹的遗体随后被送往砂拉越中央医院进行尸检，而由多个救援机构参与的搜救行动在找到最后一名遇难者后结束。
+
+据悉，事发时，三人正在海上捕鱼，他们乘坐的船只因海浪冲击而沉没。
+
+古晋警区主任艾力申助理总监周三在一份声明中表示，两名获救的遇险者分别是36岁的莫哈末罗伊希米以及38岁的马哈扬马斯。
+
+他说，第二名获救者马哈扬马斯是周三晚上10时15分，在大马海事执法局派出的船只协助下成功救出。
+
+声明指出，此次搜救行动由多个相关机构联合展开，包括大马消拯局、大马民防部队、大马皇家警察、海警行动部队、空中行动部队，以及大马海事执法局。
+
+与此同时，艾力申助理总监呼吁，民众时刻将自身安全放在首位，尤其是在雨季及东北季候风期间。
+
+他也提醒民众，在海面波涛汹涌、巨浪、水流湍急时，避免在沿海地区进行任何活动，并遵从当局发出的安全指示。
+
+
+---
 ### 元首谕令正副部长留任 维持政局稳定施政延续
 
 *2026-12-24 04:00｜Jeeridyne*
@@ -100,28 +132,6 @@
 
 
 ---
-### 【甲州议会】莫哈末拉威玛末宣誓就任议长
-
-*2026-12-23 10:06｜Siaw Yan*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/melaka8233-768x538-1.jpeg?w=1200&ssl=1&quality=75"></div>
-
-（马六甲23日讯）马六甲第16届第1季第1次特别州议会会议今日在爱极乐马六甲州议会大厦召开，前丹绒比达拉区州议员拿督莫哈末拉威玛末宣誓就任州议会新任议长。
-
-马六甲首席部长拿督斯里阿都拉勿夫在会议上，提名现年73岁的莫哈末拉威玛末出任议长。
-
-这项提名随后获得马六甲乡村发展、科学、工艺、革新及数码通讯事务行政议员拿督阿克马的支持，且没有其他人选获提名。
-
-在今早举行的投票环节中，共有24名州议员投票支持，另有4人弃权。
-
-莫哈末拉威玛末在当选议长后致词时表示，这项委任不仅是对他个人的肯定，更是一项重大责任，需要他秉持敬业精神、智慧、坚定立场及诚信履行职责。
-
-莫哈末拉威玛末接替拿督依布拉欣杜伦出任州议会议长。依布拉欣自2021年12月起担任马六甲第15届州议会议长，直至今年9月23日州议会解散。
-
-身为退休教师的莫哈末拉威玛末，曾在第13届及第14届全国大选中赢得丹绒比达拉州议席，连续两届担任该区州议员。
-
-
----
 ### 砂政府24日起暂停电子付款 系统升级加强网络安全
 
 *2026-12-23 08:37｜更新：2026-12-23 10:13｜Siaw Yan*
@@ -169,28 +179,6 @@
 叶耀星重申，他将继续与相关政府机构及工程执行单位紧密合作，监督工程落实进度，满足当地居民的基础设施需求，确保发展成果持续惠及哥打圣淘沙选区民众。
 
 <div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-4.28.41-PM.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>哥打圣淘沙政府诊疗所第二阶段停车场建设工程已竣工。</em></p>
-
-
----
-### 中国促大马增加榴梿产量 鲜果进口首九月增330%
-
-*2026-12-23 04:25｜更新：2026-12-23 04:27｜Mui Chin Tay*
-
-（吉隆坡23日讯）中国鼓励马来西亚提高榴梿产量及扩大出口，以满足中国消费者日益增长的需求。今年首9个月，中国从马来西亚进口的鲜果榴梿增长330%。
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/02/rian.jpg?w=1200&ssl=1&quality=75"></div>
-
-（吉隆坡23日讯）中国鼓励大马提高榴梿产量及扩大出口，以满足中国消费者日益增长的需求。今年首9个月，中国从大马进口的鲜果榴梿增长330%。
-
-中国驻马大使姚文指出，尽管大马榴梿在中国市场的需求持续增加，但目前供应量仍不足以满足市场需求。
-
-姚文周二晚在其到任招待会上致词时表示，中国为全球各国，尤其是大马，提供了广阔的市场空间。
-
-另一方面，姚文希望，大马东海岸铁路计划（ECRL）未来能够与通往中国的铁路网络实现无缝衔接，让大马产品更便捷地运送至中国市场。
-
-他说，作为马中两国合作的重要项目，东铁计划在建设期间已创造超过2万个就业机会，并培训逾5000名铁路专业人才，同时带动数千家本地企业发展。
-
-他指出，东铁计划将改变大马的交通格局，进一步巩固我国作为区域互联互通枢纽的地位，并推动更广泛的区域经济一体化。
 
 
 ---
@@ -244,6 +232,28 @@ Sementara menunggu tarikh berkenaan, kedua-dua tertuduh menjalani tahanan reman 
 
 
 ---
+### 【甲州议会】莫哈末拉威玛末宣誓就任议长
+
+*2026-12-23 10:06｜Siaw Yan*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/melaka8233-768x538-1.jpeg?w=1200&ssl=1&quality=75"></div>
+
+（马六甲23日讯）马六甲第16届第1季第1次特别州议会会议今日在爱极乐马六甲州议会大厦召开，前丹绒比达拉区州议员拿督莫哈末拉威玛末宣誓就任州议会新任议长。
+
+马六甲首席部长拿督斯里阿都拉勿夫在会议上，提名现年73岁的莫哈末拉威玛末出任议长。
+
+这项提名随后获得马六甲乡村发展、科学、工艺、革新及数码通讯事务行政议员拿督阿克马的支持，且没有其他人选获提名。
+
+在今早举行的投票环节中，共有24名州议员投票支持，另有4人弃权。
+
+莫哈末拉威玛末在当选议长后致词时表示，这项委任不仅是对他个人的肯定，更是一项重大责任，需要他秉持敬业精神、智慧、坚定立场及诚信履行职责。
+
+莫哈末拉威玛末接替拿督依布拉欣杜伦出任州议会议长。依布拉欣自2021年12月起担任马六甲第15届州议会议长，直至今年9月23日州议会解散。
+
+身为退休教师的莫哈末拉威玛末，曾在第13届及第14届全国大选中赢得丹绒比达拉州议席，连续两届担任该区州议员。
+
+
+---
 ### 清晨骑车外出酿悲剧 六旬老翁倒毙沟渠
 
 *2026-12-23 10:02｜Siaw Yan*
@@ -287,6 +297,28 @@ Sementara menunggu tarikh berkenaan, kedua-dua tertuduh menjalani tahanan reman 
 安华指出，国家元首苏丹依布拉欣陛下谕令，须等待有关人士正式提交辞职信，因为其中部分人士已向陛下表明，愿意继续留在团结政府服务。
 
 巫统主席拿督斯里阿末扎希于周一宣布，巫统及国阵因对安华失去信心，决定撤回对团结政府的支持。
+
+
+---
+### Tiga mangsa bot karam ditemui di perairan Tanjung Sepang
+
+*2026-12-23 14:17｜TVS*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-23T204834.336.jpg?w=1200&ssl=1&quality=75"></div>
+
+KUCHING, 23 Dis: Tiga mangsa bot karam di perairan Tanjung Sepang, Santubong di sini, berjaya ditemui menerusi operasi mencari dan menyelamat (SAR) yang diaktifkan hari ini.
+
+Ketua Polis Daerah Kuching, ACP Alexson Naga anak Chabu berkata, operasi SAR itu dilaksanakan dengan kerjasama pelbagai agensi termasuk Jabatan Bomba dan Penyelamat Malaysia (JBPM), Angkatan Pertahanan Awam Malaysia (APM), Polis Diraja Malaysia (PDRM), Pasukan Gerakan Marin, Pasukan Gerakan Udara dan Agensi Penguatkuasaan Maritim Malaysia (APMM), selain bantuan orang awam.
+
+“Ketiga-tiga mangsa berjaya ditemui kira-kira jam 8.25 pagi hasil bantuan serta maklumat yang disalurkan orang awam.
+
+“Usaha membawa pulang mangsa ke jeti berhampiran sedang giat dijalankan,” katanya dalam kenyataan hari ini.
+
+Dalam pada itu, beliau menasihatkan orang ramai supaya sentiasa berwaspada dan mengutamakan keselamatan diri serta keluarga ketika menghadapi musim tengkujuh dan Monsun Timur Laut.
+
+“Orang ramai turut dinasihatkan mengelakkan aktiviti di kawasan pantai ketika laut bergelora, ombak besar dan arus deras serta sentiasa mematuhi arahan pihak berkuasa,” ujarnya.
+
+Individu yang mempunyai maklumat berkaitan kejadian diminta menghubungi Ketua Polis Balai Santubong, Sub Inspektor Steward Albert menerusi talian 013-7595095 atau hadir ke balai polis berhampiran.-TVS
 
 
 ---
@@ -380,6 +412,28 @@ WhatsApp：019-848 8000 电邮：e-aduan@kpdn.gov.my 投诉热线：1-800-886-80
 
 
 ---
+### 中国促大马增加榴梿产量 鲜果进口首九月增330%
+
+*2026-12-23 04:25｜更新：2026-12-23 04:27｜Mui Chin Tay*
+
+（吉隆坡23日讯）中国鼓励马来西亚提高榴梿产量及扩大出口，以满足中国消费者日益增长的需求。今年首9个月，中国从马来西亚进口的鲜果榴梿增长330%。
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/02/rian.jpg?w=1200&ssl=1&quality=75"></div>
+
+（吉隆坡23日讯）中国鼓励大马提高榴梿产量及扩大出口，以满足中国消费者日益增长的需求。今年首9个月，中国从大马进口的鲜果榴梿增长330%。
+
+中国驻马大使姚文指出，尽管大马榴梿在中国市场的需求持续增加，但目前供应量仍不足以满足市场需求。
+
+姚文周二晚在其到任招待会上致词时表示，中国为全球各国，尤其是大马，提供了广阔的市场空间。
+
+另一方面，姚文希望，大马东海岸铁路计划（ECRL）未来能够与通往中国的铁路网络实现无缝衔接，让大马产品更便捷地运送至中国市场。
+
+他说，作为马中两国合作的重要项目，东铁计划在建设期间已创造超过2万个就业机会，并培训逾5000名铁路专业人才，同时带动数千家本地企业发展。
+
+他指出，东铁计划将改变大马的交通格局，进一步巩固我国作为区域互联互通枢纽的地位，并推动更广泛的区域经济一体化。
+
+
+---
 ### 古晋再传投资诈骗案 退休教师被骗近62万
 
 *2026-12-23 04:20｜更新：2026-12-23 04:27｜Mui Chin Tay*
@@ -397,27 +451,3 @@ WhatsApp：019-848 8000 电邮：e-aduan@kpdn.gov.my 投诉热线：1-800-886-80
 直到受害者无法提取投资本金及对方承诺的回酬，甚至被要求额外缴付费用时，才惊觉落入诈骗陷阱。
 
 警方目前援引刑事法典第420条文（欺骗）调查此案。
-
-
----
-### 砂森林企业机构澄清 无涉及红毛猩猩保育筹款
-
-*2026-12-23 04:16｜更新：2026-12-23 04:27｜Mui Chin Tay*
-
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Screenshot-2026-12-23-121529.jpg?w=1200&ssl=1&quality=75"></div>
-
-（古晋23日讯）针对社交媒体流传呼吁民众捐款，以支持乐松山国家公园及乌鲁双溪蒙央红毛猩猩保育工作的帖文，砂森林企业机构（SFC）澄清，该机构并未参与有关筹款活动。
-
-该机构发文告指出，SFC并未主办或经办相关筹款活动，也没有任何善款是代表该机构筹集。
-
-此外，该机构也未参与有关善款的筹集、管理、分配及发放工作。
-
-SFC强调，有关善款的管理及使用，完全由筹款活动的主办单位负责，并承担相应责任。
-
-该机构表示，虽然欢迎各界以实际行动支持野生动物保育工作，但所有筹款活动都必须秉持透明、诚信及问责原则。
-
-SFC也强调，任何筹款活动即使提及砂红毛猩猩保育工作或相关保育区，也不代表获得该机构支持或授权，更不意味着双方存在官方联系或合作关系。
-
-该机构严正看待任何不实声称SFC参与筹款活动的行为，并保留在必要时采取适当行动的权利。
-
-同时，民众受促在捐款前，先核实筹款主办单位的真实性，并了解筹款目的及善款用途，以免受误导。

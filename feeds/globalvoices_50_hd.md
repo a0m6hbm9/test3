@@ -36,7 +36,7 @@
 
 現在，全球之聲想邀請各位讀者，親眼來看看這場天災究竟對尼泊爾當地的居民帶來了什麼樣的影響。以下所有照片都是由作者本人 在 2026 年 10 月 7 日，拍攝於怒瓦闊特縣的 比德爾 市。
 
-<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2026/10/Tara-Devi-Tamang.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>Tara Devi Tamang 和其他人在怒瓦闊特縣比德爾市政府辦公室等待領取救濟物資和日用品（照片由作者提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2026/10/Tara-Devi-Tamang-1200x675.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>Tara Devi Tamang 和其他人在怒瓦闊特縣比德爾市政府辦公室等待領取救濟物資和日用品（照片由作者提供）</em></p>
 
 怒瓦闊特縣比德爾市／Tara Devi Tamang 和其他災民正在市政府的辦公室等待領取救濟物資和日常用品（照片由作者提供；經授權使用）
 
@@ -56,11 +56,11 @@
 
 怒瓦闊特縣比德爾市／破損的玻璃窗被用於緊急逃生的這張照片，引發各界關注（照片由作者提供；經授權使用）
 
-<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2026/10/Nothing-is-literally-left-.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>蕩然無存／怒瓦闊特縣比德爾市（照片由作者提供）</em></p>
+<div align="center"><img src="https://globalvoices.org/wp-content/uploads/2026/10/Nothing-is-literally-left--1200x675.webp"></div><p align="center"><em>蕩然無存／怒瓦闊特縣比德爾市（照片由作者提供）</em></p>
 
 怒瓦闊特縣比德爾市／災區的一處河畔，房屋已蕩然無存（照片由作者提供；經授權使用）
 
-<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2026/10/IMG_8586.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一頂安全帽孤零零地留在原地，騎士再也不見蹤影 / 怒瓦闊特縣比德爾市（照片由作者提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2026/10/IMG_8586-1200x675.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一頂安全帽孤零零地留在原地，騎士再也不見蹤影 / 怒瓦闊特縣比德爾市（照片由作者提供）</em></p>
 
 怒瓦闊特縣比德爾市／一頂安全帽孤零零地留在原地，等待主人（照片由作者提供；經授權使用）
 
@@ -826,7 +826,7 @@ Elena 說：「我從 2005 年開始就一直嘗試給自己申請〔身分〕�
 
 其中最為挑釁的，要算是 TikTok 匿名用戶 user74220974543408 所製作的一系列短片了；而這些煽動意味濃厚的短片，也為他帶來許多流量。我們可以從他的影片中看到：衣索比亞的地圖被踩在腳下、四周還圍繞著埃及國旗；它所使用的背景音樂，也明顯讓人感受到威脅。
 
-<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2024/09/Egypt-vs-Ethiopia-Screenshot_20240922_074502_TikTok.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2024/09/Egypt-vs-Ethiopia-Screenshot_20240922_074502_TikTok-280x600.jpg?w=1200&ssl=1&quality=75"></div>
 
 圖片截取自 user74220974543408 所發布的 TikTok 短片 （合理使用）
 
@@ -1770,7 +1770,7 @@ Firi Rahman：我現在還住在奴隸島。這個專案已經停了一陣子，
 
 人口外移之所以會發生，不外乎是出於幾個原因：工作機會、躲避徵召以及 宗派 暴力；而中東移民來到〔墨西哥〕，也帶來了他們的食物。《 塔可星球 》一書的作者──歷史學家 Jeffrey Pilcher──告訴我們：「早在三〇年代，就已經有供應沙威瑪的餐廳了。」
 
-<div align="center"><img src="https://i0.wp.com/globalvoicesonline.org/wp-content/uploads/2015/05/CROPshawarma.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A shawarma sandwich in Jerusalem. Swap in pork for lamb, and a tortilla for a pita, and you've got the Mexican classic, Taco al Pastor. Credit: Daniel Estrin. Published with PRI's permission</em></p>
+<div align="center"><img src="https://i0.wp.com/globalvoicesonline.org/wp-content/uploads/2015/05/CROPshawarma-800x450.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A shawarma sandwich in Jerusalem. Swap in pork for lamb, and a tortilla for a pita, and you've got the Mexican classic, Taco al Pastor. Credit: Daniel Estrin. Published with PRI's permission</em></p>
 
 這是耶路撒冷的沙威瑪三明治──只消將羊肉換成豬肉、將皮塔餅換成玉米餅，就成了墨西哥經典美食──醃豬肉塔可餅（圖片來自：Daniel Estrin／經 PRI 授權使用）
 
@@ -1968,7 +1968,7 @@ Our favorite fossils for #FossilFriday ! The Fighting #dinosaurs , protoceratops
 
 而這組化石的故事背後所揭露的，正是蒙古古生物學界所面臨到的最大挑戰：恐龍化石的走私行為──這組勇士特暴龍化石當初差點在 2012 年一場紐約的拍賣會上被賣掉，後來才在 2013 年被 歸還 給蒙古。而在 2016 年，更有超過 30 組化石是在美國的拍賣會上被找回來的；現如今，這些化石都各自被陳列在蒙古恐龍中央博物館的 不同展廳 之中。 據說 ，在當初被尋回的恐龍化石之中，有一組正是由好萊塢演員 尼可拉斯凱吉 所買下的。
 
-<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2023/07/1690445180345.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2023/07/1690445180345-scaled.jpg?w=1200&ssl=1&quality=75"></div>
 
 勇士特暴龍 化石／烏蘭巴托蒙古恐龍中央博物館（照片由作者提供／經授權使用）
 
@@ -2418,7 +2418,7 @@ Omer Faruk 叔叔曾經在卡赫拉曼馬拉什這裡擔任過宗教領袖。我
 
 透過一場「命案導覽」來探討「生命意義」、認識「香港現狀」。
 
-<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2019/01/2800345688_f802bee3e6_b.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/globalvoices.org/wp-content/uploads/2019/01/2800345688_f802bee3e6_b-800x532.jpg?w=1200&ssl=1&quality=75"></div>
 
 香港油麻地廟街（照片：David Yan／CC BY 2.0）
 

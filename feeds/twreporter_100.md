@@ -1270,7 +1270,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 <div align="center"><img src="https://www.twreporter.org/images/logo/logo-header-white.release.svg"></div><p align="center"><em>The Reporter Logo</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261222153755-d01043884dee4b24fabebdadd487f731-mobile.png?w=800&ssl=1&quality=35"></div>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261222153755-d01043884dee4b24fabebdadd487f731-mobile.png?w=800&ssl=1&quality=30"></div>
 
 <div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261222153720-de339d41620ef6185ad5522639c48146-mobile.png?w=800&ssl=1&quality=75"></div>
 
@@ -1288,7 +1288,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 <div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261222154001-7481bf467dfd6b36637d6a50411eae54-mobile.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261222154009-0858fd9209c98c8a0f044c105e8d1f53-mobile.jpg?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261222154009-0858fd9209c98c8a0f044c105e8d1f53-mobile.jpg?w=800&ssl=1&quality=60"></div>
 
 <div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261222154018-0fa3fd29fe234f4a8c1b7c9eee77e7e8-mobile.jpg?w=800&ssl=1&quality=50"></div>
 
@@ -1306,7 +1306,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 <div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261222154132-d3d55a49428436b89964f1cd951c0ec7-mobile.jpg?w=800&ssl=1&quality=35"></div>
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261222154142-45240e032f0eaa8b9343cddf6a1cac43-mobile.jpg?w=800&ssl=1&quality=35"></div>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261222154142-45240e032f0eaa8b9343cddf6a1cac43-mobile.jpg?w=800&ssl=1&quality=30"></div>
 
 <div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261222154151-aeeef8c2eeb4f897cd57c5fb2d226884-mobile.jpg?w=800&ssl=1&quality=40"></div>
 
@@ -2320,7 +2320,7 @@ VR看似取消了景框與距離，看似讓人擺脫取景、丈量、占有世
 
 西班牙藝術家Carlos del Rio為這次攝影節做了一本菜單，詳細介紹這些影像是如何被「料理」，這份西班牙風味的品嚐菜單（Tasting menu）完整包含了前菜麵包、冷湯、醃漬泡菜、串燒主餐與烤蔬菜、主廚特調辣醬以及甜點，最後還幽默地加上了一行攝影節的調酒搭配建議，備註：「為您隨時補充水分」。
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261111111849-61dc9148ac102cc7c8a206dc6a10cd59-mobile.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>西班牙藝術家Carlos del Rio的《Good Gravy!》系列作品局部，透過料理與發酵等方式處理底片，使原本的森林景觀產生斑駁的色彩與紋理。（攝影／鄭宇辰）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261111111849-61dc9148ac102cc7c8a206dc6a10cd59-mobile.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>西班牙藝術家Carlos del Rio的《Good Gravy!》系列作品局部，透過料理與發酵等方式處理底片，使原本的森林景觀產生斑駁的色彩與紋理。（攝影／鄭宇辰）</em></p>
 
 <div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261111114743-a3b7c23a279054a6309a8d99da75431b-mobile.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>西班牙藝術家Carlos del Rio的《Good Gravy!》系列作品局部，經過料理與化學反應處理的底片，呈現出鮮豔的色彩、流動紋理與斑駁痕跡。（攝影／劉千鈺）</em></p>
 
