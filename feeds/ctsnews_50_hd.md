@@ -1,29 +1,20 @@
-<<<<<<< HEAD
-### 求職詐騙囚禁泰3孤島　240人遭斷糧虐打幸獲救
-=======
-### 年末演唱會手舉不起來？小心「追星肩」找上門　就醫警訊一次看 - 生活
+### C羅持續追逐「千球」里程碑　超級盃進攻欲望強 - 運動
 
-*2026-12-24 10:50｜華視新聞網*
+*2026-12-24 11:50｜華視新聞網*
 
-年末演唱會手舉不起來？小心「追星肩」找上門 就醫警訊一次看
+C羅持續追逐「千球」里程碑 超級盃進攻欲望強
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/44/04/56/56/4404565684f48ef7a5690bf67ae132d5.webp"></div><p align="center"><em>示意圖/取自pexels</em></p>
+足球動態！葡萄牙足球巨星C羅在今天(24日)雙喜臨門！他先是跟著艾納斯隊，一起闖進沙烏地超級盃的決賽。同時在下半場第72分鐘，在對方禁區內製造犯規，爭取到12碼罰球後，親自操刀成功破門，不只進帳生涯第992顆進球，離「1千球里程碑」更近一步；還跟著球隊一起奪冠，捧起個人第38座冠軍。
 
-12月適逢歲末演唱會高峰，不少歌迷為了捕捉偶像風采與璀璨煙火，數小時雙手輪番高舉應援手燈或手機錄影，隔天卻發現肩膀劇痛、手臂舉不起來，甚至連穿脫衣服、洗頭都困難。對此，台北市立聯合醫院中興院區骨科主治醫師李智堯就提醒，這類俗稱「追星肩」的急性肩痛，背後常見的元兇正是「肩峰下夾擠症候群」與「旋轉肌袖肌腱炎」。
+頂尖運動員，可以在追逐個人紀錄、挑戰極限時，同時拉抬團隊士氣！這位葡萄牙巨星Cristiano Ronaldo，就做了最好的詮釋。艾納斯隊，在沙烏地超級盃決賽對決阿爾阿里，C羅想辦法角逐千顆進球里程碑，進攻欲望非常強烈。
 
-李智堯指出，人體肩關節的活動度極大，但穩定度高度仰賴深層的「旋轉肌袖」肌群來維持。當手臂高舉超過90度（高於肩膀水平）時，肩關節上方的肩峰骨頭與下方肱骨頭之間的空間會瞬間變窄。若此時手上又握著手機或應援手燈，長時間維持高舉姿勢或大幅度反覆揮舞，夾在兩塊骨頭之間的棘上肌肌腱與肩峰下滑囊就會不斷遭受擠壓與摩擦，進而引發急性發炎、腫脹甚至微細撕裂傷。
+他在第46分鐘連續兩次射門，一次被門將逮個正著、一次直接踢飛，讓羅大哥超級懊惱，不過在半場結束，艾納斯因為Rakan Al Ghamdi，在第9分鐘先馳得點，有1球領先。
 
-此外，李智堯也指出，12月底跨年活動多在戶外舉行，夜間氣溫偏低，冷風直吹容易導致肩頸周邊血管收縮、肌肉與肌腱延展性下降。在缺乏暖身且局部冰冷的情況下突然劇烈揮手，更容易讓原本緊繃的肌腱拉傷。
+只是阿爾阿里沒有輕易退讓，下半場Ivan Toney操刀12碼命中，1比1追平！於是又到了「羅大哥」拯救世界的時候，他在禁區內製造對方犯規，也爭取到12碼罰球的機會。瞄準球門的正中間，又來當英雄！
 
-而許多人在活動後出現肩膀痠痛、手抬不高，常直覺以為是「五十肩」或單純肌肉痠痛，便自行前往按摩推拿，用力甩手想把筋「拉開」。對此，李智堯強調，若本身已是旋轉肌袖發炎或部分撕裂，過度拉扯或大力推拿不僅無法舒緩，反而會加劇肌腱磨損，導致撕裂傷口擴大。
+Cristiano Ronaldo冷靜破門，幫助艾納斯2比1超前，生涯進球數來到992顆！他在第77分鐘功成身退後，隊友們繼續增添保險，Sadio Mane再補上一腳、攻進第3球，艾納斯隊3比1獲勝，Ronaldo也收穫個人生涯第38座冠軍。
 
-針對急性期不適，李智堯建議，若肩膀有明顯紅、腫、熱、痛，應在48小時內先採冰敷（每次約15分鐘）並充分休息。若休息3至5天症狀仍未改善，或出現以下警訊，應儘速至骨科門診評估，包含晚上睡覺翻身壓到患側，肩膀會劇痛驚醒；如側舉至60度至120度之間出現明顯疼痛；或者拿水杯、吹頭髮或扣內衣時感覺手臂使不上力。
-
-李智堯表示，門診會透過理學檢查與影像學檢查精準判斷肌腱受損程度。多數輕中度發炎可透過口服抗發炎藥物、物理治療或影像導引局部注射獲得良好緩解；若檢查發現已有嚴重旋轉肌袖撕裂或頑固性骨刺夾擠，則可評估以微創肩關節鏡手術進行修補與減壓，傷口小且能有效恢復肩關節功能。
-
-李智堯也整理了「護肩三招」，包含揮舞應援手燈時，手肘盡量微彎、高度控制在「胸前至視線水平（低於90度）」，減少手臂長時間高舉過頭造成的肩峰夾擠；高舉手機錄影建議每5至10分鐘就放下休息或換手操作；趁著歌手換場、串場談話時，順勢放下手臂做幾次輕柔的聳肩與肩胛骨後收動作，促進血液循環。
-
-最後則是若要前往戶外跨年，務必配戴圍巾或穿著高領衣物保護肩頸，並於開唱前可先做1至2分鐘的雙肩畫圓與擴胸暖身，讓肌肉進入備戰狀態再開始應援。提醒大家，追星與跨年是年度開心的回憶，切勿因一時興起過度透支關節。
+過去始終無緣沙烏地超級盃的C羅，如今終於首度捧起這項賽事金盃，距離個人的「千球大關」也更近一步，可說是雙喜臨門。
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/9gwIr50HYFw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -33,166 +24,13 @@
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/rvBzonlNe_w/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/14/1b/e4/1a/141be41ab8403a27b26033911578114b.webp"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112957.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/ee/46/59/39/ee465939d6aa4d8dd437f3e417c08cee.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610283094874.jpg"></div>
-
-標籤：肌肉、醫師、演唱會、跨年、肩膀、年末
-
-
----
-### 山西化工廠突發爆炸！　5工人失聯　1人受傷 - 國際
-
-*2026-12-24 10:50｜華視新聞網*
-
-山西化工廠突發爆炸！ 5工人失聯 1人受傷
-
-昨(23)日晚上10點多，中國山西一處化工廠發生爆炸，造成五名工人失聯、一名工人受輕傷。
-
-震耳欲聾的爆炸聲響打破夜晚寧靜，畫面中可以看到大片白光閃現，接著燃起熊熊橘紅色大火，附近居民家中天花板被震出碎片，現場更是一片混亂。目前現場滅火跟救援行動還在持續中，事故原因還在進一步調查。
-
-[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
-
-避開勞動節示威爭議 法國2027年總統大選提前一週登場
-
-中國山西太原住商混合大樓火災 致14死25傷
-
-湖口工廠爆炸！2台籍員工失聯 今尋獲1遺體「嚴重碳化」身份待確認
-
-川普改口稱「晶片都來自台灣」 再提台積電「魏哲家掌握近100%市場」
-
-川普簽署近1.4兆美元農業法案 食品援助制度暫緩改革
-
-美中同意貿易休戰延長6個月 美財長：到明年7/10
-
-面對中國脅迫不退縮 比利時漫畫家：噤聲是民主警訊
-
-勇消浴火救命！ 風吹熱氣.水線阻火煙 男死裡逃生
-
-聯合國81年來首位女掌門 波拉德接棒救火從幕後走向台前
-
-南韓SK集團會長離婚案定讞 需支付9440億韓元
-
-俄耶誕停火前轟炸基輔總部 紅十字會譴責違反國際法
-
-彰濱化工廠大火困1人 雲梯車挺進殘壁驚險救援
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/9gwIr50HYFw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/doiYYqmwwiY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/K94l5UWnIJA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/rvBzonlNe_w/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/bf/03/ef/25/bf03ef251a389127b4ab61a54710bb7e.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611093099173.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611053097601.jpg"></div>
-
-標籤：化工廠、爆炸、失聯、山西
-
-
----
-### 殺警案逃死遭轟「實質廢死」　司法院駁：憲判8號後仍有5案判死 - 政治
-
-*2026-12-24 10:50｜華視新聞網*
-
-殺警案逃死遭轟「實質廢死」 司法院駁：憲判8號後仍有5案判死
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/d2/5d/e7/37/d25de73742b354a906e656c516cd71f7.webp"></div><p align="center"><em>(圖/資料照片)</em></p>
-
-台南殺警案凶嫌林信吾二審判決改判無期徒刑，引發軒然大波，而憲法法庭113年憲判8號也被指為「實質廢死」。對此，司法院今(24)日指出，113年9月20日憲判8宣告死刑有條件合憲後，仍有5案宣告死刑，並無所謂「實質廢死」。
-
-立法院內政委員會今邀內政部、法務部、司法院等相關部會，就「台灣高等法院台南分院112年度矚上重訴字第1號改判無期徒刑之判決對警察執法尊嚴及基層員警士氣之影響，暨員警生命安全保障機制與員額之策進作為」進行專案報告。
-
-司法院於書面報告中指出，113年9月20日憲判8號宣告後，各級法院依最嚴密的正當法律程序，審酌個案犯罪情節與量刑事由，仍有5案宣告死刑，並無所謂「實質廢死」。
-
-這5案包括2024年5月間的三重祖孫三代滅門慘案，凶手為女婿張泓毅，一、二審均遭判處死刑；2024年9月毒駕女子陳嘉瑩拒檢並拖行派出所所長劉宗鑫，導致他撞擊護欄殉職，陳女一審判處死刑，上訴二審審理中；2024年至2025年間連環殺害並分屍3名婦人的張介宗，國民法官一審判處他3個死刑；2025年因毒品交易糾紛而虐殺並埋屍，主嫌鄭仁雄一審判死刑；2022年間持槍闖入南投「康建生技」釀4死1重傷的前員工李鴻淵，一審、二審、以及更審都判3個死刑，全案上訴到最高法院。
-
-司法院也表示，深切體認被害人與家屬所受的傷痛，將持續督促各法院落實被害人權益保障，包括針對審理中之一般被害人保護規定，法院應保護被害人及其家屬之隱私，並適當隔離被害人與被告、旁聽人，且一定親屬、專業人士或被害人信賴之人，經被害人同意後，亦得陪同在場，以強化被害人之訴訟主體性，維護其尊嚴與需求。
-
-對於被害人訴訟參與之程序上權利，如被害人或其家屬依法聲請訴訟參與，並經法院裁定准許者，訴訟參與人即有選任或獲法院指定代理人、卷證資訊獲知、期日受通知及到場、選定訴訟參與代表人、對準備程序事項、證據調查及科刑範圍表示意見等權利，而享有程序主體權。
-
-司法院也說明被害人資訊獲知之保障措施，法院會主動對被害人或其家屬寄發「犯罪被害人及告訴人訴訟權益告知書」、「犯罪被害人訴訟參與權益告知書」等資料，俾適時告知相關保護措施及得行使之權利；且特定案件之被害人或其家屬經具狀聲請，便可隨時於「被害人刑事訴訟資訊獲知平台」查詢案件進度、強制處分及裁判結果或受通知。又法院亦會依犯罪被害人權益保障法之規定，告知被害人或其家屬得申請法律扶助，或告知相關程序及權利。
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/9gwIr50HYFw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/doiYYqmwwiY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/K94l5UWnIJA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/rvBzonlNe_w/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114729.jpg"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/eb/89/36/22/eb8936225f36cfedf15d5806ece62058.webp"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/25/88/6a/ae/25886aaed0f2255d8dab55c06e589219.webp"></div>
-
-標籤：死刑、司法院、殺警案、廢死
-
-
----
-### 南韓SK集團會長離婚案定讞　需支付9440億韓元 - 國際
-
-*2026-12-24 10:45｜華視新聞網*
-
-南韓SK集團會長離婚案定讞 需支付9440億韓元
-
-南韓SK集團會長崔泰源，與元配盧素英，也就是南韓前總統盧泰愚的女兒，兩人是離婚財產分割官司，歷經9年多司法攻防，終於有結果。南韓大法院，在今天稍早駁回崔泰源的上訴，正式判決，他必須以現金方式支付9440億韓元，等於新台幣230億元的財產分割金，給元配盧素英。
-
-兩人在1988年9月結婚，一共育有2女1子。不過，兩人婚姻關係2015年起宣告破滅，崔泰源在2017年提出離婚調解申請，雙方隨後展開漫長訴訟，龐大的財產分配，讓雙方僵持不下，雙方拉扯九年多，這場豪門婚姻訴訟，終於在今天畫下句點。
-
-[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
-
-聯合國81年來首位女掌門 波拉德接棒救火從幕後走向台前
-
-面對中國脅迫不退縮 比利時漫畫家：噤聲是民主警訊
-
-看好需求強勁成長 SK會長承諾光州晶片廠儘速動工
-
-巴西南部暴雨釀洪災2死逾430人撤離 伊泰普水壩大洩洪
-
-俄耶誕停火前轟炸基輔總部 紅十字會譴責違反國際法
-
-川普改口稱「晶片都來自台灣」 再提台積電「魏哲家掌握近100%市場」
-
-美中同意貿易休戰延長6個月 美財長：到明年7/10
-
-秘魯山崩已54死！ 洪災.高溫襲 全國進入緊急狀態
-
-聯合國秘書長接班陷僵 波拉德暫代領導人至明年2月底
-
-川普簽署近1.4兆美元農業法案 食品援助制度暫緩改革
-
-報復美國晶片法案 中國考慮擴大稀土出口限制
-
-避開勞動節示威爭議 法國2027年總統大選提前一週登場
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/9gwIr50HYFw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/doiYYqmwwiY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/K94l5UWnIJA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/rvBzonlNe_w/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/25/88/6a/ae/25886aaed0f2255d8dab55c06e589219.webp"></div>
-
-才宣布退出國民黨！基隆藍敏煌將參選議長 再曝「藍營人選早內定」
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/97/17/7d/4d/97177d4d1184e798e8d49e0a7aaf3958.webp"></div>
-
-標籤：離婚、SK集團、崔泰源、盧素英
+標籤：足球、C羅、超級盃、SNTV
 
 
 ---
 ### 求職詐騙囚禁泰3孤島　240人遭斷糧虐打幸獲救 - 國際
->>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 *2026-12-23 21:45｜華視新聞網*
 
@@ -218,15 +56,17 @@ CNN記者蒙哥馬利說：「當局指出，獲救的240人目前正在泰國�
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/rvBzonlNe_w/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612233115241.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612233115241.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115234.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115234.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612233115238.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612233115238.jpg"></div>
 
 標籤：詐騙、泰國、囚禁
 
-### 運動精英獎年度盛會　陳念琴紅禮服出席驚艷全場
+
+---
+### 運動精英獎年度盛會　陳念琴紅禮服出席驚艷全場 - 運動
 
 *2026-12-23 20:40｜華視新聞網*
 
@@ -254,13 +94,15 @@ CNN記者蒙哥馬利說：「當局指出，獲救的240人目前正在泰國�
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/rvBzonlNe_w/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612233115177.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612233115177.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612233115160.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612233115160.jpg"></div>
 
 標籤：運動精英獎、林郁婷、陳念琴、傅兆玄
 
-### 秦慧珠開箱蔣萬安桌前電腦　揭幕僚提示內容
+
+---
+### 秦慧珠開箱蔣萬安桌前電腦　揭幕僚提示內容 - 政治
 
 *2026-12-23 19:50｜華視新聞網*
 
@@ -278,19 +120,29 @@ CNN記者蒙哥馬利說：「當局指出，獲救的240人目前正在泰國�
 
 台北市議員游淑慧說：「透過螢幕呈現給市長，才不用說一直說有同仁上去幫忙，去補充背景。」相較之下電腦還沒普及前時任市長馬英九，當時還靠幕僚遞上小紙條到了2002年桌面上出現了電腦，從提示螢幕蔣萬安桌上還出現平板電腦，市長備詢工具一路升級幕僚支援也越來越即時。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F8b%2F53%2F96%2F97%2F8b5396977a4d90cf526e62bf17aba1ee.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/9gwIr50HYFw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612043108562.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/doiYYqmwwiY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612043108470.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/K94l5UWnIJA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/rvBzonlNe_w/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/8b/53/96/97/8b5396977a4d90cf526e62bf17aba1ee.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612043108562.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612043108470.jpg"></div>
 
 標籤：電腦、秦慧珠、蔣萬安
 
-### 警車「鳴笛闖紅燈」撞死男大生　母崩潰怒控警「完全沒煞車」：下地獄
+
+---
+### 警車「鳴笛闖紅燈」撞死男大生　母崩潰怒控警「完全沒煞車」：下地獄 - 社會
 
 *2026-12-23 16:05｜華視新聞網*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F60%2F01%2Fc9%2F57%2F6001c957a078371e9c7104604698db97.webp&q=75"></div><p align="center"><em>警車「鳴笛闖紅燈」撞死男大生 母崩潰怒控警「完全沒煞車」：下地獄</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/60/01/c9/57/6001c957a078371e9c7104604698db97.webp"></div><p align="center"><em>警車「鳴笛闖紅燈」撞死男大生 母崩潰怒控警「完全沒煞車」：下地獄</em></p>
 
 新北市三重警分局1輛巡邏車昨(22)晚前往支援途中，鳴笛闖紅燈穿越光復路一段與興德路口時，與綠燈直行的21歲江姓騎士發生碰撞，江男傷重送醫不治。江男母親今(23)日下午到殯儀館相驗，江母悲痛控訴警察為了處理情侶吵架而鳴笛、闖紅燈，「開得飛快完全不煞車，就把我兒子撞死了！我要負責的人負責，下地獄的人下地獄。」
 
@@ -310,27 +162,29 @@ CNN記者蒙哥馬利說：「當局指出，獲救的240人目前正在泰國�
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/rvBzonlNe_w/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611283106191.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611283106191.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115085.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115085.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612233115079.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612233115079.jpg"></div>
 
 標籤：死亡、車禍、闖紅燈、家屬、警車
 
-### 三重警車趕支援「鳴笛闖紅燈」　21歲騎士撞上傷重不治
+
+---
+### 三重警車趕支援「鳴笛闖紅燈」　21歲騎士撞上傷重不治 - 社會
 
 *2026-12-23 09:50｜華視新聞網*
 
 三重警車趕支援「鳴笛闖紅燈」 21歲騎士撞上傷重不治
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F18%2Fe5%2F54%2F71%2F18e5547137c9c553d933d1fcf103441e.webp&q=75"></div><p align="center"><em>(圖/資料照片)</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/18/e5/54/71/18e5547137c9c553d933d1fcf103441e.webp"></div><p align="center"><em>(圖/資料照片)</em></p>
 
 新北市三重分局二重派出所巡邏車昨（22）日晚間11時許前往支援途中，行經光復路一段與興德路口時，與21歲江姓男大生騎乘的機車發生碰撞，江男傷重送醫不治。經初步了解，巡邏車駕駛27歲詹姓員警酒測值為0，途中均依規定開啟警示燈及鳴放警鳴器，詳細肇事原因及責任歸屬，警方將配合檢察官調查釐清。
 
 事發在22日晚間11點54分，三重分局二重派出所巡邏車前往支援途中，行經光復路一段與興德路口發生交通事故。從監視器畫面可以看到，當時警車有開啟警示燈並鳴放警鳴器，當下紅燈穿越路口時，21歲江姓男大生騎乘機車自左側駛來，雙方閃避不及猛烈相撞，機車車頭幾乎全毀，江男不幸傷重不治。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4f%2F3b%2F7b%2Ffd%2F4f3b7bfd38ff81241ea88bb8fa239816.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/4f/3b/7b/fd/4f3b7bfd38ff81241ea88bb8fa239816.webp"></div>
 
 三重分局深表遺憾與哀痛，經初步了解，巡邏車駕駛詹姓員警當時接獲通報前往支援，途中均依規定開啟警示燈及鳴放警鳴器。交通分隊已完成現場勘查與採證，駕駛員警酒測值為0。三重分局強調，全案將秉持客觀、公正立場，全力配合檢察官調查，釐清事故原因及相關責任。
 
@@ -344,25 +198,27 @@ CNN記者蒙哥馬利說：「當局指出，獲救的240人目前正在泰國�
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/rvBzonlNe_w/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115308.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115308.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115307.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115307.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F5c%2F28%2F0a%2F7e%2F5c280a7e9f6d6afb38869bc8cd1a47b0.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/5c/28/0a/7e/5c280a7e9f6d6afb38869bc8cd1a47b0.webp"></div>
 
 標籤：車禍、警車、騎士
 
-### 捷運動物園站地下停車場　12月31日晚間7點後結束營運
+
+---
+### 捷運動物園站地下停車場　12月31日晚間7點後結束營運 - 生活
 
 *2026-12-23 11:15｜華視新聞網*
 
 捷運動物園站地下停車場 12月31日晚間7點後結束營運
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fd2%2F16%2Fb6%2F1b%2Fd216b61ba89bf009cb95ef2385966dc1.webp&q=75"></div><p align="center"><em>圖 / 北市動物園</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/d2/16/b6/1b/d216b61ba89bf009cb95ef2385966dc1.webp"></div><p align="center"><em>圖 / 北市動物園</em></p>
 
 台北市立動物園今（23）日表示，為配合捷運環狀線南環段 Y01 站及「生態主題園區及周邊停車場 BOT/OT 案」開發案的地下共構工程，位於該基地的「捷運動物園站地下停車場」 將於 2026 年 12 月 31 日晚間 7 點後 正式關閉並停止營運，以全面封閉基地進行地下共構工程施工。園方提醒，開車前來動物園的遊客們，請利用動物園站堤外停車場及捷運木柵機廠停車場，更鼓勵遊客們選擇便利、環境友善的綠色交通，搭乘捷運、公車前來動物園。 圖 / 北市動物園
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb4%2Fd3%2F96%2Fdc%2Fb4d396dcbbe59b3133df30cb7e270a00.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/b4/d3/96/dc/b4d396dcbbe59b3133df30cb7e270a00.webp"></div>
 
 動物園指出，原鄰近台北市立動物園的「園外服務中心（Zoo Mall）」於 2014 年停用拆除後，闢為保育公園及水舞廣場等公園綠地，其地下一、二層停車場仍由委託單位營運持續對外提供停車服務。今為配合捷運環狀線南環段 Y01 站及台北市政府推動該基地的「生態主題園區及周邊停車場 BOT/OT案」開發案的地下共構工程，需全面封閉基地進行下構施工，因此原位於基地內的「捷運動物園站地下停車場」（位於文山區新光路二段28號）委外廠商將自 2026 年 12 月 31 日夜間 7 點正式結束營業並於同日清空停車場不再開放。
 
@@ -382,21 +238,23 @@ CNN記者蒙哥馬利說：「當局指出，獲救的240人目前正在泰國�
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/rvBzonlNe_w/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc1%2Fd6%2F91%2Ffa%2Fc1d691facc5d10871b29848439f8e5d4.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/c1/d6/91/fa/c1d691facc5d10871b29848439f8e5d4.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fe2%2F20%2F5e%2F7b%2Fe2205e7bc837dd62b6a12d5198f30d6b.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/e2/20/5e/7b/e2205e7bc837dd62b6a12d5198f30d6b.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fdd%2F2f%2F15%2F82%2Fdd2f158225c09de6ab81335a260f02df.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/dd/2f/15/82/dd2f158225c09de6ab81335a260f02df.webp"></div>
 
 標籤：動物園、台北、停車場、北市動物園
 
-### 週五全台氣溫驟降　元旦還有一波冷空氣「北部恐有雨」
+
+---
+### 週五全台氣溫驟降　元旦還有一波冷空氣「北部恐有雨」 - 氣象
 
 *2026-12-23 11:50｜華視新聞網*
 
 週五全台氣溫驟降 元旦還有一波冷空氣「北部恐有雨」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F01%2F18%2F80%2F9b%2F0118809b851f6f9f44f1352f779e75b6.webp&q=75"></div><p align="center"><em>(圖/氣象署)</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/01/18/80/9b/0118809b851f6f9f44f1352f779e75b6.webp"></div><p align="center"><em>(圖/氣象署)</em></p>
 
 本週五(25日)首波強烈大陸冷氣團南下，有機會達到寒流等級，中央氣象署表示，最冷時段落在週六(26日)晚間到週日(27日)清晨，全台各地都有可能降到10度低溫。這波冷空氣預計影響到下週一(28日)清晨，到了31日至元旦預估有另一波冷空氣報到。
 
@@ -406,7 +264,7 @@ CNN記者蒙哥馬利說：「當局指出，獲救的240人目前正在泰國�
 
 到了下週一強烈大陸冷氣團或寒流減弱，各地早晚天氣仍寒冷，白天起氣溫回升。而環境持續轉乾，各地大多為多雲到晴。不過到了下週四(31日)至明年1月1日，將有另一波冷空氣南下，北部、東北部及東部天氣轉涼；北部、東半部地區及恆春半島有局部短暫雨，其他地區為多雲到晴。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F89%2F46%2F9c%2F1b%2F89469c1b85cf18356428d5ad614c1050.webp&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/89/46/9c/1b/89469c1b85cf18356428d5ad614c1050.webp"></div>
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/9gwIr50HYFw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -416,21 +274,177 @@ CNN記者蒙哥馬利說：「當局指出，獲救的240人目前正在泰國�
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/rvBzonlNe_w/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F85%2F89%2F34%2F01%2F8589340148d3db4362077ef5fedefdef.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/85/89/34/01/8589340148d3db4362077ef5fedefdef.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F83%2F25%2Fe3%2F9f%2F8325e39fce6abf6ce6541a386a74c799.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/83/25/e3/9f/8325e39fce6abf6ce6541a386a74c799.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fab%2Fdc%2F5e%2Fbe%2Fabdc5ebed0a2882cf2c6714e5dcdb831.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/ab/dc/5e/be/abdc5ebed0a2882cf2c6714e5dcdb831.webp"></div>
 
 標籤：寒流、跨年、天氣、冷氣團、降溫、氣象
 
-<<<<<<< HEAD
-### 季節限定天丼！　當季海味「廣島牡蠣」成碗中主角
-=======
+
+---
+### 中國傳「不明疫情」?　醫院人爆滿畫面曝光！羅一鈞澄清了：流行疾病高峰 - 生活
+
+*2026-12-24 11:40｜華視新聞網*
+
+中國傳「不明疫情」? 醫院人爆滿畫面曝光！羅一鈞澄清了：流行疾病高峰
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/10/b1/a8/bd/10b1a8bdb03a99b49c644dc5ab6eaa8f.webp"></div><p align="center"><em>圖/翻攝threads</em></p>
+
+近期社群平台流傳多支影片，據稱中國山東青島、天津等地多家醫院人滿為患，引發外界關注，甚至有人將此與新疆爆發的中東呼吸症候群冠狀病毒感染症（MERS）疫情連結，進一步延伸出「不明疫情」擴散的疑慮。對此，疾管署長羅一鈞今（24）日表示，中國目前正值呼吸道疫情高峰，其中以A型流感H1N1為主，占比達4成，並非出現不明新興病毒。
+
+羅一鈞指出，根據監測資料，中國北方省份的呼吸道疫情明顯高於南方，其中引發就醫潮的主要病原體以A型流感H1N1為主，占比高達4成，其次則是人類間質肺炎病毒（hMPV）、鼻病毒、副流感病毒及呼吸道融合病毒（RSV）等常見呼吸道病原體，並非出現新興不明病毒。
+
+至於新疆MERS疫情狀況，羅一鈞表示，根據掌握的資料，目前僅在新疆通報3例確診，其他省份尚未發現病例，經過病毒基因序列比對，新疆個案病毒與哈薩克駱駝疫情病毒極為相似，當地衛生單位也已追蹤300多名接觸者，至今未發現感染，顯示病毒的人傳人能力並未提高。
+
+羅一鈞也引述國際流行病學數據，指出依據國際文獻，MERS在社區傳播的基本傳染數(R0值)僅約0.2至0.8，引發大規模疫情的可能性極低，包括世界衛生組織(WHO)、歐盟及日本等國際衛生單位也已陸續公布風險評估報告，認定MERS傳播至流行區以外國家的風險為「低」，請國人放心，無須過度恐慌。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/9gwIr50HYFw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/doiYYqmwwiY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/K94l5UWnIJA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/rvBzonlNe_w/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612223114812.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115358.jpg"></div>
+
+標籤：醫院、中國、網路、病毒、新疆、疾管署、MERS
+
+
+---
+### 勞力士名錶「金皮蛋」90萬起標！　彰化分署1/5拍賣、開放現場賞錶 - 生活
+
+*2026-12-24 11:40｜華視新聞網*
+
+勞力士名錶「金皮蛋」90萬起標！ 彰化分署1/5拍賣、開放現場賞錶
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/04/d0/0b/d4/04d00bd477837fe263d3ac5f6560dc57.webp"></div><p align="center"><em>(圖/翻攝自 法務部行政執行署彰化分署)</em></p>
+
+法務部行政執行署彰化分署受台灣彰化地方檢察署囑託，辦理檢察囑託扣押物變價，將於明年1月5日上午 10 時，在彰化縣警察局一樓中庭公開拍賣勞力士(ROLEX)俗稱「金皮蛋」手錶 1 只，起標價為新台幣 90 萬元，歡迎喜愛名錶及有意收藏的民眾把握機會，踴躍到場競標。
+
+彰化分署表示，這顆「金皮蛋」可不是餐桌上的佳餚，而是網路瘋傳的名錶愛好者熱門錶款。此次拍賣除手錶本體外，另附有錶盒、保證書、保證卡及備用錶帶等，拍定後將一併移轉予拍定人。為讓有意應買的民眾有充分時間欣賞及檢視手錶，當日上午 9 時至 10 時特別開放現場賞錶，民眾有機會近距離一睹「金皮蛋」的廬山真面目。
+
+彰化分署說明，本次拍賣採現場公開競(喊)價方式辦理，上午 9 時 30 分起受理競買登記，10 時整正式開拍。起標價為 90 萬元，保證金為 50 萬元，另定有底價。彰化分署特別提醒，起標價並非底價，現場出價最高者，經公開高呼三次後仍無人出更高價，且出價超過底價，始得拍定。因此，想將「金皮蛋」帶回家的民眾，除了眼光要準，更要掌握出價時機。
+
+彰化分署表示，透過檢察機關與行政執行機關的專業分工，辦理偵查中扣押物變價，除有助於維護扣押物之經濟價值，亦能減少長期保管所衍生的負擔。彰化分署提醒，拍賣標的以現場實物為準，分署不負物之瑕疵擔保責任，民眾應於競標前自行確認手錶及相關配件之現況，詳細應買資格、繳款方式及注意事項，請參閱拍賣公告。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/9gwIr50HYFw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/doiYYqmwwiY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/K94l5UWnIJA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/rvBzonlNe_w/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/3f/f0/04/80/3ff00480c95d287e5e0ab7d0b8fafdf9.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612243115347.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115331.jpg"></div>
+
+標籤：拍賣、彰化、手錶、勞力士
+
+
+---
+### 新年第一站衝樂園！　觀光署曝各樂園元旦連假優惠及活動 - 生活
+
+*2026-12-24 11:23｜華視新聞網*
+
+新年第一站衝樂園！ 觀光署曝各樂園元旦連假優惠及活動
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/89/45/6b/e6/89456be6813f52ca38c84a6c5a50e2a3.webp"></div><p align="center"><em>綠舞莊園購買指定專案，即贈一份牧草。圖 / 觀光署</em></p>
+
+交通部觀光署今（24）日表示，2027年元旦連續假期（1月1日至1月3日）將至，全台主題樂園紛紛推出迎新活動與優惠方案，結合跨年盛事、IP主題聯名、公益捐發票與生態體驗，讓民眾在新的一年開頭就能玩得盡興又省荷包。無論是想在煙火與燈光秀中跨年倒數、體驗限定主題設施，或是揪家人朋友一同出遊，都能找到專屬的迎新好康。
+
+觀光署指出，新年開春的第一波出遊優惠，各大園區各自端出創意亮點。六福村主題遊樂園在1月1日至1月3日推出「2027新年幸運碼$599」，只要本人身分證字號符合「2027」任一碼即享599元優惠；小人國主題樂園則於連假期間推出公益優惠，現場捐出2026年11至12月紙本發票3張，即可以333元優惠價購買原價1,050元的入園門票；雲仙樂園針對1月1日元旦當天生日者提供免費入園，同行者票價250元；綠舞莊園日式主題遊樂區在12月1日至1月3日期間，購買「綠舞樂遊趣599專案」並選擇手刷抹茶體驗，即贈一份牧草體驗餵食萌寵，12月31日至1月3日更針對1月1日出生的元旦寶寶推出免費入園禮遇。 六福村中央廣場設置SNOOPY與朋友主題場景，邀遊客合影留念。圖 / 觀光署 小人國主題樂園推出2026聖誕閃閃閃活動。圖 / 觀光署
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/4d/fc/68/35/4dfc683521fc1a56acf8de6d1df5c960.webp"></div><p align="center"><em>六福村中央廣場設置SNOOPY與朋友主題場景，邀遊客合影留念。圖 / 觀光署</em></p>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/1d/51/62/62/1d51626273d530d8cc96731b1fc4b32d.webp"></div><p align="center"><em>小人國主題樂園推出2026聖誕閃閃閃活動。圖 / 觀光署</em></p>
+
+觀光署提到，跨年倒數與主題活動同樣精采吸睛。劍湖山世界於12月31日推出「名偵探柯南」主題無人機燈光展演，並搭配摩天輪跨年煙火帶來888秒跨年大秀；1月1日至1月31日則推出全日暢玩699元/人，含期間限定名偵探柯南主題樂園的摩天輪主題車廂搭乘與高空解謎，當月壽星399元/人、當日壽星199元/人並加贈壽星專屬生日徽章。 劍湖山世界推「名偵探柯南」無人機燈光展演，摩天輪跨年煙火秀。圖 / 觀光署
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/14/04/d2/a8/1404d2a8a3b3a17343eec9bdc36d7510.webp"></div><p align="center"><em>劍湖山世界推「名偵探柯南」無人機燈光展演，摩天輪跨年煙火秀。圖 / 觀光署</em></p>
+
+觀光署表示，柳營尖山埤渡假村於12月1日至明年1月31日推出「尖山埤賞鳥季」，官網訂房享平日5折、假日65折並加贈遊湖船券及動物自駕車體驗券；持學生證、台南市民證或外籍居留證享100元門票，自備賞鳥望遠鏡享本人30元保險費入園及園內餐廳免收服務費，使用愛自然APP蒐集3種鳥類照片可換小禮物，12月31日至1月2日晚間還有炫光扯鈴秀表演與免費茶點。 柳營尖山埤渡假村炫光扯鈴秀。圖 / 觀光署
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/f5/5c/0b/92/f55c0b92d4374558942a870e797293cd.webp"></div><p align="center"><em>柳營尖山埤渡假村炫光扯鈴秀。圖 / 觀光署</em></p>
+
+觀光署說，想走低碳路線出遊的旅客，也能善用大眾運輸與接駁優惠。搭乘新營客運（黃3、黃4或台灣好行菱波官田線）至柳營尖山埤渡假村，享兒童票價100元入園；憑台灣好行雲林三線套票票根至劍湖山世界，享全票優惠價599元；麗寶樂園渡假區則提供后里線、朝馬線及渡假園區內免費接駁車。特別提醒，各項活動的適用日期、資格驗證與使用限制，均以各主題樂園官方公告為準，歡迎民眾提早規劃行程，歡喜迎接2027年。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/9gwIr50HYFw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/doiYYqmwwiY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/K94l5UWnIJA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/rvBzonlNe_w/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/04/d0/0b/d4/04d00bd477837fe263d3ac5f6560dc57.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/3f/f0/04/80/3ff00480c95d287e5e0ab7d0b8fafdf9.webp"></div>
+
+標籤：遊樂園、跨年、觀光署
+
+
+---
+### 《3體》第2季正式預告震撼登場　明年1月14日上線 - 娛樂
+
+*2026-12-24 11:10｜華視新聞網*
+
+《3體》第2季正式預告震撼登場 明年1月14日上線
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/3f/f0/04/80/3ff00480c95d287e5e0ab7d0b8fafdf9.webp"></div><p align="center"><em>圖 / Netflix 提供</em></p>
+
+Netflix 艾美獎入圍科幻影集《3體》即將迎來全新篇章！Netflix 今（24）日全球同步釋出《3體》第2季正式預告與全新劇照，揭開三體文明與人類之間日益升高的衝突。
+
+隨著三體人的威脅逐漸逼近，人類不再只是面對一場遙遠的星際危機，而是必須開始思考如何為生存而戰。正式預告以三體人的訊息揭開序幕：「你好，我們很久沒聯絡了。但我們一直在觀察，觀察你們所有的成就，我們很佩服。」
+
+索爾·杜蘭（由約萬·亞德波 Jovan Adepo飾演）說道：「他們來了」。三體人的使者到來，他們準備要打碎舊世界、建立新世界，人類與外星文明之間的生存之戰也正式進入倒數，而「拯救世界的唯一途徑，就是將戰場帶往未來」。
+
+面對迫在眉睫的危機，人類社會開始出現不同反應，有人陷入恐慌，有人積極籌備反擊，也有人選擇相信甚至支持三體文明，讓這場危機不僅是人類與外星勢力之間的對抗，更演變成一場攸關信念與人性的考驗。
+
+托馬斯·維德（由連恩·康寧漢Liam Cunningham飾演）在預告的結尾說道：「我們的做法讓他們怕了，表示我們的方法對了。」當未知的敵人逐漸逼近，人類究竟能否找到生存的希望？
+
+《3體》第 2 季即將於明年 1 月 14 日於 Netflix 全球獨家上線。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/9gwIr50HYFw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/doiYYqmwwiY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/K94l5UWnIJA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/rvBzonlNe_w/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115331.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/d2/5d/e7/37/d25de73742b354a906e656c516cd71f7.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/44/04/56/56/4404565684f48ef7a5690bf67ae132d5.webp"></div>
+
+標籤：Netflix、3體
+
+
+---
+### 山西化工廠突發爆炸！　5工人失聯　1人受傷 - 國際
+
+*2026-12-24 10:50｜華視新聞網*
+
+山西化工廠突發爆炸！ 5工人失聯 1人受傷
+
+昨(23)日晚上10點多，中國山西一處化工廠發生爆炸，造成五名工人失聯、一名工人受輕傷。
+
+震耳欲聾的爆炸聲響打破夜晚寧靜，畫面中可以看到大片白光閃現，接著燃起熊熊橘紅色大火，附近居民家中天花板被震出碎片，現場更是一片混亂。目前現場滅火跟救援行動還在持續中，事故原因還在進一步調查。
+
+標籤：化工廠、爆炸、失聯、山西
+
 
 ---
 ### 藍白合辦「正義守夜」　殉職警凃二姊：我們不放棄 - 綜合
->>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 *2026-12-24 09:55｜華視新聞網*
 
@@ -464,35 +478,11 @@ CNN記者蒙哥馬利說：「當局指出，獲救的240人目前正在泰國�
 
 
 ---
-### "週末最強大"再傳捷報! 奪2026年綜藝類節目 - 娛樂
-
-*2026-12-24 10:00｜華視新聞網*
-
-"週末最強大"再傳捷報! 奪2026年綜藝類節目
-
-綜藝節目《週末最強大》再傳捷報，憑藉逗趣短劇、歌中劇及外景單元，擄獲觀眾目光，勇奪影視平台2026年度綜藝類節目冠軍，究竟讓人一看就轉不了台的魅力有哪些，帶您一起來看。
-
-《週末最強大》說：「不知初戀心茫茫，(卡卡卡卡)，什麼事情你叫我卡。」主持人一開口，就是滿滿笑料，金鐘強檔綜藝，《週末最強大》第二季，再度創造佳績，榮獲影視平台2026年度，綜藝類節目冠軍。
-
-《週末最強大》說：「你如果覺得熱的時候，不是你如果覺得冷的時候，我可以變成你的火爐，(你講快一點)你吃滷肉飯，我也可以變成你的滷肉，真抱歉我只吃雞肉飯。」節目融入台灣本土元素，除了有歌中劇及本土劇，也傳承傳統綜藝精神，從開播以來話題不斷。
-
-主持人胡瓜說：「路上幾乎每一段影片的流量上百萬，然後碰到很多人說有這個節目，大家網路上都在探討而且每個人說很好看啊，尤其是青年朋友像國中生.國小生看短劇啊，爸爸媽媽陪著看，已經說很久沒有看到這種綜藝性的節目，又唱歌又外景又短劇的。」
-
-面對拿下冠軍的好消息，三位主持人，興奮向觀眾致謝，更表示《週末最強大》，最大的魅力就是讓藝人，有更多表演空間擦出火花。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fdd%2F2f%2F15%2F82%2Fdd2f158225c09de6ab81335a260f02df.webp&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115313.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115312.jpg&q=75"></div>
-
-標籤：綜藝節目、冠軍、週末最強大
-
-### 新北市好孕專車116年擴大與7大車隊及平台合作
+### 新北市好孕專車116年擴大與7大車隊及平台合作 - 產業
 
 *2026-12-22 11:23｜華視新聞網*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F3d%2F82%2F39%2Fa5%2F3d8239a5d8f8fae0015fac95742efadb.webp&q=75"></div><p align="center"><em>新北市好孕專車116年擴大與7大車隊及平台合作</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/3d/82/39/a5/3d8239a5d8f8fae0015fac95742efadb.webp"></div><p align="center"><em>新北市好孕專車116年擴大與7大車隊及平台合作</em></p>
 
 新北市全國首創的「好孕專車」自116年起將有暖心升級服務，整合LINE GO、Yoxi等7大合作車隊與叫車平台，並將線上申請、審核通知及叫車連結全面納入「我的新北市APP—好孕專車專區」，以數位科技串聯多元運輸資源，為孕產婦打造更即時、便利且友善的交通支持環境。
 
@@ -500,7 +490,7 @@ CNN記者蒙哥馬利說：「當局指出，獲救的240人目前正在泰國�
 
 從116年1月1日起，新北好孕專車從原有3家車隊包含台灣大車隊、大都會及龍星車隊(後與台灣大車隊合併)，增加LINE GO、平安、Yoxi、大豐、聖惠，共有7家車隊及叫車平台可選擇。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F3c%2F09%2F0b%2F2a%2F3c090b2ab17ff0518d89758f99c636d0.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/3c/09/0b/2a/3c090b2ab17ff0518d89758f99c636d0.webp"></div>
 
 社會局長李美珍表示，此次擴大與車隊及平台合作，將從116年1月1日起開始施行，好孕專車在合作陣容與數位服務上都有升級。在合作擴大方面， 從原有3家車隊包含台灣大車隊、大都會車隊、龍星車隊(後併入台灣大車隊)增加LINE GO、平安大車隊、Yoxi、大豐車隊、聖惠車隊，合計共有7家車隊及叫車平台可供選擇。另外也與Uber積極洽談合作中，預計於116年上半年加入服務，以提供孕產婦更多元的乘車選擇。同時在智慧便民與多元叫車上，將申請及叫車功能整合至「我的新北市APP」，在好孕專車專區裡就可以送出申請，市府將透過簡訊及EMAIL通知審核完成，之後還可直接從我的新北市APP上跳轉至叫車平台，讓申請、審核、支付與叫車更加方便快速。
 
@@ -514,19 +504,15 @@ CNN記者蒙哥馬利說：「當局指出，獲救的240人目前正在泰國�
 
 <div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/rvBzonlNe_w/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F2b%2F86%2F76%2F1c%2F2b86761c122157cb534ff5bbab5ac75b.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/2b/86/76/1c/2b86761c122157cb534ff5bbab5ac75b.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612013107321.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612013107321.jpg"></div>
 
 標籤：好孕專車
 
-<<<<<<< HEAD
-### 舒適溫暖早晚稍涼　中南部留意局部霧
-=======
 
 ---
 ### 今舒適溫暖早晚稍涼　耶誕節恐迎寒流全台凍 - 氣象
->>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 *2026-12-24 08:40｜華視新聞網*
 
@@ -534,48 +520,11 @@ CNN記者蒙哥馬利說：「當局指出，獲救的240人目前正在泰國�
 
 今(24)日水氣減少，臺灣附近吹著偏東到東北風，迎風面基隆北海岸、東半部地區、大臺北山區及恆春半島仍有局部短暫雨，其他地區為多雲到晴，清晨中南部山區亦有零星降雨；白天依舊舒適溫暖，桃園以北及宜蘭、花蓮高溫約23至25度，新竹以南及臺東可以來到26至29度，早晚稍涼，各地低溫約18至21度，早出晚歸請多添加衣物。
 
-<<<<<<< HEAD
-=======
-[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
-
-下波冷氣團可能更強！ 氣象署曝聖誕節降溫「北部探10度」
-
-今「冬至」冷氣團續影響 白天回溫迎風面有雨
-
-週五全台氣溫驟降 元旦還有一波冷空氣「北部恐有雨」
-
-今水氣增北東局部雨 耶誕恐迎寒流全台急凍
-
-入冬最低溫！耶誕連假冷空氣到 「先濕後乾」下探10度
-
-連假恐挑戰今年首波寒流！台北僅剩10°C、高雄12°C 今起一路冷到明年初
-
-水氣稍增加 東半部局部雨 其他地區有零星降雨機率
-
-強冷空氣週五來襲「挑戰寒流」！ 氣象署曝「最冷時段」：低溫探9度
-
-今晚探10度！ 明起3天回暖 耶誕恐有強烈冷氣團
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/9gwIr50HYFw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/doiYYqmwwiY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/K94l5UWnIJA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/rvBzonlNe_w/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115290.jpg&q=1"></div>
-
-林姿妙新科議員長子林宜弘 涉信大案100萬交保
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612243115271.jpg&q=75"></div>
-
-韓國大學生寒冬上街發聲 盼成為不畏任何權力的世代
-
->>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 標籤：天氣、氣象、華視生活氣象
 
-### 「春仔花」不只妝點新娘　巧手匠轉戰成神明造型師
+
+---
+### 「春仔花」不只妝點新娘　巧手匠轉戰成神明造型師 - 藝文
 
 *2026-12-15 18:00｜華視新聞網*
 
@@ -595,41 +544,61 @@ CNN記者蒙哥馬利說：「當局指出，獲救的240人目前正在泰國�
 
 學生說：「有些材料的話可以和家人一起學，比較傳統希望它能傳承下去。」憑著這股堅持與巧思，將傳統春仔花加入創新，更透過校園傳承，讓這門指尖上的老工藝，繼續綻放新生命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612233115260.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/9gwIr50HYFw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115247.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/doiYYqmwwiY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612233115252.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/K94l5UWnIJA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/rvBzonlNe_w/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612233115260.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115247.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612233115252.jpg"></div>
 
 標籤：彰化、傳承、手藝、傳統工藝、花
 
-### 放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法
+
+---
+### 放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法 - 財經
 
 *2026-09-04 16:57｜華視新聞網*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/b3/74/04/9c/b374049c4ee736dd81b9972ea131efa3.webp"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
 
 電源雙雄台達電和光寶科，近期股價表現兩樣情！台達電漲幅壓抑，光寶科卻逆勢大漲，半年來漲幅將近一倍，讓不少台達電投資人感到無奈。資深分析師蔡明翰分析，不同屬性的投資人，就會做出不一樣的選擇，以目前盤勢來看，光寶科適合短線操作，長線還是選擇台達電。
 
 蔡明翰比對台達電和光寶科優勢並指出，台達電是AI電力基礎建設龍頭，台達電護城河較深且廣，盈餘能見度高；光寶科集中於特定強勢產品，盈餘快速改善但波動較大。他進一步解釋，光寶科因為現在基期低，所以相對比較有成長空間，但波動也會因此變大。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2Fc9%2Fa7%2Ff7%2F56c9a7f7eb6f129b5b88145d3ae7c7ec.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/56/c9/a7/f7/56c9a7f7eb6f129b5b88145d3ae7c7ec.webp"></div>
 
 從未來預估獲利成長幅度來看，資料顯示，台達電去年EPS成長幅度是70%，2026年再成長77%，甚至到2027年還有58.5%的成長幅度；光寶科2025年EPS成長幅度是27%，2026年成長52%，2027年成長13.5%。以目前的預估來看，長線來看，台達電是較有成長潛力，光寶科則是反映今年營收的成長。
 
 蔡明翰建議，剛進買進台達電的投資人，若是閒錢這筆資金最好抱到年底，相對來說風險會比較低，如果只是1-2週的時間，短線較難獲利。總結而言，短線可考慮光寶科，長線則建議選擇市占率高且技術層次較佳的台達電。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/9c/dd/bd/bd/9cddbdbd22b3b6add211a92a895eb033.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/9gwIr50HYFw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/doiYYqmwwiY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612233115241.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/K94l5UWnIJA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/rvBzonlNe_w/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/08/43/d8/d7/0843d8d77eac5b29a7a20afbc211919d.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/4a/bc/7d/19/4abc7d19a49365468cb4b9555476a3d6.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612233115241.jpg"></div>
 
 標籤：台達電、盧燕俐、鈔錢部署
 
-### 【別讓母語消失】台語開麥拉 做伙講咱的台灣話｜華視新聞雜誌
+
+---
+### 【別讓母語消失】台語開麥拉 做伙講咱的台灣話｜華視新聞雜誌 - 綜合
 
 *2026-12-12 23:00｜華視新聞網*
 
@@ -679,54 +648,11 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 從水電教學到動畫配音，創作者用不同方式，讓台語貼近更多人的生活。從家庭對話校園教育，到公共場域的日常交流，輕鬆說母語，期待你我熟悉的台灣話，能自然表達繼續扎根。
 
-<<<<<<< HEAD
-=======
-[[ ][ ][ ][][ ][ ][ ][ ][ ][][ ][ ]]
-
-【還我清白】含冤14年 王隆昌獲無罪判決｜華視新聞雜誌
-
-影子歌后 林淑容的演藝人生 點亮昨夜星辰｜華視新聞雜誌
-
-【台灣大事件】南方澳大橋斷裂意外 台灣橋梁的極端天氣考驗｜華視新聞雜誌
-
-台灣肉牛榮登米其林！青農新畜牧方程式 為永續鋪路｜華視新聞雜誌
-
-【台灣大事件】劉邦友血案 真相未明 真凶未緝｜華視新聞雜誌
-
-【別讓母語消失】客語小學堂上課囉！沉浸式教學 喚醒文化記憶｜華視新聞雜誌
-
-台灣流行音樂前進越南！女團魅力圈粉、恐龍躍登國際｜華視新聞雜誌
-
-【移工在台灣】照護新制試辦 迎來僱傭平權？｜華視新聞雜誌
-
-農廢變綠金！鳳梨葉纖織衣製襪、葡萄藤種洋香瓜｜華視新聞雜誌
-
-台海危機30週年！對峙的兩岸關係 韌性台灣全民防衛｜華視新聞雜誌
-
-台灣之光！大墩國中舞蹈啦啦隊 熱血奪冠｜華視新聞雜誌
-
-外來種綠鬣蜥肆虐農田！南台灣最強獵龍部隊出動｜華視新聞雜誌
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/9gwIr50HYFw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/doiYYqmwwiY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/K94l5UWnIJA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/rvBzonlNe_w/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fbe%2F6a%2F22%2Fc6%2Fbe6a22c6595e8a99e68790c061a55ca6.webp&q=75"></div>
-
-深耕在地母語教育 翁章梁：要讓孩子們聽懂台語俗諺
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611073098709.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202611%2F202611073098708.jpg&q=75"></div>
-
->>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 標籤：配音、教育、文化、華視新聞雜誌、台語、影片、水電、訊息
 
-### 宜蘭綠博登場！　18展區「寓教於樂」　傳達環境永續理念
+
+---
+### 宜蘭綠博登場！　18展區「寓教於樂」　傳達環境永續理念 - 藝文
 
 *2026-03-28 23:56｜華視新聞網*
 
@@ -740,17 +666,22 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/9gwIr50HYFw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612233115260.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/doiYYqmwwiY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612233115247.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/K94l5UWnIJA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/rvBzonlNe_w/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202602/20260228-1266964.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612233115260.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115247.jpg"></div>
 
 標籤：宜蘭、環境、博覽會、永續
 
-<<<<<<< HEAD
-### 藍委籲普發石油津貼1萬　主計長：油價凍漲優先
-=======
 
 ---
 ### 川普改口稱「晶片都來自台灣」　再提台積電「魏哲家掌握近100%市場」 - 國際
@@ -782,7 +713,6 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 ---
 ### 藍委籲普發石油津貼1萬　主計長：油價凍漲優先 - 綜合
->>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 *2026-04-14 08:45｜華視新聞網*
 
@@ -794,7 +724,9 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 標籤：立法院、預算、凍漲
 
-### 兩大音樂盛事拚場！網盤點「5台灣之光」回家鄉
+
+---
+### 兩大音樂盛事拚場！網盤點「5台灣之光」回家鄉 - 綜合
 
 *2026-12-05 18:40｜華視新聞網*
 
@@ -808,10 +740,18 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/9gwIr50HYFw/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F1c%2F11%2F73%2F0d%2F1c11730d47ff24cb985cbca528365ef2.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/doiYYqmwwiY/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9d%2F97%2F32%2F1e%2F9d97321e8d548bdaf81af89df4710fd8.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/K94l5UWnIJA/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/rvBzonlNe_w/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/78/1f/58/5c/781f585ce3351b3e886ae8e4ac097362.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/1c/11/73/0d/1c11730d47ff24cb985cbca528365ef2.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/9d/97/32/1e/9d97321e8d548bdaf81af89df4710fd8.webp"></div>
 
 標籤：高雄、音樂、亞洲明星盛典AAA

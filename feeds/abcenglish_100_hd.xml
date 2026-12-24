@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-24T02:48:54+00:00</updated>
+  <updated>2026-12-24T03:34:16+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,45 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/nsw-christmas-snow-falls-in-snowy-mountains/107534266</id>
+    <title>Dreams of a white Christmas as snow blankets parts of NSW</title>
+    <updated>2026-12-24T03:34:16+00:00</updated>
+    <author>
+      <name>Jacinta Counihan</name>
+    </author>
+    <content type="html"><![CDATA[<p>The NSW Snowy Mountains are living up to their name with summer snowfalls coming just in time for Christmas.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/nsw-christmas-snow-falls-in-snowy-mountains/107534266"/>
+    <summary>The NSW Snowy Mountains are living up to their name with summer snowfalls coming just in time for Christmas.</summary>
+    <category term="Snow"/>
+    <published>2026-12-24T03:34:16+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/cricket-cummins-hazlewood-set-for-boxing-day-return-australia/107535142</id>
+    <title>Cummins and Hazlewood pass key training session ahead of Boxing Day</title>
+    <updated>2026-12-24T03:34:03+00:00</updated>
+    <content type="html"><![CDATA[<p>Pat Cummins and Josh Hazlewood both show promising signs as they look to boost an Australian side depleted by injuries for the Boxing Day Test against New Zealand.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/cricket-cummins-hazlewood-set-for-boxing-day-return-australia/107535142"/>
+    <summary>Pat Cummins and Josh Hazlewood both show promising signs as they look to boost an Australian side depleted by injuries for the Boxing Day Test against New Zealand.</summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-24T03:34:03+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/qantas-flights-cancelled-christmas-eve/107534958</id>
+    <title>At least 50 Qantas domestic flights cancelled on Christmas Eve</title>
+    <updated>2026-12-24T03:13:01+00:00</updated>
+    <content type="html"><![CDATA[<p>Currently there are confirmed cancelled flights across Melbourne, Brisbane, Sydney, Canberra, Hobart, Adelaide, Gold Coast and the Sunshine Coast.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/qantas-flights-cancelled-christmas-eve/107534958"/>
+    <summary>Currently there are confirmed cancelled flights across Melbourne, Brisbane, Sydney, Canberra, Hobart, Adelaide, Gold Coast and the Sunshine Coast.</summary>
+    <category term="Holidays"/>
+    <category term="Travel Preparation"/>
+    <category term="Industrial Relations"/>
+    <published>2026-12-24T03:13:01+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-24/darkan-wind-farm-latest-wa-renewable-project-approved/107533054</id>
     <title>Farmers confident hosting $2b wind energy project will help their properties</title>
@@ -169,7 +208,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-24/victoria-parliament-passes-adult-crime-adult-time-laws/107534420</id>
-    <title>Victorian government passes adult crime legislation during Christmas Eve sitting</title>
+    <title>Victoria passes adult crime legislation during Christmas Eve sitting</title>
     <updated>2026-12-24T00:40:04+00:00</updated>
     <author>
       <name>Ethan White</name>
@@ -348,53 +387,5 @@
     <category term="Sports Industry"/>
     <category term="Rural and Remote Communities"/>
     <published>2026-12-23T22:37:33+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/vietnam-lobster-growth-australian-fishers-investigating/107529638</id>
-    <title>Australia's new lobster rival in China is growing fast</title>
-    <updated>2026-12-23T22:00:44+00:00</updated>
-    <author>
-      <name>Joanna Prendergast</name>
-    </author>
-    <content type="html"><![CDATA[<p>Within two years Vietnam has become the largest supplier of lobster into China, pushing down prices of some Australian grades.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/vietnam-lobster-growth-australian-fishers-investigating/107529638"/>
-    <summary>Within two years Vietnam has become the largest supplier of lobster into China, pushing down prices of some Australian grades.</summary>
-    <category term="Fishing and Aquaculture Industry"/>
-    <category term="Trade"/>
-    <category term="Commodities Markets"/>
-    <category term="Local Food Systems"/>
-    <published>2026-12-23T22:00:44+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/vietjet-plans-to-launch-australian-airline/107532178</id>
-    <title>Airline expected to launch new 'value-based' domestic flights in 2027</title>
-    <updated>2026-12-23T21:39:30+00:00</updated>
-    <author>
-      <name>Liana Walker and Sarah Richards</name>
-    </author>
-    <content type="html"><![CDATA[<p>A Vietnamese airline has officially announced plans to operate as an Australian domestic carrier, a move set to put pressure on Qantas and Virgin.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/vietjet-plans-to-launch-australian-airline/107532178"/>
-    <summary>A Vietnamese airline has officially announced plans to operate as an Australian domestic carrier, a move set to put pressure on Qantas and Virgin.</summary>
-    <category term="Air Transport Industry"/>
-    <category term="Company News"/>
-    <published>2026-12-23T21:39:30+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/riverland-man-jailed-for-drunk-run-over-woman-twice/107526730</id>
-    <title>Man jailed for running over elderly woman twice while drunk</title>
-    <updated>2026-12-23T21:36:11+00:00</updated>
-    <author>
-      <name>Jackson Byrne</name>
-    </author>
-    <content type="html"><![CDATA[<p>The 38-year-old had a blood-alcohol reading of 0.284 when he reversed his vehicle over the woman, before driving away and crashing into a school.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/riverland-man-jailed-for-drunk-run-over-woman-twice/107526730"/>
-    <summary>The 38-year-old had a blood-alcohol reading of 0.284 when he reversed his vehicle over the woman, before driving away and crashing into a school.</summary>
-    <category term="Courts"/>
-    <category term="Traffic Offences"/>
-    <category term="Road Accidents and Incidents"/>
-    <published>2026-12-23T21:36:11+00:00</published>
   </entry>
 </feed>

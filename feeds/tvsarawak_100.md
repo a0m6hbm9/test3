@@ -2,7 +2,7 @@
 
 *2026-12-23 12:51｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-60.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-60.jpg?w=800&ssl=1&quality=75"></div>
 
 （美里23日讯）美里埔奕区候任议员俞小珊在成功捍卫该议席后，陆续重返第13届砂选举竞选期间曾走访的地点，亲自向居民及选民谢票。
 
@@ -16,11 +16,13 @@
 
 埔奕区共有4万5072名合格选民，投票率为41.68%。
 
+
+---
 ### 苏海里被令停职 伤警案明年过堂
 
 *2026-12-23 12:47｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261223-KL-TVS-SHUHAILY-AKPS.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261223-KL-TVS-SHUHAILY-AKPS.jpg?w=800&ssl=1&quality=75"></div>
 
 （雪邦23日讯）涉嫌在吉隆坡国际机场第一航厦动粗，导致两名警员受伤的大马边境管制与保护机构前总监拿督斯里苏海里，遭全国警察总长办公室下令停职，停职令从本月7日起生效。
 
@@ -40,11 +42,13 @@
 
 两项控状皆援引刑事法典第323条文（蓄意伤人）提控，一旦罪成，可被判监禁最长1年，或罚款最高2000令吉，或两者兼施。
 
+
+---
 ### 罗冰花园增建涵管 分流雨水缓解水患
 
 *2026-12-23 10:28｜Jeeridyne*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-53.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-53.jpg?w=800&ssl=1&quality=75"></div>
 
 （美里23日讯）为改善住宅区排水情况，降低水患风险，美里罗冰花园阳光路1B巷正展开高密度聚乙烯（HDPE）排水涵管及分流排水沟建设工程，作为缓解当地水患的短期措施。
 
@@ -66,11 +70,13 @@
 
 他说，有关工程目前已获批准，招标预计于2027年1月截止，并计划于同年6月左右动工，以进一步完善当地排水系统，降低住宅区发生水患风险。
 
+
+---
 ### 【甲州议会】莫哈末拉威玛末宣誓就任议长
 
 *2026-12-23 10:06｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2Fmelaka8233-768x538-1.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/melaka8233-768x538-1.jpeg?w=800&ssl=1&quality=75"></div>
 
 （马六甲23日讯）马六甲第16届第1季第1次特别州议会会议今日在爱极乐马六甲州议会大厦召开，前丹绒比达拉区州议员拿督莫哈末拉威玛末宣誓就任州议会新任议长。
 
@@ -86,11 +92,13 @@
 
 身为退休教师的莫哈末拉威玛末，曾在第13届及第14届全国大选中赢得丹绒比达拉州议席，连续两届担任该区州议员。
 
+
+---
 ### 清晨骑车外出酿悲剧 六旬老翁倒毙沟渠
 
 *2026-12-23 10:02｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-23-at-10.58.41-AM.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-10.58.41-AM.jpeg?w=800&ssl=1&quality=75"></div>
 
 （民都鲁23日讯）民都鲁今早发生一起致命意外，一名67岁老翁清晨骑脚车外出时，疑不慎跌入沟渠，不幸身亡。
 
@@ -102,11 +110,13 @@
 
 此次救援行动共出动一辆消防车及一辆紧急医疗救援车，并于上午9时09分结束。
 
+
+---
 ### 砂政府24日起暂停电子付款 系统升级加强网络安全
 
 *2026-12-23 08:37｜更新：2026-12-23 10:13｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-23-163554.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Screenshot-2026-12-23-163554.jpg?w=800&ssl=1&quality=75"></div>
 
 （古晋23日讯）砂政府将从12月24日起，暂时停止政府部门及相关机构的电子付款服务，以进行系统升级及加强网络安全措施，确保民众的个人资料及交易安全。
 
@@ -124,13 +134,15 @@
 
 砂政府感谢民众在系统升级期间给予的耐心、体谅与配合，并强调将继续致力于提供高效、安全及可靠的公共服务，以保障人民的利益与福祉。
 
+
+---
 ### 中国促大马增加榴梿产量 鲜果进口首九月增330%
 
 *2026-12-23 04:25｜更新：2026-12-23 04:27｜Mui Chin Tay*
 
 （吉隆坡23日讯）中国鼓励马来西亚提高榴梿产量及扩大出口，以满足中国消费者日益增长的需求。今年首9个月，中国从马来西亚进口的鲜果榴梿增长330%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F02%2Frian.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/02/rian.jpg?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡23日讯）中国鼓励大马提高榴梿产量及扩大出口，以满足中国消费者日益增长的需求。今年首9个月，中国从大马进口的鲜果榴梿增长330%。
 
@@ -144,29 +156,8 @@
 
 他指出，东铁计划将改变大马的交通格局，进一步巩固我国作为区域互联互通枢纽的地位，并推动更广泛的区域经济一体化。
 
-<<<<<<< HEAD
-### Pesara guru rugi RM619,040 diperdaya pelaburan saham tidak wujud
-
-*2026-12-23 00:46｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2025%2F06%2FWATERMARK-TVS-DO-NOT-DELETE-28-1.png&q=75"></div>
-
-KUCHING, 23 Dis: Seorang pesara guru wanita berusia 62 tahun mengalami kerugian RM619,040 selepas terpedaya dengan tawaran pelaburan saham tidak wujud yang dipromosikan menerusi aplikasi dalam talian.
-
-Ketua Polis Daerah Kuching, ACP Alexson Naga Chabu berkata, mangsa menerima mesej WhatsApp daripada nombor tidak dikenali yang menawarkan pelaburan perniagaan Jinsha International menerusi aplikasi SANDS kira-kira jam 9.05 malam pada 18 September 2026.
-
-“Mangsa kemudian berurusan dengan individu terbabit sebelum mempercayai tawaran pelaburan berkenaan dan bersetuju membuat beberapa pemindahan wang.
-
-“Bermula 27 November hingga 19 Disember 2026, mangsa melakukan 14 transaksi pemindahan wang ke enam akaun bank berbeza dengan jumlah keseluruhan RM619,040,” katanya dalam kenyataan hari ini.
-
-Beliau berkata, mangsa hanya menyedari dirinya ditipu selepas gagal mengeluarkan wang pelaburan berserta keuntungan yang dijanjikan, malah masih diminta membuat bayaran tambahan bagi tujuan berkenaan.
-
-“Kes berkenaan disiasat mengikut Seksyen 420 Kanun Keseksaan kerana menipu.-TVS
-
-=======
 
 ---
->>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 哥打圣淘沙2民生工程竣工 40万令吉提升社区基设
 
 *2026-12-23 08:47｜更新：2026-12-23 08:56｜Siaw Yan*
@@ -189,13 +180,15 @@ Beliau berkata, mangsa hanya menyedari dirinya ditipu selepas gagal mengeluarkan
 
 叶耀星重申，他将继续与相关政府机构及工程执行单位紧密合作，监督工程落实进度，满足当地居民的基础设施需求，确保发展成果持续惠及哥打圣淘沙选区民众。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-23-at-4.28.41-PM.jpeg&q=75"></div><p align="center"><em>哥打圣淘沙政府诊疗所第二阶段停车场建设工程已竣工。</em></p>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-4.28.41-PM.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>哥打圣淘沙政府诊疗所第二阶段停车场建设工程已竣工。</em></p>
 
+
+---
 ### 卡立诺丁证实获邀任副揆 惟促安华先与扎希商讨
 
 *2026-12-23 09:02｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-23T160326.084.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-23T160326.084.jpg?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡23日讯）国防部长拿督斯里莫哈末卡立诺丁证实，首相拿督斯里安华曾多次致电他，表达有意委任他为副首相。
 
@@ -211,11 +204,41 @@ Beliau berkata, mangsa hanya menyedari dirinya ditipu selepas gagal mengeluarkan
 
 他解释，之所以向阿末扎希汇报此事，是因为他不愿在未获得巫统主席同意之前，接受任何委任。
 
+
+---
+### Dua lelaki didakwa pecah rumah di Igan
+
+*2026-12-23 10:07｜TVS*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261223-IPD-MATU-JENAYAH.jpg?w=800&ssl=1&quality=75"></div>
+
+MATU, 23 Dis: Dua lelaki warga tempatan berusia 17 dan 33 tahun yang disyaki terlibat dalam dua kes pecah rumah di Kampung Tengah dan Kampung Sekerang, Igan, dihadapkan ke Mahkamah Majistret Sarikei hari ini.
+
+Ketua Polis Daerah Matu Daro, DSP Rahim Mihos ketika dihubungi berkata, kedua-dua suspek ditangkap pada 16 Disember lalu oleh Bahagian Siasatan Jenayah Ibu Pejabat Polis Daerah (IPD) Matu Daro.
+
+Menurutnya, ketika kejadian, kedua-dua rumah terbabit tidak berpenghuni dan berada dalam keadaan berkunci.
+
+Kes berkenaan pada mulanya disiasat mengikut Seksyen 457 Kanun Keseksaan.
+
+Hasil semakan mendapati seorang daripada suspek mempunyai dua rekod kesalahan lampau berkaitan jenayah narkotik.
+
+Selain itu, hasil ujian saringan awal air kencing mendapati kedua-dua suspek positif dadah jenis amfetamin/metamfetamin.
+
+Kedua-dua suspek direman selama lima hari bagi membantu siasatan sebelum kertas siasatan dirujuk kepada Timbalan Pendakwa Raya.
+
+Mereka kemudian didakwa mengikut Seksyen 380, Seksyen 411 dan Seksyen 414 Kanun Keseksaan di Mahkamah Majistret Sarikei hari ini.
+
+Tiada pengakuan direkodkan dan mahkamah menetapkan 26 Januari 2027 sebagai tarikh sebutan lanjut kes.
+
+Sementara menunggu tarikh berkenaan, kedua-dua tertuduh menjalani tahanan reman di Penjara Sibu. – TVS
+
+
+---
 ### 卡立诺丁明辞防长职 遵循国阵撤回支持决定
 
 *2026-12-23 08:53｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-61.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-61.jpg?w=800&ssl=1&quality=75"></div>
 
 （吉隆坡23日讯）国防部长拿督斯里莫哈末卡立诺丁证实，将于明日（24日）正式辞去国防部长职务，以遵循所属政党退出团结政府的决定。
 
@@ -237,11 +260,13 @@ Beliau berkata, mangsa hanya menyedari dirinya ditipu selepas gagal mengeluarkan
 
 巫统主席拿督斯里阿末扎希于周一宣布，巫统及国阵因对安华失去信心，决定撤回对团结政府的支持。
 
+
+---
 ### 古晋爱心书协会27日办捐血活动 携手献血挽救生命
 
 *2026-12-23 08:19｜更新：2026-12-23 08:22｜Siaw Yan*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-23-at-1.20.52-PM.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-1.20.52-PM.jpeg?w=800&ssl=1&quality=75"></div>
 
 （古晋23日讯）古晋爱心书协会将于本月27日（星期日），上午9时至下午2时，在古晋富丽华购物商场底层举办第22场捐血活动，呼吁各界善心人士踊跃参与。
 
@@ -265,11 +290,13 @@ Beliau berkata, mangsa hanya menyedari dirinya ditipu selepas gagal mengeluarkan
 
 此次活动的赞助商包括Laundry Lounge、Supreme Consolidated Resources Sdn Bhd、中街老店、Harrisons Sarawak Sdn Bhd、Everrise Departmental Store Sdn Bhd、Nutrigold、Dahfa、Eyesight Optic、台湾小粥、QL Eggs、Munchy’s、Lai Lee Beauty & Slimming Centre Sdn Bhd、Asprime Sdn Bhd、Assuccess Sdn Bhd及Wecare Bakery。
 
+
+---
 ### 圣诞顶价统制今开跑 砂8种商品顶价下调
 
 *2026-12-23 07:30｜Jeeridyne*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261223-KUCHING-TVS-KPDN-KRISMAS-01.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261223-KUCHING-TVS-KPDN-KRISMAS-01.jpg?w=800&ssl=1&quality=75"></div>
 
 （古晋23日讯）配合圣诞佳节来临，国内贸易及生活成本部今日起落实2026年圣诞佳节顶价统制计划（SHMMP），砂共有14种商品被列为价格统制品，其中8种商品顶价较去年有所下调，1种商品则维持原价。
 
@@ -323,11 +350,13 @@ WhatsApp：019-848 8000 电邮：e-aduan@kpdn.gov.my 投诉热线：1-800-886-80
 
 当局希望通过商家、消费者及执法单位共同配合，确保圣诞佳节期间商品供应充足、价格合理，并切实保障消费者权益。
 
+
+---
 ### 古晋再传投资诈骗案 退休教师被骗近62万
 
 *2026-12-23 04:20｜更新：2026-12-23 04:27｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2024%2F02%2FPIXX-20240210-ENVATO-SCAM-PHISHING.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2024/02/PIXX-20240210-ENVATO-SCAM-PHISHING.jpg?w=800&ssl=1&quality=75"></div>
 
 （古晋23日讯）古晋再传投资诈骗案！一名62岁退休女教师误信网上虚假股票投资计划，先后14次转账，最终被骗走61万9040令吉。
 
@@ -341,11 +370,13 @@ WhatsApp：019-848 8000 电邮：e-aduan@kpdn.gov.my 投诉热线：1-800-886-80
 
 警方目前援引刑事法典第420条文（欺骗）调查此案。
 
+
+---
 ### 砂森林企业机构澄清 无涉及红毛猩猩保育筹款
 
 *2026-12-23 04:16｜更新：2026-12-23 04:27｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FScreenshot-2026-12-23-121529.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/Screenshot-2026-12-23-121529.jpg?w=800&ssl=1&quality=75"></div>
 
 （古晋23日讯）针对社交媒体流传呼吁民众捐款，以支持乐松山国家公园及乌鲁双溪蒙央红毛猩猩保育工作的帖文，砂森林企业机构（SFC）澄清，该机构并未参与有关筹款活动。
 
@@ -362,23 +393,3 @@ SFC也强调，任何筹款活动即使提及砂红毛猩猩保育工作或相�
 该机构严正看待任何不实声称SFC参与筹款活动的行为，并保留在必要时采取适当行动的权利。
 
 同时，民众受促在捐款前，先核实筹款主办单位的真实性，并了解筹款目的及善款用途，以免受误导。
-
-### 国阵撤回支持团结政府 安华保证政府运作如常
-
-*2026-12-23 04:11｜更新：2026-12-23 04:27｜Mui Chin Tay*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-50.jpg&q=75"></div>
-
-（布城23日讯）尽管国阵宣布撤回对团结政府的支持，首相拿督斯里安华保证，政府行政运作将一切如常，确保各部门事务顺利进行。
-
-安华表示，政府将持续监督各部门的运作，包括由国阵部长掌管的部门。
-
-他于周二在布城首相官邸召开特别记者会后，如是表示。
-
-他说，由国阵部长掌管的部门，将由相关副部长、首相办公室及政府首席秘书持续监督，确保行政工作正常进行。
-
-较早前，国阵主席拿督斯里阿末扎希宣布，国阵不再支持团结政府，同时对首相失去信心。
-
-国阵随后也宣布，旗下所有部长及8名副部长将辞去职务。
-
-国阵指出，团结政府在内阁职位委任方面，违反了双方在组建团结政府时所达成的协议。

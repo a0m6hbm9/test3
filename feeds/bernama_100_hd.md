@@ -2,8 +2,6 @@
 
 *2026-12-24 11:00｜BERNAMA*
 
-元首再度谕令正副部长留任·确保联邦政府完成本届任期
-
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/a8fd7039a80d4e4369a22a98bd85d99266c02710f0cc8?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡24日马新社讯）国家元首苏丹依布拉欣陛下今日谕令联邦政府所有部长及副部长留任，以避免政局出现不确定性，从而确保现届政府能完成本届任期。
@@ -20,18 +18,6 @@
 
 他同时指出，国阵所有正副部长与巫统兼国阵主席达成共识，决定辞去内阁职务。
 
-RelatedNews Recommended
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/831bc11a99fd4eee692a2cd6780d312e5ee5bb2f72b3d-medium?w=1200&ssl=1&quality=75"></div>
-
-国家网安威胁升至警戒级·公众受促防诈骗身份盗用
-
-HKC、KOORUI 和 ANTGAMER 携“SEE WHAT’S NEXT”亮相 CES 2027
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Faa1ae3877972baaa923e7cfe9ff404d26b2ba4d736744-medium&q=75"></div>
-
-反贪会与半岛森林局加强合作 · 遏制森林资源管理纰漏和贪污
-
 標籤：元首再度谕令正副部长留任·确保联邦政府完成本届任期、news malaysia
 
 
@@ -40,13 +26,7 @@ HKC、KOORUI 和 ANTGAMER 携“SEE WHAT’S NEXT”亮相 CES 2027
 
 *2026-12-23 18:18｜BERNAMA*
 
-<<<<<<< HEAD
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F267bfcc1919a8bdaeade3974a1bafe815e7c5ae2d564a&q=75"></div>
-=======
-辞职部长可进办公室收拾物品·首相署：须遵守安全管控程序
-
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/267bfcc1919a8bdaeade3974a1bafe815e7c5ae2d564a?w=1200&ssl=1&quality=75"></div>
->>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 （布城23日马新社讯）首相署指出，辞职的正副部长获准进入各自办公室，收拾及取回个人物品，但必须遵守政府所制定的安全管控程序。
 
@@ -62,23 +42,10 @@ HKC、KOORUI 和 ANTGAMER 携“SEE WHAT’S NEXT”亮相 CES 2027
 
 昨日有消息声称，已辞职的正副部长尚未获得进入各自办公室整理个人物品的权限。
 
-<<<<<<< HEAD
-=======
-RelatedNews Recommended
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/a8fd7039a80d4e4369a22a98bd85d99266c02710f0cc8-medium?w=1200&ssl=1&quality=75"></div>
-
-元首再度谕令正副部长留任·确保联邦政府完成本届任期
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/831bc11a99fd4eee692a2cd6780d312e5ee5bb2f72b3d-medium?w=1200&ssl=1&quality=75"></div>
-
-国家网安威胁升至警戒级·公众受促防诈骗身份盗用
-
-HKC、KOORUI 和 ANTGAMER 携“SEE WHAT’S NEXT”亮相 CES 2027
-
->>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 標籤：辞职部长可进办公室收拾物品·首相署：须遵守安全管控程序、news malaysia
 
+
+---
 ### 卡立诺丁明日提呈辞职信·辞去防长职及拒副揆献议
 
 *2026-12-24 09:50｜BERNAMA*
@@ -125,6 +92,8 @@ HKC、KOORUI 和 ANTGAMER 携“SEE WHAT’S NEXT”亮相 CES 2027
 
 標籤：卡立诺丁明日提呈辞职信·辞去防长职及拒副揆献议、news malaysia
 
+
+---
 ### 新马农历年巴士需求看涨 · 2月4及5日料迎返乡高峰
 
 *2026-12-23 15:24｜BERNAMA*
@@ -161,13 +130,9 @@ redBus首席商务官克里斯南拉马斯瓦米指出，过往出行趋势显�
 
 標籤：新马农历年巴士需求看涨 · 2月4及5日料迎返乡高峰、news malaysia
 
-<<<<<<< HEAD
-### 黄金投资案：警方鉴定数组织疑受雇助运作
-=======
 
 ---
 ### 国家网安威胁升至警戒级·公众受促防诈骗身份盗用
->>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 *2026-12-24 10:29｜BERNAMA*
 
@@ -193,10 +158,12 @@ redBus首席商务官克里斯南拉马斯瓦米指出，过往出行趋势显�
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/a8fd7039a80d4e4369a22a98bd85d99266c02710f0cc8-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Faa1ae3877972baaa923e7cfe9ff404d26b2ba4d736744-medium&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/aa1ae3877972baaa923e7cfe9ff404d26b2ba4d736744-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：国家网安威胁升至警戒级·公众受促防诈骗身份盗用、news malaysia
 
+
+---
 ### 苏海利民事诉讼案：地庭2月12日审裁两项申请
 
 *2026-12-23 15:25｜BERNAMA*
@@ -239,6 +206,8 @@ redBus首席商务官克里斯南拉马斯瓦米指出，过往出行趋势显�
 
 標籤：苏海利民事诉讼案：地庭2月12日审裁两项申请、news malaysia
 
+
+---
 ### 苏海利涉伤警案1月21日过堂 · 法庭同日裁决索取文件申请
 
 *2026-12-23 14:02｜BERNAMA*
@@ -277,6 +246,8 @@ redBus首席商务官克里斯南拉马斯瓦米指出，过往出行趋势显�
 
 標籤：苏海利涉伤警案1月21日过堂 · 法庭同日裁决索取文件申请、news malaysia
 
+
+---
 ### 甲州议会：末拉威获选出任议长
 
 *2026-12-23 14:17｜BERNAMA*
@@ -309,6 +280,8 @@ redBus首席商务官克里斯南拉马斯瓦米指出，过往出行趋势显�
 
 標籤：甲州议会：末拉威获选出任议长、news malaysia
 
+
+---
 ### 黄金投资案：警获174投报，损失总额约三百万
 
 *2026-12-23 12:20｜BERNAMA*
@@ -341,6 +314,8 @@ redBus首席商务官克里斯南拉马斯瓦米指出，过往出行趋势显�
 
 標籤：黄金投资案：警获174投报、损失总额约三百万、news malaysia
 
+
+---
 ### 东铁学校假期及新年增16班次·EOSB：额外提供6800个座位
 
 *2026-12-23 18:20｜BERNAMA*
@@ -369,48 +344,13 @@ EOSB发文告指出，这些增开服务将于12月24日，以及12月28日至31
 
 標籤：东铁学校假期及新年增16班次·EOSB：额外提供6800个座位、news malaysia
 
-<<<<<<< HEAD
-### 居銮监狱采购涉及围标·6企业遭MyCC开罚136万
-
-*2026-12-23 11:08｜BERNAMA*
-
-居銮监狱采购涉及围标·6企业遭MyCC开
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F80556670a374ce2e976cd90e2e2ec87a62b3f666a20fd&q=75"></div>
-
-（吉隆坡23日马新社讯）大马竞争委员会（MyCC）对6家企业处以总额136万令吉罚款，因为它们涉及居銮监狱16项报价及1项招标的围标行为。
-
-MyCC文告指出，这6家企业分别是Smartview IT Solution、Duta Vision Resources、SM Wawasan Jaya、Perusahaan Suria Jaya、Wawasan Bistari及Sharipah Binti Roni。
-
-“MyCC发现，这些企业违反2010年竞争法令第4（1）条文，连同第4（2）（d）及第4（3）条文。”
-
-该委员会指出，这些总值726万令吉的采购项目，涵盖食品及原材料、烘焙与糕点工作坊设备及机械、工作坊原材料，以及牛饲料的供应。
-
-此次调查是根据国家审计局提供的资料展开，该局发现居銮监狱的采购活动中，存在可能涉及串通投标的迹象。
-
-经过调查，MyCC于2025年12月13日向上述6家企业发出拟议裁决。随后，有关企业于2026年3月9日提呈书面陈词，并于2026年10月12日向该委员会作出口头陈述。
-
-MyCC说，6家企业均承认涉及拟议裁决所列明的违法行为，并要求减轻拟议罚款。
-
-“在考虑有关陈词、承认违法责任的情况及相关减轻处罚因素后，MyCC决定将罚款额减少40%。
-
-“根据竞争法令，MyCC有权对涉案企业处以最高相等于其全球营业额10%的罚款。”
-
-MyCC首席执行员拿督哈芝依斯干达指出，企业承认违法责任，有助于更迅速地解决此案，从而节省宝贵时间、资源及公帑。
-
-他补充，承认违法责任也进一步印证MyCC的调查结果，有关结果是经过全面调查得出的，并有强而有力及令人信服的证据支持。
-
-標籤：居銮监狱采购涉及围标·6企业遭MyCC开罚136万、news malaysia
-
-=======
 
 ---
->>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 反贪会与半岛森林局加强合作 · 遏制森林资源管理纰漏和贪污
 
 *2026-12-23 18:39｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Faa1ae3877972baaa923e7cfe9ff404d26b2ba4d736744&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/aa1ae3877972baaa923e7cfe9ff404d26b2ba4d736744?w=1200&ssl=1&quality=75"></div>
 
 （布城23日马新社讯）反贪污委员会和大马半岛森林局（JPSM）在情报及执法方面加强战略合作，以遏制国家森林资源管理中的纰漏和贪污现象。
 
@@ -436,11 +376,13 @@ MyCC首席执行员拿督哈芝依斯干达指出，企业承认违法责任，�
 
 標籤：反贪会与半岛森林局加强合作 · 遏制森林资源管理纰漏和贪污、news malaysia
 
+
+---
 ### 甲首长：与联邦政府关系良好 · 政治分歧不应影响履行职责
 
 *2026-12-23 16:29｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F9232ad0aa050599e63478286e569c5336b2b8652cafb6&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9232ad0aa050599e63478286e569c5336b2b8652cafb6?w=1200&ssl=1&quality=75"></div>
 
 （马六甲23日马新社讯）尽管巫统和国阵表明立场不再支持团结政府，但马六甲州政府和联邦政府将继续维持良好关系。
 
@@ -454,28 +396,15 @@ MyCC首席执行员拿督哈芝依斯干达指出，企业承认违法责任，�
 
 在11月14日举行的第16届甲州选举中，国阵和国盟竞逐28个议席，成功拿下24席，随后共同组织州政府，希盟则赢得4席。
 
-<<<<<<< HEAD
-=======
-RelatedNews Recommended
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/a8fd7039a80d4e4369a22a98bd85d99266c02710f0cc8-medium?w=1200&ssl=1&quality=75"></div>
-
-元首再度谕令正副部长留任·确保联邦政府完成本届任期
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/831bc11a99fd4eee692a2cd6780d312e5ee5bb2f72b3d-medium?w=1200&ssl=1&quality=75"></div>
-
-国家网安威胁升至警戒级·公众受促防诈骗身份盗用
-
-HKC、KOORUI 和 ANTGAMER 携“SEE WHAT’S NEXT”亮相 CES 2027
-
->>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 標籤：甲首长：与联邦政府关系良好 · 政治分歧不应影响履行职责、news malaysia
 
+
+---
 ### 反贪会明年锁定高贪污风险领域·阿都哈林：提升调查与执法能力
 
 *2026-12-23 14:44｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F9fbb70d95789b0c54e9fb699e65cd69d6b2b6dbd71734&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/9fbb70d95789b0c54e9fb699e65cd69d6b2b6dbd71734?w=1200&ssl=1&quality=75"></div>
 
 （布城23日马新社讯）大马反贪污委员会将把资源与专业集中在高贪污风险领域，尤其是涉及公共利益的领域，作为该机构明年的战略重点。
 
@@ -497,13 +426,15 @@ HKC、KOORUI 和 ANTGAMER 携“SEE WHAT’S NEXT”亮相 CES 2027
 
 標籤：反贪会明年锁定高贪污风险领域·阿都哈林：提升调查与执法能力、news malaysia
 
+
+---
 ### 安华回顾2026年外交成果 · 大马在国际舞台发挥作用
 
 *2026-12-21 18:19｜BERNAMA*
 
 安华回顾2026年外交成果 · 大马在国际
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F41dea0de9f0efee85dfd49ac963cd5716ab2504475b13&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/41dea0de9f0efee85dfd49ac963cd5716ab2504475b13?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡21日马新社讯）回顾2026年，马来西亚继续巩固与各友好国家的友谊，探索及发掘新的经济合作领域，并在国际舞台上致力维护世界和平与公正。
 
@@ -529,11 +460,13 @@ HKC、KOORUI 和 ANTGAMER 携“SEE WHAT’S NEXT”亮相 CES 2027
 
 標籤：安华回顾2026年外交成果 · 大马在国际舞台发挥作用、news malaysia
 
+
+---
 ### 7菲籍男子被控持械非法入境·待传通译员认罪与否明揭晓
 
 *2026-12-16 18:53｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2000c529cc57fbaa88d7762a474ca0746b226da51743a&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/2000c529cc57fbaa88d7762a474ca0746b226da51743a?w=1200&ssl=1&quality=75"></div>
 
 （拿笃16日马新社讯）上周在丹绒巴都海岸落网的7名持械菲律宾籍男子，今日在地庭和推事庭面对各项控罪。
 
@@ -571,11 +504,13 @@ HKC、KOORUI 和 ANTGAMER 携“SEE WHAT’S NEXT”亮相 CES 2027
 
 標籤：7菲籍男子被控持械非法入境·待传通译员认罪与否明揭晓、news malaysia
 
+
+---
 ### 印尼警方捣毁两大贩毒集团 · 大马男涉向东爪哇供应冰毒
 
 *2026-12-14 19:57｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F34f769992580158f3ad060b9673e83436b1fd9900384f&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/34f769992580158f3ad060b9673e83436b1fd9900384f?w=1200&ssl=1&quality=75"></div>
 
 （雅加达14日马新社讯）印尼警方捣破两个大型毒品贩运集团，涉及的资金交易额高达4兆5200亿印尼盾（约10亿2000万令吉）。
 
@@ -621,11 +556,13 @@ HKC、KOORUI 和 ANTGAMER 携“SEE WHAT’S NEXT”亮相 CES 2027
 
 標籤：印尼警方捣毁两大贩毒集团 · 大马男涉向东爪哇供应冰毒、news malaysia
 
+
+---
 ### 旺罗斯迪辞去MPUPK特别顾问职
 
 *2026-12-22 18:00｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd0ba9ab0005e4326a3503077c40c0a1e6b2a059e57360&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d0ba9ab0005e4326a3503077c40c0a1e6b2a059e57360?w=1200&ssl=1&quality=75"></div>
 
 （北根22日马新社讯）彭亨州务大臣拿督斯里旺罗斯迪宣布辞去全国企业家与中小微型企业发展理事会（MPUPK）特别顾问职，即日起生效。
 
@@ -639,34 +576,21 @@ HKC、KOORUI 和 ANTGAMER 携“SEE WHAT’S NEXT”亮相 CES 2027
 
 巫统主席拿督斯里阿末扎希博士昨晚指出，巫统最高理事会会议一致拒绝接受任何内阁职位委任，包括副首相职、部长及副部长，以及任何政治委任职位。
 
-<<<<<<< HEAD
-=======
-RelatedNews Recommended
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/a8fd7039a80d4e4369a22a98bd85d99266c02710f0cc8-medium?w=1200&ssl=1&quality=75"></div>
-
-元首再度谕令正副部长留任·确保联邦政府完成本届任期
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/831bc11a99fd4eee692a2cd6780d312e5ee5bb2f72b3d-medium?w=1200&ssl=1&quality=75"></div>
-
-国家网安威胁升至警戒级·公众受促防诈骗身份盗用
-
-HKC、KOORUI 和 ANTGAMER 携“SEE WHAT’S NEXT”亮相 CES 2027
-
->>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 標籤：旺罗斯迪辞去MPUPK特别顾问职、news malaysia
 
+
+---
 ### 特百惠委任唯一经销商续留大马市场
 
 *2026-12-21 20:52｜BERNAMA*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fefcd81347d7b3453b50032adfc70fa0c6b292161edf2d&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/efcd81347d7b3453b50032adfc70fa0c6b292161edf2d?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fbf76074d376405401f693cd57c3a7a456b291f39eb9ad&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/bf76074d376405401f693cd57c3a7a456b291f39eb9ad?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F819e2c3053fdc9a802916bcbba1c92036b292063bff75&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/819e2c3053fdc9a802916bcbba1c92036b292063bff75?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd2499d54f1257731e0c8b375c89c906d6b29211532b24&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/d2499d54f1257731e0c8b375c89c906d6b29211532b24?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡21日马新社讯）ASG Advanced私人有限公司获委为特百惠（Tupperware）在马来西亚的唯一授权经销商，并于2027年1月8日起生效。
 
@@ -712,8 +636,6 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 標籤：特百惠委任唯一经销商续留大马市场、news malaysia
 
-<<<<<<< HEAD
-=======
 
 ---
 ### HKC、KOORUI 和 ANTGAMER 携“SEE WHAT’S NEXT”亮相 CES 2027
@@ -740,8 +662,6 @@ HKC 是一家显示技术公司，专注于显示器及其他显示产品的研�
 
 除同名品牌外，HKC 还运营两个专业显示器品牌。消费品牌 KOORUI 提供一系列面向游戏、工作和娱乐的显示器产品。电竞品牌 ANTGAMER 专注于面向竞技游戏的高刷新率显示器。
 
-媒体联系方式： global@hkcdisplay.com marketing@koorui.com global@antgamer.net
-
 网站： www.hkcglobal.net/ koorui.com/ www.antgamer.net/
 
 此公告随附的照片可在以下网址查看： https://www.globenewswire.com/NewsRoom/AttachmentNg/5aad454e-1668-42fa-8a00-05ecf2f2fbfd
@@ -752,13 +672,12 @@ SOURCE: HKC Corporation Limited
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/831bc11a99fd4eee692a2cd6780d312e5ee5bb2f72b3d-medium?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Faa1ae3877972baaa923e7cfe9ff404d26b2ba4d736744-medium&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/aa1ae3877972baaa923e7cfe9ff404d26b2ba4d736744-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：HKC、news malaysia
 
 
 ---
->>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”，树立移动交易新标杆
 
 *2026-12-23 16:26｜BERNAMA*
@@ -795,77 +714,8 @@ DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacemen
 
 標籤：PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”、树立移动交易新标杆、news malaysia
 
-<<<<<<< HEAD
-### YYForce (NASDAQ: YFOR) 任命 Ren Diao 博士为首席架构官，全面加速集团 AI 转型
-
-*2026-12-23 14:14｜BERNAMA*
-
-YYForce (NASDAQ: YFOR) 任命 Ren Diao 博士为
-
-这位前 QuikBot 联合创始人、剑桥大学校友将掌舵 YYForce 技术架构，统筹整合集团物理 AI、机器人中间件及智能体 AI 基础设施
-
-新加坡, Dec 23 (Bernama) -- YYForce Inc. (NASDAQ: YFOR)（以下简称“YYForce”或“公司”）是一家业务遍及亚洲和中东地区、AI 赋能的一线劳动力、机器人及设施解决方案提供商，今日宣布任命 Ren Diao 博士为首席架构官。在这一新设立的高管职位上，Diao 博士将主导集团的技术升级路线图，推动 YYForce 旗下的软件、劳动力及机器人生态系统向全面 AI 集成架构转型。
-
-Diao 博士拥有十余年工程和研发管理经验，深耕物理 AI、云原生架构及自主机器人集群编排领域。加入 YYForce 之前，他曾担任 QuikBot Technologies Pte. Ltd. 的联合创始人兼首席科学家，主导设计了面向异构机器人集群的零信任编排与治理平台，该平台已部署于新加坡、阿联酋及日本的楼宇和城市级应用场景。在他的技术领导下，QuikBot 在 South Beach Singapore 启动商业运营，与 Suntec City、One North、Mapletree Business City 和 Punggol Digital District 签署智慧园区谅解备忘录，获评“2025 年 SLA 年度中小企业物流合作伙伴”，并入选 The Robot Report“2025 值得关注百家机器人初创企业”(100 Robotics Startups to Watch 2025) 榜单。
-
-此前，Diao 博士曾历任多项高级技术管理职务，包括 Shenzhen Moying Robotics Technology Co., Ltd. 研发副总裁、Guangdong Anda Automation Solutions Co., Ltd. 联席首席技术官兼研究院副院长，以及 Candela (Shenzhen) Technology Innovate Co., Ltd. 软件工程副总裁。在 Candela 任职期间，他构建了云端与机器人软件平台，助力该公司随后被 Yuhetian Environment (SZSE: 300815) 收购。在职业生涯早期，他曾于伦敦 Wandera 担任数据科学总监，负责大规模实时流分析与异常检测系统。
-
-他拥有阿伯里斯特维斯大学计算机科学博士学位、伯明翰大学互联网软件系统硕士学位（优异成绩），以及剑桥大学计算机科学学士和硕士学位。作为模糊系统、特征选择和集成学习领域的资深学者，其学术成果已被引用超过 1,200 次；近期研究聚焦于视觉-语言-动作 (VLA) 模型以及面向具身 AI 的垂直领域基础模型蒸馏。
-
-YYForce 董事长兼首席执行官 Mike Fu 表示：“我们非常高兴 Ren Diao 博士加入 YYForce 高管团队。随着我们在全球不断扩大机器人部署规模、拓展数字化楼宇平台及一线劳动力解决方案，拥有一位兼具云原生软件和物理 AI 专业知识的世界级架构师至关重要。他在机器人中间件和智能体 AI 基础设施方面的深厚专业知识，将帮助我们整合技术栈，推动 YYForce 的 AI 赋能业务增长迈入新阶段。”
-
-YYForce 首席架构官 Ren Diao 博士表示：“YYForce 已在亚洲及中东地区构建起涵盖五星级酒店服务、设施管理及商用机器人的强大运营网络。我期待与 Mike 及工程团队紧密合作，打造一个统一、可扩展的架构。由此将中间件、云服务与智能体 AI 深度融合，使我们的各个平台与机器人集群作为单一的智能、可部署生态系统运转。”
-
-在 YYForce，Diao 博士将负责集团核心平台的架构整合，涵盖 YY Circle、Yolara AI、24iFM 以及机器人即服务 (RaaS) 业务。他还将建立标准化、合规级 AI 基础设施，以支持不断扩展的企业部署。
-
-YYForce Inc. (NASDAQ: YFOR) 是一家 AI 赋能的劳动力解决方案与综合设施管理服务提供商，业务遍及亚洲及其他地区。公司以“通过 AI、机器人技术及综合劳动力解决方案变革一线工作”为使命，将人员、智能软件与商用机器人整合为一个互联生态。其业务组合涵盖智能劳动力匹配 (YY Circle、Yolara AI)、数字物业管理 (24iFM)，以及服务机器人的部署、租赁与维护，以及人形机器人的研发，服务于酒店、设施管理、零售、物流及其他以一线员工为主导的行业。秉持“开创人与智能技术共同发展的未来工作模式”的愿景，YYForce 帮助企业提升生产力、改善日常体验，并打造更智能、更可持续的员工队伍。
-
-如需了解更多信息，请访问 https://www.yyforce.ai 。
-
-本新闻稿包含《1933 年证券法》（修订版）第 27A 条及《1934 年证券交易法》（修订版）第 21E 条所定义的前瞻性陈述，包括关于公司技术路线图、AI 集成计划及未来增长的陈述。这些陈述基于当前预期，并受各种风险和不确定性影响，可能导致实际结果与预期存在重大差异，包括公司整合其技术平台与机器人业务的能力；技术研发的成本、进度与成败；高管团队过渡与人才留任；网络安全与数据保护要求；对第三方硬件、软件及云服务提供商的依赖；客户对 AI 赋能服务的采纳率；以及公司最新 20-F 表格年度报告“风险因素”(Risk Factors) 部分及其向美国证券交易委员会提交的其他文件中所述的其他风险。文中提及的第三方公司、组织及奖项仅供参考，并不代表相关方提供背书或存在合作关系。除法律要求外，公司无义务更新前瞻性陈述。
-
-投资者关系部 电子邮箱：ir@yyforce.ai 网站： https://www.yyforce.ai
-
-此公告随附的照片可在以下网址查看： https://www.globenewswire.com/NewsRoom/AttachmentNg/b24cf63e-c7e2-45c5-8a42-897775291e33
-
-SOURCE: YYForce Inc.
-
-標籤：全面加速集团 AI 转型、news malaysia
-
-### 槟城接获179宗汽油质量投诉·内贸部：仅1样本含水量超标
-
-*2026-12-23 13:10｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6113c9c8044cc6857769787507b587776249621d365b2&q=75"></div>
-
-（乔治市23日马新社讯）尽管接获多宗汽油质量投诉，槟城国内贸易及生活成本部采集的135份RON95汽油样本中，只有一份样本的含水量略微超出允许水平。
-
-国内贸易及生活成本部槟州主任杰根指出，分析结果显示，其余134份样本的含水量均低于0.05%的允许水平。
-
-“我们总共收到179宗关于汽油质量问题的投诉，涉及4个品牌及37家油站。
-
-“针对两个品牌，共开设76份调查档案，至于另外两个品牌，由于投诉内容被证实与此事无关，因此没有开档调查或采集样本。”
-
-他今日在槟州2026年圣诞节价格统制计划（SHMMP）推介礼后，在记者会上这么说。
-
-杰根提到，所采集的汽油样本不仅来自投诉者送往维修厂的车辆，也取自油站、燃油储存库及其他地点。
-
-他说，有关样本的分析结果已提呈至布城内贸部总部，以展开进一步调查及采取后续行动。
-
-对于投诉进展，他说，自11月以来，该部未接获任何有关此事的新投诉。
-
-不过，他指出，少数投诉者疑似试图趁机将车辆原有的损坏问题归咎于汽油质量问题，但在被要求提供证据后，便撤回投诉。
-
-此前，槟州内贸部接获163宗涉及RON95汽油质量问题的投诉，涉及两个油站品牌。
-
-有关课题于今年10月初开始受到关注，当时社交媒体流传有关RON95汽油中混有水分的指控，并将此问题与一些车主在槟城数家油站添油后出现车辆故障联系起来。
-
-標籤：槟城接获179宗汽油质量投诉·内贸部：仅1样本含水量超标、news malaysia
-
-=======
 
 ---
->>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 逾213亿令吉多缴税款已退还 · 允商家更新电子发票资料免罚
 
 *2026-12-21 20:38｜BERNAMA*
@@ -912,6 +762,8 @@ SOURCE: YYForce Inc.
 
 標籤：逾213亿令吉多缴税款已退还 · 允商家更新电子发票资料免罚、news malaysia
 
+
+---
 ### 石油收入占比降至15% · 财政逐步摆脱油价牵动
 
 *2026-12-21 12:53｜BERNAMA*
@@ -958,6 +810,8 @@ SOURCE: YYForce Inc.
 
 標籤：石油收入占比降至15% · 财政逐步摆脱油价牵动、news malaysia
 
+
+---
 ### 强化中小微企业生态系统·企合部扩大融资市场准入
 
 *2026-12-20 14:00｜BERNAMA*
@@ -1012,6 +866,8 @@ SOURCE: YYForce Inc.
 
 標籤：强化中小微企业生态系统·企合部扩大融资市场准入、news malaysia
 
+
+---
 ### 推槟城港口私人5G试点计划 · 张念群冀扩大工业领域应用【视频】
 
 *2026-12-19 09:08｜BERNAMA*
@@ -1048,6 +904,8 @@ SOURCE: YYForce Inc.
 
 標籤：推槟城港口私人5G试点计划 · 张念群冀扩大工业领域应用【视频】、news malaysia
 
+
+---
 ### 安华：年拨10亿仍不足应付债务 · 联土局完整报告料明年初呈内阁
 
 *2026-12-17 14:44｜BERNAMA*
@@ -1080,6 +938,8 @@ SOURCE: YYForce Inc.
 
 標籤：安华：年拨10亿仍不足应付债务 · 联土局完整报告料明年初呈内阁、news malaysia
 
+
+---
 ### MIMOS研发转为市场导向 · 科技创新须解决实际问题
 
 *2026-12-17 10:40｜BERNAMA*
@@ -1126,6 +986,8 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 標籤：MIMOS研发转为市场导向 · 科技创新须解决实际问题、news malaysia
 
+
+---
 ### 税收局：停用纸本CP55表格·明年7月起MyTax委税务代理
 
 *2026-12-15 18:17｜BERNAMA*
@@ -1160,17 +1022,13 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 標籤：税收局：停用纸本CP55表格·明年7月起MyTax委税务代理、news malaysia
 
+
+---
 ### 加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献
 
 *2026-12-14 16:23｜BERNAMA*
 
-<<<<<<< HEAD
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F67f45e1e9f6221edabbf6fc49f62a5096b1fa794642b4&q=75"></div>
-=======
-加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献
-
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/67f45e1e9f6221edabbf6fc49f62a5096b1fa794642b4?w=1200&ssl=1&quality=75"></div>
->>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 （吉隆坡14日马新社讯）首相拿督斯里安华悼念享年88岁的加拿大前总理保罗马丁，缅怀这名坚守原则的政治家，以及在自己身陷囹圄期间一直给予支持的挚友。
 
@@ -1182,34 +1040,25 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 安华肯定马丁在创立二十国集团（G20）的过程中起到关键作用，也是为全球最贫困国家争取债务减免的坚定倡导者。
 
-<<<<<<< HEAD
-=======
-RelatedNews Recommended
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/a8fd7039a80d4e4369a22a98bd85d99266c02710f0cc8-medium?w=1200&ssl=1&quality=75"></div>
-
-元首再度谕令正副部长留任·确保联邦政府完成本届任期
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/831bc11a99fd4eee692a2cd6780d312e5ee5bb2f72b3d-medium?w=1200&ssl=1&quality=75"></div>
-
-国家网安威胁升至警戒级·公众受促防诈骗身份盗用
-
-HKC、KOORUI 和 ANTGAMER 携“SEE WHAT’S NEXT”亮相 CES 2027
-
->>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 標籤：加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献、news malaysia
 
+
+---
 ### 用户反映Meta旗下平台故障·Whatsapp面子书IG受影响
 
-*2026-12-14 16:24｜BERNAMA*
+*2026-12-14 16:24*
 
-<<<<<<< HEAD
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4f12369e444e0c33b14c923623e28b315ea143b30066c&q=75"></div>
-=======
-用户反映Meta旗下平台故障·Whatsapp面子书IG受影响
+|
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/bm/assets/img/bernama.png?w=1200&ssl=1&quality=75"></div>
+
+国际
+
+14/12/2026 04:24 PM
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/4f12369e444e0c33b14c923623e28b315ea143b30066c?w=1200&ssl=1&quality=75"></div>
->>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 （伊斯坦堡14日马新社讯）社交媒体巨擘Meta疑出现服务中断，部分用户反映难以登入各自的账号。
 
@@ -1217,23 +1066,62 @@ HKC、KOORUI 和 ANTGAMER 携“SEE WHAT’S NEXT”亮相 CES 2027
 
 尽管这次服务中断的规模和受影响的平台尚不明确，但实时监测网络服务故障的网站Downdetector已录得用户通报数量激增。
 
-<<<<<<< HEAD
-=======
-RelatedNews Recommended
+KEYWORDS
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/a8fd7039a80d4e4369a22a98bd85d99266c02710f0cc8-medium?w=1200&ssl=1&quality=75"></div>
 
-元首再度谕令正副部长留任·确保联邦政府完成本届任期
+1h ago
 
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/831bc11a99fd4eee692a2cd6780d312e5ee5bb2f72b3d-medium?w=1200&ssl=1&quality=75"></div>
 
-国家网安威胁升至警戒级·公众受促防诈骗身份盗用
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/img_350x219_23.jpg?w=1200&ssl=1&quality=75"></div>
 
-HKC、KOORUI 和 ANTGAMER 携“SEE WHAT’S NEXT”亮相 CES 2027
+<div align="center"><img src="https://i0.wp.com/bernama.com/en/assets/img/kerjaya.png?w=1200&ssl=1&quality=75"></div>
 
->>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
-標籤：用户反映Meta旗下平台故障·Whatsapp面子书IG受影响、news malaysia
+BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
 
+Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+
+PORTAL KERJAYA BERNAMA
+
+BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+
+Close
+
+Para Pelanggan Yang Dihormati,
+
+Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+
+Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+
+Maklum balas yang diberikan adalah SULIT.
+
+Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+
+Sila klik pautan berikut:
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/en/assets/img/bnr-hubungi-kami.jpg?w=1200&ssl=1&quality=75"></div>
+
+General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+
+<div align="center"><img src="https://i0.wp.com/bernama.com/man/assets/img/fotoBERNAMA-eng.png?w=1200&ssl=1&quality=75"></div>
+
+Malaysian National News Agency
+
+Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
+
+[[click here]](https://bernama.com/man/news.php?id=2647857#) helpdesk[at]bernama.com
+
+Post
+
+<div align="center"><img src="https://platform-cdn.sharethis.com/img/twitter.svg"></div>
+
+<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_left.svg"></div>
+
+<div align="center"><img src="https://platform-cdn.sharethis.com/img/arrow_right.svg"></div>
+
+
+---
 ### 拉赫蒙结束访问离马
 
 *2026-12-12 12:13｜BERNAMA*
@@ -1266,6 +1154,8 @@ HKC、KOORUI 和 ANTGAMER 携“SEE WHAT’S NEXT”亮相 CES 2027
 
 標籤：拉赫蒙结束访问离马、news malaysia
 
+
+---
 ### 安华：大马支持塔吉克提议·参与工业园及贸易物流枢纽
 
 *2026-12-11 18:07｜BERNAMA*
@@ -1308,6 +1198,8 @@ HKC、KOORUI 和 ANTGAMER 携“SEE WHAT’S NEXT”亮相 CES 2027
 
 標籤：安华：大马支持塔吉克提议·参与工业园及贸易物流枢纽、news malaysia
 
+
+---
 ### 马塔加强穆斯林世界合作 · 安华：齐推动阿富汗和平【视频】
 
 *2026-12-12 09:14｜BERNAMA*
@@ -1336,6 +1228,8 @@ HKC、KOORUI 和 ANTGAMER 携“SEE WHAT’S NEXT”亮相 CES 2027
 
 標籤：马塔加强穆斯林世界合作 · 安华：齐推动阿富汗和平【视频】、news malaysia
 
+
+---
 ### 安华应拉赫蒙邀请明年出访 · 成大马首位首相官访塔吉克
 
 *2026-12-11 12:47｜BERNAMA*
@@ -1374,8 +1268,6 @@ HKC、KOORUI 和 ANTGAMER 携“SEE WHAT’S NEXT”亮相 CES 2027
 
 標籤：安华应拉赫蒙邀请明年出访 · 成大马首位首相官访塔吉克、news malaysia
 
-<<<<<<< HEAD
-=======
 
 ---
 ### YYForce (NASDAQ: YFOR) 任命 Ren Diao 博士为首席架构官，全面加速集团 AI 转型
@@ -1420,7 +1312,6 @@ SOURCE: YYForce Inc.
 
 
 ---
->>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### Parabilis Medicines 启动 Zolucatetide 治疗硬纤维瘤的全球 3 期 Pedestal 注册临床试验
 
 *2026-12-18 18:24｜BERNAMA*
@@ -1477,6 +1368,8 @@ SOURCE: Parabilis Medicines, Inc.
 
 標籤：news malaysia
 
+
+---
 ### YYForce (NASDAQ：YFOR) 在新加坡推出 AI 无人机外立面清洗服务
 
 *2026-12-18 17:53｜BERNAMA*
@@ -1501,6 +1394,8 @@ FacadeVision AI 的推出，正值新加坡对自动化建筑维护和清洁能�
 
 標籤：news malaysia
 
+
+---
 ### Xoople 与 Multiverse Computing 宣布建立战略合作，推进 AI 驱动的地球智能
 
 *2026-12-18 18:03｜BERNAMA*
@@ -1513,23 +1408,10 @@ Multiverse Computing
 
 此次合作将 Xoople 在提供结构化、持续更新的地球数据方面的能力，与 Multiverse Computing 在高效 AI、模型压缩及先进优化算法方面的专长相结合。双方旨在共同赋能全球企业及政府机构，从地球数据中提取更大价值，理解物理世界的变化，并做出更明智的运营与战略决策。
 
-<<<<<<< HEAD
-=======
-RelatedNews Recommended
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/a8fd7039a80d4e4369a22a98bd85d99266c02710f0cc8-medium?w=1200&ssl=1&quality=75"></div>
-
-元首再度谕令正副部长留任·确保联邦政府完成本届任期
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/831bc11a99fd4eee692a2cd6780d312e5ee5bb2f72b3d-medium?w=1200&ssl=1&quality=75"></div>
-
-国家网安威胁升至警戒级·公众受促防诈骗身份盗用
-
-HKC、KOORUI 和 ANTGAMER 携“SEE WHAT’S NEXT”亮相 CES 2027
-
->>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 標籤：Xoople 与 Multiverse Computing 宣布建立战略合作、推进 AI 驱动的地球智能、news malaysia
 
+
+---
 ### ​GTCFX 在迪拜举行 Golden Falcon Awards 2026 颁奖典礼，表彰年度成就
 
 *2026-12-18 11:14｜BERNAMA*
@@ -1572,6 +1454,8 @@ DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacemen
 
 標籤：表彰年度成就、news malaysia
 
+
+---
 ### AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系，驱动业务增长
 
 *2026-12-17 19:16｜BERNAMA*
@@ -1592,6 +1476,8 @@ AWING 的生态体系由四大商业解决方案构成：
 
 標籤：AWING 深耕越南十年后战略焕新、推出六大解决方案生态体系、驱动业务增长、news malaysia
 
+
+---
 ### 国际关注度大幅攀升，昭示阿根廷新机遇
 
 *2026-12-17 11:26｜BERNAMA*
@@ -1623,204 +1509,3 @@ SOURCE: HENLEY & PARTNERS GROUP HOLDINGS LTD
 <div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/831bc11a99fd4eee692a2cd6780d312e5ee5bb2f72b3d-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：国际关注度大幅攀升、昭示阿根廷新机遇、news malaysia
-<<<<<<< HEAD
-
-### 第 21 届 PropertyGuru 亚洲不动产奖总决赛，树立了横跨 13 个多元且富有弹性的市场的卓越地产标准
-
-*2026-12-16 15:54｜BERNAMA*
-
-第 21 届 PropertyGuru 亚洲不动产奖总决
-
-2026 年 PROPERTYGURU 亚洲不动产奖系列落幕，GUOCOLAND 荣获最佳开发商（亚洲），CHENG HSING YAO 获颁 PROPERTYGURU 标志性人物奖
-
-曼谷, Dec 16 (Bernama) -- 第 21 届 PropertyGuru 亚洲不动产奖总决赛于曼谷 The Athenee Hotel, a Luxury Collection Hotel 举行，在 80 多个备受瞩目的奖项类别中树立了卓越标准。
-
-2026 年 PropertyGuru 亚洲不动产奖系列活动的压轴盛典，汇聚了来自亚太地区 13 个房地产市场的获奖者，表彰在不断变革的全球市场中树立卓越标准的开发商和设计师。
-
-新加坡 GuocoLand 摘得当晚最高荣誉——最佳开发商（亚洲）。GuocoLand 集团首席执行官 Cheng Hsing Yao 获颁 PropertyGuru 标志性人物奖，以表彰其对行业的杰出贡献。
-
-印度尼西亚企业以 14 项大奖领跑各市场，其中 Paramount Land 荣获最佳商业开发商（亚洲）。中国香港和澳门以 11 项大奖紧随其后，Henderson Land Development Company Limited 获颁最佳可持续发展开发商（亚洲），旗下 Central Yards 项目更是包揽多个类别奖项。
-
-泰国和新加坡各获 10 项大奖，泰国由 Proud Real Estate 领衔，荣获最佳豪宅开发商（亚洲）。新加坡的获奖成果包括 GuocoLand 所获奖项，以及 UOL Group Limited 荣获的最佳酒店开发商（亚洲）奖和 Jean Yip Developments 荣获的最佳精品住宅/有地住宅开发商（亚洲）奖。
-
-菲律宾和马来西亚各获 7 项，菲律宾由 Cebu Landmasters, Inc. 领衔，斩获最佳住宅/有地住宅开发商（亚洲）和最佳精品开发商（亚洲）；马来西亚由 JLand Group 领衔，获评最佳城镇开发商（亚洲）。
-
-中国大陆获 6 项，澳大利亚获 5 项，其中包括 OSK Property 获评最佳生活方式开发商（亚洲）。越南获 4 项，日本 2 项，斯里兰卡 2 项。
-
-评审团由 GroupGSA Vietnam 总经理 Thien Duong 领衔，成员包括：Ajai A Kapoor (印度 360 degrees - Real Estate Services 首席执行官)；Cyndy Tan Jarabata (菲律宾 TAJARA Leisure & Hospitality Group Inc. 总裁) ；Datuk Ar. Ezumi Harzani Ismail (马来西亚 Malaysian Institute of Architects 2020-2022 年主席)；Dr. Nirmal De Silva (斯里兰卡 Paramount Realty 董事/首席执行官)；Eddie Guillemette (日本 Midori no Ki (MnK) 首席执行官)；Hendra Hartono (印度尼西亚 PT. Leads Property Services Indonesia 首席执行官)；Ivan Lam (澳大利亚 Charter Keck Cramer 国际业务执行董事)；Ken Ip (中国大陆 Asia MarTech Society 主席)；Paul Tse (中国香港和澳门 Macao Association of Building Contractors and Developers 会长)；Roy Ling (新加坡 FollowTrade 首席执行官、董事会董事兼兼职教授)；以及 Suphin Mechuchep (泰国 Primo Service Solution 首席执行官)。
-
-总决赛评审团主席 Thien Duong 表示：“今年的总决赛旨在庆祝设计从最初的草图到最终细节的完整实现。亚洲最优秀的开发商共享一个信念：一个地产项目源自一个完整构想，而非零散决策的堆砌。在这些类别中屡次获奖的开发商之所以实至名归，是因为他们从土地开发和总体规划，到建筑、室内及景观设计，始终贯彻同一理念。这些获奖成果涵盖从超豪华住宅到首次置业者的首套住房，涉及从科伦坡到宿务、从曼谷到布里斯班的广阔区域，展现了市场的完整面貌。让获奖者脱颖而出的是，他们将可持续性、健康福祉和社区融入产品本身，并以数十年为尺度评判成功。”
-
-PropertyGuru 亚洲不动产奖及活动董事总经理 Jules Kay 表示：“祝贺所有 Best in Asia 的获奖者，他们在不断变化的全球市场中树立了卓越标杆。在整个区域，市场需求正青睐具有弹性的项目，而这一趋势也体现在本届总决赛所表彰的开发商和设计实践中。随着亚洲各地房地产市场再平衡或经历自身转型，清晰的标杆正在显现：品质、战略定位和持久价值。在资本成本上升、市场需求日益审慎的背景下，亚洲最优秀的住宅、商业、综合用途及社区类地产项目正在为行业指明发展方向。致每一位获奖者：你们为未来一年树立了标准，这片区域的城市建设未来可期。”
-
-第 21 届 PropertyGuru 亚洲不动产奖总决赛由 PropertyGuru Group 主办，获得金牌赞助商 LeadingRE、银牌赞助商 MytePro、铜牌赞助商 Sub-Zero & Wolf 支持；官方杂志为 Property Report by PropertyGuru；媒体合作伙伴包括 Apartments.com.au、Bridges、BusinessWorld、d+a Magazine、Detik.com、Gazet International、Hot Magazine、Inquirer Property、Inquirer.net、Kompas.com、Luxury Society Asia、Manila Bulletin、Niaga Times、Penang Property Talk、Philippine Daily Inquirer、PhilStar Property、Philtimes.com.au、Prop2morrow、RealEstateNews.ph、REm Thailand、SquareRooms Magazine、Tatler Homes、TerraBKK、The Grid Asia、The Malaysia Voice、The Philippine Star 和 Top 10 of Asia；支持合作伙伴为 ULI Asia Pacific；支持协会为 AIA Southeast Asia、Australia Malaysia Business Council – Victoria (AMBC-Vic) 和 Australasia Property Advisory Association (APAA)；官方交通合作伙伴为 Bolt for Business；官方快递为 EZY Express；官方 AI 照片体验合作伙伴为 Gump；官方服装合作伙伴为 President Tailors；官方监督机构为 HLB。
-
-如需了解更多信息，请发送邮件至 awards@propertyguru.com 或访问官方网站： AsiaPropertyAwards.com 。
-
-最佳开发商（亚洲） GuocoLand — 新加坡（获奖） Cebu Landmasters, Inc. — 菲律宾 Home Lands Skyline (Private) Limited — 斯里兰卡 Mitsubishi Estate Co., Ltd. — 日本 Sansiri Public Company Limited — 泰国 Sinar Mas Land — 印度尼西亚 Timber Land Group — 马来西亚 TPP — 中东
-
-最佳豪宅开发商（亚洲） Proud Real Estate — 泰国（获奖） Landco Pacific Corporation — 菲律宾 Sterling Global — 澳大利亚
-
-最佳住宅/有地住宅开发商（亚洲） Cebu Landmasters, Inc. — 菲律宾（获奖）
-
-最佳城镇开发商（亚洲） JLand Group — 马来西亚（获奖）
-
-最佳工业开发商（亚洲） Aboitiz Economic Estates — 菲律宾（获奖）
-
-最佳可持续发展开发商（亚洲） Henderson Land Development Company Limited — 中国香港和澳门（获奖） Aboitiz Economic Estates — 菲律宾 Landco Pacific Corporation — 菲律宾 UOL Group Limited — 新加坡
-
-最佳商业开发商（亚洲） Paramount Land — 印度尼西亚（获奖）
-
-最佳酒店开发商（亚洲） UOL Group Limited — 新加坡（获奖）
-
-最佳生活方式开发商（亚洲） OSK Property — 澳大利亚（获奖） Palm Lake Resort — 澳大利亚
-
-最佳社区开发商（亚洲） PHirst Park Homes Inc. — 菲律宾（获奖）
-
-最佳国际合作伙伴开发商（亚洲） Nomura Real Estate Vietnam (NREV) — 越南（获奖）
-
-最佳精品开发商（亚洲） Landco Pacific Corporation — 菲律宾（获奖）
-
-最佳精品住宅/有地住宅开发商（亚洲） Jean Yip Developments — 新加坡（获奖）
-
-最佳地标开发项目（亚洲） 重庆来福士 / Raffles City Chongqing （开发商 凯德发展（中国）/ CapitaLand Development (China)）— 中国大陆（获奖） The Landmark Nagoya Sakae（开发商：Mitsubishi Estate Co., Ltd.） — 日本
-
-最佳地标酒店开发项目（亚洲） The 13 Palace — 中国香港和澳门（获奖）
-
-最佳大型城镇开发项目（亚洲） PIK2 Sedayu Indo City（开发商：Agung Sedayu Group & Salim Group）— 印度尼西亚（获奖） EcoLakes My Phuoc（开发商：SetiaBecamex）— 越南
-
-最佳城镇开发项目（亚洲） Kota Wisata（开发商：Sinar Mas Land）— 印度尼西亚（获奖） Taman Impian Emas（开发商：Gunung Impian Development Sdn Bhd）— 马来西亚
-
-最佳绿色城镇开发项目（亚洲） Kota Baru Parahyangan（开发商：PT Belaputera Intiland）— 印度尼西亚（获奖）
-
-最佳绿色商业开发项目（亚洲） Central Yards（开发商：Henderson Land Development Company Limited）— 中国香港和澳门（获奖） MFG 深圳 SIC 深湾睿云中心 / MFG Shenzhen SIC Super Headquarters Center（开发商：MFG）— 中国大陆
-
-最佳智能商业开发项目（亚洲） Ibrahim Technopolis (IBTEC) - Aspiration Park（开发商：JLand Group）— 马来西亚（获奖）
-
-最佳改造商业开发项目（亚洲） Suzhou MixC World / 苏州万象天地（开发商：Lead8）— 中国大陆（获奖）
-
-最佳生活方式商业开发项目（亚洲） Central Yards（开发商：Henderson Land Development Company Limited）— 中国香港和澳门（获奖）
-
-最佳工业开发项目（亚洲） Subang Smartpolitan（开发商：Suryacipta）— 印度尼西亚（获奖） TARI Estate（开发商：Aboitiz Economic Estates）— 菲律宾
-
-最佳豪华混合用途开发项目（亚洲） Layan Verde（开发商：Villa Carte Group）— 泰国（获奖）
-
-最佳混合用途开发项目（亚洲） Central Yards（开发商：Henderson Land Development Company Limited）— 中国香港和澳门（获奖） R&F Princess Cove（开发商：R&F Development Sdn Bhd）— 马来西亚
-
-最佳已竣工混合用途开发项目（亚洲） {Wuhan Alibaba Center / 武汉阿里中心（开发商：Benoy / Benoy贝诺）— 中国大陆（获奖） Biz Hub at LIMA Estate（开发商：Aboitiz Economic Estates）— 菲律宾
-
-最佳豪华酒店开发项目（亚洲） Paradisus by Meliá Bali — 印度尼西亚（获奖） HOTELA（开发商：HOTELA CITIES）— 日本 The 13 Palace — 中国香港和澳门
-
-最佳豪华别墅开发项目（亚洲） %Villa Rusutsu（开发商：GA Partners Co., Ltd.） — 日本（获奖）
-
-最佳酒店开发项目（亚洲） Canopy by Hilton Bangkok Sukhumvit（开发商：LLAN Asset）— 泰国（获奖） NoMad Hilton Singapore（开发商：UOL Group Limited — 新加坡 Radisson RED Cebu Mandaue（开发商：Cebu Landmasters, Inc.）— 菲律宾
-
-最佳度假村开发项目（亚洲） Samara Lombok - A Destination by Hyatt（开发商：PT Lombok Torok Developments）— 印度尼西亚（获奖） Akkulla Villa Bali（开发商：PT. Sinar Mulia Perdana）— 印度尼西亚
-
-最佳零售开发项目（亚洲） Central Yards（开发商：Henderson Land Development Company Limited）— 中国香港和澳门（获奖）
-
-最佳文化零售开发项目（亚洲） Zhongguancun ART Park / 中关村 Art Park 大融城（开发商：CAN Design）— 中国大陆（获奖）
-
-最佳办公开发项目（亚洲） Central Yards（开发商：Henderson Land Development Company Limited）— 中国香港和澳门（获奖） UOA Parc Tower（开发商：UOA Group）— 越南
-
-最佳超豪华高层公寓开发项目（亚洲） Armani Hallson Bukit Bintang（开发商：Armani Group）— 马来西亚（获奖）
-
-最佳豪华公寓开发项目（亚洲） Central Park Boulevard, Port City Colombo（开发商：Home Lands Port City (Private) Limited）— 斯里兰卡（获奖） Aura（开发商：OSK Property）— 澳大利亚 SURO Collection Saigon（开发商：Vietnam GS Enterprise (VGSE)）— 越南 The Riviera Malibu Residences（开发商：The Riviera Group Thailand）— 泰国
-
-最佳高端公寓开发项目（亚洲） Smart-Green Residential Redevelopment at 88 Pan Hoi Street（开发商：Henderson Land Development Company Limited 和 Swire Properties Limited）— 中国香港和澳门（获奖） Skye at Holland（开发商：UOL Group Limited, CapitaLand Development Pte Ltd, Singapore Land Group Limited, Kheng Leong Co.）— 新加坡 The Wave Towers（开发商：Cebu Landmasters, Inc.）— 菲律宾
-
-最佳中端公寓开发项目（亚洲） Springleaf Residence（开发商：GuocoLand 和 Hong Leong Holdings）— 新加坡（获奖） North Grove at Pristina Town（开发商：Cebu Landmasters, Inc.）— 菲律宾 SkySOLIS（开发商：SkyWorld Vietnam）— 越南 The Peak Shinsaibashi Tsuki（开发商：FMI Japan）— 日本
-
-最佳经济型公寓开发项目（亚洲） MLIMA Kiara（开发商：Infra Park Sdn Bhd）— 马来西亚（获奖）
-
-最佳公寓开发项目（亚洲） The Spinnaker（开发商：Landco Pacific Corporation）— 菲律宾（获奖） Springleaf Residence（开发商：GuocoLand 和 Hong Leong Holdings）— 新加坡 The Palace（开发商：TPP）— 中东
-
-最佳超豪华住宅/有地住宅开发项目（亚洲） Island Villa at NavaPark（开发商：PT. Bumi Parama Wisesa (Hongkong Land & Sinar Mas Land)）— 印度尼西亚（获奖）
-
-最佳豪华住宅/有地住宅开发项目（亚洲） Palm Lake Resort Pelican Waters（开发商：Palm Lake Group）— 澳大利亚（获奖） Richmond at Kota Wisata（开发商：Sinar Mas Land）— 印度尼西亚
-
-最佳高端住宅/有地住宅开发项目（亚洲） Leyora at Kota Wisata Ecovia（开发商：PT Kurnia Sinergi Mas (JV Sinar Mas Land & Sumitomo Forestry)）— 印度尼西亚（获奖）
-
-最佳中端住宅/有地住宅开发项目（亚洲） bée（开发商：Faire Development）— 马来西亚（获奖）
-
-最佳经济型住宅/有地住宅开发项目（亚洲） Ixora Garden - Sari Alamanda 4 Phase 2（开发商：Amalan Setar (M) Sdn Bhd）— 马来西亚（获奖）
-
-最佳住宅/有地住宅开发项目（亚洲） SunCasa Villa（开发商：VSIP JV）— 越南（获奖） 35 Chancery Lane Developments（开发商：Jean Yip Developments）— 新加坡 Casa Mira Homes GenSan（开发商：Cebu Landmasters, Inc.）— 菲律宾 丽华雅苑 / Leewah Villas（开发商：Shanghai XIYI Investment Management Co., Ltd. / 上海锡毅投资管理有限公司） — 中国大陆
-
-最佳豪华康养公寓开发项目（亚洲） The Residences at InterContinental Phuket Resort（开发商：Proud Real Estate）— 泰国（获奖）
-
-最佳康养公寓开发项目（亚洲） Aura（开发商：OSK Property）— 澳大利亚（获奖）
-
-最佳绿色豪华住宅开发项目（亚洲） Grand Bangkok Boulevard Ratchaphruek-Phrannok（开发商：SC）— 泰国（获奖）
-
-最佳生活方式公寓开发项目（亚洲） Garden Towers（开发商：Finbar）— 澳大利亚（获奖） Oazi（开发商：Bhoomi Realty Holdings (Pvt) Ltd）— 斯里兰卡
-
-最佳生活方式住宅/有地住宅开发项目（亚洲） Palm Lake Resort Pelican Waters（开发商：Palm Lake Group）— 澳大利亚（获奖） District East（开发商：PT Triniti Dinamik Tbk / True Land）— 印度尼西亚 The Villages at LIMA Estate（开发商：Aboitiz Land, Inc.）— 菲律宾
-
-最佳多代同堂公寓开发项目（亚洲） The Upper East Saigon（开发商：BACH LOC Member of Hasco Holdings）— 越南（获奖）
-
-最佳海景公寓开发项目（亚洲） The Palm Beach Residences at Riverwalk Island（开发商：Agung Sedayu Group & Salim Group）— 印度尼西亚（获奖）
-
-最佳河景公寓开发项目（亚洲） Rhythm Charoennakhon Iconic（开发商：AP (Thailand) Public Company Limited）— 泰国（获奖）
-
-最佳高尔夫球场景观住宅/有地住宅开发项目（亚洲） The Links Golf Villa（开发商：PT New Kuta Golf and Ocean View）— 印度尼西亚（获奖）
-
-最佳交通配套公寓开发项目（亚洲） Smart-Green Residential Redevelopment at 88 Pan Hoi Street（开发商：Henderson Land Development Company Limited 和 Swire Properties Limited）— 中国香港和澳门（获奖） Khải Hoàn Imperial（开发商：Khai Hoan Land）— 越南
-
-最佳投资型住宅/有地住宅开发项目（亚洲） Hideaway Pandawa（开发商：Kane Capital Partners）— 印度尼西亚（获奖）
-
-最佳自然融合开发项目（亚洲） Springleaf Residence（开发商：GuocoLand 和 Hong Leong Holdings）— 新加坡（获奖） The Palace（开发商：TPP）— 中东
-
-最佳长者居住开发项目（亚洲） Smart-Green Residential Redevelopment at 88 Pan Hoi Street（开发商：Henderson Land Development Company Limited 和 Swire Properties Limited）— 中国香港和澳门（获奖）
-
-最佳改造住宅开发项目（亚洲） Hiroo Residence by R100 tokyo（开发商：ReBITA inc.）— 日本（获奖）
-
-最佳首次置业开发项目（亚洲） Vireya（开发商：PT Sinar Hankyu Hanshin Mas (JV Sinar Mas Land & Hankyu Hanshin Properties)）— 印度尼西亚（获奖）
-
-最佳入门级住宅开发项目（亚洲） PHirst Park Homes Gen San（开发商：PHirst Park Homes Inc.）— 菲律宾（获奖）
-
-最佳地标设计（亚洲） Hongqiao Qianwan Incity MEGA / 虹桥前湾印象城 MEGA（开发商：Lead8）— 中国大陆（获奖） Central Yards（开发商：Henderson Land Development Company Limited）— 中国香港和澳门 The 13 Palace — 中国香港和澳门
-
-最佳城镇总体规划设计（亚洲） Arena Larkin（开发商：JLand Group）— 马来西亚（获奖） EcoXuan Lai Thieu（开发商：Setia Lai Thieu）— 越南 Reignwood Park（开发商：Reignwood Group）— 泰国
-
-最佳酒店建筑设计（亚洲） NoMad Hilton Singapore（开发商：UOL Group Limited）— 新加坡（获奖） Canopy by Hilton Bangkok Sukhumvit（开发商：LLAN Asset）— 泰国 HOTELA（开发商：HOTELA CITIES）— 日本 The 13 Palace — 中国香港和澳门
-
-最佳零售建筑设计（亚洲） Astra Lifestyle Centre（开发商：Cebu Landmasters, Inc.）— 菲律宾（获奖）
-
-最佳超豪华公寓建筑设计（亚洲） SKV-51（开发商：Sansiri Public Company Limited）— 泰国（获奖）
-
-最佳高端公寓建筑设计（亚洲） Skye at Holland（开发商：UOL Group Limited, CapitaLand Development Pte Ltd, Singapore Land Group Limited, Kheng Leong Co.）— 新加坡（获奖）
-
-最佳中端公寓建筑设计（亚洲） Springleaf Residence（开发商：GuocoLand 和 Hong Leong Holdings）— 新加坡（获奖）
-
-最佳公寓建筑设计（亚洲） 623 Collins State Bank House （开发商：Sterling Global）— 澳大利亚（获奖） Central Park Boulevard, Port City Colombo（开发商：Home Lands Port City (Private) Limited）— 斯里兰卡 The Peak Shinsaibashi Jewel JY（开发商：FMI Japan）— 日本 Thomson Reserve（开发商：UOL Group Limited, CapitaLand Development Pte Ltd, Singapore Land Group Limited）— 新加坡
-
-最佳超豪华住宅/有地住宅建筑设计（亚洲） Sea Theatre Rawai（开发商：Boat Pattana）— 泰国（获奖）
-
-最佳住宅/有地住宅建筑设计（亚洲） Burasiri Well Krungthep Kreetha（开发商：Sansiri Public Company Limited）— 泰国（获奖） 30 Abernethy St, Seaforth（开发商：Aform Architecture）— 澳大利亚
-
-最佳酒店室内设计（亚洲） Canopy by Hilton Bangkok Sukhumvit（开发商：LLAN Asset — 泰国（获奖） Akkulla Villa Bali（开发商：PT. Sinar Mulia Perdana）— 印度尼西亚 HOTELA（开发商：HOTELA CITIES）— 日本 The 13 Palace — 中国香港和澳门
-
-最佳零售室内设计（亚洲） Gate M Huazhimen / Gate M 华之门广场（开发商：Sybarite / Sybarite 诗博睿）— 中国大陆（获奖）
-
-最佳办公室内设计（亚洲） UOA Parc Tower（开发商：UOA Group）— 越南（获奖）
-
-最佳公寓室内设计（亚洲） Aura（开发商：OSK Property）— 澳大利亚（获奖）
-
-最佳商业景观设计（亚洲） Central Yards（开发商：Henderson Land Development Company Limited）— 中国香港和澳门（获奖） Aurum Batam（开发商：Tana Group）— 印度尼西亚
-
-最佳高端公寓景观设计（亚洲） Skye at Holland（开发商：UOL Group Limited, CapitaLand Development Pte Ltd, Singapore Land Group Limited, Kheng Leong Co.）— 新加坡（获奖）
-
-最佳公寓景观设计（亚洲） Thomson Reserve（开发商：UOL Group Limited, CapitaLand Development Pte Ltd, Singapore Land Group Limited）— 新加坡（获奖）
-
-最佳住宅/有地住宅景观设计（亚洲） Greenwoods Country Tembalang Mas（开发商：Greenwoods Group）— 印度尼西亚（获奖） bée（开发商：Faire Development）— 马来西亚
-
-最佳销售展厅建筑设计（亚洲） Central Park Boulevard, Port City Colombo（开发商：Home Lands Port City (Private) Limited）— 斯里兰卡（获奖）
-
-PropertyGuru 标志性人物奖 GuocoLand 集团首席执行官 Cheng Hsing Yao（获奖）
-
-注： PropertyGuru 亚洲不动产奖标志仅限本文发布使用。
-
-標籤：第 21 届 PropertyGuru 亚洲不动产奖总决赛、树立了横跨 13 个多元且富有弹性的市场的卓越地产标准、news malaysia
-=======
->>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a

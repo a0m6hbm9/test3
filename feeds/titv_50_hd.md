@@ -4,7 +4,7 @@
 
 第21屆臺北城市盃青少年棒球邀請賽，12/23舉行閉幕暨頒獎典禮。這次共有32支國內外球隊參賽，經過5天、64場比賽，最終由桃園新明國中拿下冠軍，球隊也抱回多項個人獎項。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FOwdWgq165k4%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/OwdWgq165k4/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 頒獎人員一一替球員戴上獎牌，肯定他們這5天在球場上的表現。來自國內外的青少年棒球隊齊聚一堂，參與臺北城市盃青少年棒球邀請賽的閉幕典禮。
 
@@ -24,13 +24,15 @@
 
 標籤：體育
 
+
+---
 ### 城市盃青少棒新明扣倒二重 睽違14年奪冠
 
 *2026-12-23 11:39｜更新：2026-12-23 13:27｜王景涵/數位編輯*
 
 台北城市盃青少年棒球賽冠軍戰，由桃園新明國中對上新北市二重國中。新明靠著邱唯喆首局陽春全壘打先馳得點，第四局更是一口氣攻下6分，終場以10比3、五局提前結束比賽，睽違14年奪冠，也終結連續五年亞軍的紀錄。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FHL1vcj58ez4%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/HL1vcj58ez4/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 看準球一棒揮出，新明國中邱唯喆開賽首局就轟出陽春砲，替球隊先馳得點。下個打席再敲出二壘安打，打擊火力相當猛烈。
 
@@ -50,13 +52,15 @@
 
 標籤：體育
 
+
+---
 ### 羅浮高中迎聖誕 校園布置送祝福氣氛溫馨
 
 *2026-12-23 11:34｜更新：2026-12-23 13:23｜王景涵/數位編輯*
 
 迎接聖誕節，桃園市復興區羅浮高中洋溢著濃厚的過節氣氛，各班動手布置聖誕裝飾，家長會也特別進到班級發糖果送祝福，師生互動溫馨熱絡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FvXqb4Es4j48%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vXqb4Es4j48/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 隨著聖誕節即將到來，桃園市復興區羅浮高中家長會特地走訪各班發放糖果，在歡樂的歌聲中送上佳節關懷。
 
@@ -76,13 +80,15 @@
 
 標籤：原鄉
 
+
+---
 ### 原聲原語響徹五峰 北漂創作者唱出追夢故事
 
 *2026-12-23 11:26｜王景涵/數位編輯*
 
 新竹縣五峰鄉12/19舉辦清泉溫泉系列活動，首日音樂季以原聲原語為主軸，邀請多組原民歌手登臺演出，其中許多北漂追夢的音樂創作者，以族語呈現在外打拚和思鄉的心路歷程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftitv-images.tellustek.com%2F2026%2F12%2F%E5%8E%9F%E8%81%B2%E5%8E%9F%E8%AA%9E%E9%9F%BF%E5%BE%B9%E4%BA%94%E5%B3%B0-%E5%8C%97%E6%BC%82%E5%89%B5%E4%BD%9C%E8%80%85%E5%94%B1%E5%87%BA%E8%BF%BD%E5%A4%A2%E6%95%85%E4%BA%8B.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/titv-images.tellustek.com/2026/12/%E5%8E%9F%E8%81%B2%E5%8E%9F%E8%AA%9E%E9%9F%BF%E5%BE%B9%E4%BA%94%E5%B3%B0-%E5%8C%97%E6%BC%82%E5%89%B5%E4%BD%9C%E8%80%85%E5%94%B1%E5%87%BA%E8%BF%BD%E5%A4%A2%E6%95%85%E4%BA%8B.jpg?w=1200&ssl=1&quality=75"></div>
 
 五峰鄉山與光音樂季12/19熱鬧登場，集結來自各地的原民歌手接力開唱，帶來各自的族語音樂作品，對離開家鄉、到都市打拚的創作者而言，站上舞臺不只是演出，更像是唱出一路追夢的故事。
 
@@ -96,13 +102,15 @@
 
 標籤：原鄉、音樂
 
+
+---
 ### 濕冷天氣不減熱情 五峰山與光活動吸人潮
 
 *2026-12-23 11:24｜更新：2026-12-23 13:25｜王景涵/數位編輯*
 
 五峰鄉山與光系列活動，雖然周末遇上濕冷雨天，但結合清泉溫泉重新啟用，依舊吸引民眾上山體驗，也帶動周邊買氣。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fs3IvZM2_rFc%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/s3IvZM2_rFc/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 儘管周末新竹五峰山區天氣濕冷，山與光系列活動兩天遇上連續降雨，鄉公所仍然希望藉由溫泉重啟結合音樂活動，為地方帶來新氣象。
 
@@ -120,13 +128,15 @@
 
 標籤：生活
 
+
+---
 ### 金崙野溪溫泉施工封閉 旺季管制掀熱議
 
 *2026-12-23 11:22｜更新：2026-12-23 13:11｜Nxy/數位編輯*
 
 入冬後，太麻里金崙野溪溫泉吸引不少民眾及遊客前往泡湯。不過，由於臺東縣府正在進行金崙溪堤防災後復建工程，考量施工及水域安全，近期封閉通往野溪溫泉的出入口。但選在冬季泡湯旺季及年節前夕封閉，也引來民眾正反兩極的意見。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FHRRuAZcKBiQ%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/HRRuAZcKBiQ/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 天氣冷颼颼，不少民眾喜歡去泡溫泉或是到溫泉野溪享受大自然的天然暖泉，不過著名的金崙溪溫泉由於金崙溪正在進行整治工程，現場也張貼公告禁止進入，仍然還是有民眾到溪邊泡大自然的溫泉，對於縣府公告也引來民眾正反不同的聲音 。
 
@@ -142,13 +152,15 @@
 
 標籤：原鄉、防災
 
+
+---
 ### 北頭洋服務中心完工 促推廣平埔族群文化
 
 *2026-12-23 11:17｜更新：2026-12-23 13:22｜王景涵/數位編輯*
 
 台南佳里區北頭洋綜合服務中心興建工程，近年多次受到颱風、豪雨影響，如今順利完工。台南市府也替這全國首座平埔原住民族群綜合服務中心，舉辦完工祈福典禮。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F5VdxAq-ouhg%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/5VdxAq-ouhg/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 斥資1億多元興建的北頭洋綜合服務中心，終於正式完工，台南市府特別辦理完工祈福典禮，市長黃偉哲提到，興建過程多次遇到豪雨、風災影響，如今順利落成，未來將成為平埔原住民族群，舉辦傳統祭儀、推廣文化及提供公共服務的重要場域。
 
@@ -164,13 +176,15 @@
 
 標籤：原鄉
 
+
+---
 ### 埔里牛眠社區噶哈巫夜祭 族人返鄉傳承文化
 
 *2026-12-23 11:15｜更新：2026-12-23 13:08｜Nxy/數位編輯*
 
 南投埔里噶哈巫族牛眠社區，依循傳統每年都會在農曆11/14舉辦夜祭，對應今年新曆就是12/22，在意義上也是過年的意思，結束過往邁向新一年的開始。今年夜祭除了既有的Azem古調祭歌吟唱、族語能力展現等節目外，現場也展出噶哈巫族爭取正名過程的靜態展覽，不僅喚起許多旅外族親的重視，相繼回鄉參與祭典。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FaCjVc66aIUU%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/aCjVc66aIUU/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 南投埔里牛眠社區噶哈巫族人每年都依循傳統，固定農曆11/14辦理年祭，今年年祭雖然是上班日，但參與的族人仍是相當多，甚至遠從外地來的他族青年也都前來參與相互打氣。
 
@@ -188,13 +202,15 @@
 
 標籤：教文
 
+
+---
 ### 桃園正副議長改選 藍綠未過半搶11關鍵票
 
 *2026-12-23 11:11｜更新：2026-12-23 13:06｜黃聖逸/數位編輯*
 
 桃園市議會12/25將選出新一屆正副議長，國民黨推出現任議長邱奕勝爭取連任，搭配市議員梁為超角逐副議長。民進黨則由鄭淑方參選議長，平地原住民議員林志強角逐副議長。由於藍綠席次都未過半，無黨籍及民眾黨議員手中的11張選票，也成為雙方積極爭取的關鍵。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fjkr7qE8ex-E%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/jkr7qE8ex-E/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 隨著新一屆縣市議員即將在12/25宣誓就職，各縣市議會也將選出正副議長。其中，桃園市議會國民黨團推出現任議長邱奕勝爭取連任，副議長則由市議員梁為超出來角逐。民進黨團則推舉鄭淑方參選議長，搭配平地原住民議員林志強角逐副議長。
 
@@ -210,13 +226,15 @@
 
 標籤：政經
 
+
+---
 ### 原民綜發基金缺口 政院允最晚2030年補足
 
 *2026-12-23 11:09｜更新：2026-12-23 13:03｜黃聖逸/數位編輯*
 
 原住民保留地禁伐補償金調高後，原住民族綜合發展基金的財務缺口也持續受到關注。立委質疑行政院撥補進度不如預期，要求提出具體期程，甚至加碼凍結預算；行政院則提出分年撥補計畫，承諾最晚2030年補足缺口。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F0rL5ER0_mvw%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/0rL5ER0_mvw/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 原住民保留地禁伐補償金，自114年起從每年每公頃新臺幣3萬元調高至6萬元，而原住民族綜合發展基金過去也曾支應部分禁伐補償經費，導致基金長期短絀。立法院內政委員會12/23審查行政院相關預算，立委高金素梅認為，行政院應加快基金撥補進度，因此提出凍結預算案，要求限期提出具體規畫。
 
@@ -232,13 +250,15 @@
 
 標籤：原鄉、政經、立法院
 
+
+---
 ### 獵槍訓練執行遭質疑 立委凍結預算促檢討
 
 *2026-12-23 11:06｜更新：2026-12-23 13:00｜黃聖逸/數位編輯*
 
 原住民自製獵槍安全使用訓練今年底終於啟動，但這一波先開放10場次，但有不少民眾反映，報名系統對長輩來說操作不便，加上訓練場地安排缺乏東部地區等問題。對此，立委12/23在內政委員會，要求原民會檢視執行效率，原民會則承諾加強協調及宣導。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F3X4OxxIsZ5g%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/3X4OxxIsZ5g/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 族人等待多時的《原住民自製獵槍安全使用訓練》，是族人依規定申請製造、運輸或持有自製獵槍前，必須完成的訓練。原民會規劃在115年12月至116年6月辦理40場次，不過第一波報名開放10場次後，族人陸續反映報名操作、訓練名額及場地安排等問題，立法院內政委員會12/23審查原民會預算，也針對相關執行措施提出質疑。
 
@@ -258,13 +278,15 @@
 
 標籤：生活
 
+
+---
 ### 傳領排除私有地未修法 原民會預算遭凍5百萬
 
 *2026-12-23 11:02｜更新：2026-12-23 12:55｜黃聖逸/數位編輯*
 
 立法院12/23審查原民會預算，針對土地相關業務，遭到立法委員凍結500萬元。主要是因為前陣子司法判決，認定傳統領域不包含私有地的相關辦法違法不適用，不過原民會遲遲沒有做出修法或是相應行動。立委呼籲原民會提出相關進度報告，才能將這500萬元解凍。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FDw8j8SHocSM%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Dw8j8SHocSM/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 無黨籍立法委員 Ciwas Ali（高金素梅）：「最高行政法院已經指出，把傳統領域限於公有土地違法，它是還有私人土地的，所以我還是要講，難道我們每一次族人，碰到每一次的開發案，都要打一場官司嗎？」
 
@@ -282,13 +304,15 @@
 
 標籤：立法院
 
+
+---
 ### 撒奇萊雅青年尋根 紀錄片台北放映談收穫
 
 *2026-12-23 04:41｜更新：2026-12-23 05:01｜王景涵/數位編輯*
 
 撒奇萊雅青年從家族系譜出發，透過長輩口述和田野調查，重新認識家族與部落的文化，也將這段尋根歷程拍成紀錄片《Mapalaway的血脈》。繼10月在花蓮首映後，12/20下午來到台北放映，團隊也透過映後座談，分享這兩年走訪部落的收穫與挑戰。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fqk6kpVeVrVc%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/qk6kpVeVrVc/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 循著祖先名字，青年們回到部落，向長輩請教，記下家族故事。這些過去比較少聽聞的生命經歷，成了他們重新認識部落文化的起點。
 
@@ -312,13 +336,15 @@ Mapalaway的血脈計畫成員 ‘O’ol Acing(高涪暄)：「在兩個地方�
 
 標籤：生活
 
+
+---
 ### JHBL國乙預賽 大溪國中擊敗陽明挺進8強
 
 *2026-12-23 04:30｜更新：2026-12-23 04:39｜王景涵/數位編輯*
 
 115學年度國中籃球乙級聯賽桃園市預賽火熱開打！以泰雅族小將為主力的大溪國中野猴籃球隊，展現強大進攻火力，終場以71比32大勝楊明國中，順利挺進八強賽事。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftitv-images.tellustek.com%2F2026%2F12%2FJHBL%E5%9C%8B%E4%B9%99%E9%A0%90%E8%B3%BD-%E5%A4%A7%E6%BA%AA%E5%9C%8B%E4%B8%AD%E6%93%8A%E6%95%97%E9%99%BD%E6%98%8E%E6%8C%BA%E9%80%B28%E5%BC%B7.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/titv-images.tellustek.com/2026/12/JHBL%E5%9C%8B%E4%B9%99%E9%A0%90%E8%B3%BD-%E5%A4%A7%E6%BA%AA%E5%9C%8B%E4%B8%AD%E6%93%8A%E6%95%97%E9%99%BD%E6%98%8E%E6%8C%BA%E9%80%B28%E5%BC%B7.jpg?w=1200&ssl=1&quality=75"></div>
 
 開賽積極進攻，大溪國中迅速掌握比賽節奏，第一節就取得14比6領先，並且每節持續擴大比分，最終以71比32擊敗楊明國中。115學年度國民中學籃球乙級聯賽持續進行，大溪國中拿下這一勝後，也順利晉級桃園市預賽八強。
 
@@ -340,13 +366,15 @@ Mapalaway的血脈計畫成員 ‘O’ol Acing(高涪暄)：「在兩個地方�
 
 標籤：體育
 
+
+---
 ### 建天空之城公托據點 壽豐親子館搶先開箱
 
 *2026-12-23 04:11｜更新：2026-12-23 04:32｜王景涵/數位編輯*
 
 為了減輕家庭育兒負擔，花蓮縣政府持續擴大公共托育服務，12/17舉辦壽豐托嬰中心及親子館開箱活動，以「天空之城」為主題，打造兼具托育、親子遊戲及親職支持的空間，提供在地家庭更多元的育兒資源。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FFDO4_jIYwaY%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/FDO4_jIYwaY/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 色彩繽紛的遊戲空間，搭配充滿童趣的設計，這座天空之城分為一、二樓，一樓規劃托嬰中心，預計收托32名嬰幼兒，二樓設置親子館，提供親子共玩、共讀及親職教育等服務。
 
@@ -366,13 +394,15 @@ Mapalaway的血脈計畫成員 ‘O’ol Acing(高涪暄)：「在兩個地方�
 
 標籤：原鄉、生活
 
+
+---
 ### 承辦方無意承接 花蓮復康巴士116年恐喊卡
 
 *2026-12-23 04:08｜更新：2026-12-23 04:31｜王景涵/數位編輯*
 
 花蓮復康巴士服務即將面臨營運交接，承辦超過20年的門諾基金會，確定在今年12月31日合約到期後不再續約，消息傳出，也讓身心障礙者及家屬擔心明年就醫交通是否受到影響。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FXMswfYXx134%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/XMswfYXx134/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 門諾基金會考量明年度委辦業務，在人力、車輛維運及服務規格上，已超出基金會營運負荷，因此決定退場花蓮復康巴士服務，並承諾依照勞基法，保障現有40多名駕駛及工作人員權益，協助轉任或依法資遣。
 
@@ -386,13 +416,15 @@ Mapalaway的血脈計畫成員 ‘O’ol Acing(高涪暄)：「在兩個地方�
 
 標籤：交通、原鄉
 
+
+---
 ### 【涉己新聞】原視Sbing！劇組迎新春 前進樂水一起去郊遊
 
 *2026-12-22 11:45｜更新：2026-12-22 12:00｜黃聖逸/數位編輯*
 
 原民台新春特別節目《Sbing一起去郊遊》，邀請《Sbing!晴空下的13度》演員群，在撒基努、黃莉的帶領下，走進宜蘭泰雅族樂水部落，透過傳統文化、美食和競技遊戲，展開一場充滿歡笑的部落之旅。節目也將在大年初五晚間九點播出。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FT9Y0C4OTGKU%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/T9Y0C4OTGKU/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 手部動作加快，一旁的隊友也忙著加油。演員們分成兩隊，要在有限的時間內鋸完竹子，誰能率先完成，就看大家的默契。
 
@@ -410,13 +442,15 @@ Mapalaway的血脈計畫成員 ‘O’ol Acing(高涪暄)：「在兩個地方�
 
 標籤：教文
 
+
+---
 ### 泰安高冷無毒草莓崛起 世代傳承種出新契機
 
 *2026-12-22 11:45｜更新：2026-12-23 04:22｜黃聖逸/數位編輯*
 
 進入歲末年終了，草莓季節也即將到來！說到草莓，大家都會想到苗栗大湖，但其實近年來隨著極端氣候加劇，平地草莓栽種也越來越艱辛，成本也不斷提高，反倒讓鄰近的泰安鄉，高冷無毒草莓逆勢而起，透過鏡頭我們要帶您來探訪，泰安鄉在地30年草莓農，憑藉部落土地環境優勢，同時也將務農經驗接班給下一代，延續族群生命的同時，也努力抓住部落產業新契機。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F5AQShSSp1Ro%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/5AQShSSp1Ro/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 草莓現採現吃，這裡是苗栗縣泰安鄉馬都安部落的高冷無毒草莓園，比起平地的大湖草莓，因為山區氣候適宜，今年11月底就已經開始採收。
 
@@ -442,13 +476,15 @@ Anam是泰安鄉第一位種草莓的農民，一種就種了30年，利用部�
 
 標籤：原鄉
 
+
+---
 ### 布農百歲耆老Aki Laung逝世 12/22舉行出殯儀式
 
 *2026-12-22 11:37｜更新：2026-12-22 12:16｜王景涵/數位編輯*
 
 見證布農族丹社群百年歷史的Hudas Laung（林葉成）耆老日前逝世，家屬12/22舉行出殯儀式。高齡100歲的Hudas Laung（林葉成），是從南投祖居地遷徙到花蓮馬遠部落的第一批布農族人，族人也非常懷念他在部落無私奉獻心力，傳承布農族丹社群文化的精神。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FxjAkR4XSnZM%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/xjAkR4XSnZM/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 親友們在棺木圍成一圈，同時獻上鮮花，悼念已逝的重要耆老Laung（林葉成），後代子孫們也吟唱教會詩歌送他最後一程。
 
@@ -464,13 +500,15 @@ Aki Laung（林葉成）生於1927年，從小就展現聰明智慧，曾進入�
 
 標籤：人物
 
+
+---
 ### 3架F-16V新機飛抵台東 「雙座機」驚喜亮相
 
 *2026-12-22 11:25｜更新：2026-12-22 11:55｜王景涵/數位編輯*
 
 美國交付第三批新型 F-16V 戰機，12/21中午又有3架飛抵台東志航基地，其中包含一架首次亮相的雙座型戰機，吸引民眾特地前來捕捉身影，截至目前，美方已累計完成 11 架交機任務，依據鳳翔專案，未來美方還要再交付台灣55 架。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FW3pWgJPx8gU%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/W3pWgJPx8gU/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 引擎聲劃破天際，戰機緩緩降落地面，觸地瞬間揚起陣陣白煙，美國交付台灣的第三批新型 F-16V 戰機，21日中午再度迎來3架生力軍，飛抵台東志航基地，而這批新機中最受矚目的焦點，莫過於這架編號 6832 的雙座型戰機。
 
@@ -486,13 +524,15 @@ Aki Laung（林葉成）生於1927年，從小就展現聰明智慧，曾進入�
 
 標籤：國防
 
+
+---
 ### 總統府元旦升旗 聚焦守護和平秀國防發展
 
 *2026-12-22 11:23｜更新：2026-12-22 11:38｜王景涵/數位編輯*
 
 迎接中華民國116年元旦，總統府今年以「守護和平、你我一起」為主題，並首度由台灣國防產業發展協會擔任主辦單位。過去多在幕後投入國防科技與產業發展的團隊，這次走到臺前，透過元旦活動，呈現守護國家不只有軍事力量，也包含科技研發、產業製造及各領域的共同努力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FgRPIAIsQD4A%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/gRPIAIsQD4A/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 歲末將至，要如何迎接中華民國116年元旦，總統府22日也公布元旦主題，以「守護和平你我一起」為主軸，今年也首度由台灣國防產業發展協會擔任主辦單位，透過不同形式呈現國防產業與全民生活的連結。
 
@@ -508,13 +548,15 @@ Aki Laung（林葉成）生於1927年，從小就展現聰明智慧，曾進入�
 
 標籤：政經
 
+
+---
 ### 雙北新團隊人事布局 原民事務首長確定留任
 
 *2026-12-22 11:21｜更新：2026-12-22 11:44｜黃聖逸/數位編輯*
 
 雙北市府新團隊陸續公布人事布局，現任原住民族事務首長都確定留任。台北市原民會主委巴干‧巴萬，跟新北市原民局長Siku Yaway，都將繼續推動地方原民政策。其中，新北市未來如何深化都市族人的文化認同，並讓族群觀點進入更多市政領域，也成為新任期的施政方向。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FBEpmmFfmowA%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/BEpmmFfmowA/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 台北市及新北市近期陸續公布新一屆市府小內閣名單，其中雙北原住民族事務首長都確定留任，分別由北市原民會主委巴干‧巴萬，以及新北市原民局長Siku Yaway續任。 巴干‧巴萬2019年首度接任北市原民會主委，歷經柯文哲、蔣萬安兩任市長，這次隨著蔣萬安連任，確定繼續留任。新北市方面，Siku Yaway則是在2022年接任原民局長，這次也獲得新任市長李四川留任。兩位首長都將延續現有職務，而新一屆市府團隊上路後，原住民族政策也將進入下一階段。
 
@@ -530,13 +572,15 @@ Siku Yaway也表示，未來將持續強化原民局與族人之間的聯繫，�
 
 標籤：政經
 
+
+---
 ### 民眾黨提出修法立場 議無期徒刑不假釋
 
 *2026-12-22 11:15｜更新：2026-12-22 11:46｜黃聖逸/數位編輯*
 
 持續關注台南殺警案判決後續影響。由於嫌犯從死刑改判無期徒刑，現在立法院民眾黨團針對無期徒刑也提出修法立場，將被宣告無期徒刑者，法院可做出不得假釋的判決，民進黨團則認為可討論。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FPu6kUS2oR5M%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Pu6kUS2oR5M/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 台南殺警案嫌犯林信吾從死刑改判無期徒刑，引發社會譁然。民眾黨立法院黨團22號召開記者會，再次提出修正無期徒刑不得假釋的修法方向。
 
@@ -554,13 +598,15 @@ Siku Yaway也表示，未來將持續強化原民局與族人之間的聯繫，�
 
 標籤：政經
 
+
+---
 ### 台南殺警案改判無期 朝野交鋒廢死議題
 
 *2026-12-22 11:13｜更新：2026-12-22 11:57｜王景涵/數位編輯*
 
 台南殺警案引起立法院朝野對於死刑執行議題交鋒，國民黨立委羅智強批評，台灣目前已進入實質廢死狀態，不過民進黨團則認為，死刑判定標準可透過修法討論。行政院長卓榮泰也提到，可透過大法官制度再次對死刑有新的討論，只不過相關人事案也需立法院支持。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FVLFpLCAWI4E%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/VLFpLCAWI4E/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 行政院長 卓榮泰：「我們完全理解，也認為這個制度，我們要重新檢討的必要。」
 
@@ -578,13 +624,15 @@ Siku Yaway也表示，未來將持續強化原民局與族人之間的聯繫，�
 
 標籤：立法院
 
+
+---
 ### 台東興建首座沼氣發電 年供3500戶家庭
 
 *2026-12-22 11:06｜更新：2026-12-22 11:54｜黃聖逸/數位編輯*
 
 推動綠色循環經濟，中華紙漿在台東興建全縣第一座沼氣發電設備，預計啟用後，不僅能利用廠內廢水跟有機汙泥發電，每天還能同步去化60公噸的廚餘和水肥，預估一年可發出1200萬度電力，相當於台東3500戶家庭，一整年的用電量，也為地方增加綠能及廢棄物處理管道。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FViCD-W1lt2w%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/ViCD-W1lt2w/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 起鏟動土，宣告台東縣第一座沼氣發電設施正式興建。這座由中華紙漿台東廠打造的發電設施，占地約700坪，規劃裝置容量1800千瓦，未來啟用後，不僅能利用廠內每天約9000公噸的廢水及有機汙泥，透過厭氧技術產生甲烷發電，還能同步將廚餘、水肥等有機廢棄物轉化為綠色能源。
 
@@ -598,13 +646,15 @@ Siku Yaway也表示，未來將持續強化原民局與族人之間的聯繫，�
 
 標籤：環境
 
+
+---
 ### 亞泥新城山礦場補環評 部落陳情飛石危安
 
 *2026-12-22 11:04｜更新：2026-12-22 11:52｜王景涵/數位編輯*
 
 開採超過50年的花蓮亞泥新城山礦場，今天（22）首次進行環評審查。礦下部落的族人特地北上陳情，除了擔心開採期間的居住安全，對於亞泥在閉礦後的安全措施也提出質疑。對此，環境部初審後，則要求亞泥必須釐清閉礦後的環境復育及管理責任，並在明年（116）3月31號前補正送審。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FE85vncREECk%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/E85vncREECk/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 手裡拿著幾塊大小不一的碎石，住在花蓮秀林鄉礦下部落的族人12/22特地北上，來到環境部前，因為這些石頭，就是去年（114）6月亞泥新城山礦場進行爆破作業時，飛到部落的碎石。
 
@@ -624,13 +674,15 @@ Siku Yaway也表示，未來將持續強化原民局與族人之間的聯繫，�
 
 標籤：環境
 
+
+---
 ### 台中歲末感恩音樂會 邀都會民眾貼近原鄉
 
 *2026-12-22 04:43｜更新：2026-12-22 04:49｜王景涵/數位編輯*
 
 旅居在台中的金峰卡澤塔斯協會，舉辦歲末感恩活動，希望讓旅居都會區的族人與家鄉保持連結，也將台東金峰鄉的觀光特色帶到台中。透過這次活動，除了分享原鄉民宿、農特產品及產業資源，也邀請更多民眾走進部落，認識東海岸的自然風景與文化魅力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FzKtPK9RWKzU%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/zKtPK9RWKzU/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 悠揚歌聲搭配音樂演出，現場也準備原住民族傳統美食，讓民眾在歲末年終的相聚時刻，感受部落文化與飲食特色。台中市原住民金峰卡澤塔斯協會舉辦歲末感恩音樂暨部落觀光產業推廣活動，邀請各界好友共襄盛舉，也透過文化展演，讓都會區民眾更貼近原鄉生活。
 
@@ -646,13 +698,15 @@ Siku Yaway也表示，未來將持續強化原民局與族人之間的聯繫，�
 
 標籤：祭典活動
 
+
+---
 ### 屏東文學排魯音樂會 吟詩傳唱部落故事
 
 *2026-12-22 04:40｜更新：2026-12-22 04:52｜王景涵/數位編輯*
 
 歌謠不只是旋律，更承載著族群的文化與歷史記憶！「2026文學排魯音樂會」在屏東縣演藝廳舉辦，由鄉長曾有欽親自策劃、全程主持，透過13段文學引言，串聯排灣族、魯凱族的古謠、神話、情詩及林班情歌，讓觀眾在聆聽歌聲的同時，也深入認識部落文學與跨世代的文化傳承。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FAGUlFxzxWKA%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/AGUlFxzxWKA/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 悠揚歌聲搭配樂器演奏，傳統與現代交織出不同的音樂風貌。三地門鄉公所舉辦文學排魯音樂會，以「讓我們一起吟詩，一起傳唱」為主題，13個節目從大社部落創作、小鬼湖神話、古典情詩到婚禮吟唱，帶領觀眾走進排灣、魯凱族的文學世界。
 
@@ -668,13 +722,15 @@ Siku Yaway也表示，未來將持續強化原民局與族人之間的聯繫，�
 
 標籤：音樂
 
+
+---
 ### 土坂實小狩獵課程 學子實作認識山林生態
 
 *2026-12-22 04:26｜更新：2026-12-22 12:08｜黃聖逸/數位編輯*
 
 台東縣達仁鄉土坂vusam文化實驗小學，這學期以狩獵文化為跨領域課程主軸，透過訪談部落獵人、實作及探討山林生態，讓學生認識傳統狩獵技藝及文化規範，更從獵人在部落所扮演的角色，學習如何對家庭、部落及土地承擔責任，並在12/19舉辦學習成果發表。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fg5rXE6Cwf_c%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/g5rXE6Cwf_c/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 土坂vusam文化實驗小學學生 田祖祥：「要這樣壓下來，然後把這個卡槽，放進這個卡榫，然後它有固定的方向要朝這邊，要不然它會推不進去，然後這樣，就卡住了，然後要直的這樣拉下來，差不多跟這個洞一樣就好，然後踩著，或者是扶著也可以，這樣，推，它就會那個（彈起來）。」
 
@@ -698,13 +754,15 @@ Siku Yaway也表示，未來將持續強化原民局與族人之間的聯繫，�
 
 標籤：原鄉、教文
 
+
+---
 ### 台史博推出特展 回顧台灣百年登山軌跡
 
 *2026-12-22 04:22｜更新：2026-12-22 04:29｜黃聖逸/數位編輯*
 
 國立台灣歷史博物館推出「山的呼喚：台灣登山百年軌跡特展」，回顧台灣百年登山歷程，也帶入族人與不同時代的登山者之間的互動，重新看見族人在登山歷史中的角色。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F70uaS6bkrzk%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/70uaS6bkrzk/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 國立台灣歷史博物館館長 謝仕淵：「我們可能是在學習台灣原住民，對於跟整個自然環境的共處，如果構成一套跟自然，跟人相處的宇宙，所以我們會希望這個展覽，我們看見的不只是歷史脈絡，而是它會不會重新，讓我們啟發一個，人跟土地新的理解跟認識。」
 
@@ -718,13 +776,15 @@ Siku Yaway也表示，未來將持續強化原民局與族人之間的聯繫，�
 
 標籤：教文、生活
 
+
+---
 ### 台南殺警案改判無期 南高分檢提三審上訴
 
 *2026-12-22 04:14｜更新：2026-12-22 04:23｜王景涵/數位編輯*
 
 台南雙警命案的嫌犯林信吾二審從死刑改判無期徒刑，讓各界嘩然，不只朝野立委同聲譴責，總統府秘書長潘孟安也表態，對判決無法接受；殉職員警家屬痛批二審判決是對犯罪變相縱容，警政署長張榮興也與家屬會面，承諾將全力協助爭取司法救濟和上訴。台南高分檢表示，判決事實認定與法律適用有違背之處，12/21已提起第三審上訴。台南高分院則回應，對檢方上訴樂觀其成，判決可受公評，就交由上級法院作定論。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FInF08EWrhkg%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/InF08EWrhkg/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 受害者家屬 凃怡婷：「兩公約從來沒有禁止死刑，這兩位殉職員警的命，不在兩公約的保護範圍裡嗎。」
 
@@ -748,13 +808,15 @@ Siku Yaway也表示，未來將持續強化原民局與族人之間的聯繫，�
 
 標籤：社會
 
+
+---
 ### 全國首創！台東原民劇場搶先開箱明年啟用
 
 *2026-12-22 04:11｜更新：2026-12-22 04:30｜黃聖逸/數位編輯*
 
 全國首創的「臺東縣原住民族劇場」工程進入最後階段！臺東縣政府12/21特別舉辦開箱茶會，邀請地方與藝文團隊搶先體驗，預計明年正式啟用，未來將成為培育在地原民表演藝術人才的重要基地。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fto4PBOpDzhw%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/to4PBOpDzhw/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 清亮純淨的古謠歌聲，迴盪在嶄新空間裡，由寧埔國小古謠隊帶來精彩演出，為全國首創的「原住民族劇場」開箱茶會揭開序幕。目前工程已進入最後階段，縣府21日也邀請藝文團隊與地方各界搶先開箱導覽，共同見證臺東原住民族表演藝術邁向專業化的重要里程碑。
 
@@ -770,13 +832,15 @@ Siku Yaway也表示，未來將持續強化原民局與族人之間的聯繫，�
 
 標籤：教文
 
+
+---
 ### 金峰創客中心啟動 活化空間助青年創業
 
 *2026-12-22 04:09｜更新：2026-12-22 04:24｜王景涵/數位編輯*
 
 為推動青年創業及地方產業發展，台東縣金峰鄉公所將位於正興部落的霎時客棧，轉型為「峰青靚亮創客中心」並正式啟動，除了活化公有空間，也結合文化傳承及數位行銷，期盼為地方產業注入新的發展動能。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F7XdLVCEAZnw%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/7XdLVCEAZnw/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 在陶藝工藝師麥承山的帶領下，與會來賓紛紛在陶板上刻下祝福的話語，象徵「峰青靚亮創客中心」正式啟動。這裡原本是孕育在地陶藝工藝師的霎時客棧，透過空間活化，轉型為結合青年創業、地方創生、產業升級及文化傳承的共享基地。
 
@@ -792,13 +856,15 @@ Siku Yaway也表示，未來將持續強化原民局與族人之間的聯繫，�
 
 標籤：原鄉、生活
 
+
+---
 ### 台東嘉明湖迎入冬初雪 山屋披銀白外衣
 
 *2026-12-21 11:46｜更新：2026-12-21 11:56｜王景涵/數位編輯*
 
 受大陸冷氣團影響，高山氣溫驟降，海拔3000多公尺的台東嘉明湖山屋一帶，12/20晚間到12/21清晨陸續飄雪，12/21清晨山屋屋頂和周邊都覆蓋了一層約一公分的薄雪。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F0jSDPcn4Ll0%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/0jSDPcn4Ll0/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 白雪覆蓋在山屋周邊，受冷氣團低溫與水氣影響，台東嘉明湖國家步道昨晚到21日清晨降下初雪。
 
@@ -812,13 +878,15 @@ Siku Yaway也表示，未來將持續強化原民局與族人之間的聯繫，�
 
 標籤：山海氣象
 
+
+---
 ### 聖誕報佳音 玉里鎮公所邀集教會傳遞祝福
 
 *2026-12-21 11:36｜更新：2026-12-21 11:48｜Nxy/數位編輯*
 
 迎接聖誕佳節，玉里鎮公所21日舉辦聖誕祈福報佳音，邀集多個教會共同參與，透過詩歌傳唱，將聖誕節的平安與祝福送進社區。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fq3SBdj7Tgx8%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/q3SBdj7Tgx8/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 玉里鎮聖誕報佳音活動溫馨登場，報佳音隊伍分成河西、河東北及河東南三個區域同步出發，走進公部門、學校、醫療院所、車站及部落文化健康站，透過一首首聖誕詩歌傳遞祝福，讓平安與喜樂傳遍玉里大街小巷 。
 
@@ -834,11 +902,13 @@ Siku Yaway也表示，未來將持續強化原民局與族人之間的聯繫，�
 
 標籤：祭典活動
 
+
+---
 ### PLG賴廷恩關鍵挺身 勇士擊退獵鷹奪7連勝
 
 *2026-12-21 11:12｜更新：2026-12-21 11:35｜Nxy/數位編輯*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F_I_cTAr1TgQ%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/_I_cTAr1TgQ/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 PLG例行賽由臺北富邦勇士迎戰臺鋼獵鷹，兩隊都面臨傷兵的考驗，隊上的泰雅族好手也雙雙扛起大任 。最終臺北富邦勇士賴廷恩關鍵挺身帶領球隊，以101比92擊敗臺鋼獵鷹，強勢收下開季七連勝 。
 
@@ -860,13 +930,15 @@ PLG例行賽由臺鋼獵鷹對上臺北富邦勇士，富邦勇士上半場就�
 
 標籤：體育
 
+
+---
 ### 勞退制度公聽會 聚焦雇主提繳率與傳產衝擊
 
 *2026-12-21 11:06｜更新：2026-12-21 11:39｜黃聖逸/數位編輯*
 
 立法院12/21針對勞工退休金制度召開公聽會，尤其勞方倡議多時，要提高雇主提繳率。不過要提高提繳率，勞動部評估雇主當年度人事成本將增加約444億元。當然公聽會上也有資方代表，指出提高提繳率恐怕對傳統產業等造成影響。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FhZEcTKjsRPo%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/hZEcTKjsRPo/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 勞退新制規定，雇主每月為勞工提繳至退休金專戶的比例不得少於月提繳工資6%。比例長年未調整，勞方高喊要調升。12/21立法院公聽會上，就有勞工代表呼籲立法院修法調高至9%，並逐年提高至15%。
 
@@ -886,13 +958,15 @@ PLG例行賽由臺鋼獵鷹對上臺北富邦勇士，富邦勇士上半場就�
 
 標籤：立法院
 
+
+---
 ### 傳承文化顧長者 小台東部落聚會所主體成形
 
 *2026-12-21 11:02｜更新：2026-12-21 11:23｜Nxy/數位編輯*
 
 吉安鄉小臺東部落聚會所及文化健康站新建工程，目前建築主體已逐漸成形。這項工程結合阿美族傳統文化元素，規劃多功能聚會空間及長者照護設施，歷經多年爭取，未來完工後將成為部落文化傳承與長者照顧的重要據點。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FssXW2omfATA%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/ssXW2omfATA/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 走進施工現場，可以看到建築主體逐漸成形，小臺東部落聚會所融入阿美族傳統圖騰設計，從建築外觀到地面鋪設，都展現族群文化特色 。聚會所結合文化健康站共同規劃，除了提供族人集會、運動及文化交流，也將展示部落遷徙歷史，讓後代認識自己的文化根源 。
 
@@ -908,13 +982,15 @@ PLG例行賽由臺鋼獵鷹對上臺北富邦勇士，富邦勇士上半場就�
 
 標籤：原鄉
 
+
+---
 ### 新竹縣助原鄉老屋用地合法 8戶獲頒建地權狀
 
 *2026-12-21 11:01｜更新：2026-12-21 11:27｜Nxy/數位編輯*
 
 新竹縣府著手協助原鄉老屋用地合法方案，今天（21）終於成功將建地權狀頒發給8戶族人。未來族人在房屋修繕、改造上就不再受限土地規範，對未來原鄉產業發展也有不小幫助。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FB91Q2bl15Eo%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/B91Q2bl15Eo/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 全國首例的原鄉老屋用地合法化，12/21在新竹尖石頒發建地權狀。由於過去土地政策，使得原鄉土地長期受限於「農牧用地」或「林業用地」使用分區管制，新竹縣府向原民會爭取經費，輔導協助族人完成一般建築用地更正編定。
 
@@ -930,13 +1006,15 @@ PLG例行賽由臺鋼獵鷹對上臺北富邦勇士，富邦勇士上半場就�
 
 標籤：原鄉
 
+
+---
 ### HBL外卡賽能仁擊退高苑 連22年闖進8強
 
 *2026-12-21 04:51｜更新：2026-12-21 05:02｜Nxy/數位編輯*
 
 115學年度HBL高中籃球聯賽，在12/19-20進行外卡賽，爭搶最後晉級八強席次，能仁家商複賽二度對戰高苑工商，最終以80比73搶下八強門票，締造連續22年晉級八強的紀錄。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F9I7CV86P1p8%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/9I7CV86P1p8/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 球員帶球突破，尋找進攻空檔，雙方你來我往，場上攻防節奏相當緊湊 。115學年度HBL高中籃球聯賽外卡賽事，能仁家商與高苑工商再度交手，雙方比分一路緊咬，始終沒有擴大分差，直到最後關鍵時刻，能仁家商穩住攻勢，成功以80比73拿下勝利 。
 
@@ -954,13 +1032,15 @@ PLG例行賽由臺鋼獵鷹對上臺北富邦勇士，富邦勇士上半場就�
 
 標籤：體育
 
+
+---
 ### 三地門辦小提琴音樂會 悠揚琴聲山林迴盪
 
 *2026-12-21 04:45｜更新：2026-12-21 05:00｜黃聖逸/數位編輯*
 
 屏東縣城鄉藝文交流協會將古典弦樂帶進山林，在三地門鄉舉辦「琴弓下的魔法」小提琴音樂會，由在地小提琴手及移動學校學員輪番演出，結合古典樂曲與原民音樂元素，讓悠揚琴聲在山林間迴盪，也展現部落音樂教育的成果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FP_Gc5jwqVoY%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/P_Gc5jwqVoY/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 隨著琴弓輕輕拉動，悠揚的小提琴旋律在戶外廣場響起，這場以「琴弓下的魔法」為主題的音樂會，邀請三地門鄉小提琴手創館及移動學校學員共同演出，從古典樂曲到熟悉的流行歌曲，展現不同年齡層學習音樂的成果。
 
@@ -978,13 +1058,15 @@ PLG例行賽由臺鋼獵鷹對上臺北富邦勇士，富邦勇士上半場就�
 
 標籤：祭典活動
 
+
+---
 ### 東華阿美族知識論壇 族語對談展族群韌性
 
 *2026-12-21 04:39｜更新：2026-12-21 04:59｜Nxy/數位編輯*
 
 東華大學阿美族知識研究中心再度舉辦文化知識論壇，活動中大量使用族語分享，對談有關Likakawa知識體系，展現當代的族群韌性，研究中心共同主持人也提到，整場活動的族群能量非常大，感受到滿滿的文化溫度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fuh73_jKRcDI%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/uh73_jKRcDI/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 Sikawasay念著祭告的禱詞，向祖靈告知論壇即將開始，所有參與人員在一旁靜默肅立，這裡是東華大學阿美族知識研究中心舉辦的知識論壇，探討當代阿美族面臨的議題與挑戰 。
 
@@ -1006,13 +1088,15 @@ Sikawasay念著祭告的禱詞，向祖靈告知論壇即將開始，所有參�
 
 標籤：教文
 
+
+---
 ### 東河巴阿尼豐文健站揭牌 打造在地照護網
 
 *2026-12-21 04:33｜更新：2026-12-21 04:58｜黃聖逸/數位編輯*
 
 在台東縣原住民族全人發展關懷協會積極爭取，以及部落長者殷切期盼下，台東縣東河鄉巴阿尼豐文健站終於正式成立，並舉行揭牌儀式，成為台東縣第116個文健站，為部落長者提供在地化的健康促進與照護服務。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FOlHzaoe6V88%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/OlHzaoe6V88/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 東河鄉巴阿尼豐文化健康站，在原民會、縣府及與會來賓共同揭牌下正式成立，成為台東縣第116個文健站，實現部落長者長久以來的期待。
 
@@ -1030,13 +1114,15 @@ Sikawasay念著祭告的禱詞，向祖靈告知論壇即將開始，所有參�
 
 標籤：原鄉
 
+
+---
 ### 長濱三文健站歲末聯展 跨部落交流促情誼
 
 *2026-12-21 04:29｜更新：2026-12-21 04:57｜王景涵/數位編輯*
 
 歲末年終，台東長濱大俱來、真柄及樟原三個部落文健站，聯合舉辦「三站共行、山海共好」年度成果展，透過聯合展演與成果分享，展現長輩們一年來在文健站的學習成果，也藉由跨部落交流，促進彼此情誼，呈現部落文化與長者照顧結合的豐碩成果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FELdDf4aKqSw%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/ELdDf4aKqSw/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 熱力舞動，展現活力！長濱鄉大俱來、真柄及樟原三個部落文化健康站，聯合舉辦年終「三站共行、山海共好」成果展，各文健站輪番帶來舞蹈及健康操演出，展現長輩們平時學習的成果與活力。除了動態展演，現場也展出長輩們製作的各式手工藝品，其中大俱來文健站的月桃編織帽子及手提包，精緻的手工吸引不少人目光。
 
@@ -1056,13 +1142,15 @@ Sikawasay念著祭告的禱詞，向祖靈告知論壇即將開始，所有參�
 
 標籤：原鄉、生活
 
+
+---
 ### 陶甕禮刀到鍋具農具 排灣族聘禮藏文化意涵
 
 *2026-12-21 04:25｜更新：2026-12-21 04:50｜黃聖逸/數位編輯*
 
 一場排灣族傳統婚禮，從提親、下聘到迎娶，不只是兩個人的婚事，更是家族甚至部落之間的大事。這次桃園市舉辦的排灣族婚禮文化展演，特別還原屏東縣泰武鄉比優瑪部落的傳統婚禮，帶領民眾認識繁複的婚禮儀式，以及每項禮俗背後的文化意涵。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FJl7lWqpaWhY%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Jl7lWqpaWhY/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 陶甕、琉璃珠、禮刀，就連鍋子和農耕用具，都成了婚禮上的聘禮，而且每一件物品都有不同的文化意涵。像是農耕用具，象徵男方有能力養起一個家庭，鍋子則有婚後共同生活的意思。
 
@@ -1082,13 +1170,15 @@ Sikawasay念著祭告的禱詞，向祖靈告知論壇即將開始，所有參�
 
 標籤：教文、生活
 
+
+---
 ### 排灣婚禮走進都市 桃園邀民眾認識婚俗文化
 
 *2026-12-21 04:22｜更新：2026-12-21 04:49｜黃聖逸/數位編輯*
 
 在都市裡也能看見排灣族傳統婚禮！桃園市原民局12/19在市立圖書館總館戶外草坪，舉辦排灣族婚禮文化體驗活動，從傳統婚禮儀式、服飾到婚宴飲食，讓民眾化身婚禮賓客，近距離認識排灣族的婚俗文化。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FytnRECqCgN0%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/ytnRECqCgN0/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 穿上華麗的排灣族傳統服飾，在親友見證和祝福下進行婚禮儀式，一道道講究的傳統禮俗，也吸引不少民眾。但這裡不是部落，而是在桃園市立圖書館外的草坪。
 
@@ -1106,13 +1196,15 @@ Sikawasay念著祭告的禱詞，向祖靈告知論壇即將開始，所有參�
 
 標籤：教文
 
+
+---
 ### 五峰清泉溫泉會館重啟 免費試營運3個月
 
 *2026-12-21 04:17｜更新：2026-12-21 04:46｜王景涵/數位編輯*
 
 新竹縣五峰鄉清泉溫泉會館在12/19正式重新啟用，鄉公所同步推出為期三個月的免費試營運，希望結合泡湯體驗與部落文化，為山城觀光注入新動能。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fdq4CCyqdT6c%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/dq4CCyqdT6c/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 新竹縣五峰鄉清泉溫泉會館19號正式重啟，推出三個月的免費試營運，吸引不少民眾上山搶先體驗。鄉公所表示，希望透過溫泉會館重新開放，讓遊客不只能享受山林湯泉，還能進一步走進部落、帶動地方產業。
 
@@ -1128,13 +1220,15 @@ Sikawasay念著祭告的禱詞，向祖靈告知論壇即將開始，所有參�
 
 標籤：生活
 
+
+---
 ### 重安部落山海共管 展現都威溪豐富生態
 
 *2026-12-21 04:15｜更新：2026-12-21 04:45｜Nxy/數位編輯*
 
 為了守住傳統領域的生態與文化，臺東成功鎮重安部落共管計畫和政府一起管理山林與海域。18日部落舉辦《都威溪流域調查》成果展，除了秀出豐富的生態紀錄，也希望藉此帶動地方產業，吸引年輕人回鄉。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FRuOu3QJa0DE%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/RuOu3QJa0DE/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 重安部落透過簡報分享都威溪的生態成果，調查發現這裡不僅有鰕虎、沼蝦、毛蟹，出海口甚至還能看到海龍，岸上的野生動物也不少，像是臺灣野豬、食蟹獴、麝香貓，還有臺灣野山羊，生態相當豐富 。
 
@@ -1156,13 +1250,15 @@ Sikawasay念著祭告的禱詞，向祖靈告知論壇即將開始，所有參�
 
 標籤：原鄉、環境
 
+
+---
 ### 勞動部推AI勞權指引 防AI侵犯隱私、就業歧視
 
 *2026-12-21 04:12｜更新：2026-12-21 04:44｜Nxy/數位編輯*
 
 隨著AI逐漸被企業運用，勞工開始擔心自己的勞動權益會不會受到AI影響。對此，勞動部發布勞權保障指引，除了要避免就業歧視及侵害勞工隱私，也強調企業不能單純以導入AI為由解僱員工。不過，由於這次指引並未增加新的法定義務，勞工代表也呼籲政府應訂定更具體的規範，保障勞工的就業權益。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FwLnMd-apfHY%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/wLnMd-apfHY/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 過去企業招募員工，要花不少時間做履歷篩選，現在透過AI就能快速完成。不過，當AI運用在員工考核或人力調整上，勞工的權益怎麼保障？勞動部12/15發布《雇主運用人工智慧之勞動權益保障指引》，除了要避免AI造成就業歧視、侵害勞工隱私及影響職場安全，也強調不論是錄取、升遷還是解僱員工，AI都只能提供建議，最後還是要由人來做決定。
 
@@ -1176,13 +1272,15 @@ Sikawasay念著祭告的禱詞，向祖靈告知論壇即將開始，所有參�
 
 標籤：生活、社會
 
+
+---
 ### 年薪創新高又逢AI浪潮 原民就業環境迎挑戰
 
 *2026-12-21 04:10｜更新：2026-12-21 04:43｜王景涵/數位編輯*
 
 國人平均年薪衝破80萬元，創歷史新高，而原住民族的失業率也幾乎追平全國，但數據看似亮眼，回到現實生活，族人朋友有感嗎，再加上今年企業開始導入AI，族人的就業環境會不會有什麼變化，透過數據，帶您來一起看看。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F02lzViVuOBQ%2Fhqdefault.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/02lzViVuOBQ/hqdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 在這大缺工時代，各位族人朋友都有找到自己理想的工作嗎，根據最新勞動部資料，原住民族的失業率，也幾乎追上全國，只差0.09個百分點，看起來差不多，但是我們把原民會最新的就業調查，跟主計總處的全國數據放在一起，其實是兩回事，首先來看最直接的月薪，原住民族平均月薪大概是3萬6千多，而全體國人卻有5萬元左右，中間就差了1萬3，如果單看原住民女性，平均月薪更只有3萬3，而且這還只是帳面，主計總處算的總薪資，還包含科技業、金融業的年終還有分紅，平均年薪更是衝破了80萬，這樣一來一回算下來，族人跟全體國人的年收入，其實差距有25到30萬以上。
 

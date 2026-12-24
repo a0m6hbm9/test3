@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-24T00:11:00+00:00</updated>
+  <updated>2026-12-24T03:37:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf</id>
+    <title>US, China extend trade truce by six months amid AI chip tensions</title>
+    <updated>2026-12-24T03:37:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Trump has welcomed the extension of a fragile US-China trade truce. But with Washington seeking to restrict Beijing's access to advanced AI chips, the reprieve hangs by a thin thread.
+</p>]]></content>
+    <link href="https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Trump has welcomed the extension of a fragile US-China trade truce. But with Washington seeking to restrict Beijing's access to advanced AI chips, the reprieve hangs by a thin thread.</summary>
+    <category term="News"/>
+    <published>2026-12-24T03:37:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/catherine-pollard-sworn-in-as-un-s-first-female-interim-leader/a-80290283?maca=en-rss-en-all-1573-rdf</id>
     <title>Catherine Pollard sworn in as UN's first female interim leader</title>
@@ -218,17 +229,6 @@
     <summary>The countdown to Ebola-free status began when the last patient was discharged from the hospital on November 11. But the outbreak continues in DR Congo.</summary>
     <category term="News"/>
     <published>2026-12-23T06:32:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-all-1573-rdf</id>
-    <title>Ukraine: Russia strikes Kyiv ahead of Christmas ceasefire</title>
-    <updated>2026-12-23T06:21:00+00:00</updated>
-    <content type="html"><![CDATA[<p>At least two people were killed in Kyiv, and Russian attacks on the southern Ukrainian city of Zaporizhzhia killed seven people and wounded nine others. Russia confirmed it carried out a "massive strike."
-</p>]]></content>
-    <link href="https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-all-1573-rdf"/>
-    <summary>At least two people were killed in Kyiv, and Russian attacks on the southern Ukrainian city of Zaporizhzhia killed seven people and wounded nine others. Russia confirmed it carried out a "massive strike."</summary>
-    <category term="News"/>
-    <published>2026-12-23T06:21:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/christmas-comes-early-for-spain-s-el-gordo-lottery-winners/a-80281974?maca=en-rss-en-all-1573-rdf</id>

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.rfa.org/mandarin/</id>
   <title>自由亞洲電台普通話 RFA Mandarin</title>
-  <updated>2026-12-24T02:51:13.766000+00:00</updated>
+  <updated>2026-12-24T03:20:56.142000+00:00</updated>
   <author>
     <name>自由亞洲電台普通話 RFA Mandarin</name>
   </author>
@@ -273,7 +273,7 @@
   <entry>
     <id>https://www.rfa.org/mandarin/zhengzhi/renquan/2026/12/24/china-709lawyer-zhoushifeng-christmas-zion-church/</id>
     <title>独家 709律师周世锋疑涉协助教会被警方带走</title>
-    <updated>2026-12-24T02:51:13.766000+00:00</updated>
+    <updated>2026-12-24T03:20:56.142000+00:00</updated>
     <author>
       <name>记者：欧文</name>
     </author>
@@ -320,7 +320,7 @@
     <link href="https://www.rfa.org/mandarin/zhengzhi/renquan/2026/12/24/china-709lawyer-zhoushifeng-christmas-zion-church/"/>
     <summary>平安夜前夕，原北京锋锐律师事务所主任、709案律师周世锋本周三（23日）再次被警方带走。现居美国的周世锋之女周怡然对自由亚洲电台表示，她听说父亲此次被带走可能与准备帮助一家教会有关，目前仍不清楚父亲的下落。</summary>
     <category term="china"/>
-    <published>2026-12-24T02:51:13.766000+00:00</published>
+    <published>2026-12-24T03:20:56.142000+00:00</published>
   </entry>
   <entry>
     <id>https://www.rfa.org/mandarin/yataibaodao/2026/12/23/jimmy-lai-hospitalized/</id>
@@ -711,7 +711,7 @@
   <entry>
     <id>https://www.rfa.org/mandarin/xinwenkuaixun/2026/12/18/vietnam-ai-cameras-monitor-public-behavior-china-model/</id>
     <title>效仿中国：越南使用人工智能摄像头分析全民行为 安全机构“中国化”进程仍在继续</title>
-    <updated>2026-12-18T19:57:10.686000+00:00</updated>
+    <updated>2026-12-24T03:59:57.108974+00:00</updated>
     <author>
       <name>越南语组记者：宋正（Sùng Chính）</name>
     </author>
@@ -750,8 +750,7 @@
 <p>国际观察人士评估认为，越南正逐步趋同于中国的监控体系架构。其中一个相似之处，便是越南正在扩大其国家电子身份识别系统，并将其与全国部署的人工智能摄像头网络相连。
 </p>
 <p>自2026年3月28日起，越南政府批准了一项将监控摄像头系统与公安部国家人口数据库相连接的方案。截至目前，民众的大量个人数据已直接关联至该机构的VNeID应用程序，并集中于单一识别码之下。与此同时，由于监控技术过度依赖中国，且摄像头系统的大部分服务器均设在中国，民众的信息安全问题始终处于悬而未决缺乏保障的状态。
-</p>
-]]></content>
+</p>]]></content>
     <link href="https://www.rfa.org/mandarin/xinwenkuaixun/2026/12/18/vietnam-ai-cameras-monitor-public-behavior-china-model/"/>
     <summary>据本台越南语组报道，越南首都河内是最早将集成于公共摄像头中的人工智能（AI）技术大规模应用于分析和识别市民各项行为的地方之一。</summary>
     <category term="china"/>
@@ -2061,7 +2060,7 @@
   <entry>
     <id>https://www.rfa.org/mandarin/shangye/jingji/2026/11/15/china-nvidia-jensen-huang-chips-large-scale-data-models/</id>
     <title>西工大购芯片公告消失 两百亿项目生变</title>
-    <updated>2026-12-15T16:16:43.142885+00:00</updated>
+    <updated>2026-12-24T03:59:57.108974+00:00</updated>
     <author>
       <name>记者：欧文</name>
     </author>
@@ -2091,7 +2090,6 @@
 </p>
 <p>本台近期曾报道，被美国列入实体清单的国家超级计算济南中心，今年采购清单仍出现英伟达产品。
 </p>
-
 <p>记者发现，中国科学院大学也采购算力服务。中国政府采购网今年7月14日发布的成交公告列有H800共享机时服务，两家入围供应商报价均为每卡每小时10元人民币，并非出售显卡硬件。
 </p>
 <p>去年5月，官媒中央广播电视总台报道，华为昇腾芯片在算力等关键指标上已能与英伟达高端芯片竞争；《深圳特区报》今年7月则宣称，国产智算系统相关成果已解决高端AI算力受制于人的困境。

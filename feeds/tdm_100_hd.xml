@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.tdm.com.mo/zh-hant/news</id>
   <title>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</title>
-  <updated>2026-12-24T11:06:00+00:00</updated>
+  <updated>2026-12-24T11:46:00+00:00</updated>
   <author>
     <name>澳廣視 TDM 新聞（澳門廣播電視股份有限公司）</name>
   </author>
@@ -17,7 +17,7 @@
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4a5b3e9dec4b3c64bc2e8affb9ef3303.jpg?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4a5b3e9dec4b3c64bc2e8affb9ef3303.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 天主教澳門教區主教李斌生發表 2026年聖誕文告。
 </p>
@@ -77,15 +77,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1275345</id>
     <title>《澳門講場特派員》2026年12月21日</title>
-    <updated>2026-12-24T03:14:30.594581+00:00</updated>
+    <updated>2026-12-24T04:02:58.715004+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-<<<<<<< HEAD
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F905ea92db9729a0e6ed80c9502daecf9.png&q=75"/>
-=======
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/905ea92db9729a0e6ed80c9502daecf9.png?w=1200&ssl=1&quality=75"/>
->>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/905ea92db9729a0e6ed80c9502daecf9.png?w=1200&ssl=1&quality=75"/>
 </p>
 <p>東北大馬路空中走廊淪為狗公廁？！
 </p>
@@ -93,10 +89,91 @@
 </p>
 <p>請點擊連結收看：<br/>
 <a href="https://www.tdm.com.mo/zh-hant/sharelink/news/3348?s=pc&isvideo=shortvideo&shortvideo=1&category=all">https://www.tdm.com.mo/zh-hant/sharelink/news/3348?s=pc&isvideo=shortvideo&shortvideo=1&category=all</a>
-</p>
-]]></content>
+</p>]]></content>
     <link href="https://www.tdm.com.mo/zh-hant/news/1275345"/>
     <published>2026-12-21T15:46:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1276185</id>
+    <title>阿富汗稱向巴基斯坦發動報復性空襲</title>
+    <updated>2026-12-24T11:46:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/70179a1869d8d418f41dedfaf1a95e86.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p>(澳門電台消息) 阿富汗國防部稱，向巴基斯坦發動報復性空襲，以回應巴基斯坦早前對阿富汗的轟炸。
+</p>
+<p>國防部在社交平台表示，當地週三(23日)晚的行動，摧毀北瓦濟里斯坦地區一處約有 60人的設施，當中包括巴基斯坦情報人員，造成設施內大部分人傷亡。
+</p>
+<p>巴基斯坦早前公布，軍方週三清晨向阿富汗東部派克提卡省兩處營地發動空襲，宣稱打死逾 21名“恐怖分子”。阿富汗則稱死傷者是平民，有 12人死亡，約 20人受傷，批評巴方的侵略及犯罪行徑違反國際人道主義原則。而聯合國阿富汗援助團證實，空襲造成至少 8名平民死亡、19人受傷，其中包括兒童。(鄭婉英  曾雪菲)
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1276185"/>
+    <published>2026-12-24T11:46:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1276200</id>
+    <title>校本課程結合人工智能提高教學效能</title>
+    <updated>2026-12-24T11:38:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p>
+  <p>特區政府全力推進人工智能全學段教育，目前不少學校都會使用到人工智能協助教學工作。有教師認為，人工智能可以減少學生進行重複作業任務，自己的備課壓力也能有所減輕，學校期望善用科技提升教與學效能。
+  </p>
+  <p>人工智能技術持續發展，已應用到生活不同領域。好像劉老師的這節英文課，人工智能便化身課文中19世紀的居民，向學生講述當時歐洲的人、事、物，來一場情境式教學。
+  </p>
+  <p>培正中學英文老師劉穎瑜︰“課堂上，我就叫人工智能去扮演一位19世紀居民，跟學生進行第一人稱對話，一來就可以累積到一些詞彙，二來他們可以練到英文對話，之後我就叫他們透過跟人工智能的對話，去搜集一些資料，再用圖片生成，重現當時的情境，課堂就會由老師主導轉為學生主導。”
+  </p>
+  <p>這間學校目前多個學科都應用到人工智能，對這班初二學生來說，人工智能除了是課堂上的助教，也是24小時在線的課後指導。
+  </p>
+  <p>培正中學初二學生梁樂晞︰“人工智能在我上課的時候，我覺得是可以讓我理解到概念，因為我平時上課，例如數學課、科學課都是有些複雜的，對我來說我有時會用人工智能去協助我的上課，老師一邊講，人工智能在下面一邊解釋，可以幫助到我去理解，究竟是怎樣執行，怎樣去到答案。”
+  </p>
+  <p>特區政府透過課程法規、基本學力要求、教師培訓等層層配套，讓學校能善用科技提升教與學效能。
+  </p>
+  <p>有學校稱，隨著人工智能深入各學齡教育，亦須建立相應規範與指引，強調其僅能減負增效，因此如何把人工智能節省的課堂時間留給學生，教導學生做選擇，是培養他們人工智能素養關鍵。
+  </p>
+  <p>培正中學副校長陳敬濂︰“最後的選擇權是屬於自己，甚至批判權都屬於自己，我們很難去界定哪一科用、哪一科不用，在測驗的時候是否完全不可以用呢？我們有些開卷測驗，有些科目的個別測驗考試，我們都願意給他們用，但問題是學生最後怎樣選擇交給老師，這個是最重要的，我們就是教學生怎樣做選擇。”
+  </p>
+  <p>他又稱經過多年學習，學生能將使用人工智能經驗反饋學校，讓師生共同探索更多創新的教育模式。<br />
+  </p>
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1276200"/>
+    <published>2026-12-24T11:38:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1276182</id>
+    <title>闖中使館前自衛隊員判囚18個月緩刑4年</title>
+    <updated>2026-12-24T11:23:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7970c31c9b172d779b1c2281ad213e11.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p>(澳門電台消息) 日本前自衛隊員村田晃大持刀闖入中國駐日本大使館案，東京地方法院作出裁定，判處村田晃大監禁 18個月，緩刑 4年，期間接受保護觀察。
+</p>
+<p>村田晃大今年(2026年) 3月 24日持刀翻牆闖入中國大使館後被捕，之後被自衛隊免職，他被控侵入建築物、違反刀具管制法及脅迫等罪名。
+</p>
+<p>中方早前敦促日方拿出應有態度，嚴懲兇犯，徹查整改，作出負責任的交代。(鄭家賜  鄭婉英)
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1276182"/>
+    <published>2026-12-24T11:23:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tdm.com.mo/zh-hant/news/1276188</id>
+    <title>至早上11時18.2萬人次出入境</title>
+    <updated>2026-12-24T11:21:00+00:00</updated>
+    <author>
+      <name>澳廣視 TDM（澳門廣播電視）</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/15b7ad94857add25a90426a127a938eb.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p>(澳門電台消息) 治安警公布，今日(24日)截至早上 11時，各口岸共錄得 18.2萬人次出入境，當中入境 11萬人次，出境 7.1萬人次。
+</p>
+<p>期內有 2.8萬人次旅客入境，主要行經關閘口岸、港珠澳大橋口岸；出境旅客則有 1.2萬人次。 (梁舒婷  雷翠雲)
+</p>]]></content>
+    <link href="https://www.tdm.com.mo/zh-hant/news/1276188"/>
+    <published>2026-12-24T11:21:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1276179</id>
@@ -105,7 +182,7 @@
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0afb95dae9c7d1b7900f8b92efabfb86.jpg?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0afb95dae9c7d1b7900f8b92efabfb86.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 橫琴粵澳深度合作區執委會官網顯示，珠海市委書記、廣東省委橫琴工委書記方明已任合作區管委會副主任。 (曾雪菲  雷翠雲)<br/>
 </p>]]></content>
@@ -171,7 +248,7 @@
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c69bf1e5c5415921dde8a6a517734f8b.jpg?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c69bf1e5c5415921dde8a6a517734f8b.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 商務部發布《2026年美國履行世貿組織規則義務情況報告》，批評美國繼續罔顧成員期待，與世貿組織規則義務背道而馳，奉行關稅武器化、規則單邊化、國家安全泛化等錯誤理念，通過關稅威脅和對等貿易協定衝擊國際貿易規則，特別是以所謂“對等關稅”、“301條款”等單邊措施延續全球關稅戰，嚴重破壞正常的國際貿易秩序，嚴重侵蝕多邊貿易體制的權威性和有效性。
 </p>
@@ -187,7 +264,7 @@
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1b69de322cdba1b48ea502b26e575cd3.jpg?w=1200&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1b69de322cdba1b48ea502b26e575cd3.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 美國太空探索技術公司 SpaceX承認，今年 (2026年) 10月曾對烏克蘭使用“星鏈”系統限速，指有關服務懷疑被未經授權用於無人機作戰。
 </p>
@@ -257,7 +334,7 @@
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F467f3f3e6f6b71bca38715f4ce2a9196.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/467f3f3e6f6b71bca38715f4ce2a9196.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 朝鮮表示，日本新軍國主義是破壞亞太地區和平穩定、挑起新地緣政治衝突的嚴重威脅，將採取更強力應對措施。
 </p>
@@ -273,7 +350,7 @@
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc966a1d7aa5fda4fd325d6ba6059407a.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c966a1d7aa5fda4fd325d6ba6059407a.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 俄羅斯國防部宣布，俄軍於當地週四 (24日)在烏克蘭特別軍事行動區域實施停火，時間至週六凌晨 1時，期間將全面停止在烏克蘭一切炮擊、導彈襲擊、空襲，亦不會使用各類遠程高精度武器和無人機。
 </p>
@@ -291,15 +368,9 @@
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-<<<<<<< HEAD
     <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3b9949ac3d03cfdf96af6139a5fe3227.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/425b210bdcf1cf7a16487f854da4259c.jpg?w=1200&ssl=1&quality=75"/>
-=======
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3b9949ac3d03cfdf96af6139a5fe3227.jpg&q=75"/>
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F425b210bdcf1cf7a16487f854da4259c.jpg&q=75"/>
->>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 </p>
 <p>(澳門電台消息) 拱北海關所屬港珠澳大橋海關查獲粵港兩地牌車司機藏匿 624部舊手機到內地。
 </p>
@@ -315,19 +386,11 @@
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-<<<<<<< HEAD
     <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f550fbf6b28e647c32041aaaefb8ce81.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c0c83259aa553faab0c6b4df0d23b041.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/62121c18f6a9af957ee14d42e6af693f.jpg?w=1200&ssl=1&quality=75"/>
-=======
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff550fbf6b28e647c32041aaaefb8ce81.jpg&q=75"/>
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc0c83259aa553faab0c6b4df0d23b041.jpg&q=75"/>
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F62121c18f6a9af957ee14d42e6af693f.jpg&q=75"/>
->>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 </p>
 <p>(澳門電台消息) 聯合國大會通過安理會的建議，批准任命副秘書長波拉德為聯合國代理秘書長，任期自明年 (2027年)元旦開始，為期 2個月。
 </p>
@@ -345,11 +408,7 @@
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-<<<<<<< HEAD
     <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/523bd1876b8ad5cf38b7a3a608d6a2ab.jpg?w=1200&ssl=1&quality=75"/>
-=======
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F523bd1876b8ad5cf38b7a3a608d6a2ab.jpg&q=75"/>
->>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 </p>
 <p>(澳門電台消息) 山西省運城市新絳縣化工廠發生爆炸，至今 2人死亡，1人受輕傷，另有5人失蹤，現場救援工作持續。
 </p>
@@ -367,11 +426,7 @@
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-<<<<<<< HEAD
     <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b97302c8d99bcfae2a1a7cc2ff7504cb.jpg?w=1200&ssl=1&quality=75"/>
-=======
-    <content type="html"><![CDATA[<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb97302c8d99bcfae2a1a7cc2ff7504cb.jpg&q=75"/>
->>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 </p>
 <p>(澳門電台消息) 法國總統府愛麗舍宮宣布，經與各主要政黨磋商，2027年總統選舉投票將提前 1星期，首輪投票由 2027年 4月 18日提前至 4月 11日舉行，次輪由原定 5月 2日，提前至 4月 25日舉行。
 </p>
@@ -383,11 +438,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1276125</id>
     <title>週三逾66.6萬人次出入境</title>
-    <updated>2026-12-24T01:47:07.409675+00:00</updated>
+    <updated>2026-12-24T04:02:58.715004+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbbd1dc5f1145d407de3fc2e67f56ee75.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/bbd1dc5f1145d407de3fc2e67f56ee75.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 治安警公布，昨日週三 (23日)全日，各口岸共錄得逾 66.6萬人次出入境，當中入境 33.3萬人次，出境 33.2萬人次。
 </p>
@@ -399,11 +454,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1276122</id>
     <title>晉運城有廠區爆炸 多個建築物被波及</title>
-    <updated>2026-12-23T23:55:00+00:00</updated>
+    <updated>2026-12-24T04:02:58.715004+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe7dea5d9bc0ab721398d1938e2df0497.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e7dea5d9bc0ab721398d1938e2df0497.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 央視報道，山西省運城市新絳縣有廠區發生爆炸，當地消防應急部門調集周邊救援力量趕赴現場增援。
 </p>
@@ -415,17 +470,17 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1276119</id>
     <title>治安警籲駕駛者節假日勿酒後駕駛</title>
-    <updated>2026-12-23T23:49:00+00:00</updated>
+    <updated>2026-12-24T04:02:58.715004+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd8867570a26f6ff0f81fead34426ed6a.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d8867570a26f6ff0f81fead34426ed6a.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fefa10b32fb307d1165742386e71984f6.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/efa10b32fb307d1165742386e71984f6.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F57e82520758499a19f39f3ebacea11d1.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/57e82520758499a19f39f3ebacea11d1.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe2be625cde42267f349faf0633a29e43.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e2be625cde42267f349faf0633a29e43.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 治安警察局表示，將於節假日期間針對酒駕違法行為，在主幹道、口岸周邊等地隨機設置路障截查車輛，以及對駕駛者展開呼氣酒精測試，加強打擊及阻嚇酒後駕駛行為。
 </p>
@@ -437,11 +492,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1276116</id>
     <title>日本2027財年預算案料將再創新高</title>
-    <updated>2026-12-23T23:47:33.227961+00:00</updated>
+    <updated>2026-12-24T04:02:58.715004+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe30d9c71101eee017d9d79905871fee5.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e30d9c71101eee017d9d79905871fee5.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 日本政府 2027財年預算案料將再創新高，一般會計支出總額預計達到破紀錄的 151.7萬億日元。預算案將於週五 (25日)經日本內閣會議正式敲定，如獲通過，日本新財年一般會計支出規模將連續 3年刷新歷史最高紀錄，同時，新財年防衛預算規模亦將創下歷史新高。
 </p>
@@ -567,11 +622,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1276074</id>
     <title>俄羅斯在節日停火前夕大規模襲烏</title>
-    <updated>2026-12-23T23:47:33.227961+00:00</updated>
+    <updated>2026-12-24T04:02:58.715004+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb2537efcb4b77121af1182307411e05f.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b2537efcb4b77121af1182307411e05f.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 俄羅斯在節日停火前夕，對烏克蘭多地實施大規模襲擊，並擊落逾 1,000架烏方無人機。
 </p>
@@ -585,11 +640,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1276071</id>
     <title>粵澳與深港跨境資料驗證平台實現對接</title>
-    <updated>2026-12-23T21:24:00+00:00</updated>
+    <updated>2026-12-24T04:02:58.715004+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0c8c0fc6a8660897104c9c1223856ea8.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0c8c0fc6a8660897104c9c1223856ea8.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 深合區金融發展局聯合相關部門指導建設的粵澳跨境資料驗證平台，與深港跨境資料驗證平台正式實現對接。標誌著大灣區構建起覆蓋“9+2”城市群的跨境數據雙向實時驗證體系，推動大灣區跨境數字基礎設施建設與規則機制銜接邁出關鍵一步。
 </p>
@@ -603,11 +658,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1276068</id>
     <title>肯尼亞宣布本輪伊波拉疫情結束</title>
-    <updated>2026-12-23T20:53:00+00:00</updated>
+    <updated>2026-12-24T04:02:58.715004+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd1ab9fb0ab31215c9a54544e308b8429.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d1ab9fb0ab31215c9a54544e308b8429.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 肯尼亞衛生部宣布，連續 42天無新增埃博拉病例，本輪伊波拉疫情結束。疫情期間，肯尼亞累計報告 9例確診病例，其中 2例死亡、7例康復。
 </p>
@@ -621,11 +676,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1276056</id>
     <title>內地現山寨官方火車票App 意見促嚴審把關</title>
-    <updated>2026-12-23T20:30:00+00:00</updated>
+    <updated>2026-12-24T04:02:58.715004+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F399022410b66444beec909e9d73031eb.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/399022410b66444beec909e9d73031eb.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台專稿) 內地近日有網民指，發現山寨版的官方火車票售票應用程序，誤導消費者。鐵路部門提示這類購票平台，存在不少安全陷阱。有意見就促請當局嚴審把關。請點擊收聽鄭婉英報道。<br/>
 </p>]]></content>
@@ -635,11 +690,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1276062</id>
     <title>澳大生“給航天員的一封信” 奪8項殊榮</title>
-    <updated>2026-12-23T19:50:00+00:00</updated>
+    <updated>2026-12-24T04:02:58.715004+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F2003fd4386f76e3442639982083b6652.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/2003fd4386f76e3442639982083b6652.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 澳門大學表示，澳大學生在教青局主辦的“給航天員的一封信”徵文比賽大學組奪 8項殊榮，未來將繼續為學生創造更多了解國情與拓寬眼界的機會，激勵青年將個人成長融入國家發展大局，在各自的專業領域積極探索、發揮所長。
 </p>
@@ -651,11 +706,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1276065</id>
     <title>李強將出席瀾湄合作第五次領導人會議</title>
-    <updated>2026-12-23T19:41:00+00:00</updated>
+    <updated>2026-12-24T04:02:58.715004+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0bafbf1a80cc72521b8b2ecf8f4824e5.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0bafbf1a80cc72521b8b2ecf8f4824e5.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 瀾湄合作第五次領導人會議將於下週日起 (27日)一連3日在廣西桂林舉行，將由國務院總理李強和泰國總理阿努廷共同主持會議。
 </p>
@@ -667,17 +722,17 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1276059</id>
     <title>媽閣塘美食文創市集一連5日舉行</title>
-    <updated>2026-12-23T19:34:00+00:00</updated>
+    <updated>2026-12-24T04:02:58.715004+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3b38be0f990f14403df007b10794cdaf.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3b38be0f990f14403df007b10794cdaf.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0513afb0f1b3bf1366393c0f1151b8ec.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0513afb0f1b3bf1366393c0f1151b8ec.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9a786e2cc986344b9e341c4d451d3199.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9a786e2cc986344b9e341c4d451d3199.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0bb58389cb5f98d6f4b23c51fab898cd.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0bb58389cb5f98d6f4b23c51fab898cd.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息)“媽閣燈火小集”活動今日 (23日)起一連 5日在媽閣塘片區舉行，設有 70個攤檔，涵蓋美食、文創和調酒等，並設有電子支付立減優惠。
 </p>
@@ -860,15 +915,15 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1276053</id>
     <title>雀仔園街市用餐區及3輕食攤位投運</title>
-    <updated>2026-12-24T01:47:07.409675+00:00</updated>
+    <updated>2026-12-24T04:02:58.715004+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6315af71aa2ffb22ebf688b5ae498dbc.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6315af71aa2ffb22ebf688b5ae498dbc.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe79943e71d3669b98337d90362761cb5.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e79943e71d3669b98337d90362761cb5.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8d2cfb18047487061c7c6b1dbc02d3f8.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8d2cfb18047487061c7c6b1dbc02d3f8.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 雀仔園街市 3個輕食類攤位投入營運，提供東南亞、葡式和閩台式美食和飲品；街市內3個用餐區亦已開放。
 </p>
@@ -880,11 +935,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1276050</id>
     <title>重慶原市長胡衡華涉嚴重違紀違法被雙開</title>
-    <updated>2026-12-24T01:47:07.409675+00:00</updated>
+    <updated>2026-12-24T04:02:58.715004+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff6084f451540f8fab6b55c297e615952.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f6084f451540f8fab6b55c297e615952.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 重慶市委原副書記、市政府原市長胡衡華嚴重違紀違法，被開除黨籍和公職處分，並收繳他違紀違法所得，涉嫌犯罪問題移送檢察機關依法審查起訴，所涉財物一併移送。
 </p>
@@ -898,11 +953,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1276047</id>
     <title>聖誕將至 大橋珠岸料明起現出入境高峰</title>
-    <updated>2026-12-24T01:47:07.409675+00:00</updated>
+    <updated>2026-12-24T04:02:58.715004+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fce957bbb55bedb8dfee594a4a78fe219.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ce957bbb55bedb8dfee594a4a78fe219.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 聖誕節將至，港珠澳大橋統一信息發布平台預計，大橋珠海公路口岸明日起(24日)或將迎來出入境高峰，呼籲旅客及司機提前規劃行程，錯峰通關。平台又稱，週日(27日)將是港澳聖誕節假期最後 1天，建議可適當提前返程，盡量避開當日的集中出境高峰。
 </p>
@@ -916,17 +971,17 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1276044</id>
     <title>旅大發布5年發展規劃 建國際化複合型大學</title>
-    <updated>2026-12-24T01:47:07.409675+00:00</updated>
+    <updated>2026-12-24T04:02:58.715004+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbc0570a4bc7383c1a3f716c1a082d898.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/bc0570a4bc7383c1a3f716c1a082d898.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4456c5033f48eeb1ed24a9f1f5684fc1.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4456c5033f48eeb1ed24a9f1f5684fc1.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb0c84d18635bdc3b4a424f5e875447dc.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b0c84d18635bdc3b4a424f5e875447dc.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9f336103761a57c483d739a6a7574273.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9f336103761a57c483d739a6a7574273.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 澳門旅遊大學發布最新 5年發展規劃(2026-2030)，總體目標是建設成為更好融入及服務國家發展大局、助力澳門特區發展策略，在文旅領域具全球學術影響力、區域行業標準引領力及卓越實踐創新能力的國際化複合型大學。
 </p>
@@ -938,11 +993,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1276020</id>
     <title>涉偽造出勤紀錄罪成 10警員上訴全被駁回</title>
-    <updated>2026-12-24T01:47:07.409675+00:00</updated>
+    <updated>2026-12-24T04:02:58.715004+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F9c1c0c37fd78abb4da7049288d46d03d.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9c1c0c37fd78abb4da7049288d46d03d.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 1名在槍房輪值 DC更的治安警員先後 6次無故缺勤，並為避免遲到早退可能導致的不利後果，要求至少 9名警員同事使用預先放置的警員證偽造出勤紀錄，當中涉缺勤的警員被初級法院裁定 80項偽造文件及 22項詐騙罪罪成，判處 2年實際徒刑，並須賠償特區 7.7多萬元，其餘 9人亦被判偽造文件罪成，分別判刑  4至 9個月，緩刑 2年，或判處 90至 120日罰金。10人不服向中級法院上訴，全部被駁回。
 </p>
@@ -958,11 +1013,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1276017</id>
     <title>人才需求調研指大型跨域項目崗位緊缺</title>
-    <updated>2026-12-24T01:47:07.409675+00:00</updated>
+    <updated>2026-12-24T04:02:58.715004+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa6235924ad9fec9edbc1382767bb534c.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a6235924ad9fec9edbc1382767bb534c.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 重點產業人才需求調研報告顯示，澳門勞動力市場發展從“總量擴張”階段逐步邁入以“結構性供需優化與技能迭代”為核心的存量優化期，勞動力市場結構有較明顯的分化特徵，在支撐產業數字化轉型、推動科研成果轉化，以及落實大型跨域項目領域的崗位，呈現出有需求至緊缺的狀態；軟件開發、製程控制、STEM及融合教育教師等需求殷切；傳統常規行政、初階文法服務、基礎教育學段呈現出一般需求或較少需求/飽和的狀態。
 </p>
@@ -974,11 +1029,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1276014</id>
     <title>神二十三航天員亮相 黎家盈勉港澳青年抬頭追夢</title>
-    <updated>2026-12-24T01:47:07.409675+00:00</updated>
+    <updated>2026-12-24T04:02:58.715004+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb9110da6ca351e9b5bbb850f55b6dcc4.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b9110da6ca351e9b5bbb850f55b6dcc4.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 國新辦舉行中外記者見面會，航天員張志遠、黎家盈、齊尚阿里返回地球後首次公開亮相。首位香港載荷專家黎家盈受訪時以“感恩、值得、責任”概括太空之旅，她感恩祖國給予機會，帶著香港市民的夢想飛上太空，並完成了祖國和人民賦予的使命。
 </p>
@@ -994,13 +1049,13 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1276011</id>
     <title>筷子基近聖瑪大肋納學校路段下週一起臨時封閉</title>
-    <updated>2026-12-24T01:47:07.409675+00:00</updated>
+    <updated>2026-12-24T04:02:58.715004+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff9776a42b62a535147ddd287537a661a.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f9776a42b62a535147ddd287537a661a.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F79d55d49da6e8aec95aa9c7b02ee4ed8.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/79d55d49da6e8aec95aa9c7b02ee4ed8.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 筷子基近聖瑪大肋納學校的一段沙梨頭南街，下週一(28日)上午 10時至下週四(31日)下午 5時臨時封閉交通，配合路面瀝青重鋪工程。屆時相關路段將改為無出口道路，前往沙梨頭南街方向需繞道行駛。
 </p>
@@ -1012,11 +1067,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1276008</id>
     <title>至下午5時39.8萬人次出入境</title>
-    <updated>2026-12-24T01:47:07.409675+00:00</updated>
+    <updated>2026-12-24T04:02:58.715004+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa970c716285d46ded1773a90a6d6e263.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a970c716285d46ded1773a90a6d6e263.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 治安警公布，今日(23日)截至下午 5時，各口岸共錄得 39.8萬人次出入境，當中入境 23.8萬人次，出境 15.9萬人次。
 </p>
@@ -1046,11 +1101,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1275993</id>
     <title>債券通“南向通”正式輻射澳門市場</title>
-    <updated>2026-12-24T01:47:07.409675+00:00</updated>
+    <updated>2026-12-24T04:02:58.715004+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8b9bac9cdba992002ae78fda3aac4333.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8b9bac9cdba992002ae78fda3aac4333.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 債券通“南向通”今日(23日)起正式輻射澳門債券市場，內地合資格機構投資者可透過相關渠道，以及港澳兩地中央證券託管系統聯網機制，直接參與澳門債券市場。相關宣介會今日在上海舉行。
 </p>
@@ -1086,11 +1141,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1275990</id>
     <title>1男1女涉醉駕移送法辦</title>
-    <updated>2026-12-23T17:12:00+00:00</updated>
+    <updated>2026-12-24T04:02:58.715004+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3221581ea233b87e7cfe2ac37116031a.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3221581ea233b87e7cfe2ac37116031a.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 治安警分別揭發 1男 1女駕駛者涉嫌醉酒駕駛，已將 2人移交檢察院偵辦。
 </p>
@@ -1104,11 +1159,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1275984</id>
     <title>中年女子疑墮網上投資騙局失逾45萬</title>
-    <updated>2026-12-23T16:42:00+00:00</updated>
+    <updated>2026-12-24T04:02:58.715004+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fabd939a56f705a9557ed9e0164bf0ef5.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/abd939a56f705a9557ed9e0164bf0ef5.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 本澳有中年女子懷疑墮入網上投資詐騙，合共損失 45.3萬港元。
 </p>
@@ -1120,11 +1175,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1275981</id>
     <title>托費減免下月推出 即日起接受申請</title>
-    <updated>2026-12-23T16:38:00+00:00</updated>
+    <updated>2026-12-24T04:02:58.715004+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fca2669f167eda73a9d627194246c16b8.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ca2669f167eda73a9d627194246c16b8.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 托兒所托費減免措施將於下月(2027年 1月)起推出，有意申請的家長即日起可向幼兒所屬的托兒所提交申請表格，並附同相關證明文件。申請一旦獲托兒所審批通過，當月起托費即可獲減免。若幼兒轉托，托費減免會自動終止，家長需向新入托的托兒所重新申請。
 </p>
@@ -1136,11 +1191,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1275975</id>
     <title>內地女子涉娛樂場直播賭局被捕</title>
-    <updated>2026-12-23T16:24:00+00:00</updated>
+    <updated>2026-12-24T04:02:58.715004+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F927b9ae179e4e9b74b71cb041ee5b59c.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/927b9ae179e4e9b74b71cb041ee5b59c.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 34歲內地女子涉嫌在娛樂場不法直播賭局，被司警拘捕，移送檢察院處理。
 </p>
@@ -1172,11 +1227,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1275954</id>
     <title>2間被罰在華日企涉違規出口管制金屬</title>
-    <updated>2026-12-23T15:30:00+00:00</updated>
+    <updated>2026-12-24T04:02:58.715004+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ffaef8f5111cd056c7784684f1cee1f14.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/faef8f5111cd056c7784684f1cee1f14.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 商務部稱，2間在華日資企業涉嫌規避中國出口管制措施，被行政處罰，分別處以罰款約 4.45億元和 7,300多萬元。
 </p>
@@ -1190,15 +1245,15 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1275951</id>
     <title>公建局常態化實施全年暴雨應急渠務工作</title>
-    <updated>2026-12-23T15:29:00+00:00</updated>
+    <updated>2026-12-24T04:02:58.715004+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F824f6ffe0385110b741a6597c89335d4.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/824f6ffe0385110b741a6597c89335d4.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8edecb4bfadd1b5227060f726da8ecd7.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8edecb4bfadd1b5227060f726da8ecd7.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8d7f03ff6cefdbc1f16f380778809254.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8d7f03ff6cefdbc1f16f380778809254.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 公共建設局表示，鑑於本月(12月)曾罕見發出紅色暴雨警告信號，面對極端天氣常態化挑戰，已常態化實施全年暴雨應急渠務工作，確保在突發強降雨下能迅速派員應對疏導積水。
 </p>
@@ -1210,15 +1265,15 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1275948</id>
     <title>拉素2:1挫國米捧意超盃 伊沙臣起孖</title>
-    <updated>2026-12-23T15:10:00+00:00</updated>
+    <updated>2026-12-24T04:02:58.715004+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4242e0b3ea6f08cbfcf3132aa7070a56.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4242e0b3ea6f08cbfcf3132aa7070a56.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fea3e3a8b747fe2cc497511d95f15be8c.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ea3e3a8b747fe2cc497511d95f15be8c.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F688f905ee78315b5bd357c4a502e9c26.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/688f905ee78315b5bd357c4a502e9c26.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 意大利超級盃決賽，拉素作客 2:1擊敗衛冕的國際米蘭，時隔 7年再捧走意超盃，伊沙臣包辦兩個入球。
 </p>
@@ -1234,11 +1289,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1275945</id>
     <title>澳琴出行微信小程序下週一上線</title>
-    <updated>2026-12-23T14:56:00+00:00</updated>
+    <updated>2026-12-24T04:02:58.715004+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F817f00713f37b9cca3fab5d3645e2383.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/817f00713f37b9cca3fab5d3645e2383.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) “澳琴出行”微信小程序將於下週一(28日)正式上線。小程序將覆蓋澳門、橫琴及兩地跨境的行程，實現“一次搜索、兩地聯程”，方便市民規劃跨境出行路線及掌握兩地交通情況。
 </p>
@@ -1252,17 +1307,17 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1275939</id>
     <title>旅遊局深耕香港“研學遊”市場</title>
-    <updated>2026-12-23T14:50:00+00:00</updated>
+    <updated>2026-12-24T04:02:58.715004+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F363400f0c1f9e1b97890cea5940c5d95.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/363400f0c1f9e1b97890cea5940c5d95.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F45790e34e7210b5356c459ae49b8b18d.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/45790e34e7210b5356c459ae49b8b18d.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F16954d8b2c9c8e46f5b1d8afa0298b7e.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/16954d8b2c9c8e46f5b1d8afa0298b7e.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7a32a6d59f3e97e7f0ef902172121e9e.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7a32a6d59f3e97e7f0ef902172121e9e.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 旅遊局表示，深耕香港“研學遊”市場，今年(2026年)全年透過大型教育展覽、產品推介及專題講座等多元形式，推廣澳門研學產品和文旅內涵，並結合“旅遊激勵計劃”，向香港學界、家長及研學業界全方位展示澳門豐富多樣的研學資源與配套，開闢居港國際學生研學市場。
 </p>
@@ -1276,11 +1331,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1275936</id>
     <title>荷里活影星奇連伊士活逝世享年96歲</title>
-    <updated>2026-12-23T14:44:00+00:00</updated>
+    <updated>2026-12-24T04:02:58.715004+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F02218006eaf99344350227d056f49f02.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/02218006eaf99344350227d056f49f02.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 美國荷里活著名影星兼導演奇連伊士活逝世，享年96歲。
 </p>
@@ -1294,11 +1349,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1275933</id>
     <title>韓國擬將央行等174間機構遷離首爾</title>
-    <updated>2026-12-23T14:27:00+00:00</updated>
+    <updated>2026-12-24T04:02:58.715004+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6b36c68b2ae7d122475b5833bcecc3b0.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6b36c68b2ae7d122475b5833bcecc3b0.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 韓國政府公布新一輪公共機構向地方遷移計劃，選定 174間機構搬離首都圈，包括央行韓國銀行及大韓貿易投資振興公社等，同時保留 108家機構留駐在首都圈。
 </p>
@@ -1312,11 +1367,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1275900</id>
     <title>長者公寓生活狀況調查基本完成</title>
-    <updated>2026-12-23T13:49:00+00:00</updated>
+    <updated>2026-12-24T04:02:58.715004+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5a1fdcdb9446f67306952c00aaf7ce7c.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5a1fdcdb9446f67306952c00aaf7ce7c.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 社會工作局表示，長者公寓生活狀況調查已基本完成，將作為完善相關服務或配套的參考依據，為未來公寓服務供應與發展、營運方式，以至私營長者公寓等方面提供參考。對於私人市場經營長者公寓，政府樂見市場提供多元化的養老居住選擇。
 </p>
@@ -1552,11 +1607,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1275897</id>
     <title>“反詐程式”預警提示擴至跨境支付通</title>
-    <updated>2026-12-23T13:29:58.288930+00:00</updated>
+    <updated>2026-12-24T04:02:58.715004+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6749b545d2071aa3429cfaee65f04770.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6749b545d2071aa3429cfaee65f04770.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 司警與金管局進一步優化“詐騙帳戶預警”措施，正式將本地“過數易”的預警機制延伸至“跨境支付通”場景，並協調參與銀行在跨境轉帳流程中加入識別可疑收款帳戶的功能，首階段共有 12間本澳銀行落實相關預警提示功能。
 </p>
@@ -1590,11 +1645,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1275864</id>
     <title>澳政協委員: 習近平充分肯定澳門發展備受鼓舞</title>
-    <updated>2026-12-23T17:02:54.052214+00:00</updated>
+    <updated>2026-12-24T04:02:58.715004+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F82e95b3f19115f9c8ed0c367597033f1.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/82e95b3f19115f9c8ed0c367597033f1.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 國家主席習近平聽取行政長官岑浩輝的述職報告，對澳門特區做好各項工作作出重要指示和新的要求。
 </p>
@@ -1612,11 +1667,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1275876</id>
     <title>澳人大代表: 習近平重要指示添信心 鞭策落實規劃</title>
-    <updated>2026-12-23T13:29:58.288930+00:00</updated>
+    <updated>2026-12-24T04:02:58.715004+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F44b9e0f71187b692680667a34ca86222.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/44b9e0f71187b692680667a34ca86222.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 國家主席習近平聽取行政長官岑浩輝的述職報告，對澳門特區做好各項工作作出重要指示和新的要求。
 </p>
@@ -1630,11 +1685,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1275879</id>
     <title>特朗普晤以新總理 暫無對伊軍事計劃</title>
-    <updated>2026-12-23T13:29:58.288930+00:00</updated>
+    <updated>2026-12-24T04:02:58.715004+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F557aae8d5e7a998401166d41241dbd77.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/557aae8d5e7a998401166d41241dbd77.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 美國總統特朗普在佛羅里達州海湖莊園與以色列新總理艾森科特首度會晤，討論雙邊貿易及中東局勢等議題，其後一同見記者。特朗普指出，兩國目前沒計劃立即對伊朗採取新軍事行動，認為伊朗軍事和經濟均已削弱。
 </p>
@@ -1648,11 +1703,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1275891</id>
     <title>林茂塘船廠巷下週一起臨時單向行車</title>
-    <updated>2026-12-23T13:29:58.288930+00:00</updated>
+    <updated>2026-12-24T04:02:58.715004+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F277de1bc1fa121b2281092309400a6eb.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/277de1bc1fa121b2281092309400a6eb.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 林茂塘船廠巷下週一(28日)起臨時實施單向行車，配合鄰近沙梨頭海邊大馬路新建道路及地下管線施工，車輛可往沙梨頭海邊街方向行駛，措施實施至明年(2027年) 2月 20日。
 </p>
@@ -1664,11 +1719,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1275855</id>
     <title>特朗普對晶片管制法案存疑</title>
-    <updated>2026-12-23T13:29:58.288930+00:00</updated>
+    <updated>2026-12-24T04:02:58.715004+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5be4b2fe53d72445f45c6fed878839fa.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5be4b2fe53d72445f45c6fed878839fa.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 美國總統特朗普對參眾兩院通過的人工智能晶片出口管制法案持保留態度。
 </p>
@@ -1716,11 +1771,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1275882</id>
     <title>跨境養老設過渡性支援助回流銜接</title>
-    <updated>2026-12-23T13:29:58.288930+00:00</updated>
+    <updated>2026-12-24T04:02:58.715004+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3c66487bacb258b777198d8999060b28.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3c66487bacb258b777198d8999060b28.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 澳門長者跨境養老服務計劃以珠海金灣頤養園為首階段試點院舍，社會工作局表示，已設立過渡性支援安排，保障未能適應的長者可順利返回本澳照護體系。凡經社工局轉介入住試點院舍的長者，在長期照顧服務統一評估及中央轉介機制的輪候次序將保留 12個月，期間若因個人適應、健康狀況或其他原因申請退院返澳，可繼續原有輪候位置，毋須重新排序。
 </p>
@@ -1732,11 +1787,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1275870</id>
     <title>至早上11時11.5萬人次入境</title>
-    <updated>2026-12-23T13:29:58.288930+00:00</updated>
+    <updated>2026-12-24T04:02:58.715004+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F17c68ceaffb0a0a8675ccf7944f69e4c.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/17c68ceaffb0a0a8675ccf7944f69e4c.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 治安警察局公布，今日(23日)截至早上 11時，各口岸共錄得 17.2萬人次出入境，當中入境 11.5萬人次，出境 5.6萬人次，主要經關閘口岸、青茂口岸及橫琴口岸通關。
 </p>
@@ -1748,11 +1803,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1275858</id>
     <title>烏稱首次成功用國產導彈擊中俄軍事目標</title>
-    <updated>2026-12-23T13:29:58.288930+00:00</updated>
+    <updated>2026-12-24T04:02:58.715004+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8e7702cf448aef812daa7a674b818ff7.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8e7702cf448aef812daa7a674b818ff7.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 烏克蘭總統澤連斯基表示，烏方首次成功利用新型國產“FP-7”彈道導彈打擊俄羅斯軍事目標。
 </p>
@@ -1766,11 +1821,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1275852</id>
     <title>網安法修訂研擴受監管行業</title>
-    <updated>2026-12-23T17:02:54.052214+00:00</updated>
+    <updated>2026-12-24T04:02:58.715004+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F74a74f8f5ff55475b6753ae6baa5ca08.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/74a74f8f5ff55475b6753ae6baa5ca08.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 司警網絡安全處顧問法證高級技術員何永堅在本台時事節目《澳門講場》中表示，現時本澳網絡環境已與網安法推出時不同，明年(2027年)將展開修法前期研究工作，重點將面向群眾面廣、使用頻率高、高度依賴網絡運作或保存大量個人資料的行業納入監管範圍，進一步加強數據、網絡、個資及重要網上服務穩定性，新興的人工智能安全、數據安全亦會作全面評估。
 </p>
@@ -1784,15 +1839,15 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1275849</id>
     <title>中葡經貿中心促成內地電動兩輪車進入巴西市場</title>
-    <updated>2026-12-23T17:02:54.052214+00:00</updated>
+    <updated>2026-12-24T04:02:58.715004+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F34ee98f0074dd6c42819573f78c9d733.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/34ee98f0074dd6c42819573f78c9d733.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F94b2d99eda2ef1aba19657ac84074ed9.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/94b2d99eda2ef1aba19657ac84074ed9.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F653ae7ad4b4e0921d7ed2c96e4bec9aa.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/653ae7ad4b4e0921d7ed2c96e4bec9aa.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 中國—葡語(西語)國家經濟貿易服務中心促成常州新能源科技公司與巴西外賣運營商簽署第 2批電動兩輪車銷售合同，追加採購 100台，連同 9月簽訂並已收取定金、進入排產的首批 100台合同，兩筆訂單累計 200台，第 2批車輛將陸續發往巴西。
 </p>
@@ -1804,11 +1859,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1275846</id>
     <title>國安部稱續以法治守護網絡空間</title>
-    <updated>2026-12-23T17:02:54.052214+00:00</updated>
+    <updated>2026-12-24T04:02:58.715004+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6672775691d277becfedb7d91bdbabda.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6672775691d277becfedb7d91bdbabda.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 近期全球接連發生重大網絡安全事件。國家安全部指出，網絡安全事關黨的長期執政、國家長治久安、經濟社會發展和人民福祉，要繼續以法治守護網絡空間，為推進強國建設夯實網絡安全根基。
 </p>
@@ -1820,17 +1875,17 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1275840</id>
     <title>當局多管齊下助澳青赴灣區發展</title>
-    <updated>2026-12-23T17:02:54.052214+00:00</updated>
+    <updated>2026-12-24T04:02:58.715004+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F22d262e1dc301b05fc6897126c51cdf7.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/22d262e1dc301b05fc6897126c51cdf7.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4f38885157af44a0ef023c730d40673c.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4f38885157af44a0ef023c730d40673c.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff8184efbd5738cfb146ff516e96ab3b7.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f8184efbd5738cfb146ff516e96ab3b7.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe7b4fbbcb1cccf7c3c55de6b6b60cd0d.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e7b4fbbcb1cccf7c3c55de6b6b60cd0d.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 隨著粵港澳大灣區建設不斷推進，越來越多澳門青年將目光投向大灣區內地城市。政府推出“澳門青年大灣區職業之路資助計劃”，支持澳門青年到大灣區內地城市拓展職業發展，主動融入和服務國家發展大局。
 </p>
@@ -1844,11 +1899,11 @@
   <entry>
     <id>https://www.tdm.com.mo/zh-hant/news/1275834</id>
     <title>榮興彩票中式彩票專營合同延長1年</title>
-    <updated>2026-12-23T17:02:54.052214+00:00</updated>
+    <updated>2026-12-24T04:02:58.715004+00:00</updated>
     <author>
       <name>澳廣視 TDM（澳門廣播電視）</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F740ac87475396fb8822e84c0bfe7b3d4.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/740ac87475396fb8822e84c0bfe7b3d4.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>(澳門電台消息) 榮興彩票的中式彩票專營特許合同期限延長至明年(2027年)底。
 </p>
@@ -1873,281 +1928,4 @@
     <link href="https://www.tdm.com.mo/zh-hant/news/1275831"/>
     <published>2026-12-23T10:46:00+00:00</published>
   </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1275825</id>
-    <title>A區4公屋停車場設逾2600泊位</title>
-    <updated>2026-12-23T13:29:58.288930+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe3d808aedeee987f3d5c784b4c5bc634.jpg&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ffa3353f979d54af10546578b19234f73.jpg&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ffdd208d702fd89ab7928c5a774702f9f.jpg&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F31f96038ddb5ba942f863cb258fcb104.jpg&q=75"/>
-</p>
-<p>(澳門電台消息) 新城 A區經屋東榮大廈、東達大廈，以及社屋東安樓、東康樓的公共停車場合共提供 2,666個泊車位，按半小時收費，並採用日間及夜間封頂收費模式。
-</p>
-<p>行政長官批示核准 4幢大廈的停車場規章，自公布翌日起生效。其中東榮大廈提供 645個車位，分別 316個私家車及 329個電單車位，停車場出入口位於濠江大馬路。東達大廈車位 1,317個，分別私家車位 627個，電單車位 690個，停車場出入口在東城第一街。東安樓泊位共 434個，東康樓泊位 270個，私家車和電單車位各佔一半，停車場出入口均設於鏡海大馬路。
-</p>
-<p>收費方面，私家車日間每半小時 3元、夜間 1.5元；電單車日間 1元、夜間 0.5元，最多可連續停泊8天。私家車日間封頂收費 48元、夜間 24元；電單車日間封頂 12元、夜間 6元。 (何嘉敏  梁舒婷)
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1275825"/>
-    <published>2026-12-23T10:19:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1275822</id>
-    <title>平安夜8條巴士路線延長服務時間</title>
-    <updated>2026-12-23T13:29:58.288930+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F05f4b4eed3170d8b636ab0d046f47d80.jpg&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fb3f9a0305de05189c2277ffeedc67e77.jpg&q=75"/>
-</p>
-<p>(澳門電台消息) 交通事務局表示，因應聖誕假期市民出行需求增加，提前協調兩巴加強服務，週四(24日)平安夜 8條日間路線的尾班車開出時間將延長至凌晨 1時。
-</p>
-<p>另外，週五至週日(25至 27日)將增開 2條時節性路線 21AT及 101XS，以疏導聖誕假期期間往返港珠澳大橋口岸、新馬路往返金光大道的客流。 (曾雪菲  雷翠雲)
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1275822"/>
-    <published>2026-12-23T10:09:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1275816</id>
-    <title>中山濕冷天氣禦寒商品熱銷</title>
-    <updated>2026-12-23T09:58:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p>
-  <p>受強冷空氣影響，中山市持續濕冷，防寒服飾、取暖電器迎來銷售熱潮。
-  </p>
-  <p>在中山城區商超看到，禦寒商品專區人氣高漲，不少市民前來挑選保暖衣服等防寒衣物。有街坊表示，廣東天氣變化快，冷空氣停留時間較短，選購冬裝更在意保暖、防風、輕便的功能。
-  </p>
-  <p>中山市民連女士：“羽絨服首先穿起來比較暖、比較防風，因為一冷的話肯定有些風，穿一件打底（衣服）外面再穿羽絨服就可以了。”
-  </p>
-  <p>中山市民覃女士：“我喜歡輕便一點，（防寒衣服）兩用，不會買很厚的，會買薄一點。廣東天氣都不會冷到哪裡去，毛衣都不會穿多少天。”
-  </p>
-  <p>中山綜合超市店長陳風蓮：“（熱銷款）大部分就是防寒內衣，是優先的。然後就是外套，包括一些暖風機、電熱毯。電熱毯基本上是中老年人（需求）比較多，因為現在的電熱毯是恆溫，隨時可以調整溫度。”
-  </p>
-  <p>除了購買各種取暖電器，亦要定期檢查家中線路插座，取暖設備與可燃物要保持一米以上距離，做到人走電斷，不要在設備上覆蓋衣物，避免多個大功率電器共用插座。
-  </p>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1275816"/>
-    <published>2026-12-23T09:58:00+00:00</published>
-  </entry>
-<<<<<<< HEAD
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1275810</id>
-    <title>行政長官批示明年起調升出生津貼至8000元</title>
-    <updated>2026-12-23T13:29:58.288930+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F90102f6b2d95c464b74521d6c3a4b54a.jpeg&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F93bf2d804d65a488bc5a28b2b7c7f0d2.jpg&q=75"/>
-</p>
-<p>(澳門電台消息) 行政長官批示調升出生津貼至 8,000元，明年 (2027年) 1月 1日起生效。
-</p>
-<p>特區公報刊登行政長官批示，將社會保障制度出生津貼金額由現時 6,500元，調升至 8,000元，升幅逾 23%，新金額適用於明年 1月1日或之後出生的子女，合資格父母雙方可同時申請。
-</p>
-<p>社會保障基金提醒，申請出生津貼須於子女出生日起計 60日內透過“一戶通”等方式提出，同時必須在子女出生所在的季度前 12個月中最少已向社會保障制度供款 9個月。
-</p>
-<p>另外，特區公報刊登《階梯式育兒增補津貼計劃》行政法規，明年元旦起生效。父母排序第 2的合資格幼兒，將在現有每年 1.8萬元育兒津貼基礎上，每年增補 9,000元，即共 2.7萬元；排序第 3或之後的幼兒每年增補 1.8萬元津貼，合計 3.6萬元。 (曾雪菲  何嘉敏)
-</p>
-<p>註: 此稿於 11:07增加內容
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1275810"/>
-    <published>2026-12-23T09:42:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1275807</id>
-    <title>日本東京有列車出軌5人傷</title>
-    <updated>2026-12-23T17:02:54.052214+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ffb24331eac57a76865e25837f07ff00f.jpg&q=75"/>
-</p>
-<p>(澳門電台消息) 日本東京有列車出軌，造成 5人受傷，押上線全線列車服務暫停。
-</p>
-<p>事發於當地早上 8時許，1列普通列車在押上站至京成曳舟站之間出軌。日本放送協會的片段所見，涉事列車有車廂偏移，車輪脫離路軌。京成電鐵公司表示，已就事故開展調查。(曾雪菲  何嘉敏)
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1275807"/>
-    <published>2026-12-23T09:41:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1275813</id>
-    <title>網攻因AI應用趨自動化 本澳日均受網攻逾萬次</title>
-    <updated>2026-12-23T17:02:54.052214+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F456d9b497b953b850807f6785f2f2e7e.jpg&q=75"/>
-</p>
-<p>(澳門電台消息) 本台時事節目《澳門講場》探討網絡安全。
-</p>
-<p>司警網絡安全處顧問法證高級技術員何永堅表示，今年 (2026年) 1至 3季針對本澳關鍵基礎設施營運者的網絡攻擊和刺探，日均達 6,250次，至 10月份日均逾萬次，升幅達 6成，主因是 10月起有大型開源 AI攻擊平台發布，黑客爭相使用，系統漏洞由人手找出轉變為 AI自動定位，網安防範目標已轉為 24小時不限時運作的 AI攻擊武器。
-</p>
-<p>司警反詐騙協調中心負責人張遠鴻稱，近年電訊網絡詐騙自 2023年高位後連續下跌且受控。今年1-3季，當局共開立 385宗相關案件，按年下降 3成 6，損失金額約 2億元，按年減 6.7%，反詐工作漸見成效。
-</p>
-<p>澳門網絡及數據安全學會高級技術顧問陳輝民稱，AI網絡攻擊變得高度自動化及“精準化”，香港亦有多間證券商疑被入侵、出現未經授權交易，攻擊已升級為“騎劫交易通道及帳戶權限”，希望市民及中小企建立“做得起、用得著”的防線，推動網安變成生活態度。(袁錦揚  黃秀英)
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1275813"/>
-    <published>2026-12-23T09:37:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1275804</id>
-    <title>美稱歐俄達新安全框架再考慮烏戰後保障</title>
-    <updated>2026-12-23T17:02:54.052214+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fdd09556995d2dfaefd85d935347cbb1f.jpg&q=75"/>
-</p>
-<p>(澳門電台消息) 負責俄烏談判的美國代表、總統特朗普女婿庫什納表示，只有歐洲與俄羅斯就新的歐洲安全框架達成共識後，美國才會考慮為烏克蘭提供戰後安全保障。
-</p>
-<p>庫什納發聲明稱，美國的安全保障是重大且影響深遠的承諾，要先明確烏克蘭與歐洲夥伴的許諾意願，以及歐俄安全框架，才能評估提供安保是否符合美國利益。美國傳媒分析認為，有關言論表明烏克蘭及歐洲想獲美國支持須作出妥協。有歐洲高級官員批評庫什納的說法是空談，強調歐洲安全框架不應改變，亦不應與俄羅斯討論北約兵力部署議題。
-</p>
-<p>另一方面，俄羅斯總統新聞秘書佩斯科夫表示，俄方希望在新年假期後舉行新一輪俄美烏會談。外交部則批評日本向烏克蘭追加 35億美元財政援助，進一步阻礙俄日關係正常化。 (曾雪菲  何嘉敏)
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1275804"/>
-    <published>2026-12-23T08:40:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1275783</id>
-    <title>塞爾維亞前總理涉貪被捕</title>
-    <updated>2026-12-23T08:08:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p>
-  <p>塞爾維亞前總理武切維奇涉嫌貪腐被捕，前總統武契奇批評當局打壓政治異見人士。
-  </p>
-  <p>塞爾維亞警方周一拘捕前總理武切維奇及另外八名涉案人士。武切維奇涉嫌在擔任諾維薩德市長期間濫用職權，違規高價購地，令一間私人企業獲利三千八百萬第納爾，折合約二百六十萬澳門元。前總統武契奇批評當局全面打壓前進黨，並質疑為何事隔近十二年才追究武切維奇的責任。塞爾維亞前進黨在今年十月國會選舉中不敵由學生領導的政治力量，結束長達十四年的執政。
-  </p>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1275783"/>
-    <published>2026-12-23T08:08:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1275798</id>
-    <title>SpaceX首度完整回收星艦飛船與助推器</title>
-    <updated>2026-12-23T17:02:54.052214+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0e6718f1f4de16b972fc27631d0f142e.jpg&q=75"/>
-</p>
-<p>(澳門電台消息) 美國太空探索技術公司 SpaceX的重型運載火箭“星艦”完成第 16次試飛，首次在同一任務中成功回收飛船和助推器。
-</p>
-<p>SpaceX行政總裁馬斯克在社交平台發文，指出今次是史上首度完整回收軌道級火箭，飛船和助推器狀況良好，將再次用於飛行任務。他並稱，可重用火箭是實現人類多行星生存的關鍵突破。美國太空總署署長艾薩克曼形容太空探索跨越非凡門檻。
-</p>
-<p>“星艦”當地週一 (21日) 在德州發射升空，火箭一二級分離後，長約 70米的超重型助推器率先返回發射場，飛船則將 24枚衛星送入軌道再折返，雙雙被發射塔的巨型機械臂捕獲回收，完成約 22.5小時的試飛任務。 (何嘉敏 曾雪菲)<br/>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1275798"/>
-    <published>2026-12-23T07:56:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1275792</id>
-    <title>美烏總統通話 推進新一輪俄烏換俘</title>
-    <updated>2026-12-23T17:02:54.052214+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F61304c9b06b659195ba6d624464b0375.jpg&q=75"/>
-</p>
-<p>(澳門電台消息) 烏克蘭總統澤連斯基表示，已與美國總統特朗普通電話，雙方討論俄烏繼續交換戰俘、假期停火，以及美國對烏克蘭提供防空支援等議題。
-</p>
-<p>澤連斯基在社交平台發文稱，烏方在美國協助下，已與俄羅斯達成新的戰俘交換協議，期待近日迎接 700名烏方人員回家，烏俄首階段假日停火協議亦將於當地週三 (23日) 晚起生效，元旦及俄羅斯東正教聖誕節期間亦計劃實現停火。
-</p>
-<p>澤連斯基並感謝美方推進防空攔截彈的交付，預計相關裝備近期運抵烏克蘭。他提到，雙方有討論重要的外交會談提案，會努力付諸實行，但未有透露具體細節。 (曾雪菲  何嘉敏)
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1275792"/>
-    <published>2026-12-23T06:53:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1275791</id>
-    <title>冬至逾58.7萬人次出入境</title>
-    <updated>2026-12-23T17:02:54.052214+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ffcfec2c6b017102a879cff094fb10677.jpg&q=75"/>
-</p>
-<p>(澳門電台消息) 治安警公布，冬至 (22日) 全日，本澳各口岸共錄得逾 58.7萬人次出入境，當中 30.1萬人次入境，28.5萬人次出境，主要經關閘口岸、青茂口岸和橫琴口岸通關。
-</p>
-<p>期內入境旅客 8.8萬人次，出境旅客 8.5萬人次。 (潘幸暉   梁婉琦)
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1275791"/>
-    <published>2026-12-23T00:26:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1275789</id>
-    <title>岑浩輝勉北京澳生珍惜學習機會回澳貢獻所長</title>
-    <updated>2026-12-23T00:18:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p>
-  <p>行政長官岑浩輝在北京與就讀高等院校的澳門學子親切交流，瞭解他們的學習與生活情況。目前在北京求學的澳門學生大約有1,300人。岑浩輝鼓勵青年學子珍惜學習機會，未來回澳貢獻所長。
-  </p>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1275789"/>
-    <published>2026-12-23T00:18:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1275786</id>
-    <title>岑浩輝在京與澳生交流 鼓勵未來回澳貢獻所長</title>
-    <updated>2026-12-24T00:06:25.625612+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fc5478e19078faaf9f655ede56fac6c41.jpg&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcdfe42cf7cf99477c1d37c6e1e266fac.jpg&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4278265d507271a37db5c4c7a9f7b9a4.jpg&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F1b8fe2268f3ca2b32054dbea0f4e1f61.jpg&q=75"/>
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd9ca7eb0d723c9255b7b3f6fe1b03b10.jpg&q=75"/>
-</p>
-<p>(澳門電台消息) 行政長官岑浩輝在北京與 20名在京升學的澳門學生社團代表交流，瞭解他們的學習與生活情況，鼓勵青年學子珍惜學習機會，不斷裝備自己，未來回澳貢獻所長。目前在北京求學的澳門學生約有 1,300人。
-</p>
-<p>岑浩輝完成述職行程後，週二 (22日) 前往北京大學教師之家交流。他指出，澳門發展充滿機遇和挑戰，鼓勵同學主動瞭解國家發展形勢，拓寬視野，增強使命擔當，並歡迎他們畢業後回澳發展，善用所學，把握大灣區與橫琴深合區建設的重大機遇，積極參與澳門產業升級與社會事務，以青年力量助力澳門長遠繁榮穩定，共同建設美好的澳門。
-</p>
-<p>岑浩輝又稱，在冬至回到母校並與澳門學生見面，感到非常高興。他並一同品嚐湯圓，共度佳節。 (梁婉琦   潘幸暉)<br/>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1275786"/>
-    <published>2026-12-23T00:11:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tdm.com.mo/zh-hant/news/1275780</id>
-    <title>大馬總理安華宣布暫緩再改組內閣</title>
-    <updated>2026-12-23T00:02:00+00:00</updated>
-    <author>
-      <name>澳廣視 TDM（澳門廣播電視）</name>
-    </author>
-    <content type="html"><![CDATA[<p>
-  <p>馬來西亞總理安華表示，部分來自國民陣線的正副部長表明願意留任，在他們的去留尚未明朗前，決定暫緩進一步改組內閣。安華又強調，仍獲國會過半數議員支持，有信心維持政府穩定。
-  </p>
-  <p>馬來西亞總理安華周二在布城召開記者會，表示當天覲見國家元首蘇丹易卜拉欣時，匯報部分國民陣線正副部長有意辭職的情況。
-  </p>
-  <p>由於部分正副部長已向國家元首表明願意留任，國家元首希望等待有關人員正式提交辭職信，安華因此決定暫緩進一步改組內閣。
-  </p>
-  <p>安華又表示，已與多個政黨領袖及獨立議員會談，獲國會現有218名議員中126人表明支持，有信心完成本屆政府任期。
-  </p>
-  <p>國民陣線主席扎希德周一指責安華在未獲執政聯盟各黨派高層同意下，企圖單方面撤換他的副總理職務，違反團結政府協議，宣布國民陣線對安華的領導失去信心，決定退出團結政府。
-  </p>
-</p>]]></content>
-    <link href="https://www.tdm.com.mo/zh-hant/news/1275780"/>
-    <published>2026-12-23T00:02:00+00:00</published>
-  </entry>
-=======
->>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 </feed>

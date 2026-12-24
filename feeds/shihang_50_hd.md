@@ -4,6 +4,8 @@
 
 十个国家宣布达成新契约，加强医疗卫生体系。世界银行集团医疗卫生项目已覆盖7.42亿人，接近到2030年覆盖15亿人目标的一半。
 
+<div align="center"><img src="https://i0.wp.com/www.shihang.org/default-meta-image.png?w=1200&ssl=1&quality=75"></div>
+
 世界银行集团医疗卫生项目已覆盖7.42亿人，接近到2030年覆盖15亿人目标的一半
 
 东京，2026年12月12日 — 在16个国家启动国家健康契约一年后，其加强医疗卫生体系的改革正取得成效。在日本政府、世界银行集团（WBG）和世界卫生组织（WHO）共同主办的东京第二届全民健康覆盖（UHC）高级别论坛上，十个国家政府宣布达成新的国家健康契约，为加强医疗卫生体系的势头进一步添力。
@@ -18,9 +20,13 @@
 
 宣布达成新契约的国家包括亚美尼亚、喀麦隆、中非共和国、科特迪瓦、加纳*、肯尼亚、巴基斯坦、塞内加尔、坦桑尼亚和突尼斯。新承诺包括：
 
+
+---
 ### 中国经济简报：投资于人，释放需求与机遇
 
 *2026-12-21 01:30*
+
+<div align="center"><img src="https://i0.wp.com/www.shihang.org/default-meta-image.png?w=1200&ssl=1&quality=75"></div>
 
 2026年12月21日，北京 ：世界银行最新一期 《中国经济简报：弥合差距，提振需求》 指出，在高科技投资和出口拉动下，2026年第三季度中国经济增长有所回升。尽管内需依然疲软，今年经济增速仍有望达到4.5%。
 
@@ -32,9 +38,13 @@
 
 世界银行中国首席经济学家米丽莎 说：“随着中国经济空间格局的不断演变，缩小生活水平差距将取决于能否帮助劳动者获得新的发展机遇。加大对技能培训、劳动力流动和收入保障的投入，将有助于劳动者在不同行业和不同地区实现更好的发展。”
 
+
+---
 ### 发展中国家外债激增至9.4万亿美元再创新高
 
 *2026-11-05 14:30*
+
+<div align="center"><img src="https://i0.wp.com/www.shihang.org/default-meta-image.png?w=1200&ssl=1&quality=75"></div>
 
 私人债权人强势回归，债券市场重新开放，但最贫困国家借贷成本达数年来最高点
 
@@ -56,9 +66,13 @@
 
 货币波动在所报告的债务增长中也起了一定作用。在增加的3030亿美元公共债务和公共担保债务中，有超过四分之一是由于美元贬值，推高了以其他货币计价的债务的美元价值。对于一些优惠贷款的最大借款国来说，这种货币波动的影响程度超过了他们在2025年的本金偿还额，因此尽管仍在继续还债但所报告的债务余额却不减反增。
 
+
+---
 ### 因全球冲击加剧预计大宗商品价格2026年上涨23%
 
 *2026-10-28 09:30*
+
+<div align="center"><img src="https://i0.wp.com/www.shihang.org/default-meta-image.png?w=1200&ssl=1&quality=75"></div>
 
 2026年10月28日，华盛顿： 世界银行集团今天发布的最新《大宗商品市场展望》显示，由于全球冲击加剧，预计2026年大宗商品价格将上涨23%。中东地区的冲突导致石油库存量减少，或将把能源价格推至四年来的最高水平。与此同时，粮食航运受阻，厄尔尼诺现象威胁农业收成和粮食可负担性。由于石油库存枯竭，全球面对进一步供应冲击的暴露度上升。在各国应对这些挑战的过程中，世界银行集团正通过现有工具提供融资与支持，与此同时采取拓展动员私营资本的能力与充分利用自身资源双措并举。
 
@@ -78,9 +92,13 @@
 
 报告的 特别聚焦 探讨了大宗商品市场之间的相互关联性，即一种大宗商品的价格波动在多大程度上可以通过其他大宗商品价格冲击来解释。报告发现，在经济或市场承压时期，包括自当前中东冲突爆发以来，大宗商品价格波动之间的关联愈发明显。平均来看工业金属向其他大宗商品类别传递的波动性最大，尽管中东冲突爆发以来油价的作用显著上升。
 
+
+---
 ### 世界银行集团行长彭安杰在世界银行集团和国际货币基金组织2026年年会全体会上的讲话
 
 *2026-10-16 23:06*
+
+<div align="center"><img src="https://i0.wp.com/www.shihang.org/default-meta-image.png?w=1200&ssl=1&quality=75"></div>
 
 让我首先对泰国总理和泰国人民的热情款待表示感谢。
 
@@ -226,11 +244,15 @@
 
 我们已经开始展示这个模式能带来什么，现在我们必须给予它下一代人所需要的规模与速度。
 
+
+---
 ### 增长乏力时代人工智能为发展中经济体提供生命线
 
 *2026-08-04 09:00*
 
 Press release regarding the launch of the World Bank World Development Report 2026: The Promise of Artifical Intelligence.
+
+<div align="center"><img src="https://i0.wp.com/www.shihang.org/default-meta-image.png?w=1200&ssl=1&quality=75"></div>
 
 如果各国现在采取行动，人工智能可助其十年成就百年之功
 
@@ -256,23 +278,27 @@ Press release regarding the launch of the World Bank World Development Report 20
 
 世界银行集团有一个大胆的愿景：在宜居的星球上创造一个没有贫困的世界。在100多个国家，世界银行集团提供资金、咨询服务和创新解决方案，通过创造就业、加强经济增长和应对最紧迫的全球性发展挑战来改善人民生活。世界银行集团是发展中国家最大的资金和知识来源之一。它由以下机构组成：包括国际复兴开发银行（简称IBRD）和国际开发协会（简称IDA）在内的世界银行、国际金融公司（简称IFC）、多边投资担保机构（简称MIGA）和国际投资争端解决中心（简称ICSID）。欲了解更多信息，请访问 www.shihang.org 、 www.worldbank.org 和 www.ifc.org 。
 
+
+---
 ### 通往就业与增长的新路径
 
 *2026-10-12 15:01*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.shihang.org%2Fzh%2Fnews%2Fimmersive-story%2F2026%2F10%2F12%2Fmedia_113978fcb65ec3073bd4f60df3f08e1b6707ac719.avif%3Foptimize%3Dmedium&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.shihang.org/zh/news/immersive-story/2026/10/12/media_113978fcb65ec3073bd4f60df3f08e1b6707ac719.avif?w=1200&ssl=1&quality=75"></div>
 
 在东亚与太平洋地区动员私人资本，利用数字化、人工智能和创新解决方案
 
 /content/dam/theworldbankgroupasset/corporate/fragment/news/en/new-pathways-to-jobs-and-growth---chinese
 
+
+---
 ### 就业、小型人工智能与私营资本
 
 *2026-10-18 18:24*
 
 从小型人工智能到1120亿美元私人资本，了解2026年年会如何为12亿年轻人解决就业缺口。阅读亮点点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.shihang.org%2Fzh%2Fnews%2Fimmersive-story%2F2026%2F10%2F18%2Fmedia_1fbcf035b611f6e37b529e7fb97a7156b01385528.avif%3Foptimize%3Dmedium&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.shihang.org/zh/news/immersive-story/2026/10/18/media_1fbcf035b611f6e37b529e7fb97a7156b01385528.avif?w=1200&ssl=1&quality=75"></div>
 
 就业、小型人工智能与私营资本: 世界银行集团2026年年会亮点
 

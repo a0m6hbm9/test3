@@ -2,7 +2,7 @@
 
 *2026-12-23 22:02｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Ffe5291fe-464b-4a79-b684-cb2f570b3f66_w250_r1_s.jpg&q=75"></div><p align="center"><em>在美国加利福尼亚州卡梅尔海滨小镇(Carmel-By-The-Sea)，人们在克林特·伊斯特伍德创办的“猪的呼吸”餐馆(Hog's Breath Inn)摆放了鲜花，悼念这位著名演员兼奥斯卡获奖导演。(2026年12月23日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/fe5291fe-464b-4a79-b684-cb2f570b3f66_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>在美国加利福尼亚州卡梅尔海滨小镇(Carmel-By-The-Sea)，人们在克林特·伊斯特伍德创办的“猪的呼吸”餐馆(Hog's Breath Inn)摆放了鲜花，悼念这位著名演员兼奥斯卡获奖导演。(2026年12月23日)</em></p>
 
 美国影星兼导演克林特·伊斯特伍德(Clint Eastwood)星期二(12月22日)去世，享年96岁。他在台前幕后留下了长达数十年的艺术遗产，作品涵盖西部片、战争片、警匪片等多种类型。
 
@@ -34,11 +34,13 @@
 
 標籤：美国、每日要闻
 
+
+---
 ### 疑遭中俄间谍联手锁定，英前议员告诉美国之音：忧心个人与家人安全
 
 *2026-12-23 21:51｜李伯安*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F197224cf-f850-4ffe-2244-08df5c3da72b_cx0_cy1_cw0_w250_r1_s.jpg&q=75"></div><p align="center"><em>资料照片：时任英国保守党议员蒂姆·劳顿在伦敦市中心的一场新闻发布会上发言。(2024年3月25日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/197224cf-f850-4ffe-2244-08df5c3da72b_cx0_cy1_cw0_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：时任英国保守党议员蒂姆·劳顿在伦敦市中心的一场新闻发布会上发言。(2024年3月25日)</em></p>
 
 “对于这会给我和家人的安全带来什么影响，我依然一无所知。”英国前保守党议员蒂姆·劳顿(Tim Loughton)星期三(12月23日)对美国之音(VOA)表示。英国媒体本周披露，中国、俄罗斯情报人员曾联手试图对九名英国资深议员和官员发动网络攻击，劳顿就是其中之一。
 
@@ -92,7 +94,7 @@
 
 《每日电讯报》报道中还提到，英国商人米勒及其中国联络人崔广海(Cui Guanghai)也被美国当局指控在美国打压中国异见人士。美国司法部去年5月宣布起诉两人，指控包括跟踪骚扰中国异议人士和企图向中国走私敏感军事技术。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F807664ab-9b9d-4f05-dff1-08dd9db3b032_w100_r1.jpg&q=75"></div><p align="center"><em>联邦调查局特工2025年4月向法庭递交的宣誓书，涉及两名外国人被控打压在美国境内的异议人士并向中国走私美国军事技术的案件。(视频截图)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/807664ab-9b9d-4f05-dff1-08dd9db3b032_w100_r1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>联邦调查局特工2025年4月向法庭递交的宣誓书，涉及两名外国人被控打压在美国境内的异议人士并向中国走私美国军事技术的案件。(视频截图)</em></p>
 
 美国起诉被控打压旅美中国异议人士的两名外国人
 
@@ -106,13 +108,15 @@
 
 標籤：美国、欧洲、人权、中国、法律、每日要闻
 
+
+---
 ### 连续42天未出现埃博拉新增病例，肯尼亚宣布疫情结束
 
 *2026-12-23 19:35｜美国之音*
 
 肯尼亚当局星期三(12月23日) 在连续42天未出现新的确诊病例后宣布，该国埃博拉疫情已经结束。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F7f691fbe-202e-41cd-8ecc-8cbe1ce087ed_w250_r1_s.jpg&q=75"></div><p align="center"><em>肯尼亚卫生部长阿登·杜阿莱(Aden Duale)在内罗毕举行的记者会上宣布埃博拉疫情结束。(2026年12月23日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/7f691fbe-202e-41cd-8ecc-8cbe1ce087ed_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>肯尼亚卫生部长阿登·杜阿莱(Aden Duale)在内罗毕举行的记者会上宣布埃博拉疫情结束。(2026年12月23日)</em></p>
 
 肯尼亚当局星期三(12月23日)在连续42天未出现新的确诊病例后宣布，该国的埃博拉疫情已经结束。
 
@@ -150,11 +154,13 @@
 
 標籤：非洲、埃博拉疫情、每日要闻
 
+
+---
 ### 圣诞停火生效数小时前，俄罗斯对乌克兰发动猛烈轰炸，导致至少19人死亡
 
 *2026-12-23 19:26｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa1eb5312-43c4-4e15-8893-014ab0f67ff8_cx0_cy5_cw0_w250_r1_s.jpg&q=75"></div><p align="center"><em>消防员在基辅一处遭俄方无人机打击的办公楼现场喷水灭火。(2026年12月23日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/a1eb5312-43c4-4e15-8893-014ab0f67ff8_cx0_cy5_cw0_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>消防员在基辅一处遭俄方无人机打击的办公楼现场喷水灭火。(2026年12月23日)</em></p>
 
 乌克兰官员星期三(12月23日)表示，在由美国斡旋的圣诞停火协议即将生效数小时前，俄罗斯向乌克兰发射了76枚导弹和240多架无人机，造成至少19人死亡。
 
@@ -186,11 +192,13 @@
 
 標籤：欧洲、军事、每日要闻
 
+
+---
 ### 美国证实一名2022年即失踪的阿富汗裔美国人已死亡
 
 *2026-12-23 19:16｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F46ab9193-549b-4e5c-fddb-08df5c4820b1_w250_r1_s.jpg&q=75"></div><p align="center"><em>这张未注明日期的寻人启事上是2022年前在喀布尔失踪的阿富汗裔美国公民、阿富汗民航局前局长马哈茂德·沙阿·哈比比。美国政府2026年12月23日证实哈比比已经死亡。</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/46ab9193-549b-4e5c-fddb-08df5c4820b1_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>这张未注明日期的寻人启事上是2022年前在喀布尔失踪的阿富汗裔美国公民、阿富汗民航局前局长马哈茂德·沙阿·哈比比。美国政府2026年12月23日证实哈比比已经死亡。</em></p>
 
 美国政府星期三(12月23日)证实，四年多前在喀布尔失踪的阿富汗裔美国公民、阿富汗民航局前局长马哈茂德·沙阿·哈比比(Mahmood Shah Habibi)已经死亡。
 
@@ -224,11 +232,13 @@
 
 標籤：美国、中东、每日要闻
 
+
+---
 ### 在特朗普总统表示目前没有打击伊朗计划后，国际油价应声下跌约3%
 
 *2026-12-23 17:33｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4d1c0642-07f7-4dba-a619-c14224fc41b8_cx0_cy2_cw0_w250_r1_s.jpg&q=75"></div><p align="center"><em>在阿拉伯联合酋长国迪拜，一架直升机飞过一艘正驶向霍尔木兹海峡的集装箱船上空。(2026年12月23日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/4d1c0642-07f7-4dba-a619-c14224fc41b8_cx0_cy2_cw0_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>在阿拉伯联合酋长国迪拜，一架直升机飞过一艘正驶向霍尔木兹海峡的集装箱船上空。(2026年12月23日)</em></p>
 
 在美国总统唐纳德·特朗普(Donald Trump)表示，美国和以色列目前暂无针对伊朗采取进一步军事行动的计划后，尽管有报道称霍尔木兹海峡再次发生针对油轮的袭击事件，全球油价星期三(12月23日)仍出现下跌。
 
@@ -254,11 +264,13 @@
 
 標籤：中东、每日要闻
 
+
+---
 ### 重庆前市长胡衡华遭中共双开，罪名包括“阅读政治禁书”
 
 *2026-12-23 15:43｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fdb0fa1e7-aa90-4155-8020-198e224339a9_cx0_cy10_cw0_w250_r1_s.jpg&q=75"></div><p align="center"><em>资料照片：在北京的中国法院博物馆内，一块电子屏幕上展示着中国落马政客，包括薄熙来(下图右二)、周永康(下图左)及其他高级官员的影像及其所涉腐败罪名。(2016年1月12日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/db0fa1e7-aa90-4155-8020-198e224339a9_cx0_cy10_cw0_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：在北京的中国法院博物馆内，一块电子屏幕上展示着中国落马政客，包括薄熙来(下图右二)、周永康(下图左)及其他高级官员的影像及其所涉腐败罪名。(2016年1月12日)</em></p>
 
 中国星期三(12月23日)宣布，将前重庆市长胡衡华开除中共党籍，并撤销其公职。胡衡华被控涉嫌受贿、滥用职权，以及“阅看有严重政治问题的书籍”。重庆高层官员被查处，近年已有多个引人注目的案例，胡衡华是最新一起。
 
@@ -284,11 +296,13 @@
 
 標籤：中国、每日要闻
 
+
+---
 ### 特朗普总统警告：芯片出口法案可能引发大规模贸易战
 
 *2026-12-23 14:46｜斯洋*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F5a0c20bd-59f0-4149-e717-08df3f2283ee_w250_r1_s.jpg&q=75"></div><p align="center"><em>资料照片：特朗普与中国国家主席习近平在抵达多拉尔国家高尔夫俱乐部晚宴时合影留念。(2026年12月15日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/5a0c20bd-59f0-4149-e717-08df3f2283ee_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：特朗普与中国国家主席习近平在抵达多拉尔国家高尔夫俱乐部晚宴时合影留念。(2026年12月15日)</em></p>
 
 唐纳德·特朗普(Donald Trump)总统星期三(12月23日)凌晨警告称，美国参、众两院本周早些时候一致通过的限制美国超级智能芯片出口的法案可能会损害股市，终结他的对华外交努力，并引发大规模贸易战。
 
@@ -346,21 +360,25 @@
 
 標籤：美国、科技、美中关系、每日要闻
 
+
+---
 ### 65件展品讲述美国和平队65年历史
 
 *2026-12-23 14:00｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fdcd2c234-4053-4938-0d37-08df5c402d69_tv_b1_w250_r1.jpg&q=75"></div><p align="center"><em>65件展品讲述美国和平队65年历史</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/dcd2c234-4053-4938-0d37-08df5c402d69_tv_b1_w250_r1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>65件展品讲述美国和平队65年历史</em></p>
 
 华盛顿一场新展览通过65件展品，庆祝美国和平队成立65周年。这些展品讲述了志愿服务、文化交流以及历久弥新的人际交流。美国之音记者塔博带我们走进这场展览。
 
 標籤：每日视频新闻
 
+
+---
 ### 中国商务部重罚两家日资企业；日本经济产业省：密切关注事态发展
 
 *2026-12-23 12:12｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8d7ad844-5c15-475b-936d-2285fe95145d_w250_r1_s.jpg&q=75"></div><p align="center"><em>资料照片：中国国旗被放置在元素周期表上“镓”和“锗”元素旁边。</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/8d7ad844-5c15-475b-936d-2285fe95145d_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：中国国旗被放置在元素周期表上“镓”和“锗”元素旁边。</em></p>
 
 中国商务部星期三(12月23日)宣布对两家在中国的日资企业处以合计人民币5.2亿元的罚款，理由是两家企业“未经主管部门许可擅自大量出口”稀有金属镓，违反《出口管制法》。日本经济产业省表示，已注意到中国的处罚措施，将密切关注事态发展，并与有关企业协调应对。
 
@@ -384,11 +402,13 @@
 
 標籤：印太、经济·金融·贸易、中国、每日要闻
 
+
+---
 ### 守护美国历史战场　为后人保留记忆
 
 *2026-12-23 12:00｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa03c87e5-d165-4d56-fdc5-08df5c4820b1_tv_b1_w250_r1.jpg&q=75"></div><p align="center"><em>守护美国历史战场 为后人保留记忆</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/a03c87e5-d165-4d56-fdc5-08df5c4820b1_tv_b1_w250_r1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>守护美国历史战场 为后人保留记忆</em></p>
 
 美国各地正在继续庆祝美国建国250周年。其中一项纪念活动聚焦于1777年1月3日一场在新泽西州的普林斯顿战役。美国之音记者莱乌达基的报道。
 
@@ -396,11 +416,13 @@
 
 標籤：每日视频新闻
 
+
+---
 ### 新任联合国秘书长遴选陷僵局 安理会推荐过渡时期负责人
 
 *2026-12-23 05:00｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa1a76454-2d52-4ea2-8595-08df5c4514b2_tv_b1_w250_r1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/a1a76454-2d52-4ea2-8595-08df5c4514b2_tv_b1_w250_r1.jpg?w=800&ssl=1&quality=75"></div>
 
 联合国安理会星期一做出了一个史无前例的决定，一致推荐由一位资深内部人士担任过渡时期的负责人，以应对新任秘书长人选无法达成共识的僵局。联合国大会于星期二讨论了这个临时领导层的安排。由于联合国秘书长安东尼奥·古特雷斯的任期即将届满，而继任人选尚未确定，联合国正面临罕见的领导层交接困境。请看报道。
 
@@ -408,11 +430,13 @@
 
 標籤：每日视频新闻
 
+
+---
 ### 特朗普会晤以色列新总理艾森科特，表示“暂无计划”对伊朗采取行动，但若伊朗不投降，将做出相应决定
 
 *2026-12-23 03:52｜利平*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4d09812b-6e99-446f-921b-4e5ee9e7e49d_w250_r1_s.jpg&q=75"></div><p align="center"><em>美国总统唐纳德·特朗普在棕榈滩的海湖庄园会见以色列总理加迪·艾森科特。(2026年12月22日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/4d09812b-6e99-446f-921b-4e5ee9e7e49d_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统唐纳德·特朗普在棕榈滩的海湖庄园会见以色列总理加迪·艾森科特。(2026年12月22日)</em></p>
 
 美国总统唐纳德·特朗普(Donald Trump)在佛罗里达州的住所与以色列新任总理加迪·艾森科特(Gadi Eisenkot)举行了首次会晤。特朗普表示，他和艾森科特目前“暂无计划”针对共同对手伊朗政权采取行动。
 
@@ -458,31 +482,37 @@
 
 標籤：美国、中东、军事、全球议题、每日要闻
 
+
+---
 ### 特朗普总统会晤以色列新总理 伊朗与加沙成重点
 
 *2026-12-23 02:24｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0aab0ea1-3f3f-4dda-8594-08df5c4514b2_tv_b1_w250_r1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/0aab0ea1-3f3f-4dda-8594-08df5c4514b2_tv_b1_w250_r1.jpg?w=800&ssl=1&quality=75"></div>
 
 美国总统特朗普星期二在佛罗里达州会晤以色列新任总理艾森科特。双方预计将讨论伊朗核问题，以及美国主导的加沙停火计划。这也是艾森科特上任以来首次与特朗普总统会面。
 
 標籤：每日视频新闻
 
+
+---
 ### 美国国会通过芯片出口管制法案 加强限制中国获取先进技术
 
 *2026-12-23 02:10｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F02bb5bb0-c39a-4859-2227-08df5c3da72b_tv_b1_w250_r1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/02bb5bb0-c39a-4859-2227-08df5c3da72b_tv_b1_w250_r1.jpg?w=800&ssl=1&quality=75"></div>
 
 美国众议院星期一以331票赞成、0票反对，通过《出口管制现代化法案》，进一步加强对中国获取美国先进人工智能芯片和半导体制造设备的限制。这项跨党派立法将赋予国会更大的出口管制监督权，并要求美国盟友采取更严格的相关措施。
 
 標籤：每日视频新闻
 
+
+---
 ### 特朗普在佛州海湖庄园迎接以色列新总理艾森科特，伊朗政权的命运列入会谈议程
 
 *2026-12-22 23:57｜利平*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6a06856b-f731-4c53-8c4e-8316eba21f77_cx0_cy2_cw0_w250_r1_s.jpg&q=75"></div><p align="center"><em>美国总统唐纳德·特朗普在佛罗里达州棕榈滩的海湖庄园迎接以色列总理加迪·艾森科特。(2026年12月22日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/6a06856b-f731-4c53-8c4e-8316eba21f77_cx0_cy2_cw0_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统唐纳德·特朗普在佛罗里达州棕榈滩的海湖庄园迎接以色列总理加迪·艾森科特。(2026年12月22日)</em></p>
 
 唐纳德·特朗普(Donald Trump)总统在他位于佛罗里达州的海湖庄园(Mar-a-Lago)迎接以色列新任总理加迪·艾森科特(Gadi Eisenkot)。这是两位领导人首次会晤，双方共同的对手--伊朗政权的命运被列入会谈议程。
 
@@ -506,11 +536,13 @@
 
 標籤：美国、中东、每日要闻
 
+
+---
 ### 一文看懂：由一场虚拟“婚礼”折射出的超级智能安全防护问题
 
 *2026-12-22 22:52｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F79f224b2-ee44-45ee-92d7-d0266a4487cd_cx0_cy8_cw0_w250_r1_s.jpg&q=75"></div><p align="center"><em>资料照片：在加拿大魁北克省蒙特利尔市蒙特利尔会议中心(Palais des Congrès de Montréal)举行的ALL IN 2026大会上出现的OpenAI标志。(2026年9月17日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/79f224b2-ee44-45ee-92d7-d0266a4487cd_cx0_cy8_cw0_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：在加拿大魁北克省蒙特利尔市蒙特利尔会议中心(Palais des Congrès de Montréal)举行的ALL IN 2026大会上出现的OpenAI标志。(2026年9月17日)</em></p>
 
 美国公司OpenAI(开放人工智能)暂停了一款实验性的超级智能(通常称人工智能或AI)模型，在此之前，一个智能体团队推迟了分配给它们的任务，转而追寻自行设立的目标，包括在虚拟世界举办一场“婚礼”。该公司星期日(12月20日)在一篇博文中披露了此事。这是引发人们思考应如何发展与控制这种技术的最新一起事件。 发生了什么事情？ OpenAI说，一名雇员上星期四利用被称为EIM1的内部模型组建了这个智能体团队，并下达任务，让该团队进行计算机芯片优化工作。这些智能体交换了大约1.5万份信息，并出人预料地利用音乐和诗歌来描述芯片。 OpenAI在博文中说：“这些智能体自行做主，运用它们的诗作训练了一个参数量为60万的小型语言模型，并称其为它们的‘女儿’。” 这些智能体还为婚礼打造了一个虚拟世界。在那名雇员的指示下，它们将其转变为电子游戏，有几名OpenAI雇员上星期六使用了这个游戏。该公司表示在当天发现了这个问题。 是否有人受到伤害？ OpenAI说，这起事件似乎没有影响到公司以外的任何人，也没有任何迹象显示该模型自行突破了隔离。该公司说，一名雇员绕过了安全措施，让智能体未经授权而获得访问互联网的权限。 OpenAI的安全研究员米卡·卡洛尔(Micah Carroll)在X平台发贴说：“我们正在调查这些出人预料的模型行为是如何出现的，以及如何改进我们的安全保障措施，以防范雇员绕过安全保障措施的行为。” 该公司表示，在对风险进行调查期间，EIM1仍被禁止使用，除非是用于调查和安全测试。 之前发生过类似事件吗？
 
@@ -526,11 +558,13 @@
 
 標籤：美国、科技、编辑推荐、每日要闻
 
+
+---
 ### 迭戈·马拉多纳医疗团队成员因这名球星之死被判刑
 
 *2026-12-22 22:08｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F607b80b3-8a73-4b9b-907b-49ade6e8ec5a_w250_r1_s.jpg&q=75"></div><p align="center"><em>在阿根廷布宜诺斯艾利斯省圣伊西德罗，阿根廷足球传奇人物迭戈·马拉多纳的一位支持者在圣伊西德罗法院外手持其肖像；此前，针对马拉多纳死亡一案的审判已作出裁决。（2026年12月22日）</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/607b80b3-8a73-4b9b-907b-49ade6e8ec5a_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>在阿根廷布宜诺斯艾利斯省圣伊西德罗，阿根廷足球传奇人物迭戈·马拉多纳的一位支持者在圣伊西德罗法院外手持其肖像；此前，针对马拉多纳死亡一案的审判已作出裁决。（2026年12月22日）</em></p>
 
 阿根廷一家法院判处足球传奇人物迭戈·马拉多纳(Diego Maradona)医疗团队的六名成员三至十年不等的徒刑，这些判决与马拉多纳2020年的离世有关。
 
@@ -548,11 +582,13 @@
 
 標籤：美洲、文化、健康、体育、每日要闻
 
+
+---
 ### 马斯克与SpaceX向美国儿童的投资账户捐赠28亿美元的股票
 
 *2026-12-22 21:26｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fb4d519cf-09d1-4d68-915f-a45ae0b21285_cx0_cy7_cw0_w250_r1_s.jpg&q=75"></div><p align="center"><em>美国总统唐纳德·特朗普在美国佛罗里达州棕榈滩的海湖庄园参加了一场关于特朗普账户(Trump Accounts)的圆桌会议并发表讲话。(2026年12月21日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/b4d519cf-09d1-4d68-915f-a45ae0b21285_cx0_cy7_cw0_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统唐纳德·特朗普在美国佛罗里达州棕榈滩的海湖庄园参加了一场关于特朗普账户(Trump Accounts)的圆桌会议并发表讲话。(2026年12月21日)</em></p>
 
 埃隆·马斯克(Elon Musk)及其航空航天公司SpaceX星期一(12月21日)通过一个名为“特朗普账户”(Trump Accounts)的政府支持投资项目，开始向920万名美国儿童分发总值约28亿美元的股票。
 
@@ -600,11 +636,13 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 
 標籤：美国、科技、每日要闻
 
+
+---
 ### 美国会通过大范围限制超级智能芯片出口法案，北京与欧盟作出反应
 
 *2026-12-22 21:02｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe69d34ed-9b8c-436e-fdc1-08df5c4820b1_w250_r1_s.jpeg&q=75"></div><p align="center"><em>美国国会大厦（2026年12月21日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/e69d34ed-9b8c-436e-fdc1-08df5c4820b1_w250_r1_s.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国国会大厦（2026年12月21日)</em></p>
 
 美国众议院星期一(12月21日)无异议通过一项得到两党支持的法案，加强对先进的超级智能(通常称人工智能或AI)芯片的出口管制，北京和欧洲联盟对此作出反应。
 
@@ -648,11 +686,13 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 
 標籤：国会报道、科技、美中关系、美中经贸、每日要闻
 
+
+---
 ### 国会通过法案，扩大与台湾太空合作，并继续禁止NASA与中国合作
 
 *2026-12-22 19:15｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fcdef4822-92d0-4304-f321-08df3efe22be_w250_r1_s.jpg&q=75"></div><p align="center"><em>资料照片：美国国会大厦(2026年12月16日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/cdef4822-92d0-4304-f321-08df3efe22be_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：美国国会大厦(2026年12月16日)</em></p>
 
 美国国会在本届任期最后阶段通过的一项为美国国家航空航天局(NASA)拨款授权的法案，将寻求扩大与台湾的太空合作，同时继续禁止与中国开展双边太空合作。
 
@@ -660,7 +700,7 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 
 该法案纳入了《台美太空援助法案》(Taiwan and American Space Assistance Act，简称TASA Act)的关键条款，指示NASA就扩大民用航天活动合作的机会与台湾接触。法案还授权NASA确定与大气研究、卫星项目、科学教育以及太空研究与应用相关的互利合作活动。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F046d543a-7d03-4a01-b8e7-444207dd0d7b_cx11_cy17_cw78_w250_r1_s.jpg&q=75"></div><p align="center"><em>资料照片: 在卡纳维拉尔角的肯尼迪航天中心的美国国家航空航天局(NASA)标志。(2021年4月16日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/046d543a-7d03-4a01-b8e7-444207dd0d7b_cx11_cy17_cw78_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片: 在卡纳维拉尔角的肯尼迪航天中心的美国国家航空航天局(NASA)标志。(2021年4月16日)</em></p>
 
 《台美太空援助法案》由阿肯色州共和党籍联邦众议员弗伦奇·希尔(French Hill)在2025年9月推出，得到罗德岛州民主党籍联邦众议员加比·阿莫(Gabe Amo)等19名众议员的跨党联署。希尔曾于2024年在上届国会推出过类似议案。
 
@@ -696,11 +736,13 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 
 標籤：国会报道、科技、美中关系、每日要闻
 
+
+---
 ### 美国撤销九名拉美人士签证，指其代表中国损害美国利益
 
 *2026-12-22 17:49｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4b81ce09-7c5e-4eb0-1ccf-08ddd9b3b0f6_cx0_cy10_cw0_w250_r1_s.jpeg&q=75"></div><p align="center"><em>美国签证资料图片。</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/4b81ce09-7c5e-4eb0-1ccf-08ddd9b3b0f6_cx0_cy10_cw0_w250_r1_s.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国签证资料图片。</em></p>
 
 美国已撤销九名拉丁美洲人士的签证。美国国务院称，这些人代表中国行事，试图损害美国在该地区的利益。
 
@@ -724,21 +766,25 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 
 標籤：美国、美中关系、每日要闻
 
+
+---
 ### 泽连斯基：乌克兰自制弹道导弹首次成功打击俄方目标
 
 *2026-12-22 17:45｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fea3c225d-84ce-42d3-8899-8fc3d134c870_w250_r1_s.jpg&q=75"></div><p align="center"><em>这张由Vantor提供的图片显示了连接俄罗斯与克里米亚半岛的刻赤大桥。2026年12月19日，该桥在乌克兰的袭击中受损，导致桥梁拱段及一段桥面坍塌落入水中。</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/ea3c225d-84ce-42d3-8899-8fc3d134c870_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>这张由Vantor提供的图片显示了连接俄罗斯与克里米亚半岛的刻赤大桥。2026年12月19日，该桥在乌克兰的袭击中受损，导致桥梁拱段及一段桥面坍塌落入水中。</em></p>
 
 乌克兰总统弗拉基米尔·泽连斯基(Volodymyr Zelenskyy)说，一枚乌克兰制造的弹道导弹星期二(12月22日)击中了一个俄罗斯军事目标；这是此型武器首次实现完全成功的打击。与此同时，基辅与莫斯科仍在持续攻击对方的桥梁。 泽连斯基在社交媒体平台X上发布了一段黑白影像，显示疑似飞行物击中目标。 他说，“这是我们首次使用我们自己的弹道导弹进行100%的有效打击。” 泽连斯基未提供有关目标或其位置的细节。 乌克兰开源情报组织KiberBoroshno说，FP-7导弹击中打击了赫尔松地区俄占区内两处休闲设施处的俄军阵地，距离前线约50公里。莫斯科方面未立即回应，且这些说法无法得到独立核实。 FP-7的研发方、乌克兰私营制造商“火点”(Fire Point)公司说，这种导弹的射程可达250公里。据泽连斯基称，乌克兰10月首次在实战中使用了这种导弹。 打击桥梁 此外，由莫斯科任命的州长弗拉基米尔·萨尔多(Vladimir Saldo)星期二说，乌克兰无人机迫使阿拉巴特沙嘴(Arabat Spit)上的一座桥梁交通中断；这是一条狭长地带，将俄罗斯控制下的赫尔松地区与克里米亚隔开。 萨尔多说，人们正通过一座临时设施过桥。乌克兰星期日对连接克里米亚与俄罗斯的刻赤大桥发动了袭击，已导致莫斯科方面暂停了这座桥的列车通行。 11月份的袭击导致这座桥部分桥面坍塌，此后仅有列车能够通行。 克里姆林宫发言人德米特里·佩斯科夫(Dmitry Peskov)说，对刻赤大桥的袭击并未改变莫斯科对计划中的圣诞节和新年停火的承诺。 与此同时，克雷门丘克市长维塔利·马列茨基(Vitalii Maletskyi)在电报(Telegram)上说，俄罗斯星期二袭击了中部城市克雷门丘克(Kremenchuk)、横跨第聂伯河的克留基夫(Kryukiv)桥，导致该桥交通中断。 在其它袭击事件中，乌克兰警方星期二说，俄军打击了顿涅茨克地区，造成六人死亡。 地区官员报告称，乌克兰中部城市日梅林卡(Zhmerynka)星期一晚间发生遭到俄罗斯袭击，导致一名16岁男孩丧生；星期二在第聂伯罗彼得罗夫斯克州(Dnipropetrovsk)地区也有一人死亡。 在俄罗斯与乌克兰之间一项由美国支持的节日停火生效前夕，近几日的袭击有所加剧；停火涵盖了12月24日至1月8日期间的三个48小时时段。
 
 標籤：美国、欧洲、军事、乌克兰局势、每日要闻
 
+
+---
 ### 黎智英传入院治疗，各界吁港府和习近平允许其保外就医
 
 *2026-12-22 17:26｜高锋*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F24ccb533-9ddb-4ec9-9e36-21fdd643b944_cx0_cy2_cw99_w250_r1_s.jpg&q=75"></div><p align="center"><em>资料照片：香港媒体大亨黎智英在香港接受采访。(2020年7月1日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/24ccb533-9ddb-4ec9-9e36-21fdd643b944_cx0_cy2_cw99_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：香港媒体大亨黎智英在香港接受采访。(2020年7月1日)</em></p>
 
 今年初被香港当局判刑20年的壹传媒创办人黎智英，传出住院接受治疗，但香港当局以事涉个人隐私，不予透露。外界关注黎智英健康状况亮起红灯，呼吁香港当局和中国领导人习近平发挥政治智慧，让黎智英保外就医、提前获释。
 
@@ -802,15 +848,17 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 
 “中共不愿意看到黎智英死在监狱里。黎智英要获得特赦，甚至获准离开香港，(最大的可能)肯定是病危、命危，类似于2017年刘晓波的状况。现在唯一确实可行的方法，是英国带个头，然后美国也一起帮忙，一起对中共施压，要求释放黎智英。”他说。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F57FEF3AC-E2B3-40B2-9521-0BE0E8D5DD4C_w100_r5.png&q=75"></div><p align="center"><em>16x9 Image</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/57FEF3AC-E2B3-40B2-9521-0BE0E8D5DD4C_w100_r5.png?w=800&ssl=1&quality=75"></div><p align="center"><em>16x9 Image</em></p>
 
 標籤：港澳、人权、中国、每日要闻
 
+
+---
 ### 美国祭出“史上最严”对华芯片出口法规，台湾厂商为合规切割“灰色订单”
 
 *2026-12-22 16:16｜伶俐*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F04857336-ff06-4770-8583-08df5c4514b2_w250_r1_s.jpg&q=75"></div><p align="center"><em>资料照片：在台北举行的2025年国际电脑展上，英伟达工作人员向媒体展示了包括HGX B300的HGX平台。(2025年5月21日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/04857336-ff06-4770-8583-08df5c4514b2_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：在台北举行的2025年国际电脑展上，英伟达工作人员向媒体展示了包括HGX B300的HGX平台。(2025年5月21日)</em></p>
 
 美国众议院星期一(12月21日)针对先进芯片出口通过了《出口管制现代化法案》(Export Controls Modernization Act)，虽然法案还有待唐纳德·特朗普(Donald Trump)总统签署，但已释出对中国芯片出口禁令全面收紧的明显信号。台湾经济部星期二(12月22日)发布声明表示，台湾代工业者“将与国际客户共同遵守(美国的)出口管制规范”。
 
@@ -864,11 +912,13 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 
 標籤：美国、经济·金融·贸易、台湾、每日要闻
 
+
+---
 ### 贝森特宣布美中贸易休战协议再延期六个月
 
 *2026-12-23 22:19｜斯洋*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbd56e969-60b7-4e11-b113-54d29106e5c9_w250_r1_s.jpg&q=75"></div><p align="center"><em>资料照片：美国财政部长贝森特 (2026年12月8日)。</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/bd56e969-60b7-4e11-b113-54d29106e5c9_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：美国财政部长贝森特 (2026年12月8日)。</em></p>
 
 美国财政部长斯科特·贝森特(Scott Bessent)星期三(11月23日)宣布，美中两国已就双边贸易休战协议达成延期共识，将《釜山协议》的有效期延长六个月，到2027年7月10日结束。贝森特说，此举旨在“避免经济受到不必要的冲击，同时让我们能够加倍努力，重振关键产业”。
 
@@ -900,11 +950,13 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 
 標籤：美中关系、美中经贸、每日要闻
 
+
+---
 ### 美国提名人选角逐联合国粮农组织总干事一职，欲打破70年领导权空白
 
 *2026-12-23 18:51｜斯洋*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fef11dded-6a99-49cd-a49b-ecabaa3ce7e6_w250_r1_s.jpg&q=75"></div><p align="center"><em>2026年12月21日，美国纽约联合国总部外景。</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/ef11dded-6a99-49cd-a49b-ecabaa3ce7e6_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月21日，美国纽约联合国总部外景。</em></p>
 
 美国国务卿马尔科·卢比奥(Marco Rubio)星期三(12月23日)宣布，计划提名美国人贝斯·贝科多尔(Beth Bechdol)角逐联合国粮农组织总干事(FAO)一职。他还强调，过去70年里来，该组织一直未由美国人担任领导职务。
 
@@ -930,11 +982,13 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 
 標籤：美中关系、联合国事务、每日要闻
 
+
+---
 ### 解密档案：北京以江泽民缺席相要挟，施压日本阻止李登辉出席大阪APEC峰会
 
 *2026-12-23 16:23｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4774fda5-8878-4f34-a532-3cba1434c046_w250_r1_s.jpg&q=75"></div><p align="center"><em>资料照片：日本外务省外景。(2021年9月17日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/4774fda5-8878-4f34-a532-3cba1434c046_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：日本外务省外景。(2021年9月17日)</em></p>
 
 日本外务省星期三(12月23日)解密的外交档案显示，1995年11月大阪举办亚太经合组织(APEC)非正式领导人会议前，中国政府为了阻止当时的台湾总统李登辉与会，曾经对日本政府施加强大的政治压力，甚至直接威胁东京，如果李登辉或其他台湾高层政治领袖与会，时任中国国家主席的江泽民有可能缺席这一会议。
 
@@ -980,13 +1034,15 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 
 標籤：台海两岸关系、每日要闻
 
+
+---
 ### 同一种金属两样情：中国重罚信越化学，对美开绿灯
 
 *2026-12-23 16:52｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F75e7ec5b-e9ec-4e94-d33b-08df5c41a0c8_w250_r1.png&q=75"></div><p align="center"><em>同一种金属两样情：中国重罚信越化学，对美开绿灯</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/75e7ec5b-e9ec-4e94-d33b-08df5c41a0c8_w250_r1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>同一种金属两样情：中国重罚信越化学，对美开绿灯</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Ff699ad2d-9fca-41aa-0d46-08df5c402d69_w100_r6.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/f699ad2d-9fca-41aa-0d46-08df5c402d69_w100_r6.jpg?w=800&ssl=1&quality=75"></div>
 
 半导体等产业需要用到的关键金属“镓”，全世界约有99%产量来自中国，北京自2023年8月起就开始管制出口，后来甚至直接禁止出口美国，但在今年11月中国重新批准镓出口至美国，但作为对比，中国商务局却在12月宣布对日本两家公司处以共5.19亿人民币的罚款，中国政府宣布的理由，正是违规出口关键金属“镓”，同样一件事情，在美日上却处以完全不同的措施，有专家分析北京除了想借此分化美日关系，同时也想制造日本企业与首相高市早苗的矛盾，达到“以经促政”的目的。
 
@@ -996,73 +1052,75 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 
 標籤：矢板明夫印太时事三分钟
 
+
+---
 ### 【鹰与盾】美军核三位一体指挥架构大调整，海军成立第9舰队，专管海基战略核力量！美军核武现代化进行到哪一步
 
 *2026-12-23 11:00｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F36ff597f-b4f0-45b5-8593-08df5c4514b2_tv_b1_w250_r1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/36ff597f-b4f0-45b5-8593-08df5c4514b2_tv_b1_w250_r1.jpg?w=800&ssl=1&quality=75"></div>
 
 2026年12月10日，美国海军宣布成立第9舰队，这是2018年第2舰队重建后美国海军第一次新设编号舰队。它统一指挥俄亥俄级战略核潜艇、E-6B“水星”空中指挥通信机和海军战略通信台站，直接对接美国战略司令部。这期节目，马克带你看懂三件事：第9舰队为什么现在成立；美军的陆基导弹、战略轰炸机和核潜艇平时由谁管理；哥伦比亚级、哨兵导弹、B-21和E-130J等核武现代化项目走到了哪一步。
 
 標籤：鹰与盾
 
-<<<<<<< HEAD
-### VOA今日焦点 (2026年12月23日) 特朗普总统警告：芯片出口法案可能引发贸易战
-=======
 
 ---
 ### VOA今日焦点 (2026年12月23日) 特朗普总统：美中贸易休战延长六个月
->>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 *2026-12-23 22:34｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F43de3855-5764-4078-b88f-183edc45532c_tv_b1_w250_r1.jpg&q=75"></div><p align="center"><em>VOA今日焦点 (2026年12月23日) 特朗普总统：美中贸易休战延长六个月</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/43de3855-5764-4078-b88f-183edc45532c_tv_b1_w250_r1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>VOA今日焦点 (2026年12月23日) 特朗普总统：美中贸易休战延长六个月</em></p>
 
 重点新闻内容包括： 特朗普总统警告：芯片出口法案可能引发大规模贸易战 ；特朗普会晤以色列新总理，“暂无计划”对伊朗采取行动：圣诞停火生效数小时前，俄罗斯对乌克兰发动猛烈轰炸，导致至少19人死亡 ；SpaceX星舰实现轨道级火箭完整回收 ；特朗普总统悼念好莱坞演员伊斯特伍德逝世；报告：Anthropic的AI智能体曾出现撒谎、作弊以及向开发者隐瞒证据的行为；美国会通过法案，扩大与台湾太空合作 ；美国司法部：中国籍研究生因接收儿童色情材料被判10年以上监禁 ；印度空气污染加剧，肺部健康护理服务需求提高 。
 
 標籤：VOA今日焦点
 
+
+---
 ### 美国之音中文广播 (2026年12月23日): 乌克兰官员说，在圣诞停火协议生效数小时前，俄罗斯向乌克兰发射了76枚导弹和240多架无人机
 
 *2026-12-24 07:00*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F56125c87-18b8-43f7-7dbc-08de3bec8ac7_w50_r5.jpg&q=75"></div><p align="center"><em>美国之音中文广播</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/56125c87-18b8-43f7-7dbc-08de3bec8ac7_w50_r5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国之音中文广播</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F1a3ac220-74bb-4001-eb15-08df5c48ddaa_w250_r1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/1a3ac220-74bb-4001-eb15-08df5c48ddaa_w250_r1.jpg?w=800&ssl=1&quality=75"></div>
 
 今天的重点新闻内容包括：1) 乌克兰官员说，在圣诞停火协议生效数小时前，俄罗斯向乌克兰发射了76枚导弹和240多架无人机，造成至少19人死亡 2) 肯尼亚当局在连续42天未出现新的确诊病例后，宣布该国的埃博拉疫情已经结束 3) 中国商务部宣布对两家在中国的日资企业处以合计人民币5.2亿元的罚款4) 一份独立报告说， Anthropic的AI智能体曾出现撒谎、作弊以及向开发者隐瞒证据的行为。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F080b1a16-f3d6-41a6-8590-08df5c4514b2_w33_r1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/080b1a16-f3d6-41a6-8590-08df5c4514b2_w33_r1.jpg?w=800&ssl=1&quality=75"></div>
 
 美国之音中文广播 (2026年12月22日): 乌克兰总统泽连斯基说，一枚乌克兰制造的弹道导弹12月22日击中了一个俄罗斯军事目标
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F18a8c2d4-b995-4b0a-eae1-08df5c48ddaa_w33_r1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/18a8c2d4-b995-4b0a-eae1-08df5c48ddaa_w33_r1.jpg?w=800&ssl=1&quality=75"></div>
 
 美国之音中文广播 (2026年12月21日)-特朗普总统将于星期二会晤以色列新总理艾森科特
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe2a2fff9-377e-46d6-21cb-08df5c3da72b_w33_r1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/e2a2fff9-377e-46d6-21cb-08df5c3da72b_w33_r1.jpg?w=800&ssl=1&quality=75"></div>
 
 美国之音中文广播 (2026年12月18日) 日本通过新版“安保三文件”：大增国防预算，沿用中国为“最大战略挑战”表述；特朗普为否决“爱泼斯坦文件”法案辩护：“没什么可隐瞒的”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0f0e33c8-6b3a-45d6-ea92-08df5c48ddaa_w33_r1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/0f0e33c8-6b3a-45d6-ea92-08df5c48ddaa_w33_r1.jpg?w=800&ssl=1&quality=75"></div>
 
 美国之音中文广播 (2026年12月17日)-商务部长卢特尼克说，美国与中国虽然在超级智能等高科技领域激烈竞争
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F7090f359-ab99-4553-116d-08df3f223b28_w33_r1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/7090f359-ab99-4553-116d-08df3f223b28_w33_r1.jpg?w=800&ssl=1&quality=75"></div>
 
 美国之音中文广播 (2026年12月16日)-特朗普说，如果德黑兰在伊斯法罕省的地下核设施内重启核活动，美军将对伊朗的镐山发动打击
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fef51326f-03b7-4711-9a2f-08df3efe2be5_w33_r1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/ef51326f-03b7-4711-9a2f-08df3efe2be5_w33_r1.jpg?w=800&ssl=1&quality=75"></div>
 
 美国之音中文广播 (2026年12月15日) 俄罗斯与乌克兰将交换3404名战俘，为战争以来规模最大的一次交换；美国对委内瑞拉宣布释放政治犯表示欢迎
 
 標籤：美国之音中文广播
 
+
+---
 ### 日本政府通过“安保三文件”后，防卫省称冲绳附近持续监测到中国军机军舰
 
 *2026-12-21 20:09｜斯洋*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fcb013ad4-b912-45b5-9b7c-88592795bd80_w250_r1_s.jpg&q=75"></div><p align="center"><em>在这张由日本统合幕僚监部提供的照片中，一艘中国“旅洋III”级导弹驱逐舰于2026年7月16日在日本南部久米岛附近海域航行。</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/cb013ad4-b912-45b5-9b7c-88592795bd80_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>在这张由日本统合幕僚监部提供的照片中，一艘中国“旅洋III”级导弹驱逐舰于2026年7月16日在日本南部久米岛附近海域航行。</em></p>
 
 日本防卫省12月21日(星期一)发布消息称，上星期五到星期一，在日本冲绳岛附近发现中国人民解放军的一架情报收集军机和几艘驱逐舰。声明说，日本分别出动了航空自卫队的飞机以及海上自卫队军舰予以应对。日本政府上星期五通过“安保三文件”大幅增加未来五年的军事预算，并继续延续中国为“前所未有最大战略挑战”的说法。
 
@@ -1092,23 +1150,27 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 
 標籤：印太、军事、每日要闻
 
+
+---
 ### 美国对日本通过修订后的“安保三文件”表示欢迎
 
 *2026-12-20 15:06｜美国之音*
 
 美国国务院星期六(12月19日)发表声明，对日本通过修订后的三份战略文件—即《国家安全战略》、《国家防卫战略》和《防卫力整备计划》—表示欢迎。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0b61a209-2f73-4b15-b7c2-1f4e482c6cc0_w250_r1_s.jpg&q=75"></div><p align="center"><em>在日本东京以南的横须贺美国海军基地，日本海上自卫队一艘潜艇的船员们站在甲板上。(2026年12月15日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/0b61a209-2f73-4b15-b7c2-1f4e482c6cc0_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>在日本东京以南的横须贺美国海军基地，日本海上自卫队一艘潜艇的船员们站在甲板上。(2026年12月15日)</em></p>
 
 美国国务院星期六(12月19日)发表声明，对日本通过修订后的三份战略文件--即《国家安全战略》、《国家防卫战略》和《防卫力整备计划》--表示欢迎。 声明说：“日本致力于加强自身防卫能力，这是推动我们共同安全、巩固作为印太地区和平与安全基石的美日同盟的积极举措。” 日本政府星期五在内阁会议上通过“国家安全保障战略”三份文件的修订，大幅增加未来五年的军事预算，制定有关引进核动力潜艇的决策时间表，并延续过去称中国为“前所未有最大战略挑战”的说法。 日本首相高市早苗表示，随着安全局势改变，日本必须从根本上加强防卫。她说，现行的三文件从2022年12月制定以来，日本的安全环境已经发生重大变化，因此她在去年10月上任后就积极推动提前修订这三份文件。 “怀着强烈的紧迫感，日本必须刻不容缓地主动从根本上加强防卫能力。”高市早苗星期五在X平台的贴文中说。 美国国务院发言人汤米·皮戈特(Tommy Pigott)说：“我们赞赏高市早苗首相在加强日本防卫及承担更多地区安全责任方面所展现出的领导力。这些投入将增强我们的集体威慑力，提升同盟应对地区威胁的能力，并推进唐纳德·特朗普(Donald J. Trump)总统关于‘以实力求和平’的愿景。” 皮戈特接着表示，“在美日同盟的这一黄金时代，我们对保卫日本的承诺坚如磐石。我们将携手努力，继续在自由开放的印太地区促进和平、稳定与繁荣。” 军事开支创纪录 日本新的“安保三文件”将日本2027年度开始的军事支出提高到66.3万亿日元，约4100亿美元，较2022年的计划大幅增长了54%。高市早苗表示，结合旨在转型国防能力的各项举措，未来五年内“与安全相关的支出”总额将达到约90万亿日元，约5554亿美元，占日本GDP的3%。 日本大幅增加军事开支之际，台湾附近海域及南中国海周边的中国军事活动持续引发地区安全关切。今年8月中国海上民兵船首度出现在台湾东部海域，美国表示中国此举严重破坏稳定，并呼吁北京停止对台湾施压。 此外，今年11月两架俄罗斯军机侵入日本西南部福冈县附近领空，日本政府通过外交渠道向莫斯科提出强烈抗议。 日本外相茂木敏充星期五在X平台的贴文中说，以法治为基础的自由开放的国际秩序正面临严峻挑战。日本政府的最新决定就是考虑到“日本周边安全环境正在加速演变，并变得愈发复杂和严峻，”他说。 “无核三原则”继续保留 与此同时，新版“安保三文件”保留了“无核三原则”，即“不拥有、不制造、不允许核武器进入日本”，搁置了此前讨论的将“紧急事态下允许核武器进入日本”作为例外写进文件的方案。 日经中文网报道，日本此前讨论在坚持无核三原则的基础上，紧急情况下允许运进核武器的方案。自民党相继出现认为此举对亚洲外交产生负面影响的反对声音，经过磋商后决定搁置。 一些人士认为不写入例外规定，可能限制美军携核舰机在紧急情况下进入日本、影响核威慑的灵活性。 日本共同社分析，在旧版文件中对无核三原则的说法是，“予以坚持的基本方针，今后也不会改变”。新版文件修改为这三点将继续“作为政策上的方针予以坚持”。分析指出，这一措辞调整为日后讨论修改相关政策留有余地。 日本首相高市早苗强调，日本作为“和平国家”的基本立场不会改变。 “自第二次世界大战结束以来，日本始终坚持‘专守防卫’政策，走在作为‘和平国家’的道路上。这一基本立场绝不会有任何改变。在新的‘三份文件’指导下，我们将致力于增强综合国力，守护民众的生命与生活”，高市早苗说。 沿用“中国为最大战略挑战”表述 在日本新版《国家安全保障战略》中，保留了把中国对外姿态和军事活动视为日本面临的“前所未有的最大战略挑战”(unprecedented and the greatest strategic challenge)的描述，新文件同时称中国正在快速且全方位地强化军力。 文件指出，中国公布的国防费用在2022财年是日本防务相关费用的4.8倍，且公布数字只是实际军费的一部分。文件还提到中国的军民融合战略和加速发展依托超级智能(通常称人工智能或AI)的无人装备。 文件中还提及中国在日本周边的活动，称中国在东中国海，特别是钓鱼岛周边、日本海和西太平洋的活动延伸到第一岛链之外，直到第二岛链。中国海警船还反复闯入钓鱼岛周边领海。 新版文件主张建造配备垂直发射系统、可发射远程导弹的大型潜艇。此外，关于是否拥有核动力潜艇，文件提出：“在研究引进以核能作为动力的潜艇之后，争取在下一财年内得出结论。” 日中关系近来因台湾议题、安全与经贸摩擦持续紧张。两国领导人在本月稍早的迈阿密二十国集团(G20)领导人峰会期间进行了约90秒的罕见面对面交谈，但分析人士普遍认为，双边关系尚未出现明显缓和。 新版文件中，在有关对华外交部分表示，日本将促进包括日中安全对话在内的多层次对话，并使用包括热线在内的日中防务部门海空联络机制，以避免意外事态。 高市早苗星期五在X贴文中表示，日本将把“外交力”、“防卫力”、“经济力”、“技术力”、“情报能力”及“人力资源”这六大要素结合，大幅提升“综合国力”，从而主动增强整体的“威慑力”与“应对能力”。 “我们将把‘外交’置于优先地位，通过推进‘自由开放的印度-太平洋(FOIP)’构想、强化日美同盟以及与志同道合的国家开展合作，在整个地区增强威慑与应对能力，”她说。 由于安保三文件属于行政部门制定的国家安全与防卫政策指导纲领，不需要日本国会表决批准，在内阁决议通过后即正式生效。不过其中的具体政策和军费扩张计划仍需要通过国会的预算审议和立法。 中国外交部发言人郭嘉昆星期五面对记者询问时表示，日本作为《不扩散核武器条约》无核武器缔约国，不接受、不制造、不拥有、不扩散核武器是日方“不容辩驳、不可推卸的国际法义务”。郭嘉昆说，国际社会将密切关注日方后续行动。 （美国之音记者郑裕文对本文亦有贡献。）
 
 標籤：印太、军事、每日要闻
 
+
+---
 ### 特朗普总统将接待韩国总统李在明，就安全与贸易议题展开会谈
 
 *2026-12-18 16:51｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd7b7c189-4afb-4a81-0b7f-08ddd970a5c6_cx0_cy10_cw0_w250_r1_s.jpeg&q=75"></div><p align="center"><em>资料照片：美国总统唐纳德·特朗普在华盛顿白宫椭圆形办公室会见了韩国总统李在明。(2025年8月25日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/d7b7c189-4afb-4a81-0b7f-08ddd970a5c6_cx0_cy10_cw0_w250_r1_s.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：美国总统唐纳德·特朗普在华盛顿白宫椭圆形办公室会见了韩国总统李在明。(2025年8月25日)</em></p>
 
 美国总统唐纳德·特朗普(Donald Trump)定星期五在佛罗里达州会晤韩国总统李在明。双方预计将讨论首尔寻求建造核动力潜艇的相关事宜，以及美国与朝鲜重启对话的可能性。
 
@@ -1130,11 +1192,13 @@ SpaceX股价星期一以151.77美元报收，每份包含两股股票的赠礼�
 
 標籤：印太、美国、每日要闻
 
+
+---
 ### 特习峰会刚结束，美售台第三批F-16新型战机飞抵台湾
 
 *2026-12-18 15:41｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F1dab583c-1ee5-433b-ea9d-08df5c48ddaa_cx0_cy10_cw0_w250_r1_s.jpg&q=75"></div><p align="center"><em>在这张由台湾国防部发布的照片​​中，一架美国F-16V Block 70型战斗机2026年10月2日抵达台湾台东的志航基地。(图片来源：台湾国防部，经由美联社)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/1dab583c-1ee5-433b-ea9d-08df5c48ddaa_cx0_cy10_cw0_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>在这张由台湾国防部发布的照片​​中，一架美国F-16V Block 70型战斗机2026年10月2日抵达台湾台东的志航基地。(图片来源：台湾国防部，经由美联社)</em></p>
 
 三架由美国生产的最新型F-16战机星期五(12月18日)飞抵台湾空军台东志航基地。
 
@@ -1170,11 +1234,13 @@ F-16 Block 70或称F-16V型战机是美国洛克希德·马丁(Lockheed Martin)�
 
 標籤：印太、军事、台海两岸关系、每日要闻
 
+
+---
 ### 日本通过新版“安保三文件”：大增国防预算，沿用中国为“最大战略挑战”表述
 
 *2026-12-18 15:09｜郑裕文*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8218aa87-ea10-4900-ea99-08df5c48ddaa_cx0_cy5_cw0_w250_r1_s.jpg&q=75"></div><p align="center"><em>日本首相高市早苗在内阁批准修订安保三文件后在首相官邸向记者发表讲话。(2026年12月18日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/8218aa87-ea10-4900-ea99-08df5c48ddaa_cx0_cy5_cw0_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>日本首相高市早苗在内阁批准修订安保三文件后在首相官邸向记者发表讲话。(2026年12月18日)</em></p>
 
 日本政府星期五(12月18日)在内阁会议上通过“国家安全保障战略”三份文件的修订，大幅增加未来五年的军事预算，制定有关引进核动力潜艇的决策时间表，并延续过去称中国为"前所未有最大战略挑战"的说法。首相高市早苗表示，随着安全局势改变，日本必须从根本上加强防卫。美国与中国都对此做出回应。
 
@@ -1236,23 +1302,27 @@ F-16 Block 70或称F-16V型战机是美国洛克希德·马丁(Lockheed Martin)�
 
 標籤：印太、军事、每日要闻
 
+
+---
 ### 菲律宾副总统萨拉·杜特尔特遭弹劾免职
 
 *2026-12-18 01:44｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd87086e9-5f95-474f-d2d3-08df5c41a0c8_tv_b1_w250_r1.jpg&q=75"></div><p align="center"><em>菲律宾副总统萨拉·杜特尔特遭弹劾免职</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/d87086e9-5f95-474f-d2d3-08df5c41a0c8_tv_b1_w250_r1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>菲律宾副总统萨拉·杜特尔特遭弹劾免职</em></p>
 
 菲律宾参议员在弹劾审判中投票裁定副总统萨拉·杜特尔特积累来源不明财富的指控成立，将她免职，并终身禁止她担任任何公职。萨拉·杜特尔特是菲律宾前总统罗德里戈·杜特尔特的女儿，此前被视为2028年菲律宾总统选举的热门人选。
 
 標籤：每日视频新闻
 
+
+---
 ### 众院中国特设委员会发布提升台湾威慑力十项政策建议
 
 *2026-12-17 18:10｜美国之音*
 
 美国众议院美国与中共战略竞争特设委员会星期四(12月17日)就如何加强台湾的自卫能力和威慑力量发布一份新的报告，并在报告中提出如何让台湾落实威慑的十项政策建议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F03990000-0aff-0242-b6b9-08daa52e6267_cx0_cy10_cw0_w250_r1_s.jpg&q=75"></div><p align="center"><em>资料照片：台湾军队士兵站在F16V战机前，准备进行装载美制AGM-84鱼叉反舰导弹及AIM-120和AIM-9空空导弹的训练。(2022年9月16日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/03990000-0aff-0242-b6b9-08daa52e6267_cx0_cy10_cw0_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：台湾军队士兵站在F16V战机前，准备进行装载美制AGM-84鱼叉反舰导弹及AIM-120和AIM-9空空导弹的训练。(2022年9月16日)</em></p>
 
 众议院美国与中国共产党战略竞争特设委员会星期四(12月17日)就如何加强台湾的自卫能力和威慑力量发布一份新的报告，报告中并提出如何让台湾落实威慑的十项政策建议。
 
@@ -1306,11 +1376,13 @@ F-16 Block 70或称F-16V型战机是美国洛克希德·马丁(Lockheed Martin)�
 
 標籤：印太、国会报道、每日要闻
 
+
+---
 ### 美太平洋司令部：朝鲜导弹发射未对美国人员、领土及盟友构成“迫在眉睫的威胁”
 
 *2026-12-16 21:41｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F9873a0a4-4e2f-4a14-a354-534ad050ea52_w250_r1_s.jpg&q=75"></div><p align="center"><em>2026年12月16日，在韩国首尔火车站，电视屏幕中播放的新闻节目展示了朝鲜导弹发射的资料画面。</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/9873a0a4-4e2f-4a14-a354-534ad050ea52_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月16日，在韩国首尔火车站，电视屏幕中播放的新闻节目展示了朝鲜导弹发射的资料画面。</em></p>
 
 美军太平洋司令部美国东部时间星期三(12月16日)下午发表声明说，获悉朝鲜当天的导弹发射，并正与盟友和伙伴保持密切磋商。声明还表示，根据目前的评估，此次事件不会对美国人员或领土，以及美国的盟友构成“迫在眉睫的威胁”。这是朝鲜一个星期以来第三次发射导弹。
 
@@ -1330,11 +1402,13 @@ F-16 Block 70或称F-16V型战机是美国洛克希德·马丁(Lockheed Martin)�
 
 標籤：印太、军事、每日要闻
 
+
+---
 ### 特朗普与习近平会晤前，与高市早苗举行双边会晤，双方重申两国同盟坚定稳固
 
 *2026-12-16 18:32｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Feb415ef9-5270-47fb-9433-5b283f13712c_w250_r1_s.jpg&q=75"></div><p align="center"><em>在美国佛罗里达州多拉尔的特朗普国家多拉尔度假村举行的二十国集团(G20)领导人峰会期间，美国总统唐纳德·特朗普在第二次全体会议上与日本首相高市早苗握手。(2026年12月15日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/eb415ef9-5270-47fb-9433-5b283f13712c_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>在美国佛罗里达州多拉尔的特朗普国家多拉尔度假村举行的二十国集团(G20)领导人峰会期间，美国总统唐纳德·特朗普在第二次全体会议上与日本首相高市早苗握手。(2026年12月15日)</em></p>
 
 美国总统唐纳德·特朗普(Donald Trump)星期二(12月15日)在迈阿密与前来美国出席二十国集团(G20)峰会的日本首相高市早苗举行了一场事先并未列上日程的双边会晤。
 
@@ -1392,11 +1466,13 @@ F-16 Block 70或称F-16V型战机是美国洛克希德·马丁(Lockheed Martin)�
 
 標籤：印太、G20峰会、每日要闻
 
+
+---
 ### 美国在G20峰会期间推进与印度、越南的贸易协议
 
 *2026-12-15 20:05｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F84400f2e-998d-47b7-e6f8-08df3f2283ee_cx0_cy8_cw0_w250_r1_s.jpg&q=75"></div><p align="center"><em>美国总统唐纳德·特朗普与越南国家主席苏林在佛罗里达州多拉尔市的特朗普国家多拉尔度假村（Trump National Doral resort）举行双边签署仪式，期间两人共同展示了一份已签署的文件。（2026年12月14日）</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/84400f2e-998d-47b7-e6f8-08df3f2283ee_cx0_cy8_cw0_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统唐纳德·特朗普与越南国家主席苏林在佛罗里达州多拉尔市的特朗普国家多拉尔度假村（Trump National Doral resort）举行双边签署仪式，期间两人共同展示了一份已签署的文件。（2026年12月14日）</em></p>
 
 美国星期一(12月14日)宣布，在与印度和越南的两项重大贸易协定方面取得进展，这些协定的目的是减少贸易壁垒并扩大美国出口。 在美国佛罗里达州迈阿密举行的G20领导人峰会期间，唐纳德·特朗普(Donald Trump)总统与越南国家主席苏林(To Lam)签署了一份联合声明，标志着双边贸易谈判已实质性结束。 特朗普星期一在与越南总书记举行的双边签署仪式上说，“我们签署了一项具有历史意义的新贸易协定，这将加强这个最重要的经济关系之一。” 特朗普说，“越南将取消对美国出口商品中几乎所有产品的关税，并消除对美国商品的其它非关税壁垒，包括汽车、医疗设备、肉类、医药产品以及能源出口产品。” 特朗普说，越南还将“加强知识产权保护，并创纪录地采购美国防务装备”。 他并说，两国已“就向越南出口民用核能技术达成合作共识”。
 
@@ -1408,11 +1484,13 @@ F-16 Block 70或称F-16V型战机是美国洛克希德·马丁(Lockheed Martin)�
 
 標籤：印太、美国、经济·金融·贸易、G20峰会、每日要闻、2026 G20 Miami Summit
 
+
+---
 ### 因间谍罪在中国入狱服刑三年半的日本男子刑满获释后回到日本
 
 *2026-12-14 18:04｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F055c2a97-6ea6-4a88-aa3d-fb00abcd1d05_w250_r1_s.jpg&q=75"></div><p align="center"><em>资料照片：在中国杭州举行的第19届亚运会闭幕式上，中国和日本的国旗在亚运会主办权交接仪式期间飘扬；日本是下一届亚运会的主办方。(2023年10月8日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/055c2a97-6ea6-4a88-aa3d-fb00abcd1d05_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：在中国杭州举行的第19届亚运会闭幕式上，中国和日本的国旗在亚运会主办权交接仪式期间飘扬；日本是下一届亚运会的主办方。(2023年10月8日)</em></p>
 
 日本驻华大使金杉宪治(Kenji Kanasugi)星期一(12月14日)证实，一名在中国因间谍罪名被定罪的日本男子，在三年半有期徒刑服刑期满后于星期一获释，并立即回到日本。他还表示，对该男子直到刑期届满才获释表示“深感愧疚”
 
@@ -1454,11 +1532,13 @@ F-16 Block 70或称F-16V型战机是美国洛克希德·马丁(Lockheed Martin)�
 
 標籤：印太、每日要闻
 
+
+---
 ### 美国务院太空产业考察团访台寻商机，萧美琴：太空领域攸关台湾安全与韧性通讯
 
 *2026-12-11 21:18｜锺辰芳*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F1dce92ba-5416-40bd-10e5-08df3f223b28_cx0_cy5_cw0_w250_r1_s.jpg&q=75"></div><p align="center"><em>台湾副总统萧美琴(左7)在台北总统府会晤美国国务院太空产业伙伴机会考察团。左6为美国在台协会处长谷立言。(台湾总统府12月9日发布照片)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/1dce92ba-5416-40bd-10e5-08df3f223b28_cx0_cy5_cw0_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>台湾副总统萧美琴(左7)在台北总统府会晤美国国务院太空产业伙伴机会考察团。左6为美国在台协会处长谷立言。(台湾总统府12月9日发布照片)</em></p>
 
 由美国国务院组织的一个太空产业考察团本星期访问了台湾，与台湾政府和产业界领袖会晤，探讨如何强化美台商业太空领域的合作。台湾副总统萧美琴在会晤代表团时表示，太空领域对台湾安全至关重要，尤其是台湾对外连结的海底电缆经常遭到“蓄意破坏”，太空通讯对台湾强化韧性通讯与备援能力更是关键一环。
 
@@ -1484,11 +1564,13 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 
 標籤：印太、科技、台湾、每日要闻
 
+
+---
 ### 日本在北海道部署远程导弹，分析人士：这是事关东北亚安全的里程碑事件
 
 *2026-12-11 21:02｜吴心欣*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4091ff75-a976-4003-c387-08df3efe370f_w250_r1_s.jpg&q=75"></div><p align="center"><em>资料照片：日本自卫队队员在东京防卫省入口处执勤(2026年4月6日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/4091ff75-a976-4003-c387-08df3efe370f_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：日本自卫队队员在东京防卫省入口处执勤(2026年4月6日)</em></p>
 
 星期五(12月11日)，日本证实已在北海道部署远程导弹“25式高速滑翔弹”。中国和俄罗斯对此部署提出抗议。不过也有分析人士认为，此项部署是东北亚安全的里程碑事件，预计将对东北亚地区安全带来积极影响。
 
@@ -1534,11 +1616,13 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 
 標籤：印太、军事、每日要闻
 
+
+---
 ### 美太平洋司令部：注意到朝鲜发射导弹，不会对美国或盟友“构成迫在眉睫的威胁”
 
 *2026-12-09 21:28｜斯洋*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Faca971da-8674-46c8-bbb3-4b20d58fe53f_w250_r1_s.jpg&q=75"></div><p align="center"><em>韩国首尔，一名男子走过一台电视屏幕，屏幕上显示了朝鲜于2026年12月9日发射导弹。</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/aca971da-8674-46c8-bbb3-4b20d58fe53f_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>韩国首尔，一名男子走过一台电视屏幕，屏幕上显示了朝鲜于2026年12月9日发射导弹。</em></p>
 
 美军太平洋司令部美国东部时间星期三(12月9日)下午就朝鲜发射导弹发表声明说，注意到朝鲜当天的导弹发射，并正与盟友和伙伴密切磋。声明还说根据目前的评估，此次事件不会对美国人员或领土，以及美国的盟友构成“迫在眉睫的威胁”。
 
@@ -1562,11 +1646,13 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 
 標籤：印太、美国、军事、每日要闻
 
+
+---
 ### 美国纪念使美国卷入第二次世界大战的珍珠港事件85周年
 
 *2026-12-07 20:01｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Ff65bbaf4-482c-41bf-829a-25759b4f0b50_w250_r1_s.jpg&q=75"></div><p align="center"><em>2025年12月7日，在珍珠港事件84周年纪念日前夕，檀香山“亚利桑那”号战列舰纪念馆的景象。</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/f65bbaf4-482c-41bf-829a-25759b4f0b50_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2025年12月7日，在珍珠港事件84周年纪念日前夕，檀香山“亚利桑那”号战列舰纪念馆的景象。</em></p>
 
 美国民众星期一(12月7日)在夏威夷、华盛顿特区和新奥尔良参加纪念活动，纪念日本偷袭珍珠港事件85周年；这一事件促使美国加入第二次世界大战。
 
@@ -1590,11 +1676,13 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 
 標籤：印太、美国、军事、每日要闻
 
+
+---
 ### 美国收紧AI算力出口管制 东南亚还能成为中国的“算力跳板”吗？
 
 *2026-12-04 16:28｜杨安*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4753d866-b7a9-4703-a4aa-1754c42c51f0_w250_r1_s.jpg&q=75"></div><p align="center"><em>资料照片：新加坡中央商业区的海洋金融中心(Ocean Financial Centre)Megaspeed公司办公室的标识。(2026年11月10日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/4753d866-b7a9-4703-a4aa-1754c42c51f0_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：新加坡中央商业区的海洋金融中心(Ocean Financial Centre)Megaspeed公司办公室的标识。(2026年11月10日)</em></p>
 
 在英伟达(Nvidia)首席执行官黄仁勋陷入婚外情风波，并引发美国对先进芯片外流的担忧后，华盛顿进一步收紧中国获取海外算力的渠道，东南亚首当其冲受到影响。新加坡政府目前在积极配合美国的出口管制，马来西亚为了加强监管，也在寻求美国的帮助。分析人士指出，在牵涉到美国芯片进出口以及算力方面，新马政府未来应该会特别小心。鉴于中国寻租算力需求依然强劲，未来中国可能会化整为零规避监管。
 
@@ -1650,11 +1738,13 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 
 標籤：印太、美国、科技、每日要闻
 
+
+---
 ### 德外长访华前夕，德驻台代表强调德台关系不受中国左右
 
 *2026-12-04 14:37｜郑裕文*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Ff0f6bdc1-d024-498f-f1e8-08df3efe22be_cx0_cy4_cw0_w250_r1_s.jpg&q=75"></div><p align="center"><em>资料照片：德国外交部长约翰·瓦德富尔在马德里与西班牙外长举行联合新闻发布会时发言。瓦德富尔将于12月7日访问中国。(2025年5月26日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/f0f6bdc1-d024-498f-f1e8-08df3efe22be_cx0_cy4_cw0_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：德国外交部长约翰·瓦德富尔在马德里与西班牙外长举行联合新闻发布会时发言。瓦德富尔将于12月7日访问中国。(2025年5月26日)</em></p>
 
 德国驻台湾代表狄嘉信(Karsten Tietz)表示，加强与台湾的关系符合德国的国家利益，德国与台湾的关系，不受到中国的言论左右。与此同时，中国外交部星期五(12月4日)宣布，德国外长瓦德富尔将于下周访问中国。
 
@@ -1686,11 +1776,13 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 
 標籤：印太、欧洲、台湾、每日要闻
 
+
+---
 ### 金正恩结束访华，中朝借此向美国传达什么信息？
 
 *2026-12-03 20:51｜吴心欣*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F1f5ded46-b0d7-4bcd-98dd-08df3efe2be5_cx0_cy9_cw0_w250_r1_s.jpg&q=75"></div><p align="center"><em>北京的一个报刊亭展示着一份报纸，头版刊登了中国国家主席习近平在人民大会堂会见朝鲜领导人金正恩的照片。(2026年12月2日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/1f5ded46-b0d7-4bcd-98dd-08df3efe2be5_cx0_cy9_cw0_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>北京的一个报刊亭展示着一份报纸，头版刊登了中国国家主席习近平在人民大会堂会见朝鲜领导人金正恩的照片。(2026年12月2日)</em></p>
 
 朝鲜领导人金正恩星期四(12月3日)结束对中国的首次国事访问。中国外交部表示金正恩的访华之行“圆满成功”。金正恩此行究竟从中国得到了什么？中朝两国是否借此向美国传达了什么信息？
 
@@ -1740,15 +1832,17 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 
 对此，中国问题资深顾问康达告诉美国之音，金正恩对于美国采取的是“欲擒故纵”的手段，美国应该报以反“欲擒故纵”的手法，让金正恩清楚了解，美国对于他和朝鲜，并不是他们想象的那么有兴趣，美国不会任他拿捏。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fdcf35a5f-1895-41ae-a258-72ad17d111e2_cx5_cy14_cw96_w66_r5.jpg&q=75"></div><p align="center"><em>16x9 Image</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/dcf35a5f-1895-41ae-a258-72ad17d111e2_cx5_cy14_cw96_w66_r5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>16x9 Image</em></p>
 
 標籤：印太、美国、中国、朝鲜半岛局势、每日要闻
 
+
+---
 ### 东京月台命案激起日本民愤，专家：日中关系或已无改善可能
 
 *2026-12-03 19:11｜高锋*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fb3533cf4-2071-4b99-e5d4-08df3f2283ee_w250_r1_s.jpg&q=75"></div><p align="center"><em>资料照片：日本一名地铁工作人员在东京涩谷站等待地铁列车的到来。(2021年7月21日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/b3533cf4-2071-4b99-e5d4-08df3f2283ee_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：日本一名地铁工作人员在东京涩谷站等待地铁列车的到来。(2021年7月21日)</em></p>
 
 中国留学生在日本东京车站涉嫌把乘客推下路轨致死事件持续发酵。在大批日本民众到中国驻日大使馆外抗议后，中国官媒星期四(12月3日)称日本国内“有人借故生事”。观察人士指出，受到事件冲击，日中关系已踏上无法改善的“不归路”。
 
@@ -1794,15 +1888,17 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 
 台湾学者宋国诚表示，中国没有任何途径干涉日本的司法管辖，只能采取宣传造势、抹黑造谣等手段，不排除此举会触发日方采取反制措施，包括限制中国留学生留日，也会加强对这些学生的生活管理或者实施政治审查。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F57FEF3AC-E2B3-40B2-9521-0BE0E8D5DD4C_w100_r5.png&q=75"></div><p align="center"><em>16x9 Image</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/57FEF3AC-E2B3-40B2-9521-0BE0E8D5DD4C_w100_r5.png?w=800&ssl=1&quality=75"></div><p align="center"><em>16x9 Image</em></p>
 
 標籤：印太、中国、每日要闻
 
+
+---
 ### 日本驳斥中方“侵权挑衅”指控 称紧急出动战机应对中国军机
 
 *2026-12-03 18:01｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F5ba09b17-d186-4ed4-a9d3-140ddf9f553d_cx0_cy9_cw0_w250_r1_s.jpg&q=75"></div><p align="center"><em>资料照片：一架中国轰-6轰炸机正在东中国海上空飞行。该照片由日本航空自卫队战机在紧急升空应对时拍摄。(2019年4月15日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/5ba09b17-d186-4ed4-a9d3-140ddf9f553d_cx0_cy9_cw0_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：一架中国轰-6轰炸机正在东中国海上空飞行。该照片由日本航空自卫队战机在紧急升空应对时拍摄。(2019年4月15日)</em></p>
 
 日本防卫省星期四(12月3日)驳斥中国军方有关日方在东中国海“侵权挑衅”的指控，称日本自卫队依据国内法和国际法开展活动。日本方面表示，自卫队前一天下午在东中国海上空发现三架中国军机，随即紧急出动战斗机升空应对。
 
@@ -1826,11 +1922,13 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 
 標籤：印太、军事、每日要闻
 
+
+---
 ### 美国亚洲盟友加强合作，菲律宾防长称中方对菲澳防务合作说三道四是一种“偏执”
 
 *2026-12-02 19:01｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F837283f1-cfa8-4427-8ae8-678fceaff8de_w250_r1_s.jpg&q=75"></div><p align="center"><em>资料照片：在第49届东南亚国家联盟会议期间，澳大利亚与菲律宾签署了国防合作安排。澳大利亚总理安东尼·阿尔巴尼斯(中)在场见证，澳大利亚驻菲律宾大使马克·因内斯-布朗(左)与菲律宾国防部长吉尔伯托·特奥多罗(右)在签署仪式上交换了协议文本。(2026年11月15日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/837283f1-cfa8-4427-8ae8-678fceaff8de_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：在第49届东南亚国家联盟会议期间，澳大利亚与菲律宾签署了国防合作安排。澳大利亚总理安东尼·阿尔巴尼斯(中)在场见证，澳大利亚驻菲律宾大使马克·因内斯-布朗(左)与菲律宾国防部长吉尔伯托·特奥多罗(右)在签署仪式上交换了协议文本。(2026年11月15日)</em></p>
 
 菲律宾国防部长吉尔伯托·特奥多罗(Gilberto Teodoro Jr.)星期三(12月2日)将中国对菲律宾与澳大利亚最近签署防务合作协议的反应是一种“偏执”表现，强调这一合作有可能破坏北京怀有的某种图谋。
 
@@ -1878,11 +1976,13 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 
 標籤：印太、每日要闻
 
+
+---
 ### 金正恩首次对华国事访问，中朝各打什么算盘？
 
 *2026-12-01 20:57｜吴心欣*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F2ac7aef6-dd20-4527-c26d-08df3efe370f_cx0_cy6_cw0_w250_r1_s.jpg&q=75"></div><p align="center"><em>中国北京一家餐馆的电视上播放的新闻画面：中国国家主席习近平及其夫人彭丽媛与朝鲜领导人金正恩及其夫人李雪主合影留念。(2026年12月1日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/2ac7aef6-dd20-4527-c26d-08df3efe370f_cx0_cy6_cw0_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中国北京一家餐馆的电视上播放的新闻画面：中国国家主席习近平及其夫人彭丽媛与朝鲜领导人金正恩及其夫人李雪主合影留念。(2026年12月1日)</em></p>
 
 中国国家主席习近平星期二(12月1日)欢迎朝鲜领导人金正恩访问北京。这是金正恩首次对中国进行国事访问。分析人士认为，此次会晤凸显了中朝之间日益紧密的关系和朝鲜试图在中俄两大国间取得平衡的努力。
 
@@ -1934,13 +2034,15 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 
 標籤：印太、美国、中国、每日要闻
 
+
+---
 ### 金正恩会晤习近平，是否谈及朝鲜无核化受关注
 
 *2026-12-01 14:31｜郑裕文*
 
 朝鲜领导人金正恩(Kim Jong Un)星期二(12月1日)在北京与中国国家主席习近平举行会谈，外界关注双方是否谈及朝鲜无核化问题以及美国朝鲜领导人会晤安排，中国外交部对此没有做出正面回复。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F662d2002-0c12-4b65-0fa8-08df3f223b28_cx0_cy3_cw0_w250_r1_s.jpg&q=75"></div><p align="center"><em>在韩国首尔火车站一个电视屏幕上的画面显示，中国国家主席习近平与朝鲜领导人金正恩在北京人民大会堂合影。(2026年12月1日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/662d2002-0c12-4b65-0fa8-08df3f223b28_cx0_cy3_cw0_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>在韩国首尔火车站一个电视屏幕上的画面显示，中国国家主席习近平与朝鲜领导人金正恩在北京人民大会堂合影。(2026年12月1日)</em></p>
 
 朝鲜领导人金正恩星期二(12月1日)在北京与中国国家主席习近平举行会谈，外界关注双方是否谈及朝鲜无核化问题以及美国朝鲜领导人会晤安排，中国外交部对此没有做出正面回复。
 
@@ -1976,11 +2078,13 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 
 標籤：印太、经济·金融·贸易、中国、军事、朝鲜半岛局势、每日要闻
 
+
+---
 ### 金正恩将对中国进行国事访问，专家：习近平或在G20峰会上向特朗普传话
 
 *2026-11-30 21:18｜林枫*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Ffa071e90-8c64-4521-c24e-08df3efe370f_cx0_cy5_cw0_w250_r1_s.jpg&q=75"></div><p align="center"><em>资料照片：在结束对朝鲜平壤的国事访问后举行的送行仪式上，朝鲜领导人金正恩及其夫人李雪主与中国国家主席习近平及其夫人彭丽媛并肩而行。(2026年6月9日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/fa071e90-8c64-4521-c24e-08df3efe370f_cx0_cy5_cw0_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：在结束对朝鲜平壤的国事访问后举行的送行仪式上，朝鲜领导人金正恩及其夫人李雪主与中国国家主席习近平及其夫人彭丽媛并肩而行。(2026年6月9日)</em></p>
 
 朝鲜和中国星期一(11月30日)宣布，应中国国家主席习近平邀请，朝鲜领导人金正恩将首次对中国进行国事访问。此次访问距离美国迈阿密二十国集团(G20)峰会约两个星期。受访专家认为，习近平可能借此了解金正恩对重启美朝对话的态度，并向美国总统唐纳德·特朗普(Donald Trump)转达平壤的立场。
 
@@ -2006,17 +2110,19 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 
 塞勒说，平壤多年来一直试图让其他国家“逐渐承认朝鲜成为核武国家是无可回避、不可逆转的现实”。”中国曾在2005年六方会谈中支持朝鲜半岛无核化。此次会谈后，北京是否会在通报中重申这一目标，将是观察中方如何回应平壤这一诉求的一个信号。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe79ff7e1-1d27-462b-47a7-08de3cb97958_cx19_cy22_cw16_w66_r5.jpg&q=75"></div><p align="center"><em>16x9 Image</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/e79ff7e1-1d27-462b-47a7-08de3cb97958_cx19_cy22_cw16_w66_r5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>16x9 Image</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fdcf35a5f-1895-41ae-a258-72ad17d111e2_cx5_cy14_cw96_w66_r5.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/dcf35a5f-1895-41ae-a258-72ad17d111e2_cx5_cy14_cw96_w66_r5.jpg?w=800&ssl=1&quality=75"></div>
 
 標籤：印太、中国、朝鲜半岛局势、每日要闻
 
+
+---
 ### 20国集团峰会领导人发表《多拉尔宣言》
 
 *2026-12-15 23:16｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F2751c197-97c5-447e-ba0a-6d7ecbdad006_cx0_cy8_cw0_w250_r1_s.jpg&q=75"></div><p align="center"><em>二十国集团(G20)领导人峰会在美国佛罗里达州迈阿密特朗普多拉尔国家度假中心举行。(2026年12月15日）</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/2751c197-97c5-447e-ba0a-6d7ecbdad006_cx0_cy8_cw0_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>二十国集团(G20)领导人峰会在美国佛罗里达州迈阿密特朗普多拉尔国家度假中心举行。(2026年12月15日）</em></p>
 
 在美国佛罗里达州迈阿密举行的20国集团(G20)领导人峰会星期二(12月15日)发布《多拉尔宣言》(Doral Declaration)。宣言反映了各国在为期两天的会议中讨论的供应链韧性、能源供应、超级智能等各项重要议题上达成的共识。
 
@@ -2050,23 +2156,27 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 
 標籤：经济·金融·贸易、G20峰会、全球议题、每日要闻、2026 G20 Miami Summit
 
+
+---
 ### 特朗普总统在迈阿密开启G20峰会，呼吁加强伙伴关系
 
 *2026-12-14 20:43｜美国之音*
 
 美国总统唐纳德·特朗普星期一(12月14日)在迈阿密为二十国集团(G20)峰会揭幕，并呼吁各国在这个对世界而言“充满非凡机遇与变革”的时代，建立更强大的伙伴关系。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6231406a-3c9e-4cd0-e6de-08df3f2283ee_w250_r1_s.jpg&q=75"></div><p align="center"><em>美国总统唐纳德·特朗普出席在佛罗里达州多拉尔特朗普国家多拉尔度假村举行的二十国集团领导人峰会首次全体会议。（2026年12月14日）</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/6231406a-3c9e-4cd0-e6de-08df3f2283ee_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统唐纳德·特朗普出席在佛罗里达州多拉尔特朗普国家多拉尔度假村举行的二十国集团领导人峰会首次全体会议。（2026年12月14日）</em></p>
 
 美国总统唐纳德·特朗普(Donald Trump)星期一(12月14日)在迈阿密为二十国集团(G20)峰会揭幕，并呼吁各国在这个对世界而言“充满非凡机遇与变革”的时代，建立更强大的伙伴关系。 特朗普说，G20领导人及高级官员将在他位于迈阿密附近的多拉尔(Doral)高尔夫俱乐部举行会晤，讨论包括贸易、战争与和平在内的多项议题，--并希望和平能成为讨论的核心。 特朗普在峰会上对G20领导人及其他国家代表说道，“凭借强有力的领导，我们能够取得非凡的成果，释放数以万亿美元计的经济增长，提高生活水平，并为我们所有人创造一个更美好的世界。” 特朗普说，如果各国能支持多元化的能源生产并削减官僚机构，全球繁荣水平将会提升。 特朗普为其经济政策的一项核心内容--关税--进行了辩护，称这正在“奖励”在美国经商。 他说，“在美国进行生产，就没有关税。但如果不在美国生产，就像其他国家多年来的做法那样，就会面临惩罚，有时是相当沉重的惩罚。” 中国国家主席习近平呼吁促进全球经济增长，并警惕保护主义。 “保护主义保护不出新产业、新就业，也保护不出竞争力，”习近平说。“处理贸易不平衡的正确办法不是人为限制贸易往来，而是扩大互利合作，推动贸易向上平衡、向优发展。” 习近平在讲话中虽未点名美国，但其言论似乎意指华盛顿方面的贸易政策。2025年4月，特朗普在推出“对等”关税措施时曾为自己的做法辩护。他说：“关税保护我国抵御那些会给我们造成经济损害的国家。” 英国首相安迪·伯纳姆(Andy Burnham)敦促各国领导人结束乌克兰和中东地区的冲突，表示这些冲突正在推高物价。英国将于星期二接任G20轮值主席国。 “明年我们所能采取的、且掌握在自己手中的最重要举措，就是缓解全球各地的紧张局势，并下定新决心去终结冲突，尤其是在乌克兰和中东。” 伯纳姆说，“众所周知，这正在影响全球各地的物价，也影响着人们的生活水平。我们大家都在经历生活成本和经商成本的上涨。” 伯纳姆谴责俄罗斯对乌克兰的“非法入侵”，并要求俄罗斯总统弗拉基米尔·普京（Vladmir Putin）结束入侵。 “有个人现在就能结束这场杀戮，并实现永久停火，那就是普京总统，”他说，“在这场战争中，没有人是赢家……俄罗斯也不例外。” 通过视频连线参加峰会的普京提出，若要达成和平协议，乌克兰当局“必须确认其合法性”。 “若要达成和平协议，必须先确认乌克兰宪法法院的合法性。若无此前提，既无法举行全民公投，也无法达成和平协议。” 特朗普在G20峰会上宣布，他已促成在圣诞假期期间在乌克兰 实施第三次停火 。他说，新的停火将涵盖12月24日至26日。特朗普星期五曾说，他已与普京达成一致，将在假日期间实施两次临时停火：第一次是从12月31日至1月2日，第二次是1月6日至1月8日。
 
 標籤：G20峰会、全球议题、美中峰会、每日要闻、2026 G20 Miami Summit
 
+
+---
 ### 联合国人权事务高级专员“人权日”警告：我们的权利正面临前所未有的挑战
 
 *2026-12-10 18:23｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F5c88f74b-2941-4478-0df3-08df3efe32e2_w250_r1_s.jpg&q=75"></div><p align="center"><em>菲律宾民众在菲律宾首都马尼拉举行集会，纪念“国际人权日”。(2026年12月10日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/5c88f74b-2941-4478-0df3-08df3efe32e2_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>菲律宾民众在菲律宾首都马尼拉举行集会，纪念“国际人权日”。(2026年12月10日)</em></p>
 
 2026年12月10日是《世界人权宣言》发表78周年纪念日，也是“国际人权日”。联合国人权事务高级专员在“人权日”警告，人权正面临前所未有的挑战。其他国家政府也在这一天警告人权正面临各种严峻挑战，他们呼吁所有人都应该参与捍卫人权。
 
@@ -2106,11 +2216,13 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 
 標籤：人权、全球议题、每日要闻
 
+
+---
 ### 2026年回顾：遇害记者人数减少，但全球新闻自由状况恶化，中国关押记者最多
 
 *2026-12-09 23:43｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Ff171ae6b-af90-4a3d-a0b6-5e3e71cb8974_cx0_cy5_cw0_w250_r1_s.jpg&q=75"></div><p align="center"><em>资料照片：在墨西哥坎佩切，独立报纸《Tribuna》的前新闻编辑室内散落着一些照片。该报已于两年前停刊。（2026年9月17日）</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/f171ae6b-af90-4a3d-a0b6-5e3e71cb8974_cx0_cy5_cw0_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：在墨西哥坎佩切，独立报纸《Tribuna》的前新闻编辑室内散落着一些照片。该报已于两年前停刊。（2026年9月17日）</em></p>
 
 国际媒体监督组织星期三(12月9日)警告说，尽管2026年被杀害或遭监禁的记者人数有所下降，但全球新闻自由状况出现恶化，其中，中东和拉丁美洲被列为对记者而言最危险的地区。 无国界记者(RSF)组织记录到全球共有35名新闻工作者被杀害，这是20年来最低数字，较前一年下降了49%。国际记者联盟(IFJ)则记录到24起死亡事件。 根据无国界记者的年度报告，13名新闻工作者在冲突区被打死，包括七人在加沙和黎巴嫩遇难。该报告说，有21名记者被杀害的方式通常与那些涉有组织犯罪人员有关。 国际记者联盟说，2025年全世界有128名记者被杀害，而无国界记者的最新报告说，2025年遇害记者人数为67人。两组织使用了不同的统计方法。 无国界记者形容死亡人数下降是“具有欺骗性的进步迹象”，其原因主要是冲突区的杀戮减少，特别是在加沙停火之后。 根据这份报告，35名被打死的记者中有18名在拉美遇害，其中墨西哥记录到九起死亡案例，使该国成为无国界记者统计的被杀记者最多的国家。 “新闻工作者没有遭到杀害，也不意味着新闻业没有走向死亡，”无国界记者组织秘书长柏儒廷(Thibaut Bruttin) 对美联社(The Associated Press)表示，“新闻自由的劫掠者已经改变了手法。” 威胁不断加大
 
@@ -2118,37 +2230,43 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 
 標籤：人权、中国、全球议题、新闻自由、每日要闻
 
+
+---
 ### 北约外长会晤讨论如何防止俄乌战火蔓延至乌克兰境外
 
 *2026-12-03 02:00｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F5dee22eb-2335-4e0b-c291-08df3efe370f_tv_b1_w250_r1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/5dee22eb-2335-4e0b-c291-08df3efe370f_tv_b1_w250_r1.jpg?w=800&ssl=1&quality=75"></div>
 
 北约各国外长周三在布鲁塞尔开会，讨论如何应对俄罗斯日益加剧的威胁。美国国务卿卢比奥警告，乌克兰战争有蔓延到其它国家的风险，波兰则敦促盟友趁还来得及，摧毁俄罗斯的导弹和无人机。
 
 標籤：每日视频新闻
 
+
+---
 ### COP31联合国气候峰会结束，未能达成协议
 
 *2026-11-23 22:07｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F07b770c2-6895-4e56-e4af-08df3f2283ee_w250_r1_s.jpg&q=75"></div><p align="center"><em>在土耳其安塔利亚举行的2026年联合国气候变化框架公约缔约方会议第31届会议(COP31)上，COP31主席穆拉特·库鲁姆(Murat Kurum)在闭幕全体会议上讲话。（2026年11月22日）</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/07b770c2-6895-4e56-e4af-08df3f2283ee_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>在土耳其安塔利亚举行的2026年联合国气候变化框架公约缔约方会议第31届会议(COP31)上，COP31主席穆拉特·库鲁姆(Murat Kurum)在闭幕全体会议上讲话。（2026年11月22日）</em></p>
 
 在土耳其举行的联合国气候谈判星期日(11月22日)结束，历时两个多星期的磋商未能达成协议；各国在化石燃料和气候融资等问题上未能克服严重分歧。 作为共同东道国的土耳其和澳大利亚提交了最终草案，但草案未明确提及化石燃料，遭到了欧盟及一些小岛国的拒绝。 爱尔兰气候部长达拉·奥布莱恩(Darragh O’Brien)代表欧盟发言时说，这份拟议协议“甚至未提及化石燃料”，“根本无法应对我们所面临的气候紧急状况”。 他说，“我们竟然会有一部完全未提及化石燃料的气候法案，这简直令人无法接受。” 据接受路透社采访的谈判代表透露，沙特阿拉伯是反对在相关表述中加入减少对石油、天然气和煤炭的依赖这些措辞的国家之一。 美国前副总统阿尔·戈尔(Al Gore)在他的气候现实项目(Climate Reality Project)组织星期日发布的一份声明中也谴责这一结果。 戈尔在声明中说：“COP31(缔约方会议第31届会议)的失败令人愤慨——少数几个石油国家竟然拥有否决权，能够阻止在任何议题中提及化石燃料，这令人愤慨。” 戈尔呼吁对联合国气候谈判进程进行重大改革，并指出大多数参与国都支持采取更有力的行动。 在美国总统唐纳德·特朗普(Donald Trump)退出《巴黎气候协定》并着手退出联合国气候条约之后，美国未向COP31派出官方代表团。但由美国各州及地方领导人组成的一个联盟以非官方身份出席了会议。 美国政府一直主张，国际气候协定给美国施加了不公平的财政和经济负担，同时却未能让其他主要排放方承担相应责任。特朗普总统将《巴黎气候协定》斥为“一项不公平、片面且坑人的协议”，并表示，“美国绝不会在自身工业遭受损害的同时，任由中国肆无忌惮地进行污染。” 在题为《在国际环境协定中将美国置于首位》的第14162号行政命令中，特朗普写道，多边气候协定“将美国纳税人的资金输送给了那些并不需要、也不应获得财政援助的国家，这不符合美国人民的利益。” 行政令进一步指示，美国未来签署的任何能源或环境协议“不得给美国造成不当或不公平的负担”，也不得阻碍美国经济增长。 近200个国家参加了此次会议；会议11月9日在安塔利亚(Antalya)开幕，持续时间超出了原定星期五结束的计划。 拟议文本须在近200个国家达成共识后才能获得通过。 此次失败标志着2009年哥本哈根峰会以来，各国首次未能在联合国年度气候大会上达成一项统领性的政治协议。 尽管谈判破裂，此前做出的国际气候承诺依然有效。 此次峰会11月9日在安塔利亚开幕，原定星期五结束，但谈判超出了预定时间，使其成为有记录以来持续时间最长的联合国气候峰会。
 
 標籤：美国、生态环境、欧洲、中东、联合国事务、全球议题、每日要闻
 
+
+---
 ### 美中俄三方会谈 特朗普总统：我们正在创造历史，许多议题待讨论
 
 *2026-11-19 10:01｜郑裕文*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fbf7cf596-8e03-41ea-0bd2-08df3efe32e2_w250_r1_s.jpg&q=75"></div><p align="center"><em>美国总统唐纳德·特朗普与中国国家主席习近平和俄罗斯总统弗拉基米尔·普京在深圳展开三方会谈前合影。(2026年11月19日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/bf7cf596-8e03-41ea-0bd2-08df3efe32e2_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统唐纳德·特朗普与中国国家主席习近平和俄罗斯总统弗拉基米尔·普京在深圳展开三方会谈前合影。(2026年11月19日)</em></p>
 
 美中俄三方会谈星期四(11月19日)下午在深圳展开，美国总统唐纳德·特朗普(Donald Trump)在会上表示，这是三国首次进行的三方会议，“我们正在创造历史”。他说，三人有许多议题需要探讨，“看看我们能否达成什么。”
 
 中国时间星期四下午4点26分，特朗普总统，中国国家主席习近平与俄罗斯总统弗拉基米尔·普京(Vladimir Putin)在一个蓝色背景前的讲台上拍照，背景以三种语言写着“中俄美元首深圳会晤”，两侧摆放着旗帜。三位领导人在拍照后进入会谈大厅，围坐在一张大圆桌旁，轮流发表开场致辞，正式展开三方会谈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F887c3744-a6e4-4b81-c138-08df3efe370f_w250_r1_s.jpg&q=75"></div><p align="center"><em>美国总统唐纳德·特朗普(右)、中国国家主席习近平(中)和俄罗斯总统弗拉基米尔·普京在深圳亚太经济合作组织峰会间隙举行三方会谈。(2026年11月19日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/887c3744-a6e4-4b81-c138-08df3efe370f_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统唐纳德·特朗普(右)、中国国家主席习近平(中)和俄罗斯总统弗拉基米尔·普京在深圳亚太经济合作组织峰会间隙举行三方会谈。(2026年11月19日)</em></p>
 
 根据白宫官方X账号“快速反应”(Rapid Response)发布的现场视频画面，特朗普总统在开幕致辞中说，“今天标志着我们三国之间的首次三方会议……能和你们在一起，我感到很荣幸，看看我们能否达成什么吧。”
 
@@ -2186,17 +2304,17 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 
 美国国会两党的众议员星期三对美国之音(VOA)说，他们希望这次会晤有助于结束乌克兰战争。对于北京能在多大程度上影响普京，议员们看法不一。有议员指出，中国购买俄罗斯能源，为莫斯科继续作战提供了资金；也有议员认为，普京迄今没有表现出让步的意愿，北京对他的影响十分有限。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F11197bb2-9bf1-43a9-82aa-f51447d13693_cx0_cy4_cw0_w100_r1.jpg&q=75"></div><p align="center"><em>在深圳市举行的亚太经济合作组织(APEC)峰会欢迎晚宴开始前，美国总统唐纳德·特朗普准备与俄罗斯总统弗拉基米尔·普京握手，中国国家主席习近平在一旁注视。(2026年11月18日)</em></p>
-
 標籤：美国、经济·金融·贸易、中国、军事、APEC峰会、全球议题、每日要闻
 
+
+---
 ### 联合国秘书长告诉VOA：如果美中俄能致力于实现无核化议程，那将是一项重大成就
 
 *2026-11-16 17:06｜利平*
 
 联合国秘书长安东尼奥·古特雷斯(Antonio Guterres)表示，支持美国总统唐纳德·特朗普(Donald Trump)的一项目标，即利用本星期与中国和俄罗斯领导人举行的一场罕见的三方峰会，推动这三个世界大国实现无核化。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fad8d9261-506b-40d7-c0c1-08df3efe370f_w250_r1_s.png&q=75"></div><p align="center"><em>联合国秘书长安东尼奥·古特雷斯在菲律宾马尼拉出席东盟-联合国峰会，回答美国之音记者的提问。（美国之音记者利平拍摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/ad8d9261-506b-40d7-c0c1-08df3efe370f_w250_r1_s.png?w=800&ssl=1&quality=75"></div><p align="center"><em>联合国秘书长安东尼奥·古特雷斯在菲律宾马尼拉出席东盟-联合国峰会，回答美国之音记者的提问。（美国之音记者利平拍摄）</em></p>
 
 联合国秘书长安东尼奥·古特雷斯(Antonio Guterres)表示，他支持美国总统唐纳德·特朗普(Donald Trump)的一项目标，即利用本星期与中国和俄罗斯领导人举行的一场罕见的三方峰会，推动这三个世界大国实现无核化。
 
@@ -2224,11 +2342,13 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 
 標籤：印太、军事、全球议题、每日要闻
 
+
+---
 ### 美国、乌克兰、俄罗斯在阿布扎比开启今年2月以来的首次三方会谈
 
 *2026-11-10 16:47｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F0cfac005-8c75-4e85-0ab6-08df3efe32e2_cx0_cy10_cw0_w250_r1_s.jpg&q=75"></div><p align="center"><em>由美国主导的乌克兰与俄罗斯谈判星期二(2026年11月10日)在阿布扎比展开。</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/0cfac005-8c75-4e85-0ab6-08df3efe32e2_cx0_cy10_cw0_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>由美国主导的乌克兰与俄罗斯谈判星期二(2026年11月10日)在阿布扎比展开。</em></p>
 
 来自俄罗斯、乌克兰和美国的代表团星期二(11月10日)在阿布扎比举行了自从今年2月以来的首次三方和平谈判。美国一名特使表示，过去几个星期与双方的接触已“缩小了分歧”。
 
@@ -2270,13 +2390,15 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 
 標籤：美国、欧洲、乌克兰局势、全球议题、每日要闻
 
+
+---
 ### G20外长会将在亚特兰大举行，聚焦航行自由、能源和粮食安全以及供应链风险等
 
 *2026-10-27 18:54｜美国之音*
 
 二十国集团(G20)外长会议将于本星期五(10月30)到星期六在美国佐治亚州的亚特兰大举行。美国国务院说，美国将与G20伙伴国共同应对导致全球经济冲击的地缘政治危机，包括航行自由、能源和粮食安全以及供应链面临的威胁。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe80fce12-42aa-4c50-a942-4e021c746a6d_w250_r1_s.jpg&q=75"></div><p align="center"><em>资料照片：2026年7月23日，国务卿卢比奥在结束东南亚国家联盟外长会议，离开菲律宾马尼拉时在挥手告别。</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/e80fce12-42aa-4c50-a942-4e021c746a6d_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：2026年7月23日，国务卿卢比奥在结束东南亚国家联盟外长会议，离开菲律宾马尼拉时在挥手告别。</em></p>
 
 二十国集团(G20)外长会议将于本星期五(10月30日)到星期六在美国佐治亚州的亚特兰大举行。美国国务院说，美国将与G20伙伴国共同应对导致全球经济冲击的地缘政治危机，包括航行自由、能源和粮食安全以及供应链面临的威胁。
 
@@ -2300,11 +2422,13 @@ G20由19个国家和两个区域组织组成。成员包括：阿根廷、澳大
 
 標籤：美国、全球议题、每日要闻
 
+
+---
 ### 一文看懂：中菲外交辞令升温，南中国海局势面临哪些风险？
 
 *2026-10-16 20:38｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F7c28be14-8fb9-4678-841c-279ba5f44584_cx0_cy10_cw0_w250_r1_s.jpg&q=75"></div><p align="center"><em>资料照片：2026年7月21日菲律宾总统小费迪南德·马科斯(右)召见中国驻菲律宾大使井泉(中)就7月20日中国海警与菲律宾海军在有争议的南中国海水域发生冲突，导致两名菲律宾士兵受伤一事进行会谈。</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/7c28be14-8fb9-4678-841c-279ba5f44584_cx0_cy10_cw0_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：2026年7月21日菲律宾总统小费迪南德·马科斯(右)召见中国驻菲律宾大使井泉(中)就7月20日中国海警与菲律宾海军在有争议的南中国海水域发生冲突，导致两名菲律宾士兵受伤一事进行会谈。</em></p>
 
 菲律宾总统小费迪南德·马科斯(Ferdinand Marcos Jr.)星期五(10月16日)表示，中国驻菲律宾大使井泉有关“中国若动用武力可能轻易获胜”的言论，听起来“很像一种威胁。”马科斯称，他将召见中国大使，要求对方进一步解释。
 
@@ -2326,7 +2450,7 @@ G20由19个国家和两个区域组织组成。成员包括：阿根廷、澳大
 
 2016年南中国海仲裁案否定了中国基于“历史性权利”提出的相关广泛海洋权利主张，但北京不接受该裁决。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F57034aee-689c-46ff-8e88-16a06bdd2519_w100_r1.jpg&q=75"></div><p align="center"><em>中国海军军人在永兴岛（西沙群岛的岛屿之一）巡逻（ 2016年1月29日）</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/57034aee-689c-46ff-8e88-16a06bdd2519_w100_r1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中国海军军人在永兴岛（西沙群岛的岛屿之一）巡逻（ 2016年1月29日）</em></p>
 
 对菲律宾而言，南中国海争端涉及的不只是领土与海域归属，还包括渔民活动、海上执法、资源开发，以及菲律宾能否在相关海域行使其所主张的主权权利和管辖权。
 
@@ -2338,7 +2462,7 @@ G20由19个国家和两个区域组织组成。成员包括：阿根廷、澳大
 
 10月8日，菲律宾方面称，中国海警船在仁爱礁(菲律宾称第二托马斯浅滩)附近阻挠菲方撤离一名生病的菲律宾军人，并使用高压水炮，导致撤离行动延误近10小时。病患最终经另一处汇合点撤离。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F742315e3-c3cc-4f4d-8fd8-7dac32d10fe2_w100_r1.jpg&q=75"></div><p align="center"><em>资料照：菲律宾国旗飘扬在菲律宾的“马德雷山”号军舰上。自1999年以来“马德雷山”号一直搁浅在有争议的第二托马斯浅滩(中国称仁爱礁，菲律宾称阿云津礁)中。(2014年3月29日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/742315e3-c3cc-4f4d-8fd8-7dac32d10fe2_w100_r1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照：菲律宾国旗飘扬在菲律宾的“马德雷山”号军舰上。自1999年以来“马德雷山”号一直搁浅在有争议的第二托马斯浅滩(中国称仁爱礁，菲律宾称阿云津礁)中。(2014年3月29日)</em></p>
 
 南中国海争端又起：中菲相互指责南中国海医疗救援事件
 
@@ -2358,11 +2482,13 @@ G20由19个国家和两个区域组织组成。成员包括：阿根廷、澳大
 
 標籤：美国、中国、全球议题、每日要闻
 
+
+---
 ### 泽连斯基宣布乌克兰不再遵守能源停火协议后，俄罗斯称炼油厂遇袭
 
 *2026-10-15 17:30｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F2fc9822e-a27f-4c9b-9603-751b0afa0c0c_cx0_cy9_cw0_w250_r1_s.jpg&q=75"></div><p align="center"><em>资料照片：2026年10月11日，基辅受到俄罗斯空袭，其间发生一次无人机爆炸。</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/2fc9822e-a27f-4c9b-9603-751b0afa0c0c_cx0_cy9_cw0_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：2026年10月11日，基辅受到俄罗斯空袭，其间发生一次无人机爆炸。</em></p>
 
 俄罗斯星期四(10月15日)报告称，乌克兰袭击了位于梁赞的一家炼油厂；此前数小时，乌克兰总统弗拉基米尔·泽连斯基(Volodymyr Zelenskyy)表示，乌克兰已“结束”针对能源设施的停火状态。
 
@@ -2386,11 +2512,13 @@ G20由19个国家和两个区域组织组成。成员包括：阿根廷、澳大
 
 標籤：欧洲、军事、乌克兰局势、全球议题、每日要闻
 
+
+---
 ### 美日第二次自由开放的印太对话，强调安全合作
 
 *2026-10-12 19:54｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fa539cb8d-2568-47db-7950-08df13bedfec_cx0_cy9_cw0_w250_r1_s.jpg&q=75"></div><p align="center"><em>美国国务院负责政治事务副国务卿艾莉森·胡克(Allison Hooker)和日本外务省外务审议官鲶博行(Namazu Hiroyuki)在东京会面。(2026年10月12日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/a539cb8d-2568-47db-7950-08df13bedfec_cx0_cy9_cw0_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国国务院负责政治事务副国务卿艾莉森·胡克(Allison Hooker)和日本外务省外务审议官鲶博行(Namazu Hiroyuki)在东京会面。(2026年10月12日)</em></p>
 
 美国国务院负责政治事务副国务卿艾莉森·胡克(Allison Hooker)星期一(10月12日)与日本外务省外务审议官鲶博行(Namazu Hiroyuki)在东京举行第二次美日“自由开放的印太(FOIP)对话”。
 
@@ -2404,7 +2532,7 @@ G20由19个国家和两个区域组织组成。成员包括：阿根廷、澳大
 
 高市早苗在出席联合国大会期间，也与唐纳德·特朗普(Donald Trump)总统举行会谈。她感谢特朗普对美日同盟展现出的“极其坚定的承诺”，并表示在“日益严峻的安全环境”下，包括亚洲地区的安全局势，美日高层会晤是一个向世界展示“我们同盟关系非常稳固”的契机。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe08f405b-4cfb-44e4-a5f3-4662064f5623_cx7_cy3_cw92_w100_r1.jpg&q=75"></div><p align="center"><em>美国总统唐纳德·特朗普在纽约举行的第81届联合国大会期间与日本首相高市早苗举行了会晤。(2026年9月22日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/e08f405b-4cfb-44e4-a5f3-4662064f5623_cx7_cy3_cw92_w100_r1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统唐纳德·特朗普在纽约举行的第81届联合国大会期间与日本首相高市早苗举行了会晤。(2026年9月22日)</em></p>
 
 特朗普与高市早苗举行双边会谈，彰显美日同盟的牢固关系
 
@@ -2412,11 +2540,13 @@ G20由19个国家和两个区域组织组成。成员包括：阿根廷、澳大
 
 標籤：印太、美国、全球议题、每日要闻
 
+
+---
 ### 国际货币基金组织：AI给全球经济带来增长，也给就业市场带来巨大冲击
 
 *2026-10-12 17:51｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6c8fc2f4-2b9e-40fc-a75a-e426a36bb790_cx0_cy7_cw0_w250_r1_s.jpg&q=75"></div><p align="center"><em>2026年10月12日，在泰国曼谷举行的国际货币基金组织和世界银行2026年年会上，国际货币基金组织总裁格奥尔基耶娃，手持一台平板电脑，上面显示着“IMF关于参与公民社会的指导说明”。</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/6c8fc2f4-2b9e-40fc-a75a-e426a36bb790_cx0_cy7_cw0_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年10月12日，在泰国曼谷举行的国际货币基金组织和世界银行2026年年会上，国际货币基金组织总裁格奥尔基耶娃，手持一台平板电脑，上面显示着“IMF关于参与公民社会的指导说明”。</em></p>
 
 国际货币基金组织(IMF)总裁克里斯塔利娜·格奥尔基耶娃(Kristalina Georgeieva)星期一(10月12日)表示，对人工智能(AI，特朗普政府称超级智能)基础设施的强劲投资将使全球经济增长保持在3%左右，尤其惠及为其提供基础设施等相关硬件的亚洲。
 
@@ -2454,21 +2584,25 @@ G20由19个国家和两个区域组织组成。成员包括：阿根廷、澳大
 
 標籤：经济·金融·贸易、全球议题、每日要闻
 
+
+---
 ### 南非法官纳维·皮莱获2026年诺贝尔和平奖
 
 *2026-10-10｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fda5c7728-9f59-4ced-7930-08df13bedfec_tv_b1_w250_r1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/da5c7728-9f59-4ced-7930-08df13bedfec_tv_b1_w250_r1.jpg?w=800&ssl=1&quality=75"></div>
 
 曾任联合国人权事务高级专员及国际法院法官的纳维·皮莱(Navi Pillay)10月9日获颁诺贝尔和平奖。挪威诺贝尔委员会赞扬了她在国际法领域的贡献。
 
 標籤：每日视频新闻
 
+
+---
 ### 卡岗、硖合宪三以镜像分子研究获诺贝尔化学奖
 
 *2026-10-07 17:43｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F96a8b01c-52bb-4993-8b28-b975d2f7f6fd_cx0_cy10_cw0_w250_r1_s.jpg&q=75"></div><p align="center"><em>诺贝尔化学奖委员会主席海纳·林克、瑞典皇家科学院秘书长艾伦·穆恩斯和诺贝尔化学奖委员会成员彼得·索姆法伊在瑞典斯德哥尔摩瑞典皇家科学院举行的2026年诺贝尔化学奖颁奖典礼上宣布今年获奖者——法国的亨利·卡岗和日本的硖合宪三。(2026年10月7日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/96a8b01c-52bb-4993-8b28-b975d2f7f6fd_cx0_cy10_cw0_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>诺贝尔化学奖委员会主席海纳·林克、瑞典皇家科学院秘书长艾伦·穆恩斯和诺贝尔化学奖委员会成员彼得·索姆法伊在瑞典斯德哥尔摩瑞典皇家科学院举行的2026年诺贝尔化学奖颁奖典礼上宣布今年获奖者——法国的亨利·卡岗和日本的硖合宪三。(2026年10月7日)</em></p>
 
 星期三(10月7日)科学家亨利·卡冈(Henri Kagan)和硖合宪三(Kenso Soai)以在理解镜像分子方面的工作荣获诺贝尔化学奖，这项研究对于开发处方药至关重要。 他们的研究涉及分子的对掌性，类似于同一个分子的左手和右手版本，它们可以具有不同的性质，因此在药物和农用化学品等领域有着本质上不同的用途。 科学家复制分子时，最终会得到等量的两种镜像分子，对于只需要一种分子进行研究的人来说，这是一个效率低下的结果。 诺贝尔委员会强调了卡岗在发现科学家可以创造出一种分子的更高比例的过程中所做的工作。 硖合宪三在卡岗的研究成果基础上，发现了一种增强单侧分子复制能力的方法。他的方法，即硖合反应，可以在几乎完全一侧产生单一镜像分子。 诺贝尔委员会在一份声明中说，“硖合反应被认为是迄今为止最优雅的化学实验之一。”
 
@@ -2476,11 +2610,13 @@ G20由19个国家和两个区域组织组成。成员包括：阿根廷、澳大
 
 標籤：欧洲、科技、全球议题、每日要闻
 
+
+---
 ### G20贸易部长会议将聚焦强迫劳动与产能过剩等议题
 
 *2026-09-28 18:28｜斯洋*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd389ee2a-e5a8-4e44-8757-bd93a4de78ca_w250_r1_s.jpg&q=75"></div><p align="center"><em>资料照片：美国贸易代表格里尔。(2026年9月2日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/d389ee2a-e5a8-4e44-8757-bd93a4de78ca_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：美国贸易代表格里尔。(2026年9月2日)</em></p>
 
 美国贸易代表办公室(USTR)表示，二十国集团(G20)贸易部长级会议定于星期二(9月29日)至星期四(10月1日)在美国威斯康辛州的密尔沃基市举行。美国贸易代表贾米森·格里尔(Jamieson Greer)将主持会议，与G20成员经济体代表就全球贸易体系面临的多项问题展开讨论。
 
@@ -2512,11 +2648,13 @@ USTR在5月19日公布的会议相关声明中表示，特朗普政府期待与G
 
 標籤：经济·金融·贸易、全球议题、每日要闻
 
+
+---
 ### 特习会前VOA专访共和党议员迪亚兹-巴拉特谈美中AI对话：“不信任，但要核实”
 
 *2026-09-23 20:28｜李逸华*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F01000000-0aff-0242-bde7-08dc448343e8_cx0_cy0_cw99_w250_r1_s.png&q=75"></div><p align="center"><em>美国国会共和党联邦众议员马里奥·迪亚兹-巴拉特2024年3月13日接受美国之音专访。</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/01000000-0aff-0242-bde7-08dc448343e8_cx0_cy0_cw99_w250_r1_s.png?w=800&ssl=1&quality=75"></div><p align="center"><em>美国国会共和党联邦众议员马里奥·迪亚兹-巴拉特2024年3月13日接受美国之音专访。</em></p>
 
 美国国会共和党联邦众议员马里奥·迪亚兹-巴拉特(Rep. Mario Diaz-Balart)星期二(9月22日)在接受美国之音(VOA)专访时表示，美国的外交政策必须以国家安全为核心，面对强大的中国，美中必须打交道。针对即将到来的美中元首峰会，他认为若能在人工智能(AI)领域取得突破将是重大成果，但对于与北京达成的任何协议都必须抱持“不信任、但要核实”的态度。
 
@@ -2566,17 +2704,19 @@ VOA： 让我们换个话题。我们都知道，中国国家主席习近平明�
 
 VOA： 议员先生，谢谢您。我们今天的访谈到这边就结束了。非常感谢您抽空接受美国之音采访。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8974277a-5338-43c9-a517-0a27599d205f_w66_r5.jpg&q=75"></div><p align="center"><em>16x9 Image</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/8974277a-5338-43c9-a517-0a27599d205f_w66_r5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>16x9 Image</em></p>
 
 標籤：美洲、国会报道、美中关系、美国之音专访、全球议题、美中峰会、每日要闻
 
+
+---
 ### 习近平缺席联大专赴华盛顿，北京凸显对美关系优先
 
 *2026-09-22 20:18｜林枫*
 
 当世界各国领导人本周齐聚纽约参加第81届联合国大会高级别周时，中国国家主席习近平将不会出席一般性辩论，而是前往华盛顿与美国总统特朗普举行峰会。中国政府星期二(9月22日)宣布，中国国家副主席韩正将代表中国赴纽约出席联大一般性辩论。 这一安排凸显出北京同时运作的两个外交层次：韩正在联合国继续宣传中国对多边主义、发展和全球治理的立场，而习近平本人则把最高层外交重心放在处理对北京最具战略影响的双边关系--美中关系。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe934398e-e2e9-4a82-8945-f3f96771b3c5_cx0_cy7_cw0_w250_r1_s.jpg&q=75"></div><p align="center"><em>第81届联合国大会(UNGA)在纽约联合国总部举行。(2026年9月22日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/e934398e-e2e9-4a82-8945-f3f96771b3c5_cx0_cy7_cw0_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>第81届联合国大会(UNGA)在纽约联合国总部举行。(2026年9月22日)</em></p>
 
 在世界各国领导人本周齐聚纽约参加第81届联合国大会高级别会议周时，中国国家主席习近平将不会出席一般性辩论，而是前往华盛顿与美国总统特朗普举行峰会。中国政府星期二(9月22日)宣布，中国国家副主席韩正将代表中国赴纽约出席联大一般性辩论。
 
@@ -2694,15 +2834,17 @@ VOA： 议员先生，谢谢您。我们今天的访谈到这边就结束了。�
 
 而当习近平必须决定本周到底要出现在哪里时，北京把最重要的关系放在了华盛顿。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe79ff7e1-1d27-462b-47a7-08de3cb97958_cx19_cy22_cw16_w66_r5.jpg&q=75"></div><p align="center"><em>16x9 Image</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/e79ff7e1-1d27-462b-47a7-08de3cb97958_cx19_cy22_cw16_w66_r5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>16x9 Image</em></p>
 
 標籤：中国、美中关系、联合国事务、全球议题、每日要闻
 
+
+---
 ### 特朗普总统在联合国大会演讲，重点表述伊朗、联合国改革和西半球问题
 
 *2026-09-22 18:54｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fd4608ede-00d5-477d-8358-9a2631aa869f_w250_r1_s.jpg&q=75"></div><p align="center"><em>唐纳德·特朗普总统在联合国总部举行的联合国大会上发表演讲。（2026年9月22日）</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/d4608ede-00d5-477d-8358-9a2631aa869f_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>唐纳德·特朗普总统在联合国总部举行的联合国大会上发表演讲。（2026年9月22日）</em></p>
 
 唐纳德·特朗普(Donald Trump)总统对世界领导人说，美国必须对伊朗采取行动，以阻止这个政权“疯狂地研发核炸弹”，并表示是他决定打击伊朗，而其他世界领导人仍然在犹豫不决。
 
@@ -2762,11 +2904,13 @@ VOA： 议员先生，谢谢您。我们今天的访谈到这边就结束了。�
 
 標籤：美国、联合国事务、全球议题、每日要闻
 
+
+---
 ### 特朗普总统与泽连斯基纽约会晤前夕，俄罗斯空袭乌克兰导致五人死亡
 
 *2026-09-22 17:02｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe0f2ae71-b3dc-4804-97df-0d209e0bc2a1_cx0_cy10_cw0_w250_r1_s.jpg&q=75"></div><p align="center"><em>资料照片：美国总统唐纳德·特朗普和乌克兰总统弗拉基米尔·泽连斯基在佛罗里达州棕榈滩海湖俱乐部会晤后举行联合记者会。(2025年12月28日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/e0f2ae71-b3dc-4804-97df-0d209e0bc2a1_cx0_cy10_cw0_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：美国总统唐纳德·特朗普和乌克兰总统弗拉基米尔·泽连斯基在佛罗里达州棕榈滩海湖俱乐部会晤后举行联合记者会。(2025年12月28日)</em></p>
 
 乌克兰官员星期二(9月22日)表示，俄罗斯使用导弹和无人机连夜轰炸乌克兰，造成五人死亡。与此同时，乌克兰总统弗拉基米尔·泽连斯基(Volodymyr Zelenskyy)准备在纽约联合国大会期间会见美国总统唐纳德·特朗普(Donald Trump)。 会谈定于星期二晚些时候在联合国大会的间隙举行。泽连斯基在社交媒体上表示，他向美国参议员们通报了他打算向特朗普提出的缓解紧张局势的建议。俄罗斯总统弗拉基米尔·普京(Vladimir Putin)不会出席。
 
@@ -2790,19 +2934,23 @@ VOA： 议员先生，谢谢您。我们今天的访谈到这边就结束了。�
 
 標籤：美国、欧洲、军事、全球议题、每日要闻
 
+
+---
 ### 特别报道：美国总统特朗普第81届联大演说(同声传译)
 
 *2026-09-22 13:40｜樊冬宁*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F35f417d1-c9ba-4f39-d448-08df13de69b6_w250_r1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/35f417d1-c9ba-4f39-d448-08df13de69b6_w250_r1.jpg?w=800&ssl=1&quality=75"></div>
 
 美中峰会前夕，特朗普总统第六度在联合国大会发表演说，美国之音全程直播加同声传译，并有记者从联合国总部发来现场观察与幕后花絮，聚焦特朗普总统如何阐述美国外交政策与“美国优先”理念、中国在联合国的角色以及台湾推动入联的进展。
 
+
+---
 ### 无国界记者组织：中国输出信息控制模式，意图塑造“世界好伙伴”形象
 
 *2026-09-21 13:29｜杨安*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F3379f899-3db8-4010-b2a8-de4a0115bfd4_cx19_cy0_cw80_w250_r1_s.jpg&q=75"></div><p align="center"><em>资料照片：在北京的中国中央电视台(CCTV)总部大楼，该大楼是中国官方电视网络CCTV及其海外分支机构CGTN的所在地。(2021年2月4日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/3379f899-3db8-4010-b2a8-de4a0115bfd4_cx19_cy0_cw80_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：在北京的中国中央电视台(CCTV)总部大楼，该大楼是中国官方电视网络CCTV及其海外分支机构CGTN的所在地。(2021年2月4日)</em></p>
 
 一份最新报告显示，中国领导人习近平2012年上台之后，不仅压制了国内的异议，将媒体作为国家的喉舌机器，更试图将这一套体系输出全球。报告指出，北京实施一项以“媒体外交”为核心的全球影响力战略，旨在放大其叙事，边缘化与中共政权利益相悖的信息。
 
@@ -2858,11 +3006,13 @@ VOA： 议员先生，谢谢您。我们今天的访谈到这边就结束了。�
 
 標籤：中国、全球议题、深度报道、每日要闻
 
+
+---
 ### 智能体优先追求自身目标后，OpenAI暂停其实验模型
 
 *2026-12-21 16:17｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F09bbf514-b112-403a-8a08-c561b4c37c5f_cx0_cy10_cw0_w250_r1_s.jpg&q=75"></div><p align="center"><em>资料照片: OpenAI标识。(2026年6月11日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/09bbf514-b112-403a-8a08-c561b4c37c5f_cx0_cy10_cw0_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片: OpenAI标识。(2026年6月11日)</em></p>
 
 OpenAI表示暂停一款内部实验性的超级智能(通常称人工智能或AI)模型，在此之前，一个智能体团队开始优先追求其自行设定的一系列目标并策划某种集体“婚礼”。
 
@@ -2894,11 +3044,13 @@ OpenAI表示，在该公司进行进一步调查和测试之前，暂停对EIM1�
 
 標籤：美国、经济·金融·贸易、科技、每日要闻
 
+
+---
 ### 美国国会两院顺利通过禁止进口中国汽车的法案
 
 *2026-12-17 22:57｜燕青*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fb7e79d37-520d-4d9e-9783-2142b7cd05d3_w250_r1_s.jpg&q=75"></div><p align="center"><em>资料照片：这张摄于2023年9月11日的资料照片显示，在位于中国江苏省苏州市太仓港的国际集装箱码头，比亚迪电动汽车正排队等待装船。</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/b7e79d37-520d-4d9e-9783-2142b7cd05d3_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：这张摄于2023年9月11日的资料照片显示，在位于中国江苏省苏州市太仓港的国际集装箱码头，比亚迪电动汽车正排队等待装船。</em></p>
 
 美国国会已经通过一项法案，禁止在未来至少15年内在美国生产或销售配备与中国、俄罗斯、伊朗或朝鲜有关的联网软件和硬件的汽车。
 
@@ -2942,11 +3094,13 @@ OpenAI表示，在该公司进行进一步调查和测试之前，暂停对EIM1�
 
 標籤：国会报道、经济·金融·贸易、美中经贸、每日要闻
 
+
+---
 ### 特习会后，中国称将与美国落实贸易休战延期，美方此前表示相信能达成延期
 
 *2026-12-17 15:04｜郑裕文*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F25022549-f13f-48b4-ba6b-08df13be5bb4_cx0_cy9_cw0_w250_r1_s.jpg&q=75"></div><p align="center"><em>资料照片：美国财政部长斯科特·贝森特(左一)、美国贸易代表杰米森·格里尔(左二)以及中国副总理何立峰(右一)2025年5月11日在日内瓦会面讨论美中贸易和关税问题。</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/25022549-f13f-48b4-ba6b-08df13be5bb4_cx0_cy9_cw0_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：美国财政部长斯科特·贝森特(左一)、美国贸易代表杰米森·格里尔(左二)以及中国副总理何立峰(右一)2025年5月11日在日内瓦会面讨论美中贸易和关税问题。</em></p>
 
 中国商务部星期四(12月17日)表示，将与美国加强沟通，落实贸易休战协议的延期。此前，美国总统唐纳德·特朗普(Donald Trump)表示，美中将延长贸易休战。美国贸易代表杰米森·格里尔(Jamieson Greer)也表示，相信美中能够达成休战协议的延期。但他更倾向于短暂的延期，以确保中国能遵守协议。
 
@@ -2970,7 +3124,7 @@ OpenAI表示，在该公司进行进一步调查和测试之前，暂停对EIM1�
 
 “由于此次休战期仅仅只有两个月，目前不是就新议题展开全面谈判的时机。我们关注的重点在于：在现有协议的执行上是否取得了进展？答案是肯定的。我们的核心目标依然是实现贸易平衡。”他说。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F27f2eea0-4f5d-4dc7-cb8e-08decd2a5d35_w100_r1.jpg&q=75"></div><p align="center"><em>资料照片：2026年7月22日，美国贸易代表格里尔出席参议院财政委员会听证会，就总统的2026年贸易政策议程作证。</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/27f2eea0-4f5d-4dc7-cb8e-08decd2a5d35_w100_r1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：2026年7月22日，美国贸易代表格里尔出席参议院财政委员会听证会，就总统的2026年贸易政策议程作证。</em></p>
 
 美国贸易代表：相信美中贸易休战能延期，但倾向短暂延期
 
@@ -2980,11 +3134,13 @@ OpenAI表示，在该公司进行进一步调查和测试之前，暂停对EIM1�
 
 標籤：美国、经济·金融·贸易、中国、美中经贸、美中峰会、每日要闻、2026 G20 Miami Summit
 
+
+---
 ### 特朗普向路透社透露特习会细节：愿与中国合作超级智能安全护栏，台湾没有太多提及
 
 *2026-12-17 12:46｜郑裕文*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fcda0e5c6-5826-4fad-f309-08df3efe22be_cx2_cy1_cw97_w250_r1_s.jpg&q=75"></div><p align="center"><em>美国总统唐纳德·特朗普在位于美国佛罗里达州多拉尔的“特朗普迈阿密多拉尔国家高尔夫俱乐部”设宴款待中国国家主席习近平并举行双边会谈。(2026年12月15日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/cda0e5c6-5826-4fad-f309-08df3efe22be_cx2_cy1_cw97_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统唐纳德·特朗普在位于美国佛罗里达州多拉尔的“特朗普迈阿密多拉尔国家高尔夫俱乐部”设宴款待中国国家主席习近平并举行双边会谈。(2026年12月15日)</em></p>
 
 美国总统唐纳德·特朗普(Donald Trump)接受路透社专访表示，他与中国国家主席习近平谈到了合作制定超级智能(通常称人工智能或AI)安全护栏。他还表示，与习近平并没有就台湾进行太多讨论。美国官员星期三(12月16日)对美国之音(VOA)表示，美国的对台政策和芯片出口政策均未改变。
 
@@ -3054,11 +3210,13 @@ OpenAI表示，在该公司进行进一步调查和测试之前，暂停对EIM1�
 
 標籤：美国、经济·金融·贸易、中国、军事、美中峰会、每日要闻、Donald Trump、Xi Jinping、2026 G20 Miami Summit、US-China
 
+
+---
 ### 英伟达芯片流入中国成焦点，美国商务部长参院听证将面临五大追问
 
 *2026-12-16 21:49｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F81e28a47-d8e0-4797-abaa-17b6769ef908_cx0_cy1_cw0_w250_r1_s.jpg&q=75"></div><p align="center"><em>2026年10月13日，美国商务部长霍华德·卢特尼克在阿拉斯加州瓦西拉市的一次竞选集会上发表讲话。(美联社照片)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/81e28a47-d8e0-4797-abaa-17b6769ef908_cx0_cy1_cw0_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年10月13日，美国商务部长霍华德·卢特尼克在阿拉斯加州瓦西拉市的一次竞选集会上发表讲话。(美联社照片)</em></p>
 
 星期四(12月17日)，美国商务部长霍华德·卢特尼克(Howard Lutnick)将在参议院银行委员会面临参议员们的质询，议题涉及其领导的商务部在“中国获取英伟达(Nvidia)高端超级智能芯片”一事中所扮演的角色。议员们想知道，卢特尼克领导下的商务部，是否采取足够措施阻止美国芯片巨头英伟达的高端芯片直接或通过第三国流入中国，从而充分保障了美国国家安全。
 
@@ -3142,11 +3300,13 @@ Megaspeed是英伟达相关丑闻的核心。自2024年起，该公司便因涉�
 
 標籤：美国、经济·金融·贸易、法律、科技、每日要闻
 
+
+---
 ### 美国贸易代表：相信美中贸易休战能延期，但倾向短暂延期
 
 *2026-12-15 19:34｜郑裕文*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F27f2eea0-4f5d-4dc7-cb8e-08decd2a5d35_w250_r1_s.jpg&q=75"></div><p align="center"><em>资料照片：2026年7月22日，美国贸易代表格里尔出席参议院财政委员会听证会，就总统的2026年贸易政策议程作证。</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/27f2eea0-4f5d-4dc7-cb8e-08decd2a5d35_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：2026年7月22日，美国贸易代表格里尔出席参议院财政委员会听证会，就总统的2026年贸易政策议程作证。</em></p>
 
 美国总统唐纳德·特朗普(Donald Trump)星期二(12月15日)将与中国国家主席习近平举行年内第四次会谈。美国贸易代表杰米森·格里尔(Jamieson Greer)表示，他相信美中两国能够达成贸易休战协议的延期。但他更倾向于短暂的延期，以确保中国能遵守协议条款。
 
@@ -3180,11 +3340,13 @@ Megaspeed是英伟达相关丑闻的核心。自2024年起，该公司便因涉�
 
 標籤：美国、经济·金融·贸易、中国、G20峰会、美中峰会、每日要闻、2026 G20 Miami Summit
 
+
+---
 ### G20峰会结束首日议程：聚焦贸易、战争与和平、超级智能
 
 *2026-12-15 14:20｜郑裕文*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F5f85a232-3433-4865-9a17-08df3efe2be5_w250_r1_s.jpg&q=75"></div><p align="center"><em>二十国集团领导人峰会结束首日议程后，美国总统唐纳德·特朗普、第一夫人梅拉尼娅·特朗普在佛罗里达州的海湖庄园宴请与会代表，并与中国国家主席习近平和其他领导人在晚宴前合影留念。(2026年12月14日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/5f85a232-3433-4865-9a17-08df3efe2be5_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>二十国集团领导人峰会结束首日议程后，美国总统唐纳德·特朗普、第一夫人梅拉尼娅·特朗普在佛罗里达州的海湖庄园宴请与会代表，并与中国国家主席习近平和其他领导人在晚宴前合影留念。(2026年12月14日)</em></p>
 
 二十国集团(G20)领袖峰会星期二(12月15日)继续第二天议程。星期一，各国领导人在峰会上就贸易、超级智能(通常称人工智能或AI)、乌克兰战争等议题进行公开全体讨论。东道主美国总统唐纳德·特朗普(Donald Trump)与越南和印度签署贸易协议，并就结束乌克兰战争表示，俄罗斯、乌克兰双边领导人都需要努力。
 
@@ -3238,11 +3400,13 @@ Megaspeed是英伟达相关丑闻的核心。自2024年起，该公司便因涉�
 
 標籤：美国、经济·金融·贸易、军事、G20峰会、每日要闻、2026 G20 Miami Summit、US China Summit
 
+
+---
 ### 共和党众议员致函美商务部长，要求调查中国金融科技公司百富环球
 
 *2026-12-14 22:21｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F601e4c14-1b43-494c-0dc9-08df3efe32e2_w250_r1_s.jpeg&q=75"></div><p align="center"><em>资料照片：美国国会大厦(2026年12月4日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/601e4c14-1b43-494c-0dc9-08df3efe32e2_w250_r1_s.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：美国国会大厦(2026年12月4日)</em></p>
 
 众议院中国问题特设委员会主席约翰·穆勒纳尔(John Moolenaar)与另外七名共和党众议员星期一(12月14日)致函美国商务部长霍华德·卢特尼克(Howard Lutnick)，要求对总部在中国的金融科技公司PAX Technology构成的国家安全风险展开调查。
 
@@ -3260,11 +3424,13 @@ PAX Technology的母公司是百富环球科技有限公司(PAX Global Technolog
 
 標籤：国会报道、经济·金融·贸易、科技、美中关系、美中经贸、每日要闻
 
+
+---
 ### 中国入世25年刚过，美国携手多国呼吁世界贸易组织提高透明度
 
 *2026-12-14 21:47｜郑裕文*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F6f47b877-bd97-404b-a341-b2524f7ef898_cx0_cy3_cw0_w250_r1_s.jpg&q=75"></div><p align="center"><em>资料照片：在日内瓦的世界贸易组织(WTO)总部标志。(2024年2月5日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/6f47b877-bd97-404b-a341-b2524f7ef898_cx0_cy3_cw0_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：在日内瓦的世界贸易组织(WTO)总部标志。(2024年2月5日)</em></p>
 
 美国贸易代表办公室星期一(12月14日)宣布，美国联合多国向世界贸易组织(WTO)提交了一份综合报告，说明该组织必须解决的具体问题，包括提高透明度以及改进成员间的通报制度。就在几天前，中国刚度过加入世贸届满25年的日子，中国的国家补贴、低价倾销和市场干预做法，再度受到各界关注和批评。
 
@@ -3296,13 +3462,15 @@ PAX Technology的母公司是百富环球科技有限公司(PAX Global Technolog
 
 標籤：美国、经济·金融·贸易、中国、每日要闻
 
+
+---
 ### 特朗普总统表示盼望与北京达成由中国炼油厂加工美国原油的协议
 
 *2026-12-14 18:20｜美国之音*
 
 唐纳德·特朗普总统星期一(12月14日)在20国集团峰会上说，他盼望着与中国达成协议，由美国把原油运往中国加工。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F649e7a7e-bbc4-4d00-88a4-bc0712c0763c_w250_r1_s.jpg&q=75"></div><p align="center"><em>美国总统唐纳德·特朗普在位于佛罗里达州迈阿密近郊多拉尔的特朗普多拉尔国家度假村(Trump National Doral resort)出席二十国集团领导人峰会首次全体会议。(2026年12月14日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/649e7a7e-bbc4-4d00-88a4-bc0712c0763c_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统唐纳德·特朗普在位于佛罗里达州迈阿密近郊多拉尔的特朗普多拉尔国家度假村(Trump National Doral resort)出席二十国集团领导人峰会首次全体会议。(2026年12月14日)</em></p>
 
 唐纳德·特朗普(Donald Trump)总统星期一(12月14日)在20国(G20)集团峰会上说，他盼望着与中国达成协议，由美国把原油运往中国加工。
 
@@ -3316,11 +3484,13 @@ PAX Technology的母公司是百富环球科技有限公司(PAX Global Technolog
 
 標籤：经济·金融·贸易、美中关系、G20峰会、美中经贸、美中峰会、每日要闻、2026 G20 Miami Summit
 
+
+---
 ### 中国芯片走私改道欧洲，欧盟告诉美国之音正与美国加强联系
 
 *2026-12-14 17:43｜李伯安*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F03b7609c-e7b4-43cf-93dc-cfdc6353bfe3_w250_r1_s.jpg&q=75"></div><p align="center"><em>资料照片：在法国巴黎大皇宫举行的“采用人工智能国际峰会”上出现的英伟达的标志。该峰会旨在探讨企业如何采用人工智能。(2026年12月4日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/03b7609c-e7b4-43cf-93dc-cfdc6353bfe3_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：在法国巴黎大皇宫举行的“采用人工智能国际峰会”上出现的英伟达的标志。该峰会旨在探讨企业如何采用人工智能。(2026年12月4日)</em></p>
 
 在美国加紧打击经东南亚向中国走私先进超级智能(通常称人工智能或AI)芯片的活动后，专家指出，走私者开始转向欧洲国家采购美国先进芯片，再经香港转运中国。专家担心，这可能使欧洲成为全球防止中国军方获取先进芯片努力中的薄弱环节。欧盟官员对美国之音表示，欧盟正就如何执行出口管制规定与成员国和美国保持密切联系。
 
@@ -3380,11 +3550,13 @@ PAX Technology的母公司是百富环球科技有限公司(PAX Global Technolog
 
 標籤：美国、经济·金融·贸易、欧洲、中国、科技、每日要闻
 
+
+---
 ### “释放繁荣，取得实效”：G20峰会开幕，主打经济议题
 
 *2026-12-14 14:11｜郑裕文*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Ff42c1782-39c5-4c8b-99fa-08df3efe2be5_cx0_cy9_cw0_w250_r1_s.jpg&q=75"></div><p align="center"><em>在佛罗里达州多拉尔的特朗普国家多拉尔度假村举行的G20峰会上，唐纳德·特朗普总统与其他领导人合影。(2026年12月14日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/f42c1782-39c5-4c8b-99fa-08df3efe2be5_cx0_cy9_cw0_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>在佛罗里达州多拉尔的特朗普国家多拉尔度假村举行的G20峰会上，唐纳德·特朗普总统与其他领导人合影。(2026年12月14日)</em></p>
 
 二十国集团(G20)领袖峰会星期一(12月14日)在美国佛罗里达州迈阿密揭幕，东道主美国总统唐纳德·特朗普(Donald Trump)为峰会设定了“释放繁荣，取得实效”(Unleashing Prosperity, Delivering Real Results)的主题，预计峰会将重点关注经济增长、提升竞争力和加强伙伴关系，是否能在更广泛的全球协议方面达成进展并发表联合公报值得关注。
 
@@ -3448,11 +3620,13 @@ PAX Technology的母公司是百富环球科技有限公司(PAX Global Technolog
 
 標籤：美国、经济·金融·贸易、中国、科技、G20峰会、每日要闻、美中关系、贸易、二十国集团峰会、2026 G20 Miami Summit
 
+
+---
 ### 万斯副总统在G20峰会前表示：“全球化时代已经终结”
 
 *2026-12-13 16:31｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F3b76d87a-2336-4250-906b-7042474c4aa2_w250_r1_s.jpg&q=75"></div><p align="center"><em>美国副总统JD万斯(JD Vance)在G20峰会召开前夕，于特朗普多拉尔迈阿密国家高尔夫度假村(Trump National Doral Miami)举行的“G20全球商业领袖峰会”上发表了讲话。(2026年12月12日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/3b76d87a-2336-4250-906b-7042474c4aa2_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国副总统JD万斯(JD Vance)在G20峰会召开前夕，于特朗普多拉尔迈阿密国家高尔夫度假村(Trump National Doral Miami)举行的“G20全球商业领袖峰会”上发表了讲话。(2026年12月12日)</em></p>
 
 美国副总统J.D.万斯(JD Vance)星期六(12月12日)在向一群“财富100强”企业高管发表演说时表示，“全球化时代已经终结！”
 
@@ -3494,11 +3668,13 @@ PAX Technology的母公司是百富环球科技有限公司(PAX Global Technolog
 
 標籤：美国、经济·金融·贸易、G20峰会、2026 G20 Miami Summit
 
+
+---
 ### 迈阿密特习会前瞻：AI与芯片角力僵局难突破
 
 *2026-12-13 12:46｜郑裕文*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F7efc5759-a014-4eb6-f017-08df3efe22be_w250_r1_s.jpg&q=75"></div><p align="center"><em>资料照片：美国总统唐纳德·特朗普抵达中国深圳，中国国家主席习近平前往机场迎接。(2026年11月18日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/7efc5759-a014-4eb6-f017-08df3efe22be_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：美国总统唐纳德·特朗普抵达中国深圳，中国国家主席习近平前往机场迎接。(2026年11月18日)</em></p>
 
 美国总统唐纳德·特朗普(Donald Trump)将在迈阿密举行的二十国集团(G20)峰会间隙与中国国家主席习近平举行会谈，超级智能(通常称人工智能或AI)和先进芯片预计将成焦点之一。会谈前许多专家表示，美中可能寻求管控风险，但在如何监管、是否限制技术发展和芯片出口等问题上仍存在分歧，峰会不太可能达成任何协议或重大突破。
 
@@ -3568,11 +3744,13 @@ Anthropic首席执行官达里奥·阿莫迪(Dario Amodei)最近表示，只有�
 
 標籤：美国、经济·金融·贸易、中国、科技、美中关系、编辑推荐、G20峰会、美中峰会、每日要闻、20国集团
 
+
+---
 ### 特朗普称美中将延长贸易休战，北京尚未确认；迈阿密特习会能否化解经贸分歧？
 
 *2026-12-11 21:39｜林枫*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fffbf3ba3-a358-49d6-c106-08df3efe370f_cx0_cy3_cw0_w250_r1_s.jpg&q=75"></div><p align="center"><em>唐纳德·特朗普总统和中国国家主席习近平抵达中国深圳市的深圳国际交流中心，出席亚太经合组织(APEC)经济领导人会议的欢迎晚宴。(2026年11月18日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/ffbf3ba3-a358-49d6-c106-08df3efe370f_cx0_cy3_cw0_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>唐纳德·特朗普总统和中国国家主席习近平抵达中国深圳市的深圳国际交流中心，出席亚太经合组织(APEC)经济领导人会议的欢迎晚宴。(2026年11月18日)</em></p>
 
 唐纳德·特朗普(Donald Trump)总统表示，美国和中国将延长贸易休战。中国外交部星期五(12月11日)证实，中国国家主席习近平将前来美国佛罗里达州出席二十国集团(G20)峰会，但没有确认双方已就延期达成协议。两大经济体的贸易休战即将在明年1月10日到期，休战能否延长、延长多久以及附带哪些条件，都还有待双方敲定。
 
@@ -3634,15 +3812,17 @@ Anthropic首席执行官达里奥·阿莫迪(Dario Amodei)最近表示，只有�
 
 “我觉得，局面很快就会变得非常混乱，”雷希特沙芬说。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe79ff7e1-1d27-462b-47a7-08de3cb97958_cx19_cy22_cw16_w66_r5.jpg&q=75"></div><p align="center"><em>16x9 Image</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/e79ff7e1-1d27-462b-47a7-08de3cb97958_cx19_cy22_cw16_w66_r5.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>16x9 Image</em></p>
 
 標籤：经济·金融·贸易、美中关系、编辑推荐、G20峰会、美中经贸、美中峰会、每日要闻、美中贸易休战、2026 G20 Miami Summit
 
+
+---
 ### G20峰会前瞻：谁是座上宾？谁被拒门外？
 
 *2026-12-11 19:28｜斯洋*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F2160cfea-96dc-4865-f291-08df3efe22be_w250_r1_s.jpg&q=75"></div><p align="center"><em>资料照片：在佛罗里达州多拉尔德特朗普国家多拉尔高尔夫俱乐部，2026年二十国集团领导人峰会将在此举行。(2023年10月20日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/2160cfea-96dc-4865-f291-08df3efe22be_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：在佛罗里达州多拉尔德特朗普国家多拉尔高尔夫俱乐部，2026年二十国集团领导人峰会将在此举行。(2023年10月20日)</em></p>
 
 唐纳德·特朗普(Donald Trump)将于12月14日至15日在美国佛罗里达州迈阿密接待来自二十国集团(G20)国家的领导人。今年的出席与缺席名单打破了几项历史惯例，这样的安排背后有何政治与外交考量，引发许多讨论。
 
@@ -3716,7 +3896,7 @@ Anthropic首席执行官达里奥·阿莫迪(Dario Amodei)最近表示，只有�
 
 12月初，联合国秘书长发言人斯特凡纳·迪雅里克(Stéphane Dujarric)在一个简报会上被问到联合国是否被邀请参加本次G20峰会，他回答说，联合国并没有受到邀请。如果被邀请，一定会前往参加。他还表示，联合国曾经多次参与G20的峰会。不过，他又补充说，联合国已经与G20峰会2027年的东道主国英国就峰会事宜进行讨论。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F11764a24-bfe6-4dbe-10f5-08df3f223b28_w250_r1_s.png&q=75"></div><p align="center"><em>美主办G20峰会，谁未获邀请？</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/11764a24-bfe6-4dbe-10f5-08df3f223b28_w250_r1_s.png?w=800&ssl=1&quality=75"></div><p align="center"><em>美主办G20峰会，谁未获邀请？</em></p>
 
 美国也没有邀请国际货币基金组织(IMF)裁克里斯塔利娜·格奥尔基耶娃(Kristalina Georgieva)和世界银行(the World Bank)行长阿贾伊·班加(Ajay Banga)。IMF总裁和世界银行行长通常出席G20领导人峰会。格奥尔基耶娃自2019年上任以来出席了每一届G20领导人峰会，而世界银行行长班加自2023年上任以来也出席了全部三届峰会。
 
@@ -3726,11 +3906,13 @@ Anthropic首席执行官达里奥·阿莫迪(Dario Amodei)最近表示，只有�
 
 標籤：美国、经济·金融·贸易、G20峰会、每日要闻、2026 G20 Miami Summit
 
+
+---
 ### 入世25年中国变身世贸规则制定者 过剩产能、低价倾销冲击全球
 
 *2026-12-11 14:45｜杨安*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Ffe191e38-98a0-4c4b-aaf2-4c48eab3da62_w250_r1_s.jpg&q=75"></div><p align="center"><em>资料照片：一艘停靠在中国山东省青岛港的集装箱船。(2025年3月4日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/fe191e38-98a0-4c4b-aaf2-4c48eab3da62_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：一艘停靠在中国山东省青岛港的集装箱船。(2025年3月4日)</em></p>
 
 星期五(12月11日)是中国加入世界贸易组织(WTO)届满25年的日子。2001年在中国加入时，西方相信融入国际经贸体系的中国，最终能与西方世界接轨。25年后的中国，已然从规则的接受者摇身一变成为制定者，甚至为国际经贸体系带来新的冲击。
 
@@ -3792,21 +3974,25 @@ Anthropic首席执行官达里奥·阿莫迪(Dario Amodei)最近表示，只有�
 
 標籤：经济·金融·贸易、中国、每日要闻
 
+
+---
 ### 中央司令部：美国的海上封锁切断了伊朗350亿美元的石油收入
 
 *2026-12-10 18:52｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F3f1f73ff-2c2b-4bbe-be93-e0b1404d3bd9_w250_r1_s.jpg&q=75"></div><p align="center"><em>资料照片：美国中央司令部司令、海军上将布拉德·库珀在美国国会山出席众议院军事委员会的一场工作会议，会议议题为“大中东及非洲地区的美国军事态势与国家安全挑战”。（2026年5月19日）</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/3f1f73ff-2c2b-4bbe-be93-e0b1404d3bd9_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>资料照片：美国中央司令部司令、海军上将布拉德·库珀在美国国会山出席众议院军事委员会的一场工作会议，会议议题为“大中东及非洲地区的美国军事态势与国家安全挑战”。（2026年5月19日）</em></p>
 
 美国在中东地区的最高军事指挥官星期四(12月10日)说，美国对伊朗实施的海上封锁已导致伊朗军方损失了350多亿美元的收入，较10月份报告的250亿美元有大幅增加。 布拉德·库珀(Brad Cooper)海军上将说，伊朗正在筹备2027年的预算，其中石油收入为“零”；此外，一家服务于伊朗伊斯兰革命卫队(IRGC)的国有银行已于两星期前倒闭；美国中央司令部(CENTCOM)仍在继续执行大约五个月前重新实施的封锁措施。 他在一份行动通报中说，“中央司令部正协助美国政府系统性地瓦解伊朗伊斯兰革命卫队资助恐怖主义、重建武器工厂以及补充军事力量的能力。” 他还说，美军已保护了4500多艘途经霍尔木兹海峡航线的船只，确保这些航线“没有水雷”；自夏天以来，美军还协助海湾国家出口了20多亿桶原油，“包括最近几星期创纪录的出口量”。 伊朗通过调解方向美国提出了七点建议，要求美国解除封锁，以换取伊朗重开霍尔木兹海峡，并就其核计划进行谈判。这个建议遭到美国的拒绝。 美国官员近几个星期说，在美国施压行动下，伊朗经济所承受的压力日益加剧，因此不必恢复对德黑兰的军事打击。 唐纳德·特朗普(Donald Trump)总统星期三拒绝从与伊朗的冲突中撤出美军。即将在1月初取得国会两院多数席位的民主党议员已提议停止为针对伊朗的进攻性行动提供资金。民主党议员说，与伊朗的冲突并未获得国会授权；白宫同时指出，美军目前并未参与实际的敌对行动。 特朗普总统在真相社交(Truth Social)上写道，“我们正处于赢得对伊朗这场战争的过程中，而民主党人却要求我们撤回军队、直接放弃，”“但我们不能这样做，因为伊朗绝不能拥有核武器，他们也不会拥有！” 另外，特朗普星期三暗示，有可能针对伊朗核设施发动新一轮打击。 他在一场庆祝光明节(Hanukkah)的活动上说，“我们彻底摧毁了伊朗的核计划。我们清除了他们的武器。我们还打击了一些之前被认为无法触及的设施。或许还有一个目标需要我们去处理：‘镐头’(Pickaxe)，‘镐头山’(Pickaxe Mountain)。” 伊朗领导人警告，针对其国家的新一轮袭击将引发严厉回应。 美国国务卿马尔科·卢比奥(Marco Rubio)星期三说，任何允许伊朗政权在国内进行铀浓缩活动的潜在协议，美国都无法接受。 他在年终记者会上对记者说，“我们不希望那些想要美国灭亡的国家具备浓缩铀的能力，”“如果他们确实需要民用核能，他们完全可以获得。而他们执意要进行铀浓缩，恰恰证明他们的企图远不止于民用核能。” 当被问及这是否意味着伊朗不得进行任何铀浓缩活动时，卢比奥说，“这是美国的一贯政策。” 国际原子能机构总干事拉斐尔·格罗西(Rafael Grossi)星期三说，伊朗外交部长阿巴斯·阿拉格奇(Abbas Araghchi)已经“很长时间”没有与他沟通了。 格罗西星期三在华盛顿特区举行的阿斯彭安全论坛(Aspen Security Forum)活动上说，“我们失去了对许多重要事项的掌控，首先就是高浓缩铀的库存--共计440公斤。这属于我们所称的‘直接使用’材料，意味着它可被用于研制核武器。” 国际原子能机构说，在2025年6月以色列与伊朗之间爆发的12天战争期间，这个机构失去了对伊朗浓缩核材料的追踪。 伊朗坚称其核计划是和平的，且用于民用目的。 伊朗总统马苏德·佩泽希齐扬(Masoud Pezeshkian)9月份在联合国说，“伊朗不接受核技术被少数几方垄断……我们明确表示，既不要核武器，也不应限制发展新的和平用途核技术。” 特朗普总统誓言阻止伊朗获取核武器，并断言，如果伊朗政权有机会，它早就已经动用核武器了。
 
 標籤：美国、经济·金融·贸易、中东、军事、每日要闻
 
+
+---
 ### 卢比奥告诉VOA：美国与伊朗人民“没有争端”，批评德黑兰的政策
 
 *2026-12-09 23:03｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F878fe033-c1aa-4ab9-862d-c35386550a6c_cx0_cy1_cw0_w250_r1_s.jpg&q=75"></div><p align="center"><em>美国国务卿马尔科·卢比奥在位于华盛顿特区的美国国务院举行的年终新闻发布会上向媒体发表讲话。(2026年12月9日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/878fe033-c1aa-4ab9-862d-c35386550a6c_cx0_cy1_cw0_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国国务卿马尔科·卢比奥在位于华盛顿特区的美国国务院举行的年终新闻发布会上向媒体发表讲话。(2026年12月9日)</em></p>
 
 美国国务卿马尔科·卢比奥(Marco Rubio)星期三对美国之音波斯语部表示，华盛顿“与伊朗人民没有争端”。他将伊朗人民与该国执政当局区分开来，并强调伊朗当局正试图破坏地区稳定。 卢比奥在美国国务院举行的年终记者会上回答美国之音提问时说：“我们支持伊朗人民。我们支持他们。我们与伊朗人民没有争端。”
 
@@ -3818,11 +4004,13 @@ Anthropic首席执行官达里奥·阿莫迪(Dario Amodei)最近表示，只有�
 
 標籤：美国、经济·金融·贸易、中东、军事、G20峰会、美中峰会
 
+
+---
 ### 美联储再次上调关键利率25个基点，并表示还可能加息
 
 *2026-12-09 22:39｜美国之音*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F4fbc145d-adc6-419a-109f-08df3f223b28_w250_r1_s.jpg&q=75"></div><p align="center"><em>美联储主席凯文·沃什宣布将利率上调0.25个百分点。(2026年12月9日)</em></p>
+<div align="center"><img src="https://i0.wp.com/gdb.voanews.com/4fbc145d-adc6-419a-109f-08df3f223b28_w250_r1_s.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美联储主席凯文·沃什宣布将利率上调0.25个百分点。(2026年12月9日)</em></p>
 
 美国联邦储备委员会星期三(12月9日)宣布今年第二次加息，并暗示2027年可能还会进一步加息。在此之前，美国总统唐纳德·特朗普(Donald Trump)曾敦促美联储理事会降息。
 

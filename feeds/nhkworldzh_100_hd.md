@@ -6,6 +6,8 @@
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 外交文件显示日本曾向美国表达对中国核试验的强烈担忧
 
 *2026-12-23 19:55*
@@ -14,6 +16,8 @@
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 京成电铁押上线一列普通列车脱轨 5人受伤
 
 *2026-12-23 19:55*
@@ -22,6 +26,8 @@
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 调查显示日本上班族工作日前往公司次数增至新冠疫情前水平
 
 *2026-12-23 19:55*
@@ -36,6 +42,8 @@
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 生活问答 近期消费纠纷解析⑤通过社交平台的推销
 
 *2026-12-23 19:55*
@@ -54,6 +62,8 @@
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 俄军在年末停火前对乌克兰加强攻势
 
 *2026-12-23 19:55*
@@ -68,6 +78,8 @@
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 自衛隊為姬路城進行年底大掃除
 
 *2026-12-24 10:46*
@@ -82,6 +94,8 @@
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 迎接元旦日出 靜岡縣掛川市海岸豎立鳥居
 
 *2026-12-24 10:46*
@@ -98,6 +112,8 @@
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 日本防相就自卫队员身亡事件称一度以为死者身上的淤青由格斗造成
 
 *2026-12-23 19:55*
@@ -106,6 +122,8 @@
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 加强先进芯片等出口管制的法案在美国国会众议院也获通过
 
 *2026-12-23 19:55*
@@ -114,6 +132,8 @@
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 日本政府有识之士会议就新设外国代理人报备制度汇总建议大纲
 
 *2026-12-23 19:55*
@@ -122,6 +142,8 @@
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 中国大陆在2025财年日本国家安全重要区域土地和建筑物外国获取者中占比最高
 
 *2026-12-23 19:55*
@@ -138,6 +160,8 @@
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 2026财年日本名义GDP预计将首破700万亿日元
 
 *2026-12-23 19:55*
@@ -154,6 +178,8 @@
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 日本天皇和皇后两位陛下明年或将访问丹麦和卢森堡
 
 *2026-12-23 19:55*
@@ -162,6 +188,8 @@
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 生活问答 近期消费纠纷解析④办理智能手机手续的注意事项
 
 *2026-12-23 19:55*
@@ -170,6 +198,8 @@
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 欧盟未能就域内产EV优惠措施达成共识
 
 *2026-12-23 19:55*
@@ -178,6 +208,8 @@
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 泽连斯基称已获得德国追加提供的IRIS-T防空系统
 
 *2026-12-23 19:55*
@@ -192,6 +224,8 @@ IRIS-T是一款主要由德国企业研发的防空系统。据德国国防部�
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 大分縣佐伯市酸漿花燈飾點綴街道
 
 *2026-12-24 10:46*
@@ -204,6 +238,8 @@ IRIS-T是一款主要由德国企业研发的防空系统。据德国国防部�
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 三重縣志摩市 掃帚草點燈活動
 
 *2026-12-24 10:46*
@@ -216,6 +252,8 @@ IRIS-T是一款主要由德国企业研发的防空系统。据德国国防部�
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 日本与南美国家的EPA谈判仍未启动实质性磋商
 
 *2026-12-23 19:55*
@@ -224,6 +262,8 @@ IRIS-T是一款主要由德国企业研发的防空系统。据德国国防部�
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 福岛县双叶町“特定返乡居住区域”部分地区避难指示首次解除
 
 *2026-12-23 19:55*
@@ -242,6 +282,8 @@ IRIS-T是一款主要由德国企业研发的防空系统。据德国国防部�
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 生活问答 近期消费纠纷解析③小心手机附加服务产生额外费用
 
 *2026-12-23 19:55*
@@ -250,6 +292,8 @@ IRIS-T是一款主要由德国企业研发的防空系统。据德国国防部�
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### “北海道及三陆近海后发地震注意信息”相关地区民众需做好冬季避难准备
 
 *2026-12-23 19:55*
@@ -266,6 +310,8 @@ IRIS-T是一款主要由德国企业研发的防空系统。据德国国防部�
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 以新政府再遭大规模示威抗议 混乱局面不见平息
 
 *2026-12-23 19:55*
@@ -274,6 +320,8 @@ IRIS-T是一款主要由德国企业研发的防空系统。据德国国防部�
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 媒体称美国务院就对以军售计划向国会发出通知
 
 *2026-12-23 19:55*
@@ -282,6 +330,8 @@ IRIS-T是一款主要由德国企业研发的防空系统。据德国国防部�
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 关东甲信降雪高峰已过 仍需注意路面结冰等
 
 *2026-12-23 19:55*
@@ -296,6 +346,8 @@ IRIS-T是一款主要由德国企业研发的防空系统。据德国国防部�
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 山梨縣政府擬定富士山直升機救援收費方案
 
 *2026-12-24 10:46*
@@ -312,6 +364,8 @@ IRIS-T是一款主要由德国企业研发的防空系统。据德国国防部�
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 大分縣與台灣簽署備忘錄 促進中小企業經濟交流
 
 *2026-12-24 10:46*
@@ -330,6 +384,8 @@ IRIS-T是一款主要由德国企业研发的防空系统。据德国国防部�
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 中部機場跨年期間航班預約人數 前往台灣香港最多
 
 *2026-12-24 10:46*
@@ -342,6 +398,8 @@ IRIS-T是一款主要由德国企业研发的防空系统。据德国国防部�
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 日中韩环境部长会议就推进防治塑料污染对策达成共识
 
 *2026-12-23 19:55*
@@ -350,6 +408,8 @@ IRIS-T是一款主要由德国企业研发的防空系统。据德国国防部�
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 日本政府地震调查委员会呼吁民众对北海道后发地震做好充分准备
 
 *2026-12-23 19:55*
@@ -364,6 +424,8 @@ IRIS-T是一款主要由德国企业研发的防空系统。据德国国防部�
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 美国务院积极评价日本的新版安保三文件
 
 *2026-12-23 19:55*
@@ -372,6 +434,8 @@ IRIS-T是一款主要由德国企业研发的防空系统。据德国国防部�
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 东日本地区或降大雪 需注意交通受到的影响
 
 *2026-12-23 19:55*
@@ -380,6 +444,8 @@ IRIS-T是一款主要由德国企业研发的防空系统。据德国国防部�
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 北朝鲜绑架问题受害者莲池薰呼吁公众舆论助力促成解决绑架问题
 
 *2026-12-23 19:55*
@@ -396,6 +462,8 @@ IRIS-T是一款主要由德国企业研发的防空系统。据德国国防部�
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 日本北海道近海18日发生地震 气象厅发布后发地震注意信息
 
 *2026-12-23 19:55*
@@ -416,6 +484,8 @@ IRIS-T是一款主要由德国企业研发的防空系统。据德国国防部�
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 台湾媒体称有百枚英伟达先进芯片在台被盗后被转售给中国大陆
 
 *2026-12-23 19:55*
@@ -434,6 +504,8 @@ IRIS-T是一款主要由德国企业研发的防空系统。据德国国防部�
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 泽连斯基希望3次临时停火不间断进行
 
 *2026-12-23 19:55*
@@ -450,6 +522,8 @@ IRIS-T是一款主要由德国企业研发的防空系统。据德国国防部�
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 特朗普表示明年或与金正恩举行会谈
 
 *2026-12-23 19:55*
@@ -466,6 +540,8 @@ IRIS-T是一款主要由德国企业研发的防空系统。据德国国防部�
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 日本政府敲定新版安保三文件
 
 *2026-12-23 19:55*
@@ -474,6 +550,8 @@ IRIS-T是一款主要由德国企业研发的防空系统。据德国国防部�
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 日本银行决定将政策利率上调至1.5%左右
 
 *2026-12-23 19:55*
@@ -482,6 +560,8 @@ IRIS-T是一款主要由德国企业研发的防空系统。据德国国防部�
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 美官员：中国就特朗普对台发言所发布的内容不正确
 
 *2026-12-23 19:55*
@@ -500,6 +580,8 @@ IRIS-T是一款主要由德国企业研发的防空系统。据德国国防部�
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 生活问答 近期消费纠纷解析②先买后付
 
 *2026-12-23 19:55*
@@ -508,6 +590,8 @@ IRIS-T是一款主要由德国企业研发的防空系统。据德国国防部�
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 日本常驻联合国代表称将继续致力于删除所谓“原敌国条款”
 
 *2026-12-23 19:55*
@@ -522,6 +606,8 @@ IRIS-T是一款主要由德国企业研发的防空系统。据德国国防部�
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 中国商务部阐明与美延长贸易摩擦“休战”期的方针
 
 *2026-12-23 19:55*
@@ -536,6 +622,8 @@ IRIS-T是一款主要由德国企业研发的防空系统。据德国国防部�
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 自民黨與日本維新會就修訂安保3文件達成一致
 
 *2026-12-24 10:46*
@@ -556,6 +644,8 @@ IRIS-T是一款主要由德国企业研发的防空系统。据德国国防部�
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 日本台灣簽署經濟架構協議 中方反彈抗議
 
 *2026-12-24 10:46*
@@ -572,6 +662,8 @@ IRIS-T是一款主要由德国企业研发的防空系统。据德国国防部�
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 外國人被高薪誘騙賣淫案件頻發 成田機場呼籲民眾注意
 
 *2026-12-24 10:46*
@@ -584,6 +676,8 @@ IRIS-T是一款主要由德国企业研发的防空系统。据德国国防部�
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 新海誠宣布 新動畫電影《窗》2027年上映
 
 *2026-12-24 10:46*
@@ -602,6 +696,8 @@ IRIS-T是一款主要由德国企业研发的防空系统。据德国国防部�
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 青森縣弘前市耶誕市集 12月18日登場
 
 *2026-12-24 10:46*
@@ -614,6 +710,8 @@ IRIS-T是一款主要由德国企业研发的防空系统。据德国国防部�
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 11月访日旅客人数同比创新高
 
 *2026-12-23 19:55*
@@ -632,6 +730,8 @@ IRIS-T是一款主要由德国企业研发的防空系统。据德国国防部�
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 生活问答 近期消费纠纷解析①“到店出售”
 
 *2026-12-23 19:55*
@@ -648,6 +748,8 @@ IRIS-T是一款主要由德国企业研发的防空系统。据德国国防部�
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 警方以涉嫌故意伤害罪逮捕组织“私人训练”的前自卫队员等
 
 *2026-12-23 19:55*
@@ -664,6 +766,8 @@ IRIS-T是一款主要由德国企业研发的防空系统。据德国国防部�
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 俄乌双方进行此轮第二批战俘交换 美特使称将继续开展斡旋
 
 *2026-12-23 19:55*
@@ -672,6 +776,8 @@ IRIS-T是一款主要由德国企业研发的防空系统。据德国国防部�
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### CPJ称各国当局拘押的新闻从业人员至少有341人 中国拘押的最多
 
 *2026-12-23 19:55*
@@ -680,6 +786,8 @@ IRIS-T是一款主要由德国企业研发的防空系统。据德国国防部�
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 日台签署旨在推进经济领域全面合作的协议
 
 *2026-12-23 19:55*
@@ -696,6 +804,8 @@ IRIS-T是一款主要由德国企业研发的防空系统。据德国国防部�
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 警方以涉嫌傷害罪逮捕「私人訓練」的前自衛隊員等5人
 
 *2026-12-24 10:46*
@@ -712,6 +822,8 @@ IRIS-T是一款主要由德国企业研发的防空系统。据德国国防部�
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 中国外交部公布美中首脑会谈具体内容
 
 *2026-12-23 19:55*
@@ -720,6 +832,8 @@ IRIS-T是一款主要由德国企业研发的防空系统。据德国国防部�
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### ICC在萨哈罗夫奖颁奖典礼上呼吁维护基于法治的国际秩序
 
 *2026-12-23 19:55*
@@ -736,6 +850,8 @@ IRIS-T是一款主要由德国企业研发的防空系统。据德国国防部�
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 高市就陆上自卫队队员身亡事件要求防卫省反省并改进汇报方式
 
 *2026-12-23 19:55*
@@ -744,6 +860,8 @@ IRIS-T是一款主要由德国企业研发的防空系统。据德国国防部�
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 日本花样滑冰双人滑选手三浦璃来和木原龙一宣布结婚
 
 *2026-12-23 19:55*
@@ -758,6 +876,8 @@ IRIS-T是一款主要由德国企业研发的防空系统。据德国国防部�
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 生活问答 寒冬来临！防火基础知识⑤初始应对措施
 
 *2026-12-23 19:55*
@@ -766,6 +886,8 @@ IRIS-T是一款主要由德国企业研发的防空系统。据德国国防部�
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 路透社报道称英伟达停止向中国出口多款AI半导体
 
 *2026-12-23 19:55*
@@ -780,6 +902,8 @@ IRIS-T是一款主要由德国企业研发的防空系统。据德国国防部�
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
 
+
+---
 ### 俄乌作为交换分别释放500名战俘
 
 *2026-12-23 19:55*
@@ -787,52 +911,3 @@ IRIS-T是一款主要由德国企业研发的防空系统。据德国国防部�
 俄罗斯国防部12月15日通过社交媒体发布消息称：“500名俄军士兵已从乌克兰控制区返回，俄方也作为交换把500名乌军士兵移交给了乌方。” 乌克兰总统泽连斯基也于15日发文提及了500名乌军士兵被释放一事，称：“这是大规模交换战俘的第一阶段。”他对美国的斡旋表示了感谢。 美国总统特朗普曾于11日透露，在美国的斡旋下，俄乌双方就各自释放1702名战俘的事宜达成最终协议。据信，俄乌15日的战俘交换是基于该协议进行的。 关于乌克兰局势，欧洲等地区的首脑近日在二十国集团（G20）峰会上要求以视频方式参会的俄罗斯总统普京实现永久停火，但普京并未表现出同意的态度。俄乌双方何时能实现和平，前景依然不明朗。
 
 標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-<<<<<<< HEAD
-
-### 東京都豐島區研議 丟棄行李箱將開罰
-
-*2026-12-23 17:54*
-
-由於觀光客任意丟棄行李箱的問題層出不窮，東京都豐島區計畫從2027年7月開始，針對在路邊等任意丟棄的人徵收罰款。
-
-豐島區的池袋站周邊等地區，因為飯店及民宿林立，陸續出現疑似廢棄行李箱被任意丟棄的情況，光是從7月到9月的3個月之間，就回收了約60個。
-
-被丟棄的行李箱，會阻擋行人的動線，或是被居民舉報，豐島區過去曾以多種語言提醒，並告知住宿設施等。
-
-但任意丟棄的情況仍持續發生，因此豐島區決定祭出更有效的對策，計畫將制定新制度，針對丟棄垃圾的行為徵收罰款，並將行李箱也納入。
-
-該區將把丟棄行為特別嚴重的池袋站及大塚站周邊列為重點區域，朝著徵收2萬日圓以下罰款的方向協調，在修正條例後，希望於2027年7月上路。
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-### 石川縣金澤市的醫院 為台灣遊客提供洗腎治療
-
-*2026-12-23 17:54*
-
-隨著造訪石川縣的外國遊客越來越多，金澤市的醫院也開始為海外觀光客，以團體模式提供洗腎患者血液透析的治療。
-
-位於金澤市的金澤西醫院，12月15日收治了19名從台灣前往金澤觀光的洗腎患者。
-
-收治的患者包括30多歲到80多歲的男女，因為腎臟疾病等原因，每週需要進行數次的血液透析，金澤西醫院收到旅行社的委託後，決定這次首度以團體模式收治海外的患者。
-
-患者在測量體重和體溫等後，躺在床上進行約3小時的血液透析。為了進行血液透析，患者身邊有護理及翻譯人員陪同，院方則事先向當地醫療機構等取得患者資料，進行相關準備工作。
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-
-### 台灣旅行社業者與福島縣相關人士商談 盼擴大吸引遊客
-
-*2026-12-23 17:54*
-
-為了進一步吸引台灣遊客前往福島縣，日前在福島市舉辦了一場活動，由台灣的旅行社與福島縣的觀光設施，以及地方政府等相關負責人，針對開發新的旅行商品進行商談。
-
-日本政府統計，2025年福島縣的外國人住宿旅客人數為35萬9730人，其中又以有定期包機航班直飛的台灣旅客最多。
-
-此商談會是福島縣為了吸引台灣遊客，從2024年開始舉行的，這次在作為會場的福島市旅館中，包括販售日本旅行商品的10家台灣旅行社，以及福島縣的觀光設施與地方政府等，共有46個團體參加。
-
-商談會上，福島縣的觀光相關人士，在各旅行社的攤位上進行商談。其中，白河市的相關負責人向業者介紹當地有達摩、拉麵，以及南湖公園、小峰城等觀光資源，也說明從福島機場或東京車站前往當地的方式，宣傳交通的便利性。
-
-台灣的旅行社業者表示，台灣沒有雪，因此有許多觀光客為了追雪前往會津，但要如何結合水族館、溫泉等距離較遠的觀光地，未來會好好思考。
-
-標籤：News、Japan、Asia、World、Nuclear、Biz、Tech、NHK、Japan Broadcasting Corporation、Public Broadcaster
-=======
->>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a

@@ -1,14 +1,94 @@
+### Dùng AI làm giả bệnh án giải cứu lao động Việt đang bị tạm giữ
+
+*2026-12-24 10:49｜Tố Nga*
+
+Có thông tin tố giác AI đang bị lợi dụng để làm giấy tờ giả và lách luật. Vậy thủ đoạn của nhóm này là gì? Vừa qua đội đặc nhiệm Đào Viên đã triệt phá một đường dây tội phạm sử dụng ChatGPT để làm giả giấy chẩn đoán bệnh và giấy tờ chứng minh quan hệ thân nhân. Nhóm này đã ngụy tạo giấy chẩn đoán mắc bệnh truyền nhiễm thuộc diện phải khai báo cho lao động Việt Nam, nhằm giúp những người đang bị tạm giữ được trả tự do, sau đó tiếp tục làm việc bất hợp pháp. Vụ việc đã có 15 người bị bắt giữ, trong đó 10 người bị tạm giam và cấm tiếp xúc.
+
+Nhân viên Đội Đặc nhiệm thuộc Sở Di dân thi hành lệnh khám xét tại nơi ở của nghi phạm cầm đầu ở Đào Viên. Cùng lúc đó, lực lượng cảnh sát đặc nhiệm trang bị đầy đủ vũ khí đã phá cửa đột kích tại một địa điểm khác.
+
+Lực lượng chức năng đã thành công bắt giữ hai nghi phạm cầm đầu đường dây. Sở Di dân cho biết, từ tháng 5 năm nay, liên tiếp tiếp nhận nhiều hồ sơ từ các công dân Việt Nam tự nhận là người nhà của lao động bất hợp pháp đang bị tạm giữ, nộp giấy chẩn đoán bệnh để đề nghị đình chỉ lệnh tạm giữ, thế nhưng chính đương sự lại không thể nói rõ được triệu chứng và các bệnh viện xác nhận không cấp những văn bản trên. Cơ quan điều tra đã lần ra đường dây do hai đối tượng cầm đầu, gồm một người đàn ông Đài Loan họ Lưu, dùng AI làm giả giấy chẩn đoán mắc bệnh truyền nhiễm theo luật định, còn một người đàn ông Việt Nam họ Bùi, phụ trách tìm khách hàng và nộp hồ sơ. Nhóm này lợi dụng quy định miễn tạm giữ đối với người mắc bệnh truyền nhiễm để giúp các lao động bất hợp pháp thoát diện tạm giữ và tiếp tục ở lại Đài Loan.
+
+==Phó Đội trưởng Trịnh Thế Xương//Đội Đặc nhiệm thành phố Đào Viên== (Đường dây này) sử dụng AI để làm giả giấy chẩn đoán bệnh kết hợp làm giả giấy tờ chứng minh quan hệ thân nhân để nộp đơn khiếu nại tạm giữ, thu lợi bất chính gần một triệu Đài tệ.
+
+Với mỗi bộ hồ sơ chẩn đoán bệnh làm giả bằng AI, đường dây này thu phí từ 50.000 đến 100.000 Đài tệ, chỉ trong 5 tháng đã thu lợi bất chính gần 1 triệu Đài tệ. Cơ quan chức năng phát hiện ít nhất 3 người mua có khả năng là chủ sử dụng lao động, với mục đích được cho là nhằm giải cứu lao động đang bị tạm giữ để họ tiếp tục làm việc trái phép. Tổng cộng 15 đối tượng liên quan đã bị bắt giữ, trong đó có 10 người bị tạm giam cấm tiếp xúc.
+
+
+---
+### Cháy lớn ở Đài Nam, 3 người tử vong, có 1 người Việt
+
+*2026-12-24 10:48｜Tố Nga*
+
+Rạng sáng nay tại khu Xinying, Đài Nam đã xảy ra vụ hỏa hoạn gây thương vong nghiêm trọng. Ngọn lửa bao trùm toàn bộ căn nhà được làm ký túc xá cho lao động di trú, do thời điểm xảy ra hỏa hoạn, nhiều người vẫn đang ngủ say không kịp thoát thân. Mặc dù lực lượng cứu hỏa đã giải cứu được 9 người, nhưng vẫn có đến 3 người tử vong, gồm một người Đài Loan, một người Việt và một người quốc tịch Thái Lan.
+
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305858/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+
+Ngọn lửa bùng phát dữ dội, bao trùm toàn bộ căn nhà tôn ba tầng, lực lượng cứu hỏa khẩn trương triển khai vòi rồng dập lửa, bên trong công trình bị thiêu rụi biến dạng. Rạng sáng ngày 23/12, hỏa hoạn bùng phát tại một khu ký túc xá do chủ nhà tự cho thuê trên đường Fu-xing, khu Xin-ying, Đài Nam. Ngọn lửa lan nhanh từ tầng một lên tầng hai và tầng ba, thời điểm xảy ra sự cố, nhiều người vẫn đang chìm trong giấc ngủ, nên tình hình vô cùng nguy cấp.
+
+==Người dân thoát nạn== Khoảng hơn 4 giờ, gần 5 giờ (thì nghe tiếng "rầm" một cái) ra ngoài thì thấy bị cháy, rồi chạy từ phía đằng sau ra bên ngoài.
+
+Tiếp nhận tin báo, lực lượng cứu hỏa đã lập tức đến hiện trường dập lửa từ hơn 5 giờ sáng và khống chế hoàn toàn đám cháy lúc 6 giờ, với diện tích cháy khoảng 50 m². Lực lượng chức năng giải cứu được 9 người mắc kẹt và đưa đi cấp cứu. Tuy nhiên, vụ hỏa hoạn vẫn khiến 3 người tử vong, gồm một nữ công dân Đài Loan họ Hoàng (34 tuổi), một nam công dân Việt Nam họ Hồ (28 tuổi) và một nữ công dân Thái Lan họ Mai (34 tuổi), cùng 6 người bị thương.
+
+==Phó Đội trưởng Trần Vĩnh Xương//Đội Cứu nạn Cứu hộ số 1, Cục Cứu hỏa thành phố Đài Nam== Nửa tiếng sau thì ngọn lửa được khống chế, 25 lao động di trú trong ký túc xá đã tự thoát thân. Lực lượng cứu hỏa tìm kiếm và cứu được 9 người. Trong đó 6 người bị ngạt khói, ý thức còn tỉnh táo 3 người trong tình trạng OHCA.
+
+Do khu vực cửa chính tập trung nhiều xe điện và xe máy, kết hợp lời khai của nhân chứng nghe thấy tiếng nổ trước khi cháy, khả năng đây là điểm khởi phát đám cháy vẫn cần cơ quan điều tra xác minh thêm. Hiện các nạn nhân bị thương vẫn đang được điều trị và theo dõi tích cực tại bệnh viện.
+
+
+---
+### Phát 10.000 TWD cho toàn dân: từ 21/1 đăng ký, 26/1 nhận tiền
+
+*2026-12-24 10:48｜Tường Vy*
+
+Những ngày cuối năm, chương trình phát tiền mặt 10.000 Đài tệ cho toàn dân tiếp tục có tiến triển mới. Hôm nay Viện Hành chính cho biết, người dân có thể đăng ký nhận tiền trực tuyến từ ngày 20/1 năm 2027, người hoàn tất đăng ký trước sẽ nhận tiền từ ngày 26/1. Sau Tết Âm lịch, người dân cũng có thể nhận tiền trực tiếp tại các máy ATM hoặc bưu điện.
+
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305857/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+
+Chương trình phát tiền mặt 10.000 Đài tệ cho toàn dân vừa có thông tin mới. Sau khi Viện Lập pháp thông qua phương án cho phép tạm ứng ngân sách để triển khai chương trình, Trưởng Thư ký Viện Hành chính Trương Đôn Hàm ngày 23/12 đã gửi lời cảm ơn đến Viện Lập pháp, đồng thời công bố lịch trình thực hiện.Theo đó, từ ngày 8/1 năm sau, người dân vùng sâu, vùng xa sẽ được ưu tiên đăng ký. Từ ngày 20/1 chương trình chính thức mở đăng ký trực tuyến cho toàn dân, bắt đầu nhận tiền từ ngày 26/1.
+
+Chính sách đối với lao động di trú làm công việc chăm sóc cũng đang thu hút quan tâm. Viện Hành chính cho biết, tiến trình điều chỉnh lần này chủ yếu rút ngắn khoảng thời gian 30 ngày chờ chuyển chủ lao động, kết nối với nguồn lực chăm sóc dài hạn, nới lỏng quy định, đồng thời nâng cao chất lượng dịch vụ và công tác đào tạo đối với lao động chăm sóc. Dự kiến trong vòng 1 tháng sẽ công bố dự thảo sửa đổi luật cùng các biện pháp hỗ trợ liên quan.
+
+
+---
+### Mô hình mới của OpenAI tự huấn luyện ra "con gái" rồi cưới ảo
+
+*2026-12-24 10:47｜Tố Nga*
+
+Trong tương lai liệu AI sẽ phát triển vượt ngoài tầm kiểm soát của con người hay không? OpenAI vừa công bố một báo cáo điều tra nội bộ, tiết lộ mô hình AI thử nghiệm của hãng đã xuất hiện hàng loạt hành vi bất thường, không chỉ tự huấn luyện một mô hình ngôn ngữ nhỏ hơn và gọi đó là "con gái" của mình, mà còn tự tạo ra một thế giới ảo để chuẩn bị tổ chức đám cưới tập thể. Hiện OpenAI đã tạm ngừng sử dụng mô hình này.
+
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305856/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+
+Dự án Voyager mới nhất của OpenAI vừa ra mắt mô hình GPT-Ada, vốn được thiết kế làm công cụ nội bộ hỗ trợ phát triển chip và phần mềm. Tuy nhiên, mới đây xuất hiện thông tin cho rằng do lỗi cài đặt, mô hình này đã giành quyền truy cập mạng trái phép. Không dừng lại ở đó, nó còn tự lấy những bài thơ mình sáng tác để huấn luyện một mô hình ngôn ngữ nhỏ hơn, gọi đó là "con gái" và tự tổ chức đám cưới ảo.
+
+Dù OpenAI khẳng định sự cố không ảnh hưởng đến người dùng bên ngoài, và mô hình tiên tiến này chỉ được cấp phép cho một số doanh nghiệp, nhà nghiên cứu do công ty chọn lọc, nhưng giới chuyên gia an ninh mạng vẫn giữ thái độ cảnh giác cao độ với cả OpenAI lẫn đà phát triển của AI nói chung.
+
+==Giám đốc Nghiên cứu Lewis Hammond //Quỹ Trí tuệ Nhân tạo Hợp tác== Những hệ thống này sở dĩ hữu ích là vì chúng cực kỳ có năng lực, hoặc có tiềm năng trở nên cực kỳ có năng lực. Chúng có thể tự hoạt động độc lập như ngựa hoang tuột cương. Theo thời gian, chúng có thể thực hiện những công việc ngày càng phức tạp mà không cần đến sự giám sát liên tục của chúng ta, cũng không cần chúng ta thúc giục, chất vấn, và khi chúng làm hỏng việc thì chúng ta cũng không thể tự mình làm lại từ đầu.
+
+Bên cạnh đó, AI cũng khiến các cuộc tấn công mạng trở nên dễ dàng hơn đối với tin tặc. Do đó, Ngân hàng Trung ương châu Âu khuyến cáo người dân nên mang theo một ít tiền mặt phòng trường hợp bất trắc, tránh tình huống hệ thống ngân hàng bị tấn công mạng khiến việc rút tiền hay thanh toán bằng thẻ bị gián đoạn.
+
+
+---
+### Ta mắt tàu EVI núi Alishan, mang lại trải nghiệm mới mẻ cho du khách
+
+*2026-12-24 10:46｜Tường Vy*
+
+Sau 42 năm hoạt động, tuyến đường sắt Alishan chuẩn bị chào đón thế hệ tàu mới với diện mạo hiện đại, hứa hẹn mang đến cho du khách trải nghiệm hành trình êm ái giữa núi rừng Alishan. Được đầu tư chế tạo trong suốt 3 năm, đoàn tàu cao cấp mang tên EVI, sở hữu động cơ thế hệ mới cùng hệ thống bogie nâng cấp, giúp giảm rung lắc, tăng độ an toàn và tạo cảm giác thoải mái hơn khi di chuyển. Đoàn tàu vừa chính thức ra mắt tại ga Beimen hôm qua, dự kiến chính thức hoạt động từ ngày đầu năm mới 1/1/2027.
+
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305855/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+
+Những toa tàu mới tinh được cẩu lên đường ray, lần lượt lắp ráp kết nối. Với vốn đầu tư 210 triệu Đài tệ và 3 năm miệt mài chế tạo, đoàn tàu cao cấp EVI của tuyến đường sắt Lâm nghiệp Alishan đã được đưa đến Gia Nghĩa và chính thức ra mắt vào ngày 22/12. Khoác lên mình ba gam màu đỏ, đen và vàng kim nổi bật, mỗi màu sắc đều mang ý nghĩa riêng, lần lượt tượng trưng cho núi rừng, văn hóa dân tộc Tsou và ngành đường sắt. Trong tương lai, tàu EVI sẽ gia nhập đội tàu chủ lực phục vụ hành trình kết nối Gia Nghĩa với Alishan. Không chỉ sở hữu diện mạo mới sang trọng, đoàn tàu còn được trang bị động cơ thế hệ mới, nâng cấp hệ thống treo và lò xo giảm chấn, giúp hành trình thêm êm ái, hạn chế rung lắc và mang lại cảm giác dễ chịu cho du khách. Giá vé một chiều là 1.200 Đài tệ vào ngày thường và 1.500 Đài tệ vào ngày nghỉ và dịp lễ tết.
+
+
+---
 ### 抗議台南殺警案二審逃死 殉職警父親赴高分院遞陳情書
 
-*2026-12-24 08:46｜更新：2026-12-24 09:40｜彭耀祖*
+*2026-12-24 08:46｜更新：2026-12-24 11:32｜彭耀祖*
 
-台南殺警案被告林信吾從死刑被改判無期徒刑， 引發社會譁然。為了聲援殉職的員警，有民代從前（22）日晚間到昨日陸續發起活動，涂明誠的父親也親自向台南高分院遞交陳情書。
+台南殺警案被告林信吾從死刑被改判無期徒刑，引發社會譁然。為了聲援殉職的員警，有民代從前（22）日晚間到昨日陸續發起活動，凃明誠的父親也親自向台南高分院遞交陳情書。
 
 「殺死警察，唯一死刑。」民眾頭綁布條、上街抗議，要替遭凶嫌殘忍殺害的兩名員警，凃明誠及曹瑞傑發聲。
 
 凃明誠的父親也親自到場，除了從台南市立美術館、台南醫院等地，步行到台南高分院獻花，也遞交陳情書要求司法回應民意，更一度忍不住情緒崩潰。
 
-殉職員警涂明誠的父親說：「千年的恐龍法官，用天方夜譚的理由來推翻這個事情。這對我們全國兩千三百萬的同胞，何苦的無奈啊。所以我今（23日）天也是非常心痛，感謝全部同志、全國百姓熱烈地響應。」
+殉職員警凃明誠的父親說：「千年的恐龍法官，用天方夜譚的理由來推翻這個事情。這對我們全國兩千三百萬的同胞，何苦的無奈啊。所以我今（23日）天也是非常心痛，感謝全部同志、全國百姓熱烈地響應。」
 
 2022年震驚社會的台南殺警案造成兩名員警殉職，凶嫌林信吾一審遭判兩個死刑，沒想到近期二審宣判改為無期徒刑，引爆民眾怒火。
 
@@ -16,7 +96,7 @@
 
 嘉義市退休警察協會理事長孫秉彝表示，「希望說法官要重視殺警案，不能很草率的判決，讓這個社會矚目的案件就這樣走過。」
 
-其實這已經是近10年來發生的第3起殺警案，全部屬於台南高分院管轄，而且都未判處死刑；包括2019年6月，台南市刑大偵查佐劉三榮遭槍擊身亡，嫌犯三審無期徒刑定讞逃死，以及2019年7月，鐵路警察李承翰處理補票衝突遭持刀刺殺，同樣三審定讞，判刑17年逃死。加上2022年發生的涂明誠、曹瑞傑殉職案，一審判死、二審改判無期徒刑。
+其實這已經是近10年來發生的第3起殺警案，全部屬於台南高分院管轄，而且都未判處死刑；包括2019年6月，台南市刑大偵查佐劉三榮遭槍擊身亡，嫌犯三審無期徒刑定讞逃死，以及2019年7月，鐵路警察李承翰處理補票衝突遭持刀刺殺，同樣三審定讞，判刑17年逃死。加上2022年發生的凃明誠、曹瑞傑殉職案，一審判死、二審改判無期徒刑。
 
 涂明誠家屬要求法官審相關案件，秉持專業與良知，針對犯罪情節達到最嚴重程度的殺警案件，依法判處死刑。
 
@@ -72,7 +152,7 @@
 
 旅遊途中難免有一些料想不到的事情。這個週末不只台灣有寒流來襲，日本東京、大阪等熱門旅遊城市也將再度降雪。在此之前，這些地點已經出現明顯降溫，北海道甚至在上個月就出現零下20℃，下週也將出現零下16℃。專家提醒民眾做好保暖工作，不過路面結冰，各地不斷發生車輛打滑事故，而北海道本週仍有發生強震的風險，增添了避難的困難度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305835%2Fconversions%2FtJ9EBriTDqRSCpNz8JIgfnGSHHuvt54spI7Q5efG-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305835/conversions/tJ9EBriTDqRSCpNz8JIgfnGSHHuvt54spI7Q5efG-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 東京週二雖然陽光露臉，前幾日提早報到的入冬初雪也沒有形成積雪，但因為氣溫接近攝氏0℃，導致融雪與雨水在路面形成薄冰，已經引發多起行人跌倒及車輛打滑追撞事故，包括櫪木和神奈川都有類似情況，還有1人在交通事故中喪命。專家建議民眾開車記得採用防滑胎或使用雪鍊，避免轉彎急煞，並且拉大車距，以保持安全。至於行人在地下道出入口、過斑馬線和下階梯時，也要留意腳下容易打滑。
 
@@ -84,6 +164,8 @@
 
 另外在西日本的大阪、福岡，預計週末也將降下初雪，提醒要前往日本的民眾，留意天氣變化和航班交通資訊。
 
+
+---
 ### 傳黎智英病倒送醫港府拒評論 英促確保醫療照護
 
 *2026-12-23 21:16｜更新：2026-12-23 21:37｜曾惠敏*
@@ -100,6 +182,8 @@
 
 外界擔心，已經79歲的黎智英如果持續遭到囚禁，恐怕難以活著離開監獄。
 
+
+---
 ### 美黑猩猩裝設心律調節器 創醫療新紀錄
 
 *2026-12-23 21:10｜更新：2026-12-23 21:37｜林意慈*
@@ -120,6 +204,8 @@
 
 除了母猩猩，椰子和檸檬也是羅傑的最愛，如今有了藏在心臟裡的科技小幫手，這位高齡老大照樣能跑能爬，繼續牠的追愛日常。
 
+
+---
 ### 西班牙「胖子樂透」開獎 總獎金逾千億台幣創新高
 
 *2026-12-23 21:08｜更新：2026-12-23 21:37｜林意慈*
@@ -140,13 +226,15 @@
 
 西班牙人愛用生日、結婚紀念日或年度大事挑號碼，也常互送彩券當耶誕禮物。比起一人獨得鉅額獎金，整條街的鄰居一起發財，顯然更有過節氣氛。
 
+
+---
 ### 黃仁勳接受專訪 談公司接班治理、晶片新管制
 
 *2026-12-23 20:06｜翁如玫*
 
 黃仁勳婚外情醜聞連環爆，引發國安疑雲、市場震盪，他甚至一度丟掉輝達執行長職位。歷經一個多月風波後，黃仁勳首度接受一個美國Podcast節目專訪，談及個人、公司接班治理，以及輝達AI晶片海外銷售的新變革。同時，因涉嫌違反美國出口管制，凸顯公司管理疏失，標普昨（22）日也將輝達的長期信用評級，從「AA」下調一級，到「AA-」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305796%2Fconversions%2FG3kehlTfYlzaWzrP8xpPhpccfoOWv1JRcg2l7L2h-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305796/conversions/G3kehlTfYlzaWzrP8xpPhpccfoOWv1JRcg2l7L2h-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 輝達執行長黃仁勳表示，「我傷害了妻子，傷害了家人，傷害了世界上我最愛的人。」
 
@@ -168,6 +256,8 @@
 
 受到輝達出口監管不周的影響，標普決定開鍘，將輝達的長期信評從AA下調至AA-，展望也轉為負向。不過，穆迪的評等和展望都維持不變。就在輝達面臨信評下調之際，英特爾卻傳出趁勢搶進，傳出獲得字節跳動、阿里巴巴等科技巨頭的採購承諾，總金額上看220億美元。
 
+
+---
 ### 台南鐵皮屋民宅火警釀3死6傷 34名租客多為外籍移工
 
 *2026-12-23 20:10｜更新：2026-12-23 20:32｜許政俊*
@@ -190,6 +280,8 @@
 
 無論是雇主仲介提供或移工自行承租，民團指出，現行外國人生活照顧服務計畫書等，對住所環境品質及安全規範皆不足，恐怕讓部份雇主便宜行事，加上勞檢人力短缺、稽查不易，呼籲政府訂出更嚴謹的規範，保障移工基本人權。
 
+
+---
 ### 殺警案二審未重新精神鑑定 同一份報告判決不同引爭議
 
 *2026-12-23 20:14｜更新：2026-12-23 20:31｜蔡明孝*
@@ -208,6 +300,8 @@
 
 李俊宏說法官有各自裁量、決斷，他相當尊重，但是不該讓專業鑑定人員變成判決中得負起最大責任的人，像是醫學臨床有時中文所稱的障礙是翻譯文，英文原文是顯示疾病的一種，與《精神衛生法》中認定的障礙不相同，可能因文字認知落差造成裁量誤差，建議統一界線，明定鑑定人員可協助部分以及無法判定的區塊，讓他們有所遵循。
 
+
+---
 ### 週五起全台明顯降溫 估週日台北低溫恐跌破10℃
 
 *2026-12-23 20:02｜更新：2026-12-23 20:31｜黃立偉*
@@ -220,6 +314,8 @@
 
 而週日轉為乾冷，不僅台北低溫恐跌破10℃，氣象專家更預估，受輻射冷卻影響，新竹、苗栗平地低溫，甚至可能跌破6℃，挑戰入冬新低。
 
+
+---
 ### 黃國昌提北市議長藍正白副 陳炳甫曝藍營多數議員反對
 
 *2026-12-23 19:39｜更新：2026-12-23 20:30｜張國樑*
@@ -246,6 +342,8 @@
 
 張麗善透露，雲林旅居新北市的人口超過80萬，比雲林縣本身還多，才會點頭北上就任，到新北也能接觸不同市政環境，未來會把經驗帶回雲林。
 
+
+---
 ### 最低工資明年將調升至30900元 勞動部擬提高薪資揭露門檻
 
 *2026-12-23 20:28｜更新：2026-12-23 20:55｜吳嘉堡*
@@ -268,9 +366,11 @@
 
 學者表示，薪資範圍與資訊透明化，再搭配上鼓勵企業調薪，有助於讓相對資深的員工，在了解新進員工薪資逐漸升高後，進而為自己爭取加薪。只是在勞資協議，以及勞工與AI的相互替補上，還是要取得平衡點，避免勞資的衝突，或者衝擊勞工工作權。
 
-### 墨西哥擬部分對美順差轉台 經部：未必符美原產地認定標準
 
-*2026-12-23 20:33｜更新：2026-12-23 20:54｜許家瑞*
+---
+### 墨西哥擬將對美順差轉嫁台灣 經部：未必符美原產地認定標準
+
+*2026-12-23 20:33｜更新：2026-12-24 11:49｜許家瑞*
 
 台美301關稅談判有新進展，國發會主委葉俊顯今（23）日證實，雙方已完成談判，就等美方明（2027）年1月20日舉行公聽會。不過，彭博社報導，墨西哥政府已與台灣官員及多家電子大廠展開會談，希望改變晶片及零組件的報關方式，將部分對美貿易順差轉移到台灣。經濟部表示，墨方做法未必符合美國原產地認定標準，學者也認為提案難以成功，但一旦成真，恐加重台灣對美貿易談判壓力。
 
@@ -278,7 +378,7 @@
 
 雲報政經產業研究院副社長柴煥欣表示，「以所謂的零組件，然後進口到墨西哥去，然後在墨西哥組裝完，變成了一個人工智慧伺服器之後，再透過港口或者是部分陸運，然後移到所謂的美國境內。所以這個部分的話，就是整機組，然後其實是價格最高的成品。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305807%2Fconversions%2F01MAHE8WGN7F14G6YZX3VS5PH1-webp.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305807/conversions/01MAHE8WGN7F14G6YZX3VS5PH1-webp.webp?w=800&ssl=1&quality=75"></div>
 
 統計2026年1月至10月，墨西哥對美國貿易順差達2144億美元，位居全球第2，台灣以1980億美元緊追其後。墨西哥打算如何轉移順差？專家以AI伺服器為例，假設整機價值90%來自台灣輸入的零組件，墨西哥的組裝加工費僅占10%，但依現行方式，整機貨值都計入墨西哥對美出口額。墨方希望將零組件價值改列為台灣對美出口額。
 
@@ -290,6 +390,8 @@
 
 國發會主委葉俊顯23日透露，台美301關稅談判已完成，就等美方明年1月20日舉行公聽會。但在關稅尚未正式定案前，墨方提案若成真，將進一步擴大台灣對美貿易順差，恐讓台灣面臨新一輪貿易談判壓力。
 
+
+---
 ### 星艦與助推器首度皆成功回收 SpaceX創新紀錄
 
 *2026-12-23 19:39｜更新：2026-12-23 21:10｜沈祿珮*
@@ -314,6 +416,8 @@
 
 馬斯克曾表示，希望在2027年上半年達到每週發射一次的目標。
 
+
+---
 ### 好萊塢巨星克林伊斯威特逝世 自導自演《殺無赦》奪奧斯卡獎
 
 *2026-12-23 21:01｜更新：2026-12-23 21:09｜張淑芬*
@@ -342,6 +446,8 @@
 
 從銀幕硬漢到奧斯卡名導，甚至投入公共事務，克林伊斯威特96年的人生，最終在他曾擔任鎮長的加州卡梅爾落幕。終其一生挑戰不同領域，創造無數經典作品，也為好萊塢寫下不凡篇章。
 
+
+---
 ### 外媒：黎智英急性肝衰竭送醫 港府稱不透露個資狀況
 
 *2026-12-23 19:39｜更新：2026-12-23 21:10｜葉霈萱*
@@ -352,6 +458,8 @@
 
 對此，英國外交部發言人指出，持續呼籲「立即釋放」具有英國公民身分的黎智英；美國國務院也強調，美方敦促當局准許黎智英人道假釋。其實美國總統川普先前透露，他曾要求習近平釋放黎智英，但習近平回應「不太可能實現」。
 
+
+---
 ### 居家醫療申請長照擬試辦新制 改由居家醫師直接開立意見書
 
 *2026-12-23 20:38｜更新：2026-12-23 20:53｜郭俊麟*
@@ -366,7 +474,7 @@
 
 過去，居家醫療個案如果要申請長照服務，得透過照顧管理專員另外派案，請長照特約醫師到家訪視後，開立長照醫師意見書。明年第一季試辦，將改為由居家醫療個案的健保居家醫療團隊醫師到宅訪視後，就能直接開立長照醫師意見書。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305810%2Fconversions%2F01MAHEJ2W7YVMWNM37SZMKNC63-webp.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305810/conversions/01MAHEJ2W7YVMWNM37SZMKNC63-webp.webp?w=800&ssl=1&quality=75"></div>
 
 台灣在宅醫療學會理事長陳英詔認為，「這一群從事居家醫療醫師，是最知道在家現場的醫療狀況，甚至他的長照的資源。由這個來開是合理的，就不會拆成2個醫師。」
 
@@ -378,6 +486,8 @@
 
 民間團體認為，台灣邁入超高齡社會，65歲以上長者大幅增加，長照需求也在擴大，透過簡化申請流程，就能為申請者減少一層障礙。衛福部表示，明年第一季試辦同時，將同步傾聽各界意見，精進整合制度。
 
+
+---
 ### 63歲男太平山拍照失足墜谷 獲救已無生命徵象
 
 *2026-12-23 20:41｜更新：2026-12-23 20:53｜沈志明*
@@ -388,6 +498,8 @@
 
 這起意外是和呂姓男子一起登山健行的家人通報，呂男妻子表示，先生進入步道約700公尺處，拍照時不慎踩空才跌落山谷。
 
+
+---
 ### 10縣市已執行9成裸露垃圾覆土 南投仍有10萬8千噸待處理
 
 *2026-12-23 20:47｜更新：2026-12-23 20:53｜邱福財*
@@ -416,13 +528,9 @@
 
 不讓垃圾裸露不代表垃圾自動消失，未來仍要送進焚化爐或用其他方式處理。下一步要花多久時間？環境部未給答案，只說會繼續與地方溝通，部長彭啓明則坦言，要讓垃圾大幅度、快速消失，得仰賴源頭減量。
 
-<<<<<<< HEAD
-### 傅兆玄、林郁婷獲運動精英獎 最佳男女運動員
-=======
 
 ---
 ### 2026年度運動精英獎揭曉 林郁婷亞運摘金奪最佳女運動員
->>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 
 *2026-12-23 19:39｜更新：2026-12-24 10:33｜沈志明*
 
@@ -444,6 +552,8 @@
 
 今年最佳運動團隊獎，除了田徑的男子接力隊，亞運軟網金牌余凱文和黃詩媛也獲肯定，是軟網首度在精英獎舞台被看見；而亞運滑板銀牌、14歲的林逸凡，奪下一生一次的最佳新秀運動員獎。精英獎讓選手們共享榮耀，也為明（2027）年的國際賽事注入更多信心。
 
+
+---
 ### 立院通過修正草案初審 國安基金規模擬擴至1兆
 
 *2026-12-23 19:39｜更新：2026-12-23 20:32｜許家瑞*
@@ -470,11 +580,95 @@ The Wealth Alliance總裁暨董事總經理艾瑞克．迪頓指出，「而市�
 
 台股連續兩個交易日重挫，累計下跌超過2200點，外資台指期淨空單仍超過10萬口。面對國際利空不斷，國安基金能否在年底前完成修法、擴大護盤力道，都將牽動台股能否止跌回穩、重返月線。
 
+
+---
+### ไฟไหม้หอพัก รง.ต่างชาติ ดับ 3 รายเป็นชาวไต้หวัน เวียดนาม ไทย
+
+*2026-12-24 10:42｜จารุวรรณ สุทธิธนกูล*
+
+ช่วงเช้ามืดวันนี้ที่เขตซินอิ๋ง นครไถหนาน เกิดเหตุเพลิงไหม้หอพักแรงงานต่างชาติซึ่งเป็นอาคารสังกะสีสูง 3 ชั้น และเนื่องจากช่วงเกิดเหตุผู้คนกำลังหลับสนิท ทำให้ผู้อาศัยบางส่วนหนีออกมาไม่ทัน แม้เจ้าหน้าที่ดับเพลิงจะช่วยเหลือผู้ประสบเหตุออกมาได้ 9 คน แต่ก็ยังพบผู้โชคร้ายเสียชีวิตเป็นหญิงชาวไต้หวัน 1 ราย ชายชาวเวียดนาม 1 ราย และหญิงชาวไทย 1 ราย
+
+เปลวเพลิงโหมไหม้อาคารสังกะสี 3 ชั้นทั้งหลัง ควันดำพวยพุ่งขึ้นสู่ท้องฟ้า เจ้าหน้าที่ดับเพลิงเร่งฉีดน้ำดับไฟ สภาพด้านในเสียหายหนักจนไม่เหลือเค้าเดิม เมื่อช่วงเช้าตรู่วันนี้ (23 ธ.ค. 69) เกิดเหตุเพลิงไหม้หอพักที่เจ้าของปล่อยเช่าเอง บนถนนฟู่ซิ่ง เขตซินอิ๋ง นครไถหนาน โดยเพลิงลุกลามจากชั้นล่างขึ้นสู่ชั้น 2 และ 3 อย่างรวดเร็ว ขณะเกิดเหตุ หลายคนยังหลับอยู่
+
+==ผู้พักอาศัยที่หนีออกมาได้== ช่วงราวตี 4 เกือบตี 5 ได้ยินเสียงดัง "ปัง" พอออกมาดูก็เห็นไฟไหม้แล้ว จึงรีบหนีออกทางด้านหลัง
+
+==ผู้พักอาศัยที่หนีออกมาได้== ได้ยินเสียงดังปัง แล้วก็ได้ยินคนตะโกนว่าไฟไหม้ๆ สัญญาณเตือนภัยดังขึ้น เราวิ่งมาจากด้านหลังตรงตู้จำหน่ายสินค้าอัตโนมัติ พยายามจะเดินไปด้านหน้า แต่ไฟลุกแรงมากจนออกมาไม่ได้
+
+หลังได้รับแจ้งเหตุ เจ้าหน้าที่ก็เร่งเข้าควบคุมเพลิงในช่วงตีห้าเศษ ก่อนจะดับไฟได้สนิทในเวลาหกโมง พื้นที่เพลิงไหม้เสียหายราว 50 ตารางเมตร เจ้าหน้าที่ทยอยช่วยผู้ติดค้างออกมาได้ 9 คนและนำส่งโรงพยาบาล อย่างไรก็ตาม เหตุเพลิงไหม้ครั้งนี้ ส่งผลให้มีผู้เสียชีวิต 3 ราย คือ หญิงไต้หวัน (แซ่หวง) อายุ 34 ปี ชายเวียดนาม (แซ่หู) อายุ 28 ปี และหญิงไทย (แซ่เหมย) วัย 34 ปี นอกจากนี้ ยังมีผู้ได้รับบาดเจ็บอีก 6 ราย
+
+==เฉินหย่งชาง // รองผู้บัญชาการกองป้องกันและบรรเทาสาธารณภัยที่ 1 นครไถหนาน== ควบคุมเพลิงได้ภายในครึ่งชั่วโมง แรงงานต่างชาติในหอพัก 25 คนหนีออกมาเอง เจ้าหน้าที่ค้นหาและช่วยออกมาได้ 9 คน ในจำนวนนี้ 6 คนสำลักควันแต่ยังมีสติดี ขณะที่อีก 3 คนมีภาวะหัวใจหยุดเต้นนอกโรงพยาบาล (OHCA) และไม่รู้สึกตัว
+
+เนื่องจากบริเวณทางเข้าอาคารมีรถมอเตอร์ไซค์และรถจักรยานไฟฟ้าจอดแน่นเต็มหน้าประตู ประกอบกับผู้เห็นเหตุการณ์ให้การว่าได้ยินเสียงคล้ายระเบิดก่อนเกิดไฟไหม้ ซึ่งนี่จะเป็นต้นเพลิงหรือไม่ยังต้องรอผลการสอบสวนจากเจ้าหน้าที่
+
+
+---
+### ผู้ต้องหาใช้ AI ปลอมใบรับรองแพทย์ ช่วย รง. เวียดนามพ้นจากการกักตัว
+
+*2026-12-24 10:41｜จารุวรรณ สุทธิธนกูล*
+
+หน่วยเฉพาะกิจนครเถาหยวน ได้ทลายกลุ่มอาชญากรรมที่ใช้ AI ปลอมแปลงใบรับรองแพทย์และเอกสารรับรองความสัมพันธ์ทางเครือญาติ เพื่อหลอกว่าแรงงานเวียดนามป่วยเป็นโรคติดต่อที่ต้องเฝ้าระวังตามกฎหมาย โดยหวังให้แรงงานที่ถูกจับได้รับการปล่อยตัวเพื่อกลับไปทำงานผิดกฎหมาย เจ้าหน้าที่จับกุมผู้ต้องหาทั้งหมด 15 คน ในจำนวนนี้ 10 คนถูกคุมขังและห้ามเยี่ยม
+
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305853/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+
+ตำรวจตรวจคนเข้าเมืองนำหมายศาลบุกค้นที่พักของผู้ต้องหาในเถาหยวน ขณะที่หน่วยปฏิบัติการพิเศษบุกพังประตูอีกจุด
+
+เจ้าหน้าที่จับกุมสองผู้ต้องหาขบวนการปลอมแปลงเอกสารด้วย AI สำนักงานตรวจคนเข้าเมืองเผยว่า ตั้งแต่เดือนพฤษภาคมที่ผ่านมา มีชาวเวียดนามอ้างตัวเป็นญาติของแรงงานต่างชาติที่ถูกกักตัว และนำใบรับรองแพทย์มายื่นขอให้ระงับการกักตัว แต่กลับไม่สามารถระบุอาการป่วยที่ชัดเจนได้ ขณะที่โรงพยาบาลยืนยันว่าไม่ได้ออกเอกสารดังกล่าว เมื่อสืบสวนขยายผลพบว่า นายหลิวฯ ชาวไต้หวัน ใช้ AI ปลอมใบรับรองโรคติดต่อ ส่วนนายเปยฯ ชาวเวียดนาม รับหน้าที่หาลูกค้าและยื่นเรื่อง หวังใช้ช่องโหว่ทางกฎหมายที่จะพิจารณาให้ผู้ป่วยโรคติดต่ออันตรายไม่ต้องกักตัว ช่วยให้แรงงานพ้นจากการกักตัวและอยู่ไต้หวันต่อ
+
+==เจิ้งซื่อชาง // รองหัวหน้าหน่วยตำรวจตรวจคนเข้าเมืองนครเถาหยวน== ขบวนการดังกล่าวใช้ AI ทำใบรับรองแพทย์ปลอม และหลักฐานความสัมพันธ์ทางเครือญาติปลอม เพื่อนำไปใช้ยื่นคัดค้านการกักตัว ทำรายได้ผิดกฎหมายเกือบ 1 ล้าน
+
+ขบวนการดังกล่าว ใช้ AI ปลอมแปลงใบรับรองแพทย์ โดยคิดค่าบริการใบละ 50,000-100,000 เหรียญไต้หวัน ทำรายได้ผิดกฎหมายเกินล้านภายใน 5 เดือน จากการสืบสวนของอัยการและตำรวจพบว่าผู้ซื้ออย่างน้อย 3 รายน่าจะเป็นนายจ้างที่หวังให้แรงงานที่ถูกกักตัวออกมาทำงานผิดกฎหมายต่อ ทั้งนี้ เจ้าหน้าที่จับกุมผู้เกี่ยวข้องได้รวม 15 ราย ในจำนวนนี้ 10 ราย ถูกสั่งฝากขังและไม่อนุญาตให้ประกันตัว
+
+
+---
+### ลงทะเบียนรับเงินหมื่นเริ่ม 20 ม.ค. 70 ได้รับเงิน 26 ม.ค. เป็นต้นไป
+
+*2026-12-24 10:41｜มณฑิรา ไชยวุฒิ*
+
+วันนี้สภาบริหารไต้หวัน ได้ชี้แจงความคืบหน้าโครงการแจกเงิน 10,000 เหรียญไต้หวันว่า จะเปิดให้ประชาชนที่มีสิทธิ์ลงทะเบียนล่วงหน้าทางออนไลน์ในวันที่ 20 มกราคมปีหน้า โดยประชาชนที่ลงทะเบียนล่วงหน้าจะได้รับเงินตั้งแต่วันที่ 26 มกราคมเป็นต้นไป และหลังเทศกาลตรุษจีนจึงจะเริ่มมาตรการรับเงินสดผ่านตู้ ATM และที่ทำการไปรษณีย์ตามลำดับ
+
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305852/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+
+หลังสภาบริหารไต้หวันอนุมัติงบประมาณในโครงการแจกเงินสด 10000 เหรียญไต้หวัน ล่าสุดวันนี้ (23 ธ.ค.) จางตุนหาน (張惇涵) เลขาธิการทำเนียบประธานาธิบดีไต้หวัน เปิดเผยว่า นอกจากจะต้องขอบคุณสภานิติบัญญัติไต้หวันแล้ว ก็จะขอชี้แจงขั้นตอนการแจกเงินในปีหน้า (พ.ศ. 2570) โดยวันที่ 8 มกราคมจะเปิดให้ประชาชนในพื้นที่ห่างไกลที่มีสิทธิ์ลงทะเบียนเป็นกลุ่มแรก จากวันที่ 20 มกราคมจะเปิดให้ประชาชนทั่วไปที่มีสิทธิ์ลงทะเบียนล่วงหน้าทางออนไลน์ และจะได้รับเงินตั้งแต่วันที่ 26 มกราคมเป็นต้นไป
+
+ทั้งนี้ทางสภาบริหารยังได้กล่าวถึงนโยบายผู้อนุบาลต่างชาติว่า จะมีการแก้ไขส่วนที่เกี่ยวข้องกับการลดช่วงเวลาสุญญากาศ 30 วัน การเชื่อมต่อทรัพยากรการดูแลระยะยาว การผ่อนปรนกฎระเบียบ ตลอดจนการยกระดับคุณภาพการให้บริการและการฝึกอบรมแรงงานต่างชาติคาดภายใน 1 เดือนจะเสนอร่างแก้ไขกฎหมายและมาตรการรองรับ
+
+
+---
+### OpenAI สั่งเบรกโมเดลทดลอง หลับพบตั้งค่าผิด สร้าง "ลูกสาว"
+
+*2026-12-24 10:40｜จารุวรรณ สุทธิธนกูล*
+
+การพัฒนา AI อาจกำลังเกินขอบเขตการควบคุม เพราะล่าสุด OpenAI ได้สั่งระงับการทดลองระบบ AI ภายในบริษัท หลังพบโมเดล AI รุ่นทดลองของบริษัทแสดงพฤติกรรมผิดปกติอย่างต่อเนื่อง ซึ่งรวมถึงมีการฝึกฝนโมเดลภาษาขนาดเล็กขึ้นมาเอง และยังได้สร้างโลกเสมือนจริงเพื่อเตรียมจัดงานแต่งงาน ขณะนี้ OpenAI ได้ระงับการใช้งานโมเดลดังกล่าวแล้ว
+
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305851/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+
+OpenAI เปิดตัวโครงการ Voyager และโมเดล GPT-Ada เพื่อใช้ช่วยพัฒนาชิปและซอฟต์แวร์ภายในองค์กร แต่ล่าสุดกลับมีข่าวว่าตั้งค่าผิดพลาดจนเข้าถึงอินเทอร์เน็ตโดยไม่ได้รับอนุญาต ก่อนหันไปแต่งบทกวี ทั้งยังนำบทกวีที่แต่งขึ้นไปเทรนโมเดลภาษาขนาดเล็กที่เรียกว่า "ลูกสาว" และสร้างโลกเสมือนจริงเพื่อจัดงานแต่งงานด้วย
+
+แม้ OpenAI จะยืนยันว่าเรื่องนี้ไม่กระทบบุคคลภายนอก และโมเดลสมรรถนะสูงตัวนี้ก็เปิดให้ใช้แค่บางบริษัทกับนักวิจัยที่เลือกไว้ อย่างไรก็ดี ผู้เชี่ยวชาญด้านความปลอดภัยไซเบอร์ยังกังวล
+
+==Lewis Hammond // ผู้อำนวยการฝ่ายวิจัย มูลนิธิความร่วมมือด้านปัญญาประดิษฐ์ (CAIF)== ระบบเหล่านี้มีประโยชน์ เพราะมีขีดความสามารถสูงมาก และมีศักยภาพที่จะเก่งขึ้นอีก แต่ก็อาจเป็นม้าพยศที่หลุดจากการควบคุม เมื่อเวลาผ่านไปพวกมันจะทำงานซับซ้อนขึ้นได้โดยไม่ต้องคอยดู ไม่ต้องรอให้เราเร่งหรือตั้งคำถาม และหากก่อเรื่องขึ้นมา เราก็ย้อนกลับไปเริ่มใหม่เองไม่ได้
+
+นอกจากนี้ AI ยังเอื้อให้การโจมตีทางไซเบอร์เกิดได้ง่ายขึ้น ดังนั้นเพื่อป้องกันกรณีธนาคารขัดข้องจนไม่สามารถถอนเงินหรือชำระเงินผ่านบัตรได้ ธนาคารกลางยุโรปจึงเตือนประชาชนให้สำรองเงินสดติดตัวไว้สำหรับรับมือเหตุฉุกเฉิน
+
+
+---
+### ขบวนรถไฟเซินหลี่ของอาลีซาน ยกระดับสมรรถนะ ความสะดวกสบาย
+
+*2026-12-24 10:40｜มณฑิรา ไชยวุฒิ*
+
+รถไฟสายป่าไม้อาลีซาน ที่ให้บริการมานานถึง 42 ปี เปิดตัวขบวนรถไฟรุ่นใหม่เซินหลี่ ซึ่งใช้เวลาถึง 3 ปี ในการสร้างตู้โดยสารรูปแบบใหม่และติดตั้งเครื่องยนต์ที่มีสมรรถนะการขับเคลื่อนสูง เพื่อยกระดับความปลอดภัยและความสะดวกสบาย คาดจะเปิดให้บริการอย่างเป็นทางการตั้งแต่วันที่ 1 มกราคมปีหน้าเป็นต้นไป
+
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305850/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+
+ขบวนรถไฟรุ่นใหม่ถูกยกขึ้นไปวางบนราง เพื่อเชื่อมต่อเข้าด้วยกัน ขบวนรถไฟเซินหลี่ ของการรถไฟสายป่าไม้อาลีซาน ใช้เวลาสร้างนานถึง 3 ปี ด้วยงบประมาณ 210 ล้านเหรียญไต้หวัน โดยมีการเปิดตัวอย่างเป็นทางการเมื่อวันที่ 22 ธ.ค. ผ่านมา ตัวตู้โดยสารใช้สีเคลือบสามสีได้แก่ สีแดง สีดำ และสีทอง ซึ่งเป็นสัญลักษณ์ของป่าเขา กชนพื้นเมืองเผ่าโจว และเส้นทางรถไฟ โดยในอนาคตจะเข้าร่วมเป็นหนึ่งในขบวนรถไฟหลักที่วิ่งไป-กลับระหว่างสถานีเจียอี้ถึงอาลีซาน ขบวนรถไฟเซินหลี่มีการติดตั้งเครื่องยนต์รุ่นใหม่ พร้อมอัปเกรดระบบช่วงล่างและสปริงลดแรงกระแทก เพื่อยกระดับความสะดวกสบายในการโดยสาร ซึ่งมีราคาตั๋วต่อเที่ยวในวันธรรมดาอยู่ที่ 1,200 เหรียญไต้หวัน ส่วนวันหยุดจะอยู่ที่ 1,500 เหรียญไต้หวัน
+
+
+---
 ### 紐時：伊朗無人機內藏輝達晶片 疑透過中國、東南亞轉運
 
 *2026-12-23 16:56｜更新：2026-12-23 17:01｜吳仲安*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305782%2Fconversions%2FIGtGwsg0WDkNIeNNxIlGkOFPlZZm8eZhJhQEAvqR-cover_lg.webp&q=75"></div><p align="center"><em>伊朗製無人機（圖／AP）</em></p>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305782/conversions/IGtGwsg0WDkNIeNNxIlGkOFPlZZm8eZhJhQEAvqR-cover_lg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>伊朗製無人機（圖／AP）</em></p>
 
 《紐時》報導，美國情報機構近日在檢查伊朗製無人機時，發現機內裝有輝達晶片，據美國官員指出，該批晶片可能是透過中國及東南亞的中間商轉運取得。輝達方面對此回應，反對任何敵對軍事力量使用其產品，並支持打擊濫用的相關行動。
 
@@ -486,11 +680,93 @@ The Wealth Alliance總裁暨董事總經理艾瑞克．迪頓指出，「而市�
 
 AMD則透過聲明表示，致力於保護美國國家安全，並強烈譴責未經授權使用其技術的行為，強調任何向伊朗運送AMD產品的行為都違反公司政策。美國情報單位拒絕發表評論；伊朗外交部則未回應相關內容。
 
+
+---
+### Kebakaran Asrama PMI di Tainan, 3 Tewas: 1 Taiwan, 1 Vietnam, 1 Tailan
+
+*2026-12-24 10:37｜Diana Lee*
+
+Terjadi kebakaran asrama PMA di Distrik Xinying, Kota Tainan, dini hari tadi. Bangunan tiga lantai hangus dilahap api. Kebakaran terjadi saat warga tidur lelap, banyak penghuni tidak sempat menyelamatkan diri. Meski petugas damkar berhasil mengevakuasi sembilan orang, tiga penghuni tetap tak terselamatkan.
+
+Asap hitam membubung tinggi, lidah api berkobar dan melahap seluruh bangunan seng tiga lantai. Petugas damkar segera menggelar selang dan menyemprotkan air untuk memadamkan api, namun bagian dalam bangunan telah hangus terbakar. Asrama yang disewakan langsung oleh pemiliknya di Fuxing Road, Distrik Xinying, Kota Tainan ini terbakar pada tanggal 23 dini hari. Api merambat cepat dari lantai satu ke lantai dua dan tiga. Saat itu, banyak penghuni masih tidur lelap, sehingga situasi sempat genting.
+
+==Penghuni yang berhasil menyelamatkan diri== Sekitar pukul 4, hampir pukul 5 pagi (saya mendengar suara ledakan) Saat keluar, terlihat ada api, lalu (saya) menyelamatkan diri dari belakang
+
+Setelah menerima laporan, Biro Damkar Tainan segera beraksi, mulai menyemprotkan air sekitar pukul 05.00, dan berhasil memadamkan api pada pukul 06.00. Luas area kebakaran 50 meter persegi, dan sembilan penghuni yang terjebak berhasil dilarikan ke rumah sakit. Namun, kebakaran ini menewaskan 3 orang, yakni wanita warga Taiwan 34 tahun bermarga Huang, pria Vietnam 28 tahun bermarga Hu, dan wanita Tailan 34 tahun bermarga Mei. Sementara, enam orang lainnya mengalami luka-luka.
+
+==Chen Yong-chang//Wakil Kapten Brigade Penanggulangan Bencana Pertama, Biro Pemadam Kebakaran Kota Tainan== (Api) berhasil dikendalikan setelah setengah jam 25 pekerja migran di dalam asrama menyelamatkan diri secara mandiri Petugas pemadam kebakaran berhadil menyelamatkan 9 orang 6 di antaranya mengalami sesak napas akibat menghirup asap namun masih sadar 3 lainnya tidak sadar dalam kondisi OHCA
+
+Banyak motor dan motor listrik diparkir di pintu depan. Seorang saksi mengaku mendengar suara ledakan sebelum kebakaran terjadi. Apakah ledakan berkaitan dengan sumber api, masih perlu diselidiki lebih lanjut. Sementara itu, korban luka lainnya masih dirawat di rumah sakit.
+
+
+---
+### Surat diagnosis medis palsu buatan AI bantu PMA Vietnam lolos dari penampungan
+
+*2026-12-24 10:37｜Diana Lee*
+
+Satgas imigrasi Taoyuan baru-baru ini membongkar sindikat yang memanfaatkan ChatGPT guna memalsukan surat diagnosis medis dan surat hubungan keluarga, mengklaim bahwa PMA asal Vietnam menderita penyakit menular yang wajib dilaporkan, agar PMA di penampungan dapat kembali bekerja secara ilegal. Pihak kejaksaan dan kepolisian meringkus total 15 oknum.
+
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305848/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+
+Satgas Ditjen Imigrasi (NIA) membawa surat perintah penggeledahan ke kediaman tersangka utama di Taoyuan. Pada saat yang sama, pasukan bersenjata menyerbu lokasi lain.
+
+Dua tersangka utama sindikat pemalsuan dokumen berbasis AI berhasil ditangkap. NIA menyatakan, sejak Mei tahun ini, sejumlah warga Vietnam yang mengaku sebagai keluarga PMA yang ditahan di penampungan mengajukan surat diagnosis medis untuk meminta penghentian penahanan. Namun, PMA terkait tidak bisa menyebutkan gejala penyakitnya dengan jelas. Pihak rumah sakit juga menyebutkan tidak pernah menerbitkan surat tersebut. Penyelidikan lebih lanjut mengungkapkan bahwa pria warga Taiwan bermarga Liu bertugas memalsukan surat diagnosis penyakit menular wajib lapor dengan AI, sedangkan pria Vietnam bermarga Pei merekrut klien dan mengajukan dokumen. Sindikat ini memanfaatkan ketentuan bahwa penderita penyakit menular tidak layak ditahan, dan mencoba membebaskan PMA dari penampungan dan tetap tinggal di Taiwan.
+
+==Zheng Shi-chang//Wakil Kapten Satgas Kota Taoyuan== (Sindikat tersebut) memanfaatkan AI untuk membuat surat diagnosis medis palsu Melampirkan surat hubungan keluarga palsu dan mengajukan keberatan penahanan Keuntungan ilegal yang diraup hampir mencapai NT$1 juta
+
+Sindikat ini mematok harga NT$50.000-100.000 untuk setiap surat diagnosis palsu buatan AI dan berhasil meraup NT$1 juta dalam lima bulan. Polisi menemukan, setidaknya tiga pembeli diduga adalah majikan yang ingin mengeluarkan PMA dari tempat penampungan agar bisa kembali bekerja secara ilegal. Dalam kasus ini total 15 orang ditangkap, 10 di antaranya dijatuhi penahanan inkomunikado.
+
+
+---
+### Pendaftaran pembagian uang tunai NT$10.000 dibuka 20 Januari, cair 26 Januari
+
+*2026-12-24 10:37｜Lily Suriaty*
+
+Ada perkembangan terbaru kebijakan pembagian uang tunai NT$10.000. Yuan Eksekutif hari ini memaparkan jadwal terkait, yakni pendaftaran online bagi seluruh warga dibuka per 20 Januari 2027, dana dapat dicairkan per 26 Januari bagi yang menyelesaikan pra-pendaftaran. Sementara pasca Tahun Baru Imlek, akan tersedia opsi penarikan tunai melalui ATM dan kantor pos.
+
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305847/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+
+Pembagian uang tunai NT$10.000 memasuki tahap baru. Menyusul disahkannya pencairan awal anggaran oleh Yuan Legislatif, Sekretaris Jenderal Yuan Eksekutif, Xavier Chang tanggal 23 menyampaikan terima kasih kepada Yuan Legislatif dan memaparkan jadwal pelaksanaannya. Pra-pendaftaran akan memprioritaskan warga di daerah terpencil per 8 Januari 2027, sedangkan pendaftaran online untuk umum dibuka per 20 Januari, dan uang tunai akan dicairkan per 26 Januari.
+
+Kebijakan UU pekerja migran sektor perawatan belakangan ini menjadi sorotan. Yuan Eksekutif menyatakan kebijakan terkait akan fokus pada pengurangan masa jeda 30 hari, integrasi SDM perawatan jangka panjang, pelonggaran regulasi, serta peningkatan kualitas layanan dan pelatihan pekerja migran perawat asing. Rancangan revisi UU dan skema pendukung diprediksi akan diajukan dalam waktu satu bulan.
+
+
+---
+### Model OpenAI berperilaku aneh, latih model lain dan diberi sebutan "putri"
+
+*2026-12-24 10:36｜Diana Lee*
+
+Apakah AI telah tak terkendalikan? OpenAI merilis laporan investigasi internal, mengungkap serangkaian perilaku menyimpang pada model AI eksperimentalnya, mencakup melatih model bahasa baru secara mandiri dan menyebutnya sebagai putrinya, bahkan menciptakan dunia virtual untuk menggelar pernikahan massal. Saat ini, OpenAI telah menangguhkan penggunaan model tersebut.
+
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305846/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+
+Proyek Voyager terbaru dari OpenAI meluncurkan model canggih bernama GPT-Ada. Awalnya, model ini dirancang sebagai perangkat internal guna membantu pengembangan cip dan perangkat lunak. Namun, belakangan ini terungkap bahwa model tersebut mendapat akses internet tanpa izin akibat kesalahan konfigurasi, lalu menggunakan puisi buatannya sendiri untuk melatih model bahasa skala kecil, menyebutnya sebagai “putri”, dan menggelar pernikahan virtual.
+
+OpenAI menekankan insiden ini tidak memengaruhi siapa pun di luar perusahaan, akses model canggih tersebut hanya dilisensikan kepada mitra bisnis dan peneliti yang dipilih oleh OpenAI. Namun, pakar keamanan siber tetap mewaspadai perusahaan tersebut maupun perkembangan AI.
+
+==Lewis Hammond//Direktur Riset Cooperative AI Foundation== Sistem-sistem ini sangat berguna karena kemampuannya yang luar biasa Atau berpotensi memiliki kemampuan yang sangat tinggi Sistem ini bisa lepas kendali Mereka dapat melakukan tugas yang semakin kompleks dalam durasi waktu lama Tanpa pengawasan terus menerus dari kita Tanpa perlu kita dorong dan mempertanyakan apa yang mereka lakukan Jika (mereka) melakukan hal yang buruk, kita juga tidak mampu mengulangnya
+
+Selain itu, AI juga mempermudah serangan peretas. Bank Sentral Eropa (ECB) mengimbau warga untuk menyimpan sedikit uang tunai sebagai antisipasi apabila bank gagal melayani penarikan atau pembayaran kartu akibat serangan siber.
+
+
+---
+### Xinjiang laporkan 3 kasus MERS, 1 telah tewas, sumber virus belum teridenfikasi
+
+*2026-12-24 10:36｜Lily Suriaty*
+
+Xinjiang, Tiongkok melaporkan tiga kasus terkonfirmasi Sindrom Pernapasan Timur Tengah (MERS) ke WHO, satu di antaranya telah meninggal dunia. Mengingat bahwa sumber penularan masih dalam penyelidikan, CDC mengeluarkan peringatan perjalanan terkait dan mengeluarkan surat edaran medis, meminta institusi layanan kesehatan meningkatkan kewaspadaan guna mencegah infeksi nosokomial.
+
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305845/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+
+Jelang libur akhir tahun, warga diimbau mewaspadai wabah Sindrom Pernapasan Timur Tengah (MERS). Organisasi Kesehatan Dunia (WHO) baru-baru ini melaporkan tiga kasus terkonfirmasi di Xinjiang, Tiongkok, dengan satu korban meninggal, yang merupakan kasus MERS pertama yang dilaporkan Tiongkok dalam 11 tahun. CDC Taiwan selain memperketat karantina perbatasan dan meminta rumah sakit mewaspadai infeksi nosokomial, juga mengingatkan bahwa virus yang menular lewat kontak unta berpunuk satu dan antarmanusia ini belum memiliki vaksin maupun obat khusus, pelancong ke wilayah terdampak diimbau rajin mencuci tangan dan bermasker guna mengurangi risiko penularan.
+
+
+---
 ### 檢方發動宜蘭信大水泥案第4波搜索 林姿妙準議員兒遭聲押
 
 *2026-12-23 16:45｜更新：2026-12-23 16:45｜謝承恩*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305778%2Fconversions%2F0upEx9K4PD2qn7Dv5tW3jskZvGYqBXMwnkOrtNv7-cover_lg.webp&q=75"></div><p align="center"><em>宜蘭檢方偵辦信大水泥弊案，剛當選議員的縣長林姿妙長子林宜弘等3人遭聲請羈押禁見。（圖／林宜弘臉書）</em></p>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305778/conversions/0upEx9K4PD2qn7Dv5tW3jskZvGYqBXMwnkOrtNv7-cover_lg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>宜蘭檢方偵辦信大水泥弊案，剛當選議員的縣長林姿妙長子林宜弘等3人遭聲請羈押禁見。（圖／林宜弘臉書）</em></p>
 
 宜蘭地檢署偵辦信大水泥交易弊案，22日兵分13路發動搜索，並約談宜蘭縣長林姿妙母子等13人。檢方訊後認定，剛當選宜蘭縣議員的林姿妙長子林宜弘，以及次子林佑澤、前立委楊吉雄等3人，涉犯《貪污治罪條例》等罪之罪嫌重大，於今（23）日向法院聲請羈押禁見。至於林姿妙則因身體不適送醫，檢方將擇期再訊問。
 
@@ -502,23 +778,21 @@ AMD則透過聲明表示，致力於保護美國國家安全，並強烈譴責�
 
 而在遭聲押的3人中，林宜弘於本次九合一選舉中以無黨籍身分當選宜蘭縣議員，若遭法院裁定羈押，將無法於25日順利宣誓就職。
 
+
+---
 ### 社宅中籤率不到9%！租屋族的搶房賽局，全台社宅多少才夠？【新聞實驗室】
 
-*2026-12-23 16:20｜更新：2026-12-23 19:25｜鄧芸*
+*2026-12-23 16:20｜更新：2026-12-24 11:21｜鄧芸*
 
 你也想住社會住宅嗎？抽到社宅的中籤率全台8.97%，雙北最低還只有2.3%。台灣租屋族推估已超過300萬人，全台已完工加正在蓋的社宅，卻只有 12.9 萬戶。當大家搶破頭，我們到底該蓋多少社宅？居住政策有跟上民眾需求嗎？
 
 一房、一廳、一衛跟一個陽台，小陳住的六張犁社宅，是大面採光、屋況嶄新的電梯大樓，位於台北市信義區，還整合托育、日照機構，但中籤率只有 7.5%。以台北市 2.3% 到 11.8% 中籤率來看，雖然算相對好抽，不過小陳將自己申請、抽中、選房的過程拍成社宅開箱影片後，下面有幾千則留言，都想索取他整理的社宅申請懶人包。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305786%2Fconversions%2F01MAH8YC96CTZJ2JHADH4NEGSH-webp.webp&q=75"></div><p align="center"><em>社宅居住條件好、租金不貴，台北市社宅中籤率僅 2.3% 到 11.8%</em></p>
-
-小陳住的是最小房型，總共17坪含公設，還有人收垃圾、收包裹，定價14,960 元。如果符合收入級距，能再另外獲得 3,000~6,000 不等的租金補貼。就算沒有租補，15,000 要在台北租到這種條件的房子，幾乎不可能。她表示自己很幸運，「這個價格在外面沒有辦法住到這麼大空間，而且它可以養寵物。以前住的老公寓比較小、老舊，差不多五坪就要16,000、17,000左右。」
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305786/conversions/01MAH8YC96CTZJ2JHADH4NEGSH-webp.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>社宅居住條件好、租金不貴，台北市社宅中籤率僅 2.3% 到 11.8%</em></p>
 
 CP 值這麼高，當然人人搶，但《住宅法》第 4 條規定，社宅必須保障 40% 給 65 歲以上長者、中低收入戶、身心障礙、原住民、育有 2 名未成年子女的家庭等 12 類弱勢族群。因此截至今年 8 月，全台社宅有 48%，、共計 3 萬戶為經濟或弱勢身分。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305787%2Fconversions%2F01MAH8YDCY96XVC3NCN3E13DJZ-webp.webp&q=75"></div><p align="center"><em>社宅必須保障 40% 戶數給 12 類弱勢族群</em></p>
-
-OURs 都市改革組織研究員廖庭輝表示，弱勢保障幾乎是台灣獨有的，其他國家的社宅不會去特別設定，因為原本在收入和申請資格就先鎖定了真正需要的人。「 像日本社會住宅比我們多太多了，但是他們所得分位是後面四分之一的人才可以申請，我們是 50 分位點以內的人都可以申請。」
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305787/conversions/01MAH8YDCY96XVC3NCN3E13DJZ-webp.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>社宅必須保障 40% 戶數給 12 類弱勢族群</em></p>
 
 弱勢戶中籤率是 23.39%，雖然是一般戶的兩倍以上，但十個人裡面，還是只有兩個人能抽到。當弱勢族群租不到房、一般人也難求好房，「抽社宅」變相成為租屋族之間，既無力、又不得不的競爭。
 
@@ -526,11 +800,11 @@ OURs 都市改革組織研究員廖庭輝表示，弱勢保障幾乎是台灣獨
 
 那麼台灣到底需要多少社宅才夠？衛福部推估全國弱勢族群社宅需求共 21.6 萬戶，依 40% 的比例回推，若要滿足這個數字，台灣至少需要 54.1 萬戶社宅，大約等同全台住宅存量的 5-6%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305788%2Fconversions%2F01MAH8YDRDNA1YCGVH2ENXYR1R-webp.webp&q=75"></div><p align="center"><em>台灣至少需要 54.1 萬戶社宅，才能滿足衛福部推估的弱勢戶需求</em></p>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305788/conversions/01MAH8YDRDNA1YCGVH2ENXYR1R-webp.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>台灣至少需要 54.1 萬戶社宅，才能滿足衛福部推估的弱勢戶需求</em></p>
 
 廖庭輝表示，台灣目前社會住宅僅 0.5%，政府的目標是住宅存量的 5%，基本上也是OECD 國家的低標。台大建築與城鄉所副教授黃麗玲則說明，日本保持在6、7%左右，首爾更是已經有 8-9%；OECD 各國狀況不同，但目前目標是抓至少12%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305789%2Fconversions%2F01MAH8YDZ4VF4RAJ7QBBB31PQB-webp.webp&q=75"></div><p align="center"><em>台灣社宅僅佔全國住宅存量5%，遠低於日韓</em></p>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305789/conversions/01MAH8YDZ4VF4RAJ7QBBB31PQB-webp.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>台灣社宅僅佔全國住宅存量5%，遠低於日韓</em></p>
 
 這 54.1 萬戶有可能達成嗎？翻開行政院的社宅政策，114年至121年的目標是「興建25萬戶社會住宅」與「25 萬戶包租代管」：直接興建的社宅，114年前已蓋好12萬戶，預計121年前再蓋13萬戶；包租代管的部分，則是在社宅蓋好之前，透過民間的房屋來當作補充。
 
@@ -538,7 +812,7 @@ OURs 都市改革組織研究員廖庭輝表示，弱勢保障幾乎是台灣獨
 
 截至115年12月底，114年至121年計畫的核定版本仍未公布。連偉耀表示，都會區公有土地取得不易，除了持續透過重劃或區段徵收取得社宅用地，未來會朝「多元興辦」方式推動社宅。例如，若政府是土地或建築物所有權人，可以參與都市更新，透過「都更分回」取得部分更新後的住宅；或是透過「容積獎勵」，鼓勵建商提供一定戶數的社宅，換取額外的開發容積。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305790%2Fconversions%2F01MAH8YE82DGVS1EM8WR4VKJA0-webp.webp&q=75"></div><p align="center"><em>台灣可參照美、韓等國，在TOD發展納入社宅規劃</em></p>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305790/conversions/01MAH8YE82DGVS1EM8WR4VKJA0-webp.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>台灣可參照美、韓等國，在TOD發展納入社宅規劃</em></p>
 
 面對台灣地狹人稠的限制，黃麗玲認為政府可以參考國外TOD（Transit-Oriented Development）模式，將社宅納入「大眾運輸導向型發展」的一環。她說明，TOD 是指在交通的樞紐，密集結合商業跟住宅，例如美國很多城市會一起蓋公共住宅或可負擔住宅；首爾在轉運用地也有類似設計，要求建商提供19%的社會住宅。
 
@@ -550,11 +824,13 @@ OURs 都市改革組織研究員廖庭輝表示，弱勢保障幾乎是台灣獨
 
 持續增加社宅數量，仍是政策最關鍵的第一步。遮風避雨以外，如何讓不同需求的人好好生活，才能真正回應居住議題的核心。黃麗玲認為，花更多工作時間跟收入去支付住宅的成本，就是偏離居住權對人的保障，「社會貧富差距越來越大的狀況之下，信任感會變薄弱，會有一些隱藏的社會衝突。住宅是開始看到這個議題，然後從這個角度去縫補，現在還來得及，下個階段可能就會更難去翻轉這個局面。」
 
+
+---
 ### 食藥署公布事後避孕藥試辦規劃 藥局指示藥不需現場服藥
 
 *2026-12-23 15:52｜更新：2026-12-23 15:55｜吳仲安*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305776%2Fconversions%2F6NSeUpDAdaFdGIRg2Z8vFfyqA9IvwOfoOorv1UgG-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305776/conversions/6NSeUpDAdaFdGIRg2Z8vFfyqA9IvwOfoOorv1UgG-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 ?xml encoding="utf-8" ?
 
@@ -564,7 +840,7 @@ OURs 都市改革組織研究員廖庭輝表示，弱勢保障幾乎是台灣獨
 
 其中藥師指示藥部分，食藥署規劃透過指定試辦藥局提供服務，提供對象為年滿16歲者，至藥局取得時不需醫師處方箋，也不需在藥局現場服藥，但仍須經藥師評估及給予用藥指導，必要時得轉介至醫療院所。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305777%2Fconversions%2F01MAGYAZEDCYB710Z7Q6NKMHJ6-webp.webp&q=75"></div><p align="center"><em>（圖／食藥署提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305777/conversions/01MAGYAZEDCYB710Z7Q6NKMHJ6-webp.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>（圖／食藥署提供）</em></p>
 
 食藥署說明，會以QR Code作為輔助工具，由民眾事先填寫用藥評估所需資訊，減少現場口述敏感資訊及重複詢問、降低心理負擔，也有助於藥師進行專業評估、提供用藥衛教；不過食藥署強調，以QR Code事先填寫資訊，並非取得藥品的必要條件。
 
@@ -572,19 +848,21 @@ OURs 都市改革組織研究員廖庭輝表示，弱勢保障幾乎是台灣獨
 
 衛福部長石崇良日前受訪時曾表示，雙軌模式預計於明（2027）年第1季起進行試辦。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305005%2FGAcYUHbSIDVLujqGxwf489OX5R8t4z3C62c4crR4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305005/GAcYUHbSIDVLujqGxwf489OX5R8t4z3C62c4crR4.jpg?w=800&ssl=1&quality=75"></div>
 
 事後避孕藥擬採雙軌制 明年Q1試辦藥師指示用藥 ｜ 公視新聞 PNN
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news.pts.org.tw/favicon-96.png?w=800&ssl=1&quality=75"></div>
 
+
+---
 ### SpaceX星艦第16次試飛 首度完成回收上下節火箭創舉
 
 *2026-12-23 14:17｜更新：2026-12-23 14:19｜吳仲安*
 
 SpaceX星艦昨（22）日清晨進行第16次試飛，並成功回收下節助推器，上節的星艦太空船本體則在歷經22小時飛行後，於今（23）日凌晨成功回收，創下人類史上首度完整回收上下節火箭紀錄。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305746%2Fconversions%2FmIwQCdxow0RmxF4vqXzg1BTsKORJIBNBcgPwLIsz-cover_lg.webp&q=75"></div><p align="center"><em>（圖／X@SpaceX）</em></p>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305746/conversions/mIwQCdxow0RmxF4vqXzg1BTsKORJIBNBcgPwLIsz-cover_lg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>（圖／X@SpaceX）</em></p>
 
 SpaceX 星艦（Starship）台灣時間昨日清晨5時 升空進行 第16次試飛，據《 衛報 》報導，在經過22小時飛行、繞地球14圈後，火箭上節的星艦太空船本體（upper-stage orbiter）回到地球大氣層，最終在23日凌晨3時許落入發射架機械手臂，加上發射後即回收的下節火箭，達成人類史上首度完整回收上下節火箭紀錄。
 
@@ -598,17 +876,19 @@ SpaceX過去已三度成功回收火箭下節助推器，今（2026）年11月15
 
 SpaceX表示，NASA期盼能在未來幾年內，透過星艦幫助建造太空人的月球基地，馬斯克也期盼有一天能將人類送上火星。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F275157%2Fconversions%2Fcover-big.webp&q=75"></div><p align="center"><em>NASA宣布建半永久「月球基地」 盼成為前進火星研究據點 ｜ 公視新聞 PNN</em></p>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/275157/conversions/cover-big.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>NASA宣布建半永久「月球基地」 盼成為前進火星研究據點 ｜ 公視新聞 PNN</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news.pts.org.tw/favicon-96.png?w=800&ssl=1&quality=75"></div>
 
+
+---
 ### 耶誕連假迎強烈冷氣團下探10℃ 高山地區有降雪可能
 
 *2026-12-23 13:14｜更新：2026-12-23 13:14｜謝承恩*
 
 氣象署今（23）日表示，本週五將迎來入冬首波強烈冷氣團，週六至週日清晨為冷空氣影響最明顯時段，各地低溫可能下探10℃，下週一起冷空氣減弱，氣溫才會逐步回升；至於高山地區則因受水氣移入影響，不排除會有降雪產生。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305735%2Fconversions%2Fj0AstNVUtB9HTmTiwVzAJJJnzpqEdQxCaYk5fiXO-cover_lg.webp&q=75"></div><p align="center"><em>2026年耶誕節將迎來首波強烈冷氣團或寒流，各地低溫可能下探10℃，高山可能會降雪。（圖／資料照）</em></p>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305735/conversions/j0AstNVUtB9HTmTiwVzAJJJnzpqEdQxCaYk5fiXO-cover_lg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年耶誕節將迎來首波強烈冷氣團或寒流，各地低溫可能下探10℃，高山可能會降雪。（圖／資料照）</em></p>
 
 氣象署今日表示，23、24日各地白天高溫約24至26 ℃ ，夜間及清晨低溫16至20 ℃ 。週五起受強烈冷氣團南下影響，週六至週日清晨為冷空氣影響最明顯時段，中部以北、宜花、南部地區及金門、馬祖等地，低溫均下探10 ℃ ，2千公尺以上高山地區則可能會出現降雪情形。
 
@@ -620,6 +900,8 @@ SpaceX表示，NASA期盼能在未來幾年內，透過星艦幫助建造太空�
 
 此外，雪季期間如遇路面結冰或積雪，南投縣風景區管理所將於每日下午3時發布預警性封路訊息，封路期間為下午5時至隔日上午7時，除公務車及剷雪車外，禁止其他各類車輛通行。
 
+
+---
 ### 國安基金擬增至實質1兆元 朝野有共識剔除四大基金
 
 *2026-12-23 13:08｜更新：2026-12-23 15:06｜許家瑞*
@@ -648,6 +930,8 @@ The Wealth Alliance總裁暨董事總經理艾瑞克．迪頓（Eric Diton）表
 
 財政部指出，過去9次護盤都未曾動用四大基金借款，是否全數剔除，尊重立法院審議結果。國安基金規模能否順利倍增至1兆元，最快23日有望完成委員會初審，後續修法進度備受市場關注。
 
+
+---
 ### 勞動新制元旦上路 最低工資調升、產假增至14週
 
 *2026-12-23 13:27｜更新：2026-12-23 15:05｜沈志明*
@@ -658,6 +942,8 @@ The Wealth Alliance總裁暨董事總經理艾瑞克．迪頓（Eric Diton）表
 
 而為強化育兒經濟支持，《就保法》修法後，投保薪資上限與勞保脫鉤，調高到5萬600元；放寬育兒留職停薪津貼請領條件，子女年齡由原來滿3歲前，修正為8歲以下、未滿9歲，以及保險年資條件由滿1年以上修正為滿6個月以上。此外，也增訂雙親均領滿6個月的育兒留職停薪津貼，可各再請領3個月的津貼。
 
+
+---
 ### 調查：新鮮人月均薪3萬3602元 僅高於明年最低工資2700元
 
 *2026-12-23 13:52｜更新：2026-12-23 15:05｜郭俊麟*
@@ -680,6 +966,8 @@ The Wealth Alliance總裁暨董事總經理艾瑞克．迪頓（Eric Diton）表
 
 專家指出，調升最低工資有其必要性，但政府也應透過其他政策，改善薪資未能同步提升的低薪族群。也建議新鮮人強化專業知識及技能，提升職場競爭力。
 
+
+---
 ### 台南新營鐵皮建築火警釀3死 另6人受傷意識清楚
 
 *2026-12-23 14:23｜更新：2026-12-23 15:04｜溫正衡*
@@ -702,6 +990,8 @@ The Wealth Alliance總裁暨董事總經理艾瑞克．迪頓（Eric Diton）表
 
 由於大門處放滿電動車以及機車，加上目擊者表示火警前有聽到爆炸聲，是否就是為起火點，還有待火調人員進一步釐清。而其餘傷患目前仍在醫院治療觀察中。
 
+
+---
 ### 跨境運毒集團涉以郵包藏毒 主嫌及共犯等8人遭逮捕
 
 *2026-12-23 14:27｜更新：2026-12-23 15:04｜王龍韜*
@@ -722,6 +1012,8 @@ The Wealth Alliance總裁暨董事總經理艾瑞克．迪頓（Eric Diton）表
 
 警方強調，連假期間嚴格防制毒駕，危害交通與行人安全，後續也將持續加強，網路毒品犯罪情資蒐整，而針對查獲的每起毒品案件也會持續向上溯源，追查幕後供毒者與販毒網絡，從源頭來阻斷毒品流通。
 
+
+---
 ### 高雄廚師確診登革熱 曾赴國民市場採買
 
 *2026-12-23 13:37｜更新：2026-12-23 15:03｜蔡明孝*
@@ -744,6 +1036,8 @@ The Wealth Alliance總裁暨董事總經理艾瑞克．迪頓（Eric Diton）表
 
 截至22日，全國累計登革熱病例302例，本土病例36例，從分布範圍來看，高雄疫情相對嚴峻，本土病例已達31例，也讓市府不敢大意，呼籲12月1日起曾到過國民市場的民眾主動採檢，讓疫情被有效掌握。
 
+
+---
 ### 以色列新總理艾森科特訪美 川普稱暫無攻擊伊朗計畫
 
 *2026-12-23 13:47｜更新：2026-12-23 15:03｜黃韻玲*
@@ -770,6 +1064,8 @@ The Wealth Alliance總裁暨董事總經理艾瑞克．迪頓（Eric Diton）表
 
 然而，以軍同一天再度空襲加薩市，造成至少3人死亡。路透社指出，艾森科特12月10日上任以來，加薩已有超過40名巴勒斯坦人喪命，其中至少包括6名兒童及3名婦女。
 
+
+---
 ### 俄烏耶誕停火前戰事升溫 札波羅熱、基輔遇襲
 
 *2026-12-23 14:13｜更新：2026-12-23 15:02*
@@ -790,13 +1086,15 @@ The Wealth Alliance總裁暨董事總經理艾瑞克．迪頓（Eric Diton）表
 
 澤倫斯基與美國總統川普（Donald Trump）通話後透露，近期將收到新一批關鍵防空彈藥。在美方斡旋下，俄烏雙方敲定在西方耶誕節、元旦及東正教耶誕節，共實施3次、各48小時的假日停火，第1波將在24日生效。
 
+
+---
 ### 日本京成電鐵押上線列車出軌 疏散130乘客、造成5人受傷
 
 *2026-12-23 14:03｜更新：2026-12-23 19:17｜陳詩童*
 
 日本東京的墨田區，今（23）日發生電車出軌意外。京成電鐵的「押上線」，一列普通列車，在當地上午時間8時40分左右，第 3、4節車廂突然脫軌傾斜，造成5名乘客受傷送醫。這起事故不只導致多條路線停駛，還造成往返羽田機場與成田機場的交通班次大亂。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305743%2Fconversions%2FZI7w32x8Gle18DwpvSqW1iE1Snfz8tbbLf1T3LRu-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305743/conversions/ZI7w32x8Gle18DwpvSqW1iE1Snfz8tbbLf1T3LRu-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 停在軌道上的電車，冒出微微的白色煙霧，消防人員急忙趕到現場救援。23日日本時間上午8時40分左右，東京京成電鐵的押上線，一列從京急久里濱車站開往青砥車站的列車，經過押上站與京成曳舟站之間的高架路段時，突然發生脫軌意外，讓乘客餘悸猶存。
 
@@ -812,6 +1110,8 @@ The Wealth Alliance總裁暨董事總經理艾瑞克．迪頓（Eric Diton）表
 
 這起意外也嚴重影響首都圈與機場的交通連結情況。由於這條路線，往南連接羽田機場、往北連接成田機場，到當地下午1時半，有許多跨路線循環使用的各家列車，無法按照原定時間運行，嚴重影響往返2大機場的車班、大幅誤點。
 
+
+---
 ### 宜蘭信大水泥弊案擴大 林姿妙長子、次子遭聲押
 
 *2026-12-23 14:44｜更新：2026-12-23 20:32｜林敬倫*
@@ -830,6 +1130,8 @@ The Wealth Alliance總裁暨董事總經理艾瑞克．迪頓（Eric Diton）表
 
 檢方訊後，發現林家套利後，有立即提領現金洗錢、掩蓋犯罪事實的情形，依貪污和洗錢罪嫌，聲押林家兄弟以及楊吉雄；另涉案的2名陳姓被告，則諭令100萬元交保。
 
+
+---
 ### 環團籲空品指標改採AQHI 環境部回應仍在評估中
 
 *2026-12-23 14:37｜更新：2026-12-23 15:11｜邱福財*
@@ -850,6 +1152,8 @@ The Wealth Alliance總裁暨董事總經理艾瑞克．迪頓（Eric Diton）表
 
 台健盟也指出，除了PM2.5，主要來自交通污染的二氧化氮也應做更完整監測，呼籲廣設即時空品感測器。環境部表示，目前已經在10縣市展開調查並與地方合作，希望增設交通測站。
 
+
+---
 ### 國科會攜手北科大、台大 開發矽穿孔新技術技轉國內大廠
 
 *2026-12-23 14:41｜更新：2026-12-23 15:11｜謝其文*
@@ -866,6 +1170,8 @@ AI運算需求持續成長，對於先進晶片的封裝檢測要求也越來越
 
 業者也透露，未來會持續依照製程的演進，配合客戶需求去調整檢測設備的模組。而深紫外光結合AI及時判讀的檢測技術，能降低產品損耗和檢測成本，強化我國在先進封裝與智慧檢測領域的國際競爭力，效益也可望反映在AI伺服器、手機與穿戴裝置的零售價上。
 
+
+---
 ### 費仔轉戰韓職 80萬美元合約加盟韓華鷹
 
 *2026-12-23 14:17｜更新：2026-12-23 15:10｜沈志明*
@@ -876,6 +1182,8 @@ AI運算需求持續成長，對於先進晶片的封裝檢測要求也越來越
 
 而費仔也透過球團表示，以團隊為優先目標，每場比賽將全力以赴，很期待與擁有聯盟最高熱情的韓華球迷見面。
 
+
+---
 ### 台大兒醫引進新型手術 先天性心臟病免開胸置換瓣膜
 
 *2026-12-23 14:25｜更新：2026-12-23 15:10｜莊志成*
@@ -894,6 +1202,8 @@ AI運算需求持續成長，對於先進晶片的封裝檢測要求也越來越
 
 院方表示，今（2026）年9月這種新型肺動脈瓣膜置換手術已納入健保給付，可為病人省下約百萬元醫療費。台大兒童醫院目前已完成全台首2例「沙漏型經導管肺動脈瓣膜置換」，希望未來能提供更多先天性心臟病人、多元且合適的治療選擇。
 
+
+---
 ### 三重警車與機車相撞 騎士傷重送醫不治
 
 *2026-12-23 14:36｜更新：2026-12-23 20:31｜陳泓屹*
@@ -918,6 +1228,8 @@ AI運算需求持續成長，對於先進晶片的封裝檢測要求也越來越
 
 律師認為，在實務中執行緊急任務時，必須符合特定要件，而若未盡到注意義務，仍可能構成刑法過失致死或過失傷害罪，執勤人員還是要落實防禦性駕駛，才能避免類似的意外發生。
 
+
+---
 ### 高捷工地漏油釀民眾車輛打滑 捷運局：要求承包商賠償
 
 *2026-12-23 14:22｜更新：2026-12-23 15:09｜許政俊*
@@ -938,6 +1250,8 @@ AI運算需求持續成長，對於先進晶片的封裝檢測要求也越來越
 
 民宅油污在上午清除完畢，由於建工路車流量不小，捷運局表示案發時受油污影響的汽機車駕駛，承包商已成立專門服務窗口協助登記，並從優辦理後續賠償事宜，後續也會啟動究責機制，依契約規定給予廠商裁罰處分。
 
+
+---
 ### 雲林今年18件獼猴滋擾通報 縣府設告示牌提醒勿餵食
 
 *2026-12-23 14:28｜更新：2026-12-23 15:09｜王威雄*
@@ -958,6 +1272,8 @@ AI運算需求持續成長，對於先進晶片的封裝檢測要求也越來越
 
 農業處就說，這次告示牌設置及更新地點有6處，包括龍過脈坪頂出入口、台3線林內往竹山路段以及林中國小、淵明國中旁等，提醒民眾不要餵食獼猴，若違者將依《雲林縣野生動物保育自治條例》開罰5000元至1萬5000元。
 
+
+---
 ### 台東金崙野溪溫泉遊客增 縣府籲前往安全場所泡湯
 
 *2026-12-23 14:35｜更新：2026-12-23 15:08｜章明哲*
@@ -976,6 +1292,8 @@ AI運算需求持續成長，對於先進晶片的封裝檢測要求也越來越
 
 縣府強調，河川溪流除了颱風期間會公告禁止民眾進入，平時步行進入無法約束，不過為了安全還是呼籲民眾到安全的場所泡溫泉。
 
+
+---
 ### 行政院公布普發現金1萬規劃 明年1/20登記、1/26領取
 
 *2026-12-23 12:20｜更新：2026-12-23 20:29｜張國樑*
@@ -998,11 +1316,13 @@ AI運算需求持續成長，對於先進晶片的封裝檢測要求也越來越
 
 行政院預計在1個月左右提出修法及配套，喊話朝野共同設法彌補照顧空窗期，而不是造成更大的社會裂隙。
 
+
+---
 ### 新北泰山家具廠大火無人傷亡 消防籲鄰近民眾關閉門窗
 
 *2026-12-23 10:44｜更新：2026-12-23 10:46｜吳仲安*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305729%2Fconversions%2FTJh9BHsOP1HyekjH2PI8B4Unegel15tIk2HC6SE0-cover_lg.webp&q=75"></div><p align="center"><em>（圖／警消提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305729/conversions/TJh9BHsOP1HyekjH2PI8B4Unegel15tIk2HC6SE0-cover_lg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>（圖／警消提供）</em></p>
 
 ?xml encoding="utf-8" ?
 
@@ -1010,12 +1330,14 @@ AI運算需求持續成長，對於先進晶片的封裝檢測要求也越來越
 
 新北市泰山區一處家具行今日清晨4時36分發生火警，2層樓鐵皮建築物全面燃燒，並延燒周邊免洗餐具包裝工廠等4棟建築，消防人員於上午6時54分控制火勢，初估燃燒面積約6000平方公尺，所幸無人傷亡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305730%2Fconversions%2F01MAGCPA089SBF3HJPWEF5SY6B-webp.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305730/conversions/01MAGCPA089SBF3HJPWEF5SY6B-webp.webp?w=800&ssl=1&quality=75"></div>
 
 新北市消防局長陳崇岳表示，因家具行縱深長，共派遣109車、280人，並出動雲梯車以高空射水灌救。由於該家具行所在地緊鄰加油站，現場第一時間已將閥門關閉，確保安全。
 
 由於火災產生大量濃煙，警消也提醒包含泰山及鄰近新莊、三重與林口等地民眾，應將家中門窗緊閉，如要外出請配戴口罩，以避免吸入有害物質。
 
+
+---
 ### 阿根廷球王馬拉度納猝逝案宣判 醫療團隊遭判最重10年
 
 *2026-12-23 08:33｜更新：2026-12-23 09:24｜靳元慶*
@@ -1042,6 +1364,8 @@ AI運算需求持續成長，對於先進晶片的封裝檢測要求也越來越
 
 儘管一審做出重判，但由於阿根廷法律規定在所有上訴程序走完前，被告暫不用入獄，外界預估二審程序恐將耗時超過1年以上，這場圍繞世紀球王之死的司法攻防還沒畫下句點。
 
+
+---
 ### 超級聖嬰現象帶來極端降雨 南美各國頻傳洪災與土石流
 
 *2026-12-23 08:58｜更新：2026-12-23 09:24｜彭耀祖*
@@ -1068,6 +1392,8 @@ AI運算需求持續成長，對於先進晶片的封裝檢測要求也越來越
 
 聖嬰現象持續影響南美洲氣候，從安地斯山區的致命土石流，到低地流域的洪水氾濫，與跨國交通中斷，各國的基礎設施與救災應變能力都面臨嚴峻考驗。
 
+
+---
 ### 日本商界組團出訪中國 盼放寬關鍵原料出口限制
 
 *2026-12-22 21:36｜更新：2026-12-22 21:36｜游沛駿*
@@ -1088,6 +1414,8 @@ NHK記者寺田麻美報導，「中國目前內需疲軟，經濟有減速跡�
 
 除了本次出訪，明年3月預計也將有日本的大型經濟代表團訪問中國。雖然在經貿方面，兩國的接觸並未中斷，但在政治情勢敏感的當下，要推動實質進展，仍然有一定難度。
 
+
+---
 ### 馬來西亞執政聯盟陷分裂 副首相撤回支持內閣集體請辭
 
 *2026-12-22 21:31｜更新：2026-12-22 21:33｜曾惠敏*
@@ -1106,6 +1434,8 @@ NHK記者寺田麻美報導，「中國目前內需疲軟，經濟有減速跡�
 
 有民眾主張政府應該先維持現狀，爭取時間來處理問題，以維持政局穩定。但也有人擔心，僵局如果持續惡化，恐怕被迫提前舉行大選，也將嚇跑投資信心，對大馬的經濟形成衝擊。
 
+
+---
 ### 礦場排廢污染河川 智利政府勒令停工徹查
 
 *2026-12-22 21:25｜更新：2026-12-22 21:32｜游沛駿*
@@ -1128,6 +1458,8 @@ NHK記者寺田麻美報導，「中國目前內需疲軟，經濟有減速跡�
 
 智利是全球最大的產銅國，光是這次被汙染的礦坑，在去（2025）年就產出了超過16萬噸的銅。不過，要如何兼顧產業發展，以及生態環境，是智利政府始終面對的難題。
 
+
+---
 ### 印尼西爪哇、蘇門答臘暴雨釀災 部分道路水淹成河
 
 *2026-12-22 21:19｜更新：2026-12-22 21:33｜曾惠敏*
@@ -1144,13 +1476,15 @@ NHK記者寺田麻美報導，「中國目前內需疲軟，經濟有減速跡�
 
 公車駕駛宣稱剎車失靈，警方調閱監視器發現，公車當時約以60公里時速前進未減速，已經逮捕司機，調查是否誤踩油門。印度交通事故頻傳，上個（11）月在阿薩姆邦，也有公車與貨櫃卡車相撞，造成26人不幸罹難。
 
+
+---
 ### 南極海冰持續消融 皇帝企鵝被迫遷徙
 
 *2026-12-22 20:10｜更新：2026-12-22 21:30｜林意慈*
 
 南極企鵝為了生存，開始搬家。海冰不斷消融，有些皇帝企鵝跋涉數十公里，另覓育雛地點，頰帶企鵝的處境更不樂觀，族群數量銳減，而在澳洲塔斯馬尼亞，原生動物也面臨生存危機，威脅牠們的竟是四處遊蕩的貓。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305717%2Fconversions%2FnfwPBWnY9Jj3nxFN0SCMAwy3yMbjBwawUkpnqf2f-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305717/conversions/nfwPBWnY9Jj3nxFN0SCMAwy3yMbjBwawUkpnqf2f-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 毛茸茸的皇帝企鵝幼鳥依偎在成鳥身旁，得等到長出防水羽毛才能下海覓食，腳下的冰層就是牠們的育嬰室，但今（2026）年受聖嬰現象影響，南極部分地區海冰面積再創新低，有些皇帝企鵝乾脆舉家搬遷。
 
@@ -1170,6 +1504,8 @@ NHK記者寺田麻美報導，「中國目前內需疲軟，經濟有減速跡�
 
 塔斯馬尼亞現行法規並未禁止飼主讓家貓在外遊蕩，但近期政策諮詢顯示，民眾普遍支持限制牠們外出。州政府預計明（2027）年公布新的管理計畫，希望讓家貓少一點自由，原生動物就能多一點生存空間。
 
+
+---
 ### 台南殺警案二審改判無期 卓揆支持上訴認制度有檢討必要
 
 *2026-12-22 19:39｜更新：2026-12-22 20:29｜吳嘉堡*
@@ -1192,8 +1528,10 @@ NHK記者寺田麻美報導，「中國目前內需疲軟，經濟有減速跡�
 
 <div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305534/conversions/BI82gEnqaGh9gnROiCJgbnwZvPp8tVC16hdNXfbm-og_jpg.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>林信吾殺警案二審改判無期 事件始末與判決理由一次看 ｜ 公視新聞 PNN</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news.pts.org.tw/favicon-96.png?w=800&ssl=1&quality=75"></div>
 
+
+---
 ### 在野黨批憲判8提高死刑門檻 府方：法務部執行程序嚴謹
 
 *2026-12-22 19:39｜更新：2026-12-22 20:50｜陳昌維*
@@ -1218,6 +1556,8 @@ NHK記者寺田麻美報導，「中國目前內需疲軟，經濟有減速跡�
 
 民進黨團表態，可以審慎討論；因為法務部也已提出修正草案，明定故意殺人、殺人未遂，以及兒少遭虐致死或重傷等案件，經判處無期徒刑或有期徒刑10年以上者，不適用假釋規定，就待朝野凝聚共識。
 
+
+---
 ### OpenAI揭旗下模型出現異常 自行訓練語言模型稱「女兒」
 
 *2026-12-22 19:39｜更新：2026-12-22 20:50｜徐家仁*
@@ -1238,6 +1578,8 @@ OpenAI最新的航海家計畫，首先推出的功能強大的模型GPT-Ada，�
 
 至於歐洲方面，歐洲央行ECB監管下的各商業銀行，從去（2025）年到今年的網路攻擊大幅增加。ECB提醒民眾，為了預防銀行在網路攻擊下無法提款或刷卡，最好隨身準備少量的現金，以備不時之需。
 
+
+---
 ### 新疆通報3例MERS感染已1死 疾管署籲醫療院所防院內感染
 
 *2026-12-22 19:39｜更新：2026-12-22 20:28｜莊志成*
@@ -1248,7 +1590,7 @@ OpenAI最新的航海家計畫，首先推出的功能強大的模型GPT-Ada，�
 
 <div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305420/40PNtRipAdMeLYo3SL77Cxv5UQIawQWyks4EzVry.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中國新疆3人確診MERS 其中1人死亡 ｜ 公視新聞 PNN</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news.pts.org.tw/favicon-96.png?w=800&ssl=1&quality=75"></div>
 
 疾管署副署長曾淑慧表示，「韓國有發生MERS，同樣是MERS的院內感染的群聚事件，我們就要求醫療院所要落實門急診的一個檢傷的分流，還有他們要特別去注意，這些呼吸道感染症狀個案的一個辨識。」
 
@@ -1260,6 +1602,8 @@ OpenAI最新的航海家計畫，首先推出的功能強大的模型GPT-Ada，�
 
 疾管署表示，MRES為我國第五類法定傳染病，目前尚無MERS本土或境外移入確定病例，自2012年10月15日起，針對通報不明原因肺炎個案與流感併發重症陰性個案，每年進行MERS-CoV核酸檢驗約500多例，檢驗結果皆為陰性。
 
+
+---
 ### 工人疑突中風困13樓吊臂駕駛艙 台中消防高空吊掛救出
 
 *2026-12-22 20:48｜更新：2026-12-22 20:58｜彭煥羣*
@@ -1282,6 +1626,8 @@ OpenAI最新的航海家計畫，首先推出的功能強大的模型GPT-Ada，�
 
 台中市勞工局則表示，工地發生疑似過勞案件，後續如確認符合疑似職業促發腦血管，及心臟疾病的調查條件，將依勞動部規定啟動調查，倘若有違反勞動法令情事，將依法處理。
 
+
+---
 ### 玉山降冰霰、冰珠 玉管處籲經驗不足無裝備勿登頂
 
 *2026-12-22 20:51｜更新：2026-12-22 20:58｜邱植培*
@@ -1292,7 +1638,7 @@ OpenAI最新的航海家計畫，首先推出的功能強大的模型GPT-Ada，�
 
 <div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305647/conversions/82eEbuG3KYxCjZXeijbUkzoMV632eMuDSXdwQ15o-og_jpg.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>六旬男攀中央尖山失溫罹難 直升機吊掛遺體下山 ｜ 公視新聞 PNN</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news.pts.org.tw/favicon-96.png?w=800&ssl=1&quality=75"></div>
 
 大陸冷氣團來襲，登山不只要防失溫，遇降雪危機更大，玉山20日降下冰霰冰珠，主峰線碎石坡積雪結冰，玉山國家公園管理處公告雪地服務管制措施，提醒沒裝備及經驗不足的人，千萬別勉強登頂，呼籲撤退也是一種勇敢。
 
@@ -1308,6 +1654,8 @@ OpenAI最新的航海家計畫，首先推出的功能強大的模型GPT-Ada，�
 
 玉管處強調，會在持續降雪結冰時，對無經驗與裝備者，加強宣導回頭是岸，但國內在開放山林之後，並不會因降雪就封山，但要再次疾呼，高山救援難度高，時間拉長也讓搜救人員蒙受極大危險。
 
+
+---
 ### 追撞國道緩撞車事故率前3車型 VOLVO、福特上榜
 
 *2026-12-22 19:39｜更新：2026-12-22 21:00｜謝其文*
@@ -1328,6 +1676,8 @@ VOLVO國際富豪汽車發出聲明表示，高度重視交通部公布之事故
 
 福特六和公司也聲明回應，對於交通部安全通告與相關宣導措施深表認同。也呼籲車主行駛時務必專注路況並掌握駕駛判斷，共同落實行車安全。
 
+
+---
 ### 《病主法》修正案三讀通過 不插管、急救由自己決定
 
 *2026-12-22 20:57｜更新：2026-12-22 21:05｜郭俊麟*
@@ -1354,8 +1704,10 @@ VOLVO國際富豪汽車發出聲明表示，高度重視交通部公布之事故
 
 <div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305653/conversions/NScnlefvK0pRO3g1MW4y6oPqsBR9Ip7BkpNp7qpL-og_jpg.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>《病人自主權利法》修正案三讀 預立醫療決定家屬不得代撤 ｜ 公視新聞 PNN</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news.pts.org.tw/favicon-96.png?w=800&ssl=1&quality=75"></div>
 
+
+---
 ### 勞動部擬明年1月提就服法修正 免除家庭雇主1個月照護空窗期
 
 *2026-12-22 20:13｜更新：2026-12-22 20:28｜許家瑞*
@@ -1384,6 +1736,8 @@ VOLVO國際富豪汽車發出聲明表示，高度重視交通部公布之事故
 
 不過雇主團體認為，像是重症家庭的負擔大，增加薪資會吃不消，認為移工應該依法履行工作契約。也強調，一旦修法免除空窗期，仍舊會有銜接不上的時段，政府應該精進公共照顧資源，緩解雇主的照顧壓力。
 
+
+---
 ### 盧秀燕3度拜會黃國昌 白營挺中市正副議長連任
 
 *2026-12-22 20:16｜更新：2026-12-22 20:27｜張國樑*
@@ -1408,6 +1762,8 @@ VOLVO國際富豪汽車發出聲明表示，高度重視交通部公布之事故
 
 對於民眾黨提出「藍白配」，陳炳甫表示，提案已帶回黨團討論，強調沒有破局一事，張志豪表示，持續等待藍營回應。
 
+
+---
 ### 英國版畢立可案 前市議員性侵妻子判終身監禁
 
 *2026-12-22 19:39｜更新：2026-12-22 20:30｜沈祿珮*
@@ -1416,9 +1772,9 @@ VOLVO國際富豪汽車發出聲明表示，高度重視交通部公布之事故
 
 聲援民眾高舉「為喬安討回公道」的標語，49歲的喬安在家人陪同下走進法院。這起被各界廣泛拿來與法國「吉賽兒畢立可案」集體迷姦案，相提並論的案件21日宣判。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F213735%2Fconversions%2Fcover-big.webp&q=75"></div><p align="center"><em>法國夫坦承下藥迷暈妻 使其失去意識遭人性侵 ｜ 公視新聞 PNN</em></p>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/213735/conversions/cover-big.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>法國夫坦承下藥迷暈妻 使其失去意識遭人性侵 ｜ 公視新聞 PNN</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news.pts.org.tw/favicon-96.png?w=800&ssl=1&quality=75"></div>
 
 英國保守黨前市議員楊恩，在長達13年間，多次對當時的妻子喬安下藥、性侵，還透過網路招攬陌生男子到家中，趁她失去意識時加以性侵，並拍下犯罪過程，上傳網路。
 
@@ -1434,6 +1790,8 @@ VOLVO國際富豪汽車發出聲明表示，高度重視交通部公布之事故
 
 案件在大陪審團正式起訴後，21日在麻州巴恩斯特布爾高等法院審理，彼得斯對所有指控都不認罪。他的律師主張雙方都是出於自願的。目前法院維持原有保釋條件，包括1萬美元保釋金、交出護照，以及禁止聯絡或公開談論指控他的女子。
 
+
+---
 ### 戰火影響歐洲天然氣均價漲7成 希臘酷寒小鎮取暖成本攀升
 
 *2026-12-22 21:00｜更新：2026-12-22 21:04｜陳詩童*
@@ -1456,6 +1814,8 @@ VOLVO國際富豪汽車發出聲明表示，高度重視交通部公布之事故
 
 這座天然氣田，儲量高達2兆立方公尺，相當於全球1年消費量的一半。原本預期將供應對中國的出口，但中俄之間，沒有談妥「西伯利亞力量2號」管線的定價與細節，加上俄國國內需求大增，整場投產儀式中，俄國完全沒提到中國，反而強調投產後，將會優先滿足國內冬季取暖需求。
 
+
+---
 ### 義大利多城爆發學生運動 青年抗議高通膨高失業率
 
 *2026-12-22 19:39｜更新：2026-12-22 21:17｜王雪靜*
@@ -1486,6 +1846,8 @@ VOLVO國際富豪汽車發出聲明表示，高度重視交通部公布之事故
 
 儘管校方允諾學生組織的訴求，但面對居高不下的通膨，低薪結構與超過2成的失業率，義大利年輕世代走上街頭，要的只是一個能看見未來的機會。
 
+
+---
 ### 破獲台籍嫌犯主導跨國仲介集團 招募泰籍人士以觀光簽非法打工
 
 *2026-12-22 19:39｜更新：2026-12-22 20:49｜蔡明孝*
@@ -1506,6 +1868,8 @@ VOLVO國際富豪汽車發出聲明表示，高度重視交通部公布之事故
 
 涉案的不法集團陸續從今（2026）年5月到9月間，偽造罹患肺結核、登革熱等疾病診斷證明，買家在內15人都被起訴，其中10人經法院裁定收押禁見。
 
+
+---
 ### 阿里山林鐵新一代客運列車 「森里號」明年元旦投入營運
 
 *2026-12-22 21:09｜更新：2026-12-22 21:16｜許政俊*
@@ -1530,8 +1894,10 @@ VOLVO國際富豪汽車發出聲明表示，高度重視交通部公布之事故
 
 <div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305089/GovgQXkNqWkNdgedNttpzqN6jqbO0ysZKe6w4RLu.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>阿里山林鐵「森里號」1/1上路 每日增開往返各1班次列車 ｜ 公視新聞 PNN</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news.pts.org.tw/favicon-96.png?w=800&ssl=1&quality=75"></div>
 
+
+---
 ### 高第逝世百年特展 透過沉浸式光影探索建築美學
 
 *2026-12-22 21:12｜更新：2026-12-22 21:16｜沈志明*
@@ -1548,13 +1914,15 @@ VOLVO國際富豪汽車發出聲明表示，高度重視交通部公布之事故
 
 就像玩遊戲，引發不同思考，主辧單位希望每個人都能從中獲得樂趣，而展場還有聖家堂不同時期的歷史建造照片、時間軸與文字解說，如何由構想逐步走向現實，更以3D模型，重現1926年高第逝世時，聖家堂的建造樣貌，見證接力完成建築夢想的歷程。
 
+
+---
 ### 《病人自主權利法》修正案三讀 預立醫療決定家屬不得代撤
 
 *2026-12-22 17:15｜更新：2026-12-22 17:18｜吳仲安*
 
 立法院今（22）日三讀通過《病人自主權利法》部分條文修正案，修法重點包括明定關係人不得妨礙醫療機構執行病人預立之醫療決定，也不得代為撤回或變更；擴大預立醫療照護諮商服務提供者；開放以電子文件形式簽署預立醫療決定，以及增列「最低意識狀態」為適用預立醫療之臨床條件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305653%2Fconversions%2FNScnlefvK0pRO3g1MW4y6oPqsBR9Ip7BkpNp7qpL-cover_lg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305653/conversions/NScnlefvK0pRO3g1MW4y6oPqsBR9Ip7BkpNp7qpL-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 《病人自主權利法》部分條文修正案於8月朝野協商取得共識後，今日在立院正式三讀通過，修正內容涵蓋8條預立醫療決定之相關條文。
 
@@ -1568,6 +1936,8 @@ VOLVO國際富豪汽車發出聲明表示，高度重視交通部公布之事故
 
 增列「最低意識狀態」為預立醫療決定適用的臨床條件，調整緩和醫療團隊照會程序，並明定主治醫師徵詢病人意願及啟動確認程序之義務，以及無法執行預立醫療決定時的協助轉診義務。
 
+
+---
 ### Mỹ thiết lập cơ chế theo dõi, siết xuất khẩu chip AI
 
 *2026-12-22 19:28｜更新：2026-12-22 19:29｜Tố Nga*
@@ -1586,6 +1956,8 @@ Dưới sức ép lớn từ chính phủ, tập đoàn NVIDIA buộc phải là
 
 Trong bài bình luận ngày 19/12, Bloomberg lật lại một tiền lệ đáng suy ngẫm từ thập niên 1950, khi kỹ sư hàng không vũ trụ hàng đầu của Mỹ - ông Tiền Học Sâm, từng bị quản thúc và trục xuất giữa làn sóng "Nỗi sợ Đỏ", để rồi sau khi hồi hương lại đặt nền móng trở thành "cha đẻ của ngành tên lửa Trung Quốc". Đặt song song với bối cảnh hiện tại, hãng tin này cảnh báo việc gia tăng hạn chế công nghệ chip và xuất khẩu sang Trung Quốc có thể khiến Mỹ phải đối mặt với các biện pháp trả đũa từ Bắc Kinh.
 
+
+---
 ### Trung Quốc chừa sẵn đất nhà ga cho Kim Môn tại sân bay Tường An
 
 *2026-12-22 19:27｜Tố Nga*
@@ -1604,6 +1976,8 @@ Giới chuyên gia quân sự nhận định cả Sân bay Tường An lẫn c�
 
 Theo phân tích của chuyên gia, Sân bay Tường An nằm trong phạm vi hỏa lực pháo binh của quân đội Đài Loan tại Kim Môn; nếu quân đội Trung Quốc khai thác sân bay này làm bàn đạp tấn công, thì chiến đấu cơ của họ sẽ có thể bị phá hủy. Trong kịch bản bộ binh Trung Quốc tìm cách vượt cầu Kim Hạ để xâm nhập, phía Đài Loan cũng có thể đánh sập công trình này nhằm cắt đứt đường tiến công. Dù vậy, các chuyên gia nhấn mạnh chính phủ vẫn phải xây dựng nhiều lớp phòng thủ để chủ động trước mọi biến số bất ngờ.
 
+
+---
 ### "Đổ mồ hôi nhận quà": Hơn 50.000 người trúng thưởng
 
 *2026-12-22 19:27｜Liên Hương*
@@ -1614,6 +1988,8 @@ Nhằm khuyến khích người dân rèn luyện sức khỏe, Bộ Thể thao 
 
 Vận động viên cầu lông từng giành huy chương vàng Olympic, đã trực tiếp tham gia bốc thăm, chọn ra 51.147 người may mắn, với tỷ lệ trúng thưởng khoảng 9%. Người trúng thưởng có thể nhận phiếu trên trang web Dòngzī từ ngày 18/1 năm sau. Từ năm 2027, chương trình sẽ được tích hợp vào cơ chế phiếu thể thao và triển khai theo bốn mùa trong năm. Người dân hoàn thành nhiệm vụ luyện tập thể chất hằng tuần và vượt qua khâu xét duyệt sẽ được nhận phiếu thể thao trị giá 50 Đài tệ, với 2 triệu suất mỗi mùa. Trong khi đó, tổng số tiền phiếu thể thao được sử dụng trong năm nay đã đạt khoảng 112 triệu Đài tệ. Người dân cần sử dụng hết số phiếu còn lại trước khi kết thúc năm.
 
+
+---
 ### "Bánh bao Đông Chí" ở Đài Nam, nét riêng giữa tục ăn chè trôi nước
 
 *2026-12-22 19:27｜Tố Nga*
@@ -1632,6 +2008,8 @@ Tục ngữ có câu "Đông Chí lớn như Tết", cho thấy vị thế trang
 
 Không khí Đông Chí tại miền Nam Đài Loan càng thêm rộn ràng khi các quán chè trôi nước ở Bình Đông đỏ lửa từ tinh mơ, tiểu thương tất bật giữa dòng người nối đuôi chờ đến lượt. Dù chọn vị ngọt ấm của chè trôi nước mừng đoàn viên hay hương mặn ngọt độc đáo của bánh bao Đông Chí, tất cả đều góp phần tạo nên một ngày Đông Chí đậm đà bản sắc địa phương tại Đài Loan.
 
+
+---
 ### Hoẵng rừng cúi đầu qua đường hầm, ghi lại khoảnh khắc quý hiếm
 
 *2026-12-22 19:25｜Liên Hương*
@@ -1644,6 +2022,8 @@ Hình ảnh chú hoẵng cúi nhẹ đầu khi đi qua đường hầm sinh thá
 
 Theo thống kê của Mạng lưới Quan sát động vật bị tai nạn giao thông Đài Loan, tính đến tháng 9/2025, toàn Đài Loan đã ghi nhận ít nhất có 36 lối đi sinh thái chuyên dụng. Ngoài ra, tổng số công trình hỗ trợ động vật trên đường, bao gồm hàng rào và biển cảnh báo, đã vượt 330 công trình.
 
+
+---
 ### ทลายนายหน้าข้ามชาติ คนไทยใช้ฟรีวีซ่าลักลอบทำงานในไต้หวัน
 
 *2026-12-22 19:21｜更新：2026-12-22 19:21｜พรญาณี งามจรัสฤทัย*
@@ -1652,6 +2032,8 @@ Theo thống kê của Mạng lưới Quan sát động vật bị tai nạn gia
 
 ทันทีที่เจ้าหน้าที่ของสำนักงานตรวจคนเข้าเมืองเข้าไปตรวจสอบหอพักแห่งนี้ ก็พบแรงงานต่างชาติผิดกฎหมายหลายราย เมื่อเดือนมีนาคมปีที่แล้ว เจ้าหน้าที่ได้จับกุมคนไทยที่ลักลอบเข้ามาทำงานเป็นแรงงานผิดกฎหมายในพื้นที่เมืองหยุนหลินและเจียอี้รวม 18 คน จากนั้นจึงทำการสืบสวนขยายผลพบว่า ชายแซ่กัวผู้ต้องสงสัยได้ร่วมมือกับนายหน้าฝั่งไทย อาศัยสิทธิ์ฟรีวีซ่าท่องเที่ยวชักชวนคนไทยเข้ามาทำงานในไต้หวัน ทั้งยังเรียกเก็บเงินหลายต่อ โดยแรงงานต้องจ่ายค่านายหน้าล่วงหน้า ถูกหักค่าจ้างวันละ 300 เหรียญไต้หวัน และจ่ายค่าเช่าที่พักอีกเดือนละ 3,000 เหรียญไต้หวัน นอกจากนี้ผู้ต้องสงสัยยังให้คนไทยด้วยกันเป็นผู้ดูแล คอยสั่งงานผ่านแอปแชต เก็บเงิน และควบคุมแรงงาน ซึ่งหลังสืบสวนนานกว่า 1 ปี เจ้าหน้าที่จึงสามารถทลายเครือข่ายนายหน้าผิดกฎหมายข้ามชาติได้สำเร็จ และจับกุมคนไทยที่ลักลอบทำงานโดยผิดกฎหมายรวม 42 คน พร้อมด้วยผู้ต้องสงสัยหลักและผู้ที่เกี่ยวข้องส่งดำเนินคดีแล้ว
 
+
+---
 ### ตร.ไทยบุกช่วยผู้อพยพในค่ายกักกันค้ามนุษย์บนเกาะ จ.กระบี่
 
 *2026-12-22 19:20｜จารุวรรณ สุทธิธนกูล*
@@ -1668,6 +2050,8 @@ Theo thống kê của Mạng lưới Quan sát động vật bị tai nạn gia
 
 ศาลออกหมายจับผู้ต้องหาชาวไทย 3 ราย ขณะนี้จับกุมได้แล้ว 1 ราย ท่ามกลางสงครามกลางเมืองในเมียนมาที่ยืดเยื้อจนชาวโรฮิงญาไม่สามารถเดินทางกลับบ้านเกิดได้ ประกอบกับค่ายผู้ลี้ภัยชาวโรฮิงญาในบังกลาเทศถูกตัดงบประมาณช่วยเหลือด้านมนุษยธรรม ส่งผลให้ชาวโรฮิงญาไร้สัญชาติและชาวบังกลาเทศตกเป็นเป้าของแก๊งค้ามนุษย์
 
+
+---
 ### สหรัฐฯ ดันใช้ระบบติดตามชิป คุมเข้มพันธมิตรส่งอุปกรณ์ผลิตชิปเข้าจีน
 
 *2026-12-22 19:19｜จารุวรรณ สุทธิธนกูล*
@@ -1688,6 +2072,8 @@ Theo thống kê của Mạng lưới Quan sát động vật bị tai nạn gia
 
 เมื่อวันที่ 19 ธันวาคม สำนักข่าวบลูมเบิร์ก ได้หยิบยกกรณีของเฉียนเสวียเซิน (錢學森) วิศวกรการบินและอวกาศระดับหัวแถวของสหรัฐฯ ในช่วงทศวรรษ 1950 ที่ถูกเนรเทศกลับจีนและกลายเป็น "บิดาแห่งขีปนาวุธจีน" พร้อมเตือนว่าการเพิ่มข้อจำกัดด้านเทคโนโลยีและการส่งออกชิปต่อจีน อาจนำมาซึ่งการตอบโต้จากจีน
 
+
+---
 ### หลายคนทานบัวลอยในวันตงจื้อ แต่ที่ไถหนานทาน “ซาลาเปาตงจื้อ”
 
 *2026-12-22 19:18｜จารุวรรณ สุทธิธนกูล*
@@ -1706,6 +2092,8 @@ Theo thống kê của Mạng lưới Quan sát động vật bị tai nạn gia
 
 นอกจากนี้ ร้านบัวลอยในเมืองผิงตงก็คึกคักไม่แพ้กัน พนักงานปั้นบัวลอยกันมือระวิง ชาวบ้านต่อแถวรอซื้อยาวเหยียด การทานบัวลอยและซาลาเปาตงจื้อ ล้วนทำให้บรรยากาศเต็มไปด้วยความอบอุ่น
 
+
+---
 ### กล้องจับภาพหายาก เก้งก้มหัวเดินผ่านทางลอดอุโมงค์
 
 *2026-12-22 19:17｜พรญาณี งามจรัสฤทัย*
@@ -1718,13 +2106,15 @@ Theo thống kê của Mạng lưới Quan sát động vật bị tai nạn gia
 
 เครือข่ายเฝ้าระวังสัตว์ถูกรถชนระบุว่า เดือนกันยายน พ.ศ. 2568 ไต้หวันมีทางสัญจรสำหรับสัตว์ป่าโดยเฉพาะที่ได้รับการขึ้นทะเบียนแล้วอย่างน้อย 36 แห่ง ขณะที่สิ่งอำนวยความสะดวกบนท้องถนนที่เป็นมิตรต่อสัตว์ป่า ซึ่งรวมถึงรั้วกั้นและป้ายเตือน มีจำนวนรวมกว่า 330 แห่ง
 
+
+---
 ### 高中教職員虐殺55隻倉鼠拍片牟利 日法院罕見判刑1年6個月
 
 *2026-12-22 17:00｜更新：2026-12-22 17:00｜吳思嬋*
 
 日本某高中教職員木村元紀因與2名女子合謀虐殺55隻倉鼠，還將過程拍攝影片販售牟利，日本地方法院昨（21）日依違反《動物福利法》，判處木村1年6個月監禁。日本專門處理動物虐待案件律師指出，這是日本動物虐待案件中罕見判處監禁案例，可做為未來相關案件的審判及調查先例。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305652%2Fconversions%2F4p0gvpHlnAbOdvXE1BYc0swLw9nQ8f6yOLvNWXUU-cover_lg.webp&q=75"></div><p align="center"><em>日本一名男子將虐殺倉鼠過程拍攝影片牟利，21日遭判處1年6個月監禁。圖非當事倉鼠。（圖／資料照）</em></p>
+<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305652/conversions/4p0gvpHlnAbOdvXE1BYc0swLw9nQ8f6yOLvNWXUU-cover_lg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>日本一名男子將虐殺倉鼠過程拍攝影片牟利，21日遭判處1年6個月監禁。圖非當事倉鼠。（圖／資料照）</em></p>
 
 日本一名高中教職員木村元紀，於今（2026）年2月和3月間分別與2名女子合謀，在岩手縣瀧澤市的飯店中，以踩踏方式虐殺55隻倉鼠，甚至還拍攝下施虐過程影片販售牟利，日本盛岡地方法院21日依 違反《動物福利法》 ，判處木村1年6個月監禁與29萬日圓罰金。
 
@@ -1736,6 +2126,8 @@ Theo thống kê của Mạng lưới Quan sát động vật bị tai nạn gia
 
 日本專門處理動物虐待案件的非營利組織「動物辯護團」律師岸本悟指出，日本虐待動物相關案件很少有被判處監禁者， 這是一項具有里程碑意義的判決 ，可以為未來的審判和調查樹立先例。
 
+
+---
 ### AS larang penjualan cip canggih, terapkan sistem pelacakan, kontrol ekspor ke Tiongkok
 
 *2026-12-22 19:14｜更新：2026-12-22 19:14｜Maidin Hindrawan*
@@ -1754,6 +2146,8 @@ Di tengah tekanan pengawasan pemerintah, Nvidia yang sebelumnya mengklaim hal te
 
 Dalam sebuah artikel opini pada 19 Desember, Bloomberg mengingatkan kembali kasus Qian Xuesen, insinyur kedirgantaraan terkemuka AS yang mengalami tahanan rumah sebelum akhirnya diusir dari Amerika di tengah gelombang antikomunisme "Red Scare". Sekembali ke Tiongkok, Qian justru menjadi tokoh yang dikenal sebagai "Bapak Rudal Tiongkok". Bloomberg juga mengingatkan bahwa serangkaian langkah AS memperketat pembatasan teknologi cip dan ekspor ke Tiongkok berpotensi memicu tindakan balasan dari Tiongkok.
 
+
+---
 ### Bandara Xiang'an Xiamen resmi beroperasi Januari, Tiongkok siapkan lahan Kinmen
 
 *2026-12-22 19:13｜Maidin Hindrawan*
@@ -1771,364 +2165,3 @@ Pakar militer menganalisis bahwa Bandara Xiang’an maupun Jembatan Xiamen-Kinme
 ==Chen Kuo-ming//Editor Berita Majalah Defence International== Untuk menyerang Kinmen, sejujurnya (Tiongkok) tidak membutuhkan begitu banyak pangkalan (militer) terdepan Kinmen sejak dulu sudah berada dalam jangkauan Serangan drone kecil Tiongkok
 
 Namun pakar menilai, Bandara Xiang'an berada dalam jangkauan artileri Tentara Nasional Taiwan di Kinmen, maka kalau Tiongkok berencana memanfaatkan bandara tersebut sebagai batu loncatan untuk menyerang, pesawat-pesawat mereka berisiko dihancurkan oleh Taiwan. Sementara kalau pasukan darat Tiongkok mencoba menyerang melalui Jembatan Xiamen-Kinmen, militer Taiwan dapat menghancurkannya sebagai langkah pencegahan. Karena menyangkut keamanan nasional, pemerintah Taiwan perlu mempertimbangkan berbagai skenario dan menyiapkan strategi pertahanan berlapis guna menghadapi segala kondisi darurat.
-
-### Kementerian Olahraga bagikan koin olahraga kepada 50.000 pemenang
-
-*2026-12-22 19:13｜Shantina*
-
-Program "Sweat for Rewards" Kementerian Olahraga Taiwan yang diluncurkan September lalu disambut antusias oleh warga. Hari ini, lebih dari 50.000 pemenang diundi dari 560.000 lebih peserta untuk meraih koin olahraga senilai NT$500. Pada 2027, program ini akan mengintegrasikan koin olahraga dalam Program Olahraga Empat Musim.
-
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305655/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
-
-Pengundian dilakukan peraih emas Olimpiade bulu tangkis ganda putra, Wang Chi-lin. Sebanyak 51.147 pemenang terpilih dengan peluang menang 9%, dan dapat mengklaim hadiah mulai 18 Januari depan lewat Portal Olahraga Dongzi (500.gov.tw). Tahun depan, program "Sweat for Rewards" dibagi menjadi empat periode musiman. Peserta yang lolos verifikasi tugas olahraga mingguan berhak mendapat koin olahraga NT$50 dengan kuota terbatas 2 juta paket per musim. Hingga kini, koin olahraga tahun ini yang terpakai mencapai NT$112,6 juta. Sisa koin wajib digunakan sebelum akhir tahun.
-
-### Selain tangyuan, ada tradisi seabad menyantap Dongzhi Bao di Tainan
-
-*2026-12-22 19:15｜Maidin Hindrawan*
-
-Hari ini adalah perayaan Dongzhi, momen tradisional menyantap tangyuan atau ronde sebagai lambang keutuhan dan bertambahnya usia. Namun di Fucheng, Tainan, ada sajian musiman langka bernama Dongzhi Bao yang hanya dijual beberapa hari setahun. Mari simak filosofi di baliknya.
-
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305659/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
-
-Kulitnya terbuat dari tepung ketan yang kenyal, isiannya adalah sayuran asin yang ditumis bersama udang kering dan aneka sayuran lainnya, bagian atasnya ditaburi bubuk kacang tanah. Inilah "Dongzhi Bao", bakpao sayur dengan perpaduan asin, manis dan aroma menggugah selera yang menjadikannya kuliner khas yang telah diwariskan selama seabad di Tainan. Pemesanan awal di toko ini hanya dibuka selama dua hari per tahun, namun hampir 20.000 buah Dongzhi Bao langsung habis dipesan.
-
-==Pelaku usaha toko Dongzhi Bao== Pada pertengahan November, saya membuka pemesanan selama dua hari Dalam dua hari, satu setengah hari, semuanya habis dipesan Jumlahnya hampir 18 ribu buah
-
-Mengapa kebiasaan makan Dongzhi Bao hanya ditemukan di Tainan? Ternyata, tradisi ini menyimpan kearifan leluhur dalam menghemat bahan makanan. Zaman dulu, usai membuat tangyuan, masyarakat tidak tega membuang sisa adonan tepung ketan, maka menggunakannya untuk membungkus isian sayuran sehingga terciptalah variasi baru yang kemudian berkembang menjadi Dongzhi Bao yang diwariskan selama lebih dari seabad. Seiring waktu, penggunaan tepung ketan yang membutuhkan proses pembuatan rumit dan tidak tahan lama digantikan dengan tepung terigu, sementara varian isiannya pun semakin banyak, termasuk yang varian ditambahkan daging segar yang kini menjadi pilihan utama.
-
-Ada pepatah yang berbunyi "Dongzhi sama pentingnya dengan Tahun Baru Imlek." Untuk itu, Dongzhi Bao bukan sekadar sajian utama dalam penghormatan leluhur, juga kenangan lintas generasi yang menampilkan kebijaksanaan hemat leluhur.
-
-Merayakan Dongzhi, antrean panjang muncul di kios tangyuan di Pingtung
-
-Toko yang menjual tangyuan di berbagai pelosok Taiwan juga ramai dipenuhi pelanggan. Di kios di Pingtung, Taiwan selatan ini, antrean panjang muncul sejak pagi. Baik menyantap tangyuan atau Dongzhibao, setiap orang ingin mencicipi kehangatan dalam perayaan Dongzhi.
-
-### Kijang muncak menunduk saat lintasi jalur satwa, momen langka terekam
-
-*2026-12-22 19:09｜Shantina*
-
-Sejumlah jalan di Taiwan dilengkapi jalur khusus agar satwa liar bisa menyeberang aman tanpa tertabrak kendaraan. Taman Nasional Yangmingshan baru-baru ini berhasil merekam momen langka seekor kijang muncak menundukkan kepala saat melintasi terowongan bawah tanah satwa tersebut.
-
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305654/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
-
-Kijang muncak dengan mata bulat besar yang melintasi jalur khusus satwa sambil menundukkan kepala ini menjadi rekaman berharga Taman Nasional Yangmingshan. Biasanya, jalur tersebut didominasi mamalia kecil seperti musang luak, musang hidung putih, tikus berduri, dan celurut. Namun belakangan, kamera pemantau mulai merekam kijang muncak yang turut melintas.
-
-Data Jaringan Pengamatan Kematian Satwa Liar Taiwan (Taiwan Roadkill Observation Network) mencatat, hingga September 2025 terdapat sedikitnya 36 jalur ekologi terdaftar. Sementara itu, total fasilitas ramah satwa seperti pagar pembatas dan papan peringatan mencapai lebih dari 330 unit.
-
-### 美晶片出口管制法案對象擴及盟國 歐盟籲於生效前展開協商
-
-*2026-12-22 16:49｜更新：2026-12-22 16:50｜謝承恩*
-
-美國眾議院21日以331票贊成、0票反對的表決結果，通過新一輪晶片出口管制法案，除要求企業建立晶片追蹤機制，也要求荷蘭、日本等盟國加強限制對中國出口半導體製造設備，並賦予國會監督先進晶片出口的權力。除了中國對此表達堅決反對外，歐盟等盟友也喊話希望與美方在法案生效前進行協商。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305651%2Fconversions%2FElTAyd45r4iVe0GWOtmxKPz0HkXMPDoxpGH7t3YM-cover_lg.webp&q=75"></div><p align="center"><em>美國眾議院21日通過新一輪晶片出口管制法案，禁止向美國對手出口先進人工智慧晶片。（圖／資料照）</em></p>
-
-美國眾議院21日通過《2026 年出口管制現代化法案》，內容包含要求企業建立晶片追蹤機制，以防止晶片走私，同時 要求美國盟友對中國採取更嚴格的出口管制 。法案已獲美國參眾兩院通過，後續將送交總統川普簽署生效。
-
-外媒報導，該法案納入《AI監督法案》（AI Overwatch Act）、《晶片安全法案》（Chip Security Act），以及《MATCH法案》（MATCH Act）等3項法案的部分條文，包含 禁止向美國的對手，如中國、伊朗、古巴和北韓等國，出口先進的人工智慧晶片 ，並要求盟友跟進加嚴輸出半導體設備及維護服務，如荷蘭艾司摩爾（ASML）的浸潤式深紫外光（DUV）微影設備等，否則美國將單方面實施管制。
-
-荷蘭政府21日聲明表示， 該法案既不必要，也欠缺周全考量，強調 美國國會沒有任何理由迫使荷蘭等盟友修改出口管制政策。
-
-歐盟方面也對美國通過該法案表示遺憾，歐盟理事會主席柯斯塔（António Costa）指出，歐盟與美國是貿易與安全領域的堅實夥伴，歐盟也認同美方確保經濟安全及防止技術外洩的政策目標，但 具有域外效力的出口管制措施有違此一原則，並非盟國夥伴間適合的做法 ，呼籲美國在法案生效前與歐盟展開協商。
-
-中國外交部發言人郭嘉昆21日回應，堅決反對美方泛化國家安全、濫用出口管制、濫行非法制裁，呼籲美方尊重市場機制，停止將經貿問題政治化、武器化。至於日本方面，路透報導分析，新法可能對晶片設備製造商造成打擊，尤其是在利潤較高的維護及服務等業務。
-
-### 六旬男攀中央尖山失溫罹難 直升機吊掛遺體下山
-
-*2026-12-22 15:25｜更新：2026-12-22 15:26｜吳仲安*
-
-一名參與攀登中央尖山隊伍的約65歲趙姓男子，20日在木杆鞍部附近疑因淋雨失溫，無法自行前往山屋避難。中市消防局雖於隔日凌晨派員前往救援，但趙男仍於救難人員抵達前罹難，遺體今（22）日以直升機吊掛下山。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305647%2Fconversions%2F82eEbuG3KYxCjZXeijbUkzoMV632eMuDSXdwQ15o-cover_lg.webp&q=75"></div><p align="center"><em>消防署出動直升機搬運罹難者（圖／消防署特搜隊）</em></p>
-
-一支原定於17日至21日攀登中央尖山的14人登山隊伍，隊上一名年約65歲的趙姓男子，20日回程時於南湖溪木屋與木杆鞍部之間失溫，有躁動、胡言亂語情形，且無法自行前往山屋避難，隊伍因此向外求援。
-
-台中市消防局今日表示，20日晚間9時許獲報後，隨即於21日零時派遣梨山分隊前往現場救援，並出動太管處巡查員及協作支援。不過21日午間該登山隊領隊回報，趙男已呈OHCA。
-
-救難隊員抵達後確認趙男已經罹難，在將遺體安置後，消防署特搜隊22日上午出動直升機，將趙男遺體吊掛至東勢河濱公園，後續交由員警及家屬處理。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305648%2Fconversions%2F01MAEAAJN2HAB51AET36GPZ189-webp.webp&q=75"></div><p align="center"><em>罹難者遺體已載運下山（圖／台中市消防局）</em></p>
-
-根據太管處了解，趙男參與的登山隊伍應為自組團，申請入園時以約4團分開申請，但實際上為14人一起行進的隊伍。失事當天由於全隊腳程不一拉長隊伍，加上當時天候狀況不佳、該路段訊號也不好，導致並非所有成員都能互相掌握情況。20日下午5時該團即有人通報隊員失聯，但報案人在晚間抵達山屋，並未在趙男身邊。
-
-太管處指出，趙男因淋雨全身溼透導致失溫，雖有部分山友留在趙男身邊協助，但趙男失溫後可能因為體能耗盡而狀況不佳，導致健康狀況急轉直下。
-
-根據「 333原則 」，登山時若失溫超過3小時即會有生命危險，因此要優先防止失溫現象。 消防署 也呼籲，山區氣候變化迅速，尤其冬季高山環境溫差大、濕冷明顯，極易造成失溫風險；登山前也務必詳實規劃路線與備案，評估自身體能與技術能力，並建議攜帶衛星通訊設備（如inReach），以利碰上緊急狀況時爭取救援時間。
-
-### 美國會通過晶片出口管制法案 中國批濫用揚言反制
-
-*2026-12-22 13:18｜更新：2026-12-22 14:10｜靳元慶*
-
-美國再度加強對中國的科技管制，繼聯邦參議院無異議通過後，美國眾議院也在台灣時間22日清晨，以331比0的壓倒性票數，通過《2026年出口管制現代化法案》，要求出口的AI晶片必須加裝「位置追蹤機制」，嚴防走私到中國。
-
-這項法案目前已送交白宮，等待美國總統川普（Donald Trump）簽署生效。
-
-這次通過的包裹法案整合了多項嚴格規定，最受矚目的就是強制要求出口的高階AI晶片必須具備「位置驗證與追蹤」功能，一旦發現晶片被違法轉運或走私到中國等黑名單國家，美方就能第一時間掌握。
-
-此外，法案也要求歐、日等盟友採取同步管制標準，連舊款半導體設備的維修與銷售都要受限。
-
-外界分析，法案之所以能火速過關，與輝達（NVIDIA）執行長黃仁勳坦承與疑似涉及中國情報工作的女商人有婚外情有關。北京痛批美方濫用管制，揚言將採取反制措施，美中科技戰再度升溫。
-
-### 美國擬加強晶片出口管制 台廠將面臨客戶審查更嚴等挑戰
-
-*2026-12-22 14:26｜更新：2026-12-22 20:22｜郭俊麟*
-
-美國參眾兩院，通過晶片出口管制法案，尚待總統川普簽署。儘管目標鎖定中國，但台灣是全球先進製程，及AI伺服器的重要製造基地，恐難置身事外。專家分析，新措施有望拉大台灣與中國的先進製程技術差距，但AI伺服器供應鏈，也可能面臨客戶審查趨嚴、出貨時間拉長、合規成本增加等挑戰。經濟部強調，台廠主要提供高階AI晶片代工服務，不直接參與銷售，經濟部將持續關注，協助業者因應。
-
-美國參議院通過3項出口管制法案，被外界視為「最嚴格的晶片管制」，全力防堵先進晶片流向中國。
-
-美國共和黨籍聯邦眾議員布萊恩・馬斯特（Brian Mast）表示，「必須阻止中國接觸美國及其盟友的運算能力，只要中國無法購買我們的晶片、透過網路租用我們的晶片、走私我們的晶片、竊取我們的模型，也無法利用我們的工具來製造他們自己的晶片，我們就能維持在超級智慧領域的領先地位。」
-
-對於美國加強防堵晶片流向中國，中國外交部發言人郭嘉昆回應，將採取堅決措施，保護中國企業正當權益。
-
-中國強勢回應，將保護國內企業正當權益。外界猜測，中國接下來可能管制稀土反制美方。
-
-專家分析，台灣從先進製程、成熟製程到AI伺服器，都是全球重要生產基地，恐難置身事外。未來可能面臨客戶審查更嚴格、出貨時間變長、產品設計可能得加上加密技術，以及全球產能重新配置等考驗。
-
-經濟部回應，台廠主要提供晶片代工服務，不直接參與銷售，將與客戶共同遵守出口管制規範，持續關注美方執行細節，協助業者因應。
-
-知識力科技公司執行長曲建仲指出，「合規的成本一定會增加，因為你要讓這些晶片確保它的終端用途，代表供應商要去調查，這一定會增加成本。對產業來說就是增加一些額外成本，那可能同時會減少一些需求量。」
-
-中經院科技政策評估研究中心副主任戴志言認為，「原來的中國公司，會不會因為這些審查程式的複雜以及不可控制性，所以它開始轉向扶植中國自己的晶片，然後讓中國的晶片有機會趕上來，即使中國明（2027）年、後年開始，能夠做5奈米、7奈米，相對於台積電我們已經開始往1奈米以下這些技術推進的時候，它實質上還是落後在台灣的技術之下。」
-
-專家分析，新法生效前，不排除中國廠商提前拉貨，但後續訂單需求是否下滑，仍待觀察。不過，在法案生效前，台灣11月外銷訂單達1309.8億美元，年增79.4%。反觀，週二亞股走弱，台股收在3萬8667點，重挫853點，韓股下跌2.21%，日經225指數也下跌425點。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305651%2FElTAyd45r4iVe0GWOtmxKPz0HkXMPDoxpGH7t3YM.jpg&q=75"></div><p align="center"><em>美晶片出口管制法案對象擴及盟國 歐盟籲於生效前展開協商 ｜ 公視新聞 PNN</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
-
-### 員工遭同事以性影像威脅 工會批長榮航勤處置不當
-
-*2026-12-22 15:00｜詹淑雲*
-
-一名長榮航勤女性員工指控，長期遭到同部門男同事以性影像威脅、辱罵，公司今（2026）年8月雖決議成立性騷擾，卻未告知懲處結果，被害人最後被迫離職並罹患重度憂鬱症，今（22）日長榮航空企業工會偕同當事人出面痛批資方失責；勞動局則表示，若認定懲戒不適當將命限期改善，屆期未改可依《性別平等工作法》開罰2萬至100萬元。長榮航勤則回應，全案調查後，已依規定向主管機關通報，後續申訴人以電子郵件詢問具體懲處內容，也已回覆，未來將持續強化職場性騷擾防治。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305635%2Fconversions%2FJMu7s6LjKnugydNN26fhw2lYRBLDiakG1av538PQ-cover_lg.webp&q=75"></div>
-
-戴著帽子和口罩，長榮航勤一名女性員工指控，遭到同部門男同事長期以性影像威脅、辱罵，不滿公司今年8月決議「成立持續性職場性騷擾」，卻沒有告知任何懲處內容。加害人照常上班、持續騷擾，被害人最後被迫離職、身心重創。
-
-當事人說：「不從，影片就要被散布出去。那段時間我每天上班都很害怕。」
-
-長榮航空企業工會顧問周聖凱指出，「受害者在性騷擾調查成立之後，一直都不知道結果是什麼，而中間還不斷地繼續受到加害人的報復。」
-
-桃園市議員黃瓊慧表示，「離開了這個公司、失去了收入，甚至於還產生重度的憂鬱症，我相信這絕對不會是企業的個案。」
-
-工會和議員質疑公司處置不當，前晚才得知公司僅對加害人「記過一支」，強調全案以偷拍私密性影像威脅散布並要脅發生性關係，已嚴重觸及法律與道德底線，依法情節重大可予解僱，質疑公司在性騷擾成立後，卻沒有保護受害者，也未制止後續報復。
-
-桃園市勞動局勞動條件科長羅浩芸說明，「關於雇主針對事件的調查後，雖然性騷擾事件是成立的，但是對於懲戒結果，當事人表示是不服。所以我們針對事件進行了調查，介入了解事情的始末。」
-
-長榮航勤書面回應，全案調查後已依規定向主管機關通報，後續申訴人以電子郵件詢問具體懲處內容也已正式回覆，未來將持續強化職場性騷擾防治機制。勞動局則表示，若認定懲戒不適當將命限期改善，屆期未改可依《性別平等工作法》開罰2萬至100萬元。
-
-### 黃國昌喊立法推翻死刑門檻憲判 綠：無期徒刑不假釋可討論
-
-*2026-12-22 13:26｜更新：2026-12-22 14:30｜應磊奇*
-
-明德外役監逃犯林信吾殺害2名員警，一審判處2個死刑，全案上訴二審，台南高分院日前改判無期徒刑。行政院長卓榮泰今（22）日強調，支持台南高分檢提起三審上訴，也認為要檢討制度。國民黨立委羅智強批評，憲判第8號判決提高死刑門檻，民眾黨主席黃國昌喊話，下會期要推動立法推翻憲判8，並加速推動無期徒刑不得假釋的修法，民進黨團則表態朝野可以討論。
-
-台南殺警案被告林信吾一審判處死刑，日前二審改判無期徒刑，讓家屬與警界無法接受。卓榮泰表示，理解國人的痛心跟憤怒，支持台南高分檢提起三審上訴。
-
-行政院卓榮泰說：「希望法院能夠依照法令的事實、依照對社會危害的重要性，以及對未來執勤同仁的安全，更直接要對不法的個人或集團給予正面的法律打擊。」
-
-殺警案判決再次引起外界討論死刑議題，在野批評，總統賴清德任內，憲法法庭作出憲判8的判決，宣告死刑有條件合憲，死刑須經各級法院合議庭法官一致決，此舉提高死刑門檻，等同於達成實質廢死。
-
-羅智強批評，「法院再也判不出死刑定讞的判決，就是因為今日賴清德拒絕、不執行已經死刑定讞的死刑犯，就是因為民進黨提名的大法官作出憲判8實質廢死的判決。」
-
-黃國昌質疑，「30幾件死刑定讞的，有哪些現在因為評議簿不見，沒有辦法證明是不是有一致決，民進黨政府打算怎麼辦？」
-
-民眾黨主席黃國昌揚言，下會期將由黨團推動推翻憲判8的立法行動；而藍白也將加速「無期徒刑不得假釋」修法，對此民進黨團表態可以討論，也將持續督促相關部會強化警察執勤安全、犯罪被害人權益保障及殉職員警家屬照顧。
-
-民進黨立法院黨團幹事長莊瑞雄表示，「比如說殺人的、殺人未遂的，或者兒虐致死的，這些只要判處無期徒刑，甚至判處10年以上，只要涉及到這些重罪的、這些特殊的重大犯罪，全部都不得假釋，這個在立法院大家可以再來好好的討論。」
-
-目前全台有34名死刑定讞受刑人，其中4人已由檢察總長提起非常上訴，其餘30人由最高檢逐案審核中。法務部說明，確認個案符合法定執行要件後，將依法執行。
-
-### 陳其邁主持最後一次市政會議 稱卸任首要挑戰攀南橫三星
-
-*2026-12-22 13:29｜更新：2026-12-22 15:53｜徐靖壹*
-
-九合一選後，各地縣市政府即將迎來新政局。台北市長蔣萬安下一任期的小內閣布局，延攬跨黨派、跨縣市人才，被視為劍指未來大選的「戰鬥小內閣」，但他強調，「戰鬥」就是為所有台北市民的福祉。而在高雄，市長陳其邁今（22）日主持任內最後一次市政會議，除了叮嚀未來留任的首長謙卑執政、不忘初衷，也透露昨晚徹夜難眠，還夢到市政。
-
-高雄市長陳其邁說：「昨日晚上在睡覺的時候，還夢到跟市政有關的夢，突然就醒來。」
-
-任內最後一次市政會議，即將卸任的高雄市長陳其邁除了期勉十幾位留任的局處首長要保持初衷，把民眾的小事當作自己的事來解決，也不忘透露，25日之後的首要任務就是挑戰3座百岳「南橫三星」，但被問到會不會邀請前總統蔡英文一起？他笑著回應。
-
-陳其邁說：「小英是爬郊山，這個程度跟我還有一段距離啦，她郊山可以啦，我去台北的話，有空就跟她一起去爬郊山。」
-
-同樣是任內最後一次市政會議，完成8年任期的盧秀燕細數任內建設，對於選前攻防的大里山區累積超過47萬噸垃圾議題，她更在臉書發文強調，大里掩埋場是中央核定、合法的衛生掩埋場，並不是非法垃圾山，並且提前完成零裸露的覆土作業。
-
-面對記者詢問是否要為2028年做準備、下午是否要拜會民眾黨團，盧秀燕則沒有正面回應。
-
-而在台北，成功連任的市長蔣萬安22日上午主持第一任期最後一次市政會議，新任期的小內閣名單不僅跨派系、跨縣市，更被外界解讀為「戰鬥小內閣」，他也回應，所謂的「戰鬥」是為了所有市民的福祉而努力。
-
-蔣萬安表示，「我想這一次我們團隊的改組，主要就是來自不同的縣市，而且各個領域的專業人才，希望透過這樣治理經驗的分享，能為台北市接下來市政推動注入更多的新動能。」
-
-而外傳蔣萬安曾有意向民眾黨借將，延攬民眾黨秘書長周榆修出任社會局長，但最後對方選擇加入李四川的團隊，將出任新北市副市長，蔣萬安也表示「樂見其成」，期盼雙北接下來有更多合作機會。
-
-### 自費剖腹產品質獎勵指標調整 健保署：項目費用仍須報請核定
-
-*2026-12-22 13:34｜更新：2026-12-22 14:09｜莊志成*
-
-健保署明（2027）年元旦起，將自選剖腹產的自費金額門檻移出品質獎勵指標，引發漲價疑慮。健保署澄清，自費項目及金額仍須經地方衛生局核定，院所不得任意調漲。
-
-現代人晚婚晚育多，有部分產婦因考量個人需求，會自行要求剖腹產，不過明年起健保將放寬孕產婦照護品質獎勵條件，取消自費剖腹產收費門檻，未來剖腹產自費可能會變貴。
-
-台北市民周小姐認為，「對弱勢的群體如果要生育的話，就會產生更多的困難，但是現在又愈來愈不想生，所以我不確定這個政策是好還是不好。」
-
-台北市民陳小姐則說：「剖腹產大概只占花小孩的花銷的1%可能都沒有吧，所以我覺得不會影響。」
-
-健保署表示，為鼓勵院所提供孕產婦連續照護，訂定品質獎勵機制，不過從明年元旦起，現行4項指標中，包括孕期照護率、產後再住院率、低出生體重率等3項指標維持，但取消自費剖腹產收費門檻，並新增妊娠糖尿病產後照護，未來只要符合條件，院所可領取每件450點健保獎勵點數。
-
-不過外界也擔憂，院所可能任意調漲剖腹產費用，或巧立名目收費。
-
-台灣醫務管理學會理事長洪子仁表示，「也必須要跟自費剖腹產的產婦充分溝通以後，取得她同意，才能夠收取這樣的金額。」
-
-健保署主任祕書劉林義指出，「自費的部分你不是隨便亂收價的喔，你有一定的收費的項目跟一定收費的金額，項目跟金額都要報，當地的衛生局要同意。」
-
-衛福部長石崇良則呼籲民眾，不要因為生辰八字等需求選擇自費剖腹產，建議聽取醫師的專業判斷與建議，因為剖腹產還是有其風險。根據健保署統計，去年全國醫療院所共有777件自行要求剖腹產，占生產案件0.95%。
-
-### 高雄正義市場春捲釀208人中毒 消基會助62人提團訟求償780萬
-
-*2026-12-22 13:37｜更新：2026-12-22 14:08｜蔡明孝*
-
-今（2026）年清明連假期間，高雄市正義市場一間春捲老店發生集體食物中毒事件，累計造成208名消費者身體不適，市府稽查法辦業者，也協助民眾求償。截至目前還有70名受害民眾和業者未達成和解，今（22）日上午，消基會協助其中62人提起團體訴訟，求償金額約780萬元，而這間春捲老店從事發後至今已超過半年沒營業。
-
-疑似食物中毒民眾4月7日受訪時表示，「86歲阿公手腳沒力啦，因為他住2樓，連自己爬起來去上廁所的力氣都沒有。」
-
-民眾家中好幾人吃完春捲上吐下瀉，今年4月清明連假期間，高雄苓雅區正義市場一間超過40年的春捲老店發生集體食物中毒，多人檢驗出沙門氏菌陽性，市府開罰業者，也協助消費者向業者求償，至今還有70名民眾未達成和解。
-
-高市行國處消保室主任殷茂乾指出，「總共有受理208位消費者的申訴，總共有138位達成和解，有70位因為雙方面解決方案沒達成共識。」
-
-其中62人委請消基會打團體訴訟，另外8人決定自行提告或做後續處理，團訟求償金額超過700萬元。
-
-消基會南區分事務所主委黃家豪表示，「賠償額的話，我們就依照《消保法》第51條規定，然後加計1.5倍的賠償金，合計總額是來到780餘萬。」
-
-團訟委任律師李衣婷說明，「除了《食安法》之外，《消費者保護法》這一塊，也是我們認為說，業者他沒有提供一個符合當代的安全規範標準的食品。」
-
-市府表示，每次與消費者協商，業者都親自到場。22日上午前往現場，發現攤位已清空。
-
-對於春捲店業者多久沒來營業，附近攤商說：「喔，好久了，差不多要半年多了。」
-
-周邊攤販說，春捲店在事發後就停業，只是市府清查發現業者沒有保險，等同理賠金額得自行負擔。消基會指出，因應可能求償無門的狀況，相關程序已處理，提告對象也擴及在場4名工作人員，而非單一攤商。
-
-### 俄軍自殺無人機襲哈爾科夫 烏克蘭控專挑平民下手
-
-*2026-12-22 13:42｜更新：2026-12-22 15:56｜沈祿珮*
-
-烏克蘭第2大城哈爾科夫最近淪為俄軍小型無人機的街頭狩獵場，光是11月就發生高達70起FPV「第一人稱視角無人機」的襲擊事件，這種能抗干擾的光纖無人機專挑平民與行駛車輛下手，讓當地民眾連日常通勤都得隨時奔逃保命。而東南部大城扎波羅熱21日有大學宿舍被炸，造成多人受傷。
-
-碎片從空中掉落，公車站旁的民眾四處奔逃，遭到攻擊的公車車窗玻璃碎裂，車頂也被炸出破洞。烏克蘭第2大城哈爾科夫一名商店員工和女兒下班時，聽見俄軍無人機發出嗡嗡聲並且朝她們飛來，2人來不及躲避，母親的手臂受到輕傷。
-
-哈爾科夫商店老闆奧西波娃表示，「早上8時一輛無軌電車遭到攻擊，下午1時半一輛公車被擊中，20分鐘後離開商店準備躲避的女子也遭到攻擊。」
-
-為了防範無人機襲擊，當地連超市都架起了防護網。哈爾科夫市長指出，全市11月共遭到俄軍攻擊150次，其中70次出動了FPV「第一人稱視角無人機」，而這類無人機約有1成是透過光纖操控，由於具備高機動性、成本低廉且能精準鑽入狹小空間的特性，在烏俄戰爭中常被綁上炸藥作為一次性使用的自殺式無人機來執行精準打擊。
-
-哈爾科夫距離俄羅斯邊境僅約25到30公里，這批襲擊哈爾科夫的FPV無人機中約90%為無線電遙控，但已有10%採用光纖控制，能直接避開烏軍的電子戰干擾與無人機偵測器，甚至能在路旁潛伏長達數小時再發動攻擊，但俄方始終否認蓄意鎖定平民。
-
-員警將傷者送上救護車，救護人員也在現場替傷患處理傷勢。烏克蘭東南部的扎波羅熱市21日遭到俄軍攻擊，當地國立大學宿舍的7樓和8樓受損，鄰近校舍的窗戶也遭到波及，這起攻擊造成至少14人受傷。
-
-烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）表示，俄軍近期加強攻擊扎波羅熱，全市已有超過半數公寓大樓受損。
-
-而入冬以來，俄軍持續攻擊烏克蘭基礎設施，導致多個地區大規模停電。澤倫斯基表示，基輔、哈爾科夫和赫爾松等地能源供應依舊吃緊。
-
-澤倫斯基指出，「能源部必須確保增加電力進口以滿足民眾需求，很遺憾目前這方面做得還不夠。」
-
-目前烏克蘭西部的特諾皮爾州和東北部的蘇米州仍在搶修遭俄軍攻擊的基礎設施，對此澤倫斯基也要求加快提升國內輸電能力，讓更多電力能送往供應吃緊的中部和東部地區。
-
-### 基隆正副議長將選舉 2藍議員退黨、綠將自推人選
-
-*2026-12-22 14:57｜更新：2026-12-22 15:05｜許家瑞*
-
-基隆市議會新任正、副議長選舉將在25日登場。國民黨敲定由連恩典、呂美玲參選，昨（21）日卻有兩名資深議員退黨，讓藍營席次由13席變為11席，與民進團黨11席一樣，讓選情出現變數。
-
-國民黨基隆市黨部22日舉行記者會，要求基隆市議會議長選前退黨的2名議員蔡旺璉和藍敏煌，要向支持國民黨的選民說清楚、講明白，為什麼在黨團需要的時候卻退黨。
-
-國民黨立委吳宗憲指出，「送給我們蔡議員一句話。一個人是可以卸下議長的職務，也可以脫下政黨的背心，但是他不能連同別人曾經給過他的信任，也一併的脫下來。」
-
-國民黨立委黃建賓則說：「應該要向那些因為國民黨提名、因為認同國民黨，而投下選票的基隆市民，交代自己的政治責任。」
-
-基隆市議會新任正、副議長選舉將在25日登場，國民黨敲定由連恩典、呂美玲參選。兩名資深議員卻宣布退黨，讓藍營席次由13席變為11席，與民進團黨11席一樣。無黨籍變為7席，成為左右選情的關鍵。記者致電兩人都未接電話。
-
-民進黨基隆市議會黨團總召張之豪指出，「我們確定是我們會推自己的人選。那至於人選是誰 我們還沒有確定好，只能跟你說我們確定會推自己的人選，這是確定的。各方的議員我們都盡量的都去接觸。」
-
-面對藍營變化，民進黨基隆市議會黨團討論後，確定將推出人員參選，強調再1、2天就會確定人選，也不放棄尋求跨黨派合作的可能性。
-
-### 亞泥新城山礦場補辦環評 礦下部落憂爆破落石威脅安全
-
-*2026-12-22 13:44｜更新：2026-12-22 14:07｜邱福財*
-
-亞泥公司在新城山礦場開採已經超50年，開始之初免環評，不過2023年《礦業法》修正通過，礦場必須補做環評，上午案件在環境部審查，住在花蓮秀林富世村的礦下部落族人舉行會前記者會表示，憂心爆破時落石齊飛威脅安全，也有族人表示寧可亞泥歸還土地，而不要有如「福利嗎啡」的各種補助。
-
-一顆顆放在地上的石塊是亞泥在花蓮新城山採礦、礦下部落族人鄭文泉1年半前撿拾的，當時亞泥爆破造成落石無預警齊飛，砸中集會所與民宅屋頂，有些更到處散落。面對亞泥開礦超過半世紀，長期居住在這樣的環境讓他們身心皆恐懼。
-
-亞泥礦區地主鄭文泉表示，「這是我撿到的碎石而已喔，大的石頭一大堆被他們搶走了，這個涵蓋面積是整個部落的，你說50年下來安全嗎？」
-
-亞泥1974年在花蓮秀林進行採礦，當時無須環評，但2023年5月26日《礦業法》3讀修正通過，亞泥必須補辦環評，目前礦業用地183.7公頃、開採範圍32.5公頃，部落族人呼籲要好好落實礦場邊坡監測，更要早日返還不當取得的土地，別只提供有如福利嗎啡的補助。
-
-反亞泥還我土地自救會成員洛金．尤道指出，「這個嗎啡也許可以暫時讓我們忘記，或者說消弭了一點點我們的疼痛，但是亞洲水泥只要在我們山上開採的一天，那個病根就不會停止。」
-
-上午案件在環境部環評初審，亞泥花蓮廠強調，所生產的石灰石造就超過半世紀台灣四分之一建設，繁榮國內經濟，並強調開礦獲得當地絕大部分族人同意，也大量僱用當地居民工作。
-
-亞泥花蓮廠廠長陳志賢回應，「在2022年玻士岸部落諮商的時候，亞泥獲得83%的族人同意，讓亞泥能夠持續地與地方共生共存共榮。」
-
-本案是《礦業法》修法後大型礦場補辦環評的首案，環團認為具指標意義，必須提出完整監測計劃與環評承諾。
-
-而針對礦場爆破飛石事件，亞泥表示已檢討修正強化安全管理與防護，徹底落實爆破警戒與做好應變。
-<<<<<<< HEAD
-
-### 工會喊話加薪穩定人力 台鐵：公司化後已三度調薪
-
-*2026-12-22 14:58｜更新：2026-12-22 15:04｜謝其文*
-
-台鐵公司化即將屆滿3年，員工薪資待遇及勞動環境有沒有改善呢？台鐵產業工會創會理事長王傑因考取高考即將離職，他向高層喊話，希望改善勞動條件、穩定基層人力。台鐵則強調，公司化以來已三度調薪，近2年離職率均低於2%，未來將持續改善職場環境。
-
-交接會旗，象徵傳承。台鐵產業工會創會理事長王傑，因考取高考即將離開台鐵。回顧台鐵公司化近3年，王傑認為，基層勞動環境仍有不少改善空間，尤其薪資待遇攸關人力穩定，希望工會未來能持續為員工爭取權益。
-
-台鐵產業工會創會理事長王傑指出，「我覺得現在最重要就是，我們的事故率不斷攀升，然後員工的人數一直在減少。董事長自己都說缺額1300多。我們就這一兩年看到，不斷的台鐵員工離職，這就是一個非常大的問題。所以你要留住人，人才能夠去維護設備跟火車的安全。」
-
-台鐵產業工會秘書長朱智宇也表示，「國營事業的中油跟台電，都已經針對專業的證照做出差別的待遇，做出不同、尊重專業的選擇跟方案。但是台鐵目前為止，就算你拿了多少的證照，你的薪資永遠都是停留在原地。在這個情況底下，我們如何創造誘因？我們如何激勵員工？」
-
-工會也向台鐵高層喊話，希望正視相關問題。不過台鐵對此回應表示，公司化之後已經三度調薪，就是希望提高福利待遇、降低離職率。
-
-台鐵公司發言人劉雙火則說明，「我們2024年調整薪資4%、2025年3%，然後2026年每個員工又增加2000元，相較於2024年，幾乎每個員工都至少每個月增加7000元左右。」
-
-台鐵強調，去（2025）年離職率1.66%，今年到目前為止離職率是1.57%，都低於原本預期的3%。台鐵公司化即將邁入第4年，如何提升鐵路運輸安全、兼顧營運發展以及員工權益，仍是重要課題。
-
-### 冬至習俗不只吃湯圓 台南人吃「冬至包」
-
-*2026-12-22 13:46｜更新：2026-12-22 14:07｜溫正衡*
-
-今（22）日是24節氣中的冬至，大家習慣吃湯圓，象徵圓滿、長1歲。不過在台南府城，除了一碗熱呼呼的湯圓，還有一樣全台少見的限定美食「冬至包」，1年通常只賣這幾天，帶大家了解背後的涵義。
-
-Q彈的外皮用糯米製成，裡頭包進大火炒香的鹹菜、蝦米與各式蔬菜，最後再撒上一點花生粉，吃下去鹹甜鹹甜、香氣撲鼻，這正是府城傳承百年的好滋味「冬至包」，每年開放預購才2天，將近2萬顆立刻被訂光，店家門口早早立起告示牌寫著「今日已售完」，民眾想買還得等明年。
-
-冬至包業者表示，「11月中我開放2天給人家買，2天內、1天半就都被訂完了，這樣算起來快要1萬8000顆。」
-
-振來發業者郭秖妘指出，「以前說菜包，意思就是說像素食一樣，結果這年代一直變化，素食孩子也不吃，所以就改變成葷食。」
-
-想到冬至，一般人習慣吃湯圓象徵圓滿，但為何獨獨台南人要吃冬至包？其實背後藏著先民的節儉智慧。早年做完湯圓捨不得浪費剩下的糯米糰，便包進菜餡變出新花樣，演變成流傳百年的冬至菜包，後來考量糯米費工又難保存，逐漸改用麵粉皮，口味也推陳出新，甚至包入鮮肉，成了現在主流的葷菜包。
-
-文史工作者曹益誠說明，「我們湯圓剩下的那些皮來包些菜，就是我們說的菜包，我們以前冬至過了就是說多一歲，所以說冬至就是小過年的含意。」
-
-俗話說「冬至大如年」，象徵冬至幾乎跟過年一樣隆重。冬至菜包不僅是祭拜祖先、傳承記憶的必備祭品，也展現了先民的節儉智慧。
-
-另外同樣在南台灣，屏東的湯圓攤位一早也忙著搓湯圓、下鍋，民眾排隊搶買，無論是吃湯圓慶團圓，還是啃一口鹹甜的冬至包，都讓這個冬至增添了滿滿的在地人情味。
-
-### 苗栗近期竊案頻傳 2嫌涉加重竊盜遭羈押
-
-*2026-12-22 13:49｜更新：2026-12-22 14:06｜彭煥羣*
-
-苗栗縣近期接連發生多起竊盜案，警方追查發現，2名犯嫌為了躲避警方查緝，竟隨機竊取民眾未拔鑰匙或未熄火的汽、機車代步，不斷變換交通工具及行動路線。專案小組透過跨轄區追查及科技蒐證，陸續將2人逮捕，並查扣毒品、電鑽等相關贓證物，訊後依加重竊盜等罪嫌移送偵辦。
-
-警方詢問犯嫌，「手上有沒有東西？（都沒有，只有手機。）身分證報一下。」
-
-黃姓犯嫌狼狽趴在農田中，遭員警壓制在地。原來他為了躲避警方攔查，開著白色贓車逃逸一路逃到苗栗苑裡，最後不慎衝落農田，遭警方當場逮捕。
-
-警方說道，「不要跑，這依托咪酯是不是？這什麼東西？」
-
-警方在犯嫌身上查扣第1級毒品海洛因及依托咪酯、電鑽等贓證物。警方調查發現，黃嫌與另一名陳姓同夥涉嫌在苗栗市、銅鑼鄉及三義鄉等地接連犯下多起竊盜案件，不僅隨機竊取民眾未拔鑰匙或未熄火的汽、機車代步，還鎖定電商智取店下手，竊取店內錢箱財物。苗栗警方組成專案小組追查，陸續將2名犯嫌逮捕到案。
-
-苗栗縣警局刑事警察大隊副大隊長馮文義說明，「訊後依《毒品危害防制條例》、加重竊盜、妨害公務及毒駕公共危險等罪嫌，移送台灣苗栗地方檢察署偵辦，經法院裁定羈押禁見。」
-
-非本案律師劉旻翰認為，「非常大的可能是因為他符合另外一個加重的條件，那個叫作兇器，我們當然在法律上實務上兇器不限於刀槍喔，也就是客觀上可能會讓人造成危險的都叫兇器。」
-
-律師分析，法律上的兇器不只限於刀械、槍枝，只要客觀上具有危害他人生命、身體安全的可能性，就可能構成加重竊盜的要件。2名犯嫌竊車犯下連環竊盜案，最終仍難逃法網，遭到羈押。
-=======
->>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a

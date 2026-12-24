@@ -1,3 +1,13 @@
+### US, China extend trade truce by six months amid AI chip tensions
+
+*2026-12-24 03:37*
+
+Trump has welcomed the extension of a fragile US-China trade truce. But with Washington seeking to restrict Beijing's access to advanced AI chips, the reprieve hangs by a thin thread.
+
+標籤：News
+
+
+---
 ### Catherine Pollard sworn in as UN's first female interim leader
 
 *2026-12-24 00:11*
@@ -16,6 +26,8 @@ In his final Christmas address as German president, Frank-Walter Steinmeier expr
 
 標籤：News
 
+
+---
 ### Ukraine: Christmas holiday ceasefire goes into effect
 
 *2026-12-23 21:24*
@@ -24,6 +36,8 @@ A much-awaited Christmas ceasefire has gone into effect in Ukraine. The hours le
 
 標籤：News
 
+
+---
 ### El Nino fueled mudslides kill dozens in Peru
 
 *2026-12-23 20:33*
@@ -32,6 +46,8 @@ Authorities in Peru say at least 54 people have been killed in mudslides that be
 
 標籤：News
 
+
+---
 ### AfD remigration plans in Saxony-Anhalt: How far can they go?
 
 *2026-12-23 19:18*
@@ -40,6 +56,8 @@ In the German state of Saxony-Anhalt, the new far-right AfD government plans to 
 
 標籤：Germany
 
+
+---
 ### Spain to boycott Eurovision for second year in a row
 
 *2026-12-23 17:27*
@@ -48,6 +66,8 @@ Spain's public broadcaster announced it would not participate in the Eurovision 
 
 標籤：News
 
+
+---
 ### Myanmar military announces Christmas ceasefire
 
 *2026-12-23 15:46*
@@ -56,6 +76,8 @@ The military-backed leader of the Buddhist-majority country said the truce would
 
 標籤：News
 
+
+---
 ### Pakistan's mineral ambitions hampered by division, violence
 
 *2026-12-23 14:15*
@@ -64,6 +86,8 @@ A deadly attack on Pakistan's Reko Diq copper and gold project, amid other viole
 
 標籤：World
 
+
+---
 ### DR Congo: Fighting threatens efforts to contain Ebola
 
 *2026-12-23 13:41*
@@ -72,6 +96,8 @@ As Ebola spreads in eastern DR Congo, fighting is forcing families from their ho
 
 標籤：World
 
+
+---
 ### German cities turn to controversial tax to bolster budgets
 
 *2026-12-23 13:33*
@@ -80,6 +106,8 @@ Many German state governments have large budget deficits, and they are raising t
 
 標籤：Business
 
+
+---
 ### Could Russia-Ukraine Christmas truce lead to a longer ceasefire?
 
 *2026-12-23 13:17*
@@ -88,6 +116,8 @@ A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Chr
 
 標籤：World
 
+
+---
 ### Can the US and China preserve their brittle truce in 2027?
 
 *2026-12-23 12:09*
@@ -96,6 +126,8 @@ US Democrats are set to push for more Taiwan support and curbs on chip exports a
 
 標籤：World
 
+
+---
 ### Serbia's Student List nominates economics professor as prime minister
 
 *2026-12-23 11:56*
@@ -104,6 +136,8 @@ Dejan Soskic is an economics professor at the University of Belgrade. He served 
 
 標籤：News
 
+
+---
 ### Lebanon: Hezbollah supporters block roads, light fires
 
 *2026-12-23 10:02*
@@ -112,6 +146,8 @@ Anti-government protests continued in Beirut as Hezbollah loyalists blocked road
 
 標籤：News
 
+
+---
 ### Germany: AfD hires ex-criminal in state Justice Ministry — reports
 
 *2026-12-23 08:45*
@@ -120,6 +156,8 @@ Felix Cassel, who hit protesters with his car in 2019, has reportedly been tappe
 
 標籤：News
 
+
+---
 ### Spending Christmas alone: How loneliness affects us
 
 *2026-12-23 08:37*
@@ -128,6 +166,8 @@ Being lonely is never easy, but it can be especially painful at Christmas. DW ha
 
 標籤：Germany
 
+
+---
 ### India-Bangladesh ties turn icy as ​Sheikh Hasina plans return
 
 *2026-12-23 08:25*
@@ -136,6 +176,8 @@ Sheikh Hasina says she will return to Bangladesh between December 25 and 27. Mea
 
 標籤：News
 
+
+---
 ### Clint Eastwood, Hollywood star and director, dies at 96
 
 *2026-12-23 07:57*
@@ -144,6 +186,8 @@ Eastwood rose to fame as a spaghetti western star. The Oscar-winning actor and f
 
 標籤：World
 
+
+---
 ### Kenya: Ebola outbreak over, says Health Ministry
 
 *2026-12-23 06:32*
@@ -152,27 +196,8 @@ The countdown to Ebola-free status began when the last patient was discharged fr
 
 標籤：News
 
-### Ukraine: Russia strikes Kyiv ahead of Christmas ceasefire
-
-*2026-12-23 06:21*
-
-At least two people were killed in Kyiv, and Russian attacks on the southern Ukrainian city of Zaporizhzhia killed seven people and wounded nine others. Russia confirmed it carried out a "massive strike."
-
-標籤：News
-
-<<<<<<< HEAD
-### Ukraine: IMF releases $1.6 billion, warns debt remains 'unsustainable'
-
-*2026-12-23 04:04*
-
-The IMF approved another $1.6 billion for Kyiv but warned that public debt could exceed 130% of GDP by 2028, with the global lender expecting Russia's war to continue through next year.
-
-標籤：News
-
-=======
 
 ---
->>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### Christmas comes early for Spain's El Gordo lottery winners
 
 *2026-12-22 20:34*
@@ -181,6 +206,8 @@ Spain's centuries old Christmas lottery has handed out nearly €2.9 billion in 
 
 標籤：News
 
+
+---
 ### Football in Magdeburg: Fan protests, AfD cuts and a Bundesliga dream
 
 *2026-12-22 09:55*
@@ -189,6 +216,8 @@ Once victorious in Europe, 1. FC Magdeburg are dreaming of a first-ever Bundesli
 
 標籤：Sports
 
+
+---
 ### Many times, many ways: How Berlin says 'Merry Christmas'
 
 *2026-12-22 09:17*
@@ -197,6 +226,8 @@ Christians in Berlin celebrate the birth of Jesus at Christmas in three dozen la
 
 標籤：Germany
 
+
+---
 ### How AI is raising cybersecurity risks for digital banking
 
 *2026-12-22 09:04*
@@ -205,6 +236,8 @@ Rapid advances in artificial intelligence are exposing vulnerabilities in online
 
 標籤：Business
 
+
+---
 ### Germany news: Merz rejects joint working group on AfD ban
 
 *2026-12-22 08:12*
@@ -213,6 +246,8 @@ Chancellor Merz has ruled out federal involvement in a working group to examine 
 
 標籤：News
 
+
+---
 ### Buying salmon? Here's what the label doesn't tell you
 
 *2026-12-22 08:11*
@@ -221,6 +256,8 @@ Warming waters could make it harder to keep farmed salmon healthy. What does tha
 
 標籤：Environment
 
+
+---
 ### Germany: Resistance mounts against far-right AfD
 
 *2026-12-21 20:00*
@@ -229,6 +266,8 @@ For the first time, Germany's far-right AfD party has taken control of a state g
 
 標籤：Germany
 
+
+---
 ### Iceland kills two stray polar bears over public safety concerns
 
 *2026-12-21 19:48*
@@ -237,6 +276,8 @@ Icelandic authorities have killed two polar bears, believed to be a mother and h
 
 標籤：News
 
+
+---
 ### Germany's women's handball shines abroad, but home league struggles
 
 *2026-12-21 13:22*
@@ -245,6 +286,8 @@ Germany lost the Euro final to France but had plenty to celebrate. Two major fin
 
 標籤：Sports
 
+
+---
 ### Toxic toys: Why Christmas gifts can seriously harm your children
 
 *2026-12-21 11:20*
@@ -253,6 +296,8 @@ For kids, presents are meant to be a source of happiness and fun. But some plast
 
 標籤：Science
 
+
+---
 ### Ukrainian Holodomor survivor, 102, remembers losing family to famine
 
 *2026-12-20 19:05*
@@ -261,6 +306,8 @@ It's been more than 90 years since the Holodomor in Ukraine, a famine that kille
 
 標籤：World
 
+
+---
 ### Ukraine says fresh strikes on Crimean Bridge have fully cut transport
 
 *2026-12-20 19:04*
@@ -269,6 +316,8 @@ Ukraine says its latest attacks have fully cut transport links between Russia an
 
 標籤：News
 
+
+---
 ### Austrian aid group supports Romania's poorest children
 
 *2026-12-20 08:07*
@@ -277,6 +326,8 @@ Romania has largely ended its notorious system of institutional childcare, but p
 
 標籤：World
 
+
+---
 ### Christmas in Ukraine: Bombarded by Russia and hoping for a miracle
 
 *2026-12-19 20:47*
@@ -285,6 +336,8 @@ In spite of power outages and the biting winter winds, Ukrainians are doing thei
 
 標籤：World
 
+
+---
 ### Doctors, police urge ban on New Year's Eve fireworks in Germany
 
 *2026-12-19 16:54*
@@ -293,6 +346,8 @@ A Swiss referendum in favor of banning firecrackers is driving calls for a ban o
 
 標籤：Germany
 
+
+---
 ### Viktor Orban weaved a repressive web of state surveillance in Hungary
 
 *2026-12-19 07:24*
@@ -301,6 +356,8 @@ According to a recently declassified national security report, Hungary's domesti
 
 標籤：World
 
+
+---
 ### Germany calls for 'safe sea routes' amid Ukraine, Iran wars
 
 *2026-12-18 17:33*
@@ -309,6 +366,8 @@ German Foreign Minister Johann Wadephul held an eight-nation summit to discuss d
 
 標籤：News
 
+
+---
 ### Berlin Christmas market attack reshaped how Germany confronts terror
 
 *2026-12-18 14:59*
@@ -317,6 +376,8 @@ How has Germany's security situation evolved in the decade since the terror atta
 
 標籤：Germany
 
+
+---
 ### Are Serbia and the EU turning a new page?
 
 *2026-12-18 11:03*
@@ -325,6 +386,8 @@ The European Union has pledged support and financial assistance to Serbia and ur
 
 標籤：World
 
+
+---
 ### How much power does Germany's first AfD state premier have?
 
 *2026-12-17 22:15*
@@ -333,6 +396,8 @@ The AfD's Ulrich Siegmund is the first far-right head of government in Germany s
 
 標籤：Germany
 
+
+---
 ### Germany: Former transport minister sentenced for deceiving parliament
 
 *2026-12-17 17:14*
@@ -341,6 +406,8 @@ Former German Transport Minister Andreas Scheuer has been found guilty of making
 
 標籤：Germany
 
+
+---
 ### What Trump's TRIPP trade corridor means for Russia, Turkey and Iran
 
 *2026-12-17 15:24*
@@ -349,6 +416,8 @@ The expansion of the Trump Route for International Peace and Prosperity could bo
 
 標籤：Business
 
+
+---
 ### Can Peruvians force a German energy giant to pay for climate risks?
 
 *2026-12-17 15:14*
@@ -357,6 +426,8 @@ A group of Andean villagers has filed a new David vs. Goliath lawsuit against a 
 
 標籤：Climate
 
+
+---
 ### ECB raises interest rates again amid Iran war energy inflation
 
 *2026-12-17 14:54*
@@ -365,6 +436,8 @@ The European Central Bank has raised its benchmark interest rates for the eurozo
 
 標籤：News
 
+
+---
 ### Is China's AI boom starting to show signs of being a bubble?
 
 *2026-12-17 11:07*
@@ -373,6 +446,8 @@ China is pouring billions into an AI build-out that isn't paying off while braci
 
 標籤：Business
 
+
+---
 ### MLS Final: Müller's Whitecaps fight for more than a title
 
 *2026-12-17 09:55*
@@ -381,6 +456,8 @@ A year after Vancouver lost the MLS Cup Final to Lionel Messi's Inter Miami, Tho
 
 標籤：Sports
 
+
+---
 ### Why your parking spot could soon cost more in Germany
 
 *2026-12-17 08:25*
@@ -389,6 +466,8 @@ Car owners in German cities can essentially "rent" a patch of public space for p
 
 標籤：Environment
 
+
+---
 ### Olympics could cut 9 sports ahead of Brisbane 2032 — and add 9 others
 
 *2026-12-17 08:19*
@@ -397,6 +476,8 @@ Nine Olympic sports — including field hockey, golf and equestrian events — c
 
 標籤：Sports
 
+
+---
 ### Ukraine wants to boost mobilization despite war fatigue
 
 *2026-12-16 20:36*
@@ -405,6 +486,8 @@ So far, many employed Ukrainians have been able to obtain military deferments, b
 
 標籤：World
 
+
+---
 ### Shamonda: A cattle virus has infected humans for the first time
 
 *2026-12-16 17:42*

@@ -4,7 +4,7 @@
 
 當你在街頭停下腳步，聽完一段關於人權或環境關懷的故事，決定每月捐錢支持公益，你是否知道，眼前身穿公益團體背心的募款員，可能來自一家營利企業？而你的善款，在頭一年裡可能超過半數被用來支付外包募款費用？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261222173609-8ca9c5a9b15f9ff25b38355fe2c513f8-mobile.jpg&q=75"></div><p align="center"><em>過去10年，跨國商業募款公司陸續進入台灣，為非營利組織（NPO）打造一套專屬的外包募款體制。這套外包作法雖然讓諸多公益組織站穩腳步，但其高額的分潤抽成與遊走在法律邊緣的勞動條件，也讓透明管理變得更加重要。（設計／黃禹禛）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261222173609-8ca9c5a9b15f9ff25b38355fe2c513f8-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>過去10年，跨國商業募款公司陸續進入台灣，為非營利組織（NPO）打造一套專屬的外包募款體制。這套外包作法雖然讓諸多公益組織站穩腳步，但其高額的分潤抽成與遊走在法律邊緣的勞動條件，也讓透明管理變得更加重要。（設計／黃禹禛）</em></p>
 
 當你在街頭停下腳步，聽完一段關於人權、環境或弱勢關懷的故事，決定每月捐出500元支持公益，你是否知道，眼前身穿公益團體背心的募款員，可能來自一家營利企業？而你所捐出的善款，在合作初期甚至可能有超過半數被用來支付外包募款費用？
 
@@ -34,7 +34,7 @@
 
 杜瀛也認為，身障協會的案例正是NPO募款外包管制的縮影，「現階段最大的問題在於整體制度不透明，捐款者如果知道他捐的100塊有超過50塊都被外包公司抽走，我猜多數捐款者都會反對。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261222173521-0edf69282f0621e33de2f4e1b16dff00-mobile.jpg&q=75"></div><p align="center"><em>台灣多數NPO都屬於中小型組織，要搭建專屬的募款團隊並非易事，因此仍有不少組織選擇與外包募款公司合作，將募款工作交由擁有數十人專業團隊負責，只是代價就是前期的高額抽成。（設計／黃禹禛）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261222173521-0edf69282f0621e33de2f4e1b16dff00-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>台灣多數NPO都屬於中小型組織，要搭建專屬的募款團隊並非易事，因此仍有不少組織選擇與外包募款公司合作，將募款工作交由擁有數十人專業團隊負責，只是代價就是前期的高額抽成。（設計／黃禹禛）</em></p>
 
 儘管需支付高額成本，但對不少NPO來說，將募款外包仍然是一個極具吸引力的選項。
 
@@ -70,7 +70,7 @@
 
 這些專業公司到底是如何實現如此高的收益？和傳統NPO自行籌組的募款團隊又有什麼不同？新加坡商星沃恪公司的案例恰好可作為代表。該公司 網頁 顯示，他們的生意橫跨亞洲7個國家，人力銀行網站上登記的員工數則超過200人，可以說是目前台灣規模最大的募款公司。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261222112234-dd6e1ae9dc9aad653fd7b52fec560743-mobile.jpg&q=75"></div><p align="center"><em>根據新加坡商星沃恪公司網頁顯示，其集團生意橫跨亞洲7國；台灣分公司在人力銀行網站上登記的員工數則超過200人，可以說是目前台灣規模最大的募款公司，與諸多NPO合作。圖為星沃恪台灣分公司位於台北市的辦公室。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261222112234-dd6e1ae9dc9aad653fd7b52fec560743-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>根據新加坡商星沃恪公司網頁顯示，其集團生意橫跨亞洲7國；台灣分公司在人力銀行網站上登記的員工數則超過200人，可以說是目前台灣規模最大的募款公司，與諸多NPO合作。圖為星沃恪台灣分公司位於台北市的辦公室。（攝影／陳曉威）</em></p>
 
 《報導者》多次和該公司聯繫而未取得回應，因此我們找到一名年資超過10年的資深NPO幹部雅文（化名），他是最早與星沃恪合作的人之一。透過訪問，雅文分享了自身經歷：專業募款公司是如何推動跨國NPO走過青黃不接的時期。
 
@@ -118,7 +118,7 @@
 
 「雖然把募款專業外包了，但是不能把責任外包。從選擇合作廠商、訂定契約，到第一線募款人員如何與民眾溝通，都是公益團體必須承擔的責任，」台灣公益團體自律聯盟祕書長孫天牧強調。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261222112139-02340c0723e82c64e4eb76c4f19052d3-mobile.jpg&q=75"></div><p align="center"><em>台灣公益團體自律聯盟祕書長孫天牧（右）與總監施耘心（左）接受訪問時皆認為，募款專業可以外包，但是不能把責任外包；包括資訊透明與責信治理都是NPO的責任。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261222112139-02340c0723e82c64e4eb76c4f19052d3-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>台灣公益團體自律聯盟祕書長孫天牧（右）與總監施耘心（左）接受訪問時皆認為，募款專業可以外包，但是不能把責任外包；包括資訊透明與責信治理都是NPO的責任。（攝影／陳曉威）</em></p>
 
 該聯盟長期致力於推動NPO的資訊透明與責信治理，他們建立一站式資訊平台，供民眾查閱各NPO的營運狀況，同時透過各種活動讓民眾理解善款的實際用途，以及組織創造的社會影響力，目前已經擁有327個盟友團體加入。
 
@@ -126,13 +126,15 @@
 
 當募款成為一門可以計算成本、追蹤績效、追求投資報酬率的生意，商業市場的介入，或許能為公益團體帶來更多資源，卻也讓公益與營利之間的界線愈來愈難以辨識。從街頭募款員的勞動條件，到善款在公益團體與商業公司之間如何分配，這些過程不應因為一紙委外契約，而成為捐款人看不見的環節。孫天牧強調：
 
+
+---
 ### 【編輯室報告】直到閃閃發光的那天到來為止
 
 *2026-12-21 16:00*
 
 《報導者事件簿006》出版的心意，想呈現台灣棒球場上的球迷眾生相，他們、或許也包括你我，是台灣棒球文化和歷史共同的書寫者。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261215164507-59919ca821d772cccdc0af3c32e63340-mobile.jpg&q=75"></div><p align="center"><em>在台北大巨蛋裡的每一個人，不管你是吶喊的球迷、應援席上奮力讓音樂不中斷的號手、後台的數據分析，乃至於球場上的選手與教練，都是棒球比賽中不可或缺的一部分。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261215164507-59919ca821d772cccdc0af3c32e63340-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>在台北大巨蛋裡的每一個人，不管你是吶喊的球迷、應援席上奮力讓音樂不中斷的號手、後台的數據分析，乃至於球場上的選手與教練，都是棒球比賽中不可或缺的一部分。（攝影／陳曉威）</em></p>
 
 一個百年的魔咒如何破除？或許用另一個更頑強堅定的魔咒。這是美國職棒大聯盟芝加哥小熊隊資歷最深的球迷多蘿西．法雷爾（Dorothy Farrell）女士曾施展的破解術。
 
@@ -148,7 +150,7 @@
 
 不能讓豐滿的理想敗倒在現實的骨感之下，廣島巿民球迷還替捉襟見肘的球隊「找財源」，發起「樽募金」（酒桶募款）活動，入場看比賽的球迷順道捐款；這一募，就持續了近20年，直到1968年東洋工業（現馬自達汽車）入主成為最大贊助商為止。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261216085315-275d40ebdb27abd99abb3a87336bfce1-mobile.jpg&q=75"></div><p align="center"><em>印刷廠裡，師傅細心的為《報導者事件簿006：Hero! Hito! 台灣人棒球夢》印樣調校顏色後，耐心地等著《報導者》攝影記者檢視；書籍製作的環環相扣，就如同棒球場裡的每個人共同完成這場精彩球賽。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261216085315-275d40ebdb27abd99abb3a87336bfce1-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>印刷廠裡，師傅細心的為《報導者事件簿006：Hero! Hito! 台灣人棒球夢》印樣調校顏色後，耐心地等著《報導者》攝影記者檢視；書籍製作的環環相扣，就如同棒球場裡的每個人共同完成這場精彩球賽。（攝影／陳曉威）</em></p>
 
 比起球團、甚至球員，有時候球迷更在乎棒球。背後的牽絆可能是一個家族傳承、一個城巿榮辱，在台灣，還是一個國族身分與自信的追尋。
 
@@ -170,13 +172,15 @@
 
 《報導者事件簿006》出版的心意，想呈現的是台灣棒球場上的球迷眾生相，他們、或許也包括你我，是台灣棒球文化和歷史共同的書寫者。這些屬於台灣的典範與佳話，也值得與法雷爾和廣島鯉魚並列，他們都是棒球最忠誠的守護者，直到「能讓未來閃閃發光的那天到來為止」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261221105239-73ee6f38c97bb7a4423913724180b9b9-desktop.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261221105239-73ee6f38c97bb7a4423913724180b9b9-desktop.png?w=1200&ssl=1&quality=75"></div>
 
+
+---
 ### 視覺退位，讓身體感受舞蹈──衛武營《永動城市》的障礙藝術實驗
 
 *2026-12-20 16:00*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261218180215-e74c52c7fd575cbbbc7190c6a4c18bc8-mobile.jpg&q=75"></div><p align="center"><em>2026年11月26日，《永動城市》於衛武營國家藝術文化中心進行總彩排。舞作由台灣舞團「滯留島舞蹈劇場」以及美國障礙表演藝術團體Kinetic Light共同創作。表演提供口述舞蹈影像APP、觸覺回饋裝置、易讀版節目單等可及性服務，探索視覺以外的多元感受方式。（攝影／楊子磊）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261218180215-e74c52c7fd575cbbbc7190c6a4c18bc8-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年11月26日，《永動城市》於衛武營國家藝術文化中心進行總彩排。舞作由台灣舞團「滯留島舞蹈劇場」以及美國障礙表演藝術團體Kinetic Light共同創作。表演提供口述舞蹈影像APP、觸覺回饋裝置、易讀版節目單等可及性服務，探索視覺以外的多元感受方式。（攝影／楊子磊）</em></p>
 
 當全台灣沉浸在九合一大選的高昂氣氛中，衛武營國家藝術文化中心兩年一度的「台灣舞蹈平台」匯聚各國舞者。11月27日、28日，節目之一的 《永動城市》 ，以舞台上巨大的蹺蹺板探索平等、民主、自由、愛與人際關係。占表演者多數的輪椅舞者，在傾斜、旋轉的舞台上奔馳、飛翔，與直立舞者共同創造出不同於既有舞蹈語彙的身體風景。一場以障礙藝術家與障礙觀眾為核心創作的舞作，背後有哪些思考？
 
@@ -202,7 +206,7 @@
 
 這一切調整，是呼應美國演出團隊 Kinetic Light （直譯為「動能之光」）的理念：藝術的可及性並非附加於視覺演出之上的服務，而是藝術創作的一部分。舞蹈不只透過眼睛觀看，也能透過聽覺、觸覺，在觀眾自身的身體裡引發反應。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261218180920-6e4b931e94e616eefdb1b7e7c2e0452f-mobile.jpg&q=75"></div><p align="center"><em>2026年8月30日，滯留島舞蹈劇場於台南進行《永動城市》排練，團長張忠安於場邊筆記。（攝影／楊子磊）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261218180920-6e4b931e94e616eefdb1b7e7c2e0452f-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年8月30日，滯留島舞蹈劇場於台南進行《永動城市》排練，團長張忠安於場邊筆記。（攝影／楊子磊）</em></p>
 
 公演前3個月，滯留島舞團成員在台南市南區的排練室裡反覆練習，團長張忠安對待直立舞者、輪椅舞者與腦性麻痺舞者一視同仁，嚴格要求每個動作的準確度。
 
@@ -214,7 +218,7 @@
 
 驚豔之餘，雙方積極促成跨國共創與演出。於是Kinetic Light的兩位舞者與編舞家艾莉絲．薛帕德（Alice Sheppard）、羅拉．羅森（Laurel Lawson）今年（2026）4月來台駐村兩週，10月再度來台，與台灣舞者共同排練，直到公演。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261218181445-29e8ff16d6132de41efb336de95cc284-mobile.jpg&q=75"></div><p align="center"><em>2026年11月26日，《永動城市》於衛武營國家藝術文化中心總彩排。來自美國的表演者艾莉絲．薛帕德（Alice Sheppard）在蹺蹺板上演出，下方是另一位美國舞者羅拉．羅森（Laurel Lawson）。（攝影／楊子磊）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261218181445-29e8ff16d6132de41efb336de95cc284-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年11月26日，《永動城市》於衛武營國家藝術文化中心總彩排。來自美國的表演者艾莉絲．薛帕德（Alice Sheppard）在蹺蹺板上演出，下方是另一位美國舞者羅拉．羅森（Laurel Lawson）。（攝影／楊子磊）</em></p>
 
 Kinetic Light成立於2016年，由藝術總監、編舞家暨舞者薛帕德創立，她們明確定義自己的作品是「障礙舞蹈」而不是「共融舞蹈」：「我們的作品是由障礙藝術家為障礙觀眾所創作的，『為我們自己創作、由我們自己創作』（for us, by us）的經驗。」
 
@@ -226,7 +230,7 @@ Kinetic Light也批判新聞媒體中隱含「身體健全」才是高人一等�
 
 這些指引突顯Kinetic Light拒絕被套入「突破身體限制」、「身殘志堅」的勵志敘事，主張障礙者是具有專業判斷與美學主體性的藝術工作者。公演結束之後，《報導者》訪談薛帕德、羅森兩位舞者。受訪時，她們以約0.8倍的語速表達，盡可能為非以英語為母語的採訪者消除語言障礙。辨認彼此的差異，並為此做出調整，或許這才是「共融」在日常生活中的實質意義。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261218180451-d6f12adad28c9dfbae738497de1cfd75-mobile.jpg&q=75"></div><p align="center"><em>《永動城市》演出時提供的觸覺回饋裝置，讓非以視覺、聽覺為主要感受方式的人，以觸覺接收表演。（攝影／楊子磊）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261218180451-d6f12adad28c9dfbae738497de1cfd75-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>《永動城市》演出時提供的觸覺回饋裝置，讓非以視覺、聽覺為主要感受方式的人，以觸覺接收表演。（攝影／楊子磊）</em></p>
 
 報導者（以下簡稱「報」）：除了在台南的排練，我也去衛武營看了總彩排與首演。總彩排時，我試用了觸覺回饋裝置，完全被它吸引住了，以至於不太能把注意力放在台上的演出，一直沉浸在手裡那個裝置帶來的感受中。
 
@@ -240,7 +244,7 @@ Kinetic Light也批判新聞媒體中隱含「身體健全」才是高人一等�
 
 我們徹底拋棄「障礙意味著技巧較差、能力較弱、較無價值」的想法，直接從障礙觀眾擁有技巧、渴望、專業與文化慣例的前提出發。非視覺社群擁有他們自己的聆聽文化，而明眼人可能永遠不會踏入那個世界。這些文化，是我們擺在作品正中央的。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261218181203-fff1d098fed73f6e9f4b23be2accee9c-mobile.jpg&q=75"></div><p align="center"><em>Kinetic Light舞者羅拉．羅森（Laurel Lawson，左）與滯留島舞團舞者共演。透過兩度來台灣駐村與長達數月的線上討論，美國與台灣的障礙藝術家共同創作《永動城市》。（攝影／楊子磊）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261218181203-fff1d098fed73f6e9f4b23be2accee9c-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Kinetic Light舞者羅拉．羅森（Laurel Lawson，左）與滯留島舞團舞者共演。透過兩度來台灣駐村與長達數月的線上討論，美國與台灣的障礙藝術家共同創作《永動城市》。（攝影／楊子磊）</em></p>
 
 薛： 我可以稍微反駁一下嗎？覺得這件事很基進，這本身就是問題所在。這不該是基進的，我們不應該非得要說出這些話才行。我們的人性與文化獲得承認，不應該被視為一種基進的行為；我們每一次受訪都得花力氣去解釋這些，這不叫基進，這叫「多出來的勞動（work）」。
 
@@ -252,7 +256,7 @@ Kinetic Light也批判新聞媒體中隱含「身體健全」才是高人一等�
 
 羅： 我們只是單純要求攝影機在物理上不要由上往下俯視我們，但顯然這件事必須白紙黑字講明。美國也是直到這幾年，才不再出現記者寫報導開頭都在寫「發掘輪椅舞蹈！」好像這是什麼他們剛幫全人類揭開的全新事物一樣。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261218183041-8909809acaf51f1f858a10a75b7c4f59-mobile.jpg&q=75"></div><p align="center"><em>《永動城市》，蹺蹺板形成了舞台中的舞台、自成一格的星系，隱喻人與機器共存的未來。（攝影／楊子磊）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261218183041-8909809acaf51f1f858a10a75b7c4f59-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>《永動城市》，蹺蹺板形成了舞台中的舞台、自成一格的星系，隱喻人與機器共存的未來。（攝影／楊子磊）</em></p>
 
 報：你們今年兩度來台灣駐村與演出，與台灣舞團合作經驗如何？
 
@@ -286,7 +290,7 @@ Kinetic Light也批判新聞媒體中隱含「身體健全」才是高人一等�
 
 大家看到我們都非常熱情地歡迎我們，但如果換作一位台灣的輪椅使用者，他們也會這樣對待他嗎？這我們就不知道了。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261218190236-9754aef797df97b543fb1192eb35aedd-mobile.jpg&q=75"></div><p align="center"><em>對於Kinetic Light而言，障礙不是要克服、激勵人心的事物，而是創造力來源。（攝影／楊子磊）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261218190236-9754aef797df97b543fb1192eb35aedd-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>對於Kinetic Light而言，障礙不是要克服、激勵人心的事物，而是創造力來源。（攝影／楊子磊）</em></p>
 
 報：總彩排的時候，我坐在比較後排，但首演那天坐到第一排去了，完全是不一樣的體驗！
 
@@ -326,7 +330,7 @@ Kinetic Light也批判新聞媒體中隱含「身體健全」才是高人一等�
 
 沒有哪一場比較好或比較差：禮拜五晚上可能在技術上稍微更完美一點；禮拜六則跳得更高、更快。所以就看你喜歡哪一種。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261218181927-36f8f782048c50a2b3966353d1948c17-mobile.jpg&q=75"></div><p align="center"><em>衛武營為《永動城市》大幅調整歌劇院座椅安排與進出動線，吸引從未過接觸過表演藝術的多元觀眾進場。圖為總彩排結束後舞者謝幕。（攝影／楊子磊）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261218181927-36f8f782048c50a2b3966353d1948c17-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>衛武營為《永動城市》大幅調整歌劇院座椅安排與進出動線，吸引從未過接觸過表演藝術的多元觀眾進場。圖為總彩排結束後舞者謝幕。（攝影／楊子磊）</em></p>
 
 報：和衛武營合作的經驗如何？我知道他們針對觀眾席和座位做了很多調整。
 
@@ -346,13 +350,15 @@ Kinetic Light也批判新聞媒體中隱含「身體健全」才是高人一等�
 
 這支舞裡有很多我們自己絕對不會編出來的動作，那些動作質地都會留在我們的身體裡，那是一件極度私密且具有轉化力量的事，需要時間慢慢沉澱。
 
+
+---
 ### 外籍看護、雇主團體北車隔街抗議，政府該如何改善雙方矛盾困境？
 
 *2026-12-19 16:00*
 
 如今部分照顧家庭和移工產生矛盾，陰謀論和歧視語言快速被傳播，正因為它們建立在非常真實的恐懼之上：「當人口不斷老化，家庭被照顧的需求是真實的，害怕沒有人在照顧也是。」家事移工和雇主們之間的衝突如何化解？有專家主張「機構聘僱」是重要目標。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261220192402-f46c64c5fdf8dbcd927e75c52dc8b958-mobile.jpg&q=75"></div><p align="center"><em>2026年12月20日，台灣照顧勞動產業工會（SBIPT）的遊行隊伍於台北車站西側集結。（攝影／楊子磊）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261220192402-f46c64c5fdf8dbcd927e75c52dc8b958-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月20日，台灣照顧勞動產業工會（SBIPT）的遊行隊伍於台北車站西側集結。（攝影／楊子磊）</em></p>
 
 台灣照顧勞動產業工會（SBIPT）12月20日號召外籍看護上街遊行，主要訴求為爭取外籍看護調薪、休假保障，並有約500名聲援者繞行台北車站一圈。與此同時，社團法人台灣失能者家庭暨看護雇主國際協會（台灣雇主協會）則在車站另一側集結，反對部分移工訴求，並要求政府重視長照家庭的經濟困境。
 
@@ -372,7 +378,7 @@ SBIPT理事長Fajar表示，多數長照家庭面臨龐大經濟壓力，於是�
 
 由於近半年間，雇主協會的支持者不斷湧入SBIPT粉絲頁留言，甚至湧現針對東南亞移工的歧視言論，今日活動範圍更有重疊，警方為此派出大量人力隔開雙方路線。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261220194021-97954f7de5e3e5104f61356f8f0b914c-mobile.jpg&q=75"></div><p align="center"><em>台灣雇主協會於台北車站東側發起集會，要求政府重視長照家庭困境。（攝影／楊子磊）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261220194021-97954f7de5e3e5104f61356f8f0b914c-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>台灣雇主協會於台北車站東側發起集會，要求政府重視長照家庭困境。（攝影／楊子磊）</em></p>
 
 雇主協會針對「休假」和擔心移工「失聯」的爭點在於：外籍看護若失聯，雇主必須依法向政府通報，依現行《就業服務法》，還須自失聯日起等待1個月，才能申請遞補新的外籍看護，後續行政審核、媒合與到職的時間都難以預估。
 
@@ -390,7 +396,7 @@ SBIPT理事長Fajar表示，多數長照家庭面臨龐大經濟壓力，於是�
 
 婦女新知基金會政策部主任李盈學也在今日遊行現場強調，對移工的懷孕歧視不應存在，「我們只是把過去肩負家內照顧責任的媽媽、女兒、媳婦，轉移到這些支撐起台灣長照制度缺口的女性移工身上。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261220193745-059d3ef00955dea72ada111fee4758e4-mobile.jpg&q=75"></div><p align="center"><em>台灣照顧勞動產業工會等團體遊行隊伍出發時高呼口號。（攝影／楊子磊）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261220193745-059d3ef00955dea72ada111fee4758e4-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>台灣照顧勞動產業工會等團體遊行隊伍出發時高呼口號。（攝影／楊子磊）</em></p>
 
 目前家事移工的底薪僅為新台幣20,000元，遠低於產業移工受《勞基法》保障的30,900元（2027年1月1日起將調漲），因此SBIPT疾呼家事移工需調薪。
 
@@ -404,7 +410,7 @@ SBIPT理事長Fajar表示，多數長照家庭面臨龐大經濟壓力，於是�
 
 SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時的服務，因此「工時不明、難以休息」再加上薪資難有調整空間，又難以抵抗雇主的各種要求，這種工作環境不僅不人道，也影響看護工們的服務品質，他們的訴求僅是最低保障。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261220193825-a50d3575b5b344c44a1a1181dbe6fce4-mobile.jpg&q=75"></div><p align="center"><em>台灣照顧勞動產業工會等團體遊行隊伍繞行台北車站。（攝影／楊子磊）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261220193825-a50d3575b5b344c44a1a1181dbe6fce4-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>台灣照顧勞動產業工會等團體遊行隊伍繞行台北車站。（攝影／楊子磊）</em></p>
 
 針對上述爭議，勞動部多次聲明，每日500元安置費，是當雇主難以妥善照顧移工或管理，經地方政府評估有安置需求，才會撥給「合法備案之安置單位」，來支應安置期間所需相關費用，並非發給移工個人。
 
@@ -420,7 +426,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 洪申翰承諾強化跨部會合作，勞動部會和衛福部共同研議重症家庭的替代照顧人力、資源銜接問題，以減少勞雇雙方的緊張與對立。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261220193718-a20efe55ebbe95f605c922e5883367f4-mobile.jpg&q=75"></div><p align="center"><em>外籍看護工響應遊行，要求合理休假權。（攝影／楊子磊）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261220193718-a20efe55ebbe95f605c922e5883367f4-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>外籍看護工響應遊行，要求合理休假權。（攝影／楊子磊）</em></p>
 
 外籍看護為何長期處於灰色地帶？台北護理健康大學長期照護系系主任陳正芬指出，台灣的長照政策「強度不足」，因此面對重度失能者的需求時，只能倚賴一對一的「保護性看視」（Protective Supervision）服務，大量依賴外籍看護進入家庭內工作，這種做法在同樣有高齡化問題的其他國家，已逐漸遭淘汰。
 
@@ -436,13 +442,13 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 「一名看護在家裡24小時待命，本來就應該是昂貴的服務，」黃姿華強調，台灣長期壓低移工薪資、制度捆綁，讓移工處於不合理的勞動條件下，唯有從長照公共化的視野下手，讓外籍看護成為公共人力，改由合法機構聘僱，長照家庭才能成為單純的服務使用者，不必再負責管理，如此一來，「不論今天移工懷孕、生病、離職，都不會成為一個家庭必須擔心的事。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261220194114-8e75f38bd5eeae28a45ecd91395d1441-mobile.jpg&q=75"></div><p align="center"><em>台灣照顧勞動產業工會的遊行主布條。（攝影／楊子磊）</em></p>
 
+---
 ### 【法律人追劇】林孟皇／跨海而來的紙青蛙：從《再見1987》看台韓威權連動、去殖民正義與「處理過去」的法治借鏡
 
 *2026-12-18 16:00*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261218032457-4e01b25c5f75d7f623c7b056bdf0bfa9-mobile.jpg&q=75"></div><p align="center"><em>2024年2月28日，台北市政府文化局於二二八和平紀念公園舉辦「二二八事件77週年紀念追思會」，結束後受難者家屬與民眾於紀念碑前獻花致意。（攝影／楊子磊）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261218032457-4e01b25c5f75d7f623c7b056bdf0bfa9-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2024年2月28日，台北市政府文化局於二二八和平紀念公園舉辦「二二八事件77週年紀念追思會」，結束後受難者家屬與民眾於紀念碑前獻花致意。（攝影／楊子磊）</em></p>
 
 在東亞近代民主化進程中，「1987」是一個極具歷史意義的年分。這一年，韓國爆發震動國際的「 六月民主運動 」，促使長達數十年的軍事獨裁走向終結、迫使軍政府承諾民主改革；幾乎在同一時間，台灣也宣告解除實施長達38年的戒嚴令，推開民主轉型的大門。
 
@@ -496,7 +502,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 在法定時間軸上，韓國的「清算過去」工程涵蓋殖民統治、韓戰前後屠殺及威權統治等不同階段，並透過立法調查親日反民族行為及其財產問題。戰後1948年成立的反民族行為特別調查委員會遭李承晚政權瓦解，大批殖民時期官僚與親日菁英留用，衍生出民間「抗日窮三代，親日富三代」的相對剝奪感。民主化後，韓國先後制定《日帝強佔下反民族行為真相糾明特別法》及《親日反民族行為者財產國家歸屬特別法》，調查親日反民族行為者並處理相關財產。2026年6月，韓國更公布重新制定的財產歸屬特別法（同年12月3日施行），睽違16年重啟財產調查委員會，增設全民檢舉獎金，並修補舊法漏洞，充分反映韓國社會持續處理殖民遺緒的政治要求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261218034039-9fffc82e42525f6f5b40455c6c5ca44b-mobile.jpg&q=75"></div><p align="center"><em>2020年2月29日，民眾參觀國家人權博物館所舉辦的「白色恐怖景美紀念園區─美麗島40年特展」。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261218034039-9fffc82e42525f6f5b40455c6c5ca44b-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2020年2月29日，民眾參觀國家人權博物館所舉辦的「白色恐怖景美紀念園區─美麗島40年特展」。（攝影／陳曉威）</em></p>
 
 反觀台灣，2017年《促進轉型正義條例》第3條將其所稱威權統治時期界定為1945年8月15日至1992年11月6日，並未將日本殖民時期台籍協力者全面納入同一套法定清算制度。台灣不能、也不應直接套用韓國以反民族叛國者為核心的私產追繳模式，背後至少有4項結構差異：
 
@@ -520,7 +526,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 尤其值得注意的是，邱雪的生命歷程並未在1945年日本戰敗時重新歸零。她年少時在殖民統治下反抗，戰後又因二二八與白色恐怖而被迫沉默。日本殖民與戰後國民政府威權統治是不同政治體制，不能因此視為同一政權或同一種法律責任；但對邱雪而言，兩個時代的權力壓迫卻先後進入同一段生命史。1945年是重要的政權更替分界，卻不是個人歷史傷害自動消失的時間點。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261218034553-b0119688e809b88862fdb900cdd4e220-mobile.jpg&q=75"></div><p align="center"><em>2023年10月30日，陳文成博士紀念基金會、台灣共生青年協會、新台灣和平基金會共同發起「台灣不需要獨裁者紀念堂」行動，每位行動者身穿黑衣、身掛政治受難者照片，於中正紀念堂高舉標語，呼籲執政黨清除威權象徵。（攝影／楊子磊）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261218034553-b0119688e809b88862fdb900cdd4e220-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2023年10月30日，陳文成博士紀念基金會、台灣共生青年協會、新台灣和平基金會共同發起「台灣不需要獨裁者紀念堂」行動，每位行動者身穿黑衣、身掛政治受難者照片，於中正紀念堂高舉標語，呼籲執政黨清除威權象徵。（攝影／楊子磊）</em></p>
 
 從當代全球人權法的視野審視，國際社會處理歷史與殖民不正義的思維與機制，正在迎來一場全新的變革。傳統轉型正義（transitional justice）興起於冷戰末期拉美與東歐的後威權民主轉型，長期聚焦於國內晚近政權暴力；但歷史不正義並不必然隨政權更迭而消失。即使是未經歷政權更迭的既有民主國家，若過去曾透過法律制度實施侵害人權的行為，也仍須面對國家責任與救濟問題。承認歷史錯誤，不只是補償受害者，更是重建政治正當性與公民信任。
 
@@ -556,25 +562,15 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 殖民統治留下的問題，也不能因為具有正義訴求，就略過法律上的區分。哪些事實需要釐清、哪些損害延續至今、哪些已形成可以主張的權利，以及應由誰負責，都需要個別判斷。真相調查、歷史教育、財產返還與外交協商各有不同的法律性質，不能只因目的相近，便視為國家負有相同內容的法律義務。把情感留在對受難者處境的理解裡，把界線留在法治的審慎判斷中，或許才是我們在1987年之後，面對這段漫長過去最踏實的方式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250610025451-82718f27edebf705d5ef19793e2ec963-w400.jpg&q=75"></div><p align="center"><em>林孟皇／從《1985年阿根廷》到《我依然在此》：台灣轉型正義的時代意義與未竟之業</em></p>
 
-白恐受害者高一生，其女高菊花（派娜娜）一輩子難以言說的傷痕，我想可能更甚於在《1985年阿根廷》中被迫在巡邏車內產子的孕婦。受難者家屬的心路歷程，在奧斯卡最佳國際電影《我依然在此》更是一覽無遺⋯⋯
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20220610100603-d19ced9355c99ff705b335f0f157f179-w400.jpg&q=75"></div><p align="center"><em>【法律人追劇】從《金權性內幕》到《秘密森林》：當法律捍衛者淪權力奴隸，韓國檢察官何去何從？(秘密2劇照netflix提供) og</em></p>
-
-韓國不少影劇以檢察官為主題，有捍衛正義者、也有以職權謀財色者，反映了韓國檢察系統的腐敗與政商間的相互勾結，林孟皇法官對照劇情與現實分享韓國檢察權運作，進而省思台灣當代檢察體系。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20200605113228-650c8c53e68ceae065291c0fbf986bfd-w400.jpg&q=75"></div><p align="center"><em>【法律人追劇】從《謊言迷宮》到《罪人的控訴》：轉型正義能成為「集體罪惡」的疫苗嗎？_(攝影/Kay Nietfeld/AP Images/達志影像)</em></p>
-
-電影《罪人的控訴》、《謊言迷宮》呈現不同世代的德國人，如何打破表面和諧，挖掘納粹迫害歷史傷口。探究真相、不斷反省，才是人類避免集體罪惡的疫苗。
-
+---
 ### 以正向支持陪孩子走過情緒風暴：「情支教師」如何與親師合作、接住學生？
 
 *2026-12-17 16:00*
 
 教育現場中的課堂衝突，是許多親師共同面臨的棘手難題。不少特教老師為了更理解行為問題背後的需求，選擇進修成為情支教師，跨校服務嚴重個案。他們如何與親師及孩子合作，重新找到方向？過程中遇到哪些考驗？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261217202226-922236a062f291ea6261d26895b5c84a-mobile.png&q=75"></div><p align="center"><em>日前，一場「預防與化解校園衝突」的研習中，與會講者分享：「出問題的孩子通常是環境裡最弱的孩子，他的行為是在發聲與求救。」當遇上這樣的高難度個案，便需要孩子周遭大人跨專業合作。（攝影／陳曉威；設計／黃禹禛）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261217202226-922236a062f291ea6261d26895b5c84a-mobile.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>日前，一場「預防與化解校園衝突」的研習中，與會講者分享：「出問題的孩子通常是環境裡最弱的孩子，他的行為是在發聲與求救。」當遇上這樣的高難度個案，便需要孩子周遭大人跨專業合作。（攝影／陳曉威；設計／黃禹禛）</em></p>
 
 近年來，教育現場挑戰日益加劇，其中尤以 課堂衝突 ，是許多親師共同面臨的棘手難題。無論普通生或特教生，都可能出現情緒行為問題，除了第一時間的危機處理，如何理解行為背後的需求、避免衝突一再發生，也同樣重要。不少特教老師為了更理解行為問題背後的需求，選擇進修成為「情緒及行為問題專業支援種子教師」（情支教師），跨校服務嚴重個案──透過密集訪視、觀察，陪伴學校與家庭調整環境及互動方式，讓孩子逐步建立情緒調節能力，更好地融入群體。
 
@@ -592,7 +588,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 情支中心介入後，阿玄逐漸有了改變，原本一、兩週失控一次，拉長到三、四週一次；行為強度也從過去動手攻擊，降為罵人等口頭反應；更重要的是，阿玄慢慢長出自我覺察與求助能力，開始能在情緒快失控前踩剎車，主動告訴老師「我現在好不開心、好不舒服，我要去輔導室」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261217121014-903302f8e84f9b2b51d74edbe03e3ef5-mobile.jpg&q=75"></div><p align="center"><em>阿玄示範他在自我覺察到情緒高漲可能要失控時，用摀住口鼻的方式來轉移注意的方式，也學習到如何適時向他人求助。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261217121014-903302f8e84f9b2b51d74edbe03e3ef5-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>阿玄示範他在自我覺察到情緒高漲可能要失控時，用摀住口鼻的方式來轉移注意的方式，也學習到如何適時向他人求助。（攝影／陳曉威）</em></p>
 
 「情緒行為障礙」 是一種特殊教育的障礙類別，在 「特殊教育學生及幼兒鑑定辦法」 第10條有明確定義：指學生長期情緒或行為表現異常，嚴重影響學校適應，且並非由智能、感官或健康等因素直接造成。具有注意力不足過動症（ADHD）、焦慮症、情感性疾患等症狀的學生，若經一般教育及輔導介入後，仍有特殊教育需求，並符合鑑定基準，就可能被鑑定為情緒行為障礙學生。
 
@@ -610,7 +606,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 投身教育28年，自臺北市情支團隊創立便參與其中的曾瑞蓉，是資深成員與兼任督導。她解釋，由於特教學生從小容易時時被糾正、質問或罰寫，因此認知也比較敏感，對於其他人覺得「只是一般的」提醒，「特生卻感受到被負面評價。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261217121308-cd0051147ad880b63de16c70c7d54bdb-mobile.jpg&q=75"></div><p align="center"><em>現為臺北市東區特教資源中心「情緒行為專業支援團隊」兼任督導的曾瑞蓉，長年投入各級學校的特教生情緒行為處理，與專業支援教師的培訓工作。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261217121308-cd0051147ad880b63de16c70c7d54bdb-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>現為臺北市東區特教資源中心「情緒行為專業支援團隊」兼任督導的曾瑞蓉，長年投入各級學校的特教生情緒行為處理，與專業支援教師的培訓工作。（攝影／陳曉威）</em></p>
 
 曾瑞蓉補充，「正向行為支持」便是著重於改變「環境刺激」與「行為問題」間的連結，透過ABC理論（前事Antecedent、行為Behavior、後果Consequence）來找出孩子行為背後的需求，她舉例：
 
@@ -628,11 +624,11 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 「也許主任很想要，但是特教個管覺得有壓力，普通班老師們覺得，蛤，要入班觀課不止一次，還要定期開會哦，怎麼那麼麻煩，反正我的課還好吧！我應該不需要吧！」張維真說。所以轉介單也就隨風而逝。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261217121246-f0750b57b27cdf17c422d9d0149c0500-mobile.jpg&q=75"></div><p align="center"><em>桃園市「情支中心」入校與學校教師討論個案的行為介入策略。（照片提供／張維真）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261217121246-f0750b57b27cdf17c422d9d0149c0500-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>桃園市「情支中心」入校與學校教師討論個案的行為介入策略。（照片提供／張維真）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261217121325-b5239ac5d9b92fc0215874ad1ecdd746-mobile.jpg&q=75"></div><p align="center"><em>張維真強調，「融合」不只發生在校園，也是社會真實樣貌，當遇到性格或行為與自己迥異的人，與其試圖改變對方，不如試著調整自己的態度與因應方式。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261217121325-b5239ac5d9b92fc0215874ad1ecdd746-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>張維真強調，「融合」不只發生在校園，也是社會真實樣貌，當遇到性格或行為與自己迥異的人，與其試圖改變對方，不如試著調整自己的態度與因應方式。（攝影／陳曉威）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261218150454-8298ab29566fbce69ca81ae5a8f5d79a-mobile.jpg&q=75"></div><p align="center"><em>桃園市「特殊教育學生情緒及行為問題支持資源中心」在主任張維真主持下進行內部討論。（照片提供／張維真）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261218150454-8298ab29566fbce69ca81ae5a8f5d79a-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>桃園市「特殊教育學生情緒及行為問題支持資源中心」在主任張維真主持下進行內部討論。（照片提供／張維真）</em></p>
 
 曾瑞蓉也觀察到，有些校內教師早已疲憊不堪，情支團隊畢竟無法取代教師負擔課務，也無法在孩子情緒失控的第一時間趕到現場，因此，有些教師可能認為，這些策略只是紙上談兵。
 
@@ -652,7 +648,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 另一方面，小蕙也調整在親師群組裡與老師的互動方式，試著多給予老師感謝與正面回饋，也更即時與老師同步孩子的資訊。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261217203613-42e3dafeaca1b6b9bc068a5c9cd6bef5-mobile.jpg&q=75"></div><p align="center"><em>阿玄媽媽小蕙在與學校老師的互動溝通中，也逐步找到更進一步理解並鼓勵孩子的方式。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261217203613-42e3dafeaca1b6b9bc068a5c9cd6bef5-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>阿玄媽媽小蕙在與學校老師的互動溝通中，也逐步找到更進一步理解並鼓勵孩子的方式。（攝影／陳曉威）</em></p>
 
 作為孩子周遭大人間的溝通橋梁，張維真坦言，要鬆動大人既有的觀念、促使他們付諸行動，陪伴過程很耗心力。甚至還有學校對情支服務仍抱持錯誤認識，「他們會期待，請這位老師來，是不是可以把學生帶走，好好訓練完後再『放回』學校。」
 
@@ -662,7 +658,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 「一般老師都會因為 校事會議 而流失了，更何況（情支教師）要接的是全市最有需求的孩子，」陳佳慧指出，政府持續培訓人才，真正留下來的人卻不多，呼籲政府應更全面地提供情支教師心理支持。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261217121347-26da4fadd6a611ccd665ec0cd1eec784-mobile.jpg&q=75"></div><p align="center"><em>2026年12月3日，基隆七堵國小特教老師陳佳慧（中）出席「台灣特殊教育產業工會籌備會」等11個教師工會發表《特教政策建言書》記者會，在會上以自身的實務經驗提出政策與修法建議。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261217121347-26da4fadd6a611ccd665ec0cd1eec784-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月3日，基隆七堵國小特教老師陳佳慧（中）出席「台灣特殊教育產業工會籌備會」等11個教師工會發表《特教政策建言書》記者會，在會上以自身的實務經驗提出政策與修法建議。（攝影／陳曉威）</em></p>
 
 甚至，有意願加入的教師，借調也未必容易。曾瑞蓉表示，原任學校考量師資替補、行政人力需求，不見得願意放人。
 
@@ -680,13 +676,15 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 儘管日復一日面臨來自不同教學現場的挑戰，他們仍堅信：「學校應該營造不論普生、特生都可以安全學習的環境。」
 
+
+---
 ### 從小規模實驗到自主發聲倡議，看見跨世代特教生的融合軌跡
 
 *2026-12-17 16:00*
 
 從30年前的融合教育實驗班到現在的普特融合班級，普師、特師、普生、特生，每個身處教育現場的人，都希望自己的觀點，能被聽見。不同需求的孩子，彼此支持、真心理解與接納，就是融合教育難以被取代的核心價值。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261217202235-cf1d3396483340bdd18eff67533b7105-mobile.png&q=75"></div><p align="center"><em>30年來，融合教育逐漸走入校園，從早期實驗班到今日普及的融合教育，不同世代的特教生，如何理解自己的身分，又如何感受自己在班級中的角色？透過孩子們的聲音，得以看見融合教育落實在日常校園生活中的真實樣貌。（攝影／陳曉威；設計／黃禹禛）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261217202235-cf1d3396483340bdd18eff67533b7105-mobile.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>30年來，融合教育逐漸走入校園，從早期實驗班到今日普及的融合教育，不同世代的特教生，如何理解自己的身分，又如何感受自己在班級中的角色？透過孩子們的聲音，得以看見融合教育落實在日常校園生活中的真實樣貌。（攝影／陳曉威；設計／黃禹禛）</em></p>
 
 融合教育已是校園環境逐漸普及的趨勢。台灣普特融合的實踐起點，則可回溯到1990年代由新竹教育大學特教系創系系主任吳淑美推動的「融合教育實驗班」。回望當年特教生與普通生共同學習、相處的經驗，他們如何記得彼此？又如何理解這段共同成長的歲月？30年過去，當前的特教生又是如何看待自己在校園中的處境？透過跨世代特教生的經驗與對話，或許能為難解的現實問題帶來啟發。
 
@@ -694,9 +692,9 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 從小，王亭就知道自己有些不一樣，她總說自己做事情比較慢，「我要想一下。」反應比較慢、複雜指令理解較差，需要協助。同學對她不理解，讓她的成長歷程不是那麼順遂，受過不少同儕不友善對待。「幼稚園也有被同學抓（傷），臉上有傷口，」又或者是，「國中在補習班的時候，有被人別人欺負，他故意用桌子夾我（手）。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261217122643-f5814740b52aa175c2d8f40d5b40b49b-mobile.jpg&q=75"></div><p align="center"><em>王亭手機播放兒時在融合班上課的紀錄影片，多年過去，她也還能一一細數當時的同學和老師。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261217122643-f5814740b52aa175c2d8f40d5b40b49b-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>王亭手機播放兒時在融合班上課的紀錄影片，多年過去，她也還能一一細數當時的同學和老師。（攝影／陳曉威）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261217123703-e2dcc311e410b85952f54f582486aa6c-mobile.jpg&q=75"></div><p align="center"><em>如今王亭在公家單位工作自立，在融合班學習的經驗，讓她即使在之後經歷各種困境，仍保有生命中重要的快樂回憶。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261217123703-e2dcc311e410b85952f54f582486aa6c-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>如今王亭在公家單位工作自立，在融合班學習的經驗，讓她即使在之後經歷各種困境，仍保有生命中重要的快樂回憶。（攝影／陳曉威）</em></p>
 
 王亭是這所學校第五屆畢業生，每當談起融合教育實驗班求學經驗，她總是藏不住笑意，「學校很好玩啊，跟家一樣溫暖。」直到現在，她清楚記得，班上有27個人，包含自己有6位特教生，有唐氏症、肢體障礙、腦性麻痺等，「我們融合班（感情）就很好。」即使畢業多年，出社會工作，還會開同學會。
 
@@ -706,7 +704,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 不是只是把孩子放在同個教室上課，更重要是，融合班教學要調整課程安排，否則特教生隨班上課會聽不懂。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261217125524-ece29fd93b7ef3e5900459f1b104956e-mobile.jpg&q=75"></div><p align="center"><em>新竹教育大學特教系創系系主任吳淑美希望，在融合環境中普通生學習尊重人與人之間的差異，特教生在最少限制的環境中學習，減少未來適應的困難。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261217125524-ece29fd93b7ef3e5900459f1b104956e-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新竹教育大學特教系創系系主任吳淑美希望，在融合環境中普通生學習尊重人與人之間的差異，特教生在最少限制的環境中學習，減少未來適應的困難。（攝影／陳曉威）</em></p>
 
 融合教育實驗班每班由3位老師共同帶班，生師比低，教師更能投入差異化教學、情緒照顧、班級經營。老師也設計多樣化活動，像啦啦隊、合唱隊、話劇、多元智能報告等，創造普生與特生共同參與、交流空間。曾在此體系帶過融合班、現於佛光山均頭國民中學任英文老師的黃寧晏強調，「目的是幫助學生減緩差異，從個別差異設計課程，到進入主題式教學。」
 
@@ -716,11 +714,11 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 普特互動不只發生在生活照顧，有一次運動會時，黃寧晏觀察到，「所有普通孩子都可以幫助特殊孩子，腦麻和肢體障礙的孩子，坐輪椅參加接力賽，班上同學就推著輪椅完成；跳啦啦隊時，普通生會帶著特教生跑到定位。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261217130118-6271494d8ee3b49fbd890b4ef770b3f6-mobile.jpg&q=75"></div><p align="center"><em>融合實驗班的教室中，學生們一起上課、一起享用點心。（照片提供／財團法人福榮融合教育推廣基金會）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261217130118-6271494d8ee3b49fbd890b4ef770b3f6-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>融合實驗班的教室中，學生們一起上課、一起享用點心。（照片提供／財團法人福榮融合教育推廣基金會）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261217160510-d824c508056d4f09bf093f42dffd8d18-mobile.jpg&q=75"></div><p align="center"><em>融合實驗班裡，普通生也會試著協助特教生同學學習上課的內容。（照片提供／財團法人福榮融合教育推廣基金會）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261217160510-d824c508056d4f09bf093f42dffd8d18-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>融合實驗班裡，普通生也會試著協助特教生同學學習上課的內容。（照片提供／財團法人福榮融合教育推廣基金會）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261217160458-a8e403cb78119c38f19622da84f663f4-mobile.jpg&q=75"></div><p align="center"><em>張靜云當年帶領融合實驗班學生參加運動會，看見普通生與特教生可以如何互助協力。（照片提供／財團法人福榮融合教育推廣基金會）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261217160458-a8e403cb78119c38f19622da84f663f4-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>張靜云當年帶領融合實驗班學生參加運動會，看見普通生與特教生可以如何互助協力。（照片提供／財團法人福榮融合教育推廣基金會）</em></p>
 
 而且各年齡層融合教育實驗班學生們，都願意這樣做。為何當年可以，現在的「融合」卻行路難？
 
@@ -730,7 +728,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 但徐荻佑媽媽有不同觀點，「每一個孩子都有看不到的天分，不能說有特殊氣質就斷定未來會怎麼樣，對任何一個孩子都不公平。」反而她相信，徐荻佑是有能力協助其他孩子。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261217125551-f562bf73a248ababa538caba6eb918e3-mobile.jpg&q=75"></div><p align="center"><em>曾經就讀融合教育實驗班的徐荻佑（右）與媽媽都認為，在融合班與非典型的同學相處互動，是寶貴的成長經驗。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261217125551-f562bf73a248ababa538caba6eb918e3-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>曾經就讀融合教育實驗班的徐荻佑（右）與媽媽都認為，在融合班與非典型的同學相處互動，是寶貴的成長經驗。（攝影／陳曉威）</em></p>
 
 回首過往融合班的經驗，徐荻佑認為最大的收穫是，「長大後，對人有很大的包容性和耐性。」她舉例，曾經跟朋友搭捷運遇到妥瑞氏症患者，朋友並不了解，「我就會跟他們說，那個人不會對你有傷害。」當年融合精神像顆小種子，已在徐荻佑心中開枝散葉，還能擴散到朋友圈。
 
@@ -742,7 +740,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 事實上，若班級經營做得好，讓全班的心凝聚在一起，平時就能減少班上衝突發生。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261217130002-b4b0c9e20f8d1db91d89322813ef53fe-mobile.jpg&q=75"></div><p align="center"><em>現於佛光山均頭國民中學任英文老師的黃寧晏（右）與數學老師張靜云（左），兩人將在融合教育實驗班學習到的精神和理念，延伸到現在的教學現場。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261217130002-b4b0c9e20f8d1db91d89322813ef53fe-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>現於佛光山均頭國民中學任英文老師的黃寧晏（右）與數學老師張靜云（左），兩人將在融合教育實驗班學習到的精神和理念，延伸到現在的教學現場。（攝影／陳曉威）</em></p>
 
 黃寧晏分析，往往孩子情緒爆發的癥結點，來自於深深感受到不公平，「情緒障礙孩子，絕對不會一開始就有攻擊行為，一定是情緒累積、事件刺激，可能老師不在現場的時候，其他孩子講不好聽的話，或是家裡有爭執。」
 
@@ -760,7 +758,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 今年（2026）九年級的黃亮齊，國小求學階段發覺自己的不一樣，「我沒有朋友，（只能）跟一個連對話都有困難的同學，當最好的朋友。」社交互動的困境，持續延伸到國中，黃亮齊剛好遇到父母離異、課業壓力加重、同儕相處困難，身心狀況惡化，他試圖跳樓自殺，後來在精神科醫院住院。返回校園時，他感受到被孤立，「我非常地邊緣，分組沒有人跟我一組，我都覺得我是不是來借座位？」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261217130029-a65cb90a06cee6b395341bcdcb68e53e-mobile.jpg&q=75"></div><p align="center"><em>國三學生黃亮齊從小覺得自己與同學相處格格不入，直到確診為亞斯伯格症候群，才終於理解自己並擁抱「特殊」身分，他也嘗試讓同儕更認識自己、翻轉刻板印象。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261217130029-a65cb90a06cee6b395341bcdcb68e53e-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>國三學生黃亮齊從小覺得自己與同學相處格格不入，直到確診為亞斯伯格症候群，才終於理解自己並擁抱「特殊」身分，他也嘗試讓同儕更認識自己、翻轉刻板印象。（攝影／陳曉威）</em></p>
 
 黃亮齊並不排斥「特教生」這個身分，經過鑑定，反而可以得到適當幫助和資源。他認為最大的差異在於，「會有一個人（特教老師），清楚我有什麼狀況。尤其在處理很多事情（課業、考試）上，也有一定的彈性。 」否則，國一時還沒有身分，只能在輔導室開個案會議，幫助有限。
 
@@ -772,7 +770,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 在融合理念之下，校園內「普特對立」關係緊張，來自於實施方法仍然不夠細緻，缺乏對他者的理解與同理。在現實條件與整體制度尚未改變之下，仍有教師努力透過具體方法，改變班級、化解危機。桃園市僑愛國小生教組長許皓韋就是其中之一。他剛畢業分發到台中豐原國小擔任五年級導師時，班上剛好有一名被鑑定為「情緒障礙合併對立反抗」的特生。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261217132116-37a13734be2940bf7b41d72dd27cdbca-mobile.jpg&q=75"></div><p align="center"><em>桃園市僑愛國小生教組長許皓韋，曾經歷過與學生嚴重衝突，也輔導過極為困難的個案，藉由長期觀察與介入，找出彼此尊重與信任的互動方法。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261217132116-37a13734be2940bf7b41d72dd27cdbca-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>桃園市僑愛國小生教組長許皓韋，曾經歷過與學生嚴重衝突，也輔導過極為困難的個案，藉由長期觀察與介入，找出彼此尊重與信任的互動方法。（攝影／陳曉威）</em></p>
 
 許皓韋持續摸索，並調整對待孩子的相處方式，他觀察到，「孩子一到四年級，都沒有任何好朋友，唱反調可能是為了尋求關注。」
 
@@ -792,7 +790,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 許皓韋用策略和方式，讓學生們彼此逐漸打開心房，在普特生之間建立連結。他的經驗也呼應，台灣師範大學特殊教育學系副教授邱春瑜所描述，「建立一個好的環境，達到有人際連結，有效解決方法就是『環境』的調整，環境正向改變，不會只幫到單一的學生。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261217140745-95d3029bbdb5c7808c4a135341497e4d-mobile.jpg&q=75"></div><p align="center"><em>台灣師範大學特殊教育學系副教授邱春瑜也認同藉由環境正向改變，塑造理解接納的環境，對有特殊需求的學生與整體都有正面幫助。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261217140745-95d3029bbdb5c7808c4a135341497e4d-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>台灣師範大學特殊教育學系副教授邱春瑜也認同藉由環境正向改變，塑造理解接納的環境，對有特殊需求的學生與整體都有正面幫助。（攝影／陳曉威）</em></p>
 
 在現實校園衝突更為棘手的情境下， 需要協助的特生人數逐漸增加 ，現在是生教組長的許皓韋，把過往經驗分享給更多老師。他強調，「要去理解孩子的需求，尤其特生需求比較多。不是特生比較沒有禮貌，是因為功能比較弱。」依據孩子的心理需求，再決定給予合適的回應。
 
@@ -800,13 +798,15 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 不論從普師、特師、普通生、特教生，每個身處融合教育現場的人，都希望自己的立場和觀點，能被聽見和看見。如同黃亮齊說的，「每一個特教生，他都有需要協助的地方。」不同需求的孩子要共同生活，找到彼此支持方式，真心理解與接納，就是融合教育難以被取代的核心價值。
 
+
+---
 ### 校事會議2027年退場，國會將掀《教師法》納入管教權等修法角力
 
 *2026-12-16 16:00*
 
 爭議近3年的校事會議確定於2027年1月中旬退場，仍有諸多問題待解決，包括調查小組是否維持全外聘？調查報告是否要讓家長與當事人知曉？教師管教權是否要專人負責等尚未有共識。預計《教師法》將會有3個條文需要修正，將會在一個月內提出草案。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261218221758-8451b0f0dcba69d51785a3ad8bf70d05-mobile.jpg&q=75"></div><p align="center"><em>2026年12月17日，教育部召開記者會，宣布將推動校事會議退場。左起教育部國教署署長彭富源、教育部政務次長張廖萬堅、教育部長鄭英耀與教育部主任祕書林伯樵。（攝影／楊子磊）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261218221758-8451b0f0dcba69d51785a3ad8bf70d05-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月17日，教育部召開記者會，宣布將推動校事會議退場。左起教育部國教署署長彭富源、教育部政務次長張廖萬堅、教育部長鄭英耀與教育部主任祕書林伯樵。（攝影／楊子磊）</em></p>
 
 「校園事件處理會議」（簡稱校事會議）3年內經歷3度修法後，教育部依舊無法解決校事會議引發親師衝突的現況，12月17日邀集20幾個教育團體共同商議，確定一個月內讓校事會議退場，保留獨立調查機制但回歸教師評議委員會（簡稱教評會）。爭議近3年的校事會議確定走入歷史，於2027年1月中旬退場，仍有諸多問題待解決。
 
@@ -828,7 +828,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 但台灣教育產業工會中等教育策略執行長李雅文強調，反對獨立調查機制，至少要在3名外聘委員之外，再加上1名教師與1名家長代表；但此爭議直到今天的會議都未能達成共識。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261218205230-dac22cf465a40cc227ec5ce6055b2fa0-mobile.jpg&q=75"></div><p align="center"><em>（圖片提供／教育部）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261218205230-dac22cf465a40cc227ec5ce6055b2fa0-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（圖片提供／教育部）</em></p>
 
 張廖萬堅指出，近一個月以來，不斷與教師及家長團體溝通，希望能找到最大公約數，取消校事會議是多方都可以接受的方案，「終於能在離開教育部前完成最後一項任務。」
 
@@ -858,13 +858,15 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 目前在教育部的折衝下，勉強維持現行全外聘的做法，雖然教育部與執政黨立委傾向以小修的方式處理，據了解，也會有立委提出對案，屆時將併案審查，甚至動用表決。校事會議所產生的爭議，恐怕不會因退場而消失，而是將進入立法院在掀起朝野攻防。
 
+
+---
 ### 【投書】診斷是釐清原因，而非放棄規範：兒童精神科醫師看「校園管教與過度醫療化」迷思
 
 *2026-12-16 16:00*
 
 許多人擔憂「醫療介入會削弱管教與紀律」，這反映的正是當前教育與醫療在合作上的斷裂──如果我們能把「醫療診斷」與「教育管教」的角色分工釐清，兩者非但不會互相抵消，反而是彼此最需要的後盾。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261217114209-9e6fb91d55d8d1e70df4d75ee3464e9b-mobile.jpg&q=75"></div><p align="center"><em>2026年12月16日，教育部國教署、台灣師範大學特殊教育學系舉辦「校園安全正向防衛與保護性介入進階研習」，數十名來自全台各地的教師報名參加，研習中也邀請諮商心理師針對教學現場的身心覺察到衝突預防，以及共同調節與關係修復進行研討。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261217114209-9e6fb91d55d8d1e70df4d75ee3464e9b-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月16日，教育部國教署、台灣師範大學特殊教育學系舉辦「校園安全正向防衛與保護性介入進階研習」，數十名來自全台各地的教師報名參加，研習中也邀請諮商心理師針對教學現場的身心覺察到衝突預防，以及共同調節與關係修復進行研討。（攝影／陳曉威）</em></p>
 
 近日關於校園管教權與精神醫學角色引發討論，道出了許多第一線教育工作者的真實心聲。身為長期在診間與校園之間奔走的兒童青少年精神科醫師，我們非常理解老師們面對高衝突行為時，那種「缺乏支持系統、卻必須獨自承擔所有後果」的沉重壓力。
 
@@ -878,7 +880,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 精神醫療的角色，在於協助孩子穩定情緒波動、改善注意力與衝動控制，為其搭建得以順利學習的生理與心理基礎；至於是非價值的建立、同理心的培養與團體紀律的內化，則必須結合家庭與學校建立黃金三角；透過品格教育立下清晰的準則，以及良好的溝通技巧。缺乏醫療協助，部分孩子連維持情緒穩定行為控制的基本條件都不具備；但若缺乏紀律與責任的培養，再密集的心理輔導亦難以協助孩子真正適應社會。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261217114252-860e569dee800056da5bf987b5468571-mobile.jpg&q=75"></div><p align="center"><em>台北市立聯合醫院松德院區的兒童青少年心理衛生門診。圖中非當事人。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261217114252-860e569dee800056da5bf987b5468571-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>台北市立聯合醫院松德院區的兒童青少年心理衛生門診。圖中非當事人。（攝影／陳曉威）</em></p>
 
 今日基層教師之所以陷入進退維谷的處境，關鍵在於政策端在推動「正向管教」與「創傷知情」的高標準時，未能同步補足第一線所需的支援系統。
 
@@ -894,27 +896,13 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 孩子需要的，從來不是沒有底線的縱容，亦非缺乏理解的懲罰，而是「在被充分理解協助的基礎上，學會為自己的行為負起責任」。期盼社會能凝聚共識，將公共討論的焦點轉向如何建構一個真正能支持教師、承接孩子的制度安全網。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261206215652-a4c9465abafef60ab95a07ba3db73f80-w400.jpg&q=75"></div><p align="center"><em>台灣融合教育比率全球名列前茅，為何一再發生特教生衝突事件？</em></p>
 
-「融合教育」是國際間對於特殊教育的共識，台灣雖已達到高融合率，但因師資人力和支持配套不足，普特融合反而加深更多衝突。理想與實務的落差下，一般生、特教生與教師只能陷入各自承受困境的「三輸」局面？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250428173906-979597928ee8c43b6e3a7bbf7f7b2d80-w400.jpg&q=75"></div><p align="center"><em>過動兒身上的束帶，映照融合教育的困境──傾聽特教生的觀點</em></p>
-
-當「特教生入班」已成常態，「融合教育」更需系統性的配套，建立教師支持與合理調整機制，讓教育工作者有能力、有資源回應學生的特殊需求。這不只是特教老師的責任，更是政府、學校與家長、特教孩子都要共同面對的問題。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240105211944-6632ee3c55f1ca307740fead079e5bcd-w400.jpg&q=75"></div><p align="center"><em>【新北國三生殺人案】深入教育與司法現場，看「管」與「教」權利拔河</em></p>
-
-30年來，台灣校園走向開放，重視兒少主體權，對遊走法律邊緣的少年採「行政輔導先行，司法為後盾」處遇模式。立意雖好，配套卻尚未確實跟上。新北國中生殺人案，逼社會再次面對司法、教學和家庭功能的震盪和不足之處。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250801145813-092d71c6e95b8634119cab03d5d2aed8-w400.jpg&q=75"></div><p align="center"><em>【Podcast】童年創傷不斷重現的背後，是大腦的警報系統失靈？第一線的醫師、心理師們，如何「走出診間」也真正走進孩子心裡？</em></p>
-
-在「廢墟少年二部曲」系列 Podcast 的最後一集，我們走入兒少心理工作者的現場，聽見他們從診間「出走」之後的「野戰」經驗：診間裡的說詞和現場狀況究竟會有哪些落差？近十年的概念「創傷知情治療」，如何幫助第一線的助人工作者面對脆家少年？當孩子辨識危機的警鈴隨時都在響起時，又該如何建立一個新的「開關」呢？
-
+---
 ### 【Hello World】困在同一節地鐵車廂裡的紐約悲劇：中國移民梁傑財之死與包夾美國亞裔社群的複雜正義
 
 *2026-12-15 16:00*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261216150419-1961121813d030dadd6822d7aca73331-mobile.jpg&q=75"></div><p align="center"><em>2026年12月11日，紐約地鐵BMT西城線漢密爾頓堡公園大道站，在中國移民梁傑財遇襲的月台上有民眾留下的悼念鮮花。（攝影／Adam Gray／Getty Images）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261216150419-1961121813d030dadd6822d7aca73331-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月11日，紐約地鐵BMT西城線漢密爾頓堡公園大道站，在中國移民梁傑財遇襲的月台上有民眾留下的悼念鮮花。（攝影／Adam Gray／Getty Images）</em></p>
 
 2026年美國感恩節前夕，42歲的中國移民梁傑財剛結束在中餐館的工作，隨即在搭乘紐約地鐵返家途中遭陌生少年圍毆至腦死，經搶救10天後仍告不治。這場悲劇不僅讓以華裔為首的美國亞裔社群陷入悲憤，更引爆一場跨越國界的政治論戰。
 
@@ -936,7 +924,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 在場的目擊者表示，從梁傑財在地鐵車廂內遭少年挑釁，到他在月台上被痛毆至腦死，前後竟不到兩分鐘──這場短短兩分鐘的陌路相逢，不僅奪走了梁傑財的生命，更在美國亞裔社群內掀起空前怒火和對「美國夢」的悲憤質疑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261216150008-76759977147bad63fb3dfda6c8b18b89-mobile.jpg&q=75"></div><p align="center"><em>2026年12月12日，吳繼明在紐約漢密爾頓堡公園大道地鐵站月台，為其表兄梁傑財舉行祭拜儀式。（攝影／Adam Gray／Getty Images）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261216150008-76759977147bad63fb3dfda6c8b18b89-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月12日，吳繼明在紐約漢密爾頓堡公園大道地鐵站月台，為其表兄梁傑財舉行祭拜儀式。（攝影／Adam Gray／Getty Images）</em></p>
 
 梁傑財在地鐵遇襲的消息，起初並未引起紐約市政府與媒體輿論的關注。一來是感恩節連假的節慶氣氛分散了公眾的注意力；二來是被捕的涉案嫌犯均未成年，因此在檢方尚未正式以刑事重罪起訴之前，司法系統不得公開案情細節，尤其是嫌犯的身分與背景資訊；三來則是因為地鐵系統裡的治安事件，對紐約客而言早已是司空見慣的無奈日常。
 
@@ -950,7 +938,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 對於司法界而言，仇恨犯罪的起訴與否，必須考慮客觀證據與定罪機率；但在質疑者眼裡，類似的慘案再三發生，其背後真正的原因，即是亞裔社群的權益並未受到美國主流社會的重視。 因此，在梁傑財傷重不治翌日，以紐約華人為首的北美亞裔社群也開始各種大型集會，上萬人高舉著「為梁傑財伸張正義！」（Justice for Jacky Jie Cai Liang）的標語，要求各界必須更嚴肅地重視針對亞裔的歧視與仇恨犯罪。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261216151714-f44da2b85832cdcb1cc028cec0b2dbc0-mobile.jpg&q=75"></div><p align="center"><em>2026年12月5日，要求為梁傑財伸張正義的示威者穿過布魯克林大橋，前往位於曼哈頓的紐約市政廳參與集會。（攝影／VCG via Getty Images）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261216151714-f44da2b85832cdcb1cc028cec0b2dbc0-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月5日，要求為梁傑財伸張正義的示威者穿過布魯克林大橋，前往位於曼哈頓的紐約市政廳參與集會。（攝影／VCG via Getty Images）</em></p>
 
 根據檢方12月14日在法庭上引述的驗屍報告，梁傑財死於頭部多處鈍傷所引發的併發症，法醫並認定為他殺。而在3名被捕的未成年被告中，少女J雖然涉嫌在車廂內襲擊梁傑財，但目前沒有證據顯示她直接參與導致被害人身亡的月台圍毆，因此僅被以傷害未遂與恐嚇等輕罪起訴；在月台上反覆拳打、踩踏梁傑財頭部的少年G與少年R，則被視為本案主嫌，雙雙面臨謀殺指控。
 
@@ -966,7 +954,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 除了曼達尼在安撫亞裔社群上的消極態度引發不滿，梁傑財案也讓許多非亞裔的紐約市民感到驚懼：一來是擔憂紐約市日漸惡化的青少年犯罪問題，二來則是對作為市民主要交通工具的紐約地鐵，竟已淪為暴力事件溫床而感到絕望。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261216152021-18593eb38cd90050f003f1bcbe35295f-mobile.jpg&q=75"></div><p align="center"><em>2026年12月10日，美國紐約州國民警衛隊與紐約市警察局的警員在福爾頓街車站（Fulton Street station）巡邏。（攝影／Adam Gray／Getty Images）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261216152021-18593eb38cd90050f003f1bcbe35295f-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月10日，美國紐約州國民警衛隊與紐約市警察局的警員在福爾頓街車站（Fulton Street station）巡邏。（攝影／Adam Gray／Getty Images）</em></p>
 
 意識到市民不滿的曼達尼，在梁傑財死後開始積極亡羊補牢。他先是主動聯繫總統川普，透過外交管道加速梁傑財的家人赴美奔喪；同時，紐約市也向各大地鐵站緊急增派100名駐站巡警，並協調紐約州政府向地鐵站派遣 國民兵 。
 
@@ -996,7 +984,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 儘管數據顯示紐約市的青少年犯罪並未「失控」，但梁傑財之死仍喚起紐約通勤客心中的恐懼。像是31歲的少年緩刑輔導員埃雷拉（Jose Herrera）就對《紐約時報》（The New York Times） 坦承 ，即使自己受過專業訓練，每當在地鐵上看到成群結隊的青少年，還是會感到害怕；下班後，他也會盡量避開那些「擾亂秩序的孩子」，「就是盡可能不要和他們對到眼，然後默默地躲去下一節車廂，」埃雷拉說。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261216154259-006285b697a0f864e4103d2306b9df82-mobile.jpg&q=75"></div><p align="center"><em>2026年12月12日，在紐約參加「全國梁傑財日」（National Jacky Liang Day）悼念活動的遊行群眾。（攝影／Adam Gray／Getty Images）</em></p>
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261216154259-006285b697a0f864e4103d2306b9df82-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月12日，在紐約參加「全國梁傑財日」（National Jacky Liang Day）悼念活動的遊行群眾。（攝影／Adam Gray／Getty Images）</em></p>
 
 雖然地鐵安全與青少年犯罪問題，已是困擾紐約數十年的市政痼疾，但對於今年1月才就任的曼達尼來說，卻隱藏著極為敏感的政治陷阱。
 
@@ -1034,62 +1022,6 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 「所以，如果你希望自己過得安全，就也該希望這個社會願意投入資源，幫助別人過上好日子，讓他們能跟其他人建立連結、找到人生目標，不至於抱著『反正我已經沒什麼好失去的』心態，什麼都無所謂了。」吉瑞達拉達斯表示：「但不幸的是，梁傑財死後的種種反應，讓我們看到自己的思維究竟僵化到了什麼地步。如今有這麼多美國人，只要碰上跟自己原有認知不完全相符的事實與經驗，就已經消化不了。」
 
-<<<<<<< HEAD
-=======
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240106203542-cb8d688948fd7ba5262238b547188195-w400.jpg&q=75"></div><p align="center"><em>少年兇惡犯該不該用重刑？日本愛的法律、韓國刑責年齡、美國「超級掠奪者」的難題</em></p>
-
-隨著時代變遷，未成年犯罪是否低齡化、殘酷化？是否要加重刑責？如影集《少年法庭》與《黑暗榮耀》所示，台灣周遭的韓國、日本現實上同樣面臨巨大的社會討論和反省。而多年前為了壓制少年犯罪而祭出嚴刑峻法的美國，如今又有何苦果警示？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20210325152447-4a6e616ba4b339089bef8da1842cd940-w400.jpg&q=75"></div><p align="center"><em>杜曜霖／亞特蘭大槍擊案背後的種族、性別和階級──那些亞裔女性面對的騷擾和恐懼</em></p>
-
-亞特蘭大槍擊案是一起交織著種族、性別和階級的悲劇。站在亞裔、女性和媒體工作者的身分交叉口，我聽見身旁因種族因素被打壓之人的怒吼，我看見媒體為了小心拿捏報導的分寸而造成他人的苦痛...
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20240220185904-4972711a62208b2b407092b4ccb9af2f-w400.jpg&q=75"></div><p align="center"><em>養不教誰之過？美國牛津高中少年槍擊案，「兇手媽媽也有罪」過失刑責爭議</em></p>
-
-美國司法史上，第一次出現對校園槍擊事件中「未成年兇手的父母」，追究刑事責任、起訴並判以重罪。這在法界引起哪些爭論？除了槍枝管制，對於親職教養、心理醫療資源等議題也將帶來重大影響嗎？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20171202212024-b392a01b57b8880a639f0d4cf380adee-mobile.JPG&q=75"></div><p align="center"><em>走過沈寂的年少 在美亞裔無證青年的告白。</em></p>
-
-「亞洲移民的聲音太微弱了。」同為社運份子的伊恩明白這道理。「我們必須站出來，因為如果不這麼做，誰會為我們發聲？沒有人。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20210830170934-fe040619b37741c0240c0019b6960170-w400.jpg&q=75"></div><p align="center"><em>陳昭如／這裡人人皆平等──戰爭下的美國「集中營」</em></p>
-
-珍珠港事變後，美國裡超過11萬名日裔被視為國家之敵，被送到各地拘留營。移民第二代的是松豐三郎（Fred Korematsu）起身反抗，以他為名的判決，終成美國法律史上記錄種族壓迫的重要一頁。類似日裔移民的故事，由大塚茱麗（Julie Otsuka）寫為小說《天皇蒙塵》。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20220406145218-d3877631ab28d8dc87e6806f28dc7c6a-w400.jpeg&q=75"></div><p align="center"><em>阿潑／韓劇《少年法庭》的法官群像：是審判少年犯還是審判社會？</em></p>
-
-《少年法庭》表面上透過少年刑事法庭的審判，與沈恩錫對少年犯的「厭惡」，傳達一種「應報主義」的觀點；實際上，所有案件卻也清楚呈現這個意旨：法庭上站的是少年，但該受審判的是他們身邊的大人，乃至於這個社會。
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75"></div><p align="center"><em>有你才有報導者</em></p>
-
-這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
-
-邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
-
-這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
-
-台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
-
-衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75"></div><p align="center"><em>報導者學院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
 
 ---
 ### 藥價差掀起跨境搶購潮、低價學名藥陸續問巿──「瘦瘦針」邊境監管與各國製藥實力的終極考驗
@@ -1115,8 +1047,6 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 一名台大主治醫師也私下向記者坦承，「我們的主治醫師，應該至少有四分之一（使用瘦瘦針），甚至超過。」他認為，過去靠非自然方式減重往往會被汙名化，「但是瘦瘦針出來之後，完全改變、顛覆了這件事情。現在使用瘦瘦針的一般人，被認為是對於自己的健康狀態關注，也對自己的外形關注。」
 
 然而，隨著用藥的人數急遽攀升，也出現許多副作用警訊。政治大學生醫倫理與醫事法律研究中心主任劉宏恩指出，在美國除了 已有超過4,600件腸胃道與視力損害的大規模訴訟 進入聯邦法院程序外，各州法院也出現許多針對外觀、體力與肌力損害的訴訟。
-
-★延伸閱讀： 〈「瘦瘦針」引爆美國矽膠隆乳後大規模產品責任訴訟，台灣仍缺安全用藥指引與專業監測〉
 
 劉宏恩表示，很多原本未達肥胖標準的人打針之後，因進食熱量驟減、肌肉流失，導致臉頰凹陷、皮膚鬆弛、法令紋加深，形成「瘦瘦針臉」，有些使用者還會有掉髮問題。
 
@@ -1196,60 +1126,6 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 李素華建議台灣也應該更仔細篩選業者，以及設定清楚的管控機制，​​相關公協會也應有魄力淘汰不合格的會員，讓好的藥廠具有競爭力，才能提升台灣製藥實力。
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261223170846-357b73c3e0ce1b3689911fe4f1a36e51-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>腸胃道傷害、視神經病變，「瘦瘦針」引爆美國大規模訴訟逾4,600件，台灣仍缺專業指引與監測</em></p>
-
-瘦瘦針未被警示的嚴重副作用已在全球湧現：全美出現腸胃道傷害與視神經病變的訴訟逾4,600件；在台灣亦有全麻胃鏡檢查引發吸入性肺炎個案。但國內醫療院所的麻醉術前評估對瘦瘦針的問診用詞分歧、標準不一，迄今相關監測與指引相當不足。
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20200221195752-d19854f3710efd128914ef5a59fba683-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>不只是製藥、這是戰爭──中研院、國衛院搶做抗武漢肺炎新藥「瑞德西韋」真正目的_(攝影/許𦱀倩)</em></p>
-
-台灣中研院和國衛院20日同天宣布完成純度97％的瑞德西韋藥物合成，目的不是發展製藥搶商機，而是「亮武器」。
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20200402111056-7d31a079a6e95ef9070c54864ed8249e-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>COVID-19三大希望之藥，台灣全數備戰到位──「法匹拉韋」台製藥原料啟動，東南亞多國都想要。（攝影/蔡耀徵）</em></p>
-
-目前最被看好治療武漢肺炎的三種藥：羥氯奎寧、瑞德西韋、法匹拉韋，台灣已經備好，一旦需要隨時能救命。
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20211216010318-839f8068cfdc68d9bd45c51e6ef46c8d-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>covid-drug_cover-OG</em></p>
-
-輝瑞Paxlovid和默沙東Molnupiravir（莫納皮拉韋）近日成為唯二通過美國緊急授權的新冠口服抗病毒藥物。為什麼藥物研發比疫苗費時？新藥效果如何？台灣能不能同步取得？全球有多少新藥正開發？《報導者》一次解答。
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20260115025622-43ea67abb796ff9cedf7021dc0b4c9c5-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>社群販售、藥局私賣、日本代購：揭開台灣「瘦瘦針」的非法流通網路</em></p>
-
-名人加持、社群口耳相傳下，瘦瘦針成為台灣炙手可熱的減重藥物。記者加入使用者社群、探訪藥局與醫美診所，發現此本應由醫師開立的處方藥，如今違法販售行為普遍；醫師則提醒，無處方用藥的使用者將面臨的未知風險。
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20260115022322-e8b0e81092a5d536138c60816d080742-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>那些「瘦」在我們身上留下的傷：從知名作家到工地監工，瘦瘦針使用者的集體焦慮</em></p>
-
-「這種焦慮感是永無止境的，在那之前只能先繼續瘦下去。」瘦瘦針風潮反映的不只是「想變瘦」，更是台灣社會長久以來對於體態與自我價值的集體焦慮。4名受訪使用者告訴我們，他們為何願意承擔副作用不適，冒險施打？
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75"></div><p align="center"><em>有你才有報導者</em></p>
-
-這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
-
-邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
-
-這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
-
-台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
-
-衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75"></div><p align="center"><em>報導者學院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
 
 ---
 ### 「瘦瘦針」引爆美國矽膠隆乳後大規模產品責任訴訟，台灣仍缺安全用藥指引與專業監測
@@ -1262,7 +1138,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 從第二型糖尿病、體重到心血管疾病、甚至脂肪肝，GLP-1類藥物（俗稱「瘦瘦針」）被稱為「Game Changer」的劃時代超級明星藥，打破單一疾病治療的範疇、以整體代謝系統運作達到「一藥多效」。2023年《科學》期刊（Science）評選為 十大科學突破之首 ；3位研發者也紛紛拿下「諾貝爾前哨站」的台灣唐獎生技醫藥獎、美國拉斯克獎（Lasker Award）。
 
-然而，當GLP-1類藥物華麗轉身為「瘦瘦針」，從疾病治療跨入「流行文化」，在美國，每5個人就有一個人用過；在台灣，有人 估計 約四分之一醫師也施用。GLP-1類藥物也是史上最過度濫用的處方藥之一，未被警示的嚴重副作用代價已在全球湧現。全美因出現腸胃道傷害與視神經病變的訴訟逾4,600件，是90年代繼矽膠隆乳後最大規模的醫療訴訟案；在台灣，除已出現 首例疑似眼中風失明申請藥害救濟案 外，《報導者》訪查發現，亦有全身麻醉胃鏡檢查引發吸入性肺炎的個案。但我們檢視國內多家醫學中心與診所的麻醉術前評估，發現各院對瘦瘦針的問診用詞分歧、標準不一，面對各國愈來愈重視的瘦瘦針濫用和副作用問題，台灣迄今相關監測與指引相當不足。
+然而，當GLP-1類藥物華麗轉身為「瘦瘦針」，從疾病治療跨入「流行文化」，在美國，每5個人就有一個人用過；在台灣，有人 估計 約四分之一醫師也施用。GLP-1類藥物也是史上最過度濫用的處方藥之一，未被警示的嚴重副作用代價已在全球湧現。全美因出現腸胃道傷害與視神經病變的訴訟逾4,600件，是繼90年代矽膠隆乳後新一波大規模醫療訴訟案；在台灣，除已出現 首例疑似眼中風失明申請藥害救濟案 外，《報導者》訪查發現，亦有全身麻醉胃鏡檢查引發吸入性肺炎的個案。但我們檢視國內多家醫學中心與診所的麻醉術前評估，發現各院對瘦瘦針的問診用詞分歧、標準不一，面對各國愈來愈重視的瘦瘦針濫用和副作用問題，台灣迄今相關監測與指引相當不足。
 
 儘管GLP-1類藥物在多種慢性疾病展現極佳的效果，但醫師也透露，施打「瘦瘦針」的人中，10個有8、9個都不是「病人」，就算用在減重上，絕大多數也是體重正常、甚至根本偏瘦，這類需醫師開立的處方藥，被當作「消費性產品」大量使用。
 
@@ -1386,63 +1262,8 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 ★繼續閱讀： 〈藥價差掀起跨境搶購潮、低價學名藥陸續問巿──「瘦瘦針」邊境監管與各國製藥實力的終極考驗〉
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261223145904-69705abf774225e21758dc7b3ff28054-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>藥價落差點燃跨境搶購潮、低價學名藥陸續問巿──瘦瘦針邊境監管與各國製藥實力的終極考驗</em></p>
-
-在瘦瘦針核心成分專利到期前，台灣是否有能力產製本土學名藥？而現行原廠藥即有國際差價而造成民眾自帶水貨普遍、讓藥品安全監管難以掌控，當國外低價學名藥愈來愈易取得，邊境監管壓力將更加劇。
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20260115025622-43ea67abb796ff9cedf7021dc0b4c9c5-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>社群販售、藥局私賣、日本代購：揭開台灣「瘦瘦針」的非法流通網路</em></p>
-
-名人加持、社群口耳相傳下，瘦瘦針成為台灣炙手可熱的減重藥物。記者加入使用者社群、探訪藥局與醫美診所，發現此本應由醫師開立的處方藥，如今違法販售行為普遍；醫師則提醒，無處方用藥的使用者將面臨的未知風險。
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20260115022322-e8b0e81092a5d536138c60816d080742-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>那些「瘦」在我們身上留下的傷：從知名作家到工地監工，瘦瘦針使用者的集體焦慮</em></p>
-
-「這種焦慮感是永無止境的，在那之前只能先繼續瘦下去。」瘦瘦針風潮反映的不只是「想變瘦」，更是台灣社會長久以來對於體態與自我價值的集體焦慮。4名受訪使用者告訴我們，他們為何願意承擔副作用不適，冒險施打？
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20250108101222-e3ba8f5fb5f41f5e12bf8190dcb8efa3-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>透視醫美「舒眠麻醉」致死風波：法規模糊、診所逐利的失控效應</em></p>
-
-醫美盛行，某些診所遊走合法邊緣，壓低鎮靜麻醉成本，由非麻醉專科醫師，或甚至護理師執行麻醉，將病人的醫療安全置於風險中。十幾年來不斷加劇的麻醉風暴，背後隱藏哪些嚴重的醫療政策問題？
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20251231150754-cdf30d6c2928a2ba3cb13ab0fd50b342-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>陳子軒／被馴服的GOAT？小威「瘦瘦針」減重與拜爾絲「隆乳」變身</em></p>
-
-小威壯碩身材帶來的爆發力與擊球速度密不可分；拜爾絲藉由她嬌小、平坦且利於旋轉的身形來成就完美翻轉。當她們離開以競技實力為核心的運動場域，曾經為她們帶來優勢的身體，卻得面對另一套更單一、更標準化的美的秩序⋯⋯
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20260130193512-537522db979bc26bbaf84874a4dfff6c-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>網路群組賣藥、跨海代看診、使用者共用針劑⋯⋯糖尿病用藥為何成風靡的瘦瘦針？減重焦慮從何而來？</em></p>
-
-瘦瘦針近年席捲全台，但它非保健品，而是需要醫師開立處方箋才能取得的藥物。這集，我們邀來非糖尿病及肥胖族群的使用者陳栢青、台大醫院內分泌新陳代謝科主治醫師李弘元、記者翁如儀，分享他們的經驗與第一線觀察，在大眾「瘦得更快、更美」的想像之外，瘦瘦針有哪些未知風險？
 
 ---
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75"></div><p align="center"><em>有你才有報導者</em></p>
-
-這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
-
-邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
-
-這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
-
-台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
-
-衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75"></div><p align="center"><em>報導者學院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-
----
->>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 【漫畫】吹響應援之聲：唱出台灣人對棒球的情歌──出自《報導者事件簿006》
 
 *2026-12-23 16:00*
@@ -1523,65 +1344,8 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 2006年以《帶我去球場》系列漫畫發表出道。2013年至2023年出版《異人茶跡》系列，共5集完結，並以此系列分別獲得金漫獎漫畫新人獎、第15屆日本國際漫畫大賞入賞（銅賞）及金漫獎年度漫畫獎。2023年集結出道連載作品出版短篇集《帶我去球場》。
 
-<<<<<<< HEAD
-=======
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261215164507-59919ca821d772cccdc0af3c32e63340-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>直到閃閃發光的那天到來為止</em></p>
-
-《報導者事件簿006》出版的心意，想呈現台灣棒球場上的球迷眾生相，他們、或許也包括你我，是台灣棒球文化和歷史共同的書寫者。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260306103218-63bb0cbfb6f9c114851f691352b05968-w400.png&q=75"></div><p align="center"><em>從Team Taiwan「聽台灣」：以世界音樂資料庫鑑定台灣棒球音樂DNA</em></p>
-
-「來到棒球場上，我們總是希望自己支持的球隊和別人不同，逐漸發展出各隊特色，接著又希望自己的國家隊和別人不同，所以我們會引用台灣的既有元素，或者從零開始建立台灣的模樣。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260302052623-a99f7f2656c0bff099505fa8c7f56be1-w400.jpg&q=75"></div><p align="center"><em>台式應援文化如何煉成？從激情棒球迷的汽笛、喊聲，到專業音樂人的Team Taiwan</em></p>
-
-在〈台灣尚勇〉成為全民金曲的當下，我們採訪多位塑造球場聲響的關鍵人物，討論寶島如何在美日韓影響下，從「便當便當」吼唱出Team Taiwan的台式棒球應援之路⋯⋯
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260304091450-60b3139579e8cc90af1b557d32d56d42-w400.png&q=75"></div><p align="center"><em>大數據揭開全壘打的祕密</em></p>
-
-台灣12強「冠軍之路」，可說是靠著全壘打打下。借助運科儀器設備的檢測，在2026 WBC開打前，《報導者》以科學數據與多媒體呈現，揭開全壘打「揮擊配方」的祕密。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20260305082428-a66d93bbdbfcff36ba0ab6efa933edd9-w400.png&q=75"></div><p align="center"><em>跪下來接，更容易「偷好球」？WBC台灣三大捕手解析「單膝蹲捕」革命</em></p>
-
-被球迷封為「心靈捕手」的林家正，球場上示範在MLB掀起浪潮的單膝跪地姿勢，引起不少人好奇。我們採訪林家正、蔣少宏與吉力吉撈・鞏冠（Giljegiljaw Kungkuan），解析從雙腳蹲到跪姿的現代捕手蹲捕革命。
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20260309182503-270be8b49d4fa311c35a4a2f58ff26f2-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>跌倒，再戰，台灣隊超越勝負的純粹瞬間</em></p>
-
-從跌落深淵、奮力爬起再戰，靠自己拒絕被淘汰，台灣隊直到最後一刻才扼腕失去晉級機會，無法繼2013年之後再次打進八強。不過，本屆台韓之戰打破20年來無法在WBC贏韓國的困局，為台灣國家隊寫下新的篇章，也開啟對未來棒球世代的想像。
 
 ---
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75"></div><p align="center"><em>有你才有報導者</em></p>
-
-這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
-
-邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
-
-這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
-
-台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
-
-衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75"></div><p align="center"><em>報導者學院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-
----
->>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 我們該怕誰──直播、街拍、間諜？從國安疑雲到群眾焦慮的台灣當代現場
 
 *2025-07-08 16:00*
@@ -1714,65 +1478,8 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 <div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20250708214613-9354fbdf61a69726172625684df9c711-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>黃瑜萍希望，守護「民主自由」的過程，應是珍惜這股價值觀，不能因為恐懼而改變標準。（攝影／陳曉威）</em></p>
 
-<<<<<<< HEAD
-=======
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20250322180951-48a846a24b04762e378e635249de8be1-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>改革或倒退？修法解凍軍事審判之前，12年未解的難題與斷層</em></p>
-
-軍審制度曾留下眾多冤案，如今賴清德總統宣布「因應統戰」措施包含修法重啟軍審，引發討論。政府提出的修法方向是否合理？軍法體系又該如何重拾全民信任？
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20240124171926-a0f7e2c5d4cef4685251b2a6fd15f8eb-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>下班後的「社區守護者」──民防訓練團如何由下而上參與全民國防</em></p>
-
-「中國衛星飛越台灣南部上空」國家警報發布後的週五晚上，台中中央公園集結20個人，背著10至20公斤重的求生物資，步行超過一小時⋯⋯下班後繼續民防訓練的人們說：我住在這裡，自然想守護它。
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20231117110659-c044e8bf859350de5a8a31f621093ca5-w400.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>王子榮／從《異能》裡虛實交錯的國安議題，看台灣法制的待補強之處</em></p>
-
-以超能力者穿梭於南北韓的緊張局勢為背景，文武戲皆精彩的韓劇《異能》收獲高收視與討論，王子榮法官則藉此談及台灣司法守護國家安全的待補強之處。
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20230825163040-08829279595f79b1ba8340d7e4aaec78-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>紅色網戰：中國駭客組織發起網路攻擊鏈，台灣百處基礎設施如何防備？</em></p>
-
-記得裴洛西來台期間台灣受到的駭客攻擊嗎？中國支持的駭客組織，正將箭頭指向全台100多處包含軍校、能源公司、水資源處理設施、電信公司、金融單位的「關鍵基礎設施」。我們的資安防護夠嗎？
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20230627162143-2587d5f5acb67a10b00e3ced069d7907-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>林明昕等／強化國家關鍵基礎設施防護，加重刑罰就夠了嗎？</em></p>
-
-海纜斷纜、全台停電、總統府網站遭駭客入侵⋯⋯我國關鍵基礎設施事故頻傳，衝擊社會與國家安全。為嚇阻不法，立法院近日修法提高破壞設施者的刑責，但7位法律專家參照歐美先例，指出法案的4大缺失。
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20250507145308-a7c57ee8428f44d52d014098541f9c74-w400.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>毀其心志從網戰開始：面對俄軍滲透升級、永不停火的資訊戰，烏克蘭怎麼轉守為攻？</em></p>
-
-由守轉攻是民主對抗極權政府認知戰必要踏出的一步，無論是面對國內社會的信任維繫、對敵國民眾的真相傳遞、回擊極權的官宣，還是在國際輿論舞台爭取支持，三條資訊戰線缺一不可，也都不能失守。
 
 ---
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75"></div><p align="center"><em>有你才有報導者</em></p>
-
-這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
-
-邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
-
-這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
-
-台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
-
-衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75"></div><p align="center"><em>報導者學院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-
----
->>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 【Data Reporter】都市樹蔭流失中？衛星影像下的台北、台中、高雄都會區樹冠覆蓋率
 
 *2026-12-14 16:00*
@@ -1891,56 +1598,15 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 這個分析方法存在兩項限制，第一項在於衛星影像解析度僅10公尺，且每一格的面積比大多數的樹冠還大，所以較容易偵測大面積的減少，而零星移除或樹冠修剪情形，較不容易偵測，這導致低估樹冠減少值；第二項限制是模型可判斷天數不足3天的區域，會被排除不列入計算，以及衛星影像還存在雲層干擾與高樓陰影等情形，這導致可分析的面積減少。因此最終分析結果的樹冠減少數值為低估值，但2024到2026年的數值變化仍顯示城市樹冠減少。
 
-<<<<<<< HEAD
-=======
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261214095223-a99389d00fc43bd35adca04899844b01-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>砍樹爭議頻傳，行道樹移除前如何好好說再見？</em></p>
-
-「如果一棵樹在森林裡倒下，沒有人聽見的話，那它有發出聲音嗎？」近來北市砍樹風波不斷，護樹人士批評市府僅張貼一紙施工公告，缺乏資訊說明與公民參與。樹木倒伏將對人車造成威脅，但在移除之前，如何跟樹好好說再見？
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261213223817-933764161224f0c17d30ceb0754fb1a0-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>前人種樹後人未必乘涼？都市造林如何避免種下未來風險</em></p>
-
-一棵樹死亡、倒下，是結果而不是原因。當政府提出「都市綠蔭倍增計畫」，專家提醒，若管理制度、專業人才、預算沒有跟上，種錯樹種、欠缺養護，都可能讓看似正常的都市樹木，在多年後成為安全風險。
 
 ---
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75"></div><p align="center"><em>有你才有報導者</em></p>
-
-這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
-
-邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
-
-這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
-
-台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
-
-衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75"></div><p align="center"><em>報導者學院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-
----
->>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 一場未完成的公投後，賽鴿海翔300公里長征的賽制能否開啟討論空間？
 
 *2025-01-06 16:00*
 
 台灣以最密集、最嚴苛的海上賽鴿競翔聞名，卻沒有主管機關與法律規範。動保團體的抗議與賽鴿團體的沉默，多年來如平行線。禁止海上賽鴿公投2024年底被中選會駁回後，此事能有更多對話空間嗎？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75"></div><p align="center"><em>The Reporter Logo</em></p>
+<div align="center"><img src="https://www.twreporter.org/images/logo/logo-header-white.release.svg"></div><p align="center"><em>The Reporter Logo</em></p>
 
 <div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20241231160921-a89c80eaec2f5373e9afaf65fac156b9-mobile.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -2112,57 +1778,8 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 他認為，公投原可讓多元議題形成公民運動、推動改革，卻可能受到既得利益與政治動員阻礙。若只有政黨動員的議題能夠突圍，公投便容易加劇社會撕裂；讓不同議題都能進入公共討論，人們才有機會在不同議題上形成各異的立場與合作關係，讓民主社會更有韌性。
 
-<<<<<<< HEAD
-=======
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20250102130330-bf0ed28884c116c56d7f021603fe4bde-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>人間鴿劇：空戰、策略戰、心理戰，與那些被賽鴿養活的人</em></p>
-
-每年春、夏、冬，都有逾10萬羽賽鴿掠過台灣的天空。這是鴿子的空戰，也是賽鴿手的策略與心理戰，人人有機會的發財夢是最大驅力，捲動每年200～300億元產業規模，及難以計量的周邊經濟效益⋯⋯
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20241227202723-7bd8b9ec61e00ab23f019d5e02251de7-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>擄鴿歹徒或跑鴿同盟？離島鴿賽特殊生態</em></p>
-
-是眾鴿友的彩金冀望，也是離島捕鴿人的外快來源，賽鴿的命運，在離島也飄搖。我們來到小琉球，直擊民眾手持鳥網，用百般招式追捕賽鴿，成為當地隨鴿賽節奏流轉的離島特殊眾生相。
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20241226130305-724ebfd2e550bd093196f762e363fa41-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>菁英戰將成鳥害源頭：賽鴿變野鴿，如何與人類共存？</em></p>
-
-賽鴿被比擬為「天上飛的鈔票」，成為野鴿後便被稱作「天上飛的老鼠」，成為除之而後快的外來種，卻也不少人愛好餵鴿。當野鴿融入台灣都市、鄉村、學校甚至寺廟地景，人鴿共存有解嗎？
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20241228142003-d3db4c7d1aa50f3b97503f739847b65f-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>賽鴿圖輯</em></p>
-
-從鴿舍、賽場、天空到人間，攝影鏡頭記錄鴿群的起落，而海洋上空拚盡全力回家的賽鴿沒空回答；在人類建物間盤旋覓食的野鴿，也沒有。
 
 ---
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75"></div><p align="center"><em>有你才有報導者</em></p>
-
-這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
-
-邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
-
-這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
-
-台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
-
-衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75"></div><p align="center"><em>報導者學院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-
----
->>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 【POV遊戲】通學路上：體驗孩童上學考驗
 
 *2026-11-12 16:00*
@@ -2195,65 +1812,8 @@ PETA議題活動專員林婷憶指出，從台灣的《動保法》角度思考�
 
 礙於瀏覽器與行動裝置顯示限制，〈通學路上〉遊戲會自動根據效能顯示約100～1,800萬組降解析度後的高斯點，部分街道與場景細節可能有所缺失。《報導者》盡可能還原現場通學狀況與障礙物，然場景僅捕捉清晨現況，且模型訓練過程中經重建與後製處理，僅作為通學體驗現況參考。
 
-<<<<<<< HEAD
-=======
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261006204517-0b080f668021e4deef890fd7c7b53b26-w400.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>你的孩子上學安全嗎？</em></p>
-
-《報導者》以民團檢核的基礎安全項目，擴大分析至全台3,396筆國中小學校地周邊行路環境，發現在建議通學區範圍內，近7成道路兩側都沒有人行道，速限在30公里以下學校也僅5成多；即使設有人行道，也常因寬度不足或障礙物阻擋，無法讓學童安全通行。
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261006204046-e9645ec4d27844654848aa9cd95bb886-w400.png?w=1200&ssl=1&quality=75"></div>
-
-台北市外的學校，校園一周20公尺範圍內竟有超過65％的道路不是沒有人行道、就是人行道未符合寬度規定；行道樹、變電箱、停車格內的汽機車，這些在學童過馬路時容易擋住視線影響視距的障礙物，雙北的中小學附近路口有3成都被障礙物阻擋。
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261006155854-635fecb758f113b17e8ac6d6d0a2f513-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>無法安心行走的通學區：交通安全如何跨出圍牆、連結社區和居民？</em></p>
-
-趕工壓力、居民或里長反對、學校人員不懂交通專業怎麼提案⋯⋯要增加人行道、改變道路或號誌規劃，做出真正安全的通學區有多難？日韓都因重大學童車禍開啟通學區的改革，台灣社會要如何不再固步自封？
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20250523122744-2083726c5ce349b60913f8b5b4fc7a76-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>三峽重大車禍後</em></p>
-
-三峽車禍讓社會輿論沸騰，但需要評估回訓的高風險駕駛只有高齡者嗎？還有哪些改革也很重要？台灣的駕照監理制度到底有哪些最關鍵的問題？
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20230104003957-a0c7c84e556b4fcf16b19839a2177ec2-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>行人地獄</em></p>
-
-台灣的行人交通安全問題經國際媒體披露，以及如台中母子過馬路死亡等嚴重事故一再發生，從地方到中央，政府不得不正視，許多關注交通安全的民間團體提出，規劃合理明確的行人動線，改造馬路設計才是提升行人安全的關鍵。
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20230104122632-f1698651ea47406f96755eab35dcc732-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>馬路醫生</em></p>
-
-25歲的劉冠頡、35歲的莊哲維，兩人因「畫馬路」的狂熱而在網路社群認識。他們除了親身推動馬路改造，也正著手於一本「完全道路設計」，希望成為台灣所有道路設計的規範藍圖。
 
 ---
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75"></div><p align="center"><em>有你才有報導者</em></p>
-
-這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
-
-邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
-
-這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
-
-台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
-
-衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75"></div><p align="center"><em>報導者學院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-
----
->>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 從黑海到台海：烏克蘭智庫首度為台灣提出防衛藍圖，實戰經驗能複製嗎？
 
 *2026-11-08 16:00*
@@ -2372,65 +1932,8 @@ SCIS在報告中特別強調，團隊並非印太地區的專家，無意對台�
 
 但作為有別於官方的獨立智庫，布查茨基期待可以打破外交困境，做想做的研究。她也希望告訴台灣的讀者：
 
-<<<<<<< HEAD
-=======
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20260504182737-6d4c4fdb9745d819052ab1b379a4a41e-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一個烏克蘭軍人的工作清單，和他們在前線建立的「無人機長城」</em></p>
-
-在俄軍日夜攻擊的前線城市，我們見證一條24小時運作、橫亙上千公里戰線的「無人機長城」：操作員數量已超過步兵，戰場上的生死節點，正由這些前線部隊自行「客製化」的無人載具接手⋯⋯
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20250421171659-f0d49ccb35deb7fb7477ed6246904da6-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>走進烏克蘭無人機生產線（上）：軍民合作救國的產業動員，面對哪些供應鏈困境？</em></p>
-
-幾乎是從無到有，烏克蘭的無人機如今不只是前線進攻主力，更是歐盟取經、加強合作的原因。群眾募資、三班制、還能客製化，記者走進烏克蘭無人機「家庭工廠」，看見年產450萬背後的全民一心與中國供應鏈隱憂。
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20250421203905-8868223f5a1c28974293d26b1efc046a-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>走進烏克蘭無人機生產線（下）：不能只靠政府，從公寓到新創聚落的「國防自主」革命</em></p>
-
-「我認為最大的推動力，不是市場，而是真實的需求與威脅。這場戰爭影響了每一個烏克蘭人的生活。我們要建立這個（無人機國防自主）產業，要建立我們自己的防衛能力，我們不想再依賴他人。」
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20250317105824-766f236885c0259e0e26cbfd5b1f7490-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>專訪烏克蘭國際軍援操盤手：在列強間突圍，烏克蘭絕境求生的第一線觀點</em></p>
-
-哪個國家能在敵方電子系統的壓力下，於戰場同時測試數以萬計的無人機與其他先進技術？「我相信未來5年內，每個國家都會爭相招攬烏克蘭的軍事專家、工程師、軍工產業的研發經驗與技術人才。這些經驗，我認為對台灣也極具價值。」
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20260413120546-015975661d9cced4c90af23a49acc6b4-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1.25兆的拔河：全球「再武裝」浪潮下，台灣軍購現況、預算僵局卡在哪？</em></p>
-
-全球因動盪掀起「再武裝」浪潮，但美國軍工產能衰退，各國軍購都面臨供不應求。台灣身處多重窘境的夾攻下，如何發展以小搏大的不對稱戰力，並尋求有社會共識的生存之道？
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20221226101436-cb16dbb7e65acd7a7ceebe4154e873a9-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>百萬架無人機保台的想像背後，「平戰轉換」如何化為現實？</em></p>
-
-受烏克蘭經驗啟發， 前聯電董事長曹興誠率先提出「百萬無人機保台」計畫，也有民間組織將操作無人機納入民防訓練項目，期待強化台灣國防的韌性。只是，理想化為現實需要突破那些難關？
 
 ---
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75"></div><p align="center"><em>有你才有報導者</em></p>
-
-這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
-
-邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
-
-這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
-
-台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
-
-衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75"></div><p align="center"><em>報導者學院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-
----
->>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 【投書】再見Punch！從實驗室到動物園，那些小猴子們教會人類的愛與勇氣
 
 *2026-12-13 16:00*
@@ -2487,65 +1990,8 @@ SCIS在報告中特別強調，團隊並非印太地區的專家，無意對台�
 
 謝謝Punch來到這個世界，用生命教會人類這麼多事，也療癒我們心裡的小孩。Punch再見，希望你已經到了能被媽媽溫柔擁抱的地方，做一隻最自在快樂的猴子。
 
-<<<<<<< HEAD
-=======
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20241022145037-161daf6bfc26839d9857119454cb8467-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>阿潑／我是福寶的雲端飼養員</em></p>
-
-原本以為一部「外國熊貓的紀錄片」不太可能有好票房，《再見，福寶》卻在上映首週就創下1,300萬元的成績，台灣也成為此片海外票房最高的國家，飼養員「姜爺爺」更在來台兩天內開了9場見面會。這個數字來自哪裡？我不免好奇。
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20190520175450-4e1ca1daf5fdbea0f648660a5e626835-w400.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>真的假的？有奶不一定就是娘？</em></p>
-
-孩子依戀父母，是因為對食物的需求、還是對撫慰的渴望？美國心理學家哈洛用一群猴子做實驗，帶我們看見了「母愛的本質」...
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20190110113157-dd02bf401c3ee60a77704aa30bef33c5-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>培理／遍體鱗傷長大的孩子能復原嗎？關鍵在於「打造療癒社群」。（路透社）</em></p>
-
-遭遇虐待與創傷的兒童，最需要健康的社群以緩解幼年時期的痛苦。有些精神科醫師雖然出於好意，但若急著在孩子遭遇創傷後立刻強迫他們「敞開心胸」或「宣洩怒氣」，只會造成反效果。
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20160817181548-8be7dd224e6a75630b352ba9819ce562-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>科學觀點：負面的童年經驗如何影響我們_FB_插畫╱詹喬棻</em></p>
-
-童年時期的負面經歷，也預告了乖舛的成年人生：在社交生活、或身心狀態面臨較高的健康風險，甚至過早死亡。從臨床研究來看，童年創傷會讓成年容易陷入危害身心的癮症，主因是，一般人視為殘害身心的習慣，卻是許多人面對痛苦時的唯一解答，麻痺那些羞於啟齒的感覺與回憶。
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20230816100757-98095e6386281a936ec89af38c138b72-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>與「水豚君」互動的誘人商機背後──逾4成展演場所不合法，動物福利難把關</em></p>
-
-可以餵食、合照，甚至抱抱水豚君，主打零距離互動的動物展演熱潮近年蔓延全台。然而據調查至少4成展演場所未取得許可，動物福利水準堪憂。對此，公部門的執法困境是什麼？消費者可以怎麼做？
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20230329161749-cea04f4c9ecc2d6ec062d0428a9af95b-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>螢幕前的狒狒之死，與暗影下的野保業務</em></p>
-
-狒狒之死的情節曲折荒謬，引發民眾怒火。這起羅生門凸顯出官員對野生動物的漫不經心，圍捕過程缺乏專業帶隊者，指揮系統混亂，而問題背後是地方政府長期偏重流浪犬業務、經濟動物，人力不足，野生動物業務遭邊緣化⋯⋯
 
 ---
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75"></div><p align="center"><em>有你才有報導者</em></p>
-
-這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
-
-邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
-
-這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
-
-台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
-
-衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75"></div><p align="center"><em>報導者學院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-
----
->>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 18張圖表，帶你看2026九合一大選關鍵結果
 
 *2026-11-28 16:00*
@@ -2648,67 +2094,8 @@ SCIS在報告中特別強調，團隊並非印太地區的專家，無意對台�
 
 全國廢核平台在公投結果出爐後提出3點聲明：主文模糊難有法律效力，核電重啟仍需遵循法定程序；別讓「核電振興經濟」變成「經濟振興核電」；核廢與核安紅線不退讓，政府與朝野均應負起責任。平台強調，公投結果不能取代科學專業，更不能免除政府責任，感謝所有投下不同意票的民眾，將持續監督核電。
 
-<<<<<<< HEAD
-=======
-★延伸閱讀： 〈8年第4次核能公投：核電振興經濟？6大爭點看「廢除非核家園」公投〉
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261129172525-927b8b9cc29432ec373a56b52a284ce7-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>小笠原欣幸：國民黨2028將面臨政黨路線、總統候選人提名與藍白合三大難題</em></p>
-
-日本學者小笠原欣幸認為，蔣萬安陣營充分認知，拉到多少民眾黨的票將是連任關鍵，從結果來看也驗證民眾黨仍有一定支持度。「但這也是國民黨的矛盾與困境」，未來藍白合的影響力是否維持、在其他縣市是否也加分，是國民黨必須思考的問題。
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261129114349-6ba141ca4a03a6fa05de35f9ec932990-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>卞中佩：蔣萬安成為白營議員母雞，民進黨全國議員得票數首次超越藍營值得觀察</em></p>
-
-本次台北市長選戰中最後階段的「藍白合」，對於市長、市議員席次的影響是什麼？上屆黃珊珊票源分流到哪能辨識嗎？《報導者》訪問長期研究政治社會學與台灣選舉的政治大學創新國際學院助理教授卞中佩，試圖從數據分析。
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261129010627-ad35175efd370e08368919fe5be421c0-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>王奕婷：藍訴諸保守立場有效，綠傾向進步價值也有斬獲</em></p>
-
-成大政治系教授王奕婷觀察，洋流吸引的是傾向進步價值的選民，國民黨在選戰中打毒品、光電議題是訴求保守的選民，而台北市不僅藍營基本盤穩固、又是較高齡化的都市，從結果來看，保守價值勝過進步訴求。
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261129002310-4ebb49c2a1a8257f049fdb32f227afea-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>張登及：民進黨小勝，國民黨勉強過關，民眾黨穩住陣腳</em></p>
-
-台大政治系教授張登及分析，民進黨全國整體得票數提升，雙北雖沒有成功翻轉，但「洋流」確實有外溢到其他縣市，綠營小勝；國民黨最後只能算是勉強過關；民眾黨全國議員席次大有斬獲，成功穩住腳步，避免泡沫化。
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261129001120-8338aba90ed45b0622609ba7f061ec84-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>野島剛：當「推」文化進入台灣政治，鐘擺卻停在中央</em></p>
-
-一方面「推」的文化已經進入政治，「洋流」為民進黨注入新能量，使年輕人重新把政治參與當成可以投入、分享甚至享受的事情；實際結果卻又反映基本盤的穩固和參政經歷的多元仍是不可忽視的關鍵⋯⋯
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261123184524-7908b66c04240e25f0e9dad04c7ad5ca-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>【總論篇】檢視六都市長候選人政見</em></p>
-
-面對候選人洋洋灑灑的各類政見，究竟要如何全面了解並評比？我們請12位六都市長主要候選人，填寫生養住育、社會安全網、交通安全與綠運輸、都市韌性與產業政策四大面向，再由專業團體檢視與解讀。
 
 ---
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75"></div><p align="center"><em>有你才有報導者</em></p>
-
-這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
-
-邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
-
-這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
-
-台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
-
-衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75"></div><p align="center"><em>報導者學院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-
----
->>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 線上收聽：《報導者》Podcast節目The Real Story、路邊攤計畫列表
 
 *2021-12-22 16:00*
@@ -2749,62 +2136,13 @@ EP11、EP12｜ 最熱門的蝸居、最奇葩的裝潢：台灣租屋市場的�
 
 如果你支持我們、想要聽到Podcast做出更多好內容，歡迎 「點擊此處」 成為報導者贊助夥伴。
 
-<<<<<<< HEAD
-=======
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20201022160015-f5ea2955cbc5ea7c70d99d7dd5ef314d-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>《報導者》Podcast專區：如何訂閱我們？</em></p>
-
-在SoundOn、Spotify、Apple Podcast、Google Podcast、KKBOX各大平台上訂閱我們，可以更早接收到節目更新喔！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20180813113921-290be71d8fc6e824646e5c9598c148ec-w400.png&q=75"></div><p align="center"><em>常見問題</em></p>
-
-《報導者》是一個什麼樣的媒體？營運經費來自哪裡？未來目標又是什麼？
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20200212172443-e31445bfccae7dd3bfec5cd3aebeec06-w400.jpg&q=75"></div><p align="center"><em>五個方法掌握報導者</em></p>
-
-想知道《報導者》今天發布了什麼報導嗎？總是因各式演算法而漏接《報導者》的最新消息嗎？別擔心，我們整理支持方案、Web App與Podcast等訂閱方法，讓你成為第一時間掌握《報導者》的人！
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20191219171039-fc73619ec35625e291329bf349e93304-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>《報導者》影響力報告：看見深度追蹤報導，對社會的實質改變</em></p>
-
-《報導者》影響力報告用「擴大能見度、主動發聲、產生回應、促成改變」 四大指標，追蹤調查報導的影響力視覺化，邀您在看見新聞促成的改變後，加入贊助《報導者》的行列。
 
 ---
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75"></div><p align="center"><em>有你才有報導者</em></p>
-
-這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
-
-邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
-
-這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
-
-台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
-
-衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75"></div><p align="center"><em>報導者學院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-
----
->>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 蔡旻螢／走進風景之後：《雲在兩千米》與沉浸式影像的觀看邊界
 
 *2026-12-12 16:00*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75"></div><p align="center"><em>The Reporter Logo</em></p>
+<div align="center"><img src="https://www.twreporter.org/images/logo/logo-header-white.release.svg"></div><p align="center"><em>The Reporter Logo</em></p>
 
 <div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261207010617-bc1bfa88e3f692ac3d1fa70ab1ea6236-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>單人自由移動式VR作品《雲在兩千米》於北師美術館展出。（攝影／謝佩穎）</em></p>
 
@@ -2840,30 +2178,8 @@ VR看似取消了景框與距離，看似讓人擺脫取景、丈量、占有世
 
 ※本文為國家文化藝術基金會、文心藝術基金會「現象書寫──視覺藝評專案」贊助。
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20260824162848-ba2ca76aa7a8a2cff9d9cad330e6f9d0-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>從山神、鹿群到雲豹：陳芯宜走了20年，抵達《雲在兩千米》</em></p>
 
-陳芯宜在VR作品裡呈現的一層又一層的世界，成了她探索夢境與現實、過去與現在、生與死之間模糊界線的最佳載體，並在《雲在兩千米》中更加發揚光大。從威尼斯到台北，許多觀眾毫無心理準備地被觸動而流淚，特別是看到那隻明明知道真實並不存在的台灣雲豹，觸動了心底某段傷逝之情⋯⋯
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20190306122917-9e51c7f2afc60254b88621a6b3182914-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>謝一麟／台灣山林野地寶可夢——《苦雨之地》</em></p>
-
-過往的「我們」，共同體的想像大多是人類。現在世界各國的想像，已經把山林河川、特殊動植物農作納入「我們」，從人類的風花雪月，擴展到更大的生命共同體範圍。
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20221018150235-5bc80f677560de77e0397dbc0980789a-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>無法離開的人，露出最有信念的笑容──陳芯宜用VR跨越死亡撫慰生者</em></p>
-
-人在面對死亡時的無能與無力，即使重來一次依舊不會有答案。9月甫抱回威尼斯影展「最佳VR體驗獎」的導演陳芯宜，在她兩部VR作品中透過溫暖的結局，期望讓觀眾終究可以試著放下，也希望自己可以放下。
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20200122173558-8c56f69c313cd639809d223f2031a3df-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>【藝術的無影手系列2】用VR穿越古今藝術──走入流動的郭熙《早春圖》、蘇軾《寒食帖》之間_(攝影/余志偉)</em></p>
-
-相較傳統博物館或美術館的畫作展覽，VR等新媒體藝術帶來的沉浸式體驗，讓藝術走出高牆，步入人間。VR藝術家如何與VR科技團隊合作？
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20260514182316-76355d1a112e699bcd2c0ed991069397-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>做一個遊戲，玩的人是我自己──專訪2026威尼斯雙年展台灣館藝術家李亦凡</em></p>
-
-37歲的李亦凡，是歷屆威尼斯雙年展台灣館代表藝術家裡最年輕的。在這個人人都可透過prompt指令讓AI產出圖片影音的時代，他2021年起嘗試「遊戲引擎」改變動畫製作的方式，具有前瞻性和高度技術掌握能力，更與時代開啟對話。
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20180616135233-0a0483b0389f2a24bbe232fc0b93a370-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>沈柏逸／內在體驗的南方——《南方以南》南迴藝術計畫_黃博志Po-Chih Huang，《夢啟酒》(Dream Inspired Millet Wine) ，2018，尺寸可變，依空間而定，攝影輸出、木板、霓虹燈、地毯 photography 、wood、neon lighting、carpet 4。(攝影/《南方以南》南迴藝術計畫提供)</em></p>
-
-近年來，台灣東南部的藝術能量正不斷積累。我們如何想像南方？我們又要如何重新認知藝術的可能？
-
+---
 ### 【圖文故事】祭歌未歇──賽夏族paSta'ay十年大祭
 
 *2026-12-11 16:00*
@@ -2936,67 +2252,8 @@ VR看似取消了景框與距離，看似讓人擺脫取景、丈量、占有世
 
 <div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261210113015-aaac431fef08d5669c75097f6afd3629-mobile.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261210113029-e7bc9be854e755cc66b2051af1c0a316-mobile.jpg?w=1200&ssl=1&quality=75"></div>
-
-<<<<<<< HEAD
-=======
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261210003908-44fda0deeaf0ad4fba584596dec26650-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>走進賽夏族心靈宇宙──在paSta'ay十年大祭與矮靈的約定</em></p>
-
-記者隨著《矮人祭之歌》數位修復版放映，走進位於新竹縣五峰鄉原拍攝地的賽夏矮靈祭場。恰逢十年大祭，我們從祭典的準備期、河邊會議、練歌現場、祭場，最後隨著族人抵達溪邊完成河邊送靈儀式，感受到矮人與賽夏人的約定，百年來根深蒂固。
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261210104200-d6a14c9b5ce48ecbae590e266b13d4f4-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>40年後重返記錄現場──隨《矮人祭之歌》唱進賽夏文化</em></p>
-
-今年適逢賽夏族矮靈祭十年大祭，影視聽中心帶著數位修復版的《矮人祭之歌》，回到當年拍攝地放映。群山環繞的祭場依然是北賽夏群的集會中心，看完紀錄片的耆老也激動地說：「40年後，我們還是唱一樣的歌、跳一樣的舞。」
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20230131144600-af3379e30de71062ab6252de3fad4d36-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>重新伐下族人親手種的樹──賽夏族重返山林的漫漫回家路</em></p>
-
-2022年，苗栗南庄首度出現賽夏族人組成的林業合作社，承包林務局伐木業務，寫下台灣林業史新頁──其中還包含曾參與盜伐的山老鼠。歷經近80年與林務局的對立、和解，原住民終以主角身分抬頭挺胸走進森林。
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20240828151927-e4700943d84a05b0de8d5af24980ee29-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>走入日常祭儀的「土坂時間」：擺脫觀光凝視的部落文化展現，如何成為可能？</em></p>
-
-在東部振興觀光的討論聲中，位處南迴、沒有大山大水的土坂部落，試著跳脫觀光客的凝視，讓族人在小米收穫祭述說自己的故事。觀光客不再只是遙遠的他者，而是日常祭儀的一分子、部落文化傳播的生力軍。
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20240828150637-03bc5bb88811d9c1158e6a3d6c5ab559-w400.jpg?w=1200&ssl=1&quality=75"></div>
-
-有別於許多地方導覽員都是地方耆老，土坂部落見學之旅團隊大膽讓部落高中生、大學生成為引路人，介紹偷跑去喝酒睡覺的小角落，分享自己的夢想、失落和驕傲。這樣的交流讓部落新生代能被看見、也看見更多未來可能⋯⋯
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20240813145910-855e7f89906c41d79ca1845d92d87869-w400.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>林潤華／重返人間的鬼魅──讀《噤聲之界：北臺灣客庄與原民的百年纏結和對話》</em></p>
-
-《噤聲之界》作者梁廷毓梳理自身家族、乃至北台灣許多漢人／客家移民開墾史的佚失片段，其中，「無頭祖先」便是帶領讀者進入家族史乃至於族群衝突歷史的楔子，「靈異傳說」讓歷史小人物也能藉魂發聲⋯⋯
 
 ---
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75"></div><p align="center"><em>有你才有報導者</em></p>
-
-這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
-
-邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
-
-這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
-
-台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
-
-衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75"></div><p align="center"><em>報導者學院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-
----
->>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 劉千鈺、鄭宇辰／當影像成為有機的物質總和：2026巴塞隆納實驗攝影節
 
 *2026-12-05 16:00*
@@ -3153,72 +2410,15 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 <div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261111113446-12cc2631f1aea9131f76f4dd68610571-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>巴塞隆納的海邊，一個身影踏入水中，光線隨著漣漪散開，短暫形成的影像又在下一道浪潮中消逝。或許影像從來不是一個靜止的終點，而是在時間與物質的交會之間，不斷生成、改變，再次開始。（攝影／鄭宇辰）</em></p>
 
-<<<<<<< HEAD
-=======
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20250918113409-5cd6a140c551d05086f3b326c6269f0f-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>黃世澤／相機可以民主嗎？首屆台灣國際攝影節的影像權力思辨</em></p>
-
-技術賦予每個人按下快門的權力，我們是否真正理解了影像的民主意涵？或者，我們只是在社群媒體的演算法中，被決定該看見什麼？首屆台灣國際攝影節以「民主的相機」為名，提供一個與他人共同在場的觀看與反思空間。
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20260521210404-b30ffa740895c051ddd745de20103d55-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>黃世澤／在影像與現實邊緣——2026京都國際攝影節「EDGE」的當代詰問</em></p>
-
-在現實備受考驗的時代邊緣，影像究竟能做什麼？又是為了什麼而存在？5月中旬甫落幕的京都國際攝影節，在古都建築與氛圍間，展出各國創作者選在物理現場或歷史現場消失之前，透過相機為當代社會留下的實存見證。
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20250718191233-463b028312482002b06f4f25ad1d5b45-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>黃世澤／不服從的影像：2025亞爾國際攝影節現場觀察與省思</em></p>
-
-一個文化節慶的靈魂，在於一個強而有力的核心哲學。「不羈」是年度主題，但亞爾國際攝影節歷年主題和展覽內容都與「不服從」、「批判性」、「回應時代危機」等概念相呼應，超越了單純的展覽拼湊，成為一個持續提問的思想場域⋯⋯
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20230727211535-9b6660160dd0e9262a0bd2600b074268-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>許震唐／當古城成為影像展館，2023法國亞爾國際攝影節紀行</em></p>
-
-已有50年歷史的亞爾國際攝影節，是歐洲最盛大的攝影展，集中世紀歷史與現代繪畫藝術於一身的亞爾古城，成為為期3個月的展場，讓世界各地的各種影像在此匯集，攝影師許震唐帶來一手觀察。
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20240215163942-4f69bbb78c3ace8e588e1225374bbd64-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>劉姿蘭／以攝影為媒：第十四屆金邊攝影節中，臺灣作為貴賓國的跨文化對話與觀察</em></p>
-
-金邊攝影節已有15年歷史，除了以獨特的形式展現法國文化的影響，將影像藝術帶入非傳統的展覽空間，2023年更將台灣列為首個亞洲貴賓國，透過影像交流，展現台灣當代攝影的獨特風貌，也連結彼此的共同關懷。
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20190429150356-fb62ee608d96e7c7d518fb58518100b4-w400.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>Chris van Laak／以群眾為中心的吳哥攝影節_(攝影/Chris van Laak)</em></p>
-
-即將邁入第15屆的吳哥攝影節和工作坊，亞洲攝影師不只在此交流，面對愈多的政經壓力，更形成「我們有彼此作為後盾」的連結。
 
 ---
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75"></div><p align="center"><em>有你才有報導者</em></p>
-
-這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
-
-邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
-
-這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
-
-台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
-
-衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75"></div><p align="center"><em>報導者學院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-
----
->>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 【圖輯】金馬63：把艱難化為永恆的光
 
 *2026-11-22 16:00*
 
 資深演員、導演張艾嘉所帶領的評審團，選出一份分布平均的得獎名單。不過，無論星光大道、頒獎舞台，融匯華語、粵語、英語、韓語、日語，還有來自馬來西亞、新加坡的聲音，金馬獎匯集各方能量。來自多元背景的電影工作者，將「華語」電影拓展成海納百川的一方江湖。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2Flogo%2Flogo-header-white.release.svg&q=75"></div><p align="center"><em>The Reporter Logo</em></p>
+<div align="center"><img src="https://www.twreporter.org/images/logo/logo-header-white.release.svg"></div><p align="center"><em>The Reporter Logo</em></p>
 
 <div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261123011031-ccde8fa367d4c0ef190404c53d287ba3-mobile.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -3266,67 +2466,8 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 <div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261123011334-47a83eeaa7e8fc9e3d71886290471782-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>香港資深女星劉嘉玲擔任第63屆金馬獎最佳女主角的頒獎嘉賓，壓軸走上星光大道。（攝影／陳曉威）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261123011349-11c84c017cf31a96b0ad1090be8c046f-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>第63屆金馬獎頒獎典禮會場外，以「再見江湖」為題的主視覺設計。（攝影／陳曉威）</em></p>
-
-<<<<<<< HEAD
-=======
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261119023559-900dd0e3347025cbdd6e71bd34a9a332-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>李屏賓交棒，張震接力──金馬主席的精神象徵與全新江湖</em></p>
-
-「張震就是我的不二人選，」金馬執委會前任主席李屏賓斬釘截鐵地說。從台灣電影的舊時代走來，張震扛下了大旗朝著新世代前去，在那條承先啟後的路上，金馬的下一局江湖儼然成形。
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261122223200-08801184dec1a4de6b5bf0241ea21e29-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>女孩舒淇</em></p>
-
-舒淇《女孩》裡貫穿全片的基隆中山陸橋，呼喚著侯孝賢《千禧曼波》；許承傑《雙囍》裡的圓山大飯店意象，令人聯想到楊德昌《一一》與李安《囍宴》。綜觀台灣新電影過去40餘年，是承先並同時啟後，無論其精神是反抗、冒險還是情義，仍在今年的金馬獎遍地開花。
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261117202608-1edc676c0b85a03df91c2420796562ff-w400.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>幸福背後的烏雲──《雙囍》導演許承傑、編劇謝沛如拼湊笑淚悲喜劇</em></p>
-
-「結一次婚、辦兩場婚禮，聽起來很荒唐，但我真的就辦了兩場婚禮。」許承傑的父母在他3歲的時候離婚，電影裡面童年的高庭生獨自一人搭飛機、往返在父母之間，時而掙扎、時而糾結的心境，很多就是導演自己的心路歷程。
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261121000800-d60d4d57aca35c1b32313e60b3844a82-w400.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>吃盤乾炒牛河，找到善惡背後的理解──《善男信女》楊兩全的香港浮世繪</em></p>
-
-相信與理解，是楊兩全想透過《善男信女》傳遞給所有觀眾的核心意義：兩名主角從一開始彼此的無法理解，最終發現有些苦痛和困境是相通的，然後就會在某個意想不到的瞬間，接住彼此，成為黑暗中的一點微光。吃飽了最後那盤「乾炒牛河」，就有力氣往下走了。
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261122144522-e36067bdd4ff349321d514ba087b6ae3-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>痛苦而美麗，寫給新加坡的國族情書──《我們不是陌生人》陳哲藝、楊雁雁三部曲最終章</em></p>
-
-三部曲系列如同一場陳哲藝對新加坡和解的漫長旅程。從《爸媽不在家》、《熱帶雨》到《我們不是陌生人》，他與老班底演員楊雁雁、許家樂歷經長達14年的旅程；體驗的成長苦痛、回看的家鄉情感，那些變與不變竟是如此美麗的事。
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261116125311-55f9bc212775759ad436c11c7cfbd844-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>在電影中長成大人──《女孩》白小櫻、林品彤的青春映像</em></p>
-
-《女孩》是舒淇導演半自傳處女作，片中兩位「女孩」一靜一動彷彿雙生火焰，用不同的方式面對複雜的世界；她們透過電影學習壓抑情緒、理解倔強、擁抱自己，提早懂得那些長大成人的難題⋯⋯
 
 ---
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75"></div><p align="center"><em>有你才有報導者</em></p>
-
-這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
-
-邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
-
-這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
-
-台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
-
-衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75"></div><p align="center"><em>報導者學院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-
----
->>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 家人缺席之後：陪伴陌生人走完最後一程的有緣人
 
 *2026-09-16 16:00*
@@ -3421,65 +2562,8 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 <div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20260909163902-7762dda657ff257cd4aba00448975e64-desktop.png?w=1200&ssl=1&quality=75"></div>
 
-<<<<<<< HEAD
-=======
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20260914193637-44315304b996badf037906a315cdb2ad-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>消失以前：家人變少、關係變遠的「無緣時代」來臨，人生歸途終究孤獨？</em></p>
-
-在孤獨死案件及政府的「有名無主」死亡公告裡，我們看見愈來愈多「無人知曉的死亡」。曾經大眾所熟悉、以家庭為核心的支持網絡，正在弱化。那些過去由家人承擔的照顧、陪伴與人生最後的安排，未來又會由誰承接？
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20260914110740-93bb219801183e6b73a8e03ec99176b9-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>消失以後：當制度仍以血緣優先，5年3千位「有名無主」者留下的死亡圖譜</em></p>
-
-台灣5年有近3,000名已知身分卻無親屬認領的死者。里長、基層公務員說，在目前以血緣優先的法律制度下，亡者即便有朋友、鄰居、同事惦記並想送別最後一程，難上加難；他們遺留下的遺物、遺產，處置起來也充滿矛盾與困難。
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20260915141541-c776d740245fe96f7f7230819d7830cf-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>他們從何時開始慢慢「消失」？一名女兒與友人看見的「孤立」與「無緣」</em></p>
-
-一個人不是到了獨自死亡那一刻，才突然變得孤立。離家、失聯、失去住處，在疾病與貧窮中接連受挫，都可能讓他與親友的距離愈來愈遠。我們試著從遺族與友人的視角了解：兩個獨居猝逝的人，生前遇上哪些維繫關係的難？
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20260914155615-c31478f5b687d5bf4ba9e4d58eecd1c9-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>高齡海嘯第一排：卸下照顧重擔後，他們如何預習自己的老？專訪郭強生、鄭秋豫</em></p>
-
-人生壯年大把時間，他們傾盡全力照顧父母、子女；等到自己也走入六、七旬，身旁卻不一定有人能照顧自己。62歲的作家郭強生、76歲的語言學者鄭秋豫，從高齡「海嘯第一排」回頭向尚未走到這一步的人們「通風報信」。
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20260915145505-17c6b0d07a2a24ff11432196c028c7a0-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>敲開孤立的家門：台北、新北、嘉義3個社區，如何嘗試重新連結高齡鄰里？</em></p>
-
-超高齡與獨居人口的激增，是台灣社區裡的普遍情況。當孤獨生活已逐漸成為常態，但如何不讓孤獨變成孤立？當政府的名冊找不到所有需要幫助的孤立者，地方社區又如何找到他們、敲開他們的家門？
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20260915161412-717d7c33d076ceb0e67d7c1076ab80aa-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>給「獨活者」的養老準備7問：如何立遺囑？我的遺物、遺產會怎麼處理？</em></p>
-
-不只是高齡者，現在有許多年輕人也以獨居、單身、不生育且沒有朋友的方式生活。無論你已是獨活者，或預期未來可能一個人老去，走向終點前可能都得面對緊急救援、醫療決定，以及最後的身後事；這些事，可以提早做好哪些準備？
 
 ---
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75"></div><p align="center"><em>有你才有報導者</em></p>
-
-這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
-
-邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
-
-這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
-
-台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
-
-衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75"></div><p align="center"><em>報導者學院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-
----
->>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 【Hello World】從天而降的「高山海嘯」：冰河退縮、救災矛盾和沉默的跨境預警，如何加劇尼泊爾世紀洪災？
 
 *2026-08-30 16:00*
@@ -3574,6 +2658,8 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 「從燃燒化石燃料、累積溫室氣體所導致的冰河融化，到在喜馬拉雅山脈的跨境河流上興建昂貴的水力發電廠，再到沿河修築高速公路、發展聚落，以及背後的腐敗、貪婪與治理失靈，」社論指出，「從這些角度來看， 這場災難的每一個層面，都不能以『天災』作結 。」
 
+
+---
 ### 「高深」莫測，三度發布紅色警戒又解除：花蓮萬里溪堰塞湖穩定溢流，互動地圖看災防過程
 
 *2026-07-21 16:00*
@@ -3684,6 +2770,8 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 王价巨說，過去長期以來台灣政府的防災決策一直承擔過大的風險管理責任，而弱化了民眾自己的風險管控責任，「以颱風為例，即使目前的預報及監測資訊都非常精細，大家每次只關注政府最後宣布颱風放不放假，而沒有關注雨量、風速、影響的範圍。」他說，其實現在民眾已經有高度的資訊整合能力，政府應該把整個決策過程、原因、氣象條件都告訴民眾，因為決策者也不是憑空做出決策，而是把氣象預測、防災需求等多元條件納入考量。防災風險，不是政府或政治人物一個人承擔，而是每個人、組織、單位都要承擔的責任。
 
+
+---
 ### 【Data Reporter】獨家圖解：橋梁機車道實體分隔島拆除後，交通事故降低多少？
 
 *2026-06-10 16:00*
@@ -3780,65 +2868,8 @@ Isabelle長期探索生命與檔案之間的交會點，培養皿一直是她創
 
 陽明交大運輸與物流管理學系教授吳昆峯表示，員警在處理橋梁事故時的最優先任務往往是恢復車流通行而不是處理事故，出現大量隨意填寫GPS點位的情形並不令人意外。但員警填寫的文字資訊相對可靠，可初步作為事故位置的依據。
 
-<<<<<<< HEAD
-=======
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20260608154703-eb0bf017a3d881b1a9def7bb2284a910-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>從淡江大橋機車道過窄爭議，看長期被忽視的機車安全規範</em></p>
-
-從規劃到動工歷時數十年的淡江大橋，2026年5月終於正式通車，卻爆出實體分隔機車道「車道寬太窄」的爭議。到底車道寬怎麼計算？工程師的真心話是？機車在台灣交通法規裡的定位為何長期處於灰色地帶？
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20260512134832-2aa191e6631c1c44f8faa0f6c8b74c9e-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>淡江大橋測試</em></p>
-
-橋是答案，還是下一個問題的開始？淡水河口的天際線、新市鎮的擴張極限、河口兩岸往後的生活樣貌，都還在大橋的影子裡，繼續被牽動。
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20220707014212-c5e89b96bb83954200650c23abcd9ca6-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>機車解嚴革命：年輕騎士爭路權，他們點燃哪些交通安全論爭？</em></p>
-
-你騎機車嗎？有感受到道路設計「奇怪」嗎？近年一群年輕白牌機車騎士上街爭路權，發動一場道路規劃的交通革命。在台灣實施長達40多年的現行規範後，終於敲開與公部門對話、改變的可能。
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20251223220806-267cc56d6b4e859805ff72eea7ef6f3e-w400.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>全台圓環大體檢（上篇）首圖</em></p>
-
-《報導者》根據警政署開放資料，盤點發生在全台119個圓環的4,696筆不重複傷亡事故數據，並依照圓環的大小、車道配置、常發生的事故類型分析，整理出台灣大車流量圓環設計的三大潛在安全問題。
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20251223213014-ea8a43ce6f6c0a33690e68ddb802f93e-w400.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025圓環體檢_設計_新</em></p>
-
-翻開台灣圓環改造年表，從2022年台南歸仁圓環以來，全台共有11個新設置、或舊圓環大幅度更新標誌標線、或從正交改為圓環⋯⋯本文分析這些變革的成效，也作為其他路口改造的參考。
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20230104122632-f1698651ea47406f96755eab35dcc732-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>馬路醫生</em></p>
-
-25歲的劉冠頡、35歲的莊哲維，兩人因「畫馬路」的狂熱而在網路社群認識。他們除了親身推動馬路改造，也正著手於一本「完全道路設計」，希望成為台灣所有道路設計的規範藍圖。
 
 ---
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75"></div><p align="center"><em>有你才有報導者</em></p>
-
-這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
-
-邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
-
-這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
-
-台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
-
-衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75"></div><p align="center"><em>報導者學院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-
----
->>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 《報導者》常見問題 Q&A
 
 *2018-07-31 16:00｜所撰寫的*
@@ -3931,17 +2962,13 @@ Podcast節目以聲音建立起「關係」，把「真實」直接送給閱聽�
 
 SoundOn｜ https://bit.ly/39XGpdy
 
+
+---
 ### 《報導者》影響力報告：看見深度追蹤報導對社會的實質改變
 
 *2021-02-08 16:00*
 
-<<<<<<< HEAD
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20191219171039-fc73619ec35625e291329bf349e93304-mobile.jpg&q=75"></div>
-=======
-《報導者》影響力報告用「擴大能見度、主動發聲、產生回應、促成改變」 四大指標，追蹤調查報導的影響力視覺化，邀您在看見新聞促成的改變後，加入贊助《報導者》的行列。
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20191219171039-fc73619ec35625e291329bf349e93304-mobile.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>《報導者》影響力報告：看見深度追蹤報導，對社會的實質改變</em></p>
->>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
+<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20191219171039-fc73619ec35625e291329bf349e93304-mobile.jpg?w=1200&ssl=1&quality=75"></div>
 
 自2019年底報導者文化基金會推出首本「影響力報告」以來，透過整理過往報導與工作成果，提供給贊助者了解每一筆捐款促成了什麼樣的實質改變，並放上網站免費開放所有讀者線上閱讀。
 
@@ -3967,53 +2994,8 @@ SoundOn｜ https://bit.ly/39XGpdy
 
 2025年是帶著感謝的一年。感謝讀者的支持與受訪者的信任，讓我們能堅守獨立精神走過10年。這一年，我們的多項報導在社會發揮關鍵影響力，在10歲之際，我們也舉辦一系列活動和讀者分享這項里程碑。這份影響力報告，記錄了我們與無數讀者、支持夥伴共同成就的旅程。
 
-<<<<<<< HEAD
-=======
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20200212172443-e31445bfccae7dd3bfec5cd3aebeec06-w400.jpg&q=75"></div><p align="center"><em>五個方法掌握報導者</em></p>
-
-想知道《報導者》今天發布了什麼報導嗎？總是因各式演算法而漏接《報導者》的最新消息嗎？別擔心，我們整理支持方案、Web App與Podcast等訂閱方法，讓你成為第一時間掌握《報導者》的人！
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20180813113921-290be71d8fc6e824646e5c9598c148ec-w400.png&q=75"></div><p align="center"><em>常見問題</em></p>
-
-《報導者》是一個什麼樣的媒體？營運經費來自哪裡？未來目標又是什麼？
-
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20211021185119-71ab98202fe4ea4be3c3287df20c5b1f-w400.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>報導者六週年大合照-6</em></p>
-
-成立6年的《報導者》，獲得卓越新聞獎「社會公器獎」殊榮，評審召集人、中正大學傳播系胡元輝肯定《報導者》追求公共社會價值的調查報導，在新聞業面臨信任危機與轉型挑戰的此刻，以非營利方式與獨立報導風格，在當代深具啟示價值。
 
 ---
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-獨立的精神，是自由思想的條件。獨立的媒體，才能守護公共領域，讓自由的討論和真相浮現。
-
-在艱困的媒體環境，《報導者》堅持以非營利組織的模式投入公共領域的調查與深度報導。我們透過讀者的贊助支持來營運，不仰賴商業廣告置入，在獨立自主的前提下，穿梭在各項重要公共議題中。
-
-你的支持能幫助《報導者》持續追蹤國內外新聞事件的真相、打造多元進步的媒體環境，邀請你加入《報導者》支持方案，和我們一起推動這場媒體小革命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fpencil.png&q=75"></div><p align="center"><em>有你才有報導者</em></p>
-
-這篇文章的完成有賴讀者的贊助支持，我們以非營利模式運作，
-
-邀請你加入 3 種支持方案，讓報導者能夠走更長遠的路。
-
-這篇文章有賴讀者的贊助完成，我們以非營利模式運作，邀請你加入 3 種支持方案，讓我們能走更長遠的路。
-
-台灣第一個由公益基金會成立的網路媒體，致力於公共領域調查報導，打造多元進步的媒體環境。
-
-衛部救字第 1141363741 號｜勸募期間 2026/1/1~12/31
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-desktop.png&q=75"></div><p align="center"><em>報導者學院</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Facademy-mobile.png&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fassets%2Fmembership-promo%2Frelease%2Fciao.png&q=75"></div><p align="center"><em>即時追蹤最新報導</em></p>
-
-
----
->>>>>>> e705f743294e2515729dc86fd8c90afa116ac134b02ad8b2deba87f33500134a
 ### 《報導者》公益合作
 
 *2024-06-27 07:43*
@@ -4050,6 +3032,8 @@ SoundOn｜ https://bit.ly/39XGpdy
 
 <div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20240731095640-60e4653f4475aa042302c200572e64f9-mobile.png?w=1200&ssl=1&quality=75"></div>
 
+
+---
 ### 5個方法讓你第一時間掌握《報導者》最新消息
 
 *2020-02-08 16:00*
@@ -4084,6 +3068,8 @@ SoundOn｜ https://bit.ly/39XGpdy
 
 是真的，《報導者》可以用聽的了！由《報導者》製播的 Podcast頻道《The Real Story》by 報導者 正式開台，在各大Podcast平台搜尋「報導者」，就能聽到我們推出的所有節目。每個星期，記者和來賓將在節目上透過訪談、對話、第一人稱敘事，帶你一起走進現場，看見我們發現的故事、採訪的幕後、遇見的人物。
 
+
+---
 ### 授權許可
 
 *2015-12-14 16:00*
@@ -4100,6 +3086,8 @@ SoundOn｜ https://bit.ly/39XGpdy
 
 若您不確定某篇內容是否適用CC授權，或希望進行商業使用、改作或其他未包含於授權範圍之利用方式，請與本基金會聯繫： [email protected]
 
+
+---
 ### 報導者－隱私權保護
 
 *2015-12-14 16:00*
