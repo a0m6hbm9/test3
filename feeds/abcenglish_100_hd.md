@@ -1,3 +1,33 @@
+### Supré customers' card details stolen by hackers in six-week skimming attack
+
+*2026-12-24 08:12｜Ange Lavoipierre*
+
+Hackers have been stealing the credit card details from online shoppers making purchases on the website of Australian fashion brand Supré for more than six weeks, the ABC can reveal.
+
+標籤：Cyber Crime、Cyber Security、Technology、Business, Economics and Finance、Retail Industry
+
+
+---
+### Vision shows police officer mown down by car before death in custody
+
+*2026-12-24 08:01｜Lucy Murray, Andrea Mayes, and Yousuf Shameel*
+
+Confronting police vision is released showing an officer being hit by a car on a street in an outback WA town, hours before the alleged driver died in police custody.
+
+標籤：Crime、Accidents and Emergency Incidents、Police
+
+
+---
+### Chicken farm owner responds to animal cruelty footage
+
+*2026-12-24 07:56｜Brandon Long and Tayla Larsen*
+
+'Can't deny it': Queensland farmer says he's acted after animal welfare group leaks hidden footage.
+
+標籤：Animal Cruelty、Poultry Farming
+
+
+---
 ### Nullarbor travellers treated to RFDS plane landing on highway
 
 *2026-12-24 07:30｜Charlotte Martin and Isabella Kelly*
@@ -36,7 +66,7 @@ Amidst the retail chaos triggered by the hack of Woolworths, collapse of David J
 
 
 ---
-### Adults missing, three children's bodies found after 'absolute tragedy' off Tasmanian coast
+### Adults missing, three children found dead after 'absolute tragedy' off Tasmanian coast
 
 *2026-12-24 05:31*
 
@@ -213,33 +243,3 @@ Marat Ganiev, 55, has pleaded guilty to charges relating to the death of 19-year
 With a dozen homes destroyed in this week's Dereel grassfires in western Victoria, residents have raised concerns about delayed emergency alerts.
 
 標籤：Bushfires、Disaster and Emergency Response、Public Emergencies
-
-
----
-### Modra back behind wheel of same truck involved in tree crash in June
-
-*2026-12-24 01:21｜Olivia Mason*
-
-Tony Modra's wife says she is not sure how he survived his horrific crash earlier this year but is grateful for the "overwhelming" support the family received from the community.
-
-標籤：Road Accidents and Incidents、AFL、Sport
-
-
----
-### Hilarious and horrifying in equal measure, this documentary is a rollercoaster
-
-*2026-12-24 01:00｜Stephen A Russell*
-
-Sassy and sardonic, documentary filmmaker John Wilson's The History of Concrete is one of the year's finest.
-
-標籤：Documentaries、Comedy Movies、Movies
-
-
----
-### One Nation, Greens and Labor delay Jess Wilson's Christmas reform rush
-
-*2026-12-24 00:40｜Ethan White*
-
-The Victorian government's much-anticipated youth justice law changes have passed, but efforts from the Greens, Labor and One Nation have delayed multiple bills the Coalition had hoped to pass before Christmas.
-
-標籤：State and Territory Parliament、Laws

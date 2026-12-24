@@ -2,7 +2,7 @@
 
 *2026-12-24 04:45｜德正*
 
-23日，美國宣佈跟中國的貿易休戰再一次延長，但中國尚未證實。此前，美中貿易協議也曾延長2個月；如今再增加半年時間，兩國之間的貿易戰休兵至少會延續到明年7月。
+23日，美國宣佈跟中國的貿易休戰再一次延長，中國商務部24日也證實此事。此前，美中貿易協議也曾延長2個月；如今再增加半年時間，兩國之間的貿易戰休兵至少會延續到明年7月。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80235321_605.jpg&q=75"></div><p align="center"><em>圖為今年12月15日，川習二人在邁阿密參加G20峰會。（資料照）</em></p>
 
@@ -1734,7 +1734,7 @@ Scott 指出，那些認可亞裔美國人運動進步遺產的人，正極力�
 
 知情人士稱，英偉達已通知中國客戶，暫停交付四款符合美國出口管制的人工智慧晶片，並取消原定12月小批量出貨的新款RTX Pro 5500。這標誌著英偉達對華戰略大逆轉。英偉達及黃仁勳正面臨美國兩黨的嚴格審查。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/73594974_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為2025年8月4日，人們在北京參觀全球首家具身智慧型機器人4S店。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F73594974_605.jpg&q=75"></div><p align="center"><em>圖為2025年8月4日，人們在北京參觀全球首家具身智慧型機器人4S店。</em></p>
 
 騰訊總裁劉熾平說，美國限制中國企業使用海外先進算力的新規「讓中國所有人都倒退了」。圖為2025年8月4日，人們在北京參觀全球首家具身智慧型機器人4S店。 圖片來源： Imaginechina/Sipa USA/picture alliance
 
@@ -1748,7 +1748,7 @@ Scott 指出，那些認可亞裔美國人運動進步遺產的人，正極力�
 
 知情人士還說，英偉達也已告知客戶，取消原定12月對新開發的RTX Pro 5500進行的小批量出貨。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79933740_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>有關黃仁勳與新加坡雲計算公司Megaspeed前高管黃樂（Alice Huang）婚外情的披露仍在發酵。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79933740_605.jpg&q=75"></div><p align="center"><em>有關黃仁勳與新加坡雲計算公司Megaspeed前高管黃樂（Alice Huang）婚外情的披露仍在發酵。</em></p>
 
 有關黃仁勳與新加坡雲計算公司Megaspeed前高管黃樂（Alice Huang）婚外情的披露仍在發酵。美國當局已就Megaspeed可能違反出口管制展開調查。 資料圖片 圖片來源： TVBS/dpa/picture alliance
 
@@ -1818,7 +1818,7 @@ DeepSeek在2025年1月發布R1模型，震動全球科技和金融市場。該�
 
 美國科技巨頭英偉達表示，計畫將保留提供給海外的部分AI系統的所有權，以便追蹤誰在使用這些系統。美國國會議員則表示，必須先查清該公司先進晶片如何已經被轉運到中國。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80148184_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為2026年12月6日黃仁勳接受美國國會參院銀行委員會質詢</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80148184_605.jpg&q=75"></div><p align="center"><em>圖為2026年12月6日黃仁勳接受美國國會參院銀行委員會質詢</em></p>
 
 黃仁勳：英偉達將保留供應海外的部分系統的所有權 圖片來源： Mark Schiefelbein/AP Photo/dpa/picture alliance
 
@@ -1858,7 +1858,7 @@ Megaspeed稱，這名高管從未為該公司工作過，也沒有權限代表�
 
 中國投入巨資發展人工智慧，但回報不足，同時需要防範可能來自美國的衝擊。北京方面推行的「低成本」人工智慧戰略，能否經受住這兩重考驗？
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79568114_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>展會上的阿里巴巴展台</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79568114_605.jpg&q=75"></div><p align="center"><em>展會上的阿里巴巴展台</em></p>
 
 儘管股市遭遇重挫，中國仍持續大量注資人工智慧領域 圖片來源： Long Wei/Utuku/Feature China/Avalon/Photoshot/picture alliance
 
@@ -1878,7 +1878,7 @@ Megaspeed稱，這名高管從未為該公司工作過，也沒有權限代表�
 
 9月，中國工業和訊息化部設定了目標，計畫到2030年將AI算力提升至現有水準的四倍以上。與此同時，騰訊和阿里巴巴等中國科技巨頭也在繼續投入數十億美元，用於建設新的數據中心。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/77473765_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>廣州一座在建的數據中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F77473765_605.jpg&q=75"></div><p align="center"><em>廣州一座在建的數據中心</em></p>
 
 據 SemiAnalysis 統計，中國擁有超過一千座數據中心 圖片來源： CFOTO/picture alliance
 
@@ -1904,7 +1904,7 @@ Megaspeed稱，這名高管從未為該公司工作過，也沒有權限代表�
 
 與美國同行一樣，中國的AI企業也面臨著盈利難題。它們中的大多數以「開放權重」（open weights）的形式發布模型，允許任何人免費下載並運行。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79709489_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>騰訊雲開發者工程師們在杭州為市民免費安裝了開源人工智慧智慧型助手OpenClaw</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79709489_605.jpg&q=75"></div><p align="center"><em>騰訊雲開發者工程師們在杭州為市民免費安裝了開源人工智慧智慧型助手OpenClaw</em></p>
 
 根據中國網路络訊息中心的數據，中國約有7億人——相當於美國人口的兩倍——使用人工智慧 圖片來源： CFOTO/picture alliance
 
@@ -1936,7 +1936,7 @@ Megaspeed稱，這名高管從未為該公司工作過，也沒有權限代表�
 
 印度擁有豐富的稀土礦產資源，但缺乏像中國那樣的加工能力。新德里正在行動起來，開發本國資源的同時，也尋求與國外建立合作夥伴關係。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/73142834_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>黑土礦產和器械</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F73142834_605.jpg&q=75"></div><p align="center"><em>黑土礦產和器械</em></p>
 
 中國的一處稀土礦。目前中國主導稀土產業 圖片來源： Xinhua/imago images
 
@@ -2036,7 +2036,7 @@ Megaspeed稱，這名高管從未為該公司工作過，也沒有權限代表�
 
 路透社引述據兩位知情人士的消息稱，大眾汽車高層在是否將中國開發的低成本軟體引入歐洲的問題上存在分歧。這凸顯了該公司在竭力削減成本之際，其技術戰略在內部所出現的裂痕。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/65368230_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大眾上海</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F65368230_605.jpg&q=75"></div><p align="center"><em>大眾上海</em></p>
 
 大眾汽車董事會內部引發了一場「權力鬥爭」。 圖片來源： Aly Song/REUTERS
 
@@ -2050,7 +2050,7 @@ Megaspeed稱，這名高管從未為該公司工作過，也沒有權限代表�
 
 這場爭論發生之際，這家全球第二大汽車製造商正競相追趕以技術見長的中國競爭對手，同時還在歐洲推進大規模裁員及其他削減成本的措施。軟體是大眾汽車降低下一代電動汽車成本的關鍵所在。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79775093_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>施泰因邁爾訪華</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79775093_605.jpg&q=75"></div><p align="center"><em>施泰因邁爾訪華</em></p>
 
 2026年10月，德國聯邦總統施泰因邁爾（右二）訪問了大眾汽車集團中國的一處設施，並在那裡參觀了中國電子架構實驗室中的各項技術。 圖片來源： Katharina Kausche/dpa/picture alliance
 
@@ -2078,7 +2078,7 @@ Megaspeed稱，這名高管從未為該公司工作過，也沒有權限代表�
 
 對在華德企而言，在中國的意義早已遠超那裡的市場份額。德企希望從中國的科技創新中受益，以便保持國際競爭力。德國在華商會發布了一份最新商業氛圍調查。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/70936866_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為德國在華商會的標誌</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F70936866_605.jpg&q=75"></div><p align="center"><em>圖為德國在華商會的標誌</em></p>
 
 德國在華商會調查：64%的受訪企業稱價格壓力為最大的問題，53%的德企則稱需求疲弱是最大的問題 圖片來源： Johannes Neudecker/dpa/picture alliance
 
@@ -2106,7 +2106,7 @@ Megaspeed稱，這名高管從未為該公司工作過，也沒有權限代表�
 
 Swatch近日下架一則亞裔模特兒兒拉眼角做眯眯眼樣子的廣告並致歉，但中國網民並不買賬。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/65717377_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Swatch商店</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F65717377_605.jpg&q=75"></div><p align="center"><em>Swatch商店</em></p>
 
 中國是 Swatch 集團的主要市場之一 圖片來源： ingimage/IMAGO
 
@@ -2126,7 +2126,7 @@ Swatch近日下架一則亞裔模特兒兒拉眼角做眯眯眼樣子的廣告�
 
 據報導，《沙丘3》服裝設計師稱主角的一件長袍靈感來自達賴喇嘛著裝，中國監管部門認為影片越過「紅線」。片方周六宣佈取消中國首映禮及相關觀影活動，此前多地點映已被撤。影片仍定於12月31日在中國公映。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80266325_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年電影《沙丘：第三部》（Dune: Part Three）劇照，右邊是蒂莫西‧查拉梅（Timothee Chalamet）的造型。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80266325_605.jpg&q=75"></div><p align="center"><em>2026年電影《沙丘：第三部》（Dune: Part Three）劇照，右邊是蒂莫西‧查拉梅（Timothee Chalamet）的造型。</em></p>
 
 2026年電影《沙丘：第三部》（Dune: Part Three）劇照，右邊是蒂莫西‧查拉梅（Timothee Chalamet）的造型。服裝設計師賈桂林‧韋斯特（Jacqueline West）稱戲裝靈感來自達賴喇嘛著裝。 圖片來源： Warner Bros/Everett Collection/picture alliance
 
@@ -2154,7 +2154,7 @@ Swatch近日下架一則亞裔模特兒兒拉眼角做眯眯眼樣子的廣告�
 
 網上仍可購買12月31日在全國正式上映之後場次的電影票。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/68416113_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>電影《沙丘：第二部》（Dune: Part Two）劇照（未註明拍攝日期），蒂莫西‧查拉梅（Timothee Chalamet）在片中飾演保羅‧厄崔迪（Paul Atreides）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F68416113_605.jpg&q=75"></div><p align="center"><em>電影《沙丘：第二部》（Dune: Part Two）劇照（未註明拍攝日期），蒂莫西‧查拉梅（Timothee Chalamet）在片中飾演保羅‧厄崔迪（Paul Atreides）。</em></p>
 
 2024年電影《沙丘：第二部》（Dune: Part Two）劇照，男主角提莫西‧查拉梅（Timothee Chalamet）造型。 圖片來源： picture alliance/dpa/Warner Bros.
 
@@ -2170,7 +2170,7 @@ Swatch近日下架一則亞裔模特兒兒拉眼角做眯眯眼樣子的廣告�
 
 另一名用戶說：「拍一部全球上映的電影確實挺難的，每個國家都有自己的紅線。不過，我還是支持電影局的決定。」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/73999535_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>紀錄片《達賴喇嘛：天選之人的命運歲月》（Dalai Lama – Schicksalsjahre eines Auserwählten）劇照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F73999535_605.jpg&q=75"></div><p align="center"><em>紀錄片《達賴喇嘛：天選之人的命運歲月》（Dalai Lama – Schicksalsjahre eines Auserwählten）劇照。</em></p>
 
 2025年的德國紀錄片《達賴喇嘛：天選之人的命運歲月》（Dalai Lama – Schicksalsjahre eines Auserwählten）劇照。 圖片來源： Looks Film
 
@@ -2196,7 +2196,7 @@ Swatch近日下架一則亞裔模特兒兒拉眼角做眯眯眼樣子的廣告�
 
 2025年以來，美國持續收緊高技能移民政策，H-1B簽證規則接連調整。移民法專家對德國之聲表示，最新調整可能使應屆畢業生和職場新人處於更加不利的地位。面對就業機會減少和留美門檻提高，有受訪者表示，部分留學生已選擇前往加拿大或返回中國尋找機會。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/74110028_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為護照和H-1B簽證申請表</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F74110028_605.jpg&q=75"></div><p align="center"><em>圖為護照和H-1B簽證申請表</em></p>
 
 面對就業機會減少和留美門檻提高，華人留學生和科技人才將如何規劃自己的職業發展和身份路徑？ 圖片來源： Dado Ruvic/Reuters
 
@@ -2216,7 +2216,7 @@ García Hernández 認為， 川普政府 修改H-1B簽證的獲取與使用規�
 
 「持有H-1B簽證的人群通常受過良好教育、足智多謀且具備很強的就業競爭力。他們中的大多數人之所以來到美國，是因為這裡提供了促進其職業發展和改善生活的良好機遇。如果這一前提不再成立，許多人很可能會另尋他處，去往那些既能接納他們作為個體，又高度重視他們作為勞動者價值的地方。」 García Hernández 說。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78537990_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為川普在簽署行政命令</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78537990_605.jpg&q=75"></div><p align="center"><em>圖為川普在簽署行政命令</em></p>
 
 移民法專家指出，川普政府修改H-1B簽證的規則、向高薪人才傾斜，使得希望赴美從事薪資較低工作的人，無論其技能、學歷或能力如何，都處於不利地位。 圖片來源： Jim Watson/AFP
 
@@ -2254,7 +2254,7 @@ Stephen表示，跨國公司或許能夠安排員工在海外工作，但規模�
 
 90後的中國導演周子傑最近發表紀錄片《對不起我錄音了》，公開自己因拍攝「白紙運動」而遭國保警察威脅的過程。因為這部片，他的父母也被警方請去「喝茶」。身在美國的他接受DW專訪，談這些心路歷程。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80198003_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為周子傑《對不起我錄音了》紀錄片中的畫面。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80198003_605.jpg&q=75"></div><p align="center"><em>圖為周子傑《對不起我錄音了》紀錄片中的畫面。</em></p>
 
 2022年11月27日「白紙運動」期間，當時在美國加州讀書的中國紀錄片工作者周子傑，在校門口拍下了海外華人的抗議。（畫面提供：周子傑） 圖片來源： Zhou Zijie
 
@@ -2276,7 +2276,7 @@ Stephen表示，跨國公司或許能夠安排員工在海外工作，但規模�
 
 從周子傑被國保上門搜查到案件結案，歷時大約3個月。他的影片被官方鑑定為「具有嚴重政治不良傾向、具意識形態反動的紀錄片」，不過由於當時沒有公開發表，他「與監獄擦肩而過」，雖然面臨被罰款等行政處分，但沒被判刑。儘管如此，將近一年的時間內，他仍處於被監控狀態，每隔半個月都要跟國保交代行蹤。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80198324_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為周子傑（左）與國保的飯局在監視器上顯示的模樣。他的紀錄片口白這麼描述：「這個畫面看起來就像朋友在聚餐，但卻是你們的回訪工作。」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80198324_605.jpg&q=75"></div><p align="center"><em>圖為周子傑（左）與國保的飯局在監視器上顯示的模樣。他的紀錄片口白這麼描述：「這個畫面看起來就像朋友在聚餐，但卻是你們的回訪工作。」</em></p>
 
 2025年，周子傑遭紀錄片同行舉報曾拍攝「白紙」等敏感政治議題。大約一年的時間，他的行蹤處於國保監控，國保叫他一起吃飯，也不能不去。（畫面提供：周子傑） 圖片來源： Zhou Zijie
 

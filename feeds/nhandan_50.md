@@ -264,7 +264,7 @@ ADB驻越南首席经济学家裴明甲评价称，2026年财政调控积极支�
 
 商场装饰风格简约，却依然绚丽多彩。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_druWB1_jOBvqF20xil5jjM/12.jpg.avif"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/MItlFU2cnKpx93oFNmuiWixKdOnzftOH1K3B8OM_8_druWB1_jOBvqF20xil5jjM/12.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 众多外国游客漫步街头，共享2026年圣诞节的欢乐氛围。
 
@@ -864,7 +864,7 @@ VJITCO广治办事处代表阮英达表示，2023年至2026年，该企业已帮
 
 除处罚外，管理机构还注重加强监督工作，推动企业主动调整经营政策。Grab公司便是典型案例。在与国家竞争委员会开展工作后，2026年11月初，该企业提出六组解决方案，包括减免费用、补偿、奖励、支持合作司机以及为乘客提供优惠等，总价值超2.95万亿越盾（折合人民币7.56亿元）。这并非行政处罚决定，而是旨在保障各方权益的监管成果，并保障各方权益。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_e_GG7VkcBBlRwH4v7MEx5nRvW1HyJ0EkTDXtacJG3nRJqD6q0NlcrYev0sZqh1ZgDd7yeIn5yl_cC8HSph2dPCEu4aCC3I0Kvv53NrCSTdSYi6mlK8jMiEBAj83T8ouYAn-oJDRa8DENpxTrjPgc-6/vnanet-potal-ha-noi-hang-tram-tai-xe-grab-tat-ung-dung-dieu-hanh-tren-pho-vi-muc-khau-tru-moi.jpg.avif"></div><p align="center"><em>2026年11月初，Grab提出六组解决方案，包括减免费用、补偿、奖励、支持合作司机以及为乘客提供优惠等，总价值超2.95万亿越盾（折合人民币7.56亿元）。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_e_GG7VkcBBlRwH4v7MEx5nRvW1HyJ0EkTDXtacJG3nRJqD6q0NlcrYev0sZqh1ZgDd7yeIn5yl_cC8HSph2dPCEu4aCC3I0Kvv53NrCSTdSYi6mlK8jMiEBAj83T8ouYAn-oJDRa8DENpxTrjPgc-6/vnanet-potal-ha-noi-hang-tram-tai-xe-grab-tat-ung-dung-dieu-hanh-tren-pho-vi-muc-khau-tru-moi.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年11月初，Grab提出六组解决方案，包括减免费用、补偿、奖励、支持合作司机以及为乘客提供优惠等，总价值超2.95万亿越盾（折合人民币7.56亿元）。</em></p>
 
 郑英俊先生表示，在世界经济复杂多变的背景下，竞争法与贸易救济是保护国内市场和本土企业的重要工具。
 

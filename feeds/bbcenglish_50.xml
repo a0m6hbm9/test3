@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-24T07:48:00+00:00</updated>
+  <updated>2026-12-24T07:57:18+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -171,24 +171,14 @@
     <published>2026-12-23T23:00:52+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c64ggdnn21peo</id>
-    <title>Five of Clint Eastwood's essential films and how to watch them</title>
-    <updated>2026-12-23T17:53:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Eastwood was responsible for a number of classic Hollywood movies as both an actor and director.
+    <id>https://www.bbc.co.uk/news/articles/cr62p6vgvjyxo</id>
+    <title>'Isolating' but 'hopeful': Making the most of Christmas without a job</title>
+    <updated>2026-12-24T07:51:44+00:00</updated>
+    <content type="html"><![CDATA[<p>Christmas comes with new challenges and opportunities for young people not in employment or education.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c64ggdnn21peo"/>
-    <summary>Eastwood was responsible for a number of classic Hollywood movies as both an actor and director.</summary>
-    <published>2026-12-23T17:53:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmx22ln4xq17o</id>
-    <title>'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover</title>
-    <updated>2026-12-23T19:55:03+00:00</updated>
-    <content type="html"><![CDATA[<p>Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmx22ln4xq17o"/>
-    <summary>Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.</summary>
-    <published>2026-12-23T19:55:03+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cr62p6vgvjyxo"/>
+    <summary>Christmas comes with new challenges and opportunities for young people not in employment or education.</summary>
+    <published>2026-12-24T07:51:44+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm1jjr0825w9o</id>
@@ -199,6 +189,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cm1jjr0825w9o"/>
     <summary>A majority of papers lead with tributes to Clint Eastwood, the legendary actor and director, who has died aged 96.</summary>
     <published>2026-12-24T04:18:35+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmx22ln4xq17o</id>
+    <title>'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover</title>
+    <updated>2026-12-23T19:55:03+00:00</updated>
+    <content type="html"><![CDATA[<p>Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmx22ln4xq17o"/>
+    <summary>Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.</summary>
+    <published>2026-12-23T19:55:03+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6n839e57d0no</id>
@@ -351,14 +351,14 @@
     <published>2026-12-24T07:23:37+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/golf/articles/c5n442ze87xdo</id>
-    <title>Woods to use career money exemption to play on 2027 Tour</title>
-    <updated>2026-12-23T21:25:13+00:00</updated>
-    <content type="html"><![CDATA[<p>Tiger Woods choses to activate his top-25 career money list exemption to compete on the 2027 PGA Tour before the deadline on Wednesday.
+    <id>https://www.bbc.co.uk/sport/football/articles/cmdxx9xkz5d9o</id>
+    <title>Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season</title>
+    <updated>2026-12-24T07:57:18+00:00</updated>
+    <content type="html"><![CDATA[<p>Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/golf/articles/c5n442ze87xdo"/>
-    <summary>Tiger Woods choses to activate his top-25 career money list exemption to compete on the 2027 PGA Tour before the deadline on Wednesday.</summary>
-    <published>2026-12-23T21:25:13+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cmdxx9xkz5d9o"/>
+    <summary>Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?</summary>
+    <published>2026-12-24T07:57:18+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o</id>

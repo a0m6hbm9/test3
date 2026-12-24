@@ -2016,11 +2016,7 @@ TrendForce預期，2027年及2028年AI伺服器出貨仍將成長，但受高基
 
 [Rti央廣新聞] 新加坡法院線上案件管理平台顯示，新加坡將於28日正式起訴雲端服務公司Megaspeed，罪名涉及處理因犯...
 
-2026-12-24 15:00(12-24 15:06更新)
-
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/db23e220-d3f6-4cfc-85b7-ce101747a67a.jpg?w=1200&ssl=1&quality=75"></div>
-
-Megaspeed被控涉嫌違反美國出口管制，向中國走私輝達晶片，將依新加坡法例，面臨兩項控罪。
+<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/db23e220-d3f6-4cfc-85b7-ce101747a67a.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Megaspeed被控涉嫌違反美國出口管制，向中國走私輝達晶片，將依新加坡法例，面臨兩項控罪。</em></p>
 
 新加坡法院線上案件管理平台顯示，新加坡將於28日正式起訴雲端服務公司Megaspeed，罪名涉及處理因犯罪行為產生的不法所得。
 

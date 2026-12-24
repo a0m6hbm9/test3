@@ -1,3 +1,47 @@
+### 美军拟在古巴附近军演引民众担忧 联合国吁和平解决遵守国际法
+
+*2026-12-24 16:09｜8world*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_160905.png%3Fitok%3D5bExZjCj&q=75"></div><p align="center"><em>美国军方基地。（图：路透社）</em></p>
+
+美国军方宣布在古巴附近举行军事演习，引发当地民众对军事冲突的担忧。联合国呼吁双方通过和平方式解决分歧，遵守国际法。
+
+《法新社》报道，美国这个约宣布，将在古巴东南部沿海的关塔那摩湾海军基地（Guantanamo Bay）附近举行军事演习，但没有透露演习的规模和持续时间。
+
+加上有消息指美国总统特朗普正考虑对古巴领导层采取军事行动，引发外界担忧，这两个冷战时期的宿敌可能在圣诞节期间爆发军事冲突。
+
+特朗普政府将古巴视为国家安全威胁。特朗普也多次公开谈及对古巴采取军事行动，推翻古巴政府的可能性。
+
+美军早前突袭委内瑞拉首都加拉加斯并抓获时任委内瑞拉总统马杜罗，导致古巴失去一个重要盟友，美国随后进一步加大对古巴的施压力度。
+
+美国自今年1月以来实际上已对古巴实施燃料封锁，导致当地频繁停电，药品、食品和其他基本生活物资也出现短缺，严重影响民众的日常生活。
+
+標籤：美军、US military、联合国
+
+
+---
+### 国立健保集团系统遭入侵 逾百万人个资受影响
+
+*2026-12-24 15:54｜8world*
+
+摘要：国立健保集团（NHG Health）的客户关系管理系统遭入侵，约110万人的个人资料遭未经授权访问，包括姓名、联络资料、身份证号码、年龄及慢性疾病的行政代码。病患的医疗记录、信用卡和银行资料则不受影响。
+
+当局已立即停用受影响的账户，并暂停客户体验调查服务。事件已通报新加坡网络安全局和个人资料保护委员会，当局也已报警。
+
+卫生部长王乙康在Facebook发文说，目前没有证据显示资料遭篡改、损坏、下载或外泄，当局也未接获勒索要求。事件可能涉及利用人工智能工具寻找系统漏洞的网络攻击。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F03%2Fistock-1422766384.jpg%3Fitok%3DKedZ1Hey&q=75"></div><p align="center"><em>网络安全示意图。（图：iStock）</em></p>
+
+国立健保集团（NHG Health）的客户关系管理系统遭入侵，约110万人的个人资料遭未经授权访问，包括姓名、联络资料、身份证号码、年龄及与慢性疾病相关的行政代码。 不过当局强调，病患的医疗记录、信用卡和银行资料则不受影响。 国立健保集团和公共医疗科技机构Synapxe今天（24日）发表联合文告说，事件是在本月22日发现的。 “初步调查显示，系统在今年8月和9月期间三次遭未经授权访问，事件可能涉及客户体验调查应用程序的安全漏洞。” 两家机构已立即停用受影响的账户，并暂停客户体验调查服务，同时通报新加坡网络安全局和个人资料保护委员会。 保健卫生部长王乙康在Facebook发文说，目前没有证据显示资料遭篡改、损坏、下载或外泄，当局也未接获勒索要求。事件可能涉及利用人工智能工具寻找系统漏洞的网络攻击。 初步调查也未发现新加坡保健服务集团和国立大学医学组织的客户关系管理系统遭到类似入侵。 两家机构就事件致歉，并提醒公众提防身份盗用和网络钓鱼诈骗。有疑问的公众可电邮crmfeedback@nhghealth.com.sg查询。
+
+標籤：NHG Health、synapxe、cybersecurity、国立健保集团、公共医疗机构
+
+
+---
 ### 马国元首谕令正副部长留任 律师：不具法律约束力
 
 *2026-12-24 15:44｜张惠婵*
@@ -396,34 +440,6 @@ SK海力士表示，将持续推进投资，落实股东回报政策，以提升
 
 
 ---
-### 遵从马国元首谕令 佐哈利表明将续任贸工部长
-
-*2026-12-24 14:30｜8world*
-
-摘要：马国投资、贸易及工业部长佐哈利表示，将遵从最高元首谕令继续留任，直到本届政府任期届满。
-
-他称支持元首维护联邦政府稳定和行政延续性的意愿。
-
-佐哈利是国阵撤回支持安华政府后，首位公开表态留任的巫统部长。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_142757.png%3Fitok%3DP9DjKgDE&q=75"></div>
-
-马国投资、贸易及工业部长兼巫统副主席佐哈利表明，将继续履行职务，直到本届政府任期届满。（图：新海峡时报）
-
-在马来西亚最高元首苏丹依布拉欣谕令全体巫统正副部长继续留任后，马国投资、贸易及工业部长兼巫统副主席佐哈利表明，将继续履行职务，直到本届政府任期届满。
-
-《星洲网》报道，佐哈利通过文告表示，他全力支持国家元首的意愿，确保联邦政府的稳定和行政延续性，让国家政务得以顺畅且有条不紊的继续推进。
-
-佐哈利是国阵日前宣布撤回对首相安华领导的联合政府的支持后，首位公开表态将遵从国家元首谕令、继续留任的巫统部长。
-
-標籤：马国国阵退出团结政府、最高元首、柔佛州苏丹依布拉欣、UMNO、马来西亚
-
-
----
 ### 超速国际涉嫌处理犯罪所得 下星期一被控
 
 *2026-12-24 13:30｜8world*
@@ -588,11 +604,11 @@ SK海力士表示，将持续推进投资，落实股东回报政策，以提升
 
 *2026-12-23 18:33｜蔡可涵*
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/uniform_02.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Funiform_02.jpeg%3Fitok%3DzBu-WWH6&q=75"></div>
 
 上海校服店在乌美门市推出智能储物柜，家长只须输入密码即可自助取货。
 
-<div align="center"><img src="https://i0.wp.com/www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/e8f12ed4-5e65-4c37-9e86-a8400057488f/2226e10b-e704-4c53-857a-b52a00583e70/image.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2F2226e10b-e704-4c53-857a-b52a00583e70%2Fimage.jpg%3Ft%3D1798089798%26size%3DMedium&q=75"></div>
 
 新学年即将开始，本地校服业者迎来购物高峰。有业者改用智能储物柜，让家长自助领取校服。也有业者向记者蔡可涵反映，今年的校服销量下跌两到三成。
 
@@ -608,7 +624,7 @@ SK海力士表示，将持续推进投资，落实股东回报政策，以提升
 
 公司也继续在部分学校提供预约购买校服的服务。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/uniform_04.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Funiform_04.jpeg%3Fitok%3Dp9PlBnp1&q=75"></div>
 
 校服业者指出，家长如今一般购买三到五套体育服。
 
@@ -626,7 +642,7 @@ SK海力士表示，将持续推进投资，落实股东回报政策，以提升
 
 尽管布料等成本上涨至少三成，公司仍维持校服售价，并尽量自行承担成本上涨的压力。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/uniform_01.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Funiform_01.jpeg%3Fitok%3DVOSbrFY8&q=75"></div>
 
 海星中学附小明年迎来首批小一女生，新款女生校服融入学校传统特色。
 
@@ -654,7 +670,7 @@ SK海力士表示，将持续推进投资，落实股东回报政策，以提升
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/hero_image_-_2026-12-24t120500.302.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fhero_image_-_2026-12-24t120500.302.jpg%3Fitok%3DvpsDZoIb&q=75"></div>
 
 涉事司机所属的私人巴士公司YYX Transport。（图：CNA/Lim Li Ting）
 
@@ -664,7 +680,7 @@ SK海力士表示，将持续推进投资，落实股东回报政策，以提升
 
 “我们向伤者、他们的家属，以及所有涉及这起不幸事件的人士致以诚挚的慰问。对于事件造成的痛苦和困扰，我们致以最诚挚的歉意，并祝愿伤者早日康复。”
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/llt_3847.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fllt_3847.jpg%3Fitok%3D5MHrI3bO&q=75"></div>
 
 公司在办公室的玻璃大门上张贴公开声明。（图：CNA/Lim Li Ting）
 
@@ -714,55 +730,31 @@ SK海力士表示，将持续推进投资，落实股东回报政策，以提升
 
 
 ---
-### 网安事故激增 专家：应充分运用现有执法权力
+### 遵从马国元首谕令 佐哈利表明将续任贸工部长
 
-*2026-12-24 10:20｜8world*
+*2026-12-24 14:30｜8world*
 
-摘要：本地网络安全事故激增。受访专家认为，当局现阶段无需制定新法，而应充分运用现有执法权力，加强个人资料保护。
+摘要：马国投资、贸易及工业部长佐哈利表示，将遵从最高元首谕令继续留任，直到本届政府任期届满。
 
-专家也提醒，过重的处罚可能适得其反，降低企业主动通报资料外泄事故的意愿，并影响企业对网络安全的投资。
+他称支持元首维护联邦政府稳定和行政延续性的意愿。
 
-面对人工智能技术带来的网络安全挑战，商团呼吁加强行业协作，企业领导层也应主动提升网络防御和应对能力。
+佐哈利是国阵撤回支持安华政府后，首位公开表态留任的巫统部长。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_102026.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_142757.png%3Fitok%3DP9DjKgDE&q=75"></div>
 
-本地网络安全事故激增。受访专家认为，当局现阶段无需制定新法，而应充分运用现有法律赋予的执法权力，加强对个人资料保护的监管。不过，专家也提醒，过重的处罚可能适得其反。
+马国投资、贸易及工业部长兼巫统副主席佐哈利表明，将继续履行职务，直到本届政府任期届满。（图：新海峡时报）
 
-《8视界新闻网》昨天（23日）报道 ，新加坡网络安全局宣布调高全国网络威胁警戒级别（National Cyber Threat Alert Level），并发出公开信，敦促所有机构立即采取行动，加强网络防御和应对能力。
+在马来西亚最高元首苏丹依布拉欣谕令全体巫统正副部长继续留任后，马国投资、贸易及工业部长兼巫统副主席佐哈利表明，将继续履行职务，直到本届政府任期届满。
 
-个人资料保护委员会（Personal Data Protection Commission）也宣布 ，将加大执法力度，对未能妥善保护个人资料的机构采取行动。
+《星洲网》报道，佐哈利通过文告表示，他全力支持国家元首的意愿，确保联邦政府的稳定和行政延续性，让国家政务得以顺畅且有条不紊的继续推进。
 
-数据显示，今年9月到11月中旬，每月平均通报的网络安全事故数量，是今年首八个月平均水平的三倍。
+佐哈利是国阵日前宣布撤回对首相安华领导的联合政府的支持后，首位公开表态将遵从国家元首谕令、继续留任的巫统部长。
 
-亚洲新闻台CNA报道，受访专家指出，当局至今尚未充分运用现有法律赋予的处罚权力。对于屡次忽视已知安全漏洞或未理会警告的机构，当局有理由施以更严厉的处罚。
-
-南洋理工大学商学院副教授Hannah Yee-Fen Lim指出：“一旦我们看到个人资料保护委员会对一家企业处以100万元或以上的罚款，就会引起其他机构的重视。”
-
-我国国会在2020年11月通过《个人资料保护法令》修正案，将违反个人资料保护规定的最高罚款提高到100万元，或机构在本地年营业额的一成，以较高者为准。
-
-不过，专家警告，过重的处罚可能适得其反，包括导致企业不愿主动通报资料外泄事故，也可能影响企业投资网络安全措施的能力，尤其是中小企业。
-
-人工智能技术的迅速发展，也加剧了网络安全挑战。
-
-有专家指出，人工智能能够反复、持续地运作，甚至长达几天或几个数月，以找出机构安全系统中的漏洞和缺口。
-
-网络安全公司CyberXCenter总裁Matthias Yeo则呼吁企业采取更主动的应对措施，由企业领导层承担网络安全责任，将网络安全视为经营风险，而非单纯的资讯科技问题。
-
-新加坡中小企业商会会长洪煜指出，中小企业面对人力和资源限制，难以跟上日新月异的网络安全形势。随着更多中小企业采用人工智能技术，它们面对的网络安全风险也随之增加。
-
-他希望各行业协会之间能加强协作与沟通，共享最新的资料外泄案例研究及相关建议。
-
-他说：“或许我们可以发布每周建议，或者建立一种机制，确保一旦有新建议发布，各方都能立即收到通知。我们也需要检讨这些建议的呈现方式和形式、如何发布案例研究，以及如何传达适当的应对和防御措施。”
-
-新加坡工商联合总会（SBF）也指出，人工智能技术降低了发动网络攻击的成本和技术门槛，单靠传统的网络安全意识培训已不足以应对当前威胁。
-
-新加坡工商联合总会呼吁企业领导层立即检讨网络防御措施、制定应对计划，并为重要资料做好备份，以尽量减少业务受到的干扰。
-
-標籤：网络安全、新加坡网络安全局、个人资料保护委员会、资料外泄、中小企业、新加坡中小企业商会、新加坡工商联合总会
+標籤：马国国阵退出团结政府、最高元首、柔佛州苏丹依布拉欣、UMNO、马来西亚
 
 
 ---
@@ -780,11 +772,11 @@ SK海力士表示，将持续推进投资，落实股东回报政策，以提升
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/WhatsApp%20Image%202026-12-24%20at%202.05.59%20PM.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2FWhatsApp%2520Image%25202026-12-24%2520at%25202.05.59%2520PM.jpeg%3Fitok%3DhstA50CT&q=75"></div>
 
 马来西亚柔佛州新山杜比街。（图：叶衍娴）
 
-<div align="center"><img src="https://i0.wp.com/www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/e8f12ed4-5e65-4c37-9e86-a8400057488f/f4ffdc03-af18-407b-859a-b52a006fad0f/image.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2Ff4ffdc03-af18-407b-859a-b52a006fad0f%2Fimage.jpg%3Ft%3D1798094851%26size%3DMedium&q=75"></div>
 
 花9新元乘搭新柔地铁（RTS Link）到新山，换取更快捷、舒适的跨境出行体验，新山武吉查卡站附近的商家相信，狮城消费者能接受这个票价。他们对地铁开通后的客流增长仍抱有期待，有店家看好新加坡顾客人数或能增加一至两成。
 
@@ -794,11 +786,11 @@ SK海力士表示，将持续推进投资，落实股东回报政策，以提升
 
 在黄亚福街（Jalan Wong Ah Fook）一带经营冷冻酸奶店的黄志铭，两、三个月前才开店，目前约两至三成顾客是新加坡人。 他透露，当初选择在那里开店，正是看中新柔地铁开通后带来的商机，希望吸引更多新加坡顾客。 黄志铭认为，虽然乘搭新柔地铁比搭巴士贵，但乘客无须在关卡挤巴士，也能避开交通拥堵，因此算是“值得”。若与开车入境的开销相比，9新元的票价也不算太高。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/whatsapp_image_2026-12-24_at_1.45.13_pm_1.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新山黄亚福街。（图：叶衍娴）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fwhatsapp_image_2026-12-24_at_1.45.13_pm_1.jpeg%3Fitok%3DB3UZXwM_&q=75"></div><p align="center"><em>新山黄亚福街。（图：叶衍娴）</em></p>
 
 在陈旭年街（Jalan Tan Hiok Nee）开业约十年的艺术画廊咖啡馆及纪念品店，有一半顾客来自新加坡。 经理王昱丹指出，新柔地铁的票价与她原先预期的相近，考虑到乘搭地铁更加快捷及舒适，相信新加坡消费者能够接受。 “我感觉他们都会定期过来这边，如果有更方便、更舒服的方式，应该不会有太大的影响。” 她也观察到，过去一年来，到店消费的新加坡顾客有所增加。她猜测，这可能与新山老街获得更多宣传，以及附近陆续有新商店进驻有关，让当地成为新加坡游客到新山游玩的景点之一。 为了迎接地铁开通后可能增加的客流量，店家计划丰富商品种类，并推出更多手作体验活动，包括压花、手工制作及绘画课程等。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/canva_70.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>公众走访陈旭年街一带。（图：王靖婕）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fcanva_70.png%3Fitok%3D0MCZJBGi&q=75"></div><p align="center"><em>公众走访陈旭年街一带。（图：王靖婕）</em></p>
 
 新山中华总商会会长赖君杰早前接受《8视界新闻网》访问时指出，新柔地铁票价比坊间预期来得高，每天跨境通勤的越堤族若改搭地铁，每月地铁车资估计将近1000令吉（约311新元）， 可能削弱他们在新山置业及定居的意愿 。 不过，相较于越堤族，偶尔到新山游玩的新加坡民众对票价的接受程度可能较高。 他仍看好新柔地铁为新山旅游、零售、餐饮及夜间经济带来的商机，并呼吁当地商家把握机会，吸引新加坡民众趁周末到新山度假及消费。
 
@@ -820,7 +812,7 @@ SK海力士表示，将持续推进投资，落实股东回报政策，以提升
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/2412zahid.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>阿末扎希。（图：南洋商报）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F2412zahid.jpeg%3Fitok%3DuUwDKlMv&q=75"></div><p align="center"><em>阿末扎希。（图：南洋商报）</em></p>
 
 马来西亚国家元首苏丹依布拉欣谕令所有部长及副部长留任至本届政府任期届满，政治分析认为，这使巫统主席阿末扎希及巫统陷入被动局面，若决定不接受元首的意愿，就必须提出更有说服力的理由，否则可能影响巫统在选民心中的形象，并在来届大选中付出代价。 马国政治评论员蓝志锋接受《8视界新闻网》访问时指出，从星期一（22日）巫统宣布撤回对团结政府的支持至今，政治局势出现波动，令民众对政府稳定及未来发展感到担忧。 他认为，这场政治风波虽然不至于导致团结政府倒台，但各方之间的政治角力及权力争夺，容易让民众产生反感。
 
@@ -852,7 +844,7 @@ SK海力士表示，将持续推进投资，落实股东回报政策，以提升
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_125735.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_125735.png%3Fitok%3D5j5nRyud&q=75"></div>
 
 巫统最高理事哈斯慕尼（右）取消了今天下午的记者会。（图：星洲日报）
 
@@ -880,7 +872,7 @@ SK海力士表示，将持续推进投资，落实股东回报政策，以提升
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_124428.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_124428.png%3Fitok%3DOaKH2VJF&q=75"></div>
 
 马国个人资料保护专员莎丽法。（图：Instagram/jpdpmalaysia）
 
@@ -914,7 +906,7 @@ SK海力士表示，将持续推进投资，落实股东回报政策，以提升
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/unname_3.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Funname_3.png%3Fitok%3DKKpjDoG_&q=75"></div>
 
 伊斯兰党主席哈迪阿旺同巫统主席阿末扎希会面。（图：星洲日报）
 
@@ -1038,7 +1030,7 @@ SpaceX说美军合约禁止星链用于无人机作战，限速后发现未经�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_123518.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_123518.png%3Fitok%3DMTB0rwZ0&q=75"></div>
 
 SpaceX指乌克兰滥用星链服务进行未经授权的无人机作战。（图：路透社档案照片）
 
@@ -1102,7 +1094,7 @@ SpaceX指出，这些活动很大一部分涉及从零售商店购买的商用�
 
 *2026-12-24 12:01｜林勤易*
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/suffering_yonhap.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国军事体验性质训练营（图：韩联社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fsuffering_yonhap.png%3Fitok%3D3zHqRwdu&q=75"></div><p align="center"><em>韩国军事体验性质训练营（图：韩联社）</em></p>
 
 学校假期原本是孩子放松身心的好时机，不过，有些家长却选择花钱让孩子走出舒适圈。从进山挖土豆、背柴喂猪，到寒冬露营和体验军事训练，亚洲一些家长相信这些活动能帮助孩子培养独立性、自律能力和心理韧性。
 
@@ -1142,7 +1134,7 @@ SpaceX指出，这些活动很大一部分涉及从零售商店购买的商用�
 
 哈佛大学儿童发展中心指出，同样的挑战可能给不同孩子带来不同的压力反应，关键在于孩子如何应对，以及他们在过程中获得多少支持。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/istock-1331799746.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fistock-1331799746.jpg%3Fitok%3DNS8XkQ6N&q=75"></div>
 
 孩子频繁或长期面对严重逆境却缺乏成年人适当的支持，可能对身心发展造成负面影响。（图：iStock）
 
@@ -1202,7 +1194,7 @@ SpaceX指出，这些活动很大一部分涉及从零售商店购买的商用�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/2026-12-01t024714z_1756933990_rc2md5a3g7kn_rtrmadp_3_bangladesh-politics-hasina.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F2026-12-01t024714z_1756933990_rc2md5a3g7kn_rtrmadp_3_bangladesh-politics-hasina.jpg%3Fitok%3DTLhKiJz2&q=75"></div>
 
 流亡印度、被判处死刑的孟加拉前总理哈西娜计划从印度返国。（图：路透社）
 
@@ -1236,7 +1228,7 @@ SpaceX指出，这些活动很大一部分涉及从零售商店购买的商用�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_105307.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_105307.png%3Fitok%3DckQQnvfm&q=75"></div>
 
 澳洲近来频频遭受网络攻击，政府在年末假期期间暂停部分网上服务。（图：路透社）
 
@@ -1270,7 +1262,7 @@ SpaceX指出，这些活动很大一部分涉及从零售商店购买的商用�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_101037.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_101037.png%3Fitok%3DSnTbrR-H&q=75"></div>
 
 金融服务企业Praemium遭遇网络攻击。（图：Money Management）
 
@@ -1346,42 +1338,6 @@ SpaceX指出，这些活动很大一部分涉及从零售商店购买的商用�
 
 
 ---
-### 法国签发记者证机构遭入侵 19岁嫌犯落网
-
-*2026-12-24 08:33｜8world*
-
-法国负责签发官方记者证的机构遭人入侵，导致近15万7000人的个人资料外泄，年仅19岁的嫌犯落网。法新社报道，巴黎检察署证实，嫌犯前天（22日），也就是记者个资外泄的隔天，在图尔市（Tours）落网。法国记者证委员会表示，旗下平台所有个人账户都受到影响，包括在职和退休记者。外泄资料包括姓名、个人联络资料和照片，但不包括银行资料。初步调查显示，系统存在安全漏洞，让黑客在入侵一个账户后，就能获取其他账户的资料。委员会已报警，并通报内政部和数据保护监管机构。国际媒体监督组织“无国界记者”谴责这起网络攻击严重侵犯记者的隐私，危及他们的安全，并表示将采取法律行动。法国工会指出，记者面对的威胁、袭击和骚扰事件日益增多，个人资料遭窃取并在暗网上出售，尤其令人担忧。
-
-摘要：法国记者证委员会平台遭入侵，近15万7000名在职和退休记者个资外泄。
-
-外泄资料包括姓名、联络资料和照片，不包括银行资料；初步调查指系统漏洞让黑客可取得其他账户资料。
-
-19岁嫌犯前天（22日）在图尔市落网；无国界记者谴责攻击危及记者安全，并将采取法律行动。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_083458.png?w=1200&ssl=1&quality=75"></div>
-
-法国负责签发官方记者证的机构遭人入侵，导致近15万7000人的个人资料外泄。（图：法新社）
-
-法国负责签发官方记者证的机构遭人，导致近15万7000人的个人资料外泄，年仅19岁的嫌犯落网。
-
-法新社报道，巴黎检察署证实，嫌犯前天（22日），也就是记者个资外泄的隔天，在图尔市（Tours）落网。
-
-法国记者证委员会表示，旗下平台所有个人账户都受到影响，包括在职和退休记者。外泄资料包括姓名、个人联络资料和照片，但不包括银行资料。
-
-初步调查显示，系统存在安全漏洞，让黑客在入侵一个账户后，就能获取其他账户的资料。委员会已报警，并通报内政部和数据保护监管机构。
-
-国际媒体监督组织“无国界记者”谴责这起网络攻击严重侵犯记者的隐私，危及他们的安全，并表示将采取法律行动。
-
-法国工会指出，记者面对的威胁、袭击和骚扰事件日益增多，个人资料遭窃取并在暗网上出售，尤其令人担忧。
-
-標籤：网路攻击、cyberattack、hackers、黑客、法国
-
-
----
 ### 中国山西化工厂爆炸起火 至少两人死亡
 
 *2026-12-24 07:26｜8world*
@@ -1432,7 +1388,7 @@ SpaceX指出，这些活动很大一部分涉及从零售商店购买的商用�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/2312twn2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F2312twn2.jpg%3Fitok%3DDyvth5q0&q=75"></div>
 
 肇祸警员驾驶的警车与男大学生发生碰撞，大学生不幸身亡。（图：ETtoday新闻云）
 
@@ -1460,7 +1416,7 @@ SpaceX指出，这些活动很大一部分涉及从零售商店购买的商用�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/01/08/w.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>香港。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F01%2F08%2Fw.jpg%3Fitok%3DsfbsUI0t&q=75"></div><p align="center"><em>香港。（图：iStock）</em></p>
 
 香港的流感活跃度自上个月底开始再次快速回升，至今已经连续四个星期上升，显示香港已经进入冬季流感季节。
 
@@ -1490,7 +1446,7 @@ SpaceX指出，这些活动很大一部分涉及从零售商店购买的商用�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/10/screenshot_2026-06-10_142833.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F06%2F10%2Fscreenshot_2026-06-10_142833.png%3Fitok%3D9O3bm-vl&q=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
 
 据报道，中国考虑进一步收紧稀土出口限制，甚至可能全面禁止出口稀土，以反制美国国会通过晶片管制法案。
 
@@ -1516,7 +1472,7 @@ SpaceX指出，这些活动很大一部分涉及从零售商店购买的商用�
 
 *2026-12-23 20:11｜8world*
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/merschina.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fmerschina.jpg%3Fitok%3DXwknylcJ&q=75"></div>
 
 电子显微镜图像显示中东呼吸综合征（MERS）病毒。（图：路透社）
 
@@ -1548,7 +1504,7 @@ SpaceX指出，这些活动很大一部分涉及从零售商店购买的商用�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/screenshot_2026-12-23_163016.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fscreenshot_2026-12-23_163016.png%3Fitok%3DYB7opL2t&q=75"></div>
 
 中国一名女子不顾员工劝阻，将宠物狗带入火锅店，还让狗坐在椅子上，引发食品卫生争议。（图：星岛头条）
 
@@ -1588,7 +1544,7 @@ SpaceX指出，这些活动很大一部分涉及从零售商店购买的商用�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/istock-924131924.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fistock-924131924.jpg%3Fitok%3D95Fk1BTy&q=75"></div><p align="center"><em>示意图。（图：iStock）</em></p>
 
 中国广东省中山市对当地食品及餐饮具进行抽检，发现13批次样品不合格，其中一款广式腊肠被检出含有禁用抗生素氯霉素。
 
@@ -1618,7 +1574,7 @@ SpaceX指出，这些活动很大一部分涉及从零售商店购买的商用�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/image_2.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>王先生的家。（图：红星新闻）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fimage_2.png%3Fitok%3DMYt1LXZQ&q=75"></div><p align="center"><em>王先生的家。（图：红星新闻）</em></p>
 
 中国湖南省一名70多岁独居老人，不幸在家中去世，遗体多日未处理产生的尸水渗漏至楼下住户家中，导致该住户家人受惊吓，家具也受损。
 
@@ -1662,7 +1618,7 @@ SpaceX指出，这些活动很大一部分涉及从零售商店购买的商用�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/26/93ee2d3f173f8cc9e702a4cd22eaccd1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F26%2F93ee2d3f173f8cc9e702a4cd22eaccd1.jpg%3Fitok%3DjTo1ZFNS&q=75"></div>
 
 香港壹传媒创始人黎智英。（图：香港商业电台）
 
@@ -1696,7 +1652,7 @@ SpaceX指出，这些活动很大一部分涉及从零售商店购买的商用�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/istock-2208277878.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>99朵玫瑰示意图。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Fistock-2208277878.jpg%3Fitok%3DMHDLIiBa&q=75"></div><p align="center"><em>99朵玫瑰示意图。（图：iStock）</em></p>
 
 中国吉林长春一名男子，花275元人民币（约53新币）订购99朵玫瑰花求婚，事后却嫌价格太贵，要求退货并全额退款。
 
@@ -1758,7 +1714,7 @@ SpaceX指出，这些活动很大一部分涉及从零售商店购买的商用�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/0712nvidia.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F0712nvidia.jpg%3Fitok%3DWeMg-_KU&q=75"></div>
 
 纽约州检察长将对英伟达展开调查。（图：法新社）
 

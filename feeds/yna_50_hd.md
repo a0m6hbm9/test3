@@ -1,3 +1,25 @@
+### 2026年12月24日韩联社要闻简报
+
+*2026-12-24 17:00｜尹洪京*
+
+▲尹锡悦涉嫌违法接受民调案终审被判无罪韩国前总统尹锡悦涉嫌违法接受民调服务案24日迎来终审宣判，尹锡悦被判无罪。尹锡悦涉嫌与夫人金建希合谋，于2021年6月至2022年3月免费接受...
+
+韩国前总统尹锡悦涉嫌违法接受民调服务案24日迎来终审宣判，尹锡悦被判无罪。尹锡悦涉嫌与夫人金建希合谋，于2021年6月至2022年3月免费接受“政治掮客”明泰均提供的58次民调服务，价值相当于2.7亿韩元（约合人民币135万元），被指控违反《政治资金法》。
+
+▲韩法院终审裁定SK会长崔泰源向前妻分割9440亿韩元
+
+韩国大法院（最高法院）24日驳回SK集团会长崔泰源就与其前妻、美术馆“蝴蝶艺术中心”馆长卢素英的离婚财产分割案重审结果提起的上诉，该案二审重审判决发生法律效力。据此，崔泰源须以现金形式向卢素英支付9440亿韩元分割款。
+
+▲韩国海军近日实施今年第二次独岛防御演习
+
+韩国海军24日表示，军方22日在独岛附近的东部海域实施今年第二次“东海领土守护演习”（又称独岛防御演习）。海军表示，军方每年例行实施东海领土守护演习，此次训练旨在应对国家领土完整、国民和财产安全面临的威胁，训练方式和规模等与以往基本相同。
+
+▲韩新任外长同美国国务卿首通话 商定下月会晤
+
+韩国外交部24日表示，新任外交部长官任雄淳当天同美国国务卿马尔科·鲁比奥通电话。双方商定将于明年1月在美举行会晤。这是任雄淳就职以来首次同外国外长通电话。双方重申，将基于《韩美相互防卫条约》，维护坚如磐石的韩美同盟关系。
+
+
+---
 ### 李在明呼吁公共机构配合地方迁移计划
 
 *2026-12-24 16:32｜边龙珠*
@@ -268,7 +290,7 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 
 另外，尹锡悦指示向朝鲜平壤投放无人机案二审于12月4日宣判，尹锡悦被判有期徒刑23年，较一审判决减少7年。尹锡悦妨害执行拘留案已终审获刑7年。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/02/19/PYH2026021916720001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F02%2F19%2FPYH2026021916720001300_P4.jpg&q=75"></div>
 
 资料图片：尹锡悦 韩联社/首尔中央地方法院供图（图片严禁转载复制）
 
@@ -280,7 +302,7 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 
 在出口飘红推动经济增长、韩元走强等利好推动下，今年韩国人均国民总收入（GNI）有望突破4万美元。韩国副总理兼财政经济部长官李炯日12月2日表示，人均国民总收入有望突破4万美元，预计韩国将成为全球第六个跻身“5040俱乐部”的国家。所谓“5040俱乐部”是指人口5000万以上、人均国民总收入破4万美元的国家，美国、德国、英国、法国和意大利已位列其中。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/16/ACK20261216004000881_01_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216004000881_01_i_P4.jpg&q=75"></div>
 
 资料图片：11月19日，在首尔江南区的韩国国际会展中心（COEX）广场，韩国贸易协会员工纪念韩国年度累计出口破1万亿美元大关。 韩联社/韩国贸易协会供图（图片严禁转载复制）
 
@@ -294,7 +316,7 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 
 此举在司法及社会各界引发强烈反弹。继全国法官代表会议和全国法院院长会议后，各级法院法官会议相继发表声明，谴责此举侵犯司法独立。律师、法学院师生纷纷发声批评其破坏三权分立原则。各大院校学生们纷纷加入集体发声反对的行列。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/16/ACK20261216004000881_06_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216004000881_06_i_P4.jpg&q=75"></div>
 
 资料图片：曹喜大 韩联社（图片严禁转载复制）
 
@@ -304,7 +326,7 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 
 保障尖端产业的水电供应问题有待解决，央地政府正联合相关机构组建工作组制定解决方案。环保团体则提出反对，认为相关项目有违国家温室气体减排目标。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/06/30/PYH2026063017840001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F06%2F30%2FPYH2026063017840001300_P4.jpg&q=75"></div>
 
 资料图片：李在明（右二）在全南光州参观AI半导体展 韩联社（图片严禁转载复制）
 
@@ -416,18 +438,6 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 
 
 ---
-### 惠誉维持韩国主权信用评级AA-不变
-
-*2026-12-23 21:13｜朴慧润*
-
-韩联社首尔12月23日电 国际信用评级机构惠誉23日宣布，维持韩国主权信用评级为“AA-”不变，评级展望也维持“稳定”（Stable）。
-
-惠誉预测，韩国国内生产总值（GDP）增速今明两年将分别为3.8%和3.7%。受半导体需求放缓影响，2028年将降至2.5%。惠誉还认为，韩国银行（央行）明年上半年将分两次上调基准利率至3.75%，并到2028年冻结基准利率。
-
-惠誉积极评价人工智能（AI）主导韩国经济保持稳健增长，出口表现良好，以及坚实的对外健全性。（完）
-
-
----
 ### 调查：今年弃朝投韩劳动者月均收入同比增3.9%
 
 *2026-12-23 15:41｜朴慧润*
@@ -472,14 +482,6 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 
 据预测，韩美将在战权移交完成之后研讨调整联合指挥结构，届时一并开展作战计划更新工作。据悉，韩美已就需制定符合未来战争作战体系的作战计划形成共识。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216990001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：韩国防长姜信哲 韩联社</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122415180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>汉江圣诞集市</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>水上智能救援服务演示</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413710088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔插画展开幕</em></p>
-
 
 ---
 ### 韩国国会向宪院提交最高院长弹劾案举证计划
@@ -498,11 +500,11 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 
 12月22日，在首尔汝矣岛国会大楼，国会弹劾检控团与媒体记者座谈。 韩联社
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122415590088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国赠还石狮与中国观众见面</em></p>
+
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122415180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>汉江圣诞集市</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>水上智能救援服务演示</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413710088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔插画展开幕</em></p>
 
 
 ---
@@ -517,14 +519,6 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 青瓦台一名高官当天也向媒体记者们表示，从大局来看，双方通过此次会谈取得了新进展，希望媒体能从全局出发看待韩美关系取得的新进展。该官员说，应将特朗普总统提及美对韩贸易逆差问题，以及撤军可能性一事视为一个“小插曲”。
 
 就特朗普涉及撤军可能性的发言，该官员称，特朗普总统的意思并不是真正要撤离驻韩美军，而是出于商业逻辑作出相关发言，即在对韩出现巨额逆差的情况下不必进一步为韩方花费。这也是特朗普的固有话风。（完）
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/cms/2025/12/24/48/PCM20251224000048990_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：青瓦台 韩联社</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122415180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>汉江圣诞集市</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>水上智能救援服务演示</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413710088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔插画展开幕</em></p>
 
 
 ---
@@ -560,11 +554,11 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左二）和美国战争部（国防部）部长赫格塞思（右二）举行会晤。 韩联社/国防部供图（图片严禁转载复制）
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122415590088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国赠还石狮与中国观众见面</em></p>
+
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122415180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>汉江圣诞集市</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>水上智能救援服务演示</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413710088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔插画展开幕</em></p>
 
 
 ---
@@ -584,11 +578,11 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 
 12月22日，在国会，金民锡就多所高校将联合举行集会谴责大法院院长曹喜大弹劾案表明立场。 韩联社
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122415590088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国赠还石狮与中国观众见面</em></p>
+
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122415180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>汉江圣诞集市</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>水上智能救援服务演示</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413710088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔插画展开幕</em></p>
 
 
 ---
@@ -602,7 +596,7 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 
 伦理审判院于上月27日决定中止崔民熙党员权利两年。崔民熙对此表示不满，于本月8日申请复审。随着处分最终敲定，她将失去党最高委员职务，也无法代表共同民主党参加2028年国会议员选举。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122117190001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F21%2FPYH2026122117190001300_P4.jpg&q=75"></div>
 
 12月21日，在国会，崔民熙出席共同民主党伦理审判院复审。 韩联社
 
@@ -670,14 +664,6 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 
 被问及韩美能否在定于明年初的第58次韩美安保会议（SCM）上发表韩国从美国收回战时作战指挥权的具体年份时，郑缤娜表示，韩美正在就此进行紧密的协调沟通，将在韩美安保会议之前持续展开协商，争取取得积极成果。据悉，韩美防长于15日在美国举行会谈，对2027年初在美举行的第58次韩美安保会议推动包括公布战时作战指挥权移交目标年份在内的韩美同盟现代化议题取得进展表示期待。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/08/10/PYH2026081006000001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：郑缤娜 韩联社</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122415180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>汉江圣诞集市</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>水上智能救援服务演示</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413710088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔插画展开幕</em></p>
-
 
 ---
 ### 民调：李在明施政好评率首次跌破30%
@@ -698,11 +684,11 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 资料图片：12月21日，在京畿道城南市的首尔机场，韩国总统李在明（右二）和夫人金惠景结束美国、秘鲁之行后回国，同前来迎接的人士握手交谈。 韩联社
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122415590088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国赠还石狮与中国观众见面</em></p>
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122415180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>汉江圣诞集市</em></p>
+
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>水上智能救援服务演示</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413710088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔插画展开幕</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
 
 
 ---
@@ -750,11 +736,11 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 金民锡认为，在弹劾审判过程中，国民将能了解到更多争点和事实真相，舆情会随之发生变化。（完）
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122415590088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国赠还石狮与中国观众见面</em></p>
+
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122415180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>汉江圣诞集市</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>水上智能救援服务演示</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413710088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔插画展开幕</em></p>
 
 
 ---
@@ -804,11 +790,11 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 人口方面，朝鲜总人口为2594万人，约为韩国（5182万人）的一半。韩朝人口总量为7776万人。朝鲜总和生育率为1.59，较韩国高出0.79。朝鲜男女预期寿命分别为72.8岁和79.1岁，较韩国分别短8.4岁和7.8岁。（完）
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122415590088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国赠还石狮与中国观众见面</em></p>
+
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122415180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>汉江圣诞集市</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>水上智能救援服务演示</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413710088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔插画展开幕</em></p>
 
 
 ---
@@ -836,11 +822,11 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122201230004200_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122415590088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国赠还石狮与中国观众见面</em></p>
+
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122415180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>汉江圣诞集市</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>水上智能救援服务演示</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413710088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔插画展开幕</em></p>
 
 
 ---
@@ -859,6 +845,18 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 朱昌日和朴正天还被任命为劳动党政治局常务委员，由此包括国务委员会委员长金正恩、内阁总理朴泰城、党中央委员会书记赵甬元在内，政治局常务委员会形成五人机制。
 
 此外，郑京择被任命为朝鲜人民军总政治局局长，林光日被任命为朝鲜人民军总参谋长。（完）
+
+
+---
+### 惠誉维持韩国主权信用评级AA-不变
+
+*2026-12-23 21:13｜朴慧润*
+
+韩联社首尔12月23日电 国际信用评级机构惠誉23日宣布，维持韩国主权信用评级为“AA-”不变，评级展望也维持“稳定”（Stable）。
+
+惠誉预测，韩国国内生产总值（GDP）增速今明两年将分别为3.8%和3.7%。受半导体需求放缓影响，2028年将降至2.5%。惠誉还认为，韩国银行（央行）明年上半年将分两次上调基准利率至3.75%，并到2028年冻结基准利率。
+
+惠誉积极评价人工智能（AI）主导韩国经济保持稳健增长，出口表现良好，以及坚实的对外健全性。（完）
 
 
 ---
@@ -908,11 +906,11 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 KOSDAQ收盘报740.53点，较前一交易日下跌3.74点。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406800088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会议长变身圣诞老人</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122415590088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国赠还石狮与中国观众见面</em></p>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122404430088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>兴高采烈迎寒假</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122415180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>汉江圣诞集市</em></p>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122403420088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>春川大雾弥漫</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>水上智能救援服务演示</em></p>
 
 
 ---
@@ -922,11 +920,11 @@ KOSDAQ收盘报740.53点，较前一交易日下跌3.74点。
 
 KOSPI收盘报5223.44点，较前一交易日上升50.03点。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122415590088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国赠还石狮与中国观众见面</em></p>
+
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122415180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>汉江圣诞集市</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>水上智能救援服务演示</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413710088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔插画展开幕</em></p>
 
 
 ---
@@ -944,11 +942,11 @@ KOSPI收盘报5223.44点，较前一交易日上升50.03点。
 
 KOSPI开盘报5200.64点，较前一交易日上升27.23点。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122415590088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国赠还石狮与中国观众见面</em></p>
+
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122415180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>汉江圣诞集市</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>水上智能救援服务演示</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413710088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔插画展开幕</em></p>
 
 
 ---
@@ -958,11 +956,11 @@ KOSPI开盘报5200.64点，较前一交易日上升27.23点。
 
 KOSDAQ开盘报745.65点，较前一交易日上升1.38点。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122415590088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国赠还石狮与中国观众见面</em></p>
+
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122415180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>汉江圣诞集市</em></p>
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>水上智能救援服务演示</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413710088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔插画展开幕</em></p>
 
 
 ---
@@ -991,17 +989,3 @@ KOSDAQ开盘报745.65点，较前一交易日上升1.38点。
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121612750001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：一名求职者观看招聘信息公告栏。 韩联社
-
-
----
-### 股市收盘:KOSDAQ▼14.92
-
-*2026-12-22 15:33｜中文新闻组*
-
-KOSDAQ收盘报744.27点，较前一交易日下跌14.92点。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122415180088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>汉江圣诞集市</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413240088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>水上智能救援服务演示</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413710088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>首尔插画展开幕</em></p>

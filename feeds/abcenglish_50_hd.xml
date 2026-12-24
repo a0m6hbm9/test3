@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-24T07:30:00+00:00</updated>
+  <updated>2026-12-24T08:12:00+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,55 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/supre-card-details-skimming-attack/107535746</id>
+    <title>Supré customers' card details stolen by hackers in six-week skimming attack</title>
+    <updated>2026-12-24T08:12:00+00:00</updated>
+    <author>
+      <name>Ange Lavoipierre</name>
+    </author>
+    <content type="html"><![CDATA[<p>Hackers have been stealing the credit card details from online shoppers making purchases on the website of Australian fashion brand Supré for more than six weeks, the ABC can reveal.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/supre-card-details-skimming-attack/107535746"/>
+    <summary>Hackers have been stealing the credit card details from online shoppers making purchases on the website of Australian fashion brand Supré for more than six weeks, the ABC can reveal.</summary>
+    <category term="Cyber Crime"/>
+    <category term="Cyber Security"/>
+    <category term="Technology"/>
+    <category term="Business, Economics and Finance"/>
+    <category term="Retail Industry"/>
+    <published>2026-12-24T08:12:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/newman-indigenous-death-in-custody-police-vision/107534490</id>
+    <title>Vision shows police officer mown down by car before death in custody</title>
+    <updated>2026-12-24T08:01:22+00:00</updated>
+    <author>
+      <name>Lucy Murray, Andrea Mayes, and Yousuf Shameel</name>
+    </author>
+    <content type="html"><![CDATA[<p>Confronting police vision is released showing an officer being hit by a car on a street in an outback WA town, hours before the alleged driver died in police custody.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/newman-indigenous-death-in-custody-police-vision/107534490"/>
+    <summary>Confronting police vision is released showing an officer being hit by a car on a street in an outback WA town, hours before the alleged driver died in police custody.</summary>
+    <category term="Crime"/>
+    <category term="Accidents and Emergency Incidents"/>
+    <category term="Police"/>
+    <published>2026-12-24T08:01:22+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/rural/2026-12-24/queensland-chicken-farmer-responds-to-animal-cruelty-claims/107530990</id>
+    <title>Chicken farm owner responds to animal cruelty footage</title>
+    <updated>2026-12-24T07:56:10+00:00</updated>
+    <author>
+      <name>Brandon Long and Tayla Larsen</name>
+    </author>
+    <content type="html"><![CDATA[<p>'Can't deny it': Queensland farmer says he's acted after animal welfare group leaks hidden footage.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/rural/2026-12-24/queensland-chicken-farmer-responds-to-animal-cruelty-claims/107530990"/>
+    <summary>'Can't deny it': Queensland farmer says he's acted after animal welfare group leaks hidden footage.</summary>
+    <category term="Animal Cruelty"/>
+    <category term="Poultry Farming"/>
+    <published>2026-12-24T07:56:10+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-24/rfds-plane-makes-rare-eyre-highway-landing-eucla-sa-wa/107535088</id>
     <title>Nullarbor travellers treated to RFDS plane landing on highway</title>
@@ -72,7 +121,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-24/three-bodies-located-in-search-for-recreational-crayfish-boat/107535318</id>
-    <title>Adults missing, three children's bodies found after 'absolute tragedy' off Tasmanian coast</title>
+    <title>Adults missing, three children found dead after 'absolute tragedy' off Tasmanian coast</title>
     <updated>2026-12-24T05:31:49+00:00</updated>
     <content type="html"><![CDATA[<p>Rescuers have located the bodies of three children and a missing boat, with two adults still unaccounted for, in a search near Bicheno off Tasmania's east coast.
 </p>]]></content>
@@ -333,52 +382,5 @@
     <category term="Disaster and Emergency Response"/>
     <category term="Public Emergencies"/>
     <published>2026-12-24T01:27:28+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/tony-modra-family-reflect-on-recovery-since-truck-crash/107534296</id>
-    <title>Modra back behind wheel of same truck involved in tree crash in June</title>
-    <updated>2026-12-24T01:21:13+00:00</updated>
-    <author>
-      <name>Olivia Mason</name>
-    </author>
-    <content type="html"><![CDATA[<p>Tony Modra's wife says she is not sure how he survived his horrific crash earlier this year but is grateful for the "overwhelming" support the family received from the community.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/tony-modra-family-reflect-on-recovery-since-truck-crash/107534296"/>
-    <summary>Tony Modra's wife says she is not sure how he survived his horrific crash earlier this year but is grateful for the "overwhelming" support the family received from the community.</summary>
-    <category term="Road Accidents and Incidents"/>
-    <category term="AFL"/>
-    <category term="Sport"/>
-    <published>2026-12-24T01:21:13+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/john-wilson-interview-concrete/107523926</id>
-    <title>Hilarious and horrifying in equal measure, this documentary is a rollercoaster</title>
-    <updated>2026-12-24T01:00:00+00:00</updated>
-    <author>
-      <name>Stephen A Russell</name>
-    </author>
-    <content type="html"><![CDATA[<p>Sassy and sardonic, documentary filmmaker John Wilson's The History of Concrete is one of the year's finest.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/john-wilson-interview-concrete/107523926"/>
-    <summary>Sassy and sardonic, documentary filmmaker John Wilson's The History of Concrete is one of the year's finest.</summary>
-    <category term="Documentaries"/>
-    <category term="Comedy Movies"/>
-    <category term="Movies"/>
-    <published>2026-12-24T01:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/victoria-parliament-passes-adult-crime-adult-time-laws/107534420</id>
-    <title>One Nation, Greens and Labor delay Jess Wilson's Christmas reform rush</title>
-    <updated>2026-12-24T00:40:04+00:00</updated>
-    <author>
-      <name>Ethan White</name>
-    </author>
-    <content type="html"><![CDATA[<p>The Victorian government's much-anticipated youth justice law changes have passed, but efforts from the Greens, Labor and One Nation have delayed multiple bills the Coalition had hoped to pass before Christmas.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/victoria-parliament-passes-adult-crime-adult-time-laws/107534420"/>
-    <summary>The Victorian government's much-anticipated youth justice law changes have passed, but efforts from the Greens, Labor and One Nation have delayed multiple bills the Coalition had hoped to pass before Christmas.</summary>
-    <category term="State and Territory Parliament"/>
-    <category term="Laws"/>
-    <published>2026-12-24T00:40:04+00:00</published>
   </entry>
 </feed>

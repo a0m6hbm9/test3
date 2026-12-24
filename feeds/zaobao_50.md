@@ -1,8 +1,84 @@
+### 新加坡医疗机构明年1月1日起 停用身份证号码核实病患身份
+
+*2026-12-24 16:14｜李庚洧*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe9c27531ab199afd7128251ffbeecd9bfdfcf5f372689b52af21c877c89d20d4%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>为落实明年1月1日生效的新规定，医疗服务业者正检讨工作流程、更新标准作业程序，并培训前线人员。业者也将为不熟悉数码工具的病患，尤其是年长者，提供额外协助。 （档案照片）</em></p>
+
+明年1月1日起，本地医疗机构不得再单凭病患的完整或部分身份证号码核实病患身份。不过，病患首次到诊所登记、通过电话查询医疗资料，以及委托家属领取医疗报告时，仍须接受额外身份验证。
+
+保健卫生部答复《联合早报》询问时证实，2027年起，公众看诊时可出示实体或电子 身份证 ，工作人员会将身份证上的照片与病患本人的相貌进行比对，也可能要求病患使用Singpass或短信一次性密码（OTP），但不会特意核查身份证号码。如果病患此前就诊时已完成身份验证，工作人员在之后看诊时可根据与现有记录相符的资料辨认病患。
+
+在通过电话办理医疗事务时，医疗服务提供者在识别病患后，可处理不涉及敏感个人资料的常规事项。
+
+如果需要讨论或披露敏感信息，则会进行额外核查，以核实来电者的身份。例如，工作人员可能会根据机构现有的记录向来电者提问，以核实对方的身份，或使用发送到其已登记手机号码的一次性密码。提供医疗报告或检查结果前，也同样需要进行此类核查。
+
+远程问诊时，病患可能会收到专属链接或受密码保护的会议编号，也可能须在视讯通话中出示实体或电子身份证。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F01388b6e468352041d89293a774473a9e665ed9d1465f5d0e9018ce4e587ed3f&q=75"></div><p align="center"><em>12月1日起 移民局将发出显示完整身份证号码住址贴纸</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F27b14db40c9e75d3b1dd1750ecfa0df2324fac20288ca9186daacf64c06df5cf&q=75"></div><p align="center"><em>政府机构为何将停用部分身份证号码</em></p>
+
+健卫部发言人指出，若病患无法出示身份证，并不会因此被延误或拒绝获得必要的医疗服务。在适当情况下，医疗服务提供者可先提供必要的服务，在实际可行的情况下尽快验证病患身份，并核对病历。
+
+不过，对于涉及敏感信息或服务办理的非紧急事项，病患可能还是须要先证明自己的身份。
+
+个人资料保护委员会 与网络安全局 今年2月发布联合指导原则 ，明确身份证号码不应用于核实身份。健卫部随后于10月30日向医疗服务提供者发布更新版常见问答及相关资料，并要求医疗机构管理层在明年1月1日前，确保员工指引和标准作业程序全面到位。
+
+资料指出，身份证号码可能已为他人所知，因此仅凭这组号码，不足以确认对方的身份。采取额外的核实措施，有助于保护病患的医疗资料，并防止他人冒用病患身份获取医疗服务。
+
+健卫部指出，医疗服务提供者还是会收集和使用身份证号码识别病患身份及查找病历。
+
+病患若要获取敏感信息或使用相关服务，医疗服务提供者将要求进行额外的身份验证（authentication）。这是为确认对方确实是病患本人，或是获授权代表病患办事的人。
+
+为落实明年1月1日生效的新规定，医疗服务业者正检讨工作流程、更新标准作业程序，并培训前线人员。业者也将为不熟悉数码工具的病患，尤其是年长者，提供额外协助。
+
+莱佛士医疗集团发言人说，集团正检讨和更新相关工作流程及作业程序，并培训前线人员，确保他们能在过渡期间协助病患，希望在加强保护病患个人资料和医疗信息的同时，让新旧程序顺利衔接。
+
+集团也将通过不同服务渠道向病患说明新安排，并由工作人员在有需要时提供指导，尤其是协助年长者及其他不熟悉数码工具的病患。
+
+HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正更新病患身份核实流程，并培训前线人员熟悉新安排。诊所也会尽量把额外核查纳入现有流程，减少对日常运作的影响。
+
+李彦庆说，对于不习惯使用数码方式核实身份的病患，仍可到诊所出示实体身份证件。工作人员会协助病患完成核实，并说明为何需要额外核查。
+
+“我们在加强病患资料保护的同时，也要确保病患就医不受影响。病患不应觉得，非得熟悉数码工具才能获得基层医疗服务。”
+
+標籤：身份证、个人资料保护委员会、保健卫生部、医疗服务、医疗
+
+
+---
+### 国立健保集团系统遭未经授权访问 约110万人个人资料外泄
+
+*2026-12-24 16:00｜许翔宇*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd44c97c5fd2f701194a7337baa0f37fed4cb1ba53347f05a86c87ab58122e8be%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>初步调查显示，国立健保集团客户关系管理系统在今年8月和9月先后三次遭未经授权访问。 （示意图）</em></p>
+
+国立健保集团 客户关系管理系统遭未经授权访问，约110万人的个人资料遭泄露。国立健保集团和全国医疗科技机构新联科技就此事件道歉，并已展开调查。
+
+国立健保集团和全国医疗科技机构新联科技（Synapxe）星期四（12月24日）发文告说，这起事件于12月22日被发现。
+
+初步调查显示，国立健保集团客户关系管理系统在今年8月和9月先后三次遭未经授权访问。这些活动似乎涉及一个应用程序漏洞，有关漏洞与供应商为客户体验调查提供的支持服务有关。
+
+遭泄露的个人资料用于日常运作和行政管理，包括姓名、联系方式、身份证号码、年龄和慢性病的行政编码。
+
+文告指出，病人的病历、信用卡资料和银行资料存放在不同的系统，因此未受影响。受影响的客户关系管理系统托管在外部云端环境中，与存放关键医疗系统或病历系统相互隔离。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffdf4bddf5dfd95762bf16029d16bc322613286ae25285edbdb334390e199d98c&q=75"></div><p align="center"><em>我国提高网安警戒并加强个资执法 商会：中小企业资源最匮乏持续受冲击</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3d9cb17276fedb85c69f29983038b38ee081adf2b57d6d45876e5d8ad264de3c&q=75"></div><p align="center"><em>【红蚂蚁】享受数码生活便利 不应以个资外泄为代价</em></p>
+
+国立健保集团和Synapxe已立即采取措施，以控制事件影响。为防止系统再次遭未经授权访问，受影响的账户已立即停用，而客户体验调查也转为线下进行。
+
+国立健保集团和Synapxe已通报新加坡网络安全局和个人资料保护委员会（PDPC），并且已报警。
+
+標籤：资料外泄、国立健保集团、网络安全
+
+
+---
 ### 饮料杯变宣传工具 房屋经纪借机拓客
 
 *2026-12-24 15:51｜黄于殷*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b0a361f1046aa2a59db18179e34b6dea2d8ea79d5d9ad98754af4e95e49d128d?w=800&ssl=1&quality=75"></div><p align="center"><em>博纳自今年五月初投放了约2万5000个杯子。 （受访者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb0a361f1046aa2a59db18179e34b6dea2d8ea79d5d9ad98754af4e95e49d128d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>博纳自今年五月初投放了约2万5000个杯子。 （受访者提供）</em></p>
 
 为宣传出妙招，不少房产经纪将个人照片、名字及联络方式印在杯子上并投放到食阁使用，引起公众注意。
 
@@ -14,9 +90,9 @@
 
 “我一开始买了1000个杯子，主要投放在碧山或宏茂桥一带，之后又再加购。此外，杯子不像传单，用完后就被丢弃，可以一直摆在那里，也更加环保。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e4b42da53d508f0f2777a00b393d1c1b88363ceb1728b8eccc53fe5e682c0589?w=800&ssl=1&quality=75"></div><p align="center"><em>本地五大房地产公司合作 禁止经纪胡乱派发宣传单</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe4b42da53d508f0f2777a00b393d1c1b88363ceb1728b8eccc53fe5e682c0589&q=75"></div><p align="center"><em>本地五大房地产公司合作 禁止经纪胡乱派发宣传单</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8818ed35c9a20f1fbbc72a478643f9ad3909b3a61b0ec09014c6330ca07026a7?w=800&ssl=1&quality=75"></div><p align="center"><em>谎报租客背景租洋房作私人俱乐部 房屋经纪判监三周</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8818ed35c9a20f1fbbc72a478643f9ad3909b3a61b0ec09014c6330ca07026a7&q=75"></div><p align="center"><em>谎报租客背景租洋房作私人俱乐部 房屋经纪判监三周</em></p>
 
 博纳（PropNex）发言人则说，公司今年5月初推出了这项宣传活动，在28个小贩中心投放约2万5000个杯子。
 
@@ -36,7 +112,7 @@
 
 *2026-12-24 15:47｜张曦予*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/793408b98223061b25a2a6ddefaa96cccd68a341102c61d14a0706c9a9955faf?w=800&ssl=1&quality=75"></div><p align="center"><em>被告王欣慧在超市偷走多个商品。 （示意图／iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F793408b98223061b25a2a6ddefaa96cccd68a341102c61d14a0706c9a9955faf%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>被告王欣慧在超市偷走多个商品。 （示意图／iStock）</em></p>
 
 女子到超市偷商品，先把物品装进自备纸袋，再召来女佣接应并指示对方携货离开，企图瞒天过海，最终被职员识破，判处接受一年强制性治疗。
 
@@ -48,9 +124,9 @@
 
 被告随后通知女佣到场，把纸袋交予对方，吩咐她免付钱直接离开。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/8401382f79fd496ca1dfcfba780f29c2491a5daca0954c577e35187df6b476f2?w=800&ssl=1&quality=75"></div><p align="center"><em>两女午夜逛超市 偷108商品</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F8401382f79fd496ca1dfcfba780f29c2491a5daca0954c577e35187df6b476f2&q=75"></div><p align="center"><em>两女午夜逛超市 偷108商品</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/aded4ba1bca0ae1be72d54a3a17cc1c34a88e8164f0bb1bbced92bf5f6c4c71b?w=800&ssl=1&quality=75"></div><p align="center"><em>涉在多家超市零售店偷窃 11名男女下星期面控</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Faded4ba1bca0ae1be72d54a3a17cc1c34a88e8164f0bb1bbced92bf5f6c4c71b&q=75"></div><p align="center"><em>涉在多家超市零售店偷窃 11名男女下星期面控</em></p>
 
 女佣于上午约11时50分携货离店并带回家。这批失窃商品总值452元8角，包括柿子、草莓、布丁、果汁、酸奶饮料、芝士蛋糕、鳗鱼饭及寿司等，未能取回。
 
@@ -70,7 +146,7 @@
 
 *2026-12-24 15:46｜吴依瑾*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d9da6c92ea7ad8624fcd314c1ae1a38db00e69c8ba5f107c43d252f7d8c3627e?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd9da6c92ea7ad8624fcd314c1ae1a38db00e69c8ba5f107c43d252f7d8c3627e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 60岁男子涉破门行窃，三小时内被捕。 （示意图）
 
@@ -92,7 +168,7 @@
 
 *2026-12-24 15:40｜何家炜*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f58636bb9083a59cc26c959dfa0e364e3c08d123bd9cffc939d8d6bad997b849?w=800&ssl=1&quality=75"></div><p align="center"><em>王家美提供的行车记录仪画面显示，事发时快速公路上车流密集，多辆汽车的车灯和远处闪烁的警灯交织在一起。视频背景录到丈夫当时说了一句“这里有点情况”，紧接着便出现巴士横冲直撞的惊险画面。 （受访者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff58636bb9083a59cc26c959dfa0e364e3c08d123bd9cffc939d8d6bad997b849%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>王家美提供的行车记录仪画面显示，事发时快速公路上车流密集，多辆汽车的车灯和远处闪烁的警灯交织在一起。视频背景录到丈夫当时说了一句“这里有点情况”，紧接着便出现巴士横冲直撞的惊险画面。 （受访者提供）</em></p>
 
 开开心心看完圣诞飘雪，岂料回家途中竟遇惊魂一幕。丈夫开车时察觉后方有异样，千钧一发之际转换车道，一家三口以两秒之差逃过一劫。虽然人车毫发无损，夫妻俩事后惊魂未定，彻夜难眠。
 
@@ -104,9 +180,9 @@
 
 王家美提供的行车记录仪画面显示，事发时快速公路上车流密集，多辆汽车的车灯和远处闪烁的警灯交织在一起。视频背景录到丈夫当时说了一句“这里有点情况”（Something going on here），紧接着便出现巴士横冲直撞的惊险画面。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/7fa5c743ba44bb6193728e0f6bedf57ff148c08da93552224a0a4f10c383a1fa?w=800&ssl=1&quality=75"></div><p align="center"><em>巴士连环撞酿45车损害 受访驾驶员：无妄之灾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F7fa5c743ba44bb6193728e0f6bedf57ff148c08da93552224a0a4f10c383a1fa&q=75"></div><p align="center"><em>巴士连环撞酿45车损害 受访驾驶员：无妄之灾</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fd183750ce06b51621483d13d47ed70c3f1732f8cb9b619b5d9ddca38187e9a1?w=800&ssl=1&quality=75"></div><p align="center"><em>驾巴士一路冲撞45辆车酿21人伤 男子被警方开枪制止后送院不治</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffd183750ce06b51621483d13d47ed70c3f1732f8cb9b619b5d9ddca38187e9a1&q=75"></div><p align="center"><em>驾巴士一路冲撞45辆车酿21人伤 男子被警方开枪制止后送院不治</em></p>
 
 画面中，一辆白色大型巴士出现在车流中，与一辆银白色汽车靠得极近，后方警灯不断闪烁，现场一片混乱。
 
@@ -128,7 +204,7 @@
 
 一家三口虽毫发无伤，夫妻俩当晚却彻夜难眠。王家美反复回看行车记录仪录像，越看越后怕。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/23d498d7257cb2d824dfde204f8d99e504f75b15921be40534fa2ef1b7d7b8f0?w=800&ssl=1&quality=75"></div><p align="center"><em>一家三口虽毫发无伤，夫妻俩当晚却彻夜难眠。王家美反复回看行车记录仪录像，越看越后怕。（受访者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F23d498d7257cb2d824dfde204f8d99e504f75b15921be40534fa2ef1b7d7b8f0&q=75"></div><p align="center"><em>一家三口虽毫发无伤，夫妻俩当晚却彻夜难眠。王家美反复回看行车记录仪录像，越看越后怕。（受访者提供）</em></p>
 
 “回看视频后，我才真正意识到，我们当时距离危险有多近。”
 
@@ -158,7 +234,7 @@
 
 *2026-12-24 15:32｜王佳慧*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/b0b526c6c9f1516b4a43096d3dd99e11ea558ad7472e3f778ea64b27b066084c?w=800&ssl=1&quality=75"></div><p align="center"><em>（左）苏杰去年初加入法律义务办事处成为全职无偿服务律师。（右）苏峇士执业超过44年，生前常免费或低收费替贫穷罪犯打官司。 （徐颖荃摄／档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2Fb0b526c6c9f1516b4a43096d3dd99e11ea558ad7472e3f778ea64b27b066084c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>（左）苏杰去年初加入法律义务办事处成为全职无偿服务律师。（右）苏峇士执业超过44年，生前常免费或低收费替贫穷罪犯打官司。 （徐颖荃摄／档案照片）</em></p>
 
 子承父志！本地知名刑事律师苏峇士独生子成为全职无偿律师，近两年来完成逾70起刑事案件，最难忘助有智力障碍的被告“逃过”牢狱之灾。
 
@@ -170,7 +246,7 @@
 
 他透露，这是父亲重视的领域，而他从小耳濡目染，后来与苏尼尔（Sunil Sudheesan，苏峇士侄儿）和严贤婷（苏峇士女徒弟）共事，这一理念也深耕于心。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/0f950124850c19814e42d5955fa08b0623f272b140922baac06031dee369bead?w=800&ssl=1&quality=75"></div><p align="center"><em>吃59顿霸王餐判监 妇获减刑泪谢律师</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F0f950124850c19814e42d5955fa08b0623f272b140922baac06031dee369bead&q=75"></div><p align="center"><em>吃59顿霸王餐判监 妇获减刑泪谢律师</em></p>
 
 提及最难忘的案件，苏杰说，他去年初接手一起涉及猥亵行为及偷窥指控的案件，直到今年8月才结案。
 
@@ -194,7 +270,7 @@
 
 *2026-12-24 15:17｜邝瑜慧*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3d447006872c3a52d3a641cff31249f4d6730db37cd3f3cbe035776b3dd8a1c5?w=800&ssl=1&quality=75"></div><p align="center"><em>公用事业局不久前展开招标，拟针对武吉知马水道沿线提升防洪韧性与城市融合措施展开可行性研究，探讨在这一带建造蓄洪隧道，或在杜尼安路地底增建有排水功能的蓄洪设施等方案的可行性。这相信是为本地将来可能迎来的极端天气和暴雨未雨绸缪。 （白艳琳摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3d447006872c3a52d3a641cff31249f4d6730db37cd3f3cbe035776b3dd8a1c5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>公用事业局不久前展开招标，拟针对武吉知马水道沿线提升防洪韧性与城市融合措施展开可行性研究，探讨在这一带建造蓄洪隧道，或在杜尼安路地底增建有排水功能的蓄洪设施等方案的可行性。这相信是为本地将来可能迎来的极端天气和暴雨未雨绸缪。 （白艳琳摄）</em></p>
 
 为解决武吉知马一带的长期突发性水患问题， 公用事业局 探讨在这区建造蓄洪隧道、在杜尼安路地底下增建有排水功能的蓄洪设施，以及垫高地面等方案的可行性。
 
@@ -206,9 +282,9 @@
 
 当局要求针对四种防洪措施制定方案和评估，也就是：蓄洪隧道（Detention Tunnel）、水道下方双层蓄洪池、杜尼安路（Dunearn Road）下方带混合式排放系统的蓄洪设施（Detention Structure with Hybrid Discharge System），以及提高地面和道路。当局也欢迎竞标者自行提出其他可行的防洪方案。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3f7be0124e3e826828f22506744fce6c9ff950d9dbc6e64a482c13c568f5e234?w=800&ssl=1&quality=75"></div><p align="center"><em>武吉知马水道上段改善工程完工 排水能力提高30%</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3f7be0124e3e826828f22506744fce6c9ff950d9dbc6e64a482c13c568f5e234&q=75"></div><p align="center"><em>武吉知马水道上段改善工程完工 排水能力提高30%</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5bbd65c51102abb9057c4cbf4e5c813b739e57351dbcd2cdd6280fd163d300ac?w=800&ssl=1&quality=75"></div><p align="center"><em>大士至林厝港海岸线研究完成 拟加高堤坝更换防潮闸</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5bbd65c51102abb9057c4cbf4e5c813b739e57351dbcd2cdd6280fd163d300ac&q=75"></div><p align="center"><em>大士至林厝港海岸线研究完成 拟加高堤坝更换防潮闸</em></p>
 
 以蓄洪隧道为例，根据当局提供的措施构造简图，建在地底的蓄洪隧道，可通过水渠和竖井（drop shaft)连接武吉知马水道。暴雨时水道内多余的雨水可流向地下的蓄洪隧道。隧道附带泵系统，相信在大雨后用于排出积水。
 
@@ -232,7 +308,7 @@
 
 *2026-12-24 15:13｜姚进顺*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d28028fe3a21ebfa804687dc1b2394a49fc4a4472e1d301a6083b5fe018bdc69?w=800&ssl=1&quality=75"></div><p align="center"><em>Piadini Italian Streat须在今年底搬离位于111索美塞的店面，12月30日将是最后营业日。老板娘洪慧蒽表示不舍。 （邬福梁摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd28028fe3a21ebfa804687dc1b2394a49fc4a4472e1d301a6083b5fe018bdc69%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>Piadini Italian Streat须在今年底搬离位于111索美塞的店面，12月30日将是最后营业日。老板娘洪慧蒽表示不舍。 （邬福梁摄）</em></p>
 
 前新航空姐因在意大利执飞时爱上当地夹馅薄饼“皮亚迪纳”（Piadina），特意赴当地拜师学艺，将这道承载数百年乃至上千年历史的街头美食 引进新加坡 。她在111索美塞开店经营近三年，累积了稳定的客群，如今却因为租约到期须在年底前搬离，令她感到无奈与不舍。
 
@@ -242,11 +318,11 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 洪慧蒽说，皮亚迪纳对本地人来说相对陌生，她和团队当时花了一年半才打响知名度，在附近上班族和居民中建立起顾客群。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/49b94cd697b80a6149173b7f4a61c8cfa3694e9dd9b6d086322d77c86426bfed?w=800&ssl=1&quality=75"></div><p align="center"><em>洪慧蒽坚持使用自制饼皮，每份皮亚迪纳都是接单后手工现压现烤，务求还原她在意大利学到的地道风味。（邬福梁摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F49b94cd697b80a6149173b7f4a61c8cfa3694e9dd9b6d086322d77c86426bfed&q=75"></div><p align="center"><em>洪慧蒽坚持使用自制饼皮，每份皮亚迪纳都是接单后手工现压现烤，务求还原她在意大利学到的地道风味。（邬福梁摄）</em></p>
 
 为了保留地道风味，洪慧蒽坚持使用自制的皮亚迪纳饼皮，而且现点现做；每份薄饼接单后才手工现压热烤，外皮焦脆、内里松软，搭配新鲜馅料后才交到食客手里。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/0afeffdfd7bd552303c0b3824136d216e45011bef122d7f96ed523ef747407b5?w=800&ssl=1&quality=75"></div><p align="center"><em>“博主”讨免费试吃不帮宣传还留差评 西餐摊主诉：损失近千元</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F0afeffdfd7bd552303c0b3824136d216e45011bef122d7f96ed523ef747407b5&q=75"></div><p align="center"><em>“博主”讨免费试吃不帮宣传还留差评 西餐摊主诉：损失近千元</em></p>
 
 洪慧蒽的坚持，食客们都看得到。小店也慢慢走出一条属于自己的路，商场邻里如今只要提起意大利薄饼，就会想到洪慧蒽的店。
 
@@ -254,7 +330,7 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 “这里有我们三年的心血，我们希望能尽快找到新落脚处，把这盘生意延续下去。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8a7c26327f08d9c9c8edda48b321b4fe3837328d0e5ad4a44a6c030bbaf140ea?w=800&ssl=1&quality=75"></div><p align="center"><em>刚烤好的皮亚迪纳外脆内软，夹入满满的新鲜馅料，是源自意大利北部、承载千年传统的日常街头美食。（叶晓虹摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8a7c26327f08d9c9c8edda48b321b4fe3837328d0e5ad4a44a6c030bbaf140ea&q=75"></div><p align="center"><em>刚烤好的皮亚迪纳外脆内软，夹入满满的新鲜馅料，是源自意大利北部、承载千年传统的日常街头美食。（叶晓虹摄）</em></p>
 
 洪慧蒽说，12月30日是他们的最后营业日，她希望还没尝过的食客，能在他们结束营业前把握机会前来品尝，并留意他们的 社交媒体@piadini.sg 以了解后续动向。有合适铺位的业主，或有兴趣的投资者与潜在合作伙伴也可与她联系。
 
@@ -268,7 +344,7 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 *2026-12-24 14:30｜冯凯麟*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/75ecbb3e213f0bb0fdc63ee6e1fb8880348785f907b92bf6a87fcf07984e4f59?w=800&ssl=1&quality=75"></div><p align="center"><em>今年12月上半月天气异常炎热，当中10天的平均气温超过35度。 （示意图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F75ecbb3e213f0bb0fdc63ee6e1fb8880348785f907b92bf6a87fcf07984e4f59%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>今年12月上半月天气异常炎热，当中10天的平均气温超过35度。 （示意图）</em></p>
 
 有别于去年的冷飕飕，今年12月上半月异常炎热，当中10天的平均气温超过35度，带动了冷饮和甜品需求，有小贩的销量增加近两成，有者还需准备更多食材。
 
@@ -280,9 +356,9 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 亚历山大村熟食中心一名饮料摊主的冷饮销量也增加约两成，其中以玫瑰露以及酸柑汁最受欢迎。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/97a80a8bcc53c1c62a61410793ccd08eb2612af0aee1e4da71f0b1c806349dfb?w=800&ssl=1&quality=75"></div><p align="center"><em>雨季不凉爽反而酷热！气象署：今年新加坡12月初气温偏高</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F97a80a8bcc53c1c62a61410793ccd08eb2612af0aee1e4da71f0b1c806349dfb&q=75"></div><p align="center"><em>雨季不凉爽反而酷热！气象署：今年新加坡12月初气温偏高</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/992e6a4c85fe4160292c39ec533eff1f3d1f778abd5c7da37651cd60a5617887?w=800&ssl=1&quality=75"></div><p align="center"><em>12月7日单日最高温36.2度 创本地12月新纪录</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F992e6a4c85fe4160292c39ec533eff1f3d1f778abd5c7da37651cd60a5617887&q=75"></div><p align="center"><em>12月7日单日最高温36.2度 创本地12月新纪录</em></p>
 
 大巴窑8巷熟食中心“四季煎蕊”摊主陈俊源则说，12月初天气特别炎热，甜品销量增加约两成，包括煎蕊、龙眼清汤、爱玉龙眼冰和斑斓冰豆花等都相当畅销。“有时雨天时平台点餐的订单有所增加，因此须添购更多食材，以应付需求。”
 
@@ -294,67 +370,101 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 
 ---
-### 半生参与妆艺与国庆庆典 编舞家郑宝顺癌逝
+### 中国七部门推30项措施扶持民企 强化异地执法监督禁以罚增收
 
-*2026-12-24 14:13｜黄于殷*
+*2026-12-24 16:17｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/663c9d6211747c12849daad8831e8301915cf27b27093b07e2707e883d7f4904?w=800&ssl=1&quality=75"></div><p align="center"><em>郑宝顺早年与妻子合跳双人舞。 （受访者提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F291df7bd2b6ac44f15c0c431fb9973883fc9a2ce2e261f81b2b106dfe106471e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国国家发改委等七部门联合推出30项举措，改善民营经济发展环境，加强对违规异地执法的监督。图为2025年1月16日，民众走在上海浦东金融区。 （路透社档案照片）</em></p>
 
-从舞蹈员、编舞师到编导，半生参与妆艺大游行和国庆庆典，本地著名编舞家郑宝顺罹患胰脏癌，星期一（12月21日）逝世，享寿71岁。
+中国国家发改委等七部门联合推出30项举措，改善民营经济发展环境，明确禁止以罚代管、以罚增收，并加强对违规异地执法和趋利性执法司法的专项监督，进一步整治俗称“远洋捕捞”的执法乱象。
 
-《新明日报》报道，郑宝顺于星期一下午约4时在医院逝世，他生前曾加入新加坡国家舞蹈团及人民协会文工团。
+中国国家发改委、最高人民法院、最高人民检察院、司法部、中国人民银行、国家市场监管总局和国家金融监管总局联合发布《关于深入贯彻民营经济促进法实施“法治护航民营经济”行动若干重点举措的通知》。
 
-女儿郑诗敏（40岁，物流管理）星期三（23日）在灵堂受访时说，父亲从70年代开始参与妆艺大游行演出，从舞蹈员到编舞老师，最后担任编导，超过半生都积极投入妆艺大游行和国庆庆典。
+这份落款日期为11月27日的通知，从保障公平竞争、规范涉企执法、保护合法权益、完善投融资支持机制等七个方面，提出30项具体措施。
 
-“从我记事以来，父亲每年上半年都在忙国庆演出，下半年则忙妆艺大游行。”
+在规范涉企执法方面，通知要求健全行政执法监督机制，纠正不当涉企执法行为，避免层层加码，禁止“以罚代管、以罚增收”。
 
-她也说，父亲被诊断患上胰脏癌时，发现已是第三期，但父亲仍积极治疗并持续投身于他所热爱的舞蹈事业，一直工作到最后一刻。
+通知也要求推进违规异地执法和趋利性执法司法专项监督，推广应用监督大数据模型，并加强对刑事诉讼中查封、扣押、冻结等强制措施的适用及涉案财物处置的法律监督。
 
-郑宝顺的朋友兼同事郑喜银也说，郑宝顺作为许多大型舞台的编导，不仅擅长华族舞，也熟悉其他民族的传统舞蹈，甚至对芭蕾和爵士舞也有所涉猎。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1db141afbd3f9e3c7e4ff2c1b4f7a9ad5844d658b7a73eb4a163579a871daa23&q=75"></div><p align="center"><em>中国支持民企发起人工智能和集成电路等国家重大项目</em></p>
 
-“他会负责安排舞者的表演走位、监督舞者如何配合音乐等，还会策划花车的行动路线，有时只要看一眼，就能知道队形出了什么问题。”
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4e4edc4a2b614c08ee84da7703b0313733c593f381935f5feb8ccfd4ee54cfac&q=75"></div><p align="center"><em>湖南邵阳“远洋捕捞”上海老板 被质疑“跨省敲诈”</em></p>
 
-谈及策划表演时面对的挑战，妻子陈秀妮（69岁）透露，丈夫早年以手绘方式编排队形图，如今则必须学习用电脑绘制，必要时也会向儿女求助。
+近年来，随着中国地方财政日益吃紧，一些地方执法部门被指为增加财政收入，跨省抓捕民营企业负责人、查封企业资产或冻结银行账户。这类趋利性异地执法行为，被称为“远洋捕捞”。
 
-“有时候我晚上睡觉，就会听到他在电脑前叹气。他也经常熬夜，一工作就做到早上。”
+中国最高人民检察院办公厅主任李雪慧今年3月解读最高检工作报告时指出，有的办案人员违规异地抓捕，违法查封、扣押、冻结外地企业和个人财物，有的将正常的合同纠纷认定为合同诈骗，以刑事手段干预经济纠纷，甚至为获取经济利益，人为制造案件管辖依据。
 
-完整报道，请翻阅2026年12月24日的《新明日报》。
+七部门此次发布的通知还提出，强化新闻媒体对涉企执法司法不公等问题的“建设性舆论监督”。
 
-標籤：舞蹈、民生民声、妆艺大游行、逝世
+在保障公平竞争方面，通知要求适时调整市场准入负面清单，从制度上破除市场准入壁垒，健全清理和遏制隐性壁垒的长效机制。
+
+通知也提出，将国有企业支持中小民企参与招标投标的情况，纳入国企履行社会责任的考核范围。
+
+在融资方面，通知提出，持续降低民营企业贷款的非利息成本，并结合金融监管要求，适时明确金融借款利率的司法保护上限，稳定金融机构和企业预期。
+
+通知还要求完善民企参与国家重大项目建设长效机制，滚动推介吸引民间投资项目清单；建立民间投资项目问题解决机制，常态化收集并推动解决民企在投资领域反映的具体问题。
+
+中国国家发改委等八部门此前于星期二（12月22日）公布文件，支持民企主动发起人工智能（AI）、集成电路、商业航天等领域的重大项目。符合条件的项目可按程序列为国家重大项目，享有同等政策支持。
+
+標籤：中国、发改委、民营企业、中国经济、财经看点
 
 
 ---
-### 巴士连环撞酿45车损害 受访驾驶员：无妄之灾
+### 解放军四川省军区司令员柳森任省委常委
 
-*2026-12-24 14:11｜黄慧君*
+*2026-12-24 16:03｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao-sm/f0f58539179eba2d8cd7c70d93dcd36f81ca9989d055393494fc27be6ec0eaf3?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F10985a6574b24aba822911a97d8b663534dbac0dcaec0d38bfaefb7c3a101ba9%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
-多名被巴士撞及的汽车驾驶者聚集在路旁等待警方安排。 （取自互联网）
+解放军四川省军区司令员柳森出任中共四川省委常委。 （互联网）
 
-巴士在CTE上“横冲直撞”，多名驾驶者表示无妄之灾，事发过于突然来不及反应，根本无从闪避。
+解放军四川省军区司令员柳森出任中共四川省委常委。
 
-记者赶抵现场后有许多驾驶者站在路边等待警方指示，他们告诉《新明日报》事情发生得太突然，还未来得及反应已经被巴士撞开，非常吓人。
+据中国《四川日报》报道，中共中央批准柳森和四川副省长马正勇任中共四川省委委员、常委。
 
-甚至有驾驶者目睹前方车辆被撞后原地打圈，并示意记者看前方车头已然调转的车辆。现场还有不少车受损，安全气囊弹出，驾驶者已经不在车内，相信已被送往医院治疗。
+公开资料显示，柳森是四川省军区党委副书记、司令员，少将军衔。
 
-其中一名不愿具名的驾驶者指出，他与友人是在沿中央高速公路（CTE）被擦撞后下车，但没办法在那里停留，只能走到天桥底下等待。
+另据《北京日报》报道，北京卫戍区少将司令员杨瑞杰出任中共北京市委常委。
 
-吴先生（36岁，受害驾驶者）指出，这次的事故已经影响到了他的工作，因为被撞击的车是他日常上班开的车，所幸人无大碍。
+標籤：四川、中国政坛人事
 
-驾巴士一路冲撞45辆车酿21人伤 男子被警方开枪制止后送院不治
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fd183750ce06b51621483d13d47ed70c3f1732f8cb9b619b5d9ddca38187e9a1?w=800&ssl=1&quality=75"></div>
+---
+### 黎智英传送院救治 卓荣泰：吁北京与香港正视国际社会关切
 
-驾巴士在快速公路上连撞20多辆车 警朝有精神病史司机开枪
+*2026-12-24 16:02｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/904327b71181f470ab6a9669399020175ef3c9fdefe12c96ab1ae4a87b73b673?w=800&ssl=1&quality=75"></div>
+因违反《香港国安法》等罪名被判监20年的香港壹传媒创办人黎智英，近日传出因病被送入医院救治。台湾行政院长卓荣泰在社媒发文，呼吁北京与香港正视国际社会的关切，公开透明保障黎智英的健康与医疗权益。
 
-“目前我都还处于受到惊吓的状态，明明我只是很平常的开车就突然被撞了，加上司机已经死了，很大可能无法索赔，后续还要花很多钱去维修汽车。”
+卓荣泰星期四（12月24日）在脸书发文称，黎智英日前传出在狱中病重送医的消息，引发国际社会高度关注。英国及其他民主国家、国际人权组织，接连表达对其健康状况的深切忧虑，并呼吁北京与香港尽速释放黎智英。
 
-完整报道，请翻阅2026年12月24日的《新明日报》。
+卓荣泰说，黎智英创办的媒体，曾是香港新闻自由的重要象征，也是香港人追求民主、自由与真相的重要平台。
 
-標籤：车祸、巴士、民生民声、精神病
+卓荣泰称，新闻自由、言论自由，是民主社会的核心价值，不应成为入罪的理由。
+
+卓荣泰进一步说，仅因为坚持理念、为自由发声，就必须承受漫长的牢狱之苦，甚至面临健康与生命的威胁，这不仅令人不舍，更是对普世人权价值的严峻挑战。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F41ce9d9c70c5c5e8c5aefeca6808dfef035be4a11c1160718555476e04f8b97b&q=75"></div><p align="center"><em>英美促港府让黎智英保外就医 学者：可能性低</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9bd9a2684e68270b400d7554d0bfbb5a1cdb336b0aec6ca2ec0a6bf36d9a7bd7&q=75"></div><p align="center"><em>【视频】港媒：黎智英入院 医院附近有警车</em></p>
+
+卓荣泰也说，呼吁北京与香港当局正视国际社会的关切，以人道为优先，公开透明地保障黎智英的健康与医疗权益，并立即释放黎智英，让他不再因言论与理念而失去自由。
+
+卓荣泰还说，台湾将持续与国际民主伙伴站在一起，坚定守护民主、自由与人权。
+
+法新社星期三（23日）引述美国国务院发言人说：“黎智英及其家人已经承受了太多苦难。美国敦促当局给予黎智英先生人道主义假释。”
+
+英国外交部一名发言人也说：“作为我们与中国及香港当局——包括在最高层级——坦诚且建设性接触的一部分，我们持续呼吁立即释放黎智英。”黎智英拥有英国国籍。
+
+中国外交部发言人郭嘉昆星期三在例行记者会上没有正面证实黎智英住院，只说港府一直严格按法律规定确保在囚人员羁押环境安全、人道、合适、健康，并提供适当及时的医疗支持。他强调港府平等对待所有在囚人员，反对外部势力的干预与炒作。
+
+香港网络是在星期一（21日）流传，79岁的黎智英因急性肝衰竭被送入玛丽医院抢救，但未获官方证实。
+
+港府发言人星期二（22日）回应媒体询问时表示，凡涉及个别在囚人士隐私的信息，惩教署“均依法保障，不予透露”。
+
+黎智英2020年因涉嫌违反《香港国安法》被捕，随后被控“串谋勾结外国或者境外势力危害国家安全罪”等三项罪名，于今年2月被判处20年监禁。
+
+標籤：黎智英、卓荣泰、香港国安法
 
 
 ---
@@ -372,9 +482,9 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 他说：“我将接力奋斗，牢记习近平总书记殷殷嘱托，做紧跟核心的坚定‘追随者’、追赶超越的‘排头兵’、造福群众的‘贴心人’、清正廉洁的‘领头人’。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6b2e1965ef24d5ac2a4beb26d6db11a95c2f166b4fe2a924c3d1cbf17139109d?w=800&ssl=1&quality=75"></div><p align="center"><em>中共陕西省委常委李九红出任西安市委书记</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6b2e1965ef24d5ac2a4beb26d6db11a95c2f166b4fe2a924c3d1cbf17139109d&q=75"></div><p align="center"><em>中共陕西省委常委李九红出任西安市委书记</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/337ecea6bf543b39151b30c37fe5336cc332e611d82f6554be26edc94a29137b?w=800&ssl=1&quality=75"></div><p align="center"><em>陕西省副省长李九红任省委常委</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F337ecea6bf543b39151b30c37fe5336cc332e611d82f6554be26edc94a29137b&q=75"></div><p align="center"><em>陕西省副省长李九红任省委常委</em></p>
 
 赵一德在会上指出，此次人事调整是中共中央从陕西和西安改革发展需要出发，经过慎重研究、通盘考虑作出的决定。
 
@@ -396,7 +506,7 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 *2026-12-24 15:16｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4d2b2064db86cdcaef65fba31edd207f25e3105df53adbdb56526660224f244c?w=800&ssl=1&quality=75"></div><p align="center"><em>上海市纪委监委星期三（12月23日）通报，上海地产集团有限公司党委书记、董事长黄永平涉嫌严重违纪违法，正接受上海市纪委监委纪律审查和监察调查。 （互联网）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4d2b2064db86cdcaef65fba31edd207f25e3105df53adbdb56526660224f244c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>上海市纪委监委星期三（12月23日）通报，上海地产集团有限公司党委书记、董事长黄永平涉嫌严重违纪违法，正接受上海市纪委监委纪律审查和监察调查。 （互联网）</em></p>
 
 上海地产集团有限公司党委书记、董事长黄永平在任上被查。此前，他在2021年2月任上海市政府副秘书长，之后在2023年2月转任上海地产集团党委书记、董事长，至此次被查已任职约三年10个月。
 
@@ -408,9 +518,9 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 公开信息显示，今年61岁的黄永平是江苏宿迁人，拥有法学学士学位。他历任上海市住房保障和房屋管理局副局长、党组成员，上海市闸北区委常委、副区长，上海市体育局党委书记、副局长，后任党委书记、局长；2017年9月任上海市住房和城乡建设管理委员会主任，2021年2月任上海市政府副秘书长，2023年2月出任上海地产集团党委书记、董事长。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/94bdece39ab55890797bf5e812fdd596e28dba2dfc3234e52ccfa1698acaac78?w=800&ssl=1&quality=75"></div><p align="center"><em>上海市委要求释放从严治党“越往后越严”信号</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F94bdece39ab55890797bf5e812fdd596e28dba2dfc3234e52ccfa1698acaac78&q=75"></div><p align="center"><em>上海市委要求释放从严治党“越往后越严”信号</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0bad72cf4bf767277f140a312762949c4926f2740f8e2f18e9b5d625dc5e590a?w=800&ssl=1&quality=75"></div><p align="center"><em>张国清调研上海提加快发展集成电路生物医药人工智能三大产业</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0bad72cf4bf767277f140a312762949c4926f2740f8e2f18e9b5d625dc5e590a&q=75"></div><p align="center"><em>张国清调研上海提加快发展集成电路生物医药人工智能三大产业</em></p>
 
 据《中国房地产报》报道，黄永平接掌上海地产集团时，集团仍保持盈利。但最新披露的三季报显示，集团归属母公司所有者的净利润为-4.73亿元，由正转负，负债总额约2837亿元。
 
@@ -442,7 +552,7 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 *2026-12-24 14:45｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fdf4ad17e12fdc888e340abe615463099025970d054a88f6ffcca42ca42bd330?w=800&ssl=1&quality=75"></div><p align="center"><em>中共中央机关报《人民日报》客户端刊文批评部分西方媒体和中国自媒体片面夸大中国经济面临的困难，形容“经济寒冬论”是人为制造的“流感病毒”。图为12月20日拍摄的江苏省淮安市淮阴燃煤发电厂。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffdf4ad17e12fdc888e340abe615463099025970d054a88f6ffcca42ca42bd330%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中共中央机关报《人民日报》客户端刊文批评部分西方媒体和中国自媒体片面夸大中国经济面临的困难，形容“经济寒冬论”是人为制造的“流感病毒”。图为12月20日拍摄的江苏省淮安市淮阴燃煤发电厂。 （法新社）</em></p>
 
 中共中央机关报《人民日报》刊文，批评部分西方媒体和中国自媒体片面夸大中国经济面临的困难，形容所谓的“经济寒冬论”是人为制造的“流感病毒”，意在削弱发展信心和民众对中共和政府的信任。
 
@@ -454,9 +564,9 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 文章写道：“所谓‘经济寒冬论’就是经济舆论场上被某些人故意制造出来的流感病毒，本质上是消解发展信心和预期，我们必须旗帜鲜明予以批驳，警惕其传染性和迷惑性。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2b67489ca51128bd7a24c1c8a30c92d6b824f793ce6a5865ea4832b3738d54d4?w=800&ssl=1&quality=75"></div><p align="center"><em>下午察：习近平在年度经济会议上“加重语气”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2b67489ca51128bd7a24c1c8a30c92d6b824f793ce6a5865ea4832b3738d54d4&q=75"></div><p align="center"><em>下午察：习近平在年度经济会议上“加重语气”</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/527a890824347776138a3c34e1625ee628b62953ab44fe43d28b17f6aa7aa432?w=800&ssl=1&quality=75"></div><p align="center"><em>陈婧：中国经济的老问题和新挑战</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F527a890824347776138a3c34e1625ee628b62953ab44fe43d28b17f6aa7aa432&q=75"></div><p align="center"><em>陈婧：中国经济的老问题和新挑战</em></p>
 
 文章从经济基本面、经济结构和发展韧性三个方面，反驳所谓的“经济寒冬论”。
 
@@ -502,7 +612,7 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 *2026-12-24 14:13｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c29cfb24607e532fce916ea61b349e424d7c488cd3575fa1b3db4d69d38a7603?w=800&ssl=1&quality=75"></div><p align="center"><em>曾搭档主政湖南长沙近三年的重庆市原市长胡衡华（左）和中共浙江省委原书记易炼红，相隔两天被宣布“双开”。两人均被指“私自阅看有严重政治问题的书籍”。 （互联网）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc29cfb24607e532fce916ea61b349e424d7c488cd3575fa1b3db4d69d38a7603%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>曾搭档主政湖南长沙近三年的重庆市原市长胡衡华（左）和中共浙江省委原书记易炼红，相隔两天被宣布“双开”。两人均被指“私自阅看有严重政治问题的书籍”。 （互联网）</em></p>
 
 （北京综合讯）中国媒体人梳理发现，今年以来至少有11名中共官员被通报“私自阅看有严重政治问题的书籍”。他分析，这类书籍可能涉及诋毁党和国家领导人、妄议中共中央大政方针及歪曲中共党史等内容。
 
@@ -514,9 +624,9 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 中共2023年底修订《中国共产党纪律处分条例》时，将原本针对制作、贩卖、传播相关出版物的处分规定，延伸至党员私自阅看、浏览和收听相关资料的行为，情节严重者最高可被撤销党内职务。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c3d45b57c8d98876ca3feceb130aa0b99d06ff0d1e69829361555c764a8a2191?w=800&ssl=1&quality=75"></div><p align="center"><em>胡衡华被双开：搞家族式腐败 私阅严重政治问题书籍</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc3d45b57c8d98876ca3feceb130aa0b99d06ff0d1e69829361555c764a8a2191&q=75"></div><p align="center"><em>胡衡华被双开：搞家族式腐败 私阅严重政治问题书籍</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8cdc6842eb8347bbd32a0000b751bd32459b6462cffb622bef3b5a2e8b424e4c?w=800&ssl=1&quality=75"></div><p align="center"><em>易炼红被双开：贪婪无度肆意敛财 私阅严重政治问题书籍</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8cdc6842eb8347bbd32a0000b751bd32459b6462cffb622bef3b5a2e8b424e4c&q=75"></div><p align="center"><em>易炼红被双开：贪婪无度肆意敛财 私阅严重政治问题书籍</em></p>
 
 褚朝新据条例第50至52条推断，所谓“有严重政治问题”的内容，可能包括坚持资产阶级自由化立场、反对或违背四项基本原则，以及反对、违背或歪曲中共改革开放决策。
 
@@ -546,7 +656,7 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 武警上海总队司令员陈源履新北京卫戍区领导
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f9dd0ca2e8670999c5d7c725bbab330c349811e1a5c4c38fff8633d219d2110c?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff9dd0ca2e8670999c5d7c725bbab330c349811e1a5c4c38fff8633d219d2110c&q=75"></div>
 
 据“广西人大”微信公众号11月发布的消息，广西壮族自治区人大常委会公告称，自治区第十四届人民代表大会代表许永锞、杨瑞杰已调离广西。根据相关法律规定，两人的自治区人大代表资格自行终止。
 
@@ -554,121 +664,107 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 
 ---
-### 上线仅九个月 腾讯版“龙虾”QClaw正式停运
+### 忧中国切断稀土供应　美国制造商加紧寻找替代来源
 
-*2026-12-24 13:34｜联合早报*
+*2026-12-24 16:02｜蔡添成*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cbc1cd46f09192ad7e6afec5efa0a298159427da93d9ce2f0f06bb3f6e7b116d?w=800&ssl=1&quality=75"></div><p align="center"><em>俗称腾讯版“龙虾”的人工智能（AI）助手QClaw，在上线九个多月后，于12月24日零时正式停止运营。图为QClaw官网发布的停运公告。 （QClaw官网）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc13f2ea242e570c9bc515a82f743f0d1a29f44f7e2cb7b268310ef392d86f52d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国政府多年来一直担心稀土供应过度依赖中国，但目前可替代中国的供应来源仍十分有限。 （路透社档案照片）</em></p>
 
-（北京综合讯）随着中国全民“养龙虾”热潮退去，中国科技巨头腾讯旗下人工智能（AI）助手QClaw，上线仅九个多月后正式停止运营。
+（华盛顿综合电） 美国 国会通过收紧 对华先进晶片出口管制的法案 后，美国制造商担心中国可能切断稀土供应，正加紧寻找替代来源，确保生产半导体、智能手机、导弹和电动汽车所需的关键矿产供应不受影响。
 
-综合21世纪经济网和IT之家报道，俗称腾讯版“龙虾”的QClaw星期四（12月24日）零时正式停运。用户仍可在明年3月24日前，下载数据备份。期限届满后，除法律法规要求留存的信息外，平台将删除所有用户数据。
+中国是 全球稀土磁体的主要供应国 。美国星期三（12月23日）宣布，中美同意将原定明年1月10日到期的贸易休战协议延长六个月。不过，《纽约时报》报道，即使在休战期间，美国制造商也难以从中国获得充足的稀土供应。
 
-腾讯今年9月24日宣布，因业务发展调整，QClaw将于12月24日正式停运，并从公告发布之日起停止新用户注册，以及订阅服务的购买与续费。
+华盛顿智库战略与国际研究中心关键矿产安全项目主任巴斯卡兰指出，中美贸易休战期间，美国去年11月至今年9月平均每月仅从中国进口19.3公吨稀土化合物和金属。相比之下，在中国收紧出口管制前的2024年6月至去年3月，美国平均每月进口76.8公吨。
 
-腾讯同时推出数据迁移工具，方便用户将QClaw中的数据转移至旗下另一款AI办公代理WorkBuddy，并向完成迁移的用户提供1000积分补贴。
+巴斯卡兰说：“现实是，中国以外地区的稀土产量根本不足”。
 
-QClaw由腾讯基于开源AI代理OpenClaw开发，今年3月启动内部测试。用户无需具备编程基础，即可通过微信远程操控电脑，完成整理文件、内容创作及软件开发等任务。
+她透露，一些航空航天公司已面临稀土元素钇（yttrium）短缺的问题，开始限量分配这种材料。钇用于制造发动机隔热涂层，防止部件在高温下熔化。中国出口量若无法恢复到以往水平，这些公司可能被迫暂停生产部分产品。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/58cf4be27e718ddeb0640fce2c17b68f1a4238454b176d1e246ff9017d0dc439?w=800&ssl=1&quality=75"></div><p align="center"><em>腾讯版小龙虾QClaw将停止运营</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff2dce04384f0de412d9a823a00c5628fa810e1ad3d74955b36ad96bb74b851b9&q=75"></div><p align="center"><em>中国证实中美贸易休战延至明年7月 晶片管制争端未解</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e161fd7a7d47489657c9ca3772a8f1a6d9fe31403f43a2a4ebf528e51694002c?w=800&ssl=1&quality=75"></div><p align="center"><em>腾讯推出跨应用AI办公平台 在激烈竞争中寻求新增长点</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3e3a56440371d9154a35fab3d8e644e1d44017a71e1db81c5e60e102d6a11c14&q=75"></div><p align="center"><em>中国11月对美稀土磁体出口量升至2025年初以来新高</em></p>
 
-OpenClaw因其红色龙虾标志被中国网民称为“龙虾”，安装和使用这款AI代理也被称为“养龙虾”。
+“业者目前正在动用备用库存。中国若有意让事态升级，局面可能会变得相当棘手。”
 
-今年3月，中国掀起“养龙虾”热潮，腾讯、阿里巴巴、字节跳动等科技巨头纷纷推出相关产品。腾讯当时除了推出在本地电脑运行的QClaw和自主研发的WorkBuddy，也通过旗下云服务Lighthouse，为用户提供在云端部署OpenClaw的服务。
+美国企业正加紧开采和加工稀土，但本土产量仍不足以满足国内需求。
 
-不过，随着腾讯整合旗下AI业务，QClaw团队上线约四个月后便传出调整消息。
+美国稀土企业MP Materials发言人斯劳斯特彻说，与去年春季中国收紧出口管制时相比，美国如今已有更充分的准备应对稀土断供的冲击。“我们当然在尽可能加快进度，但这确实需要时间。”
 
-中国科技媒体雷峰网今年7月报道，腾讯7月20日发布内部组织调整通知，将QClaw产品中心相关业务和部分团队调整至云产品六部，即WorkBuddy所属部门。
+这家公司在得克萨斯州沃斯堡的工厂每年可生产约1000公吨钕铁硼磁体，绝大部分已预留给通用汽车。工厂正在扩建，预计明年投产后，年产能将增加2000公吨，大部分新增产能将用于供应苹果公司。
 
-WorkBuddy是一款涵盖日常办公、代码开发和创意设计等场景的AI办公代理，今年7月推出独立手机应用，也支持用户通过手机远程操控电脑执行任务。
+另一些企业则转向不使用稀土的磁体。本田、斯特兰蒂斯、沃尔沃和三星都已投资研发这类工业磁体的美国企业Niron Magnetics。不过，这家公司在明尼苏达州兴建的工厂预计要到2028年才投产。
 
-標籤：腾讯、人工智能、中国、财经看点
+美国政府多年来一直担心稀土供应过度依赖中国，近年来通过《国防授权法案》，逐步收紧美军采购中国产稀土磁体的限制。
 
+从明年1月1日起，除少数例外，美军采购的钕铁硼磁体和钐钴磁体，从原料开采到成品制造，整个供应链都不得涉及中国等受限制国家。
 
----
-### 巴基斯坦航天员：升空前掌握1000个中文专业术语
+不过，五角大楼过去曾给予业者豁免。由于替代供应来源仍十分有限，许多企业预计今后仍可获得豁免。
 
-*2026-12-24 13:04｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d30265f8aec26b3975e8f0cd78036a8e28ef4f1e7867b92c3df49cba364f0543?w=800&ssl=1&quality=75"></div><p align="center"><em>首名进驻中国空间站的外籍航天员、巴基斯坦人穆罕默德·齐尚·阿里12月23日在北京出席中外记者见面会时透露，为适应中国空间站的全中文操作环境，他在升空前掌握了1000个中文专业术语。 （中新社）</em></p>
-
-首名进驻中国空间站的外籍航天员、巴基斯坦人穆罕默德·齐尚·阿里透露，为适应中国空间站的全中文操作环境，他在升空前掌握了1000个中文专业术语，甚至练就了对这些术语的本能反应。
-
-综合新华社和中评社报道，阿里星期三（12月23日）与中国航天员张志远、黎家盈出席中国国务院新闻办公室在北京举行的中外记者见面会。这是三人返回地球后首次公开亮相。
-
-谈及如何适应中国空间站的中文工作环境，阿里说，语言确实是训练过程中的一大挑战，难点主要在于掌握航天专业术语，而非与中国航天员的日常沟通。
-
-他解释，飞船和空间站涉及进出大气层及近地轨道运行等复杂操作，而每一个开关、软件界面，以及语音播报、警告和注意事项提示，全部都是中文。
-
-为克服语言障碍，乘组成员共同编制了一份专业词汇表，最初收录了操作飞船和空间站所需的100个常用中文专业术语，并以此为基础反复练习。随着训练不断深入，词汇表收录的术语从100个增加至1000个。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/543d650771cd58dbf4744943b2ef4d16eb2774594812dcc6a218cf5b61d8db4a?w=800&ssl=1&quality=75"></div><p align="center"><em>下午察：中巴“铁杆友谊”飞向太空</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/062b6835d43f1b3683b18a9fe39b04f8b15ea00467c74bd9e2a8b5ee07e4a91e?w=800&ssl=1&quality=75"></div><p align="center"><em>【视频】巴基斯坦航天员等三人乘神二十三号顺利返回地球</em></p>
-
-阿里说，正式执行任务前，他已能熟练掌握每一个术语，甚至形成了本能反应。
-
-与此同时，中国航天员也通过同样的方式不断提高英语水平。阿里说，这种相互学习、共同进步的方式贯穿了整个任务过程。
-
-阿里是中国载人航天工程首名外籍航天员，也是首名进入地球轨道的巴基斯坦航天员。他上月25日以载荷专家身份，与中国航天员汤洪波、武毅搭乘神舟二十四号载人飞船升空，进驻中国“天宫”空间站。
-
-在为期五天的飞行任务中，阿里参与中巴合作的蓝藻实验并完成首轮取样，也参与了中国的航天医学实验项目。
-
-他上月30日与张志远、黎家盈搭乘神舟二十三号载人飞船返回地球，完成中外航天员首次短期联合飞行任务。
-
-標籤：巴基斯坦、太空、中国航天、中文
+標籤：美国、中国、稀土
 
 
 ---
-### 中国证实中美贸易休战延至明年7月 晶片管制争端未解
+### 与尹锡悦政教合谋 韩统一教会领袖被判两年多监禁
 
-*2026-12-24 12:36｜联合早报*
+*2026-12-24 16:01｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1f44bc8fb09ac65c8a1f4fa7cb1afa0f7a0b30e739eaa8d516a9b44ce51198e4?w=800&ssl=1&quality=75"></div><p align="center"><em>中美同意将贸易休战期再延长半年，至明年7月10日。图为中国国家主席习近平（左）与美国总统特朗普12月15日出席二十国集团（G20）迈阿密峰会能源议题全体会议时握手交谈。 （法新社）</em></p>
+韩国统一教会会长韩鹤子因与尹锡悦前政府“政教合谋”，被判处两年多监禁，比一审刑期长四个月。
 
-中国商务部证实，中美两国同意将贸易休战期再延长半年，至明年7月10日，并称此举将为世界经济注入更多确定性和稳定性。但随着美国国会通过收紧对华先进晶片出口管制的法案，两国经贸摩擦仍有升温风险。
+韩联社报道，首尔高等法院星期四（12月24日）以违反政治资金法、违反反腐败法和挪用公款等罪名，判处83岁的韩鹤子28个月监禁。
 
-据中国商务部官网星期四（12月24日）消息，在中美元首迈阿密会晤重要共识的战略引领下，双方经贸团队经磋商达成上述共识。
+法院称，韩鹤子等人利用统一教会的财力，借总统选举之机扩大教会影响力，增强自身政治权力，这种行为破坏民主和政教分离等宪法价值观。
 
-双方同意延长双方元首2025年10月釜山会晤所确认的《中美吉隆坡经贸磋商联合安排》相关安排，由2027年1月10日延长至2027年7月10日。
+法院强烈指责韩鹤子作为教会领袖推诿责任、逃避自身过错，并且违反保释条件。
 
-中国商务部说，双方将根据各自国内程序，适时公布落实延期的相关公告。双方将继续通过中美经贸磋商机制保持建设性沟通，共同推动双边经贸关系稳定发展。
+不过，由于韩鹤子似乎已偿还自己挪用的所有教会资金，统一教会也不希望她受惩罚，且她年事已高、无犯罪记录，法院也将这些因素纳入量刑考量。
 
-中国商务部新闻发言人当天另就延期安排发表谈话时说，今年是中美关系“历史性、标志性的一年”。中国国家主席习近平和美国总统特朗普四次会晤，确立了“基于尊重、公平、对等的建设性战略稳定关系新定位”，为双边经贸关系发展指明方向。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2f4bc6519a96ebea5d461fcb9567bab20c16c6c4b37243673c710972a4ae7ac1&q=75"></div><p align="center"><em>韩国前第一夫人金建希贪腐案终审获刑四年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/034369a8d96be4d9f64d02db5886fc77c47e338ac4fbeacc2ab20862eb12af32?w=800&ssl=1&quality=75"></div><p align="center"><em>贝森特：美中贸易休战再延半年 期限至明年7月10日</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3261a8ee1e69fef8879d3573565fc470ab10265b776b341908b62e16f30e4750&q=75"></div><p align="center"><em>涉向尹锡悦阵营献金 韩统一教会总裁一审获刑两年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6b331cac13790b4469c0d767e06f9da6c4d354f5f2c52ec90c96f415285e520c?w=800&ssl=1&quality=75"></div><p align="center"><em>中国批美国以“对等”为名重构以美为中心的贸易网络</em></p>
+韩鹤子涉嫌于2022年向金建希转交奢侈礼品（含名牌手袋及钻石项链），意图讨好金建希丈夫尹锡悦，后者同年当选总统。
 
-发言人指出，此次延期安排符合两国人民期待，将为中美经贸合作与世界经济注入更多确定性和稳定性，也充分证明双方秉持平等、尊重和互惠的精神，通过对话和合作，可建设性管控分歧，找到解决问题的办法。
+韩鹤子也涉嫌与统一教前世界本部长尹某合谋，于2022年1月向最大在野党国民力量党前党鞭权性东提供1亿韩元（约9万2300新元）贿赂，请求尹锡悦政府为教团活动提供支援。
 
-发言人说，中方期待与美方通过中美经贸磋商机制继续保持建设性沟通，共同维护和落实两国元首会晤达成的一系列重要共识，推动双边经贸关系稳定发展。
+標籤：韩国、宗教、韩国总统选举、尹锡悦
 
-美国财政部长贝森特和贸易代表格里尔此前于星期三（12月23日）在社交媒体发表联合声明，宣布美中贸易休战期延长半年，并称此举“可在我们加紧重振关键产业的同时，避免对经济造成不必要的干扰”。
 
-路透社报道，美国总统特朗普星期三在签署一项农业法案时说，将贸易休战期延长半年，有助于“避免局势进一步升级”，同时也允许美国上调部分关税。
+---
+### 在日新加坡商会成立周年 助新企拓日本商机
 
-特朗普和习近平本月14日在二十国集团（G20）迈阿密峰会期间，于美国佛罗里达州海湖庄园举行今年第四次面对面会晤。一名美国官员透露，两国元首当时讨论了延长贸易休战期的事宜。
+*2026-12-24 15:59｜符祝慧*
 
-中美去年4月爆发激烈关税战，双方对彼此商品加征的关税税率一度飙升至三位数，中国对美出口稀土、磁体及其他关键矿产也一度受阻。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2d8ac82fafecf953900847eeec9c39c106a0e62fe2f5a63b69f816d2c9018cd2%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>为庆祝新日建交60周年，新加坡商会11月30日在东京希尔顿酒店主办题为“共织未来”的“SJ60慈善晚宴”。新加坡前副总理黄瑞杰（左三）、日本前外长河野太郎（左四）以及我国驻日本大使王永泉（右二）受邀出席。左二为新加坡商会会长丁国栋。 （新加坡商会提供）</em></p>
 
-两国经贸团队去年10月在马来西亚吉隆坡举行磋商，达成一系列贸易休战安排，随后由习近平和特朗普在釜山会晤时确认。
+新加坡和日本的双边关系在今年建交60周年 之际，提升为“战略伙伴关系”。在此背景下，在日本成立满一周年的新加坡商会SingCham Japan崭露头角，致力将两国日益紧密的关系转化为切实可行的机遇。这一年来，商会汇集了约80家新日企业会员，当中不乏创业人士。
 
-根据当时达成的安排，美方同意将对华加征的芬太尼关税下调10个百分点，并继续暂停实施24%的对等关税一年。中方则同意暂停实施去年10月9日公布的稀土等相关出口管制措施一年。
+商会首任会长、新加坡人丁国栋（36岁）在日本接受《联合早报》采访时说，成立首年所收获的热情与支持，充分体现新日关系的稳固，也反映出双方进一步深化合作的强烈意愿。商会希望为两国企业、创业者及专业人士创造更多发展空间。
 
-上述部分关税和非关税措施原定暂停实施至今年11月10日。中美双方今年9月同意将期限延长两个月至明年1月10日。此次是双方第二度延长贸易休战期，延长期限也从上一次的两个月增至半年。
+目前在 日本 负责云端应用公司Workato亚太区业务的丁国栋认为，在人工智能（AI）等技术领域的带动下，新加坡对日投资有了更大的扩展空间。
 
-尽管贸易休战得以延续，中美围绕先进晶片和关键矿产出口管制的博弈仍在持续。
+“早期，投资日本的大多是房地产公司和餐饮业。如今，我们看到涌现出许多初创企业，尤其是AI等新领域。新日在这方面的互动也日益频繁，像索尼（Sony）就非常活跃，不仅将日本的初创企业引入新加坡，也与新加坡本土初创企业开展合作，将它们带往日本。此外，新加坡国立大学也将该校的技术成果和初创企业推向日本市场。”
 
-路透社星期三报道，北京正考虑在特朗普签署美国国会本周通过的 对华晶片出口管制法案 后，对稀土出口实施更广泛的限制措施，包括全面禁止出口。
+回溯在日本的历程，丁国栋说：“公司派我到日本，要我以打造初创企业的方式带领团队。初期，我一句日语都不会说，参加社交活动时遇到的最大问题就是语言障碍，这也促使我萌生了在日本建立商业社交平台的想法。”
 
-这项法案旨在限制美国向中国出口先进AI晶片及晶片制造设备。 特朗普尚未明确表态是否会签署法案 。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbcbee8763cfad8d1a7df4b815b94c691e9f765714068edbd4d097ba217193f83&q=75"></div><p align="center"><em>卡峇雅与和服展演 庆新日建交60周年</em></p>
 
-一名特朗普政府高级官员告诉路透社，晶片出口管制立法并非此次延长贸易休战期的考量因素。他重申，美方认为，釜山协议涵盖的范围有限，并不涉及出口管制。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F721a500eb9e587e6a35dae25d85239121a3c4e458ae85bf1eb6531e4a9bfcda3&q=75"></div><p align="center"><em>新日深化防务合作 海军联合演习将定期举行</em></p>
 
-標籤：中美关系、中国商务部、中美贸易战
+他相信，商会的活动将帮助新加坡会员跨越语言障碍，与日本企业顺畅沟通；而企业间的人脉拓展，也能架起连接新日商业生态系统的桥梁。
+
+根据日本贸易振兴机构（JETRO）的年度报告，截至2025年末，新加坡对日净投资额达到1.2万亿日元（约96亿新元），在亚洲投资国中居首。数据也显示，在日本的外来直接投资存量中，新加坡占比达12.1%，排名第三，仅次于美国的20.1%和英国的16.5%。
+
+商会成立后备受日本各界重视，顾问委员会成员包括乐天集团（Rakuten Group）董事长兼首席执行官三木谷浩史、日本电气株式会社（NEC）总裁兼首席执行官森田隆之等商界领袖。
+
+新加坡商会于2025年12月26日正式登记，筹备过程获得不少旅日新加坡人的支持，其中包括活跃于日本商界的新加坡人，房地产投资基金公司Patience Capital总裁曾剑𬀩（59岁）便是其中之一。
+
+他受访时说：“过去，新加坡对日投资的主力军是大型政府关联企业，如新加坡政府投资公司（GIC）等。近年来，越来越多新加坡公司赴日寻求发展。我们的商业平台在拓展商机的同时，也能为在日新加坡学生提供与我国企业交流的机会。”
+
+为庆祝新日建交60周年，新加坡商会11月30日在东京希尔顿酒店主办题为“共织未来”的“SJ60慈善晚宴”。新加坡前副总理黄瑞杰、日本前外长河野太郎以及我国驻日大使王永泉受邀出席。
+
+当晚的义卖会上，享誉国际的新加坡陶艺大师伊斯干达·贾里捐出陶瓷作品拍卖。据商会公布，活动筹得的善款总额为960万日元，将捐赠给日本熊本县地震灾区，帮助当地一家妇女组织和儿童福祉机构。
+
+標籤：日本、新日关系、AI、投资、企业、赈灾
 
 
 ---
@@ -678,7 +774,7 @@ WorkBuddy是一款涵盖日常办公、代码开发和创意设计等场景的AI
 
 美国各地星期三（12月23日）遭冬季风暴侵袭，大雪、暴雨与狂风扰乱了数百万人的假日出行计划，恶劣的天气状况预计将持续至圣诞节。气象专家预计，这场风暴将给明尼苏达州和威斯康星州部分地区带来高达46厘米的降雪。图为明尼苏达州圣保罗市星期三大雪纷飞，行人穿着厚重的冬衣，等候过马路。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/67a96752256f09a6340ded4d43746947dd255521812080bc09b0cb9ee15a0c59?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F67a96752256f09a6340ded4d43746947dd255521812080bc09b0cb9ee15a0c59%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 各地星期三（12月23日）遭冬季风暴侵袭，大雪、暴雨与狂风扰乱了数百万人的假日出行计划，恶劣的天气状况预计将持续至圣诞节。气象专家预计，这场风暴将给明尼苏达州和威斯康星州部分地区带来高达46厘米的降雪。图为明尼苏达州圣保罗市星期三大雪纷飞，行人穿着厚重的冬衣，等候过马路。
 
@@ -694,7 +790,7 @@ WorkBuddy是一款涵盖日常办公、代码开发和创意设计等场景的AI
 
 *2026-12-24 15:50｜冯嘉年*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/346f45060c0af4e2b17af07d0929ddd439fb44e9125ffb4245e74d09828408d8?w=800&ssl=1&quality=75"></div><p align="center"><em>中港台交易所监管文件显示，中国企业过去三年至少买进总值5亿美元未经许可不得对华销售的英伟达晶片，涉及的晶片从较早的A100到从未获美国政府批准对华出口的Blackwell Ultra B300不等。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F346f45060c0af4e2b17af07d0929ddd439fb44e9125ffb4245e74d09828408d8%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中港台交易所监管文件显示，中国企业过去三年至少买进总值5亿美元未经许可不得对华销售的英伟达晶片，涉及的晶片从较早的A100到从未获美国政府批准对华出口的Blackwell Ultra B300不等。 （路透社）</em></p>
 
 （洛杉矶讯）美国哥伦比亚广播公司新闻审阅中港台证券交易所的大量监管文件发现，中国企业过去三年至少买进5亿美元（约6亿5000万新元）未经许可不得对华销售的英伟达晶片，当中许多交易的受益方是有中国政府背景的企业，一些还与中国军方有关联。
 
@@ -730,7 +826,7 @@ WorkBuddy是一款涵盖日常办公、代码开发和创意设计等场景的AI
 
 *2026-12-24 15:01｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dc2e6340e4dccbb2206d9453a10e049b63428892506dd5f037526b4233a3070a?w=800&ssl=1&quality=75"></div><p align="center"><em>12月16日，新西兰军机抵达汤加富阿阿莫图国际机场，工作人员卸下援助物资。新西兰运去的物资包括储水容器、防水布和卫生用品包等。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdc2e6340e4dccbb2206d9453a10e049b63428892506dd5f037526b4233a3070a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月16日，新西兰军机抵达汤加富阿阿莫图国际机场，工作人员卸下援助物资。新西兰运去的物资包括储水容器、防水布和卫生用品包等。 （路透社）</em></p>
 
 （惠灵顿路透电） 厄尔尼诺现象 在太平洋岛国引发的旱情不断恶化，造成农作物受损、矿产出口受阻，迫使各国政府对外求助，国际社会也纷纷伸出援手。
 
@@ -742,9 +838,9 @@ WorkBuddy是一款涵盖日常办公、代码开发和创意设计等场景的AI
 
 此外，美国和中国等国也响应求助呼声，提供食水与财政援助。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/abe18074d9fb510ac5edabd8b0839a7aaf6f41e5b7ed9def0cd6d97f39381bee?w=800&ssl=1&quality=70"></div><p align="center"><em>超级厄尔尼诺肆虐南美 强降雨恐再掀洪灾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fabe18074d9fb510ac5edabd8b0839a7aaf6f41e5b7ed9def0cd6d97f39381bee&q=60"></div><p align="center"><em>超级厄尔尼诺肆虐南美 强降雨恐再掀洪灾</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/387aaecd376eccf072d702de1763c374e94bfb67e262e8daeef9e8ca5506e8e1?w=800&ssl=1&quality=75"></div><p align="center"><em>有记录以来最强厄尔尼诺料明年1月达峰</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F387aaecd376eccf072d702de1763c374e94bfb67e262e8daeef9e8ca5506e8e1&q=75"></div><p align="center"><em>有记录以来最强厄尔尼诺料明年1月达峰</em></p>
 
 世界气象组织早前指出，这一轮厄尔尼诺现象是自1950年有现代记录以来最强的一次。对许多家庭高度依赖农耕和捕鱼的太平洋地区而言，这种极端气候带来的冲击尤为严峻。
 
@@ -760,7 +856,7 @@ WorkBuddy是一款涵盖日常办公、代码开发和创意设计等场景的AI
 
 *2026-12-24 15:00｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b9d9cb8b83b450b6161c86aed241aa128e9d64dcbb092c4b3a980b92efc81211?w=800&ssl=1&quality=75"></div><p align="center"><em>黎巴嫩政府试图解除真主党武装，引起真主党支持者群起抗议，示威者星期三烧毁首都贝鲁特市中心的一棵巨型圣诞树，图为事发后士兵在圣诞树旁戒备。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb9d9cb8b83b450b6161c86aed241aa128e9d64dcbb092c4b3a980b92efc81211%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>黎巴嫩政府试图解除真主党武装，引起真主党支持者群起抗议，示威者星期三烧毁首都贝鲁特市中心的一棵巨型圣诞树，图为事发后士兵在圣诞树旁戒备。 （法新社）</em></p>
 
 （迪拜路透电）2027年即将来临之际，全球仍有多场战争悬而未决、现有停火协议也岌岌可危，这表明无论是美国、以色列或俄罗斯，都无力把军事主导地位转化为持久的政治成果。
 
@@ -772,9 +868,9 @@ WorkBuddy是一款涵盖日常办公、代码开发和创意设计等场景的AI
 
 美国中东研究所伊朗问题专家瓦坦卡预测，2027年美国最多只能与伊朗达成临时共识，以缓解伊朗的压力及恢复霍尔木兹海峡航运。考虑到特朗普的行事风格，加上他击毙了伊朗原最高领袖哈梅内伊，美伊不太可能在他任内达成遏制伊朗核计划的全面协议。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/36ea7e3d0f1fcdfa5eafb9d4d800c5503ea483207ed5e426d882d726b33ca787?w=800&ssl=1&quality=75"></div><p align="center"><em>俄乌开启首轮48小时停火</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F36ea7e3d0f1fcdfa5eafb9d4d800c5503ea483207ed5e426d882d726b33ca787&q=75"></div><p align="center"><em>俄乌开启首轮48小时停火</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/08e8a4e44ef388a88ef3c73e4d0b2deaf1addd2cee1575f91bede497a0a648c7?w=800&ssl=1&quality=75"></div><p align="center"><em>以色列新总理首晤特朗普 伊朗核问题成焦点</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F08e8a4e44ef388a88ef3c73e4d0b2deaf1addd2cee1575f91bede497a0a648c7&q=75"></div><p align="center"><em>以色列新总理首晤特朗普 伊朗核问题成焦点</em></p>
 
 伊朗局势对美国波斯湾盟友来说也至关重要。战事导致能源基础设施受损、贸易航线受阻，破坏了这些国家经济策略依赖的地区稳定。
 
@@ -800,7 +896,7 @@ WorkBuddy是一款涵盖日常办公、代码开发和创意设计等场景的AI
 
 *2026-12-24 14:17｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/20083e5146fcb6dcdbd8faf2ac95f1d3282cbc5474336a8cc462d525db0074e9?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯媒体星期三透露，诺瓦泰克（图）已锁定新合同，自明年起把原本面向欧洲的货源转向其他买家，其中以中国为主。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F20083e5146fcb6dcdbd8faf2ac95f1d3282cbc5474336a8cc462d525db0074e9%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>俄罗斯媒体星期三透露，诺瓦泰克（图）已锁定新合同，自明年起把原本面向欧洲的货源转向其他买家，其中以中国为主。 （路透社档案照片）</em></p>
 
 美国驻比利时大使怀特说，美国计划在未来13年向欧洲出口价值450亿美元（约600亿新元）的液化天然气。
 
@@ -812,7 +908,7 @@ WorkBuddy是一款涵盖日常办公、代码开发和创意设计等场景的AI
 
 怀特受访时直言，禁令落地后将出现巨大供应缺口，“美国实际上会填补其中99.9%”。他称，按保守估算，将有450亿美元美国液化天然气先流入比利时，部分留存本地，其余再分销至欧洲其他国家。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ad74bebc05d93d796f5acb151588a7ff860428e6c729d8759342fa773392121d?w=800&ssl=1&quality=75"></div><p align="center"><em>未来13年对欧供气 美拟替代俄气填补缺口</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fad74bebc05d93d796f5acb151588a7ff860428e6c729d8759342fa773392121d&q=75"></div><p align="center"><em>未来13年对欧供气 美拟替代俄气填补缺口</em></p>
 
 去年，作为欧盟摆脱对俄罗斯能源供应努力的一部分，欧盟曾在与美国总统特朗普达成的贸易协议中，承诺采购7500亿美元美国能源。
 
@@ -826,7 +922,7 @@ WorkBuddy是一款涵盖日常办公、代码开发和创意设计等场景的AI
 
 *2026-12-24 12:49｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e0c03366632698382900acf0a7a5e39f15d2684f53933ca85d000a92e5db9c9f?w=800&ssl=1&quality=70"></div><p align="center"><em>秘鲁普诺地区圣加万星期三发生致命泥石流，图为救援人员与志愿者清理瓦砾。厄尔尼诺相关降雨引发的这场灾害已致54死、60人失踪。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe0c03366632698382900acf0a7a5e39f15d2684f53933ca85d000a92e5db9c9f%3Fo%3Dzbimg%26oloc%3Dse&q=60"></div><p align="center"><em>秘鲁普诺地区圣加万星期三发生致命泥石流，图为救援人员与志愿者清理瓦砾。厄尔尼诺相关降雨引发的这场灾害已致54死、60人失踪。 （法新社）</em></p>
 
 受异常强劲的 厄尔尼诺现象 影响，南美多国近期遭遇暴雨、洪灾与山体滑坡重创。世界气象组织周二发布报告警告，2027年前三个月南美东部降雨量或高于正常水平，饱和土壤与暴涨河道恐进一步推高洪灾风险。
 
@@ -838,7 +934,7 @@ WorkBuddy是一款涵盖日常办公、代码开发和创意设计等场景的AI
 
 世界气象组织秘书长绍罗指出，此次“超级厄尔尼诺”预计明年1月达峰，海表温度峰值或较均值高出约3.7摄氏度，对经济与民生的冲击将长期延续。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/387aaecd376eccf072d702de1763c374e94bfb67e262e8daeef9e8ca5506e8e1?w=800&ssl=1&quality=75"></div><p align="center"><em>有记录以来最强厄尔尼诺料明年1月达峰</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F387aaecd376eccf072d702de1763c374e94bfb67e262e8daeef9e8ca5506e8e1&q=75"></div><p align="center"><em>有记录以来最强厄尔尼诺料明年1月达峰</em></p>
 
 標籤：厄尔尼诺现象、南美洲
 
@@ -848,7 +944,7 @@ WorkBuddy是一款涵盖日常办公、代码开发和创意设计等场景的AI
 
 *2026-12-24 11:54｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0b1626ad46f1fb9123965b2a0cd08a3860050141041cd1bbda05e53c07a1ebe1?w=800&ssl=1&quality=75"></div><p align="center"><em>欧洲监管机构呼吁民众在家中留存适量现钞，以备断电、断网或网攻等不时之需。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0b1626ad46f1fb9123965b2a0cd08a3860050141041cd1bbda05e53c07a1ebe1%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>欧洲监管机构呼吁民众在家中留存适量现钞，以备断电、断网或网攻等不时之需。 （路透社档案照片）</em></p>
 
 银行卡、移动支付与加密货币的普及，让现金在日常生活中的地位多年来持续下滑。不过，在断电、断网与 网攻风险 交织下，欧洲监管机构近来再度呼吁民众在家中保留适量现钞，以备不时之需。
 
@@ -860,9 +956,9 @@ WorkBuddy是一款涵盖日常办公、代码开发和创意设计等场景的AI
 
 据欧洲央行引述，奥地利、荷兰和芬兰当局建议每人保留约70至100欧元（约97至139新元），或足以应付三天基本开销的金额。英国首相伯纳姆近期受访时也认为，民众可备数十至数百英镑。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4daf3a7c2af1c005f5646fefaae093cbb5c310cc9b58aaf98dbb33ac7b261b55?w=800&ssl=1&quality=75"></div><p align="center"><em>AI加速网攻 微软促让网安人员以低成本优先用AI工具</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4daf3a7c2af1c005f5646fefaae093cbb5c310cc9b58aaf98dbb33ac7b261b55&q=75"></div><p align="center"><em>AI加速网攻 微软促让网安人员以低成本优先用AI工具</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a4ee87c1809ea6ef1c4cd8d36a5c185528961ff80ddee8484c110ae4c1bae4f2?w=800&ssl=1&quality=75"></div><p align="center"><em>西班牙国营铁路公司遭网攻 客户个资外泄</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa4ee87c1809ea6ef1c4cd8d36a5c185528961ff80ddee8484c110ae4c1bae4f2&q=75"></div><p align="center"><em>西班牙国营铁路公司遭网攻 客户个资外泄</em></p>
 
 不过，欧盟各国现金使用习惯悬殊，欧洲央行上月数据显示，荷兰仅18%的交易使用现金，斯洛文尼亚却高达58%。
 
@@ -870,77 +966,23 @@ WorkBuddy是一款涵盖日常办公、代码开发和创意设计等场景的AI
 
 
 ---
-### 里约热内卢将征旅游税 住一晚多付约4.6新元
+### 五旧制EC项目2027年料掀购买热潮 尺价可见1950元
 
-*2026-12-24 11:32｜联合早报*
+*2026-12-24 16:06｜罗美琪*
 
-巴西著名旅游城市里约热内卢星期三（12月23日）宣布将征收旅游税，加入全球越来越多向游客收取附加费的城市行列。
+新EC每平方英尺平均价在2025年突破1700元之后，2026年再冲破每平方英尺1900元。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0bd8f279e30768880089fd08c05cf214afdd81d969fd69be54523d06dc4fa8d7?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb6018289a19e1483ab297dfd019c297885e7eb40471e19f44fb253cea6f339bf%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
-里约热内卢将征旅游税，图为萨拉集市街头人流如织。 （法新社档案照片）
+2027年将有五个在旧EC制度下推出的项目。率先推出的是兀兰17通道项目丰木嘉园（Wynwood Grand）。 （城市发展提供构想图）
 
-著名旅游城市里约热内卢星期三（12月23日）宣布将征收旅游税，加入全球越来越多向游客收取附加费的城市行列。
+五个还不受新条例影响的执行共管公寓（EC）将在2027年推出，由于它们仍享更短的五年最低居住年限和延迟付款计划，预计会受到买家追捧。
 
-根据相关规定，外国游客每晚需缴纳20雷亚尔（约4.76新元），巴西居民无论国籍均按半价缴纳，具体豁免与外州居民适用细则以官方公布为准。该税费仅适用于住宿的前七天，将由酒店及短租平台代收。
+分析师因此相信，EC价格将在2027年保持坚挺，平均尺价有望达到1850元至1950元。
 
-市议会此前批准提案时说，所得资金主要用于清理和维护里约海滩及相关旅游基础设施。官方预计，新规每年可带来约9000万美元（约1亿1695万新元）收入。
+合登（Huttons）数据分析的数据显示，2026年推出的EC单位共1320个，而新EC的每平方英尺平均价在2025年突破1700元之后，2026年再冲破每平方英尺1900元。
 
-数据显示，今年1月至11月，里约热内卢共接待约1070万名游客，同比增长7.8%，旅游热度持续攀升。在客流走高的背景下，当地希望借此缓解海滩维护与旅游基础设施等支出压力，并与全球多城征收住宿附加费的趋势接轨。
-
-標籤：巴西、里约热内卢、旅游税、游客、海滩
-
-
----
-### 伊朗首开先例 向女性发电单车驾照
-
-*2026-12-24 10:39｜联合早报*
-
-伊朗首次向女性发出电单车驾照，在女性自由长期受限的背景下被视为局部松动，但车型限制、着装规范与政坛争议也随之浮现。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fe11c068afa057d5d74fc04de78b7ef1e84b65e85a16487037debedce6a55ecc?w=800&ssl=1&quality=75"></div>
-
-伊朗日前首次向女性发出电单车驾照。图为12月6日，伊朗首位取得电单车驾照的女骑士拉赫马蒂（Marzieh Rahmati）在德黑兰街头骑行。 （路透社档案照片）
-
-首次向女性发出电单车驾照，在女性自由长期受限的背景下被视为局部松动，但车型限制、着装规范与政坛争议也随之浮现。
-
-新驾照针对的是排量70立方厘米的小型引擎车款，意味着女性多半只能驾驶踏板式电单车，与较大排量的两轮车仍有差距。
-
-伊朗此前未明文禁骑，但无照使女性在发生车祸时难获保险理赔，责任归属也易生纠纷。伊朗交警部门称，发照旨在提升道路安全。
-
-冲突与制裁推高油价，开车成本飙升，促使越来越多女性改骑电单车代步。部分官员认为，当局应先顾经济与战局，而非紧盯女性。
-
-警方则重申骑行须遵守头巾规定。保守派议员将发照比作“卖淫合法化”，遭议长加利巴夫在X平台斥为散播仇恨。
-
-伊朗正式允女性考取电单车驾照 规定须戴头巾且排量受限
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cf12d8955c5debe2f2b1c24cd5c3a9192f2ea73df26b5e893e0b87be181427cf?w=800&ssl=1&quality=75"></div>
-
-民众对此多表欢迎。德黑兰居民曼达纳买车一年却无法独自骑行，如今有望减少对丈夫接送的依赖。首位参加国际赛事的伊朗女车手内马托拉希则说，这项权利是女性自己争取来的。
-
-標籤：伊朗、女性、电单车、油价、保险
-
-
----
-### 世卫：现有冠病疫苗仍有效 促高危群勿等新苗
-
-*2026-12-24 10:14｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b173ad143a907767e41e658e8b9c924ce44c8995e4061f12db8b56c59ab887b8?w=800&ssl=1&quality=75"></div>
-
-世卫组织说，现有冠病疫苗对重症和死亡仍具良好保护力，高危群体不宜延误接种。 （路透社档案照片）
-
-世界卫生组织说，现有冠病疫苗对预防重症和死亡仍具良好保护力，呼吁各国为最高危群体安排常规接种，切勿因等待抗原成分更新的疫苗而延误接种。
-
-世卫冠病疫苗成分技术咨询小组结束12月半年例会后，世卫组织星期三（12月23日）发表声明说，已获批或获许可的疫苗，对包括当前流行变异株引发的重症和死亡在内，仍能提供高水平防护。
-
-声明指出，接种冠病疫苗对降低重症与死亡风险依然重要，对重症高风险群体尤甚。在流行趋势方面，欧洲和美洲部分国家的PJ.2.1变异株占比上升，检测阳性率升高、住院人数增加，废水监测也检出病毒。
-
-世卫说，冠病在2026年持续在全球传播，仍会引发重症、俗称“长冠病”的冠病后遗症及死亡，但今年各区域检测阳性率均低于往年同期。
-
-声明也说，全球尚未形成稳定的冠病活动季节性规律。
-
-標籤：世界卫生组织、冠病疫苗、接种、健康、冠状病毒
+標籤：房地产、非有地私宅、执行共管公寓、价格
 
 
 ---
@@ -948,7 +990,7 @@ WorkBuddy是一款涵盖日常办公、代码开发和创意设计等场景的AI
 
 *2026-12-24 15:56｜罗美琪*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d11bf86bb3db3cfbafe6dd875095aecc36ac7883b2aba34e9eab6e70637f9643?w=800&ssl=1&quality=75"></div><p align="center"><em>今年前九个月，本地新开零售店数量多于倒闭的零售店，因此空置的空间很快被填补。全岛黄金地段零售空间的平均总租金，第三季环比增长0.7%至每月每平方英尺29.2元。 （吴先邦摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd11bf86bb3db3cfbafe6dd875095aecc36ac7883b2aba34e9eab6e70637f9643%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>今年前九个月，本地新开零售店数量多于倒闭的零售店，因此空置的空间很快被填补。全岛黄金地段零售空间的平均总租金，第三季环比增长0.7%至每月每平方英尺29.2元。 （吴先邦摄）</em></p>
 
 尽管多家知名零售店和餐饮店缩减新加坡门店规模，但今年前九个月，新加坡 零售 店数量净增2588家，速度远超去年同期。分析师对今年末季零售房地产表现感到审慎乐观，认为需求将集中来自在线上难以复制的零售服务。
 
@@ -960,13 +1002,13 @@ WorkBuddy是一款涵盖日常办公、代码开发和创意设计等场景的AI
 
 莱坊零售物业部董事庄凡凡说：“每有一家店铺关门，就有更多商店和餐馆开业，迅速取代关闭的店铺填补空置的空间。这个情况在热门的购物中心更为显著。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e062093490120f9d2795d26ce4c6e710ec203d11c56bcd99d9c22fac181e1bc7?w=800&ssl=1&quality=75"></div><p align="center"><em>受益于续租需求偏好 11月非有地私宅租金环比涨0.2%</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe062093490120f9d2795d26ce4c6e710ec203d11c56bcd99d9c22fac181e1bc7&q=75"></div><p align="center"><em>受益于续租需求偏好 11月非有地私宅租金环比涨0.2%</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ad0f61057f4b6d729b668e8b6a2e7d9ff4ce48564aaefac1dab16a8bd5063f30?w=800&ssl=1&quality=75"></div><p align="center"><em>乌节路列全球第13贵购物街 租金年涨2%</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fad0f61057f4b6d729b668e8b6a2e7d9ff4ce48564aaefac1dab16a8bd5063f30&q=75"></div><p align="center"><em>乌节路列全球第13贵购物街 租金年涨2%</em></p>
 
 这一点可从Cotton On退出Nex商场后，毗邻的日本时尚品牌优衣库（Uniqlo）接过空间扩大门店规模中得到印证。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c18198a031e2c91ce3963d770fa4a3eab212ee65a25e92baff69b942d292514b?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc18198a031e2c91ce3963d770fa4a3eab212ee65a25e92baff69b942d292514b&q=75"></div>
 
 空置空间得以快速填补，也对 租金 产生积极影响。全岛黄金地段零售空间的平均总租金在第三季环比增长0.7%至每月每平方英尺29.2元，相对去年同期的增幅是更显著的2.7%。其中，市区边缘的零售租金，环比与同比涨幅分别为0.9%和4.3%，最为显著。
 
@@ -988,7 +1030,7 @@ WorkBuddy是一款涵盖日常办公、代码开发和创意设计等场景的AI
 
 *2026-12-24 15:42｜王阳发*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d1f1f58ade4bff913ad4cd5531465bbe2572c87817c903f5e7d33517d4d8bd74?w=800&ssl=1&quality=75"></div><p align="center"><em>SUTL企业经营的圣淘沙游艇码头（ONE°15 Marina Sentosa Cove），与MKB属于直接竞争对手，因此寻求竞消委批准这个收购。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd1f1f58ade4bff913ad4cd5531465bbe2572c87817c903f5e7d33517d4d8bd74%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>SUTL企业经营的圣淘沙游艇码头（ONE°15 Marina Sentosa Cove），与MKB属于直接竞争对手，因此寻求竞消委批准这个收购。 （档案照片）</em></p>
 
 SUTL企业（SUTL Enterprise）星期四（12月24日）行使买入选择权，支付了 收购 岌巴湾滨海俱乐部（Marina at Keppel Bay，下称MKB）所需的10%定金。
 
@@ -1000,7 +1042,7 @@ SUTL企业（SUTL Enterprise）星期四（12月24日）行使买入选择权，
 
 公司去年通过独资子公司ONE15 Marina KB，与卖方Keppel Bay私人有限公司签订这个拟议收购的买入与卖出选择权协议（Put and Call Option Agreement）。ONE15 Marina KB如今行使了买入选择权。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b50762143ae0beb8889b1388326300bf09f0f3f5eaa3ad3d6a2bb19cd88bef09?w=800&ssl=1&quality=75"></div><p align="center"><em>竞消委有条件批准SUTL收购岌巴湾滨海俱乐部</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb50762143ae0beb8889b1388326300bf09f0f3f5eaa3ad3d6a2bb19cd88bef09&q=75"></div><p align="center"><em>竞消委有条件批准SUTL收购岌巴湾滨海俱乐部</em></p>
 
 竞消委针对这个拟议收购已进行 两个阶段的审查 。它在2月27日展开第一阶段审查，并在审查过后于4月27日向有关各方提出它关注的竞争问题。随着有关各方提交相关文件，它在7月14日展开第二阶段审查。
 
@@ -1018,7 +1060,7 @@ SUTL企业星期四股价上涨3.41%，闭市报0.91元。
 
 *2026-12-24 15:30｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1a4fc66636f140438e37171608a32d69b30ca09e1fb929faf21dde1a4ebf96f7?w=800&ssl=1&quality=75"></div><p align="center"><em>据彭博社报道，在Deribit上，约占比特币未平仓期权41%的合约将于纽约时间星期五（12月25日）凌晨3时到期。 （彭博社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1a4fc66636f140438e37171608a32d69b30ca09e1fb929faf21dde1a4ebf96f7%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>据彭博社报道，在Deribit上，约占比特币未平仓期权41%的合约将于纽约时间星期五（12月25日）凌晨3时到期。 （彭博社）</em></p>
 
 比特币 交易员正为这个动荡年份的最后一轮剧烈波动做准备，在市场流动性稀薄之际，约90亿美元（约117亿新元）的期权将在圣诞节当天到期。
 
@@ -1030,7 +1072,7 @@ SUTL企业星期四股价上涨3.41%，闭市报0.91元。
 
 在可能交投清淡的假日期间来临之际，几乎没有证据显示整体需求有所回升。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/20befa86e286c4190c4acecd412a5abc26265bb60bd9cf89dd4d1e87c8c63060?w=800&ssl=1&quality=75"></div><p align="center"><em>Anthropic研究应对量子计算威胁 比特币一度大涨逾7%</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F20befa86e286c4190c4acecd412a5abc26265bb60bd9cf89dd4d1e87c8c63060&q=75"></div><p align="center"><em>Anthropic研究应对量子计算威胁 比特币一度大涨逾7%</em></p>
 
 AMINA Bank衍生品交易主管乔贝利奇（Andreja Cobeljic）说：“美国股市在圣诞节当天休市，但加密货币交易场所并不休市。这就造成了一个窗口期：与ETF相关的资金流动和部分机构对冲机制暂停运转，而基础市场仍在交易。”
 
@@ -1050,7 +1092,7 @@ AMINA Bank衍生品交易主管乔贝利奇（Andreja Cobeljic）说：“美国
 
 富旺朝控股今年第三季在俄罗斯、中亚等主要市场的营收增长均有所放缓。其中俄罗斯的营收同比增长2%，低于上半年，这是因为美元走强导致汇兑损失；中亚营收则同比上涨13%，低于第二季的31%，这归咎于高基数效应，以及中东局势持续紧张扰乱分销业务。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ac454b21dc9432be223537804ae6c437c4bda5216be3f53d48ebaeec79911e88?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fac454b21dc9432be223537804ae6c437c4bda5216be3f53d48ebaeec79911e88%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 富旺朝控股（Food Empire Holdings）
 
@@ -1072,7 +1114,7 @@ AMINA Bank衍生品交易主管乔贝利奇（Andreja Cobeljic）说：“美国
 
 *2026-12-24 15:26｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/710086b9ef47a5c2b9901aa2cbbf88c625e815335adcb29063fc3579d0c959dd?w=800&ssl=1&quality=75"></div><p align="center"><em>报道称，两人的离婚法律纠纷始于2017年，崔泰源（图）在2015年公开承认了自己有婚外情，并坦言他与婚外情对象育有一子。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F710086b9ef47a5c2b9901aa2cbbf88c625e815335adcb29063fc3579d0c959dd%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>报道称，两人的离婚法律纠纷始于2017年，崔泰源（图）在2015年公开承认了自己有婚外情，并坦言他与婚外情对象育有一子。 （法新社）</em></p>
 
 韩国半导体巨头SK海力士背后掌门人崔泰源的“世纪离婚案”终于落幕，当地最高法院裁定他须向前妻支付7亿零600万美元（约9亿1600万新元）的离婚财产分割款，成为韩国历史上最昂贵的名流离婚案之一。
 
@@ -1084,9 +1126,9 @@ AMINA Bank衍生品交易主管乔贝利奇（Andreja Cobeljic）说：“美国
 
 报道称，两人的离婚法律纠纷始于2017年，崔泰源在2015年公开承认了自己有婚外情，并坦言他与婚外情对象育有一子。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bcea1f02de97f46789d9d04593254f579b1168beb55b674751a1bb1bea59059b?w=800&ssl=1&quality=75"></div><p align="center"><em>SK海力士市值蒸发4700亿美元 存储晶片热现裂痕</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbcea1f02de97f46789d9d04593254f579b1168beb55b674751a1bb1bea59059b&q=75"></div><p align="center"><em>SK海力士市值蒸发4700亿美元 存储晶片热现裂痕</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e686c3528300a38dfe3565bf41b7f367f9675d9b85e454fe40569264b5d50939?w=800&ssl=1&quality=75"></div><p align="center"><em>SK海力士掌门人离婚 须向前妻支付逾8亿元天价补偿金</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe686c3528300a38dfe3565bf41b7f367f9675d9b85e454fe40569264b5d50939&q=75"></div><p align="center"><em>SK海力士掌门人离婚 须向前妻支付逾8亿元天价补偿金</em></p>
 
 卢素英与崔泰源在2025年10月正式离婚，但关于夫妻共同财产分割的争议一直持续至今。
 
@@ -1112,7 +1154,7 @@ AMINA Bank衍生品交易主管乔贝利奇（Andreja Cobeljic）说：“美国
 
 *2026-12-24 14:13｜王阳发*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/770939ca21ce3a3daa66e645d1f0b338d496acd422ed908a63e00fdf69b8af3f?w=800&ssl=1&quality=75"></div><p align="center"><em>谢美丽创始人谢美丽的女儿何雯莉（图），现为谢美丽控股集团主席兼总裁及掌控股东。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F770939ca21ce3a3daa66e645d1f0b338d496acd422ed908a63e00fdf69b8af3f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>谢美丽创始人谢美丽的女儿何雯莉（图），现为谢美丽控股集团主席兼总裁及掌控股东。 （档案照片）</em></p>
 
 谢美丽控股 （Mary Chia Holdings）拟议以每股1分价格发行1亿股新股，已在星期三（12月23日）重新获得 新加坡交易所 的批准。按规定，谢美丽控股须在七个交易日内或最迟于2027年1月5日完成配售这些新股。
 
@@ -1124,9 +1166,9 @@ AMINA Bank衍生品交易主管乔贝利奇（Andreja Cobeljic）说：“美国
 
 公司说，与认购方打算于规定时间内完成交易。谢美丽控股股价星期四收平于1.5分。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/61befec49b2803891481149a11eeaeebf71a5939f6876b857d59aaed22152f66?w=800&ssl=1&quality=75"></div><p align="center"><em>谢美丽控股持续保荐人辞任 明年2月生效</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F61befec49b2803891481149a11eeaeebf71a5939f6876b857d59aaed22152f66&q=75"></div><p align="center"><em>谢美丽控股持续保荐人辞任 明年2月生效</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/990080bf79c693df1ef834ddc35cec38e0aae7fa232e1b4d73315bb7d24b68a3?w=800&ssl=1&quality=75"></div><p align="center"><em>谢美丽控股第二季净利猛跌65%至46万元 因营收大跌87%</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F990080bf79c693df1ef834ddc35cec38e0aae7fa232e1b4d73315bb7d24b68a3&q=75"></div><p align="center"><em>谢美丽控股第二季净利猛跌65%至46万元 因营收大跌87%</em></p>
 
 標籤：谢美丽控股、新股、新加坡交易所
 
@@ -1136,7 +1178,7 @@ AMINA Bank衍生品交易主管乔贝利奇（Andreja Cobeljic）说：“美国
 
 *2026-12-24 13:42｜张仕婷*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ed33748fa283be90cb79350f811c3fd41ca4170d81c76769f08523fa9023f9ec?w=800&ssl=1&quality=75"></div><p align="center"><em>彭博社星期四（12月24日）引述知情人士报道，阿波罗正就切尔西现有贷款及累计利息的再融资条款展开磋商，有意接手摩根大通和Ares Management向切尔西两家控股公司提供的贷款。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fed33748fa283be90cb79350f811c3fd41ca4170d81c76769f08523fa9023f9ec%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>彭博社星期四（12月24日）引述知情人士报道，阿波罗正就切尔西现有贷款及累计利息的再融资条款展开磋商，有意接手摩根大通和Ares Management向切尔西两家控股公司提供的贷款。 （路透社）</em></p>
 
 全球最大私募机构之一阿波罗全球管理（Apollo Global Management），据报将达成一项约16亿英镑（约26亿5500万新元）的债务再融资协议，成为英超 切尔西 足球俱乐部（Chelsea FC）的主要贷款方。
 
@@ -1148,9 +1190,9 @@ AMINA Bank衍生品交易主管乔贝利奇（Andreja Cobeljic）说：“美国
 
 这笔潜在交易正值切尔西股权结构变更之际。这家俱乐部的私募股权投资方清湖资本（Clearlake Capital）在9月宣布，预计年底前完成收购球会主席伯利（Todd Boehly）和董事沃尔特（Mark Walter）持有的全部股份，进而获得全面掌控。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/07d8e8a7c854e11058c3029c5fa028b96614a980e1c8dca49fa8bde7b016ac47?w=800&ssl=1&quality=75"></div><p align="center"><em>吉宝与阿波罗管理公司合作 探索设立5亿美元以上大型私募基金</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F07d8e8a7c854e11058c3029c5fa028b96614a980e1c8dca49fa8bde7b016ac47&q=75"></div><p align="center"><em>吉宝与阿波罗管理公司合作 探索设立5亿美元以上大型私募基金</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/360da5745dd5b2918b87a5eb40893259fd0128a7e851eb30eaf6e68b4851f280?w=800&ssl=1&quality=75"></div><p align="center"><em>阿波罗总裁预计2027年出现美国保险公司倒闭潮</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F360da5745dd5b2918b87a5eb40893259fd0128a7e851eb30eaf6e68b4851f280&q=75"></div><p align="center"><em>阿波罗总裁预计2027年出现美国保险公司倒闭潮</em></p>
 
 清湖资本和伯利牵头的财团，是在2022年从俄罗斯富豪阿布拉莫维奇（Roman Abramovich）手中收购切尔西，但在球队大举投入资金、赛场表现却不尽如人意后，双方关系破裂。
 
@@ -1174,7 +1216,7 @@ AMINA Bank衍生品交易主管乔贝利奇（Andreja Cobeljic）说：“美国
 
 *2026-12-24 13:34｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1bcb0d63a3137a89e9620542911716c216d971935853775234ce2edc3069bcf6?w=800&ssl=1&quality=75"></div><p align="center"><em>投资者对加密货币基金的需求下降，主要因为比特币价值仍在下行。 （彭博社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1bcb0d63a3137a89e9620542911716c216d971935853775234ce2edc3069bcf6%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>投资者对加密货币基金的需求下降，主要因为比特币价值仍在下行。 （彭博社）</em></p>
 
 加密货币 交易所挂牌基金（ETF）曾在 比特币 价格暴涨时迅速膨胀，如今随着市场长期处于低迷，比特币价值接近腰斩，正面临供过于求影响下的资金撤离压力。
 
@@ -1186,9 +1228,9 @@ AMINA Bank衍生品交易主管乔贝利奇（Andreja Cobeljic）说：“美国
 
 彭博行业研究（Bloomberg Intelligence）的分析师普萨罗法吉斯（Athanasios Psarofagis）说，目前，大约三分之二的美国加密货币ETF的年度费用收入，估计都不足30万美元，这是一个运营此类基金的大致盈亏平衡点。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0dcc85f3123c7361584db3f17125cb5586bc0fa0e153809bf28c6879910a5fb3?w=800&ssl=1&quality=75"></div><p align="center"><em>警方与业者合作 六小时内追回近500万元被盗加密货币</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0dcc85f3123c7361584db3f17125cb5586bc0fa0e153809bf28c6879910a5fb3&q=75"></div><p align="center"><em>警方与业者合作 六小时内追回近500万元被盗加密货币</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e6841d5bd0957f13afcf105ab9d3ad50e999c9767603824de8de3a4ce49d480b?w=800&ssl=1&quality=75"></div><p align="center"><em>面对利率上升经济放缓压力 比特币再跌近4%</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe6841d5bd0957f13afcf105ab9d3ad50e999c9767603824de8de3a4ce49d480b&q=75"></div><p align="center"><em>面对利率上升经济放缓压力 比特币再跌近4%</em></p>
 
 与此同时，普萨罗法吉斯分析称，仅贝莱德（BlackRock）与Grayscale旗下的比特币ETF，就已占去了该领域3亿4700万美元年度费用总额的将近一半。
 
@@ -1216,41 +1258,43 @@ AMINA Bank衍生品交易主管乔贝利奇（Andreja Cobeljic）说：“美国
 
 
 ---
-### “圣诞周”股市连涨四天 海指星期四升0.41%至4825.70点
+### 圣诞周股市连涨四天 海指平安夜升0.41%
 
 *2026-12-24 13:08｜萧维旸*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a4163bd7f264d5908949a70eb7f90cacaddb136e5f81fcba05869fc806fe197c?w=800&ssl=1&quality=75"></div><p align="center"><em>纵观各大海指成分股，有25只股上扬，其中怡和控股（JMH）傲视群雄，上扬1.48%至60.43美元；两只股下滑，海庭（Seatrium）面临最大卖压，挫跌1.38%至1.43元。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa4163bd7f264d5908949a70eb7f90cacaddb136e5f81fcba05869fc806fe197c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>纵观各大海指成份股，有25只股上扬，其中怡和控股傲视群雄，上扬1.48%至60.43美元；两只股下滑，海庭面临最大卖压，挫跌1.38%至1.43元。 （档案照片）</em></p>
 
 “圣诞周”来临之际， 新加坡股市 连涨四天，星期四（12月24日）收报4825.70点，上涨0.41%或19.58点。
 
-星期四本地股市在下午12时30分提早闭市。全天交易量4亿6486万股，交易额4亿9678万元；有295只股上升，117只股下滑。
+星期四也是圣诞公共假日前夕的平安夜，新加坡股市在下午12时30分提早闭市。全天交易量4亿6486万股，交易额4亿9678万元；有295只股上升，117只股下滑。
 
-海指 成份股方面，有25只股上扬，其中怡和控股（JMH）傲视群雄，上扬1.48%至60.43美元；两只股下滑，海庭（Seatrium）面临最大卖压，挫跌1.38%至1.43元。
+海指 成份股方面，有25只股上扬，其中 怡和控股 （JMH）傲视群雄，上扬1.48%至60.43美元；两只股下滑， 海庭 （Seatrium）面临最大卖压，挫跌1.38%至1.43元。
 
 展望下一周，辉立资本财富经理陈文彬接受《联合早报》访问时指出，新加坡股市可能迎来短期“圣诞老人行情”（Santa Claus rally），主要原因为机构投资者会在年底进行“橱窗粉饰”（window dressing），即通过卖出表现欠佳的股票并买入蓝筹股或高潜力股，以强化投资组合表现。
 
 若这波涨势出现，陈文彬估计，海指今年全年涨幅预料达到3%至5%；若涨势未能出现，全年涨幅则最多2%。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4f9c32859c2d7c0af9a924a6c208202a219232a948341bea2de22654d2966878?w=800&ssl=1&quality=75"></div><p align="center"><em>“圣诞周”交投热情未减 海指开盘连涨四天</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4f9c32859c2d7c0af9a924a6c208202a219232a948341bea2de22654d2966878&q=75"></div><p align="center"><em>“圣诞周”交投热情未减 海指开盘连涨四天</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ec67cfc893d2cb9733b11ab390d4f29f1c5bb5c6a2202ae128c74f313d05c3c8?w=800&ssl=1&quality=75"></div><p align="center"><em>六跨境汇款机构违反反洗钱规定 金管局罚款132万元</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fec67cfc893d2cb9733b11ab390d4f29f1c5bb5c6a2202ae128c74f313d05c3c8&q=75"></div><p align="center"><em>六跨境汇款机构违反反洗钱规定 金管局罚款132万元</em></p>
 
-陈文彬提醒，本地股市主要会受到几项因素的影响，包括美国联邦储备局的动态及相关官员的发言，以及本地银行对区域数据中心资产的敞口等。
+陈文彬提醒，新加坡股市主要会受到几项因素的影响，包括美国联邦储备局的动态及相关官员的发言，以及本地银行对区域数据中心资产的敞口等。
 
 据芝加哥商品交易所（CME）的FedWatch工具，美联储在明年1月27日进一步升息25个基点的概率高达85%。
 
 谈及投资策略，陈文彬较看好公用事业板块，因基础设施投资增加、电力供不应求等，正推高市场对公用事业股服务的需求。
 
+考量到明年私宅价格料持续增长，华侨集团研究分析师星期三（23日）发布报告，给予凯德投资（CapitaLand Investment）、城市发展（City Developments）、华业集团（UOL Group）、吉宝有限公司（Keppel Ltd）“买入”评级。
+
 同时，陈文彬对房地产投资信托领域持谨慎态度，主要因为加息周期将推高信托的融资成本，以及侵蚀每单位派息能力。
 
 至于银行股，陈文彬提醒投资者留意存款竞争加剧、盈利增长放缓，以及银行在数据中心领域的风险敞口等问题。
 
-美国众议院在星期一（21日）通过新法案，进一步管制AI晶片和设备的出口，以限制中国获取美国的敏感科技。这会否连带冲击新加坡科技或半导体股？
+美国众议院在星期一（21日）通过新法案，进一步管制人工智能（AI）先进晶片和设备的出口，以限制中国获取美国的敏感科技。这会否连带冲击新加坡科技或半导体股？
 
 陈文彬指出，由于美国总统特朗普可能会否决法案，令美国晶片政策走向存在不确定性，亚洲科技股可能会在短期内波动剧烈。
 
-截至星期四（24日）下午12时30分， 亚太股市 多数上涨。台湾股市领涨，上扬1.80%，在当地挂牌的晶圆代工龙头台积电（TSMC）股价上涨2.91%；上海股市则逆势微跌0.10%。
+放眼国际，多数 亚太股市 上涨，台湾股市领先全场，上扬2.06%。在当地挂牌的晶圆代工龙头台积电（TSMC）股价上涨2.66%。
 
 更多新加坡股市信息，请 点击这里 前往。
 
@@ -1258,43 +1302,31 @@ AMINA Bank衍生品交易主管乔贝利奇（Andreja Cobeljic）说：“美国
 
 
 ---
-### 日产汽车据报重启与本田合并谈判 周四一度涨近15％
+### 社媒三巨头核查马国用户年龄 明年1月起分阶段落实
 
-*2026-12-24 11:09｜联合早报*
+*2026-12-24 16:05｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8e2a9eafc0726ece1c11e7c3d1784e37501faa6709f8da136f1ba57d11292ed2?w=800&ssl=1&quality=75"></div><p align="center"><em>日产在东京上市的股票价格星期四（12月24日）一度涨近15％，创下近两年最大涨幅。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fafe823a78d6d204e756058307f52656f5186007f48d322bdae6bf197f593f6e2%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>自明年1月起，未满16岁的儿童不得在YouTube、脸书、Instagram及TikTok开设账号。 （路透社档案照片）</em></p>
 
-因现金流趋于紧张，且2027年将面临巨额债务偿还压力， 日产汽车 （Nissan）据报正与数家竞争对手洽谈合作以求生存，包括与 丰田 （Toyota）开展技术合作以及重启与 本田 （Honda）的合并谈判等。
+（布城综合讯）马国政府与三大社交媒体巨头联合宣布，2027年1月1日起分阶段强制落实多层次年龄验证机制，以禁止16岁以下儿童开设社媒账号。
 
-日产在东京上市的股票价格星期四（12月24日）一度涨近15％，创下近两年最大涨幅；截至早上10时左右，涨幅稍有回落，但仍高于10％，报282日元（约2.27新元）。
+马国通讯部、通讯及多媒体委员会与谷歌、Meta和TikTok星期四（12月24日）发表联合文告说，当局将在三个月内分阶段推行这项机制，预计在2027年3月31日前全面落实。
 
-《金融时报》援引不具名知情人士的消息报道说，继两年前谈判破裂后，日产汽车已重新启动与本田的整合谈判。
+这项机制是三大社媒巨头为遵守马国《2025年网络安全法令》下的儿童保护守则而采取的行动。新机制适用于在马国持牌且拥有至少800万名用户的平台，涵盖上述三大巨头旗下的YouTube、脸书、Instagram和TikTok。
 
-据法新社报道，日产与本田此前谈判破裂，是因为本田提议将日产设为其子公司。
+在这三个月里，各社媒平台将分阶段评估及核实现有用户的年龄。只有在初步评估后仍无法确认年龄并接获平台通知的用户，才须按指示提交所需资料或文件验证身份。经确认未满16岁的用户账号，可能被停用或注销。
 
-另外，日经新闻星期三（23日）报道指出，丰田已就发动机合作事宜接洽日产汽车，并提议为后者提供混合动力技术；据报道，这一谈判还涉及丰田入股日产的可能性。
+文告指出，最低年龄限制仅适用于个人账号的注册和使用。若平台允许，未满16岁的儿童仍可在未登入账号的情况下观看视频及浏览公开内容。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fc584f9fafbf0ae956796059a2e73ed27b5ebfdd468be4db011879d98b71ecc1?w=800&ssl=1&quality=75"></div><p align="center"><em>丰田回应向日产注资传闻 称目前未考虑任何资本联盟</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F80def990e8388b33b2733d46e09606d6d6b10c423ce1a11aa7cd39aba8476fa8&q=75"></div><p align="center"><em>保护儿童与青少年 新马同意加强网安合作</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/08fcdf21b4623ad4ccb84c71f589fb78989c09e4a3c2e3c6cfdcd1820a571a7b?w=800&ssl=1&quality=75"></div><p align="center"><em>本田在华销量连续下滑 拟未来两年在中国推出11款新车</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8994f6a7fa2fdd175d12e176e48225c60a6c0a7bc06f905941cb4a1e2f801440&q=75"></div><p align="center"><em>网诈仍猖獗 马国人今年首11个月被骗逾5亿新元</em></p>
 
-对于上述传闻，日产发布声明说不回应任何市场猜测，并补充说，公司“始终在考虑各种可能性，为客户和利益相关者创造价值”。
+文告也建议家长及监护人监督儿童的网络活动，引导他们接触适合他们年龄的内容。
 
-丰田汽车则在声明中说，他们一直在与各公司和利益相关者就潜在的合作伙伴关系进行讨论，但目前尚未做出任何具体决定。
+当局预计将在2027年1月1日公布更多实施细节及用户指南，并在分阶段落实的三个月内定期与各平台交流，监督实施进度。
 
-对于入股日产的可能性，丰田回应说：“我们目前没有考虑任何资本联盟。”
-
-《金融时报》援引伦敦证券交易所（LSEG）的数据报道称，日产2027年将面临巨额债务偿还压力，包括将近6000亿日元的债券偿付成本（bond servicing costs）。
-
-债券以外，日经新闻今年6月份也曾报道，日产汽车每年的债务利息成本，或已超过1100亿日元。
-
-同时，日产的现金流压力不断上升，截至9月份的六个月内，它的汽车业务已消耗4930亿日元（约40亿新元）现金；该部门的净现金余额为8310亿日元，低于一年前的9900亿日元。
-
-在2025年初才刚出任的日产首席执行官埃斯皮诺萨（Ivan Espinosa）如今面临巨大压力，除了裁员2万人与关闭七家工厂，他还需要考虑进一步削减成本。
-
-与此同时，面对中国电动汽车竞争对手的冲击，以及美国市场日益激烈的竞争格局，投资者对这位墨西哥裔首席执行官所提出的乐观前景，仍抱有不少质疑。
-
-標籤：日产、日产汽车、本田、本田汽车、丰田
+標籤：马来西亚、社交媒体、脸书、年龄限制
 
 
 ---
@@ -1302,7 +1334,7 @@ AMINA Bank衍生品交易主管乔贝利奇（Andreja Cobeljic）说：“美国
 
 *2026-12-24 15:41｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/974d8c5da3564125db8bbe08be3edda935761b0cf133c89b6f17dac598bd63e5?w=800&ssl=1&quality=75"></div><p align="center"><em>巫统星期四（12月24日）发文告指出，将与反对党同僚展开磋商，并定于明年1月9日召开特别代表大会商讨正副部长去留一事。 （彭博社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F974d8c5da3564125db8bbe08be3edda935761b0cf133c89b6f17dac598bd63e5%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>巫统星期四（12月24日）发文告指出，将与反对党同僚展开磋商，并定于明年1月9日召开特别代表大会商讨正副部长去留一事。 （彭博社）</em></p>
 
 随着马来西亚国家 元首苏丹依布拉欣谕令所有正副部长继续留任 ， 巫统 表明将与反对党同僚展开磋商，并定于明年1月9日召开特别代表大会商讨此事。
 
@@ -1314,9 +1346,9 @@ AMINA Bank衍生品交易主管乔贝利奇（Andreja Cobeljic）说：“美国
 
 文告指出，巫统目前已处于反对党阵营，将与反对党同僚展开磋商。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b18424a268a2d6e29a09f455102f54925285ea0ed7e745d68b1110c8f5c44b87?w=800&ssl=1&quality=75"></div><p align="center"><em>政局动荡叠加美贸易限制 马国投资光环褪色</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb18424a268a2d6e29a09f455102f54925285ea0ed7e745d68b1110c8f5c44b87&q=75"></div><p align="center"><em>政局动荡叠加美贸易限制 马国投资光环褪色</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/694a28143626d77ceba4fd5d66bdb7eaedf082356257efb2402dddcce4cc465b?w=800&ssl=1&quality=75"></div><p align="center"><em>马国国家元首谕令所有正副部长留任</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F694a28143626d77ceba4fd5d66bdb7eaedf082356257efb2402dddcce4cc465b&q=75"></div><p align="center"><em>马国国家元首谕令所有正副部长留任</em></p>
 
 巫统也将于2027年1月9日召开特别代表大会，以遵照国家元首御词作出政策决定，确保国家稳定、人民福祉与国家安宁得以维护。
 
@@ -1356,7 +1388,7 @@ AMINA Bank衍生品交易主管乔贝利奇（Andreja Cobeljic）说：“美国
 
 在马来西亚国家元首苏丹依布拉欣谕令全体巫统正副部长继续留任后，投资、贸易及工业部长兼巫统副主席佐哈里表明遵从谕令，将继续履行职务，直至本届政府届满。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0a83553f06fddf6c1209554c5d7d7d4f0c027a4ff94c9ab4468f923da51f92ae?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0a83553f06fddf6c1209554c5d7d7d4f0c027a4ff94c9ab4468f923da51f92ae%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 马来西亚投资、贸易及工业部长兼巫统副主席佐哈里星期四（12月24日）表明遵从谕令，将继续履行投贸部长职务，直至本届政府任期届满为止。 （档案照片）
 
@@ -1380,7 +1412,7 @@ AMINA Bank衍生品交易主管乔贝利奇（Andreja Cobeljic）说：“美国
 
 *2026-12-24 14:17｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/07417ef6ac27f17f4f9cbb2963b0b2405fb222d43f81c3fcdf9ec21ce2da749b?w=800&ssl=1&quality=75"></div><p align="center"><em>越南国防部旗下的越南电信工业集团（Viettel）在12月中旬举行的河内防务展上展示了多款用于远程侦察与作战的无人机及反无人机探测系统。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F07417ef6ac27f17f4f9cbb2963b0b2405fb222d43f81c3fcdf9ec21ce2da749b%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>越南国防部旗下的越南电信工业集团（Viettel）在12月中旬举行的河内防务展上展示了多款用于远程侦察与作战的无人机及反无人机探测系统。 （路透社）</em></p>
 
 （河内彭博电） 越南 企业“实时机器人”（Real-time Robotics）研发的背包式无人机，近期获 美国 国防部批准进口，凸显河内正加速推进军事现代化，并致力于发展自主研发武器及摆脱对中国供应链依赖的雄心。
 
@@ -1406,7 +1438,7 @@ AMINA Bank衍生品交易主管乔贝利奇（Andreja Cobeljic）说：“美国
 
 *2026-12-24 11:41｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1574f4beeb674ce56a5ff60c6fd9a212d1fc56bc73f531de824bd1ac250c327d?w=800&ssl=1&quality=65"></div><p align="center"><em>巫统总秘书阿斯拉夫星期四（12月24日）早上在脸书发文，分享伊党主席哈迪阿旺（左二）到访巫统主席阿末扎希（左一）位于加影住家时的合照，两人看起来交谈融洽。 （取自巫统总秘书阿斯拉夫脸书）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1574f4beeb674ce56a5ff60c6fd9a212d1fc56bc73f531de824bd1ac250c327d%3Fo%3Dzbimg%26oloc%3Dse&q=70"></div><p align="center"><em>巫统总秘书阿斯拉夫星期四（12月24日）早上在脸书发文，分享伊党主席哈迪阿旺（左二）到访巫统主席阿末扎希（左一）位于加影住家时的合照，两人看起来交谈融洽。 （取自巫统总秘书阿斯拉夫脸书）</em></p>
 
 （吉隆坡讯） 马来西亚 伊斯兰党主席哈迪阿旺与国民阵线及巫统主席 阿末扎希 会晤，表明双方不再纠结过去的恩怨，决心携手向前迈进，共同推动回教徒团结合作议程。
 
@@ -1418,9 +1450,9 @@ AMINA Bank衍生品交易主管乔贝利奇（Andreja Cobeljic）说：“美国
 
 阿斯拉夫坦言，听到哈迪阿旺向阿末扎希说出这番话时，他内心深受触动。他说，过去的历史应成为借镜，而不应成为开创美好未来的阻碍。“秉持手足情谊、真诚及宽宏的胸怀，两名领袖决心继续向前迈进，推动回教徒团结议程，以造福人民，并促进民众福祉和国家繁荣。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9dd505ff3d7201352d21dfc6a119d73e3175343fa544447e14aa3d9174b4b600?w=800&ssl=1&quality=75"></div><p align="center"><em>巫统副主席莫哈末卡立辞任防长 称安华多次献议他任副首相</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9dd505ff3d7201352d21dfc6a119d73e3175343fa544447e14aa3d9174b4b600&q=75"></div><p align="center"><em>巫统副主席莫哈末卡立辞任防长 称安华多次献议他任副首相</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/694a28143626d77ceba4fd5d66bdb7eaedf082356257efb2402dddcce4cc465b?w=800&ssl=1&quality=75"></div><p align="center"><em>马国国家元首谕令所有正副部长留任</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F694a28143626d77ceba4fd5d66bdb7eaedf082356257efb2402dddcce4cc465b&q=75"></div><p align="center"><em>马国国家元首谕令所有正副部长留任</em></p>
 
 阿末扎希曾多次表明，国阵与伊党可能重新合作迎战第16届全国大选，但不会沿用“全民共识”（Muafakat Nasional）这一名称。
 
@@ -1434,7 +1466,7 @@ AMINA Bank衍生品交易主管乔贝利奇（Andreja Cobeljic）说：“美国
 
 *2026-12-24 10:17｜萧郡瑜*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/074726e3d20bc348dd0014e1b1313088cafe59586a47304c7210a7a0bdb59093?w=800&ssl=1&quality=75"></div><p align="center"><em>马国国家元首星期四（12月24日）发声明下令所有部长留任。 （取自苏丹依布拉欣脸书）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F074726e3d20bc348dd0014e1b1313088cafe59586a47304c7210a7a0bdb59093%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>马国国家元首星期四（12月24日）发声明下令所有部长留任。 （取自苏丹依布拉欣脸书）</em></p>
 
 为确保国家行政事务持续推进， 马来西亚 国家元首苏丹依布拉欣谕令所有正副部长继续留任。
 
@@ -1446,9 +1478,9 @@ AMINA Bank衍生品交易主管乔贝利奇（Andreja Cobeljic）说：“美国
 
 他强调，领导层的稳定与延续性至关重要，这能确保政府全力专注于落实政策、推动国家发展议程，以及处理涉及人民利益的各项课题。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9dd505ff3d7201352d21dfc6a119d73e3175343fa544447e14aa3d9174b4b600?w=800&ssl=1&quality=75"></div><p align="center"><em>巫统副主席莫哈末卡立辞任防长 称安华多次献议他任副首相</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9dd505ff3d7201352d21dfc6a119d73e3175343fa544447e14aa3d9174b4b600&q=75"></div><p align="center"><em>巫统副主席莫哈末卡立辞任防长 称安华多次献议他任副首相</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2340e108399f468136970ff284b6d0d858ca817ebad8ff7afb697699504ae2f0?w=800&ssl=1&quality=75"></div><p align="center"><em>安华多次致电献议出任副首相 莫哈末卡立：不能绕过巫统主席</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2340e108399f468136970ff284b6d0d858ca817ebad8ff7afb697699504ae2f0&q=75"></div><p align="center"><em>安华多次致电献议出任副首相 莫哈末卡立：不能绕过巫统主席</em></p>
 
 “每一名内阁成员都必须以高度的承诺与廉正精神，肩负起所托付的信任与责任，并将人民福祉置于首位，以实现国家繁荣。”
 
@@ -1464,25 +1496,33 @@ AMINA Bank衍生品交易主管乔贝利奇（Andreja Cobeljic）说：“美国
 
 
 ---
-### 缅甸总统宣布36小时圣诞停火
+### 缅甸宣布圣诞单边停火36小时
 
 *2026-12-24 08:50｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f450ea949487f7c98074be5715ac91edb7f58db1074720172d59e03d373e0c18?w=800&ssl=1&quality=75"></div><p align="center"><em>缅甸总统敏昂莱周三宣布，自12月24日至26日单方面实施36小时圣诞节停火，但各方会否遵守仍待观察。图为缅甸掸邦东枝一处市集。 （法新社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff450ea949487f7c98074be5715ac91edb7f58db1074720172d59e03d373e0c18%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>缅甸总统敏昂莱周三宣布，自12月24日至26日单方面实施36小时圣诞节停火，但各方会否遵守仍待观察。图为缅甸掸邦东枝一处市集。 （法新社档案照片）</em></p>
 
-缅甸 总统敏昂莱周三宣布，自12月24日至12月26日实施36小时圣诞节停火，承诺军方在此期间暂停一切军事行动。
+（仰光综合电）缅甸总统敏昂莱宣布，军方将在圣诞节期间实施36小时的单边停火，并邀请少数民族武装组织领袖出席明年2月举行的联邦和平会议。反对派则斥责停火承诺不可信。
 
-敏昂莱星期三（12月23日）通过官媒播出的视频讲话作出上述表态，称军方将于12月24日傍晚6时至12月26日清晨6时停止一切射击和袭击， 让基督教群体得以在身心安宁、喜乐的氛围中庆祝 。军方同时强调，虽已下达停火指令，但政府军仍保留自卫权。
+敏昂莱星期三（12月23日）通过国家电视台发表讲话，宣布军方将从星期四（24日）傍晚6时至星期六（26日）清晨6时暂停军事行动，让基督徒群体得以在身心安宁的状态下欢庆圣诞节。
 
-截至目前，与军方交战的各派武装尚未立即表态是否遵守停火。
+他说，暂停军事行动的指令已下达至各相关安全机构，但安全部队在停火期间仍保留自卫权。
 
-自2021年敏昂莱率军发动政变、推翻翁山淑枝领导的民选政府以来，政府军与众多亲民主派及少数民族地方武装的冲突已延烧五年。
+缅甸以佛教徒居多，圣诞节并非当地普遍庆祝的节日，但多个与军方交火的主要武装组织有基督徒成员。
 
-缅甸军方 上一次宣布临时停火是在去年4月 ，当时该国遭遇7.7级强震，停火在当年5月持续数周并于6月延长。流亡中的“民族团结政府”震后也曾于部分地区宣布局部停火。
+反对派缅甸民族团结政府发言人乃蓬拉驳斥停火宣布不可信，直言一天半的停火无法抹去军方多年来日复一日折磨和 杀害平民 的行径。目前尚无反军方武装派系表明会遵守这项停火令。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/df0a02c1c4f5c6a0c8c18c2838a581e014943b306ec15cc7d37e86a65e5ccb95?w=800&ssl=1&quality=75"></div><p align="center"><em>缅军平安夜起停火两天 让基督教徒庆圣诞</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdf0a02c1c4f5c6a0c8c18c2838a581e014943b306ec15cc7d37e86a65e5ccb95&q=75"></div><p align="center"><em>缅军平安夜起停火两天 让基督教徒庆圣诞</em></p>
 
-此次声明发布于约一个月前一家国际法院裁定缅甸在2017年军事镇压中对 罗兴亚少数民族 犯下 种族灭绝罪之后 ，停火能否落实仍有待观察。
+敏昂莱也邀请民族地方武装领袖参与明年2月5日至9日在首都内比都举行的联邦和平会议，以纪念缅甸联邦节80周年。
+
+他呼吁与会各方“将讨论重点放在切实可行的方案，而非一味表达自身诉求”，以取得更好的成果。
+
+此外，缅甸政府官员、民地武代表及其他群体定于今年12月28日至30日，在九个省邦率先举行初步和平会谈。政府拟议的新和平框架可能通过经济诱因，吸引武装组织重返谈判桌。
+
+敏昂莱今年4月就任总统后，承诺在五年任期内推动和平进程。不过，军方目前仍在若开邦、掸邦、钦邦、实皆省及马圭省等多地持续发动攻势。
+
+缅甸过去数十年曾多次实施停火，但始终未能达成满足少数民族自治诉求的全面政治解决方案。缅甸军方 上一次宣布临时停火是在去年4月 遭遇7.7级强震后，停火在当年5月持续数周并于6月延长。自2021年军方发动政变夺权以来，缅甸国内持续发生的武装冲突，估计已造成超过10万人死亡，380万人流离失所。
 
 標籤：缅甸、停火、圣诞节、缅甸军方、缅甸军政府、罗兴亚人
 
@@ -1492,7 +1532,7 @@ AMINA Bank衍生品交易主管乔贝利奇（Andreja Cobeljic）说：“美国
 
 *2026-12-23 23:36｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0ece5f7ea4e5b51e9a67ce60bde3b98139a7d3ea78176b8419c5bdb387edc5de?w=800&ssl=1&quality=75"></div><p align="center"><em>马来西亚巫统总秘书阿斯拉夫星期三（12月23日）晚上在脸书发文，公开12名巫统正副部长辞职信，证明所有人遵循巫统最高理事会决议。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0ece5f7ea4e5b51e9a67ce60bde3b98139a7d3ea78176b8419c5bdb387edc5de%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>马来西亚巫统总秘书阿斯拉夫星期三（12月23日）晚上在脸书发文，公开12名巫统正副部长辞职信，证明所有人遵循巫统最高理事会决议。 （档案照片）</em></p>
 
 马来西亚 巫统总秘书阿斯拉夫公开所有巫统官员的辞职信，称首相 安华 企图分化巫统的做法已告失败。
 
@@ -1504,9 +1544,9 @@ AMINA Bank衍生品交易主管乔贝利奇（Andreja Cobeljic）说：“美国
 
 基于同样的原则考量，他宣布辞去国防部长职务，自星期四（24日）起生效。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2340e108399f468136970ff284b6d0d858ca817ebad8ff7afb697699504ae2f0?w=800&ssl=1&quality=75"></div><p align="center"><em>安华多次致电献议出任副首相 莫哈末卡立：不能绕过巫统主席</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2340e108399f468136970ff284b6d0d858ca817ebad8ff7afb697699504ae2f0&q=75"></div><p align="center"><em>安华多次致电献议出任副首相 莫哈末卡立：不能绕过巫统主席</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7fc4da1724f5780e9fef532c6f3947d2c5461c89e0abb908a8de27f7f5d9d29d?w=800&ssl=1&quality=75"></div><p align="center"><em>安华：国家元首御准防长莫哈末卡立诺丁为新副首相</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7fc4da1724f5780e9fef532c6f3947d2c5461c89e0abb908a8de27f7f5d9d29d&q=75"></div><p align="center"><em>安华：国家元首御准防长莫哈末卡立诺丁为新副首相</em></p>
 
 其他五名呈上辞职信的部长，分别是外交部长莫哈末哈山、贸工部长佐哈里阿都干尼、高教部长赞比里、种植与原产业部长诺莱妮，以及首相署部长（法律及体制改革）阿莎丽娜。
 
@@ -1530,7 +1570,7 @@ AMINA Bank衍生品交易主管乔贝利奇（Andreja Cobeljic）说：“美国
 
 *2026-12-23 22:24｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7714b7c66d160a0ba7e61148edc2a0acb8b4bbab70a489e09e56f7ac480c2fd0?w=800&ssl=1&quality=75"></div><p align="center"><em>缅甸人以佛教徒为主，但在与军方交战的几个主要武装组织中，确实有一些成员是基督教徒。图为敏昂莱9月11日在金边与柬埔寨参议院主席、前首相洪森（未出镜）。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7714b7c66d160a0ba7e61148edc2a0acb8b4bbab70a489e09e56f7ac480c2fd0%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>缅甸人以佛教徒为主，但在与军方交战的几个主要武装组织中，确实有一些成员是基督教徒。图为敏昂莱9月11日在金边与柬埔寨参议院主席、前首相洪森（未出镜）。 （路透社档案照片）</em></p>
 
 缅甸 领导人 敏昂莱 说，军方会在平安夜起的两天内，暂停对反军方武装组织的所有攻势行动。
 
@@ -1542,9 +1582,9 @@ AMINA Bank衍生品交易主管乔贝利奇（Andreja Cobeljic）说：“美国
 
 敏昂莱星期三在国家媒体讲话中说：“愿各方都能在这段停火时期内平安、快乐地庆祝圣诞节。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5451ba186d0ec8602e528999dfa9efe6be334ef416c91fce1fc7d2e73989df9e?w=800&ssl=1&quality=75"></div><p align="center"><em>缅甸军方连续空袭学校与婚礼场地 酿至少47死</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5451ba186d0ec8602e528999dfa9efe6be334ef416c91fce1fc7d2e73989df9e&q=75"></div><p align="center"><em>缅甸军方连续空袭学校与婚礼场地 酿至少47死</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ab9533ed9581cb6f4ce483320c5115e6c54521efa9c09e24fee14aa4200c30a1?w=800&ssl=1&quality=75"></div><p align="center"><em>缅甸敏昂莱外交破冰 罗兴亚难民却难返乡 | 世界大解说</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fab9533ed9581cb6f4ce483320c5115e6c54521efa9c09e24fee14aa4200c30a1&q=75"></div><p align="center"><em>缅甸敏昂莱外交破冰 罗兴亚难民却难返乡 | 世界大解说</em></p>
 
 缅甸人以佛教徒为主，但在与军方交战的几个主要武装组织中，确实有一些成员是基督教徒。
 
@@ -1557,33 +1597,3 @@ AMINA Bank衍生品交易主管乔贝利奇（Andreja Cobeljic）说：“美国
 缅甸内战已造成超过10万人死亡，380万人流离失所，亚细安及周边国家都呼吁立即停火。
 
 標籤：缅甸、停火、敏昂莱
-
-
----
-### 中国市场青睐马国榴梿 今年首九个月进口量激增330%
-
-*2026-12-23 21:14｜王英慧*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2c86c6da6856188aab0965ce7ebeb0233523cf55dabd09bbfbe0b12b602bd4a2?w=800&ssl=1&quality=75"></div><p align="center"><em>中国消费者近年来对马来西亚榴梿的需求日益增加，带动进口量上升。广西一家国际农产品物流中心的榴梿摊位便摆满马国榴梿。 （路透社）</em></p>
-
-（吉隆坡综合讯） 马来西亚 榴梿深受中国消费者青睐， 中国 今年首九个月进口的马国新鲜 榴梿 数量激增330%。
-
-马来西亚《东方日报》报道，中国驻马来西亚大使姚文星期二（12月22日）在吉隆坡举行的到任招待会上致词时说，尽管中国进口的马国榴梿大幅增加，但仍供不应求，因此他鼓励马国增加榴梿产量和对华出口。“我想向马国朋友传达一个简单的信息：种植更多榴梿，出口更多榴梿到中国，让更多中国民众能够品尝到真正的马国风味。”
-
-他也说，自10月抵达吉隆坡履职以来，他已品尝过四五种榴梿，并笑称还有数百种榴梿等着他去品尝。
-
-随着中国市场对马国榴梿的需求持续扩大，彭亨州作为马国主要榴梿产区之一，预计将迎来进一步拓展出口市场的机会。
-
-《星洲日报》报道，彭亨州农业、农基工业、生物科技及教育委员会主席莫哈末苏菲星期三（23日）说，州政府将积极推动榴梿增产和出口，并把提升榴梿品质列为重点，以满足海外市场日益增长的需求。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9050acca7405c77cbe20b484b9d8b91b3f5f623104126176ac1cc9d9eee76850?w=800&ssl=1&quality=75"></div><p align="center"><em>迎合中国庞大需求 越南咖啡农改种榴梿致富</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5e8fe280d8206b3c0eb9c81bbdd4cbe07088bc71d4408cc5a0245d4136f4f2fd?w=800&ssl=1&quality=75"></div><p align="center"><em>参与连续两周天天吃榴梿研究 中央医院招募二型糖尿病患者</em></p>
-
-他强调，彭亨州随时做好准备，也将进一步强化现有榴梿园的可追溯系统，确保榴梿的品质受到保障，同时提升彭亨榴梿在国际市场的竞争力。
-
-除了榴梿贸易，旅游和人文交流也是中国和马国合作的重要一环。姚文说，吉隆坡双峰塔、马六甲历史街区，以及沙巴岛屿等景点，吸引大批中国游客到访。今年赴马国的中国游客已超过500万人次，两国之间每周约有700趟航班，为人员往来提供便利。
-
-马国华总总会长兼柔佛州中华总商会会长林家全指出，在增加产量及出口之余，业者可以把握商机，趁榴梿盛产季节推出“榴梿旅游”配套，吸引中国游客到马国观光，品尝最新鲜和最道地的榴梿。
-
-標籤：马来西亚、榴梿、出口、彭亨

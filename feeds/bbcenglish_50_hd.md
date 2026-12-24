@@ -126,19 +126,11 @@ Japan has its version of Christmas - with lights, cake and, often, a date
 
 
 ---
-### Five of Clint Eastwood's essential films and how to watch them
+### 'Isolating' but 'hopeful': Making the most of Christmas without a job
 
-*2026-12-23 17:53*
+*2026-12-24 07:51*
 
-Eastwood was responsible for a number of classic Hollywood movies as both an actor and director.
-
-
----
-### 'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover
-
-*2026-12-23 19:55*
-
-Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.
+Christmas comes with new challenges and opportunities for young people not in employment or education.
 
 
 ---
@@ -147,6 +139,14 @@ Tension over the alcohol-fuelled parties and the mountains of litter left behind
 *2026-12-24 04:18*
 
 A majority of papers lead with tributes to Clint Eastwood, the legendary actor and director, who has died aged 96.
+
+
+---
+### 'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover
+
+*2026-12-23 19:55*
+
+Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.
 
 
 ---
@@ -270,11 +270,11 @@ How much attention have you paid to what's happened in the world of sport over t
 
 
 ---
-### Woods to use career money exemption to play on 2027 Tour
+### Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season
 
-*2026-12-23 21:25*
+*2026-12-24 07:57*
 
-Tiger Woods choses to activate his top-25 career money list exemption to compete on the 2027 PGA Tour before the deadline on Wednesday.
+Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?
 
 
 ---
