@@ -180,7 +180,7 @@
 
 叶耀星重申，他将继续与相关政府机构及工程执行单位紧密合作，监督工程落实进度，满足当地居民的基础设施需求，确保发展成果持续惠及哥打圣淘沙选区民众。
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-4.28.41-PM.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>哥打圣淘沙政府诊疗所第二阶段停车场建设工程已竣工。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-23-at-4.28.41-PM.jpeg&q=75"></div><p align="center"><em>哥打圣淘沙政府诊疗所第二阶段停车场建设工程已竣工。</em></p>
 
 
 ---
@@ -188,7 +188,7 @@
 
 *2026-12-23 09:02｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-23T160326.084.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-23T160326.084.jpg&q=75"></div>
 
 （吉隆坡23日讯）国防部长拿督斯里莫哈末卡立诺丁证实，首相拿督斯里安华曾多次致电他，表达有意委任他为副首相。
 
@@ -210,7 +210,7 @@
 
 *2026-12-23 08:53｜Siaw Yan*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-61.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-61.jpg&q=75"></div>
 
 （吉隆坡23日讯）国防部长拿督斯里莫哈末卡立诺丁证实，将于明日（24日）正式辞去国防部长职务，以遵循所属政党退出团结政府的决定。
 

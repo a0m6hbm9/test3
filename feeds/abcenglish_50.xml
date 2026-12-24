@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-24T01:00:00+00:00</updated>
+  <updated>2026-12-24T01:37:36+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,51 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/marat-ganiev-guilty-plea-isla-bell-death/107534820</id>
+    <title>Man linked to Isla Bell's death pleads guilty to charges</title>
+    <updated>2026-12-24T01:37:36+00:00</updated>
+    <author>
+      <name>Mikaela Ortolan</name>
+    </author>
+    <content type="html"><![CDATA[<p>Marat Ganiev, 55, has pleaded guilty to charges relating to the death of 19-year-old Melbourne woman Isla Bell, whose remains were discovered at a tip in 2024.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/marat-ganiev-guilty-plea-isla-bell-death/107534820"/>
+    <summary>Marat Ganiev, 55, has pleaded guilty to charges relating to the death of 19-year-old Melbourne woman Isla Bell, whose remains were discovered at a tip in 2024.</summary>
+    <category term="Courts"/>
+    <published>2026-12-24T01:37:36+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/dereel-community-meets-christmas-eve-after-bushfires/107534262</id>
+    <title>Fire-impacted communities say mobile phone service hit and miss</title>
+    <updated>2026-12-24T01:27:28+00:00</updated>
+    <author>
+      <name>Jean Bell</name>
+    </author>
+    <content type="html"><![CDATA[<p>Authorities say six homes have been impacted by two grassfires that swept through communities south of Ballarat this week.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/dereel-community-meets-christmas-eve-after-bushfires/107534262"/>
+    <summary>Authorities say six homes have been impacted by two grassfires that swept through communities south of Ballarat this week.</summary>
+    <category term="Bushfires"/>
+    <category term="Disaster and Emergency Response"/>
+    <published>2026-12-24T01:27:28+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/tony-modra-family-reflect-on-recovery-since-truck-crash/107534296</id>
+    <title>Tony Modra's wife reflects on 'emotional' year as AFL legend recovers from crash</title>
+    <updated>2026-12-24T01:21:13+00:00</updated>
+    <author>
+      <name>Olivia Mason</name>
+    </author>
+    <content type="html"><![CDATA[<p>Tony Modra's wife says she is not sure how he survived his horrific crash earlier this year but is grateful for the "overwhelming" support the family received from the community.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/tony-modra-family-reflect-on-recovery-since-truck-crash/107534296"/>
+    <summary>Tony Modra's wife says she is not sure how he survived his horrific crash earlier this year but is grateful for the "overwhelming" support the family received from the community.</summary>
+    <category term="Road Accidents and Incidents"/>
+    <category term="AFL"/>
+    <category term="Sport"/>
+    <published>2026-12-24T01:21:13+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-24/john-wilson-interview-concrete/107523926</id>
     <title>Hilarious and horrifying in equal measure, this documentary is a rollercoaster</title>
@@ -176,7 +221,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-24/clint-eastwood-top-films/107533210</id>
-    <title>Clint Eastwood's biggest hits and where to watch them</title>
+    <title>The hit movies featuring Clint Eastwood to remember him by</title>
     <updated>2026-12-23T22:38:37+00:00</updated>
     <author>
       <name>Fergus Gregg, Eden  Regan, and Anna Cox</name>
@@ -343,47 +388,5 @@
     <category term="Cricket"/>
     <category term="Sport"/>
     <published>2026-12-23T20:26:10+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/damon-heta-raymond-smith-out-pdc-world-darts-championship/107534012</id>
-    <title>Final Aussies knocked out of PDC World Darts Championship</title>
-    <updated>2026-12-23T20:03:13+00:00</updated>
-    <content type="html"><![CDATA[<p>There are no Australians left in the PDC World Darts Championship, with Damon Heta and Raymond Smith losing on the final day of action before the Christmas break.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/damon-heta-raymond-smith-out-pdc-world-darts-championship/107534012"/>
-    <summary>There are no Australians left in the PDC World Darts Championship, with Damon Heta and Raymond Smith losing on the final day of action before the Christmas break.</summary>
-    <category term="Darts"/>
-    <category term="Sport"/>
-    <published>2026-12-23T20:03:13+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/tasmania-prize-papers-project-convict-letters/107500832</id>
-    <title>Letters seized at sea reveal the voices of Australia's early convicts</title>
-    <updated>2026-12-23T20:02:28+00:00</updated>
-    <author>
-      <name>Clancy Balen</name>
-    </author>
-    <content type="html"><![CDATA[<p>For the descendants of the HMS Calcutta, the letters offer a glimpse into the lives, hopes and fears of their ancestors. A German historian is now working to trace more families connected to the historic voyage.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/tasmania-prize-papers-project-convict-letters/107500832"/>
-    <summary>For the descendants of the HMS Calcutta, the letters offer a glimpse into the lives, hopes and fears of their ancestors. A German historian is now working to trace more families connected to the historic voyage.</summary>
-    <category term="History"/>
-    <category term="Colonialism"/>
-    <category term="Human Interest"/>
-    <category term="Government and Politics"/>
-    <category term="Prisons"/>
-    <published>2026-12-23T20:02:28+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/stacey-jackson-on-palm-beach-xi-for-sydney-hobart-yacht-race/107534004</id>
-    <title>Star sailor Jackson returns to Sydney to Hobart hunting more success</title>
-    <updated>2026-12-23T19:51:05+00:00</updated>
-    <content type="html"><![CDATA[<p>Australia's reigning female sailor of the year Stacey Jackson is back to contest the bluewater classic on board Mark Richards's Palm Beach XI, after her record-breaking journey around the world.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/stacey-jackson-on-palm-beach-xi-for-sydney-hobart-yacht-race/107534004"/>
-    <summary>Australia's reigning female sailor of the year Stacey Jackson is back to contest the bluewater classic on board Mark Richards's Palm Beach XI, after her record-breaking journey around the world.</summary>
-    <category term="Sailing"/>
-    <category term="Sport"/>
-    <published>2026-12-23T19:51:05+00:00</published>
   </entry>
 </feed>

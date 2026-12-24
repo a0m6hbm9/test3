@@ -332,8 +332,6 @@ Agence France-Presse, adaptation en chinois par Donna Chan.
 
 根據2021年人口普查，基督教是加拿大最普遍的宗教信仰，占總人口的53.3%，但基督教徒報告因宗教受歧視的比例較低（2.3%）。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/anonymous-attack-computer-center-concept-confidential-cyber-digi.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
-
 歷史性原住民峰會、《印第安人法》修訂討論、抵制大型經濟項目的浪潮，以及省級政治轉向——第一民族（First Nations）在各個戰線上捍衛自身權利，并爭取更大自治權。
 
 
@@ -3346,6 +3344,8 @@ Thai Tran是在越南出生，十幾歲來到蒙特利爾，他是團隊的項�
 
 他認為，這次事件中很多華人參與進來是一間好事，說明梁杰財的命運引起了大家的共鳴，希望能夠繼續和其他族裔聯手，共同面對和解決社區的困難。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fanonymous-attack-computer-center-concept-confidential-cyber-digi.jpg&q=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
+
 
 ---
 ### 【報道】蒙特利爾華裔聲援梁杰財大游行：人人都有安全回家的權利
@@ -3519,6 +3519,8 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 社交媒體上發布的加拿大城市悼念信息，請以組織者宣布為準。
 
 照片：Radio-Canada / WeChat
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fanonymous-attack-computer-center-concept-confidential-cyber-digi.jpg&q=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
 
 
 ---

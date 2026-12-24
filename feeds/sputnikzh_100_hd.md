@@ -1980,7 +1980,7 @@ MIA „Rossiya Segodnya“
 
 11月，跻身中国啤酒前五大进口国之列。缅甸位居榜首，进口额达590万美元。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e5/0c/16/1036749285_0:403:3103:1644_1920x0_80_0_0_799e6ec86657b2f81331fb92748378b4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>11月俄罗斯对华猪肉出口增长两倍 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F0c%2F16%2F1036749285_0%3A403%3A3103%3A1644_1920x0_80_0_0_799e6ec86657b2f81331fb92748378b4.jpg&q=75"></div><p align="center"><em>11月俄罗斯对华猪肉出口增长两倍 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -2052,7 +2052,7 @@ MIA „Rossiya Segodnya“
 
 11月，成为中国卡车的第二大买家，仅次于墨西哥，该国进口额为1.625亿美元。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e5/0c/16/1036749285_0:403:3103:1644_1920x0_80_0_0_799e6ec86657b2f81331fb92748378b4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>11月俄罗斯对华猪肉出口增长两倍 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F0c%2F16%2F1036749285_0%3A403%3A3103%3A1644_1920x0_80_0_0_799e6ec86657b2f81331fb92748378b4.jpg&q=75"></div><p align="center"><em>11月俄罗斯对华猪肉出口增长两倍 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
 © 2026 Sputnik (卫星社) 所有权利均受保护 18+
 
@@ -2234,6 +2234,30 @@ MIA „Rossiya Segodnya“
 
 
 ---
+### SpaceX首次承认限速乌克兰星链
+
+*2026-12-24 09:49｜更新：2026-12-24 09:54｜俄罗斯卫星通讯社*
+
+SpaceX12月23日首次公开承认，今年早些时候曾对乌克兰星链（Starlink）通信服务实施限速。该公司当日详细解释称，乌方将网络用于进攻性无人机打击，已违反其与美国政府签订的合同，故采取限速。但公司随后恢复了网速，并重申“从未同意支持”此类行动。
+
+马斯克今年10月曾试图撇清公司责任，称系统的限速由美军和特朗普政府决定。但SpaceX最新声明承认，乌方所用卫星网络及限速均由公司自行掌控，并厘清了商用与政府合同语境下的服务定位。
+
+美军合同方面，SpaceX称对乌服务仅限陆地与海上用途，不包括航空及无人机，美空军也已向议员确认合规。
+
+乌方对此提出反驳。乌克兰总统泽连斯基此前公开指责马斯克和特朗普政府，称拦截器因通信受限难以有效击落俄军无人机，导致乌克兰平民死亡并加剧美乌紧张。泽连斯基还说，网速下降与中断持续了数周时间。
+
+驻美代理大使西尼克（Denys Sienik）周三说，限速前乌方从未收到违规通知，且按使馆理解，现有美空军与SpaceX合同已涵盖低速飞行平台。“遗憾的是，限制至今仍未解除。”
+
+乌克兰官员10月曾表示，星链的军用版星盾运行受到严重限制。比如，泽连斯基10月19日曾表示，卫星通信终端运行受到限制；随后又表示Starlink系统及其军用版Starshield在乌克兰恢复运行，运行速度符合乌军需要。
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/06/1c/1051404589_0:255:3067:1482_1920x0_80_0_0_d1143e87b203cd460131da0b27544426.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>五角大楼 - 俄罗斯卫星通讯社, 1920, 29.10.2026</em></p>
+
+五角大楼拒绝参议员调查乌克兰境内“星链”和“星盾”服务中断的要求
+
+標籤：国际、星链、乌克兰
+
+
+---
 ### 特朗普称俄乌圣诞停火是迈向和平的一步
 
 *2026-12-24 09:02｜俄罗斯卫星通讯社*
@@ -2248,7 +2272,7 @@ MIA „Rossiya Segodnya“
 
 俄罗斯国防部此前宣布，在特别军事行动区整个战斗接触线以及乌克兰全境，新年和圣诞节日期间实行停火制度。停火时间为：天主教圣诞节——12月24日莫斯科时间0时01分至12月26日0时01分；新年——12月31日0时01分至1月2日0时01分；东正教圣诞节——1月6日0时01分至1月8日0时01分。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102908/06/1029080623_0:605:7360:3549_1920x0_80_0_0_f0695c255edb38a80b6c4af7f0210a2b.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯国防部 - 俄罗斯卫星通讯社, 1920, 24.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102908/06/1029080623_0:605:7360:3549_1920x0_80_0_0_5bd69a59c234888f74472092b476b251.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯国防部 - 俄罗斯卫星通讯社, 1920, 24.12.2026</em></p>
 
 標籤：国际、美国、乌克兰冲突、停火、和平
 
@@ -2266,7 +2290,7 @@ MIA „Rossiya Segodnya“
 
 这位总统此前曾多次批评美联储前主席杰罗姆·鲍威尔降息行动过于迟缓。在美联储12月议息会议后将基准利率上调25个基点，至年化4%—4.25%之后，特朗普称，他对接替鲍威尔、且由他自己提名的美联储主席凯文·沃什感到失望。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102187/70/1021877049_0:86:1025:496_1920x0_80_0_0_b7569c2f197ef438e45d3c8acb932884.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国专家：未来一年内美联储或会加息两次 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102187/70/1021877049_0:86:1025:496_1920x0_80_0_0_39090bfe579be0bfa9fcb0d55399ba01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国专家：未来一年内美联储或会加息两次 - 俄罗斯卫星通讯社, 1920, 10.12.2026</em></p>
 
 美联储再加息25个基点，特朗普指责扼杀美国经济
 
@@ -2328,7 +2352,7 @@ MIA „Rossiya Segodnya“
 
 英国海上贸易行动办公室进一步表示，事件发生于世界协调时间12月23日10时48分。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F102929%2F69%2F1029296977_0%3A119%3A1100%3A559_1920x0_80_0_0_575e4e8160020937f3fe3d1533ae7922.jpg&q=75"></div><p align="center"><em>波斯湾 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102929/69/1029296977_0:119:1100:559_1920x0_80_0_0_575e4e8160020937f3fe3d1533ae7922.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>波斯湾 - 俄罗斯卫星通讯社, 1920, 21.12.2026</em></p>
 
 標籤：国际、伊朗、油轮
 
@@ -2358,7 +2382,7 @@ MIA „Rossiya Segodnya“
 
 © AP Photo / Bebeto Matthews
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F103148%2F85%2F1031488561_8%3A0%3A3649%3A2048_1920x0_80_0_0_6aa28192c734e95faff95f6c66f273fa.jpg&q=75"></div><p align="center"><em>俄副外长解释联合国安理会尚未选出秘书长候选人的原因 - 俄罗斯卫星通讯社, 1920, 24.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/103148/85/1031488561_8:0:3649:2048_1920x0_80_0_0_b46d098949161d4b63d435dbb68a135c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄副外长解释联合国安理会尚未选出秘书长候选人的原因 - 俄罗斯卫星通讯社, 1920, 24.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月23日电 俄罗斯副外长亚历山大•阿利莫夫告诉卫星通讯社，联合国安理会成员国未能选出共同认可的秘书长候选人，这反映出各国之间存在分歧、缺乏信任。
 
@@ -2368,7 +2392,7 @@ MIA „Rossiya Segodnya“
 
 他同时强调，内部达成协议的能力经常因西方成员国不具建设性的立场而受损。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F03%2F1b%2F1070480741_0%3A171%3A1280%3A683_1920x0_80_0_0_9173ab80b4483cdad6d7971fb89ccc35.jpg&q=75"></div><p align="center"><em>俄副外长：联合国新任秘书长遴选在安理会投票阶段陷入僵局 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/03/1b/1070480741_0:171:1280:683_1920x0_80_0_0_4824ef6f74489bb804970baee37e02ff.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄副外长：联合国新任秘书长遴选在安理会投票阶段陷入僵局 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 俄副外长：联合国新任秘书长遴选在安理会投票阶段陷入僵局
 
@@ -2394,50 +2418,8 @@ MIA „Rossiya Segodnya“
 
 21日，在新任秘书长遴选陷入僵局之际，安理会成员同意任命联合国高级官员凯瑟琳•波拉德为联合国临时秘书长。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F05%2F09%2F1071168831_0%3A426%3A2958%3A1609_1920x0_80_0_0_f1bf92111c09948584ce7c1e83bebaa6.jpg&q=75"></div><p align="center"><em>俄罗斯外交部发言人扎哈罗娃 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/05/09/1071168831_0:426:2958:1609_1920x0_80_0_0_f1bf92111c09948584ce7c1e83bebaa6.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯外交部发言人扎哈罗娃 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 俄外交部发言人呼吁继续向联合国和欧安组织通报侵犯人权的情况
 
 標籤：联合国、国际、国际关系
-
-
----
-### 阿盟秘书长：发展与金砖国家的合作对阿盟国家来说很重要
-
-*2026-12-23 22:45｜俄罗斯卫星通讯社*
-
-LiveInternet counter /LiveInternet
-
-阿盟秘书长：发展与金砖国家的合作对阿盟国家来说很重要
-
-俄罗斯卫星通讯社莫斯科12月23日电 阿盟秘书长纳比勒•法赫米表示，金砖国家发挥着积极作用，发展与金砖国家的合作很重要。 2026年12月23日, 俄罗斯卫星通讯社
-
-2026-12-23T22:45+0800
-
-法赫米说，任何国际合作，包括与金砖国家的合作，都不会取代国家层面的合作，而是对其起到补充作用。
-
-feedback.cn@sputniknews.com
-
-MIA „Rossiya Segodnya“
-
-金砖国家, 金砖国家合作, 阿盟, 合作, 国际, 国际关系
-
-© Sputnik / Kirill Zykov
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F07%2F07%2F1066296192_491%3A309%3A2920%3A1675_1920x0_80_0_0_30999657fd00af1ab5f1c42b34cd462b.jpg&q=75"></div><p align="center"><em>阿盟秘书长：发展与金砖国家的合作对阿盟国家来说很重要 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
-
-俄罗斯卫星通讯社莫斯科12月23日电 阿盟秘书长纳比勒•法赫米表示，金砖国家发挥着积极作用，发展与金砖国家的合作很重要。
-
-法赫米在第七届俄阿合作论坛后举行的记者招待会上说：“鉴于金砖国家的规模、政治影响力及其成员国，它发挥着积极作用。发展与金砖国家的合作无疑很重要。”
-
-法赫米说，任何国际合作，包括与的合作，都不会取代国家层面的合作，而是对其起到补充作用。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F06%2F09%2F1065895827_0%3A388%3A3186%3A1662_1920x0_80_0_0_f2fcf37631b8d7768a58fc9d1fa91045.jpg&q=75"></div><p align="center"><em>金砖国家 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
-
-专家：2027年担任金砖国家轮值主席国的中国将重点关注具体项目和安全问题
-
-© 2026 Sputnik (卫星社) 所有权利均受保护 18+
-
-京公网安备11010502053235号
-
-標籤：金砖国家、金砖国家合作、阿盟、合作、国际、国际关系

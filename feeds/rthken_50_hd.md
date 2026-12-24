@@ -1,3 +1,23 @@
+### Five missing after chemical plant explosion in Shanxi
+
+*2026-12-24 09:21｜Altis Wong*
+
+added by RTHK
+
+Five missing after chemical plant explosion in Shanxi
+
+2026-12-24 HKT 09:21
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882675_1_20261224091414.jpg&q=75"></div>
+
+Rescue operations and medical treatment are underway at the site of the explosion. Photo: Xinhua
+
+Five workers were reported missing and one was slightly injured after an explosion at a chemical plant in Xinjiang county in north China's Shanxi province on Wednesday, local authorities said on Thursday. The explosion occurred at around 10:10 p.m. at the county's economic and technological development zone, according to the county's emergency management bureau. On-site rescue operations and medical treatment are underway, and the cause of the explosion is under investigation. (Xinhua)
+
+Edited by Nazvi Careem
+
+
+---
 ### Catherine Pollard sworn in as UN interim leader
 
 *2026-12-24 07:59*
@@ -991,21 +1011,3 @@ Evening News on TV32 - Dec 22
 - A driver dies after his car crashes through the wall of a Mid-levels car park and plunges down a slope. - Restaurants and wet markets enjoy a boost in business as Hong Kong families celebrate winter solstice. - China warns of countermeasures if the US restricts the export of semi-conductor chips.
 
 Top stories for Tuesday, Dec 22, 2026
-
-
----
-### Flu bout leaves unvaccinated three-year-old critical
-
-*2026-12-22 18:39*
-
-added by RTHK
-
-Flu bout leaves unvaccinated three-year-old critical
-
-2026-12-22 HKT 18:39
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882481_1_20261222174205.jpg&q=75"></div>
-
-The Centre for Health Protection says the girl is in a critical condition at Prince of Wales Hospital. File photo: RTHK
-
-The Centre for Health Protection has reported a critical case involving severe paediatric influenza in an unvaccinated three-year-old girl with an underlying condition. The child developed a fever on Saturday and tested positive for influenza A the next day. She was taken to a private clinic and, later that same day, transferred to the accident and emergency department of Prince of Wales Hospital after suffering a seizure. She is now being treated in the paediatric intensive care unit and remains in a critical condition. Her clinical diagnosis was influenza A infection complicated by acute necrotising encephalopathy. A preliminary investigation found that the girl had not travelled during the incubation period, the centre said. A household contact of hers recently developed upper respiratory symptoms that did not require hospitalisation and has since recovered. Centre controller Edwin Tsui urged high-risk groups to get vaccinated immediately. He said an analysis showed that more than 90 percent of patients with severe influenza infection had personal risk factors, including not receiving the seasonal influenza vaccination (SIV) or having underlying illnesses. "Of the 12 cases of severe paediatric influenza infection recorded since October, none had received the 2026-27 SIV," Tsui said. "Receiving the SIV is the most effective way to prevent severe cases of seasonal influenza and its complications. "The SIV also reduces the risk of hospitalisation and death. "The CHP's analysis of data from the previous year also revealed that the rate of severe complications or death among unvaccinated children following influenza infection was approximately five times higher than that among vaccinated children." Tsui said the school vaccination outreach programme began in September. He urged parents whose children missed their school’s outreach day to take them to a private clinic participating in the vaccination subsidy scheme as soon as possible. He also advised parents to monitor their children closely and take them to an accident and emergency department immediately if their condition worsens with symptoms such as shortness of breath, wheezing, blue lips, chest pain, confusion, a persistent fever or convulsions. Other effective measures to reduce the spread of the disease include maintaining household hygiene, frequently cleaning and disinfecting frequently touched surfaces, practising good hand hygiene and ensuring proper indoor air circulation.

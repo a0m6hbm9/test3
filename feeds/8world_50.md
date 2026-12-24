@@ -12,7 +12,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/2026-12-14t083535z_1208912203_rc2sgna4xp6y_rtrmadp_3_myanmar-conflict.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F2026-12-14t083535z_1208912203_rc2sgna4xp6y_rtrmadp_3_myanmar-conflict.jpg%3Fitok%3D2u8KHgW-&q=75"></div>
 
 敏昂莱发表电视讲话说，停火期从今天（24日）持续到26日，但不包括自卫行动。（图：路透社）
 
@@ -42,7 +42,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/2026-12-22t133202z_208548005_rc2g8paz2r65_rtrmadp_3_ukraine-crisis-zelenskiy-ambassadors.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F2026-12-22t133202z_208548005_rc2g8paz2r65_rtrmadp_3_ukraine-crisis-zelenskiy-ambassadors.jpg%3Fitok%3D_7iW-dQM&q=75"></div>
 
 泽连斯基誓言，如果俄军违反停火协议，乌军将作出对等回应。（图：路透社）
 
@@ -62,7 +62,7 @@
 
 继特朗普与普京通话 俄乌互相空袭基础设施
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/03/19/00000.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F19%2F00000.png%3Fitok%3DihF9x72d&q=75"></div>
 
 標籤：停火协议、ceasefire、ceasefire agreement、乌克兰危机 (1550286)
 
@@ -84,7 +84,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_083458.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_083458.png%3Fitok%3Dso646zEy&q=75"></div>
 
 法国负责签发官方记者证的机构遭人入侵，导致近15万7000人的个人资料外泄。（图：法新社）
 
@@ -118,7 +118,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_075134.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_075134.png%3Fitok%3DNVc-76qm&q=75"></div>
 
 砂拉越政府暂停政府服务的电子付款设施。（图：Sarawak Tribune）
 
@@ -472,11 +472,11 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 警方说，司机相信有精神疾病病史，目前没有证据显示这是一起恐怖袭击事件。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/untitled_design_2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Funtitled_design_2.jpg%3Fitok%3D1PEUEiww&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/untitled_design_1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Funtitled_design_1.jpg%3Fitok%3DQFfiBl1h&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/untitled_design.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Funtitled_design.jpg%3Fitok%3D95BAAAr-&q=75"></div>
 
 网上流传的视频显示，一辆白色巴士在多个车道之间来回穿行，并同其他车辆发生擦撞，多辆警车在后方追赶。
 

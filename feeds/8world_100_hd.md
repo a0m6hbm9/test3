@@ -12,7 +12,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/2026-12-14t083535z_1208912203_rc2sgna4xp6y_rtrmadp_3_myanmar-conflict.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F2026-12-14t083535z_1208912203_rc2sgna4xp6y_rtrmadp_3_myanmar-conflict.jpg%3Fitok%3D2u8KHgW-&q=75"></div>
 
 敏昂莱发表电视讲话说，停火期从今天（24日）持续到26日，但不包括自卫行动。（图：路透社）
 
@@ -42,7 +42,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/2026-12-22t133202z_208548005_rc2g8paz2r65_rtrmadp_3_ukraine-crisis-zelenskiy-ambassadors.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F2026-12-22t133202z_208548005_rc2g8paz2r65_rtrmadp_3_ukraine-crisis-zelenskiy-ambassadors.jpg%3Fitok%3D_7iW-dQM&q=75"></div>
 
 泽连斯基誓言，如果俄军违反停火协议，乌军将作出对等回应。（图：路透社）
 
@@ -62,7 +62,7 @@
 
 继特朗普与普京通话 俄乌互相空袭基础设施
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/03/19/00000.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F19%2F00000.png%3Fitok%3DihF9x72d&q=75"></div>
 
 標籤：停火协议、ceasefire、ceasefire agreement、乌克兰危机 (1550286)
 
@@ -84,7 +84,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_083458.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_083458.png%3Fitok%3Dso646zEy&q=75"></div>
 
 法国负责签发官方记者证的机构遭人入侵，导致近15万7000人的个人资料外泄。（图：法新社）
 
@@ -118,7 +118,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_075134.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_075134.png%3Fitok%3DNVc-76qm&q=75"></div>
 
 砂拉越政府暂停政府服务的电子付款设施。（图：Sarawak Tribune）
 
@@ -472,11 +472,11 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 警方说，司机相信有精神疾病病史，目前没有证据显示这是一起恐怖袭击事件。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/untitled_design_2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Funtitled_design_2.jpg%3Fitok%3D1PEUEiww&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/untitled_design_1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Funtitled_design_1.jpg%3Fitok%3DQFfiBl1h&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/untitled_design.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2Funtitled_design.jpg%3Fitok%3D95BAAAr-&q=75"></div>
 
 网上流传的视频显示，一辆白色巴士在多个车道之间来回穿行，并同其他车辆发生擦撞，多辆警车在后方追赶。
 
@@ -2278,111 +2278,131 @@ English Premier League
 
 
 ---
-### 携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑
+### 《才华横溢出新秀》出身艺人疑涉爱情诈骗，被指以发展亲密关系为诱饵索取游戏点卡
 
-*2026-12-24 07:43｜林家豪*
+*2026-12-24 09:17｜vibes by 8world*
 
-摘要：YES 933全新傍晚节目《丰华秀》将于2027年1月4日开播，由陈廷丰与钟坤华搭档，4pm至8pm带来音乐潮流、艺人动态与轻松对谈。
+摘要：本地艺人郭鑫被匿名网民指控，称有人冒用其身份，以发展恋爱及亲密关系为承诺，要求购买价值200元的Razer Gold游戏点卡，疑似涉及爱情诈骗。
 
-陈廷丰从午间转战黄金时段，坦言没有“升级”感；他看好与钟坤华合作默契，也更关注拓宽视野与自我成长。
+爆料者指双方于12月16日至21日通过Telegram联系，对方账号名“bryankgx”与郭鑫IG账号相同，但不同于其简介所列Telegram账号；爆料者称已报警。
 
-陈廷丰自评广播表现为6.8分，认为仍有进步空间；谈到萧嘉蕙离开YES 933转战CAPITAL 958，他送上“顺其自然”的祝福。
+午言媒体表示已知悉事件并着手调查，同时否认有关指控属实，称若有需要将报案并配合有关当局。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_alicefung.png%3Fitok%3DczvhPUNI&q=75"></div><p align="center"><em>晒入院病床照，冯素波自封“住院CEO”</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_bryankok_starsearch_noontalk.jpg%3Fitok%3Dn5boWVaI&q=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
+
+曾跻身《才华横溢出新秀2019》24强的本地艺人郭鑫，被指以发展恋爱及亲密关系为承诺，要求一名网民购买价值200元的游戏点卡，疑似涉及爱情诈骗。所属经纪公司午言媒体否认有关指控，目前正着手调查此事。
+
+据本地英文媒体AsiaOne报道，一名匿名人士通过电邮爆料，声称一名自称郭鑫的人说服其购买价值200元的Razer Gold游戏点卡，并承诺进一步发展恋爱及亲密关系，最终却没有履行承诺。
+
+根据爆料者提供的Telegram聊天截图，双方于12月16日至21日期间互传信息，自称郭鑫的人使用的账号名称为“bryankgx”，与郭鑫的Instagram账号名称相同。不过，郭鑫在IG个人简介中所附的Telegram账号名称为“Bryankgxlife”。
+
+聊天记录显示，自称郭鑫的人多次要求爆料者交出游戏点卡兑换码，并答应提供WhatsApp号码，以便双方转到该平台继续联系。
+
+当爆料者询问两人是否仍会发生亲密关系时，对方回应：“当然，时机到了就会。”
+
+随后，对方又以工作需要为由催促爆料者交出兑换码，并表达不满。爆料者则质疑对方彻夜打游戏，还谎称点卡是工作所需，试图让自己产生愧疚感。
+
+爆料者交出兑换码后，对方却提出提供英国电话号码，声称自己的WhatsApp账号与经纪人绑定，主要用于处理工作事务。
+
+爆料者坚持索取新加坡电话号码，并指责对方是骗子，称自己交出兑换码近11个小时后，对方仍未兑现承诺，还不断找借口及无视信息。
+
+爆料者声称已就此事报警，并表示将向午言媒体、相关直播销售平台及本地媒体揭露此事。
+
+午言媒体回应询问时表示，公司已知悉有关指控，目前正在调查此事。
+
+公司强调，有关指控并不属实，若有必要，将向警方报案，并与有关当局密切合作。
+
+郭鑫当初参加《才华横溢出新秀2019》踏入演艺圈，目前是午言媒体旗下艺人，同时也是内容创作者及直播主，活跃于社交媒体、时尚及品牌合作领域。
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：Bryan Kok、郭鑫、Star Search 2019、才华横溢出新秀
+
+
+---
+### 亚洲电影学院不只教拍电影，Simon David Hunter要助年轻电影人走向国际
+
+*2026-12-24 09:10｜林家豪*
+
+摘要：亚洲电影学院（ASI）由Simon David Hunter担任主席，依托长信传媒资源，整合教育、制作、发行、开发及文化，主打以职业发展为导向的电影培训。
+
+Simon David Hunter盼5年内推动学院推出作品，并协助毕业生成立制作公司；ASI也拓展中国、印度、中东及东南亚合作，并衔接澳大利亚格里菲斯大学。
+
+他以李小龙为例，鼓励年轻电影人勇于实践、建立个人声音，强调电影创作关键不只在技术，更在价值观与真实表达。
+
+对AI冲击影视业，Simon David Hunter认为AI是高效工具，但人类的生命经验、灵感与不完美，仍是精彩故事无可取代的核心。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_bryankok_starsearch_noontalk.jpg%3Fitok%3DhO8ewciy&q=75"></div><p align="center"><em>《才华横溢出新秀》出身艺人疑涉爱情诈骗，被指以发展亲密关系为诱饵索取游戏点卡</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
-陈廷丰与师父钟坤华搭档主持的YES 933全新傍晚时段《丰华秀》，将于2027年1月4日登场，从4pm至8pm时为听众送上最新音乐潮流、艺人动态及轻松有趣的对谈。
+长信传媒旗下的亚洲电影学院（ASI）由Simon David Hunter担任主席，致力于为年轻电影人铺设通往国际影坛的道路。他分享学院的教育理念与未来发展蓝图，也鼓励年轻电影人从李小龙身上汲取创作灵感。
 
-从午间班转战傍晚黄金时段，陈廷丰接受vibes访问时透露，自己的心情相当平淡，并没有“升级”的感觉。他认为，随着时代改变及社交媒体普及，即使不主持黄金时段，也有许多被看见的机会。
+Simon David Hunter接受vibes专访时透露，得知自己将出任学院主席时，心情无比兴奋，能够从零开始打造全新的学院，并有影视制作公司作为后盾，对他而言犹如梦想成真。
 
-曾在台湾担任娱乐影音记者5年多的陈廷丰，2022年夺得DJ选秀节目《寻找星声音》冠军，随后加入YES 933。
+ASI整合教育、制作、发行、开发及文化5大领域，为学生建立与影视产业接轨的生态圈。
 
-如今与当年比赛的导师钟坤华成为搭档，他直呼“有缘”，更搞笑表示：“从比赛的时候就一口咬定要我，现在还死死咬着不放是怎样？”
+“许多教育机构以获取文凭为培训目标，当学生站在台上领取文凭，双方的关系就结束了。我们则是以职业发展为培训目标。”
 
-两人都有在台湾留学的经历，思路、创意及对广播工作的要求也相当一致，因此陈廷丰并不担心合作上的磨合问题，反而更在意个人成长。
+凭借母公司长信传媒的资源，ASI能直接为毕业生提供参与影视制作的机会，尽管无法保证每名毕业生都能参与制作项目。
 
-“我觉得我现在吸收的内容很有限，要怎么样把我的圈圈放大？这是我比较担心的。”
+“与其说我们是一所与制作公司有合作关系的培训机构，不如说我们更像是一家提供培训的制作公司。”
 
-向来在晚上比较活跃的他，也担心个人创作时间受到压缩，至于会否影响与朋友聚餐，他则笑称自己没什么朋友会约他吃饭。
+展望未来5年，Simon David Hunter希望学院推出影视作品，并协助毕业生创立自己的制作公司。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_tantingfong_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：陈廷丰IG)</em></p>
+ASI也积极拓展中国、印度、中东及东南亚的合作网络，并与澳大利亚格里菲斯大学建立升学衔接安排，让新加坡年轻电影人有机会建立海外人脉，促进跨国联合制作。
 
-陈廷丰以“一场非常热闹的show”形容《丰华秀》，希望听众在欢笑之余也能增长知识。他也期待有机会访问台湾女星王净，欣赏她演技好、可爱，工作认真又有趣。
+学院也有意邀请国际及本地影视工作者分享经验，致力成为凝聚影视业界人士的交流平台。
 
-对于能否凭新节目角逐《红星大奖》，陈廷丰抱持佛系心态。而回顾自己的广播生涯，他仅给自己打了6.8分（满分10分），认为仍有进步空间，但会继续走下去，因为这份工作让他感到快乐。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_simondavidhunter_03.jpg%3Fitok%3Dr2R5xdsx&q=75"></div>
 
-他也不担心听众比较新旧组合，认为不同搭档自然会擦出不一样的火花。“我一直觉得自己是水，你给我什么样的瓶子，我就去顺应那个瓶子的形状。”
+欣赏李小龙的Simon David Hunter，特别喜欢他的电影《唐山大兄》，并认为这位文化偶像不仅启发了许多人，更为许多动作巨星开辟道路。而透过李小龙女儿李香凝的分享，也让他对李小龙较少为外界所了解的哲学思想产生浓厚兴趣。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_tantingfong_02.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：YES 933 FB）</em></p>
+他认为，李小龙给予新一代电影人的两大启示，就是付诸行动及寻找自己的声音。不少创作者往往担心自己的作品不够好，但无论是编写剧本、拍摄电影或创作音乐，唯有真正付诸实践，才能知道自己是否做得到。
 
-在YES 933服务约24年的萧嘉蕙，已于12月18日正式告别该台及午间节目《午刻乐乐》，即将转战CAPITAL 958。
+“不要试图成为Quentin Tarantino，也不要试图模仿王家卫，你永远不会赢。你必须找到属于自己的声音，真实、诚恳地表达自己。”
 
-萧嘉蕙是陈廷丰的首位正式广播搭档，两人个性、生活习惯及价值观相近，也造就了节目中互相调侃、拌嘴的有趣互动。“嘉蕙平常是一个很严肃、很严厉的形象，但她私底下挺疯的。”
+相较于摄影、剪辑等技术层面的训练，他认为确立个人价值观，以及发掘自己真正想拍摄的题材，才是电影创作最困难的部分。
 
-陈廷丰形容萧嘉蕙是个会“想很多”的人，因此特地送上“顺其自然”4字祝福，相信她会明白自己的用意。
+“每一名电影人都是哲学家。你的故事就是你的哲学。”
 
-面对听众的不舍，他则豁达表示：“人生就是不断前进嘛，这个组合给你一些好笑的瞬间、一些难忘的时刻，我觉得就够了。”
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_simondavidhunter_02.jpg%3Fitok%3D65uqbGVP&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F30%2F20261130_ent_dj-peifen-jiahui.jpg%3Fitok%3DFxU34kKa&q=75"></div><p align="center"><em>新传媒3大中文电台大洗牌！林佩芬、吕霖轩加入LOVE 972、萧嘉蕙过档CAPITAL 958</em></p>
+面对人工智能（AI）改变影视创作模式，Simon David Hunter并不担心人类被取代。他肯定AI是功能强大的工具，尤其在资料搜集方面能节省大量时间，却认为人类的创作灵感及生命经历难以复制。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/06/12/20260612_ent_mark_lee_tingfong_01.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>这些英文量词你会吗？跟着李国煌和陈廷丰一起学！</em></p>
+他设想，未来观众或许只需向AI提出要求，就能生成一部以1960年代纽约为背景的电影。然而，即使市面上有不少传授剧本结构及创作技巧的书籍，至今仍没有人能找出造就精彩故事的算法。他认为，创作中那一瞬间迸发的灵感，依然源自人类的心灵。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/24/20260324_ent_zhuzeliangtantingfong.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>朱泽亮若得“最佳主持人（广播/播客类）”要重拾吉他，陈廷丰自认得“最佳潜力星”几率不高！</em></p>
+“正如有人说过，AI没有创伤，而创伤可以孕育出精彩的故事。”
 
----
+他也指出，现实世界并非事事完美，而AI即使试图重现现实中的不完美，也难以做到自然真实。因此，无论AI生成的角色多么逼真，人眼仍能察觉其中的违和感。“AI电影将自成一种类型，就像动画一样。未来，我们将拥有AI电影、动画及传统电影。”
 
----
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ent_asi_01.jpeg%3Fitok%3DKnrxwHRi&q=75"></div><p align="center"><em>亚洲电影学院于新加坡正式开幕，李小龙女儿李香凝出席剪彩！</em></p>
 
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F20261207_ent_shannonlee_01.jpg%3Fitok%3D12LyidXY&q=75"></div><p align="center"><em>20261207 ent shannonlee 01</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F28%2F20261128_ent_movies_golden_singa_awards_6.jpg%3Fitok%3Dcmq3siG4&q=75"></div><p align="center"><em>【金狮大赏】功夫巨星李小龙获追颁“特别贡献奖”，女儿李香凝感性致敬</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：YES 933、陈廷丰、Tan Ting Fong、钟坤华、Zhong Kun Hua
-
-
----
-### 涉嫌闯红灯撞伤老伯，本地知名电影人云晖翔被控危险驾驶！
-
-*2026-12-23 15:56｜vibes by 8world*
-
-摘要：本地电影人云晖翔因涉嫌危险驾驶导致他人受伤，23日在国家法院被控；案情指他开车闯红灯，撞伤一名正在过马路的79岁老伯。
-
-事故发生于2月12日4.46pm，地点在宏茂桥3道与宏茂桥8道交界处、朝后港2道方向路段；案件展期至2027年1月25日过堂。
-
-控方表示，若云晖翔认罪，将申请罚款8000元至9000元，并吊销各级驾照21个月至24个月；罪成最高可罚1万元、监禁最长两年，或两者兼施。
-
-云晖翔是本地资深电影人，曾监制《小孩不笨》《881》等作品，2015年联合执导《1965》，其后创办Blue3Asia继续制作影视作品。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
-
-（综合讯）本地知名电影人云晖翔涉嫌开车闯红灯，撞伤一名79岁老伯，今天（23日）被控上庭。
-
-现年68岁的云晖翔在国家法院面对一项危险驾驶导致他人受伤的控状。
-
-根据控状，事故发生在今年2月12日4.46pm，位于宏茂桥3道与宏茂桥8道交界处，朝后港2道方向的路段。
-
-云晖翔当时涉嫌在交通灯亮红灯时继续行驶，撞上一名正在人行过道过马路的79岁老伯，导致对方受伤。
-
-控方指出，若云晖翔认罪，将要求法官判他罚款$8000至$9000，以及吊销各级驾照21个月至24个月。案件展期至2027年1月25日过堂。
-
-危险驾驶导致他人受伤的罪名一旦成立，可面对最高1万元罚款、最长两年监禁，或两者兼施。
-
-云晖翔在本地电影圈耕耘多年，早年任职星霖电影期间，曾监制多部卖座电影，包括梁志强执导的《梁婆婆重出江湖》、《小孩不笨》和《跑吧孩子》，以及陈子谦执导的“881”和《12莲花》等。
-
-他于2015年联合执导电影“1965”，之后自立门户创办Blue3Asia，陆续制作多部短片及微电影作品。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F27%2F20261127_ent_ai_bruce_lee_01.jpeg%3Fitok%3DOi-XuIlh&q=75"></div><p align="center"><em>AI李小龙有望“重出江湖”？女儿李香凝携手武贝导演酝酿新作！</em></p>
 
 ---
 
@@ -2396,83 +2416,7 @@ English Premier League
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
-標籤：云晖翔、daniel yun
-
-
----
-### 不舍《双节坤佳》拆伙，钟坤华期待师徒联手再创高峰！
-
-*2026-12-23 18:11｜林家豪*
-
-摘要：YES 933傍晚节目将调整，《双节坤佳》从2027年1月4日起换成钟坤华与陈廷丰搭档的《丰华秀》，内容锁定音乐潮流、艺人动态和轻松对谈。
-
-钟坤华、张颖双、陈启佳曾在2025年凭节目拿下《红星大奖》“最佳电台节目”，如今拆伙虽让人不舍，但也为节目注入新鲜感。
-
-钟坤华曾是陈廷丰在《寻找星声音》的导师，师徒早有默契；他看好双男组合潜力，盼听众尽快接受，并再把广播推向高峰。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：钟坤华提供）</em></p>
-
-主打年轻听众的YES 933迎来全新阵容，原本由钟坤华、张颖双和陈启佳主持的傍晚下班时段《双节坤佳》，将从2027年1月4日起迎来新组合，由陈廷丰与师父钟坤华搭档主持全新时段《丰华秀》，为听众送上最新音乐潮流、艺人动态及轻松有趣的对谈。
-
-钟坤华接受vibes访问时透露，他与张颖双先成为广播搭档，陈启佳随后加入，3人于2025年获得《红星大奖》的“最佳电台节目”奖项。
-
-原以为获奖后还能继续携手打拼，如今组合拆伙，难免感到可惜和不舍。不过，从事广播多年的他也深知合久必分是不变的定律，适时调整搭档组合，也能为听众带来新鲜感。
-
-不少听众也通过节目及社媒上表达不舍，直言早已习惯3人的声音，也喜欢他们之间的默契。
-
-钟坤华也认为，团队曾获得奖项肯定，也算是为这段合作交出了一张成绩单。
-
-“我已经对听众、老板、自己和这个团队有交代了，所以我可以move on了。现在更有一种跃跃欲试的感觉，跟新的搭档还可以做出什么不一样的东西？”
-
-从在DJ选秀节目《寻找星声音》中担任陈廷丰的导师，到如今正式成为广播搭档，钟坤华与陈廷丰早已建立一定的默契和情感基础。陈廷丰初入电台时，也曾跟随钟坤华学习广播主持。
-
-钟坤华欣慰见证冠军徒弟这些年来的蜕变：“他一开始不是那种外向的个性，也不是那种喜欢表演的人，但这几年大家都可以看到，他什么都可以了，打通任督二脉了！”
-
-两人对新节目的方向有不少共识，也有许多想共同实现的新点子。钟坤华更以“丰富、疯狂、华丽、滑稽”形容《丰》的节目风格。
-
-“我对廷丰很有信心，非常相信他。我完全不担心，也不害怕，更多的是期待。”
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_03.jpg?w=1200&ssl=1&quality=75"></div>
-
-从两女一男变成双男组合，钟坤华坦言，少了女性观点的分享，加上下班黄金时段鲜少出现双男组合，如何让听众适应是两人面对的一大挑战。
-
-他也不忘幽默祝福两位旧搭档张颖双、陈启佳，笑称她们即将各自与比自己更年轻的“鲜肉”合作，希望她们好好享受新搭档带来的青春与活力。
-
-对于即将展开的师徒合作，他则寄语：“希望我们能玩得很开心，然后把广播带到另一个高峰。”
-
-至于能否再度问鼎“最佳电台节目”奖，他抱持顺其自然的心态，现阶段最大的目标是让听众尽快接受并喜欢新组合。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F30%2F20261130_ent_dj-peifen-jiahui.jpg%3Fitok%3DFxU34kKa&q=75"></div><p align="center"><em>新传媒3大中文电台大洗牌！林佩芬、吕霖轩加入LOVE 972、萧嘉蕙过档CAPITAL 958</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/04/06/20260406_ent_kunhua_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>配音邀约竟是诈骗圈套，YES 933 DJ钟坤华差点中招！</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/03/20260303_ent_sa2026_kunhua_1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>《红星大奖2026》若蝉联奖项，钟坤华将变身“帮佣”？</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/08/20260208_ent_kunhua_meigui_01.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>和高美贵自费制作本地电视剧歌曲MV完结篇，钟坤华：差点难产！</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/07/20250707_ent_kunhua_02.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>【红星30】连中双元！钟坤华夺“最佳主持人（广播/播客类）”，感谢总理黄循财！</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：YES 933、钟坤华、Zhong Kun Hua、陈廷丰、Tan Ting Fong
+標籤：亚洲电影学院、Asian Screen Institute、ASI、Simon David Hunter、长信传媒
 
 
 ---
@@ -2492,7 +2436,7 @@ BTS此趟狮城行除了开唱，也走访多处热门地点，行程横跨餐�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_bryankok_starsearch_noontalk.jpg%3Fitok%3DhO8ewciy&q=75"></div><p align="center"><em>《才华横溢出新秀》出身艺人疑涉爱情诈骗，被指以发展亲密关系为诱饵索取游戏点卡</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
@@ -2554,7 +2498,7 @@ TWG Tea同步推荐1.2ℓ宜兴紫砂茶壶，售价$188，并推出传统杏仁
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_bryankok_starsearch_noontalk.jpg%3Fitok%3DhO8ewciy&q=75"></div><p align="center"><em>《才华横溢出新秀》出身艺人疑涉爱情诈骗，被指以发展亲密关系为诱饵索取游戏点卡</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
@@ -2622,9 +2566,11 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_bryankok_starsearch_noontalk.jpg%3Fitok%3DhO8ewciy&q=75"></div><p align="center"><em>《才华横溢出新秀》出身艺人疑涉爱情诈骗，被指以发展亲密关系为诱饵索取游戏点卡</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F16%2F20261216_ls_christmas-kid-friendly-activities-cover.gif%3Fitok%3DZEstnmeB&q=75"></div>
 
 （图：Blue Sky Events、ORBA、Mandi Wildlife Group、A Christmas Story）
 
@@ -2954,75 +2900,59 @@ orchardgateway今年推出“Buttery Christmas with Butterbear”圣诞主题活
 
 
 ---
-### 亚洲电影学院不只教拍电影，Simon David Hunter要助年轻电影人走向国际
+### 周杰伦晒出与昆凌的甜蜜合照，夫妻俩提前送上圣诞祝福！
 
-*2026-12-24 09:10｜林家豪*
+*2026-12-24 09:27｜vibes by 8world*
 
-摘要：亚洲电影学院（ASI）由Simon David Hunter担任主席，依托长信传媒资源，整合教育、制作、发行、开发及文化，主打以职业发展为导向的电影培训。
+（综合讯）周杰伦与昆凌结婚11年，婚后育有2女1子，一家5口过着幸福的生活。圣诞节将至，昨天（23日）周杰伦在社媒晒出一系列与昆凌的甜蜜合照，提前向大家献上圣诞祝福，夫妻俩恩爱模样瞬间闪瞎一票网友。照片中，周杰伦头戴黑色毛帽，身穿深色外套，搭配休闲短裤，造型相当率性。昆凌则戴着深色棒球帽，留着一头柔顺长发，身穿黑色休闲上衣搭配牛仔裤，打扮简约却不失甜美，两人坐在布满圣诞灯饰、挂满红色及金色装饰球的圣诞树旁，浓厚的节庆氛围相当浪漫。周杰伦以英文写下圣诞祝福，帖文曝光后，网友纷纷涌入留言区直呼，不少歌迷应景点播周杰伦的歌曲《圣诞星》，留言区充满浓浓的圣诞气息。
 
-Simon David Hunter盼5年内推动学院推出作品，并协助毕业生成立制作公司；ASI也拓展中国、印度、中东及东南亚合作，并衔接澳大利亚格里菲斯大学。
+摘要：圣诞节将至，周杰伦23日在社媒晒出与昆凌的甜蜜合照，并提前向大家送上圣诞祝福。
 
-他以李小龙为例，鼓励年轻电影人勇于实践、建立个人声音，强调电影创作关键不只在技术，更在价值观与真实表达。
+照片中，周杰伦与昆凌坐在挂满灯饰和装饰球的圣诞树旁，造型休闲，节庆气氛浓厚。
 
-对AI冲击影视业，Simon David Hunter认为AI是高效工具，但人类的生命经验、灵感与不完美，仍是精彩故事无可取代的核心。
+周杰伦以英文发文后，网友纷纷留言互动，还有歌迷应景点播《圣诞星》。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
+《才华横溢出新秀》出身艺人疑涉爱情诈骗，被指以发展亲密关系为诱饵索取游戏点卡
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_bryankok_starsearch_noontalk.jpg%3Fitok%3DhO8ewciy&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_simondavidhunter_01.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（摄影：林家豪）</em></p>
+携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑
 
-长信传媒旗下的亚洲电影学院（ASI）由Simon David Hunter担任主席，致力于为年轻电影人铺设通往国际影坛的道路。他分享学院的教育理念与未来发展蓝图，也鼓励年轻电影人从李小龙身上汲取创作灵感。
+亚洲电影学院不只教拍电影，Simon David Hunter要助年轻电影人走向国际
 
-Simon David Hunter接受vibes专访时透露，得知自己将出任学院主席时，心情无比兴奋，能够从零开始打造全新的学院，并有影视制作公司作为后盾，对他而言犹如梦想成真。
+（综合讯）与昆凌结婚11年，婚后育有2女1子，一家5口过着幸福的生活。圣诞节将至，昨天（23日）周杰伦在社媒晒出一系列与昆凌的甜蜜合照，提前向大家献上圣诞祝福，夫妻俩恩爱模样瞬间闪瞎一票网友。
 
-ASI整合教育、制作、发行、开发及文化5大领域，为学生建立与影视产业接轨的生态圈。
+照片中，周杰伦头戴黑色毛帽，身穿深色外套，搭配休闲短裤，造型相当率性。昆凌则戴着深色棒球帽，留着一头柔顺长发，身穿黑色休闲上衣搭配牛仔裤，打扮简约却不失甜美，两人坐在布满圣诞灯饰、挂满红色及金色装饰球的圣诞树旁，浓厚的节庆氛围相当浪漫。
 
-“许多教育机构以获取文凭为培训目标，当学生站在台上领取文凭，双方的关系就结束了。我们则是以职业发展为培训目标。”
+周杰伦以英文写下圣诞祝福，帖文曝光后，网友纷纷涌入留言区直呼，不少歌迷应景点播周杰伦的歌曲《圣诞星》，留言区充满浓浓的圣诞气息。
 
-凭借母公司长信传媒的资源，ASI能直接为毕业生提供参与影视制作的机会，尽管无法保证每名毕业生都能参与制作项目。
+View this post on Instagram
 
-“与其说我们是一所与制作公司有合作关系的培训机构，不如说我们更像是一家提供培训的制作公司。”
+上次连球都没碰到……周杰伦再获澳网邀请，发文问网友：该不该再战？
 
-展望未来5年，Simon David Hunter希望学院推出影视作品，并协助毕业生创立自己的制作公司。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2F20261217_ent_jay-chou_01.jpg%3Fitok%3DgCi82iWF&q=75"></div>
 
-ASI也积极拓展中国、印度、中东及东南亚的合作网络，并与澳大利亚格里菲斯大学建立升学衔接安排，让新加坡年轻电影人有机会建立海外人脉，促进跨国联合制作。
+王子婚外情传踩周杰伦地雷，昆凌以“卖房”为由请他搬离豪宅
 
-学院也有意邀请国际及本地影视工作者分享经验，致力成为凝聚影视业界人士的交流平台。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F14%2F20261214_ent_prince_taiwan_hannahquinlivan.jpg%3Fitok%3DG_FJOgVC&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_simondavidhunter_03.jpg?w=1200&ssl=1&quality=75"></div>
+华裔厨师纽约地铁遇袭身亡！周杰伦、林俊杰悲痛发声，王力宏捐出演唱会收益
 
-欣赏李小龙的Simon David Hunter，特别喜欢他的电影《唐山大兄》，并认为这位文化偶像不仅启发了许多人，更为许多动作巨星开辟道路。而透过李小龙女儿李香凝的分享，也让他对李小龙较少为外界所了解的哲学思想产生浓厚兴趣。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F10%2F20261210_ent_jay-chou-jj-lin-jacky-liang_01.jpg%3Fitok%3De3_9owQi&q=75"></div>
 
-他认为，李小龙给予新一代电影人的两大启示，就是付诸行动及寻找自己的声音。不少创作者往往担心自己的作品不够好，但无论是编写剧本、拍摄电影或创作音乐，唯有真正付诸实践，才能知道自己是否做得到。
+“林俊杰”、“周杰伦”担任婚礼嘉宾？网友：分不出真假
 
-“不要试图成为Quentin Tarantino，也不要试图模仿王家卫，你永远不会赢。你必须找到属于自己的声音，真实、诚恳地表达自己。”
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2F20261123_ent_jay-chou-jj-lin-lookalike_01.jpg%3Fitok%3Dv96666y2&q=75"></div>
 
-相较于摄影、剪辑等技术层面的训练，他认为确立个人价值观，以及发掘自己真正想拍摄的题材，才是电影创作最困难的部分。
+周杰伦晒出与昆凌的甜蜜合照，夫妻俩提前送上圣诞祝福！
 
-“每一名电影人都是哲学家。你的故事就是你的哲学。”
+【JB吃喝玩乐】新山Sutera Mall圣诞+跨年活动 出动100架无人机灯光秀
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_simondavidhunter_02.jpg?w=1200&ssl=1&quality=75"></div>
-
-面对人工智能（AI）改变影视创作模式，Simon David Hunter并不担心人类被取代。他肯定AI是功能强大的工具，尤其在资料搜集方面能节省大量时间，却认为人类的创作灵感及生命经历难以复制。
-
-他设想，未来观众或许只需向AI提出要求，就能生成一部以1960年代纽约为背景的电影。然而，即使市面上有不少传授剧本结构及创作技巧的书籍，至今仍没有人能找出造就精彩故事的算法。他认为，创作中那一瞬间迸发的灵感，依然源自人类的心灵。
-
-“正如有人说过，AI没有创伤，而创伤可以孕育出精彩的故事。”
-
-他也指出，现实世界并非事事完美，而AI即使试图重现现实中的不完美，也难以做到自然真实。因此，无论AI生成的角色多么逼真，人眼仍能察觉其中的违和感。“AI电影将自成一种类型，就像动画一样。未来，我们将拥有AI电影、动画及传统电影。”
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/01/20261201_ent_asi_01.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>亚洲电影学院于新加坡正式开幕，李小龙女儿李香凝出席剪彩！</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/07/20261207_ent_shannonlee_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261207 ent shannonlee 01</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/28/20261128_ent_movies_golden_singa_awards_6.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>【金狮大赏】功夫巨星李小龙获追颁“特别贡献奖”，女儿李香凝感性致敬</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/27/20261127_ent_ai_bruce_lee_01.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>AI李小龙有望“重出江湖”？女儿李香凝携手武贝导演酝酿新作！</em></p>
+准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！
 
 ---
 
@@ -3036,7 +2966,7 @@ ASI也积极拓展中国、印度、中东及东南亚的合作网络，并与�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
-標籤：亚洲电影学院、Asian Screen Institute、ASI、Simon David Hunter、长信传媒
+標籤：周杰伦、Jay Chou、昆凌、Hannah Quinlivan、圣诞2026
 
 
 ---
@@ -3054,9 +2984,9 @@ ASI也积极拓展中国、印度、中东及东南亚的合作网络，并与�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_bryankok_starsearch_noontalk.jpg%3Fitok%3DhO8ewciy&q=75"></div><p align="center"><em>《才华横溢出新秀》出身艺人疑涉爱情诈骗，被指以发展亲密关系为诱饵索取游戏点卡</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_alicefung.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_alicefung.png%3Fitok%3DhMm8090j&q=75"></div>
 
 （综合讯）82岁资深艺人冯素波出道多年，近年除了继续参与演艺工作，也经常通过社媒分享生活点滴。然而，她今年健康状况频亮红灯，多次发文交代身体情况。她昨天（23日）在IG晒出身处病房的照片，感叹“计划赶不上变化”，透露自己突然入院的消息，引起网民关注。
 
@@ -3070,11 +3000,11 @@ ASI也积极拓展中国、印度、中东及东南亚的合作网络，并与�
 
 她还打趣称：“照片中的我，打着电话，证明我的脑还行得走得，不用担心。我会乖乖休养快些康复！”
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/10/20261010_ent_alice_fung_04.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>凌晨3am晒憔悴近照，前TVB老戏骨冯素波：我真的病倒了</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F10%2F20261010_ent_alice_fung_04.jpg%3Fitok%3DVsUTGf6J&q=75"></div><p align="center"><em>凌晨3am晒憔悴近照，前TVB老戏骨冯素波：我真的病倒了</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/10/09/20241009_ent_cantoneseopera_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>携冯素波、吕珊丶尹光来新演出粤剧 米雪以“双重身份”上阵</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F09%2F20241009_ent_cantoneseopera_01.jpg%3Fitok%3DT84a28hx&q=75"></div><p align="center"><em>携冯素波、吕珊丶尹光来新演出粤剧 米雪以“双重身份”上阵</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/05/05/20240505_ent_alice-fung-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>从影逾70年 80岁冯素波获法国坎城世界影展“最佳女演员”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F05%2F05%2F20240505_ent_alice-fung-1.jpg%3Fitok%3DvEFpotOT&q=75"></div><p align="center"><em>从影逾70年 80岁冯素波获法国坎城世界影展“最佳女演员”</em></p>
 
 ---
 
@@ -3108,11 +3038,11 @@ ASI也积极拓展中国、印度、中东及东南亚的合作网络，并与�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_bryankok_starsearch_noontalk.jpg%3Fitok%3DhO8ewciy&q=75"></div><p align="center"><em>《才华横溢出新秀》出身艺人疑涉爱情诈骗，被指以发展亲密关系为诱饵索取游戏点卡</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_fashion_advantages-of-having-curly-hair_01.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_fashion_advantages-of-having-curly-hair_01.jpg%3Fitok%3DEzKvuJf7&q=75"></div>
 
 你一定会先注意到左边那个自然卷，对吗？（图：Pexels）
 
@@ -3124,7 +3054,7 @@ ASI也积极拓展中国、印度、中东及东南亚的合作网络，并与�
 
 角蛋白分布：发丝内部的角蛋白若分布不均，会导致左右两侧拉扯力不同，遇上湿气时更会吸水膨胀、让卷度瞬间“原形毕露”。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_fashion_advantages-of-having-curly-hair_02.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：Pexels）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_fashion_advantages-of-having-curly-hair_02.jpg%3Fitok%3DBrgRNAUi&q=75"></div><p align="center"><em>（图：Pexels）</em></p>
 
 自带“自然卷基因”的人，赶快把这份特点转化为个人魅力：
 
@@ -3132,7 +3062,7 @@ ASI也积极拓展中国、印度、中东及东南亚的合作网络，并与�
 
 在满街顺滑直发的人群中，一头错落有致的自然卷就像一张自带记忆点的名片。这种独一无二的发丝线条感，让人无需依靠夸张造型，就能在人群中轻松脱颖而出，成为过目难忘的个人标志。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_fashion_advantages-of-having-curly-hair_03.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_fashion_advantages-of-having-curly-hair_03.jpg%3Fitok%3DGZ0HrDTM&q=75"></div>
 
 自然卷发丝交错间自带一种随性与松弛，无论是留长后散发的复古文艺与法式慵懒，还是剪短后微翘的清爽少年感，都不费吹灰之力就能拉满电影般的氛围感，让人显得温柔又富有故事感。
 
@@ -3140,7 +3070,7 @@ ASI也积极拓展中国、印度、中东及东南亚的合作网络，并与�
 
 自带蓬松感与故事感的自然卷，正是别人求之不得的时尚利器！
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/03/20260303_ls_fashion_why-faye-wongs-bun-looks-so-good_01.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>也想梳个王菲式丸子头？你要先具备这些条件！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F03%2F20260303_ls_fashion_why-faye-wongs-bun-looks-so-good_01.jpeg%3Fitok%3DrevfMoVk&q=75"></div><p align="center"><em>也想梳个王菲式丸子头？你要先具备这些条件！</em></p>
 
 ---
 
@@ -3172,21 +3102,21 @@ ASI也积极拓展中国、印度、中东及东南亚的合作网络，并与�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_bryankok_starsearch_noontalk.jpg%3Fitok%3DhO8ewciy&q=75"></div><p align="center"><em>《才华横溢出新秀》出身艺人疑涉爱情诈骗，被指以发展亲密关系为诱饵索取游戏点卡</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_bh-ent.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：艺人社媒）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ent_bh-ent.jpg%3Fitok%3Dx0IAM58U&q=75"></div><p align="center"><em>（图：艺人社媒）</em></p>
 
 （综合讯）追韩剧的你，有没有发现一些韩星特别有缘，频频搭档演出不同作品？原来，他们可能是同一家经纪公司的艺人！
 
 韩国知名经纪公司BH娱乐旗下坐拥李炳宪、韩孝周、韩志旼、金高银、朴宝英等一线演员，近日卷入“捆绑式选角”争议。有韩国网民盘点出多达14部由该公司旗下艺人共同参演的影视作品，不只是主演搭配同公司配角，更不乏男女主角都是同门艺人的情况，引发热议。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_yumi-s-cells2.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ent_yumi-s-cells2.png%3Fitok%3D2WfoQ2Mp&q=75"></div>
 
 被网民点名的作品包括金高银、朴珍荣合作的《柔美的细胞小将2》、金高银、朴持厚及秋瓷炫参演的《小女子》、朴宝英与朴珍荣主演的《未知的首尔》，以及李阵郁、郑彩娟主演的《瑞草洞》等。
 
 争议也延烧至尚未播出的新剧，包括韩志旼、朴成焄、全昭映参演的《未婚男女的效率恋爱》、预计2027年推出、由李炳宪、韩志旼、李熙俊主演的“The Koreans”，以及朴珍荣、全昭映主演的《亥时蜃楼》。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_the-koreans.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ent_the-koreans.png%3Fitok%3Drn5spUID&q=75"></div>
 
 "The Koreans"（图：互联网）
 
@@ -3198,13 +3128,13 @@ ASI也积极拓展中国、印度、中东及东南亚的合作网络，并与�
 
 对观众而言，熟悉的演员组合或许是追剧动力，但看多了也可能少了新鲜感。你更期待默契十足的老搭档再度合作，还是希望看到更多新鲜的演员组合？
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/19/20260219_ent_lee-min-jung-lee-byung-hun_01.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>新婚初期因“共餐节奏”产生摩擦！李珉廷：李秉宪5分钟内吃光所有菜</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F19%2F20260219_ent_lee-min-jung-lee-byung-hun_01.png%3Fitok%3DeAJo7RHf&q=75"></div><p align="center"><em>新婚初期因“共餐节奏”产生摩擦！李珉廷：李秉宪5分钟内吃光所有菜</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/11/20261211_ent_park-jinyoung-kim-you-jung.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>《百日谎言》拍出感触！金裕贞、朴珍荣合捐近15万元助韩国独立功臣后代</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F11%2F20261211_ent_park-jinyoung-kim-you-jung.jpg%3Fitok%3DBNTcYJVA&q=75"></div><p align="center"><em>《百日谎言》拍出感触！金裕贞、朴珍荣合捐近15万元助韩国独立功臣后代</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/31/20260731_ent_bluedragonseriesawards_01_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>青龙系列大奖完整得奖名单出炉，金高银夺大赏泪洒现场！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F31%2F20260731_ent_bluedragonseriesawards_01_0.jpg%3Fitok%3DYqlA5K8K&q=75"></div><p align="center"><em>青龙系列大奖完整得奖名单出炉，金高银夺大赏泪洒现场！</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/11/07/20241107_ent_got7.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>GOT7成员朴珍荣退伍，未来工作已敲定！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F11%2F07%2F20241107_ent_got7.jpeg%3Fitok%3Di-w-pm9K&q=75"></div><p align="center"><em>GOT7成员朴珍荣退伍，未来工作已敲定！</em></p>
 
 ---
 
@@ -3236,11 +3166,11 @@ ASI也积极拓展中国、印度、中东及东南亚的合作网络，并与�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_bryankok_starsearch_noontalk.jpg%3Fitok%3DhO8ewciy&q=75"></div><p align="center"><em>《才华横溢出新秀》出身艺人疑涉爱情诈骗，被指以发展亲密关系为诱饵索取游戏点卡</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_01.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：Chatterbox FB）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_01.png%3Fitok%3DbuaSXjyt&q=75"></div><p align="center"><em>（图：Chatterbox FB）</em></p>
 
 海南鸡饭世界各地都有，但不少新加坡人在海外尝遍各款版本后，心里总会冒出一句：“吃来吃去，还是我们家的最对味！”
 
@@ -3248,7 +3178,7 @@ ASI也积极拓展中国、印度、中东及东南亚的合作网络，并与�
 
 这究竟是我们从小吃到大的味觉滤镜，还是本地鸡饭确实技高一筹？
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_02.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_02.png%3Fitok%3DlPT2BYYP&q=75"></div>
 
 这道源于海南文昌鸡的料理，随早年移民来到南洋后，几经本土化改良，早已演变成新加坡的国民美食。它绝非“把鸡煮熟、把饭煮香”那么简单，而是胜在4个环环相扣的细节：
 
@@ -3260,21 +3190,21 @@ ASI也积极拓展中国、印度、中东及东南亚的合作网络，并与�
 
 小贩文化淬炼出的高标准，从咖啡店、小贩中心到知名餐馆，新加坡食客对鸡饭极其挑剔——肉略柴、饭欠香或辣椒少一分酸辣，都难逃口碑考验。正是这种激烈的良性竞争，倒逼各家不断精进配方，立下了极高的风味基准。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_03.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：蔡笃翠提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_03.jpeg%3Fitok%3DXMYxjd84&q=75"></div><p align="center"><em>（图：蔡笃翠提供）</em></p>
 
 海南籍前艺人蔡笃翠认为，本地饮食习惯确实有影响——新加坡鸡肉软嫩不韧，酱料也最合本地人口味。不过她也欣赏海南文昌鸡的嚼劲与鲜辣。谈及海外体验，她觉得曼谷鸡饭也不错，马六甲版本则不太合胃口；在她看来，唯有白斩鸡才能真正吃出鸡肉本味。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_04_0.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：钱翰群提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_04_0.png%3Fitok%3DqRe1p2ua&q=75"></div><p align="center"><em>（图：钱翰群提供）</em></p>
 
 海南哥钱翰群坦言，小时候的味觉记忆确实让人先入为主，但光靠情怀不足以征服外国游客与明星食客。在他看来，本地先辈几十年的改良才是关键，造就了鸡皮滑嫩、肉质不干的优势。身为道地的海南人，他出国只要看到“新加坡海南鸡饭”的招牌，一定会忍不住进去一试。
 
 新 加坡海南鸡饭之所以让人牵肠挂肚，既是因为它承载了我们的成长记忆，也归功于一代代摊贩对鸡、饭、酱的极致打磨。对许多新加坡人而言，它早已不只是一顿温饱，更是刻在舌尖上的城市印记。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/20261221_ls_food_wenchang-chicken-coming-to-singapore_01.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>来到新加坡餐桌 海南文昌鸡怎么吃才最美味？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_food_wenchang-chicken-coming-to-singapore_01.jpeg%3Fitok%3DIX9UXqQ1&q=75"></div><p align="center"><em>来到新加坡餐桌 海南文昌鸡怎么吃才最美味？</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/05/29/20260529_ls_lifetips_patenting-chicken-rice_01.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>什么情况下可以申请“专利”？新加坡能拥有海南鸡饭的专利权吗？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F29%2F20260529_ls_lifetips_patenting-chicken-rice_01.jpeg%3Fitok%3Ds86MoauR&q=75"></div><p align="center"><em>什么情况下可以申请“专利”？新加坡能拥有海南鸡饭的专利权吗？</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/09/23/20250923_ls_food_is-wen-chang-chicken-good_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>海南文昌鸡挑战本地白斩鸡 肉眼难辨，让味蕾裁决！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F23%2F20250923_ls_food_is-wen-chang-chicken-good_01.jpg%3Fitok%3DYiB4bhMg&q=75"></div><p align="center"><em>海南文昌鸡挑战本地白斩鸡 肉眼难辨，让味蕾裁决！</em></p>
 
 ---
 
@@ -3289,76 +3219,6 @@ ASI也积极拓展中国、印度、中东及东南亚的合作网络，并与�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：鸡饭、海南鸡饭、本地美食、新加坡美食、小贩美食、平民美食、文昌鸡
-
-
----
-### Tom Felton、Rupert Grint重演“Harry Potter”角色，Daniel Radcliffe直言无意回归！
-
-*2026-12-23 17:38｜vibes by 8world*
-
-摘要：Daniel Radcliffe受访时表明“不想再演Harry”，现阶段无意重返魔法世界，也不会参演舞台剧“Harry Potter and the Cursed Child”。
-
-Daniel Radcliffe透露自己至今没看过该舞台剧，虽然知道评价不错，但不想在一群粉丝注视下观剧。
-
-Rupert Grint将于2027年2月加盟纽约百老汇版演出17周，Tom Felton则继续饰演“Draco”，演至2027年1月3日。
-
-虽然不回归，Daniel Radcliffe仍亲笔写信鼓励HBO新版“Harry Potter”演员Dominic McLaughlin，提醒他享受过程并善待剧组人员。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_daniel-radcliffe.png?w=1200&ssl=1&quality=75"></div>
-
-（综合讯）在“ Harry Potter” 电影系列饰演主角的英国男星Daniel Radcliffe，近日明确表示自己“不想再演Harry”，目前无意重返魔法世界。
-
-Daniel Radcliffe日前接受“Sam Roberts’ Show”访问，被问及是否考虑参演舞台剧“Harry Potter and the Cursed Child”时，他直截了当地回答：“不了，我现在这样很好。”
-
-对于曾在电影中饰演“Draco Malfoy”的Tom Felton，以及饰演“Ron Weasley”的Rupert Grint相继重演昔日角色，Daniel Radcliffe表示替两人感到高兴，但坦言：“Tom演得很开心，但我不想再演Harry了，我就是没有这个意愿。”
-
-Daniel Radcliffe也透露，自己至今未看过这部舞台剧，虽然听闻口碑相当不错，却没有特地进场观赏的打算。
-
-他说：“坐在一群兴奋的‘Harry Potter’粉丝当中，大家又盯着我看戏，这可不是我心目中轻松愉快的夜晚。”
-
-“Harry Potter and the Cursed Child”以Hogwarts新一代学生为故事主轴，同时讲述“Harry”、“Ron”、“Draco”及“Hermione”等经典角色成年后的故事。
-
-Rupert Grint将于2027年2月加盟该剧的纽约百老汇演出，演出为期17周；Tom Felton则继续在舞台剧中饰演“Draco”，预计演出至2027年1月3日。
-
-虽然无意重返魔法世界，但Daniel Radcliffe在HBO筹拍新版“Harry Potter”剧集时，曾亲笔写信给接棒饰演“Harry”的新生代演员 Dominic McLaughlin ，为后辈送上支持与鼓励。
-
-Dominic McLaughlin早前分享收到这封信的经过。当时，他和父亲正在搭火车，父亲拍了拍他的肩膀，随后将信交给他。他读到最后才发现，署名竟是“Dan R.”，顿时兴奋不已，却碍于身在公共场合，只能努力保持冷静。
-
-Daniel Radcliffe在信中鼓励他：“好好享受这个过程、玩得开心，多交一些朋友。”他也提醒Dominic McLaughlin要善待剧组工作人员，因为他们非常重要，未来也将有很长一段时间一起工作。
-
-HBO全新“Harry Potter”剧集将改编自系列首部小说“Harry Potter and the Philosopher's Stone”，圣诞节首播，备受影迷期待。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ls_singapore-cable-car-_1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新加坡缆车2027年3月变Hogwarts “Harry Potter”主题车厢、打卡装置一路玩到2028</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/17/20261217_ent_harry-potter_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/16/20261116_ls_travel_christmas_orchard_avengers.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>电影迷集合！齐聚乌节路，穿梭Harry Potter、Disney与Marvel宇宙，欢庆奇幻圣诞</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/26/20260326_ent_harry-potter3.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“Harry Potter”电视剧预告片曝光，圣诞节就要开播！</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/09/09/20260909_ent_harrypotter.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>剧集版“Harry Potter”男主角撞脸谭咏麟，引网民热烈讨论！</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/07/20260307_ent_e-news_tom-felton-and-daniel_radcliffe_02.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>魔法不散！“Harry Potter”和“Draco Malfoy”后台上演世纪大拥抱</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：Harry Potter、Daniel Radcliffe、Harry Potter and the Cursed Child、Tom Felton、Rupert Grint、Dominic McLaughlin、Harry Potter and the Philosopher's Stone
 
 
 ---
@@ -3378,7 +3238,7 @@ Cloudfields位于Tan Boon Liat Building，营业时间为10am - 10pm；农历新
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_bryankok_starsearch_noontalk.jpg%3Fitok%3DhO8ewciy&q=75"></div><p align="center"><em>《才华横溢出新秀》出身艺人疑涉爱情诈骗，被指以发展亲密关系为诱饵索取游戏点卡</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
@@ -3438,7 +3298,7 @@ Cloudfields在2025年11月开幕，主打把熟悉的comfort food玩出新方向
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_bryankok_starsearch_noontalk.jpg%3Fitok%3DhO8ewciy&q=75"></div><p align="center"><em>《才华横溢出新秀》出身艺人疑涉爱情诈骗，被指以发展亲密关系为诱饵索取游戏点卡</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
@@ -3528,11 +3388,11 @@ Cloudfields在2025年11月开幕，主打把熟悉的comfort food玩出新方向
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_alicefung.png%3Fitok%3DczvhPUNI&q=75"></div><p align="center"><em>晒入院病床照，冯素波自封“住院CEO”</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_cam.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_cam.jpg%3Fitok%3Dgf-3M9Ar&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ent_david_eunghao_taypinghui_rurusama.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（摄影：李俊磊）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ent_david_eunghao_taypinghui_rurusama.jpg%3Fitok%3DoP6P9ktL&q=75"></div><p align="center"><em>（摄影：李俊磊）</em></p>
 
 Viu 与金刚媒体携手打造 30 集华语短剧《遗产》（The Inheritance），邀来角色扮演者（ Cosplayer ） Rurusama ，以及出生于柬埔寨、从小在本地长大的 David 黄豪担纲主演。资深阿哥 郑斌辉 、许美珍、陈建彬及金银姬等也加盟演出。
 
@@ -3568,13 +3428,13 @@ Viu 与金刚媒体携手打造 30 集华语短剧《遗产》（The Inheritance
 
 《遗产》（ The Inheritance ）已经在 viu 及金刚媒体平台上线。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/03/20261203_ent_tay_pinghui_01.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>短短4个月接连痛失双亲，郑斌辉悲痛悼念父亲、忆父母恩爱点滴</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F03%2F20261203_ent_tay_pinghui_01.png%3Fitok%3DDcP1Y4R0&q=75"></div><p align="center"><em>短短4个月接连痛失双亲，郑斌辉悲痛悼念父亲、忆父母恩爱点滴</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/13/20260813_ent_taypinghui.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“她用尽所有力量与病魔搏斗”……郑斌辉悲曝母亲癌逝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F13%2F20260813_ent_taypinghui.jpg%3Fitok%3D9G6rKRJn&q=75"></div><p align="center"><em>“她用尽所有力量与病魔搏斗”……郑斌辉悲曝母亲癌逝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/09/02/20250902_ent_kopitiamdays.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>杨修华想拍狮城武侠片，郑斌辉建议取景地需低于20 °C</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F09%2F02%2F20250902_ent_kopitiamdays.jpg%3Fitok%3DEo4E7Urd&q=75"></div><p align="center"><em>杨修华想拍狮城武侠片，郑斌辉建议取景地需低于20 °C</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/05/23/20250523_ent_taypinghui_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>曝港星程东私下“真面目”，郑斌辉海外拍戏把“身段”放一边！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F05%2F23%2F20250523_ent_taypinghui_01.jpg%3Fitok%3DhLSrZElK&q=75"></div><p align="center"><em>曝港星程东私下“真面目”，郑斌辉海外拍戏把“身段”放一边！</em></p>
 
 ---
 
@@ -3608,11 +3468,11 @@ Viu 与金刚媒体携手打造 30 集华语短剧《遗产》（The Inheritance
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_alicefung.png%3Fitok%3DczvhPUNI&q=75"></div><p align="center"><em>晒入院病床照，冯素波自封“住院CEO”</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_tv_tr-tide-of-the-islands-theme-song_01.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：梁文福、许南盛提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_tv_tr-tide-of-the-islands-theme-song_01.jpeg%3Fitok%3DvMLkvWsL&q=75"></div><p align="center"><em>（图：梁文福、许南盛提供）</em></p>
 
 有些重逢，需要岁月的铺垫；有些歌，必须走过一段共同的生命历程，才唱得出其中的深意。
 
@@ -3620,7 +3480,7 @@ Viu 与金刚媒体携手打造 30 集华语短剧《遗产》（The Inheritance
 
 这次合作，也让两人重新回望：在这个四面环海的岛国长大，岛——究竟在他们生命里留下了什么？
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_tv_tr-tide-of-the-islands-theme-song_02.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：《星期二特写：海岛岁月》提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_tv_tr-tide-of-the-islands-theme-song_02.jpeg%3Fitok%3DA933AHmb&q=75"></div><p align="center"><em>（图：《星期二特写：海岛岁月》提供）</em></p>
 
 在此之前，梁文福也曾受邀为《星期二特写》的《星洲头家》系列谱写主题歌《头家》（张泛主唱）。说起来， 他和新传媒的缘分由来已久。从电视剧《青春123》、《生活歌手》、《悲欢岁月》等，到台歌《看电视》，对他而言，为电视写歌，与当年新谣时期纯粹抒发自我的方式截然不同。
 
@@ -3638,7 +3498,7 @@ Viu 与金刚媒体携手打造 30 集华语短剧《遗产》（The Inheritance
 
 因此他懂得，《海岛岁月》呈现的不只是地理上的岛屿，更是一种不同的生活节奏与存在方式。每一座离岛都有自己的历史、生态与角色——有人在岛上生活，有人投身研究、环保与保育，默默维系着海洋的生命力。在梁文福眼中，这些都是珍贵的守护。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_tv_tr-tide-of-the-islands-theme-song_03.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：梁文福提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_tv_tr-tide-of-the-islands-theme-song_03.jpeg%3Fitok%3DhlaJ2U_I&q=75"></div><p align="center"><em>（图：梁文福提供）</em></p>
 
 作为在岛国长大的文人，梁文福并不把岛视作与世隔绝的孤地，而是被大海拥抱着的一片土地。主题曲的核心歌词便问道：“如果没有大海，岛会是什么？若不经岁月，我又是什么？”
 
@@ -3652,7 +3512,7 @@ Viu 与金刚媒体携手打造 30 集华语短剧《遗产》（The Inheritance
 
 假设《海·岛·岁月》需要的是一把女声，他会想到歌声带有文艺气息的 黄譓赪 。谈及当年唱过自己作品的黄譓赪，他怀有一份温柔的惦念。曾是新谣中坚分子的她，如今淡出公众视野、过着自己选择的生活，梁文福既尊重，也觉得黄譓赪与离岛有种微妙的相似——虽在本岛之外，却依然是新加坡的一部分；虽不再站在聚光灯下，却依然是新谣时代的一部分，也是大家珍惜的朋友。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_tv_tr-tide-of-the-islands-theme-song_04.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_tv_tr-tide-of-the-islands-theme-song_04.jpeg%3Fitok%3DUi--xkTp&q=75"></div>
 
 如果说梁文福眼中的岛，是大海怀抱里的土地，那么许南盛对岛的感受，则多了一份亲身经历过的距离与归属。
 
@@ -3664,7 +3524,7 @@ Viu 与金刚媒体携手打造 30 集华语短剧《遗产》（The Inheritance
 
 这正是他理解的主题曲精神：像一声轻柔的呼唤，邀请忙碌的人们暂时抽离，放慢脚步，重新看清身边的人与风景。离岛与本岛只隔着一片海，时间却仿佛慢了下来，让人在离开喧嚣后，重新发现熟悉的一切有多么珍贵。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/18/20261218_ent_tv_tr-tide-of-the-islands-theme-song_05.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：许南盛提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_tv_tr-tide-of-the-islands-theme-song_05.jpeg%3Fitok%3D5c42r94h&q=75"></div><p align="center"><em>（图：许南盛提供）</em></p>
 
 除了演唱主题曲，许南盛也接下了这个纪录片系列的旁白任务。
 
@@ -3690,9 +3550,9 @@ Viu 与金刚媒体携手打造 30 集华语短剧《遗产》（The Inheritance
 
 6集《星期二特写：海岛岁月》将在2027年1月5日启播。主题曲《海·岛·岁月》今天（12月18日）9.50am在CAPITAL 958首播。歌曲MV同日起于新传媒8频道、meWATCH、YouTube播出。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/28/20260328_ent_capital958.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新谣小组“地下铁”有机会再合体？刘瑞政向这位“关键组员”喊话！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F28%2F20260328_ent_capital958.jpg%3Fitok%3DTriQnfAw&q=75"></div><p align="center"><em>新谣小组“地下铁”有机会再合体？刘瑞政向这位“关键组员”喊话！</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/12/20261211_ent_tv_tr-tides-of-our-islands_theme-song_03.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>时隔40年再联手！梁文福、许南盛为《星期二特写：海岛岁月》打造主题曲</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F12%2F20261211_ent_tv_tr-tides-of-our-islands_theme-song_03.jpeg%3Fitok%3D8qvIxhby&q=75"></div><p align="center"><em>时隔40年再联手！梁文福、许南盛为《星期二特写：海岛岁月》打造主题曲</em></p>
 
 ---
 
@@ -3707,6 +3567,70 @@ Viu 与金刚媒体携手打造 30 集华语短剧《遗产》（The Inheritance
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：星期二特写、星期二特写：海岛岁月、Liang Wern Fook、梁文福、许南盛、Koh Nam Seng、海·岛·岁月
+
+
+---
+### 节目表（12月21日至12月27日）
+
+*2026-12-18 08:35｜vibes by 8world*
+
+我的哥哥是海王微短剧《我的哥哥是海王》由赵崇喆、萧歆霓、杨言及吕佳颖主演。剧情讲述大学建筑系风云人物何冠霆（赵崇喆饰），人称“桌球王子”，身边暧昧对象无数，却坚持“只约会，不恋爱”，唯独对妹妹何冠馨（萧歆霓饰）疼爱有加。冠馨考入哥哥所在的大学后，因冠霆的情债遭混混围堵，幸得建筑系另一位系草刘康盛（杨言饰）出手相救，两人逐渐萌生情愫。然而，冠霆发现康盛的前女友竟是与自己暧昧中的郑依依（吕佳颖饰），怀疑康盛接近妹妹是为了报复自己。冠馨不顾哥哥反对，坚持追求爱情；康盛却在报复过程中动了真情，而依依既想得到冠霆的承诺，又不甘心康盛移情别恋，4人因此陷入错综复杂的情感纠葛。现已在Mediacorp Microdrama TikTok上线；12月24日，星期四，mewatch及Mediacorp Drama YouTube上线。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_alicefung.png%3Fitok%3DczvhPUNI&q=75"></div><p align="center"><em>晒入院病床照，冯素波自封“住院CEO”</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261217_ent_tvhighlights_01.jpg%3Fitok%3DOuSVLA6_&q=75"></div>
+
+微短剧《我的哥哥是海王》由赵崇喆、萧歆霓、杨言及吕佳颖主演。剧情讲述大学建筑系风云人物何冠霆（赵崇喆饰），人称“桌球王子”，身边暧昧对象无数，却坚持“只约会，不恋爱”，唯独对妹妹何冠馨（萧歆霓饰）疼爱有加。
+
+冠馨考入哥哥所在的大学后，因冠霆的情债遭混混围堵，幸得建筑系另一位系草刘康盛（杨言饰）出手相救，两人逐渐萌生情愫。然而，冠霆发现康盛的前女友竟是与自己暧昧中的郑依依（吕佳颖饰），怀疑康盛接近妹妹是为了报复自己。
+
+冠馨不顾哥哥反对，坚持追求爱情；康盛却在报复过程中动了真情，而依依既想得到冠霆的承诺，又不甘心康盛移情别恋，4人因此陷入错综复杂的情感纠葛。
+
+现已在 Mediacorp Microdrama TikTok 上线；12月24日，星期四，mewatch及 Mediacorp Drama YouTube 上线。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261217_ent_tvhighlights_04.jpg%3Fitok%3DJXhkBF9h&q=75"></div><p align="center"><em>（图：Netflix）</em></p>
+
+从巴黎街头到意大利浪漫之旅，Netflix人气剧集“Emily in Paris”陪伴观众走过多段精彩的爱情与职场故事，如今将迎来第6季最终篇章！Lily Collins再度回归，Emily不仅将与Gabriel在希腊重逢，Mindy的三角恋、Sylvie的职场挑战也将迎来新发展，加上希腊、摩纳哥等梦幻场景与令人期待的时尚造型。
+
+从初到巴黎、在职场摸索，到经历多段感情关系，Emily Cooper一路走来不仅累积了丰富的人生经验，也逐渐找到自己真正想要的生活。
+
+这次她将面临事业与爱情的重要抉择，面对意想不到的职场冲突，以及不断变化的人际关系。对一路追剧的观众而言，最期待的莫过于看见艾蜜莉如何为这段巴黎冒险画下句点，以及她最后会选择怎样的人生。
+
+12月24日，星期四，Netflix上线。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261217_ent_tvhighlights_02.jpg%3Fitok%3DwrKuGw5O&q=75"></div><p align="center"><em>（图：HBO Max）</em></p>
+
+HBO原创影集“Harry Potter and the Philosopher's Stone”将于圣诞节全球首播，由Dominic McLaughlin饰演“Harry”、Arabella Stanton饰演“Hermione”，以及Alastair Stout饰演“Ron”。
+
+剧情讲述Harry Potter一直以为自己只是个平凡的男孩，至少他的姨妈始终这么告诉他。然而，一封来自霍格华兹魔法与巫术学院的神秘入学通知，彻底改变了他的人生，也为他开启一个充满魔法、友情与冒险的全新世界。
+
+不过，霍格华兹看似迷人的魔法世界背后，却隐藏着不为人知的黑暗秘密。面对史上最黑暗的巫师，Harry必须鼓起勇气，证明自己的实力。
+
+12月25日，星期五，4pm，HBO频道（Singtel Ch 420；Starhub Ch 601）及HBO Max上线首两集。首两集播出后，剧集将于2027年1月4日至2月8日，每周9am在HBO及HBO Max推出新一集。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261217_ent_tvhighlights_03.jpg%3Fitok%3D3Ryi1qWw&q=75"></div><p align="center"><em>（图：Disney+）</em></p>
+
+改编自日本超人气手游的“Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw”，延续首季的好口碑，全新8集故事正式展开，熟悉角色与全新挑战即将登场，带领观众再度踏入充满魔法与阴谋的神秘仙境。
+
+故事同样设定在名门魔法学院“夜鸦学院”，在即将到来的宿舍对抗赛前夕，校园内却接连发生离奇意外事件。
+
+主角雄剑与好友艾斯、迪乌斯以及黑猫格林受命展开调查，竟发现事件背后似乎隐藏著未知的可怕计划。随著调查逐渐深入，莽原之爪宿舍长雷欧纳金史卡勒精心策画的阴谋也逐渐浮出台面，甚至可能让整座学园陷入混乱。
+
+12月26日，星期六，Disney+上线。
+
+---
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
+
+標籤：节目表、TV Highlights
 
 
 ---
@@ -3726,7 +3650,7 @@ Viu 与金刚媒体携手打造 30 集华语短剧《遗产》（The Inheritance
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_bryankok_starsearch_noontalk.jpg%3Fitok%3DhO8ewciy&q=75"></div><p align="center"><em>《才华横溢出新秀》出身艺人疑涉爱情诈骗，被指以发展亲密关系为诱饵索取游戏点卡</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ent_leah-dou.png%3Fitok%3DbcDJZ442&q=75"></div>
 
@@ -3786,9 +3710,9 @@ SEVENTEEN成员文俊辉在节目中把6张投票卡全投给《吞吞吐吐爱�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_bryankok_starsearch_noontalk.jpg%3Fitok%3DhO8ewciy&q=75"></div><p align="center"><em>《才华横溢出新秀》出身艺人疑涉爱情诈骗，被指以发展亲密关系为诱饵索取游戏点卡</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ent_seventeen-jun-backs-a-spore-msia-track-on-variety-1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ent_seventeen-jun-backs-a-spore-msia-track-on-variety-1.jpg%3Fitok%3DDTLewEnF&q=75"></div>
 
 （综合讯）一首由新马音乐人共同创作的原创歌曲《吞吞吐吐爱》，日前入选中国实境秀节目《音乐缘计划》第3季，并在节目中获得韩国人气男团SEVENTEEN成员文俊辉的青睐。加盟嘉宾文俊辉随后更将手中的6张投票卡全数投给这首歌，并在节目中以独具个人风格的舞台演绎，赋予作品全新的生命。新马原创音乐登上中国综艺，还拿到韩团成员的满票，这一步走得不容易。
 
@@ -3798,13 +3722,13 @@ SEVENTEEN成员文俊辉在节目中把6张投票卡全投给《吞吞吐吐爱�
 
 A post shared by 江苏卫视官方频道 (@jstv_official)
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/01/20261201_ent_seventeen-hoshi_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>军中“十字韧带完全断裂”，SEVENTEEN Hoshi提前退伍！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F01%2F20261201_ent_seventeen-hoshi_01.jpg%3Fitok%3DZ5f-zfHK&q=75"></div><p align="center"><em>军中“十字韧带完全断裂”，SEVENTEEN Hoshi提前退伍！</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/10/20260810_ent_seventeen-dino-seungkwan-mingyu_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>SEVENTEEN再有成员确定入伍！胜宽、Dino同日进军乐队</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F10%2F20260810_ent_seventeen-dino-seungkwan-mingyu_01.jpg%3Fitok%3DBP4RxHeT&q=75"></div><p align="center"><em>SEVENTEEN再有成员确定入伍！胜宽、Dino同日进军乐队</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/08/05/20260805_ent_kang-ho-dong-great-escape_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>姜虎东退出8年节目《大逃脱》! SEVENTEEN胜宽加入阵容</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F08%2F05%2F20260805_ent_kang-ho-dong-great-escape_01.jpg%3Fitok%3D9fnOhyOv&q=75"></div><p align="center"><em>姜虎东退出8年节目《大逃脱》! SEVENTEEN胜宽加入阵容</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/28/20260728_ent_seventeen-dk-vernon-1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>SEVENTEEN再2成员入伍！DK 9月、VERNON 8月服役 PLEDIS：将暂停团体活动</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F28%2F20260728_ent_seventeen-dk-vernon-1.jpg%3Fitok%3DOKEHOumh&q=75"></div><p align="center"><em>SEVENTEEN再2成员入伍！DK 9月、VERNON 8月服役 PLEDIS：将暂停团体活动</em></p>
 
 ---
 
@@ -3836,11 +3760,11 @@ A post shared by 江苏卫视官方频道 (@jstv_official)
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_bryankok_starsearch_noontalk.jpg%3Fitok%3DhO8ewciy&q=75"></div><p align="center"><em>《才华横溢出新秀》出身艺人疑涉爱情诈骗，被指以发展亲密关系为诱饵索取游戏点卡</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/20261219_ent_bestards_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>20261219 ent bestards 01</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_01.jpg%3Fitok%3DIwx8A2tQ&q=75"></div><p align="center"><em>20261219 ent bestards 01</em></p>
 
 （图：CK Star Entertainment ）
 
@@ -3858,19 +3782,19 @@ A post shared by 江苏卫视官方频道 (@jstv_official)
 
 他坦言，新加坡对理想混蛋有着特别的意义，因为2022年乐团首次到海外演出，就是来到新加坡，因此每次回来都有不一样的心情。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/20261219_ent_bestards_08.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_08.jpg%3Fitok%3D9FeOVdRW&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/20261219_ent_bestards_07.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_07.jpg%3Fitok%3D0-f1EwSo&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/20261219_ent_bestards_06.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_06.jpg%3Fitok%3Ddp2fC1-S&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/20261219_ent_bestards_10.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_10.jpg%3Fitok%3DhOGRzX9X&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/20261219_ent_bestards_05.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_05.jpg%3Fitok%3DfE6N766d&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/20261219_ent_bestards_04.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_04.jpg%3Fitok%3DxRiEhtau&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/20261219_ent_bestards_09.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_09.jpg%3Fitok%3DA0gi8JUv&q=75"></div>
 
 适逢理想混蛋成军9周年，新加坡站也是乐团2026年最后一场专场演唱会，4名成员不仅邀请歌迷一起庆生，更特别带来新加坡限定的《平衡木》圣诞版，提前与狮城“小混蛋”欢庆佳节。
 
@@ -3882,7 +3806,7 @@ A post shared by 江苏卫视官方频道 (@jstv_official)
 
 理想混蛋在点歌环节更是对“小混蛋”有求必应，除了满足歌迷的点歌心愿，还应一名女粉丝要求录制视频，督促对方用功读书，展现宠粉的一面。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/20261219_ent_bestards_03.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_03.jpg%3Fitok%3DT_QmRTrS&q=75"></div>
 
 （图：CK Star Entertainment ）
 
@@ -3894,17 +3818,17 @@ A post shared by 江苏卫视官方频道 (@jstv_official)
 
 演唱会接近尾声，理想混蛋感谢歌迷一路以来的支持，并期待明年迎来成军10周年之际，再度来新开唱。虽然这次的歌单难免有遗珠之憾，但理想混蛋用音乐带来感动，以幽默互动带来欢笑，让这个夜晚格外难忘。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/19/20261219_ent_bestards_02.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F19%2F20261219_ent_bestards_02.jpg%3Fitok%3D8_EpnIt2&q=75"></div>
 
 （图：CK Star Entertainment ）
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/15/20261216_ent_bestards.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>理想混蛋10年来相爱相杀，新加坡演出要拿榴梿当惩罚！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F15%2F20261216_ent_bestards.jpg%3Fitok%3DLX2MO2ha&q=75"></div><p align="center"><em>理想混蛋10年来相爱相杀，新加坡演出要拿榴梿当惩罚！</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/07/20261007_ent_bestards_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“不是因为天气晴朗才见面”，台湾乐团理想混蛋12月来新开唱！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F07%2F20261007_ent_bestards_01.jpg%3Fitok%3D97rWi3Wb&q=75"></div><p align="center"><em>“不是因为天气晴朗才见面”，台湾乐团理想混蛋12月来新开唱！</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/07/16/20250716_ent_groovedriver_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>GrooveDriver音乐节回归，Henry Moodie、理想混蛋、Karencici等海内外歌手接力开唱！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F16%2F20250716_ent_groovedriver_01.jpg%3Fitok%3DmuheiB99&q=75"></div><p align="center"><em>GrooveDriver音乐节回归，Henry Moodie、理想混蛋、Karencici等海内外歌手接力开唱！</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/03/24/20250324_ent_bestards_01.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一开场就出状况！理想混蛋惊喜翻唱孙燕姿、方大同歌曲</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F03%2F24%2F20250324_ent_bestards_01.jpg%3Fitok%3DVBeqmvii&q=75"></div><p align="center"><em>一开场就出状况！理想混蛋惊喜翻唱孙燕姿、方大同歌曲</em></p>
 
 ---
 
@@ -3922,75 +3846,15 @@ A post shared by 江苏卫视官方频道 (@jstv_official)
 
 
 ---
-### 琼荣记海鲜把镬气酿进啤酒，2027年1月登场！
-
-*2026-12-23 16:46｜陈诗雨*
-
-煮炒的灵魂镬气，竟然也能喝下肚！本地知名煮炒餐厅琼荣记海鲜（KEK Seafood）跨界携手本地精酿啤酒厂兼餐酒馆People People Brewing Co.，打造号称全球首款镬气啤酒Wok Hei Lager，将新加坡人熟悉的煮炒风味融入啤酒中。镬气啤酒有什么特别之处？酿酒原料加入琼荣记海鲜以炒锅炒制的米饭，创意十足，将本地煮炒独有的镬气带入精酿啤酒的世界。People People Brewing Co.创办人Dave Pynt以及琼荣记海鲜第3代老板刘健文、刘健伟已于12月3日展开首轮酿制工作，经过数周的发酵及熟成后，啤酒将在2027年1月24日正式面市。这款在本地研发及酿制的啤酒，首批仅酿制500L，售完为止。
-
-摘要：琼荣记海鲜与People People Brewing Co.跨界合作，推出号称全球首款镬气啤酒Wok Hei Lager，把新加坡熟悉的煮炒风味融入精酿啤酒。
-
-啤酒原料加入以炒锅炒制的米饭，首批本地酿制500L；Dave Pynt与刘健文、刘健伟已于12月3日启动酿制，预计2027年1月24日面市。
-
-配合新品上市，双方将于2027年1月24日5pm起在People People Brewing Co.举办一夜限定煮炒派对，菜单$48，啤酒试饮份量$3、半品脱$5、一品脱$10。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_ppbc-kek.jpg%3Fitok%3DYqy1-OIx&q=75"></div>
-
-（图：People People Brewing Co.）
-
-本地知名煮炒餐厅 琼荣记海鲜 （KEK Seafood）跨界携手本地精酿啤酒厂兼餐酒馆 People People Brewing Co. ，打造号称全球首款镬气啤酒Wok Hei Lager，将新加坡人熟悉的煮炒风味融入啤酒中。
-
-镬气啤酒有什么特别之处？酿酒原料加入琼荣记海鲜以炒锅炒制的米饭，创意十足，将本地煮炒独有的镬气带入精酿啤酒的世界。
-
-People People Brewing Co.创办人Dave Pynt以及琼荣记海鲜第3代老板刘健文、刘健伟已于12月3日展开首轮酿制工作，经过数周的发酵及熟成后，啤酒将在2027年1月24日正式面市。这款在本地研发及酿制的啤酒，首批仅酿制500L，售完为止。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_ppbc-kek2.jpg%3Fitok%3DkXDsBM6_&q=75"></div>
-
-（图：People People Brewing Co.）
-
-为庆祝镬气啤酒面世，琼荣记海鲜将于2027年1月24日傍晚5pm起，进驻位于圣淘沙名胜世界WEAVE商场的People People Brewing Co.，举办仅此一晚的煮炒派对。
-
-届时，食客除了能品尝KEK Seafood特别策划的煮炒菜单，还能喝到直接从酿酒罐供应的新鲜啤酒，现场也有音乐表演助兴。具体菜色将在稍后公布。
-
-限定菜单售价$48，啤酒须另外付费。镬气啤酒试饮份量$3、半品脱$5、一品脱$10。
-
-Wok Hei Lager推介派对 日期： 2027年1月24日（星期日） 时间： 5pm起 地点： People People Brewing Co.，WEAVE, Resorts World Sentosa, 26 Sentosa Gateway, #B1-209至#B1-217 网站： www.peoplepeople.co
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F05%2F21%2F20260521_ls_people-people-brewing-co-nick-dave.jpg%3Fitok%3D6y_G1UwT&q=75"></div><p align="center"><em>Weave藏着一家酿酒厂！现打精酿＋Burnt Ends团队原木烧烤，圣淘沙夜生活升级</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：People People Brewing Co.、KEK Seafood、琼荣记海鲜
-
-
----
 ### 食谱：南乳炸排骨
 
 *2026-12-23 15:39｜vibes by 8world*
 
 材料：猪排骨/500g盐/适量面粉A（All-purpose Flour）/适量南乳块/2块南乳汁/3汤匙蒜末/15g姜汁/30g* 蚝油/1茶匙五香粉/半茶匙白胡椒粉/半茶匙蛋白/2个面粉B/15g玉米淀粉/15g做法：1. 猪排骨洗净后充分沥干水分，加入少许盐抓匀，腌制10分钟。2. 撒入适量面粉A，轻轻抓拌，让排骨表面均匀裹上一层薄粉。3. 将南乳块压成泥，加入南乳汁、蒜末、姜汁、蚝油、五香粉及白胡椒粉。4. 加入蛋白、面粉B和玉米淀粉，充分搅拌，形成浓稠均匀的腌料。5. 将排骨放入南乳腌料中，充分抓拌，让每一块排骨均匀裹上腌料，腌制30分钟。建议放入冰箱冷藏2小时，或隔夜腌制更入味。6. 锅中倒入适量食用油，加热至170°C。放入排骨，以中小火分批油炸约8分钟。炸至外皮呈金黄色、内部熟透后即可捞起，放在网架上沥油，静置3分钟。7. 将油温提高至180°C，再次放入排骨复炸3分钟。炸至外皮颜色更金黄、酥脆，即可捞起沥油。8. 趁热装盘，可撒上少许白芝麻和葱花点缀，即可享用。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_alicefung.png%3Fitok%3DczvhPUNI&q=75"></div><p align="center"><em>晒入院病床照，冯素波自封“住院CEO”</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_food_chinese-fermented-red-bean-curd-fried-pork-ribs-recipe.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_food_chinese-fermented-red-bean-curd-fried-pork-ribs-recipe.jpeg%3Fitok%3DZqwGFJ3M&q=75"></div>
 
 （食谱、图：Mr. Peter Cooking Show FB）
 
@@ -3998,17 +3862,17 @@ Wok Hei Lager推介派对 日期： 2027年1月24日（星期日） 时间： 5p
 
 1. 猪排骨洗净后充分沥干水分，加入少许盐抓匀，腌制10分钟。 2. 撒入适量面粉A，轻轻抓拌，让排骨表面均匀裹上一层薄粉。 3. 将南乳块压成泥，加入南乳汁、蒜末、姜汁、蚝油、五香粉及白胡椒粉。 4. 加入蛋白、面粉B和玉米淀粉，充分搅拌，形成浓稠均匀的腌料。 5. 将排骨放入南乳腌料中，充分抓拌，让每一块排骨均匀裹上腌料，腌制30分钟。建议放入冰箱冷藏2小时，或隔夜腌制更入味。 6. 锅中倒入适量食用油，加热至170°C。放入排骨，以中小火分批油炸约8分钟。炸至外皮呈金黄色、内部熟透后即可捞起，放在网架上沥油，静置3分钟。 7. 将油温提高至180°C，再次放入排骨复炸3分钟。炸至外皮颜色更金黄、酥脆，即可捞起沥油。 8. 趁热装盘，可撒上少许白芝麻和葱花点缀，即可享用。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/10/14/20261014_ls_food_steamed-pork-ribs-with-black-bean-sauce-recipe.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>食谱：豉汁蒸排骨</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F14%2F20261014_ls_food_steamed-pork-ribs-with-black-bean-sauce-recipe.jpeg%3Fitok%3DrqUwngqf&q=75"></div><p align="center"><em>食谱：豉汁蒸排骨</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/07/23/sweet-and-sour-pork-ribs-recipe.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>食谱：糖醋排骨</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F07%2F23%2Fsweet-and-sour-pork-ribs-recipe.jpeg%3Fitok%3DJdNagcl2&q=75"></div><p align="center"><em>食谱：糖醋排骨</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/04/07/20260407_ls_food_baked-beer-ribs-recipe.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>食谱：烤啤酒排骨</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F04%2F07%2F20260407_ls_food_baked-beer-ribs-recipe.jpeg%3Fitok%3DYTysPqL-&q=75"></div><p align="center"><em>食谱：烤啤酒排骨</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/03/20/20260320_ls_food_crispy-salt-and-pepper-pork-ribs-recipe.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>食谱：咸酥排骨</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F03%2F20%2F20260320_ls_food_crispy-salt-and-pepper-pork-ribs-recipe.jpeg%3Fitok%3Dq2wa06ej&q=75"></div><p align="center"><em>食谱：咸酥排骨</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/06/18/20250618-_ls_food_pork-ribs-king-recipe.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>食谱：排骨王</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F06%2F18%2F20250618-_ls_food_pork-ribs-king-recipe.jpg%3Fitok%3D3aE5gz49&q=75"></div><p align="center"><em>食谱：排骨王</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2024/08/12/20240812_ls_food_pepper-salt-pork-ribs.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>食谱：椒盐排骨</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F08%2F12%2F20240812_ls_food_pepper-salt-pork-ribs.jpg%3Fitok%3DFtfPzcsq&q=75"></div><p align="center"><em>食谱：椒盐排骨</em></p>
 
 ---
 
@@ -4044,7 +3908,7 @@ Wok Hei Lager推介派对 日期： 2027年1月24日（星期日） 时间： 5p
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_alicefung.png%3Fitok%3DczvhPUNI&q=75"></div><p align="center"><em>晒入院病床照，冯素波自封“住院CEO”</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -4102,7 +3966,7 @@ A. 主动通知餐厅取消，避免店家白白留位。 B. 不通知，反正�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_alicefung.png%3Fitok%3DczvhPUNI&q=75"></div><p align="center"><em>晒入院病床照，冯素波自封“住院CEO”</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -4168,7 +4032,7 @@ A. 主动通知餐厅取消，避免店家白白留位。 B. 不通知，反正�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_bryankok_starsearch_noontalk.jpg%3Fitok%3DhO8ewciy&q=75"></div><p align="center"><em>《才华横溢出新秀》出身艺人疑涉爱情诈骗，被指以发展亲密关系为诱饵索取游戏点卡</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_marks-and-spencer_01.jpg%3Fitok%3DJeMLziuq&q=75"></div>
 
@@ -4218,13 +4082,13 @@ RTS每天6am至12am运行，单程约5分钟，无需提前订票或划位，可
 
 ---
 
+《才华横溢出新秀》出身艺人疑涉爱情诈骗，被指以发展亲密关系为诱饵索取游戏点卡
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_bryankok_starsearch_noontalk.jpg%3Fitok%3DhO8ewciy&q=75"></div>
+
 携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=1200&ssl=1&quality=75"></div>
-
-涉嫌闯红灯撞伤老伯，本地知名电影人云晖翔被控危险驾驶！
-
-不舍《双节坤佳》拆伙，钟坤华期待师徒联手再创高峰！
+亚洲电影学院不只教拍电影，Simon David Hunter要助年轻电影人走向国际
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
@@ -4236,11 +4100,11 @@ RTS Operations今天（22日）发文告说，票价按出发国家的货币收�
 
 RTS每天从6am运行至12am，往返武吉查卡站和兀兰北站，车程约5分钟，不需要提前订票或划位。你可以选择在自动闸门直接付费，或通过RTS Link应用程式和网站购票，也可以在车站的售票机买票。
 
+周杰伦晒出与昆凌的甜蜜合照，夫妻俩提前送上圣诞祝福！
+
 【JB吃喝玩乐】新山Sutera Mall圣诞+跨年活动 出动100架无人机灯光秀
 
 准备好重返魔法世界了吗？HBO送上圣诞大礼，剧集版“Harry Potter”全球首播！
-
-圣诞长周末带孩子去哪玩？19大亲子好去处：看圣诞老人飞天潜水、体验飘雪、寻宝搭火车！
 
 ---
 
@@ -4274,7 +4138,7 @@ RTS每天从6am运行至12am，往返武吉查卡站和兀兰北站，车程约5
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_alicefung.png%3Fitok%3DczvhPUNI&q=75"></div><p align="center"><em>晒入院病床照，冯素波自封“住院CEO”</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jt.jpg%3Fitok%3Dl5UKt6rn&q=75"></div>
 
@@ -4562,7 +4426,7 @@ Madison’s推出四道式跨年晚宴，菜色包括炙烤山羊奶酪、法式
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_alicefung.png%3Fitok%3DczvhPUNI&q=75"></div><p align="center"><em>晒入院病床照，冯素波自封“住院CEO”</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_sutera01.jpg%3Fitok%3DFJ_-0h1j&q=75"></div><p align="center"><em>Icy Pixies玩雪乐园门票从RM29.90（约S$9.30）起（图：李宛纹）</em></p>
 
@@ -4625,83 +4489,3 @@ Madison’s推出四道式跨年晚宴，菜色包括炙烤山羊奶酪、法式
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
 
 標籤：新山、Sutera Mall、圣诞2026
-
-
----
-### 歌手艾薇想当打女，霸气喊话：钱少没关系，我一定接！
-
-*2026-12-18 10:46｜林家豪*
-
-摘要：艾薇在音乐上已尝试多种风格，现阶段想跨界拍戏，尤其想挑战卧底、杀手或警察等动作角色，直言即使片酬不高也愿意接演。
-
-艾薇希望有机会与王识贤合作，饰演对方女儿，连台语剧也愿意尝试，继续朝武打女星梦迈进。
-
-艾薇与小3岁的吳霏感情稳定，并组成“iF”一起发展音乐；两人经历磨合后合作更顺，也暂时不急着结婚。
-
-谈到老板邱锋泽，艾薇形容对方私下比荧幕上更放得开，像哥哥般没有距离感，也很愿意支持和倾听旗下艺人。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_ivylee_01.jpg%3Fitok%3D1pqCqEQu&q=75"></div><p align="center"><em>（图：艾薇IG）</em></p>
-
-在台湾发展演艺事业的马来西亚女歌手艾薇，不只拥有爆发力十足的唱功，还有一个武打女星梦！她自认身手不凡，渴望跨界挑战动作戏。
-
-艾薇接受vibes专访时透露，从R&B、抒情歌曲到摇滚及唱跳，她已尝试过多种音乐风格，现阶段更希望在音乐之外寻求突破，尤其钟情动作戏，想挑战卧底、杀手或警察等角色。
-
-艾薇对自己的身手相当有信心，更迫不及待想一圆武打女星梦，直言只要有机会出演动作戏，即使片酬不高也愿意接演。她更主动向影视圈喊话：“钱少没关系，我一定接！有人要找我拍戏吗？我很厉害打的哦！”
-
-艾薇还有一个演戏心愿，就是与台湾演员王识贤合作，饰演对方的女儿，甚至不介意挑战台语剧。王识贤早前担任她的演唱会嘉宾，两人曾在台上演出一小段戏，让她过足戏瘾。
-
-“这样就圆了我自己的梦，也圆了我爸爸的梦。但我相信吸引力法则，我一直想、一直想，我觉得有一天一定会成功的。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_ivylee_02.jpg%3Fitok%3DZQAEkbyW&q=75"></div>
-
-艾薇与小3岁的男友吳霏交往多年，感情始终甜蜜，两人更从情侣变成音乐搭档，组成双人组合“iF”，携手在音乐路上探索更多可能性。
-
-艾薇透露，他和吳霏都是射手座，性格直接又有主见，早在组成组合之前，平时就难免发生争执。
-
-两人没有固定由谁先让步，而是视情况而定。“看那个事情谁错，如果我错的话，我就说对不起；他错的话，他就说对不起。但我比较少错，哈哈！”
-
-虽然交往多年，但艾薇笑称两人还没有“老夫老妻”的感觉，成为工作伙伴后，反而发现彼此还有不少需要磨合的地方。
-
-艾薇坦言，两人在组合成立初期经历了一个月的磨合期，尤其在工作节奏和沟通方式上有所不同。
-
-她自认个性较急，想到什么就会立即提出，希望对方尽快执行，吳霏则需要一些时间消化和思考。为了让合作更加顺利，两人都愿意为对方作出调整，而这段磨合过程也让彼此的感情进一步升温。
-
-尽管感情稳定，两人现阶段并不急于步入人生的下一阶段。艾薇透露，成家可能还需要等上几年，笑言：“因为吳霏小我3岁啦，他还很年轻，是千禧年出生的。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_ivylee_03.jpg%3Fitok%3D7JLpgcQK&q=75"></div>
-
-艾薇与身为老板的本地歌手邱锋泽私交甚笃。她形容，尽管对方是乐坛大前辈，却从未让她感到有距离感。“其实我们跟锋泽哥的相处不像跟老板的相处，比较像是一个哥哥。”
-
-她更爆料：“他私底下比在荧幕上疯很多，是一个很疯狂的人，但可能一般人看不出来。他要跟你非常熟悉、关系很亲近，才会展现自己幼稚的一面。”
-
-艾薇也大赞邱锋泽是个十分支持旗下艺人的老板，不仅给予艺人支持，也愿意认真聆听大家的想法和需求。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F01%2F20261101_ent_singlang.jpg%3Fitok%3DnG8T790z&q=75"></div><p align="center"><em>20261101 ent singlang</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F04%2F21%2F20250421_ent_ivylee.jpg%3Fitok%3DA2W2oFrt&q=75"></div><p align="center"><em>“唱跳歌姬”重返舞台，艾薇推出第3张专辑《当大人》</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F10%2F30%2F20241030_ent_ivy-lee-1.jpg%3Fitok%3D1V6_q_7P&q=75"></div><p align="center"><em>艾薇台上滑倒摔破头</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2024%2F09%2F11%2F20240911_ent_e-news_ivy-lee.jpg%3Fitok%3DvWFGxiOS&q=75"></div><p align="center"><em>阿公过世 马国歌手艾薇悲痛不舍</em></p>
-
----
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_mailing_graphic_1.png%3Fitok%3DC7_E7kRn&q=75"></div><p align="center"><em>订阅电邮简报</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_app_graphic_1.png%3Fitok%3DrauMYGNE&q=75"></div><p align="center"><em>下载《8视界》应用程序</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F07%2F24%2Fvibes_telegram_graphic_1.png%3Fitok%3DbqCgWXQb&q=75"></div><p align="center"><em>加入Telegram群组</em></p>
-
-標籤：艾薇、Ivy Lee

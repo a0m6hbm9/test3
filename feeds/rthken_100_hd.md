@@ -1,3 +1,23 @@
+### Five missing after chemical plant explosion in Shanxi
+
+*2026-12-24 09:21｜Altis Wong*
+
+added by RTHK
+
+Five missing after chemical plant explosion in Shanxi
+
+2026-12-24 HKT 09:21
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882675_1_20261224091414.jpg&q=75"></div>
+
+Rescue operations and medical treatment are underway at the site of the explosion. Photo: Xinhua
+
+Five workers were reported missing and one was slightly injured after an explosion at a chemical plant in Xinjiang county in north China's Shanxi province on Wednesday, local authorities said on Thursday. The explosion occurred at around 10:10 p.m. at the county's economic and technological development zone, according to the county's emergency management bureau. On-site rescue operations and medical treatment are underway, and the cause of the explosion is under investigation. (Xinhua)
+
+Edited by Nazvi Careem
+
+
+---
 ### Catherine Pollard sworn in as UN interim leader
 
 *2026-12-24 07:59*
@@ -2087,25 +2107,5 @@ Baby dies of cold in Gaza, fourth since November
 Many people in Gaza struggle to stay warm at night as their makeshift homes are buffeted by strong winds. File photo: Reuters
 
 A baby died of hypothermia in Gaza on Sunday, the health ministry said, the fourth such death since last month, during the territory's fourth winter since the start of the war. The 38-day-old baby girl "was taken to Al-Rantisi Hospital in Gaza City" in the territory's north "suffering from hypothermia", health ministry spokesman Zaher al-Wahidi told AFP. She died on Sunday "as a result of the intense cold", he added, "bringing to four the number of infants who have died of the cold since the start of winter". On Saturday, Wahidi said a 33-day-old baby died of the cold a day earlier, "after having spent six days in intensive care" at Nasser Hospital in Khan Yunis in the south of the Hamas-controlled territory. The first infant death recorded this winter was a nine-month-old killed in mid-November of hypothermia after days of harsh weather and flooding in Gaza that displaced thousands of Palestinians living in tents. On December 10, an 11-day-old died of hypothermia, among five people who died from weather-related causes in the territory that day, medics and the health ministry said. While temperatures often reach 20C in the daytime, they drop below 10C at night. Coupled with heavy rains and strong winds, much of Gaza's largely displaced population has been left vulnerable in their makeshift homes and tents. Last winter, at least 11 infants died of hypothermia in the territory devastated by war. According to Unicef, some 1.7 million of the territory's displaced people, out of its 2.1 million population, live in tents, makeshift shelters or damaged buildings. (AFP)
-
-Edited by Cecil Wong
-
-
----
-### WHO chief visits Ebola-stricken area in DR Congo
-
-*2026-12-21 07:35*
-
-added by RTHK
-
-WHO chief visits Ebola-stricken area in DR Congo
-
-2026-12-21 HKT 07:35
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882270_1_20261221073553.jpg&q=75"></div>
-
-Congolese officials say the Ebola virus has claimed the lives of 6,800 people in the country. File photo: Reuters
-
-The head of the World Health Organization on Sunday toured a Democratic Republic of the Congo district stricken by the Ebola virus but also hit by attacks by armed groups. Tedros Adhanom Ghebreyesus went to Mabalako in North Kivu province, a hotspot of the virus that has killed 6,800 people from 13,566 recorded cases, according to DR Congo authorities. The town was one of several districts in North Kivu and neighbouring Ituri province attacked by Allied Democratic Forces militants in November, who killed at least 110 people. "Health facilities were looted and burned, and health workers were forced to flee," Tedros said. "Women have been left without maternity care and children without routine health services." The WHO said more than 1,000 people at high risk from Ebola because of their contacts with sufferers had fled the fighting. "We have come to show our solidarity after the tragic attack that you suffered in November," Tedros told people from the town gathered in a stadium. While they knew what to do to end the Ebola epidemic, the insecurity in the region had to end so that they could get that done, he added. Noting that Ebola cases had doubled since the attacks, he repeated his call for a truce, adding: "The best medicine is peace." For the moment, the virus continued to spread, he added, noting that there had been 138 attacks on healthcare centres. Police this week fired warning shots to disperse protesters in the nearby city of Beni angry at the government response to the Ebola outbreak. Trials on two vaccines started in DR Congo two weeks ago and Tedros said on X that he had also visited one testing centre in Ituri and a camp for the displaced in the province. The WHO says it has recorded 119 attacks on health centres or medical workers combating Ebola since the outbreak was reported in May. Tedros said ahead of his visit that in the four DR Congo provinces where there is no violence, doctors have halted the spread of Ebola. "In the four provinces where violence continues, transmission continues," he added. On Sunday, he pointed out that six out of 10 people who died of Ebola did so outside treatment centres. (AFP)
 
 Edited by Cecil Wong

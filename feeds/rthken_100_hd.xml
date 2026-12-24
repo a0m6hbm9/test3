@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/en/</id>
   <title>RTHK English News (Hong Kong public broadcaster)</title>
-  <updated>2026-12-24T07:59:00+08:00</updated>
+  <updated>2026-12-24T09:21:00+08:00</updated>
   <author>
     <name>RTHK English News (Hong Kong public broadcaster)</name>
   </author>
@@ -10,6 +10,31 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>RTHK English News (Hong Kong public broadcaster) 自動轉載 ─ 授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾</subtitle>
+  <entry>
+    <id>https://news.rthk.hk/rthk/en/component/k2/1882675-20261224.htm</id>
+    <title>Five missing after chemical plant explosion in Shanxi</title>
+    <updated>2026-12-24T09:21:00+08:00</updated>
+    <author>
+      <name>Altis Wong</name>
+    </author>
+    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
+</p>
+<p>Five missing after chemical plant explosion in Shanxi
+</p>
+<p>2026-12-24 HKT 09:21
+</p>
+<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882675_1_20261224091414.jpg&q=75"/>
+</p>
+<p>Rescue operations and medical treatment are underway at the site of the explosion. Photo: Xinhua
+</p>
+<p>Five workers were reported missing and one was slightly injured after an explosion at a chemical plant in Xinjiang county in north China's Shanxi province on Wednesday, local authorities said on Thursday. The explosion occurred at around 10:10 p.m. at the county's economic and technological development zone, according to the county's emergency management bureau. On-site rescue operations and medical treatment are underway, and the cause of the explosion is under investigation. (Xinhua)
+</p>
+<p>Edited by Nazvi Careem
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/en/component/k2/1882675-20261224.htm"/>
+    <summary>Five workers were reported missing and one was slightly injured after an explosion at a chemical plant in Xinjiang count...</summary>
+    <published>2026-12-24T09:21:00+08:00</published>
+  </entry>
   <entry>
     <id>https://news.rthk.hk/rthk/en/component/k2/1882668-20261224.htm</id>
     <title>Catherine Pollard sworn in as UN interim leader</title>
@@ -2343,27 +2368,5 @@
     <link href="https://news.rthk.hk/rthk/en/component/k2/1882271-20261221.htm"/>
     <summary>A baby died of hypothermia in Gaza on Sunday, the health ministry said, the fourth such death since last month, during t...</summary>
     <published>2026-12-21T07:41:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/en/component/k2/1882270-20261221.htm</id>
-    <title>WHO chief visits Ebola-stricken area in DR Congo</title>
-    <updated>2026-12-23T22:07:29.630594+00:00</updated>
-    <content type="html"><![CDATA[<p><a href="#top"> <span></span> </a> added by RTHK
-</p>
-<p>WHO chief visits Ebola-stricken area in DR Congo
-</p>
-<p>2026-12-21 HKT 07:35
-</p>
-<p align="center"><img loading="lazy" src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882270_1_20261221073553.jpg&q=75"/>
-</p>
-<p>Congolese officials say the Ebola virus has claimed the lives of 6,800 people in the country. File photo: Reuters
-</p>
-<p>The head of the World Health Organization on Sunday toured a Democratic Republic of the Congo district stricken by the Ebola virus but also hit by attacks by armed groups. Tedros Adhanom Ghebreyesus went to Mabalako in North Kivu province, a hotspot of the virus that has killed 6,800 people from 13,566 recorded cases, according to DR Congo authorities. The town was one of several districts in North Kivu and neighbouring Ituri province attacked by Allied Democratic Forces militants in November, who killed at least 110 people. "Health facilities were looted and burned, and health workers were forced to flee," Tedros said. "Women have been left without maternity care and children without routine health services." The WHO said more than 1,000 people at high risk from Ebola because of their contacts with sufferers had fled the fighting. "We have come to show our solidarity after the tragic attack that you suffered in November," Tedros told people from the town gathered in a stadium. While they knew what to do to end the Ebola epidemic, the insecurity in the region had to end so that they could get that done, he added. Noting that Ebola cases had doubled since the attacks, he repeated his call for a truce, adding: "The best medicine is peace." For the moment, the virus continued to spread, he added, noting that there had been 138 attacks on healthcare centres. Police this week fired warning shots to disperse protesters in the nearby city of Beni angry at the government response to the Ebola outbreak. Trials on two vaccines started in DR Congo two weeks ago and Tedros said on X that he had also visited one testing centre in Ituri and a camp for the displaced in the province. The WHO says it has recorded 119 attacks on health centres or medical workers combating Ebola since the outbreak was reported in May. Tedros said ahead of his visit that in the four DR Congo provinces where there is no violence, doctors have halted the spread of Ebola. "In the four provinces where violence continues, transmission continues," he added. On Sunday, he pointed out that six out of 10 people who died of Ebola did so outside treatment centres. (AFP)
-</p>
-<p>Edited by Cecil Wong
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/en/component/k2/1882270-20261221.htm"/>
-    <summary>The head of the World Health Organization on Sunday toured a Democratic Republic of the Congo district stricken by the E...</summary>
-    <published>2026-12-21T07:35:00+08:00</published>
   </entry>
 </feed>

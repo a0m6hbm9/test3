@@ -4,7 +4,7 @@
 
 越通社胡志明市——2026年第六届胡志明市国际音乐节——Hò dô（HOZO）于12月22日起启动系列活动，并于12月25日至26日在黎利大道和阮惠步行街举行为期两晚的免费大型音乐会。本届音乐节以“世界音乐之城”（City of World Music）为主题，预计将吸引超过20万人次观众。 据组委会介绍，2026年HOZO音乐节围绕知识互联、人才培养和艺术展演三大支柱展开。位于市中心的两大艺术空间将同步运行：设在黎利大道的HOZO Super Fest舞台汇聚越南及国际艺人；阮惠步行街则用于举办社区互动活动以及面向青年艺人的HOZO国际灵感新星舞台（HIIT）。 12月25日晚的演出主题为“爱之城”（City of Love），通过将当代音乐与本土文化元素相结合来礼赞爱，黄垂玲、光雄MasterD、高伯兴、清瑞等艺人参演。 12月26日晚以“世界音乐之城”（City of World Music）为主题，汇聚了美心、竹仁、光雄MasterD、登魁、郑升平、14 Casper以及DJ Vinjaz。演出还将推介韩国乐队GUGU、THE FIX、Yangbans以及韩国男团TEMPEST成员Hanbin（吴玉兴）。Hanbin将迎来在家乡的首次个人独唱舞台，献唱歌曲《No Fear》。 在阮惠步行街的国际灵感新星舞台上，韩国独立乐队Frankly、THE FIX将与越南青年艺人同台演出。总导演、音乐人辉俊表示，艺人之间的交流有助于进一步丰富城市的音乐生活。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/bm_Gc5-34oNJAjY-Fe6D24r2nyn-OO8V8L5msuSXVxbxcvTHzoQd5DQchN-Tjbck5d2iW_A2m-_NpcpEuzn8Sw/gugu-3086-1409jpg.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>gugu-3086-1409jpg.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fbm_Gc5-34oNJAjY-Fe6D24r2nyn-OO8V8L5msuSXVxbxcvTHzoQd5DQchN-Tjbck5d2iW_A2m-_NpcpEuzn8Sw%2Fgugu-3086-1409jpg.jpg.avif&q=75"></div><p align="center"><em>gugu-3086-1409jpg.jpg</em></p>
 
 韩国乐队GUGU。图自组委会
 
@@ -66,7 +66,7 @@
 
 随着圣诞节临近，越南同奈省各家圣诞装饰品生产作坊迎来一年中的生产旺季。工人们忙着造型、上色、加工，赶制各类节日装饰品。一块块普通的泡沫材料，经过精心制作，逐渐变成造型各异、色彩鲜艳的圣诞老人、雪人、驯鹿和圣诞树模型。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/Hnj5s3-SqsA/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FHnj5s3-SqsA%2Fhqdefault.jpg&q=75"></div>
 
 大部分产品根据订单生产，主要供应教堂、购物中心、餐厅及各类公共场所。根据尺寸和制作工艺的复杂程度不同，每件产品的价格从约1000万越南盾到数亿越南盾不等。今年，客户对产品款式、色彩搭配和整体美观度提出了更高要求。
 
@@ -130,7 +130,7 @@
 
 *2026-12-24 05:18｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8hwnhWuH5_wdbmTI_bctssz5d2iW_A2m-_NpcpEuzn8Sw/hinh-1-5.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8hwnhWuH5_wdbmTI_bctssz5d2iW_A2m-_NpcpEuzn8Sw%2Fhinh-1-5.jpg.webp&q=75"></div>
 
 越通社河内——VietPhoenixAir（越凤凰航空）日前正式开通连接越南河内、胡志明市与中国重庆的两条直飞航线。这是该航司在品牌过渡阶段的首批运营里程碑之一，同时也具体落实了VietPhoenixAir在新发展阶段拓展国际航线网络的计划。 根据计划，河内至重庆航线每周执飞5班，胡志明市至重庆航线每周执飞4班。从河内出发的飞行时间预计为2小时05分钟，从胡志明市出发约为3小时30分钟。 在年底及2027年春节前的出行高峰期开通这两条航线，为旅客提供了更多直航选择，同时也拓展了互联互通能力，更好地服务于两地间的旅游、商务、贸易和投资需求。 此前，2026年12月1日，VietPhoenixAir在重庆参加了旅游促进活动，与30多家当地旅游企业和旅行社进行接洽，以促进合作、推广目的地，并为新航线提前蓄客。 继中国深圳和重庆之后，该航司将在2027年春节期间继续拓展飞往中国昆明、中国台湾台北和中国台湾高雄的航线。按计划，到2027年底，VietPhoenixAir定期国际航线网络预计将达到17条，每周往返总班次约120班，逐步加大在区域重点市场的覆盖力度。（完）
 
@@ -142,7 +142,7 @@
 
 *2026-12-24 03:01｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt52oBY_6xd7YBZ_BsLDqOGl-K0h7pNlzYxT4kn7Q84DPbQXgsU1Pw5kIMtICgfQ5fAGMGdStDmE-YdbQP9DffwQ245xkSzypMfXoyCi_oHME/vnanet-potal-da-nang-phat-trien-du-lich-y-te-8780054.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt52oBY_6xd7YBZ_BsLDqOGl-K0h7pNlzYxT4kn7Q84DPbQXgsU1Pw5kIMtICgfQ5fAGMGdStDmE-YdbQP9DffwQ245xkSzypMfXoyCi_oHME%2Fvnanet-potal-da-nang-phat-trien-du-lich-y-te-8780054.jpg.webp&q=75"></div>
 
 越通社河内——河内、胡志明市、海防、广宁、岘港、顺化、庆和以及安江（富国）日前被越南卫生部提议列为首批8个医疗旅游重点试点地方，力争到2030年接待国际医疗游客75万人次，营业收入约10亿美元。 推动医疗旅游发展成为高附加值服务经济支柱 越南卫生部已完成《2026—2030年阶段医疗旅游发展方案》草案并递交政府审批，力争到2030年接待国际医疗游客75万人次，营业收入约10亿美元，并建设至少20家达到国际标准的医院，成为高附加值服务经济支柱。 据越南卫生部评估，越南在医疗旅游领域具备专业技术过硬、处理速度较为灵活以及费用合理等三大竞争优势。 在口腔牙科领域，胡志明市医药大学讲师乔国话博士表示，旅居日本、中国台湾、中国大陆、美国、澳大利亚等国家和地区的越南人回国就医人数日益增多。得益于集约化诊疗流程和高素质技术团队，许多患者可在1至2周内完成牙齿修复。在越南，单颗种植牙费用约为1000至1500美元，仅为美国、澳大利亚的三分之一至四分之一；隐适美（Invisalign）隐形矫正费用约为4000至5000美元，仅为日本的一半。
 
@@ -160,7 +160,7 @@
 
 越通社河内——为推广溪山咖啡品牌及其百年形成与发展的历史故事，广治省溪山乡打造了名为“溪山百年咖啡——和平之味”的礼品套装。 该礼品套装的一大亮点是溪山咖啡遗产网站（网址：https://disancaphekhesanh.vn），该网站上线后即吸引了众多关注者的目光。 12月22日，溪山乡人民委员会主席蔡氏娥表示，建设咖啡遗产网站被视为一种新做法，旨在保护、促进数字化并传播与溪山土地上的咖啡树紧密相连的历史与文化价值。 据历史资料记载，1926年，法国植物学家欧仁·普瓦兰（Eugène Poilane）将利比里卡（Liberica）咖啡品种引入溪山种植，逐步在这片土地上形成了最早的咖啡种植园。历经整整100年的形成与发展，咖啡树已成为当地居民经济和文化生活的重要组成部分，同时也造就了带有溪山品牌的特色产品。 溪山咖啡的品质日益得到肯定，该产品在国际咖啡品质学会（CQI）世界精品咖啡排行榜上取得了突出成绩，同时在地区和国内也名列前茅。 蔡氏娥表示：“溪山咖啡面临着新的要求，即必须从每一粒咖啡豆中创造更大的价值。从省领导的构想出发，我们通过数字化方式保存咖啡遗产数据，旨在通过传播关于咖啡的精彩故事来弘扬遗产价值。目前，档案中已记录了277棵利比里卡咖啡树（波罗蜜咖啡树）的生长档案。”
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5ppAc-bXM2acVHKVziQdjrUWiW5-7pTyl-gxhzo1yZDY/ca-phe-3047.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>ca-phe-3047.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5ppAc-bXM2acVHKVziQdjrUWiW5-7pTyl-gxhzo1yZDY%2Fca-phe-3047.jpg.avif&q=75"></div><p align="center"><em>ca-phe-3047.jpg</em></p>
 
 广治省通过数字平台推广溪山百年咖啡遗产。图自人民报
 
@@ -174,7 +174,7 @@
 
 *2026-12-23 21:18｜更新：2026-12-23 21:26｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0Jn_KbTGUbmhGFCyUWhFhrfll0Cdccu_hy6AUKfAsK-djmYjVyaexF0k_Yv44G-j3urD2AtcUru9YVgueXOSRBebAjMsF64Qc7Mx849iWsNtv93pBM2nbvvGQdERT1ZLkRKRh7DMXd1cUeW4mLZl4L7U/vnanet_potal-da-phat-hien-va-quy-tap-duoc-1005-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-9142662.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0Jn_KbTGUbmhGFCyUWhFhrfll0Cdccu_hy6AUKfAsK-djmYjVyaexF0k_Yv44G-j3urD2AtcUru9YVgueXOSRBebAjMsF64Qc7Mx849iWsNtv93pBM2nbvvGQdERT1ZLkRKRh7DMXd1cUeW4mLZl4L7U%2Fvnanet_potal-da-phat-hien-va-quy-tap-duoc-1005-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-9142662.jpg.webp&q=75"></div>
 
 越通社胡志明市——据胡志明市司令部12月23日通报，自6月23日至12月23日，在黎氏莲文化公园开展烈士遗骸搜寻与归集工作6个月以来，胡志明市司令部下属烈士遗骸搜寻归集队（K74队）共发现并归集了1313具烈士遗骸，其中390具伴有随身遗物。 具体而言，第一阶段（6月23日至10月14日），有关力量共归集烈士遗骸731具，包括698具单人烈士遗骸和位于8处集体墓穴的33具烈士遗骸。10月15日，胡志明市已为各位英雄烈士遗骸隆重举行追悼会暨安葬仪式，将烈士安葬于胡志明市烈士陵园。 第二阶段（10月15日至12月23日），K74队干部和战士在黎氏莲公园B区扩大发掘面积，共发现并归集了582具单人烈士遗骸。 目前，第二阶段发现与归集的烈士遗骸在经过专业处理及身份鉴定采样后，已庄严安放于黎氏莲公园纪念堂内。胡志明市正在为第二阶段搜寻与归集的英雄烈士举行追悼会和安葬仪式做好筹备工作。 胡志明市司令部强调，烈士遗骸搜寻与归集工作将继续以高度的责任感推进，对曾为民族解放斗争、建国卫国事业而英勇牺牲的英雄烈士们表达深切感恩之情。（完）
 
@@ -266,7 +266,7 @@
 
 越共中央完善法律制度指导委员会12月23日下午在河内召开第二次会议。越共中央总书记、国家主席、指导委员会主任苏林主持会议。
 
-<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/TRZguK6av_w/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FTRZguK6av_w%2Fhqdefault.jpg&q=75"></div>
 
 会议听取、讨论并就6项报告和方案提出意见，重点聚焦以下内容：越南法律规范性文件体系全面梳理结果及总体处理方案；《新时代越南法律体系完善战略》方案；为确保按三级政府模式运行的国家机构具备配套法律依据而由国会、国会常务委员会权限内修订、补充、新颁布法律规范性文件的结果；《完善人民法院审判监督和再审程序政策与法律》方案；《加强党对当前行政判决执行工作的领导》方案；以及指导委员会2027年工作计划草案。
 
@@ -324,7 +324,7 @@
 
 *2026-12-23 20:44｜更新：2026-12-23 21:15｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0Jk1rkV9oL955N22tNrbxR5q/tham-tan.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0Jk1rkV9oL955N22tNrbxR5q%2Ftham-tan.jpg.webp&q=75"></div>
 
 越通社河内——12月23日下午，越南政府常务副总理范家足出席由工贸部举办的2026年商务参赞会议全体会议并发表指导性讲话。 范家足在会上发言时评价称，2026年，在世界形势快速变化、难以预测的背景下，越南对外贸易首次突破1万亿美元大关，全年预计超过1.25万亿美元；出口增长34.9%，是既定目标的两倍，为国家经济增长、宏观经济稳定以及国际地位的提升作出了重要贡献。 为完成新阶段的任务，范家足要求越南驻外商务机构必须统一认识。具体而言，商务机构是国家综合能力的重要组成部分；须从“贸易额增长思维”向“贸易治理思维”转变；以实质成效作为唯一的衡量标准。 范家足要求工贸部向驻外商务机构系统下达具体任务，以开拓新市场、新商品以及化解贸易关系中的困难和障碍的成果作为评估工作效能的标准。
 
@@ -496,7 +496,7 @@ Nutrada Malila - 泰国CPF公司员工：“我以前去越南吃过河粉。今
 
 越通社河内——12月21日上午，高科技研发中心与人工智能数据中心综合体（G-Campus）在河内市和乐高新技术园区正式动工。该项目总投资额近7.6万亿越盾，被确定为技术研发及商业化生态系统中的关键一环。 河内市人民委员会副主席张越勇在仪式上发表讲话强调，面对人工智能的迅猛发展，越南全国特别是河内市需要主动投资于三大战略资源：数据、人才和算力基础设施。 张越勇表示，河内市承诺为投资者创造有利条件，确保项目按期推进，同时期待工程能够务实落地，而非止步于开工仪式。根据仪式上公布的计划，两栋建筑的施工期约为12个月，整个项目预计在约2年内竣工并投入运营。 G-Campus占地面积近4公顷，总建筑面积约6.8万平方米，由两座研发楼和两座服务于人工智能及高性能计算的数据中心组成。项目瞄准Tier 3国际标准，设计信息技术电力容量为20兆瓦（MW），并可扩展至30兆瓦。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/bm_Gc5-34oNJAjY-Fe6D25sVW35-8Uamg0JHIMqKIHShcFwZyWC4M3Nqb7TjB-8n/dsc.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>dsc.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2Fbm_Gc5-34oNJAjY-Fe6D25sVW35-8Uamg0JHIMqKIHShcFwZyWC4M3Nqb7TjB-8n%2Fdsc.jpg.avif&q=75"></div><p align="center"><em>dsc.jpg</em></p>
 
 河内市人民委员会副主席张越勇在仪式上发表讲话。图自Vietnam+
 
@@ -682,7 +682,7 @@ Nutrada Malila - 泰国CPF公司员工：“我以前去越南吃过河粉。今
 
 越通社布鲁塞尔——12月21日至22日，由公安部8·19医院副院长阮泰兴率领的工作代表团访问鲁汶大学医院（UZ Leuven）和比利时核能研究中心(SCK-CEN)，旨在推动放射性药物癌症治疗合作。各方一致同意推动签署合作谅解备忘录，现阶段首先聚焦前列腺癌治疗方案。 据越通社驻布鲁塞尔记者报道，在12月21日的工作会议上，鲁汶大学医院（UZ Leuven）的专家分享了采用靶向放射性药物治疗前列腺癌和神经内分泌肿瘤的研究成果。双方还就组织为期1至2个月的医院短期培训课程的可能性进行了交流。 12月22日，代表团在比利时核能研究中心开展工作。代表团团长阮泰兴介绍说，8·19医院目前设有39个科室，拥有1000张床位。肿瘤中心每天平均收治150至160名住院患者。医院正计划将床位规模扩大至1500张，力争于2030年成为特级综合医院，并成立一所拥有250张床位的肿瘤与核医学研究院。越方表示，希望与比利时核能研究中心合作，发展放射性配体靶向治疗（RLT）。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/CEvIRO8lzPgZ-v2DwJwbavlJ0Awh4HCqhXb2DeUX4kp6FLIBN3f-hqOnUaiGTHtTKfiYVjb51Mc4X1BPEv4I9x2uEwIukpnYssATdDDaiO47rC0c75L2YgKCvoEhwRZ1ogBOPwEOvZeLra2FwZgSHQ/vnanet_potal-benh-vien-19-8-hop-tac-voi-bi-trong-dieu-tri-ung-thu-9241011.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>vnanet_potal-benh-vien-19-8-hop-tac-voi-bi-trong-dieu-tri-ung-thu-9241011.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FCEvIRO8lzPgZ-v2DwJwbavlJ0Awh4HCqhXb2DeUX4kp6FLIBN3f-hqOnUaiGTHtTKfiYVjb51Mc4X1BPEv4I9x2uEwIukpnYssATdDDaiO47rC0c75L2YgKCvoEhwRZ1ogBOPwEOvZeLra2FwZgSHQ%2Fvnanet_potal-benh-vien-19-8-hop-tac-voi-bi-trong-dieu-tri-ung-thu-9241011.jpg.avif&q=75"></div><p align="center"><em>vnanet_potal-benh-vien-19-8-hop-tac-voi-bi-trong-dieu-tri-ung-thu-9241011.jpg</em></p>
 
 8·19医院医生们在SCK CEN了解放射性药物的研究流程。图自越通社
 
@@ -696,7 +696,7 @@ Nutrada Malila - 泰国CPF公司员工：“我以前去越南吃过河粉。今
 
 *2026-12-23 14:52｜更新：2026-12-23 15:12｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8gjlVBkxvIsdirH8D05CgVTywL5GpMCtUvga4-3NMXwgQMEibF9w9ByJhnUOcnvguqUaYIyDBmvxIsK61zTVUVjTXywCwjENFLjYwxpPv9XeqXArREcFk9_e6uvxHr56xQ/vnanet_potal-dpaa-cam-ket-tang-cuong-ho-tro-viet-nam-tim-kiem-hai-cot-liet-si-9240494.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt89BtZe64yKFq3R7BZkWv8gjlVBkxvIsdirH8D05CgVTywL5GpMCtUvga4-3NMXwgQMEibF9w9ByJhnUOcnvguqUaYIyDBmvxIsK61zTVUVjTXywCwjENFLjYwxpPv9XeqXArREcFk9_e6uvxHr56xQ%2Fvnanet_potal-dpaa-cam-ket-tang-cuong-ho-tro-viet-nam-tim-kiem-hai-cot-liet-si-9240494.jpg.webp&q=75"></div>
 
 越通社河内——克服战争后遗留问题，特别是失踪军人遗骸搜寻、归集和身份确认工作，继续是越美全面战略伙伴关系的重要基石之一。美国国防部战俘与失踪人员统计署（DPAA）主任凯利·麦基格12月22日在华盛顿接受越通社记者采访时，重申美方承诺在这一极具人道主义意义的领域加大对越支持力度。 历经40多年，搜寻战争失踪军人合作已成为弥合创伤、建立互信和推动越美关系的象征。麦基格表示，上世纪80年代初，尽管面临经济制裁和贸易禁运，越南仍主动提出协助美方搜寻失踪军人，为两国1995年实现外交关系正常化作出了贡献。 麦基格认为，尽管全面战略伙伴关系涵盖多个领域，但这一关系的基石仍是克服战争后果的人道主义使命与共同承诺。麦基格还对越南国防部长潘文江今年10月在菲律宾马尼拉向美国防长移交越方在档案库中找到的战争失踪美军人员身份牌深表感激和珍视。
 
@@ -916,7 +916,7 @@ Nutrada Malila - 泰国CPF公司员工：“我以前去越南吃过河粉。今
 
 *2026-12-24 04:34｜Vietnam+ (VietnamPlus)*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt-FhXHXstNnxdL4AeFGPMIYWqQa7vKtUz3MOiNGwd848GGnm5cfsXpqcGHodEcbYNof5GuHJOr6R-9ESdXYU2Q9REsFnNkiSP8g0YOirRvGqutkID6TFeNg88kzpaqNzGFCrv-uoFsCQDCgJOvhHW5quEpvl1Ka-ZDD7xN5ykg50/vnanet_potal-dong-nai-dac-sac-tho-cam-truyen-thong-cua-dong-bao-se28099tieng-me28099nong-9176132.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt-FhXHXstNnxdL4AeFGPMIYWqQa7vKtUz3MOiNGwd848GGnm5cfsXpqcGHodEcbYNof5GuHJOr6R-9ESdXYU2Q9REsFnNkiSP8g0YOirRvGqutkID6TFeNg88kzpaqNzGFCrv-uoFsCQDCgJOvhHW5quEpvl1Ka-ZDD7xN5ykg50%2Fvnanet_potal-dong-nai-dac-sac-tho-cam-truyen-thong-cua-dong-bao-se28099tieng-me28099nong-9176132.jpg.webp&q=70"></div>
 
 越通社林同省——2026年中部—西原地区各民族服饰展演联欢会暨越南土锦文化节21日晚在林同省春香—大叻坊林园广场开幕。 今年联欢会汇聚了来自林同、广义、嘉莱、得乐、庆和、顺化等省市的艺人、演员代表团，以及全国多个代表团。通过日常服饰、节庆服饰、婚俗服饰展演，“土锦之路”艺术展，织造技艺展示和民间文化文艺交流等活动，公众将有机会更深入地感受越南各民族文化的丰富多彩与独特魅力。 在开幕式致辞中，文化、体育与旅游部副部长胡安锋确定，该活动不仅颂扬传统服饰之美、展示土锦织造技艺精粹，更是各地、各民族社群、艺人及文化工作者交流对接的平台。各民族拥有各自的色彩、纹样、织造方式与独特韵味，但共同绘就了越南各民族共同体统一、丰富且富有特色的文化画卷。 开幕式文艺晚会以“锦绣越南”为主题，经过精心编排，旨在传达党和国家关于民族文化的方针政策，巩固民族大团结，颂扬中部—西原地区少数民族传统服饰与土锦织造技艺的独特艺术价值，助力推广旅游潜力、推动文化产业发展以及少数民族地区经济社会发展。 文艺晚会的亮点在于将民族音乐、传统服饰展演与当代时尚相融合，众多知名艺术家、演员和模特参与其中。借此，晚会广泛传播了各民族世代相传的土锦色彩之美、独特纹样及传统织造技艺，助力弘扬文化遗产价值，让土锦走近公众，尤其是年轻一代。 开幕式晚会结束后，2026年中部—西原地区各民族服饰展演联欢会暨越南土锦文化节还将在大叻继续开展多项颂扬和展示传统服饰与土锦文化的活动。闭幕式暨颁奖晚会预计于12月23日晚举行。（完）
 

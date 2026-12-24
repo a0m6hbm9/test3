@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast/sbs-cantonese</id>
   <title>SBS Cantonese（澳洲特別廣播服務粵語頻道）</title>
-  <updated>2026-12-24T11:10:00+11:00</updated>
+  <updated>2026-12-24T12:24:00+11:00</updated>
   <author>
     <name>SBS Cantonese（澳洲特別廣播服務粵語頻道）</name>
   </author>
@@ -10,6 +10,16 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.sbs.com.au.ico</icon>
   <subtitle>SBS Cantonese（澳洲特別廣播服務粵語頻道） 自動轉載 ─ 授權：版權屬澳洲特別廣播服務公司（SBS）及公眾</subtitle>
+  <entry>
+    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/what-is-agoraphobia/4fdzscui3</id>
+    <title>何謂「廣場恐懼症」?</title>
+    <updated>2026-12-24T12:24:00+11:00</updated>
+    <content type="html"><![CDATA[<p>聖誕節及新年即將來臨，許多人都會趁這段期間和家人及朋友相聚，亦有不少朋友會一起外出，參加一些像煙花匯演或音樂派對等大型聚會， 但在澳洲及世界各地面對的暴力及恐襲事件似乎是越來越多，在今集【大眾論壇】請來臨床心理學家葉家恩和大家談談如何克服所謂「人群恐懼症」或是「廣場恐懼症」？<br /><br />#sbsaudiopodcast
+</p>]]></content>
+    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/what-is-agoraphobia/4fdzscui3"/>
+    <summary><![CDATA[聖誕節及新年即將來臨，許多人都會趁這段期間和家人及朋友相聚，亦有不少朋友會一起外出，參加一些像煙花匯演或音樂派對等大型聚會， 但在澳洲及世界各地面對的暴力及恐襲事件似乎是越來越多，在今集【大眾論壇】請來臨床心理學家葉家恩和大家談談如何克服所謂「人群恐懼症」或是「廣場恐懼症」？<br /><br />#sbsaudiopodcast]]></summary>
+    <published>2026-12-24T12:24:00+11:00</published>
+  </entry>
   <entry>
     <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/cantonese-news-24122026/xxeustl0a</id>
     <title>SBS廣東話新聞 (2026 年 12 月 24 日)</title>
@@ -999,15 +1009,5 @@
     <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/silky-tofu-cheesecake/zo7kyjwd8"/>
     <summary><![CDATA[清香豆腐芝士蛋糕將豆腐融入芝士蛋糕之中，結合芝士的香濃與豆腐的淡淡豆香，口感綿密細滑，味道清新。<br /><br />#sbsaudiopodcast #sbscantonese #cantonese]]></summary>
     <published>2026-12-13T07:00:00+11:00</published>
-  </entry>
-  <entry>
-    <id>https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/sbs-cantonese-news-2026-december-12/q0jukjmnz</id>
-    <title>SBS廣東話新聞（2026 年 12 月 12 日）</title>
-    <updated>2026-12-12T10:23:00+11:00</updated>
-    <content type="html"><![CDATA[<p>2026 年 12 月 12 日 SBS 廣東話節目詳盡早晨新聞報道。<br /><br />#sbsaudiopodcast
-</p>]]></content>
-    <link href="https://www.sbs.com.au/language/chinese/zh-hant/podcast-episode/sbs-cantonese-news-2026-december-12/q0jukjmnz"/>
-    <summary><![CDATA[2026 年 12 月 12 日 SBS 廣東話節目詳盡早晨新聞報道。<br /><br />#sbsaudiopodcast]]></summary>
-    <published>2026-12-12T10:23:00+11:00</published>
   </entry>
 </feed>

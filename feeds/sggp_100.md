@@ -4,7 +4,7 @@
 
 应中华人民共和国国务院总理李强的邀请，越南社会主义共和国政府总理黎明兴将于2026年12月27日至28日率领越南高级代表团赴中国出席湄公河—澜沧江合作第五次领导人会议。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_23/potal-tong-bi-thu-chu-tich-nuoc-to-lam-chu-tri-phien-hop-thu-hai-ban-chi-dao-trung-uong-ve-hoan-thien-the-che-va-thuc-thi-phap-luat-9241737-2-6977-3590.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>党中央总书记、国家主席苏林主持召开党中央完善法律制度指委会第二次会议。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-chu-tri-phien-hop-thu-hai-ban-chi-dao-trung-uong-ve-hoan-thien-the-che-va-thuc-thi-phap-luat-9241737-2-6977-3590.jpg&q=75"></div><p align="center"><em>党中央总书记、国家主席苏林主持召开党中央完善法律制度指委会第二次会议。图自越通社</em></p>
 
 党中央总书记、国家主席苏林主持召开党中央完善法律制度指委会第二次会议
 
@@ -16,7 +16,7 @@
 
 *2026-12-21 20:58*
 
-<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_21/tct-vhn-3472-6034.jpg"></div><p align="center"><em>越南党中央书记处常务书记陈锦秀会见中国全国政协主席王沪宁。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_21%2Ftct-vhn-3472-6034.jpg&q=75"></div><p align="center"><em>越南党中央书记处常务书记陈锦秀会见中国全国政协主席王沪宁。图自越通社</em></p>
 
 据越通社报道，12月21日下午，党中央政治局委员、中央书记处常务书记陈锦秀在河内会见了中共中央政治局常委、中国全国政协主席王沪宁。
 
@@ -38,7 +38,7 @@
 
 *2026-12-24 06:56*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/tmxpcwvo/2026_12_24/quyet-9548-8473.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>党中央宣教部部长郑文决会见中国广东省委宣传部部长胡劲军。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_24%2Fquyet-9548-8473.jpg&q=75"></div><p align="center"><em>党中央宣教部部长郑文决会见中国广东省委宣传部部长胡劲军。图自越通社</em></p>
 
 据越通社报导，党中央政治局委员、中央书记处书记、中央宣教部部长郑文决12月23日在河内礼节性会见中国广东省委常委、宣传部部长胡劲军。中国驻越南大使何炜参加会见。
 
@@ -64,7 +64,7 @@
 
 据越通社报道，党中央完善法律制度指委会（指委会）12月23日下午在河内召开第二次会议。党中央总书记、国家主席、指委会主任苏林主持会议。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/potal-tong-bi-thu-chu-tich-nuoc-to-lam-chu-tri-phien-hop-thu-hai-ban-chi-dao-trung-uong-ve-hoan-thien-the-che-va-thuc-thi-phap-luat-9241737-2-6977-3590.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>党中央总书记、国家主席苏林主持召开党中央完善法律制度指委会第二次会议。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-chu-tri-phien-hop-thu-hai-ban-chi-dao-trung-uong-ve-hoan-thien-the-che-va-thuc-thi-phap-luat-9241737-2-6977-3590.jpg&q=75"></div><p align="center"><em>党中央总书记、国家主席苏林主持召开党中央完善法律制度指委会第二次会议。图自越通社</em></p>
 
 政府总理黎明兴、国会主席陈青敏、中央书记处常务书记陈锦秀等领导人与会。
 
@@ -74,7 +74,7 @@
 
 关于法律规范性文件体系全面梳理结果及总体处理方案，指委会要求抓紧落实梳理结果，强化主要负责人责任；大力创新思维，坚决摒弃“管不了就禁”的思维。梳理结果必须进行标准化。对相互矛盾、重叠、存在不足及不符合实际情况的规定的处理工作必须在2027年内基本完成。推动从被动接收反映向主动早发现、及时疏通法律堵点转变；加强数字技术应用并严格执行《法律规范性文件颁布法》。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/potal-tong-bi-thu-chu-tich-nuoc-to-lam-chu-tri-phien-hop-thu-hai-ban-chi-dao-trung-uong-ve-hoan-thien-the-che-va-thuc-thi-phap-luat-1-5175-9241.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>potal-tong-bi-thu-chu-tich-nuoc-to-lam-chu-tri-phien-hop-thu-hai-ban-chi-dao-trung-uong-ve-hoan-thien-the-che-va-thuc-thi-phap-luat-1.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2Fpotal-tong-bi-thu-chu-tich-nuoc-to-lam-chu-tri-phien-hop-thu-hai-ban-chi-dao-trung-uong-ve-hoan-thien-the-che-va-thuc-thi-phap-luat-1-5175-9241.jpg&q=75"></div><p align="center"><em>potal-tong-bi-thu-chu-tich-nuoc-to-lam-chu-tri-phien-hop-thu-hai-ban-chi-dao-trung-uong-ve-hoan-thien-the-che-va-thuc-thi-phap-luat-1.jpg</em></p>
 
 会议现场。图自越通社
 
@@ -102,7 +102,7 @@
 
 越南驻法国大使郑德海在致辞中回顾了115年前的历史。1911年7月6日，年仅21岁的阮必成乘坐“拉图什-特雷维尔海军上将号”轮船抵达马赛港。当时的阮必成怀揣着民族解放的理想，希望探寻“自由、平等、博爱”三大理念的真正内涵，并亲眼目睹其他民族争取独立的斗争。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bwvvopqi/2026_12_23/chu-tich-ho-chi-minh-tai-phap-1-2652-7514.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>越南驻法国大使郑德海致辞（图：越通社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbwvvopqi%2F2026_12_23%2Fchu-tich-ho-chi-minh-tai-phap-1-2652-7514.jpg&q=75"></div><p align="center"><em>越南驻法国大使郑德海致辞（图：越通社）</em></p>
 
 《马赛报》社长莱奥·皮尔盖特（Léo Purguette）：“胡志明主席不仅是越南的缔造者之一，也是法国共产党创始人之一。我们《马赛报》的新闻工作者始终铭记这一点。他老人家通过为各民族争取自决权的斗争，为改变世界面貌作出了贡献。对我们而言，胡志明主席是一位具有全球影响力的伟大人物。”
 
@@ -110,7 +110,7 @@
 
 越裔法国人金·戈蒂埃： “我真的非常高兴，看到一段历史重新焕发生机。我原以为人们已经忘记了这些历史，因为在法国，人们很少提及这些故事。我身上承载着两种文化，始终与越南保持着深厚的联系。我的母系祖先曾在那里生活。我正在办理申请越南国籍的手续，并希望未来能够回到越南长期生活。”
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bwvvopqi/2026_12_23/chu-tich-ho-chi-minh-tai-phap-2-1359-1958.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>chu_tich_ho_chi_minh_tai_phap_2.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbwvvopqi%2F2026_12_23%2Fchu-tich-ho-chi-minh-tai-phap-2-1359-1958.jpg&q=75"></div><p align="center"><em>chu_tich_ho_chi_minh_tai_phap_2.jpg</em></p>
 
 越南驻法国大使郑德海（左）与《马赛报》社长莱奥·皮尔盖特在《马赛报》日报社门前举行的胡志明主席献花纪念仪式上（图：越通社）
 
@@ -128,7 +128,7 @@
 
 *2026-12-23 23:00*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_23/potal-quoc-hoi-bieu-quyet-thong-qua-cac-luat-va-nghi-quyet-8720856-9870-5616.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Fpotal-quoc-hoi-bieu-quyet-thong-qua-cac-luat-va-nghi-quyet-8720856-9870-5616.jpg&q=75"></div><p align="center"><em>图自越通社</em></p>
 
 据越通社报道，自2027年1月1日起，越南六部重要法律正式生效实施，旨在推进分权授权、简化行政审批程序并提升国家管理效能，包括：《公证法若干条款修改补充法》、《法律援助法若干条款修改补充法》、《宗教信仰法》、《农业与环境领域行政审批程序和经营条件相关10部法律若干条款修改补充法》、《企业所得税法、非农业用地使用税法、个人所得税法若干条款修改补充法》以及《国家预算法》，旨在推进分权授权、简化行政审批程序并提升国家管理效能。
 
@@ -180,7 +180,7 @@
 
 据越通社报道，VietPhoenixAir（越凤凰航空）日前正式开通连接越南河内、胡志明市与中国重庆的两条直飞航线。这是该航司在品牌过渡阶段的首批运营里程碑之一，同时也具体落实了VietPhoenixAir 在新发展阶段拓展国际航线网络的计划。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9572-4139-1674.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>航线开通仪式。图自《建设报》</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9572-4139-1674.jpeg&q=75"></div><p align="center"><em>航线开通仪式。图自《建设报》</em></p>
 
 根据计划，河内至重庆航线每周执飞5班，胡志明市至重庆航线每周执飞4班。从河内出发的飞行时间预计为2小时05分钟，从胡志明市出发约为3小时30分钟。
 
@@ -200,7 +200,7 @@
 
 据越通社援引越南足协（VFF）消息，根据12月22日在马来西亚吉隆坡亚足联（AFC）总部举行的抽签结果，越南U17女足与日本、澳大利亚和印度尼西亚同分在C组。该组汇集了多支实力强劲的球队，其中包括上届亚军和一支亚洲顶级球队。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/u17-nu-chau-a-248-689.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>越南与日本、澳大利亚和印度尼西亚同组。图自AFC</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2Fu17-nu-chau-a-248-689.jpg&q=75"></div><p align="center"><em>越南与日本、澳大利亚和印度尼西亚同组。图自AFC</em></p>
 
 抽签前，越南U17女足与菲律宾和印度同处第三档种子队，在12支参赛球队的种子排名中位列第七。亚足联的分档依据是亚足联根据各队在最近三届赛事中的排名进行积分，并据此确定种子档次。 按照分档规则，越南队将与其余三个种子档次各一支球队分在同一小组。
 
@@ -220,7 +220,7 @@
 
 据越通社报道，越南2026年前11个月出口额接近5650亿美元，全年出口额达到6000亿美元的目标有望实现。随着出口订单增加、年底进口需求回暖，加之企业积极扩大产能、提高产品质量以满足国际标准，越南出口有望在最后阶段进一步提速。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_23/1000075010-4708-1694.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>虾类生产线。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_23%2F1000075010-4708-1694.jpg&q=75"></div><p align="center"><em>虾类生产线。图自越通社</em></p>
 
 据越南工贸部统计，2026年11月越南货物出口额超过650亿美元，同比增长66.1%。前11个月累计出口额达5647亿美元，同比增长31%。据此，在今年最后一个月，越南距离6000亿美元的目标仅差约353亿美元。
 
@@ -230,7 +230,7 @@
 
 农林水产品方面，前11个月出口额达701亿美元，同比增长9.5%。值得注意的是，前11个月蔬果出口额达近92亿美元，同比增长18.4%。预计全年有望达到或超过100亿美元，其中，榴莲继续发挥主力作用。据越南咖啡与可可协会预计，2026年越南咖啡出口量约180万吨，创汇超80亿美元。今年最后一个月水产品出口额有望保持在10亿美元左右，推动全年出口额达到约125亿美元，较2025年增长近11%。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_23/1000075012-878-8958.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>1000075012.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_23%2F1000075012-878-8958.jpg&q=75"></div><p align="center"><em>1000075012.jpg</em></p>
 
 纺织服装业预计2026年出口额将达480亿美元。图自越通社
 
@@ -252,7 +252,7 @@
 
 据越通社报道，吸引更多国际游客固然重要，但越南若要将旅游业真正打造为支柱产业，还需提高游客消费水平、延长停留时间、丰富旅游体验。随着富国岛筹备举办2027年亚太经合组织（APEC）会议，这一要求愈发迫切。届时，来自21个成员经济体的代表将齐聚富国岛，为越南展示现代化、专业化且富有民族特色的国家形象提供重要契机。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_23/1000075008-4776-9224.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>富国新面貌 图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_23%2F1000075008-4776-9224.jpg&q=75"></div><p align="center"><em>富国新面貌 图自越通社</em></p>
 
 党中央政治局2026年8月22日颁布的第26-NQ/TW号《决议》提出，到2030年，越南国际游客接待量达到4500万至5000万人次，国内游客达到1.6亿人次，旅游总收入达到800亿至900亿美元，对国内生产总值（GDP）的直接贡献率达到10%至12%。决议同时强调，要重点开发高消费、长停留的客源市场，建设智慧旅游生态系统、国家旅游数据库和数字平台。
 
@@ -274,7 +274,7 @@ Visit Vietnam打造数字旅游入口
 
 在APEC 2027期间，Visit Vietnam有望成为服务国际代表和游客的数字入口，提供从信息查询、行程规划到服务预订的全流程支持。游客可查询越南和富国的旅游信息，通过官方系统了解电子签证办理指南，并利用多语言人工智能助手获取个性化建议。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_23/1000075006-3753-4164.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>1000075006.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_23%2F1000075006-3753-4164.jpg&q=75"></div><p align="center"><em>1000075006.jpg</em></p>
 
 富国岛跻身2026年十大热门度假岛屿 图自越通社
 
@@ -370,7 +370,7 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 据越通社报道，12月23日，在天主教顺化总教区，由党中央政治局委员、政府副总理胡国勇率领的党、国家、越南祖国阵线中央委员会代表团前往顺化总教区，看望总主教约瑟·邓德银。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/potal-pho-thu-tuong-ho-quoc-dung-tham-chuc-mung-giang-sinh-tai-hue-7329-2661.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>党中央政治局委员、政府副总理胡国勇向总主教邓德银及各位神职人士、修道士和天主教同胞致以2026年圣诞和2027年新年幸福安康的祝福。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2Fpotal-pho-thu-tuong-ho-quoc-dung-tham-chuc-mung-giang-sinh-tai-hue-7329-2661.jpg&q=75"></div><p align="center"><em>党中央政治局委员、政府副总理胡国勇向总主教邓德银及各位神职人士、修道士和天主教同胞致以2026年圣诞和2027年新年幸福安康的祝福。图自越通社</em></p>
 
 会见中，胡国勇副总理向总主教约瑟·邓德银及顺化市神职人士、修道士和天主教同胞致以2026年圣诞和2027年新年幸福安康的祝福。
 
@@ -506,13 +506,13 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 ---
 ### 美元汇率今日（12月23日）全面下跌
 
-*2026-12-23 09:45*
+*2026-12-23 09:45｜更新：2026-12-23 18:02*
 
 12月23日，越南盾（VND）兑美元（USD）汇率全面下跌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_23%2F1000074999-6439-3802.jpg&q=75"></div><p align="center"><em>今日，美元价格全面下跌。图片：陈越／越通社</em></p>
-
 据越南国家银行公布，今日美元中心汇率为2万5719元，较12月22日上午的2万5722元下跌3越盾。按照上下浮动5%的幅度，今日美元汇率上限为2万7005元，下限为2万4433元。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_23%2F1000074999-6439-3802.jpg&q=75"></div><p align="center"><em>今日，美元价格全面下跌。图片：陈越／越通社</em></p>
 
 截至今日上午8时20分，多家商业银行美元汇率大幅下调。
 
@@ -528,17 +528,17 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 ---
 ### 南部炎热，北部转冷
 
-*2026-12-23 09:02｜富文*
+*2026-12-23 09:02｜更新：2026-12-23 14:28｜富文*
 
 12月23日上午，南部气象水文台表示，未来3天（12月23日至25日），南部地区及胡志明市天气少云，白天阳光充足，东部地区局部可能出现炎热天气。不过，民众仍需提防傍晚及夜间出现季节性阵雨和雷雨。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_23%2F1000074997-3383-9596.jpg&q=75"></div><p align="center"><em>附图。</em></p>
 
 据气象部门称，未来几天，东北季风在南部海域的强度将逐渐减弱。预计南部地区白天持续晴朗，空气较为干燥，天气闷热。
 
 白天最高气温普遍为32至35摄氏度，局部地区超过35摄氏度。夜间及清晨基本无雨，气温与12月22日相比呈回升趋势。
 
 东部地区最低气温普遍为23至26摄氏度，东部北部部分地区可能低于23摄氏度；西部地区最低气温则为24至27摄氏度。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_23%2F1000074997-3383-9596.jpg&q=75"></div><p align="center"><em>附图。</em></p>
 
 傍晚及夜间，东部地区可能出现降雨，主要集中在同奈市北部、胡志明市北部及西宁省一带。至12月25日，降雨范围预计扩大至东部和西部地区。部分地方可能出现局部强降雨，并伴有雷雨及强烈闪电。
 
@@ -724,7 +724,7 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 12月23日，胡志明市公安厅通报称，该厅调查警察机构已对犯下“非法提供或使用计算机网络、电信网络信息”罪名的TikTok账号“三煌（封杀）” (“Tam Hoàng (Phong Sát)”）运营者范鸿峰（1979年出生，常住在西宁省隆干乡，现居住在胡志明市茉莉园坊）作出嫌犯起诉《决定》并执行暂拘令。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/1-cong-an-tphcm-bat-chu-tai-khoan-tiktok-tam-hoang-phong-sat-1-7196-5809-9354-9100-5271-163.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>1-cong-an-tphcm-bat-chu-tai-khoan-tiktok-tam-hoang-phong-sat-1-7196-5809-9354-9100.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2F1-cong-an-tphcm-bat-chu-tai-khoan-tiktok-tam-hoang-phong-sat-1-7196-5809-9354-9100-5271-163.jpg&q=75"></div><p align="center"><em>1-cong-an-tphcm-bat-chu-tai-khoan-tiktok-tam-hoang-phong-sat-1-7196-5809-9354-9100.jpg</em></p>
 
 胡志明市公安厅依法对范鸿峰作出起诉并暂拘。图：胡志明市公安厅提供
 
@@ -734,7 +734,7 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 警方调查核实，自2024年起，范鸿峰建立并运营上述账号，陆续发布多条视频打造“江湖老大”形象，企图令他人产生畏惧心理。截至警方核查时，该账号已积累逾2万2400名粉丝，累计有22万3200次点赞。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/2-cong-an-tphcm-bat-chu-tai-khoan-tiktok-tam-hoang-phong-sat-3-3118-5668-3064-421.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2-cong-an-tphcm-bat-chu-tai-khoan-tiktok-tam-hoang-phong-sat-3-3118-5668.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2F2-cong-an-tphcm-bat-chu-tai-khoan-tiktok-tam-hoang-phong-sat-3-3118-5668-3064-421.jpg&q=75"></div><p align="center"><em>2-cong-an-tphcm-bat-chu-tai-khoan-tiktok-tam-hoang-phong-sat-3-3118-5668.jpg</em></p>
 
 公安正对范鸿峰录取口供，为调查工作服务。图：胡志明市公安厅提供
 
@@ -878,13 +878,13 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 12月21日上午，胡志明市人民检察院举行2027年人民检察工作开展会议。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_21/2aoborl1irrjsvvxam1dlliepkgvkrxcxliamyca-9439-8208.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市市委书记陈留光向市人民检察院领导集体颁发政府竞赛锦旗。图：越勇</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2F2aoborl1irrjsvvxam1dlliepkgvkrxcxliamyca-9439-8208.jpg&q=75"></div><p align="center"><em>胡志明市市委书记陈留光向市人民检察院领导集体颁发政府竞赛锦旗。图：越勇</em></p>
 
 党中央政治局委员、胡志明市市委书记陈留光，党中央委员、最高人民检察院院长阮辉进，党中央委员、胡志明市市委常务副书记阮文得，党中央委员、胡志明市市委副书记、市人民议会主席武文明，以及市委常务处，市人民议会、市人委会和市越南祖国阵线委员会常务各位同志出席。
 
 胡志明市市委常务副书记阮文得在会上致辞时表示，在工作量大、辖区广、组织架构有多项调整的条件下，本市检察部门团结一心，主动创新领导和调度方式，取得了诸多积极成果。其中最为突出的是，完成全部139项工作指标，行使公诉权、监督侦查、起诉、审判的工作得到加强，对100%的刑事案件自立案起即开展检察监督；追诉阶段结案率达97.16%。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_21/2aoborl1jbe2x7eiamxrktydyfhppyrmxea7uqa8-4895-124.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>pho-bi-thu-thuong-truc-thanh-uy-tphcm-nguyen-van-duoc-trao-bang-khen.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2F2aoborl1jbe2x7eiamxrktydyfhppyrmxea7uqa8-4895-124.jpg&q=75"></div><p align="center"><em>pho-bi-thu-thuong-truc-thanh-uy-tphcm-nguyen-van-duoc-trao-bang-khen.jpg</em></p>
 
 ﻿胡志明市市委常务副书记阮文得向市人民检察院院长黎文东颁发政府总理奖状。图：越勇
 
@@ -892,7 +892,7 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 阮文得副书记建议市检察部门继续加强党对检察工作的领导，贯彻并具体化各项主张与决议。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_21/2aoborl1jmej8agek7nlbfjkfhafpomo3usj4zyw-8048-1030.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>-anh-viet-dung.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_21%2F2aoborl1jmej8agek7nlbfjkfhafpomo3usj4zyw-8048-1030.jpg&q=75"></div><p align="center"><em>-anh-viet-dung.jpg</em></p>
 
 与会代表。图：越勇。
 
@@ -1498,7 +1498,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 *2026-12-23 18:18*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_23/ca-si-truc-nhan-5623-4119.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>歌手竹仁参加演出。图自组委会</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Fca-si-truc-nhan-5623-4119.jpg&q=75"></div><p align="center"><em>歌手竹仁参加演出。图自组委会</em></p>
 
 据越通社报道，2026年第六届胡志明市国际音乐节——Hò dô（HOZO）于12月22日起启动系列活动，并于12月25日至26日在黎利大道和阮惠步行街举行为期两晚的免费大型音乐会。本届音乐节以“世界音乐之城”（City of World Music）为主题，预计将吸引超过20万人次观众。
 
@@ -1510,7 +1510,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 在阮惠步行街的国际灵感新星舞台上，韩国独立乐队Frankly、THE FIX将与越南青年艺人同台演出。总导演、音乐人辉俊表示，艺人之间的交流有助于进一步丰富城市的音乐生活。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_23/ban-nhac-han-quoc-9576-8877.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>ban-nhac-han-quoc.jpg</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Fban-nhac-han-quoc-9576-8877.jpg&q=75"></div><p align="center"><em>ban-nhac-han-quoc.jpg</em></p>
 
 韩国乐队GUGU。图自组委会
 
@@ -1690,6 +1690,8 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 *2025-07-31 07:26｜更新：2026-07-06 16:14*
 
+越南政府总理黎明兴将赴中国出席湄公河—澜沧江合作第五次领导人会议
+
 党中央宣教部部长郑文决会见中国广东省委宣传部部长胡劲军
 
 党中央总书记、国家主席苏林主持召开党中央完善法律制度指委会第二次会议
@@ -1707,8 +1709,6 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 党中央总书记、国家主席苏林会见越南佛教教会代表团
 
 党中央总书记、国家主席苏林：把预防犯罪放在首位，秉持“不发生犯罪才是最好”的精神
-
-党中央总书记、国家主席苏林出席党第十四届中央委员会候补委员知识更新培训班开班仪式
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sggp.png&q=75"></div><p align="center"><em>SGGP Online</em></p>
 
@@ -1794,6 +1794,8 @@ quangcaohoavan09@gmail.com;
 
 *2025-07-29 07:53*
 
+越南政府总理黎明兴将赴中国出席湄公河—澜沧江合作第五次领导人会议
+
 党中央宣教部部长郑文决会见中国广东省委宣传部部长胡劲军
 
 党中央总书记、国家主席苏林主持召开党中央完善法律制度指委会第二次会议
@@ -1811,8 +1813,6 @@ quangcaohoavan09@gmail.com;
 党中央总书记、国家主席苏林会见越南佛教教会代表团
 
 党中央总书记、国家主席苏林：把预防犯罪放在首位，秉持“不发生犯罪才是最好”的精神
-
-党中央总书记、国家主席苏林出席党第十四届中央委员会候补委员知识更新培训班开班仪式
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sggp.png&q=75"></div><p align="center"><em>SGGP Online</em></p>
 

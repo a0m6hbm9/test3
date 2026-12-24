@@ -1,3 +1,33 @@
+### Man linked to Isla Bell's death pleads guilty to charges
+
+*2026-12-24 01:37｜Mikaela Ortolan*
+
+Marat Ganiev, 55, has pleaded guilty to charges relating to the death of 19-year-old Melbourne woman Isla Bell, whose remains were discovered at a tip in 2024.
+
+標籤：Courts
+
+
+---
+### Fire-impacted communities say mobile phone service hit and miss
+
+*2026-12-24 01:27｜Jean Bell*
+
+Authorities say six homes have been impacted by two grassfires that swept through communities south of Ballarat this week.
+
+標籤：Bushfires、Disaster and Emergency Response
+
+
+---
+### Tony Modra's wife reflects on 'emotional' year as AFL legend recovers from crash
+
+*2026-12-24 01:21｜Olivia Mason*
+
+Tony Modra's wife says she is not sure how he survived his horrific crash earlier this year but is grateful for the "overwhelming" support the family received from the community.
+
+標籤：Road Accidents and Incidents、AFL、Sport
+
+
+---
 ### Hilarious and horrifying in equal measure, this documentary is a rollercoaster
 
 *2026-12-24 01:00｜Stephen A Russell*
@@ -108,7 +138,7 @@ If it wasn't for the people in his regional Victorian men's shed, Andrew Reeves 
 
 
 ---
-### Clint Eastwood's biggest hits and where to watch them
+### The hit movies featuring Clint Eastwood to remember him by
 
 *2026-12-23 22:38｜Fergus Gregg, Eden  Regan, and Anna Cox*
 
@@ -215,33 +245,3 @@ As the looming closure of East Arnhem Land's main supermarket raises food securi
 Pakistan Super League franchise Multan Sultans have announced the retention of Australian batter Steve Smith, making him their third direct signing ahead of the 2027 season.
 
 標籤：Cricket、Sport
-
-
----
-### Final Aussies knocked out of PDC World Darts Championship
-
-*2026-12-23 20:03*
-
-There are no Australians left in the PDC World Darts Championship, with Damon Heta and Raymond Smith losing on the final day of action before the Christmas break.
-
-標籤：Darts、Sport
-
-
----
-### Letters seized at sea reveal the voices of Australia's early convicts
-
-*2026-12-23 20:02｜Clancy Balen*
-
-For the descendants of the HMS Calcutta, the letters offer a glimpse into the lives, hopes and fears of their ancestors. A German historian is now working to trace more families connected to the historic voyage.
-
-標籤：History、Colonialism、Human Interest、Government and Politics、Prisons
-
-
----
-### Star sailor Jackson returns to Sydney to Hobart hunting more success
-
-*2026-12-23 19:51*
-
-Australia's reigning female sailor of the year Stacey Jackson is back to contest the bluewater classic on board Mark Richards's Palm Beach XI, after her record-breaking journey around the world.
-
-標籤：Sailing、Sport

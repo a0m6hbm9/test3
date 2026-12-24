@@ -1,3 +1,35 @@
+### 恒指競價時段跌81點
+
+*2026-12-24 09:26*
+
+added by RTHK
+
+2026-12-24 HKT 09:26
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882677_1_20261224092438.jpg&q=75"></div>
+
+恒生指數競價時段報22512點，跌81點，跌幅0.36%。（港台圖片）
+
+港股今日在平安夜半日市，恒生指數競價時段報22512點，跌81點，跌幅0.36%。 科技指數報3579點，跌13點，跌幅0.37%。 編輯：李意琴
+
+
+---
+### 人民幣中間價升至近4年半高位
+
+*2026-12-24 09:22*
+
+added by RTHK
+
+2026-12-24 HKT 09:22
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882676_1_20261224092042.jpg&q=75"></div>
+
+人民幣中間價報6.704兌1美元，升41點子，創近4年半高位。（港台圖片）
+
+人民幣中間價報6.704兌1美元，較上日中間價升41點子，創近4年半高位。 編輯：李意琴
+
+
+---
 ### 台股初段升近2%
 
 *2026-12-24 09:08*
@@ -6,7 +38,7 @@ added by RTHK
 
 2026-12-24 HKT 09:08
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882674_1_20261224090648.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882674_1_20261224090648.jpg&q=75"></div>
 
 台灣加權指數較早時報37927點，升656點，升幅1.76%。（港台圖片）
 
@@ -24,7 +56,7 @@ added by RTHK
 
 2026-12-24 HKT 08:47
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882673_1_20261224084756.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882673_1_20261224084756.jpg&q=75"></div>
 
 參加者先在首爾西部的延世大學附近集合。（路透社）
 
@@ -40,7 +72,7 @@ added by RTHK
 
 2026-12-24 HKT 08:20
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882670_1_20261224081912.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882670_1_20261224081912.jpg&q=75"></div>
 
 日經平均指數較早時報60817點，升620點，升幅1.03%。（交易所圖片）
 
@@ -58,7 +90,7 @@ added by RTHK
 
 2026-12-24 HKT 07:59
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882669_1_20261224075956.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882669_1_20261224075956.jpg&q=75"></div>
 
 奇連伊士活在加州的莊園安詳離世，享年96歲。（路透社資料圖片）
 
@@ -78,7 +110,7 @@ added by RTHK
 
 2026-12-24 HKT 07:55
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882667_1_20261224075528.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882667_1_20261224075528.jpg&q=75"></div>
 
 特朗普指出，協議歸功於他與習近平之間穩固的關係。（路透社資料圖片）
 
@@ -94,7 +126,7 @@ added by RTHK
 
 2026-12-24 HKT 07:31
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882666_1_20261224073138.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882666_1_20261224073138.jpg&q=75"></div>
 
 俄烏雙方在聖誕節停火，圖為烏克蘭首都基輔。（路透社）
 
@@ -112,7 +144,7 @@ added by RTHK
 
 2026-12-24 HKT 07:18
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882663_1_20261224071618.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882663_1_20261224071618.jpg&q=75"></div>
 
 加拿大央行議息會議紀錄顯示，決策官員本月就加息達成明確共識，認為可降低能源價格上升的影響，向整體經濟擴大的風險。（法新社資料圖片）
 
@@ -130,7 +162,7 @@ added by RTHK
 
 2026-12-24 HKT 07:17
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882664_1_20261224071734.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882664_1_20261224071734.jpg&q=75"></div>
 
 66歲的波拉德來自圭亞那，1989年加入聯合國系統。（路透社資料圖片）
 
@@ -148,7 +180,7 @@ C朗入球助艾納斯奪沙特超級盃 距離千球大關差八球
 
 2026-12-24 HKT 07:14
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882662_1_20261224063909.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882662_1_20261224063909.jpg&q=75"></div>
 
 C朗贏得職業生涯第38座冠軍獎盃。（路透社）
 
@@ -164,7 +196,7 @@ added by RTHK
 
 2026-12-24 HKT 06:40
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882660_1_20261224062323.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882660_1_20261224062323.jpg&q=75"></div>
 
 滙控ADR較本港收市跌約0.5%。（港台圖片）
 
@@ -182,7 +214,7 @@ added by RTHK
 
 2026-12-24 HKT 06:40
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882658_1_20261224061345.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882658_1_20261224061345.jpg&q=75"></div>
 
 美元指數在紐約尾市升逾0.2%，報106.32。（港台圖片）
 
@@ -200,7 +232,7 @@ added by RTHK
 
 2026-12-24 HKT 06:34
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882657_1_20261224055309.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882657_1_20261224055309.jpg&q=75"></div>
 
 道瓊斯指數重上5萬點以上，收市報50106點，升325點，升幅近0.7%。（法新社資料圖片）
 
@@ -218,7 +250,7 @@ added by RTHK
 
 2026-12-24 HKT 06:33
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882655_1_20261224053725.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882655_1_20261224053725.jpg&q=75"></div>
 
 現貨金在每盎司3600美元水平上落，較早時報3619.68美元，升幅逾0.6%。（法新社資料圖片）
 
@@ -236,7 +268,7 @@ added by RTHK
 
 2026-12-24 HKT 05:26
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882654_1_20261224052550.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882654_1_20261224052550.jpg&q=75"></div>
 
 倫敦布蘭特期油收市跌近3.5%，紐約期油跌3.6%。（法新社資料圖片）
 
@@ -252,7 +284,7 @@ added by RTHK
 
 2026-12-24 HKT 05:23
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882651_1_20261224051638.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882651_1_20261224051638.jpg&q=75"></div>
 
 德國DAX指數一度創5星期高位，收市報26305點，升365點，升幅1.4%。（法新社資料圖片）
 
@@ -270,7 +302,7 @@ added by RTHK
 
 2026-12-24 HKT 05:23
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882653_1_20261224052613.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882653_1_20261224052613.jpg&q=75"></div>
 
 貝森特說美方將繼續與中方合作。（路透社資料圖片）
 
@@ -288,7 +320,7 @@ added by RTHK
 
 2026-12-24 HKT 04:37
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882650_1_20261224053543.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882650_1_20261224053543.jpg&q=75"></div>
 
 在科羅拉多州博爾德，車輛在風雪及大霧中行駛。（路透社）
 
@@ -306,7 +338,7 @@ added by RTHK
 
 2026-12-24 HKT 04:27
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882649_1_20261224053122.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882649_1_20261224053122.jpg&q=75"></div>
 
 在新澤西州，有人在河道支流垂釣。（路透社）
 
@@ -1649,33 +1681,3 @@ added by RTHK
 人民幣中間價報6.7081兌1美元，跌21點子。（港台圖片）
 
 人民幣中間價報6.7081兌1美元，較上日中間價跌21點子，較市場預測偏弱約10點子。 編輯：羅煒皓
-
-
----
-### 日本東京發生列車出軌意外　4人受傷
-
-*2026-12-23 09:12*
-
-added by RTHK
-
-2026-12-23 HKT 09:12
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882545_1_20261223091212.jpg&q=75"></div><p align="center"><em>日本東京發生列車出軌意外 4人受傷</em></p>
-
-日本東京發生列車出軌意外，4人受傷。 事發在當地早上8時40分左右，京成電鐵押上線一列普通列車，在押上站至京成曳舟站之間出軌。日本放送協會片段顯示，一列紅色列車停在路軌，其中一節車廂向側偏移，車輪脫離路軌，救援人員趕到現場。 受事故影響，列車服務受阻。 編輯：許敬軒
-
-
----
-### 台股初段跌約1%
-
-*2026-12-23 09:10*
-
-added by RTHK
-
-2026-12-23 HKT 09:10
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882544_1_20261223090957.jpg&q=75"></div>
-
-台灣加權指數較早時報38295點，跌371點，跌幅0.96%。（港台圖片）
-
-台灣股市在開市初段下跌，加權指數較早時報38295點，跌371點，跌幅0.96%。 編輯：方嘉莉

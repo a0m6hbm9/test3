@@ -30,7 +30,7 @@ A country music superstar, a British cinema icon and a US civil rights pioneer a
 
 
 ---
-### US-China trade truce extended by six months
+### US and China agree to extend trade truce by six months
 
 *2026-12-24 00:39*
 
@@ -62,19 +62,19 @@ What to know about Sheikh Hasina's promised return to Bangladesh, where she face
 
 
 ---
-### Man jailed after abuse victim signalled stranger
+### Severe weather sweeps across US on busiest travel day before Christmas
 
-*2026-12-23 16:06*
+*2026-12-24 01:46*
 
-Georgiev controlled the woman's life, even telling her how much shampoo to use, a court was told.
+Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.
 
 
 ---
-### Severe weather sweeps across US on busiest travel day before Christmas
+### Musk's SpaceX says it restricted Starlink in Ukraine over drone use
 
-*2026-12-23 23:35*
+*2026-12-23 23:54*
 
-Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.
+In a statement, the company justified its decision by claiming Ukraine had engaged in "extensive" unauthorised drone activity.
 
 
 ---
@@ -142,6 +142,14 @@ Japan has its version of Christmas - with lights, cake and, often, a date
 
 
 ---
+### 'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties
+
+*2026-12-23 19:55*
+
+Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.
+
+
+---
 ### Final supermoon of 2026 to brighten UK skies tonight
 
 *2026-12-23 09:18*
@@ -155,14 +163,6 @@ December's Cold Moon will be the closest full Moon to Earth in 2026, appearing l
 *2026-12-23 00:36*
 
 The emergence of one of Brazil's uncontacted tribes has raised questions over national policy
-
-
----
-### How to enjoy playing family games at Christmas (no arguments necessary)
-
-*2026-12-23 00:44*
-
-Psychologists and board game experts share their tips for keeping the peace at Christmas.
 
 
 ---
@@ -195,6 +195,14 @@ Experts have warned existing loopholes and customs challenges will undermine the
 *2026-12-23 05:57*
 
 University of East Anglia experts confirm Jess's discovery belonged to a prehistoric animal.
+
+
+---
+### Man jailed after abuse victim signalled stranger
+
+*2026-12-23 16:06*
+
+Georgiev controlled the woman's life, even telling her how much shampoo to use, a court was told.
 
 
 ---
@@ -238,19 +246,11 @@ Mark Tyrrell is jailed for rape, three counts of sexual assault and one count of
 
 
 ---
-### Joey Barton remains in prison as bail refused
+### When do shops shut on Christmas Eve and will parcels be delivered today? Your essential guide to Christmas
 
-*2026-12-23 11:26*
+*2026-12-24 01:26*
 
-The 44-year-old is due to stand trial next year accused of causing grievous bodily harm with intent.
-
-
----
-### Exceptionally mild weather could break Christmas temperature records
-
-*2026-12-23 10:18*
-
-Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.
+From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.
 
 
 ---
