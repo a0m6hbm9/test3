@@ -1,3 +1,23 @@
+### Dutch court bans sale of Meta glasses, citing privacy concerns
+
+*2026-12-24 12:59*
+
+A Dutch court has passed one of the world's most far-reaching restrictions yet on camera-equipped smart glasses, ordering the immediate halt in sales of Meta glasses.
+
+標籤：Science and Technology
+
+
+---
+### Man killed and daughter rescued after kayak flips on Central Coast
+
+*2026-12-24 12:48*
+
+A 35-year-old man has died after being caught in difficult weather while kayaking with his daughter on Christmas Eve.
+
+標籤：Marine Incidents、Accidents and Emergency Incidents、Storms
+
+
+---
 ### Suicide bomber kills at least 27, injures dozens at Pakistan funeral
 
 *2026-12-24 10:19*
@@ -225,23 +245,3 @@ The Australian lamb industry is pondering the repercussions of a possible hike i
 The Melbourne Dental Clinic says the data breach is not a cyber attack, but caused by two former employees.
 
 標籤：Cyber Security、Universities
-
-
----
-### US says trade truce with China extended, but Beijing is silent
-
-*2026-12-24 01:50｜Jason Fang*
-
-The apparent agreement comes about a week after Donald Trump and Xi Jinping met on the sidelines of the G20 summit in Miami.
-
-標籤：Trade Agreements、Tariffs
-
-
----
-### Unconventional request tops Christmas list for station kids
-
-*2026-12-24 01:44｜Nikki Bailey*
-
-While children across Australia wake up to toys this Christmas, three sisters from a cattle station in WA's remote Pilbara have given Santa the tough ask of bringing them some rain.
-
-標籤：Christmas、Rural and Remote Communities、Human Interest

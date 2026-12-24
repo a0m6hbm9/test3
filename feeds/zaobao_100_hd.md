@@ -688,6 +688,36 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 
 ---
+### 伊朗国家电视台公开多地无人机生产画面
+
+*2026-12-24 21:07｜联合早报*
+
+伊朗在战争态势持续之际，通过电视画面展示多个生产各类无人机的车间。
+
+法新社报道，伊朗国家电视台星期四（12月24日）播放全国各地车间画面，可见工作人员正在制造“第一人称视角”（FPV）无人机。
+
+这类无人机由操作员通过实时摄像头画面进行远程操控。
+
+伊朗陆军司令贾汉沙希（Ali Jahanshahi）在电视报道中说：“伊朗陆军目前正在生产各类微型无人机和FPV无人机，包括侦察型、作战型，以及自杀式（神风特攻型）无人机。”
+
+他补充说：“我们已为各旅配备多种型号的FPV无人机。我们认为，在现代战争中，FPV无人机能发挥重要作用，实施精确打击、确保目标彻底摧毁，并降低作战成本。”
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0df0aae4dd2b5fa9b81cc253b3e07e680c51047b0857e2a3d6b25857b59c6baf?w=1200&ssl=1&quality=75"></div><p align="center"><em>分析：军事优势难化为政治成果 2027或成“未竟战争之年”</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5a403e6fd7b8adbda574bec9d43d8039f84c0ac133f1370208df039c01e9d532?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗首开先例 向女性发电单车驾照</em></p>
+
+报道称，这些FPV无人机具备隐身性能，能够规避探测，最高时速可达300公里。
+
+自今年二月底美以伊战争爆发以来，伊朗已向美国在波斯湾地区的盟友发射数千架无人机，现在仍不时发动这类袭击；德黑兰还对霍尔木兹海峡航运实施限制。
+
+伊朗伊斯兰革命卫队星期四说，在霍尔木兹海峡摧毁一架美国MQ-9（Reaper，“死神”）察打一体无人机，以及一艘全球自主侦察艇（GARC）无人水面艇。
+
+卫队还说，霍尔木兹海峡海域内至少三艘油轮触雷爆炸，引发剧烈火灾。
+
+標籤：伊朗、无人机、美伊冲突
+
+
+---
 ### 法国内政部手机系统遭网袭 部分电邮被访问
 
 *2026-12-24 20:20｜联合早报*
@@ -726,7 +756,7 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 乌克兰总统泽连斯基周四提议，将原定48小时的节日停火延长，直至明年1月8日。他在社媒平台X上发文说：“停火对许多人意义重大，能够挽救生命。我们提议从圣诞节开始，一直持续到1月份按旧历庆祝的圣诞节，在这两周期间保持停火。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F05cee55ba41a899e8d4f05d79b26527a698569a95723dbc0a494726705cc7d49&q=75"></div><p align="center"><em>开源情报显示朝鲜几乎停止向俄罗斯供应武器炮弹</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/05cee55ba41a899e8d4f05d79b26527a698569a95723dbc0a494726705cc7d49?w=1200&ssl=1&quality=75"></div><p align="center"><em>开源情报显示朝鲜几乎停止向俄罗斯供应武器炮弹</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/82a75308de0e9688e79751e4dd4d3e085157583adb3e8a5dc9097fa6a7c6046d?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰男为俄作战阵亡 儿称父亲“可能别无选择”</em></p>
 
@@ -804,7 +834,7 @@ ICRC谴责俄军的袭击，要求各方遵守国际人道法。它在乌克兰�
 
 开源情报显示朝鲜几乎停止向俄罗斯供应武器炮弹
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F05cee55ba41a899e8d4f05d79b26527a698569a95723dbc0a494726705cc7d49&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/05cee55ba41a899e8d4f05d79b26527a698569a95723dbc0a494726705cc7d49?w=1200&ssl=1&quality=75"></div>
 
 36名泰国人疑被招募赴俄参战 泰外长促俄方查明下落
 
@@ -888,7 +918,7 @@ We are grateful for this step. A ceasefire matters to many people and saves live
 
 双方还计划在新年及东正教圣诞节期间（截至明年1月7日），各实施一次48小时停火。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F36ea7e3d0f1fcdfa5eafb9d4d800c5503ea483207ed5e426d882d726b33ca787&q=75"></div><p align="center"><em>俄乌开启首轮48小时停火</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/36ea7e3d0f1fcdfa5eafb9d4d800c5503ea483207ed5e426d882d726b33ca787?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄乌开启首轮48小时停火</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/44617e71a692621ab8cfac67c5e0bbfd11ad6385ad46bc154921ba6c2afec155?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄节日停火前猛攻乌军工和能源设施</em></p>
 
@@ -902,7 +932,7 @@ We are grateful for this step. A ceasefire matters to many people and saves live
 
 *2026-12-24 16:02｜蔡添成*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c13f2ea242e570c9bc515a82f743f0d1a29f44f7e2cb7b268310ef392d86f52d?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国政府多年来一直担心稀土供应过度依赖中国，但目前可替代中国的供应来源仍十分有限。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc13f2ea242e570c9bc515a82f743f0d1a29f44f7e2cb7b268310ef392d86f52d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国政府多年来一直担心稀土供应过度依赖中国，但目前可替代中国的供应来源仍十分有限。 （路透社档案照片）</em></p>
 
 （华盛顿综合电） 美国 国会通过收紧 对华先进晶片出口管制的法案 后，美国制造商担心中国可能切断稀土供应，正加紧寻找替代来源，确保生产半导体、智能手机、导弹和电动汽车所需的关键矿产供应不受影响。
 
@@ -914,9 +944,9 @@ We are grateful for this step. A ceasefire matters to many people and saves live
 
 她透露，一些航空航天公司已面临稀土元素钇（yttrium）短缺的问题，开始限量分配这种材料。钇用于制造发动机隔热涂层，防止部件在高温下熔化。中国出口量若无法恢复到以往水平，这些公司可能被迫暂停生产部分产品。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f2dce04384f0de412d9a823a00c5628fa810e1ad3d74955b36ad96bb74b851b9?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国证实中美贸易休战延至明年7月 晶片管制争端未解</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff2dce04384f0de412d9a823a00c5628fa810e1ad3d74955b36ad96bb74b851b9&q=75"></div><p align="center"><em>中国证实中美贸易休战延至明年7月 晶片管制争端未解</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3e3a56440371d9154a35fab3d8e644e1d44017a71e1db81c5e60e102d6a11c14?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国11月对美稀土磁体出口量升至2025年初以来新高</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3e3a56440371d9154a35fab3d8e644e1d44017a71e1db81c5e60e102d6a11c14&q=75"></div><p align="center"><em>中国11月对美稀土磁体出口量升至2025年初以来新高</em></p>
 
 “业者目前正在动用备用库存。中国若有意让事态升级，局面可能会变得相当棘手。”
 
@@ -952,9 +982,9 @@ We are grateful for this step. A ceasefire matters to many people and saves live
 
 不过，由于韩鹤子似乎已偿还自己挪用的所有教会资金，统一教会也不希望她受惩罚，且她年事已高、无犯罪记录，法院也将这些因素纳入量刑考量。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2f4bc6519a96ebea5d461fcb9567bab20c16c6c4b37243673c710972a4ae7ac1?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国前第一夫人金建希贪腐案终审获刑四年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2f4bc6519a96ebea5d461fcb9567bab20c16c6c4b37243673c710972a4ae7ac1&q=75"></div><p align="center"><em>韩国前第一夫人金建希贪腐案终审获刑四年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3261a8ee1e69fef8879d3573565fc470ab10265b776b341908b62e16f30e4750?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉向尹锡悦阵营献金 韩统一教会总裁一审获刑两年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3261a8ee1e69fef8879d3573565fc470ab10265b776b341908b62e16f30e4750&q=75"></div><p align="center"><em>涉向尹锡悦阵营献金 韩统一教会总裁一审获刑两年</em></p>
 
 韩鹤子涉嫌于2022年向金建希转交奢侈礼品（含名牌手袋及钻石项链），意图讨好金建希丈夫尹锡悦，后者同年当选总统。
 
@@ -964,41 +994,25 @@ We are grateful for this step. A ceasefire matters to many people and saves live
 
 
 ---
-### 在日新加坡商会成立周年 助新企拓日本商机
+### 中云集团30日除牌 资金枯竭无法向股东提供现金退出要约
 
-*2026-12-24 15:59｜符祝慧*
+*2026-12-24 20:39｜萧维旸*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2d8ac82fafecf953900847eeec9c39c106a0e62fe2f5a63b69f816d2c9018cd2?w=1200&ssl=1&quality=75"></div><p align="center"><em>为庆祝新日建交60周年，新加坡商会11月30日在东京希尔顿酒店主办题为“共织未来”的“SJ60慈善晚宴”。新加坡前副总理王瑞杰（左三）、日本前外长河野太郎（左四）以及我国驻日本大使王永泉（右二）受邀出席。左二为新加坡商会会长丁国栋。 （新加坡商会提供）</em></p>
+在凯利板挂牌、自去年4月1日起停牌的中云集团（SinoCloud，前称信天集团），会在12月30日早上9时正式除牌。同时，由于财务状况恶化，且未获股东或第三方支持，集团无法向股东提供现金退出要约（cash exit offer）。
 
-新加坡和日本的双边关系在今年建交60周年 之际，提升为“战略伙伴关系”。在此背景下，在日本成立满一周年的新加坡商会SingCham Japan崭露头角，致力将两国日益紧密的关系转化为切实可行的机遇。这一年来，商会汇集了约80家新日企业会员，当中不乏创业人士。
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/93822819ee6116ff75004832fd72bb4a091708bbd5a5f63116df474900a1c6b8?w=1200&ssl=1&quality=75"></div>
 
-商会首任会长、新加坡人丁国栋（36岁）在日本接受《联合早报》采访时说，成立首年所收获的热情与支持，充分体现新日关系的稳固，也反映出双方进一步深化合作的强烈意愿。商会希望为两国企业、创业者及专业人士创造更多发展空间。
+除牌后，中云集团将成为在百慕大注册的非上市公司，不再受凯利板条例约束，股份流动性极为有限。 （档案照片）
 
-目前在 日本 负责云端应用公司Workato亚太区业务的丁国栋认为，在人工智能（AI）等技术领域的带动下，新加坡对日投资有了更大的扩展空间。
+在挂牌、自去年4月1日起的中云集团（SinoCloud，前称信天集团），会在12月30日早上9时正式。同时，由于财务状况恶化，且未获股东或第三方支持，集团无法向股东提供现金退出要约（cash exit offer）。
 
-“早期，投资日本的大多是房地产公司和餐饮业。如今，我们看到涌现出许多初创企业，尤其是AI等新领域。新日在这方面的互动也日益频繁，像索尼（Sony）就非常活跃，不仅将日本的初创企业引入新加坡，也与新加坡本土初创企业开展合作，将它们带往日本。此外，新加坡国立大学也将该校的技术成果和初创企业推向日本市场。”
+集团星期四（12月24日）在发文件指出，目前已身陷资不抵债和流动性危机，截至2024年9月30日，净负债从2023财年的4660万港元（约772万新元）扩大至5650万港元。手上现金也仅剩约2万7000港元，缺乏资金支持现金退出要约。
 
-回溯在日本的历程，丁国栋说：“公司派我到日本，要我以打造初创企业的方式带领团队。初期，我一句日语都不会说，参加社交活动时遇到的最大问题就是语言障碍，这也促使我萌生了在日本建立商业社交平台的想法。”
+除牌后，集团将成为在百慕大注册的非上市公司，不再受凯利板条例约束，股份流动性极为有限。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bcbee8763cfad8d1a7df4b815b94c691e9f765714068edbd4d097ba217193f83?w=1200&ssl=1&quality=75"></div><p align="center"><em>卡峇雅与和服展演 庆新日建交60周年</em></p>
+（SGX RegCo）在今年11月24日，向集团发出强制除牌通知，虽然后者曾提出暂缓除牌的申请，但新加坡交易所监管公司在12月22日驳回相关请求。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/721a500eb9e587e6a35dae25d85239121a3c4e458ae85bf1eb6531e4a9bfcda3?w=1200&ssl=1&quality=75"></div><p align="center"><em>新日深化防务合作 海军联合演习将定期举行</em></p>
-
-他相信，商会的活动将帮助新加坡会员跨越语言障碍，与日本企业顺畅沟通；而企业间的人脉拓展，也能架起连接新日商业生态系统的桥梁。
-
-根据日本贸易振兴机构（JETRO）的年度报告，截至2025年末，新加坡对日净投资额达到1.2万亿日元（约96亿新元），在亚洲投资国中居首。数据也显示，在日本的外来直接投资存量中，新加坡占比达12.1%，排名第三，仅次于美国的20.1%和英国的16.5%。
-
-商会成立后备受日本各界重视，顾问委员会成员包括乐天集团（Rakuten Group）董事长兼首席执行官三木谷浩史、日本电气株式会社（NEC）总裁兼首席执行官森田隆之等商界领袖。
-
-新加坡商会于2025年12月26日正式登记，筹备过程获得不少旅日新加坡人的支持，其中包括活跃于日本商界的新加坡人，房地产投资基金公司Patience Capital总裁曾剑𬀩（59岁）便是其中之一。
-
-他受访时说：“过去，新加坡对日投资的主力军是大型政府关联企业，如新加坡政府投资公司（GIC）等。近年来，越来越多新加坡公司赴日寻求发展。我们的商业平台在拓展商机的同时，也能为在日新加坡学生提供与我国企业交流的机会。”
-
-为庆祝新日建交60周年，新加坡商会11月30日在东京希尔顿酒店主办题为“共织未来”的“SJ60慈善晚宴”。新加坡前副总理王瑞杰、日本前外长河野太郎以及我国驻日大使王永泉受邀出席。
-
-当晚的义卖会上，享誉国际的新加坡陶艺大师伊斯干达·贾里捐出陶瓷作品拍卖。据商会公布，活动筹得的善款总额为960万日元，将捐赠给日本熊本县地震灾区，帮助当地一家妇女组织和儿童福祉机构。
-
-標籤：日本、新日关系、AI、投资、企业、赈灾
+標籤：新加坡交易所、新加坡交易所监管公司、除牌、停牌、凯利板
 
 
 ---
@@ -1248,7 +1262,7 @@ Tmap运营着韩国月活跃用户数最多的导航服务。除了核心业务�
 
 沃尔鲍姆进一步说，黄金2027年上半年或继续承压，下半年前景则取决于各国央行何时停止加息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe6841d5bd0957f13afcf105ab9d3ad50e999c9767603824de8de3a4ce49d480b&q=75"></div><p align="center"><em>腹背受敌比特币再迎考验 约90亿美元期权圣诞节到期</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e6841d5bd0957f13afcf105ab9d3ad50e999c9767603824de8de3a4ce49d480b?w=1200&ssl=1&quality=75"></div><p align="center"><em>腹背受敌比特币再迎考验 约90亿美元期权圣诞节到期</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7e0e264a6f6a1154a51e0421a80f35c70f871ae90038244b39310d35c0184d82?w=1200&ssl=1&quality=75"></div><p align="center"><em>国际金价上周再跌近2% 今年累挫15%势创2013年来最差表现</em></p>
 
@@ -1261,26 +1275,6 @@ Tmap运营着韩国月活跃用户数最多的导航服务。除了核心业务�
 其他贵金属方面，现货白银价格上涨1.1%至每安士42.51美元，铂金起2.6%至每安士1386.88美元，钯金涨2.4%至每安士946.2美元。
 
 標籤：黄金、金价、美元、美国联邦储备局、加息
-
-
----
-### 五旧制EC项目2027年料掀购买热潮 尺价可见1950元
-
-*2026-12-24 16:06｜罗美琪*
-
-新EC每平方英尺平均价在2025年突破1700元之后，2026年再冲破每平方英尺1900元。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b6018289a19e1483ab297dfd019c297885e7eb40471e19f44fb253cea6f339bf?w=1200&ssl=1&quality=75"></div>
-
-2027年将有五个在旧EC制度下推出的项目。率先推出的是兀兰17通道项目丰木嘉园（Wynwood Grand）。 （城市发展提供构想图）
-
-五个还不受新条例影响的执行共管公寓（EC）将在2027年推出，由于它们仍享更短的五年最低居住年限和延迟付款计划，预计会受到买家追捧。
-
-分析师因此相信，EC价格将在2027年保持坚挺，平均尺价有望达到1850元至1950元。
-
-合登（Huttons）数据分析的数据显示，2026年推出的EC单位共1320个，而新EC的每平方英尺平均价在2025年突破1700元之后，2026年再冲破每平方英尺1900元。
-
-標籤：房地产、非有地私宅、执行共管公寓、价格
 
 
 ---
@@ -2204,6 +2198,8 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 为了保留地道风味，洪慧蒽坚持使用自制的皮亚迪纳饼皮，而且现点现做；每份薄饼接单后才手工现压热烤，外皮焦脆、内里松软，搭配新鲜馅料后才交到食客手里。
 
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/eadef2f15114e8ed23046d8317425e69e1960e0566e01076513c08c750bdef84?w=1200&ssl=1&quality=75"></div><p align="center"><em>知名品牌纷瘦身 本地零售店首三季反净增2588家</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F0afeffdfd7bd552303c0b3824136d216e45011bef122d7f96ed523ef747407b5&q=75"></div><p align="center"><em>“博主”讨免费试吃不帮宣传还留差评 西餐摊主诉：损失近千元</em></p>
 
 洪慧蒽的坚持，食客们都看得到。小店也慢慢走出一条属于自己的路，商场邻里如今只要提起意大利薄饼，就会想到洪慧蒽的店。
@@ -2934,6 +2930,44 @@ WorkBuddy是一款涵盖日常办公、代码开发和创意设计等场景的AI
 
 
 ---
+### 在日新加坡商会成立周年 助新企拓日本商机
+
+*2026-12-24 15:59｜符祝慧*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2d8ac82fafecf953900847eeec9c39c106a0e62fe2f5a63b69f816d2c9018cd2%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>为庆祝新日建交60周年，新加坡商会11月30日在东京希尔顿酒店主办题为“共织未来”的“SJ60慈善晚宴”。新加坡前副总理王瑞杰（左三）、日本前外长河野太郎（左四）以及我国驻日本大使王永泉（右二）受邀出席。左二为新加坡商会会长丁国栋。 （新加坡商会提供）</em></p>
+
+新加坡和日本的双边关系在今年建交60周年 之际，提升为“战略伙伴关系”。在此背景下，在日本成立满一周年的新加坡商会SingCham Japan崭露头角，致力将两国日益紧密的关系转化为切实可行的机遇。这一年来，商会汇集了约80家新日企业会员，当中不乏创业人士。
+
+商会首任会长、新加坡人丁国栋（36岁）在日本接受《联合早报》采访时说，成立首年所收获的热情与支持，充分体现新日关系的稳固，也反映出双方进一步深化合作的强烈意愿。商会希望为两国企业、创业者及专业人士创造更多发展空间。
+
+目前在 日本 负责云端应用公司Workato亚太区业务的丁国栋认为，在人工智能（AI）等技术领域的带动下，新加坡对日投资有了更大的扩展空间。
+
+“早期，投资日本的大多是房地产公司和餐饮业。如今，我们看到涌现出许多初创企业，尤其是AI等新领域。新日在这方面的互动也日益频繁，像索尼（Sony）就非常活跃，不仅将日本的初创企业引入新加坡，也与新加坡本土初创企业开展合作，将它们带往日本。此外，新加坡国立大学也将该校的技术成果和初创企业推向日本市场。”
+
+回溯在日本的历程，丁国栋说：“公司派我到日本，要我以打造初创企业的方式带领团队。初期，我一句日语都不会说，参加社交活动时遇到的最大问题就是语言障碍，这也促使我萌生了在日本建立商业社交平台的想法。”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbcbee8763cfad8d1a7df4b815b94c691e9f765714068edbd4d097ba217193f83&q=75"></div><p align="center"><em>卡峇雅与和服展演 庆新日建交60周年</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F721a500eb9e587e6a35dae25d85239121a3c4e458ae85bf1eb6531e4a9bfcda3&q=75"></div><p align="center"><em>新日深化防务合作 海军联合演习将定期举行</em></p>
+
+他相信，商会的活动将帮助新加坡会员跨越语言障碍，与日本企业顺畅沟通；而企业间的人脉拓展，也能架起连接新日商业生态系统的桥梁。
+
+根据日本贸易振兴机构（JETRO）的年度报告，截至2025年末，新加坡对日净投资额达到1.2万亿日元（约96亿新元），在亚洲投资国中居首。数据也显示，在日本的外来直接投资存量中，新加坡占比达12.1%，排名第三，仅次于美国的20.1%和英国的16.5%。
+
+商会成立后备受日本各界重视，顾问委员会成员包括乐天集团（Rakuten Group）董事长兼首席执行官三木谷浩史、日本电气株式会社（NEC）总裁兼首席执行官森田隆之等商界领袖。
+
+新加坡商会于2025年12月26日正式登记，筹备过程获得不少旅日新加坡人的支持，其中包括活跃于日本商界的新加坡人，房地产投资基金公司Patience Capital总裁曾剑𬀩（59岁）便是其中之一。
+
+他受访时说：“过去，新加坡对日投资的主力军是大型政府关联企业，如新加坡政府投资公司（GIC）等。近年来，越来越多新加坡公司赴日寻求发展。我们的商业平台在拓展商机的同时，也能为在日新加坡学生提供与我国企业交流的机会。”
+
+为庆祝新日建交60周年，新加坡商会11月30日在东京希尔顿酒店主办题为“共织未来”的“SJ60慈善晚宴”。新加坡前副总理王瑞杰、日本前外长河野太郎以及我国驻日大使王永泉受邀出席。
+
+当晚的义卖会上，享誉国际的新加坡陶艺大师伊斯干达·贾里捐出陶瓷作品拍卖。据商会公布，活动筹得的善款总额为960万日元，将捐赠给日本熊本县地震灾区，帮助当地一家妇女组织和儿童福祉机构。
+
+標籤：日本、新日关系、AI、投资、企业、赈灾
+
+
+---
 ### 冬季风暴袭美 打乱圣诞出行
 
 *2026-12-24 15:50｜联合早报*
@@ -2992,7 +3026,7 @@ WorkBuddy是一款涵盖日常办公、代码开发和创意设计等场景的AI
 
 *2026-12-24 15:01｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dc2e6340e4dccbb2206d9453a10e049b63428892506dd5f037526b4233a3070a?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月16日，新西兰军机抵达汤加富阿阿莫图国际机场，工作人员卸下援助物资。新西兰运去的物资包括储水容器、防水布和卫生用品包等。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdc2e6340e4dccbb2206d9453a10e049b63428892506dd5f037526b4233a3070a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月16日，新西兰军机抵达汤加富阿阿莫图国际机场，工作人员卸下援助物资。新西兰运去的物资包括储水容器、防水布和卫生用品包等。 （路透社）</em></p>
 
 （惠灵顿路透电） 厄尔尼诺现象 在太平洋岛国引发的旱情不断恶化，造成农作物受损、矿产出口受阻，迫使各国政府对外求助，国际社会也纷纷伸出援手。
 
@@ -3004,7 +3038,7 @@ WorkBuddy是一款涵盖日常办公、代码开发和创意设计等场景的AI
 
 此外，美国和中国等国也响应求助呼声，提供食水与财政援助。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/abe18074d9fb510ac5edabd8b0839a7aaf6f41e5b7ed9def0cd6d97f39381bee?w=1200&ssl=1&quality=75"></div><p align="center"><em>超级厄尔尼诺肆虐南美 强降雨恐再掀洪灾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fabe18074d9fb510ac5edabd8b0839a7aaf6f41e5b7ed9def0cd6d97f39381bee&q=75"></div><p align="center"><em>超级厄尔尼诺肆虐南美 强降雨恐再掀洪灾</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/387aaecd376eccf072d702de1763c374e94bfb67e262e8daeef9e8ca5506e8e1?w=1200&ssl=1&quality=75"></div><p align="center"><em>有记录以来最强厄尔尼诺料明年1月达峰</em></p>
 
@@ -3022,7 +3056,7 @@ WorkBuddy是一款涵盖日常办公、代码开发和创意设计等场景的AI
 
 *2026-12-24 15:00｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b9d9cb8b83b450b6161c86aed241aa128e9d64dcbb092c4b3a980b92efc81211?w=1200&ssl=1&quality=75"></div><p align="center"><em>黎巴嫩政府试图解除真主党武装，引起真主党支持者群起抗议，示威者星期三烧毁首都贝鲁特市中心的一棵巨型圣诞树，图为事发后士兵在圣诞树旁戒备。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb9d9cb8b83b450b6161c86aed241aa128e9d64dcbb092c4b3a980b92efc81211%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>黎巴嫩政府试图解除真主党武装，引起真主党支持者群起抗议，示威者星期三烧毁首都贝鲁特市中心的一棵巨型圣诞树，图为事发后士兵在圣诞树旁戒备。 （法新社）</em></p>
 
 （迪拜路透电）2027年即将来临之际，全球仍有多场战争悬而未决、现有停火协议也岌岌可危，这表明无论是美国、以色列或俄罗斯，都无力把军事主导地位转化为持久的政治成果。
 
@@ -3034,9 +3068,9 @@ WorkBuddy是一款涵盖日常办公、代码开发和创意设计等场景的AI
 
 美国中东研究所伊朗问题专家瓦坦卡预测，2027年美国最多只能与伊朗达成临时共识，以缓解伊朗的压力及恢复霍尔木兹海峡航运。考虑到特朗普的行事风格，加上他击毙了伊朗原最高领袖哈梅内伊，美伊不太可能在他任内达成遏制伊朗核计划的全面协议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F36ea7e3d0f1fcdfa5eafb9d4d800c5503ea483207ed5e426d882d726b33ca787&q=75"></div><p align="center"><em>俄乌开启首轮48小时停火</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/36ea7e3d0f1fcdfa5eafb9d4d800c5503ea483207ed5e426d882d726b33ca787?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄乌开启首轮48小时停火</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/08e8a4e44ef388a88ef3c73e4d0b2deaf1addd2cee1575f91bede497a0a648c7?w=1200&ssl=1&quality=75"></div><p align="center"><em>以色列新总理首晤特朗普 伊朗核问题成焦点</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F08e8a4e44ef388a88ef3c73e4d0b2deaf1addd2cee1575f91bede497a0a648c7&q=75"></div><p align="center"><em>以色列新总理首晤特朗普 伊朗核问题成焦点</em></p>
 
 伊朗局势对美国波斯湾盟友来说也至关重要。战事导致能源基础设施受损、贸易航线受阻，破坏了这些国家经济策略依赖的地区稳定。
 
@@ -3062,7 +3096,7 @@ WorkBuddy是一款涵盖日常办公、代码开发和创意设计等场景的AI
 
 *2026-12-24 14:17｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/20083e5146fcb6dcdbd8faf2ac95f1d3282cbc5474336a8cc462d525db0074e9?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯媒体星期三透露，诺瓦泰克（图）已锁定新合同，自明年起把原本面向欧洲的货源转向其他买家，其中以中国为主。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F20083e5146fcb6dcdbd8faf2ac95f1d3282cbc5474336a8cc462d525db0074e9%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>俄罗斯媒体星期三透露，诺瓦泰克（图）已锁定新合同，自明年起把原本面向欧洲的货源转向其他买家，其中以中国为主。 （路透社档案照片）</em></p>
 
 美国驻比利时大使怀特说，美国计划在未来13年向欧洲出口价值450亿美元（约600亿新元）的液化天然气。
 
@@ -3074,7 +3108,7 @@ WorkBuddy是一款涵盖日常办公、代码开发和创意设计等场景的AI
 
 怀特受访时直言，禁令落地后将出现巨大供应缺口，“美国实际上会填补其中99.9%”。他称，按保守估算，将有450亿美元美国液化天然气先流入比利时，部分留存本地，其余再分销至欧洲其他国家。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ad74bebc05d93d796f5acb151588a7ff860428e6c729d8759342fa773392121d?w=1200&ssl=1&quality=75"></div><p align="center"><em>未来13年对欧供气 美拟替代俄气填补缺口</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fad74bebc05d93d796f5acb151588a7ff860428e6c729d8759342fa773392121d&q=75"></div><p align="center"><em>未来13年对欧供气 美拟替代俄气填补缺口</em></p>
 
 去年，作为欧盟摆脱对俄罗斯能源供应努力的一部分，欧盟曾在与美国总统特朗普达成的贸易协议中，承诺采购7500亿美元美国能源。
 
@@ -3227,31 +3261,3 @@ WorkBuddy是一款涵盖日常办公、代码开发和创意设计等场景的AI
 、增编防卫预算，并推进离岛部署导弹、放宽武器出口与评估核潜艇。朝鲜外交部周三刚发声明警告，若局势升级，日本全境恐成打击目标。分析指平壤强硬发声，也折射出其借中俄关系强化制衡的底气。
 
 標籤：朝鲜、日本、日本海上自卫队、潜艇、军事
-
-
----
-### 特朗普签新农业法案 纾解农户成本压
-
-*2026-12-24 09:50｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/419ca852ed2889139e4d4cec04253d998195ec94b11f768a1c8e722d6ba762e7?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普（中）星期三在佛罗里达州棕榈滩海湖庄园出席“美国制造、美国种植”活动时，举起已签署的行政令，见证2026年农业法案生效。 （路透社）</em></p>
-
-美国总统 特朗普 周三签署自2018年以来的首部五年期农业法案，使这项规模近1.4万亿美元（约1.82万亿新元）的综合立法正式生效。这也是继2018年之后，特朗普签署的第二部农业法案。
-
-在经历连续三年延期后，新法为美国农业生产与食品援助项目提供至2031财年的政策框架，也被视为民主党明年1月掌控国会前夕的一项两党生活成本议题成果。
-
-2026年，美国农户连续第四年承受微薄利润。 美以与伊朗冲突 推高柴油和化肥价格，加上去年中美贸易争端对农产品出口的冲击，令不少种植户在盈利边缘挣扎。
-
-特朗普星期三（12月23日）在佛罗里达州海湖庄园的签署仪式上说，法案将为未来五年提供确定性与支持，并称在农业领域“五年宛如永恒”。
-
-该法案由参众两院农业委员会起草，此前已分别以376比43票在众议院、88比9票在参议院获批。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2c3335d91d5c22a3ad87832209f18fdf4ad1d0603199b615293682d0cd8b0c04?w=1200&ssl=1&quality=75"></div><p align="center"><em>美晶片出口管制法案引欧洲不满 欧盟促磋商不排除反制</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bcdae1a07a9ee01a584735571736af672060240502b8eae60a375954128e32d8?w=1200&ssl=1&quality=75"></div><p align="center"><em>签或不签？对华AI晶片出口管制法案令特朗普陷两难</em></p>
-
-新法强化了作物价格暴跌防护机制，提高联邦农业贷款上限并扩大贸易推广资金，同时允许全国全年销售15%乙醇混合汽油（E15），打破此前夏季无豁免便难售的限制。
-
-美国农业部副部长瓦登（Stephen Vaden）预计，更多加油站将供应E15，玉米需求有望逐步回升。
-
-標籤：特朗普、农业、农产品、油价、法案

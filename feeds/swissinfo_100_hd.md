@@ -8,7 +8,7 @@
 
 他还说：「一旦落地实施，将严重破坏国际经贸秩序，严重冲击全球半导体产供链稳定，严重影响国际人工智能合作向上向善发展。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 郭嘉昆更指出：「中方再次敦促美方停止将经贸和科技问题政治化、武器化，不得推动法案落地实施，否则中方必将坚决反制。」
 
@@ -136,7 +136,7 @@
 
 联邦地区法院法官明俊（Myong Joun，音译）对「索马利亚难民遣返政策」发布行政暂缓令，效期到明年1月8日，让双方有时间提出论点。这项政策将影响4440名索马利亚难民。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 明俊表示：「在这段期间，被告及他们的代理人不得实施或执行这项受到挑战的政策。」
 
@@ -190,7 +190,7 @@
 
 川普本月稍早曾分别与俄乌两国领导人通话，讨论停火事宜。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 川普在停火开始时表示：「我希望双方都能完全履行承诺，也希望我们能以这次进展为基础，透过接下来的新年及东正教耶诞节停火，最终让这场可怕的战争落幕。」
 
@@ -232,7 +232,7 @@
 
 网路影片显示，昨天深夜爆炸发生后，一团火球照亮夜空，屋内碎玻璃散落一地。法新社无法立即查证这些影片的真实性。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 中国社群平台抖音的用户表示，他们在距离山西省事发地点数十公里外都感觉到震动。
 
@@ -278,7 +278,7 @@
 
 法新社记者在乌克兰首都看到，这栋建筑陷入火海。
 
-<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 总部设在日内瓦的红十字国际委员会发布声明说：「一架无人机击中红十字国际委员会在基辅的主要办公室。」
 
@@ -326,7 +326,7 @@
 
 联合国大会（General Assembly）批准由资深联合国官员波拉德，自1月1日至2月28日代理秘书长职务。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F07%2Fgoogle-preferred-languages-7.png%3Fver%3Dd3e5656c&q=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
+<div align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/07/google-preferred-languages-7.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>ad manager 中文，男性 阅读 平板电脑 新闻</em></p>
 
 她宣誓就职后表示：「我深知这项任命的特殊性。虽然本组织的领导阶层正处于交接期，但我们的工作不能因此中断。」
 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-24T11:42:39.883000+00:00</updated>
+  <updated>2026-12-24T12:51:41.192000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,68 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/3d8vbm7hxr3b</id>
+    <title>案發：2007 年 8 月，張姓女友提出分手，劉北元無法接受，在跟蹤談判未果後持菜刀行兇致對方身亡，隨後透過胞兄向警方自首。</title>
+    <updated>2026-12-24T12:51:41.192000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>刑責與賠償：律師執照遭終身吊銷；刑事部分依殺人罪判處有期徒刑 12 年定讞。民事方面則以變賣房產與存款籌得近千萬元賠償，與家屬達成和解。
+</p>
+<p>2017 年他獲邀出任總統府司法改革國是會議委員引起爭議。
+</p>
+<p>民進黨拿殺人犯做司法改革委員
+</p>
+<p>難怪10年過去了，一事無成。
+</p>]]></content>
+    <link href="https://cofacts.tw/article/3d8vbm7hxr3b"/>
+    <summary>案發：2007 年 8 月，張姓女友提出分手，劉北元無法接受，在跟蹤談判未果後持菜刀行兇致對方身亡，隨後透過胞兄向警方自首。</summary>
+    <published>2026-12-24T12:51:41.192000+00:00</published>
+  </entry>
+  <entry>
+    <id>https://cofacts.tw/article/cToLqKIBEY7yIwhpNAxL</id>
+    <title>故意蓋歪？</title>
+    <updated>2026-12-24T12:33:56.225000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>花蓮這座新橋，通車不到一年就被罵，橋面中間有一段是斜的，一頭高，一頭低，差了60公分。
+</p>
+<p>很多人說是蓋壞了，其實是故意的。
+</p>
+<p>為什麼要故意把橋蓋歪？
+</p>
+<p>因為另一頭底下的地，每年都在長高。
+</p>
+<p>這裡是玉里大橋，橋底下有一條池上斷層，東邊的地每年長高2到3公分。
+</p>
+<p>上一座橋，就是這樣被弄歪的，橋面中間錯開10公分以上，墊高、頂高，前後弄了兩次，最多一次把橋墩頂高37公分，地還是繼續長。
+</p>
+<p>2022年的大地震，又把其中一座震壞。
+</p>
+<p>重蓋的時候，工程師決定不追了。
+</p>
+<p>既然東邊一定會長高，那就反過來，先把西邊做高60公分，等東邊自己追上來。
+</p>
+<p>這60公分全放在跨過斷層的那一跨，70公尺長，做成一道斜坡。
+</p>
+<p>而且每一跨鋼樑都是獨立的，各自擱在橋墩上，地面錯開的時候，就由那一跨自己吸收。
+</p>
+<p>照設計的估算，東邊一年長3公分，10年後，高差剩一半，20年後，橋面變平，30年後，換成東邊高出30公分。
+</p>
+<p>那時候要封橋，把西邊再頂高一次，重新開始。
+</p>
+<p>所以這座橋現在是歪的，照估算還要歪上將近20年。
+</p>
+<p>下次經過玉里，過橋的時候，注意中間那一段斜坡，那不是蓋壞了，是在等東邊的地長上來。
+</p>]]></content>
+    <link href="https://cofacts.tw/article/cToLqKIBEY7yIwhpNAxL"/>
+    <summary>故意蓋歪？</summary>
+    <published>2026-12-24T12:33:56.225000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/Fzrcp6IBEY7yIwhpQwwP</id>
     <title>購物訂單成立通知</title>
@@ -1812,103 +1874,5 @@
     <link href="https://cofacts.tw/article/2kzue38h2wnr0"/>
     <summary>剛看新聞，深感每次科技的進步，人類就是未蒙其利先受其害，從第一次工業革命後冷兵器變成熱兵器，後來演變成兩次世界大戰的歷史中，這種事能反覆印證。</summary>
     <published>2026-12-23T12:05:59.489000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/2xsn6unjj1nm5</id>
-    <title>【Apple ID 安全通知】</title>
-    <updated>2026-12-24T03:59:24.456478+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>您的帳號偵測到疑似未經授權的購買嘗試，交易狀態目前為待確認（已被系統攔截）。
-</p>
-<p>交易詳情：
-</p>
-<p>● 項目：Nintendo eShop 禮物卡 3000 元（30 張）
-</p>
-<p>● 金額：NT$ 90,000
-</p>
-<p>● 日期：2026/12/22
-</p>
-<p>安全提醒：
-</p>
-<p>● 此筆交易與您的消費模式不符且登入裝置異常。
-</p>
-<p>● 請於 2026/12/22 23:59 前聯絡 Apple 支援中心處理，以避免帳號ID遭鎖定。
-</p>
-<p>處理方式：
-</p>
-<p>● 本人操作：請勿手動嘗試付款，系統將自動從綁定的信用卡／簽帳金融卡扣款並寄出禮物卡。
-</p>
-<p>● 非本人授權：代表 Apple ID 帳密可能已外洩，請立即聯絡 Apple 支援中心。
-</p>
-<p>Apple 支援中心Line：https://line.me/ti/p/~@739flnjp
-</p>
-<p>支援中心Line ID: @739flnjp
-</p>]]></content>
-    <link href="https://cofacts.tw/article/2xsn6unjj1nm5"/>
-    <summary>【Apple ID 安全通知】</summary>
-    <published>2026-12-23T09:06:39.234000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/0jkPoqIBEY7yIwhp4f7R</id>
-    <title>16:40 1</title>
-    <updated>2026-12-24T03:59:24.456478+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>今天 16:33
-</p>
-<p>【健保署」健保卡盜刷警示 A】
-</p>
-<p>一場不屬於您的就醫紀錄悄悄產
-</p>
-<p>生。系統偵測到在2026/12/23
-</p>
-<p>15:10,有人冒用您的健保卡於區
-</p>
-<p>域醫院完成了檢查與治療申報,
-</p>
-<p>累計費用高達 NT$124,800,目前
-</p>
-<p>該筆款項已進入給付核銷流程。
-</p>
-<p>經過就醫地點與裝置的核對,確
-</p>
-<p>認此次就診並非由您本人操作。
-</p>
-<p>由於健保服務站與醫院櫃檯無法
-</p>
-<p>緊急撤銷此申報,若您未能在今
-</p>
-<p>日 23:59 前提交盜刷備案,這筆
-</p>
-<p>高額醫療費用及相關罰鍰將由您
-</p>
-<p>負擔,且會留下詐領健保費的異
-</p>
-<p>常紀錄。
-</p>
-<p>請立即加入 LINE 客服:
-</p>
-<p>@803sbbcb
-</p>
-<p>在完成身份驗證後,專員將協助
-</p>
-<p>您製作盜用筆錄、撤銷申報並註
-</p>
-<p>記就醫無效,以免除您的相關
-</p>
-<p>責任。
-</p>
-<p>此來自未知寄件人的對話已過濾為垃圾訊息。將在90天之後自動
-</p>
-<p>刪除。
-</p>]]></content>
-    <link href="https://cofacts.tw/article/0jkPoqIBEY7yIwhp4f7R"/>
-    <summary>16:40 1</summary>
-    <published>2026-12-23T08:41:19.564000+00:00</published>
   </entry>
 </feed>

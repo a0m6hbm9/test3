@@ -176,57 +176,11 @@ Individu yang mempunyai maklumat berkaitan kejadian diminta menghubungi Ketua Po
 
 
 ---
-### 苏海里被令停职 伤警案明年过堂
-
-*2026-12-23 12:47｜Mui Chin Tay*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261223-KL-TVS-SHUHAILY-AKPS.jpg&q=75"></div>
-
-（雪邦23日讯）涉嫌在吉隆坡国际机场第一航厦动粗，导致两名警员受伤的大马边境管制与保护机构前总监拿督斯里苏海里，遭全国警察总长办公室下令停职，停职令从本月7日起生效。
-
-苏海里的代表律师拿督罗沙阿兹敏今日在雪邦推事庭，就其当事人蓄意伤人案过堂时，向推事凯拉杜透露上述消息。
-
-罗沙指出，54岁苏海里早前接获全国警察总长丹斯里莫哈末卡立于11月29日发出的调职令。
-
-根据该信函，苏海里在边境管制及保护机构的借调任期正式结束，并从11月24日起调返武吉安曼警察总部，出任警察总长秘书处（策略规划及国际关系）职务，同时保留其警察总监（CP）警阶。
-
-“随后，我的当事人接获指示，于2026年12月7日返回武吉阿曼警察总部报到，在全国警察总长秘书处任职。惟随即接获根据《1967年警察法令》第78条文发出的停职令，信中也附带多项额外指示，包括苏海里必须每星期报到两次。”
-
-另一方面，推事凯拉杜择定此案于明年1月21日再次过堂，届时也将就苏海里申请获取相关文件的动议作出裁决。
-
-苏海里于今年10月21日，面对两项蓄意致伤警员的控状，惟他否认有罪。
-
-根据控状，他涉嫌于今年9月28日下午1时27分至1时35分之间，在吉隆坡国际机场第一航站楼5楼J柜台，蓄意致伤两名分别40岁及25岁警员。
-
-两项控状皆援引刑事法典第323条文（蓄意伤人）提控，一旦罪成，可被判监禁最长1年，或罚款最高2000令吉，或两者兼施。
-
-
----
-### 成功捍卫埔奕议席 俞小珊访选区谢票
-
-*2026-12-23 12:51｜Mui Chin Tay*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWATERMARK-TVS-DO-NOT-DELETE-60.jpg&q=75"></div>
-
-（美里23日讯）美里埔奕区候任议员俞小珊在成功捍卫该议席后，陆续重返第13届砂选举竞选期间曾走访的地点，亲自向居民及选民谢票。
-
-他称，此举是为了感谢当地民众支持，让他在本月12日砂选举中成功蝉联。
-
-“我再次来到这里，向大家表达谢意。我从昨天开始展开谢票活动，由于投票结束后，我有事先安排好的行程，需要外出，直到星期一才回来。我会重返竞选期间曾走访的所有地点，向所有支持者及选民致谢。”
-
-俞小珊是今日在美里埔奕区走访当地居民后，接受媒体访问时，这么表示。
-
-在第13届砂选举中，代表砂盟上阵的俞小珊获得1万1344票，在与行动党候选人温凯富及砂肯雅兰全民党候选人陈祥业的三角战中，以5420张多数票胜出，成功守土。
-
-埔奕区共有4万5072名合格选民，投票率为41.68%。
-
-
----
 ### Ops Krismas: JPJ pantau kesiapsiagaan kenderaan perdagangan
 
 *2026-12-23 13:14｜TVS*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-23-at-19.31.53.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-19.31.53.jpeg?w=1200&ssl=1&quality=75"></div>
 
 SRI AMAN, 23 Dis: Jabatan Pengangkutan Jalan (JPJ) Cawangan Sri Aman mengadakan pemeriksaan dan pemantauan di PUSPAKOM Cawangan Sri Aman bagi memastikan bas ekspres dan lori mematuhi piawaian keselamatan teknikal sempena Ops Krismas 2026.
 
@@ -271,6 +225,84 @@ Keadaan itu turut menyaksikan pemain yang mengalami kecederaan masih perlu ditur
 Dalam aksi malam tadi, Kuching City tewas 3-2 di tangan Terengganu meskipun memimpin perlawanan 2-0 pada babak kedua.
 
 Bagaimanapun tuan rumah tidak berputus asa untuk bangkit dengan kemenangan bergaya terutama ketika beraksi di hadapan lautan penyokong sendiri. – TVS
+
+
+---
+### Enam disabit bersalah atas kematian Maradona
+
+*2026-12-23 13:52｜Bernama*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-23T215136.475.jpg?w=1200&ssl=1&quality=75"></div>
+
+BUENOS AIRES, 23 Dis: Sebuah mahkamah Argentina mendapati enam petugas kesihatan bertanggungjawab secara jenayah atas kematian ikon bola sepak Diego Maradona pada 2020, serta menjatuhkan hukuman penjara sehingga 10 tahun, pada Selasa, lapor Xinhua.
+
+Keputusan sebulat suara di San Isidro, utara Buenos Aires itu menamatkan perbicaraan yang berlangsung selama lapan bulan.
+
+Perbicaraan terdahulu yang bermula pada Mac 2025 telah dibatalkan selepas Hakim Julieta Makintach melanggar peraturan mahkamah kerana terlibat dalam sebuah dokumentari tanpa kebenaran.
+
+Maradona, kapten pasukan Argentina yang menjuarai Piala Dunia 1986, meninggal dunia pada 25 Nov 2020 pada usia 60 tahun.
+
+Beliau mengalami kegagalan jantung di sebuah rumah sewa di Tigre, dua minggu selepas dibenarkan keluar dari hospital susulan pembedahan membuang darah beku di otaknya.
+
+Panel tiga hakim mensabitkan pakar bedah saraf Leopoldo Luque, 45, pakar psikiatri Agustina Cosachov, 41, dan penyelaras penjagaan kesihatan swasta Nancy Forlini atas kesalahan membunuh dengan niat bersyarat.
+
+Di bawah undang-undang Argentina, kesalahan itu terpakai apabila defendan dapat menjangkakan bahawa tindakan atau kecuaian mereka boleh menyebabkan kematian, namun tetap menerima risiko berkenaan.
+
+Luque, yang merupakan doktor peribadi Maradona, dijatuhi hukuman penjara 10 tahun, Cosachov sembilan tahun dan Forlini lapan tahun.
+
+Ketiga-tiga mereka turut dilarang daripada mengamalkan perubatan dan menjalankan tugas profesional berkaitan sepanjang tempoh hukuman berkenaan.
+
+Mahkamah turut mensabitkan tiga lagi tertuduh atas kesalahan lebih ringan iaitu menyebabkan pematian orang tanpa niat.
+
+Pakar psikologi ketagihan Carlos Diaz menerima hukuman penjara empat tahun, manakala penyelia kejururawatan Mariano Perroni, 45, dan jururawat syif malam Ricardo Almiron masing-masing dijatuhi hukuman penjara tiga tahun yang ditangguhkan.
+
+Kesemua enam tertuduh kekal bebas sementara menunggu proses rayuan.
+
+Seorang lagi doktor, Pedro Di Spagna, dibebaskan pada Oktober lepas selepas pihak pendakwaan dan peguam keluarga menggugurkan pertuduhan terhadapnya.
+
+Tertuduh kelapan, bekas jururawat Dahiana Gisela Madrid, berdepan perbicaraan juri secara berasingan.
+
+Berdasarkan keterangan daripada lebih 70 saksi, pihak pendakwaan mendakwa rumah berkenaan tidak dilengkapi peralatan perubatan asas termasuk defibrilator, yang dikatakan boleh menyelamatkan nyawa Maradona.
+
+“Ia sepatutnya seperti sebuah wad hospital yang disediakan di dalam rumah,” kata Pendakwa Raya Patricio Ferrari dalam hujah penutupnya. Sebaliknya, beliau berhujah Maradona terpaksa menanggung “pengurusan penjagaan perubatan yang paling tidak memadai dan melulu dalam sejarah”.
+
+Anak-anak perempuan Maradona memberi keterangan bahawa para doktor telah berjanji akan menyediakan sokongan perubatan penuh daripada pihak penanggung insurans, termasuk sebuah ambulans. “Tiada satu pun perkara itu berlaku,” kata anak sulungnya, Dalma, kepada mahkamah.
+
+Kesemua tertuduh menafikan tanggungjawab dengan saling menyalahkan antara satu sama lain serta menyifatkan bintang bola sepak itu sebagai pesakit yang sukar dikendalikan. Francisco Oneto, seorang daripada peguam Luque, menyifatkan keputusan itu sebagai “tidak masuk akal”.
+
+Ketika keputusan dibacakan, Dalma dan Gianinna Maradona menangis serta memeluk ibu mereka, Claudia Villafañe.
+
+“Kami merasakan keputusan ini juga membolehkan beliau bersemadi dengan tenang, dan membolehkan kami cuba meneruskan kehidupan tanpa beban berat yang dipikul sehingga hari ini bagi menuntut keadilan untuknya,” kata Dalma kepada pemberita di luar mahkamah.
+
+Adiknya, Gianinna, meluahkan rasa lega bercampur sedih. “Tiada apa yang dapat mengembalikannya; hidup tanpa beliau adalah satu kesedihan yang amat mendalam,” katanya.
+
+Verónica Ojeda, ibu kepada anak lelaki bongsu Maradona, Diego Fernando Maradona, berkata keadilan telah ditegakkan. “Para hakim telah melaksanakan tugas yang hebat,” katanya kepada pemberita.
+
+Mario Baudry, peguam yang mewakili seorang daripada anak Maradona, turut menyambut baik keputusan itu. “Kami benar sejak hari pertama, apabila saya katakan Diego telah dibunuh. Saya berpuas hati,” katanya.
+
+Di luar mahkamah, orang ramai bersorak di bawah kain rentang bertulis “Justice for Diego” dengan kebanyakannya memakai jersi Argentina dan Boca Juniors. -TVS
+
+
+---
+### IPD Mukah perkukuh budaya kerja dedikasi
+
+*2026-12-23 14:01｜TVS*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-19.31.55-1.jpeg?w=1200&ssl=1&quality=75"></div>
+
+MUKAH, 23 Dis: Budaya kerja penuh dedikasi perlu difahami dan dihayati seluruh warga Ibu Pejabat Polis Daerah (IPD) Mukah bagi memastikan penyampaian perkhidmatan kepolisan lebih berkesan.
+
+Ketua Polis Daerah Mukah, Superintendan Jame Reis berkata, setiap bahagian perlu menyahut arahan Pesuruhjaya Polis Sarawak dengan mengamalkan budaya kerja berkenaan dalam melaksanakan tanggungjawab masing-masing.
+
+“Fahami dan patuhi setiap arahan semasa yang ditetapkan bagi memastikan kelancaran pentadbiran serta keberkesanan operasi kepolisan,” katanya.
+
+Beliau berkata demikian ketika sesi perjumpaan dan amanat bersama Ketua Bahagian serta Ketua Polis Balai IPD Mukah yang berlangsung di Bilik Mesyuarat IPD Mukah, hari ini.
+
+Program berkenaan turut dihadiri Timbalan Ketua Polis Daerah Mukah, DSP Pricha Azin, enam pegawai kanan polis serta tujuh pegawai rendah polis.
+
+Beliau berkata, sesi itu turut menjadi platform untuk meningkatkan komunikasi, mengeratkan hubungan kerja serta menyelaraskan hala tuju pengurusan dan pentadbiran antara bahagian serta balai polis di bawah IPD Mukah.
+
+Terdahulu, program dimulakan dengan sesi pengenalan bersama Ketua Bahagian dan Ketua Polis Balai, laporan anggota Balai Polis Mukah serta lawatan ke pejabat IPD Mukah.-TVS
 
 
 ---
@@ -400,11 +432,49 @@ Bagaimanapun tuan rumah tidak berputus asa untuk bangkit dengan kemenangan berga
 
 
 ---
+### Hafizh buru hatrik, sedia guna jentera baharu musim 2027
+
+*2026-12-23 13:46｜Bernama*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/BER1574239_JB20_23122026_JDT_RACING-mpr.jpg?w=1200&ssl=1&quality=75"></div>
+
+ISKANDAR PUTERI, 23 Dis: Pelumba JDT Racing Team, Hafizh Syahrin Abdullah bertekad mengekalkan rentak cemerlangnya bagi memburu gelaran hatrik pada saingan musim 2027 yang bakal membuka tirai di Litar Antarabangsa Chang, Buriram, Thailand pada April tahun depan.
+
+Juara keseluruhan individu dua musim berturut-turut (2025 dan 2026) itu berkata kejayaan merangkul gelaran individu serta kejuaraan berpasukan tahun ini menjadi pemangkin semangat utama buat dirinya dan pasukan untuk terus mendominasi pentas Asia.
+
+“Atas sokongan Pemangku Sultan Johor Tunku Mahkota Ismail, saya berjaya meraih gelaran juara keseluruhan individu dua tahun berturut-turut dan tahun pertama untuk kejuaraan berpasukan.
+
+“Walaupun apa sahaja boleh berlaku dalam perlumbaan, kita akan cuba merendah diri dan bekerja lebih keras kerana pasukan lain juga pasti akan melakukan penambahbaikan,” katanya.
+
+Beliau berkata demikian pada Majlis Sambutan Kejayaan JDT Racing Team dan Hafizh Syahrin Dalam Kejuaraan Asia Road Racing 2026 (ARRC) di Tangga Agung Stadium Sultan Ibrahim di sini, hari ini.
+
+Mengulas tentang persiapan musim baharu, Hafizh berkata pasukannya akan menggunakan jentera baharu, iaitu Ducati Panigale V4R 7G selepas tiga tahun menggunakan jentera sedia ada, yang turut dipamerkan ketika sesi perarakan di stadium.
+
+Beliau berkata pasukan itu dijadualkan menjalani ujian rasmi selama dua hari pada Februari depan, yang dijangka berlangsung sebelum bermulanya Ramadan, bagi menyesuaikan diri dengan jentera baharu dan memperkemas prestasi sebelum pusingan pertama di Buriram.
+
+“Struktur pasukan kita yang kukuh menyebabkan pihak Ducati memandang serius untuk memberikan sokongan kepada JDT Racing Team walaupun kita berstatus pasukan satelit.
+
+“Saya juga berterima kasih kepada kru teknikal, pihak pengurusan, prinsipal pasukan dan pengurus pasukan yang bekerja keras memastikan jalan kita lebih mudah,” katanya.
+
+Dalam pada itu, Hafizh tidak memandang ringan cabaran daripada pesaing lain, terutamanya pelumba daripada pengeluar berbeza, Honda, iaitu Nakarin Atiratphuvapat dan Kaito Toba, selain rakan sepasukannya sendiri, Andi Farid Izdihar.
+
+Beliau berkata Andi yang berjaya meraih dua podium tempat ketiga pada pusingan pertama musim ini memberikan persaingan yang sangat positif dalam pasukan.
+
+Sementara itu, Andi yang hanya sempat beraksi dalam enam pusingan musim ini akibat kecederaan menyifatkan kehadiran jentera baharu serta pengalaman luas Hafizh sebagai motivasi tambahan buat dirinya.
+
+“Untuk musim hadapan, saya dan Hafizh mempunyai ‘senjata’ baharu. Saya banyak belajar daripada pengalaman Hafizh dan pencapaian tahun ini menjadikan kami lebih bermotivasi untuk melakukan yang lebih baik,” kata Andi.
+
+Pengurus pasukan Steven Tan berkata kejayaan musim ini juga disumbangkan oleh Andi sebelum pelumba itu mengalami kecederaan selepas enam perlumbaan dan digantikan oleh juara Australia, Josh Walters.
+
+“Hal ini telah dirancang sejak tahun lepas dengan sasaran menjadi pasukan terbaik di Asia dan kami berjaya mencapainya pada 2026. Dengan disiplin dan pemahaman terhadap budaya JDT, kami yakin musim depan akan lebih baik,” katanya. -TVS
+
+
+---
 ### 小型龙卷风突袭民都鲁 风速达每小时60公里
 
 *2026-12-24 08:27｜Mui Chin Tay*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-RIBUT.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-RIBUT.jpg&q=75"></div>
 
 （民都鲁24日讯）民都鲁昨午遭强风吹袭，相关视频在社交媒体广泛流传。大马气象局证实，这是由局部雷雨引发的小型龙卷风现象。
 
@@ -432,7 +502,7 @@ Bagaimanapun tuan rumah tidak berputus asa untuk bangkit dengan kemenangan berga
 
 *2026-12-24 08:22｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-24T145858.595.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-24T145858.595.jpg&q=75"></div>
 
 （吉隆坡24日讯）巫统副主席拿督斯里佐哈里阿都甘尼率先表态，宣布将遵从国家元首苏丹依布拉欣陛下的谕令，继续留在联邦政府任职。
 
@@ -458,7 +528,7 @@ Bagaimanapun tuan rumah tidak berputus asa untuk bangkit dengan kemenangan berga
 
 *2026-12-24 05:12｜Wee Sing Chia*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-KUCHING-JBPM-MAYAT.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-KUCHING-JBPM-MAYAT.jpg&q=75"></div>
 
 （古晋24日讯）在山都望丹绒瑟邦水域发生的沉船事故中，最后一名遇难者，34岁的哈菲兹证实身亡。其遗体于今早约10时成功从丹绒瑟邦附近的一处洞穴中移出。
 
@@ -490,7 +560,7 @@ Bagaimanapun tuan rumah tidak berputus asa untuk bangkit dengan kemenangan berga
 
 *2026-12-24 04:00｜Jeeridyne*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-FB-SULTANIBRAHIM-TITAH-02.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-FB-SULTANIBRAHIM-TITAH-02.jpg&q=75"></div>
 
 （吉隆坡24日讯）国家元首苏丹依布拉欣陛下谕令联邦政府全体部长和副部长继续留任，以确保国家政局稳定，维持政府正常运作。
 
@@ -511,3 +581,23 @@ Bagaimanapun tuan rumah tidak berputus asa untuk bangkit dengan kemenangan berga
 安华同时表示，昌明政府已获得126名国会议员的支持承诺。
 
 星期三（23日），来自国阵的7名部长和5名副部长，分别向安华递交辞职信。
+
+
+---
+### 成功捍卫埔奕议席 俞小珊访选区谢票
+
+*2026-12-23 12:51｜Mui Chin Tay*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WATERMARK-TVS-DO-NOT-DELETE-60.jpg?w=1200&ssl=1&quality=75"></div>
+
+（美里23日讯）美里埔奕区候任议员俞小珊在成功捍卫该议席后，陆续重返第13届砂选举竞选期间曾走访的地点，亲自向居民及选民谢票。
+
+他称，此举是为了感谢当地民众支持，让他在本月12日砂选举中成功蝉联。
+
+“我再次来到这里，向大家表达谢意。我从昨天开始展开谢票活动，由于投票结束后，我有事先安排好的行程，需要外出，直到星期一才回来。我会重返竞选期间曾走访的所有地点，向所有支持者及选民致谢。”
+
+俞小珊是今日在美里埔奕区走访当地居民后，接受媒体访问时，这么表示。
+
+在第13届砂选举中，代表砂盟上阵的俞小珊获得1万1344票，在与行动党候选人温凯富及砂肯雅兰全民党候选人陈祥业的三角战中，以5420张多数票胜出，成功守土。
+
+埔奕区共有4万5072名合格选民，投票率为41.68%。

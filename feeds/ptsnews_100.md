@@ -1,10 +1,8 @@
 ### 三軍聯合火力實彈測考 M1A2T首度參與聯勇操演
 
-*2026-12-24 19:45｜更新：2026-12-24 19:45｜林志堅*
+*2026-12-24 19:45｜更新：2026-12-24 20:29｜林志堅*
 
 國軍提升實戰化訓練，陸軍584旅今（24）日在屏東聯訓基地，首度進行三軍聯合火力實彈測考，當中最受矚目的就是M1A2T戰車首度參與，總統賴清德高度重視，親自視導操演，三軍投入M1A2T、雲豹甲車、F-16V、超級眼鏡蛇直升機等裝備，透過實彈操演，驗證全旅管制、火力協調、整體作戰能力。
-
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305933/conversions/gcZR1XHV4TS7Di5M5Pj87bHeHUQvJEd5tpW1R5Av-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 行徑間輪番開砲射擊，「地表最強」M1A2T戰車一次排開，首度亮相聯勇操演，120公厘滑膛砲發射，震撼全場，陸軍584旅在屏東的聯訓基地，展開三軍聯合火力實彈測考，納入實戰想定，模擬敵軍登陸。
 
@@ -26,11 +24,9 @@
 ---
 ### 美通過新晶片出口管制措施 經濟部：初估對台影響有限
 
-*2026-12-24 19:41｜更新：2026-12-24 19:41｜許家瑞*
+*2026-12-24 19:41｜更新：2026-12-24 20:30｜許家瑞*
 
 美國總統川普日前談及先進AI晶片時，稱台灣晶片是中國製造、引發爭議，不過23日川普改口澄清，表示「晶片都來自台灣」。而美國國會最新通過的晶片出口管制措施是否影響台廠？經濟部今（24）日表示，台灣廠商主要客戶來自美國，被管制的東南亞客戶佔比很低，初步評估對我國AI相關產品以及明年經濟成長的影響應該有限。
-
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305932/conversions/6NMqipEboMtyCjfuRjVF53MkivL9stnHiivucRHc-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 美國總統川普日前談及先進AI晶片時，稱台灣晶片是中國製造引發爭議，我外交部也直接點名是「錯誤論述」，如今川普改口澄清。
 
@@ -50,11 +46,9 @@
 ---
 ### 台南柳營環保公司大火 燃燒面積約500平方公尺
 
-*2026-12-24 19:49｜蔡明孝*
+*2026-12-24 19:49｜更新：2026-12-24 20:29｜蔡明孝*
 
 台南柳營科技工業園區一間環保公司，24日中午左右發生大火，起火點疑似在上百坪工廠倉庫，裡頭堆放了超級柴油及樹酯等石化產品，現場不斷出現爆裂聲，還有濃濃黑煙壟罩天際，消防局出動並搭配消防機器人搶救，目前已知造成3名員工受傷就醫，環保局也公告濃煙恐造成柳營、六甲區空品變差，提醒範圍內民眾關門窗、外出戴口罩。
-
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305934/conversions/zFrXCZUSUIa8xlLC6s4mvXKfzEE7KPxDe1leorRR-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 現場持續傳來爆裂聲，廠房陷入火海，方圓幾百公尺都能看到宛如烏雲的黑煙竄向天際。
 
@@ -78,11 +72,9 @@
 ---
 ### 台灣松下湖口廠火災停工 工會抗議拒合意離職
 
-*2026-12-24 19:40｜更新：2026-12-24 20:00｜張君豪*
+*2026-12-24 19:40｜更新：2026-12-24 20:28｜張君豪*
 
 台灣松下多層材料公司湖口廠，11月發生火災，工廠暫時無法復工，勞資雙方後續離職補償談不攏；工會指出，公司只願提供略高於法定最低標準的補償，還要員工同意「合意離職」，要求重啟實質協商，今（24）日更在廠區前發動抗議。對此，新竹縣政府表示，已經安排明（2027）年1月，召開勞資爭議調解會。對於勞方的訴求，資方則暫不回應。
-
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305935/conversions/7BzB2iME1gejC8a6TFVsfHVXqKA0OwfWVZDEx3HJ-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 抗議的布條上，寫著日本松下電器創辦人松下幸之助「再困難，一個也不可以解雇」的名言，位在新竹的台灣松下多層材料公司員工，上午在廠區前抗議，11月發生火災，造成死傷，工廠暫時無法復工，員工控訴，火災發生後僅一個月，公司就要求員工簽署「合意離職」，提出的補償條件，只略高於法定最低標準。
 
@@ -100,7 +92,7 @@
 
 對此，新竹縣政府已經安排明年1月，召開勞資爭議調解會，協助勞資雙方，尋求共識，而對於勞方的訴求，資方則暫不回應。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/300887/iyj34J1Z9F2KoOWy3T96yPVtEjg2wxjVggCSpN1a.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>松下湖口廠大火尋獲2遺體 碳化程度嚴重待採DNA確認身分 ｜ 公視新聞 PNN</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F300887%2Fiyj34J1Z9F2KoOWy3T96yPVtEjg2wxjVggCSpN1a.jpg&q=75"></div><p align="center"><em>松下湖口廠大火尋獲2遺體 碳化程度嚴重待採DNA確認身分 ｜ 公視新聞 PNN</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
 
@@ -108,11 +100,9 @@
 ---
 ### 美「強迫勞動清單」更新 台再增自行車、電子產品等3類
 
-*2026-12-24 19:40｜更新：2026-12-24 20:10｜許家瑞*
+*2026-12-24 19:40｜更新：2026-12-24 20:28｜許家瑞*
 
 台灣製造業現場，常見聘僱外籍移工，不過美國勞動部12月21日更新「童工及強迫勞動製品清單」；台灣部分除原有的遠洋漁獲以外，再納入自行車、電子產品及紡織品3種。經濟部解釋，這項清單是「行政警示」，非貿易禁令，是為了提醒國際買家在採購特定國家的特定產品時，可能存在強迫勞動風險，但學者分析，為了維持國際間競爭力，企業合規成本可能將隨之墊高。
-
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305936/conversions/4jt6naQwsa3KBVTBuurWCJ0aAC2ou3SxGyybKWW3-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 外籍移工雙手戴著手套，謹慎操作押出機，電子科技業最上游的電線電纜工廠聘僱移工協助作業，類似的場景在台灣製造業第一現場並不罕見。不過，21日美國勞動部更新「童工及強迫勞動製品清單」，除了原有的遠洋漁獲以外，再納入台灣自行車、電子產品及紡織品等3類產品，累計已有4類產品上榜。
 
@@ -136,9 +126,7 @@ DTF科技集團創辦人暨執行長蔡易潔表示，「仲介費早年一點�
 ---
 ### 勞動部擬修法 開放重症家庭增聘第2外籍看護
 
-*2026-12-24 20:08｜陳昌維*
-
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305937/5raBDw8mUU32LxLCehgOQTPy6vE8tlxx7sM7LEbL.jpg?w=800&ssl=1&quality=75"></div>
+*2026-12-24 20:08｜更新：2026-12-24 20:34｜陳昌維*
 
 長期臥床或失能長者需要外籍看護工協助翻身、拍背或管灌，幾乎是全天候的照護，為了舒緩重度失能家庭的照顧負擔，勞動部近期預告修法，除了現行植物人或巴氏量表為零分的被照顧者，可聘僱2名外籍看護工，最快明年1月中旬，其他有高強度需求的失能家庭，也有機會增聘第2名外籍看護工。
 
@@ -160,9 +148,7 @@ DTF科技集團創辦人暨執行長蔡易潔表示，「仲介費早年一點�
 ---
 ### 涉信大水泥弊案延今訊問 宜蘭縣長林姿妙遭聲押
 
-*2026-12-24 20:11｜林敬倫*
-
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305938/conversions/sncTeW8Cg3yksQkyKOIE5cfOfM0Iv9PmTMX3yDCk-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+*2026-12-24 20:11｜更新：2026-12-24 20:27｜林敬倫*
 
 宜蘭縣長林姿妙因為涉入信大水泥弊案，昨日遭到檢廉約談，由於身體不適送醫，延至今（24）日到縣調站接受廉政署訊問，全案經檢方複訊後，認定林姿妙犯罪嫌疑重大，有羈押原因及必要，因此將她聲押。
 
@@ -174,11 +160,9 @@ DTF科技集團創辦人暨執行長蔡易潔表示，「仲介費早年一點�
 ---
 ### 蔣萬安親拜會黃國昌 白營：支持張志豪任北市副議長
 
-*2026-12-24 20:15｜更新：2026-12-24 20:15｜張旻儒*
+*2026-12-24 20:15｜更新：2026-12-24 20:27｜張旻儒*
 
 明（25）日各縣市長以及縣市議員都將正式就職，並舉行正副議長選舉。台北市長蔣萬安親自到民眾黨中央，找民眾黨主席黃國昌溝通，不過最後民眾黨表態，北市議長願意支持國民黨陳炳甫，但副議長會堅定支持民眾黨張志豪。至於新北市部分，民眾黨議員陳世軒宣布角逐副議長，爭取跟國民黨蔣根煌搭檔，不過藍營仍強調支持「藍藍配」。
-
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305939/conversions/2Lkc9c8W3bZlkJLrbc2OOLIUOMnbUWTlAI1DbJCI-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 親自到民眾黨中央拜會民眾黨主席黃國昌，台北市長蔣萬安選在下一屆正副議長選舉前一日，再度來溝通，因為白營堅持底線是「藍正白副」，希望由國民黨陳炳甫搭配民眾黨張志豪；不過會談近1小時，最後仍無法達成藍白整合，民眾黨只願意支持國民黨的議長人選。
 
@@ -200,7 +184,7 @@ DTF科技集團創辦人暨執行長蔡易潔表示，「仲介費早年一點�
 
 不過藍白加起來共13人，仍未達過半的17票。基隆市新一屆32名議員中，在日前藍敏煌、蔡旺璉退出國民黨後，藍營從13席掉到11席，民進黨11席、民眾黨2席、親民黨1席，無黨籍則從5席增加到7席。角逐正副議長寶座，藍營推出連恩典搭配呂美玲、綠營則是鄭文婷配施偉政，同時從藍營分裂的藍敏煌也宣布加入戰局，讓選情充滿變數。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305800/aUuUOR2szpN0NGTuwj27n7Ljla80wz30NkpNwK4I.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>黃國昌提北市議長藍正白副 陳炳甫曝藍營多數議員反對 ｜ 公視新聞 PNN</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305800%2FaUuUOR2szpN0NGTuwj27n7Ljla80wz30NkpNwK4I.jpg&q=75"></div><p align="center"><em>黃國昌提北市議長藍正白副 陳炳甫曝藍營多數議員反對 ｜ 公視新聞 PNN</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
 
@@ -208,11 +192,9 @@ DTF科技集團創辦人暨執行長蔡易潔表示，「仲介費早年一點�
 ---
 ### 南投山屋加壓艙儲存桶 遭塞15公斤棄置食物致表布發霉
 
-*2026-12-24 20:19｜翁英修*
+*2026-12-24 20:19｜更新：2026-12-24 20:34｜翁英修*
 
 近日山友巡檢發現，位於南投縣信義鄉白洋金礦山屋的「攜帶型加壓艙」儲存桶內，被塞滿棄置食物，包括腐敗的蔬菜水果和大量食品，重達15公斤。山友進行設備檢測時，還不時聞到霉味，導致重要救命設備的表布發霉，恐怕影響高山緊急救援。
-
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305940/conversions/8sjfoKZEn8tDa7flZVpk56A9kE8f8v3eaj0SGpbQ-cover_lg.webp?w=800&ssl=1&quality=75"></div>
 
 藍色塑膠桶裡塞滿食物，裡頭有腐敗的蔬菜水果、開封過的泡麵、麵包零食，零零總總高達15公斤的糧食，傳出濃濃霉味。但這不是廚餘桶，而是白洋金礦山屋攜帶型加壓艙的專用儲存桶。高山救命設備卻被當成垃圾桶，已非頭一回。儲存桶上頭其實也有「請勿丟棄垃圾」的警告標語，就怕垃圾導致裡頭的PAC表布發霉，嚴重恐影響救援。
 
@@ -238,7 +220,7 @@ PAC設備要價不斐，一套要價約8萬元，還得依靠人力徒步背運�
 
 南韓國會10日通過最高法院院長曹喜大彈劾案，引發各界反彈，包含高麗大學、首爾大學等校在內，已有百餘所大學串聯發動學運，23日更有8千多名學生走上街頭抗議。為何南韓大學生反對這起國會彈劾案？學生們提出的抗議訴求為何？南韓執政黨如何回應？
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305931/conversions/Yq13gXSK8Ztc4crMjpJJ3F9PfdmJcEPMzsIQy3Ns-cover_lg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>南韓大學生12月23日聚集在首爾街頭抗議，要求撤銷曹喜大彈劾案。（圖／美聯社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305931%2Fconversions%2FYq13gXSK8Ztc4crMjpJJ3F9PfdmJcEPMzsIQy3Ns-cover_lg.webp&q=75"></div><p align="center"><em>南韓大學生12月23日聚集在首爾街頭抗議，要求撤銷曹喜大彈劾案。（圖／美聯社）</em></p>
 
 南韓國會12月10日通過彈劾最高法院院長曹喜大 ，並列出推翻前總統尹錫悅戒嚴案等6項理由一事，引發南韓司法界與政界反彈，在野的國民力量黨批評，這是執政黨對司法判決不滿而發動的政治報復，曹喜大也否認對自己的所有指控；至於執政黨則仍未宣布撤回彈劾案。
 
@@ -272,7 +254,7 @@ PAC設備要價不斐，一套要價約8萬元，還得依靠人力徒步背運�
 
 全台交通違規罰鍰收入從110年的217億元，增加至111年的243億元、112年的268億元，113年降至245億元，114年又回升至265億元，五年間增加約22%。111年疫情解封、車流回升及科技執法設備啟用，使罰鍰較前一年增加近12%。112年因行人安全改革、加重未停讓行人罰則及開放檢舉，收入創高。113年因民怨限縮檢舉而下降，114年則隨地方增設科技執法、加強取締再度回升。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305916/photo.png?w=800&ssl=1&quality=75"></div><p align="center"><em>警方架設測速設備取締違規，卻引發罰款養罰單的疑慮。（圖／獨立特派員）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305916%2Fphoto.png&q=75"></div><p align="center"><em>警方架設測速設備取締違規，卻引發罰款養罰單的疑慮。（圖／獨立特派員）</em></p>
 
 罰鍰增加卻未帶動交通傷亡同步下降。時代力量秘書長林邑軒指出，過去十年罰單大增，交通死亡人數卻長期在三千人上下，顯示強力開罰不必然改善道路安全。根據交通部數據，112年、114年罰鍰均逾260億元，A2受傷人數分別增加40356人、9701人。113年罰鍰降至245億元，A2受傷人數反減少15102人。民眾黨立院黨團總召陳清龍認為，單靠開罰無法改善交通安全，資源應投入交通工程。
 
@@ -284,7 +266,7 @@ PAC設備要價不斐，一套要價約8萬元，還得依靠人力徒步背運�
 
 林邑軒指出，部分設備曾被反映速限或位置不合理，應定期檢核並拆除不適用者；若設備長期帶來高額罰鍰，地方應說明設置依據，不能只看舉發量。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305914/photo.png?w=800&ssl=1&quality=75"></div><p align="center"><em>全台交通違規罰單暴增，一一四年罰鍰收入高達兩百億。（圖／獨立特派員）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305914%2Fphoto.png&q=75"></div><p align="center"><em>全台交通違規罰單暴增，一一四年罰鍰收入高達兩百億。（圖／獨立特派員）</em></p>
 
 交通部公共運輸及監理司科長林采蓁表示，道安改善應兼顧工程、教育、執法及事故分析，並考量地方特性。記者向六都詢問，地方均符合至少提撥12%的規定；台北、新北、高雄投入交通改善及道路工程的經費高於罰鍰收入，桃園近三年道安支出均逾20%，台中114年工程、執法等支出約占62.7%，台南約86.2%用於道路工程。
 
@@ -294,7 +276,7 @@ PAC設備要價不斐，一套要價約8萬元，還得依靠人力徒步背運�
 
 林志學建議，結合事故分析診斷易肇事路段；日本設有獨立法人調查交通事故並提出改善建議，可供參考。林邑軒則認為，事故率高及罰單多的地點都應檢視，除確認違規，也須檢查道路型態、標誌與車道設計是否誘發違規。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305917/photo.png?w=800&ssl=1&quality=75"></div><p align="center"><em>路口彎角半徑設計不良，大型車右轉易產生內輪差風險。（圖／獨立特派員）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305917%2Fphoto.png&q=75"></div><p align="center"><em>路口彎角半徑設計不良，大型車右轉易產生內輪差風險。（圖／獨立特派員）</em></p>
 
 台北市基河路、劍潭路口是科技執法罰單熱點，駕駛常因未依標線行駛或未依規定轉彎遭取締，114年開出五萬八千多件罰單；固定測速照相的舉發熱點則位於水源快速道路下景福匝道口，連四年舉發最多。
 
@@ -304,7 +286,7 @@ PAC設備要價不斐，一套要價約8萬元，還得依靠人力徒步背運�
 
 還路於民促進會秘書長吳宜蒨表示，政府應公開經費用途、改善項目及前後事故變化，定期檢核成效。他以比利時布魯塞爾為例，市中心限速30公里，生活街道限速20公里，以環境設計降低車速。陳清龍則分享，韓國在學校通學區設置減速丘，促使駕駛自然減速。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305918/photo.png?w=800&ssl=1&quality=75"></div><p align="center"><em>借鏡韓國人本交通設計，透過減速丘引導車輛放慢速度。（圖／獨立特派員）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305918%2Fphoto.png&q=75"></div><p align="center"><em>借鏡韓國人本交通設計，透過減速丘引導車輛放慢速度。（圖／獨立特派員）</em></p>
 
 西班牙規定罰鍰用於道安改善、事故預防及宣導；日本則將罰鍰分配地方，專用於交通安全設施。台灣修法預計最快117年實施，但地方擔心固定比例專款專用，可能涉及《財政紀律法》第七條不得增訂固定經費比率的規定。
 
@@ -314,7 +296,7 @@ PAC設備要價不斐，一套要價約8萬元，還得依靠人力徒步背運�
 
 林志學強調，應依工程、教育、執法的順序改善。吳宜蒨則提醒，經費公開及前後成效比較不可或缺。罰鍰收入應透過事故分析、工程改善及執法檢核，轉化為可驗證的道安成果。專款專用之外，更須建立設備支出上限、資訊公開與成效評估，才能降低違規及事故風險。改革關鍵就在於制度設計。制度細節也須公開檢驗。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305915/photo.png?w=800&ssl=1&quality=75"></div><p align="center"><em>執法開單只是手段，罰鍰須落實專款專用才能降低風險。（圖／獨立特派員）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305915%2Fphoto.png&q=75"></div><p align="center"><em>執法開單只是手段，罰鍰須落實專款專用才能降低風險。（圖／獨立特派員）</em></p>
 
 
 ---
@@ -334,7 +316,7 @@ Trước tình trạng thiếu hụt nhân lực nghiêm trọng trong ngành x�
 
 Vụ cháy nghiêm trọng xảy ra hôm qua tại một ký túc xá lợp tôn ở khu Xinying thành phố Đài Nam khiến 3 người tử vong và 6 người bị thương. Ký túc xá này có 23 phòng với 34 người thuê trọ, phần lớn là lao động di trú. Trong vòng nửa năm nay, trên toàn Đài Loan đã xảy ra 5 vụ cháy chỗ ở của lao động di trú, làm gióng lên hồi chuông về an toàn chỗ ở của lao động di trú.
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305911/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305911%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Vụ hỏa hoạn tại ngôi nhà tôn ba tầng ở khu Xin-ying, Đài Nam hôm qua đã để lại hậu quả đặc biệt nghiêm trọng, khi có đến 3 người tử vong và 6 người bị thương, trong đó có 5 nạn nhân là lao động di trú. Công trình này gồm 23 phòng trọ khép kín với giá thuê 4.000 Đài tệ/tháng, là nơi sinh sống của 34 người, phần lớn là lao động nhập cư. Dù các vách ngăn bên trong đều có sử dụng tấm calcium silicate chống cháy, nhưng do công trình chưa thực hiện thủ tục khai báo an toàn công cộng, nên chính quyền thành phố sẽ vào cuộc xử phạt.
 
@@ -354,7 +336,7 @@ Theo nhận định từ các tổ chức dân sự, dù chỗ ở do chủ sử
 
 Vào ngày mai, ngày đầu tiên của kỳ nghỉ Giáng Sinh kéo dài 3 ngày, thời tiết trên toàn Đài Loan sẽ chuyển lạnh rõ rệt, theo dự báo của Sở Khí tượng Trung ương, không loại trừ khả năng đợt không khí lạnh lần này sẽ đạt cấp độ rét đậm rét hại. Vào sáng sớm Chủ nhật, nhiệt độ tại khu vực Đài Bắc có thể giảm xuống 10 độ C, đợt rét này dự kiến sẽ kéo dài đến rạng sáng thứ Hai tuần tới.
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305910/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305910%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Theo Sở Khí tượng Trung ương cho biết, mặc dù nhiệt độ tại miền Trung, miền Nam và Đài Đông trong ngày thứ Năm lên tới 28 độ C, nhưng từ thứ Sáu gió mùa Đông Bắc tràn về, khiến nhiệt độ các khu vực từ miền Trung trở lên phía Bắc và Nghi Lan giảm xuống còn khoảng 13 đến 15 độ C. Đợt không khí lạnh này ban đầu gây rét ẩm sau đó chuyển sang rét hanh, dự báo nhiệt độ của khu vực Đài Bắc sẽ giảm xuống chỉ còn 10 độ C, Sở Khí tượng cũng cho biết, do ảnh hưởng của hiệu ứng bức xạ tản nhiệt, nhiệt độ tại Tân Trúc và Miêu Lật cũng có thể xuống tới 6 độ C, có khả năng ghi nhận mức nhiệt thấp nhất kể từ đầu mùa đông tới nay.
 
@@ -366,7 +348,7 @@ Theo Sở Khí tượng Trung ương cho biết, mặc dù nhiệt độ tại m
 
 Vì khoản tiền công 150.000 Đài tệ mỗi người, hai người đàn ông quốc tịch Latvia đã bất chấp nguy hiểm, nuốt các viên nang chứa heroin nhằm vận chuyển ma túy vào Đài Loan. Sau khi nắm được nguồn tin, cảnh sát đã mai phục và bắt giữ hai nghi phạm tại khách sạn, tổng cộng thu giữ 263 viên nang ma túy với tổng trọng lượng khoảng 2 kg. Cả hai nghi phạm cùng một đồng phạm người Đài Loan phụ trách tiếp ứng đều đã bị Viện Kiểm sát khởi tố.
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305909/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305909%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Ngay khi nghi phạm vừa bước chân ra khỏi phòng khách sạn, lực lượng trinh sát mật phục sẵn lập tức ập vào khống chế. Kết quả điều tra cho thấy, hai đối tượng mang quốc tịch Latvia đã lợi dụng kỳ nghỉ dài ngày để nhận vận chuyển ma túy thuê. Nhằm qua mặt lực lượng chức năng tại cửa khẩu nhập cảnh, các đối tượng đã giấu heroin vào bên trong các viên nang rồi nuốt thẳng vào bụng.
 
@@ -382,7 +364,7 @@ Vì hám lợi, các đối tượng đã bất chấp nguy hiểm nuốt ma tú
 
 Từ sang năm, mức lương tháng cơ bản tại Đài Loan sẽ tăng lên 30.900 Đài tệ. Tuy nhiên, mức lương của sinh viên mới tốt nghiệp chỉ nhỉnh hơn mức này, khiến nhiều người trẻ phải làm thêm nhiều công việc để tăng thu nhập. Hôm qua, Bộ Lao động đã công bố hàng loạt biện pháp nhằm cải thiện mặt bằng tiền lương, trong đó đề xuất bắt buộc công khai mức lương khi tuyển dụng đối với các vị trí có lương tháng dưới 50.000 Đài tệ, nhằm thúc đẩy tăng lương cho người lao động.
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305908/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305908%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Mức lương tối thiểu năm 2027 sẽ chính thức tăng lên 30.900 Đài tệ/tháng. Tuy nhiên, theo khảo sát của ngân hàng nhân lực, lương khởi điểm bình quân của sinh viên mới tốt nghiệp năm 2026 chỉ đạt 33.602 Đài tệ, áp lực chi phí khiến nhiều người phải làm thêm nhiều việc bán thời gian để tăng thu nhập.
 
@@ -414,7 +396,7 @@ Theo giới học giả, minh bạch thông tin lương và khuyến khích doan
 
 เมื่อวานนี้ (23 ธ.ค. 69) เกิดเหตุเพลิงไหม้อาคารสังกะสีในเขตซินอิ๋ง นครไถหนาน ส่งผลให้มีผู้เสียชีวิต 3 ราย และบาดเจ็บ 6 ราย เบื้องต้นพบว่าอาคารแห่งนี้แบ่งเป็นห้องเช่า 23 ห้อง มีผู้เช่ารวม 34 คน ซึ่งส่วนใหญ่เป็นแรงงานต่างชาติ ซึ่งในรอบครึ่งปีที่ผ่านมา เกิดเหตุที่พักแรงงานต่างชาติไฟไหม้ถึง 5 ครั้ง จุดกระแสความกังวลต่อความปลอดภัยด้านที่อยู่อาศัยของแรงงานต่างชาติ
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305906/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305906%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 เมื่อวานนี้ (23 ธ.ค.) เกิดเหตุเพลิงไหม้อาคารพักอาศัยสังกะสีสูง 3 ชั้น ในเขตซินอิ๋ง นครไถหนาน ส่งผลให้มีผู้เสียชีวิต 3 ราย บาดเจ็บ 6 ราย ในจำนวนนี้เป็นแรงงานต่างชาติ 5 ราย อาคารแห่งนี้มีห้องเช่าทั้งหมด 23 ห้อง ค่าเช่าเดือนละ 4,000 เหรียญไต้หวัน มีผู้พักอาศัย 34 คน ส่วนใหญ่เป็นแรงงานข้ามชาติ แม้จะใช้แผ่นแคลเซียมซิลิเกตกันไฟสำหรับกั้นห้อง แต่เนื่องจากไม่ได้ยื่นรายงานตรวจสอบความปลอดภัย เทศบาลจึงเตรียมลงโทษปรับ
 
@@ -434,7 +416,7 @@ Theo giới học giả, minh bạch thông tin lương và khuyến khích doan
 
 วันหยุดยาวเทศกาลคริสต์มาส 3 วันกำลังจะมาถึง แต่ตั้งแต่วันพรุ่งนี้เป็นต้นไป อากาศทั่วไต้หวันจะเย็นลงอย่างชัดเจน กรมอุตุนิยมวิทยาคาดว่า มวลอากาศเย็นระลอกนี้เสี่ยงแตะระดับหนาวจัด ช่วงเช้าวันอาทิตย์อุณหภูมิในกรุงไทเปอาจต่ำกว่า 10 องศาเซลเซียส โดยอากาศจะหนาวต่อเนื่องไปจนถึงเช้าวันจันทร์หน้า
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305905/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305905%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 กรมอุตุนิยมวิทยาไต้หวันระบุว่า วันพฤหัสบดี ภาคกลาง ภาคใต้ และเมืองไถตง จะมีอุณหภูมิสูงสุดแตะ 28 องศาเซลเซียส ขณะที่ตั้งแต่วันศุกร์เป็นต้นไป มวลอากาศเย็นกำลังแรงจะเคลื่อนตัวลงมา ส่งผลให้พื้นที่ตั้งแต่ภาคกลางขึ้นไปรวมถึงอี๋หลาน อุณหภูมิอาจลดเหลือ 13–15 องศาเซลเซียส วันศุกร์และวันเสาร์ พื้นที่ภูเขาในภาคเหนือ ภาคตะวันออก และหลายพื้นที่ จะมีปริมาณฝนเพิ่มขึ้น ขณะที่ยอดเขาสูงอาจมีหิมะตกในวันเสาร์ โดยอากาศจะเริ่มจากหนาวชื้นก่อนจะเปลี่ยนเป็นหนาวแห้งในวันอาทิตย์ กรุงไทเปอุณหภูมิอาจลดลงต่ำกว่า 10 องศาเซลเซียส ทั้งนี้ ผู้เชี่ยวชาญคาดว่า พื้นราบในซินจู๋และเหมียวลี่ อุณหภูมิอาจลดลงต่ำกว่า 6 องศาเซลเซียส ทำสถิติหนาวที่สุดนับตั้งแต่เข้าสู่ฤดูหนาว
 
@@ -446,7 +428,7 @@ Theo giới học giả, minh bạch thông tin lương và khuyến khích doan
 
 ชาวลัตเวีย 2 ราย เสี่ยงตายกลืนเฮโรอีนหวังลักลอบนำเข้าไต้หวัน แลกค่าตอบแทนคนละ 150,000 เหรียญไต้หวัน ตำรวจซุ่มจับกุมขณะทั้งคู่เข้าพักในโรงแรม นอกจากยึดยาเสพติดที่ขับถ่ายออกมาได้แล้ว ยังพบเฮโรอีนซุกอยู่ในซอกที่นอนรวม 263 เม็ด น้ำหนักรวมราว 2 กิโลกรัม ล่าสุดอัยการสั่งฟ้อง 3 ราย รวมผู้สมรู้ร่วมคิดชาวไต้หวันที่ทำหน้าที่นกต่อด้วย
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305904/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305904%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 ทันทีที่ผู้ต้องสงสัยออกจากห้องพักในโรงแรม ตำรวจที่ซุ่มเฝ้ารออยู่ก็เข้าปิดล้อมและควบคุมตัวทันที ผู้ต้องสงสัยทั้ง 2 รายเป็นชาวลัตเวีย อาศัยช่วงวันหยุดยาวลักลอบขนยาเสพติดข้ามประเทศโดยซุกซ่อนไว้ในร่างกายด้วยการกลืนแคปซูลเฮโรอีน หวังลักลอบนำยาเสพติดเข้าไต้หวัน
 
@@ -462,7 +444,7 @@ Theo giới học giả, minh bạch thông tin lương và khuyến khích doan
 
 ปีหน้าค่าจ้างขั้นต่ำในไต้หวันจะปรับขึ้นเป็น 30,900 เหรียญไต้หวัน ขณะที่เงินเดือนเด็กจบใหม่สูงกว่าค่าจ้างขั้นต่ำเพียงเล็กน้อย ทำให้หลายคนต้องทำงานพาร์ตไทม์เพื่อหารายได้เสริม เมื่อวานนี้ (23 ธ.ค. 69) กระทรวงแรงงานไต้หวันจึงประกาศมาตรการช่วยเหลือเพื่อดันฐานเงินเดือนให้เพิ่มขึ้น อาทิ การขยายเพดานเปิดเผยตัวเลขเงินเดือนในประกาศรับสมัครงานเป็น 50,000 เหรียญไต้หวัน
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305903/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305903%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 ตั้งแต่ปี 2027 เป็นต้นไป ค่าจ้างขั้นต่ำของไต้หวันจะปรับขึ้นเป็นเดือนละ 30,900 เหรียญไต้หวัน แต่จากผลสำรวจของเว็บไซต์หางานพบว่า เงินเดือนเริ่มต้นเฉลี่ยของเด็กจบใหม่ในปี 2026 อยู่ที่เพียง 33,602 เหรียญไต้หวัน หลายคนจึงหันมารับงานเสริมเพิ่มอีกหลายงานเพื่อเพิ่มรายได้ให้ตัวเอง
 
@@ -494,7 +476,7 @@ Menurut Administrasi Cuaca Pusat (CWA), seiring tibanya gelombang udara dingin d
 
 Sebuah kebakaran terjadi di asrama pekerja migran di Distrik Xinying, Kota Tainan, kemarin, mengakibatkan 3 meninggal, 6 luka-luka. Diketahui, bangunan milik pribadi ini memiliki 23 kamar, disewakan kepada 34 orang, mayoritas adalah PMA.
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305901/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305901%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Kebakaran bangunan berdinding seng tiga lantai di Xinying, Tainan, kemarin menewaskan tiga orang dan melukai enam lainnya, termasuk lima pekerja migran. Bangunan berisi 23 kamar sewa seharga NT$4.000 per bulan ini dihuni 34 orang, mayoritas pekerja migran. Meski bersekat papan kalsium silikat tahan api, bangunan ini belum menyelesaikan pemeriksaan keselamatan publik sehingga Pemkot Tainan akan menjatuhkan denda.
 
@@ -514,7 +496,7 @@ Organisasi masyarakat menilai regulasi saat ini belum mampu menjamin standar kes
 
 Kapal penangkap ikan Taiwan beroperasi di tiga samudra dunia. Andaikata terjadi kecelakaan darurat di tengah laut, sistem penyelamatan pemerintah tidak selalu dapat memberikan bantuan dengan cepat, maka pertolongan dari kapal-kapal di sekitar lokasi menjadi sangat penting. Tahun ini, ada empat kapal penangkap ikan laut lepas Taiwan menerima panggilan darurat dan turut melakukan penyelamatan terhadap kapal lain di perairan internasional. Ditjen Perikanan tanggal 23 Desember memberikan piagam penghargaan kepada kapal-kapal tersebut sebagai bentuk apresiasi.
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305900/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305900%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Kapal penangkap ikan laut lepas berbendera Taiwan "Wen Hung Dar" dari Pingtung sedang beroperasi di perairan internasional di Samudra Hindia pada 23 September saat menemukan kapal ikan Indonesia "KM Real Anson" di depannya terbakar. Tanpa ragu, awak kapal segera meninggalkan hasil tangkapan dan beraksi untuk menyelamatkan 36 awak kapal Indonesia yang berdesakan di dalam sekoci. Dalam prosesnya, nilai kerugian akibat jaring ikan yang harus dipotong, bahan bakar yang digunakan, serta waktu kerja awak kapal diperkirakan mencapai ratusan ribu dolar Taiwan, namun pemilik kapal menegaskan bahwa nyawa manusia tidak ternilai harganya. Sepanjang tahun ini, ada empat kapal penangkap ikan laut lepas Taiwan yang mengubah jalur pelayaran untuk membantu operasi penyelamatan setelah menerima laporan atau menemukan langsung kecelakaan kapal di perairan internasional. Sebagai bentuk apresiasi, Ditjen Perikanan pada 23 Desember memberikan piagam penghargaan kepada kapal-kapal yang berjasa dalam misi penyelamatan, juga menegaskan komitmen untuk menerapkan sistem penghargaan dan subsidi bagi kapal-kapal yang terlibat dalam operasi penyelamatan di laut.
 
@@ -526,7 +508,7 @@ Kapal penangkap ikan laut lepas berbendera Taiwan "Wen Hung Dar" dari Pingtung s
 
 Dua pria berkewarganegaraan Latvia berusaha menyelundupkan narkoba ke Taiwan dengan menggunakan modus penyelundupan melalui tubuh manusia, yakni menelan kapsul berisi heroin. Polisi melakukan penyergapan saat keduanya menginap di sebuah hotel, selain menemukan narkoba yang telah dikeluarkan dari tubuh, juga menyita heroin dalam jumlah besar di sela lapisan kasur.
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305899/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305899%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 ==Polisi vs. Tersangka== Tunggu! Jangan bergerak!
 
@@ -546,7 +528,7 @@ Tergiur imbalan NT$150.000 per orang, tersangka nekat menelan narkoba. Padahal, 
 
 Upah bulanan minimum Taiwan akan dinaikkan menjadi NT$30.900 mulai tahun depan, sementara gaji awal pendatang baru hanya sedikit lebih tinggi darinya. Untuk mendorong kenaikan upah, Kementerian Ketenagakerjaan (MOL) meluncurkan sejumlah langkah pendukung, termasuk meningkatkan ambang batas transparansi informasi gaji menjadi NT$50.000.
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305898/conversions/cover-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305898%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Upah minimum Taiwan naik menjadi NT$30.900 per bulan pada 2027, sementara survei mencatat rata-rata gaji awal lulusan baru tahun 2026 hanya NT$33.602. Banyak warga pun memilih menjalani beberapa pekerjaan sampingan untuk menambah gaji buat diri sendiri.
 
@@ -568,7 +550,7 @@ Transparansi gaji dinilai membantu karyawan senior menuntut kenaikan upah. Namun
 
 全球富豪馬斯克昨（23）日宣布，旗下神經科技公司Neuralink的裝置「盲視」，號稱能幫助完全失明者恢復視力，目前已經準備好進行首次人體植入，正在等待美國食品暨藥物管理局（FDA）核准。馬斯克並提到，該裝置已經在猴子身上成功運作長達5年。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305896/conversions/LmuUR1EjqPzePalWEZbVgppT1RYdfGme5KILimyR-cover_lg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>馬斯克宣布，旗下Neuralink公司研發的「盲視」裝置，已準備好進行首次人體植入，正在等待FDA核准。（圖／法新社資料照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305896%2Fconversions%2FLmuUR1EjqPzePalWEZbVgppT1RYdfGme5KILimyR-cover_lg.webp&q=75"></div><p align="center"><em>馬斯克宣布，旗下Neuralink公司研發的「盲視」裝置，已準備好進行首次人體植入，正在等待FDA核准。（圖／法新社資料照）</em></p>
 
 全球富豪馬斯克在23日於個人社群媒體宣布，旗下神經科技公司Neuralink研發出的「盲視」（Blindsight）裝置，已準備好進行首次人體植入，正等待美國食品暨藥物管理局（FDA）批准。馬斯克並宣稱，該裝置能幫助完全失明的人恢復視力，且先前已在猴子身上成功運作5年。
 
@@ -588,7 +570,7 @@ Neuralink Blindsight is ready for the first human implant, just awaiting FDA app
 
 特斯拉執行長馬斯克今（24）日宣布，旗下的無人駕駛計程車Cybercab，近期已經首度交車給私人買家。這款沒有方向盤、沒有剎車踏板的雙座電動車，是在2024年首度公開亮相，並已於今（2026）年9月在德州奧斯汀以計程車隊方式展開商業營運。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305861/conversions/fSddhw0onvoB28TrGwFCRQCzQvqFtG0NmC678oBU-cover_lg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>特斯拉執的無人駕駛計程車Cybercab首度交車給私人買家。（圖／特斯拉官網）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305861%2Fconversions%2FfSddhw0onvoB28TrGwFCRQCzQvqFtG0NmC678oBU-cover_lg.webp&q=75"></div><p align="center"><em>特斯拉執的無人駕駛計程車Cybercab首度交車給私人買家。（圖／特斯拉官網）</em></p>
 
 特斯拉執行長馬斯克（Elon Musk）今日宣布，旗下的無人駕駛計程車Cybercab，近期已首度交車給私人買家。
 
@@ -612,7 +594,7 @@ First Cybercab delivery to an external customer
 
 日本內閣官房等單位昨（23）日共同發布公告，將於明（2027）年1月22日至23日期間，舉行大規模居民撤離演練，演練內容為假設因某國與日本關係惡化，導致沖繩部分地區可能遭受攻擊，必須撤離石垣島、宮古島等地居民。雖然日本官方公告中強調，演練並非針對特定事態，但日本時事通信社報導指出，本次訓練即是以「台灣有事」進行演練假設。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305860/conversions/iRaSskomoGqLYjgH7jPl6DkBUSi4lcMjFvz8OAgU-cover_lg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>日本宣布於明年1月22日至23日舉行大規模居民撤離演練。（圖／法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305860%2Fconversions%2FiRaSskomoGqLYjgH7jPl6DkBUSi4lcMjFvz8OAgU-cover_lg.webp&q=75"></div><p align="center"><em>日本宣布於明年1月22日至23日舉行大規模居民撤離演練。（圖／法新社）</em></p>
 
 日本內閣官房、防災廳及消防廳等政府單位23日共同發布公告，將於 明年1月22日至23日期間，在沖繩縣、山口縣及九州各縣舉行大規模居民撤離演練 。
 
@@ -718,7 +700,7 @@ First Cybercab delivery to an external customer
 
 兩名拉脫維亞籍男子為了每人各15萬元酬勞，吞下海洛因膠囊，企圖以人體運毒方式闖關入境。海巡人員掌握情資後，趁著兩人入住飯店時埋伏逮人，不僅查獲已經排出的毒品，還在床墊夾層內搜出大批海洛因，總計263顆。連同負責接應的台籍嫌犯，3人都被檢方起訴。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305865/conversions/4hZYBT9EZgQ2DssAqka4OfloEYwIPO6w1ZyR5TLk-cover_lg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305865%2Fconversions%2F4hZYBT9EZgQ2DssAqka4OfloEYwIPO6w1ZyR5TLk-cover_lg.webp&q=75"></div>
 
 嫌犯才剛踏出飯店房門，正要外出抽菸，埋伏多時的海巡人員立刻上前包圍，控制嫌犯行動。原來這兩名來自拉脫維亞的外籍嫌犯，趁著清明連假期間，擔任俗稱「空中飛人」的體內運毒車手，將海洛因裝進膠囊吞下肚，企圖闖關入境。
 
@@ -780,7 +762,7 @@ First Cybercab delivery to an external customer
 ---
 ### 教召明年改為每年1召 國防部提補貼高鐵等5補償措施
 
-*2026-12-24 13:47｜更新：2026-12-24 17:55｜孟昭權*
+*2026-12-24 13:47｜更新：2026-12-24 20:26｜孟昭權*
 
 國軍教召明（2027）年調整為「1年1次、每次14天」，國防部研擬5項補償措施，國防部長顧立雄強調，教召可領戰鬥部隊加給已送行政院審議，交通費包含高鐵採實報實銷，力拚明年元旦上路。同時中方再宣稱，在台灣東部海域，啟動第2度「海上交通專項執法」，海巡署調派3艘巡防艇併航監控外，也強調中國在我國海域沒有主權權利，呼籲周邊船舶、遇到中船無線電呼叫，都不必理會。
 

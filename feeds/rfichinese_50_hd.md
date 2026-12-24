@@ -284,6 +284,28 @@ Des manifestants maltraitent une statue à l'effigie de Donald Trump, le 17 nove
 
 
 ---
+### 美日菸商提高收购价码　英帝国菸草倾向接受
+
+*2026-12-24 13:02｜RFI - 法国国际广播电台*
+
+<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
+
+（法新社伦敦24日电） 英国菸商帝国菸草（Imperial Brands）今天表示，该公司倾向接受美国奥驰亚（Altria）与日本菸草产业（Japan Tobacco）提出的第5次收购提案。这宗交易估值达302亿英镑（约新台币1兆2751亿元）。
+
+将 RFI 添加到 Google 收藏夹中
+
+以便在搜索结果中优先显示 RFI 的内容。
+
+旗下拥有Davidoff与Golden Virginia等品牌的帝国菸草指出，若收到正式收购提案，董事会将一致建议股东接受。
+
+奥驰亚与日本菸草产业昨天提出每股40英镑的「最终」收购提案，双方磋商期限已延至明年1月15日。
+
+这项交易若完成，将成为菸草业10年来规模最大的收购案之一。面对传统纸菸需求下滑，业者正积极转向电子菸及口含尼古丁产品市场。
+
+帝国菸草执行长帕拉维奇尼（Lukas Paravicini）表示：「这份最佳且最终提案的财务条款，反映出帝国菸草作为一家成长中且现金创造能力极强企业的实力。」
+
+
+---
 ### 美国会通过晶片出口管制法案 中国外交部：损害中美关系
 
 *2026-12-24 12:32｜RFI - 法国国际广播电台*
@@ -361,32 +383,6 @@ Des manifestants maltraitent une statue à l'effigie de Donald Trump, le 17 nove
 开柏普赫图赫瓦省（Khyber Pakhtunkhwa）政府发言人毕鲁（Simour Bilour）公布的伤亡人数为13死25伤，高于其他官员的说法。
 
 当地紧急应变单位发言人费齐（Bilal Ahmed Faizi）指出，爆炸发生时民众正在进行葬礼祈祷，已造成10人死亡、19人受伤，部分伤者伤势危急。
-
-
----
-### 美国晶片法案对中国与全球贸易有何影响
-
-*2026-12-24 08:32｜RFI - 法国国际广播电台*
-
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=1200&ssl=1&quality=75"></div>
-
-（法新社纽约24日电） 美国国会本周通过法案，严格限制中国取得用于训练尖端人工智慧（AI）系统的美国先进晶片。
-
-发表时间： 24/12/2026 - 09:32
-
-这些新措施也限制美国盟友向中国出口晶片制造技术，将如何影响全球贸易与科技业？
-
-美国总统川普（Donald Trump）不排除动用否决权，并警告新法案「很可能引发大规模贸易战，甚至更糟」。
-
-不过，联邦众议院21日无异议通过这项法案，川普若要否决恐怕不容易。国会议员能以2/3多数推翻总统否决。
-
-乔治城大学（Georgetown University）安全与新兴科技中心（Center for Security and Emerging Technology）分析师费尔德盖斯（Jacob Feldgoise）说：「有鉴于国会对法案的支持程度，如果这套法案最后没有签署成为法律，我会很意外。」
-
-中国企业原本就已大多无法直接取得效能最强的美国AI晶片，未来也将无法使用海外的资料中心。
-
-欧洲议会贸易委员会主席、德国籍议员朗吉（Bernd Lange）建议预先准备好因应美国法案的措施。这项法案试图要求盟友也实施类似的出口限制。
-
-朗吉点名「阻断法」（blocking statute），该法禁止欧盟企业和法院遵守特定外国制裁法律；他也提到另一项从未动用、俗称「火箭筒」（bazooka）的工具，用意是吓阻其他国家对欧盟施加地缘政治压力。
 
 
 ---

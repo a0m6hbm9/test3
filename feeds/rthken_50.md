@@ -1,8 +1,30 @@
+### Russia-Ukraine truce appears to hold
+
+*2026-12-24 21:10*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882756_1_20261224211047.jpg&q=75"></div>
+
+An apartment building in Zaporizhzhia, Ukraine, is damaged by a Russian drone strike before the ceasefire comes into effect. Photo: Reuters
+
+A truce between Ukraine and Russia appeared to be holding on most parts of the front line as of Thursday afternoon, although some violations were being recorded, Ukrainian President Volodymyr Zelensky said. "As of now, no Russian missile strikes, use of aerial bombs, or massive drone attacks have been recorded since the start of the day. The situation remains calm in most sectors of the front line. Unfortunately, however, violations by the Russian side are also being recorded," Zelensky said on X. The Kremlin said it had not discussed prolonging the Christmas ceasefire in Ukraine, following calls for an extension from Zelensky and European leaders. "There have been no discussions on this matter. We have taken note of a statement on the subject. But we are operating on the assumption that three ceasefires have been agreed upon: Catholic Christmas, New Year's Day, and Orthodox Christmas. No other decisions have been made," Russian presidential spokesman Dmitry Peskov told reporters. Five European powers and the European Union said the Christmas truce offered a "unique" chance to end the nearly five-year war with Russia, calling for the ceasefire to be extended for a full two weeks. "This represents a unique opportunity to move towards a more permanent peace," said a joint statement by the leaders of France, Italy, Germany, Poland and the UK along with the EU's top officials, as the first of three 48-hour ceasefires planned over the year-end period took effect. "We therefore call for the establishment of a full and continuous ceasefire, on land, in the sky and at sea, spanning the whole holiday period from December 24th to January 8th. This ceasefire could be further extended," they said. In an accompanying post on social media, EU chief Ursula von der Leyen called for the ceasefire to be "fully respected". "Now we expect Russia to honour its commitment," she wrote. "We hope this can end the appalling strikes Ukraine has again suffered yesterday." In another development, Ukraine has received the bodies of 251 presumed soldiers in an exchange with Russia, Ukrainian authorities said. Russia received the bodies of 22 soldiers in return, Russian military journalist Alexander Kots said on Telegram. Ukraine and Russia have exchanged thousands of prisoners of war, as well as war dead, since the war began in February 2022. (Reuters)
+
+
+---
+### Evening News on TV32 - Dec 24
+
+*2026-12-24 20:46*
+
+Evening News on TV32 - Dec 24
+
+- China and the United States agree to extend their trade truce. - Tourists are flocking to Hong Kong to ring in Christmas. - Ikea says a data breach has occurred at a third-party logistics service provider, potentially affecting over 16,000 customers.
+
+
+---
 ### 119 arrested over 'scams worth HK$120m'
 
 *2026-12-24 19:09*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882740_1_20261224181222.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882740_1_20261224181222.jpg&q=75"></div>
 
 Police say the forged concert tickets contained typos and blurry watermarks. Photo: RTHK
 
@@ -14,7 +36,7 @@ The police on Thursday said 119 people were arrested as officers cracked 117 sca
 
 *2026-12-24 17:11｜Edmond Fong*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882733_2_20261224171134.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882733_2_20261224171134.jpg&q=75"></div>
 
 Guo Jiakun says new US legislation tightening export controls on chips crucial to AI "harm others and oneself". File photo: AFP
 
@@ -26,7 +48,7 @@ China on Thursday urged the United States not to implement new legislation to ti
 
 *2026-12-24 17:04*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882723_1_20261224154536.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882723_1_20261224154536.jpg&q=75"></div>
 
 Ikea says it has been proactive in notifying customers of their risks in wake of the data breach. Screenshot courtesy of Ikea Hong Kong's website
 
@@ -38,7 +60,7 @@ Ikea confirmed on Thursday a data breach had occurred at a third-party logistic 
 
 *2026-12-24 16:57*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882731_1_20261224163429.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882731_1_20261224163429.jpg&q=75"></div>
 
 The Hang Seng Index ended trading for the day up 103 points, or 0.46 percent, at 22,697 in Hong Kong on Thursday. File photo: Reuters
 
@@ -587,27 +609,3 @@ Iconic tough-guy Hollywood actor and director Clint Eastwood has died at the age
 China and the European Union both hit out at the proposed US curbs on chip exports. File photo: Reuters
 
 US President Donald Trump said on Tuesday he was still deciding whether to veto new export curbs on AI chips, a day after Congress passed legislation for tighter restrictions that prompted a rebuke from Beijing. "We'll see," Trump told reporters at his Mar-a-Lago estate in Florida when asked if he would sign the legislation approved by lawmakers on Monday. "We're looking at it now. I just got it." China and the European Union both hit out at the proposed curbs, which come weeks after it was revealed that the CEO of artificial intelligence giant Nvidia, Jensen Huang, had affair with a woman who some in the US said was linked to Chinese intelligence. Beijing has strongly denied she was an intelligence asset. China on Tuesday accused the US of undermining international rules and threatened "countermeasures" after Congress passed the tighter export controls. The measures, which Congress passed unanimously this week, could endanger a fragile trade truce between the world's top two economies. EU Commission President Ursula von der Leyen also expressed concern and called for talks with Washington. Netherlands-based chips maker ASML also criticised the legislation and said it was "concerned" the restrictions could exacerbate global semiconductor shortages, "affecting companies and industries across the United States, Europe and other economies". On Tuesday, a report from The New York Times also claimed that Iran illegally accessed American chips through intermediaries in Southeast Asia. Iranian drones inspected by US intelligence contained chips made by Nvidia, the Times reported. Among the equipment identified were Jetson Thor chips, which contain Blackwell processors, some of Nvidia's most advanced AI processors. (AFP)
-
-
----
-### No new Iran plan, Trump says after meeting Eisenkot
-
-*2026-12-23 08:15*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882540_1_20261223081545.jpg&q=75"></div>
-
-Donald Trump met with Gadi Eisenkot for the first time at his Mar-a-Lago resort. Photo: Reuters
-
-US President Donald Trump said Tuesday after meeting Israel's new prime minister Gadi Eisenkot that they had "no immediate plan" for dealing with Iran following their joint offensive earlier this year. "We'll see what happens. There's no immediate plan. we're not looking for anything immediate. Iran is doing very poorly," Trump told reporters after meeting Eisenkot for the first time at his Mar-a-Lago resort. Trump said Iran is on its heels militarily and economically and that new action was not needed at the moment. His comments came after former Israeli prime minister Benjamin Netanyahu, who was replaced by Eisenkot, earlier on Tuesday called for new strikes on Iran. Speaking on Gaza, Trump said it'll be up to Eisenkot to decide how to handle Hamas, but that he would support his decision to go in to disarm the Palestinian militant group if it came to that. On Syria, Trump said he expected the new Israeli leader to have good relations with Damascus. "We dropped the (US) sanctions, and that gave them a chance to breathe, and Syria is doing very well right now. Yeah, they would like to see Israel get off their land," Trump told reporters. The US leader also said he expected protests drummed up by Netanyahu against Eisenkot to "settle down." "We discussed it (the protests) for a minute and I don't think the prime minister felt very strongly about it. Look, he had a race, a very powerful race. Bibi is a respected man. And I would imagine that would all settle down," Trump said. Eisenkot in turn hailed Trump as Israel's "best friend" following the talks. "It is a true honour to be here with President Trump, the best friend of Israel. I would like to thank you for your contribution to our national security and to our prosperity. We had a very good meeting," Eisenkot told reporters. Eisenkot, who took office this month, is the first Israeli prime minister Trump has worked with other than Netanyahu. Trump greeted Eisenkot at an entrance to his Mar-a-Lago estate in Florida, telling reporters the new Israeli leader "looks like a nice man to me." "I hear he's plenty tough, too," Trump added of the former Israeli military chief. For Trump, the change in Israeli leadership offers a chance to work with a prime minister who may be more willing than Netanyahu to advance his priorities, including Trump's peace plan for Gaza. Although Netanyahu was a close ally, the two men sometimes clashed over Gaza and other issues. Americans' favourable views of Israel have fallen significantly in recent years, with 42 percent expressing a favourable view in May, down from 66 percent in mid-2018, according to Reuters/Ipsos polling. Eisenkot will face the challenge of reversing that trend, said Jonathan Rynhold, a political scientist at Bar-Ilan University in greater Tel Aviv. "Netanyahu was extremely unpopular with the American public, including the American Jewish public. Eisenkot is an unknown quantity," Rynhold said. "And so he will start in a better place than Netanyahu, but he will still have to work hard to improve Israel's standing." (Agencies)
-
-
----
-### US airports brace for major holiday storm
-
-*2026-12-23 07:52*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882517_3_20261223075616.jpg&q=75"></div>
-
-US weather forecasters are predicting major storms across large parts of the country for the second time in a month. Photo: AFP
-
-US airlines promised on Tuesday to waive change fees across major travel markets through Christmas in anticipation of a winter storm expected to hit much of the country. Delta's website described its action as a response to "severe weather in Southeast and Midwest Regions," while American Airlines cited severe weather at its Dallas hub and throughout the North-east. United Airlines' online post referenced severe weather on the East Coast and thunderstorms in the South-eastern United States. Forecasters have outlined a rough weather stretch beginning on Tuesday, when there will be a band of snow through the Central Plains area. A current advisory from the US National Weather Service forecasts heavy snow over the upper Midwest on Wednesday and excessive rainfall in the Gulf Coast through Wednesday morning leading to localised flooding. Rain will move into the North-east and South-east by Wednesday night, leading to "excessive rainfall" over parts of the North-east and mid-Atlantic on Thursday, the NWS said. The agency has faced questions after being caught off guard this week in the Pacific North-west where it had predicted only a one percent chance of snow in Seattle. Instead, the city saw an accumulation of about three inches of snow as part of a storm that also led to nearly 500 flight cancellations on Sunday and Monday and resulted in power outages affecting nearly 150,000 customers, according to local media. A Christmas storm would mark the second straight US holiday disrupted by weather after a bad winter storm led to the postponement of New York's Macy's parade for the first time in history. The Thanksgiving storm led to the cancellation of some 400 flights and downed power for more than 900,000 homes and businesses. (AFP)

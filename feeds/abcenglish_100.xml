@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-24T10:19:38+00:00</updated>
+  <updated>2026-12-24T12:59:33+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,30 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/dutch-court-bans-sale-of-meta-glasses/107536098</id>
+    <title>Dutch court bans sale of Meta glasses, citing privacy concerns</title>
+    <updated>2026-12-24T12:59:33+00:00</updated>
+    <content type="html"><![CDATA[<p>A Dutch court has passed one of the world's most far-reaching restrictions yet on camera-equipped smart glasses, ordering the immediate halt in sales of Meta glasses.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/dutch-court-bans-sale-of-meta-glasses/107536098"/>
+    <summary>A Dutch court has passed one of the world's most far-reaching restrictions yet on camera-equipped smart glasses, ordering the immediate halt in sales of Meta glasses.</summary>
+    <category term="Science and Technology"/>
+    <published>2026-12-24T12:59:33+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/kayaker-found-dead-on-central-coast/107536100</id>
+    <title>Man killed and daughter rescued after kayak flips on Central Coast</title>
+    <updated>2026-12-24T12:48:20+00:00</updated>
+    <content type="html"><![CDATA[<p>A 35-year-old man has died after being caught in difficult weather while kayaking with his daughter on Christmas Eve.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/kayaker-found-dead-on-central-coast/107536100"/>
+    <summary>A 35-year-old man has died after being caught in difficult weather while kayaking with his daughter on Christmas Eve.</summary>
+    <category term="Marine Incidents"/>
+    <category term="Accidents and Emergency Incidents"/>
+    <category term="Storms"/>
+    <published>2026-12-24T12:48:20+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-24/funeral-mourners-killed-in-suicide-bombing-in-pakistan/107536022</id>
     <title>Suicide bomber kills at least 27, injures dozens at Pakistan funeral</title>
@@ -353,36 +377,5 @@
     <category term="Cyber Security"/>
     <category term="Universities"/>
     <published>2026-12-24T02:03:17+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/us-says-china-trade-truce-extended-for-six-months/107534346</id>
-    <title>US says trade truce with China extended, but Beijing is silent</title>
-    <updated>2026-12-24T01:50:10+00:00</updated>
-    <author>
-      <name>Jason Fang</name>
-    </author>
-    <content type="html"><![CDATA[<p>The apparent agreement comes about a week after Donald Trump and Xi Jinping met on the sidelines of the G20 summit in Miami.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/us-says-china-trade-truce-extended-for-six-months/107534346"/>
-    <summary>The apparent agreement comes about a week after Donald Trump and Xi Jinping met on the sidelines of the G20 summit in Miami.</summary>
-    <category term="Trade Agreements"/>
-    <category term="Tariffs"/>
-    <published>2026-12-24T01:50:10+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/rain-tops-christmas-wish-list-pilbara-cattle-statiom/107527858</id>
-    <title>Unconventional request tops Christmas list for station kids</title>
-    <updated>2026-12-24T01:44:42+00:00</updated>
-    <author>
-      <name>Nikki Bailey</name>
-    </author>
-    <content type="html"><![CDATA[<p>While children across Australia wake up to toys this Christmas, three sisters from a cattle station in WA's remote Pilbara have given Santa the tough ask of bringing them some rain.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/rain-tops-christmas-wish-list-pilbara-cattle-statiom/107527858"/>
-    <summary>While children across Australia wake up to toys this Christmas, three sisters from a cattle station in WA's remote Pilbara have given Santa the tough ask of bringing them some rain.</summary>
-    <category term="Christmas"/>
-    <category term="Rural and Remote Communities"/>
-    <category term="Human Interest"/>
-    <published>2026-12-24T01:44:42+00:00</published>
   </entry>
 </feed>

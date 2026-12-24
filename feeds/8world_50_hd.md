@@ -1,3 +1,125 @@
+### 否认加入其他政党 佐哈利：愿留任不等于背弃巫统
+
+*2026-12-24 21:16｜8world*
+
+摘要：巫统副主席佐哈利说，愿继续担任投资、贸易及工业部长，是遵从国家元首劝谕，并非背弃巫统。
+
+佐哈利称已于22日辞去部长职务，较早前表态留任是为回应国家元首要求部长继续履职、维持政府稳定。
+
+他否认加入其他政党，并表示若巫统召开紧急会议，愿出席说明立场。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_212110.png%3Fitok%3DEBLXGYAi&q=75"></div>
+
+马国投资、贸易及工业部长兼巫统副主席佐哈利表明，将继续履行职务，直到本届政府任期届满。（图：马新社）
+
+马来西亚巫统副主席佐哈利表示，他愿意继续担任投资、贸易及工业部长，是为了遵从国家元首苏丹依布拉欣的劝谕，并不意味着他背弃巫统。他也否认加入其他政党。
+
+马国网络媒体MalaysiaGazette报道，巫统大港区部主席嘉马尤诺斯早前质疑，佐哈利为何在国家元首作出劝谕后，表明愿意继续履行部长职务。
+
+佐哈利今天（24日）通过私人讯息回应时解释，他已于本月22日辞去部长职务，在团结政府中的任职已告一段落。
+
+他较早前发表文告，是为了回应国家元首要求全体部长及副部长继续履行职责，以维持联邦政府行政稳定及正常运作的劝谕。
+
+佐哈利表示，如果巫统召开紧急会议，他愿意出席并说明自己的立场。
+
+他也质疑，为何国家元首作出劝谕后，至今没有其他巫统领袖作出回应。
+
+他说：“我是巫统的坚定支持者，我知道自己在做什么。”
+
+佐哈利早前发文告 表明，将继续履行职务，直到本届政府任期届满。
+
+他也是国阵日前宣布撤回对首相安华领导的联合政府的支持后，首位公开表态将遵从国家元首谕令、继续留任的巫统部长。
+
+標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、佐哈利、巫统
+
+
+---
+### 女子性感夜行猛赞狮城安全 网民劝：别要自找麻烦
+
+*2026-12-23 23:55｜8world*
+
+摘要：一名女子分享凌晨1点独自走路回家的视频，感慨新加坡人往往将良好的治安视为理所当然，引起网民热议。
+
+女子受访时表示，自己并非忽视本地发生的罪案，而是希望让海外粉丝了解新加坡整体良好的治安，并表达对在本地生活的感激之情。
+
+有网民提醒，即使新加坡治安良好，也不应掉以轻心。女子坦言，部分涉及种族歧视的留言令她感到失望，但外国网民对她安全的关心则让她感到暖心。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fimage_title_5.jpg%3Fitok%3DvK4WJkls&q=75"></div>
+
+一名女子拍下自己凌晨独自走路回家的视频。(视频截图：IG/@clairejia23)
+
+一名穿着性感的女子拍下自己凌晨独行的视频，盛赞新加坡很安全，引起不少人讨论。有网民说，新加坡犯罪率虽低，但不意味着没有人犯罪，并劝她别等到出事才后悔。
+
+网民Claire星期一（21日）在Instagram上传视频，画面显示，她身穿吊带上衣和短裙，脚踩高跟鞋，独自走在街头。
+
+她向镜头展示自己的穿着，并指出当时已是凌晨1点，街上一个人也没有，但她仍能安心地独自走路回家。
+
+她在贴文中感慨，新加坡人爱抱怨自己的国家，却往往将许多事情视为理所当然，而深夜能够独自走路回家就是其中之一。
+
+“我穿着任何一双高跟鞋都能跑步，包括脚上这双六英寸（约15厘米）高的高跟鞋。不过，我从来没有需要这么做，对此我心存感激。”
+
+有关视频引起了网民的讨论，不少网民劝她小心为上。
+
+“贤人有云，不要去敲麻烦之门，说不定会有人应门的”“新加坡犯罪率低，但不代表没有犯罪，在错的时间和错的地点，可能就会出事”“试试去搭地铁，可能会被安娣骂！”
+
+Claire接受《8视界新闻网》访问时透露，当晚她看完韩国男团BTS的演唱会后，独自走路回家。
+
+她当时突然意识到，自己能够穿着喜欢的服装，一边使用手机，一边悠闲地走路回家，是多么幸运，而在许多国家，不少女性或许无法这么做。
+
+“我想，很多人以为我在忽视新加坡发生的罪案，但我只是想让海外粉丝知道，新加坡整体而言有多安全。”
+
+对于网民的反应，Claire表示，一些本地网民似乎更倾向于挑剔她的言论，或试图反驳她对新加坡治安的看法。
+
+这也呼应了她在贴文中提到的现象，“新加坡人太爱抱怨，却往往忽略了值得感恩的事物。”
+
+她也说，自己原本无意引发讨论，只是想表达对在新加坡生活的感激之情。
+
+標籤：穿着、社会治安、security
+
+
+---
+### 巴基斯坦西北部葬礼发生自杀式炸弹袭击 至少27死37伤
+
+*2026-12-24 20:47｜8world*
+
+摘要：巴基斯坦开伯尔-普什图省一场葬礼发生自杀式炸弹袭击，至少27人死亡、37人受伤。
+
+葬礼为一名地方和平委员会成员举行；他和警卫23日晚遭枪手打死。
+
+内政部长谴责袭击；巴基斯坦塔利班否认涉案，当局10月已宣布该省进入紧急状态。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_204707.png%3Fitok%3Dr3w9lpwX&q=75"></div>
+
+巴基斯坦西北部开伯尔-普什图省的一场葬礼发生自杀式炸弹袭击。（图：美联社）
+
+巴基斯坦西北部开伯尔-普什图省的一场葬礼发生自杀式炸弹袭击，造成至少27人死亡、另外37人受伤。
+
+《法新社》报道，事发地点位于巴基斯坦和阿富汗的边界地区。
+
+当地警方说，这场葬礼是为一名地方和平委员会成员举行的。
+
+这个委员会负责同当地武装组织进行谈判。枪手在昨天（23日）晚上，开枪打死委员会的一名成员和他的警卫。
+
+巴基斯坦内政部长谴责这起袭击事件。巴基斯坦塔利班则发表声明，否认涉及这起袭击。
+
+巴基斯坦当局今年10月宣布开伯尔-普什图省进入紧急状态，理由是省政府未能有效应对日益严重的武装活动。
+
+標籤：自杀式炸弹袭击、suicide bomb、葬礼、funeral
+
+
+---
 ### 轰扎希将私利凌驾党利益 巫统前高层：为灭蚊竟烧蚊帐
 
 *2026-12-24 19:33｜8world*
@@ -12,7 +134,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/11/23/314390301_662098438620741_8428399780478255088_n.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F11%2F23%2F314390301_662098438620741_8428399780478255088_n.jpg%3Fitok%3DWI0Vd-_1&q=75"></div>
 
 阿末扎希。（图：Facebook/Ahmad Zahid）
 
@@ -22,7 +144,7 @@
 
 他表示，巫统自2018年失去执政权后，阿末扎希便常以相同论点，反对巫统成为反对党，所以巫统在野仅22个月，便在“希盟1.0”政府倒台后，选择加入前首相慕尤丁领导的政府，重返执政阵营。2022年，巫统也以同样的理由，加入团结政府。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_193721.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_193721.png%3Fitok%3Dx0qpfV80&q=75"></div>
 
 马来西亚巫统前最高理事弗亚查卡希。（图：中国报）
 
@@ -52,7 +174,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/img_8711_still.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fimg_8711_still.jpg%3Fitok%3DBePvzM2J&q=75"></div>
 
 中央快速公路（CTE）巴士连撞多车事件。(图：CNA/Alyssa Tan))
 
@@ -96,7 +218,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/09/08/capture_4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2022%2F09%2F08%2Fcapture_4.jpg%3Fitok%3DpbysVFr2&q=75"></div>
 
 鉴于当前网络安全威胁加剧，怡丰城（VivoCity）主动暂停会员奖励应用程序VivoRewards及相关服务，以进行独立的网络安全评估。（图：谷歌街景）
 
@@ -120,7 +242,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/cover_for_article_2.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fcover_for_article_2.png%3Fitok%3D2vcPjI4S&q=75"></div>
 
 首相安华与巫统主席阿末扎希的长女先后在社交媒体分享生活动态。（图：Facebook/Nurulhidayah Ahmad Zahid Official 、安华）
 
@@ -158,7 +280,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_155913.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_155913.png%3Fitok%3DQkKWnW2G&q=75"></div>
 
 失主将手机遗留在厕所内。（图：iStock）
 
@@ -206,7 +328,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/shangri_la_2015.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fshangri_la_2015.png%3Fitok%3D1HImyYN3&q=75"></div>
 
 2015年5月31日，警方拖走涉及香格里拉酒店附近枪击事件的轿车。（档案照片：CNA/Ernest Chua）
 
@@ -310,7 +432,7 @@ Prakash Mathivanan后来因多项罪行被判坐牢。
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_180144.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_180144.png%3Fitok%3DJF_1c2nV&q=75"></div>
 
 新柔地铁。（图：CNA/Zamzahuri Abas）
 
@@ -334,36 +456,6 @@ Prakash Mathivanan后来因多项罪行被判坐牢。
 
 
 ---
-### 欧洲五国与欧盟呼吁俄乌延长圣诞停火至明年1月8日
-
-*2026-12-24 17:51｜8world*
-
-摘要：欧洲5国和欧盟呼吁俄罗斯与乌克兰把圣诞节停火延长至明年1月8日。
-
-联合声明要求俄乌从平安夜起，在陆地、空中和海上实施全面、持续停火，并称可进一步延长。
-
-俄乌较早前同意年底和新年期间实施3轮各48小时停火，首轮已生效。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_175154.png?w=1200&ssl=1&quality=75"></div>
-
-俄罗斯和乌克兰战争导致民宅受损。（图：路透社）
-
-欧洲五个国家和欧洲联盟发表联合声明，呼吁俄罗斯和乌克兰将圣诞节停火延长到明年1月8日。
-
-《法新社》报道，法国、意大利、德国、波兰和英国的领导人，以及欧盟高层官员今天（24日）在联合声明中表示，这是结束持续近五年战争的一个独特契机。
-
-他们呼吁俄乌双方从平安夜起到明年1月8日，在陆地、空中和海上实施全面、持续的停火，并表示停火期限可进一步延长。
-
-较早前 ，俄乌双方同意，在年底和新年期间实施三轮为期48小时的停火，首轮停火已正式生效。
-
-標籤：乌克兰危机、俄罗斯、乌克兰、Russia、Ukraine
-
-
----
 ### 圣诞食品订单增加 有业者送货量达平时三倍
 
 *2026-12-24 15:31｜曾琬瑜*
@@ -378,59 +470,31 @@ Prakash Mathivanan后来因多项罪行被判坐牢。
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/image_-_2026-12-24t153646.497.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fimage_-_2026-12-24t153646.497.jpeg%3Fitok%3Du7tnbAaB&q=75"></div>
 
 位于如切一带的肉类专卖店Butcher Box今年的圣诞预购订单比去年增加约两成，送货上门的订单则增加约三成。（图：曾琬瑜）
 
 今天是平安夜，不少消费者赶在最后一分钟采购节庆食品，本地业者也迎来订单和送货高峰。有肉类专卖店今天的送货量是平时的三倍，圣诞节前连续三天的配送时段也全部订满。业者纷纷增派人手、加紧备货，以应付节庆需求。 位于如切一带的肉类专卖店Butcher Box今年的圣诞预购订单比去年增加约两成，送货上门的订单则增加约三成。 其中，包含鸡肉、猪肉和火腿等的家庭配套最受欢迎，火鸡和培根卷香肠也是热销商品。 Butcher Box老板肖恩接受《8视界新闻网》访问时指出，圣诞节前最后三天的采购需求尤其旺盛。 店家平时有四辆送货车，为应付激增的订单，业者除了租用额外车辆、聘请司机，也外包部分送货服务。 由于本月22日到24日的送货档期已额满，店家早在21日就停止接受这三天的网上送货订单。不过，错过预订期限的顾客仍可到门市选购。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/image_-_2026-12-24t153131.823_0.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>肉类专卖店Butcher Box今天早上9点一开门就门庭若市。（图：曾琬瑜）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fimage_-_2026-12-24t153131.823_0.jpeg%3Fitok%3DD4Qdy9aQ&q=75"></div><p align="center"><em>肉类专卖店Butcher Box今天早上9点一开门就门庭若市。（图：曾琬瑜）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/image_-_2026-12-24t153117.442.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Butcher Box老板肖恩。（图：曾琬瑜）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fimage_-_2026-12-24t153117.442.jpeg%3Fitok%3DaIJZ5gvb&q=75"></div><p align="center"><em>Butcher Box老板肖恩。（图：曾琬瑜）</em></p>
 
 为了应付节庆需求，业者今年额外聘请了六名临时员工，也从其他部门调派人手，协助处理订单和招呼顾客。 肖恩说：“负责送货上门和批发业务的员工今天都到门市帮忙，就连市场营销经理也加入行列，大家都动员起来了。” 门市平时有六名员工，今天则增加到十人。 肖恩指出，除了前来领取预购食品的顾客，也有不少人临时上门购买火鸡、火腿和意式烤猪肉。为此，店家也提前准备已解冻和腌制好的火鸡，满足临时上门顾客的需求。 店内部分商品也已售罄，其中用于涂抹火腿的酱料昨天（23日）下午2点左右就已卖完。
 
 肖恩也观察到，随着生活成本上涨，今年有更多消费者在采购节庆食品时精打细算，根据聚餐人数决定购买的分量。 “以往顾客会直接购买大只的火鸡和大份的火腿，剩下的食物之后再处理。现在他们会告诉我们有多少人用餐，再询问需要购买多少肉类。” 为此，店家也为顾客提供选购指南，并培训员工协助顾客购买合适的分量。 有受访公众表示，自己选择提前预订火鸡，以免商品售罄。也有公众表示，有时难以事先估算所需的食物分量，因此会在临时有需要时，到住家附近的店铺采购。 另有公众则认为，当天到店选购的商品选择比较多，因此习惯在最后一分钟采购。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/image_-_2026-12-24t153128.903.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>糕点店Dona Manis今年提早开放圣诞糕点预购，需求比去年增加约5%。（图：曾琬瑜）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fimage_-_2026-12-24t153128.903.jpeg%3Fitok%3DTUxapehm&q=75"></div><p align="center"><em>糕点店Dona Manis今年提早开放圣诞糕点预购，需求比去年增加约5%。（图：曾琬瑜）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/image_-_2026-12-24t153124.449.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fimage_-_2026-12-24t153124.449.jpeg%3Fitok%3DYOd155He&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/image_-_2026-12-24t153135.543.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fimage_-_2026-12-24t153135.543.jpeg%3Fitok%3D4olK8he0&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/image_-_2026-12-24t153120.799.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fimage_-_2026-12-24t153120.799.jpeg%3Fitok%3DDnOuDV1l&q=75"></div>
 
 糕点业者同样接到不少临时订单。糕点店Dona Manis今年提早开放圣诞糕点预购，需求比去年增加约5%。 糕点店老板沈斐琳透露，店家在售出超过1000个姜饼人后，原本计划停止制作。不过，上星期四（17日）又陆续接到个人和企业顾客的询问，要订购约600个姜饼人。 为了满足顾客的需求，店家最终决定额外制作800个姜饼人，除了应付临时订单，也让上门的顾客有货可买。 沈斐琳说，店家今年除了增聘兼职员工，也延长现有员工的工作时间，并灵活调配人手。 “我们主要还是依靠现有的人手，延长工作时间。员工也必须身兼数职，平时负责前台工作的员工，现在也得学习如何到厨房帮忙，以完成订单。” 店家今年也接到不少网上订单，部分送货工作由店家自行负责，就连沈斐琳也亲自参与送货。 对于消费习惯，沈斐琳指出，部分企业顾客今年倾向购买较小份的糕点，不过个人顾客的消费习惯没有明显改变。 随着圣诞销售档期接近尾声，店家也将着手制作农历新年糕点，为下一波节庆需求做准备。
 
 標籤：christmas、圣诞节、圣诞夜、圣诞食品、Christmas food、turkey、火腿、pastry
-
-
----
-### 乌克兰提议延长圣诞节停火至明年1月8日
-
-*2026-12-24 16:42｜8world*
-
-乌克兰提议将原定48小时的圣诞节停火延长到明年1月8日，让停火持续两个星期。乌克兰总统泽连斯基在X社交平台发文说，乌克兰希望从圣诞节起持续停火，直到明年1月的东正教圣诞节。他也表示，最理想的情况是停火结束后，不再恢复战争。根据安排，俄乌双方将在元旦期间实施第二轮短暂停火，并在东正教圣诞节期间实施第三轮为期48小时的停火。
-
-摘要：乌克兰提议把原定48小时的圣诞节停火延长至明年1月8日，持续两个星期。
-
-泽连斯基表示，希望停火从圣诞节延续到明年1月的东正教圣诞节。
-
-俄乌按安排还将在元旦和东正教圣诞节期间实施短暂停火。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-乌克兰提议将原定48小时的圣诞节停火延长到明年1月8日，让停火持续两个星期。
-
-乌克兰总统泽连斯基在X社交平台发文说，乌克兰希望从圣诞节起持续停火，直到明年1月的东正教圣诞节。
-
-他也表示，最理想的情况是停火结束后，不再恢复战争。
-
-根据安排，俄乌双方将在元旦期间实施第二轮短暂停火，并在东正教圣诞节期间实施第三轮为期48小时的停火。
-
-標籤：乌克兰危机、俄罗斯、乌克兰、Russia、Ukraine
 
 
 ---
@@ -448,7 +512,7 @@ Prakash Mathivanan后来因多项罪行被判坐牢。
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/img_8711_still.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fimg_8711_still.jpg%3Fitok%3DBePvzM2J&q=75"></div>
 
 中央快速公路（CTE）巴士连撞多车事件。(图：CNA/Alyssa Tan))
 
@@ -464,7 +528,7 @@ Prakash Mathivanan后来因多项罪行被判坐牢。
 
 警方透露，初步调查显示，男子有精神疾病病史，事发时精神状态出现异常。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/map.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：新加坡警察部队）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fmap.png%3Fitok%3Df6YJr4HR&q=75"></div><p align="center"><em>（图：新加坡警察部队）</em></p>
 
 交警接获通报后展开追截行动，在晚上7点08分左右，沿着泛岛快速公路（PIE）朝樟宜方向、在巴耶利峇路出口附近，开始尾随巴士。
 
@@ -706,34 +770,6 @@ Prakash Mathivanan后来因多项罪行被判坐牢。
 
 
 ---
-### 武吉班让邻里警岗翻新后 下星期一重开
-
-*2026-12-24 12:38｜8world*
-
-摘要：经过重新设计的武吉班让邻里警岗将在下个星期一（28日）重开，为居民提供24小时警务服务。
-
-位于实加路1号的邻里警岗设有自助服务站，公众可按照系统指示，逐步完成网上报案程序。
-
-警岗也设有失物投递箱，方便公众登记和交还拾获的物品，警方已在多个邻里警岗设置这类投递箱。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fspf_police_logo.jpeg%3Fitok%3DmNG8XMjq&q=75"></div>
-
-经过重新设计的武吉班让邻里警岗（Neighbourhood Police Post，简称NPP）将在下个星期一（28日）重开。
-
-警方今天（24日）在Facebook发文表示，位于实加路（Segar Road）1号的武吉班让邻里警岗，设有自助服务站和失物投递箱，为居民提供24小时警务服务。
-
-公众可通过自助服务站进行网上报案。系统将提供指示，引导公众逐步完成报案程序。
-
-失物投递箱则方便公众登记和交还拾获的物品。警方也已在多个邻里警岗设置这类失物投递箱。
-
-標籤：新加坡警察部队、SPF、警岗、邻里警岗
-
-
----
 ### 疑机舱内锂电池设备冒烟 印尼客机起飞18分钟后折返
 
 *2026-12-24 16:12｜8world*
@@ -748,7 +784,7 @@ Prakash Mathivanan后来因多项罪行被判坐牢。
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/cover_for_article.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fcover_for_article.png%3Fitok%3D7DmFru5u&q=75"></div>
 
 佩利塔航空（Pelita Air）一趟飞往雅加达的航班，在起飞后不久因机舱内冒烟而折返机场。（视频截图：Threads/@dxxflwer666）
 
@@ -856,7 +892,7 @@ Prakash Mathivanan后来因多项罪行被判坐牢。
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/istock-1371763060.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fistock-1371763060.jpg%3Fitok%3DH3KfXn9T&q=75"></div>
 
 谷歌、Meta和TikTok将从明年1月1日起，在四个社媒平台逐步实施年龄验证措施。（图：iStock）
 
@@ -894,7 +930,7 @@ Prakash Mathivanan后来因多项罪行被判坐牢。
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_142757.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_142757.png%3Fitok%3DP9DjKgDE&q=75"></div>
 
 马国投资、贸易及工业部长兼巫统副主席佐哈利表明，将继续履行职务，直到本届政府任期届满。（图：新海峡时报）
 
@@ -922,11 +958,11 @@ Prakash Mathivanan后来因多项罪行被判坐牢。
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/WhatsApp%20Image%202026-12-24%20at%202.05.59%20PM.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2FWhatsApp%2520Image%25202026-12-24%2520at%25202.05.59%2520PM.jpeg%3Fitok%3DhstA50CT&q=75"></div>
 
 马来西亚柔佛州新山杜比街。（图：叶衍娴）
 
-<div align="center"><img src="https://i0.wp.com/www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/e8f12ed4-5e65-4c37-9e86-a8400057488f/f4ffdc03-af18-407b-859a-b52a006fad0f/image.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2Ff4ffdc03-af18-407b-859a-b52a006fad0f%2Fimage.jpg%3Ft%3D1798094851%26size%3DMedium&q=75"></div>
 
 花9新元乘搭新柔地铁（RTS Link）到新山，换取更快捷、舒适的跨境出行体验，新山武吉查卡站附近的商家相信，狮城消费者能接受这个票价。他们对地铁开通后的客流增长仍抱有期待，有店家看好新加坡顾客人数或能增加一至两成。
 
@@ -936,11 +972,11 @@ Prakash Mathivanan后来因多项罪行被判坐牢。
 
 在黄亚福街（Jalan Wong Ah Fook）一带经营冷冻酸奶店的黄志铭，两、三个月前才开店，目前约两至三成顾客是新加坡人。 他透露，当初选择在那里开店，正是看中新柔地铁开通后带来的商机，希望吸引更多新加坡顾客。 黄志铭认为，虽然乘搭新柔地铁比搭巴士贵，但乘客无须在关卡挤巴士，也能避开交通拥堵，因此算是“值得”。若与开车入境的开销相比，9新元的票价也不算太高。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/whatsapp_image_2026-12-24_at_1.45.13_pm_1.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新山黄亚福街。（图：叶衍娴）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fwhatsapp_image_2026-12-24_at_1.45.13_pm_1.jpeg%3Fitok%3DB3UZXwM_&q=75"></div><p align="center"><em>新山黄亚福街。（图：叶衍娴）</em></p>
 
 在陈旭年街（Jalan Tan Hiok Nee）开业约十年的艺术画廊咖啡馆及纪念品店，有一半顾客来自新加坡。 经理王昱丹指出，新柔地铁的票价与她原先预期的相近，考虑到乘搭地铁更加快捷及舒适，相信新加坡消费者能够接受。 “我感觉他们都会定期过来这边，如果有更方便、更舒服的方式，应该不会有太大的影响。” 她也观察到，过去一年来，到店消费的新加坡顾客有所增加。她猜测，这可能与新山老街获得更多宣传，以及附近陆续有新商店进驻有关，让当地成为新加坡游客到新山游玩的景点之一。 为了迎接地铁开通后可能增加的客流量，店家计划丰富商品种类，并推出更多手作体验活动，包括压花、手工制作及绘画课程等。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/canva_70.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>公众走访陈旭年街一带。（图：王靖婕）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fcanva_70.png%3Fitok%3D0MCZJBGi&q=75"></div><p align="center"><em>公众走访陈旭年街一带。（图：王靖婕）</em></p>
 
 新山中华总商会会长赖君杰早前接受《8视界新闻网》访问时指出，新柔地铁票价比坊间预期来得高，每天跨境通勤的越堤族若改搭地铁，每月地铁车资估计将近1000令吉（约311新元）， 可能削弱他们在新山置业及定居的意愿 。 不过，相较于越堤族，偶尔到新山游玩的新加坡民众对票价的接受程度可能较高。 他仍看好新柔地铁为新山旅游、零售、餐饮及夜间经济带来的商机，并呼吁当地商家把握机会，吸引新加坡民众趁周末到新山度假及消费。
 
@@ -962,7 +998,7 @@ Prakash Mathivanan后来因多项罪行被判坐牢。
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/2412zahid.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>阿末扎希。（图：南洋商报）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F2412zahid.jpeg%3Fitok%3DuUwDKlMv&q=75"></div><p align="center"><em>阿末扎希。（图：南洋商报）</em></p>
 
 马来西亚国家元首苏丹依布拉欣谕令所有部长及副部长留任至本届政府任期届满，政治分析认为，这使巫统主席阿末扎希及巫统陷入被动局面，若决定不接受元首的意愿，就必须提出更有说服力的理由，否则可能影响巫统在选民心中的形象，并在来届大选中付出代价。 马国政治评论员蓝志锋接受《8视界新闻网》访问时指出，从星期一（22日）巫统宣布撤回对团结政府的支持至今，政治局势出现波动，令民众对政府稳定及未来发展感到担忧。 他认为，这场政治风波虽然不至于导致团结政府倒台，但各方之间的政治角力及权力争夺，容易让民众产生反感。
 
@@ -994,7 +1030,7 @@ Prakash Mathivanan后来因多项罪行被判坐牢。
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_125735.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_125735.png%3Fitok%3D5j5nRyud&q=75"></div>
 
 巫统最高理事哈斯慕尼（右）取消了今天下午的记者会。（图：星洲日报）
 
@@ -1022,7 +1058,7 @@ Prakash Mathivanan后来因多项罪行被判坐牢。
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_124428.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_124428.png%3Fitok%3DOaKH2VJF&q=75"></div>
 
 马国个人资料保护专员莎丽法。（图：Instagram/jpdpmalaysia）
 
@@ -1042,6 +1078,64 @@ Prakash Mathivanan后来因多项罪行被判坐牢。
 
 
 ---
+### 欧洲五国与欧盟呼吁俄乌延长圣诞停火至明年1月8日
+
+*2026-12-24 17:51｜8world*
+
+摘要：欧洲5国和欧盟呼吁俄罗斯与乌克兰把圣诞节停火延长至明年1月8日。
+
+联合声明要求俄乌从平安夜起，在陆地、空中和海上实施全面、持续停火，并称可进一步延长。
+
+俄乌较早前同意年底和新年期间实施3轮各48小时停火，首轮已生效。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_175154.png%3Fitok%3Dq4mkfWX_&q=75"></div>
+
+俄罗斯和乌克兰战争导致民宅受损。（图：路透社）
+
+欧洲五个国家和欧洲联盟发表联合声明，呼吁俄罗斯和乌克兰将圣诞节停火延长到明年1月8日。
+
+《法新社》报道，法国、意大利、德国、波兰和英国的领导人，以及欧盟高层官员今天（24日）在联合声明中表示，这是结束持续近五年战争的一个独特契机。
+
+他们呼吁俄乌双方从平安夜起到明年1月8日，在陆地、空中和海上实施全面、持续的停火，并表示停火期限可进一步延长。
+
+较早前 ，俄乌双方同意，在年底和新年期间实施三轮为期48小时的停火，首轮停火已正式生效。
+
+標籤：乌克兰危机、俄罗斯、乌克兰、Russia、Ukraine
+
+
+---
+### 乌克兰提议延长圣诞节停火至明年1月8日
+
+*2026-12-24 16:42｜8world*
+
+乌克兰提议将原定48小时的圣诞节停火延长到明年1月8日，让停火持续两个星期。乌克兰总统泽连斯基在X社交平台发文说，乌克兰希望从圣诞节起持续停火，直到明年1月的东正教圣诞节。他也表示，最理想的情况是停火结束后，不再恢复战争。根据安排，俄乌双方将在元旦期间实施第二轮短暂停火，并在东正教圣诞节期间实施第三轮为期48小时的停火。
+
+摘要：乌克兰提议把原定48小时的圣诞节停火延长至明年1月8日，持续两个星期。
+
+泽连斯基表示，希望停火从圣诞节延续到明年1月的东正教圣诞节。
+
+俄乌按安排还将在元旦和东正教圣诞节期间实施短暂停火。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+乌克兰提议将原定48小时的圣诞节停火延长到明年1月8日，让停火持续两个星期。
+
+乌克兰总统泽连斯基在X社交平台发文说，乌克兰希望从圣诞节起持续停火，直到明年1月的东正教圣诞节。
+
+他也表示，最理想的情况是停火结束后，不再恢复战争。
+
+根据安排，俄乌双方将在元旦期间实施第二轮短暂停火，并在东正教圣诞节期间实施第三轮为期48小时的停火。
+
+標籤：乌克兰危机、俄罗斯、乌克兰、Russia、Ukraine
+
+
+---
 ### 巴西里约热内卢发布高温警报 体感温度料超过44摄氏度
 
 *2026-12-24 16:21｜8world*
@@ -1056,7 +1150,7 @@ Prakash Mathivanan后来因多项罪行被判坐牢。
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_162150.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_162150.png%3Fitok%3D4jqBd2R4&q=75"></div>
 
 巴西里约热内卢遭热浪侵袭。（图：路透社）
 
@@ -1122,7 +1216,7 @@ Prakash Mathivanan后来因多项罪行被判坐牢。
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_153311.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>尼泊尔严重洪灾。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_153311.png%3Fitok%3D4jVUUAW5&q=75"></div><p align="center"><em>尼泊尔严重洪灾。（图：路透社）</em></p>
 
 尼泊尔今年8月和中国接壤地区发生严重洪灾，当局再将541名失踪者宣告死亡，使灾难的死亡人数增加到4568人。
 
@@ -1158,7 +1252,7 @@ Prakash Mathivanan后来因多项罪行被判坐牢。
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_150421.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_150421.png%3Fitok%3D3opbYpfQ&q=75"></div>
 
 SK海力士宣布，明年将斥资100亿美元成立人工智能和半导体投资基金。（图：韩联社）
 
@@ -1192,7 +1286,7 @@ SpaceX说美军合约禁止星链用于无人机作战，限速后发现未经�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_123518.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_123518.png%3Fitok%3DMTB0rwZ0&q=75"></div>
 
 SpaceX指乌克兰滥用星链服务进行未经授权的无人机作战。（图：路透社档案照片）
 
@@ -1256,7 +1350,7 @@ SpaceX指出，这些活动很大一部分涉及从零售商店购买的商用�
 
 *2026-12-24 12:01｜林勤易*
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/suffering_yonhap.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国军事体验性质训练营（图：韩联社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fsuffering_yonhap.png%3Fitok%3D3zHqRwdu&q=75"></div><p align="center"><em>韩国军事体验性质训练营（图：韩联社）</em></p>
 
 学校假期原本是孩子放松身心的好时机，不过，有些家长却选择花钱让孩子走出舒适圈。从进山挖土豆、背柴喂猪，到寒冬露营和体验军事训练，亚洲一些家长相信这些活动能帮助孩子培养独立性、自律能力和心理韧性。
 
@@ -1296,7 +1390,7 @@ SpaceX指出，这些活动很大一部分涉及从零售商店购买的商用�
 
 哈佛大学儿童发展中心指出，同样的挑战可能给不同孩子带来不同的压力反应，关键在于孩子如何应对，以及他们在过程中获得多少支持。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/istock-1331799746.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fistock-1331799746.jpg%3Fitok%3DNS8XkQ6N&q=75"></div>
 
 孩子频繁或长期面对严重逆境却缺乏成年人适当的支持，可能对身心发展造成负面影响。（图：iStock）
 
@@ -1356,7 +1450,7 @@ SpaceX指出，这些活动很大一部分涉及从零售商店购买的商用�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/2026-12-01t024714z_1756933990_rc2md5a3g7kn_rtrmadp_3_bangladesh-politics-hasina.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F2026-12-01t024714z_1756933990_rc2md5a3g7kn_rtrmadp_3_bangladesh-politics-hasina.jpg%3Fitok%3DTLhKiJz2&q=75"></div>
 
 流亡印度、被判处死刑的孟加拉前总理哈西娜计划从印度返国。（图：路透社）
 
@@ -1376,38 +1470,6 @@ SpaceX指出，这些活动很大一部分涉及从零售商店购买的商用�
 
 
 ---
-### 防范年末假期网袭 澳洲政府暂时关闭部分网上服务
-
-*2026-12-24 10:50｜8world*
-
-摘要：澳洲近期频遭网络攻击，多个政府部门为防范圣诞和新年假期网袭，暂时关闭部分网上服务。
-
-金融监管机构、就业部、财政部和税务局部分网上服务昨天（23日）傍晚起暂停，预计明年1月4日恢复。
-
-澳洲信号局警告假期人手和监控减少增加风险；政府把网袭激增归咎于人工智能辅助黑客工具。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_105307.png?w=1200&ssl=1&quality=75"></div>
-
-澳洲近来频频遭受网络攻击，政府在年末假期期间暂停部分网上服务。（图：路透社）
-
-澳大利亚近来频频遭受网络攻击，数百万人受到影响，多个政府部门为防范圣诞节和新年假期期间遭到网袭，暂时关闭部分网上服务。
-
-法新社报道，澳洲金融监管机构、就业部、财政部和税务局的部分网上服务从昨天（23日）傍晚起就暂停，预计明年1月4日恢复。
-
-澳洲信号局早前警告，佳节期间人手减少，监控力度减弱，可能导致各机构更容易遭受网络攻击。
-
-其中，澳洲最大连锁超市伍尔沃斯（Woolworths）受影响最严重，自动化配送系统运作严重受阻，波及农民和其他供应商，导致超市在圣诞节前的购物旺季出现货架空置的情况。
-
-澳洲政府把网络攻击事件激增归咎于人工智能辅助的黑客工具。澳洲信号局局长表示，网袭来自身处不同海外地点、资源充足且技术高超的网络罪犯。当局不认为这是蓄意针对澳洲的行动。
-
-標籤：网络攻击、cyberattack、cybersecurity、网上服务、暂停、澳洲
-
-
----
 ### 香港11名民主派串谋颠覆罪成获准上诉 明年4月7日开审
 
 *2026-12-24 16:29｜8world*
@@ -1422,7 +1484,7 @@ SpaceX指出，这些活动很大一部分涉及从零售商店购买的商用�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_162942.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_162942.png%3Fitok%3DPMGBg3WJ&q=75"></div>
 
 被判串谋颠覆国家政权罪名成立的民主派人士。（图：法新社）
 
@@ -1823,39 +1885,3 @@ SpaceX指出，这些活动很大一部分涉及从零售商店购买的商用�
 交易员说，晶片类股上扬带动股市走高，其中，晶片巨头英伟达的股价上扬4.4%。不过，最新的通货膨胀数据进一步强化了市场对联邦储备局明年将进一步收紧货币政策的预期，导致股市走势反复。
 
 標籤：全球股市、华尔街股市、stock market、America wall street stock
-
-
----
-### 标普下调英伟达信用评级 股价收跌4.6%
-
-*2026-12-23 07:35｜8world*
-
-国际信评机构标普全球（S&P Global）下调晶片巨头英伟达的信用评级。标普全球表示，英伟达首席执行官黄仁勋的婚外情丑闻暴露了公司的治理缺失。这起风波也让外界重新关注英伟达先进晶片被走私到中国的问题，并引发对公司高层监督、管理层问责及风险管理方面存在不足的质疑。机构因此将英伟达的长期发行人信用评级从“AA”下调到“AA-”，评级展望为负面。机构指出，负面展望反映了近期的事态发展，如果后续的评估、调查结果或相关揭露的资讯，显示英伟达的声誉及业务前景已受到重大损害，公司便可能面临进一步降级的风险。标普全球是首家下调英伟达信用评级的主要评级机构。机构上个月底曾以英伟达管理层存在“弱点”为由，将公司列入负面信用观察名单。消息公布后，之前已受晶片出口管制法案打击的英伟达股价一度大幅下挫，随后收复部分失地，闭市时下跌4.6%。
-
-摘要：标普全球下调英伟达长期发行人信用评级，从“AA”降至“AA-”，展望为负面。
-
-标普指黄仁勋婚外情丑闻暴露治理缺失，并重新引发外界关注英伟达先进晶片被走私到中国的问题。
-
-标普称若后续调查显示声誉和业务前景受重大损害，英伟达可能再遭降级；消息后股价收跌4.6%。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F07%2F0712nvidia.jpg%3Fitok%3DWeMg-_KU&q=75"></div>
-
-纽约州检察长将对英伟达展开调查。（图：法新社）
-
-国际信评机构标普全球（S&P Global）下调晶片巨头英伟达的信用评级。
-
-标普全球表示，英伟达首席执行官黄仁勋的婚外情丑闻暴露了公司的治理缺失。这起风波也让外界重新关注英伟达先进晶片被走私到中国的问题，并引发对公司高层监督、管理层问责及风险管理方面存在不足的质疑。
-
-机构因此将英伟达的长期发行人信用评级从“AA”下调到“AA-”，评级展望为负面。
-
-机构指出，负面展望反映了近期的事态发展，如果后续的评估、调查结果或相关揭露的资讯，显示英伟达的声誉及业务前景已受到重大损害，公司便可能面临进一步降级的风险。
-
-标普全球是首家下调英伟达信用评级的主要评级机构。机构上个月底曾以英伟达管理层存在“弱点”为由，将公司列入负面信用观察名单。
-
-消息公布后，之前已受晶片出口管制法案打击的英伟达股价一度大幅下挫，随后收复部分失地，闭市时下跌4.6%。
-
-標籤：黄仁勋、Jensen Huang、英伟达、NVIDIA、S&P Global、标普全球、信用评级

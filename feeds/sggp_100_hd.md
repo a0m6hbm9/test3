@@ -62,6 +62,42 @@
 
 
 ---
+### 国会主席陈青敏会见越南驻外大使和代表机构负责人
+
+*2026-12-24 19:55*
+
+据越通社报道，12月24日下午，国会主席陈青敏在国会大厦会见了越南驻外大使和代表机构负责人。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_24/potal-chu-tich-quoc-hoi-tran-thanh-man-gap-mat-dai-su-truong-cac-co-quan-dai-dien-viet-nam-o-nuoc-ngoai-1097.jpg?w=1200&ssl=1&quality=75"></div>
+
+陈青敏主席强调，越南的国际地位和威望达到前所未有的高度。过去一年，越南高层外交活动频繁，多国国家元首和领导人相继访越，越南党和国家领导人也积极开展对外交往。越南与各国伙伴的关系不断拓展、深化，合作质量持续提升。
+
+陈青敏主席表示，2026年，越南在促进经济增长、保持宏观经济稳定、控制通货膨胀、保障民生以及维护国防安全等方面取得重要成果，对外工作和国际一体化也取得突出成就。
+
+仅在2026年，国会就通过了62项法律和64项《决议》，及时破解体制机制障碍。针对外交领域，国会修订补充了《国际条约法》、《越南驻外代表机构法》和《国际协议法》，并颁布了2025年第十五届国会关于提高国际融入工作效率的特殊机制与政策决议的第250号《决议》。
+
+陈青敏主席强调，2027年是实施2026—2030年五年社经发展规划、实现两位数增长目标的第二年，也是越南承办亚太经合组织（APEC）领导人会议之年。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_24/potal-chu-tich-quoc-hoi-tran-thanh-man-gap-mat-dai-su-truong-cac-co-quan-dai-dien-viet-nam-o-nuoc-ngoai-1-8148.jpg?w=1200&ssl=1&quality=75"></div>
+
+国会主席陈青敏会见越南驻外大使和代表机构负责人。图自越通社
+
+陈青敏主席希望越南驻外大使和各代表机构负责人在今后一段时间重点落实好以下四项任务：
+
+一是坚持外交服务国家发展大局，切实服务社经发展，助力维护国防安全，巩固和增进越南与各国之间的政治互信。
+
+二是做好侨务工作，关心海外越南人的精神文化生活，重视越南语教学，保护和弘扬海外越南人社群的民族文化特色。
+
+三是继续加强议会外交，提升议会外交工作水平，推动越南国会与各国议会的合作关系发展，并积极研究在适当地点增设驻外代表机构。
+
+四是不断提升越南的国际威望，加强与驻在国政府的关系，巩固合作基础，使各驻外代表机构真正发挥桥梁作用，为越南高层领导人互访和工作访问做好组织协调与服务保障。
+
+此前，外交部常务副部长阮明羽在向陈青敏主席汇报工作时指出，议会外交是越南外交工作的重要支柱，能够充分发挥国会在政策制定以及推动落实国际承诺和协议方面的独特作用。第十六届国会越南友好议员小组的组建和完善，为各驻外代表机构拓展对外交往、加强与驻在国立法机构的合作创造了有利条件。
+
+標籤：越南、陈青敏、外交部、常务副部长、阮明羽、第十六届国会越南友好议员小组、2027年亚太经合组织（APEC）领导人会议、国会主席、越南驻外大使和代表机构负责人
+
+
+---
 ### 胡志明市祖国阵线及各团体党部正式更名
 
 *2026-12-24 17:16｜泰芳、秋怀*
@@ -198,44 +234,6 @@
 
 
 ---
-### 2026年圣诞节：弘扬人文价值 巩固全民大团结
-
-*2026-12-24 12:00*
-
-据越通社报道，2026年圣诞节在全国按照党“十四大”决议精神，努力落实国家发展目标的氛围中到来。圣诞节不仅是天主教徒和新教徒的重要节日，也是广泛弘扬爱、仁爱、分享和社区责任等价值观的重要契机，从而发挥全民大团结的力量。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9611-7336-6462.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡志明市新定坊新定教堂在2026年圣诞节期间灯火辉煌，吸引了众多民众前来参观拍照。图：越通社</em></p>
-
-在各教区、教会团体，博爱精神通过探访慰问、向贫困群众赠送礼物、帮助处境困难的儿童、照顾孤寡老人和社会弱势群体等活动得到体现。许多活动由宗教组织、政府、祖国阵线和地方群众团体协同举办，旨在不分宗教地关心和改善民众生活。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9612-8259-6671.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Xa_hoi</em></p>
-
-近日，从中心街道到教堂区域，红色和绿色装饰、闪烁的灯光以及绚丽的圣诞树，共同营造出年末特有的节日面貌。圣诞节不仅是庆祝宗教节日的时机，还成为游玩、相聚和联结社区的空间。图为：河内太阳幼儿园的小朋友们兴致勃勃地观察、探索涵龙教堂院内的动物和活动空间。图： 越通社
-
-根据越南天主教团结委员会2026年工作总结报告，一些地方天主教徒用于慈善和社会保障活动的资源投入达到可观规模：同奈市筹集资金超过2740亿元，芹苴市超过229亿元，金瓯省超过148亿元，安江省超过142亿元，同塔省超过134亿元。
-
-对于天主教徒而言，与民族同行的精神体现在越南主教团1980年《牧函》中提出的方针：“在民族大家庭中践行福音，为同胞的幸福服务”。多年来，这一精神不断通过社会生活中的切实行动得到具体体现，从参加爱国竞赛运动、建设新农村，到关爱贫困群众、保护环境和开展社会保障活动。
-
-保障信仰和宗教自由权利——社会共识的基础
-
-信仰和宗教自由权利已被写入2013年《宪法》第24条。该条款明确规定，人人享有信仰和宗教自由，有权信仰或不信仰任何宗教；各宗教在法律面前一律平等；国家尊重并保护信仰和宗教自由权利。
-
-值2026年圣诞节之际，民族与宗教部向各省、市人委会发出文件，就宗教活动的管理和组织工作作出指导，要求为基督教信众创造便利条件，及时解决其正当宗教活动需求。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9613-1560-2412.jpeg?w=1200&ssl=1&quality=75"></div>
-
-胡志明市多条街道、商业中心和教堂的2026年圣诞节气氛变得热闹非凡。各建筑装点得光彩夺目，闪烁的灯光和圣诞景观吸引了众多民众和游客。图：越通社
-
-值得注意的是，今年圣诞季正值国会第07号《信仰与宗教法》及其实施指导法令即将于2027年1月1日生效之际。
-
-越南党和国家对天主教徒、新教徒的关怀，也体现在2026年圣诞节期间中央和地方领导开展的走访慰问和节日祝贺活动中。12月21日，党中央政治局委员、政府副总理、国防部长潘文江大将受党和国家领导人委托，率领工作代表团前往河内总教区总主教和越南北部福音教会致以圣诞节和2027年新年祝福。此前，12月20日，越南国会常务副主席杜文战率领党和国家以及越南祖国阵线委员会代表团走访慰问胡志明市总教区总主教。
-
-2026年圣诞季不仅为天主教徒和新教徒带来欢乐与温暖，也传递了关于爱、包容和社区责任的人文信息。在实现国家繁荣幸福发展愿景的征程中，社会各阶层人民不分宗教和信仰，携手同行、共同努力，将继续成为越南在新的发展时代稳步前行的重要力量。
-
-標籤：圣诞节、人文价值、全民团结、宗教自由、天主教、新教、慈善活动、社会保障、越南主教团、祖国阵线
-
-
----
 ### 胡志明市统一潮剧团鸣谢启事
 
 *2026-12-24 17:38*
@@ -256,15 +254,49 @@
 
 
 ---
+### 金瓯省投资逾2万亿元建设风力发电厂项目
+
+*2026-12-24 20:12*
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_24/potal-ca-mau-khoi-dong-du-an-nha-may-dien-gio-an-dong-1-hon-2000-ty-dong-9243628-4908.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>风力发电厂项目启动仪式现场。图自越通社</em></p>
+
+据越通社报道，12月24日，安东可再生能源投资股份公司与金瓯省人委会在潘玉显乡联合举行安东1号风力发电厂项目启动仪式。
+
+该项目于2021年11月23日获省人委会批准投资主张，设计装机容量为50兆瓦，总投资超过2万亿元。项目包括8台海上风力发电机组，单机容量为6.25兆瓦以及海底电缆系统、变电站和110千伏并网输电线路。
+
+安东可再生能源投资股份公司总经理范明成表示，投资方力争在2027年第一季度完成可行性研究报告的评审与批准；2027年第二季度开展征地拆迁、土地及海域使用权划拨、资金落实、承包商遴选等手续并正式开工建设。该项目预计于2028年第一季度投入商业运营。
+
+电厂投运后，预计年发电量约1.344亿千瓦时，可为国家电网补充清洁电力，增加地方财政收入，并为当地创造就业机会。目前，投资方正集中投入资金、人力和设备，全力推进项目建设，确保按计划完成。
+
+金瓯省人委会副主席黄志愿表示，合并后，该省在发展近海及海上风电方面拥有了更大的空间与潜力。凭借超过310公里的海岸线以及约12万平方公里的海域面积，金瓯省具备发展可再生能源尤其是风电的优越条件。
+
+据金瓯省工商厅消息，到2030年，该省预计还将新增34个风电项目投入运营，总装机容量达2309兆瓦。仅2026年，该省已开工和奠基10个项目，总装机容量694兆瓦。该厅目前正加快完善投资主张审批和投资者遴选程序，同时密切跟踪已确定投资方项目的审批材料、场地准备、施工建设、并网及运营进度，并全面排查海上风电的发展条件。
+
+標籤：金瓯省、风力发电厂、安东可再生能源投资股份公司、安东1号风力发电厂、潘玉显乡、金瓯省工贸厅、西贡解放日报
+
+
+---
+### 巴基斯坦西北部一村庄发生爆炸 至少10人死亡
+
+*2026-12-24 19:40*
+
+据中新网援引综合外媒报道，当地时间12月24日，巴基斯坦西北部一村庄发生爆炸，造成至少10人死亡、多人受伤。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_20/metfone-2405-6647.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
+
+標籤：枪击、爆炸袭击、巴基斯坦、开伯尔-普什图省。、葬礼
+
+
+---
 ### 南部12月27日清晨或迎微凉天气 胡志明市气温降至23摄氏度
 
-*2026-12-24 19:20｜福厚*
+*2026-12-24 19:20｜更新：2026-12-24 20:11｜福厚*
 
 气象部门预测，圣诞节过后，随着冷空气向南扩散，南部居民可能在12月27日清晨感受到微凉天气。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_24/2aoborlji8jtlfuajehjlfqngnpw37zracqcwpyu-5627jpg-1484.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡志明市民清晨穿着保暖衣物。图：黄朝</em></p>
-
 12月24日下午，南部气象水文台预测，周末（12月25日至27日）南部地区天气将出现一些变化，12月25日和26日可能出现反季节雷阵雨。12月26日夜间至27日清晨，冷空气向南部地区扩散，可能导致当地气温下降。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_24/2aoborlji8jtlfuajehjlfqngnpw37zracqcwpyu-5627jpg-1484.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡志明市民清晨穿着保暖衣物。图：黄朝</em></p>
 
 在扩散至南部地区之前，冷空气将从12月24日夜间起影响越南北部天气，自12月25日起使北部各省市出现严寒天气。
 
@@ -374,32 +406,6 @@
 
 
 ---
-### 中文招聘需求飙升，薪资高出10%至40%
-
-*2026-12-24 16:49｜红昭*
-
-根据招聘平台JobOKO发布的《2026—2027年薪资与招聘市场报告》，2026年懂中文、日语和韩语的人员招聘需求均大幅增长，同比分别增长超过20%、23%和17%。其中，中文岗位在招聘规模上居于首位。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_24/kysu-262-8257jpg-6953.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡志明市技术工艺大学机械系师生。图：光辉</em></p>
-
-需求增长的部分动力来自外商扩大投资，尤其是在北部工业中心，如北宁、海防和太原等地。
-
-在北宁省，根据该省就业服务中心的统计，2026年前三个月，企业须招聘的近6万名劳动者中，约有1万个岗位要求具备外语能力，占17%，且以中文为主。这些岗位大多涉及工厂运营以及与企业负责人直接沟通。然而，由于多家工厂同时有招聘需求，劳动力供给难以满足用工要求。
-
-在生产、技术和商业领域，要求具备中文能力的岗位薪资比不要求外语的同等岗位高出10%至40%。
-
-收入差距在职场新人群体中尤为明显。在相同职务和工作年限下，要求具备中文能力的岗位，在经验不满一年群体中的薪资高出23%，在拥有1至3年经验群体中的薪资则高出20%。
-
-然而，随着工作年限增加，薪资优势有逐渐缩小的趋势。调查结果显示，外语能力需要与专业技能相结合，才能长期保持职业竞争优势。
-
-尽管招聘需求旺盛、薪酬待遇优厚，企业仍面临人力紧缺的难题。在接受调查的制造业、物流及进出口企业中，近45%认为懂中文的人员难招或极难招，而仅8%认为相对容易招聘。
-
-企业面临的挑战在于，找到既具备外语能力又符合专业要求的人员。
-
-標籤：中文招聘、薪资、JobOKO、薪资与招聘市场报告、外商直接投资、FDI、北宁、海防、太原、日语
-
-
----
 ### 集结数百吨年货 准备运往长沙特区
 
 *2026-12-24 16:33｜更新：2026-12-24 18:10｜国雄*
@@ -408,7 +414,7 @@
 
 12月24日上午，在庆和省北金兰坊金兰军港，海军第四区司令部组织将数百吨年货物资与春节礼品集结装船，为即将启程运往长沙特区各个岛屿、服务军民欢度2027丁未年春节的海上航程做好充分准备。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_24/1-img-6958-2097-2485.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_24%2F1-img-6958-2097-2485.jpg&q=75"></div>
 
 ﻿干部、战士将春节慰问品搬运上船，准备运往长沙服务军民迎新春。图：国雄
 
@@ -416,7 +422,7 @@
 
 除保障日常生活所需的各类必需品外，本趟航船还搭载了全国各地地方政府、企业及民众赠送给岛上干部、战士和人民的众多新春礼物。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_24/2-img-6924-7956-6381.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_24%2F2-img-6924-7956-6381.jpg&q=75"></div>
 
 ﻿战士们将金橘盆栽及年货物资搬运上船，准备送往长沙供军民过年。图：国雄
 
@@ -426,13 +432,13 @@
 
 战士们搬运物资装船现场一些图片。图：国雄
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/ycwkpcvo/2026_12_24/img-6870-6549.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fycwkpcvo%2F2026_12_24%2Fimg-6870-6549.jpg.webp&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/ycwkpcvo/2026_12_24/img-6882-4312.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fycwkpcvo%2F2026_12_24%2Fimg-6882-4312.jpg.webp&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/ycwkpcvo/2026_12_24/img-6926-7139.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fycwkpcvo%2F2026_12_24%2Fimg-6926-7139.jpg.webp&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/ycwkpcvo/2026_12_24/img-6888-7439.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>集结物资装船，准备运往长沙特区各岛屿, 保障军民欢度春节。图：国雄</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fycwkpcvo%2F2026_12_24%2Fimg-6888-7439.jpg.webp&q=75"></div><p align="center"><em>集结物资装船，准备运往长沙特区各岛屿, 保障军民欢度春节。图：国雄</em></p>
 
 ﻿集结物资装船，准备运往长沙特区各岛屿, 保障军民欢度春节。图：国雄
 
@@ -448,11 +454,11 @@
 
 开幕式上，市工商厅副厅长阮原方表示，City Sale活动于2026年12月18日至2027年2月5日在全市范围内举行，旨在刺激消费、协助企业销售商品，同时让市民和游客有机会以优惠价格选购优质产品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9625-8669-9406.jpg&q=75"></div><p align="center"><em>12月24日上午，市人委会副主席张明辉武视察促销展位。图片：黄雄</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9625-8669-9406.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月24日上午，市人委会副主席张明辉武视察促销展位。图片：黄雄</em></p>
 
 今年，城市名牌大促销活动在3个地点举行，分别为THISO Mall Sala购物中心（2026年12月18日至2027年1月3日）、SC VivoCity购物中心（2026年12月22日至2027年1月3日）及滨城地铁站（2026年12月24日至2027年1月5日）。重点促销商品包括时装、香水、化妆品、配饰及品牌高档产品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9626-2050-1467.jpg&q=75"></div><p align="center"><em>Kte</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9626-2050-1467.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Kte</em></p>
 
 12月24日中午，消费者选购各类促销商品。图片：黄雄
 
@@ -504,11 +510,11 @@
 
 陪同出席会议的有：党中央政治局委员、胡志明市市委书记陈留光，以及各位党中央委员：第七军区党委副书记、司令黎春世中将；林同省省委书记依·清河·尼埃·克（Y Thanh Hà Niê Kđăm）；西宁省省委书记阮文决；同奈市市委常务副书记、市人民议会主席孙玉幸。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2Fanh-trung-tuong-tran-vinh-ngoc-phat-bieu-ket-luan-hoi-nghi-7570-873.jpg&q=75"></div><p align="center"><em>陈荣玉中将在会上作总结发言。图：孟胜</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/anh-trung-tuong-tran-vinh-ngoc-phat-bieu-ket-luan-hoi-nghi-7570-873.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>陈荣玉中将在会上作总结发言。图：孟胜</em></p>
 
 第七军区党委书记、政委陈荣玉中将主持会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2F1-img-0382-2584-8818-5613-8627.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/1-img-0382-2584-8818-5613-8627.jpg?w=1200&ssl=1&quality=75"></div>
 
 阮仲义大将在会上发表指导讲话。图：孟胜
 
@@ -516,7 +522,7 @@
 
 与此同时，要建设廉洁、全面坚强、率先垂范的各级党委和党组织；加强检查监督，严格维护党的纪律。积极推进国际融入与国防对外工作；在科学研究、技术应用、革新创新及数字化转型中大力弘扬自力更生、自强不息精神。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2F2-bi-thu-thanh-uy-tphcm-tran-luu-quang-va-lanh-dao-cac-tinh-du-hoi-nghi-6963-4562.jpg&q=75"></div><p align="center"><em>2-Bí thư Thành ủy TPHCM Trần Lưu Quang và lãnh đạo các tỉnh dự hội nghị.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/2-bi-thu-thanh-uy-tphcm-tran-luu-quang-va-lanh-dao-cac-tinh-du-hoi-nghi-6963-4562.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2-Bí thư Thành ủy TPHCM Trần Lưu Quang và lãnh đạo các tỉnh dự hội nghị.jpg</em></p>
 
 胡志明市市委书记陈留光及各省领导出席会议。图：孟胜
 
@@ -534,7 +540,7 @@
 
 胡志明市市委书记陈留光在会上发言时建议，第七军区党委领导和指导乡级军事党委进一步加强与地方党委、政府的协调配合，积极参与落实地方各项工作任务，为构建高效能、强效力、高效率的两级地方政府作出贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2F3-dvd-4443-3277-1554-8481-9317.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/3-dvd-4443-3277-1554-8481-9317.jpg?w=1200&ssl=1&quality=75"></div>
 
 胡志明市市委书记陈留光在会上发言。图：文明
 
@@ -556,11 +562,11 @@
 
 昨日买卖价格各下调100万元之后，1至5钱规格的SJC 99.99%金戒指价格也维持在每两1亿3030万至1亿3430万元。开盘前，DOJI金戒指挂牌价为每两1亿2980万至1亿3380万元，宝信明珠公司为1亿3000万至1亿3400万元，富贵集团为1亿3000万至1亿3350万元。昨日PNJ降幅最大，金戒指买卖价格各下调150万元，降至每两1亿2450万至1亿2900万元，卖出价比SJC金戒指低530万元。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_23/vang200926-7603-1112.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月23日上午，西贡金银宝石公司（SJC）将金条买入价和卖出价分别挂牌为每两1亿3050万和1亿3450万元。资料图片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_23%2Fvang200926-7603-1112.jpeg&q=75"></div><p align="center"><em>12月23日上午，西贡金银宝石公司（SJC）将金条买入价和卖出价分别挂牌为每两1亿3050万和1亿3450万元。资料图片</em></p>
 
 对于金条，开盘前，DOJI、PNJ和宝信孟海的挂牌价均为每两1亿3050万至1亿3450万元，宝信明珠和富贵的买入价则低50万元，为每两1亿3000万元。在胡志明市，媚红金店昨日收盘价为每两1亿3270万至1亿3420万元，买卖价格各下调100万元；该店买入价仍比SJC高220万元，卖出价低30万元，买卖价差仅为每两150万元。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_23/2312giavangsjc-2832-865.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_23%2F2312giavangsjc-2832-865.jpeg&q=75"></div>
 
 西贡金银宝石公司（SJC）公布的黄金价格牌。截图
 
@@ -588,25 +594,29 @@
 
 
 ---
-### 美元汇率今日（12月23日）全面下跌
+### 中文招聘需求飙升，薪资高出10%至40%
 
-*2026-12-23 09:45｜更新：2026-12-23 18:02*
+*2026-12-24 16:49｜红昭*
 
-12月23日，越南盾（VND）兑美元（USD）汇率全面下跌。
+根据招聘平台JobOKO发布的《2026—2027年薪资与招聘市场报告》，2026年懂中文、日语和韩语的人员招聘需求均大幅增长，同比分别增长超过20%、23%和17%。其中，中文岗位在招聘规模上居于首位。
 
-据越南国家银行公布，今日美元中心汇率为2万5719元，较12月22日上午的2万5722元下跌3越盾。按照上下浮动5%的幅度，今日美元汇率上限为2万7005元，下限为2万4433元。
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_24/kysu-262-8257jpg-6953.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡志明市技术工艺大学机械系师生。图：光辉</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_23%2F1000074999-6439-3802.jpg&q=75"></div><p align="center"><em>今日，美元价格全面下跌。图片：陈越／越通社</em></p>
+需求增长的部分动力来自外商扩大投资，尤其是在北部工业中心，如北宁、海防和太原等地。
 
-截至今日上午8时20分，多家商业银行美元汇率大幅下调。
+在北宁省，根据该省就业服务中心的统计，2026年前三个月，企业须招聘的近6万名劳动者中，约有1万个岗位要求具备外语能力，占17%，且以中文为主。这些岗位大多涉及工厂运营以及与企业负责人直接沟通。然而，由于多家工厂同时有招聘需求，劳动力供给难以满足用工要求。
 
-其中，越南外贸股份商业银行（Vietcombank）美元买入价为2万5900元，卖出价为2万6280元，较上一交易日双双下跌60越盾。
+在生产、技术和商业领域，要求具备中文能力的岗位薪资比不要求外语的同等岗位高出10%至40%。
 
-越南投资与发展股份商业银行（BIDV）美元买入价为2万5895元，卖出价为2万6275元，较昨日早盘双双下跌65越盾。
+收入差距在职场新人群体中尤为明显。在相同职务和工作年限下，要求具备中文能力的岗位，在经验不满一年群体中的薪资高出23%，在拥有1至3年经验群体中的薪资则高出20%。
 
-人民币方面，Vietcombank人民币买入价为3829元，卖出价为3952元，较上一交易日双双下跌9越盾。BIDV人民币买入价为3814元，卖出价为3960元，较12月22日上午双双下跌10越盾。
+然而，随着工作年限增加，薪资优势有逐渐缩小的趋势。调查结果显示，外语能力需要与专业技能相结合，才能长期保持职业竞争优势。
 
-標籤：汇率、美元、人民币、越南盾、越南国家银行、美元汇率、人民币汇率、BIVD、商业银行
+尽管招聘需求旺盛、薪酬待遇优厚，企业仍面临人力紧缺的难题。在接受调查的制造业、物流及进出口企业中，近45%认为懂中文的人员难招或极难招，而仅8%认为相对容易招聘。
+
+企业面临的挑战在于，找到既具备外语能力又符合专业要求的人员。
+
+標籤：中文招聘、薪资、JobOKO、薪资与招聘市场报告、外商直接投资、FDI、北宁、海防、太原、日语
 
 
 ---
@@ -616,7 +626,7 @@
 
 据越通社报道，政府副总理阮文胜日前代表政府签署第448号《议定》，对政府关于出口税税目表、优惠进口税税目表、商品目录以及绝对税额、复合税额和关税配额外进口税的第26号《议定》的若干条款作出修改和补充。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9628-6082-1097.jpeg&q=75"></div><p align="center"><em>越南对出口电动摩托车生产零部件给予进口关税优惠。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9628-6082-1097.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南对出口电动摩托车生产零部件给予进口关税优惠。图自越通社</em></p>
 
 该议定新增第8a条，规定对进口用于生产、组装出口电动电池摩托车和轻便电动摩托车的零件实行优惠进口税率。据此，属于附录二第二部分第3款第98.53税目下、用于仅采用电动机及车载电池或电池组供能车型的零部件，适用0%的优惠进口税率。
 
@@ -670,7 +680,7 @@
 
 12月24日下午，胡志明市1号都市铁路一成员有限责任公司（HURC）副经理文氏友心表示，同日上午，当地铁1号线列车正从滨城站驶向市立大剧院站途中，一名乘客随身携带的充电宝突然起火。见状，列车随车安保人员与车站工作人员迅速协同处置，险情得到及时控制，未对线路正常运营造成影响。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_24%2F24-pin-9489-edit-2227-3052-9615.jpg&q=75"></div><p align="center"><em>起火燃烧的充电宝。图：HURC提供</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_24/24-pin-9489-edit-2227-3052-9615.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>起火燃烧的充电宝。图：HURC提供</em></p>
 
 据胡志明市1号都市铁路一成员有限责任公司（HURC）通报，事故发生后，随车安保力量与车站工作人员立即启动应急处置措施，第一时间控制住火情，所幸未影响列车正常行车。全体乘客、列车设备及车站基础设施均安全无恙。
 
@@ -688,7 +698,7 @@
 
 12月23日，越南科技记者俱乐部公布2026年十大科学技术突出事件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9639-4240-1999.jpeg&q=75"></div><p align="center"><em>根据市场需求开展核心技术研究。图片：越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9639-4240-1999.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>根据市场需求开展核心技术研究。图片：越通社</em></p>
 
 这是该俱乐部第21年举办这项活动，参与评选的包括中央及地方各新闻机构负责科技领域报道的记者和编辑。
 
@@ -718,7 +728,7 @@
 
 据越通社报道，岁末之际，岘港处处洋溢着绚丽的圣诞色彩与喜迎2027年新年的节日装饰。从韩江两岸、教堂、机场到各大旅游区，丰富多样的节庆空间吸引了众多市民和游客前来打卡游玩。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9633-6888-1780.jpeg&q=75"></div><p align="center"><em>岘港盛装迎圣诞 预计2026年接待游客近2000万人次。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9633-6888-1780.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>岘港盛装迎圣诞 预计2026年接待游客近2000万人次。图自越通社</em></p>
 
 在龙桥东岸，一棵高近20米的圣诞树及璀璨灯光秀已成为市民和游客的热门相聚点。浓厚的节庆氛围也蔓延至各座教堂。
 
@@ -748,35 +758,13 @@
 
 *2026-12-24 14:10*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9630-2004-3537.jpg&q=75"></div><p align="center"><em>中国国家主席习近平于2026年12月15日在美国迈阿密出席美国总统唐纳德·特朗普主持的晚宴。图片：新华社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9630-2004-3537.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国国家主席习近平于2026年12月15日在美国迈阿密出席美国总统唐纳德·特朗普主持的晚宴。图片：新华社</em></p>
 
 据新华社报道，中国商务部12月24日对外发布，在中美两国元首迈阿密会晤重要共识的战略引领下，双方经贸团队经磋商达成共识，同意延长双方元首2025年10月釜山会晤所确认的《中美吉隆坡经贸磋商联合安排》相关安排，由2027年1月10日延长至2027年7月10日。双方将根据各自国内程序，适时公布落实延期的相关公告。
 
 中国商务部新闻发言人表示，本次延期安排符合两国人民期待，将为中美经贸合作与世界经济注入更多确定性和稳定性，也充分证明双方秉持平等、尊重和互惠的精神，通过开展对话和合作，可以建设性管控分歧，找到解决问题的办法。中方期待与美方通过中美经贸磋商机制继续保持建设性沟通，共同维护好、落实好两国元首会晤达成的一系列重要共识，推动双边经贸关系稳定发展。
 
 標籤：中美经贸、吉隆坡、经贸磋商、联合安排、商务部、釜山会晤、迈阿密会晤、贸易合作、关税措施、经贸团队
-
-
----
-### 越南一乡一品产品展示空间在韩国揭幕
-
-*2026-12-24 13:56*
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_24/potal-khai-truong-khong-gian-trung-bay-san-pham-ocop-viet-nam-tai-han-quoc-9242065-1-1050-3219.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南一乡一品产品展示空间在韩国揭幕。图自越通社</em></p>
-
-据越通社报道，12月23日下午，越南“一乡一品”（OCOP）产品展示空间揭幕仪式在越南驻韩国大使馆举行。此次活动是国家目标计划中央协调办公室工作代表团访问行程中的重要亮点，旨在将经济—文化外交与推动越南各地特色产品更深入地融入当地供应链和分销体系相结合。
-
-越南驻韩国大使武胡强调了首次在越南驻首尔大使馆内设立“一乡一品”（OCOP）产品展示空间的特殊意义。武胡大使希望韩国合作伙伴能够亲自参观、体验并提出坦诚的意见，帮助越南生产主体更好地了解当地消费者的喜好和相关规定，从而不断完善产品，逐步在韩国市场货架上实现可持续上架，迎接2027年两国建交35周年这一重要里程碑。
-
-韩方代表、韩国进口商协会（KOIMA）副主席权永胡（Kwon Yeong Hu）对越南驻韩国大使馆常设一乡一品产品展示空间的落成表示祝贺。他高度评价越南OCOP生产主体的传统价值、手工艺水平和创业精神，并强调韩国进口商协会将继续与越南政府、大使馆及相关企业密切合作，积极向协会会员企业网络推介OCOP产品。
-
-揭幕仪式上，与会代表共同为越南驻韩国大使馆OCOP产品展示空间剪彩。
-
-此前，KOIMA工作代表团礼节性拜会了武胡大使，并出席了关于韩国市场潜力及准入方式的专题座谈会，重点就进口食品申报规定（MFDS）、残留控制（PLS）以及韩文副标签等议题进行了交流。
-
-访问期间，代表团还在韩国多个地方开展了一系列贸易促进、合作伙伴对接及市场调研活动。
-
-標籤：越南一乡一品、OCOP、越南驻韩国大使馆、越韩经济文化外交、越南特色产品出口、韩国市场拓展、韩国进口商协会、越韩贸易合作、OCOP产品、2027年越韩建交35周年
 
 
 ---
@@ -864,23 +852,55 @@
 
 
 ---
+### 推动林同省建设成为世界精品咖啡产区
+
+*2026-12-24 20:28*
+
+据越通社报道，12月24日上午，林同省人委会举行国际会议，主题为“评估林同咖啡的发展潜力及价值开发方案”。这是正在大勒举行的2026年第十一届大勒花卉节12项主要活动之一。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_24/potal-dinh-huong-de-lam-dong-thanh-vung-ca-phe-dac-san-cua-the-gioi-1-2336.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>阿拉比卡波旁咖啡（一种自1920年起种植的古老咖啡品种）目前已成功复壮。图：越通社</em></p>
+
+出席会议的有行内专家、管理人员以及林同省咖啡生产和烘焙企业代表。这是各方交流意见、重新规划林同省咖啡产业发展方向的契机，推动产业朝着可持续、高价值方向发展。尤其是精品咖啡出口市场，需要满足欧盟《零毁林法案》（EUDR）的相关规定。该法规旨在防止森林砍伐和森林退化，将于2027年生效。
+
+林同省人委会原副主席范S博士表示，尽管拥有诸多优势，但林同省咖啡产业的现状仍是“大而不强”。当前，该省咖啡产业正面临着实现纵深发展的历史性机遇，即从出口初级原料转向创造更高附加值，并以可持续方式拓展市场。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_24/potal-dinh-huong-de-lam-dong-thanh-vung-ca-phe-dac-san-cua-the-gioi-2-8381.jpg?w=1200&ssl=1&quality=75"></div>
+
+在会议框架内展示林同省精品咖啡产品的区域。图：越通社
+
+为实现这一目标，林同省需要实施一套协调一致的解决方案，其中包括落实七大重要支柱，尤其是发展精品咖啡并满足EUDR相关规定。具体措施包括：大力发展精品咖啡；在种植过程中全面应用科学技术；大幅提高深加工比例，推动林同咖啡从“原料”转变为“完整产品”；按照“巩固欧盟市场、拓展亚洲市场及高端市场”的方向实现出口市场多元化。
+
+在大勒朗比昂坊从事阿拉比卡精品咖啡生产的马里安·塔卡奇认为，林同省拥有十分丰富的精品咖啡品种，如阿拉比卡、利比里亚咖啡和罗布斯塔咖啡，这种多样性在其他地方并不多见。因此，为提升当地咖啡产业的价值，需要从采摘、加工、晾晒和烘干等环节入手，采取基础性解决方案，进而扩大精品咖啡社区的发展规模。这也将为建设强大的国内咖啡市场奠定基础，进而与国际市场协同发展。
+
+越南咖啡—可可协会的阮成才也指出，2026—2027年期间，林同省应优先建立若干价值链，将产品质量与种植者联系起来，让种植者看到改变生产方式所带来的经济效益。
+
+2028—2029年将是扩大有效合作链条、推进与消费市场相衔接的生产项目的阶段，目标是到2030年，林同省能够凭借种植区域的多样性以及稳定、高质量的供应来源，为越南咖啡产业作出重要贡献。
+
+目前，林同省是越南咖啡种植面积最大的省份，种植面积约为32.3万—32.865万公顷，产量超过100万吨，平均单产约为每公顷3.1—3.3吨咖啡生豆。全省约有12万公顷咖啡种植面积获得VietGAP、4C、雨林联盟（Rainforest Alliance）、UTZ及有机认证；同时已形成应用节水灌溉系统、传感器和溯源系统等高新技术的种植区。
+
+除了罗布斯塔咖啡产量位居世界前列等优势外，林同省还拥有著名的古老波旁咖啡品种——Cầu Đất阿拉比卡咖啡等精品咖啡，形成了有别于其他多个生态区普通商业咖啡的独特优势。
+
+標籤：越南、林同省、林同省人委会、国际会议、咖啡、2026年第十一届大勒花卉节、烘焙企业、欧盟《零毁林法案》（EUDR）、阿拉比卡、罗布斯塔
+
+
+---
 ### 西贡银庭——打造难忘的年终聚餐空间
 
 *2026-12-17 09:55*
 
 2026年岁末，迎来节庆与年终聚餐的旺季，胡志明市西贡银庭餐厅以丰富多样的美食体系和私密典雅的VIP包间，成为值得考虑的用餐之选亦是年终聚餐一站式解决方案。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_17/screenshot-2026-12-17-084555-4304-5909.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>西贡银庭——打造难忘的年终聚餐空间</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_17%2Fscreenshot-2026-12-17-084555-4304-5909.png&q=75"></div><p align="center"><em>西贡银庭——打造难忘的年终聚餐空间</em></p>
 
 岁末之际，市中心的年终聚餐、家庭聚会及旅游接待需求持续攀升。企业客户与三代同堂的家庭，往往希望寻觅交通便利、私密性好，且菜式丰富、老少皆宜的用餐空间。 西贡银庭座落于繁华的崛起街，空间层次分明。除融合古典与现代中式建筑风格的大堂外，餐厅还设有温馨雅致、隔音良好的 VIP包间，可灵活满足家庭聚会、中型公司宴请乃至隆重商务接待的不同需求。
 
 餐厅的亮点，在于同时兼具两大菜系：传统粤菜与潮州鲜牛肉火锅。粤菜方面，宴席菜单汇聚脆皮烧鸭、蚝油焖鲍鱼、手工点心及锅气十足的热炒等名菜。今年节庆季更推出"三味精华"系列，包括鸡油菌炒凤尾大虾、川味蒜泥火箭鱿鱼及黑松露荔浦香芋扣肉，为宴席增添新意。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_17/screenshot-2026-12-17-084600-6745-8251.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Screenshot 2026-12-17 084600.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_17%2Fscreenshot-2026-12-17-084600-6745-8251.png&q=75"></div><p align="center"><em>Screenshot 2026-12-17 084600.png</em></p>
 
 二楼现代风格的用餐空间，则是潮州鲜牛肉火锅爱好者的聚会之地，设有可为每位宾客提供独立锅具的 VIP包间。潮州火锅讲究食材的原味鲜美，牛肉按单现切，搭配以牛骨、甘蔗、白萝卜、胡萝卜及香草慢火熬煮八小时的清甜汤底。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_17/screenshot-2026-12-17-084604-597-6556.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Screenshot 2026-12-17 084604.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_17%2Fscreenshot-2026-12-17-084604-597-6556.png&q=75"></div><p align="center"><em>Screenshot 2026-12-17 084604.png</em></p>
 
 预订生日宴专享优惠: 通过热线或线上渠道预订生日宴，且人数达2位及以上，每位宾客均可获赠寿包寓意吉祥，祝愿健康平安。
 
@@ -888,7 +908,7 @@
 
 凭借空间、食材与服务的全面用心，西贡银庭将继续作为胡志明市中心中华美食的代表之选，陪伴宾客度过岁末佳节。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_17/screenshot-2026-12-17-084558-8247-4909.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Screenshot 2026-12-17 084558.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_17%2Fscreenshot-2026-12-17-084558-8247-4909.png&q=75"></div><p align="center"><em>Screenshot 2026-12-17 084558.png</em></p>
 
 西贡银庭是胡志明市中心历史悠久的中华餐厅，以传统粤菜、手工点心及潮州手切鲜牛肉火锅闻名。
 
@@ -904,7 +924,7 @@
 
 越捷航空（Vietjet）近日获全球权威品牌价值评估机构 Brand Finance 授予 “2026年全球增长最快的航空公司品牌”（Fastest-growing Airline Brand Globally 2026）称号。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_15/vvvvv2-8940-1190.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越捷航空榮获“2026年全球增长最快的航空公司品牌”称号</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_15%2Fvvvvv2-8940-1190.jpg&q=75"></div><p align="center"><em>越捷航空榮获“2026年全球增长最快的航空公司品牌”称号</em></p>
 
 根据Brand Finance发布的《2026年全球航空品牌50强》（Airlines 50 2026）报告，越捷航空的品牌价值较去年同期实现翻倍以上增长，增幅高达117%，达到9.06亿美元。这一亮眼成绩使越捷航空跻身全球增速最快的航空品牌行列，并成功入围全球最具价值航空品牌50强。Brand Finance指出，越捷航空的强劲突破得益于其国际航线网络的持续拓展、旺盛的客运需求、多元化的辅助收入来源以及卓越的运营效率。此前在2025年，越捷航空也曾入选Brand Finance东盟最具价值航空品牌榜单，并蝉联越南最具价值航空品牌。
 
@@ -912,13 +932,13 @@
 
 目前，越捷航空正持续拓展国际航线版图，不断加大在运营能力、技术创新及多元化服务方面的投入。公司接连斩获多项国际权威大奖，包括世界旅游大奖（World Travel Awards）颁发的“2026年亚洲领先航空品牌”、亚太航空中心（CAPA）授予的“亚洲年度低成本/混合型航空公司”，以及《世界商业展望》（World Business Outlook）颁发的2026年投资者关系与企业财务战略双料全球大奖。此外，越捷航空还连续多年获评“全球最安全航空公司”之一。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_15/vvvvvv3-9401-1900.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_15%2Fvvvvvv3-9401-1900.jpg&q=75"></div>
 
 越捷航空的可持续发展战略再次获得国际认可，在台湾地区举办的 “ESG交通可持续发展奖” 评选中荣膺金奖
 
 谈及越捷航空在国际市场的发展战略及品牌价值提升路径，越捷航空首席执行官阮青山表示：“越捷航空正致力于转型成为一家全球化的混合型航空公司（Hybrid Airline），将高性价比优势与多元化、高品质的飞行体验有机结合。我们坚定推进国际航线网络拓展、现代化机队投资及数字化转型战略，并持续提升服务品质。这不仅是推动业务增长的坚实基础，更有助于构建可持续的品牌价值，赢得全球旅客及合作伙伴的信赖。凭借累计服务逾3亿人次旅客所积累的信任，越捷航空将继续在世界范围内连接各地目的地，承载机遇、梦想与未来。”
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_15/vvvvvv1-3921-9566.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_15%2Fvvvvvv1-3921-9566.jpg&q=75"></div>
 
 越捷航空现代化机队
 
@@ -934,33 +954,21 @@
 
 岁末佳节来临，位于 Union Square 三楼的 Noi 餐厅推出两款地中海风味节日菜单：Noël Set Menu圣诞套餐（2026年12月1日至23日）及 The Grand Festive Menu 节庆菜单（2026年12月24日至2027年1月3日）。餐厅环境优雅温馨，充满圣诞气息，适合商务会晤、庆祝特别时刻及亲友聚餐，皆是理想之选。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_03/screenshot-2026-12-03-094643-4826-6276.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>节庆美馔 —— 在 Noi 特选菜单跨年盛宴尽享节庆风味</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_03%2Fscreenshot-2026-12-03-094643-4826-6276.png&q=75"></div><p align="center"><em>节庆美馔 —— 在 Noi 特选菜单跨年盛宴尽享节庆风味</em></p>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_03/screenshot-2026-12-03-094654-5369-9361.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Screenshot 2026-12-03 094654.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_03%2Fscreenshot-2026-12-03-094654-5369-9361.png&q=75"></div><p align="center"><em>Screenshot 2026-12-03 094654.png</em></p>
 
 Noël Set Menu 圣诞套餐 以圣诞鸡尾酒及两款餐前小点开启，包括 Hyogo 牡蛎配 Oscietra 鱼子酱、香槟冰沙和手指青柠，以及黑松露布拉塔奶酪佛卡夏。前菜为北海道扇贝，搭配柚子、青苹果和橄榄油；随后是加拿大龙虾卡布奇诺浓汤。主菜包括香煎巴塔哥尼亚鳕鱼配苏玳甜酒冻，以及干式熟成36天的 Shimo Wagyu MS4+ 牛肋眼肉，搭配鹅肝和红酒酱汁。最后以白巧克力慕斯及肉桂覆盆子果酱椰子开心果圣诞树造型甜点收尾。
 
 The Grand Festive Menu 节庆菜单专为新年晚宴设计，以鸡尾酒配无花果酱意大利醋鹅肝马卡龙开场。前菜包括北海道扇贝及香煎西班牙红虾，搭配蒜香黄油酱和藏红花酱，随后呈上慢煮鸭肉馅意式饺子汤。主菜为西葫芦卷大西洋比目鱼，搭配柠檬白黄油刺山柑酱；随后香槟雪葩，下一道为干式熟成36天的 Shimo Wagyu MS4+ 牛肋眼肉，搭配香煎鹅肝和红酒酱汁。最后的甜点为黑巧克力球形蛋糕，内含慕斯、覆盆子果酱及榛果糖。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_03/screenshot-2026-12-01-165422-7689-2733.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Screenshot 2026-12-01 165422.png</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_03%2Fscreenshot-2026-12-01-165422-7689-2733.png&q=75"></div><p align="center"><em>Screenshot 2026-12-01 165422.png</em></p>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_03/document2-page-0001-1964-1601.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_03%2Fdocument2-page-0001-1964-1601.jpg&q=75"></div>
 
 Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适的节庆用餐环境，适合庆祝佳绩、接待合作伙伴，以及与家人朋友欢聚，共度岁末及新年时光。
 
 標籤：特选菜单跨年盛宴尽享节庆风味、特选菜单、节庆风味、跨年盛宴、特选节庆风味、跨年、Union Square、The Grand Festive Menu、圣诞、朋友欢聚
-
-
----
-### 中国山西新绛一化工厂爆炸造成5名工人失联、1名工人轻伤
-
-*2026-12-24 11:46*
-
-据新华社报导，新绛县应急管理局24日通报称，当地时间12月23日22时10分左右，中国山西省新绛经济技术开发区德鑫化工有限公司发生爆炸，目前至少造成2人死亡，5名工人失联、1名工人轻伤。现场救援、医疗救治正在进行，事故原因正在进一步调查中。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fmetfone-2405-6647.jpg&q=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
-
-標籤：山西新绛、化工厂爆炸
 
 
 ---
@@ -1642,11 +1650,11 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 SGGP Đầu tư Tài chính
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-thethao.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>SGGP Thể Thao</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-thethao.png&q=75"></div><p align="center"><em>SGGP Thể Thao</em></p>
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sg-news.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>English Edition</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sg-news.png&q=75"></div><p align="center"><em>English Edition</em></p>
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-epaper.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>SGGP Epaper</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-epaper.jpg&q=75"></div><p align="center"><em>SGGP Epaper</em></p>
 
 : 阮玉英、范文长、裴氏红霜、张德义、范氏云英、杨文光、阮德显、阮克强、陈嘉宝
 
@@ -1696,9 +1704,9 @@ quangcaohoavan09@gmail.com;
 
 SGGP Đầu tư Tài chính
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-thethao.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>SGGP Thể Thao</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-thethao.png&q=75"></div><p align="center"><em>SGGP Thể Thao</em></p>
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sg-news.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>English Edition</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sg-news.png&q=75"></div><p align="center"><em>English Edition</em></p>
 
 <div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-epaper.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>SGGP Epaper</em></p>
 
@@ -1772,13 +1780,25 @@ quangcaohoavan09@gmail.com;
 
 
 ---
+### 中国山西新绛一化工厂爆炸造成5名工人失联、1名工人轻伤
+
+*2026-12-24 11:46*
+
+据新华社报导，新绛县应急管理局24日通报称，当地时间12月23日22时10分左右，中国山西省新绛经济技术开发区德鑫化工有限公司发生爆炸，目前至少造成2人死亡，5名工人失联、1名工人轻伤。现场救援、医疗救治正在进行，事故原因正在进一步调查中。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_20/metfone-2405-6647.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
+
+標籤：山西新绛、化工厂爆炸
+
+
+---
 ### 俄罗斯宣布24日至26日特别军事行动全线临时停火
 
 *2026-12-24 11:25*
 
 据新华社报导，俄罗斯国防部24日凌晨通报说，莫斯科时间24日至26日，俄军在特别军事行动的整条交火线上实施临时停火。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/tmxpcwvo/2026_12_24/617980285071163-2742-7498-8851-6533.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄军临时停火。图源：rbc.ru</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftmxpcwvo%2F2026_12_24%2F617980285071163-2742-7498-8851-6533.jpg&q=75"></div><p align="center"><em>俄军临时停火。图源：rbc.ru</em></p>
 
 通报说，根据俄武装力量最高统帅决定，俄方将在乌克兰特别军事行动区域实施停火，停火时间为莫斯科时间2026年12月24日零时1分至12月26日零时1分。特别军事行动区域内的俄联合部队集群指挥部已下达命令，要求在上述时间段内确保整个接触线全面停火，并停止对乌克兰领土纵深的打击。停火期间，俄武装力量将在乌克兰全境停止一切炮击、导弹袭击、空袭，停止使用各类远程高精度武器和无人机。
 
@@ -1842,7 +1862,7 @@ quangcaohoavan09@gmail.com;
 
 据中新网报道，乌克兰总统泽连斯基12月23日表示，俄罗斯对乌克兰的大规模袭击仍在持续。从12月22日晚开始，俄军分多个波次发动袭击，基辅市及基辅州、第聂伯罗彼得罗夫斯克州、波尔塔瓦州、切尔卡瑟州等地遭到攻击，已有人员死亡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fmetfone-2405-6647.jpg&q=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_20/metfone-2405-6647.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
 
 標籤：泽连斯基、总统、乌克兰、俄罗斯、俄军、基辅市、第聂伯罗彼得罗夫斯克州、波尔塔瓦州、切尔卡瑟州、袭击
 
@@ -1854,7 +1874,7 @@ quangcaohoavan09@gmail.com;
 
 据中新网援引韩联社报道，当地时间12月23日，韩国政府在首尔办公楼举行记者会，公布第二轮公共机构地方迁移计划。韩国银行(央行)、农协中央会、大韩贸易投资振兴公社(KOTRA)等174家机构将从首尔迁往地方。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fmetfone-2405-6647.jpg&q=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_20/metfone-2405-6647.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
 
 標籤：韩国银行、韩国、韩国政府、就业岗位、迁址、世宗市、大韩贸易投资振兴公社(KOTRA)、首尔、大田市、釜山市
 
@@ -1918,7 +1938,7 @@ quangcaohoavan09@gmail.com;
 
 据中新网报道，12月23日电 ，美国中央司令部当地时间22日在社交媒体上发表声明称，一艘商船因多次试图突破美国对伊朗实施的海上封锁，在阿曼湾遭到美军打击而失去了航行能力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fmetfone-2405-6647.jpg&q=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_20/metfone-2405-6647.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
 
 標籤：美国中央司令部、地区水域、美军、商船、巴拿马国旗、阿曼湾、伊朗、海上封锁、航行能力
 
@@ -1996,7 +2016,7 @@ Alatyr公司成立于2023年，最初致力于研发微重力环境下用于科�
 
 据新华社援引塞尔维亚广播电视台12月21日报道，塞首都贝尔格莱德附近巴里奇地区军工厂爆炸事故中的一名重症伤者于20日在医院不治身亡，事故遇难人数升至17人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fmetfone-2405-6647.jpg&q=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_20/metfone-2405-6647.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
 
 標籤：塞尔维亚、军工厂爆炸、遇难人数、贝尔格莱德、巴里奇地区、“第一火花”军工厂、西贡解放日报
 
@@ -2168,7 +2188,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 土耳其灾害和紧急情况管理局12月20日说，土耳其东部凡省当地时间12月20日零时36分发生5.7级地震。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fmetfone-2405-6647.jpg&q=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_20/metfone-2405-6647.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
 
 標籤：土耳其、东部、地震、凡省穆拉迪耶县
 
@@ -2204,7 +2224,7 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 中新网12月19日电 据朝中社报道，朝鲜劳动党第九届中央委员会第三次扩大全会于12月18日在平壤召开。朝鲜劳动党总书记、国务委员长金正恩主持全会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_20%2Fmetfone-2405-6647.jpg&q=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/cdhncuxjw/2026_12_20/metfone-2405-6647.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大金欧数据中心动工仪式。图自越通社</em></p>
 
 標籤：朝鲜、朝鲜劳动党、第九届中央委员会、第三次扩大全会、平壤、金正恩、朝鲜劳动党总书记、国务委员长、全会召开、会议议程
 
@@ -2227,30 +2247,6 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 今年6月，欧盟宣布提供4.93亿欧元援助，帮助刚果(金)和乌干达所在的非洲大湖地区应对埃博拉疫情。欧盟委员会当时表示，根据欧洲疾控中心的评估，欧洲民众面临的埃博拉病毒感染风险“极低”，但欧盟正密切监测疫情走势，定期召集成员国代表开会，协调应对措施。
 
 標籤：欧盟、欧盟追加援助、非洲埃博拉疫情、世界卫生组织、本迪布焦型埃博拉病毒、刚果埃博拉疫情、乌干达疫情、突发公共卫生事件、非洲应急医疗物资、达喀尔
-
-
----
-### 美国总统威胁从韩国撤军
-
-*2026-12-19 09:59｜明珠*
-
-据《韩国时报》报道，当地时间12月18日，美国总统唐纳德·特朗普警告称，如果首尔不缩减对美900亿美元贸易顺差，美国将从韩国撤出驻军。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_19/my-han-5507-410.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国总统李在明与美国总统唐纳德·特朗普在美国海湖庄园举行首脑会晤。图：韩联社</em></p>
-
-美国总统唐纳德·特朗普在美国佛罗里达州海湖庄园与韩国总统李在明举行首脑会晤时作出上述表态。
-
-特朗普表示，多年来，韩国几乎免费享受美国的保护，却仍与美国保持巨额贸易顺差。华盛顿不能继续承担保护一个富裕国家的费用，同时还与该国存在巨额贸易逆差。
-
-与此同时，韩国总统李在明重申逐步将国防开支提高至国内生产总值（GDP）3.5%的承诺。
-
-会晤前，李在明表示，韩国的安全与经济稳定得益于美国的合作与支持；同时指出，他将讨论首尔在双边合作中的作用。
-
-此次会议召开的背景是首尔方面希望推进陷入僵局的核潜艇采购计划谈判，以应对朝鲜核威胁，以及争取铀浓缩和乏核燃料后处理用于民用用途的权利。会议的另一个重点是重新从华盛顿手中收回战时作战指挥权。
-
-据《韩国时报》报道，目前约有2.85万名美军士兵驻扎在韩国。根据一项有效期至2030年的国防费用分担协议，首尔已同意今年支付11亿美元。
-
-標籤：美国、韩国、特朗普、李在明、美韩首脑会晤、美韩贸易争议、驻韩美军、美韩安全合作、韩国核潜艇采购计划
 
 
 ---
@@ -2426,13 +2422,51 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 
 ---
+### 2026年圣诞节：弘扬人文价值 巩固全民大团结
+
+*2026-12-24 12:00*
+
+据越通社报道，2026年圣诞节在全国按照党“十四大”决议精神，努力落实国家发展目标的氛围中到来。圣诞节不仅是天主教徒和新教徒的重要节日，也是广泛弘扬爱、仁爱、分享和社区责任等价值观的重要契机，从而发挥全民大团结的力量。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9611-7336-6462.jpeg&q=75"></div><p align="center"><em>胡志明市新定坊新定教堂在2026年圣诞节期间灯火辉煌，吸引了众多民众前来参观拍照。图：越通社</em></p>
+
+在各教区、教会团体，博爱精神通过探访慰问、向贫困群众赠送礼物、帮助处境困难的儿童、照顾孤寡老人和社会弱势群体等活动得到体现。许多活动由宗教组织、政府、祖国阵线和地方群众团体协同举办，旨在不分宗教地关心和改善民众生活。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9612-8259-6671.jpeg&q=75"></div><p align="center"><em>Xa_hoi</em></p>
+
+近日，从中心街道到教堂区域，红色和绿色装饰、闪烁的灯光以及绚丽的圣诞树，共同营造出年末特有的节日面貌。圣诞节不仅是庆祝宗教节日的时机，还成为游玩、相聚和联结社区的空间。图为：河内太阳幼儿园的小朋友们兴致勃勃地观察、探索涵龙教堂院内的动物和活动空间。图： 越通社
+
+根据越南天主教团结委员会2026年工作总结报告，一些地方天主教徒用于慈善和社会保障活动的资源投入达到可观规模：同奈市筹集资金超过2740亿元，芹苴市超过229亿元，金瓯省超过148亿元，安江省超过142亿元，同塔省超过134亿元。
+
+对于天主教徒而言，与民族同行的精神体现在越南主教团1980年《牧函》中提出的方针：“在民族大家庭中践行福音，为同胞的幸福服务”。多年来，这一精神不断通过社会生活中的切实行动得到具体体现，从参加爱国竞赛运动、建设新农村，到关爱贫困群众、保护环境和开展社会保障活动。
+
+保障信仰和宗教自由权利——社会共识的基础
+
+信仰和宗教自由权利已被写入2013年《宪法》第24条。该条款明确规定，人人享有信仰和宗教自由，有权信仰或不信仰任何宗教；各宗教在法律面前一律平等；国家尊重并保护信仰和宗教自由权利。
+
+值2026年圣诞节之际，民族与宗教部向各省、市人委会发出文件，就宗教活动的管理和组织工作作出指导，要求为基督教信众创造便利条件，及时解决其正当宗教活动需求。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9613-1560-2412.jpeg&q=75"></div>
+
+胡志明市多条街道、商业中心和教堂的2026年圣诞节气氛变得热闹非凡。各建筑装点得光彩夺目，闪烁的灯光和圣诞景观吸引了众多民众和游客。图：越通社
+
+值得注意的是，今年圣诞季正值国会第07号《信仰与宗教法》及其实施指导法令即将于2027年1月1日生效之际。
+
+越南党和国家对天主教徒、新教徒的关怀，也体现在2026年圣诞节期间中央和地方领导开展的走访慰问和节日祝贺活动中。12月21日，党中央政治局委员、政府副总理、国防部长潘文江大将受党和国家领导人委托，率领工作代表团前往河内总教区总主教和越南北部福音教会致以圣诞节和2027年新年祝福。此前，12月20日，越南国会常务副主席杜文战率领党和国家以及越南祖国阵线委员会代表团走访慰问胡志明市总教区总主教。
+
+2026年圣诞季不仅为天主教徒和新教徒带来欢乐与温暖，也传递了关于爱、包容和社区责任的人文信息。在实现国家繁荣幸福发展愿景的征程中，社会各阶层人民不分宗教和信仰，携手同行、共同努力，将继续成为越南在新的发展时代稳步前行的重要力量。
+
+標籤：圣诞节、人文价值、全民团结、宗教自由、天主教、新教、慈善活动、社会保障、越南主教团、祖国阵线
+
+
+---
 ### 2026圣诞节：南部阳光充足 北部天气寒冷
 
 *2026-12-24 11:11｜福文*
 
 12月24日，南部阳光充足，东区局部气温超过35摄氏度。圣诞夜，南部地区大部分地方没有降雨，天气凉爽；北部则寒冷。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9615-1323-8761.jpeg&q=75"></div><p align="center"><em>12月23日晚，市民涌向胡志明市中心圣母大教堂一带。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9615-1323-8761.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月23日晚，市民涌向胡志明市中心圣母大教堂一带。</em></p>
 
 据南部气象水文台消息，12月24日至26日，南部普遍少云，白天阳光充足，东区局部出现高温天气。12月24日，最高气温普遍为32至35摄氏度，局部超过35摄氏度。天气持续干燥、闷热。
 
@@ -2460,7 +2494,7 @@ Nutifood营养食品股份公司（工程建设赞助单位）的项目与技术
 
 整个系统由电脑自动控制，可灵活调节灯光亮度和色彩，并营造生动的动态效果，而非仅进行普通的开关操作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmrwqldxwp%2F2026_12_23%2F1798030683246-6228344158345022254-6228344158345022254-4ded96ac62df754a1324f3252b7214b6-3498-2941.jpg.webp&q=75"></div><p align="center"><em>12月23日晚，施工单位测试西贡河步行桥艺术照明效果。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/mrwqldxwp/2026_12_23/1798030683246-6228344158345022254-6228344158345022254-4ded96ac62df754a1324f3252b7214b6-3498-2941.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月23日晚，施工单位测试西贡河步行桥艺术照明效果。</em></p>
 
 在此次试运行中，施工单位推出20个灯光版本，每个效果时长可灵活调整为60至180秒，并持续变换，避免视觉效果单调。
 
@@ -2468,7 +2502,7 @@ Nutifood营养食品股份公司（工程建设赞助单位）的项目与技术
 
 其中，模拟国旗图案的灯光版本虽然在电脑模拟测试中达到要求，但由于桥梁结构呈弧形，实际投射效果仍未达到预期的清晰度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmrwqldxwp%2F2026_12_23%2F1798030683244-6228344158345022254-6228344158345022254-3c679f3481c81806af99950849cc37ea-8940-1176.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/mrwqldxwp/2026_12_23/1798030683244-6228344158345022254-6228344158345022254-3c679f3481c81806af99950849cc37ea-8940-1176.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 20个灯光版本的时长可灵活调整为60至180秒，并持续变换，避免视觉效果单调。
 
@@ -2476,21 +2510,21 @@ Nutifood营养食品股份公司（工程建设赞助单位）的项目与技术
 
 这些影像资料将供技术团队在未来10至15天内检查并逐一调整各个灯光点，以选出效果最美观、最清晰的灯光版本，在2027年元旦期间向市民进行展示。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmrwqldxwp%2F2026_12_23%2F1798030683234-6228344158345022254-6228344158345022254-418325ee233980393495726bc1ac625e-6580-7412.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/mrwqldxwp/2026_12_23/1798030683234-6228344158345022254-6228344158345022254-418325ee233980393495726bc1ac625e-6580-7412.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 每种灯光版本的展示时长可灵活调整，分别为60秒、120秒或180秒。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmrwqldxwp%2F2026_12_23%2F1798030683250-6228344158345022254-6228344158345022254-4425015c13b81c471679c9adad607447-535-5526.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/mrwqldxwp/2026_12_23/1798030683250-6228344158345022254-6228344158345022254-4425015c13b81c471679c9adad607447-535-5526.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 市民兴高采烈地拍摄西贡河步行桥亮灯的景象。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmrwqldxwp%2F2026_12_23%2F1798030960390-6228344158345022254-6228344158345022254-bb4331f3c4e42a0c3b1b6ce3df7b7a25-7031-1711.jpg.webp&q=75"></div><p align="center"><em>夜幕下的西贡河步行桥全景。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/mrwqldxwp/2026_12_23/1798030960390-6228344158345022254-6228344158345022254-bb4331f3c4e42a0c3b1b6ce3df7b7a25-7031-1711.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>夜幕下的西贡河步行桥全景。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmrwqldxwp%2F2026_12_23%2F1798031117502-6228344158345022254-6228344158345022254-7125d13d8e9eddfdd38c1838685d06e1-2881-6266.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/mrwqldxwp/2026_12_23/1798031117502-6228344158345022254-6228344158345022254-7125d13d8e9eddfdd38c1838685d06e1-2881-6266.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 结合巴逊桥艺术照明，西贡河步行桥让城市一角灯火辉煌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmrwqldxwp%2F2026_12_23%2F1798030960414-6228344158345022254-6228344158345022254-4fd457db8bd595c5bc85852eb892446f-623-2450.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/mrwqldxwp/2026_12_23/1798030960414-6228344158345022254-6228344158345022254-4fd457db8bd595c5bc85852eb892446f-623-2450.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 胡志明市西贡河夜景增添缤纷色彩，吸引游客。
 
@@ -2508,7 +2542,7 @@ Nutifood营养食品股份公司（工程建设赞助单位）的项目与技术
 
 *2026-12-24 09:17*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_24%2Fpotal-da-phat-hien-va-quy-tap-duoc-1005-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-9142662-2489-4258.jpg&q=75"></div><p align="center"><em>历时6个月在黎氏莲公园归集1313具烈士遗骸。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_24/potal-da-phat-hien-va-quy-tap-duoc-1005-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-9142662-2489-4258.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>历时6个月在黎氏莲公园归集1313具烈士遗骸。图自越通社</em></p>
 
 据越通社报道，据胡志明市司令部12月23日通报，自6月23日至12月23日，在黎氏莲文化公园开展烈士遗骸搜寻与归集工作6个月以来，胡志明市司令部下属烈士遗骸搜寻归集队（K74队）共发现并归集了1313具烈士遗骸，其中390具伴有随身遗物。
 
@@ -2534,49 +2568,49 @@ Nutifood营养食品股份公司（工程建设赞助单位）的项目与技术
 
 许多购物中心、酒店及商店纷纷摆设圣诞树、圣诞老人造型，并装上五彩缤纷的灯饰，营造浓厚的节日气氛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9587-2503-1395.jpeg&q=75"></div><p align="center"><em>Xa_hoi</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9587-2503-1395.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Xa_hoi</em></p>
 
 市民聚集在钻石广场购物中心。
 
 其中，圣母大教堂一带尤为引人注目，古老的建筑外墙环绕着五彩LED灯饰，在市中心营造出璀璨夺目的景致。这里也是许多市民和游客喜爱的游览地点，大家纷纷前来漫步、拍照，留下年终佳节的美好瞬间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9588-8144-4108.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9588-8144-4108.jpeg?w=1200&ssl=1&quality=75"></div>
 
 圣母大教堂LED灯饰璀璨夺目。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9589-2305-3324.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9589-2305-3324.jpeg?w=1200&ssl=1&quality=75"></div>
 
 人潮涌向圣母大教堂一带。
 
 在西贡坊的莫司儒教堂，今年的圣诞布置以粉红色为主调，搭配多个主题造景、圣诞树及醒目的灯饰，别具特色。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9590-6304-834.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9590-6304-834.jpeg?w=1200&ssl=1&quality=75"></div>
 
 莫司儒教堂以亮眼的粉红色装饰，格外绚丽。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9591-1924-8849.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9591-1924-8849.jpeg?w=1200&ssl=1&quality=75"></div>
 
 武心先生与蔡芳女士夫妇兴致勃勃地拍照，留下美好瞬间。
 
 许多市民满怀期待地等候教堂亮灯，随后入内参观、拍照。不少教友在参与弥撒后也留下来拍照，与亲友一同感受圣诞节的欢乐气氛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9592-3263-3082.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9592-3263-3082.jpeg?w=1200&ssl=1&quality=75"></div>
 
 市民在莫司儒教堂内的主题造景前拍照。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9593-2186-7244.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9593-2186-7244.jpeg?w=1200&ssl=1&quality=75"></div>
 
 孩子们兴高采烈地参观粉红色装饰的节日场景。
 
 在新和坊的禄兴教堂，一座巨型圣诞老人造型成为亮点，尤其吸引儿童前来参观、拍照。教堂内外布置得绚丽多彩，为圣诞节前夕增添欢乐热闹的气氛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9594-1574-3168.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9594-1574-3168.jpeg?w=1200&ssl=1&quality=75"></div>
 
 市民在巨型圣诞老人造型前拍照。
 
 居住在新山和坊的黎氏清玄女士表示，圣诞节是她与朋友相聚、一起逛街的好时机，也让她在年终之际享受片刻轻松与惬意。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9601-5073-2570.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9601-5073-2570.jpeg?w=1200&ssl=1&quality=75"></div>
 
 小朋友兴致勃勃地观赏主题造景。
 
@@ -2584,7 +2618,7 @@ Nutifood营养食品股份公司（工程建设赞助单位）的项目与技术
 
 各商店、购物中心、咖啡馆及许多家庭纷纷布置圣诞树、圣诞洞景、圣诞老人等主题造景，并同时点亮各式装饰灯，灯光璀璨，为年终增添欢乐气息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9596-1677-1514.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9596-1677-1514.jpeg?w=1200&ssl=1&quality=75"></div>
 
 市民在主题造景前拍照留念。
 
@@ -2592,25 +2626,25 @@ Nutifood营养食品股份公司（工程建设赞助单位）的项目与技术
 
 各处圣诞洞景设计精致，将传统风格与现代灯光巧妙结合，成为吸引众多教友及当地居民前来观赏、拍照留念的亮点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9597-4211-3315.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9597-4211-3315.jpeg?w=1200&ssl=1&quality=75"></div>
 
 年轻父母带着孩子逛街，感受节日气氛。
 
 2026年圣诞节的欢乐气氛也洋溢在土龙木坊各条中心街道，吸引大批市民和游客前来游玩、参观。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9598-6514-8719.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9598-6514-8719.jpeg?w=1200&ssl=1&quality=75"></div>
 
 富强主教座堂的圣诞装饰布置精致。
 
 今年，各处模拟耶稣诞生场景的主题造景、圣诞洞景及马槽布置继续精心打造，将传统庄严风格与现代灯光效果巧妙融合。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9599-3805-7444.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9599-3805-7444.jpeg?w=1200&ssl=1&quality=75"></div>
 
 富强主教座堂点亮各式装饰灯，灯光璀璨。
 
 其中，一棵高达数十米的巨型圣诞树矗立在教堂园区正前方，树冠间布满LED灯饰，在市中心营造出温馨的节日氛围。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9600-2882-7590.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9600-2882-7590.jpeg?w=1200&ssl=1&quality=75"></div>
 
 2026年将临期祈祷歌咏晚会在富强主教座堂举行，主题为“开启爱的道路”。
 
@@ -2624,7 +2658,7 @@ Nutifood营养食品股份公司（工程建设赞助单位）的项目与技术
 
 *2026-12-23 23:00*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Fpotal-quoc-hoi-bieu-quyet-thong-qua-cac-luat-va-nghi-quyet-8720856-9870-5616.jpg&q=75"></div><p align="center"><em>图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_23/potal-quoc-hoi-bieu-quyet-thong-qua-cac-luat-va-nghi-quyet-8720856-9870-5616.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>图自越通社</em></p>
 
 据越通社报道，自2027年1月1日起，越南六部重要法律正式生效实施，旨在推进分权授权、简化行政审批程序并提升国家管理效能，包括：《公证法若干条款修改补充法》、《法律援助法若干条款修改补充法》、《宗教信仰法》、《农业与环境领域行政审批程序和经营条件相关10部法律若干条款修改补充法》、《企业所得税法、非农业用地使用税法、个人所得税法若干条款修改补充法》以及《国家预算法》，旨在推进分权授权、简化行政审批程序并提升国家管理效能。
 
@@ -2650,7 +2684,7 @@ Nutifood营养食品股份公司（工程建设赞助单位）的项目与技术
 
 在各国家储存中心提供的逾4000条信息中，绝大部分用于搜寻烈士集体墓葬，其中包括胡志明市黎氏莲公园区域。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2Fcong-tac-mo-rong-tim-kiem-khai-quat-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-ngay-9-7-duoc-cac-luc-luong-thuoc-btl-tphcm-thuc-hien-ti-mi-chinh-xac-3817-3675-3759-9062.jpg&q=75"></div><p align="center"><em>职能力量在胡志明市黎氏莲公园谨慎扩大烈士遗骸搜寻与发掘范围。图：孟胜</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/cong-tac-mo-rong-tim-kiem-khai-quat-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-ngay-9-7-duoc-cac-luc-luong-thuoc-btl-tphcm-thuc-hien-ti-mi-chinh-xac-3817-3675-3759-9062.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>职能力量在胡志明市黎氏莲公园谨慎扩大烈士遗骸搜寻与发掘范围。图：孟胜</em></p>
 
 12月23日，在2026年工作总结暨2027年工作方向新闻发布会上，国家文书与储存局局长邓青松表示，自今年6月1日以来，各国家储存中心累计已提供了逾4000条关于烈士、战斗、战役及军事活动区域的相关信息，有力服务于烈士遗骸的搜寻、归集和身份鉴定工作。
 
@@ -2676,7 +2710,7 @@ Nutifood营养食品股份公司（工程建设赞助单位）的项目与技术
 
 12月23日下午，在《西贡解放报》办事处，越南TCL智能电子有限责任公司（简称越南TCL）代表向本报主办的“点亮信念、刻苦上学”计划递交了捐赠30台55英寸电视的象征性捐赠牌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2Fanh-ba-chen-ling-trao-bang-tuong-trung-ung-ho-chuong-trinh-thap-sang-niem-tin-vuot-kho-den-truong30-tivi-den-ba-bui-thi-hong-suong-4689-4130.jpg&q=75"></div><p align="center"><em>陈玲经理向裴氏红霜副总编辑递交支持“点亮信念、刻苦上学”计划的30台电视象征性捐赠牌。图：越娥</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/anh-ba-chen-ling-trao-bang-tuong-trung-ung-ho-chuong-trinh-thap-sang-niem-tin-vuot-kho-den-truong30-tivi-den-ba-bui-thi-hong-suong-4689-4130.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>陈玲经理向裴氏红霜副总编辑递交支持“点亮信念、刻苦上学”计划的30台电视象征性捐赠牌。图：越娥</em></p>
 
 据此，该批30台高品质55英寸电视总价值近4亿5000万元。越南TCL市场部经理陈玲（Chen Ling）表示，希望通过这份捐赠，为改善偏远困难地区的教学条件贡献一份力量，让当地学生有更多机会接触直观、生动的现代课堂知识。
 
@@ -2684,7 +2718,7 @@ Nutifood营养食品股份公司（工程建设赞助单位）的项目与技术
 
 陈玲经理表示，越南TCL希望在各项社会公益活动中继续与《西贡解放报》保持紧密合作，并已做好准备在2027年进一步扩大捐赠规模，向学生提供更多助力学习的科技教学设备。她期待此次合作能成为双方开展更深层次联动公益项目的良好开端，向社会传递崇高的人文关怀价值。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2F1-ba-bui-thi-hong-suong-pho-tong-bien-tap-bao-sggp-tiep-nhan-qua-do-ba-chen-ling-giam-doc-bo-phan-marketing-tcl-viet-nam-trao-tangjpg-2636-8957.jpg&q=75"></div><p align="center"><em>1-Bà Bùi Thị Hồng Sương, Phó Tổng Biên tập Báo SGGP tiếp nhận quà do bà Chen Ling, Giám đốc bộ phận Marketing TCL Việt Nam trao tặngjpg.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/1-ba-bui-thi-hong-suong-pho-tong-bien-tap-bao-sggp-tiep-nhan-qua-do-ba-chen-ling-giam-doc-bo-phan-marketing-tcl-viet-nam-trao-tangjpg-2636-8957.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>1-Bà Bùi Thị Hồng Sương, Phó Tổng Biên tập Báo SGGP tiếp nhận quà do bà Chen Ling, Giám đốc bộ phận Marketing TCL Việt Nam trao tặngjpg.jpg</em></p>
 
 《西贡解放报》副总编辑裴氏红霜接收由越南TCL市场部经理陈玲移交的捐赠物资。图：越娥
 
@@ -2696,7 +2730,7 @@ Nutifood营养食品股份公司（工程建设赞助单位）的项目与技术
 
 借此，双方就首批电视捐赠方案达成一致，计划在丁未年春节前夕深入各困难地区教学点开展发放工作。双方将紧密协作，确保帮扶行动取得务实成效，及时鼓舞基础设施匮乏地区学子的求学热情。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2F2-dai-dien-bao-sggp-va-dai-dien-tcl-viet-nam-trao-doi-tai-buoi-trao-qua-2884-9176.jpg&q=75"></div><p align="center"><em>2-Đại diện Báo SGGP và đại diện TCL Việt Nam trao đổi tại buổi trao quà.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/2-dai-dien-bao-sggp-va-dai-dien-tcl-viet-nam-trao-doi-tai-buoi-trao-qua-2884-9176.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2-Đại diện Báo SGGP và đại diện TCL Việt Nam trao đổi tại buổi trao quà.jpg</em></p>
 
 《西贡解放报》代表与越南TCL代表在捐赠仪式上进行亲切交流。图：越娥
 
@@ -2712,13 +2746,13 @@ Nutifood营养食品股份公司（工程建设赞助单位）的项目与技术
 
 12月23日上午，由党中央委员、胡志明市市委副书记、市人委会主席黎国峰率领的胡志明市市委、市人民议会、市人委会及市越南祖国阵线委员会代表团已前往富强教区主教座堂探访，并致以2026年圣诞节祝福。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Fgiao-phan-phu-cuong-3126-285.jpeg&q=75"></div><p align="center"><em>黎国峰同志探访并向富强教区主教若瑟阮晋爵主教致以圣诞祝福。图：维陈</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_23/giao-phan-phu-cuong-3126-285.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>黎国峰同志探访并向富强教区主教若瑟阮晋爵主教致以圣诞祝福。图：维陈</em></p>
 
 探访期间，胡志明市人委会主席黎国峰与富强教区主教若瑟阮晋爵主教交流，并介绍本市2026年经济社会发展取得的突出成果。
 
 尽管仍面临诸多困难，但本市已取得重要成就，维护政治安全、社会秩序治安。在这些共同成果中，也有天主教教众的共同努力与贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Fgiao-phan-phu-cuong-1-4451-5140.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_23/giao-phan-phu-cuong-1-4451-5140.jpg?w=1200&ssl=1&quality=75"></div>
 
 胡志明市人委会主席黎国峰向若瑟阮晋爵主教致以圣诞祝福。图：维陈
 
@@ -2728,13 +2762,13 @@ Nutifood营养食品股份公司（工程建设赞助单位）的项目与技术
 
 感谢胡志明市领导的关心，若瑟阮晋爵主教表示，富强教区各位司铎、修士始终积极动员天主教教众遵守党的主张、政策和法律，积极响应爱国竞赛运动，为本市发展作出贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Fgiao-phan-phu-cuong-2-908-9450.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_23/giao-phan-phu-cuong-2-908-9450.jpg?w=1200&ssl=1&quality=75"></div>
 
 代表团探访富强教区主教座堂并致以圣诞祝福。图：维陈
 
 2026年，富强教区所属各堂区和修会为基础设施建设捐助逾193亿元，并拨出近235亿元用于慈善活动。其中，112.6亿元用于扶助贫困边缘户及爱心餐食活动；97.4亿元用于照料孤寡老年人和孤儿；24.8亿元用于颁发奖学金。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Fgiao-phan-phu-cuong-3-8973-7571.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_23/giao-phan-phu-cuong-3-8973-7571.jpg?w=1200&ssl=1&quality=75"></div>
 
 黎国峰同志探访并向原富强教区主教伯多禄陈廷四主教致以圣诞祝福。图：维陈
 
@@ -2750,7 +2784,7 @@ Nutifood营养食品股份公司（工程建设赞助单位）的项目与技术
 
 2027丁未年春节期间，节前河内至西贡方向及节后返程方向的部分列车，全程硬座票价低至每张49万4000元，4人包厢软卧票价低至每张77万7000元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2Fanh-ve-tau-2006-5248-5975-6766.jpg&q=75"></div><p align="center"><em>河内火车站售票窗口正办理售票业务。图：红绒</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/anh-ve-tau-2006-5248-5975-6766.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>河内火车站售票窗口正办理售票业务。图：红绒</em></p>
 
 12月23日，越南国家铁路集团表示，铁路部门将在2027丁未年春节春运高峰期，针对客流较少的反向列车推出多项优惠政策，票价最高降幅达80%。
 
@@ -2760,7 +2794,7 @@ Nutifood营养食品股份公司（工程建设赞助单位）的项目与技术
 
 具体是，节前的编号TN3、TN5列车及节后的编号TN4、TN6列车的河内—西贡全程及往返票价大幅下调，座票每张仅为49万4000元，4人包厢卧铺票每张仅为77万7000元，较对应高峰方向票价低约77%至80%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2F1-ve-tau-7030-5428-7695-8539.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/1-ve-tau-7030-5428-7695-8539.jpg?w=1200&ssl=1&quality=75"></div>
 
 乘客在河内火车站购买火车票。图：红绒
 
@@ -2786,42 +2820,6 @@ Nutifood营养食品股份公司（工程建设赞助单位）的项目与技术
 
 *2026-12-23 13:40*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Frgshuo%2F2026_12_23%2F1000075004-2727-8066.jpg&q=75"></div><p align="center"><em>图：胡志明市公安厅对俊英、明俊及陈氏蓉（从左至右）作出起诉决定。图：胡志明市公安厅供图</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/rgshuo/2026_12_23/1000075004-2727-8066.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>图：胡志明市公安厅对俊英、明俊及陈氏蓉（从左至右）作出起诉决定。图：胡志明市公安厅供图</em></p>
 
 標籤：优惠扶持政策、文化体育设施、首都法、河内市人民议会、第31号《决议》、社会资源、文化体育事业、国家财政预算资金
-
-
----
-### 河内市自2027年起扩大低排放区 燃油网约车不得在适用区域内通行
-
-*2026-12-23 12:01*
-
-据越通社报道，自2027年1月1日起，河内市将在还剑坊和南门坊扩大低排放区。燃油摩托车从事网约车运输经营的，不得在适用区域内通行。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_23%2Fvna-potal-thanh-pho-ha-noi-thi-diem-vung-phat-thai-thap-tai-pho-co-tu-17-8865549-4419-741.jpeg&q=75"></div><p align="center"><em>“低排放区”提示牌出现在官掌门附近——河内古街入口之一。</em></p>
-
-河内市农业与环境厅日前举行“环市一路低排放区——从试点结果到扩大路线图”会议，评估初期阶段成果，并讨论扩大试点范围时的交通组织和基础设施建设。
-
-落实2026年第3273号《决定》，自2026年7月1日起，河内市在还剑坊第1区和第2区试点低排放区，按车辆组别、时段和具体区域适用通行限制措施。
-
-据河内市农业与环境厅报告，试点区域内电动小汽车比例已增加。6条柴油公交线路已替换为电动车，使试点区域内运营的全部公交线路使用绿色能源车辆。
-
-与此同时，许多车辆也转移到外围道路或改在其他时段通行。
-
-到2027年6月底，河内预计对45条公交线路在环市一路范围内的行程免票。
-
-市农业与环境厅在试点区域内及周边运营7个监测点，以继续评估对空气质量的影响。
-
-在此期间，该市投入运营220个停车场、停车点和4个客运中转点，并计划在外围地区设置10个中转停车场。
-
-在各试点区域，管理单位已完善标志系统，组织78个巡逻组并结合摄像头监控。
-
-根据一期阶段低排放区实施结果，2027年河内将在还剑坊和南门坊第1、2、3区开展项目二期阶段。2028年和2029年，低排放区在环市一路全部区域实施。
-
-自2030年起，该市继续维持、评估效果并根据实际情况考虑调整。
-
-值得注意的是，在二期阶段，燃油摩托车从事网约车运输经营的，不得在适用区域内通行。应用程式提供单位有责任引导车辆。
-
-属于管控范围的燃油汽车必须满足4级以上排放标准。
-
-標籤：低排放区、还剑坊、南门坊、燃油摩托车、网约车、交通运输、电动车、公交线路、绿色能源、空气质量

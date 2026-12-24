@@ -1724,7 +1724,7 @@ MyGoPen 檢視網傳訊息所附連結，可以找到於官方 YouTube 頻道發
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhglI4r-AP4rHzO2YiMhH097RjryhMw-1bVv4L-vA6IHKw6vdHDCZIE9Xga83iLioGoOtl74pU6Lt4jDbA4VeXx8JqMZS-EVwiNUqXwJnohKe6ypW1xP1xApkoNB9sPsQ-RYNTRltn2Vuxivzl35v90Wc46BAI8nx7b4odXeUCegCLKLga0ODm94Qk_YJk%2Fs1600%2Fimage.jpeg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjEX_sCjjm2MdtwI2EddCs12Ptnbf2gg5lEVy-3wE7nYMZDwiCNdWUO1vwS4I4FyJ8ktwdOEf4TL8eLCZi86ZK76btkvag5VZXEScTVHWQE7klOjPKdmyBv2HhzlTzwO3td3VIASGJlQ1MZ2kZ8AVXAXp402rI0-mhc3PW39e8t92zywZ0pDG5Bbx_ZxO0/s1600/image3-stamped.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjEX_sCjjm2MdtwI2EddCs12Ptnbf2gg5lEVy-3wE7nYMZDwiCNdWUO1vwS4I4FyJ8ktwdOEf4TL8eLCZi86ZK76btkvag5VZXEScTVHWQE7klOjPKdmyBv2HhzlTzwO3td3VIASGJlQ1MZ2kZ8AVXAXp402rI0-mhc3PW39e8t92zywZ0pDG5Bbx_ZxO0%2Fs1600%2Fimage3-stamped.png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEiferKX9qgNknf6Kk8wsyxB840SVNNxcE8AhR6aZ9f3g17jjWAimgwn9FUpi7QqbiywQiv0-FLI_DAQxOjCI0Lw73tkK_ChWNLE2qKEKrbFAgGnfxVGpO5KbaWTPPnRMer7dGfGJtEbPwgWKyL4ZNBieRWOPV6ZO0SsE5rAmCsJdsh7RT5mzBxnqeNzPvk%2Fs1600%2Fimage-stamped.png&q=75"></div>
 

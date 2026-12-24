@@ -1,3 +1,53 @@
+### India and Pakistan close 2026 with old rows, new accusations
+
+*2026-12-24 12:56*
+
+A month after a Pakistani minister visited New Delhi, India and Pakistan are again trading blame over Balochistan and Punjab, with old feuds threatening to reignite in 2027.
+
+標籤：World
+
+
+---
+### Why Japan's LGBTQ+ campaigners see resistance as progress
+
+*2026-12-24 12:55*
+
+Despite a Japanese city's appeal against a ruling which recognized overseas same-sex marriage, LGBTQ+ campaigners believe change is coming. Japan remains the only G7 nation where same-sex marriages are still illegal.
+
+標籤：World
+
+
+---
+### Pakistan: Suicide bombing at funeral kills at least 27 people
+
+*2026-12-24 12:52*
+
+A suicide bomber blew himself up among mourners attending a funeral in the restive Khyber-Pakhtunkhwa province in northwestern Pakistan, in one of the deadliest attacks in the country in recent years.
+
+標籤：News
+
+
+---
+### Why are Iran's top universities slipping in the rankings?
+
+*2026-12-24 12:47*
+
+The work of Iranian academics and the achievements of their students abroad have long served as a powerful propaganda point for the regime. But with Iran's future "on hold," its universities are falling behind.
+
+標籤：World
+
+
+---
+### Germany: Teenager 'trainsurfs' from Hamburg to Hanover
+
+*2026-12-24 12:29*
+
+A teenager was arrested after "trainsurfing" on a high-speed ICE train between two German cities. Police warned that such activities are not only illegal but also highly dangerous.
+
+標籤：News
+
+
+---
 ### Afghanistan claims retaliatory strikes on Pakistan
 
 *2026-12-24 10:38*
@@ -145,46 +195,6 @@ Many German state governments have large budget deficits, and they are raising t
 A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.
 
 標籤：World
-
-
----
-### Can the US and China preserve their brittle truce in 2027?
-
-*2026-12-23 12:09*
-
-US Democrats are set to push for more Taiwan support and curbs on chip exports as they take control of the Congress. While Donald Trump's political capital might be waning, Xi Jinping is once again consolidating power.
-
-標籤：World
-
-
----
-### Serbia's Student List nominates economics professor as prime minister
-
-*2026-12-23 11:56*
-
-Dejan Soskic is an economics professor at the University of Belgrade. He served as head of Serbia's central bank from 2010 until 2012 and later became a frequent critic of former Serbian leader Aleksandar Vucic.
-
-標籤：News
-
-
----
-### Lebanon: Hezbollah supporters block roads, light fires
-
-*2026-12-23 10:02*
-
-Anti-government protests continued in Beirut as Hezbollah loyalists blocked roads and burned tires. A Hezbollah supporter was killed on Sunday during protests against a clampdown on the militia.
-
-標籤：News
-
-
----
-### Germany: AfD hires ex-criminal in state Justice Ministry — reports
-
-*2026-12-23 08:45*
-
-Felix Cassel, who hit protesters with his car in 2019, has reportedly been tapped as the Justice Ministry office chief in Saxony-Anhalt. DW has more.
-
-標籤：News
 
 
 ---
@@ -485,13 +495,3 @@ Nine Olympic sports — including field hockey, golf and equestrian events — c
 So far, many employed Ukrainians have been able to obtain military deferments, but the government is now tightening the criteria. Tens of thousands of men are likely to be affected.
 
 標籤：World
-
-
----
-### Shamonda: A cattle virus has infected humans for the first time
-
-*2026-12-16 17:42*
-
-A virus that circulates in European cattle has infected humans for the first time, killing one person in France in October. Antibodies have since been found in five blood donors in Germany.
-
-標籤：Science

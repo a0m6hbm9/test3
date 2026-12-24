@@ -1,8 +1,16 @@
 ### Ukraine and European allies call for 48-hour truce to extend into January
 
-*2026-12-24 12:14*
+*2026-12-24 13:27*
 
 Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.
+
+
+---
+### Watch: 'We wish it could last longer' - Ukrainians enjoy calm during ceasefire
+
+*2026-12-24 12:22*
+
+Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.
 
 
 ---
@@ -30,19 +38,11 @@ A country music superstar, a British cinema icon and a US civil rights pioneer a
 
 
 ---
-### Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare
+### Mum of boy, 6, with childhood dementia targeted by scammers raising money in her name
 
-*2026-12-24 12:04*
+*2026-12-24 09:11*
 
-In a statement, the company justified its decision by claiming Ukraine had engaged in "extensive" unauthorised drone activity.
-
-
----
-### Why the King's Christmas message is coming from Highgrove this year
-
-*2026-12-23 22:00*
-
-The contents of the King's message is being kept under wraps, but the Hawkstone Farmers Choir are set to appear.
+Tate McDaid has Sanfilippo syndrome, and his story appeared online in an unauthorised fundraiser.
 
 
 ---
@@ -54,6 +54,30 @@ Summer flurries in parts of New South Wales raise the prospect of a rare snowy C
 
 
 ---
+### Sale of Meta smart glasses banned in Netherlands
+
+*2026-12-24 12:32*
+
+Meta said it would appeal, saying the decision was based on "an incorrect assessment" of its products and privacy protections.
+
+
+---
+### Why the King's Christmas message is coming from Highgrove this year
+
+*2026-12-23 22:00*
+
+The contents of the King's message is being kept under wraps, but the Hawkstone Farmers Choir are set to appear.
+
+
+---
+### Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare
+
+*2026-12-24 12:52*
+
+In a statement, the company justified its decision by claiming Ukraine had engaged in "extensive" unauthorised drone activity.
+
+
+---
 ### Medal thieves are scum of the earth, MP Carns says
 
 *2026-12-24 12:32*
@@ -62,35 +86,11 @@ Ex-armed forces minister Al Carns hopes a £50,000 reward will make the thieves 
 
 
 ---
-### One in four Church of England senior bishop posts vacant at Christmas
+### Warning for Christmas Day swims as large waves and high tides forecast
 
-*2026-12-24 06:00*
+*2026-12-24 09:54*
 
-The Church is facing accusations that the appointment system is gridlocked by political differences.
-
-
----
-### Mum of boy, 6, with childhood dementia targeted by scammers raising money in her name
-
-*2026-12-24 09:11*
-
-Tate McDaid has Sanfilippo syndrome, and his story appeared online in an unauthorised fundraiser.
-
-
----
-### UK could see one of its warmest Christmas Days on record
-
-*2026-12-24 10:01*
-
-The Met Office says temperatures could potentially reach up to 16C. The current Christmas Day temperature record stands at 15.6C, set in 1920.
-
-
----
-### Singapore bus driver 'looking for aliens' shot by police after dramatic expressway chase
-
-*2026-12-24 04:06*
-
-Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.
+The RNLI has issued a warning to swimmers, with potentially difficult conditions expected for some of this year's organised festive swims. Many people take to the waters in mass organised swims.
 
 
 ---
@@ -174,27 +174,19 @@ It may be the season for peace on Earth and goodwill to all, but there are worse
 
 
 ---
-### Warning for Christmas Day swims as large waves and high tides forecast
+### UK could see one of its warmest Christmas Days on record
 
-*2026-12-24 09:54*
+*2026-12-24 10:01*
 
-The RNLI has issued a warning to swimmers, with potentially difficult conditions expected for some of this year's organised festive swims. Many people take to the waters in mass organised swims.
-
-
----
-### Peru landslide death toll jumps as rescue efforts continue
-
-*2026-12-24 03:38*
-
-Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.
+The Met Office says temperatures could potentially reach up to 16C. The current Christmas Day temperature record stands at 15.6C, set in 1920.
 
 
 ---
-### Anger over HS2 construction work on Christmas Day
+### One in four Church of England senior bishop posts vacant at Christmas
 
-*2026-12-24 06:03*
+*2026-12-24 06:00*
 
-Residents living next to an HS2 construction site in west London say they are angry work will continue on Christmas Day.
+The Church is facing accusations that the appointment system is gridlocked by political differences.
 
 
 ---
@@ -206,27 +198,19 @@ The US North East and North West will wake up to heavy rain and flood warnings a
 
 
 ---
-### Farage taxes not being investigated by HMRC, Reform UK says
+### Peru landslide death toll jumps as rescue efforts continue
 
-*2026-12-24 01:50*
+*2026-12-24 13:07*
 
-The clarification comes after Nigel Farage tells an interviewer tax authorities are "all over" him.
-
-
----
-### US and China agree to extend trade truce by six months
-
-*2026-12-24 04:50*
-
-The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.
+Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.
 
 
 ---
-### South Korea's 'divorce of the century' closes as court confirms $700m settlement
+### Singapore bus driver 'looking for aliens' shot by police after dramatic expressway chase
 
-*2026-12-24 03:20*
+*2026-12-24 04:06*
 
-The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.
+Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.
 
 
 ---
@@ -254,6 +238,14 @@ May your days be merry and bright. A classic Christmas cracker starring Bing Cro
 
 
 ---
+### Tribe doubtful for Test after missing training
+
+*2026-12-24 13:26*
+
+Asa Tribe misses England training on Thursday and is a doubt to play in the second Test against South Africa, beginning on Boxing Day.
+
+
+---
 ### 'In the dark ages' - or is rugby finally letting stars shine?
 
 *2026-12-24 11:18*
@@ -262,11 +254,11 @@ Has a focus on the team ethic held back rugby union as a sport? And is the power
 
 
 ---
-### Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season
+### Barry to remain with England as Ipswich move off
 
-*2026-12-24 07:57*
+*2026-12-24 12:59*
 
-Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?
+Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.
 
 
 ---
@@ -278,14 +270,6 @@ Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement unde
 
 
 ---
-### Van Gerwen through but seeds tumble at Ally Pally
-
-*2026-12-23 21:57*
-
-Three-time winner Michael van Gerwen produces a clinical display to move into the PDC World Championship last 32, but there are also major upsets.
-
-
----
 ### 'Fighting on Christmas Day' - Cameron on Mayer rematch
 
 *2026-12-24 09:29*
@@ -294,16 +278,16 @@ British world champion Chantelle Cameron will swap festive traditions for a Chri
 
 
 ---
-### Weekly sports quiz: When were Man Utd last bottom at Christmas?
-
-*2026-12-24 07:23*
-
-How much attention have you paid to what's happened in the world of sport over the past seven days?
-
-
----
 ### Liverpool favour Fajardo as new technical director
 
 *2026-12-24 12:01*
 
 Real Betis sporting director Manu Fajardo is expected to become Liverpool's technical director after the January transfer window.
+
+
+---
+### Saracens sign England and Lions prop Sinckler
+
+*2026-12-24 13:17*
+
+England and British and Irish Lions prop Kyle Sinckler will be eligible for a third World Cup after signing a one-year deal with Saracens.
