@@ -2074,7 +2074,7 @@ VJITCO广治办事处代表阮英达表示，2023年至2026年，该企业已帮
 
 此次访问开展了丰富多样的务实活动，有助于巩固和加强越南与哈萨克斯坦和俄罗斯之间的政治互信，促进彼此的传统友谊，弘扬立法机构在促进双边关系中的作用，开辟广阔的合作空间，为发挥各自国家的潜力和优势创造条件，并将越南与哈萨克斯坦和俄罗斯的关系提升到新水平。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQe6d49zLHujHYK4vWE8CFmVevLZWB4YoHcg903zQSh8o%2F1797261713035.png.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQe6d49zLHujHYK4vWE8CFmVevLZWB4YoHcg903zQSh8o/1797261713035.png.avif?w=1200&ssl=1&quality=75"></div>
 
 2026年12月8日，越南国会主席陈青敏偕夫人率领越南高级代表团启程对哈萨克斯坦共和国和俄罗斯联邦进行正式访问，共同主持越南国会与俄罗斯联邦国家杜马议会合作委员会第五次会议。（图片来源：越通社）
 
@@ -2120,7 +2120,7 @@ VJITCO广治办事处代表阮英达表示，2023年至2026年，该企业已帮
 
 哈萨克斯坦库鲁尔泰（议会）议长艾别克·达杰拜
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQbAl80u4uBk4v8FzKryZ7f9sBRAUcEoZBWP2zO3DRyCBAl149L9nJRSNm43OhXMDp-1vbwF9D2ei9ShqwU_ZFbgf4kTh73q7a_7ouDsTbCz188CGadD9DRpMgc_lYtvkjUIUr1OoqFNTPekPcz9fxa7JRBt0kqmYQG5BugxPVO3KCrx8QmZNTeyBt1SwZZIjGQ%2Fvna-potal-chu-tich-quoc-hoi-tran-thanh-man-nhan-danh-hieu-giao-su-danh-du-tai-dai-hoc-quoc-gia-a-au-9209902-1575x886.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQbAl80u4uBk4v8FzKryZ7f9sBRAUcEoZBWP2zO3DRyCBAl149L9nJRSNm43OhXMDp-1vbwF9D2ei9ShqwU_ZFbgf4kTh73q7a_7ouDsTbCz188CGadD9DRpMgc_lYtvkjUIUr1OoqFNTPekPcz9fxa7JRBt0kqmYQG5BugxPVO3KCrx8QmZNTeyBt1SwZZIjGQ/vna-potal-chu-tich-quoc-hoi-tran-thanh-man-nhan-danh-hieu-giao-su-danh-du-tai-dai-hoc-quoc-gia-a-au-9209902-1575x886.jpg.avif?w=1200&ssl=1&quality=75"></div>
 
 越南国会主席陈青敏在欧亚国立大学发表政策演讲。（图片来源：越通社）
 
@@ -2329,6 +2329,12 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 *2026-12-23 08:54｜更新：2026-12-23 13:08｜Nhan Dan Online*
 
 2026年12月23日上午，越南国家银行所公布的越盾对美元的中心汇率为25722。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3fAEkTI0JuENgfjYVWas5PKNtENCKQ4a4uVO6kRc6ybg/ty-gia-1179.jpg.webp?w=1200&ssl=1&quality=75"></div>
+
+2026年12月24日星期四 14:45
+
+2026年是实施《2026—2030年经济社会发展五年计划》的开局之年，越南提出了实现突破性增长的目标。在此背景下，货币政策继续肩负重要使命，既要保障宏观经济各项平衡稳定，又要支持筹集和配置经济发展所需的资源。
 
 標籤：越南外汇、黄金市场、越盾、美元、越南国家银行、中心汇率、'越南外汇、中心汇率'
 
@@ -2636,38 +2642,6 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 
 ---
-### 越共中央总书记、国家主席苏林：忠诚、精干、先锋是军队青年锻炼的方针
-
-*2026-12-22 20:30｜更新：2026-12-22 21:39｜Nhan Dan Online*
-
-值此越南人民军建军82周年暨全民国防日37周年之际，12月22日下午，越共中央总书记、国家主席、中央军委书记苏林在河内会见了2026年军队优秀青年代表。
-
-会上的报告显示，全军青年在训练、战备、正规化建设，维护边境、海洋和岛屿主权，劳动生产以及执行国际任务等方面发挥了先锋作用。
-
-紧扣2026年“决心研究，生产先进、现代化武器装备”主题，全军青年提出了2万多项创新设想。2025年和2026年两年间，军队青年创新奖共吸引12个领域的1716项科研成果参评，其中874项获奖。
-
-2025年和2026年，数十万名干部、团员和青年参与帮助群众克服自然灾害造成的影响，筹集超过1550亿越盾，帮助群众克服困难；组织义诊、健康咨询，并为超过27.5万人次免费发放药品。
-
-截至2026年12月17日，全军各单位青年参与搜寻、归集烈士遗骸，共归集5817具，完成率达83.1%。
-
-会上，来自海军部队、边防部队和军队工业与电信集团的军队青年代表分享了自身锻炼和奋斗的成果，并表示决心出色完成各项任务。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmSsaGxcxHRsyjIdngYtyZTLOq8QhIS6bQ-9fmyiJMmct4EJGKgfneQw0A7vPw6my6USn4c_GatoaLjfonqskfzH6LXIQan4sCmwHcB4z8WyFRgxA0X0coLdGGrCrjarhPdqYJtjO8VQ28TOPwNEzQpo%2Fvnanet-potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-mat-thanh-nien-quan-doi-tieu-bieu-nam.jpg.avif&q=75"></div><p align="center"><em>越共中央总书记、国家主席、中央军委书记苏林与军队优秀青年代表合影。</em></p>
-
-越共中央总书记、国家主席苏林在会上发表讲话时强调，建设现代化军队，首先必须拥有现代化的军。武器可以采购，技术可以转让，但智慧、胆识和战斗意志的锤炼，没有人能够代替。
-
-苏林总书记、国家主席要求军队青年以“忠诚、精干、先锋”为锻炼方针。其中，要忠于祖国、忠于党、忠于人民；不断学习，提高专业水平，掌握现代化武器装备和技术；主动承担新任务、艰巨任务，敢于思考、敢于行动、敢于为共同利益承担责任。
-
-对于各级党委、指挥机关和职能部门，苏林总书记、国家主席建议及早发现、吸引和培养人才；根据任务要求改革教育、培训和训练工作；大胆向年轻人交付新任务、艰巨任务，并做到人尽其才、适时重用。
-
-苏林总书记、国家主席指出，要切实关心部队的住房、收入、学习和研究条件以及物质和精神生活，尤其是工作在偏远地区、边境和海岛地区的年轻干部；进一步关心女军人和少数民族青年。同时，要协调做好职业指导、职业培训工作，为完成兵役的青年提供就业支持。
-
-苏林总书记、国家主席建议中央军委和国防部将关心、培养青年一代视为一项长期战略任务，保护那些敢于为共同利益思考、行动的人。（完）
-
-標籤：苏林、军队优秀青年、军队青年创新奖、烈士遗骸归集、全民国防日、'苏林、全民国防日'
-
-
----
 ### 黎明兴总理与第十四届中央委员会候补委员知识更新培训班学员开展专题交流【组图】
 
 *2026-12-23 15:25｜更新：2026-12-23 18:59｜Nhan Dan Online*
@@ -2684,7 +2658,7 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 12月23日，越共中央政治局委员、政府副总理、国防部长潘文江大将在河内会见了柬埔寨内政部国务秘书森里·迪（Somrith Di）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo0qWo9YJnPSd6cRBYPUlPYGHkO3i02eaoDnB-9VyY4dbg%2F01-3086.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo0qWo9YJnPSd6cRBYPUlPYGHkO3i02eaoDnB-9VyY4dbg/01-3086.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 会见中，潘文江大将和森里·迪大将对越柬双边关系全面发展，特别是在政治、外交、国防安全、经济、贸易、投资、文化、教育培训和民间交流等领域取得的积极进展表示高兴。其中，国防与安全合作继续成为双边关系的重要支柱之一。
 
@@ -2706,19 +2680,19 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 全国数字扫盲模式推广会议11月23日上午召开，会议主会场设在国会大厦的延鸿厅，并通过线上方式连线各地及各相关机构。越共中央总书记、国家主席苏林出席并发表讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfBQgpyYczCLwjQTJW8PPN1GiEkfynkEv5aDN_Z3bbbot9m8NEQtuaNyG3Qs47Fh52g%2F20261223-bnd-7567jpg.jpg.avif&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林，国会主席陈青敏以及各位代表前来出席会议。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfBQgpyYczCLwjQTJW8PPN1GiEkfynkEv5aDN_Z3bbbot9m8NEQtuaNyG3Qs47Fh52g/20261223-bnd-7567jpg.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>越共中央总书记、国家主席苏林，国会主席陈青敏以及各位代表前来出席会议。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfBQgpyYczCLwjQTJW8PPN1FU1O_M3E_8SQtFkZ2SJfhP%2F20261223-bnd.jpg.avif&q=75"></div><p align="center"><em>苏林总书记、国家主席在数字扫盲模式推广运营数据中心的留言簿上留言。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfBQgpyYczCLwjQTJW8PPN1FU1O_M3E_8SQtFkZ2SJfhP/20261223-bnd.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>苏林总书记、国家主席在数字扫盲模式推广运营数据中心的留言簿上留言。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfBQgpyYczCLwjQTJW8PPN1FehUx3L_NCsiv1Fcsuab149m8NEQtuaNyG3Qs47Fh52g%2F20261223-bnd-7941jpg.jpg.avif&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林，国会主席陈青敏以及党和国家领导人在数字扫盲模式推广运营数据中心。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfBQgpyYczCLwjQTJW8PPN1FehUx3L_NCsiv1Fcsuab149m8NEQtuaNyG3Qs47Fh52g/20261223-bnd-7941jpg.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>越共中央总书记、国家主席苏林，国会主席陈青敏以及党和国家领导人在数字扫盲模式推广运营数据中心。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfBQgpyYczCLwjQTJW8PPN1HT6MI0hXGVu57_Mkf1a67_J_qCQ0WvAxDacU64z4HPug%2F20261223-bnd-1391.jpg.avif&q=75"></div><p align="center"><em>国会主席陈青敏以及各位领导代表出席会议。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfBQgpyYczCLwjQTJW8PPN1HT6MI0hXGVu57_Mkf1a67_J_qCQ0WvAxDacU64z4HPug/20261223-bnd-1391.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>国会主席陈青敏以及各位领导代表出席会议。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfBQgpyYczCLwjQTJW8PPN1GoygxcUZg9Q3UOPTnzbmCg9m8NEQtuaNyG3Qs47Fh52g%2F20261223-bnd-7543jpg.jpg.avif&q=75"></div><p align="center"><em>各位领导听取关于数字扫盲模式推广运营数据中心的讲解和报告。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfBQgpyYczCLwjQTJW8PPN1GoygxcUZg9Q3UOPTnzbmCg9m8NEQtuaNyG3Qs47Fh52g/20261223-bnd-7543jpg.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>各位领导听取关于数字扫盲模式推广运营数据中心的讲解和报告。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfBQgpyYczCLwjQTJW8PPN1FYpO1C-s-dTL8RQpvrSW8rJ_qCQ0WvAxDacU64z4HPug%2F20261223-bnd-1808.jpg.avif&q=75"></div><p align="center"><em>各位领导参观数字扫盲模式推广运营数据中心。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfBQgpyYczCLwjQTJW8PPN1FYpO1C-s-dTL8RQpvrSW8rJ_qCQ0WvAxDacU64z4HPug/20261223-bnd-1808.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>各位领导参观数字扫盲模式推广运营数据中心。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfBQgpyYczCLwjQTJW8PPN1F1Es2FYIjnYauKiN84XxDmJ_qCQ0WvAxDacU64z4HPug%2F20261223-bnd-8143.jpg.avif&q=75"></div><p align="center"><em>各位领导听取关于数字扫盲模式推广运营数据中心。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfBQgpyYczCLwjQTJW8PPN1F1Es2FYIjnYauKiN84XxDmJ_qCQ0WvAxDacU64z4HPug/20261223-bnd-8143.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>各位领导听取关于数字扫盲模式推广运营数据中心。</em></p>
 
 標籤：苏林、陈青敏、数字扫盲运动、数字扫盲、'苏林、数字扫盲'
 
@@ -2728,7 +2702,7 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 *2026-12-23 10:19｜更新：2026-12-23 13:08｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjTCCtlrsyfjGPj2hqZIFjbwIlD7DRvjO1IpW_A8Wjv5w%2F1000000420.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjTCCtlrsyfjGPj2hqZIFjbwIlD7DRvjO1IpW_A8Wjv5w/1000000420.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越共中央委员，《人民报》社总编辑，中央宣教部副部长，第十一届越南新闻工作者协会党委书记、主席黎国明同志再次当选第十二届越南新闻工作者协会主席。
 
@@ -2758,7 +2732,7 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 12月22日，越共中央委员、越南国会民族委员会主席林文敏率领越南国会民族委员会工作代表团在老挝礼节性拜会老挝人民革命党中央政治局委员、国会主席宋赛·西潘敦。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTrPKBUoND5hvhpiZBKAp0OD0QGRdckFf7w62w-SnvZLmB3M6lPWFQi3vjoKkfr-XF7Lbkd6_GnJhy1F52WMTWiKaN6D7NgioaJQKJgt9xz9EzX-e_G9ddURLbmS_VfxUjJQG6cBCKPmR6ZaU4GqoLaZ_OYA_rjYcqgg5W9wISZ4ejZpGtA2Y_9cAKbBBFECKWc%2Fvnanet-potal-viet-nam-lao-tang-cuong-hop-giua-cac-co-quan-cua-hai-quoc-hoi-lam-sau-sac-quan-he-gan-ket-chien-luoc-giua-hai-nuoc.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTrPKBUoND5hvhpiZBKAp0OD0QGRdckFf7w62w-SnvZLmB3M6lPWFQi3vjoKkfr-XF7Lbkd6_GnJhy1F52WMTWiKaN6D7NgioaJQKJgt9xz9EzX-e_G9ddURLbmS_VfxUjJQG6cBCKPmR6ZaU4GqoLaZ_OYA_rjYcqgg5W9wISZ4ejZpGtA2Y_9cAKbBBFECKWc/vnanet-potal-viet-nam-lao-tang-cuong-hop-giua-cac-co-quan-cua-hai-quoc-hoi-lam-sau-sac-quan-he-gan-ket-chien-luoc-giua-hai-nuoc.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 据越通社驻老挝记者报道，老挝国会主席宋赛·西潘敦在会见中强调，老挝国会始终重视培育和发展老越伟大友谊、特殊团结、全面合作和战略对接关系；同时为两国国会专门机构加强协调、监督政策落实、分享经验以及支持各地方，特别是边境地区和少数民族聚居区创造便利条件。
 
@@ -2788,7 +2762,7 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 12月22日下午，越共中央政治局委员、中央书记处常务书记陈锦秀与中央工作岗位设置和编制管理指导委员会举行工作会谈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FOgLxTpbmDf3udri1H4m_KtCk8ADIzU0vqW4MLFn6ng2leCKtC8kGN4xFe4bjf-P4W_DsFespLQAxghkKSHOIpxGTQgBZ6zHAP6SpLl8pAGM%2F2aoborlvczyjd0ltaw6mbjidm24yiqhfk71plhww.jpg.avif&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林主持会议。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/OgLxTpbmDf3udri1H4m_KtCk8ADIzU0vqW4MLFn6ng2leCKtC8kGN4xFe4bjf-P4W_DsFespLQAxghkKSHOIpxGTQgBZ6zHAP6SpLl8pAGM/2aoborlvczyjd0ltaw6mbjidm24yiqhfk71plhww.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>越共中央总书记、国家主席苏林主持会议。</em></p>
 
 標籤：越共中央书记处常务书记陈锦秀、工作岗位、编制管理、越共中央组织部部长阮维玉、最高人民法院院长阮文广、'越共中央书记处常务书记陈锦秀、最高人民法院院长阮文广'
 
@@ -2798,7 +2772,7 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 *2026-12-22 21:10｜更新：2026-12-22 21:39｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw1ixmiZogbVF5ca0-Ma61yusdhUCvw7WftUTj2eutdY1Q%2F1-3825.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw1ixmiZogbVF5ca0-Ma61yusdhUCvw7WftUTj2eutdY1Q/1-3825.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 12月22日下午，越南国会主席陈青敏在国会大厦会见了前来辞行拜会的白俄罗斯驻越南特命全权大使弗拉基米尔·巴拉维科夫（Uladzimir Baravikou）。
 
@@ -2830,7 +2804,7 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 
 五项要求重点包括：在机构调整后重新组织工作，明确各工作岗位的责任；以工作要求为依据选拔、安排、考核和培养干部；解决职责分工、分级和分权方面存在的问题；根据发展要求和服务人民的实际任务，合理分配2027—2031年阶段的编制；强化负责人对数据质量和人员配置方案的责任。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmSsaGxcxHRsyjIdngYtyZTLGEhk5FYdcbXwmHObzscNC44ZsSasBenY-QaHISE0nAmjyFczr6B0y0fmcagHfh29Sg7QL8L_uxJLkMpBIETYBnRBTjxgL0tDzLWwyEDOBW66rJz5KdfwYmocaR0dv2-k%2Fvnanet-potal-phien-hop-ban-chi-dao-trung-uong-ve-vi-tri-viec-lam-va-quan-ly-bien-che.jpg.avif&q=75"></div><p align="center"><em>中央书记处常务书记陈锦秀发表总结讲话。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmSsaGxcxHRsyjIdngYtyZTLGEhk5FYdcbXwmHObzscNC44ZsSasBenY-QaHISE0nAmjyFczr6B0y0fmcagHfh29Sg7QL8L_uxJLkMpBIETYBnRBTjxgL0tDzLWwyEDOBW66rJz5KdfwYmocaR0dv2-k/vnanet-potal-phien-hop-ban-chi-dao-trung-uong-ve-vi-tri-viec-lam-va-quan-ly-bien-che.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>中央书记处常务书记陈锦秀发表总结讲话。</em></p>
 
 陈锦秀同志强调，各级党委书记和机关负责人必须直接领导、指导相关工作，并对其管理范围内的数据质量、工作岗位目录和编制方案负责。对于进度滞后或未达到要求的情况，必须查明原因，明确责任人并确定整改期限。
 
@@ -2841,6 +2815,38 @@ APEC 2027也将为越南向国际客群展示文化、美食、艺术和特色�
 会上，中央书记处常务书记分配了各项任务，并要求指导委员会成员努力在2027年第一季度完成各项任务。（完）
 
 標籤：越共中央书记处常务书记、陈锦秀、中央工作岗位设置和编制管理指导委员会、精简编制、'越共中央书记处常务书记、精简编制'
+
+
+---
+### 越共中央总书记、国家主席苏林：忠诚、精干、先锋是军队青年锻炼的方针
+
+*2026-12-22 20:30｜更新：2026-12-22 21:39｜Nhan Dan Online*
+
+值此越南人民军建军82周年暨全民国防日37周年之际，12月22日下午，越共中央总书记、国家主席、中央军委书记苏林在河内会见了2026年军队优秀青年代表。
+
+会上的报告显示，全军青年在训练、战备、正规化建设，维护边境、海洋和岛屿主权，劳动生产以及执行国际任务等方面发挥了先锋作用。
+
+紧扣2026年“决心研究，生产先进、现代化武器装备”主题，全军青年提出了2万多项创新设想。2025年和2026年两年间，军队青年创新奖共吸引12个领域的1716项科研成果参评，其中874项获奖。
+
+2025年和2026年，数十万名干部、团员和青年参与帮助群众克服自然灾害造成的影响，筹集超过1550亿越盾，帮助群众克服困难；组织义诊、健康咨询，并为超过27.5万人次免费发放药品。
+
+截至2026年12月17日，全军各单位青年参与搜寻、归集烈士遗骸，共归集5817具，完成率达83.1%。
+
+会上，来自海军部队、边防部队和军队工业与电信集团的军队青年代表分享了自身锻炼和奋斗的成果，并表示决心出色完成各项任务。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmSsaGxcxHRsyjIdngYtyZTLOq8QhIS6bQ-9fmyiJMmct4EJGKgfneQw0A7vPw6my6USn4c_GatoaLjfonqskfzH6LXIQan4sCmwHcB4z8WyFRgxA0X0coLdGGrCrjarhPdqYJtjO8VQ28TOPwNEzQpo%2Fvnanet-potal-tong-bi-thu-chu-tich-nuoc-to-lam-gap-mat-thanh-nien-quan-doi-tieu-bieu-nam.jpg.avif&q=75"></div><p align="center"><em>越共中央总书记、国家主席、中央军委书记苏林与军队优秀青年代表合影。</em></p>
+
+越共中央总书记、国家主席苏林在会上发表讲话时强调，建设现代化军队，首先必须拥有现代化的军。武器可以采购，技术可以转让，但智慧、胆识和战斗意志的锤炼，没有人能够代替。
+
+苏林总书记、国家主席要求军队青年以“忠诚、精干、先锋”为锻炼方针。其中，要忠于祖国、忠于党、忠于人民；不断学习，提高专业水平，掌握现代化武器装备和技术；主动承担新任务、艰巨任务，敢于思考、敢于行动、敢于为共同利益承担责任。
+
+对于各级党委、指挥机关和职能部门，苏林总书记、国家主席建议及早发现、吸引和培养人才；根据任务要求改革教育、培训和训练工作；大胆向年轻人交付新任务、艰巨任务，并做到人尽其才、适时重用。
+
+苏林总书记、国家主席指出，要切实关心部队的住房、收入、学习和研究条件以及物质和精神生活，尤其是工作在偏远地区、边境和海岛地区的年轻干部；进一步关心女军人和少数民族青年。同时，要协调做好职业指导、职业培训工作，为完成兵役的青年提供就业支持。
+
+苏林总书记、国家主席建议中央军委和国防部将关心、培养青年一代视为一项长期战略任务，保护那些敢于为共同利益思考、行动的人。（完）
+
+標籤：苏林、军队优秀青年、军队青年创新奖、烈士遗骸归集、全民国防日、'苏林、全民国防日'
 
 
 ---

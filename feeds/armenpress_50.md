@@ -1,8 +1,46 @@
+### 亚美尼亚登记就业岗位数量创历史新高
+
+*2026-12-24 15:40*
+
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/24/M9HBuUYVgLgt678wkxP8fzjxxQksppz4RbdSamvh.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>亚美尼亚登记就业岗位数量创历史新高</em></p>
+
+亚美尼亚总理尼科尔.帕什尼扬在12月24日内阁会议上宣布，2026年11月亚美尼亚登记就业岗位数量创历史新高。
+
+“登记就业岗位为858，469个，与2026年10月相比增加8，728个，与2025年11月相比增加75，637个，与2017年11月相比增加319，116个。工资总额为2987.63亿德拉姆，比2026年10月增长7.2%，比2025年11月增长20%，比2017年11月增长228%。”
+
+他补充说，2026年11月平均工资为348，019德拉姆，比2025年11月增长6.3%，比2017年11月增长106%。
+
+
+---
+### 帕什尼扬提议公布与卢卡申科的闭门谈话记录
+
+*2026-12-24 15:40*
+
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/24/PHQWUEGzRfOQ59XOQnLLNi6y3iVwZvNuoTYLZHO6.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>帕什尼扬提议公布与卢卡申科的闭门谈话记录</em></p>
+
+亚美尼亚总理尼科尔.帕什尼扬向白俄罗斯方面提议，公布最高欧亚经济理事会闭门会议期间他与白俄罗斯总统亚历山大.卢卡申科之间对话的记录。
+
+据亚美尼亚通讯社报道，帕什尼扬于12月24日内阁会议后对记者发表讲话、谈及白俄罗斯总统亚历山大.卢卡申科的声明时宣布了这一提议。
+
+12月22日，在圣彼得堡举行的最高欧亚经济理事会会议期间，卢卡申科为其此前的言论向亚美尼亚人民道歉。然而，他随后对记者说，在闭门会议期间他曾告诉帕什尼扬，“亚美尼亚当局应对局势负责，不应在亚美尼亚边界之外寻找责任人。”
+
+在评论白俄罗斯总统向亚美尼亚人民道歉一事时，帕什尼扬说：“我赞赏他发表了这样的声明。我不能不赞赏。”
+
+总理表示，最高欧亚经济理事会闭门会议期间的讨论已被记录。
+
+“确实，记录是保密的，但我同意我们可以与白俄罗斯达成协议，将我们的谈话公开，这样我们就不会随后去找记者炫耀谁说了什么、怎么说的。我向白俄罗斯方面提议：我们干脆公布我们谈话的那部分，”帕什尼扬说。
+
+帕什尼扬表示，他认为利用媒体来解释他们谈话中所说的内容不认真的做法。
+
+“我们干脆公布我们谈话的那部分，让所有人都能读到、看到或观看，看看谁说了什么、怎么说的、说了多少、谁说得好、谁说得不好。我没有别的要说了，”帕什尼扬总结道。
+
+
+---
 ### 亚美尼亚与突尼斯讨论深化双边贸易合作
 
 *2026-12-24 10:43*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F24%2FTwsKcMUn0Bt0KgMyJ05h5HrpHprNXk2byqpjjq3N.webp&q=75"></div><p align="center"><em>亚美尼亚与突尼斯讨论深化双边贸易合作</em></p>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/24/TwsKcMUn0Bt0KgMyJ05h5HrpHprNXk2byqpjjq3N.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>亚美尼亚与突尼斯讨论深化双边贸易合作</em></p>
 
 亚美尼亚外交与国际贸易部副部长阿尼.阿韦蒂斯相在访问突尼斯期间，于12月23日会见了突尼斯贸易和出口发展部长萨米尔.阿比德。
 
@@ -16,7 +54,7 @@
 
 *2026-12-23 10:58*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F22%2FQJ1q6rz20KLCsyVJriT5kExSsGSzRads8Pf7Nz4J.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/22/QJ1q6rz20KLCsyVJriT5kExSsGSzRads8Pf7Nz4J.webp?w=800&ssl=1&quality=75"></div>
 
 俄罗斯副总理阿列克谢.奥韦尔丘克在新闻简报会上告诉记者，亚美尼亚与俄罗斯之间的贸易今年有所下降。
 
@@ -32,7 +70,7 @@
 
 *2026-12-23 10:58*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F22%2Fk1Vsd95wRo68VvqcEIp9nUIh0hpx3Dahe7RCx0UH.webp&q=75"></div><p align="center"><em>迈阿密宣言的实施将为加强欧亚经济联盟和独联体内的贸易和经济联系创造新机遇：帕什尼扬</em></p>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/22/k1Vsd95wRo68VvqcEIp9nUIh0hpx3Dahe7RCx0UH.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>迈阿密宣言的实施将为加强欧亚经济联盟和独联体内的贸易和经济联系创造新机遇：帕什尼扬</em></p>
 
 亚美尼亚总理尼科尔.帕什尼扬在最高欧亚经济理事会扩大会议上的讲话中，谈到了12月15日在迈阿密G20峰会期间签署的宣言。
 
@@ -50,7 +88,7 @@
 
 *2026-12-22 20:26*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F22%2FrLrybTUzPdDGufJuWTyfpAtHV1xdk95gPjiU69aq.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/22/rLrybTUzPdDGufJuWTyfpAtHV1xdk95gPjiU69aq.webp?w=800&ssl=1&quality=75"></div>
 
 俄罗斯、白俄罗斯、哈萨克斯坦和吉尔吉斯斯坦总统在圣彼得堡欧亚经济联盟峰会成果后通过的联合声明中表示，希望亚美尼亚在2027年12月1日前就继续留在欧亚经济联盟举行全民公投。据亚美尼亚通讯社报道，这一内容在克里姆林宫官方网站上的文件中发布的。
 
@@ -66,7 +104,7 @@
 
 *2026-12-22 20:25*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F22%2F4hL3UqucqskDL8U6O9shVuFWifn1FkT4ibmbyhlC.webp&q=75"></div><p align="center"><em>卢卡申科向亚美尼亚人道歉</em></p>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/22/4hL3UqucqskDL8U6O9shVuFWifn1FkT4ibmbyhlC.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>卢卡申科向亚美尼亚人道歉</em></p>
 
 白俄罗斯总统亚历山大.卢卡申科在最高欧亚经济理事会扩大会议上发表讲话时向亚美尼亚人道歉。
 
@@ -86,7 +124,7 @@
 
 亚美尼亚总理尼科尔.帕什尼扬参加了欧亚经济最高理事会的闭门小范围会议。据亚美尼亚通讯社报道，会议由俄罗斯联邦总统弗拉基米尔.普京主持。闭门形式会议结束后，欧亚经济最高理事会扩大形式会议开始。此前，俄罗斯总统新闻秘书德米特里.佩斯科夫在接受《消息报》采访时指出，亚美尼亚未来继续参与欧亚经济联盟的问题将在12月22日于圣彼得堡举行的欧亚经济最高理事会会议上讨论。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F22%2FeTrPzawbDjvffaJxCStCBRstezB1ryta3h26XMij.webp&q=75"></div><p align="center"><em>总理参加了欧亚经济联盟非公开小范围会议</em></p>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/22/eTrPzawbDjvffaJxCStCBRstezB1ryta3h26XMij.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>总理参加了欧亚经济联盟非公开小范围会议</em></p>
 
 亚美尼亚总理尼科尔.帕什尼扬参加了欧亚经济最高理事会的闭门小范围会议。
 
@@ -102,7 +140,7 @@
 
 *2026-12-22 17:11*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F09%2F24%2FMxjaEQswyTKzjj7wjPiwKjtFvwokm2Dh4JI87Ug1.webp&q=75"></div><p align="center"><em>佩斯科夫称亚美尼亚计划就欧亚经济联盟与欧盟之间的选择举行的全民公投是“不可逆转点”</em></p>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/09/24/MxjaEQswyTKzjj7wjPiwKjtFvwokm2Dh4JI87Ug1.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>佩斯科夫称亚美尼亚计划就欧亚经济联盟与欧盟之间的选择举行的全民公投是“不可逆转点”</em></p>
 
 俄罗斯总统新闻秘书德米特里.佩斯科夫认为，2027年在亚美尼亚计划举行的全民公投是亚美尼亚在欧亚经济联盟和欧盟之间做选择问题上的“不可逆转点”。
 
@@ -130,7 +168,7 @@
 
 亚美尼亚共和国与摩洛哥王国外交部之间的首次政治磋商在拉巴特举行。亚美尼亚外交与国际贸易部表示，磋商由亚美尼亚外交与国际贸易部副部长阿尼.阿韦蒂斯扬和摩洛哥外交、非洲合作及海外摩洛哥人事务部国际政治事务总司长福阿德.亚祖尔主持。双方将首次政治磋商以及两国外长阿拉拉特.米尔佐扬和纳赛尔.布里塔在联合国大会第81届会议期间举行的会晤描述为重要步骤，这些步骤为深化双边关系注入了新动力。双方讨论了
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F22%2FRIyUfBZMl4Zo6VKb7XBk7UFOMOD7dZQATwjBbZMR.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/22/RIyUfBZMl4Zo6VKb7XBk7UFOMOD7dZQATwjBbZMR.webp?w=800&ssl=1&quality=75"></div>
 
 亚美尼亚共和国与摩洛哥王国外交部之间的首次政治磋商在拉巴特举行。
 
@@ -152,7 +190,7 @@
 
 亚美尼亚总理尼科尔.帕什尼扬已抵达俄罗斯圣彼得堡进行为期两天的工作访问。据亚美尼亚总理办公室发布的声明，圣彼得堡市长亚历山大.贝格洛夫在普尔科沃国际机场迎接了帕什尼扬。12月21日，尼科尔.帕什尼扬将参加独立国家联合体领导人非正式峰会。欧亚经济最高理事会会议将于12月22日在圣彼得堡举行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F21%2F8MiG4dfQBKWDVCIiJjObNsLyqluZv2dRIA441d1e.webp&q=75"></div><p align="center"><em>尼科尔.帕什尼扬抵达圣彼得堡</em></p>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/21/8MiG4dfQBKWDVCIiJjObNsLyqluZv2dRIA441d1e.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>尼科尔.帕什尼扬抵达圣彼得堡</em></p>
 
 亚美尼亚总理尼科尔.帕什尼扬已抵达俄罗斯圣彼得堡进行为期两天的工作访问。
 
@@ -168,7 +206,7 @@
 
 *2026-12-21 22:08*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F21%2FbHZ9LJIWtYcAZSFUQyss3PuWZVuD50DeCrOUDRA0.webp&q=75"></div><p align="center"><em>普京在圣彼得堡迎接帕什尼扬</em></p>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/21/bHZ9LJIWtYcAZSFUQyss3PuWZVuD50DeCrOUDRA0.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>普京在圣彼得堡迎接帕什尼扬</em></p>
 
 俄罗斯总统弗拉基米尔.普京在圣彼得堡独联体国家领导人非正式峰会前迎接了亚美尼亚总理尼科尔.帕什尼扬。两位领导人握手互致问候并合影。
 
@@ -182,7 +220,7 @@
 
 *2026-12-21 22:08*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F21%2FnGluceM0sLyFlKSoyEb6YCysPb000qHqOlXP69qX.webp&q=75"></div><p align="center"><em>总理参加了独联体非正式峰会</em></p>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/21/nGluceM0sLyFlKSoyEb6YCysPb000qHqOlXP69qX.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>总理参加了独联体非正式峰会</em></p>
 
 亚美尼亚总理尼科尔.帕什尼扬在圣彼得堡参加了独联体成员国领导人非正式峰会。活动在鲍里斯.叶利钦总统图书馆举行。
 
@@ -196,7 +234,7 @@
 
 土耳其总统雷杰普.塔伊普.埃尔多安将签署关于“特朗普国际和平与繁荣之路”（TRIPP）项目的宣言描述为历史性步骤。据亚美尼亚通讯社报道，埃尔多安于12月21日在内阁会议后发表讲话、回顾其访美成果时作出了上述表态。“我与特朗普先生共同参加的另一项活动是国际和平与繁荣之路项目的签署仪式。我们朝着实现这一战略项目又迈出了历史性一步，该项目将途经亚美尼亚领土阿
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F21%2FGwKkUAFImPETZYW0Kdf3WVYG1S9xivqcHiP3QCg0.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/21/GwKkUAFImPETZYW0Kdf3WVYG1S9xivqcHiP3QCg0.webp?w=800&ssl=1&quality=75"></div>
 
 土耳其总统雷杰普.塔伊普.埃尔多安将签署关于“特朗普国际和平与繁荣之路”（TRIPP）项目的宣言描述为历史性步骤。
 
@@ -212,7 +250,7 @@
 
 *2026-12-21 22:08*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F21%2F3Ney8cjOvLh58L58JyafPVb3wfXjdPp8OBqyROED.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/21/3Ney8cjOvLh58L58JyafPVb3wfXjdPp8OBqyROED.webp?w=800&ssl=1&quality=75"></div>
 
 俄罗斯塔斯社社长安德烈.孔德拉绍夫在亚美尼亚通讯社成立108周年之际，向亚美尼亚通讯社社长纳里内.纳扎里扬及该社员工发去贺信。
 
@@ -228,7 +266,7 @@
 
 *2026-12-21 16:32*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F09%2F24%2FMxjaEQswyTKzjj7wjPiwKjtFvwokm2Dh4JI87Ug1.webp&q=75"></div><p align="center"><em>俄罗斯的出发点是亚美尼亚没有退出任何地方：佩斯科夫</em></p>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/09/24/MxjaEQswyTKzjj7wjPiwKjtFvwokm2Dh4JI87Ug1.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯的出发点是亚美尼亚没有退出任何地方：佩斯科夫</em></p>
 
 俄罗斯总统新闻秘书德米特里.佩斯科夫表示，俄罗斯的出发点是亚美尼亚没有退出任何联合一体化机构。
 
@@ -250,7 +288,7 @@
 
 调查委员会主席亚瑟.波戈相会见了伊朗驻亚美尼亚大使哈利勒.希尔戈拉米。据调查委员会新闻稿，波戈相感谢伊朗方面在其2026年11月16日至21日正式访问德黑兰期间给予的热情接待和高水平的组织工作。调查委员会主席特别强调了访问期间与伊朗执法和司法系统高级代表举行的会晤，这些会晤为就共同关心的问题进行全面和实质性讨论提供了机会。希尔戈拉米大使则谈及这些会晤，强调会晤期间达成的协议表明双边合作的
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F21%2F8S2mYx0DBm4AEss3PmTAeoaHQhg21VhVPFZFx5BQ.webp&q=75"></div><p align="center"><em>亚美尼亚调查委员会主席会见了伊朗大使</em></p>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/21/8S2mYx0DBm4AEss3PmTAeoaHQhg21VhVPFZFx5BQ.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>亚美尼亚调查委员会主席会见了伊朗大使</em></p>
 
 调查委员会主席亚瑟.波戈相会见了伊朗驻亚美尼亚大使哈利勒.希尔戈拉米。
 
@@ -266,13 +304,13 @@
 
 *2026-12-21 15:36*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F21%2FWfAfHBWXXZYqKAb2LkBLGSukuHIWN6LTSeIIMv7w.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/21/WfAfHBWXXZYqKAb2LkBLGSukuHIWN6LTSeIIMv7w.webp?w=800&ssl=1&quality=75"></div>
 
 即将结束在希腊外交使命的亚美尼亚驻希腊大使蒂格兰.姆克尔强会见了希腊国防部长尼科斯.登迪亚斯。
 
 据亚美尼亚大使馆发布的声明，大使向希腊国防部长对已成为亚美尼亚与希腊关系基石的防务合作进行质的推进，以及在军事教育、武装部队训练和军事技术合作领域的合作表示感谢。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F21%2F17UXN4C1nhlmZFKGiDKqfrEMmNlr9yfraRFE1ioa.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/21/17UXN4C1nhlmZFKGiDKqfrEMmNlr9yfraRFE1ioa.webp?w=800&ssl=1&quality=75"></div>
 
 大使强调，在所有领域发展双边关系将有助于在不久的将来把两国关系提升到更具雄心的水平。
 
@@ -288,7 +326,7 @@
 
 亚美尼亚总理尼科尔.帕什尼扬已启程对俄罗斯联邦进行为期两天的工作访问。据总理办公室称，帕什尼扬总理将于12月21日在圣彼得堡出席独联体领导人非正式峰会，随后于12月22日出席欧亚经济最高理事会会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F21%2FAlWLAFxlmgkjWNy1JDJIHtugxnf0XfDaNSsfh2zC.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/21/AlWLAFxlmgkjWNy1JDJIHtugxnf0XfDaNSsfh2zC.webp?w=800&ssl=1&quality=75"></div>
 
 亚美尼亚总理尼科尔.帕什尼扬已启程对俄罗斯联邦进行为期两天的工作访问。
 
@@ -302,7 +340,7 @@
 
 亚美尼亚总理尼科尔.帕什尼扬会见了格鲁吉亚总检察长乔治.格瓦拉基泽。据总理办公室发布的声明，帕什尼扬欢迎格鲁吉亚总检察长访问亚美尼亚，并强调了两国战略合作的重要性。总理指出，亚美尼亚和格鲁吉亚在各领域保持着强有力的合作，并表示相信司法领域的联系，包括打击跨境犯罪，将继续扩大和加强。在此背景下，总理强调了互访和密切对话的必要性。格鲁吉亚总检察长乔治.格瓦拉基泽指出，两国之间的友好关系也有助
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F21%2FAUCo1p3JreHi07AVN8kTUp4zB184kWV46eAlezAa.webp&q=75"></div><p align="center"><em>亚美尼亚总理会见格鲁吉亚总检察长</em></p>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/21/AUCo1p3JreHi07AVN8kTUp4zB184kWV46eAlezAa.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>亚美尼亚总理会见格鲁吉亚总检察长</em></p>
 
 亚美尼亚总理尼科尔.帕什尼扬会见了格鲁吉亚总检察长乔治.格瓦拉基泽。
 
@@ -318,7 +356,7 @@
 
 *2026-12-18 17:08*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F18%2FpHZbPPmgQZlRH04FWZD3Cyg2zvjzSszFysm3ZgzZ.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/18/pHZbPPmgQZlRH04FWZD3Cyg2zvjzSszFysm3ZgzZ.webp?w=800&ssl=1&quality=75"></div>
 
 Mehr媒体集团首席执行官穆罕默德迈赫迪.拉赫马蒂在亚美尼亚通讯社成立108周年之际，向亚美尼亚国家通讯社社长安妮.纳扎里扬发去贺信。
 
@@ -338,7 +376,7 @@ Mehr媒体集团首席执行官穆罕默德迈赫迪.拉赫马蒂在亚美尼亚
 
 *2026-12-18 16:06*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F18%2FO1kpgXSQX0QezUYyNvaa4ghOVZ6I3KLqeTP8mwqu.webp&q=75"></div><p align="center"><em>国民议会议长与联合国儿童基金会代表讨论了一些问题</em></p>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/18/O1kpgXSQX0QezUYyNvaa4ghOVZ6I3KLqeTP8mwqu.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>国民议会议长与联合国儿童基金会代表讨论了一些问题</em></p>
 
 议会议长鲁本.鲁比尼扬今天会见了联合国儿童基金会驻亚美尼亚代表加桑.哈利勒。议会其他代表和联合国儿童基金会驻亚美尼亚国家办事处代表也出席了会晤。
 
@@ -356,7 +394,7 @@ Mehr媒体集团首席执行官穆罕默德迈赫迪.拉赫马蒂在亚美尼亚
 
 *2026-12-18 16:06*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F18%2FRwckPLl5Fm6y4223cYbKmKIekYxhHwHfDZnNJ8hV.webp&q=75"></div><p align="center"><em>新宪法最重要的信息之一是亚美尼亚国家的持久延续理念：帕什尼扬</em></p>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/18/RwckPLl5Fm6y4223cYbKmKIekYxhHwHfDZnNJ8hV.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>新宪法最重要的信息之一是亚美尼亚国家的持久延续理念：帕什尼扬</em></p>
 
 亚美尼亚总理尼科尔.帕什尼扬表示，新宪法草案的最重要的信息之一是亚美尼亚国家延续性的理念。
 
@@ -380,7 +418,7 @@ Mehr媒体集团首席执行官穆罕默德迈赫迪.拉赫马蒂在亚美尼亚
 
 亚美尼亚安全委员会秘书阿伦·西蒙尼扬于12月18日会见了欧盟南高加索及格鲁吉亚危机问题特别代表玛格达莱娜.格罗诺。亚美尼亚安全委员会办公室在声明中表示，会晤重点关注亚美尼亚-欧盟关系的当前议程。官员们还讨论了地区事态发展。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F18%2Fco2aUxCZCLpe06rd1sHXHXfMw6TLJjt1EWOyTgdB.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/18/co2aUxCZCLpe06rd1sHXHXfMw6TLJjt1EWOyTgdB.webp?w=800&ssl=1&quality=75"></div>
 
 亚美尼亚安全委员会秘书阿伦·西蒙尼扬于12月18日会见了欧盟南高加索及格鲁吉亚危机问题特别代表玛格达莱娜.格罗诺。
 
@@ -392,7 +430,7 @@ Mehr媒体集团首席执行官穆罕默德迈赫迪.拉赫马蒂在亚美尼亚
 
 *2026-12-17 15:08*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F17%2Fr0dv33C7OZQvHbx88uXWkFPTZECeeKVH24rth3rk.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/17/r0dv33C7OZQvHbx88uXWkFPTZECeeKVH24rth3rk.webp?w=800&ssl=1&quality=75"></div>
 
 总理尼科尔.帕什尼扬在评论土耳其加入《特朗普国际和平与繁荣之路协议宣言》时表示，开放亚美尼亚与土耳其之间边境的路线图已经商定。
 
@@ -408,7 +446,7 @@ Mehr媒体集团首席执行官穆罕默德迈赫迪.拉赫马蒂在亚美尼亚
 
 *2026-12-17 15:08*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F17%2FDNLSykkscmans8sV0bKZh7zTfZb0lCe5mjITmGEv.webp&q=75"></div><p align="center"><em>帕什尼扬称埃尔多安在“特朗普之路”宣言上的签名确认了土耳其承认亚美尼亚边界</em></p>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/17/DNLSykkscmans8sV0bKZh7zTfZb0lCe5mjITmGEv.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>帕什尼扬称埃尔多安在“特朗普之路”宣言上的签名确认了土耳其承认亚美尼亚边界</em></p>
 
 总理尼科尔.帕什尼扬将土耳其总统雷杰普.塔伊普.埃尔多安在《特朗普国际和平与繁荣之路协议宣言》上的签名描述为土耳其承认亚美尼亚的边界和领土完整。
 
@@ -426,7 +464,7 @@ Mehr媒体集团首席执行官穆罕默德迈赫迪.拉赫马蒂在亚美尼亚
 
 *2026-12-17 15:07*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F17%2FNiRgXneWGgzaY9J7GCOFchs5srnhncvgZ2oB6P3i.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/17/NiRgXneWGgzaY9J7GCOFchs5srnhncvgZ2oB6P3i.webp?w=800&ssl=1&quality=75"></div>
 
 总理尼科尔.帕什尼扬表示，休尼克地区与伊朗接壤的亚美尼亚-阿塞拜疆边境路段必须尽快划定，以便开始建设TRIPP基础设施。
 
@@ -440,7 +478,7 @@ Mehr媒体集团首席执行官穆罕默德迈赫迪.拉赫马蒂在亚美尼亚
 
 *2026-12-17 15:07*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F17%2FFD6s5g9FOMC8eHlbHGIKyzcLFLeZgXnVQ0OdYjoL.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/17/FD6s5g9FOMC8eHlbHGIKyzcLFLeZgXnVQ0OdYjoL.webp?w=800&ssl=1&quality=75"></div>
 
 亚美尼亚总理尼科尔.帕什尼扬表示，关于亚美尼亚铁路网未来管理问题，到2027年1月底或2月初可能会有更明确的答案。
 
@@ -458,7 +496,7 @@ Mehr媒体集团首席执行官穆罕默德迈赫迪.拉赫马蒂在亚美尼亚
 
 *2026-12-17 15:07*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F17%2FNA9h5PFAI6xLucEV8TmXHXuHJF3l5N1ZaPW18hcD.webp&q=75"></div><p align="center"><em>帕什尼扬直到迈阿密才收到土耳其参与“特朗普之路”宣言的确认</em></p>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/17/NA9h5PFAI6xLucEV8TmXHXuHJF3l5N1ZaPW18hcD.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>帕什尼扬直到迈阿密才收到土耳其参与“特朗普之路”宣言的确认</em></p>
 
 亚美尼亚总理尼科尔.帕什尼扬在记者简报会上介绍了围绕土耳其参与的谈判情况。亚美尼亚方面直到迈阿密才收到确认，即土耳其也将签署“特朗普之路”宣言。
 
@@ -480,7 +518,7 @@ Mehr媒体集团首席执行官穆罕默德迈赫迪.拉赫马蒂在亚美尼亚
 
 格鲁吉亚不考虑加入“3+3”区域平台的可能性。格鲁吉亚副总理兼外交部长玛卡·博乔里什维利在接受《Rustavi 2》电视台采访时发表了上述言论。她补充说，重返独立国家联合体的问题也不在第比利斯的议程上。她指出，格鲁吉亚国内对恢复独联体成员国身份没有积极态度。“格鲁吉亚实际上没有这样的议程，”她重申。与此同时，据博乔里什维利称，
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F17%2FtFizGHdByIiEln4AxlsNTKn0J8fkpL82LGAwZ0QG.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/17/tFizGHdByIiEln4AxlsNTKn0J8fkpL82LGAwZ0QG.webp?w=800&ssl=1&quality=75"></div>
 
 格鲁吉亚不考虑加入“3+3”区域平台的可能性。
 
@@ -500,7 +538,7 @@ Mehr媒体集团首席执行官穆罕默德迈赫迪.拉赫马蒂在亚美尼亚
 
 总理尼科尔·帕什尼扬表示，亚美尼亚已与哈萨克斯坦就TRIPP亚美尼亚段的投资进行了初步讨论，但尚未作出最终决定。亚美尼亚国家通讯社在新闻简报会上询问帕什尼扬总理有关投资规模和时限以及待建基础设施的所有权问题。“我们谈论的是投资TRIPP的意愿。我们已与哈萨克斯坦进行了初步讨论，但尚未就此问题作出最终决定。正如我已经说过的，愿意投资的国家和公司数量相当多，我们需要
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F17%2FYV0x30WcX3m9Dk0fyWZtCT084TNJ6fVjApI8oAah.webp&q=75"></div><p align="center"><em>亚美尼亚与哈萨克斯坦初步讨论了在TRIPP亚美尼亚段投资的可能性</em></p>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/17/YV0x30WcX3m9Dk0fyWZtCT084TNJ6fVjApI8oAah.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>亚美尼亚与哈萨克斯坦初步讨论了在TRIPP亚美尼亚段投资的可能性</em></p>
 
 总理尼科尔·帕什尼扬表示，亚美尼亚已与哈萨克斯坦就TRIPP亚美尼亚段的投资进行了初步讨论，但尚未作出最终决定。
 
@@ -520,7 +558,7 @@ Mehr媒体集团首席执行官穆罕默德迈赫迪.拉赫马蒂在亚美尼亚
 
 *2026-12-17 13:23*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F17%2FqMDUjBJMHydHY8Y4YFdXchqJuZUuiPnCDnzPd5n1.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/17/qMDUjBJMHydHY8Y4YFdXchqJuZUuiPnCDnzPd5n1.webp?w=800&ssl=1&quality=75"></div>
 
 格鲁吉亚副总理兼外交部长玛卡.博乔里什维利表示，TRIPP项目的发展不会危及格鲁吉亚的过境重要性，相反，可能会增加整个地区的潜力和吸引力。
 
@@ -542,7 +580,7 @@ Mehr媒体集团首席执行官穆罕默德迈赫迪.拉赫马蒂在亚美尼亚
 
 总理尼科尔·帕什尼扬表示，通过签署特朗普国际和平与繁荣之路协议宣言，亚美尼亚正成为国际运输路线的关键组成部分。“考虑到南北方向，我们实质上正在进入‘和平十字路口’项目的实际实施阶段。梅格里路段正在开展工作，以清理TRIPP项目的潜在路线。我们在项目融资方面也没有问题；剩下的是我们要选择在实施过程中与哪个伙伴合作。但同样非常重要的是，我们要
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F17%2Frp38smH3RJSn5o5d6c1RhGd2lVUk5Fw91gvqFN2M.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/17/rp38smH3RJSn5o5d6c1RhGd2lVUk5Fw91gvqFN2M.webp?w=800&ssl=1&quality=75"></div>
 
 总理尼科尔·帕什尼扬表示，通过签署特朗普国际和平与繁荣之路协议宣言，亚美尼亚正成为国际运输路线的关键组成部分。
 
@@ -554,7 +592,7 @@ Mehr媒体集团首席执行官穆罕默德迈赫迪.拉赫马蒂在亚美尼亚
 
 *2026-12-17 13:22*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F17%2FdUm4tROxTYnyxGl5oWLDV4lN9qOfEBpr5oCpA5wD.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/17/dUm4tROxTYnyxGl5oWLDV4lN9qOfEBpr5oCpA5wD.webp?w=800&ssl=1&quality=75"></div>
 
 亚美尼亚政府在12月17日的内阁会议上通过相应决定，正式确定亚美尼亚政府参与成立TRIPP开发封闭式股份公司。相关决定被列入亚美尼亚内阁会议的同意议程。
 
@@ -574,7 +612,7 @@ Mehr媒体集团首席执行官穆罕默德迈赫迪.拉赫马蒂在亚美尼亚
 
 *2026-12-16 11:38*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F16%2FYska9BUKQArTDeZw2bkhEcTNkX6ugBBsncdiWDGX.webp&q=75"></div><p align="center"><em>国际权威媒体关注了尼科尔.帕什尼扬在G20期间在社交媒体上的活跃表现</em></p>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/16/Yska9BUKQArTDeZw2bkhEcTNkX6ugBBsncdiWDGX.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>国际权威媒体关注了尼科尔.帕什尼扬在G20期间在社交媒体上的活跃表现</em></p>
 
 亚美尼亚总理尼科尔.帕什尼扬在迈阿密G20峰会期间发布的社交媒体帖子走红全球，引起主要国际媒体关注。
 
@@ -596,7 +634,7 @@ BBC新闻发布了帕什尼扬拍摄的一段视频，他在视频中带粉丝�
 
 亚美尼亚总理尼科尔.帕什尼扬在该项目宣言签署仪式上将“特朗普国际和平与繁荣之路”（TRIPP）的扩展描述为历史性进展。他表示，TRIPP仍然是亚美尼亚与美国之间的双边项目，阿塞拜疆、土耳其、哈萨克斯坦和乌兹别克斯坦加入了该倡议。“自独立以来，亚美尼亚一直被排除在区域和全球项目之外。这是亚美尼亚第一次作为创始成员参与重大区域基础设施项目。TRIPP最初是
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F15%2FvqRuCikdYbXc5vVyIb3wyy35CHZ7DGhUtwqtOa9K.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/15/vqRuCikdYbXc5vVyIb3wyy35CHZ7DGhUtwqtOa9K.webp?w=800&ssl=1&quality=75"></div>
 
 亚美尼亚总理尼科尔.帕什尼扬在该项目宣言签署仪式上将“特朗普国际和平与繁荣之路”（TRIPP）的扩展描述为历史性进展。他表示，TRIPP仍然是亚美尼亚与美国之间的双边项目，阿塞拜疆、土耳其、哈萨克斯坦和乌兹别克斯坦加入了该倡议。
 
@@ -605,30 +643,6 @@ BBC新闻发布了帕什尼扬拍摄的一段视频，他在视频中带粉丝�
 他回顾说，亚美尼亚和阿塞拜疆去年在白宫草签了和平协议，并强调需要采取措施签署和批准该协议。
 
 “我们希望该项目将带来另一个历史性突破。我指的是亚美尼亚与土耳其之间边境的开放和外交关系的建立，这将是我们路线图的另一个重要组成部分，”帕什尼扬说。
-
-
----
-### 历史性事件：帕什尼扬总理的回应
-
-*2026-12-16 09:54*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FICq5you09OE%2Fhqdefault.jpg&q=75"></div>
-
-
----
-### 哈萨克斯坦和乌兹别克斯坦承诺向TRIPP投资超过3.5亿美元
-
-*2026-12-16 09:54*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F15%2FmYMsnYUaIXZwHGXXNJOMwD6QFWl3cXxa2DTMyIlx.webp&q=75"></div>
-
-美国总统唐纳德.特朗普在《特朗普国际和平与繁荣之路宣言》签署仪式上表示，哈萨克斯坦和乌兹别克斯坦已承诺向“特朗普国际和平与繁荣之路”（TRIPP）投资超过3.5亿美元。
-
-特朗普表示，哈萨克斯坦和乌兹别克斯坦将沿该路线建设铁路和其他关键基础设施。
-
-“这些国家将支持每年至少1100万吨的货运运输。这是一个巨大的贸易量。我们将共同确保这一不断增长的经济走廊取得成功。全世界都可以从这个基础设施项目中受益。TRIPP将促进和平、安全、稳定与合作，”特朗普说。
-
-特朗普称亚美尼亚总理尼科尔.帕什尼扬和阿塞拜疆总统伊利哈姆.阿利耶夫是强有力的领导人，并回顾他们去年在白宫草签了和平协议。他说，亚美尼亚和阿塞拜疆结束了一场持续30多年的冲突。
 
 
 ---
@@ -1010,11 +1024,19 @@ BBC新闻发布了帕什尼扬拍摄的一段视频，他在视频中带粉丝�
 
 
 ---
+### 历史性事件：帕什尼扬总理的回应
+
+*2026-12-16 09:54*
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/ICq5you09OE/hqdefault.jpg?w=800&ssl=1&quality=75"></div>
+
+
+---
 ### 他是冠军，是赢家——唐纳德.特朗普关于帕什尼扬
 
 *2026-12-15 10:33*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F12%2F15%2F22dGIfHaW2Svq5R3II5cYFxso9heISOX9ii70b9M.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/armenpress.am/storage/images/articles/2026/12/15/22dGIfHaW2Svq5R3II5cYFxso9heISOX9ii70b9M.webp?w=800&ssl=1&quality=75"></div>
 
 亚美尼亚总理尼科尔.帕什尼扬在G20峰会框架内于马拉戈庄园举行的招待会上发布了一段与美国总统唐纳德.特朗普的视频。
 
@@ -1028,34 +1050,4 @@ BBC新闻发布了帕什尼扬拍摄的一段视频，他在视频中带粉丝�
 
 *2026-12-02 20:58*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F2ON4ujwtxNQ%2Fhqdefault.jpg&q=75"></div>
-
-
----
-### 亚美尼亚在世界机器人奥林匹克公开赛中斩获两项冠军
-
-*2026-10-22 12:13｜阿尔梅努希·姆霍扬*
-
-在2026年世界机器人奥林匹克（WRO）国际公开锦标赛中，“久姆里”发展实验室（GDL）团队夺得欧洲和世界冠军头衔。亚美尼亚青年创新者在“未来创新者”（Future Innovators）类别高年龄组中凭借一款促进无障碍和教育的新颖机器人取得了这一成功。教育类非政府组织Contests Lab联合创始人兼赛事经理安吉拉·巴尔塔
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F22%2FFTdQ3KCeldVt66WJFNrmoY65BS6VT616Khi4cnvG.webp&q=75"></div><p align="center"><em>亚美尼亚在世界机器人奥林匹克公开赛中斩获两项冠军</em></p>
-
-在2026年世界机器人奥林匹克（WRO）国际公开锦标赛中，“久姆里”发展实验室（GDL）团队夺得欧洲和世界冠军头衔。亚美尼亚青年创新者在“未来创新者”（Future Innovators）类别高年龄组中凭借一款促进无障碍和教育的新颖机器人取得了这一成功。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F22%2FvK0wGepB0E3MzKXCkZrk5i086tZ29X5iSUCKoJ5Q.webp&q=75"></div>
-
-教育类非政府组织Contests Lab联合创始人兼赛事经理安吉拉·巴尔塔扬告诉“亚美尼亚通讯社”，来自世界各国的约250支队伍参加了10月13日至16日在克罗地亚首都萨格勒布举行的比赛。亚美尼亚派出了六支队伍参赛。两支参加“未来创新者”类别，四支参加“机器人任务”类别。所有参赛者都曾在亚美尼亚全国阶段赢得各自类别。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F22%2F18oCkbXWmP1NxxjYJa6DXTAjjh8Uvcv5m5t3926M.webp&q=75"></div>
-
-久姆里发展实验室团队展示了一款用于自动扫描书籍的机器人。它扫描一本书并将其内容转换为不同格式，包括视频、音频和幻灯片演示。该项目旨在帮助有阅读和视觉困难的人，以及需要学习大量文献、备考的学生。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F22%2FUcJekAWqFl1fvl9wdkGXRGaLS66ayMDMcVZjvRtA.webp&q=75"></div>
-
-团队成员包括15至16岁的西尔维·哈恰特良、埃伦·哈恰特良和大卫·彼得罗相。他们的教练是阿绍特·齐尔菲米扬。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Farmenpress.am%2Fstorage%2Fimages%2Farticles%2F2026%2F10%2F22%2FTxJ7mfcukLE2s9zvZ5qkAEeBsDq1TdG9d3fkdl6A.webp&q=75"></div>
-
-久姆里发展实验室成立于2021年。它促进儿童技术知识、工程技能和创新思维的发展。
-
-教育类非政府组织Contests Lab是世界机器人奥林匹克在亚美尼亚的官方代表。今年是该组织在亚美尼亚主办该奥林匹克赛事的第十周年。
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/2ON4ujwtxNQ/hqdefault.jpg?w=800&ssl=1&quality=75"></div>

@@ -178,7 +178,7 @@
 
 值得一提的是，现场还将通过“铃儿响叮当”互动节目进一步传递浓浓的圣诞气息。多位圣诞老人将亲临现场，与观众近距离互动并派发圣诞礼物，带来温馨而充满惊喜的难忘瞬间。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHz-h0xhAuNf2H7tDHRTesCUHUv2hveA1CJg_HGKG4Kdg/image3-20261224.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/LyhgKDDDiynWMz28ZagACdQEJVOZ6M7EScWWNybmjcHz-h0xhAuNf2H7tDHRTesCUHUv2hveA1CJg_HGKG4Kdg/image3-20261224.jpg.avif"></div>
 
 除了精彩的舞台演出，“璀璨拜寨”还专门设置了互动体验空间，鼓励参与者彼此连接、分享喜悦，共同珍藏年末的美好回忆。
 
@@ -1304,7 +1304,7 @@
 
 广宁地处国际贸易通道，拥有250多公里海岸线、约6100平方公里海域和数千座岛屿，具有得天独厚的地缘经济优势。这片海域不仅将广宁与越南北部重点经济区紧密相连，也为广宁加强与区域及世界各地的联系创造了有利条件。海港、公路、内河航道、国际机场和口岸等基础设施，为构建大规模供应链、服务网络和贸易网络奠定了坚实基础。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfHOfu2H9_zryYkipRy8Jtu6QUyHmDtQPXvuylpQXpxWLDLQBJwkwAxuhtx4FXqNartD0Ijfvyy7hBEbs77KO1o/boc-xep-hang-hoa-tai-cang-cai-lan-11zon.jpg.avif?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXfHOfu2H9_zryYkipRy8Jtu6QUyHmDtQPXvuylpQXpxWLDLQBJwkwAxuhtx4FXqNartD0Ijfvyy7hBEbs77KO1o/boc-xep-hang-hoa-tai-cang-cai-lan-11zon.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 钙麟国际集装箱码头一角。
 
@@ -1422,7 +1422,7 @@ Con Ong－Hòn Nét港区的物流作业。
 
 （本报讯）在2027年亚太经合组织（APEC）越南年期间，广宁市将承办两场重要的部长级会议，分别为预计于2027年9月举行的APEC中小企业部长级会议，以及预计于2027年10月举行的APEC财长会。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXSEihxsuBAUK3lEiIXQkfutenZjh-dq4oGIlm2UGkg2DbDfyU0i6rcmYgRQg6gcOcA/1795157401520-apec-6766-jpg.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.baoquangninh.vn/images/4Pm29wT-f-yO4sJhMccDXSEihxsuBAUK3lEiIXQkfutenZjh-dq4oGIlm2UGkg2DbDfyU0i6rcmYgRQg6gcOcA/1795157401520-apec-6766-jpg.jpg.avif"></div>
 
 代表们在广宁实地考察各场会议相关活动的举办场地。
 

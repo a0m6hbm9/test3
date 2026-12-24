@@ -4440,7 +4440,7 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 多年后，他多次提起这件事，坦言如果可以重来，希望能让脚踏车更早成为城市交通的一部分。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fd514d7d1236544c4cda913cf0868e88962523fa8dcbcf17aaec72667463adfb3&q=75"></div><p align="center"><em>武吉班让新增的8.5公里脚踏车道于2023年2月18日正式启用，结合公园连道总长近16公里。陆交局与学校和机构合作，改建原属学校和机构的道路，让脚踏车道更宽，而且仍可有人行道。</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/d514d7d1236544c4cda913cf0868e88962523fa8dcbcf17aaec72667463adfb3?w=1200&ssl=1&quality=75"></div><p align="center"><em>武吉班让新增的8.5公里脚踏车道于2023年2月18日正式启用，结合公园连道总长近16公里。陆交局与学校和机构合作，改建原属学校和机构的道路，让脚踏车道更宽，而且仍可有人行道。</em></p>
 
 武吉班让新增的8.5公里脚踏车道于2023年2月18日正式启用，结合公园连道总长近16公里。陆交局与学校和机构合作，改建原属学校和机构的道路，让脚踏车道更宽，而且仍可有人行道。（联合早报）
 
@@ -5554,7 +5554,7 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 
 *2026-01-06 13:30｜陈慧婷*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F8dc8a0c4f70b06bf87695726b0e4049a4c2cf1dc71b626fd8bc93514902299ea&q=75"></div><p align="center"><em>男性也可能成为家暴受害者。</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/8dc8a0c4f70b06bf87695726b0e4049a4c2cf1dc71b626fd8bc93514902299ea?w=1200&ssl=1&quality=75"></div><p align="center"><em>男性也可能成为家暴受害者。</em></p>
 
 男性也可能成为家暴受害者。（ALAMY）
 
@@ -5586,7 +5586,7 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 
 长期遭遇冷暴力和精神打压，会让受害者逐渐变得自卑、自责，甚至认为问题出在自己身上。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F6369dabed36ae53be8954bd100a87387c30adad302ecfb0e4f71a09d8f0fe50f&q=75"></div><p align="center"><em>一名遭受家庭暴力的男性受害者正在与信义社区关怀服务的辅导员交谈。</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/6369dabed36ae53be8954bd100a87387c30adad302ecfb0e4f71a09d8f0fe50f?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名遭受家庭暴力的男性受害者正在与信义社区关怀服务的辅导员交谈。</em></p>
 
 一名遭受家庭暴力的男性受害者正在与信义社区关怀服务的辅导员交谈。（海峡时报）
 
@@ -5788,7 +5788,7 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 
 *2026-01-02 15:10｜李国豪*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fcc98c1e852e44b921a7c9ba015c374241e9f2f7448a4b658c0bc0ab3269c883e&q=75"></div><p align="center"><em>人力部数据显示，教育与培训专业人员是2025年人力需求最高的职业。</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/cc98c1e852e44b921a7c9ba015c374241e9f2f7448a4b658c0bc0ab3269c883e?w=1200&ssl=1&quality=75"></div><p align="center"><em>人力部数据显示，教育与培训专业人员是2025年人力需求最高的职业。</em></p>
 
 人力部数据显示，教育与培训专业人员是2025年人力需求最高的职业。（海峡时报）
 
@@ -6246,7 +6246,7 @@ GUSTO于2009年启动，对本地孕妇的健康状况及产后子女的发育�
 
 这类逾期卡债金额，从2021年第二季度的51.9亿新元攀升至如今的90多亿新元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F035695644a003125998bb098bb9a20e510953fb3076a9a95edee6691a5399a81&q=75"></div><p align="center"><em>逾期卡债金额，从2021年第二季度开始攀升。</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/035695644a003125998bb098bb9a20e510953fb3076a9a95edee6691a5399a81?w=1200&ssl=1&quality=75"></div><p align="center"><em>逾期卡债金额，从2021年第二季度开始攀升。</em></p>
 
 逾期卡债金额，从2021年第二季度开始攀升。（新加坡统计局官网截图）
 
@@ -6418,7 +6418,7 @@ GUSTO于2009年启动，对本地孕妇的健康状况及产后子女的发育�
 
 *2025-12-16 14:47｜李国豪*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F43f17367464bdbcd090668ed7e66566c49149503db7468326caaaaa0a61d925a&q=75"></div><p align="center"><em>出国旅游似乎是不少新加坡人每年的“例行公事”。</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/43f17367464bdbcd090668ed7e66566c49149503db7468326caaaaa0a61d925a?w=1200&ssl=1&quality=75"></div><p align="center"><em>出国旅游似乎是不少新加坡人每年的“例行公事”。</em></p>
 
 出国旅游似乎是不少新加坡人每年的“例行公事”。（联合早报）
 
@@ -6438,7 +6438,7 @@ GUSTO于2009年启动，对本地孕妇的健康状况及产后子女的发育�
 
 整体而言，有近三分之二（65%）本地受访者认为，旅游费用的增加影响了他们的旅游计划。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F4f7d38564ec47d5dcdf92424dafbc1d2cfe3ed71f4b1b3c1a1c1895849086114&q=75"></div><p align="center"><em>旅游费用也在“通胀”，就连廉价航空的机票价格也让人“体感”增加不少。</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/4f7d38564ec47d5dcdf92424dafbc1d2cfe3ed71f4b1b3c1a1c1895849086114?w=1200&ssl=1&quality=75"></div><p align="center"><em>旅游费用也在“通胀”，就连廉价航空的机票价格也让人“体感”增加不少。</em></p>
 
 旅游费用也在“通胀”，就连廉价航空的机票价格也让人“体感”增加不少。（联合早报）
 
@@ -6462,7 +6462,7 @@ YouGov调查显示，新加坡人旅游的省钱妙招依次为 在非旅游旺�
 
 如果情况延续，说不定马国的性价比在明年的调查会因此滑落不少？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F5cad709dfce4580a3ecae8382e72a7016d27977febe414563fac88afae442c08&q=75"></div><p align="center"><em>随着马国连接新山及吉隆坡的双轨电动火车开跑，前往马国探索更多旅游景点的新加坡人会不会随之增加，值得进一步观察。</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/5cad709dfce4580a3ecae8382e72a7016d27977febe414563fac88afae442c08?w=1200&ssl=1&quality=75"></div><p align="center"><em>随着马国连接新山及吉隆坡的双轨电动火车开跑，前往马国探索更多旅游景点的新加坡人会不会随之增加，值得进一步观察。</em></p>
 
 随着马国连接新山及吉隆坡的双轨电动火车开跑，前往马国探索更多旅游景点的新加坡人会不会随之增加，值得进一步观察。（联合早报）
 
@@ -6482,7 +6482,7 @@ YouGov调查显示，新加坡人旅游的省钱妙招依次为 在非旅游旺�
 
 上述原因，相信是中国及马国在新加坡人旅游印象分中大进补的关键。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fbd69cee7787eb40597aa013517b29eee9f3313fa37ea059449f90f11cb3ab0ad&q=75"></div><p align="center"><em>中国如今已成为不少新加坡人青睐的旅游目的地。</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/bd69cee7787eb40597aa013517b29eee9f3313fa37ea059449f90f11cb3ab0ad?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国如今已成为不少新加坡人青睐的旅游目的地。</em></p>
 
 中国如今已成为不少新加坡人青睐的旅游目的地。（路透社）
 

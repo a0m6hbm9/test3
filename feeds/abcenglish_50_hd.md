@@ -82,7 +82,7 @@ NT Police have confirmed more people are sleeping rough in the Darwin CBD, as bu
 
 *2026-12-24 06:03｜Jake Sturmer, Grace Atta, and Jasmine Hughes*
 
-Amidst the retail chaos triggered by the hack of Woolworths, collapse of David Jones and rising interest rates, Australians are racing to pick up their last-minute prawns and presents.
+Amidst the retail chaos triggered by the hack of Woolworths, collapse of David Jones and rising interest rates, Australians raced to pick up their last-minute prawns and presents.
 
 標籤：Christmas、Charities、Retail Industry、Cost of Living
 

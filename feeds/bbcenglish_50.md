@@ -1,6 +1,6 @@
-### Ukraine and European allies call for 48-hour truce to be extended
+### Ukraine and European allies call for 48-hour truce to extend into January
 
-*2026-12-24 10:53*
+*2026-12-24 12:14*
 
 Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.
 
@@ -14,6 +14,14 @@ The airspace restrictions follow a string of high-profile incidents at military 
 
 
 ---
+### Flu cases in hospital ease ahead of Christmas but numbers remain high
+
+*2026-12-24 12:08*
+
+Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England.
+
+
+---
 ### Who died in 2026? Notable deaths of the year
 
 *2026-12-24 00:09*
@@ -22,11 +30,11 @@ A country music superstar, a British cinema icon and a US civil rights pioneer a
 
 
 ---
-### One in four Church of England senior bishop posts vacant at Christmas
+### Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare
 
-*2026-12-24 06:00*
+*2026-12-24 12:04*
 
-The Church is facing accusations that the appointment system is gridlocked by political differences.
+In a statement, the company justified its decision by claiming Ukraine had engaged in "extensive" unauthorised drone activity.
 
 
 ---
@@ -38,27 +46,27 @@ The contents of the King's message is being kept under wraps, but the Hawkstone 
 
 
 ---
-### Musk's SpaceX says it restricted Starlink in Ukraine over drone use
+### Australian mainland set for first white Christmas in 20 years
 
-*2026-12-23 23:54*
+*2026-12-24 11:29*
 
-In a statement, the company justified its decision by claiming Ukraine had engaged in "extensive" unauthorised drone activity.
+Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.
 
 
 ---
 ### Medal thieves are scum of the earth, MP Carns says
 
-*2026-12-24 10:45*
+*2026-12-24 12:32*
 
 Ex-armed forces minister Al Carns hopes a £50,000 reward will make the thieves "rat each other out".
 
 
 ---
-### Final and biggest supermoon of 2026 brightens night sky around the world
+### One in four Church of England senior bishop posts vacant at Christmas
 
-*2026-12-24 02:24*
+*2026-12-24 06:00*
 
-December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.
+The Church is facing accusations that the appointment system is gridlocked by political differences.
 
 
 ---
@@ -86,19 +94,11 @@ Police say 45 vehicles were damaged and 21 people were treated for non-life thre
 
 
 ---
-### Peru landslide death toll jumps as rescue efforts continue
+### Final and biggest supermoon of 2026 brightens night sky around the world
 
-*2026-12-24 03:38*
+*2026-12-24 02:24*
 
-Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.
-
-
----
-### Grotto believed to be birthplace of Jesus gets first makeover for 600 years
-
-*2026-12-24 06:01*
-
-Restoration work at one of Christianity's holiest sites is expected to be completed by mid-2027.
+December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.
 
 
 ---
@@ -107,6 +107,14 @@ Restoration work at one of Christianity's holiest sites is expected to be comple
 *2026-12-24 10:01*
 
 A chart from the Institute for Fiscal Studies (IFS) depicting disposable income over the past seven decades has lessons for politics in the coming years.
+
+
+---
+### Grotto believed to be birthplace of Jesus gets first makeover for 600 years
+
+*2026-12-24 06:01*
+
+Restoration work at one of Christianity's holiest sites is expected to be completed by mid-2027.
 
 
 ---
@@ -134,14 +142,6 @@ Japan has its version of Christmas - with lights, cake and, often, a date
 
 
 ---
-### The complicated politics of Clint Eastwood
-
-*2026-12-23 22:56*
-
-The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.
-
-
----
 ### 'Isolating' but 'hopeful': Making the most of Christmas without a job
 
 *2026-12-24 07:51*
@@ -158,14 +158,6 @@ From roads and supermarkets to GPs and dentists, here's all you need to know abo
 
 
 ---
-### O Come All Ye Faithfuls: How to play The Traitors this Christmas
-
-*2026-12-23*
-
-It may be the season for peace on Earth and goodwill to all, but there are worse things you can do this Christmas than teach your family how to play The Traitors.
-
-
----
 ### Meet the supermarket bargain hunters doing Christmas dinner for under £20
 
 *2026-12-15 15:14*
@@ -174,11 +166,27 @@ As shoppers try to drive down the cost of a Christmas dinner, some are turning t
 
 
 ---
-### Severe weather sweeps across US on busiest travel day before Christmas
+### O Come All Ye Faithfuls: How to play The Traitors this Christmas
 
-*2026-12-24 01:46*
+*2026-12-23*
 
-Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.
+It may be the season for peace on Earth and goodwill to all, but there are worse things you can do this Christmas than teach your family how to play The Traitors.
+
+
+---
+### Warning for Christmas Day swims as large waves and high tides forecast
+
+*2026-12-24 09:54*
+
+The RNLI has issued a warning to swimmers, with potentially difficult conditions expected for some of this year's organised festive swims. Many people take to the waters in mass organised swims.
+
+
+---
+### Peru landslide death toll jumps as rescue efforts continue
+
+*2026-12-24 03:38*
+
+Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.
 
 
 ---
@@ -187,6 +195,14 @@ Blizzard warnings are in place across large parts of the central US, with the th
 *2026-12-24 06:03*
 
 Residents living next to an HS2 construction site in west London say they are angry work will continue on Christmas Day.
+
+
+---
+### A stormy Christmas Eve and more travel disruption ahead for millions of Americans
+
+*2026-12-24 11:15*
+
+The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.
 
 
 ---
@@ -206,27 +222,11 @@ The move comes as Trump considers tighter US chip restrictions, a move criticise
 
 
 ---
-### BBC appeals to UN against Iran after being called 'military target'
-
-*2026-12-23 20:17*
-
-The broadcaster says journalists working for its Persian service and their families face escalating threats.
-
-
----
 ### South Korea's 'divorce of the century' closes as court confirms $700m settlement
 
 *2026-12-24 03:20*
 
 The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.
-
-
----
-### Man jailed after abuse victim signalled stranger
-
-*2026-12-23 16:06*
-
-Georgiev controlled the woman's life, even telling her how much shampoo to use, a court was told.
 
 
 ---
@@ -254,6 +254,14 @@ May your days be merry and bright. A classic Christmas cracker starring Bing Cro
 
 
 ---
+### 'In the dark ages' - or is rugby finally letting stars shine?
+
+*2026-12-24 11:18*
+
+Has a focus on the team ethic held back rugby union as a sport? And is the power of personality starting to shine through?
+
+
+---
 ### Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season
 
 *2026-12-24 07:57*
@@ -262,11 +270,11 @@ Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - 
 
 
 ---
-### Norwich to appoint Tomasson as interim head coach
+### Norwich name Tomasson head coach in Clement's absence
 
-*2026-12-24 10:36*
+*2026-12-24 12:00*
 
-Norwich City will appoint Jon Dahl Tomasson as interim head coach while Philippe Clement undergoes treatment for cancer, the BBC understands.
+Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement undergoes treatment for cancer.
 
 
 ---
@@ -294,16 +302,8 @@ How much attention have you paid to what's happened in the world of sport over t
 
 
 ---
-### Premier League cult heroes - tell us your stories
+### Liverpool favour Fajardo as new technical director
 
-*2026-12-24 06:20*
+*2026-12-24 12:01*
 
-Every club has a cult hero. We've remembered 10 of the Premier League's greatest, and would love to hear your stories, too.
-
-
----
-### West Brom 'great escape' hero Hoult dies aged 54
-
-*2026-12-23 21:14*
-
-West Bromwich Albion confirm that former goalkeeper Russell Hoult - who starred in their 'great escape' season - has died at the age of 54.
+Real Betis sporting director Manu Fajardo is expected to become Liverpool's technical director after the January transfer window.

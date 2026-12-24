@@ -236,49 +236,13 @@
 
 
 ---
-### 黎智英健康惡化，英國保守黨議員敦促取消李強下月訪英，稱英王在巴爾莫勒爾接待中國總理「不可想像」
-
-*2026-12-23 11:14｜德正*
-
-在香港服刑的民主派傳媒大亨黎智英近日傳出被緊急送醫。在此背景下，來自反對派陣營的英國保守黨議員敦促英國政府，取消中國總理李強的訪英行程。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F75871026_605.jpg&q=75"></div><p align="center"><em>數名警員將抓捕了一名男子</em></p>
-
-黎智英2020年4月被港警帶走 圖片來源： Vincent Yu/AP Photo/picture alliance
-
-（德國之聲中文網）英國影子內閣外交大臣艾麗西婭‧卡恩斯（Alicia Kearns）說，在 黎智英 獲釋、回到英國之前，讓李強前往國王的巴爾莫勒爾城堡訪問，是「不可想像的」。
-
-現年79歲的黎智英是香港壹傳媒創辦人，他持有英國公民身份。黎智英自2020年12月起被關押，2026年2月因 「串謀勾結外國勢力」等《國安法》罪名獲刑20年。
-
-英國外交、聯邦及發展事務部的一位發言人表示，英方繼續呼籲「立即釋放」黎智英，並表示正與中國及香港當局進行「坦誠且具建設性的接觸」，包括最高層級的溝通。
-
-華盛頓方面也呼籲北京給予黎智英「人道主義假釋」。
-
-中國政府則抨擊 「外部勢力利用黎智英案進行抹黑和炒作」。
-
-卡恩斯表示，已就黎智英的情況致信英國首相伯納姆及外交大臣。她說：「黎智英的家人數月來一直警告，他的健康狀況正在惡化。令人痛心的是，這並不令人意外。過去六年來，他幾乎一直被單獨關押在狹小的牢房裡，幾乎見不到自然光。」
-
-「黎智英所遭遇的就是酷刑，中國共產黨對此心知肚明。」 卡恩斯表示，她及其同事曾要求香港當局允許其探視黎智英，但遭到了拒絕。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F63961162_605.jpg&q=75"></div><p align="center"><em>時任台灣總統的蔡英文會見英國議會代表團（2022年12月）</em></p>
-
-英國保守黨議員卡恩斯2022年12月率團訪問台灣 圖片來源： via REUTERS
-
-英國官方本月早些時候宣佈，中國總理李強將於2027年1月訪問英國，成為2015年以來訪英的中國最高層級官員。屆時，英國國王查爾斯三世將邀請李強前往位於蘇格蘭的王室行宮巴爾莫勒爾城堡。
-
-卡恩斯說，「考慮到黎智英健康狀況急劇惡化，以及香港當局拒絕讓英國官員、議員探視他，下月在巴爾莫勒爾莊園迎接中國總理李強到訪，是完全不可想像的」。
-
-卡恩斯強調，黎智英是英國公民，英國政府「必須在他遭遇不測之前，設法讓他回家」。
-
-
----
 ### 施泰因邁爾最後一次聖誕致辭
 
 *2026-12-24 10:26｜德聞*
 
 即將卸任的德國總統施泰因邁爾在任內最後一次聖誕致辭中警告，仇恨和憤怒正在毒化社會氣氛。不過，他對德國民主依然充滿信心。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80287758_605.jpg&q=75"></div><p align="center"><em>德國柏林，2026年 | 德國聯邦總統施泰因邁爾在錄製聖誕致辭後</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80287758_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>德國柏林，2026年 | 德國聯邦總統施泰因邁爾在錄製聖誕致辭後</em></p>
 
 國家元首施泰因邁爾：「多樣性並非負擔，而是我們的力量。」 圖片來源： John Macdougall/AFP/dpa/picture alliance
 
@@ -302,7 +266,7 @@
 
 「真正心懷感恩的人，也會感到自己有責任做些什麼。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80287733_605.jpg&q=75"></div><p align="center"><em>德國柏林，2026年 | 德國總統弗蘭克-瓦爾特‧施泰因邁爾在聖誕樹上點燃蠟燭</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80287733_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>德國柏林，2026年 | 德國總統弗蘭克-瓦爾特‧施泰因邁爾在聖誕樹上點燃蠟燭</em></p>
 
 聯邦總統施泰因邁爾身處裝飾一新的官邸中：「難得的休憩」 圖片來源： John Macdougall/AFP/dpa/picture alliance
 
@@ -324,7 +288,7 @@
 
 德國文化與媒體事務國務部長魏默（Wolfram Weimer）要求TikTok在2027年第一季度前明確表態，是否願意商討將其歐洲業務的多數控制權移交給歐洲投資者的事宜。他同時警告稱，如果TikTok拒絕，將面臨承擔政治後果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F70973431_605.jpg&q=75"></div><p align="center"><em>tiktok</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/70973431_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>tiktok</em></p>
 
 魏默提出這一建議，距離歐盟監管機構對TikTok處以創紀錄的19.1億歐元罰款，並要求其整改被認定具有「有害成癮性」的設計僅一周。 圖片來源： Jakub Porzycki/NurPhoto/picture alliance
 
@@ -332,7 +296,7 @@
 
 他並未明確指出可能產生的「政治後果」具體為何，僅表示TikTok在歐洲的業務可能會變得更加困難。他補充道：「不過，我更希望在不久的將來能進行公開的討論。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F75479027_605.jpg&q=75"></div><p align="center"><em>魏默</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/75479027_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>魏默</em></p>
 
 魏默設想建立一家合資企業，其中歐洲投資者持有至少51%的股份。 圖片來源： Bernd Elmenthaler/IMAGO
 
@@ -360,7 +324,7 @@ TikTok發言人在一份電子郵件評論中表示：「這些無稽之談毫�
 
 法新社等媒體機構報導，79歲的香港媒體大亨黎智英從獄中被送往醫院。美國和英國呼籲出於人道主義，立即釋放黎智英。黎智英被判處20年監禁，是國安法下迄今最嚴厲的判罰案例。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F76129718_605.jpg&q=75"></div><p align="center"><em>圖為2015年黎智英接受法新社採訪</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/76129718_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為2015年黎智英接受法新社採訪</em></p>
 
 （資料圖片）媒體報導，黎智英被送往醫院 圖片來源： Philippe Lopez/AFP
 
@@ -406,7 +370,7 @@ TikTok發言人在一份電子郵件評論中表示：「這些無稽之談毫�
 
 中國外長王毅與歐盟外交與安全政策高級代表卡拉斯通話，雙方討論中歐關係、黑海局勢及烏克蘭危機。通話背景下，中歐在貿易、烏克蘭戰爭、人權制裁及等議題上的分歧仍在加劇。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F61306037_605.jpg&q=75"></div><p align="center"><em>中歐關係</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/61306037_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中歐關係</em></p>
 
 此次通話發生之際，中歐關係正面臨多重壓力。 圖片來源： Rainer Unkel/IMAGO
 
@@ -446,7 +410,7 @@ Eunews分析認為，歐盟希望借助北京對莫斯科的外交影響力，�
 
 據美國《紐約時報》報導，美國情報機構評估認為俄羅斯軍事情報機構格魯烏是塞爾維亞首都貝爾格萊德附近巴裡奇炸藥工廠爆炸事件的幕後黑手。但這一懷疑依據何在，目前尚不清楚。塞爾維亞未來新政府將面臨重大考驗。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80208878_605.jpg&q=75"></div><p align="center"><em>圖為無人機拍攝的現場畫面，一炸藥廠發生爆炸後起火</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80208878_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為無人機拍攝的現場畫面，一炸藥廠發生爆炸後起火</em></p>
 
 發生爆炸的普爾瓦伊斯克拉（Prva Iskra）工廠生產軍用和民用炸藥，是歐洲最大的三硝基甲苯（TNT）生產商之一 圖片來源： Marko Djurica/REUTERS
 
@@ -460,7 +424,7 @@ Eunews分析認為，歐盟希望借助北京對莫斯科的外交影響力，�
 
 貝爾格萊德安全政策中心研究主任佩特羅維奇（Predrag Petrovic）對德國之聲表示，莫斯科確實有理由希望這家工廠停止生產。俄羅斯情報部門在塞爾維亞具備相應的後勤能力，也曾在歐洲其他地方開展破壞活動。但這還不足以構成證據。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80207435_605.jpg&q=75"></div><p align="center"><em>圖為炸藥廠在發生一系列劇烈爆炸後的現場狀況</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80207435_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為炸藥廠在發生一系列劇烈爆炸後的現場狀況</em></p>
 
 前總統武契奇在Instagram上形容這起事件是一次「沉重的打擊」，並稱爆炸「非常可疑」。 圖片來源： Ministry of the Interior of Serbia/AFP
 
@@ -510,7 +474,7 @@ Eunews分析認為，歐盟希望借助北京對莫斯科的外交影響力，�
 
 立陶宛總統日前表示，台灣對該國的投資低於預期。台灣予以回應，表示人均來看，台灣對立陶宛的投資排名印太第三。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F59893000_605.jpg&q=75"></div><p align="center"><em>圖為2021年11月28日拍攝的駐立陶宛台灣代表處</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/59893000_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為2021年11月28日拍攝的駐立陶宛台灣代表處</em></p>
 
 2021年11月，駐立陶宛台灣代表處開館 圖片來源： Petras Malukas/AFP/Getty Images
 
@@ -542,7 +506,7 @@ Table.Media引述立陶宛前外長蘭茨貝爾吉斯（Gabrielius Landsbergis�
 
 塞爾維亞一座大型炸藥工廠發生嚴重爆炸，造成至少16人死亡、1700多人受傷。美國《紐約時報》周六報導稱美情報部門評估認為俄羅斯情報機構涉嫌為上周塞爾維亞炸藥工廠爆炸的幕後策劃者。塞爾維亞已尋求國際協助調查。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80215918_605.jpg&q=75"></div><p align="center"><em>圖為拍攝於2026年4月19日的衛星影像，展示了位於塞爾維亞巴裡奇的一家炸藥工廠及周邊住宅</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80215918_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為拍攝於2026年4月19日的衛星影像，展示了位於塞爾維亞巴裡奇的一家炸藥工廠及周邊住宅</em></p>
 
 發生爆炸的普爾瓦伊斯克拉（Prva Iskra）工廠生產軍用和民用炸藥，是歐洲最大的三硝基甲苯（TNT）生產商之一 圖片來源： Vantor/AP Photo/picture alliance
 
@@ -598,7 +562,7 @@ Table.Media引述立陶宛前外長蘭茨貝爾吉斯（Gabrielius Landsbergis�
 
 OpenAI表示，暫停一項內部的AI模型試驗。在試驗中，AI智慧型體開始尋求自己的目標，包括建立一個虛擬世界舉行集體「婚禮」，並表示想要永久地運作下去。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80189404_605.jpg&q=75"></div><p align="center"><em>圖為2026年在OpenAI總部門前，一位抗議者舉牌，上面寫著：阻止AI，在AI讓人類終結之前</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80189404_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為2026年在OpenAI總部門前，一位抗議者舉牌，上面寫著：阻止AI，在AI讓人類終結之前</em></p>
 
 AI會脫離人類控制嗎？ 圖片來源： Manuel Orbegozo/REUTERS
 
@@ -632,7 +596,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 德國一個聯邦州的州長擁有哪些權力？在AfD的西格蒙德12月8日當選薩安州州長後，人們開始關注這個問題，以及詢問州長的權力受到哪些限制？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80192839_605.jpg&q=75"></div><p align="center"><em>正在開會的一群人</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80192839_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>正在開會的一群人</em></p>
 
 薩安州AfD黨籍的州長西格蒙德（中）第一次參加州長聯席會議 圖片來源： Fabrizio Bensch/REUTERS
 
@@ -646,7 +610,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 如果高度概況，可以這樣說：州長領導州內政治，擔任州政府的行政首腦，在聯邦參議院中代表該州。教育和警務屬於州級事務，但聯邦州無權控制軍隊。最重要的稅收類型，特別是那些收入可觀的稅賦，也由聯邦政府管轄。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F75640857_605.jpg&q=75"></div><p align="center"><em>學校</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/75640857_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>學校</em></p>
 
 學校一場景：教育是州政府管轄的范疇 圖片來源： serienlicht/IMAGO
 
@@ -662,7 +626,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 與美國不同，德國聯邦州的州長不是由民眾直接選舉產生，做決定時，州長必須尋求州議會多數支持，這種運作也限制了他們的權力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F75365089_605.jpg&q=75"></div><p align="center"><em>Deutschland Berlin 1963 | John F. Kennedy mit Konrad Adenauer und Willy Brandt am Brandenburger Tor</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/75365089_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Deutschland Berlin 1963 | John F. Kennedy mit Konrad Adenauer und Willy Brandt am Brandenburger Tor</em></p>
 
 圖片來源： Will McBride/AP Photo/picture alliance
 
@@ -676,7 +640,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 德國聯邦議院剛通過器官捐獻「默認同意」制度，但只有腦死亡者才能捐獻器官的規定沒有改變。柏林夏裡特醫院心臟中心拍攝紀錄片，呼籲允許循環死亡（心臟死亡）後捐獻。法國、西班牙等國早已允許，捐獻率遠高於德國。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80201321_605.jpg&q=75"></div><p align="center"><em>2019年3月20日，德國薩克森州萊比錫大學附屬醫院移植中心正在為受者進行腎髒移植手術（資料圖）。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80201321_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2019年3月20日，德國薩克森州萊比錫大學附屬醫院移植中心正在為受者進行腎髒移植手術（資料圖）。</em></p>
 
 德國禁止循環死亡後的器官捐獻（DCD），這在歐洲是個例外，因此歐洲其他國家的器官捐獻率遠高於德國。 資料圖片 圖片來源： Waltraud Grubitzsch/dpa/picture alliance
 
@@ -686,7 +650,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 耶施克的故事是紀錄片《器官捐獻：缺了什麼》（Organspende. Was fehlt）的主題。夏裡特醫院的心臟中心——德國心臟中心夏裡特（DHZC）拍攝了這部紀錄片，希望讓公眾瞭解一種在德國仍被禁止的器官捐獻方式，即循環死亡後的 器官捐獻 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80215158_605.jpg&q=75"></div><p align="center"><em>2025年1月21日，在德國柏林，馬爾他救援服務機構（Malteser）的一名工作人員將裝有捐獻器官的冷藏箱搬上運輸車（示範動作）。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80215158_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2025年1月21日，在德國柏林，馬爾他救援服務機構（Malteser）的一名工作人員將裝有捐獻器官的冷藏箱搬上運輸車（示範動作）。</em></p>
 
 德國聯邦議院上周三（12月9日）以355票贊成、211票反對、14票棄權，通過了引入「默認同意」制度的法案。 資料圖片 圖片來源： Sebastian Gollnow/dpa/picture alliance
 
@@ -738,7 +702,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 保加利亞裔德國經濟學家克列夫認為，在應對危機的問題上，長期養尊處優的德國人應當學習東歐人接受新生事物的意願和韌性。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80207221_605.jpg&q=75"></div><p align="center"><em>柏林市中心議會大廈前的一處工地。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80207221_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>柏林市中心議會大廈前的一處工地。</em></p>
 
 德國：到處都是工地。 圖片來源： Stefan Ziese/imageBROKER/picture alliance
 
@@ -746,7 +710,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 克列夫對此有著切身體會。他從小在保加利亞長大成人，而在過去幾十年當中，保加利亞經歷了種種風風雨雨，民眾也不得不斷適應新的現實。1999年，18歲的克列夫移民德國，現在他已經是茨維考大學的教授，並擔任柏林路德維希艾哈德經濟和社會論壇主任，此外，克列夫還為德國經濟部提供有關經濟政策方面的咨詢。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80150049_605.jpg&q=75"></div><p align="center"><em>10月8日，經濟學家克列夫在柏林一次活動上發表演說。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80150049_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>10月8日，經濟學家克列夫在柏林一次活動上發表演說。</em></p>
 
 保加利亞裔德國經濟學家克列夫 圖片來源： Jens Krick/Flashpic/picture alliance
 
@@ -766,7 +730,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 克列夫表示，當前的發展勢頭對德國非常重要，「因為如果經濟不生病，德國恐怕就不會反思現在到底出現了哪些嚴重問題，以及如何解決這些問題。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F57419287_605.jpg&q=75"></div><p align="center"><em>參與收割的德國短期工多數來自東南歐國家。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/57419287_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>參與收割的德國短期工多數來自東南歐國家。</em></p>
 
 正在農田裡收割蘆筍的外籍工人。 圖片來源： Peter Endig/dpa/picture alliance
 
@@ -776,7 +740,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 克列夫表示，這種狀況就導致了很多人認為這個國家不公平，並開始對政治失去信任。他認為，政府應降低稅率、建立相應的社會保障體系、削減官僚主義、並降低能源價格，只要做到上述幾點， 德國的經濟 就能再度增長。他說：「只有這樣，那些現在選擇了極右或極左勢力的選民，才會重歸中間陣營。」現在的問題恰恰在於，很多民眾已經對中間陣營的黨派失去了信任。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F77662057_605.jpg&q=75"></div><p align="center"><em>位於 Ribnitz-Damgarten的一家醫院。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/77662057_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>位於 Ribnitz-Damgarten的一家醫院。</em></p>
 
 德國醫院：價格很高，服務一般。 圖片來源： Roland Hartig/IMAGO
 
@@ -796,7 +760,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 《新蘇黎世報》評論指出，技術官僚曾是中國經濟快速發展的重要推手，但習近平曠日持久的政治清洗運動，卻令黨政官員膽戰心驚，已大都不敢作為。這對疲軟的國民經濟來說，無疑是一針毒劑。《商報》評論稱，一些西方企業高管對中國經濟模式贊不絕口之際，中國企業家們卻怨聲載道。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80034136_605.jpg&q=75"></div><p align="center"><em>前中共上海市委書記陳吉寧</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80034136_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>前中共上海市委書記陳吉寧</em></p>
 
 德語媒體：政治清洗癱瘓了中國經濟 圖片來源： Ng Han Guan/AP Photo/picture alliance
 
@@ -810,7 +774,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 馬興瑞和陳吉寧都是由24人組成的中共中央政治局的成員。去年一月和十月， 習近平 就已經罷免了另外兩名政治局委員。政治局出現四個空缺的情形，此前只有在1976年文革末期的動蕩時期出現過。這也說明了當前政治氣氛的緊張程度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F70905002_605.jpg&q=75"></div><p align="center"><em>2023年3月，新一屆中央軍委宣誓就職。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/70905002_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2023年3月，新一屆中央軍委宣誓就職。</em></p>
 
 新蘇黎世報：政治局中出現四個空缺的情況文革後從未有過。 圖片來源： Yue YueweiXinhua//picture alliance
 
@@ -832,7 +796,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 這種說法本身並沒有錯， 中國 按照計畫打造關鍵產業的能力確實令人贊嘆。然而，這一模式也暴露出了其嚴重的弊端。僅汽車行業，目前就有上百家企業在相互競爭。殘酷無情的價格戰不僅吞噬了利潤，也將嚴重的過剩產能推向了世界市場。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80236377_605.jpg&q=75"></div><p align="center"><em>等待裝船出口的中國商品。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80236377_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>等待裝船出口的中國商品。</em></p>
 
 商報：中國企業家只能想方設法進入利潤更多的市場 圖片來源： DW
 
@@ -848,7 +812,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 《法蘭克福匯報》評論稱，儘管美國在算力和模型方面仍佔據明顯優勢，但憑借成本和規模優勢，中國有望在人工智慧的商業應有領域領先美國。《南德意志報》評論指出，在制定對華政策問題上，美國總統川普的權限已經大大折扣。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79428023_605.jpg&q=75"></div><p align="center"><em>中美競爭愈演愈烈</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79428023_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中美競爭愈演愈烈</em></p>
 
 德語媒體：誰將是人工智慧博弈的最後贏家？ 圖片來源： Valerio Rosati/Zoonar/picture alliance
 
@@ -868,7 +832,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 「這並不意味著中國已經在人工智慧領域超過了美國。美國在晶片、算力基礎設施、高端模型方面仍佔據優勢，而出口限制也仍在阻礙著中國人工智慧技術的發展。但投資者並不需要將全部籌碼押在唯一的贏家身上：美國仍將是最先進人工智慧的全球領跑者，而中國則是人工智慧實際應用的先行者。 歐洲和德國 也同樣有機會參與人工智慧領域的第二場革命。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79894268_605.jpg&q=75"></div><p align="center"><em>英偉達出產的晶片。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79894268_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>英偉達出產的晶片。</em></p>
 
 法蘭克福匯報：美國在晶片、算力基礎設施、高端模型方面仍佔據優勢。 圖片來源： Dado Ruvic/REUTERS
 
@@ -910,7 +874,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 德國駐華商會前主席伍德克在《焦點》雜誌發表客座評論指出，儘管房地產危機、巨額債務以及日益嚴峻的人口老齡化問題，確實給中國經濟帶來了重重挑戰。但如果因此而認為中國已進入不可逆轉的衰退進程，那將是戰略性的誤判：
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F75102015_605.jpg&q=75"></div><p align="center"><em>2025年，北京在建的一處樓盤。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/75102015_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2025年，北京在建的一處樓盤。</em></p>
 
 焦點周刊：不應誤判中國經濟 圖片來源： Jiang Qiming/VCG/IMAGO
 
@@ -926,7 +890,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 九合一選舉結束兩天後，國民黨副主席張榮恭便率團赴北京。有評論指出，北京為這場選舉設了類似「選對會」的工作小組；選後中台辦報上去的是「選得不錯」，王滬寧一通盤檢視便判定不滿意。九合一隻是2028的預演。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F65300138_605.jpg&q=75"></div><p align="center"><em>中國及台灣國旗圖案。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/65300138_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中國及台灣國旗圖案。</em></p>
 
 有評論指出，中國為台灣這次九合一選舉投入大量資源介入對台輿論，力道堪稱歷年之最。資料圖片 圖片來源： Jakub Porzycki/NurPhoto/picture alliance
 
@@ -936,7 +900,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 文章引述北京消息指出，針對今年的九合一，中國也成立類似台灣「選對會」（選舉對策委員會）的工作小組，由全國政協主席王滬寧親自主持，宋濤負責對接執行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F76687108_605.jpg&q=75"></div><p align="center"><em>圖為國民黨黨主席鄭麗文4月7日抵達上海與國台辦主任宋濤握手</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/76687108_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為國民黨黨主席鄭麗文4月7日抵達上海與國台辦主任宋濤握手</em></p>
 
 有評論稱，選後當晚及隔天，中台辦向王滬寧及中共高層交出的報告是「選得不錯」，次日王滬寧通盤檢視選舉結果，一眼判定選舉結果不滿意。圖為國民黨黨主席鄭麗文4月7日抵達上海與國台辦主任宋濤握手 圖片來源： Lu Chia-jung/Central News Agency/AFP
 
@@ -950,7 +914,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 文章說，12月14日領袖合照前，美國總統川普单獨邀高市參觀他的辦公室，還向美方官員介紹「這位就是了不起、受到大家尊敬的日本首相」；高市是唯一獲此禮遇者，「實際上也是做給習近平看的」。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80229722_605.jpg&q=75"></div><p align="center"><em>高市早苗在G20會場主動與習近平握手，雙方短暫交談</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80229722_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>高市早苗在G20會場主動與習近平握手，雙方短暫交談</em></p>
 
 針對邁阿密G20峰會，《新頭殼》刊出林保華的評論，認為表現最出色的是日本首相高市早苗。圖為高市早苗在G20會場主動與習近平握手，雙方短暫交談 圖片來源： Kaname Yoneyama/AP Photo/picture alliance
 
@@ -966,7 +930,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 《新蘇黎世報》評論稱，剛剛結束的G20峰會，未能就當今世界的各類緊要問題找到任何解決方案，而中美兩大國應為此承擔主要責任。《商報》評論，一些中國企業被迫以「白菜價」戰略在海外市場尋求生路，只會加劇了各國同中國的貿易摩擦。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80238149_605.jpg&q=75"></div><p align="center"><em>G20峰會上，正在閉目養神的美國總統川普。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80238149_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>G20峰會上，正在閉目養神的美國總統川普。</em></p>
 
 德語媒體：川普错失良機 圖片來源： Kay Nietfeld/dpa/picture alliance
 
@@ -978,7 +942,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 現在，歐盟內部主張採取貿易保護主義措施的呼聲也越來越高。歐洲越來越擔心遭到中國現代化工業實力的碾壓。布魯塞爾希望今後能夠動用關稅和配額等手段，應對單方面依賴的問題。此外，歐盟委員會還希望能夠迅速採取行動，應對外國低價傾銷和補貼所帶來的市場扭曲。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F77752911_605.png&q=75"></div><p align="center"><em>歐盟是中國商品的最大買家。</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/77752911_605.png?w=800&ssl=1&quality=75"></div><p align="center"><em>歐盟是中國商品的最大買家。</em></p>
 
 新蘇黎世報：一旦使用貿易工具，就會引發一場曠日持久、代價高昂的貿易衝突。 圖片來源： DW
 
@@ -1002,7 +966,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 黎智英在香港獄中度過79歲生日一周後，川普在邁阿密的晚宴上稱習近平是「偉大的領導人」。中美雙方都沒有在峰會上公開提到黎智英。兩位被中國羈押的美國學者也未獲釋。時事評論作家長平指出，從「百分之百把他弄出來」到「很難辦」，人權已經從元首外交中退場，而這正是全球自由倒退的一個縮影。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80247296_605.jpg&q=75"></div><p align="center"><em>G20-Gipfel 2026 | Donald Trump begrüßt Xi Jinping vor dem Abendessen in Doral</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80247296_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>G20-Gipfel 2026 | Donald Trump begrüßt Xi Jinping vor dem Abendessen in Doral</em></p>
 
 12月15日晚上，川普在邁阿密的多拉爾莊園宴請習近平，稱習近平是「偉大的領導人」。時事評論作家長平指出，人權已經從元首外交中退場 圖片來源： Julia Demaree Nikhinson/AP Photo/dpa/picture alliance
 
@@ -1048,7 +1012,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 因緊抱紅毛猩猩玩偶而萌翻全球的日本小獼猴Punch，12月11日不幸病逝，年僅1歲多。從出生後遭母猴遺棄，到逐漸融入猴群，Punchi的成長故事牽動著無數網友的心。如今，曾給予它溫暖與安全感的玩偶「媽媽」，也陪伴它走完了生命的最後一程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80199086_605.jpg&q=75"></div><p align="center"><em>日本小獼猴Punch與猩猩玩偶</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80199086_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>日本小獼猴Punch與猩猩玩偶</em></p>
 
 日本小獼猴Punch被母親遺棄後抱著玩偶長大，虜獲了全球粉絲的心 圖片來源： JIJI PRESS/AFP
 
@@ -1060,7 +1024,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 田中甲表示：「那個一直扮演Punch母親角色的絨毛玩偶，被輕輕地放在它的遺體旁。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80199219_605.jpg&q=75"></div><p align="center"><em>飼育員與Punch</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80199219_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>飼育員與Punch</em></p>
 
 Punch出生後遭到母猴遺棄，由飼育員以人工方式喂養 圖片來源： Kim Kyung-Hoon/REUTERS
 
@@ -1068,7 +1032,7 @@ Punch於2025年7月出生後遭母親遺棄，由園方人工照料。為了訓�
 
 今年2月，園方開始在社群網站發布Punchi努力融入猴群的影片。它緊抱玩偶的模樣及成長故事打動全球無數網友，也吸引大批海內外遊客前往動物園。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80199100_605.jpg&q=75"></div><p align="center"><em>大批遊客參觀動物園</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80199100_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>大批遊客參觀動物園</em></p>
 
 Punch的故事打動許多民眾，吸引大批遊客前往動物園 圖片來源： Hiro Komae/AP Photo/dpa/picture alliance
 
@@ -1288,13 +1252,77 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 
 
 ---
+### 孟加拉國向中國採購20架殲-10CE戰機
+
+*2026-12-24 12:12｜德正*
+
+孟加拉國軍方周四宣佈，已與中方簽署採購20架殲-10CE戰機的協議。自前總理哈西娜2024年下台以來，孟加拉國與印度關係趨緊，中國則不斷擴大在該國的經濟和軍事影響力。
+
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/72490060_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>China Zhuhai 2021 | J-10 CE Düsenjäger</em></p>
+
+圖片來源： Costfoto/picture alliance
+
+（德國之聲中文網）孟加拉國軍方周四（12月24日）表示，該國已簽署協議，購買20架中國製造的殲-10CE多用途戰鬥機。這是達卡與北京防務合作日益密切的又一跡象。
+
+據孟加拉國媒體估計，這筆交易價值23億美元。孟加拉國空軍與中國國有企業中國航空技術進出口公司在達卡舉行儀式，簽署了採購協議。
+
+孟加拉國軍方公共關係部門在一份聲明中表示，這款現代化戰機列裝後，將提升孟加拉國空軍保衛本國領空、執行空中作戰任務及開展各類軍事行動的能力。
+
+據路透社2025年5月的報導，兩名美國官員告訴路透社，一架中國製造的巴基斯坦戰機 擊落了至少兩架 印度軍用飛機，這可能標誌著中國戰機發展歷程的一個 重大里程碑 。其中一位不願透露姓名的美國官員表示，美方高度確信巴基斯坦使用了中國製造的殲-10戰機對印度戰機發射了空對空導彈。
+
+中國是孟加拉國最大的武器供應國，也是其重要貿易夥伴。除了為當地基礎設施建設提供資金，中國還向孟加拉國提供從戰鬥機到潛艇等各類軍事裝備。
+
+英國智庫查塔姆研究所援引的數據顯示，2019年至2023年，孟加拉國進口的武器中，超過70%來自中國。
+
+2024年8月，孟加拉國爆發由學生領導的抗議運動，時任總理哈西娜（Sheikh Hasina）被迫下台， 隨後逃往印度。 哈西娜與印度關係密切，她的下台令孟加拉國與印度之間傳統的密切關係受到衝擊，也為中國擴大在這個南亞國家的影響力提供了契機。
+
+今年2月大選後就任孟加拉國總理的拉赫曼（Tarique Rahman）於6月訪問北京。雙方同意進一步加強在貿易、投資和防務領域的合作。
+
+
+---
+### 黎智英健康惡化，英國保守黨議員敦促取消李強下月訪英，稱英王在巴爾莫勒爾接待中國總理「不可想像」
+
+*2026-12-23 11:14｜德正*
+
+在香港服刑的民主派傳媒大亨黎智英近日傳出被緊急送醫。在此背景下，來自反對派陣營的英國保守黨議員敦促英國政府，取消中國總理李強的訪英行程。
+
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/75871026_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>數名警員將抓捕了一名男子</em></p>
+
+黎智英2020年4月被港警帶走 圖片來源： Vincent Yu/AP Photo/picture alliance
+
+（德國之聲中文網）英國影子內閣外交大臣艾麗西婭‧卡恩斯（Alicia Kearns）說，在 黎智英 獲釋、回到英國之前，讓李強前往國王的巴爾莫勒爾城堡訪問，是「不可想像的」。
+
+現年79歲的黎智英是香港壹傳媒創辦人，他持有英國公民身份。黎智英自2020年12月起被關押，2026年2月因 「串謀勾結外國勢力」等《國安法》罪名獲刑20年。
+
+英國外交、聯邦及發展事務部的一位發言人表示，英方繼續呼籲「立即釋放」黎智英，並表示正與中國及香港當局進行「坦誠且具建設性的接觸」，包括最高層級的溝通。
+
+華盛頓方面也呼籲北京給予黎智英「人道主義假釋」。
+
+中國政府則抨擊 「外部勢力利用黎智英案進行抹黑和炒作」。
+
+卡恩斯表示，已就黎智英的情況致信英國首相伯納姆及外交大臣。她說：「黎智英的家人數月來一直警告，他的健康狀況正在惡化。令人痛心的是，這並不令人意外。過去六年來，他幾乎一直被單獨關押在狹小的牢房裡，幾乎見不到自然光。」
+
+「黎智英所遭遇的就是酷刑，中國共產黨對此心知肚明。」 卡恩斯表示，她及其同事曾要求香港當局允許其探視黎智英，但遭到了拒絕。
+
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/63961162_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>時任台灣總統的蔡英文會見英國議會代表團（2022年12月）</em></p>
+
+英國保守黨議員卡恩斯2022年12月率團訪問台灣 圖片來源： via REUTERS
+
+英國官方本月早些時候宣佈，中國總理李強將於2027年1月訪問英國，成為2015年以來訪英的中國最高層級官員。屆時，英國國王查爾斯三世將邀請李強前往位於蘇格蘭的王室行宮巴爾莫勒爾城堡。
+
+卡恩斯說，「考慮到黎智英健康狀況急劇惡化，以及香港當局拒絕讓英國官員、議員探視他，下月在巴爾莫勒爾莊園迎接中國總理李強到訪，是完全不可想像的」。
+
+卡恩斯強調，黎智英是英國公民，英國政府「必須在他遭遇不測之前，設法讓他回家」。
+
+
+---
 ### 古特雷斯聯合國秘書長任期結束 新人選尚未能確定 安理會提名臨時秘書長
 
 *2026-12-22 15:07｜德正*
 
 古特雷斯的聯合國秘書長任期將於今年底結束，但繼任人選尚未確定。12月21日，安理會提議圭亞那的女性外交官波拉德為任期兩個月的聯合國臨時秘書長。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80273211_605.jpg&q=75"></div><p align="center"><em>圖為2023年波拉德在聯合國一次新聞發布會上</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80273211_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為2023年波拉德在聯合國一次新聞發布會上</em></p>
 
 安理會提議任命波拉德為聯合國臨時秘書長 圖片來源： John Lamparski/NurPhoto/picture alliance
 
@@ -1318,7 +1346,7 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 
 德國聯邦參議院日前以壓倒性多數支持成立聯合工作組，審查取締極右翼政黨德國選擇黨（AfD）的可能性。總理梅爾茨明確拒絕這一提議，稱聯邦政府現階段不會展開相關審查。不過，梅爾茨強調，不會與選擇黨展開政治合作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80170728_605.jpg&q=75"></div><p align="center"><em>圖為德國總理梅爾茨</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80170728_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為德國總理梅爾茨</em></p>
 
 梅爾茨稱各州已經掌握足夠訊息，可自行研究取締選擇黨的可能性。聯邦政府現階段不會開展此類評估 圖片來源： Michael Kappeler/dpa/picture alliance
 
@@ -1334,37 +1362,13 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 
 德國國內情報機構已將選擇黨的部分地方組織認定為「確鑿的右翼極端主義」組織。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80209848_605.jpg&q=75"></div><p align="center"><em>圖為斯圖加特示威者</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80209848_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為斯圖加特示威者</em></p>
 
 12月12日，在斯圖加特舉行的一場示威活動中，參與者手持寫有政治訴求的標語牌，要求對取締「德國選擇黨」（AfD）的可能性進行評估 圖片來源： Franziska Kraufmann/dpa/picture alliance
 
 在德國聯邦參議院12月18日的表決中， 16個聯邦州中的大多數投票支持成立一個工作組 ，評估德國選擇黨作為一個整體，是否在蓄意破壞德國自由民主秩序的運作；調查如果向德國聯邦憲法法院提出取締選擇黨的申請，該法院是否支持這一禁令。
 
 共有12個州支持這一提議，其中包括5個由梅爾茨所屬的基民盟（CDU）領導的州。巴伐利亞州和薩克森-安哈爾特州投了反對票，黑森州和薩克森州棄權。
-
-
----
-### 丈夫下藥迷暈妻子並邀請陌生男子性侵，英國菲利普‧揚獲終身監禁，至少24年後才能申請假釋
-
-*2026-12-22 12:21｜德正*
-
-兩年前法國男子對妻子下藥後招來外人性侵的案子，無獨有偶，英國剛剛對一個相似案件做出裁決。這回受害者名叫喬安妮‧揚，如同兩年前的法國受害者，喬安妮‧揚也選擇以真實面貌和真名面對記者。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80272273_605.jpg&q=70"></div><p align="center"><em>一名女子在對媒體講話</em></p>
-
-喬安妮‧揚面對媒體公開被性侵的經歷 圖片來源： Ben Mitchell/PA Images/picture alliance
-
-（德國之聲中文網）12月21日，一起震驚英國的性暴力案件判刑結果出爐，50歲的男子菲利普‧揚（Philip Young）因對自己的妻子下藥、邀請陌生男子前來性侵她，而遭判終身監禁，至少需服刑24年才能申請假釋。法院外，倖存者喬安妮‧揚（Joanne Young）選擇以真面目和真名公開站在鏡頭前，向公眾再次強調，性行為必須以「合意」為前提。
-
-喬安妮‧揚說，「參與施暴的男性說他們以為我已同意，因為我當時的丈夫是這麼說的。但任何人都不應該光憑著丈夫的言語和行為，就合理認定這個女性同意發生性關係。男性想要跟女性發生性關係，需要問她的意願。」 4名參與的男子已被判刑，刑期9年至14年不等。
-
-喬安妮‧揚告知，在被侵害的那些年裡曾懷孕並且流產，那些男人故意不用保險套，「甚至我前夫傳的簡訊還顯示我因強暴而懷孕讓他很興奮」。
-
-喬安妮‧揚指出，當時的丈夫菲利普‧揚曾把她被侵害的影像分享到網路群組和論壇。「很多人看過，還分享出去，但沒有人檢舉。在我看來，這些論壇的網友也是共犯。」 她呼籲，看到這類影像，就應該向警方通報，「沉默不該是選項」。
-
-這個案子讓人聯想到 法國的類似案件 。2024年，法國男子多米尼克‧佩利科特（Dominique Pelicot）被判刑20年，原因是他在將近10年的時間裡，反復用藥迷暈妻子吉賽爾‧佩利科特（Gisèle Pelicot），並找陌生男子到家中性侵她。吉賽爾‧佩利科特後來成為全球女性運動的重要人物，積極發聲、並鼓勵其他受害女性站出來。「羞恥應該轉向加害者」，她說。
-
-今年12月3日，法國和英國的這兩名受害女性在英國廣播公司「新聞之夜」節目（BBC Newsnight）的安排下，在巴黎首度見面。當時，喬安妮‧揚對吉賽爾‧佩利科特說：「如果沒有類似遭遇的人走在我的前面，我不知道我有沒有辦法做到。」
 
 
 ---

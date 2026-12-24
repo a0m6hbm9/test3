@@ -4652,7 +4652,7 @@ Avantgardey 2月2日在乌节路马路上跳舞的视频在社交媒体疯传。
 
 近几年，水獭频频闯入私人住宅区和公寓，在泳池里畅泳、把观赏鱼池当成“自助餐”的事件屡见不鲜，让不少居民抓狂。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Ff823eeb60e1897f7bbefb4caa5d67f6aea8e154688af68c7af83f5616a933237&q=40"></div><p align="center"><em>惨遭水獭毒手的可怜鱼儿。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Ff823eeb60e1897f7bbefb4caa5d67f6aea8e154688af68c7af83f5616a933237&q=1"></div><p align="center"><em>惨遭水獭毒手的可怜鱼儿。</em></p>
 
 惨遭水獭毒手的可怜鱼儿。（新明日报）
 
@@ -4922,7 +4922,7 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 
 *2026-01-12 12:57*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F1661b105f093d5b468538dfd8c01895bc487e7ccdba5372a9c6d1babd07aafc5&q=75"></div><p align="center"><em>新山关卡的自动通关系统故障，导致不少趁着周末前往新山度假的新加坡游客在入境大厅“罚站”。</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/1661b105f093d5b468538dfd8c01895bc487e7ccdba5372a9c6d1babd07aafc5?w=800&ssl=1&quality=75"></div><p align="center"><em>新山关卡的自动通关系统故障，导致不少趁着周末前往新山度假的新加坡游客在入境大厅“罚站”。</em></p>
 
 新山关卡的自动通关系统故障，导致不少趁着周末前往新山度假的新加坡游客在入境大厅“罚站”。（受访者提供）
 
@@ -5290,7 +5290,7 @@ SQUAD2X2每周两次准时上线游玩《Counter-Strike 2》，与来自不同�
 
 从不科学的角度来看，说不定是餐盒的设计跟以下这张图太像了，因此令新加坡人（尤其是服过兵役的男性）大倒胃口：
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F7f165513e84e3e38d941ed68b1914a5abf82ee7e2560d64d0c5c022cd141a639&q=75"></div><p align="center"><em>一代阿兵哥都用过的不锈钢餐盘和塑料水杯，有没有勾起你的回忆？</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/7f165513e84e3e38d941ed68b1914a5abf82ee7e2560d64d0c5c022cd141a639?w=800&ssl=1&quality=75"></div><p align="center"><em>一代阿兵哥都用过的不锈钢餐盘和塑料水杯，有没有勾起你的回忆？</em></p>
 
 一代阿兵哥都用过的不锈钢餐盘和塑料水杯，有没有勾起你的回忆？（取自脸书）
 
@@ -6094,7 +6094,7 @@ GUSTO于2009年启动，对本地孕妇的健康状况及产后子女的发育�
 
 *2025-12-23 12:36｜李国豪*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fe460e19c6db960c2f49551d32c304f4e8a4323fa0ef658b76bd3382dc6333888&q=75"></div><p align="center"><em>特朗普宣布美国海军的下一代战列舰将以他的姓名命名为“特朗普级”。</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/e460e19c6db960c2f49551d32c304f4e8a4323fa0ef658b76bd3382dc6333888?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普宣布美国海军的下一代战列舰将以他的姓名命名为“特朗普级”。</em></p>
 
 特朗普宣布美国海军的下一代战列舰将以他的姓名命名为“特朗普级”。（路透社）
 
@@ -6148,7 +6148,7 @@ GUSTO于2009年启动，对本地孕妇的健康状况及产后子女的发育�
 
 这项签证计划于12月10日推出，申请者缴纳1万5000美元（约1万9276新元）费用，捐赠100万美元，“证明自己能为美国带来实质贡献”，即可在美国居留生活及工作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F343e8670beefbb962498264aabfa9f4b36bda8f1d34db6bae52478953eeb95ce&q=75"></div><p align="center"><em>特朗普早前展示“特朗普金卡”的模型。</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/343e8670beefbb962498264aabfa9f4b36bda8f1d34db6bae52478953eeb95ce?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普早前展示“特朗普金卡”的模型。</em></p>
 
 特朗普早前展示“特朗普金卡”的模型。（法新社）
 
@@ -6922,7 +6922,7 @@ Meta则将采用英国公司Yoti的脸部辨识技术，Yoti的人工智能据�
 
 “我当时也是鬼迷心窍了， 以为中国人不骗中国人，只骗外国人就没人管 ，然后就想试试，没想到这么快就被警察抓住了，现在也是非常后悔。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2Fb182cbe355d63b6254f0adf8d8d05c7cce28e23fae518785167e6f060cf19d38&q=75"></div><p align="center"><em>《缅甸环球新光报》称，持柬埔寨护照的中国公民佘智江名下的“亚太新城”，是运营水沟谷地区诈骗园区的“涉案公司”。图为缅军政府11月18日到水沟谷的诈骗园区展开突袭行动后，现场一片狼藉。</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/b182cbe355d63b6254f0adf8d8d05c7cce28e23fae518785167e6f060cf19d38?w=800&ssl=1&quality=75"></div><p align="center"><em>《缅甸环球新光报》称，持柬埔寨护照的中国公民佘智江名下的“亚太新城”，是运营水沟谷地区诈骗园区的“涉案公司”。图为缅军政府11月18日到水沟谷的诈骗园区展开突袭行动后，现场一片狼藉。</em></p>
 
 《缅甸环球新光报》称，持柬埔寨护照的中国公民佘智江名下的“亚太新城”，是运营水沟谷地区诈骗园区的“涉案公司”。图为缅军政府11月18日到水沟谷的诈骗园区展开突袭行动后，现场一片狼藉。（脸书截图）
 
@@ -7030,7 +7030,7 @@ HIP必须获得75%合格屋主投赞成票，才能进行。
 
 *2025-12-08 12:48｜李国豪*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F3bde3ec552325861196cc529723459753c0e8fed00a5d95e2fb17388cd71be9e&q=75"></div><p align="center"><em>新柔地铁预计将在明年底正式通车。</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/3bde3ec552325861196cc529723459753c0e8fed00a5d95e2fb17388cd71be9e?w=800&ssl=1&quality=75"></div><p align="center"><em>新柔地铁预计将在明年底正式通车。</em></p>
 
 新柔地铁预计将在明年底正式通车。（联合早报）
 
@@ -7290,7 +7290,7 @@ HIP必须获得75%合格屋主投赞成票，才能进行。
 
 Cheong Kah Wai 11月21日致函《海峡时报》称自己乘坐新航SQ11航班在11月17日凌晨12时37分抵达新加坡樟宜机场后，入境手续非常迅速，但是直至凌晨1时12分，仍有多名机上乘客站在行李传送带旁一脸不耐烦地等待行李传送出来。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F5ac110a40c491db8f34cdf2715561bc63fa8b85605e66bda2ebc04e744708a13&q=50"></div><p align="center"><em>读者 Cheong Kah Wai 投函《海峡时报》申诉樟宜机场“出行李”的速度需得到重视。</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/5ac110a40c491db8f34cdf2715561bc63fa8b85605e66bda2ebc04e744708a13?w=800&ssl=1&quality=30"></div><p align="center"><em>读者 Cheong Kah Wai 投函《海峡时报》申诉樟宜机场“出行李”的速度需得到重视。</em></p>
 
 读者 Cheong Kah Wai 投函《海峡时报》申诉樟宜机场“出行李”的速度需得到重视。（海峡时报截图）
 
@@ -7312,7 +7312,7 @@ Cheong Kah Wai 11月21日致函《海峡时报》称自己乘坐新航SQ11航班
 
 他指出，樟宜机场一直都在监控所有到达航班的行李交付情况，并将与机场合作伙伴密切合作，持续改进行李操作流程，确保为所有旅客提供顺畅的体验。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F5324d0465f20c53a941f8ef2905ecb2b49d6f62bef9956fc430c2a39120f6c76&q=75"></div><p align="center"><em>樟宜机场。</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/5324d0465f20c53a941f8ef2905ecb2b49d6f62bef9956fc430c2a39120f6c76?w=800&ssl=1&quality=75"></div><p align="center"><em>樟宜机场。</em></p>
 
 樟宜机场。（海峡时报）
 
@@ -7340,7 +7340,7 @@ Cheong Kah Wai 11月21日致函《海峡时报》称自己乘坐新航SQ11航班
 
 “哈哈，几个月前我飞到羽田机场的时候，光是入境通关手续就花了大约一个半小时，因为他们几乎没有开放多少柜台。所以看到我们的行李已经在传送带上整齐地摆放着，我一点也不惊讶。在樟宜机场，从下飞机到完成通关手续只需大概15分钟，其中大部分时间还是从登机口走到入境大厅的路程。我宁愿坐下来等我的行李，也不愿站着排长龙等待过关。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fredants%2F639faea1562c8fb16a1982dc68ce6ee41d0f25725e885b0ead753521cc5f6f0f&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/redants/639faea1562c8fb16a1982dc68ce6ee41d0f25725e885b0ead753521cc5f6f0f?w=800&ssl=1&quality=75"></div>
 
 看来，我们心里觉得樟宜机场行李出得慢，但在大多数外国游客眼里，速度已经算快了。
 

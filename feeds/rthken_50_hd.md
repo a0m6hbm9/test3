@@ -1,8 +1,20 @@
+### 119 arrested over 'scams worth HK$120m'
+
+*2026-12-24 19:09*
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882740_1_20261224181222.jpg?w=1200&ssl=1&quality=75"></div>
+
+Police say the forged concert tickets contained typos and blurry watermarks. Photo: RTHK
+
+The police on Thursday said 119 people were arrested as officers cracked 117 scam cases involving a total of HK$120 million in a recent operation. The cases included phone scams, as well as investment, job and shopping scams perpetrated through the use of social media and messaging apps. Elaborating on one of the scams, senior inspector Ng Tsz-wing said the syndicate defrauded victims using highly convincing forged concert tickets. Two suspects allegedly sold the fake tickets to eight victims, netting around HK$45,000. "To lower the victims’ guard, the scammers offered to provide ticket verification services when they met, to try to show they're genuine," Ng said. "They then asked the victims to pay in cash. During the transaction, the scammers attempted to create an impression of authority and professionalism, taking out a UV lamp to show the victims anti-counterfeiting watermarks on the back of the tickets, convincing them the tickets were genuine." Ng said officers seized 17 forged tickets, but that typographical errors and blurred watermarks could still be seen following careful observation. The senior inspector urged the public to only buy tickets for mega events through official channels.
+
+
+---
 ### 'US chip legislation disrupts global trade order'
 
 *2026-12-24 17:11｜Edmond Fong*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882733_2_20261224171134.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882733_2_20261224171134.jpg?w=1200&ssl=1&quality=75"></div>
 
 Guo Jiakun says new US legislation tightening export controls on chips crucial to AI "harm others and oneself". File photo: AFP
 
@@ -14,7 +26,7 @@ China on Thursday urged the United States not to implement new legislation to ti
 
 *2026-12-24 17:04*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882723_1_20261224154536.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882723_1_20261224154536.jpg?w=1200&ssl=1&quality=75"></div>
 
 Ikea says it has been proactive in notifying customers of their risks in wake of the data breach. Screenshot courtesy of Ikea Hong Kong's website
 
@@ -26,7 +38,7 @@ Ikea confirmed on Thursday a data breach had occurred at a third-party logistic 
 
 *2026-12-24 16:57*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882731_1_20261224163429.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882731_1_20261224163429.jpg?w=1200&ssl=1&quality=75"></div>
 
 The Hang Seng Index ended trading for the day up 103 points, or 0.46 percent, at 22,697 in Hong Kong on Thursday. File photo: Reuters
 
@@ -599,15 +611,3 @@ US President Donald Trump said Tuesday after meeting Israel's new prime minister
 US weather forecasters are predicting major storms across large parts of the country for the second time in a month. Photo: AFP
 
 US airlines promised on Tuesday to waive change fees across major travel markets through Christmas in anticipation of a winter storm expected to hit much of the country. Delta's website described its action as a response to "severe weather in Southeast and Midwest Regions," while American Airlines cited severe weather at its Dallas hub and throughout the North-east. United Airlines' online post referenced severe weather on the East Coast and thunderstorms in the South-eastern United States. Forecasters have outlined a rough weather stretch beginning on Tuesday, when there will be a band of snow through the Central Plains area. A current advisory from the US National Weather Service forecasts heavy snow over the upper Midwest on Wednesday and excessive rainfall in the Gulf Coast through Wednesday morning leading to localised flooding. Rain will move into the North-east and South-east by Wednesday night, leading to "excessive rainfall" over parts of the North-east and mid-Atlantic on Thursday, the NWS said. The agency has faced questions after being caught off guard this week in the Pacific North-west where it had predicted only a one percent chance of snow in Seattle. Instead, the city saw an accumulation of about three inches of snow as part of a storm that also led to nearly 500 flight cancellations on Sunday and Monday and resulted in power outages affecting nearly 150,000 customers, according to local media. A Christmas storm would mark the second straight US holiday disrupted by weather after a bad winter storm led to the postponement of New York's Macy's parade for the first time in history. The Thanksgiving storm led to the cancellation of some 400 flights and downed power for more than 900,000 homes and businesses. (AFP)
-
-
----
-### Spanish Supreme Court confirms conviction of Rubiales
-
-*2026-12-23 07:48*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882530_1_20261223071558.jpg&q=75"></div>
-
-Rubiales stepped down from his position after global outcry and was fined 10,800 euros in the initial court case. File photo: Reuters
-
-The Spanish Supreme Court confirmed on Tuesday the conviction of former head of the football federation (RFEF) Luis Rubiales for sexual assault for kissing Jenni Hermoso on the mouth without her consent during the 2023 World Cup final medal ceremony. Rubiales stepped down from his position, following a global outcry, for kissing Hermoso after Spain beat England in the final and was fined 10,800 euros in the initial court case. He also lost the appeal before taking it to the Supreme Court. "To kiss Hermoso on the mouth" constitutes "a gesture which objectively, belongs in the sphere of sexual intimacy," the Supreme Court judges ruled. "A woman is not obliged to accept, even if the other person is in a good mood, those who have friendly relations with them to kiss them on the mouth without their consent." Rubiales insisted all along the kiss was consensual as he told television show El Chiringuito in November last year. "As president, I should have behaved more coolly, more institutionally. But no, I do not apologise to Jenni Hermoso because I asked her if I could kiss her, and she said 'okay,'" said Rubiales. Spain's penal code dictates a non-consensual kiss can be considered sexual assault, a legal category encompassing all types of sexual violence. Aside from the fine imposed by the court the 49-year-old was banned by Fifa in October 2023 from all football-related activity for three years. The disgraced former president wrote a book to highlight the "public assassination" he claims to have been a victim of, titled "Killing Rubiales". He claimed he was the victim of a "sudden far-left movement" that created a "parallel reality" to capitalise on this case, saying the focus on his actions was a "smokescreen" created to protect then Spanish prime minister Pedro Sanchez. However, he did not even enjoy the support of all of his family. A man who Rubiales said was his uncle threw three eggs at him at the book launch in November, 2025. The affair made Hermoso, the all-time top scorer for the national women's team, an icon of the fight against sexism and macho culture in sport. (AFP)

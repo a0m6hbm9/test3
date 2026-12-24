@@ -2,7 +2,7 @@
 
 *2026-12-24 10:38*
 
-Kabul said it carried out overnight strikes on Pakistani intelligence site following deadly Pakistani airstrikes, renewing tensions between the neighbors.
+Kabul said it carried out overnight strikes on a Pakistani intelligence site following deadly Pakistani airstrikes, renewing tensions between the neighbors.
 
 標籤：News
 
@@ -12,7 +12,7 @@ Kabul said it carried out overnight strikes on Pakistani intelligence site follo
 
 *2026-12-24 09:50*
 
-Ukraine and several European countries want the ceasefire to be extended for two weeks, until after Orthodox Christmas. DW has more.
+Ukraine and European allies have called on Russia to prolong the two-day truce that took effect on Wednesday. Two more ceasefires are to coincide with the new year and Orthodox Christmas celebrations.
 
 標籤：News
 

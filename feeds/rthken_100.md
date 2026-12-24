@@ -1,8 +1,20 @@
+### 119 arrested over 'scams worth HK$120m'
+
+*2026-12-24 19:09*
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882740_1_20261224181222.jpg?w=800&ssl=1&quality=75"></div>
+
+Police say the forged concert tickets contained typos and blurry watermarks. Photo: RTHK
+
+The police on Thursday said 119 people were arrested as officers cracked 117 scam cases involving a total of HK$120 million in a recent operation. The cases included phone scams, as well as investment, job and shopping scams perpetrated through the use of social media and messaging apps. Elaborating on one of the scams, senior inspector Ng Tsz-wing said the syndicate defrauded victims using highly convincing forged concert tickets. Two suspects allegedly sold the fake tickets to eight victims, netting around HK$45,000. "To lower the victims’ guard, the scammers offered to provide ticket verification services when they met, to try to show they're genuine," Ng said. "They then asked the victims to pay in cash. During the transaction, the scammers attempted to create an impression of authority and professionalism, taking out a UV lamp to show the victims anti-counterfeiting watermarks on the back of the tickets, convincing them the tickets were genuine." Ng said officers seized 17 forged tickets, but that typographical errors and blurred watermarks could still be seen following careful observation. The senior inspector urged the public to only buy tickets for mega events through official channels.
+
+
+---
 ### 'US chip legislation disrupts global trade order'
 
 *2026-12-24 17:11｜Edmond Fong*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882733_2_20261224171134.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882733_2_20261224171134.jpg?w=800&ssl=1&quality=75"></div>
 
 Guo Jiakun says new US legislation tightening export controls on chips crucial to AI "harm others and oneself". File photo: AFP
 
@@ -14,7 +26,7 @@ China on Thursday urged the United States not to implement new legislation to ti
 
 *2026-12-24 17:04*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882723_1_20261224154536.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882723_1_20261224154536.jpg?w=800&ssl=1&quality=75"></div>
 
 Ikea says it has been proactive in notifying customers of their risks in wake of the data breach. Screenshot courtesy of Ikea Hong Kong's website
 
@@ -26,7 +38,7 @@ Ikea confirmed on Thursday a data breach had occurred at a third-party logistic 
 
 *2026-12-24 16:57*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882731_1_20261224163429.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882731_1_20261224163429.jpg?w=800&ssl=1&quality=75"></div>
 
 The Hang Seng Index ended trading for the day up 103 points, or 0.46 percent, at 22,697 in Hong Kong on Thursday. File photo: Reuters
 
@@ -1215,15 +1227,3 @@ Hong Kong’s consumer price inflation stayed moderate in November while underly
 The Hang Seng Index ended trading for the day 208 points, or 0.9 percent, up at 22,214 in Hong Kong on Monday. File photo: RTHK
 
 Hong Kong and mainland stocks rose on Monday after Beijing kept benchmark lending rates on hold, joining other markets in the region that tracked Wall Street higher. The benchmark Hang Seng Index ended trading for the day 208 points, or 0.9 percent, up at 22,214 on turnover of HK$179.61 billion. The tech index climbed 90 points, or 2.5 percent, up to 3,642 while the China enterprises index was 88 points, or 1.2 percent, higher at 7,603. On the mainland, the Shanghai Composite Index inched four points, or 0.12 percent, higher to close at 3,624 on turnover of 616.42 billion yuan. The Shenzhen Component Index rose 110 points, or 1.03 percent, to 10,833 on turnover of 743.46 billion yuan while the ChiNext Index was 26 points, or 1.15 percent, up at 2,365 on turnover of 342.67 billion yuan. The AI sector added 0.8 percent while the defence sector gained 3.9 percent. Shares in the region inched higher to track gains on Wall Street, despite lingering concerns over the AI boom. The US Senate also passed new export-control legislation to restrict the export of advanced chips to China, prompting Beijing to warn of "resolute measures". "Trading turnover has contracted to a recent low, reflecting strong wait-and-see sentiment, while sector rotation has accelerated in a market dominated by existing capital," analysts at Nanhua Futures said in a note. The key factor will be how this week's US personal consumption expenditure data affects overseas interest-rate-hike expectations, and the market is expected to remain range-bound and volatile, they added. China held its benchmark lending rates steady on Monday for the 19th successive month, in line with market expectations. The steady rate decision underscored that monetary tightening in major overseas economies has limited Beijing's room to ease policy, although policymakers have signalled easing next year to revive weak domestic demand. In Japan, the Nikkei closed 956 points, or 1.58 percent, higher at 61,438, with AI- and chip-related shares such as SoftBank Group surging 6.88 percent and adding 235 points to the benchmark and Advantest advancing 2.36 percent as well as defence stocks rallying on government plans for a major military buildup. The broader Topix climbed 65 points, or 1.7 percent, to 3,909. In Seoul, the Kospi closed up 139 points, or 2.72 percent, at 5,290 underpinned by gains for chipmakers such as 4.21 percent for Samsung Electronics and 1.8 percent for SK Hynix following strong export data and as authorities confirmed the activation of a stock market stabilisation fund. (Agencies)
-
-
----
-### 60-year-old driver dies as car hits Castle Peak kerb
-
-*2026-12-21 16:40*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882330_1_20261221161638.jpg&q=65"></div>
-
-The special investigation team of traffic in New Territories South is looking into the accident. File photo: RTHK
-
-Police said a man died after losing control of his vehicle in Castle Peak on Monday morning. The 60-year-old was driving a car along Tuen Mun Road headed towards Kowloon at around 6.20am when the vehicle appeared to have gone out of control and struck a kerb. He was rushed to Tuen Mun Hospital unconscious and declared dead a few hours later. The special investigation team of traffic in New Territories South is investigating the accident. Police are urging anyone who witnessed the incident to contact the investigating team at 3661-1446.

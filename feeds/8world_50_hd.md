@@ -1,3 +1,111 @@
+### 轰扎希将私利凌驾党利益 巫统前高层：为灭蚊竟烧蚊帐
+
+*2026-12-24 19:33｜8world*
+
+摘要：马来西亚巫统前最高理事弗亚查卡希指责主席阿末扎希为保副首相职位，把个人利益置于党利益之上。
+
+弗亚查卡希称，阿末扎希过去一直反对巫统成为反对党，主张留在政府以帮助盟友。
+
+他对巫统再次沦为反对党表示遗憾，指巫统将失去多个政府机构的掌控权，削弱争取马来群体支持的渠道。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/11/23/314390301_662098438620741_8428399780478255088_n.jpg?w=1200&ssl=1&quality=75"></div>
+
+阿末扎希。（图：Facebook/Ahmad Zahid）
+
+马来西亚巫统前最高理事弗亚查卡希指责巫统主席阿末扎希，因担心自己的副首相职位被取代，将个人利益置于巫统利益之上，造成巫统重返反对党阵营。
+
+弗亚查卡希今天（24日）在社交媒体Facebook发文指出，过去曾有巫统最高理事在会议上建议巫统退出政府，而当时的阿末扎希却极力反对，理由是巫统没有“反对党基因”，并称若是成为反对党，要如何帮助盟友。
+
+他表示，巫统自2018年失去执政权后，阿末扎希便常以相同论点，反对巫统成为反对党，所以巫统在野仅22个月，便在“希盟1.0”政府倒台后，选择加入前首相慕尤丁领导的政府，重返执政阵营。2022年，巫统也以同样的理由，加入团结政府。
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_193721.png?w=1200&ssl=1&quality=75"></div>
+
+马来西亚巫统前最高理事弗亚查卡希。（图：中国报）
+
+弗亚查卡希对巫统如今再次沦为反对党表示遗憾，并指出这意味着巫统将失去对多个政府机构的掌控权，包括人民信托局、社会发展局、联邦土地复兴和统一公司等。
+
+他表示，这些机构过去都是巫统争取马来群体支持的渠道。
+
+他认为，巫统如今的处境是因为阿末扎希反应过度所致，这与“为了消灭一只蚊子，竟把蚊帐也给烧了”的道理相同。
+
+“阿末扎希之所以如此愤怒，是因为他担心自己的副首相职位被他人取代，对他而言，个人利益远比所谓的‘反对党基因’更为重要。”
+
+標籤：马国国阵退出团结政府、国民阵线、Barisan Nasional、马来西亚、巫统、UMNO、阿末扎希
+
+
+---
+### 巴士连撞多车事件 律师：车主可先向自身保险公司索赔 伤者索赔或需一两年
+
+*2026-12-24 19:33｜8world*
+
+摘要：巴士连撞多车事件造成45辆车受损、21人受伤送院。受访律师指出，视保单保障范围而定，受影响车主可先向自己的保险公司索赔。
+
+保险公司追讨车辆损坏赔偿可能需要四到六个月，但车主无须等到追偿结束才取回车辆。巴士司机是否获得雇主授权驾驶，可能影响赔偿责任。
+
+我国法律为第三方人身伤害提供较强保障，肇事车辆的保险公司不能轻易拒赔。不过，由于涉及医疗报告和伤势评估，伤者索赔可能长达一两年，甚至更久。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/img_8711_still.jpg?w=1200&ssl=1&quality=75"></div>
+
+中央快速公路（CTE）巴士连撞多车事件。(图：CNA/Alyssa Tan))
+
+巴士连撞多车事件造成45辆车受损、21人受伤送院。受访律师指出，视保单保障范围而定，受影响车主可先向自己的保险公司索赔，伤者的索赔过程则可能长达一两年，甚至更久。
+
+吴碧山律师告诉《8视界新闻网》，一般情况下，车主向自己的保险公司索赔后，保险公司会再向肇事方追讨赔偿。除了保单规定的自付额（Excess），符合规定的维修费一般可获全额赔偿。
+
+保险公司追讨车辆损坏赔偿，即使进展顺利，也可能需要四到六个月，但车主无须等到追偿结束才取回车辆。保险公司一般会直接同修车厂结算维修费。
+
+他认为，虽然事件涉及多达45辆车，但索赔一般会个别处理，因此不一定会拖长索赔时间。
+
+吴碧山指出，巴士司机事发时是否获得雇主授权驾驶巴士，可能影响保险公司的赔偿责任。
+
+“它会涉及到这个开车的人是不是（获）授权在那个时候、合法的情况开这辆车，就是他有没有权利，有没有雇主的允许开车。”
+
+吴碧山说，即使司机并非在工作时间驾驶巴士，也不意味着巴士公司或保险公司可以免除赔偿责任，仍须视具体情况和证据而定。
+
+如果各方存在争议，一般会先通过调解寻求解决方案。
+
+另外，如果受损车辆是租来的，一般由出租公司提出诉讼。车内物品如果也受到损坏，车主也可考虑向肇事方索赔。
+
+吴碧山指出，我国法律规定，在道路上行驶的机动车辆必须购买涵盖第三方死亡和人身伤害的保险。因此，伤者可向肇事方索赔，并受到较强的法律保障，肇事车辆的保险公司不能轻易拒赔。
+
+不过，由于涉及医疗报告和伤势评估，索赔过程可能长达一两年，甚至更久。
+
+標籤：巴士意外、Central Expressway、CTE巴士撞多车
+
+
+---
+### 主动采取措施应对网络威胁 怡丰城暂停会员奖励程序及服务
+
+*2026-12-24 18:59｜8world*
+
+摘要：本地商场怡丰城的会员奖励应用程序VivoRewards及相关服务目前暂时无法使用，负责管理的丰树泛亚商业信托管理公司表示，这是商场主动采取的预防措施，以便进行独立的安全评估，应对当前日益严峻的网络安全威胁。
+
+商场管理公司的发言人答复《8视界新闻网》时强调，目前没有任何证据显示VivoRewards会员的个人资料，遭到未经授权访问或被外泄。
+
+商场公告指出，在服务暂停期间，会员将无法使用VivoRewards应用程序的各项服务，包括累积积分、兑换奖励，以及使用电子钱包等。不过会员可以妥善保留购物收据正本，以便在服务恢复后，将符合条件的积分存入会员账户
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2022/09/08/capture_4.jpg?w=1200&ssl=1&quality=75"></div>
+
+鉴于当前网络安全威胁加剧，怡丰城（VivoCity）主动暂停会员奖励应用程序VivoRewards及相关服务，以进行独立的网络安全评估。（图：谷歌街景）
+
+针对有公众反映，本地商场怡丰城（VivoCity）的会员奖励应用程序VivoRewards及相关服务目前暂时无法使用，负责管理的丰树泛亚商业信托管理公司（MPACT Management Ltd）表示，这是商场主动采取的预防措施，以便进行独立的安全评估，应对当前日益严峻的网络安全威胁。 丰树泛亚商业信托管理公司发言人答复《8视界新闻网》时强调，目前没有任何证据显示VivoRewards会员的个人资料，遭到未经授权访问或被外泄。 发言人也说：“暂停VivoRewards及相关服务，是为了进一步保障会员权益，同时维护会员奖励计划的完整性。我们将继续评估有关情况，并采取适当的后续行动，包括在必要时联系相关当局。” 怡丰城商场今天（24日）也在官方网站发公告指出，在服务暂停期间，会员将无法使用VivoRewards应用程序的各项服务，包括累积积分、兑换奖励，以及使用电子钱包（eWallet）等。 不过商场建议，会员妥善保留购物收据正本，以便进行核实，并在服务恢复后，将符合条件的VRPoints积分存入会员账户。 “有关提交收据及核实安排的进一步详情，将在适当时候公布。” 商场也表示，目前正与技术伙伴通力合作，开展必要的安全评估。一旦完成相关安全检查并落实保障措施后，相关服务就会恢复。 商场还对由此带来的不便深表歉意，并强调保障会员权益始终是首要任务，因此希望顾客能耐心等待，并持续给予理解与支持。
+
+標籤：怡丰城、VivoCity、网络安全、cybersecurity
+
+
+---
 ### 安华海边漫步称“风平浪静” 扎希读应对难相处之人的书引联想
 
 *2026-12-24 18:40｜8world*
@@ -12,7 +120,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fcover_for_article_2.png%3Fitok%3D2vcPjI4S&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/cover_for_article_2.png?w=1200&ssl=1&quality=75"></div>
 
 首相安华与巫统主席阿末扎希的长女先后在社交媒体分享生活动态。（图：Facebook/Nurulhidayah Ahmad Zahid Official 、安华）
 
@@ -50,7 +158,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_155913.png%3Fitok%3DQkKWnW2G&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_155913.png?w=1200&ssl=1&quality=75"></div>
 
 失主将手机遗留在厕所内。（图：iStock）
 
@@ -98,7 +206,7 @@
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fshangri_la_2015.png%3Fitok%3D1HImyYN3&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/shangri_la_2015.png?w=1200&ssl=1&quality=75"></div>
 
 2015年5月31日，警方拖走涉及香格里拉酒店附近枪击事件的轿车。（档案照片：CNA/Ernest Chua）
 
@@ -114,7 +222,7 @@
 
 64岁男子Ng Eng Kui从明地迷亚路（Bendemeer Road）第33座组屋的一个单位走出来，还向警员挥舞道具。
 
-尽管警方三次使用电击枪，他仍持刀继续逼近警员。最终一名警员开枪击中男子胸部。他被送往医院时已失去仪式，随后在医院宣告不治。
+尽管警方三次使用电击枪，他仍持刀继续逼近警员。最终一名警员开枪击中男子胸部。他被送往医院时已失去意识，随后在医院宣告不治。
 
 持刀闹事， 警方接获通报后派警员到场调查 。
 
@@ -124,7 +232,7 @@
 
 当时，酒店正在举行一年一度的香格里拉对话会（Shangri-La Dialogue）。
 
-尽管警方多次发出停车警告，司机仍继续危险驾驶。警方随即向车子开火，涉案司机头部重担，当场身亡，车上另外两名乘客被捕。
+尽管警方多次发出停车警告，司机仍继续危险驾驶。警方随即向车子开火，涉案司机头部中弹，当场身亡，车上另外两名乘客被捕。
 
 开枪击毙司机的辜加警员后来在验尸庭供证时，通过翻译表示，“我接到指挥官的命令，若有车辆冲破障碍物，必须不惜一切代价将其拦下。我并未反应过度。我们有命令在身，我只是执行了命令。”
 
@@ -202,7 +310,7 @@ Prakash Mathivanan后来因多项罪行被判坐牢。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_180144.png%3Fitok%3DJF_1c2nV&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_180144.png?w=1200&ssl=1&quality=75"></div>
 
 新柔地铁。（图：CNA/Zamzahuri Abas）
 
@@ -240,7 +348,7 @@ Prakash Mathivanan后来因多项罪行被判坐牢。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_175154.png%3Fitok%3Dq4mkfWX_&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_175154.png?w=1200&ssl=1&quality=75"></div>
 
 俄罗斯和乌克兰战争导致民宅受损。（图：路透社）
 
@@ -270,27 +378,27 @@ Prakash Mathivanan后来因多项罪行被判坐牢。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fimage_-_2026-12-24t153646.497.jpeg%3Fitok%3Du7tnbAaB&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/image_-_2026-12-24t153646.497.jpeg?w=1200&ssl=1&quality=75"></div>
 
 位于如切一带的肉类专卖店Butcher Box今年的圣诞预购订单比去年增加约两成，送货上门的订单则增加约三成。（图：曾琬瑜）
 
 今天是平安夜，不少消费者赶在最后一分钟采购节庆食品，本地业者也迎来订单和送货高峰。有肉类专卖店今天的送货量是平时的三倍，圣诞节前连续三天的配送时段也全部订满。业者纷纷增派人手、加紧备货，以应付节庆需求。 位于如切一带的肉类专卖店Butcher Box今年的圣诞预购订单比去年增加约两成，送货上门的订单则增加约三成。 其中，包含鸡肉、猪肉和火腿等的家庭配套最受欢迎，火鸡和培根卷香肠也是热销商品。 Butcher Box老板肖恩接受《8视界新闻网》访问时指出，圣诞节前最后三天的采购需求尤其旺盛。 店家平时有四辆送货车，为应付激增的订单，业者除了租用额外车辆、聘请司机，也外包部分送货服务。 由于本月22日到24日的送货档期已额满，店家早在21日就停止接受这三天的网上送货订单。不过，错过预订期限的顾客仍可到门市选购。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fimage_-_2026-12-24t153131.823_0.jpeg%3Fitok%3DD4Qdy9aQ&q=75"></div><p align="center"><em>肉类专卖店Butcher Box今天早上9点一开门就门庭若市。（图：曾琬瑜）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/image_-_2026-12-24t153131.823_0.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>肉类专卖店Butcher Box今天早上9点一开门就门庭若市。（图：曾琬瑜）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fimage_-_2026-12-24t153117.442.jpeg%3Fitok%3DaIJZ5gvb&q=75"></div><p align="center"><em>Butcher Box老板肖恩。（图：曾琬瑜）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/image_-_2026-12-24t153117.442.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Butcher Box老板肖恩。（图：曾琬瑜）</em></p>
 
 为了应付节庆需求，业者今年额外聘请了六名临时员工，也从其他部门调派人手，协助处理订单和招呼顾客。 肖恩说：“负责送货上门和批发业务的员工今天都到门市帮忙，就连市场营销经理也加入行列，大家都动员起来了。” 门市平时有六名员工，今天则增加到十人。 肖恩指出，除了前来领取预购食品的顾客，也有不少人临时上门购买火鸡、火腿和意式烤猪肉。为此，店家也提前准备已解冻和腌制好的火鸡，满足临时上门顾客的需求。 店内部分商品也已售罄，其中用于涂抹火腿的酱料昨天（23日）下午2点左右就已卖完。
 
 肖恩也观察到，随着生活成本上涨，今年有更多消费者在采购节庆食品时精打细算，根据聚餐人数决定购买的分量。 “以往顾客会直接购买大只的火鸡和大份的火腿，剩下的食物之后再处理。现在他们会告诉我们有多少人用餐，再询问需要购买多少肉类。” 为此，店家也为顾客提供选购指南，并培训员工协助顾客购买合适的分量。 有受访公众表示，自己选择提前预订火鸡，以免商品售罄。也有公众表示，有时难以事先估算所需的食物分量，因此会在临时有需要时，到住家附近的店铺采购。 另有公众则认为，当天到店选购的商品选择比较多，因此习惯在最后一分钟采购。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fimage_-_2026-12-24t153128.903.jpeg%3Fitok%3DTUxapehm&q=75"></div><p align="center"><em>糕点店Dona Manis今年提早开放圣诞糕点预购，需求比去年增加约5%。（图：曾琬瑜）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/image_-_2026-12-24t153128.903.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>糕点店Dona Manis今年提早开放圣诞糕点预购，需求比去年增加约5%。（图：曾琬瑜）</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fimage_-_2026-12-24t153124.449.jpeg%3Fitok%3DYOd155He&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/image_-_2026-12-24t153124.449.jpeg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fimage_-_2026-12-24t153135.543.jpeg%3Fitok%3D4olK8he0&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/image_-_2026-12-24t153135.543.jpeg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fimage_-_2026-12-24t153120.799.jpeg%3Fitok%3DDnOuDV1l&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/image_-_2026-12-24t153120.799.jpeg?w=1200&ssl=1&quality=75"></div>
 
 糕点业者同样接到不少临时订单。糕点店Dona Manis今年提早开放圣诞糕点预购，需求比去年增加约5%。 糕点店老板沈斐琳透露，店家在售出超过1000个姜饼人后，原本计划停止制作。不过，上星期四（17日）又陆续接到个人和企业顾客的询问，要订购约600个姜饼人。 为了满足顾客的需求，店家最终决定额外制作800个姜饼人，除了应付临时订单，也让上门的顾客有货可买。 沈斐琳说，店家今年除了增聘兼职员工，也延长现有员工的工作时间，并灵活调配人手。 “我们主要还是依靠现有的人手，延长工作时间。员工也必须身兼数职，平时负责前台工作的员工，现在也得学习如何到厨房帮忙，以完成订单。” 店家今年也接到不少网上订单，部分送货工作由店家自行负责，就连沈斐琳也亲自参与送货。 对于消费习惯，沈斐琳指出，部分企业顾客今年倾向购买较小份的糕点，不过个人顾客的消费习惯没有明显改变。 随着圣诞销售档期接近尾声，店家也将着手制作农历新年糕点，为下一波节庆需求做准备。
 
@@ -314,8 +422,6 @@ Prakash Mathivanan后来因多项罪行被判坐牢。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F23%2Fscreenshot_2026-11-23_222835.png%3Fitok%3Dc2b4BQYZ&q=75"></div><p align="center"><em>乌克兰总统泽连斯基。（图：法新社）</em></p>
-
 乌克兰提议将原定48小时的圣诞节停火延长到明年1月8日，让停火持续两个星期。
 
 乌克兰总统泽连斯基在X社交平台发文说，乌克兰希望从圣诞节起持续停火，直到明年1月的东正教圣诞节。
@@ -325,40 +431,6 @@ Prakash Mathivanan后来因多项罪行被判坐牢。
 根据安排，俄乌双方将在元旦期间实施第二轮短暂停火，并在东正教圣诞节期间实施第三轮为期48小时的停火。
 
 標籤：乌克兰危机、俄罗斯、乌克兰、Russia、Ukraine
-
-
----
-### 香港11名民主派串谋颠覆罪成获准上诉 明年4月7日开审
-
-*2026-12-24 16:29｜8world*
-
-摘要：香港终审法院批准11名民主派人士就串谋颠覆国家政权定罪上诉，案件明年4月7日审理。
-
-上诉委员会裁定，申请人提出的5项法律问题中有4项符合上诉条件。
-
-案件源于2020年民主派非官方立法会初选；45人2024年被定罪，判囚4年2个月至10年。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_162942.png%3Fitok%3DPMGBg3WJ&q=75"></div>
-
-被判串谋颠覆国家政权罪名成立的民主派人士。（图：法新社）
-
-香港终审法院批准11名被判串谋颠覆国家政权罪名成立的民主派人士提出上诉，案件将在明年4月7日审理。
-
-香港《星岛头条》报道，终审法院上诉委员会今天（24日）裁定，11名申请人提出的五项法律问题中，有四项符合上诉条件，因此批准他们提出上诉。
-
-这些法律问题包括如何诠释香港《国安法》中颠覆国家政权罪所指的“其他非法手段”，以及有关行为是否构成颠覆国家政权罪。
-
-这起案件涉及2020年香港民主派举行的非官方立法会初选。当时，民主派计划争取在立法会取得过半议席，通过否决政府财政预算案，迫使政府回应包括普选在内的五大诉求。
-
-共有45人在2024年被裁定串谋颠覆国家政权罪名成立，分别被判监禁4年2个月到10年不等。
-
-其中12名被告提出上诉，但今年2月遭上诉庭驳回。11人随后获准针对五项法律问题向终审法院申请上诉许可。这次获批上诉的包括梁国雄、林卓廷和何桂蓝等人。
-
-標籤：民主派人士、上诉、香港民主派
 
 
 ---
@@ -376,7 +448,7 @@ Prakash Mathivanan后来因多项罪行被判坐牢。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fimg_8711_still.jpg%3Fitok%3DBePvzM2J&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/img_8711_still.jpg?w=1200&ssl=1&quality=75"></div>
 
 中央快速公路（CTE）巴士连撞多车事件。(图：CNA/Alyssa Tan))
 
@@ -392,7 +464,7 @@ Prakash Mathivanan后来因多项罪行被判坐牢。
 
 警方透露，初步调查显示，男子有精神疾病病史，事发时精神状态出现异常。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fmap.png%3Fitok%3Df6YJr4HR&q=75"></div><p align="center"><em>（图：新加坡警察部队）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/map.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>（图：新加坡警察部队）</em></p>
 
 交警接获通报后展开追截行动，在晚上7点08分左右，沿着泛岛快速公路（PIE）朝樟宜方向、在巴耶利峇路出口附近，开始尾随巴士。
 
@@ -418,110 +490,6 @@ Prakash Mathivanan后来因多项罪行被判坐牢。
 
 
 ---
-### 巴西里约热内卢发布高温警报 体感温度料超过44摄氏度
-
-*2026-12-24 16:21｜8world*
-
-摘要：巴西里约热内卢遭热浪侵袭，当局首次发布最高级别高温警报。
-
-预计极端高温持续至26日，连续至少3天每天至少2小时体感温度逾44摄氏度。
-
-市政府呼吁暂停可能因高温构成风险的活动；专家指厄尔尼诺和全球暖化增加强烈、持久热浪可能性。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_162150.png%3Fitok%3D4jqBd2R4&q=75"></div>
-
-巴西里约热内卢遭热浪侵袭。（图：路透社）
-
-巴西里约热内卢遭热浪侵袭，当局首次发布最高级别高温警报，预计当地将连续至少三天出现极端高温天气，每天至少有两个小时的体感温度超过44摄氏度。
-
-《路透社》报道，里约热内卢市政府星期三（23日）在社交媒体平台X发文，呼吁立即暂停所有可能因极端高温而构成风险的活动，以保障市民的安全。
-
-这是当地自2024年设立高温预警系统以来，首次发布最高级别的警报。
-
-当局预计，极端高温天气将持续到星期六（26日），每天至少有四个小时的气温超过40摄氏度。受暖气团影响，当地星期三（23日）的平均气温达到约41摄氏度。
-
-气象专家指出，强烈的厄尔尼诺现象加上全球暖化，增加了巴西夏季出现更强烈、更持久热浪的可能性。
-
-气象专家指出，巴西在2024年创下有记录以来的最高气温纪录，而今年的气温也呈现类似趋势，很可能刷新两年前创下的纪录。
-
-標籤：热浪、heatwave、极端高温天气
-
-
----
-### 疑机舱内锂电池设备冒烟 印尼客机起飞18分钟后折返
-
-*2026-12-24 16:12｜8world*
-
-摘要：印度尼西亚佩利塔航空IP313航班24日起飞后机舱冒烟，18分钟后折返东爪哇朱安达国际机场；乘客全数安全。
-
-初步调查显示，烟雾可能来自头顶行李舱内一件使用锂电池的设备。
-
-航空公司正进一步调查，涉事客机须完成检查并确认安全后才能重新运作。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fcover_for_article.png%3Fitok%3D7DmFru5u&q=75"></div>
-
-佩利塔航空（Pelita Air）一趟飞往雅加达的航班，在起飞后不久因机舱内冒烟而折返机场。（视频截图：Threads/@dxxflwer666）
-
-印度尼西亚佩利塔航空（Pelita Air）一趟飞往雅加达的航班，在起飞后不久因机舱内冒烟而折返机场，所幸所有乘客安然无恙。初步调查显示，烟雾可能来自存放在头顶行李舱内的一件锂电池供电设备。
-
-印尼媒体Tempo.co引述安塔拉通讯社报道，这起事件发生在今早（24日），涉事的是IP313航班。
-
-印尼东爪哇省朱安达国际机场总经理托希尔（Muhammad Tohir）表示，客机于当地时间早上6点07分起飞，并于18分钟后折返机场。
-
-他称，所有乘客随后被安排前往二号登机口，航空公司也协助受影响乘客办理退票及改签手续。
-
-佩利塔航空则在官方Instagram账号发表声明指出，初步调查显示，烟雾可能来自存放在头顶行李舱内的一件使用锂电池的设备。
-
-航空公司正展开进一步调查，以确定事故的确切原因。
-
-据报道，涉事客机也有待接受进一步检查，确认符合飞行安全要求后，才能重新投入运作。
-
-航空公司也提醒乘客遵守飞行安全规定，尤其是有关携带、存放及使用含锂电池电子设备的规定。
-
-標籤：佩利塔航空、Pelita Air、锂电池、印度尼西亚
-
-
----
-### 美军拟在古巴附近军演引民众担忧 联合国吁和平解决遵守国际法
-
-*2026-12-24 16:09｜8world*
-
-摘要：美国宣布在古巴关塔那摩湾海军基地附近举行军事演习，引发当地对军事冲突的担忧。
-
-有消息称特朗普正考虑对古巴领导层采取军事行动；其政府将古巴视为国家安全威胁。
-
-联合国呼吁美古通过和平方式解决分歧、遵守国际法。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_160905.png%3Fitok%3D5bExZjCj&q=75"></div><p align="center"><em>美国军方基地。（图：路透社）</em></p>
-
-美国军方宣布在古巴附近举行军事演习，引发当地民众对军事冲突的担忧。联合国呼吁双方通过和平方式解决分歧，遵守国际法。
-
-《法新社》报道，美国这个约宣布，将在古巴东南部沿海的关塔那摩湾海军基地（Guantanamo Bay）附近举行军事演习，但没有透露演习的规模和持续时间。
-
-加上有消息指美国总统特朗普正考虑对古巴领导层采取军事行动，引发外界担忧，这两个冷战时期的宿敌可能在圣诞节期间爆发军事冲突。
-
-特朗普政府将古巴视为国家安全威胁。特朗普也多次公开谈及对古巴采取军事行动，推翻古巴政府的可能性。
-
-美军早前突袭委内瑞拉首都加拉加斯并抓获时任委内瑞拉总统马杜罗，导致古巴失去一个重要盟友，美国随后进一步加大对古巴的施压力度。
-
-美国自今年1月以来实际上已对古巴实施燃料封锁，导致当地频繁停电，药品、食品和其他基本生活物资也出现短缺，严重影响民众的日常生活。
-
-標籤：美军、US military、联合国
-
-
----
 ### 国立健保集团系统遭入侵 逾百万人个资受影响
 
 *2026-12-24 15:54｜8world*
@@ -535,10 +503,6 @@ Prakash Mathivanan后来因多项罪行被判坐牢。
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_nhg_health.jpeg%3Fitok%3DAABovKU1&q=75"></div>
-
-国立健保集团。（图：CNA/Wallace Woon）
 
 国立健保集团（NHG Health）的客户关系管理系统遭入侵，约110万人的个人资料遭未经授权访问，包括姓名、联络资料、身份证号码、年龄及与慢性疾病相关的行政代码。 不过当局强调，病患的医疗记录、信用卡和银行资料则不受影响。 国立健保集团和公共医疗科技机构Synapxe今天（24日）发表联合文告说，事件是在本月22日发现的。 “初步调查显示，系统在今年8月和9月期间三次遭未经授权访问，事件可能涉及客户体验调查应用程序的安全漏洞。” 调查人员在排查网络安全威胁时，发现异常的系统访问模式，随后分析过去的系统日志，发现这些可疑活动。 两家机构已立即停用受影响的账户，并暂停客户体验调查服务，同时通报新加坡网络安全局和个人资料保护委员会。 两家机构也已报警，并在调查期间进一步加强对连接网络的系统的检查和防护措施。
 
@@ -724,8 +688,6 @@ Prakash Mathivanan后来因多项罪行被判坐牢。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F13%2Fscreenshot_2026-11-13_115317.png%3Fitok%3DpGcp2WPV&q=75"></div><p align="center"><em>MegaSpeed国际。（图：法新社）</em></p>
-
 总部设在新加坡的云计算服务公司超速国际（Megaspeed）涉嫌处理犯罪所得，将在下个星期一（28日）被控。
 
 亚洲新闻台CNA今天（24日）查阅的法庭文件显示，超速国际将面对两项抵触《贪污、贩毒和其他严重罪行（没收利益）法令》的控状。
@@ -772,71 +734,41 @@ Prakash Mathivanan后来因多项罪行被判坐牢。
 
 
 ---
-### 加密货币被盗 警方六小时内追回近500万元
+### 疑机舱内锂电池设备冒烟 印尼客机起飞18分钟后折返
 
-*2026-12-24 12:40｜8world*
+*2026-12-24 16:12｜8world*
 
-摘要：警方同稳定币发行商Tether合作，在接报后六小时内追回价值约384万美元（近500万新元）的失窃加密货币，相当于受害者所报损失的约96%。
+摘要：印度尼西亚佩利塔航空IP313航班24日起飞后机舱冒烟，18分钟后折返东爪哇朱安达国际机场；乘客全数安全。
 
-有人未经授权进入一个加密货币管理系统，从受害者的多个钱包转走价值约400万美元（约520万新元）的加密货币。
+初步调查显示，烟雾可能来自头顶行李舱内一件使用锂电池的设备。
 
-警方调查发现，失窃的加密货币已被兑换成泰达币，并集中转入同一个钱包。警方同Tether合作，成功追回383万7149枚泰达币。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2023%2F07%2F21%2Fcryptocurrency.jpg%3Fitok%3DubcUJMEt&q=75"></div>
-
-警方同稳定币发行商Tether合作，在接报后六小时内追回价值约384万美元（近500万新元）的失窃加密货币。（示意图：iStock）
-
-我国警方同稳定币发行商Tether合作，在接获报案后六小时内，成功追回价值约384万美元（近500万新元）的失窃加密货币，相当于受害者所报损失的约96%。
-
-警方今天（24日）发文告说，当局上个月25日接获报案，指有人未经授权进入一个加密货币管理系统，从受害者的多个钱包转走价值约400万美元（约520万新元）的加密货币。
-
-警方网络指挥处（Cyber Command）的警员立即展开调查，追踪失窃加密货币在多个钱包和区块链网络之间的流向。
-
-调查发现，失窃的加密货币已被兑换成泰达币（USDT），并集中转入同一个钱包。泰达币是Tether发行的一种与美元挂钩的稳定币。 警方同Tether合作，成功追回383万7149枚泰达币，防止这批资产进一步被转移或流失。
-
-警方表示，将继续同本地和国际业界伙伴合作，追踪、冻结和追回犯罪所得。
-
-警方也提醒公众，如果怀疑自己的加密货币钱包遭人入侵，或数码资产遭人盗用，应尽快报警，并保留相关交易记录和数码证据，以协助调查。
-
-標籤：新加坡警察部队、SPF、网络指挥处、Cyber Command、cryptocurrency、加密货币、Tether
-
-
----
-### 日本东京列车脱轨 陆交局：将密切关注调查结果
-
-*2026-12-24 12:53｜8world*
-
-摘要：日本东京京成电铁押上线昨天（23日）发生列车脱轨事故，两节车厢脱离轨道，据报有四人受伤，全线一度暂停运行。
-
-我国陆路交通管理局向受事故影响的人士表达慰问，并指出日本铁路业的工程技术、安全文化和维修保养标准在国际上备受推崇。
-
-陆交局将密切关注事故调查结果，汲取相关经验，并与本地铁路业者持续检讨安全和维修保养措施，进一步提升铁路的安全性和可靠性。
+航空公司正进一步调查，涉事客机须完成检查并确认安全后才能重新运作。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F1798023045-image.jpg%3Fitok%3DLCE0O1cd&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/cover_for_article.png?w=1200&ssl=1&quality=75"></div>
 
-日本东京的京成电铁押上线星期三发生列车脱轨事故。
+佩利塔航空（Pelita Air）一趟飞往雅加达的航班，在起飞后不久因机舱内冒烟而折返机场。（视频截图：Threads/@dxxflwer666）
 
-日本东京的京成电铁押上线昨早（23日）发生列车脱轨事故，我国陆路交通管理局表示，将密切关注事故调查结果，从中汲取相关经验，进一步提升本地铁路的安全性和可靠性。
+印度尼西亚佩利塔航空（Pelita Air）一趟飞往雅加达的航班，在起飞后不久因机舱内冒烟而折返机场，所幸所有乘客安然无恙。初步调查显示，烟雾可能来自存放在头顶行李舱内的一件锂电池供电设备。
 
-《8视界新闻网》昨天报道 ，事发地点位于押上线的押上站与京成曳舟站之间（Oshiage Station and Keisei Hikifune Station, Oshiage Line）。事故造成两节车厢脱离轨道，据报有四人受伤，全线暂停运行。
+印尼媒体Tempo.co引述安塔拉通讯社报道，这起事件发生在今早（24日），涉事的是IP313航班。
 
-陆交局今天（24日）在Facebook发文说，对日本发生列车脱轨事故深感遗憾，向受影响人士表达慰问，并祝愿伤者早日康复。
+印尼东爪哇省朱安达国际机场总经理托希尔（Muhammad Tohir）表示，客机于当地时间早上6点07分起飞，并于18分钟后折返机场。
 
-当局指出，日本铁路业凭借卓越的工程技术、严谨的安全文化和高水平的维修保养标准，在国际上备受推崇。
+他称，所有乘客随后被安排前往二号登机口，航空公司也协助受影响乘客办理退票及改签手续。
 
-在新加坡，陆路交通管理局和本地铁路业者深知严格落实维修保养工作的重要性，并借鉴国际铁路业的经验和专业知识，持续检讨安全和维修保养措施。
+佩利塔航空则在官方Instagram账号发表声明指出，初步调查显示，烟雾可能来自存放在头顶行李舱内的一件使用锂电池的设备。
 
-当局也表示，将密切关注这起事故的调查结果，汲取相关经验，共同努力进一步提升铁路的安全性和可靠性。
+航空公司正展开进一步调查，以确定事故的确切原因。
 
-標籤：列车脱轨、日本东京、train derailment、陆路交通管理局、Land Transport Authority
+据报道，涉事客机也有待接受进一步检查，确认符合飞行安全要求后，才能重新投入运作。
+
+航空公司也提醒乘客遵守飞行安全规定，尤其是有关携带、存放及使用含锂电池电子设备的规定。
+
+標籤：佩利塔航空、Pelita Air、锂电池、印度尼西亚
 
 
 ---
@@ -924,7 +856,7 @@ Prakash Mathivanan后来因多项罪行被判坐牢。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fistock-1371763060.jpg%3Fitok%3DH3KfXn9T&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/istock-1371763060.jpg?w=1200&ssl=1&quality=75"></div>
 
 谷歌、Meta和TikTok将从明年1月1日起，在四个社媒平台逐步实施年龄验证措施。（图：iStock）
 
@@ -962,7 +894,7 @@ Prakash Mathivanan后来因多项罪行被判坐牢。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_142757.png%3Fitok%3DP9DjKgDE&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_142757.png?w=1200&ssl=1&quality=75"></div>
 
 马国投资、贸易及工业部长兼巫统副主席佐哈利表明，将继续履行职务，直到本届政府任期届满。（图：新海峡时报）
 
@@ -990,11 +922,11 @@ Prakash Mathivanan后来因多项罪行被判坐牢。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2FWhatsApp%2520Image%25202026-12-24%2520at%25202.05.59%2520PM.jpeg%3Fitok%3DhstA50CT&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/WhatsApp%20Image%202026-12-24%20at%202.05.59%20PM.jpeg?w=1200&ssl=1&quality=75"></div>
 
 马来西亚柔佛州新山杜比街。（图：叶衍娴）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.omnycontent.com%2Fd%2Fclips%2F7740012e-e1bd-4f85-81c4-a7f50047134a%2Fe8f12ed4-5e65-4c37-9e86-a8400057488f%2Ff4ffdc03-af18-407b-859a-b52a006fad0f%2Fimage.jpg%3Ft%3D1798094851%26size%3DMedium&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/e8f12ed4-5e65-4c37-9e86-a8400057488f/f4ffdc03-af18-407b-859a-b52a006fad0f/image.jpg?w=1200&ssl=1&quality=75"></div>
 
 花9新元乘搭新柔地铁（RTS Link）到新山，换取更快捷、舒适的跨境出行体验，新山武吉查卡站附近的商家相信，狮城消费者能接受这个票价。他们对地铁开通后的客流增长仍抱有期待，有店家看好新加坡顾客人数或能增加一至两成。
 
@@ -1004,11 +936,11 @@ Prakash Mathivanan后来因多项罪行被判坐牢。
 
 在黄亚福街（Jalan Wong Ah Fook）一带经营冷冻酸奶店的黄志铭，两、三个月前才开店，目前约两至三成顾客是新加坡人。 他透露，当初选择在那里开店，正是看中新柔地铁开通后带来的商机，希望吸引更多新加坡顾客。 黄志铭认为，虽然乘搭新柔地铁比搭巴士贵，但乘客无须在关卡挤巴士，也能避开交通拥堵，因此算是“值得”。若与开车入境的开销相比，9新元的票价也不算太高。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fwhatsapp_image_2026-12-24_at_1.45.13_pm_1.jpeg%3Fitok%3DB3UZXwM_&q=75"></div><p align="center"><em>新山黄亚福街。（图：叶衍娴）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/whatsapp_image_2026-12-24_at_1.45.13_pm_1.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新山黄亚福街。（图：叶衍娴）</em></p>
 
 在陈旭年街（Jalan Tan Hiok Nee）开业约十年的艺术画廊咖啡馆及纪念品店，有一半顾客来自新加坡。 经理王昱丹指出，新柔地铁的票价与她原先预期的相近，考虑到乘搭地铁更加快捷及舒适，相信新加坡消费者能够接受。 “我感觉他们都会定期过来这边，如果有更方便、更舒服的方式，应该不会有太大的影响。” 她也观察到，过去一年来，到店消费的新加坡顾客有所增加。她猜测，这可能与新山老街获得更多宣传，以及附近陆续有新商店进驻有关，让当地成为新加坡游客到新山游玩的景点之一。 为了迎接地铁开通后可能增加的客流量，店家计划丰富商品种类，并推出更多手作体验活动，包括压花、手工制作及绘画课程等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fcanva_70.png%3Fitok%3D0MCZJBGi&q=75"></div><p align="center"><em>公众走访陈旭年街一带。（图：王靖婕）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/canva_70.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>公众走访陈旭年街一带。（图：王靖婕）</em></p>
 
 新山中华总商会会长赖君杰早前接受《8视界新闻网》访问时指出，新柔地铁票价比坊间预期来得高，每天跨境通勤的越堤族若改搭地铁，每月地铁车资估计将近1000令吉（约311新元）， 可能削弱他们在新山置业及定居的意愿 。 不过，相较于越堤族，偶尔到新山游玩的新加坡民众对票价的接受程度可能较高。 他仍看好新柔地铁为新山旅游、零售、餐饮及夜间经济带来的商机，并呼吁当地商家把握机会，吸引新加坡民众趁周末到新山度假及消费。
 
@@ -1030,7 +962,7 @@ Prakash Mathivanan后来因多项罪行被判坐牢。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F2412zahid.jpeg%3Fitok%3DuUwDKlMv&q=75"></div><p align="center"><em>阿末扎希。（图：南洋商报）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/2412zahid.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>阿末扎希。（图：南洋商报）</em></p>
 
 马来西亚国家元首苏丹依布拉欣谕令所有部长及副部长留任至本届政府任期届满，政治分析认为，这使巫统主席阿末扎希及巫统陷入被动局面，若决定不接受元首的意愿，就必须提出更有说服力的理由，否则可能影响巫统在选民心中的形象，并在来届大选中付出代价。 马国政治评论员蓝志锋接受《8视界新闻网》访问时指出，从星期一（22日）巫统宣布撤回对团结政府的支持至今，政治局势出现波动，令民众对政府稳定及未来发展感到担忧。 他认为，这场政治风波虽然不至于导致团结政府倒台，但各方之间的政治角力及权力争夺，容易让民众产生反感。
 
@@ -1062,7 +994,7 @@ Prakash Mathivanan后来因多项罪行被判坐牢。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_125735.png%3Fitok%3D5j5nRyud&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_125735.png?w=1200&ssl=1&quality=75"></div>
 
 巫统最高理事哈斯慕尼（右）取消了今天下午的记者会。（图：星洲日报）
 
@@ -1090,7 +1022,7 @@ Prakash Mathivanan后来因多项罪行被判坐牢。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_124428.png%3Fitok%3DOaKH2VJF&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_124428.png?w=1200&ssl=1&quality=75"></div>
 
 马国个人资料保护专员莎丽法。（图：Instagram/jpdpmalaysia）
 
@@ -1110,37 +1042,69 @@ Prakash Mathivanan后来因多项罪行被判坐牢。
 
 
 ---
-### 阿末扎希与哈迪阿旺会面 同意放下恩怨推动合作
+### 巴西里约热内卢发布高温警报 体感温度料超过44摄氏度
 
-*2026-12-24 11:57｜8world*
+*2026-12-24 16:21｜8world*
 
-摘要：马来西亚政局动荡下，伊斯兰党主席哈迪阿旺会见巫统主席阿末扎希，双方表明将放下政治恩怨、继续推动合作。
+摘要：巴西里约热内卢遭热浪侵袭，当局首次发布最高级别高温警报。
 
-哈迪阿旺以柔佛、森美兰和马六甲州选举为例，称基层希望巫统和伊斯兰党加强合作。
+预计极端高温持续至26日，连续至少3天每天至少2小时体感温度逾44摄氏度。
 
-巫统总秘书阿斯拉夫说，两党最高领袖将从过去争议吸取教训，推动回教团结合作议程。
+市政府呼吁暂停可能因高温构成风险的活动；专家指厄尔尼诺和全球暖化增加强烈、持久热浪可能性。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Funname_3.png%3Fitok%3DKKpjDoG_&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_162150.png?w=1200&ssl=1&quality=75"></div>
 
-伊斯兰党主席哈迪阿旺同巫统主席阿末扎希会面。（图：星洲日报）
+巴西里约热内卢遭热浪侵袭。（图：路透社）
 
-马来西亚政局持续动荡之际，伊斯兰党主席哈迪阿旺同巫统主席阿末扎希会面，双方下定决心放下过去的政治恩怨，携手向前迈进，并继续推动合作。
+巴西里约热内卢遭热浪侵袭，当局首次发布最高级别高温警报，预计当地将连续至少三天出现极端高温天气，每天至少有两个小时的体感温度超过44摄氏度。
 
-《星洲网》报道，巫统总秘书阿斯拉夫证实，哈迪阿旺前往加影绿野山庄同阿末扎希会面，并敦促阿末扎希不要重蹈覆辙。
+《路透社》报道，里约热内卢市政府星期三（23日）在社交媒体平台X发文，呼吁立即暂停所有可能因极端高温而构成风险的活动，以保障市民的安全。
 
-阿斯拉夫在Facebook发文透露，哈迪阿旺在会面中，以柔佛、森美兰和马六甲州选举为例，指出民众希望看到巫统和伊斯兰党加强合作。
+这是当地自2024年设立高温预警系统以来，首次发布最高级别的警报。
 
-哈迪阿旺认为，这股要求两党合作的呼声，主要来自基层，而不是政党高层。
+当局预计，极端高温天气将持续到星期六（26日），每天至少有四个小时的气温超过40摄氏度。受暖气团影响，当地星期三（23日）的平均气温达到约41摄氏度。
 
-阿斯拉夫表示，两党最高领袖已下定决心，不再纠缠于过去的政治争议，而是从历史中汲取教训，避免重蹈覆辙。
+气象专家指出，强烈的厄尔尼诺现象加上全球暖化，增加了巴西夏季出现更强烈、更持久热浪的可能性。
 
-他说，双方将继续推动回教团结合作的议程，希望通过加强合作，为人民谋求福祉，并促进国家繁荣和安宁。
+气象专家指出，巴西在2024年创下有记录以来的最高气温纪录，而今年的气温也呈现类似趋势，很可能刷新两年前创下的纪录。
 
-標籤：马国国阵退出团结政府
+標籤：热浪、heatwave、极端高温天气
+
+
+---
+### 美军拟在古巴附近军演引民众担忧 联合国吁和平解决遵守国际法
+
+*2026-12-24 16:09｜8world*
+
+摘要：美国宣布在古巴关塔那摩湾海军基地附近举行军事演习，引发当地对军事冲突的担忧。
+
+有消息称特朗普正考虑对古巴领导层采取军事行动；其政府将古巴视为国家安全威胁。
+
+联合国呼吁美古通过和平方式解决分歧、遵守国际法。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_160905.png%3Fitok%3D5bExZjCj&q=75"></div><p align="center"><em>美国军方基地。（图：路透社）</em></p>
+
+美国军方宣布在古巴附近举行军事演习，引发当地民众对军事冲突的担忧。联合国呼吁双方通过和平方式解决分歧，遵守国际法。
+
+《法新社》报道，美国这个约宣布，将在古巴东南部沿海的关塔那摩湾海军基地（Guantanamo Bay）附近举行军事演习，但没有透露演习的规模和持续时间。
+
+加上有消息指美国总统特朗普正考虑对古巴领导层采取军事行动，引发外界担忧，这两个冷战时期的宿敌可能在圣诞节期间爆发军事冲突。
+
+特朗普政府将古巴视为国家安全威胁。特朗普也多次公开谈及对古巴采取军事行动，推翻古巴政府的可能性。
+
+美军早前突袭委内瑞拉首都加拉加斯并抓获时任委内瑞拉总统马杜罗，导致古巴失去一个重要盟友，美国随后进一步加大对古巴的施压力度。
+
+美国自今年1月以来实际上已对古巴实施燃料封锁，导致当地频繁停电，药品、食品和其他基本生活物资也出现短缺，严重影响民众的日常生活。
+
+標籤：美军、US military、联合国
 
 
 ---
@@ -1158,7 +1122,7 @@ Prakash Mathivanan后来因多项罪行被判坐牢。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_153311.png%3Fitok%3D4jVUUAW5&q=75"></div><p align="center"><em>尼泊尔严重洪灾。（图：路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_153311.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>尼泊尔严重洪灾。（图：路透社）</em></p>
 
 尼泊尔今年8月和中国接壤地区发生严重洪灾，当局再将541名失踪者宣告死亡，使灾难的死亡人数增加到4568人。
 
@@ -1194,7 +1158,7 @@ Prakash Mathivanan后来因多项罪行被判坐牢。
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_150421.png%3Fitok%3D3opbYpfQ&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_150421.png?w=1200&ssl=1&quality=75"></div>
 
 SK海力士宣布，明年将斥资100亿美元成立人工智能和半导体投资基金。（图：韩联社）
 
@@ -1228,7 +1192,7 @@ SpaceX说美军合约禁止星链用于无人机作战，限速后发现未经�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_123518.png%3Fitok%3DMTB0rwZ0&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_123518.png?w=1200&ssl=1&quality=75"></div>
 
 SpaceX指乌克兰滥用星链服务进行未经授权的无人机作战。（图：路透社档案照片）
 
@@ -1292,7 +1256,7 @@ SpaceX指出，这些活动很大一部分涉及从零售商店购买的商用�
 
 *2026-12-24 12:01｜林勤易*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fsuffering_yonhap.png%3Fitok%3D3zHqRwdu&q=75"></div><p align="center"><em>韩国军事体验性质训练营（图：韩联社）</em></p>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/suffering_yonhap.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国军事体验性质训练营（图：韩联社）</em></p>
 
 学校假期原本是孩子放松身心的好时机，不过，有些家长却选择花钱让孩子走出舒适圈。从进山挖土豆、背柴喂猪，到寒冬露营和体验军事训练，亚洲一些家长相信这些活动能帮助孩子培养独立性、自律能力和心理韧性。
 
@@ -1332,7 +1296,7 @@ SpaceX指出，这些活动很大一部分涉及从零售商店购买的商用�
 
 哈佛大学儿童发展中心指出，同样的挑战可能给不同孩子带来不同的压力反应，关键在于孩子如何应对，以及他们在过程中获得多少支持。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fistock-1331799746.jpg%3Fitok%3DNS8XkQ6N&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/istock-1331799746.jpg?w=1200&ssl=1&quality=75"></div>
 
 孩子频繁或长期面对严重逆境却缺乏成年人适当的支持，可能对身心发展造成负面影响。（图：iStock）
 
@@ -1392,7 +1356,7 @@ SpaceX指出，这些活动很大一部分涉及从零售商店购买的商用�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F2026-12-01t024714z_1756933990_rc2md5a3g7kn_rtrmadp_3_bangladesh-politics-hasina.jpg%3Fitok%3DTLhKiJz2&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/2026-12-01t024714z_1756933990_rc2md5a3g7kn_rtrmadp_3_bangladesh-politics-hasina.jpg?w=1200&ssl=1&quality=75"></div>
 
 流亡印度、被判处死刑的孟加拉前总理哈西娜计划从印度返国。（图：路透社）
 
@@ -1426,7 +1390,7 @@ SpaceX指出，这些活动很大一部分涉及从零售商店购买的商用�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_105307.png%3Fitok%3DckQQnvfm&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_105307.png?w=1200&ssl=1&quality=75"></div>
 
 澳洲近来频频遭受网络攻击，政府在年末假期期间暂停部分网上服务。（图：路透社）
 
@@ -1441,6 +1405,40 @@ SpaceX指出，这些活动很大一部分涉及从零售商店购买的商用�
 澳洲政府把网络攻击事件激增归咎于人工智能辅助的黑客工具。澳洲信号局局长表示，网袭来自身处不同海外地点、资源充足且技术高超的网络罪犯。当局不认为这是蓄意针对澳洲的行动。
 
 標籤：网络攻击、cyberattack、cybersecurity、网上服务、暂停、澳洲
+
+
+---
+### 香港11名民主派串谋颠覆罪成获准上诉 明年4月7日开审
+
+*2026-12-24 16:29｜8world*
+
+摘要：香港终审法院批准11名民主派人士就串谋颠覆国家政权定罪上诉，案件明年4月7日审理。
+
+上诉委员会裁定，申请人提出的5项法律问题中有4项符合上诉条件。
+
+案件源于2020年民主派非官方立法会初选；45人2024年被定罪，判囚4年2个月至10年。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_162942.png?w=1200&ssl=1&quality=75"></div>
+
+被判串谋颠覆国家政权罪名成立的民主派人士。（图：法新社）
+
+香港终审法院批准11名被判串谋颠覆国家政权罪名成立的民主派人士提出上诉，案件将在明年4月7日审理。
+
+香港《星岛头条》报道，终审法院上诉委员会今天（24日）裁定，11名申请人提出的五项法律问题中，有四项符合上诉条件，因此批准他们提出上诉。
+
+这些法律问题包括如何诠释香港《国安法》中颠覆国家政权罪所指的“其他非法手段”，以及有关行为是否构成颠覆国家政权罪。
+
+这起案件涉及2020年香港民主派举行的非官方立法会初选。当时，民主派计划争取在立法会取得过半议席，通过否决政府财政预算案，迫使政府回应包括普选在内的五大诉求。
+
+共有45人在2024年被裁定串谋颠覆国家政权罪名成立，分别被判监禁4年2个月到10年不等。
+
+其中12名被告提出上诉，但今年2月遭上诉庭驳回。11人随后获准针对五项法律问题向终审法院申请上诉许可。这次获批上诉的包括梁国雄、林卓廷和何桂蓝等人。
+
+標籤：民主派人士、上诉、香港民主派
 
 
 ---
