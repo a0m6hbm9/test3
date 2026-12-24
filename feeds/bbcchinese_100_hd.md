@@ -18,6 +18,8 @@
 
 惟類似宣傳方式並未消失， 去年初 ，香港亦有立法會議員建議政府增設類似打卡路牌。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5d3a%2Flive%2F79c24000-fe23-11f1-8a12-ff4890b186c7.jpg.webp&q=75"></div><p align="center"><em>設計圖片：一隻戴着白色手套的手拿着一支裝有血液樣本的試管，試管標籤顯示樣本已確診感染中東呼吸綜合徵病毒</em></p>
+
 香港理工大學酒店與旅遊業管理學院副教授李恒云向BBC中文表示，相關標語打卡現象由來已久，難以確定何時開始流行。
 
 他從消費者、社交媒體及旅遊目的地三方面分析這類標語持續流行的原因。
@@ -414,6 +416,8 @@ PA Media
 
 此外，美國以外的所有國家如今都受到限制，不得向中國企業出租提供運算能力的高階設備。這項措施預定於2月中旬生效，而超大規模雲端服務供應商（hyperscalers）仍不確定該如何處理與中國企業簽訂的合約。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5d3a%2Flive%2F79c24000-fe23-11f1-8a12-ff4890b186c7.jpg.webp&q=75"></div><p align="center"><em>設計圖片：一隻戴着白色手套的手拿着一支裝有血液樣本的試管，試管標籤顯示樣本已確診感染中東呼吸綜合徵病毒</em></p>
+
 馬來西亞政府已承諾與美國合作執行出口管制，極力避免得罪美國總統唐納德·特朗普（Donald Trump；川普）。馬來西亞和新加坡均表示，不希望危及與這個全球最大經濟體的關係。
 
 但專家警告，要執行美國的規定，並確保東南亞不會成為繞過這些規定、向中國走私芯片的途徑，幾乎是不可能的。
@@ -477,6 +481,8 @@ PA Media
 例如，在山東濱州市，市場監管部門曾安排10名青年業務骨幹，以外賣騎手身份參與配送。他們分別在美團、京東秒送及淘寶閃購等平台擔任外賣騎手，為期兩週。
 
 河南洛陽，有15名機關幹部「臥底」送餐，排查食品安全隱患，同時聽取外賣員的訴求。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5d3a%2Flive%2F79c24000-fe23-11f1-8a12-ff4890b186c7.jpg.webp&q=75"></div><p align="center"><em>設計圖片：一隻戴着白色手套的手拿着一支裝有血液樣本的試管，試管標籤顯示樣本已確診感染中東呼吸綜合徵病毒</em></p>
 
 浙江杭州一名區級街道幹部為了摸清騎手對休息驛站的實際需求，利用業餘時間當了60天外賣騎手。
 
@@ -989,6 +995,8 @@ DNA檢測證實，這份現已由英國自然歷史博物館收藏的樣本，�
 *2026-12-23 05:37｜菲莉帕·羅克斯比（Philippa Roxby）*
 
 目前尚未發現感染者之間有任何關聯，科學家因此表示，必須謹慎應對這次疫情。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5d3a%2Flive%2F79c24000-fe23-11f1-8a12-ff4890b186c7.jpg.webp&q=75"></div><p align="center"><em>設計圖片：一隻戴着白色手套的手拿着一支裝有血液樣本的試管，試管標籤顯示樣本已確診感染中東呼吸綜合徵病毒</em></p>
 
 圖像加註文字， 新疆三例 MERS 病例目前仍不清楚其感染源頭。
 

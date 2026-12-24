@@ -84,15 +84,13 @@
 
 照片：La Presse canadienne / Adrian Wyld
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/jimmy-lai-magnat-presse-hong-kong.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>《蘋果日報》創辦人黎智英。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/canadian-banks-cash.png?w=800&ssl=1&quality=75"></div><p align="center"><em>一名市民在使用自動取款機。</em></p>
 
 
 ---
 ### 有加拿大銀行出現短暫現金短缺，專家稱勿杞人憂天
 
 *2026-12-24 16:44*
-
-加拿大央行（Bank of Canada）表示："央行手頭有充足的現金，以應對需求增加，或在緊急情況及大規模中斷時提供保障。"
 
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/canadian-banks-cash.png?w=800&ssl=1&quality=75"></div><p align="center"><em>一名市民在使用自動取款機。</em></p>
 
@@ -435,8 +433,6 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 2025年，近半數（45.9%）加拿大猶太人稱遭受過歧視或不公平對待，其中35.6%是出于宗教原因。其他宗教群體如錫克教徒（31.1%）、印度教徒（28.0%）、佛教徒（27.5%）和穆斯林（25.9%）也有錄得遭歧視的情況，較一般人口被歧視的比率為高（18.9%）。
 
 根據2021年人口普查，基督教是加拿大最普遍的宗教信仰，占總人口的53.3%，但基督教徒報告因宗教受歧視的比例較低（2.3%）。
-
-加拿大央行（Bank of Canada）表示："央行手頭有充足的現金，以應對需求增加，或在緊急情況及大規模中斷時提供保障。"
 
 
 ---
@@ -3448,7 +3444,7 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 她希望人們記住，梁杰財的遭遇并非孤例。它令人痛苦地提醒我們，許多亞裔和移民群體每天都背負著一種恐懼：可能遭遇的騷擾、暴力和仇恨。盡管現在人們的意識已有所提高，但僅有意識是不夠的，霸凌、騷擾和暴力依然存在。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/v1/ici-info/perso/jacky-liang-1.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>poster</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/v1/ici-info/perso/jacky-liang-1.JPG?w=800&ssl=1&quality=70"></div><p align="center"><em>poster</em></p>
 
 社交媒體上發布的加拿大城市悼念信息，請以組織者宣布為準。 照片：Radio-Canada / WeChat
 
@@ -5818,7 +5814,7 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 照片：Radio-Canada / Gabriel Yiu提供
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1000/v1/ici-info/1x1/051125-china-times.JPG?w=800&ssl=1&quality=70"></div><p align="center"><em>051125</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1000/v1/ici-info/1x1/051125-china-times.JPG?w=800&ssl=1&quality=65"></div><p align="center"><em>051125</em></p>
 
 2005年11月25日，《環球華報》頭版，介紹華聯會與平權會在政府解決人頭稅原則性協議的態度迥異。
 

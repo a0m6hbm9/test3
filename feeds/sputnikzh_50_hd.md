@@ -758,6 +758,22 @@ MATCH法案要求盟友同步跟进美国芯片设备管制并可能限制已交
 
 
 ---
+### 普京总统：涉领土问题的解决 乌克兰需要举行公投
+
+*2026-12-25 01:10｜俄罗斯卫星通讯社*
+
+俄罗斯卫星通讯社莫斯科12月24日电 俄罗斯总统普京表示，如果涉及解决与领土相关的问题，乌克兰就需要举行全民公投。
+
+普京总统在接受“Vesti”通讯社记者扎鲁宾采访时说：“此外，如果真要解决某些与领土相关的问题，确实还需要举行全民公投-乌克兰国内也在谈论这一点，西方国家也经常提及举行公投的必要性。”
+
+普京总统指出：“为了使公投具有完备的合法效力，宪法法院必须参与其中”。
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/0a/1074577104_0:134:1024:544_1920x0_80_0_0_517cee0c2c204af59bb37cbf66e09f7c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京总统：在顿涅茨克人民共和国、卢甘斯克人民共和国、扎波罗热州和赫尔松州不存在属于乌克兰的领土 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
+
+標籤：俄罗斯、普京、乌克兰
+
+
+---
 ### 普京：从可能达成和平协议的角度来看 基辅当局的合法性至关重要
 
 *2026-12-25 01:00｜俄罗斯卫星通讯社*
@@ -776,7 +792,7 @@ MATCH法案要求盟友同步跟进美国芯片设备管制并可能限制已交
 
 LiveInternet counter /LiveInternet
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/04/0a/1049443447_0:1039:3186:1570_1920x0_80_0_0_101b5a40a2c7cd28cf88d8a41d00cc7a.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/04/0a/1049443447_0:1039:3186:1570_1920x0_80_0_0_7ac7cc4279a90f99b941c4a116547a6b.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
 
 俄罗斯总统2月21日签署承认两国的总统令，24日宣布决定对乌克兰采取特别军事行动。弗拉基米尔·普京指出特别军事行动的目的是“保护那些八年来遭受基辅政权欺凌和种族灭绝的人们”。
 
@@ -792,7 +808,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Grigory Sysoyev
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/0a/1074577104_0:51:1024:627_1920x0_80_0_0_c2fb3645de4a464f385cfedfb698fccd.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京总统：在顿涅茨克人民共和国、卢甘斯克人民共和国、扎波罗热州和赫尔松州不存在属于乌克兰的领土 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/0a/1074577104_0:51:1024:627_1920x0_80_0_0_fd6e6b59dfa836d90f156c63979b9c4d.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京总统：在顿涅茨克人民共和国、卢甘斯克人民共和国、扎波罗热州和赫尔松州不存在属于乌克兰的领土 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月24日电 俄罗斯总统普京表示，在顿涅茨克人民共和国、卢甘斯克人民共和国、扎波罗热州和赫尔松州境内，不存在任何属于乌克兰的领土，这些地区的居民根据《联合国宪章》关于（民族）自决权的规定做出了自己的选择。
 
@@ -800,23 +816,7 @@ LiveInternet counter /LiveInternet
 
 总统指出，居住在特定领土上的人民有权宣布独立。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/0a/1074586502_0:160:1024:570_1920x0_80_0_0_44ede5ceb26dd6981dd682fc6d120f39.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京：需要支持公民参与文化遗产保护 - 俄罗斯卫星通讯社, 1920, 24.12.2026</em></p>
-
-標籤：俄罗斯、普京、乌克兰
-
-
----
-### 普京总统：涉领土问题的解决 乌克兰需要举行公投
-
-*2026-12-25 01:10｜俄罗斯卫星通讯社*
-
-俄罗斯卫星通讯社莫斯科12月24日电 俄罗斯总统普京表示，如果涉及解决与领土相关的问题，乌克兰就需要举行全民公投。
-
-普京总统在接受“Vesti”通讯社记者扎鲁宾采访时说：“此外，如果真要解决某些与领土相关的问题，确实还需要举行全民公投-乌克兰国内也在谈论这一点，西方国家也经常提及举行公投的必要性。”
-
-普京总统指出：“为了使公投具有完备的合法效力，宪法法院必须参与其中”。
-
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/0a/1074577104_0:134:1024:544_1920x0_80_0_0_517cee0c2c204af59bb37cbf66e09f7c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京总统：在顿涅茨克人民共和国、卢甘斯克人民共和国、扎波罗热州和赫尔松州不存在属于乌克兰的领土 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/0a/1074586502_0:160:1024:570_1920x0_80_0_0_2779ea6d3ce6e39ca4ec55f6c517f0fa.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京：需要支持公民参与文化遗产保护 - 俄罗斯卫星通讯社, 1920, 24.12.2026</em></p>
 
 標籤：俄罗斯、普京、乌克兰
 
@@ -1344,6 +1344,30 @@ LiveInternet counter /LiveInternet
 
 
 ---
+### 普京总统：俄罗斯将继续与特朗普合作
+
+*2026-12-25 01:50｜俄罗斯卫星通讯社*
+
+LiveInternet counter /LiveInternet
+
+俄罗斯卫星通讯社莫斯科12月24日电 俄罗斯总统普京表示，俄罗斯将继续与美国总统特朗普合作。 2026年12月25日, 俄罗斯卫星通讯社
+
+2026-12-25T01:50+0800
+
+普京总统指出，俄罗斯愿与包括美国在内各国的各级权力机构合作。普京总统表示，俄美两国议会在接触。
+
+俄罗斯, 美国, 特朗普, 普京, 国际, 国际关系
+
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/0f/1074657504_0:65:2974:1739_1920x0_80_0_0_b94998cf54d1ad4685ec60ad100bffe5.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京总统：俄罗斯将继续与特朗普合作 - 俄罗斯卫星通讯社, 1920, 25.12.2026</em></p>
+
+俄罗斯卫星通讯社莫斯科12月24日电 俄罗斯总统普京表示，俄罗斯将继续与美国总统特朗普合作。
+
+普京总统在接受“Vesti”通讯社记者扎鲁宾采访时说：“我们愿与所有权力分支开展合作。当然，在行政（权力）层面，我们正在并将继续与合作。”
+
+標籤：俄罗斯、美国、特朗普、普京、国际、国际关系
+
+
+---
 ### 约旦专家：国际货币基金组织是西方借乌克兰消耗俄罗斯的政治工具
 
 *2026-12-25 01:05｜俄罗斯卫星通讯社*
@@ -1356,7 +1380,7 @@ LiveInternet counter /LiveInternet
 
 他强调：“在放弃与俄罗斯达成协议、基辅丧失自主决策权之后，乌克兰的国家主权已不复存在，而为冲突后果付出代价的正是乌克兰人民。”
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e8/05/0a/1058936976_0:410:3071:1638_1920x0_80_0_0_b001b0f173271053fcbc495095998c89.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>国际货币基金组织（IMF） - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e8/05/0a/1058936976_0:410:3071:1638_1920x0_80_0_0_6091eb109022ee8acc5155a867d7238c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>国际货币基金组织（IMF） - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 標籤：约旦、专家、国际货币基金组织、西方、乌克兰、俄罗斯
 
@@ -1386,7 +1410,7 @@ LiveInternet counter /LiveInternet
 
 LiveInternet counter /LiveInternet
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/04/0a/1049443447_0:1039:3186:1570_1920x0_80_0_0_7ac7cc4279a90f99b941c4a116547a6b.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e7/04/0a/1049443447_0:1039:3186:1570_1920x0_80_0_0_101b5a40a2c7cd28cf88d8a41d00cc7a.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯在乌克兰的特别军事行动 - 俄罗斯卫星通讯社, 1920, 06.10.2022</em></p>
 
 俄罗斯总统2月21日签署承认两国的总统令，24日宣布决定对乌克兰采取特别军事行动。弗拉基米尔·普京指出特别军事行动的目的是“保护那些八年来遭受基辅政权欺凌和种族灭绝的人们”。
 
@@ -1402,7 +1426,7 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / Stringer
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/0b/17/1068512922_0:82:2998:1768_1920x0_80_0_0_9e510e507ece7ca5c1d1531cfb594a58.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄外交部：欧盟不愿寻求和平调解乌克兰问题的途径 - 俄罗斯卫星通讯社, 1920, 24.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/0b/17/1068512922_0:82:2998:1768_1920x0_80_0_0_31992becbc0063bcaa39d137f4e05bc4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄外交部：欧盟不愿寻求和平调解乌克兰问题的途径 - 俄罗斯卫星通讯社, 1920, 24.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月24日电 俄罗斯外交部发言人扎哈罗娃表示，欧盟通过第22轮一揽子对俄制裁这表明其不愿寻求和平调解乌克兰危机的途径。
 
@@ -1432,13 +1456,13 @@ LiveInternet counter /LiveInternet
 
 © Sputnik / 普京：欧亚经济联盟有助于确保其成员国经济的稳定
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/16/1074769992_0:0:1280:720_1920x0_80_0_0_295938f2e6e6a9bf077dc8a56d0db952.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京总统：传统价值观对俄罗斯各民族和各宗教代表是共通的 - 俄罗斯卫星通讯社, 1920, 24.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/16/1074769992_0:0:1280:720_1920x0_80_0_0_d81c07974cc764b73febb344478a7553.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京总统：传统价值观对俄罗斯各民族和各宗教代表是共通的 - 俄罗斯卫星通讯社, 1920, 24.12.2026</em></p>
 
 俄罗斯卫星通讯社莫斯科12月24日电 俄罗斯总统普京表示，传统价值观对俄罗斯各民族、各宗教代表而言是共通的。
 
 总统在会议上说：“这里最为重要的是俄罗斯各民族之间的相互尊重和友爱。这意味着尊重文化、尊重传统价值观-总的来说，当然，这些在我们这里是共通的；尊重传统、尊重宗教。”
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/0a/1074586502_0:160:1024:570_1920x0_80_0_0_44ede5ceb26dd6981dd682fc6d120f39.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京：需要支持公民参与文化遗产保护 - 俄罗斯卫星通讯社, 1920, 24.12.2026</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/0a/1074586502_0:160:1024:570_1920x0_80_0_0_2779ea6d3ce6e39ca4ec55f6c517f0fa.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京：需要支持公民参与文化遗产保护 - 俄罗斯卫星通讯社, 1920, 24.12.2026</em></p>
 
 標籤：俄罗斯、普京、民族、统一、文化、公民
 
@@ -1521,25 +1545,3 @@ LiveInternet counter /LiveInternet
 另外，强调，应支持那些致力于保护民间艺术的专业人士和热心人士。
 
 標籤：爱国、俄罗斯、普京
-
-
----
-### 普京：需在2030年前修复俄罗斯至少1000处文化遗产设施
-
-*2026-12-24 20:04｜俄罗斯卫星通讯社*
-
-LiveInternet counter /LiveInternet
-
-俄罗斯卫星通讯社莫斯科12月24日电 俄罗斯总统普京表示，需要在2030年前修复俄罗斯至少1000处目前状态不佳的文化遗产设施。 2026年12月24日, 俄罗斯卫星通讯社
-
-2026-12-24T20:04+0800
-
-12月24日，普京召开了俄罗斯国务委员会会议。会议的主题是保护俄罗斯历史文化遗产。
-
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/0f/1074657816_0:0:3074:1730_1920x0_80_0_0_6fcaed89e8efba21465cafaa2db80cdd.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>普京：需在2030年前修复俄罗斯至少1000处文化遗产设施 - 俄罗斯卫星通讯社, 1920, 24.12.2026</em></p>
-
-俄罗斯卫星通讯社莫斯科12月24日电 俄罗斯总统普京表示，需要在2030年前修复俄罗斯至少1000处目前状态不佳的文化遗产设施。
-
-在会议上说：“当然，我们应该用修复的遗产数量来评价工作结果。我愿意提醒，有在2030年前修复全国境内至少1000处设施的计划。请政府为地区扶持保护状态不佳文化遗产设施的工作的措施提供资助。”
-
-標籤：普京、俄罗斯、历史、文化

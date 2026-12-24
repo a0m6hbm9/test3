@@ -1,8 +1,8 @@
-### Ukraine and European allies call for 48-hour truce to extend into January
+### Zelensky and Putin say truce largely holding as Ukraine and allies call for extension
 
-*2026-12-24 13:27*
+*2026-12-24 17:14*
 
-Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.
+The Ukrainian leader said the situation was "calm in most sectors" while his Russian counterpart said "minor violations" were of "no significant consequence".
 
 
 ---
@@ -46,6 +46,14 @@ The stars, resembling coloured, twinkling ornaments, were detected shining throu
 
 
 ---
+### 'Absolutely dumping': Australians revel in rare Christmas snowfall
+
+*2026-12-24 17:33*
+
+Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.
+
+
+---
 ### At least 19 people killed in suicide bombing at Pakistan funeral
 
 *2026-12-24 15:31*
@@ -75,14 +83,6 @@ Ex-armed forces minister Al Carns hopes a £50,000 reward will make the thieves 
 *2026-12-24 16:51*
 
 The day of industrial action by the TSSA union would have affected services on the Piccadilly line.
-
-
----
-### Australian mainland set for first white Christmas in 20 years
-
-*2026-12-24 11:29*
-
-Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.
 
 
 ---
@@ -158,14 +158,6 @@ The Church is facing accusations that the appointment system is gridlocked by po
 
 
 ---
-### Smithfield Market holds Christmas Eve meat auction
-
-*2026-12-24 15:56*
-
-The traditional meat auction draws hundreds of people every year hoping to bag a bargain cut.
-
-
----
 ### Belgium's king uses Christmas message to call for end to political crisis
 
 *2026-12-24 16:58*
@@ -174,11 +166,11 @@ King Philippe accuses "partisan interests" of prevailing over "the common good" 
 
 
 ---
-### Scammers target mum of six-year-old with childhood dementia by fundraising in her name
+### Smithfield Market holds Christmas Eve meat auction
 
-*2026-12-24 09:11*
+*2026-12-24 15:56*
 
-Tate McDaid has Sanfilippo syndrome, and his story appeared online in an unauthorised fundraiser.
+The traditional meat auction draws hundreds of people every year hoping to bag a bargain cut.
 
 
 ---
@@ -187,6 +179,14 @@ Tate McDaid has Sanfilippo syndrome, and his story appeared online in an unautho
 *2026-12-24 16:28*
 
 Police and the London Ambulance Service were called to reports of a car accident in Greenwich on Tuesday.
+
+
+---
+### Scammers target mum of six-year-old with childhood dementia by fundraising in her name
+
+*2026-12-24 09:11*
+
+Tate McDaid has Sanfilippo syndrome, and his story appeared online in an unauthorised fundraiser.
 
 
 ---

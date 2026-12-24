@@ -454,7 +454,7 @@
 
 “现在我们听到，未来欧洲安全架构应当不是与俄罗斯一起建立，而是反对俄罗斯……欧洲安全架构只有与俄罗斯一起才能建立——如果那些主张另一种方案的人真的想获得真正稳定有效的架构的话。”这位外交官说。
 
-<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b2d2c81a254a7ec550ecc03.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/original/6b2d2c81a254a7ec550ecc03.jpg?w=800&ssl=1&quality=70"></div>
 
 专家在与RT交谈时强调，欧盟和美国在冲突后安排与和平解决问题上的立场差异变得更加明显，原因在于双方解决问题的方式根本不同。
 
@@ -790,7 +790,7 @@ Mk1A的服役将加速“光辉”Mk2的研发与生产进程。Mk2是一款尺�
 
 俄罗斯提议与美国共同设立一支用于乌克兰重建的投资基金。这一提议背后有着战略考量。然而，鉴于俄罗斯资产遭到冻结以及西方实施的制裁，这项提议可能成为一个让莫斯科付出高昂代价的陷阱。
 
-<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b23eeabaa1183784c0a4e66.png?w=800&ssl=1&quality=75"></div><p align="center"><em>莫斯科向华盛顿提出共同重建乌克兰</em></p>
+<div align="center"><img src="https://i0.wp.com/cdn.rtchina.cn/chnmedia/images/2026.12/article/6b23eeabaa1183784c0a4e66.png?w=800&ssl=1&quality=70"></div><p align="center"><em>莫斯科向华盛顿提出共同重建乌克兰</em></p>
 
 在佛罗里达州举行的二十国集团（G20）峰会期间，俄罗斯直接投资基金负责人、俄罗斯总统特别代表基里尔·德米特里耶夫向华盛顿提出了一项值得关注的建议。俄罗斯和美国可以共同设立一支投资基金，在军事行动结束后，重建乌克兰战争波及的地区，包括该国东部和西部地区。
 

@@ -218,12 +218,6 @@ Left and right controls
 
 法庭择定此案于2027年1月21日重新过堂。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/bfdfd5e54f279ff8e6dc817af525749d604d9d95cb0de-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/dbf9ed27ff3078f59cfd399117c7a39f5fbf352ae10c2-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/0e1d04b8fe9b6499e6f148e8a684fcac69539d1eb72cd-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：苏海利停职属纪律行政措施·警察总长：非被惩认定犯错、news malaysia
 
 
@@ -440,12 +434,6 @@ KTMB今天发文告说，在这13天期间将售出27万2232张票，与今年�
 
 苏尤迪说，涉案警员已被安置在特别拘留所等待纪律程序；两个集团的嫌犯则根据印尼毒品法令，面对包括死刑或终身监禁在内的刑罚，另外也可能被控洗黑钱罪名。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/bfdfd5e54f279ff8e6dc817af525749d604d9d95cb0de-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/dbf9ed27ff3078f59cfd399117c7a39f5fbf352ae10c2-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/0e1d04b8fe9b6499e6f148e8a684fcac69539d1eb72cd-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：印尼警方捣毁两大贩毒集团 · 大马男涉向东爪哇供应冰毒、news malaysia
 
 
@@ -576,12 +564,6 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 “凭借25年的特百惠业务经验，以及连续13年创下大马最高销售额的纪录，我有信心，这项新商业模式将为各方创造更多机会。”
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/bfdfd5e54f279ff8e6dc817af525749d604d9d95cb0de-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/dbf9ed27ff3078f59cfd399117c7a39f5fbf352ae10c2-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/0e1d04b8fe9b6499e6f148e8a684fcac69539d1eb72cd-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：特百惠委任唯一经销商续留大马市场、news malaysia
 
 
@@ -670,12 +652,6 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 政府也将加强债务管理，以及对负债和财政风险的监督，以提升国家财政韧性。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/bfdfd5e54f279ff8e6dc817af525749d604d9d95cb0de-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/dbf9ed27ff3078f59cfd399117c7a39f5fbf352ae10c2-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/0e1d04b8fe9b6499e6f148e8a684fcac69539d1eb72cd-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：石油收入占比降至15% · 财政逐步摆脱油价牵动、news malaysia
 
 
@@ -762,12 +738,6 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 “在槟城，DNB已设立447个5G基站，人口密集区覆盖率达91.9%；U Mobile则已完成411个基站的升级，覆盖率达99.6%。”
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/bfdfd5e54f279ff8e6dc817af525749d604d9d95cb0de-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/dbf9ed27ff3078f59cfd399117c7a39f5fbf352ae10c2-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/0e1d04b8fe9b6499e6f148e8a684fcac69539d1eb72cd-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：推槟城港口私人5G试点计划 · 张念群冀扩大工业领域应用【视频】、news malaysia
 
 
@@ -841,12 +811,6 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 哈兹安也呼吁公务员、政府机构及微型及中小企，不必等到掌握全面的科技专业知识后才与MIMOS接洽，而应主动分享实际营运所面对的挑战，以便开发适当的科技解决方案。
 
 “研究的成功不能单凭专利、原型或已完成项目的数量来衡量。真正的成功在于科技获得实际应用，为人民生活带来正面改变、提升工业竞争力，以及建设国家能力。”
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/bfdfd5e54f279ff8e6dc817af525749d604d9d95cb0de-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/dbf9ed27ff3078f59cfd399117c7a39f5fbf352ae10c2-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/0e1d04b8fe9b6499e6f148e8a684fcac69539d1eb72cd-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：MIMOS研发转为市场导向 · 科技创新须解决实际问题、news malaysia
 
@@ -954,12 +918,6 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 此外，安华赞赏拉赫蒙的领导能力和丰富经验，带领塔吉克迈向和平与经济发展，并促进贸易和投资，并向在场的拉赫蒙保证，大马将继续加强与该国的友好关系与合作。
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/bfdfd5e54f279ff8e6dc817af525749d604d9d95cb0de-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/dbf9ed27ff3078f59cfd399117c7a39f5fbf352ae10c2-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/0e1d04b8fe9b6499e6f148e8a684fcac69539d1eb72cd-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：安华：大马支持塔吉克提议·参与工业园及贸易物流枢纽、news malaysia
 
 
@@ -1021,12 +979,6 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 另一方面，安华在首相官邸设官方午宴款待拉赫蒙。
 
 出席者包括外交部长拿督斯里莫哈末哈山、投资、贸易及工业部长拿督斯里佐哈里阿都干尼，以及经济部长阿克玛纳斯鲁拉。
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/bfdfd5e54f279ff8e6dc817af525749d604d9d95cb0de-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/dbf9ed27ff3078f59cfd399117c7a39f5fbf352ae10c2-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/0e1d04b8fe9b6499e6f148e8a684fcac69539d1eb72cd-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：安华应拉赫蒙邀请明年出访 · 成大马首位首相官访塔吉克、news malaysia
 
@@ -1099,12 +1051,6 @@ YYForce Inc. (NASDAQ: YFOR) 是一家 AI 赋能的劳动力解决方案与综合
 此公告随附的照片可在以下网址查看： https://www.globenewswire.com/NewsRoom/AttachmentNg/b24cf63e-c7e2-45c5-8a42-897775291e33
 
 SOURCE: YYForce Inc.
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/bfdfd5e54f279ff8e6dc817af525749d604d9d95cb0de-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/dbf9ed27ff3078f59cfd399117c7a39f5fbf352ae10c2-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/0e1d04b8fe9b6499e6f148e8a684fcac69539d1eb72cd-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：全面加速集团 AI 转型、news malaysia
 
@@ -1182,12 +1128,6 @@ YYForce (NASDAQ：YFOR) 在新加坡推出 AI 无
 
 FacadeVision AI 的推出，正值新加坡对自动化建筑维护和清洁能源运维的结构性需求不断增长之际：
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/bfdfd5e54f279ff8e6dc817af525749d604d9d95cb0de-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/dbf9ed27ff3078f59cfd399117c7a39f5fbf352ae10c2-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/0e1d04b8fe9b6499e6f148e8a684fcac69539d1eb72cd-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：news malaysia
 
 
@@ -1244,12 +1184,6 @@ SOURCE: GTC Global Trade Capital Co. Limited
 
 DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article.
 
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/bfdfd5e54f279ff8e6dc817af525749d604d9d95cb0de-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/dbf9ed27ff3078f59cfd399117c7a39f5fbf352ae10c2-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/0e1d04b8fe9b6499e6f148e8a684fcac69539d1eb72cd-medium?w=1200&ssl=1&quality=75"></div>
-
 標籤：表彰年度成就、news malaysia
 
 
@@ -1297,11 +1231,5 @@ Henley & Partners 拉丁美洲董事总经理 Michel Soler 提到，布宜诺斯
 布宜诺斯艾利斯办事处由 Belén Gutiérrez Eguía 领导，于 12 月 15 日举行一场不对外开放的合作伙伴招待会，庆祝办事处启用，并将与阿根廷银行、法律、税务和商业领域的专业人士密切合作。“国际网络的实力，取决于它在本地建立的关系。阿根廷拥有专业能力、创业活力和机遇；我们的角色是把这些优势与国际关注衔接起来。但牵线搭桥只是起点——真正的价值在于我们携手共创的成果。”
 
 SOURCE: HENLEY & PARTNERS GROUP HOLDINGS LTD
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/bfdfd5e54f279ff8e6dc817af525749d604d9d95cb0de-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/dbf9ed27ff3078f59cfd399117c7a39f5fbf352ae10c2-medium?w=1200&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/web14.bernama.com/storage/photos/0e1d04b8fe9b6499e6f148e8a684fcac69539d1eb72cd-medium?w=1200&ssl=1&quality=75"></div>
 
 標籤：国际关注度大幅攀升、昭示阿根廷新机遇、news malaysia

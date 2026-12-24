@@ -162,7 +162,7 @@ Malaysia's King instructed UMNO Ministers and deputy ministers this morning to r
 
 也有家长趁着学校假期，带孩子到乌节路走走。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/xmas_1.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fxmas_1.jpeg%3Fitok%3DySyyeo9h&q=75"></div>
 
 乌节路平安夜圣诞派对热闹登场，吸引大批海内外访客到场同欢共乐。（图：李怡桦）
 
@@ -372,7 +372,7 @@ Zig表示，平台费上涨是为了应付增加的公积金缴交额及工伤�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/595001783_859960903082756_5825174477106457440_n.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F595001783_859960903082756_5825174477106457440_n.jpg%3Fitok%3D76cTrEE4&q=75"></div>
 
 Zig明年也调高平台费。（图：Facebook/Zig）
 

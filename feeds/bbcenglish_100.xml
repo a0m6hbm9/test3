@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-24T16:58:08+00:00</updated>
+  <updated>2026-12-24T17:33:06+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -12,13 +12,13 @@
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmvggevxrdzno</id>
-    <title>Ukraine and European allies call for 48-hour truce to extend into January</title>
-    <updated>2026-12-24T13:27:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.
+    <title>Zelensky and Putin say truce largely holding as Ukraine and allies call for extension</title>
+    <updated>2026-12-24T17:14:35+00:00</updated>
+    <content type="html"><![CDATA[<p>The Ukrainian leader said the situation was "calm in most sectors" while his Russian counterpart said "minor violations" were of "no significant consequence".
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cmvggevxrdzno"/>
-    <summary>Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.</summary>
-    <published>2026-12-24T13:27:00+00:00</published>
+    <summary>The Ukrainian leader said the situation was "calm in most sectors" while his Russian counterpart said "minor violations" were of "no significant consequence".</summary>
+    <published>2026-12-24T17:14:35+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/c8e33y26x5ezo</id>
@@ -71,6 +71,16 @@
     <published>2026-12-24T14:22:48+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/videos/cm799zrlxxx2o</id>
+    <title>'Absolutely dumping': Australians revel in rare Christmas snowfall</title>
+    <updated>2026-12-24T17:33:06+00:00</updated>
+    <content type="html"><![CDATA[<p>Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/cm799zrlxxx2o"/>
+    <summary>Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.</summary>
+    <published>2026-12-24T17:33:06+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c3j44v14x8wzo</id>
     <title>At least 19 people killed in suicide bombing at Pakistan funeral</title>
     <updated>2026-12-24T15:31:12+00:00</updated>
@@ -109,16 +119,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cmx22dwlgl5qo"/>
     <summary>The day of industrial action by the TSSA union would have affected services on the Piccadilly line.</summary>
     <published>2026-12-24T16:51:34+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cq399ndx0wwzo</id>
-    <title>Australian mainland set for first white Christmas in 20 years</title>
-    <updated>2026-12-24T11:29:05+00:00</updated>
-    <content type="html"><![CDATA[<p>Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cq399ndx0wwzo"/>
-    <summary>Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.</summary>
-    <published>2026-12-24T11:29:05+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo</id>
@@ -211,16 +211,6 @@
     <published>2026-12-24T06:00:04+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c3x22lpx1v9do</id>
-    <title>Smithfield Market holds Christmas Eve meat auction</title>
-    <updated>2026-12-24T15:56:56+00:00</updated>
-    <content type="html"><![CDATA[<p>The traditional meat auction draws hundreds of people every year hoping to bag a bargain cut.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c3x22lpx1v9do"/>
-    <summary>The traditional meat auction draws hundreds of people every year hoping to bag a bargain cut.</summary>
-    <published>2026-12-24T15:56:56+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c65yyrjn18vno</id>
     <title>Belgium's king uses Christmas message to call for end to political crisis</title>
     <updated>2026-12-24T16:58:08+00:00</updated>
@@ -231,14 +221,14 @@
     <published>2026-12-24T16:58:08+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm200pv5kye5o</id>
-    <title>Scammers target mum of six-year-old with childhood dementia by fundraising in her name</title>
-    <updated>2026-12-24T09:11:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Tate McDaid has Sanfilippo syndrome, and his story appeared online in an unauthorised fundraiser.
+    <id>https://www.bbc.co.uk/news/articles/c3x22lpx1v9do</id>
+    <title>Smithfield Market holds Christmas Eve meat auction</title>
+    <updated>2026-12-24T15:56:56+00:00</updated>
+    <content type="html"><![CDATA[<p>The traditional meat auction draws hundreds of people every year hoping to bag a bargain cut.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm200pv5kye5o"/>
-    <summary>Tate McDaid has Sanfilippo syndrome, and his story appeared online in an unauthorised fundraiser.</summary>
-    <published>2026-12-24T09:11:00+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c3x22lpx1v9do"/>
+    <summary>The traditional meat auction draws hundreds of people every year hoping to bag a bargain cut.</summary>
+    <published>2026-12-24T15:56:56+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmd66vw04228o</id>
@@ -249,6 +239,16 @@
     <link href="https://www.bbc.co.uk/news/articles/cmd66vw04228o"/>
     <summary>Police and the London Ambulance Service were called to reports of a car accident in Greenwich on Tuesday.</summary>
     <published>2026-12-24T16:28:41+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cm200pv5kye5o</id>
+    <title>Scammers target mum of six-year-old with childhood dementia by fundraising in her name</title>
+    <updated>2026-12-24T09:11:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Tate McDaid has Sanfilippo syndrome, and his story appeared online in an unauthorised fundraiser.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cm200pv5kye5o"/>
+    <summary>Tate McDaid has Sanfilippo syndrome, and his story appeared online in an unauthorised fundraiser.</summary>
+    <published>2026-12-24T09:11:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/weather/articles/cknvvj7e4g8jo</id>

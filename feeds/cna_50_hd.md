@@ -1054,7 +1054,7 @@ TOWIA指出，將持續彙整開發商在投資、融資、施工及風場運轉
 
 *2026-12-24 09:23｜更新：2026-12-24 09:55｜劉文瑜*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261224/960x1200_wmkn_460858636874_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>NASA火星探測車「好奇號」23日打破火星地表任務運作時間最長紀錄。（圖取自x.com/NASAMars）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261224%2F960x1200_wmkn_460858636874_0.jpg&q=75"></div><p align="center"><em>NASA火星探測車「好奇號」23日打破火星地表任務運作時間最長紀錄。（圖取自x.com/NASAMars）</em></p>
 
 （中央社華盛頓23日綜合外電報導）美國國家航空暨太空總署（NASA）火星探測車「好奇號」（Curiosity）今天打破火星地表任務運作時間最長紀錄，為了紀念這項里程碑，它特地自拍了一張照片。
 
@@ -1108,7 +1108,7 @@ NASA JPL探測車操作員卡斯登（Joseph Carsten）說，探測車的自拍�
 
 *2026-12-24 02:35｜更新：2026-12-24 07:36｜屈享平*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261224/720x480_wmkn_151657370494_0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>億萬富豪馬斯克的腦機介面公司準備首度將實驗裝置「盲視」植入人體力。（路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261224%2F720x480_wmkn_151657370494_0.jpg&q=75"></div><p align="center"><em>億萬富豪馬斯克的腦機介面公司準備首度將實驗裝置「盲視」植入人體力。（路透社）</em></p>
 
 （中央社舊金山23日綜合外電報導）億萬富豪馬斯克不僅有火星夢，同時也為視障者打造光明之路。他的腦機介面公司準備首度將實驗裝置「盲視」（Blindsight）植入人體，未來希望能讓完全失明的人恢復視力。
 

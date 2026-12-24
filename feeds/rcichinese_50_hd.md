@@ -84,15 +84,13 @@
 
 照片：La Presse canadienne / Adrian Wyld
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/jimmy-lai-magnat-presse-hong-kong.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>《蘋果日報》創辦人黎智英。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/canadian-banks-cash.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名市民在使用自動取款機。</em></p>
 
 
 ---
 ### 有加拿大銀行出現短暫現金短缺，專家稱勿杞人憂天
 
 *2026-12-24 16:44*
-
-加拿大央行（Bank of Canada）表示："央行手頭有充足的現金，以應對需求增加，或在緊急情況及大規模中斷時提供保障。"
 
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/canadian-banks-cash.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名市民在使用自動取款機。</em></p>
 
@@ -437,8 +435,6 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 根據2021年人口普查，基督教是加拿大最普遍的宗教信仰，占總人口的53.3%，但基督教徒報告因宗教受歧視的比例較低（2.3%）。
 
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/anonymous-attack-computer-center-concept-confidential-cyber-digi.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
-
-加拿大央行（Bank of Canada）表示："央行手頭有充足的現金，以應對需求增加，或在緊急情況及大規模中斷時提供保障。"
 
 
 ---

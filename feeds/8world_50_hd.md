@@ -162,7 +162,7 @@ Malaysia's King instructed UMNO Ministers and deputy ministers this morning to r
 
 也有家长趁着学校假期，带孩子到乌节路走走。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/xmas_1.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fxmas_1.jpeg%3Fitok%3DySyyeo9h&q=75"></div>
 
 乌节路平安夜圣诞派对热闹登场，吸引大批海内外访客到场同欢共乐。（图：李怡桦）
 
@@ -372,7 +372,7 @@ Zig表示，平台费上涨是为了应付增加的公积金缴交额及工伤�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/595001783_859960903082756_5825174477106457440_n.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F595001783_859960903082756_5825174477106457440_n.jpg%3Fitok%3D76cTrEE4&q=75"></div>
 
 Zig明年也调高平台费。（图：Facebook/Zig）
 
@@ -384,7 +384,7 @@ Zig新加坡点对点交通业务主管Michael Huang表示，调整平台费有�
 
 “我们将继续致力于为乘客提供安全可靠的乘车服务，同时保障司机的长期福祉，为双方打造一个可持续发展的平台。”
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/whatsapp_image_2026-12-24_at_4.57.51_pm.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fwhatsapp_image_2026-12-24_at_4.57.51_pm.jpeg%3Fitok%3DTT-dYDkk&q=75"></div>
 
 继Grab之后，康福德高旗下的召车平台Zig将从明年1月1日起调高平台费，从目前每趟订单的1元至1.30元，上调至1.30元至1.70元。(图：Facebook/全国私人出租车司机协会)
 

@@ -264,28 +264,6 @@ Sehubungan itu, katanya, pihak polis mengingatkan orang ramai supaya menghormati
 
 
 ---
-### AirBorneo kendali penerbangan 11 negara ke Sukan SEA 2027
-
-*2026-12-24 05:33｜更新：2026-12-24 05:46｜Izzah Kamilah Yunus*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FXw8BMQT0vo0%2Fhqdefault.jpg&q=75"></div>
-
-KUCHING, 24 Dis: Syarikat penerbangan milik Kerajaan Sarawak, AirBorneo dipilih sebagai syarikat penerbangan rasmi bagi Sukan SEA ke-34 yang bakal berlangsung pada 2027.
-
-Premier Sarawak, Datuk Patinggi Tan Sri Abang Johari Tun Openg berkata, pelantikan itu menyaksikan AirBorneo akan menguruskan penerbangan atlet dari 11 negara yang mengambil bahagian dalam temasya sukan serantau berkenaan.
-
-“Saya amat berbangga kerana syarikat penerbangan AirBorneo milik Kerajaan Sarawak telah dipilih sebagai “Official Airline” bagi Sukan SEA ke-34 yang bermakna AirBorneo akan menguruskan pernerbangan ahli-ahli sukan daripada 11 negara yang bertanding kelak.
-
-“Peluasan rangkaian ini membuka ruang kepada peningkatan mobiliti rakyat, pelancongan, perdagangan, pelaburan dan hubungan perniagaan serantau yang dijangka akan membawa impak tambahan kepada ekonomi Sarawak pada masa hadapan,” kata beliau menerusi perutusan sempena Hari Krismas 2026 dan Tahun Baharu 2027 hari ini.
-
-Sarawak diberi kepercayaan sebagai tuan rumah bersama Sukan SEA ke-34 dan bakal menganjurkan 18 daripada 43 jenis sukan yang dipertandingkan, termasuk upacara pembukaan rasmi di Stadium Sarawak.
-
-Untuk rekod, AirBorneo memulakan penerbangan komersial antara Kuching dan Kuala Lumpur pada 20 Julai, disusuli penerbangan sulung ke Singapura pada 22 Julai 2026, bersempena sambutan Hari Sarawak 2026.
-
-Pada 13 November 2026, AirBorneo memperluas rangkaian penerbangannya ke Jakarta dan dijangka seterusnya ke Bangkok. – TVS
-
-
----
 ### 碳山观音堂珍藏古老符咒 木雕刻印板见证文化传承
 
 *2026-12-24 10:34｜Jeeridyne*
