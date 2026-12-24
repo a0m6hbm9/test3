@@ -986,7 +986,7 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 【生活中心／台中報導】 台中 6位農友今日獲林保署頒發 友善石虎 農作標章，台中自2022年至今已累計44位農友通過認證，共同營造逾82公頃的友善農地。今年 保育共生地 再增11位農友申請，顯見近年農業生產的生態獲農友認同，林保署也鼓勵民眾消費支持友善農友，選購友善石虎農作標章的農產品。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-4-1.webp?w=800&ssl=1&quality=55"></div><p align="center"><em>桃竹苗4千公頃金黃花海 油菜、向日葵接力迎新春</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-4-1.webp&q=50"></div><p align="center"><em>桃竹苗4千公頃金黃花海 油菜、向日葵接力迎新春</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-1-1.webp&q=55"></div><p align="center"><em>保存葉金萬派木工藝與蘇派交趾陶 苗栗「西湖天福宮」登錄歷史建築</em></p>
 

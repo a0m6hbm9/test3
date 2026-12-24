@@ -1,3 +1,103 @@
+### 尚达曼圣诞寄语引长崎钟声故事 吁世人珍视和平
+
+*2026-12-25 06:54｜8world*
+
+摘要：尚达曼总统在圣诞节祝所有基督徒圣诞快乐，也祝愿全体新加坡人享有和平与团聚。
+
+尚达曼以日本长崎的“长崎之钟”为例，传达对和平的希望。去年8月，浦上天主堂的两口钟在时隔80年后再次同时鸣响，纪念长崎遭原子弹轰炸。
+
+天主堂在轰炸中被摧毁，其中一口钟幸存。另一口钟在美国天主教徒团体倡议下，于荷兰重新铸造并捐赠给天主堂。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F939744447_1742646853884434_5311418897530843706_n.jpg%3Fitok%3Dj0A_xoaC&q=75"></div>
+
+尚达曼也附上与“长崎之钟”（The Bells of Nagasaki）有关的照片。（图：St. Kateri Institute）
+
+今天是圣诞节，尚达曼总统祝所有基督徒圣诞快乐，也祝愿全体新加坡人度过一个和平、团聚的佳节。
+
+尚达曼在Facebook发文表示，圣诞节是欢乐的时刻，也是反思人性，以及我们应当秉持的价值观的契机，以重建一个让不同族群都能有尊严地生活的世界。
+
+尚达曼也附上与“长崎之钟”（The Bells of Nagasaki）有关的照片，并指出，钟声是和平希望的简单而有力的象征，也是对和平的呼吁。去年8月，日本长崎浦上天主堂的两口钟时隔80年再次同时鸣响。
+
+“钟声纪念美国向长崎投下原子弹的周年纪念日。这次原子弹轰炸促使日本投降，也为太平洋战争及第二次世界大战画下句点。正如长崎总主教所说，人们希望每当钟声响起，大家都能学习如何建立和平。”
+
+浦上天主堂在原子弹轰炸中被摧毁，但其中一口钟在废墟中被发现时完好无损，后来被安放在重建后的天主堂其中一座钟楼内。80年后，在美国一个天主教徒团体的倡议下，另一口钟在荷兰重新铸造，并捐赠给浦上天主堂。
+
+標籤：圣诞节、Christmas、尚达曼、Tharman Shanmugaratnam
+
+
+---
+### 荷兰以偷拍威胁隐私为由 下令Meta停售智能眼镜
+
+*2026-12-25 07:11｜8world*
+
+摘要：荷兰法院以偷拍风险和隐私威胁为由，下令Meta立即停止在当地销售智能眼镜。
+
+法院也禁止Meta处理荷兰居民影像或用来训练AI；若下月18日起不遵守，每天可罚10万欧元。
+
+Meta坚决不同意裁决，称产品隐私保护合规并将上诉；消费者和权益组织欢迎裁决。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F2026-12-23t134935z_1899753326_rc2cpnax1aek_rtrmadp_3_netherlands-meta-smart-glasses.jpg%3Fitok%3DwWcXYIcY&q=75"></div>
+
+Meta总裁扎克伯格试戴Meta智能眼镜。（图：路透社/Carlos Barria）
+
+荷兰法院以智能眼镜存在偷拍风险、威胁个人隐私为理由，下令科技公司Meta立即停止在当地销售智能眼镜。 《路透社》报道，阿姆斯特丹地方法院指Meta智能眼镜的设计不显眼，加上录像指示灯无法有效提醒旁人，因此容易被用来偷拍。 法院认为，虽然使用者必须为违法行为负责，但公司也有责任确保产品具备足够的隐私保护措施。 除了禁止销售，法院也禁止Meta处理在荷兰居民的影像记录，或利用这些影像训练人工智能模型。 如果公司从下个月18日起还不遵守裁决，每天可能被罚款10万欧元，相当于约13万9000新元，罚款总额最高可达1000万欧元。 Meta过后发声明说，坚决不同意法院的裁决，认为法院错误评估了产品的运作方式和隐私保护功能，并表示将提出上诉。 公司强调，旗下智能眼镜的隐私保护措施甚至比智能手机更严格，也符合欧洲的数据保护法规。 这起案件由荷兰消费者协会和两个权益组织提出。有关组织欢迎裁决，认为科技公司不能在缺乏足够保障的情况下，把可能侵犯他人隐私的产品推出市场。
+
+標籤：Meta、智能眼镜、荷兰、Netherlands、偷拍、个人隐私、停售
+
+
+---
+### 特朗普将签法案限制中国获取AI晶片 中方警告反制
+
+*2026-12-25 06:46｜8world*
+
+摘要：特朗普表示将签署法案，进一步限制中国获取美国先进AI晶片。
+
+中国驻美大使馆警告美方停止政治化经贸科技问题，否则将采取坚决反制措施。
+
+法案已获美国国会通过，将加强晶片出口管制；美中贸易休战延长六个月不涵盖出口管制。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F17%2Fscreenshot_2026-12-17_183447.png%3Fitok%3DPq15KCml&q=75"></div><p align="center"><em>美国总统特朗普。（图：美联社）</em></p>
+
+美国总统特朗普表示，将签署法案，进一步限制中国获取美国先进人工智能晶片。 中国随即警告将采取坚决反制措施，令美中贸易关系再添变数。 特朗普昨天（24日）接受《美国全国广播公司》的电话访问时说，这项法案可能引发许多问题，但他仍会签署。 中国驻美国大使馆随后发表声明，再次敦促美方停止把经贸和科技问题政治化，并停止推进有关法律程序，否则中方将采取坚决反制措施。 这项法案已获得美国国会参众两院通过，以加强对先进人工智能晶片和晶片制造设备的出口管制，防止相关技术流入中国。 法案也赋予美国国会更大的晶片出口监管权，并要求企业追踪晶片流向，以防止走私，同时收紧美国盟友向中国出口晶片制造设备的限制。 《路透社》早前报道，中国政府正考虑，一旦法案正式生效， 就进一步限制稀土出口 ，甚至可能全面禁止出口部分稀土产品。 分析认为，新限制可能冲击美国晶片企业的海外销售，也可能影响日本和荷兰等主要晶片制造设备供应国。 值得注意的是，美中双方刚同意把贸易休战期延长六个月。不过，美国政府官员强调，延长休战期的协议并不涵盖出口管制措施。
+
+標籤：美国、特朗普、Donald Trump、人工智能晶片、China、中国
+
+
+---
+### 教宗良十四世叹国际局势复杂 吁世人团结互助
+
+*2026-12-25 06:38｜8world*
+
+摘要：教宗良十四世在平安夜圣诞子夜弥撒中，感叹国际局势复杂，呼吁世人团结互助。
+
+他促请人们以爱心、谦卑和奉献面对挑战，彼此关怀、乐于分享。
+
+教宗未直接点名国际冲突；他过去曾多次呼吁结束乌克兰、伊朗和卡萨战事。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F10%2F22%2F2026-10-22_07h13_34.png%3Fitok%3DODzb0JgM&q=75"></div><p align="center"><em>罗马天主教教宗良十四世。（图：路透社）</em></p>
+
+罗马天主教教宗良十四世（Pope Leo XIV）在平安夜感叹当前国际局势复杂，并呼吁世人团结互助，以爱心和谦卑面对世界的挑战。《路透社》报道，教宗在梵蒂冈圣伯多禄大殿主持圣诞子夜弥撒，数千名信徒出席。他在弥撒开始前，走到广场向信徒问候和祝福。良十四世感叹，人类曾多次因为自身的错误、不公和欺骗造成伤害，并指人们应该彼此关怀、乐于分享，并以慈善、谦卑和奉献的精神生活。虽然教宗没有直接提到任何国际冲突，但他过去曾多次呼吁结束乌克兰、伊朗和卡萨的战事。
+
+標籤：教宗良十四世、Pope Leo XIV、平安夜弥撒、罗马天主教宗、梵蒂冈
+
+
+---
 ### 美国华尔街股市圣诞前夕全面上扬
 
 *2026-12-25 06:35｜8world*
@@ -24,7 +124,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/untitled_design_3_0.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Funtitled_design_3_0.jpg%3Fitok%3DmB2gbMHa&q=75"></div>
 
 63岁的店主 Derrick Tan每年到了圣诞节前夕，会将店铺变成摆满各式圣诞装饰品的店铺。（图：亚洲新闻台/Lim Li Ting）
 
@@ -38,7 +138,7 @@
 
 Derrick说，他希望顾客走进店里时能感受到圣诞气氛，而不是像走进超市一样。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/llt_3574_0.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fllt_3574_0.jpg%3Fitok%3DgJdP0hUw&q=75"></div>
 
 店铺的圣诞装饰品。(图：亚洲新闻台/Lim Li Ting)
 
@@ -56,7 +156,7 @@ Derrick从青少年时期便开始与朋友庆祝圣诞节，喜欢交换礼物�
 
 这个决定起初并没有获得父亲的支持。由于布置店铺需要使用大量灯饰，电费也随之增加，父亲曾多次责备他。不过，顾客反应良好，父亲后来也逐渐接受了他的经营方式。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/llt_3462_0.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fllt_3462_0.jpg%3Fitok%3D7oD23ciM&q=75"></div>
 
 店铺今年的圣诞装饰品。(图：亚洲新闻台/Lim Li Ting)
 
@@ -96,7 +196,7 @@ Meta将上诉；若明年1月18日起不遵守裁决，将面对每日10万欧�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_233022.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Meta生产的智能眼镜。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_233022.png%3Fitok%3Dx1gjc254&q=75"></div><p align="center"><em>Meta生产的智能眼镜。（图：路透社）</em></p>
 
 荷兰法院裁定美国科技巨头Meta生产的智能眼镜对隐私构成不可接受的威胁，必须立即停止在荷兰销售这款产品。Meta表示会提出上诉。
 
@@ -164,9 +264,9 @@ Malaysia's King instructed UMNO Ministers and deputy ministers this morning to r
 
 乌节路部分路段从24日傍晚6点开始封路，公众可以在这个路段步行。主舞台也从晚上9点起歌声不断，海内外街头艺人纷纷施展才艺，吸引大批公众驻足观赏。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/xmas_2.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fxmas_2.jpeg%3Fitok%3DtMloDH3I&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/xmas_3.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fxmas_3.jpeg%3Fitok%3DWCid9yOc&q=75"></div>
 
 不少公众携家带眷、结伴而来，还有访客带着心爱的宠物前来同欢，共度这个热闹又温馨的平安夜。
 
@@ -174,7 +274,7 @@ Malaysia's King instructed UMNO Ministers and deputy ministers this morning to r
 
 也有家长趁着学校假期，带孩子到乌节路走走。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/xmas_1.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fxmas_1.jpeg%3Fitok%3DySyyeo9h&q=75"></div>
 
 乌节路平安夜圣诞派对热闹登场，吸引大批海内外访客到场同欢共乐。（图：李怡桦）
 
@@ -208,7 +308,7 @@ Malaysia's King instructed UMNO Ministers and deputy ministers this morning to r
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/untitled_design_2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Funtitled_design_2.jpg%3Fitok%3DCvmnkEkp&q=75"></div>
 
 一名男子在裕廊西一座组屋底层携带攻击性武器，最终被警方逮捕。（图：小红书/波妞）
 
@@ -250,7 +350,7 @@ Malaysia's King instructed UMNO Ministers and deputy ministers this morning to r
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_225103.png?w=800&ssl=1&quality=75"></div><p align="center"><em>导弹与无人机展览。（图：法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_225103.png%3Fitok%3D1ZHueC5I&q=75"></div><p align="center"><em>导弹与无人机展览。（图：法新社）</em></p>
 
 伊朗国家电视台展示多个生产各类无人机的车间。
 
@@ -265,64 +365,6 @@ Malaysia's King instructed UMNO Ministers and deputy ministers this morning to r
 他还表示，FPV无人机能发挥重要作用，实施精确打击、确保目标彻底摧毁，并降低作战成本。
 
 標籤：无人机、drone、远程操控
-
-
----
-### 【一文看懂】网络攻击威胁日益加剧 现金会否“王者归来”？
-
-*2026-12-24 22:37｜8world*
-
-摘要：欧洲央行再呼吁民众在家中保留现金，以防支付系统因网络攻击、停电或通讯故障中断。
-
-欧盟危机策略建议家庭能在无外援下维持72小时；奥地利、荷兰和芬兰建议每人备70至100欧元现金。
-
-欧洲央行称今年银行通报的网络攻击事件倍增；法国金融监管机构警告AI发展加剧金融网络风险。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/08/21/istock-121306620.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>欧元。（图：iStock）</em></p>
-
-随着银行卡、手机支付及加密货币日益普及，现金的使用率多年来持续下降。不过，破坏性极强的网络攻击所带来的威胁，能否扭转这一趋势？
-
-法新社报道，就连积极推动数码欧元的欧洲中央银行，近期也再次呼吁民众在家中保留一些现金，以备不时之需。
-
-欧洲央行去年发表题为《保持冷静，备妥现金》（Keep calm and carry cash）的报告，建议欧盟民众在家中存放现金，以防银行卡支付系统出现故障。
-
-欧洲央行监管委员会成员图奥米宁（Anneli Tuominen）周一（21日）接受德国财经日报《商报》（Handelsblatt）访问时指出，网络攻击可能导致银行电脑系统瘫痪，这也是民众有必要保留现金的另一个原因。
-
-一旦通讯或电力基础设施发生故障，导致支付网络无法正常运作，现金就显得尤为重要。
-
-近年来，欧洲多个地区曾发生类似情况，包括2024年12月热带气旋奇多（Chido）重创法国海外属地马约特岛，以及去年西班牙和葡萄牙发生大规模停电事故。
-
-欧洲央行指出，去年4月28日伊比利亚半岛发生的大规模停电事故，凸显了数码基础设施瘫痪时，实体现金（physical cash）所发挥的重要作用。
-
-图奥米宁表示，即使银行遭到网络攻击，民众也无需担心存款会凭空消失，但必须做好应对服务延误及中断的准备。
-
-因此，民众应保留一些现金，以便在紧急情况下购买几天的生活必需品。
-
-法国巴黎造币厂负责人施瓦茨（Marc Schwartz）则以摩天大楼比喻现金的重要性。
-
-他说，有电时，搭乘电梯上下楼十分方便，但一旦停电，楼梯就变得至关重要。
-
-根据欧盟委员会制定的危机应对策略，欧洲家庭应做好准备，在危机发生后的72小时内，即使没有外界援助，也能维持基本生活。
-
-欧盟委员会也建议民众准备装有生活必需品的应急包，以便能随时携带撤离，并备有一些现金。
-
-根据欧洲央行，奥地利、荷兰和芬兰当局建议，每个家庭成员应保留约70至100欧元（约97至139新元）的现金，或足以应付三天基本生活开销的金额。
-
-英国首相伯纳姆（Andy Burnham）近期也在电台节目中表示，他认为英国民众应该在手边保留几十甚至几百英镑现金。
-
-不过，欧洲各国使用现金的情况存在明显差异。欧洲央行上个月公布的数据显示，荷兰只有18%的交易使用现金，斯洛文尼亚的比率则高达58%。
-
-图奥米宁透露，今年银行向欧洲央行通报的网络攻击事件数量增加了一倍，下半年的增幅尤其显著。
-
-葡萄牙最大银行Caixa Geral de Depositos（CGD）周二（22日）也证实遭到网络攻击，导致银行网站及手机应用程序的运作受到影响。
-
-由法国经济部和法国央行共同组成的法国金融稳定高级委员会也警告，随着人工智能技术不断发展，网络威胁对金融体系构成的风险日益严峻。
-
-標籤：网络攻击、电子付款、现金
 
 
 ---
@@ -384,7 +426,7 @@ Zig表示，平台费上涨是为了应付增加的公积金缴交额及工伤�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/595001783_859960903082756_5825174477106457440_n.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F595001783_859960903082756_5825174477106457440_n.jpg%3Fitok%3D76cTrEE4&q=75"></div>
 
 Zig明年也调高平台费。（图：Facebook/Zig）
 
@@ -396,7 +438,7 @@ Zig新加坡点对点交通业务主管Michael Huang表示，调整平台费有�
 
 “我们将继续致力于为乘客提供安全可靠的乘车服务，同时保障司机的长期福祉，为双方打造一个可持续发展的平台。”
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/whatsapp_image_2026-12-24_at_4.57.51_pm.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fwhatsapp_image_2026-12-24_at_4.57.51_pm.jpeg%3Fitok%3DTT-dYDkk&q=75"></div>
 
 继Grab之后，康福德高旗下的召车平台Zig将从明年1月1日起调高平台费，从目前每趟订单的1元至1.30元，上调至1.30元至1.70元。(图：Facebook/全国私人出租车司机协会)
 
@@ -707,44 +749,6 @@ So在2022年10月被判坐牢33个月。不过法庭在他提出上诉后，考�
 Prakash Mathivanan后来因多项罪行被判坐牢。
 
 標籤：新加坡警察部队、SPF、police shooting、枪击事件
-
-
----
-### 圣诞食品订单增加 有业者送货量达平时三倍
-
-*2026-12-24 15:31｜曾琬瑜*
-
-摘要：不少民众赶在平安夜采购节庆食品，本地业者也迎来订单和送货高峰。
-
-有肉类专卖店的送货量达到平时的三倍，圣诞节前连续三天的配送时段全部订满。
-
-糕点业者也接到不少临时订单，纷纷增派人手、加紧备货，以应付节庆需求。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-今天是平安夜，不少消费者赶在最后一分钟采购节庆食品，本地业者也迎来订单和送货高峰。有肉类专卖店今天的送货量是平时的三倍，圣诞节前连续三天的配送时段也全部订满。业者纷纷增派人手、加紧备货，以应付节庆需求。 位于如切一带的肉类专卖店Butcher Box今年的圣诞预购订单比去年增加约两成，送货上门的订单则增加约三成。 其中，包含鸡肉、猪肉和火腿等的家庭配套最受欢迎，火鸡和培根卷香肠也是热销商品。 Butcher Box老板肖恩接受《8视界新闻网》访问时指出，圣诞节前最后三天的采购需求尤其旺盛。 店家平时有四辆送货车，为应付激增的订单，业者除了租用额外车辆、聘请司机，也外包部分送货服务。 由于本月22日到24日的送货档期已额满，店家早在21日就停止接受这三天的网上送货订单。不过，错过预订期限的顾客仍可到门市选购。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fimage_-_2026-12-24t153131.823_0.jpeg%3Fitok%3DD4Qdy9aQ&q=75"></div><p align="center"><em>肉类专卖店Butcher Box今天早上9点一开门就门庭若市。（图：曾琬瑜）</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/image_-_2026-12-24t153117.442.jpeg?w=800&ssl=1&quality=40"></div><p align="center"><em>Butcher Box老板肖恩。（图：曾琬瑜）</em></p>
-
-为了应付节庆需求，业者今年额外聘请了六名临时员工，也从其他部门调派人手，协助处理订单和招呼顾客。 肖恩说：“负责送货上门和批发业务的员工今天都到门市帮忙，就连市场营销经理也加入行列，大家都动员起来了。” 门市平时有六名员工，今天则增加到十人。 肖恩指出，除了前来领取预购食品的顾客，也有不少人临时上门购买火鸡、火腿和意式烤猪肉。为此，店家也提前准备已解冻和腌制好的火鸡，满足临时上门顾客的需求。 店内部分商品也已售罄，其中用于涂抹火腿的酱料昨天（23日）下午2点左右就已卖完。
-
-肖恩也观察到，随着生活成本上涨，今年有更多消费者在采购节庆食品时精打细算，根据聚餐人数决定购买的分量。 “以往顾客会直接购买大只的火鸡和大份的火腿，剩下的食物之后再处理。现在他们会告诉我们有多少人用餐，再询问需要购买多少肉类。” 为此，店家也为顾客提供选购指南，并培训员工协助顾客购买合适的分量。 有受访公众表示，自己选择提前预订火鸡，以免商品售罄。也有公众表示，有时难以事先估算所需的食物分量，因此会在临时有需要时，到住家附近的店铺采购。 另有公众则认为，当天到店选购的商品选择比较多，因此习惯在最后一分钟采购。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fimage_-_2026-12-24t153128.903.jpeg%3Fitok%3DTUxapehm&q=75"></div><p align="center"><em>糕点店Dona Manis今年提早开放圣诞糕点预购，需求比去年增加约5%。（图：曾琬瑜）</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fimage_-_2026-12-24t153124.449.jpeg%3Fitok%3DYOd155He&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fimage_-_2026-12-24t153135.543.jpeg%3Fitok%3D4olK8he0&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fimage_-_2026-12-24t153120.799.jpeg%3Fitok%3DDnOuDV1l&q=75"></div>
-
-糕点业者同样接到不少临时订单。糕点店Dona Manis今年提早开放圣诞糕点预购，需求比去年增加约5%。 糕点店老板沈斐琳透露，店家在售出超过1000个姜饼人后，原本计划停止制作。不过，上星期四（17日）又陆续接到个人和企业顾客的询问，要订购约600个姜饼人。 为了满足顾客的需求，店家最终决定额外制作800个姜饼人，除了应付临时订单，也让上门的顾客有货可买。 沈斐琳说，店家今年除了增聘兼职员工，也延长现有员工的工作时间，并灵活调配人手。 “我们主要还是依靠现有的人手，延长工作时间。员工也必须身兼数职，平时负责前台工作的员工，现在也得学习如何到厨房帮忙，以完成订单。” 店家今年也接到不少网上订单，部分送货工作由店家自行负责，就连沈斐琳也亲自参与送货。 对于消费习惯，沈斐琳指出，部分企业顾客今年倾向购买较小份的糕点，不过个人顾客的消费习惯没有明显改变。 随着圣诞销售档期接近尾声，店家也将着手制作农历新年糕点，为下一波节庆需求做准备。
-
-標籤：christmas、圣诞节、圣诞夜、圣诞食品、Christmas food、turkey、火腿、pastry
 
 
 ---
@@ -1146,6 +1150,64 @@ Prakash Mathivanan后来因多项罪行被判坐牢。
 
 
 ---
+### 【一文看懂】网络攻击威胁日益加剧 现金会否“王者归来”？
+
+*2026-12-24 22:37｜8world*
+
+摘要：欧洲央行再呼吁民众在家中保留现金，以防支付系统因网络攻击、停电或通讯故障中断。
+
+欧盟危机策略建议家庭能在无外援下维持72小时；奥地利、荷兰和芬兰建议每人备70至100欧元现金。
+
+欧洲央行称今年银行通报的网络攻击事件倍增；法国金融监管机构警告AI发展加剧金融网络风险。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F08%2F21%2Fistock-121306620.jpg%3Fitok%3D4IBe1Yuu&q=75"></div><p align="center"><em>欧元。（图：iStock）</em></p>
+
+随着银行卡、手机支付及加密货币日益普及，现金的使用率多年来持续下降。不过，破坏性极强的网络攻击所带来的威胁，能否扭转这一趋势？
+
+法新社报道，就连积极推动数码欧元的欧洲中央银行，近期也再次呼吁民众在家中保留一些现金，以备不时之需。
+
+欧洲央行去年发表题为《保持冷静，备妥现金》（Keep calm and carry cash）的报告，建议欧盟民众在家中存放现金，以防银行卡支付系统出现故障。
+
+欧洲央行监管委员会成员图奥米宁（Anneli Tuominen）周一（21日）接受德国财经日报《商报》（Handelsblatt）访问时指出，网络攻击可能导致银行电脑系统瘫痪，这也是民众有必要保留现金的另一个原因。
+
+一旦通讯或电力基础设施发生故障，导致支付网络无法正常运作，现金就显得尤为重要。
+
+近年来，欧洲多个地区曾发生类似情况，包括2024年12月热带气旋奇多（Chido）重创法国海外属地马约特岛，以及去年西班牙和葡萄牙发生大规模停电事故。
+
+欧洲央行指出，去年4月28日伊比利亚半岛发生的大规模停电事故，凸显了数码基础设施瘫痪时，实体现金（physical cash）所发挥的重要作用。
+
+图奥米宁表示，即使银行遭到网络攻击，民众也无需担心存款会凭空消失，但必须做好应对服务延误及中断的准备。
+
+因此，民众应保留一些现金，以便在紧急情况下购买几天的生活必需品。
+
+法国巴黎造币厂负责人施瓦茨（Marc Schwartz）则以摩天大楼比喻现金的重要性。
+
+他说，有电时，搭乘电梯上下楼十分方便，但一旦停电，楼梯就变得至关重要。
+
+根据欧盟委员会制定的危机应对策略，欧洲家庭应做好准备，在危机发生后的72小时内，即使没有外界援助，也能维持基本生活。
+
+欧盟委员会也建议民众准备装有生活必需品的应急包，以便能随时携带撤离，并备有一些现金。
+
+根据欧洲央行，奥地利、荷兰和芬兰当局建议，每个家庭成员应保留约70至100欧元（约97至139新元）的现金，或足以应付三天基本生活开销的金额。
+
+英国首相伯纳姆（Andy Burnham）近期也在电台节目中表示，他认为英国民众应该在手边保留几十甚至几百英镑现金。
+
+不过，欧洲各国使用现金的情况存在明显差异。欧洲央行上个月公布的数据显示，荷兰只有18%的交易使用现金，斯洛文尼亚的比率则高达58%。
+
+图奥米宁透露，今年银行向欧洲央行通报的网络攻击事件数量增加了一倍，下半年的增幅尤其显著。
+
+葡萄牙最大银行Caixa Geral de Depositos（CGD）周二（22日）也证实遭到网络攻击，导致银行网站及手机应用程序的运作受到影响。
+
+由法国经济部和法国央行共同组成的法国金融稳定高级委员会也警告，随着人工智能技术不断发展，网络威胁对金融体系构成的风险日益严峻。
+
+標籤：网络攻击、电子付款、现金
+
+
+---
 ### 巴基斯坦西北部葬礼发生自杀式炸弹袭击 至少27死37伤
 
 *2026-12-24 20:47｜8world*
@@ -1333,114 +1395,6 @@ Prakash Mathivanan后来因多项罪行被判坐牢。
 尼泊尔政府估计，灾后重建费用将达约50亿美元，并希望国际捐助方提供无需偿还的援助资金，以支持重建工作。
 
 標籤：尼泊尔洪灾、Nepal flash flood、死亡人数、death toll、失踪者
-
-
----
-### SK海力士明年斥资100亿美元 设立AI及半导体投资基金
-
-*2026-12-24 15:03｜8world*
-
-摘要：SK海力士宣布明年斥资100亿美元设立人工智能和半导体投资基金。
-
-基金将主要间接投资AI、半导体及相关产业链中具潜力的企业，注资安排可按投资进展和经营环境调整。
-
-公司将继续投资设备、扩大中长期产能，并维持至少一半自由现金流回报股东的政策。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_150421.png%3Fitok%3D3opbYpfQ&q=75"></div>
-
-SK海力士宣布，明年将斥资100亿美元成立人工智能和半导体投资基金。（图：韩联社）
-
-韩国存储芯片巨头SK海力士宣布，明年将斥资100亿美元成立人工智能和半导体投资基金，以把握人工智能产业的中长期发展机遇，提高投资回报。
-
-《韩联社》报道，SK海力士发布公告说，基金将主要投资人工智能、半导体及相关产业链中具有发展潜力的企业。
-
-公司将通过设立外部基金的方式进行间接投资，并计划在基金成立后一年内，按季度以现金形式注资。投资规模和期限可能根据投资进展和经营环境的变化作出调整。
-
-SK海力士指出，随着人工智能应用领域迅速扩大，除了半导体和数据中心等现有人工智能基础设施，机器人和自动驾驶等领域也不断涌现新的投资机会。
-
-与此同时，公司将继续按计划投资设备，扩大中长期产能，并维持现有的股东回报政策，将至少一半的自由现金流用于回报股东。
-
-SK海力士表示，将持续推进投资，落实股东回报政策，以提升公司的中长期企业价值。
-
-標籤：人工智能、Artificial intelligence、SK海力士、半导体、韩国
-
-
----
-### SpaceX首次承认曾对乌克兰星链服务限速
-
-*2026-12-24 12:31｜8world*
-
-摘要：SpaceX首次承认10月限制乌克兰星链网速，称怀疑服务被用于未经授权的无人机作战。
-
-SpaceX说美军合约禁止星链用于无人机作战，限速后发现未经授权使用情况广泛。
-
-公司已解除乌克兰控制区限速、保留俄罗斯控制区限制；民主党议员可能展开调查。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_123518.png%3Fitok%3DMTB0rwZ0&q=75"></div>
-
-SpaceX指乌克兰滥用星链服务进行未经授权的无人机作战。（图：路透社档案照片）
-
-美国富商马斯克旗下的太空探索科技公司SpaceX首次承认，今年10月限制乌克兰使用星链卫星互联网服务的速度，原因是怀疑有关服务被用于未经授权的无人机作战行动。
-
-路透社报道，公司表示，根据同美国空军签订的合约，为乌克兰提供的卫星通信服务不得用于无人机作战。
-
-为防止服务遭到滥用，SpaceX表示，公司将星链服务的移动速度上限设为每小时129公里。实施限制后，公司发现未经授权使用星链服务操作无人机的情况相当广泛。
-
-SpaceX指出，这些活动很大一部分涉及从零售商店购买的商用星链迷你型终端，而不是美国空军合约授权使用的军用终端。
-
-尽管没有合约义务，但公司为了保护平民，解除乌克兰控制区内相关服务的限速措施，但在俄罗斯控制区继续实施限制，以防止无人机发动攻击。
-
-乌克兰官员早前表示，有关限制干扰了乌军对抗俄罗斯的军事行动。
-
-事件一度引发乌克兰总统泽连斯基、美国白宫和马斯克之间的争端。马斯克和美国总统特朗普早前都指对方才有权实施有关限制。
-
-将在明年1月掌控美国国会参众两院的民主党议员已表明，可能针对星链服务在乌克兰受到干扰的事件展开调查。
-
-標籤：乌克兰危机 (1550286)、SpaceX、Starlink、星链、乌克兰
-
-
----
-### 暴风雪和强降雨袭美 扰乱圣诞出行逾8600趟航班延误
-
-*2026-12-24 11:47｜8world*
-
-摘要：美国多地遭暴风雪、强降雨和狂风侵袭，恶劣天气预计持续到圣诞节。
-
-截至昨天（23日）晚上7点，全美逾8600趟航班延误、425趟取消，铁路服务和约12万户供电也受影响。
-
-爱荷华州关闭近322公里公路；得州龙卷风造成一人死亡、多人受伤，逾100栋房屋受损。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-美国多地遭遇暴风雪、强降雨和狂风侵袭，数百万民众的圣诞假期出行受到影响，全国有超过8600趟航班延误，425趟航班取消。恶劣天气预计将持续到圣诞节。
-
-《法新社》报道，美国国家气象局表示，爱荷华州和中西部北部部分地区遭遇暴风雪侵袭，一些地区每小时降雪量高达五公分。大雪导致能见度极低，并引发数百起交通事故。爱荷华州当局已经关闭近322公里的公路。
-
-美国东北部预计将迎来强降雨，缅因州到纽约州一带可能发生洪灾。新泽西州宣布进入紧急状态，州长呼吁民众尽可能避免在平安夜出行。
-
-美国南部多个州则面临强雷暴和突发性洪水的威胁。得克萨斯州星期二（22日）遭遇龙卷风侵袭，造成一人死亡、多人受伤，超过100栋房屋受损。
-
-恶劣天气正值美国圣诞假期出行高峰。美国交通部长达菲（Sean Duffy）表示，当地预计迎来20年来最繁忙的假期航空出行季，仅星期三（23日）就安排了创纪录的近5万趟航班。
-
-航班追踪网站FlightAware的数据显示，截至当地时间星期三（23日）晚上7点，全美有超过8600趟航班延误，425趟航班取消。
-
-芝加哥、休斯敦、奥兰多等地的机场也受到严重影响。多家航空公司已免收航班改签费。
-
-除了航空交通，西雅图和芝加哥等地的铁路服务也受到影响。恶劣天气也导致全美约12万户电力用户断电。
-
-美国汽车协会估计，从12月23日到明年1月3日，将有超过1亿2100万名美国民众出远门，人数接近去年创下的纪录。
-
-標籤：snow、snow storm、暴风雪、恶劣天气、美国
 
 
 ---

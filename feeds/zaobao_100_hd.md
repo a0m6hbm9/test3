@@ -408,9 +408,45 @@ Grab星期二（22日） 发电邮通知用户 ，从1月1日起调高平台与�
 
 
 ---
+### 潘功胜与吴清罕见会谈 商讨强化中央汇金稳市作用
+
+*2026-12-25 07:04｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8b1422b8593e8c75dd28ffdcb13a0ed5cbff30bc70b8039c9dcf4edf335c78cc?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国官方提出加大力度发挥“国家队”稳市作用后，中国人民银行行长潘功胜与中国证监会主席吴清罕见举行会谈，讨论进一步优化中央汇金公司的类“平准基金”功能。图为中国央行大楼。 （中新社）</em></p>
+
+中国官方提出加大力度发挥“国家队”稳市作用后，中国人民银行行长潘功胜与中国证监会主席吴清罕见举行会谈，讨论进一步优化中央汇金公司的类“平准基金”功能，完善资本市场稳市机制。
+
+据中国央行和证监会官网消息，潘功胜和吴清星期四（12月24日）举行会谈。双方就如何用好支持资本市场的两项工具、进一步优化中央汇金公司的类“平准基金”功能、提供充足流动性保障、完善资本市场稳市机制等议题展开深入讨论。
+
+双方也讨论了深化资本市场改革、推动债券市场互联互通和协同监管等议题。中国央行副行长邹澜、证监会副主席陈华平等参加会谈。
+
+中国本月召开的中央经济工作会议提出，完善资本市场稳市机制，促进资本市场平稳健康发展。
+
+据《证券时报》报道，中共中央财经委员会办公室有关负责人近日在解读中央经济工作会议精神时强调，要加力发挥“国家队”稳市作用，用好用足两项结构性货币政策工具，充分发挥中央汇金公司类“平准基金”功能，“关键时刻该出手时就出手”，及时阻断外部市场风险冲击。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/66a47e2ea12bc63bf0bb942657133c1f2ca8e5f7203e32c57caf56fedffc9895?w=1200&ssl=1&quality=75"></div><p align="center"><em>下午察：国家队资金失灵？</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/56bef33367db2533ef86f043bf2375ebd52f6ffcef0fa89b73fcd504839a27ba?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国股市大跌 华尔街看涨预期落空</em></p>
+
+中国南开大学金融学教授田利辉接受《北京日报》访问时分析，两大监管部门在年末举行高层会谈，标志着中国资本市场稳市机制正从“应急托底”全面迈向“制度化、常态化”的新阶段。
+
+中国央行2024年9月宣布创设两项支持资本市场的货币政策工具，分别是证券、基金、保险公司互换便利，以及股票回购增持再贷款，旨在增强金融机构获取资金的能力，并为上市公司回购股票及主要股东增持股票提供融资支持。两项工具的额度去年5月合并为8000亿元人民币（约1549亿新元）。
+
+中国央行今年11月进一步推动股票回购增持再贷款政策由阶段性安排转为长期制度性安排，并将再贷款利率从1.25%下调至1%。
+
+去年4月，美国宣布征收对等关税引发全球股市动荡。被视为中国股市“国家队”主力的中央汇金随后宣布增持交易所挂牌基金（ETF），并首次公开明确自身类“平准基金”的定位。
+
+中国央行当时也表态，坚定支持中央汇金加大力度增持股票市场指数基金，并将在必要时向中央汇金提供充足的再贷款支持。
+
+標籤：中国经济、中国央行、中国证监会、中国股市、财经看点
+
+
+---
 ### 韩咏红：越来越多落马中共高干私看“禁书”？
 
 *2026-12-25 05:00｜韩咏红*
+
+在中国高压反腐的现实中，这一情节在通报中高频出现，又恰好是许多干部落马前表面绝对忠诚、私下焦虑窥探的另一种写照。
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9a89849a3b8c929194527908b51f3784489f6723af8cfcf201cd9c106f746cc8?w=1200&ssl=1&quality=75"></div>
 
@@ -682,31 +718,23 @@ Grab星期二（22日） 发电邮通知用户 ，从1月1日起调高平台与�
 
 
 ---
-### 青海省人大常委会原副主任鸟成云卸任近四年后被查
+### 特朗普将签对华晶片出口管制法案四大看点
 
-*2026-12-24 18:22｜联合早报*
+*2026-12-25 06:52｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c2ef5f2a76dab9b632a8e53d8032b410719557c973b80751c43125e951b16319?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/593a00f3b3b5bf2c15cc8e61083d9cb2516293d96aa3908a019330283bf3ee66?w=1200&ssl=1&quality=75"></div><p align="center"><em>英伟达首席执行官黄仁勋（中）12月3日赴美国参议院作证。外界指晶片转运与出口管制争议，催化了美国新一轮对华晶片管控立法。 （法新社档案照片）</em></p>
 
-中国官方通报，青海省人大常委会原副主任鸟成云卸任近四年后被查。 （互联网）
+美国总统特朗普表态将签署全面整顿出口管制的对华人工智能（AI）晶片法案，料加剧中美紧张局势并牵动全球半导体供应链。
 
-中国官方通报，青海省人大常委会原副主任鸟成云卸任近四年后被查。
+法案扩大国会在先进晶片出口规则变更上的审查角色，收紧过去主要由商务部主导的裁量空间。据 英伟达 8月声明，其销往中国数据中心的晶片营收已近乎为零，但新制仍可能提高未来政府放宽限制的门槛。
 
-据中共中央纪委国家监委星期四（12月24日）官网消息，青海省人大常委会原党组成员、副主任鸟成云涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调查。
+法案要求晶片商追踪先进AI处理器去向，若怀疑流向受禁对象须通报政府，以堵住“合法出口，转道流入中国”的缺口。英伟达和超微半导体（AMD）等业者恐面临更高合规成本。英伟达11月底已宣布，要求美国以外部分云端基建业者采用反走私追踪技术。
 
-公开信息显示，鸟成云，回族，1963年11月出生，青海湟中人，1985年7月参加工作，研究生学历，经济学博士。
+法案将向荷兰、日本等盟友施压，收紧对华先进晶片制造设备的销售与维护，牵动阿斯麦（ASML）与东京电子（Tokyo Electron）等设备商，整体商业影响也波及博通（Broadcom）等晶片业者。支持者认为此举有助遏制中国长期追赶。据报北京也在评估稀土等反制选项。
 
-他曾任青海省商务厅党组书记、厅长，海东市市长，海东市委书记等职，2018年1月至2023年1月任青海省人大常委会副主任。
+立法指示美国政府评估惩处涉嫌通过“蒸馏”（distillation）技术、未经授权复制美国AI实验室知识产权的外国企业。美方过去曾指控深度求索（DeepSeek）、月之暗面（Moonshot AI）及阿里巴巴等中企涉及相关争议，矛头指向Anthropic、OpenAI与谷歌旗下模型。
 
-财新网报道，至此，2026年中央纪委国家监委已公布67名中管干部落马的消息，数量超越2025年的65人。在鸟成云之前，已有66人被查。
-
-下午察：中共打虎再破纪录 “还有很多人等着处理”
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/37ae3d56af6c886aa3a5dce8cf34ed54197f4669ca79380b3b56ea1c4fbae792?w=1200&ssl=1&quality=75"></div>
-
-中管干部指的是由中共中央组织部管理的干部，大多数为副部级以上官员。
-
-標籤：中共反腐、中国政坛人事、青海
+標籤：特朗普、中美贸易、晶片
 
 
 ---
@@ -888,7 +916,7 @@ Je me suis entretenu avec le Président iranien Massoud Pezeshkian. Je lui ai fa
 
 乌克兰总统泽连斯基周四提议，将原定48小时的节日停火延长，直至明年1月8日。他在社媒平台X上发文说：“停火对许多人意义重大，能够挽救生命。我们提议从圣诞节开始，一直持续到1月份按旧历庆祝的圣诞节，在这两周期间保持停火。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/05cee55ba41a899e8d4f05d79b26527a698569a95723dbc0a494726705cc7d49?w=1200&ssl=1&quality=75"></div><p align="center"><em>开源情报显示朝鲜几乎停止向俄罗斯供应武器炮弹</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F05cee55ba41a899e8d4f05d79b26527a698569a95723dbc0a494726705cc7d49&q=75"></div><p align="center"><em>开源情报显示朝鲜几乎停止向俄罗斯供应武器炮弹</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/82a75308de0e9688e79751e4dd4d3e085157583adb3e8a5dc9097fa6a7c6046d?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰男为俄作战阵亡 儿称父亲“可能别无选择”</em></p>
 
@@ -950,7 +978,7 @@ ICRC谴责俄军的袭击，要求各方遵守国际人道法。它在乌克兰�
 
 *2026-12-24 19:01｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/270e1f40f431a3786c0707caff1aa6d837b2aa768a79244da39223ba628cab19?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F270e1f40f431a3786c0707caff1aa6d837b2aa768a79244da39223ba628cab19%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 俄乌在西方圣诞节实施48小时临时停火，俄军在停火开始前猛烈空袭乌克兰。当地时间12月23日晚间，基辅红十字国际委员会大楼在遭俄空袭后燃起熊熊烈火。 （法新社）
 
@@ -966,11 +994,11 @@ ICRC谴责俄军的袭击，要求各方遵守国际人道法。它在乌克兰�
 
 开源情报显示朝鲜几乎停止向俄罗斯供应武器炮弹
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/05cee55ba41a899e8d4f05d79b26527a698569a95723dbc0a494726705cc7d49?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F05cee55ba41a899e8d4f05d79b26527a698569a95723dbc0a494726705cc7d49&q=75"></div>
 
 36名泰国人疑被招募赴俄参战 泰外长促俄方查明下落
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/48b1e2624e8722effb0ee5ec8b40d234c52480e10e8494ddf06d5c782c340fc0?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F48b1e2624e8722effb0ee5ec8b40d234c52480e10e8494ddf06d5c782c340fc0&q=75"></div>
 
 乌克兰总统泽连斯基在首轮临时停火生效后说，停火意义重大，能够挽救生命；乌克兰希望能延长停火整整两周，直到明年1月8日。
 
@@ -978,29 +1006,73 @@ ICRC谴责俄军的袭击，要求各方遵守国际人道法。它在乌克兰�
 
 
 ---
-### 日本拟五年内投入2350亿美元 推动经济增长
+### 安永：新加坡稳居印度企业海外投资首选地
 
-*2026-12-24 17:44｜联合早报*
+*2026-12-25 07:00｜王阳发*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/184ec7485537aad8d5eaad69e105941b0b63e8c9de773441618adcc98293665d?w=1200&ssl=1&quality=75"></div><p align="center"><em>日本高市早苗政府打算通过向人工智能、半导体以及对于经济安全至关重要的领域引导投资，促进经济增长。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/850562dfa567f86f7143846b6ac376681ce70f9b7515186e344bc096684b35b7?w=1200&ssl=1&quality=75"></div><p align="center"><em>卢特拉指出，新加坡凭借优越的地理位置、成熟完善的金融市场、广泛的协定网络、稳定的监管框架，以及作为进入东南亚市场门户的优势，长期以来一直吸引着印度企业。 （档案照片）</em></p>
 
-日本高市早苗政府计划从2027年4月起，五年内投入约2350亿美元（约3054亿新元），以此推动经济增长。
+2025至2026财年， 印度 企业的海外投资承诺额创下历史新高， 新加坡 则继续是印度企业的首选 投资 目的地。
 
-路透社报道，根据高市早苗核心增长战略的1万亿美元公私合作投资计划，政府预计在截至2032年3月的五个财年内，公共和私人投资总额将达到约9900亿美元；这个数额占日本政府所设截至2040财年投资目标的40%。
+根据 安永 （EY）12月发布的印度海外投资报告《India abroad》，印度企业的对外 金融 承诺总额（包括股权、贷款和担保）较去年增长了12.7%，达到469亿美元（约609亿新元）。其中，新加坡吸引了最大份额，总额达127亿美元（约165亿新元）。
 
-根据星期四（12月24日）提交给政府专家组的五年期计划，政府支出预计约为2350亿美元。这只涵盖目前可预测的政府支出部分，未来预算中还会追加更多资金。
+印度企业投资的其他主要目的地，依次为美国、毛里求斯、荷兰、阿拉伯联合酋长国和英国。
 
-高市政府打算通过向人工智能（AI）、半导体以及对于经济安全至关重要的领域引导投资，促进经济增长，但此前一直未公布这项长期计划中公私投资的具体构成。
+安永印度公司税务合伙人瓦伊巴夫·卢特拉（Vaibhav Luthra）在接受《商业时报》采访时说：“新加坡持续保持领先地位，反映出它作为印度企业区域性商业、投资和金融枢纽的稳固地位。”
 
-为提供可预期的多年期资金支持，政府计划设立一个“特别账户”，在五年内筹集约20万亿日元（约1605亿新元）。
+卢特拉指出，新加坡凭借优越的地理位置、成熟完善的金融市场、广泛的协定网络、稳定的监管框架，以及作为进入东南亚市场门户的优势，长期以来一直吸引着印度企业。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/72f35a2cd6d03b9d6fcc71372cca1be96ba32cd2f01ebcd9b05109d12daa58c3?w=1200&ssl=1&quality=75"></div><p align="center"><em>环时社评：中日关系不存在政经分离 日商界应向政府施压</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4bb8e994a5de9270cbd5f0e2179a94090dd47c27f520738bd095695ac6a62940?w=1200&ssl=1&quality=75"></div><p align="center"><em>消息：获GIC支持的印度班丹金融服务探讨2027年上市</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b929a78bf19658b0f434701bff57029048b9335258d1f1a30c889030136c5e15?w=1200&ssl=1&quality=75"></div><p align="center"><em>日央行加息后日元维持涨势 年内加息次数创1989年来新高</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6156b2618b77185b662cd6d3e02c3a5b2e393ff792026c2694cb04ee1f110f6c?w=1200&ssl=1&quality=75"></div><p align="center"><em>丰树产业浦那甲级办公楼落成 进一步扩大在印度足迹</em></p>
 
-这个账户的部分资金将通过发行“过渡债券”（bridge bonds）筹集；日本央行出售交易所交易基金（ETF）所获收益，也将成为偿还资金的重要来源。
+尽管新加坡持续吸引着印度资本，但印度古吉拉特国际金融科技城（GIFT City）也正逐渐成为另一个选择，为那些希望在印度境内管理国际金融活动的印度企业提供了新的路径。
 
-標籤：日本、日本经济、高市早苗
+GIFT City位于印度西部的古吉拉特邦，是一个国际金融枢纽。在这里，企业可以在一套独立的监管框架下，从印度境内管理海外银行业务、投资及基金运作。符合条件的企业还可享受特定的税务优惠。
+
+安永的研究发现，在2025至2026财年，通过这个印度枢纽达成的承诺额增至约31亿美元，较上一财年的约8亿1100万美元增长超过280%。
+
+安永指出，这一增长背后的原因是，印度企业集团正寻求将部分环球业务“迁回”国内，同时又能继续利用国际金融市场，并保持监管灵活性及享受税务优惠。
+
+GIFT City的发展，并不一定意味着印度企业会放弃新加坡等成熟的海外金融中心。
+
+卢特拉说，在税务、监管、贸易及地缘政治格局不断演变的环境下，新加坡展现出了极强的韧性。新加坡完善的金融生态系统、区域互联互通能力以及监管稳定性，将继续成为吸引印度投资的重要因素。
+
+他补充道：“我们预计新加坡与GIFT City将发挥互补作用。企业究竟选择哪一个，取决于商业目标、资本获取、监管考量以及国际业务布局。”
+
+標籤：印度、投资、新加坡、金融、安永
+
+
+---
+### 明年私宅价格料增长最多4% 分析师看好四只房地产股首选华业和吉宝
+
+*2026-12-25 07:00｜萧维旸*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/06e54da9319d502e9167b5033b0c371bfccdbd27cfea583d7a6ae677e9a8bbcb?w=1200&ssl=1&quality=75"></div><p align="center"><em>分析师预计明年私宅价格将稳定增长，全年增幅介于2%至4%。在收入稳步增长的背景下，更多组屋屋主有能力升级至私宅，这趋势将支撑房价。 （档案照片）</em></p>
+
+考虑到明年 私宅 价格预计会继续稳步上涨，华侨集团研究认为，本地房地产板块的估值和收入可望获得支撑，因此予四家公司“买入”评级。
+
+这四家公司分别为 凯德投资 （CapitaLand Investment）、 城市发展 （City Developments）、 华业集团 （UOL Group）和 吉宝有限公司 （Keppel Ltd）。
+
+其中，华侨集团研究首选吉宝和华业集团，分别给予公允价13.60元和12.92元。分析师在星期三（12月23日）发布的报告指出，看好吉宝的原因，主要是公司正涉足增长潜力诱人的领域、管理层拥有强劲的执行能力，以及积极脱售非核心资产来提高股东回报。
+
+至于华业集团，分析师认为，公司拥有稳健的资产负债表，有助于在高利率环境下抵御逆风。分析师也提到，集团的滨海广场（Marina Square）重建项目，也具有显著的价值创造能力，有望提高集团的重估净资产值（RNAV）。
+
+对于凯德投资和城市发展，分析师则分别给予公允价3.47元以及10.35元。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe062093490120f9d2795d26ce4c6e710ec203d11c56bcd99d9c22fac181e1bc7&q=75"></div><p align="center"><em>忧通胀利率与经济放缓 房地产业者看淡下来半年市场</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cb77acf63a4db6ea544bd23126476a1776104e3e816d3a54ba4773eb6d5522b0?w=1200&ssl=1&quality=75"></div><p align="center"><em>住宅销售强劲推升房地产股 有发展商股价今年涨逾80%</em></p>
+
+同时，分析师也提到，在通胀高企和利率走高的夹击下，今年 房地产股 的表现比整体市场逊色。今年至12月22日，富时房地产控股与发展指数（FTSE ST All-Share Real Estate Investment and Services Index）的总回报率仅微升0.1%；相比之下，新加坡海峡时报指数的总回报率达到7.2%。
+
+今年以来上述四家公司均承受卖压，其中城市发展下跌超过20%；其余三家的跌幅则介于14%至19%。
+
+谈到新加坡房地产市场，分析师预计，明年私宅价格将稳步上涨，全年增幅介于2%至4%。分析师指出，随着收入持续增长，更多组屋屋主将有能力转购私宅，为私宅价格提供支撑。
+
+分析师指出，明年将有大量新住宅项目推出，尤其在中央区以外（OCR）地区。他也补充，虽然这有助于扩大房地产股收入，但这或多或少会抑制房价涨幅。
+
+標籤：房地产、凯德投资、城市发展、华业集团、吉宝公司
 
 
 ---
@@ -1132,7 +1204,7 @@ ETF的交易额增长快于交易量也就意味着，每单位平均交易值�
 
 自2020年12月7日起停牌的中华食品工业（Sino Grandness Food Industry Group），因未能满足多项合规和复牌要求，面临在今年底除牌的风险。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4c91d772b09d93772f7ad06295d9808c9bf41a61b6b455acf53d291210c48bcd%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4c91d772b09d93772f7ad06295d9808c9bf41a61b6b455acf53d291210c48bcd?w=1200&ssl=1&quality=75"></div>
 
 据新加坡交易所此前的规定，若中华食品工业无法在今年底前，补齐2024至2026财政年的财务报告、解决未偿还债务，以及提交可信的复牌方案，新交所有权将公司除牌。 （档案照片）
 
@@ -1154,7 +1226,7 @@ ETF的交易额增长快于交易量也就意味着，每单位平均交易值�
 
 *2026-12-24 18:41｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa787687de52fee2e12b974eef01c7bd43757692d3f8262445babfcc5124b45f2%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>今年以来，中国企业的海外投资步伐明显放缓，前11个月，中国全行业对外直接投资1.04万亿元人民币（2015亿新元），同比下降7.7%。图为在印度尼西亚南苏门答腊省巨港市拍摄的巨港垃圾焚烧发电项目，这是由中国企业投资建设的印尼首个垃圾焚烧发电项目，在12月7日正式投入运营。 （新华社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a787687de52fee2e12b974eef01c7bd43757692d3f8262445babfcc5124b45f2?w=1200&ssl=1&quality=75"></div><p align="center"><em>今年以来，中国企业的海外投资步伐明显放缓，前11个月，中国全行业对外直接投资1.04万亿元人民币（2015亿新元），同比下降7.7%。图为在印度尼西亚南苏门答腊省巨港市拍摄的巨港垃圾焚烧发电项目，这是由中国企业投资建设的印尼首个垃圾焚烧发电项目，在12月7日正式投入运营。 （新华社）</em></p>
 
 （北京综合讯）今年前11个月，中国全行业对外直接投资1.04万亿元人民币（2015亿新元），同比下降7.7%，以美元计为1528亿4000万美元（1986亿2700万新元），下降3.4%。
 
@@ -1166,9 +1238,9 @@ ETF的交易额增长快于交易量也就意味着，每单位平均交易值�
 
 报告称，今年前三季中企宣布的海外并购总额为251亿美元，同比下降14%，第三季并购金额环比大幅下降36%。中企宣布的交易数量为262宗，同比下降15%，交易活跃度进一步降低。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2f4c48bb861b8e4f9293d65c0e1a3d8fe2f0be34ff4870f119b87d352e6b41ec&q=75"></div><p align="center"><em>余虹：中国“一带一路”倡议日益走向公私营多元合作</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2f4c48bb861b8e4f9293d65c0e1a3d8fe2f0be34ff4870f119b87d352e6b41ec?w=1200&ssl=1&quality=75"></div><p align="center"><em>余虹：中国“一带一路”倡议日益走向公私营多元合作</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7407952731fe345db2a4fd6a5cbcd045e0edf36f01dd9fb8cc61de1b73768e66&q=75"></div><p align="center"><em>中国社科院报告：中企投资拉美中东等地区风险较高</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7407952731fe345db2a4fd6a5cbcd045e0edf36f01dd9fb8cc61de1b73768e66?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国社科院报告：中企投资拉美中东等地区风险较高</em></p>
 
 按并购金额计，采矿与金属业是前三季中企海外投资的最热门行业，并购金额同比大涨94%，主要涉及煤炭、有机硅、铝、铜锂、黄金等多类矿产，显示中企持续加强矿产资源布局。
 
@@ -1180,7 +1252,7 @@ ETF的交易额增长快于交易量也就意味着，每单位平均交易值�
 
 *2026-12-24 18:40｜李可爱*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0f7e491ce2f27d9bf4ca8a6f273b27a5d124f4cbf7fa5a083fc296728b8f3764%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0f7e491ce2f27d9bf4ca8a6f273b27a5d124f4cbf7fa5a083fc296728b8f3764?w=1200&ssl=1&quality=75"></div>
 
 美中贸易“休战”协议的延长，带动美国华尔街股市主要股指期货在平安夜星期四（12月24日）走高，不过交易淡静。
 
@@ -1206,13 +1278,13 @@ ETF的交易额增长快于交易量也就意味着，每单位平均交易值�
 
 盘前活跃股按序：英伟达、闪迪（SanDisk）、SpaceX、IREN Ltd和BitMine Immersion Technologies。截稿时，这五只活跃股的股价起落参半。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdba8fccccfb7a198d0640c1ec805edb9627d9e2d9c862178ddecee21f457de63&q=75"></div><p align="center"><em>对Meta Platforms来说，2027年值得追踪的是，用户会不会在试用Muse之后，养成用它购物、订位和规划出游的习惯。只有Muse能带进持续的广告收入或更多交易，投资者才有依据判断今天投入的算力，能换来多少盈利。（路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dba8fccccfb7a198d0640c1ec805edb9627d9e2d9c862178ddecee21f457de63?w=1200&ssl=1&quality=75"></div><p align="center"><em>对Meta Platforms来说，2027年值得追踪的是，用户会不会在试用Muse之后，养成用它购物、订位和规划出游的习惯。只有Muse能带进持续的广告收入或更多交易，投资者才有依据判断今天投入的算力，能换来多少盈利。（路透社）</em></p>
 
 当用户打开AI助手或代理时，从它问“今晚去哪吃”，一直到订位、购物或订机票，谁能从这笔交易中赚钱呢？花旗分析团队认为，脸书、Instagram和WhatsApp的母公司Meta Platforms很有机会分到一杯羹。基于此，花旗分析团队把Meta Platforms列为它2027年大型互联网股首选，排在亚马逊（Amazon）和谷歌母公司Alphabet之上。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F02f86844a8c51477442237a89f99f8fb29c2b29cdff5daf441d3f841232ec902&q=75"></div><p align="center"><em>周三美市盘前小幅走高 聚焦娱乐巨头迪士尼最新强片的票房</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/02f86844a8c51477442237a89f99f8fb29c2b29cdff5daf441d3f841232ec902?w=1200&ssl=1&quality=75"></div><p align="center"><em>周三美市盘前小幅走高 聚焦娱乐巨头迪士尼最新强片的票房</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff1ba0c7b1a271f30318c9f95b5d19c98668a3fa1ea4bcc29e6038947e23e9755&q=75"></div><p align="center"><em>美媒：英伟达疑借合规变通 向涉华算力客户供货</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f1ba0c7b1a271f30318c9f95b5d19c98668a3fa1ea4bcc29e6038947e23e9755?w=1200&ssl=1&quality=75"></div><p align="center"><em>美媒：英伟达疑借合规变通 向涉华算力客户供货</em></p>
 
 花旗给了Meta Platforms股票“买入”的评级，定下的未来12个月的目标价是905美元。以Meta Platforms隔夜的730.22美元闭市价计算，花旗的目标价是高出大约24%。
 
@@ -1238,7 +1310,7 @@ Meta Platforms在10月底公布的第三季营业额，同比增长26%至646亿�
 
 *2026-12-24 17:39｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe48772fc255db0ca37ae1afe17cc5d815e0275386bfa917abe57c90951af72ba%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>官方数据显示，今年首11个月，中国房地产开发投资金额同比下降22.1%，较去年同期15.9%跌幅进一步扩大。图为北京市一个在建楼盘，摄于2025年10月。 （路透社档案照）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e48772fc255db0ca37ae1afe17cc5d815e0275386bfa917abe57c90951af72ba?w=1200&ssl=1&quality=75"></div><p align="center"><em>官方数据显示，今年首11个月，中国房地产开发投资金额同比下降22.1%，较去年同期15.9%跌幅进一步扩大。图为北京市一个在建楼盘，摄于2025年10月。 （路透社档案照）</em></p>
 
 （北京综合讯）中国楼市持续下行之际，住房城乡建设部将“努力稳住房地产市场”列为明年工作重点，并提出要有力有序推进现房销售。
 
@@ -1250,9 +1322,9 @@ Meta Platforms在10月底公布的第三季营业额，同比增长26%至646亿�
 
 对于房地产商的监管，会议要求项目公司独立运行，切实履行项目建设主体责任和独立法人权利，企业总部履行投资人责任，不得违规抽挪项目资金。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3e4ae026554bab983d6e7fef9a21550f411b8b5e6a8ee4762fd5f3e109a523fc&q=75"></div><p align="center"><em>人民日报：中国主动调控楼市避免重蹈美日经济衰退覆辙</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3e4ae026554bab983d6e7fef9a21550f411b8b5e6a8ee4762fd5f3e109a523fc?w=1200&ssl=1&quality=75"></div><p align="center"><em>人民日报：中国主动调控楼市避免重蹈美日经济衰退覆辙</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdfe203b75107dd4a3c154d1bece2d9efc6ebd934398460aa15d940873f681baf&q=75"></div><p align="center"><em>今年首11个月中国房地产开发投资跌22.1% 2022年来最大降幅</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dfe203b75107dd4a3c154d1bece2d9efc6ebd934398460aa15d940873f681baf?w=1200&ssl=1&quality=75"></div><p align="center"><em>今年首11个月中国房地产开发投资跌22.1% 2022年来最大降幅</em></p>
 
 在房地产融资方面，会议提到要实行项目公司和主办银行双向选择机制，一个项目确定一家银行或银团为主办银行，为项目提供融资服务；项目公司将项目相关资金全部纳入主办银行资金专户管理。
 
@@ -1261,48 +1333,6 @@ Meta Platforms在10月底公布的第三季营业额，同比增长26%至646亿�
 本月初召开的中共中央经济工作会议中，房地产市场不再作为“重点领域风险”被提及，而是被归入“经济转型发展”框架。会议要求“坚定不移控增量、分类施策去库存”，并鼓励地方推动房地产发展新模式基础制度平稳落地，努力稳住房地产市场。
 
 標籤：中国楼市、财经看点、中国经济、中国房地产
-
-
----
-### 高盛6000亿韩元收购韩国顶级导航应用Tmap
-
-*2026-12-24 17:12｜联合早报*
-
-高盛集团 （Goldman Sachs Group Inc.）已同意以约6000亿韩元（约5亿8700万新元）的价格， 收购 韩国领先的导航服务提供商Tmap Mobility Co.的控股权，旨在押注 人工智能 驱动出行服务增长。
-
-彭博社报道说，根据星期四（12月24日）发布的一份声明，这家美国投资银行将从SK Square Co.手中收购Tmap Mobility的81.5%股权，使Tmap Mobility的股权估值达约7300亿韩元。SK Square将保留10%的股权，成为Tmap的第二大股东。
-
-Tmap运营着韩国月活跃用户数最多的导航服务。除了核心业务外，Tmap还将业务扩展至人工智能驱动的出行解决方案，包括车载导航系统和基于数据分析的汽车保险。
-
-随着人工智能在 汽车 领域的应用日益深入，高盛计划利用全球网络，帮助Tmap扩大与海外汽车厂商的合作伙伴关系，并开发下一代导航系统。
-
-作为这次交易的一部分，SK Square将首先收购现有财务投资者Affirma Capital和EastBridge Partners所持的Tmap股份，将在Tmap的持股比率提升至91.5%，随后再将其中大部分股份出售给高盛。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffc584f9fafbf0ae956796059a2e73ed27b5ebfdd468be4db011879d98b71ecc1&q=75"></div><p align="center"><em>丰田回应向日产注资传闻 称目前未考虑任何资本联盟</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Feb2e74fa3577ba50371d66e1bb941d1e1465e153ff9362740773ad5aa476c7a9&q=75"></div><p align="center"><em>高盛与阿波罗拟出售SpaceX约510亿元AI晶片融资份额</em></p>
-
-標籤：高盛、收购、人工智能、汽车
-
-
----
-### 理财锦囊：年底填补公积金争取省税？看清盲点别盲填
-
-*2026-12-24 17:01｜萧维旸*
-
-理财锦囊：年底填补公积金争取省税？看清盲点别盲填 - 《联合早报》是全球华文用户信任的媒体，每天与你分享关于政治、社会、文化等热门议题的言论与观点。深入探讨各种议题，尽在zaobao.com.sg。
-
-每年岁末，以现金填补公积金是一些国人的省税选项之一。个人若同时为自己及符合条件的家人填补公积金，每年最多可享1万6000元所得税减免。然而，若盲目填补，没留意小细节或规则，可能省不了税，还导致个人现金流出现状况。本期《理财锦囊》找来专家，为大家详细解说得注意及考虑的事项。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff3f5a30b2d7cf02beb84e48c1a02235b9bf39491ce803fe6a3a155ea8d8ec4a3%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>（插图／陈伟朝）</em></p>
-
-年底这个时候，许多公积金会员或许正在盘算，是否要为自己或家人的公积金户头进行现金填补（Cash Top-up），以享有明年的个人所得税减免。要如何填补，才能真正达到最佳省税效果？又有哪些陷阱与潜在风险，是填补前不得不考虑的？
-
-为鼓励国人自愿填补公积金，累积退休储蓄，政府在2004年宣布，从2005估税年起，将公积金退休存款现金填补的年度税务减免上限，从6000元提高至7000元。
-
-2008年，政府进一步扩大税务减免安排，将个人为自己与为符合条件的家人填补的减免额分开计算，两者的年度上限分别为7000元，合计最高1万4000元。
-
-標籤：理财锦囊、公积金、税务局、税收、投资理财
 
 
 ---
@@ -1374,7 +1404,7 @@ Tmap运营着韩国月活跃用户数最多的导航服务。除了核心业务�
 
 4月底，伊沙拉传给儿子一张自己身处军营的照片，告知即将接受作战训练，家人才知道他加入了俄军。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/48b1e2624e8722effb0ee5ec8b40d234c52480e10e8494ddf06d5c782c340fc0?w=1200&ssl=1&quality=75"></div><p align="center"><em>36名泰国人疑被招募赴俄参战 泰外长促俄方查明下落</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F48b1e2624e8722effb0ee5ec8b40d234c52480e10e8494ddf06d5c782c340fc0&q=75"></div><p align="center"><em>36名泰国人疑被招募赴俄参战 泰外长促俄方查明下落</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8b2d6e400216e322e4689af78b3c7b65b574d83225d8a9a5ee5ca8ed74755dc2&q=75"></div><p align="center"><em>涉嫌高薪诱人加入俄军赴乌参战 泰国男子被控</em></p>
 
@@ -2510,11 +2540,39 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 
 ---
+### 青海省人大常委会原副主任鸟成云卸任近四年后被查
+
+*2026-12-24 18:22｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc2ef5f2a76dab9b632a8e53d8032b410719557c973b80751c43125e951b16319%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+
+中国官方通报，青海省人大常委会原副主任鸟成云卸任近四年后被查。 （互联网）
+
+中国官方通报，青海省人大常委会原副主任鸟成云卸任近四年后被查。
+
+据中共中央纪委国家监委星期四（12月24日）官网消息，青海省人大常委会原党组成员、副主任鸟成云涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调查。
+
+公开信息显示，鸟成云，回族，1963年11月出生，青海湟中人，1985年7月参加工作，研究生学历，经济学博士。
+
+他曾任青海省商务厅党组书记、厅长，海东市市长，海东市委书记等职，2018年1月至2023年1月任青海省人大常委会副主任。
+
+财新网报道，至此，2026年中央纪委国家监委已公布67名中管干部落马的消息，数量超越2025年的65人。在鸟成云之前，已有66人被查。
+
+下午察：中共打虎再破纪录 “还有很多人等着处理”
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F37ae3d56af6c886aa3a5dce8cf34ed54197f4669ca79380b3b56ea1c4fbae792&q=75"></div>
+
+中管干部指的是由中共中央组织部管理的干部，大多数为副部级以上官员。
+
+標籤：中共反腐、中国政坛人事、青海
+
+
+---
 ### 下午察：京东出手相助，追觅能缓过来吗？
 
 *2026-12-24 18:13｜察客*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/90728f04560c40fab57971790920299ed4ec75b2415e4fcccf972f618a8a4602?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F90728f04560c40fab57971790920299ed4ec75b2415e4fcccf972f618a8a4602%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 今年6月25日，一名员工在上海一家追觅门店向顾客演示扫地机器人的用法。 （路透社）
 
@@ -2562,7 +2620,7 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 展望2027年，贺信说，中国国家宗教事务局希望天主教和基督教界深入学习贯彻中共总书记习近平的新时代中国特色社会主义思想，始终高举爱国主义旗帜，牢牢坚持独立自主自办原则，积极践行社会主义核心价值观。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4dff659d49446f15b420754a1f5edfce5bcaff98cec510dd7cf7366c9ccc704c?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国官媒平安夜纪念长津湖战役 央视称多款手机日历已标注</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4dff659d49446f15b420754a1f5edfce5bcaff98cec510dd7cf7366c9ccc704c&q=75"></div><p align="center"><em>中国官媒平安夜纪念长津湖战役 央视称多款手机日历已标注</em></p>
 
 贺信也呼吁宗教界持续深化中华优秀传统文化浸润，系统推进天主教和基督教中国化，切实提升依法依规治教水平，“不断增进对伟大祖国、中华民族、中华文化、中国共产党、中国特色社会主义的认同”。
 
@@ -2592,7 +2650,7 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 也门胡塞武装袭击不断 中国驻沙特大使馆发布安全提醒
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c12dd74ba2d4eb6291e6dda6c3d9883d430cde6f8de11224f49a0c8d56f45d9a?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc12dd74ba2d4eb6291e6dda6c3d9883d430cde6f8de11224f49a0c8d56f45d9a&q=75"></div>
 
 董军称，中国将秉持习近平提出的一系列倡议主张，继续为恢复中东地区和平安宁发挥建设性作用。
 
@@ -2606,7 +2664,7 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 *2026-12-24 16:42｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e70a7f1e1237a2d5e109489f6f7d4737a3a88f84c2233ac3ea6c478c79a3689c?w=1200&ssl=1&quality=75"></div><p align="center"><em>针对美国国会通过收紧对华晶片出口管制的法案，中国贸促会表明中国工商界坚决反对，并批评美国以国家安全为名维护技术垄断、遏制他国产业发展。图为中美国旗显示在一块电脑主板上。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe70a7f1e1237a2d5e109489f6f7d4737a3a88f84c2233ac3ea6c478c79a3689c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>针对美国国会通过收紧对华晶片出口管制的法案，中国贸促会表明中国工商界坚决反对，并批评美国以国家安全为名维护技术垄断、遏制他国产业发展。图为中美国旗显示在一块电脑主板上。 （路透社档案照片）</em></p>
 
 针对美国国会通过收紧对华晶片出口管制的法案，中国贸促会表明中国工商界坚决反对，并批评美国以国家安全为名维护技术垄断、遏制他国产业发展。
 
@@ -2618,9 +2676,9 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 中国贸促会强调，全球分工合作促进了半导体和人工智能（AI）产业快速发展，人为切割产业链和供应链，将推高生产和研发成本，阻断跨境协作，既损害中国企业的正当权益，也使美国及第三国企业失去市场和订单，最终损害全球产业创新和各国工商界的共同利益。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bcdae1a07a9ee01a584735571736af672060240502b8eae60a375954128e32d8?w=1200&ssl=1&quality=75"></div><p align="center"><em>签或不签？对华AI晶片出口管制法案令特朗普陷两难</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbcdae1a07a9ee01a584735571736af672060240502b8eae60a375954128e32d8&q=75"></div><p align="center"><em>签或不签？对华AI晶片出口管制法案令特朗普陷两难</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6e0833fb978deb346cf3a4d76f690abd29912cf452339efc3be041b8aa346fb8?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国晶片出口管制冲击扩大 设备供应商及盟友恐首当其冲</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6e0833fb978deb346cf3a4d76f690abd29912cf452339efc3be041b8aa346fb8&q=75"></div><p align="center"><em>美国晶片出口管制冲击扩大 设备供应商及盟友恐首当其冲</em></p>
 
 中国工商界敦促美国立即停止“长臂管辖”的错误做法，尊重市场经济规律，遵守国际经贸规则，为中美经贸合作创造良好环境。
 
@@ -2638,7 +2696,7 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 *2026-12-24 16:17｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/291df7bd2b6ac44f15c0c431fb9973883fc9a2ce2e261f81b2b106dfe106471e?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国国家发改委等七部门联合推出30项举措，改善民营经济发展环境，加强对违规异地执法的监督。图为2025年1月16日，民众走在上海浦东金融区。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F291df7bd2b6ac44f15c0c431fb9973883fc9a2ce2e261f81b2b106dfe106471e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国国家发改委等七部门联合推出30项举措，改善民营经济发展环境，加强对违规异地执法的监督。图为2025年1月16日，民众走在上海浦东金融区。 （路透社档案照片）</em></p>
 
 中国国家发改委等七部门联合推出30项举措，改善民营经济发展环境，明确禁止以罚代管、以罚增收，并加强对违规异地执法和趋利性执法司法的专项监督，进一步整治俗称“远洋捕捞”的执法乱象。
 
@@ -2650,9 +2708,9 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 通知也要求推进违规异地执法和趋利性执法司法专项监督，推广应用监督大数据模型，并加强对刑事诉讼中查封、扣押、冻结等强制措施的适用及涉案财物处置的法律监督。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1db141afbd3f9e3c7e4ff2c1b4f7a9ad5844d658b7a73eb4a163579a871daa23?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国支持民企发起人工智能和集成电路等国家重大项目</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1db141afbd3f9e3c7e4ff2c1b4f7a9ad5844d658b7a73eb4a163579a871daa23&q=75"></div><p align="center"><em>中国支持民企发起人工智能和集成电路等国家重大项目</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4e4edc4a2b614c08ee84da7703b0313733c593f381935f5feb8ccfd4ee54cfac?w=1200&ssl=1&quality=75"></div><p align="center"><em>湖南邵阳“远洋捕捞”上海老板 被质疑“跨省敲诈”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4e4edc4a2b614c08ee84da7703b0313733c593f381935f5feb8ccfd4ee54cfac&q=75"></div><p align="center"><em>湖南邵阳“远洋捕捞”上海老板 被质疑“跨省敲诈”</em></p>
 
 近年来，随着中国地方财政日益吃紧，一些地方执法部门被指为增加财政收入，跨省抓捕民营企业负责人、查封企业资产或冻结银行账户。这类趋利性异地执法行为，被称为“远洋捕捞”。
 
@@ -2678,7 +2736,7 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 *2026-12-24 16:03｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/10985a6574b24aba822911a97d8b663534dbac0dcaec0d38bfaefb7c3a101ba9?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F10985a6574b24aba822911a97d8b663534dbac0dcaec0d38bfaefb7c3a101ba9%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 解放军四川省军区司令员柳森出任中共四川省委常委。 （互联网）
 
@@ -2708,9 +2766,9 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 卓荣泰进一步说，仅因为坚持理念、为自由发声，就必须承受漫长的牢狱之苦，甚至面临健康与生命的威胁，这不仅令人不舍，更是对普世人权价值的严峻挑战。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/41ce9d9c70c5c5e8c5aefeca6808dfef035be4a11c1160718555476e04f8b97b?w=1200&ssl=1&quality=75"></div><p align="center"><em>英美促港府让黎智英保外就医 学者：可能性低</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F41ce9d9c70c5c5e8c5aefeca6808dfef035be4a11c1160718555476e04f8b97b&q=75"></div><p align="center"><em>英美促港府让黎智英保外就医 学者：可能性低</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9bd9a2684e68270b400d7554d0bfbb5a1cdb336b0aec6ca2ec0a6bf36d9a7bd7?w=1200&ssl=1&quality=75"></div><p align="center"><em>【视频】港媒：黎智英入院 医院附近有警车</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9bd9a2684e68270b400d7554d0bfbb5a1cdb336b0aec6ca2ec0a6bf36d9a7bd7&q=75"></div><p align="center"><em>【视频】港媒：黎智英入院 医院附近有警车</em></p>
 
 卓荣泰也说，呼吁北京与香港当局正视国际社会的关切，以人道为优先，公开透明地保障黎智英的健康与医疗权益，并立即释放黎智英，让他不再因言论与理念而失去自由。
 
@@ -2746,9 +2804,9 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 他说：“我将接力奋斗，牢记习近平总书记殷殷嘱托，做紧跟核心的坚定‘追随者’、追赶超越的‘排头兵’、造福群众的‘贴心人’、清正廉洁的‘领头人’。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6b2e1965ef24d5ac2a4beb26d6db11a95c2f166b4fe2a924c3d1cbf17139109d?w=1200&ssl=1&quality=75"></div><p align="center"><em>中共陕西省委常委李九红出任西安市委书记</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6b2e1965ef24d5ac2a4beb26d6db11a95c2f166b4fe2a924c3d1cbf17139109d&q=75"></div><p align="center"><em>中共陕西省委常委李九红出任西安市委书记</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/337ecea6bf543b39151b30c37fe5336cc332e611d82f6554be26edc94a29137b?w=1200&ssl=1&quality=75"></div><p align="center"><em>陕西省副省长李九红任省委常委</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F337ecea6bf543b39151b30c37fe5336cc332e611d82f6554be26edc94a29137b&q=75"></div><p align="center"><em>陕西省副省长李九红任省委常委</em></p>
 
 赵一德在会上指出，此次人事调整是中共中央从陕西和西安改革发展需要出发，经过慎重研究、通盘考虑作出的决定。
 
@@ -2872,37 +2930,29 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 
 ---
-### 中共高官接连被指私阅政治问题书籍 媒体人：或涉妄议中央
+### 日本拟五年内投入2350亿美元 推动经济增长
 
-*2026-12-24 14:13｜联合早报*
+*2026-12-24 17:44｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc29cfb24607e532fce916ea61b349e424d7c488cd3575fa1b3db4d69d38a7603%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>曾搭档主政湖南长沙近三年的重庆市原市长胡衡华（左）和中共浙江省委原书记易炼红，本周被官宣“双开”。两人均被指“私自阅看有严重政治问题的书籍”。 （互联网）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F184ec7485537aad8d5eaad69e105941b0b63e8c9de773441618adcc98293665d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>日本高市早苗政府打算通过向人工智能、半导体以及对于经济安全至关重要的领域引导投资，促进经济增长。 （路透社）</em></p>
 
-（北京综合讯）中共浙江省委原书记易炼红和重庆市原市长胡衡华本周先后被通报“私自阅看有严重政治问题的书籍”。中国媒体人梳理发现，今年来至少有11名中共官员被通报存在类似问题。
+日本高市早苗政府计划从2027年4月起，五年内投入约2350亿美元（约3054亿新元），以此推动经济增长。
 
-中共中央纪委国家监委星期一（12月21日）和星期三（23日）先后公布易炼红和胡衡华被开除党籍和公职（双开）的消息。两份通报均提及，二人“私自阅看有严重政治问题的书籍”，但未披露具体书目。
+路透社报道，根据高市早苗核心增长战略的1万亿美元公私合作投资计划，政府预计在截至2032年3月的五个财年内，公共和私人投资总额将达到约9900亿美元；这个数额占日本政府所设截至2040财年投资目标的40%。
 
-易炼红和胡衡华曾搭档主政湖南长沙近三年，今年2月和3月相继落马。
+根据星期四（12月24日）提交给政府专家组的五年期计划，政府支出预计约为2350亿美元。这只涵盖目前可预测的政府支出部分，未来预算中还会追加更多资金。
 
-曾任《南方周末》高级记者的中国媒体人褚朝新星期三在微信公众号发文说，他以“有严重政治问题的书籍”为关键词检索中纪委官网，发现今年以来被通报存在类似问题的官员，还包括中共重庆市委原常委罗蔺、中国华能原总会计师王益华等人。
+高市政府打算通过向人工智能（AI）、半导体以及对于经济安全至关重要的领域引导投资，促进经济增长，但此前一直未公布这项长期计划中公私投资的具体构成。
 
-不过，褚朝新翻查中纪委官网及中纪委出版的相关书籍，均未找到对这类书籍的明确界定。
+为提供可预期的多年期资金支持，政府计划设立一个“特别账户”，在五年内筹集约20万亿日元（约1605亿新元）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc3d45b57c8d98876ca3feceb130aa0b99d06ff0d1e69829361555c764a8a2191&q=75"></div><p align="center"><em>胡衡华被双开：搞家族式腐败 私阅严重政治问题书籍</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F72f35a2cd6d03b9d6fcc71372cca1be96ba32cd2f01ebcd9b05109d12daa58c3&q=75"></div><p align="center"><em>环时社评：中日关系不存在政经分离 日商界应向政府施压</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8cdc6842eb8347bbd32a0000b751bd32459b6462cffb622bef3b5a2e8b424e4c&q=75"></div><p align="center"><em>易炼红被双开：贪婪无度肆意敛财 私阅严重政治问题书籍</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb929a78bf19658b0f434701bff57029048b9335258d1f1a30c889030136c5e15&q=75"></div><p align="center"><em>日央行加息后日元维持涨势 年内加息次数创1989年来新高</em></p>
 
-中共2023年底修订《中国共产党纪律处分条例》时，将原本针对制作、贩卖、传播相关出版物的处分规定，延伸至党员私自阅看、浏览和收听相关资料的行为，情节严重者最高可被撤销党内职务。
+这个账户的部分资金将通过发行“过渡债券”（bridge bonds）筹集；日本央行出售交易所交易基金（ETF）所获收益，也将成为偿还资金的重要来源。
 
-褚朝新据条例第50至52条推断，所谓“有严重政治问题”的内容，可能包括坚持资产阶级自由化立场、反对或违背四项基本原则，以及反对、违背或歪曲中共改革开放决策。
-
-涉及“妄议党中央大政方针，破坏党的集中统一”，丑化中共和国家形象，诋毁、诬蔑中共和国家领导人及英雄模范，或歪曲中共党史、中华人民共和国历史和解放军历史的书籍，也可能被纳入这一范畴。
-
-中国共产党新闻网2024年刊登的党纪学习教育问答，特别阐释“阅看”和“浏览”的区别。前者指仔细阅读，包含观察、思考和记忆的过程；后者则指快速阅读，大致了解内容。将两者并列，是为了涵盖各种阅读情形。
-
-至于纪检部门如何掌握官员私下的阅读情况，褚朝新分析，调查人员可能在搜查官员住所、办公室或随身物品时查获相关书籍，也可能通过官员的秘书、司机等身边工作人员检举揭发而得知。
-
-標籤：中国政坛人事、政治、中国反腐、中共反腐、中国政治、中共
+標籤：日本、日本经济、高市早苗
 
 
 ---
@@ -2938,7 +2988,7 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 *2026-12-24 16:33｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3bd388115ff2b129f0fdd6e2d45750de199f9ef4c7048dec6c93fbe54396938a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>俄罗斯12月23日对乌克兰首都基辅的能源设施实施空袭，导致当地部分区域断电。当晚，基辅独立广场区域灯光黯淡。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3bd388115ff2b129f0fdd6e2d45750de199f9ef4c7048dec6c93fbe54396938a?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯12月23日对乌克兰首都基辅的能源设施实施空袭，导致当地部分区域断电。当晚，基辅独立广场区域灯光黯淡。 （法新社）</em></p>
 
 俄罗斯与乌克兰在圣诞节临时停火48小时，乌克兰希望能延长停火时间，直到明年1月8日。
 
@@ -2954,7 +3004,7 @@ We are grateful for this step. A ceasefire matters to many people and saves live
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F36ea7e3d0f1fcdfa5eafb9d4d800c5503ea483207ed5e426d882d726b33ca787&q=75"></div><p align="center"><em>俄乌开启首轮48小时停火</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F44617e71a692621ab8cfac67c5e0bbfd11ad6385ad46bc154921ba6c2afec155&q=75"></div><p align="center"><em>俄节日停火前猛攻乌军工和能源设施</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/44617e71a692621ab8cfac67c5e0bbfd11ad6385ad46bc154921ba6c2afec155?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄节日停火前猛攻乌军工和能源设施</em></p>
 
 特朗普在社媒文章中将此次节日停火归功于自己，并称这是近五年战争期间，俄乌首次为圣诞节实施临时停火。
 
@@ -2966,7 +3016,7 @@ We are grateful for this step. A ceasefire matters to many people and saves live
 
 *2026-12-24 16:02｜蔡添成*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc13f2ea242e570c9bc515a82f743f0d1a29f44f7e2cb7b268310ef392d86f52d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国政府多年来一直担心稀土供应过度依赖中国，但目前可替代中国的供应来源仍十分有限。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c13f2ea242e570c9bc515a82f743f0d1a29f44f7e2cb7b268310ef392d86f52d?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国政府多年来一直担心稀土供应过度依赖中国，但目前可替代中国的供应来源仍十分有限。 （路透社档案照片）</em></p>
 
 （华盛顿综合电） 美国 国会通过收紧 对华先进晶片出口管制的法案 后，美国制造商担心中国可能切断稀土供应，正加紧寻找替代来源，确保生产半导体、智能手机、导弹和电动汽车所需的关键矿产供应不受影响。
 
@@ -2978,9 +3028,9 @@ We are grateful for this step. A ceasefire matters to many people and saves live
 
 她透露，一些航空航天公司已面临稀土元素钇（yttrium）短缺的问题，开始限量分配这种材料。钇用于制造发动机隔热涂层，防止部件在高温下熔化。中国出口量若无法恢复到以往水平，这些公司可能被迫暂停生产部分产品。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff2dce04384f0de412d9a823a00c5628fa810e1ad3d74955b36ad96bb74b851b9&q=75"></div><p align="center"><em>中国证实中美贸易休战延至明年7月 晶片管制争端未解</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f2dce04384f0de412d9a823a00c5628fa810e1ad3d74955b36ad96bb74b851b9?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国证实中美贸易休战延至明年7月 晶片管制争端未解</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3e3a56440371d9154a35fab3d8e644e1d44017a71e1db81c5e60e102d6a11c14&q=75"></div><p align="center"><em>中国11月对美稀土磁体出口量升至2025年初以来新高</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3e3a56440371d9154a35fab3d8e644e1d44017a71e1db81c5e60e102d6a11c14?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国11月对美稀土磁体出口量升至2025年初以来新高</em></p>
 
 “业者目前正在动用备用库存。中国若有意让事态升级，局面可能会变得相当棘手。”
 
@@ -3016,9 +3066,9 @@ We are grateful for this step. A ceasefire matters to many people and saves live
 
 不过，由于韩鹤子似乎已偿还自己挪用的所有教会资金，统一教会也不希望她受惩罚，且她年事已高、无犯罪记录，法院也将这些因素纳入量刑考量。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2f4bc6519a96ebea5d461fcb9567bab20c16c6c4b37243673c710972a4ae7ac1&q=75"></div><p align="center"><em>韩国前第一夫人金建希贪腐案终审获刑四年</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2f4bc6519a96ebea5d461fcb9567bab20c16c6c4b37243673c710972a4ae7ac1?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国前第一夫人金建希贪腐案终审获刑四年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3261a8ee1e69fef8879d3573565fc470ab10265b776b341908b62e16f30e4750&q=75"></div><p align="center"><em>涉向尹锡悦阵营献金 韩统一教会总裁一审获刑两年</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3261a8ee1e69fef8879d3573565fc470ab10265b776b341908b62e16f30e4750?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉向尹锡悦阵营献金 韩统一教会总裁一审获刑两年</em></p>
 
 韩鹤子涉嫌于2022年向金建希转交奢侈礼品（含名牌手袋及钻石项链），意图讨好金建希丈夫尹锡悦，后者同年当选总统。
 
@@ -3032,7 +3082,7 @@ We are grateful for this step. A ceasefire matters to many people and saves live
 
 *2026-12-24 15:59｜符祝慧*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2d8ac82fafecf953900847eeec9c39c106a0e62fe2f5a63b69f816d2c9018cd2%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>为庆祝新日建交60周年，新加坡商会11月30日在东京希尔顿酒店主办题为“共织未来”的“SJ60慈善晚宴”。新加坡前副总理王瑞杰（左三）、日本前外长河野太郎（左四）以及我国驻日本大使王永泉（右二）受邀出席。左二为新加坡商会会长丁国栋。 （新加坡商会提供）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2d8ac82fafecf953900847eeec9c39c106a0e62fe2f5a63b69f816d2c9018cd2?w=1200&ssl=1&quality=75"></div><p align="center"><em>为庆祝新日建交60周年，新加坡商会11月30日在东京希尔顿酒店主办题为“共织未来”的“SJ60慈善晚宴”。新加坡前副总理王瑞杰（左三）、日本前外长河野太郎（左四）以及我国驻日本大使王永泉（右二）受邀出席。左二为新加坡商会会长丁国栋。 （新加坡商会提供）</em></p>
 
 新加坡和日本的双边关系在今年建交60周年 之际，提升为“战略伙伴关系”。在此背景下，在日本成立满一周年的新加坡商会SingCham Japan崭露头角，致力将两国日益紧密的关系转化为切实可行的机遇。这一年来，商会汇集了约80家新日企业会员，当中不乏创业人士。
 
@@ -3044,9 +3094,9 @@ We are grateful for this step. A ceasefire matters to many people and saves live
 
 回溯在日本的历程，丁国栋说：“公司派我到日本，要我以打造初创企业的方式带领团队。初期，我一句日语都不会说，参加社交活动时遇到的最大问题就是语言障碍，这也促使我萌生了在日本建立商业社交平台的想法。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbcbee8763cfad8d1a7df4b815b94c691e9f765714068edbd4d097ba217193f83&q=75"></div><p align="center"><em>卡峇雅与和服展演 庆新日建交60周年</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bcbee8763cfad8d1a7df4b815b94c691e9f765714068edbd4d097ba217193f83?w=1200&ssl=1&quality=75"></div><p align="center"><em>卡峇雅与和服展演 庆新日建交60周年</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F721a500eb9e587e6a35dae25d85239121a3c4e458ae85bf1eb6531e4a9bfcda3&q=75"></div><p align="center"><em>新日深化防务合作 海军联合演习将定期举行</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/721a500eb9e587e6a35dae25d85239121a3c4e458ae85bf1eb6531e4a9bfcda3?w=1200&ssl=1&quality=75"></div><p align="center"><em>新日深化防务合作 海军联合演习将定期举行</em></p>
 
 他相信，商会的活动将帮助新加坡会员跨越语言障碍，与日本企业顺畅沟通；而企业间的人脉拓展，也能架起连接新日商业生态系统的桥梁。
 
@@ -3072,7 +3122,7 @@ We are grateful for this step. A ceasefire matters to many people and saves live
 
 美国各地星期三（12月23日）遭冬季风暴侵袭，大雪、暴雨与狂风扰乱了数百万人的假日出行计划，恶劣的天气状况预计将持续至圣诞节。气象专家预计，这场风暴将给明尼苏达州和威斯康星州部分地区带来高达46厘米的降雪。图为明尼苏达州圣保罗市星期三大雪纷飞，行人穿着厚重的冬衣，等候过马路。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F67a96752256f09a6340ded4d43746947dd255521812080bc09b0cb9ee15a0c59%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/67a96752256f09a6340ded4d43746947dd255521812080bc09b0cb9ee15a0c59?w=1200&ssl=1&quality=75"></div>
 
 各地星期三（12月23日）遭冬季风暴侵袭，大雪、暴雨与狂风扰乱了数百万人的假日出行计划，恶劣的天气状况预计将持续至圣诞节。气象专家预计，这场风暴将给明尼苏达州和威斯康星州部分地区带来高达46厘米的降雪。图为明尼苏达州圣保罗市星期三大雪纷飞，行人穿着厚重的冬衣，等候过马路。
 
@@ -3088,7 +3138,7 @@ We are grateful for this step. A ceasefire matters to many people and saves live
 
 *2026-12-24 15:50｜冯嘉年*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F346f45060c0af4e2b17af07d0929ddd439fb44e9125ffb4245e74d09828408d8%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中港台交易所监管文件显示，中国企业过去三年至少买进总值5亿美元未经许可不得对华销售的英伟达晶片，涉及的晶片从较早的A100到从未获美国政府批准对华出口的Blackwell Ultra B300不等。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/346f45060c0af4e2b17af07d0929ddd439fb44e9125ffb4245e74d09828408d8?w=1200&ssl=1&quality=75"></div><p align="center"><em>中港台交易所监管文件显示，中国企业过去三年至少买进总值5亿美元未经许可不得对华销售的英伟达晶片，涉及的晶片从较早的A100到从未获美国政府批准对华出口的Blackwell Ultra B300不等。 （路透社）</em></p>
 
 （洛杉矶讯）美国哥伦比亚广播公司新闻审阅中港台证券交易所的大量监管文件发现，中国企业过去三年至少买进5亿美元（约6亿5000万新元）未经许可不得对华销售的英伟达晶片，当中许多交易的受益方是有中国政府背景的企业，一些还与中国军方有关联。
 
@@ -3220,7 +3270,7 @@ We are grateful for this step. A ceasefire matters to many people and saves live
 
 *2026-12-24 12:49｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e0c03366632698382900acf0a7a5e39f15d2684f53933ca85d000a92e5db9c9f?w=1200&ssl=1&quality=75"></div><p align="center"><em>秘鲁普诺地区圣加万星期三发生致命泥石流，图为救援人员与志愿者清理瓦砾。厄尔尼诺相关降雨引发的这场灾害已致54死、60人失踪。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe0c03366632698382900acf0a7a5e39f15d2684f53933ca85d000a92e5db9c9f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>秘鲁普诺地区圣加万星期三发生致命泥石流，图为救援人员与志愿者清理瓦砾。厄尔尼诺相关降雨引发的这场灾害已致54死、60人失踪。 （法新社）</em></p>
 
 受异常强劲的 厄尔尼诺现象 影响，南美多国近期遭遇暴雨、洪灾与山体滑坡重创。世界气象组织周二发布报告警告，2027年前三个月南美东部降雨量或高于正常水平，饱和土壤与暴涨河道恐进一步推高洪灾风险。
 
@@ -3235,29 +3285,3 @@ We are grateful for this step. A ceasefire matters to many people and saves live
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F387aaecd376eccf072d702de1763c374e94bfb67e262e8daeef9e8ca5506e8e1&q=75"></div><p align="center"><em>有记录以来最强厄尔尼诺料明年1月达峰</em></p>
 
 標籤：厄尔尼诺现象、南美洲
-
-
----
-### 网攻威胁升温 欧洲再促民众留现钞
-
-*2026-12-24 11:54｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0b1626ad46f1fb9123965b2a0cd08a3860050141041cd1bbda05e53c07a1ebe1?w=1200&ssl=1&quality=75"></div><p align="center"><em>欧洲监管机构呼吁民众在家中留存适量现钞，以备断电、断网或网攻等不时之需。 （路透社档案照片）</em></p>
-
-银行卡、移动支付与加密货币的普及，让现金在日常生活中的地位多年来持续下滑。不过，在断电、断网与 网攻风险 交织下，欧洲监管机构近来再度呼吁民众在家中保留适量现钞，以备不时之需。
-
-欧洲中央银行一直在推进数字欧元以顺应时代，但该行监管委员会成员托米宁（Anneli Tuominen）星期一（12月21日）接受德国《商报》访问时指出，除通信或电力基础设施故障外，足以瘫痪银行电脑系统的网攻，也是民众留存现钞的重要理由。
-
-欧洲央行去年也发布报告，促请欧盟公民防范刷卡网络中断。
-
-托米宁说，银行遇袭时民众不必担心资金凭空消失，但必须做好面对延误与服务中断的准备。在危机应对方面，欧盟委员会建议欧洲家庭具备在外部救援抵达前自给自足72小时的能力，并备妥应急包与现钞。
-
-据欧洲央行引述，奥地利、荷兰和芬兰当局建议每人保留约70至100欧元（约97至139新元），或足以应付三天基本开销的金额。英国首相伯纳姆近期受访时也认为，民众可备数十至数百英镑。
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4daf3a7c2af1c005f5646fefaae093cbb5c310cc9b58aaf98dbb33ac7b261b55?w=1200&ssl=1&quality=75"></div><p align="center"><em>AI加速网攻 微软促让网安人员以低成本优先用AI工具</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a4ee87c1809ea6ef1c4cd8d36a5c185528961ff80ddee8484c110ae4c1bae4f2?w=1200&ssl=1&quality=75"></div><p align="center"><em>西班牙国营铁路公司遭网攻 客户个资外泄</em></p>
-
-不过，欧盟各国现金使用习惯悬殊，欧洲央行上月数据显示，荷兰仅18%的交易使用现金，斯洛文尼亚却高达58%。
-
-標籤：欧洲、网络攻击、黑客、欧洲央行

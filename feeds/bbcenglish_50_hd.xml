@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-24T22:41:12+00:00</updated>
+  <updated>2026-12-24T23:14:29+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -42,13 +42,13 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6n88g99jy72o</id>
-    <title>Christmas Eve storms bring flight chaos and flood warnings to US</title>
-    <updated>2026-12-24T21:22:33+00:00</updated>
+    <title>Christmas Eve storm bring flight chaos and flood warnings to US</title>
+    <updated>2026-12-24T23:14:29+00:00</updated>
     <content type="html"><![CDATA[<p>Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c6n88g99jy72o"/>
     <summary>Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.</summary>
-    <published>2026-12-24T21:22:33+00:00</published>
+    <published>2026-12-24T23:14:29+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6999rjzyrnlo</id>
@@ -91,6 +91,16 @@
     <published>2026-12-24T17:33:06+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo</id>
+    <title>Musicians' emotional tribute to Glen Hansard at Christmas Eve busk</title>
+    <updated>2026-12-24T21:31:04+00:00</updated>
+    <content type="html"><![CDATA[<p>The Irish singer and actor, who died in a crash in July, organised a charity fundraiser every year.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo"/>
+    <summary>The Irish singer and actor, who died in a crash in July, organised a charity fundraiser every year.</summary>
+    <published>2026-12-24T21:31:04+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o</id>
     <title>Flu cases in hospital ease ahead of Christmas but numbers remain high</title>
     <updated>2026-12-24T12:08:05+00:00</updated>
@@ -111,24 +121,14 @@
     <published>2026-12-24T15:31:12+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cq5yy013x02jo</id>
-    <title>Sharon Osbourne donation feeds hundreds at Christmas meal</title>
-    <updated>2026-12-24T17:40:07+00:00</updated>
-    <content type="html"><![CDATA[<p>More than 300 people have been served a free Christmas eve meal at Birmingham's New Street Station.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cq5yy013x02jo"/>
-    <summary>More than 300 people have been served a free Christmas eve meal at Birmingham's New Street Station.</summary>
-    <published>2026-12-24T17:40:07+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o</id>
-    <title>Where's Santa? Follow his sleigh with US military's annual tracker</title>
-    <updated>2026-12-24T18:08:52+00:00</updated>
-    <content type="html"><![CDATA[<p>The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.
+    <title>Where's Santa? Trump answers kids' calls to Norad tracker</title>
+    <updated>2026-12-24T22:55:49+00:00</updated>
+    <content type="html"><![CDATA[<p>The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o"/>
-    <summary>The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.</summary>
-    <published>2026-12-24T18:08:52+00:00</published>
+    <summary>The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.</summary>
+    <published>2026-12-24T22:55:49+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c3177gj5471ro</id>
@@ -181,6 +181,16 @@
     <published>2026-12-24T02:24:17+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/cq5yy013x02jo</id>
+    <title>Sharon Osbourne donation feeds hundreds at Christmas meal</title>
+    <updated>2026-12-24T17:40:07+00:00</updated>
+    <content type="html"><![CDATA[<p>More than 300 people have been served a free Christmas eve meal at Birmingham's New Street Station.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cq5yy013x02jo"/>
+    <summary>More than 300 people have been served a free Christmas eve meal at Birmingham's New Street Station.</summary>
+    <published>2026-12-24T17:40:07+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c39wwrknqlg8o</id>
     <title>Drone restrictions introduced at over 150 UK defence sites</title>
     <updated>2026-12-24T09:11:03+00:00</updated>
@@ -231,16 +241,6 @@
     <published>2026-12-24T15:28:06+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6200j57zdqxo</id>
-    <title>One in four senior bishop posts vacant at Christmas</title>
-    <updated>2026-12-24T06:00:04+00:00</updated>
-    <content type="html"><![CDATA[<p>The Church is facing accusations that the appointment system is gridlocked by political differences.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6200j57zdqxo"/>
-    <summary>The Church is facing accusations that the appointment system is gridlocked by political differences.</summary>
-    <published>2026-12-24T06:00:04+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c32l4j47275eo</id>
     <title>Download now</title>
     <updated>2025-04-30T14:04:28+00:00</updated>
@@ -261,6 +261,16 @@
     <published>2026-12-21T22:01:00+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo</id>
+    <title>Who will be football's winners and losers in 2027? BBC Sport predictions</title>
+    <updated>2026-12-24T23:02:45+00:00</updated>
+    <content type="html"><![CDATA[<p>BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo"/>
+    <summary>BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.</summary>
+    <published>2026-12-24T23:02:45+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/sport/boxing/articles/cmdxxvdy1l2vo</id>
     <title>Briton Cameron outpoints Mayer in enthralling title rematch</title>
     <updated>2026-12-24T22:41:12+00:00</updated>
@@ -271,14 +281,14 @@
     <published>2026-12-24T22:41:12+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o</id>
-    <title>'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal</title>
-    <updated>2026-12-24T16:25:39+00:00</updated>
-    <content type="html"><![CDATA[<p>Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to £10m on 1 January.
+    <id>https://www.bbc.co.uk/sport/tennis/articles/cqj66kwld70do</id>
+    <title>Draper won't make injury comeback in Australia</title>
+    <updated>2026-12-24T18:41:07+00:00</updated>
+    <content type="html"><![CDATA[<p>Jack Draper decides against making a January comeback from injury at Australian Open.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o"/>
-    <summary>Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to £10m on 1 January.</summary>
-    <published>2026-12-24T16:25:39+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/tennis/articles/cqj66kwld70do"/>
+    <summary>Jack Draper decides against making a January comeback from injury at Australian Open.</summary>
+    <published>2026-12-24T18:41:07+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/c674480gm220o</id>
@@ -309,15 +319,5 @@
     <link href="https://www.bbc.co.uk/sport/cricket/articles/ck0eenxq137jo"/>
     <summary>Asa Tribe misses England training on Thursday and is a doubt to play in the second Test against South Africa, beginning on Boxing Day.</summary>
     <published>2026-12-24T13:26:21+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/tennis/articles/cqj66kwld70do</id>
-    <title>Draper won't make injury comeback in Australia</title>
-    <updated>2026-12-24T18:41:07+00:00</updated>
-    <content type="html"><![CDATA[<p>Jack Draper decides against making a January comeback from injury at Australian Open.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/tennis/articles/cqj66kwld70do"/>
-    <summary>Jack Draper decides against making a January comeback from injury at Australian Open.</summary>
-    <published>2026-12-24T18:41:07+00:00</published>
   </entry>
 </feed>

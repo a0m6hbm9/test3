@@ -1,4 +1,24 @@
-### What the weather looks like for Christmas across Australia
+### Cummins and Hazlewood return for Boxing Day Test
+
+*2026-12-24 23:13*
+
+Captain Pat Cummins and fellow star quick Josh Hazlewood will return for the Boxing Day Test as Australia attempt to avoid a historic series defeat to New Zealand.
+
+標籤：Cricket、Sport
+
+
+---
+### Australian survivor of Pakistan terror attack forced to hide in bathroom for hours
+
+*2026-12-24 23:08*
+
+Declan McConchie wants the Australian government to formally declare the Reko Diq incident a terrorist attack so he and other Australians involved can access funds to help them move on.
+
+標籤：Terrorist Attacks、Terrorism
+
+
+---
+### Will the rain hold off for Christmas lunch?
 
 *2026-12-24 22:30*
 
@@ -188,7 +208,7 @@ Cyanergy, which was put into administration in March, has been referred to autho
 
 
 ---
-### Calls to expand use of air traffic control simulator to fix shortages
+### Delays, cancellations and near-misses highlight pressures on air traffic controllers
 
 *2026-12-24 18:30｜Harry Frost*
 
@@ -225,23 +245,3 @@ A 35-year-old man has died after being caught in difficult weather while kayakin
 At least 27 people have been killed and more than 20 wounded after a suicide bomber launched an attack on mourners at a funeral in Pakistan.
 
 標籤：Terrorist Attacks、Unrest, Conflict and War、Terrorist Bombings
-
-
----
-### Job provider MatchWorks hit by cyber attack affecting 25,000 clients
-
-*2026-12-24 08:27｜Kate Ashton*
-
-Employment services provider MatchWorks is the latest organisation to be caught in a data breach, with some information suggesting unauthorised access to client Centrelink payment and health information.
-
-標籤：Data Privacy
-
-
----
-### Supré reveals 32,000 credit card details may have been stolen by hackers
-
-*2026-12-24 08:12｜Ange Lavoipierre*
-
-Hackers have been stealing the credit card details from online shoppers making purchases on the website of Australian fashion brand Supré for more than six weeks, the ABC can reveal.
-
-標籤：Cyber Crime、Cyber Security、Technology、Business, Economics and Finance、Retail Industry

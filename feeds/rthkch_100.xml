@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2026-12-25T06:16:00+08:00</updated>
+  <updated>2026-12-25T06:32:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,9 +11,79 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882788-20261225.htm</id>
+    <title>港股ADR與本港收市比較個別發展</title>
+    <updated>2026-12-25T06:32:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882788_1_20261225062725.jpg&q=75"/>
+</p>
+<p>港股美國預託證券與本港收市比較個別發展。（法新社資料圖片）
+</p>
+<p>港股美國預託證券（ADR）與本港收市比較個別發展。 金融股方面，滙控ADR較本港收市跌約0.4%，友邦則升約0.5%。 至於科技股，小米ADR較本港收市跌約0.6%，美團升逾0.1%。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882788-20261225.htm"/>
+    <summary>港股美國預託證券（ADR）與本港收市比較個別發展。 金融股方面，滙控ADR較本港收市跌約0.4%，友邦則升約0.5%。 至於科技股，小米ADR較本港收市跌約0.6%，美團升逾0.1%。 編輯：張詩民</summary>
+    <published>2026-12-25T06:32:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882787-20261225.htm</id>
+    <title>國際油價收市個別發展</title>
+    <updated>2026-12-25T06:32:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882787_1_20261225062208.jpg&q=75"/>
+</p>
+<p>倫敦布蘭特期油收市升近0.2%，紐約期油跌0.4%。（法新社資料圖片）
+</p>
+<p>國際油價收市個別發展。 倫敦布蘭特期油收市報每桶90.8美元，升15美仙，升幅近0.2%。 紐約期油報每桶80.93美元，跌36美仙，跌幅0.4%。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882787-20261225.htm"/>
+    <summary>國際油價收市個別發展。 倫敦布蘭特期油收市報每桶90.8美元，升15美仙，升幅近0.2%。 紐約期油報每桶80.93美元，跌36美仙，跌幅0.4%。 編輯：張詩民</summary>
+    <published>2026-12-25T06:32:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882786-20261225.htm</id>
+    <title>美元回軟帶動金價向上</title>
+    <updated>2026-12-25T06:31:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882786_1_20261225061817.jpg&q=75"/>
+</p>
+<p>現貨金一度升逾1%，較早時報3636.52美元，升幅近0.4%。（法新社資料圖片）
+</p>
+<p>金價上升，受美元走弱帶動。 現貨金在每盎司3600美元以上徘徊，一度升至3662美元水平，升幅逾1%，較早時報3636.52美元，升幅近0.4%。 紐約2月期金收市報3646.7美元，升幅近0.8%。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882786-20261225.htm"/>
+    <summary>金價上升，受美元走弱帶動。 現貨金在每盎司3600美元以上徘徊，一度升至3662美元水平，升幅逾1%，較早時報3636.52美元，升幅近0.4%。 紐約2月期金收市報3646.7美元，升幅近0.8%。 編輯：張詩民</summary>
+    <published>2026-12-25T06:31:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882784-20261225.htm</id>
+    <title>美元指數偏軟　債息大致持平</title>
+    <updated>2026-12-25T06:30:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882784_1_20261225060851.jpg&q=50"/>
+</p>
+<p>美元指數偏軟，一度失守106水平，在紐約尾市報106.11，跌幅逾0.2%。（港台圖片）
+</p>
+<p>節假日期間交投清淡，美元指數偏軟，一度失守106水平，在紐約尾市報106.11，跌幅逾0.2%。 歐元兌美元升近0.3%，較早時報1.0702美元。英鎊兌美元升0.3%，報1.2788美元。美元兌日圓靠穩，報161.92日圓。 債息大致持平，指標10年期國債孳息率在5.02厘以上。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882784-20261225.htm"/>
+    <summary>節假日期間交投清淡，美元指數偏軟，一度失守106水平，在紐約尾市報106.11，跌幅逾0.2%。 歐元兌美元升近0.3%，較早時報1.0702美元。英鎊兌美元升0.3%，報1.2788美元。美元兌日圓靠穩，報161.92日圓。 債息大致持平...</summary>
+    <published>2026-12-25T06:30:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882783-20261225.htm</id>
+    <title>英法股市連升6日　本周累升逾2%</title>
+    <updated>2026-12-25T06:30:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882783_1_20261225054411.jpg&q=75"/>
+</p>
+<p>英法股市連升6日，本周累升逾2%。（法新社資料圖片）
+</p>
+<p>英國和法國股市在聖誕節前夕都提早收市，兩者都連升6個交易日。德國股市假期休市。 英國富時100指數收市報10938點，升30點，升幅近0.3%。 法國CAC指數報8382點，升26點，升幅0.3%。 英法德股市將於聖誕節休市，本星期英股升近2.4%，法股升近2.8%，德股升3.3%。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882783-20261225.htm"/>
+    <summary>英國和法國股市在聖誕節前夕都提早收市，兩者都連升6個交易日。德國股市假期休市。 英國富時100指數收市報10938點，升30點，升幅近0.3%。 法國CAC指數報8382點，升26點，升幅0.3%。 英法德股市將於聖誕節休市，本星期英股升近...</summary>
+    <published>2026-12-25T06:30:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882785-20261225.htm</id>
     <title>天文台料氣溫將降至晚上市區最低約14度　新界部分地區寒冷</title>
-    <updated>2026-12-25T06:16:00+08:00</updated>
+    <updated>2026-12-24T22:16:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882785_1_20261225061643.jpg&q=75"/>
 </p>
 <p>天文台表示，一道冷鋒正橫過廣東沿岸，受隨後的強烈冬季季候風影響，本港北風增強，今日氣溫由初時的大約20度，逐步下降至晚上市區最低約14度，新界部分地區寒冷。 天文台預測，周末天氣轉冷，星期日市區最低氣溫9度左右，新界及高地嚴寒。星期一早上輻射冷卻較明顯，天氣仍然寒冷，提醒市民注意保暖，並關顧長者及慢性病患者。 天文台說，由於風勢頗大，空曠地方、特別是高地的風寒效應明顯，星期六稍後至星期日，高地氣溫更有機會接近冰點，市民尤其是計劃進行戶外活動的人士應留意天氣變化，做足禦寒準備。
@@ -1310,75 +1380,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1882658-20261224.htm"/>
     <summary>美元和美債息上升，數據顯示美國11月通脹仍處於高位，第3季經濟強勁增長，市場預期聯儲局明年將繼續加息。 美元指數在紐約尾市升逾0.2%，報106.32。歐元兌美元跌0.2%，較早時報1.0676美元。英鎊兌美元跌0.3%，報1.275美元。...</summary>
     <published>2026-12-24T06:40:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882657-20261224.htm</id>
-    <title>道指高收325點　納指升逾1%　Nvidia反彈逾4%</title>
-    <updated>2026-12-24T07:34:59.033591+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882657_1_20261224055309.jpg&q=75"/>
-</p>
-<p>道瓊斯指數重上5萬點以上，收市報50106點，升325點，升幅近0.7%。（法新社資料圖片）
-</p>
-<p>美股3大指數均在接近全日高位收市。美國上月核心個人消費開支（PCE）物價指數，按月及按年分別上升0.2%及3.4%，符合市場預期，市場維持加息預期。 道瓊斯指數重上5萬點以上，收市報50106點，升325點，升幅近0.7%。納斯達克指數報25028點，升282點，升幅1.1%。標準普爾500指數報7378點，升60點，升幅0.8%。 Nvidia反彈逾4%，是升幅最大的道指成份股。Anthropic亦反彈近11%。其餘大型科技股變動不大。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882657-20261224.htm"/>
-    <summary>美股3大指數均在接近全日高位收市。美國上月核心個人消費開支（PCE）物價指數，按月及按年分別上升0.2%及3.4%，符合市場預期，市場維持加息預期。 道瓊斯指數重上5萬點以上，收市報50106點，升325點，升幅近0.7%。納斯達克指數報2...</summary>
-    <published>2026-12-24T06:34:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882655-20261224.htm</id>
-    <title>金價於1個月低位附近徘徊　通脹數據未改市場對加息預期</title>
-    <updated>2026-12-24T07:34:59.033591+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882655_1_20261224053725.jpg&q=75"/>
-</p>
-<p>現貨金在每盎司3600美元水平上落，較早時報3619.68美元，升幅逾0.6%。（法新社資料圖片）
-</p>
-<p>金價上升，但仍徘徊於1個月低位附近，最新美國通脹數據公布後，市場對聯儲局加息預期未變。 現貨金在每盎司3600美元水平上落，較早時報3619.68美元，升幅逾0.6%。 紐約2月期金收市報每盎司3618.6美元，升幅0.3%。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882655-20261224.htm"/>
-    <summary>金價上升，但仍徘徊於1個月低位附近，最新美國通脹數據公布後，市場對聯儲局加息預期未變。 現貨金在每盎司3600美元水平上落，較早時報3619.68美元，升幅逾0.6%。 紐約2月期金收市報每盎司3618.6美元，升幅0.3%。 編輯：張詩民</summary>
-    <published>2026-12-24T06:33:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882654-20261224.htm</id>
-    <title>油價低收逾3%　特朗普指暫未計劃對伊朗採取軍事行動</title>
-    <updated>2026-12-24T07:34:59.033591+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882654_1_20261224052550.jpg&q=75"/>
-</p>
-<p>倫敦布蘭特期油收市跌近3.5%，紐約期油跌3.6%。（法新社資料圖片）
-</p>
-<p>國際油價收市跌逾3%，因之前美國總統特朗普表示，目前沒有計劃對伊朗採取軍事行動。 倫敦布蘭特期油收市報每桶90.65美元，跌3.25美元，跌幅近3.5%。 紐約期油報每桶81.29美元，跌3.05美元，跌幅3.6%。 另外，美國原油庫存出乎市場預期增加。美國能源信息署（EIA）數據顯示，上星期美國原油庫存增加82.8萬桶，市場原先預期減少76.4萬桶。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882654-20261224.htm"/>
-    <summary>國際油價收市跌逾3%，因之前美國總統特朗普表示，目前沒有計劃對伊朗採取軍事行動。 倫敦布蘭特期油收市報每桶90.65美元，跌3.25美元，跌幅近3.5%。 紐約期油報每桶81.29美元，跌3.05美元，跌幅3.6%。 另外，美國原油庫存出乎...</summary>
-    <published>2026-12-24T05:26:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882651-20261224.htm</id>
-    <title>歐股高收近1%或以上　連升5日</title>
-    <updated>2026-12-24T07:34:59.033591+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882651_1_20261224051638.jpg&q=75"/>
-</p>
-<p>德國DAX指數一度創5星期高位，收市報26305點，升365點，升幅1.4%。（法新社資料圖片）
-</p>
-<p>歐洲主要股市收市升近1%或以上，連升5個交易日。 德國DAX指數一度創5星期高位，收市報26305點，升365點，升幅1.4%。 法國CAC指數報8355點，升88點，升幅近1.1%。 英國富時100指數報10907點，升105點，升幅近1%。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882651-20261224.htm"/>
-    <summary>歐洲主要股市收市升近1%或以上，連升5個交易日。 德國DAX指數一度創5星期高位，收市報26305點，升365點，升幅1.4%。 法國CAC指數報8355點，升88點，升幅近1.1%。 英國富時100指數報10907點，升105點，升幅近1...</summary>
-    <published>2026-12-24T05:23:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882653-20261224.htm</id>
-    <title>美財長稱美中同意延長釜山協議半年　將推動更多生產活動回流美國</title>
-    <updated>2026-12-24T07:34:59.033591+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882653_1_20261224052613.jpg&q=75"/>
-</p>
-<p>貝森特說美方將繼續與中方合作。（路透社資料圖片）
-</p>
-<p>美國財長貝森特表示，美國與中國已同意將釜山協議延長6個月，至明年7月10日。他說美方將繼續與中方合作，在維護美國國家安全的同時，推動建立能夠讓更多生產活動回流美國的貿易關係。 在北京，商務部上星期表示，中美經貿團隊以兩國元首重要共識為引領，繼續加強溝通，尊重彼此核心利益及重大關切，落實吉隆坡經貿磋商聯合安排進一步延期，為雙方企業提供穩定預期和良好環境。 發言人當時回應關於中美關稅休戰協議是否延長的提問時又說，兩國加強分歧管控、擴大互利合作，找到妥善解決雙方關切的辦法，不斷豐富基於尊重、公平、對等的建設性戰略穩定關係的內涵。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882653-20261224.htm"/>
-    <summary>美國財長貝森特表示，美國與中國已同意將釜山協議延長6個月，至明年7月10日。他說美方將繼續與中方合作，在維護美國國家安全的同時，推動建立能夠讓更多生產活動回流美國的貿易關係。 在北京，商務部上星期表示，中美經貿團隊以兩國元首重要共識為引領，...</summary>
-    <published>2026-12-24T05:23:00+08:00</published>
   </entry>
 </feed>

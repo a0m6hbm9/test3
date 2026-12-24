@@ -108,8 +108,6 @@ Radio Canada International.
 
 *2026-12-24 22:16*
 
-航班追蹤網站FlightAware顯示，周四美國有超過3000架次航班延誤和近500架次取消，尤其是紐約和波士頓的機場。
-
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/hiver-vent-pere-noel-decorations-vents-tempete-meteo.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>一處住宅前，一個充氣圣誕老人被強風吹倒在地。</em></p>
 
 加拿大各地正迎來混亂的圣誕天氣。不同地區將面臨大雨、強風和危險雪暴。 照片：Reuters / Carlos Osorio
@@ -3794,8 +3792,6 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 <div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/drapeaux-chine-canada.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>加拿大及中國旗幟。</em></p>
 
-航班追蹤網站FlightAware顯示，周四美國有超過3000架次航班延誤和近500架次取消，尤其是紐約和波士頓的機場。
-
 
 ---
 ### 梁杰財今天舉殯
@@ -4044,7 +4040,7 @@ PEQ項目曾于2025年11月被叫停，取而代之的是 技術工人甄選項�
 
 上周六，社區領袖、政界人士及大批民眾游行穿過布魯克林大橋（Brooklyn Bridge），呼吁為梁杰財伸張正義，他的部分家屬也參加了游行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fnew-york-jie-cai-manifestation-mamdani-violence.jpg&q=75"></div><p align="center"><em>民眾游行呼吁為梁杰財伸張正義。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/new-york-jie-cai-manifestation-mamdani-violence.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>民眾游行呼吁為梁杰財伸張正義。</em></p>
 
 上周六，大批民眾游行呼吁為梁杰財伸張正義，他的家屬也參加了游行。 照片：Getty Images / Ryan Murphy
 

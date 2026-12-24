@@ -1,3 +1,15 @@
+### Stocks rise on US-China trade truce in light trading
+
+*2026-12-25 06:48*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882777_1_20261225030747.jpg&q=75"></div>
+
+The six-month extension of the US-China trade truce lifted spirits on Wall Street. File photo: Reuters
+
+Global stocks rose on Thursday in thin Christmas Eve trading, buoyed by the extension of the trade truce between the United States and China despite tensions over chip exports. "Investors have been unwrapping a little more good news, with the extension of the US-China trade truce lifting spirits," which could help underpin global growth next year, said Susannah Streeter, chief investment strategist at Wealth Club. Wall Street opened higher and stayed in positive territory throughout a sleepy holiday-shortened session. The Dow led the major indices with a 0.9 percent gain. In Europe, London and Paris closed higher after a half-day of holiday eve trading. Frankfurt was closed. That followed a largely positive day in Asia, where tech-heavy indices in Tokyo and Seoul climbed, along with Hong Kong, while Shanghai dipped. China said on Thursday it will maintain "constructive communication" with the United States, as the world's top two economies stave off an all-out trade war. While a six-month extension to the truce was largely expected, it had been thrown into doubt after US lawmakers passed legislation this week to tighten export controls on chips crucial to artificial intelligence. Beijing and the European Union both hit out at the proposed curbs, which come after a scandal at AI giant Nvidia involving its CEO Jensen Huang. US President Donald Trump told NBC on Thursday that he had misgivings about the bill but would not veto it. Sentiment was also helped by a drop in oil prices, which came after the US president said in a news conference with Israel's new Prime Minister Gadi Eisenkot that he had no "immediate" plans to resume attacks on Iran. Still, strikes in the Middle East continue, with tankers and other transport ships in the region targeted on a regular basis. Analysts have also pointed to seasonal dynamics, with late December historically a strong period for equities. "Markets are well positioned for further upside into year-end, as the tape is likely to be dull amidst minimal hurdles in the next few sessions in light of a lack of economic data and corporate earnings reports," said Jose Torres of Interactive Brokers. In company news, Japanese car giant Nissan Motor soared more than 14 percent after reports it had begun talks with Toyota over cooperation on engines for hybrid vehicles. And Carlsberg India surged more than 20 percent on its market debut in Mumbai, after raising nearly US$400 million in its initial public offering. The S&P 500 rose 0.7 percent, to 7,431, the Dow rose 0.9 percent to 50,539, while the Nasdaq rose 0.6 percent, to 25,187. (AFP)
+
+
+---
 ### Trump says he will not veto chip export control bill
 
 *2026-12-25 06:10*
@@ -599,15 +611,3 @@ The government has proposed amending the law to bring prize games with gambling 
 The Department of Health warned that unregistered pharmaceutical products offer no guarantee of safety, quality or efficacy. Photo courtesy of Information Services Department
 
 Health officials have seized a range of suspected unregistered pharmaceutical products from a pharmacy in Tuen Mun after carrying out a surprise inspection on Tuesday. The haul included 28 vials of tirzepatide-based anti-obesity injections, which were being kept in a refrigerator used to store Chinese herbal medicines. Officers also found 20 boxes of oral isotretinoin and 88 boxes of topical products containing ketoprofen or methyl salicylate. Tirzepatide is prescribed for obesity and can cause hair loss, nausea and diarrhoea. Oral isotretinoin is used for severe acne; its common side effects include dry, scaly and red skin, conjunctivitis, a dry sore mouth, visual disturbance, thinning hair and mood changes. Topical ketoprofen, meanwhile, is used to ease localised pain and inflammation in muscles, tendons and joints, and may cause redness and itching at the application site. Under the Pharmacy and Poisons Ordinance, all three substances are classified as Part 1 poisons. The inspection found that some of the products seized were not kept in locked receptacles, as the ordinance requires. Products containing these medicines should be used under a doctor’s direction and supplied only under the supervision of a registered pharmacist and on a doctor’s prescription. The Department of Health said the seized products carried labels only in Japanese or English, with no Chinese, and lacked a Hong Kong pharmaceutical registration number. The department warned that unregistered pharmaceutical products offer no guarantee of safety, quality or efficacy.
-
-
----
-### Five injured in Tokyo train derailment
-
-*2026-12-23 11:21*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882563_1_20261223111912.jpg&q=75"></div>
-
-Workers attend to a Keisei Oshiage Line train that derailed near Keisei-Hikifune Station in Tokyo. Photo: Reuters
-
-A train derailed in Tokyo on Wednesday, local media said, with rescue workers helping passengers clamber from carriages. Aerial footage from Japan's public broadcaster NHK showed a red train derailed. Xinhua, citing Japanese media, reported that five people were injured, one seriously. The derailment happened between Oshiage and Keisei-Yahiro stations in eastern Tokyo, Keisei Electric Railway said. "Currently, we are (focusing) on rescue work," a spokesman for the Tokyo Fire Department told AFP. Fatal accidents from collisions or derailments are extremely rare in Japan. (AFP/Xinhua)

@@ -22,9 +22,9 @@ Alex Millington-Cotes describes the "very emotional" moment he sees the explorer
 
 
 ---
-### Christmas Eve storms bring flight chaos and flood warnings to US
+### Christmas Eve storm bring flight chaos and flood warnings to US
 
-*2026-12-24 21:22*
+*2026-12-24 23:14*
 
 Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.
 
@@ -62,6 +62,14 @@ Australians shared footage of the summer snowfall in the Snowy Mountains, home t
 
 
 ---
+### Musicians' emotional tribute to Glen Hansard at Christmas Eve busk
+
+*2026-12-24 21:31*
+
+The Irish singer and actor, who died in a crash in July, organised a charity fundraiser every year.
+
+
+---
 ### Flu cases in hospital ease ahead of Christmas but numbers remain high
 
 *2026-12-24 12:08*
@@ -78,19 +86,11 @@ Local media reports suggest the death toll from the explosion in the Khyber Pakh
 
 
 ---
-### Sharon Osbourne donation feeds hundreds at Christmas meal
+### Where's Santa? Trump answers kids' calls to Norad tracker
 
-*2026-12-24 17:40*
+*2026-12-24 22:55*
 
-More than 300 people have been served a free Christmas eve meal at Birmingham's New Street Station.
-
-
----
-### Where's Santa? Follow his sleigh with US military's annual tracker
-
-*2026-12-24 18:08*
-
-The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.
+The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.
 
 
 ---
@@ -134,6 +134,14 @@ December's supermoon, known as the Cold Moon, was the biggest of the year and th
 
 
 ---
+### Sharon Osbourne donation feeds hundreds at Christmas meal
+
+*2026-12-24 17:40*
+
+More than 300 people have been served a free Christmas eve meal at Birmingham's New Street Station.
+
+
+---
 ### Drone restrictions introduced at over 150 UK defence sites
 
 *2026-12-24 09:11*
@@ -174,14 +182,6 @@ Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the late
 
 
 ---
-### One in four senior bishop posts vacant at Christmas
-
-*2026-12-24 06:00*
-
-The Church is facing accusations that the appointment system is gridlocked by political differences.
-
-
----
 ### Download now
 
 *2025-04-30 14:04*
@@ -198,6 +198,14 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 
 
 ---
+### Who will be football's winners and losers in 2027? BBC Sport predictions
+
+*2026-12-24 23:02*
+
+BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.
+
+
+---
 ### Briton Cameron outpoints Mayer in enthralling title rematch
 
 *2026-12-24 22:41*
@@ -206,11 +214,11 @@ Britain's Chantelle Cameron outpoints American rival Mikaela Mayer for a second 
 
 
 ---
-### 'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal
+### Draper won't make injury comeback in Australia
 
-*2026-12-24 16:25*
+*2026-12-24 18:41*
 
-Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to £10m on 1 January.
+Jack Draper decides against making a January comeback from injury at Australian Open.
 
 
 ---
@@ -235,11 +243,3 @@ Arsenal targeting January move for Vinicius Jr after failed summer deal, Roma in
 *2026-12-24 13:26*
 
 Asa Tribe misses England training on Thursday and is a doubt to play in the second Test against South Africa, beginning on Boxing Day.
-
-
----
-### Draper won't make injury comeback in Australia
-
-*2026-12-24 18:41*
-
-Jack Draper decides against making a January comeback from injury at Australian Open.

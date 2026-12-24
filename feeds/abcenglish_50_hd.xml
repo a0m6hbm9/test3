@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-24T22:30:10+00:00</updated>
+  <updated>2026-12-24T23:13:50+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -11,8 +11,32 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
+    <id>https://www.abc.net.au/news/2026-12-25/boxing-day-test-australia-vs-new-zealand/107534772</id>
+    <title>Cummins and Hazlewood return for Boxing Day Test</title>
+    <updated>2026-12-24T23:13:50+00:00</updated>
+    <content type="html"><![CDATA[<p>Captain Pat Cummins and fellow star quick Josh Hazlewood will return for the Boxing Day Test as Australia attempt to avoid a historic series defeat to New Zealand.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-25/boxing-day-test-australia-vs-new-zealand/107534772"/>
+    <summary>Captain Pat Cummins and fellow star quick Josh Hazlewood will return for the Boxing Day Test as Australia attempt to avoid a historic series defeat to New Zealand.</summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-24T23:13:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-25/australian-recounts-pakistan-reko-diq-balochistan-terror-attack/107536508</id>
+    <title>Australian survivor of Pakistan terror attack forced to hide in bathroom for hours</title>
+    <updated>2026-12-24T23:08:24+00:00</updated>
+    <content type="html"><![CDATA[<p>Declan McConchie wants the Australian government to formally declare the Reko Diq incident a terrorist attack so he and other Australians involved can access funds to help them move on.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-25/australian-recounts-pakistan-reko-diq-balochistan-terror-attack/107536508"/>
+    <summary>Declan McConchie wants the Australian government to formally declare the Reko Diq incident a terrorist attack so he and other Australians involved can access funds to help them move on.</summary>
+    <category term="Terrorist Attacks"/>
+    <category term="Terrorism"/>
+    <published>2026-12-24T23:08:24+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.abc.net.au/news/2026-12-25/christmas-weather-wrap/107536434</id>
-    <title>What the weather looks like for Christmas across Australia</title>
+    <title>Will the rain hold off for Christmas lunch?</title>
     <updated>2026-12-24T22:30:10+00:00</updated>
     <content type="html"><![CDATA[<p>Santa has failed to bring summery weather to much of Australia this Christmas Day, with cool conditions forecast across much of the country and rain expected along the east coast.
 </p>]]></content>
@@ -281,7 +305,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-25/air-traffic-control-simulator-suggested-to-fix-industry-problems/107531352</id>
-    <title>Calls to expand use of air traffic control simulator to fix shortages</title>
+    <title>Delays, cancellations and near-misses highlight pressures on air traffic controllers</title>
     <updated>2026-12-24T18:30:00+00:00</updated>
     <author>
       <name>Harry Frost</name>
@@ -330,37 +354,5 @@
     <category term="Unrest, Conflict and War"/>
     <category term="Terrorist Bombings"/>
     <published>2026-12-24T10:19:38+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/matchworks-data-cyber-attack-centrelink-medical-information/107535870</id>
-    <title>Job provider MatchWorks hit by cyber attack affecting 25,000 clients</title>
-    <updated>2026-12-24T08:27:33+00:00</updated>
-    <author>
-      <name>Kate Ashton</name>
-    </author>
-    <content type="html"><![CDATA[<p>Employment services provider MatchWorks is the latest organisation to be caught in a data breach, with some information suggesting unauthorised access to client Centrelink payment and health information.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/matchworks-data-cyber-attack-centrelink-medical-information/107535870"/>
-    <summary>Employment services provider MatchWorks is the latest organisation to be caught in a data breach, with some information suggesting unauthorised access to client Centrelink payment and health information.</summary>
-    <category term="Data Privacy"/>
-    <published>2026-12-24T08:27:33+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/supre-card-details-skimming-attack/107535746</id>
-    <title>Supré reveals 32,000 credit card details may have been stolen by hackers</title>
-    <updated>2026-12-24T08:12:00+00:00</updated>
-    <author>
-      <name>Ange Lavoipierre</name>
-    </author>
-    <content type="html"><![CDATA[<p>Hackers have been stealing the credit card details from online shoppers making purchases on the website of Australian fashion brand Supré for more than six weeks, the ABC can reveal.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/supre-card-details-skimming-attack/107535746"/>
-    <summary>Hackers have been stealing the credit card details from online shoppers making purchases on the website of Australian fashion brand Supré for more than six weeks, the ABC can reveal.</summary>
-    <category term="Cyber Crime"/>
-    <category term="Cyber Security"/>
-    <category term="Technology"/>
-    <category term="Business, Economics and Finance"/>
-    <category term="Retail Industry"/>
-    <published>2026-12-24T08:12:00+00:00</published>
   </entry>
 </feed>

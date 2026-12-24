@@ -62,13 +62,47 @@
 
 
 ---
+### 主动调控财政，保持增长节奏
+
+*2026-12-25 06:00*
+
+据越通社报道， 在越南设定高增长目标的背景下，2026年越南财政政策继续发挥稳定宏观经济、促进投资和创造发展空间的重要支柱作用。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_24/potal-viet-nam-du-kien-xuat-khau-hon-77-trieu-tan-gao-nam-2026-1398-5670.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>南方粮食总公司商品大米运输和装卸活动。图自越通社</em></p>
+
+2026年，尽管世界经济仍面临诸多不确定性，越南仍保持积极增长实体。在2026年12月更新报告中，世界银行（WB）和亚洲开发银行（ADB）分别将越南GDP增长预测上调至至少9.2%和9%，使越南成为地区领先增长经济体之一。
+
+在这一成果中，财政政策通过增加公共投资和保障发展资源作出积极贡献。据世界银行，2026年前9个月，预算收入同比增长15%，得益于经济增长、税基扩大和税收管理改善。预算支出也增长15%，主要由于推进公共投资。收入来源已弥补大部分支出增长，帮助财政平衡，同时为政府调控增添空间。
+
+此外，减税、延税和费用政策继续支持民众、企业，为减轻现金流压力、改善流动性和维持生产经营活动作出贡献。
+
+ADB驻越南首席经济学家裴明甲评价，2026年财政调控积极支持增长，特别是通过推进公共投资。与此同时，ADB驻越南国家主任斯科特·罗伯茨认为，公共投资和私人投资将继续是2027年重要动力。他表示，需选择能够解决经济瓶颈的公共投资项目，鼓励私人投资，同时维持灵活、审慎的货币政策以确保宏观稳定。
+
+然而，2026—2030年公共投资计划资金需求也提出巨大挑战。据世界银行驻越南首席经济学家特赫米娜·汗表示，政府预计筹资规模比上一周期高一至两倍，而政府债券市场规模目前仅约GDP的20%。因此，扩大债券发行可能因投资者基础仍集中和筹资成本趋于上升而遇困难。
+
+进入2027年，财政政策需继续支持增长，同时确保宏观平衡的可持续性并提高资源使用质量。
+
+ADB驻越南首席经济学家裴明甲表示，越南需制定与风险情景相结合的中期财政战略；控制直接和潜在债务义务，包括政府担保和公私合作；同时优先向高经济效益项目贷款。财政空间需被视为战略资源，灵活、审慎和有选择地使用。
+
+头等优先之一是提高公共投资项目准备、选择和实施质量。资金需集中于能够解决交通、物流、能源和数字基础设施瓶颈的工程，创造辐射力并吸引私人投资，避免分散分配、拖延进度和增加成本。
+
+与此同时，需多样化发展投资资金来源，减少对银行系统依赖。发展政府债券、企业债券和资本市场，扩大机构投资者基础，提高透明度，将有助于增强长期筹资能力。公私合作机制也需完善，以吸引社会资源投入基础设施发展。
+
+财政政策同时需更有力面向提高生产率和增长质量，优先资源用于科学技术、创新创意、数字化转型和人力资源开发；支持国内企业提高竞争力，更深度参与供应链。
+
+特别是，加强财政风险管理、控制潜在债务义务和确保预算纪律是全球借贷成本仍高背景下的重要要求。这将成为帮助越南维持投资者信心、以合理成本动员资源和确保今后可持续增长空间的基础。
+
+標籤：越南、财政政策、世界银行（WB）、亚洲开发银行（ADB）、减税、延税、宏观经济、政府债券、企业债券、借贷成本
+
+
+---
 ### 政府总理黎明兴：以经济发展成效衡量银行业工作质量
 
 *2026-12-24 21:36*
 
 据越通社报道，12月24日下午，政府总理黎明兴出席银行业2026年工作总结暨2027年任务部署会议，要求银行业进一步转变思维和货币政策调控方式，主动灵活调控信贷，实质性重组信贷机构体系，解决不良贷款问题，处置经营薄弱的信贷机构，确保金融体系安全，为稳定宏观经济、促进经济增长作出贡献。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_24%2Fpotal-thu-tuong-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-nganh-ngan-hang-1-7123.jpg&q=75"></div><p align="center"><em>政府总理黎明兴发表讲话。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_24/potal-thu-tuong-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-nganh-ngan-hang-1-7123.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>政府总理黎明兴发表讲话。图自越通社</em></p>
 
 黎明兴总理强调，银行业必须加快从管理思维向发展服务思维转变，着力建设健康的信贷体系，有效配置社会资源，提高经济增长质量，保障客户的合法权益。每一项政策决策都必须着眼于国家和民族利益，每一笔资金都应为经济创造新增价值，每一项银行服务都应为民众和企业带来安全与便利。
 
@@ -76,7 +110,7 @@
 
 他要求继续完善货币和银行领域的体制机制及法律法规，疏通发展堵点，特别是加大不良贷款处置力度；全面推进信贷机构体系重组，处置经营薄弱的信贷机构；改革检查监督工作，严明纪律规矩，维护金融体系安全稳定。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_24%2Fpotal-thu-tuong-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-nganh-ngan-hang-2-6721.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_24/potal-thu-tuong-du-hoi-nghi-trien-khai-nhiem-vu-nam-2027-nganh-ngan-hang-2-6721.jpg?w=800&ssl=1&quality=75"></div>
 
 政府总理黎明兴出席银行业2026年工作总结暨2027年任务部署会议。图自越通社
 
@@ -100,7 +134,7 @@
 
 据越通社报道，12月24日下午，党中央总书记、国家主席苏林出席中央书记处办公厅2026年工作总结暨2027年任务部署会议并发表讲话，要求进一步提高战略参谋质量，创新工作方式，加快数字化转型和行政改革，将中央书记处办公厅建设成为管理规范、服务高效的模范机关，更好适应新阶段工作要求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_24%2Fanh-2-5892.jpg&q=75"></div><p align="center"><em>党中央总书记、国家主席苏林出席中央书记处办公厅2026年工作总结暨2027年任务部署会议并发表讲话。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_24/anh-2-5892.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>党中央总书记、国家主席苏林出席中央书记处办公厅2026年工作总结暨2027年任务部署会议并发表讲话。图自越通社</em></p>
 
 苏林总书记、国家主席强调，中央书记处办公厅要紧扣党“十四大”《决议》、党中央委员会任期工作计划以及党中央政治局、党中央书记处和党中央书记处常务委员会的工作安排，主动开展研究、研判和政策建言，提前做好提交中央审议的各项方案准备，确保工作质量和进度。同时，加快完成党内文件全面梳理工作，提出调整和补充建议。
 
@@ -108,7 +142,7 @@
 
 苏林总书记、国家主席要求，改革督促、协调和监督工作机制，将工作重点由跟踪进度转向评估中央决策的落实质量和实际成效。中央书记处办公厅要充分发挥统筹协调作用，加强与国家主席办公厅、政府办公厅和国会办公厅的工作衔接，明确牵头单位、责任分工、完成时限和协调机制；有效运行实时数字化监督平台，整合跨部门数据，建立任务延误预警机制。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_24%2Fvnanet2-anh-2-7158.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_24/vnanet2-anh-2-7158.jpg?w=800&ssl=1&quality=75"></div>
 
 苏林总书记、国家主席与与会代表合影。图自越通社
 
@@ -134,7 +168,7 @@
 
 据越通社报道，12月24日下午，国会主席陈青敏在国会大厦会见了越南驻外大使和代表机构负责人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_24%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-gap-mat-dai-su-truong-cac-co-quan-dai-dien-viet-nam-o-nuoc-ngoai-1097.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_24/potal-chu-tich-quoc-hoi-tran-thanh-man-gap-mat-dai-su-truong-cac-co-quan-dai-dien-viet-nam-o-nuoc-ngoai-1097.jpg?w=800&ssl=1&quality=75"></div>
 
 陈青敏主席强调，越南的国际地位和威望达到前所未有的高度。过去一年，越南高层外交活动频繁，多国国家元首和领导人相继访越，越南党和国家领导人也积极开展对外交往。越南与各国伙伴的关系不断拓展、深化，合作质量持续提升。
 
@@ -144,7 +178,7 @@
 
 陈青敏主席强调，2027年是实施2026—2030年五年社经发展规划、实现两位数增长目标的第二年，也是越南承办亚太经合组织（APEC）领导人会议之年。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_24%2Fpotal-chu-tich-quoc-hoi-tran-thanh-man-gap-mat-dai-su-truong-cac-co-quan-dai-dien-viet-nam-o-nuoc-ngoai-1-8148.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_24/potal-chu-tich-quoc-hoi-tran-thanh-man-gap-mat-dai-su-truong-cac-co-quan-dai-dien-viet-nam-o-nuoc-ngoai-1-8148.jpg?w=800&ssl=1&quality=75"></div>
 
 国会主席陈青敏会见越南驻外大使和代表机构负责人。图自越通社
 
@@ -161,44 +195,6 @@
 此前，外交部常务副部长阮明羽在向陈青敏主席汇报工作时指出，议会外交是越南外交工作的重要支柱，能够充分发挥国会在政策制定以及推动落实国际承诺和协议方面的独特作用。第十六届国会越南友好议员小组的组建和完善，为各驻外代表机构拓展对外交往、加强与驻在国立法机构的合作创造了有利条件。
 
 標籤：越南、陈青敏、外交部、常务副部长、阮明羽、第十六届国会越南友好议员小组、2027年亚太经合组织（APEC）领导人会议、国会主席、越南驻外大使和代表机构负责人
-
-
----
-### 胡志明市祖国阵线及各团体党部正式更名
-
-*2026-12-24 17:16｜泰芳、秋怀*
-
-12月24日下午，胡志明市市委召开了2026年民运工作总结暨2027年方向任务部署会议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_24%2F1-dong-chi-nguyen-van-duoc-trao-quyet-dinh-doi-ten-dang-bo-mttq-cac-doan-the-tphcm-thanh-dang-bo-dan-van-mat-tran-va-cac-doan-the-tphcm-499.jpg&q=75"></div><p align="center"><em>阮文得同志颁发关于将胡志明市祖国阵线及各团体党部更名为胡志明市民运、阵线及各团体党部的《决定》。图：黄潮</em></p>
-
-党中央委员、胡志明市市委常务副书记阮文得与党中央委员、胡志明市市委副书记、市越南祖国阵线委员会主席阮福禄共同主持会议。
-
-会上，组委会公布胡志明市党部执委会关于将本市祖国阵线及各团体党部更名为胡志明市民运、阵线及各团体党部的《决定》。
-
-根据《决定》，胡志明市民运、阵线及各团体党委的职能、任务、架构组织及工作关系均严格按照中央及胡志明市市委常务处的有关规定执行。
-
-会议同时公布了关于成立直属胡志明市越南祖国阵线委员会常务处的6个工作机构的各项《决定》。
-
-其中：在重组胡志明市越南祖国阵线委员会机关及市各社政组织机关的基础上成立胡志明市越南祖国阵线委员会机关。胡志明市市委常务处委员、市越南祖国阵线委员会常务副主席担任该机构首长，各位专职副主席担任副首长。
-
-服务于机构的参谋与襄理处包括：办公厅；组织检查处；民主、监督与社会反辩处；社会工作处；民族与宗教工作处。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_24%2F2-dong-chi-nguyen-phuoc-loc-trao-quyet-dinh-thanh-lap-6-co-quan-truc-thuoc-ban-thuong-truc-uy-ban-mttq-viet-nam-thanh-pho-767.jpg&q=75"></div><p align="center"><em>2-Đồng chí Nguyễn Phước Lộc trao quyết định thành lập 6 cơ quan trực thuộc Ban Thường trực Ủy ban MTTQ Việt Nam Thành phố.jpg</em></p>
-
-﻿阮福禄同志颁发关于成立直属胡志明市越南祖国阵线委员会常务处的6个工作机构《决定》。图：黄潮
-
-在重组原属胡志明市越南祖国阵线委员会机关的工会工作处基础上成立胡志明市劳动联团机关。胡志明市劳动联团主席担任机构首长，各位副主席担任副首长。
-
-在重组原属胡志明市越南祖国阵线委员会机关的农民工作处基础上成立胡志明市农民协会机关。胡志明市农民协会主席担任机构首长，各位副主席担任副首长。
-
-在重组原属胡志明市越南祖国阵线委员会机关的共青团与青少年工作处基础上成立胡志明市共青团机关。共青团胡志明市市委书记担任机构首长，各位副书记担任副首长。
-
-在重组原属胡志明市越南祖国阵线委员会机关的妇女工作处基础上成立胡志明市妇联会机关。胡志明市妇联会主席担任机构首长，各位副主席担任副首长。
-
-在重组原属胡志明市越南祖国阵线委员会机关的退伍军人工作处基础上成立胡志明市退伍军人协会机关。胡志明市退伍军人协会主席担任机构首长，各位副主席担任副首长。
-
-標籤：胡志明市、市越南祖国阵线委员会常务处、市越南祖国阵线委员会、工作机构、胡志明市劳动联团机关、胡志明市农民协会机关、共青团胡志明市市委机关、胡志明市妇联会机关、胡志明市退伍军人协会机关、阮文得
 
 
 ---
@@ -734,13 +730,51 @@ RCEP 经贸合作促进中心主席强调，越南积极参与地区和国际事
 
 
 ---
+### 胡志明市祖国阵线及各团体党部正式更名
+
+*2026-12-24 17:16｜泰芳、秋怀*
+
+12月24日下午，胡志明市市委召开了2026年民运工作总结暨2027年方向任务部署会议。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_24/1-dong-chi-nguyen-van-duoc-trao-quyet-dinh-doi-ten-dang-bo-mttq-cac-doan-the-tphcm-thanh-dang-bo-dan-van-mat-tran-va-cac-doan-the-tphcm-499.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>阮文得同志颁发关于将胡志明市祖国阵线及各团体党部更名为胡志明市民运、阵线及各团体党部的《决定》。图：黄潮</em></p>
+
+党中央委员、胡志明市市委常务副书记阮文得与党中央委员、胡志明市市委副书记、市越南祖国阵线委员会主席阮福禄共同主持会议。
+
+会上，组委会公布胡志明市党部执委会关于将本市祖国阵线及各团体党部更名为胡志明市民运、阵线及各团体党部的《决定》。
+
+根据《决定》，胡志明市民运、阵线及各团体党委的职能、任务、架构组织及工作关系均严格按照中央及胡志明市市委常务处的有关规定执行。
+
+会议同时公布了关于成立直属胡志明市越南祖国阵线委员会常务处的6个工作机构的各项《决定》。
+
+其中：在重组胡志明市越南祖国阵线委员会机关及市各社政组织机关的基础上成立胡志明市越南祖国阵线委员会机关。胡志明市市委常务处委员、市越南祖国阵线委员会常务副主席担任该机构首长，各位专职副主席担任副首长。
+
+服务于机构的参谋与襄理处包括：办公厅；组织检查处；民主、监督与社会反辩处；社会工作处；民族与宗教工作处。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_24/2-dong-chi-nguyen-phuoc-loc-trao-quyet-dinh-thanh-lap-6-co-quan-truc-thuoc-ban-thuong-truc-uy-ban-mttq-viet-nam-thanh-pho-767.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2-Đồng chí Nguyễn Phước Lộc trao quyết định thành lập 6 cơ quan trực thuộc Ban Thường trực Ủy ban MTTQ Việt Nam Thành phố.jpg</em></p>
+
+﻿阮福禄同志颁发关于成立直属胡志明市越南祖国阵线委员会常务处的6个工作机构《决定》。图：黄潮
+
+在重组原属胡志明市越南祖国阵线委员会机关的工会工作处基础上成立胡志明市劳动联团机关。胡志明市劳动联团主席担任机构首长，各位副主席担任副首长。
+
+在重组原属胡志明市越南祖国阵线委员会机关的农民工作处基础上成立胡志明市农民协会机关。胡志明市农民协会主席担任机构首长，各位副主席担任副首长。
+
+在重组原属胡志明市越南祖国阵线委员会机关的共青团与青少年工作处基础上成立胡志明市共青团机关。共青团胡志明市市委书记担任机构首长，各位副书记担任副首长。
+
+在重组原属胡志明市越南祖国阵线委员会机关的妇女工作处基础上成立胡志明市妇联会机关。胡志明市妇联会主席担任机构首长，各位副主席担任副首长。
+
+在重组原属胡志明市越南祖国阵线委员会机关的退伍军人工作处基础上成立胡志明市退伍军人协会机关。胡志明市退伍军人协会主席担任机构首长，各位副主席担任副首长。
+
+標籤：胡志明市、市越南祖国阵线委员会常务处、市越南祖国阵线委员会、工作机构、胡志明市劳动联团机关、胡志明市农民协会机关、共青团胡志明市市委机关、胡志明市妇联会机关、胡志明市退伍军人协会机关、阮文得
+
+
+---
 ### 中文招聘需求飙升，薪资高出10%至40%
 
 *2026-12-24 16:49｜红昭*
 
 根据招聘平台JobOKO发布的《2026—2027年薪资与招聘市场报告》，2026年懂中文、日语和韩语的人员招聘需求均大幅增长，同比分别增长超过20%、23%和17%。其中，中文岗位在招聘规模上居于首位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_24%2Fkysu-262-8257jpg-6953.jpg&q=75"></div><p align="center"><em>胡志明市技术工艺大学机械系师生。图：光辉</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_24/kysu-262-8257jpg-6953.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市技术工艺大学机械系师生。图：光辉</em></p>
 
 需求增长的部分动力来自外商扩大投资，尤其是在北部工业中心，如北宁、海防和太原等地。
 
@@ -757,36 +791,6 @@ RCEP 经贸合作促进中心主席强调，越南积极参与地区和国际事
 企业面临的挑战在于，找到既具备外语能力又符合专业要求的人员。
 
 標籤：中文招聘、薪资、JobOKO、薪资与招聘市场报告、外商直接投资、FDI、北宁、海防、太原、日语
-
-
----
-### 越南对出口电动摩托车生产零件给予进口关税优惠
-
-*2026-12-24 15:54*
-
-据越通社报道，政府副总理阮文胜日前代表政府签署第448号《议定》，对政府关于出口税税目表、优惠进口税税目表、商品目录以及绝对税额、复合税额和关税配额外进口税的第26号《议定》的若干条款作出修改和补充。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9628-6082-1097.jpeg&q=75"></div><p align="center"><em>越南对出口电动摩托车生产零部件给予进口关税优惠。图自越通社</em></p>
-
-该议定新增第8a条，规定对进口用于生产、组装出口电动电池摩托车和轻便电动摩托车的零件实行优惠进口税率。据此，属于附录二第二部分第3款第98.53税目下、用于仅采用电动机及车载电池或电池组供能车型的零部件，适用0%的优惠进口税率。
-
-适用对象包括电动电池摩托车生产组装企业，以及拥有或合法使用出口车辆所贴商标的企业。生产组装企业可将使用上述进口零部件制造的车辆出售给商标拥有方或合法使用方用于直接出口，或出售给其他企业出口至国外。
-
-若生产组装企业同时拥有或合法使用相关商标，并将车辆出售给其他企业出口，则进口零部件自海关报关单登记之日起一年内享受0%税率。使用该批零部件生产的车辆必须出口至国外。
-
-在办理海关报关单登记时，企业需按普通税率、最惠国优惠税率或特别优惠税率对零部件进行申报、计税并缴税；暂不适用第98.53税目的0%税率。
-
-享受优惠政策的条件包括：企业在越南拥有或合法使用与相关零部件及车型相匹配的生产场所、厂房、机器设备及生产线；持有针对所生产、组装车型的技术安全与环境保护质量认证证书。
-
-进口零部件须属于第98.53税目，符合车型技术档案及单车消耗定额；并由生产组装企业直接进口、委托进口或授权进口。
-
-拥有商标的企业须持有商标注册证或在越南受保护的国际注册商标证明文件。合法使用商标的，须提供符合知识产权法规定的由商标所有人出具的合同或授权文件，以证明其使用权。
-
-企业须具备追溯和核对能力，能够依据车架号或车辆识别代号（VIN）以及驱动电机识别号，将进口零部件从海关报关单、会计账簿、仓库台账、生产组装流程直至整车出厂和出口报关单进行全程对应核查。
-
-该项税收优惠政策实施至2029年12月31日止。
-
-標籤：电动摩托车、电动轻便车、进口关税、零部件、出口优惠、零关税、进口税率、生产组装、出口企业、商标授权
 
 
 ---
@@ -1754,17 +1758,17 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 党中央总书记、国家主席苏林：把预防犯罪放在首位，秉持“不发生犯罪才是最好”的精神
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sggp.png?w=800&ssl=1&quality=75"></div><p align="center"><em>SGGP Online</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sggp.png&q=75"></div><p align="center"><em>SGGP Online</em></p>
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-dttc.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-dttc.png&q=75"></div>
 
 SGGP Đầu tư Tài chính
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-thethao.png?w=800&ssl=1&quality=75"></div><p align="center"><em>SGGP Thể Thao</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-thethao.png&q=75"></div><p align="center"><em>SGGP Thể Thao</em></p>
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sg-news.png?w=800&ssl=1&quality=75"></div><p align="center"><em>English Edition</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sg-news.png&q=75"></div><p align="center"><em>English Edition</em></p>
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-epaper.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>SGGP Epaper</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-epaper.jpg&q=75"></div><p align="center"><em>SGGP Epaper</em></p>
 
 : 阮玉英、范文长、裴氏红霜、张德义、范氏云英、杨文光、阮德显、阮克强、陈嘉宝
 
@@ -1810,17 +1814,17 @@ quangcaohoavan09@gmail.com;
 
 党中央总书记、国家主席苏林：把预防犯罪放在首位，秉持“不发生犯罪才是最好”的精神
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sggp.png?w=800&ssl=1&quality=75"></div><p align="center"><em>SGGP Online</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sggp.png&q=75"></div><p align="center"><em>SGGP Online</em></p>
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-dttc.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-dttc.png&q=75"></div>
 
 SGGP Đầu tư Tài chính
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-thethao.png?w=800&ssl=1&quality=75"></div><p align="center"><em>SGGP Thể Thao</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-thethao.png&q=75"></div><p align="center"><em>SGGP Thể Thao</em></p>
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sg-news.png?w=800&ssl=1&quality=75"></div><p align="center"><em>English Edition</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sg-news.png&q=75"></div><p align="center"><em>English Edition</em></p>
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-epaper.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>SGGP Epaper</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-epaper.jpg&q=75"></div><p align="center"><em>SGGP Epaper</em></p>
 
 : 阮玉英、范文长、裴氏红霜、张德义、范氏云英、杨文光、阮德显、阮克强、陈嘉宝
 
@@ -1866,17 +1870,17 @@ quangcaohoavan09@gmail.com;
 
 党中央总书记、国家主席苏林：把预防犯罪放在首位，秉持“不发生犯罪才是最好”的精神
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sggp.png?w=800&ssl=1&quality=75"></div><p align="center"><em>SGGP Online</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sggp.png&q=75"></div><p align="center"><em>SGGP Online</em></p>
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-dttc.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-dttc.png&q=75"></div>
 
 SGGP Đầu tư Tài chính
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-thethao.png?w=800&ssl=1&quality=75"></div><p align="center"><em>SGGP Thể Thao</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-thethao.png&q=75"></div><p align="center"><em>SGGP Thể Thao</em></p>
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-sg-news.png?w=800&ssl=1&quality=75"></div><p align="center"><em>English Edition</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-sg-news.png&q=75"></div><p align="center"><em>English Edition</em></p>
 
-<div align="center"><img src="https://i0.wp.com/static-cms-sggp.epicdn.me/v4/mobile-cn/styles/img/220x90-epaper.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>SGGP Epaper</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic-cms-sggp.epicdn.me%2Fv4%2Fmobile-cn%2Fstyles%2Fimg%2F220x90-epaper.jpg&q=75"></div><p align="center"><em>SGGP Epaper</em></p>
 
 : 阮玉英、范文长、裴氏红霜、张德义、范氏云英、杨文光、阮德显、阮克强、陈嘉宝
 
@@ -2536,86 +2540,6 @@ Metfone总经理高孟德表示，公司正通过在柬埔寨系统性投资数�
 
 
 ---
-### 地铁1号线列车上一充电宝突发起火
-
-*2026-12-24 15:26｜国雄*
-
-12月24日下午，胡志明市1号都市铁路一成员有限责任公司（HURC）副经理文氏友心表示，同日上午，当地铁1号线列车正从滨城站驶向市立大剧院站途中，一名乘客随身携带的充电宝突然起火。见状，列车随车安保人员与车站工作人员迅速协同处置，险情得到及时控制，未对线路正常运营造成影响。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_24%2F24-pin-9489-edit-2227-3052-9615.jpg&q=75"></div><p align="center"><em>起火燃烧的充电宝。图：HURC提供</em></p>
-
-据胡志明市1号都市铁路一成员有限责任公司（HURC）通报，事故发生后，随车安保力量与车站工作人员立即启动应急处置措施，第一时间控制住火情，所幸未影响列车正常行车。全体乘客、列车设备及车站基础设施均安全无恙。
-
-针对此次事件，HURC公司劝喻广大乘客在搭乘地铁携带及使用充电宝时务必提高安全警惕。乘客应选用来源正规、符合安全标准的充电宝产品，严禁携带或使用出现鼓包、开裂、破损或变形迹象的电池设备。
-
-在使用过程中，乘客应避免将充电宝置于密闭的手提包、背包内或散热不良的环境中给电子设备充电；一旦发现充电宝出现异常发烫情况，须立即断开连接。如遇设备冒烟、散发出焦糊味或产生火花等紧急状况，乘客应保持冷静，迅速远离该设备，并第一时间通知车站工作人员、随车安保人员或按下紧急联络按钮寻求支援。
-
-標籤：胡志明市、胡志明市1号都市铁路一成员有限责任公司（HURC）、乘客、充电宝、滨城站、市立大剧院站、充电宝突然起火、地铁1号线、随车安保力量、车站工作人员
-
-
----
-### 2026年圣诞节：弘扬人文价值 巩固全民大团结
-
-*2026-12-24 12:00*
-
-据越通社报道，2026年圣诞节在全国按照党“十四大”决议精神，努力落实国家发展目标的氛围中到来。圣诞节不仅是天主教徒和新教徒的重要节日，也是广泛弘扬爱、仁爱、分享和社区责任等价值观的重要契机，从而发挥全民大团结的力量。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9611-7336-6462.jpeg&q=75"></div><p align="center"><em>胡志明市新定坊新定教堂在2026年圣诞节期间灯火辉煌，吸引了众多民众前来参观拍照。图：越通社</em></p>
-
-在各教区、教会团体，博爱精神通过探访慰问、向贫困群众赠送礼物、帮助处境困难的儿童、照顾孤寡老人和社会弱势群体等活动得到体现。许多活动由宗教组织、政府、祖国阵线和地方群众团体协同举办，旨在不分宗教地关心和改善民众生活。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9612-8259-6671.jpeg&q=75"></div><p align="center"><em>Xa_hoi</em></p>
-
-近日，从中心街道到教堂区域，红色和绿色装饰、闪烁的灯光以及绚丽的圣诞树，共同营造出年末特有的节日面貌。圣诞节不仅是庆祝宗教节日的时机，还成为游玩、相聚和联结社区的空间。图为：河内太阳幼儿园的小朋友们兴致勃勃地观察、探索涵龙教堂院内的动物和活动空间。图： 越通社
-
-根据越南天主教团结委员会2026年工作总结报告，一些地方天主教徒用于慈善和社会保障活动的资源投入达到可观规模：同奈市筹集资金超过2740亿元，芹苴市超过229亿元，金瓯省超过148亿元，安江省超过142亿元，同塔省超过134亿元。
-
-对于天主教徒而言，与民族同行的精神体现在越南主教团1980年《牧函》中提出的方针：“在民族大家庭中践行福音，为同胞的幸福服务”。多年来，这一精神不断通过社会生活中的切实行动得到具体体现，从参加爱国竞赛运动、建设新农村，到关爱贫困群众、保护环境和开展社会保障活动。
-
-保障信仰和宗教自由权利——社会共识的基础
-
-信仰和宗教自由权利已被写入2013年《宪法》第24条。该条款明确规定，人人享有信仰和宗教自由，有权信仰或不信仰任何宗教；各宗教在法律面前一律平等；国家尊重并保护信仰和宗教自由权利。
-
-值2026年圣诞节之际，民族与宗教部向各省、市人委会发出文件，就宗教活动的管理和组织工作作出指导，要求为基督教信众创造便利条件，及时解决其正当宗教活动需求。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9613-1560-2412.jpeg&q=75"></div>
-
-胡志明市多条街道、商业中心和教堂的2026年圣诞节气氛变得热闹非凡。各建筑装点得光彩夺目，闪烁的灯光和圣诞景观吸引了众多民众和游客。图：越通社
-
-值得注意的是，今年圣诞季正值国会第07号《信仰与宗教法》及其实施指导法令即将于2027年1月1日生效之际。
-
-越南党和国家对天主教徒、新教徒的关怀，也体现在2026年圣诞节期间中央和地方领导开展的走访慰问和节日祝贺活动中。12月21日，党中央政治局委员、政府副总理、国防部长潘文江大将受党和国家领导人委托，率领工作代表团前往河内总教区总主教和越南北部福音教会致以圣诞节和2027年新年祝福。此前，12月20日，越南国会常务副主席杜文战率领党和国家以及越南祖国阵线委员会代表团走访慰问胡志明市总教区总主教。
-
-2026年圣诞季不仅为天主教徒和新教徒带来欢乐与温暖，也传递了关于爱、包容和社区责任的人文信息。在实现国家繁荣幸福发展愿景的征程中，社会各阶层人民不分宗教和信仰，携手同行、共同努力，将继续成为越南在新的发展时代稳步前行的重要力量。
-
-標籤：圣诞节、人文价值、全民团结、宗教自由、天主教、新教、慈善活动、社会保障、越南主教团、祖国阵线
-
-
----
-### 2026圣诞节：南部阳光充足 北部天气寒冷
-
-*2026-12-24 11:11｜福文*
-
-12月24日，南部阳光充足，东区局部气温超过35摄氏度。圣诞夜，南部地区大部分地方没有降雨，天气凉爽；北部则寒冷。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9615-1323-8761.jpeg&q=75"></div><p align="center"><em>12月23日晚，市民涌向胡志明市中心圣母大教堂一带。</em></p>
-
-据南部气象水文台消息，12月24日至26日，南部普遍少云，白天阳光充足，东区局部出现高温天气。12月24日，最高气温普遍为32至35摄氏度，局部超过35摄氏度。天气持续干燥、闷热。
-
-今年圣诞夜（12月24日），南部几乎没有降雨，天气凉爽，但不像往年那样带有些许寒意。东区夜间及清晨最低气温普遍为23至26摄氏度，东区北面局部低于23摄氏度。西区最低气温普遍为24至27摄氏度。
-
-值得注意的是，12月25日，南部很可能出现逆季雨。降雨范围有扩大至东区和西区的趋势，约三分之一区域可能出现降雨。降雨主要集中在傍晚时段。
-
-12月27日至29日，由于冷空气向南扩散并深入南部地区，南部夜间及清晨气温可能下降。降幅不大，但东区北面可能明显感受到凉意，最低气温约为20至21摄氏度。
-
-据国家气象水文预报中心消息，圣诞夜，北部多云，局部地区有零星降雨，天气寒冷，气温普遍为14至19摄氏度。河内气温为16至19摄氏度，降雨概率低于40%。
-
-广治至岘港市一带，以及广义省、嘉莱省东面地区有降雨。12月25日傍晚起，降雨可能增多，局部地区有中雨、大雨。
-
-標籤：圣诞节、天气预报、南部地区、北部、南部气象水文台、胡志明市、河内、南部西区、逆季雨、冷空气
-
-
----
 ### 西贡河步行桥灯光璀璨，艺术光影点亮城市夜景
 
 *2026-12-24 09:26｜黄雄—坚强*
@@ -2626,7 +2550,7 @@ Nutifood营养食品股份公司（工程建设赞助单位）的项目与技术
 
 整个系统由电脑自动控制，可灵活调节灯光亮度和色彩，并营造生动的动态效果，而非仅进行普通的开关操作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmrwqldxwp%2F2026_12_23%2F1798030683246-6228344158345022254-6228344158345022254-4ded96ac62df754a1324f3252b7214b6-3498-2941.jpg.webp&q=75"></div><p align="center"><em>12月23日晚，施工单位测试西贡河步行桥艺术照明效果。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/mrwqldxwp/2026_12_23/1798030683246-6228344158345022254-6228344158345022254-4ded96ac62df754a1324f3252b7214b6-3498-2941.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>12月23日晚，施工单位测试西贡河步行桥艺术照明效果。</em></p>
 
 在此次试运行中，施工单位推出20个灯光版本，每个效果时长可灵活调整为60至180秒，并持续变换，避免视觉效果单调。
 
@@ -2634,7 +2558,7 @@ Nutifood营养食品股份公司（工程建设赞助单位）的项目与技术
 
 其中，模拟国旗图案的灯光版本虽然在电脑模拟测试中达到要求，但由于桥梁结构呈弧形，实际投射效果仍未达到预期的清晰度。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmrwqldxwp%2F2026_12_23%2F1798030683244-6228344158345022254-6228344158345022254-3c679f3481c81806af99950849cc37ea-8940-1176.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/mrwqldxwp/2026_12_23/1798030683244-6228344158345022254-6228344158345022254-3c679f3481c81806af99950849cc37ea-8940-1176.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 20个灯光版本的时长可灵活调整为60至180秒，并持续变换，避免视觉效果单调。
 
@@ -2642,21 +2566,21 @@ Nutifood营养食品股份公司（工程建设赞助单位）的项目与技术
 
 这些影像资料将供技术团队在未来10至15天内检查并逐一调整各个灯光点，以选出效果最美观、最清晰的灯光版本，在2027年元旦期间向市民进行展示。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmrwqldxwp%2F2026_12_23%2F1798030683234-6228344158345022254-6228344158345022254-418325ee233980393495726bc1ac625e-6580-7412.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/mrwqldxwp/2026_12_23/1798030683234-6228344158345022254-6228344158345022254-418325ee233980393495726bc1ac625e-6580-7412.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 每种灯光版本的展示时长可灵活调整，分别为60秒、120秒或180秒。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmrwqldxwp%2F2026_12_23%2F1798030683250-6228344158345022254-6228344158345022254-4425015c13b81c471679c9adad607447-535-5526.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/mrwqldxwp/2026_12_23/1798030683250-6228344158345022254-6228344158345022254-4425015c13b81c471679c9adad607447-535-5526.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 市民兴高采烈地拍摄西贡河步行桥亮灯的景象。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmrwqldxwp%2F2026_12_23%2F1798030960390-6228344158345022254-6228344158345022254-bb4331f3c4e42a0c3b1b6ce3df7b7a25-7031-1711.jpg.webp&q=75"></div><p align="center"><em>夜幕下的西贡河步行桥全景。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/mrwqldxwp/2026_12_23/1798030960390-6228344158345022254-6228344158345022254-bb4331f3c4e42a0c3b1b6ce3df7b7a25-7031-1711.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>夜幕下的西贡河步行桥全景。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmrwqldxwp%2F2026_12_23%2F1798031117502-6228344158345022254-6228344158345022254-7125d13d8e9eddfdd38c1838685d06e1-2881-6266.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/mrwqldxwp/2026_12_23/1798031117502-6228344158345022254-6228344158345022254-7125d13d8e9eddfdd38c1838685d06e1-2881-6266.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 结合巴逊桥艺术照明，西贡河步行桥让城市一角灯火辉煌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmrwqldxwp%2F2026_12_23%2F1798030960414-6228344158345022254-6228344158345022254-4fd457db8bd595c5bc85852eb892446f-623-2450.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/mrwqldxwp/2026_12_23/1798030960414-6228344158345022254-6228344158345022254-4fd457db8bd595c5bc85852eb892446f-623-2450.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 胡志明市西贡河夜景增添缤纷色彩，吸引游客。
 
@@ -2674,7 +2598,7 @@ Nutifood营养食品股份公司（工程建设赞助单位）的项目与技术
 
 *2026-12-24 09:17*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_24%2Fpotal-da-phat-hien-va-quy-tap-duoc-1005-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-9142662-2489-4258.jpg&q=55"></div><p align="center"><em>历时6个月在黎氏莲公园归集1313具烈士遗骸。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_24/potal-da-phat-hien-va-quy-tap-duoc-1005-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-9142662-2489-4258.jpg?w=800&ssl=1&quality=65"></div><p align="center"><em>历时6个月在黎氏莲公园归集1313具烈士遗骸。图自越通社</em></p>
 
 据越通社报道，据胡志明市司令部12月23日通报，自6月23日至12月23日，在黎氏莲文化公园开展烈士遗骸搜寻与归集工作6个月以来，胡志明市司令部下属烈士遗骸搜寻归集队（K74队）共发现并归集了1313具烈士遗骸，其中390具伴有随身遗物。
 
@@ -2700,49 +2624,49 @@ Nutifood营养食品股份公司（工程建设赞助单位）的项目与技术
 
 许多购物中心、酒店及商店纷纷摆设圣诞树、圣诞老人造型，并装上五彩缤纷的灯饰，营造浓厚的节日气氛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9587-2503-1395.jpeg&q=75"></div><p align="center"><em>Xa_hoi</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9587-2503-1395.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Xa_hoi</em></p>
 
 市民聚集在钻石广场购物中心。
 
 其中，圣母大教堂一带尤为引人注目，古老的建筑外墙环绕着五彩LED灯饰，在市中心营造出璀璨夺目的景致。这里也是许多市民和游客喜爱的游览地点，大家纷纷前来漫步、拍照，留下年终佳节的美好瞬间。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9588-8144-4108.jpeg&q=65"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9588-8144-4108.jpeg?w=800&ssl=1&quality=70"></div>
 
 圣母大教堂LED灯饰璀璨夺目。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9589-2305-3324.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9589-2305-3324.jpeg?w=800&ssl=1&quality=75"></div>
 
 人潮涌向圣母大教堂一带。
 
 在西贡坊的莫司儒教堂，今年的圣诞布置以粉红色为主调，搭配多个主题造景、圣诞树及醒目的灯饰，别具特色。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9590-6304-834.jpeg&q=65"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9590-6304-834.jpeg?w=800&ssl=1&quality=75"></div>
 
 莫司儒教堂以亮眼的粉红色装饰，格外绚丽。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9591-1924-8849.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9591-1924-8849.jpeg?w=800&ssl=1&quality=75"></div>
 
 武心先生与蔡芳女士夫妇兴致勃勃地拍照，留下美好瞬间。
 
 许多市民满怀期待地等候教堂亮灯，随后入内参观、拍照。不少教友在参与弥撒后也留下来拍照，与亲友一同感受圣诞节的欢乐气氛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9592-3263-3082.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9592-3263-3082.jpeg?w=800&ssl=1&quality=75"></div>
 
 市民在莫司儒教堂内的主题造景前拍照。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9593-2186-7244.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9593-2186-7244.jpeg?w=800&ssl=1&quality=75"></div>
 
 孩子们兴高采烈地参观粉红色装饰的节日场景。
 
 在新和坊的禄兴教堂，一座巨型圣诞老人造型成为亮点，尤其吸引儿童前来参观、拍照。教堂内外布置得绚丽多彩，为圣诞节前夕增添欢乐热闹的气氛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9594-1574-3168.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9594-1574-3168.jpeg?w=800&ssl=1&quality=75"></div>
 
 市民在巨型圣诞老人造型前拍照。
 
 居住在新山和坊的黎氏清玄女士表示，圣诞节是她与朋友相聚、一起逛街的好时机，也让她在年终之际享受片刻轻松与惬意。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9601-5073-2570.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9601-5073-2570.jpeg?w=800&ssl=1&quality=70"></div>
 
 小朋友兴致勃勃地观赏主题造景。
 
@@ -2750,7 +2674,7 @@ Nutifood营养食品股份公司（工程建设赞助单位）的项目与技术
 
 各商店、购物中心、咖啡馆及许多家庭纷纷布置圣诞树、圣诞洞景、圣诞老人等主题造景，并同时点亮各式装饰灯，灯光璀璨，为年终增添欢乐气息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9596-1677-1514.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9596-1677-1514.jpeg?w=800&ssl=1&quality=75"></div>
 
 市民在主题造景前拍照留念。
 
@@ -2758,25 +2682,25 @@ Nutifood营养食品股份公司（工程建设赞助单位）的项目与技术
 
 各处圣诞洞景设计精致，将传统风格与现代灯光巧妙结合，成为吸引众多教友及当地居民前来观赏、拍照留念的亮点。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9597-4211-3315.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9597-4211-3315.jpeg?w=800&ssl=1&quality=75"></div>
 
 年轻父母带着孩子逛街，感受节日气氛。
 
 2026年圣诞节的欢乐气氛也洋溢在土龙木坊各条中心街道，吸引大批市民和游客前来游玩、参观。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9598-6514-8719.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9598-6514-8719.jpeg?w=800&ssl=1&quality=75"></div>
 
 富强主教座堂的圣诞装饰布置精致。
 
 今年，各处模拟耶稣诞生场景的主题造景、圣诞洞景及马槽布置继续精心打造，将传统庄严风格与现代灯光效果巧妙融合。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9599-3805-7444.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9599-3805-7444.jpeg?w=800&ssl=1&quality=75"></div>
 
 富强主教座堂点亮各式装饰灯，灯光璀璨。
 
 其中，一棵高达数十米的巨型圣诞树矗立在教堂园区正前方，树冠间布满LED灯饰，在市中心营造出温馨的节日氛围。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9600-2882-7590.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9600-2882-7590.jpeg?w=800&ssl=1&quality=75"></div>
 
 2026年将临期祈祷歌咏晚会在富强主教座堂举行，主题为“开启爱的道路”。
 
@@ -2790,7 +2714,7 @@ Nutifood营养食品股份公司（工程建设赞助单位）的项目与技术
 
 *2026-12-23 23:00*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_23%2Fpotal-quoc-hoi-bieu-quyet-thong-qua-cac-luat-va-nghi-quyet-8720856-9870-5616.jpg&q=75"></div><p align="center"><em>图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_23/potal-quoc-hoi-bieu-quyet-thong-qua-cac-luat-va-nghi-quyet-8720856-9870-5616.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>图自越通社</em></p>
 
 据越通社报道，自2027年1月1日起，越南六部重要法律正式生效实施，旨在推进分权授权、简化行政审批程序并提升国家管理效能，包括：《公证法若干条款修改补充法》、《法律援助法若干条款修改补充法》、《宗教信仰法》、《农业与环境领域行政审批程序和经营条件相关10部法律若干条款修改补充法》、《企业所得税法、非农业用地使用税法、个人所得税法若干条款修改补充法》以及《国家预算法》，旨在推进分权授权、简化行政审批程序并提升国家管理效能。
 
@@ -2816,7 +2740,7 @@ Nutifood营养食品股份公司（工程建设赞助单位）的项目与技术
 
 在各国家储存中心提供的逾4000条信息中，绝大部分用于搜寻烈士集体墓葬，其中包括胡志明市黎氏莲公园区域。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2Fcong-tac-mo-rong-tim-kiem-khai-quat-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-ngay-9-7-duoc-cac-luc-luong-thuoc-btl-tphcm-thuc-hien-ti-mi-chinh-xac-3817-3675-3759-9062.jpg&q=75"></div><p align="center"><em>职能力量在胡志明市黎氏莲公园谨慎扩大烈士遗骸搜寻与发掘范围。图：孟胜</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/cong-tac-mo-rong-tim-kiem-khai-quat-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-ngay-9-7-duoc-cac-luc-luong-thuoc-btl-tphcm-thuc-hien-ti-mi-chinh-xac-3817-3675-3759-9062.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>职能力量在胡志明市黎氏莲公园谨慎扩大烈士遗骸搜寻与发掘范围。图：孟胜</em></p>
 
 12月23日，在2026年工作总结暨2027年工作方向新闻发布会上，国家文书与储存局局长邓青松表示，自今年6月1日以来，各国家储存中心累计已提供了逾4000条关于烈士、战斗、战役及军事活动区域的相关信息，有力服务于烈士遗骸的搜寻、归集和身份鉴定工作。
 
@@ -2833,3 +2757,115 @@ Nutifood营养食品股份公司（工程建设赞助单位）的项目与技术
 同时，各中心还将继续加强与相关职能机关的协同配合，做好信息汇总、核查与报送工作，全力服务于烈士遗骸的搜寻、归集和身份鉴定任务。
 
 標籤：各国家储存中心、胡志明市、黎氏莲公园、国家文书与储存局、邓青松、烈士遗骸、搜寻、归集和身份鉴定工作、烈士集体墓、广治省
+
+
+---
+### 越南TCL向“点亮信念、刻苦上学”计划捐赠30台55英寸电视
+
+*2026-12-23 20:15｜更新：2026-12-23 20:15｜越娥*
+
+12月23日下午，在《西贡解放报》办事处，越南TCL智能电子有限责任公司（简称越南TCL）代表向本报主办的“点亮信念、刻苦上学”计划递交了捐赠30台55英寸电视的象征性捐赠牌。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/anh-ba-chen-ling-trao-bang-tuong-trung-ung-ho-chuong-trinh-thap-sang-niem-tin-vuot-kho-den-truong30-tivi-den-ba-bui-thi-hong-suong-4689-4130.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>陈玲经理向裴氏红霜副总编辑递交支持“点亮信念、刻苦上学”计划的30台电视象征性捐赠牌。图：越娥</em></p>
+
+据此，该批30台高品质55英寸电视总价值近4亿5000万元。越南TCL市场部经理陈玲（Chen Ling）表示，希望通过这份捐赠，为改善偏远困难地区的教学条件贡献一份力量，让当地学生有更多机会接触直观、生动的现代课堂知识。
+
+陈玲经理指出，与《西贡解放报》携手同行不仅是一项慈善公益行动，更充分体现了企业长期践行社会责任的坚定承诺。
+
+陈玲经理表示，越南TCL希望在各项社会公益活动中继续与《西贡解放报》保持紧密合作，并已做好准备在2027年进一步扩大捐赠规模，向学生提供更多助力学习的科技教学设备。她期待此次合作能成为双方开展更深层次联动公益项目的良好开端，向社会传递崇高的人文关怀价值。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/1-ba-bui-thi-hong-suong-pho-tong-bien-tap-bao-sggp-tiep-nhan-qua-do-ba-chen-ling-giam-doc-bo-phan-marketing-tcl-viet-nam-trao-tangjpg-2636-8957.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>1-Bà Bùi Thị Hồng Sương, Phó Tổng Biên tập Báo SGGP tiếp nhận quà do bà Chen Ling, Giám đốc bộ phận Marketing TCL Việt Nam trao tặngjpg.jpg</em></p>
+
+《西贡解放报》副总编辑裴氏红霜接收由越南TCL市场部经理陈玲移交的捐赠物资。图：越娥
+
+在捐赠接收仪式上，《西贡解放报》副总编辑裴氏红霜对越南TCL全体领导层及员工积极支持本报社会公益事业的善举致以诚挚谢意。
+
+《西贡解放报》副总编辑裴氏红霜介绍，“点亮信念、刻苦上学”计划自2023年启动以来，至今已累计帮助全国各地53个教学点，募集善款总额逾320亿元。具体资助内容涵盖援建教室、电子图书馆、校园卫生间，以及颁发奖学金和配备教学设备等。
+
+《西贡解放报》副总编辑裴氏红霜强调：“走过逾51年的发展历程，社会慈善公益工作始终是《西贡解放报》的重要使命之一。我们郑重承诺，将通过与当地政府的密切配合，确保所有善款与捐赠物资精准送达真正需要帮扶的受助对象手中。”
+
+借此，双方就首批电视捐赠方案达成一致，计划在丁未年春节前夕深入各困难地区教学点开展发放工作。双方将紧密协作，确保帮扶行动取得务实成效，及时鼓舞基础设施匮乏地区学子的求学热情。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/2-dai-dien-bao-sggp-va-dai-dien-tcl-viet-nam-trao-doi-tai-buoi-trao-qua-2884-9176.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2-Đại diện Báo SGGP và đại diện TCL Việt Nam trao đổi tại buổi trao quà.jpg</em></p>
+
+《西贡解放报》代表与越南TCL代表在捐赠仪式上进行亲切交流。图：越娥
+
+通过此次携手公益，双方共同期望在全社会进一步弘扬守望相助、乐于分享的精神，感召更多社会力量齐心协力关爱并助力困难地区学生顺利圆梦求学之路。
+
+標籤：胡志明市、《西贡解放报》、裴氏红霜、越南TCL智能电子有限责任公司（简称越南TCL）、“点亮信念、刻苦上学”计划、55英寸电视、陈玲（Chen Ling）、教室、电子图书馆
+
+
+---
+### 胡志明市领导探访富强教区主教座堂并致以圣诞祝福
+
+*2026-12-23 19:00｜维陈—草阮*
+
+12月23日上午，由党中央委员、胡志明市市委副书记、市人委会主席黎国峰率领的胡志明市市委、市人民议会、市人委会及市越南祖国阵线委员会代表团已前往富强教区主教座堂探访，并致以2026年圣诞节祝福。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_23/giao-phan-phu-cuong-3126-285.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>黎国峰同志探访并向富强教区主教若瑟阮晋爵主教致以圣诞祝福。图：维陈</em></p>
+
+探访期间，胡志明市人委会主席黎国峰与富强教区主教若瑟阮晋爵主教交流，并介绍本市2026年经济社会发展取得的突出成果。
+
+尽管仍面临诸多困难，但本市已取得重要成就，维护政治安全、社会秩序治安。在这些共同成果中，也有天主教教众的共同努力与贡献。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_23/giao-phan-phu-cuong-1-4451-5140.jpg?w=800&ssl=1&quality=75"></div>
+
+胡志明市人委会主席黎国峰向若瑟阮晋爵主教致以圣诞祝福。图：维陈
+
+胡志明市人委会主席还介绍说，在推动经济增长的同时，本市正集中实施各项措施，缓解交通拥堵、保护环境；加强社会民生保障工作，关怀优抚家庭及家境贫困民众。
+
+黎国峰同志表示相信，天主教各神职人员、司铎、修士及教众将继续与政府同行，为完成2027年各项目标和任务作出贡献。值2026年圣诞节和新年之际，他祝愿若瑟阮晋爵主教及各位司铎、修士和天主教教众度过一个温馨、平安的圣诞节，并在新的一年里幸福安康。
+
+感谢胡志明市领导的关心，若瑟阮晋爵主教表示，富强教区各位司铎、修士始终积极动员天主教教众遵守党的主张、政策和法律，积极响应爱国竞赛运动，为本市发展作出贡献。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_23/giao-phan-phu-cuong-2-908-9450.jpg?w=800&ssl=1&quality=75"></div>
+
+代表团探访富强教区主教座堂并致以圣诞祝福。图：维陈
+
+2026年，富强教区所属各堂区和修会为基础设施建设捐助逾193亿元，并拨出近235亿元用于慈善活动。其中，112.6亿元用于扶助贫困边缘户及爱心餐食活动；97.4亿元用于照料孤寡老年人和孤儿；24.8亿元用于颁发奖学金。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_23/giao-phan-phu-cuong-3-8973-7571.jpg?w=800&ssl=1&quality=75"></div>
+
+黎国峰同志探访并向原富强教区主教伯多禄陈廷四主教致以圣诞祝福。图：维陈
+
+同日，工作代表团还前往探访原富强教区主教伯多禄陈廷四主教。黎国峰同志代表市领导，肯定并感谢伯多禄陈廷四主教在巩固全民大团结、动员天主教教众遵守党的主张和政策，以及积极参与社会民生保障工作等方面所作出的贡献。胡志明市人委会主席黎国峰祝愿主教圣诞平安、新年身体健康。
+
+標籤：胡志明市、胡志明市人委会主席、黎国峰、富强教区、天主教、爱国竞赛、慈善活动、贫困边缘户、爱心餐食、全民大团结
+
+
+---
+### 铁路部门推出最高80%春节火车票优惠并增投2万7000个席位
+
+*2026-12-23 16:16｜碧娟*
+
+2027丁未年春节期间，节前河内至西贡方向及节后返程方向的部分列车，全程硬座票价低至每张49万4000元，4人包厢软卧票价低至每张77万7000元。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/anh-ve-tau-2006-5248-5975-6766.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>河内火车站售票窗口正办理售票业务。图：红绒</em></p>
+
+12月23日，越南国家铁路集团表示，铁路部门将在2027丁未年春节春运高峰期，针对客流较少的反向列车推出多项优惠政策，票价最高降幅达80%。
+
+据越南国家铁路集团介绍，春节前后客流高峰期，铁路运输双向客运需求存在显著差异。
+
+为了提高列车运力利用效率、减少空驶情况，铁路部门针对客流较少的方向（包括节前由北向南方向及节后由南向北方向）实施多项票价优惠政策。
+
+具体是，节前的编号TN3、TN5列车及节后的编号TN4、TN6列车的河内—西贡全程及往返票价大幅下调，座票每张仅为49万4000元，4人包厢卧铺票每张仅为77万7000元，较对应高峰方向票价低约77%至80%。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/1-ve-tau-7030-5428-7695-8539.jpg?w=800&ssl=1&quality=75"></div>
+
+乘客在河内火车站购买火车票。图：红绒
+
+在多趟编号SE系列列车上，反向非高峰方向的部分长途区段座票价格也较客流密集方向低约63%至70%。
+
+其中，河内—荣市及往返区段票价较去年同期下调10%至20%。
+
+此外，铁路部门还针对反向非高峰方向、乘车里程800公里及以上的旅客推出一半票价优惠活动。每趟参与活动的列车均预留30张优惠票，全路累计投放约6000张。
+
+截至12月20日止，铁路部门已累计售出春节火车票14万5428张，实现客运收入2076亿元，其中，72%的车票通过线上渠道售出。
+
+目前，2027年1月27日至2月3日（即丙午年腊月二十至二十七）从西贡站开往北部各省的高峰方向车票，以及2027年2月9日至13日（即丁未年正月初四至初八）返程高峰车票已基本售罄。
+
+不过，自12月22日起，铁路部门已向整个春运售票系统增投约2万7000个席位，涵盖上述客流高峰日期。
+
+同时，在春节假期期间，铁路部门还将加开5趟西贡—芽庄列车、3趟西贡—三圻列车以及5趟河内—荣市列车，以满足民众新春出游需求。
+
+標籤：2027丁未年春节、铁路部门、越南国家铁路集团表、优惠政策、票价、西贡—芽庄列车、西贡—三圻列车、河内—荣市列车、河內至西贡列车、售罄

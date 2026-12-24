@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.rfi.fr/cn/</id>
   <title>法廣 RFI 華語（France Médias Monde）</title>
-  <updated>2026-12-24T21:36:08+00:00</updated>
+  <updated>2026-12-24T22:02:01+00:00</updated>
   <author>
     <name>法廣 RFI 華語（France Médias Monde）</name>
   </author>
@@ -303,6 +303,35 @@
     <published>2026-12-24T21:11:53+00:00</published>
   </entry>
   <entry>
+    <id>https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85%E6%8A%A5%E9%81%93/20261224-%E5%B7%9D%E6%99%AE%E6%8E%A5%E5%8F%97nbc%E8%AE%BF%E9%97%AE-%E7%A7%B0%E6%95%B0%E5%91%A8%E5%86%85%E5%86%B3%E5%AE%9A%E6%98%AF%E5%90%A6%E5%AF%B9%E5%8F%A4%E5%B7%B4%E9%87%87%E5%8F%96%E5%86%9B%E4%BA%8B%E8%A1%8C%E5%8A%A8</id>
+    <title>川普接受NBC访问　称数周内决定是否对古巴采取军事行动</title>
+    <updated>2026-12-24T22:02:01+00:00</updated>
+    <author>
+      <name>RFI - 法国国际广播电台</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"/>
+</p>
+<p>（法新社华盛顿24日电）    美国总统川普今天表示，他将在「未来几周内」决定是否对古巴采取军事行动。这番说法显示，川普预期不会在年底前对古巴发动军事干预。
+</p>
+<p>发表时间： 24/12/2026 - 23:02
+</p>
+<p>川普（Donald Trump）在平安夜接受美国国家广播公司新闻网（NBC News）电话访问时说：「我们还不知道，但未来几周内就会有定论。」
+</p>
+<p>他表示，「没人知道」美国若对古巴采取军事行动，是否会促使古巴共产政权发生更迭。川普政府近一年来持续施压古巴，试图达成这个目标。
+</p>
+<p>川普又说：「我们不知道他们是否正在制造武器或其他东西，但我们会查清楚。」
+</p>
+<p>这番谈话显示，川普预期不会在年底前对古巴发动军事干预。先前有媒体报导，川普政府可能正考虑在年底前采取行动。
+</p>
+<p>对此，古巴总统狄亚士－卡奈（Miguel Diaz-Canel）警告，如果有任何军队攻击古巴，侵略者将面临「人间炼狱」。
+</p>
+<p>美军本周宣布在古巴东南沿海的关达那摩湾（Guantanamo Bay）美国海军基地附近举行演习，但未透露演习规模与持续时间，使紧张情势进一步升高。
+</p>]]></content>
+    <link href="https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85%E6%8A%A5%E9%81%93/20261224-%E5%B7%9D%E6%99%AE%E6%8E%A5%E5%8F%97nbc%E8%AE%BF%E9%97%AE-%E7%A7%B0%E6%95%B0%E5%91%A8%E5%86%85%E5%86%B3%E5%AE%9A%E6%98%AF%E5%90%A6%E5%AF%B9%E5%8F%A4%E5%B7%B4%E9%87%87%E5%8F%96%E5%86%9B%E4%BA%8B%E8%A1%8C%E5%8A%A8"/>
+    <summary>（法新社华盛顿24日电）    美国总统川普今天表示，他将在「未来几周内」决定是否对古巴采取军事行动。这番说法显示，川普预期不会在年底前对古巴发动军事干预。</summary>
+    <published>2026-12-24T22:02:01+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.rfi.fr/cn/%E8%B4%A2%E7%BB%8F%E5%BF%AB%E8%AE%AF/20261224-%E7%BE%8E%E8%82%A1%E5%A4%9A%E6%94%B6%E9%AB%98</id>
     <title>美股多收高</title>
     <updated>2026-12-24T19:32:07+00:00</updated>
@@ -407,33 +436,6 @@
     <link href="https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85%E6%8A%A5%E9%81%93/20261224-%E6%97%A5%E6%9C%AC%E5%89%8D%E8%87%AA%E5%8D%AB%E9%98%9F%E5%86%9B%E5%AE%98%E6%8C%81%E5%88%80%E9%97%AF%E4%B8%AD%E5%9B%BD%E5%A4%A7%E4%BD%BF%E9%A6%86-%E4%B8%9C%E4%BA%AC%E5%9C%B0%E6%96%B9%E6%B3%95%E9%99%A2%E5%88%A4%E5%88%911%E5%B9%B4%E5%8D%8A"/>
     <summary>（法新社东京24日电）    针对前日本自卫队军官村田晃大持刀闯入中国驻日本大使馆一案，日本东京地方法院今天判处其1年6个月拘禁刑，缓刑4年并附带保护观察。……</summary>
     <published>2026-12-24T13:32:02+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.rfi.fr/cn/%E8%B4%A2%E7%BB%8F%E5%BF%AB%E8%AE%AF/20261224-%E7%BE%8E%E6%97%A5%E8%8F%B8%E5%95%86%E6%8F%90%E9%AB%98%E6%94%B6%E8%B4%AD%E4%BB%B7%E7%A0%81-%E8%8B%B1%E5%B8%9D%E5%9B%BD%E8%8F%B8%E8%8D%89%E5%80%BE%E5%90%91%E6%8E%A5%E5%8F%97</id>
-    <title>美日菸商提高收购价码　英帝国菸草倾向接受</title>
-    <updated>2026-12-24T13:02:07+00:00</updated>
-    <author>
-      <name>RFI - 法国国际广播电台</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"/>
-</p>
-<p>（法新社伦敦24日电） 英国菸商帝国菸草（Imperial Brands）今天表示，该公司倾向接受美国奥驰亚（Altria）与日本菸草产业（Japan Tobacco）提出的第5次收购提案。这宗交易估值达302亿英镑（约新台币1兆2751亿元）。
-</p>
-<p>将 RFI 添加到 Google 收藏夹中
-</p>
-<p>以便在搜索结果中优先显示 RFI 的内容。
-</p>
-<p>旗下拥有Davidoff与Golden Virginia等品牌的帝国菸草指出，若收到正式收购提案，董事会将一致建议股东接受。
-</p>
-<p>奥驰亚与日本菸草产业昨天提出每股40英镑的「最终」收购提案，双方磋商期限已延至明年1月15日。
-</p>
-<p>这项交易若完成，将成为菸草业10年来规模最大的收购案之一。面对传统纸菸需求下滑，业者正积极转向电子菸及口含尼古丁产品市场。
-</p>
-<p>帝国菸草执行长帕拉维奇尼（Lukas Paravicini）表示：「这份最佳且最终提案的财务条款，反映出帝国菸草作为一家成长中且现金创造能力极强企业的实力。」
-</p>]]></content>
-    <link href="https://www.rfi.fr/cn/%E8%B4%A2%E7%BB%8F%E5%BF%AB%E8%AE%AF/20261224-%E7%BE%8E%E6%97%A5%E8%8F%B8%E5%95%86%E6%8F%90%E9%AB%98%E6%94%B6%E8%B4%AD%E4%BB%B7%E7%A0%81-%E8%8B%B1%E5%B8%9D%E5%9B%BD%E8%8F%B8%E8%8D%89%E5%80%BE%E5%90%91%E6%8E%A5%E5%8F%97"/>
-    <summary>（法新社伦敦24日电）    英国菸商帝国菸草（Imperial Brands）今天表示，该公司倾向接受美国奥驰亚（Altria）与日本菸草产业（Japan……</summary>
-    <published>2026-12-24T13:02:07+00:00</published>
   </entry>
   <entry>
     <id>https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261224-%E4%B8%AD%E5%9B%BD%E8%AF%81%E5%AE%9E%E4%B8%AD%E7%BE%8E%E8%B4%B8%E6%98%93%E4%BC%91%E6%88%98%E5%BB%B6%E8%87%B3%E6%98%8E%E5%B9%B47%E6%9C%88</id>
