@@ -42,9 +42,9 @@
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612113111142.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F4c%2F49%2F3d%2F784c493d743ff7aa7823ef9c97d81527.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/78/4c/49/3d/784c493d743ff7aa7823ef9c97d81527.webp"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612243115491.jpg&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612243115491.jpg"></div>
 
 標籤：便當、花蓮、丼飯、棄單
 
@@ -56,7 +56,7 @@
 
 勞力士名錶「金皮蛋」90萬起標！ 彰化分署1/5拍賣、開放現場賞錶
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F04%2Fd0%2F0b%2Fd4%2F04d00bd477837fe263d3ac5f6560dc57.webp&q=1"></div><p align="center"><em>(圖/翻攝自 法務部行政執行署彰化分署)</em></p>
+<div align="center"><img src="https://www.cts.com.tw/data/images/04/d0/0b/d4/04d00bd477837fe263d3ac5f6560dc57.webp"></div><p align="center"><em>(圖/翻攝自 法務部行政執行署彰化分署)</em></p>
 
 法務部行政執行署彰化分署受台灣彰化地方檢察署囑託，辦理檢察囑託扣押物變價，將於明年1月5日上午 10 時，在彰化縣警察局一樓中庭公開拍賣勞力士(ROLEX)俗稱「金皮蛋」手錶 1 只，起標價為新台幣 90 萬元，歡迎喜愛名錶及有意收藏的民眾把握機會，踴躍到場競標。
 
@@ -66,11 +66,11 @@
 
 彰化分署表示，透過檢察機關與行政執行機關的專業分工，辦理偵查中扣押物變價，除有助於維護扣押物之經濟價值，亦能減少長期保管所衍生的負擔。彰化分署提醒，拍賣標的以現場實物為準，分署不負物之瑕疵擔保責任，民眾應於競標前自行確認手錶及相關配件之現況，詳細應買資格、繳款方式及注意事項，請參閱拍賣公告。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F3f%2Ff0%2F04%2F80%2F3ff00480c95d287e5e0ab7d0b8fafdf9.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/3f/f0/04/80/3ff00480c95d287e5e0ab7d0b8fafdf9.webp"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612243115347.jpg"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115331.jpg&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115331.jpg"></div>
 
 標籤：拍賣、彰化、手錶、勞力士
 
@@ -82,7 +82,7 @@
 
 華視綜藝大放異彩！MyVideo年度節目排行《週末最強大》勇奪冠軍
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fdd%2F2f%2F15%2F82%2Fdd2f158225c09de6ab81335a260f02df.webp&q=75"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/dd/2f/15/82/dd2f158225c09de6ab81335a260f02df.webp"></div>
 
 華視綜藝節目再傳捷報！台灣大哥大 MyVideo 昨（ 22 日）公布 2026 年度影音排行榜，華視綜藝節目表現亮眼，由胡瓜、陳亞蘭、歐漢聲（歐弟）聯手主持的《週末最強大》第二季勇奪年度節目冠軍，大型跨國選秀節目《宇宙啦啦隊》也拿下年度節目榜第四名，華視兩大綜藝節目雙雙挺進年度前五強。今年 MyVideo 全年累積觀看次數突破 2.2 億次，台灣原創綜藝更一舉包辦年度節目榜前五名。從融合台灣本土文化的歌中劇與古裝短劇，到結合台韓娛樂產業資源的偶像養成選秀，華視展現多元節目製作實力，也讓優質原創內容在 OTT 影音平台持續發揮影響力。
 
@@ -108,7 +108,7 @@
 
 從《週末最強大》傳承台灣本土綜藝文化，到《宇宙啦啦隊》打造跨國偶像養成舞台，華視兩大綜藝節目雙雙躋身 OTT 影音平台年度前五強，不僅獲得觀眾肯定，也展現華視節目的跨平台影響力與長尾收視效應。華視將持續深耕台灣原創內容，透過多元題材、文化傳承與創新製作，為觀眾帶來更多精彩的優質節目。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F43%2F18%2F13%2F82%2F431813823cf7bda4faa69fdcee8c25a2.webp&q=1"></div>
+<div align="center"><img src="https://www.cts.com.tw/data/images/43/18/13/82/431813823cf7bda4faa69fdcee8c25a2.webp"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/7b/c9/74/cd/7bc974cd1278530319576643326a4e3d.webp"></div>
 
@@ -144,7 +144,7 @@
 
 *2026-12-24 20:05｜華視新聞網*
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115679.jpg"></div><p align="center"><em>大S信義區豪宅3.4億賣出 持有約10年.賠售2020萬</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115679.jpg&q=1"></div><p align="center"><em>大S信義區豪宅3.4億賣出 持有約10年.賠售2020萬</em></p>
 
 已故藝人大S徐熙媛，在生前2016年，購入位在信義計劃區的豪宅台北信義，以3億4168萬元轉售了，與購入價格相比，賠售2千多萬元。對此專家也分析，有些屋主繼承取得房產，為了避免家產、遺產等爭議，可能會急於拋售，這樣的物件，通常價格上也會比較有議價空間。
 
@@ -154,11 +154,11 @@
 
 房產專家賴志昶說：「在繼承取得這樣子的物件之後呢，有可能會有一些家產啊，或者說遺產的爭議，那在這種情況之下呢，他如果急於脫手，他就可能會在價格上面，會有相當大的議價空間。」明星動向外界關注，生前持有的豪宅如今賠價轉售，背後原因也引發粉絲好奇。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610063086706.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202610%2F202610063086706.jpg&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115656.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115656.jpg&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115657.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115657.jpg&q=75"></div>
 
 標籤：豪宅、大s、賠售
 
@@ -190,7 +190,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612103110527.jpg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612093110285.jpg&q=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612093110285.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612073109458.jpg&q=75"></div>
 
@@ -234,7 +234,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115703.jpg&q=1"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612243115708.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612243115708.jpg&q=1"></div>
 
 標籤：彰化、傳承、手藝、傳統工藝、花
 
@@ -244,25 +244,25 @@
 
 *2026-09-04 16:57｜華視新聞網*
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/b3/74/04/9c/b374049c4ee736dd81b9972ea131efa3.webp"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
 
 電源雙雄台達電和光寶科，近期股價表現兩樣情！台達電漲幅壓抑，光寶科卻逆勢大漲，半年來漲幅將近一倍，讓不少台達電投資人感到無奈。資深分析師蔡明翰分析，不同屬性的投資人，就會做出不一樣的選擇，以目前盤勢來看，光寶科適合短線操作，長線還是選擇台達電。
 
 蔡明翰比對台達電和光寶科優勢並指出，台達電是AI電力基礎建設龍頭，台達電護城河較深且廣，盈餘能見度高；光寶科集中於特定強勢產品，盈餘快速改善但波動較大。他進一步解釋，光寶科因為現在基期低，所以相對比較有成長空間，但波動也會因此變大。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/56/c9/a7/f7/56c9a7f7eb6f129b5b88145d3ae7c7ec.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2Fc9%2Fa7%2Ff7%2F56c9a7f7eb6f129b5b88145d3ae7c7ec.webp&q=75"></div>
 
 從未來預估獲利成長幅度來看，資料顯示，台達電去年EPS成長幅度是70%，2026年再成長77%，甚至到2027年還有58.5%的成長幅度；光寶科2025年EPS成長幅度是27%，2026年成長52%，2027年成長13.5%。以目前的預估來看，長線來看，台達電是較有成長潛力，光寶科則是反映今年營收的成長。
 
 蔡明翰建議，剛進買進台達電的投資人，若是閒錢這筆資金最好抱到年底，相對來說風險會比較低，如果只是1-2週的時間，短線較難獲利。總結而言，短線可考慮光寶科，長線則建議選擇市占率高且技術層次較佳的台達電。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/9c/dd/bd/bd/9cddbdbd22b3b6add211a92a895eb033.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/08/43/d8/d7/0843d8d77eac5b29a7a20afbc211919d.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/4a/bc/7d/19/4abc7d19a49365468cb4b9555476a3d6.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115679.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115679.jpg&q=1"></div>
 
 標籤：台達電、盧燕俐、鈔錢部署
 
@@ -336,11 +336,11 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202602/20260228-1266964.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612243115712.jpg"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115703.jpg"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115703.jpg&q=1"></div>
 
 標籤：宜蘭、環境、博覽會、永續
 

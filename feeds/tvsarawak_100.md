@@ -182,32 +182,6 @@ Bagaimanapun tuan rumah tidak berputus asa untuk bangkit dengan kemenangan berga
 
 
 ---
-### Mayat reput ditemukan dalam rumah di Jalan Matang
-
-*2026-12-24 06:53｜TVS*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-KUCHING-JBPM-MAYATREPUT.jpg&q=75"></div>
-
-KUCHING, 24 Dis: Seorang individu ditemukan meninggal dunia dalam keadaan mayat telah reput di sebuah rumah di Inspire Villa, Jalan Matang, di sini, pagi tadi.
-
-Penemuan itu dibuat selepas pasukan bomba membantu pihak polis membuka pintu rumah berkenaan yang didapati berkunci bagi membolehkan pemeriksaan dan pencarian dilakukan.
-
-Menurut Pusat Gerakan Operasi (PGO) Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak, pihaknya menerima panggilan bantuan daripada polis pada jam 10.44 pagi.
-
-“Seramai tujuh anggota dari Balai Bomba dan Penyelamat (BBP) Padungan bersama sebuah jentera Fire Rescue Tender (FRT) dan sebuah Emergency Medical Rescue Services (EMRS) digerakkan ke lokasi.
-
-“Pasukan bomba tiba di lokasi pada jam 11 pagi dan berjaya membuka pintu rumah berkenaan bagi membolehkan pihak polis menjalankan pemeriksaan lanjut,” kata kenyataan itu.
-
-Hasil pemeriksaan bersama pihak polis menemukan seorang mangsa yang telah meninggal dunia dengan keadaan mayat dilaporkan sudah reput.
-
-Bagaimanapun, pihak bomba tidak menjalankan kerja-kerja mengangkat atau mengalihkan mangsa kerana bantuan operasi hanya melibatkan pembukaan pintu rumah.
-
-Operasi yang diketuai PBK I Muhammad Nuruddin Mohd Yunus itu dikawal pada jam 11.20 pagi sebelum ditamatkan sepenuhnya pada jam 11.42 pagi.
-
-Kes seterusnya diserahkan kepada pihak polis untuk tindakan dan siasatan lanjut. – TVS
-
-
----
 ### 碳山观音堂珍藏古老符咒 木雕刻印板见证文化传承
 
 *2026-12-24 10:34｜Jeeridyne*
@@ -238,7 +212,33 @@ Kes seterusnya diserahkan kepada pihak polis untuk tindakan dan siasatan lanjut.
 
 历经岁月洗礼，碳山观音堂不仅是善信寄托信仰的场所，也承载着古晋华人社会的历史记忆与文化情怀。庙内珍藏的古老文物，更为后人认识传统宗教文化与民间信仰，提供了珍贵历史线索。
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-4.28.32-PM-1.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>方文祥展示碳山观音堂珍藏的一对古老木块雕刻符咒刻印板。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-4.28.32-PM-1.jpeg&q=75"></div><p align="center"><em>方文祥展示碳山观音堂珍藏的一对古老木块雕刻符咒刻印板。</em></p>
+
+
+---
+### Mayat reput ditemukan dalam rumah di Jalan Matang
+
+*2026-12-24 06:53｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-KUCHING-JBPM-MAYATREPUT.jpg&q=75"></div>
+
+KUCHING, 24 Dis: Seorang individu ditemukan meninggal dunia dalam keadaan mayat telah reput di sebuah rumah di Inspire Villa, Jalan Matang, di sini, pagi tadi.
+
+Penemuan itu dibuat selepas pasukan bomba membantu pihak polis membuka pintu rumah berkenaan yang didapati berkunci bagi membolehkan pemeriksaan dan pencarian dilakukan.
+
+Menurut Pusat Gerakan Operasi (PGO) Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sarawak, pihaknya menerima panggilan bantuan daripada polis pada jam 10.44 pagi.
+
+“Seramai tujuh anggota dari Balai Bomba dan Penyelamat (BBP) Padungan bersama sebuah jentera Fire Rescue Tender (FRT) dan sebuah Emergency Medical Rescue Services (EMRS) digerakkan ke lokasi.
+
+“Pasukan bomba tiba di lokasi pada jam 11 pagi dan berjaya membuka pintu rumah berkenaan bagi membolehkan pihak polis menjalankan pemeriksaan lanjut,” kata kenyataan itu.
+
+Hasil pemeriksaan bersama pihak polis menemukan seorang mangsa yang telah meninggal dunia dengan keadaan mayat dilaporkan sudah reput.
+
+Bagaimanapun, pihak bomba tidak menjalankan kerja-kerja mengangkat atau mengalihkan mangsa kerana bantuan operasi hanya melibatkan pembukaan pintu rumah.
+
+Operasi yang diketuai PBK I Muhammad Nuruddin Mohd Yunus itu dikawal pada jam 11.20 pagi sebelum ditamatkan sepenuhnya pada jam 11.42 pagi.
+
+Kes seterusnya diserahkan kepada pihak polis untuk tindakan dan siasatan lanjut. – TVS
 
 
 ---

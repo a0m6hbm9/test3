@@ -14,11 +14,19 @@ Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appea
 
 
 ---
-### Flu cases in hospital ease ahead of Christmas but numbers remain high
+### Christmas Eve storms bring flight chaos and flood warnings to US
 
-*2026-12-24 12:08*
+*2026-12-24 21:22*
 
-Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England.
+Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.
+
+
+---
+### Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station
+
+*2026-12-24 20:54*
+
+Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.
 
 
 ---
@@ -30,11 +38,11 @@ A country music superstar, a British cinema icon and a US civil rights pioneer a
 
 
 ---
-### At least 19 people killed in suicide bombing at Pakistan funeral
+### Exceptionally mild Christmas puts century-old record at risk
 
-*2026-12-24 15:31*
+*2026-12-24 13:22*
 
-Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.
+Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.
 
 
 ---
@@ -46,11 +54,19 @@ Australians shared footage of the summer snowfall in the Snowy Mountains, home t
 
 
 ---
-### Where's Santa? Follow his sleigh with US military's annual tracker
+### Flu cases in hospital ease ahead of Christmas but numbers remain high
 
-*2026-12-24 18:08*
+*2026-12-24 12:08*
 
-The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.
+Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England.
+
+
+---
+### At least 19 people killed in suicide bombing at Pakistan funeral
+
+*2026-12-24 15:31*
+
+Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.
 
 
 ---
@@ -70,19 +86,11 @@ More than 300 people have been served a free Christmas eve meal at Birmingham's 
 
 
 ---
-### Nasa shares image of 'Christmas Tree' star cluster
+### Where's Santa? Follow his sleigh with US military's annual tracker
 
-*2026-12-24 14:22*
+*2026-12-24 18:08*
 
-The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.
-
-
----
-### Exceptionally mild Christmas puts century-old record at risk
-
-*2026-12-24 13:22*
-
-Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.
+The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.
 
 
 ---

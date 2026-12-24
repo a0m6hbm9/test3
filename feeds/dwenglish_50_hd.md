@@ -1,3 +1,13 @@
+### Storms spark US holiday travel chaos
+
+*2026-12-24 21:31*
+
+Thousands of flights have been delayed or grounded at one of the busiest times of the year for air travel.
+
+標籤：News
+
+
+---
 ### Ukraine: Zelenskyy, Putin say Christmas ceasefire is holding
 
 *2026-12-24 18:59*
@@ -183,16 +193,6 @@ The military-backed leader of the Buddhist-majority country said the truce would
 *2026-12-23 14:15*
 
 A deadly attack on Pakistan's Reko Diq copper and gold project, amid other violent incidents in Balochistan, have renewed doubts regarding Islamabad's plans to become a major player in the global minerals market.
-
-標籤：World
-
-
----
-### DR Congo: Fighting threatens efforts to contain Ebola
-
-*2026-12-23 13:41*
-
-As Ebola spreads in eastern DR Congo, fighting is forcing families from their homes and blocking humanitarian access. The WHO is calling for truces to help health workers contain the outbreak.
 
 標籤：World
 

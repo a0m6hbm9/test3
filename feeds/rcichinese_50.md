@@ -1,8 +1,110 @@
+### 2026年加中關系大事回顧
+
+*2026-12-24 21:20*
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/drapeaux-chine-canada.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>加拿大及中國旗幟。</em></p>
+
+2026年是加中關系經歷多年冰封與摩擦后迎來重大轉折與解凍的一年。 照片：getty images/istockphoto / ronniechua
+
+2026年是加中關系經歷多年冰封與摩擦后迎來重大轉折與解凍的一年。
+
+照片：getty images/istockphoto / ronniechua
+
+2026年加中關系，有以下重點值得重溫：
+
+2026年1月14至17日，總理卡尼應邀對中國進行正式訪問，是上任以來首次訪華。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/canada-mark-carney-visite-chine-pekin.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>總理卡尼應邀到中國。</em></p>
+
+2026年1月，總理卡尼應邀對中國進行正式訪問，是自2017年以來加拿大總理再次官式訪華。 照片：Reuters / Carlos Osorio
+
+2026年1月，總理卡尼應邀對中國進行正式訪問，是自2017年以來加拿大總理再次官式訪華。
+
+照片：Reuters / Carlos Osorio
+
+1月16日，中國國家主席習近平在北京人民大會堂會見卡尼，雙方發表聯合聲明，正式宣布重啟中斷八年的加中 戰略伙伴關系 ，推進 新型戰略伙伴關系 。
+
+此行被視為兩國關系邁向 新時代 的標志。訪華期間，卡尼重申加拿大政府堅定奉行 一個中國 政策，愿意在相互尊重的基礎上加強各領域對話。
+
+雙方又簽署涵蓋經貿、能源、公共安全等領域的合作協議。高層互動迅速打破了過去數年的外交僵局，為全年雙邊各層級的務實合作奠定了政治基礎。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/carney-xi-chine-relations.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>加拿大總理卡尼會見中國國家主席習近平。</em></p>
+
+卡尼11月再赴深圳出席第33屆亞太經合組織（APEC）領導人非正式會議，在一年內兩度踏上中國土地。 照片：La Presse canadienne / Adrian Wyld
+
+卡尼11月再赴深圳出席第33屆亞太經合組織（APEC）領導人非正式會議，在一年內兩度踏上中國土地。
+
+照片：La Presse canadienne / Adrian Wyld
+
+到11月，卡尼再赴中國深圳，出席第33屆亞太經合組織（APEC）領導人非正式會議，在一年內兩度踏上中國土地。
+
+經貿議題是2026年加中關系改善的核心。在美國總統特朗普揮舞關稅大棒、對加拿大汽車、鋼鐵、鋁及軟木等產品加征高額關稅的背景下，加拿大加速推進出口市場多元化，中國作為全球第二大經濟體成為關鍵方向。
+
+中國自2026年3月起， 暫停對原產于加拿大的菜籽粕、豌豆、龍蝦和螃蟹等16個稅號商品加征此前實施的報復性關稅，并恢復進口加拿大牛肉 。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/transit/16x9/recolte-du-ble-et-du-canola-dans-la-region-de-riviere-la-paix-en-alberta-dji0323photoemilioa.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>油菜籽田。</em></p>
+
+中國自今年3月起，暫停對原產于加拿大的菜籽粕等商品加征報復性關稅。 照片：Radio-Canada / Emilio Avalos
+
+中國自今年3月起，暫停對原產于加拿大的菜籽粕等商品加征報復性關稅。
+
+照片：Radio-Canada / Emilio Avalos
+
+11月，雙方經貿關系再傳來好消息。中國商務部部長王文濤與加拿大國際貿易部長西杜（Maninder Sidhu）在北京宣布將原定于年底到期的互免關稅措施延長至2028年底。而加拿大的 豬肉及部分海產亦獲得中國關稅減免，以換取更多中國鋼鐵和鋁產品獲準進入加拿大市場 。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/voiture-electrique-chine-vus-usine.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中國制電動車。</em></p>
+
+加拿大消費者對中國電動車普遍表示歡迎。 照片：Associated Press / Chinatopix
+
+照片：Associated Press / Chinatopix
+
+在雙邊最敏感的電動車領域，雙方于一月達成初步安排。自2026年3月起，加拿大 取消了2024年實施的中國產電動車100%統一附加稅，改為給予配額，在首年批準4.9萬輛中國電動車以6.1%的最惠國稅率進口加拿大 。
+
+雖然有業界警告中國制電動車或 構成數據隱私威脅 ，但加拿大消費者對中國電動車普遍表示歡迎，希望能購買更經濟的車型。
+
+盡管對華關系顯著回暖，但加拿大在2026年始終試圖在 對華接觸 與 對美協調 之間尋找微妙平衡。
+
+一月底，面對美國威脅若加中達成自貿協定，便將對加拿大征收100%關稅的警告，卡尼公開明確表示 加拿大無意與中國達成自由貿易協議 。他強調加中關系并非要取代現有的北美貿易框架。
+
+三月，卡尼在訪問澳洲時再重申， 會與中國設定安全“護欄” ，在人工智能、關鍵礦產、國防等領域方面，不會與中國有深入合作。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/us-president-donald-trump-and-prime-minister-mark-carney.png?w=800&ssl=1&quality=75"></div><p align="center"><em>美國總統特朗普與總理卡尼。</em></p>
+
+美國總統特朗普與總理卡尼7月8日在土耳其安卡拉（Ankara）出席北約（NATO）領導人峰會期間合影。 照片：(Yves Herman/Reuters)
+
+美國總統特朗普與總理卡尼7月8日在土耳其安卡拉（Ankara）出席北約（NATO）領導人峰會期間合影。
+
+照片：(Yves Herman/Reuters)
+
+只是，華盛頓已發出微言。11月美國最高貿易談判代表格里爾（Jamieson Greer）形容， 加中日益密切的貿易關系“令人擔憂” 。
+
+而在人權議題與國家安全方面，渥太華仍保留其既定立場。2026年底，香港國安法下的囚犯、蘋果日報創辦人黎智英送院，及香港民主活動人士黃之鋒再被重判10年后， 加拿大全球事務部亦有連同其他國家發聲 ，呼吁釋放兩人。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/taiwan-canada.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>加拿大和臺灣旗幟。</em></p>
+
+一項渥太華遲遲未肯簽署的加拿大臺灣貿易安排協議，被指是和中方施壓有關。 照片：Getty Images / Oleksii Liskonih
+
+一項渥太華遲遲未肯簽署的加拿大臺灣貿易安排協議，被指是和中方施壓有關。
+
+照片：Getty Images / Oleksii Liskonih
+
+不過，加拿大也被評在不同事宜上對中國有所退讓，以免影響關系。當中包括一月卡尼訪華前，兩名本來在臺灣訪問的自由黨議員在收到政府建議后， 縮短了行程匆匆回到加拿大 。
+
+在每年悍念六四事件的聲明上，今年加拿大全球事務部被指在發布社交媒體帖文前， 對其進行修改 ，包括使用上鎮壓（crackdown）而非屠殺（massacre）一詞。
+
+此外，一項近兩年前已敲定的加拿大臺灣貿易安排協議，渥太華 被指一直遲遲未肯簽署落實 。
+
+有人權組織代表擔心，加拿大因貿易而忘掉了中國惡劣的人權記錄，包括外國 干涉加拿大選舉及跨國鎮壓 等嚴重影響本國的問題。
+
+面對批評，卡尼本月表示，視中國為戰略伙伴而非停止對話， 可令加拿大對中國擁有一定”談判籌碼” 。
+
+
+---
 ### 【分析】加拿大安全專家建議：如何應對可能的網絡攻擊？
 
 *2026-12-23 19:52*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fanonymous-attack-computer-center-concept-confidential-cyber-digi.jpg&q=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/anonymous-attack-computer-center-concept-confidential-cyber-digi.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
 
 面對可能的網絡攻擊，我們應該怎么做？ 照片：getty images/istockphoto / Urupong
 
@@ -16,7 +118,7 @@
 
 渥太華卡爾頓大學外交關系與國家安全專家、副教授史蒂芬妮.卡爾文（Stephanie Carvin）接受加廣采訪時分析說，其實，十月份以來，我們就看到了大量的網絡攻擊，甚至因此出現了一個詞叫 黑色十月 （Black October）。這是因為出現了一批新的人工智能（AI）工具，它們能夠利用許多已知的攻擊手段，但執行起來速度極快，而且極難阻止。所以，我們現在看到的很多網絡攻擊在技術上未必有多么創新，但它們能夠利用系統漏洞，以前所未有的 速度與激情 向網站發起猛攻，令人們開始擔心，掌控著我們大量關鍵基礎設施的運營技術可能會變得比過去更加脆弱。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F1x1%2Fstephanie-carvin.JPG&q=75"></div><p align="center"><em>woman</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/1x1/stephanie-carvin.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>woman</em></p>
 
 2025年2月，渥太華卡爾頓大學外交關系與國家安全專家、副教授史蒂芬妮.卡爾文（Stephanie Carvin）接受CBC新聞專訪。 照片：Radio-Canada / CBC News
 
@@ -34,7 +136,7 @@
 
 他的最基本建議，不要完全依賴電腦和手機，把重要銀行信息，密碼，電話號碼記在一個小本子上。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F1x1%2Fmichel-juneau-katsuya-44866.jpg&q=75"></div><p align="center"><em>Michel Juneau-Katsuya</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/1x1/michel-juneau-katsuya-44866.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Michel Juneau-Katsuya</em></p>
 
 加拿大安全情報局（CSIS）前亞太地區主任米歇爾·朱諾-勝谷接受加拿大廣播公司（Radio-Canada）的采訪。 照片：Radio-Canada / Radio-Canada / Olivier Lalande
 
@@ -52,7 +154,7 @@
 
 卡爾文特別強調，社會韌性的反應之一就是，不要讓自己的日常情緒陷入焦慮擔憂，正值假日，大家該怎么享受假期，就怎么享受，和家人團聚、旅行和美食等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ffederal-agency-cybersecurity-sensors-canada-north.png&q=75"></div><p align="center"><em>A building is shown behind its reflection in the water.</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/federal-agency-cybersecurity-sensors-canada-north.png?w=800&ssl=1&quality=75"></div><p align="center"><em>A building is shown behind its reflection in the water.</em></p>
 
 圖為位于渥太華的加拿大通信安全局（CSEC）辦公大樓。 照片：La Presse canadienne / Sean Kilpatrick
 
@@ -76,7 +178,7 @@
 
 他還稱，從軍事角度來看，關鍵基礎設施絕對是極其重要的。而且，在某種程度上，你甚至不一定需要處于戰爭狀態—— 你可以在一個國家內部制造足夠大的混亂，基本上牽制住他們所有的精力，讓他們忙著保護關鍵基礎設施；而當他們忙于應付這些時，就沒法和你競爭了，這就給了你戰略優勢。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fgary-anandasangaree-nathalie-provost.JPG&q=75"></div><p align="center"><em>Gary Anandasangaree s'exprime derrière un lutrin devant des micros tandis que Nathalie Provost se tient à ses côtés.</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/gary-anandasangaree-nathalie-provost.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>Gary Anandasangaree s'exprime derrière un lutrin devant des micros tandis que Nathalie Provost se tient à ses côtés.</em></p>
 
 公共安全部長阿南達桑加里（Gary Anandasangaree） 照片：La Presse canadienne / Adrian Wyld
 
@@ -84,15 +186,13 @@
 
 照片：La Presse canadienne / Adrian Wyld
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fcanadian-banks-cash.png&q=75"></div><p align="center"><em>一名市民在使用自動取款機。</em></p>
-
 
 ---
 ### 有加拿大銀行出現短暫現金短缺，專家稱勿杞人憂天
 
 *2026-12-24 16:44*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fcanadian-banks-cash.png&q=75"></div><p align="center"><em>一名市民在使用自動取款機。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/canadian-banks-cash.png?w=800&ssl=1&quality=75"></div><p align="center"><em>一名市民在使用自動取款機。</em></p>
 
 周三，一名市民在多倫多伊頓中心（Eaton Centre）使用自動取款機。 照片：(Alex Lupul/CBC)
 
@@ -110,7 +210,7 @@
 
 專家表示，對近期網絡攻擊的關注，加上假日購物季的需求，或因此令部分銀行的現金供應受壓。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fcommerce-noel-fetes.jpg&q=75"></div><p align="center"><em>女子在購物。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/commerce-noel-fetes.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>女子在購物。</em></p>
 
 專家表示，假日購物季的需求，也是令部分銀行現金供應受壓的原因。 照片：Getty Images / Olga Rolenko
 
@@ -150,7 +250,7 @@
 
 *2026-12-24 16:05*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjimmy-lai-magnat-presse-hong-kong.jpg&q=75"></div><p align="center"><em>《蘋果日報》創辦人黎智英。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/jimmy-lai-magnat-presse-hong-kong.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>《蘋果日報》創辦人黎智英。</em></p>
 
 因國安法罪名在香港被判刑20年的《蘋果日報》創辦人黎智英，目前正留院治療。 照片：Getty Images / Anthony Kwan
 
@@ -198,7 +298,7 @@
 
 *2026-12-23 21:45*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjensen-huang-trump.png&q=75"></div><p align="center"><em>美國總統特朗普和英偉達（亦稱輝達，Nvidia）首席執行官黃仁勛。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/jensen-huang-trump.png?w=800&ssl=1&quality=75"></div><p align="center"><em>美國總統特朗普和英偉達（亦稱輝達，Nvidia）首席執行官黃仁勛。</em></p>
 
 美國國會日前一致通過芯片出口管制法案，令總統特朗普被夾在中國與兩院議員之間。 照片：(Evan Vucci/Reuters)
 
@@ -214,7 +314,7 @@
 
 此前有報道稱，特朗普及其內閣官員除了為黃仁勛辯護外，更表示愿意向中國出口更多芯片。上周在佛羅里達州舉行的二十國集團（G20）峰會上，特朗普亦被指向中國再次傳達了這一信息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fg20-dirigeants-miami-photo-groupe.JPG&q=75"></div><p align="center"><em>二十國集團（G20）峰會。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/g20-dirigeants-miami-photo-groupe.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>二十國集團（G20）峰會。</em></p>
 
 此前有報道稱，美國總統特朗普在上周的二十國集團（G20）峰會上，曾向中國表示愿意出口更多芯片。 照片：Reuters / Jonathan Ernst
 
@@ -232,7 +332,7 @@
 
 據中國官方通訊社新華社報道，中國商務部發言人表示，如果美國一意孤行推行出口機制，中方 將堅決采取反制措施，維護自身主權、安全和發展利益 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fnvidia-chine-puces-electroniques-contre-mesures.JPG&q=75"></div><p align="center"><em>芯片和中國國旗。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/nvidia-chine-puces-electroniques-contre-mesures.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>芯片和中國國旗。</em></p>
 
 對于美國或收緊芯片出口，中國沒有具體說明將采取甚么報復措施，但外界普遍猜測的一個選項是收緊稀土元素出口。 照片：Reuters / Dado Ruvic
 
@@ -274,13 +374,15 @@
 
 *2026-12-23 17:12*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fguerre-ukraine-frappe-drone.jpg&q=75"></div><p align="center"><em>烏克蘭基輔（Kyiv）遭俄軍空襲后的受損車輛和一棟居民樓。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/guerre-ukraine-frappe-drone.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>烏克蘭基輔（Kyiv）遭俄軍空襲后的受損車輛和一棟居民樓。</em></p>
 
 俄羅斯向烏克蘭發動襲擊，損壞了一棟加拿大政府工作人員居住的大樓，幸所有人員安全。圖為基輔市內受損情況。 照片：afp via getty images / SERHII DILIN
 
 俄羅斯向烏克蘭發動襲擊，損壞了一棟加拿大政府工作人員居住的大樓，幸所有人員安全。圖為基輔市內受損情況。
 
 照片：afp via getty images / SERHII DILIN
+
+周二俄羅斯對烏克蘭基輔（Kyiv）發動的無人機襲擊，損壞了一棟加拿大政府工作人員住所所在的大樓。外交部長阿南德（Anita Anand）證實，所有人員目前“安然無恙”。
 
 阿南德譴責俄羅斯的襲擊 令人發指 ，并稱 任何針對外交使團及駐外人員的威脅皆無可辯解 。目前加拿大正傳喚俄羅斯駐加拿大大使以明確傳達立場。
 
@@ -292,7 +394,7 @@
 
 在靠近戰爭前線、近幾周遭遇愈發猛烈襲擊的烏克蘭東南部城市扎波羅熱（Zaporizhzhia），襲擊已造成9人死亡。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Frussian-drone-strike-hit-canadian-diplomatic-housing-in-kyiv.png&q=75"></div><p align="center"><em>工作人員正在清理瓦礫。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/russian-drone-strike-hit-canadian-diplomatic-housing-in-kyiv.png?w=800&ssl=1&quality=75"></div><p align="center"><em>工作人員正在清理瓦礫。</em></p>
 
 烏克蘭基輔（Kyiv）周三遭俄方打擊，一所幼兒園受損，一名工作人員正在清理幼兒園內的瓦礫。 照片：(Thomas Peter/Reuters)
 
@@ -308,7 +410,7 @@
 
 數千名基輔居民在地下地鐵站過夜，躲避俄羅斯的空襲。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Frussian-drone-strike-hit-canadian-diplomatic-housing.png&q=75"></div><p align="center"><em>男人從受損房屋旁走過。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/russian-drone-strike-hit-canadian-diplomatic-housing.png?w=800&ssl=1&quality=75"></div><p align="center"><em>男人從受損房屋旁走過。</em></p>
 
 在俄羅斯對烏克蘭發動襲擊期間，基輔（Kyiv）附近的維什霍羅德（Vyshhorod）鎮一處居民區遭到俄方導彈打擊。 照片： (Valentyn Ogirenko/Reuters)
 
@@ -336,7 +438,7 @@
 
 *2026-12-23 16:26*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-premiere%2F16x9%2Fpluson-western-clint-eastwood.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-premiere/16x9/pluson-western-clint-eastwood.png?w=800&ssl=1&quality=75"></div>
 
 Clint Eastwood 在 1967年電影《黃金三鏢客》（或譯 獨行俠決斗地獄門, The Good, the Bad and the Ugly）中的經典演出。 照片：Capture d'écran
 
@@ -352,7 +454,7 @@ Clint Eastwood演戲言簡意賅，執導無數，一生參與了超過一百部
 
 除了多年來制作無間外，這位好萊塢元老從無道德制約的西部牛仔、到哲學寓言、再到歷史史詩，始終以美國的暴力歷史為背景，不斷審視和拷問 美國英雄 的形象。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fclint-eastwood-mort-oscars.JPG&q=75"></div><p align="center"><em>Clint Eastwood獲獎。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/clint-eastwood-mort-oscars.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>Clint Eastwood獲獎。</em></p>
 
 2005年，Clint Eastwood在第77屆奧斯卡金像獎頒獎典禮上，憑借電影《百萬寶貝》(或譯 登峰造擊 或 擊情 ，Million Dollar Baby ） 榮獲奧斯卡最佳導演獎。 照片：Reuters / Gary Hershorn
 
@@ -370,7 +472,7 @@ Clint Eastwood 1930年出生在經濟大蕭條時期的舊金山。父親先后�
 
 20世紀60年代，他在導演萊昂內（Sergio Leone）的經典鏢客三部曲（亦稱獨行俠三部曲）中聲名鵲起：《荒野大鏢客》（或譯 獨行俠連環奪命槍, A Fistful of Dollars） 《黃昏雙鏢客》（或譯 獨行俠江湖伏霸, For a Few Dollars More） 和《黃金三鏢客》（或譯 獨行俠決斗地獄門, The Good, the Bad and the Ugly）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fclint-eastwood-cannes-cinema-presse.jpg&q=75"></div><p align="center"><em>Clint Eastwood爬在桌上。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/clint-eastwood-cannes-cinema-presse.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Clint Eastwood爬在桌上。</em></p>
 
 1985年，Clint Eastwood帶著執導電影 Pale Rider參加戛納電影節（亦稱康城電影節, Cannes Film Festival）。 照片：Getty Images / AFP / RAPH GATTI ET DOMINIQUE FAGET
 
@@ -384,7 +486,7 @@ Clint Eastwood 1930年出生在經濟大蕭條時期的舊金山。父親先后�
 
 Clint Eastwood的作品總是圍繞他所珍視的主題：個體對抗集體的孤獨、碾碎人性的體制、忠誠、謊言與真相。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fclint-eastwood-deces-cinema-hollywood.jpg&q=75"></div><p align="center"><em>Clint Eastwood。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/clint-eastwood-deces-cinema-hollywood.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Clint Eastwood。</em></p>
 
 Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢不同，但無阻他獲圈內人的尊敬。 照片：Getty Images / ROBYN BECK
 
@@ -397,42 +499,6 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 他支援典型崇尚個人自由的美國傳統，亦因此對槍支懷有濃厚的興趣。但他作品的內在述說的，并非簡單開槍解決一切，而是反戰與好和平的。
 
 即使來到暮年，Clint Eastwood依然保持著 一年一部電影 的節奏。2021年，他在接受《洛杉磯時報》（Los Angeles Times）訪問時說： 為什么我90多歲了還在工作？我已經到了會問自己‘夠了嗎’的階段，但還沒有到達覺得‘夠了’的地步。
-
-
----
-### 統計局：每五個加拿大人就有一個曾遭歧視
-
-*2026-12-22 21:43*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fimmigration-ceremonie-citoyennete-nouveaux-canadiens-immigrants.JPG&q=75"></div><p align="center"><em>不同族裔的人手持加拿大國旗。</em></p>
-
-加拿大統計局今日發表報告，指2025年約五分之一的15歲及以上加拿大人經歷過歧視或不公平對待。 照片：La Presse canadienne / Sean Kilpatrick
-
-加拿大統計局今日發表報告，指2025年約五分之一的15歲及以上加拿大人經歷過歧視或不公平對待。
-
-照片：La Presse canadienne / Sean Kilpatrick
-
-加拿大統計局今日發表報告，指2025年約五分之一的15歲及以上加拿大人經歷過歧視或不公平對待。除了族裔及膚色外，也有因宗教信仰而受不公平對待。
-
-統計局進行的《加拿大人安全調查》（Survey on Canadians' Safety），揭示了大眾自述的歧視經歷，當中涵蓋了可能未有向當局報告或未構成刑事犯罪的事件。
-
-調查顯示約五分之一的加拿大人（18.9%）在過去12個月內經歷過歧視或不公平對待。當中最主要原因是種族或膚色（40.2%），其次是族裔或文化（24.2%）。
-
-族裔少數群體、原住民和非族裔少數群體且非原住民人士表示遭受歧視和不公平對待的比例，分別為31.4%，為22.8%，為18.6%。
-
-【評論】最高法就世俗法案裁決 律師：但書條款解讀引發侵蝕少數族裔權利擔憂
-
-除了種族、膚色和文化，性別（22.7%）、外表（21.8%）、年齡（15.7%）、宗教（14.6%）甚至是口音（14%）及語言（13.5%）也是被歧視的原因之一。
-
-加拿大女性感到被歧視或遭不公平對待的人輕微較男性為高，分別為20.7%的17.1%。
-
-在性取向上，同性戀和雙性戀人士亦較異性戀人士表達出更常遭歧視的情況（40.3%和17.5%）。
-
-宗教雖然在調查中并非首要被歧視原因，但卻是警方接到仇恨犯罪的重要動機。出于宗教動機的仇恨犯罪數量，已從2019年的613起增至2025年的1115起。
-
-2025年，近半數（45.9%）加拿大猶太人稱遭受過歧視或不公平對待，其中35.6%是出于宗教原因。其他宗教群體如錫克教徒（31.1%）、印度教徒（28.0%）、佛教徒（27.5%）和穆斯林（25.9%）也有錄得遭歧視的情況，較一般人口被歧視的比率為高（18.9%）。
-
-根據2021年人口普查，基督教是加拿大最普遍的宗教信仰，占總人口的53.3%，但基督教徒報告因宗教受歧視的比例較低（2.3%）。
 
 
 ---
@@ -887,6 +953,8 @@ Le président Donald Trump s'adresse aux journalistes avant de monter à bord d'
 伊朗發生因通貨膨脹經濟惡化而引發的民眾抗議，已造成6人死亡。
 
 伊朗經濟困境引發的示威活動周四蔓延至邊遠省份，當局稱，至少有六人喪生，這是此次示威活動首次出現死亡事件。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/anonymous-attack-computer-center-concept-confidential-cyber-digi.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
 
 
 ---
@@ -3364,6 +3432,8 @@ Camille Lee表示，少數族裔所面臨的結構性歧視和社會困境，并
 
 Camille Lee最后表示，她更希望大家在游行結束之后，能夠重新投入自己的學習、工作和生活。作為少數族裔，我們既有為社會作出貢獻的責任，也有獲得平等、尊嚴與安全的權利。這些權利并不取決于我們的學歷、職業或社會地位。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_635%2Fv1%2Fici-info%2F16x9%2Fanonymous-attack-computer-center-concept-confidential-cyber-digi.jpg&q=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
+
 
 ---
 ### 【報道】聲援梁杰財：加拿大多個城市本周六舉行悼念集會
@@ -3666,95 +3736,39 @@ Mia Zhang特別提到，就在梁杰財遇害前的11月6日，紐約法拉盛�
 
 
 ---
-### 卡尼蟬聯加拿大年度新聞人物
+### 統計局：每五個加拿大人就有一個曾遭歧視
 
-*2026-12-21 22:33*
+*2026-12-22 21:43*
 
-有媒體主編表示："不管你喜不喜歡，卡尼重新確立了加拿大的定位，并對美國的關稅威脅做出了適度的回應。"
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/immigration-ceremonie-citoyennete-nouveaux-canadiens-immigrants.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>不同族裔的人手持加拿大國旗。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fprime-minister-mark-carney-disembarks-in-miami.png&q=75"></div><p align="center"><em>總理卡尼離開飛機。</em></p>
+加拿大統計局今日發表報告，指2025年約五分之一的15歲及以上加拿大人經歷過歧視或不公平對待。 照片：La Presse canadienne / Sean Kilpatrick
 
-總理卡尼第二度獲加拿大通訊社評為“年度新聞人物”。 照片：(Adrian Wyld/The Canadian Press)
+加拿大統計局今日發表報告，指2025年約五分之一的15歲及以上加拿大人經歷過歧視或不公平對待。
 
-總理卡尼第二度獲加拿大通訊社評為“年度新聞人物”。
+照片：La Presse canadienne / Sean Kilpatrick
 
-照片：(Adrian Wyld/The Canadian Press)
+加拿大統計局今日發表報告，指2025年約五分之一的15歲及以上加拿大人經歷過歧視或不公平對待。除了族裔及膚色外，也有因宗教信仰而受不公平對待。
 
-總理卡尼連續第二年被加拿大通訊社評為“年度新聞人物”。
+統計局進行的《加拿大人安全調查》（Survey on Canadians' Safety），揭示了大眾自述的歧視經歷，當中涵蓋了可能未有向當局報告或未構成刑事犯罪的事件。
 
-加拿大通訊社每年都會向全國主要新聞機構的主編和新聞總監發放問卷，詢問他們認為誰是當年新聞界最具影響力的人物。
+調查顯示約五分之一的加拿大人（18.9%）在過去12個月內經歷過歧視或不公平對待。當中最主要原因是種族或膚色（40.2%），其次是族裔或文化（24.2%）。
 
-今年初，卡尼在瑞士達沃斯（Davos）世界經濟論壇（World Econimic Forum）上 發表的演講 令全球外交官員注目。加拿大在世界秩序演變中，突然擁有更大話語權。
+族裔少數群體、原住民和非族裔少數群體且非原住民人士表示遭受歧視和不公平對待的比例，分別為31.4%，為22.8%，為18.6%。
 
-新聞網站 La Presse 新聞總監桑特爾（David Santerre）指出： 歷任加拿大總理有否擁有過如此大影響力、獲得如此歡迎、展現出如此強領導力，并在海外引發如此多的討論？只要一問，這次調查的答案就已呼之欲出！
+【評論】最高法就世俗法案裁決 律師：但書條款解讀引發侵蝕少數族裔權利擔憂
 
-在一月份的演講中，卡尼呼吁中等強國團結起來，應對由大國挑起的現有世界秩序破裂。這些大國正將貿易作為針對小國的經濟杠桿。
+除了種族、膚色和文化，性別（22.7%）、外表（21.8%）、年齡（15.7%）、宗教（14.6%）甚至是口音（14%）及語言（13.5%）也是被歧視的原因之一。
 
-FM 103.3電臺的特特羅（Éric Tétreault）說道： 作為一名國家元首，他在國際上的影響力堪稱典范。
+加拿大女性感到被歧視或遭不公平對待的人輕微較男性為高，分別為20.7%的17.1%。
 
-面對美國總統特朗普這位貿易動蕩始作俑者提出的諸多要求，卡尼也拒絕屈服。
+在性取向上，同性戀和雙性戀人士亦較異性戀人士表達出更常遭歧視的情況（40.3%和17.5%）。
 
-雙邊貿易談判時斷時續，拖延了全年。在不必應對白宮時，卡尼奔走到世界各地尋求新的協議，以實現加拿大出口多元化，減少對美國依賴，并拉近與歐盟的關系。
+宗教雖然在調查中并非首要被歧視原因，但卻是警方接到仇恨犯罪的重要動機。出于宗教動機的仇恨犯罪數量，已從2019年的613起增至2025年的1115起。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmark-carney-ursula-von-der-leyen.JPG&q=75"></div><p align="center"><em>總理馬克卡尼與歐盟委員會主席馮德萊恩（Ursula von der Leyen）。</em></p>
+2025年，近半數（45.9%）加拿大猶太人稱遭受過歧視或不公平對待，其中35.6%是出于宗教原因。其他宗教群體如錫克教徒（31.1%）、印度教徒（28.0%）、佛教徒（27.5%）和穆斯林（25.9%）也有錄得遭歧視的情況，較一般人口被歧視的比率為高（18.9%）。
 
-總理馬克卡尼與歐盟委員會主席馮德萊恩（Ursula von der Leyen）在加拿大-歐盟峰會上發言。 照片：The Canadian Press / Christopher Katsarov
-
-總理馬克卡尼與歐盟委員會主席馮德萊恩（Ursula von der Leyen）在加拿大-歐盟峰會上發言。
-
-照片：The Canadian Press / Christopher Katsarov
-
-法語媒體 Le Devoir 主編邁爾斯（Brian Myles）表示： 不管你喜不喜歡，卡尼重新確立了加拿大的定位，并對美國的關稅威脅做出了適度的回應。他是加拿大、魁北克乃至世界其他地區最受矚目的政治人物。
-
-九月向歐洲議會發表的演講中，卡尼呼吁加強與歐洲大陸的聯系，并表示 支持加拿大成為歐盟的第一個關聯成員國 。
-
-在國內方面，卡尼推動通過加快重大基礎設施項目建設的 Ｃ-39法案 ，在多倫多 舉辦了首屆投資峰會 ，并 發布了側重于促進企業投資和提高稅收競爭力的聯邦預算 。
-
-博勵治（Pierre Poilievre）領導的保守黨稱總理頻繁出訪海外，并未給身陷困境的加拿大人帶來切實成果，并認為自由黨本應能夠迅速達成協議，以結束特朗普的關稅。
-
-在左翼陣營，卡尼因廢除環保政策和 支持新建輸油管道 而面臨壓力。新民主黨甚至稱他是 披著自由黨外衣的保守黨人 。
-
-政治光譜的兩端都對卡尼政府發起攻擊，既批評其應對生活成本危機不力，也批評其在議會倉促通過法案。
-
-雖然如此，卡尼還是使出令人意外的策略，吸引多名議員倒戈加入自由黨，成功組建多數政府，還在之后幾場補選中獲勝，鞏固了眾議院的地位。
-
-他入選了《時代》（Time）雜志評選的 全球百大最具影響力人物 排行榜。
-
-歐洲央行行長拉加德（Christine Lagarde）在《時代》的報道中稱他為 金融界的喬治·克魯尼（George Clooney） ，贊揚他是首位將幾十年來我們所熟知的多邊主義破裂點概念化的人。
-
-政治雜志 Politico 將卡尼列入 塑造歐洲政治的28位最具影響力人物 之一。該雜志稱他為 榮譽歐洲人 ，指卡尼正樹立自己作為他所謂的 中等強國 捍衛者的聲譽。
-
-但國際媒體亦非一面倒吹捧。《新聞周刊》（Newsweek）就將他列為全球 50大氣候異端 榜的第二名，僅次于蓋茨（Bill Gates），比第三名的特朗普更 名列前茅 。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-tele%2F16x9%2Fmark-carney-danielle-smith-pipeline-alberta.JPG&q=75"></div><p align="center"><em>艾伯塔省省長戴思敏（Danielle Smith）與總理卡尼簽署。</em></p>
-
-艾伯塔省省長戴思敏（Danielle Smith）與總理卡尼簽署建設輸油管道的諒解備忘錄。 照片：La Presse canadienne / Jeff McIntosh
-
-艾伯塔省省長戴思敏（Danielle Smith）與總理卡尼簽署建設輸油管道的諒解備忘錄。
-
-照片：La Presse canadienne / Jeff McIntosh
-
-該雜志指出，這位長期倡導為應對氣候變化提供資金的卡尼，取消了加拿大的消費碳稅，并與艾伯塔省簽署協議，推動在西海岸建設一條新的輸油管道。
-
-今年秋天，卡尼還被媒體視為諾貝爾和平獎的潛在候選人。一度在一家博彩網站上短暫成為熱門人選，該網站估計他的獲獎幾率為14%。
-
-特別提名：樂隊 Angine de Poitrine
-
-除了衛冕的卡尼外，魁北克當紅樂隊 Angine de Poitrine亦脫穎而出，獲特別提名。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fangine-de-poitrine-vancouver-89772.jpg&q=75"></div><p align="center"><em>魁北克樂隊Angine de Poitrine。</em></p>
-
-出度僅兩年，魁北克樂隊Angine de Poitrine已成為全球音樂界焦點，在澳洲、亞洲、南美洲等地舉行演唱會。 照片：Radio-Canada / Geneviève Lasalle
-
-出度僅兩年，魁北克樂隊Angine de Poitrine已成為全球音樂界焦點，在澳洲、亞洲、南美洲等地舉行演唱會。
-
-照片：Radio-Canada / Geneviève Lasalle
-
-電臺 CKRO Radio-Péninsule新聞總監迪蓋（Yvon Duguay）表示： 這支橫空出世的波點二人組憑借其服裝以及非凡的音樂，讓所有人都印象深刻。沒人知道未來等待他們的是什么，但對2026年來說，這無疑是屬于他們的一年。
-
-時事雜志 L'actualité 主編格勒尼埃（Éric Grenier）補充道： 他們在六個月內在世界各地的知名度已超越卡尼。而且他們不會引發語言爭端！
-
-其他被提及的人物，包括由魁北克媒體成員提及的新任魁省省長圣皮埃爾-普拉蒙東（Paul St-Pierre Plamondon）。英語媒體提及的人物，包括太空員漢森（Jeremy Hansen），曼尼托巴省省長基紐（Wab Kinew）和艾伯塔省省長戴思敏（Danielle Smith）等。
+根據2021年人口普查，基督教是加拿大最普遍的宗教信仰，占總人口的53.3%，但基督教徒報告因宗教受歧視的比例較低（2.3%）。
 
 
 ---
@@ -4740,11 +4754,103 @@ You Want It Darker：父子間的最后一次合作
 
 
 ---
+### 卡尼蟬聯加拿大年度新聞人物
+
+*2026-12-21 22:33*
+
+有媒體主編表示："不管你喜不喜歡，卡尼重新確立了加拿大的定位，并對美國的關稅威脅做出了適度的回應。"
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/prime-minister-mark-carney-disembarks-in-miami.png?w=800&ssl=1&quality=75"></div><p align="center"><em>總理卡尼離開飛機。</em></p>
+
+總理卡尼第二度獲加拿大通訊社評為“年度新聞人物”。 照片：(Adrian Wyld/The Canadian Press)
+
+總理卡尼第二度獲加拿大通訊社評為“年度新聞人物”。
+
+照片：(Adrian Wyld/The Canadian Press)
+
+總理卡尼連續第二年被加拿大通訊社評為“年度新聞人物”。
+
+加拿大通訊社每年都會向全國主要新聞機構的主編和新聞總監發放問卷，詢問他們認為誰是當年新聞界最具影響力的人物。
+
+今年初，卡尼在瑞士達沃斯（Davos）世界經濟論壇（World Econimic Forum）上 發表的演講 令全球外交官員注目。加拿大在世界秩序演變中，突然擁有更大話語權。
+
+新聞網站 La Presse 新聞總監桑特爾（David Santerre）指出： 歷任加拿大總理有否擁有過如此大影響力、獲得如此歡迎、展現出如此強領導力，并在海外引發如此多的討論？只要一問，這次調查的答案就已呼之欲出！
+
+在一月份的演講中，卡尼呼吁中等強國團結起來，應對由大國挑起的現有世界秩序破裂。這些大國正將貿易作為針對小國的經濟杠桿。
+
+FM 103.3電臺的特特羅（Éric Tétreault）說道： 作為一名國家元首，他在國際上的影響力堪稱典范。
+
+面對美國總統特朗普這位貿易動蕩始作俑者提出的諸多要求，卡尼也拒絕屈服。
+
+雙邊貿易談判時斷時續，拖延了全年。在不必應對白宮時，卡尼奔走到世界各地尋求新的協議，以實現加拿大出口多元化，減少對美國依賴，并拉近與歐盟的關系。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/mark-carney-ursula-von-der-leyen.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>總理馬克卡尼與歐盟委員會主席馮德萊恩（Ursula von der Leyen）。</em></p>
+
+總理馬克卡尼與歐盟委員會主席馮德萊恩（Ursula von der Leyen）在加拿大-歐盟峰會上發言。 照片：The Canadian Press / Christopher Katsarov
+
+總理馬克卡尼與歐盟委員會主席馮德萊恩（Ursula von der Leyen）在加拿大-歐盟峰會上發言。
+
+照片：The Canadian Press / Christopher Katsarov
+
+法語媒體 Le Devoir 主編邁爾斯（Brian Myles）表示： 不管你喜不喜歡，卡尼重新確立了加拿大的定位，并對美國的關稅威脅做出了適度的回應。他是加拿大、魁北克乃至世界其他地區最受矚目的政治人物。
+
+九月向歐洲議會發表的演講中，卡尼呼吁加強與歐洲大陸的聯系，并表示 支持加拿大成為歐盟的第一個關聯成員國 。
+
+在國內方面，卡尼推動通過加快重大基礎設施項目建設的 Ｃ-39法案 ，在多倫多 舉辦了首屆投資峰會 ，并 發布了側重于促進企業投資和提高稅收競爭力的聯邦預算 。
+
+博勵治（Pierre Poilievre）領導的保守黨稱總理頻繁出訪海外，并未給身陷困境的加拿大人帶來切實成果，并認為自由黨本應能夠迅速達成協議，以結束特朗普的關稅。
+
+在左翼陣營，卡尼因廢除環保政策和 支持新建輸油管道 而面臨壓力。新民主黨甚至稱他是 披著自由黨外衣的保守黨人 。
+
+政治光譜的兩端都對卡尼政府發起攻擊，既批評其應對生活成本危機不力，也批評其在議會倉促通過法案。
+
+雖然如此，卡尼還是使出令人意外的策略，吸引多名議員倒戈加入自由黨，成功組建多數政府，還在之后幾場補選中獲勝，鞏固了眾議院的地位。
+
+他入選了《時代》（Time）雜志評選的 全球百大最具影響力人物 排行榜。
+
+歐洲央行行長拉加德（Christine Lagarde）在《時代》的報道中稱他為 金融界的喬治·克魯尼（George Clooney） ，贊揚他是首位將幾十年來我們所熟知的多邊主義破裂點概念化的人。
+
+政治雜志 Politico 將卡尼列入 塑造歐洲政治的28位最具影響力人物 之一。該雜志稱他為 榮譽歐洲人 ，指卡尼正樹立自己作為他所謂的 中等強國 捍衛者的聲譽。
+
+但國際媒體亦非一面倒吹捧。《新聞周刊》（Newsweek）就將他列為全球 50大氣候異端 榜的第二名，僅次于蓋茨（Bill Gates），比第三名的特朗普更 名列前茅 。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-tele/16x9/mark-carney-danielle-smith-pipeline-alberta.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>艾伯塔省省長戴思敏（Danielle Smith）與總理卡尼簽署。</em></p>
+
+艾伯塔省省長戴思敏（Danielle Smith）與總理卡尼簽署建設輸油管道的諒解備忘錄。 照片：La Presse canadienne / Jeff McIntosh
+
+艾伯塔省省長戴思敏（Danielle Smith）與總理卡尼簽署建設輸油管道的諒解備忘錄。
+
+照片：La Presse canadienne / Jeff McIntosh
+
+該雜志指出，這位長期倡導為應對氣候變化提供資金的卡尼，取消了加拿大的消費碳稅，并與艾伯塔省簽署協議，推動在西海岸建設一條新的輸油管道。
+
+今年秋天，卡尼還被媒體視為諾貝爾和平獎的潛在候選人。一度在一家博彩網站上短暫成為熱門人選，該網站估計他的獲獎幾率為14%。
+
+特別提名：樂隊 Angine de Poitrine
+
+除了衛冕的卡尼外，魁北克當紅樂隊 Angine de Poitrine亦脫穎而出，獲特別提名。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/angine-de-poitrine-vancouver-89772.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>魁北克樂隊Angine de Poitrine。</em></p>
+
+出度僅兩年，魁北克樂隊Angine de Poitrine已成為全球音樂界焦點，在澳洲、亞洲、南美洲等地舉行演唱會。 照片：Radio-Canada / Geneviève Lasalle
+
+出度僅兩年，魁北克樂隊Angine de Poitrine已成為全球音樂界焦點，在澳洲、亞洲、南美洲等地舉行演唱會。
+
+照片：Radio-Canada / Geneviève Lasalle
+
+電臺 CKRO Radio-Péninsule新聞總監迪蓋（Yvon Duguay）表示： 這支橫空出世的波點二人組憑借其服裝以及非凡的音樂，讓所有人都印象深刻。沒人知道未來等待他們的是什么，但對2026年來說，這無疑是屬于他們的一年。
+
+時事雜志 L'actualité 主編格勒尼埃（Éric Grenier）補充道： 他們在六個月內在世界各地的知名度已超越卡尼。而且他們不會引發語言爭端！
+
+其他被提及的人物，包括由魁北克媒體成員提及的新任魁省省長圣皮埃爾-普拉蒙東（Paul St-Pierre Plamondon）。英語媒體提及的人物，包括太空員漢森（Jeremy Hansen），曼尼托巴省省長基紐（Wab Kinew）和艾伯塔省省長戴思敏（Danielle Smith）等。
+
+
+---
 ### 美國限制先進芯片出口中國，中國誓言堅決回應
 
 *2026-12-21 17:36*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fessentiels-info%2F16x9%2Fnvidia-bureaux-siege-socialmaison-mere.jpg&q=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）在美國的總部。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/essentiels-info/16x9/nvidia-bureaux-siege-socialmaison-mere.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）在美國的總部。</em></p>
 
 在美國投票通過芯片出口限制措施后，北京周一誓言將作有力回應。 照片：Getty Images / Benjamin Fanjoy
 
@@ -4760,7 +4866,7 @@ You Want It Darker：父子間的最后一次合作
 
 他敦促華盛頓 停止將經貿問題政治化、武器化，為中美經貿合作創造良好環境 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fxi-jinping-trump-chine-g20.jpg&q=75"></div><p align="center"><em>中國國家主席習近平和美國總統特朗普握手。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/xi-jinping-trump-chine-g20.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中國國家主席習近平和美國總統特朗普握手。</em></p>
 
 美國參議院堅持推動通過法案，無視總統特朗普的反對，或重點世界前兩大經濟體之間的貿易沖突。 照片：Getty Images / Anna Moneymaker
 
@@ -4798,7 +4904,7 @@ You Want It Darker：父子間的最后一次合作
 
 *2026-12-21 16:50*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Ffrancois-philippe-champagne-champagne-tente-rassurer-securite-banques.JPG&q=75"></div><p align="center"><em>財長商鵬飛（François-Philippe Champagne）。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/francois-philippe-champagne-champagne-tente-rassurer-securite-banques.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>財長商鵬飛（François-Philippe Champagne）。</em></p>
 
 財長商鵬飛（François-Philippe Champagne）周六晚在社交平臺X上發文稱：我們的金融機構和監管機構是世界上最值得信賴的機構之一。 照片：La Presse canadienne / Adrian Wyld
 
@@ -4840,7 +4946,7 @@ You Want It Darker：父子間的最后一次合作
 
 *2026-12-19 15:00*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fanya-taylor-joy-timothee-chalamet-dune-3-alia-paul-atreides.jpg&q=75"></div><p align="center"><em>《沙丘3》（Dune: Part Three）電影劇照。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/anya-taylor-joy-timothee-chalamet-dune-3-alia-paul-atreides.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>《沙丘3》（Dune: Part Three）電影劇照。</em></p>
 
 《沙丘3》（Dune: Part Three）取消在中國的官方首映禮，原因被指與男主角提摩西·夏勒梅 （Timothée Chalamet）一件靈感源自達賴喇嘛的戲服引發的爭議有關。。 照片：Warner Bros.
 
@@ -4852,7 +4958,7 @@ You Want It Darker：父子間的最后一次合作
 
 據電影雜志《好萊塢報道》（The Hollywood Reporter）報道，中國當局已于周五晚間下令取消多場原定本周末舉行的提前點映，理由是觸碰了紅線。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fdune-denis-villeneuve-20761.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/dune-denis-villeneuve-20761.jpg?w=800&ssl=1&quality=75"></div>
 
 《沙丘3》由加拿大導演維倫紐瓦（左二，Denis Villeneuve）執導。 照片：Getty Images / Andreas Rentz
 
@@ -4864,7 +4970,7 @@ You Want It Darker：父子間的最后一次合作
 
 韋斯特在《W雜志》（W Magazine）12月11日刊發的采訪中說：這件長袍的靈感來自我見過達賴喇嘛穿過的一款服飾，但它在意大利手工織成。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fogyen-thinley-dorje-karmapa-lama-dalai-lama.jpg&q=75"></div><p align="center"><em>達賴喇嘛。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/ogyen-thinley-dorje-karmapa-lama-dalai-lama.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>達賴喇嘛。</em></p>
 
 現年91歲的達賴喇嘛被視為藏傳佛教的精神領袖。 照片：Reuters
 
@@ -4920,7 +5026,7 @@ You Want It Darker：父子間的最后一次合作
 
 判刑前曼吉奧內發言，表示自己是在一種“扭曲的邏輯”的驅使下，殺死聯合健康保險首席執行官湯普森（Brian Thompson）。他稱，行為反映了他當時在遭受嚴重慢性背痛折磨下，對醫療系統的憤怒。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fluigi-mangione-43324.jpg&q=75"></div><p align="center"><em>曼吉奧內（Luigi Mangione）出庭。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/luigi-mangione-43324.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>曼吉奧內（Luigi Mangione）出庭。</em></p>
 
 曼吉奧內（Luigi Mangione）因2024年在紐約槍殺美國最大醫療保險公司的行政總裁，被判監35年。 照片：Associated Press / Seth Wenig
 
@@ -4956,7 +5062,7 @@ You Want It Darker：父子間的最后一次合作
 
 *2026-12-05 01:46*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Falimentation-banque-montreal-quartier-chinois-china-town-ensemble-sans-abris.JPG&q=75"></div><p align="center"><em>拖著紅色購物車的老婆婆在輪候食物。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/alimentation-banque-montreal-quartier-chinois-china-town-ensemble-sans-abris.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>拖著紅色購物車的老婆婆在輪候食物。</em></p>
 
 11月29日周日中午，拖著紅色購物車的華裔老婆婆在蒙特利爾唐人街輪候慈善組織派發食物時，因插隊而被義工勸阻。 照片：Radio-Canada / Donna Chan
 
@@ -4968,7 +5074,7 @@ You Want It Darker：父子間的最后一次合作
 
 每周日，蒙特利爾唐人街附近，都有一群人在輪候索取這個塑料袋。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fsac-plastique-ensemblre-pour-sans-abris-alimentation-banque-food-distribution-china-town-quartier-chinois.JPG&q=75"></div><p align="center"><em>塑料袋。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/sac-plastique-ensemblre-pour-sans-abris-alimentation-banque-food-distribution-china-town-quartier-chinois.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>塑料袋。</em></p>
 
 老婆婆對領取食物規則熟悉不過，看到塑料袋沒有號碼，即隨手丟掉。 照片：Radio-Canada / Donna Chan
 
@@ -4980,7 +5086,7 @@ You Want It Darker：父子間的最后一次合作
 
 這個名為 Ensemble pour les sans-abris （新窗口） 的組織，原是為露宿者派發食物，但他們也不會拒絕其他有需要人士。數個說中文的長者，就在隊列中。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F4x3%2Fensemble-sans-abris-alimentation-banque-hot-meals-montreal-quartier-chinois.jpg&q=75"></div><p align="center"><em>Ensemble pour les sans-abris的食物。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/4x3/ensemble-sans-abris-alimentation-banque-hot-meals-montreal-quartier-chinois.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Ensemble pour les sans-abris的食物。</em></p>
 
 Ensemble pour les sans-abris的食物豐富，上周日就有雞腿、炒面及焗薯等熱食，對不少人來說尤如及時雨。 照片：Radio-Canada / Donna Chan
 
@@ -4996,7 +5102,7 @@ Ensemble pour les sans-abris的食物豐富，上周日就有雞腿、炒面及�
 
 組織負責人Guillaume Côté說，領取食物的人由最初二三十人，發展至現在每周過百人。組織無分四季地幫助有需要人士，冬天志工甚至要在派餐前先鏟雪，工作并不容易。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fguillaume-cote-ensemble-pour-sans-abris-alimentation-quartier-chinois-montreal.JPG&q=75"></div><p align="center"><em>Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/guillaume-cote-ensemble-pour-sans-abris-alimentation-quartier-chinois-montreal.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人。</em></p>
 
 Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人，過去三年來每周日下午都在唐人街社區派發食物，"除了有一次貨車壞了之外"，他說。 照片：Radio-Canada / Donna Chan
 
@@ -5020,7 +5126,7 @@ Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人，過去三�
 
 為了多省一點，她還會上網格價，找最便宜的超市買食物。 搭車免費嘛，有乜所謂？ （意指蒙特利爾市政府給予65歲或以上人士免費乘搭公共交通工具的政策，因此坐車到較遠的地方買食物也不要緊。）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fchine-canada-chinatown-alberta-relations-diplomatie-hong-kong.jpg&q=75"></div><p align="center"><em>華人長者。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/chine-canada-chinatown-alberta-relations-diplomatie-hong-kong.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>華人長者。</em></p>
 
 住屋、食物及醫療，是加拿大華人長者的最主要開銷。 照片：La Presse canadienne / Jeff McIntosh
 
@@ -5036,7 +5142,7 @@ Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人，過去三�
 
 在大多倫多地區的恩典食物銀行，一樣有上班族求助者。該食物銀行的季度項目協調員黃月華說，使用者約一半為華人，而且九成是到加拿大不久的新移民。因為人生路不熟、或是仍在進修英語，來食物銀行的人往往只能做工作不穩定或工時不足的散工，生活捉襟見肘。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fcours-francisation-gatineau-centre-nouvel-horizon-immigrants.JPG&q=75"></div><p align="center"><em>移民學法語。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/cours-francisation-gatineau-centre-nouvel-horizon-immigrants.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>移民學法語。</em></p>
 
 不少人移民加拿大后要抽時間學英或法語，令他們無法即時加入勞動市場。 照片：Radio-Canada / Yasmine Mehdi
 
@@ -5064,18 +5170,6 @@ Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人，過去三�
 
 恩典食物銀行顧問、北約恩典福音堂英文堂主任牧師譚紹南就以撿海星的故事，為各種社區支援的努力作出最佳比喻。
 
-溫哥華 ： 中僑互助會 S.U.C.C.E.S.S. （新窗口）
-
-多倫多： 家和專業輔導中心 Community Family Services of Ontario （新窗口）
-
-渥太華： 渥太華華人社區服務中心 Ottawa Chinese Community Service Centre （新窗口）
-
-卡加利： 卡城華人社區服務中心 Diversecities （新窗口）
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/drapeaux-chine-canada.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>加拿大及中國旗幟。</em></p>
-
-在美國關稅壓力、全球供應鏈重構以及經濟多元化迫切需求的背景下，卡尼政府對華采取了務實且“循序漸進”的接觸策略，推動雙邊關系重回正軌，構建起“新型戰略伙伴關系”。
-
 
 ---
 ### 【評論】傳染病學家王培忠：對錯誤及虛假信息要始終保持警惕
@@ -5086,7 +5180,7 @@ Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人，過去三�
 
 Dr. Yoo: 我總是鼓勵更多的醫生使用社交媒體，與大眾分享他們的醫學常識和認知，意識到社交媒體的重要作用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fpeizhong-wang.jpeg&q=75"></div><p align="center"><em>a man</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/peizhong-wang.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>a man</em></p>
 
 加拿大華裔公共衛生專家王培忠教授榮獲2025年的“杰出移民貢獻獎”。 照片：Radio-Canada / Samir Bendjafer
 
@@ -5142,7 +5236,7 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 
 他也在考慮，如果有政府資金支持，也會請有自媒體經驗的人來做醫學傳播短片等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fvaccination-38078.jpg&q=75"></div><p align="center"><em>Un enfant se fait vacciner.</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/vaccination-38078.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Un enfant se fait vacciner.</em></p>
 
 全加拿大的衛生部門開始接種流感以及新冠疫苗。 照片：Reuters / Hannah Beier
 
@@ -5165,10 +5259,6 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 他表示，今年，北美華人健康中心得到了加拿大公共衛生署和約克郡的支持，繼續就華裔老人健康狀況等做出調查和建議。
 
 不過，我們沒有政府固定的資助，需要不斷就具體項目進行申請，希望為社區健康做更多的事情。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/drapeaux-chine-canada.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>加拿大及中國旗幟。</em></p>
-
-在美國關稅壓力、全球供應鏈重構以及經濟多元化迫切需求的背景下，卡尼政府對華采取了務實且“循序漸進”的接觸策略，推動雙邊關系重回正軌，構建起“新型戰略伙伴關系”。
 
 
 ---
@@ -5290,7 +5380,7 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 
 因為巨大的不確定性，大批申請者再次陷入焦慮。下周六（12月五日），他們將在省移民部抗議，希望省政府盡快恢復這一項目，也呼吁聯邦政府協助。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fpeq-may-22-3.JPG&q=75"></div><p align="center"><em>PEQ May 22</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/peq-may-22-3.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>PEQ May 22</em></p>
 
 魁北克省政府在6月12日期限前公布了重啟PEQ項目的細則，移民顧問稱，幾家歡樂幾家愁。 照片：Radio-Canada / 憨憨攝影
 
@@ -5312,7 +5402,7 @@ PEQ項目倡議組織呼吁下周六（12月5日）在魁北克省政府移民�
 
 他擔憂的是，上屆政府已經說明，這一項目恢復至 2028 年為止，那么，還要等待多長時間才能等到第二輪申請？
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fyannick-yang.png&q=75"></div><p align="center"><em>a man</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/yannick-yang.png?w=800&ssl=1&quality=75"></div><p align="center"><em>a man</em></p>
 
 加拿大以及魁北克省執牌移民顧問楊峰（Yannick Yang).(本人提供） 照片：Radio-Canada
 
@@ -5338,7 +5428,7 @@ PEQ項目倡議組織呼吁下周六（12月5日）在魁北克省政府移民�
 
 憨憨表示，魁省的工會和商會很多站在他們一邊，因為他們缺乏勞動力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2Ftransit%2F16x9%2Fassemblee-nationale-assermentations-conseil-des-ministres-pq-sur-la-photo-catherine-gentilcore-le-21-octobre-2026_21102026-photo-sylvain-roy-roussel-cbc-radio-canada-assnat0139.jpg&q=75"></div><p align="center"><em>assnat0139</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/transit/16x9/assemblee-nationale-assermentations-conseil-des-ministres-pq-sur-la-photo-catherine-gentilcore-le-21-octobre-2026_21102026-photo-sylvain-roy-roussel-cbc-radio-canada-assnat0139.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>assnat0139</em></p>
 
 魁北克政府的新任移民部長凱瑟琳·讓蒂爾科爾（Catherine Gentilcore）。 照片：Radio-Canada / Sylvain Roy Roussel
 
@@ -5356,15 +5446,11 @@ PEQ項目倡議組織呼吁下周六（12月5日）在魁北克省政府移民�
 
 他稱，現在最模糊的地方就是政府不承諾什么時候重開，而是說，那是上一屆政府的承諾，這就有點在踢皮球了。如果拖到 2028 年，那很多人就不符合要求了。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fpeq-quebec-immigration-etudiants-travailleurs-60418.JPG&q=75"></div><p align="center"><em>Des personnes tenant des pancartes dans la rue.</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/peq-quebec-immigration-etudiants-travailleurs-60418.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>Des personnes tenant des pancartes dans la rue.</em></p>
 
 PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada International / Samir Bendjafer
 
 照片：Radio Canada International / Samir Bendjafer
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/drapeaux-chine-canada.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>加拿大及中國旗幟。</em></p>
-
-在美國關稅壓力、全球供應鏈重構以及經濟多元化迫切需求的背景下，卡尼政府對華采取了務實且“循序漸進”的接觸策略，推動雙邊關系重回正軌，構建起“新型戰略伙伴關系”。
 
 
 ---
@@ -5374,7 +5460,7 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 自1996年的陳水扁，民進黨已經有近三十年沒有主政臺北。“臺北市長選舉結果可能影響臺灣未來政治生態而格外引人注目”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fshen-and-jiang.JPG&q=75"></div><p align="center"><em>Shen and chiang</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/shen-and-jiang.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>Shen and chiang</em></p>
 
 2026年臺北市長選舉兩位候選人，國民黨候選人蔣萬安（右）以及民進黨候選人沈伯洋在造勢現場。 照片：Radio-Canada / Yan Liang/RCI/AP Photo/Chiang Ying-ying
 
@@ -5408,7 +5494,7 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 而即便沈伯洋輸掉了這場選舉，他也是打了一場非常漂亮的選中，他給蔣萬安和國民黨帶來了強勁的挑戰，
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fpuma-shen-taiwan-taipei-mayor-maire-election.JPG&q=75"></div><p align="center"><em>Campaign billboards for Puma Shen, the ruling Democratic Progressive Party's candidate for Taipei mayor, are displayed above a street crossing in Taipei, Taiwan, November 5, 2026. REUTERS/Ann Wang</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/puma-shen-taiwan-taipei-mayor-maire-election.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>Campaign billboards for Puma Shen, the ruling Democratic Progressive Party's candidate for Taipei mayor, are displayed above a street crossing in Taipei, Taiwan, November 5, 2026. REUTERS/Ann Wang</em></p>
 
 臺北市長選舉，民眾從巨型沈伯洋競選廣告牌下走過。 照片：Reuters / Ann Wang
 
@@ -5450,7 +5536,7 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 兩位專家一致認為，無論哪位勝出，他們都在臺灣政壇留下了印記，會對臺灣未來產生影響。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Ftaipei-mayor-chiang-wan-an-taiwan-election-maire.JPG&q=75"></div><p align="center"><em>Taipei Mayor Chiang Wan-an, who is seeking re-election, greets supporters at a morning market during a campaign event in Taipei, Taiwan, November 15, 2026. REUTERS/Ann Wang</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/taipei-mayor-chiang-wan-an-taiwan-election-maire.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>Taipei Mayor Chiang Wan-an, who is seeking re-election, greets supporters at a morning market during a campaign event in Taipei, Taiwan, November 15, 2026. REUTERS/Ann Wang</em></p>
 
 國民黨候選人蔣萬安與民眾互動。 照片：Reuters / Ann Wang
 
@@ -5466,7 +5552,7 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 專家：我們需要留意，隨著黃仁勛的回歸，他支持的對華芯片銷售是否會繼續；特朗普或許只是借用黃仁勛復職，股市上升，來掩蓋他的政府忽視國家安全的丑聞。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjensen-huang-trump-55021.jpg&q=75"></div><p align="center"><em>President Donald Trump, right, presents the National Medal of Science to Nvidia CEO Jensen Huang during an event at the U.S. Institute of Peace, Thursday, Oct. 8, 2026, in Washington. (AP Photo/Julia Demaree Nikhinson)</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/jensen-huang-trump-55021.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>President Donald Trump, right, presents the National Medal of Science to Nvidia CEO Jensen Huang during an event at the U.S. Institute of Peace, Thursday, Oct. 8, 2026, in Washington. (AP Photo/Julia Demaree Nikhinson)</em></p>
 
 2026年10月8日，美國總統特朗普向黃仁勛等頒發“國家科學獎章”。 照片：ap photo/julia demaree nikhinson / Julia Demaree Nikhinson
 
@@ -5490,7 +5576,7 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 紐約城市大學政治學教授夏明對加廣中文表示，黃仁勛辭職又很快復職事件最具爭議的是，他明顯涉及到了美國國家安全問題，比如，他是否違反了美國的禁令、出口管制，在和黃樂存在親密關系期間，是否涉及泄密，這些都是未知。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Falice-huang-jensen-megaspeed-nvidia.png&q=75"></div><p align="center"><em>Alice Huang regarde Jensen Huang dans un lieu public.</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/alice-huang-jensen-megaspeed-nvidia.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Alice Huang regarde Jensen Huang dans un lieu public.</em></p>
 
 2025年5月，黃仁勛與其出軌對象，被疑為中國間諜的黃樂（Alice Huang)在臺北一家餐廳。 照片：Reuters / CTI
 
@@ -5508,7 +5594,7 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 實際上，特朗普的做法已經引發美國政壇參眾兩院跨黨派更加激烈的公開批評，指責他沒有意識到國家安全的重要性，并公開干預一家上市公司，涉嫌股市操縱。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fjensen-huang-nvidia-espionnage-chine-relation-extraconjugale.JPG&q=75"></div><p align="center"><em>Nvidia CEO Jensen Huang gestures on the day of the Invest in Germany Summit in Berlin, Germany, October 19, 2026. REUTERS/Lisi Niesner</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/jensen-huang-nvidia-espionnage-chine-relation-extraconjugale.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>Nvidia CEO Jensen Huang gestures on the day of the Invest in Germany Summit in Berlin, Germany, October 19, 2026. REUTERS/Lisi Niesner</em></p>
 
 一手創辦英偉達公司并擔任CEO三十多年的黃仁勛，過去半個月，經歷離職又復職的戲劇性遭遇。 照片：Reuters / Lisi Niesner
 
@@ -5544,9 +5630,7 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 他最后表示，我希望人們能看清這件事情的本質，我們移居美國，做為新移民，該如何理解這個國家，該如何以美國利益為核心，而不要讓一些舊有的觀點來傷害破壞這個國家的法律體系。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/drapeaux-chine-canada.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>加拿大及中國旗幟。</em></p>
-
-在美國關稅壓力、全球供應鏈重構以及經濟多元化迫切需求的背景下，卡尼政府對華采取了務實且“循序漸進”的接觸策略，推動雙邊關系重回正軌，構建起“新型戰略伙伴關系”。
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/anonymous-attack-computer-center-concept-confidential-cyber-digi.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Des mains sur un clavier avec un cadenas sur les mains.</em></p>
 
 
 ---
@@ -5660,10 +5744,6 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 2026年夏季的移民沙龍（SIIQ）活動上，新移民可以在這里找到與法語學習、工作機會、移民程序、社會服務、以及魁省其他地區等不同的信息。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/drapeaux-chine-canada.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>加拿大及中國旗幟。</em></p>
-
-在美國關稅壓力、全球供應鏈重構以及經濟多元化迫切需求的背景下，卡尼政府對華采取了務實且“循序漸進”的接觸策略，推動雙邊關系重回正軌，構建起“新型戰略伙伴關系”。
-
 
 ---
 ### 【評論】加拿大正試圖在美中之間尋找平衡，成效如何？
@@ -5672,7 +5752,7 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 納吉布拉：加中貿易回暖是一個必要的選擇，但它伴隨著許多潛在的陷阱，我們必須妥善應對，而且，前方依然挑戰重重。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fcarney-xi-chine-relations.JPG&q=75"></div><p align="center"><em>Le Premier ministre Mark Carney rencontre le président chinois Xi Jinping à la résidence d'État de Kylin Villa, à Shenzhen, ce mardi 17 novembre 2026.</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/carney-xi-chine-relations.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>Le Premier ministre Mark Carney rencontre le président chinois Xi Jinping à la résidence d'État de Kylin Villa, à Shenzhen, ce mardi 17 novembre 2026.</em></p>
 
 星期二（11月17日）加拿大總理卡尼與中國國家主席習近平在深圳會面。 照片：La Presse canadienne / Adrian Wyld
 
@@ -5696,7 +5776,7 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 數字顯示，過去兩年中，加拿大出口中國產品總值增長了60%，這被視為卡尼恢復與北京關系的直接成果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmark-carney-ferdinand-marcos-asean.png&q=75"></div><p align="center"><em>Prime Minister Mark Carney at si Philippine President Ferdinand Marcos Jr.</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/mark-carney-ferdinand-marcos-asean.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Prime Minister Mark Carney at si Philippine President Ferdinand Marcos Jr.</em></p>
 
 在抵達中國前，總理馬克卡尼參加了東盟峰會（ASEAN），并與菲律賓簽署了貿易協議。圖為卡尼與菲律賓總統小馬科斯（Ferdinand Marcos Jr. ）在峰會上。 照片：La Presse canadienne / Adrian Wyld
 
@@ -5712,7 +5792,7 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 但在今天卡尼辦公室聲明中，僅僅提及了與中國的貿易成果，并沒有說明人權、外國干預等議題是否是會談內容。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F1x1%2Fvina-nadjibulla.png&q=75"></div><p align="center"><em>Vina Nadjibulla</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/1x1/vina-nadjibulla.png?w=800&ssl=1&quality=1"></div><p align="center"><em>Vina Nadjibulla</em></p>
 
 亞太基金會研究副總裁維娜.納吉布拉（Vina Nadjibulla）。 照片：Radio-Canada / APF Canada
 
@@ -5728,7 +5808,7 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 總理卡尼此前曾明確表示，與中國經濟合作中，不會涉及人工智能、關鍵礦產、國防等領域，因為 安全威脅顯而易見 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F1x1%2Fandy-wu-44285.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/1x1/andy-wu-44285.jpg?w=800&ssl=1&quality=75"></div>
 
 卡爾加里加中商會名譽會長、資深建筑工程師武航（Andy Wu)。（本人提供） 照片：Radio-Canada
 
@@ -5750,17 +5830,13 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 同時，他認為，加拿大和美國那種很親密的，同宗同源、文化價值觀很接近的關系，還真不是一兩個國家元首能夠徹底打破的。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fchat-q3-canada-to-china.JPG&q=75"></div><p align="center"><em>chat</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/chat-q3-canada-to-china.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>chat</em></p>
 
 加拿大第三季度對華出口，2026年（紅色）與2025年（灰色）對比，從上至下：菜籽粕、油菜籽、干豌豆、牛肉、以及龍蝦。 照片：Radio-Canada / Statistics Canada/CBC
 
 加拿大第三季度對華出口，2026年（紅色）與2025年（灰色）對比，從上至下：菜籽粕、油菜籽、干豌豆、牛肉、以及龍蝦。
 
 照片：Radio-Canada / Statistics Canada/CBC
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/drapeaux-chine-canada.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>加拿大及中國旗幟。</em></p>
-
-在美國關稅壓力、全球供應鏈重構以及經濟多元化迫切需求的背景下，卡尼政府對華采取了務實且“循序漸進”的接觸策略，推動雙邊關系重回正軌，構建起“新型戰略伙伴關系”。
 
 
 ---
@@ -5998,10 +6074,6 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 加廣感謝杰森.肯尼接收采訪，作為與平反華裔人頭稅的整個過程最為密切的政府官員代表，與我們共同回顧那段對華裔來說非常重要的歷史。
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/drapeaux-chine-canada.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>加拿大及中國旗幟。</em></p>
-
-在美國關稅壓力、全球供應鏈重構以及經濟多元化迫切需求的背景下，卡尼政府對華采取了務實且“循序漸進”的接觸策略，推動雙邊關系重回正軌，構建起“新型戰略伙伴關系”。
-
 
 ---
 ### 【專訪】葉銘恒進入加拿大歐洲歌唱大賽選拔終選名單：我有信心
@@ -6083,93 +6155,3 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 來自溫哥華的華裔-烏克蘭/波蘭混血歌手葉銘恒（Tayler Shaw）。 照片：Radio-Canada / CBC / Eurovision
 
 來自溫哥華的華裔-烏克蘭/波蘭混血歌手葉銘恒（Tayler Shaw）。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/drapeaux-chine-canada.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>加拿大及中國旗幟。</em></p>
-
-在美國關稅壓力、全球供應鏈重構以及經濟多元化迫切需求的背景下，卡尼政府對華采取了務實且“循序漸進”的接觸策略，推動雙邊關系重回正軌，構建起“新型戰略伙伴關系”。
-
-
----
-### 【專訪】石油業高管老牛：艾伯塔公投看“傳統能源業輝煌不再”
-
-*2026-10-27 20:29*
-
-老牛：傳統能源業衰退不可避免我在這個行業三十多年，當然不希望石油行業沒落。但如果看一個國家的未來，目前投資清潔能源、環保的大方向是對的。
-
-老牛：我在這個行業三十多年，當然不希望石油行業沒落。但如果看一個國家的未來，目前投資清潔能源、環保的大方向是對的。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/alberta-drilling-rig.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>An oil drilling rig operates surrounded by canola and hay fields near Cremona, Alta., Monday, July 12, 2021. THE CANADIAN PRESS/Jeff McIntosh</em></p>
-
-在艾省克雷莫納（Cremona）附近，一座石油鉆井平臺正在作業，周圍環繞著油菜田和干草地。 照片：The Canadian Press / Jeff McIntosh
-
-在艾省克雷莫納（Cremona）附近，一座石油鉆井平臺正在作業，周圍環繞著油菜田和干草地。
-
-照片：The Canadian Press / Jeff McIntosh
-
-Steven Neu （網名：老牛）是艾省卡爾加里某石油公司付總裁，職業經理人，從事石油業三十五年。
-
-在艾伯塔公投結束之后，他接受了加廣中文臺的專訪。
-
-閱讀： 75%艾伯塔人選擇留在加拿大，如何解讀公投結果與未來影響？
-
-他認為，公投能夠舉行，實際上是艾省人這些年來是憋了一肚子火的總爆發，他們對聯邦政府是很不滿的。他們這么大一個省，對國家貢獻這么大，但是在聯邦層面他們的話語權比較弱，對過去多年政府的能源政策也很不滿意，覺得受到了打壓。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/steven-nue-2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>老牛接受本臺專訪。</em></p>
-
-老牛接受本臺專訪。 照片：Radio-Canada / Yan Liang / RCI
-
-照片：Radio-Canada / Yan Liang / RCI
-
-傳統能源業衰退不可避免 今年以來，由于美國與伊朗戰爭導致原油價格飆升，加上油砂礦開發以及輸油管道輸送能力加強等因素，艾省的石油產量有望創下年度歷史新高。
-
-根據 阿爾伯塔省經濟概覽 （Alberta Economic Dashboard）的數據，2026年1月至8月期間，該省石油總產量平均達到1.618億立方米，較2025年同期增長了2.7%。
-
-即便如此，老牛堅持說，無論是國際上的數字，還是他個人了解的狀況，石油行業起起伏伏，但總體上，輝煌不再，退場只是時間問題。
-
-福布斯雜志在今年六月的一篇文章稱，全球在傳統能源上每投入1美元，在清潔能源上就會投入近2美元。盡管面臨前所未有的政治阻力，資金流向依然保持著這個趨勢。
-
-國際能源署（IEA）發布的最新《2026年世界能源投資》報告稱，今年全球能源投資總額預計將達到約3.4萬億美元。其中，約2.2萬億美元預計將投入清潔能源領域；另有約1.2萬億美元投向石油、天然氣和煤炭。
-
-清潔能源中表現突出的是太陽能，僅太陽能基礎設施一項就吸引了3650億美元的投資— 相當于每天投入約10億美元。過去十年間，太陽能電池板的成本已大幅下降了80%。
-
-而同時，專業人士對于傳統能源的未來預測是，全球石油需求將在未來十年內趨于平穩，并可能在2030年代初達到峰值。
-
-加拿大生態與環境智庫E3G在九月初發布的一項研究顯示，許多產油國家會試圖盡可能長時間地維持其資源收入。那些資源豐富且生產成本最低的國家——例如沙特阿拉伯和阿拉伯聯合酋長國——很可能會在競爭中勝出，而基礎設施相對落后的國家則處于劣勢。
-
-不少專家分析，艾伯塔省因高度依賴石油，面臨著顯著的長期經濟與財政脆弱性。在全球能源市場的演變、技術替代過程中，該省的經濟面臨長期的結構性風險。
-
-他們認為，艾伯塔省如果希望繼續以能源業領先的話，是時候考慮多元化生產，包括清潔能源生產，未雨綢繆。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/alberta-vote.JPG?w=800&ssl=1&quality=75"></div><p align="center"><em>Voters at a downtown Edmonton polling station are pictured on Tuesday, Oct. 13, 2016. People were waiting for up to an hour to cast their ballots as the advanced polls for the Alberta referendum opened today. THE CANADIAN PRESS/Jack Farrell</em></p>
-
-阿爾伯塔公投將在下周一（10月19日）舉行，圖為提前投票的民眾。 照片：The Canadian Press / Jack Farrell
-
-阿爾伯塔公投將在下周一（10月19日）舉行，圖為提前投票的民眾。
-
-照片：The Canadian Press / Jack Farrell
-
-艾省獨立公投背后 曾有支持艾省獨立公投的華裔受訪者告訴加廣，來到加拿大是為了尋求更好的生活。但現在感覺，離開的那個國家不是原來的樣子了，加拿大也不是當年我來到時的加拿大了。過去十年來，阿省石油產業哀鴻遍野， 反觀中國，這些年是蒸蒸日上的，走上坡的。
-
-老牛表示，自己的感受也很相似。離開中國這20多年，正是中國大發展的20多年。 自己也感慨，錯過了黃金的發展期。而艾伯塔在這20多年，恰好是在走下坡，這兩者的對比是非常強烈的。
-
-老牛是九零年代初的大學畢業生。他的父母從事煤炭行業，所以順理成章，就學習了石油。他曾開玩笑說，這是
-
-1996年，他辭去了中石油的政府公司工作，進入了當時排名美國第二大的石油公司雪佛龍。之后，他進入了美國雪佛龍公司，最終移民艾伯塔省。
-
-2012年，老牛在卡爾加里市創立了 中加石油工程協會，ASPE) 。最興盛時，協會成員有幾百人。
-
-他解釋說，石油業高低起伏過程中，會有很多殘酷的東西，會有很多很丑陋的東西，這都是不可避免的。對艾伯塔人來說，石油行業占了全省GDP的25%。那么，如果他感到石油行業的衰落過程中，聯邦政府甚至都幫著踩一腳的話，那就會更引起這部分人的怒火。
-
-他分析說，25%投票希望舉行獨立公投的選民中，有些人是希望能給聯邦政府發出明確的不滿信號 — 估計這個可能占到其中的一半。然后，也有一部分藏著一個心思，就是希望艾省獨立，并且加入美國。所以，從公投數字可以看出來，艾省獨立是不可能的。
-
-他還認為，75%的艾省人投了留在加拿大，很大一部分人有很直覺的愛國主義，對加拿大人身份的認同和自豪，理性的成分真可能比那25%的人少。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/1x1/book.png?w=800&ssl=1&quality=75"></div>
-
-2008年，老牛出版作品《印第安悲歌》（本人提供） 照片：Radio-Canada
-
-2008年，老牛出版作品《印第安悲歌》（本人提供）
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/drapeaux-chine-canada.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>加拿大及中國旗幟。</em></p>
-
-在美國關稅壓力、全球供應鏈重構以及經濟多元化迫切需求的背景下，卡尼政府對華采取了務實且“循序漸進”的接觸策略，推動雙邊關系重回正軌，構建起“新型戰略伙伴關系”。

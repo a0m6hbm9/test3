@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-24T20:56:17+00:00</updated>
+  <updated>2026-12-24T21:18:02+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,35 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-25/young-people-embrace-alcohol-free-celebrations/107425030</id>
+    <title>Why young Australians are drinking less</title>
+    <updated>2026-12-24T21:18:02+00:00</updated>
+    <author>
+      <name>Shari Hams</name>
+    </author>
+    <content type="html"><![CDATA[<p>Young Australians are embracing new ways to socialise and celebrate without alcohol, from coffee raves and pilates to run clubs and line dancing.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-25/young-people-embrace-alcohol-free-celebrations/107425030"/>
+    <summary>Young Australians are embracing new ways to socialise and celebrate without alcohol, from coffee raves and pilates to run clubs and line dancing.</summary>
+    <category term="Young People"/>
+    <category term="Alcohol"/>
+    <published>2026-12-24T21:18:02+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-25/tasmania-working-on-christmas-day/107535872</id>
+    <title>Why these Tasmanians are heading to work on Christmas Day</title>
+    <updated>2026-12-24T21:17:20+00:00</updated>
+    <author>
+      <name>Monty Jacka</name>
+    </author>
+    <content type="html"><![CDATA[<p>From an emergency department to a ferry terminal, these Tasmanians are working on Christmas Day, with rocky road, Santa hats and a charity lunch for hundreds along the way.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-25/tasmania-working-on-christmas-day/107535872"/>
+    <summary>From an emergency department to a ferry terminal, these Tasmanians are working on Christmas Day, with rocky road, Santa hats and a charity lunch for hundreds along the way.</summary>
+    <category term="Christmas"/>
+    <published>2026-12-24T21:17:20+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-25/study-finds-earth-s-history-preserved-in-sand/107523468</id>
     <title>How a sand grain's travel history tells a story about Earth's evolution</title>
@@ -97,15 +126,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-25/us-military-starts-training-off-cuba/107532338</id>
-    <title>Months after Trump threat to 'take' Cuba, US starts military exercise</title>
+    <title>Months after Trump's threat to 'take' Cuba, US starts military exercise</title>
     <updated>2026-12-24T18:59:20+00:00</updated>
     <author>
       <name>Luke Cooper</name>
     </author>
-    <content type="html"><![CDATA[<p>After months of rising tensions between the Trump administration and Cuba, the US military has been deployed for training exercises off the island's eastern coastline.
+    <content type="html"><![CDATA[<p>After months of rising tensions between the Trump administration and Cuba, the US military is deployed for training exercises off the island's eastern coastline.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-25/us-military-starts-training-off-cuba/107532338"/>
-    <summary>After months of rising tensions between the Trump administration and Cuba, the US military has been deployed for training exercises off the island's eastern coastline.</summary>
+    <summary>After months of rising tensions between the Trump administration and Cuba, the US military is deployed for training exercises off the island's eastern coastline.</summary>
     <category term="World Politics"/>
     <category term="Unrest, Conflict and War"/>
     <category term="Territorial Disputes"/>
@@ -246,10 +275,10 @@
     <author>
       <name>Harry Frost</name>
     </author>
-    <content type="html"><![CDATA[<p>A string of near-collisions, flight delays and cancellations in recent months has put the pressure faced by Australian air traffic controllers in the spotlight, with industry experts calling for a simulator only used for defence trainees to be shared with other aspiring controllers.
+    <content type="html"><![CDATA[<p>A string of near-collisions, flight delays and cancellations has put the pressure faced by Australian air traffic controllers in the spotlight, with industry experts calling for a simulator only used for defence trainees to be shared with other aspiring controllers.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-25/air-traffic-control-simulator-suggested-to-fix-industry-problems/107531352"/>
-    <summary>A string of near-collisions, flight delays and cancellations in recent months has put the pressure faced by Australian air traffic controllers in the spotlight, with industry experts calling for a simulator only used for defence trainees to be shared with other aspiring controllers.</summary>
+    <summary>A string of near-collisions, flight delays and cancellations has put the pressure faced by Australian air traffic controllers in the spotlight, with industry experts calling for a simulator only used for defence trainees to be shared with other aspiring controllers.</summary>
     <category term="Air Transport Industry"/>
     <category term="Air Incidents"/>
     <published>2026-12-24T18:30:00+00:00</published>
@@ -338,35 +367,5 @@
     <category term="Accidents and Emergency Incidents"/>
     <category term="Police"/>
     <published>2026-12-24T08:01:22+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/rural/2026-12-24/queensland-chicken-farmer-responds-to-animal-cruelty-claims/107530990</id>
-    <title>Chicken farm owner responds to animal cruelty footage</title>
-    <updated>2026-12-24T07:56:10+00:00</updated>
-    <author>
-      <name>Brandon Long and Tayla Larsen</name>
-    </author>
-    <content type="html"><![CDATA[<p>'Can't deny it': Queensland farmer says he's acted after animal welfare group leaks hidden footage.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/rural/2026-12-24/queensland-chicken-farmer-responds-to-animal-cruelty-claims/107530990"/>
-    <summary>'Can't deny it': Queensland farmer says he's acted after animal welfare group leaks hidden footage.</summary>
-    <category term="Animal Cruelty"/>
-    <category term="Poultry Farming"/>
-    <published>2026-12-24T07:56:10+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/rfds-plane-makes-rare-eyre-highway-landing-eucla-sa-wa/107535088</id>
-    <title>Nullarbor travellers treated to RFDS plane landing on highway</title>
-    <updated>2026-12-24T07:30:00+00:00</updated>
-    <author>
-      <name>Charlotte Martin and Isabella Kelly</name>
-    </author>
-    <content type="html"><![CDATA[<p>Travellers on the Eyre Highway were able to witness an RFDS plane landing as wet weather conditions caused the plane to make a diversion.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/rfds-plane-makes-rare-eyre-highway-landing-eucla-sa-wa/107535088"/>
-    <summary>Travellers on the Eyre Highway were able to witness an RFDS plane landing as wet weather conditions caused the plane to make a diversion.</summary>
-    <category term="Regional Communities"/>
-    <category term="Emergency Care"/>
-    <published>2026-12-24T07:30:00+00:00</published>
   </entry>
 </feed>

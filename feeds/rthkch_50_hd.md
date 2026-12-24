@@ -1,6 +1,22 @@
+### 道指高收432點　晶片股多數下跌
+
+*2026-12-25 05:43*
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882781_1_20261225053054.jpg?w=1200&ssl=1&quality=75"></div>
+
+道瓊斯指數收市報50539點，升432點，升幅近0.9%。（法新社資料圖片）
+
+美股在聖誕節前夕交易時間縮短，3大指數收市上升，大型科技股多數向上，中美延長貿易休戰亦帶動市場氣氛。 道瓊斯指數收市報50539點，升432點，升幅近0.9%。納斯達克指數報25187點，升158點，升幅0.6%。標準普爾500指數報7430點，升52點，升幅0.7%。 Anthropic創上市新高，高見161.87美元，收市升近3%。Meta、蘋果、Alphabet和微軟升近1%或以上，亞馬遜靠穩；Tesla則偏軟。 美國總統特朗普證實將簽署晶片出口管制法案，費城半導體指數低收近1%，英特爾、美光科技和AMD跌逾1%，但Nvidia升近1%。 美股在聖誕節假期休市，全星期道指累計升約2%，納指升1.2%，標普500指數升近1.8%，均連升兩星期。
+
+
+---
 ### 荷蘭有法庭裁定Meta須停售旗下智能眼鏡　Meta表明上訴
 
 *2026-12-25 04:35*
+
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882780_1_20261225053252.jpg?w=1200&ssl=1&quality=75"></div>
+
+Meta表明上訴，指裁決是基於對旗下產品及私隱保護方式的錯誤評估。（法新社資料圖片）
 
 荷蘭有法院裁定，美國科企Meta必須即時停止在荷蘭銷售旗下智能眼鏡。 設於阿姆斯特丹的地方法庭指出，Meta在未有提供足夠及有效措施保護私隱之下，銷售涉訟眼鏡，必須承擔責任。裁決同時禁止Meta使用荷蘭民眾的影片訓練人工智能。 Meta表明上訴。聲明指裁決是基於對旗下產品及私隱保護方式的錯誤評估，強調旗下智能眼鏡配備的私隱保障措施遠超任何智能手機，符合包括歐盟條例在內的適用法規。 報道指涉訟人工智能眼鏡配備鏡頭，一直備受全球各地消費者團體的私隱關注，今次荷蘭的禁令是該產品至今面臨的最嚴厲限制之一。
 
@@ -10,6 +26,8 @@
 
 *2026-12-25 04:17*
 
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882779_1_20261225052859.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>剛果民主共和國暴雨成災造成過百人遇難</em></p>
+
 剛果民主共和國首都金沙薩近日因強降雨引發洪災，已造成最少115人死亡。 金沙薩省省長本巴說災情仍在發展，相關數據只屬初步統計，又指建築物倒塌及洪水泛濫是今次災害損失嚴重的主要原因。 自當地過去的星期一起，金沙薩連續遭遇強降雨。在星期三晚，暴雨更導致多個社區的道路被淹浸，有車輛被洪水沖走，部分住宅入水。氣象部門指受厄爾尼諾氣候現象影響，金沙薩及剛果民主共和國南部地區的降雨量高於正常水平，情況可能持續至明年3月。
 
 
@@ -18,7 +36,7 @@
 
 *2026-12-25 02:39*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882776_1_20261225025114.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882776_1_20261225025114.jpg?w=1200&ssl=1&quality=75"></div>
 
 特朗普指有關法案可能會引發許多問題，但他不會行使否決權。（路透社資料圖片）
 
@@ -30,7 +48,7 @@
 
 *2026-12-25 01:39*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882774_1_20261225024847.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882774_1_20261225024847.jpg?w=1200&ssl=1&quality=75"></div>
 
 澤連斯基說自星期四停火以來，前線多地局勢平穩。（路透社資料圖片）
 
@@ -42,7 +60,7 @@
 
 *2026-12-25 01:30*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882773_1_20261225024645.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882773_1_20261225024645.jpg?w=1200&ssl=1&quality=75"></div>
 
 俄方通報停火時間為莫斯科時間本月24日零時1分至26日零時1分。（路透社資料圖片）
 
@@ -54,7 +72,7 @@
 
 *2026-12-25 01:20*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882772_1_20261225024334.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882772_1_20261225024334.jpg?w=1200&ssl=1&quality=75"></div>
 
 扎哈羅娃說俄方將繼續以政治和經濟手段，回應歐盟的不友好行為。（路透社資料圖片）
 
@@ -561,15 +579,3 @@ SpaceX首次承認，曾經在10月對烏克蘭使用星鏈衛星互聯網服務
 首爾綜合指數收市報5246點，升幅0.44%，本周升近1.9%。（法新社資料圖片）
 
 韓股靠穩收市。首爾綜合指數收市報5246點，升22點，升幅0.44%。 韓股明日假期休市，本周累計升近1.9%，連升兩星期。
-
-
----
-### 有飲食業界料聖誕除夕檔期餐飲市道較去年增長約一成
-
-*2026-12-24 15:04*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882718_1_20261224152147.jpg&q=75"></div>
-
-黃家和說，近日聖誕氣氛比較濃厚，很多餐廳及酒店的訂座率相當高。（港台圖片）
-
-香港餐飲聯業協會會長黃家和表示，今年聖誕節及除夕檔期，整體餐飲市道較去年增長約一成，對此感到滿意。 黃家和說，近日聖誕氣氛比較濃厚，很多餐廳及酒店的訂座率相當高，不少內地及海外旅客來港，加上本港舉辦不同活動，都能吸引及帶動消費。 他表示，雖然不少市民在聖誕假期外遊，但仍有大批人留港，例如不少市民會光顧特色餐廳，相信能對餐飲業有幫助。他又期望當局明年繼續舉辦不同活動，令良好勢頭能持續。

@@ -1,3 +1,23 @@
+### Why young Australians are drinking less
+
+*2026-12-24 21:18｜Shari Hams*
+
+Young Australians are embracing new ways to socialise and celebrate without alcohol, from coffee raves and pilates to run clubs and line dancing.
+
+標籤：Young People、Alcohol
+
+
+---
+### Why these Tasmanians are heading to work on Christmas Day
+
+*2026-12-24 21:17｜Monty Jacka*
+
+From an emergency department to a ferry terminal, these Tasmanians are working on Christmas Day, with rocky road, Santa hats and a charity lunch for hundreds along the way.
+
+標籤：Christmas
+
+
+---
 ### How a sand grain's travel history tells a story about Earth's evolution
 
 *2026-12-24 20:56｜Leah MacLennan*
@@ -58,11 +78,11 @@ For members of Sydney's Macanese community who grew up in the territory, Christm
 
 
 ---
-### Months after Trump threat to 'take' Cuba, US starts military exercise
+### Months after Trump's threat to 'take' Cuba, US starts military exercise
 
 *2026-12-24 18:59｜Luke Cooper*
 
-After months of rising tensions between the Trump administration and Cuba, the US military has been deployed for training exercises off the island's eastern coastline.
+After months of rising tensions between the Trump administration and Cuba, the US military is deployed for training exercises off the island's eastern coastline.
 
 標籤：World Politics、Unrest, Conflict and War、Territorial Disputes
 
@@ -162,7 +182,7 @@ Hogwarts is opening its doors anew for the first time in 15 years, but some fans
 
 *2026-12-24 18:30｜Harry Frost*
 
-A string of near-collisions, flight delays and cancellations in recent months has put the pressure faced by Australian air traffic controllers in the spotlight, with industry experts calling for a simulator only used for defence trainees to be shared with other aspiring controllers.
+A string of near-collisions, flight delays and cancellations has put the pressure faced by Australian air traffic controllers in the spotlight, with industry experts calling for a simulator only used for defence trainees to be shared with other aspiring controllers.
 
 標籤：Air Transport Industry、Air Incidents
 
@@ -225,23 +245,3 @@ Hackers have been stealing the credit card details from online shoppers making p
 Confronting police video footage is released showing an officer being hit by a car on a street in an outback WA town, hours before the alleged driver died in police custody.
 
 標籤：Crime、Accidents and Emergency Incidents、Police
-
-
----
-### Chicken farm owner responds to animal cruelty footage
-
-*2026-12-24 07:56｜Brandon Long and Tayla Larsen*
-
-'Can't deny it': Queensland farmer says he's acted after animal welfare group leaks hidden footage.
-
-標籤：Animal Cruelty、Poultry Farming
-
-
----
-### Nullarbor travellers treated to RFDS plane landing on highway
-
-*2026-12-24 07:30｜Charlotte Martin and Isabella Kelly*
-
-Travellers on the Eyre Highway were able to witness an RFDS plane landing as wet weather conditions caused the plane to make a diversion.
-
-標籤：Regional Communities、Emergency Care

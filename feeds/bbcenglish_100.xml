@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-24T20:56:02+00:00</updated>
+  <updated>2026-12-24T21:22:33+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -31,14 +31,24 @@
     <published>2026-12-24T20:56:02+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o</id>
-    <title>Flu cases in hospital ease ahead of Christmas but numbers remain high</title>
-    <updated>2026-12-24T12:08:05+00:00</updated>
-    <content type="html"><![CDATA[<p>Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England.
+    <id>https://www.bbc.co.uk/news/articles/c6n88g99jy72o</id>
+    <title>Christmas Eve storms bring flight chaos and flood warnings to US</title>
+    <updated>2026-12-24T21:22:33+00:00</updated>
+    <content type="html"><![CDATA[<p>Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o"/>
-    <summary>Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England.</summary>
-    <published>2026-12-24T12:08:05+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c6n88g99jy72o"/>
+    <summary>Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.</summary>
+    <published>2026-12-24T21:22:33+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6999rjzyrnlo</id>
+    <title>Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station</title>
+    <updated>2026-12-24T20:54:43+00:00</updated>
+    <content type="html"><![CDATA[<p>Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6999rjzyrnlo"/>
+    <summary>Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.</summary>
+    <published>2026-12-24T20:54:43+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm1j6e1w00pko</id>
@@ -51,14 +61,14 @@
     <published>2026-12-24T00:09:06+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c3j44v14x8wzo</id>
-    <title>At least 19 people killed in suicide bombing at Pakistan funeral</title>
-    <updated>2026-12-24T15:31:12+00:00</updated>
-    <content type="html"><![CDATA[<p>Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.
+    <id>https://www.bbc.co.uk/weather/articles/cknvvj7e4g8jo</id>
+    <title>Exceptionally mild Christmas puts century-old record at risk</title>
+    <updated>2026-12-24T13:22:02+00:00</updated>
+    <content type="html"><![CDATA[<p>Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c3j44v14x8wzo"/>
-    <summary>Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.</summary>
-    <published>2026-12-24T15:31:12+00:00</published>
+    <link href="https://www.bbc.co.uk/weather/articles/cknvvj7e4g8jo"/>
+    <summary>Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.</summary>
+    <published>2026-12-24T13:22:02+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/cm799zrlxxx2o</id>
@@ -71,14 +81,24 @@
     <published>2026-12-24T17:33:06+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o</id>
-    <title>Where's Santa? Follow his sleigh with US military's annual tracker</title>
-    <updated>2026-12-24T18:08:52+00:00</updated>
-    <content type="html"><![CDATA[<p>The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.
+    <id>https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o</id>
+    <title>Flu cases in hospital ease ahead of Christmas but numbers remain high</title>
+    <updated>2026-12-24T12:08:05+00:00</updated>
+    <content type="html"><![CDATA[<p>Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o"/>
-    <summary>The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.</summary>
-    <published>2026-12-24T18:08:52+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o"/>
+    <summary>Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England.</summary>
+    <published>2026-12-24T12:08:05+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c3j44v14x8wzo</id>
+    <title>At least 19 people killed in suicide bombing at Pakistan funeral</title>
+    <updated>2026-12-24T15:31:12+00:00</updated>
+    <content type="html"><![CDATA[<p>Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c3j44v14x8wzo"/>
+    <summary>Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.</summary>
+    <published>2026-12-24T15:31:12+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cxyvv777r1rdo</id>
@@ -101,24 +121,14 @@
     <published>2026-12-24T17:40:07+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cr200g58l81yo</id>
-    <title>Nasa shares image of 'Christmas Tree' star cluster</title>
-    <updated>2026-12-24T14:22:48+00:00</updated>
-    <content type="html"><![CDATA[<p>The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.
+    <id>https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o</id>
+    <title>Where's Santa? Follow his sleigh with US military's annual tracker</title>
+    <updated>2026-12-24T18:08:52+00:00</updated>
+    <content type="html"><![CDATA[<p>The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cr200g58l81yo"/>
-    <summary>The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.</summary>
-    <published>2026-12-24T14:22:48+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/weather/articles/cknvvj7e4g8jo</id>
-    <title>Exceptionally mild Christmas puts century-old record at risk</title>
-    <updated>2026-12-24T13:22:02+00:00</updated>
-    <content type="html"><![CDATA[<p>Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/weather/articles/cknvvj7e4g8jo"/>
-    <summary>Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.</summary>
-    <published>2026-12-24T13:22:02+00:00</published>
+    <link href="https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o"/>
+    <summary>The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.</summary>
+    <published>2026-12-24T18:08:52+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c3177gj5471ro</id>

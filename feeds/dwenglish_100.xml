@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-24T18:59:00+00:00</updated>
+  <updated>2026-12-24T21:31:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-all-1573-rdf</id>
+    <title>Storms spark US holiday travel chaos</title>
+    <updated>2026-12-24T21:31:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Thousands of flights have been delayed or grounded at one of the busiest times of the year for air travel.
+</p>]]></content>
+    <link href="https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Thousands of flights have been delayed or grounded at one of the busiest times of the year for air travel.</summary>
+    <category term="News"/>
+    <published>2026-12-24T21:31:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/ukraine-zelenskyy-putin-say-christmas-ceasefire-is-holding/live-80289926?maca=en-rss-en-all-1573-rdf</id>
     <title>Ukraine: Zelenskyy, Putin say Christmas ceasefire is holding</title>
@@ -218,17 +229,6 @@
     <summary>A deadly attack on Pakistan's Reko Diq copper and gold project, amid other violent incidents in Balochistan, have renewed doubts regarding Islamabad's plans to become a major player in the global minerals market.</summary>
     <category term="World"/>
     <published>2026-12-23T14:15:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/dr-congo-fighting-threatens-efforts-to-contain-ebola/a-80287510?maca=en-rss-en-all-1573-rdf</id>
-    <title>DR Congo: Fighting threatens efforts to contain Ebola</title>
-    <updated>2026-12-23T13:41:00+00:00</updated>
-    <content type="html"><![CDATA[<p>As Ebola spreads in eastern DR Congo, fighting is forcing families from their homes and blocking humanitarian access. The WHO is calling for truces to help health workers contain the outbreak.
-</p>]]></content>
-    <link href="https://www.dw.com/en/dr-congo-fighting-threatens-efforts-to-contain-ebola/a-80287510?maca=en-rss-en-all-1573-rdf"/>
-    <summary>As Ebola spreads in eastern DR Congo, fighting is forcing families from their homes and blocking humanitarian access. The WHO is calling for truces to help health workers contain the outbreak.</summary>
-    <category term="World"/>
-    <published>2026-12-23T13:41:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/german-cities-turn-to-controversial-tax-to-bolster-budgets/a-80247514?maca=en-rss-en-all-1573-rdf</id>
