@@ -690,6 +690,42 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 
 ---
+### 指威胁隐私 荷兰法院叫停Meta智能眼镜销售
+
+*2026-12-24 23:19｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e0c78cfe76af393fe6377eceefc3d4cdeae7defc8fedbd6661462662009229c2?w=800&ssl=1&quality=75"></div><p align="center"><em>荷兰法院指出，由于Meta智能眼镜设计隐蔽，人们更容易在不知情的情况下被拍摄。图为Meta首席执行官扎克伯格9月23日在美国加州总部佩戴自家的智能眼镜。 （路透社档案照片）</em></p>
+
+荷兰法院裁定美国科技巨头Meta生产的智能眼镜对隐私构成不可接受的威胁，必须立即停止在荷兰销售这款产品。
+
+路透社报道，荷兰阿姆斯特丹地方法院星期四（12月24日）作出这项临时裁决。Meta随后表示会提出上诉。
+
+法院在裁决摘要中指出，由于Meta智能眼镜设计隐蔽，且录制指示灯未能发挥应有作用，人们更容易在不知情的情况下被拍摄。
+
+法院还驳回Meta提出的“应由用户自行承担滥用责任”主张。
+
+Meta在一份声明中说，坚决不同意荷兰法院的这项决定，并称这是对Meta产品运作方式和隐私保护机制的错误评估。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/65396c8c5e1c16a09049a45b21ca1f8bd7c974fb5ef2d484696e9ff79aa55422?w=800&ssl=1&quality=75"></div><p align="center"><em>智能眼镜存隐私忧虑 新加坡将随科技发展检讨监管框架</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6edfe9e3474d0504a262ca694890f9d3986e804c8a08ebc74b7e74624502c5f7?w=800&ssl=1&quality=75"></div><p align="center"><em>智能眼镜成“隐蔽监控风险” 澳洲新州明年起禁用</em></p>
+
+智能眼镜正在全球范围面临抵制。法国已就针对女性的隐蔽拍摄行为展开调查；美国得克萨斯州和加利福尼亚州也对智能眼镜进行审查；巴基斯坦旁遮普省则实施临时禁令。
+
+韩国已出台新的隐私准则，挪威也提出在公共场所实施限制的建议。
+
+Meta智能眼镜在荷兰受到的民事诉讼，由荷兰消费者协会（Consumentenbond）以及“越线”（Offlimits）和“防火墙”（The Firewall）等维权组织共同提起。原告方认为，法院的临时裁决树立了一个重要的先例。
+
+“防火墙”组织主席斯密特（Eric Smit）说：“不能允许像Meta这样的私营企业，通过隐蔽手段带来一个‘监控国家’。”
+
+阿姆斯特丹地方法院还禁止Meta处理居住在荷兰人员的录音或录像资料，并禁止将之用于训练人工智能（AI）模型。
+
+若Meta未能遵守裁决，将面临每天10万欧元（约14万新元）的罚款，罚款总额上限为1000万欧元。规定自2026年1月18日起生效。
+
+標籤：荷兰、Meta、科技、隐私
+
+
+---
 ### 蒙古国寒冬遭“白灾” 近八成国土被积雪覆盖
 
 *2026-12-24 22:55｜联合早报*
@@ -712,7 +748,7 @@ HMI益心诊疗所首席运营官李彦庆医生说，旗下39家全科诊所正
 
 *2026-12-24 22:10｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa698588ab91df0c9d03a33923c64d72c172ed714a62daabb7ed880b640d22e8e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>法国连锁超市近期遭到网络攻击，欧盟12月对多名伊朗相关个人和实体实施制裁。图为巴黎超市冷藏设施10月12日遭网袭后，次日街边摆放的货品。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a698588ab91df0c9d03a33923c64d72c172ed714a62daabb7ed880b640d22e8e?w=800&ssl=1&quality=75"></div><p align="center"><em>法国连锁超市近期遭到网络攻击，欧盟12月对多名伊朗相关个人和实体实施制裁。图为巴黎超市冷藏设施10月12日遭网袭后，次日街边摆放的货品。 （路透社档案照片）</em></p>
 
 法国总统马克龙与伊朗总统佩泽希齐扬通电话，谴责伊朗针对法国的敌对行为。
 
@@ -726,9 +762,9 @@ Je me suis entretenu avec le Président iranien Massoud Pezeshkian. Je lui ai fa
 
 “这一解决方案必须重点确保霍尔木兹海峡航行自由得到全面恢复；国际原子能机构（IAEA）的核查工作得以重启，以确保伊朗永远不会拥有核武器；以及建立一个旨在保障各方和平与安全的地区安全框架。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5377e2de71ba6377857341c4e250dee17e1f75113ecdb165594635757743fd2d&q=75"></div><p align="center"><em>法外长与以新外长会晤 促以停止扩建定居点并从黎撤军</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5377e2de71ba6377857341c4e250dee17e1f75113ecdb165594635757743fd2d?w=800&ssl=1&quality=75"></div><p align="center"><em>法外长与以新外长会晤 促以停止扩建定居点并从黎撤军</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1c9673f6f9bbef3c092c055d7da163ad0d4ea1aece3727f07a0548bb324525da&q=75"></div><p align="center"><em>指网袭欧洲冷藏设施 欧盟制裁伊朗革命卫队部队</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1c9673f6f9bbef3c092c055d7da163ad0d4ea1aece3727f07a0548bb324525da?w=800&ssl=1&quality=75"></div><p align="center"><em>指网袭欧洲冷藏设施 欧盟制裁伊朗革命卫队部队</em></p>
 
 標籤：法国、马克龙、伊朗、美伊冲突、网络攻击
 
@@ -748,9 +784,9 @@ Je me suis entretenu avec le Président iranien Massoud Pezeshkian. Je lui ai fa
 
 他补充说：“我们已为各旅配备多种型号的FPV无人机。我们认为，在现代战争中，FPV无人机能发挥重要作用，实施精确打击、确保目标彻底摧毁，并降低作战成本。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0df0aae4dd2b5fa9b81cc253b3e07e680c51047b0857e2a3d6b25857b59c6baf&q=75"></div><p align="center"><em>分析：军事优势难化为政治成果 2027或成“未竟战争之年”</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0df0aae4dd2b5fa9b81cc253b3e07e680c51047b0857e2a3d6b25857b59c6baf?w=800&ssl=1&quality=75"></div><p align="center"><em>分析：军事优势难化为政治成果 2027或成“未竟战争之年”</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5a403e6fd7b8adbda574bec9d43d8039f84c0ac133f1370208df039c01e9d532&q=75"></div><p align="center"><em>伊朗首开先例 向女性发电单车驾照</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5a403e6fd7b8adbda574bec9d43d8039f84c0ac133f1370208df039c01e9d532?w=800&ssl=1&quality=75"></div><p align="center"><em>伊朗首开先例 向女性发电单车驾照</em></p>
 
 报道称，这些FPV无人机具备隐身性能，能够规避探测，最高时速可达300公里。
 
@@ -768,7 +804,7 @@ Je me suis entretenu avec le Président iranien Massoud Pezeshkian. Je lui ai fa
 
 *2026-12-24 20:20｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F74f0b2317260a31d94725da8f36c718596d8eef98d10c5624aa4ed4ed12b2e1c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/74f0b2317260a31d94725da8f36c718596d8eef98d10c5624aa4ed4ed12b2e1c?w=800&ssl=1&quality=75"></div>
 
 包括法国国家网络安全机构在内的有关部门正在努力查明这起网络攻击的来源和范围。法国内政部说，巴黎检察官办公室也在展开调查。 （路透社档案照片）
 
@@ -790,7 +826,7 @@ Je me suis entretenu avec le Président iranien Massoud Pezeshkian. Je lui ai fa
 
 *2026-12-24 19:08｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F49412bb11a767885e9f6d19424d6ea2b63e31428cd7d7905bb41350d191cb3bc%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>俄罗斯和乌克兰的圣诞停火周三（12月23日）深夜生效至周五，期间是否平静仍有待观望。图为周三晚乌克兰首都基辅的独立广场一带一切平静。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/49412bb11a767885e9f6d19424d6ea2b63e31428cd7d7905bb41350d191cb3bc?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯和乌克兰的圣诞停火周三（12月23日）深夜生效至周五，期间是否平静仍有待观望。图为周三晚乌克兰首都基辅的独立广场一带一切平静。 （路透社）</em></p>
 
 （基辅／莫斯科综合电）俄罗斯和乌克兰的圣诞停火周三（12月23日）深夜开始生效，并将持续至周五。但俄国防部周四指责乌方违反协议，持续对俄军阵地进行炮击和无人机空袭，并称已记录到346起违反停火的行为。
 
@@ -804,7 +840,7 @@ Je me suis entretenu avec le Président iranien Massoud Pezeshkian. Je lui ai fa
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F05cee55ba41a899e8d4f05d79b26527a698569a95723dbc0a494726705cc7d49&q=75"></div><p align="center"><em>开源情报显示朝鲜几乎停止向俄罗斯供应武器炮弹</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F82a75308de0e9688e79751e4dd4d3e085157583adb3e8a5dc9097fa6a7c6046d&q=75"></div><p align="center"><em>泰男为俄作战阵亡 儿称父亲“可能别无选择”</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/82a75308de0e9688e79751e4dd4d3e085157583adb3e8a5dc9097fa6a7c6046d?w=800&ssl=1&quality=75"></div><p align="center"><em>泰男为俄作战阵亡 儿称父亲“可能别无选择”</em></p>
 
 他又说：“如果停火结束后，不再重燃战火，那就更好了。”
 
@@ -864,7 +900,7 @@ ICRC谴责俄军的袭击，要求各方遵守国际人道法。它在乌克兰�
 
 *2026-12-24 19:01｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F270e1f40f431a3786c0707caff1aa6d837b2aa768a79244da39223ba628cab19%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/270e1f40f431a3786c0707caff1aa6d837b2aa768a79244da39223ba628cab19?w=800&ssl=1&quality=75"></div>
 
 俄乌在西方圣诞节实施48小时临时停火，俄军在停火开始前猛烈空袭乌克兰。当地时间12月23日晚间，基辅红十字国际委员会大楼在遭俄空袭后燃起熊熊烈火。 （法新社）
 
@@ -880,11 +916,11 @@ ICRC谴责俄军的袭击，要求各方遵守国际人道法。它在乌克兰�
 
 开源情报显示朝鲜几乎停止向俄罗斯供应武器炮弹
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F05cee55ba41a899e8d4f05d79b26527a698569a95723dbc0a494726705cc7d49&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/05cee55ba41a899e8d4f05d79b26527a698569a95723dbc0a494726705cc7d49?w=800&ssl=1&quality=75"></div>
 
 36名泰国人疑被招募赴俄参战 泰外长促俄方查明下落
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F48b1e2624e8722effb0ee5ec8b40d234c52480e10e8494ddf06d5c782c340fc0&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/48b1e2624e8722effb0ee5ec8b40d234c52480e10e8494ddf06d5c782c340fc0?w=800&ssl=1&quality=75"></div>
 
 乌克兰总统泽连斯基在首轮临时停火生效后说，停火意义重大，能够挽救生命；乌克兰希望能延长停火整整两周，直到明年1月8日。
 
@@ -896,7 +932,7 @@ ICRC谴责俄军的袭击，要求各方遵守国际人道法。它在乌克兰�
 
 *2026-12-24 17:44｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F184ec7485537aad8d5eaad69e105941b0b63e8c9de773441618adcc98293665d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>日本高市早苗政府打算通过向人工智能、半导体以及对于经济安全至关重要的领域引导投资，促进经济增长。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/184ec7485537aad8d5eaad69e105941b0b63e8c9de773441618adcc98293665d?w=800&ssl=1&quality=75"></div><p align="center"><em>日本高市早苗政府打算通过向人工智能、半导体以及对于经济安全至关重要的领域引导投资，促进经济增长。 （路透社）</em></p>
 
 日本高市早苗政府计划从2027年4月起，五年内投入约2350亿美元（约3054亿新元），以此推动经济增长。
 
@@ -908,9 +944,9 @@ ICRC谴责俄军的袭击，要求各方遵守国际人道法。它在乌克兰�
 
 为提供可预期的多年期资金支持，政府计划设立一个“特别账户”，在五年内筹集约20万亿日元（约1605亿新元）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F72f35a2cd6d03b9d6fcc71372cca1be96ba32cd2f01ebcd9b05109d12daa58c3&q=75"></div><p align="center"><em>环时社评：中日关系不存在政经分离 日商界应向政府施压</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/72f35a2cd6d03b9d6fcc71372cca1be96ba32cd2f01ebcd9b05109d12daa58c3?w=800&ssl=1&quality=75"></div><p align="center"><em>环时社评：中日关系不存在政经分离 日商界应向政府施压</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb929a78bf19658b0f434701bff57029048b9335258d1f1a30c889030136c5e15&q=75"></div><p align="center"><em>日央行加息后日元维持涨势 年内加息次数创1989年来新高</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b929a78bf19658b0f434701bff57029048b9335258d1f1a30c889030136c5e15?w=800&ssl=1&quality=75"></div><p align="center"><em>日央行加息后日元维持涨势 年内加息次数创1989年来新高</em></p>
 
 这个账户的部分资金将通过发行“过渡债券”（bridge bonds）筹集；日本央行出售交易所交易基金（ETF）所获收益，也将成为偿还资金的重要来源。
 
@@ -922,7 +958,7 @@ ICRC谴责俄军的袭击，要求各方遵守国际人道法。它在乌克兰�
 
 *2026-12-24 17:02｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F20b05d45f1436a6c01995ea52e4097cd9c35ec5f43806e19e2418bf7beda0ed8%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>英国智库的监测发现，朝鲜过去一年已几乎停止向俄罗斯输送武器，俄船停靠朝鲜的次数比2023年至2024年期间的高峰期大大减少。图为俄罗斯总统普京（背向镜头）在2025年与朝鲜最高领袖金正恩在北京碰头的档案照片。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/20b05d45f1436a6c01995ea52e4097cd9c35ec5f43806e19e2418bf7beda0ed8?w=800&ssl=1&quality=75"></div><p align="center"><em>英国智库的监测发现，朝鲜过去一年已几乎停止向俄罗斯输送武器，俄船停靠朝鲜的次数比2023年至2024年期间的高峰期大大减少。图为俄罗斯总统普京（背向镜头）在2025年与朝鲜最高领袖金正恩在北京碰头的档案照片。 （法新社）</em></p>
 
 （伦敦彭博电）卫星图像显示，朝鲜这一年来几乎已完全停止向俄罗斯运送炮弹武器，用于俄乌战场。分析指，这可能是因为俄军在战场上的武器需求已经不同，也可能是莫斯科与首尔的经贸往来有回暖迹象，使俄朝关系变得复杂。
 
@@ -934,43 +970,15 @@ ICRC谴责俄军的袭击，要求各方遵守国际人道法。它在乌克兰�
 
 伦敦智库国际战略研究所（IISS）朝鲜问题研究主管拉米·金（Lami Kim）分析，朝鲜对俄运输武器减少若属实，原因可能是无人机在俄乌战争中的作用日益上升，降低了俄军对朝鲜火炮和弹药的依赖。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F994aa34656918369cb47f09301ce7087d13ed6a3535383bd6c681362e84348a9&q=75"></div><p align="center"><em>美国制裁效果大减 反促对手抱团应对</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/994aa34656918369cb47f09301ce7087d13ed6a3535383bd6c681362e84348a9?w=800&ssl=1&quality=75"></div><p align="center"><em>美国制裁效果大减 反促对手抱团应对</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F520d652c9d3ab3087779e1f0a5f4a308a4285374ed2e79002c8ad02f9cbce4ef&q=75"></div><p align="center"><em>朝鲜抨击日本新安保战略 警告日本全境恐成打击目标</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/520d652c9d3ab3087779e1f0a5f4a308a4285374ed2e79002c8ad02f9cbce4ef?w=800&ssl=1&quality=75"></div><p align="center"><em>朝鲜抨击日本新安保战略 警告日本全境恐成打击目标</em></p>
 
 另据英国《卫报》早前报道，受制裁的油轮正从韩国运送燃油到俄罗斯。莫斯科与首尔重启经济往来的迹象，可能使它与平壤的关系变得复杂。
 
 拉米·金说：“尽管俄罗斯在冲突期间高度依赖朝鲜的军事援助，但战争结束后，平壤对莫斯科的重要性可能下降。俄罗斯与朝鲜的经济互补性相对有限，而韩国能为俄罗斯提供更多贸易和投资机会。”
 
 標籤：俄乌战争、朝鲜半岛、俄罗斯、朝鲜、韩国、乌克兰
-
-
----
-### 泽连斯基：乌方提议48小时停火延长为两周
-
-*2026-12-24 16:33｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3bd388115ff2b129f0fdd6e2d45750de199f9ef4c7048dec6c93fbe54396938a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>俄罗斯12月23日对乌克兰首都基辅的能源设施实施空袭，导致当地部分区域断电。当晚，基辅独立广场区域灯光黯淡。 （法新社）</em></p>
-
-俄罗斯与乌克兰在圣诞节临时停火48小时，乌克兰希望能延长停火时间，直到明年1月8日。
-
-乌克兰总统泽连斯基星期四（12月24日）在社媒平台X上转发美国总统特朗普赞同停火举措的帖子，并写道：“停火对许多人来说意义重大，能够挽救生命。我们提议，从（25日）圣诞节到1月旧历圣诞节的这整整两周期间，都保持不间断停火。”
-
-他还说：“如果这些停火结束后战火不再重燃，那就更好了。”
-
-We are grateful for this step. A ceasefire matters to many people and saves lives, and we proposed that it remain uninterrupted at least from Christmas through these two weeks until Christmas according to the old calendar, which is celebrated in January. And it would be even… https://t.co/HD3MEovoAG
-
-俄乌双方的首轮节日停火于新加坡时间星期四早上5时生效，计划维持48小时。
-
-双方还计划在新年及东正教圣诞节期间（截至明年1月7日），各实施一次48小时停火。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F36ea7e3d0f1fcdfa5eafb9d4d800c5503ea483207ed5e426d882d726b33ca787&q=75"></div><p align="center"><em>俄乌开启首轮48小时停火</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F44617e71a692621ab8cfac67c5e0bbfd11ad6385ad46bc154921ba6c2afec155&q=75"></div><p align="center"><em>俄节日停火前猛攻乌军工和能源设施</em></p>
-
-特朗普在社媒文章中将此次节日停火归功于自己，并称这是近五年战争期间，俄乌首次为圣诞节实施临时停火。
-
-標籤：俄乌战争、停火、圣诞节、新年
 
 
 ---
@@ -1330,7 +1338,7 @@ Tmap运营着韩国月活跃用户数最多的导航服务。除了核心业务�
 
 4月底，伊沙拉传给儿子一张自己身处军营的照片，告知即将接受作战训练，家人才知道他加入了俄军。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F48b1e2624e8722effb0ee5ec8b40d234c52480e10e8494ddf06d5c782c340fc0&q=75"></div><p align="center"><em>36名泰国人疑被招募赴俄参战 泰外长促俄方查明下落</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/48b1e2624e8722effb0ee5ec8b40d234c52480e10e8494ddf06d5c782c340fc0?w=800&ssl=1&quality=75"></div><p align="center"><em>36名泰国人疑被招募赴俄参战 泰外长促俄方查明下落</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8b2d6e400216e322e4689af78b3c7b65b574d83225d8a9a5ee5ca8ed74755dc2&q=75"></div><p align="center"><em>涉嫌高薪诱人加入俄军赴乌参战 泰国男子被控</em></p>
 
@@ -2866,6 +2874,34 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 
 ---
+### 泽连斯基：乌方提议48小时停火延长为两周
+
+*2026-12-24 16:33｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3bd388115ff2b129f0fdd6e2d45750de199f9ef4c7048dec6c93fbe54396938a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>俄罗斯12月23日对乌克兰首都基辅的能源设施实施空袭，导致当地部分区域断电。当晚，基辅独立广场区域灯光黯淡。 （法新社）</em></p>
+
+俄罗斯与乌克兰在圣诞节临时停火48小时，乌克兰希望能延长停火时间，直到明年1月8日。
+
+乌克兰总统泽连斯基星期四（12月24日）在社媒平台X上转发美国总统特朗普赞同停火举措的帖子，并写道：“停火对许多人来说意义重大，能够挽救生命。我们提议，从（25日）圣诞节到1月旧历圣诞节的这整整两周期间，都保持不间断停火。”
+
+他还说：“如果这些停火结束后战火不再重燃，那就更好了。”
+
+We are grateful for this step. A ceasefire matters to many people and saves lives, and we proposed that it remain uninterrupted at least from Christmas through these two weeks until Christmas according to the old calendar, which is celebrated in January. And it would be even… https://t.co/HD3MEovoAG
+
+俄乌双方的首轮节日停火于新加坡时间星期四早上5时生效，计划维持48小时。
+
+双方还计划在新年及东正教圣诞节期间（截至明年1月7日），各实施一次48小时停火。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F36ea7e3d0f1fcdfa5eafb9d4d800c5503ea483207ed5e426d882d726b33ca787&q=75"></div><p align="center"><em>俄乌开启首轮48小时停火</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F44617e71a692621ab8cfac67c5e0bbfd11ad6385ad46bc154921ba6c2afec155&q=75"></div><p align="center"><em>俄节日停火前猛攻乌军工和能源设施</em></p>
+
+特朗普在社媒文章中将此次节日停火归功于自己，并称这是近五年战争期间，俄乌首次为圣诞节实施临时停火。
+
+標籤：俄乌战争、停火、圣诞节、新年
+
+
+---
 ### 忧中国切断稀土供应　美国制造商加紧寻找替代来源
 
 *2026-12-24 16:02｜蔡添成*
@@ -3028,7 +3064,7 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 *2026-12-24 15:01｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fdc2e6340e4dccbb2206d9453a10e049b63428892506dd5f037526b4233a3070a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月16日，新西兰军机抵达汤加富阿阿莫图国际机场，工作人员卸下援助物资。新西兰运去的物资包括储水容器、防水布和卫生用品包等。 （路透社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/dc2e6340e4dccbb2206d9453a10e049b63428892506dd5f037526b4233a3070a?w=800&ssl=1&quality=75"></div><p align="center"><em>12月16日，新西兰军机抵达汤加富阿阿莫图国际机场，工作人员卸下援助物资。新西兰运去的物资包括储水容器、防水布和卫生用品包等。 （路透社）</em></p>
 
 （惠灵顿路透电） 厄尔尼诺现象 在太平洋岛国引发的旱情不断恶化，造成农作物受损、矿产出口受阻，迫使各国政府对外求助，国际社会也纷纷伸出援手。
 
@@ -3040,9 +3076,9 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 此外，美国和中国等国也响应求助呼声，提供食水与财政援助。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fabe18074d9fb510ac5edabd8b0839a7aaf6f41e5b7ed9def0cd6d97f39381bee&q=60"></div><p align="center"><em>超级厄尔尼诺肆虐南美 强降雨恐再掀洪灾</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/abe18074d9fb510ac5edabd8b0839a7aaf6f41e5b7ed9def0cd6d97f39381bee?w=800&ssl=1&quality=70"></div><p align="center"><em>超级厄尔尼诺肆虐南美 强降雨恐再掀洪灾</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F387aaecd376eccf072d702de1763c374e94bfb67e262e8daeef9e8ca5506e8e1&q=75"></div><p align="center"><em>有记录以来最强厄尔尼诺料明年1月达峰</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/387aaecd376eccf072d702de1763c374e94bfb67e262e8daeef9e8ca5506e8e1?w=800&ssl=1&quality=75"></div><p align="center"><em>有记录以来最强厄尔尼诺料明年1月达峰</em></p>
 
 世界气象组织早前指出，这一轮厄尔尼诺现象是自1950年有现代记录以来最强的一次。对许多家庭高度依赖农耕和捕鱼的太平洋地区而言，这种极端气候带来的冲击尤为严峻。
 
@@ -3058,7 +3094,7 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 *2026-12-24 15:00｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb9d9cb8b83b450b6161c86aed241aa128e9d64dcbb092c4b3a980b92efc81211%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>黎巴嫩政府试图解除真主党武装，引起真主党支持者群起抗议，示威者星期三烧毁首都贝鲁特市中心的一棵巨型圣诞树，图为事发后士兵在圣诞树旁戒备。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b9d9cb8b83b450b6161c86aed241aa128e9d64dcbb092c4b3a980b92efc81211?w=800&ssl=1&quality=75"></div><p align="center"><em>黎巴嫩政府试图解除真主党武装，引起真主党支持者群起抗议，示威者星期三烧毁首都贝鲁特市中心的一棵巨型圣诞树，图为事发后士兵在圣诞树旁戒备。 （法新社）</em></p>
 
 （迪拜路透电）2027年即将来临之际，全球仍有多场战争悬而未决、现有停火协议也岌岌可危，这表明无论是美国、以色列或俄罗斯，都无力把军事主导地位转化为持久的政治成果。
 
@@ -3070,9 +3106,9 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 美国中东研究所伊朗问题专家瓦坦卡预测，2027年美国最多只能与伊朗达成临时共识，以缓解伊朗的压力及恢复霍尔木兹海峡航运。考虑到特朗普的行事风格，加上他击毙了伊朗原最高领袖哈梅内伊，美伊不太可能在他任内达成遏制伊朗核计划的全面协议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F36ea7e3d0f1fcdfa5eafb9d4d800c5503ea483207ed5e426d882d726b33ca787&q=75"></div><p align="center"><em>俄乌开启首轮48小时停火</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/36ea7e3d0f1fcdfa5eafb9d4d800c5503ea483207ed5e426d882d726b33ca787?w=800&ssl=1&quality=75"></div><p align="center"><em>俄乌开启首轮48小时停火</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F08e8a4e44ef388a88ef3c73e4d0b2deaf1addd2cee1575f91bede497a0a648c7&q=75"></div><p align="center"><em>以色列新总理首晤特朗普 伊朗核问题成焦点</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/08e8a4e44ef388a88ef3c73e4d0b2deaf1addd2cee1575f91bede497a0a648c7?w=800&ssl=1&quality=75"></div><p align="center"><em>以色列新总理首晤特朗普 伊朗核问题成焦点</em></p>
 
 伊朗局势对美国波斯湾盟友来说也至关重要。战事导致能源基础设施受损、贸易航线受阻，破坏了这些国家经济策略依赖的地区稳定。
 
@@ -3098,7 +3134,7 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 *2026-12-24 14:17｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F20083e5146fcb6dcdbd8faf2ac95f1d3282cbc5474336a8cc462d525db0074e9%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>俄罗斯媒体星期三透露，诺瓦泰克（图）已锁定新合同，自明年起把原本面向欧洲的货源转向其他买家，其中以中国为主。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/20083e5146fcb6dcdbd8faf2ac95f1d3282cbc5474336a8cc462d525db0074e9?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯媒体星期三透露，诺瓦泰克（图）已锁定新合同，自明年起把原本面向欧洲的货源转向其他买家，其中以中国为主。 （路透社档案照片）</em></p>
 
 美国驻比利时大使怀特说，美国计划在未来13年向欧洲出口价值450亿美元（约600亿新元）的液化天然气。
 
@@ -3110,7 +3146,7 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 怀特受访时直言，禁令落地后将出现巨大供应缺口，“美国实际上会填补其中99.9%”。他称，按保守估算，将有450亿美元美国液化天然气先流入比利时，部分留存本地，其余再分销至欧洲其他国家。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fad74bebc05d93d796f5acb151588a7ff860428e6c729d8759342fa773392121d&q=75"></div><p align="center"><em>未来13年对欧供气 美拟替代俄气填补缺口</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ad74bebc05d93d796f5acb151588a7ff860428e6c729d8759342fa773392121d?w=800&ssl=1&quality=75"></div><p align="center"><em>未来13年对欧供气 美拟替代俄气填补缺口</em></p>
 
 去年，作为欧盟摆脱对俄罗斯能源供应努力的一部分，欧盟曾在与美国总统特朗普达成的贸易协议中，承诺采购7500亿美元美国能源。
 
@@ -3124,7 +3160,7 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 *2026-12-24 12:49｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe0c03366632698382900acf0a7a5e39f15d2684f53933ca85d000a92e5db9c9f%3Fo%3Dzbimg%26oloc%3Dse&q=60"></div><p align="center"><em>秘鲁普诺地区圣加万星期三发生致命泥石流，图为救援人员与志愿者清理瓦砾。厄尔尼诺相关降雨引发的这场灾害已致54死、60人失踪。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e0c03366632698382900acf0a7a5e39f15d2684f53933ca85d000a92e5db9c9f?w=800&ssl=1&quality=70"></div><p align="center"><em>秘鲁普诺地区圣加万星期三发生致命泥石流，图为救援人员与志愿者清理瓦砾。厄尔尼诺相关降雨引发的这场灾害已致54死、60人失踪。 （法新社）</em></p>
 
 受异常强劲的 厄尔尼诺现象 影响，南美多国近期遭遇暴雨、洪灾与山体滑坡重创。世界气象组织周二发布报告警告，2027年前三个月南美东部降雨量或高于正常水平，饱和土壤与暴涨河道恐进一步推高洪灾风险。
 
@@ -3146,7 +3182,7 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 *2026-12-24 11:54｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0b1626ad46f1fb9123965b2a0cd08a3860050141041cd1bbda05e53c07a1ebe1%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>欧洲监管机构呼吁民众在家中留存适量现钞，以备断电、断网或网攻等不时之需。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0b1626ad46f1fb9123965b2a0cd08a3860050141041cd1bbda05e53c07a1ebe1?w=800&ssl=1&quality=75"></div><p align="center"><em>欧洲监管机构呼吁民众在家中留存适量现钞，以备断电、断网或网攻等不时之需。 （路透社档案照片）</em></p>
 
 银行卡、移动支付与加密货币的普及，让现金在日常生活中的地位多年来持续下滑。不过，在断电、断网与 网攻风险 交织下，欧洲监管机构近来再度呼吁民众在家中保留适量现钞，以备不时之需。
 
@@ -3158,9 +3194,9 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 据欧洲央行引述，奥地利、荷兰和芬兰当局建议每人保留约70至100欧元（约97至139新元），或足以应付三天基本开销的金额。英国首相伯纳姆近期受访时也认为，民众可备数十至数百英镑。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4daf3a7c2af1c005f5646fefaae093cbb5c310cc9b58aaf98dbb33ac7b261b55&q=75"></div><p align="center"><em>AI加速网攻 微软促让网安人员以低成本优先用AI工具</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4daf3a7c2af1c005f5646fefaae093cbb5c310cc9b58aaf98dbb33ac7b261b55?w=800&ssl=1&quality=75"></div><p align="center"><em>AI加速网攻 微软促让网安人员以低成本优先用AI工具</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa4ee87c1809ea6ef1c4cd8d36a5c185528961ff80ddee8484c110ae4c1bae4f2&q=75"></div><p align="center"><em>西班牙国营铁路公司遭网攻 客户个资外泄</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a4ee87c1809ea6ef1c4cd8d36a5c185528961ff80ddee8484c110ae4c1bae4f2?w=800&ssl=1&quality=75"></div><p align="center"><em>西班牙国营铁路公司遭网攻 客户个资外泄</em></p>
 
 不过，欧盟各国现金使用习惯悬殊，欧洲央行上月数据显示，荷兰仅18%的交易使用现金，斯洛文尼亚却高达58%。
 
@@ -3174,7 +3210,7 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 巴西著名旅游城市里约热内卢星期三（12月23日）宣布将征收旅游税，加入全球越来越多向游客收取附加费的城市行列。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0bd8f279e30768880089fd08c05cf214afdd81d969fd69be54523d06dc4fa8d7%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0bd8f279e30768880089fd08c05cf214afdd81d969fd69be54523d06dc4fa8d7?w=800&ssl=1&quality=75"></div>
 
 里约热内卢将征旅游税，图为萨拉集市街头人流如织。 （法新社档案照片）
 
@@ -3187,33 +3223,3 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 数据显示，今年1月至11月，里约热内卢共接待约1070万名游客，同比增长7.8%，旅游热度持续攀升。在客流走高的背景下，当地希望借此缓解海滩维护与旅游基础设施等支出压力，并与全球多城征收住宿附加费的趋势接轨。
 
 標籤：巴西、里约热内卢、旅游税、游客、海滩
-
-
----
-### 伊朗首开先例 向女性发电单车驾照
-
-*2026-12-24 10:39｜联合早报*
-
-伊朗首次向女性发出电单车驾照，在女性自由长期受限的背景下被视为局部松动，但车型限制、着装规范与政坛争议也随之浮现。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffe11c068afa057d5d74fc04de78b7ef1e84b65e85a16487037debedce6a55ecc%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
-
-伊朗日前首次向女性发出电单车驾照。图为12月6日，伊朗首位取得电单车驾照的女骑士拉赫马蒂（Marzieh Rahmati）在德黑兰街头骑行。 （路透社档案照片）
-
-首次向女性发出电单车驾照，在女性自由长期受限的背景下被视为局部松动，但车型限制、着装规范与政坛争议也随之浮现。
-
-新驾照针对的是排量70立方厘米的小型引擎车款，意味着女性多半只能驾驶踏板式电单车，与较大排量的两轮车仍有差距。
-
-伊朗此前未明文禁骑，但无照使女性在发生车祸时难获保险理赔，责任归属也易生纠纷。伊朗交警部门称，发照旨在提升道路安全。
-
-冲突与制裁推高油价，开车成本飙升，促使越来越多女性改骑电单车代步。部分官员认为，当局应先顾经济与战局，而非紧盯女性。
-
-警方则重申骑行须遵守头巾规定。保守派议员将发照比作“卖淫合法化”，遭议长加利巴夫在X平台斥为散播仇恨。
-
-伊朗正式允女性考取电单车驾照 规定须戴头巾且排量受限
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcf12d8955c5debe2f2b1c24cd5c3a9192f2ea73df26b5e893e0b87be181427cf&q=75"></div>
-
-民众对此多表欢迎。德黑兰居民曼达纳买车一年却无法独自骑行，如今有望减少对丈夫接送的依赖。首位参加国际赛事的伊朗女车手内马托拉希则说，这项权利是女性自己争取来的。
-
-標籤：伊朗、女性、电单车、油价、保险

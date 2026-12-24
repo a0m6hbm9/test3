@@ -54,27 +54,11 @@ Summer flurries in parts of New South Wales raise the prospect of a rare snowy C
 
 
 ---
-### Sale of Meta smart glasses banned in Netherlands
+### At least 19 people killed in suicide bombing at Pakistan funeral
 
-*2026-12-24 12:32*
+*2026-12-24 15:31*
 
-Meta said it would appeal, saying the decision was based on "an incorrect assessment" of its products and privacy protections.
-
-
----
-### UK could see one of its warmest Christmas Days on record
-
-*2026-12-24 13:22*
-
-Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.
-
-
----
-### Why the King's Christmas message is coming from Highgrove this year
-
-*2026-12-23 22:00*
-
-The contents of the King's message is being kept under wraps, but the Hawkstone Farmers Choir are set to appear.
+Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.
 
 
 ---
@@ -86,11 +70,27 @@ In a statement, the company justified its decision by claiming Ukraine had engag
 
 
 ---
+### Sale of Meta smart glasses banned in Netherlands
+
+*2026-12-24 12:32*
+
+Meta said it would appeal, saying the decision was based on "an incorrect assessment" of its products and privacy protections.
+
+
+---
 ### Medal thieves are scum of the earth, MP Carns says
 
 *2026-12-24 12:32*
 
 Ex-armed forces minister Al Carns hopes a £50,000 reward will make the thieves "rat each other out".
+
+
+---
+### UK could see one of its warmest Christmas Days on record
+
+*2026-12-24 13:22*
+
+Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.
 
 
 ---
@@ -107,6 +107,14 @@ December's supermoon, known as the Cold Moon, was the biggest of the year and th
 *2026-12-24 10:01*
 
 A chart from the Institute for Fiscal Studies (IFS) depicting disposable income over the past seven decades has lessons for politics in the coming years.
+
+
+---
+### Why the King's Christmas message is coming from Highgrove this year
+
+*2026-12-23 22:00*
+
+The contents of the King's message is being kept under wraps, but the Hawkstone Farmers Choir are set to appear.
 
 
 ---
@@ -134,14 +142,6 @@ Skiing in Maine, surfing in Florida, swimming in Rio – Santas take on the fest
 
 
 ---
-### Fried chicken, strawberry cake and a date: Christmas, Japanese style
-
-*2026-12-23 23:00*
-
-Japan has its version of Christmas - with lights, cake and, often, a date
-
-
----
 ### 'Isolating' but 'hopeful': Making the most of Christmas without a job
 
 *2026-12-24 07:51*
@@ -166,6 +166,14 @@ As shoppers try to drive down the cost of a Christmas dinner, some are turning t
 
 
 ---
+### Nasa shares image of 'Christmas Tree' star cluster on holiday eve
+
+*2026-12-24 14:22*
+
+The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.
+
+
+---
 ### Warning for Christmas Day swims as large waves and high tides forecast
 
 *2026-12-24 09:54*
@@ -176,7 +184,7 @@ The RNLI has issued a warning to swimmers, with potentially difficult conditions
 ---
 ### Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover
 
-*2026-12-24 11:59*
+*2026-12-24 15:28*
 
 Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.
 
@@ -187,6 +195,14 @@ Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the late
 *2026-12-24 11:35*
 
 Zoe Sugg suddenly stopped posting in 2025 and acknowledged her millions of fans will "have questions".
+
+
+---
+### Boys, 15, face attempted murder charges over shooting
+
+*2026-12-24 15:13*
+
+The pair are also accused of several other crimes following the shooting in Alum Rock.
 
 
 ---

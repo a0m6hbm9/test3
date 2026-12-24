@@ -1,3 +1,79 @@
+### 洛曼：佐哈利违党意留任部长 已自动丧失党籍
+
+*2026-12-24 23:00｜8world*
+
+马来西亚国民阵线最大成员党巫统的最高理事洛曼声称，党副主席佐哈利违反党意，宣布留任部长，因此已自动丧失党籍。洛曼在社交网站Facebook贴文表示，巫统最高理事会在最近的特别会议上，一致赞同党主席阿末扎希的立场，也就是巫统与国阵撤回对首相安华的支持，巫统的所有正副部长将辞去内阁职务。洛曼表示，所有最高理事当时都同意，凡是接受安华政府官职者，一律自动丧失党籍，且无需交由纪律委员会处理。马国国家元首苏丹依布拉欣今早谕令全体巫统正副部长继续留任，以确保国家政务得以继续推进。担任投资、贸易及工业部长的佐哈利随后率先回应，表明会尊重元首指示，继续履行职务，直到本届政府任期届满为止。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_230426.png%3Fitok%3D2-rJdczI&q=75"></div><p align="center"><em>佐哈利。（图：马新社）</em></p>
+
+Lokman: Johari automatically lost party membership by defying UMNO and staying on as Minister
+
+UMNO supreme council member Lokman claimed that vice-president and Minister Johari had automatically lost his party membership by announcing that he would remain in his post.
+
+Lokman said the UMNO supreme council had agreed to withdraw its support for Prime Minister Anwar Ibrahim, and that all Ministers and deputy ministers must resign from the Cabinet.
+
+Malaysia's King instructed UMNO Ministers and deputy ministers this morning to remain in their posts; Johari said he would respect the directive and continue serving until the government's term ends.
+
+马来西亚国民阵线最大成员党巫统的最高理事洛曼声称，，因此已自动丧失党籍。
+
+洛曼在社交网站Facebook贴文表示，巫统最高理事会在最近的特别会议上，一致赞同党主席阿末扎希的立场，也就是巫统与国阵撤回对首相安华的支持，巫统的所有正副部长将辞去内阁职务。
+
+洛曼表示，所有最高理事当时都同意，凡是接受安华政府官职者，一律自动丧失党籍，且无需交由纪律委员会处理。
+
+马国国家元首苏丹依布拉欣今早谕令全体巫统正副部长继续留任，以确保国家政务得以继续推进。
+
+担任投资、贸易及工业部长的佐哈利随后率先回应，表明会尊重元首指示，继续履行职务，直到本届政府任期届满为止。
+
+標籤：马国国阵退出团结政府、UMNO、巫统
+
+
+---
+### 乌节路平安夜派对人山人海 海内外访客齐迎圣诞
+
+*2026-12-24 22:30｜8world*
+
+摘要：乌节路平安夜圣诞派对热闹登场，吸引大批海内外访客到场同欢共乐，部分路段一度寸步难行。
+
+平时车来车往的乌节路变身行人的天地，不少公众携家带眷、结伴而来，欣赏街头艺人和舞台表演，感受浓厚的佳节气氛。
+
+本地歌手金文明将在午夜带领公众倒数迎接圣诞节，派对将持续到凌晨12点半。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+乌节路平安夜圣诞派对热闹登场，吸引大批海内外访客到场同欢共乐。平时车来车往的乌节路，今晚成了行人的天地，公众走上马路欣赏精彩表演，倒数迎接圣诞节。
+
+随着夜幕降临，圣诞佳节气氛越来越浓。现场人山人海，部分路段一度寸步难行，保安人员和辅警也在现场疏导人流。
+
+乌节路部分路段从24日傍晚6点开始封路，公众可以在这个路段步行。主舞台也从晚上9点起歌声不断，海内外街头艺人纷纷施展才艺，吸引大批公众驻足观赏。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fxmas_2.jpeg%3Fitok%3DtMloDH3I&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fxmas_3.jpeg%3Fitok%3DWCid9yOc&q=75"></div>
+
+不少公众携家带眷、结伴而来，还有访客带着心爱的宠物前来同欢，共度这个热闹又温馨的平安夜。
+
+有受访公众表示，乌节路是新加坡的标志性地点，无论是本地人还是外国访客，都熟悉这条街，而这里的佳节气氛也比其他地方来得浓厚。
+
+也有家长趁着学校假期，带孩子到乌节路走走。
+
+一名带着爱犬到场的公众说：“这里的气氛很好，人潮又多，我的狗狗也开心。带我的狗狗拍拍照，然后逛逛、看看。”
+
+来自文莱的访客则表示，相较于文莱，新加坡的圣诞气氛更为热闹，他们特地前来欣赏漂亮的灯饰，感受这里的佳节气氛。
+
+今晚的重头戏午夜倒数活动，将由本地歌手金文明带领公众一起迎接圣诞节。这场派对将持续到凌晨12点半。
+
+不过，由于前往乌节路庆祝平安夜的人潮太多，截至晚上11点，爱雍·乌节（ION Orchard）、威士马广场（Wisma Atria）及义安城一带的部分路段在地图上显示为橙色。
+
+这也意味着该区人潮非常拥挤，民众受促避免前往。
+
+根据警方推出的Crowd@Orchard Road实时人潮监测地图，乌节连路（Orchard Link）附近的部分路段则显示为黄色，意味着当地人潮也较为拥挤。
+
+標籤：圣诞节、christmas、乌节路、Orchard Road
+
+
+---
 ### 地铁站惊传持刀攻击案一男被捕 网民：又上演GTA6真人版？
 
 *2026-12-24 22:43｜8world*
@@ -327,90 +403,6 @@ Claire接受《8视界新闻网》访问时透露，当晚她看完韩国男团B
 她也说，自己原本无意引发讨论，只是想表达对在新加坡生活的感激之情。
 
 標籤：穿着、社会治安、security
-
-
----
-### 巴基斯坦西北部葬礼发生自杀式炸弹袭击 至少27死37伤
-
-*2026-12-24 20:47｜8world*
-
-摘要：巴基斯坦开伯尔-普什图省一场葬礼发生自杀式炸弹袭击，至少27人死亡、37人受伤。
-
-葬礼为一名地方和平委员会成员举行；他和警卫23日晚遭枪手打死。
-
-内政部长谴责袭击；巴基斯坦塔利班否认涉案，当局10月已宣布该省进入紧急状态。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_204707.png%3Fitok%3Dr3w9lpwX&q=75"></div>
-
-巴基斯坦西北部开伯尔-普什图省的一场葬礼发生自杀式炸弹袭击。（图：美联社）
-
-巴基斯坦西北部开伯尔-普什图省的一场葬礼发生自杀式炸弹袭击，造成至少27人死亡、另外37人受伤。
-
-《法新社》报道，事发地点位于巴基斯坦和阿富汗的边界地区。
-
-当地警方说，这场葬礼是为一名地方和平委员会成员举行的。
-
-这个委员会负责同当地武装组织进行谈判。枪手在昨天（23日）晚上，开枪打死委员会的一名成员和他的警卫。
-
-巴基斯坦内政部长谴责这起袭击事件。巴基斯坦塔利班则发表声明，否认涉及这起袭击。
-
-巴基斯坦当局今年10月宣布开伯尔-普什图省进入紧急状态，理由是省政府未能有效应对日益严重的武装活动。
-
-標籤：自杀式炸弹袭击、suicide bomb、葬礼、funeral
-
-
----
-### 乌节路平安夜派对人山人海 海内外访客齐迎圣诞
-
-*2026-12-24 22:30｜8world*
-
-摘要：乌节路平安夜圣诞派对热闹登场，吸引大批海内外访客到场同欢共乐，部分路段一度寸步难行。
-
-平时车来车往的乌节路变身行人的天地，不少公众携家带眷、结伴而来，欣赏街头艺人和舞台表演，感受浓厚的佳节气氛。
-
-本地歌手金文明将在午夜带领公众倒数迎接圣诞节，派对将持续到凌晨12点半。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fxmas_1.jpeg%3Fitok%3DKFZtWzQz&q=75"></div>
-
-乌节路平安夜圣诞派对热闹登场，吸引大批海内外访客到场同欢共乐。（图：李怡桦）
-
-乌节路平安夜圣诞派对热闹登场，吸引大批海内外访客到场同欢共乐。平时车来车往的乌节路，今晚成了行人的天地，公众走上马路欣赏精彩表演，倒数迎接圣诞节。
-
-随着夜幕降临，圣诞佳节气氛越来越浓。现场人山人海，部分路段一度寸步难行，保安人员和辅警也在现场疏导人流。
-
-乌节路部分路段从24日傍晚6点开始封路，公众可以在这个路段步行。主舞台也从晚上9点起歌声不断，海内外街头艺人纷纷施展才艺，吸引大批公众驻足观赏。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fxmas_2.jpeg%3Fitok%3DtMloDH3I&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fxmas_3.jpeg%3Fitok%3DWCid9yOc&q=75"></div>
-
-不少公众携家带眷、结伴而来，还有访客带着心爱的宠物前来同欢，共度这个热闹又温馨的平安夜。
-
-有受访公众表示，乌节路是新加坡的标志性地点，无论是本地人还是外国访客，都熟悉这条街，而这里的佳节气氛也比其他地方来得浓厚。
-
-也有家长趁着学校假期，带孩子到乌节路走走。
-
-一名带着爱犬到场的公众说：“这里的气氛很好，人潮又多，我的狗狗也开心。带我的狗狗拍拍照，然后逛逛、看看。”
-
-来自文莱的访客则表示，相较于文莱，新加坡的圣诞气氛更为热闹，他们特地前来欣赏漂亮的灯饰，感受这里的佳节气氛。
-
-今晚的重头戏午夜倒数活动，将由本地歌手金文明带领公众一起迎接圣诞节。这场派对将持续到凌晨12点半。
-
-不过，由于前往乌节路庆祝平安夜的人潮太多，截至晚上11点，爱雍·乌节（ION Orchard）、威士马广场（Wisma Atria）及义安城一带的部分路段在地图上显示为橙色。
-
-这也意味着该区人潮非常拥挤，民众受促避免前往。
-
-根据警方推出的Crowd@Orchard Road实时人潮监测地图，乌节连路（Orchard Link）附近的部分路段则显示为黄色，意味着当地人潮也较为拥挤。
-
-標籤：圣诞节、christmas、乌节路、Orchard Road
 
 
 ---
@@ -1086,31 +1078,37 @@ Prakash Mathivanan后来因多项罪行被判坐牢。
 
 
 ---
-### 马国元首谕令正副部长留任后 巫统最高理事取消记者会
+### 巴基斯坦西北部葬礼发生自杀式炸弹袭击 至少27死37伤
 
-*2026-12-24 12:55｜8world*
+*2026-12-24 20:47｜8world*
 
-摘要：马来西亚最高元首谕令巫统部长及副部长继续留任联邦政府后，巫统最高理事哈斯慕尼取消24日下午记者会。
+摘要：巴基斯坦开伯尔-普什图省一场葬礼发生自杀式炸弹袭击，至少27人死亡、37人受伤。
 
-巫统原通知媒体，哈斯慕尼将宣布巫统针对首相安华向警方报案。
+葬礼为一名地方和平委员会成员举行；他和警卫23日晚遭枪手打死。
 
-巫统随后以“讯息错误”为由取消记者会，未进一步说明原因。
+内政部长谴责袭击；巴基斯坦塔利班否认涉案，当局10月已宣布该省进入紧急状态。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_125735.png%3Fitok%3D5j5nRyud&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_204707.png%3Fitok%3Dr3w9lpwX&q=75"></div>
 
-巫统最高理事哈斯慕尼（右）取消了今天下午的记者会。（图：星洲日报）
+巴基斯坦西北部开伯尔-普什图省的一场葬礼发生自杀式炸弹袭击。（图：美联社）
 
-在马来西亚最高元首苏丹依布拉欣谕令所有巫统部长及副部长继续留在联邦政府任职后，巫统最高理事哈斯慕尼取消了今天（24日）下午的记者会。
+巴基斯坦西北部开伯尔-普什图省的一场葬礼发生自杀式炸弹袭击，造成至少27人死亡、另外37人受伤。
 
-《星洲网》报道，巫统今早通过媒体群向记者发出通知，指哈斯慕尼将在下午两点召开记者会，宣布巫统将针对首相安华向警方报案。
+《法新社》报道，事发地点位于巴基斯坦和阿富汗的边界地区。
 
-不过，巫统在中午前突然以“讯息错误”为由，通知媒体有关记者会已经取消，但没有进一步说明原因。
+当地警方说，这场葬礼是为一名地方和平委员会成员举行的。
 
-標籤：马国国阵退出团结政府、团结政府、最高元首
+这个委员会负责同当地武装组织进行谈判。枪手在昨天（23日）晚上，开枪打死委员会的一名成员和他的警卫。
+
+巴基斯坦内政部长谴责这起袭击事件。巴基斯坦塔利班则发表声明，否认涉及这起袭击。
+
+巴基斯坦当局今年10月宣布开伯尔-普什图省进入紧急状态，理由是省政府未能有效应对日益严重的武装活动。
+
+標籤：自杀式炸弹袭击、suicide bomb、葬礼、funeral
 
 
 ---
@@ -2402,6 +2400,8 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_bryankok.jpg%3Fitok%3D6fsjSHXK&q=75"></div><p align="center"><em>（图：郭鑫IG）</em></p>
+
 被指涉及爱情诈骗 ，午言媒体艺人郭鑫首度发声，澄清有人开设假账号冒充自己，并呼吁公众提高警惕，切勿轻信有关账号发出的信息。
 
 郭鑫今天（24日）透过IG限时动态表示：“感谢所有主动联系我、问候我及表达关心的人。我由衷感谢大家传来的信息与支持。”
@@ -2440,6 +2440,8 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jackneo_01.jpg%3Fitok%3DF0qJcHHP&q=75"></div><p align="center"><em>（图：梁志强FB）</em></p>
+
 本地千万导演梁志强执导的羊年贺岁电影《英雄无名》（Ah Boys to Firefighters）正式发布先导海报及首支预告片，并宣布将于2027年农历新年期间在新马同步上映。
 
 继《新兵正传》系列后，梁志强这回将镜头从军营转向消防局，以消防救援为题材，透过一群年轻国民服役人员的成长故事，呈现消防员在生死关头展现的勇气、责任感与兄弟情。
@@ -2476,7 +2478,9 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_jh.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_anggeckgeck_01.jpg%3Fitok%3DoJeyw0ZC&q=75"></div><p align="center"><em>（图：洪玉桔IG）</em></p>
 
 本地导演洪玉桔的阿嬷宋荣宝逝世，享寿80岁。洪玉桔在社媒上公布噩耗，并分享一段纪念阿嬷的视频，字里行间流露出对至亲离世的不舍与思念。她也庆幸，自己的电影作品《 泡泡糖女孩 》赶在阿嬷有生之年上映，让阿嬷的爱得以透过电影延续。
 
@@ -2628,7 +2632,7 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_jh.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ent_kunhua_02.jpg%3Fitok%3Dt83w5eCu&q=75"></div><p align="center"><em>（图：钟坤华提供）</em></p>
 
@@ -2720,7 +2724,7 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_km.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_music_lo-ta-yu-concert-2026_01.png%3Fitok%3D58nYaPRo&q=75"></div><p align="center"><em>（图：演出主办方提供）</em></p>
 
@@ -2848,7 +2852,7 @@ Nikki爱他爱到无法挡，把Bear当作世界的中心，你就是我的唯�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_km.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_lifetips_why-does-love-scam-works_01.jpg%3Fitok%3DB6VtcY_n&q=75"></div><p align="center"><em>（图：Pexels）</em></p>
 
@@ -2954,7 +2958,7 @@ Jake Kasdan继续执导，Dwayne Johnson、Jack Black、Kevin Hart及Karen Gilla
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_jh.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_jumanjiopenworld.jpeg%3Fitok%3D6VqdXse5&q=75"></div><p align="center"><em>20261224 ent jumanjiopenworld</em></p>
 
@@ -3038,7 +3042,7 @@ Cloudfields位于Tan Boon Liat Building，营业时间为10am - 10pm；农历新
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sh.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_cloudfields-champion-bolo-bun-cny-2027-1.png%3Fitok%3DiDYzVibe&q=75"></div><p align="center"><em>（图：商家提供）</em></p>
 
@@ -3080,7 +3084,7 @@ TWG Tea同步推荐1.2ℓ宜兴紫砂茶壶，售价$188，并推出传统杏仁
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sh.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_twg-5.jpg%3Fitok%3DUpaI2Q6a&q=75"></div><p align="center"><em>（图：商家提供）</em></p>
 
@@ -3128,7 +3132,7 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sh.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_mcdonalds-7.png%3Fitok%3Dh-TKw-kS&q=75"></div>
 
@@ -3260,7 +3264,7 @@ SEVENTEEN成员文俊辉在节目中把6张投票卡全投给《吞吞吐吐爱�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_km.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_food_why-singapore-hainanese-chicken-rice-is-the-best_01.png%3Fitok%3DbuaSXjyt&q=75"></div><p align="center"><em>（图：Chatterbox FB）</em></p>
 
@@ -3358,7 +3362,7 @@ Wok Hei Lager推介派对 日期： 2027年1月24日（星期日） 时间： 5p
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_km.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_lifetips_quiz-last-minute-change-of-plans-would-you-inform-the-restaurant_01_0.jpg%3Fitok%3DzdjYKBU3&q=75"></div><p align="center"><em>（图：Pexels）</em></p>
 
@@ -3396,7 +3400,7 @@ A. 主动通知餐厅取消，避免店家白白留位。 B. 不通知，反正�
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_km.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_lifetips_quiz-are-you-a-creature-of-habit-or-an-adventurous-eater.jpeg%3Fitok%3DtubeLxVw&q=75"></div>
 
@@ -3582,7 +3586,7 @@ Ah Boys变身消防员！梁志强羊年贺岁片《英雄无名》预告出炉
 
 痛别一手带大自己的80岁阿嬷，洪玉桔：我会学着放手
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_sh.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_rts-link-1.jpg%3Fitok%3DOfYbd12f&q=75"></div>
 
@@ -3612,7 +3616,7 @@ RTS每天从6am运行至12am，往返武吉查卡站和兀兰北站，车程约5
 
 ---
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/02/05/20260205_vibes_byline_jh.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261218_ent_ivylee_01.jpg%3Fitok%3D1pqCqEQu&q=75"></div><p align="center"><em>（图：艾薇IG）</em></p>
 

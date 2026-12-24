@@ -222,13 +222,37 @@
 
 
 ---
+### 越南在地区合作中发挥更加积极的作用
+
+*2026-12-24 22:15*
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_24/potal-ngoai-giao-viet-nam-2026-viet-nam-dong-vai-tro-ngay-cang-tich-cuc-trong-cac-khuon-kho-hop-tac-khu-vuc-9243513-4346.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>RCEP 经贸合作促进中心主席许宁宁接受越通社驻北京记者的采访。图自越通社</em></p>
+
+据越通社报道，2026年越南在外交活动中取得诸多显著成就，在国际舞台上的角色与地位日益提高，越南的发展和对外合作受到国际社会的关注及高度评价。
+
+接受越通社驻京记者的采访时，35年从事中国与东盟经贸合作工作，现任 RCEP 经贸合作促进中心主席许宁宁表示，2026 年，越南坚持独立自主、自强、全方位、多样化的对外路线，高层交往活跃，对外合作更加务实。
+
+许宁宁先生回顾了越南过去一年的对外活动时，特别强调了越南共产党中央总书记、国家主席苏林于2026年4月份访华之旅。访问期间，他同中国领导人就推动构建更高水平具有战略意义的越中未来分享共同体达成新的重要共识，体现了越南对发展对华关系的高度重视。这也是中越“同志加兄弟”传统友谊在新的时代条件下的延续。
+
+RCEP 经贸合作促进中心主席强调，越南积极参与地区和国际事务，同各方加强经贸、投资和产业链供应链合作，国际社会对越南发展和对外合作的关注进一步上升。越南在地区合作中的参与更加主动，发挥的作用也更加积极。
+
+谈到越南对东盟团结、东盟议会联盟（AIPA）议会合作以及通过亚太经济合作组织（APEC）推动区域经济合作所作出的贡献时，许宁宁先生强调，越南是东盟的积极成员，坚定维护东盟团结和东盟中心地位，积极参与互联互通、数字经济、绿色发展等领域合作，同东盟成员国加强沟通协调，为促进地区和平稳定与共同发展发挥了积极作用。
+
+在东盟议会联盟框架下，许宁宁先生指出，越南重视议会外交，推动各国议员加强交流，就地区发展、民生改善和社会治理交换意见，增进相互了解，为政府间合作营造良好氛围。
+
+关于通过APEC推动区域经济合作问题，许宁宁先生表示，越南积极支持中国办好 2026 年 APEC 会议，并认真筹备 2027 年 APEC 东道主工作。越方表示将延续中方所提倡议，保持区域合作的连续性。越南把东盟合作同亚太合作联系起来，为维护开放包容的区域合作框架、促进地区共同繁荣作出了积极贡献。
+
+標籤：越南、地区合作、外交活动、许宁宁、RCEP经贸合作促进中心、越南共产党中央总书记、国家主席苏林、中越未来分享共同体、东盟、东盟议会联盟（AIPA）
+
+
+---
 ### 拟试点按需接送巴士服务
 
 *2026-12-24 21:54｜锦雪*
 
 12月24日下午，胡志明市市委宣教处与胡志明市文体厅配合举行新闻发布会，通报胡志明市经济社会相关情况。发布会由胡志明市市委宣教处副主任曾友锋、胡志明市文体厅副厅长阮玉回共同主持。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_24%2F1798117534458-7778421333005044824-7778421333005044824-n-6921.jpg&q=75"></div><p align="center"><em>胡志明市市委宣教处副主任曾友锋出席新闻发布会。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_24/1798117534458-7778421333005044824-7778421333005044824-n-6921.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市市委宣教处副主任曾友锋出席新闻发布会。</em></p>
 
 胡志明市公安厅社会秩序行政管理警察科副科长胡氏领上校表示，情义快速响应小组通过连接1022热线，协助民众在家办理死亡登记，是行政改革工作与“民运巧手”运动相结合的转折点，推动服务模式从等待民众前来提交卷宗，转向主动上门服务。
 
@@ -254,7 +278,7 @@
 
 据越通社报道，从河内熙熙攘攘的街道，到传统手工艺村以及长安山水如画的景致，在欧洲新闻台（Euronews）的镜头下，越南北部展现出迷人的魅力，将自然之美、文化底蕴与现代生活节奏融为一体。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_24%2Fanh-3511.jpg&q=75"></div><p align="center"><em>视频截图。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_24/anh-3511.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>视频截图。</em></p>
 
 越通社驻法国记者报道，在12月23日发布题为《Grand Voyager在河内：探索越南北部历史与风光之旅》的专题报道中，欧洲新闻台带领观众跟随主持人莉莉·杜斯（Lilly Douse），一同探索构成这片土地独具吸引力的精彩之处。
 
@@ -278,7 +302,7 @@
 
 *2026-12-24 20:45*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_24%2Fpotal-viet-nam-tham-du-hoi-nghi-mice-meet-global-tai-moskva-9225206-8138.jpg&q=75"></div><p align="center"><em>2026年Meet Global MICE国际论坛全体会议。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_24/potal-viet-nam-tham-du-hoi-nghi-mice-meet-global-tai-moskva-9225206-8138.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年Meet Global MICE国际论坛全体会议。图自越通社</em></p>
 
 据越通社报道，在2026年Meet Global MICE国际论坛上，越南分享会展旅游（MICE）发展经验，并与俄罗斯合作伙伴加强对接，拓展商务旅游和国际会议市场。俄方表示，近年来俄罗斯游客对越南旅游目的地的兴趣持续增长，两国在MICE旅游领域合作潜力广阔。
 
@@ -306,13 +330,13 @@
 
 据越通社报道，12月24日上午，林同省人委会举行国际会议，主题为“评估林同咖啡的发展潜力及价值开发方案”。这是正在大勒举行的2026年第十一届大勒花卉节12项主要活动之一。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_24%2Fpotal-dinh-huong-de-lam-dong-thanh-vung-ca-phe-dac-san-cua-the-gioi-1-2336.jpg&q=75"></div><p align="center"><em>阿拉比卡波旁咖啡（一种自1920年起种植的古老咖啡品种）目前已成功复壮。图：越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_24/potal-dinh-huong-de-lam-dong-thanh-vung-ca-phe-dac-san-cua-the-gioi-1-2336.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>阿拉比卡波旁咖啡（一种自1920年起种植的古老咖啡品种）目前已成功复壮。图：越通社</em></p>
 
 出席会议的有行内专家、管理人员以及林同省咖啡生产和烘焙企业代表。这是各方交流意见、重新规划林同省咖啡产业发展方向的契机，推动产业朝着可持续、高价值方向发展。尤其是精品咖啡出口市场，需要满足欧盟《零毁林法案》（EUDR）的相关规定。该法规旨在防止森林砍伐和森林退化，将于2027年生效。
 
 林同省人委会原副主席范S博士表示，尽管拥有诸多优势，但林同省咖啡产业的现状仍是“大而不强”。当前，该省咖啡产业正面临着实现纵深发展的历史性机遇，即从出口初级原料转向创造更高附加值，并以可持续方式拓展市场。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_24%2Fpotal-dinh-huong-de-lam-dong-thanh-vung-ca-phe-dac-san-cua-the-gioi-2-8381.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_24/potal-dinh-huong-de-lam-dong-thanh-vung-ca-phe-dac-san-cua-the-gioi-2-8381.jpg?w=800&ssl=1&quality=75"></div>
 
 在会议框架内展示林同省精品咖啡产品的区域。图：越通社
 
@@ -336,7 +360,7 @@
 
 *2026-12-24 20:12*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_24%2Fpotal-ca-mau-khoi-dong-du-an-nha-may-dien-gio-an-dong-1-hon-2000-ty-dong-9243628-4908.jpg&q=75"></div><p align="center"><em>风力发电厂项目启动仪式现场。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_24/potal-ca-mau-khoi-dong-du-an-nha-may-dien-gio-an-dong-1-hon-2000-ty-dong-9243628-4908.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>风力发电厂项目启动仪式现场。图自越通社</em></p>
 
 据越通社报道，12月24日，安东可再生能源投资股份公司与金瓯省人委会在潘玉显乡联合举行安东1号风力发电厂项目启动仪式。
 
@@ -374,11 +398,11 @@
 
 12月24日下午，南部气象水文台预测，周末（12月25日至27日）南部地区天气将出现一些变化，12月25日和26日可能出现反季节雷阵雨。12月26日夜间至27日清晨，冷空气向南部地区扩散，可能导致当地气温下降。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_24%2F2aoborlji8jtlfuajehjlfqngnpw37zracqcwpyu-5627jpg-1484.jpg&q=75"></div><p align="center"><em>胡志明市民清晨穿着保暖衣物。图：黄朝</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_24/2aoborlji8jtlfuajehjlfqngnpw37zracqcwpyu-5627jpg-1484.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市民清晨穿着保暖衣物。图：黄朝</em></p>
 
 在扩散至南部地区之前，冷空气将从12月24日夜间起影响越南北部天气，自12月25日起使北部各省市出现严寒天气。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuwobj%2F2026_12_24%2Fimg-5037-2952-5841.jpeg.webp&q=75"></div><p align="center"><em>12月24日中午，河内气温升至17摄氏度，寒意有所减弱。图：福厚</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuwobj/2026_12_24/img-5037-2952-5841.jpeg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>12月24日中午，河内气温升至17摄氏度，寒意有所减弱。图：福厚</em></p>
 
 ﻿12月24日中午，河内气温升至17摄氏度，寒意有所减弱。图：福厚
 
@@ -387,24 +411,6 @@
 在迎来微凉天气之前，12月25日和26日南部地区整体天气仍较为闷热。白天晴朗，最高气温普遍为32至35摄氏度，部分地区超过35摄氏度。民众需留意12月25日和26日局地可能出现反季节雷阵雨，部分地方或有中雨、大雨，并伴有雷电。
 
 標籤：南部天气、胡志明市、南部气象水文台、冷空气、微凉天气、反季节雷阵雨、同奈省、河内、严寒天气、西贡解放日报
-
-
----
-### 独特创意：3500多个方便面包装袋变身圣诞树
-
-*2026-12-24 19:06*
-
-据越通社报道，近日，嘉莱省民众兴致勃勃地前往观赏位于归仁西坊“NNC回收园”内的一棵由3500多个各类方便面包装袋编织、拼接而成的圣诞树。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_24%2Fpotal-gia-lai-y-nghia-cay-thong-noel-duoc-tet-noi-bang-hon-3500-vo-my-tom-cac-loai-9241798-5225.jpg&q=75"></div><p align="center"><em>这棵圣诞树由“NNC回收园”成员、学生及家长于12月1日至15日共同制作完成。图自越通社</em></p>
-
-阮娥残疾人辅助分会会长阮氏清娥表示，这棵圣诞树由“NNC回收园”成员、学生及家长于12月1日至15日共同制作完成。在此期间，大家齐心协力将废弃方便面包装袋收集到园内，进行分类并用104根塑料绳将包装袋编织、连接起来。最终成品是一棵从地面到树顶高逾6米、底座直径超过2米的圣诞树。
-
-前来观赏圣诞树的绥福乡居民阮成龙分享道，利用方便面包装袋制作圣诞树极具意义。这项活动不仅能增强社区居民的环保意识，倡导减少使用对环境不利的产品，增加环保产品的使用，还为在“NNC回收园”的残疾儿童提供了展示才能、发挥创造性思维以及锻炼身体的机会。通过大家前来参观、了解并在圣诞树旁拍照留念，孩子们也有了更多交流互动的机会，从而更早地融入社会。
-
-“NNC回收园”建在一片占地近1公顷的土地上。这里专门将看似无用、被视作垃圾的废旧物品转化为生活中的实用之物，尤其是为弱势群体创造了就业机会、收入来源和融入社会的平台。
-
-標籤：阮娥残疾人辅助分会、阮氏清娥、NNC回收园、归仁西坊、嘉莱省、圣诞树、残疾儿童
 
 
 ---
@@ -634,13 +640,31 @@
 
 
 ---
+### 独特创意：3500多个方便面包装袋变身圣诞树
+
+*2026-12-24 19:06*
+
+据越通社报道，近日，嘉莱省民众兴致勃勃地前往观赏位于归仁西坊“NNC回收园”内的一棵由3500多个各类方便面包装袋编织、拼接而成的圣诞树。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_24%2Fpotal-gia-lai-y-nghia-cay-thong-noel-duoc-tet-noi-bang-hon-3500-vo-my-tom-cac-loai-9241798-5225.jpg&q=75"></div><p align="center"><em>这棵圣诞树由“NNC回收园”成员、学生及家长于12月1日至15日共同制作完成。图自越通社</em></p>
+
+阮娥残疾人辅助分会会长阮氏清娥表示，这棵圣诞树由“NNC回收园”成员、学生及家长于12月1日至15日共同制作完成。在此期间，大家齐心协力将废弃方便面包装袋收集到园内，进行分类并用104根塑料绳将包装袋编织、连接起来。最终成品是一棵从地面到树顶高逾6米、底座直径超过2米的圣诞树。
+
+前来观赏圣诞树的绥福乡居民阮成龙分享道，利用方便面包装袋制作圣诞树极具意义。这项活动不仅能增强社区居民的环保意识，倡导减少使用对环境不利的产品，增加环保产品的使用，还为在“NNC回收园”的残疾儿童提供了展示才能、发挥创造性思维以及锻炼身体的机会。通过大家前来参观、了解并在圣诞树旁拍照留念，孩子们也有了更多交流互动的机会，从而更早地融入社会。
+
+“NNC回收园”建在一片占地近1公顷的土地上。这里专门将看似无用、被视作垃圾的废旧物品转化为生活中的实用之物，尤其是为弱势群体创造了就业机会、收入来源和融入社会的平台。
+
+標籤：阮娥残疾人辅助分会、阮氏清娥、NNC回收园、归仁西坊、嘉莱省、圣诞树、残疾儿童
+
+
+---
 ### 芒登森林一外国女游客迷路获救
 
 *2026-12-24 18:25｜阮庄*
 
 12月24日，广义省芒登乡人委会表示，职能部门近日成功救出一名在游览玉礼山时于森林中迷路的外国女游客。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_24%2Fdu-khach-sggp-647jpg-5006.jpg&q=75"></div><p align="center"><em>职能力量找到女游客。图：芒登乡人委会</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_24/du-khach-sggp-647jpg-5006.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>职能力量找到女游客。图：芒登乡人委会</em></p>
 
 据悉，这名女游客（1977年出生）于12月23日上午开始行程，骑摩托车前往芒登乡昆图朗村，随后将摩托车停放在吊桥附近，继续徒步上山。途中，她误入德克乡辖区的森林区域。由于地形险峻，无法辨认出口方向，女游客将自己的定位发送给朋友，请求协助。
 
@@ -660,13 +684,13 @@
 
 为喜迎圣诞节及2027年新年，胡志明市中心各大酒店纷纷推出丰富多彩的美食与娱乐活动，将节日氛围体验与俯瞰城市夜景融合。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_24%2Fanh-saigon-watergo3-1949-3711-edit-7590-9646.jpg&q=75"></div><p align="center"><em>艺人在西贡水上巴士上进行音乐演奏。图：金纂</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_24/anh-saigon-watergo3-1949-3711-edit-7590-9646.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>艺人在西贡水上巴士上进行音乐演奏。图：金纂</em></p>
 
 在西贡帆船酒店（Rex Hotel Saigon），“欢乐圣诞自助晚宴”于12月24日傍晚6时至晚上9时举行，集精致美食、现场音乐与高空俯瞰胡志明市美景体验于一体。12月31日晚，该酒店还将继续举办以“时光色块”为主题的新年晚宴，涵盖高端自助餐、文艺演出以及新年倒数活动。
 
 与此同时，西贡欧陆酒店（ Continental Saigon）在欧陆庭院推出两场主题活动。其中，12月24日晚上7时至10时举办的“2026平安夜晚宴”，供应多达55道亚欧风味自助佳肴、烤火鸡、海鲜及无限畅饮酒水，并穿插音乐演唱、魔术与杂技表演。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_24%2F1-cac-tiet-muc-bieu-dien-cuoi-nam-tai-khach-san-continental-saigon-3780.jpg&q=75"></div><p align="center"><em>1-Các tiết mục biểu diễn cuối năm tại Khách sạn Continental Saigon.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_24/1-cac-tiet-muc-bieu-dien-cuoi-nam-tai-khach-san-continental-saigon-3780.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>1-Các tiết mục biểu diễn cuối năm tại Khách sạn Continental Saigon.jpg</em></p>
 
 ﻿西贡欧陆酒店举办的岁末文艺演出。图：金纂
 
@@ -674,7 +698,7 @@
 
 除各大酒店外，节日喜庆氛围也洋溢在全市各大商业中心与游乐场所，各类圣诞礼品、节日装饰品及季节限定商品展销摊位琳琅满目。在西贡河上，多家水上餐厅游船、豪华游艇以及西贡水上巴士也纷纷推出跨年夜（12月31日）水上晚餐、夜游观景及烟花观赏体验服务。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_24%2F2-khach-quoc-te-tren-saigon-watergo-7092-2664-4647.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_24/2-khach-quoc-te-tren-saigon-watergo-7092-2664-4647.jpg?w=800&ssl=1&quality=75"></div>
 
 ﻿游客在西贡水上巴士上欣赏文艺节目。图：金纂
 
@@ -690,7 +714,7 @@
 
 12月24日上午，越南航空港总公司与越南航空公司及金瓯省人委会举行仪式，欢迎金瓯机场扩建升级后迎来的首批航班。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_24%2Fpotal-cang-hang-khong-ca-mau-don-nhung-chuyen-bay-dau-tien-sau-nang-cap-mo-rong-9243035-1529.jpg&q=75"></div><p align="center"><em>金瓯机场完成升级改造后迎来首批航班。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_24/potal-cang-hang-khong-ca-mau-don-nhung-chuyen-bay-dau-tien-sau-nang-cap-mo-rong-9243035-1529.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>金瓯机场完成升级改造后迎来首批航班。图自越通社</em></p>
 
 据越通社报道，12月24日上午，越南航空港总公司（ACV）与越南航空公司（Vietnam Airlines）及金瓯省人委会举行仪式，欢迎金瓯机场扩建升级后迎来的首批航班。
 
@@ -716,7 +740,7 @@
 
 根据招聘平台JobOKO发布的《2026—2027年薪资与招聘市场报告》，2026年懂中文、日语和韩语的人员招聘需求均大幅增长，同比分别增长超过20%、23%和17%。其中，中文岗位在招聘规模上居于首位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_24%2Fkysu-262-8257jpg-6953.jpg&q=75"></div><p align="center"><em>胡志明市技术工艺大学机械系师生。图：光辉</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_24/kysu-262-8257jpg-6953.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>胡志明市技术工艺大学机械系师生。图：光辉</em></p>
 
 需求增长的部分动力来自外商扩大投资，尤其是在北部工业中心，如北宁、海防和太原等地。
 
@@ -763,54 +787,6 @@
 该项税收优惠政策实施至2029年12月31日止。
 
 標籤：电动摩托车、电动轻便车、进口关税、零部件、出口优惠、零关税、进口税率、生产组装、出口企业、商标授权
-
-
----
-### 新加坡警方开枪击毙危险驾驶巴士司机
-
-*2026-12-24 15:43*
-
-据中新社报道，新加坡警方12月24日凌晨发布消息称，一名40岁的印度籍巴士司机23日晚在多条高速公路上危险驾驶，并连续撞击其他车辆。警方在多次警告无效后开枪制止，该司机随后因伤势过重死亡。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Faoboplu%2F2026_12_24%2Fscreenshot-2026-08-27-142833-9605-876-4166.png&q=75"></div>
-
-新加坡警方在一份声明中表示，警方于23日18时50分左右接到求助电话，随后展开追踪，并疏导周边交通。初步调查显示，该男子有精神疾病史，事发时有精神状态异常的迹象。
-
-声明称，该巴士与其他车辆发生多起碰撞事故，共造成45辆汽车受损，21人因受非致命伤被送往医院接受治疗。尽管警方多次要求该男子停车，但他仍继续驾驶，拒不服从。警方于当天21时10分左右开枪将其制止，该男子最终因伤势过重死亡。
-
-根据初步调查，目前没有证据表明该事件与恐怖主义有关，警方认为该男子系单独行动。
-
-新加坡国家安全统筹部长兼内政部长尚穆根24日在社交媒体发文说，该男子危险驾驶雇主的巴士，危及其他道路使用者的安全。为了防止更多人受伤，警方迅速采取必要行动，开枪制止该男子。
-
-他指出，公众安全是首要考量。如果有人威胁公众安全，警方应在法律允许且有充分理由的情况下，在必要时使用致命武力。
-
-彭博社称，新加坡是世界上最安全的国家之一，这起事件是该国近年来罕见的致命警察枪击事件。
-
-標籤：新加坡警方、危险驾驶、巴士司机、印度籍、尚穆根、彭博社、西贡解放日报
-
-
----
-### 越南在地区合作中发挥更加积极的作用
-
-*2026-12-24 22:15*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_24%2Fpotal-ngoai-giao-viet-nam-2026-viet-nam-dong-vai-tro-ngay-cang-tich-cuc-trong-cac-khuon-kho-hop-tac-khu-vuc-9243513-4346.jpg&q=75"></div><p align="center"><em>RCEP 经贸合作促进中心主席许宁宁接受越通社驻北京记者的采访。图自越通社</em></p>
-
-据越通社报道，2026年越南在外交活动中取得诸多显著成就，在国际舞台上的角色与地位日益提高，越南的发展和对外合作受到国际社会的关注及高度评价。
-
-接受越通社驻京记者的采访时，35年从事中国与东盟经贸合作工作，现任 RCEP 经贸合作促进中心主席许宁宁表示，2026 年，越南坚持独立自主、自强、全方位、多样化的对外路线，高层交往活跃，对外合作更加务实。
-
-许宁宁先生回顾了越南过去一年的对外活动时，特别强调了越南共产党中央总书记、国家主席苏林于2026年4月份访华之旅。访问期间，他同中国领导人就推动构建更高水平具有战略意义的越中未来分享共同体达成新的重要共识，体现了越南对发展对华关系的高度重视。这也是中越“同志加兄弟”传统友谊在新的时代条件下的延续。
-
-RCEP 经贸合作促进中心主席强调，越南积极参与地区和国际事务，同各方加强经贸、投资和产业链供应链合作，国际社会对越南发展和对外合作的关注进一步上升。越南在地区合作中的参与更加主动，发挥的作用也更加积极。
-
-谈到越南对东盟团结、东盟议会联盟（AIPA）议会合作以及通过亚太经济合作组织（APEC）推动区域经济合作所作出的贡献时，许宁宁先生强调，越南是东盟的积极成员，坚定维护东盟团结和东盟中心地位，积极参与互联互通、数字经济、绿色发展等领域合作，同东盟成员国加强沟通协调，为促进地区和平稳定与共同发展发挥了积极作用。
-
-在东盟议会联盟框架下，许宁宁先生指出，越南重视议会外交，推动各国议员加强交流，就地区发展、民生改善和社会治理交换意见，增进相互了解，为政府间合作营造良好氛围。
-
-关于通过APEC推动区域经济合作问题，许宁宁先生表示，越南积极支持中国办好 2026 年 APEC 会议，并认真筹备 2027 年 APEC 东道主工作。越方表示将延续中方所提倡议，保持区域合作的连续性。越南把东盟合作同亚太合作联系起来，为维护开放包容的区域合作框架、促进地区共同繁荣作出了积极贡献。
-
-標籤：越南、地区合作、外交活动、许宁宁、RCEP经贸合作促进中心、越南共产党中央总书记、国家主席苏林、中越未来分享共同体、东盟、东盟议会联盟（AIPA）
 
 
 ---
@@ -983,6 +959,30 @@ The Grand Festive Menu 节庆菜单专为新年晚宴设计，以鸡尾酒配无
 Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适的节庆用餐环境，适合庆祝佳绩、接待合作伙伴，以及与家人朋友欢聚，共度岁末及新年时光。
 
 標籤：特选菜单跨年盛宴尽享节庆风味、特选菜单、节庆风味、跨年盛宴、特选节庆风味、跨年、Union Square、The Grand Festive Menu、圣诞、朋友欢聚
+
+
+---
+### 新加坡警方开枪击毙危险驾驶巴士司机
+
+*2026-12-24 15:43*
+
+据中新社报道，新加坡警方12月24日凌晨发布消息称，一名40岁的印度籍巴士司机23日晚在多条高速公路上危险驾驶，并连续撞击其他车辆。警方在多次警告无效后开枪制止，该司机随后因伤势过重死亡。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/aoboplu/2026_12_24/screenshot-2026-08-27-142833-9605-876-4166.png?w=800&ssl=1&quality=75"></div>
+
+新加坡警方在一份声明中表示，警方于23日18时50分左右接到求助电话，随后展开追踪，并疏导周边交通。初步调查显示，该男子有精神疾病史，事发时有精神状态异常的迹象。
+
+声明称，该巴士与其他车辆发生多起碰撞事故，共造成45辆汽车受损，21人因受非致命伤被送往医院接受治疗。尽管警方多次要求该男子停车，但他仍继续驾驶，拒不服从。警方于当天21时10分左右开枪将其制止，该男子最终因伤势过重死亡。
+
+根据初步调查，目前没有证据表明该事件与恐怖主义有关，警方认为该男子系单独行动。
+
+新加坡国家安全统筹部长兼内政部长尚穆根24日在社交媒体发文说，该男子危险驾驶雇主的巴士，危及其他道路使用者的安全。为了防止更多人受伤，警方迅速采取必要行动，开枪制止该男子。
+
+他指出，公众安全是首要考量。如果有人威胁公众安全，警方应在法律允许且有充分理由的情况下，在必要时使用致命武力。
+
+彭博社称，新加坡是世界上最安全的国家之一，这起事件是该国近年来罕见的致命警察枪击事件。
+
+標籤：新加坡警方、危险驾驶、巴士司机、印度籍、尚穆根、彭博社、西贡解放日报
 
 
 ---
