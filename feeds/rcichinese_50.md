@@ -5814,7 +5814,7 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 照片：Radio-Canada / Gabriel Yiu提供
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1000/v1/ici-info/1x1/051125-china-times.JPG?w=800&ssl=1&quality=65"></div><p align="center"><em>051125</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1000/v1/ici-info/1x1/051125-china-times.JPG?w=800&ssl=1&quality=70"></div><p align="center"><em>051125</em></p>
 
 2005年11月25日，《環球華報》頭版，介紹華聯會與平權會在政府解決人頭稅原則性協議的態度迥異。
 

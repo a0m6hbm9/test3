@@ -44,63 +44,11 @@
 ---
 ### 聖誕節｜機場外遊人士出發　估計節日 1038 萬人次進出香港
 
-*2026-12-24 15:17*
+*2026-12-24 15:17｜更新：2026-12-24 15:18｜集誌社記者*
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png"></div>
+又到聖誕，今年你會出外旅遊、北上玩樂，還是留港消費？入境事務處預計，今年聖誕節及元旦假期期間，會約有 1038 萬人次的香港居民和訪客，經各海、陸、空管制站進出香港，當中預計約有 883萬人次，會經各陸路邊境管制站進出香港。政府預計陸路出境高峰期在明天，估計會有 76.9 萬人次出境，入境高峰期為周日（27日），估計約 74.4萬人次入境。今日在機場，也有大批市民提早出發，在平安夜先離港外遊「充電」。旅遊業議會計算，約有 1900 個旅行團，在節日出發，約六成為高鐵團。
 
-專業傳承 在地記錄
-
-Search
-
-* 聚焦一周 * 2026-12-24 * 3:17 pm * 集誌社記者
-
-分享：
-
-又到聖誕，今年你會出外旅遊、北上玩樂，還是留港消費？入境事務處預計，今年聖誕節及元旦假期期間，會約有 1038 萬人次的香港居民和訪客，經各海、陸、空管制站進出香港，當中預計約有 883萬人次，會經各陸路邊境管制站進出香港。
-
-政府預計陸路出境高峰期在明天，估計會有 76.9 萬人次出境，入境高峰期為周日（27日），估計約 74.4萬人次入境。今日在機場，也有大批市民提早出發，在平安夜先離港外遊「充電」。旅遊業議會計算，約有 1900 個旅行團，在節日出發，約六成為高鐵團。
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261224_Airport-05-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261224_Airport-18-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261224_Airport-20-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261224_Airport-21-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261224_Airport-26-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261224_Airport-27-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261224_Airport-23-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DVS00347-e1798133267908-500x263.jpeg?v=1798133273"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DSC07382-1-e1798125585854-500x263.jpeg?v=1798125589"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-25-at-00.19.57-4-scaled-e1798134030513-500x263.jpeg?v=1798134058"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/IMG_9970-500x263.png"></div>
-
-Prev Previous 資料外洩｜IKEA 物流供應商系統被入侵 逾 1.6 萬名顧客受影響
-
-Next 平安夜｜入夜港九封路 警察食環「聯合行動」掃蕩小販 Next
-
-深入瞭解
-
-香港新聞
-
-新聞自由指數
-
-調解服務
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg"></div>
-
-一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
-
-* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
+標籤：外遊、機場、聖誕節
 
 
 ---

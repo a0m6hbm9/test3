@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-24T19:16:27+00:00</updated>
+  <updated>2026-12-24T19:53:56+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -21,14 +21,14 @@
     <published>2026-12-24T17:14:35+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/c8e33y26x5ezo</id>
-    <title>Watch: 'We wish it could last longer' - Ukrainians enjoy calm during ceasefire</title>
-    <updated>2026-12-24T12:22:55+00:00</updated>
-    <content type="html"><![CDATA[<p>Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.
+    <id>https://www.bbc.co.uk/news/videos/c37004k7zk2ro</id>
+    <title>Watch: Ceasefire brings uneasy Christmas calm for Ukrainians</title>
+    <updated>2026-12-24T19:53:56+00:00</updated>
+    <content type="html"><![CDATA[<p>A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/c8e33y26x5ezo"/>
-    <summary>Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.</summary>
-    <published>2026-12-24T12:22:55+00:00</published>
+    <link href="https://www.bbc.co.uk/news/videos/c37004k7zk2ro"/>
+    <summary>A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.</summary>
+    <published>2026-12-24T19:53:56+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o</id>
@@ -71,14 +71,16 @@
     <published>2026-12-24T17:33:06+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cr200g58l81yo</id>
-    <title>Nasa shares image of 'Christmas Tree' star cluster</title>
-    <updated>2026-12-24T14:22:48+00:00</updated>
-    <content type="html"><![CDATA[<p>The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.
+    <id>https://www.bbc.co.uk/weather/articles/c6eqqngr533po</id>
+    <title>Warning for Christmas Day swims as large waves and high tides forecast</title>
+    <updated>2026-12-24T18:10:35+00:00</updated>
+    <content type="html"><![CDATA[<p>The RNLI has issued a warning to swimmers, with potentially difficult conditions expected for some of this year's organised festive swims. 
+Many people take to the waters in mass organised swims.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cr200g58l81yo"/>
-    <summary>The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.</summary>
-    <published>2026-12-24T14:22:48+00:00</published>
+    <link href="https://www.bbc.co.uk/weather/articles/c6eqqngr533po"/>
+    <summary>The RNLI has issued a warning to swimmers, with potentially difficult conditions expected for some of this year's organised festive swims. 
+Many people take to the waters in mass organised swims.</summary>
+    <published>2026-12-24T18:10:35+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c39wwrknqlg8o</id>
@@ -101,24 +103,24 @@
     <published>2026-12-24T12:52:12+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmx22dwlgl5qo</id>
-    <title>Tube strike on New Year's Eve called off</title>
-    <updated>2026-12-24T17:53:39+00:00</updated>
-    <content type="html"><![CDATA[<p>The day of industrial action by the TSSA union would have affected services on the Piccadilly line.
+    <id>https://www.bbc.co.uk/news/articles/cq5yy013x02jo</id>
+    <title>Sharon Osbourne donation feeds hundreds at Christmas meal</title>
+    <updated>2026-12-24T17:40:07+00:00</updated>
+    <content type="html"><![CDATA[<p>More than 300 people have been served a free Christmas eve meal at Birmingham's New Street Station.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmx22dwlgl5qo"/>
-    <summary>The day of industrial action by the TSSA union would have affected services on the Piccadilly line.</summary>
-    <published>2026-12-24T17:53:39+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cq5yy013x02jo"/>
+    <summary>More than 300 people have been served a free Christmas eve meal at Birmingham's New Street Station.</summary>
+    <published>2026-12-24T17:40:07+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c63rrxpgqpnro</id>
-    <title>Medal thieves are scum of the earth, MP Carns says</title>
-    <updated>2026-12-24T12:32:28+00:00</updated>
-    <content type="html"><![CDATA[<p>Ex-armed forces minister Al Carns hopes a £50,000 reward will make the thieves "rat each other out".
+    <id>https://www.bbc.co.uk/news/articles/cr200g58l81yo</id>
+    <title>Nasa shares image of 'Christmas Tree' star cluster</title>
+    <updated>2026-12-24T14:22:48+00:00</updated>
+    <content type="html"><![CDATA[<p>The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c63rrxpgqpnro"/>
-    <summary>Ex-armed forces minister Al Carns hopes a £50,000 reward will make the thieves "rat each other out".</summary>
-    <published>2026-12-24T12:32:28+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cr200g58l81yo"/>
+    <summary>The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.</summary>
+    <published>2026-12-24T14:22:48+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o</id>
@@ -141,6 +143,16 @@
     <published>2026-12-24T10:01:04+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo</id>
+    <title>Take on BBC Sport's Christmas crossword</title>
+    <updated>2026-12-24T06:27:38+00:00</updated>
+    <content type="html"><![CDATA[<p>All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo"/>
+    <summary>All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.</summary>
+    <published>2026-12-24T06:27:38+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c3x22ller1dno</id>
     <title>Why the King's Christmas message is coming from Highgrove this year</title>
     <updated>2026-12-23T22:00:01+00:00</updated>
@@ -149,16 +161,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c3x22ller1dno"/>
     <summary>The contents of the King's message is being kept under wraps, but the Hawkstone Farmers Choir are set to appear.</summary>
     <published>2026-12-23T22:00:01+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo</id>
-    <title>In Pictures: Final and biggest supermoon of 2026 brightens night sky around the world</title>
-    <updated>2026-12-24T02:24:17+00:00</updated>
-    <content type="html"><![CDATA[<p>December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo"/>
-    <summary>December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.</summary>
-    <published>2026-12-24T02:24:17+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c5744lpv293jo</id>
@@ -171,16 +173,6 @@
     <published>2026-12-24T06:01:20+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmvgg59z9x9wo</id>
-    <title>'I feel like an alien' says Zoella as she returns to YouTube</title>
-    <updated>2026-12-24T11:35:53+00:00</updated>
-    <content type="html"><![CDATA[<p>Zoe Sugg suddenly stopped posting in 2025 and acknowledged her millions of fans will "have questions".
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmvgg59z9x9wo"/>
-    <summary>Zoe Sugg suddenly stopped posting in 2025 and acknowledged her millions of fans will "have questions".</summary>
-    <published>2026-12-24T11:35:53+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c3x22lpx1v9do</id>
     <title>Smithfield Market holds Christmas Eve meat auction</title>
     <updated>2026-12-24T15:56:56+00:00</updated>
@@ -191,34 +183,14 @@
     <published>2026-12-24T15:56:56+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6n839e57d0no</id>
-    <title>Which shops are still open on Christmas Eve and when will post be delivered again? Your essential guide to Christmas</title>
-    <updated>2026-12-24T01:26:32+00:00</updated>
-    <content type="html"><![CDATA[<p>From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.
+    <id>https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo</id>
+    <title>In Pictures: Final and biggest supermoon of 2026 brightens night sky around the world</title>
+    <updated>2026-12-24T02:24:17+00:00</updated>
+    <content type="html"><![CDATA[<p>December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6n839e57d0no"/>
-    <summary>From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.</summary>
-    <published>2026-12-24T01:26:32+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c6200j57zdqxo</id>
-    <title>One in four Church of England senior bishop posts vacant at Christmas</title>
-    <updated>2026-12-24T06:00:04+00:00</updated>
-    <content type="html"><![CDATA[<p>The Church is facing accusations that the appointment system is gridlocked by political differences.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c6200j57zdqxo"/>
-    <summary>The Church is facing accusations that the appointment system is gridlocked by political differences.</summary>
-    <published>2026-12-24T06:00:04+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cq5yy013x02jo</id>
-    <title>Sharon Osbourne donation feeds hundreds at Christmas meal</title>
-    <updated>2026-12-24T17:40:07+00:00</updated>
-    <content type="html"><![CDATA[<p>More than 300 people have been served a free Christmas eve meal at Birmingham's New Street Station.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cq5yy013x02jo"/>
-    <summary>More than 300 people have been served a free Christmas eve meal at Birmingham's New Street Station.</summary>
-    <published>2026-12-24T17:40:07+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo"/>
+    <summary>December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.</summary>
+    <published>2026-12-24T02:24:17+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/weather/articles/cknvvj7e4g8jo</id>
@@ -231,6 +203,16 @@
     <published>2026-12-24T13:22:02+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c6200j57zdqxo</id>
+    <title>One in four Church of England senior bishop posts vacant at Christmas</title>
+    <updated>2026-12-24T06:00:04+00:00</updated>
+    <content type="html"><![CDATA[<p>The Church is facing accusations that the appointment system is gridlocked by political differences.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c6200j57zdqxo"/>
+    <summary>The Church is facing accusations that the appointment system is gridlocked by political differences.</summary>
+    <published>2026-12-24T06:00:04+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo</id>
     <title>Canadian banks seek to ease cash shortage concerns after cyber-attack warning</title>
     <updated>2026-12-24T19:16:27+00:00</updated>
@@ -239,6 +221,26 @@
     <link href="https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo"/>
     <summary>Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.</summary>
     <published>2026-12-24T19:16:27+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c63rrxpgqpnro</id>
+    <title>Medal thieves are scum of the earth, MP Carns says</title>
+    <updated>2026-12-24T12:32:28+00:00</updated>
+    <content type="html"><![CDATA[<p>Ex-armed forces minister Al Carns hopes a £50,000 reward will make the thieves "rat each other out".
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c63rrxpgqpnro"/>
+    <summary>Ex-armed forces minister Al Carns hopes a £50,000 reward will make the thieves "rat each other out".</summary>
+    <published>2026-12-24T12:32:28+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmx22dwlgl5qo</id>
+    <title>Tube strike on New Year's Eve called off</title>
+    <updated>2026-12-24T17:53:39+00:00</updated>
+    <content type="html"><![CDATA[<p>The day of industrial action by the TSSA union would have affected services on the Piccadilly line.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmx22dwlgl5qo"/>
+    <summary>The day of industrial action by the TSSA union would have affected services on the Piccadilly line.</summary>
+    <published>2026-12-24T17:53:39+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo</id>
@@ -299,16 +301,6 @@
     <link href="https://www.bbc.co.uk/iplayer/episode/m0033hjn"/>
     <summary>50 years of making a scene. Celebrating the creativity, characters and craft of Aardman</summary>
     <published>2026-12-21T22:01:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo</id>
-    <title>Take on BBC Sport's Christmas crossword</title>
-    <updated>2026-12-24T06:27:38+00:00</updated>
-    <content type="html"><![CDATA[<p>All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo"/>
-    <summary>All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.</summary>
-    <published>2026-12-24T06:27:38+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o</id>

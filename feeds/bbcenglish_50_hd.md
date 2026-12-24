@@ -6,11 +6,11 @@ The Ukrainian leader said the situation was "calm in most sectors" while his Rus
 
 
 ---
-### Watch: 'We wish it could last longer' - Ukrainians enjoy calm during ceasefire
+### Watch: Ceasefire brings uneasy Christmas calm for Ukrainians
 
-*2026-12-24 12:22*
+*2026-12-24 19:53*
 
-Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.
+A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.
 
 
 ---
@@ -46,11 +46,11 @@ Australians shared footage of the summer snowfall in the Snowy Mountains, home t
 
 
 ---
-### Nasa shares image of 'Christmas Tree' star cluster
+### Warning for Christmas Day swims as large waves and high tides forecast
 
-*2026-12-24 14:22*
+*2026-12-24 18:10*
 
-The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.
+The RNLI has issued a warning to swimmers, with potentially difficult conditions expected for some of this year's organised festive swims. Many people take to the waters in mass organised swims.
 
 
 ---
@@ -70,19 +70,19 @@ In a statement, the company justified its decision by claiming Ukraine had engag
 
 
 ---
-### Tube strike on New Year's Eve called off
+### Sharon Osbourne donation feeds hundreds at Christmas meal
 
-*2026-12-24 17:53*
+*2026-12-24 17:40*
 
-The day of industrial action by the TSSA union would have affected services on the Piccadilly line.
+More than 300 people have been served a free Christmas eve meal at Birmingham's New Street Station.
 
 
 ---
-### Medal thieves are scum of the earth, MP Carns says
+### Nasa shares image of 'Christmas Tree' star cluster
 
-*2026-12-24 12:32*
+*2026-12-24 14:22*
 
-Ex-armed forces minister Al Carns hopes a £50,000 reward will make the thieves "rat each other out".
+The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.
 
 
 ---
@@ -102,19 +102,19 @@ A chart from the Institute for Fiscal Studies (IFS) depicting disposable income 
 
 
 ---
+### Take on BBC Sport's Christmas crossword
+
+*2026-12-24 06:27*
+
+All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.
+
+
+---
 ### Why the King's Christmas message is coming from Highgrove this year
 
 *2026-12-23 22:00*
 
 The contents of the King's message is being kept under wraps, but the Hawkstone Farmers Choir are set to appear.
-
-
----
-### In Pictures: Final and biggest supermoon of 2026 brightens night sky around the world
-
-*2026-12-24 02:24*
-
-December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.
 
 
 ---
@@ -126,14 +126,6 @@ Restoration work at one of Christianity's holiest sites is expected to be comple
 
 
 ---
-### 'I feel like an alien' says Zoella as she returns to YouTube
-
-*2026-12-24 11:35*
-
-Zoe Sugg suddenly stopped posting in 2025 and acknowledged her millions of fans will "have questions".
-
-
----
 ### Smithfield Market holds Christmas Eve meat auction
 
 *2026-12-24 15:56*
@@ -142,27 +134,11 @@ The traditional meat auction draws hundreds of people every year hoping to bag a
 
 
 ---
-### Which shops are still open on Christmas Eve and when will post be delivered again? Your essential guide to Christmas
+### In Pictures: Final and biggest supermoon of 2026 brightens night sky around the world
 
-*2026-12-24 01:26*
+*2026-12-24 02:24*
 
-From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.
-
-
----
-### One in four Church of England senior bishop posts vacant at Christmas
-
-*2026-12-24 06:00*
-
-The Church is facing accusations that the appointment system is gridlocked by political differences.
-
-
----
-### Sharon Osbourne donation feeds hundreds at Christmas meal
-
-*2026-12-24 17:40*
-
-More than 300 people have been served a free Christmas eve meal at Birmingham's New Street Station.
+December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.
 
 
 ---
@@ -174,11 +150,35 @@ Exceptionally mild weather could see temperature records broken in parts of the 
 
 
 ---
+### One in four Church of England senior bishop posts vacant at Christmas
+
+*2026-12-24 06:00*
+
+The Church is facing accusations that the appointment system is gridlocked by political differences.
+
+
+---
 ### Canadian banks seek to ease cash shortage concerns after cyber-attack warning
 
 *2026-12-24 19:16*
 
 Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.
+
+
+---
+### Medal thieves are scum of the earth, MP Carns says
+
+*2026-12-24 12:32*
+
+Ex-armed forces minister Al Carns hopes a £50,000 reward will make the thieves "rat each other out".
+
+
+---
+### Tube strike on New Year's Eve called off
+
+*2026-12-24 17:53*
+
+The day of industrial action by the TSSA union would have affected services on the Piccadilly line.
 
 
 ---
@@ -227,14 +227,6 @@ Top stories, breaking news, live reporting, and follow news topics that match yo
 *2026-12-21 22:01*
 
 50 years of making a scene. Celebrating the creativity, characters and craft of Aardman
-
-
----
-### Take on BBC Sport's Christmas crossword
-
-*2026-12-24 06:27*
-
-All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.
 
 
 ---

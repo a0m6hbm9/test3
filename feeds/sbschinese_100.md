@@ -108,7 +108,7 @@ Updated 16 hrs ago, 2:50 pm
 
 Published 24 December 2026 12:49 pm
 
-Updated 15 hrs ago, 2:55 pm
+Updated 16 hrs ago, 2:55 pm
 
 美國財政部長貝森特 (Scott Bessent) 於 12 月 23 日宣布，美國與中國達成共識，同意將原定下月屆滿的貿易休戰協議 (又稱「釜山協議」) 延長六個月，由 2027 年 1 月 10 日，順延至 2027 年 7 月 10 日。
 

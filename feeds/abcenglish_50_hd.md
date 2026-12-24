@@ -1,4 +1,4 @@
-### Christmas message reflects calls against injustice in Indonesia
+### Indonesian church leaders raise three-finger salute before Christmas
 
 *2026-12-24 19:03｜Natasya Salim*
 
@@ -18,7 +18,7 @@ For members of Sydney's Macanese community who grew up in the territory, Christm
 
 
 ---
-### Experts weigh in on whether US military training off Cuba may lead to an attack
+### Months after Trump threat to 'take' Cuba, US starts military exercise
 
 *2026-12-24 18:59｜Luke Cooper*
 
@@ -35,6 +35,16 @@ After months of rising tensions between the Trump administration and Cuba, the U
 Ukraine and Russia have accused each other of breaking a holiday ceasefire just hours after it came into effect.
 
 標籤：War
+
+
+---
+### Collapse of Victorian energy company referred to federal police
+
+*2026-12-24 18:30｜Elise Kinsella*
+
+Cyanergy, which was put into administration in March, has been referred to authorities by its creditors, who are owed about $17 million.
+
+標籤：Energy Industry、Crime
 
 
 ---
@@ -65,16 +75,6 @@ Ian Creak has made many friendships through sailing; those connections continue 
 As Victoria's bushfire season kicks off, there are concerns power blackouts could again result in mobile phone outages.
 
 標籤：Disaster Preparedness、Mobile and Internet Access、Internet、Bushfires、Regional Communities
-
-
----
-### Collapse of Victorian energy company referred to federal police
-
-*2026-12-24 18:30｜Elise Kinsella*
-
-Cyanergy, which was put into administration in March, has been referred to authorities by its creditors who are owed about $17 million.
-
-標籤：Energy Industry、Crime
 
 
 ---

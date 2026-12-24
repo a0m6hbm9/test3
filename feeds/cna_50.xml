@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.cna.com.tw/</id>
   <title>中央社 CNA 全球書面語新聞</title>
-  <updated>2026-12-25T03:08:00+08:00</updated>
+  <updated>2026-12-25T03:38:00+08:00</updated>
   <author>
     <name>中央社 CNA 全球書面語新聞</name>
   </author>
@@ -41,9 +41,37 @@
     <published>2026-12-24T22:46:00+08:00</published>
   </entry>
   <entry>
+    <id>https://www.cna.com.tw/news/aopl/202612250007.aspx</id>
+    <title>新加坡醫療集團疑遭AI駭客入侵　逾百萬居民個資恐外洩</title>
+    <updated>2026-12-25T03:38:00+08:00</updated>
+    <author>
+      <name>高照芬</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>（中央社新加坡24日綜合外電報導）新加坡公立醫療集團NHG Health與國家醫療科技機構Synapxe發布聯合新聞稿表示，NHG Health疑似遭到利用AI工具發動的網路攻擊，可能導致超過100萬居民的個人資料外洩。
+</p>
+<p>路透社報導，Synapxe今天在臉書（Facebook）專頁發布新聞稿指出，110萬人的姓名、聯絡資料、國民身分證號碼、年齡及慢性病相關的行政代碼，可能遭到未經授權的存取。
+</p>
+<p>新加坡衛生部長王乙康（Ong Ye Kung）在臉書發文說，目前沒有證據顯示資料遭竄改、毀損、下載或竊取外傳。
+</p>
+<p>他說：「截至目前為止，尚未收到任何勒索要求。這顯示，這可能又是一起利用人工智慧（AI）工具尋找漏洞、伺機發動的攻擊。」
+</p>
+<p>他說：「許多服務，包括血液儲存等關鍵服務，既不需要連上網際網路，實際上也沒有接上網際網路。」
+</p>
+<p>Synapxe表示，在12月22日進行資安威脅檢查時，發現8至9月間共發生3次未經授權存取行為，「隨著調查持續進行，正針對對外連網系統加強檢查，並增設防護措施」。（譯者： 高照芬 /核稿：楊昭彥）1151225
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/aopl/202612250007.aspx"/>
+    <summary>新加坡公立醫療集團NHG Health與國家醫療科技機構Synapxe發布聯合新聞稿表示，NHG Health疑似遭到利用AI工具發動的網路攻擊，可能導致超過100萬居民的個人資料外洩。</summary>
+    <category term="臉書"/>
+    <category term="人工智慧"/>
+    <category term="個資外洩"/>
+    <category term="新加坡"/>
+    <published>2026-12-25T03:38:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.cna.com.tw/news/afe/202612250006.aspx</id>
     <title>美中延長貿易休兵提振市場　美股耶誕夜多收高</title>
-    <updated>2026-12-25T03:08:00+08:00</updated>
+    <updated>2026-12-24T19:08:00+00:00</updated>
     <author>
       <name>楊昭彥</name>
     </author>
@@ -71,7 +99,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/aopl/202612250005.aspx</id>
     <title>烏克蘭與俄羅斯實施耶誕停火　雙方互控違規</title>
-    <updated>2026-12-25T02:49:00+08:00</updated>
+    <updated>2026-12-24T18:49:00+00:00</updated>
     <author>
       <name>楊昭彥</name>
     </author>
@@ -107,7 +135,7 @@
   <entry>
     <id>https://www.cna.com.tw/news/aopl/202612250004.aspx</id>
     <title>川普：很快會簽署晶片出口管制法案</title>
-    <updated>2026-12-25T02:38:00+08:00</updated>
+    <updated>2026-12-24T18:38:00+00:00</updated>
     <author>
       <name>楊昭彥</name>
     </author>
@@ -219,40 +247,6 @@
     <category term="道瓊工業指數"/>
     <category term="開盤"/>
     <published>2026-12-24T22:55:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/acn/202612240366.aspx</id>
-    <title>美晶片出口管制　分析：中國DUV製造技術仍遠落後</title>
-    <updated>2026-12-24T14:48:00+00:00</updated>
-    <author>
-      <name>陳鎧妤</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>（中央社台北24日電）美國國會通過晶片出口管制法案，外界關注對中國半導體產業的影響。半導體研究機構指出，中國主要的深紫外光曝光機（DUV）製造商因零組件短缺而限制產量，而且核心製造技術仍落後荷蘭艾司摩爾（ASML）。
-</p>
-<p>香港南華早報今天報導，半導體研究機構SemiAnalysis於23日發布報告，指出中國主要DUV製造商上海宇量昇科技公司因缺乏關鍵零組件，例如鏡頭和影像感測器，導致今年只能生產5台浸潤式深紫外光曝光機。根據英國金融時報9月報導，上海宇量昇原來目標是今年生產12台。
-</p>
-<p>SemiAnalysis表示，有業界指出，上海宇量昇正在進行驗證的初期機台，在晶圓產能與疊對精度方面，仍遠落後於荷蘭艾司摩爾的浸潤式深紫外光曝光機。
-</p>
-<p>SemiAnalysis又指出，雖然上海宇量昇明年的目標是將產能提升至20台，但中國仍需要許多年時間才能追上艾司摩爾的核心生產技術。
-</p>
-<p>美國國會日前通過「現代化出口管制法案」（Export Controls Modernization Act），當中整合3部法案，分別是人工智慧監督法案（AI Overwatch Act）、硬體技術管制多邊協調法案（MATCH Act）以及晶片安全法案（Chip Security Act）。
-</p>
-<p>法案禁止向中國等對手國家境內企業銷售先進晶片製造設備，並鼓勵美國盟友採取相同措施。艾司摩爾、東京威力科創（Tokyo Electron）也可能會被限制向中國客戶出售設備及提供維修服務。
-</p>
-<p>報導表示，SemiAnalysis認為，中國可能會以限制稀土及人工智慧（AI）伺服器硬體出口作為反制措施。
-</p>
-<p>相關法案在美國國會通過後，接下來需送交美國總統川普簽署。川普日前表示，法案若生效可能傷害美國晶片產業。對於會否簽署法案，他說「再看看」。（編輯： 陳鎧妤 /馮昭）1151224
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/acn/202612240366.aspx"/>
-    <summary>美國國會通過晶片出口管制法案，外界關注對中國半導體產業的影響。半導體研究機構指出，中國主要的深紫外光曝光機（DUV）製造商因零組件短缺而限制產量，而且核心製造技術仍落後荷蘭艾司摩爾（ASML）。</summary>
-    <category term="現代化出口管制法案"/>
-    <category term="東京威力科創"/>
-    <category term="人工智慧"/>
-    <category term="艾司摩爾"/>
-    <category term="川普"/>
-    <category term="中國"/>
-    <published>2026-12-24T22:48:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/aipl/202612240346.aspx</id>
@@ -683,29 +677,6 @@
     <published>2026-12-24T21:06:00+08:00</published>
   </entry>
   <entry>
-    <id>https://www.cna.com.tw/news/aopl/202612240341.aspx</id>
-    <title>美日菸商提高收購價碼　英帝國菸草傾向接受</title>
-    <updated>2026-12-24T12:44:00+00:00</updated>
-    <author>
-      <name>劉淑琴</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>（中央社倫敦24日綜合外電報導）英國菸商帝國菸草（Imperial Brands）今天表示，該公司傾向接受美國奧馳亞（Altria）與日本菸草產業（Japan Tobacco）提出的第5次收購提案。這宗交易估值達302億英鎊（約新台幣1兆2751億元）。
-</p>
-<p>法新社報導，旗下擁有Davidoff與Golden Virginia等品牌的帝國菸草指出，若收到正式收購提案，董事會將一致建議股東接受。
-</p>
-<p>奧馳亞與日本菸草產業昨天提出每股40英鎊的「最終」收購提案，雙方磋商期限已延至明年1月15日。
-</p>
-<p>這項交易若完成，將成為菸草業10年來規模最大的收購案之一。面對傳統紙菸需求下滑，業者正積極轉向電子菸及口含尼古丁產品市場。
-</p>
-<p>帝國菸草執行長帕拉維奇尼（Lukas Paravicini）表示：「這份最佳且最終提案的財務條款，反映出帝國菸草作為一家成長中且現金創造能力極強企業的實力。」（編譯： 劉淑琴 ）1151224
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/aopl/202612240341.aspx"/>
-    <summary>英國菸商帝國菸草（Imperial Brands）今天表示，該公司傾向接受美國奧馳亞（Altria）與日本菸草產業（Japan Tobacco）提出的第5次收購提案。這宗交易估值達302億英鎊（約新台幣1兆2751億元）。</summary>
-    <category term="電子菸"/>
-    <published>2026-12-24T20:44:00+08:00</published>
-  </entry>
-  <entry>
     <id>https://www.cna.com.tw/news/acn/202612240362.aspx</id>
     <title>北京平安夜聚會警力看守　家庭教會仍受打壓</title>
     <updated>2026-12-24T14:36:00+00:00</updated>
@@ -756,6 +727,40 @@
     <category term="北京"/>
     <category term="中國"/>
     <published>2026-12-24T22:30:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cna.com.tw/news/acn/202612240366.aspx</id>
+    <title>美晶片出口管制　分析：中國DUV製造技術仍遠落後</title>
+    <updated>2026-12-24T14:48:00+00:00</updated>
+    <author>
+      <name>陳鎧妤</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>（中央社台北24日電）美國國會通過晶片出口管制法案，外界關注對中國半導體產業的影響。半導體研究機構指出，中國主要的深紫外光曝光機（DUV）製造商因零組件短缺而限制產量，而且核心製造技術仍落後荷蘭艾司摩爾（ASML）。
+</p>
+<p>香港南華早報今天報導，半導體研究機構SemiAnalysis於23日發布報告，指出中國主要DUV製造商上海宇量昇科技公司因缺乏關鍵零組件，例如鏡頭和影像感測器，導致今年只能生產5台浸潤式深紫外光曝光機。根據英國金融時報9月報導，上海宇量昇原來目標是今年生產12台。
+</p>
+<p>SemiAnalysis表示，有業界指出，上海宇量昇正在進行驗證的初期機台，在晶圓產能與疊對精度方面，仍遠落後於荷蘭艾司摩爾的浸潤式深紫外光曝光機。
+</p>
+<p>SemiAnalysis又指出，雖然上海宇量昇明年的目標是將產能提升至20台，但中國仍需要許多年時間才能追上艾司摩爾的核心生產技術。
+</p>
+<p>美國國會日前通過「現代化出口管制法案」（Export Controls Modernization Act），當中整合3部法案，分別是人工智慧監督法案（AI Overwatch Act）、硬體技術管制多邊協調法案（MATCH Act）以及晶片安全法案（Chip Security Act）。
+</p>
+<p>法案禁止向中國等對手國家境內企業銷售先進晶片製造設備，並鼓勵美國盟友採取相同措施。艾司摩爾、東京威力科創（Tokyo Electron）也可能會被限制向中國客戶出售設備及提供維修服務。
+</p>
+<p>報導表示，SemiAnalysis認為，中國可能會以限制稀土及人工智慧（AI）伺服器硬體出口作為反制措施。
+</p>
+<p>相關法案在美國國會通過後，接下來需送交美國總統川普簽署。川普日前表示，法案若生效可能傷害美國晶片產業。對於會否簽署法案，他說「再看看」。（編輯： 陳鎧妤 /馮昭）1151224
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/acn/202612240366.aspx"/>
+    <summary>美國國會通過晶片出口管制法案，外界關注對中國半導體產業的影響。半導體研究機構指出，中國主要的深紫外光曝光機（DUV）製造商因零組件短缺而限制產量，而且核心製造技術仍落後荷蘭艾司摩爾（ASML）。</summary>
+    <category term="現代化出口管制法案"/>
+    <category term="東京威力科創"/>
+    <category term="人工智慧"/>
+    <category term="艾司摩爾"/>
+    <category term="川普"/>
+    <category term="中國"/>
+    <published>2026-12-24T22:48:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/acn/202612240365.aspx</id>

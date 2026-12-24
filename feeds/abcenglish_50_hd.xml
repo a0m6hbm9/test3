@@ -12,7 +12,7 @@
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-25/christmas-message-reflects-calls-against-injustice-in-indonesia/107528698</id>
-    <title>Christmas message reflects calls against injustice in Indonesia</title>
+    <title>Indonesian church leaders raise three-finger salute before Christmas</title>
     <updated>2026-12-24T19:03:22+00:00</updated>
     <author>
       <name>Natasya Salim</name>
@@ -44,7 +44,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-25/us-military-starts-training-off-cuba/107532338</id>
-    <title>Experts weigh in on whether US military training off Cuba may lead to an attack</title>
+    <title>Months after Trump threat to 'take' Cuba, US starts military exercise</title>
     <updated>2026-12-24T18:59:20+00:00</updated>
     <author>
       <name>Luke Cooper</name>
@@ -68,6 +68,21 @@
     <summary>Ukraine and Russia have accused each other of breaking a holiday ceasefire just hours after it came into effect.</summary>
     <category term="War"/>
     <published>2026-12-24T18:55:23+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-25/victoria-cyanergy-company-collapse-creditors/107530096</id>
+    <title>Collapse of Victorian energy company referred to federal police</title>
+    <updated>2026-12-24T18:30:00+00:00</updated>
+    <author>
+      <name>Elise Kinsella</name>
+    </author>
+    <content type="html"><![CDATA[<p>Cyanergy, which was put into administration in March, has been referred to authorities by its creditors, who are owed about $17 million.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-25/victoria-cyanergy-company-collapse-creditors/107530096"/>
+    <summary>Cyanergy, which was put into administration in March, has been referred to authorities by its creditors, who are owed about $17 million.</summary>
+    <category term="Energy Industry"/>
+    <category term="Crime"/>
+    <published>2026-12-24T18:30:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-25/the-long-road-to-rebooting-harry-potter/107527768</id>
@@ -117,21 +132,6 @@
     <category term="Internet"/>
     <category term="Bushfires"/>
     <category term="Regional Communities"/>
-    <published>2026-12-24T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-25/victoria-cyanergy-company-collapse-creditors/107530096</id>
-    <title>Collapse of Victorian energy company referred to federal police</title>
-    <updated>2026-12-24T18:30:00+00:00</updated>
-    <author>
-      <name>Elise Kinsella</name>
-    </author>
-    <content type="html"><![CDATA[<p>Cyanergy, which was put into administration in March, has been referred to authorities by its creditors who are owed about $17 million.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-25/victoria-cyanergy-company-collapse-creditors/107530096"/>
-    <summary>Cyanergy, which was put into administration in March, has been referred to authorities by its creditors who are owed about $17 million.</summary>
-    <category term="Energy Industry"/>
-    <category term="Crime"/>
     <published>2026-12-24T18:30:00+00:00</published>
   </entry>
   <entry>
