@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-24T20:34:38+00:00</updated>
+  <updated>2026-12-24T20:56:17+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,23 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-25/study-finds-earth-s-history-preserved-in-sand/107523468</id>
+    <title>How a sand grain's travel history tells a story about Earth's evolution</title>
+    <updated>2026-12-24T20:56:17+00:00</updated>
+    <author>
+      <name>Leah MacLennan</name>
+    </author>
+    <content type="html"><![CDATA[<p>Far from the beach, a South Australian scientist is putting grains of sand under the microscope — and uncovering stories about the roads they've travelled.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-25/study-finds-earth-s-history-preserved-in-sand/107523468"/>
+    <summary>Far from the beach, a South Australian scientist is putting grains of sand under the microscope — and uncovering stories about the roads they've travelled.</summary>
+    <category term="Earth Science"/>
+    <category term="Geology"/>
+    <category term="Mineral Sands"/>
+    <category term="Science"/>
+    <published>2026-12-24T20:56:17+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-25/kinshasa-congo-flooding/107536422</id>
     <title>At least 115 people killed in Congo during days of flooding</title>
@@ -25,10 +42,10 @@
     <id>https://www.abc.net.au/news/2026-12-25/vic-parliament-sitting-jess-wilson-crime-tax-reforms/107535466</id>
     <title>The Coalition wanted to pass six bills before Christmas. It managed three</title>
     <updated>2026-12-24T20:21:39+00:00</updated>
-    <content type="html"><![CDATA[<p>Premier Jess Wilson managed to pass three significant pieces of legislation in her first sitting week, but was frustrated as the Greens, One Nation and Labor blocked the swift passage of others through the upper house.
+    <content type="html"><![CDATA[<p>The Victorian premier has passed three significant pieces of legislation in her first sitting week, but the Greens, One Nation and Labor have blocked the swift passage of others through the upper house.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-25/vic-parliament-sitting-jess-wilson-crime-tax-reforms/107535466"/>
-    <summary>Premier Jess Wilson managed to pass three significant pieces of legislation in her first sitting week, but was frustrated as the Greens, One Nation and Labor blocked the swift passage of others through the upper house.</summary>
+    <summary>The Victorian premier has passed three significant pieces of legislation in her first sitting week, but the Greens, One Nation and Labor have blocked the swift passage of others through the upper house.</summary>
     <category term="State and Territory Parliament"/>
     <published>2026-12-24T20:21:39+00:00</published>
   </entry>
@@ -351,20 +368,5 @@
     <category term="Regional Communities"/>
     <category term="Emergency Care"/>
     <published>2026-12-24T07:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/diamonds-fans-unhappy-about-late-world-cup-matches/107535700</id>
-    <title>World Cup timeslot too late for young Diamonds fans</title>
-    <updated>2026-12-24T06:44:11+00:00</updated>
-    <author>
-      <name>Brittany Carter</name>
-    </author>
-    <content type="html"><![CDATA[<p>Although the 2027 Netball World Cup in Sydney is supposed to inspire the next generation of Aussie kids, the home team are playing beyond their bedtime.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/diamonds-fans-unhappy-about-late-world-cup-matches/107535700"/>
-    <summary>Although the 2027 Netball World Cup in Sydney is supposed to inspire the next generation of Aussie kids, the home team are playing beyond their bedtime.</summary>
-    <category term="Netball"/>
-    <category term="Sport"/>
-    <published>2026-12-24T06:44:11+00:00</published>
   </entry>
 </feed>

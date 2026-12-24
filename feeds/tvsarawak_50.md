@@ -208,34 +208,6 @@ Kes seterusnya diserahkan kepada pihak polis untuk tindakan dan siasatan lanjut.
 
 
 ---
-### Kesilapan mudah punca The Cats kecundang
-
-*2026-12-24 00:30｜Amirah Shawel*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-FB-KUCHINGCITY-AIDILSHARINSAHAK.jpg&q=75"></div>
-
-KUCHING, 24 Dis: Ketua Jurulatih Kuching City FC, Aidil Sharin Sahak meluahkan kekecewaan selepas pasukannya mensia-siakan kelebihan dua gol sebelum tewas 3-2 kepada Terengganu FC (TFC) dalam aksi Liga Super, malam tadi.
-
-Beliau menyifatkan tiga jaringan yang dilepaskan kepada pasukan lawan sebagai kesilapan yang sepatutnya boleh dielakkan.
-
-Menurutnya, dua gol yang dibolosi berpunca daripada kegagalan pemain mengawal bola muntah penjaga gol, manakala satu lagi jaringan hadir menerusi sepakan penalti.
-
-“Dua jaringan mudah dan satu sepakan penalti tidak sepatutnya berlaku kerana apabila saya melihat semula rakaman video, bola sudah keluar.
-
-“Jika dilihat pada dua gol yang kita bolosi, ia berpunca daripada bola muntah penjaga gol,” katanya.
-
-Beliau berkata demikian pada sidang media selepas aksi Liga Super antara TFC dan Kuching City FC di Stadium Sultan Mizan Zainal Abidin, Gong Badak, malam tadi.
-
-Aidil turut membangkitkan kemungkinan faktor keletihan dan kehilangan konsentrasi dalam kalangan pemain susulan jadual perlawanan yang padat serta aksi berturut-turut.
-
-Bagaimanapun, beliau menegaskan keputusan 3-2 itu tidak mencerminkan prestasi sebenar pasukannya dan berpendapat Kuching City sepatutnya mampu memperoleh keputusan lebih baik.
-
-“Saya tidak tahu jika mereka penat atau hilang tumpuan, saya kasihan melihat mereka. Keputusan itu tidak mencerminkan prestasi dan saya rasa perlawanan ini tidak sepatutnya berakhir begitu,” katanya.
-
-Dalam aksi berkenaan, Kuching City mendahului 2-0 pada babak kedua sebelum TFC bangkit meledak tiga gol untuk memastikan kemenangan 3-2 di hadapan penyokong sendiri. – TVS
-
-
----
 ### 碳山观音堂珍藏古老符咒 木雕刻印板见证文化传承
 
 *2026-12-24 10:34｜Jeeridyne*
@@ -266,7 +238,35 @@ Dalam aksi berkenaan, Kuching City mendahului 2-0 pada babak kedua sebelum TFC b
 
 历经岁月洗礼，碳山观音堂不仅是善信寄托信仰的场所，也承载着古晋华人社会的历史记忆与文化情怀。庙内珍藏的古老文物，更为后人认识传统宗教文化与民间信仰，提供了珍贵历史线索。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-4.28.32-PM-1.jpeg&q=75"></div><p align="center"><em>方文祥展示碳山观音堂珍藏的一对古老木块雕刻符咒刻印板。</em></p>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-4.28.32-PM-1.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>方文祥展示碳山观音堂珍藏的一对古老木块雕刻符咒刻印板。</em></p>
+
+
+---
+### Kesilapan mudah punca The Cats kecundang
+
+*2026-12-24 00:30｜Amirah Shawel*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-FB-KUCHINGCITY-AIDILSHARINSAHAK.jpg?w=800&ssl=1&quality=75"></div>
+
+KUCHING, 24 Dis: Ketua Jurulatih Kuching City FC, Aidil Sharin Sahak meluahkan kekecewaan selepas pasukannya mensia-siakan kelebihan dua gol sebelum tewas 3-2 kepada Terengganu FC (TFC) dalam aksi Liga Super, malam tadi.
+
+Beliau menyifatkan tiga jaringan yang dilepaskan kepada pasukan lawan sebagai kesilapan yang sepatutnya boleh dielakkan.
+
+Menurutnya, dua gol yang dibolosi berpunca daripada kegagalan pemain mengawal bola muntah penjaga gol, manakala satu lagi jaringan hadir menerusi sepakan penalti.
+
+“Dua jaringan mudah dan satu sepakan penalti tidak sepatutnya berlaku kerana apabila saya melihat semula rakaman video, bola sudah keluar.
+
+“Jika dilihat pada dua gol yang kita bolosi, ia berpunca daripada bola muntah penjaga gol,” katanya.
+
+Beliau berkata demikian pada sidang media selepas aksi Liga Super antara TFC dan Kuching City FC di Stadium Sultan Mizan Zainal Abidin, Gong Badak, malam tadi.
+
+Aidil turut membangkitkan kemungkinan faktor keletihan dan kehilangan konsentrasi dalam kalangan pemain susulan jadual perlawanan yang padat serta aksi berturut-turut.
+
+Bagaimanapun, beliau menegaskan keputusan 3-2 itu tidak mencerminkan prestasi sebenar pasukannya dan berpendapat Kuching City sepatutnya mampu memperoleh keputusan lebih baik.
+
+“Saya tidak tahu jika mereka penat atau hilang tumpuan, saya kasihan melihat mereka. Keputusan itu tidak mencerminkan prestasi dan saya rasa perlawanan ini tidak sepatutnya berakhir begitu,” katanya.
+
+Dalam aksi berkenaan, Kuching City mendahului 2-0 pada babak kedua sebelum TFC bangkit meledak tiga gol untuk memastikan kemenangan 3-2 di hadapan penyokong sendiri. – TVS
 
 
 ---

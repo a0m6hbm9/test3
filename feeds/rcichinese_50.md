@@ -5064,6 +5064,18 @@ Guillaume Côté是 Ensemble pour les sans-abris 組織的發起人，過去三�
 
 恩典食物銀行顧問、北約恩典福音堂英文堂主任牧師譚紹南就以撿海星的故事，為各種社區支援的努力作出最佳比喻。
 
+溫哥華 ： 中僑互助會 S.U.C.C.E.S.S. （新窗口）
+
+多倫多： 家和專業輔導中心 Community Family Services of Ontario （新窗口）
+
+渥太華： 渥太華華人社區服務中心 Ottawa Chinese Community Service Centre （新窗口）
+
+卡加利： 卡城華人社區服務中心 Diversecities （新窗口）
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/drapeaux-chine-canada.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>加拿大及中國旗幟。</em></p>
+
+在美國關稅壓力、全球供應鏈重構以及經濟多元化迫切需求的背景下，卡尼政府對華采取了務實且“循序漸進”的接觸策略，推動雙邊關系重回正軌，構建起“新型戰略伙伴關系”。
+
 
 ---
 ### 【評論】傳染病學家王培忠：對錯誤及虛假信息要始終保持警惕
@@ -5153,6 +5165,10 @@ Dr. Yoo表示，二十年前，人們對健康有任何疑問，會去咨詢醫�
 他表示，今年，北美華人健康中心得到了加拿大公共衛生署和約克郡的支持，繼續就華裔老人健康狀況等做出調查和建議。
 
 不過，我們沒有政府固定的資助，需要不斷就具體項目進行申請，希望為社區健康做更多的事情。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/drapeaux-chine-canada.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>加拿大及中國旗幟。</em></p>
+
+在美國關稅壓力、全球供應鏈重構以及經濟多元化迫切需求的背景下，卡尼政府對華采取了務實且“循序漸進”的接觸策略，推動雙邊關系重回正軌，構建起“新型戰略伙伴關系”。
 
 
 ---
@@ -5346,6 +5362,10 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 照片：Radio Canada International / Samir Bendjafer
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/drapeaux-chine-canada.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>加拿大及中國旗幟。</em></p>
+
+在美國關稅壓力、全球供應鏈重構以及經濟多元化迫切需求的背景下，卡尼政府對華采取了務實且“循序漸進”的接觸策略，推動雙邊關系重回正軌，構建起“新型戰略伙伴關系”。
+
 
 ---
 ### 【評論】臺北市長選舉吸睛堪比總統大選，專家：鹿死誰手難以預料
@@ -5524,6 +5544,10 @@ PEQ項目倡導組織一直不斷抗議呼吁。 照片：Radio Canada Internati
 
 他最后表示，我希望人們能看清這件事情的本質，我們移居美國，做為新移民，該如何理解這個國家，該如何以美國利益為核心，而不要讓一些舊有的觀點來傷害破壞這個國家的法律體系。
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/drapeaux-chine-canada.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>加拿大及中國旗幟。</em></p>
+
+在美國關稅壓力、全球供應鏈重構以及經濟多元化迫切需求的背景下，卡尼政府對華采取了務實且“循序漸進”的接觸策略，推動雙邊關系重回正軌，構建起“新型戰略伙伴關系”。
+
 
 ---
 ### 【報道】CARI圣勞倫移民中心：為新移民提供安居的第一站
@@ -5636,6 +5660,10 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 2026年夏季的移民沙龍（SIIQ）活動上，新移民可以在這里找到與法語學習、工作機會、移民程序、社會服務、以及魁省其他地區等不同的信息。
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/drapeaux-chine-canada.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>加拿大及中國旗幟。</em></p>
+
+在美國關稅壓力、全球供應鏈重構以及經濟多元化迫切需求的背景下，卡尼政府對華采取了務實且“循序漸進”的接觸策略，推動雙邊關系重回正軌，構建起“新型戰略伙伴關系”。
+
 
 ---
 ### 【評論】加拿大正試圖在美中之間尋找平衡，成效如何？
@@ -5730,6 +5758,10 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 照片：Radio-Canada / Statistics Canada/CBC
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/drapeaux-chine-canada.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>加拿大及中國旗幟。</em></p>
+
+在美國關稅壓力、全球供應鏈重構以及經濟多元化迫切需求的背景下，卡尼政府對華采取了務實且“循序漸進”的接觸策略，推動雙邊關系重回正軌，構建起“新型戰略伙伴關系”。
+
 
 ---
 ### 【回顧】總理哈珀以粵語開首就人頭稅道歉，肯尼：那絕對是我的主意
@@ -5814,7 +5846,7 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 照片：Radio-Canada / Gabriel Yiu提供
 
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1000/v1/ici-info/1x1/051125-china-times.JPG?w=800&ssl=1&quality=65"></div><p align="center"><em>051125</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1000/v1/ici-info/1x1/051125-china-times.JPG?w=800&ssl=1&quality=70"></div><p align="center"><em>051125</em></p>
 
 2005年11月25日，《環球華報》頭版，介紹華聯會與平權會在政府解決人頭稅原則性協議的態度迥異。
 
@@ -5966,6 +5998,10 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 加廣感謝杰森.肯尼接收采訪，作為與平反華裔人頭稅的整個過程最為密切的政府官員代表，與我們共同回顧那段對華裔來說非常重要的歷史。
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/drapeaux-chine-canada.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>加拿大及中國旗幟。</em></p>
+
+在美國關稅壓力、全球供應鏈重構以及經濟多元化迫切需求的背景下，卡尼政府對華采取了務實且“循序漸進”的接觸策略，推動雙邊關系重回正軌，構建起“新型戰略伙伴關系”。
+
 
 ---
 ### 【專訪】葉銘恒進入加拿大歐洲歌唱大賽選拔終選名單：我有信心
@@ -6048,6 +6084,10 @@ CARI中心很大一部分是與魁北克移民部合作，為新移民提供全�
 
 來自溫哥華的華裔-烏克蘭/波蘭混血歌手葉銘恒（Tayler Shaw）。
 
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/drapeaux-chine-canada.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>加拿大及中國旗幟。</em></p>
+
+在美國關稅壓力、全球供應鏈重構以及經濟多元化迫切需求的背景下，卡尼政府對華采取了務實且“循序漸進”的接觸策略，推動雙邊關系重回正軌，構建起“新型戰略伙伴關系”。
+
 
 ---
 ### 【專訪】石油業高管老牛：艾伯塔公投看“傳統能源業輝煌不再”
@@ -6123,3 +6163,13 @@ Steven Neu （網名：老牛）是艾省卡爾加里某石油公司付總裁，
 他分析說，25%投票希望舉行獨立公投的選民中，有些人是希望能給聯邦政府發出明確的不滿信號 — 估計這個可能占到其中的一半。然后，也有一部分藏著一個心思，就是希望艾省獨立，并且加入美國。所以，從公投數字可以看出來，艾省獨立是不可能的。
 
 他還認為，75%的艾省人投了留在加拿大，很大一部分人有很直覺的愛國主義，對加拿大人身份的認同和自豪，理性的成分真可能比那25%的人少。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/1x1/book.png?w=800&ssl=1&quality=75"></div>
+
+2008年，老牛出版作品《印第安悲歌》（本人提供） 照片：Radio-Canada
+
+2008年，老牛出版作品《印第安悲歌》（本人提供）
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_635/v1/ici-info/16x9/drapeaux-chine-canada.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>加拿大及中國旗幟。</em></p>
+
+在美國關稅壓力、全球供應鏈重構以及經濟多元化迫切需求的背景下，卡尼政府對華采取了務實且“循序漸進”的接觸策略，推動雙邊關系重回正軌，構建起“新型戰略伙伴關系”。

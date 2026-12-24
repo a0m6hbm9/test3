@@ -1,3 +1,11 @@
+### 荷蘭有法庭裁定Meta須停售旗下智能眼鏡　Meta表明上訴
+
+*2026-12-25 04:35*
+
+荷蘭有法院裁定，美國科企Meta必須即時停止在荷蘭銷售旗下智能眼鏡。 設於阿姆斯特丹的地方法庭指出，Meta在未有提供足夠及有效措施保護私隱之下，銷售涉訟眼鏡，必須承擔責任。裁決同時禁止Meta使用荷蘭民眾的影片訓練人工智能。 Meta表明上訴。聲明指裁決是基於對旗下產品及私隱保護方式的錯誤評估，強調旗下智能眼鏡配備的私隱保障措施遠超任何智能手機，符合包括歐盟條例在內的適用法規。 報道指涉訟人工智能眼鏡配備鏡頭，一直備受全球各地消費者團體的私隱關注，今次荷蘭的禁令是該產品至今面臨的最嚴厲限制之一。
+
+
+---
 ### 剛果民主共和國暴雨成災造成過百人遇難
 
 *2026-12-25 04:17*
@@ -10,7 +18,7 @@
 
 *2026-12-25 02:39*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882776_1_20261225025114.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882776_1_20261225025114.jpg&q=75"></div>
 
 特朗普指有關法案可能會引發許多問題，但他不會行使否決權。（路透社資料圖片）
 
@@ -22,7 +30,7 @@
 
 *2026-12-25 01:39*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882774_1_20261225024847.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882774_1_20261225024847.jpg&q=75"></div>
 
 澤連斯基說自星期四停火以來，前線多地局勢平穩。（路透社資料圖片）
 
@@ -34,7 +42,7 @@
 
 *2026-12-25 01:30*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882773_1_20261225024645.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882773_1_20261225024645.jpg&q=75"></div>
 
 俄方通報停火時間為莫斯科時間本月24日零時1分至26日零時1分。（路透社資料圖片）
 
@@ -46,7 +54,7 @@
 
 *2026-12-25 01:20*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882772_1_20261225024334.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882772_1_20261225024334.jpg&q=75"></div>
 
 扎哈羅娃說俄方將繼續以政治和經濟手段，回應歐盟的不友好行為。（路透社資料圖片）
 
@@ -58,7 +66,7 @@
 
 *2026-12-25 01:15*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882771_1_20261225015516.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882771_1_20261225015516.jpg&q=75"></div>
 
 聲明提醒公眾謹慎分享個人數據，警惕通過各類平台和手段非法獲取或濫用個人信息的行為。（法新社資料圖片）
 
@@ -70,7 +78,7 @@
 
 *2026-12-25 01:14*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882770_1_20261225015142.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882770_1_20261225015142.jpg&q=75"></div>
 
 新加坡約110萬名居民的個人資料可能外洩。（法新社資料圖片）
 
@@ -82,7 +90,7 @@
 
 *2026-12-25 01:12*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882769_1_20261225014654.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882769_1_20261225014654.jpg&q=75"></div>
 
 強風、大雪、結冰及低溫天氣導致當地大量樹木倒塌，電力設施受損。（法新社資料圖片）
 
@@ -565,15 +573,3 @@ SpaceX首次承認，曾經在10月對烏克蘭使用星鏈衛星互聯網服務
 黃家和說，近日聖誕氣氛比較濃厚，很多餐廳及酒店的訂座率相當高。（港台圖片）
 
 香港餐飲聯業協會會長黃家和表示，今年聖誕節及除夕檔期，整體餐飲市道較去年增長約一成，對此感到滿意。 黃家和說，近日聖誕氣氛比較濃厚，很多餐廳及酒店的訂座率相當高，不少內地及海外旅客來港，加上本港舉辦不同活動，都能吸引及帶動消費。 他表示，雖然不少市民在聖誕假期外遊，但仍有大批人留港，例如不少市民會光顧特色餐廳，相信能對餐飲業有幫助。他又期望當局明年繼續舉辦不同活動，令良好勢頭能持續。
-
-
----
-### 沙田小瀝源學生宿舍用地今日起招標　項目估值最少逾3億元
-
-*2026-12-24 15:04*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882717_1_20261224150430.jpg&q=75"></div>
-
-林子彬預計，沙田小瀝源學生宿舍用地估值約3.37億元，估計可吸引10個或以內的財團入標。（港台圖片）
-
-政府首次以賣地形式推出的學生宿舍用地今日起招標，地皮位於沙田小瀝源源順圍與源康街交界，預計可以提供約600個宿位，將於明年1月22日截標。綜合市場估值約3.4億至5.6億元，每呎樓面地價介乎約3000至5000元。 美聯測量師行董事林子彬表示，參考市區同類項目的買賣及成本，預計項目估值約3.37億元，因為項目屬長線收租投資，亦不能拆售，風險較高，地價會較一般住宅用地低。 他表示，地皮鄰近港鐵站和不少高等院校，方便往返大學站及九龍塘，加上地價門檻低，整體開發成本或少於10億元，估計可吸引10個或以內的財團入標。 林子彬指，投資者或基金首選收購酒店改裝為學生宿舍，因為間隔與宿舍要求接近，可較快開業；改裝商廈涉及的工序及成本較高，動輒需時約2年重建。他認為，全新推出的學生宿舍地皮，優勢在於設計可配合標準，亦較具成本效益，隨著市場上整幢酒店的供應相對減少，相信項目仍具備一定吸引力。

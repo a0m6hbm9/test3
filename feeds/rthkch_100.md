@@ -1,3 +1,11 @@
+### 荷蘭有法庭裁定Meta須停售旗下智能眼鏡　Meta表明上訴
+
+*2026-12-25 04:35*
+
+荷蘭有法院裁定，美國科企Meta必須即時停止在荷蘭銷售旗下智能眼鏡。 設於阿姆斯特丹的地方法庭指出，Meta在未有提供足夠及有效措施保護私隱之下，銷售涉訟眼鏡，必須承擔責任。裁決同時禁止Meta使用荷蘭民眾的影片訓練人工智能。 Meta表明上訴。聲明指裁決是基於對旗下產品及私隱保護方式的錯誤評估，強調旗下智能眼鏡配備的私隱保障措施遠超任何智能手機，符合包括歐盟條例在內的適用法規。 報道指涉訟人工智能眼鏡配備鏡頭，一直備受全球各地消費者團體的私隱關注，今次荷蘭的禁令是該產品至今面臨的最嚴厲限制之一。
+
+
+---
 ### 剛果民主共和國暴雨成災造成過百人遇難
 
 *2026-12-25 04:17*
@@ -10,7 +18,7 @@
 
 *2026-12-25 02:39*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882776_1_20261225025114.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882776_1_20261225025114.jpg&q=75"></div>
 
 特朗普指有關法案可能會引發許多問題，但他不會行使否決權。（路透社資料圖片）
 
@@ -22,7 +30,7 @@
 
 *2026-12-25 01:39*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882774_1_20261225024847.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882774_1_20261225024847.jpg&q=75"></div>
 
 澤連斯基說自星期四停火以來，前線多地局勢平穩。（路透社資料圖片）
 
@@ -34,7 +42,7 @@
 
 *2026-12-25 01:30*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882773_1_20261225024645.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882773_1_20261225024645.jpg&q=75"></div>
 
 俄方通報停火時間為莫斯科時間本月24日零時1分至26日零時1分。（路透社資料圖片）
 
@@ -46,7 +54,7 @@
 
 *2026-12-25 01:20*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882772_1_20261225024334.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882772_1_20261225024334.jpg&q=75"></div>
 
 扎哈羅娃說俄方將繼續以政治和經濟手段，回應歐盟的不友好行為。（路透社資料圖片）
 
@@ -58,7 +66,7 @@
 
 *2026-12-25 01:15*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882771_1_20261225015516.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882771_1_20261225015516.jpg&q=75"></div>
 
 聲明提醒公眾謹慎分享個人數據，警惕通過各類平台和手段非法獲取或濫用個人信息的行為。（法新社資料圖片）
 
@@ -70,7 +78,7 @@
 
 *2026-12-25 01:14*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882770_1_20261225015142.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882770_1_20261225015142.jpg&q=75"></div>
 
 新加坡約110萬名居民的個人資料可能外洩。（法新社資料圖片）
 
@@ -82,7 +90,7 @@
 
 *2026-12-25 01:12*
 
-<div align="center"><img src="https://i0.wp.com/newsstatic.rthk.hk/images/mfile_1882769_1_20261225014654.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882769_1_20261225014654.jpg&q=75"></div>
 
 強風、大雪、結冰及低溫天氣導致當地大量樹木倒塌，電力設施受損。（法新社資料圖片）
 
@@ -1141,15 +1149,3 @@ C朗贏得職業生涯第38座冠軍獎盃。（路透社）
 在新澤西州，有人在河道支流垂釣。（路透社）
 
 美國新澤西州州長謝里爾宣布，當地於星期三晚上10時，進入全州緊急狀態，以應對可能出現的強降雨、大風及洪水等惡劣天氣。 謝里爾在記者會說，星期四及五集中出現的強降雨，可能導致多條河流水位上漲，並引發洪水，州內大部分地區預計將出現每小時約48至64公里的大風。 謝里爾又說，惡劣天氣可能導致停電、山洪暴發、道路封閉及交通改道。州政府辦公機構在星期四關閉，工作人員改為遙距辦公。
-
-
----
-### 歐盟已累計向匈牙利撥付約100億歐元解凍資金
-
-*2026-12-24 00:39*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882643_1_20261224005625.jpg&q=75"></div>
-
-毛焦爾證實財政部長告知他歐盟撥付的資金已匯入匈牙利賬戶。（路透社資料圖片）
-
-匈牙利傳媒引述歐盟委員會發表的聲明報道，歐盟委員會已向匈牙利，撥付90億8千萬歐元解凍資金，加上之前撥付的約9億2千萬歐元預付款，已累計向匈牙利撥付解凍資金約100億歐元。 匈牙利總理毛焦爾在社交媒體發文證實，財政部長安德拉什告知他，歐盟撥付的資金已匯入匈牙利賬戶。 歐盟委員會之前以法治及腐敗問題為由，在匈牙利前總理歐爾班政府執政期間凍結了這筆資金。匈牙利政府於本月17日發聲明說，經過數月談判及立法改革，歐盟委員會於11月底確認，匈牙利已滿足歐盟資金撥付所需127項條件中的126項。

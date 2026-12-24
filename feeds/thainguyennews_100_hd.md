@@ -658,7 +658,7 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 近日，太原省委常委会委员、省人委会副省长阮氏鸾已与由日-越经济交流中心经理上田义明教授为团长的工作团，就茶叶及其产品的生产、加工和发展领域的合作机会主持了工作会谈。出席此会谈的有本省一些有关部门单位的领导人、茶叶企业及合作社的代表，等。
 
-<div align="center"><img src="https://i0.wp.com/cdn.baothainguyen.vn/w200/e7837c027f6ecd14017ffa4e5f2a0e34/062026/1_20260617120441_copy_20260617124914_20260619142922.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>推动合作、提高茶产品在日本市场的价值</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw200%2Fe7837c027f6ecd14017ffa4e5f2a0e34%2F062026%2F1_20260617120441_copy_20260617124914_20260619142922.webp&q=75"></div><p align="center"><em>推动合作、提高茶产品在日本市场的价值</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw200%2Fe7837c027f6ecd14017ffa4e5f2a0e34%2F062026%2Fthai-nguyen_20260328172521_20260610172644.webp&q=75"></div><p align="center"><em>与企业联结，太原推动增长</em></p>
 
@@ -876,7 +876,7 @@ VNC起重机和工业结构制造有限责任公司建立了相当稳定的市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw200%2Fimages%2F2026-09-04%2Fc590e776-3991-42d4-889c-d49d7ecabdfe_701d4ec0-ede3-40d8-bfb3-6f1a019997ec-anh-chinh-sua-1787836323872.jpg&q=75"></div><p align="center"><em>发展太原茶业的战略性技术产品</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cdn.baothainguyen.vn/w200/e7837c027f6ecd14017ffa4e5f2a0e34/062026/1_20260617120441_copy_20260617124914_20260619142922.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>推动合作、提高茶产品在日本市场的价值</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw200%2Fe7837c027f6ecd14017ffa4e5f2a0e34%2F062026%2F1_20260617120441_copy_20260617124914_20260619142922.webp&q=75"></div><p align="center"><em>推动合作、提高茶产品在日本市场的价值</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.baothainguyen.vn%2Fw2000%2Fimages%2F2026-09-15%2Ffbdab6f5-e428-4273-a7b6-97c8bc7f5307_che-thai1.jpg&q=75"></div><p align="center"><em>激活茶叶行业的数字化转型任务。</em></p>
 

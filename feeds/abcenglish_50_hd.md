@@ -1,3 +1,13 @@
+### How a sand grain's travel history tells a story about Earth's evolution
+
+*2026-12-24 20:56｜Leah MacLennan*
+
+Far from the beach, a South Australian scientist is putting grains of sand under the microscope — and uncovering stories about the roads they've travelled.
+
+標籤：Earth Science、Geology、Mineral Sands、Science
+
+
+---
 ### At least 115 people killed in Congo during days of flooding
 
 *2026-12-24 20:34*
@@ -12,7 +22,7 @@ As flooding rain falls in Congo, authorities say at least 5,600 households have 
 
 *2026-12-24 20:21*
 
-Premier Jess Wilson managed to pass three significant pieces of legislation in her first sitting week, but was frustrated as the Greens, One Nation and Labor blocked the swift passage of others through the upper house.
+The Victorian premier has passed three significant pieces of legislation in her first sitting week, but the Greens, One Nation and Labor have blocked the swift passage of others through the upper house.
 
 標籤：State and Territory Parliament
 
@@ -235,13 +245,3 @@ Confronting police video footage is released showing an officer being hit by a c
 Travellers on the Eyre Highway were able to witness an RFDS plane landing as wet weather conditions caused the plane to make a diversion.
 
 標籤：Regional Communities、Emergency Care
-
-
----
-### World Cup timeslot too late for young Diamonds fans
-
-*2026-12-24 06:44｜Brittany Carter*
-
-Although the 2027 Netball World Cup in Sydney is supposed to inspire the next generation of Aussie kids, the home team are playing beyond their bedtime.
-
-標籤：Netball、Sport

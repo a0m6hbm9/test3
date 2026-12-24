@@ -868,7 +868,7 @@ TOWIA指出，將持續彙整開發商在投資、融資、施工及風場運轉
 
 *2026-12-24 18:43｜更新：2026-12-24 19:52｜潘智義*
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261224/1200x800_wmky_265644987002_202611300015000000.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>台股反彈768.89點，外資買超新台幣252.99億元，買超華南金12萬7255張居冠，其次為中信金12萬88張，兆豐金8萬9043張排第3；圖為台股示意圖。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261224%2F1200x800_wmky_265644987002_202611300015000000.jpg&q=75"></div><p align="center"><em>台股反彈768.89點，外資買超新台幣252.99億元，買超華南金12萬7255張居冠，其次為中信金12萬88張，兆豐金8萬9043張排第3；圖為台股示意圖。（中央社檔案照片）</em></p>
 
 （中央社記者 潘智義 台北24日電）投資人暫時擱置美國會通過晶片法案是否引爆晶片戰疑慮，美股費城半導體指數漲1.75%，帶動台股今天反彈768.89點，外資買超新台幣252.99億元，買超華南金12萬7255張居冠，其次為中信金12萬88張，兆豐金8萬9043張排第3。
 
@@ -1220,7 +1220,7 @@ METR研究人員芮恩（David Rein）在研究期間曾進駐Anthropic工作，
 
 這項研究結果將重創Anthropic試圖在瞬息萬變的AI產業中，將自己塑造成最負責任公司的形象。此時，美國及其他國家的許多國會議員，也正積極推動制定更嚴格的AI技術監管規範。（編譯： 陳昱婷 ）1151223
 
-<div align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/webphotos/WebOrigin/640x640_459463124132.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebphotos%2FWebOrigin%2F500x497_590465964710.jpg&q=75"></div>
 
 Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models
 

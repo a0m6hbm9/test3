@@ -96,7 +96,7 @@ AI伺服器、高速網通需求足強，帶動台灣PCB產業成長，台灣電
 
 吳德榮預估，依最新模式模擬顯示，週六（26日）台北上空的大氣、氣溫零度的高度降至1千公尺，意謂太平山、拉拉山及中部大山（合歡山、雪山…）降雪機率高，大屯、七星山頂雖也降至零度，但水氣已由濕轉乾，有霧淞、結霜發生的機率，飄雪則可遇不可求。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-file-1797993495.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>聖誕元旦連假掀返鄉跨年潮 高鐵尖峰自由座恐等逾1小時</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-file-1797993495.webp&q=75"></div><p align="center"><em>聖誕元旦連假掀返鄉跨年潮 高鐵尖峰自由座恐等逾1小時</em></p>
 
 至於未來一週天氣走向，吳德榮則說明，下週一白天起至週二（29日）冷空氣減弱，氣溫回升，下週三（30日）水氣增多、有零星少量降雨的機率，下週四至週六（31至2日）另一波緩降型冷空氣逐漸南下，週六（2日）可降至大陸冷氣團或更強，模式調整中。
 
@@ -1986,7 +1986,7 @@ Gwendal Poullennec指出，今年新增新北市、新竹縣及新竹市進入�
 
 <div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/02/2026-02-09-16.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新埔「鳳嬌米食」攤位上擺滿了各種客家米食，來晚了就買不到。朱愷元攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/02/2026-02-09-31.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>鳳嬌米食黑白相間的九層粄飄著淡淡黑糖香。朱愷元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F02%2F2026-02-09-31.webp&q=75"></div><p align="center"><em>鳳嬌米食黑白相間的九層粄飄著淡淡黑糖香。朱愷元攝</em></p>
 
 林保璋將軍人的嚴謹帶入廚房，堅持所有產品必須「自己做」，他與張春美分工合作，從磨米漿開始就不假手他人，更拒絕使用現成粉料，他自豪地說，「我們的年糕放在神桌上，一個禮拜都不會發霉，因為水分控制得宜，這是純米手作與市售批發商品的差異。」
 
@@ -2032,7 +2032,7 @@ Gwendal Poullennec指出，今年新增新北市、新竹縣及新竹市進入�
 
 <div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/02/2026-02-09-32.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>綠白相間的娘惹糕，與九層粄形成強烈對比。朱愷元攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/02/2026-02-09-31.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>鳳嬌米食黑白相間的九層粄飄著淡淡黑糖香。朱愷元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F02%2F2026-02-09-31.webp&q=75"></div><p align="center"><em>鳳嬌米食黑白相間的九層粄飄著淡淡黑糖香。朱愷元攝</em></p>
 
 「從小吃九層粄，好好吃喔！這是小時候的記憶。」《客新聞》採訪時，恰好老家住新埔的余姓退休教師，與兩位學生上門光臨，希望找尋童年的粄食記憶，他談起九層粄的印象，小時候吃的是「底下全白、上面全黑」的厚實塊狀，與現在黑白相間樣貌不盡相同，他推測這個改變可能是因為美觀，但他也說，「別的地方買，味道沒有客庄那麼好。」
 

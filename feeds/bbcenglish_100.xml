@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-24T19:16:27+00:00</updated>
+  <updated>2026-12-24T20:56:02+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -21,14 +21,14 @@
     <published>2026-12-24T17:14:35+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/c8e33y26x5ezo</id>
-    <title>Watch: 'We wish it could last longer' - Ukrainians enjoy calm during ceasefire</title>
-    <updated>2026-12-24T12:22:55+00:00</updated>
-    <content type="html"><![CDATA[<p>Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.
+    <id>https://www.bbc.co.uk/news/articles/cmd77n2q87qno</id>
+    <title>'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins</title>
+    <updated>2026-12-24T20:56:02+00:00</updated>
+    <content type="html"><![CDATA[<p>Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/c8e33y26x5ezo"/>
-    <summary>Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.</summary>
-    <published>2026-12-24T12:22:55+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cmd77n2q87qno"/>
+    <summary>Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.</summary>
+    <published>2026-12-24T20:56:02+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o</id>
@@ -71,24 +71,14 @@
     <published>2026-12-24T17:33:06+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/weather/articles/cknvvj7e4g8jo</id>
-    <title>Exceptionally mild Christmas puts century-old record at risk</title>
-    <updated>2026-12-24T13:22:02+00:00</updated>
-    <content type="html"><![CDATA[<p>Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.
+    <id>https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o</id>
+    <title>Where's Santa? Follow his sleigh with US military's annual tracker</title>
+    <updated>2026-12-24T18:08:52+00:00</updated>
+    <content type="html"><![CDATA[<p>The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/weather/articles/cknvvj7e4g8jo"/>
-    <summary>Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.</summary>
-    <published>2026-12-24T13:22:02+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c39wwrknqlg8o</id>
-    <title>Drone restrictions introduced at over 150 UK defence sites</title>
-    <updated>2026-12-24T09:11:03+00:00</updated>
-    <content type="html"><![CDATA[<p>The airspace restrictions follow a string of high-profile incidents at military bases in recent months.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c39wwrknqlg8o"/>
-    <summary>The airspace restrictions follow a string of high-profile incidents at military bases in recent months.</summary>
-    <published>2026-12-24T09:11:03+00:00</published>
+    <link href="https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o"/>
+    <summary>The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.</summary>
+    <published>2026-12-24T18:08:52+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cxyvv777r1rdo</id>
@@ -121,6 +111,16 @@
     <published>2026-12-24T14:22:48+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/weather/articles/cknvvj7e4g8jo</id>
+    <title>Exceptionally mild Christmas puts century-old record at risk</title>
+    <updated>2026-12-24T13:22:02+00:00</updated>
+    <content type="html"><![CDATA[<p>Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/weather/articles/cknvvj7e4g8jo"/>
+    <summary>Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.</summary>
+    <published>2026-12-24T13:22:02+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c3177gj5471ro</id>
     <title>The snow art Christmas scenes that have taken over part of Glasgow</title>
     <updated>2026-12-24T06:04:42+00:00</updated>
@@ -151,16 +151,6 @@
     <published>2026-12-24T06:27:38+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o</id>
-    <title>Where's Santa? Follow his sleigh with US military's annual tracker</title>
-    <updated>2026-12-24T18:08:52+00:00</updated>
-    <content type="html"><![CDATA[<p>The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o"/>
-    <summary>The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.</summary>
-    <published>2026-12-24T18:08:52+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c5744lpv293jo</id>
     <title>Grotto believed to be birthplace of Jesus gets first makeover for 600 years</title>
     <updated>2026-12-24T06:01:20+00:00</updated>
@@ -171,16 +161,6 @@
     <published>2026-12-24T06:01:20+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c3x22ller1dno</id>
-    <title>Why the King's Christmas message is coming from Highgrove this year</title>
-    <updated>2026-12-23T22:00:01+00:00</updated>
-    <content type="html"><![CDATA[<p>The contents of the King's message is being kept under wraps, but the Hawkstone Farmers Choir are set to appear.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c3x22ller1dno"/>
-    <summary>The contents of the King's message is being kept under wraps, but the Hawkstone Farmers Choir are set to appear.</summary>
-    <published>2026-12-23T22:00:01+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo</id>
     <title>In Pictures: Final and biggest supermoon of 2026 brightens night sky around the world</title>
     <updated>2026-12-24T02:24:17+00:00</updated>
@@ -189,6 +169,16 @@
     <link href="https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo"/>
     <summary>December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.</summary>
     <published>2026-12-24T02:24:17+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c39wwrknqlg8o</id>
+    <title>Drone restrictions introduced at over 150 UK defence sites</title>
+    <updated>2026-12-24T09:11:03+00:00</updated>
+    <content type="html"><![CDATA[<p>The airspace restrictions follow a string of high-profile incidents at military bases in recent months.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c39wwrknqlg8o"/>
+    <summary>The airspace restrictions follow a string of high-profile incidents at military bases in recent months.</summary>
+    <published>2026-12-24T09:11:03+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo</id>
@@ -219,16 +209,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cmx22dwlgl5qo"/>
     <summary>The day of industrial action by the TSSA union would have affected services on the Piccadilly line.</summary>
     <published>2026-12-24T17:53:39+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c65yyrjn18vno</id>
-    <title>Belgium's king uses Christmas message to call for end to political crisis</title>
-    <updated>2026-12-24T16:58:08+00:00</updated>
-    <content type="html"><![CDATA[<p>King Philippe accuses "partisan interests" of prevailing over "the common good" in his speech following the resignation of the prime minister.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c65yyrjn18vno"/>
-    <summary>King Philippe accuses "partisan interests" of prevailing over "the common good" in his speech following the resignation of the prime minister.</summary>
-    <published>2026-12-24T16:58:08+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/crpddvjpyx50o</id>

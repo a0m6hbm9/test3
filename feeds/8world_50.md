@@ -100,7 +100,7 @@ Derrick从青少年时期便开始与朋友庆祝圣诞节，喜欢交换礼物�
 
 也有家长趁着学校假期，带孩子到乌节路走走。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/xmas_1.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fxmas_1.jpeg%3Fitok%3DySyyeo9h&q=75"></div>
 
 乌节路平安夜圣诞派对热闹登场，吸引大批海内外访客到场同欢共乐。（图：李怡桦）
 
@@ -702,7 +702,7 @@ Malaysia's King instructed UMNO Ministers and deputy ministers this morning to r
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/cover_for_article_2.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fcover_for_article_2.png%3Fitok%3D2vcPjI4S&q=75"></div>
 
 首相安华与巫统主席阿末扎希的长女先后在社交媒体分享生活动态。（图：Facebook/Nurulhidayah Ahmad Zahid Official 、安华）
 
@@ -1024,7 +1024,7 @@ Meta将上诉；若明年1月18日起不遵守裁决，将面对每日10万欧�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_233022.png?w=800&ssl=1&quality=75"></div><p align="center"><em>Meta生产的智能眼镜。（图：路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_233022.png%3Fitok%3Dx1gjc254&q=75"></div><p align="center"><em>Meta生产的智能眼镜。（图：路透社）</em></p>
 
 荷兰法院裁定美国科技巨头Meta生产的智能眼镜对隐私构成不可接受的威胁，必须立即停止在荷兰销售这款产品。Meta表示会提出上诉。
 

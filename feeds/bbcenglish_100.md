@@ -6,11 +6,11 @@ The Ukrainian leader said the situation was "calm in most sectors" while his Rus
 
 
 ---
-### Watch: 'We wish it could last longer' - Ukrainians enjoy calm during ceasefire
+### 'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins
 
-*2026-12-24 12:22*
+*2026-12-24 20:56*
 
-Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.
+Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.
 
 
 ---
@@ -46,19 +46,11 @@ Australians shared footage of the summer snowfall in the Snowy Mountains, home t
 
 
 ---
-### Exceptionally mild Christmas puts century-old record at risk
+### Where's Santa? Follow his sleigh with US military's annual tracker
 
-*2026-12-24 13:22*
+*2026-12-24 18:08*
 
-Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.
-
-
----
-### Drone restrictions introduced at over 150 UK defence sites
-
-*2026-12-24 09:11*
-
-The airspace restrictions follow a string of high-profile incidents at military bases in recent months.
+The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.
 
 
 ---
@@ -86,6 +78,14 @@ The stars, resembling coloured, twinkling ornaments, were detected shining throu
 
 
 ---
+### Exceptionally mild Christmas puts century-old record at risk
+
+*2026-12-24 13:22*
+
+Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.
+
+
+---
 ### The snow art Christmas scenes that have taken over part of Glasgow
 
 *2026-12-24 06:04*
@@ -110,14 +110,6 @@ All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas cross
 
 
 ---
-### Where's Santa? Follow his sleigh with US military's annual tracker
-
-*2026-12-24 18:08*
-
-The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.
-
-
----
 ### Grotto believed to be birthplace of Jesus gets first makeover for 600 years
 
 *2026-12-24 06:01*
@@ -126,19 +118,19 @@ Restoration work at one of Christianity's holiest sites is expected to be comple
 
 
 ---
-### Why the King's Christmas message is coming from Highgrove this year
-
-*2026-12-23 22:00*
-
-The contents of the King's message is being kept under wraps, but the Hawkstone Farmers Choir are set to appear.
-
-
----
 ### In Pictures: Final and biggest supermoon of 2026 brightens night sky around the world
 
 *2026-12-24 02:24*
 
 December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.
+
+
+---
+### Drone restrictions introduced at over 150 UK defence sites
+
+*2026-12-24 09:11*
+
+The airspace restrictions follow a string of high-profile incidents at military bases in recent months.
 
 
 ---
@@ -163,14 +155,6 @@ Ex-armed forces minister Al Carns hopes a £50,000 reward will make the thieves 
 *2026-12-24 17:53*
 
 The day of industrial action by the TSSA union would have affected services on the Piccadilly line.
-
-
----
-### Belgium's king uses Christmas message to call for end to political crisis
-
-*2026-12-24 16:58*
-
-King Philippe accuses "partisan interests" of prevailing over "the common good" in his speech following the resignation of the prime minister.
 
 
 ---

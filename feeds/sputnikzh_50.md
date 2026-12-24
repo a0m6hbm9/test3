@@ -1456,7 +1456,7 @@ LiveInternet counter /LiveInternet
 
 总统指出，居住在特定领土上的人民有权宣布独立。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/0a/1074586502_0:160:1024:570_1920x0_80_0_0_44ede5ceb26dd6981dd682fc6d120f39.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>普京：需要支持公民参与文化遗产保护 - 俄罗斯卫星通讯社, 1920, 24.12.2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0a%2F1074586502_0%3A160%3A1024%3A570_1920x0_80_0_0_44ede5ceb26dd6981dd682fc6d120f39.jpg&q=75"></div><p align="center"><em>普京：需要支持公民参与文化遗产保护 - 俄罗斯卫星通讯社, 1920, 24.12.2026</em></p>
 
 標籤：俄罗斯、普京、乌克兰
 

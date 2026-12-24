@@ -1,8 +1,104 @@
+### 陆交局正检讨汤东线长期营运安排 学者：短期内应保留现有模式
+
+*2026-12-25 05:00｜李静仪*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8f1f7a41685c1ba2d5059da48e7307354b97edc40d6d08fd7ff559b904151e3d?w=800&ssl=1&quality=75"></div><p align="center"><em>汤东线工程复杂，且与多项工程如新柔系统和未来樟宜机场第五搭客大厦地铁站等多项工程同步推展。此外，这条地铁线分好几个阶段通车，启用初期的乘客量和车资收入难以估算。因此，当局当初决定在汤东线运营初期，暂时改用类似公共巴士发包合约的营运模式。 （吴先邦摄）</em></p>
+
+汤申—东海岸线 是唯一由政府直接收取车资，用于支付经营者服务费的地铁线。 陆路交通管理局 正在检讨 汤东线 的长期营运安排。受访学者认为，短期内应保留现有的融资模式，直至乘客量和营运成本更可预测，才逐步过渡到由业者承担较大车资风险的模式。
+
+全长43公里、将设有32个站的汤东线，分五个阶段通车，第五阶段的两个新地铁站——勿洛南站、与滨海市区线衔接的双溪勿洛站，以及市区线锡林站将在 来临星期六（12月26日）启 用。
+
+汤东线工程复杂，且与多项工程如新柔系统和未来樟宜机场第五搭客大厦地铁站等多项工程同步推展。此外，这条地铁线分好几个阶段通车，启用初期的乘客量和车资收入难以估算。因此，当局当初决定在汤东线运营初期，暂时用类似公共巴士发包合约的营运模式。
+
+这意味政府全权承担车资收入风险，由陆交局收取全数车资，并支付一笔服务费给经营这条地铁线的 SMRT 。
+
+SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，可延长两年。首阶段路线在2020年1月底通车，经营执照将于2029年到期。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/beaa437de82dcc65db3a6e80933e78d5cd313e0366dc27b2ed1803ddd9f83330?w=800&ssl=1&quality=75"></div><p align="center"><em>第五阶段周六通车 萧振祥：立志把汤东线打造成新加坡历来最好地铁线</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/71524f3e86744b139241d65d16beaeaa877d0a65fd46809ee9365cbdd4117010?w=800&ssl=1&quality=75"></div><p align="center"><em>汤东线衔接至樟宜机场T5延长线 隧道和设施建筑耗资逾4亿元</em></p>
+
+陆交局当时说，在首个经营合约期满后，会按照新地铁融资框架（New Rail Financing Framework，简称NRFF）为汤东线经营权招标。兴建中的新地铁线如 裕廊区域线 和 跨岛线 ，也都将采用类似汤东线的经营模式。
+
+其他现有地铁线则是采用第二版本的NRFF，由业者收取车资，与陆交局分担车资收入风险，并根据盈利情况，支付常年执照费给陆交局。
+
+陆交局日前答复《联合早报》询问时说，汤东线的车资收入目前还不足以支付营运成本。发言人说：“政府收取车资收入，支付经营者一笔服务费来运营和维修系统，为经营者提供了收入保障，从而让SMRT能够专注于服务标准，并在服务费范围内控制运营成本。”
+
+根据陆交局年报，政府为汤东线提供的补贴，随着更多地铁站陆续启用而逐年增加，2025财年达5亿2500万元，同年车资和非车资收入则仅为7900万元。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a88e73ea3aedd00a5fbbe075fb387effa04e0bb66d879a5673ba377e882dbcfe?w=800&ssl=1&quality=75"></div>
+
+至于是否会在SMRT经营执照到期后更新或重新招标，陆交局说，目前正在检讨汤东线的长期营运安排，会在准备就绪后公布更多详情。
+
+新加坡国立大学设计与工程学院土木与环境工程系副教授王锦彬认为，汤东线沿线的未来发展、土地用途的变化、新地铁线的开通，以及最终延长至樟宜机场，这些因素都会影响乘客量和车资收入，而且都超出地铁经营者的直接控制范围。
+
+他指出，汤东线现有的“总成本（gross cost）模式”让业者可专注于提供安全可靠和高效的服务，但由于政府承担车资收入风险，经营者在增加客流量方面缺乏直接的经济诱因。
+
+他说：“我倾向于在短期内保留汤东线的总成本经营模式，并随着客流量和运营成本变得更可预测，逐步过渡到更高程度的风险分担模式。
+
+“过早地将更大比例的收入风险转嫁给运营者，未必能为政府节省开支。运营者会将这些不确定因素纳入商业安排的考量中，特别是在他们对客流量部分关键决定因素影响有限的情况下。”
+
+王锦彬也认为，没有必要让所有地铁线都采用相同的融资模式。他也认为，只要SMRT的运营表现令人满意且符合延期条款的要求，考虑把汤东线经营合同延长两年是有好处的。
+
+这可提供更多有关乘客量、运营成本、维修要求及服务可靠程度的数据，以便当局更全面地评估合适的长期融资和运营安排。
+
+此外，也可连同合约定于2031年到期的南北与东西线、环线和武吉班让轻轨系统的融资安排一并全面检讨。
+
+標籤：汤东线、汤申—东海岸线、地铁、陆路交通管理局、SMRT
+
+
+---
+### 第五阶段周六通车 萧振祥：立志把汤东线打造成新加坡历来最好地铁线
+
+*2026-12-25 05:00｜卢慧菁*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c2f6d1693c72a4f073f0715ae8420468bc4d3cd1ec46f5fe371ae4e0383962ef?w=800&ssl=1&quality=75"></div><p align="center"><em>交通部长兼财政部第二部长萧振祥上月在社交媒体发布视频，预告东部三个新地铁站，即汤东线勿洛南站、滨海市区线锡林站，及衔接这两条地铁线的双溪勿洛转换站将在12月26日启用。 （萧振祥脸书视频截图）</em></p>
+
+兴建一条地铁线须耗时15年至17年，规划工作因此必须远远走在需求之前。政府当年规划 汤申—东海岸线 时，尽管客流量预测显示，采用三节车厢的列车已足以应付需求，但考虑到未来的发展，最终决定采用四节车厢的列车，即使这意味着须投入更多资源，工程难度也更大。
+
+政府在2010年代初规划汤东线时，交通部长兼财政部第二部长 萧振祥 在交通部担任陆路交通司长。他通过电邮接受《联合早报》访问时忆述，当时北部和东部正兴建更多组屋，须要扩大公共交通载客量，而汤东线在这方面发挥关键作用。
+
+他说：“我们立志把汤东线打造成我国历来最好的地铁线。”
+
+为此，汤东线的设计处处以乘客需求为出发点，除了通行更便利和更连接，也采用载客量更大的列车和先进科技。
+
+考虑到汤东线日后将在兀兰北站与 新柔地铁 衔接，并延伸至樟宜机场第五搭客大厦，交通部和陆路交通管理局决定采用四节车厢列车，而非像环线和滨海市区线那样采用三节车厢的列车。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4511f69dedf9383c42d9444c7a8f58a1b6f3a051642ce86e89066fae28543974?w=800&ssl=1&quality=75"></div><p align="center"><em>陆交局正检讨汤东线长期营运安排 学者：短期内应保留现有模式</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/459890c605453b90bc8c21eaa265d8d1f67baff652eccf21810b3e7603c0327c?w=800&ssl=1&quality=75"></div><p align="center"><em>从构思到通车 汤东线建设背后是多方协调与权衡取舍</em></p>
+
+这意味着须建造更长的月台和更大的车厂，占用更多土地，施工难度也随之增加。此外，汤东线每个地铁站也从一开始就确保从站内大厅到月台，会设置两部电梯，确保其中一部电梯维修时，另一部仍可使用。
+
+萧振祥说，为方便更多居民搭乘地铁，汤东线每站也平均设有约四个出入口，让出入口建得更靠近住家。
+
+他也忆述，当年刚到交通部任职，经手的首份文件，就是向财政部为汤东线建设申请拨款。
+
+他说：“我当时刚上任，这可不是一项容易的首个任务！”
+
+他指出，汤东线的规划有别于环线和滨海市区线，团队须从头论证建设方案。各项决定环环相扣，例如采用四节车厢的列车，就意味着须建造更大的地铁站和车厂，每一项设计都须估算成本，并说明其必要性。
+
+团队也尽可能节省开支，包括采用上下叠置的隧道设计，以腾出地面土地空间；在地面层，车站的设计也力求简洁。
+
+从规划到分阶段通车，汤东线历经多年的筹备和建设，当年纸上的蓝图如今已逐一落实。萧振祥去年曾与当年在交通部共事的同事，前交通部空运司司长白惠颖一起搭乘汤东线，从春叶站一路坐到马林台站。
+
+他说：“看到汤东线从纸上的构想，变成一条真正投入运作的地铁线，对我们两人来说，别有一番感触。”
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bbfd8915084d361c6a698b433add6c12fbe1227b4c0736245f94eb80fc415fb0?w=800&ssl=1&quality=75"></div>
+
+贯通我国南北及东部的汤东线，自2020年1月底起分阶段通车。来临的星期六（12月26日），全长4.3公里的汤东线第五阶段和滨海市区线第三阶段延长线将 正式通车 。汤东线勿洛南站、市区线锡林站，及衔接这两条地铁线的双溪勿洛转换站将同步启用，进一步完善东部的地铁网络。
+
+萧振祥说，新地铁站启用后，东部居民可乘搭汤东线直达市中心，一路北上到兀兰，不久后还可跨越柔佛海峡，转搭新柔地铁前往马国。连接兀兰北站和柔佛新山武吉查卡站的新柔地铁， 预计明年2月通车 。
+
+標籤：萧振祥、汤东线、地铁、交通、新柔地铁、汤申—东海岸线
+
+
+---
 ### 乌节路人潮涌动迎圣诞 百余名保安与辅警维持秩序
 
 *2026-12-24 23:54｜李嘉敏*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1ff0158123a9032706112cefe73d03401adafed0eb24cc86e7707f04504a7bb6%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>平安夜的乌节路人头攒动，不少到场参加街头派对的公众都把握机会，在璀璨的圣诞灯饰下拍照留念。 （吴先邦摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1ff0158123a9032706112cefe73d03401adafed0eb24cc86e7707f04504a7bb6?w=800&ssl=1&quality=75"></div><p align="center"><em>平安夜的乌节路人头攒动，不少到场参加街头派对的公众都把握机会，在璀璨的圣诞灯饰下拍照留念。 （吴先邦摄）</em></p>
 
 过去每逢 圣诞节 ，张宝卿都会与丈夫带着三个孩子到 乌节路 感受佳节气氛。如今孩子都已长大，在海外发展，夫妻俩今年携爱犬重游乌节路，重温昔日一家大小欢庆圣诞的美好回忆。
 
@@ -14,15 +110,15 @@
 
 星期四（12月24日）是平安夜，平日车水马龙的乌节路化身大型街头派对，吸引本地居民和外国游客前来，在璀璨灯饰和歌舞声中迎接圣诞节。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8ed928df3daf755e66e8b4820c07eb26bff33ee33e318920b5b4a934215eac51&q=70"></div><p align="center"><em>平安夜乌节路部分路段人潮非常拥挤 警方吁公众避免涌入</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8ed928df3daf755e66e8b4820c07eb26bff33ee33e318920b5b4a934215eac51?w=800&ssl=1&quality=70"></div><p align="center"><em>平安夜乌节路部分路段人潮非常拥挤 警方吁公众避免涌入</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3285621990a4df41b2ebbddb6f7cf14e5d05a6aa4099a4b136df241883111396&q=75"></div><p align="center"><em>新潮杂耍传统颂歌轮番登场 乌节路平安夜派对玩转街头</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3285621990a4df41b2ebbddb6f7cf14e5d05a6aa4099a4b136df241883111396?w=800&ssl=1&quality=75"></div><p align="center"><em>新潮杂耍传统颂歌轮番登场 乌节路平安夜派对玩转街头</em></p>
 
 乌节路商联会连续四年举办“乌节圣诞大街欢”（Christmas on a Great Street），为期48天。平安夜庆祝活动乌节路街头秀从星期四晚上8时持续至隔天零时30分。乌节路与巴德申路（Paterson Road）交界处至必德福路（Bideford Road）交界处的路段，从傍晚6时封闭至隔天凌晨2时。
 
 据《联合早报》记者现场所见，活动现场设有围栏，并有不少警员和保安人员维持秩序，也有救护车在场待命。封闭路段于晚上8时正式开放予公众入场，现场人潮汹涌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F87b26009e39b114d488a0b1c16539d0866a8be32e640701a9ac69edcc39230b4&q=75"></div><p align="center"><em>乌节路商联会连续四年举办“乌节圣诞大街欢”（Christmas on a Great Street），为期48天。平安夜庆祝活动乌节路街头秀从星期四晚上8时持续至隔天零时30分。图为从义安城高岛屋停车场俯瞰乌节路的景象。（吴先邦摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/87b26009e39b114d488a0b1c16539d0866a8be32e640701a9ac69edcc39230b4?w=800&ssl=1&quality=75"></div><p align="center"><em>乌节路商联会连续四年举办“乌节圣诞大街欢”（Christmas on a Great Street），为期48天。平安夜庆祝活动乌节路街头秀从星期四晚上8时持续至隔天零时30分。图为从义安城高岛屋停车场俯瞰乌节路的景象。（吴先邦摄）</em></p>
 
 乌节路商联会发言人答复《联合早报》询问时说，去年的平安夜乌节路街头秀吸引了近30万人次参与，今年的情况预计与去年相近。
 
@@ -52,7 +148,7 @@
 
 *2026-12-24 22:40｜许翔宇*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbdac9f006185fc58969e94ca310348e3013f0231eb81d9332930504b5b1d5a74%3Fo%3Dzbimg%26oloc%3Dse&q=70"></div><p align="center"><em>公共交通业者SMRT星期四上午在社媒平台X发文提醒，由于乌节地铁站在平安夜估计会很拥堵，吁请公众避开这一站，改用其他如多美歌或索美塞等地铁站。 （吴先邦摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bdac9f006185fc58969e94ca310348e3013f0231eb81d9332930504b5b1d5a74?w=800&ssl=1&quality=70"></div><p align="center"><em>公共交通业者SMRT星期四上午在社媒平台X发文提醒，由于乌节地铁站在平安夜估计会很拥堵，吁请公众避开这一站，改用其他如多美歌或索美塞等地铁站。 （吴先邦摄）</em></p>
 
 平安夜晚上10时许， 乌节路 部分道路与人行道人潮非常拥堵，警方的实时人流监控网站吁请公众避免继续涌入这一带。
 
@@ -64,9 +160,9 @@
 
 警方星期一（21日）在脸书贴文公布，为配合在乌节路举行的平安夜圣诞派对，乌节路部分道路于星期四傍晚6时至星期五（25日）凌晨2时封闭，禁止车辆通行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3285621990a4df41b2ebbddb6f7cf14e5d05a6aa4099a4b136df241883111396&q=75"></div><p align="center"><em>新潮杂耍传统颂歌轮番登场 乌节路平安夜派对玩转街头</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3285621990a4df41b2ebbddb6f7cf14e5d05a6aa4099a4b136df241883111396?w=800&ssl=1&quality=75"></div><p align="center"><em>新潮杂耍传统颂歌轮番登场 乌节路平安夜派对玩转街头</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F46f314731003b72b7d4ac321ad28f39571fc975f5a47bfbe1b3b22265d4e077e&q=75"></div><p align="center"><em>聚餐与节庆带动客流增约两成 餐饮业者：料将旺至元旦</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/46f314731003b72b7d4ac321ad28f39571fc975f5a47bfbe1b3b22265d4e077e?w=800&ssl=1&quality=75"></div><p align="center"><em>聚餐与节庆带动客流增约两成 餐饮业者：料将旺至元旦</em></p>
 
 受影响路段包括乌节路（史各士路与必德福路（Bideford Road）之间）；从史各士路转入乌节路的支路；伊丽莎白山通往乌节路方向的车行道（纳麦路（Nutmeg Road）与乌节路之间）。
 
@@ -312,81 +408,21 @@ Grab星期二（22日） 发电邮通知用户 ，从1月1日起调高平台与�
 
 
 ---
-### 肇事司机比剪刀手？小心AI改写了事故现场
+### 韩咏红：越来越多落马中共高干私看“禁书”？
 
-*2026-12-24 17:21｜黎康*
+*2026-12-25 05:00｜韩咏红*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fcd3b60535a2110905870a88c444f15618401dd001f9ff0bc4e071defb0b406c7%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>一张显示“肇事司机”向车窗外比出剪刀手的图片，星期四（12月24日）在社交媒体上流传，疑似经过AI加工。（图中人物的面部已作模糊处理）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9a89849a3b8c929194527908b51f3784489f6723af8cfcf201cd9c106f746cc8?w=800&ssl=1&quality=75"></div>
 
-罕见的巴士高速公路撞车事件发生不到24小时，网络上已出现许多人工智能（AI）生成或加工的图片，在Telegram等社媒平台流传，看似还原“事故现场”，却容易误导人，可能在不知不觉间影响公众对真实事件的理解。
+中国官方星期一（12月21日）通报，落马10个月的江西、湖南两省前“一把手”易炼红被开除中共党籍和公职。 （互联网）
 
-12月23日晚上，一名40岁印度籍私人巴士司机在多个快速公路上危险驾驶，与多辆汽车发生碰撞，造成45辆车受损、21人送院。警方最终在武吉知马快速公路拦截巴士，并在行动中向司机开枪。司机送院后不治。
+曾在江西、湖南两省当过“一把手”的易炼红，在官宣落马10个月后，于本周被“双开”（开除中共党籍、公职）并被移送司法。
 
-在社媒上，最广为流传的是一张“肇事司机”驾驶中的图片。画面中，司机透过破损的车窗，向外比出剪刀手。公交车车身上的英文单词”Transport”边缘模糊扭曲，看起来像”Trensporl”。司机的手部和面部亮度，也在昏暗环境下显得不自然。
+中共中央纪委本星期一（12月21日）通报了易炼红的违纪违法情节。通报指易炼红“用权任性，贪婪无度，肆意敛财”；违规接受宴请、收受礼品、礼金；在干部选拔任用中违规为他人谋取利益（意指他涉嫌卖官与提拔亲信）；助长统计造假问题，违规干预和插手司法活动，还有“家风不正，对家人纵容放任、失管失教”等等。这些内容印证了外传易炼红的儿子、人称湖南官场“七公子”之一的易世威借用父亲权势高调敛财的消息。
 
-假照片利用了事故中真实巴士的影像作为素材，巴士型号与媒体报道及现场视频中的巴士一致。照片中的人物面孔虽然与媒体报道中形容的特征吻合，却是AI生成的，并非司机本人。
+不过，通报内容中更引人注意的是这位所谓的“学者型官员”，除了爱吟清廉诗，原来也在私下阅读被高层视为禁忌的书籍。中纪委对易炼红具体问题的通报中，第一条就是“丧失理想信念，背弃初心使命，私自阅看有严重政治问题的书籍”。
 
-经过反向搜图，初步判断这张图片经过AI加工，而非真实拍摄的现场照片。
-
-另一组图片则将事故中被撞的车辆，用AI换成古董车、木头车、殡葬车，甚至还有Hello Kitty玩具车和《海绵宝宝》里的汉堡车。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa26604c192af3edc16a5980aaa45162a07a30f6da75088d358820805297797e9&q=75"></div><p align="center"><em>另一组被撞车辆，被用AI替换成殡葬车、Hello Kitty车和《海绵宝宝》里的汉堡车。（互联网）</em></p>
-
-对比这些图片可见，尽管画面中的车辆各不相同，但道路护栏、前方车辆的尾灯和地面上的碎片都十分相似，且真实度很高。若不仔细分辨，很可能会误以为是现场照片。
-
-就在两周前，本地另一起交通事故也衍生出疑似AI生成图片。
-
-脸书上12月14日出现一张疑似AI生成的图片，显示十多名脚踏车骑士在丹那美拉海岸路聚集，其中一些人 手持标语牌抗议 。这个路段上个月曾发生致命交通事故，引发公众对脚踏车骑士安全问题的讨论。
-
-有公众因担心图片会让人误以为骑士举行了未经批准的示威活动，于是报警。警方证实接获报案，正在调查。相关贴文后来撤下图片，并注明含有AI生成内容。
-
-心理学期刊《Memory》2018年刊登的一项 研究 曾发现，即便新闻照片被明确标注为不真实，或修改痕迹十分明显，仍可能在一定程度上改变人们对事件的看法。
-
-由于司机的身份，网上也出现针对印度社群的言论，进一步牵动族群情绪。这类现象并非新加坡独有。每当涉及族群关系的事故或社会事件发生，网上往往容易出现真假难辨的照片和煽动性言论。今年9月尼泊尔发生严重水灾后，网上也曾出现种族主义言论，警方当时介入调查。
-
-標籤：车祸、新加坡、AI、巴士
-
-
----
-### 巴士撞45车 保险经纪：受害车主可先向自身保险索赔
-
-*2026-12-24 16:59｜陆佳丽*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb2fb724194d5b291af440689057c2d2397ea32e6d85e4e5843da8a39a90cd0f8%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>保险经纪说，车辆受损及自己受伤的车主可先向自己的汽车保险公司申报索赔，再由保险公司向肇事巴士公司的保险公司追讨赔偿 （新华社）</em></p>
-
-在 私人巴士危险驾驶连撞45车的车祸 中，车辆受损的车主可先向自己的汽车 保险公司 申报 索赔 ，再由保险公司向肇事巴士公司的保险公司追讨赔偿。
-
-来自恒越财务咨询公司、拥有27年经验的 保险 经纪傅联城（52岁）接受《联合早报》访问时说，巴士公司可选择为旗下车辆逐辆投保，或统一购买车队保险（fleet insurance），后者一般涵盖公司名下的车辆及获准驾驶的司机。
-
-他说，受影响车主也可直接向肇事巴士所属公司的保险公司提出第三方索赔（third-party claim），但涉及多辆车的复杂事故，处理时间可能较长，维修也可能须待索赔获批准后才能展开。若车主先向自己的保险公司索赔，保险公司之后可通过代位求偿（subrogation），向肇事方追讨赔偿。若事故责任不在受害者，向自己的保险公司索赔一般不会影响保费。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2ae667e07995501aa9b7cb0daab26aa38067e712c0fbab5a30a958ea61bb6f26&q=75"></div><p align="center"><em>私人巴士司机危险驾驶连撞45车。（取自网络）</em></p>
-
-傅联城指出，保险公司可能将这起事故视为多起独立碰撞，逐一评估责任及赔偿，每起事故也可能分别计算自付额（excess）。由于车队保险的自付额可能相当高，巴士公司最终或须自行承担一笔可观的费用。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F120d0adbae28d12f12d7559bcaa2a0a1eb8b632b7848995fdd841f8338d2c045&q=75"></div><p align="center"><em>保险经纪说，司机是否曾向雇主透露健康状况，公司是否知情，以及知情后是否采取适当措施让司机继续驾驶，都会是厘清公司责任的关键事项。（取自网络）</em></p>
-
-他也指出，若司机是在酒精或毒品影响下驾驶，或涉及其他违法行为，相关行为可能不受车队保险保障，具体须视保单条款及事故详情而定。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao-sm%2F7fa5c743ba44bb6193728e0f6bedf57ff148c08da93552224a0a4f10c383a1fa&q=75"></div><p align="center"><em>巴士连环撞酿45车损害 受访驾驶员：无妄之灾</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7fd1741ed29d4ac1cfcc529ada0b6d8b6cecbc83df99cca9802b96cacace0c1f&q=75"></div><p align="center"><em>赏“雪”返家途中遇狂飙巴士 一家三口两秒之差逃过一劫</em></p>
-
-针对肇事司机是否有精神病史、事发时精神状态是否异常等疑问，傅联城说，不能单凭精神病史就断定保险失效，仍须视他的病情性质、严重程度及对驾驶能力的影响。一般车队保险未必要求司机接受体检，但司机必须持有有效驾驶执照。
-
-他认为，若司机曾向雇主透露健康状况，公司是否知情，以及知情后是否采取适当措施，或仍让司机继续驾驶，是厘清公司责任时值得调查的关键事项。严重事故也可能促使保险公司在续保时重新评估风险，调高保费甚至拒绝续保。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5c9674f6e8efd92fbd42f95200eddf003ecd9c8b19bb18dd59c267446a01553c&q=65"></div><p align="center"><em>保险经纪说，受影响车主可先向自己的车险公司申报索赔，再由保险公司向肇事巴士公司的保险公司追讨赔偿。（档案照片）</em></p>
-
-律师指出，司机身亡不代表受害者无法索赔。伤者及车主原则上仍可向自身投保的保险公司，或司机的遗产委托人或巴士公司追讨赔偿，但司机的遗产是否足以支付众多受害者的索偿，仍是未知数。
-
-根据新加坡《车辆（第三者风险及赔偿）法令》，在路上行驶的车辆须购买涵盖第三方死亡及人身伤害的强制保险。新加坡汽车保险业承保商协会可在特定条件下介入无保险或无法查明肇事者的致死伤事故，但不涵盖车辆损毁。受损车主能否获赔，须视乎巴士保单的第三方财物损失保障及赔偿上限。
-
-Intrepid Legal LLC董事戴境恩律师说，若要追究巴士公司的代受责任（vicarious liability），索赔方须证明事故发生在司机履行工作职责的范围内，包括司机事发时是否当班，以及驾驶是否属于其工作职责。
-
-他补充，受害者理论上可起诉多方，由法庭裁定责任分担，但须衡量诉讼成本与最终可追回的赔偿金额。
-
-標籤：民生民声、车祸、保险、索赔、保险公司
+標籤：中国、反腐、中国早点、中共反腐
 
 
 ---
@@ -394,7 +430,7 @@ Intrepid Legal LLC董事戴境恩律师说，若要追究巴士公司的代受�
 
 *2026-12-24 22:24｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe2d7b9591292b48a46c9c7b3d19cb10754e04729625c5b8881f0ed8c757f481e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>台湾海基会秘书长罗文嘉（左二）星期一（12月21日）在日本大阪举行的经贸论坛上致开幕辞。 （台湾海基会官网）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e2d7b9591292b48a46c9c7b3d19cb10754e04729625c5b8881f0ed8c757f481e?w=800&ssl=1&quality=75"></div><p align="center"><em>台湾海基会秘书长罗文嘉（左二）星期一（12月21日）在日本大阪举行的经贸论坛上致开幕辞。 （台湾海基会官网）</em></p>
 
 台湾海峡交流基金会赴日本主办经贸论坛，秘书长罗文嘉在会上致辞时说，海基会将持续主办这样的活动，协助台商布局全球。
 
@@ -416,7 +452,7 @@ Intrepid Legal LLC董事戴境恩律师说，若要追究巴士公司的代受�
 
 *2026-12-24 22:13｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F972c84ad5ea5c6bfed7c99213f128288f485ccbe7d2ee57413b22c52fb5f5618%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>孟加拉总理国防顾问沙姆苏尔（左三）和中国驻孟加拉临时代办刘玉印（右二）等出席星期四（12月24日）在达卡举行的孟加拉从中国采购20架歼-10CE战机协议的签署仪式。 （孟加拉三军公共关系局官方脸书）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/972c84ad5ea5c6bfed7c99213f128288f485ccbe7d2ee57413b22c52fb5f5618?w=800&ssl=1&quality=75"></div><p align="center"><em>孟加拉总理国防顾问沙姆苏尔（左三）和中国驻孟加拉临时代办刘玉印（右二）等出席星期四（12月24日）在达卡举行的孟加拉从中国采购20架歼-10CE战机协议的签署仪式。 （孟加拉三军公共关系局官方脸书）</em></p>
 
 南亚国家孟加拉宣布，向中国采购20架歼-10CE战机，在该国空军现代化进程迈出重要的一步。
 
@@ -428,9 +464,9 @@ Intrepid Legal LLC董事戴境恩律师说，若要追究巴士公司的代受�
 
 孟加拉军方在ISPR脸书发布的新闻稿中写道，这批采用现代技术的战斗机的加入，将提升孟加拉空军的防空能力、空中行动管理能力，以及多军种联合作战能力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F222241c1538e3b59a6d322f2af848258d7c6fef6f9c8e6fbac3387d3ab55ccb5&q=75"></div><p align="center"><em>乌兹别克斯坦成为歼-10CE第二个海外用户</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/222241c1538e3b59a6d322f2af848258d7c6fef6f9c8e6fbac3387d3ab55ccb5?w=800&ssl=1&quality=75"></div><p align="center"><em>乌兹别克斯坦成为歼-10CE第二个海外用户</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc241081de11d70cbf61c6d789f07a4eb2b151866ed74b750251c2ae0af13d9e6&q=75"></div><p align="center"><em>中国首批歼-10CE战机交付巴基斯坦空军</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c241081de11d70cbf61c6d789f07a4eb2b151866ed74b750251c2ae0af13d9e6?w=800&ssl=1&quality=75"></div><p align="center"><em>中国首批歼-10CE战机交付巴基斯坦空军</em></p>
 
 上述协议将在提高现代战斗机管理与维护效率、推进孟加拉空军长期现代化计划的实施，以及捍卫国家领空主权方面，发挥至关重要的作用。协议将进一步巩固孟中两国的友好关系及双边防务合作。
 
@@ -452,7 +488,7 @@ Intrepid Legal LLC董事戴境恩律师说，若要追究巴士公司的代受�
 
 *2026-12-24 21:36｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=800&ssl=1&quality=75"></div>
 
 针对有报道指四川一名中学生在课堂上吃馒头后被罚停课一个月，官方通报，有关处理与规定不符，涉事学校已道歉，该学生也已返校上课。
 
@@ -490,7 +526,7 @@ Intrepid Legal LLC董事戴境恩律师说，若要追究巴士公司的代受�
 
 乌拉圭政府表示，此举旨在便利中国公民入境乌拉圭，促进旅游、文化、经贸和科技交流，进一步加强两国关系。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F947eaa993832bd10d856b23823a783d652e087667fb9525b21ab960189e50952&q=75"></div><p align="center"><em>中国对49国单免政策延长至2028年底</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/947eaa993832bd10d856b23823a783d652e087667fb9525b21ab960189e50952?w=800&ssl=1&quality=75"></div><p align="center"><em>中国对49国单免政策延长至2028年底</em></p>
 
 乌拉圭政府早前已通过对华免签政策的决议。今年6月，乌拉圭外交部长卢贝特金在首都蒙得维的亚一场活动上宣布，乌拉圭将对持普通护照的中国公民实施免签入境政策。
 
@@ -506,7 +542,7 @@ Intrepid Legal LLC董事戴境恩律师说，若要追究巴士公司的代受�
 
 *2026-12-24 20:12｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8623c071caf2f41445faa340ed6ce4a6f8f17ab4a19f6c78c5c03365c4637594%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>一名斯里兰卡女佣在香港工作三年间遭雇主劳役，平均每天工作17个小时，她控告雇主后获胜诉，法院星期一（12月21日）裁定她可获近195万港元（逾32万新元）及利息的赔偿。 （互联网）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8623c071caf2f41445faa340ed6ce4a6f8f17ab4a19f6c78c5c03365c4637594?w=800&ssl=1&quality=75"></div><p align="center"><em>一名斯里兰卡女佣在香港工作三年间遭雇主劳役，平均每天工作17个小时，她控告雇主后获胜诉，法院星期一（12月21日）裁定她可获近195万港元（逾32万新元）及利息的赔偿。 （互联网）</em></p>
 
 （香港综合讯）一名斯里兰卡女佣在香港工作三年间遭雇主劳役，平均每天工作17个小时，她控告雇主后获胜诉，法院裁定她可获近195万港元（逾32万新元）及利息的赔偿。
 
@@ -518,7 +554,7 @@ Intrepid Legal LLC董事戴境恩律师说，若要追究巴士公司的代受�
 
 期间女佣曾反映薪资过低、欠缺休假和工时过长等问题，反遭威胁解雇，她因此不敢投诉。她在2014年因过劳入院，翌年离职后出现严重的精神病，并开始寻求法律援助。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa0c0f64ccbbe369ed6cd87ce85050acb7294161a0b2f559b32c61012fb4a356b&q=75"></div><p align="center"><em>借名非法请女佣 男子判监36周</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a0c0f64ccbbe369ed6cd87ce85050acb7294161a0b2f559b32c61012fb4a356b?w=800&ssl=1&quality=75"></div><p align="center"><em>借名非法请女佣 男子判监36周</em></p>
 
 精神科专家报告认为，被迫劳动是这名女佣病情的主因，判案法官最终接纳意见。
 
@@ -532,7 +568,7 @@ Intrepid Legal LLC董事戴境恩律师说，若要追究巴士公司的代受�
 
 *2026-12-24 19:42｜缪宗翰*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa36cbb56c69bc401699e10de312c0a8ecf4bb7976f17f44ce2f9ce867ada125a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中美两国12月24日相继宣布，将贸易休战再延半年至明年7月10日。图为中国江苏省连云港的集装箱码头。 （法新社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a36cbb56c69bc401699e10de312c0a8ecf4bb7976f17f44ce2f9ce867ada125a?w=800&ssl=1&quality=75"></div><p align="center"><em>中美两国12月24日相继宣布，将贸易休战再延半年至明年7月10日。图为中国江苏省连云港的集装箱码头。 （法新社）</em></p>
 
 美国圣诞节假期前夕，中美两国相继宣布，将贸易休战再延半年至2027年7月10日。不过，美国国会通过收紧对华晶片出口的法案，北京也据报正评估扩大稀土出口管制，为两国经贸关系缓和增添变数。
 
@@ -580,7 +616,7 @@ Intrepid Legal LLC董事戴境恩律师说，若要追究巴士公司的代受�
 
 特稿：找猫找车位就找“12345” 是投诉窗口也是情绪出口 - 《联合早报》是全球华文用户信任的媒体，每天与你分享关于政治、社会、文化等热门议题的言论与观点。深入探讨各种议题，尽在zaobao.com.sg。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F747b27a538d3e70717dcfa39aed94b68c88779d28f5314e77223d937da847888%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>北京市市民热线服务中心办公大厅里，1700名话务员24小时轮班接听市民电话网络诉求，日均接诉量超过7万件。 （孟丹丹摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/747b27a538d3e70717dcfa39aed94b68c88779d28f5314e77223d937da847888?w=800&ssl=1&quality=75"></div><p align="center"><em>北京市市民热线服务中心办公大厅里，1700名话务员24小时轮班接听市民电话网络诉求，日均接诉量超过7万件。 （孟丹丹摄）</em></p>
 
 家里的猫丢了，动物园的大熊猫瘦了，手机接打不了电话，胡同找不到停车位......一些看起来无厘头的诉求，或是多年解决不了的烦心事，北京民众都有地方诉说，那就是拨打“12345”市民热线，向政府寻求帮助。
 
@@ -624,7 +660,7 @@ Intrepid Legal LLC董事戴境恩律师说，若要追究巴士公司的代受�
 
 *2026-12-24 19:17｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F20afd0a418937e2e2c23a0635755f19768d1d54e25f3587532845b66bdf08e24%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>腾讯混元裁员40%? 知情者称，网传消息是谣言。图为腾讯公司标志，摄于2025年2月。 （路透社档案照）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/20afd0a418937e2e2c23a0635755f19768d1d54e25f3587532845b66bdf08e24?w=800&ssl=1&quality=75"></div><p align="center"><em>腾讯混元裁员40%? 知情者称，网传消息是谣言。图为腾讯公司标志，摄于2025年2月。 （路透社档案照）</em></p>
 
 中国社交媒体近期出现科技巨企腾讯旗下核心大模型混元团队启动裁员40%的消息，知情人士透露，相关消息是谣言。
 
@@ -636,9 +672,9 @@ Intrepid Legal LLC董事戴境恩律师说，若要追究巴士公司的代受�
 
 在组织整合的同时，混元也加快产品迭代。今年7月，Hy3正式版上线；Hy4及轻量版Hy4 Flash11月相继发布。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9fe5e4682091d7622ad2f8a0018524efb97b029d751827c704d48036c4f7944f&q=75"></div><p align="center"><em>腾讯否认裁员50% 称为适应AI时代重新调度资源</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9fe5e4682091d7622ad2f8a0018524efb97b029d751827c704d48036c4f7944f?w=800&ssl=1&quality=75"></div><p align="center"><em>腾讯否认裁员50% 称为适应AI时代重新调度资源</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff625ab0ba31405b502d662bf86dcc2aca9b47a659adcb23228133f422ffb8d92&q=75"></div><p align="center"><em>腾讯混元发布新一代大语言模型Hy4</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f625ab0ba31405b502d662bf86dcc2aca9b47a659adcb23228133f422ffb8d92?w=800&ssl=1&quality=75"></div><p align="center"><em>腾讯混元发布新一代大语言模型Hy4</em></p>
 
 在腾讯11月成立28周年之际传出将裁员50%的消息。腾讯公关人员辟谣称，有关说法纯属“误会和谣言”，并强调公司只是为了适应人工智能（AI）时代而重新调度资源。
 
@@ -650,7 +686,7 @@ Intrepid Legal LLC董事戴境恩律师说，若要追究巴士公司的代受�
 
 *2026-12-24 18:22｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc2ef5f2a76dab9b632a8e53d8032b410719557c973b80751c43125e951b16319%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c2ef5f2a76dab9b632a8e53d8032b410719557c973b80751c43125e951b16319?w=800&ssl=1&quality=75"></div>
 
 中国官方通报，青海省人大常委会原副主任鸟成云卸任近四年后被查。 （互联网）
 
@@ -666,29 +702,11 @@ Intrepid Legal LLC董事戴境恩律师说，若要追究巴士公司的代受�
 
 下午察：中共打虎再破纪录 “还有很多人等着处理”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F37ae3d56af6c886aa3a5dce8cf34ed54197f4669ca79380b3b56ea1c4fbae792&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/37ae3d56af6c886aa3a5dce8cf34ed54197f4669ca79380b3b56ea1c4fbae792?w=800&ssl=1&quality=75"></div>
 
 中管干部指的是由中共中央组织部管理的干部，大多数为副部级以上官员。
 
 標籤：中共反腐、中国政坛人事、青海
-
-
----
-### 下午察：京东出手相助，追觅能缓过来吗？
-
-*2026-12-24 18:13｜察客*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F90728f04560c40fab57971790920299ed4ec75b2415e4fcccf972f618a8a4602%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
-
-今年6月25日，一名员工在上海一家追觅门店向顾客演示扫地机器人的用法。 （路透社）
-
-今年2月，中国扫地机器人制造商追觅科技斥资1000万美元（1299万新元），在美国超级碗赛事期间播出一支30秒广告。短短10个月后，这家一度财大气粗的公司，最新的好消息却是获得来自电商巨头京东的纾困注资。
-
-京东星期二（12月22日）发布声明称，将向追觅注资，“帮助这家企业尽可能走出眼下的困境，恢复经营的连续性”。
-
-声明指出，追觅的困境牵涉上万名员工的生计，也影响数千家供应商的回款，其中绝大多数是中小企业。追觅曾获得多地国有资本投资，能否恢复经营，也关系到相关地方政府。
-
-標籤：下午察、中国、京东、家电
 
 
 ---
@@ -870,7 +888,7 @@ ICRC谴责俄军的袭击，要求各方遵守国际人道法。它在乌克兰�
 
 *2026-12-24 19:05｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=800&ssl=1&quality=75"></div>
 
 印度航空公司计划从明年4月起，把从印度金融中心孟买出发的国际航班数量增加一倍以上，以便削减成本，应对邻国巴基斯坦关闭领空带来的冲击。
 
@@ -984,11 +1002,45 @@ ICRC谴责俄军的袭击，要求各方遵守国际人道法。它在乌克兰�
 
 
 ---
+### 新交所ETF数量增三成 11个月交易额逾110亿元
+
+*2026-12-25 05:00｜罗美琪*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/93822819ee6116ff75004832fd72bb4a091708bbd5a5f63116df474900a1c6b8?w=800&ssl=1&quality=75"></div><p align="center"><em>在新加坡交易所挂牌的交易所挂牌基金（ETF）数量在12月达67只。今年前11个月的交易额达111亿5000万元，已经超过2025年73亿元交易额53％。 （档案照片）</em></p>
+
+在 新加坡交易所 挂牌的交易所 挂牌基金 （ETF）的数量12月达67只，今年前11个月的交易额达111亿5000万元，已远超过2025年73亿元交易额。
+
+新交所星期三（12月23日）发布的今年交易所挂牌基金报告显示，在新加坡上市的基金数量，从2025年底的50只增加至目前的67只，涨幅达34％。前11个月的交易量则增长21％，从去年的36亿元增加至44亿元。
+
+ETF的交易额增长快于交易量也就意味着，每单位平均交易值更高。
+
+新ETF上市活动在10月加速，八只符合欧盟可转让证券集合投资计划（UCITS）规范的Xtrackers在10月上市；其他新上市的ETF包括CGS Fullgoal Next 50 Active ETF。
+
+此外，截至12月21日，新交所上市的ETF所管理的资产规模增加4.4％，从180亿增加至187亿。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/353f026186572519d6f3b915b84e975fb0bc68a2a7305e3d8a4c3c286b067ffa?w=800&ssl=1&quality=75"></div><p align="center"><em>奕丰集团新交所推两只中国科技ETF 聚焦半导体与机器人</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6d7cd6cd40612bed79266430980aac6de540b7cb6c30a94eb117308cb6a0feb9?w=800&ssl=1&quality=75"></div><p align="center"><em>新交所探讨扩大ETF产品阵容 或推出单一股票ETF</em></p>
+
+报告指，本地股市三只银行股的信贷需求、净利息收益率、资产质量和资本分配，将影响盈利与股东回报。对于更广泛的市场而言，人工智能相关投资的持续增长、企业盈利能力的增强，以及财富和资本持续流入新加坡，仍然对前景具有重要意义。
+
+新加坡股市ETF的主要风险则是人工智能投资周期令人失望，债券收益率持续高企，融资成本不断上升。
+
+截至2026年12月，新加坡上市的黄金ETF连续31个月取得净流入，自2024年6月以来累计流入资金达31亿元。
+
+报告指，新交所上市ETF的扩张，通过一系列股票、固定收益、房地产投资信托基金和黄金产品，拓宽了投资者进入新加坡和国际市场的渠道，同时提供多元化投资机会。
+
+随着投资组合选择和交易活动不断发展，指数构成、货币敞口、流动性和基金结构方面的差异，仍然是投资者需要考虑的重要因素。
+
+標籤：新加坡交易所、挂牌基金、交易额
+
+
+---
 ### 新加坡石油产品库存持稳在4300万桶
 
 *2026-12-24 22:35｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2a385cf891cf21abf44ecd2c2f11c25c879d95e85fbf58a9f7f323a303171ee4%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>路透社报道，在截至12月23日的一周内，新加坡这个亚洲主要燃料贸易枢纽的岸上石油产品库存总量为4316万桶，而前一周为4364万桶。 （档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2a385cf891cf21abf44ecd2c2f11c25c879d95e85fbf58a9f7f323a303171ee4?w=800&ssl=1&quality=75"></div><p align="center"><em>路透社报道，在截至12月23日的一周内，新加坡这个亚洲主要燃料贸易枢纽的岸上石油产品库存总量为4316万桶，而前一周为4364万桶。 （档案照片）</em></p>
 
 新加坡企业发展局 （Enterprise Singapore）星期四（12月24日）发布的数据显示，新加坡 石油 产品库存本周环比基本持平。
 
@@ -1000,9 +1052,9 @@ ICRC谴责俄军的袭击，要求各方遵守国际人道法。它在乌克兰�
 
 尽管柴油（diesel）和航空燃油（jet fuel）的净出口量有所增加，但中馏分油库存进一步增长，达到956万桶，创下两个多月以来的新高。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F670fd09d1978a2ba871a986140b4907a8390af8bfaae65b74c062a8db89fc773&q=75"></div><p align="center"><em>中东供应回升 分析料2027年油市明显过剩</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/670fd09d1978a2ba871a986140b4907a8390af8bfaae65b74c062a8db89fc773?w=800&ssl=1&quality=75"></div><p align="center"><em>中东供应回升 分析料2027年油市明显过剩</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F252115e5f475d221ce3f32b815a8e9552e46c4b48076e360a53cf2e836e1e88f&q=75"></div><p align="center"><em>悉看大势：炼油石化业暖流回涌 启航向远方还须减碳</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/252115e5f475d221ce3f32b815a8e9552e46c4b48076e360a53cf2e836e1e88f?w=800&ssl=1&quality=75"></div><p align="center"><em>悉看大势：炼油石化业暖流回涌 启航向远方还须减碳</em></p>
 
 柴油和轻柴油（gasoil）的净出口量环比增长近64%，与此同时，进口总量也环比增长了67%。出口量环比增长65%，其中流向印度尼西亚和马来西亚的货量最大。进口主要来自文莱、中国、韩国和俄罗斯。受出口供应增加影响，来自东北亚的进口量有所上升。
 
@@ -1026,7 +1078,7 @@ ICRC谴责俄军的袭击，要求各方遵守国际人道法。它在乌克兰�
 
 在凯利板挂牌、自去年4月1日起停牌的中云集团（SinoCloud，前称信天集团），会在12月30日早上9时正式除牌。同时，由于财务状况恶化，且未获股东或第三方支持，集团无法向股东提供现金退出要约（cash exit offer）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F93822819ee6116ff75004832fd72bb4a091708bbd5a5f63116df474900a1c6b8%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/93822819ee6116ff75004832fd72bb4a091708bbd5a5f63116df474900a1c6b8?w=800&ssl=1&quality=75"></div>
 
 除牌后，中云集团将成为在百慕大注册的非上市公司，不再受凯利板条例约束，股份流动性极为有限。 （档案照片）
 
@@ -1046,7 +1098,7 @@ ICRC谴责俄军的袭击，要求各方遵守国际人道法。它在乌克兰�
 
 *2026-12-24 19:52｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fef6f0cd684805b2ceb715281e73e03a1aa7dba2d21041cfa912cd7f0026928c9%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>银行也提醒客户在选购年终礼品时务必保持警惕。黑客或许正试图利用假期这一时机发动攻击，而人工智能技术的介入则进一步增强了这些攻击的破坏力。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/ef6f0cd684805b2ceb715281e73e03a1aa7dba2d21041cfa912cd7f0026928c9?w=800&ssl=1&quality=75"></div><p align="center"><em>银行也提醒客户在选购年终礼品时务必保持警惕。黑客或许正试图利用假期这一时机发动攻击，而人工智能技术的介入则进一步增强了这些攻击的破坏力。 （路透社档案照片）</em></p>
 
 对于亚太地区许多 银行 的 网络安全 团队而言，这个节日假期恐怕难以轻松度过。
 
@@ -1058,9 +1110,9 @@ ICRC谴责俄军的袭击，要求各方遵守国际人道法。它在乌克兰�
 
 香港监管机构已指示各银行在假期期间保持高度警惕，并确保有充足的人员在岗。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F32633fd7abfb60aadf485e7b2e91c8d066e45cd7d143c11b4fb7a7dfe93a7ad7&q=75"></div><p align="center"><em>大华继显网袭受影响客户增1万人 凯德星应用暂停服务原因未明</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/32633fd7abfb60aadf485e7b2e91c8d066e45cd7d143c11b4fb7a7dfe93a7ad7?w=800&ssl=1&quality=75"></div><p align="center"><em>大华继显网袭受影响客户增1万人 凯德星应用暂停服务原因未明</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4db9f0b54be5fc0b0711920bc7fa153d79ced41d75605cadbe0c6de892655135&q=75"></div><p align="center"><em>凯德星系统遭入侵 部分用户积分被盗用换礼券</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4db9f0b54be5fc0b0711920bc7fa153d79ced41d75605cadbe0c6de892655135?w=800&ssl=1&quality=75"></div><p align="center"><em>凯德星系统遭入侵 部分用户积分被盗用换礼券</em></p>
 
 据知情人士星期四透露，鉴于业务中断和数据泄露的风险上升，印度金融机构正寻求扩大网络保险的覆盖范围，以应对潜在损失。
 
@@ -1249,26 +1301,6 @@ Tmap运营着韩国月活跃用户数最多的导航服务。除了核心业务�
 2008年，政府进一步扩大税务减免安排，将个人为自己与为符合条件的家人填补的减免额分开计算，两者的年度上限分别为7000元，合计最高1万4000元。
 
 標籤：理财锦囊、公积金、税务局、税收、投资理财
-
-
----
-### 【理财万事通】年底想靠添补公积金省税？看清盲点别盲填
-
-*2026-12-24 17:00｜联合早报*
-
-年底现金填补公积金，符合条件者最高可享1万6000元所得税减免，但实际省税额取决于税率及减免额度。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb4d4cdf9f76f2fb65c5b1e90bf95d4ba8e8ccce0d2028ef5f3c76a276026a824%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
-
-主持人温国贤与《联合早报》财经新闻记者萧维旸一起探讨，如何填补公积金才能有效省税、有哪些容易被忽略的细节，以及如何在省税、退休储蓄和资金灵活性之间取得平衡。
-
-年底现金填补公积金，符合条件者最高可享1万6000元，但实际省税额取决于税率及。
-
-这一期的早报播客《理财万事通》，主持人温国贤与《联合早报》财经新闻记者萧维旸一起探讨，如何填补公积金才能有效省税、有哪些容易被忽略的细节，以及如何在省税、退休储蓄和资金灵活性之间取得平衡。
-
-《》播客每期为你提供你最需要知道的理财与财经知识。本期节目由新加坡 96.3好FM DJ温国贤主持，《联合早报》财经专栏记者将在节目上与你分享既专业又易懂的财经知识。
-
-標籤：早报播客、理财万事通、Podcast、理财锦囊、投资理财、公积金、公积金局、所得税
 
 
 ---
