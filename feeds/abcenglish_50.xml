@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-24T18:30:00+00:00</updated>
+  <updated>2026-12-24T19:03:22+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -11,16 +11,63 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
   <entry>
-    <id>https://www.abc.net.au/news/2026-12-25/swimming-gave-me-a-village-perspective/107284652</id>
-    <title>My friendships in the water spilled into everyday life</title>
-    <updated>2026-12-24T18:30:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Connection rarely arrives all at once. It starts with one nervous step into the unknown, and then simply turning up.
+    <id>https://www.abc.net.au/news/2026-12-25/christmas-message-reflects-calls-against-injustice-in-indonesia/107528698</id>
+    <title>Christmas message reflects calls against injustice in Indonesia</title>
+    <updated>2026-12-24T19:03:22+00:00</updated>
+    <author>
+      <name>Natasya Salim</name>
+    </author>
+    <content type="html"><![CDATA[<p>Political and economic tensions have shaped this year's Christmas theme for Christians in Indonesia.
 </p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-25/swimming-gave-me-a-village-perspective/107284652"/>
-    <summary>Connection rarely arrives all at once. It starts with one nervous step into the unknown, and then simply turning up.</summary>
-    <category term="Wellbeing"/>
-    <category term="Friendship"/>
-    <published>2026-12-24T18:30:00+00:00</published>
+    <link href="https://www.abc.net.au/news/2026-12-25/christmas-message-reflects-calls-against-injustice-in-indonesia/107528698"/>
+    <summary>Political and economic tensions have shaped this year's Christmas theme for Christians in Indonesia.</summary>
+    <category term="Christmas"/>
+    <category term="Churches"/>
+    <category term="World Politics"/>
+    <category term="Christianity"/>
+    <published>2026-12-24T19:03:22+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-25/sydney-macanese-community-celebrates-cultural-mix-at-christmas/107532256</id>
+    <title>Christmas special time to keep Macanese culture alive for Sydney diaspora</title>
+    <updated>2026-12-24T19:00:00+00:00</updated>
+    <author>
+      <name>Nandini Dhir</name>
+    </author>
+    <content type="html"><![CDATA[<p>For members of Sydney's Macanese community who grew up in the territory, Christmas is a chance to share the Chinese and Portuguese blend of traditions.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-25/sydney-macanese-community-celebrates-cultural-mix-at-christmas/107532256"/>
+    <summary>For members of Sydney's Macanese community who grew up in the territory, Christmas is a chance to share the Chinese and Portuguese blend of traditions.</summary>
+    <category term="Christmas"/>
+    <category term="Cultural Identity"/>
+    <published>2026-12-24T19:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-25/us-military-starts-training-off-cuba/107532338</id>
+    <title>Experts weigh in on whether US military training off Cuba may lead to an attack</title>
+    <updated>2026-12-24T18:59:20+00:00</updated>
+    <author>
+      <name>Luke Cooper</name>
+    </author>
+    <content type="html"><![CDATA[<p>After months of rising tensions between the Trump administration and Cuba, the US military has been deployed for training exercises off the island's eastern coastline.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-25/us-military-starts-training-off-cuba/107532338"/>
+    <summary>After months of rising tensions between the Trump administration and Cuba, the US military has been deployed for training exercises off the island's eastern coastline.</summary>
+    <category term="World Politics"/>
+    <category term="Unrest, Conflict and War"/>
+    <category term="Territorial Disputes"/>
+    <published>2026-12-24T18:59:20+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-25/russia-ukraine-accuse-each-other-of-ceasefire-breach/107536120</id>
+    <title>Ukraine and Russia accuse each other of breaching holiday ceasefire</title>
+    <updated>2026-12-24T18:55:23+00:00</updated>
+    <content type="html"><![CDATA[<p>Ukraine and Russia have accused each other of breaking a holiday ceasefire just hours after it came into effect.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-25/russia-ukraine-accuse-each-other-of-ceasefire-breach/107536120"/>
+    <summary>Ukraine and Russia have accused each other of breaking a holiday ceasefire just hours after it came into effect.</summary>
+    <category term="War"/>
+    <published>2026-12-24T18:55:23+00:00</published>
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-25/the-long-road-to-rebooting-harry-potter/107527768</id>
@@ -40,17 +87,6 @@
     <published>2026-12-24T18:30:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.abc.net.au/news/2026-12-25/news-quiz-december-25/107534428</id>
-    <title>Friday news quiz: A Royal Christmas, truckloads of prawns and festive fruit</title>
-    <updated>2026-12-24T18:30:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Think you know what happened this week in the news? Test yourself and find out.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-25/news-quiz-december-25/107534428"/>
-    <summary>Think you know what happened this week in the news? Test yourself and find out.</summary>
-    <category term="Arts, Culture and Entertainment"/>
-    <published>2026-12-24T18:30:00+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.abc.net.au/news/2026-12-25/friendships-fathers-sons-caliban-sydney-hobart-journey/107458142</id>
     <title>Friendships, fathers and sons – Caliban's Sydney-Hobart journey</title>
     <updated>2026-12-24T18:30:00+00:00</updated>
@@ -63,6 +99,39 @@
     <summary>Ian Creak has made many friendships through sailing; those connections continue this year on his Hobart-bound boat Caliban, including two father-and-son duos.</summary>
     <category term="Sailing"/>
     <category term="Sport"/>
+    <published>2026-12-24T18:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-25/rural-communities-fear-summer-bushfire-power-outages/107501354</id>
+    <title>Rural communities fear 'flying blind' after mobile failures during fires</title>
+    <updated>2026-12-24T18:30:00+00:00</updated>
+    <author>
+      <name>Jean Bell, Laura Mayers, and Jonathon Kendall</name>
+    </author>
+    <content type="html"><![CDATA[<p>As Victoria's bushfire season kicks off, there are concerns power blackouts could again result in mobile phone outages.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-25/rural-communities-fear-summer-bushfire-power-outages/107501354"/>
+    <summary>As Victoria's bushfire season kicks off, there are concerns power blackouts could again result in mobile phone outages.</summary>
+    <category term="Disaster Preparedness"/>
+    <category term="Mobile and Internet Access"/>
+    <category term="Internet"/>
+    <category term="Bushfires"/>
+    <category term="Regional Communities"/>
+    <published>2026-12-24T18:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-25/victoria-cyanergy-company-collapse-creditors/107530096</id>
+    <title>Collapse of Victorian energy company referred to federal police</title>
+    <updated>2026-12-24T18:30:00+00:00</updated>
+    <author>
+      <name>Elise Kinsella</name>
+    </author>
+    <content type="html"><![CDATA[<p>Cyanergy, which was put into administration in March, has been referred to authorities by its creditors who are owed about $17 million.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-25/victoria-cyanergy-company-collapse-creditors/107530096"/>
+    <summary>Cyanergy, which was put into administration in March, has been referred to authorities by its creditors who are owed about $17 million.</summary>
+    <category term="Energy Industry"/>
+    <category term="Crime"/>
     <published>2026-12-24T18:30:00+00:00</published>
   </entry>
   <entry>
@@ -81,18 +150,15 @@
     <published>2026-12-24T18:30:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.abc.net.au/news/2026-12-25/victoria-cyanergy-company-collapse-creditors/107530096</id>
-    <title>Collapse of Victorian energy company referred to federal police</title>
+    <id>https://www.abc.net.au/news/2026-12-25/swimming-gave-me-a-village-perspective/107284652</id>
+    <title>My friendships in the water spilled into everyday life</title>
     <updated>2026-12-24T18:30:00+00:00</updated>
-    <author>
-      <name>Elise Kinsella</name>
-    </author>
-    <content type="html"><![CDATA[<p>Cyanergy, which was put into administration in March, has been referred to authorities by its creditors who are owed about $17 million.
+    <content type="html"><![CDATA[<p>Connection rarely arrives all at once. It starts with one nervous step into the unknown, and then simply turning up.
 </p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-25/victoria-cyanergy-company-collapse-creditors/107530096"/>
-    <summary>Cyanergy, which was put into administration in March, has been referred to authorities by its creditors who are owed about $17 million.</summary>
-    <category term="Energy Industry"/>
-    <category term="Crime"/>
+    <link href="https://www.abc.net.au/news/2026-12-25/swimming-gave-me-a-village-perspective/107284652"/>
+    <summary>Connection rarely arrives all at once. It starts with one nervous step into the unknown, and then simply turning up.</summary>
+    <category term="Wellbeing"/>
+    <category term="Friendship"/>
     <published>2026-12-24T18:30:00+00:00</published>
   </entry>
   <entry>
@@ -113,21 +179,14 @@
     <published>2026-12-24T18:30:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.abc.net.au/news/2026-12-25/rural-communities-fear-summer-bushfire-power-outages/107501354</id>
-    <title>Rural communities fear 'flying blind' after mobile failures during fires</title>
+    <id>https://www.abc.net.au/news/2026-12-25/news-quiz-december-25/107534428</id>
+    <title>Friday news quiz: A Royal Christmas, truckloads of prawns and festive fruit</title>
     <updated>2026-12-24T18:30:00+00:00</updated>
-    <author>
-      <name>Jean Bell, Laura Mayers, and Jonathon Kendall</name>
-    </author>
-    <content type="html"><![CDATA[<p>As Victoria's bushfire season kicks off, there are concerns power blackouts could again result in mobile phone outages.
+    <content type="html"><![CDATA[<p>Think you know what happened this week in the news? Test yourself and find out.
 </p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-25/rural-communities-fear-summer-bushfire-power-outages/107501354"/>
-    <summary>As Victoria's bushfire season kicks off, there are concerns power blackouts could again result in mobile phone outages.</summary>
-    <category term="Disaster Preparedness"/>
-    <category term="Mobile and Internet Access"/>
-    <category term="Internet"/>
-    <category term="Bushfires"/>
-    <category term="Regional Communities"/>
+    <link href="https://www.abc.net.au/news/2026-12-25/news-quiz-december-25/107534428"/>
+    <summary>Think you know what happened this week in the news? Test yourself and find out.</summary>
+    <category term="Arts, Culture and Entertainment"/>
     <published>2026-12-24T18:30:00+00:00</published>
   </entry>
   <entry>
@@ -317,63 +376,5 @@
     <summary>Rescuers have located the bodies of three children and a missing boat, with two adults still unaccounted-for, in a search near Bicheno off Tasmania's east coast.</summary>
     <category term="Marine Incidents"/>
     <published>2026-12-24T05:31:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/pm-and-opposition-leader-wish-australians-merry-christmas/107534934</id>
-    <title>PM and Opposition leader wish Australians a Merry Christmas</title>
-    <updated>2026-12-24T05:11:16+00:00</updated>
-    <author>
-      <name>Sara Tomevska</name>
-    </author>
-    <content type="html"><![CDATA[<p>Prime Minister Anthony Albanese and Opposition Leader Angus Taylor have wished the nation a Merry Christmas.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/pm-and-opposition-leader-wish-australians-merry-christmas/107534934"/>
-    <summary>Prime Minister Anthony Albanese and Opposition Leader Angus Taylor have wished the nation a Merry Christmas.</summary>
-    <category term="Government and Politics"/>
-    <published>2026-12-24T05:11:16+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/lebron-james-nike-deal-pulls-out-futures-basketball-league/107535430</id>
-    <title>LeBron says nothing is changing in Nike relationship after Durant split</title>
-    <updated>2026-12-24T04:47:36+00:00</updated>
-    <content type="html"><![CDATA[<p>LeBron James says he will retain his lifetime deal with Nike just days after Kevin Durant was axed by the company for investing in a youth basketball league.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/lebron-james-nike-deal-pulls-out-futures-basketball-league/107535430"/>
-    <summary>LeBron James says he will retain his lifetime deal with Nike just days after Kevin Durant was axed by the company for investing in a youth basketball league.</summary>
-    <category term="Basketball"/>
-    <category term="Sport"/>
-    <published>2026-12-24T04:47:36+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/summer-covid-uptick-new-variant-warnings/107535336</id>
-    <title>New COVID variant 'a little more transmissable'</title>
-    <updated>2026-12-24T04:41:27+00:00</updated>
-    <author>
-      <name>Kathleen Calderwood</name>
-    </author>
-    <content type="html"><![CDATA[<p>The latest data shows a 51.3 per cent uptick in COVID cases from October to November, but health authorities say there is no need to be alarmed.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/summer-covid-uptick-new-variant-warnings/107535336"/>
-    <summary>The latest data shows a 51.3 per cent uptick in COVID cases from October to November, but health authorities say there is no need to be alarmed.</summary>
-    <category term="COVID-19"/>
-    <category term="Infectious Diseases"/>
-    <category term="Health"/>
-    <published>2026-12-24T04:41:27+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/riverland-taxi-driver-microslept-months-before-fatal-2023-crash-/107532536</id>
-    <title>Taxi driver fell asleep at the wheel months before fatal crash, inquest hears</title>
-    <updated>2026-12-24T04:34:47+00:00</updated>
-    <author>
-      <name>Amelia Walters</name>
-    </author>
-    <content type="html"><![CDATA[<p>A taxi driver in a Riverland crash that killed him and a passenger fell asleep with passengers in the vehicle three months before the deadly incident, an inquest has heard.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/riverland-taxi-driver-microslept-months-before-fatal-2023-crash-/107532536"/>
-    <summary>A taxi driver in a Riverland crash that killed him and a passenger fell asleep with passengers in the vehicle three months before the deadly incident, an inquest has heard.</summary>
-    <category term="Courts"/>
-    <category term="Road Accidents and Incidents"/>
-    <category term="Road Transport Industry"/>
-    <published>2026-12-24T04:34:47+00:00</published>
   </entry>
 </feed>

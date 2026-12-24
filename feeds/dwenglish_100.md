@@ -1,3 +1,13 @@
+### Ukraine: Zelenskyy, Putin say Christmas ceasefire is holding
+
+*2026-12-24 18:59*
+
+Russia's Vladimir Putin said both sides were observing the truce, while Ukraine's Volodymyr Zelenskyy spoke of "calm" on the front line. Two other ceasefires will coincide with the New Year and Orthodox Christmas.
+
+標籤：News
+
+
+---
 ### Why the AfD wants to unravel the COVID debate again
 
 *2026-12-24 16:05*
@@ -73,16 +83,6 @@ A teenager was arrested after "trainsurfing" on a high-speed ICE train between t
 *2026-12-24 10:38*
 
 Kabul said it carried out overnight strikes on a Pakistani intelligence site following deadly Pakistani airstrikes, renewing tensions between the neighbors.
-
-標籤：News
-
-
----
-### Ukraine war: Kyiv and European allies call for extending two-day truce
-
-*2026-12-24 09:50*
-
-Ukraine and European allies have called on Russia to prolong the two-day truce that took effect on Wednesday. Two more ceasefires are to coincide with the new year and Orthodox Christmas celebrations.
 
 標籤：News
 

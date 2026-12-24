@@ -134,11 +134,11 @@ Zoe Sugg suddenly stopped posting in 2025 and acknowledged her millions of fans 
 
 
 ---
-### 'Isolating' but 'hopeful': Making the most of Christmas without a job
+### Smithfield Market holds Christmas Eve meat auction
 
-*2026-12-24 07:51*
+*2026-12-24 15:56*
 
-Christmas comes with new challenges and opportunities for young people not in employment or education.
+The traditional meat auction draws hundreds of people every year hoping to bag a bargain cut.
 
 
 ---
@@ -158,35 +158,11 @@ The Church is facing accusations that the appointment system is gridlocked by po
 
 
 ---
-### Belgium's king uses Christmas message to call for end to political crisis
+### Sharon Osbourne donation feeds hundreds at Christmas meal
 
-*2026-12-24 16:58*
+*2026-12-24 17:40*
 
-King Philippe accuses "partisan interests" of prevailing over "the common good" in his speech following the resignation of the prime minister.
-
-
----
-### Smithfield Market holds Christmas Eve meat auction
-
-*2026-12-24 15:56*
-
-The traditional meat auction draws hundreds of people every year hoping to bag a bargain cut.
-
-
----
-### Man arrested after teenager found fatally stabbed at car accident scene
-
-*2026-12-24 16:28*
-
-Police and the London Ambulance Service were called to reports of a car accident in Greenwich on Tuesday.
-
-
----
-### Scammers target mum of six-year-old with childhood dementia by fundraising in her name
-
-*2026-12-24 09:11*
-
-Tate McDaid has Sanfilippo syndrome, and his story appeared online in an unauthorised fundraiser.
+More than 300 people have been served a free Christmas eve meal at Birmingham's New Street Station.
 
 
 ---
@@ -198,11 +174,35 @@ Exceptionally mild weather could see temperature records broken in parts of the 
 
 
 ---
-### Sale of Meta smart glasses banned in Netherlands
+### Canadian banks seek to ease cash shortage concerns after cyber-attack warning
 
-*2026-12-24 16:40*
+*2026-12-24 19:16*
 
-Meta said it would appeal, saying the decision was based on "an incorrect assessment" of its products and privacy protections.
+Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.
+
+
+---
+### Musicians' emotional tribute to Glen Hansard at Christmas Eve busk
+
+*2026-12-24 18:44*
+
+The Irish singer and actor, who died in a crash in July, organised a charity fundraiser every year.
+
+
+---
+### Belgium's king uses Christmas message to call for end to political crisis
+
+*2026-12-24 16:58*
+
+King Philippe accuses "partisan interests" of prevailing over "the common good" in his speech following the resignation of the prime minister.
+
+
+---
+### Man arrested after teenager found fatally stabbed at car accident scene
+
+*2026-12-24 16:28*
+
+Police and the London Ambulance Service were called to reports of a car accident in Greenwich on Tuesday.
 
 
 ---
@@ -246,14 +246,6 @@ Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth 
 
 
 ---
-### Is Barrett the biggest signing in Prem history?
-
-*2026-12-24 15:50*
-
-BBC Sport analyses Beauden Barrett's move to Bristol - and you can have your say on the biggest signings down the years.
-
-
----
 ### Barry to remain with England as Ipswich move off
 
 *2026-12-24 12:59*
@@ -270,11 +262,19 @@ Asa Tribe misses England training on Thursday and is a doubt to play in the seco
 
 
 ---
-### Sutton's predictions v Everything Everything drummer Michael Spearman
+### Arsenal back in for Vinicius Jr - Friday's gossip
 
-*2026-12-24 13:56*
+*2026-12-24 18:59*
 
-BBC Sport football expert Chris Sutton takes on Everything Everything drummer Michael Spearman, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.
+Arsenal targeting January move for Vinicius Jr after failed summer deal, Roma interested in Chelsea's Jamie Gittens, Manchester United hoping to wrap up deal for Louis Page, plus more.
+
+
+---
+### Draper won't make injury comeback in Australia
+
+*2026-12-24 18:41*
+
+Jack Draper decides against making a January comeback from injury at Australian Open.
 
 
 ---

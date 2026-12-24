@@ -106,11 +106,13 @@ Next 平安夜｜入夜港九封路 警察食環「聯合行動」掃蕩小販 N
 ---
 ### 資料外洩｜IKEA 物流供應商系統被入侵　逾 1.6 萬名顧客受影響
 
-*2026-12-24 13:42｜更新：2026-12-24 13:53｜集誌社記者*
+*2026-12-24 13:42*
 
 香港人個人資料外洩「無止境」，平安夜再添一宗，今次是家品零售企業 IKEA。 香港 IKEA 今（24日） 在網站發「重要通知」 ，提醒顧客小心冒充 IKEA 職員的來電及訊息，指公司物流服務供應商系統遭入侵，事件影響逾 1.6 萬名在 11 月底至 12 月中下單並安排送貨顧問，外洩資料或涉及顧客姓名、電話、地址、訂單編號等。
 
-香港 IKEA 今在網站發重要通知，指物流供應商系統被入侵，逾 1.6 萬名顧客資料或外洩。（網站截圖）
+_香港 IKEA 今在網站發重要通知，指物流供應商系統被入侵，逾 1.6 萬名顧客資料或外洩。（網站截圖）_
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/ikea-1024x608.jpeg"></div>
 
 香港 IKEA 指近日收到顧客反映，有人在可疑來電或訊息中提及顧客訂單資料，調查後發現香港 IKEA 系統沒被入侵證據；但在 12 月 15 日確認，第三方物流服務供應商的送貨及車隊管理系統遭未經授權存取，涉及資料或包括顧客姓名、電話號碼、送貨地址、訂單編號及購買產品資料，但不涉及銀行帳戶或信用卡資料。
 
@@ -122,7 +124,31 @@ Next 平安夜｜入夜港九封路 警察食環「聯合行動」掃蕩小販 N
 
 陳兩儀又指，涉事機構未有聯絡提供協助；翻查資料，他曾在網上透露該傢俬店為 IKEA。
 
-標籤：IKEA、資料外洩
+
+---
+### 圖輯｜燈光夢裡人
+
+*2026-12-24 13:12*
+
+燈裏面有人，在中區古蹟大館，有多項具節日氣氛的活動，其中《燈光夢裡人》，約 30 分鐘的演出，表演者踏上高蹺，燈光閃閃，為觀眾帶來結合高蹺、雜耍、街頭劇場的演出。
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_TaiKwun-1-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_TaiKwun-3-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_TaiKwun-4-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_TaiKwun-5-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_TaiKwun-6-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_TaiKwun-7-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_TaiKwun-8-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_TaiKwun-9-1024x683.jpeg"></div>
+
+<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_TaiKwun-10-1024x683.jpeg"></div>
 
 
 ---

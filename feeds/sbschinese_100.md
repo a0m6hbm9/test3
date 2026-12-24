@@ -64,7 +64,7 @@ Published 24 December 2026 2:16 pm
 
 Published 24 December 2026 1:05 pm
 
-Updated 15 hrs ago, 2:50 pm
+Updated 16 hrs ago, 2:50 pm
 
 澳洲聯邦警察 (AFP) 主導的澳洲反剝削兒童中心 (ACCCE) 推出「聖誕科技檢查」指引，提醒家長及照顧者檢查孩子的新舊電子產品，尤其要留意家長監護、私隱及網上通訊功能。
 
@@ -144,7 +144,7 @@ Updated 15 hrs ago, 2:55 pm
 
 Published 23 December 2026 4:13 pm
 
-Updated 1 day ago, 6:03 pm
+Updated 2 days ago, 6:03 pm
 
 針對去年雪梨邦迪海灘恐擊事件展開調查的皇家委員會，經過一年調查後，12 月 18 日最終報告，提出 74 項建議。
 

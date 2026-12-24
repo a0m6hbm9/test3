@@ -2,7 +2,7 @@
 
 *2026-12-25*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261224232017_90.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261224232017_90.jpg&q=75"></div>
 
 【本報訊】馬祖小三通南竿福澳－琅岐航線因新航商營運準備尚未完成，目前暫無法提供固定航班。交通部航港局已督促取得航權的鴻宇海運公司儘速完成陸方營運許可申請，以116年1月恢復固定航班為目標；若後續準備仍有困難，將依權責研議適當處理方式。連江縣政府現已協調南北海運公司自115年12月9日至31日執行不定期航班，維持基本交通服務。 小三通航線航權之審查及核定，係屬交通部航港局權責。琅岐航線115年12月1日至116年11月30日航權，經航港局核定由鴻宇海運公司取得經營權。不過，鴻宇海運因相關營運準備作業尚未完成，目前仍未取得陸方營運許可，因此向航港局申請自115年12月1日至31日暫停營運。 考量小三通琅岐航線對鄉親往返交通及地方交流之重要性，為降低航線暫停營運所造成之影響，縣府積極協調相關航商，並委託南北海運公司自115年12月9日至12月31日執行不定期航班，以維持基本交通服務，確保鄉親及旅客往返需求。 交通部航港局已督促鴻宇海運公司儘速完成相關營運許可申請，並以116年1月起恢復琅岐航線固定航班為目標；倘後續營運準備仍有困難，由航港局依權責研議適當處理方式，以利航線後續營運順利銜接。 縣府表示，將持續與航港局溝通協調，適時反映地方實際交通需求，並配合中央主管機關相關作業，共同尋求妥適解決方案，期使琅岐航線儘速恢復穩定營運，維護鄉親基本交通權益。
 
@@ -14,7 +14,7 @@
 
 *2026-12-25*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261224232140_53.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261224232140_53.jpg&q=75"></div>
 
 第9屆連江縣長、第13屆南竿鄉長、村長就職典禮25日上午9時在介壽國中小禮堂舉行，歡迎鄉親進場觀禮。（圖／文：馮紹夫）
 
@@ -38,7 +38,7 @@
 
 *2026-12-25*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261224232433_15.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261224232433_15.jpg&q=75"></div>
 
 交旅局完成福澳復國路、清水村入口警示標誌及路面引導標線，提醒鄉親注意行車動線，避免交通事故。（圖：交旅局）
 
@@ -52,7 +52,7 @@
 
 *2026-12-25*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261224232617_41.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261224232617_41.jpg&q=75"></div>
 
 【本報訊】寒流今天（25日）南下，馬祖氣溫隨之急速下滑，26、27日寒流威力持續發揮，將是入冬以來最寒冷的週末。受到強勁東北季風影響，體感溫度更可能降至零下1度，天氣非常寒冷，連江縣衛生局呼籲鄉親要做好保暖。 上一波冷氣團南下，馬祖在12月21日清晨曾出現6.7度低溫，寫下入冬以來低溫紀錄。這次寒流強度更強，預估26、27日氣溫將進一步探低，最低可能降至6度以下，將再度挑戰入冬低溫紀錄。 根據連江縣一週天氣預報，今天白天馬祖氣溫約10至14度，晚間降至8至10度，體感溫度最低可能降至0度。26日寒流持續發威，白天氣溫僅7至9度，晚間進一步降至6至7度；27日白天最低更只有6度，夜間約9度，兩天體感低溫都將降至零下1度。 除了低溫，強勁東北風也將加劇寒冷感受。氣象署預報，25日至27日台灣附近海面平均風力達7至8級，陣風9至10級，其中25日白天起台灣海峽北部平均風力將增強至8至9級，最大陣風11級，各海面浪高約3至6公尺。馬祖海域風浪也將明顯增強，船隻注意。 這波寒流預計28日逐漸減弱，馬祖白天氣溫回升至9至11度，晚間約11度，體感溫度仍只有4至7度。29日氣溫進一步回升，白天約11至14度，晚間13至14度，體感溫度約6至10度；30日水氣增加，天氣轉為有雨，氣溫則維持在12至14度。 不過，短暫回暖後，31日又有另一波冷空氣南下，元旦至1月2日持續影響，北部、東北部及東部天氣轉冷，後續冷空氣強度仍有不確定性，須持續留意最新預報。
 
@@ -64,9 +64,9 @@
 
 *2026-12-24*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261223232106_39.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261223232106_39.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261223232106_70.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261223232106_70.jpg&q=75"></div>
 
 泰山企業擔任馬祖酒廠總代理推廣馬祖酒品，3年代理結束，王忠銘縣長致贈奔馬琉璃紀念合作情誼。（圖：縣府）
 
@@ -80,7 +80,7 @@
 
 *2026-12-24*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261223232232_44.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261223232232_44.jpg&q=75"></div>
 
 【本報訊】連江縣環境資源局表示，受東北季風或大陸冷氣團南下影響，12月25日至12月27日期間，馬祖地區可能受境外污染物影響，空氣品質有轉差趨勢，恐達對敏感族群不良的橘色等級（AQI 大於 100）。請鄉親留意天氣與空品變化，外出做好防範。 環資局表示，東北季風或大陸冷氣團增強時，大陸沿海地區的細懸浮微粒與污染物容易隨氣流南下，影響馬祖空氣品質。該局將持續監測空品變化，並隨時發布最新資訊。提醒民眾，空品達橘色等級時，抵抗力較弱的老人、小孩及心血管疾病患者應儘量減少外出。如需外出，請配戴口罩，減少在通風不佳場所停留。 目前正值流感高峰期，除降低空氣污染影響外，也請加強呼吸防護與保暖，並避免前往人潮聚集處，以降低染疫風險。如出現咳嗽、胸悶、呼吸困難等不適，請儘速就醫。 環資局指出，請民眾隨時留意環境部「環境即時通-綠生活地圖」APP 及該局公告之空品資訊，掌握所在地的最新空品變化。該APP 提供空氣品質指標（AQI）、細懸浮微粒（PM2.5）數據、臭氧超標預警，以及「空氣品質指標12小時逐時預測服務」，可協助民眾預先規劃最適的戶外活動時段。「環境即時通-綠生活地圖」可由 Google Play 或 App Store 搜尋下載。
 
@@ -92,7 +92,7 @@
 
 *2026-12-24*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261223232351_31.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261223232351_31.jpg&q=75"></div>
 
 【本報訊】明年228和平紀念日有3天連假，民航局公布離島管制航線疏運規劃，馬祖航線將提供84架次、5790個座位，並自12月28日上午9時起開放訂位。疏運期間為明年2月26日至3月2日，共5天，提醒有返鄉或旅遊需求的鄉親及早訂位，妥善安排往返行程。 明年228連假自2月27日（六）至3月1日（一），民航局將澎湖、金門及馬祖列為疏運重點，3條離島管制航線合計提供1038架次、7萬9638個座位。其中，澎湖航線490架次、3萬3304個座位；金門航線464架次、4萬544個座位；馬祖航線84架次、5790個座位。民航局表示，將持續掌握訂位情形，並視旅運需求適時增班。 民航局提醒，尖峰時段機票將加註「限當日當班次」、「逾期作廢」使用限制，臺灣往離島方向為2月26日至28日，離島返臺方向則為2月28日至3月2日，並實施退票費用分級制。 退票費用依航班起飛時間分為3個級距，起飛前7日以上最高收取票面價10%；起飛前1日至6日最高收取20%；航班起飛當日、起飛前最高收取30%。旅客如因故無法搭乘原訂班次，務必於起飛前通知航空公司取消訂位，並向原開票處依機票規定辦理退票，以免影響自身權益。 由於馬祖航線容易受到東北季風及天候因素影響，航班可能臨時異動，提醒鄉親訂妥機位後，仍應隨時留意航空公司航班資訊及最新氣象狀況，預留行程彈性。搭機當日也請提早前往機場辦理報到，並攜帶有效身分證件，以利順利搭機。
 
@@ -104,7 +104,7 @@
 
 *2026-12-24*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261223232702_12.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261223232702_12.jpg&q=75"></div>
 
 衛生局11月市售食品抽驗27件全數合格，並提醒民眾年節採購注意食品安全。（圖：衛生局）
 
@@ -118,9 +118,9 @@
 
 *2026-12-23*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261222232748_58.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261222232748_58.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261222232658_83.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261222232658_83.jpg&q=75"></div>
 
 連江縣政府榮獲115年災防金鐸獎卓越執行團隊，縣長王忠銘前往行政院接受表揚。（圖：縣府）
 
@@ -134,9 +134,9 @@
 
 *2026-12-23*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261222232925_14.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261222232925_14.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261222232926_59.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261222232926_59.jpg&q=75"></div>
 
 國發會主委葉俊顯22日訪視馬祖酒廠二廠工程統包案，並提出結合科技應用與產業轉型方向。（圖：馬祖酒廠）
 
@@ -150,7 +150,7 @@
 
 *2026-12-23｜鄭綿綿*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261222233027_16.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261222233027_16.jpg&q=75"></div>
 
 連江縣政府昨日召開115年第31次主管週報，由縣長王忠銘主持。（圖／文：鄭綿綿）
 
@@ -164,7 +164,7 @@
 
 *2026-12-23｜鄭綿綿*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261222233200_48.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261222233200_48.jpg&q=75"></div>
 
 連江縣政府昨日表揚115年第2次創意提案獲獎同仁與單位。（圖／文：鄭綿綿）
 
@@ -178,9 +178,9 @@
 
 *2026-12-22｜馮紹夫*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261221233159_93.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261221233159_93.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261221233159_84.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261221233159_84.jpg&q=75"></div>
 
 國發會主委葉俊顯訪馬考察，王忠銘盼持續支持離島建設與產業發展。（圖／文：馮紹夫）
 
@@ -194,7 +194,7 @@
 
 *2026-12-22｜馮紹夫*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261221233301_83.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261221233301_83.jpg&q=75"></div>
 
 馮印樂相隔12年再度當選東引鄉長，王忠銘頒發當選證書。（圖／文：馮紹夫）
 
@@ -208,7 +208,7 @@
 
 *2026-12-22*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261221233424_66.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261221233424_66.jpg&q=75"></div>
 
 針對12月19日東莒猛澳漁港浮動平台及基樁等設施，疑遭港區工程施工廠商所操作之拖航無動力工作平台船碰撞受損，並波及周邊漁船一案，連江縣政府說明如下： 本府獲報後高度重視港區設施與漁民作業安全，已於第一時間正式函文港務及相關主管單位，調閱12月19日當日船舶進出港紀錄、AIS航行軌跡資料及港區監視影像等佐證資料，以全面釐清事故發生經過與責任歸屬。 同時，本府亦已正式發文督促該工程主辦機關及肇事施工廠商，務必負起公有財產損害之修復責任，儘速完成浮動平台及基樁修繕作業，恢復原有設施功能。若廠商未依限妥善修復，本府將依《民法》第213條及《連江縣縣有財產管理自治條例》第63條規定，依法逕行求償，絕不寬貸。 後續本府將持續追蹤修復進度，並要求施工單位加強海象評估與港區內作業安全管制，確保漁民上下船及船隻停泊之權益與安全獲得保障。
 
@@ -220,7 +220,7 @@
 
 *2026-12-22｜馮紹夫*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261221233543_39.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261221233543_39.jpg&q=75"></div>
 
 馬祖跨年晚會提供北竿雙向接駁船，12月30日下午5時截止登記。（圖：交旅局）
 
@@ -234,7 +234,7 @@
 
 *2026-12-21｜馮紹夫*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261220232417_11.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261220232417_11.jpg&q=75"></div>
 
 【記者馮紹夫報導】連江縣《廢棄車輛清理自治條例》今年7月1日正式實施，擴大廢棄車輛認定及清理範圍，讓過去受限於法規、難以處理的廢棄車輛有了明確法源依據。根據環境資源局統計，自治條例上路至11月底，已有23輛廢棄車輛透過新法新增的處理機制完成移置，顯示新法已逐步發揮成效。 過去地區廢棄車輛清理主要依循既有法規，處理範圍較受限制，對於停放在公園、空地、港區、產業道路及其他公共空間的廢棄車輛，經常因缺乏明確法源而難以處理。此次透過制定自治條例，將公共區域認定範圍擴大，並納入具有公共使用性質的私設道路及其他公私有土地，讓廢棄車輛清理作業更具彈性，也能處理過去難以介入的案件。 根據環資局統計，今年1月至11月全縣共查報267輛廢棄汽、機車輛，完成移置142輛。其中，自治條例7月實施後至11月底，共查報161輛，完成移置77輛，另有84輛尚未完成移置；其中23輛為新法實施後新增可處理的案件，並已完成移置，約占7月至11月移置總數3成。 環資局指出，新法除擴大廢棄車輛適用範圍，也明定車輛經通知限期清理後，即使車主僅將車輛移離原停放位置，但仍占用道路或公共區域，仍視為未完成清理，避免車主藉由短距離移車規避查處。此外，公寓大廈共有部分及私有土地如有廢棄車輛，管理組織或土地所有人自行清理有困難，也可向縣府申請協助。 環資局表示，後續將持續加強廢棄車輛巡查、查報及移置作業，並與警察機關、各鄉公所及相關土地管理單位合作，加速處理長期占用公共空間的廢棄車輛。也呼籲民眾勿任意棄置車輛，應依規定辦理報廢及回收，共同維護馬祖環境整潔與公共空間品質。
 
@@ -246,7 +246,7 @@
 
 *2026-12-21*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261220232630_50.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261220232630_50.jpg&q=75"></div>
 
 【本報訊】毒品從台灣流入馬祖，警方循線查獲4名涉案男子，查出有人利用航空、郵寄及海運等方式運送毒品，再於地區販售牟利。全案經法院審理，4人均遭判刑，其中潘姓男子應執行有期徒刑10年。 判決指出，潘姓男子於114年10月1日攜帶海洛因2錢及安非他命1兩，搭機從台北松山機場抵達南竿，並在地區將毒品販售給姜姓男子，另多次透過郵寄及面交方式，在桃園、台中等地進行毒品交易。童姓男子則涉嫌共同販毒，4次透過郵寄方式，將毒品從台灣寄送給姜姓男子，完成毒品交易。鄭姓男子從台灣攜帶總毛重約48.84公克的第二級毒品甲基安非他命入境馬祖，藏放於南竿介壽村住處，伺機販售。葉姓男子則透過新臺馬輪，將8公克甲基安非他命從台灣運送至南竿福澳港區，再交付給陳姓及鄭姓男子。 警方因姜姓男子於另案偵查時供出毒品來源，進一步循線追查，於115年3月30日持法院核發的搜索票，分別前往潘、童、鄭、葉姓男子住處及相關處所執行搜索，查扣相關毒品及證物，進而查獲整起案件。全案由海巡署偵防分署連江查緝隊、桃園市政府警察局平鎮分局及連江縣警察局移送連江地檢署偵辦，經檢察官偵查後提起公訴。 法院審理後，潘姓男子因販賣第一級毒品，判處有期徒刑8年；另2次販賣第二級毒品，各判處有期徒刑5年2月，合併應執行有期徒刑10年，並沒收扣案物及犯罪所得9萬6000元。童姓男子因共同販賣第二級毒品共4罪，各判處有期徒刑3年。 鄭姓男子因意圖販賣而持有第二級毒品，判處有期徒刑2年8月；另涉及2起轉讓禁藥案件，各判處有期徒刑6月，這2罪合併應執行8個月，相關扣案物依法沒收或沒收銷燬。葉姓男子則因運輸第二級毒品，判處有期徒刑2年10月，並沒收扣案物及犯罪所得3000元。
 
@@ -258,7 +258,7 @@
 
 *2026-12-21*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261220232757_93.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261220232757_93.jpg&q=75"></div>
 
 環資局機車定檢抽獎12月23日登場，多項好禮等民眾帶回家（圖：環資局）
 
@@ -272,9 +272,9 @@
 
 *2026-12-21｜鄭綿綿*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261220232955_82.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261220232955_82.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261220232956_41.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261220232956_41.jpg&q=75"></div>
 
 實踐全齡共融、落實運動平權，連江縣特教資源中心日前受邀赴臺發表「適應運動」成果，展現馬祖特色。（圖：連江縣政府特教資源中心）
 
@@ -288,7 +288,7 @@
 
 *2026-12-21*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261220233600_68.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261220233600_68.jpg&q=75"></div>
 
 連江縣12月22日辦理環境景觀治理講座。（圖：圖亞圖創意整合公司）
 
@@ -302,7 +302,7 @@
 
 *2026-12-20*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261219232938_31.JPG?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261219232938_31.JPG&q=75"></div>
 
 張永江議長捐贈100萬元作為東引白馬尊王廟修繕經費，希望為家鄉信仰中心盡一份心力，也感謝東引鄉親多年來的厚愛與支持。（圖／文：陳其敏）
 
@@ -316,9 +316,9 @@
 
 *2026-12-20*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261219233053_62.JPG?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261219233053_62.JPG&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261219233054_36.JPG?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261219233054_36.JPG&q=75"></div>
 
 連江縣長王忠銘偕同議長張永江致送當選證書給東引鄉新當選的地方民代及村長，分享當選喜悅。（圖／文：陳其敏）
 
@@ -332,7 +332,7 @@
 
 *2026-12-20*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261219233157_76.JPG?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261219233157_76.JPG&q=75"></div>
 
 縣長王忠銘連任成功，19日到東引鄉展開謝票行程，親自向鄉親致謝，感謝大家的支持與信任。（圖／文：陳其敏）
 

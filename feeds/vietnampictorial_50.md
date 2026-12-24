@@ -16,9 +16,9 @@
 
 在首都河内，五彩缤纷的节日装饰为城市增添了清新气息，营造出仿佛置身欧洲冬日的浪漫氛围。行马街比以往任何时候都更加熙攘热闹，沿街商铺摆满色彩缤纷的圣诞彩球、金葱彩带、圣诞花环、圣诞帽及雪人模型，满足市民购买圣诞装饰品、装点家居的需求。河内大教堂与咸龙教堂这两处著名宗教场所吸引了众多游客前来参观。白天，圣诞树和各种节日装饰景观格外引人注目；夜幕降临后，灯光交相辉映，更凸显出教堂建筑古朴典雅、温馨而璀璨的独特魅力。
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/23/1623-14-8-57.jpg?w=800&ssl=1&quality=60"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F23%2F1623-14-8-57.jpg&q=50"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/23/223-14-7-31.jpg?w=800&ssl=1&quality=30"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F23%2F223-14-7-31.jpg&q=35"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F23%2F1123-14-8-28.jpg&q=75"></div>
 
@@ -30,27 +30,27 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F23%2F923-14-11-57.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/23/2423-14-12-35.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F23%2F2423-14-12-35.jpg&q=70"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/23/1823-14-10-42.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F23%2F1823-14-10-42.jpg&q=75"></div>
 
 与此同时，尽管没有飘雪，也没有凛冽的寒意，胡志明市依然凭借凉爽宜人的天气以及开放、热情的城市氛围散发着独特魅力。今年圣诞季的焦点依然是西贡圣母大教堂。尽管正处于修缮阶段，现代灯光艺术仍将其装点成一座极具创意的“光影城堡”。继2024年使用约500公里LED灯串、2025年使用近1000公里暖黄色灯串之后，2026年圣诞季使用总长约100万米的灯串，并改以蓝色为主色调，搭配多种绚丽色彩，营造出璀璨夺目的视觉效果。
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/23/04-khong-khi-giang-sinh-tphcm23-14-14-3.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F23%2F04-khong-khi-giang-sinh-tphcm23-14-14-3.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/23/07-khong-khi-giang-sinh-tphcm23-14-14-35.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F23%2F07-khong-khi-giang-sinh-tphcm23-14-14-35.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/23/10-khong-khi-giang-sinh-tphcm23-14-15-50.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F23%2F10-khong-khi-giang-sinh-tphcm23-14-15-50.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/23/13-khong-khi-giang-sinh-tphcm23-14-16-18.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F23%2F13-khong-khi-giang-sinh-tphcm23-14-16-18.jpg&q=75"></div>
 
 从圣母大教堂开始，节日装饰的绚丽色彩一路延伸至黎笋街、同起街、南圻起义街、阮惠步行街等市中心街道，以及钻石广场（Diamond Plaza）及西贡大陆酒店（Continental Saigon）、雷克斯酒店（Rex）、西贡拉维拉酒店（La Vela Saigon）等知名地标与酒店。今年的一大亮点是节日装饰更加协调统一，互动性也更强，现场设置了木屋造型景观、可爱的吉祥物以及街头即时拍照设备。
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/23/08-khong-khi-giang-sinh-tphcm23-14-17-59.jpg?w=800&ssl=1&quality=40"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F23%2F08-khong-khi-giang-sinh-tphcm23-14-17-59.jpg&q=55"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/23/15-khong-khi-giang-sinh-tphcm23-14-18-25.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F23%2F15-khong-khi-giang-sinh-tphcm23-14-18-25.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/imagevietnam.vnanet.vn/MediaUpload/Org/2026/12/23/14-khong-khi-giang-sinh-tphcm23-14-18-58.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimagevietnam.vnanet.vn%2FMediaUpload%2FOrg%2F2026%2F12%2F23%2F14-khong-khi-giang-sinh-tphcm23-14-18-58.jpg&q=75"></div>
 
 无论在南方还是北方，圣诞节早已不再局限于宗教节日的范畴，成为岁末人们喜闻乐见的文化娱乐活动。从手持发光气球、满脸喜悦的孩子，到欢声笑语不断的年轻人，再到对当地人的热情好客印象深刻的外国游客，共同构成了2026年圣诞节一道绚丽多彩、祥和温馨的风景。
 

@@ -1,718 +1,10 @@
-### 巫统1月9日召开特大 · 就元首谕旨作政策决定
-
-*2026-12-24 16:32｜BERNAMA*
-
-巫统1月9日召开特大 · 就元首谕旨作
-
-Left and right controls
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F188cb34f9179d20096ac1f2fd54d9dcc66bc5becb7a26&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5635405ab451ca229152e60678f502705eb7bb0925b45&q=75"></div>
-
-（吉隆坡24日马新社讯）巫统将在明年1月9日召开特别代表大会，以配合国家元首的谕旨决定党的政策方向。
-
-巫统总秘书拿督阿斯拉夫今天发文告说，作为党内最高政策决策机构，该特大将探讨后续行动，以确保政治稳定、人民福祉及国家和谐持续获得维护。
-
-国家元首苏丹依布拉欣陛下今早谕令联邦政府所有部长及副部长留任，以避免政局出现不确定性，从而确保现届政府能完成本届任期。
-
-陛下是在接获首相拿督斯里安华提呈的有意辞去联邦政府职务的部长及副部长名单后，下达上述谕令。
-
-根据国家王宫发布的文告，陛下指领导层的稳定与连贯至关重要，以便政府能全力落实各项政策、推动国家发展议程，以及应对涉及人民利益的课题。
-
-国阵兼巫统主席拿督斯里阿末扎希博士在本月21日宣布，国阵和巫统撤回对团结政府的支持与对首相拿督斯里安华的信任，国阵全体正副部长同意与他一起辞官。
-
-標籤：巫统1月9日召开特大 · 就元首谕旨作政策决定、news malaysia
-
-
----
-### 能源部：1月1日起家庭用户优先享低成本电力
-
-*2026-12-24 16:24｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F7a93c1ad791b453eef6aaeda127613e55fe01e60b9d50&q=75"></div>
-
-（布城24日马新社讯）自2027年1月1日起，马来西亚半岛的家庭电力用户将优先享有低成本发电资源，以减轻全球燃料价格波动对家庭电费的影响，从而缓解人民的生活成本压力。
-
-能源及水务转型部今天发文告说，这项措施将通过分组自动燃料调整机制（AFA）落实，以确保发电成本分摊更加公平、透明和永续。
-
-能源部指出，新机制是在现有AFA的基础上加以改善，根据4类用户的发电成本，每月进行燃料成本分摊。
-
-上述4类用户分别为第一组（T1）家庭用户、第二组（T2）低压（LV）非家庭用户、第三组（T3）中压（MV）和高压（HV）非家庭用户，以及第四组（T4）超高压（UHV）非家庭用户。
-
-“通过新架构，第一组家庭用户将优先享有低成本发电资源，而第二至第四组非家庭用户的AFA幅度，则将反映各自用户类别所分摊的发电成本。”
-
-能源部说，政府也为家庭用户设定保护上限和额外保障措施，以降低当前全球供应危机所带来的风险，相关详情将在近期公布。
-
-该部说，落实上述机制也兼顾国内业界竞争力和投资环境，并确保电力供应安全、电网系统稳定，以及成本制定的透明度，从而支持国家经济增长和发展。
-
-能源部将联同能源委员会（ST）和国家能源公司（TNB），分阶段展开宣传和说明会，确保用户了解新的调整方式，以及对各自电费账单所带来的影响。
-
-该部指出，政府也将继续密切关注全球燃料价格走势和对电力供应成本的影响，以确保人民、业界和国家经济的利益始终受到保障。
-
-標籤：能源部：1月1日起家庭用户优先享低成本电力、news malaysia
-
-
----
-### 元旦起分阶段推多层年龄验证·四大社媒账号持有人须满16岁
-
-*2026-12-24 12:16｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdcad056cb7b18393e40c5c0826adf6bc695b3338bd691&q=75"></div>
-
-（布城24日马新社讯）多层年龄验证机制（MLAV）将从2027年1月1日起分阶段落实，以确保用户年满16岁才能拥有YouTube、面子书、Instagram及TikTok社交媒体账号。
-
-通讯部、大马通讯及多媒体委员会、谷歌、Meta及TikTok今日发联合文告宣布此事，并重申共同加强我国线上安全的承诺。
-
-文告指出，这项机制的落实符合2025年线上安全法令（ONSA）下的儿童保护守则（CPC）。
-
-多层年龄验证机制将在3个月内分阶段落实，直至2027年3月31日，相关平台则将通过各自的官方页面提供指南。
-
-文告说，通讯委会将定期与相关平台交流，监督落实进展，确保以统一标准评估3家服务供应商的落实成效。
-
-“在此过程中，用户隐私及公众信任始终是首要考量。”
-
-根据国家监管要求，多层年龄验证机制将遵循比例原则，也就是仅使用必要的资料，并采取适当的个人资料保护措施。
-
-文告强调，保障16岁以下用户的线上安全，需要政府、平台、家长、监护人及社会各界共同努力。
-
-標籤：元旦起分阶段推多层年龄验证·四大社媒账号持有人须满16岁、news malaysia
-
-
----
-### 元首再度谕令正副部长留任·确保联邦政府完成本届任期
-
-*2026-12-24 11:00｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fa8fd7039a80d4e4369a22a98bd85d99266c02710f0cc8&q=75"></div>
-
-（吉隆坡24日马新社讯）国家元首苏丹依布拉欣陛下今日谕令联邦政府所有部长及副部长留任，以避免政局出现不确定性，从而确保现届政府能完成本届任期。
-
-陛下是在接获首相拿督斯里安华提呈的有意辞去联邦政府职务的部长及副部长名单后，下达上述谕令。
-
-国家王宫发文告指出，此举对确保联邦政府施政的稳定与连贯至关重要，也能保障国家行政事务继续顺畅有序进行。
-
-陛下指出，领导层的稳定与连贯至关重要，以便政府能全力落实各项政策、推动国家发展议程，以及应对涉及人民利益的课题。
-
-“每一名行政成员须尽心尽责、秉持廉正，肩负所赋予的委托与责任，并以人民福祉为先，以确保国泰民安。”
-
-国阵主席拿督斯里阿末扎希博士于本月21日发文告宣布，巫统及国阵不再支持团结政府，也对首相失去信任。
-
-他同时指出，国阵所有正副部长与巫统兼国阵主席达成共识，决定辞去内阁职务。
-
-標籤：元首再度谕令正副部长留任·确保联邦政府完成本届任期、news malaysia
-
-
----
-### 安华吁国人互相尊重珍视多元
-
-*2026-12-24 18:04｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F0e1d04b8fe9b6499e6f148e8a684fcac69539d1eb72cd&q=75"></div>
-
-（吉隆坡24日马新社讯）配合圣诞节的到来，首相拿督斯里安华呼吁国人继续强化团结精神、互相尊重，并珍视多元，因为这正是大马的优势所在。
-
-他说，宗教、种族及文化差异不应成为彼此之间的隔阂，反而应以此为基础，建设一个更成熟、团结及相互理解的社会。
-
-他今日在面子书贴文说：“我和阿兹莎（拿督斯里旺阿兹莎医生）祝全马基督徒圣诞节快乐。”
-
-安华也呼吁人民共同维护社会和谐与安宁，确保不同背景的人民都能在和平、互相尊重及彼此信任的环境中生活。
-
-標籤：安华吁国人互相尊重珍视多元、news malaysia
-
-
----
-### 东铁通车带动丹州乘客潮·内贸部促食肆遵价格规定
-
-*2026-12-24 15:19｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F905d26ea7c91e5fa974cd5a603a4b9066b2cc774797a7&q=75"></div>
-
-（哥打峇鲁24日马新社讯）随着东海岸铁路（ECRL）投入运作，使吉兰丹的访客人数增加，吉兰丹国内贸易及生活成本部提醒食肆业者，务必遵守价格标签规定，不得在顾客不知情的情况下征收额外费用。
-
-内贸部丹州主任哈尼夫尤沙布拉说，该部留意到访客人数增加，也带动州内霸市和食肆的生意，但迄今尚未接获任何有关食品价格过度上涨，或征收隐藏费用的投诉。
-
-他说，内贸部执法人员也到食肆展开检查，以确保业者遵守规定，不会趁需求增加之际牟取暴利。
-
-“任何不合理的涨价行为，皆可援引2011年价格控制及反暴利法令采取行动。”
-
-他今天在2026年圣诞节佳节统制品顶价计划（SHMMP）后，对记者这么说。
-
-哈尼夫也劝请消费者拍下商家展示的价格标签，并保留购物收据，以便在收费方面发生争议时作为证据。
-
-他说，消费者可向内贸部提呈有关证据，以便当局采取进一步行动，相关纠纷也可通过马来西亚消费人仲裁庭寻求解决。
-
-此外，今年首12个月，丹州共在1987个地点推行昌明慈悯促销活动（PJRM），涵盖流动促销、商店促销、主题促销和特别促销活动等多种模式。
-
-仅本月就通过流动促销和商店促销模式举办184场昌明慈悯促销活动，另举办两场校园慈悯促销活动（PJRM@Kampus），以协助大专生购买价格实惠的商品。
-
-圣诞节主题慈悯促销活动于本月15日至24日举行，而从本月4日持续至2027年1月10日的开学慈悯促销活动，则获得39家霸市参与，以协助家长为孩子做好开学准备。
-
-標籤：东铁通车带动丹州乘客潮·内贸部促食肆遵价格规定、news malaysia
-
-
----
-### 佐哈里遵从元首谕旨 · 继续服务至任期届满
-
-*2026-12-24 15:05｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F7c15e546f1dd8f1a955015f18e38b1736b2cc4462a7a0&q=75"></div>
-
-（吉隆坡24日马新社讯）投资、贸易及工业部长拿督斯里佐哈里将遵从国家元首苏丹依布拉欣陛下的谕旨，继续在内阁服务直至本届政府任期届满。
-
-他今天发文告说，他作出这项决定是为了遵从陛下的谕旨，即所有正副部长继续履行职务，以确保联邦政府行政运作稳定且不中断。
-
-佐哈里也对陛下期望国家行政事务继续顺畅有序运行的意愿，表示支持。
-
-国阵兼巫统主席拿督斯里阿末扎希博士在本月21日宣布，国阵和巫统撤回对团结政府的支持与对首相拿督斯里安华的信任。
-
-当天他发文告说，国阵的所有正副部长已决定与他一同辞官。
-
-標籤：佐哈里遵从元首谕旨 · 继续服务至任期届满、news malaysia
-
-
----
-### 去年农产品进口额至927亿 · 末沙布：减少进口依赖处正轨
-
-*2026-12-24 14:43｜BERNAMA*
-
-去年农产品进口额至927亿 · 末沙布：
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F78222ad35aa3011ed13543adcdfddebd632fb61aa14c5&q=75"></div>
-
-（吉隆坡24日马新社讯）农业及粮食安全部长拿督斯里莫哈末沙布说，我国去年的农产品进口额与前一年的937亿令吉相比，下降1.1%至927亿令吉。
-
-他在面子书发文说，这项正面进展证明，我国在增强减少对外部资源依赖的能力方面处于正轨，惟仍需持续加强提高国内产量的举措。
-
-他说：“我们能自行生产的粮食越多，国家在面对全球市场不确定性时的韧性就越强。”
-
-末沙布提到，虽然该降幅仍处于初始阶段，但巩固本地农产品领域的势头必须持续保持。
-
-他说：“我们不可能在一夜之间消除对进口的依赖，但我们可持续加强国家的能力，通过自行生产满足人民更多的食品需求。”
-
-標籤：去年农产品进口额至927亿 · 末沙布：减少进口依赖处正轨、news malaysia
-
-
----
-### 苏海利停职属纪律行政措施·警察总长：非被惩认定犯错
-
-*2026-12-24 12:37｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F350a3faaa1db1116159f4cbdb2d0f9e26ab8b1f09e745&q=75"></div>
-
-（吉隆坡24日马新社讯）全国警察总长丹斯里莫哈末卡立指出，向调任警察总长秘书处的马来西亚边境管制及保护机构（AKPS）前总监拿督斯里苏海利发出的停职令，属于公务纪律管理范围的行政措施，并非惩罚，也不代表有关官员已被认定犯错。
-
-他说，该停职令于本月7日生效，是由他以纪律主管当局的身份，依据1967年警察法令（344法令）第78（1）条文发出，即警员停职或暂缓行使职务。
-
-“大马皇家警察时刻确保警队成员的一切服务和纪律事务，均依据现有法律条文和条例处理，不论警阶或职位。”
-
-他今天发文告说，警方尊重目前正在法庭进行的司法程序。
-
-据媒体早前报道，苏海利的代表律师拿督罗沙阿兹敏说，根据全国警察总长办公室于2026年11月29日发出的调职令，其当事人的AKPS总监职务已被终止，并调往警察总长秘书处，从11月24日起生效。
-
-罗沙阿兹敏说，其当事人从本月7日起受到全国警察总长办公室发出的停职令约束。
-
-苏海利于今年10月21日面对两项蓄意致伤他人的控罪时，皆否认有罪。
-
-他被控于2026年9月28日，在吉隆坡国际机场第一航站楼（KLIA T1），蓄意致伤两名警员，即40岁的莫哈末法依兹和25岁的莫哈末艾克马。
-
-法庭择定此案于2027年1月21日重新过堂。
-
-標籤：苏海利停职属纪律行政措施·警察总长：非被惩认定犯错、news malaysia
-
-
----
-### 国家网安威胁升至警戒级·公众受促防诈骗身份盗用
-
-*2026-12-24 10:29｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F831bc11a99fd4eee692a2cd6780d312e5ee5bb2f72b3d&q=75"></div>
-
-（布城24日马新社讯）随着国家网络安全威胁等级（NCTL）从今日起由“中等”上调至“警戒”，各方受促提高警惕，提防身份盗用、冒名及金融诈骗风险。
-
-个人资料保护专员莎丽法今日发文告指出，全球网络威胁日趋复杂，包括人工智能（AI）遭滥用，可能增加个人资料外泄及遭滥用的风险，进而引发身份盗用、冒名及金融诈骗等问题，对个人造成各种损害。
-
-“专员提醒公众，作为资料主体，在分享个人资料时须时刻保持警惕，并加倍提防任何通过各种媒介及手段获取或利用其个人资料的企图。”
-
-专员也提醒资料控制者及处理者重新评估个人资料保护措施的成效，并考量当前网络威胁的演变，以及一旦发生个人资料外泄，可能对资料主体造成的损害。
-
-文告指出，在资料处理的整个生命周期内，须优先履行保护个人资料的责任，包括在发生网络安全事故、营运或服务受干扰期间。
-
-“有鉴于此，专员提醒受2010年个人资料保护法令（709号法令）管辖的资料控制者及处理者，须确保遵守该法令第9条文规定的安全原则。”
-
-专员指出，资料控制者也须做好准备应对任何个人资料外泄事件，包括根据709号法令第12B条文，履行通知专员及受影响人士的义务。
-
-“专员将继续监督各方遵守709号法令的情况，并对任何被发现违反该法令条文者采取严厉行动。”
-
-专员强调，保护个人资料是维护个人权益及加强对国家数码生态系统信任的重要一环。
-
-標籤：国家网安威胁升至警戒级·公众受促防诈骗身份盗用、news malaysia
-
-
----
-### KTMB农历新年增12趟服务 · 额外班次车票29日中午开售
-
-*2026-12-24 18:59｜BERNAMA*
-
-KTMB农历新年增12趟服务 · 额外班次车
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fbfdfd5e54f279ff8e6dc817af525749d604d9d95cb0de&q=75"></div>
-
-（吉隆坡24日马新社讯）配合来临的农历新年，马来亚铁道公司（KTMB）将于明年2月2日至14日为双轨电动火车（ETS）及EMUPlus列车服务增设12趟班次，包括推出新山中环—怡保—新山中环新路线。
-
-KTMB今天发文告说，在这13天期间将售出27万2232张票，与今年同期相比，增加43%。
-
-它指出，额外班次的火车票将从本月29日中午12时起发售。
-
-“本次提高载客量反映KTMB持续致力满足日益增长的出行需求，同时为民众提供更多出行选择，以返乡与家人共庆佳节。
-
-“这项举措旨在满足庞大的出行需求，尤其是在佳节及学校假期期间。”
-
-另一方面，KTMB总执行长拿督阿兹兰沙说，随着出行需求不断增长，该公司将在明年继续提升载客量和服务质量。
-
-他提到，KTMB计划增加ETS的班次，从目前每天44趟增至周一至周四每天50趟，以及周五至星期天每天58趟。
-
-“此举旨在为乘客提供更多出行选择及座位，尤其是在出行需求较高的时期，包括公共假期、学校假期及佳节。
-
-至于今年，KTMB放眼截至今年底，ETS乘客总数可达640万人，比去年增加55%。
-
-在上述乘客总数当中，有39%来自新山中环区路线，从而反映ETS服务扩展至南马受到乘客欢迎。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F16ac1822366b38eb0eac56e7f98d8be9635b98d5e12e1-medium&q=75"></div>
-
-標籤：KTMB农历新年增12趟服务 · 额外班次车票29日中午开售、news malaysia
-
-
----
-### 马银行加强网安预防措施·网页版暂停至周六早8时
-
-*2026-12-24 18:00｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F16ac1822366b38eb0eac56e7f98d8be9635b98d5e12e1&q=75"></div>
-
-（吉隆坡24日马新社讯）鉴于网络安全事件的演变，马银行采取预防措施，将网页版Maybank2u暂停服务期限延长至12月26日早上8时。
-
-马银行通过社交媒体发布通告指出，客户仍可通过MAE应用程式，以及该银行的自助服务终端机进行银行交易，各分行也照常营运。
-
-“如需协助，请拨打马银行集团客户服务热线1-300-88-6688，或发送电邮至mgcc@maybank.com.my。”
-
-马银行较早前原宣布，Maybank2u网站每日晚上10时至翌日早上8时进行定期维护，直至2027年1月4日，并劝请客户提前规划银行交易，在维护时段开始前完成相关交易。
-
-標籤：马银行加强网安预防措施·网页版暂停至周六早8时、news malaysia
-
-
----
-### 外劳体检收费案：涉收贿外交官延扣3天助查
-
-*2026-12-24 15:06｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F07deec993b917e48820d0d41d4dacb476b2cc79216594&q=75"></div>
-
-（吉隆坡24日马新社讯）一名在尼泊尔任职的大马外交官被延长扣留3天，以助查其涉嫌向两家公司收取贿金，作为允许有关公司继续向有意来马工作的尼泊尔劳工征收生物医药系统（BMS）体检费用的酬劳。
-
-反贪污委员会今天向布城推事庭申请延扣，推事依兹琳予以批准，所发出的延扣令将在本月26日届满。
-
-消息人士说，该名40余岁男子于昨天下午约4时，在布城反贪会总部录供时被捕。
-
-另一方面，反贪会主席拿督斯里阿都哈林受询时说，反贪会援引2009年反贪会法令第16条文（索贿）调查此案。
-
-標籤：外劳体检收费案：涉收贿外交官延扣3天助查、news malaysia
-
-
----
-### 安华回顾2026年外交成果 · 大马在国际舞台发挥作用
-
-*2026-12-21 18:19｜BERNAMA*
-
-安华回顾2026年外交成果 · 大马在国际
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F41dea0de9f0efee85dfd49ac963cd5716ab2504475b13&q=75"></div>
-
-（吉隆坡21日马新社讯）回顾2026年，马来西亚继续巩固与各友好国家的友谊，探索及发掘新的经济合作领域，并在国际舞台上致力维护世界和平与公正。
-
-首相兼财长拿督斯里安华在面子书发布视频说，马来西亚也扮演积极角色，致力构建更公平及包容的世界秩序，尤其是在全球面对各种动荡与不确定性之际。
-
-他指出，我国善用一系列出访的机会，加上各大洲的国家领导访马，以促进跨越国界与文化的相互理解，并始终立足于国家利益和普世人道原则。
-
-“有鉴于此，在世界日益动荡和充满不确定性之际，马来西亚坚持的立场是权力之争不应以牺牲人道精神为代价，分歧不应引发敌意，各方应共享繁荣。
-
-“我们所建立的每一段友谊及合作，最终必定转化为让全民受惠的实际利益，无论是在经济机会、投资、教育，或掌握最先进的知识与技术方面。”
-
-安华在这段长达2分17秒的视频，分享他在菲律宾举行的东盟与美国特别峰会、在印度举行的第18届金砖国家领导人峰会、中国举行的第33届亚太经合组织峰会，以及菲律宾举行的第49届东盟峰会期间，为加强外交关系所作出的努力。
-
-视频展示的片段，包括安华与俄罗斯总统普汀进行双边会谈，以及为建立战略合作关系而到中国、日本、土库曼斯坦、土耳其及泰国展开官访，以及迎接官访我国的法国总统马克龙、印度总理莫迪和埃及总统塞西。
-
-同时，视频也展现我国与邻国的友好关系，包括黑木山至沙道的新道路通车仪式、第27届马汶年度领袖磋商会、第13届马新领导人非正式峰会，以及我国在国际层面致力于维护和平及人道精神的坚定立场，包括与缅甸总统敏昂莱展开的外交举措。
-
-安华说，马来西亚作为一个拥有主权、独立、坚持原则及具尊严的国家，将不断充满信心地阔步前行，并持续扮演积极角色，为世界塑造一个更公正和更具人道精神的未来。
-
-標籤：安华回顾2026年外交成果 · 大马在国际舞台发挥作用、news malaysia
-
-
----
-### 7菲籍男子被控持械非法入境·待传通译员认罪与否明揭晓
-
-*2026-12-16 18:53｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2000c529cc57fbaa88d7762a474ca0746b226da51743a&q=75"></div>
-
-（拿笃16日马新社讯）上周在丹绒巴都海岸落网的7名持械菲律宾籍男子，今日在地庭和推事庭面对各项控罪。
-
-7名年龄介于23至64岁的被告分别是阿尔西、拉曼迪巴汉、莫哈末西丁、阿瓦吉、胡欣阿拉瓦丁、阿诺东及弗雷迪阿拉瓦丁。
-
-他们被控抵触3项法令，即1959/63年移民法令、军火法令（增刑）及1960年武器法令。
-
-控状指出，所有被告未持合法通行证入境大马，抵触移民法令第6（1）（c）条文，一旦罪成，可被判罚款最高1万令吉或监禁长达5年，或两者兼施，另加鞭笞至少6下。
-
-所有被告也在军火法令（增刑）第8条文下，面对5项非法拥有军火的控罪，一旦罪成，可被判监禁最高14年及鞭笞至少6下。
-
-他们被控持有一把Colt M1911手枪、一支Colt AR-15 Model 613枪械、一支Bush Master XM15-E2S枪械、一支IWI Galil Ace 22N枪械，以及一把Turus 24/7 PRO手枪。
-
-阿尔西在相同法令及条文下，单独面对一项非法持有一把Glock 17手枪的控罪。
-
-所有被告也在武器法令第8（a）条文下，面对5项拥有枪械的控罪，一旦罪成，可被判监禁最高7年或罚款至少1万令吉，或两者兼施。
-
-他们被控在没有合法执照或准证的情况下，拥有28个枪械弹匣、6个手枪弹匣、97发9毫米子弹、25发ACP .45 Auto子弹及716发5.56毫米子弹。
-
-所有被告被指于2026年12月8日晚上8时20分，在丹绒巴都海岸犯下上述罪行。
-
-移民法令及军火法令（增刑）下的控状，在法官苏海拉面前宣读，武器法令下的控状则在推事诺阿斯拉夫面前宣读。
-
-所有控状以巴瑶语宣读，6名被告点头表示明白，不过，其中一名被告阿诺东告知苏海拉，他较习惯使用苏禄语。
-
-有鉴于此，法庭今日并未记录所有被告认罪与否，并将庭讯展延至明日，以便传召通译员，从而让被告表明是否认罪。
-
-本案主控官为沙巴州检控主任娜兹雅、副检察司沙里尔艾扎及莫哈末沙里尔，所有被告皆无律师代表。
-
-较早前，所有被告在抵达法庭范围及庭讯期间，均受到警方的严密控制。
-
-標籤：7菲籍男子被控持械非法入境·待传通译员认罪与否明揭晓、news malaysia
-
-
----
-### 印尼警方捣毁两大贩毒集团 · 大马男涉向东爪哇供应冰毒
-
-*2026-12-14 19:57｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F34f769992580158f3ad060b9673e83436b1fd9900384f&q=75"></div>
-
-（雅加达14日马新社讯）印尼警方捣破两个大型毒品贩运集团，涉及的资金交易额高达4兆5200亿印尼盾（约10亿2000万令吉）。
-
-印尼国家警察总长苏尤迪阿里奥将军指出，这两个集团涉嫌与马来西亚的毒品供应商有关联，警方也已确认一名化名“G”的大马公民，怀疑他向东爪哇的集团供应冰毒。
-
-他今日召开记者会说，警方在上述行动中一共逮捕30名嫌犯，当中没有一名是大马人，另外也起获涉嫌用以洗黑钱活动的资产。
-
-他说，这两个集团分别在东爪哇省和东加里曼丹省运作，多年来建立有系统的毒品贩运及财务管理网络，调查也显示，警方人员可能涉及其中。
-
-他说，印尼警方一直与大马警方展开联合行动及交换情报，包括有关往返印尼或大马的嫌犯资料，这反映两国执法机构之间的良好关系。
-
-他说，在持续进行的跨境合作框架下，印尼警方预计将在大马警方代表团近期访问印尼期间，与大马皇家警察部队讨论这两个集团，以及另一起与毒品有关的案件。
-
-警方也在记者会上安排嫌犯露面，包括涉嫌为东加里曼丹毒枭的莫哈末法杜拉曼，以及展示各类起获的资产。
-
-在30名嫌犯中，26人涉及法杜拉曼的贩毒网络，其中包括数名囚犯；另有4人因涉及东爪哇的贩毒集团而被捕。
-
-自警方周六宣布捣破上述集团以来，涉及法杜拉曼网络的嫌犯人数，已从22人增加至26人。
-
-单单是从法杜拉曼网络起获的资产，就包括22辆汽车、7辆摩托车、重型机械、位于旅游胜地峇厘岛的一栋别墅、28亿8000万印尼盾（65万2464令吉）现金、1000美元（4174令吉）及4公斤黄金。
-
-苏尤迪说，相信大部分毒品已被分销，销售所得则转化为资产，这是大型毒品贩运集团的特征。
-
-提到东爪哇的贩毒集团，他说，该集团涉嫌由马都拉岛邦卡兰的一名村长幕后操纵，并利用一家铁材贸易公司作为非法活动的掩护。
-
-他说，在2018至2025年期间，通过该公司银行账户进行的交易额高达1兆5700亿印尼盾（约3亿5568万令吉），这些资金就这样与商业收入混合，使其看起来像是合法收益。
-
-他还说，当局援引洗黑钱相关的法律条文，起获价值4000亿印尼盾（9062万令吉）的资产。
-
-另外，苏尤迪说，相信东加里曼丹的贩毒集团在2022至2026年8月期间分销了1.68吨冰毒，在2020至2026年期间的金融交易额，则高达2兆9500亿印尼盾（6亿6832万令吉）。
-
-他说，法杜拉曼于2016年开始担任停车场看守员，之后涉嫌在该省首府沙马林达设立6个毒品分销中心，该集团每月拨出1亿5000万印尼盾（3万3983令吉）分发给当地居民，相信是为了在当地社区建立影响力。
-
-“有些人把法杜拉曼视为罗宾汉式人物，因为他向居民分发钱财，但这种看法是错误的。他分发的钱来自毒品活动，而这些活动正在摧毁居民本身的健康、未来和家庭。”
-
-调查也显示，警方人员可能涉及泄露执法行动计划、协助毒品运送，以及在监狱内进行毒品分销活动。
-
-苏尤迪说，涉案警员已被安置在特别拘留所等待纪律程序；两个集团的嫌犯则根据印尼毒品法令，面对包括死刑或终身监禁在内的刑罚，另外也可能被控洗黑钱罪名。
-
-標籤：印尼警方捣毁两大贩毒集团 · 大马男涉向东爪哇供应冰毒、news malaysia
-
-
----
-### 税局调整预先裁决缴费方式·今起须用虚拟账号付申请费
-
-*2026-12-24 18:22｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fdbf9ed27ff3078f59cfd399117c7a39f5fbf352ae10c2&q=75"></div>
-
-（赛城24日马新社讯）税务预先裁决（Ketetapan Awal）申请费从今日起须通过虚拟账号（VA）缴付，以取代原有使用银行汇票及支票的人工缴费方式。
-
-内陆税收局今日发文告指出，此举符合该局通过MyTax网站推动服务数码化的议程，旨在让缴费更简便、快捷及高效。
-
-预先裁决是税收局提供的一项服务，旨在让纳税人明确了解并确认适用的税务处理方式，并确保1967年所得税法令各项条文对纳税人的适用标准一致。
-
-税收局指出，纳税人须提供税务识别号码（TIN）、付款人姓名及缴付金额等资料，以申请及生成虚拟账号。
-
-“税收局将向申请人通报所生成的虚拟账号，申请人须使用该账号，以通过网上银行、银行柜台或自动提款机缴费。”
-
-標籤：税局调整预先裁决缴费方式·今起须用虚拟账号付申请费、news malaysia
-
-
----
-### 旺罗斯迪辞去MPUPK特别顾问职
-
-*2026-12-22 18:00｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd0ba9ab0005e4326a3503077c40c0a1e6b2a059e57360&q=75"></div>
-
-（北根22日马新社讯）彭亨州务大臣拿督斯里旺罗斯迪宣布辞去全国企业家与中小微型企业发展理事会（MPUPK）特别顾问职，即日起生效。
-
-他说，这项决定是在昨晚于首都举行的巫统最高理事会会议后作出的。
-
-“我将辞去MPUPK特别顾问职，即日起生效。我已经签署辞职信。”
-
-他今日出席彭亨东南部人民土地计划（STR）参与者地契移交仪式后，向记者这么说。
-
-旺罗斯迪是于2025年4月11日受委为MPUPK特别顾问。
-
-巫统主席拿督斯里阿末扎希博士昨晚指出，巫统最高理事会会议一致拒绝接受任何内阁职位委任，包括副首相职、部长及副部长，以及任何政治委任职位。
-
-標籤：旺罗斯迪辞去MPUPK特别顾问职、news malaysia
-
-
----
-### HKC、KOORUI 和 ANTGAMER 携“SEE WHAT’S NEXT”亮相 CES 2027
-
-*2026-12-24 10:27｜BERNAMA*
-
-HKC、KOORUI 和 ANTGAMER 携“SEE WHAT’S NEXT
-
-拉斯维加斯, Dec 24 (Bernama) -- HKC、KOORUI 和 ANTGAMER 将于 1 月 6 日至 9 日在内华达州拉斯维加斯举办的 CES 2027（2027 年美国拉斯维加斯消费电子展）上，展示面向游戏、娱乐及创意工作领域的全新显示器。HKC 的参展主题“SEE WHAT’S NEXT”（遇见未来）与 CES 2027 的标语“Next Starts Here”（未来由此开始）遥相呼应。
-
-在 30424 号展位，参观者可以体验 HKC 的两项全球首创产品，探索 KOORUI 的显示器产品阵容，并试用 ANTGAMER 最新的电竞显示器。
-
-HKC 将展示全球首款 83.4 英寸 12K 超宽曲面显示器，带来沉浸式全景观看体验。它还将揭晓全球首款 43.8 英寸 24:9 曲面 Mini LED 显示器，其专为 AI 辅助工作流打造，支持内容创作和办公。
-
-KOORUI 将展示一系列游戏显示器，包括一款 27 英寸三模机型。玩家可切换到高分辨率模式，以获得更清晰的画面和更细腻的细节；选择高刷新率模式，以在竞技类游戏中获得更流畅的体验；或选择兼顾两者的平衡模式。该产品阵容还包括 S2741LM，这是一款 4K Mini LED 显示器，因其亮度和对比度广受好评。
-
-ANTGAMER 将展示全球首款原生 1000Hz 游戏显示器，使高刷新率游戏在技术层面继续拓展前沿。另外还将推出多款搭载其自研 HMO 技术的机型，实现出众的动态画面流畅度。ANTGAMER 将为每一位电竞玩家带来专业级游戏体验。
-
-HKC、KOORUI 和 ANTGAMER 诚邀全球客户、商业合作伙伴、媒体代表和行业专业人士莅临联合展位，体验最新显示技术，探索合作机遇。
-
-日期： 2027 年 1 月 6 日至 9 日 场地： Las Vegas Convention Center (LVCC), South Hall 1 展位： 30424 地址： 3150 Paradise Road, Las Vegas, NV 89109, USA
-
-HKC 是一家显示技术公司，专注于显示器及其他显示产品的研发与制造。通过持续的研究和产品创新，HKC 为全球客户和合作伙伴提供高品质视觉体验，并创造长期价值。
-
-除同名品牌外，HKC 还运营两个专业显示器品牌。消费品牌 KOORUI 提供一系列面向游戏、工作和娱乐的显示器产品。电竞品牌 ANTGAMER 专注于面向竞技游戏的高刷新率显示器。
-
-网站： www.hkcglobal.net/ koorui.com/ www.antgamer.net/
-
-此公告随附的照片可在以下网址查看： https://www.globenewswire.com/NewsRoom/AttachmentNg/5aad454e-1668-42fa-8a00-05ecf2f2fbfd
-
-SOURCE: HKC Corporation Limited
-
-標籤：HKC、news malaysia
-
-
----
-### 特百惠委任唯一经销商续留大马市场
-
-*2026-12-21 20:52｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fefcd81347d7b3453b50032adfc70fa0c6b292161edf2d&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fbf76074d376405401f693cd57c3a7a456b291f39eb9ad&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F819e2c3053fdc9a802916bcbba1c92036b292063bff75&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd2499d54f1257731e0c8b375c89c906d6b29211532b24&q=75"></div>
-
-（吉隆坡21日马新社讯）ASG Advanced私人有限公司获委为特百惠（Tupperware）在马来西亚的唯一授权经销商，并于2027年1月8日起生效。
-
-鉴于市场环境不断变化、消费者行为转变，以及有必要建立更具可持续性的营运架构，特百惠已作出战略决定，将大马业务从直接营运模式转为经销商主导的商业模式。
-
-配合这项业务转型，ASG Advanced获委负责全国经销业务，以确保全国消费者仍能购买特百惠产品。
-
-随着上述转型，ASG Advanced将成为特百惠在大马的授权经销商，负责通过官方渠道进口及供应正品的特百惠产品。
-
-这项转型旨在建立更高效、灵活且更能迅速回应本地市场需求的商业模式，以更好地满足大马消费者不断变化的需求。
-
-这家厨房用品及保鲜盒品牌早前告诉马新社：“通过这项新商业模式，特百惠旨在加强全国经销网络、提升产品的购买便利性，并为国人创造更多机会，让他们发掘、体验及享用自己喜爱的产品。”
-
-特百惠于2026年7月1日庆祝全球创立80周年。该公司强调，尽管商业模式有所转变，但大马消费者仍可通过ASG Advanced购买特百惠产品；ASG Advanced将致力于让全国各地家庭继续购买创新、优质且深受喜爱的特百惠产品，这也是该品牌享誉全球的特点。
-
-特百惠也意识到这项转型对利益相关者所带来的影响，并承诺以负责任的态度，尊重所有受影响者的权益，妥善处理整个过程。
-
-该公司正致力于有序落实转型工作，并履行相关义务。
-
-“品牌期待继续为忠实顾客提供服务，同时接触更多家庭，并向新一代消费者介绍特百惠。”
-
-特百惠也指出，创新始终是品牌的核心；从开创保鲜盒解决方案，到开发精心设计、符合现代消费者不断变化需求的产品，该品牌持续重新定义日常生活。
-
-随着生活方式和消费者喜好不断演变，特百惠也持续扩大产品系列，不再局限于传统的食品储存用品，进一步推出涵盖炊具、饮具、食品处理、厨房收纳及外出生活用品等领域的创新产品。
-
-通过结合值得信赖的品质、现代设计、实用功能及可重复使用的特点，特百惠致力于开发让日常生活更简单、便利及愉悦的产品。
-
-该公司说，大马消费者仍可通过ASG Advanced，购买他们熟悉且喜爱的经典特百惠产品。
-
-从2027年1月8日起，有意购买产品、寻求客户服务或了解商业合作机会的顾客、现有业务伙伴及其他人士，可通过电邮hello@asgadvanced.com，或面子书专页Advanced Sales Ampang联系ASG Advanced。
-
-ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有兴趣的人士开放，不论是否具备商业经验，惟须遵守相关条款与条件。
-
-她告诉马新社：“我们将与商业伙伴携手合作，通过这项新概念扩大业务……为所有人创造更美好的未来，并提供更多机会，让大家共同努力，迈向更光明的前景。”
-
-她说，该公司计划于2027年上半年在大马半岛开设20家零售店，并在东马开设5家；下半年也放眼相同的扩展目标。
-
-“凭借25年的特百惠业务经验，以及连续13年创下大马最高销售额的纪录，我有信心，这项新商业模式将为各方创造更多机会。”
-
-標籤：特百惠委任唯一经销商续留大马市场、news malaysia
-
-
----
-### 逾213亿令吉多缴税款已退还 · 允商家更新电子发票资料免罚
-
-*2026-12-21 20:38｜BERNAMA*
-
-逾213亿令吉多缴税款已退还 · 允商家
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fad45d2e20a1416518da817e713455bf1671099ccbef20&q=75"></div>
-
-（吉隆坡21日马新社讯）国会上议院今日通过2026年税务征收、管理及执法措施法案，法案重点包括规定自明年1月1日起，境外电子商务平台须向内陆税收局注册，并开具电子发票（e-Invois）。
-
-财政部副部长刘镇东指出，该法案旨在解决针对境外电商平台供应商执法的限制，尤其是在获取交易资料、没有在马来西亚注册的实体或代表，以及跨境执法方面所面临的挑战。
-
-他也强调，开具电子发票的责任由平台供应商承担，而非商家，不过，商家仍要为交易资料是否准确、记账和申报收入负责。
-
-“此举可确保符合豁免资格的商家，尤其是中小微型企业，不会面对责任重叠或额外的合规负担，也能提高数码经济交易的透明度。”
-
-他今日在国会上议院会议，就该法案总结辩论时指出，年销售额或年收入低于300万令吉的商家，仍可享有电子发票豁免，但须符合条件规定。
-
-刘镇东说，政府也推出电子发票特别自愿申报计划（PKPS），发放至2027年12月31日，以允许平台供应商和商家更新交易资料，以及纠正电子发票开具方面的错误，而无需受到处罚。
-
-对于中小微企业对营运成本增加和合规负担的担忧，刘镇东说，政府愿意重新检讨向非居民服务供应商支付数码广告费用所涉及的预扣税政策，包括预扣税的征收范围、税率，以及更简化的合规机制。
-
-他说，为减轻中小微企业的合规负担，政府允许每笔交易不超过500令吉的小额预扣税，每6个月的预扣税集中一次缴。
-
-刘镇东说，截至2026年11月30日，政府已退还总额213亿4000万令吉的多缴税款，涉及371万宗纳税人退税个案。
-
-其中，69亿2000万令吉退还予350万名个人纳税人，另有140亿令吉退还予21万776家企业纳税人，包括中小微企业。
-
-截至今年9月30日，政府也针对延迟退税的情况，支付1亿900万令吉的赔偿金，涉及超过27万宗纳税人个案。
-
-他说，内陆税收局目前也正扩大低风险个案的自动化快速处理机制，无需经过冗长的人工文件审核程序，以加快将多缴税款退还至纳税人账户。
-
-刘镇东说，政府也致力于确保定期向退税基金注入充足拨款，并优先处理中小微企业的退税申请。
-
-此外，他说，政府也理解中小微企业对缴付CP204预估税款可能影响企业现金流的担忧，因此，从2024课税年起，企业获准在计税基期内的第6、第9及第11个月，按当前财务能力和表现修订年度预估税额。
-
-谈及税务申报义务的执法工作，刘镇东指出，将罚款额定在2万至10万令吉，旨在加强税务合规和透明度。
-
-他说，有关法案的修正本质上属于行政与执法层面的调整，并非推介新税或提高税率。
-
-標籤：逾213亿令吉多缴税款已退还 · 允商家更新电子发票资料免罚、news malaysia
-
-
----
-### 石油收入占比降至15% · 财政逐步摆脱油价牵动
-
-*2026-12-21 12:53｜BERNAMA*
-
-石油收入占比降至15% · 财政逐步摆脱
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb6929ff9a104545b5db4318e625bf6bd67d111a265e9b&q=75"></div>
-
-（吉隆坡21日马新社讯）财政部副部长刘镇东指出，联邦政府2026年的石油相关收入总额预计将从去年的580亿令吉，降至540亿令吉。
-
-他说，国家石油相关收入自2022年的820亿令吉逐年下降，至2023年的750亿令吉、2024年的620亿令吉，以及2025年的580亿令吉。
-
-不过，随着政府致力于巩固国家收入基础，联邦政府对石油收入的依赖程度，已从2022年占总收入的28%，减至2026年的约15%。
-
-“政府已成功控制对石油收入的依赖程度，接下来，我们将尽可能把占比维持在15%的水平，以避免国家财政状况过度受到油价波动的影响。”
-
-他今日在国会上议院会议，回答聂莫哈末上议员的附加提问，即一旦我国石油收入持续大幅下降，政府将采取何种财政应急方案。
-
-刘镇东指出，政府将继续采取措施巩固收入基础，以降低国际油价波动对国家财政状况的影响。
-
-针对采矿与采石业萎缩对国家非税收入和马来西亚国际信用评级造成的财务影响的提问，他说，最新统计资料显示，该领域未出现持续萎缩的情况。
-
-他说，反之，在天然气产量强劲增长的带动下，该领域于2026年上半年取得3.2%的增长。
-
-今年全年，采矿与采石业预计增长2.6%，高于2025年的0.6%，并预计于2027年取得1.2%的增长。
-
-无论如何，他说，该领域的增长前景仍取决于石油与天然气产量的复苏情况，以及营运中断的风险。
-
-此外，刘镇东指出，穆迪评级（Moody's Ratings）和标普全球评级（S&P Global Ratings）分别维持大马主权信用评级在A3和A-，评级展望均为稳定。
-
-他说，惠誉评级（Fitch Ratings）已于今年12月1日，将大马主权信用评级展望从“稳定”上调至“正面”，并维持我国BBB+的信用评级。
-
-“这些信用评级有助于增强投资者对大马稳健信用前景的信心，而我国2026年发行总值15亿美元的全球伊斯兰债券，也印证了这一点。
-
-“本次伊斯兰债券发行创下史上最低利差，获得4.7倍超额认购，并获得全球优质机构投资者超过95亿美元的认购需求，创下历史新高。”
-
-他说，政府继续致力于根据2023年公共财政及财政责任法令，循序渐进推进财政整顿，同时巩固收入、通过目标式补贴优化开销，以及优先落实高影响力的发展计划。
-
-政府也将加强债务管理，以及对负债和财政风险的监督，以提升国家财政韧性。
-
-標籤：石油收入占比降至15% · 财政逐步摆脱油价牵动、news malaysia
-
-
----
-### 强化中小微企业生态系统·企合部扩大融资市场准入
-
-*2026-12-20 14:00｜BERNAMA*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fc34fe7a05a525c276c625fa7619b4f0f6a80114d56ad2&q=75"></div>
-
-（吉隆坡20日马新社讯）企业发展及合作社部今年推行多项举措，以强化中小微型企业生态系统，包括扩大融资渠道、提升企业家能力，以及开拓国内外市场商机。
-
-企合部长沈志强说，通过他的Instagram官方账号发布成绩单所列出的上述举措，是他掌管该部一年来所取得的部分成就。
-
-根据该帖文，本年度总额150亿令吉的融资目标中，已有130亿令吉的融资申请获批，惠及35万名企业家；培训10万名企业家的目标也超额完成，以及逾10万2000人接受培训，以推动生产力跃升议程。
-
-在提升企业竞争力方面，近7000家企业成功扩大营运规模，包括近4000家非正规经济单位转型为微型企业、逾2000家微型企业升级为小型企业，以及近600家小型企业升级为中型企业。
-
-企合部加快企业家融资审批程序，通过国家创业集团商业基金（TEKUN Nasional）申请最高2万令吉的融资，最快可在24小时内获批，最高10万令吉的融资则可在7天内获批。
-
-至于人民银行和中小型企业银行提供的最高100万令吉融资，审批时间则为14天，且人民银行也简化融资申请程序，将申请表格从16页缩减至仅3页。
-
-企合部也通过全国各国会选区的国家资讯传播中心（NADI）设立222所昌明企业家包容性咨询中心（PRIME MADANI）服务柜台，进一步扩大融资渠道，方便企业家获取融资相关服务。
-
-截至11月30日，共有35万家中小微企业获得资金援助，包括总额达45亿令吉的微型融资，其中6万6400名企业家首次获得融资。
-
-在拓展国内市场方面，通过TEKUN x TikTok Shop计划，与TikTok Shop直播中心合作设立12间免费直播室，供吉隆坡、柔佛新山、槟城大山脚、吉兰丹哥打峇鲁、彭亨关丹和沙巴兵南邦的企业家预约直播带货，并提供直播销售培训和数码营销指导，累计销售额达4800万令吉。
-
-中小微企业也有机会从大型活动中受惠，包括10月在雪邦国际赛车场（SIC）举行的一级方程式赛车（F1）海湾航空巴林大奖赛，近100名本地小贩取得近100万令吉的销售额，同时在企合部承担摊位租金的情况下，节省高达6000令吉的租赁成本。
-
-在国际市场方面，本地企业今年参与3项主要贸易展览会，也成功开拓高价值商机。
-
-其中，31家企业参加在东京举行的2026年日本国际食品展（FOODEX Japan 2026），取得3200万令吉的实际销售额；5家企业参与沙地阿拉伯麦加清真论坛，则达成总值20亿令吉的协议。
-
-此外，12家企业参与在中国广州举行的第21届中国国际中小企业博览会（CISMEF），开拓价值1亿5000万令吉的商机。
-
-为协助更多本地企业进军海外市场，企合部也向符合资格的企业提供最高20万令吉的出口发展补助金（BEP）。
-
-在合作社改革方面，政府提供2亿5400万令吉拨款，被形容为自1922年推介合作社运动以来，史上最高的拨款额。
-
-通过上述拨款，马来西亚合作社委员会（SKM）已向331家合作社提供总额逾1亿令吉的融资，并通过融资费用支付数码化，将融资申请处理时间从40天缩短至14天。
-
-该帖文指出，合作社伊斯兰典当计划（Ar-Rahnu）也推行改革，取消2.5%的额外典当收费，让客户在典当价值1万令吉的黄金时，可节省高达250令吉。
-
-根据这份成绩单，2027年财政预算案也为中小微企业取得3项历史性成就，即拨款679亿令吉用于该领域的融资、培训和发展；调降税率，以及豁免中小微企业执行明年6月起生效的2000令吉最低薪金制新规定。
-
-为延续发展势头，企合部制定2027年行动计划（SCALER），聚焦6大重点，以增强中小微企业的韧性并推动成长。
-
-该框架涵盖重新界定中小微企业，检讨沿用逾10年的中小微企业定义；保障现金流，避免企业受到款项拖欠和延迟付款问题影响，以及推动“人工智能赋能中小微企业”（AI for SMEs），协助企业运用AI技术降低成本和提高生产力。
-
-其他重点包括本地成分要求，确保更多中小微企业参与大型计划；简化中小微企业融资、放宽融资条件和提供更多元化的融资选项，以及增强本地经济韧性，提高国内生产能力并减少对外国企业的依赖。
-
-標籤：强化中小微企业生态系统·企合部扩大融资市场准入、news malaysia
-
-
----
 ### 推槟城港口私人5G试点计划 · 张念群冀扩大工业领域应用【视频】
 
-*2026-12-19 09:08｜BERNAMA*
+*2026-12-19 09:08*
 
-推槟城港口私人5G试点计划 · 张念群
+|
+
+19/12/2026 09:08 AM
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6af8baafaa9033ae8f6e574e85ceb06c69802c38b5991&q=75"></div>
 
@@ -738,15 +30,61 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 “在槟城，DNB已设立447个5G基站，人口密集区覆盖率达91.9%；U Mobile则已完成411个基站的升级，覆盖率达99.6%。”
 
-標籤：推槟城港口私人5G试点计划 · 张念群冀扩大工业领域应用【视频】、news malaysia
+KEYWORDS
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fefcd81347d7b3453b50032adfc70fa0c6b292161edf2d-medium&q=75"></div>
+
+7h ago
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fad45d2e20a1416518da817e713455bf1671099ccbef20-medium&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5dca8de085e992332ea200947260b7546b28fd21d19c4-medium&q=75"></div>
+
+9h ago
+
+BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+
+Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+
+PORTAL KERJAYA BERNAMA
+
+BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+
+Close
+
+Para Pelanggan Yang Dihormati,
+
+Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+
+Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+
+Maklum balas yang diberikan adalah SULIT.
+
+Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+
+Sila klik pautan berikut:
+
+General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+
+Malaysian National News Agency
+
+Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
+
+[[click here]](https://bernama.com/man/news.php?id=2649519#) helpdesk[at]bernama.com
+
+Post
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Ftwitter.svg&q=75"></div>
 
 
 ---
 ### 安华：年拨10亿仍不足应付债务 · 联土局完整报告料明年初呈内阁
 
-*2026-12-17 14:44｜BERNAMA*
+*2026-12-17 14:44*
 
-安华：年拨10亿仍不足应付债务 · 联
+|
+
+17/12/2026 02:44 PM
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F21edde5231f35db2a111cfd253b88854649baaf0c92ce&q=75"></div>
 
@@ -768,57 +106,285 @@ ASG Advanced创办人兼董事经理陈碹丝说，这项新概念向所有有�
 
 不过，他说，若有需要进一步关注的具体诉求，可在今日的大会上提出，以便带到明日的公共服务局委员会会议上讨论。
 
-標籤：安华：年拨10亿仍不足应付债务 · 联土局完整报告料明年初呈内阁、news malaysia
+KEYWORDS
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Faa1ae3877972baaa923e7cfe9ff404d26b2ba4d736744-medium&q=75"></div>
+
+15h ago
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F267bfcc1919a8bdaeade3974a1bafe815e7c5ae2d564a-medium&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F9232ad0aa050599e63478286e569c5336b2b8652cafb6-medium&q=75"></div>
+
+17h ago
+
+BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+
+Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+
+PORTAL KERJAYA BERNAMA
+
+BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+
+Close
+
+Para Pelanggan Yang Dihormati,
+
+Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+
+Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+
+Maklum balas yang diberikan adalah SULIT.
+
+Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+
+Sila klik pautan berikut:
+
+General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+
+Malaysian National News Agency
+
+Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
+
+[[click here]](https://bernama.com/man/news.php?id=2649178#) helpdesk[at]bernama.com
 
 
 ---
-### MIMOS研发转为市场导向 · 科技创新须解决实际问题
+### 税收局：停用纸本CP55表格·明年7月起MyTax委税务代理
 
-*2026-12-17 10:40｜BERNAMA*
+*2026-12-15 18:17*
 
-MIMOS研发转为市场导向 · 科技创新须
+|
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4fb2e1c944bccafb5cd3e97d8afbdff66b234b8c83236&q=75"></div>
+15/12/2026 06:17 PM
 
-（吉隆坡17日马新社讯）大马微电子系统有限公司（MIMOS）正进行战略转型，从以科技为中心的研究与开发（R&D）模式，转向以市场为导向的模式，确保其创新成果能解决工业界及公众面对的实际问题。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe2748acefd84951674bac42796e7fe045e7c3ef749e1b&q=75"></div>
 
-MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免研究人员开发出仅满足自身需求的技术，即只达到实验室环境中的技术目标，却无法为最终用户带来实际价值。
+（布城15日马新社讯）从2027年7月1日起，委任税务代理、授予及撤销其权限，必须通过MyTax网站线上办理，同时停止使用纸本CP55表格。
 
-他早前接受马新社专访时说，过去研究人员往往根据自身的假设开发技术，却没有向业界利益相关者了解实际应用需求，导致研究成果往往无法满足市场需求。
+内陆税收局今日发文告说，这项服务已开放使用，纳税人如今可同时委任最多两名来自同一家或不同事务所的税务代理，以处理不同的税务事务。
 
-他说，在MIMOS主席兼集团总执行长沙阿苏克力博士的愿景推动下，这项转型也旨在让该机构摆脱完全依赖公共资金的模式，转型为具备财务自给能力的实体。
+税收局指出，配合1967年所得税法令、1976年产业盈利税法令、1967年石油（所得税）法令及1990年纳闽商业活动税法令4项法令的修订，新规定将于2027年1月1日生效，但纳税人及税务代理将获6个月过渡期。
 
-“MIMOS目前实施的新方针，是从以研发为主导转向以市场为导向。我们正致力于改变研究人员的思维模式，让他们不再只专注于自己的构想，而是采取全面方针，解决业界所提出的问题。”
+“在过渡期间，仍允许使用纸本CP55表格委任税务代理、授予及撤销其权限，直至2027年7月1日才停用。”
 
-哈兹安说，研究人员在新框架下必须从项目建议书的初期阶段，便与潜在用户接洽，包括各部门、政府机构及业界人士，以清楚了解营运方面的挑战，并取得市场承诺。
+它说，这项服务也允许纳税人使用所委任税务代理的事务所地址，作为正式通讯地址，而所授予的权限及许可也适用于该事务所的员工。
 
-为缩小实验室研究与商业化之间的差距，MIMOS成立一个专门单位，即战略财富资产队（SWAT）。
+“税务代理也可代表纳税人亲临税收局柜台或办事处处理事务，以及与税收局官员讨论及商谈税务事宜。”
 
-这个由内部及外部专家组成的单位，负责在开发技术方案之前，找出业界真正面对的痛点，该单位也评估现有技术的市场潜力，并根据业界需求，配对合适的资金来源，包括政府拨款、私人领域投资及风险投资。
+另一方面，税收局指出，此前通过纸本表格委任税务代理，并符合既定条件的纳税人，将自动获得委任税务代理的选项。
 
-哈兹安说，为协助微型及中小型企业满足全球买家的要求，MIMOS在第12大马计划下推行两项主要计划，以应对全球买家日益重视品质及生产流程透明度，而非低廉价格的趋势。
+该局说，这项安排适用于在截至2026年9月30日的12个月内，曾由税务代理代为提交电子表格的纳税人。
 
-这两项计划分别是工业4.0技术加速计划（I4TAP），重点推动工厂采用自动化及物联网（IoT）技术；以及工业4.0研发加速计划（I4RDAP），集合本地大学，根据微型及中小企面对的实际挑战，开发专门解决方案。
+“纳税人可在2027年6月30日前决定是否接受这项安排。若在期限内未采取任何行动，将自动视为拒绝。”
 
-哈兹安也重点介绍MIMOS通过以用户需求为导向的方针所开发的3项具有重大影响力的本地创新成果，即INSPECTRA、SMART LOCKUP，以及无试剂血液检测与生命体征分析仪（REVA）。
+它指出，期限届满后仍有意委任税务代理的纳税人，须按照规定的程序，通过MyTax网站重新办理委任。
 
-他解释，INSPECTRA采用近红外光谱（NIR）技术，在棕油厂实时监测毛棕油品质，无需等待人工实验室检测结果。
+KEYWORDS
 
-至于SMART LOCKUP则是与大马皇家警察部队合作开发，采用人工智能（AI）视频分析技术，侦测扣留者的攻击行为。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fefcd81347d7b3453b50032adfc70fa0c6b292161edf2d-medium&q=75"></div>
 
-在医疗领域，REVA可在约10秒内进行非侵入式血红素筛查，使用者只需将拇指放在仪器上，无需以针筒抽取血液。
+10h ago
 
-哈兹安也呼吁公务员、政府机构及微型及中小企，不必等到掌握全面的科技专业知识后才与MIMOS接洽，而应主动分享实际营运所面对的挑战，以便开发适当的科技解决方案。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fad45d2e20a1416518da817e713455bf1671099ccbef20-medium&q=75"></div>
 
-“研究的成功不能单凭专利、原型或已完成项目的数量来衡量。真正的成功在于科技获得实际应用，为人民生活带来正面改变、提升工业竞争力，以及建设国家能力。”
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5dca8de085e992332ea200947260b7546b28fd21d19c4-medium&q=75"></div>
 
-標籤：MIMOS研发转为市场导向 · 科技创新须解决实际问题、news malaysia
+12h ago
+
+BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+
+Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+
+PORTAL KERJAYA BERNAMA
+
+BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+
+Close
+
+Para Pelanggan Yang Dihormati,
+
+Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+
+Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+
+Maklum balas yang diberikan adalah SULIT.
+
+Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+
+Sila klik pautan berikut:
+
+General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+
+Malaysian National News Agency
+
+Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
+
+[[click here]](https://bernama.com/man/news.php?id=2648417#) helpdesk[at]bernama.com
+
+Post
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Ftwitter.svg&q=75"></div>
+
+
+---
+### KTMB明年放眼110趟专列包车·跨境路线拟延至泰国素叻他尼
+
+*2026-12-15 17:29*
+
+|
+
+15/12/2026 05:29 PM
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F6ffb4ba6b80290e40ec4d92552b0e76669aa58024dd78&q=75"></div>
+
+（吉隆坡15日马新社讯）马来亚铁道公司（KTMB）放眼明年提供110趟特别列车及包车服务，并计划将跨境路线延伸至泰国素叻他尼（Surat Thani）。
+
+KTMB总执行长拿督阿兹兰沙指出，这项目标涵盖42趟MySawasdee跨境特别列车、26趟国内特别列车及42趟特别包车。
+
+他今日在2026年KTM包车展示活动的记者会上说，素叻他尼路线将从现有的新山至泰国合艾路线延伸，预料最快下个月或农历新年前投入运作，需视天气情况而定。
+
+他指出，特别包车服务不仅开放予旅行社，个人或家庭也可预订，每节车厢的最低乘客人数为4至12人。
+
+“这个列车也提供不同的旅程体验，并备有各种设施，包括卧铺、会议室、用餐区，以及室内足球空间、卡拉OK及电子游戏等娱乐设施。”
+
+阿兹兰沙说，这次的活动是首度举办，旨在感谢自2022年服务推出以来给予支持的客户，同时向社会大众介绍列车设施。
+
+KTMB自2022年推出特别列车及包车服务以来，已通过340趟服务载送超过8万5000名乘客，包括带来超过250万令吉收入的116趟特别包车、124趟跨境特别列车及100趟国内特别列车。
+
+这项服务也吸引来自印尼及泰国的客户。
+
+迈入2027年，KTMB计划扩大国内游览特别列车网络，并重现怀旧的列车服务特色，以此打造铁路旅游产品。
+
+此外，阿兹兰沙提到，KTMB也通过资讯科技、分销及餐饮业务，加强非票务收入来源。
+
+“我们放眼非票务收入占KTMB集团总收入的至少20%。”
+
+谈及定时客运列车与货运列车共用轨道运能，他说，KTMB正重新编排路线，并投资运能管理系统，以在不影响日常运作的情况下，平衡供需。
+
+KEYWORDS
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fefcd81347d7b3453b50032adfc70fa0c6b292161edf2d-medium&q=75"></div>
+
+10h ago
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fad45d2e20a1416518da817e713455bf1671099ccbef20-medium&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5dca8de085e992332ea200947260b7546b28fd21d19c4-medium&q=75"></div>
+
+12h ago
+
+BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+
+Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+
+PORTAL KERJAYA BERNAMA
+
+BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+
+Close
+
+Para Pelanggan Yang Dihormati,
+
+Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+
+Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+
+Maklum balas yang diberikan adalah SULIT.
+
+Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+
+Sila klik pautan berikut:
+
+General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+
+Malaysian National News Agency
+
+Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
+
+[[click here]](https://bernama.com/man/news.php?id=2648386#) helpdesk[at]bernama.com
+
+
+---
+### 国家安全措施须能应对新威胁 李霖泰：与邻国遏制跨境活动
+
+*2026-12-20 09:57*
+
+|
+
+普通新闻
+
+20/12/2026 09:57 AM
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fd251059a0c040ba034ed7b30231cc357619b1f345e042&q=75"></div>
+
+（吉隆坡20日马新社讯）社区安全联盟主席丹斯里李霖泰指出，国家安全措施必须随着当前威胁作出调整，包括网络攻击、数码间谍活动、关键基础设施遭破坏，以及资讯操纵。
+
+他在文告中说，在日益复杂的世界中，威胁国家主权的因素已不再局限于陆地或海域边界的入侵。
+
+他说，最近7名外籍人士携带危险武器非法入侵沙巴海域是严重事件，不能因涉案者遭逮捕及监禁，就认为问题已解决，掉以轻心，反之此事提醒各方，国家主权与安全绝不容妥协。
+
+李霖泰赞扬执法当局所采取的行动，并认为，我国须加强与菲律宾、印尼及泰国的安全合作，通过情报共享、协调巡逻及持续监控，以遏制各类跨境活动。
+
+他说，居住在我国海域地区或在当地工作的大马人，也可以充当边境管控部队的耳目。
+
+“国家边境不仅是地图上画出的线条，更是一个国家必须捍卫的尊严、主权与权利。
+
+“我们可以与邻国保持外交关系，也可以与国际社会维持良好关系，但在国家安全与主权课题上，绝无妥协余地。”
+
+他认为，我国需要一套防御系统，不仅在海陆空具备坚固的防御能力，也应拥有一道能捍卫国家战略利益的数码防线。
+
+KEYWORDS
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fed618e5ce740fa792b7f6b70afa03aa56451e8a3c0d9c-medium&q=75"></div>
+
+1h ago
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F2dca6775414c64ff9031d31dac197ac1699d4e2a7d4bc-medium&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fb6929ff9a104545b5db4318e625bf6bd67d111a265e9b-medium&q=75"></div>
+
+BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+
+Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+
+PORTAL KERJAYA BERNAMA
+
+BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+
+Close
+
+Para Pelanggan Yang Dihormati,
+
+Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+
+Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+
+Maklum balas yang diberikan adalah SULIT.
+
+Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+
+Sila klik pautan berikut:
+
+General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+
+Malaysian National News Agency
+
+Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
+
+[[click here]](https://bernama.com/man/news.php?id=2650098#) helpdesk[at]bernama.com
 
 
 ---
 ### 加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献
 
-*2026-12-14 16:23｜BERNAMA*
+*2026-12-14 16:23*
+
+|
+
+国际
+
+14/12/2026 04:23 PM
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F67f45e1e9f6221edabbf6fc49f62a5096b1fa794642b4&q=75"></div>
 
@@ -832,13 +398,61 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 安华肯定马丁在创立二十国集团（G20）的过程中起到关键作用，也是为全球最贫困国家争取债务减免的坚定倡导者。
 
-標籤：加拿大前总理马丁逝世 · 安华缅怀挚友及其贡献、news malaysia
+KEYWORDS
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64-medium&q=75"></div>
+
+3h ago
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6-medium&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe5028bc038407629958689f781a0047266bc6d3198c18-medium&q=75"></div>
+
+BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+
+Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+
+PORTAL KERJAYA BERNAMA
+
+BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+
+Close
+
+Para Pelanggan Yang Dihormati,
+
+Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+
+Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+
+Maklum balas yang diberikan adalah SULIT.
+
+Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+
+Sila klik pautan berikut:
+
+General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+
+Malaysian National News Agency
+
+Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
+
+[[click here]](https://bernama.com/man/news.php?id=2647927#) helpdesk[at]bernama.com
+
+Post
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Ftwitter.svg&q=75"></div>
 
 
 ---
 ### 用户反映Meta旗下平台故障·Whatsapp面子书IG受影响
 
-*2026-12-14 16:24｜BERNAMA*
+*2026-12-14 16:24*
+
+|
+
+国际
+
+14/12/2026 04:24 PM
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F4f12369e444e0c33b14c923623e28b315ea143b30066c&q=75"></div>
 
@@ -848,19 +462,69 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 尽管这次服务中断的规模和受影响的平台尚不明确，但实时监测网络服务故障的网站Downdetector已录得用户通报数量激增。
 
-標籤：用户反映Meta旗下平台故障·Whatsapp面子书IG受影响、news malaysia
+KEYWORDS
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fa8fd7039a80d4e4369a22a98bd85d99266c02710f0cc8-medium&q=75"></div>
+
+1h ago
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F831bc11a99fd4eee692a2cd6780d312e5ee5bb2f72b3d-medium&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fimg_350x219_23.jpg&q=75"></div>
+
+BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+
+Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+
+PORTAL KERJAYA BERNAMA
+
+BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+
+Close
+
+Para Pelanggan Yang Dihormati,
+
+Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+
+Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+
+Maklum balas yang diberikan adalah SULIT.
+
+Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+
+Sila klik pautan berikut:
+
+General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+
+Malaysian National News Agency
+
+Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
+
+[[click here]](https://bernama.com/man/news.php?id=2647857#) helpdesk[at]bernama.com
+
+Post
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Ftwitter.svg&q=75"></div>
 
 
 ---
 ### 拉赫蒙结束访问离马
 
-*2026-12-12 12:13｜BERNAMA*
+*2026-12-12 12:13*
+
+|
+
+国际
+
+12/12/2026 12:13 PM
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5f815765956867a5f5c05508e026d7276b1cc9c1e4dc3&q=75"></div>
 
 （雪邦12日马新社讯）塔吉克斯坦总统拉赫蒙结束对马来西亚为期3天的正式访问，今日乘专机离马。
 
 拉赫蒙及代表团于早上11时登机，并由作为侍从部长的卫生部长拿督斯里祖基菲里阿末博士送行。
+
+塔吉克驻马大使阿尔达舍尔亦到场送行。
 
 拉赫蒙此行旨在加强双边关系，并放眼扩大两国在贸易、投资和再生能源等重点领域的合作。
 
@@ -878,13 +542,63 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 这是拉赫蒙第3次访马，他于2003年来马展开工作访问，并于2014年进行国事访问。
 
-標籤：拉赫蒙结束访问离马、news malaysia
+KEYWORDS
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fefcd81347d7b3453b50032adfc70fa0c6b292161edf2d-medium&q=75"></div>
+
+10h ago
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fad45d2e20a1416518da817e713455bf1671099ccbef20-medium&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5dca8de085e992332ea200947260b7546b28fd21d19c4-medium&q=75"></div>
+
+12h ago
+
+BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+
+Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+
+PORTAL KERJAYA BERNAMA
+
+BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+
+Close
+
+Para Pelanggan Yang Dihormati,
+
+Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+
+Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+
+Maklum balas yang diberikan adalah SULIT.
+
+Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+
+Sila klik pautan berikut:
+
+General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+
+Malaysian National News Agency
+
+Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
+
+[[click here]](https://bernama.com/man/news.php?id=2647118#) helpdesk[at]bernama.com
+
+Post
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Ftwitter.svg&q=75"></div>
 
 
 ---
 ### 安华：大马支持塔吉克提议·参与工业园及贸易物流枢纽
 
-*2026-12-11 18:07｜BERNAMA*
+*2026-12-11 18:07*
+
+|
+
+国际
+
+11/12/2026 06:07 PM
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F57860f39b70a24208234dd8ec3af7f746b1b9eaa0d750&q=75"></div>
 
@@ -918,13 +632,63 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 此外，安华赞赏拉赫蒙的领导能力和丰富经验，带领塔吉克迈向和平与经济发展，并促进贸易和投资，并向在场的拉赫蒙保证，大马将继续加强与该国的友好关系与合作。
 
-標籤：安华：大马支持塔吉克提议·参与工业园及贸易物流枢纽、news malaysia
+KEYWORDS
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fefcd81347d7b3453b50032adfc70fa0c6b292161edf2d-medium&q=75"></div>
+
+7h ago
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fad45d2e20a1416518da817e713455bf1671099ccbef20-medium&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5dca8de085e992332ea200947260b7546b28fd21d19c4-medium&q=75"></div>
+
+9h ago
+
+BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+
+Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+
+PORTAL KERJAYA BERNAMA
+
+BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+
+Close
+
+Para Pelanggan Yang Dihormati,
+
+Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+
+Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+
+Maklum balas yang diberikan adalah SULIT.
+
+Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+
+Sila klik pautan berikut:
+
+General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+
+Malaysian National News Agency
+
+Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
+
+[[click here]](https://bernama.com/man/news.php?id=2646783#) helpdesk[at]bernama.com
+
+Post
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Ftwitter.svg&q=75"></div>
 
 
 ---
 ### 马塔加强穆斯林世界合作 · 安华：齐推动阿富汗和平【视频】
 
-*2026-12-12 09:14｜BERNAMA*
+*2026-12-12 09:14*
+
+|
+
+国际
+
+12/12/2026 09:14 AM
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F27f7537133035338c831683bb0f420276b1b805098f92&q=75"></div>
 
@@ -944,13 +708,63 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 “让我们把握这个难得的机会，拉赫蒙总统在前苏联、中亚地区乃至塔吉克斯坦都拥有卓越的资历和丰富的经验。我们应借此机会分享他的经验，携手为穆斯林世界和国际社会做出贡献。”
 
-標籤：马塔加强穆斯林世界合作 · 安华：齐推动阿富汗和平【视频】、news malaysia
+KEYWORDS
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64-medium&q=75"></div>
+
+12h ago
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6-medium&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe5028bc038407629958689f781a0047266bc6d3198c18-medium&q=75"></div>
+
+13h ago
+
+BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+
+Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+
+PORTAL KERJAYA BERNAMA
+
+BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+
+Close
+
+Para Pelanggan Yang Dihormati,
+
+Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+
+Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+
+Maklum balas yang diberikan adalah SULIT.
+
+Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+
+Sila klik pautan berikut:
+
+General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+
+Malaysian National News Agency
+
+Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
+
+[[click here]](https://bernama.com/man/news.php?id=2646734#) helpdesk[at]bernama.com
+
+Post
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Ftwitter.svg&q=75"></div>
 
 
 ---
 ### 安华应拉赫蒙邀请明年出访 · 成大马首位首相官访塔吉克
 
-*2026-12-11 12:47｜BERNAMA*
+*2026-12-11 12:47*
+
+|
+
+国际
+
+11/12/2026 12:47 PM
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fbc1df181d6000309e7ea15a0cc5878fc6b1b7dd9309c0&q=75"></div>
 
@@ -980,93 +794,59 @@ MIMOS企业规划与策略组主任哈兹安马末博士说，此举旨在避免
 
 出席者包括外交部长拿督斯里莫哈末哈山、投资、贸易及工业部长拿督斯里佐哈里阿都干尼，以及经济部长阿克玛纳斯鲁拉。
 
-標籤：安华应拉赫蒙邀请明年出访 · 成大马首位首相官访塔吉克、news malaysia
+KEYWORDS
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F461a75277375f57801efd9e82014ef6f6b2a342855034-medium&q=75"></div>
 
----
-### PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”，树立移动交易新标杆
+32m ago
 
-*2026-12-23 16:26｜BERNAMA*
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium&q=75"></div>
 
-PU Prime 荣获 2026 年 Myfxbook“最佳移动
+1h ago
 
-毛里求斯埃本, Dec 23 (Bernama) -- 在分秒必争的市场中，交易者需要的不仅仅是进入金融市场的渠道， 更需要清晰的信息、充分的掌控力，以及一个能够跟上自身交易节奏的平台。 正是秉持这一理念，全球差价合约 (CFD) 经纪商 PU Prime 在 2026 年 Myfxbook 大奖中获评“最佳移动交易应用奖”，标志着其在持续打造更清晰、更直观交易体验的道路上迈出了重要一步。 数月前，PU Prime 于 2026 年 9 月推出了经过全面改版的旗舰移动交易应用，以践行其品牌倡议 “A Clearer Way to Trade”（更清晰的交易方式） 。
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584-medium&q=75"></div>
 
-Myfxbook 是成熟的在线交易分析与社区平台，截至 2026 年 8 月，其全球活跃用户已超过 500 万。 此次获奖让 PU Prime 的移动交易体验在国际交易社区中备受瞩目。 随着移动设备日益成为日常交易不可或缺的一部分，交易者对交易平台的期望也在不断变化。 具有竞争力的定价和高效的交易执行依然至关重要，但交易者能否便捷地获取信息、了解市场情况并管理自己的持仓，也变得同样重要。
+BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
 
-认识到这一趋势后，PU Prime 在着手改版应用时提出了一个核心问题：如何在不增加不必要复杂性的前提下，改善交易体验？
+Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
 
-PU Prime 并非只是为应用换个外观，而是着重重新思考交易者与平台的交互方式。 改版后的应用在更直观的界面中，整合了跟单交易 (Copy Trading)、持仓管理 (Position Management) 和整合式市场资讯等核心功能，旨在减少交易全程中的操作摩擦。 PU Prime 提供涵盖 1,000 多种交易工具的多资产产品，应用下载量超过 4,000 万次。重新设计的移动应用为交易者提供了更简便的账户与持仓管理方式。
+PORTAL KERJAYA BERNAMA
 
-Myfxbook 大奖依据经核实的交易者评价、真实交易账户数据、整体客户体验，以及 Myfxbook 专家小组的评估，对经纪商进行评选。 对 PU Prime 而言，此次获奖不仅是一项行业荣誉， 更体现了围绕交易者需求开展技术研发的重要性——真正有意义的改进超出视觉设计的范畴，延伸至日常交易体验。
+BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
 
-“我们认为，对交易者而言，一款交易应用的真正价值体现在日常使用的点滴之中，无论是查看持仓、跟踪市场动态，还是判断是否需要采取行动，” PU Prime 董事总经理 Daniel Bruce 表示， “在着手设计用户界面和用户体验之前，我们首先明确了需要改进的环节，并重点考虑如何让交易者的交易体验更加直观、流畅。”
+Close
 
-更清晰的前行之路 迈入 2027 年之际，这一奖项并非 PU Prime 努力的终点，而是朝着简化交易体验这一更宏大目标迈出的又一步。 PU Prime 将持续的技术创新与以用户为中心的优化作为发展战略的核心，始终致力于构建一个能够与现代交易者需求同步演进的交易生态系统。
+Para Pelanggan Yang Dihormati,
 
-因为在日益复杂的金融世界中，更好的交易体验并不一定意味着更多功能， 而是让交易者更容易获取真正重要的信息和功能。 这正是 PU Prime 对 “A Clearer Way to Trade”（更清晰的交易方式） 的愿景。
+Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
 
-PU Prime 成立于 2015 年，是全球领先的金融科技公司，也是值得信赖的 差价合约经纪商 。 目前，公司提供的受监管金融产品涵盖外汇、大宗商品、指数、股票和债券。 PU Prime 业务遍及 100 多个国家和地区，应用下载量超过 4,000 万次；公司提供创新的交易平台和整合式跟单交易功能，助力全球交易者满怀信心地实现财务成功。
+Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
 
-本公告所附照片可通过以下链接获取： http://www.globenewswire.com/NewsRoom/AttachmentNg/68ce6a09-a442-49d5-91ae-57638393907d
+Maklum balas yang diberikan adalah SULIT.
 
-SOURCE: Pacific Union Seychelles Limited
+Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
 
-DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article.
+Sila klik pautan berikut:
 
-標籤：PU Prime 荣获 2026 年 Myfxbook“最佳移动交易应用奖”、树立移动交易新标杆、news malaysia
+General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
 
+Malaysian National News Agency
 
----
-### YYForce (NASDAQ: YFOR) 任命 Ren Diao 博士为首席架构官，全面加速集团 AI 转型
+Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
 
-*2026-12-23 14:14｜BERNAMA*
-
-YYForce (NASDAQ: YFOR) 任命 Ren Diao 博士为
-
-这位前 QuikBot 联合创始人、剑桥大学校友将掌舵 YYForce 技术架构，统筹整合集团物理 AI、机器人中间件及智能体 AI 基础设施
-
-新加坡, Dec 23 (Bernama) -- YYForce Inc. (NASDAQ: YFOR)（以下简称“YYForce”或“公司”）是一家业务遍及亚洲和中东地区、AI 赋能的一线劳动力、机器人及设施解决方案提供商，今日宣布任命 Ren Diao 博士为首席架构官。在这一新设立的高管职位上，Diao 博士将主导集团的技术升级路线图，推动 YYForce 旗下的软件、劳动力及机器人生态系统向全面 AI 集成架构转型。
-
-Diao 博士拥有十余年工程和研发管理经验，深耕物理 AI、云原生架构及自主机器人集群编排领域。加入 YYForce 之前，他曾担任 QuikBot Technologies Pte. Ltd. 的联合创始人兼首席科学家，主导设计了面向异构机器人集群的零信任编排与治理平台，该平台已部署于新加坡、阿联酋及日本的楼宇和城市级应用场景。在他的技术领导下，QuikBot 在 South Beach Singapore 启动商业运营，与 Suntec City、One North、Mapletree Business City 和 Punggol Digital District 签署智慧园区谅解备忘录，获评“2025 年 SLA 年度中小企业物流合作伙伴”，并入选 The Robot Report“2025 值得关注百家机器人初创企业”(100 Robotics Startups to Watch 2025) 榜单。
-
-此前，Diao 博士曾历任多项高级技术管理职务，包括 Shenzhen Moying Robotics Technology Co., Ltd. 研发副总裁、Guangdong Anda Automation Solutions Co., Ltd. 联席首席技术官兼研究院副院长，以及 Candela (Shenzhen) Technology Innovate Co., Ltd. 软件工程副总裁。在 Candela 任职期间，他构建了云端与机器人软件平台，助力该公司随后被 Yuhetian Environment (SZSE: 300815) 收购。在职业生涯早期，他曾于伦敦 Wandera 担任数据科学总监，负责大规模实时流分析与异常检测系统。
-
-他拥有阿伯里斯特维斯大学计算机科学博士学位、伯明翰大学互联网软件系统硕士学位（优异成绩），以及剑桥大学计算机科学学士和硕士学位。作为模糊系统、特征选择和集成学习领域的资深学者，其学术成果已被引用超过 1,200 次；近期研究聚焦于视觉-语言-动作 (VLA) 模型以及面向具身 AI 的垂直领域基础模型蒸馏。
-
-YYForce 董事长兼首席执行官 Mike Fu 表示：“我们非常高兴 Ren Diao 博士加入 YYForce 高管团队。随着我们在全球不断扩大机器人部署规模、拓展数字化楼宇平台及一线劳动力解决方案，拥有一位兼具云原生软件和物理 AI 专业知识的世界级架构师至关重要。他在机器人中间件和智能体 AI 基础设施方面的深厚专业知识，将帮助我们整合技术栈，推动 YYForce 的 AI 赋能业务增长迈入新阶段。”
-
-YYForce 首席架构官 Ren Diao 博士表示：“YYForce 已在亚洲及中东地区构建起涵盖五星级酒店服务、设施管理及商用机器人的强大运营网络。我期待与 Mike 及工程团队紧密合作，打造一个统一、可扩展的架构。由此将中间件、云服务与智能体 AI 深度融合，使我们的各个平台与机器人集群作为单一的智能、可部署生态系统运转。”
-
-在 YYForce，Diao 博士将负责集团核心平台的架构整合，涵盖 YY Circle、Yolara AI、24iFM 以及机器人即服务 (RaaS) 业务。他还将建立标准化、合规级 AI 基础设施，以支持不断扩展的企业部署。
-
-YYForce Inc. (NASDAQ: YFOR) 是一家 AI 赋能的劳动力解决方案与综合设施管理服务提供商，业务遍及亚洲及其他地区。公司以“通过 AI、机器人技术及综合劳动力解决方案变革一线工作”为使命，将人员、智能软件与商用机器人整合为一个互联生态。其业务组合涵盖智能劳动力匹配 (YY Circle、Yolara AI)、数字物业管理 (24iFM)，以及服务机器人的部署、租赁与维护，以及人形机器人的研发，服务于酒店、设施管理、零售、物流及其他以一线员工为主导的行业。秉持“开创人与智能技术共同发展的未来工作模式”的愿景，YYForce 帮助企业提升生产力、改善日常体验，并打造更智能、更可持续的员工队伍。
-
-如需了解更多信息，请访问 https://www.yyforce.ai 。
-
-本新闻稿包含《1933 年证券法》（修订版）第 27A 条及《1934 年证券交易法》（修订版）第 21E 条所定义的前瞻性陈述，包括关于公司技术路线图、AI 集成计划及未来增长的陈述。这些陈述基于当前预期，并受各种风险和不确定性影响，可能导致实际结果与预期存在重大差异，包括公司整合其技术平台与机器人业务的能力；技术研发的成本、进度与成败；高管团队过渡与人才留任；网络安全与数据保护要求；对第三方硬件、软件及云服务提供商的依赖；客户对 AI 赋能服务的采纳率；以及公司最新 20-F 表格年度报告“风险因素”(Risk Factors) 部分及其向美国证券交易委员会提交的其他文件中所述的其他风险。文中提及的第三方公司、组织及奖项仅供参考，并不代表相关方提供背书或存在合作关系。除法律要求外，公司无义务更新前瞻性陈述。
-
-投资者关系部 电子邮箱：ir@yyforce.ai 网站： https://www.yyforce.ai
-
-此公告随附的照片可在以下网址查看： https://www.globenewswire.com/NewsRoom/AttachmentNg/b24cf63e-c7e2-45c5-8a42-897775291e33
-
-SOURCE: YYForce Inc.
-
-標籤：全面加速集团 AI 转型、news malaysia
+[[click here]](https://bernama.com/man/news.php?id=2646732#) helpdesk[at]bernama.com
 
 
 ---
 ### Parabilis Medicines 启动 Zolucatetide 治疗硬纤维瘤的全球 3 期 Pedestal 注册临床试验
 
-*2026-12-18 18:24｜BERNAMA*
+*2026-12-18 18:24*
 
-Parabilis Medicines 启动 Zolucatetide 治疗硬
+_Zolucatetide 是首个且唯一直接靶向 β-catenin:TCF 相互作用的抑制剂，有望成为首款直接靶向硬纤维瘤致病驱动因子的治疗药物_
 
-Zolucatetide 是首个且唯一直接靶向 β-catenin:TCF 相互作用的抑制剂，有望成为首款直接靶向硬纤维瘤致病驱动因子的治疗药物
+_PEDESTAL 试验基于 1/2 期研究数据开展，据这些数据显示，在 32 周时间节点上，客观缓解率达到 72.2%，且安全性和耐受性表现良好；3 期试验主要结果预计于 2029 年公布_
 
-PEDESTAL 试验基于 1/2 期研究数据开展，据这些数据显示，在 32 周时间节点上，客观缓解率达到 72.2%，且安全性和耐受性表现良好；3 期试验主要结果预计于 2029 年公布
-
-Zolucatetide 进入注册临床开发阶段，标志着重大科学里程碑的到来 —— 三十余年来一直被认为无成药性的靶点终于有望开发出治疗药物
+_Zolucatetide 进入注册临床开发阶段，标志着重大科学里程碑的到来_ _——_ _三十余年来一直被认为无成药性的靶点终于有望开发出治疗药物_
 
 马萨诸塞州剑桥市, Dec 18 (Bernama) -- Parabilis Medicines (Nasdaq: PBLS) 是一家临床阶段生物制药公司，致力于攻克素来无成药性的靶点，为重疾患者开发卓越药物。该公司今日宣布启动 PEDESTAL 试验，这是其首个全球 3 期注册临床试验，旨在评估 zolucatetide 对硬纤维瘤患者的疗效。Zolucatetide 是该公司的核心在研 Helicon® 药物，也是首个且唯一直接抑制 β-catenin:TCF 相互作用（这一相互作用此前极难靶向）的药物。
 
@@ -1084,7 +864,11 @@ Zolucatetide 还表现出良好的安全性和耐受性特征，治疗相关不�
 
 Zolucatetide 已获得 FDA 授予的用于治疗硬纤维瘤的快速通道资格和罕用药资格。1/2 期试验目前仍在进行中，研究人员正持续对硬纤维瘤患者进行随访，并评估 zolucatetide 在其他由 Wnt/β-catenin 信号通路异常驱动的疾病中的疗效，这些疾病包括家族性腺瘤性息肉病 (FAP)、造釉细胞型颅咽管瘤 (ACP)、肝细胞癌 (HCC) 以及多种其他类型的肿瘤。
 
+关于硬纤维瘤
+
 硬纤维瘤是起源于结缔组织的局部浸润性软组织肿瘤，具有侵袭性且易复发，常导致慢性疼痛、活动受限、身体畸形和器官功能障碍。据估计，仅在美国就有约 30,000 名硬纤维瘤患者，其中约 11,000 人正在接受积极治疗；放眼全球，巨大的治疗需求亟待满足。硬纤维瘤通常发生于年轻人，以女性为主，许多患者需要长期或间歇性治疗。Wnt/β-catenin 通路激活突变是硬纤维瘤的致病驱动因子，但目前尚无获批疗法能够直接靶向该疾病的潜在生物学机制。
+
+关于 Zolucatetide
 
 Zolucatetide 是一款处于研究阶段的同类首创药物，也是目前唯一能够直接抑制 β-catenin 与 T 细胞因子 (TCF) 家族转录因子之间相互作用的药物。这种相互作用已被基因研究证实是多种癌症及其他严重疾病的驱动因子，但长期以来一直被认为是无成药性的靶点。Zolucatetide 依托 Parabilis 公司的 Helicon® 肽平台开发，旨在通过直接靶向 Wnt/β-catenin 通路中的关键下游节点——β-catenin，阻止致病基因的激活。该方法有望解决 Wnt/β-catenin 信号通路异常问题，而不受导致通路激活的上游 APC 或 β-catenin 突变的影响，从而有可能克服针对该通路更上游环节的治疗方法所存在的一项关键局限。
 
@@ -1094,6 +878,8 @@ Zolucatetide 的疗效目前正在接受一项 1/2 期临床试验 ( NCT05919264
 
 Parabilis Medicines (Nasdaq: PBLS) 是一家临床阶段生物制药公司，致力于攻克长期被认为无成药性且具有重要生物学意义的靶点，为重疾患者开发卓越药物。该公司开创了一类新型 α-螺旋肽——Helicons®，能够调节传统药物历来无法触及的细胞内蛋白。该公司的核心在研药物 zolucatetide 是首个且唯一直接抑制 β-catenin:TCF 相互作用的药物。这种相互作用是 Wnt/β-catenin 通路的核心节点，数十年来一直令药物研发人员束手无策。目前对 zolucatetide 疗效开展评估的研究项目包括一项针对硬纤维瘤的 3 期临床试验，以及一项针对多种其他 Wnt/β-catenin 驱动型疾病（包括家族性腺瘤性息肉病 (FAP)、造釉细胞型颅咽管瘤 (ACP)、肝细胞癌 (HCC) 以及其他罕见和常见实体瘤适应症）的 1/2 期临床试验。除 zolucatetide 外，Parabilis 还在推进后续的 β-catenin 降解剂项目，并继续开发基于 Helicon 平台、针对其他难以攻克靶点的项目，包括前列腺癌中的 ERG 和变构 ARON。公司相信，这些药物有望为患者的生活带来重大改变。如需了解更多信息，请浏览 www.parabilismed.com 或在 LinkedIn 上关注我们。
 
+前瞻性陈述
+
 本新闻稿包含《1933 年证券法》（修订版）第 27A 条及《1934 年证券交易法》（修订版）第 21E 条所定义的“前瞻性陈述”。除历史事实外，所有陈述均为前瞻性陈述。这些陈述包括但不限于关于以下内容的明示或暗示陈述：zolucatetide 治疗硬纤维瘤的 PEDESTAL 3 期临床试验的设计、受试者招募、开展情况及时间安排（包括预计于 2029 年公布的主要试验结果）；我们与美国 Food and Drug Administration (FDA) 就注册临床开发的剂量和给药方案、试验设计和主要终点进行的沟通；zolucatetide 正在进行的 1/2 期试验，包括对受试者的持续随访；zolucatetide 的潜在治疗获益、安全性、耐受性和差异化优势，以及其扩大潜在获益患者群体的潜力；快速通道资格和罕用药资格的潜在益处；zolucatetide 在其他适应症（包括 FAP、ACP、HCC 和其他 Wnt 驱动型肿瘤）中的开发；我们的战略、计划和目标。
 
 “预期”、“相信”、“继续”、“可能”、“估计”、“期望”、“打算”、“或许”、“计划”、“潜在”、“预测”、“预计”、“应该”、“目标”、“将”、“会”等词和类似的表达方式旨在识别前瞻性陈述，尽管并非所有前瞻性陈述都包含这些识别词。
@@ -1102,19 +888,13 @@ Parabilis Medicines (Nasdaq: PBLS) 是一家临床阶段生物制药公司，致
 
 如需进一步了解这些风险及其他相关风险，请参阅我们截至 2026 年 9 月 30 日的季度报告（10-Q 表格）中的“Risk Factors”章节，以及我们随后向美国证券交易委员会提交的文件。本新闻稿中包含的任何前瞻性陈述仅代表截至本新闻稿发布之日的情况。除非法律要求，无论是由于新信息、未来事件或其他原因，我们均不承担更新或修改任何前瞻性陈述的义务。
 
-投资者联系人 Kristen Kelleher investors@parabilismed.com
-
-SOURCE: Parabilis Medicines, Inc.
-
-標籤：news malaysia
+联系人
 
 
 ---
 ### YYForce (NASDAQ：YFOR) 在新加坡推出 AI 无人机外立面清洗服务
 
-*2026-12-18 17:53｜BERNAMA*
-
-YYForce (NASDAQ：YFOR) 在新加坡推出 AI 无
+*2026-12-18 17:53*
 
 旗下子公司 FacadeVision AI 完成首个商业项目落地，无需屋顶锚点即可将作业时间缩短 33%–50%
 
@@ -1122,41 +902,127 @@ YYForce (NASDAQ：YFOR) 在新加坡推出 AI 无
 
 依托传统绳索作业领域约六年的运营经验，FacadeVision AI 合资团队 (由 YYForce 与 Integral Cleaning 按 70:30 比例组建) 部署了专业高空清洗无人机，以解决传统建筑外墙维护在安全性、基础设施及效率方面的局限。
 
+现场效率与商业可扩展性
+
 在首个有地住宅太阳能电池板清洗项目中，FacadeVision AI 无人机系统在 1 小时内完成了全部实际清洗工作。包含运输、进场调动与设备架设在内的全流程端到端作业，耗时约 2 小时。相比之下，同类范围的传统绳索作业通常需要 3 至 4 小时 (其中绳索架设约 1 小时、清洗 1 至 2 小时、撤收约 1 小时)，总作业时间缩短了 33% 至 50%。
 
 当拓展至规模更大的商业物业时，FacadeVision AI 预估，传统绳索作业需要 10 个工作日的幕墙或太阳能清洗项目，采用无人机技术有望在 4 至 5 个工作日内完成（含进场调动及雨天等天气缓冲），项目工期预计可缩短 50% 至 60%。
 
+新加坡建筑业与太阳能领域的广阔市场机遇
+
 FacadeVision AI 的推出，正值新加坡对自动化建筑维护和清洁能源运维的结构性需求不断增长之际：
 
-標籤：news malaysia
+* 强制性定期外立面检查 (PFI)： 根据新加坡建设局 (BCA) 的 PFI 制度，楼龄超过 20 年且高度超过 13 米的建筑必须每七年接受一次强制性外立面检查，其中包括对建筑外立面进行 100% 目视检查；经认证的无人驾驶航空系统 (UAS) 获认可用于安全、高效的航拍数据采集。 * 高密度高层建筑存量： 新加坡全岛拥有超过 10,000 栋组屋，以及数千座高层商业大厦、酒店、公寓和工业设施。如此密集的垂直城市环境，需要持续进行外墙清洗、重新粉刷前的准备工作及预防性维护。 * 屋顶太阳能快速扩张： 新加坡已提前实现最初设定的 2 吉瓦峰值 (GWp) 太阳能目标，并将全国太阳能部署目标上调至 2030 年达到 3 GWp、2035 年达到 4 GWp，覆盖超过 5,300 栋配备太阳能设施的 HDB 组屋、商业建筑屋顶、工业园区及有地住宅。随着装机容量不断增长，定期清洗太阳能电池板对于保障资产发电收益变得愈发重要。据国际能源署 (International Energy Agency) 光伏发电系统项目统计，太阳能电池板上积聚的污垢与污染物预计会导致全球约 4% 至 7% 的太阳能发电损失。
+
+相比传统绳索作业的关键运营优势 * 提升作业安全并减轻疲劳： 无人机作业大幅减少了技术人员在高处亲自作业、长时间悬空以及直接暴露于阳光下的需要。通过轮换多名持证无人机飞手，FacadeVision AI 能够在较长时间内保持高专注度与高产能，同时降低身体劳损。 * 降低锚点基建成本： 建筑物若无合适的屋面锚点，在开展绳索作业前，通常需要实施成本高昂的钻孔、锚点安装工程，并且还要取得专业工程师 (PE) 认证背书。无人机清洗无需进行此类结构改造，只需配备合格人员、落实场地安全规范并取得新加坡民航局 (CAAS) 相应审批即可作业。 * 改善可达性并保护物业： 由于无人机不会对屋顶结构施加物理重量，因此可安全清洗脆弱屋顶、玻璃雨棚及复杂建筑构件，同时降低结构或外立面受损风险，从而扩大清洗覆盖范围，使常规太阳能电池板维护更具可行性。
+
+可在此观看 FacadeVision AI 在另一项目中利用无人机清洗玻璃雨棚的短视频： https://www.youtube.com/shorts/HM1A65SFjUk
+
+YYForce 董事长兼集团首席执行官 Mike Fu 表示：“_在新加坡完成首个无人机清洗项目，是将实用型机器人技术与 AI 引入日常设施管理的重要里程碑。凭借六年来积累的一线绳索作业经验，我们的团队清楚传统作业方式的短板所在。虽然传统绳索作业在专项整改和重型工程中仍不可或缺，但无人机技术为新加坡各地的业主提供了一种更安全、更快速、更具可扩展性的日常外立面和太阳能电池板维护解决方案。_”
+
+展望未来，FacadeVision AI 计划将符合 CAAS 规范的无人机清洗与检测服务拓展至新加坡的商业写字楼、酒店物业、工业设施、公共组屋社区及住宅开发项目。
+
+关于 FacadeVision AI Pte. Ltd.
+
+FacadeVision AI Pte. Ltd. 是 YYForce Inc. 与 Integral Cleaning 在新加坡成立的合资企业，专注于提供无人机辅助及 AI 驱动的外立面检测、外墙清洗和太阳能电池板维护解决方案。
+
+关于 YYForce Inc.
+
+YYForce Inc. (NASDAQ：YFOR) 是一家 AI 赋能的劳动力解决方案与综合设施管理服务提供商，业务遍及亚洲及其他地区。公司以“通过 AI、机器人技术及综合劳动力解决方案变革一线工作”为使命，将人员、智能软件与商用机器人整合为一个互联生态。其业务组合涵盖智能劳动力匹配 (YY Circle、Yolara AI)、数字物业管理 (24iFM)，以及服务机器人的部署、租赁与维护，以及人形机器人的研发，服务于酒店、设施管理、零售、物流及其他以一线员工为主导的行业。秉持“开创人与智能技术共同发展的未来工作模式”的愿景，YYForce 帮助企业提升生产力、改善日常体验，并打造更智能、更可持续的员工队伍。
+
+如需了解更多信息，请访问 https://www.yyforce.ai 。
+
+安全港声明
+
+本新闻稿包含经修订的《1933 年证券法》第 27A 条及经修订的《1934 年证券交易法》第 21E 条所界定的前瞻性陈述，包括大型项目预估节省时间、无人机清洗与检测的市场需求，以及 FacadeVision AI 在新加坡扩展服务的计划。这些陈述基于当前预期，并受各种风险和不确定性影响，可能导致实际结果与预期存在重大差异，包括取得并维持新加坡民航局及其他监管审批；天气与现场条件；无人机设备的性能、可靠性与安全性；与空中作业相关的责任及保险风险；对公司合资伙伴的依赖；客户接受度；竞争；以及公司最新 20-F 表格年度报告“风险因素”部分及其向美国证券交易委员会提交的其他文件中所述的其他风险。大型项目的时间节省估算基于单一已完成项目及管理层假设，实际结果可能有所不同。公司网站、YouTube 频道或本新闻稿提及的任何视频中所包含或可通过其访问的信息，均不并入本新闻稿，亦不构成本新闻稿的一部分。除法律要求外，公司无义务更新前瞻性陈述。
+
+投资者关系
 
 
 ---
 ### Xoople 与 Multiverse Computing 宣布建立战略合作，推进 AI 驱动的地球智能
 
-*2026-12-18 18:03｜BERNAMA*
+*2026-12-18 18:03*
 
-致力于构建下一代地球数据基础设施 Earth’s System of Record™ 的 ，与欧洲领先的人工智能科技公司 今日宣布建立战略合作，以加速开发 AI 驱动的地球智能解决方案。
+|
 
-马德里, Dec 18 (Bernama) --
+商讯
 
-Multiverse Computing
+18/12/2026 06:03 PM
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fimg_825x516_23.jpg&q=75"></div>
+
+马德里, Dec 18 (Bernama) -- 致力于构建下一代地球数据基础设施 Earth’s System of Record™ 的 Xoople ，与欧洲领先的人工智能科技公司 Multiverse Computing 今日宣布建立战略合作，以加速开发 AI 驱动的地球智能解决方案。
 
 此次合作将 Xoople 在提供结构化、持续更新的地球数据方面的能力，与 Multiverse Computing 在高效 AI、模型压缩及先进优化算法方面的专长相结合。双方旨在共同赋能全球企业及政府机构，从地球数据中提取更大价值，理解物理世界的变化，并做出更明智的运营与战略决策。
 
-標籤：Xoople 与 Multiverse Computing 宣布建立战略合作、推进 AI 驱动的地球智能、news malaysia
+KEYWORDS
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64-medium&q=75"></div>
+
+12h ago
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6-medium&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe5028bc038407629958689f781a0047266bc6d3198c18-medium&q=75"></div>
+
+13h ago
+
+BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+
+Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+
+PORTAL KERJAYA BERNAMA
+
+BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+
+Close
+
+Para Pelanggan Yang Dihormati,
+
+Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+
+Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+
+Maklum balas yang diberikan adalah SULIT.
+
+Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+
+Sila klik pautan berikut:
+
+General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+
+Malaysian National News Agency
+
+Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
+
+[[click here]](https://bernama.com/man/news.php?id=2649617#) helpdesk[at]bernama.com
+
+Post
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Ftwitter.svg&q=75"></div>
 
 
 ---
 ### ​GTCFX 在迪拜举行 Golden Falcon Awards 2026 颁奖典礼，表彰年度成就
 
-*2026-12-18 11:14｜BERNAMA*
+*2026-12-18 11:14*
 
-​GTCFX 在迪拜举行 Golden Falcon Awards 2026
+|
+
+商讯
+
+18/12/2026 11:14 AM
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fimg_825x516_23.jpg&q=75"></div>
 
 阿联酋迪拜, Dec 18 (Bernama) -- 全球金融服务品牌 GTCFX 在 Dubai World Trade Centre 举办 Golden Falcon Awards 2026，汇聚了来自阿联酋及全球其他地区的逾千名嘉宾，向塑造了公司这一年的人士、合作关系与里程碑致意。
 
+年度回 顾
+
 一部特别制作的 2026 年度成就影片回顾了公司的发展历程。其中一项重要里程碑是获得 UAE Capital Market Authority (CMA) 颁发的 Category 1 牌照。首席执行官 Charbel Raffoul 与总经理 Abdulrahman Ahmed Al Ali 向嘉宾致辞，创始人 Jack Zheng 以线上方式出席。
+
+全球影响力人士 齐 聚
 
 贵宾包括 UAE Securities and Commodities Authority 前首席执行官 Mariam Al Suwaidi 博士；Cambodia Derivatives Exchange 董事 Wang Yu Lin 与首席执行官 Yu Pei Ju；以及阿联酋当地工商协会的代表。
 
@@ -1168,53 +1034,139 @@ GTCFX 共设 34 个奖项类别，表彰各领域的杰出贡献，所颁荣誉�
 
 GTCFX 总经理 Abdulrahman Ahmed Al Ali 表示：“每一个里程碑的背后，都有一段关于奉献、信任与协作的故事。”
 
+全球舞台
+
 当晚活动包括灯光秀、宝莱坞舞蹈、女高音 Ana Kovačević 带来的歌剧《卡门》表演、国际文化演出、幸运抽奖及 DJ 压轴演出。
+
+庆典之 外
 
 Golden Falcon Awards 体现了 GTCFX 的承诺：表彰成就，并礼赞塑造其发展历程的各方关系。今夜属于成就，2027 年属于雄心。
 
+关于 GTCFX
+
 GTCFX 成立于 2012 年，是一家全球多资产在线交易经纪商，业务覆盖 100 多个国家和地区，通过 MT4、MT5 及 GTC GO 移动应用提供参与金融市场的渠道。
 
+风险提 示
+
 场外衍生品与外汇交易涉及高风险，可能不适合所有投资者。
+
+媒体 联系 人
 
 电子邮箱： marketing@gtcfx.com
 
 网站： https://www.gtcfx.com/en-intl
 
+本公告所附照片可通过以下链接获取：
+
 SOURCE: GTC Global Trade Capital Co. Limited
 
-DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article.
+_ DISCLAIMER: BERNAMA MREM are not accountable for any causes of website defacement, misuse, or illegal activities connected to cryptocurrency, blockchain, tokenisation, or bitcoin. This material should not be considered as guidance or an opinion, as it does not constitute financial or investment advice. Use this information at your own risk; we are not liable for any losses or damages caused by the republication of this article._
 
-標籤：表彰年度成就、news malaysia
+--BERNAMA
+
+KEYWORDS
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F461a75277375f57801efd9e82014ef6f6b2a342855034-medium&q=75"></div>
+
+32m ago
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F61f68cec66a4a82a69f5fcd98efddde966937cd0e23c1-medium&q=75"></div>
+
+1h ago
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F5cbdb3bfae015bfc00795a43e2e1e4966b2a2d5721584-medium&q=75"></div>
+
+BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+
+Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+
+PORTAL KERJAYA BERNAMA
+
+BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+
+Close
+
+Para Pelanggan Yang Dihormati,
+
+Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+
+Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+
+Maklum balas yang diberikan adalah SULIT.
+
+Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+
+Sila klik pautan berikut:
+
+General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+
+Malaysian National News Agency
+
+Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
+
+[[click here]](https://bernama.com/man/news.php?id=2649507#) helpdesk[at]bernama.com
 
 
 ---
 ### AWING 深耕越南十年后战略焕新，推出六大解决方案生态体系，驱动业务增长
 
-*2026-12-17 19:16｜BERNAMA*
-
-AWING 深耕越南十年后战略焕新，推出
+*2026-12-17 19:16*
 
 越南河内, Dec 17 (Bernama) -- 在进入越南市场十年之际，Viet Nam AWING Technologies and Media Joint Stock Company (简称 AWING) 正式发布全新品牌定位：“Real-World Intelligence for Business Growth”（以真实世界智能，推动业务增长），并同步推出由四大商业解决方案与两大技术平台构成的六大解决方案生态体系。这套生态体系旨在增强消费者互动、优化营销活动，同时推动业务增长。
+
+从位置定向广告，到真实世界智能
 
 如今，企业越来越希望根据消费者的实际行为触达他们，因此，把数字化数据与真实世界触点打通，已成为一项关键竞争优势。品牌既要触达合适的受众，也要读懂消费者所处的具体情境，并把每一次互动转化为可衡量的业务成果。
 
 面对这一变化，AWING 正在突破位置定向广告的业务范畴，利用真实世界数据和消费者行为洞察拓展业务。AWING 的全新定位“Real-World Intelligence for Business Growth”（以真实世界智能，推动业务增长），体现了公司将数据、技术与线下场所网络相结合，帮助各品牌优化营销活动、提升业务表现的发展方向。
 
+六大解决方案，助力品牌实现业务增长
+
 AWING 的生态体系由四大商业解决方案构成：
 
-標籤：AWING 深耕越南十年后战略焕新、推出六大解决方案生态体系、驱动业务增长、news malaysia
+* AWING Location-Based Intelligence（位置定向智能）： 通过场景化广告和广泛的场所网络，帮助各品牌根据消费者的位置和真实世界情境触达目标人群。 * AWING Retail Media & Activation（零售媒体与激活）： 借助产品试用、优惠券、促销等零售激活手段，将营销传播与店内购物行为打通。 * AWING Measurement（效果衡量）： 通过到店访问、品牌提升、转化情况及对销售的影响，衡量营销活动效果。 * AWING Insights（洞察）： 提供有关消费者行为、市场趋势和地理位置的深度数据与分析，为品牌制定战略提供支持。
+
+支撑上述解决方案的是两大技术平台： * AWING Network（网络）： 连接并规范线下场所网络、基础设施及现实场景中的广告资源。 * AWING Ads Manager（广告管理平台）： 为大规模位置定向广告活动提供智能规划、管理、监测和优化服务。
+
+六大解决方案共同构成一个综合生态体系，涵盖消费者研究、触点选择、媒体执行、店内激活和效果衡量。两大技术平台则提供基础设施，支撑资源连接、运营标准化和规模化部署。
+
+通过战略合作，构建长期价值
+
+AWING 将合作视为增长战略的关键驱动力。公司旨在整合在线下场所、基础设施、技术和执行方面各具优势的合作伙伴，拓展自身网络，并为多个利益相关方创造价值。
+
+谈及这一方向， AWING 首席执行官 Vu Thanh Cong 先生表示 ：“每个合作伙伴都拥有自己的优势、经验和目标。但只要我们找到共同利益，就能创造出远超任何一方单独行动所能实现的价值和机遇。”
+
+AWING 的全新定位和六大解决方案生态体系，标志着公司在越南发展十年后进入下一阶段。在位置定向广告业务的基础上，AWING 正不断拓展自身在数据、技术和合作伙伴关系方面的能力，致力于连接实体世界与业务增长，让营销活动更加贴合消费者行为，并带来可衡量的业务成果。
+
+关于 AWING
+
+Viet Nam AWING Technologies and Media Joint Stock Company (简称 AWING) 是越南移动位置定向广告领域的先行企业。以“Real-World Intelligence for Business Growth”（以真实世界智能，推动业务增长）为定位，AWING 整合数据、技术、线下场所网络及合作伙伴资源，帮助企业触达消费者、增强互动并提升业务表现。
+
+官网： https://awing.vcn/en
+
+媒体联系信息 Viet Nam AWING Technologies and Media Joint Stock Company (简称 AWING) 电子邮箱： contact@awing.vn
+
+SOURCE: Viet Nam AWING Technologies and Media Joint Stock Company --BERNAMA
 
 
 ---
 ### 国际关注度大幅攀升，昭示阿根廷新机遇
 
-*2026-12-17 11:26｜BERNAMA*
+*2026-12-17 11:26*
+
+商讯
+
+17/12/2026 11:26 AM
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fimg_825x516_23.jpg&q=75"></div>
 
 伦敦, Dec 17 (Bernama) -- 国际居留与公民身份咨询机构 Henley & Partners 已在布宜诺斯艾利斯开设新办事处；2026 年 1 月至 11 月， 阿根廷 在该机构全球咨询量中位列第三，仅次于 葡萄牙 和 澳大利亚 。新办事处将帮助具有跨境流动能力的投资者和企业家对接当地专业资源、发掘当地机遇，同时协助阿根廷家庭了解已有的国际 居留 与 公民身份 选项。
 
 该机构自有数据显示，10 月有关阿根廷的咨询量较 9 月激增 131%，凸显国际投资者对该国关注度的大幅上升。这一数字反映的是对一项尚未开放的公民身份选项的初步兴趣，而非正式申请、经核实的迁居计划或资金承诺。
 
 Henley 在全球设有 70 多家办事处 ，已为逾 3 万名客户提供服务，并为这些交流带来全球视角。其 政府咨询业务 涵盖 20 多项委托，已在全球协助吸引逾 150 亿美元外国直接投资。就该机构提供咨询的各国居留与公民身份 选项 而言，2026 年 1 月至 11 月，该机构收到来自 115 个以上不同国籍人士的申请，涉及 50 多个项目，其中美国籍申请人的数量最多。
+
+全球对企业家财富的竞逐
 
 更宏观的背景是，各国政府正加紧争取私人资本背后的企业家和企业。在地缘政治局势紧张、经济前景不明朗的背景下，该机构发现，寻求备选方案的家庭对阿根廷及其邻国乌拉圭、智利和巴拉圭的兴趣日益浓厚；这些家庭希望拥有第二居所，或在形势变化时能够灵活迁居。
 
@@ -1226,10 +1178,378 @@ Henley & Partners 管理合伙人兼政府咨询业务主管 Philippe Amarante �
 
 国际先例可供参考。据 葡萄牙移民与边境事务局 (SEF) 统计，2012 年 10 月至 2023 年 9 月，该国投资者居留项目录得 73.2 亿欧元投资。与此同时， 新西兰移民局 (Immigration New Zealand) 报告称，2025 年 4 月至 2026 年 11 月，其 Active Investor Plus Visa 项下承诺投资额达 32.3 亿新西兰元。
 
+将国际关注转化为本地机遇
+
 Henley & Partners 拉丁美洲董事总经理 Michel Soler 提到，布宜诺斯艾利斯办事处的设立，是该机构为加强在拉美主要市场布局而作出的深思熟虑的战略决策。他表示：“资本可以迅速跨境流动；信任的建立则需要更长时间。国际客户需要在当地找到可以信赖的人，阿根廷家庭也理应拥有同等机会，获取海外发展机遇。我们相信，未来几年，对第二居所以及在区域内灵活迁居的需求将持续增长。我们来这里不只是开设一个办事处，更是为了打开大门——而且是双向的。”
 
 布宜诺斯艾利斯办事处由 Belén Gutiérrez Eguía 领导，于 12 月 15 日举行一场不对外开放的合作伙伴招待会，庆祝办事处启用，并将与阿根廷银行、法律、税务和商业领域的专业人士密切合作。“国际网络的实力，取决于它在本地建立的关系。阿根廷拥有专业能力、创业活力和机遇；我们的角色是把这些优势与国际关注衔接起来。但牵线搭桥只是起点——真正的价值在于我们携手共创的成果。”
 
-SOURCE: HENLEY & PARTNERS GROUP HOLDINGS LTD
+媒体联络
 
-標籤：国际关注度大幅攀升、昭示阿根廷新机遇、news malaysia
+
+---
+### 第 21 届 PropertyGuru 亚洲不动产奖总决赛，树立了横跨 13 个多元且富有弹性的市场的卓越地产标准
+
+*2026-12-16 15:54*
+
+2026 年 PROPERTYGURU 亚洲不动产奖系列落幕，GUOCOLAND 荣获最佳开发商（亚洲），CHENG HSING YAO 获颁 PROPERTYGURU 标志性人物奖
+
+曼谷, Dec 16 (Bernama) -- 第 21 届 PropertyGuru 亚洲不动产奖总决赛于曼谷 The Athenee Hotel, a Luxury Collection Hotel 举行，在 80 多个备受瞩目的奖项类别中树立了卓越标准。
+
+2026 年 PropertyGuru 亚洲不动产奖系列活动的压轴盛典，汇聚了来自亚太地区 13 个房地产市场的获奖者，表彰在不断变革的全球市场中树立卓越标准的开发商和设计师。
+
+新加坡 GuocoLand 摘得当晚最高荣誉——最佳开发商（亚洲）。GuocoLand 集团首席执行官 Cheng Hsing Yao 获颁 PropertyGuru 标志性人物奖，以表彰其对行业的杰出贡献。
+
+印度尼西亚企业以 14 项大奖领跑各市场，其中 Paramount Land 荣获最佳商业开发商（亚洲）。中国香港和澳门以 11 项大奖紧随其后，Henderson Land Development Company Limited 获颁最佳可持续发展开发商（亚洲），旗下 Central Yards 项目更是包揽多个类别奖项。
+
+泰国和新加坡各获 10 项大奖，泰国由 Proud Real Estate 领衔，荣获最佳豪宅开发商（亚洲）。新加坡的获奖成果包括 GuocoLand 所获奖项，以及 UOL Group Limited 荣获的最佳酒店开发商（亚洲）奖和 Jean Yip Developments 荣获的最佳精品住宅/有地住宅开发商（亚洲）奖。
+
+菲律宾和马来西亚各获 7 项，菲律宾由 Cebu Landmasters, Inc. 领衔，斩获最佳住宅/有地住宅开发商（亚洲）和最佳精品开发商（亚洲）；马来西亚由 JLand Group 领衔，获评最佳城镇开发商（亚洲）。
+
+中国大陆获 6 项，澳大利亚获 5 项，其中包括 OSK Property 获评最佳生活方式开发商（亚洲）。越南获 4 项，日本 2 项，斯里兰卡 2 项。
+
+评审团由 GroupGSA Vietnam 总经理 Thien Duong 领衔，成员包括：Ajai A Kapoor (印度 360 degrees - Real Estate Services 首席执行官)；Cyndy Tan Jarabata (菲律宾 TAJARA Leisure & Hospitality Group Inc. 总裁) ；Datuk Ar. Ezumi Harzani Ismail (马来西亚 Malaysian Institute of Architects 2020-2022 年主席)；Dr. Nirmal De Silva (斯里兰卡 Paramount Realty 董事/首席执行官)；Eddie Guillemette (日本 Midori no Ki (MnK) 首席执行官)；Hendra Hartono (印度尼西亚 PT. Leads Property Services Indonesia 首席执行官)；Ivan Lam (澳大利亚 Charter Keck Cramer 国际业务执行董事)；Ken Ip (中国大陆 Asia MarTech Society 主席)；Paul Tse (中国香港和澳门 Macao Association of Building Contractors and Developers 会长)；Roy Ling (新加坡 FollowTrade 首席执行官、董事会董事兼兼职教授)；以及 Suphin Mechuchep (泰国 Primo Service Solution 首席执行官)。
+
+总决赛评审团主席 Thien Duong 表示：“今年的总决赛旨在庆祝设计从最初的草图到最终细节的完整实现。亚洲最优秀的开发商共享一个信念：一个地产项目源自一个完整构想，而非零散决策的堆砌。在这些类别中屡次获奖的开发商之所以实至名归，是因为他们从土地开发和总体规划，到建筑、室内及景观设计，始终贯彻同一理念。这些获奖成果涵盖从超豪华住宅到首次置业者的首套住房，涉及从科伦坡到宿务、从曼谷到布里斯班的广阔区域，展现了市场的完整面貌。让获奖者脱颖而出的是，他们将可持续性、健康福祉和社区融入产品本身，并以数十年为尺度评判成功。”
+
+PropertyGuru 亚洲不动产奖及活动董事总经理 Jules Kay 表示：“祝贺所有 Best in Asia 的获奖者，他们在不断变化的全球市场中树立了卓越标杆。在整个区域，市场需求正青睐具有弹性的项目，而这一趋势也体现在本届总决赛所表彰的开发商和设计实践中。随着亚洲各地房地产市场再平衡或经历自身转型，清晰的标杆正在显现：品质、战略定位和持久价值。在资本成本上升、市场需求日益审慎的背景下，亚洲最优秀的住宅、商业、综合用途及社区类地产项目正在为行业指明发展方向。致每一位获奖者：你们为未来一年树立了标准，这片区域的城市建设未来可期。”
+
+第 21 届 PropertyGuru 亚洲不动产奖总决赛由 PropertyGuru Group 主办，获得金牌赞助商 LeadingRE、银牌赞助商 MytePro、铜牌赞助商 Sub-Zero & Wolf 支持；官方杂志为 Property Report by PropertyGuru；媒体合作伙伴包括 Apartments.com.au、Bridges、BusinessWorld、d+a Magazine、Detik.com、Gazet International、Hot Magazine、Inquirer Property、Inquirer.net、Kompas.com、Luxury Society Asia、Manila Bulletin、Niaga Times、Penang Property Talk、Philippine Daily Inquirer、PhilStar Property、Philtimes.com.au、Prop2morrow、RealEstateNews.ph、REm Thailand、SquareRooms Magazine、Tatler Homes、TerraBKK、The Grid Asia、The Malaysia Voice、The Philippine Star 和 Top 10 of Asia；支持合作伙伴为 ULI Asia Pacific；支持协会为 AIA Southeast Asia、Australia Malaysia Business Council – Victoria (AMBC-Vic) 和 Australasia Property Advisory Association (APAA)；官方交通合作伙伴为 Bolt for Business；官方快递为 EZY Express；官方 AI 照片体验合作伙伴为 Gump；官方服装合作伙伴为 President Tailors；官方监督机构为 HLB。
+
+如需了解更多信息，请发送邮件至 awards@propertyguru.com 或访问官方网站： AsiaPropertyAwards.com 。
+
+完整获奖名单
+
+开发商奖项
+
+最佳开发商（亚洲） GuocoLand — 新加坡（获奖） Cebu Landmasters, Inc. — 菲律宾 Home Lands Skyline (Private) Limited — 斯里兰卡 Mitsubishi Estate Co., Ltd. — 日本 Sansiri Public Company Limited — 泰国 Sinar Mas Land — 印度尼西亚 Timber Land Group — 马来西亚 TPP — 中东
+
+最佳豪宅开发商（亚洲） Proud Real Estate — 泰国（获奖） Landco Pacific Corporation — 菲律宾 Sterling Global — 澳大利亚
+
+最佳住宅/有地住宅开发商（亚洲） Cebu Landmasters, Inc. — 菲律宾（获奖）
+
+最佳城镇开发商（亚洲） JLand Group — 马来西亚（获奖）
+
+最佳工业开发商（亚洲） Aboitiz Economic Estates — 菲律宾（获奖）
+
+最佳可持续发展开发商（亚洲） Henderson Land Development Company Limited — 中国香港和澳门（获奖） Aboitiz Economic Estates — 菲律宾 Landco Pacific Corporation — 菲律宾 UOL Group Limited — 新加坡
+
+最佳商业开发商（亚洲） Paramount Land — 印度尼西亚（获奖）
+
+最佳酒店开发商（亚洲） UOL Group Limited — 新加坡（获奖）
+
+最佳生活方式开发商（亚洲） OSK Property — 澳大利亚（获奖） Palm Lake Resort — 澳大利亚
+
+最佳社区开发商（亚洲） PHirst Park Homes Inc. — 菲律宾（获奖）
+
+最佳国际合作伙伴开发商（亚洲） Nomura Real Estate Vietnam (NREV) — 越南（获奖）
+
+最佳精品开发商（亚洲） Landco Pacific Corporation — 菲律宾（获奖）
+
+最佳精品住宅/有地住宅开发商（亚洲） Jean Yip Developments — 新加坡（获奖）
+
+开发项目奖项
+
+最佳地标开发项目（亚洲） 重庆来福士 / Raffles City Chongqing （开发商 凯德发展（中国）/ CapitaLand Development (China)）— 中国大陆（获奖） The Landmark Nagoya Sakae（开发商：Mitsubishi Estate Co., Ltd.） — 日本
+
+最佳地标酒店开发项目（亚洲） The 13 Palace — 中国香港和澳门（获奖）
+
+最佳大型城镇开发项目（亚洲） PIK2 Sedayu Indo City（开发商：Agung Sedayu Group & Salim Group）— 印度尼西亚（获奖） EcoLakes My Phuoc（开发商：SetiaBecamex）— 越南
+
+最佳城镇开发项目（亚洲） Kota Wisata（开发商：Sinar Mas Land）— 印度尼西亚（获奖） Taman Impian Emas（开发商：Gunung Impian Development Sdn Bhd）— 马来西亚
+
+最佳绿色城镇开发项目（亚洲） Kota Baru Parahyangan（开发商：PT Belaputera Intiland）— 印度尼西亚（获奖）
+
+最佳绿色商业开发项目（亚洲） Central Yards（开发商：Henderson Land Development Company Limited）— 中国香港和澳门（获奖） MFG 深圳 SIC 深湾睿云中心 / MFG Shenzhen SIC Super Headquarters Center（开发商：MFG）— 中国大陆
+
+最佳智能商业开发项目（亚洲） Ibrahim Technopolis (IBTEC) - Aspiration Park（开发商：JLand Group）— 马来西亚（获奖）
+
+最佳改造商业开发项目（亚洲） Suzhou MixC World / 苏州万象天地（开发商：Lead8）— 中国大陆（获奖）
+
+最佳生活方式商业开发项目（亚洲） Central Yards（开发商：Henderson Land Development Company Limited）— 中国香港和澳门（获奖）
+
+最佳工业开发项目（亚洲） Subang Smartpolitan（开发商：Suryacipta）— 印度尼西亚（获奖） TARI Estate（开发商：Aboitiz Economic Estates）— 菲律宾
+
+最佳豪华混合用途开发项目（亚洲） Layan Verde（开发商：Villa Carte Group）— 泰国（获奖）
+
+最佳混合用途开发项目（亚洲） Central Yards（开发商：Henderson Land Development Company Limited）— 中国香港和澳门（获奖） R&F Princess Cove（开发商：R&F Development Sdn Bhd）— 马来西亚
+
+最佳已竣工混合用途开发项目（亚洲） {Wuhan Alibaba Center / 武汉阿里中心（开发商：Benoy / Benoy贝诺）— 中国大陆（获奖） Biz Hub at LIMA Estate（开发商：Aboitiz Economic Estates）— 菲律宾
+
+最佳豪华酒店开发项目（亚洲） Paradisus by Meliá Bali — 印度尼西亚（获奖） HOTELA（开发商：HOTELA CITIES）— 日本 The 13 Palace — 中国香港和澳门
+
+最佳豪华别墅开发项目（亚洲） %Villa Rusutsu（开发商：GA Partners Co., Ltd.） — 日本（获奖）
+
+最佳酒店开发项目（亚洲） Canopy by Hilton Bangkok Sukhumvit（开发商：LLAN Asset）— 泰国（获奖） NoMad Hilton Singapore（开发商：UOL Group Limited — 新加坡 Radisson RED Cebu Mandaue（开发商：Cebu Landmasters, Inc.）— 菲律宾
+
+最佳度假村开发项目（亚洲） Samara Lombok - A Destination by Hyatt（开发商：PT Lombok Torok Developments）— 印度尼西亚（获奖） Akkulla Villa Bali（开发商：PT. Sinar Mulia Perdana）— 印度尼西亚
+
+最佳零售开发项目（亚洲） Central Yards（开发商：Henderson Land Development Company Limited）— 中国香港和澳门（获奖）
+
+最佳文化零售开发项目（亚洲） Zhongguancun ART Park / 中关村 Art Park 大融城（开发商：CAN Design）— 中国大陆（获奖）
+
+最佳办公开发项目（亚洲） Central Yards（开发商：Henderson Land Development Company Limited）— 中国香港和澳门（获奖） UOA Parc Tower（开发商：UOA Group）— 越南
+
+最佳超豪华高层公寓开发项目（亚洲） Armani Hallson Bukit Bintang（开发商：Armani Group）— 马来西亚（获奖）
+
+最佳豪华公寓开发项目（亚洲） Central Park Boulevard, Port City Colombo（开发商：Home Lands Port City (Private) Limited）— 斯里兰卡（获奖） Aura（开发商：OSK Property）— 澳大利亚 SURO Collection Saigon（开发商：Vietnam GS Enterprise (VGSE)）— 越南 The Riviera Malibu Residences（开发商：The Riviera Group Thailand）— 泰国
+
+最佳高端公寓开发项目（亚洲） Smart-Green Residential Redevelopment at 88 Pan Hoi Street（开发商：Henderson Land Development Company Limited 和 Swire Properties Limited）— 中国香港和澳门（获奖） Skye at Holland（开发商：UOL Group Limited, CapitaLand Development Pte Ltd, Singapore Land Group Limited, Kheng Leong Co.）— 新加坡 The Wave Towers（开发商：Cebu Landmasters, Inc.）— 菲律宾
+
+最佳中端公寓开发项目（亚洲） Springleaf Residence（开发商：GuocoLand 和 Hong Leong Holdings）— 新加坡（获奖） North Grove at Pristina Town（开发商：Cebu Landmasters, Inc.）— 菲律宾 SkySOLIS（开发商：SkyWorld Vietnam）— 越南 The Peak Shinsaibashi Tsuki（开发商：FMI Japan）— 日本
+
+最佳经济型公寓开发项目（亚洲） MLIMA Kiara（开发商：Infra Park Sdn Bhd）— 马来西亚（获奖）
+
+最佳公寓开发项目（亚洲） The Spinnaker（开发商：Landco Pacific Corporation）— 菲律宾（获奖） Springleaf Residence（开发商：GuocoLand 和 Hong Leong Holdings）— 新加坡 The Palace（开发商：TPP）— 中东
+
+最佳超豪华住宅/有地住宅开发项目（亚洲） Island Villa at NavaPark（开发商：PT. Bumi Parama Wisesa (Hongkong Land & Sinar Mas Land)）— 印度尼西亚（获奖）
+
+最佳豪华住宅/有地住宅开发项目（亚洲） Palm Lake Resort Pelican Waters（开发商：Palm Lake Group）— 澳大利亚（获奖） Richmond at Kota Wisata（开发商：Sinar Mas Land）— 印度尼西亚
+
+最佳高端住宅/有地住宅开发项目（亚洲） Leyora at Kota Wisata Ecovia（开发商：PT Kurnia Sinergi Mas (JV Sinar Mas Land & Sumitomo Forestry)）— 印度尼西亚（获奖）
+
+最佳中端住宅/有地住宅开发项目（亚洲） bée（开发商：Faire Development）— 马来西亚（获奖）
+
+最佳经济型住宅/有地住宅开发项目（亚洲） Ixora Garden - Sari Alamanda 4 Phase 2（开发商：Amalan Setar (M) Sdn Bhd）— 马来西亚（获奖）
+
+最佳住宅/有地住宅开发项目（亚洲） SunCasa Villa（开发商：VSIP JV）— 越南（获奖） 35 Chancery Lane Developments（开发商：Jean Yip Developments）— 新加坡 Casa Mira Homes GenSan（开发商：Cebu Landmasters, Inc.）— 菲律宾 丽华雅苑 / Leewah Villas（开发商：Shanghai XIYI Investment Management Co., Ltd. / 上海锡毅投资管理有限公司） — 中国大陆
+
+最佳豪华康养公寓开发项目（亚洲） The Residences at InterContinental Phuket Resort（开发商：Proud Real Estate）— 泰国（获奖）
+
+最佳康养公寓开发项目（亚洲） Aura（开发商：OSK Property）— 澳大利亚（获奖）
+
+最佳绿色豪华住宅开发项目（亚洲） Grand Bangkok Boulevard Ratchaphruek-Phrannok（开发商：SC）— 泰国（获奖）
+
+最佳生活方式公寓开发项目（亚洲） Garden Towers（开发商：Finbar）— 澳大利亚（获奖） Oazi（开发商：Bhoomi Realty Holdings (Pvt) Ltd）— 斯里兰卡
+
+最佳生活方式住宅/有地住宅开发项目（亚洲） Palm Lake Resort Pelican Waters（开发商：Palm Lake Group）— 澳大利亚（获奖） District East（开发商：PT Triniti Dinamik Tbk / True Land）— 印度尼西亚 The Villages at LIMA Estate（开发商：Aboitiz Land, Inc.）— 菲律宾
+
+最佳多代同堂公寓开发项目（亚洲） The Upper East Saigon（开发商：BACH LOC Member of Hasco Holdings）— 越南（获奖）
+
+最佳海景公寓开发项目（亚洲） The Palm Beach Residences at Riverwalk Island（开发商：Agung Sedayu Group & Salim Group）— 印度尼西亚（获奖）
+
+最佳河景公寓开发项目（亚洲） Rhythm Charoennakhon Iconic（开发商：AP (Thailand) Public Company Limited）— 泰国（获奖）
+
+最佳高尔夫球场景观住宅/有地住宅开发项目（亚洲） The Links Golf Villa（开发商：PT New Kuta Golf and Ocean View）— 印度尼西亚（获奖）
+
+最佳交通配套公寓开发项目（亚洲） Smart-Green Residential Redevelopment at 88 Pan Hoi Street（开发商：Henderson Land Development Company Limited 和 Swire Properties Limited）— 中国香港和澳门（获奖） Khải Hoàn Imperial（开发商：Khai Hoan Land）— 越南
+
+最佳投资型住宅/有地住宅开发项目（亚洲） Hideaway Pandawa（开发商：Kane Capital Partners）— 印度尼西亚（获奖）
+
+最佳自然融合开发项目（亚洲） Springleaf Residence（开发商：GuocoLand 和 Hong Leong Holdings）— 新加坡（获奖） The Palace（开发商：TPP）— 中东
+
+最佳长者居住开发项目（亚洲） Smart-Green Residential Redevelopment at 88 Pan Hoi Street（开发商：Henderson Land Development Company Limited 和 Swire Properties Limited）— 中国香港和澳门（获奖）
+
+最佳改造住宅开发项目（亚洲） Hiroo Residence by R100 tokyo（开发商：ReBITA inc.）— 日本（获奖）
+
+最佳首次置业开发项目（亚洲） Vireya（开发商：PT Sinar Hankyu Hanshin Mas (JV Sinar Mas Land & Hankyu Hanshin Properties)）— 印度尼西亚（获奖）
+
+最佳入门级住宅开发项目（亚洲） PHirst Park Homes Gen San（开发商：PHirst Park Homes Inc.）— 菲律宾（获奖）
+
+设计奖项
+
+最佳地标设计（亚洲） Hongqiao Qianwan Incity MEGA / 虹桥前湾印象城 MEGA（开发商：Lead8）— 中国大陆（获奖） Central Yards（开发商：Henderson Land Development Company Limited）— 中国香港和澳门 The 13 Palace — 中国香港和澳门
+
+最佳城镇总体规划设计（亚洲） Arena Larkin（开发商：JLand Group）— 马来西亚（获奖） EcoXuan Lai Thieu（开发商：Setia Lai Thieu）— 越南 Reignwood Park（开发商：Reignwood Group）— 泰国
+
+最佳酒店建筑设计（亚洲） NoMad Hilton Singapore（开发商：UOL Group Limited）— 新加坡（获奖） Canopy by Hilton Bangkok Sukhumvit（开发商：LLAN Asset）— 泰国 HOTELA（开发商：HOTELA CITIES）— 日本 The 13 Palace — 中国香港和澳门
+
+最佳零售建筑设计（亚洲） Astra Lifestyle Centre（开发商：Cebu Landmasters, Inc.）— 菲律宾（获奖）
+
+最佳超豪华公寓建筑设计（亚洲） SKV-51（开发商：Sansiri Public Company Limited）— 泰国（获奖）
+
+最佳高端公寓建筑设计（亚洲） Skye at Holland（开发商：UOL Group Limited, CapitaLand Development Pte Ltd, Singapore Land Group Limited, Kheng Leong Co.）— 新加坡（获奖）
+
+最佳中端公寓建筑设计（亚洲） Springleaf Residence（开发商：GuocoLand 和 Hong Leong Holdings）— 新加坡（获奖）
+
+最佳公寓建筑设计（亚洲） 623 Collins State Bank House （开发商：Sterling Global）— 澳大利亚（获奖） Central Park Boulevard, Port City Colombo（开发商：Home Lands Port City (Private) Limited）— 斯里兰卡 The Peak Shinsaibashi Jewel JY（开发商：FMI Japan）— 日本 Thomson Reserve（开发商：UOL Group Limited, CapitaLand Development Pte Ltd, Singapore Land Group Limited）— 新加坡
+
+最佳超豪华住宅/有地住宅建筑设计（亚洲） Sea Theatre Rawai（开发商：Boat Pattana）— 泰国（获奖）
+
+最佳住宅/有地住宅建筑设计（亚洲） Burasiri Well Krungthep Kreetha（开发商：Sansiri Public Company Limited）— 泰国（获奖） 30 Abernethy St, Seaforth（开发商：Aform Architecture）— 澳大利亚
+
+最佳酒店室内设计（亚洲） Canopy by Hilton Bangkok Sukhumvit（开发商：LLAN Asset — 泰国（获奖） Akkulla Villa Bali（开发商：PT. Sinar Mulia Perdana）— 印度尼西亚 HOTELA（开发商：HOTELA CITIES）— 日本 The 13 Palace — 中国香港和澳门
+
+最佳零售室内设计（亚洲） Gate M Huazhimen / Gate M 华之门广场（开发商：Sybarite / Sybarite 诗博睿）— 中国大陆（获奖）
+
+最佳办公室内设计（亚洲） UOA Parc Tower（开发商：UOA Group）— 越南（获奖）
+
+最佳公寓室内设计（亚洲） Aura（开发商：OSK Property）— 澳大利亚（获奖）
+
+最佳商业景观设计（亚洲） Central Yards（开发商：Henderson Land Development Company Limited）— 中国香港和澳门（获奖） Aurum Batam（开发商：Tana Group）— 印度尼西亚
+
+最佳高端公寓景观设计（亚洲） Skye at Holland（开发商：UOL Group Limited, CapitaLand Development Pte Ltd, Singapore Land Group Limited, Kheng Leong Co.）— 新加坡（获奖）
+
+最佳公寓景观设计（亚洲） Thomson Reserve（开发商：UOL Group Limited, CapitaLand Development Pte Ltd, Singapore Land Group Limited）— 新加坡（获奖）
+
+最佳住宅/有地住宅景观设计（亚洲） Greenwoods Country Tembalang Mas（开发商：Greenwoods Group）— 印度尼西亚（获奖） bée（开发商：Faire Development）— 马来西亚
+
+最佳销售展厅建筑设计（亚洲） Central Park Boulevard, Port City Colombo（开发商：Home Lands Port City (Private) Limited）— 斯里兰卡（获奖）
+
+个人奖项
+
+PropertyGuru 标志性人物奖 GuocoLand 集团首席执行官 Cheng Hsing Yao（获奖）
+
+注： PropertyGuru 亚洲不动产奖标志仅限本文发布使用。
+
+PROPERTYGURU 联系方式：
+
+关于 PROPERTYGURU 亚洲不动产奖： PropertyGuru 亚洲不动产奖创立于 2005 年，是该地区最具含金量、最负盛名的房地产奖项计划。亚洲不动产奖被公认为亚洲房地产行业的终极卓越标志。凭借由行业专家和可信监理机构组成的独立评审团，该奖项在公信力、道德标准、公平性和透明度方面享有无可比拟的声誉。
+
+2026 年，该奖项系列面向该地区主要房地产市场开放。盛大的颁奖晚宴将邀请行业领袖和主流媒体出席，并通过直播触达房地产经纪人和消费者。每个亚洲市场均设有涵盖绿色及可持续发展等各类别的奖项，表彰各市场的卓越成就。各本地奖项计划最终将汇聚于 2026 年 12 月 PropertyGuru 活动周期间、PropertyGuru 亚洲房地产峰会之后举行的 PropertyGuru 亚洲不动产奖总决赛。
+
+如需了解更多信息，请访问 AsiaPropertyAwards.com 。
+
+关于 PROPERTYGURU GROUP： PropertyGuru Group 是东南亚领先的1房地产科技公司，也是超过 3,000 万购房者每月2寻找理想家园的首选平台。PropertyGuru 为购房者提供超过 200 万条房源信息3、深度洞察和解决方案，助力其做出明智的购房决策。
+
+集团于 2007 年在新加坡成立，一直致力于为东南亚的购房者和卖家打造透明高效的房地产之旅。在过去 19 年中，PropertyGuru 已发展成为一家高增长房地产科技公司，拥有涵盖新加坡、马来西亚、越南、泰国等市场的领先房地产交易平台和屡获殊荣的移动应用，以及该地区规模最大、最受推崇的行业表彰平台——PropertyGuru 亚洲不动产 奖 、活动及出版物。
+
+如需了解更多关于 PropertyGuru 的信息，请访问 PropertyGuru.com.sg 和 PropertyGuruGroup.com ，或关注我们的社交媒体页面： Facebook 、 Instagram 、 Twitter 、 YouTube 和 LinkedIn 。
+
+1 基于 SimilarWeb 2025 年 1 月至 2025 年 12 月的数据。 2 基于 Google Analytics 2025 年 1 月至 2025 年 12 月的数据。 3 基于 2025 年 1 月至 2025 年 12 月的数据。
+
+SOURCE: PROPERTYGURU PTE. LTD.
+
+--BERNAMA
+
+
+---
+### YYForce Inc. (NASDAQ: YFOR) 宣布回购 75,748 股 A 类普通股
+
+*2026-12-16 15:53*
+
+|
+
+商讯
+
+16/12/2026 03:53 PM
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fbernama.com%2Fman%2Fassets%2Fimg%2Fimg_825x516_23.jpg&q=75"></div>
+
+董事会批准以每股 1.00 美元的价格回购 75,748 股 A 类普通股并计入库存股
+
+新加坡, Dec 16 (Bernama) -- YYForce Inc. (NASDAQ：YFOR，简称为“YYForce”或“公司”) 是一家 AI 赋能的一线劳动力、机器人及设施解决方案提供商，今日宣布，其董事会已批准，且公司已签订一份日期为 2026 年 12 月 15 日的私下协商股份回购协议，从股东 Ren Yinan 处回购 75,748 股 A 类普通股，现金总对价为 75,748 美元，即每股 1.00 美元。
+
+该 75,748 股 A 类普通股约占公司目前已发行 1,508,929 股 A 类普通股的 5.02%。回购交割后，所回购股份将由公司作为库存股持有，使已发行 A 类普通股数量减少至 1,433,181 股。
+
+在授权该交易前，董事会审阅了公司截至 2026 年 10 月 31 日的管理账目，并确认 YYForce 符合《BVI 商业公司法》及其公司章程项下的所有法定偿付能力要求。
+
+YYForce Inc. 董事会主席兼首席执行官 Mike Fu 表示：“此次私下协商的股份回购体现了我们严谨的资本配置方式，以及优化股本结构的承诺。该交易符合我们为股东创造长期价值的重心。”
+
+关于 YYForce Inc.
+
+YYForce Inc. (NASDAQ：YFOR) 是一家 AI 赋能的劳动力解决方案与综合设施管理服务提供商，业务遍及亚洲及其他地区。公司以“通过 AI、机器人技术及综合劳动力解决方案变革一线工作”为使命，将人员、智能软件与商用机器人整合为一个互联生态。其业务组合涵盖智能劳动力匹配 (YY Circle、Yolara AI)、数字物业管理 (24iFM)，以及服务机器人的部署、租赁与维护，以及人形机器人的研发，服务于酒店、设施管理、零售、物流及其他以一线员工为主导的行业。秉持“开创人与智能技术共同发展的未来工作模式”的愿景，YYForce 帮助企业提升生产力、改善日常体验，并打造更智能、更可持续的员工队伍。
+
+如需了解更多信息，请访问 https://www.yyforce.ai 。
+
+安全港声明
+
+本新闻稿包含《1933 年证券法》（修订版）第 27A 条及《1934 年证券交易法》（修订版）第 21E 条所定义的前瞻性陈述，包括有关股份回购完成情况及时间、对公司股本预期影响以及公司资本配置目标的陈述。
+
+这些陈述基于当前预期，并受各种风险和不确定性影响，可能导致实际结果与预期存在重大差异，包括交割条件的满足；适用法律及偿付能力要求；公司的流动性和资本需求；以及公司最新 20-F 表格年度报告“风险因素”部分及其向美国证券交易委员会提交的其他文件中所述的其他风险。除法律要求外，公司无义务更新前瞻性陈述。
+
+投资者关系联系方式
+
+YYForce Inc. 投资者关系部 电子邮箱：ir@yyforce.ai 网站： https://www.yyforce.ai
+
+SOURCE: YYForce Inc.
+
+--BERNAMA
+
+KEYWORDS
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Ff1aa5dd1d4b2ca80a038d3a98739cbda6b2a49b589d64-medium&q=75"></div>
+
+6h ago
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2F8f1ff512496df294685bf3a91e3aae756b2a4e3862fc6-medium&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fweb14.bernama.com%2Fstorage%2Fphotos%2Fe5028bc038407629958689f781a0047266bc6d3198c18-medium&q=75"></div>
+
+BERNAMA, Pertubuhan Berita Nasional Malaysia merupakan Peneraju dalam perkhidmatan berita dan maklumat mempelawa calon warganegara Malaysia yang layak untuk menyertai kami :
+
+Sila layari portal kerjaya BERNAMA di https://kerjaya.bernama.com untuk maklumat lanjut. Permohonan hendaklah dibuat secara atas talian melalui portal kerjaya BERNAMA.
+
+PORTAL KERJAYA BERNAMA
+
+BERNAMA tidak pernah melantik mana-mana ejen mahupun individu bagi tujuan pelantikan kakitangannya.
+
+Close
+
+Para Pelanggan Yang Dihormati,
+
+Dimaklumkan bahawa soal selidik ini bertujuan untuk mendapatkan maklum balas pelanggan berhubung tahap pengamalan nilai-nilai murni di jabatan/agensi Kerajaan yang memberikan perkhidmatan kepada tuan/puan.
+
+Berdasarkan pengalaman atau pemerhatian semasa berurusan dengan BERNAMA, sila beri maklum balas kepada pernyataan-pernyataan yang berikut dalam konteks semasa. Kami menghargai maklum balas yang jujur dan rasional daripada anda.
+
+Maklum balas yang diberikan adalah SULIT.
+
+Terima kasih kerana sudi meluangkan masa untuk mengisi soal selidik ini.
+
+Sila klik pautan berikut:
+
+General Line+603 2631 1000 / +603 2693 9933 Bernama.com+601 6415 2766 Wires+603 2631 1535 / 1252 Digital Services+603 2631 1112 PR/MREM Services+603 2631 1123 Subscription+603 2631 1510 Bernama TV+603 2631 1635 Bernama Radio+603 2692 9739
+
+Malaysian National News Agency
+
+Wisma BERNAMA No.28 Jalan BERNAMA Off Jalan Tun Razak 50400 Kuala Lumpur Malaysia
+
+[[click here]](https://bernama.com/man/news.php?id=2648772#) helpdesk[at]bernama.com
+
+Post
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fplatform-cdn.sharethis.com%2Fimg%2Ftwitter.svg&q=75"></div>
+
+
+---
+### NetBox Labs 获得 8,500 万美元 C 轮融资，助力企业应对 Ai 发展带来的网络管理挑战，吸引了 Lead Edge Capital 等多家实力雄厚的战略投资者参与投资
+
+*2026-12-15 15:48*
+
+随着 AI 对网络和数据中心的需求日益增加，新一轮战略投资将进一步推动基础设施智能化与自动化发展
+
+纽约, Dec 15 (Bernama) -- 用于建模和管理网络及数据中心的开源平台 NetBox 的开发公司 NetBox Labs 今日宣布，已完成超过 8,500 万美元的 C 轮融资，本轮融资由 Lead Edge Capital 领投。 新加入的战略投资方包括 Grafana Labs、SE Ventures（由 Schneider Electric 支持）、Comcast Ventures、Wipro Ventures 及 Cisco Investments。 现有投资方 IBM Ventures、Notable Capital 和 Sorenson Capital 也参与了本轮融资，使公司的累计融资总额达到 1.4 亿美元。
+
+此次融资正值 AI 对支撑全球经济运行的基础设施带来前所未有的压力之际。 随着网络规模不断扩大、互联程度日益加深，任何一处配置错误都可能产生连锁反应，进而影响企业和消费者日常依赖的各类服务。 与此同时，企业和云服务提供商正在高速扩建数据中心、增加网络连接，其团队却难以实时跟进。 然而，目前大多数基础设施仍依赖电子表格和各种彼此割裂的工具进行管理，许多变更仍需人工完成。 NetBox Labs 为运维人员提供统一、准确的技术环境记录，全面呈现每一台设备、每一条连接及其依赖关系；同时提供基于这些数据构建的自动化工具和 AI 智能体，使其能够直接依据这些记录执行操作，并通过必要的变更治理机制，确保自动化和 AI 技术能够帮助企业在安全状态下扩大规模。
+
+IT 支出与现代化升级成为全球优先事项
+
+此次融资恰逢 Gartner® 预测全球 IT 支出到 2030 年将超过 8.9 万亿美元之际*。
+
+NetBox Labs 联合创始人兼首席执行官 Kris Beevers 表示：“网络和基础设施现代化升级应当成为企业董事会的优先议题。 每一个 AI 模型、每一笔银行转账，以及每一项在线服务，都离不开网络和数据中心的支持，而这些基础设施正变得越发庞大且复杂。 面对 AI 驱动的‘补丁末日’ (patchpocalypse)，运维团队已经难以招架。他们迫切需要一个统一、可信的数据记录系统，以梳理日益复杂、分布广泛的网络与基础设施，因为企业自身及其客户所依赖的业务都建立在这些基础之上。 Grafana Labs、SE Ventures（由 Schneider Electric 支持）、Comcast Ventures、Wipro、IBM Ventures 和 Cisco Investments 等机构纷纷投资同一家公司，这充分说明，无论是在数据中心、企业网络，还是关键基础设施环境中，准确掌握基础设施的实际状况已经变得至关重要。 这笔融资将帮助我们为每一支网络和基础设施团队提供清晰、全面的视角，同时赋予他们相应的自动化能力和 AI 智能体，使其能够大规模执行相关操作。”
+
+NetBox Labs 在企业市场与 AI 基础设施领域的快速增长
+
+自 2025 年 7 月宣布完成 B 轮融资以来，NetBox Labs 实现了惊人的业务增长。 随着基础设施智能平台的推出，以及业务向 AI 数据中心市场拓展，自上轮融资以来，公司年度经常性收入 (ARR) 增长近 400%，客户数量增至此前的两倍以上，NetBox Cloud 的部署数量也达到数千个。
+
+NetBox Labs 曾帮助 Arm 将数据中心接入所需时间缩短 92%；其客户还包括 CoreWeave、JPMorgan Chase 及 Kaiser Permanente。 目前全球 90% 的领先新型云服务提供商都在使用 NetBox，预计到 2030 年，NetBox Labs 平台将为新增的 100 吉瓦数据中心容量提供支持。
+
+公司将利用本轮融资进一步拓展其基础设施智能平台、扩大商业业务规模、加大对 NetBox 开源社区的投入，并拓展全球合作伙伴网络
+
+获得基础设施生态系统各方战略投资者支持
+
+本轮战略投资方包括开源智能体可观测性领域的领先企业 Grafana Labs、由能源技术领导者 Schneider Electric 支持的 SE Ventures、在 AI 领域积极布局的基础设施企业 Cisco 的旗下投资机构 Cisco Investments、企业技术与 AI 巨头 IBM、全球媒体与科技公司 Comcast 旗下的风险投资机构 Comcast Ventures，以及全球系统集成商 Wipro，充分体现了 NetBox Labs 在整个技术基础设施行业中的广泛影响力。
+
+推动公司业务增长的，是两大趋势的叠加：一方面，AI 发展带动数据中心投资激增；另一方面，企业迫切希望实现复杂网络和基础设施环境的现代化升级与自动化管理，以应对不断变化的工作负载和安全风险所带来的巨大压力。 依托 NetBox 广泛的市场应用基础，NetBox Labs 平台不仅简化了网络和数据中心的管理，还让大规模智能体自动化成为可能。
+
+本轮融资由 Lead Edge Capital 领投。Lead Edge Capital 是一家管理规模达 90 亿美元的成长型股权投资公司，投资组合涵盖 Grafana Labs、Databricks、ClickHouse 和 Spotify 等全球知名品牌。
+
+Lead Edge Capital 创始人兼管理合伙人 Mitchell Green 表示：“从企业网络到当今正在建设的​大多数大型 AI 数据中心，NetBox 已经得到了广泛应用。 当我们联系 NetBox 社区中的客户和合作伙伴进行调研时，所得到的反馈之积极，在我们以往评调研过的企业中名列前茅。 人们认可他们的产品；而随着企业不断升级网络并启用新的基础设施，准确了解系统中究竟运行着什么，以及各部分之间如何相互连接，变得比以往任何时候都更加重要。 本轮融资汇聚了如此高水准的投资方，也充分说明了业界对 Kris 及其团队所打造的产品和业务给予了多高的重视。”
+
+本轮融资还获得了早期投资者 Notable Capital 和 Sorenson Capital 的持续支持。 Notable Capital 管理合伙人兼 Vercel、HashiCorp、Anthropic 和 Slack 的投资人 Glenn Solomon 表示：“NetBox Labs 团队正在攻克当今技术基础设施领域最棘手的难题，并以极快的速度打造一家具有划时代意义的公司。 我们自其成立之初就一直坚定支持这支团队，如今在这一关键发展节点，我们非常高兴能够继续为其提供支持。”
+
+如需了解更多有关 NetBox Labs 的信息，请访问 Netboxlabs.com 。
+
+*Gartner：到 2030 年全球 IT 支出将超过 8.9 万亿美元：各国概况 (IT Spending to Top $8.9 Trillion by 2030: Country Profiles)，2026 年 9 月 15 日， Amarendra
+
+Gartner 是 Gartner, Inc. 和/或其附属公司的商标。
+
+关于 NetBox Labs
+
+NetBox Labs 致力于简化全球最严苛的技术环境中整个基础设施生命周期的管理方式。 作为 NetBox 的商业化运营方，NetBox Labs 依托这一十余年来深受全球逾 10,000 家组织信赖的开源基础设施记录系统，为人类团队和 AI 智能体简化基础设施的采购、建模、部署与管理流程。Arm、CoreWeave、JPMorgan Chase、及 Kaiser Permanente 等头部企业均依托 NetBox Labs 管理对其业务至关重要的网络与基础设施。
+
+NetBox Labs 总部位于纽约市，已获得来自 Lead Edge Capital、Notable Capital、NGP、Flybridge、Deviation Capital 和 Sorenson Capital 的投资支持，以及 Grafana Labs、SE Ventures（由 Schneider Electric 支持）、Comcast Ventures、Wipro Ventures、IBM Ventures 和 Cisco Investments 的战略投资。 访问 netboxlabs.com 。
+
+SOURCE: NetBox Labs
+
+--BERNAMA

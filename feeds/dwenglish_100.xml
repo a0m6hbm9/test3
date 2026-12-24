@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.dw.com/en/</id>
   <title>Deutsche Welle English（德國之聲英文）</title>
-  <updated>2026-12-24T16:05:00+00:00</updated>
+  <updated>2026-12-24T18:59:00+00:00</updated>
   <author>
     <name>Deutsche Welle English（德國之聲英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.dw.com.ico</icon>
   <subtitle>Deutsche Welle English（德國之聲英文） 自動轉載 ─ 授權：版權屬德國之聲（Deutsche Welle）及公眾</subtitle>
+  <entry>
+    <id>https://www.dw.com/en/ukraine-zelenskyy-putin-say-christmas-ceasefire-is-holding/live-80289926?maca=en-rss-en-all-1573-rdf</id>
+    <title>Ukraine: Zelenskyy, Putin say Christmas ceasefire is holding</title>
+    <updated>2026-12-24T18:59:00+00:00</updated>
+    <content type="html"><![CDATA[<p>Russia's Vladimir Putin said both sides were observing the truce, while Ukraine's Volodymyr Zelenskyy spoke of "calm" on the front line. Two other ceasefires will coincide with the New Year and Orthodox Christmas.
+</p>]]></content>
+    <link href="https://www.dw.com/en/ukraine-zelenskyy-putin-say-christmas-ceasefire-is-holding/live-80289926?maca=en-rss-en-all-1573-rdf"/>
+    <summary>Russia's Vladimir Putin said both sides were observing the truce, while Ukraine's Volodymyr Zelenskyy spoke of "calm" on the front line. Two other ceasefires will coincide with the New Year and Orthodox Christmas.</summary>
+    <category term="News"/>
+    <published>2026-12-24T18:59:00+00:00</published>
+  </entry>
   <entry>
     <id>https://www.dw.com/en/why-the-afd-wants-to-unravel-the-covid-debate-again/a-80291573?maca=en-rss-en-all-1573-rdf</id>
     <title>Why the AfD wants to unravel the COVID debate again</title>
@@ -97,17 +108,6 @@
     <summary>Kabul said it carried out overnight strikes on a Pakistani intelligence site following deadly Pakistani airstrikes, renewing tensions between the neighbors.</summary>
     <category term="News"/>
     <published>2026-12-24T10:38:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dw.com/en/ukraine-war-kyiv-and-european-allies-call-for-extending-two-day-truce/live-80289926?maca=en-rss-en-all-1573-rdf</id>
-    <title>Ukraine war: Kyiv and European allies call for extending two-day truce</title>
-    <updated>2026-12-24T09:50:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Ukraine and European allies have called on Russia to prolong the two-day truce that took effect on Wednesday. Two more ceasefires are to coincide with the new year and Orthodox Christmas celebrations.
-</p>]]></content>
-    <link href="https://www.dw.com/en/ukraine-war-kyiv-and-european-allies-call-for-extending-two-day-truce/live-80289926?maca=en-rss-en-all-1573-rdf"/>
-    <summary>Ukraine and European allies have called on Russia to prolong the two-day truce that took effect on Wednesday. Two more ceasefires are to coincide with the new year and Orthodox Christmas celebrations.</summary>
-    <category term="News"/>
-    <published>2026-12-24T09:50:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.dw.com/en/india-news-dense-fog-descends-over-new-delhi/live-80290669?maca=en-rss-en-all-1573-rdf</id>

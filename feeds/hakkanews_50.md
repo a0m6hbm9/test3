@@ -1020,7 +1020,7 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 *2026-12-23 15:40｜廖文琪*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-file-1798011607.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-file-1798011607.webp&q=75"></div>
 
 【生活中心／台中報導】 台中 6位農友今日獲林保署頒發 友善石虎 農作標章，台中自2022年至今已累計44位農友通過認證，共同營造逾82公頃的友善農地。今年 保育共生地 再增11位農友申請，顯見近年農業生產的生態獲農友認同，林保署也鼓勵民眾消費支持友善農友，選購友善石虎農作標章的農產品。
 
@@ -1028,11 +1028,11 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-1-1.webp&q=55"></div><p align="center"><em>保存葉金萬派木工藝與蘇派交趾陶 苗栗「西湖天福宮」登錄歷史建築</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-6-e1798008657865.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>今日頒發友善石虎農作標章予新通過認證的6位農友，肯定農友採行友善耕作方式，為石虎及其他野生動物營造安全的生活環境。林保署台中分署提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-6-e1798008657865.webp&q=75"></div><p align="center"><em>今日頒發友善石虎農作標章予新通過認證的6位農友，肯定農友採行友善耕作方式，為石虎及其他野生動物營造安全的生活環境。林保署台中分署提供</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-file-1798007808.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>林保署邀請民眾選購友善石虎農作標章產品，以日常消費支持友善農友。林保署台中分署提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-file-1798007808.webp&q=75"></div><p align="center"><em>林保署邀請民眾選購友善石虎農作標章產品，以日常消費支持友善農友。林保署台中分署提供</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-oecm.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>農友田家瑞架設自動相機，記錄田區的野生動物，石虎現蹤成為生態紀錄中的亮點，相關資料亦為申請OECM的佐證之一。田家瑞提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-oecm.webp&q=75"></div><p align="center"><em>農友田家瑞架設自動相機，記錄田區的野生動物，石虎現蹤成為生態紀錄中的亮點，相關資料亦為申請OECM的佐證之一。田家瑞提供</em></p>
 
 林保署台中分署今日在東勢林業文化園區舉辦「友善石虎邁向共生－2026臺中友善石虎農作標章頒布會」，頒發標章及證書予今年新取得認證的6位農友；現場同步展示友善石虎農作標章產品、農場生態影像及保育成果，及友善農產食材製作特色餐點，展現農友在友善耕作、農場經營及生態保育的多元實踐。
 
@@ -1142,7 +1142,7 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 高中完全免試入學135校參與 116年1/15公告簡章 【黃盛源／新竹關西四縣腔】教育部今天表示，鼓勵國中畢業生就近入學的「完全免試入學」管道，116學年度共有135所學校參與，較去年的131校略增，「完全免試入學」不採計國中教育會考成績，學生直接向學校登記，報名人數未達招生人數，就全數錄取；如果超過招生人數，則參考各...
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-a76dbd58ec877f95480dd842916ac28b.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-a76dbd58ec877f95480dd842916ac28b.webp&q=75"></div>
 
 【黃盛源／新竹關西四縣腔】教育部今天表示，鼓勵國中畢業生就近入學的「完全免試入學」管道，116學年度共有135所學校參與，較去年的131校略增，「完全免試入學」不採計國中教育會考成績，學生直接向學校登記，報名人數未達招生人數，就全數錄取；如果超過招生人數，則參考各就學區免試入學作業要點，透過適當的超額比序錄取。比序後如果同分，以增額錄取核定招生名額5%為原則。簡章預計於民國116年1月15日公告。（中央社）
 
@@ -1210,15 +1210,15 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 *2026-09-22 15:00｜蔡依璇*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/09/2026-09-22-1-1.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-22-1-1.webp&q=75"></div>
 
 【客庄中心／綜合報導】新竹縣市尖峰時段多處車流壅塞，外界關注捷運推動進度。新竹縣政府表示，縣市政府與新竹科學園區管理局，近日已就大新竹輕軌紅藍線整合、機廠共用及納入高鐵延伸線等方向達成共識，預計2027年底前完成「紅藍線整合可行性研究報告」提報中央審查。
 
 其中，紅線預計串聯舊城區、學研區、科學園區、台鐵與高鐵站；藍線則主要服務竹北生活圈，建立竹北與新竹市的環狀路網。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/06/2026-06-23-1057.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>講客電臺「1057怎麼走」正式開播 陪伴桃竹通勤族的神隊友</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F06%2F2026-06-23-1057.webp&q=75"></div><p align="center"><em>講客電臺「1057怎麼走」正式開播 陪伴桃竹通勤族的神隊友</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/09/2026-09-22-120102-1-1-1392x984-1.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>大新竹輕軌路線規劃。新竹市政府交通處提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-22-120102-1-1-1392x984-1.webp&q=75"></div><p align="center"><em>大新竹輕軌路線規劃。新竹市政府交通處提供</em></p>
 
 過去大新竹輕軌「紅線可行性研究報告」未納入縣市整合、高鐵延伸及機廠共用等議題，2022年送審後遭退回。後續新竹縣市政府與台灣科學園區科學工業同業公會簽署「大新竹輕軌計畫推動合作備忘錄（MOU）」，並向清華大學、陽明交通大學及工研院等單位徵詢意見，才讓輕軌整合規劃再向前推進。
 
@@ -1252,27 +1252,27 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 長大後她離鄉經營服飾店近20年，但因不捨家中酸柑茶手藝失傳，加上在網路上看到酸柑茶食療價值的報導，便決定回鄉接手並創立「養茶三味」，「媽媽對茶的專注與熱情是我學不來的。」陳美玉說，母親對茶的堅持代表傳統茶農的精神，過去她常聽不進去母親的叮嚀，如今回想起來，這些經驗反而幫助她轉型推廣客家茶文化。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-1000013971-scaled-2.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>陳美玉為店內顧客泡茶。張鈺昀攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-1000013971-scaled-2.webp&q=75"></div><p align="center"><em>陳美玉為店內顧客泡茶。張鈺昀攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-33241-scaled-1.webp?w=800&ssl=1&quality=65"></div><p align="center"><em>陳美玉女士分享自身故事與返鄉接手茶葉工作的想法。李禹璇攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-33241-scaled-1.webp&q=75"></div><p align="center"><em>陳美玉女士分享自身故事與返鄉接手茶葉工作的想法。李禹璇攝</em></p>
 
 返鄉接手後，陳美玉以手作體驗來推廣自家茶品，她強調：「要親手製作體驗，才能產生感覺跟連結。」她希望讓酸柑茶融入日常飲茶生活，讓大人與小孩都能輕鬆參與，但要把質地堅硬的酸柑茶磚推廣給大眾並不容易，過去敲茶磚（撞茶）被視為繁重的粗活，「一開始我根本不敢讓客人敲，這太累了。」陳美玉笑著說，沒想到隨著茶磚碎裂、茶香散開，遊客不僅能近距離感受酸柑茶的氣味，也覺得撞茶很紓壓，於是她便在店內設置了木柱體驗區，讓遊客親身體驗撞茶過程。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-1000013769-scaled-1.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>撞茶木柱體驗區，遊客撞茶時會感覺紓壓。張鈺昀攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-1000013769-scaled-1.webp&q=75"></div><p align="center"><em>撞茶木柱體驗區，遊客撞茶時會感覺紓壓。張鈺昀攝</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-1000013820-scaled-1.webp&q=75"></div><p align="center"><em>酸檸茶製作之裁出頂蓋。張鈺昀攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-1000013909-scaled-1.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>現場民眾撞茶體驗畫面。張鈺昀攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-1000013909-scaled-1.webp&q=75"></div><p align="center"><em>現場民眾撞茶體驗畫面。張鈺昀攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-1000013787-scaled-1.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>養茶三味手作體驗空間，可讓遊客手作體驗。張鈺昀攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-1000013787-scaled-1.webp&q=75"></div><p align="center"><em>養茶三味手作體驗空間，可讓遊客手作體驗。張鈺昀攝</em></p>
 
 除了撞茶，陳美玉也設計了四季皆宜的手作體驗，客家酸柑茶源自先民不捨過年祭拜的虎頭柑浪費，便將果肉掏空結合茶葉與草藥加工保存。陳美玉說，九蒸九曬本質上是「蒸很久、曬很久」，並不是剛好蒸曬各九次，而是須反覆蒸、壓、曬、烘，這些工序至少須歷三個月才能完成。
 
 陳美玉說，考量虎頭柑僅在冬季產出，為了讓遊客一年四季都能參與手作體驗，她也用檸檬研發「酸檸茶DIY」，引導參與者經歷開蓋、掏肉、收汁揉茶、填茶壓實等完整工法。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-1000013893-scaled-1.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>現場民眾體驗製作的酸檸茶。許嘉妤攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-1000013893-scaled-1.webp&q=75"></div><p align="center"><em>現場民眾體驗製作的酸檸茶。許嘉妤攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-1000013798-scaled-1.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>不同品種、大小之檸檬製成的酸檸茶磚成品。張鈺昀攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-1000013798-scaled-1.webp&q=75"></div><p align="center"><em>不同品種、大小之檸檬製成的酸檸茶磚成品。張鈺昀攝</em></p>
 
 「認識客家可以從一杯茶開始。」看著許多走進茶藝館、親手填茶撞茶的遊客，陳美玉認為，推廣傳統文化最大的挑戰在於「知曉的人太少」，只要提供親手接觸的機會，就容易讓民眾產生興趣。
 
@@ -1312,11 +1312,11 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 *2026-12-22 13:50｜簡琬真*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-file-1797910375.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-file-1797910375.webp&q=75"></div>
 
 【生活中心／綜合報導】國內首個港灣月曆出爐！台南安平港、高雄港、基隆港、馬祖福澳港、花蓮港、澎湖馬公港、台中港共7處代表景致通通納進「2027台灣港灣風景藝術月曆」，透過不同藝術家的筆韻，呈現各地港灣之美，由台灣港埠協會限量發行，民眾須以300元加入會員才能獲得。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-2027.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>「2027台灣港灣風景藝術月曆」以林磐聳「安平晚渡」為封面。交通部提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-2027.webp&q=75"></div><p align="center"><em>「2027台灣港灣風景藝術月曆」以林磐聳「安平晚渡」為封面。交通部提供</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-18-twqr-1.webp&q=75"></div><p align="center"><em>客家幣導入TWQR數位支付 串聯客語生活與地方經濟</em></p>
 
@@ -1324,9 +1324,9 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 月曆封面選定台南安平港，由林磐聳以「安平晚渡」為靈感，將清代台灣8景的歷史記憶與現代遊艇帆船景象交織；柯鴻圖以細膩水彩描繪高雄港國際郵輪大樓、旅運中心及大型郵輪的壯闊景致；趙國宗以明亮活潑的色彩呈現基隆港地標、郵輪與國門廣場，展現港口迎賓的熱鬧氣氛。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-file-1797910370.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>藝術家柯鴻圖以細膩水彩描繪高雄港及市區的地標。交通部提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-file-1797910370.webp&q=75"></div><p align="center"><em>藝術家柯鴻圖以細膩水彩描繪高雄港及市區的地標。交通部提供</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-file-1797910366.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>藝術家李振明以現代水墨串聯花蓮港、鐵道與遠道而來的郵輪。交通部提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-file-1797910366.webp&q=75"></div><p align="center"><em>藝術家李振明以現代水墨串聯花蓮港、鐵道與遠道而來的郵輪。交通部提供</em></p>
 
 林章湖運用當代水墨描繪馬祖福澳港日夜景致，融入新台馬輪、潮汐與黑嘴鳳頭燕鷗，傳達離島人文風情；李振明以現代水墨串聯花蓮港、鐵道與遠道而來的郵輪，呈現東台灣山海交融的地景。
 
@@ -1346,19 +1346,19 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 *2026-12-09 18:05｜蔡依璇*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-bpyiua29nvpulxv.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-bpyiua29nvpulxv.webp&q=75"></div>
 
 【客庄中心／綜合報導】迎接耶誕節，高雄三軍眷村今年串聯推出耶誕景觀，鳳山 黃埔新村 的耶誕樹融入紅磚老屋元素、左營建業新村以海洋意象為設計主軸、岡山醒村12公尺高巨型耶誕樹則結合空軍飛機環繞裝置與岡山三寶，展現眷村歷史及地方產業特色。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-juc0w18atuits4v.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>鳳山黃埔新村6公尺聖誕樹搭配暖黃色系燈串點綴老樹與紅磚牆面，展現沉穩溫馨的懷舊光影。高雄市政府文化局提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-juc0w18atuits4v.webp&q=75"></div><p align="center"><em>鳳山黃埔新村6公尺聖誕樹搭配暖黃色系燈串點綴老樹與紅磚牆面，展現沉穩溫馨的懷舊光影。高雄市政府文化局提供</em></p>
 
 隨著耶誕樹點亮園區，岡山醒村「眾神聖誕」活動將於12月19日至20日登場，集結耶誕主題及信仰文化特色攤商，並串聯岡山在地店家，推出節慶限定手作體驗及多款集章活動，現場也將重現早期醒村公共生活空間的熱鬧景象，連續兩日安排露天電影院放映經典動畫《魔法阿媽》，帶領民眾重溫昔日看戲的懷舊風景。
 
 交通方面，「眾神聖誕」活動期間未設置汽車停車場，將規劃岡山火車站及捷運岡山高醫站2站點往返免費接駁車；另周邊道路配合活動人潮實施交通管制及封路措施。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-huuab3imgyl616r.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>醒村規畫專屬復古音樂派對、聖誕老人驚喜現身及限定飄雪聖誕樹，邀請民眾一同到醒村過聖誕。高雄市政府文化局提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-huuab3imgyl616r.webp&q=75"></div><p align="center"><em>醒村規畫專屬復古音樂派對、聖誕老人驚喜現身及限定飄雪聖誕樹，邀請民眾一同到醒村過聖誕。高雄市政府文化局提供</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-doaohw8dwr1vbcn.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>左營建業新村6公尺白色聖誕樹融入海洋文化與眷村庭園景致，在夜色中散發迷人魅力。高雄市政府文化局提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-doaohw8dwr1vbcn.webp&q=75"></div><p align="center"><em>左營建業新村6公尺白色聖誕樹融入海洋文化與眷村庭園景致，在夜色中散發迷人魅力。高雄市政府文化局提供</em></p>
 
 另外，鳳山黃埔新村則將於12月25日至26日推出耶誕星空電影院，現場架設大型布幕，播放溫馨經典節慶電影，讓民眾在微風與星光陪伴下與親友共享電影之夜。
 
@@ -1468,13 +1468,13 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 *2024-01-05 17:13｜更新：2024-01-05 18:13｜李台源*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/01/%E5%AE%A2%E5%B0%81%E9%9D%A2_%E8%A7%A3%E6%9E%90%E8%97%8D%E7%B6%A0%E7%99%BD%E5%AE%A2%E5%AE%B6%E6%94%BF%E8%A6%8B_1-jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F01%2F%25E5%25AE%25A2%25E5%25B0%2581%25E9%259D%25A2_%25E8%25A7%25A3%25E6%259E%2590%25E8%2597%258D%25E7%25B6%25A0%25E7%2599%25BD%25E5%25AE%25A2%25E5%25AE%25B6%25E6%2594%25BF%25E8%25A6%258B_1-jpg.webp&q=75"></div>
 
 【李台源、張凱清／桃園報導】2024總統大選倒數！客家政策大解析，藍、綠、白3政黨總統候選人，皆在不同時機推出客家政策搶攻客家選票。綜觀3位總統候選人目前提出的客家政見，紛紛對青年與客庄產業發展提出主張，並主張讓台灣成為世界客家的中心。《客新聞》也訪問長期研究客家政策的中央大學客家語文暨社會科學學系教授王保鍵，分析各黨提出的客家政策關鍵，他認為藍綠各有政見發展的脈絡，最主要應避免淪為口號。王保鍵更指出：「三跤㧣」（sann-kha-tu、河洛語，又稱三腳督，意思為三方對抗與競逐）選舉競爭下，讓客家族群成為「關鍵少數」，成為各政黨積極拉攏的對象，進而高度重視且推動客家政策，盼在緊張的選情中有獲得選民青睞。
 
 早在去年10月中旬，總統大選正式登記前，民進黨總統候選人賴清德、國民黨候選人侯友宜，以及民眾黨候選人柯文哲便已接連發表未來當選將推動的客家政策。隨著投票日逼近，賴清德近日在全國客家日提出「客家新6大行動方案」、侯友宜也勤跑客庄，柯文哲則持續回防新竹與桃園，顯見3黨候選人對客家選票之重視。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/01/%E8%97%8D%E7%B6%A0%E7%99%BD%E5%AE%A2%E5%AE%B6%E6%94%BF%E7%AD%96%E6%AF%94%E8%BC%832-jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>藍綠白客家政策比較。客新聞整理</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F01%2F%25E8%2597%258D%25E7%25B6%25A0%25E7%2599%25BD%25E5%25AE%25A2%25E5%25AE%25B6%25E6%2594%25BF%25E7%25AD%2596%25E6%25AF%2594%25E8%25BC%25832-jpg.webp&q=75"></div><p align="center"><em>藍綠白客家政策比較。客新聞整理</em></p>
 
 攤開3黨候選人政見，賴清德競選官網提出7大項政策，包括深化客語傳承；建立跨部會支持體系；打造客家飲食文化為國際性的客食（Ha-Food）品牌；擴大支持客家青年參與公共事務；擴大「客庄創生環境營造計畫」；加深、加廣「伯公照護站」，以及持續推動「客庄369幸福計畫」等。
 
@@ -1482,9 +1482,9 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 儘管侯友宜在官網上並未看見任何「客家」字眼，不過早在10月中便已提出「70客庄閃閃發光、客家按靚 台灣慶」6項客家政策，包括：大力發展全台70客庄、擦亮客家招牌；編列100億客家文化產業發展基金支持客家文化產業；打造在地客青人才產業聚落；培養國家級客家文藝人才；每4年舉辦世界客家博覽會，以及增訂「客家語言發展法」。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2023/11/991077c8-dc2e-4631-ab53-ad820547206b-1-jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>賴清德（右二）投入選戰後勤跑客庄，參與義民廟重要祭典。資料畫面</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F11%2F991077c8-dc2e-4631-ab53-ad820547206b-1-jpg.webp&q=75"></div><p align="center"><em>賴清德（右二）投入選戰後勤跑客庄，參與義民廟重要祭典。資料畫面</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/10/310443226_466225328879757_3416421742430328627_n.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>侯友宜也勤跑客庄，關注客家票。資料畫面</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F10%2F310443226_466225328879757_3416421742430328627_n.jpeg&q=75"></div><p align="center"><em>侯友宜也勤跑客庄，關注客家票。資料畫面</em></p>
 
 王保鍵對此三人政見，從脈絡開始分析，他指出，綜觀歷任總統上台後的客家政策可以發現，民進黨政策比較偏重在文化，特別是客語及人權部分，而國民黨政策則比較偏重客庄經濟，兩邊的軸線不太一樣，「把這個大的格局抓出來，你就會發現兩黨的客家政策的基調上，本質上其實是不同的脈絡」，王保鍵說。
 
@@ -1492,7 +1492,7 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 而對侯友宜提出的發展客庄經濟為主，也是在國民黨長期以「經濟走向」概念發展，而較少論述到細緻化的語言、文化政策，王保鍵說：「國民黨有時候接受客語很重要，但是他不會特別著墨，不會當成招牌來打」，此外王保鍵也表示，對於一般的選民來說，很難理解「客家文化重點發展區」、「客家語言發展法」等生硬的議題。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/01/A0003779-jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>中央大學客家學院教授王保鍵解析三檔的客家政見發展。洪俊傑攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F01%2FA0003779-jpg.webp&q=75"></div><p align="center"><em>中央大學客家學院教授王保鍵解析三檔的客家政見發展。洪俊傑攝</em></p>
 
 對於侯友宜的政見來分析，王保鍵認為，國民黨陣營很單純的講一件事情就是「一百億給你」，這個大家聽了很開心，但其實比較偏向庶民性的語言，因為還要考慮到部會編制跟預算」，他表示：「若多了一百億，那客家事務到底有什麼東西可以用一百億，組織編制能不能隨著這個預算去執行這件事情，若未來不編一百億了，能不能持續？都需要去考慮的。」
 
@@ -1500,7 +1500,7 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 王保鍵認為：「一場社會運動對政策的影響往往是立即性的。」政府面對一個社會運動有壓力的時候，他要即刻的回應，但他以1988年的還我母語運動為例，雖然當時民意高漲，但直到13年後，在民進黨的陳水扁與宋楚瑜、連戰三強爭霸下，2001年客家委員會才正式成立，客家電視台則再等2年，2003年才正式開播。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2023/05/DSC09292-jpg.webp?w=800&ssl=1&quality=70"></div><p align="center"><em>客家族群在三強爭霸中成為關鍵少數。資料畫面</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F05%2FDSC09292-jpg.webp&q=65"></div><p align="center"><em>客家族群在三強爭霸中成為關鍵少數。資料畫面</em></p>
 
 「可以說還我母語運動雖奠基客家意識，但實際上與客家專責機構的成立、電視台開播，並未有『直接性』的關聯。」王保鍵也提到了30年前的台北市長大選。1994年，陳水扁與趙少康（時為新黨）、黃大洲（國民黨）3人競爭市長寶座，「陳水扁知道關鍵少數的客家票一定要拿到」，最終以43.6%得票率勝出，當選後也推動許多客家政策，包括成立台北市客家文化基金會、舉辦客家文化節、編輯出版國小客語教材、捷運播音服務加播客語等。
 
@@ -1508,7 +1508,7 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 王保鍵分享他的觀察，這次選舉又剛好有3個人，「關鍵少數這時候就相當重要，候選人各個族群都要顧到，客家政策也被高度提出與討論。」如同賴清德勤學客語，便是希望拉攏客家選票，因為賴清德清楚桃竹苗地區一直是綠營較弱的區域，選票上若能維持平盤不輸，甚至翻轉，那在這場競爭激烈的選舉當中會有相當大的助益。
 
-<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2024/01/%E5%AE%A2%E5%B0%81%E9%9D%A2_%E8%A7%A3%E6%9E%90%E8%97%8D%E7%B6%A0%E7%99%BD%E5%AE%A2%E5%AE%B6%E6%94%BF%E8%A6%8B_0-jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2024%2F01%2F%E5%AE%A2%E5%B0%81%E9%9D%A2_%E8%A7%A3%E6%9E%90%E8%97%8D%E7%B6%A0%E7%99%BD%E5%AE%A2%E5%AE%B6%E6%94%BF%E8%A6%8B_0-jpg.webp&q=75"></div>
 
 不過王保鍵提醒，客委會政策目標還是語言文化傳承，儘管有語言文化與客庄經濟兩大路線，但透過經濟發展讓年輕人回到客庄，同樣可以做到文化傳承，如民進黨近年也推動地方創生活絡地方經濟，兩個方向都沒有不對。
 
@@ -1546,55 +1546,55 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 *2022-10-28 16:35｜更新：2022-10-31 20:10｜即時中心*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/10/%E5%AE%A2%E5%B0%81%E9%9D%A2_%E4%B8%80%E7%B4%9A%E5%9C%8B%E5%AF%B6_1920_1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F10%2F%25E5%25AE%25A2%25E5%25B0%2581%25E9%259D%25A2_%25E4%25B8%2580%25E7%25B4%259A%25E5%259C%258B%25E5%25AF%25B6_1920_1.jpg&q=75"></div>
 
 【即時中心／綜合報導】今天引起各界關注的「故宮摔壞3件國寶」，讓大家再次關心故宮博物院館藏珍貴國寶的議題，故宮也緊急說明這3件古物「明 弘治款 嬌黃綠彩雙龍小碗」、「清 康熙款 暗龍白裏小黃瓷碗」、「清 乾隆 青花花卉盤」 非一級的「國寶」而是第三等級的「一般古物」 ， 大家也赫然發現，舉世皆知的「翠玉白菜」、「肉形石」居然也都不是國寶等級！
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/10/1666944409998.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F10%2F1666944409998.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/10/17009623-scaled.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>清 翠玉白菜，為故宮重要古物，非國寶等級。翻攝自故宮</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F10%2F17009623-scaled.jpg&q=75"></div><p align="center"><em>清 翠玉白菜，為故宮重要古物，非國寶等級。翻攝自故宮</em></p>
 
 根據故宮官網資料顯示，舉國皆知的翠玉白菜及肉形石，其實先前僅是被列為「一般古物」，這兩件古物都有一定的「瑕疵」，像是翠玉白菜本體多處損傷，本體上的大蝗蟲鬚斷缺一小段、小螽斯觸角短、尖端有修整、葉上有小點狀舊傷缺、多處玉璺等，但因為舉國皆知，被故宮評定「為國立故宮博物院最受大眾喜愛之作品，成為眾人共有的美感記憶，彌足珍貴。」因此文化部依文化資產保存法規定，指定為「重要古物」。
 
 而清代肉形石也是相同情形，故宮官網介紹肉形石質材，在經過拉曼光譜檢測後，發現是以有色條的玉髓所製，但局部似乎經過染色處理，不過因為狀似東坡肉，甚為逼真「為國立故宮博物院廣受大眾喜愛的作品」因此被指定為「重要古物」。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/10/17009644.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>清 肉形石，非國寶等級而是重要古物。翻攝自故宮</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F10%2F17009644.jpg&q=75"></div><p align="center"><em>清 肉形石，非國寶等級而是重要古物。翻攝自故宮</em></p>
 
 故宮館藏近70萬件珍貴古物、文物等，一般古物造冊842件、 重要古物1262件，而國寶僅370件，這370件國寶依數量排序，最多的是繪畫、書法，再來才是銅器、瓷器，最少的國寶古物是「玉器」。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/10/17022879.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>國寶-宋錢選桃枝松鼠 卷。翻攝自故宮</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F10%2F17022879.jpg&q=75"></div><p align="center"><em>國寶-宋錢選桃枝松鼠 卷。翻攝自故宮</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/10/K1B017688N000000000PAE.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>國寶-清 雍正 琺瑯彩紅地梅竹先春碗。翻攝自故宮</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F10%2FK1B017688N000000000PAE.jpg&q=75"></div><p align="center"><em>國寶-清 雍正 琺瑯彩紅地梅竹先春碗。翻攝自故宮</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/10/K1B017696N000000000PAB.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>國寶-清 雍正 琺瑯彩瓷赭墨牡丹碗。翻攝自故宮</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F10%2FK1B017696N000000000PAB.jpg&q=75"></div><p align="center"><em>國寶-清 雍正 琺瑯彩瓷赭墨牡丹碗。翻攝自故宮</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/10/K1B017508N000000000PAD.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>國寶-清 雍正 琺瑯彩瓷赭墨山水碗。翻攝自故宮</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F10%2FK1B017508N000000000PAD.jpg&q=75"></div><p align="center"><em>國寶-清 雍正 琺瑯彩瓷赭墨山水碗。翻攝自故宮</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/10/K1B017047N000000000PAB.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>國寶-清 雍正 琺瑯彩瓷青山水碗。翻攝自故宮</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F10%2FK1B017047N000000000PAB.jpg&q=75"></div><p align="center"><em>國寶-清 雍正 琺瑯彩瓷青山水碗。翻攝自故宮</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/10/17018989.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>國寶-宋、遼 玉龍紋盤。翻攝自故宮</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F10%2F17018989.jpg&q=75"></div><p align="center"><em>國寶-宋、遼 玉龍紋盤。翻攝自故宮</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/10/K1A002388N000000000PAB.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>國寶-西周早期 雙龍紋簋。翻攝自故宮</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F10%2FK1A002388N000000000PAB.jpg&q=75"></div><p align="center"><em>國寶-西周早期 雙龍紋簋。翻攝自故宮</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/10/17016548.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>國寶-商晚期 蟠龍紋盤。翻攝自故宮</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F10%2F17016548.jpg&q=75"></div><p align="center"><em>國寶-商晚期 蟠龍紋盤。翻攝自故宮</em></p>
 
 今天立院朝野接連質詢行政院長蘇貞昌及故宮博物院院長吳密察，有關故宮陶瓷古物遭毀損一事，吳密察解釋，這個問題發生後，就先循正常程序呈報，並啟動調查程序，分兩路來進行調查報告，一路是業務單位、一路是政風單位，「絕無外界說的隱匿。」只是第一案和第二案因為無法確認責任歸屬，但第三案已啟動懲處作業，現在第三案在考績會當中，「我們都有按照博物館專業及程序在走，絕對沒有隱匿這種事。」
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/10/1666936389763.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>故宮博物院院長今天在立院接受質詢，隨後也召開記者會說明故宮3件古物遭毀損情形。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F10%2F1666936389763.jpg&q=75"></div><p align="center"><em>故宮博物院院長今天在立院接受質詢，隨後也召開記者會說明故宮3件古物遭毀損情形。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/10/1666930775387.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>國民黨立委陳以信質詢行政院院長蘇貞昌及吳密察，詢問國寶遭摔壞一事。翻攝自立法院</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F10%2F1666930775387.jpg&q=75"></div><p align="center"><em>國民黨立委陳以信質詢行政院院長蘇貞昌及吳密察，詢問國寶遭摔壞一事。翻攝自立法院</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/10/1666931426134.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>故宮博物院院長吳密察表示，問題發生後，故宮都有按照博物館專業及程序在走，絕對沒有隱匿這種事。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F10%2F1666931426134.jpg&q=75"></div><p align="center"><em>故宮博物院院長吳密察表示，問題發生後，故宮都有按照博物館專業及程序在走，絕對沒有隱匿這種事。</em></p>
 
 隨後，故宮博物院也發布4點緊急聲明，吳密察也召開說明記者會，回答媒體的提問， 大家除了發現故宮存藏過程出現紕漏，更發現，原來不是放在國立故宮博物院的館藏都叫作「國寶」，而是須根據文化部依據《文化資產保存法》第65條規定，故宮館藏古物，依其珍貴稀有價值，分為國寶、重要古物及一般古物，共三等級。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/10/37724c445bdf362899f7352d7a1f0606d40db116b7a114e65ba30d5b037d34a21666932923834.0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>「清 乾隆 青花花卉盤」。故宮提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F10%2F37724c445bdf362899f7352d7a1f0606d40db116b7a114e65ba30d5b037d34a21666932923834.0.jpg&q=75"></div><p align="center"><em>「清 乾隆 青花花卉盤」。故宮提供</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/10/95371953a438db96495e6c9e81526fd3a6080876f93cfa8e0437fc9379bab0031666932894324.0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>「清 康熙款 暗龍白裏小黃瓷碗」。故宮提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F10%2F95371953a438db96495e6c9e81526fd3a6080876f93cfa8e0437fc9379bab0031666932894324.0.jpg&q=75"></div><p align="center"><em>「清 康熙款 暗龍白裏小黃瓷碗」。故宮提供</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/10/6a826172763af2456f7bdfddc6c7df2d6bc36233b4fa7ae58feb025d6517170b1666932899600.0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>「明 弘治款 嬌黃綠彩雙龍小碗」。故宮提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F10%2F6a826172763af2456f7bdfddc6c7df2d6bc36233b4fa7ae58feb025d6517170b1666932899600.0.jpg&q=75"></div><p align="center"><em>「明 弘治款 嬌黃綠彩雙龍小碗」。故宮提供</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/10/1aa2d1a013cafef9f9e90573359550f7_1280.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>國民黨立委陳以信指出，故宮人員打破國寶。引自故宮網頁</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F10%2F1aa2d1a013cafef9f9e90573359550f7_1280.webp&q=75"></div><p align="center"><em>國民黨立委陳以信指出，故宮人員打破國寶。引自故宮網頁</em></p>
 
 一、故宮器物處瓷器科人員整理文物時，110年2月3日、111年4月7日打開文物包裹後發現 「明 弘治款 嬌黃綠彩雙龍小碗」 、 「清 康熙款 暗龍白裏小黃瓷碗」 破損；111年5月19日整理文物時，由於人員在作業過程中疏忽，致 「清 乾隆 青花花卉盤」 掉落破損。工作人員皆隨即依程序通報至院長。
 
@@ -1604,7 +1604,7 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 四、本案三件瓷器依文化資產保存法規定，暫行分級列為一般古物。破損瓷器目前第一件「明 弘治款 嬌黃綠彩雙龍小碗」正在修復中，第二件「清 康熙款 暗龍白裏小黃瓷碗」待修復人員處理，第三件「清 乾隆 青花花卉盤」待懲處程序完成，責任釐清後才會進入修復程序。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/10/1666935359447.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>故宮的聲明稿指出，3件瓷器依《文化資產保存法》規定，暫行分級列為一般古物。翻攝自文化資產保存法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F10%2F1666935359447.jpg&q=75"></div><p align="center"><em>故宮的聲明稿指出，3件瓷器依《文化資產保存法》規定，暫行分級列為一般古物。翻攝自文化資產保存法</em></p>
 
 遭摔壞3故宮國寶逾25億？ 吳密察：遠遠低於！
 
@@ -1618,11 +1618,11 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 *2023-12-22 12:32｜更新：2023-12-22 12:39｜張凱清*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2023/12/%E5%AE%A2%E5%B0%81%E9%9D%A2_%E4%BB%99%E9%A6%99%E9%A3%B2%E9%A3%9F%E5%BA%97_1-jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F12%2F%25E5%25AE%25A2%25E5%25B0%2581%25E9%259D%25A2_%25E4%25BB%2599%25E9%25A6%2599%25E9%25A3%25B2%25E9%25A3%259F%25E5%25BA%2597_1-jpg.webp&q=75"></div>
 
 【張凱清、洪俊傑／高雄甲仙報導】高雄市甲仙區「仙香飲食店」，不僅是在地居民推薦的知名餐廳，今年7月7日以「黃荊客家小炒」榮獲「客家小炒全國爭霸賽」季軍，更連續兩年榮獲米其林必比登（Bib Gourmand）推薦成為「甲仙之光」。不到40歲的第3代老闆兼主廚陳勇孝，4年前毅然放棄大都會五星級飯店光鮮亮麗的生活，返鄉接手這間超過50年的老店。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2023/12/B0007121-1-jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>高雄市甲仙區的仙福飲食店，連獲2年米其林必比登推薦。洪俊傑攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F12%2FB0007121-1-jpg.webp&q=75"></div><p align="center"><em>高雄市甲仙區的仙福飲食店，連獲2年米其林必比登推薦。洪俊傑攝</em></p>
 
 4年前，陳勇孝為了就近照顧住院的父親陳漢南（第2代老闆），回甲仙接手家裡的餐廳，開發幾道別於既往的菜色，像是薑黃雞、金沙中卷。他表示薑黃雞甚至好吃到：「曾有登山客來外帶薑黃雞上山，但還沒登到登山口就整包吃完了。」他將甲仙種植普遍的薑黃入炸物，更是創造了不同凡響的味蕾饗宴，特別強調：「薑黃配肉類，才有利釋放薑黃的藥性成分。」
 
@@ -1632,11 +1632,11 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 陳勇孝表示，曾在高雄與台北的飯店累積10多年的工作經驗，也曾擔任過主廚，回來接手老餐廳在做菜雖沒太大的困難，但為了要融合父母學到的傳統口味，調整為現代強調減油減鹹的健康口味又不能失去特色，則花了不少心思，沒想到有天米其林評鑑小組默默來吃「芋香筍扣肉」，就榮獲米其林必比登評比。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2023/12/B0007256-1-jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>「芋香筍扣肉」是仙香飲食的招牌菜，結合筍乾、芋頭兩項來自甲仙的物產。洪俊攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F12%2FB0007256-1-jpg.webp&q=75"></div><p align="center"><em>「芋香筍扣肉」是仙香飲食的招牌菜，結合筍乾、芋頭兩項來自甲仙的物產。洪俊攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2023/12/B0007193-1-jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>登山客還沒到登山口就吃光整包薑黃雞。洪俊傑攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F12%2FB0007193-1-jpg.webp&q=75"></div><p align="center"><em>登山客還沒到登山口就吃光整包薑黃雞。洪俊傑攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2023/12/B0007301-1-jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>仙香飲食的第2代老闆陳漢南（左，父親），以及現在第3代老闆陳勇孝（右，兒子）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F12%2FB0007301-1-jpg.webp&q=75"></div><p align="center"><em>仙香飲食的第2代老闆陳漢南（左，父親），以及現在第3代老闆陳勇孝（右，兒子）</em></p>
 
 陳勇孝的家族在70多年前，從苗栗縣公館鄉遷下來甲仙，他們家每年都會回到苗栗過農曆新年。父親陳漢南表示，以前祖先從苗栗公館下來到甲仙開墾時，遇上經1959年的八七水災，田就被毀掉，後來是因為「丈人哀（congˊ nginˇ oiˊ，岳母）」1971年起家這間「仙福飲食店」，那時租店面來賣陽春麵、當歸麵線及滷菜，後來1978年「丈人老（congˊ nginˇ loˋ，岳父）」過世，他才協助接手這間店。
 
@@ -1646,7 +1646,7 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 現在陳勇孝已是多項廚藝大獎的常勝軍，回到甲仙後也開發出許多在地料理，更重現他兒時記憶中的客家好味緒。同時，仙鄉飲食店在他接手後，有了更多活力，並吸引更多饕客前來甲仙觀光。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2023/12/B0007143-1-jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>1980年有旅行社找上門後，仙香飲食店才接了許多遊覽車的團客生意，並轉型成做熱炒。洪俊傑攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F12%2FB0007143-1-jpg.webp&q=75"></div><p align="center"><em>1980年有旅行社找上門後，仙香飲食店才接了許多遊覽車的團客生意，並轉型成做熱炒。洪俊傑攝</em></p>
 
 標籤：仙香飲食店、客家小炒、客家小炒全國爭霸賽、甲仙、筍乾、米其林必比登、芋頭、芋香筍扣肉、薑黃、陳勇孝
 

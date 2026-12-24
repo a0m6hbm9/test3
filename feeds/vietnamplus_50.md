@@ -424,7 +424,7 @@
 
 越通社河内——2026年中部—西原地区各民族服饰展演联欢会暨越南土锦文化节23日晚在林同省大叻举行三天后正式落下帷幕。该活动由文化、体育与旅游部与林同省人民委员会首次联合主办，汇聚了中部—西原地区各民族的多彩文化。 据组委会介绍，此次活动吸引了来自该地区6个省市的近500名艺人和演员参与演出，为当地民众和游客献上了精彩纷呈的表演。多项极具特色、富有传统文化印记的活动给国内外公众留下了深刻印象，如“中部—西原地区各民族传统服饰”展览、“土锦之路”展示空间以及6个地方的传统服饰展演等。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/POP_JT9s5vqeMU5RDjAR5ogprJ-EJQJe3USpdIAgEN3YXMJDFRpt9IuAO5H65zJGigC7hkzptfcZdkXxWlkMhTv6-kNsu7pzd2CIBc5MWlwhBAxvWPKHfq-Tukrgygsb5jfamLkhuTAEzR80iJpvJVma25f1ya_jhpHUL3cZxdL8Nlv6w45Wmk-l-x1MbLDa/vnanet_potal-be-mac-le-hoi-ton-vinh-trang-phuc-van-hoa-tho-cam-cac-dan-toc-mien-trung-tay-nguyen-9242287-1.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5ogprJ-EJQJe3USpdIAgEN3YXMJDFRpt9IuAO5H65zJGigC7hkzptfcZdkXxWlkMhTv6-kNsu7pzd2CIBc5MWlwhBAxvWPKHfq-Tukrgygsb5jfamLkhuTAEzR80iJpvJVma25f1ya_jhpHUL3cZxdL8Nlv6w45Wmk-l-x1MbLDa%2Fvnanet_potal-be-mac-le-hoi-ton-vinh-trang-phuc-van-hoa-tho-cam-cac-dan-toc-mien-trung-tay-nguyen-9242287-1.jpg.avif&q=75"></div>
 
 2026年越南土锦文化节闭幕会令人印象深刻。图自越通社
 
@@ -438,7 +438,7 @@
 
 *2026-12-24 16:26｜更新：2026-12-24 16:41*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0JmHAe0PZ1xoBwiegdOwxo24xKpiug5kbKLzSo9dMePFzD77y0Bw-t3Cd0XHNOd7idGMpFuCImkG_qQl01G5kgDVxobFNfX-uozCEvRcIQsqkw/vnanet_potal-can-tho-khoi-cong-du-an-nha-may-dien-gio-so-18-9243065.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt_-jk0GQ6uFaonke8dpd0JmHAe0PZ1xoBwiegdOwxo24xKpiug5kbKLzSo9dMePFzD77y0Bw-t3Cd0XHNOd7idGMpFuCImkG_qQl01G5kgDVxobFNfX-uozCEvRcIQsqkw%2Fvnanet_potal-can-tho-khoi-cong-du-an-nha-may-dien-gio-so-18-9243065.jpg.webp&q=75"></div>
 
 越通社芹苴——12月24日上午，朔庄中盛能源有限责任公司在芹苴市举行18号风力发电厂项目动工仪式。该项目总投资约9126亿越盾（折合人民币2.3亿元），标志着当地可再生能源工程从投资准备阶段正式转入施工建设阶段。 18号风力发电厂项目在永州坊和庆和坊展开。竣工投产后，该项目预计每年向国家电网输送清洁电能约52吉瓦时，有助于补充清洁电源，有效开发永州沿海地区的风能潜力，创造就业岗位，增加财政收入，并促进当地经济社会发展。 朔庄中盛能源有限责任公司董事长黎俊海在动工仪式致开幕辞中表示，投资方力争于2027年底完成工程建设并投入商业运行（COD），较原计划的2028年第四季度进度提前完工。 芹苴市人民委员会常务副主席黎公理在介绍当地电力规划与电源发展情况时表示，根据《2021—2030年阶段和远期展望2050年国家电力发展规划》，到2030年，芹苴市共55个电源项目获批，总装机容量达11820兆瓦，其中包括30个风电项目，总装机容量约2802兆瓦。截至目前，全市已批准23个风电项目的投资主张（总装机容量2022兆瓦），其中10座风电厂已投入商业运行，总装机容量达502兆瓦；其余项目正在施工或继续完善相关手续。 黎公理认为，尽管装机规模不大，但18号风力发电厂项目仍具有重要意义，其将与其他风电项目一道推动绿色增长和可持续能源转型，助力越南履行温室气体减排承诺，力争到2050年实现净零排放（Net Zero）目标。 在仪式上，芹苴市领导、各厅局和各部门代表、两坊政府负责人与投资方及相关职能单位代表共同按下启动按钮，正式启动18号风力发电厂项目。（完）
 
@@ -450,7 +450,7 @@
 
 *2026-12-24 16:39｜更新：2026-12-24 16:41*
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/1kttuld1bpKiwxKz1pAQt-FhXHXstNnxdL4AeFGPMIaHAe0PZ1xoBwiegdOwxo24IBQqa8UU7G80AlFtfc1GIQ03f9lzwpTJYj3kjf2rdOS2PVqvPDKABBCK6Zl3zMi2tAFpD843q3k8-aVgKLNKRNOP3X7eArNbfRBk97ccv1l3vIkyJoGbhGbMp83u7BjY/vnanet_potal-giam-thue-gia-xang-dau-va-gia-dien-thi-truong-ha-noi-ky-vong-suc-mua-cai-thien-9177485.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2F1kttuld1bpKiwxKz1pAQt-FhXHXstNnxdL4AeFGPMIaHAe0PZ1xoBwiegdOwxo24IBQqa8UU7G80AlFtfc1GIQ03f9lzwpTJYj3kjf2rdOS2PVqvPDKABBCK6Zl3zMi2tAFpD843q3k8-aVgKLNKRNOP3X7eArNbfRBk97ccv1l3vIkyJoGbhGbMp83u7BjY%2Fvnanet_potal-giam-thue-gia-xang-dau-va-gia-dien-thi-truong-ha-noi-ky-vong-suc-mua-cai-thien-9177485.jpg.webp&q=75"></div>
 
 越通社河内——根据工贸部与财政部的联合决定，自12月24日15时起，汽油和柴油价格同步下调。本次调价不对成品油价格平稳基金（国家财政预算预支资金）进行计提和动用。 具体而言，E5RON92汽油价格最高不超过17903越盾/升，较现行最高售价上调561越盾/升，比E10RON95-III汽油价格低728越盾/升；E10RON95-III汽油价格最高不超过18631越盾/升，较现行最高售价上调587越盾/升；0.05S柴油价格最高不超过22357越盾/升，较现行最高售价上调169越盾/升；180CST 3.5S重油价格最高不超过17544越盾/公斤，较现行最高售价上调136越盾/公斤。 工贸部将同有关职能部门检查、监督成品油经营商在保障市场供应方面的责任履行情况，并将对违规行为（若有）予以严肃处理。 此外，工贸部与财政部将继续密切跟踪市场动态，按指示公布合理的成品油价格，并及时向政府和政府总理提出稳定成品油价格的解决方案。（完）
 

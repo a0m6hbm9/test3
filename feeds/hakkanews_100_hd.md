@@ -1020,7 +1020,7 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 *2026-12-23 15:40｜廖文琪*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-file-1798011607.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-file-1798011607.webp&q=75"></div>
 
 【生活中心／台中報導】 台中 6位農友今日獲林保署頒發 友善石虎 農作標章，台中自2022年至今已累計44位農友通過認證，共同營造逾82公頃的友善農地。今年 保育共生地 再增11位農友申請，顯見近年農業生產的生態獲農友認同，林保署也鼓勵民眾消費支持友善農友，選購友善石虎農作標章的農產品。
 
@@ -1028,11 +1028,11 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-1-1.webp&q=75"></div><p align="center"><em>保存葉金萬派木工藝與蘇派交趾陶 苗栗「西湖天福宮」登錄歷史建築</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-6-e1798008657865.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>今日頒發友善石虎農作標章予新通過認證的6位農友，肯定農友採行友善耕作方式，為石虎及其他野生動物營造安全的生活環境。林保署台中分署提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-6-e1798008657865.webp&q=75"></div><p align="center"><em>今日頒發友善石虎農作標章予新通過認證的6位農友，肯定農友採行友善耕作方式，為石虎及其他野生動物營造安全的生活環境。林保署台中分署提供</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-file-1798007808.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>林保署邀請民眾選購友善石虎農作標章產品，以日常消費支持友善農友。林保署台中分署提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-file-1798007808.webp&q=75"></div><p align="center"><em>林保署邀請民眾選購友善石虎農作標章產品，以日常消費支持友善農友。林保署台中分署提供</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-oecm.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>農友田家瑞架設自動相機，記錄田區的野生動物，石虎現蹤成為生態紀錄中的亮點，相關資料亦為申請OECM的佐證之一。田家瑞提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-oecm.webp&q=75"></div><p align="center"><em>農友田家瑞架設自動相機，記錄田區的野生動物，石虎現蹤成為生態紀錄中的亮點，相關資料亦為申請OECM的佐證之一。田家瑞提供</em></p>
 
 林保署台中分署今日在東勢林業文化園區舉辦「友善石虎邁向共生－2026臺中友善石虎農作標章頒布會」，頒發標章及證書予今年新取得認證的6位農友；現場同步展示友善石虎農作標章產品、農場生態影像及保育成果，及友善農產食材製作特色餐點，展現農友在友善耕作、農場經營及生態保育的多元實踐。
 
@@ -1142,7 +1142,7 @@ Kristin Fung欣欣分享自己初次見到邱舒時，得知她會開著家裡�
 
 高中完全免試入學135校參與 116年1/15公告簡章 【黃盛源／新竹關西四縣腔】教育部今天表示，鼓勵國中畢業生就近入學的「完全免試入學」管道，116學年度共有135所學校參與，較去年的131校略增，「完全免試入學」不採計國中教育會考成績，學生直接向學校登記，報名人數未達招生人數，就全數錄取；如果超過招生人數，則參考各...
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-a76dbd58ec877f95480dd842916ac28b.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-a76dbd58ec877f95480dd842916ac28b.webp&q=75"></div>
 
 【黃盛源／新竹關西四縣腔】教育部今天表示，鼓勵國中畢業生就近入學的「完全免試入學」管道，116學年度共有135所學校參與，較去年的131校略增，「完全免試入學」不採計國中教育會考成績，學生直接向學校登記，報名人數未達招生人數，就全數錄取；如果超過招生人數，則參考各就學區免試入學作業要點，透過適當的超額比序錄取。比序後如果同分，以增額錄取核定招生名額5%為原則。簡章預計於民國116年1月15日公告。（中央社）
 
@@ -1210,15 +1210,15 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 *2026-09-22 15:00｜蔡依璇*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/09/2026-09-22-1-1.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-22-1-1.webp&q=75"></div>
 
 【客庄中心／綜合報導】新竹縣市尖峰時段多處車流壅塞，外界關注捷運推動進度。新竹縣政府表示，縣市政府與新竹科學園區管理局，近日已就大新竹輕軌紅藍線整合、機廠共用及納入高鐵延伸線等方向達成共識，預計2027年底前完成「紅藍線整合可行性研究報告」提報中央審查。
 
 其中，紅線預計串聯舊城區、學研區、科學園區、台鐵與高鐵站；藍線則主要服務竹北生活圈，建立竹北與新竹市的環狀路網。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/06/2026-06-23-1057.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>講客電臺「1057怎麼走」正式開播 陪伴桃竹通勤族的神隊友</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F06%2F2026-06-23-1057.webp&q=75"></div><p align="center"><em>講客電臺「1057怎麼走」正式開播 陪伴桃竹通勤族的神隊友</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/09/2026-09-22-120102-1-1-1392x984-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>大新竹輕軌路線規劃。新竹市政府交通處提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-22-120102-1-1-1392x984-1.webp&q=75"></div><p align="center"><em>大新竹輕軌路線規劃。新竹市政府交通處提供</em></p>
 
 過去大新竹輕軌「紅線可行性研究報告」未納入縣市整合、高鐵延伸及機廠共用等議題，2022年送審後遭退回。後續新竹縣市政府與台灣科學園區科學工業同業公會簽署「大新竹輕軌計畫推動合作備忘錄（MOU）」，並向清華大學、陽明交通大學及工研院等單位徵詢意見，才讓輕軌整合規劃再向前推進。
 
@@ -1252,27 +1252,27 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 長大後她離鄉經營服飾店近20年，但因不捨家中酸柑茶手藝失傳，加上在網路上看到酸柑茶食療價值的報導，便決定回鄉接手並創立「養茶三味」，「媽媽對茶的專注與熱情是我學不來的。」陳美玉說，母親對茶的堅持代表傳統茶農的精神，過去她常聽不進去母親的叮嚀，如今回想起來，這些經驗反而幫助她轉型推廣客家茶文化。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-1000013971-scaled-2.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>陳美玉為店內顧客泡茶。張鈺昀攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-1000013971-scaled-2.webp&q=75"></div><p align="center"><em>陳美玉為店內顧客泡茶。張鈺昀攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-33241-scaled-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>陳美玉女士分享自身故事與返鄉接手茶葉工作的想法。李禹璇攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-33241-scaled-1.webp&q=75"></div><p align="center"><em>陳美玉女士分享自身故事與返鄉接手茶葉工作的想法。李禹璇攝</em></p>
 
 返鄉接手後，陳美玉以手作體驗來推廣自家茶品，她強調：「要親手製作體驗，才能產生感覺跟連結。」她希望讓酸柑茶融入日常飲茶生活，讓大人與小孩都能輕鬆參與，但要把質地堅硬的酸柑茶磚推廣給大眾並不容易，過去敲茶磚（撞茶）被視為繁重的粗活，「一開始我根本不敢讓客人敲，這太累了。」陳美玉笑著說，沒想到隨著茶磚碎裂、茶香散開，遊客不僅能近距離感受酸柑茶的氣味，也覺得撞茶很紓壓，於是她便在店內設置了木柱體驗區，讓遊客親身體驗撞茶過程。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-1000013769-scaled-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>撞茶木柱體驗區，遊客撞茶時會感覺紓壓。張鈺昀攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-1000013769-scaled-1.webp&q=75"></div><p align="center"><em>撞茶木柱體驗區，遊客撞茶時會感覺紓壓。張鈺昀攝</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-1000013820-scaled-1.webp&q=75"></div><p align="center"><em>酸檸茶製作之裁出頂蓋。張鈺昀攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-1000013909-scaled-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>現場民眾撞茶體驗畫面。張鈺昀攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-1000013909-scaled-1.webp&q=75"></div><p align="center"><em>現場民眾撞茶體驗畫面。張鈺昀攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-1000013787-scaled-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>養茶三味手作體驗空間，可讓遊客手作體驗。張鈺昀攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-1000013787-scaled-1.webp&q=75"></div><p align="center"><em>養茶三味手作體驗空間，可讓遊客手作體驗。張鈺昀攝</em></p>
 
 除了撞茶，陳美玉也設計了四季皆宜的手作體驗，客家酸柑茶源自先民不捨過年祭拜的虎頭柑浪費，便將果肉掏空結合茶葉與草藥加工保存。陳美玉說，九蒸九曬本質上是「蒸很久、曬很久」，並不是剛好蒸曬各九次，而是須反覆蒸、壓、曬、烘，這些工序至少須歷三個月才能完成。
 
 陳美玉說，考量虎頭柑僅在冬季產出，為了讓遊客一年四季都能參與手作體驗，她也用檸檬研發「酸檸茶DIY」，引導參與者經歷開蓋、掏肉、收汁揉茶、填茶壓實等完整工法。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-1000013893-scaled-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>現場民眾體驗製作的酸檸茶。許嘉妤攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-1000013893-scaled-1.webp&q=75"></div><p align="center"><em>現場民眾體驗製作的酸檸茶。許嘉妤攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-1000013798-scaled-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>不同品種、大小之檸檬製成的酸檸茶磚成品。張鈺昀攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-1000013798-scaled-1.webp&q=75"></div><p align="center"><em>不同品種、大小之檸檬製成的酸檸茶磚成品。張鈺昀攝</em></p>
 
 「認識客家可以從一杯茶開始。」看著許多走進茶藝館、親手填茶撞茶的遊客，陳美玉認為，推廣傳統文化最大的挑戰在於「知曉的人太少」，只要提供親手接觸的機會，就容易讓民眾產生興趣。
 
@@ -1312,11 +1312,11 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 *2026-12-22 13:50｜簡琬真*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-file-1797910375.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-file-1797910375.webp&q=75"></div>
 
 【生活中心／綜合報導】國內首個港灣月曆出爐！台南安平港、高雄港、基隆港、馬祖福澳港、花蓮港、澎湖馬公港、台中港共7處代表景致通通納進「2027台灣港灣風景藝術月曆」，透過不同藝術家的筆韻，呈現各地港灣之美，由台灣港埠協會限量發行，民眾須以300元加入會員才能獲得。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-2027.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>「2027台灣港灣風景藝術月曆」以林磐聳「安平晚渡」為封面。交通部提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-2027.webp&q=75"></div><p align="center"><em>「2027台灣港灣風景藝術月曆」以林磐聳「安平晚渡」為封面。交通部提供</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-18-twqr-1.webp&q=75"></div><p align="center"><em>客家幣導入TWQR數位支付 串聯客語生活與地方經濟</em></p>
 
@@ -1324,9 +1324,9 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 月曆封面選定台南安平港，由林磐聳以「安平晚渡」為靈感，將清代台灣8景的歷史記憶與現代遊艇帆船景象交織；柯鴻圖以細膩水彩描繪高雄港國際郵輪大樓、旅運中心及大型郵輪的壯闊景致；趙國宗以明亮活潑的色彩呈現基隆港地標、郵輪與國門廣場，展現港口迎賓的熱鬧氣氛。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-file-1797910370.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>藝術家柯鴻圖以細膩水彩描繪高雄港及市區的地標。交通部提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-file-1797910370.webp&q=75"></div><p align="center"><em>藝術家柯鴻圖以細膩水彩描繪高雄港及市區的地標。交通部提供</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-22-file-1797910366.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>藝術家李振明以現代水墨串聯花蓮港、鐵道與遠道而來的郵輪。交通部提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-22-file-1797910366.webp&q=75"></div><p align="center"><em>藝術家李振明以現代水墨串聯花蓮港、鐵道與遠道而來的郵輪。交通部提供</em></p>
 
 林章湖運用當代水墨描繪馬祖福澳港日夜景致，融入新台馬輪、潮汐與黑嘴鳳頭燕鷗，傳達離島人文風情；李振明以現代水墨串聯花蓮港、鐵道與遠道而來的郵輪，呈現東台灣山海交融的地景。
 
@@ -1346,19 +1346,19 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 *2026-12-09 18:05｜蔡依璇*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-bpyiua29nvpulxv.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-bpyiua29nvpulxv.webp&q=75"></div>
 
 【客庄中心／綜合報導】迎接耶誕節，高雄三軍眷村今年串聯推出耶誕景觀，鳳山 黃埔新村 的耶誕樹融入紅磚老屋元素、左營建業新村以海洋意象為設計主軸、岡山醒村12公尺高巨型耶誕樹則結合空軍飛機環繞裝置與岡山三寶，展現眷村歷史及地方產業特色。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-juc0w18atuits4v.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>鳳山黃埔新村6公尺聖誕樹搭配暖黃色系燈串點綴老樹與紅磚牆面，展現沉穩溫馨的懷舊光影。高雄市政府文化局提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-juc0w18atuits4v.webp&q=75"></div><p align="center"><em>鳳山黃埔新村6公尺聖誕樹搭配暖黃色系燈串點綴老樹與紅磚牆面，展現沉穩溫馨的懷舊光影。高雄市政府文化局提供</em></p>
 
 隨著耶誕樹點亮園區，岡山醒村「眾神聖誕」活動將於12月19日至20日登場，集結耶誕主題及信仰文化特色攤商，並串聯岡山在地店家，推出節慶限定手作體驗及多款集章活動，現場也將重現早期醒村公共生活空間的熱鬧景象，連續兩日安排露天電影院放映經典動畫《魔法阿媽》，帶領民眾重溫昔日看戲的懷舊風景。
 
 交通方面，「眾神聖誕」活動期間未設置汽車停車場，將規劃岡山火車站及捷運岡山高醫站2站點往返免費接駁車；另周邊道路配合活動人潮實施交通管制及封路措施。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-huuab3imgyl616r.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>醒村規畫專屬復古音樂派對、聖誕老人驚喜現身及限定飄雪聖誕樹，邀請民眾一同到醒村過聖誕。高雄市政府文化局提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-huuab3imgyl616r.webp&q=75"></div><p align="center"><em>醒村規畫專屬復古音樂派對、聖誕老人驚喜現身及限定飄雪聖誕樹，邀請民眾一同到醒村過聖誕。高雄市政府文化局提供</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-09-doaohw8dwr1vbcn.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>左營建業新村6公尺白色聖誕樹融入海洋文化與眷村庭園景致，在夜色中散發迷人魅力。高雄市政府文化局提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-09-doaohw8dwr1vbcn.webp&q=75"></div><p align="center"><em>左營建業新村6公尺白色聖誕樹融入海洋文化與眷村庭園景致，在夜色中散發迷人魅力。高雄市政府文化局提供</em></p>
 
 另外，鳳山黃埔新村則將於12月25日至26日推出耶誕星空電影院，現場架設大型布幕，播放溫馨經典節慶電影，讓民眾在微風與星光陪伴下與親友共享電影之夜。
 
@@ -1468,13 +1468,13 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 *2024-01-05 17:13｜更新：2024-01-05 18:13｜李台源*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/01/%E5%AE%A2%E5%B0%81%E9%9D%A2_%E8%A7%A3%E6%9E%90%E8%97%8D%E7%B6%A0%E7%99%BD%E5%AE%A2%E5%AE%B6%E6%94%BF%E8%A6%8B_1-jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F01%2F%25E5%25AE%25A2%25E5%25B0%2581%25E9%259D%25A2_%25E8%25A7%25A3%25E6%259E%2590%25E8%2597%258D%25E7%25B6%25A0%25E7%2599%25BD%25E5%25AE%25A2%25E5%25AE%25B6%25E6%2594%25BF%25E8%25A6%258B_1-jpg.webp&q=75"></div>
 
 【李台源、張凱清／桃園報導】2024總統大選倒數！客家政策大解析，藍、綠、白3政黨總統候選人，皆在不同時機推出客家政策搶攻客家選票。綜觀3位總統候選人目前提出的客家政見，紛紛對青年與客庄產業發展提出主張，並主張讓台灣成為世界客家的中心。《客新聞》也訪問長期研究客家政策的中央大學客家語文暨社會科學學系教授王保鍵，分析各黨提出的客家政策關鍵，他認為藍綠各有政見發展的脈絡，最主要應避免淪為口號。王保鍵更指出：「三跤㧣」（sann-kha-tu、河洛語，又稱三腳督，意思為三方對抗與競逐）選舉競爭下，讓客家族群成為「關鍵少數」，成為各政黨積極拉攏的對象，進而高度重視且推動客家政策，盼在緊張的選情中有獲得選民青睞。
 
 早在去年10月中旬，總統大選正式登記前，民進黨總統候選人賴清德、國民黨候選人侯友宜，以及民眾黨候選人柯文哲便已接連發表未來當選將推動的客家政策。隨著投票日逼近，賴清德近日在全國客家日提出「客家新6大行動方案」、侯友宜也勤跑客庄，柯文哲則持續回防新竹與桃園，顯見3黨候選人對客家選票之重視。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/01/%E8%97%8D%E7%B6%A0%E7%99%BD%E5%AE%A2%E5%AE%B6%E6%94%BF%E7%AD%96%E6%AF%94%E8%BC%832-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>藍綠白客家政策比較。客新聞整理</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F01%2F%25E8%2597%258D%25E7%25B6%25A0%25E7%2599%25BD%25E5%25AE%25A2%25E5%25AE%25B6%25E6%2594%25BF%25E7%25AD%2596%25E6%25AF%2594%25E8%25BC%25832-jpg.webp&q=75"></div><p align="center"><em>藍綠白客家政策比較。客新聞整理</em></p>
 
 攤開3黨候選人政見，賴清德競選官網提出7大項政策，包括深化客語傳承；建立跨部會支持體系；打造客家飲食文化為國際性的客食（Ha-Food）品牌；擴大支持客家青年參與公共事務；擴大「客庄創生環境營造計畫」；加深、加廣「伯公照護站」，以及持續推動「客庄369幸福計畫」等。
 
@@ -1482,9 +1482,9 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 儘管侯友宜在官網上並未看見任何「客家」字眼，不過早在10月中便已提出「70客庄閃閃發光、客家按靚 台灣慶」6項客家政策，包括：大力發展全台70客庄、擦亮客家招牌；編列100億客家文化產業發展基金支持客家文化產業；打造在地客青人才產業聚落；培養國家級客家文藝人才；每4年舉辦世界客家博覽會，以及增訂「客家語言發展法」。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2023/11/991077c8-dc2e-4631-ab53-ad820547206b-1-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>賴清德（右二）投入選戰後勤跑客庄，參與義民廟重要祭典。資料畫面</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F11%2F991077c8-dc2e-4631-ab53-ad820547206b-1-jpg.webp&q=75"></div><p align="center"><em>賴清德（右二）投入選戰後勤跑客庄，參與義民廟重要祭典。資料畫面</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/10/310443226_466225328879757_3416421742430328627_n.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>侯友宜也勤跑客庄，關注客家票。資料畫面</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F10%2F310443226_466225328879757_3416421742430328627_n.jpeg&q=75"></div><p align="center"><em>侯友宜也勤跑客庄，關注客家票。資料畫面</em></p>
 
 王保鍵對此三人政見，從脈絡開始分析，他指出，綜觀歷任總統上台後的客家政策可以發現，民進黨政策比較偏重在文化，特別是客語及人權部分，而國民黨政策則比較偏重客庄經濟，兩邊的軸線不太一樣，「把這個大的格局抓出來，你就會發現兩黨的客家政策的基調上，本質上其實是不同的脈絡」，王保鍵說。
 
@@ -1492,7 +1492,7 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 而對侯友宜提出的發展客庄經濟為主，也是在國民黨長期以「經濟走向」概念發展，而較少論述到細緻化的語言、文化政策，王保鍵說：「國民黨有時候接受客語很重要，但是他不會特別著墨，不會當成招牌來打」，此外王保鍵也表示，對於一般的選民來說，很難理解「客家文化重點發展區」、「客家語言發展法」等生硬的議題。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/01/A0003779-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中央大學客家學院教授王保鍵解析三檔的客家政見發展。洪俊傑攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F01%2FA0003779-jpg.webp&q=75"></div><p align="center"><em>中央大學客家學院教授王保鍵解析三檔的客家政見發展。洪俊傑攝</em></p>
 
 對於侯友宜的政見來分析，王保鍵認為，國民黨陣營很單純的講一件事情就是「一百億給你」，這個大家聽了很開心，但其實比較偏向庶民性的語言，因為還要考慮到部會編制跟預算」，他表示：「若多了一百億，那客家事務到底有什麼東西可以用一百億，組織編制能不能隨著這個預算去執行這件事情，若未來不編一百億了，能不能持續？都需要去考慮的。」
 
@@ -1500,7 +1500,7 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 王保鍵認為：「一場社會運動對政策的影響往往是立即性的。」政府面對一個社會運動有壓力的時候，他要即刻的回應，但他以1988年的還我母語運動為例，雖然當時民意高漲，但直到13年後，在民進黨的陳水扁與宋楚瑜、連戰三強爭霸下，2001年客家委員會才正式成立，客家電視台則再等2年，2003年才正式開播。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2023/05/DSC09292-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客家族群在三強爭霸中成為關鍵少數。資料畫面</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F05%2FDSC09292-jpg.webp&q=75"></div><p align="center"><em>客家族群在三強爭霸中成為關鍵少數。資料畫面</em></p>
 
 「可以說還我母語運動雖奠基客家意識，但實際上與客家專責機構的成立、電視台開播，並未有『直接性』的關聯。」王保鍵也提到了30年前的台北市長大選。1994年，陳水扁與趙少康（時為新黨）、黃大洲（國民黨）3人競爭市長寶座，「陳水扁知道關鍵少數的客家票一定要拿到」，最終以43.6%得票率勝出，當選後也推動許多客家政策，包括成立台北市客家文化基金會、舉辦客家文化節、編輯出版國小客語教材、捷運播音服務加播客語等。
 
@@ -1508,7 +1508,7 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 王保鍵分享他的觀察，這次選舉又剛好有3個人，「關鍵少數這時候就相當重要，候選人各個族群都要顧到，客家政策也被高度提出與討論。」如同賴清德勤學客語，便是希望拉攏客家選票，因為賴清德清楚桃竹苗地區一直是綠營較弱的區域，選票上若能維持平盤不輸，甚至翻轉，那在這場競爭激烈的選舉當中會有相當大的助益。
 
-<div align="center"><img src="https://i0.wp.com/hakkanews.tw/wp-content/uploads/2024/01/%E5%AE%A2%E5%B0%81%E9%9D%A2_%E8%A7%A3%E6%9E%90%E8%97%8D%E7%B6%A0%E7%99%BD%E5%AE%A2%E5%AE%B6%E6%94%BF%E8%A6%8B_0-jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fuploads%2F2024%2F01%2F%E5%AE%A2%E5%B0%81%E9%9D%A2_%E8%A7%A3%E6%9E%90%E8%97%8D%E7%B6%A0%E7%99%BD%E5%AE%A2%E5%AE%B6%E6%94%BF%E8%A6%8B_0-jpg.webp&q=75"></div>
 
 不過王保鍵提醒，客委會政策目標還是語言文化傳承，儘管有語言文化與客庄經濟兩大路線，但透過經濟發展讓年輕人回到客庄，同樣可以做到文化傳承，如民進黨近年也推動地方創生活絡地方經濟，兩個方向都沒有不對。
 
@@ -1546,55 +1546,55 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 *2022-10-28 16:35｜更新：2022-10-31 20:10｜即時中心*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/10/%E5%AE%A2%E5%B0%81%E9%9D%A2_%E4%B8%80%E7%B4%9A%E5%9C%8B%E5%AF%B6_1920_1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F10%2F%25E5%25AE%25A2%25E5%25B0%2581%25E9%259D%25A2_%25E4%25B8%2580%25E7%25B4%259A%25E5%259C%258B%25E5%25AF%25B6_1920_1.jpg&q=75"></div>
 
 【即時中心／綜合報導】今天引起各界關注的「故宮摔壞3件國寶」，讓大家再次關心故宮博物院館藏珍貴國寶的議題，故宮也緊急說明這3件古物「明 弘治款 嬌黃綠彩雙龍小碗」、「清 康熙款 暗龍白裏小黃瓷碗」、「清 乾隆 青花花卉盤」 非一級的「國寶」而是第三等級的「一般古物」 ， 大家也赫然發現，舉世皆知的「翠玉白菜」、「肉形石」居然也都不是國寶等級！
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/10/1666944409998.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F10%2F1666944409998.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/10/17009623-scaled.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>清 翠玉白菜，為故宮重要古物，非國寶等級。翻攝自故宮</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F10%2F17009623-scaled.jpg&q=75"></div><p align="center"><em>清 翠玉白菜，為故宮重要古物，非國寶等級。翻攝自故宮</em></p>
 
 根據故宮官網資料顯示，舉國皆知的翠玉白菜及肉形石，其實先前僅是被列為「一般古物」，這兩件古物都有一定的「瑕疵」，像是翠玉白菜本體多處損傷，本體上的大蝗蟲鬚斷缺一小段、小螽斯觸角短、尖端有修整、葉上有小點狀舊傷缺、多處玉璺等，但因為舉國皆知，被故宮評定「為國立故宮博物院最受大眾喜愛之作品，成為眾人共有的美感記憶，彌足珍貴。」因此文化部依文化資產保存法規定，指定為「重要古物」。
 
 而清代肉形石也是相同情形，故宮官網介紹肉形石質材，在經過拉曼光譜檢測後，發現是以有色條的玉髓所製，但局部似乎經過染色處理，不過因為狀似東坡肉，甚為逼真「為國立故宮博物院廣受大眾喜愛的作品」因此被指定為「重要古物」。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/10/17009644.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>清 肉形石，非國寶等級而是重要古物。翻攝自故宮</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F10%2F17009644.jpg&q=75"></div><p align="center"><em>清 肉形石，非國寶等級而是重要古物。翻攝自故宮</em></p>
 
 故宮館藏近70萬件珍貴古物、文物等，一般古物造冊842件、 重要古物1262件，而國寶僅370件，這370件國寶依數量排序，最多的是繪畫、書法，再來才是銅器、瓷器，最少的國寶古物是「玉器」。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/10/17022879.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>國寶-宋錢選桃枝松鼠 卷。翻攝自故宮</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F10%2F17022879.jpg&q=75"></div><p align="center"><em>國寶-宋錢選桃枝松鼠 卷。翻攝自故宮</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/10/K1B017688N000000000PAE.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>國寶-清 雍正 琺瑯彩紅地梅竹先春碗。翻攝自故宮</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F10%2FK1B017688N000000000PAE.jpg&q=75"></div><p align="center"><em>國寶-清 雍正 琺瑯彩紅地梅竹先春碗。翻攝自故宮</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/10/K1B017696N000000000PAB.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>國寶-清 雍正 琺瑯彩瓷赭墨牡丹碗。翻攝自故宮</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F10%2FK1B017696N000000000PAB.jpg&q=75"></div><p align="center"><em>國寶-清 雍正 琺瑯彩瓷赭墨牡丹碗。翻攝自故宮</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/10/K1B017508N000000000PAD.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>國寶-清 雍正 琺瑯彩瓷赭墨山水碗。翻攝自故宮</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F10%2FK1B017508N000000000PAD.jpg&q=75"></div><p align="center"><em>國寶-清 雍正 琺瑯彩瓷赭墨山水碗。翻攝自故宮</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/10/K1B017047N000000000PAB.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>國寶-清 雍正 琺瑯彩瓷青山水碗。翻攝自故宮</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F10%2FK1B017047N000000000PAB.jpg&q=75"></div><p align="center"><em>國寶-清 雍正 琺瑯彩瓷青山水碗。翻攝自故宮</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/10/17018989.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>國寶-宋、遼 玉龍紋盤。翻攝自故宮</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F10%2F17018989.jpg&q=75"></div><p align="center"><em>國寶-宋、遼 玉龍紋盤。翻攝自故宮</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/10/K1A002388N000000000PAB.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>國寶-西周早期 雙龍紋簋。翻攝自故宮</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F10%2FK1A002388N000000000PAB.jpg&q=75"></div><p align="center"><em>國寶-西周早期 雙龍紋簋。翻攝自故宮</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/10/17016548.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>國寶-商晚期 蟠龍紋盤。翻攝自故宮</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F10%2F17016548.jpg&q=75"></div><p align="center"><em>國寶-商晚期 蟠龍紋盤。翻攝自故宮</em></p>
 
 今天立院朝野接連質詢行政院長蘇貞昌及故宮博物院院長吳密察，有關故宮陶瓷古物遭毀損一事，吳密察解釋，這個問題發生後，就先循正常程序呈報，並啟動調查程序，分兩路來進行調查報告，一路是業務單位、一路是政風單位，「絕無外界說的隱匿。」只是第一案和第二案因為無法確認責任歸屬，但第三案已啟動懲處作業，現在第三案在考績會當中，「我們都有按照博物館專業及程序在走，絕對沒有隱匿這種事。」
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/10/1666936389763.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>故宮博物院院長今天在立院接受質詢，隨後也召開記者會說明故宮3件古物遭毀損情形。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F10%2F1666936389763.jpg&q=75"></div><p align="center"><em>故宮博物院院長今天在立院接受質詢，隨後也召開記者會說明故宮3件古物遭毀損情形。</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/10/1666930775387.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>國民黨立委陳以信質詢行政院院長蘇貞昌及吳密察，詢問國寶遭摔壞一事。翻攝自立法院</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F10%2F1666930775387.jpg&q=75"></div><p align="center"><em>國民黨立委陳以信質詢行政院院長蘇貞昌及吳密察，詢問國寶遭摔壞一事。翻攝自立法院</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/10/1666931426134.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>故宮博物院院長吳密察表示，問題發生後，故宮都有按照博物館專業及程序在走，絕對沒有隱匿這種事。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F10%2F1666931426134.jpg&q=75"></div><p align="center"><em>故宮博物院院長吳密察表示，問題發生後，故宮都有按照博物館專業及程序在走，絕對沒有隱匿這種事。</em></p>
 
 隨後，故宮博物院也發布4點緊急聲明，吳密察也召開說明記者會，回答媒體的提問， 大家除了發現故宮存藏過程出現紕漏，更發現，原來不是放在國立故宮博物院的館藏都叫作「國寶」，而是須根據文化部依據《文化資產保存法》第65條規定，故宮館藏古物，依其珍貴稀有價值，分為國寶、重要古物及一般古物，共三等級。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/10/37724c445bdf362899f7352d7a1f0606d40db116b7a114e65ba30d5b037d34a21666932923834.0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>「清 乾隆 青花花卉盤」。故宮提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F10%2F37724c445bdf362899f7352d7a1f0606d40db116b7a114e65ba30d5b037d34a21666932923834.0.jpg&q=75"></div><p align="center"><em>「清 乾隆 青花花卉盤」。故宮提供</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/10/95371953a438db96495e6c9e81526fd3a6080876f93cfa8e0437fc9379bab0031666932894324.0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>「清 康熙款 暗龍白裏小黃瓷碗」。故宮提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F10%2F95371953a438db96495e6c9e81526fd3a6080876f93cfa8e0437fc9379bab0031666932894324.0.jpg&q=75"></div><p align="center"><em>「清 康熙款 暗龍白裏小黃瓷碗」。故宮提供</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/10/6a826172763af2456f7bdfddc6c7df2d6bc36233b4fa7ae58feb025d6517170b1666932899600.0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>「明 弘治款 嬌黃綠彩雙龍小碗」。故宮提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F10%2F6a826172763af2456f7bdfddc6c7df2d6bc36233b4fa7ae58feb025d6517170b1666932899600.0.jpg&q=75"></div><p align="center"><em>「明 弘治款 嬌黃綠彩雙龍小碗」。故宮提供</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/10/1aa2d1a013cafef9f9e90573359550f7_1280.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>國民黨立委陳以信指出，故宮人員打破國寶。引自故宮網頁</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F10%2F1aa2d1a013cafef9f9e90573359550f7_1280.webp&q=75"></div><p align="center"><em>國民黨立委陳以信指出，故宮人員打破國寶。引自故宮網頁</em></p>
 
 一、故宮器物處瓷器科人員整理文物時，110年2月3日、111年4月7日打開文物包裹後發現 「明 弘治款 嬌黃綠彩雙龍小碗」 、 「清 康熙款 暗龍白裏小黃瓷碗」 破損；111年5月19日整理文物時，由於人員在作業過程中疏忽，致 「清 乾隆 青花花卉盤」 掉落破損。工作人員皆隨即依程序通報至院長。
 
@@ -1604,7 +1604,7 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 四、本案三件瓷器依文化資產保存法規定，暫行分級列為一般古物。破損瓷器目前第一件「明 弘治款 嬌黃綠彩雙龍小碗」正在修復中，第二件「清 康熙款 暗龍白裏小黃瓷碗」待修復人員處理，第三件「清 乾隆 青花花卉盤」待懲處程序完成，責任釐清後才會進入修復程序。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/10/1666935359447.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>故宮的聲明稿指出，3件瓷器依《文化資產保存法》規定，暫行分級列為一般古物。翻攝自文化資產保存法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F10%2F1666935359447.jpg&q=75"></div><p align="center"><em>故宮的聲明稿指出，3件瓷器依《文化資產保存法》規定，暫行分級列為一般古物。翻攝自文化資產保存法</em></p>
 
 遭摔壞3故宮國寶逾25億？ 吳密察：遠遠低於！
 
@@ -1618,11 +1618,11 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 *2023-12-22 12:32｜更新：2023-12-22 12:39｜張凱清*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2023/12/%E5%AE%A2%E5%B0%81%E9%9D%A2_%E4%BB%99%E9%A6%99%E9%A3%B2%E9%A3%9F%E5%BA%97_1-jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F12%2F%25E5%25AE%25A2%25E5%25B0%2581%25E9%259D%25A2_%25E4%25BB%2599%25E9%25A6%2599%25E9%25A3%25B2%25E9%25A3%259F%25E5%25BA%2597_1-jpg.webp&q=75"></div>
 
 【張凱清、洪俊傑／高雄甲仙報導】高雄市甲仙區「仙香飲食店」，不僅是在地居民推薦的知名餐廳，今年7月7日以「黃荊客家小炒」榮獲「客家小炒全國爭霸賽」季軍，更連續兩年榮獲米其林必比登（Bib Gourmand）推薦成為「甲仙之光」。不到40歲的第3代老闆兼主廚陳勇孝，4年前毅然放棄大都會五星級飯店光鮮亮麗的生活，返鄉接手這間超過50年的老店。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2023/12/B0007121-1-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>高雄市甲仙區的仙福飲食店，連獲2年米其林必比登推薦。洪俊傑攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F12%2FB0007121-1-jpg.webp&q=75"></div><p align="center"><em>高雄市甲仙區的仙福飲食店，連獲2年米其林必比登推薦。洪俊傑攝</em></p>
 
 4年前，陳勇孝為了就近照顧住院的父親陳漢南（第2代老闆），回甲仙接手家裡的餐廳，開發幾道別於既往的菜色，像是薑黃雞、金沙中卷。他表示薑黃雞甚至好吃到：「曾有登山客來外帶薑黃雞上山，但還沒登到登山口就整包吃完了。」他將甲仙種植普遍的薑黃入炸物，更是創造了不同凡響的味蕾饗宴，特別強調：「薑黃配肉類，才有利釋放薑黃的藥性成分。」
 
@@ -1632,11 +1632,11 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 陳勇孝表示，曾在高雄與台北的飯店累積10多年的工作經驗，也曾擔任過主廚，回來接手老餐廳在做菜雖沒太大的困難，但為了要融合父母學到的傳統口味，調整為現代強調減油減鹹的健康口味又不能失去特色，則花了不少心思，沒想到有天米其林評鑑小組默默來吃「芋香筍扣肉」，就榮獲米其林必比登評比。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2023/12/B0007256-1-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>「芋香筍扣肉」是仙香飲食的招牌菜，結合筍乾、芋頭兩項來自甲仙的物產。洪俊攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F12%2FB0007256-1-jpg.webp&q=75"></div><p align="center"><em>「芋香筍扣肉」是仙香飲食的招牌菜，結合筍乾、芋頭兩項來自甲仙的物產。洪俊攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2023/12/B0007193-1-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>登山客還沒到登山口就吃光整包薑黃雞。洪俊傑攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F12%2FB0007193-1-jpg.webp&q=75"></div><p align="center"><em>登山客還沒到登山口就吃光整包薑黃雞。洪俊傑攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2023/12/B0007301-1-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>仙香飲食的第2代老闆陳漢南（左，父親），以及現在第3代老闆陳勇孝（右，兒子）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F12%2FB0007301-1-jpg.webp&q=75"></div><p align="center"><em>仙香飲食的第2代老闆陳漢南（左，父親），以及現在第3代老闆陳勇孝（右，兒子）</em></p>
 
 陳勇孝的家族在70多年前，從苗栗縣公館鄉遷下來甲仙，他們家每年都會回到苗栗過農曆新年。父親陳漢南表示，以前祖先從苗栗公館下來到甲仙開墾時，遇上經1959年的八七水災，田就被毀掉，後來是因為「丈人哀（congˊ nginˇ oiˊ，岳母）」1971年起家這間「仙福飲食店」，那時租店面來賣陽春麵、當歸麵線及滷菜，後來1978年「丈人老（congˊ nginˇ loˋ，岳父）」過世，他才協助接手這間店。
 
@@ -1646,7 +1646,7 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 現在陳勇孝已是多項廚藝大獎的常勝軍，回到甲仙後也開發出許多在地料理，更重現他兒時記憶中的客家好味緒。同時，仙鄉飲食店在他接手後，有了更多活力，並吸引更多饕客前來甲仙觀光。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2023/12/B0007143-1-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>1980年有旅行社找上門後，仙香飲食店才接了許多遊覽車的團客生意，並轉型成做熱炒。洪俊傑攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F12%2FB0007143-1-jpg.webp&q=75"></div><p align="center"><em>1980年有旅行社找上門後，仙香飲食店才接了許多遊覽車的團客生意，並轉型成做熱炒。洪俊傑攝</em></p>
 
 標籤：仙香飲食店、客家小炒、客家小炒全國爭霸賽、甲仙、筍乾、米其林必比登、芋頭、芋香筍扣肉、薑黃、陳勇孝
 
@@ -1708,7 +1708,7 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 *2025-08-12 12:29｜更新：2025-08-13 11:44｜章倩萍*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2025/08/2025-08-12-2025.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F08%2F2025-08-12-2025.webp&q=75"></div>
 
 【生活中心／綜合報導】《臺灣米其林指南 2025》「必比登推介（Bib Gourmand）」名單今天（12日）出爐，客家美食大放異彩，新竹縣市的ㄤ咕麵、春嬌粄條、晌午粄食、鄒記菜包（中正路）及新北市的客家小館都首次入選。
 
@@ -1728,35 +1728,35 @@ Gwendal Poullennec指出，今年新增新北市、新竹縣及新竹市進入�
 
 隱身於靜謐巷弄中，春嬌粄條坐落於一棟清水模建築別墅，室內空間挑高，並設有開放式廚房。家族販售粄條已有 20 多年歷史，第三代經營者更推出更多樣的客家料理。私房菜爌肉用黑毛豬豬肉，以冰糖、醬油和酒燉煮，豬皮滑嫩且帶有彈性，值得再三回味。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2025/08/2025-08-12-1-8.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>春嬌粄條</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F08%2F2025-08-12-1-8.webp&q=75"></div><p align="center"><em>春嬌粄條</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2024/02/hakkanews.tw-2024-03-04_14-07-12_558820-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>龍stay・食得／北埔「Bebu春嬌粄條」 傳承自媽媽的好味緒</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2024%2F02%2Fhakkanews.tw-2024-03-04_14-07-12_558820-jpg.webp&q=75"></div><p align="center"><em>龍stay・食得／北埔「Bebu春嬌粄條」 傳承自媽媽的好味緒</em></p>
 
 必比登表示，鴻金食堂所在的這棟百年老宅，散發著濃濃懷舊氣息，主廚兼老闆親自與鄰近小農合作，依據季節製作不同菜餚。招牌客家小炒，每一種食材都經用心處理，保有醬香與鑊氣，十分可口。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2025/08/2025-08-12-1-9.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>鴻金食堂</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F08%2F2025-08-12-1-9.webp&q=75"></div><p align="center"><em>鴻金食堂</em></p>
 
 必比登指出，這間質樸溫馨的小餐館提供少油少鹽的客家家常菜，店家會於入座時奉上決明子茶。其招牌為首烏帝王雞湯，以30多種的中藥材熬煮八小時，為保留藥材香氣，特意不加調味。主食推薦酸菜炒飯，酸菜由店家自製，鹹香滋味令人難忘。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2025/08/2025-08-12-eat.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>首烏廚EAT的首烏帝王雞湯。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F08%2F2025-08-12-eat.webp&q=75"></div><p align="center"><em>首烏廚EAT的首烏帝王雞湯。</em></p>
 
 但其實除了必比登認定的客家傳統料理餐廳外，ㄤ咕麵、鄒記菜包、晌午粄食也都是客家麵食、粄食料理。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2025/08/2025-08-12-1-10.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>鄒記菜包</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F08%2F2025-08-12-1-10.webp&q=75"></div><p align="center"><em>鄒記菜包</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2025/08/2025-08-12-1-11.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>晌午粄食</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F08%2F2025-08-12-1-11.webp&q=75"></div><p align="center"><em>晌午粄食</em></p>
 
 新竹市在必比登推介名單中也有強勁表現，共有 7 家餐廳新入選，菜色類型豐富多元，涵蓋麵食、在地小吃、傳統客家料理及江浙風味。
 
 主打臺灣人最熟悉的庶民美食 、魯（滷）肉飯。招牌太陽飯廣受饕客喜愛。手切溫體豬十小時慢火熬煮，搭上半熟蛋黃與粒粒分明的米飯，鹹甜滋味結合蛋香，甚是美味。建議搭配自製的小魚辣椒菜脯，更添層次。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2025/08/2025-08-12-ri.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>禾日香之魯肉飯。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F08%2F2025-08-12-ri.webp&q=75"></div><p align="center"><em>禾日香之魯肉飯。</em></p>
 
 以粗米粉搭配雞骨熬煮的湯頭，味道鹹鮮。招牌海鮮芋頭米粉湯用料豐富，包含炸鱸魚片、虱目魚丸、鮮蝦與蛋酥。而入口即化的芋頭，更畫龍點睛，為整碗米粉湯帶來更滿足的風味。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2025/08/2025-08-12-1-20.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>東門米粉攤</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F08%2F2025-08-12-1-20.webp&q=75"></div><p align="center"><em>東門米粉攤</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2023/08/2025-08-12-2025-08-12-44926.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>吃喝台三線／「晌午粄食」傳承阿婆好手藝 粄食搭蜂巢蜜碰出新味緒</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2023%2F08%2F2025-08-12-2025-08-12-44926.webp&q=75"></div><p align="center"><em>吃喝台三線／「晌午粄食」傳承阿婆好手藝 粄食搭蜂巢蜜碰出新味緒</em></p>
 
 米其林指南從1997 年開始，提供「物有所值」，意即以合理價格提供三道菜美食的餐廳，以「必比登推介」。必比登推介的價格限額，依各地生活成本而異。一間餐廳要獲得必比登推介沒有什麼公式，它們在不同地方可能很不一樣，但都獨特。
 
@@ -1776,37 +1776,37 @@ Gwendal Poullennec指出，今年新增新北市、新竹縣及新竹市進入�
 
 *2026-02-16 10:00｜李宥妍*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/02/2026-02-12-20263.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F02%2F2026-02-12-20263.webp&q=75"></div>
 
 【李宥妍、洪藝晅／新竹報導】溫度控制在80至90度的水面上，白色煙霧緩緩上升，1986年出生的新竹新埔客家女婿洪佳杰站在小板凳上，手持特製工具，頻頻撥弄大鍋中灌滿地瓜粉漿的粉嫩煙腸，一邊尋找氣泡將其戳破，免得漂浮在水面上煮不熟。他說，觀察煙腸成形後，再煮20分鐘即可起鍋，樂在其中的他笑稱，「常常這樣蒸臉也是種保養！」
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-30-gma36-1130.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>水煮煙腸時，一片煙波浩淼的樣子讓煙腸獲得充滿意境的美名。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-30-gma36-1130.webp&q=75"></div><p align="center"><em>水煮煙腸時，一片煙波浩淼的樣子讓煙腸獲得充滿意境的美名。洪藝晅攝</em></p>
 
 來到新埔鎮成功街的僻靜小巷內，沒有招牌、不起眼的平房，是在地口耳相傳的「東坡煙腸」下午店面。熟門熟路的顧客都知道，要購買煙腸的話，早上可到新埔第一市場，下午則要到此處，尋訪這份飄香30年的道地客家味。洪佳杰每天上午結束在市場的販售工作後，都會和岳母張雅軫、兩名幫手在這裡製作煙腸，包括燙地瓜粉漿，將粉漿灌進腸衣、水煮、調製味噌辣醬等；已跟隨妻子家學習一年多的他愈做愈上手。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/04/A7101351-jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>晶瑩剔透的「煙腸」是新埔鄰近地區以外絕對吃不到的客家在地美食。范修語攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F04%2FA7101351-jpg.webp&q=75"></div><p align="center"><em>晶瑩剔透的「煙腸」是新埔鄰近地區以外絕對吃不到的客家在地美食。范修語攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-30-gma36-1119.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>用熱水燙過的地瓜粉漿。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-30-gma36-1119.webp&q=75"></div><p align="center"><em>用熱水燙過的地瓜粉漿。洪藝晅攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-30-gma36-1120.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>含肉煙腸使用全瘦肉，怕肥肉、油膩的民眾也可嘗試。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-30-gma36-1120.webp&q=75"></div><p align="center"><em>含肉煙腸使用全瘦肉，怕肥肉、油膩的民眾也可嘗試。洪藝晅攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-30-gma36-1125.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>洪佳杰說，雖然天然的豬腸偶爾會破掉，不容易灌，還是希望採用天然食材而不是人工腸衣。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-30-gma36-1125.webp&q=75"></div><p align="center"><em>洪佳杰說，雖然天然的豬腸偶爾會破掉，不容易灌，還是希望採用天然食材而不是人工腸衣。洪藝晅攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-30-gma36-1128.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>洪佳杰負責控制灌腸衣速度，張雅軫和兩名幫手負責綁煙腸，四人合作無間。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-30-gma36-1128.webp&q=75"></div><p align="center"><em>洪佳杰負責控制灌腸衣速度，張雅軫和兩名幫手負責綁煙腸，四人合作無間。洪藝晅攝</em></p>
 
 煙腸又稱「水煙腸」，是新埔及鄰近地區的限定美食，許多麵店、小吃攤都可看見它的身影，冷涼軟Q口感蘸上特調味噌辣醬或客家桔醬，讓許多看外觀而不敢嘗試的人一吃成主顧。光看字面，可能會誤以為它是煙燻食品，洪佳杰說，其實是煙腸下鍋水煮時，一片煙波繚繞的景象，讓它獲得這個充滿意境的美稱。
 
 「我們有賣加肉的和沒加肉的兩種口味，加肉的賣更好，但其實純地瓜粉漿的才是傳統口味，很多長輩會說這才是他們小時候的味道！很推薦大家嘗試。」洪佳杰說，他們自己煮的味噌辣醬也頗受歡迎，有客人跟他說，煙腸都吃完了還是要拿醬料沾其他東西吃，一滴都不肯浪費。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-30-gma36-1122.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>空氣中瀰漫自製味噌辣醬香氣。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-30-gma36-1122.webp&q=75"></div><p align="center"><em>空氣中瀰漫自製味噌辣醬香氣。洪藝晅攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-30-gma36-1121.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>張雅軫查看味噌辣醬煮得如何。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-30-gma36-1121.webp&q=75"></div><p align="center"><em>張雅軫查看味噌辣醬煮得如何。洪藝晅攝</em></p>
 
 2024年，洪佳杰與妻子誕下女兒後，兩人說好，由他代替妻子擔起家中煙腸生意。隨後洪佳杰辭去在台北從事10年的機構工程師工作，從原先假日幫忙顧煙腸攤、與妻子周末才相聚的型態，到專心投入煙腸製作、販售，也跟妻子和家人學說客語、招呼顧客、和其他攤販互動。十分融入新埔生活的他，成為張雅軫四處向人誇讚的客家女婿。
 
 「為了老婆孩子，他願意回來幫我做煙腸，這麼乖的女婿，絕對不能讓他跑掉！」張雅軫笑著說，靦腆中藏不住驕傲神情。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-30-gma36-1133.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>「這麼乖的女婿，不能讓他跑掉！」張雅軫笑著說，靦腆中藏不住驕傲神情。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-30-gma36-1133.webp&q=75"></div><p align="center"><em>「這麼乖的女婿，不能讓他跑掉！」張雅軫笑著說，靦腆中藏不住驕傲神情。洪藝晅攝</em></p>
 
 細說從頭，洪佳杰說，岳母原本是賣熟肉、滷菜類，是岳父去學做煙腸回來，後來岳母專門製作，岳父負責談生意、送貨到麵攤，兩人齊心努力打拚30年到如今，累積客戶遍及新埔、竹東、竹北等地，參加煙腸美食比賽也奪下第一名；如今新埔市場攤位已搬家一年，仍不時有客人說，「原來你們換地方了！」顯示上門購買的散客還沒跑完一輪。
 
@@ -1914,23 +1914,23 @@ Gwendal Poullennec指出，今年新增新北市、新竹縣及新竹市進入�
 
 *2026-02-18 13:00｜李台源*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/02/2026-02-13-202610-3.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F02%2F2026-02-13-202610-3.webp&q=75"></div>
 
 【李台源、朱愷元／新竹報導】新竹新埔傳統市場巷弄間，「鳳嬌客家傳統米食」攤位前飄著粄香，寬廣的桌面擺滿水粄、菜包與春節限定的年糕，但最吸睛的當屬假日限定的客家傳統點心「九層粄」；黑糖醇厚與米香交織、冰涼Q彈的口感有賴逐層蒸製，繁複工序讓現今少有店家願意製作。老闆林保璋是退伍職業軍人，他用雙手復刻童年的味緒，從磨米、控漿到蒸粄，全憑手感，他僅淡淡地說，這只是傳承自母親的手藝與無數經驗的累積。
 
 「鳳嬌」其實是林保璋母親的名字，早年母親在新埔擺攤賣甘蔗，因長年削甘蔗導致身體不適，才轉行賣客家米食。林保璋高中畢業後即入伍，服役滿二十年退伍後，十年前決定轉換跑道，與妻子張春美回家接手這份家傳事業。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/02/2026-02-09-16.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新埔「鳳嬌米食」攤位上擺滿了各種客家米食，來晚了就買不到。朱愷元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F02%2F2026-02-09-16.webp&q=75"></div><p align="center"><em>新埔「鳳嬌米食」攤位上擺滿了各種客家米食，來晚了就買不到。朱愷元攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/02/2026-02-09-31.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>鳳嬌米食黑白相間的九層粄飄著淡淡黑糖香。朱愷元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F02%2F2026-02-09-31.webp&q=75"></div><p align="center"><em>鳳嬌米食黑白相間的九層粄飄著淡淡黑糖香。朱愷元攝</em></p>
 
 林保璋將軍人的嚴謹帶入廚房，堅持所有產品必須「自己做」，他與張春美分工合作，從磨米漿開始就不假手他人，更拒絕使用現成粉料，他自豪地說，「我們的年糕放在神桌上，一個禮拜都不會發霉，因為水分控制得宜，這是純米手作與市售批發商品的差異。」
 
 談起招牌之一的「九層粄」，林保璋眼神發亮。這道黑白相間的傳統甜點，使用純在來米，用水磨法磨漿製作，白色層為原味，原料與水粄相同，黑色層則加入黑糖。雖名為九層，但受限於蒸煮容器高度，現在通常製作六層，然而工法與口感絲毫不減。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/02/2026-02-09-11.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>磨好的在來米加入黑糖。朱愷元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F02%2F2026-02-09-11.webp&q=75"></div><p align="center"><em>磨好的在來米加入黑糖。朱愷元攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/02/2026-02-09-12.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>米漿在蒸前須先稍微加熱、攪拌至濃稠狀，才能入鍋。朱愷元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F02%2F2026-02-09-12.webp&q=75"></div><p align="center"><em>米漿在蒸前須先稍微加熱、攪拌至濃稠狀，才能入鍋。朱愷元攝</em></p>
 
 「其實沒什麼秘密，就是米跟糖而已。」林保璋直言，九層粄製作概念非常簡單，就是兩種米漿疊加蒸煮。他將拌勻後的米漿倒入鍋中蒸煮打底，精準掌控每一層米漿蒸煮時間，他並透露一個細節，米漿在蒸前須先稍微加熱、攪拌至濃稠狀，才能入鍋。
 
@@ -1938,17 +1938,17 @@ Gwendal Poullennec指出，今年新增新北市、新竹縣及新竹市進入�
 
 為了呈現最道地的口感，林保璋對原料極為講究，九層粄必須使用「在來米」，與製作紅粄的糯米完全不同。米粒乾燥時容易分辨，一旦泡水後外觀幾乎一樣，因此磨漿前必須嚴格標記。磨米時的水分控制更是關鍵，水太少機器會燒掉，水太多顆粒太粗口感就不對，這些細節都是他十年來在蒸氣與爐火旁的經驗累積。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/02/2026-02-09-13.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>白米漿倒入模具蒸煮。朱愷元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F02%2F2026-02-09-13.webp&q=75"></div><p align="center"><em>白米漿倒入模具蒸煮。朱愷元攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/02/2026-02-09-22.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>抓準時機倒入黑糖米漿。朱愷元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F02%2F2026-02-09-22.webp&q=75"></div><p align="center"><em>抓準時機倒入黑糖米漿。朱愷元攝</em></p>
 
 如今，擁有十年經驗的林保璋，每一層下漿時機全憑直覺，既不用計時器也不用量杯，當六層米漿倒完，一開始分別裝著黑白米漿的兩個大桶，竟然剛好見底、一滴不剩，掌握分量的功力著實令人佩服。
 
 九層粄工序繁複，早年多是逢年過節或農忙時犒賞工人的點心。林保璋回憶，以前的九層粄一樣分很多層，但外型不像現在黑白交錯，多半是底層白、上層黑的樸實樣貌，隨著時代演變，現代人改良了層次，讓這項古早味甜點更加美觀與精緻化。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/02/2026-02-09-20.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>張春美說，九層粄來晚就沒有了。朱愷元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F02%2F2026-02-09-20.webp&q=75"></div><p align="center"><em>張春美說，九層粄來晚就沒有了。朱愷元攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/02/2026-02-09-26.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>蒸好的九層粄表面光滑可口，不過要放一整天才能吃。朱愷元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F02%2F2026-02-09-26.webp&q=75"></div><p align="center"><em>蒸好的九層粄表面光滑可口，不過要放一整天才能吃。朱愷元攝</em></p>
 
 如今想食想吃九層粄還得看時間，由於九層粄蒸好後，必須放置隔夜自然冷卻凝固才能成型，否則切開會糊掉，因此，鳳嬌米食通常只在週四、五、六製作，於週五、六、日販售。
 
@@ -1962,25 +1962,25 @@ Gwendal Poullennec指出，今年新增新北市、新竹縣及新竹市進入�
 
 *2026-02-18 13:01｜李台源*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/02/2026-02-13-20261-1.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F02%2F2026-02-13-20261-1.webp&q=75"></div>
 
 【李台源、朱愷元／新竹報導】假日一早的新埔市場人聲鼎沸，不少遊客特別來「鳳嬌客家傳統米食」尋找客家味，除了招牌的客家粄食，攤位旁綠白色的鮮豔糕點格外吸睛，那是來自越南陳小姐所販售的「娘惹糕」；同樣是層層堆疊的傳統點心，娘惹糕以樹薯粉加入「椰奶」與「綠豆沙」，綠色層次是「香蘭葉」，七彩斑斕的樣貌與客家九層粄黑白分明形成強烈對比。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/02/2026-02-09-32.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>綠白相間的娘惹糕，與九層粄形成強烈對比。朱愷元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F02%2F2026-02-09-32.webp&q=75"></div><p align="center"><em>綠白相間的娘惹糕，與九層粄形成強烈對比。朱愷元攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/02/2026-02-09-31.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>鳳嬌米食黑白相間的九層粄飄著淡淡黑糖香。朱愷元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F02%2F2026-02-09-31.webp&q=75"></div><p align="center"><em>鳳嬌米食黑白相間的九層粄飄著淡淡黑糖香。朱愷元攝</em></p>
 
 「從小吃九層粄，好好吃喔！這是小時候的記憶。」《客新聞》採訪時，恰好老家住新埔的余姓退休教師，與兩位學生上門光臨，希望找尋童年的粄食記憶，他談起九層粄的印象，小時候吃的是「底下全白、上面全黑」的厚實塊狀，與現在黑白相間樣貌不盡相同，他推測這個改變可能是因為美觀，但他也說，「別的地方買，味道沒有客庄那麼好。」
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/02/2026-02-09-19.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>余老師（右一）與兩位學生一同造訪鳳嬌米食，希望找尋童年的味緒。朱愷元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F02%2F2026-02-09-19.webp&q=75"></div><p align="center"><em>余老師（右一）與兩位學生一同造訪鳳嬌米食，希望找尋童年的味緒。朱愷元攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/02/2026-02-09-30.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>來自越南的陳老闆，也在鳳嬌米食旁販售越南美食。朱凱元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F02%2F2026-02-09-30.webp&q=75"></div><p align="center"><em>來自越南的陳老闆，也在鳳嬌米食旁販售越南美食。朱凱元攝</em></p>
 
 鳳嬌米食老闆林保璋說，早年做的九層粄的確黑白上下分明，雖然樣貌改變，但原料始終堅持以純在來米，用水磨法磨漿製作，黑色的層次來自黑糖的醇厚，白色則是原味米香，完全不加調味。
 
 有趣的是，鳳嬌米食同個屋簷下，還有來自越南的陳小姐擺攤，他販售「綠白」相間的東南亞甜點「娘惹糕」，客越兩種米食在同一攤位並陳。林保璋解釋，他與附近幾位外籍配偶一起擺攤照應，這樣店裡品項不僅更豐富，年節忙碌時能幫忙的人手也多。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/02/2026-02-09-29.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>娘惹糕是以綠豆、椰漿與香蘭葉所做。朱凱元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F02%2F2026-02-09-29.webp&q=75"></div><p align="center"><em>娘惹糕是以綠豆、椰漿與香蘭葉所做。朱凱元攝</em></p>
 
 陳小姐受訪時介紹，娘惹糕雖然也使用在來米為基底，但加入樹薯粉，綠色層使用香蘭葉，白色層則加入綠豆與椰奶，口感偏向軟糯香甜；兩者圖在「蒸」的工法上，都需要一層蒸熟後，再淋上下一層。
 
@@ -1994,7 +1994,7 @@ Gwendal Poullennec指出，今年新增新北市、新竹縣及新竹市進入�
 
 *2026-10-22 13:41｜更新：2026-11-03 11:35｜李台源*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/10/2026-10-22-2026-1-1.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-2026-1-1.webp&q=75"></div>
 
 苗栗客家女子，平面設計師與飲食書寫者。經營「Haka小姐的百味美學」，以旅行與味蕾探索客庄故事書寫當代風景。
 
@@ -2002,37 +2002,37 @@ Gwendal Poullennec指出，今年新增新北市、新竹縣及新竹市進入�
 
 跟著水圳尋香，從晨光閃爍的傳統早市出發，走進老屋裡的麵包香與柴燒油坊的濃郁麻香，最後在百年水圳邊停下腳步，品味最道地的美濃慢生活。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/10/2026-10-22-dsc-8023.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>水，是美濃最動人的生活語彙，更形塑了獨一無二的水鄉風貌。Haka小姐攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-dsc-8023.webp&q=75"></div><p align="center"><em>水，是美濃最動人的生活語彙，更形塑了獨一無二的水鄉風貌。Haka小姐攝</em></p>
 
 繞過猴子雕像的石牌，跟著在地人嘟嘟嘟地騎著機車過舊美濃橋，眼前就是緊鄰美濃溪、沿中正路一帶展開，至今已屹立超過九十年的美濃市場。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/10/2026-10-22-dsc-8125.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>居民騎著機車過美濃舊橋，往來市場與街巷。Haka小姐攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-dsc-8125.webp&q=75"></div><p align="center"><em>居民騎著機車過美濃舊橋，往來市場與街巷。Haka小姐攝</em></p>
 
 這是一座機車與行人共享的市場。在南國炙熱的艷陽下，居民騎車像陣風般穿梭在遮陽傘投下的大片陰影裡；也會若無其事地戴著安全帽走進店裡買菜。路口最熱鬧的菜攤門口，掛著「稷功綢布行、內附時裝設計中心」的白鐵招牌，可以窺見這裡曾經的繁華。
 
 市場小小的，帶點歲月留下的斑駁，卻越逛越有味道。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/10/2026-10-22-dsc-8033.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>遮陽傘下，機車與行人共享美濃早市。Haka小姐攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-dsc-8033.webp&q=75"></div><p align="center"><em>遮陽傘下，機車與行人共享美濃早市。Haka小姐攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/10/2026-10-22-dsc-8052.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>熱鬧的菜攤上方，仍掛著「稷功綢布行」的老招牌。Haka小姐攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-dsc-8052.webp&q=75"></div><p align="center"><em>熱鬧的菜攤上方，仍掛著「稷功綢布行」的老招牌。Haka小姐攝</em></p>
 
 市場裡不少小農自耕自售，賣著美濃溪與水圳旁種植的蔬果，也有自製醃漬物和粄食。跟一位老闆娘聊起美濃的蘿蔔葉，她二話不說，熟門熟路地到對面攤子一問，戴著黃色頭巾的阿婆便回家拿來三大包蘿蔔葉。打開一聞，乾鬆的葉子散發出一股濃郁的香氣。
 
 「用這個取代梅乾菜，做扣肉最好吃。」攤子裡另一位銀髮阿婆說。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/10/2026-10-22-dsc-8088.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>曬乾的蘿蔔葉，藏著美濃人熟悉的家常滋味。 Haka小姐攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-dsc-8088.webp&q=75"></div><p align="center"><em>曬乾的蘿蔔葉，藏著美濃人熟悉的家常滋味。 Haka小姐攝</em></p>
 
 想吃粄食，市場旁郵局隔壁有一家經營二、三十年的秀慧木瓜粄，賣著木瓜粄、南瓜粄、茴香粄與芋頭粄，都是素的，搭配特製蒜頭醬油食用。「茴香粄還不是時候喔。」闆娘秀慧姐一邊在鐵板上煎著粄食，一邊招呼著。剛出鍋的木瓜粄帶著木瓜與米漿交織的清甜，是美濃特有的早點。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/10/2026-10-22-dsc-7986.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>秀慧姐在鐵板上煎著木瓜粄，是美濃特有的早點。Haka小姐攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-dsc-7986.webp&q=75"></div><p align="center"><em>秀慧姐在鐵板上煎著木瓜粄，是美濃特有的早點。Haka小姐攝</em></p>
 
 市場附近，美濃溪與獅子頭圳支線交織，和橫跨水道的大小橋梁，共同構成獨特的水文風景。沿著水道逛街，也多了探險的樂趣，轉進旁邊的小路，總有驚喜。
 
 例如永安老街上的「啖糕堂」，前身是日治時期的「保壽堂」診所，如今成了烘焙坊，與在地小農合作，將美濃的米、野蓮、紅豆和橙蜜香番茄做成麵包與伴手禮。買了招牌野蓮起司吐司，以及結合龍肚手工味噌與野蓮的野蓮味噌麵包，心滿意足地繼續往前逛。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/10/2026-10-22-dsc-8291.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>啖糕堂前身是保壽堂診所，如今老屋飄起麵包香。Haka小姐攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-dsc-8291.webp&q=75"></div><p align="center"><em>啖糕堂前身是保壽堂診所，如今老屋飄起麵包香。Haka小姐攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/10/2026-10-22-dsc-8294.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>大家所熟悉的「水蓮」，在美濃可是叫「野蓮」喔！Haka小姐攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-dsc-8294.webp&q=75"></div><p align="center"><em>大家所熟悉的「水蓮」，在美濃可是叫「野蓮」喔！Haka小姐攝</em></p>
 
 美濃早年有句農事諺語：「收菸、打田、耶麻仔（種芝麻）、等過年。」當時灌溉尚未普及，耐旱的芝麻是重要作物，全盛時種植面積近300甲，鎮上有8家榨油廠，常年飄散著濃郁麻油香。
 
@@ -2040,17 +2040,17 @@ Gwendal Poullennec指出，今年新增新北市、新竹縣及新竹市進入�
 
 為了推廣自家麻油，吳政賢接下老街上的秀美粄條，由姊姊吳秀美經營。除了粄條，這裡最值得嘗的，就是麻油料理。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/10/2026-10-22-dsc-8178.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>店裡的麻油料理，其實都是秀美姐從小吃到大的家常菜。Haka小姐攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-dsc-8178.webp&q=75"></div><p align="center"><em>店裡的麻油料理，其實都是秀美姐從小吃到大的家常菜。Haka小姐攝</em></p>
 
 醬燒麻油雞是秀美姐從小吃到大的家庭料理。用自家純黑麻油炒雞肉，再加醬油和米酒燜煮收汁，起鍋前撒上一把九層塔，芳香四溢。麻油不苦也不膩，淋一點醬汁拌飯，就能吃下好幾碗。
 
 麻油也很適合替蔬菜提香。店裡的麻油蛋煨高麗菜與炒野蓮，讓蔬菜滋味一下子豐富起來，連不喜歡青菜的孩子都搶著夾。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/10/2026-10-22-dsc-8192.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>秀美粄條的醬燒麻油雞，起鍋前會撒上九層塔，芳香四溢。Haka小姐攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-dsc-8192.webp&q=75"></div><p align="center"><em>秀美粄條的醬燒麻油雞，起鍋前會撒上九層塔，芳香四溢。Haka小姐攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/10/2026-10-22-dsc-8182.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>麻油蛋煨高麗菜，讓家常蔬菜多了濃郁香氣。 Haka小姐攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-dsc-8182.webp&q=75"></div><p align="center"><em>麻油蛋煨高麗菜，讓家常蔬菜多了濃郁香氣。 Haka小姐攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/10/2026-10-22-dsc-8213.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>以麻油提香的炒野蓮，爽脆又下飯。Haka小姐攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-dsc-8213.webp&q=75"></div><p align="center"><em>以麻油提香的炒野蓮，爽脆又下飯。Haka小姐攝</em></p>
 
 吃完麻油料理，午間陽光正熾熱，適合喝杯咖啡提提神。
 
@@ -2058,9 +2058,9 @@ Gwendal Poullennec指出，今年新增新北市、新竹縣及新竹市進入�
 
 點了一杯以在地檸檬和杉林蜂蜜調製的西西里咖啡，配上呼應這次主題的芝麻千層蛋糕。圓形窗框外綠意搖動，陽光靜靜灑落，照亮室內的藏書與藝術裝飾，厚實的桌椅與光潔的木地板相互輝映，彷彿一不小心誤闖了某位作家的書房，整個人也跟著沉靜下來。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/10/2026-10-22-dsc-8137.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>日治時期的舊美濃警察分駐所，如今成了結合獨立書店的咖啡館。Haka小姐攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-dsc-8137.webp&q=75"></div><p align="center"><em>日治時期的舊美濃警察分駐所，如今成了結合獨立書店的咖啡館。Haka小姐攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/10/2026-10-22-dsc-8323.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>搖籃咖啡窗邊的綠意與陽光，讓午後慢了下來。Haka小姐攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-dsc-8323.webp&q=75"></div><p align="center"><em>搖籃咖啡窗邊的綠意與陽光，讓午後慢了下來。Haka小姐攝</em></p>
 
 當午後的熾熱漸低，前往位於田野間的南頭河麻油。
 
@@ -2070,31 +2070,31 @@ Gwendal Poullennec指出，今年新增新北市、新竹縣及新竹市進入�
 
 「上次來了一整車客人，體驗麻油煎蛋，一煎完香得不得了，每個人上車時都抱了好幾罐麻油回去。」吳政賢笑著說。未來更打算將工廠升級，提供麻油的吳（無）菜單料理。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/10/2026-10-22-dsc-8412.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>南頭河麻油第四代吳政賢，在老油坊裡分享製油故事。Haka小姐攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-dsc-8412.webp&q=75"></div><p align="center"><em>南頭河麻油第四代吳政賢，在老油坊裡分享製油故事。Haka小姐攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/10/2026-10-22-dsc-8449.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>老油坊保留上一代留下的榨油機器。Haka小姐攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-dsc-8449.webp&q=75"></div><p align="center"><em>老油坊保留上一代留下的榨油機器。Haka小姐攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/10/2026-10-22-dsc-8429.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>南頭河的芝麻醬與麻油，延續百年製油滋味。Haka小姐攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-dsc-8429.webp&q=75"></div><p align="center"><em>南頭河的芝麻醬與麻油，延續百年製油滋味。Haka小姐攝</em></p>
 
 離開油坊，繼續探訪美濃平原的心臟，竹仔門電廠。
 
 1910年正式啟用的竹仔門電廠藏在一座綠意盎然的花園裡，第一眼看見，很難把它和冷冰冰的發電廠聯想在一起。磚牆與混凝土構成的白色三層廠房，外觀左右對稱、沉穩大氣，帶著新古典主義風格。弧形山牆、成排拱窗和牛眼窗，省去繁複花飾，留下柔和曲線與簡潔線條，優雅又節制。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/10/2026-10-22-3.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>竹仔門電廠優雅古典的廠房，藏在綠意盎然的庭園裡。高雄市政府觀光局提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-3.webp&q=75"></div><p align="center"><em>竹仔門電廠優雅古典的廠房，藏在綠意盎然的庭園裡。高雄市政府觀光局提供</em></p>
 
 機房裡保存四部德國AEG公司製造的百年發電機，搭配瑞士製水輪機。荖濃溪水經四條壓力鋼管引入，利用地形落差推動機組，將水力轉成電力，供應高雄築港及南臺灣產業發展所需。發電後的尾水再流入獅子頭圳，灌溉美濃平原四千多甲農田。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/10/2026-10-22-6.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>機房裡保存四部德國AEG公司製造的百年發電機，搭配瑞士製水輪機。高雄市政府觀光局提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-6.webp&q=75"></div><p align="center"><em>機房裡保存四部德國AEG公司製造的百年發電機，搭配瑞士製水輪機。高雄市政府觀光局提供</em></p>
 
 想多了解電廠與水路串起的故事，可以預約電廠導覽，或參加美濃以水為主題的客庄小旅行，聽在地人慢慢說。（註：竹仔門電廠目前整修中，重新開放時間未定，參觀及預約導覽資訊請以台電公告為準）
 
 循著七彩自行車道藍線「水圳之旅」，來到起點共通橋。每年三、四月，圳邊花旗木盛開，吸引遊客駐足拍照。到了夏天，這裡又成了「美濃漂漂河」的下水點，穿上救生衣、坐上輪胎泳圈，順著圳水漂流，欣賞沿途田園風光，換個角度認識美濃。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/10/2026-10-22-dsc-8483.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>沿著七彩自行車道藍線「水圳之旅」前行，欣賞沿途田野景致。Haka小姐攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-dsc-8483.webp&q=75"></div><p align="center"><em>沿著七彩自行車道藍線「水圳之旅」前行，欣賞沿途田野景致。Haka小姐攝</em></p>
 
 接著來到橫跨美濃溪上的美濃水橋。窄窄的橋面供行人和機車通行，橋體裡則藏著獅子頭圳的支線水道，把水引往另一端的農田。人在橋上走，圳水在橋裡流，底下是寬廣開闊的美濃溪水，靜靜向著平原遠方流去。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/10/2026-10-22-6c64f0ca-468a-4f22-88d1-18cb1df3948f.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>從美濃水橋望向美濃溪，河景寬廣開闊。Haka小姐攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-22-6c64f0ca-468a-4f22-88d1-18cb1df3948f.webp&q=75"></div><p align="center"><em>從美濃水橋望向美濃溪，河景寬廣開闊。Haka小姐攝</em></p>
 
 夕陽漸漸沉入山後，斜陽將水面鍍上一層金光。走回永安路的美濃水圳漫步，也悄然走進居民的日常。沿岸石階留著取水洗滌、晨昏相聚的歲月痕跡，人們在此迎風散步、靜看落日，波光粼粼的水面映照著天光與人影。水圳不只是灌溉的水源，也牽繫著聚落世代的生活與情感，在日復一日的流淌中，映出美濃的生活光采。
 
@@ -2206,7 +2206,7 @@ Gwendal Poullennec指出，今年新增新北市、新竹縣及新竹市進入�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-06-fan09638.webp&q=75"></div><p align="center"><em>記者會特別安排交陪奉茶對談，金鐘廣播主持人陳明珠主持（左）擔任座談主持，與荒野基金會創辦人徐仁修（中）、遠流出版公司董事長王榮文（右）分享諺語及個人經驗。范修語攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/08/2026-08-04-0-5.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>聽到哪句，你就可秒辨識他是客家人？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-04-0-5.webp&q=75"></div><p align="center"><em>聽到哪句，你就可秒辨識他是客家人？</em></p>
 
 除了對談活動，現場更邀請今年榮獲第14屆世界合唱大賽三面金牌的「尼布恩合唱團」，到場演繹《布農組曲》，以世界級的多聲部和聲，展現原鄉與自然共生的生命力。
 
@@ -2566,7 +2566,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-17-15.webp&q=75"></div><p align="center"><em>特別前來觀賞的萬能科技大學教授蔡元謙表示，掏空並不影響觀賞，仍是目前為止最精彩的作品。朱愷元攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/08/2026-08-04-0-5.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>聽到哪句，你就可秒辨識他是客家人？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F08%2F2026-08-04-0-5.webp&q=75"></div><p align="center"><em>聽到哪句，你就可秒辨識他是客家人？</em></p>
 
 文化局強調，該作品本身很堅固，會發生基座遭掏空應是受到年度大潮影響，海沙被大潮帶走的效果加劇；另文化局也表示，因作品本身結構很穩定，若運用人工填沙補填，會較為耗時、耗能。文化局也於官網公告表示，經主辦單位與藝術團隊現場評估，目前作品整體結構仍屬穩固，暫無傾倒疑慮，並提醒旅客保持安全距離、留意通行路況，及注意潮汐及海象變化。
 
@@ -2740,7 +2740,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 *2026-12-15 12:15｜更新：2026-12-15 12:19｜李台源*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-20261114-1.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-20261114-1.webp&q=75"></div>
 
 【要聞中心／綜合報導】國軍教育召集自明年起調整為「1年1次、每次14天」，行政院長卓榮泰今天表示，國防部會詳細的對外說明，他並要求國防部，對於應該受到召集的各種對象，應該在公平隨機的機制上，讓大家有均等公平的機會，不要偏頗。
 
@@ -2750,7 +2750,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 他並要求國防部，對於應該受到召集的各種對象，「應該在公平、隨機的機制上，讓大家有均等、公平的這個機會，不要偏頗」；同時，在任務執行允許的範圍內，能夠提前、預先來告知，讓每個國民在接受（教召）的時候，能夠有辦法對生活、工作、家庭做合理規劃。後續的詳細辦法，國防部會再對外說明。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-15-s-182304902.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>行政院長卓榮泰（中）今（15）日上午赴立法院施政報告並備詢受訪。行政院提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-s-182304902.webp&q=75"></div><p align="center"><em>行政院長卓榮泰（中）今（15）日上午赴立法院施政報告並備詢受訪。行政院提供</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796972130.webp&q=75"></div><p align="center"><em>你「中召」了嗎？國軍教召新制「1年1次連訓4年」明年上路</em></p>
 
@@ -3678,21 +3678,21 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 *2026-02-21 13:00｜洪藝晅*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/02/2026-02-12-20262-1.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F02%2F2026-02-12-20262-1.webp&q=75"></div>
 
 編按：根據客家委員會2021年「全國客家人口基礎資料調查研究」，彰化縣設籍人口約126萬人，推估客家人口占比7.84%、約有9萬9千餘人。這些客家族群主要分布於「南彰化」地區，包括員林、永靖、二林、埔心、溪湖等13個鄉鎮，形塑獨特且低調的客底文化，然而隨著世代更迭與閩客族群融合，曾經鮮明的語言、生活記憶與文化印跡，也逐漸模糊……
 
 【洪藝晅、朱愷元／彰化報導】實地走訪擁有客底色彩的彰化員林，試圖捕捉「客家」在地方留下的痕跡。來自市場街邊的「阿嬤客家麻糬」，有多種包餡口味跟經典客家粢粑，許多網友看地圖導航慕名前來，北上前的思鄉遊子也會特意買上一盒；市場轉角一過，即是米篩目一條街，有在地人大推的早餐組合「米篩目＋肉速尾」。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-27-1-2.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>實地走訪擁有客底色彩的彰化員林，試圖捕捉「客家」在地方留下的痕跡。朱愷元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-27-1-2.webp&q=75"></div><p align="center"><em>實地走訪擁有客底色彩的彰化員林，試圖捕捉「客家」在地方留下的痕跡。朱愷元攝</em></p>
 
 週六一早，緩步走向彰化員林第一市場，位於民生路與中正路的交叉口及延伸的博愛路，當地人都稱它「一市仔」，空氣中混合蒸氣與米香，還有專屬早市的喧鬧聲，攤販們忙著備料，機車與行人穿梭其間。
 
 員林第一市場中，擺著一張矮桌、架起一把陽傘，82歲阿嬤包著麻糬動作相當俐落，不到5秒就能完成一顆，位在小攤斜左方的落地招牌寫著「客家麻糬」，我們好奇地詢問店名由來，阿嬤用河洛話笑喊：「是我自己想的，然後大家都說『讚啦！對啦！簡單明瞭』。」
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-27-0.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>剛開始在市場賣水果25年，如今賣麻糬也過了25年，在這個市場度過半百時光。朱愷元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-27-0.webp&q=75"></div><p align="center"><em>剛開始在市場賣水果25年，如今賣麻糬也過了25年，在這個市場度過半百時光。朱愷元攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-27-3.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>每日現做的糍粑。朱愷元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-27-3.webp&q=75"></div><p align="center"><em>每日現做的糍粑。朱愷元攝</em></p>
 
 最開始在市場賣水果25年，如今賣麻糬也過了25年，待在這個市場已有半百時光。她說：「以前會把土芭樂切一切，用成一包一包賣，賣到後面啊就有水果行，我這個比較小攤就比較沒人買。」由於女婿是苗栗客家人，因緣際會下轉而賣起麻糬。
 
@@ -3700,9 +3700,9 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 攤面左側擺放著不包餡的傳統客家粢粑，阿嬤分享，傳統的也很多人喜歡，因為要吃多少就自己捏出來，直言「就是趣味啦（台語，就是好玩啦）」，也有不少客人準備返程回北部，順道來買麻糬，「有包餡的比較方便吃，他們就在車上吃掉。」
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-27-4.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>阿嬤分享，傳統的也很多人喜歡，因為要吃多少就自己捏出來，直言「就是趣味啦（就是好玩啦）」。朱愷元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-27-4.webp&q=75"></div><p align="center"><em>阿嬤分享，傳統的也很多人喜歡，因為要吃多少就自己捏出來，直言「就是趣味啦（就是好玩啦）」。朱愷元攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-27-7.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>阿婆首選口味是「芝麻」，直呼「長輩都比較愛傳統口味」。朱愷元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-27-7.webp&q=75"></div><p align="center"><em>阿婆首選口味是「芝麻」，直呼「長輩都比較愛傳統口味」。朱愷元攝</em></p>
 
 我們好奇賣麻糬是否也有淡旺季之說，她點頭說：「因為夏天大家都愛喝飲料、吃冰，所以反而冬天麻糬比較受歡迎。」不過過年前幾天，阿嬤會暫停販售麻糬，改賣甜粄（甜粿），因為大家要拜天公，直到大年初一才會再恢復賣麻糬。
 
@@ -3710,33 +3710,33 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 訪問最後，我們詢問阿嬤的姓名，她害羞喊道「大家都叫我阿嬤啦，賣麻糬的、阿婆也可以。」
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-27-6.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>82歲阿嬤包著糍粑動作相當俐落，不到5秒就能完成一顆，攝影記者甚至無法跟上阿嬤。朱愷元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-27-6.webp&q=75"></div><p align="center"><em>82歲阿嬤包著糍粑動作相當俐落，不到5秒就能完成一顆，攝影記者甚至無法跟上阿嬤。朱愷元攝</em></p>
 
 麻糬外皮軟糯細緻，入口咀嚼不黏牙，還能吃出濃郁米香，紅豆內餡保有顆粒感、香甜綿密，但外層花生粉僅有純粹香氣，使整體甜而不膩；花生內餡與外粉風味、層次都不同，糖粉比例恰到好處；芝麻內餡香氣迷人，是經典傳統味的第一首選；菜脯一咬下，帶著脆口與鹹香，在甜味之餘增添一份獨特。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/02/2026-02-02-1-5.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>麻糬外皮軟糯細緻，入口咀嚼不黏牙，還能吃出濃郁米香，紅豆內餡保有顆粒感、香甜綿密，但外層花生粉僅有純粹香氣，使整體甜而不膩。朱愷元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F02%2F2026-02-02-1-5.webp&q=75"></div><p align="center"><em>麻糬外皮軟糯細緻，入口咀嚼不黏牙，還能吃出濃郁米香，紅豆內餡保有顆粒感、香甜綿密，但外層花生粉僅有純粹香氣，使整體甜而不膩。朱愷元攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-27-8.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>麻糬外皮軟糯細緻，入口咀嚼不黏牙，還能吃出濃郁米香。朱愷元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-27-8.webp&q=75"></div><p align="center"><em>麻糬外皮軟糯細緻，入口咀嚼不黏牙，還能吃出濃郁米香。朱愷元攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-27-10.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>自己已有許多回頭客，甚至有從台中清水的客人專程來訪。朱愷元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-27-10.webp&q=75"></div><p align="center"><em>自己已有許多回頭客，甚至有從台中清水的客人專程來訪。朱愷元攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-27-11.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>談起工作的辛苦，阿嬤只是輕笑：「做任何工作，沒有一件事輕鬆的，大家都辛苦啦。」、「做佮意就好矣（做喜歡就好了）」阿嬤說。朱愷元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-27-11.webp&q=75"></div><p align="center"><em>談起工作的辛苦，阿嬤只是輕笑：「做任何工作，沒有一件事輕鬆的，大家都辛苦啦。」、「做佮意就好矣（做喜歡就好了）」阿嬤說。朱愷元攝</em></p>
 
 轉進博愛路，短短一百公尺內就有6間店有賣米篩目。《客新聞》記者好奇詢問菜攤大哥源由，他笑稱，像南部是吃滷肉飯、炒麵，員林就是賣米苔目、拉仔麵，然後口味鹹甜適中。他補充，自已從小就是這樣吃，要說它是「員林人早餐」一點也不為過。
 
 臨走前，大哥吩咐道，點了米苔目後一定要再點「肉速尾」，直呼「沒有搭肉速尾，吃起來就不對味了。」正當我們疑惑這3字拼揍起來的陌生詞語，大哥二話不說熱情帶路，帶我們到對面老店代點：「老闆，幫兩位記者來兩碗米苔目跟肉速尾。」
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-27-15.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>轉進博愛路，短短一百公尺內就有6間店有賣米篩目。朱愷元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-27-15.webp&q=75"></div><p align="center"><em>轉進博愛路，短短一百公尺內就有6間店有賣米篩目。朱愷元攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-27-21.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>「肉速尾」汆燙後切片，再淋上醬油膏、蒜末與薑絲。朱愷元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-27-21.webp&q=75"></div><p align="center"><em>「肉速尾」汆燙後切片，再淋上醬油膏、蒜末與薑絲。朱愷元攝</em></p>
 
 豬隻里肌尾端部位，一頭豬僅有兩片，數量稀少。簡單川燙後，肉質軟嫩Q彈，咀嚼久後會有鮮甜肉香。根據網路上資訊，其名稱可能源自日語「ロース」（Roosu），傳入台灣後音譯為「Lòo-suh」，再加上「尾」形容邊角部位。
 
 已有70年歷史的老店，簡潔明瞭的招牌寫著單字「火」，一眼望去以陶盤盛裝的白胖米篩目特別討喜，內用與外帶人潮接踵而來，但老闆們的手腳相當流利，不到5分鐘美味全上桌，一口咬下主角——米篩目，口感不同於南部客庄的Q彈口感，員林的米篩目「米感更重」，輕輕用舌尖一推，就能感受到濃厚米香，搭配的高湯清澈爽口，少許韭菜和油蔥則是點綴提味，坐在對桌的大哥熱情推薦「蒜泥要加爆」，讓湯頭層次瞬間鮮明、濃厚。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-27-27.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>高湯清澈爽口，搭上少許韭菜和油蔥點綴提味。朱愷元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-27-27.webp&q=75"></div><p align="center"><em>高湯清澈爽口，搭上少許韭菜和油蔥點綴提味。朱愷元攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/01/2026-01-27-23.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>員林的米篩目「米感更重」，輕輕用舌尖一推，就能感受到濃厚米香。朱愷元攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F01%2F2026-01-27-23.webp&q=75"></div><p align="center"><em>員林的米篩目「米感更重」，輕輕用舌尖一推，就能感受到濃厚米香。朱愷元攝</em></p>
 
 汆燙後切片，再淋上醬油膏、蒜末與薑絲，外表看似簡單的「肉速尾」，一口咬下Q彈柔嫩、尾韻甘甜，正當記者細細品味時，老闆喊道「肉速尾攏無啊」，早上10點不到限量美味已售罄。
 
@@ -3788,11 +3788,11 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 *2026-11-12 10:50｜更新：2026-11-12 10:50｜客庄中心*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/11/2026-11-12-file-1794451784.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-12-file-1794451784.webp&q=75"></div>
 
 【黃詩涵／新竹報導】新竹曾是台灣玻璃工業重鎮，雖上世紀末產業轉型，但當地仍有人傳承玻璃工藝並提升至藝術層次；非科班出身的玻璃藝術家張雅婷，2011年跨入玻璃領域後，在短短五年就拿下新竹當地賽事首獎，並在校園推動玻璃工藝；她說，兒時上學途中，經常能看見師傅在屋簷下燒製玻璃藝品，那是她記憶中熟悉的家鄉風景，她希望透過創作與教育，讓這門承載新竹地方記憶的傳統技藝得以延續。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/11/2026-11-12-img-1857.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新竹玻璃藝術家張雅婷，致力於結合多元媒材進行玻璃創作，並透過校園教學推動傳統玻璃工藝傳承。張雅婷提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-12-img-1857.webp&q=75"></div><p align="center"><em>新竹玻璃藝術家張雅婷，致力於結合多元媒材進行玻璃創作，並透過校園教學推動傳統玻璃工藝傳承。張雅婷提供</em></p>
 
 新竹地區擁有製造玻璃的重要原料矽砂，以及燒製玻璃所需的天然氣；1925年，新竹士紳廖啟明在頂竹圍設立合成玻璃廠，開啟地方玻璃產業的發展：1954年，新竹玻璃製造廠在竹東成立，隨後逐漸發展工藝玻璃製作，帶動地方玻璃技術與人才培育。1960至1980年代，新竹的玻璃產業蓬勃發展，玻璃師傅利用吹製、熱塑與加工等技法，製作生活用品、動物造型藝品及聖誕裝飾。當時，玻璃不僅是一項地方特色，更是許多人賴以維生的工作，直到1990年代產業外移等因素，新竹玻璃製造業才逐漸式微。
 
@@ -3806,7 +3806,7 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 學習玻璃工藝短短五年，張雅婷便在2016年獲得新竹美展綜合媒材創作類竹塹首獎，並陸續參與各項玻璃藝術展覽，持續探索玻璃與不同藝術媒材結合的可能性。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/11/2026-11-12-ying-mu-xie-qu-hua-mian-20261027153828.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>藍白交織的玻璃飾品，展現玻璃工藝在色彩搭配與造型設計上的多元變化。黃詩涵攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F11%2F2026-11-12-ying-mu-xie-qu-hua-mian-20261027153828.webp&q=75"></div><p align="center"><em>藍白交織的玻璃飾品，展現玻璃工藝在色彩搭配與造型設計上的多元變化。黃詩涵攝</em></p>
 
 除了藝術創作，張雅婷也曾擔任新竹市富禮國中技藝中心及玻璃社團指導老師，將玻璃工藝帶進校園，她指出，傳統玻璃工藝多透過師徒制度傳承，由經驗豐富的師傅手把手指導，學徒則在長時間的觀察、模仿與實作中逐漸掌握技術；但隨著傳統玻璃產業規模縮減，原本依附工廠與師徒關係的學習環境也逐漸改變。
 
@@ -3830,7 +3830,7 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 *2026-10-16 16:29｜更新：2026-10-16 17:15｜廖文琪*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/10/2026-10-16-0-1.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-16-0-1.webp&q=75"></div>
 
 【廖文琪／桃園報導】資深廣播人 張美鳳 與導演李嘉元搭檔主持《異鄉个天光日》，關懷新住民、移工議題，今年甫獲第五屆 客聲獎 廣播類最佳社會關懷節目獎，她上台領獎時激動落淚；而與桃園後生劉醇遠主持的《庄頭世代》，也在9月入圍第61屆 廣播金鐘 「社區節目主持人獎」，兩個不同世代生活對話，將近年熱門的 地方創生 帶進節目，透過訪談讓更多聽眾深入了解客庄的風土與生命故事。
 
@@ -3838,7 +3838,7 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 談起做廣播的機緣，張美鳳回憶起大學聯考完，等放榜、開學的暑假空檔跑去打工，姊姊同事稱讚她說話的聲音很好聽，「天生是吃廣播這行飯」，18歲的她，對未來何去何從仍懵懂未知，倒也喜孜孜地收下開心很久的讚美；然而大姊姊溫暖的肯定，卻悄悄地在她心中埋下了日後生涯轉進之路。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2025/05/2025-05-09-errrrr-1487.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>「講客號」開進台北信義區街頭，張美鳳帶領主持群透過現場行動錄音室製作節目。洪藝晅攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F05%2F2025-05-09-errrrr-1487.webp&q=75"></div><p align="center"><em>「講客號」開進台北信義區街頭，張美鳳帶領主持群透過現場行動錄音室製作節目。洪藝晅攝</em></p>
 
 大學畢業後，美鳳選擇在幼稚園教小朋友的穩定工作。有一天，阿爸看到教育部國民中小學鄉土客語支援教師檢定消息，希望她去考看看，沒想到一試順利通過；正式取得支援教師資格後，開始穿梭在中壢地區的國小教室，教學童客語、四處征戰大大小小的演講、客語朗讀比賽，逐漸獲邀帶隊演出客語歌謠、短劇等節目。
 
@@ -3846,7 +3846,7 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 美鳳眼睛裡閃著光，以樂此不疲地神情娓娓道來二、三十年前的記憶，彷彿剛剛才比完一場賽事，孩子們剛剛從舞台上謝幕，一顆顆動個不停的小腦袋瓜仰起頭踮起腳尖，嘰嘰喳喳地拉著阿公阿婆、阿爸阿姆衣腳，語氣驚嘆、華客語交雜地講著沒有句點的心底話。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/10/2026-10-16-file-1792118230.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>張美鳳在2009年正式播出的第一個廣播節目《好客一生情》，與錄節目的學生家長合影。張美鳳提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-16-file-1792118230.webp&q=75"></div><p align="center"><em>張美鳳在2009年正式播出的第一個廣播節目《好客一生情》，與錄節目的學生家長合影。張美鳳提供</em></p>
 
 一群會說客語、唱童謠、台風穩健的孩童，加上願意勞心勞力付出的先生兼團長，美鳳的努力迎來了意外的轉機，新客家電台正在籌畫新的客語節目，於是越走越勇的美鳳帶著初生不畏虎的膽量，在2009年開播了《好客一生情》節目；「好」係hau（四縣腔），是喜愛之意，一輩子喜愛客家的感情，她希望聽眾也能感受到這份衷情於客家的心意。
 
@@ -3856,9 +3856,9 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-12-28.webp&q=75"></div><p align="center"><em>最佳社會關懷節目獎由《異鄉个天光日》張美鳳、李嘉元獲獎。張美鳳致詞時激動舉起獎座。廖晟文攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2025/04/2025-04-11-a0007302.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>講客號在ATT 4 Fun，現場節目主持人張美鳳與李彥鋒熱情地朝民眾揮手。范修語攝(客新聞資料照)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F04%2F2025-04-11-a0007302.webp&q=75"></div><p align="center"><em>講客號在ATT 4 Fun，現場節目主持人張美鳳與李彥鋒熱情地朝民眾揮手。范修語攝(客新聞資料照)</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/04/D004-1-jpg-e1792118398933.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>張美鳳在講客廣播電臺主持《美麗鳳凰城》的節目現場。宋佩遙攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F04%2FD004-1-jpg-e1792118398933.webp&q=75"></div><p align="center"><em>張美鳳在講客廣播電臺主持《美麗鳳凰城》的節目現場。宋佩遙攝</em></p>
 
 對於做東南亞新住民、移工議題節目的起心動念，美鳳表示，起因不是來自生活遭逢的任何一位新住民，她在小學教書二十幾年，每四位學生就有一位新住民二代，在接觸到他們的媽媽們後，發現他們被社會邊緣化的處境，加上長年以社會關懷的角度生活、主持及製作節目，從訪談開始、一個拉一個變成了一系列的廣播報導。
 
@@ -3882,21 +3882,21 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 *2026-10-15 17:12｜更新：2026-10-16 09:50｜蔡依璇*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/10/2026-10-15-1-1.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-15-1-1.webp&q=75"></div>
 
 【蔡依璇、廖晟文／台北報導】歌手江晟榮今年7月起推出一系列客語短影片，找來不同腔調的來賓分享同個詞彙的唸法差異，在臉書一舉衝破百萬觀看。年僅23歲的他能唱能拍，更靠廣播主持問鼎金鐘，不過看似活潑外放，私下的江晟榮卻是個靦腆內斂的「老靈魂」，平常潛心鑽研客語底蘊的同時，他仍不忘提醒自己「別太嚴肅，客家也可以好玩、流行，而且很酷！」
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/10/2026-10-07-6.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>談起熟悉的音樂與客語，江晟榮逐漸打開話匣子，分享一路走來的創作與學習。廖晟文攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-07-6.webp&q=75"></div><p align="center"><em>談起熟悉的音樂與客語，江晟榮逐漸打開話匣子，分享一路走來的創作與學習。廖晟文攝</em></p>
 
 一早走進江晟榮位於台北頂樓加蓋的租屋處兼工作室，屋內打理得一塵不染，陳列著黑膠唱片、復古唱盤機，以及練琴與剪輯音檔的工作檯。第一眼看來文靜木訥的他，今年憑藉與前輩温士凱搭檔主持的《作客Danny的音樂家》，入圍廣播金鐘「類型音樂節目主持人獎」。
 
 隨著採訪話題打開，原本有些拘謹的江晟榮逐漸展露笑容，興致一來還當場變起魔術。投入廣播4年來，他不僅持續使用客語，也鑽研不同曲風、音樂歷史與音樂人的故事，一點一滴累積創作靈感，他說廣播成了自己音樂創作的題材與養分，「讓我寫出來的東西跟別人很不一樣。」
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/10/2026-10-07-3.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>江晟榮今年三月搬進位於台北的工作室，屋內陳列著家人留下的老黑膠唱片。廖晟文攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-07-3.webp&q=75"></div><p align="center"><em>江晟榮今年三月搬進位於台北的工作室，屋內陳列著家人留下的老黑膠唱片。廖晟文攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/10/2026-10-07-10.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>江晟榮近年持續投入客語創作，希望讓客語不只是被聽見，也能走進更多年輕人的生活。廖晟文攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-07-10.webp&q=75"></div><p align="center"><em>江晟榮近年持續投入客語創作，希望讓客語不只是被聽見，也能走進更多年輕人的生活。廖晟文攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/09/2026-09-21-1-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>客語鄉村搖滾！江晟榮邀賈斯汀挑戰海陸腔 推全新單曲〈遷徙〉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-21-1-1.webp&q=75"></div><p align="center"><em>客語鄉村搖滾！江晟榮邀賈斯汀挑戰海陸腔 推全新單曲〈遷徙〉</em></p>
 
 廣播金鐘獎公布入圍當天，江晟榮一邊吃飯、一邊盯著直播，眼看前面兩個報名獎項接連落空，加上今年金曲獎沒能入圍，他越看越忐忑，「差點吃不下飯」。直到「類型音樂節目主持人獎」念出自己的名字，才終於放下沉重大石，他說，「除了自己覺得作品很好之外，有一個官方的認可會更有力量。」
 
@@ -3910,9 +3910,9 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 江晟榮回想，第一次把剪好的檔案交出去後，温士凱「訊息連發」，一張張截圖、一則則語音指出需要修改之處，他一邊看訊息、一邊調整，後來逐漸掌握節目的節奏與風格，如今廣播更成為他音樂創作的靈感來源。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/10/2026-10-07-12.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>江晟榮年輕稚氣的臉龐下，藏著對客語文化的認真與考究。廖晟文攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-07-12.webp&q=75"></div><p align="center"><em>江晟榮年輕稚氣的臉龐下，藏著對客語文化的認真與考究。廖晟文攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/10/2026-10-07-13.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>隨著訪談聊開，原本有些拘謹的江晟榮興致一來，當場變起魔術。廖晟文攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-07-13.webp&q=75"></div><p align="center"><em>隨著訪談聊開，原本有些拘謹的江晟榮興致一來，當場變起魔術。廖晟文攝</em></p>
 
 「我的客語創作是從大學離開家才開始。」江晟榮生長於苗栗市，父親講海陸腔、媽媽講四縣腔，他從小並不覺得客家話有何特別，直到去台南藝術大學就讀應用音樂系，耳邊聽不到熟悉的語言，想家的他才開始用客語寫歌。
 
@@ -3920,7 +3920,7 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 2024年，江晟榮以〈唱出亻厓个愛〉獲台灣原創流行音樂大獎客語組佳作，同年舉辦首場客語創作專場《轉屋的路》；2025年7月推出第一張客語創作專輯《尋著》，並展開人生首次小巡演，從求學的台南到工作的台北，一路唱回家鄉苗栗。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2025/07/2025-07-10-gma36-314.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>江晟榮去年發行第一張專輯《尋著》，並舉辦首場小巡演。洪藝晅攝，資料照</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F07%2F2025-07-10-gma36-314.webp&q=75"></div><p align="center"><em>江晟榮去年發行第一張專輯《尋著》，並舉辦首場小巡演。洪藝晅攝，資料照</em></p>
 
 不過，回頭看自己的第一張客語專輯，江晟榮卻覺得「太嚴肅了」，「雖然是我喜歡的東西，但它比較保守，面對市場時，不是大家都能被吸引。」
 
@@ -3934,7 +3934,7 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 江晟榮認為，語言珍貴之處在於背後承載的文化，他以詞語「一舉兩得」為例，生活與海洋密切的臺灣台語有「摸蜊仔兼洗褲」的說法，以農業為背景的客語則會說「屙尿扡鹹菜」。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/10/2026-10-07-5.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>江晟榮聊起音樂與廣播，原本靦腆的他也漸漸放鬆，笑容多了起來。廖晟文攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-07-5.webp&q=75"></div><p align="center"><em>江晟榮聊起音樂與廣播，原本靦腆的他也漸漸放鬆，笑容多了起來。廖晟文攝</em></p>
 
 為了讓客語走進年輕人的視野，江晟榮找來朋友拍攝「客語腔調比較」Reels，意外獲得不少關注，卻也發現「認真唱歌沒什麼人看，講些莫名其妙的反而有人要看。」雖然一度感到矛盾，但他轉念一想，把短影音當成「敲門磚」，吸引目光後，再帶著觀眾走進他的音樂與廣播，「我還是想做讓人感動久一點、回味久一點的東西。」
 
@@ -3942,7 +3942,7 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 與江晟榮從大學合作至今的經紀人Annie直呼，「他改變很多哦，以前非常不擅長與人互動，個性很木訥，現在講話自然多了，也會更主動去交朋友。」
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/10/2026-10-07-11.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>江晟榮一路從客語歌手跨足廣播主持，持續用音樂與聲音說自己的故事。廖晟文攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-07-11.webp&q=75"></div><p align="center"><em>江晟榮一路從客語歌手跨足廣播主持，持續用音樂與聲音說自己的故事。廖晟文攝</em></p>
 
 江晟榮的父母都是老師，過去曾擔心音樂這條路不夠穩定，沒想到他開始創作後，反而帶動爸爸投入客語，不僅考取認證還成為客語老師，「他比我還認真」，江晟榮笑說。
 
@@ -3952,7 +3952,7 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 此外他的腳步也走向國際，將赴加拿大參加溫哥華音樂節（Jade Music Fest），未來更希望前往東南亞客庄巡演。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/09/2026-09-21-4.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>江晟榮與美籍藝人賈斯汀共同創作的〈遷徙〉今年數位發行，從歌詞、旋律到客語唱腔，展開跨國音樂合作。江晟榮提供</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F09%2F2026-09-21-4.webp&q=75"></div><p align="center"><em>江晟榮與美籍藝人賈斯汀共同創作的〈遷徙〉今年數位發行，從歌詞、旋律到客語唱腔，展開跨國音樂合作。江晟榮提供</em></p>
 
 江晟榮回憶，曾有馬來西亞聽眾一路追隨他的演出，還寫卡片告訴他，歌曲曾陪伴自己度過徬徨時刻，「那時我才深刻感受到，自己的作品真的能帶給別人力量。」也因此他更期待把客家音樂帶出台灣，「海外客家人很渴望接觸自己的文化，能帶著客家音樂去交流真的很棒。」
 
@@ -3974,9 +3974,9 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 這份入圍肯定也對今年成為新手媽媽的范宸菲別具意義，她感性地說，廣播陪她走過懷孕、生產的人生轉折，是孕期重要的精神與經濟支柱，甚至到生產前一週仍忙著剪輯，替手上四個節目準備存檔，「在懷孕期間，是一集一集的廣播工作陪伴我日日夜夜。」
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/10/2026-10-12-mom01484.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>范宸菲談起一路走來的廣播生涯，以及重新找回客家認同的過程。李宥妍攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-12-mom01484.webp&q=75"></div><p align="center"><em>范宸菲談起一路走來的廣播生涯，以及重新找回客家認同的過程。李宥妍攝</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/10/2026-10-13-1.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>廣播金鐘／范宸菲、阿邱跨界入圍 不熟客語也能跟著《不專業逛超市》</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-13-1.webp&q=75"></div><p align="center"><em>廣播金鐘／范宸菲、阿邱跨界入圍 不熟客語也能跟著《不專業逛超市》</em></p>
 
 「一開始一句客語都不會講，所以節目放在半夜播出，哈哈！」范宸菲笑著回憶，剛主持《下夜書店》時，客語口說是零基礎，為了提高節目的客語比例，她設計3分鐘的小單元，每次先寫好一小篇書店介紹，再請搭檔王湘仁翻成客字並錄下示範音檔。拿到音檔後，她同時戴著兩副耳機，一副聽搭檔示範，一副監聽自己的錄音，聽一句、唸一句，再回頭比較發音，不對就重錄，最後還得把一句句零碎的音檔重新剪接。
 
@@ -3986,7 +3986,7 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 王湘仁說，兩人搭檔多年，彼此「相輔相成」，「宸菲對書店與節目製作非常有想法，對話時自然帶著一種幽默感，常有令人意想不到的新鮮觀點。」除了主持，兩人也常一起討論各種企劃，合作至今越來越有默契。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/10/2026-10-13-2025-02-05-2024-26.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>范宸菲從戲劇、歌唱跨界到廣播領域，今年入圍兩項廣播金鐘獎。范修語攝（資料照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-13-2025-02-05-2024-26.webp&q=75"></div><p align="center"><em>范宸菲從戲劇、歌唱跨界到廣播領域，今年入圍兩項廣播金鐘獎。范修語攝（資料照）</em></p>
 
 成為廣播主持人之前，范宸菲以演員身分活躍，然而，演員生涯讓她最難適應的是「等待」，等戲約、等開拍，好不容易進了劇組，還要等通告、等梳化、等鏡頭，「我有點無法忍受一直在等待的狀態」，她思考著，除了演戲，自己還能主動做些什麼。
 
@@ -3994,13 +3994,13 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 過程中，范宸菲遇見許多會說客語的朋友，才意識到「對耶，我也是客家人，但卻不會講客語。」她決定先從熟悉的音樂創作開始，寫好華語歌詞後，再請朋友翻成客語、念給她聽，自己則配合客語音調重新譜曲。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2022/10/%E5%A4%A7LEN00313.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>范宸菲不只演技精湛，更是實力派創作歌手。圖為范宸菲2022年在海客祭演唱，莊勝鴻攝（資料照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2022%2F10%2F%25E5%25A4%25A7LEN00313.jpeg&q=75"></div><p align="center"><em>范宸菲不只演技精湛，更是實力派創作歌手。圖為范宸菲2022年在海客祭演唱，莊勝鴻攝（資料照）</em></p>
 
 後來，她帶著客語歌曲〈我愛轉來了〉參加客家流行音樂大賽，一舉拿下第三名，第一次參賽就獲得肯定，讓她心想「是不是老天爺在跟我說可以做這件事情。」因緣際會之下，她向講客廣播電臺「毛遂自薦」，表示自己「可以試試看來練客語。」2019年，她獲得了嘗試廣播主持的契機，並與搭檔王湘仁一拍即合，決定從獨立書店出發，節目《下夜書店》就此誕生。
 
 范宸菲說，許多書店曾提供場地讓她演出，有些甚至不收費，這些年她帶著回饋的心，「讓更多書店被看到，是我最開心的事情。」
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2025/02/2025-02-05-2024-23.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>范宸菲（左）在去年國際書展中使用Open Studio錄製節目。朱愷元攝（資料照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2025%2F02%2F2025-02-05-2024-23.webp&q=75"></div><p align="center"><em>范宸菲（左）在去年國際書展中使用Open Studio錄製節目。朱愷元攝（資料照）</em></p>
 
 談吐溫柔、氣質沉穩的范宸菲，其實從小是個「愛講話」的小孩，只要有上台拿起麥克風的機會，她幾乎來者不拒。國小參加演講比賽、國中當司儀、高中擔任班聯會主席，甚至連下課時間都不放過，會站上講台唱歌、講笑話；16歲時，她和同學還拿起錄音機自創Rap調侃老師，回想起這些往事，連她自己都忍不住笑：「我現在都無法想像，為什麼會做這些事？」
 
@@ -4012,7 +4012,7 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 在不斷嘗試的過程中，大一下的范宸菲走進政大傳播學院劇場，第一次發現自己「對演戲有點天分」，四年間參與多場公演，逐漸確定對表演的熱愛。畢業後，她考上北藝大劇場藝術創作研究所，正式接受表演訓練，也替她日後走進廣播打下基礎，「表演的時候，我的聲音就有表情了。」
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/10/2026-10-12-mom01751.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>從一句客語都不會到流暢主持，范宸菲一步步走出自己的客語廣播路。李宥妍攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-12-mom01751.webp&q=75"></div><p align="center"><em>從一句客語都不會到流暢主持，范宸菲一步步走出自己的客語廣播路。李宥妍攝</em></p>
 
 「成長過程中一直都沒有客家認同。」范宸菲坦言，雖然父親是新竹新埔客家人，但她從小在高雄長大，家中幾乎不用客語，兒時想跟爸爸學卻屢屢受挫，「家人沒什麼耐心，也不太會教，因為他是天生就會講。」
 
@@ -4028,7 +4028,7 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 「我想讓會說客語的長輩與年輕人在客庄共同生活至少一個月，大家一起辦活動、一起演戲」，她興奮地說，未來不排斥轉戰製作人，把這個想法發展成節目或活動。
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/10/2026-10-12-mom01640.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>坐在咖啡廳裡，范宸菲聊起從一句客語都不會，到如今能流暢主持節目的轉變。李宥妍攝</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F10%2F2026-10-12-mom01640.webp&q=75"></div><p align="center"><em>坐在咖啡廳裡，范宸菲聊起從一句客語都不會，到如今能流暢主持節目的轉變。李宥妍攝</em></p>
 
 對於想學習客語的人，范宸菲以過來人身份建議「從音標入手」，「只要發音準，就會有自信、有成就感。」此外，她也很推薦報名實體課程，「有程度差不多的同學一起練習，還能結交用客語聊天的好朋友。」
 

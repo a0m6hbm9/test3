@@ -1,3 +1,23 @@
+### 婆航获选东运会官方航司 承接11国健儿航班安排
+
+*2026-12-24 18:30｜Jeeridyne*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F11%2FIMG_7010.jpg&q=75"></div>
+
+（古晋25日讯）砂政府旗下的婆罗洲航空公司，获选为2027年第34届东运会官方航空公司。
+
+砂总理拿督巴丁宜丹斯里阿邦佐哈里表示，婆航届时将负责为来自11个参赛国家的运动员安排航班。
+
+阿邦佐哈里在2026年圣诞节及2027年新年献词中指出，随着航线网络持续拓展，婆航不仅将为民众出行提供更多便利，也将促进旅游、贸易、投资及区域商业往来，有望为砂经济发展带来更多效益。
+
+他也表示，砂作为本届东运会联合东道主之一，将承办43个竞赛大项中的18项，赛会正式开幕仪式也将在砂体育场举行。
+
+在航线发展方面，婆航于今年7月20日正式开通古晋往返吉隆坡的商业航班，并于7月22日砂拉越日当天，迎来飞往新加坡的首航。
+
+随后，婆航于11月13日开通飞往印尼雅加达的航班，进一步扩大国际航线网络。接下来，婆航预计将开辟泰国曼谷航线，加强砂与东南亚主要城市之间的航空联系。
+
+
+---
 ### 砂消协圣诞献爱心 110住院儿童获赠礼
 
 *2026-12-24 11:14｜Jeeridyne*
@@ -132,28 +152,6 @@
 
 
 ---
-### 砂元首：公仆须坚守廉正 提升行政效率
-
-*2026-12-24 10:36｜Wee Sing Chia*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-15.59.43.jpeg&q=75"></div>
-
-（古晋24日讯）砂元首敦旺朱乃迪提醒砂公务员，坚守廉正操守，不断提升工作效率和科技应用能力，进一步提高政府的行政效能，确保人民享有更优质的公共服务。
-
-他强调，公务员必须秉持敬业、专业和廉正精神，认真履行职责，全心全意为人民服务。
-
-“公共服务是确保政府有效施政及落实发展政策的重要支柱，因此，公务员必须时刻做好准备，不断提升知识水平、掌握科技、革新工作方式，并进一步提高公共服务素质，在履行每一项职责时，必须始终以人民利益与福祉为优先考量。”
-
-此外，旺朱乃迪也呼吁私人界、商业团体、企业家及业界人士，继续发挥政府战略合作伙伴的角色，共同推动砂拉越经济发展。
-
-他说，私人界应加大对研究、创新、科技发展及技能培训的投资，同时为本地人才提供更多发展空间。
-
-与此同时，砂元首也呼吁人民明智且负责任地使用社交媒体，包括在传播信息前核实其真实性，并避免散播诽谤、煽动及仇恨言论，以免影响社会和谐。
-
-他强调，科技进步必须与思想成熟同步发展。
-
-
----
 ### The Cats sasar tambah empat pemain baharu
 
 *2026-12-23 23:37｜Amirah Shawel*
@@ -184,34 +182,6 @@ Bagaimanapun tuan rumah tidak berputus asa untuk bangkit dengan kemenangan berga
 
 
 ---
-### Kesilapan mudah punca The Cats kecundang
-
-*2026-12-24 00:30｜Amirah Shawel*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-FB-KUCHINGCITY-AIDILSHARINSAHAK.jpg&q=75"></div>
-
-KUCHING, 24 Dis: Ketua Jurulatih Kuching City FC, Aidil Sharin Sahak meluahkan kekecewaan selepas pasukannya mensia-siakan kelebihan dua gol sebelum tewas 3-2 kepada Terengganu FC (TFC) dalam aksi Liga Super, malam tadi.
-
-Beliau menyifatkan tiga jaringan yang dilepaskan kepada pasukan lawan sebagai kesilapan yang sepatutnya boleh dielakkan.
-
-Menurutnya, dua gol yang dibolosi berpunca daripada kegagalan pemain mengawal bola muntah penjaga gol, manakala satu lagi jaringan hadir menerusi sepakan penalti.
-
-“Dua jaringan mudah dan satu sepakan penalti tidak sepatutnya berlaku kerana apabila saya melihat semula rakaman video, bola sudah keluar.
-
-“Jika dilihat pada dua gol yang kita bolosi, ia berpunca daripada bola muntah penjaga gol,” katanya.
-
-Beliau berkata demikian pada sidang media selepas aksi Liga Super antara TFC dan Kuching City FC di Stadium Sultan Mizan Zainal Abidin, Gong Badak, malam tadi.
-
-Aidil turut membangkitkan kemungkinan faktor keletihan dan kehilangan konsentrasi dalam kalangan pemain susulan jadual perlawanan yang padat serta aksi berturut-turut.
-
-Bagaimanapun, beliau menegaskan keputusan 3-2 itu tidak mencerminkan prestasi sebenar pasukannya dan berpendapat Kuching City sepatutnya mampu memperoleh keputusan lebih baik.
-
-“Saya tidak tahu jika mereka penat atau hilang tumpuan, saya kasihan melihat mereka. Keputusan itu tidak mencerminkan prestasi dan saya rasa perlawanan ini tidak sepatutnya berakhir begitu,” katanya.
-
-Dalam aksi berkenaan, Kuching City mendahului 2-0 pada babak kedua sebelum TFC bangkit meledak tiga gol untuk memastikan kemenangan 3-2 di hadapan penyokong sendiri. – TVS
-
-
----
 ### Mayat reput ditemukan dalam rumah di Jalan Matang
 
 *2026-12-24 06:53｜TVS*
@@ -238,29 +208,31 @@ Kes seterusnya diserahkan kepada pihak polis untuk tindakan dan siasatan lanjut.
 
 
 ---
-### Polis siasat kes rumah di Bau diroboh tanpa kebenaran
+### Kesilapan mudah punca The Cats kecundang
 
-*2026-12-24 03:12｜TVS*
+*2026-12-24 00:30｜Amirah Shawel*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-BAU-POLIS-RUMAH.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-FB-KUCHINGCITY-AIDILSHARINSAHAK.jpg&q=75"></div>
 
-BAU, 24 Dis: Seorang pemilik rumah mengalami kerugian kira-kira RM100,000 selepas kediamannya di Jalan Dahan Estate, Bau, dirobohkan sepenuhnya tanpa pengetahuan dan kebenarannya, petang semalam.
+KUCHING, 24 Dis: Ketua Jurulatih Kuching City FC, Aidil Sharin Sahak meluahkan kekecewaan selepas pasukannya mensia-siakan kelebihan dua gol sebelum tewas 3-2 kepada Terengganu FC (TFC) dalam aksi Liga Super, malam tadi.
 
-Kejadian disedari pengadu kira-kira jam 3.20 petang ketika tiba di rumah miliknya sebelum mendapati kediaman berkenaan telah dirobohkan.
+Beliau menyifatkan tiga jaringan yang dilepaskan kepada pasukan lawan sebagai kesilapan yang sepatutnya boleh dielakkan.
 
-Ketua Polis Daerah Bau, Superintendan Mohd Haide A. Rahman berkata, rumah berkenaan dibeli pengadu pada 2019 bersama sebidang tanah berkeluasan kira-kira 6.25 ekar.
+Menurutnya, dua gol yang dibolosi berpunca daripada kegagalan pemain mengawal bola muntah penjaga gol, manakala satu lagi jaringan hadir menerusi sepakan penalti.
 
-Menurutnya, siasatan awal mendapati rumah tersebut tidak didiami dan pengadu hanya mengunjunginya sekali-sekala.
+“Dua jaringan mudah dan satu sepakan penalti tidak sepatutnya berlaku kerana apabila saya melihat semula rakaman video, bola sudah keluar.
 
-“Pihak polis telah menjalankan pemeriksaan di tempat kejadian, mengambil gambar serta menyediakan rajah kasar bagi membantu siasatan.
+“Jika dilihat pada dua gol yang kita bolosi, ia berpunca daripada bola muntah penjaga gol,” katanya.
 
-“Kes disiasat mengikut Seksyen 427 dan Seksyen 447 Kanun Keseksaan,” katanya dalam kenyataan hari ini.
+Beliau berkata demikian pada sidang media selepas aksi Liga Super antara TFC dan Kuching City FC di Stadium Sultan Mizan Zainal Abidin, Gong Badak, malam tadi.
 
-Sehubungan itu, katanya, pihak polis mengingatkan orang ramai supaya menghormati hak milik harta benda pihak lain kerana sebarang tindakan menceroboh tanah, merosakkan atau merobohkan harta tanpa kebenaran boleh dikenakan tindakan undang-undang.
+Aidil turut membangkitkan kemungkinan faktor keletihan dan kehilangan konsentrasi dalam kalangan pemain susulan jadual perlawanan yang padat serta aksi berturut-turut.
 
-“Pemilik tanah dan rumah yang tidak didiami turut dinasihatkan supaya melakukan pemantauan berkala serta memastikan dokumen berkaitan pemilikan harta disimpan dengan baik.
+Bagaimanapun, beliau menegaskan keputusan 3-2 itu tidak mencerminkan prestasi sebenar pasukannya dan berpendapat Kuching City sepatutnya mampu memperoleh keputusan lebih baik.
 
-“Orang ramai yang mempunyai maklumat berhubung kejadian itu diminta tampil membantu siasatan dengan menghubungi IPD Bau atau mana-mana balai polis berhampiran,” ujarnya. – TVS
+“Saya tidak tahu jika mereka penat atau hilang tumpuan, saya kasihan melihat mereka. Keputusan itu tidak mencerminkan prestasi dan saya rasa perlawanan ini tidak sepatutnya berakhir begitu,” katanya.
+
+Dalam aksi berkenaan, Kuching City mendahului 2-0 pada babak kedua sebelum TFC bangkit meledak tiga gol untuk memastikan kemenangan 3-2 di hadapan penyokong sendiri. – TVS
 
 
 ---
@@ -295,6 +267,54 @@ Sehubungan itu, katanya, pihak polis mengingatkan orang ramai supaya menghormati
 历经岁月洗礼，碳山观音堂不仅是善信寄托信仰的场所，也承载着古晋华人社会的历史记忆与文化情怀。庙内珍藏的古老文物，更为后人认识传统宗教文化与民间信仰，提供了珍贵历史线索。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-4.28.32-PM-1.jpeg&q=75"></div><p align="center"><em>方文祥展示碳山观音堂珍藏的一对古老木块雕刻符咒刻印板。</em></p>
+
+
+---
+### Polis siasat kes rumah di Bau diroboh tanpa kebenaran
+
+*2026-12-24 03:12｜TVS*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-BAU-POLIS-RUMAH.jpg&q=75"></div>
+
+BAU, 24 Dis: Seorang pemilik rumah mengalami kerugian kira-kira RM100,000 selepas kediamannya di Jalan Dahan Estate, Bau, dirobohkan sepenuhnya tanpa pengetahuan dan kebenarannya, petang semalam.
+
+Kejadian disedari pengadu kira-kira jam 3.20 petang ketika tiba di rumah miliknya sebelum mendapati kediaman berkenaan telah dirobohkan.
+
+Ketua Polis Daerah Bau, Superintendan Mohd Haide A. Rahman berkata, rumah berkenaan dibeli pengadu pada 2019 bersama sebidang tanah berkeluasan kira-kira 6.25 ekar.
+
+Menurutnya, siasatan awal mendapati rumah tersebut tidak didiami dan pengadu hanya mengunjunginya sekali-sekala.
+
+“Pihak polis telah menjalankan pemeriksaan di tempat kejadian, mengambil gambar serta menyediakan rajah kasar bagi membantu siasatan.
+
+“Kes disiasat mengikut Seksyen 427 dan Seksyen 447 Kanun Keseksaan,” katanya dalam kenyataan hari ini.
+
+Sehubungan itu, katanya, pihak polis mengingatkan orang ramai supaya menghormati hak milik harta benda pihak lain kerana sebarang tindakan menceroboh tanah, merosakkan atau merobohkan harta tanpa kebenaran boleh dikenakan tindakan undang-undang.
+
+“Pemilik tanah dan rumah yang tidak didiami turut dinasihatkan supaya melakukan pemantauan berkala serta memastikan dokumen berkaitan pemilikan harta disimpan dengan baik.
+
+“Orang ramai yang mempunyai maklumat berhubung kejadian itu diminta tampil membantu siasatan dengan menghubungi IPD Bau atau mana-mana balai polis berhampiran,” ujarnya. – TVS
+
+
+---
+### 砂元首：公仆须坚守廉正 提升行政效率
+
+*2026-12-24 10:36｜Wee Sing Chia*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-15.59.43.jpeg&q=75"></div>
+
+（古晋24日讯）砂元首敦旺朱乃迪提醒砂公务员，坚守廉正操守，不断提升工作效率和科技应用能力，进一步提高政府的行政效能，确保人民享有更优质的公共服务。
+
+他强调，公务员必须秉持敬业、专业和廉正精神，认真履行职责，全心全意为人民服务。
+
+“公共服务是确保政府有效施政及落实发展政策的重要支柱，因此，公务员必须时刻做好准备，不断提升知识水平、掌握科技、革新工作方式，并进一步提高公共服务素质，在履行每一项职责时，必须始终以人民利益与福祉为优先考量。”
+
+此外，旺朱乃迪也呼吁私人界、商业团体、企业家及业界人士，继续发挥政府战略合作伙伴的角色，共同推动砂拉越经济发展。
+
+他说，私人界应加大对研究、创新、科技发展及技能培训的投资，同时为本地人才提供更多发展空间。
+
+与此同时，砂元首也呼吁人民明智且负责任地使用社交媒体，包括在传播信息前核实其真实性，并避免散播诽谤、煽动及仇恨言论，以免影响社会和谐。
+
+他强调，科技进步必须与思想成熟同步发展。
 
 
 ---

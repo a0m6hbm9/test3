@@ -1,10 +1,40 @@
-### My friendships in the water spilled into everyday life
+### Christmas message reflects calls against injustice in Indonesia
 
-*2026-12-24 18:30*
+*2026-12-24 19:03｜Natasya Salim*
 
-Connection rarely arrives all at once. It starts with one nervous step into the unknown, and then simply turning up.
+Political and economic tensions have shaped this year's Christmas theme for Christians in Indonesia.
 
-標籤：Wellbeing、Friendship
+標籤：Christmas、Churches、World Politics、Christianity
+
+
+---
+### Christmas special time to keep Macanese culture alive for Sydney diaspora
+
+*2026-12-24 19:00｜Nandini Dhir*
+
+For members of Sydney's Macanese community who grew up in the territory, Christmas is a chance to share the Chinese and Portuguese blend of traditions.
+
+標籤：Christmas、Cultural Identity
+
+
+---
+### Experts weigh in on whether US military training off Cuba may lead to an attack
+
+*2026-12-24 18:59｜Luke Cooper*
+
+After months of rising tensions between the Trump administration and Cuba, the US military has been deployed for training exercises off the island's eastern coastline.
+
+標籤：World Politics、Unrest, Conflict and War、Territorial Disputes
+
+
+---
+### Ukraine and Russia accuse each other of breaching holiday ceasefire
+
+*2026-12-24 18:55*
+
+Ukraine and Russia have accused each other of breaking a holiday ceasefire just hours after it came into effect.
+
+標籤：War
 
 
 ---
@@ -18,16 +48,6 @@ Hogwarts is opening its doors anew for the first time in 15 years, but some fans
 
 
 ---
-### Friday news quiz: A Royal Christmas, truckloads of prawns and festive fruit
-
-*2026-12-24 18:30*
-
-Think you know what happened this week in the news? Test yourself and find out.
-
-標籤：Arts, Culture and Entertainment
-
-
----
 ### Friendships, fathers and sons – Caliban's Sydney-Hobart journey
 
 *2026-12-24 18:30｜Andrew McGarry*
@@ -38,13 +58,13 @@ Ian Creak has made many friendships through sailing; those connections continue 
 
 
 ---
-### Calls to expand use of air traffic control simulator to fix shortages
+### Rural communities fear 'flying blind' after mobile failures during fires
 
-*2026-12-24 18:30｜Harry Frost*
+*2026-12-24 18:30｜Jean Bell, Laura Mayers, and Jonathon Kendall*
 
-A string of near-collisions, flight delays and cancellations in recent months has put the pressure faced by Australian air traffic controllers in the spotlight, with industry experts calling for a simulator only used for defence trainees to be shared with other aspiring controllers.
+As Victoria's bushfire season kicks off, there are concerns power blackouts could again result in mobile phone outages.
 
-標籤：Air Transport Industry、Air Incidents
+標籤：Disaster Preparedness、Mobile and Internet Access、Internet、Bushfires、Regional Communities
 
 
 ---
@@ -58,6 +78,26 @@ Cyanergy, which was put into administration in March, has been referred to autho
 
 
 ---
+### Calls to expand use of air traffic control simulator to fix shortages
+
+*2026-12-24 18:30｜Harry Frost*
+
+A string of near-collisions, flight delays and cancellations in recent months has put the pressure faced by Australian air traffic controllers in the spotlight, with industry experts calling for a simulator only used for defence trainees to be shared with other aspiring controllers.
+
+標籤：Air Transport Industry、Air Incidents
+
+
+---
+### My friendships in the water spilled into everyday life
+
+*2026-12-24 18:30*
+
+Connection rarely arrives all at once. It starts with one nervous step into the unknown, and then simply turning up.
+
+標籤：Wellbeing、Friendship
+
+
+---
 ### What keeps It’s a Wonderful Life sparkling, 80 years on?
 
 *2026-12-24 18:30｜Stephen A Russell*
@@ -68,13 +108,13 @@ Even though it debuted on December 20, 1946, it remains one of the most-watched 
 
 
 ---
-### Rural communities fear 'flying blind' after mobile failures during fires
+### Friday news quiz: A Royal Christmas, truckloads of prawns and festive fruit
 
-*2026-12-24 18:30｜Jean Bell, Laura Mayers, and Jonathon Kendall*
+*2026-12-24 18:30*
 
-As Victoria's bushfire season kicks off, there are concerns power blackouts could again result in mobile phone outages.
+Think you know what happened this week in the news? Test yourself and find out.
 
-標籤：Disaster Preparedness、Mobile and Internet Access、Internet、Bushfires、Regional Communities
+標籤：Arts, Culture and Entertainment
 
 
 ---
@@ -205,43 +245,3 @@ Amidst the retail chaos triggered by the hack of Woolworths, collapse of David J
 Rescuers have located the bodies of three children and a missing boat, with two adults still unaccounted-for, in a search near Bicheno off Tasmania's east coast.
 
 標籤：Marine Incidents
-
-
----
-### PM and Opposition leader wish Australians a Merry Christmas
-
-*2026-12-24 05:11｜Sara Tomevska*
-
-Prime Minister Anthony Albanese and Opposition Leader Angus Taylor have wished the nation a Merry Christmas.
-
-標籤：Government and Politics
-
-
----
-### LeBron says nothing is changing in Nike relationship after Durant split
-
-*2026-12-24 04:47*
-
-LeBron James says he will retain his lifetime deal with Nike just days after Kevin Durant was axed by the company for investing in a youth basketball league.
-
-標籤：Basketball、Sport
-
-
----
-### New COVID variant 'a little more transmissable'
-
-*2026-12-24 04:41｜Kathleen Calderwood*
-
-The latest data shows a 51.3 per cent uptick in COVID cases from October to November, but health authorities say there is no need to be alarmed.
-
-標籤：COVID-19、Infectious Diseases、Health
-
-
----
-### Taxi driver fell asleep at the wheel months before fatal crash, inquest hears
-
-*2026-12-24 04:34｜Amelia Walters*
-
-A taxi driver in a Riverland crash that killed him and a passenger fell asleep with passengers in the vehicle three months before the deadly incident, an inquest has heard.
-
-標籤：Courts、Road Accidents and Incidents、Road Transport Industry

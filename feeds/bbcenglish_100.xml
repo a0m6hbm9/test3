@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-24T18:08:52+00:00</updated>
+  <updated>2026-12-24T19:16:27+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -181,14 +181,14 @@
     <published>2026-12-24T11:35:53+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cr62p6vgvjyxo</id>
-    <title>'Isolating' but 'hopeful': Making the most of Christmas without a job</title>
-    <updated>2026-12-24T07:51:44+00:00</updated>
-    <content type="html"><![CDATA[<p>Christmas comes with new challenges and opportunities for young people not in employment or education.
+    <id>https://www.bbc.co.uk/news/articles/c3x22lpx1v9do</id>
+    <title>Smithfield Market holds Christmas Eve meat auction</title>
+    <updated>2026-12-24T15:56:56+00:00</updated>
+    <content type="html"><![CDATA[<p>The traditional meat auction draws hundreds of people every year hoping to bag a bargain cut.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cr62p6vgvjyxo"/>
-    <summary>Christmas comes with new challenges and opportunities for young people not in employment or education.</summary>
-    <published>2026-12-24T07:51:44+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c3x22lpx1v9do"/>
+    <summary>The traditional meat auction draws hundreds of people every year hoping to bag a bargain cut.</summary>
+    <published>2026-12-24T15:56:56+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6n839e57d0no</id>
@@ -211,44 +211,14 @@
     <published>2026-12-24T06:00:04+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c65yyrjn18vno</id>
-    <title>Belgium's king uses Christmas message to call for end to political crisis</title>
-    <updated>2026-12-24T16:58:08+00:00</updated>
-    <content type="html"><![CDATA[<p>King Philippe accuses "partisan interests" of prevailing over "the common good" in his speech following the resignation of the prime minister.
+    <id>https://www.bbc.co.uk/news/articles/cq5yy013x02jo</id>
+    <title>Sharon Osbourne donation feeds hundreds at Christmas meal</title>
+    <updated>2026-12-24T17:40:07+00:00</updated>
+    <content type="html"><![CDATA[<p>More than 300 people have been served a free Christmas eve meal at Birmingham's New Street Station.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c65yyrjn18vno"/>
-    <summary>King Philippe accuses "partisan interests" of prevailing over "the common good" in his speech following the resignation of the prime minister.</summary>
-    <published>2026-12-24T16:58:08+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c3x22lpx1v9do</id>
-    <title>Smithfield Market holds Christmas Eve meat auction</title>
-    <updated>2026-12-24T15:56:56+00:00</updated>
-    <content type="html"><![CDATA[<p>The traditional meat auction draws hundreds of people every year hoping to bag a bargain cut.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c3x22lpx1v9do"/>
-    <summary>The traditional meat auction draws hundreds of people every year hoping to bag a bargain cut.</summary>
-    <published>2026-12-24T15:56:56+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmd66vw04228o</id>
-    <title>Man arrested after teenager found fatally stabbed at car accident scene</title>
-    <updated>2026-12-24T16:28:41+00:00</updated>
-    <content type="html"><![CDATA[<p>Police and the London Ambulance Service were called to reports of a car accident in Greenwich on Tuesday.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmd66vw04228o"/>
-    <summary>Police and the London Ambulance Service were called to reports of a car accident in Greenwich on Tuesday.</summary>
-    <published>2026-12-24T16:28:41+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cm200pv5kye5o</id>
-    <title>Scammers target mum of six-year-old with childhood dementia by fundraising in her name</title>
-    <updated>2026-12-24T09:11:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Tate McDaid has Sanfilippo syndrome, and his story appeared online in an unauthorised fundraiser.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cm200pv5kye5o"/>
-    <summary>Tate McDaid has Sanfilippo syndrome, and his story appeared online in an unauthorised fundraiser.</summary>
-    <published>2026-12-24T09:11:00+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cq5yy013x02jo"/>
+    <summary>More than 300 people have been served a free Christmas eve meal at Birmingham's New Street Station.</summary>
+    <published>2026-12-24T17:40:07+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/weather/articles/cknvvj7e4g8jo</id>
@@ -261,14 +231,44 @@
     <published>2026-12-24T13:22:02+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqdrrd642v36o</id>
-    <title>Sale of Meta smart glasses banned in Netherlands</title>
-    <updated>2026-12-24T16:40:54+00:00</updated>
-    <content type="html"><![CDATA[<p>Meta said it would appeal, saying the decision was based on "an incorrect assessment" of its products and privacy protections.
+    <id>https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo</id>
+    <title>Canadian banks seek to ease cash shortage concerns after cyber-attack warning</title>
+    <updated>2026-12-24T19:16:27+00:00</updated>
+    <content type="html"><![CDATA[<p>Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqdrrd642v36o"/>
-    <summary>Meta said it would appeal, saying the decision was based on "an incorrect assessment" of its products and privacy protections.</summary>
-    <published>2026-12-24T16:40:54+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo"/>
+    <summary>Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.</summary>
+    <published>2026-12-24T19:16:27+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo</id>
+    <title>Musicians' emotional tribute to Glen Hansard at Christmas Eve busk</title>
+    <updated>2026-12-24T18:44:18+00:00</updated>
+    <content type="html"><![CDATA[<p>The Irish singer and actor, who died in a crash in July, organised a charity fundraiser every year.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo"/>
+    <summary>The Irish singer and actor, who died in a crash in July, organised a charity fundraiser every year.</summary>
+    <published>2026-12-24T18:44:18+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/c65yyrjn18vno</id>
+    <title>Belgium's king uses Christmas message to call for end to political crisis</title>
+    <updated>2026-12-24T16:58:08+00:00</updated>
+    <content type="html"><![CDATA[<p>King Philippe accuses "partisan interests" of prevailing over "the common good" in his speech following the resignation of the prime minister.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c65yyrjn18vno"/>
+    <summary>King Philippe accuses "partisan interests" of prevailing over "the common good" in his speech following the resignation of the prime minister.</summary>
+    <published>2026-12-24T16:58:08+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmd66vw04228o</id>
+    <title>Man arrested after teenager found fatally stabbed at car accident scene</title>
+    <updated>2026-12-24T16:28:41+00:00</updated>
+    <content type="html"><![CDATA[<p>Police and the London Ambulance Service were called to reports of a car accident in Greenwich on Tuesday.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmd66vw04228o"/>
+    <summary>Police and the London Ambulance Service were called to reports of a car accident in Greenwich on Tuesday.</summary>
+    <published>2026-12-24T16:28:41+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/crpddvjpyx50o</id>
@@ -321,16 +321,6 @@
     <published>2026-12-24T16:25:39+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/rugby-union/articles/cvx2x3x2pkyro</id>
-    <title>Is Barrett the biggest signing in Prem history?</title>
-    <updated>2026-12-24T15:50:15+00:00</updated>
-    <content type="html"><![CDATA[<p>BBC Sport analyses Beauden Barrett's move to Bristol - and you can have your say on the biggest signings down the years.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/rugby-union/articles/cvx2x3x2pkyro"/>
-    <summary>BBC Sport analyses Beauden Barrett's move to Bristol - and you can have your say on the biggest signings down the years.</summary>
-    <published>2026-12-24T15:50:15+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/c674480gm220o</id>
     <title>Barry to remain with England as Ipswich move off</title>
     <updated>2026-12-24T12:59:24+00:00</updated>
@@ -351,14 +341,24 @@
     <published>2026-12-24T13:26:21+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo</id>
-    <title>Sutton's predictions v Everything Everything drummer Michael Spearman</title>
-    <updated>2026-12-24T13:56:24+00:00</updated>
-    <content type="html"><![CDATA[<p>BBC Sport football expert Chris Sutton takes on Everything Everything drummer Michael Spearman, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.
+    <id>https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o</id>
+    <title>Arsenal back in for Vinicius Jr - Friday's gossip</title>
+    <updated>2026-12-24T18:59:18+00:00</updated>
+    <content type="html"><![CDATA[<p>Arsenal targeting January move for Vinicius Jr after failed summer deal, Roma interested in Chelsea's Jamie Gittens, Manchester United hoping to wrap up deal for Louis Page, plus more.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo"/>
-    <summary>BBC Sport football expert Chris Sutton takes on Everything Everything drummer Michael Spearman, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.</summary>
-    <published>2026-12-24T13:56:24+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o"/>
+    <summary>Arsenal targeting January move for Vinicius Jr after failed summer deal, Roma interested in Chelsea's Jamie Gittens, Manchester United hoping to wrap up deal for Louis Page, plus more.</summary>
+    <published>2026-12-24T18:59:18+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/tennis/articles/cqj66kwld70do</id>
+    <title>Draper won't make injury comeback in Australia</title>
+    <updated>2026-12-24T18:41:07+00:00</updated>
+    <content type="html"><![CDATA[<p>Jack Draper decides against making a January comeback from injury at Australian Open.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/tennis/articles/cqj66kwld70do"/>
+    <summary>Jack Draper decides against making a January comeback from injury at Australian Open.</summary>
+    <published>2026-12-24T18:41:07+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/boxing/articles/cwkgr4v3kz3go</id>
