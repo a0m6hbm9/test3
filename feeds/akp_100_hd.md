@@ -68,6 +68,8 @@
 
 中文编译：英淑萍 (IM SOPHEAP)
 
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/qGb6G4v804xz8Sc4MrnjgMSYFN9umUYsRjfeMbOI.jpg?w=1200&ssl=1&quality=75"></div>
+
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -302,6 +304,8 @@ Single Featured Post
 
 柬埔寨与中国承诺深化全面战略合作伙伴关系
 
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/qGb6G4v804xz8Sc4MrnjgMSYFN9umUYsRjfeMbOI.jpg?w=1200&ssl=1&quality=75"></div>
+
 洪森亲王与王沪宁阁下对柬中经贸合作持续增长表示欢迎
 
 柬埔寨与中国立法机构领导人重申两国牢不可破的铁杆友谊
@@ -396,6 +400,8 @@ Single Featured Post
 
 柬埔寨与中国承诺深化全面战略合作伙伴关系
 
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/qGb6G4v804xz8Sc4MrnjgMSYFN9umUYsRjfeMbOI.jpg?w=1200&ssl=1&quality=75"></div>
+
 洪森亲王与王沪宁阁下对柬中经贸合作持续增长表示欢迎
 
 柬埔寨与中国立法机构领导人重申两国牢不可破的铁杆友谊
@@ -462,6 +468,8 @@ Single Featured Post
 
 柬埔寨与中国承诺深化全面战略合作伙伴关系
 
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/qGb6G4v804xz8Sc4MrnjgMSYFN9umUYsRjfeMbOI.jpg?w=1200&ssl=1&quality=75"></div>
+
 洪森亲王与王沪宁阁下对柬中经贸合作持续增长表示欢迎
 
 柬埔寨与中国立法机构领导人重申两国牢不可破的铁杆友谊
@@ -497,6 +505,8 @@ Single Featured Post
 2月19日上午（美国时间），柬埔寨首相洪玛奈在美国华盛顿出席美国和平研究所（USIP）举行的“和平委员会”（Board of Peace）会议。该委员会由美国总统特朗普倡议设立。
 
 柬埔寨与中国承诺深化全面战略合作伙伴关系
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/qGb6G4v804xz8Sc4MrnjgMSYFN9umUYsRjfeMbOI.jpg?w=1200&ssl=1&quality=75"></div>
 
 洪森亲王与王沪宁阁下对柬中经贸合作持续增长表示欢迎
 
@@ -535,6 +545,8 @@ Single Featured Post
 2月18日上午，柬埔寨外交与国际合作部代理部长Eat Sophea，以及国务部长兼打击网络诈骗委员会秘书长Chhay Sinarith，在金边外交与国际合作部共同主持召开专题通报会，向各国驻柬使节介绍柬埔寨政府近期开展打击网络犯罪行动的有关情况。
 
 柬埔寨与中国承诺深化全面战略合作伙伴关系
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/23/qGb6G4v804xz8Sc4MrnjgMSYFN9umUYsRjfeMbOI.jpg?w=1200&ssl=1&quality=75"></div>
 
 洪森亲王与王沪宁阁下对柬中经贸合作持续增长表示欢迎
 

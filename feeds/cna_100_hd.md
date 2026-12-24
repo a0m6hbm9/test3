@@ -46,9 +46,57 @@
 
 
 ---
-### 美眾院委員會發布影片強調台灣重要　攜手盟友嚇阻中共脅迫
+### 美智庫：中國2028恐擴大介選台灣　宣傳滲入日常話題難辨來源
 
-*2026-12-24 07:28｜更新：2026-12-24 07:45｜侯姿瑩*
+*2026-12-24 07:51｜林宏翰*
+
+（中央社記者 林宏翰 洛杉磯23日專電）美國智庫研究報告指出，中國2028年可能擴大介入台灣大選，人工智慧（AI）製造假照片、假影片的速度遠超人類。
+
+研究團隊注意到，今年選舉落幕之後，中國假訊息攻勢並未停止，宣傳內容可能逐漸滲入台灣民眾的日常話題，令人越來越難辨識來源。
+
+華府兩大智庫戰爭研究所（ISW）、美國企業研究所（AEI）18日發表最新一期「中國與台灣情勢更新」（China & Taiwan Update）報告。
+
+兩家智庫長期追蹤中國對台軍事行動、政治施壓及資訊操作，這篇報告分析中國今年介選成效以及2028年可能採取的手法。
+
+研究團隊今年8月研判，中國將利用台灣地方選舉測試介選手法，為2028年大選做準備。2028年台灣將選出總統及立法委員，結果對兩岸關係的影響更大。
+
+報告引述台灣國安官員指出，台灣查出社群平台Threads上逾200個在中國境內操作的帳號，貼出逾2000支AI生成影片，再將影片散布至臉書（Facebook）、TikTok等平台。
+
+報告指出，許多社群帳號使用租來的外國電話門號註冊，發文活動卻與中國的上班日及假期吻合。
+
+報告指出，11月28日選舉落幕，部分社群帳號仍持續指控民進黨作票，散布有人發起罷免台北市長蔣萬安的假消息。
+
+報告引述台灣國安官員指出，中國可能已利用AI分析台灣民眾使用社群媒體的習慣，針對不同群體設計宣傳內容，利用社會既有分歧，削弱民眾對選舉制度的信任。
+
+研究團隊預料，中國將在非選舉期間持續散布假訊息。中國宣傳可能逐漸滲入民眾日常話題，讓人難以辨識來源，長久下來，資訊操作可能更容易奏效。
+
+中國2024年將沈伯洋列為「台獨頑固分子」，研究團隊指出，沈伯洋是中國今年介選的重點攻擊對象，中國官媒及官員公開宣稱他獲得外國勢力支持。
+
+研究團隊研判，沈伯洋落選台北市長，中國可能因此認定假訊息攻勢奏效，未來以類似手法攻擊其他中國強烈反對的候選人。（編輯：田瑞華）1151224
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+
+選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
+
+下載中央社「一手新聞」APP，即時掌握最新消息
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
+
+標籤：戰爭研究所、美國企業研究所、臉書、人工智慧、介選、假消息、沈伯洋、蔣萬安、中國、Threads
+
+
+---
+### 美眾院委員會發布影片強調台灣重要　攜手盟友嚇阻中共脅迫[影]
+
+*2026-12-24 07:28｜更新：2026-12-24 07:52｜侯姿瑩*
 
 （中央社記者 侯姿瑩 華盛頓23日專電）中共對台侵擾不斷，美國聯邦眾議院美中競爭特別委員會今天發布影片強調台灣為何重要。影片指出，台灣生產全球大多數的先進晶片，中共若侵台將衝擊美國利益及印太穩定；美議員也表示，國會將與盟友採取行動，嚇阻中共脅迫。
 
@@ -277,54 +325,6 @@ SpaceX將這些合約稱為「星盾漫遊」（Starshield Roaming），目的�
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
 標籤：第3季、國內生產毛額、人工智慧、美國
-
-
----
-### 特斯拉首交私人Cybercab　仍待監管機關合規調查
-
-*2026-12-24 04:35｜更新：2026-12-24 07:02｜屈享平*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261224%2F720x480_wmkn_771456027241_0.jpg&q=75"></div><p align="center"><em>特斯拉無人駕駛計程車Cyber​​cab。（路透社）</em></p>
-
-（中央社舊金山23日綜合外電報導）特斯拉執行長馬斯克今天宣布，已向外部私人買家交付首輛無人駕駛計程車Cybercab；儘管美國監管機關正調查Cybercab是否合規，特斯拉仍力推無人駕駛爭取轉型。
-
-路透社報導，特斯拉（Tesla）執行長馬斯克（Elon Musk）今天表示，儘管美國當局針對Cybercab是否符合聯邦安全標準進行調查，特斯拉已向外部客戶交付首輛Cybercab。
-
-這次交車象徵特斯拉首度將專用無人計程車（robotaxi）售予私人客戶。特斯拉尋求將自駕技術轉化為主要營收來源之際，此舉象徵客戶來源再也不僅是自家營運的無人駕駛計程車隊。
-
-馬斯克在社群平台X發文寫道：「首輛Cybercab交付外部客戶。」他並轉發奧斯汀（Austin）特斯拉車主俱樂部會長霍姆（Matt Holm）影片，畫面顯示金色的Cybercab行駛在住宅區街道上。
-
-Cybercab是一款無方向盤、無踏板的雙座電動車，2024年亮相後，今年9月在德州奧斯汀展開商業營運。
-
-特斯拉進軍無人駕駛產業，但缺乏傳統操控裝置車輛的安全面臨監管審查。美國國家公路交通安全管理局（NHTSA）9月展開調查，希望釐清特斯拉在缺乏方向盤、煞車踏板與後視鏡的情況下，自行決定Cybercab符合聯邦車輛安全標準的依據。
-
-管理局正檢視特斯拉認證的技術依據，包括部分聯邦安全標準是否適用於無人駕駛車輛。
-
-這項調查涵蓋約1000輛車，但不代表特斯拉違反聯邦安全法規。
-
-馬斯克長期將無人駕駛視為特斯拉未來核心，以無人計程車與人工智慧（AI）為公司轉型，跳脫傳統電動車產業。
-
-特斯拉向特定買家開出2萬9990美元（約新台幣99萬1500元）的售價，自駕功能另需每月299美元（約新台幣9800元）訂閱費。
-
-這批Cybercab僅限於在核准特斯拉無人計程車營運的區域內行駛，私人車主的使用範圍也相對受限。（編譯： 屈享平 ）1151224
-
----
-
-⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
-
-選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
-
-下載中央社「一手新聞」APP，即時掌握最新消息
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fappstore.svg&q=75"></div><p align="center"><em>iOS App下載</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
-
-標籤：Cybercab、奧斯汀、人工智慧、馬斯克、特斯拉、美國國家公路交通安全管理局
 
 
 ---
@@ -610,39 +610,33 @@ Cybercab是一款無方向盤、無踏板的雙座電動車，2024年亮相後�
 
 
 ---
-### 綠營立委補選盤點人選　蘇治芬翁章梁陳世凱獲點名
+### 特斯拉首交私人Cybercab　仍待監管機關合規調查
 
-*2026-12-23 19:07｜更新：2026-12-23 21:22｜陳俊華*
+*2026-12-24 04:35｜更新：2026-12-24 07:02｜屈享平*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261223%2F1200x871_wmky_798742056520_202607010125000000.jpg&q=75"></div><p align="center"><em>圖為民進黨主席賴清德（左）。（中央社檔案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261224%2F720x480_wmkn_771456027241_0.jpg&q=75"></div><p align="center"><em>特斯拉無人駕駛計程車Cyber​​cab。（路透社）</em></p>
 
-（中央社記者 陳俊華 、葉素萍台北23日電）民進黨立委補選協調小組今天召開第一次會議。據了解，黨內對前雲林縣長蘇治芬、嘉義縣長翁章梁參選較無異議，台南市則以民進黨不分區立委王義川呼聲較高。
+（中央社舊金山23日綜合外電報導）特斯拉執行長馬斯克今天宣布，已向外部私人買家交付首輛無人駕駛計程車Cybercab；儘管美國監管機關正調查Cybercab是否合規，特斯拉仍力推無人駕駛爭取轉型。
 
-此外，交通部長陳世凱也被點名參與台中立委補選。最後補選名單將交由兼任民進黨主席的總統賴清德裁決。
+路透社報導，特斯拉（Tesla）執行長馬斯克（Elon Musk）今天表示，儘管美國當局針對Cybercab是否符合聯邦安全標準進行調查，特斯拉已向外部客戶交付首輛Cybercab。
 
-九合一選舉結束，包括台中市、雲林縣、金門縣、嘉義縣、嘉義市、台南市、高雄市、彰化縣等8席區域立委須補選。中選會通過立委缺額補選投票日期，定於明年3月13日舉行投票，將於今年12月29日發布選舉公告，明年1月4日至8日受理候選人登記。
+這次交車象徵特斯拉首度將專用無人計程車（robotaxi）售予私人客戶。特斯拉尋求將自駕技術轉化為主要營收來源之際，此舉象徵客戶來源再也不僅是自家營運的無人駕駛計程車隊。
 
-對於立委補選布局，民進黨已通過補選提名徵召辦法並成立協調小組，由民進黨秘書長徐國勇、民進黨智庫新境界文教基金會副董事長邱義仁擔任共同召集人，成員包括民進黨立委張宏陸、莊瑞雄、陳培瑜等人，並在今天下午舉行首次會議。
+馬斯克在社群平台X發文寫道：「首輛Cybercab交付外部客戶。」他並轉發奧斯汀（Austin）特斯拉車主俱樂部會長霍姆（Matt Holm）影片，畫面顯示金色的Cybercab行駛在住宅區街道上。
 
-民進黨發言人吳崢會後轉述指出，徐國勇在會中表示，根據黨的補選徵召辦法，最終徵召的權力在主席、由主席決定，但因主席重視各界的聲音，所以特別成立協調小組，要多方聽取意見。
+Cybercab是一款無方向盤、無踏板的雙座電動車，2024年亮相後，今年9月在德州奧斯汀展開商業營運。
 
-吳崢說，會中協調小組成員都踴躍發言、廣泛地針對每個選區所有潛在的可能人選，進行討論；徐國勇也強調，在會中所有出現的名字，都會一併呈報給主席，讓主席跟黨進行最後定奪，下週三（30日）中執會將會正式提名。
+特斯拉進軍無人駕駛產業，但缺乏傳統操控裝置車輛的安全面臨監管審查。美國國家公路交通安全管理局（NHTSA）9月展開調查，希望釐清特斯拉在缺乏方向盤、煞車踏板與後視鏡的情況下，自行決定Cybercab符合聯邦車輛安全標準的依據。
 
-黨內人士指出，會中盤點各地人選，雲林縣第2選區、嘉義縣第1選區相對單純，黨內對蘇治芬、翁章梁參選較無異議；黨內人士強調，盡量排除現任議員，並不代表絕對排除，由於立委補選採徵召方式，與會人士同意，有2名以上人選的選區，都交由賴清德最後裁決，預計30日人選將更為明朗。
+管理局正檢視特斯拉認證的技術依據，包括部分聯邦安全標準是否適用於無人駕駛車輛。
 
-台南市第3選區部分，黨內人士透露，目前人選已收斂至王義川及一名前議員，王義川呼聲較高，不過，與會人士同意交由賴清德最後裁決。另外，也有協調小組成員建議，把即將卸任的台南市長黃偉哲補進名單中。
+這項調查涵蓋約1000輛車，但不代表特斯拉違反聯邦安全法規。
 
-彰化縣第4選區部分，黨內人士指出，會中討論約4至6名人選，其中非現任議員就有3至4人，包括行政院中部聯合服務中心副執行長吳音寧、前彰化縣長魏明谷等人都被提及，黨內也有人力薦魏明谷參選，最後仍將交由賴清德決定。
+馬斯克長期將無人駕駛視為特斯拉未來核心，以無人計程車與人工智慧（AI）為公司轉型，跳脫傳統電動車產業。
 
-嘉義市部分，包括律師曾錦源、陳澤嘉等人都在討論之列。黨內人士指出，有意爭取參選的嘉義市議員黃露慧具多次選戰經驗，但由於黨內提名大原則是盡量排除甫當選的議員，如何處理仍待斟酌。
+特斯拉向特定買家開出2萬9990美元（約新台幣99萬1500元）的售價，自駕功能另需每月299美元（約新台幣9800元）訂閱費。
 
-高雄市第8選區部分，黨內人士說，除高雄市觀光局長高閔琳之外，其他討論人選都是現任議員，會中也有人認為現任議員即戰力較強；不過，賴清德已揭示盡量不徵召現任議員的大原則，如何兼顧選戰考量，仍由賴清德衡酌。
-
-另外，目前台中市立委補選浮出的人選，為台中市議員林德宇、李天生、張玉嬿，但因都是現任議員，因此與會人士表示，會中有人提議由陳世凱參與立委補選。
-
-另一位與會人士指出，會中邱義仁表示，補選要以即戰力為優先考量，最好不要是現任議員；莊瑞雄則說，在民進黨優勢選區有太多即戰力，這才傷透腦筋，他並認為補選要有標準，讓人覺得公平、客觀。
-
-與會人士表示，今天只有進行名單的初步討論，但為在30日中執會前確定人選，因此預計29日前，協調小組將會再次召開會議。（編輯：王揚宇）1151223
+這批Cybercab僅限於在核准特斯拉無人計程車營運的區域內行駛，私人車主的使用範圍也相對受限。（編譯： 屈享平 ）1151224
 
 ---
 
@@ -650,7 +644,7 @@ Cybercab是一款無方向盤、無踏板的雙座電動車，2024年亮相後�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fsupport.svg&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogle-news.png&q=75"></div><p align="center"><em>google news</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fad300x223.jpg&q=75"></div>
 
 選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量
 
@@ -660,7 +654,7 @@ Cybercab是一款無方向盤、無踏板的雙座電動車，2024年亮相後�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebsite%2Fimg%2Fgoogleplay.svg&q=75"></div><p align="center"><em>Android App下載</em></p>
 
-標籤：蘇治芬、陳培瑜、陳世凱、立委補選、民進黨、賴清德、王義川、黃偉哲、莊瑞雄、張宏陸
+標籤：Cybercab、奧斯汀、人工智慧、馬斯克、特斯拉、美國國家公路交通安全管理局
 
 
 ---
@@ -2050,7 +2044,7 @@ METR研究人員芮恩（David Rein）在研究期間曾進駐Anthropic工作，
 
 這項研究結果將重創Anthropic試圖在瞬息萬變的AI產業中，將自己塑造成最負責任公司的形象。此時，美國及其他國家的許多國會議員，也正積極推動制定更嚴格的AI技術監管規範。（編譯： 陳昱婷 ）1151223
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebphotos%2FWebOrigin%2F600x600_278419641867.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2Fwebphotos%2FWebOrigin%2F640x640_506217955133.jpg&q=75"></div>
 
 Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models
 

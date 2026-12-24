@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-23T23:38:51+00:00</updated>
+  <updated>2026-12-24T00:00:08+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -21,14 +21,14 @@
     <published>2026-12-23T23:27:13+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/cwlyylmzlme2o</id>
-    <title>Deadly strike on Kyiv damages homes and school ahead of ceasefire</title>
-    <updated>2026-12-23T14:08:12+00:00</updated>
-    <content type="html"><![CDATA[<p>The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.
+    <id>https://www.bbc.co.uk/news/articles/c39wwrknqlg8o</id>
+    <title>Drone restrictions introduced at over 150 UK defence sites</title>
+    <updated>2026-12-24T00:00:08+00:00</updated>
+    <content type="html"><![CDATA[<p>The airspace restrictions follow a string of high-profile incidents at military bases in recent months.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cwlyylmzlme2o"/>
-    <summary>The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.</summary>
-    <published>2026-12-23T14:08:12+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c39wwrknqlg8o"/>
+    <summary>The airspace restrictions follow a string of high-profile incidents at military bases in recent months.</summary>
+    <published>2026-12-24T00:00:08+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmeww1742pv7o</id>
@@ -81,6 +81,16 @@
     <published>2026-12-23T22:00:01+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/crn44yd9q1d5o</id>
+    <title>Why Sheikh Hasina's vow to return is dividing Bangladesh</title>
+    <updated>2026-12-23T23:00:48+00:00</updated>
+    <content type="html"><![CDATA[<p>What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/crn44yd9q1d5o"/>
+    <summary>What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.</summary>
+    <published>2026-12-23T23:00:48+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c9gkk7lg03e4o</id>
     <title>Man jailed after abuse victim signalled stranger</title>
     <updated>2026-12-23T16:06:58+00:00</updated>
@@ -99,16 +109,6 @@
     <link href="https://www.bbc.co.uk/news/articles/ckgjj77x61neo"/>
     <summary>Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.</summary>
     <published>2026-12-23T23:35:36+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cw200m0pekdro</id>
-    <title>Finland says unmanned object shot down after crossing eastern border with Russia</title>
-    <updated>2026-12-23T16:54:36+00:00</updated>
-    <content type="html"><![CDATA[<p>Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cw200m0pekdro"/>
-    <summary>Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.</summary>
-    <published>2026-12-23T16:54:36+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo</id>
@@ -181,6 +181,16 @@
     <published>2026-12-23T02:35:21+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno</id>
+    <title>Fried chicken, strawberry cake and a date: Christmas, Japanese style</title>
+    <updated>2026-12-23T23:00:52+00:00</updated>
+    <content type="html"><![CDATA[<p>Japan has its version of Christmas - with lights, cake and, often, a date
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno"/>
+    <summary>Japan has its version of Christmas - with lights, cake and, often, a date</summary>
+    <published>2026-12-23T23:00:52+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/weather/articles/crly5zexykv0o</id>
     <title>Final supermoon of 2026 to brighten UK skies tonight</title>
     <updated>2026-12-23T09:18:38+00:00</updated>
@@ -219,16 +229,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cq1j6j01yn0po"/>
     <summary>With Republicans losing control of Congress in January, Trump is hoping that a key end of year meeting will secure his construction ambitions.</summary>
     <published>2026-12-23T06:08:17+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno</id>
-    <title>Fried chicken, strawberry cake and a date: Christmas, Japanese style</title>
-    <updated>2026-12-23T23:00:52+00:00</updated>
-    <content type="html"><![CDATA[<p>Japan has its version of Christmas - with lights, cake and, often, a date
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno"/>
-    <summary>Japan has its version of Christmas - with lights, cake and, often, a date</summary>
-    <published>2026-12-23T23:00:52+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm200p74pq3eo</id>

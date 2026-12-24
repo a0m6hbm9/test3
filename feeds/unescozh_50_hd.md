@@ -42,7 +42,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2FGWE%2520Flyer%2520photo-Vietnam%2520-%2520%2528c%2529%2520Truong%2520Van%2520Vi.jpg.webp%3Fitok%3D_XkGbZnU%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>教科文组织新报告：全球教育性别差距缩小，但早婚仍是女童教育主要障碍</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-09%2FDSC04455.jpg.webp%3Fitok%3DCBngtMlP%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>教宗良十四世在教科文组织强力呼吁和平与人的尊严</em></p>
+<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-09/DSC04455.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>教宗良十四世在教科文组织强力呼吁和平与人的尊严</em></p>
 
 
 ---
@@ -92,7 +92,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2FGWE%2520Flyer%2520photo-Vietnam%2520-%2520%2528c%2529%2520Truong%2520Van%2520Vi.jpg.webp%3Fitok%3D_XkGbZnU%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>教科文组织新报告：全球教育性别差距缩小，但早婚仍是女童教育主要障碍</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-09%2FDSC04455.jpg.webp%3Fitok%3DCBngtMlP%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>教宗良十四世在教科文组织强力呼吁和平与人的尊严</em></p>
+<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-09/DSC04455.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>教宗良十四世在教科文组织强力呼吁和平与人的尊严</em></p>
 
 
 ---
@@ -128,7 +128,7 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-10%2FGWE%2520Flyer%2520photo-Vietnam%2520-%2520%2528c%2529%2520Truong%2520Van%2520Vi.jpg.webp%3Fitok%3D_XkGbZnU%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>教科文组织新报告：全球教育性别差距缩小，但早婚仍是女童教育主要障碍</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.unesco.org%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fsmall_fixed%2Farticle%2F2026-09%2FDSC04455.jpg.webp%3Fitok%3DCBngtMlP%26width%3D289%26height%3D192&q=75"></div><p align="center"><em>教宗良十四世在教科文组织强力呼吁和平与人的尊严</em></p>
+<div align="center"><img src="https://i0.wp.com/www.unesco.org/sites/default/files/styles/small_fixed/article/2026-09/DSC04455.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>教宗良十四世在教科文组织强力呼吁和平与人的尊严</em></p>
 
 標籤：信息与传播
 

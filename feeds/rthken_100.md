@@ -1,3 +1,47 @@
+### Catherine Pollard sworn in as UN interim leader
+
+*2026-12-24 07:59*
+
+added by RTHK
+
+Catherine Pollard sworn in as UN interim leader
+
+2026-12-24 HKT 07:59
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882668_1_20261224075937.jpg&q=75"></div>
+
+Catherine Pollard will oversee the UN for the next two months, as the deadlocked body tries to find a successor to Antonio Guterres. Photo: Reuters
+
+Guyanese diplomat Catherine Pollard was sworn in as the United Nations' interim leader on Wednesday after the Security Council was unable to select a new secretary-general for the regular five-year term. The world body's General Assembly ratified Pollard, a senior UN insider, to fill in as secretary-general from January 1 to February 28. "I am mindful of the distinctive nature of my appointment. While this is a period of transition for the leadership of our organisation, it cannot be a period of interruption in our work," she said following her swearing-in. The Council has been engaged since July in a complex selection process to replace Portugal's Antonio Guterres, whose term ends on December 31. But appears to be at an impasse for lack of agreement among the major powers with vetoes – China, France, Russia, the United Kingdom and the United States. An 11th vote last week again failed to produce a winner. Among the leading candidates are former Costa Rican vice president Rebeca Grynspan; the head of the International Atomic Energy Agency (IAEA), Argentina's Rafael Grossi; and Emirati diplomat Lana Nusseibeh. Grynspan, who temporarily left the United Nations Conference on Trade and Development to campaign, has topped the majority of the ballots but has been unable to avoid potential vetoes. Nusseibeh, who entered the race later and was initially presented as a potential consensus candidate, would reportedly face a British veto because of Abu Dhabi's alleged role in the conflict in Sudan. The date of the next vote is not known. Born in Guyana in 1960, Catherine Pollard will not be eligible to seek the permanent secretary-general post under the terms of the deal inked by the Security Council. Under the convention of geographical rotation customarily observed for the UN's top job, it would be the turn of a Latin American candidate to lead the world body. Several council members have also expressed a wish for a woman to be elevated for the first time. The United Nations is currently facing financial difficulties and a crisis of legitimacy, and has come under criticism from the Trump administration. (AFP)
+
+Edited by Cecil Wong
+
+
+---
+### Hezbollah supporters ramp up protests in Beirut
+
+*2026-12-24 07:47*
+
+added by RTHK
+
+Hezbollah supporters ramp up protests in Beirut
+
+2026-12-24 HKT 07:47
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882646_3_20261224075150.jpg&q=75"></div>
+
+Hezbollah supporters block the roads near the Beirut-Rafic Hariri International Airport, while travellers attempt to walk with their luggage. Photo: Reuters
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882646_1_20261224022457.jpg&q=75"></div>
+
+Militant group Hezbollah has denied any involvement in the torching of a Christmas tree in downtown Beirut. Photo: Reuters
+
+Hezbollah supporters blocked roads across Beirut for hours on Wednesday, ramping up their protests against the government's bid to disarm the Iran-backed militant movement. The roadblocks were the most extensive since the protests began three weeks ago, with passengers forced to walk the final stretch to Beirut airport as roads to the facility were closed. Journalists saw protesters dispersing and streets being cleared after midday, more than six hours after demonstrators began barricading major arteries with roadblocks including burning tyres that sent smoke billowing across the capital and paralysed traffic. Prime Minister Nawaf Salam later held an emergency meeting with several ministers and met judicial officials, emphasising the need for "greater firmness in dealing with rioters," his office said. The protests began on December 1 after a government decision to refer the seizure of a half-tonne of Hezbollah explosives to Lebanon's top exceptional criminal court handling national security crimes. Witnesses had seen heavy traffic after protesters blocked the main airport road with cement blocks and trucks dumped mounds of sand – as an inaugural flight took off from a revamped second international facility in the country's north. "We had to walk for half an hour with the bags and the kids," said one woman, declining to be identified, from the village of Baakline southeast of Beirut who was travelling to Qatar. "The kids are afraid – they aren't used to this situation," she said, as her daughters struggled to drag their suitcases. Online footage showed a woman fainting in the road after leaving the airport, before she was taken away in an ambulance. One protester, who said he was wounded in Israel's 2024 attack targeting Hezbollah paging devices, vowed to stay on the streets, saying that "blocking the roads puts pressure on the Zionist authorities" and calling the demonstrations "an act of loyalty to the blood of the martyrs." The state-run National News Agency (NNA) had reported extensive road closures in and around Beirut, including in Christian-majority areas north of the capital for only the second time since the protests began. The NNA said that "unidentified individuals set fire to the Christmas tree" in downtown Beirut's Martyrs' Square, while footage circulated elsewhere showing a palm tree on fire. Local media also published footage showing protesters setting fire to a garden containing olive trees near the prime minister's headquarters. Salam said on X that "closing Beirut's roads, setting fire to olive and palm trees and the Christmas tree in downtown will not recover an inch of occupied land nor rebuild a destroyed school or home. Instead it sows the seeds of strife we have long warned against." A statement from the protest organising committee denied any involvement in the Christmas tree incident, which it said occurred "before the protests began," while Hezbollah lawmaker Amin Sherri called the tree's torching "a crime." Footage circulating also showed Hezbollah supporters removing an art installation of a large chair bearing a map of Lebanon that had been unveiled weeks earlier on the seaside promenade. (AFP)
+
+Edited by Cecil Wong
+
+
+---
 ### Ronaldo scores 992nd goal as Al-Nassr claim Super Cup
 
 *2026-12-24 07:41*
@@ -2057,51 +2101,5 @@ WHO chief visits Ebola-stricken area in DR Congo
 Congolese officials say the Ebola virus has claimed the lives of 6,800 people in the country. File photo: Reuters
 
 The head of the World Health Organization on Sunday toured a Democratic Republic of the Congo district stricken by the Ebola virus but also hit by attacks by armed groups. Tedros Adhanom Ghebreyesus went to Mabalako in North Kivu province, a hotspot of the virus that has killed 6,800 people from 13,566 recorded cases, according to DR Congo authorities. The town was one of several districts in North Kivu and neighbouring Ituri province attacked by Allied Democratic Forces militants in November, who killed at least 110 people. "Health facilities were looted and burned, and health workers were forced to flee," Tedros said. "Women have been left without maternity care and children without routine health services." The WHO said more than 1,000 people at high risk from Ebola because of their contacts with sufferers had fled the fighting. "We have come to show our solidarity after the tragic attack that you suffered in November," Tedros told people from the town gathered in a stadium. While they knew what to do to end the Ebola epidemic, the insecurity in the region had to end so that they could get that done, he added. Noting that Ebola cases had doubled since the attacks, he repeated his call for a truce, adding: "The best medicine is peace." For the moment, the virus continued to spread, he added, noting that there had been 138 attacks on healthcare centres. Police this week fired warning shots to disperse protesters in the nearby city of Beni angry at the government response to the Ebola outbreak. Trials on two vaccines started in DR Congo two weeks ago and Tedros said on X that he had also visited one testing centre in Ituri and a camp for the displaced in the province. The WHO says it has recorded 119 attacks on health centres or medical workers combating Ebola since the outbreak was reported in May. Tedros said ahead of his visit that in the four DR Congo provinces where there is no violence, doctors have halted the spread of Ebola. "In the four provinces where violence continues, transmission continues," he added. On Sunday, he pointed out that six out of 10 people who died of Ebola did so outside treatment centres. (AFP)
-
-Edited by Cecil Wong
-
-
----
-### Real Madrid down Depor, Atletico win
-
-*2026-12-21 07:30*
-
-added by RTHK
-
-Real Madrid down Depor, Atletico win
-
-2026-12-21 HKT 07:30
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882264_1_20261221071201.jpg&q=75"></div>
-
-Real Madrid remain eight points behind leaders Barcelona after winning 3-0 at Depor. Photo: Reuters
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882264_2_20261221071201.jpg&q=75"></div>
-
-Atletico steadied their La Liga campaign before the winter break with a 2-0 away win over Celta Vigo. Photo: Reuters
-
-Kylian Mbappe struck twice for Real Madrid in a solid 3-0 win at Deportivo La Coruna on Sunday to stay eight points behind leaders Barcelona. Jude Bellingham netted Los Blancos' third to wrap up the win, a day after champions Barcelona beat Real Sociedad 3-0 to move temporarily 11 points ahead at the top. Earlier, Atletico Madrid, third, secured a first win in four La Liga matches by beating Celta Vigo 2-0 before Spain's winter break. Mbappe's goals took him to 25 for the season across all competitions in 24 appearances, but neither he nor Madrid were at their best in Galicia. "It was a difficult game against a tricky opponent with fantastic fans," coach Jose Mourinho told Real Madrid TV. "The result doesn't reflect the trouble we had." Mourinho, whose Porto team eliminated Depor at Riazor stadium in the 2004 Champions League semi-finals before going on to win the trophy, started with Yan Diomandé on the left wing and Vinicius Junior on the bench. Ivory Coast international Diomandé was a nuisance from the start and teed up Mbappe inside the first minute, but the French superstar was denied from just a few yards out by Depor goalkeeper Leo Roman. Mbappe did put the ball in the net a few minutes later but was correctly flagged offside. At the other end, Depor threatened through in-form forward Bil Nsongo, but Thibaut Courtois stopped his effort. Madrid took the lead after 20 minutes when David Mella handled a Diomandé cross in the area and Mbappe dispatched the resulting penalty. Mbappe's goal meant he has scored against every team he has faced in La Liga since joining Real Madrid in 2024. Despite finding the net the forward was below his usual level on his 28th birthday, and largely cut a frustrated figure until he grabbed another midway through the second half. Deportivo's Mario Soriano carelessly gave the ball away and Arda Guler played in Mbappe with just Roman to beat for his 25th goal of the season across all competitions. Bellingham bagged Madrid's third to close out the game with a drive from the edge of the box after escaping the attention of former Barcelona midfielder Marc Casado. Mbappe was substituted after shoving Casado as both sides clashed in a spiky final few minutes. Out-of-form winger Vinicius came on for the final part of the game. "It's an extraordinarily difficult decision for me to leave one of the best players in the world on the bench, it hurts my heart when I do it," added Mourinho. Promoted Depor are 13th and coach Antonio Hidalgo said he was happy with their display despite the result. "I'm left with a bittersweet feeling. I'm very happy with the team's work," he said. Diego Simeone's Atletico, 13 points behind leaders Barcelona, ended a poor run with Marcos Llorente and David Hancko's goals at Balaidos stadium. Atletico were able to keep a clean sheet after shipping 10 goals in their previous three league games, despite the absence of Julian Alvarez and Alex Baena among other important players. Despite that, Simeone said he wanted more from his side in 2027. "This victory gives me no peace of mind because we're in a place where we need to be better and where high standards are expected of us, as they should be," said the coach. "It's good that high standards are expected of us because Atletico Madrid is growing, and that growth will make us all better." Spain international Llorente sent visitors Atletico ahead just before the interval after an even opening period. Cristian Romero deflected Alejandro Grimaldo's cross back to Llorente on the edge of the box and he crashed a powerful drive home. Atletico goalkeeper Jan Oblak saved well from Marcos Alonso in the second half, but the hosts could not find an equaliser. Slovakian defender Hancko wrapped up the three points by finishing off a loose ball after a corner was not properly cleared. Claudio Giraldez's Celta Vigo, 16th, have gone eight games without a win across all competitions. Alaves moved ninth with a 2-0 home win over struggling Elche 19th, while Getafe climbed to 16th with a 1-0 victory against Levante, 18th. Mid-table Rayo Vallecano beat winless Malaga 3-2 in an entertaining clash which left the Andalusians nine points from safety. (AFP)
-
-Edited by Cecil Wong
-
-
----
-### Ipswich sack manager Gary O'Neil
-
-*2026-12-21 07:28*
-
-Gary O'Neil was sacked by Ipswich in the wake of Sunday's 4-0 loss to Brighton that left the club second botto...
-
-added by RTHK
-
-Ipswich sack manager Gary O'Neil
-
-2026-12-21 HKT 07:28
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882269_1_20261221072825.jpg&q=75"></div>
-
-Ipswich managed just four victories in all competitions during O'Neil's 18 games in charge. Photo: Reuters
-
-Gary O'Neil was sacked by Ipswich in the wake of Sunday's 4-0 loss to Brighton that left the club second bottom of the Premier League. Former Wolves and Strasbourg boss O'Neil paid the price for a 10-game winless run, including four defeats in his final four matches in charge. "The club can confirm that it has parted company with manager Gary O'Neil with immediate effect," Ipswich said in a statement. O'Neil was appointed as boss at Portman Road in June after Kieran McKenna's surprise decision to step down after leading the club to a third promotion in four seasons. Ipswich started the season brightly with three wins in their opening six league games. But they have slipped into relegation trouble since with a solitary point from their last seven games. In doing so Ipswich set an unwanted Premier League record by making it 35 matches in a row in the top flight without a clean sheet. The Ipswich support turned on O'Neil during last weekend's 3-0 home defeat to Newcastle, in which all the goals came in the opening nine minutes. There were further chants of "you're getting sacked in the morning" by the frustrated visiting fans at the Amex Stadium as Brighton ran riot on Sunday. The club's hierarchy did not even wait until Monday with Ipswich sitting above only Manchester United in the table after the final round of matches before Christmas. However, they are only one point adrift of safety and have three of their next four matches at home over the busy festive period of Premier League games. (AFP)
 
 Edited by Cecil Wong

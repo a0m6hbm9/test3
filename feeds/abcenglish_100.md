@@ -1,3 +1,13 @@
+### Australians told to carry cash, avoid public wi-fi in new travel warnings
+
+*2026-12-24 00:00｜Jeremy Story Carter*
+
+As cyber attacks disrupt Australians' Christmas plans, the government issues a host of new travel warnings for the festive season.
+
+標籤：Travel Preparation、Cyber Security
+
+
+---
 ### AI toy for kids divulges chemical weapons recipe
 
 *2026-12-23 23:39｜Cam Wilson*
@@ -8,7 +18,7 @@ Amazon has pulled AI chatbot toys from its Australian stores after an ABC invest
 
 
 ---
-### Tiger Brennan Drive shut as police work to identify victim of fatal crash
+### Man killed in Christmas Eve crash on major Darwin road
 
 *2026-12-23 23:13｜Gemma Ferguson*
 
@@ -235,13 +245,3 @@ The weather bureau says a system coming in from the west will flush out all the 
 One resident praises the efforts of CFA crews that helped save his home from a fierce bushfire at Dereel south of Ballarat, which has destroyed at least three homes.
 
 標籤：Bushfires
-
-
----
-### The two-hour and four-hour rule on leaving food out at a party
-
-*2026-12-23 19:22｜Amy Sheehan*
-
-If you're planning to host a party or gathering this summer, it's important to understand the guidelines around how long food can safely stay out of the fridge.
-
-標籤：Food Safety

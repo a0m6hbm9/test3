@@ -1,3 +1,19 @@
+### 平安夜前夕　裝甲車進駐銅鑼灣　市民報佳音
+
+*2026-12-23 22:57｜更新：2026-12-23 22:58｜集誌社記者*
+
+平安夜前夕，銅鑼灣崇光百貨門外，今晚（23日）有市民報佳音，送上祝福。也有人以聖誕裝扮，在街頭起舞。大時大節，狗狗也以聖誕裝行街。平均成本逾八萬元一條，在崇光門外的反恐防撞柱，經已完工。警方反恐特勤隊，及劍齒虎裝甲車，也在八時許一度進駐軒尼詩道。
+
+---
+
+⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
+
+<div align="center"><img src="https://i0.wp.com/web.archive.org/web/20261223155558im_/https:/thecollectivehk.com/wp-content/uploads/2026/10/Payme.png?w=1200&quality=75"></div>
+
+標籤：圖輯
+
+
+---
 ### 資料外洩｜外洩「無止境」　勞力士影響逾 15 萬人　民政署「人為錯誤」洩 1800 人電郵
 
 *2026-12-23 21:19*
@@ -450,23 +466,11 @@ Promoter 朝八晚六開工，下班時有機管局職員到非禁區範圍，�
 ---
 ### 47人案｜11 被告申終極上訴許可　終院 12.24 頒決定
 
-*2026-12-22 15:46*
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/11/HEADER2x.png"></div><p align="center"><em>Image 4</em></p>
-
-專業傳承 在地記錄
-
-Search
-
-* 聚焦一周 * 2026-12-22 * 3:46 pm * 集誌社記者
-
-分享：
+*2026-12-22 15:46｜集誌社記者*
 
 47 人案 45 名被告串謀顛覆國家政權罪成，其中 11 人申請終極上訴許可，司法機構資料顯示，終審法院將於本周四 12 月 24 日平安夜當天早上 10 時宣布決定，預計需時 5 分鐘。當日除法官霍兆剛外，其餘兩名法官李義及林文瀚均正在休假。
 
-_11 名被告申終院上訴許可，本月初聆訊，終院將於 12 月 24 日頒下決定。（資料相片）_
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/47-cover2-1024x538.jpeg"></div><p align="center"><em>Image 6</em></p>
+11 名被告申終院上訴許可，本月初聆訊，終院將於 12 月 24 日頒下決定。（資料相片）
 
 11 名提上訴被告為楊雪盈、黃碧雲、鄒家成、余慧明、何桂藍、林卓廷、吳政亨、鄭達鴻、何啟明、陳志全、梁國雄。 案件本月初聆訊 ，法官李義當天表示，就五項上訴庭批出證明書的法律議題，傾向就其中四項法律議題批出上訴許可。另有 8 名被告爭議案件涉實質及嚴重不公。
 
@@ -476,36 +480,10 @@ _11 名被告申終院上訴許可，本月初聆訊，終院將於 12 月 24 �
 
 相關報道： 47人案｜11 名被告申終極上訴許可 法庭押後頒決定 官：傾向就四法律議題批出許可
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/signal-2026-12-10-134803-1024x755.jpeg"></div><p align="center"><em>Image 7</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_Xmas_CWB-01-1-e1798037882405-500x263.jpeg?v=1798037888"></div><p align="center"><em>Image 9</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/RRR-500x263.jpg"></div><p align="center"><em>Image 10</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_ARIAV-19-1-e1798025295776-500x263.jpeg?v=1798025301"></div><p align="center"><em>Image 11</em></p>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-09-09-at-15.50.24-e1798024478261-500x263.jpeg"></div><p align="center"><em>Image 12</em></p>
-
-Prev Previous 黎智英入院｜傳肝臟發炎入院 警流動指揮車泊瑪麗醫院 政府：保障私隱不予透露
-
-Next 工傷後遺｜清潔工病假紙被質疑 總監召見觸發情緒病 小童群益會否認欺凌 或追究不實指控 Next
-
-深入瞭解
-
-香港旅遊指南
-
-香港新聞訂閱
-
-台灣選舉分析
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2022/12/cropped-thecollectivehk-site-icon-150x150.jpg"></div><p align="center"><em>Image 13</em></p>
-
-一群資深和年輕傳媒工作者，立足新聞專業、在地為讀者深入跟進當下具公眾利益的議題。
-
-* 關於我們 * 版權聲明 * 私隱及免責聲明 * 電郵： info@thecollectivehk.com * WhatsApp/Signal 報料：64631619
-
 ---
 
 ⚠️ 廣告說明： 以下廣告由來源網站提供。Ads below are served by the source website.
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div><p align="center"><em>Image 8</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=http%3A%2F%2Fweb.archive.org%2Fweb%2F20261222082852im_%2Fhttps%3A%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
+
+標籤：47人案、終審法院、終極上訴許可

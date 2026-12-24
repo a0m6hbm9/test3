@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.8world.com/</id>
   <title>8world 新傳媒中文新聞</title>
-  <updated>2026-12-24T07:26:25+08:00</updated>
+  <updated>2026-12-24T07:36:19+08:00</updated>
   <author>
     <name>8world 新傳媒中文新聞</name>
   </author>
@@ -11,9 +11,46 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.8world.com.ico</icon>
   <subtitle>8world 新傳媒中文新聞 自動轉載 ─ 授權：版權屬新傳媒私人有限公司（Mediacorp）及公眾</subtitle>
   <entry>
+    <id>https://www.8world.com/southeast-asia/sarawak-cyberattack-3379506</id>
+    <title>网络安全威胁升级 马国砂拉越暂停政府服务电子付款</title>
+    <updated>2026-12-24T07:36:19+08:00</updated>
+    <author>
+      <name>8world</name>
+    </author>
+    <content type="html"><![CDATA[<p>摘要：砂拉越政府因国家网络安全威胁升至警戒级别，今天（24日）起暂停政府服务电子付款设施。
+</p>
+<p>受影响付款方式包括信用卡、借记卡、网上银行转账和电子钱包；不涉及电子付款的政府服务照常。
+</p>
+<p>州政府称措施为加强网上付款系统安全；民众可在指定柜台以现金或支票付款。
+</p>
+<p>本摘要由AI辅助生成，仅供参考
+</p>
+<hr/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_075134.png%3Fitok%3DNVc-76qm&q=75"/>
+</p>
+<p>砂拉越政府暂停政府服务的电子付款设施。（图：Sarawak Tribune）
+</p>
+<p>马来西亚砂拉越政府鉴于国家网络安全威胁从中等上调到警戒级别，宣布从今天起（24日）暂停政府服务的电子付款设施。
+</p>
+<p>马国媒体报道，受有关措施影响包括砂拉越政府服务平台和其他政府机构的付款系统，涉及信用卡、借记卡、网上银行转账和电子钱包等付款方式。不涉及电子付款的政府服务将照常运作。
+</p>
+<p>砂拉越公共服务数字化单位（Public Service Digitalisation Unit）发声明说，这项预防措施是为了让州政府有序地提升和加强网上付款系统的安全性，确保用户资料和交易受到保护。
+</p>
+<p>民众仍可视付款项目和地点，在指定服务中心或政府机构柜台，以现金或支票付款。
+</p>]]></content>
+    <link href="https://www.8world.com/southeast-asia/sarawak-cyberattack-3379506"/>
+    <summary>马来西亚砂拉越政府鉴于国家网络安全威胁从中等上调到警戒级别，宣布从今天起（24日）暂停政府服务的电子付款设施。马国媒体报道，受有关措施影响包括砂拉越政府服务平台和其他政府机构的付款系统，涉及信用卡、借记卡、网上银行转账和电子钱包等付款方式。不涉及电子付款的政府服务将照常运作。砂拉越公共服务数字化单位（Public Service Digitalisation Unit）发声明说，这项预防措施是为了让州政府有序地提升和加强网上付款系统的安全性，确保用户资料和交易受到保护。民众仍可视付款项目和地点，在指定服务中心或政府机构柜台，以现金或支票付款。</summary>
+    <category term="网络攻击"/>
+    <category term="cyberattack"/>
+    <category term="cybersecurity"/>
+    <category term="砂拉越"/>
+    <category term="Sarawak"/>
+    <published>2026-12-24T07:36:19+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.8world.com/greater-china/shanxi-explosion-3379501</id>
     <title>中国山西化工厂爆炸起火 至少两人死亡</title>
-    <updated>2026-12-24T07:26:25+08:00</updated>
+    <updated>2026-12-24T00:05:56.524782+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -56,7 +93,7 @@
   <entry>
     <id>https://www.8world.com/world/us-and-china-agree-6-month-extension-of-busan-trade-pact-3379496</id>
     <title>美中同意延长贸易休战期半年 至明年7月10日</title>
-    <updated>2026-12-24T07:15:09+08:00</updated>
+    <updated>2026-12-24T00:05:56.524782+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -330,7 +367,7 @@
   <entry>
     <id>https://www.8world.com/world/japan-nagoya-robbery-3379436</id>
     <title>日本名古屋疑发生街头抢劫案 一名男子被抢走逾1亿日元</title>
-    <updated>2026-12-23T16:27:18.883598+00:00</updated>
+    <updated>2026-12-24T00:05:56.524782+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -402,7 +439,7 @@
   <entry>
     <id>https://www.8world.com/singapore/man-arrested-for-housebreaking-within-three-hours-3379301</id>
     <title>文庆路住宅单位遭破门行窃 涉案六旬男子三小时内落网</title>
-    <updated>2026-12-23T16:27:18.883598+00:00</updated>
+    <updated>2026-12-24T00:05:56.524782+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -429,45 +466,9 @@
     <published>2026-12-23T21:32:49+08:00</published>
   </entry>
   <entry>
-    <id>https://www.8world.com/southeast-asia/johor-ecotourism-3379396</id>
-    <title>马国柔佛有望实现今年吸引1200万名过夜游客的目标</title>
-    <updated>2026-12-23T15:36:44.011708+00:00</updated>
-    <author>
-      <name>8world</name>
-    </author>
-    <content type="html"><![CDATA[<p>马来西亚柔佛州有望实现今年吸引1200万名过夜游客的目标。柔佛州已经将旅游年活动延长到明年，州政府也致力于丰富旅游项目，并拨出大约500万令吉，约相等156万新元，改善州内自然公园和其他景点的设施。柔佛州甘榜双溪马来由的村民一个多世纪以来，都靠这片水域捕鱼为生。这个距离新山市中心只有半小时车程的渔村，有柔佛州“迷你亚马逊”之称，居民将近1000人。一些村民如今除了捕鱼，也载游客乘船在红树林之间穿梭，每小时每人收费介于8到14美元，通过副业增加收入。居民对村子未来的发展抱有期待。这个村民说，他希望生态旅游能世代延续，让子孙后代过上更好的生活。他也希望更多村民能参与家乡的发展并从中受惠。州政府和地方政府过去两年也拨出超过400万美元，改善村里的设施。渔村今年首十个月迎来大约3万2000名游客，是去年全年的三倍多。受访村民说，“能让孩子们暂时放下电子产品很不错。我觉得我们今天学到了很多东西，也是一家人增进感情的好机会” “很刺激也很有趣，因为我们看到各种蛇,包括眼镜蛇，而且距离非常近”。生态旅游将继续是柔佛州力争吸引更多游客的一大焦点，但要如何兼顾旅游发展，生态保育和村民的利益，将是这些村落面对的挑战。
-</p>
-<p>摘要：柔佛州有望实现今年吸引1200万名过夜游客的目标，并把旅游年活动延长到明年。
-</p>
-<p>州政府拨出约500万令吉改善自然公园等景点设施，生态旅游将继续是吸引游客的重点。
-</p>
-<p>甘榜双溪马来由渔村今年首10个月迎来约3万2000名游客，是去年全年的3倍多；当地也面对兼顾旅游、保育和村民利益的挑战。
-</p>
-<p>本摘要由AI辅助生成，仅供参考
-</p>
-<hr/>
-<p>马来西亚柔佛州有望实现今年吸引1200万名过夜游客的目标。
-</p>
-<p>柔佛州已经将旅游年活动延长到明年，州政府也致力于丰富旅游项目，并拨出大约500万令吉，约相等156万新元，改善州内自然公园和其他景点的设施。
-</p>
-<p>柔佛州甘榜双溪马来由的村民一个多世纪以来，都靠这片水域捕鱼为生。这个距离新山市中心只有半小时车程的渔村，有柔佛州“迷你亚马逊”之称，居民将近1000人。一些村民如今除了捕鱼，也载游客乘船在红树林之间穿梭，每小时每人收费介于8到14美元，通过副业增加收入。居民对村子未来的发展抱有期待。
-</p>
-<p>这个村民说，他希望生态旅游能世代延续，让子孙后代过上更好的生活。他也希望更多村民能参与家乡的发展并从中受惠。州政府和地方政府过去两年也拨出超过400万美元，改善村里的设施。渔村今年首十个月迎来大约3万2000名游客，是去年全年的三倍多。 受访村民说，“能让孩子们暂时放下电子产品很不错。我觉得我们今天学到了很多东西，也是一家人增进感情的好机会” “很刺激也很有趣，因为我们看到各种蛇,包括眼镜蛇，而且距离非常近”。
-</p>
-<p>生态旅游将继续是柔佛州力争吸引更多游客的一大焦点，但要如何兼顾旅游发展，生态保育和村民的利益，将是这些村落面对的挑战。
-</p>]]></content>
-    <link href="https://www.8world.com/southeast-asia/johor-ecotourism-3379396"/>
-    <summary>马来西亚柔佛州有望实现今年吸引1200万名过夜游客的目标。柔佛州已经将旅游年活动延长到明年，州政府也致力于丰富旅游项目，并拨出大约500万令吉，约相等156万新元，改善州内自然公园和其他景点的设施。柔佛州甘榜双溪马来由的村民一个多世纪以来，都靠这片水域捕鱼为生。这个距离新山市中心只有半小时车程的渔村，有柔佛州“迷你亚马逊”之称，居民将近1000人。一些村民如今除了捕鱼，也载游客乘船在红树林之间穿梭，每小时每人收费介于8到14美元，通过副业增加收入。居民对村子未来的发展抱有期待。这个村民说，他希望生态旅游能世代延续，让子孙后代过上更好的生活。他也希望更多村民能参与家乡的发展并从中受惠。州政府和地方政府过去两年也拨出超过400万美元，改善村里的设施。渔村今年首十个月迎来大约3万2000名游客，是去年全年的三倍多。受访村民说，“能让孩子们暂时放下电子产品很不错。我觉得我们今天学到了很多东西，也是一家人增进感情的好机会” “很刺激也很有趣，因为我们看到各种蛇,包括眼镜蛇，而且距离非常近”。生态旅游将继续是柔佛州力争吸引更多游客的一大焦点，但要如何兼顾旅游发展，生态保育和村民的利益，将是这些村落面对的挑战。</summary>
-    <category term="马来西亚"/>
-    <category term="柔佛州"/>
-    <category term="Malaysia"/>
-    <category term="Johor"/>
-    <published>2026-12-23T22:34:41+08:00</published>
-  </entry>
-  <entry>
     <id>https://www.8world.com/singapore/runaway-bus-3379306</id>
     <title>巴士在中央快速公路接连撞上多辆车 警方已截停巴士</title>
-    <updated>2026-12-23T16:27:18.883598+00:00</updated>
+    <updated>2026-12-24T00:05:56.524782+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -549,7 +550,7 @@
   <entry>
     <id>https://www.8world.com/singapore/cybersecurity-3379276</id>
     <title>我国网安进入高度戒备状态 专家呼吁企业和机构立即行动</title>
-    <updated>2026-12-23T16:27:18.883598+00:00</updated>
+    <updated>2026-12-24T00:05:56.524782+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -787,6 +788,42 @@
     <category term="新加坡警察部队"/>
     <category term="Singapore Police Force"/>
     <published>2026-12-23T16:03:10+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.8world.com/southeast-asia/johor-ecotourism-3379396</id>
+    <title>马国柔佛有望实现今年吸引1200万名过夜游客的目标</title>
+    <updated>2026-12-23T15:36:44.011708+00:00</updated>
+    <author>
+      <name>8world</name>
+    </author>
+    <content type="html"><![CDATA[<p>马来西亚柔佛州有望实现今年吸引1200万名过夜游客的目标。柔佛州已经将旅游年活动延长到明年，州政府也致力于丰富旅游项目，并拨出大约500万令吉，约相等156万新元，改善州内自然公园和其他景点的设施。柔佛州甘榜双溪马来由的村民一个多世纪以来，都靠这片水域捕鱼为生。这个距离新山市中心只有半小时车程的渔村，有柔佛州“迷你亚马逊”之称，居民将近1000人。一些村民如今除了捕鱼，也载游客乘船在红树林之间穿梭，每小时每人收费介于8到14美元，通过副业增加收入。居民对村子未来的发展抱有期待。这个村民说，他希望生态旅游能世代延续，让子孙后代过上更好的生活。他也希望更多村民能参与家乡的发展并从中受惠。州政府和地方政府过去两年也拨出超过400万美元，改善村里的设施。渔村今年首十个月迎来大约3万2000名游客，是去年全年的三倍多。受访村民说，“能让孩子们暂时放下电子产品很不错。我觉得我们今天学到了很多东西，也是一家人增进感情的好机会” “很刺激也很有趣，因为我们看到各种蛇,包括眼镜蛇，而且距离非常近”。生态旅游将继续是柔佛州力争吸引更多游客的一大焦点，但要如何兼顾旅游发展，生态保育和村民的利益，将是这些村落面对的挑战。
+</p>
+<p>摘要：柔佛州有望实现今年吸引1200万名过夜游客的目标，并把旅游年活动延长到明年。
+</p>
+<p>州政府拨出约500万令吉改善自然公园等景点设施，生态旅游将继续是吸引游客的重点。
+</p>
+<p>甘榜双溪马来由渔村今年首10个月迎来约3万2000名游客，是去年全年的3倍多；当地也面对兼顾旅游、保育和村民利益的挑战。
+</p>
+<p>本摘要由AI辅助生成，仅供参考
+</p>
+<hr/>
+<p>马来西亚柔佛州有望实现今年吸引1200万名过夜游客的目标。
+</p>
+<p>柔佛州已经将旅游年活动延长到明年，州政府也致力于丰富旅游项目，并拨出大约500万令吉，约相等156万新元，改善州内自然公园和其他景点的设施。
+</p>
+<p>柔佛州甘榜双溪马来由的村民一个多世纪以来，都靠这片水域捕鱼为生。这个距离新山市中心只有半小时车程的渔村，有柔佛州“迷你亚马逊”之称，居民将近1000人。一些村民如今除了捕鱼，也载游客乘船在红树林之间穿梭，每小时每人收费介于8到14美元，通过副业增加收入。居民对村子未来的发展抱有期待。
+</p>
+<p>这个村民说，他希望生态旅游能世代延续，让子孙后代过上更好的生活。他也希望更多村民能参与家乡的发展并从中受惠。州政府和地方政府过去两年也拨出超过400万美元，改善村里的设施。渔村今年首十个月迎来大约3万2000名游客，是去年全年的三倍多。 受访村民说，“能让孩子们暂时放下电子产品很不错。我觉得我们今天学到了很多东西，也是一家人增进感情的好机会” “很刺激也很有趣，因为我们看到各种蛇,包括眼镜蛇，而且距离非常近”。
+</p>
+<p>生态旅游将继续是柔佛州力争吸引更多游客的一大焦点，但要如何兼顾旅游发展，生态保育和村民的利益，将是这些村落面对的挑战。
+</p>]]></content>
+    <link href="https://www.8world.com/southeast-asia/johor-ecotourism-3379396"/>
+    <summary>马来西亚柔佛州有望实现今年吸引1200万名过夜游客的目标。柔佛州已经将旅游年活动延长到明年，州政府也致力于丰富旅游项目，并拨出大约500万令吉，约相等156万新元，改善州内自然公园和其他景点的设施。柔佛州甘榜双溪马来由的村民一个多世纪以来，都靠这片水域捕鱼为生。这个距离新山市中心只有半小时车程的渔村，有柔佛州“迷你亚马逊”之称，居民将近1000人。一些村民如今除了捕鱼，也载游客乘船在红树林之间穿梭，每小时每人收费介于8到14美元，通过副业增加收入。居民对村子未来的发展抱有期待。这个村民说，他希望生态旅游能世代延续，让子孙后代过上更好的生活。他也希望更多村民能参与家乡的发展并从中受惠。州政府和地方政府过去两年也拨出超过400万美元，改善村里的设施。渔村今年首十个月迎来大约3万2000名游客，是去年全年的三倍多。受访村民说，“能让孩子们暂时放下电子产品很不错。我觉得我们今天学到了很多东西，也是一家人增进感情的好机会” “很刺激也很有趣，因为我们看到各种蛇,包括眼镜蛇，而且距离非常近”。生态旅游将继续是柔佛州力争吸引更多游客的一大焦点，但要如何兼顾旅游发展，生态保育和村民的利益，将是这些村落面对的挑战。</summary>
+    <category term="马来西亚"/>
+    <category term="柔佛州"/>
+    <category term="Malaysia"/>
+    <category term="Johor"/>
+    <published>2026-12-23T22:34:41+08:00</published>
   </entry>
   <entry>
     <id>https://www.8world.com/southeast-asia/bn-cabinet-members-submit-resignation-letters-3379361</id>
@@ -1043,7 +1080,7 @@
   <entry>
     <id>https://www.8world.com/southeast-asia/khaled-anwar-3379106</id>
     <title>卡立诺丁：安华曾多次致电 建议委任他为副首相</title>
-    <updated>2026-12-23T16:27:18.883598+00:00</updated>
+    <updated>2026-12-24T00:05:56.524782+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -1065,10 +1102,6 @@
 <p>他也指出，巫统已经表明立场，如果他出任副首相，是不合适的。他会服从政党的决定，在明天（24日）向安华递交辞呈。
 </p>
 <p>马国国防部今天（23日）为他举办欢送仪式。他在仪式结束后召开新闻发布会，说明获邀出任副首相，以及党决定退出团结政府的缘由。
-</p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2312umno.jpg%3Fitok%3Ddo5AyaNn&q=75"/>
-</p>
-<p align="center"><em>巫统总秘书：国阵所有内阁成员已提辞呈</em>
 </p>
 <p>卡立诺丁：安华曾多次致电 建议委任他为副首相
 </p>
@@ -1199,7 +1232,7 @@
   <entry>
     <id>https://www.8world.com/southeast-asia/khaled-resigns-3379026</id>
     <title>马来西亚国防部长卡立诺丁宣布辞职</title>
-    <updated>2026-12-23T16:27:18.883598+00:00</updated>
+    <updated>2026-12-24T00:05:56.524782+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -1240,42 +1273,9 @@
     <published>2026-12-23T16:03:47+08:00</published>
   </entry>
   <entry>
-    <id>https://www.8world.com/southeast-asia/philippine-congress-approves-vicente-sotto-as-vice-presiden-3378956</id>
-    <title>菲律宾国会通过提名 索托将接替莎拉出任副总统</title>
-    <updated>2026-12-23T16:27:18.883598+00:00</updated>
-    <author>
-      <name>8world</name>
-    </author>
-    <content type="html"><![CDATA[<p>摘要：菲律宾国会通过总统小马可斯提名，支持资深参议员维森特·索托出任副总统。
-</p>
-<p>索托将接替遭弹劾罢免的莎拉·杜特尔特，完成剩余任期至2028年6月。
-</p>
-<p>莎拉因涉嫌拥有来源不明财富被裁定罪成，遭罢免并被终身禁止担任公职。
-</p>
-<p>本摘要由AI辅助生成，仅供参考
-</p>
-<hr/>
-<p>菲律宾国会表决通过总统小马可斯的提名，支持资深参议员维森特·索托（Vicente Sotto）出任副总统，接替遭弹劾罢免的莎拉·杜特尔特。
-</p>
-<p>《路透社》报道，索托将完成莎拉剩余的任期，直到2028年6月。
-</p>
-<p>78岁的索托曾是喜剧演员和电视节目主持人。他在1988年踏入政坛，曾在2022年竞选副总统，但败给莎拉。
-</p>
-<p>后，也将提前四年卸下参议员职务。他目前还未表明是否会参加2028年的选举。
-</p>
-<p>，原本被视为2028年总统选举的热门人选。不过，她因涉嫌拥有来源不明的财富，被弹劾法庭裁定罪成，遭罢免副总统职务，并被终身禁止担任公职。
-</p>]]></content>
-    <link href="https://www.8world.com/southeast-asia/philippine-congress-approves-vicente-sotto-as-vice-presiden-3378956"/>
-    <summary>菲律宾国会表决通过总统小马可斯的提名，支持资深参议员维森特·索托（Vicente Sotto）出任副总统，接替遭弹劾罢免的莎拉·杜特尔特。《路透社》报道，索托将完成莎拉剩余的任期，直到2028年6月。78岁的索托曾是喜剧演员和电视节目主持人。他在1988年踏入政坛，曾在2022年竞选副总统，但败给莎拉。索托接任副总统后，也将提前四年卸下参议员职务。他目前还未表明是否会参加2028年的选举。莎拉是菲律宾前总统杜特尔特的女儿，原本被视为2028年总统选举的热门人选。不过，她因涉嫌拥有来源不明的财富，被弹劾法庭裁定罪成，遭罢免副总统职务，并被终身禁止担任公职。</summary>
-    <category term="菲律宾"/>
-    <category term="Philippines"/>
-    <category term="Vicente Sotto"/>
-    <published>2026-12-23T14:28:31+08:00</published>
-  </entry>
-  <entry>
     <id>https://www.8world.com/world/man-arrested-for-myanmar-scam-operations-3379356</id>
     <title>涉在缅甸经营诈骗园区 中国男子被日本引渡赴美面控</title>
-    <updated>2026-12-23T16:27:18.883598+00:00</updated>
+    <updated>2026-12-24T00:05:56.524782+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -1316,7 +1316,7 @@
   <entry>
     <id>https://www.8world.com/world/finland-drone-3379321</id>
     <title>芬兰领空发生涉嫌侵犯领空事件 相关部门展开调查</title>
-    <updated>2026-12-23T16:27:18.883598+00:00</updated>
+    <updated>2026-12-24T00:05:56.524782+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -1435,7 +1435,7 @@
   <entry>
     <id>https://www.8world.com/world/bolivia-flood-3379001</id>
     <title>玻利维亚暴雨成灾 至少六人死亡 35名矿工受困</title>
-    <updated>2026-12-23T16:27:18.883598+00:00</updated>
+    <updated>2026-12-24T00:05:56.524782+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -1526,7 +1526,7 @@
   <entry>
     <id>https://www.8world.com/world/peru-avalance-3378986</id>
     <title>秘鲁山区发生泥石流 至少31人死亡</title>
-    <updated>2026-12-23T16:27:18.883598+00:00</updated>
+    <updated>2026-12-24T00:05:56.524782+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -1645,7 +1645,7 @@
   <entry>
     <id>https://www.8world.com/greater-china/hong-kong-influenza-3379296</id>
     <title>香港流感活跃度再次快速回升 已连续四个星期上升</title>
-    <updated>2026-12-23T16:27:18.883598+00:00</updated>
+    <updated>2026-12-24T00:05:56.524782+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -1683,7 +1683,7 @@
   <entry>
     <id>https://www.8world.com/greater-china/china-rare-earth-element-3379286</id>
     <title>中国考虑进一步收紧稀土出口限制 以反制美国通过晶片管制法案</title>
-    <updated>2026-12-23T16:27:18.883598+00:00</updated>
+    <updated>2026-12-24T00:05:56.524782+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -1811,7 +1811,7 @@
   <entry>
     <id>https://www.8world.com/greater-china/guangdong-food-safety-3379036</id>
     <title>广东抽检食品及餐饮具 广式腊肠被验出含禁用抗生素</title>
-    <updated>2026-12-23T16:27:18.883598+00:00</updated>
+    <updated>2026-12-24T00:05:56.524782+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -1902,7 +1902,7 @@
   <entry>
     <id>https://www.8world.com/greater-china/us-calls-for-humanitarian-parole-for-hospitalised-jimmy-lai-3378951</id>
     <title>黎智英据报入院治疗 美国呼吁香港当局准许假释</title>
-    <updated>2026-12-23T16:27:18.883598+00:00</updated>
+    <updated>2026-12-24T00:05:56.524782+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -2030,7 +2030,7 @@
   <entry>
     <id>https://www.8world.com/greater-china/china-wants-more-durians-from-msia-3377886</id>
     <title>中国对马国榴梿需求旺盛 驻马大使呼吁扩大出口</title>
-    <updated>2026-12-23T16:27:18.883598+00:00</updated>
+    <updated>2026-12-24T00:05:56.524782+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -2066,7 +2066,7 @@
   <entry>
     <id>https://www.8world.com/finance/sp-downgrades-nvidia-credit-rating-over-huang-scandal-3377791</id>
     <title>标普下调英伟达信用评级 股价收跌4.6%</title>
-    <updated>2026-12-23T16:27:18.883598+00:00</updated>
+    <updated>2026-12-24T00:05:56.524782+00:00</updated>
     <author>
       <name>8world</name>
     </author>
@@ -2111,7 +2111,7 @@
   <entry>
     <id>https://www.8world.com/finance/dow-jones-3377746</id>
     <title>美股结束四连涨 华尔街三大股指全面下滑</title>
-    <updated>2026-12-23T16:27:18.883598+00:00</updated>
+    <updated>2026-12-24T00:05:56.524782+00:00</updated>
     <author>
       <name>8world</name>
     </author>

@@ -848,7 +848,7 @@ DW中文有 Instagram ！歡迎搜尋dw.chinese，看更多深入淺出的圖文
 
 《法蘭克福匯報》評論稱，儘管美國在算力和模型方面仍佔據明顯優勢，但憑借成本和規模優勢，中國有望在人工智慧的商業應有領域領先美國。《南德意志報》評論指出，在制定對華政策問題上，美國總統川普的權限已經大大折扣。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79428023_605.jpg&q=75"></div><p align="center"><em>中美競爭愈演愈烈</em></p>
+<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79428023_605.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中美競爭愈演愈烈</em></p>
 
 德語媒體：誰將是人工智慧博弈的最後贏家？ 圖片來源： Valerio Rosati/Zoonar/picture alliance
 

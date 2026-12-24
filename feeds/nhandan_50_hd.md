@@ -126,7 +126,7 @@ FinSuccess投资股份公司总经理阮成忠认为，越南正迈向高增长�
 
 12月23日下午，越共中央总书记、国家主席苏林在河内主持召开越共中央完善法律制度指导委员会第二次会议。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/4yZlAlrMy2Gm6Qo2izIyx31hDci16TexqttdXuCfSXkFeecdR-7f9ozPls6mHZSrJ_qCQ0WvAxDacU64z4HPug/dsc-7946.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴和各位代表出席会议。</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/4yZlAlrMy2Gm6Qo2izIyx31hDci16TexqttdXuCfSXkFeecdR-7f9ozPls6mHZSrJ_qCQ0WvAxDacU64z4HPug/dsc-7946.jpg.avif"></div><p align="center"><em>越南政府总理黎明兴和各位代表出席会议。</em></p>
 
 越南政府总理黎明兴出席监察部门2026年工作总结暨2027年任务部署会议【组图】
 
@@ -138,7 +138,7 @@ FinSuccess投资股份公司总经理阮成忠认为，越南正迈向高增长�
 
 *2026-12-23 21:52｜更新：2026-12-23 22:25｜Nhan Dan Online*
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo1cyiGLccvrk4ouvg3RSG6dHkO3i02eaoDnB-9VyY4dbg/01-9939.jpg.webp"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo1cyiGLccvrk4ouvg3RSG6dHkO3i02eaoDnB-9VyY4dbg/01-9939.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 12月23日下午，越南政府常务副总理范嘉足出席由工贸部举办的2026年商务参赞会议全体会议并发表指导性讲话。
 
@@ -178,7 +178,7 @@ FinSuccess投资股份公司总经理阮成忠认为，越南正迈向高增长�
 
 越共中央政治局委员、中央书记处书记、中央宣教部部长郑文决12月23日在河内礼节性会见中国广东省委常委、宣传部部长胡劲军。中国驻越南大使何炜参加会见。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3HBU9ki0iYAc-uY8HMfDWNHkO3i02eaoDnB-9VyY4dbg/01-7084.jpg.webp"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3HBU9ki0iYAc-uY8HMfDWNHkO3i02eaoDnB-9VyY4dbg/01-7084.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 就两国形势与合作方向交换意见时，郑文决同志高度评价越中关系取得的积极发展；强调需继续巩固社会基础，增进两国人民特别是青年一代的相互了解与友好情谊。在数字媒体和社交媒体影响力日益深远的背景下，思想与宣传工作机构需创新传播内容与方式，主动弘扬两国关系的美好价值，为减少虚假信息的影响作出贡献。
 
@@ -210,7 +210,7 @@ FinSuccess投资股份公司总经理阮成忠认为，越南正迈向高增长�
 
 关于法律规范性文件体系全面梳理结果及总体处理方案，指导委员会要求抓紧落实梳理结果，强化主要负责人责任；大力创新思维，坚决摒弃“管不了就禁”的思维。梳理结果必须进行标准化。对相互矛盾、重叠、存在不足及不符合实际情况的规定的处理工作必须在2027年内基本完成。推动从被动接收反映向主动早发现、及时疏通法律堵点转变；加强数字技术应用并严格执行《法律规范性文件颁布法》。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfFxsivtmeVl2vUNb1Zv3wS_Nd_AnrNUQ0-356t9l05fmVVdoioNL55h0oYjmmUuHjyQbvGcm2qnu1jJntEE_ye0/2aoborlvcwwjfj0iz2ymzay7os8hmjztzvjkasq0.jpg.avif"></div><p align="center"><em>2aoborlvcwwjfj0iz2ymzay7os8hmjztzvjkasq0.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfFxsivtmeVl2vUNb1Zv3wS_Nd_AnrNUQ0-356t9l05fmVVdoioNL55h0oYjmmUuHjyQbvGcm2qnu1jJntEE_ye0/2aoborlvcwwjfj0iz2ymzay7os8hmjztzvjkasq0.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>2aoborlvcwwjfj0iz2ymzay7os8hmjztzvjkasq0.jpg</em></p>
 
 关于《新时代越南法律体系完善战略》方案草案，指导委员会一致同意草案中的指导观点、目标以及各项任务和解决方案。该战略必须明确体现新发展阶段法律体系革新的愿景，全面涵盖政策和法律的全生命周期；从政策制定阶段起就将立法与执法紧密结合起来。
 
@@ -252,7 +252,7 @@ FinSuccess投资股份公司总经理阮成忠认为，越南正迈向高增长�
 
 本次论坛以“促进投资，拓展新的发展空间，推动边境地区物流业发展”为主题。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyVUL8GrPA_w3XuQj1NA8cJY/ls2.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>ls2.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyVUL8GrPA_w3XuQj1NA8cJY/ls2.jpg.avif"></div><p align="center"><em>ls2.jpg</em></p>
 
 越共中央书记处书记、政府副总理范氏清茶与谅山省人民委员会领导交谈。（国达 摄）
 
@@ -262,7 +262,7 @@ FinSuccess投资股份公司总经理阮成忠认为，越南正迈向高增长�
 
 谅山省委副书记、省人民委员会主席阮景全在论坛开幕致辞中强调，谅山省承办今天这一意义重大的活动是一个巨大荣誉，同时也体现了中央和企业界对该省发展潜力、优势及发展愿景的关心与信任。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyV0jus7gQMfKJ8E1MQuzEt9/ls4.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>ls4.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyV0jus7gQMfKJ8E1MQuzEt9/ls4.jpg.avif"></div><p align="center"><em>ls4.jpg</em></p>
 
 谅山省委副书记、省人民委员会主席阮景全致开幕辞。（国达 摄）
 
@@ -274,13 +274,13 @@ FinSuccess投资股份公司总经理阮成忠认为，越南正迈向高增长�
 
 越共中央委员、中央政策与战略部副部长阮黄江在论坛上发表讲话时表示，越共中央政治局关于新阶段区域发展和国家发展空间布局的第27号决议要求，朝着多层次、多极化、区域互联的方向重新布局发展空间，有效开发行政单位调整后的新空间。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyUmYQf21BiodBqW7biNcigk/ls6.jpg.avif"></div><p align="center"><em>ls6.jpg</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyUmYQf21BiodBqW7biNcigk/ls6.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>ls6.jpg</em></p>
 
 越共中央委员、中央政策与战略部副部长阮黄江在论坛上发表讲话。（国达 摄）
 
 与此同时，关于建设海洋强国的第20号决议提出，到2030年将全国物流成本降至占国内生产总值（GDP）的12%以下。《2025—2035年越南物流服务发展战略和展望至2050年》明确将谅山—河内经济走廊及北部边境各经济走廊列为重点发展区域。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXL59Cy-49bY3iyHacj-cy4/ls7.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>ls7.jpg</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmeEcY5l4hSf00PcYnHidVyXL59Cy-49bY3iyHacj-cy4/ls7.jpg.avif"></div><p align="center"><em>ls7.jpg</em></p>
 
 谅山省委常委会各位委员。（国达 摄）
 
@@ -338,7 +338,7 @@ GFS集团总经理阮红幸在论坛上交流时表示，集团关注在谅山�
 
 越老边境代表团第35次年度会议2026年12月21日至22日在河内举行，全面评估了过去一年来的协调合作成果。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUJMXW30LKIDqodS54yA5ExqE2uVg26Q8loVK_RoutRjuVXSHR-f1x1BEC16Mf6Eid_eL8MIY1XmgLdYskjQCncgx-23ogJcrcOtsQsluas3q3YbbEbxdUimEPZsOqho8BO_Dds5_UdXmjIbhXgNw-k2/hai-truong-doan-bien-gioi-viet-nam-lao-trao-bien-ban-ghi-nhan-ket-qua-cuoc-hop-thuong-nien-lan-thu.jpg.webp"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUJMXW30LKIDqodS54yA5ExqE2uVg26Q8loVK_RoutRjuVXSHR-f1x1BEC16Mf6Eid_eL8MIY1XmgLdYskjQCncgx-23ogJcrcOtsQsluas3q3YbbEbxdUimEPZsOqho8BO_Dds5_UdXmjIbhXgNw-k2/hai-truong-doan-bien-gioi-viet-nam-lao-trao-bien-ban-ghi-nhan-ket-qua-cuoc-hop-thuong-nien-lan-thu.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越老边境代表团第35次年度会议2026年12月21日至22日在河内举行。越南边界代表团以外交部常务副部长阮明宇为团长，老挝边界代表团以外交部副部长阿努帕布·翁诺克欧（Anouparb Vongnorkeo）为团长。
 
@@ -388,7 +388,7 @@ GFS集团总经理阮红幸在论坛上交流时表示，集团关注在谅山�
 
 应泰国总理阿努廷·参威拉军邀请，越共中央总书记、国家主席苏林夫人吴芳璃于2026年12月21日至23日作为泰国皇家政府贵宾访问泰国，适逢越泰建交50周年（1976—2026年）。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo0g907am_roIwdUrsm8BwOxHkO3i02eaoDnB-9VyY4dbg/01-1363.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo0g907am_roIwdUrsm8BwOxHkO3i02eaoDnB-9VyY4dbg/01-1363.jpg.webp"></div>
 
 据越通社驻曼谷记者报道，访问期间，吴芳璃夫人与泰国总理夫人塔纳农·参威拉军共同出席“遗产之丝：编织友谊”时装展演和“越南河粉：遗产之旅”美食节，并于12月21日晚出席“越南文化日”活动开幕式，12月23日共同参观泰国国家博物馆。一系列文化交流活动增进了两国人民的相互了解和友好情谊，推动越泰全面战略伙伴关系不断深化。
 
@@ -492,7 +492,7 @@ GFS集团总经理阮红幸在论坛上交流时表示，集团关注在谅山�
 
 各位代表出席大会。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG8yGU3UpPKR3I2eFVu82ba3pCk1RNfCdzf9gd5gFU7d6Q/261223hnb09.png.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>261223hnb09.png</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG8yGU3UpPKR3I2eFVu82ba3pCk1RNfCdzf9gd5gFU7d6Q/261223hnb09.png.avif"></div><p align="center"><em>261223hnb09.png</em></p>
 
 越共中央政治局委员、中央书记处书记、中央宣教部部长郑文决在会上发表指导性讲话。
 
@@ -512,7 +512,7 @@ GFS集团总经理阮红幸在论坛上交流时表示，集团关注在谅山�
 
 新一届越南新闻工作者协会主席黎国明同与会代表合影。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG8rz5V7Ik9H6UB6_ieKNmKZpCk1RNfCdzf9gd5gFU7d6Q/261223hnb14.png.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>261223hnb14.png</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iED-5A-KXuoFTp6EHc5BbaG8rz5V7Ik9H6UB6_ieKNmKZpCk1RNfCdzf9gd5gFU7d6Q/261223hnb14.png.avif"></div><p align="center"><em>261223hnb14.png</em></p>
 
 新一届越南新闻工作者协会主席黎国明同与会代表合影。
 
@@ -778,7 +778,7 @@ GFS集团总经理阮红幸在论坛上交流时表示，集团关注在谅山�
 
 参与活动的阮海燕小朋友表示，她喜欢所有活动，尤其是儿童游戏。她认为，此次活动为越南和捷克儿童创造了相聚交流的机会，让他们相互了解捷克的圣诞节文化和越南文化。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/jlPS-3Jkkj99Rrn0wfWCeF_Ksr8-i4gQkgBauu9hxNDxcbx8JKZUqCEow_0szO7N/6.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南儿童在文艺演出中展示才艺。（主办方 供图）</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/jlPS-3Jkkj99Rrn0wfWCeF_Ksr8-i4gQkgBauu9hxNDxcbx8JKZUqCEow_0szO7N/6.jpg.avif"></div><p align="center"><em>越南儿童在文艺演出中展示才艺。（主办方 供图）</em></p>
 
 Phương Phan Spa企业代表潘氏明芳女士也表达了相同的感受。她认为，活动营造了亲切友好的氛围，儿童与成年人、越南人与捷克人之间没有隔阂，是一项适合不同年龄群体参与、具有积极意义的交流活动。
 
@@ -792,7 +792,7 @@ Olymp School校长兼创始人范英舒（Angela Collins）表示，组委会希
 
 捷方代表、捷越友好协会副主席米洛什·库西（Miloš Kusý）高度评价越南和捷克儿童在活动中的积极参与和互动。他认为，越南儿童融入捷克社会的进程正在取得积极进展，“连心圣诞”等活动有助于进一步巩固两国人民之间的友好关系。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtaus01JSlTE8XlXBsn6VXX0An-oJDRa8DENpxTrjPgc-6/9.jpg.avif"></div><p align="center"><em>孩子们兴致勃勃地参与交流，体验丰富多彩的文化活动。（主办方 供图）</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtaus01JSlTE8XlXBsn6VXX0An-oJDRa8DENpxTrjPgc-6/9.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>孩子们兴致勃勃地参与交流，体验丰富多彩的文化活动。（主办方 供图）</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtatXRAuiGtukPZ7EVZhVJVTkn-oJDRa8DENpxTrjPgc-6/4.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>第二届“连心圣诞”活动吸引众多嘉宾参加。（主办方 供图）</em></p>
 
@@ -836,7 +836,7 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 经历数日严寒后，2026年圣诞节前夕河内天气放晴、气温回升，为民众和游客上街、融入首都各处正在不断升温的圣诞气氛创造了有利条件。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUKgXOpHE4beNm5WOcETV4dEIIYiwiSyGQjqYWPZsw-3BjU5xe4WUKGngs-vW2AMzFW5A7bW0c4qZ7OvZJtVF0KQ/vnapotalhanoironrangchaodongiangsinh20269236842.jpg.webp"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUKgXOpHE4beNm5WOcETV4dEIIYiwiSyGQjqYWPZsw-3BjU5xe4WUKGngs-vW2AMzFW5A7bW0c4qZ7OvZJtVF0KQ/vnapotalhanoironrangchaodongiangsinh20269236842.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 临近圣诞节，河内仿佛披上新衣，色彩绚丽。圣诞树、圣诞老人模型、驯鹿、雪屋以及装饰灯光系统出现在多条街道、建筑工程和公共空间，吸引众多民众和游客参观拍照。
 
@@ -1388,7 +1388,7 @@ DPAA希望加强研究、联合研究及法医科学领域合作，助力越南�
 
 值此在美国出席二十国集团（G20）峰会之际，当地时间12月14日下午，越共中央总书记、国家主席苏林与美国总统唐纳德·特朗普签署了关于结束越南与美国互惠、公平、平衡贸易协定（ART协定）谈判的联合声明。在接受越通社记者采访时，越南前外交部副部长、前驻美国大使范光荣全面分析了所取得的成果以及面临的机遇与挑战。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUJDyEI3xt6igODuLFVDm3Xg8XG8fCSmVKghKMP9LMzuzQ/dai-su.jpg.webp"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwUJDyEI3xt6igODuLFVDm3Xg8XG8fCSmVKghKMP9LMzuzQ/dai-su.jpg.webp?w=1200&ssl=1&quality=75"></div>
 
 越南前外交部副部长、前驻美国大使范光荣表示，ART协定谈判历时一年半有余，自2025年4月启动，共进行了7轮正式面对面谈判以及多轮部长级和技术级线上会议。建交30多年来，两国关系已提升为全面战略伙伴关系，其中经贸是发展最快的支柱。目前，美国是越南第二大贸易伙伴和第一大出口市场。
 

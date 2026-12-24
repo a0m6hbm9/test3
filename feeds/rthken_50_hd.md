@@ -1,3 +1,47 @@
+### Catherine Pollard sworn in as UN interim leader
+
+*2026-12-24 07:59*
+
+added by RTHK
+
+Catherine Pollard sworn in as UN interim leader
+
+2026-12-24 HKT 07:59
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882668_1_20261224075937.jpg&q=75"></div>
+
+Catherine Pollard will oversee the UN for the next two months, as the deadlocked body tries to find a successor to Antonio Guterres. Photo: Reuters
+
+Guyanese diplomat Catherine Pollard was sworn in as the United Nations' interim leader on Wednesday after the Security Council was unable to select a new secretary-general for the regular five-year term. The world body's General Assembly ratified Pollard, a senior UN insider, to fill in as secretary-general from January 1 to February 28. "I am mindful of the distinctive nature of my appointment. While this is a period of transition for the leadership of our organisation, it cannot be a period of interruption in our work," she said following her swearing-in. The Council has been engaged since July in a complex selection process to replace Portugal's Antonio Guterres, whose term ends on December 31. But appears to be at an impasse for lack of agreement among the major powers with vetoes – China, France, Russia, the United Kingdom and the United States. An 11th vote last week again failed to produce a winner. Among the leading candidates are former Costa Rican vice president Rebeca Grynspan; the head of the International Atomic Energy Agency (IAEA), Argentina's Rafael Grossi; and Emirati diplomat Lana Nusseibeh. Grynspan, who temporarily left the United Nations Conference on Trade and Development to campaign, has topped the majority of the ballots but has been unable to avoid potential vetoes. Nusseibeh, who entered the race later and was initially presented as a potential consensus candidate, would reportedly face a British veto because of Abu Dhabi's alleged role in the conflict in Sudan. The date of the next vote is not known. Born in Guyana in 1960, Catherine Pollard will not be eligible to seek the permanent secretary-general post under the terms of the deal inked by the Security Council. Under the convention of geographical rotation customarily observed for the UN's top job, it would be the turn of a Latin American candidate to lead the world body. Several council members have also expressed a wish for a woman to be elevated for the first time. The United Nations is currently facing financial difficulties and a crisis of legitimacy, and has come under criticism from the Trump administration. (AFP)
+
+Edited by Cecil Wong
+
+
+---
+### Hezbollah supporters ramp up protests in Beirut
+
+*2026-12-24 07:47*
+
+added by RTHK
+
+Hezbollah supporters ramp up protests in Beirut
+
+2026-12-24 HKT 07:47
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882646_3_20261224075150.jpg&q=75"></div>
+
+Hezbollah supporters block the roads near the Beirut-Rafic Hariri International Airport, while travellers attempt to walk with their luggage. Photo: Reuters
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882646_1_20261224022457.jpg&q=75"></div>
+
+Militant group Hezbollah has denied any involvement in the torching of a Christmas tree in downtown Beirut. Photo: Reuters
+
+Hezbollah supporters blocked roads across Beirut for hours on Wednesday, ramping up their protests against the government's bid to disarm the Iran-backed militant movement. The roadblocks were the most extensive since the protests began three weeks ago, with passengers forced to walk the final stretch to Beirut airport as roads to the facility were closed. Journalists saw protesters dispersing and streets being cleared after midday, more than six hours after demonstrators began barricading major arteries with roadblocks including burning tyres that sent smoke billowing across the capital and paralysed traffic. Prime Minister Nawaf Salam later held an emergency meeting with several ministers and met judicial officials, emphasising the need for "greater firmness in dealing with rioters," his office said. The protests began on December 1 after a government decision to refer the seizure of a half-tonne of Hezbollah explosives to Lebanon's top exceptional criminal court handling national security crimes. Witnesses had seen heavy traffic after protesters blocked the main airport road with cement blocks and trucks dumped mounds of sand – as an inaugural flight took off from a revamped second international facility in the country's north. "We had to walk for half an hour with the bags and the kids," said one woman, declining to be identified, from the village of Baakline southeast of Beirut who was travelling to Qatar. "The kids are afraid – they aren't used to this situation," she said, as her daughters struggled to drag their suitcases. Online footage showed a woman fainting in the road after leaving the airport, before she was taken away in an ambulance. One protester, who said he was wounded in Israel's 2024 attack targeting Hezbollah paging devices, vowed to stay on the streets, saying that "blocking the roads puts pressure on the Zionist authorities" and calling the demonstrations "an act of loyalty to the blood of the martyrs." The state-run National News Agency (NNA) had reported extensive road closures in and around Beirut, including in Christian-majority areas north of the capital for only the second time since the protests began. The NNA said that "unidentified individuals set fire to the Christmas tree" in downtown Beirut's Martyrs' Square, while footage circulated elsewhere showing a palm tree on fire. Local media also published footage showing protesters setting fire to a garden containing olive trees near the prime minister's headquarters. Salam said on X that "closing Beirut's roads, setting fire to olive and palm trees and the Christmas tree in downtown will not recover an inch of occupied land nor rebuild a destroyed school or home. Instead it sows the seeds of strife we have long warned against." A statement from the protest organising committee denied any involvement in the Christmas tree incident, which it said occurred "before the protests began," while Hezbollah lawmaker Amin Sherri called the tree's torching "a crime." Footage circulating also showed Hezbollah supporters removing an art installation of a large chair bearing a map of Lebanon that had been unveiled weeks earlier on the seaside promenade. (AFP)
+
+Edited by Cecil Wong
+
+
+---
 ### Ronaldo scores 992nd goal as Al-Nassr claim Super Cup
 
 *2026-12-24 07:41*
@@ -959,41 +1003,3 @@ Flu bout leaves unvaccinated three-year-old critical
 The Centre for Health Protection says the girl is in a critical condition at Prince of Wales Hospital. File photo: RTHK
 
 The Centre for Health Protection has reported a critical case involving severe paediatric influenza in an unvaccinated three-year-old girl with an underlying condition. The child developed a fever on Saturday and tested positive for influenza A the next day. She was taken to a private clinic and, later that same day, transferred to the accident and emergency department of Prince of Wales Hospital after suffering a seizure. She is now being treated in the paediatric intensive care unit and remains in a critical condition. Her clinical diagnosis was influenza A infection complicated by acute necrotising encephalopathy. A preliminary investigation found that the girl had not travelled during the incubation period, the centre said. A household contact of hers recently developed upper respiratory symptoms that did not require hospitalisation and has since recovered. Centre controller Edwin Tsui urged high-risk groups to get vaccinated immediately. He said an analysis showed that more than 90 percent of patients with severe influenza infection had personal risk factors, including not receiving the seasonal influenza vaccination (SIV) or having underlying illnesses. "Of the 12 cases of severe paediatric influenza infection recorded since October, none had received the 2026-27 SIV," Tsui said. "Receiving the SIV is the most effective way to prevent severe cases of seasonal influenza and its complications. "The SIV also reduces the risk of hospitalisation and death. "The CHP's analysis of data from the previous year also revealed that the rate of severe complications or death among unvaccinated children following influenza infection was approximately five times higher than that among vaccinated children." Tsui said the school vaccination outreach programme began in September. He urged parents whose children missed their school’s outreach day to take them to a private clinic participating in the vaccination subsidy scheme as soon as possible. He also advised parents to monitor their children closely and take them to an accident and emergency department immediately if their condition worsens with symptoms such as shortness of breath, wheezing, blue lips, chest pain, confusion, a persistent fever or convulsions. Other effective measures to reduce the spread of the disease include maintaining household hygiene, frequently cleaning and disinfecting frequently touched surfaces, practising good hand hygiene and ensuring proper indoor air circulation.
-
-
----
-### ASML warns new US curbs may make chip situation worse
-
-*2026-12-22 17:20*
-
-added by RTHK
-
-ASML warns new US curbs may make chip situation worse
-
-2026-12-22 HKT 17:20
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882472_1_20261222164522.jpg&q=75"></div>
-
-ASML says it is concerned the act may affect companies and industries across the United States, Europe and other economies. File photo: Reuters
-
-Dutch chip giant ASML warned on Tuesday that US legislation to tighten export controls on chips crucial to AI could exacerbate global semiconductor shortages. US lawmakers on Monday passed a major bill, which could still be vetoed by US President Donald Trump, saying it was crucial for Washington to maintain its lead in the tech race. But the measures have alarmed US allies. ASML, the EU's biggest company by market value, is a vital cog in chip production worldwide and the Netherlands had been on the front line of the fight over the bill, called the Match Act. The legislation aims to pressure US allies, particularly in Europe, to strengthen export checks on their semiconductor manufacturing equipment or face US restrictions. On Tuesday ASML said it was "reviewing the legislation and assessing its potential implications for our customers". It said it was "concerned that the act could further disrupt global semiconductor supply chains, exacerbating existing shortages and affecting companies and industries across the United States, Europe and other economies". "The implementation process of this act is complex on many fronts and includes governmental negotiations," it said. "The Congressional vote does not in itself introduce immediate changes to ASML's operations" and the company was still planning to increase its capacity in 2027, it said. China on Tuesday accused the US of undermining international rules with the act and vowed "countermeasures". (AFP)
-
-Edited by Altis Wong
-
-
----
-### Looming US tech curbs weigh on HK, regional markets
-
-*2026-12-22 17:12*
-
-added by RTHK
-
-Looming US tech curbs weigh on HK, regional markets
-
-2026-12-22 HKT 17:12
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882467_1_20261222160137.jpg&q=75"></div>
-
-The Shanghai Composite Index fell 21 points, or 0.59 percent, to close at 3,603 on Tuesday. File photo: RTHK
-
-Chinese mainland stocks fell on Tuesday after the US House advanced legislation to tighten restrictions on Chinese tech companies' access to AI chips. In Hong Kong, the benchmark Hang Seng Index ended trading for the day by edging up 15 points, or 0.1 percent, to 22,230 turnover of HK$169.87 billion. The tech index dropped 97 points, or 2.7 percent, to 3,545 while the China Enterprises Index fell 22 points, or 0.3 percent, to 7,581. On the mainland, the Shanghai Composite Index fell 21 points, or 0.59 percent, to close at 3,603 on turnover of 644.18 billion yuan. The Shenzhen Component Index lost 211 points, or 1.95 percent, to end at 10,621 on turnover of 789.82 billion yuan while the ChiNext Index fell 80 points, or 3.4 percent, to 2,284 on turnover of 363.55 billion yuan. Shanghai's tech-focused Star50 index dropped around 3.5 percent. Leading the losses were 5G communication companies, with a sub-index tracking the sector tumbling 6.1 percent. AI and semiconductor shares also posted sizeable losses, with their respective sub-indexes plunging about four percent each. Meanwhile, China's securities regulator vowed to increase efforts to mitigate risks posed by AI to fairness and system security in capital markets, the China Securities Journal reported on Tuesday. Intel has won major purchase commitments for its new AI chips in China, sources told Reuters, seizing an opening in the world's second-largest economy created by rival Nvidia's deepening troubles. In Tokyo, the Nikkei ended 425 points, or 0.69 percent, lower at 61,013, reversing early gains amid more than three percent losses for chip-testing equipment makers Advantest and Tokyo Electron as well as a negative turn for SoftBank Group as OpenAI's potential IPO valuation fuel concerns. The broader Topix rose 11 points, or 0.3 percent, to 3,921. In Seoul, the Kospi fell 116 points, or 2.21 percent, to 5,173 as US chip-export curbs were telling in falls of 3.61 percent for Samsung Electronics and 5.21 percent for SK hynix. (Agencies)

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cofacts.tw/</id>
   <title>Cofacts 真的假的</title>
-  <updated>2026-12-23T23:42:48.799000+00:00</updated>
+  <updated>2026-12-23T23:51:09.528000+00:00</updated>
   <author>
     <name>Cofacts 真的假的</name>
   </author>
@@ -10,6 +10,19 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcofacts.tw.ico</icon>
   <subtitle>Cofacts 真的假的 自動轉載 ─ 授權：CC BY-SA 4.0（依 g0v／Cofacts 社群慣例；官方授權頁未經直接確認）</subtitle>
+  <entry>
+    <id>https://cofacts.tw/article/1bruxepo1kp3h</id>
+    <title>https://youtube.com/shorts/RJgZAJH89l8?si=37-RbuePt-IiXHlh</title>
+    <updated>2026-12-23T23:51:09.528000+00:00</updated>
+    <author>
+      <name>Cofacts 真的假的（社群查核資料）</name>
+    </author>
+    <content type="html"><![CDATA[<p>https://youtube.com/shorts/RJgZAJH89l8?si=37-RbuePt-IiXHlh
+</p>]]></content>
+    <link href="https://cofacts.tw/article/1bruxepo1kp3h"/>
+    <summary>https://youtube.com/shorts/RJgZAJH89l8?si=37-RbuePt-IiXHlh</summary>
+    <published>2026-12-23T23:51:09.528000+00:00</published>
+  </entry>
   <entry>
     <id>https://cofacts.tw/article/vDpJpaIBEY7yIwhpNwXp</id>
     <title>美國這麼急著搬走晶片背後到底在打什麼算盤？</title>
@@ -2754,69 +2767,5 @@
     <link href="https://cofacts.tw/article/zzkSnqIBEY7yIwhp7ffr"/>
     <summary>22:03</summary>
     <published>2026-12-22T14:06:10.406000+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cofacts.tw/article/yDkOnqIBEY7yIwhpYfdI</id>
-    <title>9:57</title>
-    <updated>2026-12-22T14:01:12.259000+00:00</updated>
-    <author>
-      <name>Cofacts 真的假的（社群查核資料）</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>natalia.besic13@icloud...》
-</p>
-<p>【Apple 通知中心】守護您
-</p>
-<p>的帳號安全,是我們的首
-</p>
-<p>要任務。
-</p>
-<p>我們發現您的Apple ID出
-</p>
-<p>現了一筆不尋常的交易紀
-</p>
-<p>錄。由於該筆訂單的品項
-</p>
-<p>與數量與您平時的消費習
-</p>
-<p>慣有明顯差異,為了保障
-</p>
-<p>您的資金安全,系統已自
-</p>
-<p>動啟動安全監控機制。
-</p>
-<p>這筆紀錄發生在
-</p>
-<p>2026/12/22,內容為
-</p>
-<p>35張 Apple Gift Card
-</p>
-<p>NT$3,000,總計金額
-</p>
-<p>NT$105,000。目前該訂
-</p>
-<p>單狀態為「等待付款」
-</p>
-<p>扣款已失敗,款項尚未
-</p>
-<p>支付。
-</p>
-<p>,
-</p>
-<p>系統標記此次交易的原因
-</p>
-<p>在於:您的消費模式與一
-</p>
-<p>貫紀錄有明顯落差,且
-</p>
-<p>+了訊息。SMS
-</p>
-<p>凍結,
-</p>
-<p>92
-</p>]]></content>
-    <link href="https://cofacts.tw/article/yDkOnqIBEY7yIwhpYfdI"/>
-    <summary>9:57</summary>
-    <published>2026-12-22T14:01:12.259000+00:00</published>
   </entry>
 </feed>

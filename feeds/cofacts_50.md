@@ -1,3 +1,11 @@
+### https://youtube.com/shorts/RJgZAJH89l8?si=37-RbuePt-IiXHlh
+
+*2026-12-23 23:51｜Cofacts 真的假的（社群查核資料）*
+
+https://youtube.com/shorts/RJgZAJH89l8?si=37-RbuePt-IiXHlh
+
+
+---
 ### 美國這麼急著搬走晶片背後到底在打什麼算盤？
 
 *2026-12-23 23:42｜Cofacts 真的假的（社群查核資料）*
@@ -1337,11 +1345,3 @@ NT$3,000 (35張)
 把塑膠水瓶換回玻璃或不鏽鋼吧。停止花錢買便利，卻把自己的器官變成塑膠垃圾場。
 
 \#微塑膠 #奈米塑膠 #瓶裝水真相 #玻璃與塑膠 #日常毒素 #大腦微塑膠 #血液污染 #拉曼光譜 #塑膠騙局 #石化工業 #食安真相 #健康警訊 #環境污染
-
-
----
-### https://www.facebook.com/share/r/1AQr4uMasg/
-
-*2026-12-23 06:53｜Cofacts 真的假的（社群查核資料）*
-
-https://www.facebook.com/share/r/1AQr4uMasg/

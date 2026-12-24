@@ -1,3 +1,33 @@
+### 网络安全威胁升级 马国砂拉越暂停政府服务电子付款
+
+*2026-12-24 07:36｜8world*
+
+摘要：砂拉越政府因国家网络安全威胁升至警戒级别，今天（24日）起暂停政府服务电子付款设施。
+
+受影响付款方式包括信用卡、借记卡、网上银行转账和电子钱包；不涉及电子付款的政府服务照常。
+
+州政府称措施为加强网上付款系统安全；民众可在指定柜台以现金或支票付款。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_075134.png%3Fitok%3DNVc-76qm&q=75"></div>
+
+砂拉越政府暂停政府服务的电子付款设施。（图：Sarawak Tribune）
+
+马来西亚砂拉越政府鉴于国家网络安全威胁从中等上调到警戒级别，宣布从今天起（24日）暂停政府服务的电子付款设施。
+
+马国媒体报道，受有关措施影响包括砂拉越政府服务平台和其他政府机构的付款系统，涉及信用卡、借记卡、网上银行转账和电子钱包等付款方式。不涉及电子付款的政府服务将照常运作。
+
+砂拉越公共服务数字化单位（Public Service Digitalisation Unit）发声明说，这项预防措施是为了让州政府有序地提升和加强网上付款系统的安全性，确保用户资料和交易受到保护。
+
+民众仍可视付款项目和地点，在指定服务中心或政府机构柜台，以现金或支票付款。
+
+標籤：网络攻击、cyberattack、cybersecurity、砂拉越、Sarawak
+
+
+---
 ### 中国山西化工厂爆炸起火 至少两人死亡
 
 *2026-12-24 07:26｜8world*
@@ -346,36 +376,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 
 ---
-### 马国柔佛有望实现今年吸引1200万名过夜游客的目标
-
-*2026-12-23 22:34｜8world*
-
-马来西亚柔佛州有望实现今年吸引1200万名过夜游客的目标。柔佛州已经将旅游年活动延长到明年，州政府也致力于丰富旅游项目，并拨出大约500万令吉，约相等156万新元，改善州内自然公园和其他景点的设施。柔佛州甘榜双溪马来由的村民一个多世纪以来，都靠这片水域捕鱼为生。这个距离新山市中心只有半小时车程的渔村，有柔佛州“迷你亚马逊”之称，居民将近1000人。一些村民如今除了捕鱼，也载游客乘船在红树林之间穿梭，每小时每人收费介于8到14美元，通过副业增加收入。居民对村子未来的发展抱有期待。这个村民说，他希望生态旅游能世代延续，让子孙后代过上更好的生活。他也希望更多村民能参与家乡的发展并从中受惠。州政府和地方政府过去两年也拨出超过400万美元，改善村里的设施。渔村今年首十个月迎来大约3万2000名游客，是去年全年的三倍多。受访村民说，“能让孩子们暂时放下电子产品很不错。我觉得我们今天学到了很多东西，也是一家人增进感情的好机会” “很刺激也很有趣，因为我们看到各种蛇,包括眼镜蛇，而且距离非常近”。生态旅游将继续是柔佛州力争吸引更多游客的一大焦点，但要如何兼顾旅游发展，生态保育和村民的利益，将是这些村落面对的挑战。
-
-摘要：柔佛州有望实现今年吸引1200万名过夜游客的目标，并把旅游年活动延长到明年。
-
-州政府拨出约500万令吉改善自然公园等景点设施，生态旅游将继续是吸引游客的重点。
-
-甘榜双溪马来由渔村今年首10个月迎来约3万2000名游客，是去年全年的3倍多；当地也面对兼顾旅游、保育和村民利益的挑战。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-马来西亚柔佛州有望实现今年吸引1200万名过夜游客的目标。
-
-柔佛州已经将旅游年活动延长到明年，州政府也致力于丰富旅游项目，并拨出大约500万令吉，约相等156万新元，改善州内自然公园和其他景点的设施。
-
-柔佛州甘榜双溪马来由的村民一个多世纪以来，都靠这片水域捕鱼为生。这个距离新山市中心只有半小时车程的渔村，有柔佛州“迷你亚马逊”之称，居民将近1000人。一些村民如今除了捕鱼，也载游客乘船在红树林之间穿梭，每小时每人收费介于8到14美元，通过副业增加收入。居民对村子未来的发展抱有期待。
-
-这个村民说，他希望生态旅游能世代延续，让子孙后代过上更好的生活。他也希望更多村民能参与家乡的发展并从中受惠。州政府和地方政府过去两年也拨出超过400万美元，改善村里的设施。渔村今年首十个月迎来大约3万2000名游客，是去年全年的三倍多。 受访村民说，“能让孩子们暂时放下电子产品很不错。我觉得我们今天学到了很多东西，也是一家人增进感情的好机会” “很刺激也很有趣，因为我们看到各种蛇,包括眼镜蛇，而且距离非常近”。
-
-生态旅游将继续是柔佛州力争吸引更多游客的一大焦点，但要如何兼顾旅游发展，生态保育和村民的利益，将是这些村落面对的挑战。
-
-標籤：马来西亚、柔佛州、Malaysia、Johor
-
-
----
 ### 巴士在中央快速公路接连撞上多辆车 警方已截停巴士
 
 *2026-12-23 21:40｜8world*
@@ -652,6 +652,36 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 
 ---
+### 马国柔佛有望实现今年吸引1200万名过夜游客的目标
+
+*2026-12-23 22:34｜8world*
+
+马来西亚柔佛州有望实现今年吸引1200万名过夜游客的目标。柔佛州已经将旅游年活动延长到明年，州政府也致力于丰富旅游项目，并拨出大约500万令吉，约相等156万新元，改善州内自然公园和其他景点的设施。柔佛州甘榜双溪马来由的村民一个多世纪以来，都靠这片水域捕鱼为生。这个距离新山市中心只有半小时车程的渔村，有柔佛州“迷你亚马逊”之称，居民将近1000人。一些村民如今除了捕鱼，也载游客乘船在红树林之间穿梭，每小时每人收费介于8到14美元，通过副业增加收入。居民对村子未来的发展抱有期待。这个村民说，他希望生态旅游能世代延续，让子孙后代过上更好的生活。他也希望更多村民能参与家乡的发展并从中受惠。州政府和地方政府过去两年也拨出超过400万美元，改善村里的设施。渔村今年首十个月迎来大约3万2000名游客，是去年全年的三倍多。受访村民说，“能让孩子们暂时放下电子产品很不错。我觉得我们今天学到了很多东西，也是一家人增进感情的好机会” “很刺激也很有趣，因为我们看到各种蛇,包括眼镜蛇，而且距离非常近”。生态旅游将继续是柔佛州力争吸引更多游客的一大焦点，但要如何兼顾旅游发展，生态保育和村民的利益，将是这些村落面对的挑战。
+
+摘要：柔佛州有望实现今年吸引1200万名过夜游客的目标，并把旅游年活动延长到明年。
+
+州政府拨出约500万令吉改善自然公园等景点设施，生态旅游将继续是吸引游客的重点。
+
+甘榜双溪马来由渔村今年首10个月迎来约3万2000名游客，是去年全年的3倍多；当地也面对兼顾旅游、保育和村民利益的挑战。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+马来西亚柔佛州有望实现今年吸引1200万名过夜游客的目标。
+
+柔佛州已经将旅游年活动延长到明年，州政府也致力于丰富旅游项目，并拨出大约500万令吉，约相等156万新元，改善州内自然公园和其他景点的设施。
+
+柔佛州甘榜双溪马来由的村民一个多世纪以来，都靠这片水域捕鱼为生。这个距离新山市中心只有半小时车程的渔村，有柔佛州“迷你亚马逊”之称，居民将近1000人。一些村民如今除了捕鱼，也载游客乘船在红树林之间穿梭，每小时每人收费介于8到14美元，通过副业增加收入。居民对村子未来的发展抱有期待。
+
+这个村民说，他希望生态旅游能世代延续，让子孙后代过上更好的生活。他也希望更多村民能参与家乡的发展并从中受惠。州政府和地方政府过去两年也拨出超过400万美元，改善村里的设施。渔村今年首十个月迎来大约3万2000名游客，是去年全年的三倍多。 受访村民说，“能让孩子们暂时放下电子产品很不错。我觉得我们今天学到了很多东西，也是一家人增进感情的好机会” “很刺激也很有趣，因为我们看到各种蛇,包括眼镜蛇，而且距离非常近”。
+
+生态旅游将继续是柔佛州力争吸引更多游客的一大焦点，但要如何兼顾旅游发展，生态保育和村民的利益，将是这些村落面对的挑战。
+
+標籤：马来西亚、柔佛州、Malaysia、Johor
+
+
+---
 ### 巫统总秘书：国阵所有内阁成员已提辞呈
 
 *2026-12-23 22:19｜8world*
@@ -882,8 +912,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 
 马国国防部今天（23日）为他举办欢送仪式。他在仪式结束后召开新闻发布会，说明获邀出任副首相，以及党决定退出团结政府的缘由。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F2312umno.jpg%3Fitok%3Ddo5AyaNn&q=75"></div><p align="center"><em>巫统总秘书：国阵所有内阁成员已提辞呈</em></p>
-
 卡立诺丁：安华曾多次致电 建议委任他为副首相
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2Fscreenshot_2026-12-21_172820.png%3Fitok%3DexJISGCG&q=75"></div>
@@ -1015,34 +1043,6 @@ Lazada发言人回复《8视界新闻网》询问时表示，平台已知悉这�
 国家元首已御准阿末扎希辞职，并委任卡立诺丁接任
 
 標籤：马来西亚、Malaysia、卡立诺丁、Khaled Nordin、马国国阵退出团结政府
-
-
----
-### 菲律宾国会通过提名 索托将接替莎拉出任副总统
-
-*2026-12-23 14:28｜8world*
-
-摘要：菲律宾国会通过总统小马可斯提名，支持资深参议员维森特·索托出任副总统。
-
-索托将接替遭弹劾罢免的莎拉·杜特尔特，完成剩余任期至2028年6月。
-
-莎拉因涉嫌拥有来源不明财富被裁定罪成，遭罢免并被终身禁止担任公职。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-菲律宾国会表决通过总统小马可斯的提名，支持资深参议员维森特·索托（Vicente Sotto）出任副总统，接替遭弹劾罢免的莎拉·杜特尔特。
-
-《路透社》报道，索托将完成莎拉剩余的任期，直到2028年6月。
-
-78岁的索托曾是喜剧演员和电视节目主持人。他在1988年踏入政坛，曾在2022年竞选副总统，但败给莎拉。
-
-后，也将提前四年卸下参议员职务。他目前还未表明是否会参加2028年的选举。
-
-，原本被视为2028年总统选举的热门人选。不过，她因涉嫌拥有来源不明的财富，被弹劾法庭裁定罪成，遭罢免副总统职务，并被终身禁止担任公职。
-
-標籤：菲律宾、Philippines、Vicente Sotto
 
 
 ---
@@ -2280,6 +2280,8 @@ English Premier League
 
 ---
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_warabimochi-kamakura.jpg%3Fitok%3DyNet1P8D&q=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
 主打年轻听众的YES 933迎来全新阵容，原本由钟坤华、张颖双和陈启佳主持的傍晚下班时段《双节坤佳》，将从2027年1月4日起迎来新组合，由陈廷丰与师父钟坤华搭档主持全新时段《丰华秀》，为听众送上最新音乐潮流、艺人动态及轻松有趣的对谈。
@@ -2356,6 +2358,8 @@ English Premier League
 
 ---
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_warabimochi-kamakura.jpg%3Fitok%3DyNet1P8D&q=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
+
 （综合讯）本地知名电影人云晖翔涉嫌开车闯红灯，撞伤一名79岁老伯，今天（23日）被控上庭。
 
 现年68岁的云晖翔在国家法院面对一项危险驾驶导致他人受伤的控状。
@@ -2401,6 +2405,10 @@ English Premier League
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_warabimochi-kamakura.jpg%3Fitok%3DhCqlrfIV&q=75"></div>
 
 （图：Warabimochi Kamakura）
 
@@ -2455,6 +2463,8 @@ BTS此趟狮城行除了开唱，也走访多处热门地点，行程横跨餐�
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_warabimochi-kamakura.jpg%3Fitok%3DyNet1P8D&q=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
@@ -2515,6 +2525,8 @@ TWG Tea同步推荐1.2ℓ宜兴紫砂茶壶，售价$188，并推出传统杏仁
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
@@ -2581,6 +2593,8 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
 
@@ -2928,6 +2942,8 @@ orchardgateway今年推出“Buttery Christmas with Butterbear”圣诞主题活
 
 ---
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_warabimochi-kamakura.jpg%3Fitok%3DyNet1P8D&q=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_fashion_advantages-of-having-curly-hair_01.jpg%3Fitok%3DEzKvuJf7&q=75"></div>
@@ -2990,6 +3006,8 @@ orchardgateway今年推出“Buttery Christmas with Butterbear”圣诞主题活
 
 ---
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_warabimochi-kamakura.jpg%3Fitok%3DyNet1P8D&q=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ent_bh-ent.jpg%3Fitok%3Dx0IAM58U&q=75"></div><p align="center"><em>（图：艺人社媒）</em></p>
 
 （综合讯）追韩剧的你，有没有发现一些韩星特别有缘，频频搭档演出不同作品？原来，他们可能是同一家经纪公司的艺人！
@@ -3051,6 +3069,8 @@ orchardgateway今年推出“Buttery Christmas with Butterbear”圣诞主题活
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_warabimochi-kamakura.jpg%3Fitok%3DyNet1P8D&q=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -3122,6 +3142,8 @@ Rupert Grint将于2027年2月加盟纽约百老汇版演出17周，Tom Felton则
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ent_daniel-radcliffe.png%3Fitok%3DdrfUooIV&q=75"></div>
 
 （综合讯）在“ Harry Potter” 电影系列饰演主角的英国男星Daniel Radcliffe，近日明确表示自己“不想再演Harry”，目前无意重返魔法世界。
@@ -3192,6 +3214,8 @@ HBO全新“Harry Potter”剧集将改编自系列首部小说“Harry Potter a
 
 ---
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_warabimochi-kamakura.jpg%3Fitok%3DyNet1P8D&q=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_lifetips_quiz-last-minute-change-of-plans-would-you-inform-the-restaurant_01_0.jpg%3Fitok%3DzdjYKBU3&q=75"></div><p align="center"><em>（图：Pexels）</em></p>
@@ -3249,6 +3273,8 @@ A. 主动通知餐厅取消，避免店家白白留位。 B. 不通知，反正�
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_warabimochi-kamakura.jpg%3Fitok%3DyNet1P8D&q=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sy.jpg%3Fitok%3D-6vOxwr7&q=75"></div>
 
@@ -3308,6 +3334,8 @@ Cloudfields位于Tan Boon Liat Building，营业时间为10am - 10pm；农历新
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_cloudfields-champion-bolo-bun-cny-2027-1.png%3Fitok%3DiDYzVibe&q=75"></div><p align="center"><em>（图：商家提供）</em></p>
@@ -3365,6 +3393,8 @@ Cloudfields在2025年11月开幕，主打把熟悉的comfort food玩出新方向
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
@@ -3458,6 +3488,8 @@ Cloudfields在2025年11月开幕，主打把熟悉的comfort food玩出新方向
 
 曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_warabimochi-kamakura.jpg%3Fitok%3DyNet1P8D&q=75"></div>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ent_mika-nakashima.jpg%3Fitok%3DAbFBWrCV&q=75"></div><p align="center"><em>（图：艺人社媒）</em></p>
 
 （综合讯）日本歌姬中岛美嘉健康亮红灯！她近日证实声带生茧，将暂别歌坛，专心接受治疗，消息一出令歌迷担忧。
@@ -3511,6 +3543,8 @@ Cloudfields在2025年11月开幕，主打把熟悉的comfort food玩出新方向
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_cam.jpg%3Fitok%3Dgf-3M9Ar&q=75"></div>
 
@@ -3589,6 +3623,8 @@ Viu 与金刚媒体携手打造 30 集华语短剧《遗产》（The Inheritance
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -3696,6 +3732,8 @@ Viu 与金刚媒体携手打造 30 集华语短剧《遗产》（The Inheritance
 
 我的哥哥是海王微短剧《我的哥哥是海王》由赵崇喆、萧歆霓、杨言及吕佳颖主演。剧情讲述大学建筑系风云人物何冠霆（赵崇喆饰），人称“桌球王子”，身边暧昧对象无数，却坚持“只约会，不恋爱”，唯独对妹妹何冠馨（萧歆霓饰）疼爱有加。冠馨考入哥哥所在的大学后，因冠霆的情债遭混混围堵，幸得建筑系另一位系草刘康盛（杨言饰）出手相救，两人逐渐萌生情愫。然而，冠霆发现康盛的前女友竟是与自己暧昧中的郑依依（吕佳颖饰），怀疑康盛接近妹妹是为了报复自己。冠馨不顾哥哥反对，坚持追求爱情；康盛却在报复过程中动了真情，而依依既想得到冠霆的承诺，又不甘心康盛移情别恋，4人因此陷入错综复杂的情感纠葛。现已在Mediacorp Microdrama TikTok上线；12月24日，星期四，mewatch及Mediacorp Drama YouTube上线。
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F18%2F20261217_ent_tvhighlights_01.jpg%3Fitok%3DOuSVLA6_&q=75"></div>
 
 微短剧《我的哥哥是海王》由赵崇喆、萧歆霓、杨言及吕佳颖主演。剧情讲述大学建筑系风云人物何冠霆（赵崇喆饰），人称“桌球王子”，身边暧昧对象无数，却坚持“只约会，不恋爱”，唯独对妹妹何冠馨（萧歆霓饰）疼爱有加。
@@ -3768,6 +3806,8 @@ HBO原创影集“Harry Potter and the Philosopher's Stone”将于圣诞节全�
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ent_leah-dou.png%3Fitok%3DbcDJZ442&q=75"></div>
 
 （综合讯）天后 王菲 时隔23年再发唱片， 近期推出全新EP《是名王菲》 ，为华语乐坛送上岁末惊喜。巧的是，爱女 窦靖童 也有音乐新作，母女俩先后献声，让歌迷大饱耳福！
@@ -3826,6 +3866,8 @@ SEVENTEEN成员文俊辉在节目中把6张投票卡全投给《吞吞吐吐爱�
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ent_seventeen-jun-backs-a-spore-msia-track-on-variety-1.jpg%3Fitok%3DDTLewEnF&q=75"></div>
 
 （综合讯）一首由新马音乐人共同创作的原创歌曲《吞吞吐吐爱》，日前入选中国实境秀节目《音乐缘计划》第3季，并在节目中获得韩国人气男团SEVENTEEN成员文俊辉的青睐。加盟嘉宾文俊辉随后更将手中的6张投票卡全数投给这首歌，并在节目中以独具个人风格的舞台演绎，赋予作品全新的生命。新马原创音乐登上中国综艺，还拿到韩团成员的满票，这一步走得不容易。
@@ -3873,6 +3915,8 @@ A post shared by 江苏卫视官方频道 (@jstv_official)
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 
@@ -3964,6 +4008,8 @@ A post shared by 江苏卫视官方频道 (@jstv_official)
 
 材料：猪排骨/500g盐/适量面粉A（All-purpose Flour）/适量南乳块/2块南乳汁/3汤匙蒜末/15g姜汁/30g* 蚝油/1茶匙五香粉/半茶匙白胡椒粉/半茶匙蛋白/2个面粉B/15g玉米淀粉/15g做法：1. 猪排骨洗净后充分沥干水分，加入少许盐抓匀，腌制10分钟。2. 撒入适量面粉A，轻轻抓拌，让排骨表面均匀裹上一层薄粉。3. 将南乳块压成泥，加入南乳汁、蒜末、姜汁、蚝油、五香粉及白胡椒粉。4. 加入蛋白、面粉B和玉米淀粉，充分搅拌，形成浓稠均匀的腌料。5. 将排骨放入南乳腌料中，充分抓拌，让每一块排骨均匀裹上腌料，腌制30分钟。建议放入冰箱冷藏2小时，或隔夜腌制更入味。6. 锅中倒入适量食用油，加热至170°C。放入排骨，以中小火分批油炸约8分钟。炸至外皮呈金黄色、内部熟透后即可捞起，放在网架上沥油，静置3分钟。7. 将油温提高至180°C，再次放入排骨复炸3分钟。炸至外皮颜色更金黄、酥脆，即可捞起沥油。8. 趁热装盘，可撒上少许白芝麻和葱花点缀，即可享用。
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_warabimochi-kamakura.jpg%3Fitok%3DyNet1P8D&q=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_food_chinese-fermented-red-bean-curd-fried-pork-ribs-recipe.jpeg%3Fitok%3DZqwGFJ3M&q=75"></div>
 
 （食谱、图：Mr. Peter Cooking Show FB）
@@ -4013,6 +4059,8 @@ A post shared by 江苏卫视官方频道 (@jstv_official)
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -4078,6 +4126,8 @@ A post shared by 江苏卫视官方频道 (@jstv_official)
 
 ---
 
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F21%2F20261221_ls_marks-and-spencer_01.jpg%3Fitok%3DJeMLziuq&q=75"></div>
 
 （综合讯）英国零售品牌Marks & Spencer（M&S）位于莱佛士城购物中心（Raffles City）的分店将于12月31日结束营业，为长达40年的经营历程画下句点。
@@ -4126,11 +4176,13 @@ RTS每天6am至12am运行，单程约5分钟，无需提前订票或划位，可
 
 ---
 
-不舍《双节坤佳》拆伙，钟坤华期待师徒联手再创高峰！
+携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=800&ssl=1&quality=75"></div>
 
 涉嫌闯红灯撞伤老伯，本地知名电影人云晖翔被控危险驾驶！
 
-曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！
+不舍《双节坤佳》拆伙，钟坤华期待师徒联手再创高峰！
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
 
@@ -4179,6 +4231,8 @@ RTS每天从6am运行至12am，往返武吉查卡站和兀兰北站，车程约5
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jt.jpg%3Fitok%3Dl5UKt6rn&q=75"></div>
 
@@ -4466,6 +4520,8 @@ Madison’s推出四道式跨年晚宴，菜色包括炙烤山羊奶酪、法式
 
 ---
 
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_warabimochi-kamakura.jpg%3Fitok%3DyNet1P8D&q=75"></div><p align="center"><em>曾红极一时掀排队热潮，Warabimochi Kamakura全岛4家分店熄灯！</em></p>
+
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_sutera01.jpg%3Fitok%3DFJ_-0h1j&q=75"></div><p align="center"><em>Icy Pixies玩雪乐园门票从RM29.90（约S$9.30）起（图：李宛纹）</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F20%2F20261220_ls_sutera04.jpg%3Fitok%3DYLDG3v91&q=75"></div><p align="center"><em>体验雪地活动，小朋友最喜欢铲雪（图：李宛纹）</em></p>
@@ -4545,6 +4601,8 @@ Madison’s推出四道式跨年晚宴，菜色包括炙烤山羊奶酪、法式
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ent_kunhua_02.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>携手师父钟坤华入主傍晚班，陈廷丰有一大顾虑</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_jh.jpg%3Fitok%3D6QlNBE6v&q=75"></div>
 

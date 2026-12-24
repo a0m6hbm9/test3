@@ -396,6 +396,30 @@
 
 
 ---
+### 山西运城化工厂发生爆炸致两死 周围多个建筑窗户震碎
+
+*2026-12-24 07:57｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.zaobao.com.sg%2F_web2%2Fassets%2Fsocial-share.png&q=75"></div>
+
+中国山西运城一座化工厂星期三（12月23日）晚间发生爆炸，周围多个建筑窗户被震碎，造成至少两人死亡。
+
+据新华社报道，爆炸事故发生在晚上10时10分左右，地点为运城市新绛县经济技术开发区的德鑫化工有限公司，现场伴随较大火势与浓烟。
+
+红星新闻引述天眼查公开信息报道，这家公司成立于2010年，是一家以从事化学原料和化学制品制造业为主的企业。
+
+红星新闻也报道，山西省应急管理厅曾在2019年发布推文称，五一期间，省应急管理厅对运城市新绛县德鑫化工有限公司等两家企业进行了危化安全“体检”，发现一般隐患38条，重大隐患一条，下达执法文书一份，责令停产停建一家。报道未提及是哪一家企业被责令停产停建。
+
+中共运城市市委常委、常务副市长刁海鹏今年6月9日至10日先后深入包含德鑫化工在内的重点企业和场所，实地察看安全生产监测系统运行、安全防护措施落实、露天采场边坡管控、人员值班值守、排洪系统巡检等情况，要求企业负责人严格落实重点环节风险防控，严防各类安全事故发生。
+
+此外，新绛县委副书记、县长蒋锋今年5月26日调研督导危化企业安全生产工作，也曾去到德鑫化工有限公司，与企业负责人深入交流，并走进生产园区、中控室等关键部位，详细了解企业重大危险源管控、生产工艺流程风险点位管理、安全设施配置、隐患排查治理、应急处置能力建设及智能化管控平台运行等情况，对相关工作提出具体意见建议。
+
+在这之后，新绛县公安局党委委员李杰今年5月31日也深入包联企业新绛县德鑫化工有限公司开展实地调研。调研中，企业反馈一线员工普遍存在禁毒意识薄弱、危化品安全操作知识不足的问题，缺乏系统专业培训，存在潜在风险。
+
+標籤：山西、爆炸
+
+
+---
 ### 沈泽玮：从特朗普涉台表态到学者论战
 
 *2026-12-24 05:00｜沈泽玮*
@@ -454,9 +478,9 @@
 
 台湾华人民主书院协会常务理事曾建元认为，黎智英是政治犯，而中国大陆本来就有保外就医制度，且曾被政治性运用，没有理由香港不能实施类似安排。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9bd9a2684e68270b400d7554d0bfbb5a1cdb336b0aec6ca2ec0a6bf36d9a7bd7&q=75"></div><p align="center"><em>【视频】港媒：黎智英入院 医院附近有警车</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9bd9a2684e68270b400d7554d0bfbb5a1cdb336b0aec6ca2ec0a6bf36d9a7bd7?w=1200&ssl=1&quality=75"></div><p align="center"><em>【视频】港媒：黎智英入院 医院附近有警车</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F324dd5453884be6f0583c9f07cf88d6898758b8716ad279efe3ea52526ffb274&q=75"></div><p align="center"><em>特朗普称与习近平在峰会期间讨论了黎智英案</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/324dd5453884be6f0583c9f07cf88d6898758b8716ad279efe3ea52526ffb274?w=1200&ssl=1&quality=75"></div><p align="center"><em>特朗普称与习近平在峰会期间讨论了黎智英案</em></p>
 
 中国外交部发言人郭嘉昆星期三在例行记者会上没有正面证实黎智英住院，只说港府一直严格按法律规定确保在囚人员羁押环境安全、人道、合适、健康，并提供适当及时的医疗支持。他强调港府平等对待所有在囚人员，反对外部势力的干预与炒作。
 
@@ -482,7 +506,7 @@
 
 *2026-12-23 18:22｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/36dc75434b90e64077e55304be1325bdc5ff1990fab56b6b045345fd911640e4?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国官方通报，原中共重庆市委副书记、市长胡衡华被开除党籍和公职（简称“双开”），并指他私自阅看有严重政治问题的书籍，支持纵容亲属利用他的职务影响谋取私利、搞家族式腐败等。 （互联网）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F36dc75434b90e64077e55304be1325bdc5ff1990fab56b6b045345fd911640e4%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国官方通报，原中共重庆市委副书记、市长胡衡华被开除党籍和公职（简称“双开”），并指他私自阅看有严重政治问题的书籍，支持纵容亲属利用他的职务影响谋取私利、搞家族式腐败等。 （互联网）</em></p>
 
 中国官方通报，原中共重庆市委副书记、市长胡衡华被开除党籍和公职（简称“双开”），并指他私自阅看有严重政治问题的书籍，支持纵容亲属利用他的职务影响谋取私利、搞家族式腐败等。
 
@@ -494,9 +518,9 @@
 
 通报称，胡衡华严重违反党的政治纪律、组织纪律、廉洁纪律、工作纪律和生活纪律，构成严重职务违法并涉嫌受贿、滥用职权犯罪，且在党的十八大后不收敛、不收手，性质严重，影响恶劣，应予严肃处理。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/8650e051f8d102ebff52b6d778ebc790fd32df2b76ddb94a23aa5fa9f923e2b5?w=1200&ssl=1&quality=75"></div><p align="center"><em>杨丹旭：胡衡华案背后的女律师与冷钱包</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F8650e051f8d102ebff52b6d778ebc790fd32df2b76ddb94a23aa5fa9f923e2b5&q=75"></div><p align="center"><em>杨丹旭：胡衡华案背后的女律师与冷钱包</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1533e03498f5c7eed26dd7251978460aa79ad03b280b8cca779ca1e9bd2fab7f?w=1200&ssl=1&quality=75"></div><p align="center"><em>重庆政坛再地震 市长胡衡华任上落马</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1533e03498f5c7eed26dd7251978460aa79ad03b280b8cca779ca1e9bd2fab7f&q=75"></div><p align="center"><em>重庆政坛再地震 市长胡衡华任上落马</em></p>
 
 通报指出，依据有关规定，经中央纪委常委会会议研究并报中央政治局会议审议，决定给予胡衡华开除党籍处分；由国家监委给予其开除公职处分；终止他的中共二十大代表资格；收缴违纪违法所得，并将他的涉嫌犯罪问题移送检察机关依法审查起诉，所涉财物一并移送。给予他开除党籍的处分，待召开中央委员会全体会议时予以追认。
 
@@ -514,7 +538,7 @@
 
 *2026-12-23 17:52｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4e04375797b4583da5fef863dd64ff6efa3070f1fda41cca2c944bf581ab8f60?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国商务部数据显示，今年前11个月，消费品“以旧换新”政策带动相关商品销售额超过2.2万亿元（人民币，下同，约4268亿新元），惠及超过2.8亿人次。图为上海市民12月10日在京东MALL上海七宝店选购数码产品。 （中新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4e04375797b4583da5fef863dd64ff6efa3070f1fda41cca2c944bf581ab8f60%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国商务部数据显示，今年前11个月，消费品“以旧换新”政策带动相关商品销售额超过2.2万亿元（人民币，下同，约4268亿新元），惠及超过2.8亿人次。图为上海市民12月10日在京东MALL上海七宝店选购数码产品。 （中新社）</em></p>
 
 中国商务部数据显示，今年前11个月，消费品“以旧换新”政策带动相关商品销售额超过2.2万亿元（人民币，下同，约4268亿新元），惠及超过2.8亿人次，低于去年同期的超过2.5万亿元和3.6亿人次。
 
@@ -524,9 +548,9 @@
 
 同期，中国社会消费品零售总额达46.1万亿元人民币，同比增长1%。其中，除汽车以外的消费品零售额增长2.8%。粮油食品、饮料和服装零售额分别增长5.8%、4.6%和3.5%；通讯器材和化妆品分别增长15.1%和4.6%。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6e8ded0b5d8a1d46e4444745eb551f0143a27488ebec4f4b0f74dcd2c40dc486?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国商务部部署明年工作：推动消费扩容提质并优化消费品政策</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6e8ded0b5d8a1d46e4444745eb551f0143a27488ebec4f4b0f74dcd2c40dc486&q=75"></div><p align="center"><em>中国商务部部署明年工作：推动消费扩容提质并优化消费品政策</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/026a3f86039f486856e1ae3c0c791b31e35601ba341c0d11758233c5a18f423a?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国家电以旧换新超1亿台 比去年少约20%</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F026a3f86039f486856e1ae3c0c791b31e35601ba341c0d11758233c5a18f423a&q=75"></div><p align="center"><em>中国家电以旧换新超1亿台 比去年少约20%</em></p>
 
 標籤：消费、中国
 
@@ -536,7 +560,7 @@
 
 *2026-12-23 17:23｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/42d33d1e7238667bd6997c75ca974b8d265c5c5c43f2ec823a4e9823c98fa623?w=1200&ssl=1&quality=75"></div><p align="center"><em>一件用于航空航天和高科技产业的超高纯钛样品，3月24日在北京中国国家博物馆举办的稀土材料生产展区展出。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F42d33d1e7238667bd6997c75ca974b8d265c5c5c43f2ec823a4e9823c98fa623%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>一件用于航空航天和高科技产业的超高纯钛样品，3月24日在北京中国国家博物馆举办的稀土材料生产展区展出。 （路透社）</em></p>
 
 知情人士称，中国正考虑扩大稀土出口管制范围，包括可能全面禁止稀土出口，以反制美国国会通过收紧对华晶片出口的新法案。
 
@@ -548,7 +572,7 @@
 
 路透社无法确认北京是否已决定实施上述措施，也无法确定这些措施可能针对哪些市场。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/83a4df271a51192163eaf54c82f1ff6ea8ad3eaa487b1286e07daa94c37a8d46?w=1200&ssl=1&quality=75"></div><p align="center"><em>美通过新法收紧对华晶片出口 中国商务部警告必将反制</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F83a4df271a51192163eaf54c82f1ff6ea8ad3eaa487b1286e07daa94c37a8d46&q=75"></div><p align="center"><em>美通过新法收紧对华晶片出口 中国商务部警告必将反制</em></p>
 
 报道指出，这显示北京仍有意利用其在关键矿产领域的优势，对抗华盛顿不断收紧的科技限制。但这也意味着，美国限制中国晶片产业发展的措施，可能反过来冲击美国及其盟友的半导体供应链。
 
@@ -568,7 +592,7 @@
 
 *2026-12-23 16:34｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/02b965840430eebe91777387ca9a7d7acaf5373e793a73aed785679a7fee9ee7?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国北京市税务部门星期三（12月23日）发布公告，提醒中国知名地产商潘石屹的妻子潘张欣（原名张欣）等五人，及时办理离岸信托个人所得税申报事宜。 （张欣微博）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F02b965840430eebe91777387ca9a7d7acaf5373e793a73aed785679a7fee9ee7%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中国北京市税务部门星期三（12月23日）发布公告，提醒中国知名地产商潘石屹的妻子潘张欣（原名张欣）等五人，及时办理离岸信托个人所得税申报事宜。 （张欣微博）</em></p>
 
 （北京/香港综合讯）中国北京市税务部门公告，提醒知名地产商潘石屹的妻子潘张欣（原名张欣）等五人，及时办理离岸信托个人所得税申报事宜。
 
@@ -582,7 +606,7 @@
 
 <div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a36dfa8e6e1ef36b72630765c1a140fb2d4deff992dd6851223e37d46a9b9fe8?w=1200&ssl=1&quality=75"></div><p align="center"><em>下午察：税务机关追旧账，中国富豪补税忙</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d7795bd8c9ee9d01c10498a477753260e5107c106c4158951a5085eaf3b8eb78?w=1200&ssl=1&quality=75"></div><p align="center"><em>新闻人间：潘石屹被删除的反思</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd7795bd8c9ee9d01c10498a477753260e5107c106c4158951a5085eaf3b8eb78&q=75"></div><p align="center"><em>新闻人间：潘石屹被删除的反思</em></p>
 
 公告期为30日，期满即视为合法送达。如经过通知仍拒不申报，税务机关将依法立案调查，并予以处理处罚。
 
@@ -604,7 +628,7 @@
 
 *2026-12-23 16:27｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/194f2ba1f480b5fb1e33a0cce62a9ca06fa14db7fd8b01e5ae0e77445b65cb42?w=1200&ssl=1&quality=75"></div><p align="center"><em>天主教香港教区主教周守仁枢机星期三（12月23日）发表圣诞文告时指出，香港过度强调国家安全，已对民众的心理状态造成负面影响，导致焦虑、不满、挫败和“习得性无助”。 （公教频道YouTube视频截图）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F194f2ba1f480b5fb1e33a0cce62a9ca06fa14db7fd8b01e5ae0e77445b65cb42%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>天主教香港教区主教周守仁枢机星期三（12月23日）发表圣诞文告时指出，香港过度强调国家安全，已对民众的心理状态造成负面影响，导致焦虑、不满、挫败和“习得性无助”。 （公教频道YouTube视频截图）</em></p>
 
 天主教香港教区主教周守仁枢机在圣诞文告中指出，香港过度强调国家安全，已对民众的心理状态造成负面影响，导致焦虑、不满、挫败和“习得性无助”。
 
@@ -616,9 +640,9 @@
 
 周守仁认为，缺乏灵性支持与宗教启迪时，人们的心灵更容易受到外在环境影响，因惨剧或社会秩序逐渐瓦解等令人不安的情况而感到困扰。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a1881158c1b7968b6d35d3bcf7e14630f312c5a4ec50bb7ed7a99d72a8cc6220?w=1200&ssl=1&quality=75"></div><p align="center"><em>延安设港澳爱国教育基地 陈国基称长征精神助港攻坚克难</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa1881158c1b7968b6d35d3bcf7e14630f312c5a4ec50bb7ed7a99d72a8cc6220&q=75"></div><p align="center"><em>延安设港澳爱国教育基地 陈国基称长征精神助港攻坚克难</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0afca4576c1eaec1d16410e337b3852e98deb880d26b58100c9703e0d20aca24?w=1200&ssl=1&quality=75"></div><p align="center"><em>黄之锋勾结外国势力罪追加10年监禁 出狱时或已40岁</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0afca4576c1eaec1d16410e337b3852e98deb880d26b58100c9703e0d20aca24&q=75"></div><p align="center"><em>黄之锋勾结外国势力罪追加10年监禁 出狱时或已40岁</em></p>
 
 他也呼吁社会为年轻人提供一个明确而有希望的未来，而不单单是统计数字又或是空泛的承诺，“否则年轻人怎会相信我们。”
 
@@ -647,30 +671,6 @@
 香港主教周守仁：过度强调国安已对民众心理造成负面影响
 
 標籤：重庆、中国政坛人事
-
-
----
-### 中国与东南亚五国领导人周日在桂林举行会议
-
-*2026-12-23 16:00｜联合早报*
-
-中国与湄公河流域五个东南亚国家的领导人，将于星期天（12月27日）起在中国广西桂林举行澜湄合作领导人会议。
-
-中国外交部发言人郭嘉昆星期三（23日）在例行记者会上宣布，澜沧江-湄公河合作第五次领导人会议将于星期天至下星期二（29日）在桂林举行。
-
-郭嘉昆说，中国总理李强和泰国首相阿努廷将共同主持会议，柬埔寨首相洪马内、老挝总理沙伦赛、缅甸总统敏昂莱，越南总理黎明兴将应邀与会。
-
-郭嘉昆称，在六国领导人战略引领下，澜湄合作启动10年来取得可感可及的普惠成果，为各国现代化建设注入发展动能，为流域民众带来切实福祉。
-
-郭嘉昆也介绍，澜湄合作第五次领导人会议将以“共启金色新十年，共绘合作新图景”为主题，总结成果经验，共商合作大计，加快推进“澜湄合作2.0”建设。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F570bb3f3838cadbf287aff478b3a4410f2e95da0f74e0141060c9e86316d9c40&q=75"></div><p align="center"><em>王毅吁加强中国与湄公河国家执法安全合作</em></p>
-
-他说，中国期待通过此次会议，同湄公河国家巩固互信、凝聚共识、形成合力，深化政治安全、经贸融通等领域合作，推动构建面向和平、繁荣和可持续发展的澜湄国家命运共同体。
-
-据新华社报道，澜沧江-湄公河合作是中国同柬埔寨、老挝、缅甸、泰国、越南共商共建共享的新型区域合作机制，于2016年3月正式启动。
-
-標籤：桂林、湄公河、东南亚
 
 
 ---
@@ -806,7 +806,7 @@
 
 特朗普星期二（22日）被记者问及会否签署法案时说：“再看看吧……我现在正在看，刚刚才收到。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/83a4df271a51192163eaf54c82f1ff6ea8ad3eaa487b1286e07daa94c37a8d46?w=1200&ssl=1&quality=75"></div><p align="center"><em>美通过新法收紧对华晶片出口 中国商务部警告必将反制</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F83a4df271a51192163eaf54c82f1ff6ea8ad3eaa487b1286e07daa94c37a8d46&q=75"></div><p align="center"><em>美通过新法收紧对华晶片出口 中国商务部警告必将反制</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6e0833fb978deb346cf3a4d76f690abd29912cf452339efc3be041b8aa346fb8&q=75"></div><p align="center"><em>美国晶片出口管制冲击扩大 设备供应商及盟友恐首当其冲</em></p>
 

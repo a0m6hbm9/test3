@@ -6,11 +6,11 @@ Ukrainians are hoping the first nationwide truce since the spring will bring som
 
 
 ---
-### Deadly strike on Kyiv damages homes and school ahead of ceasefire
+### Drone restrictions introduced at over 150 UK defence sites
 
-*2026-12-23 14:08*
+*2026-12-24 00:00*
 
-The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.
+The airspace restrictions follow a string of high-profile incidents at military bases in recent months.
 
 
 ---
@@ -54,6 +54,14 @@ The contents of the King's message is being kept under wraps, but the Hawkstone 
 
 
 ---
+### Why Sheikh Hasina's vow to return is dividing Bangladesh
+
+*2026-12-23 23:00*
+
+What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.
+
+
+---
 ### Man jailed after abuse victim signalled stranger
 
 *2026-12-23 16:06*
@@ -67,14 +75,6 @@ Georgiev controlled the woman's life, even telling her how much shampoo to use, 
 *2026-12-23 23:35*
 
 Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.
-
-
----
-### Finland says unmanned object shot down after crossing eastern border with Russia
-
-*2026-12-23 16:54*
-
-Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.
 
 
 ---
@@ -134,6 +134,14 @@ See images from his most famous films and a life that took him from the Oscars t
 
 
 ---
+### Fried chicken, strawberry cake and a date: Christmas, Japanese style
+
+*2026-12-23 23:00*
+
+Japan has its version of Christmas - with lights, cake and, often, a date
+
+
+---
 ### Final supermoon of 2026 to brighten UK skies tonight
 
 *2026-12-23 09:18*
@@ -163,14 +171,6 @@ Psychologists and board game experts share their tips for keeping the peace at C
 *2026-12-23 06:08*
 
 With Republicans losing control of Congress in January, Trump is hoping that a key end of year meeting will secure his construction ambitions.
-
-
----
-### Fried chicken, strawberry cake and a date: Christmas, Japanese style
-
-*2026-12-23 23:00*
-
-Japan has its version of Christmas - with lights, cake and, often, a date
 
 
 ---

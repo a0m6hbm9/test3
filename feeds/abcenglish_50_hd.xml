@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-23T23:39:20+00:00</updated>
+  <updated>2026-12-24T00:00:50+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,21 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-24/christmas-cyber-attack-warning-for-australian-travellers/107534222</id>
+    <title>Australians told to carry cash, avoid public wi-fi in new travel warnings</title>
+    <updated>2026-12-24T00:00:50+00:00</updated>
+    <author>
+      <name>Jeremy Story Carter</name>
+    </author>
+    <content type="html"><![CDATA[<p>As cyber attacks disrupt Australians' Christmas plans, the government issues a host of new travel warnings for the festive season.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-24/christmas-cyber-attack-warning-for-australian-travellers/107534222"/>
+    <summary>As cyber attacks disrupt Australians' Christmas plans, the government issues a host of new travel warnings for the festive season.</summary>
+    <category term="Travel Preparation"/>
+    <category term="Cyber Security"/>
+    <published>2026-12-24T00:00:50+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-24/amazon-pulls-ai-toys-for-children-after-inappropriate-behaviour/107534202</id>
     <title>AI toy for kids divulges chemical weapons recipe</title>
@@ -28,7 +43,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-24/man-dies-palmerston-crash-near-gateway-shopping-centre-rollover/107534224</id>
-    <title>Tiger Brennan Drive shut as police work to identify victim of fatal crash</title>
+    <title>Man killed in Christmas Eve crash on major Darwin road</title>
     <updated>2026-12-23T23:13:54+00:00</updated>
     <author>
       <name>Gemma Ferguson</name>
@@ -369,19 +384,5 @@
     <summary>One resident praises the efforts of CFA crews that helped save his home from a fierce bushfire at Dereel south of Ballarat, which has destroyed at least three homes.</summary>
     <category term="Bushfires"/>
     <published>2026-12-23T19:24:02+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-24/how-long-can-party-food-stay-out-unrefridgerated/107402792</id>
-    <title>The two-hour and four-hour rule on leaving food out at a party</title>
-    <updated>2026-12-23T19:22:39+00:00</updated>
-    <author>
-      <name>Amy Sheehan</name>
-    </author>
-    <content type="html"><![CDATA[<p>If you're planning to host a party or gathering this summer, it's important to understand the guidelines around how long food can safely stay out of the fridge.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-24/how-long-can-party-food-stay-out-unrefridgerated/107402792"/>
-    <summary>If you're planning to host a party or gathering this summer, it's important to understand the guidelines around how long food can safely stay out of the fridge.</summary>
-    <category term="Food Safety"/>
-    <published>2026-12-23T19:22:39+00:00</published>
   </entry>
 </feed>
