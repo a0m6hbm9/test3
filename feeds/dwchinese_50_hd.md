@@ -4,7 +4,7 @@
 
 台灣近日有網紅前往中國旅遊、穿藏服擺拍，引發「文化挪用」等爭議。DW 採訪多名海外藏人以及台灣學者，試圖理解怎樣才算「文化挪用」？藏人怎麼看待自己的文化困境？
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/72113583_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為遊客參加中國官方組織的旅行團走訪西藏自治區，攝於2025年。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F72113583_605.jpg&q=75"></div><p align="center"><em>圖為遊客參加中國官方組織的旅行團走訪西藏自治區，攝於2025年。</em></p>
 
 中國西藏自治區及周邊「藏區」興起「藏服旅拍」行程，數小時包辦服裝、道具、妝髮，卻引發「文化挪用」爭議。圖為遊客參加中國官方組織的旅行團走訪西藏自治區，攝於2025年。 圖片來源： Go Nakamura/REUTERS
 
@@ -22,7 +22,7 @@
 
 然而輿論仍在激辯，文化挪用該如何定義？又從哪裡劃下界線？
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/56082508_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為西藏自治區阿裡地區普蘭縣，一群女子身當地傳統服飾。攝於2020年。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F56082508_605.jpg&q=75"></div><p align="center"><em>圖為西藏自治區阿裡地區普蘭縣，一群女子身當地傳統服飾。攝於2020年。</em></p>
 
 台灣網紅12月發佈藏服體驗照，卻被質疑將藏族傳統文化元素當成擺拍打卡素材，涉及「文化挪用」（cultural appropriation）。然而輿論仍在激辯，文化挪用該如何定義？又從哪裡劃下界線？ 圖為西藏自治區阿裡地區普蘭縣，一群女子身當地傳統服飾。攝於2020年。 圖片來源： Zhan Yan/Xinhua News Agency/picture alliance
 
@@ -40,7 +40,7 @@
 
 台灣國立陽明交通大學人文社會學系教授潘美玲則向DW表示，核心爭議在於前往西藏旅遊、穿著藏服的遊客，是否意識到藏人在中國所處的不對等權力關係。「如果我們沒有意識，很可能就會做出被視為文化挪用的行為。」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/72113736_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為坐在拉薩一間寺廟周邊的藏人，攝於2025年。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F72113736_605.jpg&q=75"></div><p align="center"><em>圖為坐在拉薩一間寺廟周邊的藏人，攝於2025年。</em></p>
 
 學者認為，藏服體驗是否涉及文化挪用，需檢視產業是否存在剝削情況，爭議也關乎遊客是否意識到藏人在中國所處的不對等權力關係。圖為坐在拉薩一間寺廟周邊的藏人，攝於2025年。 圖片來源： Go Nakamura/REUTERS
 
@@ -90,7 +90,7 @@
 
 輿論普遍留意到，西藏吉隆縣一個邊境口岸「國門被沖毀」的影片遭到審查。時事評論作家長平認為，更嚴重的是對人的審查，對逝者和倖存者生命故事的扼殺。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78542270_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年8月28日，在尼泊爾努瓦科特縣特裡蘇裡營地，一名女孩從山洪暴發現場獲救</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78542270_605.jpg&q=75"></div><p align="center"><em>2026年8月28日，在尼泊爾努瓦科特縣特裡蘇裡營地，一名女孩從山洪暴發現場獲救</em></p>
 
 2026年8月28日，在尼泊爾努瓦科特縣特裡蘇裡營地，一名女孩從山洪暴發現場獲救後，被家人緊緊擁入懷中。 圖片來源： Arun Sankar/AFP
 
@@ -104,7 +104,7 @@
 
 據英國《衛報》報導，在尼泊爾，記者爭相盡可能靠近災區，採訪倖存者和救援人員。村民逐分逐秒地講述洪水沖毀家園時所見所感。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/78542533_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>周六發布的最新數據顯示，失聯人數已飆升至接近3000人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F78542533_605.jpg&q=75"></div><p align="center"><em>周六發布的最新數據顯示，失聯人數已飆升至接近3000人</em></p>
 
 周六發布的最新數據顯示，失聯人數已飆升至接近3000人 圖片來源： Navesh Chitrakar/REUTERS
 
@@ -128,7 +128,7 @@
 
 《紐約時報》記者認為，中國訊息管控或阻礙西藏洪水救援工作。其報導指出，審查和嚴格的訊息控制在中國很普遍，但在西藏尤為突出——這裡自20世紀50年代以來一直處於中國控制之下，曾爆發過要求更多自治權的抗議活動。除了經過嚴格安排的政府參觀團外，外國記者不被允許進入西藏。據人權活動人士稱，該地區的藏人可能因與記者交談或在網上發布任何被視為違背政府說法的內容而被拘留或逮捕。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/76989690_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>今年5月，無國界記者（RSF）發布2026年世界新聞自由指數</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F76989690_605.jpg&q=75"></div><p align="center"><em>今年5月，無國界記者（RSF）發布2026年世界新聞自由指數</em></p>
 
 今年5月，無國界記者（RSF）發布2026年世界新聞自由指數，在180個受評的國家與地區中，尼泊爾排名第87位，中國連續第二年排名第178，僅高於厄利垂亞与北韓。 圖片來源： Reporter ohne Grenzen
 
@@ -164,7 +164,7 @@
 
 中國防長董軍提出應推動兩軍關係提質增效，哈立德親王則表示沙方願同中方加強兩軍戰略溝通。但是，雙方並沒有公開提及葉門胡塞武裝是否使用中國精密零件「手搓導彈」之問題。這已經成為了中國與沙烏地雙邊關係中最為敏感的議題。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80214564_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名男子</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80214564_605.jpg&q=75"></div><p align="center"><em>一名男子</em></p>
 
 沙烏地國防大臣哈立德親王 圖片來源： Mandel Ngan/AFP
 
@@ -176,7 +176,7 @@
 
 此前一天，哈立德親王還和中國國家副主席韓正會晤。後者表示，「中方願繼續與沙烏地加強戰略互信，並深化雙方的務實合作。」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79969795_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一些人在審視無人機殘骸</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79969795_605.jpg&q=75"></div><p align="center"><em>一些人在審視無人機殘骸</em></p>
 
 胡塞武裝人員在察看據稱擊落的沙烏地無人機（2026年9月） 圖片來源： Ansarullah Media Centre/AFP
 
@@ -300,7 +300,7 @@ Meta還稱，其智慧型眼鏡的隱私保護措施遠超智慧型手機，並�
 
 23日，美國宣佈跟中國的貿易休戰再一次延長，中國商務部24日也證實此事。此前，美中貿易協議也曾延長2個月；如今再增加半年時間，兩國之間的貿易戰休兵至少會延續到明年7月。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80235321_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為今年12月15日，川習二人在邁阿密參加G20峰會。（資料照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80235321_605.jpg&q=75"></div><p align="center"><em>圖為今年12月15日，川習二人在邁阿密參加G20峰會。（資料照）</em></p>
 
 川普和習近平今年總共會晤四次，兩次在美國，兩次在中國。 圖片來源： Anna Moneymaker/Getty Images/AFP
 
@@ -458,7 +458,7 @@ TikTok發言人在一份電子郵件評論中表示：「這些無稽之談毫�
 
 《華爾街日報》報導稱，美國總統川普认為限制晶片對華出口的法案可能引發貿易戰，他提出僅限制高端晶片出口。路透社引述消息人士稱，中國正在考慮對稀土元素實施更廣泛的新貿易限制，甚至可能全面禁止出口。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80229011_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>川普和習近平在邁阿密G20峰會上</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80229011_605.jpg&q=75"></div><p align="center"><em>川普和習近平在邁阿密G20峰會上</em></p>
 
 川普：」我們要保持強硬，但同時也應尊重中國。「 圖片來源： Julia Demaree Nikhinson/AP Photo/dpa/picture alliance
 
@@ -494,7 +494,7 @@ TikTok發言人在一份電子郵件評論中表示：「這些無稽之談毫�
 
 法新社等媒體機構報導，79歲的香港媒體大亨黎智英從獄中被送往醫院。美國和英國呼籲出於人道主義，立即釋放黎智英。黎智英被判處20年監禁，是國安法下迄今最嚴厲的判罰案例。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/76129718_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為2015年黎智英接受法新社採訪</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F76129718_605.jpg&q=75"></div><p align="center"><em>圖為2015年黎智英接受法新社採訪</em></p>
 
 （資料圖片）媒體報導，黎智英被送往醫院 圖片來源： Philippe Lopez/AFP
 
@@ -540,7 +540,7 @@ TikTok發言人在一份電子郵件評論中表示：「這些無稽之談毫�
 
 中國外長王毅與歐盟外交與安全政策高級代表卡拉斯通話，雙方討論中歐關係、黑海局勢及烏克蘭危機。通話背景下，中歐在貿易、烏克蘭戰爭、人權制裁及等議題上的分歧仍在加劇。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/61306037_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中歐關係</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F61306037_605.jpg&q=75"></div><p align="center"><em>中歐關係</em></p>
 
 此次通話發生之際，中歐關係正面臨多重壓力。 圖片來源： Rainer Unkel/IMAGO
 
@@ -580,7 +580,7 @@ Eunews分析認為，歐盟希望借助北京對莫斯科的外交影響力，�
 
 據美國《紐約時報》報導，美國情報機構評估認為俄羅斯軍事情報機構格魯烏是塞爾維亞首都貝爾格萊德附近巴裡奇炸藥工廠爆炸事件的幕後黑手。但這一懷疑依據何在，目前尚不清楚。塞爾維亞未來新政府將面臨重大考驗。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80208878_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為無人機拍攝的現場畫面，一炸藥廠發生爆炸後起火</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80208878_605.jpg&q=75"></div><p align="center"><em>圖為無人機拍攝的現場畫面，一炸藥廠發生爆炸後起火</em></p>
 
 發生爆炸的普爾瓦伊斯克拉（Prva Iskra）工廠生產軍用和民用炸藥，是歐洲最大的三硝基甲苯（TNT）生產商之一 圖片來源： Marko Djurica/REUTERS
 
@@ -594,7 +594,7 @@ Eunews分析認為，歐盟希望借助北京對莫斯科的外交影響力，�
 
 貝爾格萊德安全政策中心研究主任佩特羅維奇（Predrag Petrovic）對德國之聲表示，莫斯科確實有理由希望這家工廠停止生產。俄羅斯情報部門在塞爾維亞具備相應的後勤能力，也曾在歐洲其他地方開展破壞活動。但這還不足以構成證據。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80207435_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為炸藥廠在發生一系列劇烈爆炸後的現場狀況</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80207435_605.jpg&q=75"></div><p align="center"><em>圖為炸藥廠在發生一系列劇烈爆炸後的現場狀況</em></p>
 
 前總統武契奇在Instagram上形容這起事件是一次「沉重的打擊」，並稱爆炸「非常可疑」。 圖片來源： Ministry of the Interior of Serbia/AFP
 
@@ -644,7 +644,7 @@ Eunews分析認為，歐盟希望借助北京對莫斯科的外交影響力，�
 
 立陶宛總統日前表示，台灣對該國的投資低於預期。台灣予以回應，表示人均來看，台灣對立陶宛的投資排名印太第三。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/59893000_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為2021年11月28日拍攝的駐立陶宛台灣代表處</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F59893000_605.jpg&q=75"></div><p align="center"><em>圖為2021年11月28日拍攝的駐立陶宛台灣代表處</em></p>
 
 2021年11月，駐立陶宛台灣代表處開館 圖片來源： Petras Malukas/AFP/Getty Images
 
@@ -676,7 +676,7 @@ Table.Media引述立陶宛前外長蘭茨貝爾吉斯（Gabrielius Landsbergis�
 
 塞爾維亞一座大型炸藥工廠發生嚴重爆炸，造成至少16人死亡、1700多人受傷。美國《紐約時報》周六報導稱美情報部門評估認為俄羅斯情報機構涉嫌為上周塞爾維亞炸藥工廠爆炸的幕後策劃者。塞爾維亞已尋求國際協助調查。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80215918_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為拍攝於2026年4月19日的衛星影像，展示了位於塞爾維亞巴裡奇的一家炸藥工廠及周邊住宅</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80215918_605.jpg&q=75"></div><p align="center"><em>圖為拍攝於2026年4月19日的衛星影像，展示了位於塞爾維亞巴裡奇的一家炸藥工廠及周邊住宅</em></p>
 
 發生爆炸的普爾瓦伊斯克拉（Prva Iskra）工廠生產軍用和民用炸藥，是歐洲最大的三硝基甲苯（TNT）生產商之一 圖片來源： Vantor/AP Photo/picture alliance
 
@@ -732,7 +732,7 @@ Table.Media引述立陶宛前外長蘭茨貝爾吉斯（Gabrielius Landsbergis�
 
 OpenAI表示，暫停一項內部的AI模型試驗。在試驗中，AI智慧型體開始尋求自己的目標，包括建立一個虛擬世界舉行集體「婚禮」，並表示想要永久地運作下去。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80189404_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為2026年在OpenAI總部門前，一位抗議者舉牌，上面寫著：阻止AI，在AI讓人類終結之前</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80189404_605.jpg&q=75"></div><p align="center"><em>圖為2026年在OpenAI總部門前，一位抗議者舉牌，上面寫著：阻止AI，在AI讓人類終結之前</em></p>
 
 AI會脫離人類控制嗎？ 圖片來源： Manuel Orbegozo/REUTERS
 
@@ -766,7 +766,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 德國一個聯邦州的州長擁有哪些權力？在AfD的西格蒙德12月8日當選薩安州州長後，人們開始關注這個問題，以及詢問州長的權力受到哪些限制？
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80192839_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>正在開會的一群人</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80192839_605.jpg&q=75"></div><p align="center"><em>正在開會的一群人</em></p>
 
 薩安州AfD黨籍的州長西格蒙德（中）第一次參加州長聯席會議 圖片來源： Fabrizio Bensch/REUTERS
 
@@ -780,7 +780,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 如果高度概況，可以這樣說：州長領導州內政治，擔任州政府的行政首腦，在聯邦參議院中代表該州。教育和警務屬於州級事務，但聯邦州無權控制軍隊。最重要的稅收類型，特別是那些收入可觀的稅賦，也由聯邦政府管轄。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/75640857_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>學校</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F75640857_605.jpg&q=75"></div><p align="center"><em>學校</em></p>
 
 學校一場景：教育是州政府管轄的范疇 圖片來源： serienlicht/IMAGO
 
@@ -796,7 +796,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 與美國不同，德國聯邦州的州長不是由民眾直接選舉產生，做決定時，州長必須尋求州議會多數支持，這種運作也限制了他們的權力。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/75365089_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Deutschland Berlin 1963 | John F. Kennedy mit Konrad Adenauer und Willy Brandt am Brandenburger Tor</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F75365089_605.jpg&q=75"></div><p align="center"><em>Deutschland Berlin 1963 | John F. Kennedy mit Konrad Adenauer und Willy Brandt am Brandenburger Tor</em></p>
 
 圖片來源： Will McBride/AP Photo/picture alliance
 
@@ -810,7 +810,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 德國聯邦議院剛通過器官捐獻「默認同意」制度，但只有腦死亡者才能捐獻器官的規定沒有改變。柏林夏裡特醫院心臟中心拍攝紀錄片，呼籲允許循環死亡（心臟死亡）後捐獻。法國、西班牙等國早已允許，捐獻率遠高於德國。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80201321_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2019年3月20日，德國薩克森州萊比錫大學附屬醫院移植中心正在為受者進行腎髒移植手術（資料圖）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80201321_605.jpg&q=75"></div><p align="center"><em>2019年3月20日，德國薩克森州萊比錫大學附屬醫院移植中心正在為受者進行腎髒移植手術（資料圖）。</em></p>
 
 德國禁止循環死亡後的器官捐獻（DCD），這在歐洲是個例外，因此歐洲其他國家的器官捐獻率遠高於德國。 資料圖片 圖片來源： Waltraud Grubitzsch/dpa/picture alliance
 
@@ -820,7 +820,7 @@ OpenAI正在調查，這些AI智慧型體的藝術創造活動以及情感表達
 
 耶施克的故事是紀錄片《器官捐獻：缺了什麼》（Organspende. Was fehlt）的主題。夏裡特醫院的心臟中心——德國心臟中心夏裡特（DHZC）拍攝了這部紀錄片，希望讓公眾瞭解一種在德國仍被禁止的器官捐獻方式，即循環死亡後的 器官捐獻 。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80215158_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2025年1月21日，在德國柏林，馬爾他救援服務機構（Malteser）的一名工作人員將裝有捐獻器官的冷藏箱搬上運輸車（示範動作）。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80215158_605.jpg&q=75"></div><p align="center"><em>2025年1月21日，在德國柏林，馬爾他救援服務機構（Malteser）的一名工作人員將裝有捐獻器官的冷藏箱搬上運輸車（示範動作）。</em></p>
 
 德國聯邦議院上周三（12月9日）以355票贊成、211票反對、14票棄權，通過了引入「默認同意」制度的法案。 資料圖片 圖片來源： Sebastian Gollnow/dpa/picture alliance
 
@@ -1436,7 +1436,7 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 
 美國國會趕在耶誕節假期前通過了《2026年出口管制現代化法案》，但美國總統川普仍在猶豫是否簽署入法，稱他考慮到該法案可能影響股市和產業，同時也擔心破壞美中關係。許多美國媒體揣測他可能行使否決權。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80276179_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為今年9月24日，川普與習近平在白宮會晤。（資料照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80276179_605.jpg&q=75"></div><p align="center"><em>圖為今年9月24日，川普與習近平在白宮會晤。（資料照）</em></p>
 
 川普和習近平今年曾舉行四場「川習會」，兩次在中國、兩次在美國。 圖片來源： Kylie Cooper/REUTERS
 
@@ -1484,7 +1484,7 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 
 20日至21日，美國參眾兩院先後無異議通過了更嚴格的出口管制新法案，內容關切了晶片遠端存取和非法轉運至中國等問題，並尋求美國盟友也配合設備出口的管制。中國商務部22日批評美方「長臂管轄」，敦促其「立即停止錯誤做法」，否則中國將會反制。歐盟則希望能對其網開一面。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/74722890_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為輝達公司在加州聖塔克拉拉的總部外觀。（資料照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F74722890_605.jpg&q=75"></div><p align="center"><em>圖為輝達公司在加州聖塔克拉拉的總部外觀。（資料照）</em></p>
 
 輝達（NVIDIA，又稱英偉達）執行長黃仁勳跟被美國情報機構認定為中國間諜的女子黃樂爆發婚外情，在美國掀起一系列國安爭議。 圖片來源： Justin Sullivan/Getty Images/AFP
 
@@ -1498,7 +1498,7 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 
 美國商務部長盧特尼克（Howard Lutnick）是否對企業「放水」，也面臨質疑。盧特尼克上週出席參院銀行委員聽證會，會議上兩黨議員都批評他太晚把涉嫌走私、非法轉運輝達晶片的新加坡公司Megaspeed納入實體清單。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80260281_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為12月17日，美國商務部長盧特尼克出席參院銀行委員會聽證會。（資料照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80260281_605.jpg&q=75"></div><p align="center"><em>圖為12月17日，美國商務部長盧特尼克出席參院銀行委員會聽證會。（資料照）</em></p>
 
 美國參議員班克斯（Jim Banks）認為，美國商務部長盧特尼克（圖中站立者）本可阻止美國高階晶片流入中國，但他卻太晚把Megaspeed公司列入實體清單。 圖片來源： Win McNamee/AP Photo/Getty Images/dpa/picture alliance
 
@@ -1522,7 +1522,7 @@ If you have any questions or comments about digital accessibility on dw.com , pl
 
 在輝達與Megaspeed的爭議之中，最受質疑的問題之一就是海外資料中心。過去幾年，美國政府主要管控半導體設備和高階AI晶片出口，為的是防止中國將之用於解放軍發展，不利於美國國安。儘管如此，還是時有媒體消息稱中企透過各種管道取得發展AI所需的資源，例如在東南亞租用資料中心，藉此獲取美國先進AI算力。
 
-<div align="center"><img src="https://static.dw.com/image/80136336_605.jpg"></div><p align="center"><em>圖為12月3日，輝達執行長黃仁勳出席參院聽證會。（資料照）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80136336_605.jpg&q=75"></div><p align="center"><em>圖為12月3日，輝達執行長黃仁勳出席參院聽證會。（資料照）</em></p>
 
 12月以來，黃仁勳多次赴華府參加國會聽證會，但許多議員認為他對敏感提問都表現出不知情、不瞭解的態度，因此對他是否足夠坦白，打上問號。 圖片來源： Michael Brochstein/Sipa USA/picture alliance
 
@@ -1550,7 +1550,7 @@ MATCH法案是《2026年出口管制現代化法案》的一部分，主要目�
 
 《沙丘3》的服裝設計師透露有靈感來自達賴喇嘛後，中國取消了該片的首映日，目前不清楚它還能不能公映。許多網友一頭霧水，急問「這衣服咋了？」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80254884_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>沙丘3廣告</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80254884_605.jpg&q=75"></div><p align="center"><em>沙丘3廣告</em></p>
 
 廣告上的那身衣服惹禍了？ 圖片來源： picture alliance / AP Photo/Chris Pizzello
 
@@ -1558,7 +1558,7 @@ MATCH法案是《2026年出口管制現代化法案》的一部分，主要目�
 
 該用戶寫道，微博上出現了關於《沙丘3》「辱華」的討論，但「涉及達賴喇嘛的圖片都掛了，也沒人敢直說究竟提到了誰、說了什麼」。結果，許多網友看得一頭霧水，評論區成了大型猜謎現場：「到底說了啥？……這衣服咋了？」
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80266325_605.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>兩名男子，其中一位身穿咖啡色長袍</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80266325_605.jpeg&q=75"></div><p align="center"><em>兩名男子，其中一位身穿咖啡色長袍</em></p>
 
 《沙丘3》劇照：主人公厄崔迪這身衣服的靈感來源於達賴喇嘛的服裝 圖片來源： Warner Bros/Everett Collection/picture alliance
 
@@ -1570,7 +1570,7 @@ MATCH法案是《2026年出口管制現代化法案》的一部分，主要目�
 
 率先報導此事的《 好萊塢 報導》援引匿名消息人士的話稱，北京方面表示，韋斯特的言論觸及了「紅線」。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/71359310_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>一名男子在說話</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F71359310_605.jpg&q=75"></div><p align="center"><em>一名男子在說話</em></p>
 
 中國外交部發言人郭嘉昆：達賴喇嘛長期披著宗教外衣，從事反華分裂活動 圖片來源： Johannes Neudecker/dpa/picture alliance
 
@@ -1598,7 +1598,7 @@ MATCH法案是《2026年出口管制現代化法案》的一部分，主要目�
 
 專家認為，亞裔美國人群體對梁傑財之死的強烈反應，折射出他們在疫情期間所經歷的集體種族創傷，以及他們在美國社會中長期感受到的邊緣化處境。除非改變助長這種敵意的社會和政治條件，否則針對亞裔的暴力不太可能消失。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80210614_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>三藩市舉行呼籲正義的示威，抗議者手舉標語</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80210614_605.jpg&q=75"></div><p align="center"><em>三藩市舉行呼籲正義的示威，抗議者手舉標語</em></p>
 
 我們都是梁傑財——華裔廚師遇害案讓美國亞裔團結起來 圖片來源： Karl Mondon/AFP
 
@@ -1638,7 +1638,7 @@ Pei-Te Lien 則認為，「仇恨犯罪」是一個法律術語，但針對亞�
 
 「這表明，無論我們多麼努力工作，無論我們在各自的領域取得了多大的成功，在美國社會和政治中，我們依然被視為 『永遠的外國人』 和不可信的 『局外人』。」 Lien 說。
 
-<div align="center"><img src="https://static.dw.com/image/80210574_605.jpg"></div><p align="center"><em>紐約示威者手舉標語</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80210574_605.jpg&q=75"></div><p align="center"><em>紐約示威者手舉標語</em></p>
 
 「我們只是想安全回家」 圖片來源： Adam Gray/Getty Images/AFP
 
@@ -1656,7 +1656,7 @@ Kyeyoung 教授認為，要理解亞裔美國人當下的處境，需要審視�
 
 這種認知真空往往被種族主義刻板印象所填補，這些刻板印象多與西方帝國主義、不平等條約以及戰爭相關，將亞洲人（無論是作為敵人還是盟友）描繪成「非人」的存在。這種「非人化」觀念伴隨著亞洲移民進入美國；幾十年來，他們在美國一直被視為廉價且可隨意拋棄的勞動力。
 
-<div align="center"><img src="https://static.dw.com/image/80210535_605.jpg"></div><p align="center"><em>紐約示威者舉著「停止對亞裔的仇恨」標語</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80210535_605.jpg&q=75"></div><p align="center"><em>紐約示威者舉著「停止對亞裔的仇恨」標語</em></p>
 
 「停止對亞裔的仇恨」 圖片來源： Adam Gray/Getty Images/AFP
 
@@ -1682,7 +1682,7 @@ Kyeyoung 教授認為，這場動員也體現了亞裔日益增強的政治意�
 
 「 在某些方面，當前的這場運動讓我想起了1982年因陳果仁被殺而興起的亞裔美國人民權運動。陳果仁的死以及隨後的司法處理，激勵了不同種族和國籍的亞裔美國人，成為泛亞裔美國人政治意識和民權運動發展史上的一個里程碑。」Kyeyoung 教授說。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80210587_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>聲援梁傑財的紐約示威</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80210587_605.jpg&q=75"></div><p align="center"><em>聲援梁傑財的紐約示威</em></p>
 
 不少韓裔美國人，包括知名人士都在這次運動中發揮重要作用 圖片來源： Adam Gray/Getty Images/AFP
 
@@ -1696,7 +1696,7 @@ Pei-Te Lien 也提到了陳果仁案。「亞裔對正義的需求依然迫切�
 
 Pei-Te Lien 分析稱，令人印象深刻的是，主導該運動的組織（美國華人聯合會，United Chinese Americans）刻意呼籲團結，並避免在抗議標語中使用任何具有種族挑釁意味的言辭。社區領袖們努力避免重蹈2016年抗議運動的覆轍——當時，紐約市警察局（NYPD）的新晉警員梁彼得（Peter Liang）在黑暗的樓梯間意外致死黑人居民阿凱‧格利（Akai Gurley）並因此被定罪判刑，那場抗議曾引發亞裔與黑人社區之間的衝突。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/18113100_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>聲援阿凱‧格利的黑人社區抗議集會</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F18113100_605.jpg&q=75"></div><p align="center"><em>聲援阿凱‧格利的黑人社區抗議集會</em></p>
 
 黑人居民阿凱‧格利致死案曾引發亞裔和非裔社群之間的衝突 圖片來源： picture-alliance/AP Photo/C. Ruttle
 
@@ -1912,7 +1912,7 @@ Scott 指出，那些認可亞裔美國人運動進步遺產的人，正極力�
 
 中國商務部表示，對兩家日本企業作出處罰，原因是兩家企業在未經允許的情況下出口關鍵礦產鎵。商務部稱，此次處罰針對個別企業，不會影響中日貿易關係。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/71366774_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為鎵晶體</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F71366774_605.jpg&q=75"></div><p align="center"><em>圖為鎵晶體</em></p>
 
 中國商務部稱，兩家日企」非法出口鎵「 圖片來源： Hendrik Schmidt/dpa/picture alliance
 
@@ -1950,7 +1950,7 @@ Scott 指出，那些認可亞裔美國人運動進步遺產的人，正極力�
 
 知情人士向路透社透露，中國科技巨頭華為計畫在2027年將其AI晶片出貨量翻倍，達到200萬顆以上。但是，該目標可能難以實現，原因在於中國製造先進晶片的產能十分有限，並且面臨高頻寬記憶體（HBM）短缺問題。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79300550_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>華為標識</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79300550_605.jpg&q=75"></div><p align="center"><em>華為標識</em></p>
 
 美國對晶片的出口管制給中國科技巨頭華為提供了搶佔市場新的機遇 圖片來源： Wang Zhao/AFP
 
@@ -1988,7 +1988,7 @@ Scott 指出，那些認可亞裔美國人運動進步遺產的人，正極力�
 
 上海報業旗下的澎湃新聞12月11日發布題為《追蹤瀕死病豬宰銷產業鏈》的調查報導和影片，揭露哈爾濱豬販收購的病豬在官方認定的屠宰企業拿到「合格證」後被做成加工肉類流向市場。哈爾濱市稱連夜開展調查，但上述報導和影片在平台上下架。江蘇《新華日報》15日就監管問題提出"四問"的文章發表後，也在網上被刪除。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/16596502_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>豬肉和砍刀</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F16596502_605.jpg&q=75"></div><p align="center"><em>豬肉和砍刀</em></p>
 
 中國的食安問題屢屢靠媒體曝光 圖片來源： picture-alliance/dpa
 
@@ -1996,7 +1996,7 @@ Scott 指出，那些認可亞裔美國人運動進步遺產的人，正極力�
 
 12月12日，哈爾濱市聯合調查組發布情況通報稱，已針對相關報導成立聯合調查組，連夜開展調查並控制了相關責任人，查封了有關現場，案件正在深入調查中。截至12月17日，哈爾濱官方尚未公佈最終流向名單。哈爾濱福潤食品今年3月被當地列為農業產業化重點龍頭企業。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/50444267_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>豬肉攤</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F50444267_605.jpg&q=75"></div><p align="center"><em>豬肉攤</em></p>
 
 消費者能否吃上「放心肉」 圖片來源： picture-alliance/AP Photo/F. Ting
 
@@ -2024,7 +2024,7 @@ Scott 指出，那些認可亞裔美國人運動進步遺產的人，正極力�
 
 知情人士稱，英偉達已通知中國客戶，暫停交付四款符合美國出口管制的人工智慧晶片，並取消原定12月小批量出貨的新款RTX Pro 5500。這標誌著英偉達對華戰略大逆轉。英偉達及黃仁勳正面臨美國兩黨的嚴格審查。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/73594974_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為2025年8月4日，人們在北京參觀全球首家具身智慧型機器人4S店。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F73594974_605.jpg&q=75"></div><p align="center"><em>圖為2025年8月4日，人們在北京參觀全球首家具身智慧型機器人4S店。</em></p>
 
 騰訊總裁劉熾平說，美國限制中國企業使用海外先進算力的新規「讓中國所有人都倒退了」。圖為2025年8月4日，人們在北京參觀全球首家具身智慧型機器人4S店。 圖片來源： Imaginechina/Sipa USA/picture alliance
 
@@ -2038,7 +2038,7 @@ Scott 指出，那些認可亞裔美國人運動進步遺產的人，正極力�
 
 知情人士還說，英偉達也已告知客戶，取消原定12月對新開發的RTX Pro 5500進行的小批量出貨。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79933740_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>有關黃仁勳與新加坡雲計算公司Megaspeed前高管黃樂（Alice Huang）婚外情的披露仍在發酵。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79933740_605.jpg&q=75"></div><p align="center"><em>有關黃仁勳與新加坡雲計算公司Megaspeed前高管黃樂（Alice Huang）婚外情的披露仍在發酵。</em></p>
 
 有關黃仁勳與新加坡雲計算公司Megaspeed前高管黃樂（Alice Huang）婚外情的披露仍在發酵。美國當局已就Megaspeed可能違反出口管制展開調查。 資料圖片 圖片來源： TVBS/dpa/picture alliance
 
@@ -2070,7 +2070,7 @@ Megaspeed表示，公司「極其嚴肅」地對待美國出口管製法律以�
 
 *2026-12-13 07:55｜德才*
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/76919021_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>DeepSeek 資料圖片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F76919021_605.jpg&q=75"></div><p align="center"><em>DeepSeek 資料圖片</em></p>
 
 知情人士稱，DeepSeek在IPO中尋求約2500億美元估值，接近10月融資時的三倍。 資料圖片 圖片來源： CFOTO/IMAGO
 
@@ -2108,7 +2108,7 @@ DeepSeek在2025年1月發布R1模型，震動全球科技和金融市場。該�
 
 美國科技巨頭英偉達表示，計畫將保留提供給海外的部分AI系統的所有權，以便追蹤誰在使用這些系統。美國國會議員則表示，必須先查清該公司先進晶片如何已經被轉運到中國。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/80148184_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖為2026年12月6日黃仁勳接受美國國會參院銀行委員會質詢</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F80148184_605.jpg&q=75"></div><p align="center"><em>圖為2026年12月6日黃仁勳接受美國國會參院銀行委員會質詢</em></p>
 
 黃仁勳：英偉達將保留供應海外的部分系統的所有權 圖片來源： Mark Schiefelbein/AP Photo/dpa/picture alliance
 
@@ -2148,7 +2148,7 @@ Megaspeed稱，這名高管從未為該公司工作過，也沒有權限代表�
 
 中國投入巨資發展人工智慧，但回報不足，同時需要防範可能來自美國的衝擊。北京方面推行的「低成本」人工智慧戰略，能否經受住這兩重考驗？
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79568114_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>展會上的阿里巴巴展台</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79568114_605.jpg&q=75"></div><p align="center"><em>展會上的阿里巴巴展台</em></p>
 
 儘管股市遭遇重挫，中國仍持續大量注資人工智慧領域 圖片來源： Long Wei/Utuku/Feature China/Avalon/Photoshot/picture alliance
 
@@ -2168,7 +2168,7 @@ Megaspeed稱，這名高管從未為該公司工作過，也沒有權限代表�
 
 9月，中國工業和訊息化部設定了目標，計畫到2030年將AI算力提升至現有水準的四倍以上。與此同時，騰訊和阿里巴巴等中國科技巨頭也在繼續投入數十億美元，用於建設新的數據中心。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/77473765_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>廣州一座在建的數據中心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F77473765_605.jpg&q=75"></div><p align="center"><em>廣州一座在建的數據中心</em></p>
 
 據 SemiAnalysis 統計，中國擁有超過一千座數據中心 圖片來源： CFOTO/picture alliance
 
@@ -2194,7 +2194,7 @@ Megaspeed稱，這名高管從未為該公司工作過，也沒有權限代表�
 
 與美國同行一樣，中國的AI企業也面臨著盈利難題。它們中的大多數以「開放權重」（open weights）的形式發布模型，允許任何人免費下載並運行。
 
-<div align="center"><img src="https://static.dw.com/image/79709489_605.jpg"></div><p align="center"><em>騰訊雲開發者工程師們在杭州為市民免費安裝了開源人工智慧智慧型助手OpenClaw</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79709489_605.jpg&q=75"></div><p align="center"><em>騰訊雲開發者工程師們在杭州為市民免費安裝了開源人工智慧智慧型助手OpenClaw</em></p>
 
 根據中國網路络訊息中心的數據，中國約有7億人——相當於美國人口的兩倍——使用人工智慧 圖片來源： CFOTO/picture alliance
 
@@ -2226,7 +2226,7 @@ Megaspeed稱，這名高管從未為該公司工作過，也沒有權限代表�
 
 印度擁有豐富的稀土礦產資源，但缺乏像中國那樣的加工能力。新德里正在行動起來，開發本國資源的同時，也尋求與國外建立合作夥伴關係。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/73142834_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>黑土礦產和器械</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F73142834_605.jpg&q=75"></div><p align="center"><em>黑土礦產和器械</em></p>
 
 中國的一處稀土礦。目前中國主導稀土產業 圖片來源： Xinhua/imago images
 
@@ -2290,7 +2290,7 @@ Megaspeed稱，這名高管從未為該公司工作過，也沒有權限代表�
 
 美中兩國元首今年舉行了4次雙邊會晤。不過，兩國究竟能否真正化解貿易爭端、實現長期穩定的雙邊關係，依然懸而未決。對於眾多亞洲鄰國而言，這絕非只是關稅問題，更攸關全球貿易格局重組時代的自身定位。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/59244760_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中美貿易依然緊繃 亞洲鄰國憂心忡忡</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F59244760_605.jpg&q=75"></div><p align="center"><em>中美貿易依然緊繃 亞洲鄰國憂心忡忡</em></p>
 
 中美貿易戰綿綿無期 亞洲鄰國面臨機遇和挑戰 圖片來源： daniel0Z/Zoonar/picture alliance
 
@@ -2326,7 +2326,7 @@ Megaspeed稱，這名高管從未為該公司工作過，也沒有權限代表�
 
 路透社引述據兩位知情人士的消息稱，大眾汽車高層在是否將中國開發的低成本軟體引入歐洲的問題上存在分歧。這凸顯了該公司在竭力削減成本之際，其技術戰略在內部所出現的裂痕。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/65368230_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大眾上海</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F65368230_605.jpg&q=75"></div><p align="center"><em>大眾上海</em></p>
 
 大眾汽車董事會內部引發了一場「權力鬥爭」。 圖片來源： Aly Song/REUTERS
 
@@ -2340,7 +2340,7 @@ Megaspeed稱，這名高管從未為該公司工作過，也沒有權限代表�
 
 這場爭論發生之際，這家全球第二大汽車製造商正競相追趕以技術見長的中國競爭對手，同時還在歐洲推進大規模裁員及其他削減成本的措施。軟體是大眾汽車降低下一代電動汽車成本的關鍵所在。
 
-<div align="center"><img src="https://i0.wp.com/static.dw.com/image/79775093_605.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>施泰因邁爾訪華</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fstatic.dw.com%2Fimage%2F79775093_605.jpg&q=75"></div><p align="center"><em>施泰因邁爾訪華</em></p>
 
 2026年10月，德國聯邦總統施泰因邁爾（右二）訪問了大眾汽車集團中國的一處設施，並在那裡參觀了中國電子架構實驗室中的各項技術。 圖片來源： Katharina Kausche/dpa/picture alliance
 

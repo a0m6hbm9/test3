@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/en/</id>
   <title>RTHK English News (Hong Kong public broadcaster)</title>
-  <updated>2026-12-25T10:57:00+08:00</updated>
+  <updated>2026-12-25T12:11:00+08:00</updated>
   <author>
     <name>RTHK English News (Hong Kong public broadcaster)</name>
   </author>
@@ -11,9 +11,23 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>RTHK English News (Hong Kong public broadcaster) 自動轉載 ─ 授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/en/component/k2/1882813-20261225.htm</id>
+    <title>Mainland, Tokyo slip amid break for other markets</title>
+    <updated>2026-12-25T12:11:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882813_1_20261225104237.jpg&q=75"/>
+</p>
+<p>The Shanghai Composite Index opened down almost six points, or 0.16 percent, at 3,577 on Friday. File photo: RTHK
+</p>
+<p>Mainland stocks opened lower on Friday in a mostly closed Asian market, with the benchmark Shanghai Composite Index down almost six points, or 0.16 per cent, to 3,577. The Shenzhen Component Index fell 30 points, or 0.29 percent, to 10,447, while the ChiNext fell 12 points, or 0.54 percent, to 2,226. The Star Composite Index, which reflects the performance of stocks on China's sci-tech innovation board, opened almost 10 points, or 0.68 percent, lower at 1,449, while the Star50 Index was 12 points, or 1.02 percent, down at 1,250. In Tokyo, the Nikkei opened down 122 points, or 0.2 percent, at 60,493 as tech stocks declined, tracking moves in US chip stocks overnight. The broader Topix inched up four points to 3,929. The Nikkei fell 266 points at one point before lunch. (Agencies)
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/en/component/k2/1882813-20261225.htm"/>
+    <summary>Mainland stocks opened lower on Friday in a mostly closed Asian market, with the benchmark Shanghai Composite Index down...</summary>
+    <published>2026-12-25T12:11:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/en/component/k2/1882804-20261225.htm</id>
     <title>Christmas cheer arrives for hotels and restaurants</title>
-    <updated>2026-12-25T10:57:00+08:00</updated>
+    <updated>2026-12-25T02:57:00+00:00</updated>
     <content type="html"><![CDATA[<p>Hong Kong’s hotels and restaurants are seeing a brisk trade over the Christmas festive season, according to indust...
 </p>
 <p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882804_1_20261225093857.jpg&q=75"/>
@@ -739,22 +753,5 @@
     <link href="https://news.rthk.hk/rthk/en/component/k2/1882595-20261223.htm"/>
     <summary>The Philippine Senate and House of Representatives on Wednesday confirmed President Ferdinand Marcos Jr.’s vice pr...</summary>
     <published>2026-12-23T15:59:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/en/component/k2/1882592-20261223.htm</id>
-    <title>Japan firms fined for illegal critical mineral export</title>
-    <updated>2026-12-24T07:34:58.853273+00:00</updated>
-    <author>
-      <name>Tony Sabine</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882592_1_20261223152629.jpg&q=75"/>
-</p>
-<p>Beijing says it fined two Japanese firms for illegally exporting large quantities of a critical mineral. File photo: Xinhua
-</p>
-<p>The Ministry of Commerce on Wednesday said that two Japanese-invested firms in China had been penalised for illegally exporting gallium, a strategic mineral subject to the country's export controls. The ministry launched investigations into Shin-Etsu (Changting) Technology Co., Ltd. and Ganzhou Santoku Rare Earth Industries Co., Ltd. in June and July 2026, respectively, over suspected violations of China's Export Control Law, a ministry spokesperson said in a statement. Investigations found that the two companies had circumvented China's export control measures and exported large quantities of gallium without authorisation, the statement said. In accordance with relevant laws and regulations, and taking into account the facts, nature, circumstances and severity of the violations, the ministry ordered the two companies to cease their illegal activities and confiscated their illegal gains. The two companies were fined approximately 445 million yuan and 73.55 million yuan, respectively. The cases concern only the individual companies involved in the violations and would not affect normal economic and trade ties between China and Japan, the spokesperson stressed, adding that foreign-invested enterprises that operate with integrity and abide by the law had nothing to worry about. All companies, domestic and foreign alike, must strictly comply with Chinese laws and regulations when doing business in China, the spokesperson said. (Xinhua)
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/en/component/k2/1882592-20261223.htm"/>
-    <summary>The Ministry of Commerce on Wednesday said that two Japanese-invested firms in China had been penalised for illegally ex...</summary>
-    <published>2026-12-23T15:26:00+08:00</published>
   </entry>
 </feed>

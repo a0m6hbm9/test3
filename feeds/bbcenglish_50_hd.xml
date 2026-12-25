@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-25T02:05:23+00:00</updated>
+  <updated>2026-12-25T03:16:22+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -11,14 +11,14 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.bbc.com.ico</icon>
   <subtitle>BBC News English（英國廣播公司英文） 自動轉載 ─ 授權：版權屬英國廣播公司（BBC）及公眾</subtitle>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmvggevxrdzno</id>
-    <title>Zelensky and Putin say truce largely holding as Ukraine and allies call for extension</title>
-    <updated>2026-12-24T17:14:35+00:00</updated>
-    <content type="html"><![CDATA[<p>The Ukrainian leader said the situation was "calm in most sectors" while his Russian counterpart said "minor violations" were of "no significant consequence".
+    <id>https://www.bbc.co.uk/news/articles/c6eww2r589vzo</id>
+    <title>Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds</title>
+    <updated>2026-12-25T03:16:22+00:00</updated>
+    <content type="html"><![CDATA[<p>The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmvggevxrdzno"/>
-    <summary>The Ukrainian leader said the situation was "calm in most sectors" while his Russian counterpart said "minor violations" were of "no significant consequence".</summary>
-    <published>2026-12-24T17:14:35+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c6eww2r589vzo"/>
+    <summary>The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.</summary>
+    <published>2026-12-25T03:16:22+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmd77n2q87qno</id>
@@ -81,16 +81,14 @@
     <published>2026-12-25T00:06:55+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/weather/articles/c6eqqngr533po</id>
-    <title>Warning for festive swims as large waves and high tides forecast</title>
-    <updated>2026-12-24T18:10:35+00:00</updated>
-    <content type="html"><![CDATA[<p>The RNLI has issued a warning to swimmers, with potentially difficult conditions expected for some of this year's organised festive swims. 
-Many people take to the waters in mass organised swims.
+    <id>https://www.bbc.co.uk/weather/articles/cknvvj7e4g8jo</id>
+    <title>Exceptionally mild Christmas puts century-old record at risk</title>
+    <updated>2026-12-24T13:22:02+00:00</updated>
+    <content type="html"><![CDATA[<p>Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/weather/articles/c6eqqngr533po"/>
-    <summary>The RNLI has issued a warning to swimmers, with potentially difficult conditions expected for some of this year's organised festive swims. 
-Many people take to the waters in mass organised swims.</summary>
-    <published>2026-12-24T18:10:35+00:00</published>
+    <link href="https://www.bbc.co.uk/weather/articles/cknvvj7e4g8jo"/>
+    <summary>Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.</summary>
+    <published>2026-12-24T13:22:02+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo</id>
@@ -103,14 +101,14 @@ Many people take to the waters in mass organised swims.</summary>
     <published>2026-12-24T21:31:04+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/videos/cm799zrlxxx2o</id>
-    <title>'Absolutely dumping': Australians revel in rare Christmas snowfall</title>
-    <updated>2026-12-24T17:33:06+00:00</updated>
-    <content type="html"><![CDATA[<p>Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.
+    <id>https://www.bbc.co.uk/news/articles/cmd66vw04228o</id>
+    <title>Man arrested over teenager's stab death in Eltham</title>
+    <updated>2026-12-24T16:28:41+00:00</updated>
+    <content type="html"><![CDATA[<p>Police and the London Ambulance Service were called to reports of a car accident in Greenwich on Tuesday.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/videos/cm799zrlxxx2o"/>
-    <summary>Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.</summary>
-    <published>2026-12-24T17:33:06+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cmd66vw04228o"/>
+    <summary>Police and the London Ambulance Service were called to reports of a car accident in Greenwich on Tuesday.</summary>
+    <published>2026-12-24T16:28:41+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o</id>
@@ -123,14 +121,16 @@ Many people take to the waters in mass organised swims.</summary>
     <published>2026-12-24T22:55:49+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/weather/articles/cknvvj7e4g8jo</id>
-    <title>Exceptionally mild Christmas puts century-old record at risk</title>
-    <updated>2026-12-24T13:22:02+00:00</updated>
-    <content type="html"><![CDATA[<p>Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.
+    <id>https://www.bbc.co.uk/weather/articles/c6eqqngr533po</id>
+    <title>Warning for festive swims as large waves and high tides forecast</title>
+    <updated>2026-12-24T18:10:35+00:00</updated>
+    <content type="html"><![CDATA[<p>The RNLI has issued a warning to swimmers, with potentially difficult conditions expected for some of this year's organised festive swims. 
+Many people take to the waters in mass organised swims.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/weather/articles/cknvvj7e4g8jo"/>
-    <summary>Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.</summary>
-    <published>2026-12-24T13:22:02+00:00</published>
+    <link href="https://www.bbc.co.uk/weather/articles/c6eqqngr533po"/>
+    <summary>The RNLI has issued a warning to swimmers, with potentially difficult conditions expected for some of this year's organised festive swims. 
+Many people take to the waters in mass organised swims.</summary>
+    <published>2026-12-24T18:10:35+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o</id>
@@ -203,6 +203,16 @@ Many people take to the waters in mass organised swims.</summary>
     <published>2026-12-24T20:54:43+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/videos/cm799zrlxxx2o</id>
+    <title>'Absolutely dumping': Australians revel in rare Christmas snowfall</title>
+    <updated>2026-12-24T17:33:06+00:00</updated>
+    <content type="html"><![CDATA[<p>Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/videos/cm799zrlxxx2o"/>
+    <summary>Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.</summary>
+    <published>2026-12-24T17:33:06+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo</id>
     <title>In Pictures: Final and biggest supermoon of 2026 brightens night sky around the world</title>
     <updated>2026-12-24T02:24:17+00:00</updated>
@@ -221,16 +231,6 @@ Many people take to the waters in mass organised swims.</summary>
     <link href="https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o"/>
     <summary>Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England.</summary>
     <published>2026-12-24T12:08:05+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/c3j44v14x8wzo</id>
-    <title>At least 19 people killed in suicide bombing at Pakistan funeral</title>
-    <updated>2026-12-24T15:31:12+00:00</updated>
-    <content type="html"><![CDATA[<p>Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c3j44v14x8wzo"/>
-    <summary>Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.</summary>
-    <published>2026-12-24T15:31:12+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cq5yy013x02jo</id>

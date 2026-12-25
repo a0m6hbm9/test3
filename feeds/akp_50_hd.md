@@ -1,3 +1,49 @@
+### 柬中启动首个史前考古联合研究项目
+
+*2026-12-25｜Agence Kampuchea Presse - AKP*
+
+据柬埔寨皇家艺术大学校长 亨索帕迪阁下(Heng Sophady)介绍，马德望省（Pailin）邦孔 ( Boeung Kngok) 遗址开展的考古研究，标志着柬埔寨首次与中国在史前考古领域开展合作，同时也是该省首次开展考古研究。
+
+他说：“这是我们首次与中国在史前考古领域开展合作。这项研究也为我们提供了新的证据，证明早在数千年前，人类就已经在马德望省定居。”
+
+亨索帕迪阁下(Heng Sophady) 阁下表示，柬埔寨此前在史前考古领域的研究合作伙伴主要来自法国、澳大利亚和日本。 邦孔 ( Boeung Kngok) 考古项目于2026年启动，并在文化艺术部的支持下开展。该项目进一步拓展了柬埔寨的国际研究合作，将中国武汉大学纳入合作伙伴行列。
+
+尽管柬埔寨与中国此前已在多个领域开展合作，包括寺庙及其他文化遗产遗址的修复工作，但此次考古发掘具有特别重要的意义，因为这是马德望省首次开展史前考古研究。
+
+除了在考古发掘技术和实验室分析方面交流专业知识外，此次研究还有助于进一步揭示马德望省的人类聚居历史。该省以宝石资源闻名。
+
+在此次发掘中，考古人员在面积为26平方米的发掘区域内发现了一处墓葬、经过磨制的石器、陶器碎片、动物骨骼以及贝壳饰品。这些考古发现为比较研究古代社群的生活方式、饮食习惯及交流网络提供了进一步的证据。
+
+参与此次考古发掘的柬埔寨皇家艺术大学第32届考古学专业毕业生 唐玛拉迪 (Tang Marady) 女士表示，与中国考古团队开展联合研究项目，无论是在当地环境还是工作方法方面，都为她带来了不同于以往野外考古工作的体验。 她表示，此次考古发掘工作需要格外谨慎、合理安排进度，并保持密切协调，同时也得益于英语翻译人员的协助以及指导教师的专业指导。
+
+唐玛拉迪 (Tang Marady) 女士说：“我希望这一项目能够在未来几年继续开展，因为这是一个重要的史前遗址，有助于我们了解柬埔寨的新石器时代。”
+
+中国通过参与人才培训、经验交流，以及推动研究成果与当地学校和社区建立联系，正在帮助柬埔寨加强考古专业人才队伍建设，并鼓励年轻一代关注和参与国家文化遗产保护工作。
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/25/OAJCFekCnDljokHYIAiKCEjP2yBy7csL99I7sz0b.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/25/R2i1RA4A4Ztpz4QZ972A8VGo29VHtm6hzQjnH3zp.jpg?w=1200&ssl=1&quality=75"></div>
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+
+
+---
+### 柬埔寨国家航空正式开通金边—三亚—符拉迪沃斯托克航线
+
+*2026-12-25｜Agence Kampuchea Presse - AKP*
+
+柬埔寨国家航空（Air Cambodia）于12月24日正式开通首条飞往俄罗斯的定期航线，途经金边—三亚—符拉迪沃斯托克，首航航班共搭载70名乘客。
+
+该航线每周运营两班，分别为每周一和周四。
+
+此次开通飞往俄罗斯的首条定期航线，是继2026年12月18日恢复金边（KTI）至中国海口（HAK）航班之后，柬埔寨国家航空拓展国际航线网络的又一重要举措，进一步加强了柬埔寨与中国之间的航空互联互通。
+
+柬埔寨国家航空不断拓展国际航线网络，预计将为加强文化交流、促进旅游业发展以及便利航空货物运输发挥重要作用，从而为柬埔寨经济增长作出贡献。
+
+標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+
+
+---
 ### 金边市将连续四天开放四臂湾步行街，迎接2027年新年
 
 *2026-12-24｜Agence Kampuchea Presse - AKP*
@@ -15,6 +61,10 @@
 四臂湾 步行街于2025年6月21日正式启用，此前已进行了近五个月的试运行。目前，该步行街已成为金边市中心最具活力的夜间旅游目的地之一。
 
 该步行街沿西索瓦码头延伸，从柬埔寨邮政总局一直延伸至王宫。平时每逢星期六和星期日开放，时间为下午6时至晚上11时。
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/25/OAJCFekCnDljokHYIAiKCEjP2yBy7csL99I7sz0b.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/25/R2i1RA4A4Ztpz4QZ972A8VGo29VHtm6hzQjnH3zp.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -40,6 +90,10 @@
 
 此外，高乐副首相指示各级法院和检察官采取更加积极主动的工作方式，确保打击利用科技手段实施诈骗活动的专项行动取得实效。
 
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/25/OAJCFekCnDljokHYIAiKCEjP2yBy7csL99I7sz0b.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/25/R2i1RA4A4Ztpz4QZ972A8VGo29VHtm6hzQjnH3zp.jpg?w=1200&ssl=1&quality=75"></div>
+
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -64,6 +118,10 @@
 
 央行同时强调，此次临时限制措施属于预防性措施，是针对当前本地、区域及全球金融体系面临的网络安全风险上升而采取的应对行动，并不意味着柬埔寨银行及金融机构目前正遭受直接网络攻击或发生网络安全入侵事件。
 
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/25/OAJCFekCnDljokHYIAiKCEjP2yBy7csL99I7sz0b.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/25/R2i1RA4A4Ztpz4QZ972A8VGo29VHtm6hzQjnH3zp.jpg?w=1200&ssl=1&quality=75"></div>
+
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -85,6 +143,10 @@
 刘海星表示，该中心将在党的建设、国家治理以及国内外事务等领域发挥重要作用，持续形成重要研究成果，为巩固柬中铁杆友谊、推动构建柬中命运共同体作出贡献。他指出，双方将以研究中心为平台，加强两国智库之间的思想交流与经验互鉴，为两国政党和国家领导层提供决策参考，进一步推动中柬关系与合作发展。
 
 ——文/柬埔寨国家通讯社（AKP）特约记者 宋姝君
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/25/OAJCFekCnDljokHYIAiKCEjP2yBy7csL99I7sz0b.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/25/R2i1RA4A4Ztpz4QZ972A8VGo29VHtm6hzQjnH3zp.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -110,6 +172,10 @@
 
 关于柬埔寨与泰国边境局势，洪玛奈亲王重申，柬埔寨致力于通过和平方式解决相关问题，并以国际法为基础，遵循两国现有协议。
 
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/25/OAJCFekCnDljokHYIAiKCEjP2yBy7csL99I7sz0b.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/25/R2i1RA4A4Ztpz4QZ972A8VGo29VHtm6hzQjnH3zp.jpg?w=1200&ssl=1&quality=75"></div>
+
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -130,6 +196,10 @@
 
 此次访问预计将为两国立法机构和政治协商机构之间的合作注入新的动力，进一步深化两国全面战略合作伙伴关系和议会交往，同时有助于推动柬埔寨议会外交，并为促进地区及世界的和平、稳定与可持续发展作出贡献。
 
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/25/OAJCFekCnDljokHYIAiKCEjP2yBy7csL99I7sz0b.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/25/R2i1RA4A4Ztpz4QZ972A8VGo29VHtm6hzQjnH3zp.jpg?w=1200&ssl=1&quality=75"></div>
+
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -149,6 +219,10 @@
 双方领导人就进一步加强两国立法机构和行政机构之间的合作交换了意见，强调无论在双边还是多边层面，都应以两国人民的利益为中心。 两国议会还支持将双方战略对话机制从“2+2”扩大至“3+3”，由两国外长、国防部长以及内政部长或公共安全部门负责人共同参与。
 
 关于柬埔寨与泰国边境问题，昆索达丽亲王阁下感谢中国为柬泰双方达成停火协议所作出的斡旋努力。该协议于2025年12月通过《抚仙共识》达成，结束了武装冲突，并恢复了边境地区的和平。 王沪宁阁下重申，中国将继续发挥斡旋作用，帮助柬埔寨和泰国通过和平方式解决分歧，推动边境地区恢复正常秩序。
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/25/OAJCFekCnDljokHYIAiKCEjP2yBy7csL99I7sz0b.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/25/R2i1RA4A4Ztpz4QZ972A8VGo29VHtm6hzQjnH3zp.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -172,69 +246,9 @@
 
 她补充说，柬埔寨政府将继续主张通过对话和双边机制，以和平方式解决边界争端，并遵循国际法及联合边界委员会（JBC）的职权范围。
 
-標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/25/OAJCFekCnDljokHYIAiKCEjP2yBy7csL99I7sz0b.jpg?w=1200&ssl=1&quality=75"></div>
 
-
----
-### 参议院主席呼吁柬埔寨女性企业家助力维护政治和宏观经济稳定
-
-*2026-12-21｜Agence Kampuchea Presse - AKP*
-
-柬新社 金边， 2026 年 12 月 21 日
-
-柬埔寨参议院主席洪森亲王（Samdech Akka Moha Sena Padei Techo Hun Sen）呼吁柬埔寨女性商界领袖和企业家积极参与维护政治和宏观经济稳定，确保国家安全与社会秩序，并推动国内生产扩大。
-
-洪森亲王还呼吁她们进一步巩固和拓展现有市场，积极开拓新市场，并为增强国家国防能力作出贡献。
-
-洪森亲王于周一在金边团结宫（Solidarity Palace）与柬埔寨女性商界领袖及企业家举行交流活动时发表上述讲话。
-
-出席活动的包括参议院领导及成员、各部部长、参议院秘书处官员，以及妇女协会、企业、手工艺行业、各类组织和其他企业的代表。
-
-在欢迎致辞中，柬埔寨妇女和平与发展协会主席门山安亲王（Samdech Kittisangahapundit Men Sam An）强调，加强妇女能力建设、提高妇女参与经济和社会生活的程度具有重要意义。她同时呼吁有关机构加强合作，为柬埔寨妇女创造更多发展机会。
-
-柬埔寨女企业家协会（CWEA）主席陈佩丽女士（Chan Pheary）介绍，该协会目前拥有1,169名会员，并在金边及全国五个省设有分会。协会成立于2011年7月，并于2012年3月17日正式启动运作。
-
-她表示，协会的五项战略计划主要包括技能培训、经验交流、身心健康、市场拓展及金融支持。
-
-目前，协会已在全国层面表彰25名女性企业家，并在东盟层面表彰21名女性企业家。此外，协会还与妇女事务部签署了谅解备忘录，在妇女经济与创业发展中心框架下开展2026年至2030年的合作。
-
-展望柬埔寨于2029年脱离最不发达国家（LDC）行列，协会将与各部委、相关机构及私营部门合作，帮助女性企业家获得融资支持，提升专业技术及企业管理能力，并进一步拓展市场。其目标是增强女性企业的市场竞争力和抗风险能力。
-
-洪森亲王感谢两位发言人所作的报告，并高度评价成立该协会、支持女性拥有和经营企业的倡议。他鼓励协会成员重视身体健康，并持续提升专业技能和企业管理能力。他指出，此次交流活动中的产品展览充分展现了协会取得的积极进展。
-
-在回顾柬埔寨经济转型历程时，洪森亲王表示，战争刚刚结束后，人民最关心的是能否获得足够的食物。随后，人们开始追求食物不仅充足，而且美味。如今，人们还可以进一步追求安全、健康的食品。
-
-第一，和平与发展犹如同一根绳子的两端：和平为发展创造条件，而发展则有助于维护和平。
-
-第二，政治稳定与宏观经济稳定同样密不可分。
-
-第四，洪森亲王表示，掌握权力的人必须努力维护和巩固权力。他进一步解释说，这种权力来源于人民的支持，而领导人只有通过为人民做好事、切实服务人民，才能赢得人民的支持。
-
-標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
-
-
----
-### 柬埔寨安排东盟观察团视察64号边界界碑
-
-*2026-12-21｜Agence Kampuchea Presse - AKP*
-
-柬新社 金边， 2026 年 12 月 21 日
-
-据国防部消息，柬埔寨联络组（CLG）于周一上午安排东盟驻柬埔寨观察团（AOT-KH）前往柬泰边境64号界碑进行实地考察，以观察、核实并报告该地区的实际情况。
-
-国防部发言人在一份新闻通告中表示，此次考察于上午7时45分开始，地点位于拜林省拜林县博亚卡乡（Bor Yakha Commune）博当苏克罗姆村（Bor Tang Su Krom Village）的64号界碑。
-
-此次任务旨在让观察团成员亲自了解双方商定边界界碑所在地的实际情况，同时彰显柬埔寨致力于通过对话及双边机制和平解决边界问题的坚定立场，并严格遵循国际法、现有协议以及联合边界委员会（JBC）的职权范围。
-
-该发言人表示，柬埔寨将坚定维护由划定印度支那与暹罗（Siam）边界的相关委员会所确定并继承的国际边界。
-
-她重申，柬埔寨尊重边界不可侵犯原则（uti possidetis juris）、《法暹公约与条约》以及边界划定议定书。
-
-她还提及边界划定委员会编制的地图、委员会会议纪要及边界勘界记录、2000年《谅解备忘录》、2003年《职权范围》以及两国共同商定的其他相关文件。
-
-柬埔寨王国政府及国防部再次重申，将本着诚意，全面落实2025年12月27日第三次柬泰边境总委员会（GBC）特别会议联合声明、2025年10月26日《柬埔寨与泰国和平协议联合宣言》以及其他所有相关协议。
-
-该发言人表示，柬埔寨的目标是尽快改善当前局势，恢复正常秩序、和平与持久稳定。
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/25/R2i1RA4A4Ztpz4QZ972A8VGo29VHtm6hzQjnH3zp.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
@@ -257,6 +271,10 @@
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F12%2F2.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F12%2F3.jpg&q=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/25/OAJCFekCnDljokHYIAiKCEjP2yBy7csL99I7sz0b.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/25/R2i1RA4A4Ztpz4QZ972A8VGo29VHtm6hzQjnH3zp.jpg?w=1200&ssl=1&quality=75"></div>
 
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 

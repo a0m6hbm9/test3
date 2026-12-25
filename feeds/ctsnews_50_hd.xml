@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.cts.com.tw/</id>
   <title>華視新聞網 CTS（中華電視公司）</title>
-  <updated>2026-12-25T10:55:00+08:00</updated>
+  <updated>2026-12-25T12:25:00+08:00</updated>
   <author>
     <name>華視新聞網 CTS（中華電視公司）</name>
   </author>
@@ -11,6 +11,7 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.cts.com.tw.ico</icon>
   <subtitle>華視新聞網 CTS（中華電視公司） 自動轉載 ─ 授權：版權屬中華電視股份有限公司及公眾</subtitle>
   <entry>
+<<<<<<< HEAD
     <id>https://news.cts.com.tw/cts/international/202612/202612253115763.html</id>
     <title>憂偷拍！荷禁售Meta智慧眼鏡　違規最高罰3.5億台幣</title>
     <updated>2026-12-25T10:55:00+08:00</updated>
@@ -19,19 +20,44 @@
     </author>
     <content type="html"><![CDATA[
 <p>荷蘭法院24日宣布，從2027年1月18日起，荷蘭境內禁止販售Meta推出的智慧眼鏡，理由是有心人士很容易利用這類裝置，偷拍他人，如果Meta沒有遵守禁令，將面臨每日相當新台幣350多萬台幣罰款，最高可罰3.5億台幣。
+=======
+    <id>https://news.cts.com.tw/cts/life/202612/202612253115800.html</id>
+    <title>平安夜最吸睛！　哈雷騎士化身耶誕老人　民眾嗨揮手 - 生活</title>
+    <updated>2026-12-25T12:20:00+08:00</updated>
+    <author>
+      <name>華視新聞網</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115800.jpg"/>
 </p>
-<p>智慧眼鏡可以用來拍照錄影，或與AI助理互動，荷蘭法院引述報導指出，有充分理由相信，已有上百位女性已經在不知情情況下遭偷拍，儘管眼鏡正面有個小燈會閃爍，代表正在錄影，但設計不明顯，不容易被察覺。類似裝置在歐洲其他國家也引起反彈，德國消費者保護協會先前也表示，AI智慧眼鏡涉及資料隱私疑慮，將對Meta及製造商雷朋採取法律行動。
+<p align="center"><em>平安夜最吸睛！ 哈雷騎士化身耶誕老人 民眾嗨揮手</em>
+>>>>>>> 323814fb0b68eca28f5349a49249365d83125acbdf97f6c35594bd2d65b4038d
+</p>
+<p>平安夜，您也有看到這一幕嗎？昨(24)日晚間的台北市信義區街頭，有好幾名哈雷騎士化身成耶誕老人，一邊搖鈴一邊騎車，場面相當可愛逗趣。另一方面，在台中市則可以看到10幾輛跑車，化身成行動耶誕樹，馳騁在道路上，同樣讓民眾嘖嘖稱奇。
+</p>
+<p>邊騎車邊搖鈴，一大群哈雷騎士，打扮成耶誕老人，出沒在台北市信義區街頭，不少民眾都擠到路旁，拿起手機搶拍這可愛的一幕，還有許多人熱情的跟耶誕老人們揮手。整個城市都被濃濃的耶誕氣息圍繞，民眾各個笑容滿面，接連被這幸福的氛圍感染。
+</p>
+<p>而除了台北，台中也有特別的景象，跑車上滿滿燈飾引起不少關注，耶誕跑車開到哪，民眾的讚嘆聲就到哪。民眾說：「剛剛就在裡面等小孩，然後看到就是，好像是一個車隊，一起來接小孩的感覺，所以感覺我們的市民朋友很用心，然後帶給孩子們一個很難忘的耶誕節，這樣很棒。」
+</p>
+<p>根據了解，這是車主們，自發性舉辦的活動，已經舉辦3到4年，今年總共號召了13輛跑車，除了花心思裝扮愛車，還有特別準備小零食要來發送。車主小胖說：「今年是我第3年參加了，我覺得把歡樂帶給大家，是個很正向的活動啊。」車主周小姐說：「其實布置了一段時間，而且就是，像我車窗上的這個鹿角，它就是已經斷掉過一次了，這是我重新再購買的。」
+</p>
+<p>不論是扮成耶誕老人的哈雷騎士，還是把愛車變身成移動耶誕樹的車友們，都是希望能把耶誕節的溫馨還有歡樂，傳遞給更多人。
+</p>
+<p align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115799.jpg"/>
+</p>
+<p align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115798.jpg"/>
+</p>
+<p align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115795.jpg"/>
 </p>]]></content>
-    <link href="https://news.cts.com.tw/cts/international/202612/202612253115763.html"/>
-    <summary>憂偷拍！荷禁售Meta智慧眼鏡　違規最高罰3.5億台幣</summary>
-    <category term="偷拍"/>
-    <category term="荷蘭"/>
-    <category term="禁售"/>
-    <category term="智慧眼鏡"/>
-    <category term="Meta"/>
-    <published>2026-12-25T10:55:00+08:00</published>
+    <link href="https://news.cts.com.tw/cts/life/202612/202612253115800.html"/>
+    <summary>平安夜最吸睛！　哈雷騎士化身耶誕老人　民眾嗨揮手</summary>
+    <category term="耶誕"/>
+    <category term="騎士"/>
+    <category term="耶誕節"/>
+    <category term="哈雷"/>
+    <published>2026-12-25T12:20:00+08:00</published>
   </entry>
   <entry>
+<<<<<<< HEAD
     <id>https://news.cts.com.tw/cts/general/202612/202612243115703.html</id>
     <title>台北101點燈致敬警察　賈永婕：願每次出勤平安回家</title>
     <updated>2026-12-24T22:00:00+08:00</updated>
@@ -40,18 +66,41 @@
     </author>
     <content type="html"><![CDATA[
 <p>今(24)日是溫馨的平安夜，不過近日台南殺警案兇嫌二審逃死，引爆全民怒火。對此，台北101董事長賈永婕宣布，今晚台北101除了原有的民眾祈福點燈外，也特別為站在最前線守護社會的警察點亮燈光。
+=======
+    <id>https://news.cts.com.tw/cts/society/202612/202612253115799.html</id>
+    <title>爆會員資料外洩　好市多致歉：不包含密碼.信用卡資料 - 社會</title>
+    <updated>2026-12-25T12:15:00+08:00</updated>
+    <author>
+      <name>華視新聞網</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115799.jpg"/>
 </p>
-<p>除了101點燈向警察致意,賈永婕發文喊話，「有些敬意，我們用行動表達」，謝謝警察一直站在最前線。願每一次出勤，都能平安回家。
+<p align="center"><em>爆會員資料外洩 好市多致歉：不包含密碼.信用卡資料</em>
+>>>>>>> 323814fb0b68eca28f5349a49249365d83125acbdf97f6c35594bd2d65b4038d
+</p>
+<p>近期台灣資安事件頻傳，包括連鎖美式賣場，有會員資料遭到「未經授權存取」，另外金融機構包括國泰世華銀行、瑞興銀行近期也傳出遭到駭客攻擊。總統賴清德也提到，現在境外勢力，將破壞金融穩定，做為脅迫手段之一，威權國家透過駭客組織，滲透系統漏洞，已經是新型態混合戰威脅，千萬要當心。
+</p>
+<p>進入賣場前得先刷會員卡，美式連鎖賣場採會員制度，不過近期卻爆出資安事件。賣場表示公司資安團隊，偵測到有外部攻擊者，盜用會員帳號異常存取系統，第一時間採取應變措施，清查確認共計有870筆會員資料，遭到未經授權存取，包含部分會員的個資及會員卡號，但同時也強調沒有涉及任何會員的密碼，或信用卡完整資料。對於這起事件賣場也向會員致歉，近期資安事件頻傳。
+</p>
+<p>除了賣場包括金融機構也傳出遭駭客攻擊，24日瑞興銀行發重訊說明，疑似遭到駭客開立數位帳戶，清查後尚未發現有客戶權益受損及個資外洩，而四天前國泰世華網路服務，同樣疑似遭到駭客攻擊，國泰金也在重訊中說明，沒有客戶資產損失及個資外洩。總統賴清德說：「我們也必須意識到境外勢力，以將破壞金融穩定，作為脅迫手段之一。」
+</p>
+<p>資安專家劉彥伯說：「(平常)可以針對像個人資料的部分，最低限度的方式來曝險，可能收到各式各樣警示通知，或是防詐通知等等，如果一旦收到通知的時候，事實上心裡可能就要有底，有可能該平台本身，最近有遭受到一些駭客攻擊，已經要進到某一些要交付，金融交付，或是所謂的資料交付的，線上的一些服務，或線下服務的時候，這時候大家可能還是要三思一下。」
+</p>
+<p>從中央到金融機構都得強化整體金融韌性，加強即時備援能力，專家也提醒民眾平常填寫個資，也要提高警覺，確保自身資料安全。
 </p>]]></content>
-    <link href="https://news.cts.com.tw/cts/general/202612/202612243115703.html"/>
-    <summary>台北101點燈致敬警察　賈永婕：願每次出勤平安回家</summary>
-    <category term="賈永婕"/>
-    <category term="警察"/>
-    <category term="點燈"/>
-    <category term="台北101"/>
-    <published>2026-12-24T22:00:00+08:00</published>
+    <link href="https://news.cts.com.tw/cts/society/202612/202612253115799.html"/>
+    <summary>爆會員資料外洩　好市多致歉：不包含密碼.信用卡資料</summary>
+    <category term="賴清德"/>
+    <category term="駭客"/>
+    <category term="會員"/>
+    <category term="好市多"/>
+    <category term="金融機構"/>
+    <category term="外洩"/>
+    <category term="個資"/>
+    <published>2026-12-25T12:15:00+08:00</published>
   </entry>
   <entry>
+<<<<<<< HEAD
     <id>https://news.cts.com.tw/cts/international/202612/202612243115697.html</id>
     <title>川普會以總理暗示不急著打伊朗　國際油價下跌</title>
     <updated>2026-12-24T21:25:00+08:00</updated>
@@ -60,16 +109,203 @@
     </author>
     <content type="html"><![CDATA[
 <p>美國總統川普，22日和以色列新任總理「艾森科特」會面後表示，暫時不打算進一步攻擊伊朗。
+=======
+    <id>https://news.cts.com.tw/cts/politics/202612/202612253115798.html</id>
+    <title>台中市政交棒！　盧秀燕交接市長印信給何欣純 - 政治</title>
+    <updated>2026-12-25T12:15:00+08:00</updated>
+    <author>
+      <name>華視新聞網</name>
+    </author>
+    <content type="html"><![CDATA[<p>台中市政交棒！ 盧秀燕交接市長印信給何欣純
 </p>
-<p>當天川普和以色列新總理會面後，雖然表示兩人對伊朗，絕不該擁有核武的立場一致，但會後又說目前不急著打伊朗。川普的最新表態，也稍微緩解市場對石油供應中斷的憂慮，國際油價應聲下跌，西德州原油期貨價格下跌0.14美元，跌幅0.17%，每桶報81.15美元。布倫特原油期貨價格跌幅則是0.04%，每桶報90.61美元。
+<p>台中市長就職典禮，盧秀燕正式卸下8年市長職務，將市長印信交棒給新科市長何欣純。不過致詞過程中，台下噓聲不斷要求下台，還有網紅拿出盧秀燕迷因大頭，鼓譟選總統，反觀何欣純登台，現場歡呼聲四起，成為典禮意外插曲。
+>>>>>>> 323814fb0b68eca28f5349a49249365d83125acbdf97f6c35594bd2d65b4038d
+</p>
+<p>{職典禮司儀說：「卸任市長將印信交予監交人。」卸任市長將印信交予監交人，在現場民眾見證下，盧秀燕將市長印信交到何欣純手中，正式卸下8年市長職務，不過輪到盧秀燕上台致詞。
+</p>
+<p>民眾VS.卸任台中市長盧秀燕說：「(下台)但是只要讓台中好，台灣好，我都願意全力以赴，(選總統)。」台下噓聲四起，不斷要盧秀燕下台，現場鼓譟聲不斷，甚至有民眾直接比出倒讚手勢。民眾VS.卸任台中市長盧秀燕說：「台中的空氣還沒有完美，還需要改善(你害的)。」
+</p>
+<p>台上盧秀燕發表談話，台下怎麼還有分身，茶商網紅常行深拿出盧秀燕迷因大頭，原本莊重的市長交接典禮，出現意外插曲，反觀新任市長何欣純登台。民眾VS.台中市長何欣純說：「我想，市長的工作可以交接。」
+</p>
+<p>掌聲歡呼聲此起彼落，台下應援小物百花齊放，象徵台中，印有何欣純沈伯洋的東泉辣椒醬立牌，純派戰士毛巾，不少支持者一早就到場，在場外排起長長人龍，見證台中市政藍天變綠地。
+</p>
+<p>民眾說：「我昨天中午十二點半(就來了)，新市長新氣象，就要早點來搶到頭香。」自備睡墊蚊香，冷空氣擋不住支持者熱情，洋流外溢台中，何欣純摩拳擦掌，要展開欣時代，盧秀燕下一步要往哪走，外界持續關注。
+</p>
+<p align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612253115769.jpg"/>
+</p>
+<p align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202611/202611273105799.jpg"/>
+</p>
+<p align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202611/202611033096762.jpg"/>
 </p>]]></content>
-    <link href="https://news.cts.com.tw/cts/international/202612/202612243115697.html"/>
-    <summary>川普會以總理暗示不急著打伊朗　國際油價下跌</summary>
-    <category term="油價"/>
-    <category term="總理"/>
-    <category term="伊朗"/>
-    <category term="川普"/>
-    <published>2026-12-24T21:25:00+08:00</published>
+    <link href="https://news.cts.com.tw/cts/politics/202612/202612253115798.html"/>
+    <summary>台中市政交棒！　盧秀燕交接市長印信給何欣純</summary>
+    <category term="台中市長"/>
+    <category term="盧秀燕"/>
+    <category term="何欣純"/>
+    <category term="交棒"/>
+    <published>2026-12-25T12:15:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.cts.com.tw/cts/sports/202612/202612253115797.html</id>
+    <title>接棒蔡其昌將任中職會長？　沈伯洋辦公室：不多評論 - 運動</title>
+    <updated>2026-12-25T12:15:00+08:00</updated>
+    <author>
+      <name>華視新聞網</name>
+    </author>
+    <content type="html"><![CDATA[<p>接棒蔡其昌將任中職會長？ 沈伯洋辦公室：不多評論
+</p>
+<p>中華職棒大聯盟會長之位預計於明年3月後交接，而誰來接替現任會長蔡其昌呢？最新被點名的人選是民進黨立委沈伯洋，甚至傳出已經有南部球團去接觸、探詢意願。對此，沈伯洋辦公室回應，感謝外界關注，但不多做評論；蔡其昌則說，熱愛棒球、有能力的人，都會是球團考量的對象。
+</p>
+<p>心臟差點跳出來，TeamTaiwan「再見雙殺」，把12強冠軍抱回家！在觀眾席記錄的立委沈伯洋，甚至太過激動忘記切換鏡頭，整段畫面只拍到他忘情嘶吼，讓外界看到身為資深球迷的真性情，
+</p>
+<p>立委(民)沈伯洋(6/7)說：「好好好沒問題。」只看球、看到忘我，沈伯洋也在今年6月站上投手丘，只見他架式十足、壓低重心，但一出手立刻破功，更自嘲自己表現只有「ㄦ級分」，不過明年似乎有機會，從球迷晉升為大家長。
+</p>
+<p>中職會長蔡其昌(7/18)說：「大家坐在一起支持棒球不分顏色，感覺真好。」現任中職會長蔡其昌期盼在明年3月「台日職棒交流賽」後，可以交接會長職務，而依照慣例會長一職，由6個球團共推人選，原先傳出教育部政次「張廖萬堅」。
+</p>
+<p>長期力挺棒球事務、個人也有意願承接，但由於被延攬擔任台中市副市長，意外打亂了綠營內部的共識，因此現在有消息指出，開創「洋流」氣勢、自己也熱愛運動的沈伯洋，是新「黑馬」人選，還傳出有「南部球團」，已經實際去接觸探詢意願。
+</p>
+<p>中職會長蔡其昌說：「下一任的會長其實不是我選的啦，那個是球團的事情，3月要卸任了嘛，那我只能祝福啦，我覺得可能熱愛棒球有能力的人，其實球團，都會是球團考量的對象。」
+</p>
+<p>面對傳聞、沈伯洋辦公室則回應，沈伯洋在市長大選後，接下來會以立委工作，以及協助民進黨候選人、贏得立委補選為目標，關於外界對未來發展之諸多想像，辦公室感謝外界關注、就不多做評論。話裡似乎還留有彈性，是否真的進軍中職、等明年見分曉。
+</p>
+<p align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202611/202611283106371.jpg"/>
+</p>
+<p align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611023096484.jpg"/>
+</p>
+<p align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202611/202611023096323.jpg"/>
+</p>]]></content>
+    <link href="https://news.cts.com.tw/cts/sports/202612/202612253115797.html"/>
+    <summary>接棒蔡其昌將任中職會長？　沈伯洋辦公室：不多評論</summary>
+    <category term="蔡其昌"/>
+    <category term="中職"/>
+    <category term="中職會長"/>
+    <category term="沈伯洋"/>
+    <published>2026-12-25T12:15:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.cts.com.tw/cts/politics/202612/202612253115796.html</id>
+    <title>連任就職！　蔣萬安喊話局處長：改善耗時行政程序 - 政治</title>
+    <updated>2026-12-25T12:10:00+08:00</updated>
+    <author>
+      <name>華視新聞網</name>
+    </author>
+    <content type="html"><![CDATA[<p>連任就職！ 蔣萬安喊話局處長：改善耗時行政程序
+</p>
+<p>台北市長蔣萬安今(25)日正式展開他的第二任期，行政院副院長鄭麗君以監誓人的身分出席就職儀式，還向蔣萬安喊話希望他多多出席行政院會，蔣萬安則表示，有透過各種管道與中央溝通。同天上午新的北市小內閣也走馬上任，蔣萬安在致詞時，特別交付任務，要找出市民最不方便、第一線同仁最耗費時間的行政流程，提出具體改革方案。
+</p>
+<p>台北市長蔣萬安從監誓人行政院副院長鄭麗君手中接下印信，第二任期正式開始，現場新的局處首長都來了，蔣市長也對他們下達上任後首要任務。台北市長蔣萬安說：「我要請每一位局處首長上任之後，要找出市民最不方便，第一線同仁最耗費時間的行政流程，提出具體改革方案。」
+</p>
+<p>蔣萬安這次的小內閣有16人卸任，14人留任，21調任，這21人中包含有三位民眾黨背景的官員，分別是資訊局長吳達偉、翡管局長徐文路以及公訓處長劉瀛仁。台北市資訊局長吳達偉說：「民眾黨那邊目前還是沒有特別的指示，但我們其實還是以民為本，做好對民眾這個有利的一個事務。」
+</p>
+<p>新的小內閣除了迎接新氣象，但有些舊的問題還有待解，像是兒虐問題，新任社會局長王崇斌怎麼處理這燙手山芋，另外新任教育局長張明文，除了過去在新北服務時曾涉入關說案，面對北市頻頻爆發的營養午餐問題也須要靠他。台北市教育局長張明文說：「一上任我馬上去聽聽看各界的意見，尤其是家長各界對於營養午餐的建議，那我會把它做一個統整。」台北市社會局長王崇斌說：「增加我們的敏感性，讓我們能夠在第一時間能夠做有效的處理，這個部分我都會跟我的同仁一起來共同來合作。」
+</p>
+<p>不僅蔣市長對新市府有期待，作為中央的代表，鄭麗君也向蔣萬安喊話。行政院副院長鄭麗君說：「要代表卓院長在此我們要歡迎，接下來蔣市長，多多出席我們每一週的行政院院會，讓中央地方直接溝通。」台北市長蔣萬安說：「我們其實很多跟中央協調溝通，我們也都會透過行政院院會，還有各種方式跟管道來緊密地合作。」新市府正式走馬上任，台北畢竟作為首都，無論是市長還是局處首長，每個布局都被仔細檢視。
+</p>
+<p align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612013107486.jpg"/>
+</p>
+<p align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611303106917.jpg"/>
+</p>]]></content>
+    <link href="https://news.cts.com.tw/cts/politics/202612/202612253115796.html"/>
+    <summary>連任就職！　蔣萬安喊話局處長：改善耗時行政程序</summary>
+    <category term="連任"/>
+    <category term="台北市長"/>
+    <category term="就職"/>
+    <category term="鄭麗君"/>
+    <category term="蔣萬安"/>
+    <published>2026-12-25T12:10:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.cts.com.tw/cts/politics/202612/202612253115794.html</id>
+    <title>涉信大水泥弊案　前宜蘭縣長林姿妙遭羈押禁見 - 政治</title>
+    <updated>2026-12-25T12:10:00+08:00</updated>
+    <author>
+      <name>華視新聞網</name>
+    </author>
+    <content type="html"><![CDATA[<p>涉信大水泥弊案 前宜蘭縣長林姿妙遭羈押禁見
+</p>
+<p>信大水泥弊案延燒，前宜蘭縣長林姿妙被法院裁定羈押禁見！林姿妙被控在縣長任內，涉嫌用職權刁難核發「空污許可證」，次子林佑澤疑似不當獲利超過2000萬元，長子林宜弘則涉嫌關說，分別以50萬和100萬元交保候傳。而林宜弘才剛成為宜蘭縣新科議員，今(25)日上午就職典禮神情凝重，表示擔心媽媽身體，會配合司法調查爭取清白。
+</p>
+<p>前宜蘭縣長林姿妙VS.記者說：「(縣長身體狀況還好嗎？)」緩緩下車走進地檢署，神情看似相當疲憊，前宜蘭縣長林姿妙兩年前因案被停職，這回又涉入信大水泥弊案，被法院裁定羈押禁見。
+</p>
+<p>前宜蘭縣長林姿妙VS.記者說：「(縣長這樣會感覺冤枉嗎？縣長)，冤枉。」24日下午在鏡頭前喊冤，結果漫長複訊後，卻得搭上囚車進看守所，林姿妙被控在縣長任內，涉嫌用職權「刁難」核發，空氣污染操作許可證還有減排標準，迫使信大水泥低價出售石灰石，幫助次子林佑澤疑似不當獲利超過兩千萬元，剛當選議員的長子林宜弘則是經營礦業公司，涉嫌透過政商關係關說，不法獲利數百萬到數千萬元，檢察官複訊後林佑澤50萬，林宜弘100萬交保，林姿妙則羈押禁見。
+</p>
+<p>坐在座位上，神情凝重低頭講電話，新科議員林宜弘25日上午參加就職典禮，也接到媽媽林姿妙被羈押消息，心情五味雜陳。宜蘭縣議員林宜弘VS.記者說：「我們全力配合檢調的調查，然後釐清真相，還我們清白，(會不會擔心縣長的身體)，當然會啊。」
+</p>
+<p>兩年前林姿妙涉嫌貪污洗錢等罪嫌，一審被判12年6月，縣長職務遭到停職，如今任期結束，卻又爆發弊案。選舉期間，母子常同框拜票，林姿妙交棒長子林宜弘順利當選議員，不料才剛就職，家族再陷入官司風暴。
+</p>
+<p align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115751.jpg"/>
+</p>
+<p align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115290.jpg"/>
+</p>]]></content>
+    <link href="https://news.cts.com.tw/cts/politics/202612/202612253115794.html"/>
+    <summary>涉信大水泥弊案　前宜蘭縣長林姿妙遭羈押禁見</summary>
+    <category term="弊案"/>
+    <category term="羈押禁見"/>
+    <category term="信大水泥"/>
+    <category term="林姿妙"/>
+    <category term="林佑澤"/>
+    <category term="林宜弘"/>
+    <published>2026-12-25T12:10:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.cts.com.tw/cts/politics/202612/202612253115795.html</id>
+    <title>交棒！　侯笑喊「皮繃緊點」　李四川：我宣誓前有點猶豫 - 政治</title>
+    <updated>2026-12-25T12:10:00+08:00</updated>
+    <author>
+      <name>華視新聞網</name>
+    </author>
+    <content type="html"><![CDATA[<p>交棒！ 侯笑喊「皮繃緊點」 李四川：我宣誓前有點猶豫
+</p>
+<p>新北市今(25)日舉行新任市長宣誓就職與印信交接典禮，前市長侯友宜卸下兩任8年的重擔，正式將市政棒子交給新任市長李四川。典禮結束後，侯友宜在市府同仁的淚水與歡送聲中，向服務了超過十年的新北市政府正式道別。
+</p>
+<p>新北市政府同仁說：「謝謝侯市長。」在市府同仁的簇擁，以及新任市長李四川的陪同下，慢慢步出新北市政府，前新北市長侯友宜25日正式卸下兩任八年的重擔，道別的時刻不少工作夥伴紅了眼眶。卸任新北市長侯友宜說：「新北市的偉大，因為有你們，謝謝大家，感謝大家。」
+</p>
+<p>從過去擔任副市長到後來兩任市長，在新北市府服務十多年，侯友宜將執政招牌，交棒給新任市長李四川。接過印信，也代表正式扛起市政責任，新北市長李四川走馬上任，就職典禮莊嚴隆重，但場外卻多了幾分趣味，仔細看看不少民眾手上，拿著的是李四川的專屬ACE飄帶，意外爆紅的諧音梗變成應援小物，而不只大玩網路迷因，李四川跟侯友宜的致詞互動，也逗樂台下貴賓。
+</p>
+<p>前新北市長侯友宜說：「如果有一天搭捷運遇到，要跟我打招呼，自己蓋的(捷運)，自己搭也不錯。」新北市長李四川說：「他(侯友宜)今天一直笑，我都滿臉憂愁，我要跟404萬市民報告，我絕對不會辜負大家給我的支持。」一個卸下重擔一個扛起責任，兩人有著截然不同的心情，而隨著侯友宜8年市長任期畫下句點，新北市正式迎來李四川時代。
+</p>
+<p align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202611/202611283106353.jpg"/>
+</p>]]></content>
+    <link href="https://news.cts.com.tw/cts/politics/202612/202612253115795.html"/>
+    <summary>交棒！　侯笑喊「皮繃緊點」　李四川：我宣誓前有點猶豫</summary>
+    <category term="侯友宜"/>
+    <category term="就職"/>
+    <category term="李四川"/>
+    <category term="新北市長"/>
+    <published>2026-12-25T12:10:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.cts.com.tw/cts/politics/202612/202612253115793.html</id>
+    <title>陳其邁交棒感性告白　賴瑞隆送登山杖　祝越爬越高 - 政治</title>
+    <updated>2026-12-25T12:10:00+08:00</updated>
+    <author>
+      <name>華視新聞網</name>
+    </author>
+    <content type="html"><![CDATA[<p>陳其邁交棒感性告白 賴瑞隆送登山杖 祝越爬越高
+</p>
+<p>高雄市長今(25)日舉行交接典禮，卸任市長陳其邁將印信交給新任市長賴瑞隆，結束2314天的市長任期，現場不少民眾特地到場歡送，依依不捨。賴瑞隆致詞時也細數陳其邁的施政成果，透露陳其邁已經將辦公室整理好，另外也送上登山杖，祝福陳其邁越爬越高，埋下伏筆。典禮結束後，賴瑞隆被問到自己的代表歌曲，當場唱起台語歌《堅持》，強調接下市政重擔，會繼續努力打拚，不辜負市民期待。
+</p>
+<p>典禮主持人說：「交接印信。」卸任市長陳其邁將印信交給新任市長賴瑞隆，正式卸下市長身分。前高雄市長陳其邁說：「2314天，同樣用深深一鞠躬來告別市長的工作。」好多市民朋友相當不捨，一早就來到高雄四維行政中心，舉起寫著大大「邁」字的布條，要來歡送陳其邁。民眾說：「非常的不捨，所以我們就集結了大家，一起來歡送他。」
+</p>
+<p>25日舉行高雄市長交接，並由內政部長劉世芳擔任監交，賴瑞隆在台上致詞，稱讚陳其邁政績斐然，也透露陳其邁前一晚，不只把辦公室整理得井然有序，還將浴室裡的檜木盆留給他，。高雄市長賴瑞隆說：「他買了一個檜木盆，六年的時間用不到三次，就可以看得出來，他花了多少的心力在市政上面。」
+</p>
+<p>賴瑞隆也贈送登山杖給喜歡爬山的陳其邁，祝福他可以越爬越高留下伏筆。高雄市長賴瑞隆說：「其邁市長卸任後跟我說他要去爬山，所以我特別送他登山杖，也希望他未來在爬山過程中，或者是未來爬到更高的位置的時候，都不要忘記接我電話。」
+</p>
+<p>典禮結束後，賴瑞隆被問到陳其邁的招牌歌曲是紅豆，那自己的代表歌曲是什麼？高雄市長賴瑞隆說：「堅定的心陪我們向前走，請你記得我們的名字。」賴瑞隆唱堅持，強調會好好打拚，絕對不會辜負市民的期待。
+</p>
+<p align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612173112893.jpg"/>
+</p>
+<p align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611293106580.jpg"/>
+</p>
+<p align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202611/202611273105851.jpg"/>
+</p>]]></content>
+    <link href="https://news.cts.com.tw/cts/politics/202612/202612253115793.html"/>
+    <summary>陳其邁交棒感性告白　賴瑞隆送登山杖　祝越爬越高</summary>
+    <category term="高雄市長"/>
+    <category term="陳其邁"/>
+    <category term="交棒"/>
+    <category term="賴瑞隆"/>
+    <published>2026-12-25T12:10:00+08:00</published>
   </entry>
   <entry>
     <id>https://news.cts.com.tw/cts/society/202612/202612233115142.html</id>
@@ -187,6 +423,7 @@
     <published>2026-12-23T11:16:00+08:00</published>
   </entry>
   <entry>
+<<<<<<< HEAD
     <id>https://news.cts.com.tw/cts/society/202612/202612243115750.html</id>
     <title>2度衝撞女鄰居！　檢依殺人未遂起訴　一審傷害罪判3年</title>
     <updated>2026-12-25T09:10:00+08:00</updated>
@@ -195,31 +432,84 @@
     </author>
     <content type="html"><![CDATA[
 <p>台中神岡一名25歲許姓男子，去年3月因為和鄰居林姓女子發生口角，竟然以時速77公里開車二度衝撞對方，甚至下車動腳攻擊，造成女子多處骨折，髖部得置換人工關節。檢方原本依殺人未遂罪起訴，不過法院近日一審判決出爐，改依傷害罪判刑3年，讓被害者家屬難以接受，強調將持續上訴討公道。
+=======
+    <id>https://news.cts.com.tw/cts/money/202612/202612253115805.html</id>
+    <title>傳砸千萬邀華莎開唱　技嘉員工：最愛公司的一天 - 財經</title>
+    <updated>2026-12-25T12:25:00+08:00</updated>
+    <author>
+      <name>華視新聞網</name>
+    </author>
+    <content type="html"><![CDATA[<p>傳砸千萬邀華莎開唱 技嘉員工：最愛公司的一天
 </p>
-<p>絲毫沒有煞車減速，駕駛猛踩油門，直接將站在路中央的女子撞倒，眼看女子倒地艱難起身，駕駛卻沒有就此罷手，倒車後再加速二度衝撞，甚至還下車朝女子動腳攻擊。
+<p>韓國實力派歌手華莎現身科技大廠技嘉尾牙宴，金曲一首接一首，瞬間點燃全場氣氛。根據平面媒體報導，光是華莎的唱酬就高達1000萬元。除了她之外，包括林宥嘉、陳華等知名歌手也到場開唱。技嘉董事長葉培城表示，今年雖然遇到捲入輝達GB300設備流向爭議等「小逆風」，但喊話員工「沒在怕」，絕不碰灰色地帶。
+>>>>>>> 323814fb0b68eca28f5349a49249365d83125acbdf97f6c35594bd2d65b4038d
 </p>
-<p>事情發生在去年3月18日台中神岡，檢警調查25歲許姓男子，因為和鄰居林姓女子發生口角，找人將對方騙到家門外，接著以時速77公里開車二度衝撞，造成女子多處骨折，髖部嚴重受損得置換人工關節，檢方依殺人未遂罪偵結起訴，不過近日一審判決出爐，卻讓被害者家屬相當不滿。
+<p>灰色短版上衣白色短裙，在台上勁歌熱舞，韓國實力派歌手「華莎」，登上AI伺服器大廠技嘉尾牙舞台。金曲一首接著一首，台下粉絲叫破喉嚨，華莎一共帶來6首招牌金曲，最後用「Good Goodbye」收尾，象徵跟舊的一年Say Goodbye。
 </p>
-<p>被害者母親說：「判三年哪有用，，才判三年，我孫子說不會撤銷要一直關他，他那時候就是打電話跟我女兒說，要過來跟她聊天，過來我女兒站在那邊就被他撞。」
+<p>技嘉旺年會卡司堪稱史上最豪華，平面媒體指出光是華莎的演出費用，就高達1000萬台幣，金曲級巨星陣容也相當豪華，。林宥嘉「說謊」說：「我沒有說謊，我何必說謊。」林宥嘉演唱一首「說謊」勾起無數人的青春回憶，經典華語情歌，讓台下歌迷聽得如癡如醉，新生代歌手陳華也現身開唱。
 </p>
-<p>法院審理後改依傷害罪論處，判處許姓男子3年有期徒刑，被害女子的媽媽氣憤難平，強調將請求檢方上訴，因為事發至今已經超過一年半，女兒的傷勢仍未痊癒，還得持續回診治療。被害者母親說：「去看醫生，醫生說禮拜四還要回診一趟。」
+<p>技嘉尾牙誠意十足，不只請來當紅藝人，更祭出超豪華抽獎獎項，送出8輛豪華轎車6輛機車及多項家電，還準備160萬元現金獎，董事長葉培城更在晚會尾聲驚喜宣布，全體員工人人有獎，每人可領3萬元大紅包，總金額近兩千萬元。
 </p>
-<p>而回顧全案審理過程，許姓男子原訂今年5月出庭，當時交保在外的他卻未到庭，辯護律師聲稱他出境工作短期無法返台，法院不准假拘提未果後發布通緝，直到今年8月才將人查緝到案裁定羈押。歷經一年多的司法程序，如今等來的卻是3年徒刑，讓被害者家屬難以接受。
+<p>技嘉董事長葉培城說：「今(24)日是一個很值得慶祝的日子，因為你們都知道，技嘉40歲了。」技嘉先前捲入輝達GB300設備流向爭議，葉培城坦言今年遇到「小逆風」，但向全體員工喊話「沒在怕」，更直言不碰灰色地帶，有把握明年東南亞業績先不算，2027還是高度成長，只是在拚穩健成長的同時，如何因應瞬息萬變的國際政經局勢，成為公司的一大課題。
 </p>
-<p align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115748.jpg"/>
+<p align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612103110477.jpg"/>
 </p>
-<p align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115749.jpg"/>
+<p align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115800.jpg"/>
 </p>
-<p align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115745.jpg"/>
+<p align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115799.jpg"/>
 </p>]]></content>
-    <link href="https://news.cts.com.tw/cts/society/202612/202612243115750.html"/>
-    <summary>2度衝撞女鄰居！　檢依殺人未遂起訴　一審傷害罪判3年</summary>
-    <category term="車禍"/>
-    <category term="起訴"/>
-    <category term="衝撞"/>
-    <category term="殺人未遂"/>
-    <category term="鄰居"/>
-    <published>2026-12-25T09:10:00+08:00</published>
+    <link href="https://news.cts.com.tw/cts/money/202612/202612253115805.html"/>
+    <summary>傳砸千萬邀華莎開唱　技嘉員工：最愛公司的一天</summary>
+    <category term="尾牙"/>
+    <category term="獎金"/>
+    <category term="紅包"/>
+    <category term="技嘉"/>
+    <category term="葉培城"/>
+    <category term="華莎"/>
+    <published>2026-12-25T12:25:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.cts.com.tw/cts/international/202612/202612253115763.html</id>
+    <title>憂偷拍！荷禁售Meta智慧眼鏡　違規最高罰3.5億台幣 - 國際</title>
+    <updated>2026-12-25T10:55:00+08:00</updated>
+    <author>
+      <name>華視新聞網</name>
+    </author>
+    <content type="html"><![CDATA[<p>憂偷拍！荷禁售Meta智慧眼鏡 違規最高罰3.5億台幣
+</p>
+<p>荷蘭法院24日宣布，從2027年1月18日起，荷蘭境內禁止販售Meta推出的智慧眼鏡，理由是有心人士很容易利用這類裝置，偷拍他人，如果Meta沒有遵守禁令，將面臨每日相當新台幣350多萬台幣罰款，最高可罰3.5億台幣。
+</p>
+<p>智慧眼鏡可以用來拍照錄影，或與AI助理互動，荷蘭法院引述報導指出，有充分理由相信，已有上百位女性已經在不知情情況下遭偷拍，儘管眼鏡正面有個小燈會閃爍，代表正在錄影，但設計不明顯，不容易被察覺。類似裝置在歐洲其他國家也引起反彈，德國消費者保護協會先前也表示，AI智慧眼鏡涉及資料隱私疑慮，將對Meta及製造商雷朋採取法律行動。
+</p>]]></content>
+    <link href="https://news.cts.com.tw/cts/international/202612/202612253115763.html"/>
+    <summary>憂偷拍！荷禁售Meta智慧眼鏡　違規最高罰3.5億台幣</summary>
+    <category term="偷拍"/>
+    <category term="荷蘭"/>
+    <category term="禁售"/>
+    <category term="智慧眼鏡"/>
+    <category term="Meta"/>
+    <published>2026-12-25T10:55:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.cts.com.tw/cts/general/202612/202612243115703.html</id>
+    <title>台北101點燈致敬警察　賈永婕：願每次出勤平安回家 - 綜合</title>
+    <updated>2026-12-24T22:00:00+08:00</updated>
+    <author>
+      <name>華視新聞網</name>
+    </author>
+    <content type="html"><![CDATA[<p>台北101點燈致敬警察 賈永婕：願每次出勤平安回家
+</p>
+<p>今(24)日是溫馨的平安夜，不過近日台南殺警案兇嫌二審逃死，引爆全民怒火。對此，台北101董事長賈永婕宣布，今晚台北101除了原有的民眾祈福點燈外，也特別為站在最前線守護社會的警察點亮燈光。
+</p>
+<p>除了101點燈向警察致意,賈永婕發文喊話，「有些敬意，我們用行動表達」，謝謝警察一直站在最前線。願每一次出勤，都能平安回家。
+</p>]]></content>
+    <link href="https://news.cts.com.tw/cts/general/202612/202612243115703.html"/>
+    <summary>台北101點燈致敬警察　賈永婕：願每次出勤平安回家</summary>
+    <category term="賈永婕"/>
+    <category term="警察"/>
+    <category term="點燈"/>
+    <category term="台北101"/>
+    <published>2026-12-24T22:00:00+08:00</published>
   </entry>
   <entry>
     <id>https://news.cts.com.tw/cts/entertain/202612/202612253115740.html</id>
@@ -245,7 +535,7 @@
     <author>
       <name>華視新聞網</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc4%2F19%2Ff8%2F7e%2Fc419f87ea52fb6adeaa2a1c76622f5d5.webp&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fc4%2F19%2Ff8%2F7e%2Fc419f87ea52fb6adeaa2a1c76622f5d5.webp&q=75"/>
 </p>
 <p>磊山保經2026年在企業治理、財務管理、數位創新、人才培育、品牌傳播及社會責任等領域，共獲16項獎項及認證肯定，自2010年創立以來累計達160項。來自不同領域的肯定，不僅展現磊山各部門的專業實力，也反映企業多元且均衡發展的經營成果，其中，記錄《你 我 我們音樂會》的微電影《讓愛，成為彼此的光》，於12月22日獲頒「2026第十屆台北金鵰微電影展」網路最佳人氣獎，也是本屆唯一獲獎的保經公司。
 </p>
@@ -269,7 +559,7 @@
 </p>
 <p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612093110285.jpg&q=75"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612073109458.jpg&q=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612073109458.jpg&q=75"/>
 </p>]]></content>
     <link href="https://news.cts.com.tw/cts/pr/202612/202612243115454.html"/>
     <summary>磊山保經2026年獲16項專業獎項肯定</summary>
@@ -329,9 +619,9 @@
 </p>
 <p>學生說：「有些材料的話可以和家人一起學，比較傳統希望它能傳承下去。」憑著這股堅持與巧思，將傳統春仔花加入創新，更透過校園傳承，讓這門指尖上的老工藝，繼續綻放新生命。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612243115712.jpg&q=75"/>
+<p align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612243115712.jpg"/>
 </p>
-<p align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115703.jpg"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115703.jpg&q=75"/>
 </p>
 <p align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612243115708.jpg"/>
 </p>]]></content>
@@ -351,26 +641,26 @@
     <author>
       <name>華視新聞網</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://www.cts.com.tw/data/images/b3/74/04/9c/b374049c4ee736dd81b9972ea131efa3.webp"/>
 </p>
 
 <p>電源雙雄台達電和光寶科，近期股價表現兩樣情！台達電漲幅壓抑，光寶科卻逆勢大漲，半年來漲幅將近一倍，讓不少台達電投資人感到無奈。資深分析師蔡明翰分析，不同屬性的投資人，就會做出不一樣的選擇，以目前盤勢來看，光寶科適合短線操作，長線還是選擇台達電。
 </p>
 <p>蔡明翰比對台達電和光寶科優勢並指出，台達電是AI電力基礎建設龍頭，台達電護城河較深且廣，盈餘能見度高；光寶科集中於特定強勢產品，盈餘快速改善但波動較大。他進一步解釋，光寶科因為現在基期低，所以相對比較有成長空間，但波動也會因此變大。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2Fc9%2Fa7%2Ff7%2F56c9a7f7eb6f129b5b88145d3ae7c7ec.webp&q=75"/>
+<p align="center"><img src="https://www.cts.com.tw/data/images/56/c9/a7/f7/56c9a7f7eb6f129b5b88145d3ae7c7ec.webp"/>
 </p>
 <p>從未來預估獲利成長幅度來看，資料顯示，台達電去年EPS成長幅度是70%，2026年再成長77%，甚至到2027年還有58.5%的成長幅度；光寶科2025年EPS成長幅度是27%，2026年成長52%，2027年成長13.5%。以目前的預估來看，長線來看，台達電是較有成長潛力，光寶科則是反映今年營收的成長。
 </p>
 <p>蔡明翰建議，剛進買進台達電的投資人，若是閒錢這筆資金最好抱到年底，相對來說風險會比較低，如果只是1-2週的時間，短線較難獲利。總結而言，短線可考慮光寶科，長線則建議選擇市占率高且技術層次較佳的台達電。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"/>
+<p align="center"><img src="https://www.cts.com.tw/data/images/9c/dd/bd/bd/9cddbdbd22b3b6add211a92a895eb033.webp"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"/>
+<p align="center"><img src="https://www.cts.com.tw/data/images/08/43/d8/d7/0843d8d77eac5b29a7a20afbc211919d.webp"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"/>
+<p align="center"><img src="https://www.cts.com.tw/data/images/4a/bc/7d/19/4abc7d19a49365468cb4b9555476a3d6.webp"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115679.jpg&q=75"/>
+<p align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612243115679.jpg"/>
 </p>]]></content>
     <link href="https://news.cts.com.tw/cts/money/202609/202609043075126.html"/>
     <summary>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</summary>
@@ -460,11 +750,11 @@
 </p>
 <p>主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"/>
+<p align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202602/20260228-1266964.jpg"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612243115712.jpg&q=75"/>
+<p align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612243115712.jpg"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115703.jpg&q=1"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115703.jpg&q=75"/>
 </p>]]></content>
     <link href="https://news.cts.com.tw/cts/arts/202603/202603282568721.html"/>
     <category term="宜蘭"/>
@@ -507,11 +797,11 @@
 </p>
 <p>只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"/>
+<p align="center"><img src="https://www.cts.com.tw/data/images/78/1f/58/5c/781f585ce3351b3e886ae8e4ac097362.webp"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612243115451.jpg&q=75"/>
+<p align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612243115451.jpg"/>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612243115448.jpg&q=75"/>
+<p align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612243115448.jpg"/>
 </p>]]></content>
     <link href="https://news.cts.com.tw/cts/general/202612/202612053108863.html"/>
     <summary>兩大音樂盛事拚場！網盤點「5台灣之光」回家鄉</summary>

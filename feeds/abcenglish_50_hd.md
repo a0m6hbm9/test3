@@ -1,4 +1,4 @@
-### Trump to sign bill restricting China's access to AI chips
+### The US is tightening its grip on AI chips. Here's what it means
 
 *2026-12-25 02:45*
 
