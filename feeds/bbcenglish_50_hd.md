@@ -14,27 +14,19 @@ King Charles III has delivered his annual Christmas Day message to the UK and Co
 
 
 ---
+### Christmas truce between Russia and Ukraine ends with no reports of major strikes
+
+*2026-12-25 21:14*
+
+The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.
+
+
+---
 ### Strictly Come Dancing crowns its Christmas champions
 
 *2026-12-25 18:38*
 
 The judges and audience voted for six couples, featuring celebrities who had all previously been on Strictly.
-
-
----
-### Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it
-
-*2026-12-25 13:03*
-
-Both sides accused each other of violations but neither reported major strikes on the first of three short ceasefires.
-
-
----
-### Wham's Last Christmas makes history as the 75th Christmas number one
-
-*2026-12-25 15:19*
-
-The festive classic tops the chart on the 10th anniversary of singer George Michael's death.
 
 
 ---
@@ -51,6 +43,14 @@ Trump has acknowledged that the legislation would "likely cause a large-scale tr
 *2026-12-25 17:42*
 
 After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.
+
+
+---
+### Wham's Last Christmas makes history as the 75th Christmas number one
+
+*2026-12-25 15:19*
+
+The festive classic tops the chart on the 10th anniversary of singer George Michael's death.
 
 
 ---

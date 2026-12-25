@@ -98,11 +98,11 @@ Georgia became a hub for surrogate pregnancies after Russia's full-scale invasio
 
 
 ---
-### Ukraine: Christmas ceasefire largely holding despite minor violations
+### Ukraine: 48-hour Christmas ceasefire with Russia comes to an end
 
 *2026-12-25 10:03*
 
-A Christmas ceasefire was still holding as of Friday, despite both Ukraine and Russia accusing the other of violating the two-day truce. This is the first of three ceasefires over the holiday period. DW has more.
+The ceasefire largely held, despite both Ukraine and Russia accusing the other of violating the two-day truce. This was the first of three ceasefires over the holiday period. DW has more.
 
 標籤：News
 

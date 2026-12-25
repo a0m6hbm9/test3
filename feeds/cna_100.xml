@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.cna.com.tw/</id>
   <title>中央社 CNA 全球書面語新聞</title>
-  <updated>2026-12-26T04:46:00+08:00</updated>
+  <updated>2026-12-26T05:34:00+08:00</updated>
   <author>
     <name>中央社 CNA 全球書面語新聞</name>
   </author>
@@ -40,9 +40,59 @@
     <published>2026-12-25T22:46:00+08:00</published>
   </entry>
   <entry>
+    <id>https://www.cna.com.tw/news/aspt/202612260006.aspx</id>
+    <title>溫班亞馬狂轟41分　馬刺耶誕大戰93比91險勝尼克</title>
+    <updated>2026-12-26T05:34:00+08:00</updated>
+    <author>
+      <name>徐睿承</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>（中央社洛杉磯25日綜合外電報導）美國職籃NBA耶誕節上演上季總冠軍賽戲碼，聖安東尼奧馬刺靠著法國球星溫班亞馬（Victor Wembanyama）全場攻下41分，其中第4節就拿下18分，終場以93比91力退衛冕軍紐約尼克，成功報了一箭之仇。
+</p>
+<p>尼克上季在總冠軍賽4比1擊敗馬刺，結束長達53年的冠軍荒。尼克今天一度落後16分，卻在比賽剩下不到3分鐘時強勢反撲，將比分追成79比79平手。
+</p>
+<p>這一幕讓馬刺想起今年6月總冠軍賽第4戰的慘痛回憶，當時尼克曾在落後29分下逆轉勝。
+</p>
+<p>不過，這次溫班亞馬沒有讓歷史重演。他先完成一記4分打，接著投進高難度轉身跳投，幫助馬刺重新拉開差距，並在比賽最後關頭穩穩投進兩記關鍵罰球，確保馬刺拿下勝利。
+</p>
+<p>這位法國超級球星另外貢獻13個籃板、2次抄截及2次阻攻，22次罰球出手命中19球。
+</p>
+<p>尼克方面，布朗森（Jalen Brunson）攻下全隊最高32分，但這次尼克未能完成逆轉。
+</p>
+<p>馬刺戰績提升至27勝6敗，高居全聯盟第一；尼克吞下近期4連敗，戰績降至15勝16敗。
+</p>
+<p>這場比賽是NBA耶誕節特別賽程5場比賽中的首戰。
+</p>
+<p>另一場焦點賽事，超級球星詹姆斯（LeBron James）在離開洛杉磯湖人、轉戰費城76人後，將首度對決老東家。
+</p>
+<p>湖人近期正處於5連勝，但唐西奇（Luka Doncic）受傷，這場比賽將缺少這名主力球員。
+</p>
+<p>詹姆斯重返洛杉磯，也可能上演家庭團聚戲碼，因為他的兒子布朗尼（Bronny James）可能代表湖人出賽。
+</p>
+<p>其他賽事方面，波士頓塞爾蒂克將在主場迎戰邁阿密熱火，這也是東區排名前兩名球隊的正面交鋒。
+</p>
+<p>西區方面，明尼蘇達灰狼將在主場迎戰由兩屆年度最有價值球員（MVP）亞歷山大（Shai Gilgeous-Alexander）領軍的奧克拉荷馬雷霆，兩支強隊將展開對決。
+</p>
+<p>此外，金州勇士也將在主場迎戰丹佛金塊。（編譯： 徐睿承 ）1151226
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/aspt/202612260006.aspx"/>
+    <summary>美國職籃NBA耶誕節上演上季總冠軍賽戲碼，聖安東尼奧馬刺靠著法國球星溫班亞馬（Victor Wembanyama）全場攻下41分，其中第4節就拿下18分，終場以93比91力退衛冕軍紐約尼克，成功報了一箭之仇。</summary>
+    <category term="奧克拉荷馬雷霆"/>
+    <category term="布朗尼"/>
+    <category term="總冠軍賽"/>
+    <category term="溫班亞馬"/>
+    <category term="洛杉磯湖人"/>
+    <category term="金州勇士"/>
+    <category term="布朗森"/>
+    <category term="聖安東尼奧馬刺"/>
+    <category term="紐約尼克"/>
+    <category term="丹佛金塊"/>
+    <published>2026-12-26T05:34:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://www.cna.com.tw/news/aopl/202612260005.aspx</id>
     <title>民主剛果首都金夏沙暴雨成災　至少115人死亡、12人失蹤</title>
-    <updated>2026-12-26T04:46:00+08:00</updated>
+    <updated>2026-12-25T20:46:00+00:00</updated>
     <author>
       <name>徐睿承</name>
     </author>
@@ -233,41 +283,6 @@
     <category term="五角大廈"/>
     <category term="中國"/>
     <published>2026-12-25T23:42:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/acn/202612250247.aspx</id>
-    <title>中國證監會聯手多部門　強化國家隊穩市</title>
-    <updated>2026-12-25T15:11:00+00:00</updated>
-    <author>
-      <name>陳鎧妤</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>（中央社台北25日電）中國股市今天震盪走低，90檔個股跌停。中國證監會晚間發布，指近日中國證監會主席吳清帶隊分別赴中國央行、國務院國資委、金融監管總局，與央行行長潘功勝等人，就進一步完善資本市場穩市機制等進行交流。有中國媒體形容，「吳清就在馬不停蹄協調擴大穩市『朋友圈』」。
-</p>
-<p>中國證監會25日晚間發布消息稱，近日吳清帶隊分別赴中國人民銀行（央行）、國務院國資委、金融監管總局，與行長潘功勝、主任程福波、局長丁向群，就深入貫徹落實中央經濟工作會議和國務院常務會議部署要求，進一步完善資本市場穩市機制，持續深化資本市場投融資綜合改革等深入交流。
-</p>
-<p>對於下一步工作，各方表示，將加強工作協同，實施好現有政策，同時謀劃推出更多新的政策。要持續完善資本市場穩市機制，加力發揮「國家隊」穩市作用，進一步優化中央匯金公司的類「平準基金」功能，提供充足流動性保障，推動用好用足支持資本市場的結構性貨幣政策工具。
-</p>
-<p>同時，要進一步完善保險資金、年金基金等入市政策，全面落實長周期考核，積極發展壯大中長期投資力量。督促引導國有上市公司在市值管理、分紅回購等方面發揮好帶頭示範作用，不斷提高投資價值。
-</p>
-<p>中國人民銀行25日也公布，近日召開了2026年第4季例會，在資本市場方面，指要維護金融市場穩定運行，完善資本市場穩市機制，提供充足流動性保障。
-</p>
-<p>人民銀行官網也透露，潘功勝與吳清24日罕見舉行會談，提到要提供充足流動性保障，完善資本市場穩市機制。
-</p>
-<p>中國媒體第一財經今天報導，中共中央財辦有關負責人14日在答記者問中進一步對「國家隊」啟動情形、協同穩市機制等作出說明，指出將優化貨幣、財稅、國資、金融監管等相關政策與維護資本市場穩定的協同聯動，合力營造股市穩定的良好環境。
-</p>
-<p>報導表示，在業內看來，貨幣、財稅、國資、金融監管被一併納入協同，體現了決策層的系統思維，意味著資本市場穩定不再只是監管部門的分內事，而是宏觀政策組合共同維護的目標。（編輯： 陳鎧妤 /廖文綺）1151225
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/acn/202612250247.aspx"/>
-    <summary>中國股市今天震盪走低，90檔個股跌停。中國證監會晚間發布，指近日中國證監會主席吳清帶隊分別赴中國央行、國務院國資委、金融監管總局，與央行行長潘功勝等人，就進一步完善資本市場穩市機制等進行交流。有中國媒體形容，「吳清就在馬不停蹄協調擴大穩市『朋友圈』」。</summary>
-    <category term="中央匯金公司"/>
-    <category term="中國股市"/>
-    <category term="潘功勝"/>
-    <category term="吳清"/>
-    <category term="中國央行"/>
-    <category term="中國證監會"/>
-    <category term="中國人民銀行"/>
-    <published>2026-12-25T23:11:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/aipl/202612250241.aspx</id>
@@ -796,6 +811,41 @@
     <category term="布魯克林"/>
     <category term="紐約"/>
     <published>2026-12-25T16:05:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cna.com.tw/news/acn/202612250247.aspx</id>
+    <title>中國證監會聯手多部門　強化國家隊穩市</title>
+    <updated>2026-12-25T15:11:00+00:00</updated>
+    <author>
+      <name>陳鎧妤</name>
+    </author>
+    <content type="html"><![CDATA[
+<p>（中央社台北25日電）中國股市今天震盪走低，90檔個股跌停。中國證監會晚間發布，指近日中國證監會主席吳清帶隊分別赴中國央行、國務院國資委、金融監管總局，與央行行長潘功勝等人，就進一步完善資本市場穩市機制等進行交流。有中國媒體形容，「吳清就在馬不停蹄協調擴大穩市『朋友圈』」。
+</p>
+<p>中國證監會25日晚間發布消息稱，近日吳清帶隊分別赴中國人民銀行（央行）、國務院國資委、金融監管總局，與行長潘功勝、主任程福波、局長丁向群，就深入貫徹落實中央經濟工作會議和國務院常務會議部署要求，進一步完善資本市場穩市機制，持續深化資本市場投融資綜合改革等深入交流。
+</p>
+<p>對於下一步工作，各方表示，將加強工作協同，實施好現有政策，同時謀劃推出更多新的政策。要持續完善資本市場穩市機制，加力發揮「國家隊」穩市作用，進一步優化中央匯金公司的類「平準基金」功能，提供充足流動性保障，推動用好用足支持資本市場的結構性貨幣政策工具。
+</p>
+<p>同時，要進一步完善保險資金、年金基金等入市政策，全面落實長周期考核，積極發展壯大中長期投資力量。督促引導國有上市公司在市值管理、分紅回購等方面發揮好帶頭示範作用，不斷提高投資價值。
+</p>
+<p>中國人民銀行25日也公布，近日召開了2026年第4季例會，在資本市場方面，指要維護金融市場穩定運行，完善資本市場穩市機制，提供充足流動性保障。
+</p>
+<p>人民銀行官網也透露，潘功勝與吳清24日罕見舉行會談，提到要提供充足流動性保障，完善資本市場穩市機制。
+</p>
+<p>中國媒體第一財經今天報導，中共中央財辦有關負責人14日在答記者問中進一步對「國家隊」啟動情形、協同穩市機制等作出說明，指出將優化貨幣、財稅、國資、金融監管等相關政策與維護資本市場穩定的協同聯動，合力營造股市穩定的良好環境。
+</p>
+<p>報導表示，在業內看來，貨幣、財稅、國資、金融監管被一併納入協同，體現了決策層的系統思維，意味著資本市場穩定不再只是監管部門的分內事，而是宏觀政策組合共同維護的目標。（編輯： 陳鎧妤 /廖文綺）1151225
+</p>]]></content>
+    <link href="https://www.cna.com.tw/news/acn/202612250247.aspx"/>
+    <summary>中國股市今天震盪走低，90檔個股跌停。中國證監會晚間發布，指近日中國證監會主席吳清帶隊分別赴中國央行、國務院國資委、金融監管總局，與央行行長潘功勝等人，就進一步完善資本市場穩市機制等進行交流。有中國媒體形容，「吳清就在馬不停蹄協調擴大穩市『朋友圈』」。</summary>
+    <category term="中央匯金公司"/>
+    <category term="中國股市"/>
+    <category term="潘功勝"/>
+    <category term="吳清"/>
+    <category term="中國央行"/>
+    <category term="中國證監會"/>
+    <category term="中國人民銀行"/>
+    <published>2026-12-25T23:11:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/acn/202612250242.aspx</id>
@@ -2058,11 +2108,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/ahel/202612250219.aspx</id>
     <title>行憲紀念日連假第2天國道16路段易塞　國5北向恐塞至深夜</title>
-    <updated>2026-12-25T17:13:07.403282+00:00</updated>
+    <updated>2026-12-25T22:00:56.163929+00:00</updated>
     <author>
       <name>黃巧雯</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F2000x1312_wmky_7959171556544_202612250029000000.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/2000x1312_wmky_7959171556544_202612250029000000.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>26日是行憲紀念日連假第2天，高公局預計國道16路段雍塞。圖為國道1號泰山南下路段。中央社記者張皓安攝 115年12月25日</em>
 </p>
@@ -2101,11 +2151,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/ahel/202612250187.aspx</id>
     <title>寒流來襲明天至27日清晨最冷　中部以北、宜花探8度</title>
-    <updated>2026-12-25T17:13:07.403282+00:00</updated>
+    <updated>2026-12-25T22:00:56.163929+00:00</updated>
     <author>
       <name>黃巧雯</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F2000x1395_wmky_38871810694540_202612250221000000.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/2000x1395_wmky_38871810694540_202612250221000000.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>寒流南下，25日各地氣溫逐漸下降、越夜越冷。中央氣象署預估27日清晨中部以北及宜蘭，低溫下探攝氏8至10度。圖為有民眾25日晚間帶著孩童到台北自來水園區欣賞耶誕燈飾，不忘做好保暖措施。中央社記者鄭清元攝 115年12月25日</em>
 </p>
@@ -2202,11 +2252,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/asoc/202612250215.aspx</id>
     <title>台南柴油公車起火緊急疏散　同批6輛立刻停駛</title>
-    <updated>2026-12-25T17:13:07.403282+00:00</updated>
+    <updated>2026-12-25T22:00:56.163929+00:00</updated>
     <author>
       <name>張榮祥</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1477x1108_wmkn_397314890527_202612250207000000.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1477x1108_wmkn_397314890527_202612250207000000.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>台南市中西區西門路一輛公車25日下午行駛時突然起火燃燒，消防獲報趕往搶救，車內20多名乘客緊急疏散，駕駛疑吸入性嗆傷送醫。（台南市消防局提供）中央社記者張榮祥傳真 115年12月25日</em>
 </p>
@@ -2228,11 +2278,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/asoc/202612250190.aspx</id>
     <title>台南市區公車起火緊急疏散乘客20多人　駕駛送醫</title>
-    <updated>2026-12-25T17:13:07.403282+00:00</updated>
+    <updated>2026-12-25T22:00:56.163929+00:00</updated>
     <author>
       <name>張榮祥</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F2000x1500_wmkn_14541925548499_202612250194000000.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/2000x1500_wmkn_14541925548499_202612250194000000.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>台南市中西區西門路1輛公車25日下午突然起火燃燒，消防局已灌救撲滅，車上20多名乘客及駕駛皆已疏散。（台南市消防局提供）中央社記者張榮祥傳真 115年12月25日</em>
 </p>
@@ -2244,7 +2294,7 @@
 </p>
 <p>這起公車起火發生在中西區西門路中華電信服務處大樓前，對面是原大億麗緻酒店，不遠處是新光三越新天地店，車水馬龍，向來是市區精華地段，公車起火事故影片已在網路社群平台瘋傳。（編輯：管中維）1151225
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1200x900_wmkn_0_C20261225000207.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1200x900_wmkn_0_C20261225000207.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>台南市中西區西門路一輛公車25日下午行駛時突然起火燃燒，消防獲報趕往搶救，車內20多名乘客緊急疏散，駕駛疑吸入性嗆傷送醫。（台南市消防局提供）中央社記者張榮祥傳真 115年12月25日</em>
 </p>]]></content>
@@ -2260,11 +2310,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/asoc/202612250188.aspx</id>
     <title>台南市區公車起火　消防局灌救撲滅</title>
-    <updated>2026-12-25T16:10:19.774913+00:00</updated>
+    <updated>2026-12-25T22:00:56.163929+00:00</updated>
     <author>
       <name>張榮祥</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1200x900_wmkn_0_C20261225000194.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1200x900_wmkn_0_C20261225000194.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>台南市中西區西門路1輛公車25日下午突然起火燃燒，消防局已灌救撲滅，傷亡有待確認。（台南市消防局提供）中央社記者張榮祥傳真 115年12月25日</em>
 </p>
@@ -2315,11 +2365,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/asoc/202612250164.aspx</id>
     <title>嘉義阿里山特富野鄒族部落火警　延燒5戶建築無人傷</title>
-    <updated>2026-12-25T14:38:09.897807+00:00</updated>
+    <updated>2026-12-25T22:00:56.163929+00:00</updated>
     <author>
       <name>蔡智明</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1176x900_wmkn_0_C20261225000191.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1176x900_wmkn_0_C20261225000191.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>嘉義縣阿里山達邦村特富野鄒族部落25日火警，延燒祭屋等5戶木造建築，火勢猛烈，消防局動員到場灌救。（嘉義縣消防局提供）中央社記者蔡智明傳真 115年12月25日</em>
 </p>
@@ -2336,11 +2386,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/asoc/202612250141.aspx</id>
     <title>冒用公家機構提民眾個資詐騙　警：受害年齡層擴大</title>
-    <updated>2026-12-25T17:13:07.403282+00:00</updated>
+    <updated>2026-12-25T22:00:56.163929+00:00</updated>
     <author>
       <name>劉建邦</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1200x900_wmky_340035080910_202407070016000000.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1200x900_wmky_340035080910_202407070016000000.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>圖為內政部警政署刑事警察局。（中央社檔案照片）</em>
 </p>
@@ -2369,11 +2419,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/asoc/202612250121.aspx</id>
     <title>拒接警調電話又疑似串證　林姿妙涉信大水泥案遭羈押</title>
-    <updated>2026-12-25T14:38:09.897807+00:00</updated>
+    <updated>2026-12-25T22:00:56.163929+00:00</updated>
     <author>
       <name>沈如峰</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1071x714_wmky_826622610437_202412250103000000.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1071x714_wmky_826622610437_202412250103000000.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>前宜蘭縣長林姿妙涉及信大水泥交易弊案，宜蘭地院25日依貪污治罪條例等罪嫌，裁定羈押禁見。（中央社檔案照片）</em>
 </p>
@@ -2402,11 +2452,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/asoc/202612250108.aspx</id>
     <title>矯正署長林憲銘平安夜慰勉矯正機關值勤人員　贈平安福袋</title>
-    <updated>2026-12-25T14:38:09.897807+00:00</updated>
+    <updated>2026-12-25T22:00:56.163929+00:00</updated>
     <author>
       <name>劉世怡</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F927x900_wmkn_0_C20261225000137.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/927x900_wmkn_0_C20261225000137.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>法務部矯正署長林憲銘（左）24日平安夜特地準備福袋，前往台北監獄及台北少年觀護所慰勉留守的值勤人員，並了解勤務運作及職員照護措施。（矯正署提供）中央社記者劉世怡傳真 115年12月25日</em>
 </p>
@@ -2435,11 +2485,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/asoc/202612250103.aspx</id>
     <title>輕航機迫降雲林虎尾農田　警尋機組員</title>
-    <updated>2026-12-25T14:38:09.897807+00:00</updated>
+    <updated>2026-12-25T22:00:56.163929+00:00</updated>
     <author>
       <name>姜宜菁</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1599x900_wmkn_0_C20261225003002.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1599x900_wmkn_0_C20261225003002.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>雲林縣消防局25日接獲報案，有架輕航機迫降虎尾鎮農田，救護人員到達現場未發現機組人員。 （民眾提供） 中央社記者姜宜菁傳真 115年12月25日</em>
 </p>
@@ -2460,11 +2510,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/aloc/202612250225.aspx</id>
     <title>劉和然接新北捷運公司董事長　李政安任總經理</title>
-    <updated>2026-12-25T17:43:04.841719+00:00</updated>
+    <updated>2026-12-25T22:00:56.163929+00:00</updated>
     <author>
       <name>曹亞沿</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1200x900_wmkn_0_C20261225000226.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1200x900_wmkn_0_C20261225000226.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>新北大眾捷運股份有限公司25日召開臨時董事會，通過由前新北市副市長劉和然（右2）接任董事長、前捷運工程局長李政安（左2）出任總經理。（新北捷運公司提供）中央社記者曹亞沿傳真 115年12月25日</em>
 </p>
@@ -2523,11 +2573,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/aloc/202612250223.aspx</id>
     <title>張麗善報到12/30補宣誓　李四川：3副市長共同治理</title>
-    <updated>2026-12-25T17:43:04.841719+00:00</updated>
+    <updated>2026-12-25T22:00:56.163929+00:00</updated>
     <author>
       <name>黃旭昇</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1478x900_wmkn_0_C20261225000228.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1478x900_wmkn_0_C20261225000228.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>新北市政府小內閣各一級機關首長，除副市長張麗善、交通局長邱俊龍尚未完成宣誓外，其餘皆在市長李四川（左）監誓下，於25日宣誓就職。（新北市新聞局提供）中央社記者黃旭昇傳真 115年12月25日</em>
 </p>
@@ -2543,35 +2593,35 @@
 </p>
 <p>李四川回應中央社記者詢問表示，張麗善當過縣長，各個角色應該都能夠適應。原則上會與張麗善聊一聊，了解她希望能協助新北市府哪一部分，也會尊重她的意見。整個市政府只要副市長能協助的，3名副市長都可以共同治理，可以表達意見。（編輯：管中維）1151225
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1484x900_wmky_0_C20261225000227.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1484x900_wmky_0_C20261225000227.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>新北市長李四川（前右2）25日受訪時被問及3名副市長如何分工時表示，會依個人專業，由副市長自己選擇要督導的局處，將先傾聽其想法與意願。而副市長本來就是團隊，也沒有特別區分一定要單獨督導哪個單位。中央社記者黃旭昇攝 115年12月25日</em>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1599x900_wmky_0_C20261225000229.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1599x900_wmky_0_C20261225000229.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>新北市第5屆市長及各機關首長宣誓就職典禮25日舉行，法制局長楊薪頻（前左起）、社會局長許秀能、原住民族行政局長林瑋茜（Siku Yaway）、經濟發展局長盛筱蓉、秘書處長張䕒育等皆是本屆小內閣女力亮點。中央社記者黃旭昇攝 115年12月25日</em>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1200x743_wmky_625528268699_202612250106000000.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1200x743_wmky_625528268699_202612250106000000.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>新北市長李四川（前左3）25日宣誓就職，送別卸任市長侯友宜離開後，與副市長朱惕之（前左2）、周榆修（前右2）一起回市長室立即上工。 中央社記者黃旭昇攝 115年12月25日</em>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1200x675_wmky_79346348549_202612250089000000.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1200x675_wmky_79346348549_202612250089000000.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>新北市長李四川（前排中）25日宣誓就職後，帶領新市府團隊小內閣成員，一起在市政府前合影。 中央社記者黃旭昇攝 115年12月25日</em>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1200x675_wmky_869651422549_202612250104000000.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1200x675_wmky_869651422549_202612250104000000.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>新北市長李四川（前左）25日宣誓就職，中央選舉委員會主任委員游盈隆（右站者）出席監誓。 中央社記者黃旭昇攝 115年12月25日</em>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1200x675_wmky_98679031479_202612250113000000.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1200x675_wmky_98679031479_202612250113000000.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>新北市長李四川25日宣誓就職，致詞強調市長沒有顏色與黨派，將以每天24小時的努力回報市民，並拋出「南有大巨蛋、北有科學城」等施政主軸。 中央社記者黃旭昇攝 115年12月25日</em>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1200x900_wmky_536264103008_202612250164000000.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1200x900_wmky_536264103008_202612250164000000.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>前雲林縣長張麗善（圖）將到新北市擔任副市長；中國國民黨籍立法委員許宇甄說，張麗善在社會福利、產業轉型、城鄉均衡及地方創生等經驗豐富，正是新北未來發展所需。 中央社記者姜宜菁攝 115年12月25日</em>
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1200x675_wmky_989847129072_202612250231000000.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1200x675_wmky_989847129072_202612250231000000.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>新北市青年局長楊智伃（前左）等新任市府局處首長25日正式宣誓就職，並集體合影留念，一同對著鏡頭比出小愛心。 中央社記者黃旭昇攝 115年12月25日</em>
 </p>]]></content>
@@ -2611,11 +2661,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/aloc/202612250211.aspx</id>
     <title>新北小內閣30歲楊智伃最年輕　盼當橋梁擴展青年創業舞台</title>
-    <updated>2026-12-25T17:43:04.841719+00:00</updated>
+    <updated>2026-12-25T22:00:56.163929+00:00</updated>
     <author>
       <name>曹亞沿</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1599x900_wmky_0_C20261225000230.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1599x900_wmky_0_C20261225000230.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>新北市政府各機關新任首長25日就職，其中30歲的青年局長楊智伃（前中）為本屆最年輕局處長。楊智伃表示，未來盼成為市府與青年橋梁，為新北青年創造更佳就業環境及創業舞台。中央社記者黃旭昇攝 115年12月25日</em>
 </p>
@@ -2629,7 +2679,7 @@
 </p>
 <p>楊智伃說，年輕代表的是勇於創新、勇於嘗試，更要勇於承擔責任。她期許自己成為青年與市府之間的橋梁，盼透過青年局努力，讓新北青年有更多公共參與機會及更佳的就業環境、創業舞台，也能接軌國際與AI科技發展，讓不同背景的年輕人都有實現夢想的機會。（編輯：龍柏安）1151225
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1599x900_wmky_0_C20261225000231.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1599x900_wmky_0_C20261225000231.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>新北市青年局長楊智伃（前左）等新任市府局處首長25日正式宣誓就職，並集體合影留念，一同對著鏡頭比出小愛心。中央社記者黃旭昇攝 115年12月25日</em>
 </p>]]></content>
@@ -2675,11 +2725,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/aloc/202612250206.aspx</id>
     <title>花蓮藍營新科鄉代邱惠敏違紀參選主席 當選即宣布退黨</title>
-    <updated>2026-12-25T17:13:07.403282+00:00</updated>
+    <updated>2026-12-25T22:00:56.163929+00:00</updated>
     <author>
       <name>張祈</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1200x900_wmkn_0_C20261225000220.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1200x900_wmkn_0_C20261225000220.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>國民黨籍新科鄉代邱惠敏（右）25日當選花蓮縣吉安鄉民代表會主席，隨即宣布退出國民黨，將以無黨籍身分問政。副主席由民眾黨籍楊靖妍（左）勝出。（邱惠敏提供）中央社記者張祈傳真 115年12月25日</em>
 </p>
@@ -2697,7 +2747,7 @@
 </p>
 <p>盧新榮說，這次代表會主席選舉，邱惠敏跑票，就算沒退黨，也會依黨的制度召開考紀委員會做懲處。（編輯：龍柏安）1151225
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1200x900_wmkn_0_C20261225000219.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1200x900_wmkn_0_C20261225000219.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>國民黨籍新科鄉代邱惠敏（右）參選花蓮縣吉安鄉代表會主席，25日擊敗同黨提名、競選連任的資深鄉代邱美雲（左）。（邱惠敏提供）中央社記者張祈傳真 115年12月25日</em>
 </p>]]></content>
@@ -2711,11 +2761,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/aloc/202612250205.aspx</id>
     <title>新北校園命案3週年出書　楊承勳父母盼不再有下個受害者</title>
-    <updated>2026-12-25T17:43:04.841719+00:00</updated>
+    <updated>2026-12-25T22:00:56.163929+00:00</updated>
     <author>
       <name>曹亞沿</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1281x900_wmky_0_C20261225000218.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1281x900_wmky_0_C20261225000218.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>新北市校園命案事發3週年，出版社出書記錄被害少年楊承勳生命故事，25日舉行新書發表會。楊承勳父母（左1、左2）及作者范立達（右）受訪表示，盼透過這本書的記錄與反思，不要再有下個孩子受害。中央社記者曹亞沿攝 115年12月25日</em>
 </p>
@@ -2746,11 +2796,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/aloc/202612250201.aspx</id>
     <title>白沙屯媽祖東港贊境　3大神尊齊聚王船文化館信眾迎駕</title>
-    <updated>2026-12-25T20:24:40.908692+00:00</updated>
+    <updated>2026-12-25T22:00:56.163929+00:00</updated>
     <author>
       <name>李卉婷</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1395x900_wmkn_0_C20261225000217.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1395x900_wmkn_0_C20261225000217.jpg?w=800&ssl=1&quality=65"/>
 </p>
 <p align="center"><em>苗栗通霄白沙屯拱天宮媽祖25日南下屏東東港，與東港東隆宮溫府千歲、東南宮劉府千歲展開「海神同行．祈願東港」遶境，屏東縣長周春米（中）到場參香祈福。（屏東縣政府提供）中央社記者李卉婷傳真 115年12月25日</em>
 </p>
@@ -2764,7 +2814,7 @@
 </p>
 <p>屏東縣政府文化處表示，屏東縣王船文化館開館2週年，累計200萬人次入館，為迎接「粉紅超跑」東港贊境盛會，館方自今起一連兩天擴大辦理「日王市集．冬季場」系列活動，規劃特色市集及免費手繪DIY工作坊、街頭藝人展演，邀請民眾在熱鬧的遶境與館慶活動中，體驗東港豐富的信仰與文化魅力。（編輯：管中維）1151225
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1396x900_wmkn_0_C20261225000216.jpg&q=45"/>
+<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1396x900_wmkn_0_C20261225000216.jpg?w=800&ssl=1&quality=60"/>
 </p>
 <p align="center"><em>苗栗通霄白沙屯拱天宮媽祖25日南下到屏東展開「海神同行．祈願東港」贊境遶境，所到之處吸引滿滿各地信眾，場面熱鬧。（屏東縣政府提供）中央社記者李卉婷傳真 115年12月25日</em>
 </p>]]></content>
@@ -2780,11 +2830,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/acul/202612250235.aspx</id>
     <title>狂美交響管樂團10週年　連5年蟬聯OPENTIX音樂類冠軍</title>
-    <updated>2026-12-25T16:10:19.774913+00:00</updated>
+    <updated>2026-12-25T22:00:56.163929+00:00</updated>
     <author>
       <name>趙靜瑜</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1200x900_wmky_0_C20261225000233.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1200x900_wmky_0_C20261225000233.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>狂美交響管樂團創團10週年，團長謝韋民（圖）宣布成立「狂美藝術發展委員會」，推動3年期藝術發展計畫，持續進化樂團。中央社記者趙靜瑜攝 115年12月25日</em>
 </p>
@@ -2813,11 +2863,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/acul/202612250220.aspx</id>
     <title>台語歌劇「行出性命的光」 訴說台灣女醫師蔡阿信人生</title>
-    <updated>2026-12-25T17:13:07.403282+00:00</updated>
+    <updated>2026-12-25T22:00:56.163929+00:00</updated>
     <author>
       <name>趙靜瑜</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1350x900_wmkn_0_C20261225000232.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1350x900_wmkn_0_C20261225000232.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>新古典室內樂團推出全新製作台語歌劇「行出性命的光」，將台灣女醫師蔡阿信的傳奇人生首度搬上歌劇舞台，25日在衛武營演出，2027年將展開巡演。（新古典室內樂團提供） 中央社記者趙靜瑜傳真 115年12月25日</em>
 </p>
@@ -2846,11 +2896,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/acul/202612250209.aspx</id>
     <title>北市國推紀念音樂會　致敬國樂交響開拓者吳大江</title>
-    <updated>2026-12-25T17:43:04.841719+00:00</updated>
+    <updated>2026-12-25T22:00:56.163929+00:00</updated>
     <author>
       <name>趙靜瑜</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1200x1200_wmkn_0_C20261225003003.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1200x1200_wmkn_0_C20261225003003.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>適逢作曲家兼指揮家吳大江（圖）逝世25週年，台北市立國樂團推出「音緣－吳大江作品音樂會」，26日將於台北市中山堂中正廳演出。（北市國提供） 中央社記者趙靜瑜傳真 115年12月25日</em>
 </p>
@@ -3078,11 +3128,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/aspt/202612250193.aspx</id>
     <title>曾是球芽獎學金得主　張宥謙返花蓮頒獎勉學弟</title>
-    <updated>2026-12-25T17:43:04.841719+00:00</updated>
+    <updated>2026-12-25T22:00:56.163929+00:00</updated>
     <author>
       <name>蘇志畬</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1350x900_wmkn_0_C20261225000214.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1350x900_wmkn_0_C20261225000214.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>球芽基金25日舉行2026花蓮區第1階段頒獎活動，邀請花蓮出身的職棒球員張宥謙（後左黑衣者）擔任嘉賓，過去也曾領取球芽獎學金的他以自身經驗勉勵後輩。（球芽基金提供）中央社記者蘇志畬傳真 115年12月25日</em>
 </p>
@@ -3112,11 +3162,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/aspt/202612250144.aspx</id>
     <title>台鋼證實與沈伯洋會面　中職會長人選需6球團推舉</title>
-    <updated>2026-12-25T14:38:09.897807+00:00</updated>
+    <updated>2026-12-25T22:00:56.163929+00:00</updated>
     <author>
       <name>蘇志畬</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F2000x1351_wmky_65163705736415_202612150089000000.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/2000x1351_wmky_65163705736415_202612150089000000.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>民進黨立委沈伯洋。（中央社檔案照片）</em>
 </p>
@@ -3144,11 +3194,11 @@
   <entry>
     <id>https://www.cna.com.tw/news/aspt/202612250129.aspx</id>
     <title>采盟挹注120萬元　攜手育才協會深耕基層棒球</title>
-    <updated>2026-12-25T12:31:44.279039+00:00</updated>
+    <updated>2026-12-25T22:00:56.163929+00:00</updated>
     <author>
       <name>蘇志畬</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fimgcdn.cna.com.tw%2Fwww%2FWebPhotos%2F800%2F20261225%2F1864x900_wmkn_0_C20261225003001.jpg&q=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/imgcdn.cna.com.tw/www/WebPhotos/800/20261225/1864x900_wmkn_0_C20261225003001.jpg?w=800&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>「采盟×育才協會基層棒球教練交流營」進入第2年，24日在北科附工棒球場舉行捐贈儀式，采盟公司捐贈新台幣120萬元予台灣棒球育才協會。（台灣棒球育才協會提供）中央社記者蘇志畬傳真 115年12月25日</em>
 </p>
@@ -3301,40 +3351,6 @@
     <category term="布雷克"/>
     <category term="中華職棒"/>
     <published>2026-12-24T19:15:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cna.com.tw/news/aspt/202612240296.aspx</id>
-    <title>陳鏞基接獅隊二軍打擊教練　胡金龍拚赴美進修</title>
-    <updated>2026-12-24T10:36:00+00:00</updated>
-    <author>
-      <name>蘇志畬</name>
-    </author>
-    <content type="html"><![CDATA[
-<p>（中央社記者 蘇志畬 台北24日電）中華職棒統一7-ELEVEn獅隊今天公布明年新賽季教練團，林岳平續任一軍總教練，今年球季引退的陳鏞基轉任二軍打擊教練，胡金龍則以留職停薪方式爭取美職進修機會。
-</p>
-<p>獅隊今天發布新聞稿，一軍總教練由林岳平擔任，首席教練為郭俊佑，打擊教練由潘武雄、唐肇廷共同負責，投手教練由潘威倫及霍斯曼（Vince Horsman）擔任，內野守備教練由周廣勝、高國慶擔任，加上牛棚教練賴泊凱、捕手教練陳俊輝、外野兼跑壘教練莊駿凱、體能教練吳秉軒。
-</p>
-<p>高志綱擔任一、二軍巡迴統籌總監，負責串聯一、二軍教練團，強化雙向溝通、訓練銜接及選手養成體系，透過整體戰力發展與訓練方向的整合，提升球隊整體競爭力。
-</p>
-<p>二軍教練團由劉育辰擔任總教練，打擊教練由陳鏞基、馬修爾（Justin Mashore）共同負責，投手教練由鄭博壬、羅錦龍擔任，傅于剛擔任二軍基地兼投手教練，捕手教練為林偉，內野守備教練為莊景賀，外野兼跑壘教練為朱元勤，體能教練為高政華。
-</p>
-<p>球團期待陳鏞基將多年國內外職棒經驗及專業技術傳承給年輕世代，也安排他明年2月前往日本沖繩參與日本職棒北海道日本火腿鬥士隊春訓，透過海外交流學習新知。
-</p>
-<p>原一軍助理打擊教練胡金龍正積極爭取美國職棒小聯盟（MiLB）教練合約，球團表示，認同他在教練領域繼續深造的決心，給予胡金龍留職停薪，待其學成歸國時再加入統一獅教練團隊。（編輯：張雅淨）1151224
-</p>]]></content>
-    <link href="https://www.cna.com.tw/news/aspt/202612240296.aspx"/>
-    <summary>中華職棒統一7-ELEVEn獅隊今天公布明年新賽季教練團，林岳平續任一軍總教練，今年球季引退的陳鏞基轉任二軍打擊教練，胡金龍則以留職停薪方式爭取美職進修機會。</summary>
-    <category term="美國職棒小聯盟"/>
-    <category term="北海道日本火腿鬥士"/>
-    <category term="日本職棒"/>
-    <category term="羅錦龍"/>
-    <category term="潘武雄"/>
-    <category term="陳鏞基"/>
-    <category term="統一獅"/>
-    <category term="高志綱"/>
-    <category term="唐肇廷"/>
-    <category term="潘威倫"/>
-    <published>2026-12-24T18:36:00+08:00</published>
   </entry>
   <entry>
     <id>https://www.cna.com.tw/news/amov/202612250207.aspx</id>

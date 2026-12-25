@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-25T21:15:25+00:00</updated>
+  <updated>2026-12-25T21:24:17+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,17 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-26/clean-up-after-wild-christmas-day-weather-1700-ses-calls/107537548</id>
+    <title>More damaging winds, heavy rain forecast for Boxing Day in parts of NSW</title>
+    <updated>2026-12-25T21:24:17+00:00</updated>
+    <content type="html"><![CDATA[<p>More wild weather is on the way for parts of NSW after flash flooding, destructive winds and heavy rain smashed the state on Christmas Day.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-26/clean-up-after-wild-christmas-day-weather-1700-ses-calls/107537548"/>
+    <summary>More wild weather is on the way for parts of NSW after flash flooding, destructive winds and heavy rain smashed the state on Christmas Day.</summary>
+    <category term="Weather Warnings"/>
+    <published>2026-12-25T21:24:17+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-26/act-most-popular-baby-names-in-2026/107524756</id>
     <title>Canberra's most popular baby names from 2026 revealed</title>
@@ -95,7 +106,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-26/australia-boxing-day-sales-2026-david-jones/107536548</id>
-    <title>Retailers look to Boxing Day sales for billion dollar boom after tough year</title>
+    <title>Early shoppers trickle into Boxing Day sales after tough retail year</title>
     <updated>2026-12-25T19:44:17+00:00</updated>
     <author>
       <name>Melissa Brown</name>
@@ -356,17 +367,5 @@
     <summary>A man has tragically drowned while swimming at a beach at Phillip Island, on Victoria's south-east coast.</summary>
     <category term="Drownings"/>
     <published>2026-12-25T05:03:54+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-25/here-s-what-s-in-the-china-chip-curbs-bill-trump-will-sign/107536620</id>
-    <title>The US is tightening its grip on AI chips. Here's what it means</title>
-    <updated>2026-12-25T02:45:23+00:00</updated>
-    <content type="html"><![CDATA[<p>US President Donald Trump says he will sign legislation tightening restrictions on China's access to advanced American AI chips.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-25/here-s-what-s-in-the-china-chip-curbs-bill-trump-will-sign/107536620"/>
-    <summary>US President Donald Trump says he will sign legislation tightening restrictions on China's access to advanced American AI chips.</summary>
-    <category term="World Politics"/>
-    <category term="Computer Science"/>
-    <published>2026-12-25T02:45:23+00:00</published>
   </entry>
 </feed>

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.swissinfo.ch/chi</id>
   <title>瑞士資訊 SWI swissinfo.ch 中文（SRG SSR）</title>
-  <updated>2026-12-25T19:50:01+00:00</updated>
+  <updated>2026-12-25T20:50:01+00:00</updated>
   <author>
     <name>瑞士資訊 SWI swissinfo.ch 中文（SRG SSR）</name>
   </author>
@@ -10,6 +10,31 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.swissinfo.ch.ico</icon>
   <subtitle>瑞士資訊 SWI swissinfo.ch 中文（SRG SSR） 自動轉載 ─ 授權：版權屬瑞士廣播電視集團（SRG SSR）所有</subtitle>
+  <entry>
+    <id>https://www.swissinfo.ch/chi/%e6%b0%91%e4%b8%bb%e5%88%9a%e6%9e%9c%e9%a6%96%e9%83%bd%e9%87%91%e5%a4%8f%e6%b2%99%e6%9a%b4%e9%9b%a8%e6%88%90%e7%81%be%e3%80%80%e8%87%b3%e5%b0%91115%e4%ba%ba%e6%ad%bb%e4%ba%a1%e3%80%8112%e4%ba%ba%e5%a4%b1%e8%b8%aa/92597504</id>
+    <title>民主刚果首都金夏沙暴雨成灾　至少115人死亡、12人失踪</title>
+    <updated>2026-12-25T21:06:05+00:00</updated>
+    <author>
+      <name>SWI swissinfo.ch</name>
+    </author>
+    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92597491.jpg?w=800&ssl=1&quality=70"/>
+</p>
+<p align="center"><em>afp_tickers</em>
+</p>
+<p>（法新社金夏沙25日电） 刚果民主共和国（简称民主刚果）官员今天指出，首都金夏沙（Kinshasa）连日遭遇豪雨，洪水冲毁道路、房屋遭泥流掩埋，并引发山崩，至少造成115人死亡、12人失踪，搜救工作仍在持续进行。
+</p>
+<p>这场持续至24日的暴雨，在这座人口约1700万的大城市引发山崩及大规模灾情。当地排水系统与基础设施不完善，加剧了灾情。
+</p>
+<p>金夏沙省省长布姆巴（Daniel Bumba）指出，河川因河道堵塞而外溢，部分建筑物因此倒塌。洪灾已造成115人死亡，主要集中在金夏沙西部的丘陵地区。
+</p>
+<p>政府发言人穆亚亚（Patrick Muyaya）证实死亡人数，并表示另有12人失踪。
+</p>
+<p>今天街道上满是翻覆的汽车、小巴及各种残骸，交通受阻。搜救人员仍持续搜寻受灾民众。（编译：徐睿承）
+</p>]]></content>
+    <link href="https://www.swissinfo.ch/chi/%e6%b0%91%e4%b8%bb%e5%88%9a%e6%9e%9c%e9%a6%96%e9%83%bd%e9%87%91%e5%a4%8f%e6%b2%99%e6%9a%b4%e9%9b%a8%e6%88%90%e7%81%be%e3%80%80%e8%87%b3%e5%b0%91115%e4%ba%ba%e6%ad%bb%e4%ba%a1%e3%80%8112%e4%ba%ba%e5%a4%b1%e8%b8%aa/92597504"/>
+    <summary>（法新社金夏沙25日电）  刚果民主共和国（简称民主刚果）官员今天指出，首都金夏沙（Kinshasa）连日遭遇豪雨，洪水冲毁道路、房屋遭泥流掩埋，并引发山崩，至少造成115人死亡、12人失踪，搜救工作仍在持续进行。</summary>
+    <published>2026-12-25T20:50:01+00:00</published>
+  </entry>
   <entry>
     <id>https://www.swissinfo.ch/chi/%e7%a7%91%e5%a8%81%e7%89%b9%e6%8c%87%e6%8e%a7%e6%97%a0%e4%ba%ba%e6%9c%ba%e6%94%bb%e5%87%bb%e6%9d%a5%e8%87%aa%e4%bc%8a%e6%8b%89%e5%85%8b%e5%a2%83%e5%86%85%e3%80%80%e8%ad%a6%e5%91%8a%e5%8d%b1%e9%99%a9%e5%8d%87%e7%ba%a7/92597391</id>
     <title>科威特指控无人机攻击来自伊拉克境内　警告危险升级</title>
@@ -292,11 +317,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e5%86%ac%e5%ad%a3%e9%a3%8e%e6%9a%b4%e8%a2%ad%e7%be%8e-%e5%b9%b3%e5%ae%89%e5%a4%9c%e4%ba%a4%e9%80%9a%e5%a4%a7%e4%b9%b1/92595562</id>
     <title>冬季风暴袭美 平安夜交通大乱</title>
-    <updated>2026-12-25T21:30:22.631118+00:00</updated>
+    <updated>2026-12-25T22:08:44.535648+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92595549.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92595549.jpg%3Fver%3D0843be28&q=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -329,11 +354,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e7%be%8e%e5%9b%bd%e6%96%bd%e5%8e%8b%e4%b9%8b%e9%99%85%e3%80%80%e5%8f%a4%e5%b7%b4%e7%a7%b0%e5%8d%83%e9%87%8c%e8%be%be%e5%8f%8a%e6%89%98%e5%b7%b4%e5%93%a5%e6%96%ad%e4%ba%a4/92595548</id>
     <title>美国施压之际　古巴称千里达及托巴哥断交</title>
-    <updated>2026-12-25T21:30:22.631118+00:00</updated>
+    <updated>2026-12-25T22:08:44.535648+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92595535.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92595535.jpg%3Fver%3Deb754f6e&q=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -348,11 +373,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e5%b7%9d%e6%99%ae%ef%bc%9a%e4%b8%8d%e4%bc%9a%e5%90%a6%e5%86%b3%e7%be%8e%e5%9b%bd%e6%99%b6%e7%89%87%e5%87%ba%e5%8f%a3%e7%ae%a1%e5%88%b6%e6%b3%95%e6%a1%88/92595519</id>
     <title>川普：不会否决美国晶片出口管制法案</title>
-    <updated>2026-12-25T21:30:22.631118+00:00</updated>
+    <updated>2026-12-25T22:08:44.535648+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92595506.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92595506.jpg%3Fver%3D6057e461&q=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -375,11 +400,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e5%a1%9e%e5%b0%94%e7%bb%b4%e4%ba%9a%e7%82%b8%e8%8d%af%e5%8e%82%e5%a4%a7%e7%88%86%e7%82%b8%e3%80%80%e5%b7%9d%e6%99%ae%e7%a7%b0%e5%b0%86%e5%8e%98%e6%b8%85%e5%8e%9f%e5%9b%a0/92595413</id>
     <title>塞尔维亚炸药厂大爆炸　川普称将厘清原因</title>
-    <updated>2026-12-25T21:30:22.631118+00:00</updated>
+    <updated>2026-12-25T22:08:44.535648+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92595400.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92595400.jpg%3Fver%3D5f3402f3&q=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -402,11 +427,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e5%85%a8%e7%90%83%e5%86%b2%e7%aa%81%e9%98%b4%e5%bd%b1%e4%b8%8b%e8%bf%8e%e8%80%b6%e8%af%9e%e3%80%80%e6%95%99%e5%ae%97%e8%89%af%e5%8d%81%e5%9b%9b%e4%b8%96%e7%a5%88%e6%84%bf%e5%92%8c%e5%b9%b3%e4%bc%a0%e9%81%8d%e4%b8%96%e7%95%8c/92595385</id>
     <title>全球冲突阴影下迎耶诞　教宗良十四世祈愿和平传遍世界</title>
-    <updated>2026-12-25T21:30:22.631118+00:00</updated>
+    <updated>2026-12-25T22:08:44.535648+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92595372.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92595372.jpg%3Fver%3Db18d5dcf&q=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -447,11 +472,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e5%b7%9d%e6%99%ae%e6%8e%a5%e5%8f%97nbc%e8%ae%bf%e9%97%ae%e3%80%80%e7%a7%b0%e6%95%b0%e5%91%a8%e5%86%85%e5%86%b3%e5%ae%9a%e6%98%af%e5%90%a6%e5%af%b9%e5%8f%a4%e5%b7%b4%e9%87%87%e5%8f%96%e5%86%9b%e4%ba%8b%e8%a1%8c%e5%8a%a8/92595239</id>
     <title>川普接受NBC访问　称数周内决定是否对古巴采取军事行动</title>
-    <updated>2026-12-25T21:30:22.631118+00:00</updated>
+    <updated>2026-12-25T22:08:44.535648+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92595226.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92595226.jpg%3Fver%3D57ab2152&q=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -476,11 +501,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e5%a2%a8%e8%a5%bf%e5%93%a5%e5%8d%97%e9%83%a8%e5%b1%b1%e5%8c%ba%e5%b7%b4%e5%a3%ab%e8%bd%a6%e7%a5%b8%e3%80%80%e8%87%b3%e5%b0%9111%e6%ad%bb8%e4%bc%a4/92593882</id>
     <title>墨西哥南部山区巴士车祸　至少11死8伤</title>
-    <updated>2026-12-25T21:30:22.631118+00:00</updated>
+    <updated>2026-12-25T22:08:44.535648+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92593869.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92593869.jpg%3Fver%3D68413160&q=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -501,11 +526,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e4%bf%84%e4%b9%8c%e8%80%b6%e8%af%9e%e5%81%9c%e7%81%ab%e3%80%80%e6%b3%bd%e4%bc%a6%e6%96%af%e5%9f%ba%ef%bc%9a%e5%89%8d%e7%ba%bf%e5%a4%a7%e8%87%b4%e5%b9%b3%e9%9d%99%e4%bb%8d%e6%9c%89%e9%83%a8%e5%88%86%e8%bf%9d%e8%a7%84/92593896</id>
     <title>俄乌耶诞停火　泽伦斯基：前线大致平静仍有部分违规</title>
-    <updated>2026-12-25T21:30:22.631118+00:00</updated>
+    <updated>2026-12-25T22:08:44.535648+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92593883.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92593883.jpg%3Fver%3D4ab95a4b&q=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -518,11 +543,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e6%97%a5%e6%9c%ac%e5%89%8d%e8%87%aa%e5%8d%ab%e9%98%9f%e5%86%9b%e5%ae%98%e6%8c%81%e5%88%80%e9%97%af%e4%b8%ad%e5%9b%bd%e5%a4%a7%e4%bd%bf%e9%a6%86%e3%80%80%e4%b8%9c%e4%ba%ac%e5%9c%b0%e6%96%b9%e6%b3%95%e9%99%a2%e5%88%a4%e5%88%911%e5%b9%b4%e5%8d%8a/92593736</id>
     <title>日本前自卫队军官持刀闯中国大使馆　东京地方法院判刑1年半</title>
-    <updated>2026-12-25T21:30:22.631118+00:00</updated>
+    <updated>2026-12-25T22:08:44.535648+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92593723.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92593723.jpg%3Fver%3D3ebb2d7b&q=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -545,11 +570,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e8%80%b6%e8%af%9e%e5%89%8d%e5%a4%95%e4%bf%84%e7%bd%97%e6%96%af%e5%bd%92%e8%bf%98251%e5%85%b7%e4%b9%8c%e5%86%9b%e9%81%97%e4%bd%93%e3%80%80%e4%b9%8c%e5%85%8b%e5%85%b0%e7%a7%bb%e4%ba%a422%e5%85%b7/92593722</id>
     <title>耶诞前夕俄罗斯归还251具乌军遗体　乌克兰移交22具</title>
-    <updated>2026-12-25T21:30:22.631118+00:00</updated>
+    <updated>2026-12-25T22:08:44.535648+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92593709.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92593709.jpg%3Fver%3D674c8a50&q=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -572,11 +597,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e7%be%8e%e5%9b%bd%e4%bc%9a%e9%80%9a%e8%bf%87%e6%99%b6%e7%89%87%e5%87%ba%e5%8f%a3%e7%ae%a1%e5%88%b6%e6%b3%95%e6%a1%88-%e4%b8%ad%e5%9b%bd%e5%a4%96%e4%ba%a4%e9%83%a8%ef%bc%9a%e6%8d%9f%e5%ae%b3%e4%b8%ad%e7%be%8e%e5%85%b3%e7%b3%bb/92593399</id>
     <title>美国会通过晶片出口管制法案 中国外交部：损害中美关系</title>
-    <updated>2026-12-25T21:30:22.631118+00:00</updated>
+    <updated>2026-12-25T22:08:44.535648+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92593386.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92593386.jpg%3Fver%3D1b08f152&q=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -593,11 +618,11 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e5%b7%b4%e5%9f%ba%e6%96%af%e5%9d%a6%e8%87%aa%e6%9d%80%e7%82%b8%e5%bc%b9%e6%94%bb%e5%87%bb%e5%a2%9e%e8%87%b327%e6%ad%bb%e3%80%80%e5%8f%a637%e4%ba%ba%e5%8f%97%e4%bc%a4/92593213</id>
     <title>巴基斯坦自杀炸弹攻击增至27死　另37人受伤</title>
-    <updated>2026-12-25T21:30:22.631118+00:00</updated>
+    <updated>2026-12-25T22:08:44.535648+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92593200.jpg?w=800&ssl=1&quality=75"/>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.swissinfo.ch%2Fcontent%2Fwp-content%2Fuploads%2Fsites%2F13%2F2026%2F12%2Fnull-92593200.jpg%3Fver%3D8931cc9e&q=75"/>
 </p>
 <p align="center"><em>afp_tickers</em>
 </p>
@@ -612,7 +637,7 @@
   <entry>
     <id>https://www.swissinfo.ch/chi/%e7%a0%94%e7%a9%b6%e8%be%b9%e7%95%8c/%e4%b8%93%e5%ae%b6%e5%91%bc%e5%90%81%e4%bb%8e%e5%9b%bd%e5%ae%b6%e5%b1%82%e9%9d%a2%e8%b0%8b%e5%88%92%e5%ba%94%e5%af%b9%e4%b9%8b%e7%ad%96/92583053</id>
     <title>瑞士经济学家呼吁制定国家战略</title>
-    <updated>2026-12-25T21:30:22.631118+00:00</updated>
+    <updated>2026-12-25T22:08:44.535648+00:00</updated>
     <author>
       <name>SWI swissinfo.ch</name>
     </author>
@@ -1183,30 +1208,5 @@
     <link href="https://www.swissinfo.ch/chi/%e5%b7%9d%e6%99%ae%e6%82%bc%e5%85%8b%e6%9e%97%e4%bc%8a%e6%96%af%e5%a8%81%e7%89%b9%e3%80%80%e7%9b%9b%e8%b5%9e%e4%bf%9d%e5%ae%88%e6%94%bf%e6%b2%bb%e7%ab%8b%e5%9c%ba/92591266"/>
     <summary>（法新社巴黎23日电）  美国总统川普今天发文悼念影星克林伊斯威特（Clint Eastwood），盛赞他勇于在好莱坞为保守派思想发声，实在「棒透了」。</summary>
     <published>2026-12-23T22:20:03+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.swissinfo.ch/chi/%e4%bf%84%e7%bd%97%e6%96%af%e8%80%b6%e8%af%9e%e5%81%9c%e7%81%ab%e5%89%8d%e5%8f%91%e5%8a%a8%e6%94%bb%e5%87%bb%e3%80%80%e7%ba%a2%e5%8d%81%e5%ad%97%e4%bc%9a%e5%9f%ba%e8%be%85%e6%80%bb%e9%83%a8%e9%99%b7%e7%81%ab%e6%b5%b7/92591213</id>
-    <title>俄罗斯耶诞停火前发动攻击　红十字会基辅总部陷火海</title>
-    <updated>2026-12-25T21:30:22.631118+00:00</updated>
-    <author>
-      <name>SWI swissinfo.ch</name>
-    </author>
-    <content type="html"><![CDATA[<p align="center"><img src="https://i0.wp.com/www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/null-92591200.jpg?w=800&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>afp_tickers</em>
-</p>
-<p>（法新社基辅23日电） 乌克兰外交部长西比哈（Andriy Sybiga）表示，在俄乌耶诞停火预定生效前数小时，俄罗斯于今天晚间发动攻击，导致红十字国际委员会（ICRC）基辅总部起火。
-</p>
-<p>法新社记者在基辅目击，红十字国际委员会基辅总部遭攻击后陷入火海。西比哈指出，红十字国际委员会一栋建筑物「严重受损」，目前没有传出人员伤亡。
-</p>
-<p>红十字国际委员会对此发出强烈谴责，该组织主席艾格尔（Mirjana Spoljaric Egger）在攻击后发布声明表示：「这种情况不能再继续下去。」
-</p>
-<p>艾格尔指出：「国际人道法明确规定，平民及民用物体，包括人道救援设施在内，任何时候都必须免于攻击。」
-</p>
-<p>乌克兰总统泽伦斯基（Volodymyr Zelenskyy）今天誓言，俄罗斯若违反为期48小时的耶诞停火，乌方将予以「回应」。
-</p>]]></content>
-    <link href="https://www.swissinfo.ch/chi/%e4%bf%84%e7%bd%97%e6%96%af%e8%80%b6%e8%af%9e%e5%81%9c%e7%81%ab%e5%89%8d%e5%8f%91%e5%8a%a8%e6%94%bb%e5%87%bb%e3%80%80%e7%ba%a2%e5%8d%81%e5%ad%97%e4%bc%9a%e5%9f%ba%e8%be%85%e6%80%bb%e9%83%a8%e9%99%b7%e7%81%ab%e6%b5%b7/92591213"/>
-    <summary>（法新社基辅23日电）  乌克兰外交部长西比哈（Andriy Sybiga）表示，在俄乌耶诞停火预定生效前数小时，俄罗斯于今天晚间发动攻击，导致红十字国际委员会（ICRC）基辅总部起火。</summary>
-    <published>2026-12-23T21:50:02+00:00</published>
   </entry>
 </feed>

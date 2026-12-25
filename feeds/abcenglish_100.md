@@ -1,3 +1,13 @@
+### More damaging winds, heavy rain forecast for Boxing Day in parts of NSW
+
+*2026-12-25 21:24*
+
+More wild weather is on the way for parts of NSW after flash flooding, destructive winds and heavy rain smashed the state on Christmas Day.
+
+標籤：Weather Warnings
+
+
+---
 ### Canberra's most popular baby names from 2026 revealed
 
 *2026-12-25 21:15｜Charlie Gore*
@@ -58,7 +68,7 @@ Clarence Munyai, South Africa's national 200-metre record holder, has died at th
 
 
 ---
-### Retailers look to Boxing Day sales for billion dollar boom after tough year
+### Early shoppers trickle into Boxing Day sales after tough retail year
 
 *2026-12-25 19:44｜Melissa Brown*
 
@@ -235,13 +245,3 @@ Gascoyne Junction is set to be crowned the hottest place in Australia on Christm
 A man has tragically drowned while swimming at a beach at Phillip Island, on Victoria's south-east coast.
 
 標籤：Drownings
-
-
----
-### The US is tightening its grip on AI chips. Here's what it means
-
-*2026-12-25 02:45*
-
-US President Donald Trump says he will sign legislation tightening restrictions on China's access to advanced American AI chips.
-
-標籤：World Politics、Computer Science
