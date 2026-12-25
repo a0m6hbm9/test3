@@ -94,6 +94,14 @@ Russia editor Steve Rosenberg is joined by cellist and Channel 4 News presenter 
 
 
 ---
+### Man, 18, dies after being hit by police car
+
+*2026-12-24 20:20*
+
+The police watchdog is investigating after a Met Police vehicle hit and killed a man in Bromley.
+
+
+---
 ### Exceptionally mild weather puts century-old record at risk
 
 *2026-12-24 13:22*
@@ -115,14 +123,6 @@ The Norad tradition began 71 years ago when a child accidentally called a milita
 *2026-12-24 23:14*
 
 Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.
-
-
----
-### Man, 18, dies after being hit by police car
-
-*2026-12-24 20:20*
-
-The police watchdog is investigating after a Met Police vehicle hit and killed a man in Bromley.
 
 
 ---

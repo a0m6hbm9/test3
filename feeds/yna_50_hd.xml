@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://cn.yna.co.kr/news</id>
   <title>韓聯社中文網 Yonhap News（韓國國家通訊社）</title>
-  <updated>2026-12-25T15:52:26+09:00</updated>
+  <updated>2026-12-25T16:29:02+09:00</updated>
   <author>
     <name>韓聯社中文網 Yonhap News（韓國國家通訊社）</name>
   </author>
@@ -11,9 +11,32 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fcn.yna.co.kr.ico</icon>
   <subtitle>韓聯社中文網 Yonhap News（韓國國家通訊社） 自動轉載 ─ 授權：版權屬韓國聯合通訊社（Yonhap News Agency）所有</subtitle>
   <entry>
+    <id>https://cn.yna.co.kr/view/ACK20261225001900881</id>
+    <title>详讯：韩国迎寒潮 首尔发布今冬首个寒潮预警</title>
+    <updated>2026-12-25T16:29:02+09:00</updated>
+    <author>
+      <name>朴慧润</name>
+    </author>
+    <content type="html"><![CDATA[<p>韩联社首尔12月25日电 韩国行政安全部（行安部）25日将寒潮灾难危机预警上调到第二级别“注意”，首尔市也将于下午9时发布今冬首个寒潮预警。
+</p>
+<p>首尔市政府预测，早晨最低气温很可能连续两天以上低于零下12摄氏度，因此采取上述措施。
+</p>
+<p>行安部当天下午1时将寒潮灾难危机预警级别从“关注”上调到“注意”。行安部表示，在气象厅计划当天下午9时将针对全国235个预警区中220个发布寒潮预警的情况下，上调寒潮灾难危机预警级别旨在提前采取措施。据气象厅预测，26日至27日，韩半岛中部等早上最低气温将降至-15℃左右，白天最高气温也将低于0℃。本轮寒潮将于28日起逐步趋缓。
+</p>
+<p>行政安全部旗下中央灾难安全对策本部应急响应按照严重程度共分三级，三级响应是最高级别。各种灾害危机预警共分四级，从低到高分别是“关注”“注意”“警惕”“严重”。（完）
+</p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122101740001301_P4.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p>12月21日，在首尔钟路区的世宗大陆十字路口，市民穿着厚衣出行。 韩联社
+</p>]]></content>
+    <link href="https://cn.yna.co.kr/view/ACK20261225001900881"/>
+    <summary>韩联社首尔12月25日电 韩国行政安全部（行安部）25日将寒潮灾难危机预警上调到第二级别“注意”，首尔市也将于下午9时发布今冬首个寒潮预警。首尔市政府预测，早晨最低气温很可能连续两...</summary>
+    <published>2026-12-25T16:29:02+09:00</published>
+  </entry>
+  <entry>
     <id>https://cn.yna.co.kr/view/ACK20261225001600881</id>
     <title>15：30外汇汇率：1美元=1334.1韩元</title>
-    <updated>2026-12-25T15:52:26+09:00</updated>
+    <updated>2026-12-25T06:52:26+00:00</updated>
     <author>
       <name>中文新闻组</name>
     </author>
@@ -26,7 +49,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261225001800881</id>
     <title>韩国海关申报网站遭入侵 约86万人信息疑遭泄露</title>
-    <updated>2026-12-25T15:50:30+09:00</updated>
+    <updated>2026-12-25T06:50:30+00:00</updated>
     <author>
       <name>李政芸</name>
     </author>
@@ -47,7 +70,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261225001300881</id>
     <title>详讯：韩国西南部海域两船相撞漏油 大规模污染风险较低</title>
-    <updated>2026-12-25T15:34:10+09:00</updated>
+    <updated>2026-12-25T06:34:10+00:00</updated>
     <author>
       <name>李政芸</name>
     </author>
@@ -70,7 +93,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261225001200881</id>
     <title>韩政府上调寒潮灾难危机预警至第二级别</title>
-    <updated>2026-12-25T15:50:54+09:00</updated>
+    <updated>2026-12-25T06:50:54+00:00</updated>
     <author>
       <name>朴慧润</name>
     </author>
@@ -91,7 +114,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261225001100881</id>
     <title>韩日外长通电话 商定推动下月穿梭外交顺利开展</title>
-    <updated>2026-12-25T14:34:54+09:00</updated>
+    <updated>2026-12-25T05:34:54+00:00</updated>
     <author>
       <name>李政芸</name>
     </author>
@@ -112,7 +135,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261225001000881</id>
     <title>美国国务院：韩美外长通话讨论同盟现代化等</title>
-    <updated>2026-12-25T13:33:13+09:00</updated>
+    <updated>2026-12-25T04:33:13+00:00</updated>
     <author>
       <name>朴慧润</name>
     </author>
@@ -252,7 +275,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261224003600881</id>
     <title>李在明召开对美事宜会议 或商讨李特会后续措施</title>
-    <updated>2026-12-25T03:02:59.732419+00:00</updated>
+    <updated>2026-12-25T07:44:42.227503+00:00</updated>
     <author>
       <name>朴慧润</name>
     </author>
@@ -264,7 +287,7 @@
 </p>
 <p>在韩美元首会谈上，特朗普不仅就美国对美贸易逆差达900亿美元表示不满，还以此为由提出驻韩美军撤离的可能性。当天会议可能就特朗普发言的真实意图进行分析，并就防止经贸问题影响到国家安全方面的方案进行讨论。（完）
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122411010001300_P4.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F24%2FPYH2026122411010001300_P4.jpg&q=75"/>
 </p>
 <p>资料图片：12月24日，在青瓦台，李在明举行首席秘书和辅佐官会议。 韩联社
 </p>]]></content>
@@ -275,13 +298,13 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261224003500881</id>
     <title>韩国高校学生会要求政界就曹喜大弹劾案作出回应</title>
-    <updated>2026-12-25T07:14:18.526899+00:00</updated>
+    <updated>2026-12-25T07:44:42.227503+00:00</updated>
     <author>
       <name>李政芸</name>
     </author>
     <content type="html"><![CDATA[<p>韩联社首尔12月24日电 韩国多所高校学生会组成的“维护民主宪政秩序全国高校学生会共同行动”（下称“共同行动”）24日表示，有意与政界就大法院（最高法院）院长曹喜大弹劾案展开对话，并要求政界作出负责任的回应。
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122324620088100_P4.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122324620088100_P4.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>12月23日，韩国32所高校学生发起联合游行，就国会通过大法院（最高法院）院长曹喜大弹劾案表示抗议。图为游行队伍向首尔汝矣岛的国会（蓝色圆顶）方向行进。 韩联社
 </p>
@@ -360,7 +383,7 @@
 </p>
 <p>李在明表示，由首都圈一极体制向全国各地共同发展的多级体制转型，是不可抗拒的时代使命，也是国家级课题。第二轮公共机构地方迁移计划将进一步扩充各地区发展据点、推动各地区发展走深走实，成为国家均衡发展的里程碑。（完）
 </p>
-<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F24%2FPYH2026122410810001300_P4.jpg&q=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122410810001300_P4.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p>12月24日，李在明在青瓦台主持召开首席秘书和辅佐官会议。 韩联社
 </p>]]></content>
@@ -412,22 +435,9 @@
     <published>2026-12-24T15:33:15+09:00</published>
   </entry>
   <entry>
-    <id>https://cn.yna.co.kr/view/ACK20261224002100881</id>
-    <title>15：30外汇汇率:1美元=1335.4韩元</title>
-    <updated>2026-12-24T06:33:07+00:00</updated>
-    <author>
-      <name>中文新闻组</name>
-    </author>
-    <content type="html"><![CDATA[<p>韩元对美元汇率报1335.4，较前一交易日上升3.5韩元。
-</p>]]></content>
-    <link href="https://cn.yna.co.kr/view/ACK20261224002100881"/>
-    <summary>韩元对美元汇率报1335.4，较前一交易日上升3.5韩元。</summary>
-    <published>2026-12-24T15:33:07+09:00</published>
-  </entry>
-  <entry>
     <id>https://cn.yna.co.kr/view/ACK20261224002000881?section=politics/index</id>
     <title>韩国海军近日实施今年第二次独岛防御演习</title>
-    <updated>2026-12-24T15:05:24+09:00</updated>
+    <updated>2026-12-24T06:05:24+00:00</updated>
     <author>
       <name>朴慧润</name>
     </author>
@@ -500,7 +510,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261223000800881?section=politics/index</id>
     <title>韩美或在战权移交完成后更新作战计划</title>
-    <updated>2026-12-25T07:14:18.526899+00:00</updated>
+    <updated>2026-12-25T07:44:42.227503+00:00</updated>
     <content type="html"><![CDATA[<p>韩联社首尔12月23日电 韩美将在战时作战指挥权（战权）移交完成之后更新联合作战计划。
 </p>
 <p>韩国国防部长官姜信哲23日向韩联社记者表示，韩美一致认为，战权移交完成后，作战计划也应该随之更新。他说，作战计划本身需要不断更新，因此要由韩美双方协商作出决定，并非只由美方提出要求而予以修改。被问及明年初举行的第58次韩美安保会议（SCM）是否会讨论相关问题时，姜信哲回答，该会议不是讨论作战计划的场合。
@@ -536,7 +546,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261222003500881?section=politics/index</id>
     <title>韩国国会向宪院提交最高院长弹劾案举证计划</title>
-    <updated>2026-12-25T07:14:18.526899+00:00</updated>
+    <updated>2026-12-25T07:44:42.227503+00:00</updated>
     <author>
       <name>全寅庆</name>
     </author>
@@ -571,7 +581,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261222003300881?section=politics/index</id>
     <title>韩总统府：韩美元首会谈推动双边关系获进展</title>
-    <updated>2026-12-25T07:14:18.526899+00:00</updated>
+    <updated>2026-12-25T07:44:42.227503+00:00</updated>
     <author>
       <name>全寅庆</name>
     </author>
@@ -587,17 +597,17 @@
 </p>
 <p align="center"><em>资料图片：青瓦台 韩联社</em>
 </p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>圣诞滑冰</em>
+</p>
 <p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>咸镜北道新厂竣工</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502270088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><em>圣诞的明洞人潮</em>
-</p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122501910088100_P2.jpg?w=1200&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>平安夜弥撒</em>
+<p align="center"><em>圣诞也登山</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261222003300881?section=politics/index"/>
     <summary>韩联社首尔12月22日电 韩国总统府青瓦台22日表示，美国总统特朗普在日前举行的韩美领导人会谈上提及从韩半岛撤离驻韩美军可能性只不过是一个“小插曲”，从大局来看，此次会谈推动双边关...</summary>
@@ -623,7 +633,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261222001600881?section=politics/index</id>
     <title>韩美就战权移交年份达成共识 明年初正式公布</title>
-    <updated>2026-12-25T07:14:18.526899+00:00</updated>
+    <updated>2026-12-25T07:44:42.227503+00:00</updated>
     <author>
       <name>刘羽安</name>
     </author>
@@ -643,17 +653,17 @@
 </p>
 <p>当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左二）和美国战争部（国防部）部长赫格塞思（右二）举行会晤。 韩联社/国防部供图（图片严禁转载复制）
 </p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>圣诞滑冰</em>
+</p>
 <p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>咸镜北道新厂竣工</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502270088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><em>圣诞的明洞人潮</em>
-</p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122501910088100_P2.jpg?w=1200&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>平安夜弥撒</em>
+<p align="center"><em>圣诞也登山</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261222001600881?section=politics/index"/>
     <summary>韩联社首尔12月22日电 韩国国防部22日表示，韩美两国国防部门已就战时作战指挥权（以下简称“战权”）移交目标年份形成共识，计划在明年初举行的第58次韩美安保会议（SCM）上正式公...</summary>
@@ -662,7 +672,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261222001200881?section=politics/index</id>
     <title>韩执政党党首：将同大学生就最高院长弹劾案进行沟通</title>
-    <updated>2026-12-25T07:14:18.526899+00:00</updated>
+    <updated>2026-12-25T07:44:42.227503+00:00</updated>
     <author>
       <name>朴慧润</name>
     </author>
@@ -718,7 +728,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261221003100881?section=politics/index</id>
     <title>韩外长：争取落实韩美元首共识不受美对韩逆差影响</title>
-    <updated>2026-12-25T07:14:18.526899+00:00</updated>
+    <updated>2026-12-25T07:44:42.227503+00:00</updated>
     <author>
       <name>全寅庆</name>
     </author>
@@ -780,7 +790,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261221001600881?section=politics/index</id>
     <title>韩国防部：韩美国防部门从未讨论驻韩美军撤离或裁员</title>
-    <updated>2026-12-25T07:14:18.526899+00:00</updated>
+    <updated>2026-12-25T07:44:42.227503+00:00</updated>
     <author>
       <name>朴慧润</name>
     </author>
@@ -800,17 +810,17 @@
 </p>
 <p align="center"><em>资料图片：郑缤娜 韩联社</em>
 </p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>圣诞滑冰</em>
+</p>
 <p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>咸镜北道新厂竣工</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502270088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><em>圣诞的明洞人潮</em>
-</p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122501910088100_P2.jpg?w=1200&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>平安夜弥撒</em>
+<p align="center"><em>圣诞也登山</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261221001600881?section=politics/index"/>
     <summary>韩联社首尔12月21日电 韩国国防部发言人郑缤娜（音）21日在例行记者会上表示，韩美国防部门从未讨论过驻韩美军撤离或裁员等事宜。郑缤娜表示，不管是上周举行的韩美防长会谈，还是其间举...</summary>
@@ -819,7 +829,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261221000600881?section=politics/index</id>
     <title>民调：李在明施政好评率首次跌破30%</title>
-    <updated>2026-12-25T07:14:18.526899+00:00</updated>
+    <updated>2026-12-25T07:44:42.227503+00:00</updated>
     <author>
       <name>边龙珠</name>
     </author>
@@ -856,7 +866,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261220001300881?section=politics/index</id>
     <title>李在明结束出访回国 内政外交任重道远</title>
-    <updated>2026-12-25T07:14:18.526899+00:00</updated>
+    <updated>2026-12-25T07:44:42.227503+00:00</updated>
     <author>
       <name>刘羽安</name>
     </author>
@@ -893,7 +903,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261222001700881?section=nk/index</id>
     <title>朝鲜去年经济增速保三 韩朝GDP相差56倍</title>
-    <updated>2026-12-25T07:14:18.526899+00:00</updated>
+    <updated>2026-12-25T07:44:42.227503+00:00</updated>
     <author>
       <name>全寅庆</name>
     </author>
@@ -932,7 +942,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261222000200881?section=nk/index</id>
     <title>朝鲜劳动党九届三中全会闭幕 金正恩强调增强核力量</title>
-    <updated>2026-12-25T07:14:18.526899+00:00</updated>
+    <updated>2026-12-25T07:44:42.227503+00:00</updated>
     <author>
       <name>刘羽安</name>
     </author>
@@ -998,7 +1008,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261223003700881?section=economy/index</id>
     <title>惠誉维持韩国主权信用评级AA-不变</title>
-    <updated>2026-12-25T07:14:18.526899+00:00</updated>
+    <updated>2026-12-25T07:44:42.227503+00:00</updated>
     <author>
       <name>朴慧润</name>
     </author>
@@ -1012,26 +1022,39 @@
 </p>
 <p align="center"><em>资料图片 韩联社</em>
 </p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>圣诞滑冰</em>
+</p>
 <p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>咸镜北道新厂竣工</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502270088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><em>圣诞的明洞人潮</em>
-</p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122501910088100_P2.jpg?w=1200&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>平安夜弥撒</em>
+<p align="center"><em>圣诞也登山</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261223003700881?section=economy/index"/>
     <summary>韩联社首尔12月23日电 国际信用评级机构惠誉23日宣布，维持韩国主权信用评级为“AA-”不变，评级展望也维持“稳定”（Stable）。惠誉预测，韩国国内生产总值（GDP）增速今明...</summary>
     <published>2026-12-23T21:13:37+09:00</published>
   </entry>
   <entry>
+    <id>https://cn.yna.co.kr/view/ACK20261224002100881?section=economy/index</id>
+    <title>15：30外汇汇率:1美元=1335.4韩元</title>
+    <updated>2026-12-24T15:33:07+09:00</updated>
+    <author>
+      <name>中文新闻组</name>
+    </author>
+    <content type="html"><![CDATA[<p>韩元对美元汇率报1335.4，较前一交易日上升3.5韩元。
+</p>]]></content>
+    <link href="https://cn.yna.co.kr/view/ACK20261224002100881?section=economy/index"/>
+    <summary>韩元对美元汇率报1335.4，较前一交易日上升3.5韩元。</summary>
+    <published>2026-12-24T15:33:07+09:00</published>
+  </entry>
+  <entry>
     <id>https://cn.yna.co.kr/view/ACK20261224000600881?section=economy/index</id>
     <title>SK海力士将向AI及半导体基金出资100亿美元</title>
-    <updated>2026-12-25T07:14:18.526899+00:00</updated>
+    <updated>2026-12-25T07:44:42.227503+00:00</updated>
     <author>
       <name>尹洪京</name>
     </author>
@@ -1066,23 +1089,23 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261224000500881?section=economy/index</id>
     <title>股市开盘:KOSPI▲69.88</title>
-    <updated>2026-12-25T07:14:18.526899+00:00</updated>
+    <updated>2026-12-25T07:44:42.227503+00:00</updated>
     <author>
       <name>中文新闻组</name>
     </author>
     <content type="html"><![CDATA[<p>KOSPI开盘报5293.32点，较前一交易日上升69.88点。
 </p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>圣诞滑冰</em>
+</p>
 <p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>咸镜北道新厂竣工</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502270088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><em>圣诞的明洞人潮</em>
-</p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122501910088100_P2.jpg?w=1200&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>平安夜弥撒</em>
+<p align="center"><em>圣诞也登山</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261224000500881?section=economy/index"/>
     <summary>KOSPI开盘报5293.32点，较前一交易日上升69.88点。</summary>
@@ -1091,23 +1114,23 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261224000400881?section=economy/index</id>
     <title>股市开盘:KOSDAQ▲6.03</title>
-    <updated>2026-12-25T07:14:18.526899+00:00</updated>
+    <updated>2026-12-25T07:44:42.227503+00:00</updated>
     <author>
       <name>中文新闻组</name>
     </author>
     <content type="html"><![CDATA[<p>KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 </p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>圣诞滑冰</em>
+</p>
 <p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>咸镜北道新厂竣工</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502270088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><em>圣诞的明洞人潮</em>
-</p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122501910088100_P2.jpg?w=1200&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>平安夜弥撒</em>
+<p align="center"><em>圣诞也登山</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261224000400881?section=economy/index"/>
     <summary>KOSDAQ开盘报746.56点，较前一交易日上升6.03点。</summary>
@@ -1116,7 +1139,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261223003400881?section=economy/index</id>
     <title>2027韩国购物季开幕 1800多家企业参加</title>
-    <updated>2026-12-25T07:14:18.526899+00:00</updated>
+    <updated>2026-12-25T07:44:42.227503+00:00</updated>
     <author>
       <name>朴慧润</name>
     </author>
@@ -1172,7 +1195,7 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261223002200881?section=economy/index</id>
     <title>股市收盘:KOSDAQ▼3.74</title>
-    <updated>2026-12-25T07:14:18.526899+00:00</updated>
+    <updated>2026-12-25T07:44:42.227503+00:00</updated>
     <author>
       <name>中文新闻组</name>
     </author>
@@ -1197,23 +1220,23 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261223002100881?section=economy/index</id>
     <title>股市收盘:KOSPI▲50.03</title>
-    <updated>2026-12-25T07:14:18.526899+00:00</updated>
+    <updated>2026-12-25T07:44:42.227503+00:00</updated>
     <author>
       <name>中文新闻组</name>
     </author>
     <content type="html"><![CDATA[<p>KOSPI收盘报5223.44点，较前一交易日上升50.03点。
 </p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>圣诞滑冰</em>
+</p>
 <p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>咸镜北道新厂竣工</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502270088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><em>圣诞的明洞人潮</em>
-</p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122501910088100_P2.jpg?w=1200&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>平安夜弥撒</em>
+<p align="center"><em>圣诞也登山</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261223002100881?section=economy/index"/>
     <summary>KOSPI收盘报5223.44点，较前一交易日上升50.03点。</summary>
@@ -1235,51 +1258,26 @@
   <entry>
     <id>https://cn.yna.co.kr/view/ACK20261223000500881?section=economy/index</id>
     <title>股市开盘:KOSPI▲27.23</title>
-    <updated>2026-12-25T07:14:18.526899+00:00</updated>
+    <updated>2026-12-25T07:44:42.227503+00:00</updated>
     <author>
       <name>中文新闻组</name>
     </author>
     <content type="html"><![CDATA[<p>KOSPI开盘报5200.64点，较前一交易日上升27.23点。
 </p>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+</p>
+<p align="center"><em>圣诞滑冰</em>
+</p>
 <p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"/>
 </p>
 <p align="center"><em>咸镜北道新厂竣工</em>
 </p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502270088100_P2.jpg?w=1200&ssl=1&quality=75"/>
+<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"/>
 </p>
-<p align="center"><em>圣诞的明洞人潮</em>
-</p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122501910088100_P2.jpg?w=1200&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>平安夜弥撒</em>
+<p align="center"><em>圣诞也登山</em>
 </p>]]></content>
     <link href="https://cn.yna.co.kr/view/ACK20261223000500881?section=economy/index"/>
     <summary>KOSPI开盘报5200.64点，较前一交易日上升27.23点。</summary>
     <published>2026-12-23T09:01:27+09:00</published>
-  </entry>
-  <entry>
-    <id>https://cn.yna.co.kr/view/ACK20261223000400881?section=economy/index</id>
-    <title>股市开盘:KOSDAQ▲1.38</title>
-    <updated>2026-12-25T07:14:18.526899+00:00</updated>
-    <author>
-      <name>中文新闻组</name>
-    </author>
-    <content type="html"><![CDATA[<p>KOSDAQ开盘报745.65点，较前一交易日上升1.38点。
-</p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>咸镜北道新厂竣工</em>
-</p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502270088100_P2.jpg?w=1200&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>圣诞的明洞人潮</em>
-</p>
-<p align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122501910088100_P2.jpg?w=1200&ssl=1&quality=75"/>
-</p>
-<p align="center"><em>平安夜弥撒</em>
-</p>]]></content>
-    <link href="https://cn.yna.co.kr/view/ACK20261223000400881?section=economy/index"/>
-    <summary>KOSDAQ开盘报745.65点，较前一交易日上升1.38点。</summary>
-    <published>2026-12-23T09:01:16+09:00</published>
   </entry>
 </feed>

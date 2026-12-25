@@ -54,7 +54,7 @@
 
 在越共中央政治局颁布关于国家科技、创新和数字化转型突破性发展的第57-NQ/TW号决议近两年后，该决议的落实正迎来一场重要考验：将政治决心转化为经济价值。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7iLycfpLZRVI_7d3Ivlfcp8dBwce0hWe-z5WwRMHY0I2w/2512congnghe.jpg.webp"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7iLycfpLZRVI_7d3Ivlfcp8dBwce0hWe-z5WwRMHY0I2w/2512congnghe.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 回顾第57-NQ/TW号决议颁布近两年来的历程，资源投入的流向是顶层思维转变最清晰的证明。越南科学技术部部长武海军表示，该领域的财政预算已从2025年的75万亿越盾增至2026年的95万亿越盾，并预计在2027年达到120万亿越盾。
 
@@ -158,7 +158,7 @@
 
 <div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQVovNb8EcysHV-Haxid-o9pbuY0jYnvUiKKhHVgLso0Et6V9ngG3vwjMFqzkBzTcwg/khong-khi-giang-sinh-2275.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>这座古老的建筑结构是首都圣诞景观中的一大亮点。</em></p>
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQVovNb8EcysHV-Haxid-o9pbuY0jYnvUiKKhHVgLso0Exa6BeFwjPu0Fjl3WSDhtwQ/khong-khi-giang-sinh-6907.jpg.avif"></div><p align="center"><em>河内大教堂前的教堂街和教会街人头攒动，众多教民、年轻人和外国游客聚集在教堂广场，参加弥撒。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQVovNb8EcysHV-Haxid-o9pbuY0jYnvUiKKhHVgLso0Exa6BeFwjPu0Fjl3WSDhtwQ/khong-khi-giang-sinh-6907.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>河内大教堂前的教堂街和教会街人头攒动，众多教民、年轻人和外国游客聚集在教堂广场，参加弥撒。</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQVovNb8EcysHV-Haxid-o9pbuY0jYnvUiKKhHVgLso0Ea3d4DW3imLsOuQrLPxowRA/khong-khi-giang-sinh-7964.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>随着平安夜临近，涌向大教堂的人群越来越多。</em></p>
 
@@ -178,7 +178,7 @@
 
 <div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQVovNb8EcysHV-Haxid-o9pbuY0jYnvUiKKhHVgLso0EpBVE6TGM9YcfP-YTqMx5NQ/khong-khi-giang-sinh-3011.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>尽管并非周末，还剑湖步行街仍向市民和游客开放，方便大家休闲娱乐、欢度圣诞。</em></p>
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQVovNb8EcysHV-Haxid-o9pbuY0jYnvUiKKhHVgLso0Eew5JxRpdYVZdZgyh-kaMNg/khong-khi-giang-sinh-4687.jpg.avif"></div><p align="center"><em>“红天鹅”俱乐部延续年度传统，成员身着圣诞老人和圣诞老奶奶服装，在12月24日晚间舞会结束后，聚集在栖旭桥畔合影留念。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQVovNb8EcysHV-Haxid-o9pbuY0jYnvUiKKhHVgLso0Eew5JxRpdYVZdZgyh-kaMNg/khong-khi-giang-sinh-4687.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>“红天鹅”俱乐部延续年度传统，成员身着圣诞老人和圣诞老奶奶服装，在12月24日晚间舞会结束后，聚集在栖旭桥畔合影留念。</em></p>
 
 標籤：河内、大教堂、平安夜、圣诞节、河内圣诞节、还剑湖空间景观、还剑湖、'河内、还剑湖'
 
@@ -380,11 +380,11 @@
 
 <div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YFyVFFCvN88p2RyKfm1PbPtS_GUKGMJY5CdT91CNjLTuvP7vbMQlEEt11kvGfAe4iLsPwgklkdYeDBjMyqaQjA/20261224-bnd-1221.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>越南国会主席陈青敏主持会见。</em></p>
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/YFyVFFCvN88p2RyKfm1PbPtS_GUKGMJY5CdT91CNjLSrM7q28AJL-2-0lxJc4p0xT6Rv7NvNdjtk5ZCGEn7nTQ/20261224-bnd-4704.jpg.avif"></div><p align="center"><em>外交部副部长黎英俊在会见中发表讲话。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YFyVFFCvN88p2RyKfm1PbPtS_GUKGMJY5CdT91CNjLSrM7q28AJL-2-0lxJc4p0xT6Rv7NvNdjtk5ZCGEn7nTQ/20261224-bnd-4704.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>外交部副部长黎英俊在会见中发表讲话。</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YFyVFFCvN88p2RyKfm1PbPtS_GUKGMJY5CdT91CNjLQe-30WwvdEFFI_c3hYxPlxqzmfKggf3cY-3kwPqi7b6Q/20261224-bnd-6827.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>外交部副部长黎氏秋姮在会见中发表讲话。</em></p>
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/YFyVFFCvN88p2RyKfm1PbPtS_GUKGMJY5CdT91CNjLSh33YIXGzKzAYxOvJVK04SY7rP1VsF15JbhGR854NnMA/20261224-bnd-3460.jpg.avif"></div><p align="center"><em>外交部副部长阮明姮在会见中发表讲话。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YFyVFFCvN88p2RyKfm1PbPtS_GUKGMJY5CdT91CNjLSh33YIXGzKzAYxOvJVK04SY7rP1VsF15JbhGR854NnMA/20261224-bnd-3460.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>外交部副部长阮明姮在会见中发表讲话。</em></p>
 
 <div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/YFyVFFCvN88p2RyKfm1PbPtS_GUKGMJY5CdT91CNjLQtS_2ZUk3W9Ch5wlRjOQ9WhwpoqzTrKSMVLm_Z7JIZtQ/20261224-bnd-8145.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>越南国会主席陈青敏发表指导性讲话。</em></p>
 
@@ -408,7 +408,7 @@
 
 国会主席陈青敏强调，2027年是实施2026—2030年五年经济社会发展规划、实现两位数增长目标的第二年，也是越南承办亚太经合组织（APEC）领导人会议之年。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_dDTX2pxrRZ_svOhQdwlaoI9vQUbWCpn7QAXWBr7xjJSLZ1pEuO60T6NOEO3xRZJk1Bv-VR95j_7WoyOFTeWvuxVieyRAnkQd1XHTGYNmgNxXQmtEUKD4xKFWdleH_uyF4QA0ry5nwhY2SLnrctpVNHHkO3i02eaoDnB-9VyY4dbg/vnanet-potal-chu-tich-quoc-hoi-tran-thanh-man-gap-mat-dai-su-truong-cac-co-quan-dai-dien-viet-nam-o-nuoc-ngoai.jpg.avif"></div><p align="center"><em>越南国会主席陈青敏会见越南驻外大使和代表机构负责人。（图片来源： 越通社）</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_dDTX2pxrRZ_svOhQdwlaoI9vQUbWCpn7QAXWBr7xjJSLZ1pEuO60T6NOEO3xRZJk1Bv-VR95j_7WoyOFTeWvuxVieyRAnkQd1XHTGYNmgNxXQmtEUKD4xKFWdleH_uyF4QA0ry5nwhY2SLnrctpVNHHkO3i02eaoDnB-9VyY4dbg/vnanet-potal-chu-tich-quoc-hoi-tran-thanh-man-gap-mat-dai-su-truong-cac-co-quan-dai-dien-viet-nam-o-nuoc-ngoai.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>越南国会主席陈青敏会见越南驻外大使和代表机构负责人。（图片来源： 越通社）</em></p>
 
 国会主席陈青敏希望越南驻外大使和各代表机构负责人在今后一段时间重点落实好以下四项任务：
 
@@ -780,7 +780,7 @@
 
 目前，越南国内木材市场规模预计约为50亿美元，仍有较大的增长空间，并正在迎来成为越南木材产业新增长动力的机遇。
 
-<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7j4VjZxFcr8fsS0jUmX6yfBpCk1RNfCdzf9gd5gFU7d6Q/2512go.jpg.webp"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7j4VjZxFcr8fsS0jUmX6yfBpCk1RNfCdzf9gd5gFU7d6Q/2512go.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 越南木材与林产品协会（VIFOREST）秘书长吴士怀表示，越南人口超过1.02亿，国内木材市场目前规模预计约为50亿美元。如果保持年均7—9%的增长速度，到2030年，市场规模有望达到70亿至77亿美元。
 

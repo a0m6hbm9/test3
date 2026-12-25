@@ -1,3 +1,21 @@
+### 详讯：韩国迎寒潮 首尔发布今冬首个寒潮预警
+
+*2026-12-25 16:29｜朴慧润*
+
+韩联社首尔12月25日电 韩国行政安全部（行安部）25日将寒潮灾难危机预警上调到第二级别“注意”，首尔市也将于下午9时发布今冬首个寒潮预警。
+
+首尔市政府预测，早晨最低气温很可能连续两天以上低于零下12摄氏度，因此采取上述措施。
+
+行安部当天下午1时将寒潮灾难危机预警级别从“关注”上调到“注意”。行安部表示，在气象厅计划当天下午9时将针对全国235个预警区中220个发布寒潮预警的情况下，上调寒潮灾难危机预警级别旨在提前采取措施。据气象厅预测，26日至27日，韩半岛中部等早上最低气温将降至-15℃左右，白天最高气温也将低于0℃。本轮寒潮将于28日起逐步趋缓。
+
+行政安全部旗下中央灾难安全对策本部应急响应按照严重程度共分三级，三级响应是最高级别。各种灾害危机预警共分四级，从低到高分别是“关注”“注意”“警惕”“严重”。（完）
+
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122101740001301_P4.jpg?w=1200&ssl=1&quality=75"></div>
+
+12月21日，在首尔钟路区的世宗大陆十字路口，市民穿着厚衣出行。 韩联社
+
+
+---
 ### 15：30外汇汇率：1美元=1334.1韩元
 
 *2026-12-25 15:52｜中文新闻组*
@@ -194,7 +212,7 @@ MISAMO于2023年7月凭首张迷你专辑《Masterpiece》正式出道。2024年
 
 在韩美元首会谈上，特朗普不仅就美国对美贸易逆差达900亿美元表示不满，还以此为由提出驻韩美军撤离的可能性。当天会议可能就特朗普发言的真实意图进行分析，并就防止经贸问题影响到国家安全方面的方案进行讨论。（完）
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122411010001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F24%2FPYH2026122411010001300_P4.jpg&q=75"></div>
 
 资料图片：12月24日，在青瓦台，李在明举行首席秘书和辅佐官会议。 韩联社
 
@@ -206,7 +224,7 @@ MISAMO于2023年7月凭首张迷你专辑《Masterpiece》正式出道。2024年
 
 韩联社首尔12月24日电 韩国多所高校学生会组成的“维护民主宪政秩序全国高校学生会共同行动”（下称“共同行动”）24日表示，有意与政界就大法院（最高法院）院长曹喜大弹劾案展开对话，并要求政界作出负责任的回应。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122324620088100_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122324620088100_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月23日，韩国32所高校学生发起联合游行，就国会通过大法院（最高法院）院长曹喜大弹劾案表示抗议。图为游行队伍向首尔汝矣岛的国会（蓝色圆顶）方向行进。 韩联社
 
@@ -270,7 +288,7 @@ MISAMO于2023年7月凭首张迷你专辑《Masterpiece》正式出道。2024年
 
 李在明表示，由首都圈一极体制向全国各地共同发展的多级体制转型，是不可抗拒的时代使命，也是国家级课题。第二轮公共机构地方迁移计划将进一步扩充各地区发展据点、推动各地区发展走深走实，成为国家均衡发展的里程碑。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F24%2FPYH2026122410810001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122410810001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月24日，李在明在青瓦台主持召开首席秘书和辅佐官会议。 韩联社
 
@@ -301,14 +319,6 @@ KOSDAQ收盘报737.23点，较前一交易日下跌3.30点。
 *2026-12-24 15:33｜中文新闻组*
 
 KOSPI收盘报5246.43点，较前一交易日上升22.99点。
-
-
----
-### 15：30外汇汇率:1美元=1335.4韩元
-
-*2026-12-24 15:33｜中文新闻组*
-
-韩元对美元汇率报1335.4，较前一交易日上升3.5韩元。
 
 
 ---
@@ -432,11 +442,11 @@ KOSPI收盘报5246.43点，较前一交易日上升22.99点。
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/cms/2025/12/24/48/PCM20251224000048990_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：青瓦台 韩联社</em></p>
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
+
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502270088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞的明洞人潮</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122501910088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>平安夜弥撒</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
 
 
 ---
@@ -472,11 +482,11 @@ KOSPI收盘报5246.43点，较前一交易日上升22.99点。
 
 当地时间12月15日，在美国五角大楼，韩国国防部长官姜信哲（左二）和美国战争部（国防部）部长赫格塞思（右二）举行会晤。 韩联社/国防部供图（图片严禁转载复制）
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
+
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502270088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞的明洞人潮</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122501910088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>平安夜弥撒</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
 
 
 ---
@@ -584,11 +594,11 @@ KOSPI收盘报5246.43点，较前一交易日上升22.99点。
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/08/10/PYH2026081006000001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：郑缤娜 韩联社</em></p>
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
+
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502270088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞的明洞人潮</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122501910088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>平安夜弥撒</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
 
 
 ---
@@ -734,11 +744,19 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/cms/2021/07/27/22/PCM20210727000022990_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片 韩联社</em></p>
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
+
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502270088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞的明洞人潮</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122501910088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>平安夜弥撒</em></p>
+
+---
+### 15：30外汇汇率:1美元=1335.4韩元
+
+*2026-12-24 15:33｜中文新闻组*
+
+韩元对美元汇率报1335.4，较前一交易日上升3.5韩元。
 
 
 ---
@@ -770,11 +788,11 @@ SK海力士认为，随着AI应用领域迅速扩大，除半导体、数据中�
 
 KOSPI开盘报5293.32点，较前一交易日上升69.88点。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
+
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502270088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞的明洞人潮</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122501910088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>平安夜弥撒</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
 
 
 ---
@@ -784,11 +802,11 @@ KOSPI开盘报5293.32点，较前一交易日上升69.88点。
 
 KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
+
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502270088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞的明洞人潮</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122501910088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>平安夜弥撒</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
 
 
 ---
@@ -852,11 +870,11 @@ KOSDAQ收盘报740.53点，较前一交易日下跌3.74点。
 
 KOSPI收盘报5223.44点，较前一交易日上升50.03点。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
+
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502270088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞的明洞人潮</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122501910088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>平安夜弥撒</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
 
 
 ---
@@ -874,11 +892,11 @@ KOSPI收盘报5223.44点，较前一交易日上升50.03点。
 
 KOSPI开盘报5200.64点，较前一交易日上升27.23点。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
+
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502270088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞的明洞人潮</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122501910088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>平安夜弥撒</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
 
 
 ---
@@ -930,11 +948,11 @@ KOSDAQ开盘报745.65点，较前一交易日上升1.38点。
 
 KOSDAQ收盘报744.27点，较前一交易日下跌14.92点。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
+
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502270088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞的明洞人潮</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122501910088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>平安夜弥撒</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
 
 
 ---
@@ -958,7 +976,7 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 韩联社首尔12月24日电 韩国前总统尹锡悦涉嫌违法接受民调服务案24日迎来终审宣判，尹锡悦被判无罪。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/cms/2026/10/07/27/PCM20261007000127990_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2026%2F10%2F07%2F27%2FPCM20261007000127990_P4.jpg&q=75"></div>
 
 资料图片：尹锡悦（左二）和明泰均（右一） 韩联社
 
@@ -966,17 +984,17 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 今年7月，一审法院认定其中14次属实，相应的2792万韩元民调费用属于政治资金，并判处尹锡悦有期徒刑2年、明泰均有期徒刑1年6个月。但二审法院10月推翻一审判决，判处两人均无罪。二审法院认定，难以将明泰均向尹锡悦夫妇提供的利益视为“财产利益”，以受贿方取得财产利益为前提条件的“政治基金捐赠行为”不成立。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122406520001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F24%2FPYH2026122406520001300_P4.jpg&q=75"></div>
 
 12月24日，大法院就尹锡悦涉嫌接受民调服务案进行终审宣判。 韩联社/大法院官方优兔截图（图片严禁转载复制）
 
 在此之前，金建希同样因涉嫌违法接受民调服务被另案起诉。大法院全员合议庭于上月19日就此案作出终审判决，判处相关指控不成立。（完）
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
+
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502270088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞的明洞人潮</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122501910088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>平安夜弥撒</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
 
 
 ---
@@ -1006,11 +1024,11 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/22/PYH2026112204630001300_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：首尔明洞 韩联社</em></p>
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
+
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502270088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞的明洞人潮</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122501910088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>平安夜弥撒</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
 
 
 ---
@@ -1040,11 +1058,11 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 2026年12月18日韩国主要报纸头条新闻
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
+
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502270088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞的明洞人潮</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122501910088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>平安夜弥撒</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
 
 2026年12月24日韩国主要报纸头条新闻
 
@@ -1056,7 +1074,7 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 韩联社首尔12月24日电 韩国多所高校学生23日举行大规模集会，谴责国会弹劾大法院（最高法院）院长曹喜大。学生们当天下午从首尔新村出发，游行至国会前，并于晚间结束集会。在历时约6小时的集会和游行中未发生特别的冲突。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122323500001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122323500001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月23日，在首尔新村，大学生们准备游行前往国会。 韩联社
 
@@ -1066,19 +1084,19 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 另外，在游行之前，联合行动发表题为《民主不该是这样》的联合宣言文，共32所大学总学生会参与。声明指出，将此次弹劾定性为不满判决结果而实施的政治报复，国会不是大法院的上级机构，议席多少不能成为判断法院审判结果的标准。（完）
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F24%2FACK20261224000200881_04_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/24/ACK20261224000200881_04_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 高丽大学毕业生向师弟师妹们提供的餐车 韩联社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122321480001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122321480001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 12月23日晚，在首尔西大门区的延世路，“捍卫民主宪政秩序全国大学总学生会联合行动”举行游行前的预备集会活动。 韩联社
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
+
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502270088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞的明洞人潮</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122501910088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>平安夜弥撒</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
 
 
 ---
@@ -1146,7 +1164,7 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 除了改组检察体系，韩国政府今年还同步推进了法院系统改革。被视为司法改革核心之一的“司法三法”已于今年2月底获国会通过，并于3月12日正式颁布。根据新规，刑事司法人员歪曲法律最高可被判有期徒刑10年并被停止资格10年，宪法法院可撤销侵犯基本权利的法院判决，大法官人数则将从2028年3月起连续三年每年新增4人，最终由现有的14人增至26人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F10%2F02%2FPYH2026100212320001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/10/02/PYH2026100212320001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：位于首尔瑞草区的公诉厅 韩联社（图片严禁转载复制）
 
@@ -1156,7 +1174,7 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 与地方选举同时举行的14席国会议员再补选中，民主党获得9席，国民力量获得4席，无党籍候选人获得1席。民主党赢得过半席位，但在两大焦点选区——釜山北区甲和京畿平泽乙，分别败给无党籍候选人和国民力量，使得这场胜利也被评价为“留有遗憾”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216004000881_04_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/16/ACK20261216004000881_04_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：上下图分别是民主党和国民力量观看三大电视台地选出口民调结果，摄于6月3日。 韩联社/国会摄影记者团
 
@@ -1166,7 +1184,7 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 随后国会也成立“国政调查特别委员会”，朝野经协商通过了旨在任命独立检察官查明事件真相的法案。尽管如此，选票短缺风波仍未平。始于首尔松坡区蚕室七洞第二投票站的封锁示威，转移至此前曾作为开票站的奥林匹克公园手球竞技场，并演变成长期占据封锁的局面。示威者主张国民参政权遭侵犯，并要求重新投票。示威规模起初达数万人，自10月底独检组开箱验票后，参与人数减至数十人。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F06%2F18%2FPYH2026061804550001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/06/18/PYH2026061804550001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：6月18日，在首尔松坡区奥林匹克公园的手球竞技赛场前，部分市民集会抗议地方选举选票短缺，并要求重新举行选举。 韩联社（图片严禁转载复制）
 
@@ -1176,7 +1194,7 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 得益于AI革命带来的半导体超级周期、政府政策，KOSPI仅在上半年就累计上涨101.14%，位居全球主要股指之首。然而，受AI泡沫论抬头和高息负担等因素叠加的影响，股市自下半年起出现剧烈震荡，政府推出的杠杆ETF产品‌被指‌加剧了市场波动。8月至9月，KOSPI险守6000点关口，10月一度跌破5000点，此后虽重新站上该点位，但下半年累计降幅在全球主要股指居首。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216004000881_03_i_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/16/ACK20261216004000881_03_i_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：6月22日，在韩亚银行总交易大厅，电子屏显示KOSPI收盘价。 韩联社（图片严禁转载复制）
 
@@ -1190,7 +1208,7 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 在一系列事件发生后，国会发起有关停止高考作弊者报考资格10年的法案。政府也成立跨部门应对小组，启动对国家考试的改编工作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F17%2FPYH2026111703590001300_P4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/11/17/PYH2026111703590001300_P4.jpg?w=1200&ssl=1&quality=75"></div>
 
 资料图片：11月17日，在首尔麻浦区的首尔警察厅，韩某在接受调查之前向媒体鞠躬致意。 韩联社（图片严禁转载复制）
 
@@ -1242,11 +1260,11 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 2019年 韩国总统文在寅在成都与中国国务院总理李克强、日本首相安倍晋三共同出席第八次韩中日领导人会议。三方一致认为，韩半岛实现完全无核化和永久和平符合三国利益，并将为此继续紧密合作。
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
+
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502270088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞的明洞人潮</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122501910088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>平安夜弥撒</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
 
 
 ---
@@ -1272,11 +1290,11 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 12月23日，在首尔西大门区延世路举行的“为守护民主宪政秩序的全国大学总学生会共同行动”总动员预备大会上，学生们正在呼喊口号，反对弹劾大法院（最高法院）院长曹喜大。 韩联社
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
+
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502270088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞的明洞人潮</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122501910088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>平安夜弥撒</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
 
 
 ---
@@ -1300,11 +1318,11 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 12月23日，韩国学生和市民行进，抗议国会通过大法院（最高法院）院长曹喜大弹劾案。 韩联社
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
+
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502270088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞的明洞人潮</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122501910088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>平安夜弥撒</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
 
 
 ---
@@ -1327,18 +1345,6 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 ▲韩今年前10月出生人口同比增13.9% 增幅创新高
 
 韩国国家数据处23日发布的“2026年10月人口动向”资料显示，今年前10个月出生人口达到24.3万人，同比增加13.9%，出生人口规模创2019年以来同期最高水平，同比增幅创1981年相关统计启动以来最高纪录。
-
-
----
-### 首尔中央地方法院开全体法官会议讨论曹喜大弹劾案
-
-*2026-12-23 16:05｜朴慧润*
-
-韩联社首尔12月23日电 据韩国法律界23日消息，国内最大规模地方法院——首尔中央地方法院当天下午3时许举行全体法官会议，就大法院（最高法院）院长曹喜大弹劾案及审判独立相关议题进行讨论。
-
-这是自曹喜大弹劾案于本月10日在国会全会上获得通过后，首尔中央地方法院首次召开全体法官会议。
-
-此前，首尔中央地方法院独任法官和部长法官于7日分别举行会议并发表联合立场文件称，坚决反对不当弹劾等政治企图动摇审判独立的根基。（完）
 
 
 ---
@@ -1466,11 +1472,11 @@ BIGBANG东京巨蛋演出现场 YG娱乐供图（图片严禁转载复制）
 
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/etc/inner/CK/2026/12/18/ACK20261218001200881_02_i_P4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>资料图片：朴宝剑 韩联社</em></p>
 
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
+
 <div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502270088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞的明洞人潮</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122501910088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>平安夜弥撒</em></p>
+<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503780088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞也登山</em></p>
 
 
 ---

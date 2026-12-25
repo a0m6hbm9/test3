@@ -12,7 +12,7 @@
 ---
 ### 不少旅客經港珠澳來澳 兩巴設特班車疏導
 
-*2026-12-25 13:30｜澳廣視 TDM（澳門廣播電視）*
+*2026-12-25 15:30｜澳廣視 TDM（澳門廣播電視）*
 
 今日是聖誕節，不少旅客經港珠澳大橋口岸來澳。截至上午11時，逾17.7萬人次經本澳各口岸出入境，其中入境旅客逾3.2萬人次。兩巴於今日起至周日增開時節性路線，疏導往返港珠澳大橋口岸、新馬路及金光大道的客流。
 
@@ -164,11 +164,35 @@
 
 
 ---
+### 《新安全》雜誌澳門專刊出版發行
+
+*2026-12-25 15:13｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a70982d3951d9cd58f01f37fdec97702.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/322ec9e3f6efb9f173e4822079b8cee9.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f1b9875d5aae3692fce29afe1f4bfec8.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/58154d3c1fdf6a80722f8065d4d8d3fc.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ad763842218a5c8dac4be54a47a88346.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/28472bb9f331ae8e1bf54b55bedc88c2.jpg?w=800&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/02fc4648cc3053c9bf5c97b58c21a1ec.jpg?w=800&ssl=1&quality=75"></div>
+
+(澳門電台消息) 澳門特區政府、澳門中聯辦、人民日報《新安全》雜誌社共同推出的《新安全》澳門專刊出版發行。專刊以“深入踐行總體國家安全觀 護航‘一國兩制’事業行穩致遠”為主題，共 12篇文章，系統梳理澳門回歸祖國 27年來國家安全工作實踐成果和經驗做法。
+
+行政長官岑浩輝並在專刊中發表題為“築牢安全根基 激盪復興偉力——以高水平安全護航澳門‘一國兩制’實踐行穩致遠”的文章。文中提及維護國家主權、安全、發展利益，是“一國兩制”方針的最高原則，是澳門特區經濟社會發展的堅實基石，關乎澳門特區的根本利益和澳門同胞的切身利益。站在回歸 27周年的新起點上，總結過往、聚焦當下、謀劃未來，特區更需胸懷“國之大者”，以更宏大的視野、更堅定的意志、更創新的思維，將維護國家安全貫穿特區治理各領域全過程。 (梁舒婷 雷翠雲)
+
+
+---
 ### 韓西南部海域2船相撞有重油洩漏
 
 *2026-12-25 14:30｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4d2793ffa951bdc268ab8a2616182860.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4d2793ffa951bdc268ab8a2616182860.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 韓國西南部海域有 2艘船相撞，未有傷亡，但造成重油洩漏，韓國總統李在明指示有關部門全力防止海洋污染擴散。
 
@@ -182,17 +206,17 @@
 
 *2026-12-25 14:07｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F55eafb61f6df5fa41f6c414e934bbd8b.jpg&q=70"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/55eafb61f6df5fa41f6c414e934bbd8b.jpg?w=800&ssl=1&quality=65"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F112de73c2e0a79303bb4a5ada56f9f8a.jpg&q=70"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/112de73c2e0a79303bb4a5ada56f9f8a.jpg?w=800&ssl=1&quality=70"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F3414b8a3c3ecb29cb098842069cea532.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3414b8a3c3ecb29cb098842069cea532.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa6913189e28ae277f7e7981edb50bed0.jpg&q=70"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a6913189e28ae277f7e7981edb50bed0.jpg?w=800&ssl=1&quality=65"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff448df46e681e5d9ab5bca1648b46a1c.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f448df46e681e5d9ab5bca1648b46a1c.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4906169725e75cb4b8efd6c37d953a4d.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4906169725e75cb4b8efd6c37d953a4d.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 文化體育局的“澳門歷史探遊記”文旅體驗路線加開多場節日限定場次，由大三巴高園街及氹仔官也街開出穿梭巴士，走訪《望廈條約》簽訂處等景點。
 
@@ -220,7 +244,7 @@
 
 *2026-12-25 13:32｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Faf3415c925002d1aeef9daaaa21cd4c7.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/af3415c925002d1aeef9daaaa21cd4c7.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 筷子基近聯薪廣場有男長者懷疑過斑馬線時被的士撞倒受傷送院。
 
@@ -312,7 +336,7 @@
 
 *2026-12-25 13:10｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Faff43512a44cf4338322df8e48938fb1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/aff43512a44cf4338322df8e48938fb1.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 日本政府召開內閣會議，通過 2027年度預算案，總支出逾 151.6萬億日元，創歷來新高，其中防衛費增加超過48%，達到近 13.4萬億日圓。
 
@@ -326,11 +350,11 @@
 
 *2026-12-25 13:05｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa454a15422b15c824a5b12c73d74faef.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a454a15422b15c824a5b12c73d74faef.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ff1e53f586497c9759f0767e1bdf0c380.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f1e53f586497c9759f0767e1bdf0c380.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6712123e8a0d2e09fce5485638a4fc28.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6712123e8a0d2e09fce5485638a4fc28.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 英超熱刺射手李察列臣將於明年 (2027年)元旦日 (1月1日)轉投土超球隊特拉布宗。
 
@@ -358,13 +382,13 @@ NBA常規賽將上演多場聖誕大戰，其中洛杉磯湖人將在主場迎�
 
 *2026-12-25 12:26｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd5024b1e2808678233e634ad428a2f10.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d5024b1e2808678233e634ad428a2f10.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcf1f93a0eddf2b83b354d4a25f93f47f.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/cf1f93a0eddf2b83b354d4a25f93f47f.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbdc24003593b107241545fc0f5e33b7e.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/bdc24003593b107241545fc0f5e33b7e.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa421fcbe02e4319f09fd549b35a6d317.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a421fcbe02e4319f09fd549b35a6d317.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 氣象局預料，本澳未來數日天氣寒冷及極為乾燥，後日(27日)最低溫降至 8℃。
 
@@ -378,9 +402,9 @@ NBA常規賽將上演多場聖誕大戰，其中洛杉磯湖人將在主場迎�
 
 *2026-12-25 11:48｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F55f148dcc7f9cbc6b4fb0dca8f3338cc.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/55f148dcc7f9cbc6b4fb0dca8f3338cc.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F91f4e79267a9ca952ae790dedde7680a.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/91f4e79267a9ca952ae790dedde7680a.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 教宗良十四世在梵蒂岡聖伯多祿大教堂主持聖誕子夜彌撒，祈願將和平傳遍世界。
 
@@ -394,7 +418,7 @@ NBA常規賽將上演多場聖誕大戰，其中洛杉磯湖人將在主場迎�
 
 *2026-12-25 11:30｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fee46674afb6b13b682c49e22fa7ba3b3.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ee46674afb6b13b682c49e22fa7ba3b3.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 古巴國家主席迪亞斯卡內爾說，面對帝國主義威脅，古巴必須繼續加強戰備。
 
@@ -406,7 +430,7 @@ NBA常規賽將上演多場聖誕大戰，其中洛杉磯湖人將在主場迎�
 
 *2026-12-25 11:27｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fddac4bc3546ae9ddb09d491ef6d496fb.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ddac4bc3546ae9ddb09d491ef6d496fb.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 今日(25日)聖誕節，治安警公布，截至上午 11時，各口岸共錄得逾 17.7萬人次出入境，旅客佔 4.8萬多人次，當中入境旅客 3.2萬人次，主要經關閘口岸、港珠澳大橋口岸和橫琴口岸來澳，出境旅客則有 1.6萬人次。 (李美琪 梁舒婷)
 
@@ -416,7 +440,7 @@ NBA常規賽將上演多場聖誕大戰，其中洛杉磯湖人將在主場迎�
 
 *2026-12-25 11:11｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5d705e1aeb9ae5b2a6c7b4d383a2d280.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5d705e1aeb9ae5b2a6c7b4d383a2d280.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 議員顏奕恆提出書面質詢，促請政府在推進中小企數碼轉型時納入網絡安全防護，並優化休企採購對接及巨災保險保障。
 
@@ -428,15 +452,15 @@ NBA常規賽將上演多場聖誕大戰，其中洛杉磯湖人將在主場迎�
 
 *2026-12-25 10:55｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F711c4277e36055cf98d73930a0be4ada.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/711c4277e36055cf98d73930a0be4ada.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fed323490ef787c10a622f11c8ab94402.jpg&q=70"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ed323490ef787c10a622f11c8ab94402.jpg?w=800&ssl=1&quality=65"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa6187ebbbd994c0734e450a700cb8704.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a6187ebbbd994c0734e450a700cb8704.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fd8e38876fc81288bd8db3985db70e1cd.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/d8e38876fc81288bd8db3985db70e1cd.jpg?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F5e77f3127cbf9ef147b8d0144640c7c4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5e77f3127cbf9ef147b8d0144640c7c4.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 氹仔北區都市化整治計劃修訂提出透過立體過街設施串聯周邊，朝人車分流與全區步行系統整合的方向推進。在氹仔孫逸仙博士大馬路 2條行人天橋因沒有升降機，目前在附近保留斑馬線。市民蘇先生稱，相關斑馬線使用率高，駕車經過時常要停車讓行人，希望政府能加建升降機，方便有需要人士，並讓行車更暢順。市民何女士稱，由於行人天橋沒有無障礙設施，經常利用斑馬線橫過大連街，認為方便。
 
@@ -450,7 +474,7 @@ NBA常規賽將上演多場聖誕大戰，其中洛杉磯湖人將在主場迎�
 
 *2026-12-25 10:48｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F21d8aa844fbc06cd0bc40a54f9c533a5.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/21d8aa844fbc06cd0bc40a54f9c533a5.jpeg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 議員梁鴻細書面質詢關注完善網絡安全，促請當局定期全面評估本澳網絡安全法律與配套制度，因應公私營機構出現的新增風險，修訂或補充相關技術指引與監管規則。並針對早前校園綜合管理與電子學習平台 eClass遭惡意網絡攻擊，促請當局說明如何完善個人資料保護措施，並因應資料外洩後可能引發的釣魚詐騙情況，持續優化面向不同年齡層的網安及反詐宣教。
 
@@ -462,7 +486,7 @@ NBA常規賽將上演多場聖誕大戰，其中洛杉磯湖人將在主場迎�
 
 *2026-12-25 10:35｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F583aa02dd12968b2dffded131fc857be.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/583aa02dd12968b2dffded131fc857be.jpeg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 立法會副主席何潤生提出書面質詢，敦促當局完善澳門社團赴橫琴深合區舉辦活動的實務支援與聯動協作機制。
 
@@ -502,7 +526,7 @@ NBA常規賽將上演多場聖誕大戰，其中洛杉磯湖人將在主場迎�
 
 *2026-12-25 10:19｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe70d7380a2aa94ef93d4720cb30d5fd0.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e70d7380a2aa94ef93d4720cb30d5fd0.jpg?w=800&ssl=1&quality=70"></div>
 
 (澳門電台消息) 美國駐比利時大使懷特稱，美國計劃於未來 13年向歐洲出口價值 450億美元的液化天然氣。
 
@@ -564,7 +588,7 @@ NBA常規賽將上演多場聖誕大戰，其中洛杉磯湖人將在主場迎�
 
 *2026-12-25 09:32｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F6ac3b35ac6b36e631120c713ef979468.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/6ac3b35ac6b36e631120c713ef979468.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 土耳其表示，將會放棄俄製S-400防空系統，尋求向美國採購F-35戰機。
 
@@ -578,7 +602,7 @@ NBA常規賽將上演多場聖誕大戰，其中洛杉磯湖人將在主場迎�
 
 *2026-12-25 08:29｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0add28bf44c5a16d8761cc5bfd0845a8.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0add28bf44c5a16d8761cc5bfd0845a8.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 日本神奈川縣東部早上發生 4.3級地震，至今沒有傷亡或損毀報告，東京震感明顯。 地震發生於當地早上約 8時，日本氣象廳稱，震源深度約 100公里。(鄭家賜 曾雪菲)
 
@@ -588,7 +612,7 @@ NBA常規賽將上演多場聖誕大戰，其中洛杉磯湖人將在主場迎�
 
 *2026-12-25 07:58｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0ef4de81d5536d5ba8031d1e09e48e13.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0ef4de81d5536d5ba8031d1e09e48e13.jpg?w=800&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3e520f443ac6d7286a3e2b1d68de4961.jpg?w=800&ssl=1&quality=65"></div>
 
@@ -624,7 +648,7 @@ NBA常規賽將上演多場聖誕大戰，其中洛杉磯湖人將在主場迎�
 
 *2026-12-25 06:48｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F15541cbc5079c8759ecb736fe48304d4.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/15541cbc5079c8759ecb736fe48304d4.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 美國總統特朗普表示，美國將評估是否對古巴採取軍事行動，並在未來幾星期內作出決定。
 
@@ -638,7 +662,7 @@ NBA常規賽將上演多場聖誕大戰，其中洛杉磯湖人將在主場迎�
 
 *2026-12-25 06:19｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe9e486e5e3269212fa81c095dd6f0499.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e9e486e5e3269212fa81c095dd6f0499.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 俄羅斯外交部發言人扎哈羅娃表示，為回應歐盟對俄制裁，俄方已擴大禁止入境俄羅斯的人員名單，將歐洲機構、歐盟成員國及部分支持歐盟“反俄非法政策”的歐洲國家代表列入名單。
 
@@ -803,17 +827,3 @@ Meta發聲明表示不認同法院的裁決，表明會提出上訴。輿論認�
 北京旅客馮先生稱，曾經來澳度聖誕，由於體驗良好，今次並帶上親戚到場。
 
 市民陳先生稱，途經大三巴見有活動便留下參與，他形容現場人流動線安排合理，會觀賞表演直至結束。(譚偉浩 林智文)
-
-
----
-### 伯利恆舉行聖誕節慶活動 居民盼生活改善
-
-*2026-12-24 20:39｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcba74ea1a5b42cd7dabb693b27939fab.jpeg&q=75"></div>
-
-(澳門電台消息) 位於約旦河西岸伯利恆的馬槽廣場，有成千上萬人聚集，共同慶祝平安夜的到來。
-
-外媒報道，伯利恆曾因加沙戰事爆發取消聖誕節慶活動，自去年 (2025年)起開始復辦，預料今年的規模會較去年盛大。有市民稱，留意到近 2個月到訪的遊客開始陸續增多，今年的節日氣氛亦更加濃厚，另有巴勒斯坦人希望他們的安全和生活條件得以改善。
-
-根據以色列旅遊部預測，本月 (12月)預計將有約 14萬名來自世界各地的基督教遊客訪問以色列，較去年同期的 4萬名大幅增加，而多數前往約旦河西岸的遊客都是經以色列入境。(蔡宛凌 林智文)

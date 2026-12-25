@@ -1,3 +1,13 @@
+### Power outages, flood rescues in wild Chistmas Day weather for NSW
+
+*2026-12-25 07:24*
+
+Weather warnings for damaging winds, heavy rainfall and hazardous surf are current for the Mid North Coast, the Hunter, Sydney, the Illawarra and South Coast regions.
+
+標籤：Weather Warnings、Weather
+
+
+---
 ### Electrolux e-commerce sites latest to be hacked by card-skimmers
 
 *2026-12-25 06:14｜Matthew Ward Agius and Ange Lavoipierre*
@@ -8,7 +18,7 @@ Customers on Australian websites for global homewares manufacturer Electrolux ha
 
 
 ---
-### Christmas roast: Gascoyne Junction is hottest Australian town on Christmas Day
+### Gascoyne Junction left with fewer than 10 residents on Christmas Day as it becomes hottest town
 
 *2026-12-25 05:47｜Yousuf Shameel and Yiying Li*
 
@@ -235,13 +245,3 @@ A string of near-collisions, flight delays and cancellations has put the pressur
 Ian Creak has made many friendships through sailing; those connections continue this year on his Hobart-bound boat Caliban, including two father-and-son duos.
 
 標籤：Sailing、Sport
-
-
----
-### Rural communities fear 'flying blind' after mobile failures during fires
-
-*2026-12-24 18:30｜Jean Bell, Laura Mayers, and Jonathon Kendall*
-
-As Victoria's bushfire season kicks off, there are concerns power blackouts could again result in mobile phone outages.
-
-標籤：Disaster Preparedness、Mobile and Internet Access、Internet、Bushfires、Regional Communities

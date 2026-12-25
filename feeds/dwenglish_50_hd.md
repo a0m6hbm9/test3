@@ -128,11 +128,11 @@ A search was still underway for two Indian sailors missing after their oil tanke
 
 
 ---
-### Germany news: Christmas celebrated across country
+### Germany news: Christmas marked around the country
 
 *2026-12-24 08:19*
 
-From Christmas trees to swimming in iced water, many Germans are enjoying their holiday break. Large Christmas Eve dinners for the homeless were held in many cities. Follow DW for more.
+From decorating Christmas trees to swimming in icy water, many Germans are enjoying their holiday break. Some cities organized dinners for the country's homeless too.
 
 標籤：News
 

@@ -1,3 +1,27 @@
+### Three men arrested in anti-drink driving operation
+
+*2026-12-25 15:23*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882831_1_20261225151229.jpg&q=75"></div>
+
+During the operation, police officers carried out breathalyser tests for more than 1,400 drivers. Photo courtesy of Hong Kong Police Force
+
+Three men have been arrested on suspicion of drink driving in a three-day police operation in Wong Tai Sin and Sau Mau Ping that ended on Friday. More than 1,400 drivers underwent breathalyser tests during the operation to combat drink driving. The arrestees, aged 29 to 48, have been released on bail and must report to police late next month. Officers also detained four motorcycles suspected of being illegally modified for further inspection.
+
+
+---
+### Visitors take stricter Po Pin Chau rules in stride
+
+*2026-12-25 15:06*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882829_1_20261225150636.jpg&q=75"></div>
+
+A sign lays out the way ahead for Po Pin Chau bookings. File photo: RTHK
+
+Hikers have flocked to Po Pin Chau in Sai Kung on Christmas Day as phase two of the reservation system kicks off with the introduction of a no-show penalty that bars offenders from making bookings for six months. Under the latest regulations, the window for penalty-free cancellations has also been eased from 48 hours to 24 hours before the reserved time slot. A Guangzhou visitor at the site said the penalty should prove effective in deterring people from making reservations without a firm desire to follow through on the appointment. "I think it's fine, okay enough, because in a way, the longer the penalty, the more visitors will want to follow the rules. If I'm not going, I can cancel in advance too." Chan, a visitor from Wuhan, suggested an allowance for rebookings be made in the event of bad weather. "I think the authorities could also offer a 24-hour advance [option] – for example, due to weather or force majeure – so if someone misses a booking, they'd get a second chance, a chance to rebook." Looking ahead to potential booking fees, one visitor said a rate under HK$100 would be reasonable. "I think maybe charging 50 to 100 dollars… to make sure people really need it before making a reservation," said the visitor, Leung.
+
+
+---
 ### Trump to decide on Cuba action in a 'couple of weeks'
 
 *2026-12-25 12:23*
@@ -597,27 +621,3 @@ Cardinal Stephen Chow says human education must never be replaced by AI. Photo c
 The Archbishop of the Hong Kong Anglican Church, Andrew Chan, says AI developments are testing what people can trust. Photo courtesy of Hong Kong Sheng Kung Hui
 
 Hong Kong’s religious leaders have raised concerns over the rapid advancement of artificial intelligence (AI) in their Christmas messages. The leader of the local Catholic Church, Cardinal Stephen Chow, said powerful AI risks making human frailty seem undesirable, adding that education must stay human. "AI does not have and cannot have enlightenment because it lacks consciousness. It cannot have experience, for it does not have a body. It can only draw on data from others' experiences to make algorithmic projections," he said. "Therefore, experiential learning is human and more important than algorithmic learning. So, how can it replace human learning? Our senses are far richer than any algorithmic descriptions. Education must remain human so we can celebrate the magnificence of humanity with our young people. We must not let AI lord over humanity and our future." Meanwhile, the Archbishop of the Hong Kong Anglican Church, Andrew Chan, warned that AI could make it harder for people to know what to trust. "Rapid technological and AI developments are reshaping our lives and livelihoods, testing what we can trust, while underlying social anxieties increasingly trap us in a constant cycle of helplessness, anxiety, and division," he said. The archbishop noted that distrust and cruelty persist around the world, with nations locked in bitter conflict and innocent lives continuing to suffer. He urged people to care for themselves, reach out in love to those in need and be a blessing for others.
-
-
----
-### Christmas Eve road closures in Central, Kowloon West
-
-*2026-12-23 19:06*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882616_1_20261223190637.jpg&q=75"></div>
-
-Police urge members of the public to use public transportation during the festive season. Photo: RTHK
-
-Parts of Central and Kowloon West will be closed for traffic in phases on Christmas Eve in anticipation of large crowds, police said on Wednesday. In Central, road closures will begin near Lan Kwai Fong at 2pm on December 24, and that could be extended depending on the traffic condition. In Kowloon West, road closures will be implemented in phases – the first starting at 6pm, covering mainly central Tsim Sha Tsui and West Kowloon Cultural District. The second phase will begin at 6.30pm and include Granville Road and parts of Kowloon Park Drive. Tsim Sha Tsui East (Mody Road) Public Transport Interchange and Star Ferry Public Transport Interchange would also be closed. Cheng Chun-kit, chief inspector (Enforcement and Control), Traffic Kowloon West, called on the public to use public transportation as much as possible. He also said police would strengthen enforcement operations against illegal transportation during the holidays. "I make a public appeal here: avoid using illegal hire vehicles... the public (should) use legitimate transport during the festive season," Cheng said.
-
-
----
-### Lai Ka-ying to share space experience with HK youth
-
-*2026-12-23 17:48｜Hailey Yip*
-
-Hong Kong’s first astronaut Lai Ka-ying on Wednesday said she had met the expectations of the people by completing...
-
-Lai Ka-ying to share space experience with HK youth
-
-Hong Kong’s first astronaut Lai Ka-ying on Wednesday said she had met the expectations of the people by completing the Shenzhou-23 mission, and hoped to share the experience she had in space with more young people. Speaking at a press conference for the first time since returning to Earth on November 30, she used three words: gratitude, worthiness and responsibility, to sum up her 189-day stay at the Tiangong space station. Lai noted that she felt the heavy burden of expectations placed upon her. “I can now say to my fellow countrymen, in particular people in Hong Kong, that I have fulfilled the mission entrusted upon me by the motherland and the people,” she said. “I have achieved the dream on behalf of people in Hong Kong. I have not failed your trust.” Even though Lai said she was still in the recovery phase after returning to the planet 24 days ago, she said that she was feeling very well. When asked about the most memorable experience she had in space, the payload specialist said hosting the live educational lecture across Hong Kong and Macao back in September was one of the highlights. “I hope with my own journey and experience, I can inspire more young people to pursue their space dreams,” Lai said, adding that she already has plans for the future. “After returning to Hong Kong, I hope to go into more schools and the community to share my training experience and what I experienced in space with more young people,” she said. “I will also collect their creative ideas and share it with the scientific research team.” When she was going through students’ letters the night before the session, Lai said she teared up when she found out that some of them had started to trust themselves due to Lai’s experience. “At that moment, I realised that a lesson from hundreds of kilometres above Earth can actually plant the seed of a space dream and give children the strength to keep working hard, and this kind of lesson gave my flight special meaning and made my hard work worthwhile.” She also said that she missed her parents and family, including her three children, and Hong Kong while she was away from Earth, adding that receiving her youngest daughter’s letter on her birthday touched her the most. While she and her daughter, who share the same birthday, were unable to celebrate together this time like in past years, Lai said her daughter wrote in the letter that she was not sad at all as she knew that her mum was working for the sake of the country. Lai said she had mixed feelings when reading it. “Although I regretted not being by her side, I felt a deeper sense of gratification. Young as she is, she may not fully understand the deep meaning of family and country, but she knows that travelling so far, her mother is not only pursuing her dream, but also fulfilling the mission entrusted by our motherland,” she said. Lai went on to say that family support and understanding has allowed aerospace workers and astronauts like her to work relentlessly and make dedicated contributions. Speaking at the same press conference, Pakistani astronaut Muhammad Zeeshan Ali - who took part in the Shenzhou-24 mission - hailed the first joint China-Pakistan spaceflight as a sign of deepening ties. Ali, who returned to Earth along with two Shenzhou-23 crew members including Lai, noted that mastering technical Chinese terminology was a challenge, but that hard work and collaboration made the mission a success. "We practised it every day throughout our training until that 100 technical Chinese words and their actions became our natural instinct, and I’m glad to announce that by the time we were ending our training and getting ready for the actual mission those 100 technical Chinese terms grew up to 1,000 words," he said. "We mastered them all and we were so fluent that it became our natural instinct. Likewise, my Chinese crewmates also polished their English skills as well and we carried this on throughout the mission." Ali described China as his second home, adding that it was an honour to live, work and learn from one another during the experience. Return mission commander Zhang Zhiyuan offered high praise to Lai and Ali, saying that Lai was meticulous and performed every key operation with great precision, while Ali had strong execution capabilities. Chief Executive John Lee has hailed Lai as the "daughter of Hong Kong", saying her achievements showcased the persevering and hardworking spirit of Hong Kong people. Writing in a Facebook post, Lee said he was just as proud and inspired as the public to see Lai sharing her stories with foreign and Chinese journalists on participating in the Shenzhou-23 mission. He said Lai's achievements prove that the impossible can become reality through the courage to accept challenges and tireless work.

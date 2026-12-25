@@ -592,6 +592,20 @@
 
 
 ---
+### 快訊/連江縣交通旅遊局-12/26臨時加班機訂位及候補公告
+
+*2026-12-25*
+
+連江縣交通旅遊局-12/26臨時加班機即時資訊 --------------------------- 12/26（星期六）
+
+06:10松山飛往南竿 07:35南竿飛回松山
+
+松山往南竿即時開放各通路訂位，歡迎鄉親利用立榮航空全球資訊網、立榮航空APP、7-11 超商ibon，全家FamiPort一次完成訂位購票。訂位中心電話：02-2508-6999。 2.南竿回松山，將於今（25）日下午17:10南竿機場現場喊候補。
+
+標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
+
+
+---
 ### 王忠銘第二任期就職　以「世代接力、幸福永續」擘劃馬祖未來
 
 *2026-12-25*
@@ -672,16 +686,6 @@
 
 
 ---
-### 天候因素關場　新臺馬輪延至10:30南竿福澳港開航
-
-*2026-12-24*
-
-【本報訊】因天候影響致南北竿機場目前班機取消，今(24)日新臺馬輪延至10:30南竿福澳港開航。
-
-標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
-
-
----
 ### 介壽附幼報佳音　縣長王忠銘縣府迎接傳祝福
 
 *2026-12-24*
@@ -706,11 +710,21 @@
 
 
 ---
+### 天候因素關場　新臺馬輪延至10:30南竿福澳港開航
+
+*2026-12-24*
+
+【本報訊】因天候影響致南北竿機場目前班機取消，今(24)日新臺馬輪延至10:30南竿福澳港開航。
+
+標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
+
+
+---
 ### 感謝泰山企業三年攜手推廣馬祖酒品 王忠銘致贈奔馬琉璃紀念合作情誼
 
 *2026-12-23*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261223123442_21.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261223123442_21.jpg&q=75"></div>
 
 【本報訊】馬祖酒廠與泰山企業三年經銷合作即將告一段落，為感謝泰山企業過去三年來協助推廣馬祖酒品、拓展台灣市場的努力，縣長王忠銘利用赴台機會特別前往泰山企業拜會董事長劉偉龍，雙方回顧合作歷程，王忠銘致贈以「偉業龍騰．忠誼永銘」為題的奔馬琉璃，象徵對這段合作情誼的珍惜與感謝。
 
@@ -738,7 +752,7 @@
 
 *2026-12-22*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261222133511_11.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261222133511_11.png&q=75"></div>
 
 【本報訊】國家發展委員會主委葉俊顯今（22）日率國土區域離島發展處處長黃文彥等人前往馬祖酒廠南竿二廠新建工程現場視察，了解工程規劃及未來營運方向，並就智慧化生產、製程自動化及觀光工廠等面向提出建議，期盼結合科技應用與產業轉型，提升馬祖高粱酒產業競爭力。
 
@@ -758,7 +772,7 @@
 
 *2026-12-21*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261221132015_71.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261221132015_71.jpg&q=75"></div>
 
 【本報訊】為維護民眾飲食安全，連江縣衛生局持續辦理市售食品例行抽驗及專案稽查，於115年11月份針對市售蔬果、加工食品、肉品及各類食品等辦理抽樣檢驗，檢驗項目包含農藥殘留、黃麴毒素及塑化劑等，共計抽驗27件，檢驗結果全數符合相關食品安全衛生標準，合格率達100%。 連江縣衛生局表示，食品安全需要政府、業者及民眾共同維護，除了持續辦理市售食品抽驗及食品業者稽查，也呼籲業者落實食品良好衛生規範，做好食材來源管理、環境清潔及食品保存；民眾則應建立正確的食品選購與保存觀念。 衛生局將持續推動食品安全監測與源頭管理，守護縣民及來馬旅遊遊客的飲食安全，也祝福大家在年節期間都能吃得安心、健康過好年。
 
@@ -794,9 +808,9 @@
 
 *2026-12-20*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261220215545_86.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261220215545_86.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261220215545_58.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261220215545_58.jpg&q=75"></div>
 
 【本報訊】今（20日）晚，北竿衛禮堂教會舉辦一年一度的聖誕節鋼琴成果發表會！現場充滿溫馨與歡樂，孩子們與家長齊聚一堂，共同分享這份美好的聖誕喜悅。 每位上台演出的孩子都展現出極佳的狀態，從容自信地演奏，將平日練習的成果完美呈現。 看見孩子們在舞台上閃閃發光，不僅展現了努力與堅持，也讓大家感受到音樂帶來的美好與感動。 讓美妙的琴聲，為今年的聖誕節留下最動人的回憶！
 
@@ -834,7 +848,7 @@
 
 *2026-12-19*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261219104527_89.JPG?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261219104527_89.JPG&q=75"></div>
 
 【本報訊】即將告別25年從政歲月，連江縣議長張永江今（19）日上午再以實際行動回饋家鄉，捐贈新台幣100萬元，作為白馬尊王廟修繕經費，表達對地方信仰及鄉親的關懷。張永江表示，感謝東引鄉親多年來的厚愛與支持，這份情誼始終銘記在心。
 
@@ -850,7 +864,7 @@
 
 *2026-12-19*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261219102745_80.JPG?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261219102745_80.JPG&q=75"></div>
 
 【本報訊】連江縣長兼縣選舉委員會主任委員王忠銘今（19）日偕同議長張永江到東引鄉，逐一致送當選證書，向新當選的縣議員林德建、鄉民代表劉昌宏、張雪華、陳子驎，以及中柳村長陳昌龍表達祝賀，肯定大家獲得選民支持與信任，順利當選。鄉民代表王維德、王禮翼，以及樂華村長陳志忠因不在島上，由家人代表接受當選證書。鄉長當選人馮印樂的當選證書，預定於21日在縣政府另行致送。
 
@@ -864,9 +878,9 @@
 
 *2026-12-19*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261219170559_12.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261219170559_12.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261219170618_27.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261219170618_27.jpg&q=75"></div>
 
 【本報訊】連江縣政府教育處今(19)日在中正國中小舉辦「115學年度科技教育創意實作—生活科技組競賽」，共有來自介壽、中正、東引及中山4校共6隊、18名國中學生參加競賽，以「災後安全巡檢與緊急救援挑戰」為主題，打造遙控運輸裝置，考驗設計、實作與團隊合作能力。比賽結果第一名由東引國中林芷琦、鄭琇芸、林靖雅奪得。
 
@@ -890,9 +904,9 @@
 
 *2026-12-18*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261218113526_25.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261218113526_25.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261218113545_67.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261218113545_67.jpg&q=75"></div>
 
 【本報訊】介壽村謝鶯金女士歡慶95歲壽辰，代理秘書長陳明傑今（18）日上午偕同南竿鄉長林志東前往縣立醫院護理之家祝壽，親自為壽星戴上金戒指，致贈祝壽禮金與禮物，獻上生日祝福；祝福謝鶯金健康喜樂、福壽綿長。在家屬及照護人員陪伴下，謝女士度過溫馨的生日，也感受到各界的關懷。
 
@@ -922,11 +936,11 @@
 
 *2026-12-17*
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261217141109_15.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261217141109_15.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261217141131_94.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261217141131_94.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261217141148_92.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.matsu-news.gov.tw%2Fuploads%2Fnews%2Fthumb%2F20261217141148_92.jpg&q=75"></div>
 
 【本報訊】介壽國中小附設幼兒園大班藍天班、白雲班共48位小朋友，今(17)日上午在師長帶領下參訪連江縣政府，透過工程介紹、社福闖關及文書作業體驗，認識地方政府與公共事務，了解各處室工作，培養感恩及關懷家鄉的情懷。
 
@@ -941,25 +955,5 @@
 社福科也向小朋友進行家暴防治宣導，提醒遇到家庭暴力或需要保護時，可撥打113保護專線求助；若有立即危險，應撥打110報警。同時強調「我的身體我做主」，遇到不喜歡、不舒服的碰觸，要勇敢說不、離開現場，向老師、家長或警察求助，也提醒不隨意接受陌生人物品，建立自我保護觀念。
 
 小朋友最後參觀文書處理科，認識公文處理與用印作業，觀察腳踩式蓋章設備，並排隊體驗蓋章。透過實地走訪與操作，讓抽象的行政工作變得具體，也為這趟縣府參訪留下深刻的記憶。
-
-標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞
-
-
----
-### 馬祖酒廠台灣總經銷權由世華企業取得　明年元旦起展開合作
-
-*2026-12-16*
-
-<div align="center"><img src="https://i0.wp.com/www.matsu-news.gov.tw/uploads/news/thumb/20261216160900_48.jpg?w=1200&ssl=1&quality=75"></div>
-
-【本報訊】馬祖酒廠台灣地區產品總經銷公開招商甄選結果出爐，由「世華企業股份有限公司」取得經銷權，雙方預計自民國116年1月1日起正式展開合作，將結合世華企業的酒品通路經營經驗，逐步拓展馬祖酒品在台灣的銷售據點，並強化品牌行銷，提升市場能見度。
-
-世華企業總經理黎科銓16日下午2時率領管服部協理賴慶富、商品部協理郭沂叡、協理劉鴻銓、經理張肇龍及課長許必祥等人，在馬祖酒廠董事長高漢瑜、總經理劉九銘陪同下，前往縣府拜會縣長王忠銘。雙方就馬祖酒品在台灣市場的通路布局、品牌推廣及未來合作方向交換意見，世華團隊也分享酒品行銷與通路經營經驗。王忠銘也期待在既有基礎上持續找尋突破，拓展白酒市場提高整體營收。
-
-馬祖酒廠董事長高漢瑜表示，世華企業及長期支持酒廠的各通路夥伴，都是拓展市場的重要力量。未來酒廠將持續把關產品釀造品質，投入品牌經營與行銷資源，並與各通路夥伴攜手提升馬祖酒品的品牌價值，讓市場經營成果由合作夥伴共享。
-
-高漢瑜指出，合作啟動後，雙方將定期檢視終端銷售情形及通路庫存，適時調整供貨與促銷策略，穩健拓展銷售據點，提升馬祖酒品在台灣市場的能見度與競爭力。
-
-世華企業總經理黎科銓表示，世華設有專責酒品部門，具備酒類商品行銷及通路經營經驗，未來將依據不同通路的客群特性與市場需求，與馬祖酒廠共同規劃產品組合及行銷推廣活動，讓更多消費者認識馬祖酒品，並能透過各地銷售通路就近選購，為雙方建立長期穩定的合作關係。
 
 標籤：馬祖日報、焦點新聞、社論、專題報導、鄉土文學、政商服務、學生園地、柳營笙歌、新聞總匯、即時新聞

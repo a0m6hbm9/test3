@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-25T06:14:39+00:00</updated>
+  <updated>2026-12-25T07:24:30+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,18 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-25/nsw-wild-christmas-day-weather-power-outages-flood-rescues/107536796</id>
+    <title>Power outages, flood rescues in wild Chistmas Day weather for NSW</title>
+    <updated>2026-12-25T07:24:30+00:00</updated>
+    <content type="html"><![CDATA[<p>Weather warnings for damaging winds, heavy rainfall and hazardous surf are current for the Mid North Coast, the Hunter, Sydney, the Illawarra and South Coast regions.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-25/nsw-wild-christmas-day-weather-power-outages-flood-rescues/107536796"/>
+    <summary>Weather warnings for damaging winds, heavy rainfall and hazardous surf are current for the Mid North Coast, the Hunter, Sydney, the Illawarra and South Coast regions.</summary>
+    <category term="Weather Warnings"/>
+    <category term="Weather"/>
+    <published>2026-12-25T07:24:30+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006</id>
     <title>Electrolux e-commerce sites latest to be hacked by card-skimmers</title>
@@ -28,7 +40,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-25/hottest-town-on-christmas-day/107536642</id>
-    <title>Christmas roast: Gascoyne Junction is hottest Australian town on Christmas Day</title>
+    <title>Gascoyne Junction left with fewer than 10 residents on Christmas Day as it becomes hottest town</title>
     <updated>2026-12-25T05:47:37+00:00</updated>
     <author>
       <name>Yousuf Shameel and Yiying Li</name>
@@ -337,24 +349,6 @@
     <summary>Ian Creak has made many friendships through sailing; those connections continue this year on his Hobart-bound boat Caliban, including two father-and-son duos.</summary>
     <category term="Sailing"/>
     <category term="Sport"/>
-    <published>2026-12-24T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-25/rural-communities-fear-summer-bushfire-power-outages/107501354</id>
-    <title>Rural communities fear 'flying blind' after mobile failures during fires</title>
-    <updated>2026-12-24T18:30:00+00:00</updated>
-    <author>
-      <name>Jean Bell, Laura Mayers, and Jonathon Kendall</name>
-    </author>
-    <content type="html"><![CDATA[<p>As Victoria's bushfire season kicks off, there are concerns power blackouts could again result in mobile phone outages.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-25/rural-communities-fear-summer-bushfire-power-outages/107501354"/>
-    <summary>As Victoria's bushfire season kicks off, there are concerns power blackouts could again result in mobile phone outages.</summary>
-    <category term="Disaster Preparedness"/>
-    <category term="Mobile and Internet Access"/>
-    <category term="Internet"/>
-    <category term="Bushfires"/>
-    <category term="Regional Communities"/>
     <published>2026-12-24T18:30:00+00:00</published>
   </entry>
 </feed>
