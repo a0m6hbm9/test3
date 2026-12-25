@@ -22,7 +22,7 @@ Alex Millington-Cotes describes the "very emotional" moment he sees the explorer
 
 
 ---
-### Christmas Eve storm bring flight chaos and flood warnings to US
+### Storms bring flight chaos and flood warnings to US
 
 *2026-12-24 23:14*
 
@@ -30,7 +30,7 @@ Alongside travel disruption, flood warnings were in place for coastal areas of t
 
 
 ---
-### Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station
+### Spacewalk disrupted by 'finicky' connector on International Space Station
 
 *2026-12-24 20:54*
 
@@ -62,7 +62,7 @@ Australians shared footage of the summer snowfall in the Snowy Mountains, home t
 
 
 ---
-### Musicians' emotional tribute to Glen Hansard at Christmas Eve busk
+### Emotional tributes to Glen Hansard at Dublin Christmas Eve busk
 
 *2026-12-24 21:31*
 
@@ -70,7 +70,7 @@ The Irish singer and actor, who died in a crash in July, organised a charity fun
 
 
 ---
-### Flu cases in hospital ease ahead of Christmas but numbers remain high
+### Flu cases in hospital ease but numbers remain high
 
 *2026-12-24 12:08*
 
@@ -150,7 +150,7 @@ The airspace restrictions follow a string of high-profile incidents at military 
 
 
 ---
-### Canadian banks seek to ease cash shortage concerns after cyber-attack warning
+### Demand for cash jumps in Canada after cyber-attack warning
 
 *2026-12-24 19:16*
 

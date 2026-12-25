@@ -138,7 +138,7 @@ AI伺服器、高速網通需求足強，帶動台灣PCB產業成長，台灣電
 
 吳德榮預估，依最新模式模擬顯示，週六（26日）台北上空的大氣、氣溫零度的高度降至1千公尺，意謂太平山、拉拉山及中部大山（合歡山、雪山…）降雪機率高，大屯、七星山頂雖也降至零度，但水氣已由濕轉乾，有霧淞、結霜發生的機率，飄雪則可遇不可求。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-file-1797993495.webp&q=75"></div><p align="center"><em>聖誕元旦連假掀返鄉跨年潮 高鐵尖峰自由座恐等逾1小時</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-file-1797993495.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>聖誕元旦連假掀返鄉跨年潮 高鐵尖峰自由座恐等逾1小時</em></p>
 
 至於未來一週天氣走向，吳德榮則說明，下週一白天起至週二（29日）冷空氣減弱，氣溫回升，下週三（30日）水氣增多、有零星少量降雨的機率，下週四至週六（31至2日）另一波緩降型冷空氣逐漸南下，週六（2日）可降至大陸冷氣團或更強，模式調整中。
 
@@ -1680,7 +1680,7 @@ AI智慧導覽方面，民眾透過QR Code即可進入「 桃園草莓採果AI�
 
 *2026-12-11 14:55｜簡琬真*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796972130.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-file-1796972130.webp?w=1200&ssl=1&quality=75"></div>
 
 【要聞中心／綜合報導】國軍明年教召名單出爐，近期掀起新一波資格查詢熱潮。國防部今（11）天表示，在維持現行召訓天數、召訓次數及召集年限不變前提下，將每2年施訓1次，調整為為1年1次「固定編組、連訓4年、每次14天」，強化常、後備部隊戰力銜接。
 
@@ -2748,7 +2748,7 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-15-s-182304902.webp&q=75"></div><p align="center"><em>行政院長卓榮泰（中）今（15）日上午赴立法院施政報告並備詢受訪。行政院提供</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-11-file-1796972130.webp&q=75"></div><p align="center"><em>你「中召」了嗎？國軍教召新制「1年1次連訓4年」明年上路</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-11-file-1796972130.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>你「中召」了嗎？國軍教召新制「1年1次連訓4年」明年上路</em></p>
 
 卓榮泰也被問及國安單位公布今年境外滲透增加到139件，北京複製俄羅斯模式，創下最大規模介選，接下來2028年大選怎麼防範。
 
@@ -3512,7 +3512,7 @@ BTS成員柾國、Jimin與J-Hope三人來到老江紅茶牛奶南台總店，點
 
 *2026-04-15 17:14｜更新：2026-08-28 19:25｜李台源*
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/04/2026-04-15-1776243573804-1.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F04%2F2026-04-15-1776243573804-1.webp&q=75"></div>
 
 【李台源／台北報導】客家委員會「客家幣2.0」政策，今年下半年將針對修習客語相關課程的學生、老師，發放20萬份客家幣，使用範圍將打破原本客庄限制，目前已在全台各地招募店家。今（15）天在台北登場的說明會，客委會主委古秀妃強調，客家幣2.0邀請店家成為客語復振基地與堡壘，讓消費者一進門就能聽見客語。目前已針對有興趣參與店家準備教材，店家未來若能百分百講客，更有鼓勵機制，將透過各管道協助宣傳，一起營造講客環境。
 

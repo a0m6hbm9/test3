@@ -408,6 +408,46 @@ Grab星期二（22日） 发电邮通知用户 ，从1月1日起调高平台与�
 
 
 ---
+### 中国海警强调仙宾礁常态化巡查 凸显在争议海域存在
+
+*2026-12-25 07:42｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/abbe1e7bc3ea8202e62e61a5ac12e9052311d6b67d58080f61b22fb07b24482d?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国海警永暑舰在南中国海仙宾礁附近海域开展执法巡查，执法人员乘小艇前往走访停泊在当地的渔船。 （新华社视频截图）</em></p>
+
+中国海警强调在中菲存在争议、具有重要战略意义的南中国海仙宾礁附近开展常态化执法巡查，凸显北京致力于巩固在这一海域的存在。
+
+中国海警星期三（12月23日）在微信公众号转载新华社发布的一段视频，显示海警执法人员走访停泊在南沙群岛仙宾礁（菲律宾称埃斯科达礁）附近的渔船。视频未注明拍摄日期。
+
+据新华社报道，记者近日跟随在仁爱礁（菲律宾称阿云津礁）、仙宾礁海域开展常态化执法巡查的中国海警永暑舰，随执法人员乘小艇走访渔船，了解渔民的海上作业情况和需求，并开展普法宣传。
+
+新华社星期二也刊登多张仙宾礁的航拍及水下照片，称仙宾礁是中国的传统渔场，中国海警在当地海域开展常态化执法巡查，“持续维护珊瑚礁生态系统的多样性、稳定性和持续性”。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2b0db7efc7a105b319ad3044dc249d5219b77cd5e8043b5a40eb5f58efc6013d?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国海警近期强调在中菲存在争议的南中国海仙宾礁附近开展常态化执法巡查。图为11月27日无人机拍摄的仙宾礁及周边海域。（新华社）</em></p>
+
+香港《南华早报》分析，中国海警突出在仙宾礁附近开展常态化巡查，是北京致力于在这一争议海域维持常态化存在的一环。仙宾礁是菲律宾向驻守仁爱礁的军人运送补给的重要中转站，对马尼拉具有战略意义。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b6fd6af2fe4b3a57b0a3c3fb9e93180d9d7d433851155027e3d1ead07902926e?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国海警编队在黄岩岛海域公祭南京大屠杀死难者</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/518fb5bdf11287244ae9e2014133e48f84a8d1c865ffdda298eab65ca5487173?w=1200&ssl=1&quality=75"></div><p align="center"><em>中菲在争议海域再起冲突 中国海警水炮喷射菲方船只</em></p>
+
+中国海警星期四（12月24日）还通报，在南中国海另一处中菲争议岛礁黄岩岛（菲律宾称斯卡伯勒浅滩）附近海域，救援四名马来西亚籍船员。
+
+据通报，中国海警局当天上午接获马来西亚海事执法局通报，一艘载有四名马来西亚籍船员的马国游艇在黄岩岛西北约110海里处发生电力故障，马国请求中国海警协助搜救。
+
+正在黄岩岛附近海域执法巡查的中国海警万山舰随后赶赴现场，为遇险船员提供饮食和医疗检查，并协助维修游艇。四名船员已转移至万山舰，身体状况良好。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/41afcea93cd35ef29e29c2ab41a031c3a217462805a01d4e6139fd2f86e5c945?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国海警执法人员星期四（12月24日）在黄岩岛西北约110海里处，救援一艘发生电力故障的马来西亚籍游艇。（中国海警微博）</em></p>
+
+菲律宾GMA新闻网本月16日引述菲武装部队的消息报道，菲军方在12月8日至14日期间，在西菲律宾海多个岛礁附近监测到26艘中国军舰和海警船，其中四艘海警船在仙宾礁附近活动，另有一艘军舰和六艘海警船在仁爱礁附近活动。
+
+仙宾礁位于仁爱礁以东约65公里，是菲律宾向驻守仁爱礁的军人运送补给的重要中转站。
+
+菲律宾海岸警卫队旗舰“特雷莎·马格巴努阿”号2024年4月起在仙宾礁潟湖内停泊近五个月，期间中菲船只多次发生碰撞。这艘海警船最终因补给受阻、船体受损，以及食品和饮用水短缺等原因，于同年9月撤离。
+
+標籤：中国、菲律宾、南中国海、中菲关系、南中国海主权争端
+
+
+---
 ### 潘功胜与吴清罕见会谈 商讨强化中央汇金稳市作用
 
 *2026-12-25 07:04｜联合早报*
@@ -692,29 +732,59 @@ Grab星期二（22日） 发电邮通知用户 ，从1月1日起调高平台与�
 
 
 ---
-### 腾讯混元裁员40%? 知情者：网传消息是谣言
+### 特朗普：不会否决美晶片出口管制法案
 
-*2026-12-24 19:17｜联合早报*
+*2026-12-25 07:52｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/20afd0a418937e2e2c23a0635755f19768d1d54e25f3587532845b66bdf08e24?w=1200&ssl=1&quality=75"></div><p align="center"><em>腾讯混元裁员40%? 知情者称，网传消息是谣言。图为腾讯公司标志，摄于2025年2月。 （路透社档案照）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7a3b6650f3eb1661584e9194ddea5efb96e4d12f79fa8dc032bb4c43e8ba4c52?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普12月24日在佛罗里达州棕榈滩海湖庄园，与美军官兵进行平安夜视讯通话后向记者发表讲话。 （法新社）</em></p>
 
-中国社交媒体近期出现科技巨企腾讯旗下核心大模型混元团队启动裁员40%的消息，知情人士透露，相关消息是谣言。
+美国总统特朗普周四说，他不会否决国会刚刚通过的 晶片出口管制法案 ，尽管他对部分条款有所保留，且北京方面已发出强烈反制警告。
 
-综合澎湃新闻和观察者网报道，知情人士星期三（12月23日）受询时称，网传裁员40%的消息为“谣言”。
+特朗普星期四（12月24日）在华盛顿回应媒体询问时说，法案刚送抵白宫，他会在圣诞节前审阅并签署。他此前接受美国全国广播公司（NBC）访问时坦言，法案“可能引发很多麻烦”，但不会动用否决权。
 
-上述知情者说，混元此前确实进行了一轮组织架构调整，涉及部分员工岗位变化；同时团队也持续存在正常人员流动，有流入也有流出。两者叠加涉及的岗位仍为少数，远未达到网传的40%。混元团队近期仍在持续招人，此前外界关注的多模态团队也仍在正常发布招聘JD（job description，职位描述）。
+这项全面立法本周在众议院与参议院均获广泛跨党派支持，旨在进一步收紧对人工智能（AI）发展至关重要的半导体晶片出口管制。外界指出，即便特朗普此前释放过否决信号，在两党高度一致的情况下，否决恐难推翻国会通过的定局。
 
-2025年12月，美国人工智能研究公司OpenAI前研究员姚顺雨出任腾讯首席AI科学家，统筹大模型研发。今年3月，成立近10年的AI Lab被撤销，部分人员并入混元；7月，大语言模型部与多模态模型部合并为基础模型部，由姚顺雨统一管理，模型研发、算力与数据等资源进一步集中。
+特朗普周四强调，新法在执行层面为白宫保留了裁量空间。他称，法案写明“很多细节由总统决定”，美方希望守住高端晶片优势。
 
-在组织整合的同时，混元也加快产品迭代。今年7月，Hy3正式版上线；Hy4及轻量版Hy4 Flash11月相继发布。
+中国外交部对此表达强烈不满。发言人郭嘉昆周四指出，相关立法严重损害双边关系，敦促美方停止将经贸与科技问题政治化、武器化，切勿推动法案实施，否则中方将采取坚决反制措施。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9fe5e4682091d7622ad2f8a0018524efb97b029d751827c704d48036c4f7944f?w=1200&ssl=1&quality=75"></div><p align="center"><em>腾讯否认裁员50% 称为适应AI时代重新调度资源</em></p>
+標籤：特朗普、晶片、中美贸易
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f625ab0ba31405b502d662bf86dcc2aca9b47a659adcb23228133f422ffb8d92?w=1200&ssl=1&quality=75"></div><p align="center"><em>腾讯混元发布新一代大语言模型Hy4</em></p>
 
-在腾讯11月成立28周年之际传出将裁员50%的消息。腾讯公关人员辟谣称，有关说法纯属“误会和谣言”，并强调公司只是为了适应人工智能（AI）时代而重新调度资源。
+---
+### 教宗平安夜吁团结 喻今时如冷战巅峰
 
-標籤：腾讯、裁员
+*2026-12-25 07:29｜联合早报*
+
+教宗良十四世星期四（12月24日）晚在圣彼得大教堂主持平安夜弥撒，带领全球约14亿天主教徒迎圣诞。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cb42493de901cd2c774651eea725a64446aa6af6593dd8546b35fa647719d640?w=1200&ssl=1&quality=75"></div>
+
+教宗良十四世（中）星期四在梵蒂冈圣彼得大教堂主持平安夜弥撒，带领全球天主教徒迎圣诞。 （路透社）
+
+星期四（12月24日）晚在圣彼得大教堂主持平安夜弥撒，带领全球约14亿天主教徒迎圣诞。
+
+他以“千头万绪”形容当前局势，把地缘政治紧张比作1960年代冷战巅峰，呼吁世人以分享、仁爱、谦卑与自我奉献回应时代。
+
+这位上任19个月的美国籍教宗，曾批评全球领导层走向，并恳请结束乌克兰、伊朗和加沙冲突。
+
+不过他此次讲道未点名战事，而是援引已故教宗保禄六世1964年圣诞文告，称当时同样处于“不亚于今时”的复杂时刻。
+
+他也感叹，人类常无力抚平自身过错，不公与欺骗造成的创伤，强调耶稣降生彰显上帝临在，助人即是侍奉上帝。
+
+教宗良十四世谈停战：谈判各方须勇于妥协以争取和平
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6930271c42e215cae2ec2dddcda53b06faa7c42e9cd982dea34b701b75b4781c?w=1200&ssl=1&quality=75"></div>
+
+教宗良十四世手术后首次公开露面 将逐步恢复公务
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f9aa12e2ae3619b0a7e90f5948f1b095ed6e9ef5a97af1cc076363462808dac5?w=1200&ssl=1&quality=75"></div>
+
+弥撒前，教宗简短现身，向寒夜中在圣彼得广场看大屏幕的数千人致意，并用英语说“愿上帝保佑你们所有人”。
+
+教宗星期五将主持圣诞日弥撒，并发表《致全城与全球》（Urbi et Orbi）文告与降福。
+
+標籤：教宗、平安夜
 
 
 ---
@@ -772,7 +842,7 @@ Grab星期二（22日） 发电邮通知用户 ，从1月1日起调高平台与�
 
 *2026-12-24 23:19｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e0c78cfe76af393fe6377eceefc3d4cdeae7defc8fedbd6661462662009229c2?w=1200&ssl=1&quality=75"></div><p align="center"><em>荷兰法院指出，由于Meta智能眼镜设计隐蔽，人们更容易在不知情的情况下被拍摄。图为Meta首席执行官扎克伯格9月23日在美国加州总部佩戴自家的智能眼镜。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe0c78cfe76af393fe6377eceefc3d4cdeae7defc8fedbd6661462662009229c2%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>荷兰法院指出，由于Meta智能眼镜设计隐蔽，人们更容易在不知情的情况下被拍摄。图为Meta首席执行官扎克伯格9月23日在美国加州总部佩戴自家的智能眼镜。 （路透社档案照片）</em></p>
 
 荷兰法院裁定美国科技巨头Meta生产的智能眼镜对隐私构成不可接受的威胁，必须立即停止在荷兰销售这款产品。
 
@@ -784,9 +854,9 @@ Grab星期二（22日） 发电邮通知用户 ，从1月1日起调高平台与�
 
 Meta在一份声明中说，坚决不同意荷兰法院的这项决定，并称这是对Meta产品运作方式和隐私保护机制的错误评估。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/65396c8c5e1c16a09049a45b21ca1f8bd7c974fb5ef2d484696e9ff79aa55422?w=1200&ssl=1&quality=75"></div><p align="center"><em>智能眼镜存隐私忧虑 新加坡将随科技发展检讨监管框架</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F65396c8c5e1c16a09049a45b21ca1f8bd7c974fb5ef2d484696e9ff79aa55422&q=75"></div><p align="center"><em>智能眼镜存隐私忧虑 新加坡将随科技发展检讨监管框架</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6edfe9e3474d0504a262ca694890f9d3986e804c8a08ebc74b7e74624502c5f7?w=1200&ssl=1&quality=75"></div><p align="center"><em>智能眼镜成“隐蔽监控风险” 澳洲新州明年起禁用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6edfe9e3474d0504a262ca694890f9d3986e804c8a08ebc74b7e74624502c5f7&q=75"></div><p align="center"><em>智能眼镜成“隐蔽监控风险” 澳洲新州明年起禁用</em></p>
 
 智能眼镜正在全球范围面临抵制。法国已就针对女性的隐蔽拍摄行为展开调查；美国得克萨斯州和加利福尼亚州也对智能眼镜进行审查；巴基斯坦旁遮普省则实施临时禁令。
 
@@ -826,7 +896,7 @@ Meta智能眼镜在荷兰受到的民事诉讼，由荷兰消费者协会（Cons
 
 *2026-12-24 22:10｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a698588ab91df0c9d03a33923c64d72c172ed714a62daabb7ed880b640d22e8e?w=1200&ssl=1&quality=75"></div><p align="center"><em>法国连锁超市近期遭到网络攻击，欧盟12月对多名伊朗相关个人和实体实施制裁。图为巴黎超市冷藏设施10月12日遭网袭后，次日街边摆放的货品。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa698588ab91df0c9d03a33923c64d72c172ed714a62daabb7ed880b640d22e8e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>法国连锁超市近期遭到网络攻击，欧盟12月对多名伊朗相关个人和实体实施制裁。图为巴黎超市冷藏设施10月12日遭网袭后，次日街边摆放的货品。 （路透社档案照片）</em></p>
 
 法国总统马克龙与伊朗总统佩泽希齐扬通电话，谴责伊朗针对法国的敌对行为。
 
@@ -840,9 +910,9 @@ Je me suis entretenu avec le Président iranien Massoud Pezeshkian. Je lui ai fa
 
 “这一解决方案必须重点确保霍尔木兹海峡航行自由得到全面恢复；国际原子能机构（IAEA）的核查工作得以重启，以确保伊朗永远不会拥有核武器；以及建立一个旨在保障各方和平与安全的地区安全框架。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5377e2de71ba6377857341c4e250dee17e1f75113ecdb165594635757743fd2d?w=1200&ssl=1&quality=75"></div><p align="center"><em>法外长与以新外长会晤 促以停止扩建定居点并从黎撤军</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5377e2de71ba6377857341c4e250dee17e1f75113ecdb165594635757743fd2d&q=75"></div><p align="center"><em>法外长与以新外长会晤 促以停止扩建定居点并从黎撤军</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1c9673f6f9bbef3c092c055d7da163ad0d4ea1aece3727f07a0548bb324525da?w=1200&ssl=1&quality=75"></div><p align="center"><em>指网袭欧洲冷藏设施 欧盟制裁伊朗革命卫队部队</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1c9673f6f9bbef3c092c055d7da163ad0d4ea1aece3727f07a0548bb324525da&q=75"></div><p align="center"><em>指网袭欧洲冷藏设施 欧盟制裁伊朗革命卫队部队</em></p>
 
 標籤：法国、马克龙、伊朗、美伊冲突、网络攻击
 
@@ -862,9 +932,9 @@ Je me suis entretenu avec le Président iranien Massoud Pezeshkian. Je lui ai fa
 
 他补充说：“我们已为各旅配备多种型号的FPV无人机。我们认为，在现代战争中，FPV无人机能发挥重要作用，实施精确打击、确保目标彻底摧毁，并降低作战成本。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0df0aae4dd2b5fa9b81cc253b3e07e680c51047b0857e2a3d6b25857b59c6baf?w=1200&ssl=1&quality=75"></div><p align="center"><em>分析：军事优势难化为政治成果 2027或成“未竟战争之年”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0df0aae4dd2b5fa9b81cc253b3e07e680c51047b0857e2a3d6b25857b59c6baf&q=75"></div><p align="center"><em>分析：军事优势难化为政治成果 2027或成“未竟战争之年”</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5a403e6fd7b8adbda574bec9d43d8039f84c0ac133f1370208df039c01e9d532?w=1200&ssl=1&quality=75"></div><p align="center"><em>伊朗首开先例 向女性发电单车驾照</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5a403e6fd7b8adbda574bec9d43d8039f84c0ac133f1370208df039c01e9d532&q=75"></div><p align="center"><em>伊朗首开先例 向女性发电单车驾照</em></p>
 
 报道称，这些FPV无人机具备隐身性能，能够规避探测，最高时速可达300公里。
 
@@ -882,7 +952,7 @@ Je me suis entretenu avec le Président iranien Massoud Pezeshkian. Je lui ai fa
 
 *2026-12-24 20:20｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/74f0b2317260a31d94725da8f36c718596d8eef98d10c5624aa4ed4ed12b2e1c?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F74f0b2317260a31d94725da8f36c718596d8eef98d10c5624aa4ed4ed12b2e1c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 包括法国国家网络安全机构在内的有关部门正在努力查明这起网络攻击的来源和范围。法国内政部说，巴黎检察官办公室也在展开调查。 （路透社档案照片）
 
@@ -904,7 +974,7 @@ Je me suis entretenu avec le Président iranien Massoud Pezeshkian. Je lui ai fa
 
 *2026-12-24 19:08｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/49412bb11a767885e9f6d19424d6ea2b63e31428cd7d7905bb41350d191cb3bc?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯和乌克兰的圣诞停火周三（12月23日）深夜生效至周五，期间是否平静仍有待观望。图为周三晚乌克兰首都基辅的独立广场一带一切平静。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F49412bb11a767885e9f6d19424d6ea2b63e31428cd7d7905bb41350d191cb3bc%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>俄罗斯和乌克兰的圣诞停火周三（12月23日）深夜生效至周五，期间是否平静仍有待观望。图为周三晚乌克兰首都基辅的独立广场一带一切平静。 （路透社）</em></p>
 
 （基辅／莫斯科综合电）俄罗斯和乌克兰的圣诞停火周三（12月23日）深夜开始生效，并将持续至周五。但俄国防部周四指责乌方违反协议，持续对俄军阵地进行炮击和无人机空袭，并称已记录到346起违反停火的行为。
 
@@ -918,7 +988,7 @@ Je me suis entretenu avec le Président iranien Massoud Pezeshkian. Je lui ai fa
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F05cee55ba41a899e8d4f05d79b26527a698569a95723dbc0a494726705cc7d49&q=75"></div><p align="center"><em>开源情报显示朝鲜几乎停止向俄罗斯供应武器炮弹</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/82a75308de0e9688e79751e4dd4d3e085157583adb3e8a5dc9097fa6a7c6046d?w=1200&ssl=1&quality=75"></div><p align="center"><em>泰男为俄作战阵亡 儿称父亲“可能别无选择”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F82a75308de0e9688e79751e4dd4d3e085157583adb3e8a5dc9097fa6a7c6046d&q=75"></div><p align="center"><em>泰男为俄作战阵亡 儿称父亲“可能别无选择”</em></p>
 
 他又说：“如果停火结束后，不再重燃战火，那就更好了。”
 
@@ -939,70 +1009,6 @@ ICRC谴责俄军的袭击，要求各方遵守国际人道法。它在乌克兰�
 此事曾引发外界广泛批评，认为削弱了乌克兰反击俄袭击的能力。马斯克当时曾试图撇清公司责任，称乌克兰系统遭限速是美军和特朗普政府的决定。
 
 標籤：俄乌战争、乌克兰、俄罗斯、美国
-
-
----
-### 应对巴基斯坦领空限制 印航增加孟买国际航线
-
-*2026-12-24 19:05｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=1200&ssl=1&quality=75"></div>
-
-印度航空公司计划从明年4月起，把从印度金融中心孟买出发的国际航班数量增加一倍以上，以便削减成本，应对邻国巴基斯坦关闭领空带来的冲击。
-
-路透社报道，印度航空（Air India）母公司塔塔集团（Tata Sons）董事长钱德拉赛卡兰（N. Chandrasekaran）星期四（12月24日）宣布上述举措。
-
-钱德拉赛卡兰在与马哈拉施特拉邦首席部长共同举行的记者会上说，印航将把长途航班从七班增加到16班，短途航班从14班增加到27班。
-
-印航由塔塔集团和新加坡航空公司共同拥有，目前面临创纪录的亏损。印航2025年的一场空难造成260人死亡后，公司还因安全疏漏而受到监管机构更严格的审查。
-
-此外，在伊朗战争和巴基斯坦领空禁令的影响下，印航全球航线也遭遇挑战。
-
-巴基斯坦与印度2025年围绕印控克什米尔地区针对平民的致命袭击事件 发生空战 ，巴国随后对印度飞机关闭领空，直到2027年1月2日。
-
-这一举措迫使印度航司绕道，选择更长航线。
-
-孟买位于印度西海岸，从当地飞往欧洲和北美，比从首都圈德里出发更容易绕开巴国领空，从而节省时间和燃油成本。
-
-钱德拉赛卡兰说，由于空难、领空限制以及油价上涨，印航的转型过程比最初预期中更加艰难。
-
-另一方面，印度政府目前也在考虑，在新航司机场时刻分配、飞行员招聘、国际业务运营和区域航线服务义务等方面，放宽相关规定。
-
-这些举措有望降低印度快速增长的航空市场准入门槛。
-
-標籤：印度、航空公司、航空业、印巴冲突
-
-
----
-### 俄称严格遵守节日停火 指乌军违反协议340多次
-
-*2026-12-24 19:01｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F270e1f40f431a3786c0707caff1aa6d837b2aa768a79244da39223ba628cab19%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
-
-俄乌在西方圣诞节实施48小时临时停火，俄军在停火开始前猛烈空袭乌克兰。当地时间12月23日晚间，基辅红十字国际委员会大楼在遭俄空袭后燃起熊熊烈火。 （法新社）
-
-俄罗斯说，自圣诞节临时停火生效以来，已记录到乌克兰346次违反节日临时停火协议的行为。
-
-综合法新社和路透社报道，俄罗斯国防部星期四（12月24日）说，尽管俄乌圣诞节临时停火已于当地时间星期三（23日）晚间生效，乌克兰武装部队仍持续对俄军阵地实施炮击和无人机空袭；俄方已记录到346起违反停火协议的行为。
-
-俄罗斯国防部还说，俄军正在严格遵守由美国斡旋达成的临时停火协议。
-
-俄乌首轮节日停火于新加坡时间星期四早上5时生效，计划维持48小时。
-
-双方还计划在新年及东正教圣诞节期间（截至明年1月7日），各实施一次48小时停火。
-
-开源情报显示朝鲜几乎停止向俄罗斯供应武器炮弹
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F05cee55ba41a899e8d4f05d79b26527a698569a95723dbc0a494726705cc7d49&q=75"></div>
-
-36名泰国人疑被招募赴俄参战 泰外长促俄方查明下落
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F48b1e2624e8722effb0ee5ec8b40d234c52480e10e8494ddf06d5c782c340fc0&q=75"></div>
-
-乌克兰总统泽连斯基在首轮临时停火生效后说，停火意义重大，能够挽救生命；乌克兰希望能延长停火整整两周，直到明年1月8日。
-
-標籤：俄乌战争、停火、圣诞节
 
 
 ---
@@ -2540,11 +2546,37 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 
 ---
+### 腾讯混元裁员40%? 知情者：网传消息是谣言
+
+*2026-12-24 19:17｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/20afd0a418937e2e2c23a0635755f19768d1d54e25f3587532845b66bdf08e24?w=1200&ssl=1&quality=75"></div><p align="center"><em>腾讯混元裁员40%? 知情者称，网传消息是谣言。图为腾讯公司标志，摄于2025年2月。 （路透社档案照）</em></p>
+
+中国社交媒体近期出现科技巨企腾讯旗下核心大模型混元团队启动裁员40%的消息，知情人士透露，相关消息是谣言。
+
+综合澎湃新闻和观察者网报道，知情人士星期三（12月23日）受询时称，网传裁员40%的消息为“谣言”。
+
+上述知情者说，混元此前确实进行了一轮组织架构调整，涉及部分员工岗位变化；同时团队也持续存在正常人员流动，有流入也有流出。两者叠加涉及的岗位仍为少数，远未达到网传的40%。混元团队近期仍在持续招人，此前外界关注的多模态团队也仍在正常发布招聘JD（job description，职位描述）。
+
+2025年12月，美国人工智能研究公司OpenAI前研究员姚顺雨出任腾讯首席AI科学家，统筹大模型研发。今年3月，成立近10年的AI Lab被撤销，部分人员并入混元；7月，大语言模型部与多模态模型部合并为基础模型部，由姚顺雨统一管理，模型研发、算力与数据等资源进一步集中。
+
+在组织整合的同时，混元也加快产品迭代。今年7月，Hy3正式版上线；Hy4及轻量版Hy4 Flash11月相继发布。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9fe5e4682091d7622ad2f8a0018524efb97b029d751827c704d48036c4f7944f?w=1200&ssl=1&quality=75"></div><p align="center"><em>腾讯否认裁员50% 称为适应AI时代重新调度资源</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f625ab0ba31405b502d662bf86dcc2aca9b47a659adcb23228133f422ffb8d92?w=1200&ssl=1&quality=75"></div><p align="center"><em>腾讯混元发布新一代大语言模型Hy4</em></p>
+
+在腾讯11月成立28周年之际传出将裁员50%的消息。腾讯公关人员辟谣称，有关说法纯属“误会和谣言”，并强调公司只是为了适应人工智能（AI）时代而重新调度资源。
+
+標籤：腾讯、裁员
+
+
+---
 ### 青海省人大常委会原副主任鸟成云卸任近四年后被查
 
 *2026-12-24 18:22｜联合早报*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc2ef5f2a76dab9b632a8e53d8032b410719557c973b80751c43125e951b16319%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c2ef5f2a76dab9b632a8e53d8032b410719557c973b80751c43125e951b16319?w=1200&ssl=1&quality=75"></div>
 
 中国官方通报，青海省人大常委会原副主任鸟成云卸任近四年后被查。 （互联网）
 
@@ -2560,7 +2592,7 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 下午察：中共打虎再破纪录 “还有很多人等着处理”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F37ae3d56af6c886aa3a5dce8cf34ed54197f4669ca79380b3b56ea1c4fbae792&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/37ae3d56af6c886aa3a5dce8cf34ed54197f4669ca79380b3b56ea1c4fbae792?w=1200&ssl=1&quality=75"></div>
 
 中管干部指的是由中共中央组织部管理的干部，大多数为副部级以上官员。
 
@@ -2572,7 +2604,7 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 *2026-12-24 18:13｜察客*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F90728f04560c40fab57971790920299ed4ec75b2415e4fcccf972f618a8a4602%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/90728f04560c40fab57971790920299ed4ec75b2415e4fcccf972f618a8a4602?w=1200&ssl=1&quality=75"></div>
 
 今年6月25日，一名员工在上海一家追觅门店向顾客演示扫地机器人的用法。 （路透社）
 
@@ -2828,7 +2860,7 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 *2026-12-24 15:16｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4d2b2064db86cdcaef65fba31edd207f25e3105df53adbdb56526660224f244c?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海市纪委监委星期三（12月23日）通报，上海地产集团有限公司党委书记、董事长黄永平涉嫌严重违纪违法，正接受上海市纪委监委纪律审查和监察调查。 （互联网）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4d2b2064db86cdcaef65fba31edd207f25e3105df53adbdb56526660224f244c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>上海市纪委监委星期三（12月23日）通报，上海地产集团有限公司党委书记、董事长黄永平涉嫌严重违纪违法，正接受上海市纪委监委纪律审查和监察调查。 （互联网）</em></p>
 
 上海地产集团有限公司党委书记、董事长黄永平在任上被查。此前，他在2021年2月任上海市政府副秘书长，之后在2023年2月转任上海地产集团党委书记、董事长，至此次被查已任职约三年10个月。
 
@@ -2840,9 +2872,9 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 公开信息显示，今年61岁的黄永平是江苏宿迁人，拥有法学学士学位。他历任上海市住房保障和房屋管理局副局长、党组成员，上海市闸北区委常委、副区长，上海市体育局党委书记、副局长，后任党委书记、局长；2017年9月任上海市住房和城乡建设管理委员会主任，2021年2月任上海市政府副秘书长，2023年2月出任上海地产集团党委书记、董事长。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/94bdece39ab55890797bf5e812fdd596e28dba2dfc3234e52ccfa1698acaac78?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海市委要求释放从严治党“越往后越严”信号</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F94bdece39ab55890797bf5e812fdd596e28dba2dfc3234e52ccfa1698acaac78&q=75"></div><p align="center"><em>上海市委要求释放从严治党“越往后越严”信号</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0bad72cf4bf767277f140a312762949c4926f2740f8e2f18e9b5d625dc5e590a?w=1200&ssl=1&quality=75"></div><p align="center"><em>张国清调研上海提加快发展集成电路生物医药人工智能三大产业</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0bad72cf4bf767277f140a312762949c4926f2740f8e2f18e9b5d625dc5e590a&q=75"></div><p align="center"><em>张国清调研上海提加快发展集成电路生物医药人工智能三大产业</em></p>
 
 据《中国房地产报》报道，黄永平接掌上海地产集团时，集团仍保持盈利。但最新披露的三季报显示，集团归属母公司所有者的净利润为-4.73亿元，由正转负，负债总额约2837亿元。
 
@@ -2874,7 +2906,7 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 *2026-12-24 14:45｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/fdf4ad17e12fdc888e340abe615463099025970d054a88f6ffcca42ca42bd330?w=1200&ssl=1&quality=75"></div><p align="center"><em>中共中央机关报《人民日报》客户端刊文批评部分西方媒体和中国自媒体片面夸大中国经济面临的困难，形容“经济寒冬论”是人为制造的“流感病毒”。图为12月20日拍摄的江苏省淮安市淮阴燃煤发电厂。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ffdf4ad17e12fdc888e340abe615463099025970d054a88f6ffcca42ca42bd330%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中共中央机关报《人民日报》客户端刊文批评部分西方媒体和中国自媒体片面夸大中国经济面临的困难，形容“经济寒冬论”是人为制造的“流感病毒”。图为12月20日拍摄的江苏省淮安市淮阴燃煤发电厂。 （法新社）</em></p>
 
 中共中央机关报《人民日报》刊文，批评部分西方媒体和中国自媒体片面夸大中国经济面临的困难，形容所谓的“经济寒冬论”是人为制造的“流感病毒”，意在削弱发展信心和民众对中共和政府的信任。
 
@@ -2886,9 +2918,9 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 文章写道：“所谓‘经济寒冬论’就是经济舆论场上被某些人故意制造出来的流感病毒，本质上是消解发展信心和预期，我们必须旗帜鲜明予以批驳，警惕其传染性和迷惑性。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2b67489ca51128bd7a24c1c8a30c92d6b824f793ce6a5865ea4832b3738d54d4?w=1200&ssl=1&quality=75"></div><p align="center"><em>下午察：习近平在年度经济会议上“加重语气”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2b67489ca51128bd7a24c1c8a30c92d6b824f793ce6a5865ea4832b3738d54d4&q=75"></div><p align="center"><em>下午察：习近平在年度经济会议上“加重语气”</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/527a890824347776138a3c34e1625ee628b62953ab44fe43d28b17f6aa7aa432?w=1200&ssl=1&quality=75"></div><p align="center"><em>陈婧：中国经济的老问题和新挑战</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F527a890824347776138a3c34e1625ee628b62953ab44fe43d28b17f6aa7aa432&q=75"></div><p align="center"><em>陈婧：中国经济的老问题和新挑战</em></p>
 
 文章从经济基本面、经济结构和发展韧性三个方面，反驳所谓的“经济寒冬论”。
 
@@ -2912,21 +2944,67 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 
 ---
-### 上海将迎寒潮 市区气温下半年首次跌破零度
+### 应对巴基斯坦领空限制 印航增加孟买国际航线
 
-*2026-12-24 14:19｜联合早报*
+*2026-12-24 19:05｜联合早报*
 
-冷空气即将抵达中国上海，当地星期四至星期六（12月24日至26日）最低气温降幅可达8至10摄氏度，预计本周末早晨市区气温下半年首度跌破零度。
+<div align="center"><img src="https://i0.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=1200&ssl=1&quality=75"></div>
 
-据“上海天气发布”微信公众号消息，受强冷空气影响，星期五（25日）至星期六上海有一次明显大风、降温天气过程，全市大部分地区可达寒潮级别。
+印度航空公司计划从明年4月起，把从印度金融中心孟买出发的国际航班数量增加一倍以上，以便削减成本，应对邻国巴基斯坦关闭领空带来的冲击。
 
-星期四，上海大部分地区起步气温介于6至8摄氏度，预计当天最高气温为10摄氏度。
+路透社报道，印度航空（Air India）母公司塔塔集团（Tata Sons）董事长钱德拉赛卡兰（N. Chandrasekaran）星期四（12月24日）宣布上述举措。
 
-截至星期四上午8时，冷空气前锋已影响华东北部地区，预计当天后半夜开始影响上海。
+钱德拉赛卡兰在与马哈拉施特拉邦首席部长共同举行的记者会上说，印航将把长途航班从七班增加到16班，短途航班从14班增加到27班。
 
-上海星期五全天气温介于4至9摄氏度，星期六和星期天（27日）早晨市区气温将降至零下2至零下1摄氏度，并出现薄冰；郊区气温则介于零下7至零下4摄氏度，将出现冰冻或严重冰冻。
+印航由塔塔集团和新加坡航空公司共同拥有，目前面临创纪录的亏损。印航2025年的一场空难造成260人死亡后，公司还因安全疏漏而受到监管机构更严格的审查。
 
-標籤：上海、气温
+此外，在伊朗战争和巴基斯坦领空禁令的影响下，印航全球航线也遭遇挑战。
+
+巴基斯坦与印度2025年围绕印控克什米尔地区针对平民的致命袭击事件 发生空战 ，巴国随后对印度飞机关闭领空，直到2027年1月2日。
+
+这一举措迫使印度航司绕道，选择更长航线。
+
+孟买位于印度西海岸，从当地飞往欧洲和北美，比从首都圈德里出发更容易绕开巴国领空，从而节省时间和燃油成本。
+
+钱德拉赛卡兰说，由于空难、领空限制以及油价上涨，印航的转型过程比最初预期中更加艰难。
+
+另一方面，印度政府目前也在考虑，在新航司机场时刻分配、飞行员招聘、国际业务运营和区域航线服务义务等方面，放宽相关规定。
+
+这些举措有望降低印度快速增长的航空市场准入门槛。
+
+標籤：印度、航空公司、航空业、印巴冲突
+
+
+---
+### 俄称严格遵守节日停火 指乌军违反协议340多次
+
+*2026-12-24 19:01｜联合早报*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F270e1f40f431a3786c0707caff1aa6d837b2aa768a79244da39223ba628cab19%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
+
+俄乌在西方圣诞节实施48小时临时停火，俄军在停火开始前猛烈空袭乌克兰。当地时间12月23日晚间，基辅红十字国际委员会大楼在遭俄空袭后燃起熊熊烈火。 （法新社）
+
+俄罗斯说，自圣诞节临时停火生效以来，已记录到乌克兰346次违反节日临时停火协议的行为。
+
+综合法新社和路透社报道，俄罗斯国防部星期四（12月24日）说，尽管俄乌圣诞节临时停火已于当地时间星期三（23日）晚间生效，乌克兰武装部队仍持续对俄军阵地实施炮击和无人机空袭；俄方已记录到346起违反停火协议的行为。
+
+俄罗斯国防部还说，俄军正在严格遵守由美国斡旋达成的临时停火协议。
+
+俄乌首轮节日停火于新加坡时间星期四早上5时生效，计划维持48小时。
+
+双方还计划在新年及东正教圣诞节期间（截至明年1月7日），各实施一次48小时停火。
+
+开源情报显示朝鲜几乎停止向俄罗斯供应武器炮弹
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F05cee55ba41a899e8d4f05d79b26527a698569a95723dbc0a494726705cc7d49&q=75"></div>
+
+36名泰国人疑被招募赴俄参战 泰外长促俄方查明下落
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F48b1e2624e8722effb0ee5ec8b40d234c52480e10e8494ddf06d5c782c340fc0&q=75"></div>
+
+乌克兰总统泽连斯基在首轮临时停火生效后说，停火意义重大，能够挽救生命；乌克兰希望能延长停火整整两周，直到明年1月8日。
+
+標籤：俄乌战争、停火、圣诞节
 
 
 ---
@@ -2988,7 +3066,7 @@ Piadini Italian Streats老板娘洪慧蒽（40岁）告诉《联合早报》，�
 
 *2026-12-24 16:33｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3bd388115ff2b129f0fdd6e2d45750de199f9ef4c7048dec6c93fbe54396938a?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯12月23日对乌克兰首都基辅的能源设施实施空袭，导致当地部分区域断电。当晚，基辅独立广场区域灯光黯淡。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3bd388115ff2b129f0fdd6e2d45750de199f9ef4c7048dec6c93fbe54396938a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>俄罗斯12月23日对乌克兰首都基辅的能源设施实施空袭，导致当地部分区域断电。当晚，基辅独立广场区域灯光黯淡。 （法新社）</em></p>
 
 俄罗斯与乌克兰在圣诞节临时停火48小时，乌克兰希望能延长停火时间，直到明年1月8日。
 
@@ -3004,7 +3082,7 @@ We are grateful for this step. A ceasefire matters to many people and saves live
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F36ea7e3d0f1fcdfa5eafb9d4d800c5503ea483207ed5e426d882d726b33ca787&q=75"></div><p align="center"><em>俄乌开启首轮48小时停火</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/44617e71a692621ab8cfac67c5e0bbfd11ad6385ad46bc154921ba6c2afec155?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄节日停火前猛攻乌军工和能源设施</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F44617e71a692621ab8cfac67c5e0bbfd11ad6385ad46bc154921ba6c2afec155&q=75"></div><p align="center"><em>俄节日停火前猛攻乌军工和能源设施</em></p>
 
 特朗普在社媒文章中将此次节日停火归功于自己，并称这是近五年战争期间，俄乌首次为圣诞节实施临时停火。
 
@@ -3016,7 +3094,7 @@ We are grateful for this step. A ceasefire matters to many people and saves live
 
 *2026-12-24 16:02｜蔡添成*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c13f2ea242e570c9bc515a82f743f0d1a29f44f7e2cb7b268310ef392d86f52d?w=1200&ssl=1&quality=75"></div><p align="center"><em>美国政府多年来一直担心稀土供应过度依赖中国，但目前可替代中国的供应来源仍十分有限。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc13f2ea242e570c9bc515a82f743f0d1a29f44f7e2cb7b268310ef392d86f52d%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>美国政府多年来一直担心稀土供应过度依赖中国，但目前可替代中国的供应来源仍十分有限。 （路透社档案照片）</em></p>
 
 （华盛顿综合电） 美国 国会通过收紧 对华先进晶片出口管制的法案 后，美国制造商担心中国可能切断稀土供应，正加紧寻找替代来源，确保生产半导体、智能手机、导弹和电动汽车所需的关键矿产供应不受影响。
 
@@ -3028,9 +3106,9 @@ We are grateful for this step. A ceasefire matters to many people and saves live
 
 她透露，一些航空航天公司已面临稀土元素钇（yttrium）短缺的问题，开始限量分配这种材料。钇用于制造发动机隔热涂层，防止部件在高温下熔化。中国出口量若无法恢复到以往水平，这些公司可能被迫暂停生产部分产品。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f2dce04384f0de412d9a823a00c5628fa810e1ad3d74955b36ad96bb74b851b9?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国证实中美贸易休战延至明年7月 晶片管制争端未解</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff2dce04384f0de412d9a823a00c5628fa810e1ad3d74955b36ad96bb74b851b9&q=75"></div><p align="center"><em>中国证实中美贸易休战延至明年7月 晶片管制争端未解</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3e3a56440371d9154a35fab3d8e644e1d44017a71e1db81c5e60e102d6a11c14?w=1200&ssl=1&quality=75"></div><p align="center"><em>中国11月对美稀土磁体出口量升至2025年初以来新高</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3e3a56440371d9154a35fab3d8e644e1d44017a71e1db81c5e60e102d6a11c14&q=75"></div><p align="center"><em>中国11月对美稀土磁体出口量升至2025年初以来新高</em></p>
 
 “业者目前正在动用备用库存。中国若有意让事态升级，局面可能会变得相当棘手。”
 
@@ -3066,9 +3144,9 @@ We are grateful for this step. A ceasefire matters to many people and saves live
 
 不过，由于韩鹤子似乎已偿还自己挪用的所有教会资金，统一教会也不希望她受惩罚，且她年事已高、无犯罪记录，法院也将这些因素纳入量刑考量。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2f4bc6519a96ebea5d461fcb9567bab20c16c6c4b37243673c710972a4ae7ac1?w=1200&ssl=1&quality=75"></div><p align="center"><em>韩国前第一夫人金建希贪腐案终审获刑四年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2f4bc6519a96ebea5d461fcb9567bab20c16c6c4b37243673c710972a4ae7ac1&q=75"></div><p align="center"><em>韩国前第一夫人金建希贪腐案终审获刑四年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/3261a8ee1e69fef8879d3573565fc470ab10265b776b341908b62e16f30e4750?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉向尹锡悦阵营献金 韩统一教会总裁一审获刑两年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F3261a8ee1e69fef8879d3573565fc470ab10265b776b341908b62e16f30e4750&q=75"></div><p align="center"><em>涉向尹锡悦阵营献金 韩统一教会总裁一审获刑两年</em></p>
 
 韩鹤子涉嫌于2022年向金建希转交奢侈礼品（含名牌手袋及钻石项链），意图讨好金建希丈夫尹锡悦，后者同年当选总统。
 
@@ -3082,7 +3160,7 @@ We are grateful for this step. A ceasefire matters to many people and saves live
 
 *2026-12-24 15:59｜符祝慧*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2d8ac82fafecf953900847eeec9c39c106a0e62fe2f5a63b69f816d2c9018cd2?w=1200&ssl=1&quality=75"></div><p align="center"><em>为庆祝新日建交60周年，新加坡商会11月30日在东京希尔顿酒店主办题为“共织未来”的“SJ60慈善晚宴”。新加坡前副总理王瑞杰（左三）、日本前外长河野太郎（左四）以及我国驻日本大使王永泉（右二）受邀出席。左二为新加坡商会会长丁国栋。 （新加坡商会提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2d8ac82fafecf953900847eeec9c39c106a0e62fe2f5a63b69f816d2c9018cd2%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>为庆祝新日建交60周年，新加坡商会11月30日在东京希尔顿酒店主办题为“共织未来”的“SJ60慈善晚宴”。新加坡前副总理王瑞杰（左三）、日本前外长河野太郎（左四）以及我国驻日本大使王永泉（右二）受邀出席。左二为新加坡商会会长丁国栋。 （新加坡商会提供）</em></p>
 
 新加坡和日本的双边关系在今年建交60周年 之际，提升为“战略伙伴关系”。在此背景下，在日本成立满一周年的新加坡商会SingCham Japan崭露头角，致力将两国日益紧密的关系转化为切实可行的机遇。这一年来，商会汇集了约80家新日企业会员，当中不乏创业人士。
 
@@ -3094,9 +3172,9 @@ We are grateful for this step. A ceasefire matters to many people and saves live
 
 回溯在日本的历程，丁国栋说：“公司派我到日本，要我以打造初创企业的方式带领团队。初期，我一句日语都不会说，参加社交活动时遇到的最大问题就是语言障碍，这也促使我萌生了在日本建立商业社交平台的想法。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/bcbee8763cfad8d1a7df4b815b94c691e9f765714068edbd4d097ba217193f83?w=1200&ssl=1&quality=75"></div><p align="center"><em>卡峇雅与和服展演 庆新日建交60周年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbcbee8763cfad8d1a7df4b815b94c691e9f765714068edbd4d097ba217193f83&q=75"></div><p align="center"><em>卡峇雅与和服展演 庆新日建交60周年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/721a500eb9e587e6a35dae25d85239121a3c4e458ae85bf1eb6531e4a9bfcda3?w=1200&ssl=1&quality=75"></div><p align="center"><em>新日深化防务合作 海军联合演习将定期举行</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F721a500eb9e587e6a35dae25d85239121a3c4e458ae85bf1eb6531e4a9bfcda3&q=75"></div><p align="center"><em>新日深化防务合作 海军联合演习将定期举行</em></p>
 
 他相信，商会的活动将帮助新加坡会员跨越语言障碍，与日本企业顺畅沟通；而企业间的人脉拓展，也能架起连接新日商业生态系统的桥梁。
 
@@ -3122,7 +3200,7 @@ We are grateful for this step. A ceasefire matters to many people and saves live
 
 美国各地星期三（12月23日）遭冬季风暴侵袭，大雪、暴雨与狂风扰乱了数百万人的假日出行计划，恶劣的天气状况预计将持续至圣诞节。气象专家预计，这场风暴将给明尼苏达州和威斯康星州部分地区带来高达46厘米的降雪。图为明尼苏达州圣保罗市星期三大雪纷飞，行人穿着厚重的冬衣，等候过马路。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/67a96752256f09a6340ded4d43746947dd255521812080bc09b0cb9ee15a0c59?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F67a96752256f09a6340ded4d43746947dd255521812080bc09b0cb9ee15a0c59%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 各地星期三（12月23日）遭冬季风暴侵袭，大雪、暴雨与狂风扰乱了数百万人的假日出行计划，恶劣的天气状况预计将持续至圣诞节。气象专家预计，这场风暴将给明尼苏达州和威斯康星州部分地区带来高达46厘米的降雪。图为明尼苏达州圣保罗市星期三大雪纷飞，行人穿着厚重的冬衣，等候过马路。
 
@@ -3138,7 +3216,7 @@ We are grateful for this step. A ceasefire matters to many people and saves live
 
 *2026-12-24 15:50｜冯嘉年*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/346f45060c0af4e2b17af07d0929ddd439fb44e9125ffb4245e74d09828408d8?w=1200&ssl=1&quality=75"></div><p align="center"><em>中港台交易所监管文件显示，中国企业过去三年至少买进总值5亿美元未经许可不得对华销售的英伟达晶片，涉及的晶片从较早的A100到从未获美国政府批准对华出口的Blackwell Ultra B300不等。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F346f45060c0af4e2b17af07d0929ddd439fb44e9125ffb4245e74d09828408d8%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>中港台交易所监管文件显示，中国企业过去三年至少买进总值5亿美元未经许可不得对华销售的英伟达晶片，涉及的晶片从较早的A100到从未获美国政府批准对华出口的Blackwell Ultra B300不等。 （路透社）</em></p>
 
 （洛杉矶讯）美国哥伦比亚广播公司新闻审阅中港台证券交易所的大量监管文件发现，中国企业过去三年至少买进5亿美元（约6亿5000万新元）未经许可不得对华销售的英伟达晶片，当中许多交易的受益方是有中国政府背景的企业，一些还与中国军方有关联。
 
@@ -3237,51 +3315,3 @@ We are grateful for this step. A ceasefire matters to many people and saves live
 华盛顿研究所高级研究员博尔谢夫斯卡娅指出，乌克兰渴望和平，但承受不起屈服的后果，唯有继续战斗。莫斯科发动战争则旨在摧毁乌克兰作为独立国家的地位，因此即便达成停火，俄罗斯也会趁机重整旗鼓，“军事行动的任何缓和都可能只是暂停，而不是终结”。
 
 標籤：美伊冲突、以哈冲突、俄乌战争、中东冲突、特朗普、加沙、战争、停火
-
-
----
-### 未来13年对欧供气 美拟替代俄气填补缺口
-
-*2026-12-24 14:17｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F20083e5146fcb6dcdbd8faf2ac95f1d3282cbc5474336a8cc462d525db0074e9%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>俄罗斯媒体星期三透露，诺瓦泰克（图）已锁定新合同，自明年起把原本面向欧洲的货源转向其他买家，其中以中国为主。 （路透社档案照片）</em></p>
-
-美国驻比利时大使怀特说，美国计划在未来13年向欧洲出口价值450亿美元（约600亿新元）的液化天然气。
-
-《金融时报》引述怀特（Bill White）的话报道，美国预计将于近日公布相关安排，重点推进美企替代俄罗斯液化天然气巨头 诺瓦泰克 （Novatek）的方案。
-
-欧盟拟自明年1月1日起全面停止采购俄液化天然气，以回应俄乌冲突。这场战事已使俄罗斯与西方之间的政治与经贸裂痕升至冷战以来最大程度。
-
-与此同时，俄罗斯媒体周三透露，诺瓦泰克已锁定新合同，自明年起把原本面向欧洲的货源转向其他买家，其中以中国为主。
-
-怀特受访时直言，禁令落地后将出现巨大供应缺口，“美国实际上会填补其中99.9%”。他称，按保守估算，将有450亿美元美国液化天然气先流入比利时，部分留存本地，其余再分销至欧洲其他国家。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fad74bebc05d93d796f5acb151588a7ff860428e6c729d8759342fa773392121d&q=75"></div><p align="center"><em>未来13年对欧供气 美拟替代俄气填补缺口</em></p>
-
-去年，作为欧盟摆脱对俄罗斯能源供应努力的一部分，欧盟曾在与美国总统特朗普达成的贸易协议中，承诺采购7500亿美元美国能源。
-
-怀特透露，他已联系雪佛龙（Chevron）、德士古（Texaco）、埃克森美孚（ExxonMobil）等企业高层，要求提出美方报价以替代俄罗斯供应。不过他坦言，招标过程可能存在一定竞争，亚洲与中东供应商预计也会提交报价。截至发稿，比利时外交部尚未就此事作出回应。
-
-標籤：美国、欧洲、俄罗斯、液化天然气
-
-
----
-### 超级厄尔尼诺肆虐南美 强降雨恐再掀洪灾
-
-*2026-12-24 12:49｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe0c03366632698382900acf0a7a5e39f15d2684f53933ca85d000a92e5db9c9f%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>秘鲁普诺地区圣加万星期三发生致命泥石流，图为救援人员与志愿者清理瓦砾。厄尔尼诺相关降雨引发的这场灾害已致54死、60人失踪。 （法新社）</em></p>
-
-受异常强劲的 厄尔尼诺现象 影响，南美多国近期遭遇暴雨、洪灾与山体滑坡重创。世界气象组织周二发布报告警告，2027年前三个月南美东部降雨量或高于正常水平，饱和土壤与暴涨河道恐进一步推高洪灾风险。
-
-各国应急压力骤增。秘鲁南部普诺地区山体滑坡死亡人数星期三（23日）升至至少54人，另有60人失踪，多辆车辆仍被掩埋。此前万卡韦利卡滑坡也致至少25人遇难。高温推高用电需求，秘鲁总统藤森庆子宣布将就电网发布国家紧急状态，当地本月也已拉响骨痛热症预警。
-
-巴拉圭则在周三宣布全国进入气候灾难状态，紧急措施有效期120天，并授权派兵救援。官方称逾20万人流离失所，首都亚松森约7万人受影响，巴拉圭河逼近历史高位。
-
-玻利维亚北部拉巴斯地区的圣洛伦索金矿因河水倒灌，仍有27名矿工被困井下，国防部称仅一人伤情严重。桥梁垮塌阻断通道，救援受阻，家属正设法赶往矿区。
-
-世界气象组织秘书长绍罗指出，此次“超级厄尔尼诺”预计明年1月达峰，海表温度峰值或较均值高出约3.7摄氏度，对经济与民生的冲击将长期延续。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F387aaecd376eccf072d702de1763c374e94bfb67e262e8daeef9e8ca5506e8e1&q=75"></div><p align="center"><em>有记录以来最强厄尔尼诺料明年1月达峰</em></p>
-
-標籤：厄尔尼诺现象、南美洲

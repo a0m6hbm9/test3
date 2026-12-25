@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2026-12-25T06:32:00+08:00</updated>
+  <updated>2026-12-25T07:18:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,9 +11,23 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882789-20261225.htm</id>
+    <title>列查利臣將由熱刺轉投土超球會特拉布宗</title>
+    <updated>2026-12-25T07:18:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882789_1_20261225064227.jpg&q=75"/>
+</p>
+<p>列查利臣說，在熱刺的四年時光充滿挑戰、成就，以及起跌，形容好像人生一樣。（路透社資料圖片）
+</p>
+<p>英超熱刺公布，與土耳其超級聯賽球隊特拉布宗，就列查利臣的轉會達成協議，這名29歲巴西前鋒將於1月1日離隊，轉戰土超，祝願列查利臣在往後的日子一切順利。 英國廣播公司報道，今次轉會費為1000萬歐元，以及200萬歐元的附加條款，熱刺亦在合約中保留了列查利臣未來兩成的二次轉售分成。 列查利臣在社交平台發文說，在熱刺的四年時光充滿挑戰、成就，以及起跌，形容好像人生一樣，感謝球會與球迷的愛戴，並回想起去年5月熱刺在歐霸盃決賽擊敗曼聯的當晚。 自2022年7月從愛華頓轉投以來，列查利臣累計為熱刺上陣134場，攻入32球，不過他今季不受重用，上次在聯賽上陣是8月對賓福特，熱刺之後提交英超大軍名單時，列查利臣榜上無名。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882789-20261225.htm"/>
+    <summary>英超熱刺公布，與土耳其超級聯賽球隊特拉布宗，就列查利臣的轉會達成協議，這名29歲巴西前鋒將於1月1日離隊，轉戰土超，祝願列查利臣在往後的日子一切順利。 英國廣播公司報道，今次轉會費為1000萬歐元，以及200萬歐元的附加條款，熱刺亦在合約中...</summary>
+    <published>2026-12-25T07:18:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882788-20261225.htm</id>
     <title>港股ADR與本港收市比較個別發展</title>
-    <updated>2026-12-25T06:32:00+08:00</updated>
+    <updated>2026-12-24T22:32:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882788_1_20261225062725.jpg&q=75"/>
 </p>
 <p>港股美國預託證券與本港收市比較個別發展。（法新社資料圖片）
@@ -27,7 +41,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882787-20261225.htm</id>
     <title>國際油價收市個別發展</title>
-    <updated>2026-12-25T06:32:00+08:00</updated>
+    <updated>2026-12-24T22:32:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882787_1_20261225062208.jpg&q=75"/>
 </p>
 <p>倫敦布蘭特期油收市升近0.2%，紐約期油跌0.4%。（法新社資料圖片）
@@ -41,7 +55,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882786-20261225.htm</id>
     <title>美元回軟帶動金價向上</title>
-    <updated>2026-12-25T06:31:00+08:00</updated>
+    <updated>2026-12-24T22:31:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882786_1_20261225061817.jpg&q=75"/>
 </p>
 <p>現貨金一度升逾1%，較早時報3636.52美元，升幅近0.4%。（法新社資料圖片）
@@ -55,7 +69,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882784-20261225.htm</id>
     <title>美元指數偏軟　債息大致持平</title>
-    <updated>2026-12-25T06:30:00+08:00</updated>
+    <updated>2026-12-24T22:30:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882784_1_20261225060851.jpg&q=50"/>
 </p>
 <p>美元指數偏軟，一度失守106水平，在紐約尾市報106.11，跌幅逾0.2%。（港台圖片）
@@ -69,7 +83,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882783-20261225.htm</id>
     <title>英法股市連升6日　本周累升逾2%</title>
-    <updated>2026-12-25T06:30:00+08:00</updated>
+    <updated>2026-12-24T22:30:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882783_1_20261225054411.jpg&q=75"/>
 </p>
 <p>英法股市連升6日，本周累升逾2%。（法新社資料圖片）
@@ -1365,20 +1379,6 @@
 </p>]]></content>
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1882660-20261224.htm"/>
     <summary>港股美國預託證券（ADR）普遍較本港收市下跌。 金融股方面，滙控ADR較本港收市跌約0.5%，但友邦則升約0.4%。 至於科技股，ATMXJ的ADR多數較本港收市下跌，其中京東跌逾1%。 編輯：張詩民</summary>
-    <published>2026-12-24T06:40:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882658-20261224.htm</id>
-    <title>美元和美債息上升　市場預期聯儲局明年繼續加息</title>
-    <updated>2026-12-24T07:34:59.033591+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882658_1_20261224061345.jpg&q=75"/>
-</p>
-<p>美元指數在紐約尾市升逾0.2%，報106.32。（港台圖片）
-</p>
-<p>美元和美債息上升，數據顯示美國11月通脹仍處於高位，第3季經濟強勁增長，市場預期聯儲局明年將繼續加息。 美元指數在紐約尾市升逾0.2%，報106.32。歐元兌美元跌0.2%，較早時報1.0676美元。英鎊兌美元跌0.3%，報1.275美元。美元兌日圓靠穩，報161.8日圓。 另外，指標10年期國債孳息率升1個基點，在5.02厘附近。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882658-20261224.htm"/>
-    <summary>美元和美債息上升，數據顯示美國11月通脹仍處於高位，第3季經濟強勁增長，市場預期聯儲局明年將繼續加息。 美元指數在紐約尾市升逾0.2%，報106.32。歐元兌美元跌0.2%，較早時報1.0676美元。英鎊兌美元跌0.3%，報1.275美元。...</summary>
     <published>2026-12-24T06:40:00+08:00</published>
   </entry>
 </feed>

@@ -152,36 +152,6 @@
 
 
 ---
-### The Cats sasar tambah empat pemain baharu
-
-*2026-12-23 23:37｜Amirah Shawel*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-TVS-IMMANUEL-KUCHINGCITY-AIDILSHARINSAHAK.jpg&q=75"></div>
-
-KUCHING, 24 Dis: Kuching City FC menyasarkan untuk membawa masuk tiga hingga empat pemain baharu bagi memperkukuh skuad pasukan itu dalam mengharungi baki saingan musim ini.
-
-Ketua Jurulatih Kuching City FC, Aidil Sharin Sahak berkata, jadual perlawanan yang padat menyebabkan beberapa pemain terpaksa beraksi secara berterusan, sekali gus menyukarkan usaha melakukan penggiliran pemain.
-
-Menurutnya, pihak pengurusan bersama barisan kejurulatihan sedang meneliti beberapa calon pemain baharu dengan mengambil kira kemampuan bajet yang tersedia.
-
-“Kami akan cuba membawa masuk tiga atau empat pemain, dengan bajet yang kami ada. Sudah tentu, seorang pemain pertahanan, seorang pemain tengah, serta pemain untuk posisi kiri dan kanan,” katanya.
-
-Beliau berkata demikian pada satu sidang media yang diadakan selepas aksi Liga Super antara Terengganu FC (TFC) dan Kuching City FC di di Stadium Sultan Mizan Zainal Abidin, Gong Badak, malam tadi.
-
-Menurutnya, The Cats ketika ini tidak mempunyai pilihan pemain yang mencukupi untuk melakukan penggiliran secara berkesan, memandangkan beberapa perlawanan memerlukan khidmat pemain utama.
-
-Keadaan itu turut menyaksikan pemain yang mengalami kecederaan masih perlu diturunkan bagi memenuhi keperluan pasukan.
-
-“Kami tidak mempunyai pemain-pemain terbaik untuk dirotasi kerana dalam sesetengah perlawanan, kami memerlukan pemain-pemain terbaik untuk beraksi.
-
-“Contohnya Shitembi, tetapi dia juga bermain dalam keadaan mengalami kecederaan,” katanya.
-
-Dalam aksi malam tadi, Kuching City tewas 3-2 di tangan Terengganu meskipun memimpin perlawanan 2-0 pada babak kedua.
-
-Bagaimanapun tuan rumah tidak berputus asa untuk bangkit dengan kemenangan bergaya terutama ketika beraksi di hadapan lautan penyokong sendiri. – TVS
-
-
----
 ### 碳山观音堂珍藏古老符咒 木雕刻印板见证文化传承
 
 *2026-12-24 10:34｜Jeeridyne*
@@ -213,6 +183,28 @@ Bagaimanapun tuan rumah tidak berputus asa untuk bangkit dengan kemenangan berga
 历经岁月洗礼，碳山观音堂不仅是善信寄托信仰的场所，也承载着古晋华人社会的历史记忆与文化情怀。庙内珍藏的古老文物，更为后人认识传统宗教文化与民间信仰，提供了珍贵历史线索。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-4.28.32-PM-1.jpeg&q=75"></div><p align="center"><em>方文祥展示碳山观音堂珍藏的一对古老木块雕刻符咒刻印板。</em></p>
+
+
+---
+### 砂元首：公仆须坚守廉正 提升行政效率
+
+*2026-12-24 10:36｜Wee Sing Chia*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-15.59.43.jpeg&q=75"></div>
+
+（古晋24日讯）砂元首敦旺朱乃迪提醒砂公务员，坚守廉正操守，不断提升工作效率和科技应用能力，进一步提高政府的行政效能，确保人民享有更优质的公共服务。
+
+他强调，公务员必须秉持敬业、专业和廉正精神，认真履行职责，全心全意为人民服务。
+
+“公共服务是确保政府有效施政及落实发展政策的重要支柱，因此，公务员必须时刻做好准备，不断提升知识水平、掌握科技、革新工作方式，并进一步提高公共服务素质，在履行每一项职责时，必须始终以人民利益与福祉为优先考量。”
+
+此外，旺朱乃迪也呼吁私人界、商业团体、企业家及业界人士，继续发挥政府战略合作伙伴的角色，共同推动砂拉越经济发展。
+
+他说，私人界应加大对研究、创新、科技发展及技能培训的投资，同时为本地人才提供更多发展空间。
+
+与此同时，砂元首也呼吁人民明智且负责任地使用社交媒体，包括在传播信息前核实其真实性，并避免散播诽谤、煽动及仇恨言论，以免影响社会和谐。
+
+他强调，科技进步必须与思想成熟同步发展。
 
 
 ---
@@ -270,33 +262,11 @@ Dalam aksi berkenaan, Kuching City mendahului 2-0 pada babak kedua sebelum TFC b
 
 
 ---
-### 砂元首：公仆须坚守廉正 提升行政效率
-
-*2026-12-24 10:36｜Wee Sing Chia*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-15.59.43.jpeg&q=75"></div>
-
-（古晋24日讯）砂元首敦旺朱乃迪提醒砂公务员，坚守廉正操守，不断提升工作效率和科技应用能力，进一步提高政府的行政效能，确保人民享有更优质的公共服务。
-
-他强调，公务员必须秉持敬业、专业和廉正精神，认真履行职责，全心全意为人民服务。
-
-“公共服务是确保政府有效施政及落实发展政策的重要支柱，因此，公务员必须时刻做好准备，不断提升知识水平、掌握科技、革新工作方式，并进一步提高公共服务素质，在履行每一项职责时，必须始终以人民利益与福祉为优先考量。”
-
-此外，旺朱乃迪也呼吁私人界、商业团体、企业家及业界人士，继续发挥政府战略合作伙伴的角色，共同推动砂拉越经济发展。
-
-他说，私人界应加大对研究、创新、科技发展及技能培训的投资，同时为本地人才提供更多发展空间。
-
-与此同时，砂元首也呼吁人民明智且负责任地使用社交媒体，包括在传播信息前核实其真实性，并避免散播诽谤、煽动及仇恨言论，以免影响社会和谐。
-
-他强调，科技进步必须与思想成熟同步发展。
-
-
----
 ### 砂元首：砂民须掌握科技 创自主经济价值
 
 *2026-12-24 10:31｜Wee Sing Chia*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-TVS-PERUTUSANKRISMAS-TYT-01.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-TVS-PERUTUSANKRISMAS-TYT-01.jpg?w=1200&ssl=1&quality=75"></div>
 
 （古晋24日讯）砂元首敦旺朱乃迪促请砂人民积极提升科技能力，掌握专业技能，并拥有自主知识产权，确保科技发展所创造的经济价值，不再由他人掌控。
 
@@ -318,7 +288,7 @@ Dalam aksi berkenaan, Kuching City mendahului 2-0 pada babak kedua sebelum TFC b
 
 *2026-12-24 09:17｜Jeeridyne*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-KUCHING-TVS-MBKS-BOMBA.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-KUCHING-TVS-MBKS-BOMBA.jpg?w=1200&ssl=1&quality=75"></div>
 
 （古晋24日讯）古晋南市市政局捐赠5台链锯予砂消拯局，以加强消拯人员处理市区树木倒塌事故及清除危险树枝的能力，进一步保障民众安全。
 
@@ -340,7 +310,7 @@ Dalam aksi berkenaan, Kuching City mendahului 2-0 pada babak kedua sebelum TFC b
 
 *2026-12-24 09:04｜Wee Sing Chia*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-KPN-KENYATAAN.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-KPN-KENYATAAN.jpg?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡24日讯）针对马来西亚边境管制与保护机构（AKPS）前总监拿督斯里莫哈末苏海里所发出的停职令，并不属于惩罚，也不代表已裁定他涉及任何罪行。全国总警长丹斯里莫哈末卡立解释，这项行动属于公务纪律管理程序中的行政措施。
 
@@ -362,7 +332,7 @@ Dalam aksi berkenaan, Kuching City mendahului 2-0 pada babak kedua sebelum TFC b
 
 *2026-12-24 08:35｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.tvsarawak.my%2Fwp-content%2Fuploads%2F2026%2F08%2FAFP__20260819__C62R99D__v1__HighRes__UsPoliticsTrump-1.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/www.tvsarawak.my/wp-content/uploads/2026/08/AFP__20260819__C62R99D__v1__HighRes__UsPoliticsTrump-1.jpg?w=1200&ssl=1&quality=75"></div>
 
 （棕榈滩24日讯）美国总统特朗普签署获得两党支持的《2026年农业法案》，将各项农业计划延长5年，同时暂缓落实涉及数百万美国民众的粮食援助新规定。
 
@@ -388,7 +358,7 @@ Dalam aksi berkenaan, Kuching City mendahului 2-0 pada babak kedua sebelum TFC b
 
 *2026-12-24 08:27｜Mui Chin Tay*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-RIBUT.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-RIBUT.jpg?w=1200&ssl=1&quality=75"></div>
 
 （民都鲁24日讯）民都鲁昨午遭强风吹袭，相关视频在社交媒体广泛流传。大马气象局证实，这是由局部雷雨引发的小型龙卷风现象。
 
@@ -416,7 +386,7 @@ Dalam aksi berkenaan, Kuching City mendahului 2-0 pada babak kedua sebelum TFC b
 
 *2026-12-24 08:22｜Jeeridyne*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FNOOOOO-WATERMARK-2026-12-24T145858.595.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-24T145858.595.jpg?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡24日讯）巫统副主席拿督斯里佐哈里阿都甘尼率先表态，宣布将遵从国家元首苏丹依布拉欣陛下的谕令，继续留在联邦政府任职。
 
@@ -442,7 +412,7 @@ Dalam aksi berkenaan, Kuching City mendahului 2-0 pada babak kedua sebelum TFC b
 
 *2026-12-24 05:12｜Wee Sing Chia*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-KUCHING-JBPM-MAYAT.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-KUCHING-JBPM-MAYAT.jpg?w=1200&ssl=1&quality=75"></div>
 
 （古晋24日讯）在山都望丹绒瑟邦水域发生的沉船事故中，最后一名遇难者，34岁的哈菲兹证实身亡。其遗体于今早约10时成功从丹绒瑟邦附近的一处洞穴中移出。
 
@@ -474,7 +444,7 @@ Dalam aksi berkenaan, Kuching City mendahului 2-0 pada babak kedua sebelum TFC b
 
 *2026-12-24 04:00｜Jeeridyne*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-FB-SULTANIBRAHIM-TITAH-02.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-FB-SULTANIBRAHIM-TITAH-02.jpg?w=1200&ssl=1&quality=75"></div>
 
 （吉隆坡24日讯）国家元首苏丹依布拉欣陛下谕令联邦政府全体部长和副部长继续留任，以确保国家政局稳定，维持政府正常运作。
 
@@ -495,3 +465,33 @@ Dalam aksi berkenaan, Kuching City mendahului 2-0 pada babak kedua sebelum TFC b
 安华同时表示，昌明政府已获得126名国会议员的支持承诺。
 
 星期三（23日），来自国阵的7名部长和5名副部长，分别向安华递交辞职信。
+
+
+---
+### The Cats sasar tambah empat pemain baharu
+
+*2026-12-23 23:37｜Amirah Shawel*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-TVS-IMMANUEL-KUCHINGCITY-AIDILSHARINSAHAK.jpg&q=75"></div>
+
+KUCHING, 24 Dis: Kuching City FC menyasarkan untuk membawa masuk tiga hingga empat pemain baharu bagi memperkukuh skuad pasukan itu dalam mengharungi baki saingan musim ini.
+
+Ketua Jurulatih Kuching City FC, Aidil Sharin Sahak berkata, jadual perlawanan yang padat menyebabkan beberapa pemain terpaksa beraksi secara berterusan, sekali gus menyukarkan usaha melakukan penggiliran pemain.
+
+Menurutnya, pihak pengurusan bersama barisan kejurulatihan sedang meneliti beberapa calon pemain baharu dengan mengambil kira kemampuan bajet yang tersedia.
+
+“Kami akan cuba membawa masuk tiga atau empat pemain, dengan bajet yang kami ada. Sudah tentu, seorang pemain pertahanan, seorang pemain tengah, serta pemain untuk posisi kiri dan kanan,” katanya.
+
+Beliau berkata demikian pada satu sidang media yang diadakan selepas aksi Liga Super antara Terengganu FC (TFC) dan Kuching City FC di di Stadium Sultan Mizan Zainal Abidin, Gong Badak, malam tadi.
+
+Menurutnya, The Cats ketika ini tidak mempunyai pilihan pemain yang mencukupi untuk melakukan penggiliran secara berkesan, memandangkan beberapa perlawanan memerlukan khidmat pemain utama.
+
+Keadaan itu turut menyaksikan pemain yang mengalami kecederaan masih perlu diturunkan bagi memenuhi keperluan pasukan.
+
+“Kami tidak mempunyai pemain-pemain terbaik untuk dirotasi kerana dalam sesetengah perlawanan, kami memerlukan pemain-pemain terbaik untuk beraksi.
+
+“Contohnya Shitembi, tetapi dia juga bermain dalam keadaan mengalami kecederaan,” katanya.
+
+Dalam aksi malam tadi, Kuching City tewas 3-2 di tangan Terengganu meskipun memimpin perlawanan 2-0 pada babak kedua.
+
+Bagaimanapun tuan rumah tidak berputus asa untuk bangkit dengan kemenangan bergaya terutama ketika beraksi di hadapan lautan penyokong sendiri. – TVS

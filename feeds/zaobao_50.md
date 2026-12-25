@@ -408,6 +408,46 @@ Grab星期二（22日） 发电邮通知用户 ，从1月1日起调高平台与�
 
 
 ---
+### 中国海警强调仙宾礁常态化巡查 凸显在争议海域存在
+
+*2026-12-25 07:42｜联合早报*
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/abbe1e7bc3ea8202e62e61a5ac12e9052311d6b67d58080f61b22fb07b24482d?w=800&ssl=1&quality=75"></div><p align="center"><em>中国海警永暑舰在南中国海仙宾礁附近海域开展执法巡查，执法人员乘小艇前往走访停泊在当地的渔船。 （新华社视频截图）</em></p>
+
+中国海警强调在中菲存在争议、具有重要战略意义的南中国海仙宾礁附近开展常态化执法巡查，凸显北京致力于巩固在这一海域的存在。
+
+中国海警星期三（12月23日）在微信公众号转载新华社发布的一段视频，显示海警执法人员走访停泊在南沙群岛仙宾礁（菲律宾称埃斯科达礁）附近的渔船。视频未注明拍摄日期。
+
+据新华社报道，记者近日跟随在仁爱礁（菲律宾称阿云津礁）、仙宾礁海域开展常态化执法巡查的中国海警永暑舰，随执法人员乘小艇走访渔船，了解渔民的海上作业情况和需求，并开展普法宣传。
+
+新华社星期二也刊登多张仙宾礁的航拍及水下照片，称仙宾礁是中国的传统渔场，中国海警在当地海域开展常态化执法巡查，“持续维护珊瑚礁生态系统的多样性、稳定性和持续性”。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2b0db7efc7a105b319ad3044dc249d5219b77cd5e8043b5a40eb5f58efc6013d?w=800&ssl=1&quality=75"></div><p align="center"><em>中国海警近期强调在中菲存在争议的南中国海仙宾礁附近开展常态化执法巡查。图为11月27日无人机拍摄的仙宾礁及周边海域。（新华社）</em></p>
+
+香港《南华早报》分析，中国海警突出在仙宾礁附近开展常态化巡查，是北京致力于在这一争议海域维持常态化存在的一环。仙宾礁是菲律宾向驻守仁爱礁的军人运送补给的重要中转站，对马尼拉具有战略意义。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b6fd6af2fe4b3a57b0a3c3fb9e93180d9d7d433851155027e3d1ead07902926e?w=800&ssl=1&quality=75"></div><p align="center"><em>中国海警编队在黄岩岛海域公祭南京大屠杀死难者</em></p>
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/518fb5bdf11287244ae9e2014133e48f84a8d1c865ffdda298eab65ca5487173?w=800&ssl=1&quality=75"></div><p align="center"><em>中菲在争议海域再起冲突 中国海警水炮喷射菲方船只</em></p>
+
+中国海警星期四（12月24日）还通报，在南中国海另一处中菲争议岛礁黄岩岛（菲律宾称斯卡伯勒浅滩）附近海域，救援四名马来西亚籍船员。
+
+据通报，中国海警局当天上午接获马来西亚海事执法局通报，一艘载有四名马来西亚籍船员的马国游艇在黄岩岛西北约110海里处发生电力故障，马国请求中国海警协助搜救。
+
+正在黄岩岛附近海域执法巡查的中国海警万山舰随后赶赴现场，为遇险船员提供饮食和医疗检查，并协助维修游艇。四名船员已转移至万山舰，身体状况良好。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/41afcea93cd35ef29e29c2ab41a031c3a217462805a01d4e6139fd2f86e5c945?w=800&ssl=1&quality=75"></div><p align="center"><em>中国海警执法人员星期四（12月24日）在黄岩岛西北约110海里处，救援一艘发生电力故障的马来西亚籍游艇。（中国海警微博）</em></p>
+
+菲律宾GMA新闻网本月16日引述菲武装部队的消息报道，菲军方在12月8日至14日期间，在西菲律宾海多个岛礁附近监测到26艘中国军舰和海警船，其中四艘海警船在仙宾礁附近活动，另有一艘军舰和六艘海警船在仁爱礁附近活动。
+
+仙宾礁位于仁爱礁以东约65公里，是菲律宾向驻守仁爱礁的军人运送补给的重要中转站。
+
+菲律宾海岸警卫队旗舰“特雷莎·马格巴努阿”号2024年4月起在仙宾礁潟湖内停泊近五个月，期间中菲船只多次发生碰撞。这艘海警船最终因补给受阻、船体受损，以及食品和饮用水短缺等原因，于同年9月撤离。
+
+標籤：中国、菲律宾、南中国海、中菲关系、南中国海主权争端
+
+
+---
 ### 潘功胜与吴清罕见会谈 商讨强化中央汇金稳市作用
 
 *2026-12-25 07:04｜联合早报*
@@ -692,29 +732,59 @@ Grab星期二（22日） 发电邮通知用户 ，从1月1日起调高平台与�
 
 
 ---
-### 腾讯混元裁员40%? 知情者：网传消息是谣言
+### 特朗普：不会否决美晶片出口管制法案
 
-*2026-12-24 19:17｜联合早报*
+*2026-12-25 07:52｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/20afd0a418937e2e2c23a0635755f19768d1d54e25f3587532845b66bdf08e24?w=800&ssl=1&quality=75"></div><p align="center"><em>腾讯混元裁员40%? 知情者称，网传消息是谣言。图为腾讯公司标志，摄于2025年2月。 （路透社档案照）</em></p>
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7a3b6650f3eb1661584e9194ddea5efb96e4d12f79fa8dc032bb4c43e8ba4c52?w=800&ssl=1&quality=75"></div><p align="center"><em>美国总统特朗普12月24日在佛罗里达州棕榈滩海湖庄园，与美军官兵进行平安夜视讯通话后向记者发表讲话。 （法新社）</em></p>
 
-中国社交媒体近期出现科技巨企腾讯旗下核心大模型混元团队启动裁员40%的消息，知情人士透露，相关消息是谣言。
+美国总统特朗普周四说，他不会否决国会刚刚通过的 晶片出口管制法案 ，尽管他对部分条款有所保留，且北京方面已发出强烈反制警告。
 
-综合澎湃新闻和观察者网报道，知情人士星期三（12月23日）受询时称，网传裁员40%的消息为“谣言”。
+特朗普星期四（12月24日）在华盛顿回应媒体询问时说，法案刚送抵白宫，他会在圣诞节前审阅并签署。他此前接受美国全国广播公司（NBC）访问时坦言，法案“可能引发很多麻烦”，但不会动用否决权。
 
-上述知情者说，混元此前确实进行了一轮组织架构调整，涉及部分员工岗位变化；同时团队也持续存在正常人员流动，有流入也有流出。两者叠加涉及的岗位仍为少数，远未达到网传的40%。混元团队近期仍在持续招人，此前外界关注的多模态团队也仍在正常发布招聘JD（job description，职位描述）。
+这项全面立法本周在众议院与参议院均获广泛跨党派支持，旨在进一步收紧对人工智能（AI）发展至关重要的半导体晶片出口管制。外界指出，即便特朗普此前释放过否决信号，在两党高度一致的情况下，否决恐难推翻国会通过的定局。
 
-2025年12月，美国人工智能研究公司OpenAI前研究员姚顺雨出任腾讯首席AI科学家，统筹大模型研发。今年3月，成立近10年的AI Lab被撤销，部分人员并入混元；7月，大语言模型部与多模态模型部合并为基础模型部，由姚顺雨统一管理，模型研发、算力与数据等资源进一步集中。
+特朗普周四强调，新法在执行层面为白宫保留了裁量空间。他称，法案写明“很多细节由总统决定”，美方希望守住高端晶片优势。
 
-在组织整合的同时，混元也加快产品迭代。今年7月，Hy3正式版上线；Hy4及轻量版Hy4 Flash11月相继发布。
+中国外交部对此表达强烈不满。发言人郭嘉昆周四指出，相关立法严重损害双边关系，敦促美方停止将经贸与科技问题政治化、武器化，切勿推动法案实施，否则中方将采取坚决反制措施。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9fe5e4682091d7622ad2f8a0018524efb97b029d751827c704d48036c4f7944f?w=800&ssl=1&quality=75"></div><p align="center"><em>腾讯否认裁员50% 称为适应AI时代重新调度资源</em></p>
+標籤：特朗普、晶片、中美贸易
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f625ab0ba31405b502d662bf86dcc2aca9b47a659adcb23228133f422ffb8d92?w=800&ssl=1&quality=75"></div><p align="center"><em>腾讯混元发布新一代大语言模型Hy4</em></p>
 
-在腾讯11月成立28周年之际传出将裁员50%的消息。腾讯公关人员辟谣称，有关说法纯属“误会和谣言”，并强调公司只是为了适应人工智能（AI）时代而重新调度资源。
+---
+### 教宗平安夜吁团结 喻今时如冷战巅峰
 
-標籤：腾讯、裁员
+*2026-12-25 07:29｜联合早报*
+
+教宗良十四世星期四（12月24日）晚在圣彼得大教堂主持平安夜弥撒，带领全球约14亿天主教徒迎圣诞。
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/cb42493de901cd2c774651eea725a64446aa6af6593dd8546b35fa647719d640?w=800&ssl=1&quality=75"></div>
+
+教宗良十四世（中）星期四在梵蒂冈圣彼得大教堂主持平安夜弥撒，带领全球天主教徒迎圣诞。 （路透社）
+
+星期四（12月24日）晚在圣彼得大教堂主持平安夜弥撒，带领全球约14亿天主教徒迎圣诞。
+
+他以“千头万绪”形容当前局势，把地缘政治紧张比作1960年代冷战巅峰，呼吁世人以分享、仁爱、谦卑与自我奉献回应时代。
+
+这位上任19个月的美国籍教宗，曾批评全球领导层走向，并恳请结束乌克兰、伊朗和加沙冲突。
+
+不过他此次讲道未点名战事，而是援引已故教宗保禄六世1964年圣诞文告，称当时同样处于“不亚于今时”的复杂时刻。
+
+他也感叹，人类常无力抚平自身过错，不公与欺骗造成的创伤，强调耶稣降生彰显上帝临在，助人即是侍奉上帝。
+
+教宗良十四世谈停战：谈判各方须勇于妥协以争取和平
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6930271c42e215cae2ec2dddcda53b06faa7c42e9cd982dea34b701b75b4781c?w=800&ssl=1&quality=75"></div>
+
+教宗良十四世手术后首次公开露面 将逐步恢复公务
+
+<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f9aa12e2ae3619b0a7e90f5948f1b095ed6e9ef5a97af1cc076363462808dac5?w=800&ssl=1&quality=75"></div>
+
+弥撒前，教宗简短现身，向寒夜中在圣彼得广场看大屏幕的数千人致意，并用英语说“愿上帝保佑你们所有人”。
+
+教宗星期五将主持圣诞日弥撒，并发表《致全城与全球》（Urbi et Orbi）文告与降福。
+
+標籤：教宗、平安夜
 
 
 ---
@@ -772,7 +842,7 @@ Grab星期二（22日） 发电邮通知用户 ，从1月1日起调高平台与�
 
 *2026-12-24 23:19｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e0c78cfe76af393fe6377eceefc3d4cdeae7defc8fedbd6661462662009229c2?w=800&ssl=1&quality=75"></div><p align="center"><em>荷兰法院指出，由于Meta智能眼镜设计隐蔽，人们更容易在不知情的情况下被拍摄。图为Meta首席执行官扎克伯格9月23日在美国加州总部佩戴自家的智能眼镜。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fe0c78cfe76af393fe6377eceefc3d4cdeae7defc8fedbd6661462662009229c2%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>荷兰法院指出，由于Meta智能眼镜设计隐蔽，人们更容易在不知情的情况下被拍摄。图为Meta首席执行官扎克伯格9月23日在美国加州总部佩戴自家的智能眼镜。 （路透社档案照片）</em></p>
 
 荷兰法院裁定美国科技巨头Meta生产的智能眼镜对隐私构成不可接受的威胁，必须立即停止在荷兰销售这款产品。
 
@@ -784,9 +854,9 @@ Grab星期二（22日） 发电邮通知用户 ，从1月1日起调高平台与�
 
 Meta在一份声明中说，坚决不同意荷兰法院的这项决定，并称这是对Meta产品运作方式和隐私保护机制的错误评估。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/65396c8c5e1c16a09049a45b21ca1f8bd7c974fb5ef2d484696e9ff79aa55422?w=800&ssl=1&quality=75"></div><p align="center"><em>智能眼镜存隐私忧虑 新加坡将随科技发展检讨监管框架</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F65396c8c5e1c16a09049a45b21ca1f8bd7c974fb5ef2d484696e9ff79aa55422&q=75"></div><p align="center"><em>智能眼镜存隐私忧虑 新加坡将随科技发展检讨监管框架</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6edfe9e3474d0504a262ca694890f9d3986e804c8a08ebc74b7e74624502c5f7?w=800&ssl=1&quality=75"></div><p align="center"><em>智能眼镜成“隐蔽监控风险” 澳洲新州明年起禁用</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6edfe9e3474d0504a262ca694890f9d3986e804c8a08ebc74b7e74624502c5f7&q=75"></div><p align="center"><em>智能眼镜成“隐蔽监控风险” 澳洲新州明年起禁用</em></p>
 
 智能眼镜正在全球范围面临抵制。法国已就针对女性的隐蔽拍摄行为展开调查；美国得克萨斯州和加利福尼亚州也对智能眼镜进行审查；巴基斯坦旁遮普省则实施临时禁令。
 
@@ -826,7 +896,7 @@ Meta智能眼镜在荷兰受到的民事诉讼，由荷兰消费者协会（Cons
 
 *2026-12-24 22:10｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a698588ab91df0c9d03a33923c64d72c172ed714a62daabb7ed880b640d22e8e?w=800&ssl=1&quality=75"></div><p align="center"><em>法国连锁超市近期遭到网络攻击，欧盟12月对多名伊朗相关个人和实体实施制裁。图为巴黎超市冷藏设施10月12日遭网袭后，次日街边摆放的货品。 （路透社档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa698588ab91df0c9d03a33923c64d72c172ed714a62daabb7ed880b640d22e8e%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>法国连锁超市近期遭到网络攻击，欧盟12月对多名伊朗相关个人和实体实施制裁。图为巴黎超市冷藏设施10月12日遭网袭后，次日街边摆放的货品。 （路透社档案照片）</em></p>
 
 法国总统马克龙与伊朗总统佩泽希齐扬通电话，谴责伊朗针对法国的敌对行为。
 
@@ -840,9 +910,9 @@ Je me suis entretenu avec le Président iranien Massoud Pezeshkian. Je lui ai fa
 
 “这一解决方案必须重点确保霍尔木兹海峡航行自由得到全面恢复；国际原子能机构（IAEA）的核查工作得以重启，以确保伊朗永远不会拥有核武器；以及建立一个旨在保障各方和平与安全的地区安全框架。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5377e2de71ba6377857341c4e250dee17e1f75113ecdb165594635757743fd2d?w=800&ssl=1&quality=75"></div><p align="center"><em>法外长与以新外长会晤 促以停止扩建定居点并从黎撤军</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5377e2de71ba6377857341c4e250dee17e1f75113ecdb165594635757743fd2d&q=75"></div><p align="center"><em>法外长与以新外长会晤 促以停止扩建定居点并从黎撤军</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/1c9673f6f9bbef3c092c055d7da163ad0d4ea1aece3727f07a0548bb324525da?w=800&ssl=1&quality=75"></div><p align="center"><em>指网袭欧洲冷藏设施 欧盟制裁伊朗革命卫队部队</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1c9673f6f9bbef3c092c055d7da163ad0d4ea1aece3727f07a0548bb324525da&q=75"></div><p align="center"><em>指网袭欧洲冷藏设施 欧盟制裁伊朗革命卫队部队</em></p>
 
 標籤：法国、马克龙、伊朗、美伊冲突、网络攻击
 
@@ -862,9 +932,9 @@ Je me suis entretenu avec le Président iranien Massoud Pezeshkian. Je lui ai fa
 
 他补充说：“我们已为各旅配备多种型号的FPV无人机。我们认为，在现代战争中，FPV无人机能发挥重要作用，实施精确打击、确保目标彻底摧毁，并降低作战成本。”
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0df0aae4dd2b5fa9b81cc253b3e07e680c51047b0857e2a3d6b25857b59c6baf?w=800&ssl=1&quality=75"></div><p align="center"><em>分析：军事优势难化为政治成果 2027或成“未竟战争之年”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0df0aae4dd2b5fa9b81cc253b3e07e680c51047b0857e2a3d6b25857b59c6baf&q=75"></div><p align="center"><em>分析：军事优势难化为政治成果 2027或成“未竟战争之年”</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5a403e6fd7b8adbda574bec9d43d8039f84c0ac133f1370208df039c01e9d532?w=800&ssl=1&quality=75"></div><p align="center"><em>伊朗首开先例 向女性发电单车驾照</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5a403e6fd7b8adbda574bec9d43d8039f84c0ac133f1370208df039c01e9d532&q=75"></div><p align="center"><em>伊朗首开先例 向女性发电单车驾照</em></p>
 
 报道称，这些FPV无人机具备隐身性能，能够规避探测，最高时速可达300公里。
 
@@ -882,7 +952,7 @@ Je me suis entretenu avec le Président iranien Massoud Pezeshkian. Je lui ai fa
 
 *2026-12-24 20:20｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/74f0b2317260a31d94725da8f36c718596d8eef98d10c5624aa4ed4ed12b2e1c?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F74f0b2317260a31d94725da8f36c718596d8eef98d10c5624aa4ed4ed12b2e1c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 包括法国国家网络安全机构在内的有关部门正在努力查明这起网络攻击的来源和范围。法国内政部说，巴黎检察官办公室也在展开调查。 （路透社档案照片）
 
@@ -904,7 +974,7 @@ Je me suis entretenu avec le Président iranien Massoud Pezeshkian. Je lui ai fa
 
 *2026-12-24 19:08｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/49412bb11a767885e9f6d19424d6ea2b63e31428cd7d7905bb41350d191cb3bc?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯和乌克兰的圣诞停火周三（12月23日）深夜生效至周五，期间是否平静仍有待观望。图为周三晚乌克兰首都基辅的独立广场一带一切平静。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F49412bb11a767885e9f6d19424d6ea2b63e31428cd7d7905bb41350d191cb3bc%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>俄罗斯和乌克兰的圣诞停火周三（12月23日）深夜生效至周五，期间是否平静仍有待观望。图为周三晚乌克兰首都基辅的独立广场一带一切平静。 （路透社）</em></p>
 
 （基辅／莫斯科综合电）俄罗斯和乌克兰的圣诞停火周三（12月23日）深夜开始生效，并将持续至周五。但俄国防部周四指责乌方违反协议，持续对俄军阵地进行炮击和无人机空袭，并称已记录到346起违反停火的行为。
 
@@ -918,7 +988,7 @@ Je me suis entretenu avec le Président iranien Massoud Pezeshkian. Je lui ai fa
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F05cee55ba41a899e8d4f05d79b26527a698569a95723dbc0a494726705cc7d49&q=75"></div><p align="center"><em>开源情报显示朝鲜几乎停止向俄罗斯供应武器炮弹</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/82a75308de0e9688e79751e4dd4d3e085157583adb3e8a5dc9097fa6a7c6046d?w=800&ssl=1&quality=75"></div><p align="center"><em>泰男为俄作战阵亡 儿称父亲“可能别无选择”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F82a75308de0e9688e79751e4dd4d3e085157583adb3e8a5dc9097fa6a7c6046d&q=75"></div><p align="center"><em>泰男为俄作战阵亡 儿称父亲“可能别无选择”</em></p>
 
 他又说：“如果停火结束后，不再重燃战火，那就更好了。”
 
@@ -939,70 +1009,6 @@ ICRC谴责俄军的袭击，要求各方遵守国际人道法。它在乌克兰�
 此事曾引发外界广泛批评，认为削弱了乌克兰反击俄袭击的能力。马斯克当时曾试图撇清公司责任，称乌克兰系统遭限速是美军和特朗普政府的决定。
 
 標籤：俄乌战争、乌克兰、俄罗斯、美国
-
-
----
-### 应对巴基斯坦领空限制 印航增加孟买国际航线
-
-*2026-12-24 19:05｜联合早报*
-
-<div align="center"><img src="https://i0.wp.com/www.zaobao.com.sg/_web2/assets/social-share.png?w=800&ssl=1&quality=75"></div>
-
-印度航空公司计划从明年4月起，把从印度金融中心孟买出发的国际航班数量增加一倍以上，以便削减成本，应对邻国巴基斯坦关闭领空带来的冲击。
-
-路透社报道，印度航空（Air India）母公司塔塔集团（Tata Sons）董事长钱德拉赛卡兰（N. Chandrasekaran）星期四（12月24日）宣布上述举措。
-
-钱德拉赛卡兰在与马哈拉施特拉邦首席部长共同举行的记者会上说，印航将把长途航班从七班增加到16班，短途航班从14班增加到27班。
-
-印航由塔塔集团和新加坡航空公司共同拥有，目前面临创纪录的亏损。印航2025年的一场空难造成260人死亡后，公司还因安全疏漏而受到监管机构更严格的审查。
-
-此外，在伊朗战争和巴基斯坦领空禁令的影响下，印航全球航线也遭遇挑战。
-
-巴基斯坦与印度2025年围绕印控克什米尔地区针对平民的致命袭击事件 发生空战 ，巴国随后对印度飞机关闭领空，直到2027年1月2日。
-
-这一举措迫使印度航司绕道，选择更长航线。
-
-孟买位于印度西海岸，从当地飞往欧洲和北美，比从首都圈德里出发更容易绕开巴国领空，从而节省时间和燃油成本。
-
-钱德拉赛卡兰说，由于空难、领空限制以及油价上涨，印航的转型过程比最初预期中更加艰难。
-
-另一方面，印度政府目前也在考虑，在新航司机场时刻分配、飞行员招聘、国际业务运营和区域航线服务义务等方面，放宽相关规定。
-
-这些举措有望降低印度快速增长的航空市场准入门槛。
-
-標籤：印度、航空公司、航空业、印巴冲突
-
-
----
-### 俄称严格遵守节日停火 指乌军违反协议340多次
-
-*2026-12-24 19:01｜联合早报*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F270e1f40f431a3786c0707caff1aa6d837b2aa768a79244da39223ba628cab19%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
-
-俄乌在西方圣诞节实施48小时临时停火，俄军在停火开始前猛烈空袭乌克兰。当地时间12月23日晚间，基辅红十字国际委员会大楼在遭俄空袭后燃起熊熊烈火。 （法新社）
-
-俄罗斯说，自圣诞节临时停火生效以来，已记录到乌克兰346次违反节日临时停火协议的行为。
-
-综合法新社和路透社报道，俄罗斯国防部星期四（12月24日）说，尽管俄乌圣诞节临时停火已于当地时间星期三（23日）晚间生效，乌克兰武装部队仍持续对俄军阵地实施炮击和无人机空袭；俄方已记录到346起违反停火协议的行为。
-
-俄罗斯国防部还说，俄军正在严格遵守由美国斡旋达成的临时停火协议。
-
-俄乌首轮节日停火于新加坡时间星期四早上5时生效，计划维持48小时。
-
-双方还计划在新年及东正教圣诞节期间（截至明年1月7日），各实施一次48小时停火。
-
-开源情报显示朝鲜几乎停止向俄罗斯供应武器炮弹
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F05cee55ba41a899e8d4f05d79b26527a698569a95723dbc0a494726705cc7d49&q=75"></div>
-
-36名泰国人疑被招募赴俄参战 泰外长促俄方查明下落
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F48b1e2624e8722effb0ee5ec8b40d234c52480e10e8494ddf06d5c782c340fc0&q=75"></div>
-
-乌克兰总统泽连斯基在首轮临时停火生效后说，停火意义重大，能够挽救生命；乌克兰希望能延长停火整整两周，直到明年1月8日。
-
-標籤：俄乌战争、停火、圣诞节
 
 
 ---
