@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-25T01:59:32+00:00</updated>
+  <updated>2026-12-25T02:05:23+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -113,16 +113,6 @@ Many people take to the waters in mass organised swims.</summary>
     <published>2026-12-24T17:33:06+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o</id>
-    <title>Congo river floods kill dozens in Kinshasa</title>
-    <updated>2026-12-24T23:14:26+00:00</updated>
-    <content type="html"><![CDATA[<p>Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o"/>
-    <summary>Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.</summary>
-    <published>2026-12-24T23:14:26+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o</id>
     <title>Where's Santa? Trump answers kids' calls to Norad tracker</title>
     <updated>2026-12-24T22:55:49+00:00</updated>
@@ -131,6 +121,16 @@ Many people take to the waters in mass organised swims.</summary>
     <link href="https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o"/>
     <summary>The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.</summary>
     <published>2026-12-24T22:55:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/weather/articles/cknvvj7e4g8jo</id>
+    <title>Exceptionally mild Christmas puts century-old record at risk</title>
+    <updated>2026-12-24T13:22:02+00:00</updated>
+    <content type="html"><![CDATA[<p>Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/weather/articles/cknvvj7e4g8jo"/>
+    <summary>Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.</summary>
+    <published>2026-12-24T13:22:02+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o</id>
@@ -153,44 +153,44 @@ Many people take to the waters in mass organised swims.</summary>
     <published>2026-12-25T00:27:01+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c3177gj5471ro</id>
-    <title>The snow art Christmas scenes that have taken over part of Glasgow</title>
-    <updated>2026-12-24T06:04:42+00:00</updated>
-    <content type="html"><![CDATA[<p>Lisa Good has created snow art for the windows of more than two dozen shops and homes.
+    <id>https://www.bbc.co.uk/news/articles/cqj33m7vg8exo</id>
+    <title>As Bangladesh's ousted leader says she'll return any minute, people fear violence</title>
+    <updated>2026-12-25T00:22:28+00:00</updated>
+    <content type="html"><![CDATA[<p>Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c3177gj5471ro"/>
-    <summary>Lisa Good has created snow art for the windows of more than two dozen shops and homes.</summary>
-    <published>2026-12-24T06:04:42+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cqj33m7vg8exo"/>
+    <summary>Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.</summary>
+    <published>2026-12-25T00:22:28+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/crz66w6djndjo</id>
-    <title>Chris Mason: How a chart about disposable income helps explain politics now</title>
-    <updated>2026-12-24T10:01:04+00:00</updated>
-    <content type="html"><![CDATA[<p>A chart from the Institute for Fiscal Studies (IFS) depicting disposable income over the past seven decades has lessons for politics in the coming years.
+    <id>https://www.bbc.co.uk/news/articles/cr3wg7yq36x7o</id>
+    <title>A huge dinner, secret Santa and... penguins: How I'm spending Christmas in Antarctica</title>
+    <updated>2026-12-25T02:05:23+00:00</updated>
+    <content type="html"><![CDATA[<p>Milly Dunne, 28, is spending Christmas on the Rothera Research Station in Antarctica.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/crz66w6djndjo"/>
-    <summary>A chart from the Institute for Fiscal Studies (IFS) depicting disposable income over the past seven decades has lessons for politics in the coming years.</summary>
-    <published>2026-12-24T10:01:04+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cr3wg7yq36x7o"/>
+    <summary>Milly Dunne, 28, is spending Christmas on the Rothera Research Station in Antarctica.</summary>
+    <published>2026-12-25T02:05:23+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo</id>
-    <title>Take on BBC Sport's Christmas crossword</title>
-    <updated>2026-12-24T06:27:38+00:00</updated>
-    <content type="html"><![CDATA[<p>All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.
+    <id>https://www.bbc.co.uk/news/articles/c6vggln8l99do</id>
+    <title>Why are tensions high between the US and Cuba right now?</title>
+    <updated>2026-12-24T21:56:13+00:00</updated>
+    <content type="html"><![CDATA[<p>A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo"/>
-    <summary>All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.</summary>
-    <published>2026-12-24T06:27:38+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/c6vggln8l99do"/>
+    <summary>A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.</summary>
+    <published>2026-12-24T21:56:13+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo</id>
-    <title>In Pictures: Final and biggest supermoon of 2026 brightens night sky around the world</title>
-    <updated>2026-12-24T02:24:17+00:00</updated>
-    <content type="html"><![CDATA[<p>December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.
+    <id>https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o</id>
+    <title>Congo river floods kill dozens in Kinshasa</title>
+    <updated>2026-12-24T23:14:26+00:00</updated>
+    <content type="html"><![CDATA[<p>Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo"/>
-    <summary>December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.</summary>
-    <published>2026-12-24T02:24:17+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o"/>
+    <summary>Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.</summary>
+    <published>2026-12-24T23:14:26+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6999rjzyrnlo</id>
@@ -203,6 +203,16 @@ Many people take to the waters in mass organised swims.</summary>
     <published>2026-12-24T20:54:43+00:00</published>
   </entry>
   <entry>
+    <id>https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo</id>
+    <title>In Pictures: Final and biggest supermoon of 2026 brightens night sky around the world</title>
+    <updated>2026-12-24T02:24:17+00:00</updated>
+    <content type="html"><![CDATA[<p>December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo"/>
+    <summary>December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.</summary>
+    <published>2026-12-24T02:24:17+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o</id>
     <title>Flu cases in hospital ease but numbers remain high</title>
     <updated>2026-12-24T12:08:05+00:00</updated>
@@ -211,16 +221,6 @@ Many people take to the waters in mass organised swims.</summary>
     <link href="https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o"/>
     <summary>Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England.</summary>
     <published>2026-12-24T12:08:05+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/weather/articles/cknvvj7e4g8jo</id>
-    <title>Exceptionally mild Christmas puts century-old record at risk</title>
-    <updated>2026-12-24T13:22:02+00:00</updated>
-    <content type="html"><![CDATA[<p>Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/weather/articles/cknvvj7e4g8jo"/>
-    <summary>Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.</summary>
-    <published>2026-12-24T13:22:02+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c3j44v14x8wzo</id>
@@ -311,6 +311,16 @@ Many people take to the waters in mass organised swims.</summary>
     <link href="https://www.bbc.co.uk/sport/tennis/articles/cqj66kwld70do"/>
     <summary>Jack Draper decides against making a January comeback from injury at Australian Open.</summary>
     <published>2026-12-24T18:41:07+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo</id>
+    <title>Take on BBC Sport's Christmas crossword</title>
+    <updated>2026-12-24T06:27:38+00:00</updated>
+    <content type="html"><![CDATA[<p>All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo"/>
+    <summary>All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.</summary>
+    <published>2026-12-24T06:27:38+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/football/articles/c674480gm220o</id>

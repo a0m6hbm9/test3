@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-25T02:00:00+00:00</updated>
+  <updated>2026-12-25T02:45:23+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,33 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-25/here-s-what-s-in-the-china-chip-curbs-bill-trump-will-sign/107536620</id>
+    <title>Trump to sign bill restricting China's access to AI chips</title>
+    <updated>2026-12-25T02:45:23+00:00</updated>
+    <content type="html"><![CDATA[<p>US President Donald Trump says he will sign legislation tightening restrictions on China's access to advanced American AI chips.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-25/here-s-what-s-in-the-china-chip-curbs-bill-trump-will-sign/107536620"/>
+    <summary>US President Donald Trump says he will sign legislation tightening restrictions on China's access to advanced American AI chips.</summary>
+    <category term="World Politics"/>
+    <category term="Computer Science"/>
+    <published>2026-12-25T02:45:23+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-25/man-arrested-after-allegedly-ramming-two-police-vehicles-video/107536618</id>
+    <title>Dramatic footage shows ute ramming police vehicles in escape bid near Darwin</title>
+    <updated>2026-12-25T02:30:16+00:00</updated>
+    <author>
+      <name>Tilda Colling</name>
+    </author>
+    <content type="html"><![CDATA[<p>A 33-year-old man has been arrested after he allegedly rammed two unmarked police vehicles in the Palmerston CBD, with video capturing the incident.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-25/man-arrested-after-allegedly-ramming-two-police-vehicles-video/107536618"/>
+    <summary>A 33-year-old man has been arrested after he allegedly rammed two unmarked police vehicles in the Palmerston CBD, with video capturing the incident.</summary>
+    <category term="Crime"/>
+    <category term="Police"/>
+    <published>2026-12-25T02:30:16+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-25/christmas-quiz-tournament/107535316</id>
     <title>Who will reign supreme in our Christmas quiz tournament?</title>
@@ -36,12 +63,15 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-25/two-more-bodies-found-after-bicheno-boating-accident/107536568</id>
-    <title>Breaking: Two more bodies found after boating accident off Tasmania's coast</title>
+    <title>Five dead in Tasmanian boat accident as two more bodies found</title>
     <updated>2026-12-25T01:04:36+00:00</updated>
-    <content type="html"><![CDATA[<p>The bodies of two men have been found washed up on a shore after an extensive search for a missing recreational boat and its five occupants.
+    <author>
+      <name>Susan Oong</name>
+    </author>
+    <content type="html"><![CDATA[<p>The bodies of two men have been found washed up on a shore after an extensive search for a missing recreational boat and its five occupants, including three children.
 </p>]]></content>
     <link href="https://www.abc.net.au/news/2026-12-25/two-more-bodies-found-after-bicheno-boating-accident/107536568"/>
-    <summary>The bodies of two men have been found washed up on a shore after an extensive search for a missing recreational boat and its five occupants.</summary>
+    <summary>The bodies of two men have been found washed up on a shore after an extensive search for a missing recreational boat and its five occupants, including three children.</summary>
     <category term="Marine Incidents"/>
     <published>2026-12-25T01:04:36+00:00</published>
   </entry>
@@ -322,35 +352,6 @@
     <link href="https://www.abc.net.au/news/2026-12-25/news-quiz-december-25/107534428"/>
     <summary>Think you know what happened this week in the news? Test yourself and find out.</summary>
     <category term="Arts, Culture and Entertainment"/>
-    <published>2026-12-24T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-25/australia-new-zealand-boxing-day-test-melbourne-how-to-watch/107527480</id>
-    <title>How to watch and follow Australia and New Zealand in the Boxing Day Test</title>
-    <updated>2026-12-24T18:30:00+00:00</updated>
-    <content type="html"><![CDATA[<p>Australia and New Zealand are in Melbourne for the Boxing Day Test. Here's everything you need to know before the first ball.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-25/australia-new-zealand-boxing-day-test-melbourne-how-to-watch/107527480"/>
-    <summary>Australia and New Zealand are in Melbourne for the Boxing Day Test. Here's everything you need to know before the first ball.</summary>
-    <category term="Sport"/>
-    <category term="Cricket"/>
-    <published>2026-12-24T18:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-25/the-long-road-to-rebooting-harry-potter/107527768</id>
-    <title>The long and fraught road to rebooting Harry Potter</title>
-    <updated>2026-12-24T18:30:00+00:00</updated>
-    <author>
-      <name>Velvet Winter</name>
-    </author>
-    <content type="html"><![CDATA[<p>Hogwarts is opening its doors anew for the first time in 15 years, but some fans are still grappling with the author who created The Boy Who Lived.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-25/the-long-road-to-rebooting-harry-potter/107527768"/>
-    <summary>Hogwarts is opening its doors anew for the first time in 15 years, but some fans are still grappling with the author who created The Boy Who Lived.</summary>
-    <category term="Television"/>
-    <category term="Arts, Culture and Entertainment"/>
-    <category term="Movies"/>
-    <category term="Books"/>
     <published>2026-12-24T18:30:00+00:00</published>
   </entry>
 </feed>

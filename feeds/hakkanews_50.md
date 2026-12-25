@@ -460,7 +460,7 @@ AI伺服器、高速網通需求足強，帶動台灣PCB產業成長，台灣電
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgcs.hakkanews.tw%2F2026%2F12%2F2026-12-23-2026-1-0.webp&q=75"></div><p align="center"><em>記錄人物故事與產業變遷 新竹縣《細說峨眉》等3本新書亮相</em></p>
 
-<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-file-1797996938.webp?w=800&ssl=1&quality=70"></div><p align="center"><em>農業部農糧署鼓勵農民善用冬季農田休耕期間栽培綠肥作物，目前北部桃竹苗地區種植的向日葵陸續形成金黃色花海，成為冬季農田美景。農糧署提供</em></p>
+<div align="center"><img src="https://i0.wp.com/gcs.hakkanews.tw/2026/12/2026-12-23-file-1797996938.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>農業部農糧署鼓勵農民善用冬季農田休耕期間栽培綠肥作物，目前北部桃竹苗地區種植的向日葵陸續形成金黃色花海，成為冬季農田美景。農糧署提供</em></p>
 
 農業部農糧署為鼓勵農民善用冬季農田休耕期間栽培綠肥作物，每年免費提供種子，目前北部桃竹苗地區種植的向日葵、油菜等綠肥陸續形成金黃色花海，成為冬季農田美景；農民可至鄉（鎮、市）農會免費領取，種類包括油菜、埃及三葉草、苕子、向日葵及蕎麥等。
 

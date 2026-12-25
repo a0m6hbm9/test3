@@ -1,3 +1,17 @@
+### Christmas cheer arrives for hotels and restaurants
+
+*2026-12-25 10:57*
+
+Hong Kong’s hotels and restaurants are seeing a brisk trade over the Christmas festive season, according to indust...
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882804_1_20261225093857.jpg&q=75"></div>
+
+Restaurants are seeing their fair share of cash registers ringing this Christmas. File photo: RTHK
+
+Hong Kong’s hotels and restaurants are seeing a brisk trade over the Christmas festive season, according to industry representatives. The chairman of the Hong Kong Feast and Retreat Association, Edward Leung, said hotel occupancy rates had risen from last year, with bookings expected to top 90 percent over Christmas and New Year’s Day. Room rates have also surged by 10 to 15 percent year on year, he added, with rates on New Year’s Eve double those over Christmas, showing how much of a draw the Victoria Harbour fireworks are for revellers. Speaking on RTHK, Leung noted that five-star hotel buffets on both sides of Victoria Harbour were fully booked for two sittings, while more prominent Western restaurants in Central and Tsim Sha Tsui saw bookings rise by 10 to 15 percent. He said even Chinese restaurants – not traditionally associated with the Christmas atmosphere – have seen a boost in business. A large influx of mainland visitors is expected this weekend, he said, even though Christmas isn't a holiday across the border. “If we look back at Halloween not long ago, it fell on a weekend so the atmosphere was much richer,” Leung said. “This year, Christmas fell on a Friday. During the weekend that follows it, travellers from the mainland can come to Hong Kong after work without needing to take leave, so there will be more of them.” Various large-scale concerts running between Christmas and New Year’s Day will also be a big draw for travellers, Leung added. Simon Wong, president of the Hong Kong Federation of Restaurants and Related Trades, estimated that catering revenue on Christmas Eve had reached HK$350 million. “While this number is not a record – because during peak periods before the pandemic, we saw HK$430 million in revenue at one stage – HK$350 million is a relatively high figure since the end of the pandemic,” he said. “As for Christmas Day, the level of business done normally differs by around 10 percent from Christmas Eve, meaning revenue could reach around HK$320 million. "This is still an increase compared to last year.” Wong said locals accounted for around 88 percent of recent revenue for the catering sector and were more willing to spend towards the end of the year, partly thanks to government-held festive events across different districts. With cooler weather expected between Christmas and the New Year, he said hotpot and poon choi eateries will fare well. For the year as a whole, Wong said the catering sector saw a 10 percent boost in business compared to last year, with Western and themed restaurants performing better than Chinese eateries.
+
+
+---
 ### Wretched weather in US causes holiday travel chaos
 
 *2026-12-25 07:54*
@@ -609,15 +623,3 @@ The Philippine Senate and House of Representatives on Wednesday confirmed Presid
 Beijing says it fined two Japanese firms for illegally exporting large quantities of a critical mineral. File photo: Xinhua
 
 The Ministry of Commerce on Wednesday said that two Japanese-invested firms in China had been penalised for illegally exporting gallium, a strategic mineral subject to the country's export controls. The ministry launched investigations into Shin-Etsu (Changting) Technology Co., Ltd. and Ganzhou Santoku Rare Earth Industries Co., Ltd. in June and July 2026, respectively, over suspected violations of China's Export Control Law, a ministry spokesperson said in a statement. Investigations found that the two companies had circumvented China's export control measures and exported large quantities of gallium without authorisation, the statement said. In accordance with relevant laws and regulations, and taking into account the facts, nature, circumstances and severity of the violations, the ministry ordered the two companies to cease their illegal activities and confiscated their illegal gains. The two companies were fined approximately 445 million yuan and 73.55 million yuan, respectively. The cases concern only the individual companies involved in the violations and would not affect normal economic and trade ties between China and Japan, the spokesperson stressed, adding that foreign-invested enterprises that operate with integrity and abide by the law had nothing to worry about. All companies, domestic and foreign alike, must strictly comply with Chinese laws and regulations when doing business in China, the spokesperson said. (Xinhua)
-
-
----
-### Worker killed in Tseung Kwan O industrial accident
-
-*2026-12-23 15:07*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882585_1_20261223150751.jpg&q=75"></div>
-
-Police say the worker was certified dead at the construction site. File photo: RTHK
-
-A construction worker died on Wednesday after being caught in a crane at a work site on Pak Shing Kok Road in Tseung Kwan O, with photos showing that the crane's jib appeared to have snapped. Police were alerted to the incident at around 1.30pm. The man was certified dead at the scene. The Labour Department is investigating the case. In response to media enquiries, the Housing Department said foundation works for a public housing development were being carried out at the site, adding that it has ordered the contractor to suspend work and handle follow-up arrangements. The department said it is taking the incident seriously and will fully cooperate with the Labour Department's investigation.

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/en/</id>
   <title>RTHK English News (Hong Kong public broadcaster)</title>
-  <updated>2026-12-25T07:54:00+08:00</updated>
+  <updated>2026-12-25T10:57:00+08:00</updated>
   <author>
     <name>RTHK English News (Hong Kong public broadcaster)</name>
   </author>
@@ -10,6 +10,22 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>RTHK English News (Hong Kong public broadcaster) 自動轉載 ─ 授權：Copyright belongs to RTHK (Radio Television Hong Kong)及公眾</subtitle>
+  <entry>
+    <id>https://news.rthk.hk/rthk/en/component/k2/1882804-20261225.htm</id>
+    <title>Christmas cheer arrives for hotels and restaurants</title>
+    <updated>2026-12-25T10:57:00+08:00</updated>
+    <content type="html"><![CDATA[<p>Hong Kong’s hotels and restaurants are seeing a brisk trade over the Christmas festive season, according to indust...
+</p>
+<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882804_1_20261225093857.jpg&q=75"/>
+</p>
+<p>Restaurants are seeing their fair share of cash registers ringing this Christmas. File photo: RTHK
+</p>
+<p>Hong Kong’s hotels and restaurants are seeing a brisk trade over the Christmas festive season, according to industry representatives. The chairman of the Hong Kong Feast and Retreat Association, Edward Leung, said hotel occupancy rates had risen from last year, with bookings expected to top 90 percent over Christmas and New Year’s Day. Room rates have also surged by 10 to 15 percent year on year, he added, with rates on New Year’s Eve double those over Christmas, showing how much of a draw the Victoria Harbour fireworks are for revellers. Speaking on RTHK, Leung noted that five-star hotel buffets on both sides of Victoria Harbour were fully booked for two sittings, while more prominent Western restaurants in Central and Tsim Sha Tsui saw bookings rise by 10 to 15 percent. He said even Chinese restaurants – not traditionally associated with the Christmas atmosphere – have seen a boost in business. A large influx of mainland visitors is expected this weekend, he said, even though Christmas isn't a holiday across the border. “If we look back at Halloween not long ago, it fell on a weekend so the atmosphere was much richer,” Leung said. “This year, Christmas fell on a Friday. During the weekend that follows it, travellers from the mainland can come to Hong Kong after work without needing to take leave, so there will be more of them.” Various large-scale concerts running between Christmas and New Year’s Day will also be a big draw for travellers, Leung added. Simon Wong, president of the Hong Kong Federation of Restaurants and Related Trades, estimated that catering revenue on Christmas Eve had reached HK$350 million. “While this number is not a record – because during peak periods before the pandemic, we saw HK$430 million in revenue at one stage – HK$350 million is a relatively high figure since the end of the pandemic,” he said. “As for Christmas Day, the level of business done normally differs by around 10 percent from Christmas Eve, meaning revenue could reach around HK$320 million. "This is still an increase compared to last year.” Wong said locals accounted for around 88 percent of recent revenue for the catering sector and were more willing to spend towards the end of the year, partly thanks to government-held festive events across different districts. With cooler weather expected between Christmas and the New Year, he said hotpot and poon choi eateries will fare well. For the year as a whole, Wong said the catering sector saw a 10 percent boost in business compared to last year, with Western and themed restaurants performing better than Chinese eateries.
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/en/component/k2/1882804-20261225.htm"/>
+    <summary>Hong Kong’s hotels and restaurants are seeing a brisk trade over the Christmas festive season, according to indust...</summary>
+    <published>2026-12-25T10:57:00+08:00</published>
+  </entry>
   <entry>
     <id>https://news.rthk.hk/rthk/en/component/k2/1882778-20261225.htm</id>
     <title>Wretched weather in US causes holiday travel chaos</title>
@@ -743,19 +759,5 @@
     <link href="https://news.rthk.hk/rthk/en/component/k2/1882592-20261223.htm"/>
     <summary>The Ministry of Commerce on Wednesday said that two Japanese-invested firms in China had been penalised for illegally ex...</summary>
     <published>2026-12-23T15:26:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/en/component/k2/1882585-20261223.htm</id>
-    <title>Worker killed in Tseung Kwan O industrial accident</title>
-    <updated>2026-12-24T07:34:58.853273+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882585_1_20261223150751.jpg&q=75"/>
-</p>
-<p>Police say the worker was certified dead at the construction site. File photo: RTHK
-</p>
-<p>A construction worker died on Wednesday after being caught in a crane at a work site on Pak Shing Kok Road in Tseung Kwan O, with photos showing that the crane's jib appeared to have snapped. Police were alerted to the incident at around 1.30pm. The man was certified dead at the scene. The Labour Department is investigating the case. In response to media enquiries, the Housing Department said foundation works for a public housing development were being carried out at the site, adding that it has ordered the contractor to suspend work and handle follow-up arrangements. The department said it is taking the incident seriously and will fully cooperate with the Labour Department's investigation.
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/en/component/k2/1882585-20261223.htm"/>
-    <summary>A construction worker died on Wednesday after being caught in a crane at a work site on Pak Shing Kok Road in Tseung Kwa...</summary>
-    <published>2026-12-23T15:07:00+08:00</published>
   </entry>
 </feed>

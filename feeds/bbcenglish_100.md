@@ -78,19 +78,19 @@ Australians shared footage of the summer snowfall in the Snowy Mountains, home t
 
 
 ---
-### Congo river floods kill dozens in Kinshasa
-
-*2026-12-24 23:14*
-
-Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.
-
-
----
 ### Where's Santa? Trump answers kids' calls to Norad tracker
 
 *2026-12-24 22:55*
 
 The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.
+
+
+---
+### Exceptionally mild Christmas puts century-old record at risk
+
+*2026-12-24 13:22*
+
+Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.
 
 
 ---
@@ -110,35 +110,35 @@ From roads and supermarkets to GPs and dentists, here's all you need to know abo
 
 
 ---
-### The snow art Christmas scenes that have taken over part of Glasgow
+### As Bangladesh's ousted leader says she'll return any minute, people fear violence
 
-*2026-12-24 06:04*
+*2026-12-25 00:22*
 
-Lisa Good has created snow art for the windows of more than two dozen shops and homes.
-
-
----
-### Chris Mason: How a chart about disposable income helps explain politics now
-
-*2026-12-24 10:01*
-
-A chart from the Institute for Fiscal Studies (IFS) depicting disposable income over the past seven decades has lessons for politics in the coming years.
+Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.
 
 
 ---
-### Take on BBC Sport's Christmas crossword
+### A huge dinner, secret Santa and... penguins: How I'm spending Christmas in Antarctica
 
-*2026-12-24 06:27*
+*2026-12-25 02:05*
 
-All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.
+Milly Dunne, 28, is spending Christmas on the Rothera Research Station in Antarctica.
 
 
 ---
-### In Pictures: Final and biggest supermoon of 2026 brightens night sky around the world
+### Why are tensions high between the US and Cuba right now?
 
-*2026-12-24 02:24*
+*2026-12-24 21:56*
 
-December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.
+A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.
+
+
+---
+### Congo river floods kill dozens in Kinshasa
+
+*2026-12-24 23:14*
+
+Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.
 
 
 ---
@@ -150,19 +150,19 @@ Two astronauts floated outside for the urgent mission but could not disconnect o
 
 
 ---
+### In Pictures: Final and biggest supermoon of 2026 brightens night sky around the world
+
+*2026-12-24 02:24*
+
+December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.
+
+
+---
 ### Flu cases in hospital ease but numbers remain high
 
 *2026-12-24 12:08*
 
 Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England.
-
-
----
-### Exceptionally mild Christmas puts century-old record at risk
-
-*2026-12-24 13:22*
-
-Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.
 
 
 ---
@@ -235,6 +235,14 @@ Jake Paul is knocked out by former kickboxing world champion Cedric Doumbe befor
 *2026-12-24 18:41*
 
 Jack Draper decides against making a January comeback from injury at Australian Open.
+
+
+---
+### Take on BBC Sport's Christmas crossword
+
+*2026-12-24 06:27*
+
+All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.
 
 
 ---

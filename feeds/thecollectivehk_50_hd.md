@@ -46,31 +46,11 @@
 ---
 ### 温暖的平安夜　團體深水埗派飯向基層送暖
 
-*2026-12-24 23:18*
+*2026-12-24 23:18｜更新：2026-12-24 23:20｜集誌社記者*
 
 平安夜氣溫回暖，深水埗舊區入夜後依然人潮擁擠。福榮街一帶，玩具店及排檔燈火通明，掛滿聖誕飾物，吸引不少街坊及市民前來感受節日氣氛；另一邊，有教會義工走上街頭報佳音，亦有關心基層嘅團體於公園一帶派發熱飯與物資。在節日繁華與社區日常交織下，一曲詩歌、一盒飯菜，為這個不冷的冬夜添上幾分人情味。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DSC07233-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DSC07725-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DSC07062-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DSC07382-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DSC07270-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DSC06891-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DSC07862-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DSC06735-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DSC05257-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/DSC05733-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthecollectivehk.com%2Fwp-content%2Fuploads%2F2026%2F10%2FPayme.png&q=75"></div>
+標籤：圖輯、平安夜、聖誕節
 
 
 ---
@@ -118,27 +98,11 @@ _香港 IKEA 今在網站發重要通知，指物流供應商系統被入侵，�
 ---
 ### 圖輯｜燈光夢裡人
 
-*2026-12-24 13:12*
+*2026-12-24 13:12｜集誌社記者*
 
 燈裏面有人，在中區古蹟大館，有多項具節日氣氛的活動，其中《燈光夢裡人》，約 30 分鐘的演出，表演者踏上高蹺，燈光閃閃，為觀眾帶來結合高蹺、雜耍、街頭劇場的演出。
 
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_TaiKwun-1-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_TaiKwun-3-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_TaiKwun-4-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_TaiKwun-5-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_TaiKwun-6-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_TaiKwun-7-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_TaiKwun-8-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_TaiKwun-9-1024x683.jpeg"></div>
-
-<div align="center"><img src="https://thecollectivehk.com/wp-content/uploads/2026/12/20261223_TaiKwun-10-1024x683.jpeg"></div>
+標籤：圖輯、聖誕節
 
 
 ---

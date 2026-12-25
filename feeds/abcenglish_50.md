@@ -1,3 +1,23 @@
+### Trump to sign bill restricting China's access to AI chips
+
+*2026-12-25 02:45*
+
+US President Donald Trump says he will sign legislation tightening restrictions on China's access to advanced American AI chips.
+
+標籤：World Politics、Computer Science
+
+
+---
+### Dramatic footage shows ute ramming police vehicles in escape bid near Darwin
+
+*2026-12-25 02:30｜Tilda Colling*
+
+A 33-year-old man has been arrested after he allegedly rammed two unmarked police vehicles in the Palmerston CBD, with video capturing the incident.
+
+標籤：Crime、Police
+
+
+---
 ### Who will reign supreme in our Christmas quiz tournament?
 
 *2026-12-25 02:00*
@@ -18,11 +38,11 @@ While people in Bethlehem have celebrated with hopes for a better future after y
 
 
 ---
-### Breaking: Two more bodies found after boating accident off Tasmania's coast
+### Five dead in Tasmanian boat accident as two more bodies found
 
-*2026-12-25 01:04*
+*2026-12-25 01:04｜Susan Oong*
 
-The bodies of two men have been found washed up on a shore after an extensive search for a missing recreational boat and its five occupants.
+The bodies of two men have been found washed up on a shore after an extensive search for a missing recreational boat and its five occupants, including three children.
 
 標籤：Marine Incidents
 
@@ -225,23 +245,3 @@ Even though it debuted on December 20, 1946, it remains one of the most-watched 
 Think you know what happened this week in the news? Test yourself and find out.
 
 標籤：Arts, Culture and Entertainment
-
-
----
-### How to watch and follow Australia and New Zealand in the Boxing Day Test
-
-*2026-12-24 18:30*
-
-Australia and New Zealand are in Melbourne for the Boxing Day Test. Here's everything you need to know before the first ball.
-
-標籤：Sport、Cricket
-
-
----
-### The long and fraught road to rebooting Harry Potter
-
-*2026-12-24 18:30｜Velvet Winter*
-
-Hogwarts is opening its doors anew for the first time in 15 years, but some fans are still grappling with the author who created The Boy Who Lived.
-
-標籤：Television、Arts, Culture and Entertainment、Movies、Books

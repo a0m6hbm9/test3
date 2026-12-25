@@ -1,3 +1,125 @@
+### 上海取締無牌網約車：整治行動下誰得益？誰承擔變革成本？
+
+*2026-12-25 02:51｜余美霞*
+
+中國上海公布新修訂的出租車規定，重點清退無證網約車，懲治平台違規派單等行為，觸發社會兩極意見，當中有人關注被清退的網約車司機生計。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0e23/live/a956afd0-ffff-11f1-9dd3-d17218dbfb3b.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2019年11月6日：在上海國家會展中心舉行的第二屆中國國際進口博覽會（進博覽會）期間，計程車正在排隊等候。</em></p>
+
+中國上海公布新修訂的出租車 規定 ，首次將計程車與網約車納入同一法規規管，重點清退無證網約車，懲治平台違規派單等行為。
+
+新規定於12月20日實施，引發社會間兩極意見。受網約車競爭影響的出租車司機表示近期日收入破千元人民幣，終於迎來「春天」。但有市民反映叫車相當困難，嚴重影響出行，也有人關注被清退的網約車司機生計。
+
+上海交通部門公布的數據顯示，新例實施後，網約車在線車輛比同期下降一成許，估計約清退逾一萬輛無牌網約車，平均接駕時間增加28%。
+
+有學者向BBC中文指出，在經濟下行的大環境下，網約車行業是承接中高齡失業人口的安全網，認為修訂法規保障乘客安全「合理且必要」，但問題在於誰來承擔變革成本。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/87bc/live/67b4d150-0000-11f2-9dd3-d17218dbfb3b.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2019年8月31日 - 滴滴出行於中國上海舉行的世界人工智慧大會上亮相。</em></p>
+
+圖像加註文字， 中國上海公布新修訂的出租車規定，重點清退無證網約車，懲治平台違規派單等行為。
+
+新修訂的《上海市出租汽車條例》（下稱《條例》）於12月20日開始實施，這是上海首次將傳統出租車和網約出租車納入同一法規進行管理。
+
+根據新例，無證營運、平台違規派單及人車資料不符等行為均會受到處罰。以無證營運為例，未有取得俗稱「人牌」的駕駛員證可被罰款1千至5千元人民幣（下同）；未取得俗稱「車牌」的運輸證則可被罰款5千至5萬元。違規派單的平台則可被處以2萬至5萬元罰款。
+
+事實上，上海市自2016年起已明確規定，提供網約車服務的車輛及司機均須領取「車牌」和「人牌」。當時，上海要求車輛及司機亦須為「滬人滬車」——這一規定曾是中國各省市針對網約車中最嚴格的規定。
+
+不過，相關規定多年來未有嚴格執行。2018年有內地媒體 報導 ，當時記者假裝無證司機向網約車平台客服查詢登記流程，獲告知沒有證件也可以在平台接單，甚至有客服提醒司機避開機場、車站等有交通人員執法的地方。
+
+近年隨着就業市場變化，網約車行業及司機數量持續增加，市場供需失衡的問題亦逐漸浮現。大眾交通董事長楊國平2025年提交的人大建議中提到，上海網約車車輛運輸證達8.9萬張，但每日均實際營運車輛約11.3萬輛，相差約2.4萬輛。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/21db/live/990e7180-ffff-11f1-9dd3-d17218dbfb3b.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年10月11日，在中國上海的一處地鐵站內，乘客經過「滴滴豪華車」（DiDi Premier）的宣傳廣告。</em></p>
+
+圖像加註文字， 有學者分析，上海這次整治網約車執法力度和規模明顯加大，矛頭直接指向網約車平台。
+
+上海交通部門自2023年開始加大力度整頓行業，包括要求平台不得向無證的車輛及司機派單。同年7月，當局暫停受理新增「車證」申請。
+
+今年7月，上海 成立 叫車平台整治專案組，先後展開兩輪行動，打擊非法營運的車輛及追查平台違規行為。
+
+香港科技大學公共政策學部助理教授邢麟舟對BBC中文分析，上海這次整治網約車與以往最大不同，在於執法力度和規模明顯加大，矛頭更直接指向網約車平台。他形容行動「非常大規模、非常強力地針對（網約車）」。
+
+新規落地兩日，12月22日，上海市交通委員會公布已處罰享道出行、曹操出行、T3出行、陽光出行等十多家網約車平台，涉及旗下車輛未取得「車證」、線上下車輛資訊不一致等違規情況。罰款合共超過5000萬元人民幣（下同）。
+
+今年8月，上海交通管理部門再約談12間網約車平台，並就6月涉及479宗不合規車輛事件，對其罰款超過2,500萬元。
+
+邢麟舟指出，過去地方政府和平台之間形成一種默契：一定程度上容許非合規運力存在，以應付高峰時段的出行需求。面對亂象情況，政府主要透過約談平台要求整改，以及日常抽查和處罰個別非合規車輛來管理。
+
+但這次政府施加的壓力巨大，已直接影響市場供需，邢麟舟質疑大規模清退的必要性，並推測整治行動或許與地方財政壓力下的收入考量有關。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7fa2/live/eb7c0440-0000-11f2-9dd3-d17218dbfb3b.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2023年11月28日，在中國上海，一名滴滴（Didi）用戶透過該平台的網約車應用程式搭乘計程車</em></p>
+
+圖像加註文字， 新規定於12月20日實施，有市民反映叫車難，嚴重影響出行。
+
+來自浙江的小司在上海開了五年出租車。他向BBC中文表示，條例實施當日，他的日收入從平日的700元增至1,000元，形容是「上海出租車的春天來了」。
+
+小司今年39歲，他表示過去數年受網約車競爭影響，收入每年遞減。在他看來，不斷膨脹的非法網約車壓抑了合規司機的生計。
+
+目前上海活躍的打車平台約20多個。小司理解，平台為維持足夠運力需要大量司機，因此對無證司機睜一隻眼閉一隻眼。另一方面隨經濟下行，網約車平台又為吸引乘客打起價格戰，令行業不斷內卷。
+
+小司舉例，一段30公里的車程，「我們打錶的話能打到130元，網約車的話可能打個8、90元。」 根據 《2026年上海交通產業發展報告》，2025年上海網約車日均載客量為140.3萬車次，計程車日均載客則僅為33萬車次。
+
+小司記得，2020年剛到上海工作，平均開車每日收入約900元，但到2026年壓縮到6、700元。網約車帶來的影響也反映在租車費用上——由於越少人租車，月租車費也從五年前的8,000元降到6,000元。
+
+上海市交通委於23日表示，條例清退約一萬輛無牌網約車。小司樂見條例實施，認為市場正走向健康和正規。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/994f/live/26eb1fd0-0000-11f2-9dd3-d17218dbfb3b.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>穿着西裝的司機小司倚在一輛紅色的出租車上</em></p>
+
+圖像加註文字， 出租車司機小司表示新例實施後日收入增加，形容是「上海出租車的春天來了」。
+
+但另一方面，不少市民則感到不到政策的喜悅，大叫召車難。
+
+有網民在社交平台 表示 ，在攝氏1度的外灘等了快一小時才成功叫車，而接單的只有商務車，5公里路程的車資比平日高出三倍。另外有網民 分享 住得遠的同事在加班後打車，儘管剔選了所有車種，但等了一小時仍然打不到車。
+
+28歲的小露向BBC中文表示，近一周確實感受到叫車時間變長。她現職文員，最近兩周均要加班，由於其搭乘的公交車於晚上十點停駛，下班後一般打車回家。
+
+她留意到，接單司機距離自己的位置比以前遠，「可能會到兩三公里以外的車來接」。不過小露坦言，她的住所距離公司只有約兩公里的路程，雖然接單速度變慢，但還是接受範圍之內。
+
+作為乘客，小露支持政策「往合規方面走」。但她也認為政策來得過於突然，如果供給量未有補上，會對市民的日常生活產生影響。
+
+針對叫車困難問題，上海市交通委客運處處長王建軍 回應內地媒體 ，目前上海全市合法網約車有10萬多輛、計程車2萬多輛，認為可以滿足日常交通需求。交通部門已要求平台和企業加強運力調度。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/98f5/live/58c4a8f0-0000-11f2-9dd3-d17218dbfb3b.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>2024年2月24日：一名網約車司機同時操作五支手機，以便在上海挑選獲利最豐厚的乘車需求與訂單。</em></p>
+
+圖像加註文字， 疫情後，網約車行業成為緩衝失業人口的重點場域。
+
+在網民一片叫苦聲中，曾一度傳出上海近日累計清退約8萬輛違規車輛，雖然說法後被官方澄清不實，但數字仍引起外界對失業司機生計的擔憂。
+
+疫情後，網約車行業已成為緩衝失業人口的重點場域。首都經濟貿易大學勞動經濟學院副教授張成剛曾指出，網約車業進出門檻低，是一個「龐大而靈活的就業蓄水池」。
+
+紐西蘭惠靈頓維多利亞大學（Victoria University of Wellington）管理學院資深講師姚迪博士也向BBC中文指出，網約車已成為失業人士的一張非正式「安全網」。
+
+「有些人是為了工作的彈性而投入，另一些人則是別無選擇。」他說。
+
+根據一份由中國新就業形態研究中心於2025年 發布 、針對網約車司機就業的研究指出，截至2024年10月，全中國核發的網約車駕駛員證接近750萬張，比2020年增加159%。在超過5000位、分別來自13個省份的受訪者中，有77%人在是失業後入行，近63%人是家庭唯一工作支柱。
+
+如今他們再成為清退的一群。有網約車司機在社交平台表示，自己「一起床就失業了」。其附上的照片顯示，平台告知其因未有辦理「車證」，目前被限制出車。值得留意的是，上海早於2023年7月已暫停受理新增「車證」。被清退的網約車司機要重回市場，只能向持牌的企業或車隊租車。
+
+姚迪指出，部份人或會轉向如外賣及物流業等平台經濟，但相關領域競爭同樣激烈，「『不穩定性』只不過是從一個過度擁擠的行業，轉移到了另一個同樣擁擠的行業而已。」
+
+姚迪認同，保障乘客安全而修訂法規「合理且必要」，但重點的問題在於誰來承擔變革的成本。
+
+在他看來，平台受惠於龐大且具彈性的勞動力，如果平台曾默許違規營運，在轉型過程中也應分擔相應責任。而政府也應向司機與車輛提供「限時合規」的過渡安排，比如提供暫時性收入補貼，協助仍然負車貸或租賃合約的司機。
+
+上海是中國首個將出租車和網約車納入同一法規管理的省市。姚迪預計，類似的措施日後亦會擴展至其他省市。他指出，隨着市場飽和、監管趨嚴，以及自動駕駛技術發展，未來產業容納新進勞工的空間將會越來越小。
+
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ba71/live/fc2e1d60-ffff-11f1-9dd3-d17218dbfb3b.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一輛Uber的士在油站加油</em></p>
+
+圖像加註文字， 2025年10月，香港立法會三讀通過網約車條例草案，確立發牌與法定規管框架。
+
+香港過去十多年一直未有一套專門針對網約車的發牌制度，使網約車處在備受法律爭議的灰色地帶。去年10月，立法會三讀通過《網約車服務條例草案》，確立發牌與法定規管框架，部分條文於今年分階段生效。
+
+條例要求網約車平台、車輛及司機須各自領取牌照，並實行「人車綁定」。中國香港汽車會永遠榮譽會長李耀培對BBC中文估計，港府或曾參考上海經驗，看到人車分開管理衍生出的「黑市」及監管問題，而採取「人車綁定」做法。
+
+香港運輸署現時訂明網約車車輛發牌上限為一萬個，但據業界估計，現時有近三萬個兼職網約車司機。
+
+面對數字的落差，李耀培表示政策實施初期，政府需要考慮與的士業界取得平衡，「如果一開始無限量（提供）網絡車，的士行業一定受好大打擊」。他又指出，有關配額非絕對，未來會因應市場需要作調整。
+
+至於部分司機可能因新配額不足被迫退場，網約車平台Uber 早前指 ，已推出包括車輛貸款方案等系列支援措施，協助司機過渡。
+
+標籤：中國、汽車工業、交通運輸、亞洲
+
+
+---
 ### 中國「想你」路牌遭官媒批評 網紅打卡能否真正帶動旅遊？
 
 *2026-12-24 11:11｜鄭佩珊*
@@ -28,7 +150,7 @@
 
 推廣深度旅遊的「活現香港」共同創辦人陳智遠也表示，打卡本身是一種中性的旅遊宣傳工具，旅客希望拍照留念亦屬自然。他指出，任何旅遊巿場也要照顧不同需求，有較大的群眾偏好休閒或「不追求深度」的方式旅遊，類似的宣傳方式並非中國獨有，世界各地亦曾出現「I Love（城市名稱）」等類似標語。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F341a%2Flive%2F32bc23c0-ff85-11f1-83aa-1be806eb3ef7.png.webp&q=75"></div><p align="center"><em>李恒云憶述，幾年前曾到雲南旅遊，也拍過類似路牌，但真正吸引重遊當地的是其文化及歷史氛圍。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/341a/live/32bc23c0-ff85-11f1-83aa-1be806eb3ef7.png.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>李恒云憶述，幾年前曾到雲南旅遊，也拍過類似路牌，但真正吸引重遊當地的是其文化及歷史氛圍。</em></p>
 
 圖像加註文字， 李恒云憶述，幾年前曾到雲南旅遊，也拍過類似路牌，但真正吸引重遊當地的是其文化及歷史氛圍。
 
@@ -244,7 +366,7 @@
 
 這些活動的目的各有不同，有的聚焦食品安全，有的關注騎手的工作環境，也有的了解騎手的配送工作流程，包括如何使用充電樁等細節。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fcc2f%2Flive%2F229a6900-feb0-11f1-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>外賣取餐口前幾位外賣員在拿餐</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/cc2f/live/229a6900-feb0-11f1-b462-6bbda1ac84cb.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>外賣取餐口前幾位外賣員在拿餐</em></p>
 
 外賣配送是中國平台經濟迅速擴張下形成的重要就業市場。在當下經濟增長放緩、許多年輕人難以找到穩定工作的背景下，這些工作相對容易進入，為不少人提供了收入來源。
 
@@ -276,7 +398,7 @@
 
 姚迪說，官員或許能夠親身感受到送餐倒數計時帶來的壓力，但他們不太可能在短短兩星期內，弄清楚為甚麼一名經驗豐富、評分出色的外賣員，突然收到較少訂單。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa02c%2Flive%2F3db13980-feb0-11f1-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>一位睡著的外賣員</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a02c/live/3db13980-feb0-11f1-83aa-1be806eb3ef7.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一位睡著的外賣員</em></p>
 
 平台並非沒有回應外界對騎手工作條件的關注。
 
@@ -396,7 +518,7 @@
 
 台灣外交部同日稱 ：「黎智英案正凸顯中國在香港推動所謂的『一國兩制』徹底失敗⋯⋯司法淪為政治打壓、清算異己的工具。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5b62%2Flive%2Fd9bdd4f0-ff96-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>配戴頭盔與防護裝甲的警員在香港瑪麗醫院急症室外佈防（22/12/2026）</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5b62/live/d9bdd4f0-ff96-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>配戴頭盔與防護裝甲的警員在香港瑪麗醫院急症室外佈防（22/12/2026）</em></p>
 
 圖像加註文字， 黎智英入院治療消息傳出後，警察在據稱其身處的香港瑪麗醫院外加強佈防。
 
@@ -780,7 +902,7 @@ PA Media
 
 糖分與脂肪大舉入侵，膳食纖維卻缺席——營養師與私人教練解析，這幾週的放縱飲食會對我們的身體造成什麼影響。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F0172%2Flive%2F6bc586e0-fdf8-11f1-aeca-836e7cd560a6.jpg.webp&q=75"></div><p align="center"><em>香港一場家庭聖誕派對上，在放滿食物的餐桌前，一位男生（右）在切烤火雞，四位女生站在餐桌後，其中一人（左三）手抱一頭柯基犬，另外兩位女生與狗狗玩耍</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/0172/live/6bc586e0-fdf8-11f1-aeca-836e7cd560a6.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>香港一場家庭聖誕派對上，在放滿食物的餐桌前，一位男生（右）在切烤火雞，四位女生站在餐桌後，其中一人（左三）手抱一頭柯基犬，另外兩位女生與狗狗玩耍</em></p>
 
 圖像加註文字， 聖誕節前後容易大餐連場，節後便有些關於身體要考慮的事情。
 
@@ -804,7 +926,7 @@ PA Media
 
 她說：「我通常會建議大家在沒有節日活動的日子，盡量維持一個實際可行、相對健康的生活日常。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fea4d%2Flive%2F9e0ffee0-f895-11f1-bf9a-b5a2f62eb40e.jpg.webp&q=75"></div><p align="center"><em>一名年輕女子正拿著一個大三明治在吃，旁邊的桌上放著一杯啤酒。畫面中有一個角落。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ea4d/live/9e0ffee0-f895-11f1-bf9a-b5a2f62eb40e.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一名年輕女子正拿著一個大三明治在吃，旁邊的桌上放著一杯啤酒。畫面中有一個角落。</em></p>
 
 圖像加註文字， 心理治療師埃洛伊絲·斯金納（Eloise Skinner）表示，大家不應該因為聖誕期間暫時放下日常生活而感到內疚。
 
@@ -824,7 +946,7 @@ PA Media
 
 她說：「最重要的是，不要再給自己施加壓力，要求自己維持完美的生活規律，因為現實是這段時間大概不可能做到完美。」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3d4d%2Flive%2Fff650ae0-f0a8-11f1-bc8d-79584d2d9d2b.jpg.webp&q=75"></div><p align="center"><em>勞倫·貝恩斯（Lauren Baines） 穿著一套同色系的棕色健身服，站在白牆前微笑。她身旁的長椅上放著三個啞鈴和一瓶水。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3d4d/live/ff650ae0-f0a8-11f1-bc8d-79584d2d9d2b.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>勞倫·貝恩斯（Lauren Baines） 穿著一套同色系的棕色健身服，站在白牆前微笑。她身旁的長椅上放著三個啞鈴和一瓶水。</em></p>
 
 圖像加註文字， 創立「Strong Mommas Club」的私人教練勞倫·貝恩斯（Lauren Baines）說只是休息幾天，身體通常不會出現明顯變化。
 
@@ -850,7 +972,7 @@ PA Media
 
 她指出，即使已經有幾星期沒有運動，也不代表大家需要在一月到健身室補回失去的時間。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F06d0%2Flive%2F124a0c20-e73d-11f1-8294-033bd8ee7e95.jpg.webp&q=75"></div><p align="center"><em>海澤·肖爾（Hazel Shore）留著一頭棕色長髮，正對著鏡頭微笑。她穿著粉色上衣，畫面中可見她肩膀以上的部位。背景經過模糊處理。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/06d0/live/124a0c20-e73d-11f1-8294-033bd8ee7e95.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>海澤·肖爾（Hazel Shore）留著一頭棕色長髮，正對著鏡頭微笑。她穿著粉色上衣，畫面中可見她肩膀以上的部位。背景經過模糊處理。</em></p>
 
 圖像加註文字， 營養師海澤爾·肖爾（Hazel Shore）表示，1月份你不需要進行排毒或淨化療程。
 
@@ -874,7 +996,7 @@ PA Media
 
 BBC表示，旗下波斯語服務部門的記者及其家人面臨日益加劇的威脅。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4f63%2Flive%2F73deaf30-ff7b-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>BBC倫敦廣播大廈內的波斯語電視直播室（資料圖片）</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/4f63/live/73deaf30-ff7b-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>BBC倫敦廣播大廈內的波斯語電視直播室（資料圖片）</em></p>
 
 圖像加註文字， 伊朗先後將BBC波斯語列為「敵對媒體」和「恐怖份子」。
 
@@ -898,7 +1020,7 @@ BBC亦詳細列出2026年針對BBC波斯語記者的事件，包括：
 
 BBC亦表示，這些記者在伊朗的家人受到騷擾，目的是試圖影響BBC的新聞報導，或迫使記者返回伊朗。當局亦已下令沒收流亡海外的伊朗記者的資產。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa4c5%2Flive%2F2f6e4760-ff7c-11f1-8061-f1fe7bbd3e63.jpg.webp&q=75"></div><p align="center"><em>兩位女士走過BBC倫敦新廣播大俠正門廣場，背景是BBC台徽（16/12/2026）</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a4c5/live/2f6e4760-ff7c-11f1-8061-f1fe7bbd3e63.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>兩位女士走過BBC倫敦新廣播大俠正門廣場，背景是BBC台徽（16/12/2026）</em></p>
 
 圖像加註文字， BBC表示，網上出現針對BBC波斯語員工「前所未有」的死亡威脅。
 
@@ -916,7 +1038,7 @@ BBC國際部法律顧問珍妮弗·羅賓遜（Jennifer Robinson）表示，「�
 
 自2006年起，BBC波斯語網站一直遭伊朗當局封鎖。伊朗官方禁止播放外國電視頻道，而BBC波斯語衛星電視的訊號亦經常受到干擾。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0dxmsbm.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 報導伊朗：BBC波斯語要付出怎樣的代價？</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0dxmsbm.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 報導伊朗：BBC波斯語要付出怎樣的代價？</em></p>
 
 BBC表示 ，由於員工面臨「持續而且往往不斷升級的危險」，他們並不駐守伊朗。
 
@@ -942,7 +1064,7 @@ BBC已聯絡伊朗外交部及其駐倫敦大使館，請其置評。
 
 從微小粒子到遠古沉船，今年的科學探索帶來了不少令人振奮的新發現。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5243%2Flive%2F4dc14cf0-f872-11f1-aaf2-df08abe20933.jpg.webp&q=75"></div><p align="center"><em>從太空拍攝的照片中，佈滿隕石坑的月球表面佔據畫面一半。月球後方的地球呈新月形，大部分被陰影籠罩，畫面其餘部分一片漆黑。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5243/live/4dc14cf0-f872-11f1-aaf2-df08abe20933.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>從太空拍攝的照片中，佈滿隕石坑的月球表面佔據畫面一半。月球後方的地球呈新月形，大部分被陰影籠罩，畫面其餘部分一片漆黑。</em></p>
 
 圖像加註文字， 美國太空總署（NASA）具有歷史意義的「阿提米絲二號」任務，將四名太空人送往月球背面，再安全返回地球。
 
@@ -952,7 +1074,7 @@ BBC已聯絡伊朗外交部及其駐倫敦大使館，請其置評。
 
 以下是我們對今年七大科學突破的回顧。文章最後還將獨家揭曉一項新發現的命名結果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Ff45b%2Flive%2Fd7503a50-f7d5-11f1-8195-9b194497d3ab.jpg.webp&q=75"></div><p align="center"><em>一名戴着口罩的科學家透過放大鏡，使用筆形電動工具分析一個陶罐。她留着棕色長髮，身穿黑色上衣和白色實驗袍。橙色陶罐表面佈滿白色沉積物和黑色痕跡。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/f45b/live/d7503a50-f7d5-11f1-8195-9b194497d3ab.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一名戴着口罩的科學家透過放大鏡，使用筆形電動工具分析一個陶罐。她留着棕色長髮，身穿黑色上衣和白色實驗袍。橙色陶罐表面佈滿白色沉積物和黑色痕跡。</em></p>
 
 圖像加註文字， 沉船上的部分陶罐仍留有當年盛載物品的殘餘物。
 
@@ -966,7 +1088,7 @@ BBC已聯絡伊朗外交部及其駐倫敦大使館，請其置評。
 
 這較中國的夏朝（約前2070年至約前1600年）更古老，夏朝是中國歷史記載的第一個中原部族世襲制朝代。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F10a3%2Flive%2Fa6682c30-f7cc-11f1-a177-cdd300155b36.jpg.webp&q=75"></div><p align="center"><em>「阿提米絲二號」的四名太空人：瑞德·懷斯曼（Reid Wiseman）、維克多·格洛弗（Victor Glover）、克里斯蒂娜·科赫（Christina Koch）和傑里米·漢森（Jeremy Hansen）。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/10a3/live/a6682c30-f7cc-11f1-a177-cdd300155b36.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>「阿提米絲二號」的四名太空人：瑞德·懷斯曼（Reid Wiseman）、維克多·格洛弗（Victor Glover）、克里斯蒂娜·科赫（Christina Koch）和傑里米·漢森（Jeremy Hansen）。</em></p>
 
 圖像加註文字， 「阿提米絲二號」的四名太空人：瑞德·懷斯曼（Reid Wiseman）、維克多·格洛弗（Victor Glover）、克里斯蒂娜·科赫和傑里米·漢森（Jeremy Hansen）。
 
@@ -992,7 +1114,7 @@ BBC已聯絡伊朗外交部及其駐倫敦大使館，請其置評。
 
 研究人員透過錄音、拍攝照片和詳細的基因分析，最終確認這種生性害羞的動物是一個獨立物種。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pkgrpx.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， BBC科學事務記者帕拉布·戈什（Pallab Ghosh）解釋甚麼是「仄米尺度宇宙」。（英文影片）</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pkgrpx.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， BBC科學事務記者帕拉布·戈什（Pallab Ghosh）解釋甚麼是「仄米尺度宇宙」。（英文影片）</em></p>
 
 科學家探測到來自人類迄今探索過的最小自然尺度的訊號。這個極微小的世界被稱為「仄米尺度宇宙」（zeptoverse）。
 
@@ -1004,7 +1126,7 @@ BBC已聯絡伊朗外交部及其駐倫敦大使館，請其置評。
 
 這是因為根據部分理論，粒子可能在如此微小的尺度上與暗物質產生相互作用。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F890a%2Flive%2F04649ee0-fea8-11f1-b462-6bbda1ac84cb.png.webp&q=65"></div><p align="center"><em>一幅展示南極洲冰層下地面海拔高度的地圖。藍色區域代表低於海平面的陸地，棕色區域則代表高於海平面的陸地。大片區域位於海平面以下，尤其是南極洲西部。新地圖更詳細地揭示冰層下隱藏的地貌，並附有當今世界其他地區類似地貌的照片，包括阿爾卑斯山式的山脈、被冰川侵蝕形成的深谷切割的高原，以及平坦的平原。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/890a/live/04649ee0-fea8-11f1-b462-6bbda1ac84cb.png.webp?w=800&ssl=1&quality=55"></div><p align="center"><em>一幅展示南極洲冰層下地面海拔高度的地圖。藍色區域代表低於海平面的陸地，棕色區域則代表高於海平面的陸地。大片區域位於海平面以下，尤其是南極洲西部。新地圖更詳細地揭示冰層下隱藏的地貌，並附有當今世界其他地區類似地貌的照片，包括阿爾卑斯山式的山脈、被冰川侵蝕形成的深谷切割的高原，以及平坦的平原。</em></p>
 
 圖像加註文字， 南極洲的冰層下隱藏着各種不同的地貌。
 
@@ -1024,7 +1146,7 @@ BBC已聯絡伊朗外交部及其駐倫敦大使館，請其置評。
 
 布魯姆指出，藝術創作和抽象思維能力其實自人類起源於非洲之時，就已是人類與生俱來的特質。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdc3b%2Flive%2F74593a30-f7d7-11f1-81eb-0b0948ae7bf8.jpg.webp&q=75"></div><p align="center"><em>粉紅色海藻的特寫，其細長而帶有條紋的枝條向上伸展，並分出多個枝杈。</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/dc3b/live/74593a30-f7d7-11f1-81eb-0b0948ae7bf8.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>粉紅色海藻的特寫，其細長而帶有條紋的枝條向上伸展，並分出多個枝杈。</em></p>
 
 圖像加註文字， 為這種海藻舉行的命名比賽，收到「康沃爾海上煙肉」（Cornish Sea Bacon）和「海藻藻臉」（Weedy McWeedface）等別出心裁的提議。
 
@@ -1115,244 +1237,6 @@ DNA檢測證實，這份現已由英國自然歷史博物館收藏的樣本，�
 他說：「雖然（中東呼吸綜合徵）病情更為嚴重，但其傳播能力亦遠低於新冠病毒。因此，儘管這種病毒在十多年前已被發現，全球在這段期間仍然只有2649宗確診病例。」
 
 標籤：中國、Mers virus、Respiratory diseases、病毒、Infectious disease、健康衛生、亞洲、新疆、醫療急診、醫學研究
-
-
----
-### 克林伊斯威特（Clint Eastwood）生平：從「無名客」到美國影壇巨擘
-
-*2026-12-23 09:01*
-
-伊斯特伍德帶領西部片復興，並證明自己在幕後執導同樣成就斐然。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa015%2Flive%2F321e2400-fe9e-11f1-a986-a1980be45793.jpg.webp&q=75"></div><p align="center"><em>2017年5月21日，法國戛納（康城），第70屆戛納電影節電影大師班，導演克林特·伊斯特伍德抵達現場</em></p>
-
-圖像加註文字， 「演而優則導」——克林特·伊斯特伍德（Clint Eastwood）如此渡過了人生96個寒暑。
-
-過去60年來多部深受觀眾喜愛的電影的主演克林特·伊斯特伍德（Clint Eastwood；克林·伊斯威特／奇連·伊士活）在美國加州家中逝世，享年96歲。
-
-伊斯特伍德早年憑藉《黃金三鏢客》（The Good, the Bad and the Ugly；黃昏三鏢客／獨行俠決鬥地獄門）等意大利式西部片，以及在《骯髒的哈里》（Dirty Harry；緊急追捕令／辣手神探）系列電影中飾演警探而成名，其後在晚年以導演身份贏得奧斯卡獎。
-
-導演史蒂文·斯皮爾伯格（Steven Spielberg；史蒂芬·史匹柏／史提芬·史匹堡）表示，伊斯特伍德拍出了過去55年來一些最出色的電影，並形容他在執導時所作的選擇「毫不費力」。阿諾·史瓦辛格（Arnold Schwarzenegger；阿諾·史瓦辛格／阿諾·舒華辛力加）向這位後來成為他好友的影壇巨星致敬，並說伊斯特伍德的經典台詞「動手吧，讓我有藉口收拾你」（Go ahead, make my day），啟發了他也想尋找類似的經典一句話台詞。
-
-在伊斯特伍德職業生涯大部分時間與他合作的華納兄弟影業（Warner Brothers）表示，他對美國電影產生了深遠而持久的影響。
-
-BBC記者山姆·伍德豪斯（Sam Woodhouse）回顧他的一生。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9754%2Flive%2F09e52db0-f3c4-11f1-a11e-7d1d67700488.png.webp&q=75"></div><p align="center"><em>水平分隔線</em></p>
-
-好萊塢（Hollywood；荷里活）向來星光熠熠，但克林特·伊斯特伍德（Clint Eastwood）堪稱影壇傳奇。
-
-在那些低成本的意大利式西部片中，他幾乎不發一言，卻塑造了一個從此成為其標誌的角色：沉默寡言、意志堅定、遊走於道德灰色地帶的正義鬥士。
-
-後來，在《骯髒的哈里》（Dirty Harry）系列電影中，他為了一心追捕那些即將命喪黃泉的壞人，不惜踐踏正當法律程序。
-
-伊斯特伍德於12月22日星期二逝世，享年96歲。作為演員，他是繼約翰·韋恩（John Wayne；尊·榮）之後，銀幕上最出色的神槍手。
-
-在橫跨70年的演藝生涯中，他亦成為美國戰後最偉大的導演之一，執導過《不可饒恕》（Unforgiven；殺無赦／豪情蓋天）、《神秘河》（Mystic River；神秘河流／懸河殺機）、《百萬寶貝》（Million Dollar Baby；登峰造擊／擊情）和《硫磺島的來信》（Letters from Iwo Jima；來自硫磺島的信／硫磺島戰書）等電影。
-
-他的代表在聲明中表示：「他在加州卡梅爾（Carmel, California）的牧場安詳離世。牧場坐落於連綿起伏的山丘之間，周圍有古老的橡樹、草莓樹和松樹。」
-
-他身後留下八名子女、九名孫輩，以及妹妹珍妮·伯恩哈特（Jeanne Bernhardt）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F47ce%2Flive%2Ff86baa20-fc64-11f0-b7e1-afb6d0884c18.jpg.webp&q=75"></div><p align="center"><em>1966年，克林特·伊斯特伍德在《黃昏三鏢客》（《獨行俠決鬥地獄門》）片場以戲中角色造型亮相</em></p>
-
-圖像加註文字， 克林特·伊斯特伍德憑藉1966年的《黃金三鏢客》（《黃昏三鏢客》／《獨行俠決鬥地獄門》）等電影躍升為影壇巨星。
-
-克林頓·伊斯特伍德二世（Clinton Eastwood Jr），1930年5月31日生於舊金山（San Francisco；三藩市）。
-
-他的父親是一名四處謀生的工廠工人，為了尋找工作，一家人不斷搬家。
-
-年輕的克林特曾就讀奧克蘭技術高中（Oakland Technical High School），後來輟學，先後當過救生員、雜貨店店員和高爾夫球僮。
-
-1951年，朝鮮戰爭（韓戰）正值高峰，他被徵召入伍，加入美國陸軍。由於具備救生員技能，他被派駐加州一個陸軍基地。
-
-機緣巧合下，一名正在基地拍攝電影的環球影業高層注意到他，並邀請他參加試鏡。
-
-電影公司對他的俊朗外貌和6呎4吋（193厘米）的高大身材印象深刻，於是向他提供合約，並資助他上戲劇課。
-
-伊斯特伍德曾在多部作品中客串演出，包括在電視西部劇《獨行俠》（Maverick）中擔任客串角色，但他發現好角色始終難求。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa1fb%2Flive%2F17e5d4c0-fc65-11f0-b7e1-afb6d0884c18.jpg.webp&q=75"></div><p align="center"><em>1986年4月9日，克林特·伊斯特伍德在加州卡梅爾發表當選感言時，舉起一件印有「克林特，我們的市長」標語的T恤</em></p>
-
-圖像加註文字， 伊斯特伍德曾經從政，在他定居的加州卡梅爾市擔任市長。
-
-他的突破出現在1958年，當時他獲選在電視西部劇《皮鞭》（Rawhide）中飾演羅迪·耶茨（Rowdy Yates）。
-
-《皮鞭》的拍攝日程十分艱辛，經常每星期拍攝六天，每天長達12小時。
-
-在長達八季的劇集中，耶茨這名性格衝動的年輕趕牛人，在美國西部荒野經歷乾旱平原、狼群和匪徒的考驗，最終成長為經驗豐富的趕牛隊領隊。
-
-1963年，隨着《皮鞭》的人氣開始下滑，伊斯特伍德獲介紹認識當時寂寂無名的意大利導演賽爾喬·萊昂內（Sergio Leone；塞吉歐·李昂尼／沙治奧·里昂）。
-
-萊昂內正為一部計劃在西班牙拍攝的新類型西部片選角。他此前已接觸多位好萊塢大明星，但預算不足以支付他們要求的片酬。
-
-這是電影史上一個關鍵時刻。對伊斯特伍德而言，這也是擺脫一向飾演沉悶正派角色的機會。
-
-他說：「在《皮鞭》中，我實在厭倦了扮演那種傳統的白帽英雄。」
-
-「那種會親吻老太太和狗、對所有人都和善的英雄。我決定是時候當個反英雄了。」
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Feaf0%2Flive%2Fcec94610-8162-11ef-a217-b780a227dde7.jpg.webp&q=75"></div><p align="center"><em>1956年，擔任游泳教練的克林特·伊斯特伍德留影</em></p>
-
-圖像加註文字， 伊斯特伍德在成為演員前曾擔任游泳教練。
-
-圖像來源， Michael Ochs Archive via Getty Images
-
-在《荒野大鏢客》（A Fistful of Dollars；獨行俠連環奪命槍）中，那個會向女士脫帽致意、儀容整潔的英雄，換成了一名鬍子拉碴、沉默寡言、眼神冷酷的殺手。
-
-在追求正義的渴望驅使下，這名「無名客」來到一座荒涼小鎮，隨之而來的是死亡人數急劇上升。
-
-伊斯特伍德親自設計了這個角色的鮮明造型，包括披上斗篷、叼着抽了一半的雪茄，儘管他本人並不吸煙。
-
-萊昂內其後在兩部成功的續作《黃昏雙鏢客》（For a Few Dollars More；獨行俠江湖伏霸）和《黃金三鏢客》（The Good, the Bad and the Ugly；黃金三鏢客／獨行俠決鬥地獄門）中，再次採用這個角色。
-
-這些電影並未贏得所有影評人的青睞，卻讓伊斯特伍德躋身美國最具票房號召力的明星之列。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F330c%2Flive%2F17cb0300-06e6-11ef-9379-773dc9faaa31.jpg.webp&q=75"></div><p align="center"><em>1962年，克林特·伊斯特伍德在《皮鞭》中飾演羅迪·耶茨</em></p>
-
-圖像加註文字， 1962年，克林特·伊斯特伍德在《皮鞭》中飾演羅迪·耶茨。
-
-圖像來源， Moviepix via Getty Images
-
-到了1968年拍攝《吊人索》（Hang 'Em High；獨行俠殲虎屠龍）時，他已賺得足夠資金，成立自己的製作公司 Malpaso。
-
-Malpaso 在西班牙語中意為「錯誤的一步」，呼應了當年伊斯特伍德接演「無名客」時，其經理人認為這對他的事業是「錯誤的一步」的反應。
-
-在1960年代結束前，伊斯特伍德已主演《黑街喋血》（Coogan's Bluff；獨行鐵金剛）、《血染雪山堡》（Where Eagles Dare），以及風格與他過往作品頗不相稱的歌舞片《長征萬寶山》（Paint Your Wagon；金剛嶺雙龍會）。
-
-1971年上映的《迷霧追魂》（Play Misty for Me；飛來艷福閻王帖）是他的導演處女作。他在片中飾演一名遭精神失常女歌迷跟蹤騷擾的電台唱片騎師。
-
-同年，伊斯特伍德最令人難忘的角色之一也隨之誕生：特立獨行的警察哈利·卡拉漢（Harry Callahan）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F93ec%2Flive%2F5b7028f0-8162-11ef-a217-b780a227dde7.jpg.webp&q=75"></div><p align="center"><em>克林特·伊斯特伍德在《骯髒的哈里》中舉槍瞄準</em></p>
-
-圖像加註文字， 《骯髒的哈里》在影評和票房方面均取得成功。
-
-圖像來源， Silver Screen Collection via Getty Images
-
-在《骯髒的哈里》中，伊斯特伍德飾演一名對司法官僚程序缺乏耐性的警員，深信手中的史密斯威森點44口徑馬格南（Smith & Wesson .44 Magnum）左輪手槍，比法律程序更能有效對付罪犯。
-
-這部電影在票房和影評方面均取得成功，衍生出四部續集，以及一連串模仿之作。
-
-《荒野浪子》（High Plains Drifter；獨行俠紅屋殲霸）是他首部執導的西部片。故事帶有超自然元素，觀眾始終無法確定那名復仇英雄是否鬼魂。這種手法後來在《蒼白騎士》（Pale Rider；單槍匹馬闖龍潭）中再次出現。
-
-在《永不低頭》（Every Which Way but Loose；辣手硬漢勾心拳）中，伊斯特伍德飾演一名徒手拳擊手，而他人生中最好的朋友竟是一隻紅毛猩猩。
-
-這部輕鬆喜劇亦由他當時的伴侶桑德拉·洛克（Sondra Locke；辛丹·洛克）主演。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F062b%2Flive%2F56ef8d60-8163-11ef-a217-b780a227dde7.jpg.webp&q=75"></div><p align="center"><em>克林特·伊斯特伍德與他在《永不低頭》中的紅毛猩猩搭檔</em></p>
-
-圖像加註文字， 克林特·伊斯特伍德在《永不低頭》中的搭檔是一隻紅毛猩猩。
-
-圖像來源， Corbis via Getty Images
-
-洛克也參演了《西部執法者》（The Outlaw Josey Wales；逃亡大決鬥／獨行俠大復仇），這部電影廣受影評人讚賞，有人認為伊斯特伍德應獲奧斯卡獎提名。
-
-然而，他又等了17年才獲得美國電影藝術與科學學院肯定，在1993年的奧斯卡頒獎典禮上，憑《不可饒恕》奪得兩座金像獎。
-
-他獲得的獎項是最佳電影和最佳導演。儘管他是那個時代最具魅力的銀幕偶像，卻從未贏得最佳男主角獎。
-
-不過，憑藉這些勝利，伊斯特伍德得以在往後的電影項目中爭取創作主導權，並以導演身份作出更個人化、更多元的選擇。
-
-他執導的音樂家查理·帕克（Charlie Parker）傳記電影《菜鳥帕克》（Bird；八哥傳／天裊）獲得影評界讚賞，也反映了伊斯特伍德本人對爵士樂和藍調音樂的濃厚興趣。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb827%2Flive%2F539c0ab0-8165-11ef-a217-b780a227dde7.jpg.webp&q=75"></div><p align="center"><em>1971年，克林特·伊斯特伍德與兒子凱爾（Kyle）合影</em></p>
-
-圖像加註文字， 1971年，克林特·伊斯特伍德與兒子凱爾（Kyle）合影。
-
-圖像來源， The Chronicle Collection via Getty Images
-
-1990年代是他廣受影評界肯定的黃金時期。
-
-他的作品包括愛情片《廊橋遺夢》（The Bridges of Madison County；麥迪遜之橋），以及懸疑片《午夜善惡花園》（Midnight in the Garden of Good and Evil；熱天午夜之慾望地帶／迷離後花園）。
-
-2004年獲奧斯卡提名的《神秘河》是他執導的第24部長片，再次獲得好評和觀眾支持。
-
-有些人認為，這部電影是伊斯特伍德對早期作品中暴力元素的一種反思，以細膩手法探討悲傷與復仇。
-
-他甚至親自譜寫了電影中令人難忘的配樂。《不可饒恕》、《廊橋遺夢》和《絕對權力》（Absolute Power；一觸即發）的主題音樂同樣出自他的手筆。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1c41%2Flive%2Fc7b67170-8164-11ef-ad45-893aa022fcbc.jpg.webp&q=75"></div><p align="center"><em>2005年，克林特·伊斯特伍德手持憑《擊情》贏得的奧斯卡獎座</em></p>
-
-圖像加註文字， 2005年，克林特·伊斯特伍德手持憑《擊情》贏得的奧斯卡獎座
-
-圖像來源， FilmMagic via Getty Images
-
-一年後，《百萬寶貝》的成功讓他重返奧斯卡頒獎典禮。
-
-伊斯特伍德先見證希拉里·斯旺克（Hilary Swank；希拉蕊·史旺／希拉莉·絲韻）和摩根·弗里曼（Morgan Freeman；摩根·費里曼／摩根·費曼）贏得演員獎項，然後自己領取兩座金像獎，分別是最佳電影和最佳導演。
-
-伊斯特伍德曾把自己比作一塊黏土，形容創作過程就是「不斷塑造、雕琢，希望作品變得愈來愈好」。
-
-年歲漸長並未削弱他的精力，也沒有減損他製作優質電影的才華。
-
-《父輩的旗幟》（Flags of Our Fathers；硫磺島的英雄們／戰火旗蹟）和《硫磺島的來信》探討第二次世界大戰其中一個轉捩點，並獲得三項奧斯卡提名。
-
-2008年由安祖蓮娜·祖莉安吉麗娜·朱莉（Angelina Jolie；安潔莉納·裘莉／安祖蓮娜·祖莉）主演的《換子疑雲》（Changeling；陌生的孩子／換命謊言），被一名影評人形容為「完美無瑕」，亦為伊斯特伍德帶來多項獎項提名。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F4dcb%2Flive%2F0f2aea20-8167-11ef-a217-b780a227dde7.jpg.webp&q=75"></div><p align="center"><em>克林特·伊斯特伍德在《薩利機長：迫降奇蹟》的外景拍攝現場指導湯姆·漢克斯演出。漢克斯沿着紐約哈德遜河岸奔跑，伊斯特伍德則坐在一輛小型車輛上，利用攝影機跟拍漢克斯</em></p>
-
-圖像加註文字， 伊斯特伍德（右二）執導由湯姆·漢克斯主演的《薩利機長》，電影改編自切斯利·薩倫伯格的真實故事。
-
-圖像來源， GC Images via Getty Images
-
-一年後，他再次與摩根·弗里曼合作，拍攝《成事在人》（Invictus；打不倒的勇者／不敗雄心），講述南非種族隔離制度結束後舉行的1995年橄欖球世界盃。
-
-2011年上映的《胡佛傳》（J. Edgar；強·艾德格／J·艾德格）是一部關於J·埃德加·胡佛（J. Edgar Hoover）的傳記電影，評價好壞參半，但里昂納多·迪卡普里奧（Leonardo DiCaprio；李奧納多·狄卡皮歐／里安納度·狄卡比奧）飾演這位美國聯邦調查局局長的表現獲得讚賞。
-
-即使年過70，伊斯特伍德的精力和創造力仍絲毫沒有衰退跡象。
-
-他繼續拍攝多部電影。雖然並非每部作品都獲得正面評價，但他選擇題材的廣泛程度和雄心壯志，普遍令人讚賞。
-
-2014年，這位資深導演執導《澤西男孩》（Jersey Boys；紐澤西男孩），將四季合唱團（The Four Seasons）的故事拍成音樂傳記電影。
-
-同年，伊斯特伍德執導《美國狙擊手》（American Sniper），改編自美軍狙擊手克里斯·凱爾（Chris Kyle）的傳記。這部由布萊德利·庫珀（Bradley Cooper；布萊德利·庫柏／畢列·谷巴）主演的電影票房大賣，全球收入超過5.47億美元（38.3億元人民幣；175億元新台幣）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3ca2%2Flive%2F5758bd30-8168-11ef-a217-b780a227dde7.jpg.webp&q=75"></div><p align="center"><em>2018年，克林特·伊斯特伍德出席《騾子》首映禮</em></p>
-
-圖像加註文字， 2018年，克林特·伊斯特伍德在《騾子》中飾演一名90歲的運毒人。
-
-《薩利機長》（Sully；薩利機長：哈德遜奇蹟／薩利機長：迫降奇蹟）同樣大受歡迎。湯姆·漢克斯（Tom Hanks；湯·漢斯）在片中飾演成功將客機緊急降落在哈德遜河上的機師切斯利·薩倫伯格（Chesley Sullenberger）。
-
-但2018年上映的《15時17分，啓程巴黎》（The 15:17 to Paris；15:17 巴黎列車／15:17 巴黎列車槍擊案）則沒有那麼成功。
-
-這部電影講述三人如何阻止一宗真實發生的列車襲擊事件，由事件中的三名當事人親自飾演自己，但影評人對這三位毫無演戲經驗的主演並不滿意。
-
-2018年的《騾子》（The Mule；賭命運轉手／毒行俠）讓伊斯特伍德重返銀幕，同時兼任導演，飾演一名因財務問題而被迫成為運毒人的90歲老人。
-
-伊斯特伍德一生執導超過40部電影，成為少數成功轉型幕後工作的好萊塢演員之一。
-
-他力求在第一次拍攝便完成鏡頭的手法，令外界將他與英格瑪·伯格曼（Ingmar Bergman；英格瑪·柏格曼／英瑪·褒曼）和讓—呂克·戈達爾（Jean-Luc Godard；尚盧·高達）相提並論。
-
-湯姆·漢克斯等明星曾提到，伊斯特伍德習慣輕聲說出「開拍」，而不是透過擴音器大聲發號施令。這是他拍攝《皮鞭》時養成的習慣，因為太大的聲響會嚇到馬匹。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5a3d%2Flive%2Fad4532f0-8168-11ef-a217-b780a227dde7.jpg.webp&q=75"></div><p align="center"><em>克林特·伊斯特伍德與伴侶克里斯蒂娜·桑德拉合影。桑德拉於2024年7月因心臟病發逝世</em></p>
-
-圖像加註文字， 克林特·伊斯特伍德與伴侶克里斯蒂娜·桑德拉合影。桑德拉於2024年7月因心臟病發逝世，終年61歲。
-
-銀幕之外，伊斯特伍德曾在1980年代擔任他定居的卡梅爾市（Carmel）市長。
-
-他也曾在這座加州海濱小鎮經營 Hog's Breath Inn 酒吧，餐牌上有「骯髒的哈里漢堡」（Dirty Harry Burger）和「荒野大T骨牛扒」（A Fistful of T-Bone）等菜式。
-
-伊斯特伍德年輕時是登記在冊的共和黨人。他形容自己的政治立場是在社會議題上傾向自由派，在財政議題上則傾向保守派。儘管他的電影中出現大量槍械，他本人卻支持槍械管制。
-
-2012年共和黨全國代表大會上出現了荒誕的一幕：伊斯特伍德對着一張空椅子進行了一場漫無邊際的訪談，假裝美國總統巴拉克·奧巴馬（Barack Obama）坐在上面。
-
-傳記作者估計，他與六名不同女性育有八名子女，但確切數目不得而知，而他本人從不談論私生活。
-
-他曾結婚兩次。第一次是在1959年與健身教練瑪格麗特·約翰遜（Margaret Johnson）結婚，多年後則與新聞主播迪娜·魯伊斯（Dina Ruiz）結婚，但他還有數十段其他戀情，而且經常在時間上互相重疊。
-
-2024年7月，與他交往了十年的女友克里斯蒂娜·桑德拉（Christina Sandera）因心臟衰竭突然離世，終年61歲。
-
-伊斯特伍德即使到了高齡仍繼續工作。法律驚悚片《二號陪審員》（Juror No. 2）於2024年上映，當時他已93歲。
-
-在早期電影中，他或許總是以沉默、孤獨的形象示人，但後期作品讓他擁有更廣闊的創作空間。
-
-無論作為演員還是導演，他都在這片更廣闊的畫布上描繪了人類生活與情感的各種面貌，將年輕時那個方下巴的流浪漢形象拋諸身後。
-
-距離羅迪·耶茨騎馬進城已近70年，這位孤獨的牛仔終於證明，自己絕非只有一招半式。
-
-標籤：Clint Eastwood、Classical Hollywood cinema、電影、娛樂、電視、好萊塢、美國、社交名流、共和黨、文化
 
 
 ---
@@ -1536,7 +1420,7 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 美國克里斯多福紐波特大學（Christopher Newport University）政治學副教授孫太一向BBC中文表示，華盛頓的最新措施如果得到嚴格落實，短期內可能增加中國先進製程晶片的生產成本，延緩產能擴張；但中長期也會進一步強化中國半導體產業自主研發和國產替代的動力。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ac24/live/ff69ee70-fd41-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=70"></div><p align="center"><em>一顆晶片</em></p>
+<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/ac24/live/ff69ee70-fd41-11f1-857b-116d6e26972c.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>一顆晶片</em></p>
 
 國會通過的法案包括三項立法，分別針對先進AI晶片、半導體製造設備及晶片流向監控。
 

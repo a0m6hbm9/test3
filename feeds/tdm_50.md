@@ -1,3 +1,13 @@
+### 聖誕節夜間降溫 料周日最低溫8℃
+
+*2026-12-25 09:46｜澳廣視 TDM（澳門廣播電視）*
+
+氣象局預料一股冬季季風今日初時抵達廣東沿岸，晚間氣溫開始下降，最低氣溫將下降至攝氏13度。
+
+氣象局氣象技術員潘知行：“一股冬季季風正逐漸抵達華南沿岸，預料今日本澳北風將會增強，並伴隨幾陣微雨，今晚氣溫將會下降至13度左右。明天天色會好轉，天氣寒冷，漸轉天晴。預料下周初天氣寒冷和極為乾燥，星期日的最低氣溫約為攝氏8度。展望下周中期雲量增多和有幾陣微雨，氣溫回升，請市民注意氣溫變化和本局的最新天氣資訊。晚上八時至凌晨零時，內港一帶會因天文潮出現輕微水浸。”
+
+
+---
 ### 今晚起降溫 週末至下週初天氣寒冷乾燥
 
 *2026-12-25 08:02｜澳廣視 TDM（澳門廣播電視）*
@@ -26,13 +36,183 @@
 
 
 ---
-### 聖誕節夜間降溫 料周日最低溫8℃
+### 特朗普稱將簽限先進AI晶片銷華法案
 
-*2026-12-25 09:46｜澳廣視 TDM（澳門廣播電視）*
+*2026-12-25 10:42｜澳廣視 TDM（澳門廣播電視）*
 
-氣象局預料一股冬季季風今日初時抵達廣東沿岸，晚間氣溫開始下降，最低氣溫將下降至攝氏13度。
+美國國會參眾兩院早前通過先進晶片出口管制法案，總統特朗普稱，法案會衍生許多問題，但無意動用否決權，將簽署法案。中國駐美大使館呼籲美方停止相關立法程序，否則將採取堅決反制。
 
-氣象局氣象技術員潘知行：“一股冬季季風正逐漸抵達華南沿岸，預料今日本澳北風將會增強，並伴隨幾陣微雨，今晚氣溫將會下降至13度左右。明天天色會好轉，天氣寒冷，漸轉天晴。預料下周初天氣寒冷和極為乾燥，星期日的最低氣溫約為攝氏8度。展望下周中期雲量增多和有幾陣微雨，氣溫回升，請市民注意氣溫變化和本局的最新天氣資訊。晚上八時至凌晨零時，內港一帶會因天文潮出現輕微水浸。”
+美國總統特朗普當地周四在佛羅里達州的海湖莊園出席聖誕活動時受訪，被問到何時會簽署阻止中國獲取美國先進人工智能晶片法案時，特朗普表示，計劃在審閱法案後正式簽署生效，又指法案很多細節都由總統決定，認為應只禁止向中國出售最頂尖晶片，其他晶片可賣。
+
+特朗普當日早前接受美國傳媒電話訪問時，認為法案可能會引發許多問題，但仍會簽署，同時重申與中國關係非常好。
+
+特朗普曾警告有關法案可能會引發與中國的新一輪大規模貿易戰，及憂慮影響晶片市場股價，曾被傳媒解讀為偏向不簽署法案。
+
+中國駐美大使館發聲明回應，指中方再次呼籲美方停止將經貿和科技問題政治化、武器化，並停止相關立法程序，否則將採取堅決反制措施。路透社早前報道指，中國正考慮對稀土出口實施新限制措施，包括可能全面禁止稀土出口作為反制。
+
+美國國會參眾兩院近日先後通過一項收緊對先進晶片和晶片製造設備的出口管制法案，內容包括賦予國會對先進晶片出口的監督權，並要求企業追蹤晶片流向，以打擊走私，同時要求華府向盟友施壓，限制向中國銷售晶片製造設備。
+
+
+---
+### 教宗主持子夜彌撒 勉勵世人互助
+
+*2026-12-25 10:40｜澳廣視 TDM（澳門廣播電視）*
+
+教宗良十四世在梵蒂岡主持子夜彌撒，他勉勵世人要互相扶助。
+
+子夜彌撒周四晚，即平安夜，在梵蒂岡聖伯多祿大教堂舉行，並由良十四世主持，約六千人出席。良十四世在講道中提到，現時世界的複雜程度，與已故教宗聖保祿六世在上世紀60年代身處的世界分別不大，又引述聖保祿六世的話，指世人有義務互相扶助。
+
+
+---
+### 何潤生促完善社團赴琴辦活動支援
+
+*2026-12-25 10:35｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/583aa02dd12968b2dffded131fc857be.jpeg?w=800&ssl=1&quality=75"></div>
+
+(澳門電台消息) 立法會副主席何潤生提出書面質詢，敦促當局完善澳門社團赴橫琴深合區舉辦活動的實務支援與聯動協作機制。
+
+何潤生稱，澳門愛國愛澳社團積極響應特區政府號召，期望走進橫琴舉辦多元活動。但不少社團反映，由於未在深合區設辦事處，加上對活動申報流程、場地申請及臨時備案等實務操作不熟悉，籌備過程面臨“不知從何入手”、“對接部門分散”的行政瓶頸。他建議當局編製簡明活動申辦指引及安全應急預案範本；善用現有政務渠道提供橫琴公共及社區場地資訊，優化資助評審與鼓勵安排，並與深合區執委會研究設立“專屬服務窗口”或專人統籌對接，在場地協調及行政申報程序上提供更多便民安排。 (郭錦冰 梁舒婷)
+
+
+---
+### 李察列臣轉會至土耳其特拉布宗
+
+*2026-12-25 10:21｜澳廣視 TDM（澳門廣播電視）*
+
+巴西前鋒李察列臣，從英超球隊熱刺轉投土耳其的特拉布宗。
+
+熱刺在官方網站公布，已經與特拉布宗達成協議，李察列臣將於下月1日，即冬季轉會窗開啟後正式加盟特拉布宗。官方沒有透露交易的費用，據外電報道，特拉布宗花費一千萬歐元轉會費，折合約8630萬澳門元，另外還有二百萬歐元浮動條款。
+
+李察列臣四年前從英超的愛華頓轉投熱刺，效力期間上陣134場攻入32球，曾協助熱刺贏得歐洲聯賽的冠軍。這名二十九歲前鋒，亦曾為巴西國家隊出賽54場，貢獻20個入球。李察列臣與熱刺的合約原定明年六月到期，但他拒絕續約，主動要求離隊，在今季英超僅在首輪上陣過一次，其後被領隊迪沙比棄用。
+
+李察列臣加盟特拉布宗後，將與前利物浦球星沙拿做隊友，陣中亦有費賓奴、門將奧拿拿等多位前英超球員。
+
+
+---
+### 阿聯酋職業足球聯賽：沙迦 1-2 艾阿恩
+
+*2026-12-25 10:20｜澳廣視 TDM（澳門廣播電視）*
+
+阿聯酋職業足球聯賽，衛冕的艾阿恩作客2比1擊敗沙迦，排積分榜第三。
+
+深色衫作客的艾阿恩有個好開局，開賽9分鐘的角球攻勢，基亞高馬基斯頭鎚一頂被艾賀辛尼擋到，拉比亞補射得手，協助艾阿恩反客為主，領先1比0。阿聯酋職業足球聯賽共有十四支球隊角逐，踢雙循環決出冠軍，艾阿恩是奪冠次數最多的球隊，曾十五次封王，今季亦力爭衛冕，基亞高馬基斯接應傳中撞入，為客隊擴大優勢。
+
+雙方最近五次交手勝出的都是艾阿恩，沙迦當然希望終止這個連敗紀錄，完半場前拉巴上演倒掛金鈎，為沙迦追成1比2，三十四歲的拉巴來自非洲國家多哥，以往曾為艾阿恩效力多個球季，如今攻破舊東家大門。
+
+仍然落後一球的沙迦，換邊後繼續尋求破門辦法，盧安佩雷拉主射的罰球被卡利艾沙救出，補時階段，賓拉比傳入禁區，普比迪的頭鎚過不了門柱，主隊始終未能收復失地。結果作客的艾阿恩險勝2比1，取得兩連勝，踢少一場下落後榜首的艾華斯爾1分，排積分榜第三，沙迦位列第五。
+
+
+---
+### 美擬未來13年向歐洲出口天然氣
+
+*2026-12-25 10:19｜澳廣視 TDM（澳門廣播電視）*
+
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e70d7380a2aa94ef93d4720cb30d5fd0.jpg?w=800&ssl=1&quality=70"></div>
+
+(澳門電台消息) 美國駐比利時大使懷特稱，美國計劃於未來 13年向歐洲出口價值 450億美元的液化天然氣。
+
+歐盟將從明年(2027年)元旦日 (1月 1日)起全面停止從俄羅斯進口液化天然氣。懷特稱，歐洲屆時將出現巨大的天然氣供應缺口，估計價值 450億美元的液化天然氣將從美國運往比利時，其中一部分留在當地，其餘輸往歐洲其他地區。
+
+懷特稱，將在數天內宣佈有關出口計劃和美方的投標方案。他並計劃推動美國企業參與競投。
+
+歐盟自 2022年俄烏戰事爆發以來推動能源去俄化。歐盟 27個成員國今年 1月正式通過逐步禁止從俄進口管道天然氣和液化天然氣的法規。(鄭家賜 鄭婉英)
+
+
+---
+### 光影節多區成打卡熱點 商戶指帶旺生意
+
+*2026-12-25 10:03｜澳廣視 TDM（澳門廣播電視）*
+
+聖誕期間，本澳多處都有燈飾佈置，同時澳門國際光影節亦正在舉行，吸引市民旅客觀賞打卡。而在新口岸區，有商戶表示光影節帶動人流和生意額有所上升。
+
+一盞盞色彩繽紛的燈光，匯集成“光影花海”，成為市民旅客不可以錯過的打卡點。
+
+2026澳門國際光影節在本澳各區設置超過30組燈光、互動和燈飾裝置，其中在南灣湖這邊，以“浪漫節日”為主題，吸引不少市民來觀賞。
+
+市民植先生：“（你與裝置互動一下？）我沒有了，不過太太便有。好像有人走過，剛剛拍照的時候，覺得有一下突然之間很光的，之後就暗了一點，應該可以拍到好看的照片。剛才打算近距離拍，希望拍到一些好看的照片交到差。”
+
+市民蔣小朋友：“我覺得全亮燈很漂亮。（最喜歡哪種顏色的燈？）我最喜歡綠色。（這個花海你給多少分？）100分。”
+
+市民黎小姐：“因為我們沒有外遊，我覺得在澳門都有一些氣氛，大人小朋友都可以玩一下，還有些AI的元素，都覺得不錯，有紀念品可以拿回家紀念。”
+
+在新口岸區這邊，也設有多個的互動裝置，好像我現在身處的，就是自助拍照機，市民和旅客可以留住這刻，好好紀念。
+
+香港旅客梁先生：“第二年來看了，不錯的。（最喜歡哪一個？）這個佈置。（為什麼？）漂亮，可以打卡。今年和去年都有點不同，我與女朋友也喜歡。”
+
+沈陽旅客王先生：“這塊燈特別漂亮，節日氛圍很濃重，太好了，這個聖誕節我們過得很開心，一家人。”
+
+有在附近的商戶表示，光影活動有助帶動新口岸區客流。
+
+食肆負責人曹女士：“一般都是我們主動喊人過來吃的，我們一般人只要有人吃，他都會圍過來看。”
+
+食肆負責人譚先生：“因為光影節沒舉辦之前，客流量相對之下沒有現在上升。（生意額上升了多少？）生意額的話有約百分之十。”
+
+他又表示，露天茶座的設置有助吸客，期望政府未來在該區舉辦更多活動，盤活社區經濟。
+
+
+---
+### 氹仔行人天橋鄰近斑馬線 意見關注無障礙設施
+
+*2026-12-25 10:02｜澳廣視 TDM（澳門廣播電視）*
+
+近年政府持續優化無障礙出行環境，有意見反映氹仔孫逸仙博士大馬路兩條舊式行人天橋缺乏升降機，未能照顧出行需要，亦因為保留斑馬線，有時出現人車爭路等情況。有關注團體和城市規劃委員會委員建議，長遠透過氹北都市化整治計劃完善整個步行網絡。
+
+氹仔孫逸仙博士大馬路路段有兩條行人天橋，橫跨孫逸仙博士大馬路，並分別跨越拉哥斯街或大連街。這兩條天橋有加裝扶手電梯，但沒有升降機，而在這兩條行人天橋附近不足50米處仍保留斑馬線。有市民認為斑馬線非常有必要。
+
+市民：“這條橋加個電梯會好很多，因為現在這裡是沒有的，坐輪椅及推嬰兒車人士必須要從這裡過，所以這條斑馬線很有用。”
+
+市民：“這個斑馬線過去其實對行人來說是很方便的，過去很快。如果要等電梯，有小朋友，有時候推了很多菜的車子的話，就不太方便。”
+
+有市民就認為天橋周邊路段交通較繁忙，擔心會有危險。
+
+市民：“這條斑馬線都很繁忙的，平時我看到挺多人用。（有電梯）會方便長者及小朋友。（自己有沒有開車？）有的。（這條斑馬線會否經常需要停，讓行人次數比較多？）都多的，長者可能會過得麻煩些，會危險些如果過斑馬線的話。”
+
+有團體反映，這兩條天橋屬舊式天橋，建造時間較早，缺乏垂直升降機，難以照顧坐輪椅及推嬰兒車家長等需求。
+
+氹仔社區發展促進會副會長林家全：“推嬰兒手推車人士或者長者，他們過馬路時不可能用樓梯或電梯方式過馬路，是需要用斑馬線去過路，所以這個正正就是斑馬線及行人天橋彌補了這個過路的不足。可否在氹北規劃時再考慮這兩條孫逸仙博士大馬路的行人天橋，加裝一個垂直升降機。”
+
+有城市規劃委員會委員認為，隨著該區人流車流密集，認為短期應先解決人車爭路，長遠可透過結合氹仔北區都市化整治計劃完善整個步行系統。
+
+城市規劃委員會委員施冠雄：“例如孫逸仙博士大馬路中間有一個圓形地，以及另外一邊就是亞利雅架圓形地，其實這兩個地方現在都已經見到人車爭路，就算是車的流量也是比較緊張的。其實現在可優先處理了那兩個點的交通路網的改善，可以是理順車流或者增加步行系統來改善。”
+
+他亦期望相關步行系統可串聯周邊的社服或政府服務設施，提升市民使用步行系統意欲。
+
+
+---
+### 交通違例個案升 交諮委冀完善舉報機制
+
+*2026-12-25 10:01｜澳廣視 TDM（澳門廣播電視）*
+
+治安警數據顯示，今年首11月車輛衝紅燈以及人行橫道不讓先檢控個案均較去年上升。有議員期望加強宣教工作，提升駕駛者安全意識；有交通諮詢委員會委員建議參考鄰近地區做法，結合應用程式，完善交通違例舉報機制。
+
+根據治安警察局交通資料數據顯示，今年1至11月共有65.7萬宗交通違例檢控，當中車輛衝紅燈按年升八成八，有9,360宗；人行橫道不讓先有1,180宗，按年增加逾一倍。有議員認為數據反映現時本澳仍需要進一步提升駕駛者安全意識，期望當局持續加強教育和宣講等工作。
+
+立法議員（直選）李良汪：“要提升整體的交通意識，罰則可能，加強執法是一個方向，但是更加重要的是，要使我們市民有一個整體安全駕駛，無論你是駕駛者也好，你是行人也好，都有一個安全出行，整體的意識都要提升，我想這個才是令到整體交通可以長久有一個安全的道路交通環境，這個才是更加重要的。”
+
+有交通諮詢委員會委員建議，參考鄰近地區做法，結合手機應用程式，完善交通違例舉報機制。
+
+交通諮詢委員會委員陳昭怡：“更加想學習和參考的是，它將界線分得比較清晰，即是可能違泊等這些輕微的行為就不在這個檢舉程式裡，但是一些可能是衝紅燈、逆駛或者甚至馬路追車、互相競賽等，這些可能是透過一些片段等可以檢舉成功，我覺得政府都可以去做一個參考。”
+
+她又認為，可以適當利用人工智能，透過科技手段處理檢舉個案，輔助警方執法。
+
+
+---
+### 坦洲果園向“賣體驗”轉變帶動增收
+
+*2026-12-25 10:00｜澳廣視 TDM（澳門廣播電視）*
+
+中山坦洲的四季胭脂紅番石榴進入銷售旺季，當地生態園負責人表示，因天氣原因，今年銷售旺季較往年推遲近兩個月。
+
+這個位於中山坦洲的生態園，種植了近300畝四季胭脂紅番石榴。生態園負責人表示，今年夏季多雨，入秋後高溫持續，果園的銷售旺季比往年推遲近兩個月。
+
+生態園負責人陳志新：“我們這個胭脂紅，它高溫期損耗特別大，畝產就是不算損耗的，它畝產有將近6千斤，能實現銷售的產能，也就是3千斤一畝，豐產期的樹就（實際可收）3千斤左右。”
+
+目前坦洲已在附近村落一帶建成約5千畝特色水果旅遊園區，並先後獲評“廣東省特色水果之鄉”等稱號。
+
+坦洲鎮農業林業服務中心副主任陳偉雄：“把採摘、農事體驗、鄉土美食、鄉村觀光融合起來，引導果場由單一生產向觀光體驗、科普延伸，帶動農戶增收、村集體增效，推動農業從賣果品向賣風景、賣體驗轉變。”
+
+未來坦洲將推進胭脂紅番石榴標準化生產，開展地理標誌培育的前期工作，同時串聯果園、水系和村落，規劃鄉村旅遊線路。
 
 
 ---
@@ -178,7 +358,7 @@ Meta發聲明表示不認同法院的裁決，表明會提出上訴。輿論認�
 
 *2026-12-24 23:47｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/eb2caacd3b2bcc7704994277b404d1cd.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Feb2caacd3b2bcc7704994277b404d1cd.jpg&q=75"></div>
 
 (澳門電台消息) 中央氣象台繼續發布大風藍色預警和寒潮藍色預警。受寒潮冷空氣影響，內地中東部地區氣溫今日 (24日)晚上起將先後下降 6至8℃，華南中東部等地部分地區降溫 8至 10℃，上海、浙江東部等地降溫 10至 12℃，局地降溫可達 14℃以上，預料直至週日 (27日)早上，最低氣溫 0℃線將南壓至華南北部一帶。
 
@@ -190,9 +370,9 @@ Meta發聲明表示不認同法院的裁決，表明會提出上訴。輿論認�
 
 *2026-12-24 23:20｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/778673a533332e009f6f910242f2e140.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F778673a533332e009f6f910242f2e140.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/e5fc738103b260de582ef6f5bbb85d22.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fe5fc738103b260de582ef6f5bbb85d22.jpg&q=75"></div>
 
 (澳門電台消息) 央視報道，中國海警局在黃岩島附近海域緊急救援4名馬來西亞籍船員，目前遇險船員身體狀態良好，已被轉移至萬山艦妥善安置，相關救援工作持續展開。
 
@@ -244,15 +424,15 @@ Meta發聲明表示不認同法院的裁決，表明會提出上訴。輿論認�
 
 *2026-12-24 22:30｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/da7cbb7330fa5de5dff4559e5fe7850c.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fda7cbb7330fa5de5dff4559e5fe7850c.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4f3bd5c7a6765d329526ed575fc681f9.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4f3bd5c7a6765d329526ed575fc681f9.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/bedeb35902f945f6c65a1e415162b167.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fbedeb35902f945f6c65a1e415162b167.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4bee49aea42a4f029610290caf3ca76f.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4bee49aea42a4f029610290caf3ca76f.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/dc7efb80eea5a51244db431e779d668a.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fdc7efb80eea5a51244db431e779d668a.jpg&q=75"></div>
 
 (澳門電台消息) 天主教澳門教區在平安夜舉行多場子夜彌撒，其中在主教座堂，粵語彌撒儀式由教區主教李斌生主持，現場座無虛席。
 
@@ -264,7 +444,7 @@ Meta發聲明表示不認同法院的裁決，表明會提出上訴。輿論認�
 
 *2026-12-24 22:03｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/fdc9de3d3f22e550d077e179b472f995.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Ffdc9de3d3f22e550d077e179b472f995.jpg&q=75"></div>
 
 (澳門電台消息) 俄烏首階段節日停火生效不久，雙方互相指摘對方違規。
 
@@ -278,7 +458,7 @@ Meta發聲明表示不認同法院的裁決，表明會提出上訴。輿論認�
 
 *2026-12-24 21:23｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/00934a76971310d0b427dcd74080ec3c.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F00934a76971310d0b427dcd74080ec3c.jpg&q=75"></div>
 
 (澳門電台消息) 今日 (24日)是平安夜，治安警公布，截至晚上 9時，有 12.1萬人次旅客入境，主要經關閘口岸、橫琴口岸和港珠澳大橋口岸通關，出境旅客則約 10.3萬人次。
 
@@ -312,7 +492,7 @@ Meta發聲明表示不認同法院的裁決，表明會提出上訴。輿論認�
 
 *2026-12-24 20:39｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/cba74ea1a5b42cd7dabb693b27939fab.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fcba74ea1a5b42cd7dabb693b27939fab.jpeg&q=75"></div>
 
 (澳門電台消息) 位於約旦河西岸伯利恆的馬槽廣場，有成千上萬人聚集，共同慶祝平安夜的到來。
 
@@ -326,7 +506,7 @@ Meta發聲明表示不認同法院的裁決，表明會提出上訴。輿論認�
 
 *2026-12-24 20:30｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/ed6cef7079219fb86e2b785b98a9f4d0.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fed6cef7079219fb86e2b785b98a9f4d0.jpg&q=75"></div>
 
 (澳門電台專稿) 中國首台第四代同步輻射光源科學裝置通過驗收，光源亮度達到太陽光的 1萬億倍，有如超級顯微鏡，為全球科研和產業創新提供強大支撐平台。 請點擊收聽鄭婉英報道。
 
@@ -356,13 +536,13 @@ Meta發聲明表示不認同法院的裁決，表明會提出上訴。輿論認�
 
 *2026-12-24 19:48｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0531ee74106b4b9a22fe47c9e9105628.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F0531ee74106b4b9a22fe47c9e9105628.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/24c23bca05f09cfaeb85bd6bc40e65a2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F24c23bca05f09cfaeb85bd6bc40e65a2.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/99be4cd05e36c57713d5a725306ff384.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F99be4cd05e36c57713d5a725306ff384.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/99cc6b097e7f987c159e5fa73cbeb289.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F99cc6b097e7f987c159e5fa73cbeb289.jpg&q=75"></div>
 
 (澳門電台消息) 平安夜 (24日)晚上，議事亭前地一帶人流暢旺，入夜後燈飾亮起，吸引不少市民、旅客到場，並與燈飾合照打卡。
 
@@ -420,13 +600,13 @@ Meta發聲明表示不認同法院的裁決，表明會提出上訴。輿論認�
 
 *2026-12-24 19:32｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/63ed06095b6c7e20e5043ed191a7d459.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F63ed06095b6c7e20e5043ed191a7d459.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/25e4c1504726b11253b1e13eff3f7975.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F25e4c1504726b11253b1e13eff3f7975.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7108405c68ce2a013a3a9f2d6c73a7bc.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F7108405c68ce2a013a3a9f2d6c73a7bc.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8cff1b3db9d44b53274663fb4cf8a373.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F8cff1b3db9d44b53274663fb4cf8a373.jpg&q=75"></div>
 
 (澳門電台消息) 拱北海關所屬九洲海關本月 (12月)在進境郵件中，分別查獲 110粒大麻種子，以及 6件象牙製品，目前已按規定處理。
 
@@ -604,7 +784,7 @@ Meta發聲明表示不認同法院的裁決，表明會提出上訴。輿論認�
 
 *2026-12-24 18:46｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2Fa49a1a172324e0fb09d06d7b4c441f7f.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/a49a1a172324e0fb09d06d7b4c441f7f.jpg?w=800&ssl=1&quality=75"></div>
 
 (澳門電台消息) 巴基斯坦西北部開伯爾普什圖省發生自殺式爆炸襲擊，至今造成 18人死亡、 50多人受傷。
 
@@ -616,9 +796,9 @@ Meta發聲明表示不認同法院的裁決，表明會提出上訴。輿論認�
 
 *2026-12-24 18:33｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/46c21f5476038964058f0596bf8b8e58.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F46c21f5476038964058f0596bf8b8e58.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/4e0d4a925da47ef5388e8fc6b29a8a75.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F4e0d4a925da47ef5388e8fc6b29a8a75.jpg&q=75"></div>
 
 (澳門電台消息) 氣象局預料一股冬季季風將於聖誕節 (25日)初時抵達廣東沿岸，屆時本澳有幾陣微雨，隨後北風將會增強，最高氣溫約為 19℃，當晚氣溫開始下降至最低約 13℃，晚上 8時至午夜零時，內港一帶會因天文潮而出現輕微水浸。當局預料週六至下週一 (26至 28日)天氣寒冷及極為乾燥，最低溫降至 8℃，體感溫度會較實際溫度更低，呼籲市民留意天氣變化，注意保暖。
 
@@ -644,176 +824,8 @@ Meta發聲明表示不認同法院的裁決，表明會提出上訴。輿論認�
 
 *2026-12-24 17:45｜澳廣視 TDM（澳門廣播電視）*
 
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/168745eaa8efcbaa9ef5fd02fcbbb004.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn2.tdm.com.mo%2Fuploads%2Fattachment%2F2026-12%2F168745eaa8efcbaa9ef5fd02fcbbb004.jpg&q=75"></div>
 
 (澳門電台消息) 中美雙方同意延長貿易休戰期 6個月。在北京，外交部發言人郭嘉昆表示，希望美方與中方相向而行，共同落實好兩國元首達成的重要共識，停止推進嚴重損害中方利益和雙方合作的錯誤舉措，維護中美經貿關係穩定發展態勢。
 
 對於美國有關芯片法案，郭嘉昆稱，中方已經多次闡明在美國輸華芯片問題上的立場，有關法案嚴重背離兩國元首重要共識和雙方經貿磋商安排，嚴重損害兩國關係。一旦落地實施，將嚴重破壞國際經貿秩序，嚴重衝擊全球半導體產供鏈穩定。中方再次敦促美方停止將經貿和科技問題政治化、武器化，不得推動法案落地實施，否則中方必將堅決反制。(蔡宛凌 林智文)
-
-
----
-### 藝遊雅文南灣上演 設互動體驗氣氛熱鬧
-
-*2026-12-24 17:33｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/60dcda1d69819d5414581d4cf4bcd90c.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0c68070bb25aa37348015fd7c27f840f.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/9e813fb7c2947acb1b9de356579b5718.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/77ccbf46cb2a714001a3addf5bd0f5cd.jpg?w=800&ssl=1&quality=65"></div>
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/abaa61897d90d6f643b79993b65cb8fe.jpg?w=800&ssl=1&quality=60"></div>
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1d8707468e50af6614e5b723e13c7605.jpg?w=800&ssl=1&quality=75"></div>
-
-(澳門電台消息) 適逢聖誕假期，文化體育局一連 2天(24至 25日)在南灣雅文湖畔舉辦藝遊雅文特別場次活動，設有多項表演，涵蓋醒獅、親子音樂劇及歌舞等，同場並有表演互動環節及工作坊，吸引一家大小到場參與，現場氣氛熱鬧。
-
-家長馮先生形容表演精彩，互動環節亦吸引小朋友投入參與。他認為，本澳可多舉辦不同類型的市集和活動，相信有助居民留澳消費。首次體驗舞獅頭和打鼓的曹小朋友形容活動好玩有趣，並稱十分期待晚上的聖誕大餐。珠海旅客王小姐亦認為活動精彩有趣，又稱澳門節日氣氛濃厚，尤其欣賞大三巴一帶的聖誕裝飾，專程來澳感受聖誕氣氛。 (李惠珊 梁舒婷)
-
-
----
-### 嫦娥七號、攬月一號將於明年發射
-
-*2026-12-24 17:28｜澳廣視 TDM（澳門廣播電視）*
-
-中國明年將組織實施八次飛行任務，包括嫦娥七號、攬月一號等。
-
-中國探月工程四期的核心任務之一嫦娥七號，原定今年8月下旬在海南文昌發射，但經綜合研判，任務不滿足發射條件，不能在今年預定窗口實施。
-
-嫦娥七號由軌道器、着陸器、巡視器和飛躍器組成，任務目標是突破高精度月面軟著陸，原定前往月球南極探測環境和資源。
-
-央視報道，明年還將組織實施包括神舟二十五號、二十六號、長征十號運載火箭技術驗證飛行試驗等。
-
-
----
-### NBA：湖人 110-132 金塊
-
-*2026-12-24 17:27｜澳廣視 TDM（澳門廣播電視）*
-
-NBA，丹佛金塊作客132比110擊敗洛杉磯湖人，排在西岸第七位。
-
-黑衫的湖人帶著五連勝的強勢在主場迎戰金塊，當錫三分不錯，8射4中，不過手感不及占姆梅利火熱，三分12投8中，轟入全場最高39分，金塊全隊射入今季新高22個三分球，包括祖傑完首節壓哨這球，交出14分和10次助攻的雙雙數據，第二節更打出一波19比6的攻勢拉開，半場客隊領先71比58，換邊後湖人一度追至落後九分，但占姆梅利又發力，完成今場第二次“四分打”，湖人球星當錫第三節切入時右腿撞到前隊友八村壘膝蓋受傷，隨即退下火線，今場有24分、8次助攻，但有6次失誤，缺少主力的湖人打得相當艱辛，里夫斯硬闖得分，交出18分已經是陣中第二高，七人得分上雙的金塊，尾段最多拉開至32分優勢，結果大勝132比110，低對手五位，排在西岸第七。
-
-
----
-### 至下午5時43.2萬人次出入境
-
-*2026-12-24 17:27｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/8888319f7bb276303fdd495c1fa20f4c.jpg?w=800&ssl=1&quality=75"></div>
-
-(澳門電台消息) 治安警公布，今日(24日)截至下午 5時，各口岸共錄得 43.2萬人次出入境，當中入境 24萬人次，出境 19.2萬人次。
-
-期內有 9.9萬人次旅客入境，主要行經關閘口岸、港珠澳大橋口岸；出境旅客則有 6.4萬人次。 (蔡鎮涵 雷翠雲)
-
-
----
-### 7旬翁流感重症需深切治療
-
-*2026-12-24 17:18｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/3e49f8340d35bbc657e0ed118afc958f.jpg?w=800&ssl=1&quality=75"></div>
-
-(澳門電台消息) 78歲有慢性病史的本澳男長者流感重症，衛生局稱，患者需呼吸機輔助治療並入住深切治療部，現時病情危重。
-
-當局稱，患者早前出現胸痛症狀，曾在內地就醫，上週四(17日)由內地返澳，到鏡湖醫院就醫並收入院治療，診斷甲型流感併肺炎；患者未接種本年度季節性流感疫苗，同住家人無不適。 (蔡鎮涵 梁舒婷)
-
-
----
-### 意見冀修法引入超時收費 防車輛佔位不充電
-
-*2026-12-24 17:03｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/06d4b0a385f95b378712e7e2acdca57e.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/b5f5b436b5b8bc15e23804a828884999.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/48eb994faedc44331456d78762c7afd1.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/13adcafb81184101286f9709c8775b1a.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/87eac9de660e6a500bb6d55a153d2af7.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f5f1d9a89f0edab5c5d92eb41deea6c4.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/f0b30c73b49da0f0b05c96216b8f611b.jpg?w=800&ssl=1&quality=75"></div>
-
-(澳門電台消息) 有聽眾在本台時事節目《澳門講場》反映，公共停車場充電泊位被佔用，建議透過調整費用改善問題或增設更多充電泊位。
-
-現場所見，在宋玉生廣場停車場內，部分充電樁已亮起完成充電燈號，但車輛仍然停泊，栢威停車場亦存在相關情況。駕駛者阮先生稱，佔用情況時有發生，曾有完成充電車輛由早上停泊至下午；駕駛者施小姐稱，停車場會提醒車主完成充電後儘快駛走，她亦建議優化充電樁的充電功率以提升流轉率。
-
-中區社諮會副召集人曾家樺建議政府加強宣傳教育，提醒電動車駕駛者自覺將完成充電車輛駛至普通泊位，停車場營運方亦可統計不同時段各類泊位使用情況，再針對性以經濟、管理等方式改善佔用問題。
-
-由輕軌公司管理的媽閣交通樞紐停車場亦設有輕型汽車充電服務，並加入超時佔用費每小時 50元。立法議員梁普宇稱，充電與停車在過去分屬不同行為，並受不同制度監管，但電動車出現後讓 2者同時開展，建議探討修法等不同方法促進充電車位有效流動。 (潘幸暉 譚偉浩 雷翠雲)
-
-
----
-### 內地油價午夜起下調
-
-*2026-12-24 16:32｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1b84a9f187fb4804d5fc888f9de44c8b.jpg?w=800&ssl=1&quality=75"></div>
-
-(澳門電台消息) 國家發改委表示，根據國際市場油價變化情況，午夜起國內汽、柴油價格每噸分別下調 275元和 270元人民幣，折合每升 92號汽油、 95號汽油和 0號柴油分別下調 0.22元、0.23元和 0.23元人民幣。
-
-國家發改委稱，上次國內成品油價格調整以來，國際市場原油價格劇烈震盪，今次調價的前 10個工作日平均價格，低於上次調價前 10個工作日。(蔡宛凌 林智文)
-
-
----
-### 塔石聖誕市集人流旺 市民旅客樂迎佳節
-
-*2026-12-24 16:19｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/0844e5da04629f07e31ce75b33ca6f13.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/7354a7ece0d0101433578400dc6aff37.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/958e7e0abbfb8fb7bcb42f699c00651f.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/5930f3eb25b4a22c0f2142aeb20cad52.jpg?w=800&ssl=1&quality=70"></div>
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/1f0e78443f602f27847be49ff349c9c3.jpg?w=800&ssl=1&quality=75"></div>
-
-(澳門電台消息) 塔石廣場舉行的聖誕市集至明年(2027 年) 1月 2日，其中在平安夜、聖誕日(24及 25日)和除夕(31日)將延長開放至凌晨 12時。現場設有精品檔、小食攤檔、遊樂設施及大型節日佈置，吸引不少市民及旅客到場感受聖誕氣氛。
-
-市民趙小姐專程帶小朋友到場，她認為，今年市集的攤位及美食選擇較以往豐富，遊玩設施的預約安排亦相當方便；黃小朋友表示，場內設有多間童話小屋，遊玩設施豐富，充滿聖誕氣氛；內地旅客蔡小姐認為，佈置精緻及有特色，小火車和旋轉木馬亦適合小朋友。
-
-第 3年擺檔的飾物商販劉小姐表示，近日天氣回暖，人流有所恢復，生意與去年相若。小食店負責人祝小姐亦推出應節特色產品，預料聖誕過後人流會再增加，又認同今年遊樂設施等有所優化。 (陳嘉信 雷翠雲)
-
-
----
-### A區4停車場將啟用 交諮委關注道路泊位規劃
-
-*2026-12-24 16:06｜澳廣視 TDM（澳門廣播電視）*
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/403ead8e651157b951ac334191b3fbca.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/bfde8d6443c442bfd1a83d7246e5b212.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/c77a96b16836b86460910318b7017a86.jpg?w=800&ssl=1&quality=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/cdn2.tdm.com.mo/uploads/attachment/2026-12/86a55ca7bd8e3a2c3dd2525b51353f06.jpg?w=800&ssl=1&quality=75"></div>
-
-(澳門電台消息) 新城 A區經屋東榮大廈、東達大廈，以及社屋東安樓、東康樓的公共停車場合共提供 2,666個泊車位，按半小時收費，並採用日間及夜間封頂收費模式，停車場啟用時間有待公布。
-
-私家車駕駛者溫小姐稱，區內沒咪錶泊車位，相關大廈的停車場亦未開放，探訪親友需將車輛泊於較遠的停車場，希望儘快啟用設施，她又支持停車場推行半小時計費及封頂收費。
-
-交通諮詢委員會委員李仲森稱，根據已公布的收費方案，停車場日間最高封頂收費為 48元、夜間為 24元，全日合計達 72元，即每月泊車開支逾 2,000元，對長者及有兒童的家庭負擔較重，建議可研究針對住戶增設較優惠的“24小時封頂”收費。
-
-李仲森又認為，區內路段目前“一個街位都無”，未能方便顧客到地下商戶消費，不利社區發展。同時由於夜間封頂收費僅 24元，日後可能會吸引非當區居民晚間停泊，變相“租用”車位。 (郭錦冰 雷翠雲)
-
-
----
-### 歐籃：迪拜 73-70 彭拿典奈高斯
-
-*2026-12-24 15:22｜澳廣視 TDM（澳門廣播電視）*
-
-歐洲籃球冠軍聯賽，彭拿典奈高斯70比73不敵主場的迪拜，仍排聯賽榜第三。
-
-兩隊最近在歐洲賽場表現相若，白衫主場的迪拜與彭拿典奈高斯賽前三場錄得兩勝一負，在聖誕休息前交手，首節比分打得接近。曾征戰NBA的倫恩獨力挑戰迪拜的防線，攻入全場最高22分，彭拿典奈高斯第二節一直苦苦追分。保斯桑加美籃底入樽，今場貢獻10分，迪拜打出一段5比0攻勢，拉開雙位數。倫恩為彭拿典奈高斯止血，中場射入壓哨三分球，半場稍為收窄差距，落後34比39。兩隊各有三人得分上雙，下半場再次形成拉鋸局面，四次互換領先。最後一節迪拜控制戰局，最多領先8分，保加外線起手命中，亦未不足為主隊扭轉分差，最終迪拜險勝73比70，排聯賽榜第五，落敗的彭拿典奈高斯則守在第三。
-
-另一場，橙衫的華倫西亞作客薩拉基利斯，先來欣賞莫哈馬度古爾與索特斯的配合。華倫西亞第二節中段逐漸建立優勢，不少時間維持雙位數分差，不過球隊近期戰績不穩，尾段反映出來，由最多領先17分，被薩拉基利斯追至剩下3分差距。前NBA球員布魯克斯三分球來得合時，個人交出18分，結果華倫西亞96比89擊敗薩拉基利斯，排在聯賽榜第四位。
-
-至於紅白衫的貝爾格萊德紅星主場對巴斯干尼亞，首節過後便一直領先，紅星有摩尼基取得全場最高21分，最終四人得分上雙之下，贏82比73，取得四連勝排第六位。
