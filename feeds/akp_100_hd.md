@@ -106,6 +106,8 @@
 
 <div align="center"><img src="https://i0.wp.com/cn.akp.gov.kh/uploads/posts/2026/12/25/R2i1RA4A4Ztpz4QZ972A8VGo29VHtm6hzQjnH3zp.jpg?w=1200&ssl=1&quality=75"></div>
 
+<div align="center"><img src="https://i0.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
+
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 

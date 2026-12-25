@@ -1,10 +1,162 @@
+### 欧亚经济联盟着力巩固自身地位
+
+*2026-12-25 19:02｜Nhan Dan Online*
+
+在2026年世界经济面临诸多不利因素的背景下，欧亚经济联盟（EAEU）成为一个值得关注的亮点。近日在俄罗斯举行的最高欧亚经济理事会会议上通过的一系列决策进一步明确了欧亚经济联盟在逐步形成的多极世界中确立自身作为独立自主的经济中心地位的目标。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7gNNijsrPTa6qIAwNicgIbVpCk1RNfCdzf9gd5gFU7d6Q/2512au.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+在全球地缘政治格局日益碎片化的背景下，欧亚经济空间依然展现出值得肯定的发展韧性。由俄罗斯、白俄罗斯、哈萨克斯坦、亚美尼亚和吉尔吉斯斯坦五个成员国组成的欧亚经济联盟通过不断巩固共同价值链，逐步化解外部压力。这一成果最有力的佐证是联盟内部贸易额保持良好增长势头，预计到年底将突破1000亿美元的历史性关口。
+
+值得注意的是，欧亚经济联盟已奠定坚实的粮食安全基础，食品自给率超过93%，谷物、肉类、蛋类和乳制品等基本食品已实现完全自给，无需依赖从第三国进口。
+
+上述里程碑反映出一个事实：欧亚经济联盟正在培育自身的内生增长动力。欧亚经济联盟各成员国并未完全依赖潜藏诸多风险的外部市场，而是主动拓展联盟内部的合作空间。可以看出，联盟并未选择被动防御，而是灵活重构供应链，将地缘政治挑战转化为自立自强的动力。
+
+在巩固2026年发展成果的基础上，在俄罗斯圣彼得堡举行的最高欧亚经济理事会会议重点讨论了事关未来发展的基础性决策。分析人士认为，此次会议最引人注目的成果是各国领导人通过了《2030年前共同天然气市场发展计划》。在能源安全关乎各国经济“命脉”的背景下，建立统一的市场运行机制将有助于形成更加稳定、更具可预见性的价格水平。
+
+这将成为助力欧亚经济联盟企业优化生产成本、提升竞争力的有力杠杆，并为其抵御国际市场价格冲击构筑坚实屏障。
+
+圣彼得堡会议还标志着欧亚经济联盟在拓展对外合作空间的战略上实现重大转变。会议决定给予缅甸和尼加拉瓜观察员地位，并启动与拥有近2.6亿人口的巴基斯坦缔结自由贸易协定的谈判进程，进一步明确了欧亚经济联盟的发展愿景。
+
+加强同南亚、东南亚以及拉丁美洲的联系不仅有助于联盟实现供应链多元化、寻找新的增长动力，也彰显出欧亚一体化模式日益增强的吸引力。这些合作的背后传递出一个明确信号：欧亚经济联盟正充满信心地在全球贸易格局中确立自身作为开放、充满活力且具有广阔发展前景的经济一极的地位。
+
+然而，欧亚经济联盟仍面临不少结构性障碍，尤其是成员国之间外交政策上的差异。当前最为突出的是亚美尼亚的“去留难题”。近段时间以来，亚美尼亚明确表现出进一步向欧盟（EU）靠拢的意愿，甚至提及就加入欧盟举行全民公投的可能性。面对这一动向，被视为欧亚经济联盟“领头羊”的俄罗斯迅速划出了明确的“红线”。
+
+俄罗斯总统弗拉基米尔·普京直言，一个国家不可能同时成为欧亚经济联盟和欧盟的成员国。分析人士认为，亚美尼亚只能在两者之间作出选择。如果亚美尼亚退出欧亚经济联盟，双方都将面临不容忽视的经济和政治影响。
+
+鉴于世界地缘政治格局始终存在诸多变数，欧亚经济联盟未来的发展道路难免充满坎坷。然而，联盟内部商品流通所展现出的持久活力和强烈的自主发展精神已为未来发展奠定坚实基础。欧亚经济联盟正努力克服挑战，增强内生动力，构建稳定的发展空间。（完）
+
+標籤：欧亚经济联盟、世界经济、俄罗斯、'欧亚经济联盟、俄罗斯'
+
+
+---
+### 越共中央政治局、中央书记处与中央民运、阵线及中央各团体党委常委会举行工作会议【组图】
+
+*2026-12-25 19:02｜Nhan Dan Online*
+
+越共中央总书记、国家主席苏林12月25日上午在党中央总部主持召开越共中央政治局、中央书记处与中央民运、阵线及中央各团体党委常委会关于2026年民众情况和民运工作的会议。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9MmKdqKfQ2znyXGRkeNkEyPpCk1RNfCdzf9gd5gFU7d6Q/261225bct02.png.avif?w=800&ssl=1&quality=1"></div>
+
+越共中央总书记、国家主席苏林主持召开越共中央政治局、中央书记处与中央民运、阵线及中央各团体党委常委会关于2026年民众情况和民运工作的会议。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9OGnCJDM0CPokvxE49Eu_SApCk1RNfCdzf9gd5gFU7d6Q/261225bct03.png.avif?w=800&ssl=1&quality=1"></div>
+
+越共中央委员、中央民运、阵线及中央各团体党委常务副书记阮飞龙在会上作报告。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9Ov5v8iLHwjwqP1iLRof8cspCk1RNfCdzf9gd5gFU7d6Q/261225bct04.png.avif?w=800&ssl=1&quality=1"></div>
+
+越共中央总书记、国家主席苏林在会上发表指导性讲话。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9NuWLI3LSAFdmAeVBJVOMe8pCk1RNfCdzf9gd5gFU7d6Q/261225bct05.png.avif?w=800&ssl=1&quality=1"></div>
+
+越共中央政治局委员、中央书记处书记、中央民运、阵线及中央各团体党委书记、越南祖国阵线中央委员会主席裴氏明怀在会上发言。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9NX8NelXEi5xACOmflkcmMjpCk1RNfCdzf9gd5gFU7d6Q/261225bct06.png.avif?w=800&ssl=1&quality=1"></div>
+
+党、国家领导同志和各位代表出席会议。
+
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9PmOrkw83ewFy1_34rWXcq5pCk1RNfCdzf9gd5gFU7d6Q/261225bct07.png.avif"></div>
+
+中央民运、阵线及中央各团体党委常委会同志出席会议。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9OOn23w63xBcJT4PLDFgu6wpCk1RNfCdzf9gd5gFU7d6Q/261225bct08.png.avif?w=800&ssl=1&quality=1"></div>
+
+各位代表出席会议。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CmwHodVBryYcmKdtuS8iELg3uvE5igwUfJGkl3RMi9MR4H4VPq6uKHL-qwbioXy3pCk1RNfCdzf9gd5gFU7d6Q/261225bct09.png.avif?w=800&ssl=1&quality=1"></div>
+
+越共中央总书记、国家主席苏林和党、国家领导人同与会代表合影。
+
+標籤：越共中央政治局、中央书记处、中央民运、阵线及中央各团体党委、'越共中央政治局、阵线及中央各团体党委'
+
+
+---
+### Vietnam Airlines恢复胡志明市至金瓯航线 提升航空运输能力
+
+*2026-12-25 19:01｜Nhan Dan Online*
+
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAE_yIwVOHX_zSlaJDCTusQcRERNoqXBWcfIL9aoen7qXDlmhhrD6qafoiYEFFWffmzwojyJekmZQRUEmECYTNxhds2tBL6vg7CfG8_E1NePT3QBoFSdrXKv-wky--wTiXJB1tiCQ1MHFSTLIikQUTl59Nb180TXD3EF8BHwST0486Rzu0-PxADBZ047-qi_E7VCA2NyvybNtmMQ21Qv2blA8qEpXY7SMWsuKVltod04nSj0DNST7TDxY_wKCt7ElxIn-oJDRa8DENpxTrjPgc-6/3-dai-dien-lanh-dao-tinh-ca-mau-vietnam-airlines-va-cac-don-vi-lien-quan-chup-anh-luu-niem-tai-su-kien-danh-dau-viec-khoi-phuc-ket-noi-hang-khong-giua-tp-ho-chi-minh-va-ca-mau-anh-vna.jpg.webp"></div>
+
+越南航空总公司（Vietnam Airlines）于12月24日重新开通胡志明市至金瓯航线，并采用载客量更大的空客A321机型执飞，以提升运输能力，更好满足旅客出行需求，加强通往金瓯省的航空联系。
+
+12月24日，搭载100多名旅客的VN1061航班于7时25分从新山一国际机场起飞，并于当天8时30分抵达金瓯机场。
+
+航班抵达金瓯机场后，机场以飞机水门礼迎接。Vietnam Airlines向机组人员献花，并向乘客赠送纪念品。随后，地方领导、Vietnam Airlines及有关单位代表共同为航线恢复举行剪彩仪式。
+
+2026年12月24日至31日，Vietnam Airlines采用空客A321机型每周执行3班，采用ATR72机型每天执飞1班。自2027年1月1日起，该航线将增至每天2班，由空客A321和ATR72机型各执飞1班。初期单程票价为85万越盾起，含税费。
+
+金瓯机场自2025年10月30日起暂停运营，以实施扩建项目，并于2026年12月24日正式恢复运营。机场基础设施升级后可接纳空客A321客机。与此前运营的ATR72机型相比，A321载客量更大，有助于提升当地航空运输能力。
+
+恢复胡志明市至金瓯航线是Vietnam Airlines国内航线网络发展战略的一部分，使航空运输更好地服务国家经济社会发展。
+
+作为国家航空公司，Vietnam Airlines注重加强各地区之间的交通联系，充分发挥交通基础设施投资效益，促进全国经济联动发展。该公司将继续拓展航线网络，提升运营能力，加强与各地的联系，为促进旅游业发展、扩大经贸往来以及实现经济两位数增长目标作出贡献。（完）
+
+標籤：Vietnam Airlines、金瓯机场、空客A321客机、航空运输、'Vietnam Airlines、航空运输'
+
+
+---
+### 林同省特色产品街区和蔬菜花卉集市开放迎客
+
+*2026-12-25 19:01｜Nhan Dan Online*
+
+12月24日晚，在林同省春香-大叻坊林园广场，茶叶、咖啡、葡萄酒及“一乡一品”（OCOP）产品和地方特色产品街区、蔬菜花卉集市正式对外开放，旨在宣传推广“大叻——沃土凝聚的精华”品牌。
+
+本次活动是2026年第十一届大叻花卉节的12项主要活动之一，由林同省投资、贸易与旅游促进中心协办，旨在打造一个规模化、具有联动效应和辐射力的产品展示与贸易交流平台。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtagWn179hfz3ZXn92U7EBz5QeQ7eLTZ5qgOcH71XJjh1u/14.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>林同省人民委员会副主席阮玉福在活动上发表讲话。（宝文 摄）</em></p>
+
+在活动上，林同省人民委员会副主席阮玉福强调，凭借独特的自然条件、气候和土壤以及传统生产优势，该省形成了多个特色农业产区，产出一批品质优良、附加值高的产品，受到国内外市场的认可。其中，茶叶、咖啡、葡萄酒、蔬菜、花卉和OCOP产品是林同省最具代表性的特色产品，彰显了当地的形象、品牌和地域特色。
+
+阮玉福同志表示，举办此次活动具有切实意义。这不仅为展示和推广产品提供了平台，也有助于促进生产经营与贸易、服务、旅游业深度融合，为企业对接消费者、寻找合作伙伴、拓展市场、提升产品价值创造有利条件，进一步推动林同省产品深度参加国内外供应链。
+
+本次活动共有120家单位参与，其中30家企业参加茶叶、咖啡、葡萄酒及OCOP特色产品街区活动，另有90家企业、合作社和生产经营单位参加蔬菜花卉集市。众多行业、产品和品牌汇聚于此，形成丰富多样的展示和交易空间，让当地居民和游客有机会了解、体验和选购林同省特色产品。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtauMJUoZXelCS0_b8YFfgdyYn-oJDRa8DENpxTrjPgc-6/3.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>当地居民和游客体验林同省特色产品。（宝文 摄）</em></p>
+
+活动期间，越南农业与环境部农业贸易促进中心还设立越南OCOP产品展示区，吸引来自全国16个省市的50多家企业和合作社参展。
+
+林同省女企业家协会将设立一个联合展位，推广由女性经营者生产的OCOP产品，并于12月31日下午举办女企业家奥黛走秀活动。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtanr5ePZZD8RlER_LXaz4GeIn-oJDRa8DENpxTrjPgc-6/6.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>活动汇聚多个行业的特色产品和知名品牌，打造内容丰富、形式多样的展示空间，让当地居民和游客有机会现场了解、体验和品尝林同省特色产品。（宝文 摄）</em></p>
+
+林同省领导希望茶叶、咖啡、葡萄酒及OCOP特色产品街区和蔬菜花卉集市能成为温馨的相聚之地，汇聚林同大地的物产精华与人文特色，促进文化交流和经贸合作，展现家乡物产的魅力，让每一位到访的居民和游客都能在2026年第十一届大叻花卉节期间收获愉快的体验、美好的印象和难忘的回忆。（完）
+
+標籤：林同省、特色产品街区、物产精华、文化交流、'林同省、文化交流'
+
+
+---
+### 芹苴市举办第二届水乡文化节暨2027年迎新系列活动
+
+*2026-12-25 19:01｜Nhan Dan Online*
+
+12月24日下午，在2026年年终新闻发布会上，芹苴市文化体育与旅游局副局长黎明俊表示，芹苴市人民委员会将举办2026年第二届水乡文化节暨2027年迎新系列活动。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7gkQ5kGs5fCN2bjHMxWm0VjXKuj793rGz85MS70_HQVrA/2512cantho1.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+活动将于2026年12月30日至2027年1月4日举行，主要举办地点包括宁桥坊、丐溪坊和芹苴市人民委员会办公驻地。
+
+活动的首个亮点是将于12月30日19时在宁桥码头步行桥区域举行的开幕式文艺演出。演出舞台设计独特，搭建在水面上相互连接的驳船之上，节目融合光影投影、水上音乐表演、舞台烟花和无人机灯光秀等多种表演形式，并有众多知名艺人参与。
+
+文化节期间，当地居民和游客将有机会体验独具越南西南部特色的文化空间。
+
+特别是，12月31日晚，后江公园将上演精彩纷呈的2027年跨年倒计时灯光音乐盛会，汇聚众多知名艺人，并于2027年1月1日零时以绚丽的高空烟花表演落下帷幕。
+
+此外，新年伊始，芹苴市人民委员会办公驻地将向公众开放，迎接游客前来观赏景观小品和热气球，并欣赏令人印象深刻的3D光影投影秀。
+
+系列活动不仅营造欢乐喜庆的新年氛围，还有助于弘扬水乡文化特色，宣传芹苴市充满活力、重情重义、可持续发展的城市形象。（完）
+
+標籤：芹苴市、第二届水乡文化节、芹苴市人民委员会、'芹苴市、芹苴市人民委员会'
+
+
+---
 ### 越共中央总书记、国家主席苏林：聚焦解决涉及人民群众切身利益的问题
 
 *2026-12-25 16:29｜Nhan Dan Online*
 
 12月25日上午，越共中央政治局、中央书记处同越南祖国阵线和中央各群众团体党委常委会在河内举行工作会议，总结2026年民情及群众工作情况。越共中央总书记、国家主席苏林主持会议。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7jl70pXsZUiw5WHGHXY3bB_8J-EiPuD2kk4_qeYTS7rkw%2F2512lam.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7jl70pXsZUiw5WHGHXY3bB_8J-EiPuD2kk4_qeYTS7rkw/2512lam.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 据越通社报道，越共中央总书记、国家主席苏林代表中央政治局、中央书记处在会议总结讲话中强调，2026年，随着国家经济保持高增长，人民的物质和精神生活持续改善；人民对党、国家以及国家发展前景的信心不断增强；爱国精神与奋发向上的渴望得到充分彰显。
 
@@ -30,57 +182,13 @@
 
 
 ---
-### 2026年十大科技事件【图表新闻】
-
-*2026-12-25 16:29｜Nhan Dan Online*
-
-12月23日，越南科学技术新闻工作者俱乐部公布了2026年十大科学技术事件评选结果。这是越南科学技术新闻工作者俱乐部连续第21年举办这一评选活动，来自中央和地方新闻媒体机构、负责科学技术领域报道的记者和编辑参加评选。评选领域包括机制政策、自然科学、社会科学与人文科学、应用科学、推崇科学家以及国际合作。
-
-標籤：科学技术、越南科学技术新闻工作者俱乐部、'科学技术、越南科学技术新闻工作者俱乐部'
-
-
----
-### 越南市场年货琳琅满目 提前迎接消费热潮
-
-*2026-12-25 16:28｜Nhan Dan Online*
-
-距离春节还有一个多月，从现在起，各家企业、零售商和分销系统已备足货源，等待消费者踊跃采购。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7iG-lLj9QCLACe1wBxhqudi7nb5HtJTbGxKFaYPvRvs9oW7wiEQTEGbbiysayrSLkj0TKSyS3cBzQmxvDRFz7s5_bDIa-7QFd98WPDZ4NxZxvepkKMBhGH1n5wTcl9OoiDwn4SI-4PaSTj-p5hNLuuT%2Fvnanet-potal-hang-viet-nam-chien-ty-trong-lon-tren-thi-truong-hang-hoa-tet-tai-bac-ninh.jpg.webp&q=75"></div>
-
-尽管距离春节购物季还有一个多月，但胡志明市各大批发市场、购物中心和超市的购物氛围日渐浓厚，消费需求已显现回暖迹象。平西市场燕凤糖果糕点摊主说，目前前来购买食品、干货、春节糖果和糕点的顾客，主要是购买礼品赠送亲友的人士或准备出境的越侨。与去年相比，糖果和糕点价格没有太大调整，甚至部分商品还降价促销，以提振消费需求。
-
-走访各大超市和购物中心，处处洋溢着春天和春节的节日气氛。下午时段，尽管尚未到下班时间，位于胡志明市安庆坊的Emart Sala超市已相当热闹。从入口处开始，一排排色彩鲜艳的红色、黄色春节礼篮醒目陈列，吸引了众多顾客。
-
-据观察，这里的春节礼篮价格从几十万越盾到两百多万越盾不等。顾客只需花费39.9万越盾，就可以选购一篮由糖果、咖啡、营养饮料、葡萄酒等组成、包装相当精美的礼品。
-
-各零售分销单位积极开展促销活动、刺激消费，也正在推动购买力提升。绿色百货（Bách Hóa Xanh）超市代表表示，为响应由工贸部发起的2026年第二轮全国集中促销计划，该单位已根据春节购物的不同阶段推出优惠活动。随着农历新年临近，企业预计将加大对生活必需品的优惠力度。
-
-WinMart超市系统代表表示，WinMart和WinMart+全系统预计将把2027年春节生活必需品的储备量较去年同期提高30%至50%。为刺激年末购物旺季的消费，WinMart和WinMart+超市在新鲜蔬菜、水果、肉类、鱼类及海产品上架时，即推出最高40%的降价优惠。
-
-SATRA零售系统也计划于2026年12月至2027年2月期间开展6轮促销活动，每轮约有1000至3000种商品参与降价，许多商品的降价幅度最高可达100%。
-
-从现在起，各分销系统已着手备货，以满足春节购物需求。在胡志明市平田农产品食品批发市场，预计春节前一周左右，货物供应量将迅速增加。高峰期将出现在腊月二十五至二十七日夜间，预计市场进货总量将比平日增加约75%。预计许多春节商品的价格将上涨10%至20%，其中鲜花价格在高峰期可能上涨约30%。
-
-SATRA零售系统预计将为春节前后阶段储备价值约4000亿越盾的商品，比2026年丙午春节增长10.8%。Vissan公司每天可屠宰约1500头牲畜，熟食加工食品日产能约130吨。该公司已主动储备足够连续生产2至3个月的原材料和包装材料，同时承诺在春节前、春节期间及春节后整个阶段保持销售价格稳定。
-
-在接受《青年报》记者采访时，越南食品饮料（F&B）行业运营专家兼战略顾问阮泰平先生认为，今年春节期间影响消费需求的主要因素是消费者心理。面对过去一年的种种困难，民众在支出方面趋于谨慎，但这并不意味着他们持悲观态度或放弃春节购物。
-
-Kantar针对2026年春节消费行为开展的研究覆盖越南2938名受访者。结果显示，多达79%的受访者计划增加春节期间的支出，略高于去年的78%。值得注意的是，计划削减支出的受访者比例仅为6%，较去年记录的14%大幅下降。近年来春节市场的一项显著变化，是购物需求逐渐转向线上渠道。
-
-TikTok Shop电子商务平台代表阮氏莺表示，消费者早在约两个月前就已开始寻找满足春节迎新需求的商品。购物过程也发生了诸多变化，消费者的购物需求不再局限于事先列入购物清单的商品，还会通过产品介绍视频、春节准备经验分享以及直播带货等方式得到激发。（完）
-
-標籤：春节、年货零售商分销系统、消费者、'春节、消费者'
-
-
----
 ### 越南旅游业的转型发展
 
 *2026-12-25 16:28｜Nhan Dan Online*
 
 革新40年后，越南已发展成为全球旅游业增长最快的旅游目的地之一。2026年前11个月，越南接待国际游客近2160万人次，并第七次荣获“世界领先遗产目的地”称号。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7iyeiQASUTWQpsnQ4IDCs4xdg_0p1uFCM6ciNdNjkEgSw%2F2512cauvang.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7iyeiQASUTWQpsnQ4IDCs4xdg_0p1uFCM6ciNdNjkEgSw/2512cauvang.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 1960年越南旅游业创立之初，全行业仅有9家酒店，共152间客房。随着机制逐步开放、住宿业所有制形式日益多样化，国际游客人数在1995年增至130万人次，2000年达到210万人次，并于2019年攀升至1800万人次的峰值，旅游业对国内生产总值（GDP）的贡献率约为9.2%。
 
@@ -108,67 +216,37 @@ TikTok Shop电子商务平台代表阮氏莺表示，消费者早在约两个月
 
 
 ---
-### 越南政府发布决定 要求同步、有效落实国家反腐败、反消极战略
-
-*2026-12-25 16:11｜Nhan Dan Online*
-
-越南政府总理近日颁布第2459/QĐ-TTg号决定，发布落实至2030年国家反腐败、反消极战略及《联合国反腐败公约》的计划（2026—2030年）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.nhandan.vn%2Fassets%2Fweb%2Fstyles%2Fimg%2Fshare_fb.jpg&q=75"></div>
-
-该计划旨在具体化并同步、全面、有效落实战略各项任务和措施，与执行《联合国反腐败公约》相结合，助力完成既定目标。组织实施按“六明确”方针分工：明确人、明确事、明确权限、明确责任、明确时间、明确结果。
-
-重点任务和措施包括：完善经济社会管理和反腐败、反消极政策法律；健全组织机构，完善公务制度，建设廉洁的干部、公务员和职员队伍；提高执法效率；加强检查监督；发挥社会作用，强化社会责任，提高该领域国际合作成效。
-
-计划要求继续审查、修改、补充并同步完善国家和非国有部门经济社会管理和反腐败、反消极政策法律，着力解决重点、关键及腐败、消极行为风险较高领域中的漏洞、不足和重叠问题。
-
-同时，重视完善数字经济、数字资产和网络空间交易等新领域管理机制；建立早期识别、同步处理体制瓶颈的机制，防止其被利用来实施腐败、消极行为。继续审查、精简组织机构，推进分级分权与权力控制相结合，完善公务员、职员薪酬政策。
-
-计划要求严明纪律规矩，在检查、监督、监察、审计、调查、起诉、审判和执行活动中控制权力。同时，在反腐败职能机关，特别是专门机关、单位中践行廉洁，坚决反腐败、反消极。
-
-检查监督方法需朝着主动预防方向革新，及时提出完善体制政策的建议；加强早期识别、预测、预警和处理违规行为。对政策法律执行以及重要计划、项目、工程的跟踪、监督需从初期阶段加强。
-
-为提高社会认识和强化社会责任，计划要求革新反腐败、反消极法律宣传普及教育的内容和形式，并与数字技术应用和现代传播相结合。反腐败、反消极和廉洁教育内容继续按不同学段和对象纳入教育培训计划。
-
-与此同时，提高信息传播质量；按规定鼓励、奖励和保护提供信息、举报腐败、消极行为的人，同时严肃处理故意诬告、制造混乱的虚假举报行为。
-
-计划还鼓励、支持企业建设廉洁经营文化，加强与国家机关配合，及时预防、发现和处理腐败、消极行为，特别是在非国有部门。同时，越南继续积极参与《联合国反腐败公约》的实施，充分行使缔约国权利并履行相关义务，为提升该领域国际合作成效作出贡献。（完）
-
-標籤：反腐败、反消极、反浪费、'反腐败、'
-
-
----
 ### 平安夜的河内熠熠生辉【组图】
 
 *2026-12-25 11:22｜更新：2026-12-25 12:03｜Nhan Dan Online*
 
 冬日时节，街头巷尾华灯初上，来自各地的人们纷纷涌向首都河内市中心，感受浓浓的圣诞节日氛围。从河内大教堂到还剑湖，圣诞的缤纷色彩与璀璨的城市灯光交相辉映，欢声笑语此起彼伏，处处洋溢着团聚的温馨气息。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQVovNb8EcysHV-Haxid-o9pbuY0jYnvUiKKhHVgLso0ExT5s3tpTURB6T0wYAyw4cA%2Fkhong-khi-giang-sinh.jpg.avif&q=75"></div><p align="center"><em>夜幕降临，河内大教堂在市中心格外引人注目，在绚丽的装饰灯光映衬下熠熠生辉。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQVovNb8EcysHV-Haxid-o9pbuY0jYnvUiKKhHVgLso0ExT5s3tpTURB6T0wYAyw4cA/khong-khi-giang-sinh.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>夜幕降临，河内大教堂在市中心格外引人注目，在绚丽的装饰灯光映衬下熠熠生辉。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQVovNb8EcysHV-Haxid-o9pbuY0jYnvUiKKhHVgLso0Et6V9ngG3vwjMFqzkBzTcwg%2Fkhong-khi-giang-sinh-2275.jpg.avif&q=75"></div><p align="center"><em>这座古老的建筑结构是首都圣诞景观中的一大亮点。</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQVovNb8EcysHV-Haxid-o9pbuY0jYnvUiKKhHVgLso0Et6V9ngG3vwjMFqzkBzTcwg/khong-khi-giang-sinh-2275.jpg.avif"></div><p align="center"><em>这座古老的建筑结构是首都圣诞景观中的一大亮点。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQVovNb8EcysHV-Haxid-o9pbuY0jYnvUiKKhHVgLso0Exa6BeFwjPu0Fjl3WSDhtwQ%2Fkhong-khi-giang-sinh-6907.jpg.avif&q=75"></div><p align="center"><em>河内大教堂前的教堂街和教会街人头攒动，众多教民、年轻人和外国游客聚集在教堂广场，参加弥撒。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQVovNb8EcysHV-Haxid-o9pbuY0jYnvUiKKhHVgLso0Exa6BeFwjPu0Fjl3WSDhtwQ/khong-khi-giang-sinh-6907.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>河内大教堂前的教堂街和教会街人头攒动，众多教民、年轻人和外国游客聚集在教堂广场，参加弥撒。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQVovNb8EcysHV-Haxid-o9pbuY0jYnvUiKKhHVgLso0Ea3d4DW3imLsOuQrLPxowRA%2Fkhong-khi-giang-sinh-7964.jpg.avif&q=75"></div><p align="center"><em>随着平安夜临近，涌向大教堂的人群越来越多。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQVovNb8EcysHV-Haxid-o9pbuY0jYnvUiKKhHVgLso0Ea3d4DW3imLsOuQrLPxowRA/khong-khi-giang-sinh-7964.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>随着平安夜临近，涌向大教堂的人群越来越多。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQVovNb8EcysHV-Haxid-o9pbuY0jYnvUiKKhHVgLso0ESuaVVbfBrVe9OXHrEVKTWA%2Fkhong-khi-giang-sinh-2026.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQVovNb8EcysHV-Haxid-o9pbuY0jYnvUiKKhHVgLso0ESuaVVbfBrVe9OXHrEVKTWA/khong-khi-giang-sinh-2026.jpg.avif?w=800&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQVovNb8EcysHV-Haxid-o9pbuY0jYnvUiKKhHVgLso0E5GW_TaRXTtS2bIndCk8Bxw%2Fkhong-khi-giang-sinh-6253.jpg.avif&q=75"></div><p align="center"><em>天气微凉，细雨时而飘落，但丝毫没有减弱河内大教堂周边街道迎接圣诞、欢聚一堂的热烈气氛。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQVovNb8EcysHV-Haxid-o9pbuY0jYnvUiKKhHVgLso0E5GW_TaRXTtS2bIndCk8Bxw/khong-khi-giang-sinh-6253.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>天气微凉，细雨时而飘落，但丝毫没有减弱河内大教堂周边街道迎接圣诞、欢聚一堂的热烈气氛。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQVovNb8EcysHV-Haxid-o9pbuY0jYnvUiKKhHVgLso0EAuCecxPqY2KHE5cUc5Klvw%2Fkhong-khi-giang-sinh-1402.jpg.avif&q=75"></div><p align="center"><em>有关职能力量在人员密集区域执行交通疏导任务，维护安全与社会秩序。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQVovNb8EcysHV-Haxid-o9pbuY0jYnvUiKKhHVgLso0EAuCecxPqY2KHE5cUc5Klvw/khong-khi-giang-sinh-1402.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>有关职能力量在人员密集区域执行交通疏导任务，维护安全与社会秩序。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQVovNb8EcysHV-Haxid-o9pbuY0jYnvUiKKhHVgLso0ETaWWh08B-mTcsxQA_tfBRA%2Fkhong-khi-giang-sinh-2381.jpg.avif&q=75"></div><p align="center"><em>圣诞装饰品、礼品和节日配饰吸引市民选购，为年末增添浓浓节日气息。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQVovNb8EcysHV-Haxid-o9pbuY0jYnvUiKKhHVgLso0ETaWWh08B-mTcsxQA_tfBRA/khong-khi-giang-sinh-2381.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>圣诞装饰品、礼品和节日配饰吸引市民选购，为年末增添浓浓节日气息。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQVovNb8EcysHV-Haxid-o9pbuY0jYnvUiKKhHVgLso0E-yqsmBT7Mo1ssCHo3ARDeA%2Fkhong-khi-giang-sinh-9607.jpg.avif&q=75"></div><p align="center"><em>对许多人而言，欢度圣诞不仅是一次休闲娱乐的相约，更是与亲友相聚、分享情感、享受温馨宁静时光的机会。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQVovNb8EcysHV-Haxid-o9pbuY0jYnvUiKKhHVgLso0E-yqsmBT7Mo1ssCHo3ARDeA/khong-khi-giang-sinh-9607.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>对许多人而言，欢度圣诞不仅是一次休闲娱乐的相约，更是与亲友相聚、分享情感、享受温馨宁静时光的机会。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQVovNb8EcysHV-Haxid-o9pbuY0jYnvUiKKhHVgLso0EoAyDRqSEDZpIve1jPzNSsg%2Fkhong-khi-giang-sinh-9216.jpg.avif&q=75"></div><p align="center"><em>市民悠闲地漫步在还剑湖步行街。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQVovNb8EcysHV-Haxid-o9pbuY0jYnvUiKKhHVgLso0EoAyDRqSEDZpIve1jPzNSsg/khong-khi-giang-sinh-9216.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>市民悠闲地漫步在还剑湖步行街。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQVovNb8EcysHV-Haxid-o9pbuY0jYnvUiKKhHVgLso0EL1NsvNKJba0jRwjLNDBHeg%2Fkhong-khi-giang-sinh-2026-23a.jpg.avif&q=75"></div><p align="center"><em>一对年轻情侣在还剑湖畔度过浪漫的圣诞之夜。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQVovNb8EcysHV-Haxid-o9pbuY0jYnvUiKKhHVgLso0EL1NsvNKJba0jRwjLNDBHeg/khong-khi-giang-sinh-2026-23a.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>一对年轻情侣在还剑湖畔度过浪漫的圣诞之夜。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQVovNb8EcysHV-Haxid-o9pbuY0jYnvUiKKhHVgLso0EpBVE6TGM9YcfP-YTqMx5NQ%2Fkhong-khi-giang-sinh-3011.jpg.avif&q=75"></div><p align="center"><em>尽管并非周末，还剑湖步行街仍向市民和游客开放，方便大家休闲娱乐、欢度圣诞。</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQVovNb8EcysHV-Haxid-o9pbuY0jYnvUiKKhHVgLso0EpBVE6TGM9YcfP-YTqMx5NQ/khong-khi-giang-sinh-3011.jpg.avif"></div><p align="center"><em>尽管并非周末，还剑湖步行街仍向市民和游客开放，方便大家休闲娱乐、欢度圣诞。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGyuv_fprELOb0uOdX6-dQVovNb8EcysHV-Haxid-o9pbuY0jYnvUiKKhHVgLso0Eew5JxRpdYVZdZgyh-kaMNg%2Fkhong-khi-giang-sinh-4687.jpg.avif&q=75"></div><p align="center"><em>“红天鹅”俱乐部延续年度传统，成员身着圣诞老人和圣诞老奶奶服装，在12月24日晚间舞会结束后，聚集在栖旭桥畔合影留念。</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/Gyuv_fprELOb0uOdX6-dQVovNb8EcysHV-Haxid-o9pbuY0jYnvUiKKhHVgLso0Eew5JxRpdYVZdZgyh-kaMNg/khong-khi-giang-sinh-4687.jpg.avif"></div><p align="center"><em>“红天鹅”俱乐部延续年度传统，成员身着圣诞老人和圣诞老奶奶服装，在12月24日晚间舞会结束后，聚集在栖旭桥畔合影留念。</em></p>
 
 標籤：河内、大教堂、平安夜、圣诞节、河内圣诞节、还剑湖空间景观、还剑湖、'河内、还剑湖'
 
@@ -180,7 +258,7 @@ TikTok Shop电子商务平台代表阮氏莺表示，消费者早在约两个月
 
 应中国国务院总理李强的邀请，越南政府总理黎明兴将赴华出席湄公河—澜沧江合作第五次领导人会议。值此之际，云南省社会科学院中国（昆明）南亚东南亚研究院越南研究所所长王育谦接受越南《人民报》驻华记者专访时高度评价澜湄合作十年成果与越南的角色和作用，期待黎明兴总理此访圆满成功，越南与云南的合作不断走深走实。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLFsq1eOBCO6Uc2tdKtajnV2kg5JtCDtR_C_0-8697DCGAn62ngTY0fKLbp32aWzd9w%2F261225-van-nam.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLFsq1eOBCO6Uc2tdKtajnV2kg5JtCDtR_C_0-8697DCGAn62ngTY0fKLbp32aWzd9w/261225-van-nam.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 谈到澜湄合作十年成果与越南的角色和作用时，王育谦所长认为，澜湄合作十年间已从倡议成长为区域合作的“金色样板”。其成果可从三个方面体现。其一，发展动能方面，中国与湄公河五国贸易额突破5000亿美元，较十年前增长150%，约占中国同东盟贸易额的一半；其二，安全与治理方面，“平安澜湄行动”与湄公河联合巡逻执法持续运行，跨境网赌电诈打击与水文信息共享机制逐步成型；其三，制度与人文合作方面，六国共同建立了包括领导人会议、外长会、高官会、联合工作组会在内的多层次、宽领域合作架构。
 
@@ -444,55 +522,29 @@ TikTok Shop电子商务平台代表阮氏莺表示，消费者早在约两个月
 
 
 ---
-### 越共中央总书记、国家主席苏林：彻底解决长期积压问题，主动防范新的浪费现象
+### 隆城国际机场成功进行实机试飞
 
-*2026-12-24 17:20｜更新：2026-12-24 18:02｜Nhan Dan Online*
+*2026-12-25 19:00｜Nhan Dan Online*
 
-12月24日上午，中央反腐败、反浪费、反消极指导委员会在河内召开全国会议，总结2026年反腐败、反浪费、反消极工作，部署2027年任务。越共中央总书记、国家主席、中央指导委员会主任苏林主持会议。
+在机场运营准备、启动和过渡（Operational Readiness and Airport Transfer – ORAT）计划框架内，12月25日，越南航空港总公司（ACV）同相关单位配合，在隆城国际机场（隆城机场）成功进行了ORAT试飞。
 
-2026年，反腐败、反浪费、反消极工作取得了一些突出成果：参谋制定并颁布了多项主张、观点、任务以及突破性、战略性措施，推动反腐败、反浪费、反消极工作进入新阶段，既坚决、坚持不懈地开展反腐败、反浪费、反消极斗争，又保持稳定，实现快速、可持续发展，为促进经济社会发展，保障国防安全，增强干部、党员和人民群众的信心作出贡献。
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7iG-lLj9QCLACe1wBxhqudif3rcqAwuCPklXeHmzCstX_o0_tJJKdlsiVHtbwI6mVYEEEHr2OZ3OYoJGPBas56w7athXFShfB0VkzdxMylY0WGRLlYlUKbNuV8S4WVtQL2mT1Tkt5ChmvtVqIErG_Ki/vnanet-potal-to-chuc-thanh-cong-chuyen-bay-orat-bang-tau-bay-thuc-te-tai-san-bay-long-thanh.jpg.webp"></div>
 
-加强反浪费工作，特别是指导彻底处理长期积压的工程、项目以及机构调整后多余的房屋和土地设施，以盘活资源、服务经济社会发展，同时查明并追究相关集体和个人的责任。
+据越通社报道，这是隆城机场ORAT计划首次引入真实飞机参与运行，标志着该机场在综合运营能力验证进程中迈出了重要一步。
 
-越共中央总书记、国家主席苏林强调，初步取得的这些成果值得肯定，但绝不能因此产生麻痹思想或满足情绪；必须继续采取更加坚决有力的措施，因为腐败、浪费和消极现象仍然发生在多个领域，特别是在土地管理、建设投资、银行、能源等资源高度集中的领域以及国家重点工程项目中。
+本次试飞的重点是通过模拟泰国曼谷至隆城的国际航班场景，全面检验国际航班服务流程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmftS_GUKGMJY5CdT91CNjLT_d9VsJBX305oE2M386N2CiBlgtBE3e-aBnJ-ho5nT_tzNsBlpe1o8PRjge07WGdbhj-7uMX3jkt4pTQTNmfYv_WIvh0bCfx9ut6ZluO5OUoel7maA9jYkYtgtQaJDSbkn-oJDRa8DENpxTrjPgc-6%2Fvnanet-potal-hoi-nghi-toan-quoc-tong-ket-cong-tac-phong-chong-tham-nhung-lang-phi-tieu-cuc-nam.jpg.avif&q=75"></div><p align="center"><em>会议现场。</em></p>
+为实施该计划，越捷航空（Vietjet Air）调派了一架空客A321客机执行调机飞行（即不载客的调机航班），从新山一国际机场飞往隆城机场，于当日8时00分降落，并于9时30分离开隆城返回新山一。
 
-关于2027年的方向和任务，越共中央总书记、国家主席要求建设廉洁、坚强的党组织，打造廉洁奉公、有担当、有能力、敢于为共同利益承担责任的干部队伍。党支部必须成为党员畅所欲言、相互提醒、帮助彼此改正缺点的地方。评价一个党组织，不能只看发现了多少案件和问题，还要看是谁发现的，党委和主要负责人如何处理；鼓励和保护主动发现问题、如实报告的人员，同时严肃处理隐瞒、包庇违规行为的人员。
+在航空器运行及地面服务方面，A321客机降落后接受了水门礼，随后滑入停机位并严格按照国际航班标准流程接受保障服务。登机桥、客梯车以及地面电源车、气源车等保障设备和车辆按既定顺序依次靠接飞机；保障作业完成后，飞机被推出、牵引至滑行道并起飞。整个过程按照专为ORAT计划制定的安全保障方案及应急预案开展，实现了空中交通管制、机组、飞行区运营力量与地面服务单位之间的紧密协同。
 
-越共中央总书记、国家主席苏林要求，从源头主动预防腐败、浪费和消极现象，以权力监督制约为核心。中央内政部牵头提出相关机制，防止在法律制定过程中出现利益集团行为以及在法律实施过程中谋取私利的行为；建设和管理国家反腐败、反浪费、反消极现象数据库。
+在旅客服务方面，来自各参与机关和单位的200名工作人员被分为两组，按照既定脚本，分别由100人扮演进港航班旅客、100人扮演离港航班旅客。其中，模拟VJ9660次航班的离港旅客组演练了国际出发全流程：从航空公司值机柜台开始，进行VeriPax信息核验，依次通过卫生检疫、出境检查、安全检查、海关查验等环节，最终前往登机口。
 
-越共中央总书记、国家主席苏林要求厉行节约，彻底解决长期积压问题，主动防范新的浪费现象。政府党委指导彻底处理长期积压的项目以及机构调整后多余的房屋和土地设施。这项工作必须在2027年内完成。符合条件的项目要加快进度，尽早投入使用；无法继续实施的项目则依法终止。绝不能使违规行为合法化。
+ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有运行流程均按模拟脚本执行，此次试飞并非商业航班，也不承担旅客运输任务。通过使用真实飞机、由工作人员扮演旅客开展国际航班保障演练，该计划重点评估机场各系统及旅客服务、行李处理、航空器运行和地面保障等流程的协同能力与同步性。
 
-越共中央总书记、国家主席苏林提醒，要以严肃、人道、依法的方式处理腐败、浪费和消极现象案件及事件，最大限度追回资产，防止违规行为再次发生。有关职能部门要主动发现重点领域和新兴领域中的违规行为；集中力量彻底解决社会舆论关注的严重、复杂案件及事件；确保不发生冤假错案、不遗漏犯罪分子，并坚决惩治腐败行为。
+该计划的实施结果将作为ACV及各相关单位调整和完善运行流程与保障方案的重要依据。ACV表示，隆城机场以建设成为智慧、现代且环境友好的航空港为发展定位，其中科技与数字化转型在整个运营链条中发挥着基础性作用。（完）
 
-国会、各级人民议会、祖国阵线、政治社会组织和新闻媒体继续发挥监督作用；保障人民获取信息的权利，使人民能够直接监督和评估工作成效。（完）
-
-標籤：越共中央总书记、国家主席、苏林、反腐败、反浪费、反消极、中央内政部、'越共中央总书记、中央内政部'
-
-
----
-### 泰国加强外国劳工管理，打击人口贩运
-
-*2026-12-25 16:11｜Nhan Dan Online*
-
-泰国正在推进防止和打击人口贩运、加强外国劳工管理的措施。该国刚在南部甲米府发现250多名非法移民，同时收紧对外国人工作许可证的规定，其中包括针对从事产品推广的网络红人的规定。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.nhandan.vn%2Fassets%2Fweb%2Fstyles%2Fimg%2Fshare_fb.jpg&q=75"></div>
-
-据越通社报道，泰国总理阿努廷·查恩维拉军12月24日表示，政府不容忍非法用工、人口贩运、使用童工和各种形式的剥削。有关部门正在协调配合，在确保遵循人道主义原则的前提下，将在甲米府发现的一批人员送回本国或转往愿意接收的第三国。
-
-阿努廷总理表示，警方正就该案件是否涉及有组织犯罪网络展开调查。他强调，防止这类犯罪的努力体现了政府的承诺，同时认为该事件不应影响泰国加入经济合作与发展组织（OECD）的进程。
-
-此前，共有254名被确认为孟加拉国公民和罗兴亚人的人员在甲米府多个地点被发现。当局已对3名涉嫌与跨国人口贩运网络有关的嫌疑人发出逮捕令。孟加拉国驻曼谷大使馆代表团已前往甲米府协助核实国籍和识别受害者。
-
-泰国第四军区司令查克里·乌贾拉塔纳中将表示，筛查和调查工作仍在进行，因此尚不能对该移民群体作出全面结论。
-
-同日，泰国政府也明确要求外国网络红人在该国开展有偿广告活动前必须持有工作许可证，即使已获发非移民商务、工作签证（Non-Immigrant B）。
-
-根据2017年《外国劳工管理皇家法令》及其修正案，外国人无证工作或超出许可范围工作，可能被处以5000至5万泰铢（147至1474美元）的罚款、被驱逐出境，并被禁止在2年内申请新的工作许可证。非法雇用外国劳工的个人和企业也将面临每名违规劳工1万至10万泰铢的罚款。（完）
-
-標籤：外国劳工.外劳、人口贩运、认可贩卖、'外国劳工.外劳、认可贩卖'
+標籤：隆城国际机场、ORAT试飞、越南航空港总公司、越捷航空、国际航班、VJ9660航班、智慧环保航空港、'隆城国际机场、智慧环保航空港'
 
 
 ---
@@ -502,7 +554,7 @@ TikTok Shop电子商务平台代表阮氏莺表示，消费者早在约两个月
 
 2026年外交成就表明，越南在主动参与、积极贡献和塑造地区及国际议程方面发挥着日益重要的作用。在此基础上，担任2027年亚太经济合作组织（APEC）东道主是越南推动地区共识、加强多边合作和提高国际地位的机会。这是澳大利亚国立大学（ANU）科拉尔·贝尔亚太事务学院国际关系专业研究生潘春勇在接受越通社驻澳大利亚记者采访时的评价。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hHVTDR1ulKxLAhlYrRkouA8XG8fCSmVKghKMP9LMzuzQ%2F2512apec.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hHVTDR1ulKxLAhlYrRkouA8XG8fCSmVKghKMP9LMzuzQ/2512apec.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 评价越南2026年对外活动时，潘春勇先生强调了三大印记。第一，与大国关系继续朝着平衡方向巩固，取得许多务实成果。第二，伙伴网络不断扩展，伙伴关系不断深化。第三，越南在多边事务中的声音和作用日益受到重视，体现在对地区和国际问题的积极贡献上。
 
@@ -530,7 +582,7 @@ TikTok Shop电子商务平台代表阮氏莺表示，消费者早在约两个月
 
 值此越南人口日65周年（1961年12月26日—2026年12月26日）之际，人口工作也面临着新的挑战。生育水平持续低于更替水平，人口老龄化进程不断加快，提高人口素质的要求日益迫切。自2026年7月1日起施行的《人口法》及相关指导性文件，正逐步将应对上述问题的各项政策具体化。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7jANsjU0XK4H85tJOe8XbBjJ_qCQ0WvAxDacU64z4HPug%2F2512danso.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7jANsjU0XK4H85tJOe8XbBjJ_qCQ0WvAxDacU64z4HPug/2512danso.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 65年来，人口工作为调控人口规模、改善健康状况和提高生活质量作出了重要贡献。婴儿死亡率从1993年的43.3‰降至2025年的11.2‰；人均预期寿命则从65.5岁提高至74.7岁。
 
@@ -562,57 +614,13 @@ TikTok Shop电子商务平台代表阮氏莺表示，消费者早在约两个月
 
 
 ---
-### 澜湄合作：越南愿为共同繁荣作出积极、负责任的贡献
-
-*2026-12-24 23:39｜更新：2026-12-25 00:16｜Nhan Dan Online*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw3TDusIcN23FldG6zKQQbFFdaJebVxR33z-kGn7hJGkAQ%2F1-3960.jpg.webp&q=75"></div>
-
-应中国国务院总理李强邀请，越南政府总理黎明兴将率越南高级代表团出席在中国广西桂林市举行的澜沧江—湄公河合作（简称“澜湄合作”）第五次领导人会议。会议前夕，越南驻华大使范清平就会议内容、越南所作贡献以及越中关系接受了越通社驻北京记者的采访。
-
-回顾澜湄合作十年历程，范清平大使表示，突出成就体现在合作框架构建较为全面；务实合作不断深化，十年来澜湄合作专项基金支持了约1000个项目；水资源合作取得显著进展，特别是向湄公河国家提供全年水文数据共享三个方面。
-
-范清平大使表示，越南期待在桂林举行的第五次领导人会议为澜湄合作注入新动力，同时提升澜湄合作与东盟及其他湄公河合作机制间的协调效能。他强调，越南愿同中国及各成员国一道，为区域合作与共同繁荣作出积极、负责任的贡献。
-
-谈及本次会议后与中国共同担任澜湄合作共同主席国的角色，范清平大使表示，越南提出三大重点方向。一是推动科技创新、数字化转型和绿色转型合作，支持企业更深入地参与全球生产链和供应链；二是加强交通基础设施、物流、能源、制度、数字及人文等领域的全方位互联互通；三是加强水资源安全和湄公河流域可持续发展合作，加大水文气象及水库运行数据共享力度，并在水资源监测及应对气候变化中应用人工智能技术。
-
-关于双边活动，范清平大使指出，黎明兴总理与中国国务院总理李强的会谈将成为此访的重要亮点。双方将借此梳理高层共识落实进展，特别是越共中央总书记、国家主席苏林于2026年4月中旬对华进行国事访问取得的成果；并确定2027年合作重点，从而巩固政治互信，推动按照“六个更”总体目标构建具有战略意义的越中命运共同体。
-
-范清平大使表示，在务实合作方面，双方致力于推动铁路和物流互联互通，扩大越南农产品对华出口，并深化高质量投资及科技合作。在地方合作方面，中国广西与越南各地方正积极推进友谊—友谊关、芒街—东兴智慧口岸试点建设，同时推动同登—河内和芒街—下龙—海防标准轨铁路项目合作。（完）
-
-標籤：澜湄合作、澜湄合作专项基金、越南驻华大使、'澜湄合作、越南驻华大使'
-
-
----
-### 金瓯省投资逾2万亿越盾建设风力发电厂项目
-
-*2026-12-24 23:29｜更新：2026-12-25 00:15｜Nhan Dan Online*
-
-12月24日，安东可再生能源投资股份公司与金瓯省人民委员会在潘玉显乡联合举行安东1号风力发电厂项目启动仪式。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD3vt6IF7GS05J_xyeoguy4xlRq9Qx1egGSPqp_5N8qxV3TnsA0LNd-3c_i_X87c2mntV6DPorAIoEqdc7ifABchx_8T4_OpMlbP1X5DAPLKNjPuDA-VXyC4-5eT6Slu6Ss%2Fvnanet-potal-ca-mau-khoi-dong-du-an-nha-may-dien-gio-an-dong-1-hon-2000-ty-dong.jpg.webp&q=75"></div>
-
-该项目于2021年11月23日获省人民委员会批准投资主张，设计装机容量为50兆瓦，总投资超过2万亿越盾。项目包括8台单机容量为6.25兆瓦的海上风力发电机组，以及海底电缆系统、变电站和110千伏并网输电线路。
-
-安东可再生能源投资股份公司总经理范明成表示，投资方力争在2027年第一季度完成可行性研究报告的评审与批准；2027年第二季度开展征地拆迁、土地及海域使用权划拨、资金落实、承包商遴选等手续并正式开工建设。该项目预计于2028年第一季度投入商业运营。
-
-电厂投运后，预计年发电量约1.344亿千瓦时，可为国家电网补充清洁电力，增加地方财政收入，并为当地创造就业机会。目前，投资方正集中投入资金、人力和设备，全力推进项目建设，确保按计划完成。
-
-金瓯省人民委员会副主席黄志愿表示，合并后，该省在发展近海及海上风电方面拥有了更大的空间与潜力。凭借超过310公里的海岸线以及约12万平方公里的海域面积，金瓯省具备发展可再生能源尤其是风电的优越条件。
-
-据金瓯省工贸厅消息，到2030年，该省预计还将新增34个风电项目投入运营，总装机容量达2309兆瓦。仅2026年，该省已开工和奠基10个项目，总装机容量694兆瓦。该厅目前正加快完善投资主张审批和投资者遴选程序，同时密切跟踪已确定投资方项目的审批材料、场地准备、施工建设、并网及运营进度，并全面排查海上风电的发展条件。（完）
-
-標籤：金瓯省、风力发电厂、可再生能源、'金瓯省、可再生能源'
-
-
----
 ### 越共中央总书记、国家主席苏林主持2026年反腐败、反浪费、反消极工作总结会议
 
 *2026-12-24 11:11｜更新：2026-12-24 12:21｜Nhan Dan Online*
 
 12月24日上午，在河内，越共中央反腐败、反浪费、反消极指导委员会召开2026年反腐败、反浪费、反消极工作总结暨2027年任务部署会议。越共中央总书记、国家主席苏林以及各位党和国家领导人共同主持会议。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/4yZlAlrMy2Gm6Qo2izIyx9kREVdR9JUWXkcP5chg7czyQCf_TSWn4CQ4lo2lCz5F/01-5584.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>越共中央总书记、国家主席苏林主持召开越共中央完善法律制度指导委员会第二次会议。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/aqHIMMoaesRILnx16PKUzHPkdQmRMDKnvUYQc-7NdDhoYb7Qx3G5U2qSPOwmQYqaOS6F1UhFiQNZ2GDe9Klc9A/261225bct01.png.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>越共中央政治局、中央书记处与中央民运、阵线及中央各团体党委常委会就2026年民众情况和民运工作举行工作会议。</em></p>
 
 標籤：苏林、反腐败反浪费反消极、总结会议、'苏林、总结会议'
 
@@ -662,7 +670,7 @@ TikTok Shop电子商务平台代表阮氏莺表示，消费者早在约两个月
 
 *2026-12-22 11:40｜更新：2026-12-22 13:33｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw2RuHTwWGiJZOb1SUjWEsttZ8KnDxZ_wY1zMAqMABs63A%2F1-8187.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw2RuHTwWGiJZOb1SUjWEsttZ8KnDxZ_wY1zMAqMABs63A/1-8187.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 12月22日上午，中共中央政治局常委、中国全国政协主席王沪宁率领中国共产党代表团离开河内，圆满结束2026年12月20日至22日对越南进行的工作访问。王沪宁同志此次访越是应越共中央委员会邀请进行的。
 
@@ -690,7 +698,7 @@ TikTok Shop电子商务平台代表阮氏莺表示，消费者早在约两个月
 
 *2026-12-22 17:10｜更新：2026-12-22 21:40｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtarxjE7bSS16tQJ1CwS5AagCd6X7i9CtZCExHmIkNTQv7%2Ftphcm.jpg.avif&q=75"></div><p align="center"><em>胡志明市中心城区一角。（世英 摄）</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtarxjE7bSS16tQJ1CwS5AagCd6X7i9CtZCExHmIkNTQv7/tphcm.jpg.avif"></div><p align="center"><em>胡志明市中心城区一角。（世英 摄）</em></p>
 
 《胡志明市百年愿景总体规划》不仅着眼于塑造这座超级都市的发展空间，还致力于提升居民生活质量。从构建多中心城市格局、发展公共交通、建设绿地空间到完善基本生活配套设施，新的规划理念充分体现了以人为本的发展导向。
 
@@ -700,7 +708,7 @@ TikTok Shop电子商务平台代表阮氏莺表示，消费者早在约两个月
 
 胡志明市规划与建筑局总体规划处处长李庆心草表示，制定以人为本、具有百年愿景的总体规划是一项具有紧迫性和历史意义的任务。依托连贯一体的城市空间布局，胡志明市确定了金融、高科技和工业三大主导功能，以及海港、物流、机场和旅游四大战略发展动力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtat5OQ3XUO_iAyi0JfqTVcYa679KfaTc20LJVFl2LIF8C%2Fkhoi0590.jpg.avif&q=75"></div><p align="center"><em>各位代表出席“胡志明市百年愿景规划——以人民为本的城市”研讨会。（撰稿人供图）</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtat5OQ3XUO_iAyi0JfqTVcYa679KfaTc20LJVFl2LIF8C/khoi0590.jpg.avif"></div><p align="center"><em>各位代表出席“胡志明市百年愿景规划——以人民为本的城市”研讨会。（撰稿人供图）</em></p>
 
 规划旨在将胡志明市建设成为宜居、智慧、现代化、全面发展的全球性城市，跻身世界一流城市行列。
 
@@ -710,7 +718,7 @@ TikTok Shop电子商务平台代表阮氏莺表示，消费者早在约两个月
 
 到2050年，胡志明市城市轨道交通网络预计将建成约960公里地铁（MRT），以及450公里轻轨和地面有轨电车线路。公共交通客运分担率力争到2030年达到35%至50%，2045年至2050年提高至65%。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtarT7WfqrlH7yUFJC50pWJU8Zxri8JoCu0DUk9iWplomtjHe_o26jORjsxpN5KrOzUA%2F08ac65b4a3d02c8e75c110.jpg.avif&q=75"></div><p align="center"><em>从高空俯瞰西贡河及市中心区域。（光贵 摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtarT7WfqrlH7yUFJC50pWJU8Zxri8JoCu0DUk9iWplomtjHe_o26jORjsxpN5KrOzUA/08ac65b4a3d02c8e75c110.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>从高空俯瞰西贡河及市中心区域。（光贵 摄）</em></p>
 
 李庆心草先生强调，只有真正改善居民生活，城市规划才能取得实效。这种改善体现在缩短出行时间、增加就业机会、改善公园和水域环境，以及提高居民获得适宜住房的便利程度等方面。
 
@@ -718,7 +726,7 @@ TikTok Shop电子商务平台代表阮氏莺表示，消费者早在约两个月
 
 因此，城市增长模式要从过度依赖土地、投资资金和廉价劳动力转向以生产率、知识和创新为驱动。经济适用房、就业、公共交通、公共空间、医疗、教育和社会保障等基本需求都应在规划中统筹考虑，确保不同群体都能公平享有城市发展成果。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtarxjE7bSS16tQJ1CwS5AagAYhwTfWxyDmQ2H-_juZ9vP%2Ftphcm-6581.jpg.avif&q=75"></div><p align="center"><em>市民了解胡志明市2025—2050年总体规划及其百年发展愿景。（光贵 摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtarxjE7bSS16tQJ1CwS5AagAYhwTfWxyDmQ2H-_juZ9vP/tphcm-6581.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>市民了解胡志明市2025—2050年总体规划及其百年发展愿景。（光贵 摄）</em></p>
 
 另一项重要的要求是改变对待自然的方式，尤其是在水资源管理方面。城市建设应摒弃筑堤挡水、地面硬化和一味追求快速排水的做法，转而树立与水共存、顺应自然的思路。
 
@@ -728,7 +736,7 @@ TikTok Shop电子商务平台代表阮氏莺表示，消费者早在约两个月
 
 就近就业、便捷互联互通和生活质量是决定各城市发展中心能否实现自主发展的三大因素。当每个发展中心具备完善的城市功能，并实现高效互联互通，多中心发展模式才能有效缓解市中心的压力，同时打造高品质生活空间，形成新的发展动力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtarxjE7bSS16tQJ1CwS5AagAS85qhe7VUlUOhwrzH8Skt%2Ftphcm.png.avif&q=75"></div><p align="center"><em>按照百年发展规划，胡志明市将建设成为一座现代化、便利宜居的城市。（世英 摄）</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtarxjE7bSS16tQJ1CwS5AagAS85qhe7VUlUOhwrzH8Skt/tphcm.png.avif?w=800&ssl=1&quality=1"></div><p align="center"><em>按照百年发展规划，胡志明市将建设成为一座现代化、便利宜居的城市。（世英 摄）</em></p>
 
 从国际实践来看，越南Keppel集团住宅房地产开发部执行董事李良成（Lee Leong Seng）认为，城市规划应始终坚持以人为本，将人的需求置于核心位置。近40年来，Keppel在越南实施了多个项目，包括Saigon Centre、Villa Riviera、The Estella、Riviera Point和Celesta Heights等。其共同特点是在规划城市空间之前都要了解居民的实际需求。
 
@@ -820,13 +828,13 @@ TikTok Shop电子商务平台代表阮氏莺表示，消费者早在约两个月
 
 本着越共中央政治局第57-NQ/TW号决议精神，近年来，谅山省各级党委、各部门高度关注并提升企业、合作社和个体工商户在数字经济中的技能。谅山省近2.1万件次产品已在国内电商平台上进行交易，成功交易超过8万笔。此外，客户可通过TikTok Shop、Shopee、Lazada等国际电商平台订购谅山省许多土特产。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zLg3uvE5igwUfJGkl3RMi9OEYRLk1cQCl2VVC0bsOjJQ8KKOsJEpSGFPL0hrzqmb-w%2F2026-12-25a02.png.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zLg3uvE5igwUfJGkl3RMi9OEYRLk1cQCl2VVC0bsOjJQ8KKOsJEpSGFPL0hrzqmb-w/2026-12-25a02.png.avif?w=800&ssl=1&quality=1"></div>
 
 谅山省友谊国际关口仓库一角。（国达 摄）
 
 谅山省工贸厅副厅长黄庆维表示，为充分发挥电商的效果，有关单位应精准对接市场、满足市场需求，并全面做好支付、运输、交接等环节和办理相关手续。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zLg3uvE5igwUfJGkl3RMi9MrVmoswfSgpPtQDVnk1fJo8KKOsJEpSGFPL0hrzqmb-w%2F2026-12-25a03.png.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zLg3uvE5igwUfJGkl3RMi9MrVmoswfSgpPtQDVnk1fJo8KKOsJEpSGFPL0hrzqmb-w/2026-12-25a03.png.avif?w=800&ssl=1&quality=1"></div>
 
 谅山省工贸厅副厅长黄庆维。（智勇 摄）
 
@@ -838,7 +846,7 @@ TikTok Shop电子商务平台代表阮氏莺表示，消费者早在约两个月
 
 工贸部电商局副局长赖越英表示，应从“举办产品推介会”的方式转向“建立产业链对接和促成交易”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zLg3uvE5igwUfJGkl3RMi9MH7JshKDCxhsrEF4s8wleS8KKOsJEpSGFPL0hrzqmb-w%2F2026-12-25a04.png.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zLg3uvE5igwUfJGkl3RMi9MH7JshKDCxhsrEF4s8wleS8KKOsJEpSGFPL0hrzqmb-w/2026-12-25a04.png.avif?w=800&ssl=1&quality=1"></div>
 
 工贸部电商局副局长赖越英。（智勇 摄）
 
@@ -846,7 +854,7 @@ TikTok Shop电子商务平台代表阮氏莺表示，消费者早在约两个月
 
 越南电子商务协会（VECOM）副主席范晋达建议建设越南谅山—中国广西数字贸易走廊，以三大支柱为基础，即举办跨境线上集市，搭建涵盖企业间交易、运输和支付全流程的互联互通平台，同时推动两地出台支持初加工、包装、冷库设施、产品溯源和金融服务等方面的政策。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zLg3uvE5igwUfJGkl3RMi9Ow7hw6o2THx4_iLEs0vhpN8KKOsJEpSGFPL0hrzqmb-w%2F2026-12-25a05.png.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zLg3uvE5igwUfJGkl3RMi9Ow7hw6o2THx4_iLEs0vhpN8KKOsJEpSGFPL0hrzqmb-w/2026-12-25a05.png.avif?w=800&ssl=1&quality=1"></div>
 
 谅山省友谊国际口岸区域。（春强 摄）
 
@@ -858,7 +866,7 @@ TikTok Shop电子商务平台代表阮氏莺表示，消费者早在约两个月
 
 目前，中方希望双方加快智慧口岸互联互通，研究推动无人驾驶运输车辆和自动驾驶技术投入实际运营，以缩短通关时间、降低物流成本。双方同时研究“前店后厂”模式，推动产业链互补和资源共享，加强流通、销售环节与生产能力之间的衔接。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FrWAB2RTyZFdrMrlCnkw7zLg3uvE5igwUfJGkl3RMi9PEtbk-8IWMp4hH4--EkZrc8KKOsJEpSGFPL0hrzqmb-w%2F2026-12-25a06.png.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/rWAB2RTyZFdrMrlCnkw7zLg3uvE5igwUfJGkl3RMi9PEtbk-8IWMp4hH4--EkZrc8KKOsJEpSGFPL0hrzqmb-w/2026-12-25a06.png.avif?w=800&ssl=1&quality=1"></div>
 
 中国广西壮族自治区崇左市副市长黄合新。（智勇 摄）
 
@@ -867,6 +875,40 @@ TikTok Shop电子商务平台代表阮氏莺表示，消费者早在约两个月
 谅山具备成为越南北部地区线上出口中心的各项条件。谅山省应将这一优势转化为通过数字渠道对接越南货源与国际买家的能力，助力全省边贸经济实现稳定、可持续发展。（完）
 
 標籤：谅山省、广西、电商平台、跨境贸易、'谅山省、跨境贸易'
+
+
+---
+### 越南市场年货琳琅满目 提前迎接消费热潮
+
+*2026-12-25 16:28｜Nhan Dan Online*
+
+距离春节还有一个多月，从现在起，各家企业、零售商和分销系统已备足货源，等待消费者踊跃采购。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7iG-lLj9QCLACe1wBxhqudi7nb5HtJTbGxKFaYPvRvs9oW7wiEQTEGbbiysayrSLkj0TKSyS3cBzQmxvDRFz7s5_bDIa-7QFd98WPDZ4NxZxvepkKMBhGH1n5wTcl9OoiDwn4SI-4PaSTj-p5hNLuuT/vnanet-potal-hang-viet-nam-chien-ty-trong-lon-tren-thi-truong-hang-hoa-tet-tai-bac-ninh.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+尽管距离春节购物季还有一个多月，但胡志明市各大批发市场、购物中心和超市的购物氛围日渐浓厚，消费需求已显现回暖迹象。平西市场燕凤糖果糕点摊主说，目前前来购买食品、干货、春节糖果和糕点的顾客，主要是购买礼品赠送亲友的人士或准备出境的越侨。与去年相比，糖果和糕点价格没有太大调整，甚至部分商品还降价促销，以提振消费需求。
+
+走访各大超市和购物中心，处处洋溢着春天和春节的节日气氛。下午时段，尽管尚未到下班时间，位于胡志明市安庆坊的Emart Sala超市已相当热闹。从入口处开始，一排排色彩鲜艳的红色、黄色春节礼篮醒目陈列，吸引了众多顾客。
+
+据观察，这里的春节礼篮价格从几十万越盾到两百多万越盾不等。顾客只需花费39.9万越盾，就可以选购一篮由糖果、咖啡、营养饮料、葡萄酒等组成、包装相当精美的礼品。
+
+各零售分销单位积极开展促销活动、刺激消费，也正在推动购买力提升。绿色百货（Bách Hóa Xanh）超市代表表示，为响应由工贸部发起的2026年第二轮全国集中促销计划，该单位已根据春节购物的不同阶段推出优惠活动。随着农历新年临近，企业预计将加大对生活必需品的优惠力度。
+
+WinMart超市系统代表表示，WinMart和WinMart+全系统预计将把2027年春节生活必需品的储备量较去年同期提高30%至50%。为刺激年末购物旺季的消费，WinMart和WinMart+超市在新鲜蔬菜、水果、肉类、鱼类及海产品上架时，即推出最高40%的降价优惠。
+
+SATRA零售系统也计划于2026年12月至2027年2月期间开展6轮促销活动，每轮约有1000至3000种商品参与降价，许多商品的降价幅度最高可达100%。
+
+从现在起，各分销系统已着手备货，以满足春节购物需求。在胡志明市平田农产品食品批发市场，预计春节前一周左右，货物供应量将迅速增加。高峰期将出现在腊月二十五至二十七日夜间，预计市场进货总量将比平日增加约75%。预计许多春节商品的价格将上涨10%至20%，其中鲜花价格在高峰期可能上涨约30%。
+
+SATRA零售系统预计将为春节前后阶段储备价值约4000亿越盾的商品，比2026年丙午春节增长10.8%。Vissan公司每天可屠宰约1500头牲畜，熟食加工食品日产能约130吨。该公司已主动储备足够连续生产2至3个月的原材料和包装材料，同时承诺在春节前、春节期间及春节后整个阶段保持销售价格稳定。
+
+在接受《青年报》记者采访时，越南食品饮料（F&B）行业运营专家兼战略顾问阮泰平先生认为，今年春节期间影响消费需求的主要因素是消费者心理。面对过去一年的种种困难，民众在支出方面趋于谨慎，但这并不意味着他们持悲观态度或放弃春节购物。
+
+Kantar针对2026年春节消费行为开展的研究覆盖越南2938名受访者。结果显示，多达79%的受访者计划增加春节期间的支出，略高于去年的78%。值得注意的是，计划削减支出的受访者比例仅为6%，较去年记录的14%大幅下降。近年来春节市场的一项显著变化，是购物需求逐渐转向线上渠道。
+
+TikTok Shop电子商务平台代表阮氏莺表示，消费者早在约两个月前就已开始寻找满足春节迎新需求的商品。购物过程也发生了诸多变化，消费者的购物需求不再局限于事先列入购物清单的商品，还会通过产品介绍视频、春节准备经验分享以及直播带货等方式得到激发。（完）
+
+標籤：春节、年货零售商分销系统、消费者、'春节、消费者'
 
 
 ---
@@ -1032,89 +1074,13 @@ SAWA协会副主席、建筑师阮孟平山认为，要使木材成为普遍使�
 
 
 ---
-### 越凰航空开通河内至金瓯航线并接收一架空客A321客机
-
-*2026-12-24 23:32｜更新：2026-12-25 00:15｜Nhan Dan Online*
-
-12月24日，金瓯机场升级扩建后恢复运营的首日，越凰航空（VietPhoenixAir）正式开通河内至金瓯直飞航线。同日，该航空公司接收一架空客A321客机，进一步提升机队运力和运营能力，为实施新一轮增长战略提供支撑。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD1M1caXAmUuwHV_12wCJrwnfNENVQBtn4r1ZzHYmU5tOA%2F181724-anh.jpg.webp&q=75"></div>
-
-据越通社报道，升级后的金瓯机场拥有一条长2400米、宽45米的跑道，航站楼设计年旅客吞吐量达50万人次，可起降空客A320、A321及同级别客机。
-
-按计划，河内—金瓯航线由越凰航空执飞，每周往返4班。新航线有望为促进商贸往来、吸引投资和发展旅游注入新动力，同时加强九龙江三角洲地区与首都河内及北部各省市之间的经济联动。
-
-当天，越凰航空在河内内排国际机场正式接收一架注册号为VN-A293的空客A321客机，以补充年底旺季运力并服务于今后一个时期的航线网络拓展计划。
-
-该航司计划在2027年将机队规模扩大至约30架，从而提升运力供给、拓展运营网络并增强运行自主性。
-
-着眼长远，越凰航空正推进采购50架新一代空客飞机的计划，其中包括20架A220和30架A321系列客机，预计自2029年起陆续交付。
-
-2027年，在巩固国内航线网络的同时，越凰航空计划重点拓展东北亚和东南亚地区的主要市场，包括中国、泰国、新加坡、马来西亚和印度尼西亚。公司力争到2027年底将定期国际航线增至17条，预计每周往返约120班。
-
-2026年12月初，该航空公司将注册资本从2.25万亿越盾增至4.25万亿越盾，为机队建设、航线拓展、技术升级、人力资源及运营能力提升提供资金支持。（完）
-
-標籤：越凰航空、航线、空客A321客机、VietPhoenixAir、'越凰航空、VietPhoenixAir'
-
-
----
-### 在升龙皇城遗产空间展现老街之美
-
-*2026-12-24 22:39｜更新：2026-12-24 22:58｜Nhan Dan Online*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7iv1Mu23wYZtyG8SWcgQ2MwHkO3i02eaoDnB-9VyY4dbg%2F2412laocai.jpg.webp&q=75"></div>
-
-12月23日，老街省文学艺术联合会在河内升龙皇城世界遗产区举行2026年第二届“老街——西北地区多彩风情汇聚之地”艺术摄影大赛摄影展开幕暨颁奖仪式。
-
-近100幅展现老街省自然风光、人文风貌，尤其是各民族群众多彩生活的摄影作品在河内升龙皇城展出，吸引了广大公众的关注。
-
-本次大赛于2026年3月12日至10月31日在全国范围内开展，旨在向国内外公众展示老街省壮丽的自然风光、山区景观以及各民族独具特色的文化价值。
-
-大赛启动7个多月以来，组委会共收到来自18个省市133名作者的912幅作品，并从中遴选出98幅代表性作品在老街省和河内市展出，同时评选出11幅获奖作品，其中一等奖1幅、二等奖2幅、三等奖3幅、鼓励奖5幅。
-
-在展览上，公众通过摄影作品领略老街省的独特魅力，包括Tà Chì Nhù云海、木江界梯田、北河赛马节、沙巴和乌贵胡的自然风光，以及侬族Nùng Dín支系的锣舞、红瑶人的度戒仪式、泰族的Xòe舞蹈艺术和赫蒙族的蜂蜡绘纹技艺等独具特色的传统文化。
-
-老街省文学艺术联合会主席阮氏玉燕表示，参赛作品紧扣主题，真实、生动地展现了老街省的自然之美、各民族群众的劳动生活和文化特色。
-
-通过此次大赛和展览，老街省进一步丰富了服务于宣传、对外工作和旅游推介工作的高质量艺术摄影资料，为推动当地朝着“绿色、和谐、富有特色、幸福”的方向实现快速、可持续发展作出贡献。（完）
-
-標籤：升龙皇城、老街省、摄影作品、'升龙皇城、摄影作品'
-
-
----
-### 2027 APEC'越南年'：庆和省加快完成各项筹备工作
-
-*2026-12-24 21:59｜更新：2026-12-24 22:55｜Nhan Dan Online*
-
-连日来，庆和省正全力推进各项筹备工作，力争于2027年1月1日前完成基础设施、物资保障、安全保卫、人力资源及地方形象宣传等工作，为承办2027年APEC“越南年”框架下的两场重要会议做好准备。其中，APEC第一次高官会定于2027年2月22日至3月6日举行，预计约有2000名代表出席；APEC财政副部长和央行副行长会议将于2月27日至3月1日举行，预计约有400名嘉宾参加。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD3vt6IF7GS05J_xyeoguy4xfc48bzVuRB1uX38O74CqHbq0fPwP3JC4bJqa8tvRcPL9TWnM7kM9Lgts_vFkhAih_aeVUY0FSJ8zpln5xh2Yur6JZUia2oFqsPdtr6NGBgd88Q8dZdBsCxGXj1s0jGWU%2Fvnanet-potal-khanh-hoa-tap-trung-cao-do-hoan-tat-phan-viec-phuc-vu-cac-hoat-dong-nam-apec.jpg.webp&q=75"></div>
-
-庆和省人民委员会常务副主席阮龙边强调，成功举办重大对外活动是一项具有特殊重要意义的政治任务，从而彰显当地的地位和治理能力，同时为新阶段吸引投资、推动经济社会可持续发展注入新动力。
-
-因此，庆和省人民委员会要求各分委员会负责人、各机关、单位及地方继续发扬主动和负责精神，加强协调配合，紧扣既定任务与时间进度，确保在当地举行的各项APEC活动绝对安全。
-
-据庆和省投资、贸易与旅游促进中心通报，该中心正加紧完善省概况介绍手册、相关资料、宣传画册及两部地方形象宣传片，并提交省指导委员会。同时，精心挑选最具代表性的地方特色产品，作为赠送与会代表的礼品。此外，该中心与庆和省文化、体育与旅游厅加强协作，加大文化旅游宣传力度，完善文艺演出节目和观光游览线路，向国际友人展现庆和省安全、文明、充满发展潜力的旅游目的地形象。
-
-芽庄珍珠股份公司负责人表示，该公司将继续与省各分委会、各厅局及有关单位负责人密切配合，在陆地及珍珠岛（Vinpearl）上统筹布置“一乡一品”（OCOP）特色产品与旅游服务产品展区，同时介绍庆和省相关信息。
-
-连日来，庆和省持续加大对2027年 APEC“越南年”活动的宣传力度，激发广大民众的自豪感与责任意识，共同营造文明、友好、好客的目的地形象。
-
-在政府和企业的共同带动下，当地民众积极参与环境卫生整治、植树造林及市容美化工作，着力打造整洁靓丽的城市面貌和文明友好的旅游环境，为国际代表提供优质服务，为2027年 APEC“越南年”的圆满成功作出积极贡献。（完）
-
-標籤：庆和省、APEC 2027、APEC“越南年”、APEC高官会、会议筹备、旅游宣传、芽庄、'庆和省、芽庄'
-
-
----
 ### 越共中央总书记、国家主席苏林主持召开越共中央完善法律制度指导委员会第二次会议【组图】
 
 *2026-12-23 19:00｜更新：2026-12-24 06:44｜Nhan Dan Online*
 
 12月23日下午，越共中央总书记、国家主席苏林在河内主持召开越共中央完善法律制度指导委员会第二次会议。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/4yZlAlrMy2Gm6Qo2izIyx31hDci16TexqttdXuCfSXkFeecdR-7f9ozPls6mHZSrJ_qCQ0WvAxDacU64z4HPug/dsc-7946.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>越南政府总理黎明兴和各位代表出席会议。</em></p>
-
-越南政府总理黎明兴出席监察部门2026年工作总结暨2027年任务部署会议【组图】
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/aqHIMMoaesRILnx16PKUzHPkdQmRMDKnvUYQc-7NdDhoYb7Qx3G5U2qSPOwmQYqaOS6F1UhFiQNZ2GDe9Klc9A/261225bct01.png.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>越共中央政治局、中央书记处与中央民运、阵线及中央各团体党委常委会就2026年民众情况和民运工作举行工作会议。</em></p>
 
 標籤：越共中央总书记、国家主席、苏林、完善法律制度、'越共中央总书记、完善法律制度'
 
@@ -1312,7 +1278,7 @@ SAWA协会副主席、建筑师阮孟平山认为，要使木材成为普遍使�
 
 据越南工贸部消息，2026年最后一个月，越南货物进出口活动继续保持良好势头。2026年11月，进出口总额超过650亿美元，同比增长66.1%。值得注意的是，国内经济部门和外商直接投资（FDI）部门均实现增长。其中，11月FDI经济部门出口额达556亿美元，同比增长79%；国内经济部门出口额近100亿美元，同比增长17.5%。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfKZ0a-dKAmvL7YefvkUW5x0m0jRpp8rkiDF26zAhZ-7O/1080.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfKZ0a-dKAmvL7YefvkUW5x0m0jRpp8rkiDF26zAhZ-7O%2F1080.jpg.avif&q=75"></div>
 
 今年前11个月，越南出口总额达5647亿美元，同比增长31%。同期，进出口总额达11372亿美元，同比增长35.2%；其中，进口额为5725亿美元，同比增长39.5%。
 
@@ -1334,7 +1300,7 @@ SAWA协会副主席、建筑师阮孟平山认为，要使木材成为普遍使�
 
 以“加强互联互通，建设包容且具有韧性的经济体”为主题的2027年亚太经合组织（APEC）领导人会议周将于富国岛举行。这一盛会有望提升富国旅游目的地地位，为当地旅游业和房地产市场发展带来新机遇。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtanFkMSfHI6Q8e3cGSwXsU_X_eTabJ8YMJqpI5oIXinTN/1080.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtanFkMSfHI6Q8e3cGSwXsU_X_eTabJ8YMJqpI5oIXinTN%2F1080.jpg.avif&q=75"></div>
 
 2017年APEC会议在岘港举行期间，当年前9个月，岘港接待游客515万人次，同比增长22.7%；外国直接投资增长近两倍，沿海地区房地产价格普遍上涨20%至30%。
 
@@ -1356,7 +1322,7 @@ SAWA协会副主席、建筑师阮孟平山认为，要使木材成为普遍使�
 
 12月13日下午，为期4天的2026年越南国际防务展在河内嘉林机场圆满落幕。本届展会于12月10日开幕，期间举办了多项精彩活动，吸引了广大民众和国际友人的关注。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtaqYklbJRDxYAF0nL7syVXYyuDOrl8fNu2fIn6Htcv1b2/1080.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtaqYklbJRDxYAF0nL7syVXYyuDOrl8fNu2fIn6Htcv1b2%2F1080.jpg.avif&q=75"></div>
 
 本届展览面积近12.4万平方米，汇聚了众多国内外集团、企业和国防工业单位，展出大量现代化武器装备和军事技术，规模较2024年增长近24%，为历届三届之最。由越南自主研发、设计和制造的多款产品在展会上亮相，成为本届展会的一大亮点，充分展现了越南国防工业的发展进展。
 
@@ -1374,7 +1340,7 @@ SAWA协会副主席、建筑师阮孟平山认为，要使木材成为普遍使�
 
 越南外交部近日公布了2027年亚太经济合作组织（APEC）越南年视觉识别系统的标志。该标志与“携手共创自强、创新与共同繁荣的新纪元”这一主题紧密相连。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfNpywDwgWawzRoTbrE6xNYWzcsa4UMARXzxL-kWDc4u-/1080.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfNpywDwgWawzRoTbrE6xNYWzcsa4UMARXzxL-kWDc4u-%2F1080.jpg.avif&q=75"></div>
 
 据越南外交部介绍，2027年越南APEC标志以越南莲花形象为灵感，将民族文化特色、APEC合作精神与地区发展愿景和谐融为一体。为传达APEC年主题，该标志围绕三个核心层次构思，并通过色彩和字体设计加以呈现。
 
@@ -1396,7 +1362,7 @@ SAWA协会副主席、建筑师阮孟平山认为，要使木材成为普遍使�
 
 越南获得联合国工业发展组织认可，被列入质量基础设施建设取得显著进展的国家行列。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/Gx3_XCSeWSG5OGlrvtJtaoUNIPx5TnSG1C5-m9ok4_-MHfEMfeTWunV1t9K85N-e/1080.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FGx3_XCSeWSG5OGlrvtJtaoUNIPx5TnSG1C5-m9ok4_-MHfEMfeTWunV1t9K85N-e%2F1080.jpg.avif&q=75"></div>
 
 据联合国工业发展组织在11月4日至6日于奥地利维也纳举行的2026年全球质量论坛上公布的《2026年可持续发展质量基础设施指数》，越南得分为52.8分，在接受评估的170个国家和地区中排名第47位。与2024年相比，越南得分提高1.6分，从51.2分升至52.8分，但排名从第42位降至第47位，部分原因是接受评估的国家和地区数量从155个增加至170个。
 
@@ -1418,7 +1384,7 @@ SAWA协会副主席、建筑师阮孟平山认为，要使木材成为普遍使�
 
 主动配合组织国会、国会常务委员会、民族委员会和国会各委员会的监督、考察活动；组织3至4次专题监督、考察活动，重点聚焦个人数据保护、企业法相关政策和法律的执行情况，以及处理选民投诉、举报和建议等工作。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfAcx9dNqvPDgwL3w3eO209CaAx_jGjwUrKta5FCRM0UAQ6_LnnAHg0mV7EkHhkarcwGFT-UgC5uJ59C4fz3sTR-Ab9fb1xnKPSkhAwgtia9OLISvCdXrUHupXpi-iCDS9M0_DuM_MPz8fYakaKBcyGE%2F1797329691200-6526604944808807653-6526604944808807653-80217bc7858e78574560678878856712.jpg.avif&q=75"></div><p align="center"><em>北宁市委常务副书记、市国会代表团团长阮氏香主持会议。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfAcx9dNqvPDgwL3w3eO209CaAx_jGjwUrKta5FCRM0UAQ6_LnnAHg0mV7EkHhkarcwGFT-UgC5uJ59C4fz3sTR-Ab9fb1xnKPSkhAwgtia9OLISvCdXrUHupXpi-iCDS9M0_DuM_MPz8fYakaKBcyGE/1797329691200-6526604944808807653-6526604944808807653-80217bc7858e78574560678878856712.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>北宁市委常务副书记、市国会代表团团长阮氏香主持会议。</em></p>
 
 与此同时，革新选民会见活动，组织1至2次专题接触；加强对选民建议和公民来信处理情况的跟踪、督促和监督。继续做好定期和经常性信访接待工作；加强与相关机关的配合以履行职责。
 
@@ -1426,13 +1392,67 @@ SAWA协会副主席、建筑师阮孟平山认为，要使木材成为普遍使�
 
 在会议总结讲话中，北宁市委常务副书记阮氏香要求，迈入2027年新年，市国会代表团和各位国会代表继续发扬责任精神，主动创新活动方式，有效完成各项任务。其中，注重提高参加国会会议的质量；主动研究资料，充分准备讨论、质询内容，在履行立法、监督和决定国家重大事项职能中发挥专业知识和实践经验。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfAcx9dNqvPDgwL3w3eO209AZ1WuhKMWvljMaoM60kx04Q6_LnnAHg0mV7EkHhkarcwGFT-UgC5uJ59C4fz3sTR_Hv3j8EihXRmGKEOj2RjFwBQ3CKeocsmDB3SRuiRWJhXLMV9zZgmr5gWIWQdKRwGo%2F1797329691480-6526604944808807653-6526604944808807653-62f801552547d6297ad38d5a23681957.jpg.avif&q=75"></div><p align="center"><em>代表在会上交换意见。</em></p>
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfAcx9dNqvPDgwL3w3eO209AZ1WuhKMWvljMaoM60kx04Q6_LnnAHg0mV7EkHhkarcwGFT-UgC5uJ59C4fz3sTR_Hv3j8EihXRmGKEOj2RjFwBQ3CKeocsmDB3SRuiRWJhXLMV9zZgmr5gWIWQdKRwGo/1797329691480-6526604944808807653-6526604944808807653-62f801552547d6297ad38d5a23681957.jpg.avif"></div><p align="center"><em>代表在会上交换意见。</em></p>
 
 阮氏香同志要求各位代表从法律草案、决议草案准备阶段就加强参与立法工作；与各机关、单位、专家、科学家和企业界密切配合，及时发现在机制、政策方面源于地方实践的困难、障碍并提出解决建议。
 
 对于监督活动，阮氏香同志指出，需要选择有重点、有针对性、贴近实际的内容；加强考察、跟踪、督促监督后建议的落实。同时，继续以务实方向创新选民接触活动，注重专题接触；提高汇总、跟踪和监督选民建议处理情况的质量。（完）
 
 標籤：北宁市、北宁市国会代表团、'北宁市、北宁市国会代表团'
+
+
+---
+### 越南政府发布决定 要求同步、有效落实国家反腐败、反消极战略
+
+*2026-12-25 16:11｜Nhan Dan Online*
+
+越南政府总理近日颁布第2459/QĐ-TTg号决定，发布落实至2030年国家反腐败、反消极战略及《联合国反腐败公约》的计划（2026—2030年）。
+
+<div align="center"><img src="https://i0.wp.com/cdn.nhandan.vn/assets/web/styles/img/share_fb.jpg?w=800&ssl=1&quality=75"></div>
+
+该计划旨在具体化并同步、全面、有效落实战略各项任务和措施，与执行《联合国反腐败公约》相结合，助力完成既定目标。组织实施按“六明确”方针分工：明确人、明确事、明确权限、明确责任、明确时间、明确结果。
+
+重点任务和措施包括：完善经济社会管理和反腐败、反消极政策法律；健全组织机构，完善公务制度，建设廉洁的干部、公务员和职员队伍；提高执法效率；加强检查监督；发挥社会作用，强化社会责任，提高该领域国际合作成效。
+
+计划要求继续审查、修改、补充并同步完善国家和非国有部门经济社会管理和反腐败、反消极政策法律，着力解决重点、关键及腐败、消极行为风险较高领域中的漏洞、不足和重叠问题。
+
+同时，重视完善数字经济、数字资产和网络空间交易等新领域管理机制；建立早期识别、同步处理体制瓶颈的机制，防止其被利用来实施腐败、消极行为。继续审查、精简组织机构，推进分级分权与权力控制相结合，完善公务员、职员薪酬政策。
+
+计划要求严明纪律规矩，在检查、监督、监察、审计、调查、起诉、审判和执行活动中控制权力。同时，在反腐败职能机关，特别是专门机关、单位中践行廉洁，坚决反腐败、反消极。
+
+检查监督方法需朝着主动预防方向革新，及时提出完善体制政策的建议；加强早期识别、预测、预警和处理违规行为。对政策法律执行以及重要计划、项目、工程的跟踪、监督需从初期阶段加强。
+
+为提高社会认识和强化社会责任，计划要求革新反腐败、反消极法律宣传普及教育的内容和形式，并与数字技术应用和现代传播相结合。反腐败、反消极和廉洁教育内容继续按不同学段和对象纳入教育培训计划。
+
+与此同时，提高信息传播质量；按规定鼓励、奖励和保护提供信息、举报腐败、消极行为的人，同时严肃处理故意诬告、制造混乱的虚假举报行为。
+
+计划还鼓励、支持企业建设廉洁经营文化，加强与国家机关配合，及时预防、发现和处理腐败、消极行为，特别是在非国有部门。同时，越南继续积极参与《联合国反腐败公约》的实施，充分行使缔约国权利并履行相关义务，为提升该领域国际合作成效作出贡献。（完）
+
+標籤：反腐败、反消极、反浪费、'反腐败、'
+
+
+---
+### 在升龙皇城遗产空间展现老街之美
+
+*2026-12-24 22:39｜更新：2026-12-24 22:58｜Nhan Dan Online*
+
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7iv1Mu23wYZtyG8SWcgQ2MwHkO3i02eaoDnB-9VyY4dbg/2412laocai.jpg.webp"></div>
+
+12月23日，老街省文学艺术联合会在河内升龙皇城世界遗产区举行2026年第二届“老街——西北地区多彩风情汇聚之地”艺术摄影大赛摄影展开幕暨颁奖仪式。
+
+近100幅展现老街省自然风光、人文风貌，尤其是各民族群众多彩生活的摄影作品在河内升龙皇城展出，吸引了广大公众的关注。
+
+本次大赛于2026年3月12日至10月31日在全国范围内开展，旨在向国内外公众展示老街省壮丽的自然风光、山区景观以及各民族独具特色的文化价值。
+
+大赛启动7个多月以来，组委会共收到来自18个省市133名作者的912幅作品，并从中遴选出98幅代表性作品在老街省和河内市展出，同时评选出11幅获奖作品，其中一等奖1幅、二等奖2幅、三等奖3幅、鼓励奖5幅。
+
+在展览上，公众通过摄影作品领略老街省的独特魅力，包括Tà Chì Nhù云海、木江界梯田、北河赛马节、沙巴和乌贵胡的自然风光，以及侬族Nùng Dín支系的锣舞、红瑶人的度戒仪式、泰族的Xòe舞蹈艺术和赫蒙族的蜂蜡绘纹技艺等独具特色的传统文化。
+
+老街省文学艺术联合会主席阮氏玉燕表示，参赛作品紧扣主题，真实、生动地展现了老街省的自然之美、各民族群众的劳动生活和文化特色。
+
+通过此次大赛和展览，老街省进一步丰富了服务于宣传、对外工作和旅游推介工作的高质量艺术摄影资料，为推动当地朝着“绿色、和谐、富有特色、幸福”的方向实现快速、可持续发展作出贡献。（完）
+
+標籤：升龙皇城、老街省、摄影作品、'升龙皇城、摄影作品'
 
 
 ---
@@ -1458,31 +1478,13 @@ SAWA协会副主席、建筑师阮孟平山认为，要使木材成为普遍使�
 
 
 ---
-### 2026年越南土锦文化节闭幕会令人印象深刻
-
-*2026-12-24 15:55｜更新：2026-12-24 17:56｜Nhan Dan Online*
-
-2026年中部—西原地区各民族服饰展演联欢会暨越南土锦文化节23日晚在林同省大叻举行三天后正式落下帷幕。该活动由文化、体育与旅游部与林同省人民委员会首次联合主办，汇聚了中部—西原地区各民族的多彩文化。
-
-据组委会介绍，此次活动吸引了来自该地区6个省市的近500名艺人和演员参与演出，为当地民众和游客献上了精彩纷呈的表演。多项极具特色、富有传统文化印记的活动给国内外公众留下了深刻印象，如“中部—西原地区各民族传统服饰”展览、“土锦之路”展示空间以及6个地方的传统服饰展演等。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmftS_GUKGMJY5CdT91CNjLQOs6ISrBoFVI4vC_OA_vHPyIaYl3EGtIVPGHcwaKcbIcXNbmbk7OY3g1gO5xCbq1VPkA-txEqu7uVjlcewqk59qwemvTq9hVs3UPhhnD2ats_oXAEmxXzwY2ObzLcHzkJYsglQPrULzJtC7nEzmLx5%2Fvnanet-potal-be-mac-le-hoi-ton-vinh-trang-phuc-van-hoa-tho-cam-cac-dan-toc-mien-trung-tay-nguyen.jpg.avif&q=75"></div><p align="center"><em>2026年越南土锦文化节闭幕会令人印象深刻。</em></p>
-
-林同省人民委员会副主席丁文俊在闭幕式上发表讲话时强调，本届联欢会及文化节框架内的系列活动生动讲述了各民族群体的渊源、风俗以及奋发向上的渴望。此次活动还有助于加强各地方之间的联系，共同向国际友人推广越南文化特色。
-
-借此契机，组委会向各艺人团体的6个最优秀展演节目颁发了A、B、C等奖项。文化、体育与旅游部领导还向顺化市授予了第二届联欢会及文化节的主办单位旗帜。（完）
-
-標籤：越南土锦文化节、中部—西原地区、各民族服饰、'越南土锦文化节、各民族服饰'
-
-
----
 ### 2027年U17女足亚洲杯决赛圈：越南与日本、澳大利亚和印度尼西亚同组
 
 *2026-12-23 18:01｜更新：2026-12-23 19:10｜Nhan Dan Online*
 
 据越南足协（VFF）消息，根据12月22日在马来西亚吉隆坡亚足联（AFC）总部举行的抽签结果，越南U17女足与日本、澳大利亚和印度尼西亚同分在C组。该组汇集了多支实力强劲的球队，其中包括上届亚军和一支亚洲顶级球队。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2sobXIDLqHZQJrbqGI1It-HkO3i02eaoDnB-9VyY4dbg/01-6660.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo2sobXIDLqHZQJrbqGI1It-HkO3i02eaoDnB-9VyY4dbg%2F01-6660.jpg.webp&q=75"></div>
 
 抽签前，越南U17女足与菲律宾和印度同处第三档种子队，在12支参赛球队的种子排名中位列第七。亚足联的分档依据是亚足联根据各队在最近三届赛事中的排名进行积分，并据此确定种子档次。 按照分档规则，越南队将与其余三个种子档次各一支球队分在同一小组。
 
@@ -1500,7 +1502,7 @@ SAWA协会副主席、建筑师阮孟平山认为，要使木材成为普遍使�
 
 *2026-12-21 21:06｜更新：2026-12-21 22:18｜Nhan Dan Online*
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjkJz5FsdEFe7pPhwS4I7TZ2bNgmFKmNHBn7uJQdsTWag/dua-xe-dap.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjkJz5FsdEFe7pPhwS4I7TZ2bNgmFKmNHBn7uJQdsTWag%2Fdua-xe-dap.jpg.webp&q=75"></div>
 
 12月20日下午，题为“两国一赛道”的越南老街—中国红河国际自行车赛闭幕式在越南老街省老街坊举行。
 
@@ -1522,7 +1524,7 @@ SAWA协会副主席、建筑师阮孟平山认为，要使木材成为普遍使�
 
 越南宁平省与越南体育联合会、越南体育局12月19日晚在宁平省体育馆联合举办2026年国际体育舞蹈系列赛开幕式。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw6-LNTVy7FAu5LOxOiNrt7_2Fp4Apu7W7cXq067x_eZFg/261220a10.png.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLBnWy79eA5pfbrk1ygneQw6-LNTVy7FAu5LOxOiNrt7_2Fp4Apu7W7cXq067x_eZFg%2F261220a10.png.webp&q=75"></div>
 
 2026年国际体育舞蹈系列赛由世界体育舞蹈联合会（WDSF）世界成人拉丁舞锦标赛，WDSF亚洲青年拉丁舞及标准舞锦标赛以及WDSF亚洲壮年二组拉丁舞锦标赛组成，共吸引来自35个国家和地区的1000多名运动员参赛。
 
@@ -1533,6 +1535,28 @@ SAWA协会副主席、建筑师阮孟平山认为，要使木材成为普遍使�
 赛事组委会以本次赛事为契机增进越南与各国和地区相互了解、加深友好情谊、推动双边合作关系不断深入和可持续发展。（完）
 
 標籤：体育舞蹈、宁平省、世界体育舞蹈联合会、'体育舞蹈、世界体育舞蹈联合会'
+
+
+---
+### 澜湄合作：越南愿为共同繁荣作出积极、负责任的贡献
+
+*2026-12-24 23:39｜更新：2026-12-25 00:16｜Nhan Dan Online*
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw3TDusIcN23FldG6zKQQbFFdaJebVxR33z-kGn7hJGkAQ/1-3960.jpg.webp?w=800&ssl=1&quality=75"></div>
+
+应中国国务院总理李强邀请，越南政府总理黎明兴将率越南高级代表团出席在中国广西桂林市举行的澜沧江—湄公河合作（简称“澜湄合作”）第五次领导人会议。会议前夕，越南驻华大使范清平就会议内容、越南所作贡献以及越中关系接受了越通社驻北京记者的采访。
+
+回顾澜湄合作十年历程，范清平大使表示，突出成就体现在合作框架构建较为全面；务实合作不断深化，十年来澜湄合作专项基金支持了约1000个项目；水资源合作取得显著进展，特别是向湄公河国家提供全年水文数据共享三个方面。
+
+范清平大使表示，越南期待在桂林举行的第五次领导人会议为澜湄合作注入新动力，同时提升澜湄合作与东盟及其他湄公河合作机制间的协调效能。他强调，越南愿同中国及各成员国一道，为区域合作与共同繁荣作出积极、负责任的贡献。
+
+谈及本次会议后与中国共同担任澜湄合作共同主席国的角色，范清平大使表示，越南提出三大重点方向。一是推动科技创新、数字化转型和绿色转型合作，支持企业更深入地参与全球生产链和供应链；二是加强交通基础设施、物流、能源、制度、数字及人文等领域的全方位互联互通；三是加强水资源安全和湄公河流域可持续发展合作，加大水文气象及水库运行数据共享力度，并在水资源监测及应对气候变化中应用人工智能技术。
+
+关于双边活动，范清平大使指出，黎明兴总理与中国国务院总理李强的会谈将成为此访的重要亮点。双方将借此梳理高层共识落实进展，特别是越共中央总书记、国家主席苏林于2026年4月中旬对华进行国事访问取得的成果；并确定2027年合作重点，从而巩固政治互信，推动按照“六个更”总体目标构建具有战略意义的越中命运共同体。
+
+范清平大使表示，在务实合作方面，双方致力于推动铁路和物流互联互通，扩大越南农产品对华出口，并深化高质量投资及科技合作。在地方合作方面，中国广西与越南各地方正积极推进友谊—友谊关、芒街—东兴智慧口岸试点建设，同时推动同登—河内和芒街—下龙—海防标准轨铁路项目合作。（完）
+
+標籤：澜湄合作、澜湄合作专项基金、越南驻华大使、'澜湄合作、越南驻华大使'
 
 
 ---
@@ -1565,6 +1589,30 @@ SAWA协会副主席、建筑师阮孟平山认为，要使木材成为普遍使�
 米良主任指出，依托过去10年的坚实基础，澜湄合作正迎来更高质量、更深层次发展的机遇。不断拓展绿色经济、数字贸易、公共卫生和非传统安全领域的合作，并将基础设施建设与民生需求紧密结合，将助力该机制充分发挥效能，为流域内约3.2亿民众带来长远福祉，并为地区和平与稳定作出积极贡献。（完）
 
 標籤：澜湄合作、人民福祉、优先地位、'澜湄合作、优先地位'
+
+
+---
+### 泰国加强外国劳工管理，打击人口贩运
+
+*2026-12-25 16:11｜Nhan Dan Online*
+
+泰国正在推进防止和打击人口贩运、加强外国劳工管理的措施。该国刚在南部甲米府发现250多名非法移民，同时收紧对外国人工作许可证的规定，其中包括针对从事产品推广的网络红人的规定。
+
+<div align="center"><img src="https://i0.wp.com/cdn.nhandan.vn/assets/web/styles/img/share_fb.jpg?w=800&ssl=1&quality=75"></div>
+
+据越通社报道，泰国总理阿努廷·查恩维拉军12月24日表示，政府不容忍非法用工、人口贩运、使用童工和各种形式的剥削。有关部门正在协调配合，在确保遵循人道主义原则的前提下，将在甲米府发现的一批人员送回本国或转往愿意接收的第三国。
+
+阿努廷总理表示，警方正就该案件是否涉及有组织犯罪网络展开调查。他强调，防止这类犯罪的努力体现了政府的承诺，同时认为该事件不应影响泰国加入经济合作与发展组织（OECD）的进程。
+
+此前，共有254名被确认为孟加拉国公民和罗兴亚人的人员在甲米府多个地点被发现。当局已对3名涉嫌与跨国人口贩运网络有关的嫌疑人发出逮捕令。孟加拉国驻曼谷大使馆代表团已前往甲米府协助核实国籍和识别受害者。
+
+泰国第四军区司令查克里·乌贾拉塔纳中将表示，筛查和调查工作仍在进行，因此尚不能对该移民群体作出全面结论。
+
+同日，泰国政府也明确要求外国网络红人在该国开展有偿广告活动前必须持有工作许可证，即使已获发非移民商务、工作签证（Non-Immigrant B）。
+
+根据2017年《外国劳工管理皇家法令》及其修正案，外国人无证工作或超出许可范围工作，可能被处以5000至5万泰铢（147至1474美元）的罚款、被驱逐出境，并被禁止在2年内申请新的工作许可证。非法雇用外国劳工的个人和企业也将面临每名违规劳工1万至10万泰铢的罚款。（完）
+
+標籤：外国劳工.外劳、人口贩运、认可贩卖、'外国劳工.外劳、认可贩卖'
 
 
 ---
@@ -2194,17 +2242,21 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 
 ---
+### 2026年十大科技事件【图表新闻】
+
+*2026-12-25 16:29｜Nhan Dan Online*
+
+12月23日，越南科学技术新闻工作者俱乐部公布了2026年十大科学技术事件评选结果。这是越南科学技术新闻工作者俱乐部连续第21年举办这一评选活动，来自中央和地方新闻媒体机构、负责科学技术领域报道的记者和编辑参加评选。评选领域包括机制政策、自然科学、社会科学与人文科学、应用科学、推崇科学家以及国际合作。
+
+標籤：科学技术、越南科学技术新闻工作者俱乐部、'科学技术、越南科学技术新闻工作者俱乐部'
+
+
+---
 ### 越南全国共有4000家创新创业企业【图表新闻】
 
 *2026-12-25 10:08｜Nhan Dan Online*
 
 在2026年越南国家创新创业节（TECHFEST Vietnam 2026）框架内，日前，越南科技部创业与科技企业局同国家创新研究院联合举办《2026年越南创新创业生态系统报告》发布会。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7hbECD7c-UtQh1vlJ3IsyWKpCk1RNfCdzf9gd5gFU7d6Q%2F2512dn.jpg.webp&q=75"></div>
-
-2026年12月25日星期五 16:28
-
-距离春节还有一个多月，从现在起，各家企业、零售商和分销系统已备足货源，等待消费者踊跃采购。
 
 標籤：创新创业企业、创新创业节、创业与科技企业局、科学技术部、'创新创业企业、科学技术部'
 
@@ -2214,7 +2266,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 *2026-12-25 09:08｜更新：2026-12-25 10:08｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjtk6kp0k0TslbUW48MTnNcYDm3U4ie7f6BG_2UK-ZA1A%2Fty-gia-1612.png.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjtk6kp0k0TslbUW48MTnNcYDm3U4ie7f6BG_2UK-ZA1A/ty-gia-1612.png.webp?w=800&ssl=1&quality=75"></div>
 
 2026年12月25日星期五 09:08
 
@@ -2224,13 +2276,53 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 
 ---
+### 拜子龙湾畔的东阿雄风
+
+*2026-12-10 22:08｜更新：2026-12-25 19:03｜Nhan Dan Online*
+
+<div align="center"><img src="https://cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfARqNKHmxSLMtuv4j2kpJ-YY0ypop-M5_VhaW8Rqc739/1080.jpg.avif"></div>
+
+位于越南东北部、山海交汇之地的翁门祠，是广宁省最具代表性的国家级特别历史遗迹之一。这里不仅承载着一段辉煌的历史印记，也保存着当地社区生活中源远流长的文化与信仰价值。
+
+翁门祠与陈朝名将兴让大王陈国颡密切相关。这位名将为保卫祖国东北地区作出了重要贡献。长期以来，翁门祠已成为当地民众和各地游客熟悉的参访之地。
+
+每逢春季，翁门祠都会迎来数以万计的民众和各地游客前来上香、参观和瞻拜。有人不远千里从各省市赶来，有人多年来与这里结下深厚情缘，每年都如期重返，也有游客慕名首次到访。无论来自何方，人们都怀着共同的心愿：祈求平安、吉祥，追寻传统文化与信仰价值。因此，节庆活动始终保持着庄严肃穆的氛围，同时又不失亲切与温馨，成为每年新春之际社区民众寄托信仰、凝聚情感的重要场所。
+
+翁门祠供奉的是陈朝名将兴让大王陈国颡。他为保卫祖国东北地区作出了卓越贡献。历经数百年，他的事迹不仅载入史册，更受到世代民众的敬仰，成为当地文化与信仰生活中的重要象征。翁门祠也是广宁陈朝遗迹体系中的重要遗迹之一，并于2017年被越南政府总理列为国家级特别历史遗迹。
+
+在2026年翁门祠庙会期间，一系列传统仪式隆重、有序地举行，吸引了众多民众和游客参与。
+
+其中，最引人注目的是兴让大王陈国颡銮轿巡游仪式。据组委会介绍，此次陆上銮轿巡游活动的规模为历届之最。陆上巡游共有40支队伍参加，参与人数近5000人，包括各居民区的巡游队伍、仪仗队、八音乐队以及当地民众和游客。巡游队伍绵延数百米，途经多条主要街道。在阵阵鼓声、锣声中，队伍浩浩荡荡地行进，再现了那个英雄辈出的历史时代的豪迈气势，同时表达了民众对陈朝名将的崇敬之情，形成了一条连接历史与现实的文化纽带。
+
+与此同时，海上銮轿巡游活动也隆重举行，约有30艘船只参与，其中一些船只装饰着鲜艳的旗帜和彩花，载有仪仗和祭品。巡游船队在海湾水面上行进，再现了守护祖国东北海疆的神灵巡游海域的场景，表达了人们对国泰民安、风调雨顺、海平浪静的美好祈愿。
+
+随后，主殿内隆重举行了敬香仪式。当地政府和遗迹管理委员会代表以及众多民众怀着崇敬之情敬香，缅怀名将陈国颡的功绩。祭祀仪式按照传统程序依次进行，包括唱礼、献礼和行礼等环节，为保护世代相传的非物质文化遗产作出了积极贡献。
+
+在妈祖庙，民众怀着虔诚之心敬献祭品，寄托对平安、幸福和生活富足的美好祈愿。翁门祠庙会上的各项仪式不仅具有信仰意义，也是当地社区共同重现和传承民族独特历史文化价值的重要契机。
+
+在庄严肃穆的祭祀活动之外，2026年翁门祠庙会的其他活动也同样丰富多彩，各类文化、体力竞赛活动吸引了众多民众和游客参与。制作凤翼形槟榔叶、摆放五果供盘等传统活动，再现了越南女性心灵手巧、细致精巧的传统之美。边行军边做饭、越南传统纸牌游戏“祖筒”、真人棋和斗鸡等充满社区特色的民间游戏，营造出欢乐、团结且富有民族文化特色的节日氛围。这些活动并非单纯的娱乐消遣，节庆活动中的每一个项目都是传统文化的一个缩影，为保护和传承世代相传的传统价值发挥着积极作用。
+
+通过合理安排祭祀和民间游戏的活动，不仅能够满足民众的文化生活和信仰需求，也是保护和弘扬非物质文化遗产的具体举措。由此，庙会逐步成为独具特色的文化旅游产品，为促进经济发展、保护和传承传统文化特色作出贡献。
+
+在2026年庙会期间，当地政府和遗迹管理委员会统筹实施了多项措施，确保整个庙会区域的社会治安、交通安全、消防安全和环境卫生。与此同时，进一步加强宣传引导，倡导民众和游客践行文明行为规范，并明确提出不得拥挤、推搡，减少焚烧纸钱，按照指定地点和相关规定敬香等具体要求。
+
+此外，当地还通过保留传统仪式体系、服饰和仪式程序，并组织社区民众直接参与相关活动，着力保护庙会的传统文化价值。实践表明，保护庙会不仅在于保护遗迹和传统仪式，更在于不断提高社区民众的文化保护意识，将文化遗产保护与可持续旅游发展相结合，从而逐步树立广宁文明、友好、热情的旅游目的地形象。
+
+为落实越南共产党关于建设和发展越南文化与越南人民、满足可持续发展要求的方针，广宁一直以来采取多项措施，在推动旅游业发展的同时，保护和弘扬文化遗产价值。翁门祠庙会按照安全、文明、规范的要求举办，同时注重保护传统文化特色，从而丰富民众的精神文化生活，宣传和推广地方形象。
+
+可以看出，保护和弘扬庙会价值不仅在于保护遗迹和传统仪式，更是一个提高社区民众意识、营造健康文化环境、推动可持续发展的过程。通过这一过程，传统文化价值不断得到传承和弘扬，成为重要的精神基础，为当地经济社会发展作出贡献。（完）
+
+標籤：广宁省、翁门祠、大王陈国颡、'广宁省、大王陈国颡'
+
+
+---
 ### 增强一体化旅游空间的吸引力
 
 *2026-12-24 22:17｜更新：2026-12-24 22:57｜Nhan Dan Online*
 
 今年11月中旬，为期39天38夜的越南陆路全境游正式投入商业运营的消息引起了众多旅游从业者的关注。这是一款规模罕见的长线旅游产品，由越南国内一家旅游企业负责运营，旨在串联越南北部、中部、西原、东南部及九龙江三角洲地区的各个旅游目的地。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7glh7auDubVYw3NkRH5ZhTLHkO3i02eaoDnB-9VyY4dbg%2F2412dulich.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7glh7auDubVYw3NkRH5ZhTLHkO3i02eaoDnB-9VyY4dbg/2412dulich.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 值得注意的是，该全境游并未将游客局限于固定的长时间旅行行程，而是将整个行程划分为五大路段，涵盖60多条子线路，在数十个固定站点每日组织散客拼团出发，并采取循环运营模式。这种运营方式使游客能够根据自身需求、兴趣和时间安排灵活选择行程，轻松地在任意一段行程中加入或退出，同时全线旅游服务仍保持有序运转。由于该产品刚刚投入运营，其可持续性和长期运营能力尚需时间检验。然而，从市场和行业管理的角度来看，这种旅游线路组织方式触及了越南旅游业多年来面临的一个核心问题，即如何通过实质性联动激发发展活力。
 
@@ -2252,7 +2344,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 在2026年Meet Global MICE国际论坛上，越南分享会展旅游（MICE）发展经验，并与俄罗斯合作伙伴加强对接，拓展商务旅游和国际会议市场。俄方表示，近年来俄罗斯游客对越南旅游目的地的兴趣持续增长，两国在MICE旅游领域合作潜力广阔。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD3vt6IF7GS05J_xyeoguy4x0QGRdckFf7w62w-SnvZLmE24tAp7YpL_uX57RPjGLIuWfFe09jqwksYE9_R_lI8Bg1J5B_frRmXqpi1k5xaYNfFxvHwkplSoISjD_SzM7s0%2Fvnanet-potal-viet-nam-tham-du-hoi-nghi-mice-meet-global-tai-moskva.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLKrAi0GEVPnIDGH7Om2bOD3vt6IF7GS05J_xyeoguy4x0QGRdckFf7w62w-SnvZLmE24tAp7YpL_uX57RPjGLIuWfFe09jqwksYE9_R_lI8Bg1J5B_frRmXqpi1k5xaYNfFxvHwkplSoISjD_SzM7s0/vnanet-potal-viet-nam-tham-du-hoi-nghi-mice-meet-global-tai-moskva.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 据越通社报道，莫斯科市旅游委员会主席叶夫根尼·科兹洛夫近日在莫斯科举行的第四届Meet Global MICE国际论坛上表示，中国、印度、土耳其和越南占独联体以外国家赴莫斯科商务出行总量的三分之二，来自这些国家的游客中，每四人就有一人因商务或公务前往莫斯科。
 
@@ -2298,39 +2390,13 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 
 ---
-### 金瓯机场完成升级改造后迎来首批航班
-
-*2026-12-24 16:27｜更新：2026-12-24 18:01｜Nhan Dan Online*
-
-12月24日上午，越南航空港总公司与越南航空公司及金瓯省人民委员会举行仪式，欢迎金瓯机场扩建升级后迎来的首批航班。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw00SH262HEoppHrPvApRWSFYEVul8YGS1O3r7KKQqajCg%2F1-3548.jpg.webp&q=75"></div>
-
-12月24日上午，越南航空港总公司（ACV）与越南航空公司（Vietnam Airlines）及金瓯省人民委员会举行仪式，欢迎金瓯机场扩建升级后迎来的首批航班。
-
-历经一年多施工后，总投资超过2.39万亿越盾的金瓯机场扩建升级项目自2026年12月24日起正式竣工并恢复运营，标志着当地航空交通基础设施取得重要突破，有助于金瓯省破除互联互通障碍，满足人民出行需求，为经济社会发展注入新动力。
-
-越南航空港总公司副总经理陈英羽在首航欢迎仪式上表示，金瓯机场在全省乃至九龙江三角洲的交通体系中占据重要地位，有助于将越南最南端地区与全国各经济、文化和旅游中心紧密相连。
-
-当天上午，金瓯机场连续迎来了三家航空公司的首航航班，包括越南航空公司从胡志明市飞往金瓯的首航航班、越南服务航空公司（VASCO）从胡志明市飞往金瓯的首航航班，以及越凤凰航空（VietPhoenixAir）从首都河内飞往金瓯的首航航班。
-
-在2026年12月24日至31日期间，金瓯—胡志明市往返航线执行每周4班，其中3班由空客A321执飞，1班由ATR72执飞。自2027年1月1日起，将增至每日2班，1班使用空客A321机型执飞和1班使用ATR72机型执飞。开航初期单程票价为85万越盾起（含税费）。
-
-将载客量更大的机型投入商业运营将大幅缩短出行时间，同时拓展“地角”地区与全国各大经济中心之间的客货运输能力。
-
-金瓯省人民委员会副主席吴武升表示，金瓯机场今日恢复运营并举行首航欢迎仪式是推介当地形象、潜力与优势的良好契机，为全省吸引资金投向可再生能源、工业区基础设施、旅游、海港服务及物流等领域创造了有利条件。（完）
-
-標籤：越南航空港总公司、越南航空公司、Vietnam Airlines、金瓯省人民委员会、金瓯机场、扩建升级、首批航班、国有经济、'越南航空港总公司、国有经济'
-
-
----
 ### 2026年越南外交：巩固越南作为地区和国际舞台上积极、负责任的战略伙伴地位
 
 *2026-12-25 12:02｜Nhan Dan Online*
 
 巴西—越南友好协会（ABRAVIET）秘书长佩德罗·德奥利维拉（Pedro de Oliveira）评价称，2026年越南外交活动亮点纷呈，进一步巩固了其作为地区和国际舞台上具有战略意义、积极且负责任的伙伴的地位。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7ipb3RjrXJt76I7wVDbVQQjJ_qCQ0WvAxDacU64z4HPug%2F2512trump.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7ipb3RjrXJt76I7wVDbVQQjJ_qCQ0WvAxDacU64z4HPug/2512trump.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 德奥利维拉秘书长在接受越通社驻南美记者采访时强调，越南的外交成就体现在日益主动地参与多边论坛并发挥突出作用，同时推动和深化重要的双边伙伴关系。这些成果表明越南的国际作用和影响力持续提升，契合越南独立、自主、国际关系多样化、多边化的对外路线。
 
@@ -2352,7 +2418,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 岁序更替，2026年即将落下帷幕，2027年的新篇章即将开启。值此辞旧迎新之际，越通社盘点并推出2026年国内十大新闻。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7i-Cu9cEETPjNRt_AZlG6tgHkO3i02eaoDnB-9VyY4dbg%2F2512daihoi.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7i-Cu9cEETPjNRt_AZlG6tgHkO3i02eaoDnB-9VyY4dbg/2512daihoi.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 越共十四大于1月19日至23日在首都河内举行，1586名代表出席。大会选举产生了由200名同志组成的第十四届中央委员会，苏林同志当选总书记。大会确立了新的增长模式以及制度、人力资源、基础设施三大战略突破口；强调行动精神，决心实现到2030年越南成为具有现代工业、中高收入的发展中国家，以及到2045年成为高收入发达国家的愿景目标。
 
@@ -2386,13 +2452,41 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 
 ---
+### 越共中央总书记、国家主席苏林：彻底解决长期积压问题，主动防范新的浪费现象
+
+*2026-12-24 17:20｜更新：2026-12-24 18:02｜Nhan Dan Online*
+
+12月24日上午，中央反腐败、反浪费、反消极指导委员会在河内召开全国会议，总结2026年反腐败、反浪费、反消极工作，部署2027年任务。越共中央总书记、国家主席、中央指导委员会主任苏林主持会议。
+
+2026年，反腐败、反浪费、反消极工作取得了一些突出成果：参谋制定并颁布了多项主张、观点、任务以及突破性、战略性措施，推动反腐败、反浪费、反消极工作进入新阶段，既坚决、坚持不懈地开展反腐败、反浪费、反消极斗争，又保持稳定，实现快速、可持续发展，为促进经济社会发展，保障国防安全，增强干部、党员和人民群众的信心作出贡献。
+
+加强反浪费工作，特别是指导彻底处理长期积压的工程、项目以及机构调整后多余的房屋和土地设施，以盘活资源、服务经济社会发展，同时查明并追究相关集体和个人的责任。
+
+越共中央总书记、国家主席苏林强调，初步取得的这些成果值得肯定，但绝不能因此产生麻痹思想或满足情绪；必须继续采取更加坚决有力的措施，因为腐败、浪费和消极现象仍然发生在多个领域，特别是在土地管理、建设投资、银行、能源等资源高度集中的领域以及国家重点工程项目中。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmftS_GUKGMJY5CdT91CNjLT_d9VsJBX305oE2M386N2CiBlgtBE3e-aBnJ-ho5nT_tzNsBlpe1o8PRjge07WGdbhj-7uMX3jkt4pTQTNmfYv_WIvh0bCfx9ut6ZluO5OUoel7maA9jYkYtgtQaJDSbkn-oJDRa8DENpxTrjPgc-6%2Fvnanet-potal-hoi-nghi-toan-quoc-tong-ket-cong-tac-phong-chong-tham-nhung-lang-phi-tieu-cuc-nam.jpg.avif&q=75"></div><p align="center"><em>会议现场。</em></p>
+
+关于2027年的方向和任务，越共中央总书记、国家主席要求建设廉洁、坚强的党组织，打造廉洁奉公、有担当、有能力、敢于为共同利益承担责任的干部队伍。党支部必须成为党员畅所欲言、相互提醒、帮助彼此改正缺点的地方。评价一个党组织，不能只看发现了多少案件和问题，还要看是谁发现的，党委和主要负责人如何处理；鼓励和保护主动发现问题、如实报告的人员，同时严肃处理隐瞒、包庇违规行为的人员。
+
+越共中央总书记、国家主席苏林要求，从源头主动预防腐败、浪费和消极现象，以权力监督制约为核心。中央内政部牵头提出相关机制，防止在法律制定过程中出现利益集团行为以及在法律实施过程中谋取私利的行为；建设和管理国家反腐败、反浪费、反消极现象数据库。
+
+越共中央总书记、国家主席苏林要求厉行节约，彻底解决长期积压问题，主动防范新的浪费现象。政府党委指导彻底处理长期积压的项目以及机构调整后多余的房屋和土地设施。这项工作必须在2027年内完成。符合条件的项目要加快进度，尽早投入使用；无法继续实施的项目则依法终止。绝不能使违规行为合法化。
+
+越共中央总书记、国家主席苏林提醒，要以严肃、人道、依法的方式处理腐败、浪费和消极现象案件及事件，最大限度追回资产，防止违规行为再次发生。有关职能部门要主动发现重点领域和新兴领域中的违规行为；集中力量彻底解决社会舆论关注的严重、复杂案件及事件；确保不发生冤假错案、不遗漏犯罪分子，并坚决惩治腐败行为。
+
+国会、各级人民议会、祖国阵线、政治社会组织和新闻媒体继续发挥监督作用；保障人民获取信息的权利，使人民能够直接监督和评估工作成效。（完）
+
+標籤：越共中央总书记、国家主席、苏林、反腐败、反浪费、反消极、中央内政部、'越共中央总书记、中央内政部'
+
+
+---
 ### 越共中央宣教部部长郑文决会见中国广东省委宣传部部长胡劲军
 
 *2026-12-23 21:40｜更新：2026-12-23 22:24｜Nhan Dan Online*
 
 越共中央政治局委员、中央书记处书记、中央宣教部部长郑文决12月23日在河内礼节性会见中国广东省委常委、宣传部部长胡劲军。中国驻越南大使何炜参加会见。
 
-<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3HBU9ki0iYAc-uY8HMfDWNHkO3i02eaoDnB-9VyY4dbg/01-7084.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo3HBU9ki0iYAc-uY8HMfDWNHkO3i02eaoDnB-9VyY4dbg%2F01-7084.jpg.webp&q=75"></div>
 
 就两国形势与合作方向交换意见时，郑文决同志高度评价越中关系取得的积极发展；强调需继续巩固社会基础，增进两国人民特别是青年一代的相互了解与友好情谊。在数字媒体和社交媒体影响力日益深远的背景下，思想与宣传工作机构需创新传播内容与方式，主动弘扬两国关系的美好价值，为减少虚假信息的影响作出贡献。
 
@@ -2704,7 +2798,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 12月23日，越共中央政治局委员、政府副总理、国防部长潘文江大将在河内会见了柬埔寨内政部国务秘书森里·迪（Somrith Di）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo0qWo9YJnPSd6cRBYPUlPYGHkO3i02eaoDnB-9VyY4dbg%2F01-3086.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEVo9Yw786WSe3jPOvJpoo0qWo9YJnPSd6cRBYPUlPYGHkO3i02eaoDnB-9VyY4dbg/01-3086.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 会见中，潘文江大将和森里·迪大将对越柬双边关系全面发展，特别是在政治、外交、国防安全、经济、贸易、投资、文化、教育培训和民间交流等领域取得的积极进展表示高兴。其中，国防与安全合作继续成为双边关系的重要支柱之一。
 
@@ -2726,19 +2820,19 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 全国数字扫盲模式推广会议11月23日上午召开，会议主会场设在国会大厦的延鸿厅，并通过线上方式连线各地及各相关机构。越共中央总书记、国家主席苏林出席并发表讲话。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfBQgpyYczCLwjQTJW8PPN1GiEkfynkEv5aDN_Z3bbbot9m8NEQtuaNyG3Qs47Fh52g%2F20261223-bnd-7567jpg.jpg.avif&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林，国会主席陈青敏以及各位代表前来出席会议。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfBQgpyYczCLwjQTJW8PPN1GiEkfynkEv5aDN_Z3bbbot9m8NEQtuaNyG3Qs47Fh52g/20261223-bnd-7567jpg.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>越共中央总书记、国家主席苏林，国会主席陈青敏以及各位代表前来出席会议。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfBQgpyYczCLwjQTJW8PPN1FU1O_M3E_8SQtFkZ2SJfhP%2F20261223-bnd.jpg.avif&q=75"></div><p align="center"><em>苏林总书记、国家主席在数字扫盲模式推广运营数据中心的留言簿上留言。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfBQgpyYczCLwjQTJW8PPN1FU1O_M3E_8SQtFkZ2SJfhP/20261223-bnd.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>苏林总书记、国家主席在数字扫盲模式推广运营数据中心的留言簿上留言。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfBQgpyYczCLwjQTJW8PPN1FehUx3L_NCsiv1Fcsuab149m8NEQtuaNyG3Qs47Fh52g%2F20261223-bnd-7941jpg.jpg.avif&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林，国会主席陈青敏以及党和国家领导人在数字扫盲模式推广运营数据中心。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfBQgpyYczCLwjQTJW8PPN1FehUx3L_NCsiv1Fcsuab149m8NEQtuaNyG3Qs47Fh52g/20261223-bnd-7941jpg.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>越共中央总书记、国家主席苏林，国会主席陈青敏以及党和国家领导人在数字扫盲模式推广运营数据中心。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfBQgpyYczCLwjQTJW8PPN1HT6MI0hXGVu57_Mkf1a67_J_qCQ0WvAxDacU64z4HPug%2F20261223-bnd-1391.jpg.avif&q=75"></div><p align="center"><em>国会主席陈青敏以及各位领导代表出席会议。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfBQgpyYczCLwjQTJW8PPN1HT6MI0hXGVu57_Mkf1a67_J_qCQ0WvAxDacU64z4HPug/20261223-bnd-1391.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>国会主席陈青敏以及各位领导代表出席会议。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfBQgpyYczCLwjQTJW8PPN1GoygxcUZg9Q3UOPTnzbmCg9m8NEQtuaNyG3Qs47Fh52g%2F20261223-bnd-7543jpg.jpg.avif&q=75"></div><p align="center"><em>各位领导听取关于数字扫盲模式推广运营数据中心的讲解和报告。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfBQgpyYczCLwjQTJW8PPN1GoygxcUZg9Q3UOPTnzbmCg9m8NEQtuaNyG3Qs47Fh52g/20261223-bnd-7543jpg.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>各位领导听取关于数字扫盲模式推广运营数据中心的讲解和报告。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfBQgpyYczCLwjQTJW8PPN1FYpO1C-s-dTL8RQpvrSW8rJ_qCQ0WvAxDacU64z4HPug%2F20261223-bnd-1808.jpg.avif&q=75"></div><p align="center"><em>各位领导参观数字扫盲模式推广运营数据中心。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfBQgpyYczCLwjQTJW8PPN1FYpO1C-s-dTL8RQpvrSW8rJ_qCQ0WvAxDacU64z4HPug/20261223-bnd-1808.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>各位领导参观数字扫盲模式推广运营数据中心。</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FIhbzYPpv_1Qt_WKPrDOKfBQgpyYczCLwjQTJW8PPN1F1Es2FYIjnYauKiN84XxDmJ_qCQ0WvAxDacU64z4HPug%2F20261223-bnd-8143.jpg.avif&q=75"></div><p align="center"><em>各位领导听取关于数字扫盲模式推广运营数据中心。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/IhbzYPpv_1Qt_WKPrDOKfBQgpyYczCLwjQTJW8PPN1F1Es2FYIjnYauKiN84XxDmJ_qCQ0WvAxDacU64z4HPug/20261223-bnd-8143.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>各位领导听取关于数字扫盲模式推广运营数据中心。</em></p>
 
 標籤：苏林、陈青敏、数字扫盲运动、数字扫盲、'苏林、数字扫盲'
 
@@ -2748,7 +2842,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 *2026-12-23 10:19｜更新：2026-12-23 13:08｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjTCCtlrsyfjGPj2hqZIFjbwIlD7DRvjO1IpW_A8Wjv5w%2F1000000420.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLEzkVNlCHwmzZ28flZq3MIjTCCtlrsyfjGPj2hqZIFjbwIlD7DRvjO1IpW_A8Wjv5w/1000000420.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 越共中央委员，《人民报》社总编辑，中央宣教部副部长，第十一届越南新闻工作者协会党委书记、主席黎国明同志再次当选第十二届越南新闻工作者协会主席。
 
@@ -2778,7 +2872,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 12月22日，越共中央委员、越南国会民族委员会主席林文敏率领越南国会民族委员会工作代表团在老挝礼节性拜会老挝人民革命党中央政治局委员、国会主席宋赛·西潘敦。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTrPKBUoND5hvhpiZBKAp0OD0QGRdckFf7w62w-SnvZLmB3M6lPWFQi3vjoKkfr-XF7Lbkd6_GnJhy1F52WMTWiKaN6D7NgioaJQKJgt9xz9EzX-e_G9ddURLbmS_VfxUjJQG6cBCKPmR6ZaU4GqoLaZ_OYA_rjYcqgg5W9wISZ4ejZpGtA2Y_9cAKbBBFECKWc%2Fvnanet-potal-viet-nam-lao-tang-cuong-hop-giua-cac-co-quan-cua-hai-quoc-hoi-lam-sau-sac-quan-he-gan-ket-chien-luoc-giua-hai-nuoc.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLGez_UPG4uSqWKpua_HmNTrPKBUoND5hvhpiZBKAp0OD0QGRdckFf7w62w-SnvZLmB3M6lPWFQi3vjoKkfr-XF7Lbkd6_GnJhy1F52WMTWiKaN6D7NgioaJQKJgt9xz9EzX-e_G9ddURLbmS_VfxUjJQG6cBCKPmR6ZaU4GqoLaZ_OYA_rjYcqgg5W9wISZ4ejZpGtA2Y_9cAKbBBFECKWc/vnanet-potal-viet-nam-lao-tang-cuong-hop-giua-cac-co-quan-cua-hai-quoc-hoi-lam-sau-sac-quan-he-gan-ket-chien-luoc-giua-hai-nuoc.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 据越通社驻老挝记者报道，老挝国会主席宋赛·西潘敦在会见中强调，老挝国会始终重视培育和发展老越伟大友谊、特殊团结、全面合作和战略对接关系；同时为两国国会专门机构加强协调、监督政策落实、分享经验以及支持各地方，特别是边境地区和少数民族聚居区创造便利条件。
 
@@ -2808,7 +2902,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 12月22日下午，越共中央政治局委员、中央书记处常务书记陈锦秀与中央工作岗位设置和编制管理指导委员会举行工作会谈。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FOgLxTpbmDf3udri1H4m_KtCk8ADIzU0vqW4MLFn6ng2leCKtC8kGN4xFe4bjf-P4W_DsFespLQAxghkKSHOIpxGTQgBZ6zHAP6SpLl8pAGM%2F2aoborlvczyjd0ltaw6mbjidm24yiqhfk71plhww.jpg.avif&q=75"></div><p align="center"><em>越共中央总书记、国家主席苏林主持会议。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/OgLxTpbmDf3udri1H4m_KtCk8ADIzU0vqW4MLFn6ng2leCKtC8kGN4xFe4bjf-P4W_DsFespLQAxghkKSHOIpxGTQgBZ6zHAP6SpLl8pAGM/2aoborlvczyjd0ltaw6mbjidm24yiqhfk71plhww.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>越共中央总书记、国家主席苏林主持会议。</em></p>
 
 標籤：越共中央书记处常务书记陈锦秀、工作岗位、编制管理、越共中央组织部部长阮维玉、最高人民法院院长阮文广、'越共中央书记处常务书记陈锦秀、最高人民法院院长阮文广'
 
@@ -2818,7 +2912,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 *2026-12-22 21:10｜更新：2026-12-22 21:39｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw1ixmiZogbVF5ca0-Ma61yusdhUCvw7WftUTj2eutdY1Q%2F1-3825.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLDOdMENfzhbge-vOhB5mXw1ixmiZogbVF5ca0-Ma61yusdhUCvw7WftUTj2eutdY1Q/1-3825.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 12月22日下午，越南国会主席陈青敏在国会大厦会见了前来辞行拜会的白俄罗斯驻越南特命全权大使弗拉基米尔·巴拉维科夫（Uladzimir Baravikou）。
 
@@ -2850,7 +2944,7 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 
 五项要求重点包括：在机构调整后重新组织工作，明确各工作岗位的责任；以工作要求为依据选拔、安排、考核和培养干部；解决职责分工、分级和分权方面存在的问题；根据发展要求和服务人民的实际任务，合理分配2027—2031年阶段的编制；强化负责人对数据质量和人员配置方案的责任。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmSsaGxcxHRsyjIdngYtyZTLGEhk5FYdcbXwmHObzscNC44ZsSasBenY-QaHISE0nAmjyFczr6B0y0fmcagHfh29Sg7QL8L_uxJLkMpBIETYBnRBTjxgL0tDzLWwyEDOBW66rJz5KdfwYmocaR0dv2-k%2Fvnanet-potal-phien-hop-ban-chi-dao-trung-uong-ve-vi-tri-viec-lam-va-quan-ly-bien-che.jpg.avif&q=75"></div><p align="center"><em>中央书记处常务书记陈锦秀发表总结讲话。</em></p>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmSsaGxcxHRsyjIdngYtyZTLGEhk5FYdcbXwmHObzscNC44ZsSasBenY-QaHISE0nAmjyFczr6B0y0fmcagHfh29Sg7QL8L_uxJLkMpBIETYBnRBTjxgL0tDzLWwyEDOBW66rJz5KdfwYmocaR0dv2-k/vnanet-potal-phien-hop-ban-chi-dao-trung-uong-ve-vi-tri-viec-lam-va-quan-ly-bien-che.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>中央书记处常务书记陈锦秀发表总结讲话。</em></p>
 
 陈锦秀同志强调，各级党委书记和机关负责人必须直接领导、指导相关工作，并对其管理范围内的数据质量、工作岗位目录和编制方案负责。对于进度滞后或未达到要求的情况，必须查明原因，明确责任人并确定整改期限。
 
@@ -2861,6 +2955,24 @@ G20覆盖全球约67%的人口、85%的国内生产总值（GDP）和75%的国�
 会上，中央书记处常务书记分配了各项任务，并要求指导委员会成员努力在2027年第一季度完成各项任务。（完）
 
 標籤：越共中央书记处常务书记、陈锦秀、中央工作岗位设置和编制管理指导委员会、精简编制、'越共中央书记处常务书记、精简编制'
+
+
+---
+### 2026年越南土锦文化节闭幕会令人印象深刻
+
+*2026-12-24 15:55｜更新：2026-12-24 17:56｜Nhan Dan Online*
+
+2026年中部—西原地区各民族服饰展演联欢会暨越南土锦文化节23日晚在林同省大叻举行三天后正式落下帷幕。该活动由文化、体育与旅游部与林同省人民委员会首次联合主办，汇聚了中部—西原地区各民族的多彩文化。
+
+据组委会介绍，此次活动吸引了来自该地区6个省市的近500名艺人和演员参与演出，为当地民众和游客献上了精彩纷呈的表演。多项极具特色、富有传统文化印记的活动给国内外公众留下了深刻印象，如“中部—西原地区各民族传统服饰”展览、“土锦之路”展示空间以及6个地方的传统服饰展演等。
+
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/ZI535bO4TWETe0e7wLucmftS_GUKGMJY5CdT91CNjLQOs6ISrBoFVI4vC_OA_vHPyIaYl3EGtIVPGHcwaKcbIcXNbmbk7OY3g1gO5xCbq1VPkA-txEqu7uVjlcewqk59qwemvTq9hVs3UPhhnD2ats_oXAEmxXzwY2ObzLcHzkJYsglQPrULzJtC7nEzmLx5/vnanet-potal-be-mac-le-hoi-ton-vinh-trang-phuc-van-hoa-tho-cam-cac-dan-toc-mien-trung-tay-nguyen.jpg.avif?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年越南土锦文化节闭幕会令人印象深刻。</em></p>
+
+林同省人民委员会副主席丁文俊在闭幕式上发表讲话时强调，本届联欢会及文化节框架内的系列活动生动讲述了各民族群体的渊源、风俗以及奋发向上的渴望。此次活动还有助于加强各地方之间的联系，共同向国际友人推广越南文化特色。
+
+借此契机，组委会向各艺人团体的6个最优秀展演节目颁发了A、B、C等奖项。文化、体育与旅游部领导还向顺化市授予了第二届联欢会及文化节的主办单位旗帜。（完）
+
+標籤：越南土锦文化节、中部—西原地区、各民族服饰、'越南土锦文化节、各民族服饰'
 
 
 ---
@@ -3096,7 +3208,7 @@ Olymp School于2014年在捷克成立，主要以捷克语、越南语和英语�
 
 在越南驻瑞典王国特命全权大使范氏金花和大使馆负责文化外交的一等秘书郑春兴的见证下，瑞典电影学院领导向越南电影学院领导移交了这4部影片。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_dwMO9l8xUo0_l6MweE3ThZ%2F2.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_dwMO9l8xUo0_l6MweE3ThZ/2.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 越南电影学院代表团与瑞典电影学院代表合影。（图片来源：VFI）
 
@@ -3106,7 +3218,7 @@ Olymp School于2014年在捷克成立，主要以捷克语、越南语和英语�
 
 此外，瑞典电影学院还赠送了影片《美国在越南的战争罪行》——这是世界上唯一一部记录1967年在斯德哥尔摩（瑞典）和哥本哈根（丹麦）举行的“罗素国际法庭”审判美帝国主义的珍贵纪录片。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_eGPe7KSTBeTtjneL2HcAgu%2F3.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_eGPe7KSTBeTtjneL2HcAgu/3.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 越南电影学院院长了解瑞典电影学院馆藏的涉越影片档案。（图片来源：VFI）
 
@@ -3116,7 +3228,7 @@ Olymp School于2014年在捷克成立，主要以捷克语、越南语和英语�
 
 此前，12月16日，越南电影学院代表团前往越南驻瑞典大使馆开展工作交流。范氏金花大使和黎氏河院长会见了导演博·奥伦（Bo Öhlén）夫妇，并对他们在保存和捐赠涉越影像资料方面所作出的宝贵贡献致以深切谢意。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2Fpjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_cx5ZnmM8_0Gd0edPuUgQaF%2F4.jpg.avif&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/pjalj4nLaajVIhVrHAFHCCxKdOnzftOH1K3B8OM_8_cx5ZnmM8_0Gd0edPuUgQaF/4.jpg.avif?w=800&ssl=1&quality=75"></div>
 
 越南电影学院代表团与越南驻瑞典大使馆座谈，并会见导演博·奥伦夫妇致谢。（图片来源：VFI）
 
@@ -3134,7 +3246,7 @@ Olymp School于2014年在捷克成立，主要以捷克语、越南语和英语�
 
 作为一部诞生于80多年前的儿童文学作品中的主人公，“蟋蟀”（Dế Mèn）如今已借助音乐、投影技术与现代舞台表演语汇登上多媒体舞台。这一剧目为将越南文学宝库打造成“文化IP”开辟了新思路，正如国际上成功开发《哈利·波特》（Harry Potter）、《福尔摩斯探案集》（Sherlock Holmes）或《花木兰》（Mulan）等经典IP的模式。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7j8WYvAARV9gnX82lm2oOCIaGacExpEGb777E8qt8hdkbbp7n_CSliAetVM7OMIwaxRp_I8AoThlKRIt0TNbZCyLfmlbhAKuEoBDIhhIsTeC3xGQ8DHNSn0n9vpHaTRrbikKTVE18J3N_2B3mAVTt3p%2Fvnanet-tram-1-cua-de-men-phieu-luu-ky-trong-chuong-trinh-minishow-khuc-hat-thien-nhien.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLJ-BODrO5dIvHaslGlavI7j8WYvAARV9gnX82lm2oOCIaGacExpEGb777E8qt8hdkbbp7n_CSliAetVM7OMIwaxRp_I8AoThlKRIt0TNbZCyLfmlbhAKuEoBDIhhIsTeC3xGQ8DHNSn0n9vpHaTRrbikKTVE18J3N_2B3mAVTt3p/vnanet-tram-1-cua-de-men-phieu-luu-ky-trong-chuong-trinh-minishow-khuc-hat-thien-nhien.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 文化产业中的IP（知识产权）是指能够延展开发为电影、舞台剧、动画、游戏、旅游及文创纪念品等多元产品与体验的创意资产。放眼全球，许多知名IP均起源于文学作品，随后逐步拓展至影视、音乐剧、游戏及商业衍生品领域，从而延长作品生命周期并倍增经济与文化价值。英国作家J·K·罗琳（J. K. Rowling）创作的《哈利·波特》便是典型范例，其商业版图涵盖了电影、电视剧集、音乐剧、主题乐园及各类周边商品。
 
@@ -3156,7 +3268,7 @@ Olymp School于2014年在捷克成立，主要以捷克语、越南语和英语�
 
 *2026-12-18 23:59｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAFSKTfaff5vYqLnrkgdGAdQ5OGsdYeYz0_wOHbP3d5kug%2Fgiaolluusua.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAFSKTfaff5vYqLnrkgdGAdQ5OGsdYeYz0_wOHbP3d5kug/giaolluusua.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 据越南外交部消息，2026年12月20日至23日，越南将与新加坡、泰国联合举办系列文化外交活动，通过美术、时装和美食展示越南文化特色，促进人文交流，增进双边友好关系。
 
@@ -3176,7 +3288,7 @@ Olymp School于2014年在捷克成立，主要以捷克语、越南语和英语�
 
 *2026-12-18 18:25｜Nhan Dan Online*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGmi5FFOxlcaH63-n428l2qLW6QzaLIYV4O-WBAEo2kZQoFyL1SqZQ86NUp7GOZBnsIAr4wJ5lF-9yVRKJ6koWnHxus1l79Ze8jFPbatnaJMezYiURg9rhrpc-cmBR2K-Y%2Fvnanet-potal-festival-hoa-da-lat-2026-ron-rang-sac-hoa-lan-toa-trai-nghiem.jpg.webp&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/cn-cdn.nhandan.vn/images/CT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAGmi5FFOxlcaH63-n428l2qLW6QzaLIYV4O-WBAEo2kZQoFyL1SqZQ86NUp7GOZBnsIAr4wJ5lF-9yVRKJ6koWnHxus1l79Ze8jFPbatnaJMezYiURg9rhrpc-cmBR2K-Y/vnanet-potal-festival-hoa-da-lat-2026-ron-rang-sac-hoa-lan-toa-trai-nghiem.jpg.webp?w=800&ssl=1&quality=75"></div>
 
 据越通社报道，为迎接第十一届大叻花卉节，众多市民和游客前往林同省各花卉展示与艺术展览空间参观赏花。从国际蝴蝶兰展到春香湖畔及大叻市中心的绚丽微景观，斑斓花海营造出热烈的节庆氛围，展现了当地花卉产业的丰富性与多样性。
 
@@ -3197,113 +3309,3 @@ Olymp School于2014年在捷克成立，主要以捷克语、越南语和英语�
 林同省人民委员会副主席丁文俊表示，此次盛会推动文化、旅游与农业生产深度融合，激发创新活力，进一步擦亮“大叻—林同”品牌。（完）
 
 標籤：大叻、千花之城、大叻花卉节、亲善好客、'大叻、亲善好客'
-
-
----
-### 美食外交架起越南与柬埔寨文化交流之桥
-
-*2026-12-17 21:04｜Nhan Dan Online*
-
-通过越南河粉与柬埔寨传统美食的交融，“越南—柬埔寨美食文化外交：从风味到未来”活动有助于增进相互了解、加强两国人民之间的联系，传播两国独具特色的文化价值。
-
-越南驻马德望总领事馆近日与班迭棉吉省政府在该省行政委员会总部联合举办“越南—柬埔寨美食文化外交：从风味到未来”活动。该地位于柬埔寨首都金边西北方向，距离金边约400公里。当地政府代表、柬埔寨友人以及当地越裔社区代表等众多人士出席活动。
-
-在活动上发表讲话时，越南驻马德望总领事陈俊英强调，越南和柬埔寨是亲密友好的邻国，两国拥有传统友谊和源远流长的紧密关系。在这一关系中，美食文化是一座自然而然的桥梁，通过文化体验和日常生活中的相互分享，进一步拉近两国人民之间的距离。
-
-在两国即将迎来建立外交关系60周年之际，总领事强调了此次活动的重要意义，并表示相信，活动中共同分享的友谊之味将有助于进一步巩固团结情谊，同时为班迭棉吉省与越南各地方之间开展更多务实合作创造机遇。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyA2q-DcDoDg0W7ubVUKe2FG%2Famp1.jpg.avif&q=75"></div>
-
-各位代表参观活动现场的美食展位。
-
-此次活动的一大亮点是越南河粉的介绍与品尝活动。活动选用越南美食中常见的食材，并搭配柬埔寨著名农产品贡布胡椒。贡布胡椒已获得欧盟地理标志保护认证。
-
-传统河粉汤底以肉桂、八角、草果、姜和烤洋葱等食材长时间熬制而成，再融入贡布胡椒独特的香气。组委会代表强调，这种食材组合不仅为菜肴带来了新的风味，也传递出这样一个信息：每个国家都有自身独特的文化特色，但通过交流与分享，这些价值能够相互补充，进一步丰富文化生活，增进彼此友谊。
-
-除了品尝美食，各位代表还有机会进一步了解越南河粉的历史、文化价值以及河粉汤底的制作工艺。
-
-柬埔寨方面也介绍了本国传统美食及其食材、烹饪方法和高棉饮食文化特色，为双方共同探索、交流和欣赏各自民族的美食文化创造了良好平台。
-
-在介绍为此次活动准备的菜肴时，班迭棉吉省省长乌姆·列特雷(Oum Reatrey)表示，通过介绍每道菜肴的制作方法、食材和独特风味，该省希望向各位代表和国际友人展示高棉传统美食文化的魅力。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FZI535bO4TWETe0e7wLucmenmtzmZtsuJu2G0h3kaRyAda8qbpP7GbBxScra6wgib%2Fcamp1.jpg.avif&q=75"></div>
-
-出席活动的各位代表合影留念。
-
-此次活动不仅带来了生动丰富的交流体验，还有助于发挥文化外交和民间外交的作用。
-
-在活动框架内，班迭棉吉省还介绍了多项独具特色的文艺节目和文化展演。其中，传统婚服展示尤为引人注目，生动再现了高棉族婚礼仪式的独特风俗。
-
-这项活动还具有特殊意义。2026年12月2日，在中国厦门举行的联合国教科文组织保护非物质文化遗产政府间委员会第21届常会期间，高棉传统婚礼被联合国教科文组织列入人类非物质文化遗产代表作名录。
-
-通过美食、艺术与传统文化价值的和谐交融，此次活动不仅带来了生动丰富的交流体验，也有助于进一步发挥文化外交和民间外交的作用。（完）
-
-標籤：越南、柬埔寨、美食、外交、民间外交活动、'越南、民间外交活动'
-
-
----
-### 发挥侨胞作用，传播国家软实力
-
-*2026-12-17 11:32｜更新：2026-12-17 11:43｜Nhan Dan Online*
-
-婉转的官贺民歌、飘逸的传统奥黛、每个家庭中延续的越南语，抑或端上国际餐桌的一碗越南河粉等，正不断拉近越南文化与世界友人的距离。在对外融入与民族文化推广中充分发挥侨胞的作用，是当前凝聚合力、提升国家软实力的重要要求之一。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMJMqPLufSq2C2t8PqBtwULnEy2_jjCg6GUbbXyl5rZv8XG8fCSmVKghKMP9LMzuzQ%2F1-2984.jpg.webp&q=75"></div>
-
-值此第五届全球海外越南人会议之际，优秀侨胞代表团前往北宁省都庙上香，欣赏官贺民歌，了解东湖画，并体验当地传统手工艺村。
-
-在寻根之旅中，旅法越侨作家、翻译家Hiệu Constant表达了对北宁官贺民歌的深厚情感。迄今已翻译50多部作品的Hiệu Constant作家，在向两国读者介绍彼此文学方面发挥了重要的桥梁作用。
-
-意大利—越南文化桥梁协会主席、讲师黎氏碧香分享了将官贺民歌引入外国大学生课堂的教学经验，并强调了社区联动在文化推广中的强大力量。
-
-这也是本次关于发挥侨胞“文化大使”作用的专题研讨会的重点议题，共有来自各部委、地方及优秀侨胞代表约200人与会。
-
-伴随着2026年1月7日关于文化发展的第80-NQ/TW号决议，旅居全球130多个国家和地区的650多万越南侨胞被确定为传播民族价值、助力提升国家软实力的重要资源。
-
-近期，海外越南人社群的实践活动在传承越南语、保护民族本色、推广传统文化以及对接国际创意资源等方面，持续取得诸多务实成果。
-
-在英国，黄氏海霞女士于2026年9月在伦敦发起了“奥黛时装周”系列活动，借此为推广丝绸、手工艺品、文化旅游以及吸引创意产业投资开辟了新机遇。
-
-在传媒领域，旅德《越南香色杂志》总编范庆南建议国内媒体与侨界媒体加强协同联动与信息互通，打造面向国际受众的高质量内容。
-
-面向新生代的越南语传承工作形式多样：从蔡金兰教授、博士（GS.TS Thái Kim Lan）在德国通过延续家庭生活习惯、保留顺化方言以及成立德亚文化交流中心等方式所作的努力，到包括2026年斯里兰卡“越南语大使”释法光大德提出的推动宗教场所与国内文化、教育项目对接的倡议。
-
-旅居澳大利亚的越南博士阮世阳采用线上教学模式面向30多个国家的学生教授越南语，借助科技手段跨越地理阻隔；与此同时，旅日越侨黎氏商建议在海外侨社建立考点网络并推行越南语证书互认。
-
-在推动文化与经济融合方面，借2027年11月在富国岛举办APEC领导人会议周之机，欧洲“我爱河粉”（We Love Phở）网络主席、旅波兰越侨梅海林建议打造“越南美食：2027年APEC”项目，结合越南本土渊源推广越南河粉、北中南三地美食及传统鱼露制作工艺。
-
-随着“全球越侨文化产业创新网络”的组建，进一步完善对接机制与政策措施，将有助于最大限度凝聚侨界力量，传播民族文化价值，并在新时代提升国家地位。（完）
-
-標籤：海外侨胞文化大使、国家软实力、越南语传承、2027年APEC、北宁官贺、奥黛、侨界文化创新网络、文化与经济融合、'海外侨胞文化大使、文化与经济融合'
-
-
----
-### 3D Mapping技术再现越南全民抗战历史
-
-*2026-12-16 18:46｜Nhan Dan Online*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcn-cdn.nhandan.vn%2Fimages%2FCT1RXzoFvEbA07Qi3HRVLMP_HkvEjot1PenqoztUdAH89Thnwt0uVdjHodS82bz1TCDFCt-vVVioSxNA6M6gSA%2Ftaihiensua.jpg.webp&q=75"></div>
-
-12月15日下午，“山河檄文·独立渴望——胡志明主席与《全民抗战号召书》”专题展览在河内胡志明博物馆开幕。
-
-展览由越共中央宣教部和文化、体育与旅游部联合指导，政治理论司与胡志明博物馆共同主办，旨在纪念越南全国抗战80周年（1946年12月19日—2026年12月19日）。
-
-展览展出150多件文献、实物和图片，其中包括多份首次公开的珍贵史料，带领观众重温越南全民抗战的历史，了解胡志明主席在抗战建国初期展现的战略远见和卓越领导作用以及全民族团结一心、共赴国难的伟大力量。“决死为祖国决生”的英雄气概，历经岁月依然熠熠生辉，成为激励全党、全民、全军团结奋斗的精神力量，鼓舞越南人民在民族奋发图强的新时代建设繁荣富强的国家。
-
-开幕式上，中央宣教部副部长、教授裴怀山指出，1945年八月革命胜利后，越南虽然赢得独立，但新生政权面临严峻考验：国内饥饿和文盲问题亟待解决，国家还面临再次遭受侵略的危险。面对复杂局势，胡志明主席、党中央和政府始终努力争取和平，珍惜每一次对话机会，力求为国家争取更多和平发展的时间。然而，当国家独立受到威胁时，胡志明主席毅然发出《全民抗战号召书》。1946年12月19日晚，河内军民本着 “决死为祖国决生”精神打响保卫首都的战斗，展开了持续60个昼夜的英勇斗争。与此同时，全国各地军民纷纷响应，奋起抗击侵略者。
-
-裴怀山表示，此次展览通过珍贵的图片、文献和实物，让观众更加全面地了解胡志明主席为维护和平所作的外交努力以及他老人家与人民、战士一道克服艰难险阻的革命历程。特别是互动式3D Mapping展映空间“20时03分——山河号令”，借助影像、声音和灯光，将观众带回那个决定民族命运的历史时刻，带来更加直观、深刻的观展体验。
-
-他建议文化、体育与旅游部指导胡志明博物馆加强与学校合作，针对不同年龄段学生组织参观、讲解和交流活动，同时推进历史资料数字化，让教师能够将相关资料用于课堂教学，让更多家庭和国际友人了解越南人民珍视和平与独立的历史缘由。他还希望年轻一代继承先辈的责任与担当，做好本职工作，维护团结，为建设富强、文明、幸福的国家贡献力量。
-
-第一部分以“以不变应万变（1945年9月—1946年12月）”为主题，回顾越南民主共和国成立初期面临的内忧外患以及胡志明主席和党中央领导全国人民巩固政权、开展灭饥和扫盲运动、坚决支持南方抗战，同时灵活争取和平、积极备战的历史进程。
-
-第二部分以“决死为祖国决生（1946年12月—1947年初）”为主题，再现党中央和胡志明主席决定发动全国抗战的历史时刻。《全民抗战号召书》一经发出，便激励全国军民同仇敌忾、奋起抵抗，拉开了越南长期抗战的序幕。
-
-第三部分以“抗战建国（1947—1954年）”为主题，展现全国人民在越南共产党的领导和胡志明主席的指引下，坚持抗战与建国并举，团结抗击法国殖民侵略者，逐步巩固后方、壮大抗战力量的历程。越北战役、边界战役等一系列胜利，特别是1954年奠边府大捷，最终迫使法国签署《日内瓦协定》，结束其在印度支那的战争。
-
-此次展览首次采用3D Mapping技术，将3D影像、声音、灯光和动态效果融为一体，生动再现胡志明主席忧思民族命运以及在万福村那个寒冬之夜作出发动全国抗战历史性决定的情景。通过创新的展示方式，展览让观众真切感受到《全民抗战号召书》凝聚和鼓舞人心的力量，也让昔日的民族英雄气概与新时代越南奋发图强的愿景交相辉映。
-
-展览将开放至2027年4月15日。(完)
-
-標籤：3D Mapping、抗战历史、独立渴望、山河檄文、'3D Mapping、山河檄文'

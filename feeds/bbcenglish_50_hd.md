@@ -1,16 +1,16 @@
 ### Camilla misses traditional service at Sandringham due to flu
 
-*2026-12-25 11:20*
+*2026-12-25 11:27*
 
 Buckingham Palace says Queen Camilla has been advised by doctors to prioritise rest as she recovers.
 
 
 ---
-### Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds
+### Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it
 
-*2026-12-25 09:57*
+*2026-12-25 12:09*
 
-The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.
+Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.
 
 
 ---
@@ -22,11 +22,19 @@ Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appea
 
 
 ---
-### 'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling
+### UK records its mildest Christmas Day morning on record
 
-*2026-12-24 22:28*
+*2026-12-25 10:48*
 
-Alex Millington-Cotes describes the "very emotional" moment he sees the explorer during a visit on Wednesday.
+After the mildest Christmas morning on record, more temperature records are at risk on Christmas Day, as Simon King explains
+
+
+---
+### Ignore talk of a divided society, Archbishop of Canterbury says
+
+*2026-12-25 12:09*
+
+Dame Sarah Mullally uses her Christmas Day sermon to encourage people to tell a more "inspiring" story about ourselves.
 
 
 ---
@@ -38,11 +46,11 @@ Could sudden change come more quickly than anyone thinks, asks the BBC's world a
 
 
 ---
-### UK records its mildest Christmas Day morning on record
+### Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?
 
-*2026-12-25 10:48*
+*2026-12-25 01:25*
 
-After the mildest Christmas morning on record, more temperature records are at risk on Christmas Day, as Simon King explains
+How much attention did you pay to what happened in the world between January and March 2026?
 
 
 ---
@@ -51,14 +59,6 @@ After the mildest Christmas morning on record, more temperature records are at r
 *2026-12-25 00:06*
 
 We spoke to health professionals up and down the country about why they really value their Christmas working for their patients.
-
-
----
-### Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?
-
-*2026-12-25 01:25*
-
-How much attention did you pay to what happened in the world between January and March 2026?
 
 
 ---
@@ -94,19 +94,19 @@ How exactly do you photograph cars racing at 200mph? Why is getting drenched som
 
 
 ---
-### As Bangladesh's ousted leader says she'll return any minute, people fear violence
-
-*2026-12-25 00:22*
-
-Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.
-
-
----
 ### Steve Rosenberg performs Austrian Christmas carol with C4's Ciaran Jenkins
 
 *2026-12-25 06:03*
 
 Russia editor Steve Rosenberg is joined by cellist and Channel 4 News presenter Ciaran Jenkins
+
+
+---
+### Hundreds brave wintery waters for Christmas Day dips
+
+*2026-12-25 12:21*
+
+Swimmers take to the waters at annual organised gatherings in England on Christmas Day morning.
 
 
 ---
@@ -126,11 +126,11 @@ The police watchdog is investigating after a Met Police vehicle hit and killed a
 
 
 ---
-### Exceptionally mild weather puts century-old record at risk
+### 'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling
 
-*2026-12-24 13:22*
+*2026-12-24 22:28*
 
-Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.
+Alex Millington-Cotes describes the "very emotional" moment he sees the explorer during a visit on Wednesday.
 
 
 ---
@@ -147,14 +147,6 @@ The Norad tradition began 71 years ago when a child accidentally called a milita
 *2026-12-24 23:14*
 
 Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.
-
-
----
-### Emotional tributes to Glen Hansard at Dublin Christmas Eve busk
-
-*2026-12-24 21:31*
-
-The Irish singer and actor, who died in a crash in July, organised a charity fundraiser every year.
 
 
 ---
@@ -190,19 +182,19 @@ Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of Sout
 
 
 ---
-### Who will be football's winners and losers in 2027? BBC Sport predictions
+### 66 goals in 10 games - the most remarkable day in English football history?
 
-*2026-12-24 23:02*
+*2026-12-25 12:02*
 
-BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.
+If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.
 
 
 ---
-### BBC Sport's big cricket quiz of the year
+### When England's players held a Christmas panto
 
-*2026-12-25 08:25*
+*2026-12-25 12:04*
 
-Test your knowledge with BBC Sport's big cricket quiz of 2026.
+How Elton John, Geoffrey Boycott dressed as a baby and Mike Gatting's alarm clock were all part of an England tour at Christmas.
 
 
 ---

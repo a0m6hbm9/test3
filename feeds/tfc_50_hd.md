@@ -144,7 +144,7 @@
 
 當時立法院、政黨，產業間都有分歧 ，時任國民黨立委羅淑蕾、丁守中加入 修法連署 ，主張移工薪資交由市場機制決定；台灣國民會議與台聯黨也在當年 不分區立委選舉 中，將相關主張列入政見。全國工業總會、全國商業總會表態支持，但大高雄產業總工會等勞團則強烈反對。
 
-<div align="center"><img src="https://i0.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/2027migrantdomesticworker-8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2012年，本外勞薪資脫鉤的討論達到高峰，甚至引爆行政院、經濟部、勞委會、總統不同調的情形。圖／聯合報全文資料庫</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F2027migrantdomesticworker-8.jpg&q=75"></div><p align="center"><em>2012年，本外勞薪資脫鉤的討論達到高峰，甚至引爆行政院、經濟部、勞委會、總統不同調的情形。圖／聯合報全文資料庫</em></p>
 
 時任總統馬英九隨後於3月21日 表態 ，強調台灣長遠競爭力在於創新與品牌，而非壓低薪資，明確反對脫鉤；時任行政院長陳冲雖曾 提議 在自由經濟示範區試行脫鉤，但隔天行政院發言人即 改口 重申「脫鉤不可行」。
 
@@ -242,7 +242,7 @@
 
 移工零付費政策適用製造、漁撈業，不適用家事、建築類移工
 
-<div align="center"><img src="https://i0.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/07/4233-1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F07%2F4233-1.jpg&q=75"></div>
 
 移工若染愛滋，自費或民間捐助服藥滿2年後，才適用健保給付
 
@@ -258,7 +258,7 @@
 
 外交部臺灣獎學金主要獎助邦交國學生，115學年僅開放500位學生申請
 
-<div align="center"><img src="https://i0.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/4394-1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4394-1.jpg&q=75"></div>
 
 教育部臺灣獎學金每年450個名額，114學年度僅有約2.73%的外籍生有機會領取
 
@@ -282,7 +282,7 @@
 
 網路流傳片面資訊，誤導雇主需照護懷孕移工
 
-<div align="center"><img src="https://i0.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/4466-1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4466-1.jpg&q=75"></div>
 
 移工、雇主北車陳抗範圍不同，網傳「警察放行移工進站抗議」並非事實
 
@@ -1818,7 +1818,7 @@ Podcast新聞真假掰專訪黃哲斌探討AI對新聞媒體的衝擊與流量�
 
 *2026-11-03 05:15｜更新：2026-11-03 05:15｜zhangyuteng*
 
-<div align="center"><img src="https://i0.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/156250.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>白絲帶關懷協會執行長黃葳威接受查核中心Podcast訪問。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F156250.jpg&q=75"></div><p align="center"><em>白絲帶關懷協會執行長黃葳威接受查核中心Podcast訪問。</em></p>
 
 國立政治大學與白絲帶關懷協會的最新調查顯示，學生每週上網時間高達61小時，運動卻不到10小時。害怕錯過社群話題、最新資訊的「FOMO」焦慮，正讓大人與小孩都在不知不覺中，錯過了無可取代的「真實人生」！
 

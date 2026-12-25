@@ -1,3 +1,129 @@
+### 大学生陪伴长者欢度圣诞 善心人多年坚持为安老院送暖
+
+*2026-12-25 19:36｜谢伟健*
+
+摘要：圣诞佳节洋溢温情，11名大学生走进马西岭日爱乐龄活跃中心，陪伴年长者唱歌、玩游戏，让他们感受节日欢乐。
+
+中心希望通过跨代交流，鼓励年长者走出家门，尤其让独居长者感受到陪伴和关怀。
+
+另一方面，位于波东巴西的圣约翰安老院也举办圣诞庆祝活动，善心人士兰妮和家人延续多年的传统，为院内年长者送上丰盛的圣诞晚餐。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F1000082388.jpg%3Fitok%3Doj0C-am0&q=75"></div><p align="center"><em>大学生伴长者庆圣诞。（图：谢伟健）</em></p>
+
+圣诞佳节，有人献上陪伴，也有人送上暖心的晚餐。本地有大学生走进乐龄中心，陪年长者唱歌、玩游戏，也有善心人士延续多年的家族传统，为安老院的年长者送上圣诞晚餐，让他们感受到节日的温暖。
+
+位于马西岭的日爱乐龄活跃中心举办圣诞庆祝活动，现场有欢快的歌声、圣诞老人，还有令人期待的圣诞礼物。今年也有11名大学生参与庆祝活动，为年长者带来青春活力。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F1000082375.jpg%3Fitok%3DZfVZSSj7&q=75"></div>
+
+位于马西岭的日爱乐龄活跃中心举办圣诞庆祝活动。
+
+中心负责人祖莱哈表示，希望通过活动鼓励年长者走出家门，扩大社交圈子，也让独居长者感受到陪伴和关怀。
+
+“我们希望给年长者带来欢乐，尤其是他们大多独居，让他们走出家门，到中心参与活动，过得更开心，像一家人一样。”
+
+参与活动的南洋理工大学学生义工马可表示，学生们除了陪伴年长者唱歌和参与活动，也用不同语言与他们交流，拉近彼此的距离。
+
+“我们给活动增添青春活力，和年长者一起唱歌、参与活动，还用不同的语言交流，气氛非常温馨，也很有包容性。”
+
+居民黎金妹每年都会参与圣诞庆祝活动。对她而言，过节最开心的莫过于和大家聚在一起。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fgfx_xmas2.jpeg%3Fitok%3D4rcTcjaZ&q=75"></div>
+
+波东巴西的圣约翰安老院让年长者欢聚一堂。
+
+位于波东巴西的圣约翰安老院也举办圣诞庆祝活动，让院内年长者欢聚一堂。
+
+善心人士兰妮和家人一如往年，为安老院的年长者送上丰盛的圣诞晚餐。这份心意，也成了这个家庭多年来坚持的圣诞传统。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fgfx_xmas1.jpeg%3Fitok%3D9arKzZkd&q=75"></div><p align="center"><em>充满氛围的圣诞布置。</em></p>
+
+圣约翰安老院筹款与企业传讯主任黄丽吟表示，社会各界的关怀和支持，对院内年长者尤其重要。
+
+她表示，正是因为有兰妮和家人这样的善心人士，安老院的居民才不会感到孤单或被遗忘，尤其是在圣诞节这样的特别日子。
+
+標籤：日爱乐龄活跃中心、圣诞节、平安夜、圣约翰安老院、年长者
+
+
+---
+### 【一文看懂】美国对古巴动武可能性多大？一旦动武有何风险？
+
+*2026-12-25 19:50｜8world*
+
+摘要：特朗普表示未来几周决定是否对古巴采取军事行动，美国已加大经济和外交施压。
+
+公开追踪资料未显示美军大规模集结；专家认为目前更像武力威胁，但军事冲突风险上升。
+
+分析认为美国难复制委内瑞拉行动；古巴权力分散，动武或加剧美国政治争议及古巴人道危机。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fimages.jpeg%3Fitok%3Dy_r3iNvp&q=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+
+美国总统特朗普表示， 将在未来几周内决定是否对古巴采取军事行动 。继今年初美国抓捕委内瑞拉总统马杜罗后，古巴会否成为美国下一个军事行动目标？
+
+美国为何不断加大对古巴施压？目前有哪些动武迹象？一旦对古巴采取军事行动，两国又将面对哪些风险？
+
+特朗普重返白宫后，加大对古巴的经济和外交压力，要求古巴进行政治和经济改革。
+
+英国广播公司（BBC）报道，特朗普政府认为，古巴与中国、俄罗斯及伊朗等国关系密切，对美国国家安全构成威胁。
+
+美国今年1月 抓捕委内瑞拉总统马杜罗后 ，也进一步限制古巴的石油供应，加剧当地能源和经济危机。不过，古巴政府至今仍拒绝就改变政治体制与美国展开谈判。
+
+古巴长期依赖进口能源， 美国的施压措施 进一步加剧当地经济危机，导致电力、食品和药物供应短缺。
+
+特朗普昨天（24日）接受美国《全国广播公司》电话访问时表示，将在未来几个星期内决定 是否有必要对古巴展开军事行动 ，并强调不会允许古巴拥有任何可能威胁美国的攻击性武器。
+
+尽管近期传出美军为可能采取的军事行动作准备，BBC通过公开的船只和飞机追踪资料进行核查，并未发现美军明显大规模集结的迹象。
+
+佛罗里达国际大学国家安全专家布莱恩·丰塞卡（Brian Fonseca）接受美国哥伦比亚广播公司（CBS）访问时指出，目前没有明显迹象显示美国即将全面入侵古巴，特朗普政府仍可能希望通过施压，迫使古巴作出政治和经济让步。
+
+他早前接受美国全国公共广播电台（NPR）访问时也说：“在我看来，这仍然是武力威胁，而不是使用武力。”
+
+不过，他也指出，美国并非纯粹虚张声势，相关军事力量可迅速投入行动。
+
+美国智库苏凡中心（The Soufan Center）则指出，特朗普政府结合经济制裁、外交压力和军事手段推动古巴政治变革，使两国直接发生军事冲突的风险增加。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_at_7.54.52_pm.png%3Fitok%3Dk_b0pf18&q=75"></div><p align="center"><em>古巴。（图：路透社）</em></p>
+
+分析员认为，即使美国对古巴采取军事行动，也未必能取得与委内瑞拉相同的结果。
+
+美国美利坚大学政治学教授威廉·利奥格兰德（William LeoGrande）和美国国家安全档案馆古巴文献项目主任彼得·科恩布鲁（Peter Kornbluh）在《外交政策》杂志撰文中说，若美国采取行动抓捕古巴前领导人劳尔·卡斯特罗，所付出的代价可能更高，成效却未必能与抓捕马杜罗相比。
+
+和委内瑞拉不同的是，古巴的政治权力分布在共产党领导体系内，撤换个别领导人未必能促使整个政治体制改变。
+
+苏凡中心指出，美国目前仍卷入伊朗战争，如果同时在古巴展开军事行动，并处理行动后的政治局势，可能增加美国实现两地政策目标的难度。
+
+另一方面，特朗普在竞选期间曾承诺不让美国卷入新的战争。BBC分析指出，若美国再对古巴动武，可能加剧特朗普支持者内部的分歧，未经国会授权采取军事行动也可能引发政治争议。
+
+对古巴而言，军事冲突则可能进一步加剧当地原本已相当严重的能源、经济及人道主义危机。
+
+古巴政府已表明将抵抗任何外来军事行动，而美国至今尚未正式宣布对古巴动武。
+
+標籤：特朗普、古巴、Cuba、Donald Trump、一文看懂
+
+
+---
+### 新航客机出问题折返樟宜机场 替代客机又发现凹痕 航班延误逾六小时
+
+*2026-12-25 19:29｜8world*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2FiStock-1434923667.jpg%3Fitok%3DTiWUxoIF&q=75"></div>
+
+一架飞往印度德里的新航客机，因起落架舱门出现技术问题，起飞后不久折返新加坡。（示意图：AFP/Roslan Rahman）
+
+新加坡航空公司一架飞往印度德里的空中巴士A380客机，因起落架舱门出现技术问题，起飞后不久折返新加坡。新航随后安排替代客机，却又发现客机舱门有轻微凹痕，导致航班进一步延误。 新航发言人回复《8视界新闻网》询问时表示，这趟SQ406航班原定昨天（24日）下午4点40分从新加坡飞往德里，但客机起飞后不久，因起落架舱门出现技术问题而折返新加坡，并于傍晚6点05分安全降陆。 机上456名乘客和27名机组人员均正常下机。 由于原有机组人员的飞行时间将超出规定上限，新航安排了替代客机及机组人员，并在乘客等候期间提供餐券。 #替代客机舱门发现轻微凹痕 替代客机原定晚上9点30分起飞，但工作人员在将餐车装载到客机上时，发现客机舱门有轻微凹痕。 工程人员随后到场进行评估，并确认客机可以安全执飞。 替代客机最终于晚上10点50分从新加坡起飞，比原定航班起飞时间迟了六小时10分钟，并于德里当地时间今天（25日）凌晨2点抵达目的地。 新航表示，公司定时向受影响乘客提供最新消息及必要的协助，包括为他们重新安排衔接航班。 新航就航班延误给乘客造成的不便致歉，并强调乘客及机组人员的安全始终是公司的首要考量。
+
+標籤：新航、Singapore Airline、印度
+
+
+---
 ### 能源食品价格飙涨 全球多地过“缩水圣诞”
 
 *2026-12-25 18:52｜8world*
@@ -12,7 +138,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/photo-collage.png_2.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fphoto-collage.png_2.png%3Fitok%3D2sKKgt_8&q=75"></div>
 
 日本神户一家博物馆的圣诞老人换上灰色服装，寓意圣诞老人因物价涨买不起新衣；欧洲圣诞市集的生意也预计下滑。（图：House of Scales、法新社）
 
@@ -28,7 +154,7 @@
 
 日本神户一家博物馆每年都会根据社会时事为圣诞老人雕像更换服装。今年，圣诞老人一改传统的红色装扮，换上灰色服装，寓意物价高涨，连圣诞老人也买不起新衣。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/image-2ea3558d_1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fimage-2ea3558d_1.jpg%3Fitok%3DWSBd0OOz&q=75"></div>
 
 中国一些大型商场在圣诞节前夕拆除圣诞树。（图：社交媒体）
 
@@ -58,15 +184,13 @@
 
 *2026-12-25 18:45｜8world*
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/c5086_christmas_celebration_in_sg_2512_pkg-2026-12-25t10_20_56_710z1.jpeg?w=1200&ssl=1&quality=75"></div>
-
-本地历史最悠久的天主教堂善牧主教座堂，举行了一场特别的圣诞午夜弥撒。
-
 从平安夜的午夜弥撒，到圣诞节早上的礼拜活动。全岛多地的教堂，都沉浸在浓浓的圣诞氛围中。
 
 大家在祝福亲朋好友平安喜乐的同时，也祈愿新的一年更加顺遂。还有不少人期盼世界更加和平。
 
 长长的队伍、座无虚席的长椅，以及浓厚的节日氛围。
+
+本地历史最悠久的天主教堂善牧主教座堂，举行了一场特别的圣诞午夜弥撒。
 
 大家一同迎接圣诞到来，并祈愿所爱之人平安幸福。
 
@@ -74,7 +198,7 @@
 
 也有人说：“我的圣诞愿望是我想每个人都会开心、健康，能够感受到身边朋友的爱和关怀。”
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/c5086_christmas_celebration_in_sg_2512_pkg-2026-12-25t10_20_56_710z.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fc5086_christmas_celebration_in_sg_2512_pkg-2026-12-25t10_20_56_710z.jpeg%3Fitok%3DDBwTZ2iZ&q=75"></div>
 
 这种美好的愿望，还延续到了本地最早的土生华人教堂之一、卫理公会甘榜加卜堂。
 
@@ -100,10 +224,6 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/cinema_demand.jpeg?w=1200&ssl=1&quality=75"></div>
-
-多部热门电影在年底佳节期间上映，受到本地影迷青睐。
-
 多部热门电影在年底佳节期间上映，受到本地影迷青睐。一些电影院增设早上7点的放映场次，以应付观影需求。还有一些影院的影迷特别放映场次门票，不到24小时就被抢购一空。 随着《复仇者联盟：末日之战》和《沙丘3》等多部电影大片的上映，本地业者正在探索新点子，吸引更多观众走进电影院。 不过对于一些影迷来说，最大的挑战或许是需要早起，以避开拥挤的人潮，抢到观看心仪电影的门票。 圣诞节一早到电影院看片的Andrew Yu说：“我原本打算上个星期六观看这部电影，结果只能订购早上7点的场次，因为除了特别早的放映场次，其他时间的票都卖光了。” 本地电影院线邵氏院线（Shaw Theatres）趁着年底热门电影的这股观影热潮，推出相关主题的餐饮促销活动，以及杯子和徽章等独家周边商品，受到影迷欢迎。 作为漫威迷的Jinhee Yu说：“从复仇者联盟这部电影宣布即将推出起，我就一直非常期待，也想购买商品来收藏，为这次观影体验留下纪念。” 本地另一大电影院线嘉华院线（Golden Village，简称 GV），则特别为《复仇者联盟》系列电影的影迷，安排了专场或电影马拉松活动。 尽管票价是普通场次的近两倍，门票还是很快售罄。 业者还计划接下来通过放映演唱会直播、虚拟实境演唱会，以及各种影迷专属活动，吸引更多人走进本地电影院。
 
 標籤：电影院、电影、需求、年底佳节
@@ -124,7 +244,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/bus-rampage-1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fbus-rampage-1.jpg%3Fitok%3DpNVqoS5h&q=75"></div>
 
 12月23日巴士连撞多车事件中的涉事巴士及受损车辆。(图：CNA/Alyssa Tan, 社交媒体)
 
@@ -142,7 +262,7 @@ SK Insurance Agency董事Kin Wong表示，一些保险公司并不为车龄超�
 
 根据新加坡普通保险协会的网站，如果保险公司成功向肇事方的保险公司追回赔偿，车主下次续保时的无索偿折扣将不会减少。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/screenshot_2026-12-25_183241.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_183241.png%3Fitok%3DVtcjxL4w&q=75"></div>
 
 巴士连撞多车事件造成45辆车受损、21人受伤送院。(图：社交媒体)
 
@@ -188,13 +308,9 @@ Mark Cheng律师建议，受影响的车主和伤者应妥善保存行车记录�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/teban_fire_1.jpeg?w=1200&ssl=1&quality=75"></div>
-
-失火单位屋主表示，事发时房客曾听见爆炸声，从睡梦中惊醒逃命。
-
 德曼花园组屋圣诞节凌晨发生火患，导致三人送院，约120人被紧急疏散。失火单位屋主表示，事发时房客曾听见爆炸声，从睡梦中惊醒逃命。 记者今天中午(25日)走访德曼花园路第44座组屋，并发现现场一片狼藉，组屋外墙已被浓烟熏黑。受访居民心有余悸，并表示事发时火势凶猛。 有居民表示：“当时的情况相当混乱，消防员到各处查看，并通知大家下楼。” 也有居民说：“火很大，它的火上来，我快点走，下那个楼梯我脚都软了。”
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/teban_fire_3.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fteban_fire_3.jpeg%3Fitok%3DqcR5uNOS&q=75"></div>
 
 屋主坦言，他们才刚搬到这个单位，没想到原本漂亮的房子竟遭大火烧毁。
 
@@ -218,7 +334,7 @@ Mark Cheng律师建议，受影响的车主和伤者应妥善保存行车记录�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/photo-collage.png.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fphoto-collage.png.png%3Fitok%3D0SPah2Nl&q=75"></div>
 
 日本数字挺部长古川俊治，及日本个人身份识别号码范例（My Number）。（图：朝日新闻）
 
@@ -256,7 +372,7 @@ Mynaportal是日本政府设立的一站式网上行政服务平台，让民众�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/acc.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Facc.jpg%3Fitok%3D9BQhpGJQ&q=75"></div>
 
 一辆摩托车行驶时径直撞上前方正要换道的车辆，骑士在猛烈冲击之下被甩飞。（视频截图：Facebook/SGRV Admin）
 
@@ -292,7 +408,7 @@ Facebook页面SGRV Admin发布的行车记录仪画面可以看到，一辆深�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/06/istock-1146172872.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>马来西亚沙巴州。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F06%2Fistock-1146172872.jpg%3Fitok%3D0PpzLUBL&q=75"></div><p align="center"><em>马来西亚沙巴州。（图：iStock）</em></p>
 
 随着七名菲律宾人因违反马来西亚枪械和移民法令，各被判坐牢15年后，菲律宾重申对沙巴部分地区拥有主权的立场，并表示将继续通过和平方式寻求实现主权声索。
 
@@ -332,7 +448,7 @@ Facebook页面SGRV Admin发布的行车记录仪画面可以看到，一辆深�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/image-38caddbb.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fimage-38caddbb.jpg%3Fitok%3D-AP1GUzw&q=75"></div>
 
 马来西亚首相安华表示，团结政府政局保持稳定，因此现阶段没有理由解散国会。（图：马新社）
 
@@ -360,130 +476,6 @@ Facebook页面SGRV Admin发布的行车记录仪画面可以看到，一辆深�
 
 
 ---
-### 广东少年做CT检查坠床身亡 涉事技师被暂停临床工作
-
-*2026-12-25 16:32｜8world*
-
-摘要：广东湛江15岁少年21日在医院做CT检查时从检查床摔落，抢救数小时后死亡。
-
-家属质疑院方未保障安全；初步死因为心脏停搏，具体死因待法医鉴定。
-
-医院已暂停当班技师临床工作，封存病历和监控录像，配合卫健部门及警方调查。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/ct.jpg?w=1200&ssl=1&quality=75"></div>
-
-男孩从CT检查床上摔落，头部着地后陷入昏迷，父亲试图接住他却为时已晚。（图：荔枝新闻）
-
-中国广东省湛江市一名15岁少年在医院接受电脑断层扫描（CT）检查时，突然从检查床上摔落，经数小时抢救后不治身亡。
-
-中国媒体《潇湘晨报》报道，这起事件发生于星期一（21日）下午，地点是广东医科大学附属医院湛江海东院区。
-
-涉事医院已暂停当班技师的临床工作，并封存病历及监控录像，配合有关部门调查。
-
-死者小骏（化名）的姑姑透露，小骏因下巴出现淋巴结肿大，到医院接受增强CT检查，并在检查前通过静脉注射碘对比剂。
-
-男孩的姑姑说，小骏进入CT检查室后不久，等候在门外的父亲目睹儿子从检查床上翻滚下来，立即冲进去试图接住他，却为时已晚。
-
-当时小骏头部着地，摔落时脸部已发黑，随后陷入昏迷。
-
-据医技人员向警方描述，小骏在检查床升高过程中突然躁动，工作人员未能及时拉住他。
-
-不过，男孩父亲称，他赶到儿子身边时，医技人员才从观察室跑出来。事发的检查室内并无监控摄像头。
-
-经数小时抢救后，男孩于当晚10点59分左右被宣告死亡，初步判定死因为心脏停搏。
-
-家属质疑院方未能保障患者安全，已申请卫生健康部门介入调查，具体死因仍有待法医鉴定。
-
-广东医科大学附属医院今天（25日）发布通报称，小骏因恶性淋巴瘤入院，在接受CT检查期间突然出现烦躁，并从检查床上跌落，经全力抢救后不幸离世。
-
-院方表示，卫生健康部门及警方已介入调查，医院也成立专项工作组，暂停当班技师的临床工作，并封存相关病历及监控录像。
-
-院方对死者家属表示慰问，并承诺全力配合调查及依法依规追责。
-
-標籤：中国 广州、CT scan、电脑断层扫描、检查、男孩
-
-
----
-### 北美电影票房破100亿美元 十年来最佳
-
-*2026-12-25 16:39｜8world*
-
-摘要：北美今年电影票房自2020年以来首次突破100亿美元，创十年来最佳表现。
-
-截至本月22日，北美票房年比增长约19%，但仍低于疫情前每年逾110亿美元水平。
-
-业界认为，优质影片、影院体验改善和年轻观众回流推动复苏；低成本恐怖片也意外卖座。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/screenshot_2026-12-25_163525.png?w=1200&ssl=1&quality=75"></div>
-
-全球电影业迎来复苏，美国德克萨斯电影院翻修后也即将重新开业。
-
-经历冠病疫情、好莱坞编剧和演员罢工，以及串流媒体兴起带来的冲击后，全球电影业迎来复苏。北美今年的电影票房，自2020年以来，首次突破100亿美元，也是十年来表现最好的一年。
-
-《法新社》报道，根据票房统计机构Rentrak的数据，截至这个月22日，北美电影票房已超过100亿美元，同去年全年的84亿美元相比，增长约19%。
-
-尽管票房尚未完全恢复到疫情前每年超过110亿美元的水平，但电影业界认为，最新数据已显示令人鼓舞的复苏迹象。
-
-业界人士指出，优质电影持续上映、电影院改善观影体验，以及年轻观众重返电影院，都是推动票房复苏的重要因素。
-
-除了大型商业制作，由新晋导演执导的恐怖片《Obsession》和《Backrooms》也成为出乎意料的卖座电影，吸引大批年轻观众走进电影院。
-
-其中新晋导演柯里·巴克（Curry Barker）执导的恐怖片《Obsession》，据报道制作成本只有75万美元，但全球票房超过5亿美元。
-
-標籤：美国、电影票房、United States、Movies
-
-
----
-### 涉勒索前男友要求销毁证据 22岁狮城女子澳洲被控
-
-*2026-12-25 15:59｜8world*
-
-摘要：22岁新加坡籍女子涉嫌勒索澳大利亚前男友，在悉尼面对两项勒索控状；她否认有罪。
-
-被告据称要求男事主删除或销毁有关她“涉及某些事件”的资料，案件细节未公开。
-
-她缴付2万澳元担保金后获准返新加坡；案件明年2月16日过堂。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/img_4497.jpg?w=1200&ssl=1&quality=75"></div>
-
-22岁的瑞秋（Rachel Li-Anne Goh）在澳大利亚面对两项勒索控状。（图：NewsLocal）
-
-一名22岁新加坡籍女子涉嫌勒索澳大利亚前男友，要求对方销毁有关她的证据，在当地面对两项勒索控状。女子否认有罪，并获准在缴付2万澳元（约1万6900新元）的担保金后返回新加坡。
-
-据澳大利亚媒体NewsLocal报道，被告瑞秋（Rachel Li-Anne Goh）是新南威尔士大学的学生，也是一名科技从业人员。她星期二（22日）在悉尼韦弗利地方法庭出庭。
-
-根据报道，被告和男事主都是网络安全领域的专业人员，两人曾有过一段短暂的亲密关系。
-
-男事主据称自行展开调查，发现有关被告“涉及某些事件”的资料，并向有关当局举报。被告涉嫌要求男事主删除或销毁相关资料。
-
-法庭获悉，被告涉嫌在新加坡向男事主发送简讯，并于11月26日返回悉尼参加期末考试时，在悉尼机场遭警方逮捕。
-
-被告的代表律师早前透露，被告持学生签证在澳大利亚求学，并受雇于谷歌在新加坡的公司。律师也表示，被告将提出抗辩。
-
-被告星期二成功申请更改保释条件，获准取回护照，并在缴付2万澳元（约1万6900新元）的担保金后返回新加坡，以确保她日后返澳出庭。
-
-控方早前曾对被告试图离开澳大利亚返回新加坡表示担忧。
-
-案件展至明年2月16日过堂。被告提出一项有关暴力禁制令的申请，也将在同一天审理。
-
-根据当地法律，有关勒索的罪名一旦成立，若由较高级别的法院审理，被告最高可被判监禁十年；若由地方法庭审理，最高刑罚则为监禁两年。
-
-標籤：澳大利亚、勒索、销毁证据、blackmail
-
-
----
 ### 垃圾回收车在榜鹅组屋附近起火 所幸无人受伤
 
 *2026-12-25 16:38｜8world*
@@ -498,7 +490,7 @@ Facebook页面SGRV Admin发布的行车记录仪画面可以看到，一辆深�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/whatsapp_image_2026-12-25_at_4.38.10_pm.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fwhatsapp_image_2026-12-25_at_4.38.10_pm.jpeg%3Fitok%3DG3Y2rc4J&q=75"></div>
 
 一辆垃圾回收车在榜鹅一带起火。（图：陈先生）
 
@@ -522,13 +514,9 @@ Facebook页面SGRV Admin发布的行车记录仪画面可以看到，一辆深�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/ayt_3713.jpg?w=1200&ssl=1&quality=75"></div>
-
-警方受询时表示，已经联系死者家属，将为他们提供进一步协助，但未透露更多详情。（图：CNA/Alyssa Tan）
-
 一名男子星期三（23日）晚间驾驶巴士，在快速公路上连撞多辆车子后，被警方开枪击中身亡。警方受询时表示，已经联系死者家属，将为他们提供进一步协助，但未透露更多详情。
 
-《8视界新闻网》 早前报道 ，司机是一名40岁印度籍男子，初步调查显示，他有精神疾病病史，而且事发前出现精神状态异常的迹象。
+《8视界新闻网》，司机是一名40岁印度籍男子，初步调查显示，他有精神疾病病史，而且事发前出现精神状态异常的迹象。
 
 至少45辆车子在这次的事件中受损，还有21人受伤送院治疗，所有伤者的伤势都没有危及生命。
 
@@ -548,10 +536,6 @@ Facebook页面SGRV Admin发布的行车记录仪画面可以看到，一辆深�
 
 *2026-12-25 16:06｜李怡桦*
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/img_4247_refined_16x9.jpg?w=1200&ssl=1&quality=75"></div>
-
-不少公众圣诞节在东海岸公园海边的草地上搭起帐篷，享受户外休闲时光。（图：李怡桦）
-
 尽管年底天气阴晴不定，本地佳节期间的露营和烧烤活动依然受欢迎。圣诞长周末和跨年期间的露营准证数量与去年同期相近，烧烤准证则分别同比增加超过一成和近三成。
 
 有露营业者12月的预订量比平时高出三倍，也有烧烤业者的营业额同比增加三到四成，私人厨师服务尤其抢手。
@@ -566,7 +550,7 @@ Facebook页面SGRV Admin发布的行车记录仪画面可以看到，一辆深�
 
 国家公园局园林处高级署长谢承然表示，露营旺季一般落在6月、9月和12月的学校假期，今年露营和烧烤准证的整体预订情况同往年相近。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/img_4255_refined_16x9.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fimg_4255_refined_16x9.jpg%3Fitok%3D_AttfgZK&q=75"></div>
 
 一名女子在东海岸公园的烧烤区为家庭聚餐准备美食。（图：李怡桦）
 
@@ -582,7 +566,7 @@ Facebook页面SGRV Admin发布的行车记录仪画面可以看到，一辆深�
 
 当局吁请公众出发前查看天气预报，遇上恶劣天气时，应到最近的遮蔽处避雨。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/photo-collage.png_3.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fphoto-collage.png_3.png%3Fitok%3D0wByIUdV&q=75"></div>
 
 烧烤材料供应商Wanderhow BBQ董事黄伟光观察到，消费者更愿意花钱聘请私人厨师，省去采购食材和烧烤的麻烦。（图：Wanderhow BBQ）
 
@@ -600,7 +584,7 @@ Facebook页面SGRV Admin发布的行车记录仪画面可以看到，一辆深�
 
 面对年底多变的天气，业者也会事先同顾客沟通，商讨备用方案，必要时更换聚餐地点。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/whatsapp_image_2026-12-24_at_6.15.59_pm.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fwhatsapp_image_2026-12-24_at_6.15.59_pm.jpeg%3Fitok%3DHvo993vy&q=75"></div>
 
 My Little Island Camp创始人梁惠芬透露，公司12月接获约12笔预订，比平时高出三倍。（图：My Little Island Camp）
 
@@ -632,7 +616,7 @@ My Little Island Camp创始人梁惠芬透露，公司12月接获约12笔预订�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_christmas_greetings.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_christmas_greetings.png%3Fitok%3DU8QVVBLb&q=75"></div>
 
 多个政府部门和机构纷纷在社交媒体发布创意视频，向公众送上佳节祝福的同时，也传递和自身职责有关的讯息。（图：Facebook/移民与关卡局、内政团队、人力部）
 
@@ -678,123 +662,13 @@ My Little Island Camp创始人梁惠芬透露，公司12月接获约12笔预订�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/whatsapp_image_2026-12-25_at_1.22.50_pm.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fwhatsapp_image_2026-12-25_at_1.22.50_pm.jpeg%3Fitok%3D6n_-tEV6&q=75"></div>
 
 保健卫生部长王乙康圣诞节提醒人们佳节期间保持健康。（图：Facebook/王乙康）
 
 今天是圣诞节。你的圣诞愿望清单上有什么？保健卫生部长王乙康的愿望，竟是降低身体质量指数（BMI）、多运动！ 王乙康今天（25日）在社交媒体平台Facebook上载一段趣味十足的圣诞祝福视频。 视频中，部长与工作人员一起以经典圣诞歌曲《All I Want for Christmas Is You》的歌词开场。他逗趣接唱，说自己今年的圣诞愿望是降低身体质量指数，以达成健康目标。 工作人员原本想要部长送上甜蜜又温馨的圣诞祝福，没想到部长总能巧妙把话题绕回健康。他借此机会呼吁人们在欢庆佳节的当儿，也别忘了照顾好健康。 王乙康说，除了降低身体质量指数，还希望减少摄取糖分。至于温馨祝福，部长打趣说那就多做有氧运动，锻炼心脏，让心脏暖起来！ 王乙康在视频结尾也不忘送上圣诞祝福：“无论今年你的圣诞愿望清单上有什么，我祝愿大家身体健康、幸福快乐，同家人共度美好时光。”
 
 標籤：保健卫生部、王乙康、圣诞节、Christmas、健康
-
-
----
-### 百宝柜电子垃圾回收数量 同比增加超过两倍
-
-*2026-12-21 21:58｜李怡桦*
-
-摘要：越来越多公众通过住家附近的包裹自提柜回收电子垃圾。百宝柜透露，回收的电子垃圾量同比增加超过两倍。
-
-欧绿保的安全回收试行计划推出两个多月，已回收超过1000件电子产品。不过，手机回收量的增长仍相对缓慢。
-
-KGS回收袋计划推出约两年半以来，累计收集近20公吨电子垃圾。新推出的小型回收袋也受到人们欢迎。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/e8f12ed4-5e65-4c37-9e86-a8400057488f/0f00d71a-a452-4746-91c2-b52b008d68b6/image.jpg?w=1200&ssl=1&quality=75"></div>
-
-随着环保意识提高，越来越多公众通过住家附近的自提柜回收电子垃圾。受访业者说，今年的电子垃圾回收数量同比增加超过两倍。 也有业者试行安全回收计划，两个多月来已回收超过1000件电子产品。
-
-越来越多公众通过住家附近的包裹自提柜回收电子垃圾。百宝柜透露，回收的电子垃圾量同比增加超过两倍。在全岛1134个提供电子垃圾回收服务的自提柜地点中，86%接收过电子垃圾。 为鼓励居民回收储存个人资料的手机和笔记本电脑等电子产品，电子垃圾回收商欧绿保（ALBA）今年10月，推出安全回收试行计划。
-
-短短两个多月已通过百宝柜和SPX Express服务点，回收超过1000件电子产品。不过，如何提高居民回收小件电子垃圾的意愿，以及确保公众妥善回收电子垃圾，仍是业者面对的挑战。
-
-百宝柜从2024年9月起，同电子垃圾回收商KGS合作，让居民通过住家附近的自提柜回收电子垃圾。今年10月同另一家回收商欧绿保（ALBA）推出安全回收试行计划（Secure-Recycle）。
-
-百宝柜总裁梁顺迪接受《8视界新闻网》访问时指出，今年电子垃圾回收数量显著增长，主要是因为同业者的合作多了。他们也推出促销活动，鼓励居民参与回收。
-
-梁顺迪说，欧绿保推出试行计划后，电子垃圾回收数量明显增加。业者会专业处理回收的手机和笔记本电脑，清除设备内的个人资料，并向用户发出证明，让居民更安心地处理这类电子产品。
-
-百宝柜自提柜主要设在组屋区和民众俱乐部，并全天24小时开放。梁顺迪指出，设在住宅区的自提柜因地点便利而更受居民欢迎，居民在外出办事或领取包裹时，也能顺道处理电子垃圾。
-
-梁顺迪指出，居民回收小件电子垃圾的意愿仍有提升空间。居民一般认为大件电子垃圾较难处理，因此会特地安排回收。至于小件电子产品，则可能长期闲置在家中的抽屉里。
-
-不过，如何确保公众投放的电子垃圾符合规格，也是百宝柜面对的营运挑战之一。梁顺迪透露，曾有公众尝试通过自提柜丢弃电风扇，但由于体积太大，无法放入柜格内。
-
-随着农历新年临近，百宝柜计划通过自提柜的荧幕宣传电子垃圾回收，并探讨同合作业者推出促销活动，鼓励居民在大扫除时把家中闲置的电子产品进行回收。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/takebag_mini-1.jpeg?w=1200&ssl=1&quality=75"></div>
-
-KGS同新加坡邮政合作推出小型电子垃圾回收袋TakeBag Mini。本月14日至18日，业者收到330多份申请。这些申请者申请超过560个回收袋。其中315个是在推出当天申请的。（图：KGS）
-
-电子垃圾回收商KGS自2024年6月推出电子垃圾回收袋TakeBag以来，已有超过1万个家庭通过网站申请回收袋。业者通过社区活动以及同合作伙伴合作，收集这些回收袋。至今已有超过4万个回收袋交给公司处理，整个计划收集近20公吨电子垃圾。
-
-KGS答复《8视界新闻网》询问时透露，每月回收袋申请量从2024年的几十个，增加到今年中的约500至650个，今年10月进一步增至1076个。
-
-公司11月同本地鸡蛋供应商周氏鸡蛋Chew’s Eggs合作，推出以电子垃圾换取甘榜鸡蛋的活动。居民只须回收至少两公斤电子垃圾，就能获得甘榜鸡蛋。11月回收袋申请量攀升至3710个，比前一个月增加超过两倍。
-
-公司也曾举办电子垃圾回收重量竞赛。其中一名参加者拥有多达751公斤的电子垃圾，并把这些电子垃圾交给业者处理。
-
-以物品数量计算，KGS接收最多的是电线、充电器、键盘和滑鼠等资讯科技周边设备。其次是手机和平板电脑，以及笔记本电脑。单是今年，公司就已接收超过1500部手机、超过1200个行动电源，以及超过840台笔记本电脑。
-
-为了让居民更方便地回收小件电子垃圾，KGS也同新加坡邮政合作，在这个月14日推出小型电子垃圾回收袋TakeBag Mini。有别于通过百宝柜回收的原有回收袋，居民可将装有符合规格电子垃圾的小型回收袋，投放到住家附近指定的新邮政投递点（SingPost@MyBlock）。
-
-本月14日至18日，业者收到330多份申请。这些申请者申请超过560个回收袋。其中315个是在推出当天申请的。相比之下，原有回收袋在同一期间的申请量为458个，小型回收袋的申请量比原有回收袋多近23%。
-
-KGS指出，不少居民有意回收电子垃圾，却不知道可以到哪里投放，或认为专程前往回收地点不方便。小型回收袋推出短短几天，申请量就超越原有回收袋，初步反映回收地点靠近住家，有助提高居民参与回收的意愿。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/img_4111_16x9_hd.jpg?w=1200&ssl=1&quality=75"></div>
-
-欧绿保今年10月10日推出为期六个月的安全回收试行计划，已回收超过1000件电子产品。（图：李怡桦）
-
-电子垃圾回收商欧绿保指出，自我国在2021年7月实施电子垃圾制造商延伸责任制度（Extended Producer Responsibility，简称EPR）以来，通过制造商责任计划（Producer Responsibility Scheme，简称PRS）收集的电子垃圾已累计超过5万公吨。
-
-欧绿保今年10月10日推出为期六个月的安全回收试行计划，让居民通过参与计划的百宝柜及SPX Express，免费回收储存个人资料的电子产品。计划推出两个多月，已回收超过1000件电子产品。
-
-欧绿保指出，这项计划推出后，储存个人资料的电子产品回收数量有所增加。公司同社区和企业举办的回收活动，也带动了整体回收数量增长。公司将通过试行计划进一步了解公众需求，并探讨如何扩大回收渠道。
-
-欧绿保营运部助理主管梁志明接受《8视界新闻网》访问时指出，从自提柜收集的电子产品送抵仓库后，工作人员会先按照产品类别在系统内登记，再进行分类。
-
-工作人员随后会逐件扫描电子产品，记录手机型号和国际移动设备识别码（IMEI）等资料，再将电子产品连同相关记录交给回收商处理。从仓库接收电子产品到交给回收商处理，服务时限为14天，公众一般可在第二周收到销毁证明。
-
-以重量计算，冰箱、洗衣机、烘干机和电视等大型家电，占电子垃圾回收量较大的比重。虽然手机、平板电脑和笔记本电脑等小型电子产品所占的重量相对较少，但这些产品含有可回收、再利用的贵重材料，因此妥善回收同样重要。
-
-欧绿保指出，近年来各类电子产品的回收情况普遍有所改善，但手机等部分电子产品的回收量，增长相对缓慢。这是因为一些旧手机被转售到二手市场，或长期闲置在家中。
-
-梁志明指出，要提高电子垃圾回收率，除了让回收过程更加便利，也必须让公众了解回收对环境的重要性，并增强他们对回收服务的信心。
-
-標籤：Pick Network、百宝柜、电子垃圾、e-waste recycle、kgs、alba
-
-
----
-### 24岁女子失踪 警方吁请公众提供线索
-
-*2026-12-25 12:34｜8world*
-
-一名24岁女子失踪，警方吁请公众提供线索，协助寻找她的下落。警方今天（25日）发布寻人启事说，24岁的Nur Bahiirah Binte Mohammad Azwan最后一次被人看见，是在这个月20日凌晨3点左右，地点是兀兰13街第185A座组屋附近。警方呼吁知情者拨打警方热线1800-255-0000，或上网提供资料。所有资料将严格保密。
-
-摘要：一名24岁女子失踪，警方吁请公众提供线索。
-
-她最后一次被人看见，是在这个月20日凌晨3点左右，地点是兀兰13街第185A座组屋附近。
-
-警方呼吁知情者拨打警方热线1800-255-0000，或上网提供资料。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_123302.png%3Fitok%3DIbXI6gBC&q=75"></div>
-
-Nur Bahiirah Binte Mohammad Azwan。（图：新加坡警察部队）
-
-一名24岁女子失踪，警方吁请公众提供线索，协助寻找她的下落。
-
-警方今天（25日）发布寻人启事说，24岁的Nur Bahiirah Binte Mohammad Azwan最后一次被人看见，是在这个月20日凌晨3点左右，地点是兀兰13街第185A座组屋附近。
-
-警方呼吁知情者拨打警方热线1800-255-0000，或上网提供资料。所有资料将严格保密。
-
-標籤：寻人启事、警方
 
 
 ---
@@ -850,7 +724,7 @@ Nur Bahiirah Binte Mohammad Azwan。（图：新加坡警察部队）
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/screenshot_2026-12-25_160040.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_160040.png%3Fitok%3D4bpkELiF&q=75"></div>
 
 马来西亚伊斯兰党主席哈迪阿旺。（图：CNA/Fadza Ishak）
 
@@ -886,7 +760,7 @@ Nur Bahiirah Binte Mohammad Azwan。（图：新加坡警察部队）
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/umno.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fumno.jpg%3Fitok%3D9AdCUkox&q=75"></div>
 
 分析人士认为，巫统不应将党主席阿末扎希的个人利益置于国家及政党利益之上。(图：Umno Online）
 
@@ -940,7 +814,7 @@ Nur Bahiirah Binte Mohammad Azwan。（图：新加坡警察部队）
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/screenshot_2026-12-25_155816.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>马来西亚东海岸铁。（图：星洲网）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_155816.png%3Fitok%3DtDijWJJU&q=75"></div><p align="center"><em>马来西亚东海岸铁。（图：星洲网）</em></p>
 
 马来西亚东海岸铁路（ECRL）彭亨州文冬与马兰之间的路段发生电缆遭人剪断和偷窃的事件，导致部分列车一度被迫减速行驶并出现延误。
 
@@ -970,7 +844,7 @@ Nur Bahiirah Binte Mohammad Azwan。（图：新加坡警察部队）
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/screenshot_2026-12-25_153035.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_153035.png%3Fitok%3Dm0_kj9aJ&q=75"></div>
 
 泰国一名32岁女医生确诊乳癌。（图：Facebook / ความสุขของลิลลี่ lilyvaranya）
 
@@ -1100,7 +974,7 @@ Broadway员工人数已从创业初期的不到十人增至30多人，主要业�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/screenshot_2026-12-25_104242.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_104242.png%3Fitok%3DqxpvFzOB&q=75"></div>
 
 马来西亚人民公正党副总秘书黄毅敏。（图：东方日报）
 
@@ -1142,6 +1016,82 @@ Broadway员工人数已从创业初期的不到十人增至30多人，主要业�
 
 
 ---
+### 北美电影票房破100亿美元 十年来最佳
+
+*2026-12-25 16:39｜8world*
+
+摘要：北美今年电影票房自2020年以来首次突破100亿美元，创十年来最佳表现。
+
+截至本月22日，北美票房年比增长约19%，但仍低于疫情前每年逾110亿美元水平。
+
+业界认为，优质影片、影院体验改善和年轻观众回流推动复苏；低成本恐怖片也意外卖座。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_163525.png%3Fitok%3D7myHxLwa&q=75"></div>
+
+全球电影业迎来复苏，美国德克萨斯电影院翻修后也即将重新开业。
+
+经历冠病疫情、好莱坞编剧和演员罢工，以及串流媒体兴起带来的冲击后，全球电影业迎来复苏。北美今年的电影票房，自2020年以来，首次突破100亿美元，也是十年来表现最好的一年。
+
+《法新社》报道，根据票房统计机构Rentrak的数据，截至这个月22日，北美电影票房已超过100亿美元，同去年全年的84亿美元相比，增长约19%。
+
+尽管票房尚未完全恢复到疫情前每年超过110亿美元的水平，但电影业界认为，最新数据已显示令人鼓舞的复苏迹象。
+
+业界人士指出，优质电影持续上映、电影院改善观影体验，以及年轻观众重返电影院，都是推动票房复苏的重要因素。
+
+除了大型商业制作，由新晋导演执导的恐怖片《Obsession》和《Backrooms》也成为出乎意料的卖座电影，吸引大批年轻观众走进电影院。
+
+其中新晋导演柯里·巴克（Curry Barker）执导的恐怖片《Obsession》，据报道制作成本只有75万美元，但全球票房超过5亿美元。
+
+標籤：美国、电影票房、United States、Movies
+
+
+---
+### 涉勒索前男友要求销毁证据 22岁狮城女子澳洲被控
+
+*2026-12-25 15:59｜8world*
+
+摘要：22岁新加坡籍女子涉嫌勒索澳大利亚前男友，在悉尼面对两项勒索控状；她否认有罪。
+
+被告据称要求男事主删除或销毁有关她“涉及某些事件”的资料，案件细节未公开。
+
+她缴付2万澳元担保金后获准返新加坡；案件明年2月16日过堂。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fimg_4497.jpg%3Fitok%3DJ3DOK0Ea&q=75"></div>
+
+22岁的瑞秋（Rachel Li-Anne Goh）在澳大利亚面对两项勒索控状。（图：NewsLocal）
+
+一名22岁新加坡籍女子涉嫌勒索澳大利亚前男友，要求对方销毁有关她的证据，在当地面对两项勒索控状。女子否认有罪，并获准在缴付2万澳元（约1万6900新元）的担保金后返回新加坡。
+
+据澳大利亚媒体NewsLocal报道，被告瑞秋（Rachel Li-Anne Goh）是新南威尔士大学的学生，也是一名科技从业人员。她星期二（22日）在悉尼韦弗利地方法庭出庭。
+
+根据报道，被告和男事主都是网络安全领域的专业人员，两人曾有过一段短暂的亲密关系。
+
+男事主据称自行展开调查，发现有关被告“涉及某些事件”的资料，并向有关当局举报。被告涉嫌要求男事主删除或销毁相关资料。
+
+法庭获悉，被告涉嫌在新加坡向男事主发送简讯，并于11月26日返回悉尼参加期末考试时，在悉尼机场遭警方逮捕。
+
+被告的代表律师早前透露，被告持学生签证在澳大利亚求学，并受雇于谷歌在新加坡的公司。律师也表示，被告将提出抗辩。
+
+被告星期二成功申请更改保释条件，获准取回护照，并在缴付2万澳元（约1万6900新元）的担保金后返回新加坡，以确保她日后返澳出庭。
+
+控方早前曾对被告试图离开澳大利亚返回新加坡表示担忧。
+
+案件展至明年2月16日过堂。被告提出一项有关暴力禁制令的申请，也将在同一天审理。
+
+根据当地法律，有关勒索的罪名一旦成立，若由较高级别的法院审理，被告最高可被判监禁十年；若由地方法庭审理，最高刑罚则为监禁两年。
+
+標籤：澳大利亚、勒索、销毁证据、blackmail
+
+
+---
 ### 俄副总理：克里米亚大桥今恢复通车
 
 *2026-12-25 16:18｜8world*
@@ -1158,7 +1108,7 @@ Broadway员工人数已从创业初期的不到十人增至30多人，主要业�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/16/screenshot_2026-11-16_193854.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F16%2Fscreenshot_2026-11-16_193854.png%3Fitok%3DcDUDvxT9&q=75"></div>
 
 克里米亚大桥。（图：法新社/Getty Images）
 
@@ -1192,7 +1142,7 @@ Broadway员工人数已从创业初期的不到十人增至30多人，主要业�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/screenshot_2026-12-25_151343.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_151343.png%3Fitok%3D1ql4A4LH&q=75"></div>
 
 巨大挡土墙突然坍塌，两人惨遭活埋身亡。（图：太阳报）
 
@@ -1252,7 +1202,7 @@ Broadway员工人数已从创业初期的不到十人增至30多人，主要业�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/screenshot_2026-12-25_125747.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_125747.png%3Fitok%3DQR5U9UVb&q=75"></div>
 
 一艘化学品运输船和一艘油槽船在韩国西南部海域相撞，导致燃油泄漏。（图：韩联社）
 
@@ -1374,37 +1324,51 @@ Broadway员工人数已从创业初期的不到十人增至30多人，主要业�
 
 
 ---
-### 纽约地铁女乘客遭袭奋力反击 直言不想成为下一个梁杰财
+### 广东少年做CT检查坠床身亡 涉事技师被暂停临床工作
 
-*2026-12-25 10:09｜8world*
+*2026-12-25 16:32｜8world*
 
-摘要：美国纽约曼哈顿21日发生两起随机袭击案，24岁女子涉嫌向两名女性泼撒不明白色粉末并殴打其中一人。
+摘要：广东湛江15岁少年21日在医院做CT检查时从检查床摔落，抢救数小时后死亡。
 
-警方说，涉案女子此前已有5次涉及袭击他人被捕记录；她已被逮捕并就两案被控。
+家属质疑院方未保障安全；初步死因为心脏停搏，具体死因待法医鉴定。
 
-受害者包括一名怀孕8个月的豪宅经纪和一名地铁女乘客；后者反击时称不想成为另一起地铁谋杀案受害者。
+医院已暂停当班技师临床工作，封存病历和监控录像，配合卫健部门及警方调查。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/screenshot_2026-12-25_100914.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>警方随后已逮捕鲍德温。（图：X）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fct.jpg%3Fitok%3DDBIIroLi&q=75"></div>
 
-美国纽约曼哈顿发生两起袭击事件，一名曾多次因涉嫌袭击他人而被捕的女子，涉嫌在短短数小时内向两名女性泼撒不明物质。其中一名受害者在地铁站内遭殴打后奋力反击，双方扭打的过程被目击者拍下并在社交媒体上流传，受害者直言“不想成为下一个梁杰财”。
+男孩从CT检查床上摔落，头部着地后陷入昏迷，父亲试图接住他却为时已晚。（图：荔枝新闻）
 
-《纽约邮报》报道，涉案者是24岁的鲍德温（Davina Baldwin），警方指出，她之前已有五次涉及袭击他人而被捕的记录。鲍德温涉嫌在星期一（21日）位于美国纽约曼哈顿随机袭击两名女子，向她们泼撒不明白色粉末和殴打。
+中国广东省湛江市一名15岁少年在医院接受电脑断层扫描（CT）检查时，突然从检查床上摔落，经数小时抢救后不治身亡。
 
-首名受害者是怀有八个月身孕的40岁豪宅经纪Jade Chan。她过马路时遭鲍德温迎面泼撒不明白色粉末，对方随后逃离现场。
+中国媒体《潇湘晨报》报道，这起事件发生于星期一（21日）下午，地点是广东医科大学附属医院湛江海东院区。
 
-另一名受害者是29岁女乘客埃米·维拉托罗（Emy Villatoro）。
+涉事医院已暂停当班技师的临床工作，并封存病历及监控录像，配合有关部门调查。
 
-目击者在社交媒体分享的视频显示，鲍德温在地铁站内向维拉托罗泼撒不明物质，并扯住她的头发拳打脚踢。维拉托罗奋力反击，双方扭打在一起。
+死者小骏（化名）的姑姑透露，小骏因下巴出现淋巴结肿大，到医院接受增强CT检查，并在检查前通过静脉注射碘对比剂。
 
-维拉托罗受访时坦言，自己之所以拼命反击，是因为不愿成为另一名地铁谋杀案受害者梁杰基，因此不惜一切保护自己。
+男孩的姑姑说，小骏进入CT检查室后不久，等候在门外的父亲目睹儿子从检查床上翻滚下来，立即冲进去试图接住他，却为时已晚。
 
-警方随后已逮捕鲍德温，并就两起袭击事件对她提出指控。
+当时小骏头部着地，摔落时脸部已发黑，随后陷入昏迷。
 
-標籤：华裔厨师遇袭、袭击事件、New York subway
+据医技人员向警方描述，小骏在检查床升高过程中突然躁动，工作人员未能及时拉住他。
+
+不过，男孩父亲称，他赶到儿子身边时，医技人员才从观察室跑出来。事发的检查室内并无监控摄像头。
+
+经数小时抢救后，男孩于当晚10点59分左右被宣告死亡，初步判定死因为心脏停搏。
+
+家属质疑院方未能保障患者安全，已申请卫生健康部门介入调查，具体死因仍有待法医鉴定。
+
+广东医科大学附属医院今天（25日）发布通报称，小骏因恶性淋巴瘤入院，在接受CT检查期间突然出现烦躁，并从检查床上跌落，经全力抢救后不幸离世。
+
+院方表示，卫生健康部门及警方已介入调查，医院也成立专项工作组，暂停当班技师的临床工作，并封存相关病历及监控录像。
+
+院方对死者家属表示慰问，并承诺全力配合调查及依法依规追责。
+
+標籤：中国 广州、CT scan、电脑断层扫描、检查、男孩
 
 
 ---
@@ -1476,7 +1440,7 @@ Broadway员工人数已从创业初期的不到十人增至30多人，主要业�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_162942.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_162942.png%3Fitok%3DPMGBg3WJ&q=75"></div>
 
 被判串谋颠覆国家政权罪名成立的民主派人士。（图：法新社）
 

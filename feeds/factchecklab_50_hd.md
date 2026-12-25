@@ -930,7 +930,7 @@ Threads用戶「劉小涼」於10月20日發佈相似影片並作類似宣稱。
 
 相似影片亦於YouTube傳播。YouTube頻道「财经冷眼」10月21日發佈的影片獲得逾1,700次喜歡、419個評論及9.5萬次觀看。 [6]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F1-1.PNG&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F1-1.png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F2-4.png&q=75"></div>
 
@@ -1236,7 +1236,7 @@ Google逆向搜尋的另一結果為《莫斯科時報》（The Moscow Times）�
 
 據俄羅斯聯邦航空署（Rosaviatsia）新聞發佈處的Telegram頻道，10月8日起伏努科沃機場因「確保飛行安全」的原因，多次對飛機起降實施及解除臨時限制。 [15,16]
 
-<div align="center"><img src="https://i0.wp.com/www-cdn.factchecklab.org/2026/10/5-3.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>圖5：《莫斯科時報》YouTube影片截圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F5-3.png&q=75"></div><p align="center"><em>圖5：《莫斯科時報》YouTube影片截圖。</em></p>
 
 網傳影片第2秒顯示俄語「Терминал A」（航站樓A），在Google搜尋「Vnukovo Airport Terminal A」（伏努科沃機場A航站樓）可以發現一間工作室為伏努科沃機場設計的視覺導覽項目頁面，其中一張實景圖片與網傳影片第2秒處機場的門口一致，可以確定網傳影片確實攝於伏努科沃機場。 [17]
 
@@ -1294,7 +1294,7 @@ Threads用戶「Don」在10月19日發佈同一張圖片，表示「法國大暴
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FFacebook-Hkaiguy-1.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/www-cdn.factchecklab.org/2026/10/Facebook-Hkaiguy-2.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FFacebook-Hkaiguy-2.png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2FFacebook-Hkaiguy-3.png&q=75"></div>
 
@@ -1396,7 +1396,7 @@ Threads用戶「YiFeng Su」於9月26日發佈相似片段並作類似聲稱。 
 
 相似說法亦於X（前稱Twitter）和YouTube傳播。X用戶「找尋歷史腳步-柏」發佈於9月26日的片段獲得310個讚好、138個回應及逾58.5萬次查看。 [4] YouTube頻道「升旗易日報」發佈的影片獲得逾2.3萬次觀看。 [5]
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F1-1.PNG&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F1-1.png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F10%2F2-1.png&q=75"></div>
 
@@ -1606,7 +1606,7 @@ Facebook用戶「Danny Chan」、「Lim Conny」和專頁「全马疯传新闻�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FThreads-ng.johnng.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/www-cdn.factchecklab.org/2026/09/Threads-xinpengjilin.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FThreads-xinpengjilin.png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FFacebook-Popcorn-Moment.png&q=75"></div>
 
@@ -1716,7 +1716,7 @@ Facebook用戶「Danny Chan」、「Lim Conny」和專頁「全马疯传新闻�
 
 檢視「Quizard AI」的社交媒體影片，可見該公司於2023年5月19日發佈一段與上述「aistudent」相似的影片。 [13,14] 惟兩段影片亦有不少分別：
 
-<div align="center"><img src="https://i0.wp.com/www-cdn.factchecklab.org/2026/09/Instagram-quizard.ai.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FInstagram-quizard.ai.png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F09%2FTikTok-quizard.ai.png&q=75"></div>
 
@@ -2064,7 +2064,7 @@ X（前稱Twitter）用戶「0」於8月28日發佈相似片段，獲得2,152個
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F-6------.jpeg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/www-cdn.factchecklab.org/2026/08/-7-------.jpeg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww-cdn.factchecklab.org%2F2026%2F08%2F-7-------.jpeg&q=75"></div>
 
 圖5-7：X用戶「羅翔～破幕推牆」帖文截圖、顯示「出境登記表」之附圖及帖文下另一網民回應截圖。
 

@@ -1,3 +1,129 @@
+### 大学生陪伴长者欢度圣诞 善心人多年坚持为安老院送暖
+
+*2026-12-25 19:36｜谢伟健*
+
+摘要：圣诞佳节洋溢温情，11名大学生走进马西岭日爱乐龄活跃中心，陪伴年长者唱歌、玩游戏，让他们感受节日欢乐。
+
+中心希望通过跨代交流，鼓励年长者走出家门，尤其让独居长者感受到陪伴和关怀。
+
+另一方面，位于波东巴西的圣约翰安老院也举办圣诞庆祝活动，善心人士兰妮和家人延续多年的传统，为院内年长者送上丰盛的圣诞晚餐。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F1000082388.jpg%3Fitok%3Doj0C-am0&q=75"></div><p align="center"><em>大学生伴长者庆圣诞。（图：谢伟健）</em></p>
+
+圣诞佳节，有人献上陪伴，也有人送上暖心的晚餐。本地有大学生走进乐龄中心，陪年长者唱歌、玩游戏，也有善心人士延续多年的家族传统，为安老院的年长者送上圣诞晚餐，让他们感受到节日的温暖。
+
+位于马西岭的日爱乐龄活跃中心举办圣诞庆祝活动，现场有欢快的歌声、圣诞老人，还有令人期待的圣诞礼物。今年也有11名大学生参与庆祝活动，为年长者带来青春活力。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F1000082375.jpg%3Fitok%3DZfVZSSj7&q=75"></div>
+
+位于马西岭的日爱乐龄活跃中心举办圣诞庆祝活动。
+
+中心负责人祖莱哈表示，希望通过活动鼓励年长者走出家门，扩大社交圈子，也让独居长者感受到陪伴和关怀。
+
+“我们希望给年长者带来欢乐，尤其是他们大多独居，让他们走出家门，到中心参与活动，过得更开心，像一家人一样。”
+
+参与活动的南洋理工大学学生义工马可表示，学生们除了陪伴年长者唱歌和参与活动，也用不同语言与他们交流，拉近彼此的距离。
+
+“我们给活动增添青春活力，和年长者一起唱歌、参与活动，还用不同的语言交流，气氛非常温馨，也很有包容性。”
+
+居民黎金妹每年都会参与圣诞庆祝活动。对她而言，过节最开心的莫过于和大家聚在一起。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fgfx_xmas2.jpeg%3Fitok%3D4rcTcjaZ&q=75"></div>
+
+波东巴西的圣约翰安老院让年长者欢聚一堂。
+
+位于波东巴西的圣约翰安老院也举办圣诞庆祝活动，让院内年长者欢聚一堂。
+
+善心人士兰妮和家人一如往年，为安老院的年长者送上丰盛的圣诞晚餐。这份心意，也成了这个家庭多年来坚持的圣诞传统。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fgfx_xmas1.jpeg%3Fitok%3D9arKzZkd&q=75"></div><p align="center"><em>充满氛围的圣诞布置。</em></p>
+
+圣约翰安老院筹款与企业传讯主任黄丽吟表示，社会各界的关怀和支持，对院内年长者尤其重要。
+
+她表示，正是因为有兰妮和家人这样的善心人士，安老院的居民才不会感到孤单或被遗忘，尤其是在圣诞节这样的特别日子。
+
+標籤：日爱乐龄活跃中心、圣诞节、平安夜、圣约翰安老院、年长者
+
+
+---
+### 【一文看懂】美国对古巴动武可能性多大？一旦动武有何风险？
+
+*2026-12-25 19:50｜8world*
+
+摘要：特朗普表示未来几周决定是否对古巴采取军事行动，美国已加大经济和外交施压。
+
+公开追踪资料未显示美军大规模集结；专家认为目前更像武力威胁，但军事冲突风险上升。
+
+分析认为美国难复制委内瑞拉行动；古巴权力分散，动武或加剧美国政治争议及古巴人道危机。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fimages.jpeg%3Fitok%3Dy_r3iNvp&q=75"></div><p align="center"><em>示意图。（图：路透社）</em></p>
+
+美国总统特朗普表示， 将在未来几周内决定是否对古巴采取军事行动 。继今年初美国抓捕委内瑞拉总统马杜罗后，古巴会否成为美国下一个军事行动目标？
+
+美国为何不断加大对古巴施压？目前有哪些动武迹象？一旦对古巴采取军事行动，两国又将面对哪些风险？
+
+特朗普重返白宫后，加大对古巴的经济和外交压力，要求古巴进行政治和经济改革。
+
+英国广播公司（BBC）报道，特朗普政府认为，古巴与中国、俄罗斯及伊朗等国关系密切，对美国国家安全构成威胁。
+
+美国今年1月 抓捕委内瑞拉总统马杜罗后 ，也进一步限制古巴的石油供应，加剧当地能源和经济危机。不过，古巴政府至今仍拒绝就改变政治体制与美国展开谈判。
+
+古巴长期依赖进口能源， 美国的施压措施 进一步加剧当地经济危机，导致电力、食品和药物供应短缺。
+
+特朗普昨天（24日）接受美国《全国广播公司》电话访问时表示，将在未来几个星期内决定 是否有必要对古巴展开军事行动 ，并强调不会允许古巴拥有任何可能威胁美国的攻击性武器。
+
+尽管近期传出美军为可能采取的军事行动作准备，BBC通过公开的船只和飞机追踪资料进行核查，并未发现美军明显大规模集结的迹象。
+
+佛罗里达国际大学国家安全专家布莱恩·丰塞卡（Brian Fonseca）接受美国哥伦比亚广播公司（CBS）访问时指出，目前没有明显迹象显示美国即将全面入侵古巴，特朗普政府仍可能希望通过施压，迫使古巴作出政治和经济让步。
+
+他早前接受美国全国公共广播电台（NPR）访问时也说：“在我看来，这仍然是武力威胁，而不是使用武力。”
+
+不过，他也指出，美国并非纯粹虚张声势，相关军事力量可迅速投入行动。
+
+美国智库苏凡中心（The Soufan Center）则指出，特朗普政府结合经济制裁、外交压力和军事手段推动古巴政治变革，使两国直接发生军事冲突的风险增加。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_at_7.54.52_pm.png%3Fitok%3Dk_b0pf18&q=75"></div><p align="center"><em>古巴。（图：路透社）</em></p>
+
+分析员认为，即使美国对古巴采取军事行动，也未必能取得与委内瑞拉相同的结果。
+
+美国美利坚大学政治学教授威廉·利奥格兰德（William LeoGrande）和美国国家安全档案馆古巴文献项目主任彼得·科恩布鲁（Peter Kornbluh）在《外交政策》杂志撰文中说，若美国采取行动抓捕古巴前领导人劳尔·卡斯特罗，所付出的代价可能更高，成效却未必能与抓捕马杜罗相比。
+
+和委内瑞拉不同的是，古巴的政治权力分布在共产党领导体系内，撤换个别领导人未必能促使整个政治体制改变。
+
+苏凡中心指出，美国目前仍卷入伊朗战争，如果同时在古巴展开军事行动，并处理行动后的政治局势，可能增加美国实现两地政策目标的难度。
+
+另一方面，特朗普在竞选期间曾承诺不让美国卷入新的战争。BBC分析指出，若美国再对古巴动武，可能加剧特朗普支持者内部的分歧，未经国会授权采取军事行动也可能引发政治争议。
+
+对古巴而言，军事冲突则可能进一步加剧当地原本已相当严重的能源、经济及人道主义危机。
+
+古巴政府已表明将抵抗任何外来军事行动，而美国至今尚未正式宣布对古巴动武。
+
+標籤：特朗普、古巴、Cuba、Donald Trump、一文看懂
+
+
+---
+### 新航客机出问题折返樟宜机场 替代客机又发现凹痕 航班延误逾六小时
+
+*2026-12-25 19:29｜8world*
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2FiStock-1434923667.jpg%3Fitok%3DTiWUxoIF&q=75"></div>
+
+一架飞往印度德里的新航客机，因起落架舱门出现技术问题，起飞后不久折返新加坡。（示意图：AFP/Roslan Rahman）
+
+新加坡航空公司一架飞往印度德里的空中巴士A380客机，因起落架舱门出现技术问题，起飞后不久折返新加坡。新航随后安排替代客机，却又发现客机舱门有轻微凹痕，导致航班进一步延误。 新航发言人回复《8视界新闻网》询问时表示，这趟SQ406航班原定昨天（24日）下午4点40分从新加坡飞往德里，但客机起飞后不久，因起落架舱门出现技术问题而折返新加坡，并于傍晚6点05分安全降陆。 机上456名乘客和27名机组人员均正常下机。 由于原有机组人员的飞行时间将超出规定上限，新航安排了替代客机及机组人员，并在乘客等候期间提供餐券。 #替代客机舱门发现轻微凹痕 替代客机原定晚上9点30分起飞，但工作人员在将餐车装载到客机上时，发现客机舱门有轻微凹痕。 工程人员随后到场进行评估，并确认客机可以安全执飞。 替代客机最终于晚上10点50分从新加坡起飞，比原定航班起飞时间迟了六小时10分钟，并于德里当地时间今天（25日）凌晨2点抵达目的地。 新航表示，公司定时向受影响乘客提供最新消息及必要的协助，包括为他们重新安排衔接航班。 新航就航班延误给乘客造成的不便致歉，并强调乘客及机组人员的安全始终是公司的首要考量。
+
+標籤：新航、Singapore Airline、印度
+
+
+---
 ### 能源食品价格飙涨 全球多地过“缩水圣诞”
 
 *2026-12-25 18:52｜8world*
@@ -12,7 +138,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/photo-collage.png_2.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fphoto-collage.png_2.png%3Fitok%3D2sKKgt_8&q=75"></div>
 
 日本神户一家博物馆的圣诞老人换上灰色服装，寓意圣诞老人因物价涨买不起新衣；欧洲圣诞市集的生意也预计下滑。（图：House of Scales、法新社）
 
@@ -28,7 +154,7 @@
 
 日本神户一家博物馆每年都会根据社会时事为圣诞老人雕像更换服装。今年，圣诞老人一改传统的红色装扮，换上灰色服装，寓意物价高涨，连圣诞老人也买不起新衣。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/image-2ea3558d_1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fimage-2ea3558d_1.jpg%3Fitok%3DWSBd0OOz&q=75"></div>
 
 中国一些大型商场在圣诞节前夕拆除圣诞树。（图：社交媒体）
 
@@ -58,15 +184,13 @@
 
 *2026-12-25 18:45｜8world*
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/c5086_christmas_celebration_in_sg_2512_pkg-2026-12-25t10_20_56_710z1.jpeg?w=800&ssl=1&quality=75"></div>
-
-本地历史最悠久的天主教堂善牧主教座堂，举行了一场特别的圣诞午夜弥撒。
-
 从平安夜的午夜弥撒，到圣诞节早上的礼拜活动。全岛多地的教堂，都沉浸在浓浓的圣诞氛围中。
 
 大家在祝福亲朋好友平安喜乐的同时，也祈愿新的一年更加顺遂。还有不少人期盼世界更加和平。
 
 长长的队伍、座无虚席的长椅，以及浓厚的节日氛围。
+
+本地历史最悠久的天主教堂善牧主教座堂，举行了一场特别的圣诞午夜弥撒。
 
 大家一同迎接圣诞到来，并祈愿所爱之人平安幸福。
 
@@ -74,7 +198,7 @@
 
 也有人说：“我的圣诞愿望是我想每个人都会开心、健康，能够感受到身边朋友的爱和关怀。”
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/c5086_christmas_celebration_in_sg_2512_pkg-2026-12-25t10_20_56_710z.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fc5086_christmas_celebration_in_sg_2512_pkg-2026-12-25t10_20_56_710z.jpeg%3Fitok%3DDBwTZ2iZ&q=75"></div>
 
 这种美好的愿望，还延续到了本地最早的土生华人教堂之一、卫理公会甘榜加卜堂。
 
@@ -100,10 +224,6 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/cinema_demand.jpeg?w=800&ssl=1&quality=75"></div>
-
-多部热门电影在年底佳节期间上映，受到本地影迷青睐。
-
 多部热门电影在年底佳节期间上映，受到本地影迷青睐。一些电影院增设早上7点的放映场次，以应付观影需求。还有一些影院的影迷特别放映场次门票，不到24小时就被抢购一空。 随着《复仇者联盟：末日之战》和《沙丘3》等多部电影大片的上映，本地业者正在探索新点子，吸引更多观众走进电影院。 不过对于一些影迷来说，最大的挑战或许是需要早起，以避开拥挤的人潮，抢到观看心仪电影的门票。 圣诞节一早到电影院看片的Andrew Yu说：“我原本打算上个星期六观看这部电影，结果只能订购早上7点的场次，因为除了特别早的放映场次，其他时间的票都卖光了。” 本地电影院线邵氏院线（Shaw Theatres）趁着年底热门电影的这股观影热潮，推出相关主题的餐饮促销活动，以及杯子和徽章等独家周边商品，受到影迷欢迎。 作为漫威迷的Jinhee Yu说：“从复仇者联盟这部电影宣布即将推出起，我就一直非常期待，也想购买商品来收藏，为这次观影体验留下纪念。” 本地另一大电影院线嘉华院线（Golden Village，简称 GV），则特别为《复仇者联盟》系列电影的影迷，安排了专场或电影马拉松活动。 尽管票价是普通场次的近两倍，门票还是很快售罄。 业者还计划接下来通过放映演唱会直播、虚拟实境演唱会，以及各种影迷专属活动，吸引更多人走进本地电影院。
 
 標籤：电影院、电影、需求、年底佳节
@@ -124,7 +244,7 @@
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/bus-rampage-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fbus-rampage-1.jpg%3Fitok%3DpNVqoS5h&q=75"></div>
 
 12月23日巴士连撞多车事件中的涉事巴士及受损车辆。(图：CNA/Alyssa Tan, 社交媒体)
 
@@ -142,7 +262,7 @@ SK Insurance Agency董事Kin Wong表示，一些保险公司并不为车龄超�
 
 根据新加坡普通保险协会的网站，如果保险公司成功向肇事方的保险公司追回赔偿，车主下次续保时的无索偿折扣将不会减少。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/screenshot_2026-12-25_183241.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_183241.png%3Fitok%3DVtcjxL4w&q=75"></div>
 
 巴士连撞多车事件造成45辆车受损、21人受伤送院。(图：社交媒体)
 
@@ -188,13 +308,9 @@ Mark Cheng律师建议，受影响的车主和伤者应妥善保存行车记录�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/teban_fire_1.jpeg?w=800&ssl=1&quality=75"></div>
-
-失火单位屋主表示，事发时房客曾听见爆炸声，从睡梦中惊醒逃命。
-
 德曼花园组屋圣诞节凌晨发生火患，导致三人送院，约120人被紧急疏散。失火单位屋主表示，事发时房客曾听见爆炸声，从睡梦中惊醒逃命。 记者今天中午(25日)走访德曼花园路第44座组屋，并发现现场一片狼藉，组屋外墙已被浓烟熏黑。受访居民心有余悸，并表示事发时火势凶猛。 有居民表示：“当时的情况相当混乱，消防员到各处查看，并通知大家下楼。” 也有居民说：“火很大，它的火上来，我快点走，下那个楼梯我脚都软了。”
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/teban_fire_3.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fteban_fire_3.jpeg%3Fitok%3DqcR5uNOS&q=75"></div>
 
 屋主坦言，他们才刚搬到这个单位，没想到原本漂亮的房子竟遭大火烧毁。
 
@@ -218,7 +334,7 @@ Mark Cheng律师建议，受影响的车主和伤者应妥善保存行车记录�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/photo-collage.png.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fphoto-collage.png.png%3Fitok%3D0SPah2Nl&q=75"></div>
 
 日本数字挺部长古川俊治，及日本个人身份识别号码范例（My Number）。（图：朝日新闻）
 
@@ -256,7 +372,7 @@ Mynaportal是日本政府设立的一站式网上行政服务平台，让民众�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/acc.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Facc.jpg%3Fitok%3D9BQhpGJQ&q=75"></div>
 
 一辆摩托车行驶时径直撞上前方正要换道的车辆，骑士在猛烈冲击之下被甩飞。（视频截图：Facebook/SGRV Admin）
 
@@ -292,7 +408,7 @@ Facebook页面SGRV Admin发布的行车记录仪画面可以看到，一辆深�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2025/10/06/istock-1146172872.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>马来西亚沙巴州。（图：iStock）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2025%2F10%2F06%2Fistock-1146172872.jpg%3Fitok%3D0PpzLUBL&q=75"></div><p align="center"><em>马来西亚沙巴州。（图：iStock）</em></p>
 
 随着七名菲律宾人因违反马来西亚枪械和移民法令，各被判坐牢15年后，菲律宾重申对沙巴部分地区拥有主权的立场，并表示将继续通过和平方式寻求实现主权声索。
 
@@ -332,7 +448,7 @@ Facebook页面SGRV Admin发布的行车记录仪画面可以看到，一辆深�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/image-38caddbb.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fimage-38caddbb.jpg%3Fitok%3D-AP1GUzw&q=75"></div>
 
 马来西亚首相安华表示，团结政府政局保持稳定，因此现阶段没有理由解散国会。（图：马新社）
 
@@ -360,130 +476,6 @@ Facebook页面SGRV Admin发布的行车记录仪画面可以看到，一辆深�
 
 
 ---
-### 广东少年做CT检查坠床身亡 涉事技师被暂停临床工作
-
-*2026-12-25 16:32｜8world*
-
-摘要：广东湛江15岁少年21日在医院做CT检查时从检查床摔落，抢救数小时后死亡。
-
-家属质疑院方未保障安全；初步死因为心脏停搏，具体死因待法医鉴定。
-
-医院已暂停当班技师临床工作，封存病历和监控录像，配合卫健部门及警方调查。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/ct.jpg?w=800&ssl=1&quality=75"></div>
-
-男孩从CT检查床上摔落，头部着地后陷入昏迷，父亲试图接住他却为时已晚。（图：荔枝新闻）
-
-中国广东省湛江市一名15岁少年在医院接受电脑断层扫描（CT）检查时，突然从检查床上摔落，经数小时抢救后不治身亡。
-
-中国媒体《潇湘晨报》报道，这起事件发生于星期一（21日）下午，地点是广东医科大学附属医院湛江海东院区。
-
-涉事医院已暂停当班技师的临床工作，并封存病历及监控录像，配合有关部门调查。
-
-死者小骏（化名）的姑姑透露，小骏因下巴出现淋巴结肿大，到医院接受增强CT检查，并在检查前通过静脉注射碘对比剂。
-
-男孩的姑姑说，小骏进入CT检查室后不久，等候在门外的父亲目睹儿子从检查床上翻滚下来，立即冲进去试图接住他，却为时已晚。
-
-当时小骏头部着地，摔落时脸部已发黑，随后陷入昏迷。
-
-据医技人员向警方描述，小骏在检查床升高过程中突然躁动，工作人员未能及时拉住他。
-
-不过，男孩父亲称，他赶到儿子身边时，医技人员才从观察室跑出来。事发的检查室内并无监控摄像头。
-
-经数小时抢救后，男孩于当晚10点59分左右被宣告死亡，初步判定死因为心脏停搏。
-
-家属质疑院方未能保障患者安全，已申请卫生健康部门介入调查，具体死因仍有待法医鉴定。
-
-广东医科大学附属医院今天（25日）发布通报称，小骏因恶性淋巴瘤入院，在接受CT检查期间突然出现烦躁，并从检查床上跌落，经全力抢救后不幸离世。
-
-院方表示，卫生健康部门及警方已介入调查，医院也成立专项工作组，暂停当班技师的临床工作，并封存相关病历及监控录像。
-
-院方对死者家属表示慰问，并承诺全力配合调查及依法依规追责。
-
-標籤：中国 广州、CT scan、电脑断层扫描、检查、男孩
-
-
----
-### 北美电影票房破100亿美元 十年来最佳
-
-*2026-12-25 16:39｜8world*
-
-摘要：北美今年电影票房自2020年以来首次突破100亿美元，创十年来最佳表现。
-
-截至本月22日，北美票房年比增长约19%，但仍低于疫情前每年逾110亿美元水平。
-
-业界认为，优质影片、影院体验改善和年轻观众回流推动复苏；低成本恐怖片也意外卖座。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/screenshot_2026-12-25_163525.png?w=800&ssl=1&quality=75"></div>
-
-全球电影业迎来复苏，美国德克萨斯电影院翻修后也即将重新开业。
-
-经历冠病疫情、好莱坞编剧和演员罢工，以及串流媒体兴起带来的冲击后，全球电影业迎来复苏。北美今年的电影票房，自2020年以来，首次突破100亿美元，也是十年来表现最好的一年。
-
-《法新社》报道，根据票房统计机构Rentrak的数据，截至这个月22日，北美电影票房已超过100亿美元，同去年全年的84亿美元相比，增长约19%。
-
-尽管票房尚未完全恢复到疫情前每年超过110亿美元的水平，但电影业界认为，最新数据已显示令人鼓舞的复苏迹象。
-
-业界人士指出，优质电影持续上映、电影院改善观影体验，以及年轻观众重返电影院，都是推动票房复苏的重要因素。
-
-除了大型商业制作，由新晋导演执导的恐怖片《Obsession》和《Backrooms》也成为出乎意料的卖座电影，吸引大批年轻观众走进电影院。
-
-其中新晋导演柯里·巴克（Curry Barker）执导的恐怖片《Obsession》，据报道制作成本只有75万美元，但全球票房超过5亿美元。
-
-標籤：美国、电影票房、United States、Movies
-
-
----
-### 涉勒索前男友要求销毁证据 22岁狮城女子澳洲被控
-
-*2026-12-25 15:59｜8world*
-
-摘要：22岁新加坡籍女子涉嫌勒索澳大利亚前男友，在悉尼面对两项勒索控状；她否认有罪。
-
-被告据称要求男事主删除或销毁有关她“涉及某些事件”的资料，案件细节未公开。
-
-她缴付2万澳元担保金后获准返新加坡；案件明年2月16日过堂。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/img_4497.jpg?w=800&ssl=1&quality=75"></div>
-
-22岁的瑞秋（Rachel Li-Anne Goh）在澳大利亚面对两项勒索控状。（图：NewsLocal）
-
-一名22岁新加坡籍女子涉嫌勒索澳大利亚前男友，要求对方销毁有关她的证据，在当地面对两项勒索控状。女子否认有罪，并获准在缴付2万澳元（约1万6900新元）的担保金后返回新加坡。
-
-据澳大利亚媒体NewsLocal报道，被告瑞秋（Rachel Li-Anne Goh）是新南威尔士大学的学生，也是一名科技从业人员。她星期二（22日）在悉尼韦弗利地方法庭出庭。
-
-根据报道，被告和男事主都是网络安全领域的专业人员，两人曾有过一段短暂的亲密关系。
-
-男事主据称自行展开调查，发现有关被告“涉及某些事件”的资料，并向有关当局举报。被告涉嫌要求男事主删除或销毁相关资料。
-
-法庭获悉，被告涉嫌在新加坡向男事主发送简讯，并于11月26日返回悉尼参加期末考试时，在悉尼机场遭警方逮捕。
-
-被告的代表律师早前透露，被告持学生签证在澳大利亚求学，并受雇于谷歌在新加坡的公司。律师也表示，被告将提出抗辩。
-
-被告星期二成功申请更改保释条件，获准取回护照，并在缴付2万澳元（约1万6900新元）的担保金后返回新加坡，以确保她日后返澳出庭。
-
-控方早前曾对被告试图离开澳大利亚返回新加坡表示担忧。
-
-案件展至明年2月16日过堂。被告提出一项有关暴力禁制令的申请，也将在同一天审理。
-
-根据当地法律，有关勒索的罪名一旦成立，若由较高级别的法院审理，被告最高可被判监禁十年；若由地方法庭审理，最高刑罚则为监禁两年。
-
-標籤：澳大利亚、勒索、销毁证据、blackmail
-
-
----
 ### 垃圾回收车在榜鹅组屋附近起火 所幸无人受伤
 
 *2026-12-25 16:38｜8world*
@@ -498,7 +490,7 @@ Facebook页面SGRV Admin发布的行车记录仪画面可以看到，一辆深�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/whatsapp_image_2026-12-25_at_4.38.10_pm.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fwhatsapp_image_2026-12-25_at_4.38.10_pm.jpeg%3Fitok%3DG3Y2rc4J&q=75"></div>
 
 一辆垃圾回收车在榜鹅一带起火。（图：陈先生）
 
@@ -522,13 +514,9 @@ Facebook页面SGRV Admin发布的行车记录仪画面可以看到，一辆深�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/ayt_3713.jpg?w=800&ssl=1&quality=75"></div>
-
-警方受询时表示，已经联系死者家属，将为他们提供进一步协助，但未透露更多详情。（图：CNA/Alyssa Tan）
-
 一名男子星期三（23日）晚间驾驶巴士，在快速公路上连撞多辆车子后，被警方开枪击中身亡。警方受询时表示，已经联系死者家属，将为他们提供进一步协助，但未透露更多详情。
 
-《8视界新闻网》 早前报道 ，司机是一名40岁印度籍男子，初步调查显示，他有精神疾病病史，而且事发前出现精神状态异常的迹象。
+《8视界新闻网》，司机是一名40岁印度籍男子，初步调查显示，他有精神疾病病史，而且事发前出现精神状态异常的迹象。
 
 至少45辆车子在这次的事件中受损，还有21人受伤送院治疗，所有伤者的伤势都没有危及生命。
 
@@ -548,10 +536,6 @@ Facebook页面SGRV Admin发布的行车记录仪画面可以看到，一辆深�
 
 *2026-12-25 16:06｜李怡桦*
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/img_4247_refined_16x9.jpg?w=800&ssl=1&quality=75"></div>
-
-不少公众圣诞节在东海岸公园海边的草地上搭起帐篷，享受户外休闲时光。（图：李怡桦）
-
 尽管年底天气阴晴不定，本地佳节期间的露营和烧烤活动依然受欢迎。圣诞长周末和跨年期间的露营准证数量与去年同期相近，烧烤准证则分别同比增加超过一成和近三成。
 
 有露营业者12月的预订量比平时高出三倍，也有烧烤业者的营业额同比增加三到四成，私人厨师服务尤其抢手。
@@ -566,7 +550,7 @@ Facebook页面SGRV Admin发布的行车记录仪画面可以看到，一辆深�
 
 国家公园局园林处高级署长谢承然表示，露营旺季一般落在6月、9月和12月的学校假期，今年露营和烧烤准证的整体预订情况同往年相近。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/img_4255_refined_16x9.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fimg_4255_refined_16x9.jpg%3Fitok%3D_AttfgZK&q=75"></div>
 
 一名女子在东海岸公园的烧烤区为家庭聚餐准备美食。（图：李怡桦）
 
@@ -582,7 +566,7 @@ Facebook页面SGRV Admin发布的行车记录仪画面可以看到，一辆深�
 
 当局吁请公众出发前查看天气预报，遇上恶劣天气时，应到最近的遮蔽处避雨。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/photo-collage.png_3.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fphoto-collage.png_3.png%3Fitok%3D0wByIUdV&q=75"></div>
 
 烧烤材料供应商Wanderhow BBQ董事黄伟光观察到，消费者更愿意花钱聘请私人厨师，省去采购食材和烧烤的麻烦。（图：Wanderhow BBQ）
 
@@ -600,7 +584,7 @@ Facebook页面SGRV Admin发布的行车记录仪画面可以看到，一辆深�
 
 面对年底多变的天气，业者也会事先同顾客沟通，商讨备用方案，必要时更换聚餐地点。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/whatsapp_image_2026-12-24_at_6.15.59_pm.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fwhatsapp_image_2026-12-24_at_6.15.59_pm.jpeg%3Fitok%3DHvo993vy&q=75"></div>
 
 My Little Island Camp创始人梁惠芬透露，公司12月接获约12笔预订，比平时高出三倍。（图：My Little Island Camp）
 
@@ -632,7 +616,7 @@ My Little Island Camp创始人梁惠芬透露，公司12月接获约12笔预订�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_christmas_greetings.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_christmas_greetings.png%3Fitok%3DU8QVVBLb&q=75"></div>
 
 多个政府部门和机构纷纷在社交媒体发布创意视频，向公众送上佳节祝福的同时，也传递和自身职责有关的讯息。（图：Facebook/移民与关卡局、内政团队、人力部）
 
@@ -678,123 +662,13 @@ My Little Island Camp创始人梁惠芬透露，公司12月接获约12笔预订�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/whatsapp_image_2026-12-25_at_1.22.50_pm.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fwhatsapp_image_2026-12-25_at_1.22.50_pm.jpeg%3Fitok%3D6n_-tEV6&q=75"></div>
 
 保健卫生部长王乙康圣诞节提醒人们佳节期间保持健康。（图：Facebook/王乙康）
 
 今天是圣诞节。你的圣诞愿望清单上有什么？保健卫生部长王乙康的愿望，竟是降低身体质量指数（BMI）、多运动！ 王乙康今天（25日）在社交媒体平台Facebook上载一段趣味十足的圣诞祝福视频。 视频中，部长与工作人员一起以经典圣诞歌曲《All I Want for Christmas Is You》的歌词开场。他逗趣接唱，说自己今年的圣诞愿望是降低身体质量指数，以达成健康目标。 工作人员原本想要部长送上甜蜜又温馨的圣诞祝福，没想到部长总能巧妙把话题绕回健康。他借此机会呼吁人们在欢庆佳节的当儿，也别忘了照顾好健康。 王乙康说，除了降低身体质量指数，还希望减少摄取糖分。至于温馨祝福，部长打趣说那就多做有氧运动，锻炼心脏，让心脏暖起来！ 王乙康在视频结尾也不忘送上圣诞祝福：“无论今年你的圣诞愿望清单上有什么，我祝愿大家身体健康、幸福快乐，同家人共度美好时光。”
 
 標籤：保健卫生部、王乙康、圣诞节、Christmas、健康
-
-
----
-### 百宝柜电子垃圾回收数量 同比增加超过两倍
-
-*2026-12-21 21:58｜李怡桦*
-
-摘要：越来越多公众通过住家附近的包裹自提柜回收电子垃圾。百宝柜透露，回收的电子垃圾量同比增加超过两倍。
-
-欧绿保的安全回收试行计划推出两个多月，已回收超过1000件电子产品。不过，手机回收量的增长仍相对缓慢。
-
-KGS回收袋计划推出约两年半以来，累计收集近20公吨电子垃圾。新推出的小型回收袋也受到人们欢迎。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/www.omnycontent.com/d/clips/7740012e-e1bd-4f85-81c4-a7f50047134a/e8f12ed4-5e65-4c37-9e86-a8400057488f/0f00d71a-a452-4746-91c2-b52b008d68b6/image.jpg?w=800&ssl=1&quality=75"></div>
-
-随着环保意识提高，越来越多公众通过住家附近的自提柜回收电子垃圾。受访业者说，今年的电子垃圾回收数量同比增加超过两倍。 也有业者试行安全回收计划，两个多月来已回收超过1000件电子产品。
-
-越来越多公众通过住家附近的包裹自提柜回收电子垃圾。百宝柜透露，回收的电子垃圾量同比增加超过两倍。在全岛1134个提供电子垃圾回收服务的自提柜地点中，86%接收过电子垃圾。 为鼓励居民回收储存个人资料的手机和笔记本电脑等电子产品，电子垃圾回收商欧绿保（ALBA）今年10月，推出安全回收试行计划。
-
-短短两个多月已通过百宝柜和SPX Express服务点，回收超过1000件电子产品。不过，如何提高居民回收小件电子垃圾的意愿，以及确保公众妥善回收电子垃圾，仍是业者面对的挑战。
-
-百宝柜从2024年9月起，同电子垃圾回收商KGS合作，让居民通过住家附近的自提柜回收电子垃圾。今年10月同另一家回收商欧绿保（ALBA）推出安全回收试行计划（Secure-Recycle）。
-
-百宝柜总裁梁顺迪接受《8视界新闻网》访问时指出，今年电子垃圾回收数量显著增长，主要是因为同业者的合作多了。他们也推出促销活动，鼓励居民参与回收。
-
-梁顺迪说，欧绿保推出试行计划后，电子垃圾回收数量明显增加。业者会专业处理回收的手机和笔记本电脑，清除设备内的个人资料，并向用户发出证明，让居民更安心地处理这类电子产品。
-
-百宝柜自提柜主要设在组屋区和民众俱乐部，并全天24小时开放。梁顺迪指出，设在住宅区的自提柜因地点便利而更受居民欢迎，居民在外出办事或领取包裹时，也能顺道处理电子垃圾。
-
-梁顺迪指出，居民回收小件电子垃圾的意愿仍有提升空间。居民一般认为大件电子垃圾较难处理，因此会特地安排回收。至于小件电子产品，则可能长期闲置在家中的抽屉里。
-
-不过，如何确保公众投放的电子垃圾符合规格，也是百宝柜面对的营运挑战之一。梁顺迪透露，曾有公众尝试通过自提柜丢弃电风扇，但由于体积太大，无法放入柜格内。
-
-随着农历新年临近，百宝柜计划通过自提柜的荧幕宣传电子垃圾回收，并探讨同合作业者推出促销活动，鼓励居民在大扫除时把家中闲置的电子产品进行回收。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/takebag_mini-1.jpeg?w=800&ssl=1&quality=75"></div>
-
-KGS同新加坡邮政合作推出小型电子垃圾回收袋TakeBag Mini。本月14日至18日，业者收到330多份申请。这些申请者申请超过560个回收袋。其中315个是在推出当天申请的。（图：KGS）
-
-电子垃圾回收商KGS自2024年6月推出电子垃圾回收袋TakeBag以来，已有超过1万个家庭通过网站申请回收袋。业者通过社区活动以及同合作伙伴合作，收集这些回收袋。至今已有超过4万个回收袋交给公司处理，整个计划收集近20公吨电子垃圾。
-
-KGS答复《8视界新闻网》询问时透露，每月回收袋申请量从2024年的几十个，增加到今年中的约500至650个，今年10月进一步增至1076个。
-
-公司11月同本地鸡蛋供应商周氏鸡蛋Chew’s Eggs合作，推出以电子垃圾换取甘榜鸡蛋的活动。居民只须回收至少两公斤电子垃圾，就能获得甘榜鸡蛋。11月回收袋申请量攀升至3710个，比前一个月增加超过两倍。
-
-公司也曾举办电子垃圾回收重量竞赛。其中一名参加者拥有多达751公斤的电子垃圾，并把这些电子垃圾交给业者处理。
-
-以物品数量计算，KGS接收最多的是电线、充电器、键盘和滑鼠等资讯科技周边设备。其次是手机和平板电脑，以及笔记本电脑。单是今年，公司就已接收超过1500部手机、超过1200个行动电源，以及超过840台笔记本电脑。
-
-为了让居民更方便地回收小件电子垃圾，KGS也同新加坡邮政合作，在这个月14日推出小型电子垃圾回收袋TakeBag Mini。有别于通过百宝柜回收的原有回收袋，居民可将装有符合规格电子垃圾的小型回收袋，投放到住家附近指定的新邮政投递点（SingPost@MyBlock）。
-
-本月14日至18日，业者收到330多份申请。这些申请者申请超过560个回收袋。其中315个是在推出当天申请的。相比之下，原有回收袋在同一期间的申请量为458个，小型回收袋的申请量比原有回收袋多近23%。
-
-KGS指出，不少居民有意回收电子垃圾，却不知道可以到哪里投放，或认为专程前往回收地点不方便。小型回收袋推出短短几天，申请量就超越原有回收袋，初步反映回收地点靠近住家，有助提高居民参与回收的意愿。
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/21/img_4111_16x9_hd.jpg?w=800&ssl=1&quality=75"></div>
-
-欧绿保今年10月10日推出为期六个月的安全回收试行计划，已回收超过1000件电子产品。（图：李怡桦）
-
-电子垃圾回收商欧绿保指出，自我国在2021年7月实施电子垃圾制造商延伸责任制度（Extended Producer Responsibility，简称EPR）以来，通过制造商责任计划（Producer Responsibility Scheme，简称PRS）收集的电子垃圾已累计超过5万公吨。
-
-欧绿保今年10月10日推出为期六个月的安全回收试行计划，让居民通过参与计划的百宝柜及SPX Express，免费回收储存个人资料的电子产品。计划推出两个多月，已回收超过1000件电子产品。
-
-欧绿保指出，这项计划推出后，储存个人资料的电子产品回收数量有所增加。公司同社区和企业举办的回收活动，也带动了整体回收数量增长。公司将通过试行计划进一步了解公众需求，并探讨如何扩大回收渠道。
-
-欧绿保营运部助理主管梁志明接受《8视界新闻网》访问时指出，从自提柜收集的电子产品送抵仓库后，工作人员会先按照产品类别在系统内登记，再进行分类。
-
-工作人员随后会逐件扫描电子产品，记录手机型号和国际移动设备识别码（IMEI）等资料，再将电子产品连同相关记录交给回收商处理。从仓库接收电子产品到交给回收商处理，服务时限为14天，公众一般可在第二周收到销毁证明。
-
-以重量计算，冰箱、洗衣机、烘干机和电视等大型家电，占电子垃圾回收量较大的比重。虽然手机、平板电脑和笔记本电脑等小型电子产品所占的重量相对较少，但这些产品含有可回收、再利用的贵重材料，因此妥善回收同样重要。
-
-欧绿保指出，近年来各类电子产品的回收情况普遍有所改善，但手机等部分电子产品的回收量，增长相对缓慢。这是因为一些旧手机被转售到二手市场，或长期闲置在家中。
-
-梁志明指出，要提高电子垃圾回收率，除了让回收过程更加便利，也必须让公众了解回收对环境的重要性，并增强他们对回收服务的信心。
-
-標籤：Pick Network、百宝柜、电子垃圾、e-waste recycle、kgs、alba
-
-
----
-### 24岁女子失踪 警方吁请公众提供线索
-
-*2026-12-25 12:34｜8world*
-
-一名24岁女子失踪，警方吁请公众提供线索，协助寻找她的下落。警方今天（25日）发布寻人启事说，24岁的Nur Bahiirah Binte Mohammad Azwan最后一次被人看见，是在这个月20日凌晨3点左右，地点是兀兰13街第185A座组屋附近。警方呼吁知情者拨打警方热线1800-255-0000，或上网提供资料。所有资料将严格保密。
-
-摘要：一名24岁女子失踪，警方吁请公众提供线索。
-
-她最后一次被人看见，是在这个月20日凌晨3点左右，地点是兀兰13街第185A座组屋附近。
-
-警方呼吁知情者拨打警方热线1800-255-0000，或上网提供资料。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_123302.png%3Fitok%3DIbXI6gBC&q=75"></div>
-
-Nur Bahiirah Binte Mohammad Azwan。（图：新加坡警察部队）
-
-一名24岁女子失踪，警方吁请公众提供线索，协助寻找她的下落。
-
-警方今天（25日）发布寻人启事说，24岁的Nur Bahiirah Binte Mohammad Azwan最后一次被人看见，是在这个月20日凌晨3点左右，地点是兀兰13街第185A座组屋附近。
-
-警方呼吁知情者拨打警方热线1800-255-0000，或上网提供资料。所有资料将严格保密。
-
-標籤：寻人启事、警方
 
 
 ---
@@ -850,7 +724,7 @@ Nur Bahiirah Binte Mohammad Azwan。（图：新加坡警察部队）
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/screenshot_2026-12-25_160040.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_160040.png%3Fitok%3D4bpkELiF&q=75"></div>
 
 马来西亚伊斯兰党主席哈迪阿旺。（图：CNA/Fadza Ishak）
 
@@ -886,7 +760,7 @@ Nur Bahiirah Binte Mohammad Azwan。（图：新加坡警察部队）
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/umno.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fumno.jpg%3Fitok%3D9AdCUkox&q=75"></div>
 
 分析人士认为，巫统不应将党主席阿末扎希的个人利益置于国家及政党利益之上。(图：Umno Online）
 
@@ -940,7 +814,7 @@ Nur Bahiirah Binte Mohammad Azwan。（图：新加坡警察部队）
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/screenshot_2026-12-25_155816.png?w=800&ssl=1&quality=75"></div><p align="center"><em>马来西亚东海岸铁。（图：星洲网）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_155816.png%3Fitok%3DtDijWJJU&q=75"></div><p align="center"><em>马来西亚东海岸铁。（图：星洲网）</em></p>
 
 马来西亚东海岸铁路（ECRL）彭亨州文冬与马兰之间的路段发生电缆遭人剪断和偷窃的事件，导致部分列车一度被迫减速行驶并出现延误。
 
@@ -970,7 +844,7 @@ Nur Bahiirah Binte Mohammad Azwan。（图：新加坡警察部队）
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/screenshot_2026-12-25_153035.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_153035.png%3Fitok%3Dm0_kj9aJ&q=75"></div>
 
 泰国一名32岁女医生确诊乳癌。（图：Facebook / ความสุขของลิลลี่ lilyvaranya）
 
@@ -1100,7 +974,7 @@ Broadway员工人数已从创业初期的不到十人增至30多人，主要业�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/screenshot_2026-12-25_104242.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_104242.png%3Fitok%3DqxpvFzOB&q=75"></div>
 
 马来西亚人民公正党副总秘书黄毅敏。（图：东方日报）
 
@@ -1142,6 +1016,82 @@ Broadway员工人数已从创业初期的不到十人增至30多人，主要业�
 
 
 ---
+### 北美电影票房破100亿美元 十年来最佳
+
+*2026-12-25 16:39｜8world*
+
+摘要：北美今年电影票房自2020年以来首次突破100亿美元，创十年来最佳表现。
+
+截至本月22日，北美票房年比增长约19%，但仍低于疫情前每年逾110亿美元水平。
+
+业界认为，优质影片、影院体验改善和年轻观众回流推动复苏；低成本恐怖片也意外卖座。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_163525.png%3Fitok%3D7myHxLwa&q=75"></div>
+
+全球电影业迎来复苏，美国德克萨斯电影院翻修后也即将重新开业。
+
+经历冠病疫情、好莱坞编剧和演员罢工，以及串流媒体兴起带来的冲击后，全球电影业迎来复苏。北美今年的电影票房，自2020年以来，首次突破100亿美元，也是十年来表现最好的一年。
+
+《法新社》报道，根据票房统计机构Rentrak的数据，截至这个月22日，北美电影票房已超过100亿美元，同去年全年的84亿美元相比，增长约19%。
+
+尽管票房尚未完全恢复到疫情前每年超过110亿美元的水平，但电影业界认为，最新数据已显示令人鼓舞的复苏迹象。
+
+业界人士指出，优质电影持续上映、电影院改善观影体验，以及年轻观众重返电影院，都是推动票房复苏的重要因素。
+
+除了大型商业制作，由新晋导演执导的恐怖片《Obsession》和《Backrooms》也成为出乎意料的卖座电影，吸引大批年轻观众走进电影院。
+
+其中新晋导演柯里·巴克（Curry Barker）执导的恐怖片《Obsession》，据报道制作成本只有75万美元，但全球票房超过5亿美元。
+
+標籤：美国、电影票房、United States、Movies
+
+
+---
+### 涉勒索前男友要求销毁证据 22岁狮城女子澳洲被控
+
+*2026-12-25 15:59｜8world*
+
+摘要：22岁新加坡籍女子涉嫌勒索澳大利亚前男友，在悉尼面对两项勒索控状；她否认有罪。
+
+被告据称要求男事主删除或销毁有关她“涉及某些事件”的资料，案件细节未公开。
+
+她缴付2万澳元担保金后获准返新加坡；案件明年2月16日过堂。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fimg_4497.jpg%3Fitok%3DJ3DOK0Ea&q=75"></div>
+
+22岁的瑞秋（Rachel Li-Anne Goh）在澳大利亚面对两项勒索控状。（图：NewsLocal）
+
+一名22岁新加坡籍女子涉嫌勒索澳大利亚前男友，要求对方销毁有关她的证据，在当地面对两项勒索控状。女子否认有罪，并获准在缴付2万澳元（约1万6900新元）的担保金后返回新加坡。
+
+据澳大利亚媒体NewsLocal报道，被告瑞秋（Rachel Li-Anne Goh）是新南威尔士大学的学生，也是一名科技从业人员。她星期二（22日）在悉尼韦弗利地方法庭出庭。
+
+根据报道，被告和男事主都是网络安全领域的专业人员，两人曾有过一段短暂的亲密关系。
+
+男事主据称自行展开调查，发现有关被告“涉及某些事件”的资料，并向有关当局举报。被告涉嫌要求男事主删除或销毁相关资料。
+
+法庭获悉，被告涉嫌在新加坡向男事主发送简讯，并于11月26日返回悉尼参加期末考试时，在悉尼机场遭警方逮捕。
+
+被告的代表律师早前透露，被告持学生签证在澳大利亚求学，并受雇于谷歌在新加坡的公司。律师也表示，被告将提出抗辩。
+
+被告星期二成功申请更改保释条件，获准取回护照，并在缴付2万澳元（约1万6900新元）的担保金后返回新加坡，以确保她日后返澳出庭。
+
+控方早前曾对被告试图离开澳大利亚返回新加坡表示担忧。
+
+案件展至明年2月16日过堂。被告提出一项有关暴力禁制令的申请，也将在同一天审理。
+
+根据当地法律，有关勒索的罪名一旦成立，若由较高级别的法院审理，被告最高可被判监禁十年；若由地方法庭审理，最高刑罚则为监禁两年。
+
+標籤：澳大利亚、勒索、销毁证据、blackmail
+
+
+---
 ### 俄副总理：克里米亚大桥今恢复通车
 
 *2026-12-25 16:18｜8world*
@@ -1158,7 +1108,7 @@ Broadway员工人数已从创业初期的不到十人增至30多人，主要业�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/11/16/screenshot_2026-11-16_193854.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F11%2F16%2Fscreenshot_2026-11-16_193854.png%3Fitok%3DcDUDvxT9&q=75"></div>
 
 克里米亚大桥。（图：法新社/Getty Images）
 
@@ -1192,7 +1142,7 @@ Broadway员工人数已从创业初期的不到十人增至30多人，主要业�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/screenshot_2026-12-25_151343.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_151343.png%3Fitok%3D1ql4A4LH&q=75"></div>
 
 巨大挡土墙突然坍塌，两人惨遭活埋身亡。（图：太阳报）
 
@@ -1252,7 +1202,7 @@ Broadway员工人数已从创业初期的不到十人增至30多人，主要业�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/screenshot_2026-12-25_125747.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fscreenshot_2026-12-25_125747.png%3Fitok%3DQR5U9UVb&q=75"></div>
 
 一艘化学品运输船和一艘油槽船在韩国西南部海域相撞，导致燃油泄漏。（图：韩联社）
 
@@ -1374,37 +1324,51 @@ Broadway员工人数已从创业初期的不到十人增至30多人，主要业�
 
 
 ---
-### 纽约地铁女乘客遭袭奋力反击 直言不想成为下一个梁杰财
+### 广东少年做CT检查坠床身亡 涉事技师被暂停临床工作
 
-*2026-12-25 10:09｜8world*
+*2026-12-25 16:32｜8world*
 
-摘要：美国纽约曼哈顿21日发生两起随机袭击案，24岁女子涉嫌向两名女性泼撒不明白色粉末并殴打其中一人。
+摘要：广东湛江15岁少年21日在医院做CT检查时从检查床摔落，抢救数小时后死亡。
 
-警方说，涉案女子此前已有5次涉及袭击他人被捕记录；她已被逮捕并就两案被控。
+家属质疑院方未保障安全；初步死因为心脏停搏，具体死因待法医鉴定。
 
-受害者包括一名怀孕8个月的豪宅经纪和一名地铁女乘客；后者反击时称不想成为另一起地铁谋杀案受害者。
+医院已暂停当班技师临床工作，封存病历和监控录像，配合卫健部门及警方调查。
 
 本摘要由AI辅助生成，仅供参考
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/screenshot_2026-12-25_100914.png?w=800&ssl=1&quality=75"></div><p align="center"><em>警方随后已逮捕鲍德温。（图：X）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2Fct.jpg%3Fitok%3DDBIIroLi&q=75"></div>
 
-美国纽约曼哈顿发生两起袭击事件，一名曾多次因涉嫌袭击他人而被捕的女子，涉嫌在短短数小时内向两名女性泼撒不明物质。其中一名受害者在地铁站内遭殴打后奋力反击，双方扭打的过程被目击者拍下并在社交媒体上流传，受害者直言“不想成为下一个梁杰财”。
+男孩从CT检查床上摔落，头部着地后陷入昏迷，父亲试图接住他却为时已晚。（图：荔枝新闻）
 
-《纽约邮报》报道，涉案者是24岁的鲍德温（Davina Baldwin），警方指出，她之前已有五次涉及袭击他人而被捕的记录。鲍德温涉嫌在星期一（21日）位于美国纽约曼哈顿随机袭击两名女子，向她们泼撒不明白色粉末和殴打。
+中国广东省湛江市一名15岁少年在医院接受电脑断层扫描（CT）检查时，突然从检查床上摔落，经数小时抢救后不治身亡。
 
-首名受害者是怀有八个月身孕的40岁豪宅经纪Jade Chan。她过马路时遭鲍德温迎面泼撒不明白色粉末，对方随后逃离现场。
+中国媒体《潇湘晨报》报道，这起事件发生于星期一（21日）下午，地点是广东医科大学附属医院湛江海东院区。
 
-另一名受害者是29岁女乘客埃米·维拉托罗（Emy Villatoro）。
+涉事医院已暂停当班技师的临床工作，并封存病历及监控录像，配合有关部门调查。
 
-目击者在社交媒体分享的视频显示，鲍德温在地铁站内向维拉托罗泼撒不明物质，并扯住她的头发拳打脚踢。维拉托罗奋力反击，双方扭打在一起。
+死者小骏（化名）的姑姑透露，小骏因下巴出现淋巴结肿大，到医院接受增强CT检查，并在检查前通过静脉注射碘对比剂。
 
-维拉托罗受访时坦言，自己之所以拼命反击，是因为不愿成为另一名地铁谋杀案受害者梁杰基，因此不惜一切保护自己。
+男孩的姑姑说，小骏进入CT检查室后不久，等候在门外的父亲目睹儿子从检查床上翻滚下来，立即冲进去试图接住他，却为时已晚。
 
-警方随后已逮捕鲍德温，并就两起袭击事件对她提出指控。
+当时小骏头部着地，摔落时脸部已发黑，随后陷入昏迷。
 
-標籤：华裔厨师遇袭、袭击事件、New York subway
+据医技人员向警方描述，小骏在检查床升高过程中突然躁动，工作人员未能及时拉住他。
+
+不过，男孩父亲称，他赶到儿子身边时，医技人员才从观察室跑出来。事发的检查室内并无监控摄像头。
+
+经数小时抢救后，男孩于当晚10点59分左右被宣告死亡，初步判定死因为心脏停搏。
+
+家属质疑院方未能保障患者安全，已申请卫生健康部门介入调查，具体死因仍有待法医鉴定。
+
+广东医科大学附属医院今天（25日）发布通报称，小骏因恶性淋巴瘤入院，在接受CT检查期间突然出现烦躁，并从检查床上跌落，经全力抢救后不幸离世。
+
+院方表示，卫生健康部门及警方已介入调查，医院也成立专项工作组，暂停当班技师的临床工作，并封存相关病历及监控录像。
+
+院方对死者家属表示慰问，并承诺全力配合调查及依法依规追责。
+
+標籤：中国 广州、CT scan、电脑断层扫描、检查、男孩
 
 
 ---
@@ -1476,7 +1440,7 @@ Broadway员工人数已从创业初期的不到十人增至30多人，主要业�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/screenshot_2026-12-24_162942.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fscreenshot_2026-12-24_162942.png%3Fitok%3DPMGBg3WJ&q=75"></div>
 
 被判串谋颠覆国家政权罪名成立的民主派人士。（图：法新社）
 
@@ -2290,6 +2254,32 @@ Jocelyn Hao表示，历史建筑保育并不意味着街区必须停留在过去
 
 
 ---
+### 33岁女星平安夜惊传遇害，凶手犯案动机成谜！
+
+*2026-12-25 18:45｜vibes by 8world*
+
+摘要：33岁南非实境秀女星、时尚网红Sbahle Mpisane于12月24日惊传遇害，遗体在约翰尼斯堡Brixton一处非正式聚落附近被发现。
+
+法医初步确认Sbahle Mpisane死于利器刺伤，并非枪击；警方暂未确定案发地点，仍在厘清是否涉及移尸弃置。
+
+警方已约谈一名关键关系人，但尚未逮捕任何人；案件现由豪登省政治谋杀专案小组主导调查，犯案动机未明。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+（综合讯）33岁南非实境秀女星、知名时尚网红Sbahle Mpisane昨天（24日）惊传遇害，遗体在约翰尼斯堡一处非正式聚落附近被发现，警方初步确认她是遭利器刺杀身亡。由于案情疑点重重，警方已约谈一名关键关系人，并交由豪登省政治谋杀专案小组（PKTT）接手，实际犯案动机及经过仍待厘清。
+
+根据南非媒体“eNCA”报道，Sbahle Mpisane的遗体于当地时间12月24日清晨，在约翰尼斯堡布里克斯顿（Brixton）斯洛沃非正式聚落附近被发现，当时一名准备上班的路人发现异状后通报警方。
+
+警方副局长Fred Kekana证实，法医初步检查发现她并非遭枪击，而是被利器刺伤，目前也无法确认Sbahle Mpisane是在现场遇害，还是遭人移置弃尸。
+
+警方已针对一名与案件有关的关键关系人进行讯问，但截至今天尚未宣布逮捕任何人，犯案动机也仍不明。由于案件可能涉及更复杂的因素，调查已交由豪登省政治谋杀专案小组主导，并由鉴定人员及犯罪情报单位协助追查。
+
+標籤：Sbahle Mpisane
+
+
+---
 ### 与前夫相伴22年，Class 95 DJ Yasminne 曝已离婚
 
 *2026-12-25 14:41｜vibes by 8world*
@@ -2346,6 +2336,34 @@ Yasminne也在节目中分享自己现阶段的人生态度，如今的她更重
 
 
 ---
+### 连续5年化身圣诞老人，金宇彬暖送病童礼物、手写卡片
+
+*2026-12-25 08:35｜vibes by 8world*
+
+摘要：金宇彬24日平安夜为峨山医院儿童病房病童准备圣诞礼物，包括毛帽和亲笔祝福卡，盼孩子们新一年健康、幸福。
+
+卡片上，金宇彬以“精灵宇彬叔叔”署名，写下圣诞祝福；相关礼物照片经网友分享后曝光。
+
+金宇彬自2022年起连续第5年在圣诞节为病童送暖；他与申敏儿也长期投身公益，累计捐款已超过50亿韩元（约486万6426新元）。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+（综合讯）曾罹患鼻咽癌，并历经艰辛的抗癌过程后顺利康复的韩国男星金宇彬，多年来持续透过公益活动回馈社会。他昨天（24日）平安夜再度化身圣诞老人，默默为医院儿童病房的病童送上名牌毛帽及附有亲笔祝福的卡片，期盼孩子们在新的一年都能健康、幸福，暖心举动也随之曝光。
+
+据韩媒报道，有网友昨天在社媒网站晒出金宇彬送给峨山医院儿童病房病童的圣诞礼物。从照片中可见，深蓝色的Polo Ralph Lauren品牌提袋内，装有一顶灰色针织毛帽，帽身绣有经典小熊图案，除了实用又保暖的礼物之外，还附上一张印有金宇彬肖像及签名的圣诞卡片。
+
+金宇彬在卡片上写道：“2027年一定要！只希望你们健康、幸福。将圣诞节的奇迹化作心意送给你们，圣诞快乐！”文末更以“精灵宇彬叔叔”自称，并画上一颗爱心，字里行间流露出对孩子们的关怀。
+
+事实上，这并非金宇彬第一次在圣诞节送暖，自2022年起，他每年都会准备圣诞礼物送给儿童病房的病童，至今已是第5年，他不必亲自现身，仍年复一年默默扮演圣诞老人的角色，盼能为正在与病魔奋战的孩子们带来希望及美好回忆。
+
+此外，金宇彬与女星申敏儿于2025年12月结婚，夫妻俩多年来热心公益，累计捐款金额已超过50亿韩元（约486万6426新元），持续以实际行动传递善意。
+
+標籤：金宇彬、Kim Woo Bin、申敏儿、Shin Min-a
+
+
+---
 ### 圣诞节为什么挂袜子、祝“Merry Christmas”……这些冷知识你知道吗？
 
 *2026-12-25 16:00｜vibes by 8world*
@@ -2361,8 +2379,6 @@ Yasminne也在节目中分享自己现阶段的人生态度，如今的她更重
 本摘要由AI辅助生成，仅供参考
 
 ---
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/photo-collage.png_2.png?w=800&ssl=1&quality=75"></div><p align="center"><em>能源食品价格飙涨 全球多地过“缩水圣诞”</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ls_merry_christmas_01.jpg%3Fitok%3DRoq9Hs6v&q=75"></div><p align="center"><em>（图：Pexels）</em></p>
 
@@ -2399,34 +2415,6 @@ Yasminne也在节目中分享自己现阶段的人生态度，如今的她更重
 如果想寄信给圣诞老人，可以寄到这个地址： Santa Claus，Tähtikuja 1，96930 Arctic Circle ， Finland。
 
 標籤：圣诞2026、圣诞节、Christmas
-
-
----
-### 连续5年化身圣诞老人，金宇彬暖送病童礼物、手写卡片
-
-*2026-12-25 08:35｜vibes by 8world*
-
-摘要：金宇彬24日平安夜为峨山医院儿童病房病童准备圣诞礼物，包括毛帽和亲笔祝福卡，盼孩子们新一年健康、幸福。
-
-卡片上，金宇彬以“精灵宇彬叔叔”署名，写下圣诞祝福；相关礼物照片经网友分享后曝光。
-
-金宇彬自2022年起连续第5年在圣诞节为病童送暖；他与申敏儿也长期投身公益，累计捐款已超过50亿韩元（约486万6426新元）。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-（综合讯）曾罹患鼻咽癌，并历经艰辛的抗癌过程后顺利康复的韩国男星金宇彬，多年来持续透过公益活动回馈社会。他昨天（24日）平安夜再度化身圣诞老人，默默为医院儿童病房的病童送上名牌毛帽及附有亲笔祝福的卡片，期盼孩子们在新的一年都能健康、幸福，暖心举动也随之曝光。
-
-据韩媒报道，有网友昨天在社媒网站晒出金宇彬送给峨山医院儿童病房病童的圣诞礼物。从照片中可见，深蓝色的Polo Ralph Lauren品牌提袋内，装有一顶灰色针织毛帽，帽身绣有经典小熊图案，除了实用又保暖的礼物之外，还附上一张印有金宇彬肖像及签名的圣诞卡片。
-
-金宇彬在卡片上写道：“2027年一定要！只希望你们健康、幸福。将圣诞节的奇迹化作心意送给你们，圣诞快乐！”文末更以“精灵宇彬叔叔”自称，并画上一颗爱心，字里行间流露出对孩子们的关怀。
-
-事实上，这并非金宇彬第一次在圣诞节送暖，自2022年起，他每年都会准备圣诞礼物送给儿童病房的病童，至今已是第5年，他不必亲自现身，仍年复一年默默扮演圣诞老人的角色，盼能为正在与病魔奋战的孩子们带来希望及美好回忆。
-
-此外，金宇彬与女星申敏儿于2025年12月结婚，夫妻俩多年来热心公益，累计捐款金额已超过50亿韩元（约486万6426新元），持续以实际行动传递善意。
-
-標籤：金宇彬、Kim Woo Bin、申敏儿、Shin Min-a
 
 
 ---
@@ -2506,91 +2494,17 @@ Simon D透露，犯人将手机切换成自拍模式，再用胶水固定在住�
 
 
 ---
-### 《才华横溢出新秀》出身艺人疑涉爱情诈骗，被指以发展亲密关系为诱饵索取游戏点卡
-
-*2026-12-24 09:17｜vibes by 8world*
-
-摘要：本地艺人郭鑫被匿名网民指控，称有人冒用其身份，以发展恋爱及亲密关系为承诺，要求购买价值200元的Razer Gold游戏点卡，疑似涉及爱情诈骗。
-
-爆料者指双方于12月16日至21日通过Telegram联系，对方账号名“bryankgx”与郭鑫IG账号相同，但不同于其简介所列Telegram账号；爆料者称已报警。
-
-午言媒体表示已知悉事件并着手调查，同时否认有关指控属实，称若有需要将报案并配合有关当局。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/photo-collage.png_2.png?w=800&ssl=1&quality=75"></div><p align="center"><em>能源食品价格飙涨 全球多地过“缩水圣诞”</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_bryankok_starsearch_noontalk.jpg%3Fitok%3Dn5boWVaI&q=75"></div><p align="center"><em>（图：艺人社交媒体）</em></p>
-
-曾跻身《才华横溢出新秀2019》24强的本地艺人郭鑫，被指以发展恋爱及亲密关系为承诺，要求一名网民购买价值200元的游戏点卡，疑似涉及爱情诈骗。所属经纪公司午言媒体否认有关指控，目前正着手调查此事。
-
-据本地英文媒体AsiaOne报道，一名匿名人士通过电邮爆料，声称一名自称郭鑫的人说服其购买价值200元的Razer Gold游戏点卡，并承诺进一步发展恋爱及亲密关系，最终却没有履行承诺。
-
-根据爆料者提供的Telegram聊天截图，双方于12月16日至21日期间互传信息，自称郭鑫的人使用的账号名称为“bryankgx”，与郭鑫的Instagram账号名称相同。不过，郭鑫在IG个人简介中所附的Telegram账号名称为“Bryankgxlife”。
-
-聊天记录显示，自称郭鑫的人多次要求爆料者交出游戏点卡兑换码，并答应提供WhatsApp号码，以便双方转到该平台继续联系。
-
-当爆料者询问两人是否仍会发生亲密关系时，对方回应：“当然，时机到了就会。”
-
-随后，对方又以工作需要为由催促爆料者交出兑换码，并表达不满。爆料者则质疑对方彻夜打游戏，还谎称点卡是工作所需，试图让自己产生愧疚感。
-
-爆料者交出兑换码后，对方却提出提供英国电话号码，声称自己的WhatsApp账号与经纪人绑定，主要用于处理工作事务。
-
-爆料者坚持索取新加坡电话号码，并指责对方是骗子，称自己交出兑换码近11个小时后，对方仍未兑现承诺，还不断找借口及无视信息。
-
-爆料者声称已就此事报警，并表示将向午言媒体、相关直播销售平台及本地媒体揭露此事。
-
-午言媒体回应询问时表示，公司已知悉有关指控，目前正在调查此事。
-
-公司强调，有关指控并不属实，若有必要，将向警方报案，并与有关当局密切合作。
-
-郭鑫当初参加《才华横溢出新秀2019》踏入演艺圈，目前是午言媒体旗下艺人，同时也是内容创作者及直播主，活跃于社交媒体、时尚及品牌合作领域。
-
-標籤：Bryan Kok、郭鑫、Star Search 2019、才华横溢出新秀
-
-
----
-### 33岁女星平安夜惊传遇害，凶手犯案动机成谜！
-
-*2026-12-25 18:45｜vibes by 8world*
-
-摘要：33岁南非实境秀女星、时尚网红Sbahle Mpisane于12月24日惊传遇害，遗体在约翰尼斯堡Brixton一处非正式聚落附近被发现。
-
-法医初步确认Sbahle Mpisane死于利器刺伤，并非枪击；警方暂未确定案发地点，仍在厘清是否涉及移尸弃置。
-
-警方已约谈一名关键关系人，但尚未逮捕任何人；案件现由豪登省政治谋杀专案小组主导调查，犯案动机未明。
-
-本摘要由AI辅助生成，仅供参考
-
----
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_sbahle_mpisane_01.jpg?w=800&ssl=1&quality=75"></div>
-
-（综合讯）33岁南非实境秀女星、知名时尚网红Sbahle Mpisane昨天（24日）惊传遇害，遗体在约翰尼斯堡一处非正式聚落附近被发现，警方初步确认她是遭利器刺杀身亡。由于案情疑点重重，警方已约谈一名关键关系人，并交由豪登省政治谋杀专案小组（PKTT）接手，实际犯案动机及经过仍待厘清。
-
-根据南非媒体“eNCA”报道，Sbahle Mpisane的遗体于当地时间12月24日清晨，在约翰尼斯堡布里克斯顿（Brixton）斯洛沃非正式聚落附近被发现，当时一名准备上班的路人发现异状后通报警方。
-
-警方副局长Fred Kekana证实，法医初步检查发现她并非遭枪击，而是被利器刺伤，目前也无法确认Sbahle Mpisane是在现场遇害，还是遭人移置弃尸。
-
-警方已针对一名与案件有关的关键关系人进行讯问，但截至今天尚未宣布逮捕任何人，犯案动机也仍不明。由于案件可能涉及更复杂的因素，调查已交由豪登省政治谋杀专案小组主导，并由鉴定人员及犯罪情报单位协助追查。
-
-標籤：Sbahle Mpisane
-
-
----
 ### 王祖贤晒圣诞赏枫美拍，网赞风采不减！
 
 *2026-12-25 18:20｜vibes by 8world*
 
-与前夫相伴22年，Class 95 DJ Yasminne 曝已离婚
+33岁女星平安夜惊传遇害，凶手犯案动机成谜！
 
-圣诞节为什么挂袜子、祝“Merry Christmas”……这些冷知识你知道吗？
+与前夫相伴22年，Class 95 DJ Yasminne 曝已离婚
 
 连续5年化身圣诞老人，金宇彬暖送病童礼物、手写卡片
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_joey_wong_01.jpg.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_joey_wong_01.jpg.jpg%3Fitok%3DgNgOpI63&q=75"></div>
 
 Joey Wong shares Christmas maple-viewing snaps, fans say she's still as radiant as ever
 
@@ -2606,7 +2520,7 @@ After the post surfaced, many netizens left Christmas greetings in the comments 
 
 王祖贤晒出圣诞自拍，视频开头就写道“Merry Christmas、Happy New Year”字样，祝大家圣诞快乐、新年快乐。她所在之处疑似现身美国加州太浩湖畔，只见她披着一头乌黑长发，身穿咖啡色宽松针织毛衣，坐在街边的石墩上，手中把玩着一片红色枫叶。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_joey_wong_02.jpg.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_joey_wong_02.jpg.jpg%3Fitok%3DA8p0t0vz&q=75"></div>
 
 王祖贤将枫叶举到眼前端详，歪头甩甩长发，又把枫叶吹到空中，举手投足颇有昔日银幕上的风采。她还穿梭在山林间，被橘红色的枫叶和绿色针叶林包围，每一格画面都像电影剧照。
 
@@ -2628,25 +2542,23 @@ After the post surfaced, many netizens left Christmas greetings in the comments 
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/photo-collage.png_2.png?w=800&ssl=1&quality=75"></div><p align="center"><em>能源食品价格飙涨 全球多地过“缩水圣诞”</em></p>
-
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_gina_jin_wang_churan_01.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_gina_jin_wang_churan_01.jpg%3Fitok%3DAxQfC0wf&q=75"></div>
 
 （综合讯）中国女星金晨昨天（24日）晚间直播吃火锅，看着手中一盘午餐肉脱口说出“怎么这么像假的，白白的”，不料因“午餐肉”恰好是女星王楚然在综艺《现在就出发4》中的暱称，瞬间引发热议。话题延烧後甚至惊动知名火锅品牌海底捞，大批网友湧入官方账号留言，业者面对媒体询问时强调食材真实可靠。
 
 从流出的直播画面可见，身穿灰色连帽上衣、额前夹着发夹的金晨，一开场便开心喊着“终于开饭了”，随后端起一盘午餐肉端详，皱眉直呼“这午餐肉怎么这么像假的呢，这个，白白的”，接着见留言区气氛沉寂，还笑问观众“你们好安静啊”。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_gina_jin_wang_churan_02.jpg.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_gina_jin_wang_churan_02.jpg.jpeg%3Fitok%3D1bk_clw9&q=75"></div>
 
 由于同一场直播中，金晨才刚反驳网传她“不请自来”录制《现在就出发4》收官，无奈表示团队劝她别再提节目，更反问“我是从石头缝里蹦出来的吗？”敏感时机让评价午餐肉的言论迅速发酵。
 
 据了解，接替成为《现在就出发4》常驻嘉宾的王楚然，因姓名缩写“WCR”与“午餐肉”拼音首字母相同，先前曾在收官长文中主动认领“午餐肉小姐”称号。针对金晨的发言，网友意见分为两派，有人认为只是对食材外观的日常感受，不该过度解读；另一派则质疑艺人不可能不知道这个热梗，在争议节点点名显得意有所指。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_gina_jin_wang_churan_03.jpg.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_gina_jin_wang_churan_03.jpg.jpeg%3Fitok%3DdnymXXML&q=75"></div>
 
 风波一路烧向餐饮业，大批网友湧入海底捞社媒账号留言“有明星质疑你家午餐肉”，甚至有人反串笑亏“对不起品牌方，我家姐姐假假的，所以看啥都假假的”。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_gina_jin_wang_churan_04.jpg.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_gina_jin_wang_churan_04.jpg.jpeg%3Fitok%3DAyzPCUZn&q=75"></div>
 
 中国媒体《蓝鲸新闻》联系海底捞分店及官方客服专线后，业者强调已注意到网络上的不实评论，门市在售的是大颗粒午餐肉，均有严格的供应商审核、各方送检与进货查验，符合食品安全要求、真实可靠。
 
@@ -2670,13 +2582,13 @@ Lisa此前曾与Frédéric Arnault、Blue传出绯闻，前者被猜测已分开
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_lisa_01.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_lisa_01.jpeg%3Fitok%3DV-wbyysN&q=75"></div>
 
 （综合讯）韩国天团BLACKPINK泰籍成员Lisa近年积极拓展个人演艺版图，从歌手、演员到时尚领域皆交出亮眼成绩，一举一动都受到外界关注，近日，她登上节目罕见谈起婚姻观，认了“想早点结婚”，让她的感情状况再次受到关注。
 
 Lisa感情世界始终受到大家好奇，先前曾跟法国精品集团LVMH三公子Frédéric Arnault传绯闻，常常被拍到同框画面，虽然两人都没认爱，但今年上半年就爆出互动减少，彼此社媒也互相取消关注，让 外界猜测已经分手 ，后续Lisa又跟泰国男星、有“泰版车银优”之称的Blue（Pongtiwat Tangwancharoen）传交往，绯闻延烧近一年， 男方才在上个月否认 ，强调自己单身。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_lisa_04.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_lisa_04.jpg%3Fitok%3DQDNv1U8V&q=75"></div>
 
 而她近来登上综艺节目《什么都帮你做－秘书阵》，透露自己虽然认为结婚没有一个特定的时机点，但她希望能够早点结婚，不避讳表示有想像过婚礼场面，也盼望未来结婚的时候，父亲能够牵着她的手走红地毯，一番言论再度引发粉丝讨论。
 
@@ -2699,6 +2611,8 @@ Lisa感情世界始终受到大家好奇，先前曾跟法国精品集团LVMH三
 本摘要由AI辅助生成，仅供参考
 
 ---
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ls_merry_christmas_01.jpg%3Fitok%3DP4WjPnTy&q=75"></div><p align="center"><em>圣诞节为什么挂袜子、祝“Merry Christmas”……这些冷知识你知道吗？</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
@@ -2738,19 +2652,19 @@ AI科技这两年彻底改变了娱乐和创作圈，也让不少以前因为成
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_andy_lau_nicholas_tse_01.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_andy_lau_nicholas_tse_01.jpeg%3Fitok%3DQTdPbAAx&q=75"></div>
 
 （综合讯）刘德华前晚（23日）在香港红馆举行第5场“About Life”演唱会，惊喜邀来谢霆锋担任嘉宾。随着《独自去偷欢》的音乐响起，向来甚少在舞台上跳舞的谢霆锋，竟也开心扭动身体，展现难得一见的活泼一面。两人随后时隔27年再度同台合唱《孤星泪》，掀起一波回忆杀！
 
 谢霆锋也在台上感性忆述，刚出道不久的他于1999年便获刘德华邀请担任演唱会嘉宾，这次特地选唱《孤星泪》，正是为了重温当年的美好回忆。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_andy_lau_nicholas_tse_03.jpg.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_andy_lau_nicholas_tse_03.jpg.jpg%3Fitok%3De6Fx0Kmx&q=75"></div>
 
 见到昔日的后辈，刘德华笑言一时竟不知该说些什么，更翻出一段有趣的陈年往事。原来，当年他与谢贤合作拍摄电视剧《真命天子》时，还曾抱过年仅5岁的谢霆锋！
 
 刘德华感慨，当年谢霆锋担任自己台北演唱会的嘉宾时，还是个战战兢兢的乐坛新人，转眼20多年过去，如今的他已能从容驾驭舞台。一路见证谢霆锋的成长，刘德华也不忘为后辈打气，号召全场观众送上热烈掌声，期盼新一代歌手继续为香港乐坛发光发热。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/20261225_ent_andy_lau_nicholas_tse_02.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F25%2F20261225_ent_andy_lau_nicholas_tse_02.jpeg%3Fitok%3DpZKa1wVR&q=75"></div>
 
 这次邀来谢霆锋见证自己出道45周年，刘德华也当场向对方提出一个约定，希望将来谢霆锋迎来乐坛生涯45周年时，也能邀请自己担任演唱会嘉宾。
 
@@ -2936,8 +2850,6 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/25/photo-collage.png_2.png?w=800&ssl=1&quality=75"></div><p align="center"><em>能源食品价格飙涨 全球多地过“缩水圣诞”</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_hongguo.jpg%3Fitok%3D5646lESi&q=75"></div>
 
 （综合讯）中国短剧平台“红果短剧”近期配合官方加强内容审查，短短1个多月内就拦截、下架高达8.5万部违规微短剧。不过，近日却有不少用户傻眼反映，部分剧集的吻戏、床戏一到关键时刻，画面竟直接切换成“老虎舔兔子”、“河马张嘴”等动物画面，甚至连武打戏都变成广场舞，让大批观众当场出戏！
@@ -2966,7 +2878,7 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 巨塔之后港剧《巨塔之后》由宣萱、陈展鹏、陈炜和刘佩玥领衔主演，钟镇涛、汤镇业、马国明、萧正南特别演出。剧集以心脏外科医生为核心，讲述医疗团队与豪门权势之间的暗涌角力。剧中，宣萱饰演的医生意外卷入豪门阴谋，并与陈展鹏饰演的银行家联手破局。剧情紧扣医疗专业细节，同时结合豪门恩怨与商战博弈，张力十足。除了强大的演员阵容，《巨塔之后》还打造多个紧张刺激的大场面：飞机失事、吊臂坍塌、群医奔走救人……场景震撼逼真，带来极致观感。剧组更远赴布拉格取景，力求呈现电影级质感，堪称年度不容错过的大制作。12月30日起，每逢星期一至五，7.30pm，8频道播出。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_tvhighlights_03.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_tvhighlights_03.png%3Fitok%3D5FvOWxCY&q=75"></div>
 
 港剧《巨塔之后》由宣萱、陈展鹏、陈炜和刘佩玥领衔主演，钟镇涛、汤镇业、马国明、萧正南特别演出。
 
@@ -2976,7 +2888,7 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 12月30日起，每逢星期一至五，7.30pm，8频道播出。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_tvhighlights_01.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_tvhighlights_01.jpg%3Fitok%3DVsJFZzLA&q=75"></div>
 
 双金影后贾静雯与陈靖可领衔主演的都市爱情剧《紫色大丽花》，讲述中年美丽富婆辛丽花（贾静雯饰）的人生看似什么都有，实际上正站在低谷：婚姻破裂，身边还藏着家庭阴谋。她不再是等别人拯救的女主角，而是一个看得懂局、也敢下场的人。
 
@@ -2984,13 +2896,13 @@ Pineapple King’s Cake Infused with Coconut Tea（图：商家提供）
 
 剧中两人各怀心思、彼此试探，辛丽花明知对方另有目的，却仍选择走进这场局。谈及这段复杂的情感关系，贾静雯以“始于欺骗，最终救赎”形容两人之间的情感转折。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_tvhighlights_02.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：Netflix）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_tvhighlights_02.jpg%3Fitok%3DGS-_U06I&q=75"></div><p align="center"><em>（图：Netflix）</em></p>
 
 心理惊悚剧“The Twin”由Jamie Dornan、Mackenzie Davis、Gary Lewis、Iain De Caestecker及 Issy MacDonald主演。
 
 Jamie Dornan一人分饰疏远多年的同卵双胞胎Adam与Lee，Mackenzie Davis饰演Adam的妻子Nicola。当Lee突然回到两人生活，一段纠缠的旧情、一场突发事故与为保护孩子而维持的谎言，把3人推向一周的秘密风暴。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_tvhighlights_04.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：HBO Max）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_tvhighlights_04.jpg%3Fitok%3DowQaZPXF&q=75"></div><p align="center"><em>（图：HBO Max）</em></p>
 
 年度最具话题性的恐怖电影“Obsession”，凭借“愿望成真却逐渐失控”的独特设定，在全球掀起热烈讨论。这部作品以低制作成本，缔造了票房佳绩，并一举拿下西班牙锡切斯奇幻影展3项大奖，成为今年最令人惊艳的恐怖片黑马。
 
@@ -3070,7 +2982,7 @@ Jake Kasdan继续执导，Dwayne Johnson、Jack Black、Kevin Hart及Karen Gilla
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ent_music_lo-ta-yu-concert-2026_01.png?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：演出主办方提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ent_music_lo-ta-yu-concert-2026_01.png%3Fitok%3D58nYaPRo&q=75"></div><p align="center"><em>（图：演出主办方提供）</em></p>
 
 “音乐教父”罗大佑下周（12月29日及30日）将来 新加坡开唱 。从《童年》到《恋曲1990》，他的作品陪伴了几代人成长；但比起舞台上的锋芒，他私下的情感蜕变同样充满戏剧性——年轻时为音乐放弃两段刻骨感情、一度坚持丁克，却在58岁那年老来得女，活出了截然不同的人生下半场。
 
@@ -3080,7 +2992,7 @@ Jake Kasdan继续执导，Dwayne Johnson、Jack Black、Kevin Hart及Karen Gilla
 
 自此，他减少了巡演，在家中自设录音室兼顾创作与陪伴，亲自做早餐、哄睡、唱儿歌，把过去只给音乐的温柔全倾注在女儿身上。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/v20261224_ent_music_lo-ta-yu-concert-2026_02.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2Fv20261224_ent_music_lo-ta-yu-concert-2026_02.png%3Fitok%3D1aeZgv_L&q=75"></div>
 
 如今年过七旬的罗大佑依然保持旺盛的精力与创作力。今年岁末，他将携春龙交响乐团来到新加坡，在滨海艺术中心剧院呈献两场“‘所以明天会更好’罗大佑春龙交响宴”。他早前特意录制视频留下悬念：“为什么叫《所以》？而《所以》，为什么又和《明天会更好》放在一起？”届时，答案自有分晓。
 
@@ -3132,7 +3044,7 @@ MV邀来导演余静萍掌镜，延续一镜到底的拍摄概念，别出心裁
 
 材料：金瓜泥/120g斑兰汁/110ml木薯粉/70g粘米粉A/30g盐A/3g浓椰奶/100ml蔗糖/80g盐B/3g清水/100ml木薯粉/90g粘米粉B/20g做法：1. 金瓜去皮、去籽，切成小块，放入蒸锅蒸至软熟。取出后趁热压成细腻的金瓜泥（120g），放凉备用。2. 取适量新鲜斑兰叶，洗净后剪成小段，加入清水用搅拌机打碎。过滤取110ml斑兰汁备用。3. 准备一个大碗，加入木薯粉、粘米粉A及盐A。倒入斑兰汁和浓椰奶，充分搅拌至没有粉粒。将粉浆过筛，让质地更加细滑。将斑兰粉浆平均分成两份。4. 将金瓜泥、蔗糖及盐B放入大碗，搅拌均匀。加入浓椰奶及清水，继续搅拌。加入木薯粉和粘米粉B，充分混合至顺滑。最后过筛，确保粉浆细腻，没有颗粒。5. 准备一个适合的蒸盘，底部抹上一层薄薄的食用油。蒸锅水煮滚后，将第一份斑兰粉浆搅拌均匀，倒入蒸盘。以大火蒸约8分钟，直到表面基本凝固。6. 将金瓜粉浆再次搅拌均匀，慢慢倒在已经凝固的斑兰层上。继续以大火蒸约12分钟，直到金瓜层凝固（倒入时动作轻柔，避免破坏底层）。7. 将剩下的斑兰粉浆再次搅拌均匀，轻轻倒在金瓜层上。继续以大火蒸约15分钟，直到整块糕完全熟透。8. 蒸好后取出，放在一旁自然冷却（一定要等糕点完全冷却）、定型后才脱模切块。切刀可以抹少许食用油，切出来的边缘会更加整齐漂亮。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_food_steamed-pandan-pumpkin-cake-recipe.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_food_steamed-pandan-pumpkin-cake-recipe.jpeg%3Fitok%3DA4_9pd34&q=75"></div>
 
 （食谱、图：Mr. Peter Cooking Show FB）
 
@@ -3332,7 +3244,7 @@ Wok Hei Lager推介派对 日期： 2027年1月24日（星期日） 时间： 5p
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/23/20261223_ls_lifetips_quiz-last-minute-change-of-plans-would-you-inform-the-restaurant_01_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>（图：Pexels）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F23%2F20261223_ls_lifetips_quiz-last-minute-change-of-plans-would-you-inform-the-restaurant_01_0.jpg%3Fitok%3DzdjYKBU3&q=75"></div><p align="center"><em>（图：Pexels）</em></p>
 
 假设你已提前订好餐厅、预留了座位，但临近用餐时突然改变主意不想去了。
 
@@ -3370,7 +3282,7 @@ A. 主动通知餐厅取消，避免店家白白留位。 B. 不通知，反正�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_km.jpg%3Fitok%3DGdxeDAlC&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/22/20261222_ls_lifetips_quiz-are-you-a-creature-of-habit-or-an-adventurous-eater.jpeg?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_lifetips_quiz-are-you-a-creature-of-habit-or-an-adventurous-eater.jpeg%3Fitok%3DtubeLxVw&q=75"></div>
 
 站在杂菜饭档口前，有些人会用眼睛扫过整排菜色，最后还是点回那几样最熟悉、最爱吃的；有些人却喜欢每天换花样，什么都想试一试，吃饭也要寻求新鲜感。
 
@@ -3410,23 +3322,23 @@ A. 主动通知餐厅取消，避免店家白白留位。 B. 不通知，反正�
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming1a.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年事业爱情丰收，杨明形容这是相当开心、收获丰富的一年。（图：李宛纹）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming1a.jpg%3Fitok%3Dt9M7ZWFM&q=75"></div><p align="center"><em>2026年事业爱情丰收，杨明形容这是相当开心、收获丰富的一年。（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming2.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>杨明目前在演艺工作与餐饮事业之间两边奔波。（图：李宛纹）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming2.jpg%3Fitok%3DdN-v8j02&q=75"></div><p align="center"><em>杨明目前在演艺工作与餐饮事业之间两边奔波。（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming3.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>杨明12月22日快闪新山Sutera巡店！（图：李宛纹）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming3.jpg%3Fitok%3D3FP_c7fw&q=75"></div><p align="center"><em>杨明12月22日快闪新山Sutera巡店！（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>杨明在店里跟粉丝顾客合照、聊天。（图：李宛纹）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming4.jpg%3Fitok%3D7rTI5cgX&q=75"></div><p align="center"><em>杨明在店里跟粉丝顾客合照、聊天。（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming5.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>杨明最喜欢吃叉烧，还说是叉烧养大他的！（图：李宛纹）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming5.jpg%3Fitok%3D7wuLgSDA&q=75"></div><p align="center"><em>杨明最喜欢吃叉烧，还说是叉烧养大他的！（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming6.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>黑胡椒烧鸭（图：李宛纹）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming6.jpg%3Fitok%3DJ43emN_k&q=75"></div><p align="center"><em>黑胡椒烧鸭（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming7.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>双拼（烧鸡/白斩鸡）（图：李宛纹）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming7.jpg%3Fitok%3DUE1wlJQ6&q=75"></div><p align="center"><em>双拼（烧鸡/白斩鸡）（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming8.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>黯然销魂叉烧（图：李宛纹）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming8.jpg%3Fitok%3DT4JbA9Qn&q=75"></div><p align="center"><em>黯然销魂叉烧（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_yangming9.jpg?w=800&ssl=1&quality=55"></div><p align="center"><em>丰六道进驻Sutera潮六鲜鸡煲牛肉火锅，以联营模式扩展烧腊供应。（图：李宛纹）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_yangming9.jpg%3Fitok%3DjOkD2CL7&q=70"></div><p align="center"><em>丰六道进驻Sutera潮六鲜鸡煲牛肉火锅，以联营模式扩展烧腊供应。（图：李宛纹）</em></p>
 
 香港艺人杨明除了活跃于演艺圈，近年来也积极发展餐饮事业。由他参与创办的丰六道烧腊铺从吉隆坡起步后逐步拓展版图，如今更将香港风味烧腊带到新山，进驻Sutera潮六鲜鸡煲牛肉火锅，以联营模式扩展烧腊供应。
 
@@ -3472,17 +3384,17 @@ Sunway Puteri Hills主打户外体验，可看海边灯饰、扭蛋屋，集齐3
 
 ---
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_bigbox03.jpg?w=800&ssl=1&quality=35"></div><p align="center"><em>圣诞亮灯仪式邀请了网络人气歌手Bell玲惠来演唱（图：李宛纹）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox03.jpg%3Fitok%3DNeGeNRwS&q=35"></div><p align="center"><em>圣诞亮灯仪式邀请了网络人气歌手Bell玲惠来演唱（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_bigbox06.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Sunway Big Box消费满RM350可兑换限定徽章。（图：李宛纹）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox06.jpg%3Fitok%3DxBO0RDUH&q=75"></div><p align="center"><em>Sunway Big Box消费满RM350可兑换限定徽章。（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_bigbox01.jpg?w=800&ssl=1&quality=55"></div><p align="center"><em>这里是HAPIDANBUI圣诞音乐节的必来打卡点（图：李宛纹）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox01.jpg%3Fitok%3Dcrp_1-cS&q=65"></div><p align="center"><em>这里是HAPIDANBUI圣诞音乐节的必来打卡点（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_bigbox02.jpg?w=800&ssl=1&quality=65"></div><p align="center"><em>小小圣诞市集，主要售卖面包、小饼干、冰淇淋和宠物零食（图：李宛纹）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox02.jpg%3Fitok%3Di27hJ2Iz&q=75"></div><p align="center"><em>小小圣诞市集，主要售卖面包、小饼干、冰淇淋和宠物零食（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_bigbox04.jpg?w=800&ssl=1&quality=65"></div><p align="center"><em>HAPIDANBUI带来不一样的圣诞气氛（图：李宛纹）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox04.jpg%3Fitok%3D9B1lISmm&q=75"></div><p align="center"><em>HAPIDANBUI带来不一样的圣诞气氛（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_bigbox05.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>HAPIDANBUI是三丽鸥（Sanrio）于2020年 推出的六人男子偶像企划组合，主打用轻松治愈的氛围给粉丝打气（图：李宛纹）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_bigbox05.jpg%3Fitok%3DWr2fJHs4&q=75"></div><p align="center"><em>HAPIDANBUI是三丽鸥（Sanrio）于2020年 推出的六人男子偶像企划组合，主打用轻松治愈的氛围给粉丝打气（图：李宛纹）</em></p>
 
 这个圣诞节，Sunway City Iskandar Puteri把HAPIDANBUI Sanrio 6大角色带来新山了！这次的主题是HAPIDANBUI圣诞音乐节，是那种很不一样的圣诞气氛，活动到12月27日。
 
@@ -3492,31 +3404,31 @@ HAPIDANBUI是Sanrio于2020年推出的6人男子偶像企划组合，主打用�
 
 来这里看HAPIDANBUI海边灯饰和可爱的扭蛋屋，白天和晚上景观大不同。集齐3个印章，可以免费换取Gelato冰淇淋，也有限量周边可以兑换。
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_puterihills03.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>这里的餐厅都是独栋山坡式设计（图：李宛纹）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills03.jpg%3Fitok%3DzZMZdwcq&q=75"></div><p align="center"><em>这里的餐厅都是独栋山坡式设计（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_puterihills04.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>大家熟悉的连锁南洋餐厅福气安康“升级”为Makan Makan by Hock Kee（图：李宛纹）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills04.jpg%3Fitok%3DlrwDSCWx&q=75"></div><p align="center"><em>大家熟悉的连锁南洋餐厅福气安康“升级”为Makan Makan by Hock Kee（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_puterihills05.jpg?w=800&ssl=1&quality=60"></div><p align="center"><em>来这里有一种远离城市繁忙节奏的感觉（图：李宛纹）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills05.jpg%3Fitok%3Dl1QH9BoM&q=70"></div><p align="center"><em>来这里有一种远离城市繁忙节奏的感觉（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_puterihills06.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>小小跨年市集，摊位不多但是有特色（图：李宛纹）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills06.jpg%3Fitok%3DYKygQ83q&q=75"></div><p align="center"><em>小小跨年市集，摊位不多但是有特色（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_puterihills08.jpg?w=800&ssl=1&quality=65"></div><p align="center"><em>随便逛会出其不意看到圣诞惊喜摆设（图：李宛纹）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills08.jpg%3Fitok%3DsuslO6xy&q=70"></div><p align="center"><em>随便逛会出其不意看到圣诞惊喜摆设（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_puterihills07.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>领取免费固本可以到Photobooth拍即时照片（图：李宛纹）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills07.jpg%3Fitok%3DtK4kq89h&q=75"></div><p align="center"><em>领取免费固本可以到Photobooth拍即时照片（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_puterihills09.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>不喜欢太热闹，可以考虑来这里跨年倒数和看烟花（图：李宛纹）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills09.jpg%3Fitok%3DcYdDOmim&q=75"></div><p align="center"><em>不喜欢太热闹，可以考虑来这里跨年倒数和看烟花（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_puterihills10.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>HAPIDANBUI圣诞音乐节活动到12月27日（图：李宛纹）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills10.jpg%3Fitok%3D0qkaL5uV&q=75"></div><p align="center"><em>HAPIDANBUI圣诞音乐节活动到12月27日（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_puterihills11.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>可爱的扭蛋屋（图：李宛纹）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills11.jpg%3Fitok%3DG3THhGOU&q=75"></div><p align="center"><em>可爱的扭蛋屋（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_puterihills12.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>来这里看HAPIDANBUI海边灯饰（图：李宛纹）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills12.jpg%3Fitok%3Dgx70Me46&q=75"></div><p align="center"><em>来这里看HAPIDANBUI海边灯饰（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_puterihills13.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>集齐3个印章，可以免费换取Gelato冰淇淋（图：李宛纹）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills13.jpg%3Fitok%3DFQ4DqaYW&q=75"></div><p align="center"><em>集齐3个印章，可以免费换取Gelato冰淇淋（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_puterihills01.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>Sunway Puteri Hills今年8月才正式开放（图：李宛纹）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills01.jpg%3Fitok%3D9C0Uli4E&q=75"></div><p align="center"><em>Sunway Puteri Hills今年8月才正式开放（图：李宛纹）</em></p>
 
-<div align="center"><img src="https://i0.wp.com/dam.mediacorp.sg/image/upload/8world/images/2026/12/24/20261224_ls_puterihills02.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>这家泰国餐厅的最大特色就是在店外停放了一辆可爱古董车（图：李宛纹）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F24%2F20261224_ls_puterihills02.jpg%3Fitok%3DTzD34EMf&q=75"></div><p align="center"><em>这家泰国餐厅的最大特色就是在店外停放了一辆可爱古董车（图：李宛纹）</em></p>
 
 今年8月才正式开放的 Sunway Puteri Hills，最近成为新山值得探索的休闲新地标。这里与一般购物商场很不一样，占地超过10英亩，采用独栋山坡式设计，集合餐厅、咖啡馆及休闲空间。这里最大的特色，就是一边可以眺望柔佛海峡及对岸新加坡方向的海景，另一边则能俯瞰 Jeffrey Cheah Circuit 赛车场景观。无论是吃饭、喝咖啡，还是沿着山坡散步，都有一种远离城市繁忙节奏的感觉。
 
@@ -3531,3 +3443,37 @@ Cheval Café Bar & Bistro、Made on Monday、a’rest Cafe、Kaetsu、Makan Maka
 重头戏当然是午夜倒数！大家可以在 Circuit Dynamic Area 欣赏独特赛车场景下的烟花秀，一起倒数迎接2027年。相比人挤人的大型跨年场地，Sunway Puteri Hills 多了一份山海景观与休闲氛围。想找一个可以吃美食、听音乐、逛市集，又能看烟花的跨年地点，这里或许是不错的选择。
 
 標籤：Sunway Puteri Hills、Sunway City Iskandar Puteri、HAPIDANBUI、Sanrio、圣诞2026
+
+
+---
+### 新柔RTS Link票价出炉！新加坡到新山$9 、反方向RM9 ，车程约5分钟
+
+*2026-12-22 17:54｜吴淑慧*
+
+摘要：RTS Operations公布新柔地铁（RTS Link）票价：从兀兰北站到武吉查卡站，单程新币$9；反方向则为RM9（约新币$2.79）。
+
+车费按出发国家的货币收取，标准单程票价依据乘客量研究、财务模型和预估需求制定。
+
+RTS每天6am至12am运行，单程约5分钟，无需提前订票或划位，可经闸门直接付费，也能用应用程式、网站或售票机购票。
+
+本摘要由AI辅助生成，仅供参考
+
+---
+
+33岁女星平安夜惊传遇害，凶手犯案动机成谜！
+
+与前夫相伴22年，Class 95 DJ Yasminne 曝已离婚
+
+连续5年化身圣诞老人，金宇彬暖送病童礼物、手写卡片
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F02%2F05%2F20260205_vibes_byline_sh.jpg%3Fitok%3DD5ZWCRl1&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fdam.mediacorp.sg%2Fimage%2Fupload%2F8world%2Fimages%2F2026%2F12%2F22%2F20261222_ls_rts-link-1.jpg%3Fitok%3DOfYbd12f&q=75"></div>
+
+新柔地铁（RTS Link）票价正式公布！从新加坡兀兰北站（Woodlands North）到新山武吉查卡站（Bukit Chagar），单程票价为新币$9；从新山到新加坡则为RM9（约新币$2.79）。
+
+RTS Operations今天（22日）发文告说，票价按出发国家的货币收费，标准单程票价是根据乘客量研究和财务模型，并考虑预计乘客需求后定下。公司也表示会致力于提供安全、可靠和可持续的跨境铁路服务。
+
+RTS每天从6am运行至12am，往返武吉查卡站和兀兰北站，车程约5分钟，不需要提前订票或划位。你可以选择在自动闸门直接付费，或通过RTS Link应用程式和网站购票，也可以在车站的售票机买票。
+
+標籤：新柔地铁、RTS Link

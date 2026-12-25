@@ -888,7 +888,7 @@ MyGoPen 利用圖片反搜工具「Google Lens」進行搜索，發現、等媒�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjczWUwpWAZOCgrTVy1Gbv3kV3I4vhKItw-EGoPM7gndFF-R0jCskx_L33M9w79ampO3EjecPgfe3DS2112v3X1UAHP3zMuS_Z8Kflxc0U4x3aPz4WRayW5GtFa4RIOhyQFeQPPhoNuy6BX5dh6OlXVEv_wXKLaOlKRyLf9mnW53DBZZXlkr71DrWPlCow%2Fs1600%2F%25E6%2588%25AA%25E5%259C%2596%25202026-12-14%2520%25E6%25B8%2585%25E6%2599%25A87.54.50-stamped.png&q=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhY3bMBF-JE1_vMK7yw5bk1FOgGRPCkQ2n-Eqww2gta_dmtX6FrUAZLXdG6TAQqCfUikK3ePKh_yLV52umyGBW_J0xh5uMM3wlskvoaK2cSn2soK9IC1KPnUtZp29sZwjj_wIbRx1yV2YnYLZUdbmcSUgMNxDSTf1tGyKpEPF3EUFCzwxCZG9w2Th50V5o%2Fs1600%2Fclipboard.jpeg&q=1"></div><p align="center"><em>網傳梁傑財命案相關說法的社群貼文截圖</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEhY3bMBF-JE1_vMK7yw5bk1FOgGRPCkQ2n-Eqww2gta_dmtX6FrUAZLXdG6TAQqCfUikK3ePKh_yLV52umyGBW_J0xh5uMM3wlskvoaK2cSn2soK9IC1KPnUtZp29sZwjj_wIbRx1yV2YnYLZUdbmcSUgMNxDSTf1tGyKpEPF3EUFCzwxCZG9w2Th50V5o%2Fs1600%2Fclipboard.jpeg&q=75"></div><p align="center"><em>網傳梁傑財命案相關說法的社群貼文截圖</em></p>
 
 根據網傳訊息所附連結，可以找到痞客邦「」於 2026 年 12 月 9 日發布的文章，內容聲稱 11 月 25 日發生在美國紐約的中國廚師梁傑財慘案，至今仍未見家屬赴美奔喪，且火速同意捐贈器官，懷疑這起事件背後另有隱情。MyGoPen ，例如聲稱 2025 年發生的北捷踹人、花蓮光復滅鄉與美國 Kirk 刺殺事件存在關聯性等，內容夾雜許多個人觀點，暫不在本次查核範疇內。回到傳言本身，梁傑財之死是真實發生的案件，包括（Reuters）、（AP）等國際通訊社，國外媒體如 、，台灣媒體如、、等，也都有發布相關報導，可以得知這起案件並非地方性命案，而是全球媒體皆有報導。於 12 月 9 日發布公開聲明，悼念梁傑財之死，美國總統也有親自回覆對於這起案件的看法，紐約市長（Zohran Kwame Mamdani）也在 X 上發文，表示川普已批准梁傑財家屬與兒子赴美的簽證請求，一共有 （來自中國大陸、台灣、委內瑞拉）將到美國處理後事。至於捐贈器官一事，根據 、 等媒體報導，梁傑財於 12 月 4 日去世，，並希望「這場悲劇能成為他人的指路明燈，透過對素未謀面的陌生人，做出最後的慷慨之舉，從表哥的死中找到意義。」總結來說，網傳訊息出自陰謀論文章，各大通訊社與外媒皆有報導梁傑財之死，而他過世後捐贈器官是家屬的決定，傳言提及的各項指控，沒有事實依據。
 
@@ -1034,7 +1034,7 @@ LINE 可依條款使用你傳到 LINE 相簿的新舊照片、影片和附帶的
 
 網傳新聞報導，標題將「不值得為台灣開戰」與「僅 11% 美選民支持出兵保台」並列，引發社群討論。查核發現，該份 YouGov 原始民調其實有 77% 受訪者支持某種形式的援台方案（包含外交與經濟措施、軍援不派兵及派兵三項合計，另有 23% 不確定）；至於 11% 則是「即使會與中國開戰也要出兵」這個最高門檻選項的比例。此外，「不值得」僅為單一受訪者的看法，不能當成民調對整體選民意見的結論。網傳報導標題去脈絡化的下標方式，容易造成讀者誤導。
 
-<div align="center"><img src="https://i0.wp.com/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtlvm2gQOuUYHe_WEWLcJHk37u-lbEM7hEwyFbMD11_SlzQRcDYg40OndZePg_6hERH9Tm96bUOrh4i03qwa9YbNvlFzkGF8Cwe5nz4fmFhb7X35AzkTmlvbgqAzV96zF2G3FQ-x_Bk-8MwTPQyk7oB8BImFW7hnrKuZH1PGBw0MsbFZLGxI1LozdpSNw/s1600/social-cover-1796729390050.png?w=800&ssl=1&quality=1"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fb%2FR29vZ2xl%2FAVvXsEjtlvm2gQOuUYHe_WEWLcJHk37u-lbEM7hEwyFbMD11_SlzQRcDYg40OndZePg_6hERH9Tm96bUOrh4i03qwa9YbNvlFzkGF8Cwe5nz4fmFhb7X35AzkTmlvbgqAzV96zF2G3FQ-x_Bk-8MwTPQyk7oB8BImFW7hnrKuZH1PGBw0MsbFZLGxI1LozdpSNw%2Fs1600%2Fsocial-cover-1796729390050.png&q=75"></div>
 
 民調顯示「不值得為台灣開戰」？11% 是怎麼問出來的？
 

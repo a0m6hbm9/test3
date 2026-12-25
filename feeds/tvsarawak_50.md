@@ -212,27 +212,27 @@ Menteri di Jabatan Perdana Menteri (Wilayah Persekutuan) Hannah Yeoh turut mengu
 
 
 ---
-### Perpaduan, keharmonian rakyat Sarawak terserlah sempena Krismas
+### 15 saman dikeluarkan dalam Operasi Kenderaan Perdagangan
 
-*2026-12-24 11:36｜Atikah Norman*
+*2026-12-24 14:22｜TVS*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-15.59.43.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/NOOOOO-WATERMARK-2026-12-24T183928.573.jpg?w=800&ssl=1&quality=75"></div>
 
-KUCHING, 24 Dis: Sambutan Hari Krismas mencerminkan semangat perpaduan dan keharmonian dalam kalangan rakyat Sarawak yang hidup bersama dalam suasana saling menghormati meskipun terdiri daripada pelbagai kaum, agama dan budaya.
+BAU, 24 Dis: Sebanyak 15 saman dikeluarkan atas pelbagai kesalahan lalu lintas dalam Operasi Kenderaan Perdagangan sempena musim perayaan Krismas yang dijalankan Bahagian Siasatan dan Penguatkuasaan Trafik (BSPT) Ibu Pejabat Polis Daerah (IPD) Bau.
 
-Yang di-Pertua Negeri Sarawak, Tun Pehin Sri Dr Wan Junaidi Tuanku Jaafar berkata, kekuatan Sarawak terletak pada keupayaan rakyatnya menerima perbezaan, menghargai tradisi masing-masing serta bersama-sama meraikan perayaan.
+Ketua Polis Daerah Bau, Superintendan Mohd Haide A. Rahman berkata, operasi yang berlangsung dari jam 12.30 tengah hari hingga 2 petang semalam itu melibatkan pemeriksaan terhadap 32 kenderaan dan 35 individu di sekitar Jalan Pekan Bau, Jalan Bau-Kuching serta Jalan Bau-Lundu.
 
-“Semangat kebersamaan itu merupakan identiti yang sekian lama menjadi pegangan rakyat Sarawak dan perlu terus dipelihara sebagai tanggungjawab bersama bagi memastikan keharmonian itu kekal sehingga generasi akan datang,” ujar beliau menerusi satu kenyataan hari ini.
+“Seramai empat pegawai dan anggota BSPT IPD Bau terlibat dalam operasi berkenaan menerusi rondaan serta pemeriksaan di lokasi yang ditetapkan.
 
-Dalam pada itu, beliau turut menyifatkan Krismas sebagai kesempatan untuk menghayati nilai kebaikan, belas ihsan, kemurahan hati dan sikap mengambil berat terhadap orang lain dalam usaha membina masyarakat yang prihatin serta inklusif.
+“Sebanyak 15 saman dikeluarkan atas pelbagai kesalahan lalu lintas, termasuk kesalahan membabitkan motosikal dan kenderaan perdagangan,” katanya dalam kenyataan hari ini.
 
-Sehubungan itu, beliau berharap semangat muhibah, persefahaman dan sikap saling menghormati terus memperkukuh hubungan dalam kalangan rakyat demi mengekalkan keamanan dan kemakmuran Sarawak.
+Katanya, sepanjang operasi dijalankan, keadaan dilaporkan terkawal dengan cuaca baik dan tiada sebarang kejadian tidak diingini berlaku.
 
-Di samping itu, Tun Wan Junaidi mengingatkan orang ramai supaya sentiasa berwaspada dan mematuhi peraturan keselamatan jalan raya ketika dalam perjalanan untuk bertemu keluarga dan sahabat handai sepanjang musim perayaan.
+“Sempena musim perayaan Krismas, polis turut menasihatkan pengguna jalan raya supaya merancang perjalanan lebih awal, mematuhi had laju, memastikan kenderaan berada dalam keadaan baik serta tidak memandu ketika mengantuk atau di bawah pengaruh alkohol.
 
-Beliau turut merakamkan penghargaan kepada anggota keselamatan, pegawai penguat kuasa dan petugas perkhidmatan penting yang terus menjalankan tugas sepanjang musim perayaan bagi menjaga keselamatan serta ketenteraman awam.
+“Pemandu kenderaan perdagangan juga diingatkan supaya memastikan muatan dibawa dengan selamat dan tidak melebihi had yang dibenarkan,” ujarnya.
 
-Tun Wan Junaidi bersama Toh Puan Datuk Patinggi Fauziah Mohd Sanus dan keluarga turut mengucapkan Selamat Hari Krismas kepada seluruh penganut Kristian, khususnya di Sarawak, sekali gus berharap perayaan itu membawa kegembiraan, kedamaian dan kebahagiaan kepada semua yang meraikannya. – TVS
+Polis mengingatkan orang ramai bahawa keselamatan jalan raya merupakan tanggungjawab bersama demi memastikan setiap perjalanan berakhir dengan selamat.-TVS
 
 
 ---
@@ -300,7 +300,7 @@ Tun Wan Junaidi bersama Toh Puan Datuk Patinggi Fauziah Mohd Sanus dan keluarga 
 
 *2026-12-24 10:55｜Mui Chin Tay*
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-TVS-PERUTUSANKRISMAS-ABANGJOHARITUNOPENG-01.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-TVS-PERUTUSANKRISMAS-ABANGJOHARITUNOPENG-01.jpg&q=75"></div>
 
 （古晋24日讯）砂总理拿督巴丁宜丹斯里阿邦佐哈里指出，随着越来越多跨国企业进驻砂各领域，不仅进一步提升了砂投资吸引力，也为经济发展注入新动力。
 
@@ -370,6 +370,34 @@ Tun Wan Junaidi bersama Toh Puan Datuk Patinggi Fauziah Mohd Sanus dan keluarga 
 
 
 ---
+### Kesetiaan kepada raja dan negara perlu atasi kepentingan politik - Penganalisis
+
+*2026-12-24 14:46｜Bernama*
+
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2024/01/PIXX-20240131-BERNAMA-ISTANANEGARA-01.jpg?w=800&ssl=1&quality=75"></div>
+
+KUALA LUMPUR, 24 Dis: Prinsip Kesetiaan kepada Raja dan Negara perlu terus menjadi pegangan setiap pemimpin serta parti politik khususnya ketika Malaysia berdepan perkembangan yang memerlukan kebijaksanaan selain kematangan kepimpinan demi menjamin kestabilan.
+
+Penganalisis Politik dan Perunding Media Datuk Anbumani Balan berkata titah Yang di-Pertuan Agong Sultan Ibrahim mengenai kepentingan kestabilan Malaysia serta kesinambungan pentadbiran perlu difahami dalam konteks tanggungjawab bersama untuk memelihara kedaulatan institusi negara.
+
+Beliau berkata kesetiaan kepada Raja dan Negara bukan sekadar ungkapan dalam Rukun Negara sebaliknya ialah prinsip asas yang perlu diterjemahkan melalui tindakan, sikap serta tanggungjawab setiap individu khususnya ketika berdepan krisis politik.
+
+“Kesetiaan kepada Raja dan Negara tidak seharusnya bersifat selektif atau dipengaruhi kepentingan politik… Yang di-Pertuan Agong ialah institusi berperlembagaan yang perlu dihormati oleh semua pihak.
+
+“Apabila Seri Paduka Baginda menyampaikan titah berkaitan kestabilan negara, semua pemimpin perlu mengambil perhatian dan menilai tanggungjawab masing-masing terhadap kepentingan rakyat serta negara… ini bukan kali pertama negara berhadapan dengan situasi seperti ini,” menurutnya dalam kenyataan hari ini.
+
+Anbumani mengulas titah Seri Paduka Baginda hari ini agar semua Menteri dan Timbalan Menteri kekal dalam pentadbiran Kerajaan Persekutuan bagi mengelakkan ketidaktentuan politik sekali gus memastikan pentadbiran sedia ada dapat meneruskan penggal sehingga tamat tempoh ditetapkan.
+
+Beliau berkata dalam sistem demokrasi berparlimen, perbezaan pandangan dan persaingan politik ialah perkara biasa namun ia tidak seharusnya menyebabkan prinsip kesetiaan kepada institusi Raja-Raja Melayu serta kepentingan negara diketepikan.
+
+Menyentuh mengenai perkembangan politik semasa susulan keputusan Barisan Nasional menarik sokongan terhadap Kerajaan Perpaduan, Anbumani berkata semua pihak perlu membezakan antara pendirian politik parti dengan tanggungjawab yang lebih besar terhadap negara.
+
+Beliau turut menegaskan bahawa titah Yang di-Pertuan Agong sewajarnya menjadi ruang muhasabah kepada semua pemimpin untuk mengamalkan politik yang lebih matang, berhemah dan bertanggungjawab.
+
+“Raja dan negara adalah asas penyatuan rakyat Malaysia… kita mungkin berbeza dari segi kaum, agama, ideologi dan fahaman politik tetapi kesetiaan kepada Raja dan Negara perlu menyatukan kita,” katanya. -TVS
+
+
+---
 ### 砂元首：公仆须坚守廉正 提升行政效率
 
 *2026-12-24 10:36｜Wee Sing Chia*
@@ -422,7 +450,7 @@ Tun Wan Junaidi bersama Toh Puan Datuk Patinggi Fauziah Mohd Sanus dan keluarga 
 
 历经岁月洗礼，碳山观音堂不仅是善信寄托信仰的场所，也承载着古晋华人社会的历史记忆与文化情怀。庙内珍藏的古老文物，更为后人认识传统宗教文化与民间信仰，提供了珍贵历史线索。
 
-<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-4.28.32-PM-1.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>方文祥展示碳山观音堂珍藏的一对古老木块雕刻符咒刻印板。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FWhatsApp-Image-2026-12-24-at-4.28.32-PM-1.jpeg&q=75"></div><p align="center"><em>方文祥展示碳山观音堂珍藏的一对古老木块雕刻符咒刻印板。</em></p>
 
 
 ---
@@ -430,7 +458,7 @@ Tun Wan Junaidi bersama Toh Puan Datuk Patinggi Fauziah Mohd Sanus dan keluarga 
 
 *2026-12-24 10:31｜Wee Sing Chia*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-TVS-PERUTUSANKRISMAS-TYT-01.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-TVS-PERUTUSANKRISMAS-TYT-01.jpg?w=800&ssl=1&quality=75"></div>
 
 （古晋24日讯）砂元首敦旺朱乃迪促请砂人民积极提升科技能力，掌握专业技能，并拥有自主知识产权，确保科技发展所创造的经济价值，不再由他人掌控。
 
@@ -452,7 +480,7 @@ Tun Wan Junaidi bersama Toh Puan Datuk Patinggi Fauziah Mohd Sanus dan keluarga 
 
 *2026-12-24 09:17｜Jeeridyne*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs3.tvstv.my%2Fwp-content%2Fuploads%2F2026%2F12%2FPIXX-20261224-KUCHING-TVS-MBKS-BOMBA.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/s3.tvstv.my/wp-content/uploads/2026/12/PIXX-20261224-KUCHING-TVS-MBKS-BOMBA.jpg?w=800&ssl=1&quality=75"></div>
 
 （古晋24日讯）古晋南市市政局捐赠5台链锯予砂消拯局，以加强消拯人员处理市区树木倒塌事故及清除危险树枝的能力，进一步保障民众安全。
 

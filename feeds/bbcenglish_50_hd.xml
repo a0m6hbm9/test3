@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-25T11:20:47+00:00</updated>
+  <updated>2026-12-25T12:21:04+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -13,22 +13,22 @@
   <entry>
     <id>https://www.bbc.co.uk/news/articles/crz66j8wze87o</id>
     <title>Camilla misses traditional service at Sandringham due to flu</title>
-    <updated>2026-12-25T11:20:47+00:00</updated>
+    <updated>2026-12-25T11:27:05+00:00</updated>
     <content type="html"><![CDATA[<p>Buckingham Palace says Queen Camilla has been advised by doctors to prioritise rest as she recovers.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/crz66j8wze87o"/>
     <summary>Buckingham Palace says Queen Camilla has been advised by doctors to prioritise rest as she recovers.</summary>
-    <published>2026-12-25T11:20:47+00:00</published>
+    <published>2026-12-25T11:27:05+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6eww2r589vzo</id>
-    <title>Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds</title>
-    <updated>2026-12-25T09:57:25+00:00</updated>
-    <content type="html"><![CDATA[<p>The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.
+    <title>Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it</title>
+    <updated>2026-12-25T12:09:52+00:00</updated>
+    <content type="html"><![CDATA[<p>Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/c6eww2r589vzo"/>
-    <summary>The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.</summary>
-    <published>2026-12-25T09:57:25+00:00</published>
+    <summary>Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.</summary>
+    <published>2026-12-25T12:09:52+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cmd77n2q87qno</id>
@@ -41,14 +41,24 @@
     <published>2026-12-24T20:56:02+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cmkggzp653n9o</id>
-    <title>'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling</title>
-    <updated>2026-12-24T22:28:24+00:00</updated>
-    <content type="html"><![CDATA[<p>Alex Millington-Cotes describes the "very emotional" moment he sees the explorer during a visit on Wednesday.
+    <id>https://www.bbc.co.uk/weather/articles/cq74482xkpgzo</id>
+    <title>UK records its mildest Christmas Day morning on record</title>
+    <updated>2026-12-25T10:48:04+00:00</updated>
+    <content type="html"><![CDATA[<p>After the mildest Christmas morning on record, more temperature records are at risk on Christmas Day, as Simon King explains
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cmkggzp653n9o"/>
-    <summary>Alex Millington-Cotes describes the "very emotional" moment he sees the explorer during a visit on Wednesday.</summary>
-    <published>2026-12-24T22:28:24+00:00</published>
+    <link href="https://www.bbc.co.uk/weather/articles/cq74482xkpgzo"/>
+    <summary>After the mildest Christmas morning on record, more temperature records are at risk on Christmas Day, as Simon King explains</summary>
+    <published>2026-12-25T10:48:04+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/crgjj73p2pvvo</id>
+    <title>Ignore talk of a divided society, Archbishop of Canterbury says</title>
+    <updated>2026-12-25T12:09:34+00:00</updated>
+    <content type="html"><![CDATA[<p>Dame Sarah Mullally uses her Christmas Day sermon to encourage people to tell a more "inspiring" story about ourselves.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/crgjj73p2pvvo"/>
+    <summary>Dame Sarah Mullally uses her Christmas Day sermon to encourage people to tell a more "inspiring" story about ourselves.</summary>
+    <published>2026-12-25T12:09:34+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o</id>
@@ -61,14 +71,14 @@
     <published>2026-12-25T00:02:53+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/weather/articles/cq74482xkpgzo</id>
-    <title>UK records its mildest Christmas Day morning on record</title>
-    <updated>2026-12-25T10:48:04+00:00</updated>
-    <content type="html"><![CDATA[<p>After the mildest Christmas morning on record, more temperature records are at risk on Christmas Day, as Simon King explains
+    <id>https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o</id>
+    <title>Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?</title>
+    <updated>2026-12-25T01:25:04+00:00</updated>
+    <content type="html"><![CDATA[<p>How much attention did you pay to what happened in the world between January and March 2026?
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/weather/articles/cq74482xkpgzo"/>
-    <summary>After the mildest Christmas morning on record, more temperature records are at risk on Christmas Day, as Simon King explains</summary>
-    <published>2026-12-25T10:48:04+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o"/>
+    <summary>How much attention did you pay to what happened in the world between January and March 2026?</summary>
+    <published>2026-12-25T01:25:04+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o</id>
@@ -79,16 +89,6 @@
     <link href="https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o"/>
     <summary>We spoke to health professionals up and down the country about why they really value their Christmas working for their patients.</summary>
     <published>2026-12-25T00:06:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o</id>
-    <title>Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?</title>
-    <updated>2026-12-25T01:25:04+00:00</updated>
-    <content type="html"><![CDATA[<p>How much attention did you pay to what happened in the world between January and March 2026?
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o"/>
-    <summary>How much attention did you pay to what happened in the world between January and March 2026?</summary>
-    <published>2026-12-25T01:25:04+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cr3wg7yq36x7o</id>
@@ -131,16 +131,6 @@
     <published>2026-12-25T08:35:33+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/news/articles/cqj33m7vg8exo</id>
-    <title>As Bangladesh's ousted leader says she'll return any minute, people fear violence</title>
-    <updated>2026-12-25T00:22:28+00:00</updated>
-    <content type="html"><![CDATA[<p>Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/cqj33m7vg8exo"/>
-    <summary>Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.</summary>
-    <published>2026-12-25T00:22:28+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.bbc.co.uk/news/videos/cq077n740p29o</id>
     <title>Steve Rosenberg performs Austrian Christmas carol with C4's Ciaran Jenkins</title>
     <updated>2026-12-25T06:03:59+00:00</updated>
@@ -149,6 +139,16 @@
     <link href="https://www.bbc.co.uk/news/videos/cq077n740p29o"/>
     <summary>Russia editor Steve Rosenberg is joined by cellist and Channel 4 News presenter Ciaran Jenkins</summary>
     <published>2026-12-25T06:03:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bbc.co.uk/news/articles/cmy00nllz017o</id>
+    <title>Hundreds brave wintery waters for Christmas Day dips</title>
+    <updated>2026-12-25T12:21:04+00:00</updated>
+    <content type="html"><![CDATA[<p>Swimmers take to the waters at annual organised gatherings in England on Christmas Day morning.
+</p>]]></content>
+    <link href="https://www.bbc.co.uk/news/articles/cmy00nllz017o"/>
+    <summary>Swimmers take to the waters at annual organised gatherings in England on Christmas Day morning.</summary>
+    <published>2026-12-25T12:21:04+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/c6n88g99jy72o</id>
@@ -171,14 +171,14 @@
     <published>2026-12-24T20:20:43+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/weather/articles/cknvvj7e4g8jo</id>
-    <title>Exceptionally mild weather puts century-old record at risk</title>
-    <updated>2026-12-24T13:22:02+00:00</updated>
-    <content type="html"><![CDATA[<p>Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.
+    <id>https://www.bbc.co.uk/news/articles/cmkggzp653n9o</id>
+    <title>'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling</title>
+    <updated>2026-12-24T22:28:24+00:00</updated>
+    <content type="html"><![CDATA[<p>Alex Millington-Cotes describes the "very emotional" moment he sees the explorer during a visit on Wednesday.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/weather/articles/cknvvj7e4g8jo"/>
-    <summary>Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.</summary>
-    <published>2026-12-24T13:22:02+00:00</published>
+    <link href="https://www.bbc.co.uk/news/articles/cmkggzp653n9o"/>
+    <summary>Alex Millington-Cotes describes the "very emotional" moment he sees the explorer during a visit on Wednesday.</summary>
+    <published>2026-12-24T22:28:24+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o</id>
@@ -199,16 +199,6 @@
     <link href="https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o"/>
     <summary>Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.</summary>
     <published>2026-12-24T23:14:26+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo</id>
-    <title>Emotional tributes to Glen Hansard at Dublin Christmas Eve busk</title>
-    <updated>2026-12-24T21:31:04+00:00</updated>
-    <content type="html"><![CDATA[<p>The Irish singer and actor, who died in a crash in July, organised a charity fundraiser every year.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo"/>
-    <summary>The Irish singer and actor, who died in a crash in July, organised a charity fundraiser every year.</summary>
-    <published>2026-12-24T21:31:04+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo</id>
@@ -251,24 +241,24 @@
     <published>2026-12-25T09:43:10+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo</id>
-    <title>Who will be football's winners and losers in 2027? BBC Sport predictions</title>
-    <updated>2026-12-24T23:02:45+00:00</updated>
-    <content type="html"><![CDATA[<p>BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.
+    <id>https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo</id>
+    <title>66 goals in 10 games - the most remarkable day in English football history?</title>
+    <updated>2026-12-25T12:02:24+00:00</updated>
+    <content type="html"><![CDATA[<p>If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo"/>
-    <summary>BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.</summary>
-    <published>2026-12-24T23:02:45+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo"/>
+    <summary>If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.</summary>
+    <published>2026-12-25T12:02:24+00:00</published>
   </entry>
   <entry>
-    <id>https://www.bbc.co.uk/sport/cricket/articles/cmx22k71ngggo</id>
-    <title>BBC Sport's big cricket quiz of the year</title>
-    <updated>2026-12-25T08:25:35+00:00</updated>
-    <content type="html"><![CDATA[<p>Test your knowledge with BBC Sport's big cricket quiz of 2026.
+    <id>https://www.bbc.co.uk/sport/cricket/articles/cq622m64gd85o</id>
+    <title>When England's players held a Christmas panto</title>
+    <updated>2026-12-25T12:04:29+00:00</updated>
+    <content type="html"><![CDATA[<p>How Elton John, Geoffrey Boycott dressed as a baby and Mike Gatting's alarm clock were all part of an England tour at Christmas.
 </p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/cricket/articles/cmx22k71ngggo"/>
-    <summary>Test your knowledge with BBC Sport's big cricket quiz of 2026.</summary>
-    <published>2026-12-25T08:25:35+00:00</published>
+    <link href="https://www.bbc.co.uk/sport/cricket/articles/cq622m64gd85o"/>
+    <summary>How Elton John, Geoffrey Boycott dressed as a baby and Mike Gatting's alarm clock were all part of an England tour at Christmas.</summary>
+    <published>2026-12-25T12:04:29+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/sport/boxing/articles/cq4gg74kz9eyo</id>

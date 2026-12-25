@@ -298,7 +298,7 @@ M+網站指因「技術問題」，取消放映《童年往事》。
 
 放映活動的主角、前金馬主席李屏賓回覆《大城誌》指，並不知道《童年往事》被取消放映的消息，影展方未有通知他。他感到非常可惜的，不了解原因，「既然政府的電影審查未過，也只能這樣了。」
 
-<div align="center"><img src="https://i0.wp.com/hkcitycreation.com/wp-content/uploads/2026/11/unnamed-1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F11%2Funnamed-1.jpg&q=75"></div>
 
 前金馬主席李屏賓回覆《大城誌》指，感到非常可惜。金馬影展圖片
 
@@ -448,7 +448,7 @@ Gabriel Sheffer, Modern Diasporas in International Politics. New York, Saint Mar
 
 教堂外有警方巡邏
 
-<div align="center"><img src="https://i0.wp.com/hkcitycreation.com/wp-content/uploads/2026/11/P1030464.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F11%2FP1030464.jpg&q=75"></div>
 
 標籤：夏志誠、大埔、大埔聖母無玷之心堂、宏福苑、悼念
 
@@ -1500,7 +1500,7 @@ Pink Dot HK籌委今日向參與活動的團體發電郵，指一直嘗試另覓
 
 昔日曾刊登的八九民運、港人聲援六四事件的「百萬人大遊行」相片和篇幅，則變成「春夏之交」、「政治風波」的形容，並刪走遊行相片。舊有展覽中，麥理浩、尤德、衛奕信、彭定康等歷任港督的相片和介紹，也被刪走。至於六十年代，由香港左派發起的「六七暴動」，則變成「反英抗暴」的形容。館方亦形容新界原居民為了保衛鄉土，曾對英軍展開「英勇壯烈」的武裝抵抗。
 
-<div align="center"><img src="https://i0.wp.com/hkcitycreation.com/wp-content/uploads/2026/04/Hist_2.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F04%2FHist_2.png&q=75"></div>
 
 另一方面，記者以腳步來比較不同區域，發現提及香港「政制演變」的部分，設於走廊最入的轉彎「掘頭路」，而四面巨屏沉浸式回顧香港回歸後與中國共同渡過的「焦點時刻」部分，則屬必經之路，展覽範圍落差達數倍。
 
@@ -1664,7 +1664,7 @@ Pink Dot HK籌委今日向參與活動的團體發電郵，指一直嘗試另覓
 
 「如果流淚的話，不如看看Threads有幾多人多謝我們，不用流灰心的眼淚，應該流歡心的眼淚。」他勉勵大家不用垂頭喪氣，因為這裏的人全部人頭上都頂著一個光環，是傳媒人天生的光環。他最後說道：「2026年3月31日，我相信香港的歷史上，會留下一項給《Yahoo新聞》。借用朋友的一句話，不知你們是不是光榮結業，但你們一定是光榮。」
 
-<div align="center"><img src="https://i0.wp.com/hkcitycreation.com/wp-content/uploads/2026/04/Yahoo_3.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Yahoo</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F04%2FYahoo_3.png&q=75"></div><p align="center"><em>Yahoo</em></p>
 
 晚上九時，團隊在網站和社交平台，刊登「給《Yahoo新聞》讀者的道別信」，按下「發出」一鍵，他們大叫起來。
 
@@ -1730,7 +1730,7 @@ Pink Dot HK籌委今日向參與活動的團體發電郵，指一直嘗試另覓
 
 對他而言，做電影節最痛苦的是，無法在電影節期間專心看電影。他記得有一年放映《東邪西毒》終極版，既是自己最喜歡的華語電影，也是紀念哥哥張國榮的放映，那天更是他的生日，但因為工作最後看不到，如今門票仍然在手，心裏耿耿於懷。他覺得電影的世界很大，不同人有不同的表達方式，當每個地方的電影人拍攝自己地方的故事、身邊的事物時，人們透過看電影，其世界也會變得更大更遼闊：「人一生的體驗是有限的，但透過電影可以看得更多、體驗得更多，就像人生會長三倍。」這也是他樂此不疲留在協會接近廿載的原因。
 
-<div align="center"><img src="https://i0.wp.com/hkcitycreation.com/wp-content/uploads/2026/03/P1004511.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F03%2FP1004511.jpg&q=75"></div>
 
 多年過後，那張《東邪西毒》終極版的門票，謝偉烈仍然保留下來。
 
@@ -1840,7 +1840,7 @@ Pink Dot HK籌委今日向參與活動的團體發電郵，指一直嘗試另覓
 
 兜兜轉轉，事隔六年後，去年底開始，電影重現大銀幕，但仍有待排期正式公映。她坦言，沒有想過要隔這麼多年才能上映，回顧香港一路走來，只能用唏噓兩字形容。她引用電影中的一句話：「我們不會知道，自己身處的，已經是黃金時代。」原來每個當下可能已經是最好，更教人珍惜當下，珍惜見到的人與事。
 
-<div align="center"><img src="https://i0.wp.com/hkcitycreation.com/wp-content/uploads/2026/02/Ciao-UFO_Stills-4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Ciao UFO Stills (4)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F02%2FCiao-UFO_Stills-4.jpg&q=75"></div><p align="center"><em>Ciao UFO Stills (4)</em></p>
 
 電影簡介形容：「三個成長夥伴再聚首，早已認不出自己，也早已認不出香港。」《再見UFO》劇照
 
@@ -1900,7 +1900,7 @@ Pink Dot HK籌委今日向參與活動的團體發電郵，指一直嘗試另覓
 
 該書編輯則多謝仍然喜歡文字的人、會買書的人，還有感謝這本書的主角——拾荒者街坊，因為沒有他們不會有這本書，所有故事都是因為有他們的存在和經歷，感謝他們的刻苦和尊重自己的生命。
 
-<div align="center"><img src="https://i0.wp.com/hkcitycreation.com/wp-content/uploads/2026/01/P1004264.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2026%2F01%2FP1004264.jpg&q=75"></div>
 
 頒獎嘉賓區家麟（右）談及，今時今日要找到一個舞台不容易，這個時代也有很多被羈絆的人，但透過書中文字，卻可找到一點點的自由。
 
@@ -3780,13 +3780,13 @@ Bryan是團隊中的隊醫，現實是臨床腫瘤科醫生。
 
 其實這幾年她都有走入校園，擔當浸會大學電影學院表演系的講師，每當談起新一代，她立即又很有信心、很肯定地說：「我們有很多很出色的戲劇工作者，我們絕對有能力將香港的戲劇發展得更加好。」
 
-<div align="center"><img src="https://i0.wp.com/hkcitycreation.com/wp-content/uploads/2025/04/P1082405.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F04%2FP1082405.jpg&q=75"></div>
 
 這令她想起，這晚看見的每一張面孔。「無論是剛剛畢業的、年青的、像我做了三十多年的、甚至如祿叔大半世人奉獻給戲劇的、還是我的老師前輩們，他們都是用了畢生的精力，對於戲劇的專業和堅持，令香港戲劇一直發展至今，我們不要辜負他們的付出，我們要好好保護、守護這塊土壤。」
 
 「這個頒獎禮是每年一度，凝聚我們互相鼓勵、鞭策，點解它不應該存在？更加應該要存在，令我們走在一齊，有力量向前行，堅守專業，將戲劇更好地發展下去。做得好的時候，就會有好的觀眾、好的劇評、我們就會有更好的製作，是一個良性循環，極有意義。不要忘記，我們的前輩、先行者，幾十年累積而來的頒獎禮，我們怎可能貿貿然令它消失？怎能不重視它？」她一口氣提出連串問題，她說這些都是她內心一直滾動的想法。
 
-<div align="center"><img src="https://i0.wp.com/hkcitycreation.com/wp-content/uploads/2025/04/P1082202.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F04%2FP1082202.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F04%2FP1082449.jpg&q=75"></div>
 
@@ -3946,11 +3946,11 @@ Bryan是團隊中的隊醫，現實是臨床腫瘤科醫生。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F04%2FP1082505.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/hkcitycreation.com/wp-content/uploads/2025/04/P1082465-2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>P1082465 2</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F04%2FP1082465-2.jpg&q=75"></div><p align="center"><em>P1082465 2</em></p>
 
-<div align="center"><img src="https://i0.wp.com/hkcitycreation.com/wp-content/uploads/2025/04/P1082202.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F04%2FP1082202.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/hkcitycreation.com/wp-content/uploads/2025/04/P1082405.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F04%2FP1082405.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhkcitycreation.com%2Fwp-content%2Fuploads%2F2025%2F04%2FP1082422.jpg&q=75"></div>
 

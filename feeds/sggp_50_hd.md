@@ -146,19 +146,55 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 
 ---
+### 确保胡志明市能源、水源和粮食安全
+
+*2026-12-25 19:00｜廷余-德忠*
+
+12月25日上午，胡志明市越南祖国阵线委员会与本市各科学与技术联合会举行“2025—2050年时期及百年愿景胡志明市能源、水源和粮食安全”专题会议。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_25/1-8173.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>“2025—2050年时期及百年愿景胡志明市能源、水源和粮食安全”专题会议于12月25日上午举行。图：德忠</em></p>
+
+会议共收到来自各专家、科学家、国家管理机关、研究院、大学、企业及相关组织的45篇建言献策论文。
+
+胡志明市越南祖国阵线委员会非专职副主席、 本市各科学与技术联合会 主席阮文福教授、博士在会议上致开幕辞时要求会议集中识别至2050年可能面临的风险和瓶颈；提出2026-2030年阶段的指标、安全阈值、战略基础设施以及优先项目和协调机制，为将科学研究成果纳入本市规划和投资计划奠定基础。
+
+胡志明市工商厅能源管理科副科长阮黎新指出，本市能源安全面临三大主要瓶颈。能源管理科建议，本市应发展现代化、自主的能源体系，协调结合清洁液化天然气（LNG）发电、海上可再生能源、储能电池系统（BESS）以及绿色海运燃料供应链（绿色氢能、绿色氨），并结合有效的能源需求管理，推动胡志明市朝着建设国家能源工业中心和区域领先的海洋经济中心的目标迈进。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_25/2-8391.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>hoi-nghi-chuyen-de-an-ninh-nang-luong-nguon-nuoc-luong-thuc-tai-tphcm-thoi-ky-2025-2050-tam-nhin-100-nam2</em></p>
+
+胡志明市越南祖国阵线委员会非专职副主席、本市各科学与技术联合会主席阮文福教授、博士在会议上致开幕辞。图：德忠
+
+谈及水源安全问题，农业与环境部气象水文、环境与海洋科学分院副院长阮文鸿副教授、博士警告称，在气温上升、用水需求日益增长的背景下，2026—2027年厄尔尼诺现象有可能发展至强烈程度。
+
+从2015-2016年和2019-2020年旱季海水入侵的经验教训出发，阮文鸿副教授、博士建议，大力转向以季节气候预测、上游水源监测和工程系统灵活调度为基础的主动风险治理模式，同时适应缺水和水源过剩两种情景。
+
+与此同时，谈及能源、水源和粮食跨部门整合以及组织实施工作，胡志明市自动化协会主席黎怀国副教授、博士强调，人工智能（AI）、自动化、机器人和数字数据在需求预测、减少水资源损耗、优化电网运行及粮食配送等方面发挥着基础性作用。在此基础上，逐步建设跨部门数据平台和数字孪生模型，以便配合调度。
+
+胡志明市越南祖国阵线委员会副主席范明俊作会议结论致辞时肯定，粮食安全、水源安全和能源安全必须被视为人类安全、都市安全和发展安全的重要支柱。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_25/3-4386.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>hoi-nghi-chuyen-de-an-ninh-nang-luong-nguon-nuoc-luong-thuc-tai-tphcm-thoi-ky-2025-2050-tam-nhin-100-nam3</em></p>
+
+胡志明市越南祖国阵线委员会副主席范明俊作会议结论致辞。图：廷余
+
+范明俊副主席指出，在预测过程中，必须将气候变化、海平面上升、天灾、疾病、市场波动、供应链中断以及全球地缘政治等因素纳入考量；同时推动思维方式从被动应对向主动预防、风险治理和自主自强大力转变。
+
+標籤：能源安全、水源安全、粮食安全、专题会议、能源管理、清洁液化天然气、可再生能源、储能电池系统、绿色氢能、厄尔尼诺现象
+
+
+---
 ### 胡志明市医疗部门聚焦六项重点任务 提升诊疗质量
 
 *2026-12-25 16:49｜光辉*
 
 12月25日，胡志明市卫生厅在国防部175军医医院举行会议，总结2026年工作，部署2027年重点任务。会议通过线上方式连接全市数百个分会场。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9685-2115.jpeg&q=75"></div><p align="center"><em>胡志明市领导及代表举行数据仓库启用仪式，确保医疗跟踪、治疗及转诊过程信息畅通。光辉摄</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9685-2115.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡志明市领导及代表举行数据仓库启用仪式，确保医疗跟踪、治疗及转诊过程信息畅通。光辉摄</em></p>
 
 出席并指导会议的有：党中央委员、胡志明市市委副书记、市越南祖国阵线委员会主席阮福禄；党中央候补委员、市人委会副主席阮孟强。
 
 市委副书记阮福禄在会上发表指导讲话，肯定并表扬胡志明市党委、市人委会的有力领导，以及卫生厅、各医疗机构和全市医务人员在2026年的努力。公立与私立医疗机构密切配合，推动卫生部门圆满完成任务，取得10项突出成果，其中全民健康检查行动尤为亮眼。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9687-2071.jpeg&q=75"></div><p align="center"><em>Yte</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9687-2071.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Yte</em></p>
 
 阮福禄副书记参观国防部175军医医院传统展区。光辉摄
 
@@ -166,7 +202,7 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 此外，卫生部门还推出多项突破性举措，包括：在盛安岛乡试点发展专科医疗服务，由12家医院支援；在芹耶推动医疗自主发展，由8家医院支援；将县级医疗中心改为一级终末级医院的第二院区；将西贡全科医院并入嘉定人民医院；安排64家上级医院全面支援168个乡、坊及特区的医疗站、11个区域医疗中心和各社会保障中心。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9688-9353.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9688-9353.jpeg?w=1200&ssl=1&quality=75"></div>
 
 市卫生厅厅长曾志上副教授、博士、医生在会上作报告。光辉摄
 
@@ -174,13 +210,13 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 在此基础上，阮福禄副书记要求卫生部门紧扣第72号《决议》，着力延长人均预期寿命、提高健康水平、减轻患者医疗费用，全面推进数字化转型，提升医疗服务质量。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9689-8305.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9689-8305.jpeg?w=1200&ssl=1&quality=75"></div>
 
 党中央委员、胡志明市委副书记、市越南祖国阵线委员会主席阮福禄在会上发表指导讲话。光辉摄
 
 各项措施须围绕六个方向和九大优先领域同步落实，涵盖预防医学、基层医疗、家庭医学、按价值付费的医疗保险、受监管的医院自主运营，以及药品、医疗设备和疫苗安全、心理健康、学校卫生和数字化转型等。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9690-3036.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9690-3036.jpeg?w=1200&ssl=1&quality=75"></div>
 
 市领导及代表在会上合影。光辉摄
 
@@ -188,7 +224,7 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 市人委会副主席阮孟强在会上高度评价卫生部门已基本按照新行政区划完成机构调整，并扩大医疗服务网络，让第二区域、第三区域及昆岛特区居民也能获得高水平医疗服务。同时，卫生部门积极打击假冒食品，追查集散市场商品来源，并推广“责任绿标”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9691-962.jpeg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9691-962.jpeg?w=1200&ssl=1&quality=75"></div>
 
 党中央候补委员、胡志明市人委会副主席阮孟强在会上发言。光辉摄
 
@@ -256,34 +292,6 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 
 ---
-### 岘港市西湖乡为14具烈士遗骸举行追悼及安葬仪式
-
-*2026-12-25 15:15｜阮强*
-
-12月25日，岘港市西湖乡党委、人民议会、人委会及越南祖国阵线委员会在三福烈士陵园举行烈士吊唁、追悼及安葬仪式，为在该乡境内搜寻、归集的14具烈士遗骸举行安葬仪式。
-
-仪式在庄严肃穆的气氛中举行。与会代表敬献鲜花、焚香，并默哀一分钟，缅怀为祖国独立、自由英勇献身的烈士。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9676-7498.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Ctri</em></p>
-
-在居民提供的线索协助下，西湖乡境内牺牲的烈士遗骸得以搜寻、归集。摄影：阮强
-
-西湖乡人委会主席陈国名在追悼仪式上表示，去年10月和11月，当地接获居民提供的辖区内烈士墓地线索。随后，乡军事指挥部与各部门配合，协助岘港市“500昼夜行动”指委会核对资料、走访证人及实地勘察。
-
-12月7日至17日，当地与岘港市烈士遗骸搜寻归集队配合，在确定的区域展开搜寻、发掘工作，共发掘、归集14具烈士遗骸，其中包括一座安葬10名烈士的集体墓。此外，执行任务的人员还采集了4份生物样本，以供DNA鉴定。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9677-8770.jpeg?w=1200&ssl=1&quality=75"></div>
-
-烈士遗骸安葬于三福烈士陵园。摄影：阮强
-
-追悼仪式结束后，当地隆重举行安葬仪式，表达西湖乡党部、政府、武装力量及人民对英雄烈士的深切敬意与感恩。
-
-西湖乡人委会主席陈国名表示：看到烈士们留下的少量遗物，令人不禁哽咽。这些遗物包括纽扣、弹壳、皮夹、降落伞布、胶鞋等，历经近60年，烈士们终于得以安息。今天，各位烈士得以安息于西湖乡三福烈士陵园，与忠贞不渝的同志、战友长眠在一起。
-
-標籤：岘港市、西湖乡、烈士遗骸、烈士追悼、烈士安葬、遗骸搜寻、遗骸归集、集体墓、生物样本、DNA鉴定
-
-
----
 ### 热烈祝贺释慧功和尚荣获二等劳动勋章志庆
 
 *2026-12-25 16:33*
@@ -293,6 +301,62 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 胡志明市培德精舍(第廿六届) 2026年11月施棺善信芳名录 鸣谢启事
 
 標籤：龙华寺、释慧功和尚、释慧功、祝贺、护法会、市华人佛教僧长、慈德寺、龙华寺慈德寺住持、荣获、国家主席颁授二等劳动勋章
+
+
+---
+### 美元有望创下2022年以来最大年度涨幅
+
+*2026-12-25 19:19｜黎明/越通社（综合）*
+
+在12月24日清淡的交易中，美元兑欧元走低，但在美联储可能加息的预期下，美元指数仍有望创下2022年以来的最大年度涨幅。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_25/potal-my-se-duy-tri-chinh-sach-dong-usd-manh-8557471-9516.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美元。图：新华社/越通社</em></p>
+
+在12月24日的交易中，衡量美元兑包括日元和欧元在内的一篮子货币汇率的美元指数下跌0.28%，至106.05点。欧元兑美元汇率上涨0.32%，至1欧元兑换1.0708美元。
+
+然而，受美国货币政策可能进一步收紧、人工智能领域投资以及经济稳健增长等因素推动，美元指数今年有望上涨7.9%。交易员预测，美联储明年1月加息的可能性为85%，并预计2027年还将再加息2至3次。
+
+丰业银行（Scotiabank）分析师认为，影响市场走势的因素仍未改变，即对人工智能（AI）领域的信心、地缘政治局势发展以及各国央行对通胀风险的反应。对AI投资步伐放缓的担忧，推升了对美元等避险资产的需求。
+
+欧元兑美元今年料将累计下跌8.8%，为2015年以来的最大跌幅。欧元承压的主要因素是美联储可能继续加息，市场认为美联储明年1月加息，并于3月再次加息的可能性几乎已成定局。
+
+然而，由于美联储的加息前景已在预料之中，而欧洲央行很可能意外收紧货币政策，欧元正面临风险，美元进一步升值的空间也日益受限。
+
+欧洲中央银行政策制定者亚尼斯·斯图纳拉斯（Yannis Stournaras）表示，该行很可能在下一次会议上加息，此后即使通胀继续上升，也不会再采取进一步行动。与此同时，在美国和中国将贸易休战协议延长6个月后，中国人民币兑美元汇率也上涨0.42%，至1美元兑换6.682元人民币。
+
+標籤：美元、美元指数、欧元、日元、汇率、美联储、加息、货币政策、人工智能、地缘政治
+
+
+---
+### 《西贡解放报》举办“2027年考试与招生新变化”线上座谈会
+
+*2026-12-25 18:38｜B.T.C*
+
+12月26日上午9时，《西贡解放报》（SGGP）举办“2027年考试与招生新变化”线上座谈会。这是2026—2027年度首届“《西贡解放报》陪伴青年选专业、规划职业”系列活动的首场活动。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9699-9501.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>志愿大学生为参加2026年高中毕业考试的考生加油打气。图片：黄朝</em></p>
+
+教育培训部已公布2027年高中毕业考试及招生规章草案，其中多项调整可能影响考生。此外，该部要求各所大学于2026年12月31日前公布2027年招生方案。
+
+座谈会将介绍考试及招生规章的最新变化、各校招生方案的调整方向，更新人工智能时代的人才需求与专业趋势，并探讨如何及早开展职业指导，帮助学生选择适合的职业、专业和学校。
+
+财经与营销大学副校长黎忠道副教授、博士。
+
+胡志明市雄王大学副校长陈文兴副教授、博士。
+
+胡志明市国家大学所属百科大学培训科主任裴怀胜副教授、博士。
+
+胡志明市人文与社会科学大学培训管理科副主任黎仲荣硕士。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9700-8912.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Gduc</em></p>
+
+各协办单位代表在2026—2027年度首届“《西贡解放报》陪伴青年选专业、规划职业”系列活动启动仪式上接受鲜花。图片：黄朝
+
+活动将在网站直播。有兴趣的读者即日起可提交问题，与专家及嘉宾交流。
+
+学生、家长及学校如有疑问，可在报道下方评论区留言提问。
+
+標籤：西贡解放报、考试政策、招生政策、高中毕业考、大学招生、招生方案、考试规章、职业指导、专业选择、学校选择
 
 
 ---
@@ -394,11 +458,11 @@ UBOT是台湾地区最早成立的民营银行之一。截至2025年底，该银
 
 本次试飞重点通过模拟泰国曼谷至隆城的航程，全面检验国际航班服务流程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9693-6048.jpeg&q=75"></div><p align="center"><em>A321客机降落隆城机场后接受水门礼。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9693-6048.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>A321客机降落隆城机场后接受水门礼。图自越通社</em></p>
 
 为配合该计划，越捷航空（Vietjet Air）调派一架空客A321客机执行调机飞行（即不载客的调机航班），从新山一国际机场飞往隆城机场，于当天8时降落，并于9时30分离开隆城返回新山一。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9694-7395.jpeg&q=75"></div><p align="center"><em>Kte</em></p>
+<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9694-7395.jpeg"></div><p align="center"><em>Kte</em></p>
 
 A321客机降落隆城机场。图自越通社
 
@@ -420,7 +484,7 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 
 据越通社报道，2026年，越南岘港市采取多项有力措施，推动现代渔业建设与打击非法、不报告和不受管制（IUU）捕捞工作相结合。目前，该市共有渔船4045艘；其中，船长15米及以上渔船已100%完成船位监控设备（VMS）安装，全部渔船均按规定完成标识喷涂、编号登记、发放捕捞许可证，并将信息录入越南国家渔业数据库（Vnfishbase）。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_25%2Fda-nang-gan-ket-voi-ngu-dan-trong-no-luc-go-bo-the-vang-iuu-9243932-6656.jpeg&q=75"></div><p align="center"><em>职能力量向渔民提供有关打击IUU不来的信息。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_25/da-nang-gan-ket-voi-ngu-dan-trong-no-luc-go-bo-the-vang-iuu-9243932-6656.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>职能力量向渔民提供有关打击IUU不来的信息。</em></p>
 
 岘港市升安社QNa-94628 TS号渔船船东兼船长黄文泰表示，每次出海前，所有渔船都必须到边防检查站办理手续，提交捕捞许可证、船舶技术安全证书和船员名单后方可出海。他认为，遵守相关规定、迈向可持续捕捞并推动解除IUU“黄牌”警告，已成为当地渔民的自觉行动。
 
@@ -431,70 +495,6 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 在海上，越南第二海警区司令部严格落实各级值班制度，加强24小时全天候观察值守，对交界海域作业的100%渔船进行发现、跟踪和监控；结合巡逻执法，提前防范和处置潜在的违反IUU规定行为，重点防止越南渔船非法捕捞，全力推动解除IUU“黄牌”警告。
 
 標籤：渔船、非法捕捞、现代渔业、IUU捕捞、船位监控设备、捕捞许可证、渔业数据库、边防检查站、捕捞作业、船舶技术安全证书
-
-
----
-### 越南政府发布通知 要求同步、有效落实国家反腐败、反消极战略
-
-*2026-12-25 15:35*
-
-据越通社报道，越南政府总理近日颁布第2459号通知，旨在落实至2030年国家反腐败、反消极战略及《联合国反腐败公约》的计划（2026—2030年）。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9675-9040.png&q=75"></div>
-
-该计划旨在具体化并同步、全面、有效落实战略各项任务措施，与执行《联合国反腐败公约》相结合，助力完成既定目标。组织实施按“六明确”方针分工：明确人、明确事、明确权限、明确责任、明确时间、明确结果。
-
-重点任务措施包括：完善经济社会管理和反腐败、反消极政策法律；健全组织机构，完善公务制度，建设廉洁干部、公务员和职员队伍；提高执法效率；加强检查监督；发挥社会作用和责任，提高该领域国际合作效果。
-
-计划要求继续审查、修改、补充并同步完善国家和非国有部门经济社会管理和反腐败、反消极政策法律，重点解决重点、关键、潜在腐败消极风险高领域中的漏洞、不足、重叠问题。
-
-同时，重视完善数字经济、数字资产和网络空间交易等新领域管理机制；建立早期识别、同步处理体制瓶颈的机制，防止其被利用进行腐败、消极行为。继续审查、精简组织机构，推进分级分权与权力控制相结合，完善公务员、职员薪酬政策。
-
-计划要求严明纪律规矩，在检查、监督、监察、审计、调查、起诉、审判和执行活动中控制权力。同时，在反腐败职能机关，特别是专门机关、单位中践行廉洁，坚决反腐败、反消极。
-
-检查监督方法需朝着主动预防方向革新，及时建议完善体制政策；加强早期识别、预测、预警和处理违规行为。对政策法律执行以及重要计划、项目、工程的跟踪、监督需从初期阶段加强。
-
-为提高社会认识和发扬社会责任，计划要求革新反腐败、反消极法律宣传普及教育内容和形式，结合数字技术应用和现代传播。反腐败、反消极和廉洁教育内容继续按不同学段和对象纳入教育培训培养计划。
-
-与此同时，提高信息传播质量；按规定鼓励、奖励和保护提供信息、举报腐败消极行为的人，同时严肃处理故意诬告、制造混乱的虚假举报行为。
-
-计划还鼓励、支持企业建设经营廉洁文化，加强与国家机关配合，及时预防、发现和处理腐败、消极行为，特别是在非国有部门。同时，越南继续积极参与并充分履行《联合国反腐败公约》成员国权利和义务，为提升该领域国际合作效果作出贡献。
-
-標籤：国家反腐败、反消极战略、第2459号通知、越南政府、政府总理、联合国公约、反腐败工作、权力监督、制度建设、数字资产
-
-
----
-### 越南市场年货琳琅满目 提前迎接消费热潮
-
-*2026-12-25 14:41*
-
-据越通社报道，距离春节还有一个多月，从现在起，各家企业、零售商和分销系统已备足货源，等待消费者踊跃采购。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9674-732.jpeg&q=75"></div><p align="center"><em>尽管距离春节购物季还有一个多月，但胡志明市各大批发市场、购物中心和超市的购物氛围及消费需求已显现回暖迹象。图自越通社</em></p>
-
-尽管距离春节购物季还有一个多月，但胡志明市各大批发市场、购物中心和超市的购物氛围及消费需求已显现回暖迹象。平西市场燕凤糖果糕点摊主说，目前前来购买食品、干货、春节糖果和糕点的顾客，主要是买来赠送亲友，或是准备出境的越侨采购。与去年相比，糖果和糕点价格没有太大调整，甚至部分商品还降价促销，以提振消费需求。
-
-走访各大超市和购物中心，处处洋溢着春天和春节的节日气氛。下午时段，尽管尚未到下班时间，位于胡志明市安庆坊的Emart Sala超市已相当热闹。从入口处开始，一排排色彩鲜艳的红色、黄色春节礼篮醒目陈列，吸引了众多顾客。
-
-据观察，这里的春节礼篮价格从几十万元到两百多万元不等。顾客只需花费39.9万元，就可以选购一篮由糖果、咖啡、营养饮料、葡萄酒等组成、包装相当精美的礼品。
-
-各零售分销单位积极开展促销活动、刺激消费，也正在推动购买力提升。绿色百货（Bách Hóa Xanh）超市代表表示，为响应由工商部发起的2026年第二轮全国集中促销计划，该单位已根据春节购物的不同阶段推出优惠活动。随着农历新年临近，企业预计将加大对生活必需品的优惠力度。
-
-WinMart超市系统代表表示，WinMart和WinMart+全系统预计将把2027年春节生活必需品的储备量提高30%至50%，高于去年同期。为刺激年末购物旺季的消费，WinMart和WinMart+超市在新鲜蔬菜、水果、肉类、鱼类及海产品上架时，即推出最高40%的降价优惠。
-
-SATRA零售系统也计划于2026年12月至2027年2月期间开展6轮促销活动，每轮约有1000至3000种商品参与降价，许多商品的折扣幅度最高可达100%。
-
-从现在起，各分销系统已着手备货，以满足春节购物需求。在胡志明市平田农产品食品批发市场，预计春节前一周左右，货物供应量将迅速增加。高峰期将出现在腊月二十五至二十七日夜间，预计市场进货总量将比平日增加约75%。预计许多春节商品的价格将上涨10%至20%，其中鲜花在高峰期可能上涨约30%。
-
-SATRA零售系统预计将为春节前后阶段储备价值约4000亿元的商品，比2026年丙午春节增长10.8%。Vissan公司每天可屠宰约1500头牲畜，熟食加工食品日产能约130吨。该公司已主动储备足够连续生产2至3个月的原材料和包装材料，同时承诺在春节前、春节期间及春节后整个阶段保持销售价格稳定。
-
-在接受媒体采访时，越南食品饮料（F&B）行业运营专家兼战略顾问阮泰平先生认为，今年春节期间影响消费需求的主要因素是消费者心理。面对过去一年的种种困难，民众在支出方面趋于谨慎，但这并不意味着他们持悲观态度或放弃春节购物需求。
-
-Kantar针对2026年春节消费行为开展的研究覆盖越南2938名受访者。结果显示，多达79%的受访者计划增加春节期间的支出，略高于去年的78%。值得注意的是，计划削减支出的受访者比例仅为6%，较去年记录的14%大幅下降。近年来春节市场的一项显著变化，是购物需求逐渐转向线上渠道。
-
-TikTok Shop电子商务平台代表阮氏莺表示，消费者早在约两个月前就已开始寻找满足春节迎新需求的商品。购物过程也发生了诸多变化，消费需求不再仅仅源于事先列入购物清单的商品，还会通过产品介绍视频、春节准备经验分享以及直播带货等方式得到激发。
-
-標籤：春节年货、春节礼篮、胡志明市、平西市场、平田市场、Emart超市、WinMart、SATRA、绿色百货、Vissan公司
 
 
 ---
@@ -752,6 +752,70 @@ TikTok Shop电子商务平台代表阮氏莺表示，消费者早在约两个月
 
 
 ---
+### 越南政府发布通知 要求同步、有效落实国家反腐败、反消极战略
+
+*2026-12-25 15:35*
+
+据越通社报道，越南政府总理近日颁布第2459号通知，旨在落实至2030年国家反腐败、反消极战略及《联合国反腐败公约》的计划（2026—2030年）。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/bajokv/2026_12_25/img-9675-9040.png?w=1200&ssl=1&quality=75"></div>
+
+该计划旨在具体化并同步、全面、有效落实战略各项任务措施，与执行《联合国反腐败公约》相结合，助力完成既定目标。组织实施按“六明确”方针分工：明确人、明确事、明确权限、明确责任、明确时间、明确结果。
+
+重点任务措施包括：完善经济社会管理和反腐败、反消极政策法律；健全组织机构，完善公务制度，建设廉洁干部、公务员和职员队伍；提高执法效率；加强检查监督；发挥社会作用和责任，提高该领域国际合作效果。
+
+计划要求继续审查、修改、补充并同步完善国家和非国有部门经济社会管理和反腐败、反消极政策法律，重点解决重点、关键、潜在腐败消极风险高领域中的漏洞、不足、重叠问题。
+
+同时，重视完善数字经济、数字资产和网络空间交易等新领域管理机制；建立早期识别、同步处理体制瓶颈的机制，防止其被利用进行腐败、消极行为。继续审查、精简组织机构，推进分级分权与权力控制相结合，完善公务员、职员薪酬政策。
+
+计划要求严明纪律规矩，在检查、监督、监察、审计、调查、起诉、审判和执行活动中控制权力。同时，在反腐败职能机关，特别是专门机关、单位中践行廉洁，坚决反腐败、反消极。
+
+检查监督方法需朝着主动预防方向革新，及时建议完善体制政策；加强早期识别、预测、预警和处理违规行为。对政策法律执行以及重要计划、项目、工程的跟踪、监督需从初期阶段加强。
+
+为提高社会认识和发扬社会责任，计划要求革新反腐败、反消极法律宣传普及教育内容和形式，结合数字技术应用和现代传播。反腐败、反消极和廉洁教育内容继续按不同学段和对象纳入教育培训培养计划。
+
+与此同时，提高信息传播质量；按规定鼓励、奖励和保护提供信息、举报腐败消极行为的人，同时严肃处理故意诬告、制造混乱的虚假举报行为。
+
+计划还鼓励、支持企业建设经营廉洁文化，加强与国家机关配合，及时预防、发现和处理腐败、消极行为，特别是在非国有部门。同时，越南继续积极参与并充分履行《联合国反腐败公约》成员国权利和义务，为提升该领域国际合作效果作出贡献。
+
+標籤：国家反腐败、反消极战略、第2459号通知、越南政府、政府总理、联合国公约、反腐败工作、权力监督、制度建设、数字资产
+
+
+---
+### 越南市场年货琳琅满目 提前迎接消费热潮
+
+*2026-12-25 14:41*
+
+据越通社报道，距离春节还有一个多月，从现在起，各家企业、零售商和分销系统已备足货源，等待消费者踊跃采购。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9674-732.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>尽管距离春节购物季还有一个多月，但胡志明市各大批发市场、购物中心和超市的购物氛围及消费需求已显现回暖迹象。图自越通社</em></p>
+
+尽管距离春节购物季还有一个多月，但胡志明市各大批发市场、购物中心和超市的购物氛围及消费需求已显现回暖迹象。平西市场燕凤糖果糕点摊主说，目前前来购买食品、干货、春节糖果和糕点的顾客，主要是买来赠送亲友，或是准备出境的越侨采购。与去年相比，糖果和糕点价格没有太大调整，甚至部分商品还降价促销，以提振消费需求。
+
+走访各大超市和购物中心，处处洋溢着春天和春节的节日气氛。下午时段，尽管尚未到下班时间，位于胡志明市安庆坊的Emart Sala超市已相当热闹。从入口处开始，一排排色彩鲜艳的红色、黄色春节礼篮醒目陈列，吸引了众多顾客。
+
+据观察，这里的春节礼篮价格从几十万元到两百多万元不等。顾客只需花费39.9万元，就可以选购一篮由糖果、咖啡、营养饮料、葡萄酒等组成、包装相当精美的礼品。
+
+各零售分销单位积极开展促销活动、刺激消费，也正在推动购买力提升。绿色百货（Bách Hóa Xanh）超市代表表示，为响应由工商部发起的2026年第二轮全国集中促销计划，该单位已根据春节购物的不同阶段推出优惠活动。随着农历新年临近，企业预计将加大对生活必需品的优惠力度。
+
+WinMart超市系统代表表示，WinMart和WinMart+全系统预计将把2027年春节生活必需品的储备量提高30%至50%，高于去年同期。为刺激年末购物旺季的消费，WinMart和WinMart+超市在新鲜蔬菜、水果、肉类、鱼类及海产品上架时，即推出最高40%的降价优惠。
+
+SATRA零售系统也计划于2026年12月至2027年2月期间开展6轮促销活动，每轮约有1000至3000种商品参与降价，许多商品的折扣幅度最高可达100%。
+
+从现在起，各分销系统已着手备货，以满足春节购物需求。在胡志明市平田农产品食品批发市场，预计春节前一周左右，货物供应量将迅速增加。高峰期将出现在腊月二十五至二十七日夜间，预计市场进货总量将比平日增加约75%。预计许多春节商品的价格将上涨10%至20%，其中鲜花在高峰期可能上涨约30%。
+
+SATRA零售系统预计将为春节前后阶段储备价值约4000亿元的商品，比2026年丙午春节增长10.8%。Vissan公司每天可屠宰约1500头牲畜，熟食加工食品日产能约130吨。该公司已主动储备足够连续生产2至3个月的原材料和包装材料，同时承诺在春节前、春节期间及春节后整个阶段保持销售价格稳定。
+
+在接受媒体采访时，越南食品饮料（F&B）行业运营专家兼战略顾问阮泰平先生认为，今年春节期间影响消费需求的主要因素是消费者心理。面对过去一年的种种困难，民众在支出方面趋于谨慎，但这并不意味着他们持悲观态度或放弃春节购物需求。
+
+Kantar针对2026年春节消费行为开展的研究覆盖越南2938名受访者。结果显示，多达79%的受访者计划增加春节期间的支出，略高于去年的78%。值得注意的是，计划削减支出的受访者比例仅为6%，较去年记录的14%大幅下降。近年来春节市场的一项显著变化，是购物需求逐渐转向线上渠道。
+
+TikTok Shop电子商务平台代表阮氏莺表示，消费者早在约两个月前就已开始寻找满足春节迎新需求的商品。购物过程也发生了诸多变化，消费需求不再仅仅源于事先列入购物清单的商品，还会通过产品介绍视频、春节准备经验分享以及直播带货等方式得到激发。
+
+標籤：春节年货、春节礼篮、胡志明市、平西市场、平田市场、Emart超市、WinMart、SATRA、绿色百货、Vissan公司
+
+
+---
 ### 澳大利亚专家：2026年外交成果为越南在2027年APEC峰会创造动力
 
 *2026-12-25 14:01*
@@ -934,18 +998,6 @@ SAWA协会副主席、建筑师阮孟平山认为，要使木材成为普遍使�
 
 
 ---
-### 特朗普总統称将通过北约向乌克兰提供“爱国者”拦截弹
-
-*2026-12-25 11:34*
-
-据中新网报道，美国总统特朗普12月24日说，美国将通过北约向乌克兰提供一批“爱国者”导弹防御系统的拦截弹，相关费用由北约承担。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_24/vp0elscvktq1osnq-6072-341.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
-
-標籤：美国、特朗普、总統、佛罗里达州、海湖庄园、北约、乌克兰、导弹、泽连斯基、爱国者
-
-
----
 ### 破获盗狗团伙 牵出毒品买卖案
 
 *2026-12-24 09:48｜阮新*
@@ -1010,17 +1062,17 @@ SAWA协会副主席、建筑师阮孟平山认为，要使木材成为普遍使�
 
 2026年岁末，迎来节庆与年终聚餐的旺季，胡志明市西贡银庭餐厅以丰富多样的美食体系和私密典雅的VIP包间，成为值得考虑的用餐之选亦是年终聚餐一站式解决方案。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_17%2Fscreenshot-2026-12-17-084555-4304-5909.png&q=75"></div><p align="center"><em>西贡银庭——打造难忘的年终聚餐空间</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_17/screenshot-2026-12-17-084555-4304-5909.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>西贡银庭——打造难忘的年终聚餐空间</em></p>
 
 岁末之际，市中心的年终聚餐、家庭聚会及旅游接待需求持续攀升。企业客户与三代同堂的家庭，往往希望寻觅交通便利、私密性好，且菜式丰富、老少皆宜的用餐空间。 西贡银庭座落于繁华的崛起街，空间层次分明。除融合古典与现代中式建筑风格的大堂外，餐厅还设有温馨雅致、隔音良好的 VIP包间，可灵活满足家庭聚会、中型公司宴请乃至隆重商务接待的不同需求。
 
 餐厅的亮点，在于同时兼具两大菜系：传统粤菜与潮州鲜牛肉火锅。粤菜方面，宴席菜单汇聚脆皮烧鸭、蚝油焖鲍鱼、手工点心及锅气十足的热炒等名菜。今年节庆季更推出"三味精华"系列，包括鸡油菌炒凤尾大虾、川味蒜泥火箭鱿鱼及黑松露荔浦香芋扣肉，为宴席增添新意。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_17%2Fscreenshot-2026-12-17-084600-6745-8251.png&q=75"></div><p align="center"><em>Screenshot 2026-12-17 084600.png</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_17/screenshot-2026-12-17-084600-6745-8251.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Screenshot 2026-12-17 084600.png</em></p>
 
 二楼现代风格的用餐空间，则是潮州鲜牛肉火锅爱好者的聚会之地，设有可为每位宾客提供独立锅具的 VIP包间。潮州火锅讲究食材的原味鲜美，牛肉按单现切，搭配以牛骨、甘蔗、白萝卜、胡萝卜及香草慢火熬煮八小时的清甜汤底。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_17%2Fscreenshot-2026-12-17-084604-597-6556.png&q=75"></div><p align="center"><em>Screenshot 2026-12-17 084604.png</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_17/screenshot-2026-12-17-084604-597-6556.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Screenshot 2026-12-17 084604.png</em></p>
 
 预订生日宴专享优惠: 通过热线或线上渠道预订生日宴，且人数达2位及以上，每位宾客均可获赠寿包寓意吉祥，祝愿健康平安。
 
@@ -1028,7 +1080,7 @@ SAWA协会副主席、建筑师阮孟平山认为，要使木材成为普遍使�
 
 凭借空间、食材与服务的全面用心，西贡银庭将继续作为胡志明市中心中华美食的代表之选，陪伴宾客度过岁末佳节。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_17%2Fscreenshot-2026-12-17-084558-8247-4909.png&q=75"></div><p align="center"><em>Screenshot 2026-12-17 084558.png</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_17/screenshot-2026-12-17-084558-8247-4909.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Screenshot 2026-12-17 084558.png</em></p>
 
 西贡银庭是胡志明市中心历史悠久的中华餐厅，以传统粤菜、手工点心及潮州手切鲜牛肉火锅闻名。
 
@@ -1044,7 +1096,7 @@ SAWA协会副主席、建筑师阮孟平山认为，要使木材成为普遍使�
 
 越捷航空（Vietjet）近日获全球权威品牌价值评估机构 Brand Finance 授予 “2026年全球增长最快的航空公司品牌”（Fastest-growing Airline Brand Globally 2026）称号。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_15%2Fvvvvv2-8940-1190.jpg&q=75"></div><p align="center"><em>越捷航空榮获“2026年全球增长最快的航空公司品牌”称号</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_15/vvvvv2-8940-1190.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越捷航空榮获“2026年全球增长最快的航空公司品牌”称号</em></p>
 
 根据Brand Finance发布的《2026年全球航空品牌50强》（Airlines 50 2026）报告，越捷航空的品牌价值较去年同期实现翻倍以上增长，增幅高达117%，达到9.06亿美元。这一亮眼成绩使越捷航空跻身全球增速最快的航空品牌行列，并成功入围全球最具价值航空品牌50强。Brand Finance指出，越捷航空的强劲突破得益于其国际航线网络的持续拓展、旺盛的客运需求、多元化的辅助收入来源以及卓越的运营效率。此前在2025年，越捷航空也曾入选Brand Finance东盟最具价值航空品牌榜单，并蝉联越南最具价值航空品牌。
 
@@ -1052,13 +1104,13 @@ SAWA协会副主席、建筑师阮孟平山认为，要使木材成为普遍使�
 
 目前，越捷航空正持续拓展国际航线版图，不断加大在运营能力、技术创新及多元化服务方面的投入。公司接连斩获多项国际权威大奖，包括世界旅游大奖（World Travel Awards）颁发的“2026年亚洲领先航空品牌”、亚太航空中心（CAPA）授予的“亚洲年度低成本/混合型航空公司”，以及《世界商业展望》（World Business Outlook）颁发的2026年投资者关系与企业财务战略双料全球大奖。此外，越捷航空还连续多年获评“全球最安全航空公司”之一。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_15%2Fvvvvvv3-9401-1900.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_15/vvvvvv3-9401-1900.jpg?w=1200&ssl=1&quality=75"></div>
 
 越捷航空的可持续发展战略再次获得国际认可，在台湾地区举办的 “ESG交通可持续发展奖” 评选中荣膺金奖
 
 谈及越捷航空在国际市场的发展战略及品牌价值提升路径，越捷航空首席执行官阮青山表示：“越捷航空正致力于转型成为一家全球化的混合型航空公司（Hybrid Airline），将高性价比优势与多元化、高品质的飞行体验有机结合。我们坚定推进国际航线网络拓展、现代化机队投资及数字化转型战略，并持续提升服务品质。这不仅是推动业务增长的坚实基础，更有助于构建可持续的品牌价值，赢得全球旅客及合作伙伴的信赖。凭借累计服务逾3亿人次旅客所积累的信任，越捷航空将继续在世界范围内连接各地目的地，承载机遇、梦想与未来。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_15%2Fvvvvvv1-3921-9566.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_15/vvvvvv1-3921-9566.jpg?w=1200&ssl=1&quality=75"></div>
 
 越捷航空现代化机队
 
@@ -1074,21 +1126,33 @@ SAWA协会副主席、建筑师阮孟平山认为，要使木材成为普遍使�
 
 岁末佳节来临，位于 Union Square 三楼的 Noi 餐厅推出两款地中海风味节日菜单：Noël Set Menu圣诞套餐（2026年12月1日至23日）及 The Grand Festive Menu 节庆菜单（2026年12月24日至2027年1月3日）。餐厅环境优雅温馨，充满圣诞气息，适合商务会晤、庆祝特别时刻及亲友聚餐，皆是理想之选。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_03%2Fscreenshot-2026-12-03-094643-4826-6276.png&q=75"></div><p align="center"><em>节庆美馔 —— 在 Noi 特选菜单跨年盛宴尽享节庆风味</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_03/screenshot-2026-12-03-094643-4826-6276.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>节庆美馔 —— 在 Noi 特选菜单跨年盛宴尽享节庆风味</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_03%2Fscreenshot-2026-12-03-094654-5369-9361.png&q=75"></div><p align="center"><em>Screenshot 2026-12-03 094654.png</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_03/screenshot-2026-12-03-094654-5369-9361.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Screenshot 2026-12-03 094654.png</em></p>
 
 Noël Set Menu 圣诞套餐 以圣诞鸡尾酒及两款餐前小点开启，包括 Hyogo 牡蛎配 Oscietra 鱼子酱、香槟冰沙和手指青柠，以及黑松露布拉塔奶酪佛卡夏。前菜为北海道扇贝，搭配柚子、青苹果和橄榄油；随后是加拿大龙虾卡布奇诺浓汤。主菜包括香煎巴塔哥尼亚鳕鱼配苏玳甜酒冻，以及干式熟成36天的 Shimo Wagyu MS4+ 牛肋眼肉，搭配鹅肝和红酒酱汁。最后以白巧克力慕斯及肉桂覆盆子果酱椰子开心果圣诞树造型甜点收尾。
 
 The Grand Festive Menu 节庆菜单专为新年晚宴设计，以鸡尾酒配无花果酱意大利醋鹅肝马卡龙开场。前菜包括北海道扇贝及香煎西班牙红虾，搭配蒜香黄油酱和藏红花酱，随后呈上慢煮鸭肉馅意式饺子汤。主菜为西葫芦卷大西洋比目鱼，搭配柠檬白黄油刺山柑酱；随后香槟雪葩，下一道为干式熟成36天的 Shimo Wagyu MS4+ 牛肋眼肉，搭配香煎鹅肝和红酒酱汁。最后的甜点为黑巧克力球形蛋糕，内含慕斯、覆盆子果酱及榛果糖。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_03%2Fscreenshot-2026-12-01-165422-7689-2733.png&q=75"></div><p align="center"><em>Screenshot 2026-12-01 165422.png</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_03/screenshot-2026-12-01-165422-7689-2733.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Screenshot 2026-12-01 165422.png</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fzlhnwurwq%2F2026_12_03%2Fdocument2-page-0001-1964-1601.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/zlhnwurwq/2026_12_03/document2-page-0001-1964-1601.jpg?w=1200&ssl=1&quality=75"></div>
 
 Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适的节庆用餐环境，适合庆祝佳绩、接待合作伙伴，以及与家人朋友欢聚，共度岁末及新年时光。
 
 標籤：特选菜单跨年盛宴尽享节庆风味、特选菜单、节庆风味、跨年盛宴、特选节庆风味、跨年、Union Square、The Grand Festive Menu、圣诞、朋友欢聚
+
+
+---
+### 特朗普总統称将通过北约向乌克兰提供“爱国者”拦截弹
+
+*2026-12-25 11:34*
+
+据中新网报道，美国总统特朗普12月24日说，美国将通过北约向乌克兰提供一批“爱国者”导弹防御系统的拦截弹，相关费用由北约承担。
+
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/Uploaded/2026/tmxpcwvo/2026_12_24/vp0elscvktq1osnq-6072-341.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>新绛德鑫化工有限公司爆炸救援现场。新华社发</em></p>
+
+標籤：美国、特朗普、总統、佛罗里达州、海湖庄园、北约、乌克兰、导弹、泽连斯基、爱国者
 
 
 ---
@@ -1098,7 +1162,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 12月24日，俄罗斯宣布禁止146名欧洲人入境，以回应欧盟（EU）对俄实施的第22轮制裁。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fnga-9957jpg-6309.jpg&q=75"></div><p align="center"><em>俄罗斯外交部发言人玛丽亚·扎哈罗娃7月6日在莫斯科一场活动上发表讲话。图：新华社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/nga-9957jpg-6309.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>俄罗斯外交部发言人玛丽亚·扎哈罗娃7月6日在莫斯科一场活动上发表讲话。图：新华社</em></p>
 
 据俄罗斯塔斯社报道，俄罗斯外交部发言人玛丽亚·扎哈罗娃表示，禁止入境名单已扩大，涵盖欧盟机构、欧盟成员国以及其他一些支持布鲁塞尔对俄制裁政策的欧洲国家的代表。
 
@@ -1144,17 +1208,17 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 组委会表示初赛将于2027年1月2日至3日，在胡志明市体育师范大学体育馆（堤岸坊阮廌街639号）举行。应届赛事吸引来自全国各地的26支龙狮队伍参赛。除了胡志明市的龙狮队伍外，还有来自安江、林同、德乐、同塔等省市的队伍报名角逐，充分展现各地龙狮艺术的精湛技艺与独特魅力。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_22%2F1000074862-2493-9679.jpg&q=75"></div><p align="center"><em>2027年堤岸HTV国际龙狮锦标赛——堤岸杯梅花桩赛初赛抽签仪式。图：心雨</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_22/1000074862-2493-9679.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年堤岸HTV国际龙狮锦标赛——堤岸杯梅花桩赛初赛抽签仪式。图：心雨</em></p>
 
 堤岸HTV国际龙狮锦标赛已逐渐发展成为规模较大、影响广泛的传统体育文化活动。赛事旨在迎接新春佳节，同时为各地龙狮队伍提供交流经验、切磋技艺的平台。今年赛事竞争预计更加激烈，经过两天的初赛角逐后，将选出表现优秀的队伍晋级决赛。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_22%2F1000074863-4661-7709.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_22/1000074863-4661-7709.jpg?w=1200&ssl=1&quality=75"></div>
 
 市龙狮协会主席、穗城会馆理事长卢耀南鼓励各队。图：心雨
 
 据悉，决赛阶段还将邀请3支外国龙狮队伍前来参赛，与国内优秀队伍同场竞技，为观众呈现一场精彩纷呈的国际龙狮文化盛会。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_12_22%2F1000074864-7365-9768.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_12_22/1000074864-7365-9768.jpg?w=1200&ssl=1&quality=75"></div>
 
 各队参加初赛抽签。图：心雨
 
@@ -1168,13 +1232,13 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 12月22日上午，胡志明市平和坊人委会举行平和2小学升级扩建工程动工仪式，预计项目总额逾550亿元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_22%2Ftieu-hoc-binh-hoa2-8708-2785.jpeg&q=75"></div><p align="center"><em>各位代表举行项目动工仪式。图：维陈</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_22/tieu-hoc-binh-hoa2-8708-2785.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>各位代表举行项目动工仪式。图：维陈</em></p>
 
 根据设计，工程将新建一栋设有半地下层及地面4层的教学楼，总建筑面积逾3000平方米。工程竣工后，将提升学校招生接纳能力，改善教学条件，并逐步朝着达到国家标准的目标迈进。项目计划于2026年至2028年期间实施，预计施工期为300天。
 
 在动工仪式上，平和坊人委会副主席阮进林表示，面对人口增长和都市化带来的压力，扩建学校及增加教室已成为迫切需求，对地方经济社会发展具有长远意义。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_22%2Ftieu-hoc-binh-hoa2-1-3048-2637.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_22/tieu-hoc-binh-hoa2-1-3048-2637.jpg?w=1200&ssl=1&quality=75"></div>
 
 各位代表参加项目动工仪式。图：维陈
 
@@ -1192,7 +1256,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 12月21日上午，胡志明市五、九、十二年级学生参加2026—2027学年第一学期期末考试。这是胡志明市首次以全市统一规模组织上述年级的期末考，试题由胡志明市教育与培训厅统一命制。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_21%2Fhoc-sinh-lop-5-5852-5985.jpg&q=75"></div><p align="center"><em>12月21日上午，胡志明市永会坊邓陈琨小学五年级学生参加由胡志明市教育与培训厅统一命题的第一学期期末考试。</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_21/hoc-sinh-lop-5-5852-5985.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>12月21日上午，胡志明市永会坊邓陈琨小学五年级学生参加由胡志明市教育与培训厅统一命题的第一学期期末考试。</em></p>
 
 五年级全市统一考试包括阅读理解和写作两部分，每部分考试时间均为35分钟。阅读理解考试于7时30分开始，8时5分结束；写作考试于8时40分开始，9时15分结束。
 
@@ -1208,35 +1272,13 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 
 ---
-### 胡志明市在新形势下落实免费教科书政策
-
-*2026-12-18 16:56｜邓贞*
-
-据市教育与培训厅介绍，2026年9月3日，教育与培训部颁布了关于2026—2027学年教育部门重点任务和措施的《决定》。其中，第三项任务是同步修订教育课程和教科书，以满足新要求。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_18%2Fimg-9043-7377-404.jpeg&q=75"></div><p align="center"><em>胡志明市教育与培训厅要求重复使用免费教科书，并准备课本，满足2027—2028学年学生免费借阅需求。</em></p>
-
-该厅认为，教育与培训部将在2026—2027学年同步修订教育课程和教科书，因此从2028—2029学年起，往年使用的教科书可能无法重复使用。因此，若本市在2027—2028学年继续落实市人委会第446号《计划》，在全市普通教育领域推行免费教科书政策，新购置的教科书将只能使用一个学年，造成国家财政预算浪费。
-
-市教育与培训厅已向市委常务处及市人委会常务处提交报告，并抄送教育与培训部、财政厅、各坊、乡、特区人委会及普通教育机构，提请研究根据新形势调整全市普通教育免费教科书政策，具体如下：
-
-2027—2028学年将继续按照市人委会第446号《计划》推进相关工作。各普通教育机构、经常教育机构及职业教育与经常教育机构将调查家长的课本借阅需求，并盘点现有教科书，以便重复使用，避免浪费。
-
-如果课本借阅需求较2026—2027学年有所增加，各教育机构应重复使用2026—2027学年购置供学生借阅的课本，利用图书馆配备的教科书，并动员上一届学生捐赠旧课本，供下一届学生使用，以帮助2027—2028学年有借阅需求的学生和学员。
-
-制定计划，动员不再需要重复使用2026—2027学年课本的学生家长、学生及学员捐赠教科书，充实图书馆储备，以便随时向2027—2028学年有借阅需求的学生和学员提供帮助。同时，应详细测算，确保登记2027—2028学年教科书购买需求时不重复、不重叠，购买数量符合实际需求。
-
-標籤：胡志明市、教育培训厅、免费课本、教科书、课本借阅、重复使用、旧书捐赠、教育政策、普通教育、继续教育
-
-
----
 ### 2027年U17女足亚洲杯决赛圈：越南与日本、澳大利亚和印度尼西亚同组
 
 *2026-12-24 07:48｜更新：2026-12-24 07:50*
 
 据越通社援引越南足协（VFF）消息，根据12月22日在马来西亚吉隆坡亚足联（AFC）总部举行的抽签结果，越南U17女足与日本、澳大利亚和印度尼西亚同分在C组。该组汇集了多支实力强劲的球队，其中包括上届亚军和一支亚洲顶级球队。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcdhncuxjw%2F2026_12_23%2Fu17-nu-chau-a-248-689.jpg&q=75"></div><p align="center"><em>越南与日本、澳大利亚和印度尼西亚同组。图自AFC</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cdhncuxjw/2026_12_23/u17-nu-chau-a-248-689.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南与日本、澳大利亚和印度尼西亚同组。图自AFC</em></p>
 
 抽签前，越南U17女足与菲律宾和印度同处第三档种子队，在12支参赛球队的种子排名中位列第七。亚足联的分档依据是亚足联根据各队在最近三届赛事中的排名进行积分，并据此确定种子档次。 按照分档规则，越南队将与其余三个种子档次各一支球队分在同一小组。
 
@@ -1256,13 +1298,13 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 据越通社报道，12月20日下午，题为“两国一赛道”的越南老街—中国红河国际自行车赛闭幕式在越南老街省老街坊举行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_21%2Fpotal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-2-4984-7772.jpg&q=75"></div><p align="center"><em>参赛运动员。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_21/potal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-2-4984-7772.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>参赛运动员。图自越通社</em></p>
 
 老街省文体与旅游厅领导代表在闭幕式上表示，本届赛事留下的不仅是成绩、奖牌和名次，更是越南老街与中国红河两地运动员、体育代表团及人民之间结下的深厚情谊与互助精神。赛事有助于促进老街省与红河州在体育、文化和旅游领域的交流，进一步深化双方友好合作，为建设和平、友好、稳定与发展的边境地区作出积极贡献。
 
 本届国际自行车赛于12月18日至20日在老街省举行，为期三天。该赛事创办于2017年，今年是第七届。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FoLEkzPrlN42noGehH_8OVAQ1fyir6C69zqU6UlupzuGirQVSyNYFcp-d7Xv6iR1lJOZmQ0O10bfzmkzCZ_tEvIKaXk4XxuyPp13Y6DON-Zv_O3FlFFVvvqg79-rvNvtfi6U09JthB8g-GIQ6J0Sa_mUCamOTyUBrdzVEPhk_eGGPicOjOW6ENKo0UzV0ZMDAVK744Mi1mRWEasfFQYcR8lyynohtu2wBg5NgkP0A9EI%2Fvnanet_potal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-1.jpg.avif&q=75"></div><p align="center"><em>颁奖典礼。图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/oLEkzPrlN42noGehH_8OVAQ1fyir6C69zqU6UlupzuGirQVSyNYFcp-d7Xv6iR1lJOZmQ0O10bfzmkzCZ_tEvIKaXk4XxuyPp13Y6DON-Zv_O3FlFFVvvqg79-rvNvtfi6U09JthB8g-GIQ6J0Sa_mUCamOTyUBrdzVEPhk_eGGPicOjOW6ENKo0UzV0ZMDAVK744Mi1mRWEasfFQYcR8lyynohtu2wBg5NgkP0A9EI/vnanet_potal-be-mac-va-trao-giai-giai-dua-xe-dap-quoc-te-mot-duong-dua-hai-quoc-gia-lao-cai-viet-nam-hong-ha-trung-quoc-nam-2026-9234929-1.jpg.avif?w=1200&ssl=1&quality=75"></div><p align="center"><em>颁奖典礼。图自越通社</em></p>
 
 本届赛事吸引了来自两国的近600名运动员参赛，其中包括254名越南运动员和339名中国运动员，共设两个竞赛项目。其中，山地越野自行车赛在老街坊和甘塘坊举行，设男、女个人赛及越中友谊团体赛，赛程25公里；公路自行车赛设男、女个人赛及越中友谊团体赛，总赛程80公里，其中越南老街赛段45公里，中国河口赛段35公里。
 
@@ -1278,41 +1320,41 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 值越南荣军烈士节79周年（1947.7.27－2026.7.27）之际，全国人民共同缅怀和深切追思为捍卫革命成果、建设和平、独立、民主、繁荣、文明、幸福的越南而奉献青春、英勇战斗、壮烈牺牲的优秀儿女。当前，全国正如火如荼地开展“500昼夜加快推进烈士遗骸搜寻、归集和身份确认行动”。这是一项发自内心的使命，是在和平年代寻找和平缔造者的特殊征程，也是越南民族“饮水思源”、“报恩答义”优良传统的延续。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F1-7675-3629.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/1-7675-3629.jpg?w=1200&ssl=1&quality=75"></div>
 
 在胡志明市黎氏莲文化公园开展烈士遗骸搜寻、发掘和迁葬工作。图：越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F2-3016-388.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/2-3016-388.jpg?w=1200&ssl=1&quality=75"></div>
 
 2026年7月17日，党中央总书记、国家主席苏林前往胡志明市黎氏莲文化公园，看望并检查执行烈士遗骸搜寻、迁葬任务的有关力量。图：越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F3-8604-6031.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/3-8604-6031.jpg?w=1200&ssl=1&quality=75"></div>
 
 越南政府总理黎明兴与各有关力量在胡志明市和兴坊黎氏莲文化公园参加烈士遗骸迁葬工作。图：越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F4-5493-6719.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/4-5493-6719.jpg?w=1200&ssl=1&quality=75"></div>
 
 党中央书记处书记，政府副总理，国家烈士遗骸搜寻、归集和身份确认指委会主任范氏青茶查看现场初步发现的烈士遗物。图：越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F5-4403-4380.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/5-4403-4380.jpg?w=1200&ssl=1&quality=75"></div>
 
 香溪乡烈士陵园安葬逾750位烈士，其中84座烈士墓尚未确认身份信息。图：越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F6-6894-3655.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/6-6894-3655.jpg?w=1200&ssl=1&quality=75"></div>
 
 使用探测设备对烈士遗骸搜寻、归集区域内遗留的地雷、爆炸物等危险物进行探测和清除。图：越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F7-3600-4569.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/7-3600-4569.jpg?w=1200&ssl=1&quality=75"></div>
 
 协助年迈、身体虚弱的烈士亲属前往DNA生物样本采集点采集样本。图：越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F8-800-9508.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/8-800-9508.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F9-348-6610.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/9-348-6610.jpg?w=1200&ssl=1&quality=75"></div>
 
 广治古城是越南重要的历史遗迹，也是缅怀为祖国英勇牺牲的英雄烈士的重要红色教育基地。图：越通社
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fchuovhu%2F2026_07_27%2F10-1106-6906.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/chuovhu/2026_07_27/10-1106-6906.jpg?w=1200&ssl=1&quality=75"></div>
 
 “500昼夜行动”是一项发自内心的使命，是在和平年代寻找和平缔造者的特殊征程，也是越南民族“饮水思源”“报恩答义”优良传统的延续。图：越通社
 
@@ -1328,27 +1370,27 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 这是都市发展战略中的核心任务，有助实现中央和党中央政治局关于建设文明、现代、情义城市的导向。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong2-7798-6928.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/mognug/2026_07_12/song2-7798-6928.jpg?w=1200&ssl=1&quality=75"></div>
 
 在政兴坊阮维街沿线的双涌进行打桩、筑护堤（属于双涌北岸疏浚、基础设施建设、环境整饬项目，总投资超过7万3000亿元）。
 
 从曾经严重污染的河涌，至今穿心涌、双涌、环术河等整饬项目正加快进度，延续饶禄-氏艺涌的“重生”历程。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong3-930-6748.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/mognug/2026_07_12/song3-930-6748.jpg?w=1200&ssl=1&quality=75"></div>
 
 阮维街支线上的协恩桥正在完善中，连接政兴坊和富定坊（属于双涌北岸疏浚、基础设施建设及环境整饬项目）。
 
 未来，这些河涌将成为绿色空间、景观亮点，服务水路旅游、体育和社群活动。这些天工地上紧张的施工氛围，反映了政府的决心和民众在恢复河涌系统活力、迈向绿色、清洁、现代的胡志明市进程中的同行。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong4-511-2188.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/mognug/2026_07_12/song4-511-2188.jpg?w=1200&ssl=1&quality=75"></div>
 
 在安仁坊穿心涌整饬项目中的桩基连接焊接。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong5-3597-3033.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/mognug/2026_07_12/song5-3597-3033.jpg?w=1200&ssl=1&quality=75"></div>
 
 穿心涌改造项目投资总额约17万2290亿元，有望改善生活环境和胡志明市的容貌。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fmognug%2F2026_07_12%2Fsong6-8674-9893.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/mognug/2026_07_12/song6-8674-9893.jpg?w=1200&ssl=1&quality=75"></div>
 
 整饬后，饶禄-氏艺涌不仅有助改善环境，还成为胡志明市文化、体育与旅游空间。
 
@@ -1366,7 +1408,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 由于当地气温超过30摄氏度、灾区全面停电且通信受限，救援工作面临诸多困难。此外，现场存在较高的二次坍塌风险，救援人员必须周密制定救援方案，谨慎实施救援行动，以确保被困人员和执行任务人员的安全。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_07_01%2Fz7994849360553-264eff5b0697d7f9d7bf18fedb58cd12-6180-9989.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_07_01/z7994849360553-264eff5b0697d7f9d7bf18fedb58cd12-6180-9989.jpg?w=1200&ssl=1&quality=75"></div>
 
 搜救人员进入倒塌楼房展开搜救。
 
@@ -1374,13 +1416,13 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 越南公安部干部、战士在委内瑞拉拉瓜伊拉州一栋倒塌居民楼现场展开搜救行动。图片由越南公安部提供。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_07_01%2Fz7994848771513-803f5bb380906742a9cbb7983423a986-7060-4498.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_07_01/z7994848771513-803f5bb380906742a9cbb7983423a986-7060-4498.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_07_01%2Fz7994847565464-1ad20b8e5f9d1b801cd9e29dd531b669-3156-4813.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_07_01/z7994847565464-1ad20b8e5f9d1b801cd9e29dd531b669-3156-4813.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_07_01%2Fz7994846980062-b2e0b51b6487dbea7a28c957eb06a141-4534-2606.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_07_01/z7994846980062-b2e0b51b6487dbea7a28c957eb06a141-4534-2606.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Frgshuo%2F2026_07_01%2Fz7994846361584-9e25cbc05969aa874a090fbfb9f74e50-2484-5393.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/rgshuo/2026_07_01/z7994846361584-9e25cbc05969aa874a090fbfb9f74e50-2484-5393.jpg?w=1200&ssl=1&quality=75"></div>
 
 参与搜救行动的干部战士在工作间隙短暂休息、用餐。
 
@@ -1394,7 +1436,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 12月23日，越南科技记者俱乐部公布2026年十大科学技术突出事件。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_24%2Fimg-9639-4240-1999.jpeg&q=75"></div><p align="center"><em>根据市场需求开展核心技术研究。图片：越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_24/img-9639-4240-1999.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>根据市场需求开展核心技术研究。图片：越通社</em></p>
 
 这是该俱乐部第21年举办这项活动，参与评选的包括中央及地方各新闻机构负责科技领域报道的记者和编辑。
 
@@ -1422,7 +1464,7 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 
 *2026-12-23 07:26*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Ftrncmxjwq%2F2026_12_22%2Fpotal-dong-nai-khai-thac-loi-the-kinh-te-ho-huong-toi-tang-truong-xanh-8718551-3102-3575.jpg&q=75"></div><p align="center"><em>图自越通社</em></p>
+<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/trncmxjwq/2026_12_22/potal-dong-nai-khai-thac-loi-the-kinh-te-ho-huong-toi-tang-truong-xanh-8718551-3102-3575.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>图自越通社</em></p>
 
 据越通社报道，越南政府副总理胡国勇近日签署第2495号决定，批准《至2035年国家水资源战略和2075年展望》。
 
@@ -1439,67 +1481,3 @@ Noi 位于市中心 Union Square 三楼，提供地中海风味美食及舒适�
 展望2075年，越南力争建成先进、现代、高效的水资源治理体系，全面运用数字孪生技术开展水资源调配，完善从水源到用水主体的统一管理法律体系，使国家水资源安全指数跻身全球水资源安全保障水平较高的国家行列。
 
 標籤：第2495号决定、至2035年国家水资源战略、越南政府副总理、胡国勇、水资源规划、国家水资源信息系统、智能化水资源管理、水源保护
-
-
----
-### 整治“响一声”骚扰电话：彻查幕后黑手
-
-*2026-12-22 09:24｜伯新*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_22%2Fle-tien-thinh-9203-3075-9423-4419.jpg&q=75"></div><p align="center"><em>Bkav集团网络安全产品经理黎进盛</em></p>
-
-近期，“响一声”电话，或接听者刚接通并说出“喂！”后，对方就立即挂断的情况较为普遍，给民众带来困扰。《西贡解放报》记者就这一现象的本质、目的及可能产生的风险，采访了Bkav集团网络安全产品经理黎进盛。
-
-* 记者：目前，许多民众频繁接到来自陌生号码（如028、024、059等）的“响一声”骚扰电话。从网络安全角度来看，您认为这些所谓的“垃圾号码”从何而来？不法分子为何能够轻易获得这些号码？
-
-黎进盛：首先需要明确，并不存在所谓的“垃圾号段”。028（胡志明市）、024（河内）、022x、029x（各省市）等区号，以及059移动电话号码，都是国家依法分配给电信运营商的合法号码。问题不在于号段本身，而在于这些号码落入谁的手中、被用于什么目的。号段只是“外衣”，真正值得警惕的是“穿上这件外衣”的人。
-
-目前，用于“响一声”骚扰电话的号码主要来自两个渠道。第一，通过互联网电话交换机服务（SIP Trunk、虚拟总机）租用号码。这类服务原本是面向企业的合法服务，但号码却经过多层中间环节被转租，导致最初的合同签订方也不清楚实际由谁操控，给追查幕后人员带来很大困难。
-
-第二，利用号码显示伪造技术（相当于给电话“安装假车牌”），使接听者手机屏幕显示的号码并非实际来电号码，甚至冒用他人的真实号码。此外，不法分子还会将大量垃圾SIM卡插入连接互联网的“SIM卡盒”（如2026年8月被海防市公安机关捣毁的系统），或者侵入密码设置过于简单的企业总机系统并取得控制权。
-
-从使用垃圾SIM卡转向租用虚拟总机号码，是可以预见的趋势。如今，由于规定要求通过人脸识别验证SIM卡实际使用者身份，购买垃圾SIM卡变得越来越困难。不法分子则利用总机号码多层转租的环节，快速更换、弃用号码，以逃避执法部门追查。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fdureixrxkw%2F2026_12_21%2Fgoi-lam-phien-8820-7403.jpg.webp&q=75"></div><p align="center"><em>一个028开头的号码不断向胡志明市一名用户拨打“响一声”电话。图：金青</em></p>
-
-﻿一个028开头的号码不断向胡志明市一名用户拨打“响一声”电话。图：金青
-
-* 这些不法分子是如何建立并运作自动化“响一声”电话链条的？
-
-“响一声”电话实际上就像不法分子挨家挨户“敲门”：敲一下就离开，哪家有人出来开门，就会被标记。其背后是一条由四个环节组成的闭环“流水线”：
-
--准备名单：不法分子从泄露、非法买卖的数据来源收集个人信息，或使用软件根据运营商号段自动生成一系列电话号码。
-
--搭建自动拨号系统：只需一台安装自动拨号软件的电脑，连接到已租用的总机号码，系统便可自动连续拨打电话，每次只响铃几秒就自动挂断。由于拨出号码不断更换，导致用户刚拉黑一个号码，另一个号码又会打进来。
-
--分类记录反馈：系统自动记录每通电话的结果。只要电话能够响铃，就说明该号码仍在使用；有人接听，则可确认该号码有人使用。
-
-民众接听后听到的短暂沉默或铃声，正是软件在“探听”接听者是真人还是机器，或者系统正在转接呼叫的过程。尤其值得注意的是，接听者最初说出的“喂”声，可能已经无意中留下了初步语音样本。
-
--开发利用并商业化：“有效号码、真人使用”的名单会被打包，转卖给广告、催债或诈骗团伙。经过筛选的“有人应门”的号码还会被再次拨打，使用日常情境作为话术（如送货、调查），诱使接听者延长通话时间，以收集更多语音样本。今天的试探性电话，正是为日后的诈骗套路铺路。
-
-* 许多人担心，如果不慎接听或回拨这些陌生号码，是否会被扣除话费，或面临严重的网络安全风险？
-
-在越南，接听电话的一方无需支付通话费用，因此仅仅接听电话不会被扣费。不法分子之所以敢于大规模“敲门”，是因为无人接听的电话不会产生通话费用，而筛选出的“真人用户”名单却可以出售获利。
-
-只有在民众出于好奇回拨高资费服务号码或国际电话号码时，才可能产生话费损失（尤其要留意号码开头的“+”号，因为一些国际电话区号与国内区号非常相似）。
-
-然而，接听或回拨电话所付出的更大代价，并非通话费用，而是你主动确认了自己是该电话号码的“真实使用者”。此外，不法分子还可能利用通话中获取的语音，通过人工智能（AI）技术伪造声音，冒充本人致电其亲友实施诈骗，或诱骗受害者落入后续更为复杂的诈骗圈套。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fdureixrxkw%2F2026_12_21%2Fnha-may-1649-1186.jpg.webp&q=75"></div><p align="center"><em>公安部网络安全局建议民众严格遵守电话使用安全原则。图表：玉簪</em></p>
-
-* 要彻底整治“响一声”骚扰电话，管理部门和电信运营商需要采取哪些根本性措施？民众又该如何保护自己？
-
-对民众而言，应严格遵守安全准则：不要回拨只响铃几秒便挂断的陌生号码。如果不慎接听后发现对方保持沉默，应立即挂断，切勿出声，以免留下语音样本。
-
-如发现有“响一声”或诈骗嫌疑的陌生电话号码，应立即拨打156（电信运营商免费热线）举报，以便有关单位据此核查并及时拦截。
-
-用户每一次不“开门”，不法分子就会失去一个目标。只有追查出幕后租用号码的人，并取缔数据买卖源头，才能真正铲除这支“敲门大军”。
-
-公安部网络安全局近日发布紧急预警，提示“028xx”、“029xx”、“059xx”号段“响一声”骚扰电话背后潜藏诈骗侵财及窃取个人数据的风险。民众应提高警惕，严格采取预防措施，保护自身安全。为防范诈骗陷阱，网络安全局建议民众严格遵守安全准则。
-
-接到可疑电话时，应果断挂断，不要与对方争辩，也不要按照对方指示行事。绝对不要通过电话向任何人提供公民身份证号码、银行账户信息和一次性验证码（OTP），即使对方自称是公安人员或银行职员也不例外。
-
-此外，民众不要回拨陌生号段的未接来电，应主动开启双重身份验证（2FA），并为各类账户设置高强度密码。如果已经误将钱款转给诈骗分子，应立即向公安机关和相关银行报案，以便及时冻结资金，尽量减少损失。
-
-標籤：响一声、骚扰电话、虚拟总机、SIP Trunk、Bkav集团、黎进盛、电信诈骗、AI伪造声音、156举报热线、公安部网络安全局

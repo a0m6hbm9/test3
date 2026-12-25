@@ -144,7 +144,7 @@
 
 當時立法院、政黨，產業間都有分歧 ，時任國民黨立委羅淑蕾、丁守中加入 修法連署 ，主張移工薪資交由市場機制決定；台灣國民會議與台聯黨也在當年 不分區立委選舉 中，將相關主張列入政見。全國工業總會、全國商業總會表態支持，但大高雄產業總工會等勞團則強烈反對。
 
-<div align="center"><img src="https://i0.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/2027migrantdomesticworker-8.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2012年，本外勞薪資脫鉤的討論達到高峰，甚至引爆行政院、經濟部、勞委會、總統不同調的情形。圖／聯合報全文資料庫</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F2027migrantdomesticworker-8.jpg&q=75"></div><p align="center"><em>2012年，本外勞薪資脫鉤的討論達到高峰，甚至引爆行政院、經濟部、勞委會、總統不同調的情形。圖／聯合報全文資料庫</em></p>
 
 時任總統馬英九隨後於3月21日 表態 ，強調台灣長遠競爭力在於創新與品牌，而非壓低薪資，明確反對脫鉤；時任行政院長陳冲雖曾 提議 在自由經濟示範區試行脫鉤，但隔天行政院發言人即 改口 重申「脫鉤不可行」。
 
@@ -242,7 +242,7 @@
 
 移工零付費政策適用製造、漁撈業，不適用家事、建築類移工
 
-<div align="center"><img src="https://i0.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/07/4233-1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F07%2F4233-1.jpg&q=75"></div>
 
 移工若染愛滋，自費或民間捐助服藥滿2年後，才適用健保給付
 
@@ -258,7 +258,7 @@
 
 外交部臺灣獎學金主要獎助邦交國學生，115學年僅開放500位學生申請
 
-<div align="center"><img src="https://i0.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/4394-1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F4394-1.jpg&q=75"></div>
 
 教育部臺灣獎學金每年450個名額，114學年度僅有約2.73%的外籍生有機會領取
 
@@ -282,7 +282,7 @@
 
 網路流傳片面資訊，誤導雇主需照護懷孕移工
 
-<div align="center"><img src="https://i0.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/12/4466-1.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F12%2F4466-1.jpg&q=75"></div>
 
 移工、雇主北車陳抗範圍不同，網傳「警察放行移工進站抗議」並非事實
 
@@ -1818,7 +1818,7 @@ Podcast新聞真假掰專訪黃哲斌探討AI對新聞媒體的衝擊與流量�
 
 *2026-11-03 05:15｜更新：2026-11-03 05:15｜zhangyuteng*
 
-<div align="center"><img src="https://i0.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/11/156250.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>白絲帶關懷協會執行長黃葳威接受查核中心Podcast訪問。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F11%2F156250.jpg&q=75"></div><p align="center"><em>白絲帶關懷協會執行長黃葳威接受查核中心Podcast訪問。</em></p>
 
 國立政治大學與白絲帶關懷協會的最新調查顯示，學生每週上網時間高達61小時，運動卻不到10小時。害怕錯過社群話題、最新資訊的「FOMO」焦慮，正讓大人與小孩都在不知不覺中，錯過了無可取代的「真實人生」！
 
@@ -3354,7 +3354,7 @@ StopFake過去也曾查核另一則遭到扭曲的民調傳言，宣稱「 70%�
 
 「網路極化立場與無端攻擊不僅讓人眼睛痛，也著實令人心痛。」陳偉婷坦言。她特別提醒，每個人都有認知局限，面對立場差異，更應理解彼此對於「讓生活變好」的共同渴望，試著走出同溫層、與不同立場對話，才能為公共討論奠定堅實的事實基礎。
 
-<div align="center"><img src="https://i0.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/09/3.-%E6%9D%8E%E6%A0%B9%E6%94%BF%E4%B8%BB%E8%AC%9B_%E5%B7%B2%E8%A3%81%E5%88%87.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>地球公民基金會董事長李根政（右）分享數十年社運心路歷程，強調安定身心中軸才能走得長遠。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F09%2F3.-%E6%9D%8E%E6%A0%B9%E6%94%BF%E4%B8%BB%E8%AC%9B_%E5%B7%B2%E8%A3%81%E5%88%87.jpg&q=75"></div><p align="center"><em>地球公民基金會董事長李根政（右）分享數十年社運心路歷程，強調安定身心中軸才能走得長遠。</em></p>
 
 李根政從自身的「八二三砲戰」童年記憶切入，分享於高雄推動環境運動的心路歷程。他表示，當初毅然放下小學美術教師的穩定工作投入社會運動，深刻體會到行動者面對紛雜資訊、立場衝突與龐大社會議題時，極易累積憤怒與悲傷，造成身心疲憊。
 
@@ -3478,7 +3478,7 @@ StopFake團隊也向智庫「新地緣政治研究網絡」（New Geopolitics Re
 
 俄羅斯媒體利用真實存在的公共衛生議題，建構「烏克蘭軍隊爆發衛生災難」的敘事，弱化烏克蘭戰力形象與打擊士氣。
 
-<div align="center"><img src="https://i0.wp.com/tfc-taiwan.org.tw/wp-content/uploads/2026/09/154989_2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Ftfc-taiwan.org.tw%2Fwp-content%2Fuploads%2F2026%2F09%2F154989_2.jpg&q=75"></div>
 
 烏克蘭官方數據顯示，自2025年起，烏克蘭漢他病毒（Hantavirus）確診病例的確增加，主要集中於蘇梅州（Sumy Oblast）。然而，這些數據並不支持網路流傳關於「烏克蘭軍人大量感染」、「非戰鬥傷亡大幅增加」、「軍方拒絕提供醫療」，與「烏克蘭出現可人傳人的安地斯病毒（Andes virus）」等說法。
 

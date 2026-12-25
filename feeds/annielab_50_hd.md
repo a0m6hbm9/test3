@@ -220,7 +220,7 @@ At the 00:10 mark in the viral video, someone can be heard saying “isa pa,” 
 
 The same phrase and chant can be heard at the 0:09 mark in the July 6 protest video from Abante News.
 
-<div align="center"><img src="https://i0.wp.com/annielab.org/wp-content/uploads/2026/11/image5-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Protesters outside the Philippine Consulate in Admiralty on Nov. 8 (photo by Pinatud A Saleng ti Umili on Facebook)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2Fimage5-1.png&q=75"></div><p align="center"><em>Protesters outside the Philippine Consulate in Admiralty on Nov. 8 (photo by Pinatud A Saleng ti Umili on Facebook)</em></p>
 
 Overseas Filipino workers gathered outside the United Centre in Admiralty, where the Philippine Consulate is located.
 
@@ -336,7 +336,7 @@ The matching camera angle, storefront displays, and window reflections indicate 
 
 In the altered version, the shop’s nameplate also appears to reflect hanging ham, although none is visible directly in front of it.
 
-<div align="center"><img src="https://i0.wp.com/annielab.org/wp-content/uploads/2026/11/20261023_FrenchStore_HangingHams_3-1.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Screenshot of the SynthID Detector result for the altered image, where SynthID was detected.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2F20261023_FrenchStore_HangingHams_3-1.png&q=75"></div><p align="center"><em>Screenshot of the SynthID Detector result for the altered image, where SynthID was detected.</em></p>
 
 Screenshot of the SynthID Detector result for the altered image
 
@@ -352,7 +352,7 @@ The second image on X (left) is also doctored using the photo on the travel webs
 
 The items displayed inside the shop are identical in both images, and the sign outside is in the same position and at the same angle. The original photograph does not show ham hanging outside.
 
-<div align="center"><img src="https://i0.wp.com/annielab.org/wp-content/uploads/2026/11/Screenshot-2569-11-04-at-15.18.31.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>Screenshot of SynthID Detector result for the version found on Instagram, where SynthID was detected.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fannielab.org%2Fwp-content%2Fuploads%2F2026%2F11%2FScreenshot-2569-11-04-at-15.18.31.png&q=75"></div><p align="center"><em>Screenshot of SynthID Detector result for the version found on Instagram, where SynthID was detected.</em></p>
 
 Screenshot of SynthID Detector result for the version found on Instagram
 

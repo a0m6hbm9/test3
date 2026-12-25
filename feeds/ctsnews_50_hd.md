@@ -1,60 +1,206 @@
-### 94%是AI做的！中國短劇產量暴增　官方急整頓 - 國際
+### 「身分改變初心不變」　王美惠騎20年小綿羊就職 - 政治
 
-*2026-12-25 19:15｜華視新聞網*
+*2026-12-25 19:55｜華視新聞網*
 
-94%是AI做的！中國短劇產量暴增 官方急整頓
+「身分改變初心不變」 王美惠騎20年小綿羊就職
 
-中國掀起「追短劇」熱潮，根據官方統計，2026年短劇上線的數量，是2025年的近17倍，其中超過94%是由AI創作。不過，短劇市場快速膨脹，也引發內容品質及價值觀爭議。中國政府近日宣布加強管制，針對內容低俗、容易引發偏見的作品祭出限制。新政策上路後，不少短劇迷擔心未來無劇可看，業者則認為，以長遠來看，依舊是看好短劇產業的發展。
+25日全台新科縣市長、議員就職典禮，各政治人物也充分展現自己個人特色。北市部分議員高嘉瑜大展歌喉，即將舉辦婚禮的陳聖文，也現場發送喜糖。過去多以漢服亮相的桃園市議員王妃，這回也挑選羊咩咩風格漢服出席典禮，另外外嘉義市長王美惠，不如一般人就職當天選擇搭車，一大早依舊騎著陪了她20年的小綿羊機車，前往就職。
 
-短劇內容說：「我沒死1996年，這是30年前，讓那群畜生血債血償。」每集長度約一分鐘的短劇，在中國備受歡迎，根據中國官方統計，2026年1月到10月間，就有約55萬部短劇上線，是2025年的近17倍，其中超過94%的作品，是由AI所創作。
+油門一催就上路，25日嘉義市長王美惠就職典禮當天，依舊選擇騎她20年的小綿羊機車前進市府，騎車快到市府那段，嘉義市長王美惠說：「未來可以騎機車的機會較少啊，所以今日(25日)這特別的日子，我也要讓我的機車亮亮相。」
 
-短劇內容說：「張天富作為老闆，我現在通知你你被開除了，什麼。」近日中國政府宣布，對內容低俗，以及會讓人產生偏見的短劇進行管制，特別是「霸道總裁」「轉世重生」「身世反轉」等內容，被要求大幅減少數量。
+過去服務騎車，看看過去選戰期間，王美惠就是騎著同一台車穿梭嘉義服務鄰里，這回身分變了當上市長，套上西裝穿了高跟鞋絲襪，還特別畫了淡妝，不變的只有那台小綿羊，而台戰車不但接地氣，更有大咖加持，擋泥板是總統賴清德送的，安全帽則出自副總統蕭美琴。
 
-AI短劇工作室執行長崔一鳴說：「(這是)家庭倫理的AI劇集，其實這在目前12月份的政策管制裡面，是比較典型的一個，內容上面不能夠被上線的一個題材。」
+嘉義市長王美惠說：「雖然他們無法來到嘉義，不過對阿惠的鼓勵，阿惠都記在心。」而要說，小綿羊是王美惠的標準配備，那一身傳統漢服，肯定就是這位桃園新科議員！桃園市議員王妃天崩開局穿越整頓霸凌者佀廣洋說：「抱歉有點久，(沒關係，慢慢來，慢慢寫)。」桃園市議員王妃就職當天，挑了過去選戰時羊咩咩風格漢服亮相，呼應即將到來的羊年，而第一份任務就是擔任議長選舉監察員。
 
-根據中國官方說法，2026年已經下架195,000支，所謂有害低俗短劇作品，這項新政策上線後，也讓「短劇迷」的能選擇的劇情題材數量大幅下降，看短劇民眾說：「不要全刪了吧，全刪的話沒東西可以看，現在兩個手機，這個沒電了看這個，這個沒電了看那個，是吧挺好看的，這不就是人的一個精神糧食嗎，看著好看就沒事了。」
+桃園市議員王妃天崩開局穿越整頓霸凌者佀廣洋說：「像是學校開學典禮，然後我們都看到同學啊，每個都非常友好啊，還是像個小朋友一樣，一切都很不真實。」
 
-AI短劇業者表示，這個產業的市場發展迅速，導致之前的政策跟不上現在的補充政策，是為了在遏制產業亂象恢復秩序，因此短劇市場在調整過後，以長遠的角度來看依然會蓬勃發展。
+再把鏡頭轉到台北，同樣是新科議員報到的，有他們！台北市議員(民)陳聖文說：「要祝福大家平安。」即將舉辦婚禮的北市議員陳聖文，帶著老婆現場發喜糖讓大家提前沾沾喜氣，至於回鍋議員身分的高嘉瑜此刻心情，台北市議員(民)高嘉瑜說：「現在的心情喔，就是回家嗎，回家，回家，.............。」歌詞忘了不過這回音準倒是在，新科首長民代走馬上任，某些人的個人特色也成了就職亮點！
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611273105976.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EJDvBAoArVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610193091500.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/wd9HP26CS94/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/e6/fe/d3/6b/e6fed36b580a0e5f0553102eb1b60223.webp"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vGshooB_f2Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-標籤：中國、短劇、AI
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/n8wihqMPIQ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612253115858.jpg"></div>
 
----
-### 澳洲西邊豔陽.東邊大雪　新南威爾斯州迎白色耶誕 - 國際
+<div align="center"><img src="https://www.cts.com.tw/data/images/14/6a/6f/14/146a6f1430e000a52acd47413dbaf2c5.webp"></div>
 
-*2026-12-25 19:15｜華視新聞網*
-
-澳洲西邊豔陽.東邊大雪 新南威爾斯州迎白色耶誕
-
-位於南半球的澳洲，這個時節應該是陽光普照的夏季，結果卻受到沿海低氣壓影響，出現西邊放晴，東邊陰雨的罕見氣象。位於新南威爾斯州的雪梨，從平安夜開始就颳強風下大雨，體感溫度甚至只剩13度，在海拔更高的滑雪度假村，甚至下起大雪，讓當地人難得度過一個白色耶誕節。
-
-西邊的伯斯民眾正迎著陽光海浪，耶誕歌曲說：「現在看起來，愈像耶誕節了。」東邊的新南威爾斯州卻是大雪紛飛，同樣都在澳洲，卻像是兩個平行世界，民眾說：「從沒見過澳洲這種景象，這是耶誕奇蹟。」
-
-這裡是澳洲新南威爾斯州雪山地區，海拔1700公尺高的滑雪度假村，根據澳洲氣象局指出，受到沿海低氣壓系統影響氣溫驟降，導致當地只有在南半球6月到9月，才看得到的漫天風雪，竟然12月時又出現一次，讓澳洲人今年難得有了一個白色耶誕，北半球來的旅客更是疑惑，自己到底有沒有離開家。
-
-德國遊客說：「我丈夫和我25年前來過這裡，我記得啦，當時很溫暖，就是澳洲會有的天氣。」、「今年比較像德國天氣，有點飄雨，還是有暖一點，但我們沒想到是這樣。」
-
-雪梨沿岸地區也是冷颼颼，25日當天氣溫降到17度，體感溫度低到13度，成為2012年來氣溫最低的耶誕節，海邊颳起時速117公里陣風，還可能出現6公尺高大浪，民眾說：「我覺得今天一整天都會颳風，就是這樣。」、「大概只能待在室內，不能辦戶外BBQ了。」
-
-著名的邦迪海灘，只能取消耶誕節活動，更讓民眾困擾的是，強風造成雪梨兩萬多戶停電，連大雨都來攪局，部分地區降雨量超過100毫米，街上嚴重淹水，當局已經接獲34起路上救援通報。
-
-標籤：澳洲、耶誕、新南威爾斯州
+標籤：市長、議員、就職、就職典禮、小綿羊、王美惠、王妃天崩開局穿越整頓霸凌者佀廣洋
 
 
 ---
-### 寒流影響各地寒冷　北東多雨沿海風強浪大 - 氣象
+### 中國再闖台東部海域「執法」　航港局批：假執法真騷擾 - 政治
 
-*2026-12-25 19:05｜華視新聞網*
+*2026-12-25 19:50｜華視新聞網*
 
-明（26）日寒流影響，各地天氣寒冷，中部以北及宜蘭整天氣溫只有9到12度，南部及花東清晨低溫12到14度，白天約16到18度，特別在清晨臺南以北及宜花地區有10度以下低溫發生的機率，請多添加衣物注意保暖，使用瓦斯及電暖器具請注意通風及用電安全；降雨方面，北臺灣降雨機率高，雨區範圍廣，東半部地區、恆春半島及中南部山區也有局部短暫雨，中南部平地也有零星降雨機率，外出建議攜帶雨具備用；若溫度與水氣條件配合，北部、宜蘭1500至2000公尺山區及其他地區3000公尺以上高山有路面結冰及零星降雪的機率，山區活動請注意安全。
+中國再闖台東部海域「執法」 航港局批：假執法真騷擾
 
-標籤：天氣、氣象、華視生活氣象
+今年6月中國才闖入台灣東部海域，宣稱執法，而在6個多月後，中國又以反制日本和菲律賓進行海域劃界談判為由，再次宣稱到台灣東部海域，展開所謂的執法和人命救助演練。我國海巡署表示，會全程掌握中國船舶動態，同時呼籲其他船隻，如果遇上中國公務船要求配合，可以不用理會，航港局更痛批中方「假執法真騷擾」。
+
+我國海巡人員 (2026.6)說：「中國在台灣東部海域，不享有任何主權權利，你未經許可進入我方水域，已違反國際法規定。」中國海警今年6月，硬闖台灣東部海域，宣稱展開「專項執法」，而在超過半年後，中方又故技重施。
+
+中新社報導說：「(中國)交通運輸部組織福建海事局，上海海事局東海救助局，開展台灣島以東海域，海上交通專項『執法行動』，和海上人命安全救助演練。」
+
+我國海巡署重申，中國在台灣海域沒有主權權利和管轄權，並呼籲周邊海域船舶，不必理會中國公務船任何要求，航港局更痛批中方行徑，是假執法真擴權真騷擾，中方則聲稱這次行動是針對日本和菲律賓，啟動海域劃界談判，而被中國點名的日本，25日也在內閣會議正式敲定2027年度預算案。
+
+日本首相 高市早苗說：「令和9年度一般會計預算，151.7兆日圓(約31兆台幣)。」其中包括約13.4兆日圓，相當於3兆台幣的防衛相關經費，比起前一年度，成長了高達48%，不過有觀察發現，新版國防戰略顯示，未來10年日本將縮減，主力護衛艦數量，疑似準備轉向無人載具，有觀察認為這是風險相當高的賭注，畢竟在無人艦艇領域，日本無論研發或部署，都相當缺乏經驗。
+
+而中國海軍的擴張速度已超過日本和美國，同時美日兩國也達成協議，提高日本未來5年，分攤的駐日美軍經費，同樣創下新紀錄，日本外務大臣 茂木敏充說：「最大約1兆6600億日圓(約3300億台幣)，年平均3320億日圓(約676億台幣)，我們(美日)就此達成協議。」
+
+共同社報導，美日雙方也開始討論未來將駐日美軍司令部，從東京橫田基地遷至，神奈川縣的厚木基地，協議還編列相當於約458億台幣的經費，用於興建新的，駐日美軍司令部大樓，日本強化自身國防也深化與美軍合作，顯然沒有在軍事上，對中國退縮的跡象，香港星島日報專文分析，儘管中國仍希望，透過日本經濟界，試圖施壓高市政府，但日中關係不存在所謂的「政經分離」，因此到2027年雙方恐怕仍難以好轉。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EJDvBAoArVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/wd9HP26CS94/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vGshooB_f2Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/n8wihqMPIQ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115987.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115986.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115985.jpg"></div>
+
+標籤：中國、執法、海域、航港局、打開世界之門
+
+
+---
+### 天冷也要排！　鏈鋸人快閃店.壽桃吉伊卡哇掀搶購潮 - 生活
+
+*2026-12-25 19:50｜華視新聞網*
+
+天冷也要排！ 鏈鋸人快閃店.壽桃吉伊卡哇掀搶購潮
+
+連假第一天各地冷颼颼，不過依舊有人不畏低溫，在寒風中也要堅持排隊！像是超人氣IP吉伊卡哇台北店，今(25)日開賣限定版壽桃造型的玩偶，就吸引不少粉絲前來朝聖；另外在台北市西門地下街的人氣動漫鏈鋸人快閃店，上百人的排隊陣仗更壯觀，一路從地下室排到一樓室外。
+
+為你我受冷風吹，為了鏈鋸人我心甘情願，即便頂著15度的低溫，外套包好堅持排著隊，室外長長人龍，一路延伸到西門地下街，排隊民眾說：「(上午)11點開始排，怕如果太晚來的話，就沒了，所以可能大家會提早來排隊這樣，我們中午有先來過一次，就是排到差不多那邊，到那邊去，(快閃店)，應該不算少見吧，只是這些商品比較特別啦。」
+
+站了4個小時不嫌累，多達上百人的陣仗，全是為了期間限定的動漫快閃店，除了主要角色周邊之外，還有搶先日本開賣的收藏品，超強IP的魅力，還有這裡也看得見，工作人員說：「久等了，移動囉。」
+
+冷冷的天擠進暖和的室內，人手一顆熱騰騰「小壽桃」，這是吉伊卡哇台北常設店，耶誕節推出的限定版，粉白色系相間配小領結，背後繡上金色「壽」字，手掌大小的玩偶滿滿台灣味。
+
+排隊民眾說：「第一次看到，有壽桃的感覺，剛好家人也很喜歡，一人一隻這樣，我覺得(造型)很特別，然後1月也生日了，當自己的生日禮物這樣。」、「(店裡)微擠啦，就是可能走過去，我想拍個照，也是要，『借過，借過』，這樣。」
+
+就怕開賣當天人潮塞爆，所有場次採用「提前預約制」，當天以每次20分鐘，分批進場消化人流，當然對忠實粉絲而言，只要能達成心願，排再久也毫無怨言。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EJDvBAoArVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/wd9HP26CS94/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vGshooB_f2Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/n8wihqMPIQ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115986.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115985.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115984.jpg"></div>
+
+標籤：連假、壽桃、鏈鋸人、吉伊卡哇
+
+
+---
+### 「媽祖貼身攝影官」　林桔春用相機記錄家鄉故事 - 生活
+
+*2026-12-25 19:45｜華視新聞網*
+
+「媽祖貼身攝影官」 林桔春用相機記錄家鄉故事
+
+住在苗栗縣頭份市的市民林桔春熱愛攝影，退休後用鏡頭紀錄家鄉風景，尤其每年四月八，林桔春就會化身媽祖的遶境隨行攝影志工，是媽祖出巡最貼身的攝影官，被地方譽為「媽祖之光」，他勤走家鄉的永和山水庫，拍攝水庫水情，2021年乾旱嚴重，他拍攝到水庫底相隔40年重見天日的永安橋，引起全台關注，林桔春說他還會繼續拍攝家鄉美好，用鏡頭說家鄉的故事！
+
+一台相機一雙認真的眼睛，攝影師林桔春從銀行退休後，就開始記錄永貞宮媽祖，四月八遶境活動至今十多個年頭，從車隊遶境到徒步遶境，從底片相機到數位相機迭代更新，唯有他的初心歷久彌新，勤勤懇懇用照片說家鄉的故事，今年也得到台灣媽祖聯誼會肯定，被地方讚譽為「媽祖之光」。
+
+攝影師林桔春說：「媽祖之光，對對對，他們說我已經拍了18年。」穿過竹林，林桔春也三不五時往永和山水庫底走去，每次遇到水庫低水位，走到水庫淹沒區底部，拍攝照片提醒大家用水拉警報，2021年乾旱嚴重，永和山水庫蓄水率跌破1成創下歷史新低，林桔春當時拍下沉沒在水庫底，相隔40年才重見天日的「永安橋」，引起全台關注見證歷史。
+
+攝影師林桔春說：「拍拍，奇怪，怎麼會有座永安橋浮出來，到最底沒有水跑出來，我才知道有永安橋，結果全台灣的人，包括很多遊覽車都來看。」他的腳步踏過故鄉三灣角落，分享一幅幅客家風情，今年也讓鏡頭下的美景躍上客語月曆，林桔春透過鏡頭讓家鄉的美好留下永恆，一如春末盛開的油桐花，對苗栗一生浪漫的守護。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EJDvBAoArVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/wd9HP26CS94/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vGshooB_f2Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/n8wihqMPIQ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115984.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115985.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115980.jpg"></div>
+
+標籤：志工、苗栗、相機、攝影官、林桔春
+
+
+---
+### 上千宮廟齊聚佛光山　宗教團體跨海交流進場方式大不同 - 藝文
+
+*2026-12-25 19:45｜華視新聞網*
+
+上千宮廟齊聚佛光山 宗教團體跨海交流進場方式大不同
+
+高雄佛光山今(25)日舉行世界神明聯誼會，來自全球各地的宗教團體齊聚一堂，各國進場方式也大不同！菲律賓宿霧聖嬰團身穿華麗傳統服飾，主舞者站在正中央，雙手捧著聖嬰像祈福；美國原住民則戴上鷹羽冠，唱著傳統歌謠進場；台灣各地宮廟則是以神轎和陣頭迎請神明，更有巴西信眾遠道而來，捧著聖尊參與盛會，讓這場聯誼會充滿異國風情。
+
+身穿華麗傳統服飾，搭配飄逸長裙，手持羽毛扇，隨著音樂翩翩起舞，主舞者站在隊伍中央，雙手捧著聖嬰像祈福，這是來自菲律賓宿霧的聖嬰團，頭戴鷹羽冠穿著傳統服飾，跟著歌謠開心歌唱，這是美國印地安原住民，他們信仰的是大地之神，雖然沒有神像，但他們身上的裝扮都具有神聖意涵。
+
+手捧著神像進場，一旁還有信眾熱情揮手，這是台灣熟悉的宗教文化，這裡是高雄佛光山25日舉辦世界神明聯誼會，來自全台各地的神轎陣頭齊聚，還有國外的宗教團體，特地跨海參與。
+
+南美洲總主持妙佑法師說：「我們來自巴西，這是我們第三次參加神明聯誼會，從2017年，我們帶了巴西國家聖母院的黑聖母來參加，第二次，我們帶了耶穌像來參加，第三次，我們帶聖方濟各，以及聖母瑪利亞。」
+
+2024帶耶穌2026帶聖母瑪利亞聖方濟各，來自巴西的信眾手抱聖尊，這是他們第三次參加，2017年他們曾帶著遠在巴西，300年來從未踏出國門的黑聖母來台，當時吸引大批民眾關注，這場聯誼會超過，1000家海內外宮廟共襄盛舉，這場世界神明聯誼會，不只有各國神明齊聚，更能看見不同國家的信仰特色。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EJDvBAoArVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/wd9HP26CS94/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vGshooB_f2Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/n8wihqMPIQ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612223114510.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115984.jpg"></div>
+
+標籤：高雄、佛光山、宗教、宮廟
+
+
+---
+### 冬季鍋物暖胃選擇！　麻油爆炒.老母雞熬煮火鍋湯底 - 生活
+
+*2026-12-25 19:45｜華視新聞網*
+
+冬季鍋物暖胃選擇！ 麻油爆炒.老母雞熬煮火鍋湯底
+
+近期降溫想必大家都很有感，尤其今(25)日開始寒流報到，冷冷的天想吃點熱熱的火鍋，也有很多不同的選擇，有以麻油煸薑製作的燒酒烏骨雞、薑煸麻油炒雞湯。或是順應季節，以老母雞熬煮湯底，結合南瓜、紅蘿蔔甜味的鍋物，在這冷冷的天吸引饕客來嘗鮮，吃鍋暖身。
+
+以麻油煸薑煎雞肉，隨著鍋子升溫香氣也跟著飄散，豪邁倒入米酒，加入中藥包一起煮，燒酒烏骨雞，冷冷的天一口接一口，讓身體跟著一起暖起來，連鎖餐飲集團公關經理徐家瑜說：「最近因為氣溫急降，所以消費者對於火鍋的需求，也相對的增加，(觀察到)爆炒，或者是有加米酒，燒酒成分的，接受率相當的高，不僅是來客率或者是翻桌率，都有兩成以上的成長。」
+
+冬天的暖胃好味道，似乎少不了麻油，冬季限定的薑煸麻油炒雞湯，同樣有專人桌邊為你服務，麻油煸薑加入雞肉炒料一起翻炒，再倒入米酒雞湯，飄散出的陣陣香氣，吸引饕客來嘗鮮，金黃湯底讓人看了食指大動，用老母雞熬煮的湯，融合南瓜與紅蘿蔔的甘甜，業者順應季節推出期間限定新湯底，涮肉煮海鮮都沒問題，熱湯下肚暖胃又暖心。
+
+民眾說：「我覺得像全酒的話，因為你是現炒，比較不會有那種像他熬好，有點像呼攏，因為你真的可以看到酒存在，而且你炒的話又比較，又會讓食慾大開，你就更想吃嘛。」民眾說：「冬天的話，因為最近真的是溫度有掉下來，剛好就想說，這間來點，因為它也是菜單，就有一頁特別寫是麻油，就想說那吃看看，經過有聞到別桌也有在吃，也想說吃看看。」
+
+冷冷的天來吃熱熱的鍋，火鍋品牌搶攻冬季暖胃商機，也讓饕客吃鍋有不同選擇。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EJDvBAoArVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/wd9HP26CS94/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vGshooB_f2Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/n8wihqMPIQ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/79/5c/c9/ef/795cc9efd2c8517856aa182651d49eab.webp"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115985.jpg"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115986.jpg"></div>
+
+標籤：麻油、火鍋、熬煮、母雞、鍋物
 
 
 ---
@@ -71,6 +217,14 @@ AI短劇業者表示，這個產業的市場發展迅速，導致之前的政策
 民眾有備而來，迎戰這波寒流，期待能一睹久違的雪白美景，不過山上氣溫比預期還低，也有民眾臨時補給，趕緊備貨禦寒，民眾說：「買了暖暖包，手套，還有一碗魚丸湯，因為比想像中還要冷，從裡面冷到外面。」
 
 記者王顥蓉說：「吃飽穿暖一樣重要，現場還有準備燒肉粽跟熱騰騰的茶葉蛋，讓民眾可以暖手又暖胃。」還有人自備熱呼呼的麵食，感受寒冬中的療癒暖意，就盼雪花從天而降讓這趟追雪之旅留下最難忘的冬日回憶。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EJDvBAoArVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/wd9HP26CS94/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vGshooB_f2Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/n8wihqMPIQ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612233115183.jpg"></div>
 
@@ -95,6 +249,14 @@ AI短劇業者表示，這個產業的市場發展迅速，導致之前的政策
 原來他跟另外一對，分別只有9歲及13歲的姊妹檔，三人都是商圈這間餐廳創業者的小孩，三個小朋友為了幫忙店家創造流量，穿起貓熊裝跳起時下流行的舞步，貓熊裝表演者說：「因為很好玩，我們三個都覺得滿好玩，就覺得很開心。」
 
 小朋友們還會穿著貓熊裝，穿梭在商圈內跟民眾互動，這次表演，三隻貓熊意外全在台上消風，可愛又好笑的畫面不只引來觀眾掌聲，也成為活動中的一大亮點。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EJDvBAoArVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/wd9HP26CS94/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vGshooB_f2Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/n8wihqMPIQ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610183091096.jpg"></div>
 
@@ -124,6 +286,14 @@ AI短劇業者表示，這個產業的市場發展迅速，導致之前的政策
 
 金門縣長陳玉珍說：「一味的用政治性的這個語言，用政治的眼光，來看我們優秀的金門子弟，承擔這個衛生，這個醫療方面的這個重任，超脫了人性。」為自己的衛生局長護航，陳玉珍走馬上任點兵點將，相信張陽揚的經歷與能力，但張陽揚是否能讓其它金門醫生服氣，恐怕又是另一回事！
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EJDvBAoArVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/wd9HP26CS94/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vGshooB_f2Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/n8wihqMPIQ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612013107400.jpg"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612013107128.jpg"></div>
@@ -149,6 +319,14 @@ AI短劇業者表示，這個產業的市場發展迅速，導致之前的政策
 矯正署火速闢謠，表示報載疑似個案，目前均依法執行中，少年假釋案件均依相關規定嚴審，絕非過了最低執行期就能假釋，而犯案的乾哥乾妹分別被判12年和11年定讞，依據「少事法」現行規定，有期徒刑執行三分之一，才有機會假釋，最快也要2027年底才達到門檻。
 
 非本案律師包盛顥說：「服刑超過三分之一，也不代表就能夠出獄，必須綜合審酌在監表現，悔悟實據，以及未來有無再犯的可能。」而司法院和行政院，也已經將修法草案送立法院審議，打算延長「少事法」，有期徒刑得執行二分之一才能假釋，不過對家屬來說失去愛子之痛無法平復，更不能接受嫌犯被輕輕放下。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EJDvBAoArVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/wd9HP26CS94/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vGshooB_f2Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/n8wihqMPIQ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202611/202611033096871.jpg"></div>
 
@@ -178,6 +356,14 @@ AI短劇業者表示，這個產業的市場發展迅速，導致之前的政策
 
 黨部表示，原本推派的正副議長人選有報備黨中央核定，但沒有核備通過，因此形同開放投票，沒有跑票問題，至於許原龍是否涉及違反黨紀，將交由黨中央認定。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EJDvBAoArVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/wd9HP26CS94/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vGshooB_f2Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/n8wihqMPIQ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115833.jpg"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115952.jpg"></div>
@@ -205,6 +391,14 @@ AI短劇業者表示，這個產業的市場發展迅速，導致之前的政策
 事情發生在24日上午10時50左右，桃園復興路與朝陽街口，根據了解，劉姓司機向車行租賃計程車，卻長期未繳規費和罰單及ETC費用，超過兩萬元，若再不驗車牌照恐怕會被註銷，車行便派王姓司機去取回車牌，雙方剛好在路口巧遇，王姓司機上前拆車牌，沒想到劉姓司機發現後，立刻上前制止還手持木棍揮打，兩人爆發肢體衝突，過程中劉姓司機後腦勺撞擊計程車左前輪框，造成大量出血，經包紮送醫後沒有大礙。
 
 武陵所副所長劉柏春說：「警方獲報後立即啟動快打部隊，迅速趕赴現場控制兩人，避免事態擴大，並通知消防人員到場救護，隨後依法將兩人移送偵辦。」為了車牌大動干戈，最後鬧進警局和醫院，不僅掛彩受傷流血，兩人都得為自己的行為負起法律責任。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EJDvBAoArVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/wd9HP26CS94/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vGshooB_f2Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/n8wihqMPIQ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202610/202610183091083.jpg"></div>
 
@@ -236,6 +430,14 @@ AI短劇業者表示，這個產業的市場發展迅速，導致之前的政策
 
 不過短短不到一年，雲林虎尾接連發生兩起輕航機事故，加上當地過去有多次違規飛航舉報，也讓這一帶飛航管理問題引發關注。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EJDvBAoArVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/wd9HP26CS94/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vGshooB_f2Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/n8wihqMPIQ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115951.jpg"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115955.jpg"></div>
@@ -266,6 +468,14 @@ AI短劇業者表示，這個產業的市場發展迅速，導致之前的政策
 
 對此當事救護車業者回應，事發當下駕駛已多次停等確認車流，對於事故深感遺憾，將持續配合調查，而根據了解蔣姓女騎士就住在不遠處，卻疑似沒有禮讓鳴笛救護車，發生事故受了重傷，家人只希望傷勢能盡快好轉，回到溫暖的家。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EJDvBAoArVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/wd9HP26CS94/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vGshooB_f2Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/n8wihqMPIQ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115954.jpg"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115953.jpg"></div>
@@ -291,6 +501,14 @@ AI短劇業者表示，這個產業的市場發展迅速，導致之前的政策
 警方獲報後，立即調閱周邊監視器追查，嫌犯不到19小時就落網，嫌犯被逮坐在地上低著頭，他恐怕沒想到，費盡心思搶來的金項鍊竟然是假貨，價值只有新台幣500元，屏東縣警屏東分局偵查隊分隊長李致易說：「將犯嫌拘提到案，並查扣作案開山刀，以及贓物金項鍊等證物。」
 
 嫌犯想靠搶劫撈一筆，沒想到搶來的竟是假金項鍊，不但白忙一場，還得為自己的行為付出代價。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EJDvBAoArVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/wd9HP26CS94/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vGshooB_f2Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/n8wihqMPIQ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202609/202609263083292.jpg"></div>
 
@@ -319,6 +537,14 @@ AI短劇業者表示，這個產業的市場發展迅速，導致之前的政策
 台北市長蔣萬安VS.記者說：「您是跟賴總統差距最小的人選，您會有志於2028嗎，謝謝謝謝。」前台中市長盧秀燕說：「對國民黨來講，如果想要重返執政的話，有幾個事情那我覺得一定要做，第一個就是團結一定要團結，第二個呢要勇敢。」
 
 盧秀燕即將全台走透透，能否幫藍營凝聚重返執政的能量？留待時間慢慢揭曉。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EJDvBAoArVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/wd9HP26CS94/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vGshooB_f2Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/n8wihqMPIQ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115957.jpg"></div>
 
@@ -350,6 +576,14 @@ AI短劇業者表示，這個產業的市場發展迅速，導致之前的政策
 
 不過國民黨也不平靜，何淑萍和俞叁發在投給藍敏煌和蔡旺璉後，便接連宣布退黨，使得國民黨在基隆市議會的版圖不僅沒有過半，還比民進黨少1席，議會風波一波未平一波又起，引發外界關注。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EJDvBAoArVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/wd9HP26CS94/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vGshooB_f2Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/n8wihqMPIQ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612213114179.jpg"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612213114150.jpg"></div>
@@ -374,11 +608,19 @@ AI短劇業者表示，這個產業的市場發展迅速，導致之前的政策
 
 彰化分署表示，透過檢察機關與行政執行機關的專業分工，辦理偵查中扣押物變價，除有助於維護扣押物之經濟價值，亦能減少長期保管所衍生的負擔。彰化分署提醒，拍賣標的以現場實物為準，分署不負物之瑕疵擔保責任，民眾應於競標前自行確認手錶及相關配件之現況，詳細應買資格、繳款方式及注意事項，請參閱拍賣公告。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115806.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EJDvBAoArVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115805.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/wd9HP26CS94/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115800.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vGshooB_f2Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/n8wihqMPIQ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115806.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115805.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115800.jpg&q=1"></div>
 
 標籤：拍賣、彰化、手錶、勞力士
 
@@ -416,6 +658,14 @@ AI短劇業者表示，這個產業的市場發展迅速，導致之前的政策
 
 從《週末最強大》傳承台灣本土綜藝文化，到《宇宙啦啦隊》打造跨國偶像養成舞台，華視兩大綜藝節目雙雙躋身 OTT 影音平台年度前五強，不僅獲得觀眾肯定，也展現華視節目的跨平台影響力與長尾收視效應。華視將持續深耕台灣原創內容，透過多元題材、文化傳承與創新製作，為觀眾帶來更多精彩的優質節目。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EJDvBAoArVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/wd9HP26CS94/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vGshooB_f2Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/n8wihqMPIQ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://www.cts.com.tw/data/images/43/18/13/82/431813823cf7bda4faa69fdcee8c25a2.webp"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/7b/c9/74/cd/7bc974cd1278530319576643326a4e3d.webp"></div>
@@ -442,6 +692,14 @@ AI短劇業者表示，這個產業的市場發展迅速，導致之前的政策
 
 不僅蔣市長對新市府有期待，作為中央的代表，鄭麗君也向蔣萬安喊話。行政院副院長鄭麗君說：「要代表卓院長在此我們要歡迎，接下來蔣市長，多多出席我們每一週的行政院院會，讓中央地方直接溝通。」台北市長蔣萬安說：「我們其實很多跟中央協調溝通，我們也都會透過行政院院會，還有各種方式跟管道來緊密地合作。」新市府正式走馬上任，台北畢竟作為首都，無論是市長還是局處首長，每個布局都被仔細檢視。
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EJDvBAoArVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/wd9HP26CS94/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vGshooB_f2Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/n8wihqMPIQ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612013107486.jpg"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202611/202611303106917.jpg"></div>
@@ -465,6 +723,14 @@ AI短劇業者表示，這個產業的市場發展迅速，導致之前的政策
 技嘉尾牙誠意十足，不只請來當紅藝人，更祭出超豪華抽獎獎項，送出8輛豪華轎車6輛機車及多項家電，還準備160萬元現金獎，董事長葉培城更在晚會尾聲驚喜宣布，全體員工人人有獎，每人可領3萬元大紅包，總金額近兩千萬元。
 
 技嘉董事長葉培城說：「今(24)日是一個很值得慶祝的日子，因為你們都知道，技嘉40歲了。」技嘉先前捲入輝達GB300設備流向爭議，葉培城坦言今年遇到「小逆風」，但向全體員工喊話「沒在怕」，更直言不碰灰色地帶，有把握明年東南亞業績先不算，2027還是高度成長，只是在拚穩健成長的同時，如何因應瞬息萬變的國際政經局勢，成為公司的一大課題。
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EJDvBAoArVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/wd9HP26CS94/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vGshooB_f2Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/n8wihqMPIQ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612103110477.jpg"></div>
 
@@ -516,6 +782,14 @@ AI短劇業者表示，這個產業的市場發展迅速，導致之前的政策
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/5a/61/e9/18/5a61e91855291b9e7f00e378bc16f5bc.webp"></div>
 
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EJDvBAoArVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/wd9HP26CS94/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vGshooB_f2Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/n8wihqMPIQ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612103110527.jpg"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612093110285.jpg"></div>
@@ -526,33 +800,13 @@ AI短劇業者表示，這個產業的市場發展迅速，導致之前的政策
 
 
 ---
-### 「春仔花」不只妝點新娘　巧手匠轉戰成神明造型師 - 藝文
+### 寒流影響各地寒冷　北東多雨沿海風強浪大 - 氣象
 
-*2026-12-15 18:00｜華視新聞網*
+*2026-12-25 19:05｜華視新聞網*
 
-「春仔花」不只妝點新娘 巧手匠轉戰成神明造型師
+明（26）日寒流影響，各地天氣寒冷，中部以北及宜蘭整天氣溫只有9到12度，南部及花東清晨低溫12到14度，白天約16到18度，特別在清晨臺南以北及宜花地區有10度以下低溫發生的機率，請多添加衣物注意保暖，使用瓦斯及電暖器具請注意通風及用電安全；降雨方面，北臺灣降雨機率高，雨區範圍廣，東半部地區、恆春半島及中南部山區也有局部短暫雨，中南部平地也有零星降雨機率，外出建議攜帶雨具備用；若溫度與水氣條件配合，北部、宜蘭1500至2000公尺山區及其他地區3000公尺以上高山有路面結冰及零星降雪的機率，山區活動請注意安全。
 
-早期嫁娶時，新娘頭上都會戴著傳統工藝「春仔花」添喜氣，彰化鹿港的春仔花匠師龔微芹，不僅把這門老手藝發揚光大，甚至還為媽祖設計牡丹花項鍊，大受廟宇歡迎，意外打開「服務神明」新市場，被封為「神明的造型師」，一起來看看她如何用一雙巧手，讓傳統工藝綻放新生命。
-
-一圈又一圈，把五彩繽紛的繡線細心纏繞在紙片上，栩栩如生的花朵，全出自鹿港春仔花匠師龔微芹的一雙巧手。春仔花匠師龔微芹說：「其實它這個就是要有三心，就是用心、細心、耐心才能纏出一朵美麗的花。」
-
-春仔花又稱繡線花或纏花，早期是鹿港娶新娘不可缺少的裝飾，但隨著時代變遷嫁娶需求減少，龔微芹意外打開「服務神明」的新市場。
-
-當年幫朋友進香的媽祖，設計了一款醒目的牡丹花項鍊大受好評，後來常接到廟宇訂單，服務對象從新娘擴大到神明，以讓她被封為神明的造型師。
-
-春仔花匠師龔微芹說：「因為神明祂出門也喜歡漂漂亮亮，所以我們做神明的項鍊。」龔微芹因為兒時見嬸嬸用繡線纏繞出一朵花，覺得新奇開始走上工藝這條路。
-
-從剛開始失敗了一千多片花葉，到現在她用一雙巧手做出各式精緻作品，為了不讓工藝失傳她也利用空閒時間，到學校社團擔任指導老師，帶領學生體驗這項傳統工藝。
-
-學生說：「有些材料的話可以和家人一起學，比較傳統希望它能傳承下去。」憑著這股堅持與巧思，將傳統春仔花加入創新，更透過校園傳承，讓這門指尖上的老工藝，繼續綻放新生命。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612243115712.jpg&q=75"></div>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115703.jpg&q=75"></div>
-
-<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612243115708.jpg"></div>
-
-標籤：彰化、傳承、手藝、傳統工藝、花
+標籤：天氣、氣象、華視生活氣象
 
 
 ---
@@ -560,23 +814,31 @@ AI短劇業者表示，這個產業的市場發展迅速，導致之前的政策
 
 *2026-09-04 16:57｜華視新聞網*
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/b3/74/04/9c/b374049c4ee736dd81b9972ea131efa3.webp"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fb3%2F74%2F04%2F9c%2Fb374049c4ee736dd81b9972ea131efa3.webp&q=75"></div><p align="center"><em>放棄台達電轉光寶科？ 蔡明翰曝長短線投資人操作方法</em></p>
 
 電源雙雄台達電和光寶科，近期股價表現兩樣情！台達電漲幅壓抑，光寶科卻逆勢大漲，半年來漲幅將近一倍，讓不少台達電投資人感到無奈。資深分析師蔡明翰分析，不同屬性的投資人，就會做出不一樣的選擇，以目前盤勢來看，光寶科適合短線操作，長線還是選擇台達電。
 
 蔡明翰比對台達電和光寶科優勢並指出，台達電是AI電力基礎建設龍頭，台達電護城河較深且廣，盈餘能見度高；光寶科集中於特定強勢產品，盈餘快速改善但波動較大。他進一步解釋，光寶科因為現在基期低，所以相對比較有成長空間，但波動也會因此變大。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/56/c9/a7/f7/56c9a7f7eb6f129b5b88145d3ae7c7ec.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F56%2Fc9%2Fa7%2Ff7%2F56c9a7f7eb6f129b5b88145d3ae7c7ec.webp&q=75"></div>
 
 從未來預估獲利成長幅度來看，資料顯示，台達電去年EPS成長幅度是70%，2026年再成長77%，甚至到2027年還有58.5%的成長幅度；光寶科2025年EPS成長幅度是27%，2026年成長52%，2027年成長13.5%。以目前的預估來看，長線來看，台達電是較有成長潛力，光寶科則是反映今年營收的成長。
 
 蔡明翰建議，剛進買進台達電的投資人，若是閒錢這筆資金最好抱到年底，相對來說風險會比較低，如果只是1-2週的時間，短線較難獲利。總結而言，短線可考慮光寶科，長線則建議選擇市占率高且技術層次較佳的台達電。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/9c/dd/bd/bd/9cddbdbd22b3b6add211a92a895eb033.webp"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F9c%2Fdd%2Fbd%2Fbd%2F9cddbdbd22b3b6add211a92a895eb033.webp&q=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/08/43/d8/d7/0843d8d77eac5b29a7a20afbc211919d.webp"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EJDvBAoArVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/4a/bc/7d/19/4abc7d19a49365468cb4b9555476a3d6.webp"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/wd9HP26CS94/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vGshooB_f2Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/n8wihqMPIQ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F08%2F43%2Fd8%2Fd7%2F0843d8d77eac5b29a7a20afbc211919d.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F4a%2Fbc%2F7d%2F19%2F4abc7d19a49365468cb4b9555476a3d6.webp&q=75"></div>
 
 <div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115971.jpg"></div>
 
@@ -652,11 +914,19 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 主辦單位設置了18個永續展區，要寓教於樂，傳達環境永續、愛護自然生態的理念，現場還有親子設施可以讓家長和小朋友一起同樂，希望能讓大小朋友，在探索萬物同時，一起為環境永續盡一份心力。
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202602/20260228-1266964.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EJDvBAoArVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2Fnews%2Fphoto%2Fcna%2F202612%2F202612243115712.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/wd9HP26CS94/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115703.jpg&q=75"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vGshooB_f2Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/n8wihqMPIQ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202602%2F20260228-1266964.jpg&q=75"></div>
+
+<div align="center"><img src="https://www.cts.com.tw/data/images/news/photo/cna/202612/202612243115712.jpg"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612243115703.jpg&q=1"></div>
 
 標籤：宜蘭、環境、博覽會、永續
 
@@ -704,10 +974,18 @@ YouTuber水電爸爸 快轉說：「那時候就是，很多客戶有一樣相�
 
 只是tripleS有兩名成員，疑似因為護照問題，無法如期抵達，臨時取消今日的登台，粉絲說：「主辦單位跟相關售票單位應該要有一些補償的措施，不然對歌迷來說，真的是還滿傷心的，如果可以退的話，可能會退啦。」，粉絲難免失望，還有人喊退票，不過大部分的還是期待，她們第二場的精彩表演。
 
-<div align="center"><img src="https://www.cts.com.tw/data/images/78/1f/58/5c/781f585ce3351b3e886ae8e4ac097362.webp"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/EJDvBAoArVQ/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115870.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/wd9HP26CS94/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
 
-<div align="center"><img src="https://www.cts.com.tw/data/news/photo/cts/202612/202612253115869.jpg"></div>
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/vGshooB_f2Y/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://i0.wp.com/i.ytimg.com/vi/n8wihqMPIQ4/maxresdefault.jpg?w=1200&ssl=1&quality=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fimages%2F78%2F1f%2F58%2F5c%2F781f585ce3351b3e886ae8e4ac097362.webp&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115870.jpg&q=75"></div>
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.cts.com.tw%2Fdata%2Fnews%2Fphoto%2Fcts%2F202612%2F202612253115869.jpg&q=1"></div>
 
 標籤：高雄、音樂、亞洲明星盛典AAA

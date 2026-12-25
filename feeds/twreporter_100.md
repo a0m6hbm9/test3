@@ -1022,7 +1022,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 不論群眾擔心間諜滲透，或有心人士向這股恐懼見縫插針，「對國家安全的陌生心理」或許正是脆弱根源。專家強調，「國安問題不應該依靠人的判斷，必須建立制度保護。」
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20250709053920-7b2e4386e7b8b16129f38f11a1e40f22-mobile.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>手機的影音紀錄功能愈來愈強大，也更容易引發民眾對於街拍者對國安的危害疑慮甚至恐慌。（圖為設計畫面，非指涉）（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250709053920-7b2e4386e7b8b16129f38f11a1e40f22-mobile.jpg&q=75"></div><p align="center"><em>手機的影音紀錄功能愈來愈強大，也更容易引發民眾對於街拍者對國安的危害疑慮甚至恐慌。（圖為設計畫面，非指涉）（攝影／陳曉威）</em></p>
 
 當國家安全和個人隱私產生衝突時，台灣是否已有足夠準備？近期網路上頻傳「檢舉可疑路人」的貼文，並持續引發論戰與誤會，導致因政治分裂的社群媒體更加極化，甚至成為有心人士發動「認知作戰」的養分。
 
@@ -1034,7 +1034,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 黃瑜萍回應「我是高雄人，搬來台北工作」，對方又發抖著追問她的生日、星座、血型。兩人的對話時間不到3分鐘，僅是捷運中正紀念堂站到下一站古亭的短短距離。因為黃瑜萍必須趕著下車，她既無法向對方確認「為什麼懷疑我？」也來不及安撫對方情緒，究竟她被懷疑在偷拍或是間諜，黃瑜萍一頭霧水，心裡只留下恐慌的種子。
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20250708214552-dfd2f745cd97fb56d726e34b28e52cc3-mobile.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>健身教練黃瑜萍自詡是「台派」支持者，被懷疑一事雖讓她錯愕，但她也相信這是溝通的機會。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250708214552-dfd2f745cd97fb56d726e34b28e52cc3-mobile.jpg&q=75"></div><p align="center"><em>健身教練黃瑜萍自詡是「台派」支持者，被懷疑一事雖讓她錯愕，但她也相信這是溝通的機會。（攝影／陳曉威）</em></p>
 
 在親身面對爭議之前，黃瑜萍雖看過不少類似的網路貼文，但從未深入瞭解，「以前看到那些討論和影片，我覺得應該大多是造假，有人在刻意散播假資訊，想營造我們『台派』都很不理性的形象。」
 
@@ -1056,7 +1056,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 但該人士強調，從事上述行為「不代表一定犯法」，假設記錄路人拍照行為的「檢舉者」在網路上影射對方是中國間諜，檢舉者甚至可能涉《刑法》妨害名譽。
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20250709055524-f102636495cf7e4cc50a8c8ac16dd3c2-mobile.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圖為2023年漢光演習期間，民眾與媒體一同在桃園機場觀景台拍攝演習課目實施情形。（攝影／林彥廷／資料照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250709055524-f102636495cf7e4cc50a8c8ac16dd3c2-mobile.jpg&q=75"></div><p align="center"><em>圖為2023年漢光演習期間，民眾與媒體一同在桃園機場觀景台拍攝演習課目實施情形。（攝影／林彥廷／資料照片）</em></p>
 
 拍攝影像之後，用途是否涉及商業利益、誹謗或公然侮辱，以及被拍攝者的年齡，這些條件都是衡量路上「公開拍人」犯法與否的依據；那麼記錄台灣街道，甚至軍事設施和關鍵基礎設施周遭的地貌，又可能碰觸哪些法律爭議？
 
@@ -1076,7 +1076,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 陳彥廷表示，國家安全和情報戰等詞彙對大眾而言十分神祕，再加上兩岸局勢詭譎，任何一點風吹草動都難免引發臆測，此刻保持冷靜並理解法律，比個人實施檢舉行動更重要。
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20250708214651-a01943ebffe719db8e2b86705cfc9bb0-mobile.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>台灣防禦協會理事長陳彥廷強調，軍事知識雖然神祕，但民眾遇到陌生情況時或言論時，查證和冷靜以對才能破除慌張。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250708214651-a01943ebffe719db8e2b86705cfc9bb0-mobile.jpg&q=75"></div><p align="center"><em>台灣防禦協會理事長陳彥廷強調，軍事知識雖然神祕，但民眾遇到陌生情況時或言論時，查證和冷靜以對才能破除慌張。（攝影／陳曉威）</em></p>
 
 為了解決長期曖昧難解的民眾拍攝爭議，國防部還新訂 《軍事營區安全維護條例》 ，即將於8月1日上路。該條例設計各項管制措施，定義何謂「重要軍事設施或軍事機關之駐地」，可望將過去的灰色地帶明文化，界定出合法、非法拍攝之間的界線。國防部參謀本部聯合作戰計畫處處長董冀星補充，未來若因訓練需求，必須臨時劃定限制區域，軍方會在45天前進行公告。
 
@@ -1088,7 +1088,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 由於社群媒體必須不斷吸引用戶「黏在螢幕上」，平台方會透過程式演算法加強熱門話題，並鼓勵網友即時互動，這些因素都加固了陰謀論的土壤，甚至讓有心人士更容易發起「認知作戰」。吳易叡分析，網友們的負面情緒，以及憤怒感、羞辱言行都會被社群平台上的討論放大，在俗稱「同溫層」的迴聲室效應（Echo Chamber Effect）影響中兩極化。
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20250708224342-554d879b5840b6b933d6da273fbff9b3-mobile.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>社群平台Threads上流傳關於「可疑街拍」的各種檢舉與教戰守則。（圖片來源／Threads截圖拼接）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250708224342-554d879b5840b6b933d6da273fbff9b3-mobile.jpg&q=75"></div><p align="center"><em>社群平台Threads上流傳關於「可疑街拍」的各種檢舉與教戰守則。（圖片來源／Threads截圖拼接）</em></p>
 
 醫學專家看待認知作戰的角度是：在心理上容易形成「現實的錯亂感」。吳易叡解釋，人們變得難以分辨「哪些是真實經驗？哪些是受操弄的資訊？」久而久之，事物的真相不再受重視，或失去可供檢驗的客觀標準，因為人們開始懷疑原本具有公信力的媒體、由政府發布的官方訊息，只相信自己熟悉的消息來源。
 
@@ -1102,7 +1102,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 史文德森主張，恐懼並非最適當的選擇，因為「恐懼極少讓我們對『恐懼的對象』有所認識」，一旦人們對風險產生執迷，危害可能勝過恐懼的對象本身。他更寫道，當個人或社會基於恐懼採取自保行動，這過程中產生的焦慮，通常是「反映自己的脆弱」多於「我們所懼怕的現象」。
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20250708231213-931043aafc136650010f09274e041e76-mobile.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>民眾在松山機場外圍拍攝飛機降落，現場雖標示禁止攝影、記述等告示牌，但僅限於「管制內」適用。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250708231213-931043aafc136650010f09274e041e76-mobile.jpg&q=75"></div><p align="center"><em>民眾在松山機場外圍拍攝飛機降落，現場雖標示禁止攝影、記述等告示牌，但僅限於「管制內」適用。（攝影／陳曉威）</em></p>
 
 不論群眾擔心間諜滲透，或有心人士向這股恐懼見縫插針，在各界專家眼裡， 「對國家安全的陌生心理」或許正是脆弱根源 。
 
@@ -1124,7 +1124,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 至於法律能否跟上兩岸風險升溫的速度？ 蘇彥圖認為，政府必須制定有效預防滲透的法律工具，同時向民間說明「現在發生什麼事？」或許這作法會遭民眾質疑緩不濟急，但以現況觀察，中國問題將會長期存在，唯有建立制度，透過不同的法律判例持續修正它，才能健全民主政體的防禦韌性 ，「這過程不應該是民主的弱點，而是強項。」
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20250708214711-0cf21eb5a99883e2bab02240e94046d2-mobile.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>陳彥廷形容，建立「防衛意識」就像為國家安全買保險，備而不用即可，莫須為此焦慮。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250708214711-0cf21eb5a99883e2bab02240e94046d2-mobile.jpg&q=75"></div><p align="center"><em>陳彥廷形容，建立「防衛意識」就像為國家安全買保險，備而不用即可，莫須為此焦慮。（攝影／陳曉威）</em></p>
 
 當中國威脅來到眼前，台灣內部尚未做好準備，導致焦慮與陰謀論橫行，陳彥廷正致力扭轉現況，他常在民防課堂上詢問聽眾：「你家的巷口有幾支監視器、最近的消防栓和AED（自動體外心臟電擊去顫器）在哪裡？郵差都幾點來按門鈴？」能完整回答者卻寥寥可數。
 
@@ -1146,7 +1146,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 事發半個月後回想當下，她笑說：「我練這麼壯，那位女生還敢伸手擋住我，我覺得她很愛台灣這個國家，才會有勇氣去做這件事。」
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20250708214613-9354fbdf61a69726172625684df9c711-mobile.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>黃瑜萍希望，守護「民主自由」的過程，應是珍惜這股價值觀，不能因為恐懼而改變標準。（攝影／陳曉威）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20250708214613-9354fbdf61a69726172625684df9c711-mobile.jpg&q=75"></div><p align="center"><em>黃瑜萍希望，守護「民主自由」的過程，應是珍惜這股價值觀，不能因為恐懼而改變標準。（攝影／陳曉威）</em></p>
 
 
 ---
@@ -1154,7 +1154,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 *2026-12-14 16:00*
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261214202446-f65306a2139f01b1cae44d29fef1f745-mobile.png?w=800&ssl=1&quality=75"></div><p align="center"><em>隨著都市發展與擴張，都市中的綠蔭正在逐漸凋零，如何維持都市綠蔭、降低樹木倒伏風險，是面對全球暖化極端高溫下，各國都在試圖解決的問題。（攝影／謝佩穎；設計／黃禹禛）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261214202446-f65306a2139f01b1cae44d29fef1f745-mobile.png&q=75"></div><p align="center"><em>隨著都市發展與擴張，都市中的綠蔭正在逐漸凋零，如何維持都市綠蔭、降低樹木倒伏風險，是面對全球暖化極端高溫下，各國都在試圖解決的問題。（攝影／謝佩穎；設計／黃禹禛）</em></p>
 
 近年來奧斯陸、新加坡、巴賽隆納等多個城市推動「3-30-300」的都市林目標，希望達到家家戶戶窗戶看出去至少有3棵樹、社區樹冠覆蓋率達到30%、從城市各個角落走300公尺就能找到綠地。我國環境部也以此為目標，從2027年啟動「 國土綠蔭氣候調適計畫 」。
 
@@ -1174,7 +1174,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 移除樹木能解決樹木倒伏可能造成的風險，卻也減少了大樹底下原有的樹蔭遮蔽。隨著全球暖化愈來愈嚴峻，極端高溫也威脅著戶外活動的人群，樹蔭是最有效的庇護。
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261214004213-b9cc5a3761256b4837f2484c8e5415ab-mobile.jpg?w=800&ssl=1&quality=65"></div><p align="center"><em>樹蔭是免費的冷氣，根據研究，炎熱的夏天在樹蔭底下可降低體感溫度攝氏5度以上，同時又能兼具生態、減碳與景觀功能。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261214004213-b9cc5a3761256b4837f2484c8e5415ab-mobile.jpg&q=55"></div><p align="center"><em>樹蔭是免費的冷氣，根據研究，炎熱的夏天在樹蔭底下可降低體感溫度攝氏5度以上，同時又能兼具生態、減碳與景觀功能。（攝影／謝佩穎）</em></p>
 
 不過，在種樹之前，需先釐清都市中哪裡缺少樹蔭、哪裡還有種樹的空間，找出合適的位置，才能夠規劃出適合當地環境的樹種。
 
@@ -1182,7 +1182,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 《報導者》收集六都開放資料庫發現，每個縣市統計與管理的方式落差很大。目前僅有台北市、台中市有公開全市的行道樹與公園樹樹籍資料，且有在每棵樹上標註QRcode追蹤，高雄市、台南市、桃園市、新北市則僅有公開局部區域或特定樹木的調查資料。以面積最大的高雄市來看，行道樹與公園樹總數應超過32萬棵，但在高雄市農業局的樹木分布地圖，僅登錄734棵特定紀念樹木與受保護樹木，而不包含其他非受保護的樹。
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261214104826-78f01d47f1867b32ab9dd32207dd57a4-mobile.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261214104826-78f01d47f1867b32ab9dd32207dd57a4-mobile.png&q=75"></div>
 
 高雄市政府公園處表示，由於樹木普查所需要的人力行政成本龐大，「只能看每年分配多少預算，才能做多少調查。」且公共行道樹除了公園處管理外，還有很多依照土地分屬於水利局、教育局、觀光局等不同單位管理，很難比較整座城市行道樹增減的情況。
 
@@ -1200,7 +1200,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 台北市政府公園處也坦言，樹木調查的資料準確度確實是一大挑戰，出錯與修正幾乎是每天的家常便飯。公園處副總工程司陳俊成說，要維持18萬棵樹木調查就像有18萬個病歷要記載，需要大量的人力成本，每個月要做巡查的更新，但公園處人力有限，很多同仁白天在外面實地工作，晚上常常回辦公室加班登錄資料，即使人員盡力仍會有登載缺漏。
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261214004751-0006f8e3b0858037b9918a3fa3d5e3d5-mobile.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>樹木是生命體，當人們需要綠蔭時也要給予樹木足夠的生長空間、良好的養護資源，水泥叢林裡的樹木才有辦法長大成蔭，否則可能成為隨時都會倒下的風險因子。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261214004751-0006f8e3b0858037b9918a3fa3d5e3d5-mobile.jpg&q=75"></div><p align="center"><em>樹木是生命體，當人們需要綠蔭時也要給予樹木足夠的生長空間、良好的養護資源，水泥叢林裡的樹木才有辦法長大成蔭，否則可能成為隨時都會倒下的風險因子。（攝影／謝佩穎）</em></p>
 
 行道樹的每木逐棵調查列管曠日費時且所費不貲，能依靠其他科技工具輔佐嗎？
 
@@ -1216,15 +1216,15 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 分析發現台北市都會區的樹冠面積約減少20公頃，其中有11.5公頃是成片減少，例如北投的洲美焚化爐旁農地、國道一號交流道周圍綠地、溪洲河濱公園與元利莊園建案開發等導致的樹冠縮小，而8.7公頃則是小於0.1公頃的零星樹冠面積縮小則散落在市區各地。
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261214104849-efa55b2c8626149be57bae582210fef1-mobile.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261214104849-efa55b2c8626149be57bae582210fef1-mobile.png&q=75"></div>
 
 台中市都會區內的樹冠則減少約8.7公頃，其中成片減少約5公頃，包含北屯台中巨蛋周圍的土地開發及台中文山焚化爐附近的土地利用等；零星樹冠面積則減少約3.7公頃，但也增加約2.7公頃，減少的區域集中在北屯區，而樹冠增加的區域則大多分布在西屯的東海大學、中央公園及旱溪河濱步道。
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261214104857-a3859e4e441725c13276a3ae999972fa-mobile.png?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261214104857-a3859e4e441725c13276a3ae999972fa-mobile.png&q=75"></div>
 
 高雄市都會區則減少了約35公頃的樹冠面積，有約26.8公頃是成片樹冠的消失，主要集中在前鎮凱旋站、左營世運站、楠梓台積電以及大林蒲南星計畫周邊的土地開發；而市區零星的樹冠縮減約8.4公頃，有60%位在左營及楠梓區，與近年都市擴張的輪廓相符。
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261214104904-f0b09e8341158f5745808c3c7f98d62e-mobile.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261214104904-f0b09e8341158f5745808c3c7f98d62e-mobile.png&q=75"></div>
 
 需要特別留意的是，由於衛星資料容易受到雲層、光線、資料傳輸解析度的影響，3座城市的可辨識範圍約僅有7成，無法代表全區的情況，僅能看出減少的趨勢。沈聖峰認為，這樣的分析方式合理，也可以看出三大都會區都有樹冠縮減的情況，「但不宜放在一起做排名。」
 
@@ -1240,7 +1240,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 沈聖峰說，擴大樹冠的第一步是讓現有的健康樹木繼續安全長大，減少過度修剪與人為干擾， 若有倒伏或死亡風險的樹木則需要專業診斷與處置 ，以免過度移除；要種植新的樹， 不是哪裡有空間就種哪裡 ，而是應優先種在缺乏樹蔭，且高溫、人口密集、步行需求高的路徑。
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261214015255-0f544d2071ad39c130b72333f32059fc-mobile.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>環境部氣候變遷署副署長張根穆表示，為推動國土綠蔭計畫，環境部將會推動都市林專法並設置專責機關，從根本上解決過去多年來都市林各行其是的情況。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261214015255-0f544d2071ad39c130b72333f32059fc-mobile.jpg&q=75"></div><p align="center"><em>環境部氣候變遷署副署長張根穆表示，為推動國土綠蔭計畫，環境部將會推動都市林專法並設置專責機關，從根本上解決過去多年來都市林各行其是的情況。（攝影／謝佩穎）</em></p>
 
 張根穆也坦言，過去公部門在推動植樹計畫常常「重植輕養」，以環境部的「 全國空氣品質淨化區 」為例，從1995年開始推動迄今已經30年，累計核定1,787公頃、種植超過206萬棵樹，但僅有40％有被認養，目前也只剩1,224公頃列管，種下的200多萬棵剩下幾棵也不清楚。部分區域成為公園綠地，但有部分區域則荒廢無人管理，還有一些植生區的土地為國防部等其他單位所有，如果原有單位要把土地要回使用、開發，上面種的樹可能也不容易保存。
 
@@ -1256,7 +1256,7 @@ SBIPT對此回應，多數家事移工與被照顧者同住，提供近24小時�
 
 陳鴻楷說，樹木種植、環境改善、健康診斷、風險評估、移除與修剪各自都是專業，如果專業人才不足，光靠規範還是難以實現目標。他指出，從專業人才的培訓認證、標準樹苗的規範、道路工程與建築法規都需要把都市林納入考量進行調整，需要有完整的配套措施，「種樹造林是漫漫長路，我希望政府不要急於一時，能通盤完整地規劃，否則20年後可能又要回來檢討我們是不是種錯了、沒種好，又要再砍掉重來。」
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261214120039-c2c3b7b279990af9ea23de61f504abaf-mobile.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>都市林是氣候變遷的解方，但同時也受到極端氣候的威脅，當暴雨、乾旱、寒害、熱浪加劇，都市裡的樹木也愈來愈難維持健康生長。（攝影／謝佩穎）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261214120039-c2c3b7b279990af9ea23de61f504abaf-mobile.jpg&q=75"></div><p align="center"><em>都市林是氣候變遷的解方，但同時也受到極端氣候的威脅，當暴雨、乾旱、寒害、熱浪加劇，都市裡的樹木也愈來愈難維持健康生長。（攝影／謝佩穎）</em></p>
 
 本文分析台北、縣市合併前的原台中市跟原高雄市的樹冠變化方式，是透過歐洲太空總署解析度為10公尺的哨兵2號（Sentinel-2）衛星影像計算。我們參考中研院生物多樣性研究中心研究員沈聖峰的分析方式，選擇2024、2025、2026年，這三年7～9月間的衛星影像，將影像以10公尺乘10公尺為一格分割，每一個城市分割成百萬格以上，接著判斷每一格中是否有樹冠。
 
@@ -1750,7 +1750,7 @@ SCIS在報告中特別強調，團隊並非印太地區的專家，無意對台�
 
 *2026-12-15 16:00*
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261216150419-1961121813d030dadd6822d7aca73331-mobile.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月11日，紐約地鐵BMT西城線漢密爾頓堡公園大道站，在中國移民梁傑財遇襲的月台上有民眾留下的悼念鮮花。（攝影／Adam Gray／Getty Images）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261216150419-1961121813d030dadd6822d7aca73331-mobile.jpg&q=75"></div><p align="center"><em>2026年12月11日，紐約地鐵BMT西城線漢密爾頓堡公園大道站，在中國移民梁傑財遇襲的月台上有民眾留下的悼念鮮花。（攝影／Adam Gray／Getty Images）</em></p>
 
 2026年美國感恩節前夕，42歲的中國移民梁傑財剛結束在中餐館的工作，隨即在搭乘紐約地鐵返家途中遭陌生少年圍毆至腦死，經搶救10天後仍告不治。這場悲劇不僅讓以華裔為首的美國亞裔社群陷入悲憤，更引爆一場跨越國界的政治論戰。
 
@@ -1772,7 +1772,7 @@ SCIS在報告中特別強調，團隊並非印太地區的專家，無意對台�
 
 在場的目擊者表示，從梁傑財在地鐵車廂內遭少年挑釁，到他在月台上被痛毆至腦死，前後竟不到兩分鐘──這場短短兩分鐘的陌路相逢，不僅奪走了梁傑財的生命，更在美國亞裔社群內掀起空前怒火和對「美國夢」的悲憤質疑。
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261216150008-76759977147bad63fb3dfda6c8b18b89-mobile.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月12日，吳繼明在紐約漢密爾頓堡公園大道地鐵站月台，為其表兄梁傑財舉行祭拜儀式。（攝影／Adam Gray／Getty Images）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261216150008-76759977147bad63fb3dfda6c8b18b89-mobile.jpg&q=75"></div><p align="center"><em>2026年12月12日，吳繼明在紐約漢密爾頓堡公園大道地鐵站月台，為其表兄梁傑財舉行祭拜儀式。（攝影／Adam Gray／Getty Images）</em></p>
 
 梁傑財在地鐵遇襲的消息，起初並未引起紐約市政府與媒體輿論的關注。一來是感恩節連假的節慶氣氛分散了公眾的注意力；二來是被捕的涉案嫌犯均未成年，因此在檢方尚未正式以刑事重罪起訴之前，司法系統不得公開案情細節，尤其是嫌犯的身分與背景資訊；三來則是因為地鐵系統裡的治安事件，對紐約客而言早已是司空見慣的無奈日常。
 
@@ -1786,7 +1786,7 @@ SCIS在報告中特別強調，團隊並非印太地區的專家，無意對台�
 
 對於司法界而言，仇恨犯罪的起訴與否，必須考慮客觀證據與定罪機率；但在質疑者眼裡，類似的慘案再三發生，其背後真正的原因，即是亞裔社群的權益並未受到美國主流社會的重視。 因此，在梁傑財傷重不治翌日，以紐約華人為首的北美亞裔社群也開始各種大型集會，上萬人高舉著「為梁傑財伸張正義！」（Justice for Jacky Jie Cai Liang）的標語，要求各界必須更嚴肅地重視針對亞裔的歧視與仇恨犯罪。
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261216151714-f44da2b85832cdcb1cc028cec0b2dbc0-mobile.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月5日，要求為梁傑財伸張正義的示威者穿過布魯克林大橋，前往位於曼哈頓的紐約市政廳參與集會。（攝影／VCG via Getty Images）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261216151714-f44da2b85832cdcb1cc028cec0b2dbc0-mobile.jpg&q=75"></div><p align="center"><em>2026年12月5日，要求為梁傑財伸張正義的示威者穿過布魯克林大橋，前往位於曼哈頓的紐約市政廳參與集會。（攝影／VCG via Getty Images）</em></p>
 
 根據檢方12月14日在法庭上引述的驗屍報告，梁傑財死於頭部多處鈍傷所引發的併發症，法醫並認定為他殺。而在3名被捕的未成年被告中，少女J雖然涉嫌在車廂內襲擊梁傑財，但目前沒有證據顯示她直接參與導致被害人身亡的月台圍毆，因此僅被以傷害未遂與恐嚇等輕罪起訴；在月台上反覆拳打、踩踏梁傑財頭部的少年G與少年R，則被視為本案主嫌，雙雙面臨謀殺指控。
 
@@ -1802,7 +1802,7 @@ SCIS在報告中特別強調，團隊並非印太地區的專家，無意對台�
 
 除了曼達尼在安撫亞裔社群上的消極態度引發不滿，梁傑財案也讓許多非亞裔的紐約市民感到驚懼：一來是擔憂紐約市日漸惡化的青少年犯罪問題，二來則是對作為市民主要交通工具的紐約地鐵，竟已淪為暴力事件溫床而感到絕望。
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261216152021-18593eb38cd90050f003f1bcbe35295f-mobile.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月10日，美國紐約州國民警衛隊與紐約市警察局的警員在福爾頓街車站（Fulton Street station）巡邏。（攝影／Adam Gray／Getty Images）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261216152021-18593eb38cd90050f003f1bcbe35295f-mobile.jpg&q=75"></div><p align="center"><em>2026年12月10日，美國紐約州國民警衛隊與紐約市警察局的警員在福爾頓街車站（Fulton Street station）巡邏。（攝影／Adam Gray／Getty Images）</em></p>
 
 意識到市民不滿的曼達尼，在梁傑財死後開始積極亡羊補牢。他先是主動聯繫總統川普，透過外交管道加速梁傑財的家人赴美奔喪；同時，紐約市也向各大地鐵站緊急增派100名駐站巡警，並協調紐約州政府向地鐵站派遣 國民兵 。
 
@@ -1832,7 +1832,7 @@ SCIS在報告中特別強調，團隊並非印太地區的專家，無意對台�
 
 儘管數據顯示紐約市的青少年犯罪並未「失控」，但梁傑財之死仍喚起紐約通勤客心中的恐懼。像是31歲的少年緩刑輔導員埃雷拉（Jose Herrera）就對《紐約時報》（The New York Times） 坦承 ，即使自己受過專業訓練，每當在地鐵上看到成群結隊的青少年，還是會感到害怕；下班後，他也會盡量避開那些「擾亂秩序的孩子」，「就是盡可能不要和他們對到眼，然後默默地躲去下一節車廂，」埃雷拉說。
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261216154259-006285b697a0f864e4103d2306b9df82-mobile.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月12日，在紐約參加「全國梁傑財日」（National Jacky Liang Day）悼念活動的遊行群眾。（攝影／Adam Gray／Getty Images）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261216154259-006285b697a0f864e4103d2306b9df82-mobile.jpg&q=75"></div><p align="center"><em>2026年12月12日，在紐約參加「全國梁傑財日」（National Jacky Liang Day）悼念活動的遊行群眾。（攝影／Adam Gray／Getty Images）</em></p>
 
 雖然地鐵安全與青少年犯罪問題，已是困擾紐約數十年的市政痼疾，但對於今年1月才就任的曼達尼來說，卻隱藏著極為敏感的政治陷阱。
 
@@ -1878,7 +1878,7 @@ SCIS在報告中特別強調，團隊並非印太地區的專家，無意對台�
 
 你家附近都投誰？《報導者》盤點中選會數據，為讀者呈現2026選舉各政黨版圖位移的結果，以及備受矚目的台北、新北和台中各行政區、村里投票意向。
 
-<div align="center"><img src="https://i0.wp.com/www.twreporter.org/images/20261129165659-5d257f819a0189007b190b0c91c3562b-mobile.png?w=800&ssl=1&quality=75"></div><p align="center"><em>18張圖表，帶你看2026九合一大選關鍵結果</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fwww.twreporter.org%2Fimages%2F20261129165659-5d257f819a0189007b190b0c91c3562b-mobile.png&q=75"></div><p align="center"><em>18張圖表，帶你看2026九合一大選關鍵結果</em></p>
 
 2026九合一選舉落幕，選前全國矚目的「洋流」雖讓民進黨士氣高昂，但最後國民黨仍穩住情勢，在22席縣市長中獲得11席、民進黨獲得10席、無黨籍1席。國民黨除了驚險守住雙北市，比上屆大選還增加了澎湖縣；民進黨則從上屆的5席大幅增至10席，新增台中市、彰化縣、新竹縣、雲林縣、嘉義市、宜蘭縣，尤其是台中市由藍轉綠後，六都藍綠各拿3席平分秋色。台中市何欣純擊敗立法院副院長江啟臣，讓現任市長盧秀燕無法順利交棒，也撼動2028總統選舉大局。
 

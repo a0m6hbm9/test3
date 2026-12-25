@@ -22,7 +22,7 @@ Xác minh ban đầu cho thấy, nhóm thi công dưới cống hộp gồm 5 la
 
 Hiện nay, nhiều ngành sản xuất tại Đài Loan sử dụng lao động di trú. Tuy nhiên, ngày 21/12, Bộ Lao động Mỹ cập nhật "danh sách sản phẩm có sử dụng lao động trẻ em và lao động cưỡng bức", bổ sung thêm 3 nhóm hàng của Đài Loan: gồm xe đạp, sản phẩm điện tử và dệt may, bên cạnh thủy sản khai thác xa bờ đã có tên trước đó. Đây không phải lệnh cấm thương mại, nhưng là cảnh báo về "nguy cơ lao động cưỡng bức" đối với khách mua hàng quốc tế, khi thu mua những sản phẩm này.
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306036/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306036%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Hình ảnh lao động nước ngoài vận hành máy đùn trong các nhà máy dây và cáp điện vốn đã rất quen thuộc tại các cơ sở sản xuất ở Đài Loan. Tuy nhiên, ngày 21/12, Bộ Lao động Mỹ vừa cập nhật "Danh sách hàng hóa do lao động trẻ em hoặc lao động cưỡng bức sản xuất". Theo đó, ngoài thủy hải sản đánh bắt xa bờ từng bị nêu tên trước đây, Đài Loan có thêm 3 nhóm sản phẩm bị đưa vào danh sách là xe đạp, sản phẩm điện tử và hàng dệt may, nâng tổng số mặt hàng bị liệt kê lên 4 nhóm.
 
@@ -42,7 +42,7 @@ Tuy nhiên, dư luận lo ngại các doanh nghiệp Đài Loan sẽ chịu tác
 
 Đợt không khí lạnh đầu tiên của mùa đông năm nay đã bắt đầu ảnh hưởng đến Đài Loan kể từ hôm nay, khiến nhiệt độ miền Bắc giảm dần. Đến tối, khu vực miền Trung và miền Nam cũng sẽ cảm nhận rõ trời lạnh. Đợt lạnh này được dự báo sẽ đạt đỉnh vào thứ Bảy và Chủ nhật tuần này, nhiệt độ tại một số nơi có thể xuống thấp tới 6 độ C.
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306035/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306035%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Đợt không khí lạnh đầu mùa đông đang tràn về khiến nhiệt độ giảm liên tục; khu vực miền Trung và miền Nam khi về đêm cũng sẽ cảm nhận rõ rệt cái rét. Không khí lạnh mang theo hơi ẩm tràn vào, nên từ thứ Sáu đến thứ Bảy, các nơi đều cảm thấy lạnh ẩm. Từ thứ Bảy đến Chủ nhật, hơi ẩm giảm dần, trời khô ráo hơn, nhưng nhiệt độ vẫn tiếp tục chạm đáy. Đây sẽ là thời điểm đợt rét đậm này ảnh hưởng rõ rệt nhất. Ngoài ra tại các vùng núi cao trên 3.000 mét trên toàn Đài Loan có khả năng mặt đường sẽ bị đóng băng và xuất hiện tuyết rơi lác đác. Các vùng núi cao từ 1500 đến 2000 mét ở miền Bắc cũng có cơ hội có tuyết. Nền nhiệt thấp của đợt rét đậm này sẽ kéo dài đến rạng sáng thứ Hai tuần tới, người dân cần chú ý giữ ấm cơ thể.
 
@@ -54,7 +54,7 @@ Tuy nhiên, dư luận lo ngại các doanh nghiệp Đài Loan sẽ chịu tác
 
 Hệ thống siêu thị Mỹ Costco tại Đài Loan vừa xảy ra rò rỉ thông tin cá nhân hội viên. Đội ngũ an ninh mạng của Costco Đài Loan phát hiện, có "đối tượng tấn công từ bên ngoài", đã chiếm đoạt tài khoản để xâm nhập hệ thống trái phép, khiến cho 870 hồ sơ hội viên bị ảnh hưởng. Ngoài ra, gần đây cũng có hacker Trung Quốc tuyên bố, đang nắm giữ 99 cơ sở dữ liệu, với tổng cộng 4,22 triệu hồ sơ bệnh nhân tại Đài Loan, làm dấy lên lo ngại về nguy cơ rò rỉ dữ liệu.
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306034/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306034%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Là chuỗi siêu thị kiểu Mỹ sở hữu hơn 4 triệu hội viên tại Đài Loan, Costco vừa xác nhận xảy ra một sự cố an ninh mạng. Trong thông cáo ngày 24/12, hãng cho biết đội ngũ bảo mật phát hiện "đối tượng tấn công từ bên ngoài" đã chiếm đoạt tài khoản hội viên để truy cập bất thường vào hệ thống. Kết quả điều tra bước đầu ghi nhận tổng cộng 870 hồ sơ bị xâm nhập trái phép, với 511 hồ sơ lộ họ tên, email, số điện thoại, địa chỉ và số thẻ căn cước công dân; 359 hồ sơ còn lại chỉ liên quan đến số thẻ hội viên. Costco nhấn mạnh vụ việc không ảnh hưởng đến mật khẩu hay dữ liệu thẻ tín dụng đầy đủ của khách hàng.
 
@@ -72,7 +72,7 @@ Tâm điểm nghi vấn rò rỉ dữ liệu lần này chủ yếu là các ph�
 
 Không khí Giáng sinh tràn ngập khắp thế giới, với những hoạt động rộn ràng cùng những lời chúc bình an. Tại Thái Lan, các chú voi hóa thân thành ông già Noel phát quà cho người dân; Trong khi tại Ba Lan, những chuyến xe điện trang trí rực rỡ lăn bánh trên đường phố. Trái ngược với sự náo nhiệt đó, tại Beth-le-hem và Ga-za, nơi vẫn chịu ảnh hưởng của xung đột ở Trung Đông, người dân thắp đèn để cầu nguyện hòa bình trong đêm Giáng sinh.
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306033/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306033%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Bầu trời Jerusalem rực sáng dưới ánh siêu trăng lớn nhất năm. Dù Bethlehem và Gaza vẫn chìm trong bất ổn, người dân vẫn đến nhà thờ và quảng trường Máng Cỏ thắp đèn cầu nguyện. Tại thủ đô Beirut của Lebanon, cây thông Giáng sinh vừa bị phóng hỏa cũng nhanh chóng được trang hoàng và thắp sáng trở lại.
 
@@ -96,7 +96,7 @@ Tại tỉnh Ayutthaya của Thái Lan, những chú voi khoác trang phục Gi�
 
 เมื่อวานนี้ เกิดอุบัติเหตุจากการทำงานที่ไซต์ก่อสร้างแห่งหนึ่งในเขตเยี่ยนเฉา นครเกาสง ขณะปฏิบัติงานภายในอุโมงค์ระบายน้ำ เนื่องจากไม่มีมาตรการระบายอากาศที่เหมาะสม และขาดเจ้าหน้าที่ดูแล ทำให้คนงาน 5 รายสูดดมก๊าซพิษ ส่งผลให้แรงงานอินโดนีเซียเสียชีวิต 2 ราย และแรงงานเวียดนามบาดเจ็บ 1 ราย ขณะนี้ยังอยู่ระหว่างเฝ้าสังเกตอาการ
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306031/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306031%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 เจ้าหน้าที่ตั้งแนวกั้นพื้นที่เพื่อเฝ้าระวัง หลังเกิดอุบัติเหตุจากการทำงานในโครงการก่อสร้างท่อระบายน้ำใต้ดินที่เขตเยี่ยนเฉา นครเกาสง เมื่อช่วงบ่ายวันที่ 24 ธ.ค. โดยคนงานสูดดมก๊าซพิษขณะทำงานภายในท่อระบายน้ำ ส่งผลให้แรงงานอินโดนีเซีย 2 รายถูกนำตัวส่งโรงพยาบาล แต่เสียชีวิตในเวลาต่อมา
 
@@ -116,7 +116,7 @@ Tại tỉnh Ayutthaya của Thái Lan, những chú voi khoác trang phục Gi�
 
 อุตสาหกรรมการผลิตของไต้หวันมีการว่าจ้างแรงงานข้ามชาติอย่างแพร่หลาย ล่าสุดเมื่อวันที่ 21 ธ.ค. กระทรวงแรงงานสหรัฐฯ ได้ปรับปรุงบัญชีรายชื่อสินค้าที่ผลิตโดยใช้แรงงานเด็กและแรงงานบังคับ โดยเพิ่มสินค้าอีก 3 ประเภท ได้แก่ จักรยาน ผลิตภัณฑ์อิเล็กทรอนิกส์ และสิ่งทอ แม้จะไม่ใช่มาตรการห้ามทางการค้า แต่ถือว่าเป็นสัญญาณให้ผู้ซื้อระมัดระวังในการซื้อสินค้าที่อาจเกี่ยวข้องกับการบังคับใช้แรงงาน
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306030/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306030%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 โรงงานผลิตสายไฟและสายเคเบิลเป็นหนึ่งในอุตสาหกรรมการผลิตของไต้หวันที่มีการว่าจ้างแรงงานต่างชาติจำนวนมากเข้ามาช่วยในกระบวนการผลิต อย่างไรก็ตาม เมื่อวันที่ 21 ธ.ค. กระทรวงแรงงานสหรัฐฯ ได้ปรับปรุงบัญชีรายชื่อสินค้าที่ผลิตโดยใช้แรงงานเด็กและแรงงานบังคับ โดยเพิ่มสินค้าไต้หวันอีก 3 รายการ ได้แก่ จักรยาน ผลิตภัณฑ์อิเล็กทรอนิกส์ และสิ่งทอ จากเดิมที่มีเพียงผลิตภัณฑ์ประมงน้ำลึก ส่งผลให้ปัจจุบันมีสินค้าไต้หวันอยู่ในบัญชีดังกล่าวรวม 4 ประเภท
 
@@ -136,7 +136,7 @@ Tại tỉnh Ayutthaya của Thái Lan, những chú voi khoác trang phục Gi�
 
 เกิดเหตุข้อมูลสมาชิก Costco ห้างค้าปลีกสัญชาติอเมริกันรั่วไหล หลังทีมรักษาความปลอดภัยทางไซเบอร์ในไต้หวันตรวจพบมีผู้ลักลอบใช้บัญชีเข้าระบบอย่างผิดปกติ จากการตรวจสอบพบว่า มีข้อมูลสมาชิกถูกเข้าถึงโดยไม่ได้รับอนุญาตรวม 870 รายการขณะเดียวกันก็มีแฮกเกอร์อ้างว่า ครอบครองฐานข้อมูลถึง 99 แห่ง ซึ่งมีข้อมูลผู้ป่วยในไต้หวันรวมสูงถึง 4.22 ล้านรายการ
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306029/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306029%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Costco ห้างค้าส่งสัญชาติอเมริกัน ซึ่งมีสมาชิกในไต้หวันกว่า 4 ล้านคน กำลังเผชิญเหตุข้อมูลรั่วไหล หลังจากเมื่อวันที่ 24 ธ.ค. Costco ออกแถลงการณ์ยืนยันว่า ตรวจพบการโจมตีทางไซเบอร์จากบุคคลภายนอก โดยมีการแฮกบัญชีสมาชิกและเข้าถึงระบบอย่างผิดปกติ จากการตรวจสอบพบว่า ข้อมูลสมาชิก 870 รายการถูกเข้าถึงโดยไม่ได้รับอนุญาต ในจำนวนนี้ 511 รายการมีข้อมูลส่วนบุคคล ได้แก่ ชื่อ อีเมล หมายเลขโทรศัพท์ ที่อยู่ และเลขประจำตัวประชาชน ส่วนอีก 359 รายการมีเพียงหมายเลขบัตรสมาชิก ทั้งนี้ Costco ยืนยันว่า รหัสผ่านสมาชิกและข้อมูลบัตรเครดิตฉบับเต็มไม่ได้รับผลกระทบ
 
@@ -154,7 +154,7 @@ Costco ห้างค้าส่งสัญชาติอเมริกั�
 
 ทั่วโลกเฉลิมฉลองเทศกาลคริสต์มาสท่ามกลางบรรยากาศแห่งความสุขและความหวัง ที่ไทย ช้างแปลงโฉมเป็นซานตาคลอสแจกของขวัญ ส่วนโปแลนด์มีรถรางคริสต์มาสวิ่งตามท้องถนน ขณะที่เมืองเบธเลเฮมและฉนวนกาซา แม้ยังอยู่ท่ามกลางไฟสงคราม แต่ก็มีการจุดไฟอธิษฐานในคืนคริสต์มาสอีฟเช่นกัน
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306028/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306028%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 ซูเปอร์มูนที่ใหญ่ที่สุดของปีปรากฏเหนือกรุงเยรูซาเลม แม้เบธเลเฮมและกาซายังเผชิญความไม่สงบ แต่ประชาชนยังคงไปจุดไฟภาวนาที่โบสถ์และจัตุรัสเมนเจอร์ ส่วนที่กรุงเบรุตของเลบานอน แม้ต้นคริสต์มาสใจกลางเมืองเพิ่งถูกลอบเผา แต่ประชาชนก็เร่งตกแต่งและประดับไฟใหม่
 
@@ -186,7 +186,7 @@ Divisi Inspeksi Ketenagakerjaan menugaskan petugas khusus mendampingi korban dan
 
 Guna meringankan beban keluarga yang merawat penyandang disabilitas, Kementerian Ketenagakerjaan baru-baru ini berencana merevisi peraturan. Keluarga dengan kebutuhan perawatan intensif, berpeluang merekrut perawat migran kedua, paling cepat mulai bulan depan. Selain itu, ketentuan yang mewajibkan majikan menunggu 30 hari untuk mencari pengganti, setelah PMA hilang kontak, juga akan dihapus.
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306026/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306026%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Perawatan pasien disabilitas berat kerap menuntut pendampingan 24 jam. Paling cepat pertengahan Januari depan, Kementerian Ketenagakerjaan (MOL) berencana memperluas izin pengasuh migran kedua bagi kebutuhan intensif, di luar kasus vegetatif atau skor Barthel nol.
 
@@ -208,7 +208,7 @@ MOL akan menyederhanakan perekrutan pekerja migran dan menghubungkannya dengan l
 
 Pada tanggal 21, Departemen Tenaga Kerja AS memperbarui daftar produk yang terlibat praktik kerja paksa. Selain perikanan laut lepas yang sudah tercantum, kini tiga kategori produk Taiwan lain juga dimasukkan, yakni sepeda, elektronik, dan tekstil. Memang bukan larangan perdagangan, namun daftar ini mengingatkan pembeli global akan kemungkinan risiko kerja paksa saat membeli produk tertentu.
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306025/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306025%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Pekerja migran mengoperasikan mesin ekstruder dengan hati-hati. Banyaknya pekerja migran di pabrik seperti ini sudah sangat umum di industri manufaktur Taiwan. Namun, Departemen Tenaga Kerja AS memperbarui daftar produk kerja paksa pada tanggal 21 lalu. Selain perikanan laut lepas, sepeda, elektronik dan tekstil produk Taiwan, kini juga dimasukkan, sehingga totalnya menjadi empat kategori produk.
 
@@ -226,7 +226,7 @@ Namun, kebijakan ini dikhawatirkan berdampak besar bagi perusahaan Taiwan. Produ
 
 *2026-12-25 17:08｜Diana Lee*
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306024/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306024%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Gelombang pertama massa udara dingin beku awal musim dingin bergerak ke Selatan, menyebabkan suhu anjlok. Wilayah tengah dan selatan akan merasakan hawa dingin yang kentara setelah malam tiba. Udara dingin datang bersama uap air membuat seluruh Taiwan terasa dingin dan lembap pada Jumat hingga Sabtu. Kandungan uap air berangsur berkurang pada Sabtu hingga Minggu, namun suhu terus menyentuh titik terendah, merupakan periode paling signifikan dari dampak gelombang dingin ini. Selain itu, pegunungan di atas 3.000 meter di seluruh Taiwan berpeluang mengalami jalan membeku dan salju sporadis. Pegunungan di utara setinggi 1.500 hingga 2.000 meter juga berpeluang turun salju. Massa udara dingin beku ini akan berlangsung hingga Senin pagi pekan depan, warga diimbau menjaga kehangatan tubuh.
 
@@ -238,7 +238,7 @@ Gelombang pertama massa udara dingin beku awal musim dingin bergerak ke Selatan,
 
 Perayaan Natal dipenuhi suasana sukacita dan doa di seluruh dunia. Gajah mengenakan kostum Sinterklas sambil membagikan hadiah di Tailan, trem Natal melintasi jalan di Polandia. Warga di Betlehem dan Gaza yang masih dilanda konflik di Timur Tengah, juga menyalakan lampu dan berdoa pada malam Natal.
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/306023/conversions/cover-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F306023%2Fconversions%2Fcover-cover_lg.webp&q=75"></div>
 
 Langit malam Yerusalem menyambut "bulan super" terbesar tahun ini. Kendati Betlehem dan Gaza masih dibayangi gejolak konflik, warga tetap mendatangi gereja dan Alun-alun Palungan untuk menyalakan lampu dan berdoa. Sementara itu, pohon Natal di pusat kota Beirut, Lebanon, yang sebelumnya hangus terbakar, segera dihias dan dinyalakan kembali oleh warga .
 
@@ -266,7 +266,7 @@ Gajah di Ayutthaya, Tailan, mengenakan kostum Natal berparade di jalan dan menar
 ---
 ### 林姿妙涉信大水泥弊案 卸任首日遭羈押禁見
 
-*2026-12-25 14:25｜更新：2026-12-25 17:46｜郭俊麟*
+*2026-12-25 14:25｜更新：2026-12-25 20:23｜郭俊麟*
 
 宜蘭前縣長林姿妙，因涉嫌在任內，捲入信大水泥非常規交易弊案，昨日遭檢調聲押。宜蘭地院今（25）日開羈押庭，包含林姿妙的兩名兒子和前立委楊吉雄等人都交保，不過，法官認為林姿妙，涉嫌「不違背職務收受賄賂罪」等罪嫌重大，加上22日搜索時，林姿妙不接聽警調電話，卻在同一時段打電話給別人，有妨礙搜索之實，裁定羈押、禁止接見通信。
 
@@ -352,7 +352,7 @@ Gajah di Ayutthaya, Tailan, mengenakan kostum Natal berparade di jalan dan menar
 ---
 ### 何欣純就職承諾市政不中斷 將延長約聘人員合約3個月
 
-*2026-12-25 12:34｜更新：2026-12-25 18:25｜彭煥羣*
+*2026-12-25 12:34｜更新：2026-12-25 20:25｜彭煥羣*
 
 台中市今（25）日就職的台中市長何欣純，承諾市政不中斷，並宣布延長約聘人員3個月合約，讓基層安心過年。卸任的盧秀燕則成立台中辦公室，宣布將從基隆出發展開「聽台灣」之旅。至於高雄市長賴瑞隆也正式接棒陳其邁，強調上任即上工，並宣布40位府級主管及機關首長全數到位，展現新市府團隊氣勢。
 
@@ -376,7 +376,7 @@ Gajah di Ayutthaya, Tailan, mengenakan kostum Natal berparade di jalan dan menar
 ---
 ### 入冬首波寒流報到「六日最冷」 局部地區下探6℃
 
-*2026-12-25 14:36｜更新：2026-12-25 17:55｜林敬倫*
+*2026-12-25 14:36｜更新：2026-12-25 20:27｜林敬倫*
 
 入冬首波寒流今（25）日起影響全台，北部地區白天起溫度就一路下滑，入夜後中南部地區也有感，明日開始新竹以北和東半部地區降雨會比今日更明顯，而最冷的時間點會落在26日到27日，局部地區下探6℃，交通部分，國道五號往宜蘭，上午6時就開始車多，蘇花路廊也在清晨就湧現大批南下車流。明天連假第2天，估計國五南下，還是會一早就開始壅塞。
 
@@ -790,7 +790,7 @@ Gajah di Ayutthaya, Tailan, mengenakan kostum Natal berparade di jalan dan menar
 
 對此，新竹縣政府已經安排明年1月，召開勞資爭議調解會，協助勞資雙方，尋求共識，而對於勞方的訴求，資方則暫不回應。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/300887/iyj34J1Z9F2KoOWy3T96yPVtEjg2wxjVggCSpN1a.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>松下湖口廠大火尋獲2遺體 碳化程度嚴重待採DNA確認身分 ｜ 公視新聞 PNN</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F300887%2Fiyj34J1Z9F2KoOWy3T96yPVtEjg2wxjVggCSpN1a.jpg&q=75"></div><p align="center"><em>松下湖口廠大火尋獲2遺體 碳化程度嚴重待採DNA確認身分 ｜ 公視新聞 PNN</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
 
@@ -882,7 +882,7 @@ DTF科技集團創辦人暨執行長蔡易潔表示，「仲介費早年一點�
 
 不過藍白加起來共13人，仍未達過半的17票。基隆市新一屆32名議員中，在日前藍敏煌、蔡旺璉退出國民黨後，藍營從13席掉到11席，民進黨11席、民眾黨2席、親民黨1席，無黨籍則從5席增加到7席。角逐正副議長寶座，藍營推出連恩典搭配呂美玲、綠營則是鄭文婷配施偉政，同時從藍營分裂的藍敏煌也宣布加入戰局，讓選情充滿變數。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305800/aUuUOR2szpN0NGTuwj27n7Ljla80wz30NkpNwK4I.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>黃國昌提北市議長藍正白副 陳炳甫曝藍營多數議員反對 ｜ 公視新聞 PNN</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305800%2FaUuUOR2szpN0NGTuwj27n7Ljla80wz30NkpNwK4I.jpg&q=75"></div><p align="center"><em>黃國昌提北市議長藍正白副 陳炳甫曝藍營多數議員反對 ｜ 公視新聞 PNN</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
 
@@ -970,7 +970,7 @@ DTF科技集團創辦人暨執行長蔡易潔表示，「仲介費早年一點�
 
 公視國際記者楊虔豪報導，「2年前的12月，南韓民眾齊聚國會前，對尹錫悅前總統的戒嚴發出怒吼。而2年後的現在，大學生也在同一個地方，反對共同民主黨彈劾大法院長，民意的憤怒正排山倒海而來。」
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305931/Yq13gXSK8Ztc4crMjpJJ3F9PfdmJcEPMzsIQy3Ns.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>南韓曹喜大彈劾案引發學運 抗爭訴求與各界反應一次看 ｜ 公視新聞 PNN</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305931%2FYq13gXSK8Ztc4crMjpJJ3F9PfdmJcEPMzsIQy3Ns.jpg&q=75"></div><p align="center"><em>南韓曹喜大彈劾案引發學運 抗爭訴求與各界反應一次看 ｜ 公視新聞 PNN</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews.pts.org.tw%2Ffavicon-96.png&q=75"></div>
 
@@ -982,7 +982,7 @@ DTF科技集團創辦人暨執行長蔡易潔表示，「仲介費早年一點�
 
 日本外交文件原則上滿30年就會公開，日本外務省昨（23）日公布1995年的外交文件，內容超過5500頁，揭露包含北京阻撓李登輝出席大阪APEC、日本私下向美國示警中國核擴張；以及當年沖繩美軍性侵案後，引發大規模抗議潮，但美日確立駐日美軍基地「不撤回美國」的原則等多起歷史秘辛。
 
-<div align="center"><img src="https://i0.wp.com/news-data.pts.org.tw/media/305962/conversions/4RSSLLFR0nkH5em01W1RjEi83dk1LkQOyIwn5LAo-cover_lg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fnews-data.pts.org.tw%2Fmedia%2F305962%2Fconversions%2F4RSSLLFR0nkH5em01W1RjEi83dk1LkQOyIwn5LAo-cover_lg.webp&q=75"></div>
 
 日本外務省23日公開一疊疊印著「極秘」字樣的檔案文件，這是日本極度保密的外交文件。基於文件滿30年就會公開的原則，今年公布的文件主要以1995年為主，頁數高達5508頁。其中最讓人關注的，是當年沖繩發生美軍性侵少女事件，引發8萬5000人上街抗議，甚至出現「美軍滾出去」的強烈聲浪。
 

@@ -1,8 +1,36 @@
+### 安华：严打舞弊与滥权 遏制公帑流失绝不妥协
+
+*2026-12-25 12:17｜马新社*
+
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/996bbd7adbd02d8c8c8f485a849746f0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>安华：严打舞弊与滥权 遏制公帑流失绝不妥协</em></p>
+
+（浮罗交怡25日讯）首相拿督斯里安华警告将采取更严厉的行动，以打击任何一方涉及舞弊、造成公帑流失及滥用职权的行为。
+
+他说，遏制资源流失的努力绝不容妥协，即使此举可能引起特定方面的不满，尤其是受执法行动影响的人士。
+
+他说，必须优先遏制国家资源流失，因为利用在政府、各局及机构任职之便聚敛个人财富的行为，不能再放任下去。
+
+安华也是内政部长，他今天在阿依沙清真寺完成周五聚礼后说，这包括将合约、工程及奖学金批给家人，或让不符资格者凭借与特定人士的关系受惠。
+
+“明明不符合资格，只因为是我们的子女亲属，我们就批给他们。无论是合约、工程还是奖学金，这种行为都必须杜绝。我们希望所有孩子都能参与竞争，要给他们机会，公平对待他们。”
+
+首相说，应根据资格及公平原则给予各方机会，而非以亲属关系或个人利益为考量。
+
+此外，他指出，大马皇家警察、大马反贪污委员会及其他执法机构积极采取行动，成功揭发更多犯罪及舞弊活动。
+
+“所以有人说，现在看来有很多案件被揭发。没错，因为警方、反贪会及各执法机构如今采取更严厉及强硬的行动。”
+
+安华指出，国家安全取决于能否专注经济发展、维护人民尤其是低收入群体的福祉，以及遏制资源流失。
+
+標籤：安华、滥权、公帑
+
+
+---
 ### 安华：元首谕令部长副部长留任 各方须积极响应
 
 *2026-12-25 11:59｜马新社*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F56854dea4e27f824dd3c4b8a327c91c2.png&q=75"></div><p align="center"><em>安华：元首谕令部长副部长留任 各方须积极响应</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/56854dea4e27f824dd3c4b8a327c91c2.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>安华：元首谕令部长副部长留任 各方须积极响应</em></p>
 
 <div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/b1694998089fb34b81eba5241a2ad110.jpg?w=1200&ssl=1&quality=75"></div>
 
@@ -120,7 +148,7 @@
 
 *2026-12-25 10:38｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F924dd65f9376e09ac65a64869d724225.webp&q=75"></div><p align="center"><em>凌晨参与演习不慎坠河 军人下落不明</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/924dd65f9376e09ac65a64869d724225.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>凌晨参与演习不慎坠河 军人下落不明</em></p>
 
 （吉隆坡25日讯）一名马来西亚陆军（TDM）今日凌晨约1时30分，在柔佛州的丹绒素里里（Tanjung Sedili）参与军事演习，并执行警戒任务期间不慎坠河，目前仍下落不明。
 
@@ -194,7 +222,7 @@ EOSB也针对列车服务受干扰期间对乘客带来的不便致歉，并感�
 
 51岁妇女被发现腰间绑着水泥桶浮尸河中的命案，死者32岁儿子日前被捕后，即日起被延扣7天，以协助调查。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F10d25e516860d9ef1cdd0929e4778f72.webp&q=75"></div><p align="center"><em>妇女浮尸命案 死者儿子今起延扣7天</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/10d25e516860d9ef1cdd0929e4778f72.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>妇女浮尸命案 死者儿子今起延扣7天</em></p>
 
 （莎阿南25日讯）51岁妇女被发现腰间绑着水泥桶浮尸河中的命案，死者日前被捕后，即日起被延扣7天，以协助调查。
 
@@ -578,7 +606,7 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 *2026-12-25 06:01｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F924dd65f9376e09ac65a64869d724225.webp&q=75"></div><p align="center"><em>男子外出洗船失踪 今晨被发现溺毙亡</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/924dd65f9376e09ac65a64869d724225.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>男子外出洗船失踪 今晨被发现溺毙亡</em></p>
 
 （龙运25日讯）一名男子于本周二（22日）离家后失踪，今晨被发现在甘榜遮莫（Kampung Chemuak）附近的龙运河，溺毙身亡。
 
@@ -600,7 +628,7 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 *2026-12-25 05:25｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Febe23f02c20c9656858e4b1260eab731.webp&q=75"></div><p align="center"><em>骑车期间失控撞路牌电线杆 14岁男学生魂断公路</em></p>
+<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ebe23f02c20c9656858e4b1260eab731.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>骑车期间失控撞路牌电线杆 14岁男学生魂断公路</em></p>
 
 （登嘉楼25日讯）士兆班达柏迈苏里（Bandar Permaisuri）昨日（24日）发生一起夺命车祸，一名14岁男中学生骑摩托车时，疑失控翻覆并撞上路牌和电线杆，不幸伤重毙命。
 
@@ -626,7 +654,7 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 *2026-12-25 04:41｜马新社*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2019/08/f4a4d7af75c0d447ed499bc275875086.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>大马年底前料迎来17新航司 与各国网络衔接进一步加强</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2019%2F08%2Ff4a4d7af75c0d447ed499bc275875086.jpg&q=75"></div><p align="center"><em>大马年底前料迎来17新航司 与各国网络衔接进一步加强</em></p>
 
 （吉隆坡25日讯）马来西亚机场控股公司（Malaysia Airports） 透露，预计今年结束前，共有多达17家新航空公司在我国投入营运，显示大马与其他国家的航空网络衔接，日益紧密。
 
@@ -660,7 +688,7 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 *2026-12-25 04:21｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/d346911e41690e7ccc3096340f78bde0.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>又是假冒警员控洗黑钱骗局 退休人士被骗逾49万</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2Fd346911e41690e7ccc3096340f78bde0.png&q=75"></div><p align="center"><em>又是假冒警员控洗黑钱骗局 退休人士被骗逾49万</em></p>
 
 （莎阿南25日讯）一名曾在政府关联公司（GLC）就职的退休人士，被冒充警员的诈骗集团以涉嫌洗黑钱为由诈骗，最终损失49万3996令吉。
 
@@ -677,26 +705,6 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 他说，受害者随后怀疑自己坠入诈骗圈套而向警方报案，目前警方已援引刑事法典第420条文（欺骗），开档调查。
 
 標籤：假冒警员、骗局、退休人士、峇株巴辖警区主任
-
-
----
-### 涉嫌性侵14岁残疾少年 41岁孟加拉男子落网
-
-*2026-12-25 04:05｜雪兰莪媒体团队*
-
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/7122f82bbb39716eed9df6abc928b25c.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>涉嫌性侵14岁残疾少年 41岁孟加拉男子落网</em></p>
-
-（龙运25日讯）一名41岁孟加拉籍男子涉嫌于本周三（23日），在登嘉楼北加（Paka）一座甘榜性侵犯一名14岁残疾少年，而遭警方逮捕。
-
-龙运警区主任聂阿都哈林警监指出，警方于案发当晚7时45分逮捕嫌犯，并获准延扣至12月29日，以协助调查。
-
-他今日发文告表示，嫌犯涉嫌于周三傍晚6时，在受害者住家附近一栋兴建中的建筑物内，犯下有关罪行。
-
-他说，受害者是一名患有学习及智力障碍的残疾人士（OKU），事后已被送往龙运医院接受检查。
-
-他说，警方也扣押了数件证物助查，并援引2017年儿童性犯罪法令第14（d）条文，调查此案。
-
-標籤：性侵、外籍男子、残疾人士、龙运
 
 
 ---
