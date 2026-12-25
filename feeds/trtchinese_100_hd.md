@@ -688,7 +688,7 @@ KAAN项目也是土耳其减少对外国国防技术依赖、跻身少数具备�
 
 伊拉克总理阿里·扎伊迪表示，有人企图刺杀他，并称其政府的首要任务是消除阻碍发展进程的腐败问题。
 
-<div align="center"><img src="https://i0.wp.com/d341l694dl30ad.cloudfront.net/images/cms/2026/10/01/6abe390a98f720619c7f823a/original/04a8ce8c-4a02-4fd1-9abf-c942a1b67959-1790851338798.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd341l694dl30ad.cloudfront.net%2Fimages%2Fcms%2F2026%2F10%2F01%2F6abe390a98f720619c7f823a%2Foriginal%2F04a8ce8c-4a02-4fd1-9abf-c942a1b67959-1790851338798.jpg&q=75"></div>
 
 扎伊迪昨天借圣诞节之际会见了一个由基督教神职人员、意见领袖和家庭代表组成的代表团，并就自己受到的威胁及政府的工作重点发表了讲话。
 

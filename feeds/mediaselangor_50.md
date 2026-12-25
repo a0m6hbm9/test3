@@ -170,7 +170,7 @@
 
 *2026-12-25 10:18｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fd13ff00b4022d3f1fee69895be64b739.jpg&q=70"></div><p align="center"><em>瓜冷夜市卫生与食物安全违规 43名小贩接罚单</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fd13ff00b4022d3f1fee69895be64b739.jpg&q=75"></div><p align="center"><em>瓜冷夜市卫生与食物安全违规 43名小贩接罚单</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F62990ba93f4dc732af6112019ac11e18.jpg&q=50"></div>
 
@@ -332,7 +332,7 @@ EOSB也针对列车服务受干扰期间对乘客带来的不便致歉，并感�
 
 巴生中路甘榜布迪曼米斯甘路一间民宅前方今日早上发生土崩，估计崩塌高度约100尺，所幸没有造成人命伤亡，也未损坏附近建筑物。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fede05171f7f43f889c7365e0c11b1d2c.jpg&q=75"></div><p align="center"><em>甘榜布迪曼民宅前发生土崩 消拯队伍到场检查安全</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fede05171f7f43f889c7365e0c11b1d2c.jpg&q=70"></div><p align="center"><em>甘榜布迪曼民宅前发生土崩 消拯队伍到场检查安全</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F227750572714dc1f47b73def52767ab3.jpg&q=70"></div>
 

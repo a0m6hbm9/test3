@@ -76,8 +76,6 @@
 
 该步行街沿西索瓦码头延伸，从柬埔寨邮政总局一直延伸至王宫。平时每逢星期六和星期日开放，时间为下午6时至晚上11时。
 
-<div align="center"><img src="https://i0.wp.com/s04.flagcounter.com/count/gMTw/bg_FFFCF7/txt_000000/border_3DBECC/columns_8/maxflags_12/viewers_0/labels_0/pageviews_1/flags_0/percent_0?w=1200&ssl=1&quality=75"></div>
-
 標籤：AKP、Agence Kampuchea Presse、ទីភ្នាក់ងារសារព័ត៌មានកម្ពុជា、AKP Cambodia、AKP Website
 
 
@@ -322,9 +320,9 @@
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_7.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_8.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_8.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/2026/March/2/M_9.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2F2026%2FMarch%2F2%2FM_9.jpg&q=75"></div>
 
 今日上午，柬埔寨代国家元首洪森亲王在金边团结大楼会见法语国家国际组织（OIF）秘书长路易丝·穆希基瓦博（Louise Mushikiwabo）女士，双方进行了礼节性拜会并就相关工作交换意见。
 
@@ -384,21 +382,21 @@
 
 *2026-02-18｜Agence Kampuchea Presse - AKP*
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/18/v2.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv2.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/18/v4.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv4.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/18/v6.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv6.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/18/v7.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv7.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/18/v8.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv8.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/18/v9.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv9.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/18/v10.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv10.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/cloud.vdootech.com/cn/February/18/v3.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcloud.vdootech.com%2Fcn%2FFebruary%2F18%2Fv3.jpg&q=75"></div>
 
 2月18日上午，柬埔寨外交与国际合作部代理部长Eat Sophea，以及国务部长兼打击网络诈骗委员会秘书长Chhay Sinarith，在金边外交与国际合作部共同主持召开专题通报会，向各国驻柬使节介绍柬埔寨政府近期开展打击网络犯罪行动的有关情况。
 

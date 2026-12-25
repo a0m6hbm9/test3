@@ -1,3 +1,49 @@
+### 一周韩娱：《可能的爱》再拿影评四奖 LE SSERAFIM世巡落幕
+
+*2026-12-26 08:00｜尹洪京*
+
+韩联社首尔12月26日电 【要闻回顾】韩片《可能的爱》斩获新墨西哥影评人协会奖四冠王；LE SSERAFIM第二轮世巡圆满落幕；SKZ成员Lee Know下月推首张个人专辑；BTS智旻《Like Crazy》Spotify播放量破15亿。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F24%2FACK20261224000300881_05_i_P4.jpg&q=75"></div><p align="center"><em>资料图片 韩联社</em></p>
+
+▲韩片《可能的爱》斩获新墨西哥影评人协会奖四冠王
+
+据美国新墨西哥影评人协会22日（当地时间）在社交平台发布的消息，韩国电影《可能的爱》在第十一届新墨西哥影评人协会奖评选中，斩获最佳影片、最佳女主角、最佳外语片和最佳配乐奖，成为四冠王。
+
+在此之前，《可能的爱》荣膺纽约影评人协会奖双冠王和洛杉矶影评人协会奖三冠王，并夺得美国多项影评人协会奖。若该片获得明年1月揭晓的美国国家影评人协会奖（NSFC），便将包揽美国三大影评人协会奖。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F24%2FACK20261224000300881_02_i_P4.jpg&q=75"></div>
+
+《可能的爱》剧照 奈飞供图（图片严禁转载复制）
+
+▲LE SSERAFIM第二轮世巡圆满落幕
+
+经纪公司SOURCE MUSIC21日表示，旗下女团LE SSERAFIM于19至20日在日本大阪京瓷巨蛋开唱，为第二轮世界巡演“PUREFLOW”画上圆满句号。
+
+LE SSERAFIM于7月以仁川为起点开启世巡，相继在北美、欧洲、亚洲等全球24座城市举办共35场演出，共吸引约32万人次捧场。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F24%2FACK20261224000300881_01_i_P4.jpg&q=75"></div>
+
+资料图片：LE SSERAFIM SOURCE MUSIC供图（图片严禁转载复制）
+
+▲SKZ成员Lee Know下月推首张个人专辑
+
+经纪公司JYP娱乐23日表示，旗下男团Stray Kids成员Lee Know（李旻浩）将于下月19日发表首张个人特别专辑《KNOW》。
+
+Lee Know将通过新辑展现出个人风格，以及自身的音乐世界。他计划于明年第一季度入伍服役，具体入伍日期和服役形式尚未公开。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F24%2FACK20261224000300881_03_i_P4.jpg&q=75"></div>
+
+Lee Know JYP娱乐供图（图片严禁转载复制）
+
+▲BTS智旻《Like Crazy》Spotify播放量破15亿
+
+经纪公司BIGHIT MUSIC23日表示，旗下男团防弹少年团（BTS）成员智旻的首张个人专辑主打歌《Like Crazy》在全球最大音乐流媒体平台Spotify上的累计播放量突破15亿次大关。
+
+这是继第二张个人专辑主打歌《Who》之后，智旻第二首播放量破15亿的歌曲。《Like Crazy》于2023年3月上线，曾登顶美国公告牌百强单曲榜，创下K-POP个人歌手之先河。
+
+
+---
 ### 2026年12月26日韩国历史上的今天
 
 *2026-12-26｜尹洪京*
@@ -348,14 +394,6 @@ MISAMO于2023年7月凭首张迷你专辑《Masterpiece》正式出道。2024年
 
 
 ---
-### 股市收盘:KOSDAQ▼3.30
-
-*2026-12-24 15:33｜中文新闻组*
-
-KOSDAQ收盘报737.23点，较前一交易日下跌3.30点。
-
-
----
 ### 韩国海军近日实施今年第二次独岛防御演习
 
 *2026-12-24 15:05｜朴慧润*
@@ -429,10 +467,6 @@ KOSDAQ收盘报737.23点，较前一交易日下跌3.30点。
 据预测，韩美将在战权移交完成之后研讨调整联合指挥结构，届时一并开展作战计划更新工作。据悉，韩美已就需制定符合未来战争作战体系的作战计划形成共识。（完）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122216990001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：韩国防长姜信哲 韩联社</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
 
 
 ---
@@ -596,10 +630,6 @@ KOSDAQ收盘报737.23点，较前一交易日下跌3.30点。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F08%2F10%2FPYH2026081006000001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：郑缤娜 韩联社</em></p>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
-
 
 ---
 ### 民调：李在明施政好评率首次跌破30%
@@ -640,10 +670,6 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 12月21日，在京畿道城南市的首尔机场，李在明（左）和夫人金惠景结束美国、秘鲁之行后回国。 韩联社
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
-
 
 ---
 ### 朝鲜去年经济增速保三 韩朝GDP相差56倍
@@ -665,10 +691,6 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 粮食产量同比增长2.3%，为489万吨，较韩国多出75万吨。其中大米产量同比增长4.5%，达225万吨，为韩国的63.5%水平。
 
 人口方面，朝鲜总人口为2594万人，约为韩国（5182万人）的一半。韩朝人口总量为7776万人。朝鲜总和生育率为1.59，较韩国高出0.79。朝鲜男女预期寿命分别为72.8岁和79.1岁，较韩国分别短8.4岁和7.8岁。（完）
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
 
 
 ---
@@ -695,10 +717,6 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 全会还讨论了2026年党和国家政策执行情况及2027年工作计划、劳动党中央检查委员会2026年度工作、改善残疾人保护工作、加强执法机关职能及作用、2026年国家预算执行情况及2027年国家预算案、组织问题等。（完）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F22%2FPYH2026122201230004200_P4.jpg&q=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
 
 
 ---
@@ -732,9 +750,13 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fcms%2F2021%2F07%2F27%2F22%2FPCM20210727000022990_P4.jpg&q=75"></div><p align="center"><em>资料图片 韩联社</em></p>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
+---
+### 股市收盘:KOSDAQ▼3.30
+
+*2026-12-24 15:33｜中文新闻组*
+
+KOSDAQ收盘报737.23点，较前一交易日下跌3.30点。
 
 
 ---
@@ -743,10 +765,6 @@ Realmeter分析称，执政党共同民主党推进弹劾大法院（最高法�
 *2026-12-24 15:33｜中文新闻组*
 
 KOSPI收盘报5246.43点，较前一交易日上升22.99点。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
 
 
 ---
@@ -772,10 +790,6 @@ SK海力士认为，随着AI应用领域迅速扩大，除半导体、数据中�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F10%2F28%2FPYH2026102808720006100_P4.jpg&q=75"></div><p align="center"><em>资料图片：SK海力士总部大楼 韩联社</em></p>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
-
 
 ---
 ### 股市开盘:KOSPI▲69.88
@@ -784,10 +798,6 @@ SK海力士认为，随着AI应用领域迅速扩大，除半导体、数据中�
 
 KOSPI开盘报5293.32点，较前一交易日上升69.88点。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
-
 
 ---
 ### 股市开盘:KOSDAQ▲6.03
@@ -795,10 +805,6 @@ KOSPI开盘报5293.32点，较前一交易日上升69.88点。
 *2026-12-24 09:01｜中文新闻组*
 
 KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
 
 
 ---
@@ -817,10 +823,6 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122312440001300_P4.jpg&q=75"></div>
 
 12月23日，在首尔明洞，“2027韩国购物季”活动开幕式举行。图为韩国文化体育观光部长官姜由祯（左三）和韩国访韩年委员会委员长、新罗酒店社长李富真（右三）等人士合影留念。 韩联社
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
 
 
 ---
@@ -846,10 +848,6 @@ KOSDAQ开盘报746.56点，较前一交易日上升6.03点。
 
 KOSDAQ收盘报740.53点，较前一交易日下跌3.74点。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
-
 
 ---
 ### 股市收盘:KOSPI▲50.03
@@ -857,10 +855,6 @@ KOSDAQ收盘报740.53点，较前一交易日下跌3.74点。
 *2026-12-23 15:32｜中文新闻组*
 
 KOSPI收盘报5223.44点，较前一交易日上升50.03点。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
 
 
 ---
@@ -878,10 +872,6 @@ KOSPI收盘报5223.44点，较前一交易日上升50.03点。
 
 KOSPI开盘报5200.64点，较前一交易日上升27.23点。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
-
 
 ---
 ### 股市开盘:KOSDAQ▲1.38
@@ -889,10 +879,6 @@ KOSPI开盘报5200.64点，较前一交易日上升27.23点。
 *2026-12-23 09:01｜中文新闻组*
 
 KOSDAQ开盘报745.65点，较前一交易日上升1.38点。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
 
 
 ---
@@ -930,10 +916,6 @@ KOSDAQ开盘报745.65点，较前一交易日上升1.38点。
 
 KOSDAQ收盘报744.27点，较前一交易日下跌14.92点。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
-
 
 ---
 ### 股市收盘:KOSPI▼116.93
@@ -941,10 +923,6 @@ KOSDAQ收盘报744.27点，较前一交易日下跌14.92点。
 *2026-12-22 15:31｜中文新闻组*
 
 KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
 
 
 ---
@@ -967,10 +945,6 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 12月24日，大法院就尹锡悦涉嫌接受民调服务案进行终审宣判。 韩联社/大法院官方优兔截图（图片严禁转载复制）
 
 在此之前，金建希同样因涉嫌违法接受民调服务被另案起诉。大法院全员合议庭于上月19日就此案作出终审判决，判处相关指控不成立。（完）
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
 
 
 ---
@@ -1000,10 +974,6 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F11%2F22%2FPYH2026112204630001300_P4.jpg&q=75"></div><p align="center"><em>资料图片：首尔明洞 韩联社</em></p>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
-
 
 ---
 ### 2026年12月24日韩国主要报纸头条新闻
@@ -1032,10 +1002,6 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 2026年12月18日韩国主要报纸头条新闻
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
-
 2026年12月24日韩国主要报纸头条新闻
 
 
@@ -1063,10 +1029,6 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fphoto%2Fyna%2FYH%2F2026%2F12%2F23%2FPYH2026122321480001300_P4.jpg&q=75"></div>
 
 12月23日晚，在首尔西大门区的延世路，“捍卫民主宪政秩序全国大学总学生会联合行动”举行游行前的预备集会活动。 韩联社
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
 
 
 ---
@@ -1230,10 +1192,6 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 2019年 韩国总统文在寅在成都与中国国务院总理李克强、日本首相安倍晋三共同出席第八次韩中日领导人会议。三方一致认为，韩半岛实现完全无核化和永久和平符合三国利益，并将为此继续紧密合作。
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
-
 
 ---
 ### 详讯：韩32高校联合发声 5000余人游行反对弹劾最高院院长
@@ -1258,10 +1216,6 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 
 12月23日，在首尔西大门区延世路举行的“为守护民主宪政秩序的全国大学总学生会共同行动”总动员预备大会上，学生们正在呼喊口号，反对弹劾大法院（最高法院）院长曹喜大。 韩联社
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
-
 
 ---
 ### 韩国约5000名学生和市民集会抗议弹劾大法院院长
@@ -1283,10 +1237,6 @@ KOSPI收盘报5173.41点，较前一交易日下跌116.93点。
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F23%2FACK20261223003600881_05_i_P4.jpg&q=75"></div>
 
 12月23日，韩国学生和市民行进，抗议国会通过大法院（最高法院）院长曹喜大弹劾案。 韩联社
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
 
 
 ---
@@ -1414,10 +1364,6 @@ BIGBANG东京巨蛋演出现场 YG娱乐供图（图片严禁转载复制）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F18%2FACK20261218001200881_02_i_P4.jpg&q=75"></div><p align="center"><em>资料图片：朴宝剑 韩联社</em></p>
 
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
-
 
 ---
 ### 韩国K-POP专辑年销量时隔3年再破亿张
@@ -1465,10 +1411,6 @@ Circle Chart分析称，黑胶唱片（LP）和通过二维码或NFC芯片下载
 资料图片：朝鲜中央电视台5月24日报道了朝鲜职业女子足球队“我故乡”俱乐部23日在韩国参加2025-2026赛季亚足联女子冠军联赛决赛并夺冠的消息。 韩联社/朝鲜央视截图（图片仅限韩国国内使用，严禁转载复制）
 
 今年5月，“我故乡”女足队曾访韩参加2025—2026赛季亚足联女子冠军联赛，先后击败韩国水原FC女子足球队和日本日视东京绿茵美人队，夺得冠军。（完）
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
 
 
 ---
@@ -1525,19 +1467,3 @@ BIGBANG表示，“我们9年前许下一定会再来的承诺，而现在终于
 BIGBANG将通过此轮世巡在全球20座城市共举办41场演唱会。他们还将于本月26日至27日在瑞穗PayPay福冈巨蛋举行演唱会，为日本四大巨蛋演出画上句号。（完）
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimg.yna.co.kr%2Fetc%2Finner%2FCK%2F2026%2F12%2F16%2FACK20261216002200881_02_i_P4.jpg&q=75"></div>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122504370088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>圣诞滑冰</em></p>
-
-<div align="center"><img src="https://i0.wp.com/img.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502260088100_P2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>咸镜北道新厂竣工</em></p>
-
-
----
-### 韩片《可能的爱》入围奥斯卡最佳国际影片短名单
-
-*2026-12-16 10:40｜全寅庆*
-
-韩联社洛杉矶12月15日电 美国电影艺术与科学学院（AMPAS）15日公布第99届奥斯卡金像奖短名单，韩国导演李沧东执导的《可能的爱》入围最佳国际影片短名单。
-
-本届共有104部影片入选最佳国际影片，其中15部入围短名单。此次公布的短名单涵盖最佳国际影片、选角、摄影等12个类别，最佳作品、剧本、导演、主配角等关键类别不公开短名单，下月将直接公布正式提名。
-
-本届奥斯卡奖将于明年1月21日正式公布提名名单，并于3月14日在洛杉矶举行颁奖典礼。（完）

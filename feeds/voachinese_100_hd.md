@@ -978,15 +978,19 @@ OpenAI因为一个AI智能体自行设立目标并且进行创作之后，暂停
 
 
 ---
-### 美国之音中文广播 (2026年12月24日): 特朗普总统说，他将签署国会两院一致通过的超级智能芯片出口管制法案，并使其成为法律
+### 美国之音中文广播 (2026年12月25日): 德黑兰威胁说，若军事行动重启，可能会中断该地区今后多年的能源供应
 
-*2026-12-25 07:00*
+*2026-12-26 07:00*
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F56125c87-18b8-43f7-7dbc-08de3bec8ac7_w50_r5.jpg&q=75"></div><p align="center"><em>美国之音中文广播</em></p>
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F04a81f32-6664-4201-fdfa-08df5c4820b1_w250_r1.jpg&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fb79da339-3b20-43e7-0d7a-08df5c402d69_w250_r1.jpg&q=75"></div>
 
-今天的重点新闻内容包括：1) 特朗普总统说，他将签署国会两院一致通过的超级智能芯片出口管制法案，并使其成为法律 2) 印度外交部说，两艘船只在霍尔木兹海峡以南的阿曼湾遭到袭击，三名印度船员受伤，两人失踪 3) 新加坡将对涉入英伟达及其首席执行官黄仁勋风波的云计算公司Megaspeed提出刑事指控4)北美防空司令部，每年平安夜都会执行一项特殊任务，追踪圣诞老人的全球送礼之旅。
+今天的重点新闻内容包括：1) 德黑兰威胁说，若军事行动重启，可能会中断该地区今后多年的能源供应 2) 俄罗斯和乌克兰分别通报说，双方此前商定遵守至当天结束的圣诞停火协议遭到了破坏 3) 苏丹军方12月25日说，正在与从苏丹和埃塞俄比亚东部边境越境而来的快速支援部队叛军交战 4)日本宣布，将于明年1月22日至23日在冲绳县等地举行联合实地演习和桌面推演。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F04a81f32-6664-4201-fdfa-08df5c4820b1_w33_r1.jpg&q=75"></div>
+
+美国之音中文广播 (2026年12月24日): 特朗普总统说，他将签署国会两院一致通过的超级智能芯片出口管制法案，并使其成为法律
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F1a3ac220-74bb-4001-eb15-08df5c48ddaa_w33_r1.jpg&q=75"></div>
 

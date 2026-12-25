@@ -1,3 +1,11 @@
+### SBS廣東話新聞（2026 年 12 月 26 日）
+
+*2026-12-26 10:21*
+
+2026 年 12 月 26 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast
+
+
+---
 ### 5%首期上車樓價即跌 兩成首置者恐淪為負資產
 
 *2026-12-25 21:59*
@@ -787,11 +795,3 @@ Learn everyday English useful for taking an item back to a shop. Practise explai
 *2026-12-14 15:27*
 
 香港大埔宏福苑發生五級大火事隔一年，有身在澳洲的死難者家屬，憶述失去親人的創傷與及對事態發展的無奈。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### Woolworths遭網絡攻擊 聖誕前多州貨架缺貨
-
-*2026-12-14 11:42*
-
-受網絡攻擊影響，供應鏈受阻。澳洲多間超級市場上周貨架空空如也，部份商品供應短缺，消費者未能買到所需貨品。 #sbsaudiopodcast #sbscantonese #cantonese

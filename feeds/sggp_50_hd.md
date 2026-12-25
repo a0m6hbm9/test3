@@ -360,6 +360,36 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 
 ---
+### 2027年起惠及民众的人口政策
+
+*2026-12-26 06:35｜玉蓉*
+
+2027年起实施的新人口政策，重点鼓励生育两个孩子，支持婚前健康检查、产前筛查及老年人照护。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fmuc-sinh-thap-8948jpg-2717.jpg&q=75"></div><p align="center"><em>2026年，越南生育率继续下降。图：杨安</em></p>
+
+据越南卫生部人口局称，2026年越南总和生育率预计为每名妇女生育1.90个孩子，低于2.1个孩子的更替水平生育率。在生育率下降的背景下，多个地方已出台支持女性生育的政策。
+
+目前，34个省、市中有5个对35岁前生育两个孩子的女性给予高于统一规定标准的补助。具体而言，胡志明市和岘港市补助500万元，河内市补助400万元，海防市补助300万元，林同省补助250万元。芹苴市则每次生育补助250万元，同时还对35岁前生育两个孩子的女性生育第二个孩子给予额外补助。
+
+为具体落实人口政策，越南卫生部颁布2026年第57号《通知》，指导实施鼓励和支持在人口工作中表现良好的集体及个人的政策。该通知自2027年1月15日起生效。
+
+根据新规定，若村、乡当年生育的女性中，至少60%生育两个孩子以上，并连续3年保持这一比例，即可获得鼓励和支持。若连续保持5年，补助标准将更高。负责符合上述标准地区的人口工作协作者也属于支持对象。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fvowklcvo%2F2026_12_24%2Fimg-8012-2-4335.jpg.webp&q=75"></div><p align="center"><em>河内市老年人日间健康照护模式。图：玉蓉</em></p>
+
+另一项新内容是将婚前健康咨询和检查指标纳入鼓励政策。根据规定，若一个乡连续3年达到婚前接受健康咨询和检查的男女比例不低于90%，即可获得补助。
+
+对于少数民族地区和山区，新政策着重提高民众获得产前及新生儿筛查服务的便利程度。第三区域乡的居民前往医疗机构接受规定范围内的部分先天性疾病筛查时，可获得交通费用补助。
+
+对于老年人，地方维持照护俱乐部、社区日间照护点，或确保老年人定期接受健康检查、建立电子健康档案，均属于可获得鼓励和支持的情形。自愿在家中或社区照顾孤寡老年人的个人，也将被考虑给予补助。
+
+实施经费由地方财政预算及其他合法来源安排。省级人民议会根据实际条件和预算平衡能力，决定具体支持形式及补助标准。
+
+標籤：2027年人口政策、鼓励生育两个孩子、总和生育率、婚前健康检查、产前筛查、老年人照护、越南卫生部人口局、2026年第57号《通知》、胡志明市、岘港市
+
+
+---
 ### 顺化旅游——从文化目的地迈向独具特色的遗产之城
 
 *2026-12-26 04:35*
@@ -368,21 +398,21 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 旅游业继续成为顺化市经济社会发展中的一大亮点。2026年前11个月，该市预计接待游客728万人次，同比增长24.6%；其中国际游客约225万人次，增长28.3%。旅游收入达18.47万亿元，增长57.3%，表明旅游资源开发效能不断提升，旅游业的经济效益也呈现积极增长态势。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/hue-mien-tinh-lang-cua-du-lich-viet-8735137-1-9358.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年前11个月，该市预计接待游客728万人次，同比增长24.6%。图：越通社发</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fhue-mien-tinh-lang-cua-du-lich-viet-8735137-1-9358.jpg&q=75"></div><p align="center"><em>2026年前11个月，该市预计接待游客728万人次，同比增长24.6%。图：越通社发</em></p>
 
 这一成果得益于遗产保护、修复和价值弘扬方面的持续投入，基础设施的改善，旅游产品的多样化以及各类文化节庆活动的举办。四季顺化艺术节以及多项全新艺术演出和体验活动，推动了遗产进一步贴近国际游客与年轻一代。
 
 顺化的魅力源自其丰厚的遗产底蕴，涵盖古都遗迹群、宫廷雅乐、顺化传统歌唱、特色美食、传统手工艺村以及从山峦、平原、泻湖到海滨的多元地貌。历史价值、社区文化与自然景观的交融塑造了独特魅力，为开发有深度的旅游产品提供了优势。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/201-7477.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2F201-7477.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/202-9640.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2F202-9640.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/60-9998.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2F60-9998.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/27-9123.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2F27-9123.jpg&q=75"></div>
 
-<div align="center"><img src="https://image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/46-579.jpg"></div><p align="center"><em>四季顺化文化节以及多项全新艺术演出和体验活动，推动了遗产进一步贴近国际游客与年轻一代。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2F46-579.jpg&q=75"></div><p align="center"><em>四季顺化文化节以及多项全新艺术演出和体验活动，推动了遗产进一步贴近国际游客与年轻一代。图自越通社</em></p>
 
 除资源优势外，创新开发模式正为目的地增添新吸引力。节庆、艺术演出、互动体验与数字技术的应用，让游客不仅停留在观光层面，更能亲身探索并与遗产互动；传统艺术与当代创意的结合，也拓宽了外界接触顺化文化的渠道。
 
@@ -390,7 +420,7 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 为保持增长势头并提升竞争力，顺化需高效开发资源、丰富产品供给、拓展客源市场并提升服务质量。越南国家旅游局局长阮重庆强调，要加强与国内主要中心城市及国际市场的航空联通；发挥遗产旅游和会奖旅游（MICE）优势，开发专题产品，打造相互衔接的旅游体验线路，旨在吸引更多游客并延长游客停留时间。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/hoi-nghi-toan-quoc-ve-xuc-tien-du-lich-nam-2026-9047046-2273.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>越南国家旅游局局长阮重庆。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fhoi-nghi-toan-quoc-ve-xuc-tien-du-lich-nam-2026-9047046-2273.jpg&q=75"></div><p align="center"><em>越南国家旅游局局长阮重庆。图自越通社</em></p>
 
 加大对基础设施和高端住宿设施的投入、提升服务质量，也是满足高消费客群需求的重要举措。
 
@@ -398,29 +428,29 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 这一方向要求深入研究各市场尤其是国际客源的需求与特点，打造契合细分市场的产品，提升旅游人力资源质量，同时为企业和社区共同参与创造条件。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/21088adddf1349ee8b2d6d4ca4ad180e-4506.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2F21088adddf1349ee8b2d6d4ca4ad180e-4506.jpg&q=75"></div>
 
 宣传推广需突出重点，紧扣产品和目标市场，运用数据评估宣传推广成效，推进数字化转型与遗产数字化，以拓宽公众接触和体验顺化文化的渠道。
 
 据越南文化、体育与旅游部部长林氏芳清表示：“顺化需加快从注重数量向提升质量转变，着力吸引停留时间长、消费水平高的优质客群。”
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/avar-thanh-6485.png?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Favar-thanh-6485.png&q=75"></div>
 
 立足遗产基础，顺化正着力挖掘会奖旅游、文化产业、美食及生态旅游等潜力领域。古都遗迹群与会议、活动设施的结合，为促进会奖旅游发展并实现客源多元化创造了空间。美术、手工艺、美食、时尚与设计有望成为重要基石，赋予文化产业及创意经济产品独特吸引力。目前，部分相关模式已在古都遗迹群内实施，有助于将创意元素融入遗产空间。
 
 美食是得到顺化政府重视的特色优势。顺化正准备申报2027年联合国教科文组织创意城市网络，申报领域为美食。此外，活态美食博物馆、顺化集市与厨房探索之旅、顺化府邸饮食、素食及禅文化等创意构想，有望打造出独具特色的体验。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/du-lich-viet-nam-dac-sac-ngay-hoi-hue-kinh-do-am-thuc-6082632-7776.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fdu-lich-viet-nam-dac-sac-ngay-hoi-hue-kinh-do-am-thuc-6082632-7776.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/vna-potal-khai-mac-chuong-trinh-hue-kinh-do-am-thuc-8004485-1253.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fvna-potal-khai-mac-chuong-trinh-hue-kinh-do-am-thuc-8004485-1253.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/vna-potal-festival-hue-2024-le-hoi-am-thuc-chay-7421756-1044.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fvna-potal-festival-hue-2024-le-hoi-am-thuc-chay-7421756-1044.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/vna-potal-festival-hue-2024-le-hoi-am-thuc-chay-7421757-5434.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fvna-potal-festival-hue-2024-le-hoi-am-thuc-chay-7421757-5434.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/vna-potal-ton-vinh-thuong-hieu-bun-bo-hue-8907924-9878.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fvna-potal-ton-vinh-thuong-hieu-bun-bo-hue-8907924-9878.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/festival-hue-2024-le-hoi-am-thuc-chay-7421761-3484.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>美食是顺化市重点发展的旅游优势。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Ffestival-hue-2024-le-hoi-am-thuc-chay-7421761-3484.jpg&q=75"></div><p align="center"><em>美食是顺化市重点发展的旅游优势。图自越通社</em></p>
 
 开展遗产经济价值评估研究也开辟了新路径。若获政府批准，遗产总经济价值（TEV）评估方案将率先在顺化古都实施，成为越南8项世界遗产系列评估项目中的首个试点，助力精准识别遗产对经济社会发展的价值与贡献。
 
@@ -430,25 +460,25 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 越南国家旅游局重点支持顺化推进跨区域旅游联动、打造专题产品、遴选重点市场并加强地方协作，其中重点是协同推进陵姑—景阳国家旅游区开发，力争按照《2021—2030年时期及2045年愿景越南旅游系统规划》获得认定，同时协助制作多媒体宣传内容及联动推广项目。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/vnanet-dai-noi-hue-net-co-kinh-ben-dong-song-huong-7972756-2671.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>顺化的魅力源自其丰厚的遗产底蕴，涵盖古都遗迹群、宫廷雅乐、顺化传统歌唱、特色美食、传统手工艺村以及从山峦、平原、泻湖到海滨的多元地貌。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fvnanet-dai-noi-hue-net-co-kinh-ben-dong-song-huong-7972756-2671.jpg&q=75"></div><p align="center"><em>顺化的魅力源自其丰厚的遗产底蕴，涵盖古都遗迹群、宫廷雅乐、顺化传统歌唱、特色美食、传统手工艺村以及从山峦、平原、泻湖到海滨的多元地貌。图自越通社</em></p>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/16-6576.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2F16-6576.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/30-5220.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2F30-5220.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/41-2645.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2F41-2645.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/40-9931.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2F40-9931.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/vnanet-201-2822.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fvnanet-201-2822.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/vnenet-714.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fvnenet-714.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/vna-potal-gin-giu-dong-tranh-dan-gian-noi-tieng-xu-hue-8741801-3583.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fvna-potal-gin-giu-dong-tranh-dan-gian-noi-tieng-xu-hue-8741801-3583.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/29-8812.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2F29-8812.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/54-8820.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2F54-8820.jpg&q=75"></div>
 
 顺化市始终坚持将本市建设成为文化、遗产、绿色、智慧且可持续的城市，将文化特色保护与城市发展、旅游业、服务业发展及生活质量提升紧密结合。该市将继续发展文化产业与创意经济，提升顺化文化节（Festival Huế）品牌影响力，举办国家级和国际级文化、体育活动，并将“越南文化日”打造成年度活动。
 
@@ -456,7 +486,7 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 2026年的增长数据是一个积极信号，但顺化的长远目标不仅在于吸引更多游客，更在于打造有深度、难忘的旅行体验，鼓励游客延长停留时间、深入探索。当保护与创新同行、遗产融入生活、民众成为发展主体，顺化有望进一步确立其作为越南特色遗产城市的地位，让历史价值持续为未来赋能。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/721-4960.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>游客参观世界文化遗产——顺化古都遗迹群内的顺化京城旗台。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2F721-4960.jpg&q=75"></div><p align="center"><em>游客参观世界文化遗产——顺化古都遗迹群内的顺化京城旗台。图自越通社</em></p>
 
 標籤：顺化旅游、遗产之城、四季顺化艺术节、第80号《决议》、第26号《决议》、阮重庆、林氏芳清、创意城市网络、遗产总经济价值（TEV）、陵姑—景阳国家旅游区
 
@@ -468,7 +498,7 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 在越南共产党中央政治局颁布关于国家科技、创新和数字化转型突破性发展的第57号《决议》近两年后，该决议正迎来一场重要考验：将政治决心转化为经济价值。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/aoboplu/2026_12_25/potal-quang-tri-chuyen-doi-so-nong-cot-trong-thuc-day-khoi-nghiep-ung-dung-cong-nghe-so-9068271-3492.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>将科学技术融入增长脉络</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Faoboplu%2F2026_12_25%2Fpotal-quang-tri-chuyen-doi-so-nong-cot-trong-thuc-day-khoi-nghiep-ung-dung-cong-nghe-so-9068271-3492.jpg&q=75"></div><p align="center"><em>将科学技术融入增长脉络</em></p>
 
 据越通社报道，在党中央政治局颁布关于国家科技、创新和数字化转型突破性发展的第57号《决议》近两年后，该决议正迎来一场重要考验：将政治决心转化为经济价值。
 
@@ -510,7 +540,7 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 据越通社报道，从主要依赖加工制造的产业起步，越南纺织服装业正逐步改变增长模式，提高本地化率，并更深入地参与高附加值环节。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9697-8512.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>附图。图自越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9697-8512.jpeg&q=75"></div><p align="center"><em>附图。图自越通社</em></p>
 
 经过40年革新开放，纺织服装业已成为越南主要出口支柱产业之一。越南纺织品服装出口额从1986年的仅数亿美元增长至2026年的约480亿美元，稳居世界三大纺织品服装出口国之列。
 
@@ -536,7 +566,7 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 据越通社报道，12月25日上午，越南外交部海外越南人国家委员会在河内举行记者会，通报2026年工作成果、2027年工作方向和重点任务。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9682-947.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>侨胞们在都庙碧绿湖水中央的水亭欣赏北宁官贺民歌。图：越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9682-947.jpeg&q=75"></div><p align="center"><em>侨胞们在都庙碧绿湖水中央的水亭欣赏北宁官贺民歌。图：越通社</em></p>
 
 越南外交部副部长黎氏秋姮在会上高度评价新闻媒体机构的支持与配合，认为各媒体及时、全面地报道越南各项对外活动，为2026年国家外交工作取得成功作出了贡献。
 
@@ -574,7 +604,7 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 胡志明市城市交通管理运营中心（所属市建设厅）对西贡河隧道（守添隧道）进行检测，以评估隧道结构现状、承载能力及安全状况。该隧道投入运营已有15年。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9716-7080.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>胡志明市对西贡河隧道通车15年后进行检测。茶江</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9716-7080.jpg&q=75"></div><p align="center"><em>胡志明市对西贡河隧道通车15年后进行检测。茶江</em></p>
 
 12月25日晚，胡志明市城市交通管理运营中心主任段文晋接受《西贡解放报》记者采访时表示，检测工作从当晚开始，如进展顺利，预计2至3个晚上即可完成。
 
@@ -612,7 +642,7 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 投资商代表表示，该项目已于2026年10月移交并开始入住。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9683-8057.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>Kte</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9683-8057.jpeg&q=75"></div><p align="center"><em>Kte</em></p>
 
 1645工作组举行工作会议。清闲摄
 
@@ -638,7 +668,7 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 
 *2026-12-25 20:20｜秋恆*
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9698-8206.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>顺化市Eco Garden都市区内已竣工及正在建设的社会住房区。图片：阮里/越通社</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9698-8206.jpeg&q=75"></div><p align="center"><em>顺化市Eco Garden都市区内已竣工及正在建设的社会住房区。图片：阮里/越通社</em></p>
 
 据建设部公布的数据，截至2026年，全国累计有987个社会住房项目，共计93万8198间，投资总额约866万5200亿元，相当于2021至2030年投资建设至少100万间社会住房方案目标的93.8%。仅2026年一年，全国就有10万7255间社会住房及出租住房竣工并具备出售条件，超出政府下达指标的10%。
 
@@ -665,28 +695,6 @@ ABRAVIET秘书长德奥利维拉认为，经济发展成果是2026年最引人�
 建设部强调，发展社会住房与出租住房不仅是民生保障措施，也有助于提升人力资源素质，为经济长期增长奠定基础。最终目标是确保居民有机会获得符合自身经济条件的住房，使生活质量成为衡量发展成果的重要指标之一。
 
 標籤：社会住房、出租住房、建设部、住房建设、住房政策、住房供应、住房需求、投资项目、住房竣工、租赁市场
-
-
----
-### 废塑料制成建筑砖块
-
-*2026-12-25 19:39｜映云*
-
-韩国首尔国立大学研究人员与Korea Science公司合作，成功研发出利用废塑料批量生产建筑材料的技术。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/bajokv/2026_12_25/img-9692-4902.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>完全由废塑料制成的各类砖块。图片：首尔国立大学/NEWSWIRE</em></p>
-
-以往采用模压方式逐件生产，如今研究团队改用连续挤压技术，将塑料加热后挤入模具成型。
-
-这项技术可实现工业化生产，满足建筑业的大量需求。测试显示，新材料的抗拉强度约为普通混凝土的5倍，抗压能力则与普通混凝土相当。
-
-材料块横截面呈六边形，便于拼接，内部空隙可填入碎石。
-
-研究团队计划先将这种材料用于海岸防侵蚀工程，再逐步拓展至低矮挡土墙、围栏及河岸防护工程。
-
-科学家希望这项技术有助于解决塑料废弃物问题，减少水泥使用，并降低建筑业的温室气体排放。
-
-標籤：首尔大学、韩国、废塑料、建筑材料、塑料回收、连续挤压、工业生产、抗拉强度、混凝土、六边形材料
 
 
 ---
@@ -936,6 +944,28 @@ ORAT试飞旨在评估客运航站楼与飞行区的整体运行能力；所有�
 
 
 ---
+### 废塑料制成建筑砖块
+
+*2026-12-25 19:39｜映云*
+
+韩国首尔国立大学研究人员与Korea Science公司合作，成功研发出利用废塑料批量生产建筑材料的技术。
+
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fbajokv%2F2026_12_25%2Fimg-9692-4902.jpeg&q=75"></div><p align="center"><em>完全由废塑料制成的各类砖块。图片：首尔国立大学/NEWSWIRE</em></p>
+
+以往采用模压方式逐件生产，如今研究团队改用连续挤压技术，将塑料加热后挤入模具成型。
+
+这项技术可实现工业化生产，满足建筑业的大量需求。测试显示，新材料的抗拉强度约为普通混凝土的5倍，抗压能力则与普通混凝土相当。
+
+材料块横截面呈六边形，便于拼接，内部空隙可填入碎石。
+
+研究团队计划先将这种材料用于海岸防侵蚀工程，再逐步拓展至低矮挡土墙、围栏及河岸防护工程。
+
+科学家希望这项技术有助于解决塑料废弃物问题，减少水泥使用，并降低建筑业的温室气体排放。
+
+標籤：首尔大学、韩国、废塑料、建筑材料、塑料回收、连续挤压、工业生产、抗拉强度、混凝土、六边形材料
+
+
+---
 ### 美元有望创下2022年以来最大年度涨幅
 
 *2026-12-25 19:19｜黎明/越通社（综合）*
@@ -1062,7 +1092,7 @@ UBOT是台湾地区最早成立的民营银行之一。截至2025年底，该银
 
 公安部调查警察机关已发布调查结论，建议追诉在原平阳省以及富鸿盛房地产股份公司（以下简称“富鸿盛公司”）和相关单位、地方所发生的案件中的14名嫌犯。
 
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_25/anh-man-hinh-2026-12-25-luc-111301-671png-3671.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>原平阳省省委原书记陈文南。图：T.V.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimage.sggp.org.vn%2Fw1000%2FUploaded%2F2026%2Fcqjwqcadl%2F2026_12_25%2Fanh-man-hinh-2026-12-25-luc-111301-671png-3671.jpg&q=75"></div><p align="center"><em>原平阳省省委原书记陈文南。图：T.V.</em></p>
 
 据此，调查警察机关建议追诉原平阳省多名名领导，包括：陈文南（省委原书记）、陈青廉（又称“六廉”，省人委会原主席）、梅雄勇（省人委会原常务副主席）、陈青廉（又称“二廉”，省人委会原副主席）、阮成才（市建设厅原厅长）、阮氏清好（市建设厅原副厅长）以及范名（市资源与环境厅原厅长）。上述人员均涉嫌“违反国家资产管理、使用规定，造成流失和浪费”罪名。
 
@@ -1077,26 +1107,6 @@ UBOT是台湾地区最早成立的民营银行之一。截至2025年底，该银
 嫌犯陈青廉（二廉）被认定签发文本，批准7个项目的投资商和5个项目的投资主张，并允许分块出售地皮，但未重新制定项目方案、未调整投资主张，也未重新确定5个项目的土地使用权价值。该行为造成国有资产损失近2540亿元，个人非法获利47亿元。
 
 標籤：调查警察机关、调查结论、追诉、嫌犯、富鸿盛公司、国家资产管理、财产损失、土地使用权
-
-
----
-### 加强渔船管理 防范非法捕捞行为
-
-*2026-12-25 16:16*
-
-据越通社报道，2026年，越南岘港市采取多项有力措施，推动现代渔业建设与打击非法、不报告和不受管制（IUU）捕捞工作相结合。目前，该市共有渔船4045艘；其中，船长15米及以上渔船已100%完成船位监控设备（VMS）安装，全部渔船均按规定完成标识喷涂、编号登记、发放捕捞许可证，并将信息录入越南国家渔业数据库（Vnfishbase）。
-
-<div align="center"><img src="https://i0.wp.com/image.sggp.org.vn/w1000/Uploaded/2026/cqjwqcadl/2026_12_25/da-nang-gan-ket-voi-ngu-dan-trong-no-luc-go-bo-the-vang-iuu-9243932-6656.jpeg?w=1200&ssl=1&quality=75"></div><p align="center"><em>职能力量向渔民提供有关打击IUU不来的信息。</em></p>
-
-岘港市升安社QNa-94628 TS号渔船船东兼船长黄文泰表示，每次出海前，所有渔船都必须到边防检查站办理手续，提交捕捞许可证、船舶技术安全证书和船员名单后方可出海。他认为，遵守相关规定、迈向可持续捕捞并推动解除IUU“黄牌”警告，已成为当地渔民的自觉行动。
-
-岘港市边防部队指挥处指挥长陈进贤大校表示，2026年，边防力量继续同地方政府配合开展海域巡逻管控，并对100%进出港渔船实施严格检查。
-
-岘港市农业与环境厅副厅长、市打击IUU捕捞指导委员会副主任潘文美强调，自2026年初起，岘港市已颁布2026—2030年时期转换对水产资源和生态环境造成影响的捕捞作业项目实施计划。
-
-在海上，越南第二海警区司令部严格落实各级值班制度，加强24小时全天候观察值守，对交界海域作业的100%渔船进行发现、跟踪和监控；结合巡逻执法，提前防范和处置潜在的违反IUU规定行为，重点防止越南渔船非法捕捞，全力推动解除IUU“黄牌”警告。
-
-標籤：渔船、非法捕捞、现代渔业、IUU捕捞、船位监控设备、捕捞许可证、渔业数据库、边防检查站、捕捞作业、船舶技术安全证书
 
 
 ---

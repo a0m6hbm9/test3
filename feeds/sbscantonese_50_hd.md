@@ -1,3 +1,11 @@
+### SBS廣東話新聞（2026 年 12 月 26 日）
+
+*2026-12-26 10:21*
+
+2026 年 12 月 26 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast
+
+
+---
 ### 5%首期上車樓價即跌 兩成首置者恐淪為負資產
 
 *2026-12-25 21:59*
@@ -387,11 +395,3 @@ Practise speaking the dialogue from episode #125 Returning or exchanging an item
 *2026-12-19 10:14*
 
 被譽為「世界邊緣」兼全球最早日出的南太平洋島國薩摩亞 (Samoa)，市區基建比想像中先進，但澳洲港人咖啡師李越芙 (Mavis) 遇上差點要「出街瞓」的驚險經歷。 #sbsaudiopodcast #sbscantonese #cantonese
-
-
----
-### SBS廣東話新聞 (2026 年 12 月 19 日)
-
-*2026-12-19 10:12*
-
-2026 年 12 月 19 日 SBS 廣東話節目詳盡早晨新聞報道。 #sbsaudiopodcast #sbscantonese #cantonese

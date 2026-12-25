@@ -700,7 +700,7 @@ GDP增速创历史新高。图自越通社
 
 七、500个昼夜行动弘扬“饮水思源”传统美德
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5mKRq3e0yfgbOFuBvYSjjs-dP86nGY8pLmtr0iq6lob2%2Fvnanet_e1baa3nh-7.jpg.avif&q=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FPOP_JT9s5vqeMU5RDjAR5mKRq3e0yfgbOFuBvYSjjs-dP86nGY8pLmtr0iq6lob2%2Fvnanet_e1baa3nh-7.jpg.avif&q=1"></div>
 
 500个昼夜行动弘扬“饮水思源”传统美德。图自越通社
 

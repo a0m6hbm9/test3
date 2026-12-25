@@ -22,7 +22,7 @@
 
 沙夫卡特·米尔济约耶夫总统向最高会议和乌兹别克斯坦人民发表的咨文继续进行。
 
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2026/04/22/15/00/9nJJG4SET5HfbJTDstNybqHqJDAKxcO7_low.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>到2027年将实施200个人工智能项目</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F04%2F22%2F15%2F00%2F9nJJG4SET5HfbJTDstNybqHqJDAKxcO7_low.jpg&q=75"></div><p align="center"><em>到2027年将实施200个人工智能项目</em></p>
 
 
 ---

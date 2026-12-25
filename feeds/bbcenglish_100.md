@@ -14,11 +14,11 @@ King Charles III has delivered his annual Christmas Day message to the UK and Co
 
 
 ---
-### Christmas truce between Russia and Ukraine ends with no reports of major strikes
+### Russia launches missile attack on Kyiv after Christmas ceasefire expires
 
-*2026-12-25 22:23*
+*2026-12-25 23:21*
 
-The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.
+Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.
 
 
 ---
@@ -203,11 +203,3 @@ How Elton John, Geoffrey Boycott dressed as a baby and Mike Gatting's alarm cloc
 *2026-12-24 23:52*
 
 Jake Paul is knocked out by former kickboxing world champion Cedric Doumbe before squaring up to fellow YouTuber KSI on a farcical night in Dubai.
-
-
----
-### What is it like to play sport on Christmas Day?
-
-*2026-12-25 08:13*
-
-The NBA and NFL both have long-standing traditions of hosting matches on Christmas Day.

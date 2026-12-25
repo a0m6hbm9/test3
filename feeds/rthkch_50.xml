@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://news.rthk.hk/rthk/ch/</id>
   <title>香港電台 RTHK 中文新聞</title>
-  <updated>2026-12-26T06:20:00+08:00</updated>
+  <updated>2026-12-26T07:16:00+08:00</updated>
   <author>
     <name>香港電台 RTHK 中文新聞</name>
   </author>
@@ -11,9 +11,37 @@
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fnews.rthk.hk.ico</icon>
   <subtitle>香港電台 RTHK 中文新聞 自動轉載 ─ 授權：版權屬香港電台（RTHK）所有及公眾</subtitle>
   <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882879-20261226.htm</id>
+    <title>《環看天下》：韓國政府為解決發展不均　擬把央行遷出首爾惹反對</title>
+    <updated>2026-12-26T07:16:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882879_1_20261226071627.jpg&q=75"/>
+</p>
+<p>韓國政府打算將央行在內的174個公共機構遷出首爾，旨在解決區域發展不均問題。（路透社資料圖片）
+</p>
+<p>韓國政府近日公布，打算將中央銀行在內的174個公共機構遷出首爾，希望解決區域發展不均的問題。 不過，計劃引發央行員工強烈反彈，央行總裁表明，遷移計劃會削弱國際社會對韓國央行體系的信心，並對國家的信譽造成負面影響。 總統李在明認為，公共機構選址應該從國家發展的角度出發，強調公共機構的業務獨立性，會通過法律、制度和決策結構得到保障，與所在地區無關。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882879-20261226.htm"/>
+    <summary>韓國政府近日公布，打算將中央銀行在內的174個公共機構遷出首爾，希望解決區域發展不均的問題。 不過，計劃引發央行員工強烈反彈，央行總裁表明，遷移計劃會削弱國際社會對韓國央行體系的信心，並對國家的信譽造成負面影響。 總統李在明認為，公共機構選...</summary>
+    <published>2026-12-26T07:16:00+08:00</published>
+  </entry>
+  <entry>
+    <id>https://news.rthk.hk/rthk/ch/component/k2/1882878-20261226.htm</id>
+    <title>本港今早各區氣溫普遍下降至12度或以下</title>
+    <updated>2026-12-26T06:57:00+08:00</updated>
+    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882878_1_20261226070053.jpg&q=75"/>
+</p>
+<p>本港今早各區氣溫，普遍下降至12度或以下。（天文台網頁圖片）
+</p>
+<p>寒冷天氣警告及強烈季候風信號現正生效。 天文台表示，本港今早各區氣溫，普遍下降至12度或以下；預測今日早晚寒冷，新界部分地區嚴寒，高地有可能結冰。日間漸轉天晴乾燥，最高氣溫約14度；展望明日早上，市區最低氣溫在9度左右。
+</p>]]></content>
+    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882878-20261226.htm"/>
+    <summary>寒冷天氣警告及強烈季候風信號現正生效。 天文台表示，本港今早各區氣溫，普遍下降至12度或以下；預測今日早晚寒冷，新界部分地區嚴寒，高地有可能結冰。日間漸轉天晴乾燥，最高氣溫約14度；展望明日早上，市區最低氣溫在9度左右。 編輯：羅宇光</summary>
+    <published>2026-12-26T06:57:00+08:00</published>
+  </entry>
+  <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882877-20261226.htm</id>
     <title>普京簽總統令徵召28萬6千名公民參軍服役</title>
-    <updated>2026-12-26T06:20:00+08:00</updated>
+    <updated>2026-12-25T22:20:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882877_1_20261226062038.jpg&q=75"/>
 </p>
 <p align="center"><em>普京於當地星期五簽署總統令。（路透社）</em>
@@ -27,7 +55,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882876-20261226.htm</id>
     <title>內地首11月實際使用外資按年減少4.6%</title>
-    <updated>2026-12-26T06:05:00+08:00</updated>
+    <updated>2026-12-25T22:05:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882876_1_20261226060209.jpg&q=55"/>
 </p>
 <p>商務部公布，內地今年首11個月實際使用外資（FDI）金額6616.3億元人民幣，按年減少4.6%。（港台圖片）
@@ -41,7 +69,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882875-20261226.htm</id>
     <title>人行：繼續適度寬鬆貨幣政策　運用多種政策工具保持流動性充裕</title>
-    <updated>2026-12-26T06:05:00+08:00</updated>
+    <updated>2026-12-25T22:05:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882875_1_20261226055026.jpg&q=75"/>
 </p>
 <p>人民銀行表示，下階段要繼續實施適度寬鬆的貨幣政策，要根據國內外經濟金融形勢和金融市場運行情況，把握好政策實施的力度、節奏和時機。（港台圖片）
@@ -55,7 +83,7 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882874-20261226.htm</id>
     <title>中證監與人行、國資委與金管總局　討論完善資本市場穩市機制等</title>
-    <updated>2026-12-26T06:05:00+08:00</updated>
+    <updated>2026-12-25T22:05:00+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882874_1_20261226053914.jpg&q=75"/>
 </p>
 <p>中證監表示，主席吳清近日帶隊赴人民銀行、國務院國資委、金融監管總局，就進一步完善資本市場穩市機制，持續深化資本市場投融資綜合改革等進行深入交流。（港台圖片）
@@ -97,15 +125,15 @@
   <entry>
     <id>https://news.rthk.hk/rthk/ch/component/k2/1882871-20261226.htm</id>
     <title>冬季風暴續肆虐美國影響節慶活動及出行　逾廿萬戶停電集中東岸</title>
-    <updated>2026-12-25T21:17:30.438082+00:00</updated>
+    <updated>2026-12-25T23:30:37.903674+00:00</updated>
     <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882871_1_20261226032009.jpg&q=75"/>
 </p>
 <p>惡劣天氣打亂美國民眾的出行計劃。（路透社）
 </p>
-<p>冬季風暴繼續肆虐美國各地，影響聖誕慶祝活動。 報道指強風、暴雪及大雨，導致數以十萬戶停電。根據電力監測網站，截至美國東岸時間聖誕日中午，全美約20萬戶停電，集中在東岸。 電力公司增派工程人員應對紐約州與新澤西州各地的停電事故。當局呼籲民眾保持手機電量充足，並將電筒放在隨手可及的地方，以防隨時停電。 美國當局之前預計，本月21日至27日期間有超過30萬5千班航機升降，但惡劣天氣打亂民眾的出行計劃。根據航班追蹤網站，聖誕日超過2千班往返美國的航班受影響，當中約360班取消，1800多班延誤。在平安夜當日，全美有近800班航班取消，數以千計航班延誤。 在當地星期四，達美航空一架載有190名乘客的客機，在暴風雪之下於明尼阿波利斯聖保羅國際機場滑出滑行道。事件中無人受傷，機場發言人說機場維持正常運作。 美國國家氣象局表示，五大湖區及美國東部在整個聖誕節期間，持續受強烈雷暴影響，已發出多項洪水警報。新澤西州的洪水警報將維持至星期六夜間，加州北部沿海部分地區，亦發出沿海洪水警報，將在整個周末持續。 天氣警報亦向北延伸至加拿大，部分地區落大雪。加拿大環境部已向安大略省、紐芬蘭與拉布拉多省及魁北克省等，發出代表相關天氣極可能造成財物損毀或破壞的橙色預警，涵蓋冬季風暴、暴風雪及強風警報。
+<p>冬季風暴繼續肆虐美國各地，影響聖誕慶祝活動。 報道指強風、暴雪及大雨導致廣泛停電。根據電力監測網站，截至美國東岸時間聖誕日中午，全美約20萬戶停電，集中在東岸。 電力公司增派工程人員應對紐約州與新澤西州各地的停電事故。當局呼籲民眾保持手機電量充足，並將電筒放在隨手可及的地方，以防隨時停電。 美國當局之前預計，本月21日至27日期間有超過30萬5千班航機升降，但惡劣天氣打亂民眾的出行計劃。根據航班追蹤網站，聖誕日超過2千班往返美國的航班受影響，當中約360班取消，1800多班延誤。在平安夜當日，全美有近800班航班取消，數以千計航班延誤。 在當地星期四，達美航空一架載有190名乘客的客機，在暴風雪之下於明尼阿波利斯聖保羅國際機場滑出滑行道。事件中無人受傷，機場發言人說機場維持正常運作。 美國國家氣象局表示，五大湖區及美國東部在整個聖誕節期間，持續受強烈雷暴影響，已發出多項洪水警報。新澤西州的洪水警報將維持至星期六夜間，加州北部沿海部分地區，亦發出沿海洪水警報，將在整個周末持續。 天氣警報亦向北延伸至加拿大，部分地區落大雪。加拿大環境部已向安大略省、紐芬蘭與拉布拉多省及魁北克省等，發出代表相關天氣極可能造成財物損毀或破壞的橙色預警，涵蓋冬季風暴、暴風雪及強風警報。
 </p>]]></content>
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1882871-20261226.htm"/>
-    <summary>冬季風暴繼續肆虐美國各地，影響聖誕慶祝活動。 報道指強風、暴雪及大雨，導致數以十萬戶停電。根據電力監測網站，截至美國東岸時間聖誕日中午，全美約20萬戶停電，集中在東岸。 電力公司增派工程人員應對紐約州與新澤西州各地的停電事故。當局呼籲民眾保...</summary>
+    <summary>冬季風暴繼續肆虐美國各地，影響聖誕慶祝活動。 報道指強風、暴雪及大雨導致廣泛停電。根據電力監測網站，截至美國東岸時間聖誕日中午，全美約20萬戶停電，集中在東岸。 電力公司增派工程人員應對紐約州與新澤西州各地的停電事故。當局呼籲民眾保持手機電...</summary>
     <published>2026-12-26T02:43:00+08:00</published>
   </entry>
   <entry>
@@ -664,33 +692,5 @@
     <link href="https://news.rthk.hk/rthk/ch/component/k2/1882816-20261225.htm"/>
     <summary>強烈季候風信號生效。天文台說，受冷鋒相關的強烈冬季季候風影響，本港北風增強，天氣轉冷，星期日市區最低氣溫9度左右，新界及高地嚴寒，星期一早上輻射冷卻較明顯，天氣仍然寒冷，提醒市民注意保暖，並關顧長者及慢性病患者。 天文台在特別天氣提示中說，...</summary>
     <published>2026-12-25T11:43:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882815-20261225.htm</id>
-    <title>東壩破邊洲段今日起引入爽約處理機制　有市民認同可防止浪費名額</title>
-    <updated>2026-12-25T14:36:51.418967+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882815_1_20261225122129.jpg&q=75"/>
-</p>
-<p>東壩破邊洲段由今日起實施第二階段預約制，並引入新措施。（伍思平攝）
-</p>
-<p>今日是聖誕節，不少市民及旅客前往西貢欣賞風景，東壩破邊洲段由今日起實施第二階段預約制，並引入新措施，包括引入爽約處理機制，6個月內不接受曾爽約的人士再次預約；訪客可於預約時段開始前24小時取消預約。有市民及旅客認為可減少「甩底」情況。 有市民說預約過程順利，期望看到不同的山景，認為推行新機制可防止浪費名額。如未來設立收費預約是好事，確保有需要才預約。 亦有市民和家人到來，期待看到美麗的自然風光，又認為預約過程順暢，認同加入收費預約制，以減少「甩底」情況。 對於爽約者半年不能再預約，有武漢旅客認為是好事，但半年時間太長，縮短至三個月較合適。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882815-20261225.htm"/>
-    <summary>今日是聖誕節，不少市民及旅客前往西貢欣賞風景，東壩破邊洲段由今日起實施第二階段預約制，並引入新措施，包括引入爽約處理機制，6個月內不接受曾爽約的人士再次預約；訪客可於預約時段開始前24小時取消預約。有市民及旅客認為可減少「甩底」情況。 有市...</summary>
-    <published>2026-12-25T11:33:00+08:00</published>
-  </entry>
-  <entry>
-    <id>https://news.rthk.hk/rthk/ch/component/k2/1882814-20261225.htm</id>
-    <title>關日華：近期三宗兒童嚴重流感都有腦炎病情急轉差　情況不尋常</title>
-    <updated>2026-12-25T14:36:51.418967+00:00</updated>
-    <content type="html"><![CDATA[<p align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fnewsstatic.rthk.hk%2Fimages%2Fmfile_1882814_1_20261225112755.jpg&q=75"/>
-</p>
-<p>關日華指出，近期副流感及呼吸道合胞病毒等個案都增加，如果市民同時間感染幾種病毒，會加重病情，容易引起併發症。（港台圖片）
-</p>
-<p>亞洲兒童傳染病學會前會長及執行委員會委員關日華在本台節目《千禧年代》表示，流感個案曾在上月底至本月初稍為減少，但近日再度增加，形容公立醫院病床「迫爆」。 他表示，近期三宗兒童嚴重流感個案都有腦炎，情況不尋常。他們的病情轉差得很快，在一至兩天內，神志急轉直下。關日華提醒家長應盡快安排子女接種疫苗，可以大大減低流感病情的嚴重性。 關日華又說，多間學校及院舍錄得流感爆發，也有不少長者及長期病患者因流感死亡。聖誕新年假期會有很多聚會及活動，呼籲市民去人多的地方要做好保護，包括戴口罩及勤洗手，減低流感傳播。 另外，他指出，近期副流感及呼吸道合胞病毒等個案都增加，如果市民同時間感染幾種病毒，會加重病情，容易引起併發症，重申要做好防護措施，保持室內空氣流通。
-</p>]]></content>
-    <link href="https://news.rthk.hk/rthk/ch/component/k2/1882814-20261225.htm"/>
-    <summary>亞洲兒童傳染病學會前會長及執行委員會委員關日華在本台節目《千禧年代》表示，流感個案曾在上月底至本月初稍為減少，但近日再度增加，形容公立醫院病床「迫爆」。 他表示，近期三宗兒童嚴重流感個案都有腦炎，情況不尋常。他們的病情轉差得很快，在一至兩天...</summary>
-    <published>2026-12-25T11:16:00+08:00</published>
   </entry>
 </feed>

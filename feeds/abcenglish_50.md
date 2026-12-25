@@ -1,3 +1,23 @@
+### Melbourne to Hobart yacht race cancelled due to dangerous weather
+
+*2026-12-25 22:52｜Michael Doyle*
+
+The Melbourne to Hobart Westcoaster Yacht Race has been called off for the first time in its 54-year history.
+
+標籤：Sailing、Sport
+
+
+---
+### Live: Australia looks to respond against New Zealand as Boxing Day Test begins
+
+*2026-12-25 22:51｜Chris De Silva and Henry Hanson*
+
+It is the biggest day on the Australian cricket calendar, as Australia looks to bounce back against New Zealand on Boxing Day at the MCG. Follow live.
+
+標籤：Cricket、Sport
+
+
+---
 ### More damaging winds, heavy rain forecast for Boxing Day in parts of NSW
 
 *2026-12-25 21:24*
@@ -8,7 +28,7 @@ More wild weather is on the way for parts of NSW after flash flooding, destructi
 
 
 ---
-### Canberra's most popular baby names from 2026 revealed
+### ACT's most popular girl's name appeared for the first time this year
 
 *2026-12-25 21:15｜Charlie Gore*
 
@@ -218,30 +238,10 @@ Weather warnings for damaging winds, heavy rainfall and hazardous surf are curre
 
 
 ---
-### Electrolux e-commerce sites latest to be hacked by card-skimmers
+### Malicious code found on five Australian appliance shopping websites
 
 *2026-12-25 06:14｜Matthew Ward Agius and Ange Lavoipierre*
 
 Customers on Australian websites for global homewares manufacturer Electrolux have had their data exposed to card-skimming hackers, with one site exposed since late November, the ABC can reveal.
 
 標籤：Cyber Crime、Company News、Internet
-
-
----
-### Gascoyne Junction left with fewer than 10 residents on Christmas Day as it becomes hottest town
-
-*2026-12-25 05:47｜Yousuf Shameel and Yiying Li*
-
-Gascoyne Junction is set to be crowned the hottest place in Australia on Christmas Day, but the few locals who remain will keep spirits up with a hot roast meal.
-
-標籤：Weather、Extreme Weather Events、Regional Communities
-
-
----
-### Man drowns at Phillip Island in Christmas Day tragedy
-
-*2026-12-25 05:03*
-
-A man has tragically drowned while swimming at a beach at Phillip Island, on Victoria's south-east coast.
-
-標籤：Drownings

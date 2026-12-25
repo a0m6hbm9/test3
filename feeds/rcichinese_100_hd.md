@@ -4714,11 +4714,65 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 
 ---
+### 芬蘭領空被懷疑俄羅斯巡航導彈闖入，卡尼與北約譴責
+
+*2026-12-25 22:39*
+
+卡尼譴責俄羅斯發射了一枚"極可能"是巡航導彈的物體闖入芬蘭領空。他在聲明中贊揚芬蘭軍隊擊落導彈，并稱此次入侵事件是俄羅斯的最新挑釁，警示加拿大及其盟友在俄羅斯入侵烏克蘭數年后仍面臨持續威脅。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/russia-ukraine-war-32231.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>戰斗機攔截一個疑似巡航導彈的物體。</em></p>
+
+由戰斗機飛行員拍攝的照片顯示，12月23日，芬蘭空軍在芬蘭中部哈武卡邁基（Havukkamäki）地區攔截一個疑似巡航導彈的物體。 照片： (llmavoimat/The Associated Press)
+
+由戰斗機飛行員拍攝的照片顯示，12月23日，芬蘭空軍在芬蘭中部哈武卡邁基（Havukkamäki）地區攔截一個疑似巡航導彈的物體。
+
+照片： (llmavoimat/The Associated Press)
+
+芬蘭戰斗機周三在該國上空擊落一個常見於俄羅斯對烏克蘭襲擊的巡航導彈，芬蘭總統稱事件“非常嚴重且非比尋常”。加拿大總理卡尼與北約及歐盟發聲譴責。
+
+卡尼譴責俄羅斯發射了一枚 極可能 是巡航導彈的物體闖入芬蘭領空。他在聲明中贊揚芬蘭軍隊擊落導彈，并稱此次入侵事件是俄羅斯的最新挑釁，警示加拿大及其盟友在俄羅斯入侵烏克蘭數年后仍面臨持續威脅。
+
+加拿大對芬蘭、烏克蘭以及我們北大西洋公約組織（NATO）盟友的支持永遠不會動搖 ，卡尼在聲明中說。
+
+芬蘭空軍表示，在該導彈接近并越過芬蘭東部邊境時，開始對其追蹤。戰斗機在周三中午前，于芬蘭中部哈武卡邁基（Havukkamäki）地區一片對平民風險最小的區域將其擊落。
+
+周五，芬蘭總統斯圖布（Alexander Stubb）確認該巡航導彈為Kh-101，這是一種由戰略轟炸機發射、低空飛行以躲避探測的噴氣動力武器。該導彈可攜帶450公斤彈頭，并被俄羅斯廣泛應用在襲擊烏克蘭城市和能源基礎設施行動上。
+
+斯圖布表示，事件仍在調查中， 至少到目前為止，沒有理由相信 事件是 針對芬蘭的蓄意直接行為 。
+
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/alexander-stubb-mark-carney.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>芬蘭總統斯圖布（Alexander Stubb）與總理卡尼會面。</em></p>
+
+今年四月，芬蘭總統斯圖布（Alexander Stubb）到訪渥太華，與總理卡尼會面。 照片：La Presse canadienne / Sean Kilpatrick
+
+今年四月，芬蘭總統斯圖布（Alexander Stubb）到訪渥太華，與總理卡尼會面。
+
+照片：La Presse canadienne / Sean Kilpatrick
+
+芬蘭外交部已召見俄羅斯大使 要求俄羅斯當局作出解釋 。
+
+芬蘭空軍司令赫拉寧（Timo Herranen）周三表示，這是芬蘭自二戰以來，首次在境內向敵對目標開火。芬蘭與俄羅斯有長達1340公里的共同邊界，自莫斯科于2022年對烏克蘭發動全面入侵以來，一直對俄羅斯可能發動的混合戰爭或常規襲擊保持警惕。
+
+芬蘭在經歷了數十年軍事不結盟政策后，于2023年加入北約。
+
+北約秘書長呂特（Mark Rutte）在社交媒體上表示： 這是俄羅斯對烏克蘭戰爭導致的又一起危險事件。
+
+北約與我們的盟友芬蘭完全團結一致。在推動和平的同時，我們將繼續加強東翼的防御，并繼續支持烏克蘭。
+
+烏克蘭方面，則提出幫助芬蘭加強防空能力。外交部長瑟比加（Andrii Sybiha）在社交媒體上寫道： 必須以團結、決心和堅定的回應來面對俄羅斯蓄意升級局勢、侵犯領空以及企圖恐嚇鄰國的行為。
+
+上個月，就在歐洲軍隊舉行軍事演習之際，三枚俄羅斯導彈擊中波蘭領土，波蘭隨后敦促北約盟友考慮擊落威脅北約領土的導彈和無人機。
+
+不過，烏克蘭無人機也曾出現偏航。近幾個月，除了在芬蘭邊境附近飛行并墜毀在該國外，基輔的無人機還撞擊了愛沙尼亞一家發電廠的煙囪，擊中拉脫維亞的空燃料罐，并被駐扎在立陶宛的羅馬尼亞戰斗機擊落。
+
+烏克蘭對此表示歉意，稱這些無人機當時正在瞄準俄羅斯境內的軍事目標，但受俄羅斯的電子干擾而偏離航線
+
+
+---
 ### 黎智英留院治療
 
 *2026-12-22 16:12*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fjimmy-lai-22271.png&q=75"></div><p align="center"><em>黎智英。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/jimmy-lai-22271.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>黎智英。</em></p>
 
 在香港被判刑20年的《蘋果日報》創辦人黎智英，目前正留院治療。 照片：Getty Images / Anthony Kwan
 
@@ -4762,7 +4816,7 @@ Clint Eastwood 立場上支持共和黨，與普遍支持民主黨的好萊塢�
 
 有媒體主編表示："不管你喜不喜歡，卡尼重新確立了加拿大的定位，并對美國的關稅威脅做出了適度的回應。"
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fprime-minister-mark-carney-disembarks-in-miami.png&q=75"></div><p align="center"><em>總理卡尼離開飛機。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/prime-minister-mark-carney-disembarks-in-miami.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>總理卡尼離開飛機。</em></p>
 
 總理卡尼第二度獲加拿大通訊社評為“年度新聞人物”。 照片：(Adrian Wyld/The Canadian Press)
 
@@ -4786,7 +4840,7 @@ FM 103.3電臺的特特羅（Éric Tétreault）說道： 作為一名國家元�
 
 雙邊貿易談判時斷時續，拖延了全年。在不必應對白宮時，卡尼奔走到世界各地尋求新的協議，以實現加拿大出口多元化，減少對美國依賴，并拉近與歐盟的關系。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fmark-carney-ursula-von-der-leyen.JPG&q=75"></div><p align="center"><em>總理馬克卡尼與歐盟委員會主席馮德萊恩（Ursula von der Leyen）。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/mark-carney-ursula-von-der-leyen.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>總理馬克卡尼與歐盟委員會主席馮德萊恩（Ursula von der Leyen）。</em></p>
 
 總理馬克卡尼與歐盟委員會主席馮德萊恩（Ursula von der Leyen）在加拿大-歐盟峰會上發言。 照片：The Canadian Press / Christopher Katsarov
 
@@ -4816,7 +4870,7 @@ FM 103.3電臺的特特羅（Éric Tétreault）說道： 作為一名國家元�
 
 但國際媒體亦非一面倒吹捧。《新聞周刊》（Newsweek）就將他列為全球 50大氣候異端 榜的第二名，僅次于蓋茨（Bill Gates），比第三名的特朗普更 名列前茅 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-tele%2F16x9%2Fmark-carney-danielle-smith-pipeline-alberta.JPG&q=75"></div><p align="center"><em>艾伯塔省省長戴思敏（Danielle Smith）與總理卡尼簽署。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-tele/16x9/mark-carney-danielle-smith-pipeline-alberta.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>艾伯塔省省長戴思敏（Danielle Smith）與總理卡尼簽署。</em></p>
 
 艾伯塔省省長戴思敏（Danielle Smith）與總理卡尼簽署建設輸油管道的諒解備忘錄。 照片：La Presse canadienne / Jeff McIntosh
 
@@ -4832,7 +4886,7 @@ FM 103.3電臺的特特羅（Éric Tétreault）說道： 作為一名國家元�
 
 除了衛冕的卡尼外，魁北克當紅樂隊 Angine de Poitrine亦脫穎而出，獲特別提名。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fangine-de-poitrine-vancouver-89772.jpg&q=75"></div><p align="center"><em>魁北克樂隊Angine de Poitrine。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/angine-de-poitrine-vancouver-89772.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>魁北克樂隊Angine de Poitrine。</em></p>
 
 出度僅兩年，魁北克樂隊Angine de Poitrine已成為全球音樂界焦點，在澳洲、亞洲、南美洲等地舉行演唱會。 照片：Radio-Canada / Geneviève Lasalle
 
@@ -4852,7 +4906,7 @@ FM 103.3電臺的特特羅（Éric Tétreault）說道： 作為一名國家元�
 
 *2026-12-21 17:36*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fessentiels-info%2F16x9%2Fnvidia-bureaux-siege-socialmaison-mere.jpg&q=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）在美國的總部。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/essentiels-info/16x9/nvidia-bureaux-siege-socialmaison-mere.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>英偉達（亦稱輝達，Nvidia）在美國的總部。</em></p>
 
 在美國投票通過芯片出口限制措施后，北京周一誓言將作有力回應。 照片：Getty Images / Benjamin Fanjoy
 
@@ -4868,7 +4922,7 @@ FM 103.3電臺的特特羅（Éric Tétreault）說道： 作為一名國家元�
 
 他敦促華盛頓 停止將經貿問題政治化、武器化，為中美經貿合作創造良好環境 。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fxi-jinping-trump-chine-g20.jpg&q=75"></div><p align="center"><em>中國國家主席習近平和美國總統特朗普握手。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/xi-jinping-trump-chine-g20.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國國家主席習近平和美國總統特朗普握手。</em></p>
 
 美國參議院堅持推動通過法案，無視總統特朗普的反對，或重點世界前兩大經濟體之間的貿易沖突。 照片：Getty Images / Anna Moneymaker
 
@@ -4906,7 +4960,7 @@ FM 103.3電臺的特特羅（Éric Tétreault）說道： 作為一名國家元�
 
 *2026-12-21 16:50*
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Ffrancois-philippe-champagne-champagne-tente-rassurer-securite-banques.JPG&q=75"></div><p align="center"><em>財長商鵬飛（François-Philippe Champagne）。</em></p>
+<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/francois-philippe-champagne-champagne-tente-rassurer-securite-banques.JPG?w=1200&ssl=1&quality=75"></div><p align="center"><em>財長商鵬飛（François-Philippe Champagne）。</em></p>
 
 財長商鵬飛（François-Philippe Champagne）周六晚在社交平臺X上發文稱：我們的金融機構和監管機構是世界上最值得信賴的機構之一。 照片：La Presse canadienne / Adrian Wyld
 
@@ -4941,84 +4995,6 @@ FM 103.3電臺的特特羅（Éric Tétreault）說道： 作為一名國家元�
 翌日，總理卡尼 將矛頭指向俄羅斯、伊朗和朝鮮 ，稱其為加拿大在網絡安全方面面臨的主要威脅。
 
 國防部長麥堅迪（David McGuinty）表示： 我們在銀行業已經做好了準備。我們在許多大型關鍵基礎設施（如水電）方面也做好了準備，但我們仍在不斷改進。
-
-
----
-### 《沙丘3》涉達賴喇嘛言論，中國官方首映禮取消
-
-*2026-12-19 15:00*
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_1024%2Fv1%2Fici-info%2F16x9%2Fanya-taylor-joy-timothee-chalamet-dune-3-alia-paul-atreides.jpg&q=75"></div><p align="center"><em>《沙丘3》（Dune: Part Three）電影劇照。</em></p>
-
-《沙丘3》（Dune: Part Three）取消在中國的官方首映禮，原因被指與男主角提摩西·夏勒梅 （Timothée Chalamet）一件靈感源自達賴喇嘛的戲服引發的爭議有關。。 照片：Warner Bros.
-
-《沙丘3》（Dune: Part Three）取消在中國的官方首映禮，原因被指與男主角提摩西·夏勒梅 （Timothée Chalamet）一件靈感源自達賴喇嘛的戲服引發的爭議有關。。
-
-由加拿大導演維倫紐瓦（Denis Villeneuve）執導的大片《沙丘3》（Dune: Part Three），有報道指官方賬號周六宣布取消該片在中國的官方首映禮。原因被指與一件靈感源自達賴喇嘛的戲服引發的爭議有關。
-
-《沙丘3》是該科幻系列電影最終章，原定于12月31日在中國內地上映。如今官方首映禮取消，令該片能否如期院線上映成疑。
-
-據電影雜志《好萊塢報道》（The Hollywood Reporter）報道，中國當局已于周五晚間下令取消多場原定本周末舉行的提前點映，理由是觸碰了紅線。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fdune-denis-villeneuve-20761.jpg&q=75"></div>
-
-《沙丘3》由加拿大導演維倫紐瓦（左二，Denis Villeneuve）執導。 照片：Getty Images / Andreas Rentz
-
-《沙丘3》由加拿大導演維倫紐瓦（左二，Denis Villeneuve）執導。
-
-照片：Getty Images / Andreas Rentz
-
-該雜志指出，引發爭議的是服裝設計師韋斯特（Jacqueline West）就主演提摩西·夏勒梅 （Timothée Chalamet）所穿一件長袍發表的言論。查拉梅在片中飾演主角保羅·亞崔迪（Paul Atreides） 。
-
-韋斯特在《W雜志》（W Magazine）12月11日刊發的采訪中說：這件長袍的靈感來自我見過達賴喇嘛穿過的一款服飾，但它在意大利手工織成。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fimages.radio-canada.ca%2Fq_auto%2Cw_740%2Fv1%2Fici-info%2F16x9%2Fogyen-thinley-dorje-karmapa-lama-dalai-lama.jpg&q=75"></div><p align="center"><em>達賴喇嘛。</em></p>
-
-現年91歲的達賴喇嘛被視為藏傳佛教的精神領袖。 照片：Reuters
-
-現年91歲的達賴喇嘛被視為藏傳佛教的精神領袖。
-
-在本月接受《綜藝》（Variety）雜志的另一篇采訪時，韋斯特稱她希望賦予夏勒梅的角色一種悲傷感，讓他幾乎成為一個類似達賴喇嘛的人物。
-
-現年91歲的達賴喇嘛被視為藏傳佛教的精神領袖，他于1959年逃離西藏，此后一直流亡海外。他在中國仍是一個高度敏感的人物，中國政府將其定性為分裂分子。他常身著傳統的栗紅色和黃色袈裟，受許多人尊崇。
-
-周六，包括北京、上海和深圳在內的多地多家影院發表聲明證實了首映取消的消息。大多數影院僅表示系某些原因，并未說明具體細節。
-
-當天下午，該片在社交平臺微博上的官方賬號宣布，由于活動安排調整，取消原定于周一和周二舉行的官方首映禮。
-
-該賬號周四曾表示，維倫紐瓦原本預計出席北京首映活動。
-
-下周末的提前放映以及12月31日上映當天的影票仍在預售。
-
-《沙丘》系列改編自美國作家赫伯特（Frank Herbert）的小說，講述了貴族繼承人保羅·亞崔迪卷入一場爭奪沙漠星球及其珍貴資源之戰的故事。
-
-系列前兩部影片，在中國均非常賣座。根據中國電影數據信息網（China Film Data Information Network）的數據，前兩部影片分別斬獲2.68億元和3.59億元人民幣（約合5700萬和7700萬加元）的票房。
-
-2025年，中國是僅次于北美的全球第二大電影票房市場。
-
-咨詢公司美商亞洲集團 （The Asia Group）的陳澍（George Chen）表示：西藏問題和達賴喇嘛的地位是北京最敏感的議題之一。
-
-他認為，北京急于在主權問題上展現強硬立場，一旦認定紅線被觸碰，幾乎沒有談判余地。屆時，這不再是商業或藝術問題，而是一個政治問題。
-
-他補充說：拿一部備受矚目的外國電影作為反面教材，也能提醒其他電影公司和企業，什么是可以展示或言說的底線。
-
-據《好萊塢報道》稱，該片在中國的發行商目前未有回應。
-
-中國媒體對優先放映及首映取消的原因避而不談，但許多網民在討論中對此有所暗示。
-
-周六，一位微博用戶在談到院線上映前景時表示： 這次徹底沒戲了。她還諷刺劇組里出了個能把一切都搞砸的 ' 天才 ' 。
-
-多名網民對劇組在韋斯特發表相關言論后保持沉默表示不解。有人質問道： 你們的公關團隊在干什么？
-
-另一名網民則建議： 如果他們開除這名服裝設計師，并發聲明與她劃清界限呢？
-
-過去，外國影片在中國有時會難以順利獲得當局的上映許可。漫威（Marvel）電影就曾在沒有官方解釋的情況下，缺席利潤豐厚的中國市場長達四年，直到2023年才重返中國院線。
-
-中國對境外言論的敏感，并不僅限于電影領域。
-
-今年十月，在法國球星姆巴佩（亦稱麥巴比，Kylian Mbappé） 將毛澤東稱為獨裁者 后，中國中央電視臺（CCTV）暫停了西甲聯賽的轉播。
-
-盡管這位法國前鋒隨后道歉，仍有多家中國品牌與他解除了代言合同。
 
 
 ---
@@ -6315,57 +6291,3 @@ CBC的報道稱，總理卡尼表示，他對憲法改革持開放態度。
 張力文與團隊從今年夏天開始呼吁華人插上加拿大國旗，反對獨立公投，支持留在加拿大。
 
 照片：Radio-Canada / 本人提供
-
-
----
-### 芬蘭領空被懷疑俄羅斯巡航導彈闖入，卡尼與北約譴責
-
-*2026-12-25 22:39*
-
-卡尼譴責俄羅斯發射了一枚"極可能"是巡航導彈的物體闖入芬蘭領空。他在聲明中贊揚芬蘭軍隊擊落導彈，并稱此次入侵事件是俄羅斯的最新挑釁，警示加拿大及其盟友在俄羅斯入侵烏克蘭數年后仍面臨持續威脅。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_1024/v1/ici-info/16x9/russia-ukraine-war-32231.png?w=1200&ssl=1&quality=75"></div><p align="center"><em>戰斗機攔截一個疑似巡航導彈的物體。</em></p>
-
-由戰斗機飛行員拍攝的照片顯示，12月23日，芬蘭空軍在芬蘭中部哈武卡邁基（Havukkamäki）地區攔截一個疑似巡航導彈的物體。 照片： (llmavoimat/The Associated Press)
-
-由戰斗機飛行員拍攝的照片顯示，12月23日，芬蘭空軍在芬蘭中部哈武卡邁基（Havukkamäki）地區攔截一個疑似巡航導彈的物體。
-
-照片： (llmavoimat/The Associated Press)
-
-芬蘭戰斗機周三在該國上空擊落一個常見於俄羅斯對烏克蘭襲擊的巡航導彈，芬蘭總統稱事件“非常嚴重且非比尋常”。加拿大總理卡尼與北約及歐盟發聲譴責。
-
-卡尼譴責俄羅斯發射了一枚 極可能 是巡航導彈的物體闖入芬蘭領空。他在聲明中贊揚芬蘭軍隊擊落導彈，并稱此次入侵事件是俄羅斯的最新挑釁，警示加拿大及其盟友在俄羅斯入侵烏克蘭數年后仍面臨持續威脅。
-
-加拿大對芬蘭、烏克蘭以及我們北大西洋公約組織（NATO）盟友的支持永遠不會動搖 ，卡尼在聲明中說。
-
-芬蘭空軍表示，在該導彈接近并越過芬蘭東部邊境時，開始對其追蹤。戰斗機在周三中午前，于芬蘭中部哈武卡邁基（Havukkamäki）地區一片對平民風險最小的區域將其擊落。
-
-周五，芬蘭總統斯圖布（Alexander Stubb）確認該巡航導彈為Kh-101，這是一種由戰略轟炸機發射、低空飛行以躲避探測的噴氣動力武器。該導彈可攜帶450公斤彈頭，并被俄羅斯廣泛應用在襲擊烏克蘭城市和能源基礎設施行動上。
-
-斯圖布表示，事件仍在調查中， 至少到目前為止，沒有理由相信 事件是 針對芬蘭的蓄意直接行為 。
-
-<div align="center"><img src="https://i0.wp.com/images.radio-canada.ca/q_auto,w_740/v1/ici-info/16x9/alexander-stubb-mark-carney.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>芬蘭總統斯圖布（Alexander Stubb）與總理卡尼會面。</em></p>
-
-今年四月，芬蘭總統斯圖布（Alexander Stubb）到訪渥太華，與總理卡尼會面。 照片：La Presse canadienne / Sean Kilpatrick
-
-今年四月，芬蘭總統斯圖布（Alexander Stubb）到訪渥太華，與總理卡尼會面。
-
-照片：La Presse canadienne / Sean Kilpatrick
-
-芬蘭外交部已召見俄羅斯大使 要求俄羅斯當局作出解釋 。
-
-芬蘭空軍司令赫拉寧（Timo Herranen）周三表示，這是芬蘭自二戰以來，首次在境內向敵對目標開火。芬蘭與俄羅斯有長達1340公里的共同邊界，自莫斯科于2022年對烏克蘭發動全面入侵以來，一直對俄羅斯可能發動的混合戰爭或常規襲擊保持警惕。
-
-芬蘭在經歷了數十年軍事不結盟政策后，于2023年加入北約。
-
-北約秘書長呂特（Mark Rutte）在社交媒體上表示： 這是俄羅斯對烏克蘭戰爭導致的又一起危險事件。
-
-北約與我們的盟友芬蘭完全團結一致。在推動和平的同時，我們將繼續加強東翼的防御，并繼續支持烏克蘭。
-
-烏克蘭方面，則提出幫助芬蘭加強防空能力。外交部長瑟比加（Andrii Sybiha）在社交媒體上寫道： 必須以團結、決心和堅定的回應來面對俄羅斯蓄意升級局勢、侵犯領空以及企圖恐嚇鄰國的行為。
-
-上個月，就在歐洲軍隊舉行軍事演習之際，三枚俄羅斯導彈擊中波蘭領土，波蘭隨后敦促北約盟友考慮擊落威脅北約領土的導彈和無人機。
-
-不過，烏克蘭無人機也曾出現偏航。近幾個月，除了在芬蘭邊境附近飛行并墜毀在該國外，基輔的無人機還撞擊了愛沙尼亞一家發電廠的煙囪，擊中拉脫維亞的空燃料罐，并被駐扎在立陶宛的羅馬尼亞戰斗機擊落。
-
-烏克蘭對此表示歉意，稱這些無人機當時正在瞄準俄羅斯境內的軍事目標，但受俄羅斯的電子干擾而偏離航線

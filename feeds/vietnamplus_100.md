@@ -1464,7 +1464,7 @@ APEC多功能演艺中心效果图。图自thanhnien.vn
 
 在越南文化数字地图发布仪式期间，文化体育与旅游部还举办了“道学精髓”数字艺术活动，助力传统知识、文化和遗产在数字空间中得到传播。
 
-<div align="center"><img src="https://i0.wp.com/mediazh.vietnamplus.vn/images/sdbOU5XlTcfm_3vSOhU2tPOuGwynC82Wau4dvIMuwWOlGm1frbRjtcmSOOIwcyUFrcgNqaIQlemBHRe0kS_4_q2QSZP5YrrquqdgO2F2nnmDLQOvzbT1cvlZSc9h1rfEQeJ2AXtlXJmG29AFarFa8A/vnanet_potal-ra-mat-nen-tang-ban-do-so-van-hoa-viet-nam-cmap-9125760.jpg.avif?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmediazh.vietnamplus.vn%2Fimages%2FsdbOU5XlTcfm_3vSOhU2tPOuGwynC82Wau4dvIMuwWOlGm1frbRjtcmSOOIwcyUFrcgNqaIQlemBHRe0kS_4_q2QSZP5YrrquqdgO2F2nnmDLQOvzbT1cvlZSc9h1rfEQeJ2AXtlXJmG29AFarFa8A%2Fvnanet_potal-ra-mat-nen-tang-ban-do-so-van-hoa-viet-nam-cmap-9125760.jpg.avif&q=75"></div>
 
 在越南文化数字地图发布仪式期间，文化体育与旅游部还举办了“道学精髓”数字艺术活动，助力传统知识、文化和遗产在数字空间中得到传播。图自越通社
 

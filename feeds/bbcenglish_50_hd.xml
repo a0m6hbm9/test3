@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.bbc.com/news</id>
   <title>BBC News English（英國廣播公司英文）</title>
-  <updated>2026-12-25T22:23:34+00:00</updated>
+  <updated>2026-12-25T23:21:36+00:00</updated>
   <author>
     <name>BBC News English（英國廣播公司英文）</name>
   </author>
@@ -32,13 +32,13 @@
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqlyyvv34eydo</id>
-    <title>Christmas truce between Russia and Ukraine ends with no reports of major strikes</title>
-    <updated>2026-12-25T22:23:34+00:00</updated>
-    <content type="html"><![CDATA[<p>The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.
+    <title>Russia launches missile attack on Kyiv after Christmas ceasefire expires</title>
+    <updated>2026-12-25T23:21:36+00:00</updated>
+    <content type="html"><![CDATA[<p>Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.
 </p>]]></content>
     <link href="https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"/>
-    <summary>The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.</summary>
-    <published>2026-12-25T22:23:34+00:00</published>
+    <summary>Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.</summary>
+    <published>2026-12-25T23:21:36+00:00</published>
   </entry>
   <entry>
     <id>https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o</id>
@@ -269,15 +269,5 @@
     <link href="https://www.bbc.co.uk/sport/boxing/articles/cq4gg74kz9eyo"/>
     <summary>Jake Paul is knocked out by former kickboxing world champion Cedric Doumbe before squaring up to fellow YouTuber KSI on a farcical night in Dubai.</summary>
     <published>2026-12-24T23:52:31+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bbc.co.uk/sport/articles/cqrmm2m1422jo</id>
-    <title>What is it like to play sport on Christmas Day?</title>
-    <updated>2026-12-25T08:13:50+00:00</updated>
-    <content type="html"><![CDATA[<p>The NBA and NFL both have long-standing traditions of hosting matches on Christmas Day.
-</p>]]></content>
-    <link href="https://www.bbc.co.uk/sport/articles/cqrmm2m1422jo"/>
-    <summary>The NBA and NFL both have long-standing traditions of hosting matches on Christmas Day.</summary>
-    <published>2026-12-25T08:13:50+00:00</published>
   </entry>
 </feed>

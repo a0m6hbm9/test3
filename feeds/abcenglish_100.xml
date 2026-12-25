@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-25T21:24:17+00:00</updated>
+  <updated>2026-12-25T22:52:10+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,36 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-26/melbourne-to-hobart-yacht-race-cancelled/107537642</id>
+    <title>Melbourne to Hobart yacht race cancelled due to dangerous weather</title>
+    <updated>2026-12-25T22:52:10+00:00</updated>
+    <author>
+      <name>Michael Doyle</name>
+    </author>
+    <content type="html"><![CDATA[<p>The Melbourne to Hobart Westcoaster Yacht Race has been called off for the first time in its 54-year history.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-26/melbourne-to-hobart-yacht-race-cancelled/107537642"/>
+    <summary>The Melbourne to Hobart Westcoaster Yacht Race has been called off for the first time in its 54-year history.</summary>
+    <category term="Sailing"/>
+    <category term="Sport"/>
+    <published>2026-12-25T22:52:10+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-26/australia-vs-new-zealand-boxing-day-test-live-updates-day-one/107534586</id>
+    <title>Live: Australia looks to respond against New Zealand as Boxing Day Test begins</title>
+    <updated>2026-12-25T22:51:52+00:00</updated>
+    <author>
+      <name>Chris De Silva and Henry Hanson</name>
+    </author>
+    <content type="html"><![CDATA[<p>It is the biggest day on the Australian cricket calendar, as Australia looks to bounce back against New Zealand on Boxing Day at the MCG. Follow live.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-26/australia-vs-new-zealand-boxing-day-test-live-updates-day-one/107534586"/>
+    <summary>It is the biggest day on the Australian cricket calendar, as Australia looks to bounce back against New Zealand on Boxing Day at the MCG. Follow live.</summary>
+    <category term="Cricket"/>
+    <category term="Sport"/>
+    <published>2026-12-25T22:51:52+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-26/clean-up-after-wild-christmas-day-weather-1700-ses-calls/107537548</id>
     <title>More damaging winds, heavy rain forecast for Boxing Day in parts of NSW</title>
@@ -23,7 +53,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-26/act-most-popular-baby-names-in-2026/107524756</id>
-    <title>Canberra's most popular baby names from 2026 revealed</title>
+    <title>ACT's most popular girl's name appeared for the first time this year</title>
     <updated>2026-12-25T21:15:25+00:00</updated>
     <author>
       <name>Charlie Gore</name>
@@ -327,7 +357,7 @@
   </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006</id>
-    <title>Electrolux e-commerce sites latest to be hacked by card-skimmers</title>
+    <title>Malicious code found on five Australian appliance shopping websites</title>
     <updated>2026-12-25T06:14:39+00:00</updated>
     <author>
       <name>Matthew Ward Agius and Ange Lavoipierre</name>
@@ -340,32 +370,5 @@
     <category term="Company News"/>
     <category term="Internet"/>
     <published>2026-12-25T06:14:39+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-25/hottest-town-on-christmas-day/107536642</id>
-    <title>Gascoyne Junction left with fewer than 10 residents on Christmas Day as it becomes hottest town</title>
-    <updated>2026-12-25T05:47:37+00:00</updated>
-    <author>
-      <name>Yousuf Shameel and Yiying Li</name>
-    </author>
-    <content type="html"><![CDATA[<p>Gascoyne Junction is set to be crowned the hottest place in Australia on Christmas Day, but the few locals who remain will keep spirits up with a hot roast meal.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-25/hottest-town-on-christmas-day/107536642"/>
-    <summary>Gascoyne Junction is set to be crowned the hottest place in Australia on Christmas Day, but the few locals who remain will keep spirits up with a hot roast meal.</summary>
-    <category term="Weather"/>
-    <category term="Extreme Weather Events"/>
-    <category term="Regional Communities"/>
-    <published>2026-12-25T05:47:37+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-25/vic-christmas-fatal-drowning-cowes-phillip-island/107536948</id>
-    <title>Man drowns at Phillip Island in Christmas Day tragedy</title>
-    <updated>2026-12-25T05:03:54+00:00</updated>
-    <content type="html"><![CDATA[<p>A man has tragically drowned while swimming at a beach at Phillip Island, on Victoria's south-east coast.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-25/vic-christmas-fatal-drowning-cowes-phillip-island/107536948"/>
-    <summary>A man has tragically drowned while swimming at a beach at Phillip Island, on Victoria's south-east coast.</summary>
-    <category term="Drownings"/>
-    <published>2026-12-25T05:03:54+00:00</published>
   </entry>
 </feed>
