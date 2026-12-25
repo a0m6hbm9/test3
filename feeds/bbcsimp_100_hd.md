@@ -82,8 +82,6 @@
 
 中國加強追查富豪離岸信託稅款，背後動因及資產外流影響引關注。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹和張欣</em></p>
-
 中國正加強對富裕階層海外資產的稅務監管，最新被點名的，是知名房地產商潘石屹的妻子、SOHO中國聯合創辦人張欣。
 
 12月23日，北京市稅務部門公開發布五份《稅務事項通知書》，要求潘張欣（張欣）等五人申報離岸信託個人所得稅。當局表示，由於多次嘗試仍無法聯絡相關人士，因此採取公告送達方式，公告期為30日。若經通知後仍拒絕申報，可能面臨稅務調查及處罰。
@@ -100,13 +98,9 @@
 
 BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到回覆。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/13ea/live/eaf59860-000f-11f2-bb0a-4954d2a90756.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>SOHO望京樓宇</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F13ea%2Flive%2Feaf59860-000f-11f2-bb0a-4954d2a90756.jpg.webp&q=75"></div><p align="center"><em>SOHO望京樓宇</em></p>
 
 潘石屹與張欣曾是中國房地產業最知名的企業家夫婦之一。兩人於1995年共同創辦SOHO中國，2007年帶領公司在香港上市，旗下物業遍布北京、上海等主要城市。
 
@@ -124,7 +118,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 微博上，有網民支持向富豪追稅，亦有人質疑：「上面高調放出消息，給當事人和相關人施加壓力……追回錢來，也落不到我們手裡。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/6201/live/1d270580-0010-11f2-8437-978ecbd89184.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國財政部照片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F6201%2Flive%2F1d270580-0010-11f2-8437-978ecbd89184.jpg.webp&q=75"></div><p align="center"><em>中國財政部照片</em></p>
 
 離岸信託（offshore trust）是一種依照境外法律設立的財產管理安排，通常涉及三方：將資產放入信託的委託人、負責管理資產的受託人，以及享有信託利益的受益人。
 
@@ -144,7 +138,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 「我感到的只有惶恐，錢在中國不安全，在海外也不安全，但在中國肯定不安全。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/9db4/live/315557a0-0010-11f2-8437-978ecbd89184.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>望京SOHO樓盤畫面</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F9db4%2Flive%2F315557a0-0010-11f2-8437-978ecbd89184.jpg.webp&q=75"></div><p align="center"><em>望京SOHO樓盤畫面</em></p>
 
 中國此次加強離岸信託稅務監管，正值國內經濟增長放緩、房地產市場持續調整，以及地方財政承受壓力之際。
 
@@ -168,7 +162,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 冷寧指出，政府對離岸收入徵稅並不罕見，但中國此次新規有兩個值得注意的特點：一是相關規定具有追溯效力，而追徵年限仍存在模糊空間，為執法部門留下相當大的裁量權；二是即使納稅人尚未實際收到現金收益，也可能產生納稅義務，跨年度抵扣資本損失亦受到限制。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c2a2/live/0e130c00-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>香港銀行街畫面</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc2a2%2Flive%2F0e130c00-0011-11f2-8fd5-0387d8ca1679.jpg.webp&q=75"></div><p align="center"><em>香港銀行街畫面</em></p>
 
 她認為，這些規定可能增加民營企業家對財產安全的疑慮。
 
@@ -184,7 +178,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 該人士透露，其父親去年曾遭地方政府追查，被要求支付數億元人民幣，否則可能面臨五年監禁，最終支付5億元人民幣結案。BBC尚未能獨立核實這一說法。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1e5a/live/fc8300e0-000f-11f2-8437-978ecbd89184.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國銀行窗口業務辦理畫面</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1e5a%2Flive%2Ffc8300e0-000f-11f2-8437-978ecbd89184.jpg.webp&q=75"></div><p align="center"><em>中國銀行窗口業務辦理畫面</em></p>
 
 但中國加強追稅，是否能夠減少資本外流，仍是另一個問題。
 
@@ -230,13 +224,9 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 另一家官方通訊社中新社則以《請記住，「平安夜」是這麼來的！》發文，介紹了長津湖戰役的歷史。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1821/live/c1b49350-002a-11f2-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>新華社微博截圖（24/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1821%2Flive%2Fc1b49350-002a-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>新華社微博截圖（24/12/2026）</em></p>
 
 1950年10月，中國以志願軍的名義出兵朝鮮（北韓），支援朝鮮領導人金日成。同年11月底，中國軍隊在朝鮮咸鏡南道長津湖一帶向以美軍為首的聯合國軍發動攻勢，雙方在極端嚴寒的環境下展開激戰。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹和張欣</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
 
@@ -248,7 +238,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 長津湖戰役勝利日並非中國的法定假日，甚至在2021年熱門電影《長津湖》上映前並不廣為人知。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a151/live/40c59bc0-002c-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>湖北武漢電影院內的《長津湖》海報與觀眾（資料圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa151%2Flive%2F40c59bc0-002c-11f2-b462-6bbda1ac84cb.jpg.webp&q=75"></div><p align="center"><em>湖北武漢電影院內的《長津湖》海報與觀眾（資料圖片）</em></p>
 
 圖像加註文字， 2021年，電影《長津湖》在中國掀起觀影熱潮。一度成為中國影史票房冠軍。
 
@@ -262,7 +252,7 @@ BBC中文已就事件致函SOHO中國徵詢回應，截至發稿時尚未收到�
 
 不過，並非所有的聖誕樹都遭到拆除。一些商場——尤其是室內——仍可以看到許多聖誕裝飾。BBC中文無法獨立評估被移除的聖誕裝飾比例。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/dbfe/live/d29d13d0-002b-11f2-83aa-1be806eb3ef7.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>北京一家商場外的聖誕樹吸引了許多遊客前來合影。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdbfe%2Flive%2Fd29d13d0-002b-11f2-83aa-1be806eb3ef7.jpg.webp&q=75"></div><p align="center"><em>北京一家商場外的聖誕樹吸引了許多遊客前來合影。</em></p>
 
 圖像加註文字， 並非所有的聖誕樹都遭到拆除。圖為北京一家商場外的聖誕樹吸引了許多遊客前來合影。
 
@@ -288,7 +278,7 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 「把兩個日子相關聯並製造對立的說法我不能同意⋯⋯它在拿一種『政治正確』壓抑很多人的正常感情。國家的宗教政策不會支持那樣的關聯和對立。」他寫道。這條微博現在已不可見。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/e45b/live/8c3f7670-0036-11f2-ac1e-99544ae47103.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國女子與聖誕樹合影。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fe45b%2Flive%2F8c3f7670-0036-11f2-ac1e-99544ae47103.jpg.webp&q=75"></div><p align="center"><em>中國女子與聖誕樹合影。</em></p>
 
 聖誕節並非中國大陸的公共假期。官方數據顯示，中國約有3800萬新教徒和近600萬羅馬天主教徒，但一些海外組織指出，若計入未向政府註冊的「地下教會」的信徒，人數不止於此。
 
@@ -302,7 +292,7 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 「不過，基層敢加碼，是因為上面確實有大方向。」他補充說。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/477b/live/12be7760-002c-11f2-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>上海的聖誕裝飾。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F477b%2Flive%2F12be7760-002c-11f2-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>上海的聖誕裝飾。</em></p>
 
 圖像加註文字， 儘管中國基督徒比例較小，但聖誕節在中國成為一個商業化的節日，尤其受到城市年輕一代歡迎。
 
@@ -448,7 +438,7 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 今年的傳統聖誕文告在英王私宅錄製，更添個人色彩。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pw3nzm.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 英王查爾斯三世2026年聖誕文告全文（英語影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pw3nzm.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 英王查爾斯三世2026年聖誕文告全文（英語影片）</em></p>
 
 英王查爾斯三世（King Charles III；查理斯國王）在聖誕節文告中強調，在科技迅速發展的世界裏，頌揚人之所以為人的特質至關重要。
 
@@ -466,11 +456,9 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 國王的文告圍繞科技迅速發展與人際互動之間的張力，也觸及許多家庭在聖誕節當天可能正在面對的難題。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
-
 國王說：「有時候，隨着變革步伐加快，我們周遭的社區不斷演變，我們很容易感到不安，甚至恐懼，並忽略了那些將我們團結起來的事物。」他補充說，新科技的潛力「幾乎無限，既可以帶來巨大的益處，也可以造成嚴重的傷害」。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/3689/live/df7ac6a0-ffcd-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>英王查爾斯三世身處格洛斯特郡的海格羅夫莊園。他站在戶外，望向鏡頭，身穿灰色西裝、白色襯衫，繫着領帶。他左邊是一座房屋的入口，兩級石階通往一扇掛有聖誕花環的白色雙扇門。門口兩側各有一叢綠色灌木，國王身後亦可見更多綠色植物。（19/12/2026）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F3689%2Flive%2Fdf7ac6a0-ffcd-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>英王查爾斯三世身處格洛斯特郡的海格羅夫莊園。他站在戶外，望向鏡頭，身穿灰色西裝、白色襯衫，繫着領帶。他左邊是一座房屋的入口，兩級石階通往一扇掛有聖誕花環的白色雙扇門。門口兩側各有一叢綠色灌木，國王身後亦可見更多綠色植物。（19/12/2026）</em></p>
 
 圖像來源， Press Association
 
@@ -492,7 +480,7 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 他表示，相信這些價值觀始終「恆久不變、超越時間、永世長存」，並補充說，在我們這個複雜而動盪的世界裏，有時會令人覺得這些價值觀「十分匱乏」。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/b54f/live/79304060-006c-11f2-83aa-1be806eb3ef7.png.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年9月17日，蘇格蘭卡姆諾克的鄧弗里斯莊園，英王查爾斯與 Nvidia 行政總裁黃仁勳一同步行前往會議場地</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fb54f%2Flive%2F79304060-006c-11f2-83aa-1be806eb3ef7.png.webp&q=75"></div><p align="center"><em>2026年9月17日，蘇格蘭卡姆諾克的鄧弗里斯莊園，英王查爾斯與 Nvidia 行政總裁黃仁勳一同步行前往會議場地</em></p>
 
 圖像加註文字， 英王9月在蘇格蘭鄧弗里斯莊園舉行的人工智能會議，與會者之一便是 Nvidia 行政總裁黃仁勳。
 
@@ -545,10 +533,6 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 但目前，他駐守的這段白雪覆蓋的前線一片平靜。
 
 他告訴我：「現在很安靜。敵軍目前沒有對我們的陣地採取任何行動，我們也沒有觀察到任何重大動向。」
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹和張欣</em></p>
 
 在美國斡旋下，俄烏雙方達成三次短暫停火安排，持續至1月7日東正教聖誕節。首輪停火於烏克蘭當地時間週三（23日）23:00（格林尼治標準時間21:00）生效。
 
@@ -626,7 +610,7 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 英王聖誕文告的內容仍然保密，但霍克斯通農民合唱團預計將會亮相。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c80e/live/c8765b10-ff12-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>英王查爾斯的中景照片。他面帶微笑，直視鏡頭，身穿灰色西裝、白色襯衫，繫着奶油色與藍色圖案領帶，西裝外套胸前口袋放着一條灰色袋巾。他一隻手扶着椅子，站在一棵裝飾華麗的大型聖誕樹和壁爐前。（23/12/2026發放照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc80e%2Flive%2Fc8765b10-ff12-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>英王查爾斯的中景照片。他面帶微笑，直視鏡頭，身穿灰色西裝、白色襯衫，繫着奶油色與藍色圖案領帶，西裝外套胸前口袋放着一條灰色袋巾。他一隻手扶着椅子，站在一棵裝飾華麗的大型聖誕樹和壁爐前。（23/12/2026發放照片）</em></p>
 
 圖像來源， Press Association
 
@@ -638,7 +622,7 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 照片顯示，英王面帶微笑，站在熊熊燃燒的壁爐前，旁邊是一棵掛滿燈飾和金銀絲裝飾的聖誕樹。這裏是海格羅夫宅邸（Highgrove House）的大廳，也是今年聖誕文告的發表地點。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/bce3/live/afa1fc30-fbbf-11f1-9370-d5018922a27d.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>英王查爾斯三世身處格洛斯特郡的海格羅夫莊園。他站在戶外，望向鏡頭，身穿灰色西裝、白色襯衫，繫着領帶。他左邊是一座房屋的入口，兩級石階通往一扇掛有聖誕花環的白色雙扇門。門口兩側各有一叢綠色灌木，國王身後亦可見更多綠色植物。（23/12/2026發放照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fbce3%2Flive%2Fafa1fc30-fbbf-11f1-9370-d5018922a27d.jpg.webp&q=75"></div><p align="center"><em>英王查爾斯三世身處格洛斯特郡的海格羅夫莊園。他站在戶外，望向鏡頭，身穿灰色西裝、白色襯衫，繫着領帶。他左邊是一座房屋的入口，兩級石階通往一扇掛有聖誕花環的白色雙扇門。門口兩側各有一叢綠色灌木，國王身後亦可見更多綠色植物。（23/12/2026發放照片）</em></p>
 
 圖像加註文字， 這張英王在海格羅夫莊園的照片攝於本月較早前，當時正在錄製聖誕節文告。
 
@@ -680,7 +664,7 @@ BBC看到江蘇省一所中學老師收到的通知稱，為了「弘揚中華�
 
 Meta公司表示將提起上訴，稱該決定是基於對其產品和隱私保護措施的「錯誤評估」。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>鏡頭特寫，一副黃色鏡片的雷朋Meta太陽眼鏡陳列在一家燈光明亮、現代感十足的商店裡，貨架上貼著價格標籤，背景中可以看到一位店員。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F7a21%2Flive%2F09aacc20-ff9e-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>鏡頭特寫，一副黃色鏡片的雷朋Meta太陽眼鏡陳列在一家燈光明亮、現代感十足的商店裡，貨架上貼著價格標籤，背景中可以看到一位店員。</em></p>
 
 法院裁定，Meta 必須立即停止在荷蘭（Netherlands）銷售其智慧眼鏡。
 
@@ -734,7 +718,7 @@ Snap 與谷歌（Google）今年也推出自己的智慧眼鏡，而蘋果（App
 
 兩名太空人聖誕夜漂浮到艙外執行緊急任務，但無法斷開故障冷卻泵上的四根氨管中的一根。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pw194v.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 美國太空總署：聖誕夜太空行走太空人遭遇「反覆出現的問題」。（英語影片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pw194v.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 美國太空總署：聖誕夜太空行走太空人遭遇「反覆出現的問題」。（英語影片）</em></p>
 
 美國太空總署（NASA；美國國家航空暨太空總署／美國宇航局）確認，國際太空站（International Space Station, ISS）原定於平安夜一場更換故障泵浦的「太空漫步」，最後因一個「挑剔」的接頭而受阻。
 
@@ -744,7 +728,7 @@ Snap 與谷歌（Google）今年也推出自己的智慧眼鏡，而蘋果（App
 
 NASA任務評論員羅布·納維亞斯（Rob Navias）在直播中說，故障的泵浦「目前處於良好的安全配置」，而太空人在剩餘時間進行了「超前」工作。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c6f8/live/525d6c80-ffd4-11f1-857b-116d6e26972c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>從國際太空站的外太空拍攝的地球照片，照片中一名太空人正拿著工具對軌道實驗室進行維修。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fc6f8%2Flive%2F525d6c80-ffd4-11f1-857b-116d6e26972c.jpg.webp&q=75"></div><p align="center"><em>從國際太空站的外太空拍攝的地球照片，照片中一名太空人正拿著工具對軌道實驗室進行維修。</em></p>
 
 NASA太空人阿尼爾·梅農（Anil Menon）與加拿大太空總署太空人約書亞·庫特里克（Joshua Kutryk）是在週四開始直播太空漫步，目標是更換太空站兩個外部冷卻迴路之一。
 
@@ -785,10 +769,6 @@ NASA表示,太空人沒有嘗試拆除第四條快速斷開。
 當時輿論集中關注 管理問題 ，至2024年，已有網絡文章直言，「路牌，我忍你很久了」，形容風向已變化，「想你」已由無數排隊打卡，成為人人嫌棄的「土味路牌」。
 
 惟類似宣傳方式並未消失， 去年初 ，香港亦有立法會議員建議政府增設類似打卡路牌。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹和張欣</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd9c8%2Flive%2F5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg.webp&q=75"></div><p align="center"><em>2026年12月15日，美國佛羅里達州多拉爾的特朗普國家多拉爾邁阿密高爾夫俱樂部，特朗普（右）在二十國集團（G20）領導人峰會第二次全體會議上熱情地與習近平（左）握手</em></p>
 
@@ -912,7 +892,7 @@ NASA表示,太空人沒有嘗試拆除第四條快速斷開。
 
 新加坡警察表示，事件中有45輛車受損，21人受傷送院治療，沒有生命危險。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/a281/live/d1aacf00-ff43-11f1-8330-bdc32ca227b5.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>從一處天橋拍攝新加坡淡濱尼快速公路（TPE）接近盛港與榜鵝出口路段的夜間照片，路上車輛快速通過，形成模糊影像（資料圖片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fa281%2Flive%2Fd1aacf00-ff43-11f1-8330-bdc32ca227b5.jpg.webp&q=75"></div><p align="center"><em>從一處天橋拍攝新加坡淡濱尼快速公路（TPE）接近盛港與榜鵝出口路段的夜間照片，路上車輛快速通過，形成模糊影像（資料圖片）</em></p>
 
 圖像加註文字， 新加坡官方媒體稱，司機在快速公路上穿梭兩個多小時，最終被警察截停擊斃。
 
@@ -981,8 +961,6 @@ NASA表示,太空人沒有嘗試拆除第四條快速斷開。
 美國太空總署表示，部分恆星的亮度會周期性變化，而閃爍的規律能提供有關其組成的線索。
 
 該機構補充說：「望遠鏡可以探測到這些亮度變化，但變化幅度太小、速度太慢，無法產生理想的節日閃爍燈光效果。」
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
 
 美國太空總署每天都會發布一張影像，並表示聖誕節當天的影像將是「雪天使」。
 
@@ -1114,12 +1092,6 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 此外，美國以外的所有國家如今都受到限制，不得向中國企業出租提供運算能力的高階設備。這項措施預定於2月中旬生效，而超大規模雲端服務供應商（hyperscalers）仍不確定該如何處理與中國企業簽訂的合約。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹和張欣</em></p>
-
 馬來西亞政府已承諾與美國合作執行出口管制，極力避免得罪美國總統唐納德·特朗普（Donald Trump；川普）。馬來西亞和新加坡均表示，不希望危及與這個全球最大經濟體的關係。
 
 但專家警告，要執行美國的規定，並確保東南亞不會成為繞過這些規定、向中國走私芯片的途徑，幾乎是不可能的。
@@ -1196,12 +1168,6 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 他還宣稱，休戰延長對農民也大有好處。當時他正簽署一項新法，擴大美國生產者獲得貸款與其他措施的機會。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹和張欣</em></p>
-
 北京此前已同意在與白宮的休戰協議中增加購買美國農產品。
 
 特朗普表示，最新協議「對中國有利，對我們也有利，因為中國是我們最大的買家，他們現在會比以往任何時候買得更多」。
@@ -1259,12 +1225,6 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 國會通過的法案包括三項立法，分別針對先進AI晶片、半導體製造設備及晶片流向監控。
 
 美國總統特朗普尚未表明會否簽署這項法案。BBC新聞網已就特朗普的簽署計劃聯絡白宮。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹和張欣</em></p>
 
 《AI監管法案》（AI Overwatch Act）旨在限制向中國等受關注國家出口先進AI晶片，包括輝達（Nvidia；英偉達）Blackwell級別的晶片，並加強國會對相關出口許可決定的監督。
 
@@ -1338,12 +1298,6 @@ G20峰會在美國佛羅里達州拉開帷幕。美國總統特朗普與中國�
 
 民主黨與共和黨領袖表示，這將有助保護美國汽車製造商免受來自中國的不公平競爭。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹和張欣</em></p>
-
 密西根州民主黨參議員史諾特金（Elissa Slotkin）表示：「如果中國車輛以人為補貼方式進入美國，這對這個產業將是毀滅性事件。」
 
 共和黨參議員莫雷諾（Bernie Moreno）也認同稱，美國不能冒險讓其公司成為「掠奪性、並由中國國有企業大規模補貼、一心要摧毀我們經濟的對手」。
@@ -1383,12 +1337,6 @@ Nvidia（輝達／英偉達）行政總裁捲入醜聞，競爭對手晶片製�
 Nvidia 的芯片運算能力極為強大，但耗電量也極高。這些芯片對訓練大型語言模型至關重要，而這些模型使 Gemini、Claude 或 ChatGPT 等生成式人工智能得以運作。
 
 利用這些人工智能處理商業、科學問題，甚至規劃旅行行程，稱為「推論」（inference）。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹和張欣</em></p>
 
 這也包括「代理式人工智能」（agentic AI），它能處理更複雜的任務，例如客戶支援或財務分析。
 
@@ -1518,12 +1466,6 @@ Kao Data 的另一名客戶則使用矽谷企業 Cerebras 的芯片，協助其�
 
 美國太空總署具有歷史意義的「阿提米絲二號」（Artemis II）任務，將四名太空人送往人類歷來距離地球最遠的地方。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹和張欣</em></p>
-
 今年4月，四人乘坐一艘大小相當於小型巴士的太空艙，在為期九天的旅程中飛越月球背面，再返回地球。
 
 當他們踏上歸途時，太空人科赫（Christina Koch）向地面任務控制中心傳來這段話：
@@ -1624,12 +1566,6 @@ DNA檢測證實，這份現已由英國自然歷史博物館收藏的樣本，�
 
 新西蘭梅西大學（Massey University）傳染病專家戴維·海曼教授（Prof David Hayman）表示，這種病毒通常在駱駝之間傳播，而駱駝在當地十分普遍，但中國這幾宗病例的感染源頭仍然是個謎。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹和張欣</em></p>
-
 他說：「尤其令人擔憂的是，這三宗病例似乎沒有關聯，而且據報所有感染者都沒有接觸過駱駝或駱駝產品。」
 
 「這意味着病毒可能一直在動物或人群中傳播而未被發現，因此有必要調查病毒是否正在當地傳播。」
@@ -1704,12 +1640,6 @@ BBC中文看到的網頁截屏顯示，可訪問的網站包括Google搜索、Go
 
 不過，這並不意味著師生可以自由訪問國際互聯網。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹和張欣</em></p>
-
 江蘇海洋大學在11月發佈的通知中稱，該平台採用‌「站點白名單與訪問日誌留存相結合的管控方式」，為校內用戶提供「安全、合規、穩定、可追溯‌」的訪問通道。
 
 這意味著師生瀏覽了什麼網站，都可能被記錄。校方同時警告使用者不得傳輸、存儲涉密或敏感信息，不得訪問與科研教學無關的「違法有害網站」。
@@ -1781,12 +1711,6 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 今年夏季，金正恩七處住所的屋頂重新翻修。相隔僅數天或數星期拍攝的衛星影像顯示，屋頂顏色出現變化。
 
 雖然幾乎不可能核實這些住宅是否升級保安設施，但朝鮮半島安全戰略研究所（Korean Peninsula Security Strategy Research Institute）分析員鄭聖鶴（Jung Sung-hak）認為，當局「極有可能」同時進行了內部設施的維修保養工作。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹和張欣</em></p>
 
 龍城（Ryongsong）、元山（Wonsan）和昌城（Changsong）的住所，是金正恩最常到訪的住所之一。這三處住宅均在今年夏季進行翻新。
 
@@ -1891,12 +1815,6 @@ BBC廣泛分析了2024年至2026年間拍攝的衛星影像，並結合熟悉這
 在遊戲中，擁有不同武器和穿戴護甲能帶來實質優勢，但獲取這些裝備非常耗時，而且一旦玩家的角色被擊殺，便很容易失去這些裝備。
 
 「這很繁瑣，」來自中國中部湖北省的曹先昌說。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹和張欣</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F46ed%2Flive%2F852d9b40-f9ed-11f1-857b-116d6e26972c.png.webp&q=75"></div><p align="center"><em>一名戴著黑色針織帽、身穿灰色連帽上衣的年輕男子面向鏡頭微笑，身後是一間設有雙層床的室內遊戲工作室。</em></p>
 
@@ -2040,12 +1958,6 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 河南洛陽，有15名機關幹部「臥底」送餐，排查食品安全隱患，同時聽取外賣員的訴求。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹和張欣</em></p>
-
 浙江杭州一名區級街道幹部為了摸清騎手對休息驛站的實際需求，利用業餘時間當了60天外賣騎手。
 
 這些活動的目的各有不同，有的聚焦食品安全，有的關注騎手的工作環境，也有的了解騎手的配送工作流程，包括如何使用充電樁等細節。
@@ -2112,7 +2024,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 沈伯洋落敗，但「洋流」引發的「造神」爭議未止。BBC中文訪問了選民與學者，探討台灣政治為何反覆出現對政治人物的熱烈擁戴與失望，「造神、失望、毀神」三部曲的循環是否正在加速。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/eb18/live/752071b0-f2bc-11f1-99a1-253766e7ad8b.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>洋流</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Feb18%2Flive%2F752071b0-f2bc-11f1-99a1-253766e7ad8b.jpg.webp&q=75"></div><p align="center"><em>洋流</em></p>
 
 沈伯洋落敗，但「洋流」未減退，部分支持者的言論和邊哭邊追車等畫面，在選後持續引發「造神」爭議。BBC中文訪問了選民與學者，探討台灣政治為何反覆出現對政治人物的熱烈擁戴與失望，「造神、失望、毀神」三部曲的循環是否正在加速。
 
@@ -2130,13 +2042,7 @@ BBC查閱中國社交媒體後發現，至少有30家中國遊戲企業在非洲
 
 在激烈的台北選戰中，沈伯洋最終以66萬票、45.69%得票率，敗給蔣萬安的78萬票、53.72%得票率。不過，這已是民進黨自1998年陳水扁競逐連任失利以來，在台北市長選舉中的最佳成績。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹和張欣</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pqhx4z.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 觀看：台灣「九合一」選後民情與分析：藍綠陣營如何盤點得失？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pqhx4z.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 觀看：台灣「九合一」選後民情與分析：藍綠陣營如何盤點得失？</em></p>
 
 Lillian說，她用了兩天來消化敗選的情緒，但仍樂見沈伯洋帶動綠營在全台灣的選情，也讓更多人認識她所支持的政治人物。
 
@@ -2152,7 +2058,7 @@ Lillian說，她用了兩天來消化敗選的情緒，但仍樂見沈伯洋帶�
 
 他續說，這次選舉讓他在其年齡層間「有一種找不到同溫層的幻覺」，「可能如同大罷免一樣，蔣萬安的支持者深怕被出征，而選擇低調不表態」。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1a15/live/b1336e60-f2bb-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>洋流支持者</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1a15%2Flive%2Fb1336e60-f2bb-11f1-a094-5fdc692f3e33.jpg.webp&q=75"></div><p align="center"><em>洋流支持者</em></p>
 
 圖像加註文字， 沈伯洋落敗，支持者落淚
 
@@ -2166,7 +2072,7 @@ Lillian說，她用了兩天來消化敗選的情緒，但仍樂見沈伯洋帶�
 
 不過，林子立也認為「洋流」改變了台灣的選舉文化。過去選戰往往充斥撕裂、對立與負面攻擊；「洋流」則帶動較正面的選風，讓候選人專注闡述政見。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pllr5c.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>音頻加註文字， 政治人物「大改造」？從台灣「九合一」選舉看候選人「形象工程」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pllr5c.jpg.webp&q=75"></div><p align="center"><em>音頻加註文字， 政治人物「大改造」？從台灣「九合一」選舉看候選人「形象工程」</em></p>
 
 但正面的選風，似乎並未感染到整個社會，選後台灣輿論對於洋流是否「造神」的討論未有減少。
 
@@ -2182,7 +2088,7 @@ Lillian對這種支持者熱情引起的爭議並不陌生，她談到去年的�
 
 不過，她也說面對看來「過份完美」的政治人物，她其實不無戒心——因為她曾兩度投票給柯文哲，後來失望。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1569/live/dbd7b8b0-f2bb-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>柯文哲</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1569%2Flive%2Fdbd7b8b0-f2bb-11f1-a094-5fdc692f3e33.jpg.webp&q=75"></div><p align="center"><em>柯文哲</em></p>
 
 柯文哲是台大醫院外科醫師出身，2014年在民進黨禮讓下以無黨籍參選台北市長，憑藉直率的政治素人形象，打出「白色力量」旗號，主張超越藍綠兩黨對立，以逾85萬票當選，成為政壇新星。
 
@@ -2198,7 +2104,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 「那當然裡面有真實的，也可能有被捏造的，但是目前為止，我也沒辦法完全相信他是完全的清白，或者是完全沒有任何做錯。」Jason說。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/30be/live/b0146270-f2be-11f1-a094-5fdc692f3e33.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>沈伯洋在競選期間車掃</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F30be%2Flive%2Fb0146270-f2be-11f1-a094-5fdc692f3e33.jpg.webp&q=75"></div><p align="center"><em>沈伯洋在競選期間車掃</em></p>
 
 圖像加註文字， 沈伯洋在競選期間車掃
 
@@ -2212,7 +2118,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 今年65歲的他說，自己從1980年代在日本留學就接觸反對國民黨威權統治的黨外運動，多年來判斷政治人物主要看對方是否言行一致，如果承諾難以兌現，就是警號。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/1d85/live/e8f0ec40-f2bd-11f1-99b6-a35a62fa4264.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2018年韓國瑜參選高雄市長選舉掀起「韓流」</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F1d85%2Flive%2Fe8f0ec40-f2bd-11f1-99b6-a35a62fa4264.jpg.webp&q=75"></div><p align="center"><em>2018年韓國瑜參選高雄市長選舉掀起「韓流」</em></p>
 
 圖像加註文字， 2018年韓國瑜參選高雄市長選舉掀起「韓流」
 
@@ -2228,7 +2134,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 他指出，人們的注意力愈來愈難集中，需要短期刺激，也缺乏耐心慢慢處理一件事，因此很快就對候選人產生好惡，這已成為普遍現象。「先有好惡再有思考，結果就是走向非常極化的社會。也就是你根本沒有理由、沒有機會再去聽、接受不同的聲音。」
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/images/ic/1920xn/p0pkmk88.jpg.webp?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Fimages%2Fic%2F1920xn%2Fp0pkmk88.jpg.webp&q=75"></div>
 
 為何台灣選民容易對政治人物產生高度期待？劉正山教授認為，台灣的「造神」條件相較西方有其獨特面向，例如對「誠信」的理解。
 
@@ -2244,7 +2150,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 劉正山指出，有別於過往由外界命名的「韓流」，「洋流」是沈陣營給自己運動的稱呼，有助動員支持者的氣勢；而沈陣營成功改造了他在大罷免時的強悍形象，「把『真誠』當作是一種道德」。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/dbf1/live/3ff0a6c0-f2be-11f1-99a1-253766e7ad8b.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>沈伯洋支持者製作飄帶</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fdbf1%2Flive%2F3ff0a6c0-f2be-11f1-99a1-253766e7ad8b.jpg.webp&q=75"></div><p align="center"><em>沈伯洋支持者製作飄帶</em></p>
 
 圖像加註文字， 沈伯洋支持者製作飄帶
 
@@ -2280,7 +2186,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 *2026-12-05 00:14｜威克里夫·穆亞（Wycliffe Muia）*
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/d4f3/live/f3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>一男兩女挽着手走在街上，背對鏡頭。男子伸手指向某處，背景可見高樓大廈。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fd4f3%2Flive%2Ff3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg.webp&q=75"></div><p align="center"><em>一男兩女挽着手走在街上，背對鏡頭。男子伸手指向某處，背景可見高樓大廈。</em></p>
 
 圖像加註文字， 調查發現，加納、利比里亞和尼日利亞的年輕人最有可能考慮移居海外。
 
@@ -2299,12 +2205,6 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 「這有力地反映出全球機遇的版圖正在如何改變。」《非洲青年調查》的創辦人及委託人伊沃·伊奇科維茨（Ivor Ichikowitz）說。
 
 「非洲年輕人正在全球尋找機會，而中國顯然已成為他們優先考慮的目的地之一。」
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹和張欣</em></p>
 
 伊奇科維茨補充說：「對於希望與非洲建立長期關係的國家而言，能否在競爭中贏得這一代人的信任，成為他們實現抱負的地方，至關重要。」
 
@@ -2340,7 +2240,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 然而，分析人士指出，中非經濟關係仍嚴重偏向北京一方。去年，非洲對中國的貿易逆差增加65%，達到約1020億美元（790億英鎊）。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/5d21/live/e7a349c0-efa0-11f1-b217-e5f31e8aed83.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2023年在約翰內斯堡舉行的金磚國家峰會上，科摩羅總統阿扎利·阿蘇馬尼、南非總統西里爾·拉馬福薩、中國國家主席習近平和塞內加爾總統馬基·薩勒（從左至右）站在各國國旗前。習近平面帶微笑，雙手比劃。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2F5d21%2Flive%2Fe7a349c0-efa0-11f1-b217-e5f31e8aed83.jpg.webp&q=75"></div><p align="center"><em>2023年在約翰內斯堡舉行的金磚國家峰會上，科摩羅總統阿扎利·阿蘇馬尼、南非總統西里爾·拉馬福薩、中國國家主席習近平和塞內加爾總統馬基·薩勒（從左至右）站在各國國旗前。習近平面帶微笑，雙手比劃。</em></p>
 
 圖像加註文字， 在2024年於北京舉行的中非合作論壇峰會上，中國承諾向非洲提供6萬個研修培訓名額。
 
@@ -2380,7 +2280,7 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 
 中國當局表示，已下架約50萬部被認定為粗俗、內容重複或情節套路化的微短劇。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/bd79/live/426e0320-eeea-11f1-af3f-872a6c69bb08.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>螢幕上顯示著看似影片剪輯軟件的電腦顯示器，畫面右側是一名年輕女子的面部影像。鏡頭最左側可見一個人的後腦勺，其留著一頭黑色長髮。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fbd79%2Flive%2F426e0320-eeea-11f1-af3f-872a6c69bb08.jpg.webp&q=75"></div><p align="center"><em>螢幕上顯示著看似影片剪輯軟件的電腦顯示器，畫面右側是一名年輕女子的面部影像。鏡頭最左側可見一個人的後腦勺，其留著一頭黑色長髮。</em></p>
 
 圖像加註文字， 專為手機觀看而設計、以肥皂劇形式呈現的微短劇，近年在中國迅速走紅。
 
@@ -2397,12 +2297,6 @@ Lillian說，有別於過去的台北市長，柯市府真正為她居住的社�
 微短劇是專為手機觀看而製作、篇幅短小、節奏明快的肥皂劇式作品，近年在中國各地迅速走紅。據估計，中國有超過8.5億人觀看這類內容。
 
 中國政府一直支持微短劇產業的發展，視之為一個具有發展潛力的新興文化產業。但隨著這個產業迅速擴張，影響力日益增大，當局也越來越感到不安。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹和張欣</em></p>
 
 就在新規公布前幾個小時，中國官方媒體刊登了中國國家主席習近平有關互聯網治理的文章。
 
@@ -2489,12 +2383,6 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 根據聯合國世界糧食計劃署的數據，超過40%的人口——近1100萬人——仍處於營養不良狀態。
 
 「很多人這輩子從來沒去過餐廳，」一名2017年逃離朝鮮的女性告訴BBC。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹和張欣</em></p>
 
 「外出吃一餐的費用，幾乎等於全家一個月的米錢。這是一大筆錢，」這名要求匿名的女性說。
 
@@ -2624,12 +2512,6 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 
 不過，關鍵始終在於取得平衡。即使聖誕節期間的活動安排得密密麻麻，肖爾仍建議大家選擇適當的日子享受美食。
 
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹和張欣</em></p>
-
 她說：「我通常會建議大家在沒有節日活動的日子，盡量維持一個實際可行、相對健康的生活日常。」
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fichef.bbci.co.uk%2Face%2Fws%2F1920%2Fcpsprodpb%2Fea4d%2Flive%2F9e0ffee0-f895-11f1-bf9a-b5a2f62eb40e.jpg.webp&q=75"></div><p align="center"><em>一名年輕女子正拿著一個大三明治在吃，旁邊的桌上放著一杯啤酒。畫面中有一個角落。</em></p>
@@ -2727,12 +2609,6 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 圖像來源， iStock / Getty Images Plus
 
 他說：「在不同階段，不同的第三方可以向旅客訂位紀錄添加資料，其中許多資料旅客看不到，也不會列在行程表上，而旅客往往同樣不知道這些第三方的存在。」
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹和張欣</em></p>
 
 哈斯布魯克曾協助旅客解讀自己的紀錄副本，當中可能包含各種資訊，從航空公司員工留下的備註，到根本沒有同行的家庭成員資料，都可能記錄在內。相關的酒店預訂資料甚至可能透露，兩名同行旅客要求的是一張床還是兩張床。
 
@@ -2859,12 +2735,6 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 伯特爾斯說：「應把分擔金額控制在聚會中經濟能力最弱的人也負擔得起的水平。」她補充，如果有人經濟拮据，可以考慮不要求對方分擔費用。「從長遠來看，人際關係比金錢更重要。」
 
 來自利物浦的內容創作者惠特尼·安斯科（Whitney Ainscough）最近在網上發文，表示過去三年一直向家人收取聖誕大餐費用，每名成人25英鎊、每名兒童15英鎊，引發討論。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹和張欣</em></p>
 
 這名33歲女子表示，收取的費用不僅涵蓋食物開支，還包括準備餐點所使用的電費。
 
@@ -3011,12 +2881,6 @@ BBC在熱門短劇應用程式「紅果短劇」上簡單搜尋後發現，本�
 圖像來源， Song Kyung-Seok/AFP via Getty Images
 
 對利用AI輔助作弊的憂慮，遠非韓國獨有。
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c3c2/live/dc9247e0-0029-11f2-b462-6bbda1ac84cb.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，一名女子在北京一間天主教堂參加平安夜彌撒前自拍。</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/52bc/live/1b0f07e0-0045-11f2-9009-1d72067ed471.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國遊客在俄羅斯旅遊</em></p>
-
-<div align="center"><img src="https://i0.wp.com/ichef.bbci.co.uk/ace/ws/1920/cpsprodpb/c697/live/64fa5c80-0011-11f2-8fd5-0387d8ca1679.jpg.webp?w=1200&ssl=1&quality=75"></div><p align="center"><em>潘石屹和張欣</em></p>
 
 今年夏天，印度德里警方指稱，一個犯罪網絡在一場政府招聘考試中，向考生提供由ChatGPT生成的答案。
 

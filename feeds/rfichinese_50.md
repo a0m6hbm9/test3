@@ -6,7 +6,7 @@
 
 发表时间： 25/12/2026 - 20:26
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/f4d4e8b0-fee6-11f1-917a-216aed18483f/w:1024/p:16x9/AP26357548312890.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>芬兰空军拦截相关飞行器的位置。该事件发生于2026年12月23日，地点位于芬兰中部的哈武卡迈基（Havukkamaeki）地区——即皮赫蒂普达斯（Pihtipudas）东北约20公里处。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff4d4e8b0-fee6-11f1-917a-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2FAP26357548312890.jpg&q=75"></div><p align="center"><em>芬兰空军拦截相关飞行器的位置。该事件发生于2026年12月23日，地点位于芬兰中部的哈武卡迈基（Havukkamaeki）地区——即皮赫蒂普达斯（Pihtipudas）东北约20公里处。</em></p>
 
 芬兰空军拦截相关飞行器的位置。该事件发生于2026年12月23日，地点位于芬兰中部的哈武卡迈基（Havukkamaeki）地区——即皮赫蒂普达斯（Pihtipudas）东北约20公里处。 © llmavoimat via AP摄影
 
@@ -38,7 +38,7 @@
 
 发表时间： 25/12/2026 - 19:08
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/8fc41ca4-f327-11f1-a0ef-39135063a4e7/w:1024/p:16x9/2026-11-10T140404Z-350312475-RC21LOADXIZQ-RTRMADP-3-USA-HEGSETH.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国国防部长赫格塞斯（Pete Hegseth）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F8fc41ca4-f327-11f1-a0ef-39135063a4e7%2Fw%3A1024%2Fp%3A16x9%2F2026-11-10T140404Z-350312475-RC21LOADXIZQ-RTRMADP-3-USA-HEGSETH.jpg&q=75"></div><p align="center"><em>美国国防部长赫格塞斯（Pete Hegseth）</em></p>
 
 美国国防部长赫格塞斯（Pete Hegseth） REUTERS - Evelyn Hockstein
 
@@ -88,7 +88,7 @@
 
 发表时间： 25/12/2026 - 18:19
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/44420f76-eaf2-11f1-bd4c-81bc2b1dcd65/w:1024/p:16x9/AP26331416736252.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>塞尔维亚学生名单总统候选人，化学家拉多米尔·赛契奇（Radomir Saičić）教授面对媒体2026年11月27日.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F44420f76-eaf2-11f1-bd4c-81bc2b1dcd65%2Fw%3A1024%2Fp%3A16x9%2FAP26331416736252.jpg&q=75"></div><p align="center"><em>塞尔维亚学生名单总统候选人，化学家拉多米尔·赛契奇（Radomir Saičić）教授面对媒体2026年11月27日.</em></p>
 
 塞尔维亚学生名单总统候选人，化学家拉多米尔·赛契奇（Radomir Saičić）教授面对媒体2026年11月27日. © Darko Vojinovic / AP Photo
 
@@ -140,7 +140,7 @@
 
 发表时间： 25/12/2026 - 17:08
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/1db865b2-007d-11f2-9fd0-93f4f5b28d02/w:1024/p:16x9/AP26358424679117.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日星期四，刚果金首都金沙萨，因暴雨引发的山体滑坡导致部分房屋受损。（美联社照片/萨米·恩图姆巴·尚布伊）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1db865b2-007d-11f2-9fd0-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FAP26358424679117.jpg&q=70"></div><p align="center"><em>2026年12月24日星期四，刚果金首都金沙萨，因暴雨引发的山体滑坡导致部分房屋受损。（美联社照片/萨米·恩图姆巴·尚布伊）</em></p>
 
 2026年12月24日星期四，刚果金首都金沙萨，因暴雨引发的山体滑坡导致部分房屋受损。（美联社照片/萨米·恩图姆巴·尚布伊） AP Photo/Samy Ntumba Shambuyi - Samy Ntumba Shambuyi
 
@@ -186,7 +186,7 @@
 
 发表时间： 25/12/2026 - 16:34 更改时间： 25/12/2026 - 17:13
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/0d99e3fe-ffec-11f1-b8a0-dda51d11c6f2/w:1024/p:16x9/AFP-20261224-E3DR2F6-v3-HighRes-UsPresidentDonaldTrumpMakesChristmasEveCallsToN.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>图片显示2026年12月24日，美国总统唐纳德·特朗普在佛罗里达州棕榈滩海湖庄园，通过视频会议与美军官兵进行圣诞前夜的通话。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0d99e3fe-ffec-11f1-b8a0-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261224-E3DR2F6-v3-HighRes-UsPresidentDonaldTrumpMakesChristmasEveCallsToN.jpg&q=75"></div><p align="center"><em>图片显示2026年12月24日，美国总统唐纳德·特朗普在佛罗里达州棕榈滩海湖庄园，通过视频会议与美军官兵进行圣诞前夜的通话。</em></p>
 
 图片显示2026年12月24日，美国总统唐纳德·特朗普在佛罗里达州棕榈滩海湖庄园，通过视频会议与美军官兵进行圣诞前夜的通话。 © Saul Loeb / AFP
 
@@ -242,7 +242,7 @@
 
 发表时间： 25/12/2026 - 15:42 更改时间： 25/12/2026 - 15:43
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/37bc9598-0071-11f2-8ec7-b345180e84f4/w:1024/p:16x9/2026-12-24T213252Z-744650414-RC2KEPAGKX6J-RTRMADP-3-CHRISTMAS-SEASON-POPE-EVE.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日，教皇良十四世在梵蒂冈圣彼得大教堂主持圣诞夜弥撒。路透社/亚拉·纳尔迪</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F37bc9598-0071-11f2-8ec7-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-24T213252Z-744650414-RC2KEPAGKX6J-RTRMADP-3-CHRISTMAS-SEASON-POPE-EVE.jpg&q=75"></div><p align="center"><em>2026年12月24日，教皇良十四世在梵蒂冈圣彼得大教堂主持圣诞夜弥撒。路透社/亚拉·纳尔迪</em></p>
 
 2026年12月24日，教皇良十四世在梵蒂冈圣彼得大教堂主持圣诞夜弥撒。路透社/亚拉·纳尔迪 REUTERS - Yara Nardi
 
@@ -262,13 +262,13 @@
 
 *2026-12-25 13:07｜更新：2026-12-25 13:11｜艾米*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/34ff26ea-7001-11ed-93fb-005056a90284/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4-nouvellesimportantes.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75"></div>
 
 发表时间： 25/12/2026 - 14:07
 
 古巴和美国是长期的敌对关系，华盛顿几十年来一直致力于破坏古巴共产主义政府的稳定。今年1月，美国特种部队抓获委内瑞拉总统马杜罗，让对哈瓦那军事行动的威胁再次浮出水面。几个月来，特朗普及其内阁成员不断升级对古巴领导人的威胁，声称哈瓦那政府垮台只是时间问题。美古关系正处于数十年来的最低点。总统特朗普认为古巴对美国安全构成威胁，甚至曾多次提出“吞并”古巴的可能性。但他最近的言论似乎排除了在年底前进行干预的可能性。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9ee670ba-0051-11f2-91b0-93f4f5b28d02/w:1024/p:16x9/2026-12-25T025409Z-1143265803-RC2MEPAXIPDS-RTRMADP-3-USA-TRUMP.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日平安夜，美国总统唐纳德·特朗普在佛罗里达州棕榈滩的海湖庄园参加北美防空司令部（NORAD）圣诞老人追踪器通话时，向媒体成员发表讲话。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9ee670ba-0051-11f2-91b0-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-25T025409Z-1143265803-RC2MEPAXIPDS-RTRMADP-3-USA-TRUMP.jpg&q=75"></div><p align="center"><em>2026年12月24日平安夜，美国总统唐纳德·特朗普在佛罗里达州棕榈滩的海湖庄园参加北美防空司令部（NORAD）圣诞老人追踪器通话时，向媒体成员发表讲话。</em></p>
 
 2026年12月24日平安夜，美国总统唐纳德·特朗普在佛罗里达州棕榈滩的海湖庄园参加北美防空司令部（NORAD）圣诞老人追踪器通话时，向媒体成员发表讲话。 © Nathan Howard / Reuters
 
@@ -310,7 +310,7 @@ NBC新闻此前报道了向美国驻古巴关塔纳摩基地调动部队的计�
 
 *2026-12-25 18:32｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
 （法新社奈及利亚拉哥斯25日电） 奈及利亚媒体报导，南部克罗斯河州（Cross River State）今天举行耶诞节食物发放活动，由于民众争抢食物发生踩踏事故，至少造成19人死亡、12人受伤。
 
@@ -334,7 +334,7 @@ NBC新闻此前报道了向美国驻古巴关塔纳摩基地调动部队的计�
 
 *2026-12-25 16:02｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
 （法新社伦敦25日电） 在人工智慧（AI）发展引发越来越多疑虑之际，英国国王查尔斯三世（King Charles III）今天在年度耶诞谈话中呼吁，不应让新科技「掩盖」人性。
 
@@ -352,7 +352,7 @@ NBC新闻此前报道了向美国驻古巴关塔纳摩基地调动部队的计�
 
 *2026-12-25 13:02｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
 （法新社布鲁塞尔25日电） 在芬兰指控俄罗斯侵犯其领空后，欧盟外交和安全政策高级代表卡拉斯（Kaja Kallas）今天谴责俄方做出「鲁莽的挑衅行为」。
 
@@ -372,7 +372,7 @@ NBC新闻此前报道了向美国驻古巴关塔纳摩基地调动部队的计�
 
 *2026-12-25 11:32｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
 （法新社伦敦25日电） 英国白金汉宫发布声明表示，王后卡蜜拉（Queen Camilla）罹患季节性流感，目前正康复中，将缺席今天举行的王室传统耶诞节礼拜活动。
 
@@ -394,7 +394,7 @@ NBC新闻此前报道了向美国驻古巴关塔纳摩基地调动部队的计�
 
 *2026-12-25 10:32｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/020b8dae-e6c1-11ee-a196-005056bfb2b6/w:1280/p:16x9/img-default-RFI.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F020b8dae-e6c1-11ee-a196-005056bfb2b6%2Fw%3A1280%2Fp%3A16x9%2Fimg-default-RFI.jpg&q=75"></div>
 
 （法新社法国庞坦24日电） 法国巴黎郊区居民昨天目睹一名48岁男子，将一对3个月大双胞胎女婴从3楼窗户丢下，造成1人丧命、1人伤势危急。法国当局今天设立心理辅导小组，协助当地民众。
 
@@ -416,13 +416,13 @@ NBC新闻此前报道了向美国驻古巴关塔纳摩基地调动部队的计�
 
 *2026-12-25 11:07｜夏榕*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75"></div>
 
 发表时间： 25/12/2026 - 12:07
 
 12月25日圣诞节，我们为您介绍《费加罗报》亚洲通讯员的报道，这篇以《「打倒资本主义」：在韶山，毛泽东诞辰纪念日处于高度戒备之下》为题的报道称，小「红卫兵」们在韶山不再受到欢迎。12月26日是中国共产主义奠基人毛泽东的诞辰纪念日，他的故乡现被置于高度监控之下。在「伟大舵手」逝世五十年之际，当局颁布了前所未有的限制措施，以防止在这个位于中国中部、「红色旅游」圣地发生毛派示威活动。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d1d8aa40-ac5c-11f1-982e-005056bf30b7/w:1024/p:16x9/000-C7NZ6T4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Un homme tient un portrait du défunt dirigeant communiste Mao Zedong alors que des personnes se rassemblent pour lui rendre hommage sur la place de la statue en bronze à Shaoshan, dans la province chinoise du Hunan (centre), le 8 septembre 2026, à la veille du 50ᵉ anniversaire de sa mort.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd1d8aa40-ac5c-11f1-982e-005056bf30b7%2Fw%3A1024%2Fp%3A16x9%2F000-C7NZ6T4.jpg&q=75"></div><p align="center"><em>Un homme tient un portrait du défunt dirigeant communiste Mao Zedong alors que des personnes se rassemblent pour lui rendre hommage sur la place de la statue en bronze à Shaoshan, dans la province chinoise du Hunan (centre), le 8 septembre 2026, à la veille du 50ᵉ anniversaire de sa mort.</em></p>
 
 Un homme tient un portrait du défunt dirigeant communiste Mao Zedong alors que des personnes se rassemblent pour lui rendre hommage sur la place de la statue en bronze à Shaoshan, dans la province chinoise du Hunan (centre), le 8 septembre 2026, à la veille du 50ᵉ anniversaire de sa mort. © Hector Retamal / AFP
 
@@ -480,7 +480,7 @@ Un homme tient un portrait du défunt dirigeant communiste Mao Zedong alors que 
 
 发表时间： 25/12/2026 - 14:05 更改时间： 25/12/2026 - 14:06
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/88c51df0-fc86-11f1-9d99-216aed18483f/w:1024/p:16x9/AFP-20261219-E3283CQ-v2-HighRes-TopshotUkraineRussiaConflictWarCrimea.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>这张摄于 2026 年 12 月 19 日的卫星照片显示了连接被吞并的克里米亚和俄罗斯的刻赤大桥的一段受损桥梁。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F88c51df0-fc86-11f1-9d99-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2FAFP-20261219-E3283CQ-v2-HighRes-TopshotUkraineRussiaConflictWarCrimea.jpg&q=75"></div><p align="center"><em>这张摄于 2026 年 12 月 19 日的卫星照片显示了连接被吞并的克里米亚和俄罗斯的刻赤大桥的一段受损桥梁。</em></p>
 
 这张摄于 2026 年 12 月 19 日的卫星照片显示了连接被吞并的克里米亚和俄罗斯的刻赤大桥的一段受损桥梁。 © AFP
 
@@ -510,7 +510,7 @@ Un homme tient un portrait du défunt dirigeant communiste Mao Zedong alors que 
 
 发表时间： 25/12/2026 - 13:03
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9c9f415c-0028-11f2-afa1-93f4f5b28d02/w:1024/p:16x9/2026-12-24T171204Z-1659520188-RC2GEPAPRCII-RTRMADP-3-CHRISTMAS-SEASON-UKRAINE.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月24日俄乌停火第一阶段，基辅金顶大教堂。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9c9f415c-0028-11f2-afa1-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-24T171204Z-1659520188-RC2GEPAPRCII-RTRMADP-3-CHRISTMAS-SEASON-UKRAINE.jpg&q=75"></div><p align="center"><em>2026年12月24日俄乌停火第一阶段，基辅金顶大教堂。</em></p>
 
 2026年12月24日俄乌停火第一阶段，基辅金顶大教堂。 REUTERS - Thomas Peter
 
@@ -598,7 +598,7 @@ Un homme tient un portrait du défunt dirigeant communiste Mao Zedong alors que 
 
 发表时间： 25/12/2026 - 09:40 更改时间： 25/12/2026 - 13:37
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/526b59d8-fe2d-11f1-aa72-c96e65c7c051/w:1024/p:16x9/IMG-0859-1.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Une vendeuse de kidz palace pendant un live tiktok de vente de jouets, le 16 décembre.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F526b59d8-fe2d-11f1-aa72-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FIMG-0859-1.jpeg&q=75"></div><p align="center"><em>Une vendeuse de kidz palace pendant un live tiktok de vente de jouets, le 16 décembre.</em></p>
 
 Une vendeuse de kidz palace pendant un live tiktok de vente de jouets, le 16 décembre. © Juliette Dubois / RFI
 
@@ -626,13 +626,13 @@ Une vendeuse de kidz palace pendant un live tiktok de vente de jouets, le 16 dé
 
 *2026-12-25 10:55｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d1c43e8a-7000-11ed-9256-005056a97e36/w:480/p:1x1/carre-3000-%E7%BE%8E%E5%9B%BD%E4%B8%93%E6%A0%8F-actualiteamericaine.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd1c43e8a-7000-11ed-9256-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25BE%258E%25E5%259B%25BD%25E4%25B8%2593%25E6%25A0%258F-actualiteamericaine.jpg&q=75"></div>
 
 发表时间： 25/12/2026 - 11:55
 
 美国与中国同意将双边贸易休战延长6个月，至2027年7月10日，暂时避免全球两大经济体重新陷入大规模关税战。不过，协议延长之际，美国国会刚通过进一步限制中国取得先进人工智能芯片及半导体制造设备的法案，中国也警告可能采取反制措施，甚至考虑收紧稀土出口。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/efcb1a28-91e6-11f1-ae85-005056a97e36/w:1024/p:16x9/MEA2-Les-USA-torpillent-le-processeur-souverain-chinois-avec-leur-arme-fatale-les-logiciels-de-conception-de-puces.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Puces et solaire: les Etats-Unis taxent un matériau clé dominé par la Chine</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fefcb1a28-91e6-11f1-ae85-005056a97e36%2Fw%3A1024%2Fp%3A16x9%2FMEA2-Les-USA-torpillent-le-processeur-souverain-chinois-avec-leur-arme-fatale-les-logiciels-de-conception-de-puces.jpg&q=75"></div><p align="center"><em>Puces et solaire: les Etats-Unis taxent un matériau clé dominé par la Chine</em></p>
 
 Puces et solaire: les Etats-Unis taxent un matériau clé dominé par la Chine © 01net
 
@@ -702,7 +702,7 @@ Puces et solaire: les Etats-Unis taxent un matériau clé dominé par la Chine �
 
 发表时间： 25/12/2026 - 10:07
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/3ab9faee-0042-11f2-ae12-dda51d11c6f2/w:1024/p:16x9/AP26357329822226.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Attendees walk past the Japan Self-Defense Forces' new maneuver support vessel (MSV) Hinata ahead of its naming and launching ceremony at Japan Marine United's Tsurumi shipyard in Yokohama, near Tokyo, Wednesday, Dec. 23, 2026.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3ab9faee-0042-11f2-ae12-dda51d11c6f2%2Fw%3A1024%2Fp%3A16x9%2FAP26357329822226.jpg&q=75"></div><p align="center"><em>Attendees walk past the Japan Self-Defense Forces' new maneuver support vessel (MSV) Hinata ahead of its naming and launching ceremony at Japan Marine United's Tsurumi shipyard in Yokohama, near Tokyo, Wednesday, Dec. 23, 2026.</em></p>
 
 Attendees walk past the Japan Self-Defense Forces' new maneuver support vessel (MSV) Hinata ahead of its naming and launching ceremony at Japan Marine United's Tsurumi shipyard in Yokohama, near Tokyo, Wednesday, Dec. 23, 2026. AP Photo/Eugene Hoshiko - Eugene Hoshiko
 
@@ -724,7 +724,7 @@ Attendees walk past the Japan Self-Defense Forces' new maneuver support vessel (
 
 发表时间： 25/12/2026 - 08:51 更改时间： 25/12/2026 - 08:54
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/0577e850-0038-11f2-813f-c96e65c7c051/w:1024/p:16x9/AP26332173521427-1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>A voter receives ballot papers from a polling officer at a polling station in Taipei, Taiwan, Saturday, Nov. 28, 2026.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F0577e850-0038-11f2-813f-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2FAP26332173521427-1.jpg&q=75"></div><p align="center"><em>A voter receives ballot papers from a polling officer at a polling station in Taipei, Taiwan, Saturday, Nov. 28, 2026.</em></p>
 
 A voter receives ballot papers from a polling officer at a polling station in Taipei, Taiwan, Saturday, Nov. 28, 2026. AP Photo/Chiang Ying-ying - Chiang Ying-ying
 
@@ -758,7 +758,7 @@ A voter receives ballot papers from a polling officer at a polling station in Ta
 
 发表时间： 25/12/2026 - 08:41
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6ef581d6-0036-11f2-b1eb-c96e65c7c051/w:1024/p:16x9/25-12-%E4%B8%AD%E7%BE%8E%E5%BB%B6%E9%95%BF%E8%B4%B8%E6%98%93%E4%BC%91%E6%88%98%E5%8D%8F%E8%AE%AE%E5%8D%8A%E5%B9%B4-%E4%B8%AD%E6%B8%AF%E5%90%8C%E6%97%B6%E5%8F%97%E6%83%A0-%E4%BD%86%E8%BF%A2%E5%B9%B6%E9%9D%9E%E6%9C%80%E7%BB%88%E5%8D%8F%E8%AE%AE-%E4%BA%A6%E6%9C%AA%E8%83%BD%E5%87%8F%E6%85%A2%E6%99%B6%E7%89%87%E6%88%98%E7%9A%84%E6%AD%A5%E4%BC%90-%E9%BA%A6%E7%87%95%E5%BA%AD%E6%8F%90%E4%BE%9B.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>中美延长贸易休战协议半年，中港同时受惠，但迢并非最终协议，亦未能减慢晶片战的步伐。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6ef581d6-0036-11f2-b1eb-c96e65c7c051%2Fw%3A1024%2Fp%3A16x9%2F25-12-%25E4%25B8%25AD%25E7%25BE%258E%25E5%25BB%25B6%25E9%2595%25BF%25E8%25B4%25B8%25E6%2598%2593%25E4%25BC%2591%25E6%2588%2598%25E5%258D%258F%25E8%25AE%25AE%25E5%258D%258A%25E5%25B9%25B4-%25E4%25B8%25AD%25E6%25B8%25AF%25E5%2590%258C%25E6%2597%25B6%25E5%258F%2597%25E6%2583%25A0-%25E4%25BD%2586%25E8%25BF%25A2%25E5%25B9%25B6%25E9%259D%259E%25E6%259C%2580%25E7%25BB%2588%25E5%258D%258F%25E8%25AE%25AE-%25E4%25BA%25A6%25E6%259C%25AA%25E8%2583%25BD%25E5%2587%258F%25E6%2585%25A2%25E6%2599%25B6%25E7%2589%2587%25E6%2588%2598%25E7%259A%2584%25E6%25AD%25A5%25E4%25BC%2590-%25E9%25BA%25A6%25E7%2587%2595%25E5%25BA%25AD%25E6%258F%2590%25E4%25BE%259B.jpg&q=75"></div><p align="center"><em>中美延长贸易休战协议半年，中港同时受惠，但迢并非最终协议，亦未能减慢晶片战的步伐。</em></p>
 
 中美延长贸易休战协议半年，中港同时受惠，但迢并非最终协议，亦未能减慢晶片战的步伐。 © 麦燕庭提供
 
@@ -796,7 +796,7 @@ A voter receives ballot papers from a polling officer at a polling station in Ta
 
 发表时间： 24/12/2026 - 19:01
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/e03028ae-f94e-11f1-b74c-216aed18483f/w:1024/p:16x9/2026-12-15T233002Z-1091311992-RC2L8PARQNF7-RTRMADP-3-G20-SUMMIT.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Міністр фінансів США Скотт Бессент та президент США Дональд Трамп.. США, Флорида, 15 грудня 2026.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fe03028ae-f94e-11f1-b74c-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2F2026-12-15T233002Z-1091311992-RC2L8PARQNF7-RTRMADP-3-G20-SUMMIT.jpg&q=75"></div><p align="center"><em>Міністр фінансів США Скотт Бессент та президент США Дональд Трамп.. США, Флорида, 15 грудня 2026.</em></p>
 
 Міністр фінансів США Скотт Бессент та президент США Дональд Трамп.. США, Флорида, 15 грудня 2026 © Brian Snyder / Reuters
 
@@ -838,7 +838,7 @@ A voter receives ballot papers from a polling officer at a polling station in Ta
 
 发表时间： 24/12/2026 - 16:03 更改时间： 24/12/2026 - 16:38
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/57d27498-ff94-11f1-887f-93f4f5b28d02/w:1024/p:16x9/AP26357596835947.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026 年 12 月 23 日，约旦河西岸伯利恒的圣诞教堂前的马槽广场。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F57d27498-ff94-11f1-887f-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FAP26357596835947.jpg&q=75"></div><p align="center"><em>2026 年 12 月 23 日，约旦河西岸伯利恒的圣诞教堂前的马槽广场。</em></p>
 
 2026 年 12 月 23 日，约旦河西岸伯利恒的圣诞教堂前的马槽广场。 AP Photo/Majdi Mohammed - Majdi Mohammed
 
@@ -864,11 +864,11 @@ A voter receives ballot papers from a polling officer at a polling station in Ta
 
 *2026-12-25 13:33｜更新：2026-12-25 13:34｜RFI - 法国国际广播电台*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/c3968476-7000-11ed-8449-005056a90284/w:480/p:1x1/carre-3000-%E7%AC%AC%E4%BA%8C%E6%AC%A1%E6%92%AD%E9%9F%B3%20%E5%8C%97%E4%BA%AC%E6%97%B6%E9%97%B4-deuxiemediffusion.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc3968476-7000-11ed-8449-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25BA%258C%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-deuxiemediffusion.jpg&q=75"></div>
 
 第二次播音 2026年12月25日 北京时间19点-20点
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/ace10f80-2170-11ea-a76b-005056a98db9/w:1024/p:16x9/micro_studio_issy_0_7.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Studio phát thanh RFI.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Face10f80-2170-11ea-a76b-005056a98db9%2Fw%3A1024%2Fp%3A16x9%2Fmicro_studio_issy_0_7.jpg&q=75"></div><p align="center"><em>Studio phát thanh RFI.</em></p>
 
 Studio phát thanh RFI. © RFI/Sébastien Bonijol
 
@@ -888,9 +888,9 @@ Studio phát thanh RFI. © RFI/Sébastien Bonijol
 
 *2026-12-24 21:36*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/92c66816-7000-11ed-9f79-005056a97e36/w:480/p:1x1/carre-3000-%E7%AC%AC%E4%B8%80%E6%AC%A1%E6%92%AD%E9%9F%B3%20%E5%8C%97%E4%BA%AC%E6%97%B6%E9%97%B4-premierediffusion.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F92c66816-7000-11ed-9f79-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%25AC%25AC%25E4%25B8%2580%25E6%25AC%25A1%25E6%2592%25AD%25E9%259F%25B3%2520%25E5%258C%2597%25E4%25BA%25AC%25E6%2597%25B6%25E9%2597%25B4-premierediffusion.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/914f6a8c-4506-11ea-bf0b-005056a917b9/w:1024/p:16x9/di_yi_ci_bo_yin_wb161909-rfi-cn-20150122_cartouche.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>第一次播音 北京时间 06:00-07:00</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F914f6a8c-4506-11ea-bf0b-005056a917b9%2Fw%3A1024%2Fp%3A16x9%2Fdi_yi_ci_bo_yin_wb161909-rfi-cn-20150122_cartouche.jpg&q=75"></div><p align="center"><em>第一次播音 北京时间 06:00-07:00</em></p>
 
 第一次播音 北京时间 06:00-07:00 RFI
 
@@ -902,13 +902,13 @@ Studio phát thanh RFI. © RFI/Sébastien Bonijol
 
 *2026-12-24 19:58｜肖曼*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/1b72e81a-7001-11ed-8e4b-005056bfb2b6/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90-analysedelactualite.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F1b72e81a-7001-11ed-8e4b-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E5%2588%2586%25E6%259E%2590-analysedelactualite.jpg&q=75"></div>
 
 发表时间： 24/12/2026 - 20:58
 
 当世界各地的人们迎接基督教圣诞节到来之际，世界各地继续上演悲喜交加的一幕幕。在离地球表面遥远的国际太空站（International Space Station）上，太空人们准备在圣诞平安夜进行太空漫步，以非常特别的方式度过圣诞节。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/f66b1ade-ff8e-11f1-bc44-b345180e84f4/w:1024/p:16x9/4706164-HD-1080p50-00-00-04-45-Still001.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>圣诞节</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff66b1ade-ff8e-11f1-bc44-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F4706164-HD-1080p50-00-00-04-45-Still001.jpg&q=75"></div><p align="center"><em>圣诞节</em></p>
 
 圣诞节 © اسکرین‌شات AP
 
@@ -960,13 +960,13 @@ NASA表示，国际太空站的组员在每90分钟绕行地球一圈的过程�
 
 *2026-12-24 16:14｜艾米*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a091f66a-6ffe-11ed-be36-005056a90284/w:480/p:1x1/carre-30000-%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5-journallemonde.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa091f66a-6ffe-11ed-be36-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-30000-%25E6%25B3%2595%25E5%259B%25BD%25E4%25B8%2596%25E7%2595%258C%25E6%258A%25A5-journallemonde.jpg&q=75"></div>
 
 发表时间： 24/12/2026 - 17:14
 
 12月24号（周四）出版发行，标注日期为25，26号的法国晚报世界报的头版头条聚焦经济疲惫不堪的古巴，生活在美国军事干预的威胁之下。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/6b3fc850-feb3-11f1-b3d6-93f4f5b28d02/w:1024/p:16x9/2026-12-17T134830Z-984742884-RC2D8PA1E2V5-RTRMADP-3-CUBA-CRISIS-MENTAL-HEALTH.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月15日，在古巴哈瓦那，一名男子在古巴人施以水源短缺和农业中断期间，从古巴人那里获得饮用水。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F6b3fc850-feb3-11f1-b3d6-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F2026-12-17T134830Z-984742884-RC2D8PA1E2V5-RTRMADP-3-CUBA-CRISIS-MENTAL-HEALTH.jpg&q=75"></div><p align="center"><em>2026年12月15日，在古巴哈瓦那，一名男子在古巴人施以水源短缺和农业中断期间，从古巴人那里获得饮用水。</em></p>
 
 2026年12月15日，在古巴哈瓦那，一名男子在古巴人施以水源短缺和农业中断期间，从古巴人那里获得饮用水。 REUTERS - Norlys Perez
 
@@ -1008,7 +1008,7 @@ NASA表示，国际太空站的组员在每90分钟绕行地球一圈的过程�
 
 发表时间： 24/12/2026 - 19:25
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9bf527e0-1204-11ea-80ac-005056a99247/w:1024/p:16x9/terres_rares_rfi_0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>存檔圖片：稀土 Image d'archive: Des oxydes de terre rare.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9bf527e0-1204-11ea-80ac-005056a99247%2Fw%3A1024%2Fp%3A16x9%2Fterres_rares_rfi_0.jpg&q=75"></div><p align="center"><em>存檔圖片：稀土 Image d'archive: Des oxydes de terre rare.</em></p>
 
 存檔圖片：稀土 Image d'archive: Des oxydes de terre rare. Domaine public
 
@@ -1044,7 +1044,7 @@ NASA表示，国际太空站的组员在每90分钟绕行地球一圈的过程�
 
 发表时间： 24/12/2026 - 22:15 更改时间： 24/12/2026 - 22:26
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/2b09ac06-ffdf-11f1-a596-93f4f5b28d02/w:1024/p:16x9/6b2d4b3383945928749229.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Deux affiches de campagne de Jean-Luc Mélenchon à Valence (Drôme), le 12 décembre 2026</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2b09ac06-ffdf-11f1-a596-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2F6b2d4b3383945928749229.jpg&q=75"></div><p align="center"><em>Deux affiches de campagne de Jean-Luc Mélenchon à Valence (Drôme), le 12 décembre 2026</em></p>
 
 Deux affiches de campagne de Jean-Luc Mélenchon à Valence (Drôme), le 12 décembre 2026 © NICOLAS GUYONNET / HANS LUCAS / AFP
 
@@ -1076,7 +1076,7 @@ Deux affiches de campagne de Jean-Luc Mélenchon à Valence (Drôme), le 12 déc
 
 发表时间： 24/12/2026 - 22:20
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/03e7bd64-fd8e-11f1-96f1-216aed18483f/w:1024/p:16x9/miami-01.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Tổng thống Mỹ Donald Trump trò chuyện với chủ tịch Trung Quốc Tập Cận Bình tại hội nghị thượng đỉnh G20 ở Miami, Florida, Hoa Kỳ ngày 15/12/2026.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F03e7bd64-fd8e-11f1-96f1-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2Fmiami-01.jpg&q=75"></div><p align="center"><em>Tổng thống Mỹ Donald Trump trò chuyện với chủ tịch Trung Quốc Tập Cận Bình tại hội nghị thượng đỉnh G20 ở Miami, Florida, Hoa Kỳ ngày 15/12/2026.</em></p>
 
 Tổng thống Mỹ Donald Trump trò chuyện với chủ tịch Trung Quốc Tập Cận Bình tại hội nghị thượng đỉnh G20 ở Miami, Florida, Hoa Kỳ ngày 15/12/2026. REUTERS - Jonathan Ernst
 
@@ -1106,7 +1106,7 @@ Tổng thống Mỹ Donald Trump trò chuyện với chủ tịch Trung Quốc T
 
 发表时间： 24/12/2026 - 22:11
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/a1d744c0-ffde-11f1-a15d-216aed18483f/w:1024/p:16x9/donald-trump-g20-doral-2026-ca04e7-0-1x.jpeg?w=800&ssl=1&quality=75"></div><p align="center"><em>Trump dit qu'il décidera dans les 'prochaines semaines' d'une éventuelle intervention militaire contre Cuba</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fa1d744c0-ffde-11f1-a15d-216aed18483f%2Fw%3A1024%2Fp%3A16x9%2Fdonald-trump-g20-doral-2026-ca04e7-0-1x.jpeg&q=75"></div><p align="center"><em>Trump dit qu'il décidera dans les 'prochaines semaines' d'une éventuelle intervention militaire contre Cuba</em></p>
 
 Trump dit qu'il décidera dans les 'prochaines semaines' d'une éventuelle intervention militaire contre Cuba AFP - OLI SCARFF
 
@@ -1134,7 +1134,7 @@ Trump dit qu'il décidera dans les 'prochaines semaines' d'une éventuelle inter
 
 发表时间： 24/12/2026 - 22:09
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/8673b5cc-f86a-11f1-8bb3-67d163873a02/w:1024/p:16x9/AP26348665517885.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Tổng thống Mỹ Donald Trump (P) và chủ tịch Trung Quốc Tập Cận Bình tại Hội nghị thượng đỉnh G20 tại Miami, bang Florida, Hoa Kỳ, ngày 14/12/2026.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F8673b5cc-f86a-11f1-8bb3-67d163873a02%2Fw%3A1024%2Fp%3A16x9%2FAP26348665517885.jpg&q=75"></div><p align="center"><em>Tổng thống Mỹ Donald Trump (P) và chủ tịch Trung Quốc Tập Cận Bình tại Hội nghị thượng đỉnh G20 tại Miami, bang Florida, Hoa Kỳ, ngày 14/12/2026.</em></p>
 
 Tổng thống Mỹ Donald Trump (P) và chủ tịch Trung Quốc Tập Cận Bình tại Hội nghị thượng đỉnh G20 tại Miami, bang Florida, Hoa Kỳ, ngày 14/12/2026. AP Photo/Julia Demaree Nikhinson - Julia Demaree Nikhinson
 
@@ -1160,13 +1160,13 @@ Tổng thống Mỹ Donald Trump (P) và chủ tịch Trung Quốc Tập Cận B
 
 *2026-12-24 09:28｜曼谷特约记者 江枫*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/3c695e30-6ffe-11ed-adec-005056a97e36/w:480/p:1x1/carre-3000-%E6%9B%BC%E8%B0%B7%E4%B8%93%E6%A0%8F-bankok.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F3c695e30-6ffe-11ed-adec-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%259B%25BC%25E8%25B0%25B7%25E4%25B8%2593%25E6%25A0%258F-bankok.jpg&q=75"></div>
 
 发表时间： 24/12/2026 - 10:28
 
 2026年岁末，东南亚多国政局动荡。从泰国总理民调骤跌、马来西亚执政联盟核心盟友突然退阁，到印尼高层权力重组伴随持续街头示威，以及菲律宾副总统遭参议院弹劾定罪。诸多报道显示2027年地区多国将迎来政治变革。在地区安全方面，随着美国盟友日菲联盟加速合作，震慑范围不止南海，分析担忧其安全布局将直接影响东南亚的权力平衡。另在大国地缘政治博弈制约地区经济发展的夹缝中，东盟正试图拉拢中东入局将区域格局推向新一轮洗牌。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/54ed6658-e2d8-11f1-9666-7908c4e1a3c7/w:1024/p:16x9/PHILIPPINES-ASEAN-MANILLE-MANIFESTATION-TRUMP.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Des manifestants maltraitent une statue à l'effigie de Donald Trump, le 17 novembre à Manille, aux Philippines, en marge de la fin du sommet de l'Asean.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F54ed6658-e2d8-11f1-9666-7908c4e1a3c7%2Fw%3A1024%2Fp%3A16x9%2FPHILIPPINES-ASEAN-MANILLE-MANIFESTATION-TRUMP.jpg&q=75"></div><p align="center"><em>Des manifestants maltraitent une statue à l'effigie de Donald Trump, le 17 novembre à Manille, aux Philippines, en marge de la fin du sommet de l'Asean.</em></p>
 
 Des manifestants maltraitent une statue à l'effigie de Donald Trump, le 17 novembre à Manille, aux Philippines, en marge de la fin du sommet de l'Asean. AP Photo/Gerard Carreon - Gerard Carreon
 
@@ -1208,13 +1208,13 @@ Des manifestants maltraitent une statue à l'effigie de Donald Trump, le 17 nove
 
 *2026-12-23 14:23｜台北特约记者 陈筱涵*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/770a47dc-50c4-11ee-a73a-005056a90284/w:480/p:1x1/KINMEN-National-Park-Map-Taiwan-1.png?w=800&ssl=1&quality=75"></div><p align="center"><em>台湾海峡</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F770a47dc-50c4-11ee-a73a-005056a90284%2Fw%3A480%2Fp%3A1x1%2FKINMEN-National-Park-Map-Taiwan-1.png&q=75"></div><p align="center"><em>台湾海峡</em></p>
 
 发表时间： 23/12/2026 - 15:23
 
 国民党立委罗智强12月19日列出多项质疑并指控民进党狭持司法作为清算武器。他以《我的罪名，叫「莫须有」》指控，并表示他已经做好坐牢的心理准备。他质疑，在大罢免期间，国民党从南到北的党部遭搜索，许多党职干部、志工遭约谈、羁押及起诉，但亲绿罢团也有瑕疵连署，检调却不查不办。但民进党中央新闻部副主任黄子一则反驳表示，涉案的民进党员，民进党不愿为其背书，所以不提名他们参选。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/dcb9aa1a-ebcf-11f1-b9d6-174dac1c1bf0/w:1024/p:16x9/2026-11-28T133939Z-465670415-RC2YWOAZA7FR-RTRMADP-3-TAIWAN-ELECTION.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年11月28日，在台湾台北，反对党国民党（KMT）台北市长候选人蒋万安的支持者们在其竞选总部等待地方选举计票结果，巨型屏幕上显示着计票数据。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fdcb9aa1a-ebcf-11f1-b9d6-174dac1c1bf0%2Fw%3A1024%2Fp%3A16x9%2F2026-11-28T133939Z-465670415-RC2YWOAZA7FR-RTRMADP-3-TAIWAN-ELECTION.jpg&q=75"></div><p align="center"><em>2026年11月28日，在台湾台北，反对党国民党（KMT）台北市长候选人蒋万安的支持者们在其竞选总部等待地方选举计票结果，巨型屏幕上显示着计票数据。</em></p>
 
 2026年11月28日，在台湾台北，反对党国民党（KMT）台北市长候选人蒋万安的支持者们在其竞选总部等待地方选举计票结果，巨型屏幕上显示着计票数据。 © REUTERS
 
@@ -1242,13 +1242,13 @@ Des manifestants maltraitent une statue à l'effigie de Donald Trump, le 17 nove
 
 *2026-12-22 12:30｜柏林特约记者 丹兰*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/62c6aefc-6ffe-11ed-9b7a-005056bf30b7/w:480/p:1x1/carre-3000-%E6%9F%8F%E6%9E%97%E9%A3%9E%E9%B8%BF-berlinpsd.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F62c6aefc-6ffe-11ed-9b7a-005056bf30b7%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%259F%258F%25E6%259E%2597%25E9%25A3%259E%25E9%25B8%25BF-berlinpsd.jpg&q=75"></div>
 
 发表时间： 22/12/2026 - 13:30
 
 2026年即将过去，德国度过了一个什么样的年头呢？
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/c238b7cc-cfef-11f1-aeb5-bba4eee3dc72/w:1024/p:16x9/AP26295456444383.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Germany's Chancellor Friedrich Merz speaks during a press conference at the Berlin Process Leaders' Summit in Sveti Stefan, Montenegro, Thursday, Oct. 22, 2026. (AP Photo/Risto Bozovic)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fc238b7cc-cfef-11f1-aeb5-bba4eee3dc72%2Fw%3A1024%2Fp%3A16x9%2FAP26295456444383.jpg&q=75"></div><p align="center"><em>Germany's Chancellor Friedrich Merz speaks during a press conference at the Berlin Process Leaders' Summit in Sveti Stefan, Montenegro, Thursday, Oct. 22, 2026. (AP Photo/Risto Bozovic)</em></p>
 
 Germany's Chancellor Friedrich Merz speaks during a press conference at the Berlin Process Leaders' Summit in Sveti Stefan, Montenegro, Thursday, Oct. 22, 2026. (AP Photo/Risto Bozovic) AP Photo/Risto Bozovic - Risto Bozovic
 
@@ -1278,13 +1278,13 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 *2026-12-21 15:45｜东京特约记者 楚良一*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/2c48bb24-6fe8-11ed-8e84-005056bfb2b6/w:480/p:1x1/carre-3000-%E4%B8%9C%E4%BA%AC%E4%B8%93%E6%A0%8F-relationssinojaponaises.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F2c48bb24-6fe8-11ed-8e84-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E4%25B8%259C%25E4%25BA%25AC%25E4%25B8%2593%25E6%25A0%258F-relationssinojaponaises.jpg&q=75"></div>
 
 发表时间： 21/12/2026 - 16:45
 
 12月13日至17日，日本首相高市早苗赴美国出席G20迈阿密峰会，日本认为这是高市首相在外交上大显身手的舞台，而她遇到的两个最大的问题是，在日中关系越来越冷却的情况下，能不能有与中国高层对话的机会，再一个就是面对构成前所未有的最大战略挑战的中国，能不能得到唯一的同盟国美国的支持，而在这最重要的两个方面，都没有得到她希望得到相应的回应。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/f503d702-f85a-11f1-854a-69cf48cc74da/w:1024/p:16x9/2026-12-14T162046Z-280028481-RC2S7PAHMV88-RTRMADP-3-G20-SUMMIT.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月14日，日本首相高市早苗、英国首相安迪·伯纳姆、中国国家主席习近平和美国总统唐纳德·特朗普，在位于佛罗里达州多拉尔（迈阿密郊区）的特朗普多拉尔国家度假村出席了二十国集团（G20）领导人峰会的全体会议。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Ff503d702-f85a-11f1-854a-69cf48cc74da%2Fw%3A1024%2Fp%3A16x9%2F2026-12-14T162046Z-280028481-RC2S7PAHMV88-RTRMADP-3-G20-SUMMIT.jpg&q=75"></div><p align="center"><em>2026年12月14日，日本首相高市早苗、英国首相安迪·伯纳姆、中国国家主席习近平和美国总统唐纳德·特朗普，在位于佛罗里达州多拉尔（迈阿密郊区）的特朗普多拉尔国家度假村出席了二十国集团（G20）领导人峰会的全体会议。</em></p>
 
 2026年12月14日，日本首相高市早苗、英国首相安迪·伯纳姆、中国国家主席习近平和美国总统唐纳德·特朗普，在位于佛罗里达州多拉尔（迈阿密郊区）的特朗普多拉尔国家度假村出席了二十国集团（G20）领导人峰会的全体会议。 © via REUTERS - OLI SCARFF摄影
 
@@ -1344,13 +1344,13 @@ Germany's Chancellor Friedrich Merz speaks during a press conference at the Berl
 
 *2026-12-21 10:20｜更新：2026-12-21 11:36｜娜塔莎*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/cb393878-6fff-11ed-bdaa-005056bfb2b6/w:480/p:1x1/carre-3000-%E7%89%B9%E5%88%AB%E8%8A%82%E7%9B%AE-programmespecial.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fcb393878-6fff-11ed-bdaa-005056bfb2b6%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E7%2589%25B9%25E5%2588%25AB%25E8%258A%2582%25E7%259B%25AE-programmespecial.jpg&q=75"></div>
 
 发表时间： 21/12/2026 - 11:20
 
 澳大利亚籍华裔新闻主播成蕾，2020年8月在中国被拘押，经历超过三年的监禁生活，直到2023年10月获释并返回澳大利亚。 之后，她将这段经历写入回忆录《如果牆能说话：她在国安牢狱的1,154天》。这本书近期也推出了中文版。 上集，我们谈到她如何踏入新闻媒体，以及那三年多失去自由的日子。这一集，我们将继续与成蕾探讨中国媒体环境的变化、新闻自由空间的收窄，以及北京如何透过跨境镇压，持续影响她在海外的工作。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/77a6d930-fd32-11f1-884f-b345180e84f4/w:1024/p:16x9/AP26134094954003.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年4月29日，成蕾在澳大利亚墨尔本北墨尔本市政厅的“艺术之家”演出场馆内。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F77a6d930-fd32-11f1-884f-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP26134094954003.jpg&q=75"></div><p align="center"><em>2026年4月29日，成蕾在澳大利亚墨尔本北墨尔本市政厅的“艺术之家”演出场馆内。</em></p>
 
 2026年4月29日，成蕾在澳大利亚墨尔本北墨尔本市政厅的“艺术之家”演出场馆内。 AP Photo/Rod McGuirk - Rod McGuirk
 
@@ -1622,7 +1622,7 @@ Penguin keepers hand-feeding the gentoo chick (left) and Pascale, the rescued ro
 
 发表时间： 24/12/2026 - 15:23 更改时间： 24/12/2026 - 15:25
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/9b21245e-ffa5-11f1-aaa9-b345180e84f4/w:1024/p:16x9/AP23156128057444-1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>在这张由美国海军提供的照片中，2023年6月3日星期六，在台湾海峡，钟云号导弹驱逐舰（USS Chung-Hoon）目击一艘中国海军舰艇进行所谓“不安全”的机动动作，该中国海军舰艇突然横切美国驱逐舰航线，迫使美方舰艇减速以避免碰撞。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F9b21245e-ffa5-11f1-aaa9-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2FAP23156128057444-1.jpg&q=75"></div><p align="center"><em>在这张由美国海军提供的照片中，2023年6月3日星期六，在台湾海峡，钟云号导弹驱逐舰（USS Chung-Hoon）目击一艘中国海军舰艇进行所谓“不安全”的机动动作，该中国海军舰艇突然横切美国驱逐舰航线，迫使美方舰艇减速以避免碰撞。</em></p>
 
 在这张由美国海军提供的照片中，2023年6月3日星期六，在台湾海峡，钟云号导弹驱逐舰（USS Chung-Hoon）目击一艘中国海军舰艇进行所谓“不安全”的机动动作，该中国海军舰艇突然横切美国驱逐舰航线，迫使美方舰艇减速以避免碰撞。 © AP - Mass Communication Specialist 1st Class Andre T. Richard
 
@@ -1654,13 +1654,13 @@ Penguin keepers hand-feeding the gentoo chick (left) and Pascale, the rescued ro
 
 *2026-12-24 12:15｜更新：2026-12-24 12:15｜呢喃*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/34ff26ea-7001-11ed-93fb-005056a90284/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4-nouvellesimportantes.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75"></div>
 
 发表时间： 24/12/2026 - 13:15
 
 12月24日，由美国斡旋促成的俄乌首轮节日停火生效，美方同时启动监督机制，监测停火的执行情况。乌克兰方面提出，希望将目前为期48小时的停火，延长至覆盖整个两周节日，并进一步推动实现更长时间的停火。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/7abae8ce-ff93-11f1-b609-b345180e84f4/w:1024/p:16x9/2026-12-23T144024Z-1436638317-RC2V8MATGJLN-RTRMADP-3-IRAN-CRISIS-YEARENDER.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>乌克兰基辅，透过破碎的玻璃可以看到救援人员正在现场工作。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F7abae8ce-ff93-11f1-b609-b345180e84f4%2Fw%3A1024%2Fp%3A16x9%2F2026-12-23T144024Z-1436638317-RC2V8MATGJLN-RTRMADP-3-IRAN-CRISIS-YEARENDER.jpg&q=75"></div><p align="center"><em>乌克兰基辅，透过破碎的玻璃可以看到救援人员正在现场工作。</em></p>
 
 乌克兰基辅，透过破碎的玻璃可以看到救援人员正在现场工作。 © REUTERS - Alina Smutko摄影
 
@@ -1698,13 +1698,13 @@ Penguin keepers hand-feeding the gentoo chick (left) and Pascale, the rescued ro
 
 *2023-12-26 15:36｜林兰*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/34ff26ea-7001-11ed-93fb-005056a90284/w:480/p:1x1/carre-3000-%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4-nouvellesimportantes.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F34ff26ea-7001-11ed-93fb-005056a90284%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E8%25A6%2581%25E9%2597%25BB%25E8%25A7%25A3%25E8%25AF%25B4-nouvellesimportantes.jpg&q=75"></div>
 
 发表时间： 26/12/2023 - 16:36
 
 今天是中共已故领导人毛泽东诞辰130周年纪念日，中国官方隆重举行一系列纪念活动，官媒在纪念日前夕密集推出一系列出版物、文章、纪录影片，地方及民间也纷纷举办纪念研讨座谈等。分析认为，北京高层组织隆重纪念活动，也是为现实政治服务，包括维护中共总书记习近平在党中央的核心地位；法国中国问题专家分析习近平的做法，更多的是为了逐步打上自己的权力烙印，在毛泽东诞辰 130 周年之际，寻求在批评与尊重毛泽东遗产之间取得平衡。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/81ae23f8-a348-11ee-9d08-005056bfb2b6/w:1024/p:16x9/000_1197HN.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>北京一个市场上的毛泽东和习近平的肖像 2018年文档照片</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F81ae23f8-a348-11ee-9d08-005056bfb2b6%2Fw%3A1024%2Fp%3A16x9%2F000_1197HN.jpg&q=75"></div><p align="center"><em>北京一个市场上的毛泽东和习近平的肖像 2018年文档照片</em></p>
 
 北京一个市场上的毛泽东和习近平的肖像 2018年文档照片 © AFP / GREG BAKER
 
@@ -1736,7 +1736,7 @@ Penguin keepers hand-feeding the gentoo chick (left) and Pascale, the rescued ro
 
 以便在搜索结果中优先显示 RFI 的内容。
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/d9b7e97e-4c02-11ed-9e81-005056a90284/w:1024/p:16x9/M%C3%A9daillons%20Xi%20jinping%20dans%20une%20%C3%A9choppe%20de%20Kunming%20S%20Lagarde%20RFI%20.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>Médaillons Xi Jinping et Mao Zedong dans une boutique de souvenirs de Kunmung, au sud-ouest de la Chine.</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2Fd9b7e97e-4c02-11ed-9e81-005056a90284%2Fw%3A1024%2Fp%3A16x9%2FM%25C3%25A9daillons%2520Xi%2520jinping%2520dans%2520une%2520%25C3%25A9choppe%2520de%2520Kunming%2520S%2520Lagarde%2520RFI%2520.jpg&q=75"></div><p align="center"><em>Médaillons Xi Jinping et Mao Zedong dans une boutique de souvenirs de Kunmung, au sud-ouest de la Chine.</em></p>
 
 关于中国的报道图片 © RFI/Stéphane Largarde
 
@@ -1752,7 +1752,7 @@ Penguin keepers hand-feeding the gentoo chick (left) and Pascale, the rescued ro
 
 *2026-12-24 10:51｜更新：2026-12-24 10:55｜夏榕*
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/031d3934-6fff-11ed-95d1-005056a97e36/w:480/p:1x1/carre-3000-%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81-revuedepressefrancaise.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F031d3934-6fff-11ed-95d1-005056a97e36%2Fw%3A480%2Fp%3A1x1%2Fcarre-3000-%25E6%25B3%2595%25E5%259B%25BD%25E6%258A%25A5%25E7%25BA%25B8%25E6%2591%2598%25E8%25A6%2581-revuedepressefrancaise.jpg&q=75"></div>
 
 发表时间： 24/12/2026 - 11:51
 
@@ -1814,7 +1814,7 @@ Penguin keepers hand-feeding the gentoo chick (left) and Pascale, the rescued ro
 
 发表时间： 24/12/2026 - 10:41 更改时间： 24/12/2026 - 13:26
 
-<div align="center"><img src="https://i0.wp.com/s.rfi.fr/media/display/40de6370-ff7e-11f1-8715-93f4f5b28d02/w:1024/p:16x9/AP26348045537954.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2026年12月13日星期日，在佛罗里达州多拉尔举行的二十国集团（G20）峰会前夕，沙特阿拉伯国防大臣哈立德在特朗普多拉尔迈阿密高尔夫俱乐部与美国总统唐纳德·特朗普举行会晤。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fs.rfi.fr%2Fmedia%2Fdisplay%2F40de6370-ff7e-11f1-8715-93f4f5b28d02%2Fw%3A1024%2Fp%3A16x9%2FAP26348045537954.jpg&q=75"></div><p align="center"><em>2026年12月13日星期日，在佛罗里达州多拉尔举行的二十国集团（G20）峰会前夕，沙特阿拉伯国防大臣哈立德在特朗普多拉尔迈阿密高尔夫俱乐部与美国总统唐纳德·特朗普举行会晤。</em></p>
 
 2026年12月13日星期日，在佛罗里达州多拉尔举行的二十国集团（G20）峰会前夕，沙特阿拉伯国防大臣哈立德在特朗普多拉尔迈阿密高尔夫俱乐部与美国总统唐纳德·特朗普举行会晤。 AP Photo/Julia Demaree Nikhinson - Julia Demaree Nikhinson
 

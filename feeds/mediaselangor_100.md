@@ -2,7 +2,7 @@
 
 *2026-12-25 12:17｜马新社*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/996bbd7adbd02d8c8c8f485a849746f0.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>安华：严打舞弊与滥权 遏制公帑流失绝不妥协</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F996bbd7adbd02d8c8c8f485a849746f0.jpg&q=75"></div><p align="center"><em>安华：严打舞弊与滥权 遏制公帑流失绝不妥协</em></p>
 
 （浮罗交怡25日讯）首相拿督斯里安华警告将采取更严厉的行动，以打击任何一方涉及舞弊、造成公帑流失及滥用职权的行为。
 
@@ -30,9 +30,9 @@
 
 *2026-12-25 11:59｜马新社*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/56854dea4e27f824dd3c4b8a327c91c2.png?w=800&ssl=1&quality=75"></div><p align="center"><em>安华：元首谕令部长副部长留任 各方须积极响应</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F56854dea4e27f824dd3c4b8a327c91c2.png&q=75"></div><p align="center"><em>安华：元首谕令部长副部长留任 各方须积极响应</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/b1694998089fb34b81eba5241a2ad110.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fb1694998089fb34b81eba5241a2ad110.jpg&q=75"></div>
 
 （浮罗交怡25日讯）首相拿督斯里安华说，对于国家元首苏丹依布拉欣陛下 谕令现任部长和副部长 继续留任，各方必须以积极态度看待。
 
@@ -68,7 +68,7 @@
 
 *2026-12-25 11:36｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/03/d310822813ec25185c94be592e417b10.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>电商诈骗案首11个月捕4652人 受害者增三成至1.9万</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2Fd310822813ec25185c94be592e417b10.jpg&q=75"></div><p align="center"><em>电商诈骗案首11个月捕4652人 受害者增三成至1.9万</em></p>
 
 （莎阿南25日讯）电子商务诈骗活动猖獗，今年1月至11月共有4652人因涉及电商罪案被捕，受害人数更比去年增加30.6%。
 
@@ -96,7 +96,7 @@
 
 *2026-12-25 11:19｜马新社*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/a018e8cccc519593dbf645bbba9e7d5e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>安华提醒家长善用学校假期 陪伴孩子增进亲子关系</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2Fa018e8cccc519593dbf645bbba9e7d5e.jpg&q=75"></div><p align="center"><em>安华提醒家长善用学校假期 陪伴孩子增进亲子关系</em></p>
 
 （浮罗交怡25日讯）首相拿督斯里安华提醒家长善用学校假期，多花时间陪伴孩子，以增进亲子关系并塑造孩子的良好品格。
 
@@ -118,9 +118,9 @@
 
 *2026-12-25 10:58｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/6e4cdef12af5ca6673a290337b88b577.jpg?w=800&ssl=1&quality=45"></div><p align="center"><em>冷巴再也防洪奏效 2021年底起未发生水灾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2F6e4cdef12af5ca6673a290337b88b577.jpg&q=25"></div><p align="center"><em>冷巴再也防洪奏效 2021年底起未发生水灾</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/08c4cc70408c42d2b0af4e7990bca543.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F08c4cc70408c42d2b0af4e7990bca543.jpg&q=75"></div>
 
 （莎阿南25日讯）冷巴再也区州议员赛阿末指出，在其选区分阶段实施的防洪工程已凑效，自2021年底以来，当地未再发生严重的水灾事故。
 
@@ -148,7 +148,7 @@
 
 *2026-12-25 10:38｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/924dd65f9376e09ac65a64869d724225.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>凌晨参与演习不慎坠河 军人下落不明</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F924dd65f9376e09ac65a64869d724225.webp&q=75"></div><p align="center"><em>凌晨参与演习不慎坠河 军人下落不明</em></p>
 
 （吉隆坡25日讯）一名马来西亚陆军（TDM）今日凌晨约1时30分，在柔佛州的丹绒素里里（Tanjung Sedili）参与军事演习，并执行警戒任务期间不慎坠河，目前仍下落不明。
 
@@ -170,9 +170,9 @@
 
 *2026-12-25 10:18｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/d13ff00b4022d3f1fee69895be64b739.jpg?w=800&ssl=1&quality=65"></div><p align="center"><em>瓜冷夜市卫生与食物安全违规 43名小贩接罚单</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fd13ff00b4022d3f1fee69895be64b739.jpg&q=70"></div><p align="center"><em>瓜冷夜市卫生与食物安全违规 43名小贩接罚单</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/62990ba93f4dc732af6112019ac11e18.jpg?w=800&ssl=1&quality=60"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F62990ba93f4dc732af6112019ac11e18.jpg&q=50"></div>
 
 （莎阿南25日讯）瓜拉冷岳县夜市小贩因违反多项卫生及食品安全条例，遭地方政府开出43张违例通知。
 
@@ -196,7 +196,7 @@
 
 *2026-12-25 10:01｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/5bbcfefa5fd4cdb4548f6c496eec5285.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>电缆被偷酿ECRL服务受影响 幸已恢复运作</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F5bbcfefa5fd4cdb4548f6c496eec5285.jpg&q=75"></div><p align="center"><em>电缆被偷酿ECRL服务受影响 幸已恢复运作</em></p>
 
 （吉隆坡25日讯）东海岸铁路（ECRL）文冬至马兰路段，今日因发生电缆盗窃事件导致列车服务一度受阻，所幸目前已恢复运作。
 
@@ -222,7 +222,7 @@ EOSB也针对列车服务受干扰期间对乘客带来的不便致歉，并感�
 
 51岁妇女被发现腰间绑着水泥桶浮尸河中的命案，死者32岁儿子日前被捕后，即日起被延扣7天，以协助调查。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/10d25e516860d9ef1cdd0929e4778f72.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>妇女浮尸命案 死者儿子今起延扣7天</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2F10d25e516860d9ef1cdd0929e4778f72.webp&q=75"></div><p align="center"><em>妇女浮尸命案 死者儿子今起延扣7天</em></p>
 
 （莎阿南25日讯）51岁妇女被发现腰间绑着水泥桶浮尸河中的命案，死者日前被捕后，即日起被延扣7天，以协助调查。
 
@@ -252,7 +252,7 @@ EOSB也针对列车服务受干扰期间对乘客带来的不便致歉，并感�
 
 南北大道（PLUS）第265.7公里处，即美诺拉隧道通往怡保方向的路段，今早发生一起涉及两辆拖格罗里的交通事故，导致南下方向出现长达20公里的车龙。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/03/74e3af9d9fb63bc7929065a64a72c29d.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>南北大道今晨发生罗里相撞 南下方向现20公里车龙</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2F74e3af9d9fb63bc7929065a64a72c29d.jpg&q=75"></div><p align="center"><em>南北大道今晨发生罗里相撞 南下方向现20公里车龙</em></p>
 
 （怡保25日讯）南北大道（PLUS）第265.7公里处，即美诺拉隧道（Terowong Menora）通往怡保方向的路段，今早发生一起涉及两辆拖格罗里的交通事故，导致南下方向出现长达20公里的车龙。
 
@@ -276,7 +276,7 @@ EOSB也针对列车服务受干扰期间对乘客带来的不便致歉，并感�
 
 *2026-12-25 09:12｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/04/f8591c8524946708169c80662411bc96.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>圣诞节遇持续降雨 雪隆与9州属料有雨至7pm</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F04%2Ff8591c8524946708169c80662411bc96.webp&q=75"></div><p align="center"><em>圣诞节遇持续降雨 雪隆与9州属料有雨至7pm</em></p>
 
 （莎阿南25日讯）圣诞节遇持续降雨！全国10个州属，包括雪兰莪、吉隆坡和布城皆预计将出现雷雨天气，直至今日晚上7时。
 
@@ -296,7 +296,7 @@ EOSB也针对列车服务受干扰期间对乘客带来的不便致歉，并感�
 
 *2026-12-25 08:58｜马新社*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/089a0985cad3d8e8fd7ec5938da4c83f.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>仍获大部分议员支持 安华：没理由解散国会</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F089a0985cad3d8e8fd7ec5938da4c83f.jpg&q=75"></div><p align="center"><em>仍获大部分议员支持 安华：没理由解散国会</em></p>
 
 （浮罗交怡25日讯）首相拿督斯里安华强调，鉴于昌明政府仍获得 大部分国会议员 的力挺，因此没有必要在现阶段解散国会。
 
@@ -332,9 +332,9 @@ EOSB也针对列车服务受干扰期间对乘客带来的不便致歉，并感�
 
 巴生中路甘榜布迪曼米斯甘路一间民宅前方今日早上发生土崩，估计崩塌高度约100尺，所幸没有造成人命伤亡，也未损坏附近建筑物。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ede05171f7f43f889c7365e0c11b1d2c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>甘榜布迪曼民宅前发生土崩 消拯队伍到场检查安全</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fede05171f7f43f889c7365e0c11b1d2c.jpg&q=75"></div><p align="center"><em>甘榜布迪曼民宅前发生土崩 消拯队伍到场检查安全</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/227750572714dc1f47b73def52767ab3.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F227750572714dc1f47b73def52767ab3.jpg&q=70"></div>
 
 （莎阿南25日讯）巴生中路甘榜布迪曼（Kampung Budiman）米斯甘路（Jalan Miskam）一间民宅前方今日早上发生土崩，估计崩塌高度约100尺，所幸没有造成人命伤亡，也未损坏附近建筑物。
 
@@ -354,7 +354,7 @@ EOSB也针对列车服务受干扰期间对乘客带来的不便致歉，并感�
 
 *2026-12-25 08:43｜马新社*
 
-<div align="center"><img src="https://i0.wp.com/selangorjournal.my/wp-content/uploads/2023/04/FW1289833_PTJ35_27022023_KLIA.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>内政部元旦推外籍人士数码身份 MyNIISe原用户无需重新注册</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorjournal.my%2Fwp-content%2Fuploads%2F2023%2F04%2FFW1289833_PTJ35_27022023_KLIA.jpg&q=75"></div><p align="center"><em>内政部元旦推外籍人士数码身份 MyNIISe原用户无需重新注册</em></p>
 
 （布城25日讯）内政部将从明年1月1日起推介外籍人士数码身份（FDID），为国家综合移民系统（MyNIISe）应用程序的非公民用户提供数码身份验证机制。
 
@@ -384,7 +384,7 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 *2026-12-25 08:13｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/0285e1cf2d5b0728ff5e19e0bf9f283e.png?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州6县发布恶劣天气预警 雷雨强风持续至下午5时</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F0285e1cf2d5b0728ff5e19e0bf9f283e.png&q=75"></div><p align="center"><em>雪州6县发布恶劣天气预警 雷雨强风持续至下午5时</em></p>
 
 （莎阿南12日讯）马来西亚气象局预测，雪兰莪州6个县属将出现雷暴、豪雨及强风天气，预料持续至下午5时。
 
@@ -402,9 +402,9 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 雪邦市议会计划在赛城开发数码孪生城市系统，预计有助应对城市发展所面对的挑战，包括水灾问题。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/c9751c74ea6ccb5e24e381e29f60fb69.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>赛城引入数码孪生城市系统 协助预测低洼地区水位变化</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fc9751c74ea6ccb5e24e381e29f60fb69.jpg&q=75"></div><p align="center"><em>赛城引入数码孪生城市系统 协助预测低洼地区水位变化</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/da2d774f58f69c5977b0e48fa3c48c30.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fda2d774f58f69c5977b0e48fa3c48c30.jpg&q=75"></div>
 
 （莎阿南25日讯）雪邦市议会计划在赛城（Cyberjaya）开发数码孪生城市系统 （Sistem bandar kembar digital） ，预计有助应对城市发展所面对的挑战，包括水灾问题。
 
@@ -434,7 +434,7 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 *2026-12-25 07:59｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2021/07/52123c09fb5f0f1d311349233cda2938.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>网传14岁病患治疗质量受损 卫生局：院方已提供全面治疗</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2021%2F07%2F52123c09fb5f0f1d311349233cda2938.jpg&q=75"></div><p align="center"><em>网传14岁病患治疗质量受损 卫生局：院方已提供全面治疗</em></p>
 
 （莎阿南25日讯）针对社交媒体流传，有关士拉央医院一名14岁少年病患治疗质量受损的事件，雪兰莪州卫生局今日发文告澄清，院方一直为病患提供全面治疗与严密监护，敦促外界勿做任何未经证实的揣测。
 
@@ -466,9 +466,9 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 *2026-12-25 07:37｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/913abee61b1df9896eaad70a68031b2c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪移民局突袭龙溪2员工宿舍 揭多项违规捕3外籍男</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F913abee61b1df9896eaad70a68031b2c.jpg&q=75"></div><p align="center"><em>雪移民局突袭龙溪2员工宿舍 揭多项违规捕3外籍男</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/f7ee8e3e448b8f8c73a6ff4466189291.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff7ee8e3e448b8f8c73a6ff4466189291.jpg&q=75"></div>
 
 （莎阿南25日讯）雪兰莪州移民局（JIM）日前在龙溪的甘榜武吉达玛（Kampung Bukit Damar）两处员工宿舍，展开联合执法行动时揭发多项违规行为，共逮捕3名孟加拉籍男子。
 
@@ -504,7 +504,7 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 *2026-12-25 07:21｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/44f707f05e77eb3807a089e721fa1dc8.png?w=800&ssl=1&quality=75"></div><p align="center"><em>轿车与罗里平安夜相撞 2女子与罗里司机受重伤</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F44f707f05e77eb3807a089e721fa1dc8.png&q=75"></div><p align="center"><em>轿车与罗里平安夜相撞 2女子与罗里司机受重伤</em></p>
 
 （鹅唛25日讯）加叻大道于平安夜发生严重车祸，一辆轿车与罗里相撞，导致2名女子和受困的罗里司机身受重伤，另一名女子则蒙受轻伤。
 
@@ -528,7 +528,7 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 *2026-12-25 06:57｜马新社*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/1c8170162ffea1d3945d1c7f2c5d9ae1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>巴基斯坦葬礼遇袭至少27死 安华敦促将涉案者绳之以法</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F1c8170162ffea1d3945d1c7f2c5d9ae1.jpg&q=75"></div><p align="center"><em>巴基斯坦葬礼遇袭至少27死 安华敦促将涉案者绳之以法</em></p>
 
 （吉隆坡25日讯）首相拿督斯里安华指出，马来西亚强烈谴责发生在巴基斯坦西北部一场葬礼的自杀式炸弹袭击事件，并敦促将涉案者绳之以法。
 
@@ -554,7 +554,7 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 *2026-12-25 06:42｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/2cb75eefb65cdaa8fd36169ee3ea01e1.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>安邦发生“拖车纠纷” 男子被5拖车员殴打</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2F2cb75eefb65cdaa8fd36169ee3ea01e1.webp&q=75"></div><p align="center"><em>安邦发生“拖车纠纷” 男子被5拖车员殴打</em></p>
 
 （安邦再也25日讯）第二中环公路的安邦莲花超市附近，日前发生“拖车纠纷”，一名男子疑因拖欠车贷而与5名拖车员发生肢体冲突，期间更被围殴至受伤。
 
@@ -564,7 +564,7 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 “经调查，相信这起事件与事主拖欠车贷长达3个月有关，据悉事主此前曾通过所谓的‘续供’安排，将车辆交由另一人接手偿还贷款，惟有关安排疑引发后续纠纷。”
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/808f5c34b635cb69091168d939fb2133.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F808f5c34b635cb69091168d939fb2133.png&q=75"></div>
 
 凯鲁表示，警方发现，事发过程被拍下并于12月24日晚上9时05分，在Threads上广为流传而引发关注，目前警方已援引刑事法典第147条文（骚乱）、第427条文（蓄意破坏）及第379A条文（偷窃机动车辆），展开调查。
 
@@ -582,7 +582,7 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 *2026-12-25 06:24｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/03/81a510ddd2eb654b58dd13d47c8d576a.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>主妇误信兼职骗局 痛失逾8万令吉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2F81a510ddd2eb654b58dd13d47c8d576a.jpg&q=75"></div><p align="center"><em>主妇误信兼职骗局 痛失逾8万令吉</em></p>
 
 （瓜拉登嘉楼25日讯）又是招聘骗局！一名家庭主妇误坠线上兼职招聘诈骗圈套，白白损失逾8万令吉。
 
@@ -606,7 +606,7 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 *2026-12-25 06:01｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/924dd65f9376e09ac65a64869d724225.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>男子外出洗船失踪 今晨被发现溺毙亡</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F924dd65f9376e09ac65a64869d724225.webp&q=75"></div><p align="center"><em>男子外出洗船失踪 今晨被发现溺毙亡</em></p>
 
 （龙运25日讯）一名男子于本周二（22日）离家后失踪，今晨被发现在甘榜遮莫（Kampung Chemuak）附近的龙运河，溺毙身亡。
 
@@ -628,7 +628,7 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 *2026-12-25 05:25｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/ebe23f02c20c9656858e4b1260eab731.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>骑车期间失控撞路牌电线杆 14岁男学生魂断公路</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Febe23f02c20c9656858e4b1260eab731.webp&q=75"></div><p align="center"><em>骑车期间失控撞路牌电线杆 14岁男学生魂断公路</em></p>
 
 （登嘉楼25日讯）士兆班达柏迈苏里（Bandar Permaisuri）昨日（24日）发生一起夺命车祸，一名14岁男中学生骑摩托车时，疑失控翻覆并撞上路牌和电线杆，不幸伤重毙命。
 
@@ -688,7 +688,7 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 *2026-12-25 04:21｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/08/d346911e41690e7ccc3096340f78bde0.png?w=800&ssl=1&quality=75"></div><p align="center"><em>又是假冒警员控洗黑钱骗局 退休人士被骗逾49万</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F08%2Fd346911e41690e7ccc3096340f78bde0.png&q=75"></div><p align="center"><em>又是假冒警员控洗黑钱骗局 退休人士被骗逾49万</em></p>
 
 （莎阿南25日讯）一名曾在政府关联公司（GLC）就职的退休人士，被冒充警员的诈骗集团以涉嫌洗黑钱为由诈骗，最终损失49万3996令吉。
 
@@ -712,7 +712,7 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 *2026-12-25 05:42｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/9a0066700d1f6c2da16d2cd4428b4767.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪苏丹伉俪祝贺圣诞快乐 吁民续加强团结</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F9a0066700d1f6c2da16d2cd4428b4767.jpg&q=75"></div><p align="center"><em>雪苏丹伉俪祝贺圣诞快乐 吁民续加强团结</em></p>
 
 （莎阿南25日讯）雪兰莪苏丹沙拉夫丁殿下与苏丹后东姑诺拉希金配合圣诞节，呼吁全体人民继续加强团结，巩固多元种族和宗教社会的和谐关系。
 
@@ -776,9 +776,9 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 *2026-12-25 03:01｜Nadhirah Fattah*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/b78e4b977cb1a8eaa1a0c7054636e0d6.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州拟增建30公里人行道 每2至3个月监督工程进展</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2Fb78e4b977cb1a8eaa1a0c7054636e0d6.jpg&q=75"></div><p align="center"><em>雪州拟增建30公里人行道 每2至3个月监督工程进展</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/a81be2196171c1cc8038e4d302144c2d.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fa81be2196171c1cc8038e4d302144c2d.jpg&q=75"></div>
 
 （莎阿南25日讯）雪兰莪州政府目前正规划建设长达30公里的人行道设施，并将每隔2、3个月召开会议，密切监督及维护相关设施，确保为公众创造更多出行便利。
 
@@ -792,7 +792,7 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 据悉，截至目前，雪州已拥有总长87公里的人行道，另有30公里的人行道正在规划中，以方便居民出行，预计到2027年中，将有更多新的人行道竣工，惟部分路段仍需更多时间才能完成。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/07/bca77fca513c2f31725c7cacebda0410.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F07%2Fbca77fca513c2f31725c7cacebda0410.jpg&q=75"></div>
 
 然而，工程的竣工速度并非唯一考量，施工质量仍是首要重点，以确保工程不会草率进行或敷衍了事。
 
@@ -812,11 +812,11 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 *2026-12-25 02:45｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/9a7f38eeaadadbde9dc1bd4b9329ad91.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>武吉拉惹路口沟渠遭乱丢垃圾 恐阻碍排水酿水灾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F9a7f38eeaadadbde9dc1bd4b9329ad91.jpg&q=75"></div><p align="center"><em>武吉拉惹路口沟渠遭乱丢垃圾 恐阻碍排水酿水灾</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/0bbfaa5510de93a7fefcabb3b64a3048.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F0bbfaa5510de93a7fefcabb3b64a3048.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/754d36221850673f047f69c18bf675cd.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F754d36221850673f047f69c18bf675cd.jpg&q=75"></div>
 
 （莎阿南24日讯）巴生武吉拉惹路口靠近永旺购物中心（AEON Bukit Raja）的路旁沟渠遭人乱丢垃圾，可能影响排水系统运作，增加发生闪电水灾的风险。
 
@@ -838,9 +838,9 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 *2026-12-25 02:23｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/abf7aa353634287bdb27d6739dc820b6.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州卫生局突检瓜冷建筑工地 起获疑未注册药物</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fabf7aa353634287bdb27d6739dc820b6.jpg&q=75"></div><p align="center"><em>雪州卫生局突检瓜冷建筑工地 起获疑未注册药物</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/f8591fd80e29b3fc22ee14a6b245376f.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff8591fd80e29b3fc22ee14a6b245376f.jpg&q=75"></div>
 
 （莎阿南24日讯）雪兰莪州卫生局（JKNS）于12月18日联合执法行动中，在瓜拉冷岳一处建筑工地起获疑未向卫生部注册的药物产品。
 
@@ -864,7 +864,7 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 *2026-12-25 02:04｜Nadiah Zamlus*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/d0e37ee599a221e0fb16d0e4c7868e13.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>拨逾2亿提升81.48公里海岸防洪堤 中央·州政府携手防灾</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2Fd0e37ee599a221e0fb16d0e4c7868e13.jpg&q=75"></div><p align="center"><em>拨逾2亿提升81.48公里海岸防洪堤 中央·州政府携手防灾</em></p>
 
 （莎阿南25日讯）为有效降低沿海地区的水灾发生问题，截至目前，雪兰莪州共展开26项、总长81.48公里的海岸防洪堤提升工程，涉及拨款超过2亿3200万令吉。
 
@@ -892,7 +892,7 @@ FDID是根据非公民的生物识别资料生成的个人专属识别码，用�
 
 *2026-12-25 01:29｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/599b832fb37a152113f846caabb79422.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>MPAJ提升AU2美食中心 打造更整洁舒适用餐环境</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F599b832fb37a152113f846caabb79422.jpg&q=75"></div><p align="center"><em>MPAJ提升AU2美食中心 打造更整洁舒适用餐环境</em></p>
 
 （莎阿南24日讯）安邦再也市议会（MPAJ）已于9月25日完成乌鲁冷岳AU2（联邦土地发展局）美食中心的基础设施提升工程，耗资48万5680令吉。
 
@@ -916,11 +916,11 @@ MPAJ表示，工程旨在提升排水系统效率、改善基础设施，并建�
 
 REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房产更具吸引力，并带动商业活动。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/bd8e9be0596c63c51f34624d939b536b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>LRT3带动沿线产业价值 莎阿南巴生房产更具吸引力</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fbd8e9be0596c63c51f34624d939b536b.jpg&q=75"></div><p align="center"><em>LRT3带动沿线产业价值 莎阿南巴生房产更具吸引力</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/4370b638865d8175b5a0c94d717209e6.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F4370b638865d8175b5a0c94d717209e6.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/05/e680370f5d12bc7126b2e1e18a405397.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F05%2Fe680370f5d12bc7126b2e1e18a405397.jpg&q=75"></div>
 
 （八打灵再也25日讯）马来西亚房地产发展商公会（REHDA）指出，莎阿南 轻快铁第三路线 （LRT3）投入运作后，预计将提升沿线地区的产业价值，并通过改善公共交通便利性，带动当地商业活动。
 
@@ -938,7 +938,7 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 他是在回应LRT3对产业增值及生活成本的潜在影响时，发表上述看法。有关课题也涉及民众对房屋负担能力，以及现有居民可能被迫迁离的担忧。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/d6dea63cda248d12d9aa948c48495661.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2Fd6dea63cda248d12d9aa948c48495661.jpg&q=75"></div>
 
 莎阿南线于 6月29日投入运作 ，连接巴生佐汉斯迪亚（Johan Setia）与八打灵再也万达镇（Bandar Utama）。
 
@@ -962,7 +962,7 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 *2026-12-24 12:36｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2021/09/4c9098f15ae08b8a1ffff1edfca18c35.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>加埔小河超危险水平 另5监测站达警戒</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2021%2F09%2F4c9098f15ae08b8a1ffff1edfca18c35.jpg&q=75"></div><p align="center"><em>加埔小河超危险水平 另5监测站达警戒</em></p>
 
 （莎阿南24日讯）截至今日傍晚6时30分，雪兰莪州有一个河流监测站的水位超过危险水平，另有5个监测站达到警戒水平。
 
@@ -990,9 +990,9 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 *2026-12-24 11:00｜Nadhirah Fattah*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/03/d224e966ce13086389ead263a4236bae.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州拨600万派佳节购物券 农历新年申请开放至1月初</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F03%2Fd224e966ce13086389ead263a4236bae.jpg&q=75"></div><p align="center"><em>雪州拨600万派佳节购物券 农历新年申请开放至1月初</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/10/cf0524fd8f7361244e9a36421a83402d.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F10%2Fcf0524fd8f7361244e9a36421a83402d.jpg&q=75"></div>
 
 （莎阿南24日讯）雪兰莪州政府拨款600万令吉，推行2027年“佳节购物券”（Baucar Jom Shopping），协助减轻人民在主要节庆期间的生活负担。
 
@@ -1022,7 +1022,7 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 *2026-12-24 10:48｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/06/78d14807eaacdaaaef367fc94986ae96.png?w=800&ssl=1&quality=75"></div><p align="center"><em>11岁男童陪家人登山滑倒 获消拯员救援送医</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F06%2F78d14807eaacdaaaef367fc94986ae96.png&q=75"></div><p align="center"><em>11岁男童陪家人登山滑倒 获消拯员救援送医</em></p>
 
 （莎阿南24日讯）一名11岁男童今早在实达阿南（Setia Alam）莎阿南社区森林（Hutan Komuniti Shah Alam）登山时不慎滑倒，导致右脚踝受伤，随后由雪兰莪消拯局队伍救下山。
 
@@ -1042,11 +1042,11 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 *2026-12-24 09:18｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/9346af75ec5b505007a09d3f37543cbf.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>金銮防洪工程拨款1454万 黄思汉：持续改善仍受水灾影响地区</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F9346af75ec5b505007a09d3f37543cbf.jpg&q=75"></div><p align="center"><em>金銮防洪工程拨款1454万 黄思汉：持续改善仍受水灾影响地区</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/f861cf299be9c3e53881b78354760a5f.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Ff861cf299be9c3e53881b78354760a5f.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/bc0814592da455f1a0ffdff66f747d0e.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2Fbc0814592da455f1a0ffdff66f747d0e.jpg&q=75"></div>
 
 （莎阿南24日讯）尽管金銮自2024年以来已落实多项防洪工程，拨款累计达1454万令吉，但当地水灾问题仍将持续受到关注，尤其是居民依然受水患影响的地区。
 
@@ -1056,7 +1056,7 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 “尽管我们已经付出许多努力，但我不希望以拨款数字和工程清单作为掩饰。只要仍有居民受到影响，防洪工作就必须继续。”
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/11/7fe6271261f17662ba70717d6ec25269.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F11%2F7fe6271261f17662ba70717d6ec25269.jpg&q=75"></div>
 
 他说，金銮多年来持续加强排水系统及防洪设施，目前已投入运作的防洪系统包括白蒲大道（LDP）、IOI蒲种购物广场、蒲种英达1区及蒲种英达2/6区。
 
@@ -1080,7 +1080,7 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 *2026-12-24 08:47｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/30b0b35940869db1ab9ec21d5f7f4ef2.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>甲洞卫星市工厂大火浓烟冲天 9辆消防车到场灌救</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F30b0b35940869db1ab9ec21d5f7f4ef2.jpg&q=75"></div><p align="center"><em>甲洞卫星市工厂大火浓烟冲天 9辆消防车到场灌救</em></p>
 
 （莎阿南24日讯）吉隆坡甲洞卫星市一间工厂今日下午约2时发生火患，现场冒出大量黑色浓烟，远至吉隆坡市中心也能清楚看见。
 
@@ -1104,13 +1104,13 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 梳邦再也市政厅与沙登警区总部突击检查史里肯邦安一间商业单位，因外籍员工销售酒类违反执照规定，开罚并充公商品及执照。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/c4953116034d232500657086adf0d0c3.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>MBSJ与沙登警方突击 违规业者被充公商品及执照</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2Fc4953116034d232500657086adf0d0c3.jpg&q=75"></div><p align="center"><em>MBSJ与沙登警方突击 违规业者被充公商品及执照</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/6d25afeadd5d4325c9fba6f431ac16c2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F6d25afeadd5d4325c9fba6f431ac16c2.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/170213e83f87648326f2122c70e60b54.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F170213e83f87648326f2122c70e60b54.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/12/1d49ee174fc320f98a2cd42cd3c6513c.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F12%2F1d49ee174fc320f98a2cd42cd3c6513c.jpg&q=75"></div>
 
 （莎阿南24日讯）梳邦再也市政厅（MBSJ）联手沙登警区总部，于2026年12月23日突击检查史里肯邦安一间商业单位，并因业者违反营业执照规定，开出罚款通知书，充公相关商品及吊销营业执照。
 
@@ -1126,11 +1126,11 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 *2025-12-04 00:30｜雪兰莪媒体团队*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/11/f5b9afef4fac53284785ec2276a6fcc4.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>我们的雪州救护车 为B40群开出的生命之车</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F11%2Ff5b9afef4fac53284785ec2276a6fcc4.jpg&q=75"></div><p align="center"><em>我们的雪州救护车 为B40群开出的生命之车</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/11/3cca6245210a80f38e4fb8e1af6b58e1.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F11%2F3cca6245210a80f38e4fb8e1af6b58e1.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/11/30fe1c8a740d57ff60bb87df8cb1a6ea.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F11%2F30fe1c8a740d57ff60bb87df8cb1a6ea.png&q=75"></div>
 
 当病痛来袭，能否及时送医，往往决定了生与死的距离。对低收入群体（B40）而言，这段距离，过去有时太昂贵、太遥远。如今，一项称为 “我们的雪兰莪救护车”（Ambulans Kita Selangor） 的计划，正为他们拉近这段生与死之间的距离。
 
@@ -1162,7 +1162,7 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 *2025-10-21 06:00｜Anna Farina Abdul Rauf*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2022/11/8cd3e03293bae300ef73f210f415636e.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>建好屋、救烂尾、提品质 雪州三大行动打造宜居家园</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2022%2F11%2F8cd3e03293bae300ef73f210f415636e.jpg&q=75"></div><p align="center"><em>建好屋、救烂尾、提品质 雪州三大行动打造宜居家园</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2021%2F09%2F07e760f5b2bdefa8867dcce03bff5c2e.jpg&q=75"></div>
 
@@ -1184,7 +1184,7 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 柏汉阿曼指出，租屋计划让年轻家庭能在租赁期间累积储蓄与稳定财务，为未来的购屋计划打好基础。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/04/dcb748b9015e9511cd62a8e321bc681d.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F04%2Fdcb748b9015e9511cd62a8e321bc681d.jpg&q=75"></div>
 
 雪州政府同样重视搁置房屋计划，以让成千上万的购屋者摆脱“有家却住不得”的困境。
 
@@ -1200,7 +1200,7 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 “别看只是修电梯或水塔，这些维修对居民意义重大。它不仅改善居住条件，也重建大众对公共住宅的信心。”
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/d12c20dcc14516804e9f8cd490138b67.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fd12c20dcc14516804e9f8cd490138b67.jpg&q=75"></div>
 
 州政府另一重点是加快分层地契发放进程，以解决长期拖延的房产持有权问题。
 
@@ -1224,7 +1224,7 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F0b559c2914aeb8cbd68f9e82a9190948.jpg&q=75"></div><p align="center"><em>雪州心脏治疗援助计划 守护人民的“心跳声”</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/7329acf05a6fb603bf8cc522623bc10f.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F7329acf05a6fb603bf8cc522623bc10f.png&q=75"></div>
 
 心脏病是马来西亚长期以来的“头号杀手”。根据马来西亚统计局数据，单在2021年，全国便有多达1万8515人死于心脏病，连续二十余年稳居主要死因榜首。
 
@@ -1254,7 +1254,7 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 Ø 在雪兰莪出生，或已在雪州定居至少10年
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/8f821797b2b5d86c4b154ad34db55022.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F8f821797b2b5d86c4b154ad34db55022.jpg&q=75"></div>
 
 来自万挠的男童莫哈末达尼斯，自幼患有天生性心脏瓣膜缺陷，稍作走动即喘不过气。
 
@@ -1262,7 +1262,7 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 母亲玛雅莎丽满怀感激地说：“若无这项计划，我们根本无力负担这笔医药费。”
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/ef606a530b05894837787e72f072d843.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2Fef606a530b05894837787e72f072d843.jpg&q=75"></div>
 
 来自万挠的男子张运清（53岁），因左侧心脏瓣膜严重受损，一度因排队久、无力承担手术费而错失最佳治疗时机。
 
@@ -1278,9 +1278,9 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 *2026-01-15 01:00｜Yasmin Ramlan*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/11/693c64f15206caf0bf8895a54f0990be.png?w=800&ssl=1&quality=75"></div><p align="center"><em>【选区重划专题一】高人口选区议员促重划选区 指“票少资源多、票多却吃亏”不公</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F11%2F693c64f15206caf0bf8895a54f0990be.png&q=75"></div><p align="center"><em>【选区重划专题一】高人口选区议员促重划选区 指“票少资源多、票多却吃亏”不公</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/2a6528e39a6feb0c6d615dff0137caf9.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F2a6528e39a6feb0c6d615dff0137caf9.png&q=75"></div>
 
 （莎阿南15日讯） 随着8年一轮的选区重新划分周期将于今年3月届满，雪兰莪多个高人口选区的国州议员呼吁当局尽快检讨选区划分，以确保“票票等值”的民主原则真正落实，让选民获得更公平的政治代表权。
 
@@ -1292,7 +1292,7 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 “像巴生这样的选区，选民人数远高于许多其他选区，却同样只由一名国会议员代表。这种不平衡不仅削弱选民的声音，也让高人口选区的议员承担过重的服务压力。”
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/cd93316031a2183b3be18f0343d78105.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2Fcd93316031a2183b3be18f0343d78105.jpg&q=75"></div>
 
 甘纳峇迪劳指出，大型选区对服务体系的冲击最为明显，议员及其团队往往难以应付源源不断的求助与投诉。
 
@@ -1306,7 +1306,7 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 他说，选区划分原则包括在选民人数、选举管理效率及投票便利性之间取得平衡，同时也会考量选民密度与增长、地理与地形条件、发展空间、基础设施，以及选民获取民选代表服务的便利程度等因素。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/418e93d7d002df847b44a31049e6a0eb.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F418e93d7d002df847b44a31049e6a0eb.jpg&q=75"></div>
 
 加影区州议员张睷洋指出，随着人口快速增长及城市发展不均，选区重划对于确保选民获得公平与有效的代表性越来越重要。
 
@@ -1344,11 +1344,11 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 作为我国的新兴行业，陪诊员在实际服务过程中，面对的挑战不仅限于协助挂号或推轮椅。他们更需要在医疗流程、家属沟通以及制度尚待完善的环境中灵活应对，承担着外界不易察觉的责任与压力。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/c9fbd76162535b9cbf6dfe53c027be43.png?w=800&ssl=1&quality=75"></div><p align="center"><em>夹缝中的新角色：陪诊员的多重职责与挑战</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2Fc9fbd76162535b9cbf6dfe53c027be43.png&q=75"></div><p align="center"><em>夹缝中的新角色：陪诊员的多重职责与挑战</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/109360acbd296505f92eb230cdef27a1.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F109360acbd296505f92eb230cdef27a1.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/97442bbbd3085958c41c9cf9e8ecad1e.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F97442bbbd3085958c41c9cf9e8ecad1e.png&q=75"></div>
 
 随着陪诊服务在我国医疗体系中兴起，这一新兴行业的现实面貌也逐步浮现。陪诊员在实际服务过程中，面对的挑战并不仅限于协助挂号或推轮椅，更需要在医疗流程、家属沟通以及制度尚待完善的环境中灵活应对，承担着外界不易察觉的责任与压力。
 
@@ -1366,7 +1366,7 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 “老人有权获得适当的医疗照护，也需要被尊重其意愿。”
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/495738d47a71929dfe645099d24c5a84.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F495738d47a71929dfe645099d24c5a84.png&q=75"></div>
 
 陪诊员陈运光分享，自己曾陪同一名40多岁的单身女子到医院看诊，却因对方手臂出现瘀青，被医生误以为遭受家暴，自己一度被当成施暴者。
 
@@ -1402,15 +1402,15 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 医院，是见证生老病死的地方。在忙碌的走廊、弥漫药水味的病房与紧张的诊间里，除了病容憔悴的患者与为手续奔波的家属，还有一群低调的守护者——陪诊员。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/5e11c6a016504abbbedd087320d7b0dd.png?w=800&ssl=1&quality=75"></div><p align="center"><em>在医院走廊守护尊严：带你认识陪诊员</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F5e11c6a016504abbbedd087320d7b0dd.png&q=75"></div><p align="center"><em>在医院走廊守护尊严：带你认识陪诊员</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/effe3555638384bfcf8376b3449a0f79.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2Feffe3555638384bfcf8376b3449a0f79.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/9a382160cf62cbf11f2309e8902b88d0.png?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F9a382160cf62cbf11f2309e8902b88d0.png&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2Fc35bbff52fb50f2b0946d2b1d8dd1c16.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2026/01/495738d47a71929dfe645099d24c5a84.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2026%2F01%2F495738d47a71929dfe645099d24c5a84.png&q=75"></div>
 
 在忙碌的走廊、弥漫药水味的病房与紧张的诊间里，除了病容憔悴的患者与为手续奔波的家属，还有一群低调却不可或缺的身影——他们协助挂号、领取药物、陪同看诊、耐心转述医生的说明，甚至在危急时刻替患者作出关键沟通。
 
@@ -1464,11 +1464,11 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 *2025-12-10 00:30｜张语萱*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/3931e6b7f05bba6e983738bdf853113a.png?w=800&ssl=1&quality=75"></div><p align="center"><em>【驶向世界的巴生港3/3】跻身全球十大最繁忙港口 巴生港须三大关键稳住领先地位</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F3931e6b7f05bba6e983738bdf853113a.png&q=75"></div><p align="center"><em>【驶向世界的巴生港3/3】跻身全球十大最繁忙港口 巴生港须三大关键稳住领先地位</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/cf9cdfe959502f18b4b701f7ab0102b2.jpg?w=800&ssl=1&quality=55"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fcf9cdfe959502f18b4b701f7ab0102b2.jpg&q=55"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/ca8f95b4fdb68b7d79777c9d662675aa.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fca8f95b4fdb68b7d79777c9d662675aa.png&q=75"></div>
 
 （莎阿南10日讯） 巴生港口成功跻身全球十大最繁忙港口，但业界提醒，真正的挑战才刚开始；政府必须在人才、基建与规划三方面同步发力，才能稳住领先地位。
 
@@ -1480,7 +1480,7 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 “不过，我们必须谨慎看待相关排名。事实上，巴生港与排名第11位的荷兰鹿特丹港之间，仅相差82万5000个标准集装箱（TEU），而香港也紧随其后，整体竞争仍然十分激烈。”
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/c184eb069c1fafb7ef32dddd1a138184.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fc184eb069c1fafb7ef32dddd1a138184.jpg&q=75"></div>
 
 谢汉廷指出，自2021年以来，全球港口运作接连受到新冠疫情、地缘政治紧张局势及关税政策变化等多重因素冲击，这些变数为港口营运带来正面与负面并存的影响。
 
@@ -1536,11 +1536,11 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 *2025-12-09 02:30｜张语萱*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/9d17bb6a570afe1b37bc281d259f9e5c.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>【驶向世界的巴生港2/3】加厘岛第三港口料2028年动工 启用后年处理量达3000万标准箱</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F9d17bb6a570afe1b37bc281d259f9e5c.jpg&q=75"></div><p align="center"><em>【驶向世界的巴生港2/3】加厘岛第三港口料2028年动工 启用后年处理量达3000万标准箱</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/ca8f95b4fdb68b7d79777c9d662675aa.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fca8f95b4fdb68b7d79777c9d662675aa.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/4f26e7c3c8c1ad3c8846bb1db8e61c1b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F4f26e7c3c8c1ad3c8846bb1db8e61c1b.jpg&q=75"></div>
 
 （莎阿南9日讯）加厘岛第三港口预计在2028年动工，以进一步提升巴生港和我国整体的集装箱处理能力，一旦启用，按年处理量预计可达3000万个标准箱（TEU）。
 
@@ -1594,13 +1594,13 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 *2025-12-09 00:30｜张语萱*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/ca8f95b4fdb68b7d79777c9d662675aa.png?w=800&ssl=1&quality=75"></div><p align="center"><em>【驶向世界的巴生港1/3】政策、地理与效率齐发力 巴生港口驶向世界级舞台</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2Fca8f95b4fdb68b7d79777c9d662675aa.png&q=75"></div><p align="center"><em>【驶向世界的巴生港1/3】政策、地理与效率齐发力 巴生港口驶向世界级舞台</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/3931e6b7f05bba6e983738bdf853113a.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F3931e6b7f05bba6e983738bdf853113a.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/9d17bb6a570afe1b37bc281d259f9e5c.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F9d17bb6a570afe1b37bc281d259f9e5c.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/12/4f26e7c3c8c1ad3c8846bb1db8e61c1b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F12%2F4f26e7c3c8c1ad3c8846bb1db8e61c1b.jpg&q=75"></div>
 
 （莎阿南9日讯） 坐拥马六甲海峡黄金航道的雪兰莪巴生港口，凭借优越地理位置、亲商政策和高效率营运体系，不仅稳居我国最繁忙港口之列，更首次跻身全球十大最繁忙集装箱港口，为雪州乃至我国海事贸易写下历史性新篇章。
 
@@ -1664,9 +1664,9 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 *2025-10-24 00:30｜刘淑美*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/c02e56f800030d62aa57795f815a99f3.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>【专题：谁来清走废车？4/4】 废车处理“卡”法令 雪州促简化报废机制解困境</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fc02e56f800030d62aa57795f815a99f3.jpg&q=75"></div><p align="center"><em>【专题：谁来清走废车？4/4】 废车处理“卡”法令 雪州促简化报废机制解困境</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/52efab43d4d46b631e0108d7390f653d.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2F52efab43d4d46b631e0108d7390f653d.jpg&q=75"></div>
 
 （莎阿南24日讯）雪兰莪州废车问题长期难解，地方政府虽接获大量投诉，却因执法权限模糊与报废程序繁琐，往往陷入“看到，动不了”的执行困境。
 
@@ -1716,11 +1716,11 @@ REHDA指LRT3将提升沿线产业价值，莎阿南与巴生靠近车站的房�
 
 *2025-10-23 02:31｜刘淑美*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/b133cd06cb85bc1737e0021a33a4eb02.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>【专题：谁来清走废车？3/4】报废车不用排长龙 线上注销更方便安全</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fb133cd06cb85bc1737e0021a33a4eb02.jpg&q=75"></div><p align="center"><em>【专题：谁来清走废车？3/4】报废车不用排长龙 线上注销更方便安全</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/c4b820bf70ef498fc61d0745a7ba5dbd.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fc4b820bf70ef498fc61d0745a7ba5dbd.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/b7755d5da5c6fa9515cfbc437e3a2812.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fb7755d5da5c6fa9515cfbc437e3a2812.jpg&q=75"></div>
 
 （莎阿南23日讯）许多车主以为报废旧车必须亲自前往陆路交通局（JPJ）柜台排长龙提交文件，手续繁琐又耗时，于是选择把旧车弃置路旁或公共停车位。然而，如今报废车辆其实只需10分钟，甚至可以在家中轻松完成。
 
@@ -1768,15 +1768,15 @@ Car Medic呼吁车主切勿将废车弃之不理，尤其报废程序目前已�
 
 *2025-10-23 00:25｜刘淑美*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/874da4c8fa6238d98cddba9545050e15.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>【专题：谁来清走废车？2/4】别让废车淹没城市 “废物变宝”的重生之路</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F874da4c8fa6238d98cddba9545050e15.jpg&q=75"></div><p align="center"><em>【专题：谁来清走废车？2/4】别让废车淹没城市 “废物变宝”的重生之路</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/28b36153af0da6b04ee4c373ae173d3e.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F28b36153af0da6b04ee4c373ae173d3e.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fdc61e6ba57b274fdc2bfb24b8361afc5.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/cf5b7d9dbeac1cd0712fa6ee10896f9e.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fcf5b7d9dbeac1cd0712fa6ee10896f9e.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/4d9aac66a922d9d1cff3e78456ebcd9d.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F4d9aac66a922d9d1cff3e78456ebcd9d.jpg&q=75"></div>
 
 （莎阿南23日讯）随着汽车数量逐年攀升，被遗弃的废车正悄然累积，成为影响环境卫生与市容管理的“隐形垃圾”。然而，在多数人眼中毫无价值的废车，其实蕴藏丰富的可回收资源，只要妥善处理也能“变废为宝”。
 
@@ -1804,7 +1804,7 @@ Car Medic呼吁车主切勿将废车弃之不理，尤其报废程序目前已�
 
 4. 拆除可再利用零件并分类贴标
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/978ae36593dd3b5e0f76af8a0763efcf.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F978ae36593dd3b5e0f76af8a0763efcf.jpg&q=75"></div>
 
 Car Medic有限公司经理官建兴与官宙维受访时表示，公司作为合法的环保汽车报废中心，每一辆进入处理的废车，都会依法完成销程序与报废认证。
 
@@ -1832,11 +1832,11 @@ Car Medic有限公司经理官建兴与官宙维受访时表示，公司作为�
 
 不少车主抱着“等一下”或“嫌麻烦”的心态，将损坏或报废车辆弃置路旁，令雪兰莪废车问题日益恶化。地方政府在却申诉陷入“拖不动、处理不了”的困境，车库更长期塞满废车！
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/b0d0dd20084dc31e2ee9d32080a99f53.png?w=800&ssl=1&quality=75"></div><p align="center"><em>【专题：谁来清走废车？1/4】废车拖不动，塞爆车库！ 程序繁琐考验地方政府</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fb0d0dd20084dc31e2ee9d32080a99f53.png&q=75"></div><p align="center"><em>【专题：谁来清走废车？1/4】废车拖不动，塞爆车库！ 程序繁琐考验地方政府</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/d08b9bf83fe0a42304bb15fc10c64db7.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fd08b9bf83fe0a42304bb15fc10c64db7.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/c3bf7a83eb29a2cb943efd43cba26cb2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fc3bf7a83eb29a2cb943efd43cba26cb2.jpg&q=75"></div>
 
 （莎阿南22日讯）不少车主抱着“等一下”或“嫌麻烦”的心态，将损坏或报废车辆弃置路旁或公共停车位，令雪兰莪废车问题日益恶化。然而在执法权限受限、报废程序繁琐的情况下，地方政府申诉陷入“拖不动、处理不了”的困境，车库更长期塞满废车！
 
@@ -1908,9 +1908,9 @@ Car Medic有限公司经理官建兴与官宙维受访时表示，公司作为�
 
 *2025-10-17 01:00｜蔡琦淮*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/7c7641dfa6f38dff5073873ac0c54843.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>【街头，不该是它唯一的家5/5】当收容所不再堪重负 市议员：制度与公众意识为关键</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F7c7641dfa6f38dff5073873ac0c54843.jpg&q=75"></div><p align="center"><em>【街头，不该是它唯一的家5/5】当收容所不再堪重负 市议员：制度与公众意识为关键</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2024/06/fea6ea90a4afd512c8b9bd50424dee33.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2024%2F06%2Ffea6ea90a4afd512c8b9bd50424dee33.jpg&q=75"></div>
 
 流浪狗数量持续攀升，既威胁公共安全，也考验地方政府的治理能力。面对民众投诉与收容压力，各地市政府纷纷探索不同方案，但普遍面对资金不足、公众意识薄弱、执法困境的共同难题。
 
@@ -1942,7 +1942,7 @@ Car Medic有限公司经理官建兴与官宙维受访时表示，公司作为�
 
 他补充，市议会主席已指示相关部门探讨方案，包括参考NGO的专业意见，甚至考虑让市议员在获得补贴下，于各自选区推行绝育计划，以全面改善问题。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/ddee1c9410e70b510f2bd35d7394a6b1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fddee1c9410e70b510f2bd35d7394a6b1.jpg&q=75"></div>
 
 滋扰不断难根治 梳邦市厅推“捕获-绝育-安置”
 
@@ -1970,9 +1970,9 @@ Car Medic有限公司经理官建兴与官宙维受访时表示，公司作为�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F04f68be50f0a63d82a85a2ab43fd457d.jpg&q=75"></div><p align="center"><em>【街头，不该是它唯一的家4/5】不是“抓了就算” 地方政府面对治理挑战</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/ab347da621ef1ddddc34044cdf29f25f.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fab347da621ef1ddddc34044cdf29f25f.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/0b1013af8ab8f0b0fd5034a8edfe7165.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2F0b1013af8ab8f0b0fd5034a8edfe7165.jpg&q=75"></div>
 
 猫狗是人类最好的朋友，但在街头，它们往往被视为威胁。从追逐路人到制造卫生问题，流浪动物数量的持续攀升，已成为地方政府与社会的共同挑战。
 
@@ -1996,7 +1996,7 @@ Car Medic有限公司经理官建兴与官宙维受访时表示，公司作为�
 
 因此，巴生皇城市政厅计划在英达岛兴建占地6英亩的新动物收容所，内部设开放活动区与结扎中心，以配合TNR逐步控制数量，预计需两年完工。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/3f6b85fe66ff39b9d918648414ab832f.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F3f6b85fe66ff39b9d918648414ab832f.jpg&q=75"></div>
 
 仅7人力严重不足 每月300宗投诉难消化
 
@@ -2022,7 +2022,7 @@ Car Medic有限公司经理官建兴与官宙维受访时表示，公司作为�
 
 “ TNR并非短期见效，而是长期方式。若没有民众配合，单靠市议会难以彻底解决问题。”
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/6f5bfcb55febf62fdc716f4a8915f97f.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F6f5bfcb55febf62fdc716f4a8915f97f.png&q=75"></div>
 
 洪丽蓉透露，为一只狗做绝育手术的费用约200至300令吉。从2024年至今，市议会已为400至500只狗完成手术，开销达8万至15万令吉，还不包括粮食、管理员薪资与水电等。
 
@@ -2048,7 +2048,7 @@ Car Medic有限公司经理官建兴与官宙维受访时表示，公司作为�
 
 流浪动物数量持续上升，令民众与政府头痛，动保组织直言，捕捉与收容治标不治本，唯有人道绝育、领养、倡导责任饲养，并配合制度政策，才能打破恶性循环。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/437b956cd11ea9f5ee304b83f0874458.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>【街头，不该是它唯一的家3/4】NGO：打破恶性循环 绝育、教育与政策才是出路</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F437b956cd11ea9f5ee304b83f0874458.jpg&q=75"></div><p align="center"><em>【街头，不该是它唯一的家3/4】NGO：打破恶性循环 绝育、教育与政策才是出路</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F9b8b37c7448a968c753fa330289f5a11.jpg&q=75"></div>
 
@@ -2082,7 +2082,7 @@ Car Medic有限公司经理官建兴与官宙维受访时表示，公司作为�
 
 “若政府能提供资源推动大规模TNR，就能在人道方式下迅速控制数量。”
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/f3e0e814a6c064079df801e6cdb9edc5.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Ff3e0e814a6c064079df801e6cdb9edc5.jpg&q=75"></div>
 
 除了政策与TNR，教育与数据建设同样重要。Paw Tarian曾走进学校与国际学校，向学生传授如何冷静应对流浪狗，并学习基本防范方式。
 
@@ -2110,9 +2110,9 @@ Car Medic有限公司经理官建兴与官宙维受访时表示，公司作为�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F9b7fbd041bdfd1110fbe514b35f643f0.jpg&q=75"></div><p align="center"><em>【街头，不该是它唯一的家2/4】弃养与缺乏绝育酿流浪危机 专家倡推TNR人道治理</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/9051fbc3bdb821c148ba30d26051a6b9.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F9051fbc3bdb821c148ba30d26051a6b9.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/fd0ed2ee600a14bfb41dd81f6c764c12.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Ffd0ed2ee600a14bfb41dd81f6c764c12.jpg&q=75"></div>
 
 街头的流浪猫狗，已成为我国城乡共同的“日常景象”。它们翻找垃圾、四处游荡，既引发“人狗冲突”，也反映出社会在宠物饲养、公共政策与教育上的不足。
 
@@ -2144,7 +2144,7 @@ Car Medic有限公司经理官建兴与官宙维受访时表示，公司作为�
 
 他认为，唯有全面实施TNR，由政府与民众合作，持续追踪母狗、进行结扎与标记，再放回原处，才是有效的管控方式。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/a27b8f7d378421bb864cca950feee677.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fa27b8f7d378421bb864cca950feee677.jpg&q=75"></div>
 
 张展实呼吁政府推出整体规划，让公众理解TNR的重要性，并协助追踪与送交结扎。
 
@@ -2162,11 +2162,11 @@ Car Medic有限公司经理官建兴与官宙维受访时表示，公司作为�
 
 *2025-10-14 01:00｜蔡琦淮*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/903f11c44d3482fdb5afd53ba1a374e9.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>【街头，不该是它唯一的家1/4】流浪动物问题源头在人 饲主：养宠物是一辈子的责任</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F903f11c44d3482fdb5afd53ba1a374e9.jpg&q=75"></div><p align="center"><em>【街头，不该是它唯一的家1/4】流浪动物问题源头在人 饲主：养宠物是一辈子的责任</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/7b72bc6d86906efaec90fa54ff07069c.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F7b72bc6d86906efaec90fa54ff07069c.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/373c77dcba9a3c03635a86ae73dc0ba8.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F373c77dcba9a3c03635a86ae73dc0ba8.jpg&q=75"></div>
 
 街头上的流浪猫狗“越生越多”，牠们以街为家，在垃圾堆中觅食、四处游荡，不仅引发“人狗冲突”，也折射出社会在宠物饲养、教育与公共政策上的缺口。而在这当中，饲主又应承担怎样的角色？
 
@@ -2186,7 +2186,7 @@ Car Medic有限公司经理官建兴与官宙维受访时表示，公司作为�
 
 “养狗不仅是经济负担，更需要时间与心力，就像照顾孩子一样，是一份‘甜蜜的责任’。”
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/011b44bb2e758113b91de54eac33ac90.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F011b44bb2e758113b91de54eac33ac90.jpg&q=75"></div>
 
 她直言，一些人发现无力承担后选择弃养，间接加剧流浪狗数量。
 
@@ -2224,13 +2224,13 @@ Car Medic有限公司经理官建兴与官宙维受访时表示，公司作为�
 
 轻快铁第三干线（LRT3）并非“八爪鱼”，无法伸展至每个社区。要让大众真正把它当作首选代步工具，完善的接驳系统才是成败关键。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/b7f0e46b7c42cce1b898051edeae744b.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>【专题2/2】LRT3要改变出行习惯 接驳系统成关键考验</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2Fb7f0e46b7c42cce1b898051edeae744b.jpg&q=75"></div><p align="center"><em>【专题2/2】LRT3要改变出行习惯 接驳系统成关键考验</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/c9b1422fe39462ed30d41cef0b6104dd.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fc9b1422fe39462ed30d41cef0b6104dd.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2023%2F12%2Fb5064586c6e7a86ffc060aefa8cdce72.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-5bfcce28b99302cf1f60496d8d90a05d/2025/02/f68720a60f045df6270cbc4c35809a14.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2025%2F02%2Ff68720a60f045df6270cbc4c35809a14.jpg&q=75"></div>
 
 轻快铁第三干线（LRT3）预计在今年底通车，将成为巴生与莎阿南居民的重要交通动脉。然而，它并非“八爪鱼”，无法伸展至每个社区。要让大众真正把它当作首选代步工具，完善的接驳系统才是成败关键。
 
@@ -2244,7 +2244,7 @@ LRT3将覆盖雪兰莪的三个地方政府管辖区，分别是：八打灵再�
 
 城市交通规划专家吴木炎提醒：“这些车站大多位于发展较慢的区域，若没有接驳巴士，公共交通难以发挥效益。”
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/f3f68d045f597c219d0ac4d7f9ecd963.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2Ff3f68d045f597c219d0ac4d7f9ecd963.jpg&q=75"></div>
 
 巴生中华总商会会长拿督陈杰辉直言，LRT3的成功关键在于接驳系统。
 
@@ -2256,7 +2256,7 @@ LRT3将覆盖雪兰莪的三个地方政府管辖区，分别是：八打灵再�
 
 他相信此便利更能吸引游客到巴生探索美食与文化，推动地方经济。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/95cb7037b283f099bd20123a17345cb0.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2F95cb7037b283f099bd20123a17345cb0.jpg&q=75"></div>
 
 巴生居民协会联合会会长梅英权指出，LRT3能提升出行效率，但关键仍在接驳是否安全、可信。
 
@@ -2276,7 +2276,7 @@ LRT3将覆盖雪兰莪的三个地方政府管辖区，分别是：八打灵再�
 
 “新加坡就是值得学习的例子，当地轻快铁站与公交总站都有完善接驳系统。”
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/88a504c3be1e8c31a93444dea5c0cf00.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2F88a504c3be1e8c31a93444dea5c0cf00.jpg&q=75"></div>
 
 巴生中路饭店业者潘国全表示，旧区随着人口外移逐渐冷清，消费力下滑。
 
@@ -2288,7 +2288,7 @@ LRT3将覆盖雪兰莪的三个地方政府管辖区，分别是：八打灵再�
 
 “虽然南方镇如今冷清，居民外迁、没有商场，但我相信LRT3能带动人潮，刺激经济复苏。”
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/527ad556500ac8da035234f5a5f6f808.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F527ad556500ac8da035234f5a5f6f808.jpg&q=75"></div>
 
 LRT3不仅是一条交通线，更是一条复兴线。对居民，它意味着更便捷的通勤；对商家，它是久违的人潮；对城市，它承载着经济与文化共荣的希望。
 
@@ -2304,15 +2304,15 @@ LRT3不仅是一条交通线，更是一条复兴线。对居民，它意味着�
 
 一条轨道，不只是交通线，更是老城复兴的契机。预计今年底通车的轻快铁第三干线（LRT3），承载着通勤便利与发展希望，但能否改变民众出行习惯和带动商机，令人期待。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/97cd07f4876aef3a7628597fb9855254.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>【专题1/2】LRT3，盼点亮巴生老区未来！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2F97cd07f4876aef3a7628597fb9855254.jpg&q=75"></div><p align="center"><em>【专题1/2】LRT3，盼点亮巴生老区未来！</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/91b086588ee48afbd341d994c69fb3fc.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2F91b086588ee48afbd341d994c69fb3fc.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/e93bb9da468b767500bc303545e735a6.jpg?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2Fe93bb9da468b767500bc303545e735a6.jpg&q=60"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/96b2b243039e856892b8f5c87c175972.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2F96b2b243039e856892b8f5c87c175972.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/eeedb7f4670d6f6c898fe34f5c027fff.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2Feeedb7f4670d6f6c898fe34f5c027fff.jpg&q=75"></div>
 
 随着轻快铁第三干线（LRT3）预计在今年底通车，沿线多个发展停滞、日渐没落的老城区正迎来新的契机。贯穿巴生谷西部的这条轨道，不仅缩短各地之间的距离，也将为旧区注入久违的人潮与商机，被寄望成为推动地方经济与旅游发展的新引擎。
 
@@ -2342,7 +2342,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 “LRT3的通车对巴生区的居民与商家肯定是利好消息，因为这条现代化的公共交通系统已有效的贯通巴生，为社区发展注入新的活力。”
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/f3f68d045f597c219d0ac4d7f9ecd963.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2Ff3f68d045f597c219d0ac4d7f9ecd963.jpg&q=75"></div>
 
 巴生市中心与老街最能体现沉寂的缩影。务边路、太平街与中路，曾是商贸繁盛的地带，但如今人潮锐减，店屋大量空置。
 
@@ -2362,7 +2362,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 “旧区居民已大量迁往新区，留下的多是外籍人士，街区正经历结构转变。但我们仍寄望通车能带来新动力，让各区重新焕发生机。”
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/f8912f43ad2af98df64edddcfe24415b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Ff8912f43ad2af98df64edddcfe24415b.jpg&q=75"></div>
 
 为配合LRT 3的通车，巴生皇城市政厅(MBDK) 已拨款展开一系列基础设施提升与整顿工程，重点在于改善人行道与市容卫生，以迎接本地及海外游客。
 
@@ -2384,9 +2384,9 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 *2025-09-15 02:00｜刘淑美*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/227e72871839db111b6a6c69620daaa3.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>【婚育渐远.人口新局专题】结婚、生子还是自由？年轻家庭说出真心话</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2F227e72871839db111b6a6c69620daaa3.jpg&q=75"></div><p align="center"><em>【婚育渐远.人口新局专题】结婚、生子还是自由？年轻家庭说出真心话</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/258255a55a615b492ca77d3af1fe5cb5.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2F258255a55a615b492ca77d3af1fe5cb5.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-5bfcce28b99302cf1f60496d8d90a05d%2F2020%2F06%2F2488faaab5ce3b68f616e865864e66e5.jpg&q=75"></div>
 
@@ -2410,7 +2410,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 黄小颖轻叹，现在的生活，对夫妇来说已经很满足了，一切刚刚好。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/df4f7efc95c820fb9d3ece2c0722842a.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2Fdf4f7efc95c820fb9d3ece2c0722842a.jpg&q=75"></div>
 
 在传统观念中，“养儿防老”曾经是不少家庭的信条。但在这对年轻夫妇眼中，孩子不是责任的延续，而是爱的延续。
 
@@ -2470,7 +2470,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2Ff81e42772bdf35624dbcf19ae5f74b78.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/1e3c62cfabedccdbac29d78745dbf5b3.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2F1e3c62cfabedccdbac29d78745dbf5b3.png&q=75"></div>
 
 配合马来西亚日，《雪兰莪媒体》特别推出 《婚育渐远，人口新局》系列专题，从多个层面剖析马来西亚人口结构变化。一连五天的报道，将带你走进数字背后的故事，听见家庭与国家人口变化所带来的局面和挑战。
 
@@ -2482,7 +2482,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 尽管这些组织以奖励金作为激励机制，试图缓解华裔人口逐年减少的问题，但从实际执行成效来看，效果缓慢，未能引起年轻一代的广泛共鸣。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/5e871aefe4b0bb21d7ca81ef9459f8c5.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2F5e871aefe4b0bb21d7ca81ef9459f8c5.jpg&q=75"></div>
 
 巴生惠州会馆于2023年设立“会员子女生育奖励金”，首胎奖励金为RM500，第2胎RM600，第3胎RM800，第4胎及以上为RM1000，结构合理、金额逐级递增，具吸引力。
 
@@ -2496,7 +2496,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 “尤其双薪家庭普遍，父母很难在事业与育儿间取得平衡，加上高昂的教育及生活成本，令人生不起养育的念头。”
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/adf028fd47ea1e5c9b08fe31ac9c7e48.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2Fadf028fd47ea1e5c9b08fe31ac9c7e48.jpg&q=75"></div>
 
 八打灵刘氏公会会长刘蔚莉博士指出，马来西亚刘氏宗祠于2024年也推出生育奖励金，首批提供每胎RM500并附赠市值RM2800的金饰套装，结果却“无人问津”。
 
@@ -2516,9 +2516,9 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 *2025-09-13 02:00｜Danial Dzulkifly*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/9940f5536b4b65ec8d29fe066a02256b.png?w=800&ssl=1&quality=75"></div><p align="center"><em>【婚育渐远.人口新局专题】人口变迁重塑政治版图 学者：跨族群议题将成核心</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F9940f5536b4b65ec8d29fe066a02256b.png&q=75"></div><p align="center"><em>【婚育渐远.人口新局专题】人口变迁重塑政治版图 学者：跨族群议题将成核心</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/b5baddd22f1973627e2ea8f00fd4150a.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2Fb5baddd22f1973627e2ea8f00fd4150a.jpg&q=75"></div>
 
 配合马来西亚日，《雪兰莪媒体》特别推出 《婚育渐远，人口新局》系列专题，从多个层面剖析马来西亚人口结构变化。一连五天的报道，将带你走进数字背后的故事，听见家庭与国家人口变化所带来的局面和挑战。
 
@@ -2528,7 +2528,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 在第15届全国大选中，国盟（PN）在马来多数选区的强势表现，直接造成我国史上首个悬峙国会。学者和分析员认为，这说明人口变化已开始显现其政治效应。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/fb8a9ebf170a631b123bacbcdec4fc35.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2Ffb8a9ebf170a631b123bacbcdec4fc35.jpg&q=75"></div>
 
 马来西亚太平洋研究中心首席顾问胡逸山分析，人口比例变化意味着，非马来政党不能再单靠族群政治生存，而必须提出能跨越族群的选举议题。
 
@@ -2542,7 +2542,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 这一观点也与第15届全国大选结果吻合，当时提倡多元主义的希盟（PH），就在雪兰莪、槟城和吉隆坡等城市和混合选区取得胜利。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/09/628f23aa60e1a73f169d6aa7f3ec02e1.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F09%2F628f23aa60e1a73f169d6aa7f3ec02e1.png&q=75"></div>
 
 群策战略研究院（Nusantara Academy for Strategic Research）高级研究员阿兹米哈山认为，人口结构转变还伴随着老龄化趋势，未来将影响选民投票行为。
 
@@ -2564,11 +2564,11 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 *2025-10-08 18:00｜张语萱*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/8992edbbdbaa5136517326ad41a18832.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>【吃喝玩乐在雪州】走读加影：品味老街故事，寻觅地道美食</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F8992edbbdbaa5136517326ad41a18832.jpg&q=75"></div><p align="center"><em>【吃喝玩乐在雪州】走读加影：品味老街故事，寻觅地道美食</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F6a5bb94da394951aa508fcf0b967e745.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/9fa35542b2034e260fd4cc777dcd7e8d.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F9fa35542b2034e260fd4cc777dcd7e8d.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fe1e4b761d95805f07599e46e4af9bdf9.jpg&q=75"></div>
 
@@ -2592,13 +2592,13 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 2828茶室湛记鸡饭 创立于1954年，档口如今坐落于关东村的 2828茶室，已传承至第三代。其独特之处在于以蒸饭代替白饭，再淋上浓郁特制卤汁，搭配猪脚或烧腊，风味独特。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/a36ba47ebc844b38a7e7a28267291806.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fa36ba47ebc844b38a7e7a28267291806.jpg&q=75"></div>
 
 加影沙爹 位于 Medan Satay Kajang 的 Haji Rono 第二档沙爹，历史悠久，已传承至第四代。传统手法是将肉串夹带皮脂，在炭火烧烤时，脂肪融入肉质，使口感香滑，深受各族食客喜爱。
 
 📍Medan Satay Kajang, Jalan Stadium, Bandar Kajang, 43000 Kajang, Selangor.
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/1feeb25c3740d7419f1aba839a2999b9.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F1feeb25c3740d7419f1aba839a2999b9.jpg&q=75"></div>
 
 传统客家茶粿 继承母亲手艺的白素妹，制作茶粿已有50年历史，在加影各地夜市摆档。她坚持纯手工制作、用料十足，是加影少见的老味道。 想品尝，可以电话订购：0126666895。
 
@@ -2614,19 +2614,19 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 📍 274, Jalan Berjaya 9, Taman Berjaya, 43000 Kajang, Selangor (周一休息)
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/87d78556bc7cbbd06f1f745ccc99626c.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F87d78556bc7cbbd06f1f745ccc99626c.jpg&q=75"></div>
 
 乌鲁冷岳社区文物馆 成立于2000年，是全马首座由社区自发创办的民办文物馆。这里不仅记录了加影的发展历程，也珍藏了当地居民的日常用品与生活轨迹。若想细细品味加影乃至乌鲁冷岳的历史与人文，这里绝对不容错过。
 
 📍44, Jalan Mendaling, Bandar Kajang, 43000 Kajang, Selangor.（ 开放：周末 10am-4pm）
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/e8698d74d2bfc7c56a9fa38e21bbd6e3.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fe8698d74d2bfc7c56a9fa38e21bbd6e3.jpg&q=75"></div>
 
 加影老街和壁画 漫步在加影老街，仿佛走进一部活的历史书。这里保留了百年店屋与南洋风格的骑楼，木窗、旧铁门依然诉说着昔日繁华。除了传统药行、杂货店与茶室，还能发现墙上的彩绘壁画，将历史人物、传统行业与在地故事跃然呈现，让老街多了一份艺术气息，也成了游客打卡的亮点。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/9682fb8b247742e15492bd0c66a59557.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F9682fb8b247742e15492bd0c66a59557.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/242cdf1fc9799663d4ec45abe32bbd52.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F242cdf1fc9799663d4ec45abe32bbd52.jpg&q=75"></div>
 
 百年老庙师爷宫 坐落于加影市中心的师爷宫已有129年历史，是加影最古老的神庙。1870年，香火自嘉坑千古庙迎来加影流古镇（Reko），至1892年迁至现址，延续至今。庙中仍保留不少历史装置，包括锡制烛台，都是值得打卡的文化遗产。
 
@@ -2638,7 +2638,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 📍257, Jalan 9, Kampung Sungai Chua, 43000 Kajang, Selangor.
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/bfc91cff8aabb8064d10979db9984698.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fbfc91cff8aabb8064d10979db9984698.jpg&q=75"></div>
 
 锡米山湖畔公园 锡米山因盛产锡矿而得名。随着锡矿业没落，加影市议会（MPKj）将当地一座废矿湖改造为湖畔休闲公园，并陆续增设适合拍照打卡的景点，如彩虹之匣与锡湖天梯。如今，这里已成为市民与游客的热门休闲地。
 
@@ -2650,13 +2650,13 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 *2025-07-27 01:58｜Lau Sook May*
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/0725-17.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F07%2F0725-17.jpg&q=75"></div><p align="center"><em>雪州旅游展惊喜连连 民众游客争相探索隐藏景点</em></p>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/0727-03-500x339.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F07%2F0727-03-500x339.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/0727-02-500x364.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F07%2F0727-02-500x364.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/0727-04-500x332.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F07%2F0727-04-500x332.jpg&q=75"></div>
 
 （吉隆坡27日讯）2025年雪州旅游展惊喜连连，重点推介各大热门旅游景点与超值配套，吸引国内外游客踊跃参与，纷纷称赞展会资讯齐全，并考虑将雪州列为下一站旅游目的地！
 
@@ -2718,7 +2718,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 撰稿：刘淑美 （莎阿南12日讯）雪兰莪州首个“社区导览员计划”全面动起来！首批50名导览员，包括6名华裔导览员，已经在瓜拉雪兰莪及沙白安南县区上岗说好故事，让来自国内外的游客深入体验当地文化与风情。 根据雪州旅游局提供的资料，瓜雪与沙白县各有25名社区导览员，其中男性14人，女性11人，年龄...
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/tourism-selangor_03.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F03%2Ftourism-selangor_03.jpg&q=75"></div><p align="center"><em>首批导览员瓜雪及沙白站岗 带游客“听故事、走文化路”</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F05%2F0509-05.jpg&q=75"></div>
 
@@ -2726,7 +2726,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F06%2FMAHMERI-1-scaled-e1691635151829-760x570.jpg-500x375.webp&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/tourism-selangor_02.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F03%2Ftourism-selangor_02.jpg&q=65"></div>
 
 （莎阿南12日讯）雪兰莪州首个“社区导览员计划”全面动起来！首批50名导览员，包括6名华裔导览员，已经在瓜拉雪兰莪及沙白安南县区上岗说好故事，让来自国内外的游客深入体验当地文化与风情。
 
@@ -2778,7 +2778,7 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 撰稿：刘淑美 （莎阿南11日讯）2025年已迈入第三季度，雪兰莪旅游局（Tourism...
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/12/S_TOURISMRAWANG-24-600x400-1.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州旅游局下半年转攻国内市场 蔡依霖：越战越勇，誓创高峰！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F12%2FS_TOURISMRAWANG-24-600x400-1.jpg&q=75"></div><p align="center"><em>雪州旅游局下半年转攻国内市场 蔡依霖：越战越勇，誓创高峰！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F03%2Ftourism-selangor_04-1.jpg&q=75"></div>
 
@@ -2814,33 +2814,33 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 这里早期是大批华人南迁拓荒，挥洒汗水筑起的家园，被誉为“吉隆坡开埠的火车头”。安邦因锡矿兴盛而繁华，孕育出独特多元的文化风貌，见证了城市开埠的历史变迁。
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/33.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F07%2F33.jpg&q=75"></div><p align="center"><em>【吃喝玩乐在雪州】穿越百年老街 遇见安邦故事</em></p>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/21-500x333.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F07%2F21-500x333.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/17-500x338.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F07%2F17-500x338.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/30-500x333.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F07%2F30-500x333.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/41-500x333.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F07%2F41-500x333.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F07%2F40-500x333.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/54-500x333.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F07%2F54-500x333.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/57-500x333.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F07%2F57-500x333.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F07%2F51-500x333.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/4-1-500x333.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F07%2F4-1-500x333.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/11-1-500x333.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F07%2F11-1-500x333.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/23-500x333.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F07%2F23-500x333.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/39-500x333.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F07%2F39-500x333.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/46-500x333.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F07%2F46-500x333.jpg&q=75"></div>
 
 距离吉隆坡市中心约二十公里的安邦（Ampang），拥有百年老街这一珍贵文化瑰宝。这里早期大批华人南迁拓荒，挥洒汗水筑起家园，因此被誉为“吉隆坡开埠的火车头”。
 
@@ -2926,9 +2926,9 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 *2025-06-21 08:34｜Lau Sook May*
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/02/padi-sekinchan-1024x683.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>捍卫荣誉再添雪州魅力！ 旅游局奋力前行吸引游客</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F02%2Fpadi-sekinchan-1024x683.jpg.webp&q=75"></div><p align="center"><em>捍卫荣誉再添雪州魅力！ 旅游局奋力前行吸引游客</em></p>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/tourism-selangor_01-.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F03%2Ftourism-selangor_01-.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F03%2Ftourism-selangor_04-1.jpg&q=75"></div>
 
@@ -2966,25 +2966,25 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 撰稿：刘淑美 在高楼林立、繁华热闹的八打灵再也，有一个同样热闹却别具文化底蕴的地方——双溪威新村！ 这个位于联邦大道旁的老社区，不仅地理位置优越，更在文化传承上领先一步，成为雪兰莪州首个设立历史文物馆的新村，走在保存与弘扬地方历史的最前线！ 如果你想深入了解双溪威新村，不妨走进这个特别...
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/06/REMY7992.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>穿越时光隧道重温旧时人情味 双溪威历史文物馆满满回忆杀</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F06%2FREMY7992.jpg&q=75"></div><p align="center"><em>穿越时光隧道重温旧时人情味 双溪威历史文物馆满满回忆杀</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F06%2FREMY7946-500x333.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/06/REMY7949-500x333.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F06%2FREMY7949-500x333.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/06/REMY7950-500x333.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F06%2FREMY7950-500x333.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/06/REMY7957-500x333.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F06%2FREMY7957-500x333.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F06%2FREMY7958-500x333.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F06%2FREMY7960-500x333.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/06/REMY7978-500x333.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F06%2FREMY7978-500x333.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/06/REMY7981-500x333.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F06%2FREMY7981-500x333.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/06/REMY7973-500x333.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F06%2FREMY7973-500x333.jpg&q=75"></div>
 
 在高楼林立、繁华热闹的八打灵再也，有一个同样热闹却别具文化底蕴的地方——双溪威新村！
 
@@ -3036,9 +3036,9 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 魅力四射的雪邦闪亮登场，逐渐成为雪兰莪热门旅游胜地之一，势必让来自各年龄层的游客都能找到属于自己的独特旅游体验！ 坐落在雪州南部的雪邦完美融合了迷人的自然风光、现代气息和丰富的文化遗产，是州内旅游宣传活动中最全方位、最值得一游的地区之一。 这里不仅仅是搭乘飞机抵达或离开大马的中转站，更是一个精彩...
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/06/001.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>假期去哪儿？雪邦12必玩打卡点 等你来嗨翻！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F06%2F001.jpg&q=75"></div><p align="center"><em>假期去哪儿？雪邦12必玩打卡点 等你来嗨翻！</em></p>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/06/Farm-Fresh-@-UPM-500x333.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F06%2FFarm-Fresh-%40-UPM-500x333.jpg&q=75"></div>
 
 坐落在雪州南部的雪邦完美融合了迷人的自然风光、现代气息和丰富的文化遗产，是州内旅游宣传活动中最全方位、最值得一游的地区之一。
 
@@ -3088,11 +3088,11 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 *2025-04-25 04:42｜Lau Sook May*
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/04/P-MATTA-9.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>逾10万人到访雪旅游局展位 创130万销售额打响雪州旅游年</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F04%2FP-MATTA-9.jpg.webp&q=75"></div><p align="center"><em>逾10万人到访雪旅游局展位 创130万销售额打响雪州旅游年</em></p>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/02/Chua-Yee-Ling01.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F02%2FChua-Yee-Ling01.webp&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/04/P-MATTA-5-768x512.jpg.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F04%2FP-MATTA-5-768x512.jpg.webp&q=75"></div>
 
 （莎阿南25日讯）雪兰莪旅游局（Tourism Selangor）在第56届马来西亚国际旅游展（MATTA Fair）设展，吸引超过10万名民众到访，销售额更是创下130万令吉，为2025雪州旅游年取得好开始！
 
@@ -3130,37 +3130,37 @@ LRT 3路线全长37公里，连接雪兰莪州万达镇与巴生佐汉瑟迪亚�
 
 若想远离都市的喧嚣，体验不同于生态与农业旅游的独特氛围，不妨前往巴生班达马兰。在这里，你将体验到与城市截然不同的多元文化氛围，感受浓厚的人情味。
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_09.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>【吃喝玩乐在雪州】走一趟班达马兰 探索多元文化魅力</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F03%2Fklang_tourism_09.jpg&q=75"></div><p align="center"><em>【吃喝玩乐在雪州】走一趟班达马兰 探索多元文化魅力</em></p>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_01.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F03%2Fklang_tourism_01.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_02.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F03%2Fklang_tourism_02.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_04.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F03%2Fklang_tourism_04.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_05.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F03%2Fklang_tourism_05.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F03%2Fklang_tourism_06.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_07.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F03%2Fklang_tourism_07.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F03%2Fklang_tourism_10.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_11.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F03%2Fklang_tourism_11.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F03%2Fklang_tourism_13.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_16.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F03%2Fklang_tourism_16.jpeg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F03%2Fklang_tourism_17.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F03%2Fklang_tourism_18.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_20.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F03%2Fklang_tourism_20.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_19.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F03%2Fklang_tourism_19.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/03/klang_tourism_21.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F03%2Fklang_tourism_21.jpg&q=75"></div>
 
 若想远离都市的喧嚣，体验不同于生态与农业旅游的独特氛围，不妨前往巴生班达马兰（Pandamaran）。在这里，你将体验到与城市截然不同的多元文化氛围，感受浓厚的人情味。
 
@@ -3258,57 +3258,57 @@ klang_tourism_19&20：
 
 整理：刘淑美/张语萱 咚咚锵，新春去哪儿玩？与其远行过年，不如在多姿多彩的雪兰莪规划一场短途行程，感受“蛇”全“蛇”美的假期！ 雪州集新村文化、主题公园和神庙特色于一体，是新春出游的理想选择。传统华人新村的美食、渔村的风光、各种乐趣十足的主题乐园，都充满年味。 巴生天福宫（蛇庙）祈福，东禅寺的...
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_22.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>【灵蛇献瑞】新春好去处，雪州玩翻天！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FCNY-Tourism_22.jpg&q=65"></div><p align="center"><em>【灵蛇献瑞】新春好去处，雪州玩翻天！</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FCNY-Tourism_01.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_02.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FCNY-Tourism_02.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_03.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FCNY-Tourism_03.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FCNY-Tourism_04.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_05.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FCNY-Tourism_05.jpeg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_06.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FCNY-Tourism_06.jpeg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_07.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FCNY-Tourism_07.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_08.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FCNY-Tourism_08.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FCNY-Tourism_09.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_10.jpg?w=800&ssl=1&quality=30"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FCNY-Tourism_10.jpg&q=30"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_11.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FCNY-Tourism_11.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_12.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FCNY-Tourism_12.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_13.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FCNY-Tourism_13.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_14.jpg?w=800&ssl=1&quality=60"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FCNY-Tourism_14.jpg&q=50"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_15.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FCNY-Tourism_15.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_16.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FCNY-Tourism_16.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_17.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FCNY-Tourism_17.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FCNY-Tourism_18.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_19.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FCNY-Tourism_19.jpeg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_20.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FCNY-Tourism_20.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_21.jpg?w=800&ssl=1&quality=40"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FCNY-Tourism_21.jpg&q=30"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FCNY-Tourism_23.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_24.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FCNY-Tourism_24.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_25.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FCNY-Tourism_25.jpeg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/CNY-Tourism_26.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2FCNY-Tourism_26.jpg&q=75"></div>
 
 雪州集新村文化、主题公园和神庙特色于一体，是新春出游的理想选择。传统华人新村的美食、渔村的风光、各种乐趣十足的主题乐园，都充满年味。
 
@@ -3418,11 +3418,11 @@ klang_tourism_19&20：
 
 撰稿：刘淑美 （仁嘉隆19日讯）雪兰莪地方政府和旅游行政议员拿督黄瑞林表示，仁嘉隆新村除了以“幸福村”闻名外，也拥有万寿宫和东禅寺等庙宇，其特殊吸睛元素绝对可以打造成为雪州南部走廊的重要旅游景点。 黄瑞林昨日出席仁嘉隆新村的“四合一新春嘉年华”时表示，配合2025雪州旅游年，州政府有信心吸引...
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/thumbnail_4.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>仁嘉隆幸福村.特色庙寺闻名 雪南部走廊重要吸睛元素</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2Fthumbnail_4.jpg&q=75"></div><p align="center"><em>仁嘉隆幸福村.特色庙寺闻名 雪南部走廊重要吸睛元素</em></p>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2Fthumbnail_11.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/thumbnail_6.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2Fthumbnail_6.jpg&q=75"></div>
 
 （仁嘉隆19日讯）雪兰莪地方政府和旅游行政议员拿督黄瑞林表示，仁嘉隆新村除了以“幸福村”闻名外，也拥有万寿宫和东禅寺等庙宇，其特殊吸睛元素绝对可以打造成为雪州南部走廊的重要旅游景点。
 
@@ -3458,9 +3458,9 @@ klang_tourism_19&20：
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2Fthumbnail_2-1.jpg&q=75"></div><p align="center"><em>仁嘉隆幸福村新春庆典隆重引爆 拱门率先亮灯打响新春首炮</em></p>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/thumbnail_1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2Fthumbnail_1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/01/thumbnail_16.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F01%2Fthumbnail_16.jpg&q=75"></div>
 
 （仁嘉隆19日讯）随着农历新年跫音渐进，幸福满满和年味十足的雪兰莪仁嘉隆新村，昨晚迎来“四合一新春嘉年华”，打响新春第一炮！
 
@@ -3486,11 +3486,11 @@ klang_tourism_19&20：
 
 *2024-12-15 07:20｜Lau Sook May*
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/12/1215-14.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>雪州北部走廊瞄准百万游客 黄瑞林：生态旅游潜力无限</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F12%2F1215-14.jpg&q=75"></div><p align="center"><em>雪州北部走廊瞄准百万游客 黄瑞林：生态旅游潜力无限</em></p>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/12/1215-05.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F12%2F1215-05.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/12/sekinchan08.webp?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F12%2Fsekinchan08.webp&q=75"></div>
 
 （沙白安南15日讯）2025年雪州旅游年放眼吸引超过100万本地和外国游客游览雪兰莪北部走廊，以体验截然不同的生态旅游风貌。
 
@@ -3524,43 +3524,43 @@ klang_tourism_19&20：
 
 万挠，这座位于雪兰莪州北部的小镇，以其壮丽的自然景观和丰富的美食闻名，成为游客打卡与寻觅美食的热门地点。
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/%E4%B8%BB%E5%9B%BE.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F11%2F%E4%B8%BB%E5%9B%BE.jpg&q=75"></div><p align="center"><em>『 吃喝玩乐在雪州』从煤炭山玩到水果谷 万挠的味蕾与风景之旅</em></p>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-15.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F11%2FPic-15.jpeg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-13.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F11%2FPic-13.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-18.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F11%2FPic-18.jpeg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F11%2FPic-16.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F11%2FPic-22.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-20.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F11%2FPic-20.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-19.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F11%2FPic-19.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-23.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F11%2FPic-23.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-25.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F11%2FPic-25.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/S_TOURISMRAWANG-24.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F11%2FS_TOURISMRAWANG-24.jpg&q=55"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F11%2FPic-1.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-2.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F11%2FPic-2.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F11%2FPic-4.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F11%2FPic-5.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-9.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F11%2FPic-9.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-7.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F11%2FPic-7.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-12-e1730780965897.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F11%2FPic-12-e1730780965897.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/11/Pic-10.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F11%2FPic-10.jpeg&q=75"></div>
 
 （莎阿南5日讯）万挠（Rawang），这座位于雪兰莪州北部的小镇，以其壮丽的自然景观和丰富的美食闻名，成为游客打卡与寻觅美食的热门地点。
 
@@ -3650,43 +3650,43 @@ klang_tourism_19&20：
 
 *2024-10-07 03:00｜刘淑美*
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_02.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>『 吃喝玩乐在雪州』吃喝玩乐一站搞定 一起来嗨玩沙登吧！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F10%2Fserdang-tourism_02.jpg&q=75"></div><p align="center"><em>『 吃喝玩乐在雪州』吃喝玩乐一站搞定 一起来嗨玩沙登吧！</em></p>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_05.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F10%2Fserdang-tourism_05.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_06.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F10%2Fserdang-tourism_06.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_08.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F10%2Fserdang-tourism_08.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F10%2Fserdang-tourism_09.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_10.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F10%2Fserdang-tourism_10.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_12.jpg?w=800&ssl=1&quality=60"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F10%2Fserdang-tourism_12.jpg&q=60"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_15.jpg?w=800&ssl=1&quality=65"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F10%2Fserdang-tourism_15.jpg&q=60"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_14.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F10%2Fserdang-tourism_14.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_16.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F10%2Fserdang-tourism_16.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_17.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F10%2Fserdang-tourism_17.jpeg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_18.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F10%2Fserdang-tourism_18.jpeg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F10%2Fserdang-tourism_22.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_23.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F10%2Fserdang-tourism_23.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_25.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F10%2Fserdang-tourism_25.jpeg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_28.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F10%2Fserdang-tourism_28.jpeg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_29.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F10%2Fserdang-tourism_29.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_30.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F10%2Fserdang-tourism_30.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/serdang-tourism_32.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F10%2Fserdang-tourism_32.jpg&q=75"></div>
 
 想找个好玩、好吃、还能趴趴走的地方？那就来沙登吧！这个兼具传统与现代魅力的小镇，是雪兰莪规模最大的华人新村，绝对是一日游的理想去处。
 
@@ -3780,9 +3780,9 @@ klang_tourism_19&20：
 
 *2024-10-04 02:35｜Lau Sook May*
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/10/1004-04.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>配合2025旅游年办嘉年华 雪州展示美食和文化魅力</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F10%2F1004-04.jpg&q=75"></div><p align="center"><em>配合2025旅游年办嘉年华 雪州展示美食和文化魅力</em></p>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/09/Yb-Borhan-01.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F09%2FYb-Borhan-01.jpg&q=75"></div>
 
 （莎阿南4日讯）州政府配合2025年雪兰莪旅游年将在9个县区巡回举办嘉年华，以展示雪州传统美食和文化表演，吸引更多海内外游客前来探索雪州魅力。
 
@@ -3814,13 +3814,13 @@ klang_tourism_19&20：
 
 *2024-09-30 08:43｜Lau Sook May*
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/09/0930-10.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>2025雪州旅游年蓄势待发 12月推介吉祥物.旅游日历</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F09%2F0930-10.jpg&q=75"></div><p align="center"><em>2025雪州旅游年蓄势待发 12月推介吉祥物.旅游日历</em></p>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2020/06/Tourism-Selangor.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2020%2F06%2FTourism-Selangor.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/09/KKB01.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F09%2FKKB01.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/09/0915-08-1.jpg?w=800&ssl=1&quality=70"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F09%2F0915-08-1.jpg&q=75"></div>
 
 （莎阿南30日讯）雪兰莪旅游局集中火力推广即将到来的2025雪兰莪旅游年，并计划于12月推出吉祥物和主题曲！
 
@@ -3868,9 +3868,9 @@ klang_tourism_19&20：
 
 *2024-09-15 02:09｜Lau Sook May*
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/09/0915-08-1.jpg?w=800&ssl=1&quality=70"></div><p align="center"><em>学校假期遇上公假连假 欢迎游客玩转瓜雪！</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F09%2F0915-08-1.jpg&q=75"></div><p align="center"><em>学校假期遇上公假连假 欢迎游客玩转瓜雪！</em></p>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2024/09/0915-06-1.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2024%2F09%2F0915-06-1.jpg&q=75"></div>
 
 （莎阿南15日讯）适逢学校假期遇上公共假期连假，瓜拉雪兰莪市议会（MPKS）欢迎游客们一起来玩转瓜雪，探索不一样的旅游体验！
 
@@ -3892,15 +3892,15 @@ klang_tourism_19&20：
 
 *2025-10-25 00:00｜刘淑美*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/48e9ea5c3a313c3a7aab55d23c1f1f7b.png?w=800&ssl=1&quality=75"></div><p align="center"><em>【新村志】双溪威新村：都市角落的人情味</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F48e9ea5c3a313c3a7aab55d23c1f1f7b.png&q=75"></div><p align="center"><em>【新村志】双溪威新村：都市角落的人情味</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/86d8e25f516ae6e573df95537e51b809.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F86d8e25f516ae6e573df95537e51b809.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/871faefcafd6ab42200c3fac354e7376.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F871faefcafd6ab42200c3fac354e7376.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/db1ef3cdec35f3a8096060da5a8008e3.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fdb1ef3cdec35f3a8096060da5a8008e3.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/b2e13ff6a2c88c75e27cccbe38d42371.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fb2e13ff6a2c88c75e27cccbe38d42371.png&q=75"></div>
 
 在八打灵再也的摩天大楼与车流之间，竟有一隅保留乡土记忆的新村——双溪威新村。毗邻繁忙的联邦大道，它既承载着城市化进程的变迁，也延续着质朴的人情味与历史痕迹。
 
@@ -3920,11 +3920,11 @@ klang_tourism_19&20：
 
 新村的小贩多由本地人经营，不少更已传承至第二代，继续守护那份浓厚的人情味。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/5fcdc169e1864f11ccb002387f6660d6.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F5fcdc169e1864f11ccb002387f6660d6.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/5c23e3b2111f6af4b7822c96bd0fd1cb.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F5c23e3b2111f6af4b7822c96bd0fd1cb.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/c2b52304d45fb129635dfa10a7276223.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fc2b52304d45fb129635dfa10a7276223.png&q=75"></div>
 
 村长陈有才是深受村民敬重的人物。他不仅是新村的带头人，更是推动双溪威历史文物馆建设的重要推手。
 
@@ -3934,7 +3934,7 @@ klang_tourism_19&20：
 
 虽然官方名称已改为“斯里斯迪亚新村”，但陈有才坦言，大家还是习惯叫“双溪威”，因为一说这个名字，立刻就能联想到这里。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/bcac9f903763c550749dddcacf1bc0fc.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2Fbcac9f903763c550749dddcacf1bc0fc.png&q=75"></div>
 
 若想真正感受双溪威新村的独特魅力，不妨走进双溪威历史文物馆。这里像一条时光隧道，承载着村民的共同记忆。
 
@@ -3954,9 +3954,9 @@ klang_tourism_19&20：
 
 遗憾的是，这座戏院先后经历两次火灾，如今已荒废，只剩斑驳的外墙还在诉说往日的辉煌。对老一辈来说，戏院不仅是一栋建筑，更是青春与社区情感的寄托。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/7fe90301224b3f3d7c91d251c7fd01b6.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F7fe90301224b3f3d7c91d251c7fd01b6.png&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/41864a4df07497fac06f069c502c0cc1.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F41864a4df07497fac06f069c502c0cc1.png&q=75"></div>
 
 由于紧急法令，我随父母从旧巴生路迁入双溪威新村，从此在这里落地生根。
 
@@ -3966,7 +3966,7 @@ klang_tourism_19&20：
 
 如今举家搬迁至莎阿南，兄弟姐妹各自成家，但我仍常回新村巴刹找老朋友喝茶，双溪威始终是我心中的家。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/8d4ed5701da7a86ddffa9e324d52892a.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F8d4ed5701da7a86ddffa9e324d52892a.png&q=75"></div>
 
 我13岁随家人从吉隆坡旧巴生路迁至双溪威新村，父母靠割胶种菜为生。巴刹前的糕点那时只需几毛钱，我也曾骑脚车在戏院旁卖冰水、卖水果贴补家用。
 
@@ -3974,7 +3974,7 @@ klang_tourism_19&20：
 
 由于家庭成员众多，我已搬离了新村的祖屋，弟弟依然留在这里生活。但我始终念旧，每逢节庆都会回到双溪威，与村民同庆。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/10/1fccf81fd7bc3aa50d2db503629a3a3c.png?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F10%2F1fccf81fd7bc3aa50d2db503629a3a3c.png&q=75"></div>
 
 我在双溪威新村土生土长，父亲是个有眼光的商人，还曾买下英国奥斯汀轿车。
 
@@ -3990,11 +3990,11 @@ klang_tourism_19&20：
 
 *2025-08-13 03:30*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/7102f2d9fed9f0d46fa427081849f786.jpg?w=800&ssl=1&quality=55"></div><p align="center"><em>从蚶田到景点 双溪由渔村华丽转身 【2/2】</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F7102f2d9fed9f0d46fa427081849f786.jpg&q=45"></div><p align="center"><em>从蚶田到景点 双溪由渔村华丽转身 【2/2】</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/d5cedd027c0a2367129a1c4fb70d241b.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2Fd5cedd027c0a2367129a1c4fb70d241b.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/8baf8764f81a66b8cf85435141fe4432.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F8baf8764f81a66b8cf85435141fe4432.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2Fbd30e8edf8265d50236f1d1b8d986262.jpg&q=75"></div>
 
@@ -4016,15 +4016,15 @@ Siham街是村里的独特风景。过去，许多村民在家门前剥蚶，蚶
 
 提到双溪由的美食，大家会想到啦啦煎或鲜蚶炒粿条，但村民们最念念不忘的是淋上咖哩汁的鸡饭。这道古早味美食只在周末供应。此外，另一个推荐的美食是叻沙，特别之处在于它加入了新鲜甜美的鲜蚶和拉拉。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/d5b407e17b64aa40d7610d2bff0ee5ed.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2Fd5b407e17b64aa40d7610d2bff0ee5ed.jpg&q=75"></div>
 
 这座村里历史最悠久的古庙，最早建于大街上的一间亚答屋，1949年重建，至今已有百年历史，主要供奉李府童子爷。传说早期村内的河畔曾有鳄鱼出没，村民请童子爷坐镇后，鳄鱼才逐渐消失。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/2e7f943d9644d03f0cf48a19906a7149.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F2e7f943d9644d03f0cf48a19906a7149.jpg&q=75"></div>
 
 ☉百年老校： 巴西不南邦启智华小 启智学校创办于1919年，是瓜雪县最早成立的公立华文学校，也是双溪由与巴西不南邦渔村村民受教育的主要华小。
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/b9746bb52585e3e979ec6c0aa7ce415f.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2Fb9746bb52585e3e979ec6c0aa7ce415f.jpg&q=75"></div>
 
 尽管已年过80，两位铸铁和铸铝的老师傅依然坚持用双手展现传统手艺的独特魅力。他们用铁棍锤打成刀具和各类工具，力求传承这一传统手艺。
 
@@ -4042,13 +4042,13 @@ Siham街是村里的独特风景。过去，许多村民在家门前剥蚶，蚶
 
 *2025-08-13 03:00*
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/36bce4a6b06e354bd0237db632bc7fba.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>百年蚶村 听双溪由潮起潮落【1/2】</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F36bce4a6b06e354bd0237db632bc7fba.jpg&q=75"></div><p align="center"><em>百年蚶村 听双溪由潮起潮落【1/2】</em></p>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/f62b09ff964ee8399919cb3e6eec7d02.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2Ff62b09ff964ee8399919cb3e6eec7d02.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/7102f2d9fed9f0d46fa427081849f786.jpg?w=800&ssl=1&quality=55"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F7102f2d9fed9f0d46fa427081849f786.jpg&q=45"></div>
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/5efc42a5026bf7d05dbad61798b3c1c0.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F5efc42a5026bf7d05dbad61798b3c1c0.jpg&q=75"></div>
 
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F871daa1fe665d4e7b6edf50bff182a26.jpg&q=75"></div>
 
@@ -4082,7 +4082,7 @@ Siham街是村里的独特风景。过去，许多村民在家门前剥蚶，蚶
 
 村民们自豪的说道：“尤其是明虾，号称全马第二好吃！”
 
-<div align="center"><img src="https://i0.wp.com/mssb-media.xcms.io/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2025/08/634acb6a7f3e9369e19c9f6bb9b85347.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fmssb-media.xcms.io%2Fpublisher-c1a3f893382d2b2f8a9aa22a654d9c97%2F2025%2F08%2F634acb6a7f3e9369e19c9f6bb9b85347.jpg&q=75"></div>
 
 由于位于河口沼泽地的有利位置，双溪由渔村自1995年起兴起养蚶业，并于1998年成为全马最大的蚶产区，甚至曾出口到国外，因此获得了“鲜蚶之乡”的美誉。
 
@@ -4104,21 +4104,21 @@ Siham街是村里的独特风景。过去，许多村民在家门前剥蚶，蚶
 
 雪兰莪州千百家村，不仅是数千户家庭落地生根的见证，更是一段关于迁徙、适应与团结的集体记忆。 对村民而言，这里不仅是“家”，更是人生轨迹的重要起点，承载着浓浓人情与身份认同。
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/WhatsApp-Image-2025-07-21-at-09.04.23.jpeg?w=800&ssl=1&quality=55"></div><p align="center"><em>【新村志】从迁徙到扎根 千百家村的半世纪故事</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F07%2FWhatsApp-Image-2025-07-21-at-09.04.23.jpeg&q=60"></div><p align="center"><em>【新村志】从迁徙到扎根 千百家村的半世纪故事</em></p>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/Pic-3-1-500x333.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F07%2FPic-3-1-500x333.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/WhatsApp-Image-2025-07-21-at-09.04.23-1-500x375.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F07%2FWhatsApp-Image-2025-07-21-at-09.04.23-1-500x375.jpeg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/Pic-2-2-500x333.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F07%2FPic-2-2-500x333.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/Pic-6-1-500x333.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F07%2FPic-6-1-500x333.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/Pic-7-1-500x333.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F07%2FPic-7-1-500x333.jpg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/WhatsApp-Image-2025-07-21-at-09.04.24-500x375.jpeg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F07%2FWhatsApp-Image-2025-07-21-at-09.04.24-500x375.jpeg&q=75"></div>
 
-<div align="center"><img src="https://i0.wp.com/selangorkini.my/zh-hans/wp-content/uploads/2025/07/HFT_1572-2-500x333.jpg?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fselangorkini.my%2Fzh-hans%2Fwp-content%2Fuploads%2F2025%2F07%2FHFT_1572-2-500x333.jpg&q=75"></div>
 
 （莎阿南21日讯）雪兰莪州千百家村（Kampung Chempaka），不仅是数千户家庭落地生根的见证，更是一段关于迁徙、适应与团结的集体记忆。
 

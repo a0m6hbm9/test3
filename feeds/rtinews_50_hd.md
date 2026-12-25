@@ -4,7 +4,7 @@
 
 [Rti央廣新聞] 孟加拉前總理哈希納(Sheikh Hasina)所屬政黨「人民聯盟黨」(Awami League)表示，這位在2024年一場起義...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/dde86401-0557-4d49-ae09-ce30332b4915.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>孟加拉前總理哈希納(Sheikh Hasina)將於28日結束流亡歲月，從印度返國。 檔案照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fdde86401-0557-4d49-ae09-ce30332b4915.jpg&q=75"></div><p align="center"><em>孟加拉前總理哈希納(Sheikh Hasina)將於28日結束流亡歲月，從印度返國。 檔案照。</em></p>
 
 孟加拉前總理哈希納(Sheikh Hasina)所屬政黨「人民聯盟黨」(Awami League)表示，這位在2024年一場起義中遭推翻下台的前總理，將於28日自印度結束流亡返國，號召支持者大規模集結。
 
@@ -36,7 +36,7 @@
 
 [Rti央廣新聞] 日本明天(26日)起將迎接入冬以來最強寒流，就連東京都心也有機會飄雪。根據預測，明天下午至入夜不久，...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/9a8ad994-c271-4e08-ad94-865f75d215c4.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>東京淺草寺細雪紛飛。攝於2026年12月21日。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F9a8ad994-c271-4e08-ad94-865f75d215c4.jpg&q=75"></div><p align="center"><em>東京淺草寺細雪紛飛。攝於2026年12月21日。</em></p>
 
 日本明天(26日)起將迎接入冬以來最強寒流，就連東京都心也有機會飄雪。 根據預測，明天下午至入夜不久，關東南部部分平地可能下雪或降霰。日本海沿岸則將迎來大雪，部分地區48小時降雪量恐達100公分，為年末返鄉及出遊交通增添變數。 日本氣象資訊網站tenki.jp報導，明天至後天(27日)，日本將受到強烈的冬季型氣壓配置影響，北日本及西日本的日本海沿岸地區，上空約1500公尺處將有攝氏零下12度以下的冷空氣流入，是今年入冬以來最強的一波寒流。 關東及東海地區明後2天主要在山區降雪，不過，明天下午關東南部的平地也可能下雪或降霰，東京都心也有機會見到雪花。 這波平地降雪預計從午後持續至入夜不久，時間不長、雪量也不多，但內陸部分地區到了晚間可能覆上一層薄雪，開車出門的民眾須留意路況變化及路面結冰。 相較下，日本海沿岸的雪勢將更為猛烈。北陸、近畿北部及山陰地區受到「日本海寒帶氣團輻合帶」(JPCZ)影響，雪勢可能在短時間內迅速增強，積雪厚度也會快速增加，預計截至27日下午6時的48小時降雪量，部分地區可能達到100公分左右，恐發生車輛受困、交通中斷等情況。 所謂「日本海寒帶氣團輻合帶」，是指來自西伯利亞的冷空氣受到朝鮮半島北部長白山脈阻擋，分成兩股氣流後，在日本海上空重新匯合，使雪雲更容易發展。當這些雪雲接連移入陸地，往往會在短時間內帶來驚人的降雪量。 此外，平時較少下雪的近畿南部、山陽及四國地區，這次也可能出現積雪。北海道及東北地區從今天起不僅雪勢增強，風勢也將逐漸加大，恐因暴風雪導致能見度下降，對交通的影響可能持續至27日。 由於這波寒流正好碰上日本年末返鄉及出遊高峰，專家提醒，民眾出門前除了掌握最新天氣預報，也別忘了確認道路及交通資訊，必要時可考慮調整出發時間或變更路線，避免行程受到大雪影響。
 
@@ -50,7 +50,7 @@
 
 [Rti央廣新聞] 今年7月在法國里昂聽障網球世界盃聯手擊敗德國隊、勇奪銅牌的林家文與賴妤甄，25日再度合體揮拍，不過...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/d6b831c7-ae93-45a2-9fb2-7a8e70c91d5e.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>聽障網球好手賴妤甄、林家文首度搭檔挑戰匹克球友誼賽，以15比13險勝Jessie教練與滬江高中董事長許恒進。圖為左起Jessie、許恒進、賴妤甄及林家文。（蔡再基提供）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fd6b831c7-ae93-45a2-9fb2-7a8e70c91d5e.jpg&q=75"></div><p align="center"><em>聽障網球好手賴妤甄、林家文首度搭檔挑戰匹克球友誼賽，以15比13險勝Jessie教練與滬江高中董事長許恒進。圖為左起Jessie、許恒進、賴妤甄及林家文。（蔡再基提供）</em></p>
 
 今年7月在法國里昂聽障網球世界盃聯手擊敗德國隊、勇奪銅牌的林家文與賴妤甄，25日再度合體揮拍，不過這次挑戰的是近年快速興起的匹克球運動。兩人也將參加12月31日登場的跨年匹克球錦標賽，有機會在混合雙打賽事中正面交鋒。
 
@@ -74,7 +74,7 @@
 
 [Rti央廣新聞] 美國有線電視新聞網(CNN)24日報導，風強浪急、海水冰冷刺骨的白令海(Bering Sea)，是美國漁獲量最大的...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/d5910868-ed65-4f70-bf43-49d990f201fb.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>白令海酸化嚴重，科學家警告，恐腐蝕帝王蟹等生物外殼。圖為在遷徙季節，一大群短尾水薙鳥聚集在阿拉斯加白令海島嶼附近的水面上。資料照片。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fd5910868-ed65-4f70-bf43-49d990f201fb.jpg&q=75"></div><p align="center"><em>白令海酸化嚴重，科學家警告，恐腐蝕帝王蟹等生物外殼。圖為在遷徙季節，一大群短尾水薙鳥聚集在阿拉斯加白令海島嶼附近的水面上。資料照片。</em></p>
 
 美國有線電視新聞網(CNN)24日報導，風強浪急、海水冰冷刺骨的白令海(Bering Sea)，是美國漁獲量最大的漁場，盛產如紅帝王蟹(red king crab)和雪蟹(snow crab)等高經濟價值的物種。然而，該地區正浮現一項新危機，威脅到這些珍貴物種的繁殖、骨骼與外殼建構、以及生長發育的能力。
 
@@ -162,7 +162,7 @@
 
 [Rti央廣新聞] 海基會秘書長羅文嘉日前表示，台商協會多次邀海基會人員參加活動，對岸都未同意。中國國台辦發言人陳斌...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261216000063.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中國國台辦發言人陳斌華16日在例行記者會上，回應台灣海基會人員赴陸遭拒的問題，重彈「九二共識」舊調。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261216000063.jpg&q=75"></div><p align="center"><em>中國國台辦發言人陳斌華16日在例行記者會上，回應台灣海基會人員赴陸遭拒的問題，重彈「九二共識」舊調。</em></p>
 
 海基會秘書長羅文嘉日前表示，台商協會多次邀海基會人員參加活動，對岸都未同意。中國國台辦發言人陳斌華今天(16日)則重提陸方立場，聲稱承認「體現一個中國原則的九二共識」，兩岸兩會才能重啟對話。
 
@@ -188,7 +188,7 @@
 
 [Rti央廣新聞] 每當兩岸關係緊張，總有人把「多交流」當成解方，包括青年團多辦幾梯、城市論壇照常舉行，彷彿見面的次...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/bb1100ba-0d02-4fab-be2b-94ca13746ca1.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>學者認為，要改善兩岸關係，雙方得有說出分歧的空間，也得有在意見不同時繼續往來的安全感，而不是以表面的政治前提模糊彼此的差異。示意圖。(AI生成圖)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fbb1100ba-0d02-4fab-be2b-94ca13746ca1.jpg&q=75"></div><p align="center"><em>學者認為，要改善兩岸關係，雙方得有說出分歧的空間，也得有在意見不同時繼續往來的安全感，而不是以表面的政治前提模糊彼此的差異。示意圖。(AI生成圖)</em></p>
 
 每當兩岸關係緊張，總有人把「多交流」當成解方，包括青年團多辦幾梯、城市論壇照常舉行，彷彿見面的次數多了，政治互信就會跟著增加；然而，北京一邊邀請台灣青年赴中參訪，一邊保留對台使用武力的選項，還以「懲獨22條」擴大法律威嚇。問題是，倘若台灣人可以受邀赴中談創業，卻得掂量公開談論台灣主權的風險，這樣的往來再熱絡，離關係正常化還有多遠？
 
@@ -1040,7 +1040,7 @@
 
 [Rti央廣新聞] 人工智慧(AI)商機持續擴大，帶動半導體產業加速擴產，外界憂心水電供應恐成為台灣半導體產業發展的瓶頸...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/3aff1f6f-1d2d-49fc-8c6c-fe3379ccf581.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>經濟部長龔明鑫接受網路節目訪問，談到半導體產業發展等議題。資料照片。(楊文君攝)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F3aff1f6f-1d2d-49fc-8c6c-fe3379ccf581.jpg&q=75"></div><p align="center"><em>經濟部長龔明鑫接受網路節目訪問，談到半導體產業發展等議題。資料照片。(楊文君攝)</em></p>
 
 人工智慧 (AI) 商機持續擴大，帶動半導體產業加速擴產，外界憂心水電供應恐成為台灣半導體產業發展的瓶頸。經濟部長龔明鑫今天 (25 日 ) 接受網路節目《 Emmy 追劇時間》專訪時表示，已有半導體業者提出 2030 年後的用地需求，台灣不能因為水電問題就自我設限，而是應該做好準備，滿足產業發展所需的資源。
 
@@ -1062,7 +1062,7 @@
 
 [Rti央廣新聞] 普發現金時程出爐，財政部今天(23日)表示，明年1月20日至1月24日開放登記網站預登記，依身分證字號及居...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/77207d3e-6c55-4b1d-8116-e2cf22a7d34f.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>2027年度「AI紅利全民共享」普發現金新台幣1萬元時程，1月20日起預登記、1月26日首批入帳，ATM與郵局領現則於2月中旬後陸續開放。(財政部提供)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F77207d3e-6c55-4b1d-8116-e2cf22a7d34f.jpg&q=75"></div><p align="center"><em>2027年度「AI紅利全民共享」普發現金新台幣1萬元時程，1月20日起預登記、1月26日首批入帳，ATM與郵局領現則於2月中旬後陸續開放。(財政部提供)</em></p>
 
 普發現金時程出爐，財政部今天(23日)表示，明年1月20日至1月24日開放登記網站預登記，依身分證字號及居留證號尾數分流，1月25日起全面開放「登記入帳」，1月26日為首批入帳日；ATM領現與郵局領現分別在2月15日及2月22日陸續開放，民眾可依意願選擇管道。
 
@@ -1090,7 +1090,7 @@
 
 2026-12-21 13:45(12-21 13:47更新)
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261130000015.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261130000015.jpg&q=75"></div>
 
 台股21日終場上漲1083點，收在39520點，連續第4個交易日收紅。資料照片。
 
@@ -1106,7 +1106,7 @@
 
 [Rti央廣新聞] 人工智慧(AI)逐漸取代部分人力，企業能否因此解僱員工？勞動部今天(15日)發布職場AI指引，強調雇主不能...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/3f8f7fcb-78c2-4cfb-9c23-15e985c51a15.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>勞動部次長李健鴻強調，即使AI改變了部分工作流程或工作內容，只要企業的業務性質沒有實質改變，就不能單憑引進AI裁員。資料照。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F3f8f7fcb-78c2-4cfb-9c23-15e985c51a15.jpg&q=75"></div><p align="center"><em>勞動部次長李健鴻強調，即使AI改變了部分工作流程或工作內容，只要企業的業務性質沒有實質改變，就不能單憑引進AI裁員。資料照。</em></p>
 
 人工智慧 (AI) 逐漸取代部分人力，企業能否因此解僱員工？勞動部今天 (15 日 ) 發布職場 AI 指引，強調雇主不能單純以導入 AI 為由解僱勞工。勞動部次長李健鴻也透露，國內上個月就有 2 起相關訴訟，法院都認定雇主未善盡安置義務，判決勞工勝訴。
 
@@ -1134,7 +1134,7 @@
 
 [Rti央廣新聞] 中央銀行今天(17日)決議升息半碼(0.125個百分點)，重貼現率升至2.125%；房市管制則有4大鬆綁，包含刪除...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/20261217000151.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>中央銀行17日舉行第4季理監事會議，決議升息半碼並推出4項房市信用管制鬆綁措施。資料照</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F20261217000151.jpg&q=75"></div><p align="center"><em>中央銀行17日舉行第4季理監事會議，決議升息半碼並推出4項房市信用管制鬆綁措施。資料照</em></p>
 
 中央銀行今天(17日)決議升息半碼(0.125個百分點)，重貼現率升至2.125%；房市管制則有4大鬆綁，包含刪除自然人第2戶購屋貸款的貸款成數上限規定，調整高價住宅認定標準等。 房仲認為，這次放寬措施對市場的正面助益，預期將大於升息半碼所帶來的短期成本，房市交易有望逐步回溫。 央行今天舉行第4季理監事會議，決議升息半碼(0.125個百分點)，終止利率連10凍，重貼現率升至2.125%，為金融海嘯以來最高水準。同時，房市管制有4大鬆綁，自18日起實施。其中，刪除自然人第2戶購屋貸款的貸款成數上限規定；調整公司法人購置住宅貸款、自然人購置高價住宅貸款及第3戶以上購屋貸款、餘屋貸款的貸款成數上限，均由3成調升為4成。 此外，調整高價住宅認定標準，台北市由新台幣7千萬元以上調整為8千萬元以上，新北市由6千萬元以上調整為7千萬元以上，其他地區由4千萬元以上調整為5千萬元以上。另刪除工業區閒置土地抵押貸款規定。 台北市不動產仲介公會理事長蘇金城表示，升息半碼，調升幅度不算大，但仍會增加購屋者的利息負擔，尤其目前房價基期仍高，民眾購屋負擔沉重，銀行未來是否進一步調整房貸利率，值得持續觀察。不過，相較於過去信用管制造成部分購屋族貸款成數不足、資金調度困難，這次放寬措施對市場的正面助益，預期將大於半碼升息所帶來的短期成本。 台灣房屋集團趨勢中心執行長張旭嵐表示，升息半碼後，千萬房貸族每月還款負擔約增加600至700元，壓力略升，但對民眾購屋決策干擾不至於太大，搭配信用管制1年內第3度鬆綁的緩衝，房地產可望維持溫和回穩的步調，後續房市發展仍趨向審慎樂觀。 張旭嵐指出，豪宅限貸的總價帶上修，可讓青睞中坪數的換屋買家，不必擔心觸及限貸門檻導致成數大降，對換屋族是一大利多。 永慶房屋研展中心副理陳金萍表示，這次央行政策呈現「利率緊、信用鬆」，儘管升息將增加購屋及持有成本，但信用管制進一步鬆綁，有助降低購屋族自備款壓力。尤其過去兩年受限於貸款成數、延後購屋計畫的換屋族及中高總價住宅買方，可望獲得較明顯的正面助益。 信義房屋不動產企研室專案經理曾敬德表示，今年算是管制大幅放寬的一年，觀察對於換屋族最為有利，包括第2套房貸從5成慢慢放寬，到這季已經取消管制，有助於換屋族資金籌措，而高價住宅認定也拉高千萬元，可幫助換屋族群購置條件好一些的住宅。 展望後市，中信房屋研展室副理莊思敏認為，這次信用管制鬆綁有望逐步釋放過去受到抑制的購買需求，帶動市場買氣回流，房市交易也有機會逐步回溫。
 
@@ -1148,7 +1148,7 @@
 
 [Rti央廣新聞] 為降低勞工從屋頂墜落、施工架倒塌等重大職災發生的風險，勞動部今天(22日)公告，明年元旦起，雇主在安...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/264c5ded-c0be-4c86-b332-ff55a19c5571.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>勞動部表示，明年元旦起，雇主在安排勞工從事法定危險作業前，必須先完成風險評估、做好安全防護，並向勞動檢查機構通報。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F264c5ded-c0be-4c86-b332-ff55a19c5571.jpg&q=75"></div><p align="center"><em>勞動部表示，明年元旦起，雇主在安排勞工從事法定危險作業前，必須先完成風險評估、做好安全防護，並向勞動檢查機構通報。</em></p>
 
 為降低勞工從屋頂墜落、施工架倒塌等重大職災發生的風險，勞動部今天(22日)公告，明年元旦起，雇主在安排勞工從事法定危險作業前，必須先完成風險評估、做好安全防護，並向勞動檢查機構通報。新制上路初期將有3個月的宣導及輔導期。
 
@@ -1174,7 +1174,7 @@
 
 [Rti央廣新聞] 美國持續強化對中國的晶片出口管制，經濟部長龔明鑫今天(25日)接受網路節目專訪時表示，台美政府之間已...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/d3ccd3bc-1db1-49f1-ab83-7398a227afa0.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>台灣擬強化高階晶片出口管制。示意圖。(圖 : unsplash)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Fd3ccd3bc-1db1-49f1-ab83-7398a227afa0.jpg&q=75"></div><p align="center"><em>台灣擬強化高階晶片出口管制。示意圖。(圖 : unsplash)</em></p>
 
 美國持續強化對中國的晶片出口管制，經濟部長龔明鑫今天 (25 日 ) 接受網路節目專訪時表示，台美政府之間已有一定默契，雙方定期召開會議、交換資訊，隨著台美簽署對等貿易協定 (ART) ，相關出口管制措施也將進一步法制化，主要會從貿易法著手。龔明鑫也認為，未來美中科技競爭將是一場技術及資本密集度的戰爭，美國有龐大的資本市場支撐，長期而言應該仍具有優勢。
 
@@ -1204,7 +1204,7 @@
 
 [Rti央廣新聞] 外界憂心人工智慧(AI)泡沫化，經濟部長龔明鑫今天(25日)接受網路節目專訪時表示，AI就像是再一次的工業...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/3be3d268-9b66-438b-8053-8727e8d6b9d2.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>經濟部長龔明鑫表示，AI是再一次的工業革命，實體產業發展趨勢不可逆。資料照片。(謝佳興 攝)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F3be3d268-9b66-438b-8053-8727e8d6b9d2.jpg&q=75"></div><p align="center"><em>經濟部長龔明鑫表示，AI是再一次的工業革命，實體產業發展趨勢不可逆。資料照片。(謝佳興 攝)</em></p>
 
 外界憂心人工智慧 (AI) 泡沫化，經濟部長龔明鑫今天 (25 日 ) 接受網路節目專訪時表示， AI 就像是再一次的工業革命，實體產業發展趨勢不可逆，目前部分高科技產業的訂單已看到 2029 年，甚至有半導體業者已提出 2030 年後的用地需求。他比較擔心的是，企業現金流能否支應龐大的資本支出，短期資本市場可能會有波動。
 
@@ -1230,7 +1230,7 @@ AI 熱潮帶動台灣經濟及股市表現亮眼，但隨著國際 AI 大廠投�
 
 [Rti央廣新聞] 在 2026 年四次川習會後，美國與中國在科技管制與貿易政策的衝突是否會逐漸降低，是今年全球所關注的焦...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/f28829fa-e4d1-47bf-ae19-ee28c58ee3c6.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>《出口管制現代化法案》對半導體廠商的影響大(AI圖∕程寬厚)</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2Ff28829fa-e4d1-47bf-ae19-ee28c58ee3c6.jpg&q=75"></div><p align="center"><em>《出口管制現代化法案》對半導體廠商的影響大(AI圖∕程寬厚)</em></p>
 
 在 2026 年四次川習會後，美國與中國在科技管制與貿易政策的衝突是否會逐漸降低，是今年全球所關注的焦點。然而，今年以來，包含美國的美超微（Supermicro）公司涉及的晶片偷運中國問題，以及美國輝達（Nvidia）公司與新加坡商 Megaspeed 交易可能涉及轉運先進晶片至中國的事件被揭露後，美國國會對於美國行政部門的晶片管制落實程度已高度重視。為此，美國參議院與眾議院已陸續通過《出口管制現代化法案》（Export Controls Modernization Act），強化對中國的科技出口管制政策。
 
@@ -1244,7 +1244,7 @@ AI 熱潮帶動台灣經濟及股市表現亮眼，但隨著國際 AI 大廠投�
 
 《出口管制現代化法案》除了禁止企業向中國出售最先進晶片外，對於部分核准出口的成熟製程晶片也進一步管制銷售總量，新法案規定未來准許銷售至中國與澳門等地的晶片不能超過供應美國市場數量的 50%，且必須滿足美國市場的需求後才可以對中國市場供貨。換句話說，未來晶片製造或使用晶片的品牌廠商必須確保滿足美國市場的需求後，才可以向中國市場出貨。因此，在美國新法實施後，對中國而言，除了無法取得先進晶片影響外，若中國企業與美國市場均有使用的成熟製程晶片也會受到管制。因此，中國 AI 產業的發展將會受到進一步的限制。若進一步考慮美國對半導體設備維修的管制，則中國既有的半導體生產也可能會受到影響。
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/RTI/content/637868a9-e58d-4690-94a9-f3e65bb5ad35.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2FRTI%2Fcontent%2F637868a9-e58d-4690-94a9-f3e65bb5ad35.jpg&q=75"></div>
 
 【《出口管制現代化法案》對我國半導體產業的可能影響範圍】
 
@@ -1254,7 +1254,7 @@ AI 熱潮帶動台灣經濟及股市表現亮眼，但隨著國際 AI 大廠投�
 
 最後，在中國市場同款晶片銷售不能大於美國市場銷售量的一半的規定下，中國市場的銷售將面對更嚴格的限制。中國晶片銷售市場占比大的台灣廠商受《出口管制現代化法案》的影響會愈大。儘管新法案對中國市場占比銷售愈大的廠商影響愈多，美國政府更須要嚴格打擊晶片藉由其他國家轉運的行為，否則，當法律規範愈嚴格時，晶片轉運的套利空間愈大，轉運動機就不會消失。對政府而言，除了取締外，讓廠商了解違反美國法律被處罰的金額與列入實體清單所需支付的代價，將遠高於協助轉運的獲利，才可以有效杜絕違規轉運的行為。
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/RTI/content/8296f97f-148e-48f7-8f62-1257b32c4b2b.jpg?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2FRTI%2Fcontent%2F8296f97f-148e-48f7-8f62-1257b32c4b2b.jpg&q=75"></div>
 
 標籤：Rti、中央廣播電臺、Radio Taiwan International、央廣、中央電台
 
@@ -1266,7 +1266,7 @@ AI 熱潮帶動台灣經濟及股市表現亮眼，但隨著國際 AI 大廠投�
 
 [Rti央廣新聞] 美國總統川普24日表示，很快將簽署晶片出口管制法案。分析師指出，對台積電等以美系客戶為主的業者直接...
 
-<div align="center"><img src="https://i0.wp.com/d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/5f19ffba-460d-4b54-a030-3fc85712f17e.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>川普將簽晶片管制法，分析師指出，對台積電等以美系客戶為主的業者直接影響有限。示意圖。</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fd1qd3zoyy91a2c.cloudfront.net%2Fimage%2Frti%2Fimages%2Flistimg%2F2026%2F12%2Flarge%2F5f19ffba-460d-4b54-a030-3fc85712f17e.jpg&q=75"></div><p align="center"><em>川普將簽晶片管制法，分析師指出，對台積電等以美系客戶為主的業者直接影響有限。示意圖。</em></p>
 
 美國總統川普24日表示，很快將簽署晶片出口管制法案。分析師指出，對台積電等以美系客戶為主的業者直接影響有限，應關注中國與東南亞客戶及高階產品占比較高的台廠，且合規成本主要影響營業利益率而非毛利率。 外媒報導，美國這項針對人工智慧(AI)晶片與晶片製造設備的新出口限制一旦簽署生效，預料將加劇華府與北京之間的緊張關係。中國政府正在考慮，若這項法案成為法律，將對稀土出口實施廣泛的新限制，包括可能全面禁止出口。
 

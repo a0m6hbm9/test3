@@ -284,7 +284,7 @@ Press release regarding the launch of the World Bank World Development Report 20
 
 *2026-10-12 15:01*
 
-<div align="center"><img src="https://i0.wp.com/www.shihang.org/zh/news/immersive-story/2026/10/12/media_113978fcb65ec3073bd4f60df3f08e1b6707ac719.avif?w=1200&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fwww.shihang.org%2Fzh%2Fnews%2Fimmersive-story%2F2026%2F10%2F12%2Fmedia_113978fcb65ec3073bd4f60df3f08e1b6707ac719.avif%3Foptimize%3Dmedium&q=75"></div>
 
 在东亚与太平洋地区动员私人资本，利用数字化、人工智能和创新解决方案
 

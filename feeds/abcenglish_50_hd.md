@@ -1,3 +1,33 @@
+### Drag queen's circus skills and Australian roots shine on global stage
+
+*2026-12-25 20:01｜Sandra Moon and Sarah Krieg*
+
+Web developer by day, drag queen by night, it's a long way from Albury-Wodonga to Berlin for Oliver Smith-Wellnitz.
+
+標籤：Arts, Culture and Entertainment、Human Interest、Performing Arts
+
+
+---
+### Clarence Munyai, South African champ and Enhanced Games runner, dies aged 28
+
+*2026-12-25 19:59*
+
+Clarence Munyai, South Africa's national 200-metre record holder, has died at the age of 28, according to his family.
+
+標籤：Athletics、Sport
+
+
+---
+### Retailers look to Boxing Day sales for billion dollar boom after tough year
+
+*2026-12-25 19:44｜Melissa Brown*
+
+Bargain hunters are expected to cash in on the annual post-Christmas sales after a year of retail collapses and cyber hacks.
+
+標籤：Retail Industry
+
+
+---
 ### Australian technology set to change detection of deadly leftovers from war
 
 *2026-12-25 19:00｜Sarah Gerathy*
@@ -215,33 +245,3 @@ While people in Bethlehem have celebrated with hopes for a better future after y
 The bodies of two men have been found washed up on a shore after an extensive search for a missing recreational boat and its five occupants, including three children.
 
 標籤：Marine Incidents
-
-
----
-### Doumbe hands Jake Paul another devastating knockout loss
-
-*2026-12-25 00:35*
-
-Jake Paul suffers a stunning knockout loss to Cedric Doumbe in their cruiserweight contest in Dubai, with the Cameroon-born French fighter bringing an abrupt end to an otherwise underwhelming fight.
-
-標籤：Boxing
-
-
----
-### Cummins and Hazlewood return for Boxing Day Test
-
-*2026-12-24 23:13*
-
-Captain Pat Cummins and fellow star quick Josh Hazlewood will return for the Boxing Day Test as Australia attempt to avoid a historic series defeat to New Zealand.
-
-標籤：Cricket、Sport
-
-
----
-### Australian survivor of Pakistan terror attack forced to hide in bathroom for hours
-
-*2026-12-24 23:08*
-
-Declan McConchie wants the Australian government to formally declare the Reko Diq incident a terrorist attack so he and other Australians involved can access funds to help them move on.
-
-標籤：Terrorist Attacks、Terrorism

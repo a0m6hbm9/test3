@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant">
   <id>https://www.abc.net.au/news</id>
   <title>ABC News English（澳洲廣播公司英文）</title>
-  <updated>2026-12-25T19:00:37+00:00</updated>
+  <updated>2026-12-25T20:01:50+00:00</updated>
   <author>
     <name>ABC News English（澳洲廣播公司英文）</name>
   </author>
@@ -10,6 +10,48 @@
   <generator>rss_sources pipeline</generator>
   <icon>https://wsrv.nl/?n=-1&amp;we&amp;w=1200&amp;output=webp&amp;trim=1&amp;url=https%3A%2F%2Fexternal-content.duckduckgo.com%2Fip3%2Fwww.abc.net.au.ico</icon>
   <subtitle>ABC News English（澳洲廣播公司英文） 自動轉載 ─ 授權：版權屬澳洲廣播公司（ABC）及公眾</subtitle>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-26/aubrey-wodonga-drag-queen-germany-circus-aubrey-wodonga/107511378</id>
+    <title>Drag queen's circus skills and Australian roots shine on global stage</title>
+    <updated>2026-12-25T20:01:50+00:00</updated>
+    <author>
+      <name>Sandra Moon and Sarah Krieg</name>
+    </author>
+    <content type="html"><![CDATA[<p>Web developer by day, drag queen by night, it's a long way from Albury-Wodonga to Berlin for Oliver Smith-Wellnitz.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-26/aubrey-wodonga-drag-queen-germany-circus-aubrey-wodonga/107511378"/>
+    <summary>Web developer by day, drag queen by night, it's a long way from Albury-Wodonga to Berlin for Oliver Smith-Wellnitz.</summary>
+    <category term="Arts, Culture and Entertainment"/>
+    <category term="Human Interest"/>
+    <category term="Performing Arts"/>
+    <published>2026-12-25T20:01:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-26/clarence-munyai-sprinter-dies-aged-28/107537544</id>
+    <title>Clarence Munyai, South African champ and Enhanced Games runner, dies aged 28</title>
+    <updated>2026-12-25T19:59:46+00:00</updated>
+    <content type="html"><![CDATA[<p>Clarence Munyai, South Africa's national 200-metre record holder, has died at the age of 28, according to his family.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-26/clarence-munyai-sprinter-dies-aged-28/107537544"/>
+    <summary>Clarence Munyai, South Africa's national 200-metre record holder, has died at the age of 28, according to his family.</summary>
+    <category term="Athletics"/>
+    <category term="Sport"/>
+    <published>2026-12-25T19:59:46+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.abc.net.au/news/2026-12-26/australia-boxing-day-sales-2026-david-jones/107536548</id>
+    <title>Retailers look to Boxing Day sales for billion dollar boom after tough year</title>
+    <updated>2026-12-25T19:44:17+00:00</updated>
+    <author>
+      <name>Melissa Brown</name>
+    </author>
+    <content type="html"><![CDATA[<p>Bargain hunters are expected to cash in on the annual post-Christmas sales after a year of retail collapses and cyber hacks.
+</p>]]></content>
+    <link href="https://www.abc.net.au/news/2026-12-26/australia-boxing-day-sales-2026-david-jones/107536548"/>
+    <summary>Bargain hunters are expected to cash in on the annual post-Christmas sales after a year of retail collapses and cyber hacks.</summary>
+    <category term="Retail Industry"/>
+    <published>2026-12-25T19:44:17+00:00</published>
+  </entry>
   <entry>
     <id>https://www.abc.net.au/news/2026-12-26/new-sydney-made-device-to-change-how-landmines-cleared-globally/107524484</id>
     <title>Australian technology set to change detection of deadly leftovers from war</title>
@@ -324,40 +366,5 @@
     <summary>The bodies of two men have been found washed up on a shore after an extensive search for a missing recreational boat and its five occupants, including three children.</summary>
     <category term="Marine Incidents"/>
     <published>2026-12-25T01:04:36+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-25/jake-paul-cedric-doumbe/107536616</id>
-    <title>Doumbe hands Jake Paul another devastating knockout loss</title>
-    <updated>2026-12-25T00:35:09+00:00</updated>
-    <content type="html"><![CDATA[<p>Jake Paul suffers a stunning knockout loss to Cedric Doumbe in their cruiserweight contest in Dubai, with the Cameroon-born French fighter bringing an abrupt end to an otherwise underwhelming fight.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-25/jake-paul-cedric-doumbe/107536616"/>
-    <summary>Jake Paul suffers a stunning knockout loss to Cedric Doumbe in their cruiserweight contest in Dubai, with the Cameroon-born French fighter bringing an abrupt end to an otherwise underwhelming fight.</summary>
-    <category term="Boxing"/>
-    <published>2026-12-25T00:35:09+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-25/boxing-day-test-australia-vs-new-zealand/107534772</id>
-    <title>Cummins and Hazlewood return for Boxing Day Test</title>
-    <updated>2026-12-24T23:13:50+00:00</updated>
-    <content type="html"><![CDATA[<p>Captain Pat Cummins and fellow star quick Josh Hazlewood will return for the Boxing Day Test as Australia attempt to avoid a historic series defeat to New Zealand.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-25/boxing-day-test-australia-vs-new-zealand/107534772"/>
-    <summary>Captain Pat Cummins and fellow star quick Josh Hazlewood will return for the Boxing Day Test as Australia attempt to avoid a historic series defeat to New Zealand.</summary>
-    <category term="Cricket"/>
-    <category term="Sport"/>
-    <published>2026-12-24T23:13:50+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.abc.net.au/news/2026-12-25/australian-recounts-pakistan-reko-diq-balochistan-terror-attack/107536508</id>
-    <title>Australian survivor of Pakistan terror attack forced to hide in bathroom for hours</title>
-    <updated>2026-12-24T23:08:24+00:00</updated>
-    <content type="html"><![CDATA[<p>Declan McConchie wants the Australian government to formally declare the Reko Diq incident a terrorist attack so he and other Australians involved can access funds to help them move on.
-</p>]]></content>
-    <link href="https://www.abc.net.au/news/2026-12-25/australian-recounts-pakistan-reko-diq-balochistan-terror-attack/107536508"/>
-    <summary>Declan McConchie wants the Australian government to formally declare the Reko Diq incident a terrorist attack so he and other Australians involved can access funds to help them move on.</summary>
-    <category term="Terrorist Attacks"/>
-    <category term="Terrorism"/>
-    <published>2026-12-24T23:08:24+00:00</published>
   </entry>
 </feed>

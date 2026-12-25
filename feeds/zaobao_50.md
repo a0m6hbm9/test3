@@ -4,7 +4,7 @@
 
 圣诞节傍晚，伦多台一间私宅发生火患，消防员破门进入屋内灭火，救出一人送院。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/6b53bf397b03b59563d8740a76c49ad4f3735e7228d17322685542e5d07ca301?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F6b53bf397b03b59563d8740a76c49ad4f3735e7228d17322685542e5d07ca301%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 根据谷歌街景图像，事发地点一带是有地私宅区，沿街可见多间排屋。 （谷歌街景截图）
 
@@ -20,11 +20,11 @@
 
 德曼花园组屋圣诞节凌晨失火 三人送院约120人疏散
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/90dd24769de108497c96ea7c342219923ab1b59faeb49edbc2a47f9935b56939?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F90dd24769de108497c96ea7c342219923ab1b59faeb49edbc2a47f9935b56939&q=75"></div>
 
 淡滨尼组屋凌晨发生火患 五人送院约80人疏散
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/9f651d945e4dcdc17b40f6ee2a907a4d5fb06e6766f1c34d40a6526c973ed36c?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F9f651d945e4dcdc17b40f6ee2a907a4d5fb06e6766f1c34d40a6526c973ed36c&q=75"></div>
 
 民防部队指出，住宅火患的三大主要起因分别是烹煮食物时无人看管、电气火患，以及无人看管的点燃物品。
 
@@ -40,7 +40,7 @@
 
 *2026-12-25 19:21｜李庚洧*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/29cb3e2f4eeb742cf79f6a2a6ba112d9b88de898bcce29624697e0e17bb9b98c?w=800&ssl=1&quality=75"></div><p align="center"><em>新航一架飞往印度德里的空客A380客机，12月24日因起落架舱门故障，在起飞约一小时后折返樟宜机场。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F29cb3e2f4eeb742cf79f6a2a6ba112d9b88de898bcce29624697e0e17bb9b98c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>新航一架飞往印度德里的空客A380客机，12月24日因起落架舱门故障，在起飞约一小时后折返樟宜机场。 （档案照片）</em></p>
 
 新加坡航空公司 SQ406航班星期四（12月24日）从新加坡起飞前往印度德里，因起落架舱门出现技术故障，在起飞约一小时后折返樟宜机场。接替执飞的客机也因舱门被发现有轻微凹痕而延迟起飞。
 
@@ -52,9 +52,9 @@
 
 发言人说，原机组人员若继续执飞，将超过监管规定的飞行时间限制，因此新航安排了替换客机和机组人员，并在乘客候机时发放餐券。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/96fc0ff379158978550d19cd30066f8c96c3fbf99ed58b1c8613e1ba953cb800?w=800&ssl=1&quality=75"></div><p align="center"><em>阿姆斯特丹飞新途中机舱冒烟 新航客机改道备降</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F96fc0ff379158978550d19cd30066f8c96c3fbf99ed58b1c8613e1ba953cb800&q=75"></div><p align="center"><em>阿姆斯特丹飞新途中机舱冒烟 新航客机改道备降</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/eadc028005b155741f08ecf6b2eebc41157a929a668fb540e890228e2176c470?w=800&ssl=1&quality=75"></div><p align="center"><em>机舱六天内两度冒烟 新航客机再次折返澳洲同一机场</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Feadc028005b155741f08ecf6b2eebc41157a929a668fb540e890228e2176c470&q=75"></div><p align="center"><em>机舱六天内两度冒烟 新航客机再次折返澳洲同一机场</em></p>
 
 不过，接替的客机也因舱门被发现有轻微凹痕而延迟起飞。
 
@@ -74,7 +74,7 @@
 
 *2026-12-25 17:04｜何家炜*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/c8d461a34f190eae41d1cff039c30fa2c8d375c90ecfe0eb88324a3ee15c6149?w=800&ssl=1&quality=75"></div><p align="center"><em>协会发布的画面显示，一条红绳系在组屋外墙的晾衣杆插座上，另一端则绑着八哥的双脚。这只通体黝黑、嘴喙呈黄色的八哥头朝下，整个身躯悬在半空中。 （取自新加坡关爱动物研究协会脸书）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fc8d461a34f190eae41d1cff039c30fa2c8d375c90ecfe0eb88324a3ee15c6149%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>协会发布的画面显示，一条红绳系在组屋外墙的晾衣杆插座上，另一端则绑着八哥的双脚。这只通体黝黑、嘴喙呈黄色的八哥头朝下，整个身躯悬在半空中。 （取自新加坡关爱动物研究协会脸书）</em></p>
 
 为了阻止八哥飞入家中，竟有人将一只活生生的八哥绑住双脚，倒挂在组屋窗外，企图以此吓退其他八哥。 关爱动物研究协会 接获通报后将八哥救出，并将事件交由 国家公园局 调查。
 
@@ -86,9 +86,9 @@
 
 协会也在贴文透露，单是今年就接获多起涉及八哥遭虐待的通报，其中一只八哥被人以胶带缠绑身体，导致严重创伤及内出血，最终死亡；另一只八哥则因脚部遭塑料束带勒紧，导致血液无法循环而腐烂。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/be44deb7f0c60afdac0ed6d497fc249e08f33ef1915f2b060f96275b449071e6?w=800&ssl=1&quality=75"></div><p align="center"><em>八哥闯民宅“偷吃” 疑遭胶带封嘴绑翅“训话”</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fbe44deb7f0c60afdac0ed6d497fc249e08f33ef1915f2b060f96275b449071e6&q=75"></div><p align="center"><em>八哥闯民宅“偷吃” 疑遭胶带封嘴绑翅“训话”</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/612581582b4df99301cdb5cb11ce6ac01742edcc3d122ead4748396f4d376635?w=800&ssl=1&quality=75"></div><p align="center"><em>一年1.6万通求助电话 佳节人手紧 关爱动物研究协会吁公众耐心等救援</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F612581582b4df99301cdb5cb11ce6ac01742edcc3d122ead4748396f4d376635&q=75"></div><p align="center"><em>一年1.6万通求助电话 佳节人手紧 关爱动物研究协会吁公众耐心等救援</em></p>
 
 根据协会公布的数据，从2024年至今年12月23日，协会共接获36起城市鸟类遭蓄意捆绑或受到其他不人道对待的通报，其中30起涉及塑料束带、绳子或胶带等物品。
 
@@ -108,7 +108,7 @@
 
 *2026-12-25 15:26｜姚进顺*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/93674b9f17bc2aab2c49a14fd24892b3c47d0209dbd347152d7e643692d6c57c?w=800&ssl=1&quality=75"></div><p align="center"><em>即将在明年2月开通的新柔地铁，单程车资从新加坡出发为9新元，从新山出发为9令吉。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F93674b9f17bc2aab2c49a14fd24892b3c47d0209dbd347152d7e643692d6c57c%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>即将在明年2月开通的新柔地铁，单程车资从新加坡出发为9新元，从新山出发为9令吉。 （档案照片）</em></p>
 
 明年2月通车的 新柔地铁 （RTS）单程车资终于揭晓： 新加坡出发9新元，新山出发9令吉 。
 
@@ -120,13 +120,13 @@
 
 但对越堤族来说，时间固然是金钱，钱包里的现金流说不定还更现实。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/84810968cd514c8498874b10009fc7da14aa4d97ec06777548d51bba504d244b?w=800&ssl=1&quality=75"></div><p align="center"><em>新柔地铁公布标准票价 网民算“早坐巴士晚搭地铁”省逾半</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F84810968cd514c8498874b10009fc7da14aa4d97ec06777548d51bba504d244b&q=75"></div><p align="center"><em>新柔地铁公布标准票价 网民算“早坐巴士晚搭地铁”省逾半</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/0a83a58a45d804dce87173a3eede9080b08b23ffdc7c9bb52652d0039d35532d?w=800&ssl=1&quality=75"></div><p align="center"><em>新柔地铁单程车资从新加坡出发9新元 从新山出发9令吉</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F0a83a58a45d804dce87173a3eede9080b08b23ffdc7c9bb52652d0039d35532d&q=75"></div><p align="center"><em>新柔地铁单程车资从新加坡出发9新元 从新山出发9令吉</em></p>
 
 若只算越过柔佛海峡的费用，目前乘搭 跨境巴士 往返兀兰关卡与新山关卡，一天来回约2.60新元；新柔地铁则从新加坡出发9新元、新山出发9令吉，往返约11.80新元。若以每月工作22天计算，巴士月费约57新元，新柔地铁则约260新元，两者相差逾203新元。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/7a31aec35399b47f0e7af80e0104145650bb09f858dd7f7988460530d8e27081?w=800&ssl=1&quality=75"></div><p align="center"><em>横跨柔佛海峡的长堤，一直是新马两地人日常通勤与消费的必经之路。（档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F7a31aec35399b47f0e7af80e0104145650bb09f858dd7f7988460530d8e27081&q=75"></div><p align="center"><em>横跨柔佛海峡的长堤，一直是新马两地人日常通勤与消费的必经之路。（档案照片）</em></p>
 
 对收入有限的部分越堤族来说，省下的几十分钟，是否值得花这笔钱？尤其工作地点距离地铁站还有一段路的人，节省的时间是否真的能抵消额外开销？
 
@@ -136,7 +136,7 @@
 
 新柔地铁将两地列车行程缩短至约五分钟，即使实际“门到门”的通勤时间可能更长一些，却也让整体的通勤时间变得更可预测。这或许会让越堤族重新考虑：如果每天往返不再那么耗时，是否还有必要承担高昂租金？
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/a8cd9c8953c8eb1ca2fc57da5e7ffa2b2d1e3a3ea5c04e8bda57267ace5a15dc?w=800&ssl=1&quality=75"></div><p align="center"><em>希望周末回家的人，或许会更倾向于在地铁沿线的地区租房。（陈斌勤摄）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fa8cd9c8953c8eb1ca2fc57da5e7ffa2b2d1e3a3ea5c04e8bda57267ace5a15dc&q=75"></div><p align="center"><em>希望周末回家的人，或许会更倾向于在地铁沿线的地区租房。（陈斌勤摄）</em></p>
 
 即使加上新山的接驳费，若能省下几百元房租，还能天天回家吃饭、陪伴家人，这群人的“退租通勤”动力可能更强。工作地点靠近兀兰或方便搭地铁的人，或许会考虑退租回家；但在裕廊岛等交通较不便地区上班，或是收入较高、更看重时间的人，则未必会做出同样选择。
 
@@ -146,7 +146,7 @@
 
 马国媒体曾报道，中国跨境电商以“超低价”和“一件包邮”进军马国后，当地网购已从日用品延伸到大件商品，让承担高昂营运成本与税务的商家倍感吃力。有顾客甚至拿网购价格要求现场折价，价格竟比商家进货价还低。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/38df98d8d219bc3883e854c07fb29f8268e4b1b7747d05362ac0228fa80328ad?w=800&ssl=1&quality=75"></div><p align="center"><em>中国电商巨头拼多多近期打出“一件包邮”旗号，向新加坡消费者降低免运门槛。 （档案照片）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F38df98d8d219bc3883e854c07fb29f8268e4b1b7747d05362ac0228fa80328ad&q=75"></div><p align="center"><em>中国电商巨头拼多多近期打出“一件包邮”旗号，向新加坡消费者降低免运门槛。 （档案照片）</em></p>
 
 新加坡也面对类似情况。 《联合早报》2025年1月曾报道 ，副总理兼能源贸工部长（贸易） 颜金勇 指出，本地零售商同时面对网购业者及柔佛业者的竞争，政府将通过津贴协助商家开拓线上渠道。
 
@@ -686,7 +686,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-25 23:30｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/04f437580a6ca593e5faf6b0b8f934ce3a2792e85c09eeb446ad83c737f230fb?w=800&ssl=1&quality=75"></div><p align="center"><em>专家指出，无论饮用温水、常温水还是冷水，摄取充足水分都有助于促进消化、维持肾脏及关节健康。 （Pixabay）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F04f437580a6ca593e5faf6b0b8f934ce3a2792e85c09eeb446ad83c737f230fb%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>专家指出，无论饮用温水、常温水还是冷水，摄取充足水分都有助于促进消化、维持肾脏及关节健康。 （Pixabay）</em></p>
 
 喝热水养生的观念近年来在美国社交媒体走红，不少网红宣称，喝热水有助于改善消化、缓解便秘、提升睡眠质量，甚至美容养颜。不过，医学专家指出，目前缺乏充分科学证据证明喝热水比喝冷水更有益健康，饮用过烫的水反而可能增加患食道癌的风险。
 
@@ -698,9 +698,9 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 然而，美国耶鲁大学医学院医学助理教授伍德（Nate Wood）指出，目前有关饮水温度与健康的研究寥寥无几，现有研究的样本规模普遍偏小，也未能充分比较冷水、热水和常温水对人体的影响。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/2a7e2e4889a6ce8669906f4adf3edb57175d1fe0ca6fc5e73b86a7b55474f45e?w=800&ssl=1&quality=75"></div><p align="center"><em>“清理门户”别太过头 排毒养生不如规律生活</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F2a7e2e4889a6ce8669906f4adf3edb57175d1fe0ca6fc5e73b86a7b55474f45e&q=75"></div><p align="center"><em>“清理门户”别太过头 排毒养生不如规律生活</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f35f1abc16389e8993c5cfa1fb48de56c1f06256dc188ee02a72c02eaaad8851?w=800&ssl=1&quality=75"></div><p align="center"><em>465人伸手做实验 蚊子最“偏爱”谁？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Ff35f1abc16389e8993c5cfa1fb48de56c1f06256dc188ee02a72c02eaaad8851&q=75"></div><p align="center"><em>465人伸手做实验 蚊子最“偏爱”谁？</em></p>
 
 温热饮品确实能带来舒适感，暂时缓解喉咙疼痛，也有患者反映喝温水有助于缓解便秘，但后者尚缺乏科学研究佐证。
 
@@ -720,7 +720,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-25 22:44｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/67c4805420115bb6909384859417a2cc4ae2177c2804c141d09dbc59518fe4c8?w=800&ssl=1&quality=75"></div><p align="center"><em>心理学专家指出，亲子关系破裂往往源于日积月累的矛盾，而非单一冲突，家庭成员对过往经历的认知差异也可能加深彼此的隔阂。 （Pixabay）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F67c4805420115bb6909384859417a2cc4ae2177c2804c141d09dbc59518fe4c8%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>心理学专家指出，亲子关系破裂往往源于日积月累的矛盾，而非单一冲突，家庭成员对过往经历的认知差异也可能加深彼此的隔阂。 （Pixabay）</em></p>
 
 成年子女主动切断与父母的联系，近年来在社交媒体引发广泛讨论。有人批评年轻一代不懂感恩，也有人认为这是维护个人边界的必要选择。然而，心理学专家指出，家庭成员断联的原因往往错综复杂，暂时的疏离未必意味着亲情走到尽头，也可能成为修复关系的契机。
 
@@ -732,7 +732,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 布莱克指出，亲子双方对关系破裂的原因往往存在认知落差。许多选择断联的成年子女认为，问题所在早已十分明确，父母却对孩子为何离开感到困惑。这种认知差异也凸显双方对同一段家庭关系可能有截然不同的感受。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/773dc677011eace6624d78e483e09652513798ea4d631cd30ae3a76facada038?w=800&ssl=1&quality=75"></div><p align="center"><em>调查：家庭与社区支持可减少儿童行为问题 疫情期间社区作用减弱</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F773dc677011eace6624d78e483e09652513798ea4d631cd30ae3a76facada038&q=75"></div><p align="center"><em>调查：家庭与社区支持可减少儿童行为问题 疫情期间社区作用减弱</em></p>
 
 她说，断联并非必然是对亲子关系的最终否定，有时是为了重新建立心理安全感，或暂时脱离紧张的相处环境，给彼此留下反思的空间。家庭疏离也可能呈周期性发展，双方经历多次断联与恢复联系。
 
@@ -754,7 +754,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-25 21:59｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/39bcaf8bfc156dd0eabaa54d01d11b0f4dec5775f8c1cdcfca47cba21e39df11?w=800&ssl=1&quality=75"></div><p align="center"><em>生活费节节攀升，令澳洲家庭今年筹备圣诞大餐和采购节日物品时须更加精打细算。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F39bcaf8bfc156dd0eabaa54d01d11b0f4dec5775f8c1cdcfca47cba21e39df11%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>生活费节节攀升，令澳洲家庭今年筹备圣诞大餐和采购节日物品时须更加精打细算。 （法新社）</em></p>
 
 生活费持续攀升，令澳大利亚民众今年过圣诞节须更加精打细算。与2019年冠病疫情暴发前相比，澳洲整体物价上涨28%，其中旅游、邮寄及交通费用涨幅显著，传统圣诞大餐和部分节日礼品的价格涨幅则相对温和。
 
@@ -766,9 +766,9 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 不过，部分食品和饮料的价格涨幅显著。鸡蛋价格上涨45%，牛奶上涨37%，汽水及热巧克力饮品分别上涨39%和37%。酒类饮品中，葡萄酒价格仅上涨10%，低于啤酒的27%和烈酒的30%。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b49359796a9ffea84f3c214e82c061259babd213fb2b579769efef1c13118c1d?w=800&ssl=1&quality=75"></div><p align="center"><em>专家：澳大利亚经济或已陷入轻度衰退</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb49359796a9ffea84f3c214e82c061259babd213fb2b579769efef1c13118c1d&q=75"></div><p align="center"><em>专家：澳大利亚经济或已陷入轻度衰退</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5a703f058c7a2bf5049b35cdb6344f728ccd3e8ad52f08e1dd1537ee876c7367?w=800&ssl=1&quality=75"></div><p align="center"><em>押注房市拖累银行失利 澳洲卖空者再受挫</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5a703f058c7a2bf5049b35cdb6344f728ccd3e8ad52f08e1dd1537ee876c7367&q=75"></div><p align="center"><em>押注房市拖累银行失利 澳洲卖空者再受挫</em></p>
 
 购买圣诞礼物的开销则相对稳定，袜子和内衣裤的价格不升反降，比疫情前便宜1%，其他服装及鞋类价格受低价进口商品影响，涨幅也较小。玩具价格上涨12%，影音及电脑设备价格仅上涨3%。然而，邮寄礼物的费用却大幅上涨46%。
 
@@ -804,7 +804,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-25 20:31｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/d6327d2a20d5f43304f69ac23a3574b34cdc0131cf1c56ab896152d00f2eaf6a?w=800&ssl=1&quality=75"></div><p align="center"><em>人们在日本东京欣赏璀璨的圣诞灯饰。虽然圣诞节并非日本的法定假日，但观赏节日灯饰已成为当地民众喜爱的庆祝活动之一。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fd6327d2a20d5f43304f69ac23a3574b34cdc0131cf1c56ab896152d00f2eaf6a%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>人们在日本东京欣赏璀璨的圣诞灯饰。虽然圣诞节并非日本的法定假日，但观赏节日灯饰已成为当地民众喜爱的庆祝活动之一。 （法新社）</em></p>
 
 在基督徒仅占人口约1%的日本，圣诞节并非法定假日，却是备受欢迎的节日之一。从肯德基炸鸡、草莓奶油蛋糕到情侣在灯饰下浪漫约会，日本在融合西方节庆元素与本土消费文化的过程中，发展出独具特色的圣诞传统。
 
@@ -816,9 +816,9 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 另一项深入日本民众生活的圣诞习俗，是享用草莓奶油蛋糕。1910年，日本糕点品牌不二家在横滨推出首款欧式水果圣诞蛋糕。创办人后来借鉴美国的草莓蛋糕，以松软的海绵蛋糕搭配鲜奶油和草莓，改良出符合日本人口味的版本，并于上世纪50年代末风靡全国。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4b9831f854a3d3a3a5c80ff364937b86251fc39d44622aa5ddf9b84be9ddaf10?w=800&ssl=1&quality=75"></div><p align="center"><em>圣诞节也曾是禁忌？美国圣诞节的历史变迁</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4b9831f854a3d3a3a5c80ff364937b86251fc39d44622aa5ddf9b84be9ddaf10&q=75"></div><p align="center"><em>圣诞节也曾是禁忌？美国圣诞节的历史变迁</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/42fb2a2a4f5aef74ec66fffad980a1ed185319cae09add8be44c36e8fdea45d4?w=800&ssl=1&quality=75"></div><p align="center"><em>当繁华都市按下暂停键 伦敦人如何过圣诞？</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F42fb2a2a4f5aef74ec66fffad980a1ed185319cae09add8be44c36e8fdea45d4&q=75"></div><p align="center"><em>当繁华都市按下暂停键 伦敦人如何过圣诞？</em></p>
 
 鲜红草莓与白色奶油的搭配，也恰好契合日本传统文化中象征喜庆的红白配色。
 
@@ -840,7 +840,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-25 19:06｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/619e69b8680bfc4e2f72aef88916124804c1290ff0235e05eb97d6ca55807496?w=800&ssl=1&quality=75"></div>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F619e69b8680bfc4e2f72aef88916124804c1290ff0235e05eb97d6ca55807496%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div>
 
 芬兰总统斯图布说，目前没有迹象表明闯入芬兰领空的疑似俄罗斯巡航导弹是蓄意针对芬兰的。图为斯图布12月14日出席在美国佛罗里达州举行的二十国集团峰会。 （法新社）
 
@@ -860,7 +860,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-25 18:50｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/21c8f74884b6d6d954a1f83ea6a2f2c65a2675064a19f3dfd0872dc803c61208?w=800&ssl=1&quality=75"></div><p align="center"><em>12月23日，乌克兰扎波罗热市消防员在遭俄军无人机袭击受损的公寓楼展开救援工作。 （路透社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F21c8f74884b6d6d954a1f83ea6a2f2c65a2675064a19f3dfd0872dc803c61208%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>12月23日，乌克兰扎波罗热市消防员在遭俄军无人机袭击受损的公寓楼展开救援工作。 （路透社）</em></p>
 
 俄罗斯与乌克兰达成的首轮冬季节日停火协议进入最后一天，乌克兰南部扎波罗热地区仍遭多次袭击，造成多人受伤。俄乌双方均称停火协议总体得到遵守，但互指对方违反协议。
 
@@ -872,9 +872,9 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 乌克兰总统泽连斯基星期四说，大部分战线保持平静，但仍有一些平民在俄军对前线地区发动的袭击中丧生。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/376ee20cd0883aca91c54d5da372bf638e3bb1fec7e569e2329e7b82c25c2dd3?w=800&ssl=1&quality=75"></div><p align="center"><em>特朗普：乌克兰将很快获得美“爱国者”导弹</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F376ee20cd0883aca91c54d5da372bf638e3bb1fec7e569e2329e7b82c25c2dd3&q=75"></div><p align="center"><em>特朗普：乌克兰将很快获得美“爱国者”导弹</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b0342399351cf0b5581d45b182010f1c4e850a9bb378a97d3cf57c12cb3c4716?w=800&ssl=1&quality=75"></div><p align="center"><em>俄乌圣诞停火生效 乌方建议停火延长至下月</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb0342399351cf0b5581d45b182010f1c4e850a9bb378a97d3cf57c12cb3c4716&q=75"></div><p align="center"><em>俄乌圣诞停火生效 乌方建议停火延长至下月</em></p>
 
 俄罗斯总统普京同日则说，俄乌双方总体上遵守了停火协议，但仍发生了一些轻微违规事件。
 
@@ -888,7 +888,7 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 *2026-12-25 18:03｜联合早报*
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/5c7abd881aa83679d4af1aeb93039faaf7fa7c2dd6ec5a6600159e41f157aa06?w=800&ssl=1&quality=75"></div><p align="center"><em>英国民众在伦敦泰晤士河畔拍照留念，以灯火璀璨的建筑和伦敦眼摩天轮为背景，感受节日气氛。 （法新社）</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5c7abd881aa83679d4af1aeb93039faaf7fa7c2dd6ec5a6600159e41f157aa06%3Fo%3Dzbimg%26oloc%3Dse&q=75"></div><p align="center"><em>英国民众在伦敦泰晤士河畔拍照留念，以灯火璀璨的建筑和伦敦眼摩天轮为背景，感受节日气氛。 （法新社）</em></p>
 
 作为全球最繁忙的大都市之一，英国首都伦敦每逢圣诞节便仿佛按下暂停键，地铁、巴士和铁路全面停运，大部分商店关门歇业。这个独特传统既源于英国的宗教文化，也反映了民众对休息时间和家庭生活的重视。
 
@@ -900,9 +900,9 @@ SMRT是在2017年9月以17亿元标得汤东线经营权，合约为期九年，
 
 德士则成为维持城市基本运作的重要交通工具。圣诞节及节礼日期间，伦敦传统黑色德士按较高的夜间费率收费，并加收四英镑的节日附加费，乘客包括须照常上班的医护人员及酒店员工等。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/4b9831f854a3d3a3a5c80ff364937b86251fc39d44622aa5ddf9b84be9ddaf10?w=800&ssl=1&quality=75"></div><p align="center"><em>圣诞节也曾是禁忌？美国圣诞节的历史变迁</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F4b9831f854a3d3a3a5c80ff364937b86251fc39d44622aa5ddf9b84be9ddaf10&q=75"></div><p align="center"><em>圣诞节也曾是禁忌？美国圣诞节的历史变迁</em></p>
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/b1df04dba11ab2a6d972150d6cdf6c5db7749704ab4782a34c0f7980c703aff9?w=800&ssl=1&quality=75"></div><p align="center"><em>乌节路人潮涌动迎圣诞 百余名保安与辅警维持秩序</em></p>
+<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2Fb1df04dba11ab2a6d972150d6cdf6c5db7749704ab4782a34c0f7980c703aff9&q=75"></div><p align="center"><em>乌节路人潮涌动迎圣诞 百余名保安与辅警维持秩序</em></p>
 
 伦敦圣诞节停摆的传统并非自古就有。当地地铁和铁路运营商从上世纪六七十年代起逐步取消圣诞节服务，并利用假期开展大型维修工程。英国2004年通过立法，禁止大型商店在圣诞节营业。
 

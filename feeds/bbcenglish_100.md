@@ -26,7 +26,7 @@ The judges and audience voted for six couples, featuring celebrities who had all
 
 *2026-12-25 13:03*
 
-Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.
+Both sides accused each other of violations but neither reported major strikes on the first of three short ceasefires.
 
 
 ---
@@ -62,19 +62,19 @@ How much attention did you pay to what happened in the world between January and
 
 
 ---
-### Couple who let a stranger in at Christmas hope their story has inspired others
-
-*2026-12-25 08:31*
-
-Rob and Dianne Parsons invited a man into their home and he lived with them for 45 years.
-
-
----
 ### The 26 best sports photos of 2026 - and the stories behind them
 
 *2026-12-25 08:35*
 
 How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?
+
+
+---
+### Couple who let a stranger in at Christmas hope their story has inspired others
+
+*2026-12-25 08:31*
+
+Rob and Dianne Parsons invited a man into their home and he lived with them for 45 years.
 
 
 ---
@@ -123,6 +123,22 @@ Buckingham Palace says Queen Camilla has been advised by doctors to prioritise r
 *2026-12-25 17:30*
 
 The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.
+
+
+---
+### Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing
+
+*2026-12-25 16:09*
+
+The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.
+
+
+---
+### Watch: Rare pygmy hippo born at Virginia zoo days before Christmas
+
+*2026-12-25 19:25*
+
+Endangered pygmy hippos Iris and Corwin welcomed a calf at the Metro Richmond Zoo on 21 December.
 
 
 ---

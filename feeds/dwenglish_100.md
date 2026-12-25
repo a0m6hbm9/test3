@@ -28,11 +28,11 @@ Russia's birthrate is the lowest it's been in two centuries. The state is invest
 
 
 ---
-### Sudan army says it repelled alleged RSF attacks from Ethiopia
+### Sudan's rival armies clash near Ethiopian border, both claim victory
 
 *2026-12-25 17:49*
 
-Sudan’s military said it repelled cross-border attacks by the Rapid Support Forces from Ethiopia. Amid fears that Sudan's civil war could spill across its borders, Khartoum has called for emergency regional meetings.
+Fighting erupted near the Al-Qallabat border crossing on Friday after Sudan's forces accused RSF paramilitaries of attacking from Ethiopian territory. Artillery fire struck Ethiopian towns, injuring dozens of civilians.
 
 標籤：News
 
@@ -42,7 +42,7 @@ Sudan’s military said it repelled cross-border attacks by the Rapid Support Fo
 
 *2026-12-25 13:45*
 
-The Finnish president said the incident didn't seem to be deliberate. NATO's chief said the alliance would continue strengthening its defenses on its eastern flank.
+Finland summoned Russia’s ambassador after shooting down what President Stubb said was likely an explosive-carrying Russian Kh-101 cruise missile in a "serious and exceptional" breach of airspace.
 
 標籤：News
 
