@@ -376,6 +376,4 @@ Ng 稱會向她支付 4,500 元月薪，給予每月兩天休假，原告認為�
 
 前區議員陳榮泰到庭旁聽裁決，他稱自己是「膳心小館」的義務顧問，對辯方律師以「膳心」已結業、無法再犯作為求情理由感到無奈。他庭外表示：「今日裁決嘅時候，仲會收到社聯有一個獎頒畀佢哋（膳心），呢個係咪一個荒謬？」
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fthewitnesshk.com%2Fwp-content%2Fuploads%2F2026%2F12%2F2026-12-23-01.jpeg&q=75"></div><p align="center"><em>陳榮泰（左）、公司董事張子煒（右）</em></p>
-
 標籤：法庭、編輯推介、無牌食物製造廠、社會、膳心小館

@@ -94,8 +94,6 @@
 
 中国司法部在新版律师法正式施行前夕表示，新法将“保障律师执业权利、规范律师执业行为的相关制度机制在法律中作出规定”。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F57FEF3AC-E2B3-40B2-9521-0BE0E8D5DD4C_w100_r5.png&q=75"></div><p align="center"><em>16x9 Image</em></p>
-
 標籤：人权、中国、每日要闻
 
 
@@ -1728,8 +1726,6 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 
 对此，中国问题资深顾问康达告诉美国之音，金正恩对于美国采取的是“欲擒故纵”的手段，美国应该报以反“欲擒故纵”的手法，让金正恩清楚了解，美国对于他和朝鲜，并不是他们想象的那么有兴趣，美国不会任他拿捏。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fdcf35a5f-1895-41ae-a258-72ad17d111e2_cx5_cy14_cw96_w66_r5.jpg&q=75"></div><p align="center"><em>16x9 Image</em></p>
-
 標籤：印太、美国、中国、朝鲜半岛局势、每日要闻
 
 
@@ -1783,8 +1779,6 @@ AIT指出，美台在开创性太空科技领域携手合作，是从1990年代�
 杨海英说：“也有人说，这不是反日教育，是中国的巨婴、巨大的婴儿不成熟所造成的。巨婴指的是中国的独生子女娇惯了，被父母和其他家庭成员捧为重心。这样他非常任性，不知道社会上的法律、规矩、礼貌、道德。这也是中国社会才有的。”
 
 台湾学者宋国诚表示，中国没有任何途径干涉日本的司法管辖，只能采取宣传造势、抹黑造谣等手段，不排除此举会触发日方采取反制措施，包括限制中国留学生留日，也会加强对这些学生的生活管理或者实施政治审查。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F57FEF3AC-E2B3-40B2-9521-0BE0E8D5DD4C_w100_r5.png&q=75"></div><p align="center"><em>16x9 Image</em></p>
 
 標籤：印太、中国、每日要闻
 
@@ -2472,8 +2466,6 @@ VOA： 让我们换个话题。我们都知道，中国国家主席习近平明�
 
 VOA： 议员先生，谢谢您。我们今天的访谈到这边就结束了。非常感谢您抽空接受美国之音采访。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F8974277a-5338-43c9-a517-0a27599d205f_w66_r5.jpg&q=75"></div><p align="center"><em>16x9 Image</em></p>
-
 標籤：美洲、国会报道、美中关系、美国之音专访、全球议题、美中峰会、每日要闻
 
 
@@ -2601,8 +2593,6 @@ VOA： 议员先生，谢谢您。我们今天的访谈到这边就结束了。�
 对北京而言，她说，“多边主义只是一个工具。它是一个平台，但不是最终目标。”
 
 而当习近平必须决定本周到底要出现在哪里时，北京把最重要的关系放在了华盛顿。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe79ff7e1-1d27-462b-47a7-08de3cb97958_cx19_cy22_cw16_w66_r5.jpg&q=75"></div><p align="center"><em>16x9 Image</em></p>
 
 標籤：中国、美中关系、联合国事务、全球议题、每日要闻
 
@@ -3578,8 +3568,6 @@ Anthropic首席执行官达里奥·阿莫迪(Dario Amodei)最近表示，只有�
 
 “我觉得，局面很快就会变得非常混乱，”雷希特沙芬说。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2Fe79ff7e1-1d27-462b-47a7-08de3cb97958_cx19_cy22_cw16_w66_r5.jpg&q=75"></div><p align="center"><em>16x9 Image</em></p>
-
 標籤：经济·金融·贸易、美中关系、编辑推荐、G20峰会、美中经贸、美中峰会、每日要闻、美中贸易休战、2026 G20 Miami Summit
 
 
@@ -3863,8 +3851,6 @@ Anthropic首席执行官达里奥·阿莫迪(Dario Amodei)最近表示，只有�
 桑普认为，黎智英要重获自由，最大的可能是借助外来力量。
 
 “中共不愿意看到黎智英死在监狱里。黎智英要获得特赦，甚至获准离开香港，(最大的可能)肯定是病危、命危，类似于2017年刘晓波的状况。现在唯一确实可行的方法，是英国带个头，然后美国也一起帮忙，一起对中共施压，要求释放黎智英。”他说。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fgdb.voanews.com%2F57FEF3AC-E2B3-40B2-9521-0BE0E8D5DD4C_w100_r5.png&q=75"></div><p align="center"><em>16x9 Image</em></p>
 
 標籤：港澳、人权、中国、每日要闻
 

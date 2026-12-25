@@ -798,10 +798,6 @@ Grab星期二（22日） 发电邮通知用户 ，从1月1日起调高平台与�
 
 公告同时授权美国商务部长卢特尼克与贸易代表格里尔推进对外谈判。若180天内未能达成协议，或协议未能有效落实，美方保留采取进一步措施的空间。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e0782ee2bfa45c624c25649c283bb41a65e5da02a987ce62701d4d4ec1e02f51?w=800&ssl=1&quality=75"></div><p align="center"><em>美加“关税战”升温 特朗普在美国面临强烈反弹</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f9210a804ae36f1a9279f8fdb67714e6aa099e81bf703b7d29659915592e3236?w=800&ssl=1&quality=75"></div><p align="center"><em>美国完成产能过剩调查 拟对中欧等14经济体加征关税 新加坡不超过20%</em></p>
-
 標籤：特朗普、关税、煤炭
 
 
@@ -3001,10 +2997,6 @@ Je me suis entretenu avec le Président iranien Massoud Pezeshkian. Je lui ai fa
 马克龙还在通话中重申，法国致力于冲突方在地区调解方的斡旋下继续进行谈判，从而为中东危机寻求持久的解决方案，造福地区所有人民，包括伊朗人民。
 
 “这一解决方案必须重点确保霍尔木兹海峡航行自由得到全面恢复；国际原子能机构（IAEA）的核查工作得以重启，以确保伊朗永远不会拥有核武器；以及建立一个旨在保障各方和平与安全的地区安全框架。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F5377e2de71ba6377857341c4e250dee17e1f75113ecdb165594635757743fd2d&q=75"></div><p align="center"><em>法外长与以新外长会晤 促以停止扩建定居点并从黎撤军</em></p>
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcassette.sphdigital.com.sg%2Fimage%2Fzaobao%2F1c9673f6f9bbef3c092c055d7da163ad0d4ea1aece3727f07a0548bb324525da&q=75"></div><p align="center"><em>指网袭欧洲冷藏设施 欧盟制裁伊朗革命卫队部队</em></p>
 
 標籤：法国、马克龙、伊朗、美伊冲突、网络攻击
 

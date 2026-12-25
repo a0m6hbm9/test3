@@ -68,8 +68,6 @@
 
 为巩固乌兹别克斯坦运动员在世界赛场上的胜利，讨论了科学研究和新战略。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F21%2F09%2F31%2F195PtjG6qZDRmS4pXvisLCDwavDZZYLH_low.jpg&q=75"></div><p align="center"><em>体育：讨论新学年和独立日的准备工作</em></p>
-
 
 ---
 ### 克里斯蒂亚诺·罗纳尔多又向历史里程碑迈进一步
@@ -77,8 +75,6 @@
 *2026-12-24 10:01｜Sherzod Isayev*
 
 沙特阿拉伯超级杯决赛中，“利雅得胜利”队以3:1战胜“吉达国民”队，成为赛事冠军。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F12%2F28%2F17%2F42%2FMqpbRxxkOqLFC4htJltOi7lVpYWISJ4c_low.jpg&q=75"></div><p align="center"><em>克里斯蒂亚诺·罗纳尔多又创下一项纪录</em></p>
 
 
 ---
@@ -95,8 +91,6 @@
 *2026-12-24 04:01｜Sherzod Isayev*
 
 如果燃料短缺加剧，瑞士可能被迫让驾驶员减速行驶。瑞士政府正在研究将高速公路最高限速从现行的120公里/小时降至80公里/小时的可能性。该措施旨在减少燃料消耗，并为可能出现的短缺做好准备。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F29%2F18%2F44%2F3S92wVqFEAWjxW7Z51Pnb8GhaqDFgpC2_low.jpg&q=75"></div><p align="center"><em>德国和其他五个国家赞成削减欧盟预算</em></p>
 
 
 ---
@@ -131,8 +125,6 @@
 *2026-12-23 16:46｜Sherzod Isayev*
 
 美利坚合众国与巴西已就消除相互外交分歧、特别是恢复外交官签证制度达成协议。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2025%2F12%2F12%2F12%2F12%2FSD698WsSFGxw4qn9y5BIqiG7VIR2h0zK_low.jpg&q=75"></div><p align="center"><em>讨论乌兹别克斯坦和巴西之间的合作</em></p>
 
 
 ---
@@ -173,8 +165,6 @@
 *2026-12-23 15:40｜Sherzod Isayev*
 
 日本“丰田汽车”公司因可能导致发动机意外熄火的缺陷，从美国召回146,819辆“Tundra”和“Sequoia”混合动力汽车。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2Ffiles%2F2026%2F12%2F20%2Fcc0c4e95901c6c607cbeb4db9bb2eeb6_low.png&q=75"></div><p align="center"><em>美国参议院禁止进口中国汽车至2042年</em></p>
 
 
 ---
@@ -288,8 +278,6 @@
 
 6月1日夜间，俄罗斯战略航空兵的“奥列尼亚”（摩尔曼斯克州）、“别拉亚”（伊尔库茨克州）、“伊万诺沃”和“佳吉列沃”（梁赞）机场遭到大规模无人机袭击。据英国广播公司（BBC）乌克兰新闻社消息人士称，这是乌克兰安全部队（SFU）代号“Pautina”的特别行动，据初步统计，此次行动给俄罗斯造成了约20亿美元的损失。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F09%2F21%2F12%2F36%2FU1Q8y1MBDs9nV0Xb0XCgyNg4s0sUFZgE_low.jpg&q=75"></div><p align="center"><em>基辅是否加大了对莫斯科的攻势？</em></p>
-
 
 ---
 ### 住房供应将大幅增加
@@ -305,8 +293,6 @@
 *2025-06-02 14:28｜Sherzod Isayev*
 
 自2025年6月1日起，乌兹别克斯坦共和国与中华人民共和国之间的免签证协议生效，允许两国公民免签证旅行，停留时间最长为30天。
-
-<div align="center"><img src="https://i0.wp.com/cdn.uza.uz/2021/12/17/09/51/SdXSer1vMGjkHRpmvtsWRJ0o2aCt7HQY_low.jpg?w=1200&ssl=1&quality=75"></div><p align="center"><em>企业家可能被允许开展货币兑换服务</em></p>
 
 
 ---
@@ -345,8 +331,6 @@
 *2026-08-19 10:05｜Sherzod Isayev*
 
 《国际新闻》节目详细介绍了世界信息领域的最新新闻。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F08%2F18%2F13%2F41%2F3ng5BXPadqqDLfgwfspf0DZskgMO4Gg0_low.png&q=75"></div><p align="center"><em>美国和日本计划建造世界上最深的海底矿井</em></p>
 
 
 ---
@@ -427,5 +411,3 @@
 *2026-12-12 06:00｜Sherzod Isayev*
 
 乌兹别克斯坦共和国总统沙夫卡特·米尔济约耶夫携夫人抵达迈阿密市进行工作访问。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fcdn.uza.uz%2F2026%2F02%2F18%2F09%2F51%2FjRhyUX9lmQjSvNQ03IUR4fqBeMHCtfid_low.jpg&q=75"></div><p align="center"><em>乌兹别克斯坦共和国总统到达华盛顿</em></p>

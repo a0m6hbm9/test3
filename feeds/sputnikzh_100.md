@@ -92,8 +92,6 @@ LiveInternet counter /LiveInternet
 
 2月28日，美国和以色列开始对伊朗境内的目标发动打击，伊朗方面随后进行了反击。尽管战斗暂时平息，但双方迄今仍未能就冲突达成最终解决方案。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/07/03/1066247381_0:273:3640:1729_1920x0_80_0_0_cf3b6a897d01b54664be7b0e848cf392.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>俄罗斯外交部 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
-
 標籤：国际、中东、中国、沙特
 
 
@@ -300,8 +298,6 @@ LiveInternet counter /LiveInternet
 
 “与俄罗斯联邦的这一合作尊重国家主权，并考虑到每个国家的关切。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F09%2F1074023972_102%3A0%3A789%3A687_100x100_80_0_0_f09efaa719f414e44c1212f12dc9ad68.jpg&q=75"></div><p align="center"><em>中非共和国总统福斯坦-阿尔尚热·图瓦德拉 - 俄罗斯卫星通讯社</em></p>
-
 標籤：国际、новый лонгрид для белой редактуры、殖民、俄罗斯、非洲、Новый лонгрид для белой редактуры
 
 
@@ -359,8 +355,6 @@ LiveInternet counter /LiveInternet
 茹罗娃强带：“这种‘喜欢’或‘不喜欢’的标准根本不应该存在。如果真是这样，那不幸地就是不公平竞争。”
 
 尽管一些欧盟国家故意拒绝执行一些国际体育联合会的决定，国际奥委会决定暂时恢复俄罗斯奥委会的成员资格，并建议取消对俄罗斯运动员的所有限制。 国际足联 将在近期正式讨论允许所有俄罗斯球队回归的可能性。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F07%2F09%2F1072261255_0%3A0%3A600%3A400_1440x0_80_0_0_ebcce85833fa60b293a4eb88316f04b6.jpg&q=75"></div><p align="center"><em>俄罗斯运动员，在莫斯科红场举行的东京夏季奥运会后音乐会上 - 俄罗斯卫星通讯社</em></p>
 
 標籤：体育、足球、世界杯、政治、俄罗斯、评论、новый лонгрид для белой редактуры、Новый лонгрид для белой редактуры
 
@@ -574,8 +568,6 @@ LiveInternet counter /LiveInternet
 
 邓棋元最后总结道：“忘记历史的民族没有未来——整体而言，该计划标志着日本彻底告别专守防卫。虽受财政、宪法、国内舆论制约，短期难以彻底成型，但长期将持续抬高西太平洋军事对抗门槛，是值得周边各国长期警惕的重大战略变动。”
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e8%2F06%2F15%2F1059986633_0%3A410%3A3072%3A1639_1920x0_80_0_0_d583abd1bbd64e1ba0f3aeaa765754bf.jpg&q=75"></div><p align="center"><em>日本 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
-
 標籤：评论、日本、防卫、计划
 
 
@@ -661,8 +653,6 @@ MATCH法案要求盟友同步跟进美国芯片设备管制并可能限制已交
 “艾森科特政府在伊朗不能拥核、哈马斯必须解除武装、真主党是威胁、反对巴勒斯坦建国等目标上和一致。艾森科特军人出身，信奉达希耶主义，儿子和两个侄子战死沙场，上任第二天空袭加沙，其政府虽在部分战术层面与上任政府有所不同，但这并不代表他是温和派。”
 
 因此，可以看出，美以关系正从“无条件支持”转向“交易式合作”，而艾森科特政府的战术调整，并不改变以色列安全战略的底色。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0b%2F09%2F1073999430_0%3A153%3A960%3A537_1920x0_80_0_0_2abc9ab94825634b6ff57aa73767545f.jpg&q=75"></div><p align="center"><em>以色列总理加迪·艾森科特 - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
 
 標籤：评论、以色列、美国、总理、中东、伊朗
 
@@ -842,8 +832,6 @@ MATCH法案要求盟友同步跟进美国芯片设备管制并可能限制已交
 
 郭嘉昆指出，这种逆流而动的行径，损人害己，不得人心。中方再次敦促美方停止将经贸和科技问题政治化、武器化，不得推动法案落地实施，否则中方必将坚决反制。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/02/19/1069910888_0:410:3071:1638_1920x0_80_0_0_5e466a5b3177850356e6b2a2c320f213.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>美国国会 - 俄罗斯卫星通讯社, 1920, 24.12.2026</em></p>
-
 標籤：中国、美国、芯片、中美关系
 
 
@@ -917,8 +905,6 @@ MATCH法案要求盟友同步跟进美国芯片设备管制并可能限制已交
 他强调，关于格陵兰岛的这项协议是永久性的。
 
 9月22日，美国、丹麦和格陵兰岛签署一项协议，扩大了美国在该岛的军事存在。该文件是对自1951年起生效的《格陵兰防务协定》的补充，规定在格陵兰岛南部的纳尔萨克和东部的梅斯特斯维格新建军事设施。
-
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e9/08/1d/1067109394_0:208:800:528_1920x0_80_0_0_e6a7bba42c3e757e4d6b4f40e72ea655.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>格陵兰总理称他担心遭美国绑架 - 俄罗斯卫星通讯社, 1920, 22.12.2026</em></p>
 
 標籤：格陵兰岛、美国、特朗普
 
@@ -1105,8 +1091,6 @@ LiveInternet counter /LiveInternet
 信息图表, 中国, 美国, 无人机, инфографика
 
 2025年，全球无人机专利授权总量达7750件，其中中国以5857件位居榜首，占全球总量的76%以上，遥遥领先于其他国家。更多详情，请见俄罗斯卫星通讯社的信息图。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimages%2F07ea%2F0c%2F0b%2F1074616604.png&q=75"></div><p align="center"><em>中美无人机专利授权量差距有多大？ - 俄罗斯卫星通讯社</em></p>
 
 標籤：信息图表、中国、美国、无人机、инфографика、Инфографика
 
@@ -1394,8 +1378,6 @@ LiveInternet counter /LiveInternet
 
 俄外长拉夫罗夫此前表示，俄罗斯将捍卫核不扩散原则，并坚决反对可能破坏这些原则及引发核军备竞赛的行为。
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102503/78/1025037812_0:267:1001:667_1920x0_80_0_0_bcb1aa44d05e7569390d032f84cc3eec.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>法总统：核威慑是法国国防领域的基石 - 俄罗斯卫星通讯社, 1920, 11.12.2026</em></p>
-
 標籤：俄罗斯、核武器、法国、英国、军控、谈判
 
 
@@ -1427,8 +1409,6 @@ LiveInternet counter /LiveInternet
 德米特里耶夫在社交平台X上写道：“俄罗斯和美国应该打破两国关系的僵局，开始合作，包括在北极地区。”
 
 12月5日，俄罗斯总统弗拉基米尔·表示，俄罗斯拥有一支独一无二的破冰船队，并且其能力正通过现代高效技术不断提升。
-
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/102737/46/1027374680_0:71:1000:471_1920x0_80_0_0_200d1e4341556507426392955e00eb93.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>美国面临新型极地破冰船基地短缺问题 - 俄罗斯卫星通讯社, 1920, 15.12.2026</em></p>
 
 標籤：俄罗斯、基里尔•德米特里耶夫、破冰船、美国
 
@@ -1540,8 +1520,6 @@ LiveInternet counter /LiveInternet
 
 他强调：“在放弃与俄罗斯达成协议、基辅丧失自主决策权之后，乌克兰的国家主权已不复存在，而为冲突后果付出代价的正是乌克兰人民。”
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07e8/05/0a/1058936976_0:410:3071:1638_1920x0_80_0_0_b001b0f173271053fcbc495095998c89.jpg.webp?w=800&ssl=1&quality=75"></div><p align="center"><em>国际货币基金组织（IMF） - 俄罗斯卫星通讯社, 1920, 23.12.2026</em></p>
-
 標籤：约旦、专家、国际货币基金组织、西方、乌克兰、俄罗斯
 
 
@@ -1575,8 +1553,6 @@ LiveInternet counter /LiveInternet
 普京总统在接受“Vesti”通讯社记者扎鲁宾采访时说：“这里（顿涅茨克人民共和国、卢甘斯克人民共和国、扎波罗热州和赫尔松州）不存在任何属于乌克兰的领土。为什么？要回答这个问题，只需要看看《联合国宪章》第一条。内容是民族自决权。”
 
 总统指出，居住在特定领土上的人民有权宣布独立。
-
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/0a/1074586502_0:160:1024:570_1920x0_80_0_0_44ede5ceb26dd6981dd682fc6d120f39.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>普京：需要支持公民参与文化遗产保护 - 俄罗斯卫星通讯社, 1920, 24.12.2026</em></p>
 
 標籤：俄罗斯、普京、乌克兰
 
@@ -1688,8 +1664,6 @@ LiveInternet counter /LiveInternet
 
 总统在会议上说：“这里最为重要的是俄罗斯各民族之间的相互尊重和友爱。这意味着尊重文化、尊重传统价值观-总的来说，当然，这些在我们这里是共通的；尊重传统、尊重宗教。”
 
-<div align="center"><img src="https://i0.wp.com/cdn.sputniknews.cn/img/07ea/0c/0a/1074586502_0:160:1024:570_1920x0_80_0_0_44ede5ceb26dd6981dd682fc6d120f39.jpg?w=800&ssl=1&quality=75"></div><p align="center"><em>普京：需要支持公民参与文化遗产保护 - 俄罗斯卫星通讯社, 1920, 24.12.2026</em></p>
-
 標籤：俄罗斯、普京、民族、统一、文化、公民
 
 
@@ -1719,8 +1693,6 @@ LiveInternet counter /LiveInternet
 普京在会上说：“我们这个多民族国家的主要财富是团结，这是一个非常重要、关键且极其敏感的领域。最重要的是俄罗斯各民族人民彼此尊重、彼此友爱。”
 
 普京说：“重要的是让人民认识到团结在一起会更好、更可靠、更有益、更划算且更安全，但是，民族关系领域的任何错误都可能让我们共同的祖国付出极其沉重的代价。”
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F0c%2F0a%2F1074586502_0%3A160%3A1024%3A570_1920x0_80_0_0_44ede5ceb26dd6981dd682fc6d120f39.jpg&q=75"></div><p align="center"><em>普京：需要支持公民参与文化遗产保护 - 俄罗斯卫星通讯社, 1920, 24.12.2026</em></p>
 
 標籤：俄罗斯、普京、公民、民族
 
@@ -1854,8 +1826,6 @@ LiveInternet counter /LiveInternet
 
 中国考察队成员感谢俄罗斯考察人员及时给予帮助。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07ea%2F08%2F09%2F1072697172_0%3A185%3A2275%3A1095_1920x0_80_0_0_4ca82ce4a61aa8d50f6b77660477808e.jpg&q=75"></div><p align="center"><em>雪龙2 - 俄罗斯卫星通讯社, 1920, 07.11.2026</em></p>
-
 標籤：俄罗斯、中国、俄中关系、国际关系、南极
 
 
@@ -1962,8 +1932,6 @@ LiveInternet counter /LiveInternet
 
 11月，跻身中国啤酒前五大进口国之列。缅甸位居榜首，进口额达590万美元。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e5%2F0c%2F16%2F1036749285_0%3A403%3A3103%3A1644_1920x0_80_0_0_799e6ec86657b2f81331fb92748378b4.jpg&q=75"></div><p align="center"><em>11月俄罗斯对华猪肉出口增长两倍 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
-
 標籤：俄罗斯、俄中关系、俄中贸易
 
 
@@ -1991,8 +1959,6 @@ LiveInternet counter /LiveInternet
 小麦额较10月份增长0.5倍，达到295万美元；燕麦出口额几乎增长了一倍，达到560万美元；荞麦出口额增长了近4倍，达到1090万美元，为去年4月以来的最高水平。
 
 与此同时，玉米出口额下降超过一半，至170万美元。
-
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=800&output=webp&trim=1&url=https%3A%2F%2Fcdn.sputniknews.cn%2Fimg%2F07e9%2F03%2F02%2F1064316669_0%3A410%3A3072%3A1639_1920x0_80_0_0_26cc30974f94e1cdd410a7cf5347476f.jpg&q=75"></div><p align="center"><em>11月俄罗斯的中国卡车进口增加一倍 - 俄罗斯卫星通讯社, 1920, 20.12.2026</em></p>
 
 標籤：俄罗斯、俄中贸易、俄中关系
 

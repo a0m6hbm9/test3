@@ -5588,8 +5588,6 @@ Q：她身上是否存在与中国传统的冲突，又是怎么处理的呢？
 
 《莽莽》希望以此篇报道推动年轻世代行动者对不同世代的活动人士的关注，也在此提出某种愿景：不同世代、不同议题下的抗争者彼此能有更多对话，彼此相互关注对方的议题。
 
-<div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fsubstackcdn.com%2Fimage%2Ffetch%2F%24s_%21dkoq%21%2Cw_140%2Ch_140%2Cc_fill%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Cg_auto%2Fhttps%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F39a1747e-f80e-4352-b40e-dfc6bee3ef19_1080x720.jpeg&q=75"></div><p align="center"><em>一个延长的709: “律师的律师”李昱函的执着与不屈</em></p>
-
 
 ---
 ### 特別面孔｜一个延长的709: “律师的律师”李昱函的执着与不屈

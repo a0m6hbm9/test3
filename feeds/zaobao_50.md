@@ -798,10 +798,6 @@ Grab星期二（22日） 发电邮通知用户 ，从1月1日起调高平台与�
 
 公告同时授权美国商务部长卢特尼克与贸易代表格里尔推进对外谈判。若180天内未能达成协议，或协议未能有效落实，美方保留采取进一步措施的空间。
 
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/e0782ee2bfa45c624c25649c283bb41a65e5da02a987ce62701d4d4ec1e02f51?w=800&ssl=1&quality=75"></div><p align="center"><em>美加“关税战”升温 特朗普在美国面临强烈反弹</em></p>
-
-<div align="center"><img src="https://i0.wp.com/cassette.sphdigital.com.sg/image/zaobao/f9210a804ae36f1a9279f8fdb67714e6aa099e81bf703b7d29659915592e3236?w=800&ssl=1&quality=75"></div><p align="center"><em>美国完成产能过剩调查 拟对中欧等14经济体加征关税 新加坡不超过20%</em></p>
-
 標籤：特朗普、关税、煤炭
 
 

@@ -3062,8 +3062,6 @@ Podcast類生活風格節目獎則由講客廣播電臺的《不專業逛超市�
 
 2010 美濃、杉林、甲仙、六龜等區納入大高雄市
 
-這客語用得到／放假計畫第一步就破功 「調作息」變成「看日出」！？
-
 <div align="center"><img src="https://wsrv.nl/?n=-1&we&w=1200&output=webp&trim=1&url=https%3A%2F%2Fhakkanews.tw%2Fwp-content%2Fthemes%2Fhakkanews%2Fassets%2Fimg%2Fai-label.svg%3F2412131&q=75"></div><p align="center"><em>點右下角播放AI客語</em></p>
 
 ?xml encoding="utf-8" ?

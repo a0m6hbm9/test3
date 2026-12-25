@@ -268,14 +268,6 @@ ID：@218wuxpa
 
 
 ---
-### https://news.ltn.com.tw/news/world/breakingnews/5682116?utm_medium=R&utm_campaig…
-
-*2026-12-24 14:29｜Cofacts 真的假的（社群查核資料）*
-
-https://news.ltn.com.tw/news/world/breakingnews/5682116?utm_medium=R&utm_campaign=SHARE&utm_source=LINE
-
-
----
 ### 親愛的星裕/摩曼頓/元吉夥伴們，
 
 *2026-12-24 14:04｜Cofacts 真的假的（社群查核資料）*
@@ -1084,14 +1076,6 @@ skykaoshiung4905小時
 
 
 ---
-### https://miniapp.line.me/2008479303-zpEB3WDQ/rent/22443745?kind=2&itm_source=rent…
-
-*2026-12-24 02:09｜Cofacts 真的假的（社群查核資料）*
-
-https://miniapp.line.me/2008479303-zpEB3WDQ/rent/22443745?kind=2&itm_source=rent&itm_medium=list&itm_campaign=filter_results&itm_content=big
-
-
----
 ### [新聞轉發]
 
 *2026-12-24 01:51｜Cofacts 真的假的（社群查核資料）*
@@ -1371,14 +1355,6 @@ B
 請直接回答，不要再演了！
 
 詳細請看留言板
-
-
----
-### https://x.com/world_affairs11/status/2135594417746805095?a=ARqklE5uRoMTK-BL1JQ&s…
-
-*2026-12-23 22:57｜Cofacts 真的假的（社群查核資料）*
-
-https://x.com/world_affairs11/status/2135594417746805095?a=ARqklE5uRoMTK-BL1JQ&s=53
 
 
 ---
